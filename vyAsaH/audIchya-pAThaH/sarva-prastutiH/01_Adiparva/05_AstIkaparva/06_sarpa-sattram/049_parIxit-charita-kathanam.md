@@ -33,6 +33,13 @@ title_full = "049 राजा परीक्षित्\u200cके धर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Saunaka said, 'Tell me again, in detail,--all that king Janamejaya had asked his ministers about his father's ascension to heaven.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदपृच्छत् तदा राजा मन्त्रिणो जनमेजयः।  
@@ -62,6 +69,11 @@ _शौनकजी बोले—_ सूतनन्दन! राजा ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Sauti said, 'O Brahmana, hear all that the king asked his ministers, and all that they said about the death of Parikshit.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +122,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 _जनमेजयने पूछा—_ आपलोग यह जानते होंगे कि मेरे पिताके जीवनकालमें उनका आचार-व्यवहार कैसा था? और अन्तकाल आनेपर वे महायशस्वी नरेश किस प्रकार मृत्युको प्राप्त हुए थे?॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आसीद्यथा च निधनं गत इत्यत्र यथा निधनं गत आसीदिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -150,6 +167,13 @@ _जनमेजयने पूछा—_ आपलोग यह जानत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Janamejaya asked, 'Know ye all that befell my father. How did that famous king, in time, meet with his death? Hearing from you the incidents of my father's life in detail, I shall ordain something, if it be for the benefit of the world. Otherwise, I shall do nothing.'
+
+'The minister replied, 'Hear, O monarch, what thou hast asked, viz., an account of thy illustrious father's life, and how also that king of kings left this world. Thy father was virtuous and high-souled, and always protected his people. O, hear, how that high-souled one conducted himself on earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रिणोऽथाब्रुवन् वाक्यं पृष्टास्तेन महात्मना।  
@@ -174,6 +198,11 @@ _उग्रश्रवाजी कहते हैं—_ राजाके
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like unto an impersonation of virtue and justice, the monarch, cognisant of virtue, virtuously protected the four orders, each engaged in the discharge of their specified duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +301,11 @@ _मन्त्रियोंने कहा—_ भूपाल! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of incomparable prowess, and blessed with fortune, he protected the goddess Earth. There was none who hated him and he himself hated none. Like unto Prajapati (Brahma) he was equally disposed towards all creatures. O monarch, Brahmanas and Kshatriyas and Vaisyas and Sudras, all engaged contentedly in the practice of their respective duties, were impartially protected by that king. Widows and orphans, the maimed and the poor, he maintained.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समः सर्वेषु भूतेषु प्रजापतिरिवाभवत्।  
@@ -297,6 +331,11 @@ _मन्त्रियोंने कहा—_ भूपाल! तुम �
 
 स्वधिष्ठिताः सुष्टुपालिताः । बभार पोषितवान् ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तेन राज्ञा स्वनुष्ठिता इत्यत्र तेन राज्ञा(क)कारणेन सु शोभने कर्मण्येव अनु अनुकूलतया स्थिताः स्थापिताः सन्तः स्वकर्मसु स्थिता इति पूर्वेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -306,6 +345,11 @@ _मन्त्रियोंने कहा—_ भूपाल! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of handsome features, he was unto all creatures like a second Soma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +370,11 @@ _मन्त्रियोंने कहा—_ भूपाल! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cherishing his subjects and keeping them contented, blessed with good fortune, truth-telling, of immense prowess, he was the disciple of Saradwat in the science of arms. And, O Janamejaya, thy father was dear unto Govinda. Of great fame, he was loved by all men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +402,11 @@ _मन्त्रियोंने कहा—_ भूपाल! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he was born in the womb of Uttara when the Kuru race was almost extinct. And, therefore, the mighty son of Abhimanyu came to be called Parikshit (born in an extinct line). Well-versed in the interpretation of treatises on the duties of kings, he was gifted with every virtue. With passions under complete control, intelligent, possessing a retentive memory, the practiser of all virtues, the conqueror of his six passions of powerful mind, surpassing all, and fully acquainted with the science of morality and political science, the father had ruled over these subjects for sixty years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +445,11 @@ _मन्त्रियोंने कहा—_ भूपाल! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he then died, mourned by all his subjects.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जितेन्द्रियश्चात्मवांश्च मेधावी धर्मसेविता ।  
@@ -419,6 +478,11 @@ _मन्त्रियोंने कहा—_ भूपाल! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, after him, O first of men, thou hast acquired this hereditary kingdom of the Kurus for the last thousand years. Thou wast installed while a child, and art thus protecting every creature.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजा इमास्तव पिता षष्टिवर्षाण्यपालयत्।  
@@ -437,6 +501,14 @@ _मन्त्रियोंने कहा—_ भूपाल! तुम �
 
 षष्टिवर्षाणि जन्मतः षष्टिवर्षपर्यन्तं न तु राज्यलाभात् । अपालयत् पालितवान् । षड्त्रिंशे वर्षे लब्धराज्यः । चतुर्विंशतिवर्षपर्यन्तं तत्पालनस्य दृष्टत्वादित्यर्थः । दिष्टं धर्माधर्मौ तयोरन्तमवसानं विदेहकैवल्यमित्यर्यः ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततो दिष्टान्तमापन्न (इति पाठे) इत्यत्र दिष्टान्तं नाशम् । ऽदिष्टान्तः  
+प्रलयो(प्य)त्ययःऽ इत्यमरः । सर्पेणानतिवर्तिना इत्यत्र अनतिवर्तिना शृङ्गिऋषेर्वचनं अतिवर्तितुं उल्लङ्घयितुमशक्तेन ।
+
+इदं वर्षसहस्राय इत्यत्र पाण्डवेभ्यः उपरि क्षमकपर्यन्तं वर्षसहस्राय वर्षसहस्रपर्यन्तं कुलधरागतं कुलधरेभ्यः तव प्रपितामहेभ्यः आगतम् इदं राज्यं प्रति त्वं बाल एवाभिजातोऽसीति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -453,6 +525,11 @@ _मन्त्रियोंने कहा—_ भूपाल! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'There hath not been born in our race a king who hath not sought the good of his subjects or been loved by them. Behold especially the conduct of my grandsires ever engaged in great achievements. How did my father, blessed with many virtues, meet with his death?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -480,6 +557,11 @@ _जनमेजयने पूछा—_ मन्त्रियो! हम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Describe everything to me as it happened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -511,6 +593,13 @@ _जनमेजयने पूछा—_ मन्त्रियो! हम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am desirous of hearing it from you!'
+
+"Sauti continued, 'Thus directed by the monarch, those councillors, ever solicitous of the good of the king, told him everything exactly as it had occurred.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संचोदिता राज्ञा मन्त्रिणस्ते नराधिपम्।  
@@ -540,6 +629,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'And the councillors said, 'O king, that father of thine, that protector of the whole earth, that foremost of all persons obedient to the scriptures, became addicted to the sports of the field, even as Pandu of mighty arms, that foremost of all bearers of the bow in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा पृथिवीपालः सर्वशस्त्रभृतां वरः।  
@@ -568,6 +662,11 @@ _मन्त्री बोले—_ राजन्! समस्त शस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He made over to us all the affairs of state from the most trivial to the most important. One day, going into the forest, he pierced a deer with an arrow. And having pierced it he followed it quickly on foot into the deep woods, armed with sword and quiver.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +720,11 @@ _मन्त्री बोले—_ राजन्! समस्त शस�
 
 वयस्थो वृद्धः ॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स मुनिः पृच्छतोऽपि सन् इत्यत्र पृच्छतोऽपि राज्ञः सन्वृत्तमः स मुनिः किञ्चिन्नोवाच ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -630,6 +734,11 @@ _मन्त्री बोले—_ राजन्! समस्त शस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He could not, however, come upon the lost deer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +760,11 @@ _मन्त्री बोले—_ राजन्! समस्त शस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sixty years of age and decrepit, he was soon fatigued and became hungry. He then saw in the deep woods a high-souled Rishi. The Rishi was then observing the vow of silence. The king asked him about the deer, but, though asked, he made no reply. At last the king, already tired with exertion and hunger, suddenly became angry with that Rishi sitting motionless like a piece of wood in observance of his vow of silence. Indeed, the king knew not that he was a Muni observing the vow of silence. Swayed by anger, thy father insulted him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न बुबोध च तं राजा मौनव्रतधरं मुनिम्।  
@@ -671,6 +785,11 @@ _मन्त्री बोले—_ राजन्! समस्त शस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O excellent one of the Bharata race, the king, thy father taking up from the ground with the end of his bow a dead snake placed it on the shoulders of that Muni of pure soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृतं सर्पं धनुष्कोट्या समुत्क्षिप्य धरातलात्।  
@@ -690,6 +809,11 @@ _मन्त्री बोले—_ राजन्! समस्त शस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the Muni spake not a word good or bad and was without anger. He continued in the same posture, bearing the dead snake.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

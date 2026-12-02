@@ -66,6 +66,13 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+
+"The Gandharva continued, 'Beholding his asylum bereft of his children, the Muni afflicted with great grief left it again. And in course of his wandering he saw, O Partha, a river swollen with the waters of the rainy season, sweeping away numberless trees and plants that had grown on its margin. Beholding this, O thou of Kuru's race, the distressed Muni thinking that he would certainly be drowned if he fell into the waters of that river, he tied himself strongly with several cords and flung himself, under the influence of grief, into the current of that mighty stream.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽपश्यत् सरितं पूर्णां प्रावृट्काले नवाम्भसा।  
@@ -106,6 +113,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O slayer of foes, that stream soon cut those cords and cast the Rishi ashore. And the Rishi rose from the bank, freed from the cords with which he had tied himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पाशैस्तदाऽऽत्मानं गाढं बद्ध्वा महामुनिः।  
@@ -125,6 +137,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And because his cords were thus broken off by the violence of the current, the Rishi called the stream by the name of Vipasa (the cord-breaker).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +189,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For his grief the Muni could not, from that time, stay in one place; he began to wander over mountains and along rivers and lakes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोकबुद्धिं तदा चक्रे न चैकत्र व्यतिष्ठत।  
@@ -211,6 +233,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding once again a river named Haimavati (flowing from Himavat) of terrible aspect and full of fierce crocodiles and other (aquatic) monsters, the Rishi threw himself into it, but the river mistaking the Brahmana for a mass of (unquenchable) fire, immediately flew in a hundred different directions, and hath been known ever since by the name of the Satadru (the river of a hundred courses).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +285,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing himself on the dry land even there he exclaimed, 'O, I cannot die by my own hands!' Saying this, the Rishi once more bent his steps towards his asylum. Crossing numberless mountains and countries, as he was about to re-enter his asylum, he was followed by his daughter-in-law named Adrisyanti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा विविधाञ्छैलान्‌ देशान् बहुविधांस्तथा।  
@@ -289,6 +321,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As she neared him, he heard the sound from behind of a very intelligent recitation of the Vedas with the six graces of elocution. Hearing that sound, the Rishi asked, 'Who is it that followeth me?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शुश्राव संगत्या वेदाध्ययननिःस्वनम्।  
@@ -315,6 +352,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His daughter-in-law then answered, 'I am Adrisyanti, the wife of Saktri. I am helpless, though devoted to asceticism.' Hearing her, Vasishtha said, 'O daughter, whose is this voice that I heard, repeating the Vedas along with the Angas like unto the voice of Saktri reciting the Vedas with the Angas?' Adrisyanti answered, 'I bear in my womb a child by thy son Saktri.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +391,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He hath been here full twelve years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रि कस्यैष साङ्गस्य वेदस्याध्ययनस्वनः।  
@@ -373,6 +420,11 @@ _वसिष्ठजीने पूछा—_ बेटी! पहले श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The voice thou hearest is that of the Muni, who is reciting the Vedas.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +451,11 @@ _अदृश्यन्ती बोली—_ भगवन्! यह मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Gandharva continued, 'Thus addressed by her the illustrious Vasishtha became exceedingly glad. And saying, 'O, there is a child (of my race)!'--he refrained, O Partha, from self-destruction. The sinless one accompanied by his daughter-in-law, then returned to his asylum.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तया हृष्टो वसिष्ठः श्रेष्ठभागृषिः।  
@@ -418,6 +475,11 @@ _गन्धर्व कहता है—_ अर्जुन! अदृश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Rishi saw one day in the solitary woods (the Rakshasa) Kalmashapada.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +501,11 @@ _गन्धर्व कहता है—_ अर्जुन! अदृश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king, O Bharata, possessed by fierce Rakshasa, as he saw the Rishi, became filled with wrath and rose up, desiring to devour him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु दृष्ट्वैव तं राजा क्रुद्ध उत्थाय भारत।  
@@ -458,6 +525,11 @@ _गन्धर्व कहता है—_ अर्जुन! अदृश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Adrisyanti beholding before her that the Rakshasa of cruel deeds, addressed Vasishtha in these words, full of anxiety and fear, 'O illustrious one, the cruel Rakshasa, like unto Death himself armed with (his) fierce club, cometh towards us with a wooden club in hand!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +571,11 @@ _गन्धर्व कहता है—_ अर्जुन! अदृश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is none else on earth, except thee, O illustrious one, and, O foremost of all that are conversant with the Vedas to restrain him today.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं निवारयितुं शक्तो नान्योऽस्ति भुवि कश्चन।  
@@ -518,6 +595,11 @@ _गन्धर्व कहता है—_ अर्जुन! अदृश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Protect me, O illustrious one, from this cruel wretch of terrible mien.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +626,11 @@ _गन्धर्व कहता है—_ अर्जुन! अदृश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surely, the Rakshasa cometh hither to devour us' Vasishtha, hearing this, said, 'Fear not, O daughter, there is no need of any fear from any Rakshasa. This one is no Rakshasa from whom thou apprehendest such imminent danger.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा भैः पुत्रि न भेतव्यं राक्षसात् तु कथंचन।  
@@ -569,6 +656,11 @@ _वसिष्ठजीने कहा—_ बेटी! भयभीत न 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is king Kalmashapada endued with great energy and celebrated on earth. That terrible man dwelleth in these woods.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा कल्माषपादोऽयं वीर्यवान् प्रथितो भुवि।  
@@ -593,6 +685,11 @@ _वसिष्ठजीने कहा—_ बेटी! भयभीत न 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Gandharva continued, 'Beholding him advancing, the illustrious Rishi Vasishtha, endued with great energy, restrained him, O Bharata, by uttering the sound Hum. Sprinkling him again with water sanctified with incantations the Rishi freed the monarch from that terrible curse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +736,11 @@ _गन्धर्व कहता है—_ भारत! उस राक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For twelve years the monarch had been overwhelmed by the energy of Vasishtha's son like Surya seized by the planet (Rahu) during the season of an eclipse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि द्वादश वर्षाणि वासिष्ठस्यैव तेजसा।  
@@ -663,6 +765,11 @@ _गन्धर्व कहता है—_ भारत! उस राक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Freed from the Rakshasa the monarch illumined that large forest by his splendour like the sun illumining the evening clouds. Recovering his power of reason, the king saluted that best of Rishis with joined palms and said, 'O illustrious one, I am the son of Sudasa and thy disciple, O best of Munis! O, tell me what is thy pleasure and what I am to do.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +797,11 @@ _गन्धर्व कहता है—_ भारत! उस राक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vasishtha replied, saying, 'My desire hath already been accomplished. Return now to thy kingdom and rule thy subjects. And, O chief of men, never insult Brahmanas any more.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिलभ्य ततः संज्ञामभिवाद्य कृताञ्जलिः।  
@@ -709,6 +821,11 @@ _गन्धर्व कहता है—_ भारत! उस राक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The monarch replied, 'O illustrious one, I shall never more insult superior Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -765,6 +882,11 @@ _वसिष्ठजीने कहा—_ नरेन्द्र! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In obedience to thy command I shall always worship Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नावमंस्ये महाभाग कदाचिद् ब्राह्मणानहम्।  
@@ -792,6 +914,11 @@ _राजा बोले—_ महाभाग! मैं कभी ब्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O best of Brahmanas, I desire to obtain from thee that by which, O foremost of all that are conversant with the Vedas, I may be freed from the debt I owe to the race of Ikshvaku!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इक्ष्वाकूणां च येनाहमनृणः स्यां द्विजोत्तम।  
@@ -811,6 +938,11 @@ _राजा बोले—_ महाभाग! मैं कभी ब्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of men, it behoveth thee to grant me, for the perpetuation of Ikshvaku's race, a desirable son possessing beauty and accomplishments and good behaviour.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -843,6 +975,11 @@ _राजा बोले—_ महाभाग! मैं कभी ब्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Gandharva continued, 'Thus addressed, Vasishtha, that best of Brahmanas devoted to truth replied unto that mighty bowman of a monarch, saying, 'I will give you.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददानीत्येव तं तत्र राजानं प्रत्युवाच ह।  
@@ -863,6 +1000,11 @@ _गन्धर्व कहता है—_ कुन्तीनन्दन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After some time, O prince of men, Vasishtha, accompanied by the monarch, went to the latter's capital known all over the earth by the name of Ayodhya. The citizens in great joy came out to receive the sinless and illustrious one, like the dwellers in heaven coming out to receive their chief. The monarch, accompanied by Vasishtha, re-entered his auspicious capital after a long time. The citizens of Ayodhya beheld their king accompanied by his priest, as if he were the rising sun. The monarch who was superior to everyone in beauty filled by his splendour the whole town of Ayodhya, like the autumnal moon filling by his splendour the whole firmament. And the excellent city itself, in consequence of its streets having been watered and swept, and of the rows of banners and pendants beautifying it all around, gladdened the monarch's heart. And, O prince of Kuru's race, the city filled as it was with joyous and healthy souls, in consequence of his presence, looked gay like Amaravati with the presence of the chief of the celestials. After the royal sage had entered his capital, the queen, at the king's command, approached Vasishtha. The great Rishi, making a covenant with her, united himself with her according to the high ordinance. And after a little while, when the queen conceived, that best of Rishis, receiving the reverential salutations of the king, went back to his asylum. The queen bore the embryo in her womb for a long time. When she saw that she did not bring forth anything, she tore open her womb by a piece of stone. It was then that at the twelfth year (of the conception) was born Asmaka, that bull amongst men, that royal sage who founded (the city of) Paudanya.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रतिययौ काले वसिष्ठः सह तेन वै।  
@@ -882,6 +1024,11 @@ _गन्धर्व कहता है—_ कुन्तीनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -904,6 +1051,13 @@ _गन्धर्व कहता है—_ कुन्तीनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Gandharva continued, 'Then, O Partha, Adrisyanti, who had been residing in Vasishtha's asylum, brought forth (when the time came) a son who was the perpetuator of Saktri's race and who was a second Saktri in everything. O foremost of Bharatas, that best of Munis, the illustrious Vasishtha himself performed the usual after-birth ceremonies of his grandson. And, because the Rishi Vasishtha had resolved on self-destruction but had abstained therefrom as soon as he knew of the existence of that child, that child, when born, was called Parasara (the vivifier of the dead). The virtuous Parasara, from the day of his birth, knew Vasishtha for his father and behaved towards the Muni as such. One day, O son of Kunti, the child addressed Vasishtha, that first of Brahmana sages, as father, in the presence of his mother Adrisyanti. Adrisyanti, hearing the very intelligible sound father sweetly uttered by her son, addressed him with tearful eyes and said, 'O child, do not address this thy grandfather as father? Thy father, O son, has been devoured by a Rakshasa in a different forest. O innocent one, he is not thy father whom thou regardest so. The revered one is the father of that celebrated father of thine.' Thus addressed by his mother that best of Rishis of truthful speech, gave way to sorrow, but soon fired up and resolved to destroy the whole creation. Then that illustrious and great ascetic Vasishtha, that foremost of all persons conversant with Brahma, that son of Mitravaruna, that Rishi acquainted with positive truth, addressed his grandson who had set his heart upon the destruction of the world. Hear, O Arjuna, the arguments by which Vasishtha succeeded in driving out that resolution from his grandson's mind.'
+
+"The Gandharva continued, 'Then Vasishtha said, 'There was a celebrated king of the name of Kritavirya. That bull among the kings of the earth was the disciple of the Veda-knowing Bhrigus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -953,6 +1107,11 @@ _गन्धर्व कहता है—_ कुन्तीनन्दन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king, O child, after performing the Soma sacrifice, gratified the Brahmanas with great presents of rice and wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संसिक्तमृष्टपन्थानं पताकाध्वजशोभितम् ।  
@@ -983,6 +1142,11 @@ _गन्धर्व कहता है—_ कुन्तीनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After that monarch had ascended to heaven, an occasion came when his descendants were in want of wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1055,6 +1219,11 @@ _गन्धर्व कहता है—_ कुन्तीनन्दन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And knowing that the Bhrigus were rich, those princes went unto those best of Brahmanas, in the guise of beggars. Some amongst the Bhrigus, to protect their wealth, buried it under earth; and some from fear of the Kshatriyas, began to give away their wealth unto (other) Brahmanas; while some amongst them duly gave unto the Kshatriyas whatever they wanted. It happened, however, that some Kshatriyas, in digging as they pleased at the house of particular Bhargava, came upon a large treasure. And the treasure was seen by all those bulls among Kshatriyas who had been there. Enraged at what they regarded as the deceitful behaviour of the Bhrigus, the Kshatriyas insulted the Brahmanas, though the latter asked for mercy. And those mighty bowmen began to slaughter the Bhrigus with their sharp arrows. And the Kshatriyas wandered over the earth, slaughtering even the embryos that were in the wombs of the women of the Bhrigu race. And while the Bhrigu race was thus being exterminated, the women of that tribe fled from fear to the inaccessible mountains of Himavat. And one amongst these women, of tapering thighs, desiring to perpetuate her husband's race, held in one of her thighs an embryo endued with great energy. A certain Brahmana woman, however, who came to know this fact, went from fear unto the Kshatriyas and reported the matter unto them. And the Kshatriyas then went to destroy that embryo. Arrived at the place, they beheld the would-be mother blazing with inborn energy, and the child that was in her thigh came out tearing up the thigh and dazzling the eyes of those Kshatriyas like the midday sun. Thus deprived of their eyes, the Kshatriyas began to wander over those inaccessible mountains. And distressed at the loss of sight, the princes were afflicted with woe, and desirous of regaining the use of their eyes they resolved to seek the protection of that faultless woman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्यां समुत्पन्ने गर्भे स मुनिसत्तमः।  
@@ -1094,6 +1263,11 @@ _गन्धर्व कहता है—_ कुन्तीनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those Kshatriyas, afflicted with sorrow, and from loss of sight like unto a fire that hath gone out, addressed with anxious hearts that illustrious lady, saying, 'By thy grace. O lady, we wish to be restored to sight. We shall then return to our homes all together and abstain for ever from our sinful practice. O handsome one, it behoveth thee with thy child to show us mercy. It behoveth thee to favour these kings by granting them their eye-sight.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

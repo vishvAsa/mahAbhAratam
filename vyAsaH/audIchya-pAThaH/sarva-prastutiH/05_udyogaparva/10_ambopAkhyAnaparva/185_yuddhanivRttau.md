@@ -29,6 +29,11 @@ title_full = "185 देवताओंके मना करनेसे भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'When I had formed this resolution, O king, a din of tumultuous voices arose in the sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हलहलाशब्दो दिवि राजन् महानभूत्।  
@@ -61,6 +66,11 @@ _भीष्मजी कहते हैं—_ राजन्! कौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it said,--O son of Kuru's race, do not let off the Praswapa weapon!--Notwithstanding this, I still aimed that weapon at Bhrigu's descendant. When I had aimed it, Narada addressed me, saying, 'Yonder, O Kauravya, stay the gods in the sky! Even they are forbidding thee today!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयुञ्जमेव चैवाहं तदस्त्रं भृगुनन्दने।  
@@ -81,6 +91,11 @@ _भीष्मजी कहते हैं—_ राजन्! कौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not aim the Praswapa weapon! Rama is an ascetic possessed of Brahma merit, and he is, again, thy preceptor!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते वियति कौरव्य दिवि देवगणाः स्थिताः।  
@@ -100,6 +115,11 @@ _भीष्मजी कहते हैं—_ राजन्! कौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Never, Kauravya, humiliate him.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +161,11 @@ _भीष्मजी कहते हैं—_ राजन्! कौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While Narada was telling me this, I beheld those eight utterers of Brahma stationed in the sky. Smilingly, O king, they said unto me slowly,--O chief of the Bharatas, do even what Narada sayeth. Even that, O best of Bharata's race, is highly beneficial to the world!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाऽऽह भरतश्रेष्ठ नारदस्तत् तथा कुरु।  
@@ -160,6 +185,11 @@ _भीष्मजी कहते हैं—_ राजन्! कौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I then withdrew that great weapon called Praswapa and invoked according to the ordinance the weapon called Brahma in the combat. Beholding the Praswapa weapon withdrawn, O lion among kings, Rama was in great huff, and suddenly exclaimed, 'Wretch that I am, I am vanquished, O Bhishma!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +253,11 @@ _भीष्मजी कहते हैं—_ राजन्! कौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Jamadagni's son behold before him his venerable father and his father's fathers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपश्यत् पितरं जामदग्न्यः  
@@ -249,6 +284,11 @@ _भीष्मजी कहते हैं—_ राजन्! कौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They stood surrounding him there, and addressed him in these words of consolation, 'O sire, never display such 'rashness again, the rashness, viz., of engaging in battle with Bhishma, or especially with any Kshatriya, O descendant of Bhrigu's race, to fight is the duty of a Kshatriya! Study (of the Vedas) and practice of vows are the highest wealth of Brahmanas! For some reason, before 'this, thou hadst been ordered by us to take up weapons. Thou hadst then perpetrated that terrible and unbecoming feat. Let this battle with Bhishma be thy very last, for enough of it thou hadst already. O thou of mighty arms, leave the combat. Blessed be thou, let this be the very last instance of thy taking up the bow!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +375,11 @@ _पितरोंने कहा—_ तात! फिर कभी किस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O invincible one, throw thy bow aside, and practice ascetic austerities, O thou of Bhrigu's race! Behold, Bhishma, the son of Santanu, is forbidden by all the gods! They are endeavouring to pacify him, repeatedly saying,--Desist from this battle! Do not light with Rama who is thy preceptor. It is not proper for thee, O perpetuator of Kuru's race, to vanquish Rama in battle! O son of Ganga, show this Brahmana every honour on the field of battle! As regards thee, we are thy superiors and therefore forbid thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्याप्तमेतद् भद्रं ते तव कार्मुकधारणम्।  
@@ -375,6 +420,11 @@ _पितरोंने कहा—_ तात! फिर कभी किस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhishma is one of the foremost of Vasus! O son, it is fortunate, that thou art still alive!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं तु गुरवस्तुभ्यं तस्मात् त्वां वारयामहे ॥ १७ ॥  
@@ -400,6 +450,11 @@ _पितरोंने कहा—_ तात! फिर कभी किस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Santanu's son by Ganga--a celebrated Vasu as he is,--how can he be defeated by thee? Desist, therefore, O Bhargava!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +483,13 @@ _पितरोंने कहा—_ तात! फिर कभी किस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That foremost of the Pandavas, Arjuna, the mighty son of Indra, hath been ordained by the Self-create to be the slayer of Bhishma!'
+
+"Bhishma continued, 'Thus addressed by his own ancestors, Rama answered them, saying, 'I cannot give up the combat. Even this is the solemn vow I have made. Before this, I never left the field, giving up battle! Ye grandsires, if you please, cause Ganga's son to desist from the fight!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +548,11 @@ _भीष्मजी कहते हैं—_ राजन्! पितर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards myself, I can, by no means, desist from the combat!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न निवर्तितपूर्वश्च कदाचिद् रणमूर्धनि।  
@@ -513,6 +580,11 @@ _भीष्मजी कहते हैं—_ राजन्! पितर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of his, O king, those ascetics with Richika at their head, coming to me with Narada in their company, told me, 'O sire, desist from battle! Honour that foremost of Brahmanas!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +617,11 @@ _भीष्मजी कहते हैं—_ राजन्! पितर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For the sake of Kshatriya morality, I replied unto them, saying. Even this is the vow I have taken in this world, viz., that I would never desist from battle turning my back, or suffer my back to be wounded with arrows! I cannot, from temptation or distress, or fear, or for the sake of wealth, abandon my eternal duty! Even this is my fixed resolution!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +657,11 @@ _भीष्मजी कहते हैं—_ राजन्! पितर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then all those ascetics with Narada at their head, O king, and my mother Bhagirathi, occupied the field of battle (before me). I, however, stayed quietly with arrows and bow as before, resolved to fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते मुनयः सर्वे नारदप्रमुखा नृप ॥ २७ ॥  
@@ -612,6 +694,11 @@ _भीष्मजी कहते हैं—_ राजन्! पितर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They then once more turned towards Rama and addressed him, saying. 'The hearts of Brahmanas are made of butter. Be pacified, therefore, O son of Bhrigu's race! O Rama, O Rama, desist from this battle, O best of Brahmanas! Bhishma is incapable of being slain by thee, as indeed, thou, O Bhargava, art incapable of being slain by him!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +733,11 @@ _भीष्मजी कहते हैं—_ राजन्! पितर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying these words while they stood obstructing the field, the Pitris caused that descendant of Bhrigu's race to place aside his weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -698,6 +790,11 @@ _भीष्मजी कहते हैं—_ राजन्! पितर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Just at this time I once more beheld those eight utterers of Brahma, blazing with effulgence and resembling bright stars risen on the firmament. Stationed for battle as I was, they said these words unto me with great affection, 'O thou of mighty arms, go unto Rama who is thy preceptor!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते मां सप्रणयं वाक्यमब्रुवन् समरे स्थितम्।  
@@ -744,6 +841,11 @@ _भीष्मजी कहते हैं—_ राजन्! पितर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do what is beneficial to all the worlds. Beholding then that Rama had desisted owing to the words of his well-wishers, I also, for the good of the worlds, accepted the words of my well-wishers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं राममासाद्य ववन्दे भृशविक्षतः।  
@@ -764,6 +866,11 @@ _भीष्मजी कहते हैं—_ राजन्! पितर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though mangled exceedingly, I still approached Rama and worshipped him. The great ascetic Rama then, smilingly, and with great affection, said unto me, 'There is no Kshatriya equal to thee on the earth! Go now, O Bhishma, for in this combat thou hast pleased me highly'!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्समो नास्ति लोकेऽस्मिन् क्षत्रियः पृथिवीचरः।  
@@ -783,6 +890,11 @@ _भीष्मजी कहते हैं—_ राजन्! पितर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Summoning then in my presence that maiden (the daughter of Kasi), Bhargava sorrowfully said unto her these words in the midst of all those high-souled persons.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

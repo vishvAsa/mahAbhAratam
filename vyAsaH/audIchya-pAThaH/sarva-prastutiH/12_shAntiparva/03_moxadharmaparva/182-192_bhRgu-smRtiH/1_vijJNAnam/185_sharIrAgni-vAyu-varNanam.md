@@ -36,6 +36,13 @@ Bharadvāja asked:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bharadwaja said, 'How does bodily fire or heat, entering the body, reside there? How also does the wind, obtaining space for itself, cause the body to move and exert itself?'
+
+"Bhrigu said, 'I shall, O regenerate one, speak to thee of the course in which the wind moves, and how, O sinless one, that mighty element causes the bodies of living creatures to move and exert themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवं धातुमासाद्य शारीरोऽग्निः कथं प्रभो।  
@@ -110,6 +117,11 @@ I shall, O sage, speak to you of the path by which  the gaseous element moves, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Heat resides within the head (brain) and protects the body (from perishing). The wind or breath called Prana, residing within the head and the heat that is there, cause all kinds of exertion. That Prana is the living creature, the universal soul, the eternal Being, and the Mind, Intellect, and Consciousness of all living creatures, as also all the objects of the senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रितो मूर्धानमात्मा +++(पाठभेदः - अग्निः)+++ तु शरीरं परिपालयन्।  
@@ -181,6 +193,11 @@ That is mark of life, the core of all life forms also known as the eternal puru�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus the living creature is, in every respect, caused by Prana to move about and exert. Them in consequence of the other breath called Samana, every one of the senses is made to act as it does.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं त्विह स सर्वत्र प्राणेन परिचाल्यते।  
@@ -212,6 +229,11 @@ Thus the organism is, in every respect, controlled by the metabolic activities. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The breath called Apana, having recourse to the heat that is in the urethra and the abdominal intestines, moves, engaged in carrying out urine and faeces.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +267,11 @@ The metabolic process Apāna, depending on the metabolic energy that is in the u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That single breath which operates in these three, is called Udana by those that are conversant with science.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयत्ने कर्मणि बले य एकस्त्रिषु वर्तते।  
@@ -276,6 +303,11 @@ That unifying metabolic process, which operates in these three, is called Udāna
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That breath which operates, residing in all the joints of men's bodies, is called Vyana. There is heat in the bodies of living creatures which is circulated all over the system by the breath Samana. Residing thus in the body, that breath operates upon the different kinds of watery and other elementary substances and all bad humours. That heat, residing between Apana and Prana, in the region of the navel, operates, with the aid of those two breaths, in digesting all food that is taken by a living creature. There is a duct beginning from the mouth down to the anal canal. Its extremity is called the anus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +368,11 @@ The metabolic energy in the bodies of organisms is circulated all over by Samān
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From this main duct numerous subsidiary ones branch out in the bodies of all living creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपानप्राणयोर्मध्ये प्राणापानसमाहितः ।  
@@ -369,6 +406,11 @@ with the aid of those two processes, causes digestion.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of the rush of the several breaths named above (through these ducts), those breaths mingle together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्यं हि पायुपर्यन्तमन्ते स्याद् गुदसंज्ञितम्।  
@@ -400,6 +442,11 @@ There is a tube from the mouth down to the anus, with the colon at its extremity
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The heat (that dwells in Prana) is called Ushman. It is this heat that causes digestion in all creatures possessed of bodies. The breath called Prana, the bearer of a current of heat, descends (from the head) downwards to the extremity of the anal canal and thence is sent upwards once more.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +487,11 @@ One such is the metabolic process called Uṣmān, the energy that causes digest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Coming back to its seat in the head, it once more sends down the heat it bears. Below the navel is the region of digested matter. Above it is that for the food which is taken.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निवेगवहः प्राणो गुदान्ते प्रतिहन्यते।  
@@ -477,6 +529,11 @@ The metabolic process bearing the swift energy, descends to the extremity of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the navel are all the forces of life that sustain the body. Urged by the ten kinds of breaths having Prana for their first, the ducts (already mentioned), branching out from the heart, convey the liquid juices that food yields, upwards, downwards, and in transverse directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +607,11 @@ Impelled by the ten metabolic process, the [ducts], branching out from the heart
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The main duct leading from the mouth to the anus is the path by which yogins, vanquishers of fatigue, of perfect equanimity in joy and sorrow, and possessed of great patience, succeed in attaining to Brahma by holding the soul within the brain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष मार्गोऽथ योगानां येन गच्छन्ति तत्पदम्।  
@@ -587,6 +649,19 @@ Through this duct the Yogīs, vanquishers of fatigue, undisturbed and intelligen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even thus is heat panted in the breaths called Prana and Apana and others, of all embodied creatures. That heat is always burning there like a fire placed in any (visible) vessel.' [^g12_12_185_2_n1] [^g12_12_185_2_n2] [^g12_12_185_2_n3] [^g12_12_185_2_n4]
+
+[^g12_12_185_2_n1]: Both the Bengal and the Bombay texts read bhutani. The correct reading, however, appears to be bhutanam.
+
+[^g12_12_185_2_n2]: The word for duct is Srotas. It may also be rendered 'channel.' Very like the principal artery or aorta.
+
+[^g12_12_185_2_n3]: Notwithstanding much that is crude anatomy and crude physiology in these sections, it is evident, however, that certain glimpses of truth were perceived by the Rishis of ancient times. Verse 15 shows that the great discovery of Harvey in modern times was known in ancient India.
+
+[^g12_12_185_2_n4]: In works on yoga it is laid down that the main duct should be brought under the control of the will. The soul may then, by an act of volition, be withdrawn from the whole physical system into the convolutions of the brain in the head. The brain, in the language of yogins, is a lot us of a thousand leaves. If the soul be withdrawn into it, the living creature will then be liberated from the necessity of food and sleep, etc., and will live on from age to age, absorbed in contemplation of divinity and in perfect beatitude.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

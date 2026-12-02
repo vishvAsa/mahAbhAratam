@@ -29,6 +29,11 @@ title_full = "102 सुरभि और उसकी संतानोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'The region where we now are is called Rasatala and is the seventh stratum below the Earth. Here dwelleth Surabhi, the mother of all kine, she, who was born of the Amrita. She always yieldeth milk which is the essence of all the best things of the earth, and which, excellent as it is, and of one taste, springeth from the essence of the six different kinds of tastes (that are talked of). The faultless Surabhi herself sprang in days of old from the mouth of the Grandsire, gratified with drinking the Amrita and vomiting the best things.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं रसातलं नाम सप्तमं पृथिवीतलम्।  
@@ -73,6 +78,11 @@ _नारदजी बोले—_ मातले! यह पृथ्वी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A single jet only of her milk, falling on the earth, created what is known as the sacred and the excellent "Milky Ocean."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +129,11 @@ _नारदजी बोले—_ मातले! यह पृथ्वी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The verge of that ocean all round is always covered with white foam resembling a belt of flowers. Those best of ascetics that are known by the name of the Foam-drinkers dwell around this ocean, subsisting on that foam only.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्पितस्येव फेनेन पर्यन्तमनुवेष्टितम् ।  
@@ -144,6 +159,11 @@ _नारदजी बोले—_ मातले! यह पृथ्वी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are called Foam-drinkers because they live, O Matali, on nothing else save that foam. Engaged in the practice of the severest of austerities, the very gods are known to fear them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फेनपा नाम ते ख्याताः फेनाहाराश्च मातले।  
@@ -168,6 +188,11 @@ _नारदजी बोले—_ मातले! यह पृथ्वी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From her are born four other kine, O Matali, supporting the four quarters and therefore, are they called the supporters of the quarters (Dikpali).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +220,11 @@ _नारदजी बोले—_ मातले! यह पृथ्वी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Born of Surabhi herself, she who supporteth the eastern quarter is called Surupa. She, who supporteth the southern quarter is called Hansika.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वां दिशं धारयते सुरूपा नाम सौरभी।  
@@ -214,6 +244,11 @@ _नारदजी बोले—_ मातले! यह पृथ्वी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That illustrious cow, O Matali, of universal form, who supporteth the western quarter ruled by Varuna is known by the name of Subhadra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +275,11 @@ _नारदजी बोले—_ मातले! यह पृथ्वी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The northern quarter comprising the region of virtue, and called after Kuvera the Lord of treasures, is supported by the cow named Sarva-kamadugha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +308,11 @@ _नारदजी बोले—_ मातले! यह पृथ्वी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods, uniting with the Asuras, and making the Mandara mountain their pole, churned the waters of the ocean and obtained the wine called Varuni, and (the Goddess of Prosperity and Grace called) Lakshmi, and Amrita, and that prince of steeds called Uchchhaisrava, and that best of gems called Kaustubha. Those waters, O Matali, that yielded these precious things had all been mixed with the milk of these tour cows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसां तु पयसा मिश्रं पयो निर्मथ्य सागरे।  
@@ -295,6 +340,11 @@ _नारदजी बोले—_ मातले! यह पृथ्वी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards Surabhi, the milk she yielded becometh Swaha unto those that live on Swaha, Swadha unto those that live on Swadha, and Amrita unto those that live on Amrita.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुधाहारेषु च सुधां स्वधाभोजिषु च स्वधाम्।  
@@ -320,6 +370,11 @@ _नारदजी बोले—_ मातले! यह पृथ्वी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The couplet that was sung by the dwellers of Rasatala in day of old, is still heard to be recited in the world by the persons of learning.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र गाथा पुरा गीता रसातलनिवासिभिः।  
@@ -339,6 +394,11 @@ _नारदजी बोले—_ मातले! यह पृथ्वी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That couplet is this,--Neither in the region of the Nagas, nor in Swarga, nor in Vimana, nor in Tripishtapa is residence so happy as in Rasatala!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -41,6 +41,11 @@ title = "20 ये तु"
 12.20 But those who follow Bhakti Yoga - 'which is a nectar of virtuous duty,' i.e., which is at once virtuous duty and nectar, and which even as a menas, is eal to its end in conferring bliss on those who follow is as stated above, i.e., in the manner taught in the stanza beginning with
 'Those who, focusing their minds on Me' (12.2) - such devotees are exceedingly dear to Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Whoso, in fervid faith, with Me as Hope, devote themselves to this Holy Blissful Way, as set forth (above) are Bhaktas exceedingly dear to Me.’
+</details>
 </details>
 
 </div>
@@ -194,6 +199,7 @@ meaning of that sentence, which is the means to Liberation.\]
 येनातस्तं काशिराजं भजेऽहम्। ,
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 य इति। ये तु श्रद्दधाना मत्परमाश्च सन्त इदं यथोक्तं धर्म्यामृतं पर्युपासते ते भक्ता मे अतीव प्रियाः। धर्म्यं धर्मान्निवृत्ति- लक्षणादनपेतं धर्म्यम्। अमृतशब्दोऽत्रोपचारादमृतहेतुपर इत्याह— अमृतत्वहेतुत्वादिति। अमृतत्वं मोक्षः, अमृतं शाश्वतं सुखात्मकं वा ब्रह्म, तद्भावोऽमृतत्वमिति व्युत्पत्तेः। ब्रह्मभावो हि मोक्षः। यथोक्तं पूर्वोक्तमित्यर्थः। [^१_५८६]योग्यमुक्तमिति वा। केनोक्तम्? अत आह— अद्वेष्टेति। भक्ताः इत्यस्यार्थमाह— भक्तिमास्थिता इति। केयं भक्तिः? अत आह— परमार्थज्ञानलक्षणामिति। इयमेवोत्तमेत्याह— उत्तमामिति। ननु विश्वरूपोपासनात्मिका भक्तिरेवेह गृह्यताम्? अत आह— प्रियो हीति। यज्ज्ञानिनः प्रियत्वं संक्षेपतः प्रागुक्तं तदेवेह विस्तरेणोच्यत इति नात्र भक्तानामवकाश इति भावः। फलितार्थमाह— यस्मादित्यादिना। विष्णोः परं धाम जिगमिषुणा मुमुक्षुणा इत्यन्वयः। यो हि विष्णोः प्रियः स एव विष्णोः परं धाम प्रपद्येत, न त्वन्यः। न ह्यप्रियस्य कोऽपि स्वकं धाम दिशेदिति भावः। 
@@ -222,6 +228,29 @@ meaning of that sentence, which is the means to Liberation.\]
 
 [[५८७]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+They, verily, who follow this immortal Law described above, endued with faith, looking up to Me as the Supreme, and devoted, they are exceedingly dear to Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे भक्तियोगो नाम द्वादशोऽध्यायः ।  
+ये त्विति । तुशब्दः सिद्धेभ्यः साधकानां व्यावृत्यर्थः । ये तु अद्वावापत्तिमेव प्रार्थयमानाः सुखसाधनं सिद्धं सर्वं संन्यस्य श्रवणादिना संपन्नज्ञानवन्तो यतयः श्रद्दधाना इदं मुक्तेः परमसाधनमवश्यमनुष्ठेयमिति विश्वासवन्तः सन्तो मत्परमाः अहं निर्विशेषं परं ब्रह्मैव परमं निरतिशयस्थानं प्राप्तव्यमिति येषां ते मत्परमा मय्येव परमार्थत्वबुद्धयो भूत्वा, यद्वा अहमेव परमो निरतिशयैश्वर्यसंपन्नो विश्वाधिकोऽनुल्लङ्घ्याज्ञ ईश्वर इति धीर्येषां ते मत्परमा मयि परमेश्वरत्वबुद्ध्या मदाज्ञावशवर्तिनो भूत्वा यथोक्तं ‘अद्वेष्टा सर्वभूतानाम्’ इत्यादिना मया प्रतिपादितं धर्म्यामृतं यतीनां स्वधर्मत्वेन प्रयत्नादनुष्ठेयत्वाद्धर्म्यम् । यद्वा मुमुक्षुत्वधर्मेण प्राप्यं धर्म्यं अमृतस्य मोक्षस्य नियतसाधनत्वादमृतमिदमद्वेष्टृत्वादिसाधनजातं पर्युपासते नित्यं समनुतिष्ठन्ति ते मद्भक्ता मद्भावनानिष्ठा मे ममेश्वरस्यातीवात्यन्तं प्रियाः परप्रेमाश्रया भवन्ति । लोके सर्वेषां यथोक्तकारिणस्त्वत्यन्तप्रियाः सन्तो दृष्टास्तद्वद्यथोक्तकारिणो ये तु यतयो भवन्ति ते ममात्यन्तप्रिया इति स्तोक्ते मोक्षसाधने तेषां प्रवृत्तिसिद्धय इयं स्तुतिः ततः परमेश्वरस्यातिप्रियत्वसिद्धये भवबन्धविमुक्तये च यथोक्तमिदं धर्म्यामृतं यतिभिः कृतश्रवणैर्मोक्षककामैः प्रयत्नेनानुष्ठातव्यमिति सिद्धम् ।  
+इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमदानन्दात्मसरस्वतीशिष्यश्रीशंकरानन्दसरस्वतीकृतौ गीतातत्त्वबोधिन्यां द्वादशोऽध्यायः ।  
+त्रयोदशोऽध्यायः ।  
+मुमुक्षूणां सत्त्वशुद्ध्यर्थमीश्वरोपास्तिरवश्यं कर्तव्येति तेषां मन्दातिमन्दात्यन्तमन्दप्रज्ञावतामुपासनाभेदं चोपास्या परिशुद्धात्मनामक्षरोपास्तिर्विदेहमुक्त्यै कर्तव्येति सूचयितुं श्रवणादेरुत्तरोत्तरस्योत्कृष्टत्वं च प्रतिपाद्य ब्रह्मात्मैकत्वविज्ञानेनानात्मबन्धनिर्मुक्तानां जीवन्मुक्तानां ब्रह्मविदामद्वेष्टृत्वादिकं लक्षणं साधकानां तु तदेव साधनमनुष्ठातव्यमिति बोधयित्वाधुना जिज्ञासोर्मोक्षककामस्य कथं ब्रह्मात्मैकत्वविज्ञानं किं ब्रह्म कस्त्यात्मा कः पुनरनात्मा तत्कृतो बन्धश्च कः स कथं ज्ञानेन निवर्तते किं ज्ञानं ज्ञानसाधनं च कथं वा जीवन्मुक्तिश्चेत्याकाङ्क्षायां क्षेत्रक्षेत्रज्ञयोरनात्मात्मशब्दार्थयोः प्रकृतिपुरुषयोर्विवेचनं विविक्तस्यात्मनः क्षेत्रज्ञस्य ब्रह्मणैकत्वं विविक्तयोरपि क्षेत्रक्षेत्रज्ञयोर्वैलक्षण्यज्ञानदार्थ्यार्थं पुनःपुनर्विवेचनं प्रकृतेर्बन्धकत्वमात्मनोऽप्यध्यासकृतो बन्ध इति बोधयितुमात्मनोऽद्वितीयत्वं च सम्यक्प्रतिपादयितुं त्रयोदशाध्याय आरभ्यते । तत्रादौ क्षेत्रज्ञं क्षेत्रात् संक्षेपेण विविच्य विविक्तस्यात्मनो ब्रह्मणैकत्वं बोधयितुं श्रीभगवानुवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इति श्रीमद्भगवद्गीतासु० भक्तियोगो नाम द्वादशो ऽध्यायः ॥  
+ये त्विति । ये तु संन्यासिनः स्वधर्मादनपेतं धर्म्म्यम्, धर्म्म्यं च तदमृतं चेत्यमृतत्वहेतुत्वात् धर्म्मामृतमिदमद्वेष्टेत्यादि यथोक्तम् । श्रद्दधानाः श्रद्धावन्तो भूत्वा निष्कलब्रह्माहं वासुदेवः परमः पुरुषार्थो येषां ते मत्परमाः सन्तः पर्युपासते नित्यमनुतिष्ठन्ति, ते मे परमार्थज्ञानलक्षणां भक्तिमारूढा भक्ताः प्रियाः नेतर इत्यर्थः । ऽभक्तास्ते ऽतीव मे प्रियाःऽ इत्यादिना ऽप्रियो हि ज्ञानिनो ऽत्यर्थम्ऽ इति यदुक्तं तद्व्याख्यातम् । यतो मत्प्रापकधर्म्मामृतोपासनान्मद्भक्ता भूत्वा विदेहकैवल्यं यान्ति, अतः कैवल्येच्छुना मत्प्रापकधर्म्मामृतमनुष्ठेयम् । इतिशब्दः अध्यायपरिसमाप्त्यर्थः ।  
+यन्निष्कलब्रह्मभक्तिनिष्ठा अव्यवधानतः । कैवल्यं यान्ति स हरिस्तन्निष्ठां मे प्रयच्छतु ॥ येन श्रीकृष्णदेवेन स्वगीतामध्यषट्कतः । निरूपितस्तत्पदार्थस्तत्साक्षात्कृतिरस्तु मे ॥  
+इति श्रीमद्भगवद्गीताऽर्थप्रकाशिकायां द्वादशो ऽध्यायः ॥ गीताऽऽद्यमध्यषट्कोक्ततत्त्वंपदकलक्ष्ययोः । मिथो भेदभ्रमं मार्ष्टुमन्त्यषट्कं निगद्यते ॥ मज्ज्ञानदानतः स्वीयानुद्धरामि भवार्णवात् । इत्युक्तं तज्ज्ञानमिह स्फुटीकर्तुमुपक्रमः ॥  
+अतीतानन्तराध्याये ये त्वनन्येन योगेन मामुपासते तेषां मृत्युसंसारसागरादुद्धर्त्ता भवामीति यत्प्रतिज्ञातम्, न च ब्रह्मात्मैक्यज्ञानं विना स्वाज्ञानभवभावादुद्धरणं संभवतीति तत्प्रतिज्ञातार्थसिद्धये, केन पुनस्तत्त्वज्ञानेन निष्कलब्रह्मभक्तिनिष्ठाः संन्यासिनः ऽअद्वेष्टाऽ इत्यादियथोक्तधर्मपूगचारिणो भूत्वा भगवद्रूपा भवन्तीत्याकाङ्क्षापूरणार्थं वा त्रयोदशाध्यायोपक्रमः । सप्तमाध्याये परमात्मनः अपरा परेति च द्वे प्रकृती सूचिते याभ्यामिदं जगदाविर्भावतिरोभावहेतुतामापन्नमिव लक्ष्यते तत्प्रकृतिद्वयस्वरूपकथनेन तत्कल्पनाऽऽस्पदब्रह्मात्मतत्त्वं प्रतिपिपादयिषुः श्रीभगवानुवाच—
+</details>
 </details>
 
 </div>
@@ -249,6 +278,11 @@ meaning of that sentence, which is the means to Liberation.\]
 श्रच्छब्दस्योपसङ्ख्यानमित्युपसर्गत्वेनोपसङ्ख्यायमानस्याप्यस्य
 सत्त्ववाचित्वमविरुद्धम्; उपसर्गत्वस्य कार्यविशेषार्थत्वात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Now those Bhaktas (devotees) who with faith earnestly adopt this course leading to Dharma and immortality as stated above, I being their supreme object, those devotees are most beloved of Me.
+</details>
 </details>
 
 </div>
@@ -266,6 +300,24 @@ meaning of that sentence, which is the means to Liberation.\]
 <details><summary>शङ्करनारायणः</summary>
 
 12.15-20 Yasmat etc. upto Me priyah. One who has no fixed thought : One who has no resolution, \[in his mundane life\] like 'This alone must be done by me'. He, who enjoys, with contentment, both pleasure and pain as they come, and has his mind completely absorbed in Supreme Lord - that person happily (or easily) attains the Supreme Isolation (Emancipation)
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ अध्यायमुपसंहरन्नाह -
+
+ये तु धर्मामृतमिदं यथोक्तं पर्युपासते ।  
+श्रद्दधाना मत्परमा भक्तास्तेऽतीव मे प्रियाः ॥ २० ॥
+
+ये भक्ताः मत्सपर्यापरा मत्परायणा इदं यथाप्रतिपादितं  
+धर्मामृतं  
+मत्स्वरूपोपासनात्मकसदाचारमयममृतमविनाशिकत्वकारणं  
+वस्तु उपासते नित्यानुशीलनेन उपसेवन्ते, ते अतीव सुतरां मम प्रियाः  
+वल्लभा न ते मत्तो व्यतिरिक्ता इत्यर्थः । कीदृशाः सन्त उपासते ।  
+श्रद्दधानाः समस्तसिद्धिबीजभूतां श्रद्धां भजन्तः, अत एव च  
+मत्परमाः अहमेव यथोक्तस्वरूपः परमेश्वरः परमात्मा  
+सर्वोपायैरुपेयतया परमः प्रकृष्टो येषां ते, तथा  
+श्रद्धामूलमत्समापत्तिफलां परां सिद्धिमुपागता इत्योम् ॥ २० ॥
 </details>
 </details>
 
@@ -350,6 +402,46 @@ they, the devotees, are exceedingly dear to Me.
 12.20 ये who; तु indeed; धर्म्यामृतम् immortal Dharma (Law); इदम् this;
 यथोक्तम् as declared (above); पर्युपासते follow; श्रद्दधानाः endowed with faith; मत्परमाः regarding Me as their Supreme; भक्ताः devotees; ते
 they; अतीव exceedingly; मे to Me; प्रियाः dear.Commentary The Blessed Lord has in this verse given a description of His excellent devotee.Amrita Dharma Amrita is the lifegiving nectar. Dharma is righteousness or wisdom. Dharma is that which leads to immortality when practised. The real devotees regard Me as their final or supreme refuge.Above Beginning with verse 13.A great truth that should not go unnoticed is that the devotee; the man of wisdom and the Yogi have all the same fundamental characteristics.Priyo hi Jnaninotyartham (I am exceedingly dear to the wise man) (VII.12) has thus been explained at length and concluded here thus; Te ativa me priyah (they are exceedinlgy dear to Me).He who follows this immortal Dharma as described above becomes exceedingly dear to the Lord. Therefore; every aspirant who thirsts for salvation; and who longs to attain the Supreme Abode of the Lord should follow this immortal Dharma with zeal and intense faith.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the twelfth discourse entitledThe Yoga of Devotion.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those devotees who practise this nectar-like religion just taught with faith, and with Me as their supreme goal, are extremely dear to Me.
+
+who practise, follow, this religion just taught—nectar-like, because it leads to immortality—with faith, and with Me as their supreme goal, are extremely dear to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+But those devotees who, imbued with faith, and (regarding) me as their highest (goal), resort to this holy (means for attaining) immortality, as stated, they are extremely dear to me. [^telang_12_p2_n1] [^telang_12_p2_n2] [^telang_12_p2_n3] [^telang_12_p2_n4] [^telang_12_p2_n5] [^telang_12_p2_n6] [^telang_12_p2_n7] [^telang_12_p2_n8] [^telang_12_p2_n9] [^telang_12_p2_n10] [^telang_12_p2_n11] [^telang_12_p2_n12] [^telang_12_p2_n13] [^telang_12_p2_n14]
+
+[^telang_12_p2_n1]: Passively looking on what occurs on earth; immovable = changeless; constant = eternal.
+
+[^telang_12_p2_n2]: Viz. the indestructible.
+
+[^telang_12_p2_n3]: I. e. assimilated with me, as expressed before.
+
+[^telang_12_p2_n4]: Literally, 'wish.'
+
+[^telang_12_p2_n5]: Cf. p. 78 supra.
+
+[^telang_12_p2_n6]: Performing actions, but dedicating them to me.
+
+[^telang_12_p2_n7]: Fixing the mind with effort on the object of contemplation. Cf. Maitrî-upanishad, p. 130.
+
+[^telang_12_p2_n8]: No disturbance results from him to other men, or from other men to him. Cf. Sutta Nipâta, p. 56.
+
+[^telang_12_p2_n9]: Indifferent to worldly objects.
+
+[^telang_12_p2_n10]: Ready to do work as it arises.
+
+[^telang_12_p2_n11]: Not feeling afflicted by other people's doing an injury to him.
+
+[^telang_12_p2_n12]: 'For fruit' must be understood here.
+
+[^telang_12_p2_n13]: I. e. governs his tongue properly. Cf. Sutta Nipâta, p. 55, and Dhammapada, stanza 96.
+
+[^telang_12_p2_n14]: Cf. Sutta Nipâta, pp. 94, 101, 122; Âpastamba, Dharma-sûtra, p. 86 (p. 152 in this series); and Dhammapada, stanzas 40-91 (where the identical word is used).
 </details>
 </details>
 

@@ -29,6 +29,13 @@ title_full = "114 हिंसा और मांसभक्षणकी घ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After this, king Yudhishthira, endued with great energy, and the foremost of eloquent men, addressed his grandsire lying on his bed of arrows, in the following words.'
+
+"Yudhishthira said, 'O thou of great intelligence, the Rishis and Brahmanas and the deities, led by the authority of the Vedas, all applaud that religion which has compassion for its indication.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा शरतल्पे पितामहम्।  
@@ -88,6 +95,11 @@ _युधिष्ठिरने पूछा—_ महामते! दे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O king, whet I ask thee is this: how does a man, who has perpetrated acts of injury to others in word, thought and deed, succeed in cleansing himself from misery?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्विधेयं निर्दिष्टा ह्यहिंसा ब्रह्मवादिभिः।  
@@ -112,6 +124,11 @@ _भीष्मजीने कहा—_ शत्रुसूदन! ब्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Utterers of Brahma have said that there are four kinds of compassion or abstention from injury.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +189,11 @@ _भीष्मजीने कहा—_ शत्रुसूदन! ब्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If even one of those four kinds be not observed, the religion of compassion, it is said, is not observed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा लिप्यते जन्तुर्वाचा च मनसापि च ॥ ७ ॥  
@@ -200,6 +222,11 @@ _भीष्मजीने कहा—_ शत्रुसूदन! ब्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As all four-footed animals are incapable of standing on three legs, even so the religion of compassion cannot stand if any of those four divisions or parts be wanting. As the footprints of all other animals are engulfed in those of the elephant, even so all other religions are said to be comprehended in that of compassion. A person becomes guilty of injury through acts, words and thoughts. Discarding it mentally at the outset, one should next discard in word and thought.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +267,11 @@ _भीष्मजीने कहा—_ शत्रुसूदन! ब्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who, according to this rule, abstains from eating meat is said to be cleansed in a threefold way.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +318,11 @@ _भीष्मजीने कहा—_ शत्रुसूदन! ब्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is heard that utterers of Brahma ascribe to three causes (the sin of eating meat).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रसं च प्रतिजिह्वाया ज्ञानं प्रज्ञायते यथा।  
@@ -305,6 +342,11 @@ _भीष्मजीने कहा—_ शत्रुसूदन! ब्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That sin may attach to the mind, to words, and to acts. It is for this reason that men of wisdom who are endued with penances refrain from eating meat. Listen to me, O king, as I tell thee what the faults are that attach to the eating of meat. The meat of other animals is like the flesh of one's son. That foolish person, stupefied by folly, who eats meat is regarded as the vilest of human beings. The union of father and mother produces an offspring. After the same manner, the cruelty that a helpless and sinful wretch commits, produces its progeny of repeated rebirths fraught with great misery. As the tongue is the cause of the knowledge or sensation of taste, so the scriptures declare, attachment proceeds from taste.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +388,11 @@ _भीष्मजीने कहा—_ शत्रुसूदन! ब्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Well-dressed, cooked with salt or without salt, meat, in whatever form one may take it, gradually attracts the mind and enslaves it. How will those foolish men that subsist upon meat succeed in listening to the sweet music of (celestial) drums and cymbals and lyres and harps?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (परेषां धनधान्यानां हिंसकास्तावकास्तथा ।  
@@ -365,6 +412,11 @@ _भीष्मजीने कहा—_ शत्रुसूदन! ब्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who eat meat applaud it highly, suffering themselves to be stupefied by its taste which they pronounce to be something inconceivable, undescribable, and unimaginable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +460,11 @@ _भीष्मजीने कहा—_ शत्रुसूदन! ब्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such praise even of meat is fraught with demerit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवितं हि परित्यज्य बहवः साधवो जनाः।  
@@ -439,6 +496,15 @@ _भीष्मजीने कहा—_ शत्रुसूदन! ब्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In former days, many righteous men, by giving the flesh of their own bodies, protected the flesh of other creatures and as a consequence of such acts of merit, have proceeded to heaven. In this way, O monarch the religion of compassion is surrounded by four considerations. I have thus declared to thee that religion which comprises all other religions within it.'" [^g13_13_114_3_n1] [^g13_13_114_3_n2]
+
+[^g13_13_114_3_n1]: By committing a slaughter, one becomes guilty of it. By inciting others to it one becomes guilty. By mentally committing an act of slaughter, one becomes guilty of it.
+
+[^g13_13_114_3_n2]: i.e. by eating meat, one feels the desire for meat increasing. A taste or predilection for meat is thus created. Hence, the best course is total abstinence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

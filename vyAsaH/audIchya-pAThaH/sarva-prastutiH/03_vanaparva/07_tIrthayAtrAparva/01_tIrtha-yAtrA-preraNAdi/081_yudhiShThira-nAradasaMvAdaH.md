@@ -29,6 +29,11 @@ title_full = "081 युधिष्ठिरके पास देवर्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Hearing these words of his brothers as also of Krishna, all of whom were anxious on account of Dhananjaya, king Yudhishthira, the just, became melancholy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयोत्सुकानां तु भ्रातॄणां कृष्णया सह।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at that time he saw (before him) the celestial Rishi Narada blazing with Brahmi beauty and like unto a fire flaming up in consequence of sacrificial libation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापश्यन्महात्मानं देवर्षिं तत्र नारदम्।  
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding him come, king Yudhishthira with his brothers stood up and duly worshipped the illustrious one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And endued with blazing energy, the handsome chief of the Kuru race, surrounded by his brothers, shone like the god of a hundred sacrifices encircled by the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैः परिवृतः श्रीमान् भ्रातृभिः कुरुसत्तमः।  
@@ -113,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Yajnaseni in obedience to the dictates of morality adhered to her lords, the sons of Pritha, like Savitri to the Vedas or the rays of the Sun to the peak of Meru.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the illustrious Rishi Narada, accepting that worship, comforted the son of Dharma in proper terms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य च तां पूजां नारदो भगवानृषिः।  
@@ -154,6 +184,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O sinless one, addressing the high-souled king Yudhishthira, the just, the Rishi said, 'Tell me, O foremost of virtuous men, what it is that thou seekest and what I can do for thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच च महात्मानं धर्मराजं युधिष्ठिरम्।  
@@ -173,6 +208,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this, the royal son of Dharma bowing with his brothers unto Narada, who was the revered of the celestials, told him with joined hands, 'O thou that art highly blessed and worshipped by all the worlds when thou art gratified with me, I regard all my wishes in consequence of thy grace, as already fulfilled, O thou of excellent vows!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +254,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O sinless one, I with my brothers deserve thy favour, it behoveth thee, O best of Munis, to dispel the doubt that is in my mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वहमनुग्राह्यो भ्रातृभिः सहितोऽनघ।  
@@ -233,6 +278,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee to tell me in detail what merit is his that goeth round the worlds, desirous of beholding the sacred waters and shrines that are on it.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +309,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Listen, O king, with attention, to what the intelligent Bhishma had heard before from Pulastya!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन्नवहितो यथा भीष्मेण धीमता।  
@@ -280,6 +335,11 @@ _नारदजीने कहा—_ राजन्! सावधान ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once, O blessed one, that foremost of virtuous men, Bhishma, while in the observance of the Pitrya vow, lived, O king, in the company of Munis in a delightful and sacred region, near the source of the Ganga, that is resorted to by the celestial Rishis and Gandharvas and the celestials themselves. And while living there, the resplendent one gratified with his oblations the Pitris, the gods and the Rishis, according to the rites inculcated in the scriptures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +383,11 @@ _नारदजीने कहा—_ राजन्! सावधान ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And once on a time while the illustrious one was engaged in his silent recitations, he beheld Pulastya--that best of Rishis, of wonderful appearance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यचित् त्वथ कालस्य जपन्नेव महायशाः।  
@@ -342,6 +407,11 @@ _नारदजीने कहा—_ राजन्! सावधान ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding that austere ascetic blazing with beauty, he was filled with great delight and exceeding wonder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +433,11 @@ _नारदजीने कहा—_ राजन्! सावधान ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, that foremost of virtuous men, Bhishma, then worshipped that blessed Rishi according to the rites of the ordinance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपस्थितं महाभागं पूजयामास भारत।  
@@ -382,6 +457,11 @@ _नारदजीने कहा—_ राजन्! सावधान ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And purifying himself and with rapt attention, he approached that best of Brahmarshis, with the Arghya on his head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +489,11 @@ _नारदजीने कहा—_ राजन्! सावधान ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And uttering aloud his name, he said, 'O thou of excellent vow, blessed be thou, I am Bhishma, thy slave. At sight of thee, I am freed from all my sins.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मोऽहमस्मि भद्रं ते दासोऽस्मि तव सुव्रत।  
@@ -435,6 +520,11 @@ _नारदजीने कहा—_ राजन्! सावधान ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And saying this, that foremost of virtuous men, Bhishma, restraining speeches stood, O Yudhishthira, in silence and with joined hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महाराज भीष्मो धर्मभृतां वरः।  
@@ -460,6 +550,11 @@ _नारदजीने कहा—_ राजन्! सावधान ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding Bhishma that foremost of the Kurus, reduced and emaciated by the observance of vows and the study of the Vedas, the Muni became filled with joy."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

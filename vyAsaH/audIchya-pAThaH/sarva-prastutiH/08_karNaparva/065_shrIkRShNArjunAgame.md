@@ -31,6 +31,11 @@ title_full = "065 भीमसेनको युद्धका भार स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Having vanquished the son of Drona and achieved a mighty and heroic feat that is exceedingly difficult of accomplishment, Dhananjaya, irresistible by foes, and with bow outstretched in his hands, cast his eyes among his own troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौणिं पराजित्य ततोऽग्रधन्वा  
@@ -59,6 +64,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The brave Savyasaci, gladdening those warriors of his that were still battling at the head of their divisions and applauding those among them that were celebrated for their former achievements, caused the carwarriors of his own army to continue to stand in their posts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +105,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Not seeing his brother Yudhishthira of Ajamida's race, the diadem-decked Arjuna, adorned, besides, with a necklace of gold, speedily approached Bhima and enquired of him the whereabouts of the king, saying, "Tell me, where is the king?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपश्यमानस्तु किरीटमाली  
@@ -126,6 +141,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus asked, Bhima said, "King Yudhishthira the just, hath gone away from this place, his limbs scorched with Karna's shafts. It is doubtful whether he still liveth!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +242,11 @@ _अर्जुन बोले—_ यदि ऐसी बात है तो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing those words, Arjuna said, "For this reason go thou quickly from the spot for bringing intelligence of the king, that best of all the descendants of Kuru! Without doubt, deeply pierced by Karna with shafts, the king hath gone to the camp! In that fierce passage at arms, though deeply pierced by Drona with keen shafts, the king endued with great activity, had still stayed in battle, expectant of victory, until Drona was slain! That foremost one among the Pandavas, possessed of great magnanimity, was greatly imperilled by Karna in today's battle! For ascertaining his condition, quickly go hence, O Bhima! I will stay here, checking all our foes!" Thus addressed, Bhima said, "O thou of great glory, go thyself for ascertaining the condition of the king, that bull amongst the Bharatas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेव जानीहि महानुभाव  
@@ -280,6 +305,13 @@ _भीमसेनने कहा—_ महानुभाव! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, O Arjuna, I go there, many foremost of heroes will then say that I am frightened in battle!" Then Arjuna said unto Bhimasena, "The samsaptakas are before my division! Without slaying those assembled foes first, it is impossible for me to stir from this place!' Then Bhimasena said unto Arjuna, 'Relying upon my own might, O foremost one among the Kurus, I will fight with all the samsaptakas in battle! Therefore, O Dhananjaya, do thou go thyself!'"
+
+"Sanjaya continued, 'Hearing in the midst of foes, those words of his brother Bhimasena that were difficult of accomplishment, Arjuna, desiring to see the king, addressed the Vrishni hero, saying, "Urge the steeds, O Hrishikesha, leaving this sea of troops!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +386,11 @@ _संजय कहते हैं—_ राजन्! शत्रुओं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire, O Keshava to see king Ajatasatru!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चोदयाश्वान् हृषीकेश विहायैतद् बलार्णवम्।  
@@ -381,6 +418,11 @@ _अर्जुन बोले—_ हृषीकेश! अब आप इस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Just as he was on the point of urging the steeds, Keshava, that foremost one of the Dasharhas, addressed Bhima, saying, "This feat is not at all wonderful for thee, O Bhima! I am about to go (hence). Slay these assembled foes of Partha!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हयान् सर्वदाशार्हमुख्यः  
@@ -402,6 +444,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Hrishikesha proceeded with very great speed to the spot where king Yudhishthira was, O king, borne by those steeds that resembled Garuda, having stationed Bhima, that chastiser of foes, at the head of the army and having commanded him, O monarch, to fight (with the samsaptakas). Then those two foremost of men, (Krishna and Arjuna), proceeding on their car, approached the king who was lying alone on his bed. Both of them, alighting from that car, worshipped the feet of king Yudhishthira the just.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +505,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that bull of tigers among men safe and sound, the two Krishnas became filled with joy, like the twin Ashvinis on seeing Vasava. The king then congratulated them both like Vivasvat congratulating the twin Ashvinis, or like Brihaspati congratulating Sankara and Vishnu after the slaughter of the mighty asura Jambha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा पुरुषव्याघ्रं क्षेमिणं पुरुषर्षभम्।  
@@ -479,6 +531,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Yudhishthira the just, thinking that Karna had been slain, became filled with joy, and that scorcher of foes thereupon addressed them in these words in a voice choked with delight.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

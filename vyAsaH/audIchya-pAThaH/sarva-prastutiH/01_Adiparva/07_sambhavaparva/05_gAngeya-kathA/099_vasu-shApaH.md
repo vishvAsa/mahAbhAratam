@@ -78,6 +78,11 @@ _शान्तनुने पूछा—_ देवि! ये आपव न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईशा वै सर्वलोकस्य वसवस्ते च वै कथम्।  
@@ -102,6 +107,11 @@ _शान्तनुने पूछा—_ देवि! ये आपव न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Santanu asked, 'What was the fault of the Vasus and who was Apava, through whose curse the Vasus had to be born among men? What also hath this child of thine, Gangadatta, done for which he shall have to live among men? Why also were the Vasus, the lords of the three worlds, condemned to be born amongst men? O daughter of Jahnu, tell me all.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +138,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed, the celestial daughter of Jahnu, Ganga, then replied unto the monarch, her husband, that bull amongst men, saying, 'O best of Bharata's race, he who was obtained as son by Varuna was called Vasishtha, the Muni who afterwards came to be known as Apava. He had his asylum on the breast of the king of mountains called Meru. The spot was sacred and abounded with birds and beasts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं लेभे वरुणः पुत्रं पुरा भरतसत्तम।  
@@ -147,6 +162,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there bloomed at all times of the year flowers of every season.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +188,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O best of Bharata's race, that foremost of virtuous men, the son of Varuna, practised his ascetic penances in those woods abounding with sweet roots and water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वारुणिस्तपस्तेपे तस्मिन् भरतसत्तम।  
@@ -188,6 +213,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Daksha had a daughter known by the name of Surabhi, who, O bull of Bharata's race, for benefiting the world, brought forth, by her connection with Kasyapa, a daughter (Nandini) in the form of a cow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षस्य दुहिता या तु सुरभीत्यभिशब्दिता।  
@@ -202,6 +232,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 गां प्रजाता नन्दिनीं जनितवती ॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गां प्रजाता इत्यत्र गां गोरूपसन्ततिं प्रजाता प्रसूतवती ।
 </details>
 </details>
 
@@ -319,6 +354,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That foremost of all kine, Nandini, was the cow of plenty (capable of granting every desire).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नन्दिनीं नाम राजेन्द्र सर्वकामधुगुत्तमाम्।  
@@ -351,6 +391,13 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The virtuous son of Varuna obtained Nandini for his Homa rites. And Nandini, dwelling in that hermitage which was adored by Munis, roamed about fearlessly in those sacred and delightful woods.
+
+"One day, O bull of Bharata's race, there came into those woods adored by the gods and celestial Rishis, the Vasus with Prithu at their head. And wandering there with their wives, they enjoyed themselves in those delightful woods and mountains. And as they wandered there, the slender-waisted wife of one of the Vasus, O thou of the prowess of Indra, saw in those woods Nandini, the cow of plenty. And seeing that cow possessing the wealth of all accomplishments, large eyes, full udders, fine tail, beautiful hoofs, and every other auspicious sign, and yielding much milk, she showed the animal to her husband Dyu. O thou of the prowess of the first of elephants, when Dyu was shown that cow, he began to admire her several qualities and addressing his wife, said, 'O black-eyed girl of fair thighs, this excellent cow belongeth to that Rishi whose is this delightful asylum. O slender-waisted one, that mortal who drinketh the sweet milk of this cow remaineth in unchanged youth for ten thousand years.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्यवे वै दर्शयामास तां गां गोवृषभेक्षण।  
@@ -380,6 +427,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 
 वसुनन्दिनी वसुप्रिया ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्यौस्तदा तां तु दृष्ट्वा इत्यत्र द्यौः द्युनामको वसुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -391,6 +443,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of monarchs, hearing this, the slender-waisted goddess of faultless features then addressed her lord of blazing splendour and said, 'There is on earth a friend of mine, Jitavati by name, possessed of great beauty and youth. She is the daughter of that god among men, the royal sage Usinara, endued with intelligence and devoted to truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +472,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire to have this cow, O illustrious one, with her calf for that friend of mine. Therefore, O best of celestials, bring that cow so that my friend drinking of her milk may alone become on earth free from disease and decrepitude. O illustrious and blameless one, it behoveth thee to grant me this desire of mine. There is nothing that would be more agreeable to me.' On hearing these words of his wife, Dyu, moved by the desire of humouring her, stole that cow, aided by his brothers Prithu and the others. Indeed, Dyu, commanded by his lotus-eyed wife, did her bidding, forgetting at the moment the high ascetic merits of the Rishi who owned her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +503,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He did not think at the time that he was going to fall by committing the sin of stealing the cow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +539,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 
 प्रपातः वसिष्ठशापरूपो भृगुपतनं वा न तर्कितः रागान्धत्वात् ॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हृता गौस्सा तदा इत्यत्र सा गौः शक्तितः कण्टकादिभिस्ताडनशक्तितः हृता, न तु स्वयमेव प्रयाता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -481,6 +553,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"When the son of Varuna returned to his asylum in the evening with fruits he had collected, he beheld not the cow with her calf there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +604,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He began to search for them in the woods, but when the great ascetic of superior intelligence found not his cow on search, he saw by his ascetic vision that she had been stolen by the Vasus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +661,13 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His wrath was instantly kindled and he cursed the Vasus, saying, 'Because the Vasus have stolen my cow of sweet milk and handsome tail, therefore, shall they certainly be born on earth!'
+
+"O thou bull of Bharata's race, the illustrious Rishi Apava thus cursed the Vasus in wrath. And having cursed them, the illustrious one set his heart once more on ascetic meditation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं शशाप भगवान् वसूंस्तान् भरतर्षभ।  
@@ -605,6 +694,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after that Brahmarshi of great power and ascetic wealth had thus in wrath cursed the Vasus, the latter, O king, coming to know of it, speedily came into his asylum. And addressing the Rishi, O bull among kings, they endeavoured to pacify him. But they failed, O tiger among men, to obtain grace from Apava--that Rishi conversant, with all rules of virtue. The virtuous Apava, however, said, 'Ye Vasus, with Dhava and others, ye have been cursed by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शप्त्वा च तान् महाभागस्तपस्येव मनो दधे।  
@@ -620,6 +714,12 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन्हें शाप देकर उन महाभाग महर्षिने फिर तपस्यामें ही मन लगाया। राजन्! तपस्याके धनी ब्रह्मर्षि वसिष्ठका प्रभाव बहुत बड़ा है। इसीलिये उन्होंने क्रोधमें भरकर देवता होनेपर भी उन आठों वसुओंको शाप दे दिया। तदनन्तर हमें शाप मिला है, यह जानकर वे वसु पुनः महामना वसिष्ठके आश्रमपर आये और उन महर्षिको प्रसन्न करनेकी चेष्टा करने लगे। नृपश्रेष्ठ! महर्षि आपव समस्त धर्मोंके ज्ञानमें निपुण थे। महाराज! उनको प्रसन्न करनेकी पूरी चेष्टा करने-पर भी वे वसु उन मुनिश्रेष्ठसे उनका कृपाप्रसाद न पा सके॥३४—३७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महाप्रभावो ब्रह्मर्षिः इत्यत्र ब्रह्मणा आविष्टो ऋषिः ब्रह्मर्षिः, अत एव महाप्रभावः ।  
+प्रजा ह्यनृतवाक्येन हिंसमैनस्तथाऽऽप्नुयात् इत्यत्र प्रजाः हिंसन् एनः यथा आप्नुयात् तथा अनृतवाक्येन मा माम् एनः आप्नुयात् तस्मादनृतं न वदामीति भावः ।
 </details>
 </details>
 
@@ -651,6 +751,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But ye shall be freed from my curse within a year of your birth among men. But he for whose deed ye have been cursed by me he, viz., Dyu, shall for his sinful act, have to dwell on earth for a length of time. I shall not make futile the words I have uttered in wrath. Dyu, though dwelling on Earth, shall not beget children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं तु यत्कृते यूयं मया शप्ताः स वत्स्यति।  
@@ -677,6 +782,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He shall, however, be virtuous and conversant with the scriptures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानृतं तच्चिकीर्षामि क्रुद्धो युष्मान् यदब्रुवम्।  
@@ -692,6 +802,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 
 न प्रजास्यति आत्मनः प्रजेच्छां न करिष्यति । क्यजन्तोयम् ॥४०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न प्रजास्यति इत्यत्र न प्रजास्यति प्र(जाः)जां नाकाङ्क्षति । क्षीरश्यतीतिवच्छब्दोऽयमिति ज्ञातव्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -701,6 +816,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He shall be an obedient son to his father, but he shall have to abstain from the pleasure of female companionship.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -726,6 +846,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus addressing the Vasus, the great Rishi went away. The Vasus then together came to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +891,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, the begged of me the boon that as soon as they would be born, I should throw them into the water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +939,13 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O best of kings, I did as they desired, in order to free them from their earthly life. And O best of kings, from the Rishi's curse, this one only, viz., Dyu, himself, is to live on earth for some time.'
+
+"Vaisampayana continued, 'Having said this, the goddess disappeared then and there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (अयं देवव्रतश्चैव गङ्गादत्तश्च मे सुतः।  
@@ -836,6 +973,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And taking with her the child, she went away to the region she chose.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदाख्याय सा देवी तत्रैवान्तरधीयत।  
@@ -855,6 +997,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that child of Santanu was named both Gangeya and Devavrata and excelled his father in all accomplishments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -878,6 +1025,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Santanu, after the disappearance of his wife, returned to his capital with a sorrowful heart. I shall now recount to thee the many virtues and the great good fortune of the illustrious king Santanu of the Bharata race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शान्तनुश्चापि शोकार्तो जगाम स्वपुरं ततः।  
@@ -897,6 +1049,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, it is this splendid history that is called the Mahabharata.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

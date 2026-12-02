@@ -48,6 +48,11 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 (Pretya) may be understood as subseent to the performance of actions.
 But 'to those who have renounced, none whatsoever,' viz., to those who have relinished the sense of agency etc., no such results antagonistic to release accrue. Here the purport is this: Agnihotra, the great sacrifices etc. are obligatory throughout life and are reired for attaining the objects of desire; but in regard to release their application is different. Though externally they appear to be the same in their nature in both the conditions, they are different in their fruits by virtue of difference in application. Their application to release is seen in such texts as 'The Brahmanas desire to know Him by the study of the Vedas, by sacrifices, by gifts, by austerities conjoined with fasting' (Br. U., 4.4.22). Here the performance of actions without sense of agency is enforced. Such giving up agency etc., are relevant only with regard to acts that are actually performed. Thus Sannyasa or renouncing of this kind is established in the Sastras. The same is also called Tyaga or giving up. Sri Krsna now explains the manner of realising that one is non-agent, by attributing all agency to God, who is the Supreme Person and the Inner Ruler, By cultivating this attitude, an aspirant can attain the renunciation of possessiveness with regard to actions and also their fruits. For it is the Supreme Person who performs all actions through the individual selves who belong to Him. The organs, bodies and Pranas of embodied beings are His. They exist for the sake of His own sport as the only purpose. Therefore, even the appeasement of hunger etc., and such other acts which affect the life of the individual souls and their works constitute only the means for accomplishing that purpose, namely, the sport of the Highest Purusa Himself. The purport of the argument is this: The analogy of seeds producing the tree and its fruits is not applicable to the actions of release-seekers. Their actions may look like those of fruit-seekers externally. But as mentally they do not entertain any such purpose, the conseence of their actions can be ite different. The purpose served by their actions is only affording sport for the Supreme Being.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Three-fold is the fruit of work: good, evil, and mixed, which befals, after death, to the non-renouncers, but never to the renouncers.'
+</details>
 </details>
 
 </div>
@@ -263,6 +268,7 @@ shows in the following verses:
 कैवल्यमिति द्वौ पदार्थौ सूत्रितावस्मिञ्श्लोके।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 अनिष्टमिति। अत्यागिनां प्रेत्य अनिष्टमिष्टं मिश्रं चेति त्रिविधं कर्मणः फलं भवति। संन्यासिनां तु क्वचिदपि तन्न भवति। यज्ञादिलक्षणं नित्यनैमित्तिककाम्यभेदभिन्नं धर्माख्यं कर्म यच्छास्त्रेण विहितं तस्य फलमिष्टम् , यत्पुनर्हिंसादिलक्षणं शास्त्रेण प्रतिषिद्धं कर्माधर्माख्यं तस्य फलमनिष्टम् , यत्कर्म धर्माधर्मोभयात्मकं तस्य फलं मिश्रम्। क्रियत इति कर्म। फलशब्दव्युत्पत्तिं दर्शयति— फलमित्यादिना। फल्गुतया लीयत इति फलम्। पृषोदरादित्वात् साधुः। फल्गुता तुच्छत्वम् , मिथ्यात्वमिति यावत्। कुतः फल्गुत्वम्? अत आह—अविद्याकृतमिति। अविद्या हि मिथ्याभूतमज्ञानम् , तत्कार्यत्वात् फलमपि मिथ्याभूतमेवेत्यर्थः। किमिव तुच्छम्? अत आह—इन्द्रजालमायोपममिति। इन्द्रजालाख्यमायाकृतगन्धर्वनगरादितुल्यमित्यर्थः। कुतोऽस्मिन् तुच्छे फले विदुषामप्यासक्तिः? अत आह—महामोहकरमिति। नन्वसङ्गस्यात्मनः फलेन सह सङ्गाभावात् कथमस्मिन् मोहः? अत आह—प्रत्यगात्मोपसर्पीवेति। प्रत्यगात्मानमुपसर्पति सम्बध्नातीति प्रत्यगात्मोपसर्पि। तदिव भासमानमिति शेषः। आत्मसङ्गीव भातीत्यर्थः। कथमस्य फलस्य निष्पत्तिः? अत आह—बाह्येति। बाह्यानामनेकानां कारकाणां व्यापारैः क्रियाभिर्निष्पन्नं निर्वृत्तम्। अत एव नेदं प्रत्यगात्मोपसर्पि वस्तुत इति भावः। एवं तुच्छत्वादेवास्य लयः, सर्पाभासादिवदित्याह—फल्गुतयेति। हेतौ तृतीया। लयशब्दार्थमाह—अदर्शनमिति। नाशमिति यावत्। गच्छति प्राप्नोति। लीयत इत्यस्यार्थकथनमिदं ‘लयं गच्छती’ति। फलनिर्वचनं फलशब्दनिरुक्तिः। न चैवं मोक्षः फलं नैव भवतीति वाच्यम् ; इष्टत्वात्। न हि वयं मोक्षं ब्रह्मभावलक्षणं फलं ब्रूमः, किन्तु नित्यसिद्ध एव स इति ब्रूमः। फलवत् प्राप्त इव भातीति फलत्वं मोक्षस्य, न तु वस्तुतः फलत्वम्। अत एव मोक्षस्य नित्यत्वव्यवहारः सङ्गच्छते। न चैवं सगुणमुक्तिक्षेत्रस्य हिरण्यगर्भलोकस्य कथं फलत्वमिति वाच्यम् ; तस्यापि मायामयत्वेन तुच्छत्वात् फलत्वमिति। तद्धि नित्यकर्मणः फलम् , ‘प्राजापत्यं गृहस्थाना’मिति शास्त्रात्। यद्वा सगुणोपासनस्य फलम्। उपासनं हि क्रियेति कर्मणः फलमिष्टमेव सगुणमुक्तिक्षेत्रम्। अत्यागिनामिति। कर्मफलत्यागिनामिति भ्रमव्युदासायाह—अपरमार्थसंन्यासिनामिति। स्वर्गादिलक्षणकर्मफलमात्रत्यागिनाम् इह जन्मनि ज्ञाननिष्ठायाः अप्राप्तौ जन्मान्तरस्यावश्यम्भावितया स्यादेवेष्टं मिश्रं वा कर्मफलमिति भावः। न हि फलत्यागमात्रान्मुक्तिः। न च ‘त्यागाच्छान्तिरनन्तर’मित्युक्तमिति वाच्यम् ; स्तुतिपरत्वात् तस्य। 
@@ -276,6 +282,25 @@ shows in the following verses:
 [^१_८६२]:  आत्मत्वेन दर्शनं तादात्म्यदर्शनम् इति स्वीकारे क्रियायामपि तत् संभवतीति बोध्यम्। 
 
 [[८६२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The threefold fruit of action,—evil, good, and mixed,—accrues after death to non-abandoners, but never to abandoners.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यत एवं ततः सर्वकर्माणि कृत्वा तानि तत्फलानि चेश्वरे त्यक्त्वा कामसंकल्पादिदोषशून्यत्वेन विशुद्धचित्ततया विज्ञातकूटस्थात्मस्वभावः सन् सर्वकर्माणि मनसेत्युक्तप्रकारेण कुशलानि अकुशलानि च सर्वाणि कर्माणि संन्यस्य निष्क्रियब्रह्मात्मना यस्तिष्ठति तस्यैव सर्वकर्मसंन्यासः सिध्यति कूटस्थासङ्गचिदात्मत्वविज्ञानवतः सर्वकर्मसंन्याससंभवाद्बहुजन्मसु सात्विककर्मानुष्ठानेन सत्त्वसमाविष्टस्य मेधाविनश्छिन्नसंशयस्य विदुषः कुशलाकुशलादिसर्वकर्मसंन्यासस्य प्रतिपादितत्वाच्च । अत उपक्रान्तस्यैव कर्मफलत्यागिनः स्वधर्मानुष्ठानसंभावितचित्तशुद्धिद्वारा संप्राप्तविज्ञानस्य सर्वकर्मसंन्यासित्वप्रतिपादनं युक्तमिति भाति । तथा प्रतिपादिते सत्यश्रद्धार्दुमेधाभ्यामीश्वरार्पणबुद्ध्या ये तु कर्म न कुर्वन्ति तेषां कल्पकोट्यापि चित्तशुद्धिर्ज्ञानं मोक्षश्च न सिद्ध्यति । येत्वकामनया श्रद्धाभक्तिभ्यामीश्वरप्रीतये वैदिकं कर्म कुर्वन्ति तेषां सत्वशुद्धिर्ज्ञानं नैष्कर्म्यं मोक्षश्च सिद्ध्यति । अतो मोक्षकर्मैर्विचक्षणैः सात्विकत्यागनिष्ठया स्वधर्मोऽनुष्ठातव्य इत्युपदेशः सेत्स्यति नान्यथेत्येव भाति । एवं तामसादित्यागवतामापाततोऽकर्मिणामपि कर्मित्वं सात्विकत्यागिनस्त्वकर्मित्वं च प्रतिपाद्य कर्मिणां कर्मफलमकर्मिणां तदभावं च प्रतिपादयति—
+
+अनिष्टमिति । अनिष्टं पापकर्मफलं नाकत्वं तिर्यक्त्वं वा, पुण्यकर्मफलमिष्टं देवत्वं, मिश्रमुभयमिश्रफलं मनुष्यत्वं च ऽपुण्येन पुण्यलोकं नयतिऽ इत्यादिश्रुतिप्रसिद्धं त्रिविधं त्रिप्रकारकमपि कर्मफलमत्यागिनां कर्मतत्फलत्यागमकुर्वतां तामसादित्यागिनां प्रेत्य मरणादूर्ध्वं भवत्येव । वाचा त्यागेऽपि क्रियया कर्मणां त्यागाभावात्कृतानां कर्मणां फलावश्यंभावित्वाच्च त्रिविधं कर्मफलमत्यागिनां भवत्येव नतु संन्यासिनां, कर्मफलत्यागसंजातसत्वशुद्धिसंभावितात्मज्ञानेन संन्यस्ताकुशलादिसर्वकर्मणां यतीनां क्वचित्किंचिदपि संचितस्यागामिनो वान्यस्य वा पुण्यापुण्यलक्षणस्य कर्मणो ज्ञानाग्निदग्धस्वरूपस्य फलं न भवति । ऽसति कुड्ये चित्रकर्मऽ इति न्यायेन स्वस्यैव सत्त्वाभावे फलदानासंभवादकर्मिणां विदुषां विदेहमुक्तिरेवेति सिद्धम् ।  
+ननु विदुषामपि संन्यासिनामकर्मित्वं न संभवति । ऽशिष्यादीनां तत्त्वोपदेशेन हितोपदेशेन वा पुण्यक्रियासंभवात्तथाहारादिषु क्वचिद्दुष्टान्नभक्षणेन वा संचारादिषु प्राणिपीडया वान्यथा वा पापक्रियासंभवाच्च तत्तत्क्रियाफलमिष्टानिष्टादिलक्षणं स्यादेवेति चेत्सत्यम् । महान्तो ब्रह्मविदो जीवन्मुक्ताः शिष्येभ्योऽन्येभ्यश्च वा साधुभ्यो ब्रह्मतत्त्वमुपदिशन्ति हितं च तेषां क्वचिदाहारादिषु दुष्टान्नसेवा च संभवति भ्रमप्रमादादिना क्वचित्प्राणिपीडा च । तथापि निरन्तरब्रह्मनिष्ठासंपन्नसम्यग्ज्ञानेन निष्कलं निष्क्रियं नित्यकूटस्थासङ्गचिद्रूपमेव परं ब्रह्माहमैइदमवेति स्वात्मना साक्षात्कृतवतां सदा तदात्मनैव तिष्ठतामधिष्ठानादिभ्यः क्रियाकर्तृकारकादिभ्यो भिन्नमेवात्मानमकर्त्तारमभोक्तारमाकाशवदक्रियं परिपूर्णमेव सर्वदा पश्यतां परमहंसपरिव्राजकानां स्वतोभिन्नैरेवाधिष्ठानादिभिः क्रियमाणपुण्यपापादिक्रियालेशसंबन्धासंभवात्तन्निमित्तकेष्टानिष्टफलं कल्पयितुं न शक्यते इति बोधयितुमादौ कर्मनिष्पत्तेः कारणान्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अनिष्टमिति । अत्यागिनामज्ञानां कर्मिणां प्रेत्य शरीरपातादूर्ध्वमनिष्टं तिर्यगादिलक्षणं नरकमिष्टं देवादिलक्षणम् इष्टानिष्टमिश्रं मानुषलक्षणं चेति बाह्यानेककारकव्यापाराधीनधर्माधर्मलक्षणस्य कर्मणः स्वप्नमायागन्धर्वनगरवत्फल्गुतया लयं गच्छतीति त्रिविधं फलं भवति । कर्मफलत्यागिनां चित्तशुद्धिद्वारा मोक्षहेतुज्ञानं भवति । परमार्थसंन्यासिनां तु परमहंसपरिव्राजकानां कर्मफलप्रवृत्तिः तन्निवृत्तिर्वा न क्वचिदपि संभवतीत्यर्थः ।  
+कर्म कुर्वतः कर्मफलं कथं न भवेदित्यपेक्षायां तत्फलसङ्गाभावात् तल्लेपो नास्तीत्याह—पञ्चैतानीति पञ्चभिः ।
 </details>
 </details>
 
@@ -294,6 +319,11 @@ shows in the following verses:
 ॥18.12॥ कर्मफलाभावो नाम संसारनिवृत्तिरेव; सा कथं त्यागफलत्वेनोच्यते
 इत्यत आह -- **त्याग**मिति। उपपादितमेतत्त्यागाच्छान्तिः \[12।12\]
 इत्यत्र।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The undesirable, desired and mixed—thus threefold is the fruit hereafter of Karma for those that do not relinquish its fruit; but there is nothing anywhere for those who renounce.
 </details>
 </details>
 
@@ -406,6 +436,16 @@ ever.Commentary One fruit (of action) is pleasant; another is unpleasant; while 
 they are rorn into the human kingodm. These distinctions of good; evil and mixed do not exist for the liberated sage who has gone beyond the bonds of Karma by destroying egoism; by annihilating the idea of agency and by abandoning the hope of rewards of actions.The action of a renouncer does not generate desire or attachment thereto. Therefore;
 after death he is not born again. The actions that are performed without any desire for the reward can bring no bondage to the man at any time.He who has surrendered the fruits of all his works to the Lord is free from the bondage of Karma. Some kind of action is inevitable and natural to all beings; but the man of renunciation abandons the fruits of actions.Phalam Fruit This is caused by the operation of various external factors. This is brought forth by Avidya (ignornace). It is like jugglery and very delusive. The term Phala denotes something that ickly passes away; something not real; not solid.Karma Action Virtue and vice.Anishtam Disagreeable or evil; such as hell; the animal kingdom;
 etc.Ishtam Wished or agreeable or good.Misram Good and evil mixed together the human birth.Only the unenlightened who have not renounced the fruits of actions reap these three sorts of fruits. The real Sannyasins who belong to the highest order of Sannyasa (Paramahamsa Parivrajakas) who are ever engaged in meditation on the pure; immortal Self; who are solely devoted to Selfknowledge; and who rest in their own essential nature as ExistenceKnowledgeBliss Absolute do not reap any fruits as the fire of Selfknowledge has burnt ignorance and its effects which are the seeds of Samsara.Only a liberated sage who has attained knowledge of the Self and who has no identification with the body can totally relinish all actions. He knows that the Self is beyond all actions and that action is attributed to the Self by ignorance. The ignorant man who identifies himself with the body cannot abandon actions. He thinks that he is the agent or the doer of all actions and expects to attain the fruits of his actions and so he is born again and again in this world to reap the fruits of these actions.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The threefold fruit of action—disagreeable, agreeable and mixed—accrues to non-relinquishers after death, but never to relinquishers.
+</details>
+
+<details><summary>Telang</summary>
+
+The threefold fruit of action, agreeable, disagreeable, and mixed, accrues after death to those who are not possessed of abandonment, but never to renouncers.
 </details>
 </details>
 

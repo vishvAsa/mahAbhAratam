@@ -40,6 +40,11 @@ title = "40 न तदस्ति"
 
 18.40 There is no Sattva or creature born either among men etc., on the earth or among the gods in heaven, from Brahma down to immobile things, and having their basis in Prakrti, that is free from the dominance of the three Gunas of Prakrti. 'Tyaga', which has been determined as forming the means for release in the Sruti texts like 'By Tyaga alone do they attain immortality' (Ma. Na., 8.14), is of the same meaning as of the word 'Sannyasa'. It is rooted in the relinishment of the sense of agency in actions that are being performed. The relinishment of the results and of possessiveness in actions, and the relinguishing of agency are to be gained by ascribing the agency to the Supreme Person. As all these are the effects of the increase of Sattva-guna, the differences of the effects of Sattva, Rajas and Tamas have been described at length with a view to instruct that Sattva is to be cultivated. Now Sri Krsna, with a view to inculcate that actions done including their fruits, as a means to release and attainment of Him, must be of the nature of the worship of the Supreme Person, and that the fruit thereof is the attainment of Him - describes the actions obligatory for the alified classes of the people such as Brahmanas, differentiated by virtue of the natural alities arising from the Gunas such as Sattva, as also the occupations prescribed for those classes.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'No being exists either on earth, or above amid the Devas, exempt from these triple matter-born Guṇas.'
+</details>
 </details>
 
 </div>
@@ -138,11 +143,29 @@ Ksatriyas and the Vaisyas৷৷.', etc.
 गुणत्रयरहितमनात्मवस्तु नास्तीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ४०</summary>
 
 नेति। पृथिव्यां वा दिवि देवेषु वा पुनर्यत् सत्त्वं प्रकृतिजैरेभिस्त्रिभिर्गुणैर्मुक्तं स्यात् तन्नास्ति। यत् सत्त्वं प्रकृतिजैः एभि- स्त्रिभिर्गुणैर्मुक्तं स्यात् तत् पृथिव्यां वा दिवि देवेषु वा पुनर्नास्तीति वा। पृथिव्यां वर्तमानेषु मनुष्यादिषु प्राणिषु , दिवि वर्तमानेषु देवेषु च सत्त्वादिगुणत्रयमुक्तः कोऽपि प्राणी नास्तीत्यर्थः। चराचरात्मकं देवमनुष्यपश्वाद्यात्मकं तृणवीरुद्गुल्माद्यात्मकं च सर्वमपि प्राणिजातं ब्रह्मादिस्तम्बपर्यन्तं सत्त्वादिगुणत्रययुक्तमेवेति भावः। वापुनःशब्दार्थमाह—अन्यद्वाऽप्राणिजातमिति। अचेतनेष्वपि मणिलोहपाषाणा- दिषु सात्त्विकत्वादिभेददर्शनादिति भावः। प्रकृतिर्मूलकारणं माया त्रिगुणात्मिका वैष्णवी शक्तिः॥४०॥
 
 [[८९४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+There is no being on earth, or again in heaven among the Devas, that can be free from these three guṇas born of Prakṛiti.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+न तदिति । पृथिव्यां भूलोके वाशब्दात्पाताले दिवि स्वर्गे वा देवेषु ब्रह्मादिषु वा । पुनःशब्दो वार्थः । प्रकृतिजैः प्रकृतिसमुत्पन्नैरेभिरुक्तलक्षणैस्त्रिभिस्त्रिविधैर्गुणैः सत्त्वादिभिर्मुक्तं परित्यक्तमस्पृष्टं यत्स्याद्यद्भवेत्तत्सत्वं द्रव्यं प्राणि वा त्रिलोक्यां नास्ति । त्रिगुणात्मकमायाकार्यत्वाज्जगत्सर्वमपि त्रिगुणात्मकमेवेत्यर्थः ।  
+एवं सर्वस्यापि जगतो गुणत्रयात्मकत्वे सिद्धे गुणत्रयातिक्रमणं कृतवत एवमुक्तिरिति गुणानत्येतुमिच्छोर्मुमुक्षोस्तदतिक्रमसिद्धेः परमकारणं ज्ञानं तत्सिद्धेः कारणं सत्वशुद्धिस्तत्कारणं तु कर्मैव तदेवावश्यं कर्तव्यमिति वैदिकानां कर्मणां सर्वेषां कर्तव्यतायां प्राप्तायां ब्राह्मणादीनां मुमुक्षूणां येषां येषां स्वस्वगुणानुरूपेण यानि यानि कर्माणि विभक्तानि भवन्ति तैस्तैस्तानि तान्येव कर्तव्यानि न त्वितराणीति नियमं दर्शयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न तदिति । प्रकृतिसंभवैरेतत्प्रसत्त्वादि त्रिगुणैर्मुक्तं विहीनं सत्त्वं प्राणिजातमन्यद्वा यत्स्यात् पृथिव्यां मनुष्यादिषु दिवि देवेषु वा क्वापि पुनस्तत्सत्त्वं नास्तीत्यर्थः ।  
+क्रियाकारकफलात्मकं सर्वमपि प्राणिजातं त्रैगुण्यात्मकं चेत् तस्य कथं तन्मुक्तिः स्यादित्यपेक्षायां निष्कामकर्मानुष्ठानजनितचित्तशुद्धिप्राप्यप्रत्यगभिन्नब्रह्मज्ञानात् स्वाज्ञानतत्कार्यगुणत्रयमतीत्य कैवल्यं यातीति सर्ववेदान्तसारसंग्रहभूतगीताशास्त्रार्थसारं संग्रहेण प्रकटयति—ब्राह्मणेत्यादि यावदध्यायपरिसमाप्ति ।
 </details>
 </details>
 
@@ -159,6 +182,11 @@ Ksatriyas and the Vaisyas৷৷.', etc.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.40॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+There is no class of Jivas on earth or even in heaven among the gods, that is left unassailed by these three qualities born of Prakriti.
 </details>
 </details>
 
@@ -271,6 +299,16 @@ born of the Material-Nature.
 प्रकृतिजैः born of Prakriti (matter); मुक्तम् freed; यत् which; एभिः
 from these; स्यात् may be; त्रिभिः from three; गुणैः by alities.Commentary The Gunas form the warp and woof of everything as threads do in the case of cloth.Here in the world of mortals or there in the heavenworld; there is no creature that is not bound by the three alities of Nature. Can there be a cloth without threads Can there be a man without blood and bones Can there be a mountain without stones Even so there is not a single creature in the whole universe into whose composition the three alities of matter do not enter. The whole of creation is wrought of these three alities. They have given rise to the Trinity (Brahma; Vishnu and Siva). In the world of mortals the triplicity of agent; action and fruit owe their origin to them. They are the cause of the different functions of the four castes. This Samsara has been compared to the peepul tree in chapter XV.1. This Samsara is made up of the three alities and is kept up by the force of ignorance.Action; instruments of action and fruits have set the wheel of Samsara in motion and this wheel is revolving from beginningless time.
 It is only a liberated sage who has attained knowledge of the Self who puts a check to this wheel; goes beyond the cause and the effect; and breaks the bonds of Karma.Cut this mysterious tree of Samsara with the strong sword of nonattachment; transcend the three Gunas and rest in your own essential divine nature as ExistenceKnowledgeBliss Absolute.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There is no being on earth or again in heaven among the gods, that is free from these three Guṇas born of Nature.
+</details>
+
+<details><summary>Telang</summary>
+
+There is no entity either on earth or in heaven among the gods, which is free from these three qualities born of nature.
 </details>
 </details>
 

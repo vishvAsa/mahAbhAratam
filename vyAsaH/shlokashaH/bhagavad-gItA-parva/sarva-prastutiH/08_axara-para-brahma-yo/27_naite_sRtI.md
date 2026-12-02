@@ -40,6 +40,11 @@ title = "27 नैते सृती"
 
 8.27 Having known these two paths, no Yogin is deluded. On the contrary, he goes by the path of gods, his own path. Therefore, be integrated every day with Yoga called meditation on the path described by the terms starting with light. Next Sri Krsna speaks of the fruit of knowing the import of the Sastras, as taught in the two chapters 7 and 8.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Knowing these Paths, Pārtha! no yogī will be deluded. At all times, therefore, Arjuna! be united in yoga.
+</details>
 </details>
 
 </div>
@@ -107,9 +112,28 @@ yoga:
 समाहितचित्तो भवापुनरावृत्तये हे अर्जुन।
 </details>
 
+
 <details><summary>रामरायः - २७</summary>
 
 नेति। न मुह्यतीति। धूमादिमार्गेण चन्द्रलोकं गत्वा तत्र भोगान् भुञ्जीयेति, इन्द्रलोकादीन् देवयानेन गत्वा वा तत्र भोगान् भुञ्जीयेति मोहं नापद्यते। अशाश्वतत्वात् तद्भोगानां, पुनरावर्तित्वाच्च स्वस्य। ततश्च न कर्मस्विष्टापूर्तेषु प्रवर्तते। परन्तु मोक्षप्रदं ब्रह्मलोकं प्रणवाद्युपासनद्वारेण देवयानेन गन्तुमेव प्रवर्तत इत्यर्थः। तस्मादिति। यस्मान्मार्गद्वयज्ञो योगी न मुह्यति तस्मादित्यर्थः। स्वोपदेशेन सृतिद्वयं जानतोऽप्यर्जुनस्य चित्तसमाधानाभावे मोहः स्यादित्यत आह— योगयुक्तो भवार्जुनेति॥२७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Knowing these paths, O son of Pṛithâ, no Yogin is deluded : wherefore at all times be steadfast in Yoga, O Arjuna.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नैत इति । एते निरुक्तलक्षणोत्तरायणदक्षिणायनसंज्ञिके सृती  
+पदव्यौ जानन् श्रुतिस्मृतियुक्तिभिस्तयोर्बन्धमोक्षकारणत्वं सम्यग् जानन् कश्चन कश्चिदपि योगी मोक्षेच्छया योगनिष्ठायां प्रवृत्तो हंसो वा परमहंसो वा मुमुक्षुर्न मुह्यति । मोहो नाम मोक्षमार्गविरोधिमार्गस्मरणं । प्रमादेनापि तदवलम्बनं च न करोति । कचिदपि योगनिष्ठायां प्रमत्तो न भवेदित्यर्थः । यस्मादेतयोर्गव्योर्बन्धमोक्षहेतुत्वं प्रसिद्धं तस्मात्त्वं मुमुक्षुश्चेत् सर्वेषु कालेष्वाहारशयनासनादिष्वपि सर्वदा योगयुक्तो भव । ब्रह्मानुसंधानमेव कुरु न कचिदपि बाह्यानुसंधानमित्यर्थः ।  
+एवमुत्तरायणं दक्षिणायनं च योगिभिः कर्मिभिश्च गम्यं मार्गद्वयं तत्र गन्तृणां योगिनां कर्मयोगिनां च फलं सम्यक् प्रतिपाद्याऽधुना सगुणब्रह्मोपासकस्यार्चिरादिलोके प्राप्यं सुखं ब्रह्मप्राप्तिं च विस्पष्टयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नैत इति । हे पार्थ ! यस्मादेते ऽर्चिरादिधूमादिसृती क्रममुक्तिसंसारप्रापकमार्गौ यथावज्जानन् कश्चन कश्चिदपि योगी धूमादिगतिप्रापकसंसारहेतुस्वर्गादिफले तदपेक्षया सर्वोत्कृष्टार्चिरादिगतिप्राप्यक्रममुक्तौ वा न मुह्यति । किं तु सद्योमुक्तिहेतुसम्यग्ज्ञानसाधने प्रवर्तते । तस्मात्कारणात्त्वमपि मार्गद्वये मोहविधुरो भूत्वा सर्वेषु कालेषु प्रत्यगभिन्नब्रह्मध्यानयोगयुक्तो भव ।  
+उक्तस्वप्रापकध्यानयोगं स्तुवन्नुपसंहरति—
 </details>
 </details>
 
@@ -134,6 +158,11 @@ yoga:
 चानुष्ठायेत्याकारस्थाने क्वचिदीकारो लेखकदोषेण पतितः।
 मूलपुस्तकेष्वदर्शनात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Partha, no yogi knowing these courses becomes bewildered ; therefore, at all times be thou constant in Yoga, O Arjuna.
+</details>
 </details>
 
 </div>
@@ -157,6 +186,32 @@ yoga:
 <details><summary>शङ्करनारायणः</summary>
 
 8.27 Naite etc. The idea here is this : \[That Yogin does not get deluded\] who knows these two courses by adopting 'the internal method' , approved by the \[school of\] Yoga practice. This point, if explained in detain, would lengthen our treatise. Hence let us stop here. Therefore etc. Whatsoever are the \[units of\] time that are internal let one practise the Yoga that is concerned with them all. Our preceptors have however said as : So far the peculiarity in the passing away \[of the Yogins\], as indicated by the internal times, has been described, in the middle of the discourse, for the benefit of one and all. Having done this, now the chief topic, under consideration, regarding the external units of times, is being wound up by the words 'Therefore, concerned with all times etc.'
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नैते सृती पार्थ जानन् योगी मुह्यति कश्चन ।  
+तस्मात् सर्वेषु कालेषु योगयुक्तो भवार्जुन ॥ २७ ॥
+
+एते यथाप्रतिपादिते सृती प्राणापानरूपे गती जानन्
+
+प्. १९५) यथोक्तया महत्तया प्रतिपद्यमानो योगी  
+प्राक्प्रतिपादितस्वीकृतमुख्ययोगो न कश्चित् मुह्यति सर्व एव तद्गतिज्ञः  
+सन् ब्रह्मप्राप्तिहेतुगतिसमाश्रयणेन ब्रह्मैव प्राप्नोति, नतु  
+संसारमितरगतिपरिहारात् । एतयोश्च गत्योरेवंविधां महत्तां  
+ब्रह्मविदां ज्ञेयत्वेन स्थितां तत्त्वविदो वदन्ति । मनः  
+प्रसरसहचरोऽयं प्राणप्रसरो यत उदेति, यत्र च अस्तमेति; तत्  
+कालकलनादिसकलप्रपञ्चविरहितब्रह्मतत्त्वोपलब्धिपदम् । ततश्च  
+यथोक्तप्राणप्रसरनिबद्धः सकलः कालादिः  
+प्रपञ्चस्तदुदयास्तमयदशाविमर्शक्षमसंविदां ब्रह्मविदां  
+प्रलीयते । तादृशीं च दशामासाद्य यो ब्रह्मवित् परमयोगी  
+देहमुत्सृजति, स ब्रह्मण्येव परिणतो न पुनरावर्तते । यस्तु केवलयोगी  
+तां दशां प्रत्यवमष्टुं (म्रष्टुं) न कुशलः, स चान्द्रमसं  
+ज्योतिरपानप्रसररूपमाश्रित्य उत्क्रामन् देहान्तरे संक्रामति, यत्र  
+क्रमेण सिद्धिमाप्स्यतीति । एवमनयोर्गत्योः सिद्धिहेतुविभागविज्ञानम्  
+। अत एव उक्तं
+
+नैते सृती पार्थ जानन् योगी मुह्यति --------------- ।
 </details>
 </details>
 
@@ -233,6 +288,16 @@ gets deluded. Therefore, O Arjuna, be practising Yoga connected with all times.
 सर्वेषु in all; कालेषु times; योगयुक्तः steadfast in Yoga; भव (be) thou;
 अर्जुन O Arjuna.Commentary Knowing the nature of the two paths and the conseences they lead to; a Yogi never loses his discrimination. The Yogi who knows that the path of the gods or the path of light leads to Moksha
 (gradual liberation); and the path of darkness to Samsara or the world or region of birth and death; is no longer deluded. Knowledge of these two paths serves as a compass or a beaconlight to guide the Yogis steps at every moment. He strives to stick to the path of light.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Knowing these paths, O Pārtha, no Yogi is deluded; therefore at all times, O Arjuna, be endowed with Yoga.
+</details>
+
+<details><summary>Telang</summary>
+
+Knowing these two paths, O son of Prithâ! no devotee is deluded. Therefore at all times be possessed of devotion, O Arguna!
 </details>
 </details>
 

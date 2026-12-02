@@ -42,6 +42,11 @@ title = "06 यथाऽऽकाशस्थितो नित्यम्"
 
 9.6 The 'powerful air' remains and moves everywhere in the ether (Akasa) without any perceivable support. So it has necessarily got to be admitted that the powerful air is dependent on Me for its existence and is being upheld by Me alone. Even so know that all entities abide in Me, who am invisible to them, and that they are upheld by Me alone. The knowers of the Veda declare thus: 'The origin of clouds, the waters of the ocean remaining within bounds, the phases of the moon, the strong movements of the gale, the flash of lightning and the movements of the sun - all these are marvellous manifestations of the power of Visnu.' The meaning is that they are all the marvellous miracles which are unie to Visnu. The Srutis and other texts also declare likewise: 'Verily, O Gargi, at the ;nd of that Imperishable One, the sun and the moon stand apart' (Br. U., 3.8.9, and 'Through the fear of Him the wind blows, through the fear of Him the sun rises, through the fear of Him Agni and Indra perform their duties' (Tai. U., 2.8.1). It has been declared that the existence and acts of all beings originate by the will of the Lord, who is independent of all others. Now Sri Krsna declares that the origin and dissolution of all entities also are due to His will only:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Know, that like unto the mighty air, suspended in space and moving everywhere, all things are supported in Me.'
+</details>
 </details>
 
 </div>
@@ -139,6 +144,7 @@ omnipresent like space-abide certainly without any contact.
 भूतान्याकाशादीनि महान्ति सर्वत्रगाणि च स्थितानीत्युपधारय विमृश्यावधारय।
 </details>
 
+
 <details><summary>रामरायः - ६</summary>
 
 यथेति। नन्वसङ्गस्य तव वस्तुतोऽभूतस्थत्वेऽपि मायया वा कथं तदुपपत्तिरित्यमूमाशङ्कां दृष्टान्तेन परिहरतीत्याह— यथेति। उक्तमर्थमिति। असङ्गित्वभूतभृत्वादिरूपम्। महानिति। महत्परिमाण इत्यर्थः। न तु निरतिशयमहत्त्वम् , ब्रह्मनिष्ठत्वात् तस्येति सूचयितुमाह— परिमाणत इति। न तु स्वरूपत इति भावः। आकाशगस्य वायोर्यथा आकाशेन न संश्लेषः, तथा मत्स्थानां भूतानां मया न संश्लेषः। तथा च मायया मयि भूतानां सत्त्वेऽपि न ममासङ्गित्वस्य क्षतिः काऽपीति भावः। मूढदृष्टिमभ्युपेत्येदमुक्तम् ; वस्तुतस्तु मयि भूतानि माया वा कालत्रयेऽपि न सन्त्येव, अद्वितीयत्वान्ममासङ्गत्वाच्च।  
@@ -161,6 +167,23 @@ omnipresent like space-abide certainly without any contact.
 
 तस्मान्मम वसुदेवसुतस्य दृश्यमानावयवसन्निवेशवतः पुरुषस्य आत्मा स्वरूपं सच्चिदानन्दलक्षणं परमात्मेति शङ्करोक्त एव समीचीनार्थः। न च षष्ठ्यनुपपत्तिः, कृष्णस्यैवात्मत्वादिति वाच्यम् ; दर्शितविधया तत्परिहारात्। कार्यकरणसंघातात्मत्वेन सच्चिदा- नन्दात्मकत्वेन च विवक्षाभेदेन ममात्मेति षष्ठ्यन्तप्रथमान्तपदद्वयनिर्देशादिति॥६॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+As the mighty wind moving everywhere rests ever in the âkâsa, so, know thou, do all beings, rest in Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यथेत्यादिना । सर्वत्रग आकाशमस्पृष्ट्वैव स्वयं सर्वत्र गच्छत्याविर्भावं तिरोभावं च भजन् सर्वतश्चेष्टत इति सर्वत्रगो महान् महत्परिमाणवान् वायुराकाशे भूताकाशे नित्यं सदा यथा स्थितो भवति । तथा सर्वाणि भूतानि महदादिस्थूलान्तानि मत्स्थानि मयि परिपूर्णे निष्क्रिये निराकारे निरन्तरे परे ब्रह्मणि तिष्ठन्तीति मत्स्थानीत्येवोपधारयावधारयेत्यर्थः ।  
+एवं सर्वेषामपि भूतानामाकाशे वायुवत् स्वस्मिन्नेव स्थितिमुक्त्वा स्वस्मिन्नेव लयमत्पत्तिं चाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यथेति । यथा सर्वत्र गच्छतीति सर्वत्रगो वायुः परिमाणतो महानपि नित्यं सदा स्वोत्पत्तिस्थितिलयकाले ऽवकाशं विना कस्याप्युत्पत्त्यसंभवात् स्वोत्पत्त्याद्यवकाशहेतुत्वेन स्वकारणभूताकाशे तिष्ठतीत्याकाशस्थो ऽपि नाकाशेन वायुः संश्लिष्यते वायुना ऽऽकाशं वा । निरवयवत्वेनाकाशस्य वायुना संश्लेषाभावे ऽपि वायोः सावयवत्वेनाकाशेन संश्लेषः स्यादिति चेन्न ; सावयवयोरिव निरवयवसावयवयोः सामानाधिकरण्याभावेन संश्लेषवैरैल्यस्य स्फुटत्वादिति पुरस्तादेवोक्तत्वात् । तथा सर्वाण्याकाशादीनि पञ्च महाभूतानि तथा भौतिकजातानि चाकाशस्थानीयविज्ञानात्माभिन्ने परमात्मनि मयि संश्लेषमन्तरेण तिष्ठन्तीति मत्स्थानीत्युपधारयावधारय, निश्चिन्वित्यर्थः ।  
+स्वस्यासङ्गत्वे ऽपि योगमायया जगत्स्थितिहेतुता यथोपपद्यते तथा सृष्टिप्रलयहेतुता ऽप्युपपद्यत इत्याह —
+</details>
 </details>
 
 </div>
@@ -181,6 +204,13 @@ omnipresent like space-abide certainly without any contact.
 स्थितत्वेऽप्यन्योन्यधर्मासंक्रान्त्यादावित्यर्थः। तदत्र न प्रतीयत इत्यतो
 व्याचष्टे -- **न ही**ति। स्पर्शादीति तद्धर्मोपलक्षणम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+As the great Vayu always abiding in the sky is present everywhere, so do all beings abide in Me; thus do thou understand.
+
+As the great Vayu moving everywhere always abides in the sky, so do all beings abide in Me; thus do thou understand.
+</details>
 </details>
 
 </div>
@@ -196,6 +226,25 @@ omnipresent like space-abide certainly without any contact.
 <details><summary>शङ्करनारायणः</summary>
 
 9.6 Yatha etc. Evam etc. In spite of the concomitant connection between the ether and the wind, the touchability of the ether is never heard of. In the same manner the Absolute pervades the entire universe and yet remains not comprehended by all men.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अत्र केनचित् सादृश्यांशेन दृष्टान्तमाह -
+
+यथाकाशस्थितो नित्यं वायुः सर्वत्रगो महान् ।  
+तथा सर्वाणि भूतानि मत्स्थानीत्युपधारय ॥ ६ ॥
+
+एवमनेन प्रकारेण मयि अनवच्छिन्नमहिम्नि स्थितानि  
+आधेयत्वमापन्नानि तत्तद्देशगतानि सूक्ष्माणि महान्ति च भूतानि  
+उपधारय बुध्यस्व । कथम् । यथा आकाशे निरवच्छेदव्याप्तौ नित्यं  
+सदैव स्थितः वायुः । कीदृशः । सर्वत्रगः तत्र तत्र देशे गतः  
+कृतव्याप्तिः महान् च अन्यापेक्षया व्यापकः । एवं
+
+प्. २०१) मत्स्थानि भूतानि बुध्यस्व । अत्र इदं तात्पर्यम् यथा वायोः  
+सर्वत्र सर्वगतत्वमहत्त्वादयो धर्मा  
+अपर्यन्ताकाशावकाशैकनिबन्धनाः, तथा सर्वभूतानां सर्वे  
+धर्मा मत्स्वभावानुप्रवेशैकनिबन्धना इति ॥ ६ ॥
 </details>
 </details>
 
@@ -279,6 +328,16 @@ this is also not possible. The relationship between the attribute and the posses
 between the leg and the man is also Samavaya Sambandha. Such relationship does not exist between Brahman and the objects or the elements.The third kind of relationship; viz.; Tadatmya Sambandha is seen to exist between milk and water; fire and the iron ball. Milk shares its alities of sweetness and whiteness with water. Fire shares its alities of brilliance; heat and redness with the hot iron ball. This too is not possible between Brahman and the objects or the elements;
 because Brahman is ExistenceKnowledgeBliss Absolute and allfull and perfect whereas the elements are insentient; finite and painful. How can they with ite contrary alities have Tadatmya Sambandha with BrahmanTherefore it can be admitted that the elemtns have only got Kalpita Sambandha (superimposition) with Brahman. That object which is superimposed on the substratum or support exists in name only. It does not exist in reality. Brahman is the support or the substratum for this world of names and forms. World here includes all beings and their three kinds of bodies (physical; mental and causal). Therefore; the elements or the beings in this world are not really rooted in Brahman. They do not really dwell in Brahman. It is all in name only.Vayu also means Sutratman or Hiranyagarbha. Bhuta also means the individual consciousness. Just as the ether in the pot is not distinct from the universal ether before the origin and after the destruction of the pot and even when the pot exists; and it is of the nature of the universal soul is of the nature of Brahman during the three periods of time; past;
 present and future.Just as all efects exist in a state of nondifference in their material cause before they appear; during their period of existence and after their destruction; so also the individual souls are not different from Brahman before the origin of the various limiting adjuncts like mind; intellect; etc.;,during the period of their existence and after their destruction.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+As the vast wind blowing everywhere ever abides in space, know, even so do all beings abide in Me.
+</details>
+
+<details><summary>Telang</summary>
+
+As the great and ubiquitous atmosphere always remains in space, know that similarly all entities live in me.
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "159 धृतराष्ट्र और संजयका स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'After the soldiers had been arrayed thus in order of battle (on the field of Kurukshetra), what, O bull among Brahmanas, did the Kauravas then do, urged as they were by destiny itself?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा व्यूढेष्वनीकेषु कुरुक्षेत्रे द्विजर्षभ।  
@@ -58,6 +63,13 @@ _जनमेजयने पूछा—_ द्विजश्रेष्ठ!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After the soldiers, O bull of the Bharata race, had been arrayed thus in order of battle, Dhritarashtra, O, king, said these words to Sanjaya.'
+
+"Dhritarashtra said, 'Come, O Sanjaya, tell me with the fullest details all that hath happened in the encampment of the Kuru and the Pandava troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +113,11 @@ _वैशम्पायनजीने कहा—_ भरतकुलभू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I regard destiny to be superior, and exertion useless, for although I understand the evil consequences of war that will lead only to ruin, still I am unable to restrain my son who rejoices in gambling and considers deceit to be wisdom. Understanding everything, I am not yet able to secure my own welfare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्टमेव परं मन्ये पौरुषं चाप्यनर्थकम्।  
@@ -138,6 +155,11 @@ _वैशम्पायनजीने कहा—_ भरतकुलभू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Suta, my understanding is capable of seeing the defects (of measures), but when I approach Duryodhana, that understanding of mine turneth away (from that right path).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवत्येव हि मे सूत बुद्धिर्दोषानुदर्शिनी।  
@@ -157,6 +179,13 @@ _वैशम्पायनजीने कहा—_ भरतकुलभू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When such is the case, O Sanjaya, that will be which must be. Indeed, the sacrifice of one's corporeal body in battle is the laudable duty of every Kshatriya.'
+
+"Sanjaya said, 'This question, O great king, that thou hast put, is indeed, worthy of thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +212,11 @@ _वैशम्पायनजीने कहा—_ भरतकुलभू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee not, however, to impute entire fault to Duryodhana only.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वद्युक्तोऽयमनुप्रश्नो महाराज यथेच्छसि ।  
@@ -203,6 +237,11 @@ _संजयने कहा—_ महाराज! आपने जो कु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen to me, O king, as I speak of this exhaustively. That man who cometh by evil in consequence of his own misconduct, should never impute the fault to either time or the gods. O great king, he amongst men who perpetrateth every wicked act, deserveth to be slain in consequence of his perpetrating those acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +275,11 @@ _संजयने कहा—_ महाराज! आपने जो कु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Afflicted with injuries in consequence of the match at dice, the sons of Pandu, however, with all their counsellors quietly bore all those injuries, looking up, O best of men, to thy face alone. Hear from me fully, O king, of the slaughter that is about to take place in battle, of steeds and elephants and kings endued with immeasurable energy. Hearing patiently, O thou that art endued with great wisdom, of the destruction of the world in the fierce battle that has been brought about, come to this conclusion and no other, viz., that man is never the agent of his acts right or wrong. Indeed, like a wooden machine, man is not an agent (in all he does).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +357,11 @@ _संजयने कहा—_ महाराज! आपने जो कु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this respect, three opinions are entertained; some say that everything is ordained by God; some say that our acts are the result of free-will; and others say that our acts are the result of those of our past lives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थिरो भूत्वा महाप्राज्ञ सर्वलोकक्षयोदयम्।  
@@ -353,6 +402,11 @@ _संजयने कहा—_ महाराज! आपने जो कु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen then, therefore, with patience, to the evil that hath come upon us.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

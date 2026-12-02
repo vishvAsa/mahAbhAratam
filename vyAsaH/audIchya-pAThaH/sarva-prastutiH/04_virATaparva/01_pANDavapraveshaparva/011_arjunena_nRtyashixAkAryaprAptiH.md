@@ -66,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Next appeared at the gate of the ramparts another person of enormous size and exquisite beauty decked in the ornaments of women, and wearing large ear-rings and beautiful conch-bracelets overlaid with gold. And that mighty-armed individual with long and abundant hair floating about his neck, resembled an elephant in gait. And shaking the very earth with his tread, he approached Virata and stood in his court.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहू च दीर्घान् प्रविकीर्य मूर्धजान्  
@@ -98,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding the son of the great Indra, shining with exquisite lustre and having the gait of a mighty elephant,--that grinder of foes having his true form concealed in disguise, entering the council-hall and advancing towards the monarch, the king addressed all his courtiers, saying, 'Whence doth this person come?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +168,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have never heard of him before.' And when the men present spoke of the newcomer as one unknown to them, the king wonderingly said, 'Possessed of great strength, thou art like unto a celestial, and young and of darkish hue, thou resemblest the leader of a herd of elephants. Wearing conch-bracelets overlaid with gold, a braid, and ear-rings, thou shinest yet like one amongst those that riding on chariots wander about equipped with mail and bow and arrows and decked with garlands and fine hair. I am old and desirous of relinquishing my burden. Be thou like my son, or rule thou like myself all the Matsyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +269,13 @@ _अर्जुन बोले—_ मैं वेणी-रचना अच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seemeth to me that such a person as thou can never be of the neuter sex.'
+
+"Arjuna said, 'I sing, dance, and play on instruments. I am proficient in dance and skilled in song.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नार्हस्तु वेषोऽयमनूर्जितस्ते  
@@ -286,6 +308,11 @@ _विराटने कहा—_ नरदेवसिंह! ओज और 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lord of men, assign me unto (the princess) Uttara. I shall be dancing-master to the royal maiden. As to how I have come by this form, what will it avail thee to hear the account which will only augment my pain?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +349,11 @@ _अर्जुनने कहा—_ नरदेव! मैं गाता,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know me, O king of men, to be Vrihannala, a son or daughter without father or mother.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +425,13 @@ _विराट बोले—_ बृहन्नले! मैं तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Virata said, 'O Vrihannala, I give thee what thou desirest. Instruct my daughter, and those like her, in dancing. To me, however, this office seemeth unworthy of thee. Thou deserves! (the dominion of) the entire earth girt round by the ocean.'
+
+"Vaisampayana continued, 'The king of the Matsyas then tested Vrihannala in dancing, music, and other fine arts, and consulting with his various ministers forthwith caused him to be examined by women.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहन्नलां तामभिवीक्ष्य मत्स्यराट्  
@@ -429,6 +468,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And learning that this impotency was of a permanent nature, he sent him to the maiden's apartments. And there the mighty Arjuna began giving lessons in singing and instrumental music to the daughter of Virata, her friends, and her waiting-maids, and soon won their good graces. And in this manner the self-possessed Arjuna lived there in disguise, partaking of pleasures in their company, and unknown to the people within or without the palace.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "12 अभिसन्धाय तु"
 
 17.12 That sacrifice, performed to gain fruits, full of ostentation and with fame as its aim, know that sacrifice to be characterised by Rajas.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But that Yajña, know, Bharata-Chief! is Rājasa, which with an aim for fruit and for display—, one performs.'
+</details>
 </details>
 
 </div>
@@ -101,9 +106,26 @@ Bharata.
 योग्यत्वसूचनम्।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 अभिसन्धायेति। हे भरतश्रेष्ठ! फलमभिसन्धाय दम्भार्थमपि चैव इज्यत इति यत् तं यज्ञं राजसं विद्धि। यदिज्यते तमिति वा। यदिति सामान्ये नपुंसकम् , यः इत्यर्थः। यथाविधि फलाभिसन्धिमता क्रियमाणः, यथाविधि दाम्भिकेन क्रियमाणश्च यज्ञो राजस इत्युच्यत इत्यर्थः॥१२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That which is offered, O best of the Bharatas, with a view to reward and for ostentation, know it to be a Râjasic worship.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अभिसंधायेति । स्वर्गादिफलार्थं वा दम्भार्थं वा क्रियमाणो यज्ञो राजस इत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अभिसंधायेति । भरतानां कौरवाणां श्रेष्ठत्वात् हे भरतश्रेष्ठ ! तुशब्दः सत्त्वयज्ञवैलक्षण्यद्योतकः । स्वर्गादि फलमभिसंधायोद्दिश्य दम्भार्थं महत्त्वख्यापनार्थमपि च यो यज्ञ इज्यते तं यज्ञं राजसं विद्धि चित्तशुद्ध्यनुपयोगात् ।  
+तामसयज्ञमाह—
 </details>
 </details>
 
@@ -120,6 +142,11 @@ Bharata.
 <details><summary>जयतीर्थः</summary>
 
 ॥17.12॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+But that which is performed with the hope of some reward, as also for ostentation, O the foremost of Bharatas, understand that Yagna to be Rajasa.
 </details>
 </details>
 
@@ -204,6 +231,16 @@ Bharata.
 17.12 अभिसंधाय seeking for; तु indeed; फलम् fruit; दम्भार्थम् for ostentation; अपि also; च and; एव even; यत् which; इज्यते is offered;
 भरतश्रेष्ठ O best of the Bharatas; तम् that; यज्ञम् sacrifice; विद्धि
 know; राजसम् Rajasic.Commentary If anyone performs a sacrifice in order to obtain; heaven; son; wealth; or name and fame; then it is a sacrifice of a Rajasic nature. The performer of this kind of sacrifice has the motive of increasing his own importance; for popularising his own name in the world; for gaining some reward; for showing himself off as a great; pious and learned man; for making an exhibition of his riches for his own glorificaion. He has no aspiration for attaining the knowledge of the Self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But know that sacrifice to be Rājasika, O best of the Bharatas, which is performed aiming at its fruit, as also for ostentation.
+</details>
+
+<details><summary>Telang</summary>
+
+But when a sacrifice is performed, O highest of the descendants of Bharata! with an expectation of fruit (from it), and for the purpose of ostentation, know that sacrifice (to be) passionate.
 </details>
 </details>
 

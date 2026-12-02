@@ -46,6 +46,13 @@ title = "40 नमः पुरस्तादथ"
 
 11.40 You, of infinite prowess and measureless heroic action, pervade all beings as their very Self and therefore, are, in reality all of them. Terms, naming all other entities, are truly naming You; for they, both sentient as well as non-sentient, constitute Your body, and as such are just Your modes. Therefore You alone, having them all as Your modes, are signified by all terms standing for them. In the texts, 'O by You of infinite form, is the cosmos pervaded' (11.38) and 'You pervade all, and hence are all' (11.40), it is clearly stated that the pervasion as the Self is the only rationale for speaking of them as one with You, in the sense of co-ordinate predication as in the text, 'You are the imperishable and also being and non-being' (11.37) and 'You are Vayu, Yama and Agni' (11.39).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+39-39½. 'Homage, homage to Thee! a thousand times again and again homage, homage to Thee; homage before, and homage behind to Thee; homage to Thee, O All,footnote{Sarvaḥ = The twenty fifth name of Vishṇu, Vide Mahābhā: Ud: Parva: 70-13. 'Asatascha sataschaiva sarvasya prabhavāpyayaḥ sarvasyacha parijñānāt Sarvam enam prachakshate.' and Tait: Nārā VI-50: 'Sa vai sarvam idam.' Gītā. XI-40, explains the term.} from every side'.
+
+'O Infinite Energy! of infinite prowess art Thou. Thou dost interpenetrate all things. So art Thou the All'.footnote{Sarvaḥ = The twenty fifth name of Vishṇu, Vide Mahābhā: Ud: Parva: 70-13. 'Asatascha sataschaiva sarvasya prabhavāpyayaḥ sarvasyacha parijñānāt Sarvam enam prachakshate.' and Tait: Nārā VI-50: 'Sa vai sarvam idam.' Gītā. XI-40, explains the term.}
+</details>
 </details>
 
 </div>
@@ -136,9 +143,26 @@ hence; asi, You are; sarvah, All, i.e., no entity exists without You.
 व्याप्नोषि ततस्तस्मात्सर्वोऽसि। त्वदतिरिक्तं किमपि नास्तीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ४०</summary>
 
 नम इति। पृष्ठतः पश्चिमदिशीत्यर्थः। हे सर्व! ते सर्वत एव नमोऽस्तु। पूर्वपश्चिमातिरिक्तदिक् षट्कग्रहणं सर्वतःशब्दादिह। हे सर्व! सर्वात्मकेत्यर्थः। सर्वतः स्थितायेति शेषः। ते नम इति वा अन्वयः। ननु कुतोऽहं सर्वः? अत आह— अनन्तेति। यत इति शेषः। अनन्तवीर्यामितविक्रमस्त्वं सर्वं समाप्नोषि तत् सर्वोऽसि। अनन्तं वीर्यं यस्य सोऽनन्तवीर्यः। अमितो विक्रमो यस्य सोऽमितविक्रमः। द्वयोः कर्मधारयः। अमितविक्रमपदवैयर्थ्यं वारयति— वीर्यवानपीति। मन्दपराक्रमो वा भवेदिति शेषः। एकेनात्मनेति। स्वस्वरूपेणेत्यर्थः। चैतन्यरूपेणेति यावत्। व्याप्नोषीति। चैतन्यस्य सर्वव्यापित्वादिति भावः। आत्मभूतेन त्वया सर्वस्य व्याप्तत्वेन सर्वात्मा त्वं सर्वशब्दवाच्योऽसीत्यर्थः। अत इति। सर्वव्यापित्वात् तवेत्यर्थः॥४०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Hail to Thee before and behind! Hail to Thee on every side! O All! Thou, infinite in power and infinite in daring, pervadest all; wherefore Thou art All.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नम इति । हे सर्व सर्वात्मन् सर्वात्मने ते पुरस्तात्पृष्ठतोपि नमः सर्वतः सर्वत्रापि ते नमोस्तु । हे सर्वेति विशेषणात्सर्वात्मनः प्रागादिदिग्विभागो यद्यपि न संभवति दिग्विभागहेतोः सूर्यस्यापि सर्वात्मन्यन्तर्भूतत्वात्तथापि नमः पुरस्तादिति स्वदृष्टिगत्योक्तं न तु वस्तुगत्या । न तु हे सर्वेति नाम्नोक्तं नत्वर्थत इति मन्तव्यम् । तथात्वे अनन्तजगन्निवासेति त्वमादिदेव इत्यादिवाक्यार्थव्याघातप्रसंगात्तत एव सर्वशब्दार्थं स्वयमेव निर्वृत्यानन्तेत्यादिना तत्सिद्धौ हेतुमाह-अनन्तवीर्यामितविक्रम इति । सर्वतो विशिष्य ईरयितुं प्रसारयितुं योग्यं वीर्यं तेजः । विक्रमशब्देन व्यापनशीलत्वं लक्ष्यते । अनन्तं वीर्यं यस्य सः अमितो विक्रमो यस्य सः । उभयोः कर्मधारये अनन्तवीर्यामितविक्रमः । हेतुगर्भितमिदं विशेषणम् । अनन्तवीर्यामितविक्रमत्वात्त्वं सर्वं जगद्यतः समाप्नोषि बहिरन्तःसर्वतो वह्निरयःपिण्डमिव वीर्येण तेजसा स्फूर्त्या विक्रमेण सत्तया च सम्यग्व्याप्तवानसि तत एव सर्वोऽसि । सर्वात्मकोऽसीत्यर्थः । एतेन नामरूपात्मकं जगत्सर्वं त्वमेव त्वत्तोऽन्यदणुमात्रमपि निरात्मकत्वान्निरूपयितुं न संभवतीति सूचितम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नम इति । पुरस्तात्पूर्वस्यां दिशि ते तुभ्यं नमो ऽस्तु । अथ पृष्ठतो ऽपि हे सर्व सर्वात्मन्! सर्वत एव सकलदिक्षु विद्यमानाय ते तुभ्यं नमो ऽस्तु । अनन्तं वीर्यममितो विक्रमश्च यस्य स त्वमनन्तवीर्यामितविक्रमो ऽसि । वीर्यविक्रमशब्दयोरेकार्थत्वेन न पुनरुक्तिः शङ्कनीया, अर्थभेदसंभवात् । यथा कश्चिल्लोके वीर्यवान् शक्तिमानपि स्वरिपुविषये न पराक्रमते मन्दपराक्रमत्वात् । कश्चित्पराक्रमवानपि स्वरिपुहननशक्त्यभावान्निर्वर्यो भवति । यत एवमेकरूपेण सर्वं समस्तं जगत्समाप्नोषि ततस्त्वमेव सर्वो ऽसि । त्वद्व्यतिरिक्तं भूतं भवद्भविष्यद्वा वस्तुजातं न किंचिदस्तीत्यभिप्रायः ।  
+भगवन्माहाऽऽत्म्यापरिज्ञानजनितं स्वापराधं क्षमापयति—सखेति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -170,6 +194,11 @@ hence; asi, You are; sarvah, All, i.e., no entity exists without You.
 सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति
 भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Bow to Thee before and behind; and bow to Thee on all sides, O Perfect One; Thou art infinite force and immeasurable prowess; because Thou prevadest everything, therefore Thou art All.
+</details>
 </details>
 
 </div>
@@ -185,6 +214,16 @@ hence; asi, You are; sarvah, All, i.e., no entity exists without You.
 <details><summary>शङ्करनारायणः</summary>
 
 11.39-40 Namo namah etc. Salutation and salutation : This repetition reveals the intensity of the devotion. What has been taught by the past chapters by the Bhagavat regarding His own intrinsic nature, Arjuna - witnessing the same by perception - declares it openly by way of devotional hymn. Hence, to comment on the hymn would symply amount to the repetition \[of what has already been said by us\]. Hence, let me (11.Ag.) abstain \[from commenting on it\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नमो नमस्तेऽस्तु सहस्रकृत्वः  
+पुनश्च भूयोऽपि नमो नमस्ते ।  
+नमः पुरस्तादथ पृष्ठतस्ते  
+नमोऽस्तु ते सर्वत एव सर्व ॥ ४१ ॥
+
+सर्वं स्पष्टार्थमेतत् ॥ ४१ ॥
 </details>
 </details>
 
@@ -269,6 +308,16 @@ behind; ते to Thee; नमः salutation; अस्तु be; ते to Thee
 infinite in prowess; त्वम् Thou; सर्वम् all; समाप्नोषि pervadest; ततः
 wherefore; असि (Thou) art; सर्वः all.Commentary The words I prostrate myself before Thee; behind Thee and on every side indicate the allpervading nature of the Lord. How can the allpervading Self have front and back Finite objects only have front and back sides Arjuna imagined that there were front and back sides to the Lord and so prostrated himself in his extreme faith and devotion.O All Nothing exists without Thee. As the Self is allpervading; He is called the All.
 There is nothing except the Self.On every side; as Thou art present everywhere or in all arters.One may be powerful but may not possess the courage to kill the enemies or he may be endowed with a mild form of courge but the Lord is infinite in courage and infinite in power.Pervadest by Thy One Self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O All, salutations to You in front and from behind, salutations to You all round; You are of infinite prowess, of immeasurable valour; You pervade everything, and so You are everything.
+</details>
+
+<details><summary>Telang</summary>
+
+In front and from behind obeisance to thee! Obeisance be to thee from all sides, O you who are all! You are of infinite power, of unmeasured glory; you pervade all, and therefore you are all!
 </details>
 </details>
 

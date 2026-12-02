@@ -42,6 +42,11 @@ title = "14 सततङ् कीर्तयन्तो"
 'striving for My sake and bowing to Me in reverence.' Remembering My names connotative of My special attributes, they cry out My names -
 Narayana, Krsna, Vasudeva etc., with horripilations in every part of their bodies and with their voices tremulous and indistinct because of joy. They engage in activities for my sake, such as performing worship, and doing actions helpful to worship, lik building temples and cultivating temple gardens. They prostrate themselves on the earth like a stick, indifferent to dust, mud and the gravel, with all the eight members of their beings - the Manas, Buddhi, Ahankara, the two feet, two hands, and the head, which are bowed down under the influence of Bhakti. Aspiring for eternal communion with Me, desiring eternal union with Me, they worship Me, resolved to attain the state of servitude to Me for their entire being.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'By ever chanting hymns of Me, in firm resolve engaged in My services, falling prostrate before Me in rapt love, the hopers of eternal union with Me, meditate on Me.'
+</details>
 </details>
 
 </div>
@@ -172,9 +177,27 @@ adore are being stated:
 भगवतोऽभिप्रायः; उत्तानार्थस्तु प्रकट एव।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 सततमिति। नमस्यन्त इति। नमस्कुर्वन्तः। नन्वादित्यचन्द्रादिरूपस्येश्वरस्य नमस्कार्यत्वमस्तु नाम, कथं पुनरात्मन इति चेद्? उच्यते— परोक्षमीश्वरं यथा द्वैतिनो नमस्कुर्वन्ति, तद्वदद्वैतिन आत्मानमिति। भक्त्या नित्ययुक्ताः सर्वदा सहिताः, सदा भक्तियुक्ता इत्यर्थः। यद्वा नित्ययुक्ता अनवरतसमाहिताः। भक्तिः प्रीतिः। आत्मन उपासनं नाम आत्मस्वरूपानुसन्धानमेवेति बोध्यम् ॥१४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Always talking of Me, strenuous, firm in vows, and reverent, they worship Me with love, always devout.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सततमिति । केचन मुमुक्षवः स्वात्मतत्त्वजिज्ञासया तीव्रमोक्षेच्छावैराग्याभ्यां च ससाधनं कर्माखिलं संन्यस्य दृढव्रताः स्वजीवनादावप्यपेक्षाराहित्येन ब्रह्मचर्याऽहिंसाद्युत्तमधर्मेण बहिरन्तरिन्द्रियनिग्रहेण च दृढं विच्छित्तिरहितं ज्ञानसंपादनपरत्वलक्षणं व्रतं नियमो येषां ते दृढव्रता भूत्वा सततं सर्वदा ऽआसुप्तेरामृतेः कालं नयेद्वेदान्तचिन्तयाऽ इति स्मरणादजस्रं मामेव प्रत्यग्लक्षणमात्मानमुद्दिश्य मत्साक्षात्कारसिद्धये. सद्गुरुसंनिधौ वेदान्तान्कीर्तयन्तः पठन्तस्तदर्थमुपपत्तिभिर्विचारयन्तो ज्ञानं यथा सिध्येत्तथा यतन्तो यत्नं कुर्वन्तः । ऽतं ह देवमात्मबुद्धिप्रकाशं मुमुक्षुर्वै शरणमहं प्रपद्येऽ इति श्रवणाच्छ्रद्धया भक्त्या च ज्ञानदातारमीश्वरं मां नमस्यन्तः प्रार्थयन्तश्चैवं नित्ययुक्ता निरन्तरनियमोपेताः शुश्रूषवो मामुपासते । यद्वा नित्यो मोक्षस्तत्सिद्धये युक्ता नियता मामुपासते । ऽसततं कीर्तयन्तो माम्ऽ इत्यनेन नामकीर्तनं विवक्षितमिति मूढबुद्धिभिर्न मन्तव्यम्, उपक्रमविरोधात्प्रकरणविरोधाद्विशेषणविरोधाच्च तदत्र न सिध्यति ।  
+एवमात्मतत्त्वजिज्ञासूनां यतीनां मुमुक्षूणां वेदान्तश्रवणलक्षणमुपासनमुक्त्या, श्रवणमननाभ्यां सम्यग्विज्ञाततत्त्वानां यतीनां निदिध्यासादिलक्षणमात्मोपासनं प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सततमिति । केचिदनन्यभक्त्या साधनचतुष्टयसंपत्तौ नित्ययुक्ताः संन्यासिनः प्रणवमहावाक्यैः प्रत्यगभिन्नब्रह्मरूपं वासुदेवं मां कीर्तयन्तः स्तुवन्तः सन्तः उपासते । केचिदनन्यभक्त्या स्वेन्द्रियद्वयनिग्रहे नित्ययुक्ता वानप्रस्था द्विविधं ब्रह्मचर्यमेव दृढं व्रतं येषां ते दृढव्रता भूत्वा सर्वकर्मसंन्यासलक्षणप्रत्यगभिन्नब्रह्मनिष्ठामारोढुं यतन्तो यत्नं कुर्वन्तः सर्वभूतगुहाशयं माम् उपासते । केचिन्निरतिशयप्रेमलक्षणभक्त्या नित्ययुक्ताः परमैकान्तिनो भागवताः सर्वस्वरूपिणं मां सर्वत्र पश्यन्तो नमस्यन्तश्चोपासते । ‘ईश्वरो जीवरूपेण प्रविष्टो भगवानिति । प्रणमेद्दण्डवद्भूमावाश्वचण्डालगोखरम् ॥ ’ इति श्रुतेः ।  
+पूर्वोक्ताधिकारिणः केन प्रकारेण त्वामुपासत इति तत्राह—
 </details>
 </details>
 
@@ -192,6 +215,11 @@ adore are being stated:
 
 ॥9.14॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Always praising Me, exerting themselves (in glorifying Me), firm in vows, worshipping Me with devotion, ever practising Yoga, they meditate on Me.
+</details>
 </details>
 
 </div>
@@ -207,6 +235,19 @@ adore are being stated:
 <details><summary>शङ्करनारायणः</summary>
 
 9.14 See Comment under 9.15
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सततं कीर्तयन्तश्च यतन्तश्च दृढव्रताः ।  
+नमस्यन्तश्च मां भक्त्या नित्ययुक्ता उपासते ॥ १५ ॥
+
+ते एवं दैवप्रकृत्याश्रिताः प्रबुद्धाः सततम् अव्यवधानेन  
+कीर्तयन्तः मन्त्रजपस्तुत्यादिना उद्घोषयन्तः, तथा ध्यानादिना
+
+प्. २०७) यतमानाः, तथा नमस्यन्तः ग्रहीभवन्तो मां भक्त्या  
+हेतुभूतया नित्ययुक्ताः सन्तः उपासते वाङ्मनःकायव्यापारान्  
+मदेकविषयान् कुर्वाणाः परिचरन्तीत्यर्थः ॥ १५ ॥
 </details>
 </details>
 
@@ -310,6 +351,22 @@ worship.Commentary These great souls sing My glory. They do Japa
 forbearance; truthfulness; purity; etc. They control the senses and steady the mind. They are firm in their vows of nonviolence;
 truthfulness and purity in thought; word and deed. They worship Me with great faith and devotion as the inner Self hidden in their heart. As a neophyte cannot see God face to face; he will have to worship his Guru
 (spiritual preceptor) firt and regard him as God or Brahman Himself.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Always praising Me, striving with austere vows, and bowing down to Me with devotion, always steadfast, they worship Me.
+</details>
+
+<details><summary>Telang</summary>
+
+Constantly glorifying me, and exerting themselves, firm in their vows, and saluting me with reverence, [^telang_9_p2_n1] [^telang_9_p2_n2]
+
+[^telang_9_p2_n1]: For a knowledge of the supreme, or for the means of such knowledge.
+
+[^telang_9_p2_n2]: Vows = veracity, harmlessness, &c.
+
+they worship me, being always devoted.
 </details>
 </details>
 

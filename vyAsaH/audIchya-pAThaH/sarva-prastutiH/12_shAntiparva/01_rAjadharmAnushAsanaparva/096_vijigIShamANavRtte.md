@@ -29,6 +29,11 @@ title_full = "096 राजाके छलरहित धर्मयुक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'A king should never desire to subjugate the earth by unrighteous means, even if such subjugation would make him the sovereign of the whole earth. What king is there that would rejoice after obtaining victory by unfair means? A victory stained by unrighteousness is uncertain and never leads to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाधर्मेण महीं जेतुं लिप्सेत जगतीपतिः।  
@@ -60,6 +65,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such a victory, O bull of Bharata's race, weakens both the king and the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +111,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A warrior whose armour has fallen off, or who begs for quarter, saying, 'I am thine' or joining his hands, or who has laid aside his weapon, may simply be seized but never slain. If a hostile king be vanquished by the troops of the invader, the latter should not himself fight his vanquished foe. On the other hand, he should bring him to his palace and persuade him for a whole year to say, 'I am thy slave!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलेन विजितो यश्च न तं युध्येत भूमिपः।  
@@ -125,6 +140,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whether he says or does not say this, the vanquished foe, by living for a year in the house of his victor, gains a new lease of life. If a king succeeds in bringing by force a maiden from the house of his vanquished foe, he should keep her for a year and ask her whether she would wed him or any one else.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +196,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If she does not agree, she should then be sent back. He should behave similarly in respect of all other kinds of wealth (such as slave) that are acquired by force. The king should never appropriate the wealth confiscated from thieves and others awaiting execution.
+
+The kine taken front the enemy by force should be given away to the Brahmanas so that they may drink the milk of those animals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञा राजैव योद्धव्यस्तथा धर्मो विधीयते।  
@@ -221,6 +248,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The bulls taken from the enemy should be set to agriculture work or returned to the enemy. It is laid down that a king should fight one that is a king. One that is not a king should never strike one that is a king. If a Brahmana, desirous of peace, fearlessly goes between two contending armies, both should immediately abstain from fight. He would break an eternal rule that would slay or wound a Brahmana. If any Kshatriya breaks that rule, he would become a wretch of his order. In addition to this, that Kshatriya who destroys righteousness and transgresses all wholesome barriers does not deserve to be reckoned as a Kshatriya and should be driven from society.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +321,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A king desirous of obtaining victory should never follow such conduct.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहसानार्यभूतानि क्षिप्रमेव प्रसादयेत् ।  
@@ -338,6 +375,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What gain can be greater than victory won righteously? The excitable classes (of a kingdom recently conquered) should, without delay, be conciliated with soothing speeches and gifts. This is a good policy for the king to adopt. If instead of doing this, these men be sought to be governed with impolicy, they would then leave the kingdom and side with (the victor's) foes and wait for the accession of calamities (in order that they may then make head against the victor).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +437,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Discontented men, watching for the calamities of the king, promptly side with the latter's foes. O monarch, in times of danger.
+
+An enemy should not be deceived by unfair means, nor should be wounded mortally. For, if struck mortally, his very life may pass away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पेनापि च संयुक्तस्तुष्यत्येव नराधिपः।  
@@ -435,6 +484,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If a king possessed of little resources be gratified therewith, he would regard life alone to be much. That king whose dominions are extensive and full of wealth, whose subjects are loyal, whose servants and officers are all contented, is said to have his roots firm.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋत्विक्पुरोहिताचार्या ये चान्ये श्रुतसत्तमाः।  
@@ -455,6 +509,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king whose Ritwijas and priests and preceptors and others about him that are well-versed in all scriptures and deserving of honours are duly respected, is said to be conversant with the ways of the world. It was by such behaviour that Indra got the sovereignty of the world. It is by this behaviour that earthly kings succeed in obtaining the status of Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेनैव च वृत्तेन महीं प्राप सुरोत्तमः।  
@@ -474,6 +533,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Pratardana, subjugating his foes in a great battle, took all their wealth, including their very grain and medicinal herbs, but left their land untouched.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +564,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Divodasa, after subjugating his foes, brought away the very remnants of their sacrificial fires, their clarified butter (intended for libations), and their food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निहोत्राग्निशेषं च हविर्भोजनमेव च।  
@@ -525,6 +594,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this reason he was deprived of the merit of his conquests. King Nabhaga (after his conquests) gave away whole kingdoms with their rulers as sacrificial presents unto the Brahmanas, excepting the wealth of learned Brahmanas and ascetics.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सराजकानि राष्ट्राणि नाभागो दक्षिणां ददौ।  
@@ -544,6 +618,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The behaviour, O Yudhishthira, of all the righteous kings of old, was excellent, and I approve of it wholly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +648,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king who desires his own prosperity should seek for conquests by the aid of every kind of excellence but never with that of deceit or with pride.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

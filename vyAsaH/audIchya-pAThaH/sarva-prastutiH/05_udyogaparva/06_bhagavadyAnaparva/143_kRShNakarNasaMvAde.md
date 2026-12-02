@@ -29,6 +29,11 @@ title_full = "143 कर्णके द्वारा पाण्डवों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Hearing these beneficial and auspicious words of Kesava, Karna worshipped Krishna, the slayer of Madhu, and said these words, 'Knowing (everything), why dost thou yet, O thou of mighty arms, seek to beguile me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशवस्य तु तद् वाक्यं कर्णः श्रुत्वा हितं शुभम्।  
@@ -63,6 +68,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The destruction of the whole earth that is at hand for its cause, Sakuni, and myself, and Dussasana, and king Duryodhana, the son of Dhritarashtra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानन् मां किं महाबाहो सम्मोहयितुमिच्छसि।  
@@ -85,6 +95,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, O Krishna, a great and fierce battle is at hand between the Pandavas and the Kurus which will cover the earth with bloody mire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयमिदं कृष्ण महद् युद्धमुपस्थितम्।  
@@ -104,6 +119,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the kings and princes following the lead of Duryodhana, consumed by the fire of weapons will proceed to the abode of Yama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +145,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Diverse frightful visions are seen, O slayer of Madhu, and many terrible portents, and fierce disturbances also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वप्ना हि बहवो घोरा दृश्यन्ते मधुसूदन।  
@@ -145,6 +170,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All these omens, making the hairs (of the spectators) stand on their ends, indicate, O thou of Vrishni's race, the defeat of Dhritarashtra's son and the victory of Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पराजयं धार्तराष्ट्रे विजयं च युधिष्ठिरे।  
@@ -164,6 +194,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That fierce planet of great effulgence, Sanaischara (Saturn), is afflicting the constellation called Rohini, in order to afflict greatly the creatures of the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +225,13 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The planet Angaraka (Mars), wheeling, O slayer of Madhu, towards the constellation Jeshthya, approacheth towards Anuradhas, indicating a great slaughter of friends. Without doubt, O Krishna, a terrible calamity approacheth the Kurus when specially, O thou of Vrishni's race, the planet Mahapat afflicteth the constellation Chitra. The spot on the lunar disc hath changed its position;
+
+and Rahu also approacheth towards the sun. Meteors are falling from the sky with loud noise and trembling motion. The elephants are sending forth frightful cries, while the steeds, O Madhava, are shedding tears, without taking any delight in food and drink. They say, O thou of mighty arms, that on the appearance of these portents, a terrible calamity approacheth, productive of a great slaughter. O Kesava, amongst the steeds, elephants and soldiers, in all the divisions of Duryodhana's army, it is seen, O slayer of Madhu, that while small is the food these take, ample is the excreta they evacuate.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा चाङ्गारको वक्रं ज्येष्ठायां मधुसूदन।  
@@ -214,6 +256,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wise have said that this is an indication of defect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +307,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The elephants and steeds of the Pandavas, O Krishna, all seem to be cheerful, while all the animals wheel along their right.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्टनन्ति च मातङ्गा मुञ्चन्त्यश्रूणि वाजिनः।  
@@ -280,6 +332,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This also is an indication of their success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रादुर्भूतेषु चैतेषु भयमाहुरुपस्थितम् ।  
@@ -299,6 +356,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The same animal, O Kesava, pass by the left side of Duryodhana's army, while incorporeal voices are constantly heard (over their heads).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +422,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All this is an indication of defeat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपसव्या मृगाः सर्वे धार्तराष्ट्रस्य केशव।  
@@ -379,6 +446,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All auspicious birds, such as peacocks, swans, cranes, Chatakas, Jivajivas, and large flights of Vakas, follow the Pandavas, while vultures, Kankas, hawks, Rakshasas, wolves and bees, in flights and herds, follow the Kauravas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +555,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The drums in the army of Dhritarashtra's son yield no sounds, while those of the Pandavas yield sounds without being struck.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मांसशोणितवर्षं च वृष्टं देवेन माधव।  
@@ -535,6 +612,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wells in the midst of Duryodhana's encampment send forth loud roars like those of huge bulls. All this is an indication of defeat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकपक्षाक्षिचरणाः पक्षिणो मधुसूदन ।  
@@ -560,6 +642,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods are showering flesh and blood, O Madhava, on Duryodhana's soldiers. Vapoury edifices of great effulgence with high walls, deep trenches, and handsome porches, are suddenly appearing in the skies (over the Kuru encampment). A black circle surrounding the solar disc appears to the view. Both twilights at sunrise and sunset indicate great terrors. The jackals yell hideously. All this is an indication of defeat. Diverse birds, each having but one wing, one eye, and one leg, utter terrible cries. All this, O slayer of Madhu, indicates defeat. Fierce birds with black wings and red legs hover over the Kuru encampment at nightfall. All this is an indication of defeat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णग्रीवाश्च शकुना रक्तपादा भयानकाः।  
@@ -579,6 +666,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The soldiers of Duryodhana betray hatred for Brahmanas first, and then for their preceptors, and then for all their affectionate servants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +693,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The, eastern horizon of (Duryodhana's encampment) appeareth red; the southern of the hue of weapons; and western, O slayer of Madhu, of an earthy hue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वा दिग् लोहिताकारा शस्त्रवर्णा च दक्षिणा।  
@@ -622,6 +719,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the quarters around Duryodhana's encampment seem, O Madhava, to be ablaze. In the appearance of all these portents, great is the danger that is indicated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदीप्ताश्च दिशः सर्वा धार्तराष्ट्रस्य माधव।  
@@ -641,6 +743,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'I have in a vision, O Achyuta, beheld Yudhishthira ascending with his brothers a palace supported by a thousand columns.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -667,6 +774,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them appeared with white head-gears and in white robes. And all of them appeared to me to be seated on white seats.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतोष्णीषाश्च दृश्यन्ते सर्वे वै शुक्लवाससः।  
@@ -686,6 +798,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the midst of the same vision, thou, O Janardana, wast beheld by me to be employed in enveloping the blood-dyed earth with weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +829,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira at the same time, of immeasurable energy, ascending upon a heap of bones, was gladly eating buttered payasa of a golden cup.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्थिसंचयमारूढश्चामितौजा युधिष्ठिरः ।  
@@ -737,6 +859,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I further beheld Yudhishthira to be employed in swallowing the earth handed over to him by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरो मया दृष्टो ग्रसमानो वसुन्धराम्।  
@@ -756,6 +883,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This indicates that he will verily rule the earth I beheld that tiger among men, Vrikodara, of fierce deeds, standing on the summit, mace in hand, and as if devouring this earth. This plainly indicates that he will slay all of us in fierce battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -777,6 +909,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is known to me, O lord of the senses, that victory is there where righteousness is.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षपयिष्यति नः सर्वान् स सुव्यक्तं महारणे।  
@@ -797,6 +934,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I saw also Dhananjaya, the wielder of Gandiva, seated on the back of a white elephant, with thee, O lord of the senses, and blazing forth with great beauty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुरं गजमारूढो गाण्डीवी स धनंजयः।  
@@ -816,6 +958,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have no doubt, O Krishna, that ye will slay in battle all the kings headed by Duryodhana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -838,6 +985,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I saw Nakula and Sahadeva and that mighty car-warrior Satyaki, adorned with white bracelets, white cuirasses, white garlands, and white robes. This tiger among men were seated upon excellent vehicles borne on the shoulders of men. And I saw that umbrellas were held over the heads of all the three.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -868,6 +1020,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst the soldiers of Dhritarashtra's son, these three, O Janardana, were beheld by me decked with white head-gears. Know, O Kesava, that those three were Aswatthaman, Kripa, and Kritavarman of Satwata's race. All other kings, O Madhava, were seen by me to have blood-red head-ears.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतोष्णीषाश्च दृश्यन्ते त्रय एते जनार्दन।  
@@ -892,6 +1049,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I saw also, O thou of mighty arms, that those mighty car-warriors Bhishma and Drona, ascending on a vehicle drawn by camels, and by myself, and Dhritarashtra's son, proceeded, O lord, to the quarter, O Janardana, ruled by Agastya. This indicates that we shall soon have to proceed to Yama's abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उष्ट्रप्रयुक्तमारूढौ भीष्मद्रोणौ महारथौ ।  
@@ -913,6 +1075,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have no doubt that myself and the other kings, indeed, the entire assemblage of Kshatriyas shall have to enter into the Gandiva fire.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -971,6 +1138,11 @@ _श्रीकृष्ण बोले—_ कर्ण! निश्चय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Krishna said, 'Indeed, the destruction of the earth is at hand when my words, O Karna, do not become acceptable to thy heart. O sire, when the destruction of all creatures approacheth, wrong assuming the semblance of right leaveth not the heart.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां तात भूतानां विनाशे प्रत्युपस्थिते।  
@@ -995,6 +1167,11 @@ _श्रीकृष्ण बोले—_ कर्ण! निश्चय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Karna said, 'If, O Krishna, we come out of this great battle that will be so destructive of heroic Kshatriyas, with life, then, O thou of mighty arms may we meet here again.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1041,6 +1218,13 @@ _कर्ण बोला—_ महाबाहु श्रीकृष्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Otherwise, O Krishna, we shall certainly meet in heaven. O sinless one, it seemeth to me now that there only it is possible for us to meet.'
+
+"Sanjaya said, 'Having spoken these words, Karna closely pressed Madhava to his bosom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा माधवं कर्णः परिष्वज्य च पीडितम्।  
@@ -1085,6 +1269,11 @@ _संजय कहते हैं—_ ऐसा कहकर कर्ण भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dismissed by Kesava, he then descended from the car. And riding on his own car decked with gold, Radha's son greatly dejected, came back with us!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

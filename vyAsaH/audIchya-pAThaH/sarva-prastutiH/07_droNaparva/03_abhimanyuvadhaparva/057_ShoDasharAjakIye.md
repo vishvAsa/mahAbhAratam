@@ -29,6 +29,11 @@ title_full = "057 राजा पौरवके अद्\u200cभुत द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'The heroic king Paurava also, O Srinjaya, we hear, fell a prey to death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानं पौरवं वीरं मृतं सृञ्जय शुश्रुम।  
@@ -54,6 +59,11 @@ _नारदजी कहते हैं—_ सृंजय! हमने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king gave away a thousand times thousand horses that were all white in hue. At the Horse-sacrifice performed by that royal sage, countless number of learned Brahmanas versed in the principles of Siksha and Akshara come from diverse realms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याश्वमेधे राजर्षेर्देशाद्देशात् समीयुषाम् ।  
@@ -74,6 +84,11 @@ _नारदजी कहते हैं—_ सृंजय! हमने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These Brahmanas, purified by the Vedas, by knowledge, and by vows, and liberal and of agreeable countenances, having obtained from the king costly gifts, such as, robes and houses and excellent beds and carpets and vehicles and draft-cattle, were always delighted by actors and dancers and singers, thoroughly competent and well-versed (in their respective art), engaged in spot and ever-striving for their diversion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदविद्याव्रतस्नाता वदान्याः प्रियदर्शनाः ।  
@@ -93,6 +108,11 @@ _नारदजी कहते हैं—_ सृंजय! हमने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At each of his Sacrifices in due time he gave away as sacrificial presents ten thousand elephants of golden splendour, with the temporal juice trickling down their bodies, and cars made of gold with standards and banners.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +163,11 @@ _नारदजी कहते हैं—_ सृंजय! हमने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He also gave away, as sacrificial presents, a thousand times thousand maidens decked with ornaments of gold, and cars and steeds and elephants for mounting, and houses and fields, and hundreds of kine, by hundreds of thousand, and thousands of cowherds decked with gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +227,11 @@ _नारदजी कहते हैं—_ सृंजय! हमने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that are acquainted with the history of the past, sing this song, viz., that in that sacrifice, king Paurava gave away kine with calves, having golden horns and silver hoofs and brass milkpots, and female slaves and male slaves and asses and camels, and sheep, countless in number, and diverse kinds of gems and diverse hill-like mounds of food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रत्नानां विविधानां च विविधांश्चान्नपर्वतान् ॥ ९ ॥  
@@ -252,6 +282,11 @@ _नारदजी कहते हैं—_ सृंजय! हमने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That sacrificing king of the Angas successively performed, in the order of their merit, and according to what was competent for his own class, many auspicious sacrifices capable of yielding every object of desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गस्य यजमानस्य स्वधर्माधिगताः शुभाः।  
@@ -272,6 +307,13 @@ _नारदजी कहते हैं—_ सृंजय! हमने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When such a king, O Srinjaya, died who was superior to thee as regards the four cardinal virtues and who, superior to thee was, therefore, much more superior to thy son, thou shouldst not, saying 'Oh, Swaitya, Oh, Swaitya,' grieve for thy son who performed no sacrifice and made no sacrificial present.'" [^g7_7_57_1_n1]
+
+[^g7_7_57_1_n1]: Siksha, one of the six branches of Vedas; it may be called the orthoepy of the Vedas. Akshara, letters of the alphabet. The sense seems to be that these Brahmanas were good readers of the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

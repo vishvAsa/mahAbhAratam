@@ -31,6 +31,11 @@ title_full = "085 दुर्योधनका धृतराष्ट्र 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Meanwhile, understanding from his spies that the slayer of Madhu had set out, Dhritarashtra, with his hair standing erect, respectfully addressing the mighty-armed Bhishma and Dorna and Sanjaya and the illustrious Vidura, said these words unto Duryodhana and his counsellors, 'O scion of Kuru's race, strange and wonderful is the news that we hear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा दूतैः समाज्ञाय प्रयान्तं मधुसूदनम्।  
@@ -82,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men, women and children, are talking of it. Others are speaking of it respectfully, and others again assembled together. Within houses where men congregate and in open spots, people and discussing it. All say that Dasarha of great prowess will come hither for the sake of Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपायास्यति दाशार्हः पाण्डवार्थे पराक्रमी।  
@@ -101,6 +111,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The slayer of Madhu is, by all means, deserving of honour and worship at our hands. He is the Lord of all creatures, and on him resteth the course of every thing in the universe. Indeed, intelligence and prowess and wisdom and energy, all reside in Madhava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +157,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Worthy of honour at the hands of all righteous persons he is the foremost of all men, and is, indeed, eternal Virtue. If worshipped he is sure to bestow happiness; and if not worshipped fie is sure to inflict misery. If that smiter of foes, Dasarha be gratified with our offerings, all our wishes may be obtained by us, through his grace, in the midst of the kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेत् तुष्यति दाशार्ह उपचारैररिंदमः।  
@@ -167,6 +187,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O chastiser of foes, make without loss of time every arrangement for his reception. Let pavilions be set up on the road, furnished with every object of enjoyment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पूजार्थमद्यैव संविधत्स्व परंतप।  
@@ -186,6 +211,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O mighty-armed son of Gandhari, make such arrangements that he may be gratified with thee. What doth Bhishma think in this matter?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +237,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this, Bhishma and others, all applauding those words of king Dhritarashtra, said,--'Excellent.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीष्मादयः सर्वे धृतराष्ट्रं जनाधिपम्।  
@@ -226,6 +261,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Duryodhana then, understanding their wishes, ordered delightful sites to be chosen for the erection of pavilions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +309,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many pavilions were thereupon constructed abounding with gems of every kind, at proper intervals and at delightful spots.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसनानि विचित्राणि युतानि विविधैर्गुणैः।  
@@ -299,6 +344,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king sent thither handsome seats endued with excellent qualities, beautiful girls, and scents and ornaments, and fine robes, and excellent viands, and drink of diverse qualities, and fragrant garlands of many kinds. And the king of the Kurus took especial care to erect, for the reception of Krishna, a highly beautiful pavilion at Vrikasthala, full of precious gems.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषतश्च वासार्थं सभां ग्रामे वृकस्थले।  
@@ -319,6 +369,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having made all these arrangements that were god-like and much above the capacity of human beings, king Duryodhana informed Dhritarashtra of the same.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् विधाय वै सर्वं देवार्हमतिमानुषम्।  
@@ -338,6 +393,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kesava, however, of Dasarha's race, arrived at the capital of the Kurus, without casting a single glance at all those pavilions and all those gems of diverse kinds.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

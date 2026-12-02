@@ -28,6 +28,11 @@ title_full = "198 देवर्षि नारदद्वारा शिब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "And the son of Pandu once more addressed Markandeya, saying, 'Tell us again of the great good fortune of kings.' And Markandeya said, 'There came unto the horse-sacrifice of king Ashtaka of Viswamitra's race, many kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूय एव महाभाग्यं कथ्यतामित्यब्रवीत् पाण्डवो मार्कण्डेयम्। अथाचष्ट मार्कण्डेयः। अष्टकस्य वैश्वामित्रेरश्वमेधे सर्वे राजानः प्रागच्छन्॥१॥
@@ -51,6 +56,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there came unto that sacrifice the three brothers also of that king, viz., Pratardana, Vasumanas, and Sivi, the son of Usinara. And after the sacrifice was completed, Ashtaka was proceeding on his car along with his brothers when they all beheld Narada coming that way and they saluted the celestial Rishi and said unto him, 'Ride thou on this car with us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातरश्चास्य प्रतर्दनो वसुमनाः शिबिरौशीनर इति। स च समाप्तयज्ञो भ्रातृभिः सह रथेन प्रायात्। ते च नारदमागच्छन्तमभिवाद्यारोहतु भवान् रथमित्यब्रुवन्॥२॥
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Narada, saying, So be it, mounted on the car, and one among those kings having gratified the holy and celestial Rishi Narada, said, O Holy One, I desire, to ask thee something.' And the Rishi said, 'Ask.' And the person, thus permitted, said, 'All four of us are blessed with long lives and have indeed every virtue. We shall, therefore, be permitted to go to a certain heaven and dwell there for a long period. Who amongst us, however, O king, shall fall down first?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तथेत्युक्त्वा रथमारुरोह । अथ तेषामेकः सुरर्षिं नारदमब्रवीत् । प्रसाद्य भगवन्तं किञ्चिदिच्छेयं प्रष्टुमिति ॥ ३ ॥
@@ -86,6 +101,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus questioned the Rishi said, 'This Ashtaka shall first come down.' And thereupon the enquirer asked, 'For what cause?' And the Rishi answered, 'I lived for a few days in the abode of Ashtaka. He carried me (one day) on his car out of the town and there I beheld thousands of kine distinguished from one another by difference of hue.
+
+And beholding those kine I asked Ashtaka whose they were and Ashtaka answered me, saying, 'I have given away these kine. By this answer he gave expression to his own praise. It is for this answer of his that Ashtaka shall have to come down.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after Narada had said so, one of them again enquired, saying, 'Three of us then will stay in heaven. Amongst us three, who shall fall down first?' And the Rishi answered, Pratardana.' And the enquirer asked, 'For what cause?' And the Rishi answered, 'I lived for some days in the abode of Pratardana also. And he carried me on his car one day. And while doing so, a Brahmana asked him saying, 'Give me a horse!' And Pratardana replied, 'After returning, I will give thee one!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतर्दन इत्यब्रवीदृषिः। तत्र किं कारणं प्रतर्दनस्यापि गृहे मयोषितं स मां रथेनानुप्रावहत्॥६॥  
@@ -178,6 +205,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thereupon the Brahmana said, 'Let it be given to me soon.' And as the Brahmana spoke those words, the king gave unto him the steed that had been yoked on the right-hand wheel of the car. And there came unto him another Brahmana desirous of obtaining a steed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +257,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king having spoken to him in the same way, gave him the steed that had been yoked on the left wheel of his car. And having given away the horse unto him, the king proceeded on his journey. And then there came unto the king another Brahmana desirous of obtaining a horse. And the king soon gave him the horse on the left front of his car, unyoking the animal. And having done so, the king proceeded on his journey.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसुमना अवतरेदित्यब्रवीदृषिः ॥ ११ ॥
@@ -243,6 +280,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then there came unto the king another Brahmana desirous of obtaining a horse.
+
+And the king said unto him, 'Returning, I will give thee a horse.' But the Brahmana said, 'Let the steed be given to me soon.' And the king gave him the only horse he had. And seizing the yoke of the car himself, the king began to draw it. And as he did so, he said, 'There is now nothing for the Brahmanas.' The king had given away, it is true, but he had done so with detraction. And for that speech of his, he shall have to fall down from heaven. And after the Rishi had said so, of the two that remained, one asked, 'Who amongst us two shall fall down?' And the Rishi answered, 'Vasumanas.' And the enquirer asked, 'For what reason?' And Narada said, 'In course of my wanderings I arrived at the abode of Vasumanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं कारणमित्यपृच्छदथाचष्ट नारदः । अहं परिभ्रमन् वसुमनसो गृहमुपस्थितः ॥ १२ ॥
@@ -260,6 +304,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at that time the Brahmanas were performing the ceremony of Swastivachana for the sake of a flowery car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +362,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And I approached the king's presence. And after the Brahmanas had completed the ceremony, the flowery car became visible to them. And I praised that car, and thereupon the king told me, 'Holy one, by thee hath this car been praised.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कदाचित् पुनरप्यहमुपस्थितः पुनरेव च रथप्रयोजनमासीत्। सम्यगयमेष भगवत इत्येवं राजाब्रवीदिति पुनरेव तृतीयं स्वस्तिवाचनं समभावयमथ राजा ब्राह्मणानां दर्शयन् मामभिप्रेक्ष्याब्रवीत्। अथो भगवता पुष्परथस्य स्वस्तिवाचनानि सुष्ठु सम्भावितानि एतेन द्रोहवचने नावतरेत्॥१५॥
@@ -337,6 +391,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let this car, therefore, be thine.' And after this I went to Vasumanas another time when I was in need of a (flowery) car. And I admired the car, and the king said, 'It is thine.' And I went to the king a third time and admired the car again.
+
+And even then the king exhibiting the flowery car to the Brahmanas, cast his eyes on me, and said, 'O holy one, thou hast praised the flowery car sufficiently." And the king only said these words, without making me a gift of that car. And for this he will fall down from heaven.'
+
+"And one among them said, 'Of the one who is to go with thee, who will go and who will fall down?' And Narada answered, saying, 'Sivi will go, but I will fall down.' 'For what reason?' asked the enquirer. And Narada said, 'I am not the equal of Sivi. For one day a Brahmana came unto Sivi and addressing him, said, 'O Sivi, I came to thee for food.' And Sivi replied unto him, saying. 'What shall I do? Let me have thy orders.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैकेन यातव्यं स्यात् कोऽवतरेत् पुनर्नारद आह शिबिर्यायादहमवतरेयमत्र किं कारणमित्यब्रवीत्। असावहं शिबिना समो नास्मि यतो ब्राह्मणः कश्चिदेनमब्रवीत्॥१६॥  
@@ -355,6 +418,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Brahmana answered, 'This thy son known by the name of Vrihadgarbha should be killed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +466,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, cook him for my food.' And hearing this, I waited to see what would follow. And Sivi then killed his son and cooking him duly and placing that food in a vessel and taking it upon his head, he went out in search of the Brahmana and while Sivi was thus seeking, for the Brahmana, some one told him, The Brahmana thou seekest, having entered thy city, is setting fire to thy abode and he is also setting fire, in wrath, to thy treasury, thy arsenal, the apartments of the females and thy stables for horses and elephants.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शिबिस्तथैवाविकृतमुखवर्णो नगरं प्रविश्य ब्राह्मणं तमब्रवीत् सिद्धं भगवन्नन्नमिति ब्राह्मणो न किंचिद् व्याजहार विस्मयादधोमुखश्चासीत्॥२०॥
@@ -416,6 +489,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sivi heard all this, without change of colour, and entering his city spoke unto the Brahmana, 'O holy one, the food has been cooked.' And the Brahmana hearing this spoke not a word and from surprise he stood with downcast looks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रासादयद् ब्राह्मणं भगवन् भुज्यतामिति । मुहूर्तादुद्वीक्ष्य शिबिमब्रवीत् ॥ २१ ॥
@@ -433,6 +511,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sivi with a view to gratifying the Brahmana said, 'O holy one, eat thou this.' And the Brahmana looking at Sivi for a moment said, 'Eat it thyself.' And thereupon Sivi said, 'Let it be so.' And Sivi cheerfully taking the vessel from his head desired to eat it and thereupon the Brahmana caught hold of Sivi's hand and addressing him said, 'Thou hast conquered wrath. There is nothing that thou canst not give unto the Brahmanas.' And saying this, that Brahmana adored Sivi, and then as Sivi cast his eyes before him, he beheld his son standing like a child of the gods, decked in ornaments and yielding a fragrance from his body and the Brahmana, having accomplished all this, made himself visible and it was Vidhatri himself who had thus come in that guise to try that royal sage, and after Vidhatri had disappeared, the counsellors addressed the king, saying, 'Thou knowest everything. For what didst thou do all this?' And Sivi answered, 'It was not for fame, nor for wealth, nor from desire of acquiring objects of enjoyment that I did all this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +539,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This course is not sinful. It is for this that I do all this. The path which is trodden by the virtuous is laudable. My heart always inclineth towards such a course. This high instance of Sivi's blessedness I know, and I have, therefore, narrated it duly!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

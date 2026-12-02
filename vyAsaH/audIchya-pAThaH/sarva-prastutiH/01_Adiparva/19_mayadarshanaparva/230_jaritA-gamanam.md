@@ -35,6 +35,13 @@ title_full = "230 जरिता और उसके बच्चोंका �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Khandava-daha Parva continued)
+
+"Vaisampayana said, 'Hearing those words of her sons Jarita continued, 'The little mouse that had come out of this hole was seized by a hawk with his claws and carried away hence. Therefore, ye may fearlessly enter this hole now.' The young ones replied, 'We are not by any means certain of that mouse having been taken away by the hawk. There may be other mice living here. From them we have every fear. Whereas it is doubtful whether fire will at all approach us here. Already we see an adverse wind blowing the flames away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माद् बिलान्निष्पतितमाखुं श्येनो जहार तम्।  
@@ -92,6 +99,11 @@ _शाङ्‌र्गक बोले—_ हम किसी तरह य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If we enter the hole, death is certain at the hands of the dwellers in the hole.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संशयो वह्निरागच्छेद् दृष्टं वायोर्निवर्तनम्।  
@@ -106,6 +118,11 @@ _शाङ्‌र्गक बोले—_ हम किसी तरह य�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 वह्निरागच्छेदित्यत्र संशयः यतो वायोः सकाशाद्वह्नेर्निवर्तनं दृष्टम् ॥३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+संशयं ह्यग्निः इत्यत्र संशयो यथा भवति तथा अग्निरागच्छेद्धि । अग्न्यगमनं तु सन्दिग्धमिति भावः । वायोः विपरीतवायोः सकाशात् अग्नेर्निवर्तनं दृष्टं हि ।
 </details>
 </details>
 
@@ -143,6 +160,11 @@ _शाङ्‌र्गक बोले—_ हम किसी तरह य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But if we remain where we are, death is uncertain. O mother, a position in which death is uncertain is better than that in which it is certain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +221,11 @@ _जरिताने कहा—_ बच्चो! जब पक्षिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is thy duty, therefore, to escape thyself, for, if thou livest thou mayest obtain other children as good.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +315,11 @@ _शाङ्‌र्गका बोले—_ माँ! बाजने च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Their mother then said, 'Ye children, I myself saw the mighty hawk, that best of birds, swoop down and fly away with the mouse from the hole. And while he was flying away swiftly, I followed him behind and pronounced blessing on him for his having taken away the mouse from the hole. I said unto him. 'O king of hawks, because thou art flying away with our enemy, the mouse, in thy claws, mayest thou, without a foe, live in heaven with a golden body.' Afterwards when that hawk devoured the mouse, I came away, obtaining his leave. Therefore, ye children, enter this hole trustfully. Ye have nothing to fear. The mouse that was its inmate was seized and taken away by the hawk in my sight.' The young ones again said, 'O mother, we do not by any means know that the mouse hath been carried away by the hawk. We cannot enter this hole in the ground without being certain of the fact.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं तमभिजानामि हृतं श्येनेन मूषिकम्।  
@@ -313,6 +345,11 @@ _जरिताने कहा—_ बेटो! मैं जानती ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their mother said, 'I know to a certainty that the mouse hath been carried away by the hawk. Therefore, ye children, ye have nothing to fear; do what I say.' The young ones again said, 'We do not, O mother, say that thou art dispelling our fears with a false story.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वं मिथ्योपचारेण मोक्षयेथा भयाद्धि नः।  
@@ -334,6 +371,11 @@ _शाङ्‌र्गका बोले—_ माँ! तुम झूठ�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 न त्वमिति । अस्मांस्त्यक्त्वा गन्तुमिच्छन्त्यास्तव मिथ्यैवायमुपचारो न वास्तव इति भावः । समाकुलेषु सन्दिग्धेषु । ज्ञानेषु ज्ञातव्यकार्येषु । तत् बिलप्रवेशनम् । वुद्धिकृतं बुद्धिमदाचरितं नैव । बिले शत्रुसद्भावशङ्कायां सत्यां बलात्तत्र प्रवेशो न युक्तः इति भावः ॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समाकुलेषु इत्यत्र ज्ञानेषु समाकुलेषु सत्सु यत्कृतं, तत् बुद्धिकृतं बुद्ध्या कृतं नैव ।
 </details>
 </details>
 
@@ -369,6 +411,11 @@ _शाङ्‌र्गका बोले—_ माँ! तुम झूठ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For whatever is done by a person when his reason hath been disturbed can scarcely be said to be that person's deliberate act. Thou hast not been benefited by us, nor dost thou know who we are. Why dost thou, therefore, strive to protect us at so much cost to thyself? Who are we to thee? Thou art young and handsome, and capable of seeking out thy husband.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +458,11 @@ _शाङ्‌र्गका बोले—_ माँ! तुम झूठ�
 
 आयाः आगच्छेः नः अस्मान् ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अम्बायाः पुनरेव न इत्यत्र हे अम्ब नः प्रति पुनः आयाः आगच्छेः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +477,11 @@ _शाङ्‌र्गका बोले—_ माँ! तुम झूठ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Go unto thy husband. Thou shalt obtain good children again. Let us by entering the fire attain to regions of felicity. If, however, the fire consume us not, thou mayest come back and obtain us again.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +502,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'The parent bird then, thus addressed by her sons, left them in Khandava and hastily went to the spot where there was no fire and there was safety. Then Agni in haste and with fierce flames approached the spot where the sons of Mandapala were.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,6 +532,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The young birds saw the blazing fire come towards them. Then Jaritari, the eldest of the four, in the hearing of Agni, began to speak.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

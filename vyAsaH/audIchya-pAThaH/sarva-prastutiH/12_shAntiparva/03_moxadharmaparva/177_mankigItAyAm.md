@@ -29,6 +29,11 @@ title_full = "177 मंकिगीता—धनकी तृष्णास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'If any person, desiring to accomplish acts (of charity and sacrifices), fails to find (the necessary) wealth, and thirst of wealth overwhelms him, what is that which he must do for obtaining happiness?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईहमानः समारम्भान् यदि नासादयेद् धनम्।  
@@ -58,6 +63,11 @@ _युधिष्ठिरने पूछा—_ दादाजी! यद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'He that regards everything (viz., joy and sorrow, honour and insult, etc.,) with an equal eye, that never exerts himself (for gratifying his desire for earthly possessions), that practises truthfulness of speech, that is freed from all kinds of attachment, and that has no desire for action, is, O Bharata, a happy man.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +119,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These five, the ancients say, are the means for the acquisition of perfect tranquillity or emancipation. These are called Heaven. These are Religion. These constitute the highest happiness. In this connection is cited the old narrative of what Manki had sung, when freed from attachments, Listen to it, O Yudhishthira!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -128,6 +143,13 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of wealth, Manki found that he was repeatedly doomed to disappointments. At last with a little remnant of his property he purchased a couple of young bulls with a yoke for training them (to agricultural labour). One day the two bulls properly tied to the yoke, were taken out for training (in the fields). Shying at the sight of a camel that was lying down on the road, the animals suddenly ran towards the camel, and fell upon its neck. Enraged at finding the bulls fall upon its neck, the camel, endued with great speed, rose up and ran at a quick pace, bearing away the two helpless creatures dangling on either side of its neck.
+
+Beholding his two bulls thus borne away by that strong camel, and seeing that they were at the point of death, Manki began to say, 'If wealth be not ordained by destiny, it can never be acquired by even a clever man exerting himself with attention and confidence and accomplishing with skill all that is necessary towards that end. I had, before this, endeavoured by diverse means and devotion to earn wealth. Behold this misfortune brought about by destiny to the property I had! My bulls are borne away, rising and falling, as the camel is running in an uneven course. This occurrence seems to be an accident.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +201,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, those dear bulls of mine are dangling on the camel's neck like a couple of gems!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः सम्प्राप्तयोरुष्ट्रः स्कन्धदेशममर्षणः ।  
@@ -210,6 +237,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is only the result of Destiny.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियमाणौ तु तौ दम्यौ तेनोष्ट्रेण प्रमाथिना।  
@@ -229,6 +261,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Exertion is futile in what is due to Chance. Or, if the existence of anything like Exertion (as an agent in the production of results) be admitted, a deeper search would discover Destiny to be at the bottom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +319,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence, the person that desires happiness should renounce all attachment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्यम्योद्यम्य मे दम्यौ विषमेणैव गच्छतः।  
@@ -313,6 +355,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man without attachments, no longer cherishing any desire for earning wealth, can sleep happily.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वाप्युपपद्येत पौरुषं नाम कर्हिचित्।  
@@ -337,6 +384,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ho, it was well said by Suka while going to the great forest from his father's abode, renouncing everything! --Amongst these two, viz., one who obtains the fruition of all his wishes, and one who casts off every wish, the latter, who renounces all, is superior to the former who obtains the fruition of all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -383,6 +435,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No one could ever attain to the end of desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः कामानाप्नुयात्‌ सर्वान्‌ यश्चैतान् केवलांस्त्यजेत्।  
@@ -402,6 +459,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Only he that is destitute of knowledge and judgments feels an avidity for protecting his body and life.--Forbear from every desire for action. O my Soul that art possessed by cupidity, adopt tranquillity by freeing thyself from all attachments! Repeatedly hast thou been deceived (by desire and hope). How is it that thou dost not still free thyself from attachments? If I am not one that deserves destruction at thy hands, if I am one with whom thou shouldst sport in delight, then, O my wealth-coveting Soul, do not induce me towards cupidity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +515,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast repeatedly lost thy hoarded wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि नाहं विनाश्यस्ते यद्येवं रमसे मया।  
@@ -472,6 +539,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O my wealth-coveting and foolish Soul, when wilt thou succeed in emancipating thyself from the desire of wealth? Shame on my foolishness! I have become a toy of thine! It is thus that one becomes a slave of others. No one born on earth did ever attain to the end of desire, and to one that will take birth will succeed in attaining to it. Casting off all acts, I have at last been roused from sleep.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +569,13 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am now awake. Without doubt, O Desire, thy heart is as hard as adamant, since though affected by a hundred distresses, thou does not break into a hundred pieces! I know thee, O Desire, and all those things that are dear to thee! Seeking what is dear to thee, I shall feel happiness in my own Self. O Desire, I know thy root. Thou springest from Will. --I shall, therefore, avoid Will. Thou shalt then be destroyed with thy roots. The desire for wealth can never be fraught with happiness.
+
+If acquired, great is the anxiety that the acquirer feels. If lost after acquisition, that is felt as death. Lastly, respecting acquisition itself, it is very uncertain. Wealth cannot be got by even the surrender of one's person. What can be more painful than this? When acquired, one is never gratified with its measure, but one continues to seek it. Like the sweet water of the Ganges, wealth only increases one's hankering. It is my destruction. I am now awakened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -574,6 +653,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, O Desire, leave me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानामि काम त्वां चैव यच्च किंचित् प्रियं तव।  
@@ -623,6 +707,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let that Desire which has taken refuge in this my body,--this compound of (five) elements,--go whithersoever it chooses and live happily whithersoever it likes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -680,6 +769,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye all that are not of the Soul, I have no joy in you, for ye follow the lead of Msire and Cupidity! Abandoning all of you I shall take refuge in the quality of Goodness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुतर्षुल एकार्थः स्वादु गाङ्गमिवोदकम्।  
@@ -710,6 +804,13 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding all creatures in my own body and my own mind, and devoting my reason to Yoga, my life to the instructions of the wise, and soul to Brahma, I shall happily rove through the world, without attachment and without calamities of any kinds, so that thou mayst not be able to plunge me again into such sorrows! If I continue to be agitated by thee, O Desire, I shall necessarily be without a path (by which to effect my deliverance). Thou, O Desire, art always the progenitor of thirst, of grief, and of fatigue and toil. I think the grief that one feels at the loss of wealth is very keen and far greater than what one feels under any other circumstances.
+
+Kinsmen and friends disregard him that has lost his wealth. With various kinds of humiliation that number by thousands, there are many faults in property that are more painful still. On the other hand, the very small happiness that resides in wealth is mingled with pain and sorrow. Robbers slay, in the sight of all, the person that is possessed of wealth, or afflict him with various kinds of severity, or always fill him with fear. At last, after a long time, I have understood that the desire for wealth is fraught with sorrow. Whatever the object, O Desire, upon which thou settest thy heart, thou forcest me to pursue it! Thou art without judgment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -792,6 +893,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art a fool.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया हि मे प्रणुन्नस्य गतिरन्या न विद्यते।  
@@ -816,6 +922,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art difficult of being contented.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1097,6 +1208,13 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou canst not be gratified. Thou burnest like fire. Thou dost not enquire (in pursuing an object) whether it is easy or difficult of attainment. Thou canst not be filled to the brim, like the nether region. Thou wishest to plunge me into sorrow. From this day, O Desire, I am incapable of living with thee! I who had felt despair, at first, at the loss of my property, have now attained to the high state of perfect freedom from attachments. At this moment I no longer think of thee and thy train. I had, before this, felt great misery on thy account. I do not (now) regard myself as destitute of intelligence. Having adopted Renunciation in consequence of loss of my property, I can now rest, freed from every kind of fever. I cast thee off, O Desire, with all the passions of my heart.
+
+Thou shalt not again dwell with me or sport with me. I shall forgive them that will slander or speak ill of me. I shall not injure even when injured. If anybody from aversion speaks disagreeable words of me, disregarding those words I shall address him in agreeable speeches. In contentment of heart and with all my senses at case, I shall always live upon what may be got by me. I shall not contribute to the gratification of the wishes entertained by thee that art my foe. Freedom from attachment, emancipation from desire, contentment, tranquillity, truth, self-restraint, forgiveness, and universal compassion are the qualities that have now I come to me. Therefore, let Desire, cupidity, thirst, miserliness avoid me. I have now adopted the path of Goodness. Having cast off Desire and Cupidity, great is my happiness now.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् कामश्च लोभश्च तृष्णा कार्पण्यमेव च।  
@@ -1142,6 +1260,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall no longer yield to the influence of Cupidity and no longer suffer misery like a person of uncleansed soul. One is sure to obtain happiness according to the measure of the desires he may be able to cast off. Truly, he who yields himself up to Desire always suffers misery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् यत् त्यजति कामानां तत् सुखस्याभिपूर्यते।  
@@ -1161,6 +1284,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever passions connected with Desire are cast off by a person, all appertain to the quality of Passion. Sorrow and shamelessness and discontent all arise from Desire and Wealth. Like a person plunging in the hot season into a cool lake, I have now entered into Brahma, I have abstained from work. I have freed myself from grief. Pure happiness has now come to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1192,6 +1320,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The felicity that results from the gratification of Desire, or that other purer felicity which one enjoys in heaven, does not come to even a sixteenth part of that which arises upon the abandonment of all kinds of thirst!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1237,6 +1370,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Killing the principle of desire, which with the body makes an aggregate of seven, and which is a bitter foe, I have entered the immortal city of Brahma and shall pass my days there in happiness like a king!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1287,6 +1425,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Relying upon such intelligence, Manki freed himself from attachments, casting off all desires and attaining to Brahma that abode of the highest felicity. Indeed, in consequence of the loss of his two bulls Manki attained to immortality. Indeed, because he cut the very roots of desire, he attained, through that means, to high felicity.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

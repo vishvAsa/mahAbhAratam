@@ -40,6 +40,11 @@ title = "25 महर्षीणाम् भृगुरहम्"
 
 10.25 Of great seers like Marici etc., I am Bhrgu. Words are sounds that convey meaning. Of such words, I am the single-lettered word Pranava (Or Om). Of the sacrifices, I am the sacrifice of Japa (sacred formula silently repeated) which is the most prominent form of sacrificial offerings. Of immovables or mountains, I am the Himalaya.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of Maharshis, I am Bhṛigu; of speech, the monosyllable (AUṀ); of sacrifices, I am the sacrifice of japa; of the stationaries, Himālaya.’
+</details>
 </details>
 
 </div>
@@ -97,9 +102,26 @@ Japa. Sthavaranam, of the immovables, I am the Himalaya.
 शिखरवत्त्वेन चार्थभेदाददोषः।
 </details>
 
+
 <details><summary>रामरायः - २५</summary>
 
 महर्षीणामिति। महर्षयो मरीच्यादयः, तन्मध्ये भृगोरुत्कर्षः, पादे शिवफालनेत्रप्रभावापहारिनेत्रवत्त्वात् , त्रिलोकजनन्या लक्ष्म्याः एतस्मादाविर्भावाद्वा। ओङ्कारस्य पदत्वेन वाक्यत्वाभावाद् वाचां निर्धारणमस्य न सम्भवतीत्यभिप्रेत्याह— पदलक्षणानामिति। पदस्वरूपाणां गिराम् , पदानामित्यर्थः। गीर्यन्ते उच्यन्त इति गिरः इति व्युत्पत्त्या गीःशब्दस्यापि पदवाचकत्वादिति भावः। ‘ओमित्येकाक्षरं ब्रह्मे’ति श्रुतेरेकमक्षरं प्रणव एवेत्याह— ओङ्कार इति। ओङ्कारस्य शब्दत्वाच्छब्दानां मध्ये निर्धारणमस्येति बोध्यम्। ब्रह्मप्रतीकत्वाद् ब्रह्मवाचकत्वाच्च प्राशस्त्यमोङ्कारस्येति भावः। यज्ञा द्रव्ययज्ञादयः; जपयज्ञः प्रणवजपादिलक्षणयज्ञः। तस्य चित्तशुद्धिं प्रत्यन्तरङ्गत्वेन हिंसारहितत्वेन द्रव्यार्जनादिकायक्लेशानावहत्वेन च प्राशस्त्यम्। स्थावराः शिखररहिताः पर्वताः॥२५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of the Great Rishis I am Bhrigu; of words I am the one syllable 'Om;' of offerings I am the offering of Japa (silent repetition), of unmoving things the Himālaya.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+महर्षीणामिति । गिरामर्थवाचकपदानां मध्ये एकाक्षरं प्रणवोऽहम् । स्थावराणामचलानां मध्ये हिमालयोऽहम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+महर्षीणामिति । महान्तश्च ते मन्त्रद्रष्टारः ऋषयश्चेति महर्षयः । तेषां मध्ये भृगुरहमस्मीत्याह—भृगुरिति । गिरां पदात्मिकानां वाचां मध्ये प्रणवो ऽस्मीत्याह—एकमक्षरमिति । ओंकाराख्यस्यैकाक्षरस्य ब्रह्मप्रतीकत्वेन तदभिधानत्वेन प्रधानत्वात् । वाक्कायनिर्वर्त्यानां ज्योतिष्टोमादियज्ञानां मनोनिर्वर्त्ययज्ञो ऽस्मीत्याह — जपयज्ञो ऽस्मीति । तस्याहिंसाऽत्मकत्वेन सर्वयज्ञेभ्यः श्रेष्ठत्वात् । स्थिरासनानां हिमवानस्मीत्याह — हिमालय इति ।  
+अश्वत्थनारदचित्ररथकपिला मद्भूतित्वेनोपासनीया इत्याह—
 </details>
 </details>
 
@@ -117,6 +139,11 @@ Japa. Sthavaranam, of the immovables, I am the Himalaya.
 
 ॥10.25॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of the great Rishis, Bhrigu am I; of words I am the one Akshara (syllable); of all the acts of worship I am the worship called Japa (silent repetition of the sacred names, &c.); of the immoveable I am the Himâlaya; of all trees (I am) Aswattha; and of divine Rishis, Narada; of Gandharvas, Chitrartha; of Siddhas, the Muni Kapila.
+</details>
 </details>
 
 </div>
@@ -126,12 +153,33 @@ Japa. Sthavaranam, of the immovables, I am the Himalaya.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन,व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.25 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+महर्षीणां भृगुरहं गिरामस्म्येकमक्षरम् ।  
+यज्ञानां जपयज्ञोऽस्मि स्थावराणां हिमालयः ॥ २५ ॥
+
+ऋषीणां महर्षित्वादिना प्रजापतित्वादिना च महतां  
+प्रकृष्टानां मुनीनां मरीच्यङ्गिरःप्रभृतीनां मध्ये  
+भृगुरहं तस्य तदपेक्षया ज्ञानादिप्रकर्षश्रवणात् प्राधान्यम् ।  
+तथा गीर्निर्वर्त्यत्वात् गीःशब्दवाच्यानां मध्ये प्रणवाख्यम्  
+एकमक्षरम् अहम्, तस्य हि पदभूतस्य  
+विश्वरूपतातिरिक्तपरमेश्वरस्वरूपवाचकत्वात् प्राधान्यम् ।  
+यज्ञानां द्रव्यनिर्वर्त्यानां यागविशेषाणां प्रागुक्तानां  
+मध्ये जपः
+
+प्. २३४) प्रणवादिपवित्रावर्तनं, स एव यज्ञो यागविधिरहम् । यथा  
+मन्त्रजपेन देवा आराध्यन्ते, न तथा द्रव्ययज्ञादिनेति तस्य  
+प्राधान्यम् । यतः फलानभिसंधानेन जपयज्ञनिष्ठस्य यत्  
+फलं प्राप्यं, तदपेक्षया तत्तल्लोकान्तरप्राप्तिरपि निरयगतित्वेन  
+मोक्षधर्मेषु प्रतिपादिता । तथाच तत्र उक्तं
 </details>
 </details>
 
@@ -206,6 +254,16 @@ among words; अस्मि (I) am; ऐकम् the one; अक्षरम्
 among sacrifices; जपयज्ञः the sacrifice of silent repetition; अस्मि (I)
 am; स्थावराणाम् among immovable things; हिमालयः Himalayas.Commentary Manu has said Whatever else the Brahmana may or may not do; he attains salvation by Japa (silent repetition of a Mantra) alone.Bhrigu is one of the mindborn of the Creator.Himalaya The highest mountain range in the world.Japayajna There is neither injury nor loss in this Yajna.
 Therefore; it is regarded as the best of all Yajnas.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of the great sages I am Bhrigu, of words I am the monosyllable (Om), of sacrifices I am the Japa sacrifice, of immovables I am the Himālayas.
+</details>
+
+<details><summary>Telang</summary>
+
+I am Bhrigu among the great sages. I am the single syllable (Om) among words.
 </details>
 </details>
 

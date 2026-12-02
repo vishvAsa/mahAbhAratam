@@ -29,6 +29,11 @@ title_full = "060 क्रोधमें भरे हुए बलराम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Beholding the (Kuru) king struck down unfairly, what O Suta, did the mighty Baladeva, that foremost one of Yadu's race, say?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मेण हतं दृष्ट्वा राजानं माधवोत्तमः।  
@@ -53,6 +58,13 @@ _धृतराष्ट्रने पूछा—_ सूत! उस सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me, O Sanjaya, what Rohini's son, well-skilled in encounters with the mace and well acquainted with all its rules, did on that occasion!'
+
+"Sanjaya said, 'Beholding thy son struck at the thighs, the mighty Rama, that foremost of smiters, became exceedingly angry.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +111,11 @@ _संजयने कहा—_ राजन्! भीमसेनके द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Raising his arms aloft the hero having the plough for his weapon, in a voice of deep sorrow, said in the midst of those kings, "Oh, fie on Bhima, fie on Bhima!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मध्ये नरेन्द्राणामूर्ध्वबाहुर्हलायुधः ।  
@@ -124,6 +141,11 @@ _संजयने कहा—_ राजन्! भीमसेनके द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh, fie, that in such a fair fight a blow hath been struck below the navel! Never before hath such an act as Vrikodara hath done been witnessed in an encounter with the mace! No limb below the navel should be struck. This is the precept laid down in treatises!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +192,11 @@ _संजयने कहा—_ राजन्! भीमसेनके द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This Bhima, however, is an ignorant wretch, unacquainted with the truths of treatises!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +247,11 @@ _संजयने कहा—_ राजन्! भीमसेनके द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, therefore, acteth as he likes!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो लाङ्गलमुद्यम्य भीममभ्यद्रवद् बली ॥ ९ ॥  
@@ -248,6 +280,11 @@ tस्योर्ध्वबाहोः सदृशं रूपमास�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While uttering these words, Rama gave way to great wrath. The mighty Baladeva then, uplifting his plough, rushed towards Bhimasena!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +333,11 @@ tस्योर्ध्वबाहोः सदृशं रूपमास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The form of that high-souled warrior of uplifted arms then became like that of the gigantic mountains of Kailasa variegated with diverse kinds of metals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सितासितौ यदुवरौ शुशुभातेऽधिकं तदा।  
@@ -329,6 +371,11 @@ tस्योर्ध्वबाहोः सदृशं रूपमास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty Keshava, however, ever bending with humanity, seized the rushing Rama encircling him with his massive and well-rounded arms. Those two foremost heroes of Yadu's race, the one dark in complexion and the other fair, looked exceedingly beautiful at that moment, like the Sun and the Moon, O king, on the evening sky! For pacifying the angry Rama, Keshava addressed him, saying, "There are six kinds of advancement that a person may have: one's own advancement, the advancement of one's friends, the advancement of one's friends', the decay of one's enemy, the decay of one's enemy's friends, and the decay of one's enemy's friends' friends. When reverses happen to one's own self or to one's friends, one should then understand that one's fall is at hand and, therefore, one should at such times look for the means of applying a remedy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच चैनं संरब्धं शमयन्निव केशवः।  
@@ -361,6 +408,11 @@ tस्योर्ध्वबाहोः सदृशं रूपमास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandavas of unsullied prowess are our natural friends.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मन्यपि च मित्रे च विपरीतं यदा भवेत् ॥ १४ ॥  
@@ -391,6 +443,11 @@ tस्योर्ध्वबाहोः सदृशं रूपमास�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are the children of our own sire's sister! They had been greatly afflicted by their foes! The accomplishment of one's vow is one's duty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +480,11 @@ tस्योर्ध्वबाहोः सदृशं रूपमास�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Formerly Bhima had vowed in the midst of the assembly that he would in great battle break with his mace the thighs of Duryodhana. The great Rishi Maitreya also, O scorcher of foes, had formerly cursed Duryodhana, saying, 'Bhima will, with his mace, break thy thighs!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +520,11 @@ tस्योर्ध्वबाहोः सदृशं रूपमास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of all this, I do not see any fault in Bhima!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मैत्रेयेणाभिशप्तश्च पूर्वमेव महर्षिणा ।  
@@ -484,6 +551,11 @@ tस्योर्ध्वबाहोः सदृशं रूपमास�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not give way to wrath, O slayer of Pralamva! Our relationship with the Pandavas is founded upon birth and blood, as also upon an attraction of hearts. In their growth is our growth. Do not, therefore, give way to wrath, O bull among men!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,6 +589,11 @@ tस्योर्ध्वबाहोः सदृशं रूपमास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of Vasudeva the wielder of the plough, who was conversant with rules of morality, said, "Morality is well practised by the good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेववचः श्रुत्वा सीरभृत् प्राह धर्मवित् ॥ २० ॥  
@@ -548,6 +625,11 @@ tस्योर्ध्वबाहोः सदृशं रूपमास�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Morality, however, is always afflicted by two things, the desire of Profit entertained by those that covet it, and the desire for Pleasure cherished by those that are wedded to it. Whoever without afflicting Morality and Profit, or Morality and Pleasure, or Pleasure and Profit, followeth all three--Morality, Profit and Pleasure--always succeeds in obtaining great happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +665,11 @@ tस्योर्ध्वबाहोः सदृशं रूपमास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence, however, of morality being afflicted by Bhimasena, this harmony of which I have spoken hath been disturbed, whatever, O Govinda, thou mayst tell me!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिदं व्याकुलं सर्वं कृतं धर्मस्य पीडनात्।  
@@ -613,6 +700,11 @@ tस्योर्ध्वबाहोः सदृशं रूपमास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Krishna replied, saying, "Thou art always described as bereft of wrath, and righteous-souled and devoted to righteousness! Calm thyself, therefore, and do not give way to wrath!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरोषणो हि धर्मात्मा सततं धर्मवत्सलः।  
@@ -632,6 +724,11 @@ _श्रीकृष्णने कहा—_ भैया! आप संस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know that the Kali age is at hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +775,11 @@ _श्रीकृष्णने कहा—_ भैया! आप संस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Remember also the vow made by the son of Pandu!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्ध्यन्तं समरे वीरं कुरुवृष्णियशस्करम्।  
@@ -717,6 +819,11 @@ _श्रीकृष्णने कहा—_ भैया! आप संस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let, therefore, the son of Pandu be regarded to have paid off the debt he owed to his hostility and to have fulfilled his vow!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -783,6 +890,11 @@ _श्रीकृष्णने कहा—_ भैया! आप संस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Hearing this fallacious discourse from Keshava, O king, Rama failed to dispel his wrath and became cheerful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मच्छलमपि श्रुत्वा केशवात् स विशाम्पते।  
@@ -802,6 +914,11 @@ _संजय कहते हैं—_ प्रजानाथ! भगवा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then said in that assembly, "Having unfairly slain king Suyodhana of righteous soul, the son of Pandu shall be reputed in the world as a crooked warrior!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -828,6 +945,11 @@ _संजय कहते हैं—_ प्रजानाथ! भगवा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The righteous-souled Duryodhana, on the other hand, shall obtain eternal blessedness! Dhritarashtra's royal son, that ruler of men, who hath been struck down, is a fair warrior. Having made every arrangement for the Sacrifice of battle and having undergone the initiatory ceremonies on the field, and, lastly, having poured his life as a libation upon the fire represented by his foes, Duryodhana has fairly completed his sacrifice by the final ablutions represented by the attainment of glory!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -869,6 +991,11 @@ _संजय कहते हैं—_ प्रजानाथ! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words, the valiant son of Rohini, looking like the crest of a white cloud, ascended his car and proceeded towards Dwaraka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा रथमास्थाय रौहिणेयः प्रतापवान्।  
@@ -889,6 +1016,11 @@ _संजय कहते हैं—_ प्रजानाथ! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pancalas with the Vrishnis, as also the Pandavas, O monarch, became rather cheerless after Rama had set out for Dwaravati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चालाश्च सवार्ष्णेयाः पाण्डवाश्च विशाम्पते।  
@@ -908,6 +1040,11 @@ _संजय कहते हैं—_ प्रजानाथ! भगवा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vasudeva, approaching Yudhishthira who was exceedingly melancholy and filled with anxiety, and who hung down his head and knew not what to do in consequence of his deep affliction, said unto him these words:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -936,6 +1073,11 @@ _संजय कहते हैं—_ प्रजानाथ! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Vasudeva said, "O Yudhishthira the just, why dost thou sanction this unrighteous act, since thou permittest the head of the insensible and fallen Duryodhana whose kinsmen and friends have all been slain to be thus struck by Bhima with his foot. Conversant with the ways of morality, why dost thou, O king, witness this act with indifference?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराज किमर्थं त्वमधर्ममनुमन्यसे ।  
@@ -962,6 +1104,11 @@ _श्रीकृष्णने पूछा—_ धर्मराज! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"'Yudhishthira answered, "This act, O Krishna, done from wrath, of Vrikodara's touching the head of the king with his foot, is not agreeable to me, nor am I glad at this extermination of my race!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -990,6 +1137,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By guile were we always deceived by the sons of Dhritarashtra! Many were the cruel words they spoke to us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृत्या निकृता नित्यं धृतराष्ट्रसुतैर्वयम्।  
@@ -1009,6 +1161,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We were again exiled into the woods by them. Great is the grief on account of all those acts that is in Bhimasena's heart!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1055,6 +1212,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Reflecting on all this, O thou of Vrishni's race, I looked on with indifference!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ते धर्मराजेन वासुदेवोऽब्रवीदिदम् ।  
@@ -1074,6 +1236,13 @@ _संजय कहते हैं—_ राजन्! धर्मराज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having slain the covetous Duryodhana bereft of wisdom and enslaved by his passions, let the son of Pandu gratify his desire, be it righteousness or unrighteousness!"
+
+"Sanjaya continued, 'After Yudhishthira had said this, Vasudeva, that perpetuator of Yadu's race, said with difficulty, "Let it be so!" Indeed, after Vasudeva had been addressed in those words by Yudhishthira, the former, who, always wished what was agreeable to and beneficial for Bhima, approved all those acts that Bhima had done in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1135,6 +1304,11 @@ _संजय कहते हैं—_ राजन्! धर्मराज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having struck down thy son in battle, the wrathful Bhimasena, his heart filled with joy, stood with joined hands before Yudhishthira and saluted him in proper form. With eyes expanded in delight and proud of the victory he had won, Vrikodara of great energy, O king, addressed his eldest brother, saying, "The Earth is today thine, O king, without brawls to disturb her and with all her thorns removed! Rule over her, O monarch, and observe the duties of thy order!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रोवाच सुमहातेजा धर्मराजं युधिष्ठिरम्।  
@@ -1175,6 +1349,11 @@ _संजय कहते हैं—_ राजन्! धर्मराज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who was the cause of these hostilities and who fomented them by means of his guile, that wretched wight fond of deception, lieth, struck down, on the bare ground, O lord of earth!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु कर्तास्य वैरस्य निकृत्या निकृतिप्रियः।  
@@ -1195,6 +1374,11 @@ _संजय कहते हैं—_ राजन्! धर्मराज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All these wretches headed by Duhshasana, who used to utter cruel words, as also those other foes of thine, the son of Radha, and Shakuni, have been slain!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनप्रभृतयः सर्वे ते चोग्रवादिनः।  
@@ -1214,6 +1398,13 @@ _संजय कहते हैं—_ राजन्! धर्मराज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Teeming with all kinds of gems, the Earth, with her forests and mountains, O monarch, once more cometh to thee that hast no foes alive!"
+
+"'Yudhishthira said, "Hostilities have come to an end!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1239,6 +1430,11 @@ _संजय कहते हैं—_ राजन्! धर्मराज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Suyodhana hath been struck down! The earth hath been conquered (by us), ourselves having acted according to the counsels of Krishna! By good luck, thou hast paid off thy debt to thy mother and to thy wrath! By good luck, thou hast been victorious, O invincible hero, and by good luck, thy foe hath been slain!"'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

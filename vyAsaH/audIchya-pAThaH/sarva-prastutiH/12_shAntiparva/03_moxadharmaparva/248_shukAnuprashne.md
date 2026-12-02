@@ -49,6 +49,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'The mind creates (within itself) numerous ideas (of objects or existent things). The Understanding settles which is which. The heart discriminates which is agreeable and which is disagreeable. These are the three forces that impel to acts. The objects of the senses are superior to the senses. The mind is superior to those objects. The understanding is superior to mind. The Soul is regarded as superior to Understanding. (As regards the ordinary purposes of man) the Understanding is his Soul. When the understanding, of its own motion, forms ideas (of objects) within itself, it then comes to be called Mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियेभ्यः परा ह्यर्था अर्थेभ्यः परमं मनः।  
@@ -89,6 +94,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of the senses being different from one another (both in respect of their objects and the manner of their operation), the Understanding (which is one and the same) present different aspect in consequence of its different modifications. When it hears, it becomes the organ of hearing, and when it touches, it becomes the organ of touch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणां पृथग्भावाद् बुद्धिर्विक्रियते ह्यतः।  
@@ -115,6 +125,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, when it sees, it becomes the organ of vision, and when it tastes, it becomes the organ of taste, and when it smells, it becomes the organ of scent. It is the Understanding that appears under different guises (for different functions) by modification. It is the modifications of the Understanding that are called the senses. Over them is placed as their presiding chief (or overseer) the invisible Soul. Residing in the body, the Understanding exists in the three states (of Sattwa, Rajas, and, Tamas).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यती भवते दृष्टी रसती रसनं भवेत्।  
@@ -135,6 +150,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sometimes it obtains cheerfulness, sometimes it gives way to grief; and sometimes its condition becomes such that it is united with neither cheerfulness nor grief. The Understanding, however, whose chief function (as already said) is to create entities, transcends those three states even as the ocean, that lord of rivers, prevails against the mighty currents of the rivers that fall into it. When the Understanding desires for anything, it comes to be called by the name of Mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणि तु तान्याहुस्तेष्वदृश्योऽधितिष्ठति ।  
@@ -154,6 +174,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The senses again, though (apparently different) should all be taken as included within the Understanding.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +221,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The senses, which are engaged in bearing impressions of form, scent etc., should all be subdued.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा प्रार्थयते किंचित् तदा भवति सा मनः।  
@@ -237,6 +267,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When a particular sense becomes subservient to the Understanding, the latter though in reality not different (from that sense), enters the Mind in the form of existent things. Even this is what happens with the senses one after another (separately and not simultaneously) with reference to the ideas that are said to be apprehended by them. All the three states that exist (viz., Sattwa, Rajas, and Tamas), inhere to these three (viz., Mind, Understanding, and Consciousness) and like the spokes of a car-wheel acting in consequence of their attachment to the circumference of the wheel, they follow the different objects (that exist in Mind, Understanding, and Consciousness). The mind must make a lamp of the senses for dispelling the darkness that shuts out the knowledge of the Supreme Soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चैव भावा वर्तन्ते सर्व एष्वेव ते त्रिषु।  
@@ -257,6 +292,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This knowledge that is acquired by Yogins with the aid of all especial agency of Yoga, is acquired without any especial efforts by men that abstain from worldly objects. The universe is of this nature (viz., it is only a creation of the understanding).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदीपार्थं मनः कुर्यादिन्द्रियैर्बुद्धिसत्तमैः ।  
@@ -276,6 +316,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man of knowledge, therefore, is never stupefied (by attachment to things of this world). Such a man never grieves, never rejoices, and is free from envy (at seeing another possessing a larger share of earthly objects). The Soul is incapable of being seen with the aid of the senses whose nature is to wander among all (earthly) objects of desire. Even righteous men, whose senses are pure, fail to behold the soul with their aid, what then should be said of the vicious whose senses are impure? When, however, a person, with the aid of his mind, tightly holds their reins, it is then that his Soul discovers itself like an object (unseen in darkness) appearing to the view in consequence of the light of a lamp.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +388,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, as all things become visible when the darkness that envelopes them is dispelled, even the soul becomes visible when the darkness that covers it is removed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषामेव भूतानां तमस्यपगते यथा।  
@@ -362,6 +412,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As an aquatic fowl, though moving on the water, is never drenched by that element, after the same manner the Yogin of freed soul is never soiled by the imperfections of the three attributes (of Sattwa, Rajas, and Tamas).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,6 +480,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the same manner, the man of wisdom, by even enjoying all earthly objects without being attached to any of them, is never soiled by faults of any kind that arise in the case of others from such enjoyment. He who avoids acts after having done them duly, and takes delight in the one really existent entity, viz., the Soul, who has constituted himself the soul of all created beings, and who succeeds in keeping himself aloof from the three attributes, obtains an understanding and senses that are created by the Soul. The qualities are incapable of apprehending the Soul. The Soul, however, apprehends them always. The Soul is the witness that beholds the qualities and duly calls them up into being. Behold, this is the difference between the understanding and the Soul both of which are exceedingly subtile. One of them creates the qualities. The other never creates them. Though they are different from each other by nature, yet they are always united. The fish living in the water is different from the element in which it lives. But as the fish and the water forming its home are always united, after the same manner Sattwa and Kshetrajna exists in a state of union. The gnat born within a rotten fig is really not the fig but different from it. Nevertheless, as the gnat and the fig are seen to be united with each other, even so are Sattwa and Kshetrajna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वमात्मा प्रसरति गुणान् वापि कदाचन।  
@@ -466,6 +526,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As the blade in a clump of grass, though distinct from the clump, nevertheless exists in a state of union with it, even so these two, though different from each other, each existing in its own self, are to be seen in a state of constant union.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

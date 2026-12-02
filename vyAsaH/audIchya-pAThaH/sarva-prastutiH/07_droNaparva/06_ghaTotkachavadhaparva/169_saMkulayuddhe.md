@@ -29,6 +29,11 @@ title_full = "169 नकुलके द्वारा शकुनिकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Against Nakula who was engaged in smiting thy host, Suvala's son (Sakuni) in wrath, rushed with great impetuosity and addressing him, said, 'Wait! Wait!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलं रभसं युद्धे निघ्नन्तं वाहिनीं तव।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Each enraged with the other and each desirous of slaying the other, those two heroes struck each other with shafts sped from their bows drawn to their fullest stretch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतवैरौ तु तौ वीरावन्योन्यवधकाङ्क्षिणौ।  
@@ -74,6 +84,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Suvala's son in that encounter displayed the same measure of skill that Nakula displayed, O king, in shooting showers of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव नकुलो राजन् शरवर्षाण्यमुञ्चत।  
@@ -93,6 +108,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both pierced with arrows, O king, in that battle, they looked beautiful like a couple of porcupines with quills erect on their bodies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +135,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The armour of each cut off by means of shafts with straight points and golden wings, and each bathed in blood, those two warriors looked resplendent in that dreadful battle like two beautiful and brilliant Kalpa trees, or like two flowering Kinsukas on the field of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +191,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O king, those two heroes in that encounter, both pierced with arrows, looked beautiful like a couple of Salmali trees with prickly thorns on them. Casting oblique glances at each other, with eyes expanded in rage, whose corners had become red, they seemed to scorch each other by those glances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुजिह्मं प्रेक्षमाणौ च राजन् विवृतलोचनौ।  
@@ -191,6 +221,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then thy brother-in-law, excited with wrath, and smiling the while, pierced Madri's son in the chest with a barbed arrow of keen point.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +253,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deeply pierced by that great bowman, viz., thy brother-in-law, Nakula sat down on the terrace of his car and swooned away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलस्तु भृशं विद्धः श्यालेन तव धन्विना।  
@@ -244,6 +284,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding his proud foe, that mortal enemy of his in that plight, Sakuni uttered a roar loud as that of the clouds at the end of summer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्यन्तवैरिणं दृप्तं दृष्ट्वा शत्रुं तथागतम्।  
@@ -264,6 +309,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Recovering consciousness, Nakula, the son of Pandu, once more rushed against Suvala's son, like the Destroyer himself of wide-open mouth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिलभ्य ततः संज्ञां नकुलः पाण्डुनन्दनः।  
@@ -283,6 +333,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Inflamed with rage, O bull of Bharata's race, he pierced Sakuni with sixty arrows, and more with a hundred long shafts at the centre of his chest. He then cut off Sakuni's bow with arrow fixed thereon, into two fragments, at the handle. And then cutting off in a trice Sakuni's standard, he caused it to fall down on the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +385,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Piercing next Sakuni's thigh with keen, sharp, and well-tempered shafts, Nakula, the son of Pandu, caused him to fall down on the terrace of his car, clasping his flag-staff, like an amorous man clasping his mistress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +454,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that brother-in-law of thine laid low and deprived of consciousness, O sinless one, his driver quickly bore him away from the van of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विसंज्ञं निपतितं दृष्ट्वा श्यालं तवानघ ॥ १७ ॥  
@@ -426,6 +491,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Parthas, then, and all their followers, uttered a loud roar. Having vanquished his foes, Nakula, that scorcher of foes, addressing his driver, said, 'Beat me to the host commanded by Drona.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संचुक्रुशुः पार्था ये च तेषां पदानुगाः ॥ १८ ॥  
@@ -455,6 +525,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of Madri's son, his driver proceeded to the spot, O king, where Drona was stationed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा माद्रीपुत्रस्य सारथिः।  
@@ -475,6 +550,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Against mighty Sikhandin proceeding towards Drona, Kripa resolutely advanced with great impetuosity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डिनं तु समरे द्रोणप्रेप्सुं विशाम्पते।  
@@ -494,6 +574,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That chastiser of foes, viz., Sikhandin, then, smiling the while, pierced with nine arrows the son of Gotama thus advancing against him towards the vicinity of Drona. Then the preceptor, Kripa, that benefactor of thy sons, piercing Sikhandin first with five arrows, once more pierced him with twenty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +626,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The combat that took place, O monarch, between them, was exceedingly dreadful, like that between Samvara and the chief of the celestials in the battle between the gods and the Asuras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महद् युद्धं तयोरासीद् घोररूपं भयानकम्।  
@@ -560,6 +650,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those heroic and mighty car-warriors, both invincible in battle, covered the welkin with their arrows, like clouds covering the welkin on the expiry or summer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +676,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Terrible of itself, that night, O chief of the Bharatas, became more terrible still to the heroic combatants engaged in battle. Indeed, of terrible aspects and inspiring all sorts of fear, that night became, as it were, death-night (of all creatures).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +708,13 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Sikhandin, O king, cut off, with a crescent-shaped arrow, the large bow of Gotama's son and shot at the latter many whetted shafts. Inflamed with wrath, O monarch, Kripa then sped at his antagonist a fierce dart, equipped with a golden shaft and keen point, and polished by the hands of the smith. Sikhandin, however, cut it off with ten shafts as it coursed towards him. That dart, then, decked with gold (thus cut off), fell down on the earth. Then Gautama, foremost of men, taking up another bow, O king, covered Sikhandin with a large number of whetted shafts.
+
+Thus covered in that battle by the illustrious son of Gotama, Sikhandin, that foremost of car-warriors sank on the terrace of his car. Beholding him thus weakened, Kripa in that encounter, struck him with many arrows, from desire of slaying him, O Bharata! (Sikhandin then was borne away by his driver).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -765,6 +872,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that mighty car-warrior, viz., the son of Yajnasena retreating from battle, the Panchalas and the Somakas surrounded him on all sides (for rescuing him). Similarly, thy sons also surrounded that foremost of Brahmans, Kripa, with a large force. Then commenced a battle once more, between car-warriors, O king, that struck one another. The uproar that rose became loud as the roaring of clouds, O Bharata, caused by rushing horsemen and elephants, O monarch, smiting one another down.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुखं तु रणे दृष्ट्वा याज्ञसेनिं महारथम् ॥ ३३ ॥  
@@ -791,6 +903,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O king, the field of battle looked exceedingly fierce.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तव पुत्राश्च परिवव्रुर्द्विजोत्तमम् ॥ ३४ ॥  
@@ -816,6 +933,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With the tread of rushing infantry the earth began to tremble, O monarch, like a lady shaken with fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -895,6 +1017,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Car-warriors, mounting on their cars, rushed impetuously, attacking compeers by their thousands, O king, like crows seizing winged insects (in the air).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथिनो रथमारुह्य प्रद्रुता वेगवत्तरम् ॥ ३८ ॥  
@@ -925,6 +1052,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, mighty elephants with winy exudation down their bodies, pursuing similar elephants, encountered them, O Bharata, furiously.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -978,6 +1110,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+So also, horsemen, coming upon horsemen, and foot-soldiers angrily encountered one another in that battle. At dead of night, the sound of retreating and the rushing of troops and of those coming again to the encounter became deafening.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धावतां द्रवतां चैव पुनरावर्ततामपि ॥ ४१ ॥  
@@ -1004,6 +1141,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The blazing lamps also, placed on cars and elephants and steeds, seemed, O king, large meteors falling from the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीप्यमानाः प्रदीपाश्च रथवारणवाजिषु ॥ ४२ ॥  
@@ -1029,6 +1171,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That night, O chief of the Bharatas, lightened up by those lamps looked like day, O king, on the field of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1083,6 +1230,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As the sun, encountering the thick gloom, destroys it completely, even so the thick gloom of the battle was destroyed by those blazing lamps.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1157,6 +1309,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the welkin, the earth, the cardinal and the subsidiary points of the compass, enveloped by dust and darkness, became once more illuminated by that light. The splendour of weapons and coats of mail, and of the jewels of illustrious heroes, became overshadowed, by the light of those blazing lamps. During the progress of that fierce battle at night, none of the combatants, O Bharata, could know the warriors of his own side. Sire, O chief of the Bharatas, slew son, and son, from ignorance, slew sire, and friend slew friend. And relatives slew relatives, and maternal uncles slew sisters' sons, and warriors slew warriors of their own side, and foes slew their own men, in that battle, O Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवधीत् समरे पुत्रं पिता भरतसत्तम ॥ ४८ ॥  
@@ -1185,6 +1342,11 @@ _संजय कहते हैं—_ राजन्! वेगशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that dreadful nocturnal encounter, O king, all fought furiously, ceasing to have any regard for one another.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

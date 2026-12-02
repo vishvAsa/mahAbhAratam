@@ -35,6 +35,11 @@ title_full = "209 सुन्द और उपसुन्दद्वारा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Rajya-labha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सवे वृत्तमात्रे तु त्रैलोक्याकाङ्‌क्षिणावुभौ।  
@@ -155,6 +160,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Narada continued, 'As soon as those festivities came to an end, the brothers Sunda and Upasunda, desirous of the Sovereignty of the three worlds, took counsel and commanded their forces to be arranged.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोरागमनं ज्ञात्वा वरदानं च तत् प्रभोः।  
@@ -175,6 +185,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Obtaining the assent of their friends and relatives, of the elders of the Daitya race and of their ministers of state, and performing the preliminary rites of departure, they set out in the night when the constellation Magha was in the ascendant. The brothers set out with a large Daitya force clad in mail and armed with maces and axes and lances and clubs. The Daitya heroes set out on their expedition with joyous hearts, the charanas (bards) chanting auspicious panegyrics indicative of their future triumphs. Furious in war, the Daitya brothers, capable of going everywhere at will, ascended the skies and went to the region of the celestials. The celestials knowing they were coming and acquainted also with the boons granted unto them by the Supreme Deity left heaven and sought refuge in the region of Brahman. Endued with fierce prowess, the Daitya heroes soon subjugated the region of Indra, and vanquishing the diverse tribes of Yakshas and Rakshasas and every creature ranging the skies, came away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताविन्द्रलोकं निर्जित्य यक्षरक्षोगणांस्तदा ।  
@@ -194,6 +209,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those mighty car-warriors next subjugated the Nagas of the nether region, and then the inmates of the ocean and then all the tribes of the Mlechchhas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +255,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desirous next of subjugating the whole earth, those heroes of irresistible sway, summoning their soldiers, issued these cruel commands, 'Brahmanas and royal sages (on earth) with their libations and other food offered at grand sacrifices, increase the energy and strength of the gods, as also their prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजर्षयो महायज्ञैर्हव्यकव्यैर्द्विजातयः ।  
@@ -254,6 +279,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Engaged in such acts, they are the enemies of the Asuras. All of us, therefore, mustering together should completely slaughter them off the face of the earth!' Ordering their soldiers thus on the eastern shore of the great ocean, and entertaining such a cruel resolution, the Asura brothers set out in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +325,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those that were performing sacrifices and the Brahmanas that were assisting at those sacrifices, the mighty brothers instantly slew. And slaughtering them with violence they departed for some other place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञैर्यजन्ति ये केचिद् याजयन्ति च ये द्विजाः।  
@@ -314,6 +349,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whilst their soldiers threw into the water the sacrificial fires that were in the asylums of Munis with souls under complete control, the curses uttered by the illustrious Rishis in wrath, rendered abortive by the boons granted (by Brahman), affected not the Asura brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +400,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the Brahmanas saw that their curses produced not the slightest effect like shafts shot at stones they fled in all directions, forsaking their rites and vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाक्रामन्त यदा शापा बाणा मुक्ताः शिलास्विव।  
@@ -379,6 +424,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even those Rishis on earth that were crowned with ascetic success, and had their passions under complete control and were wholly engrossed in meditation of the Deity, from fear of the Asura brothers, fled like snakes at the approach of Vinata's son (Garuda the snake-eater). The sacred asylums were all trodden down and broken.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +450,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sacrificial jars and vessels being broken, their (sacred) contents were scattered over the ground. The whole universe became empty, as if its creatures had all been stricken down during the season of general dissolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मथितैराश्रमैर्भग्नैर्विकीर्णकलशस्रुवैः ।  
@@ -419,6 +474,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, after the Rishis had all disappeared and made themselves invisible both the great Asuras, resolved upon their destruction, began to assume various forms. Assuming the forms of maddened elephants with temples rent from excess of juice, the Asura pair, searching out the Rishis who had sheltered themselves in caves, sent them to the region of Yama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +504,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sometimes becoming as lions and again as tigers and disappearing the next moment, by these and other methods the cruel couple, seeing the Rishis, slew them instantly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +537,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sacrifice and study ceased, and kings and Brahmanas were exterminated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहौ भूत्वा पुनर्व्याघ्रौ पुनश्चान्तर्हितावुभौ।  
@@ -499,6 +569,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The earth became utterly destitute of sacrifices and festivals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हाहाभूता भयार्ता च निवृत्तविपणापणा।  
@@ -523,6 +598,13 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the terrified people uttered cries of Oh and Alas and all buying and selling were stopped. All religious rites ceased, and the earth became destitute of sacred ceremonies and marriages. Agriculture was neglected and cattle were no longer tended. Towns and asylums became desolate.
+
+And scattered over with bones and skeletons, the earth assumed a frightful aspect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +631,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All ceremonies in honour of the Pitris were suspended, and the sacred sound of Vashat and the whole circle of auspicious rites ceased. The earth became frightful to behold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्तपितृकार्यं च निर्वषट्‌कारमङ्गलम् ।  
@@ -568,6 +655,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Sun and the Moon, the Planets and Stars, and Constellations, and the other dwellers in the firmament, witnessing these acts of Sunda and Upasunda, grieved deeply.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +685,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Subjugating all the points of heaven by means of such cruel acts, the Asura brothers took up their abode in Kurukshetra, without a single rival.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

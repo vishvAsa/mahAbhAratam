@@ -45,6 +45,11 @@ title = "35 यज्ज्ञात्वा न"
 (5.19). And then you will see all beings without any exception in Me,
 because of the similarity of nature of the pure selves with one another and with My nature. For Sri Krsna will teach later on: 'Resorting to this knowledge and partaking of My nature' (14.5). So the euality of the selves, devoid of name and form, with the nature of the Supreme, is known from the texts like: 'Then the wise, shaking off good and evil, stainless, attain supreme eality' (Mun. U., 3.1.3). Therefore all selves dissociated from Prakrti are eal in nature to one another and eal in nature to the Lord of all. \[The idea is that blissfulness is the basic nature of all selves. Blissfulness (Ananda) is the nature of the Supreme Being also. Eality contemplated is in this respect only, but not in power of creation, which belongs only to Isvara\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Knowing which(jñāna), Pāṇḍavafootnote{The son of Pāṇḍu = Arjuna.}! thou wilt not again be under delusion;—that jñāna, by which thou wilt see the sum of beings in thyself, then in Me.'footnote{See VI-30, and Īṣā Up°. 6 and 7.}
+</details>
 </details>
 
 </div>
@@ -139,6 +144,7 @@ known in the Upanisads.' Moreover, the greatness of this Knowledge is:
 साक्षात्कृत्य सर्वाज्ञाननाशे तत्कार्याणि भूतानि न स्थास्यन्तीति भावः।
 </details>
 
+
 <details><summary>रामरायः - ३५</summary>
 
 समर्थमिति। सार्थकमित्यर्थः। आत्मविदुपदिष्टं ज्ञानमेव कार्यक्षमं नेतरदित्यभ्युपगते सति यज्ज्ञात्वेतीदं वचनमर्थवत् स्यादिति भावः। यदिति। हे पाण्डव! यज्ज्ञात्वा पुनरेवं मोहं न यास्यसि, येनाशेषेण भूतानि आत्मनि मय्यथो द्रक्ष्यसि। इदानीमिति। मदुपदेशात् प्रागित्यर्थः। न तूपदेशकाले इति भ्रमितव्यम् , तदा मोहायोगात्। न हि भगवानतत्त्ववित् , येन तदुपदिष्टं ज्ञानं मोहनिवर्तनाक्षमं स्यादिति शङ्क्येत।  
@@ -156,6 +162,23 @@ known in the Upanisads.' Moreover, the greatness of this Knowledge is:
 [[२५१]]
 
 प्रकृतिविनिर्मुक्तत्वे सति आत्मनो भेदकाभावान्नैवानेकात्मसिद्धिरिति सर्वमात्मवस्त्वित्यप्ययुक्तम् , आत्मनामीश्वरतौल्यं चायुक्तम् , नियाम्यनियामकादिभेदसद्भावात्। वस्तुतश्चैतन्यात्मना साम्यमिति चेत् , न तत् साम्यम् , किं त्वभेद एव, चैतन्यस्यैकत्वाद् अनेकचैतन्यकल्पनायोगात्। न च घटत्ववच्चैतन्यजात्यभेदेऽपि घटवच्चेतनव्यक्तिभेद इति वाच्यम् , व्यक्तिभेदप्रयोजकाकारभेदस्य निराकारे आत्मन्यसम्भवाद् घटवत्। न च घटाकाशानामिवोपाधितो भेद इति वाच्यम् , प्रकृतिविनिर्मुक्तमात्मवस्त्विति त्वया निरुपाधिकस्यैवात्मनो गृहीतत्वात्॥३५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Knowing which, thou shalt not again thus fall into error, O Pâṇḍava; and by which, thou wilt see all beings in thy Self and also in Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यज्ज्ञात्वेति । प्रसन्नैर्ब्रह्मविद्भिरुपदिष्टं यज्ज्ञानं ज्ञात्वा तदेकनिष्ठया प्राप्य त्वमेवमिदानीं यथा, तथा पुनर्मोहम् ऽअहं ऽएते मदीयाःऽ इत्यात्मन्यद्वितीयेऽप्यनेकत्वभ्रमं न यास्यसि । त्वमहमिदमद इत्यादिमिथ्याज्ञानं त्यक्ष्यसीत्यर्थः । ननु सति द्वैतज्ञानहेतौ भूतजाते कथमात्मनोऽद्वितीयत्वमित्यत आह—येनेति । ऽआत्मैवेदं सर्वम्ऽ इति सर्वस्य भूतजातस्यात्ममात्रत्वग्राहकेण येन सूक्ष्मबुद्ध्या समधिगतेन ज्ञानेन भूतानि ब्रह्मादिस्तम्बपर्यन्तान्यशेषेण अशेषानि साक्षादहमेवेदं सर्वमिति स्वाभिन्नानि द्रक्ष्यसि घटकलशशरावादिसर्वं बुद्धिसौक्ष्म्येण मृन्मात्रं, चित्रं भित्तिमात्रं, तरङ्गफेनबुद्बुदादि जलमात्रं यथा, तथा भूतजातं सर्वं स्वमात्रमेव द्रष्टासीत्यर्थः । ननु तथापि ब्रह्मात्मा चेति भेदोऽस्त्येव कथमद्वैतसिद्धिरित्यत आह—अथो मयीति । तानि भूतानि मयि निर्विशेषे परे ब्रह्मण्यप्यथो समन्तरमेव द्रक्ष्यसि च । एवं तव च मम च सर्वात्मकत्वं दृष्ट्वा द्वयोरप्येकत्वं द्रक्ष्यसीत्यर्थः । ऽतत्त्वमसिऽ इति श्रुतेः । यद्वा सर्वभूतात्मकमात्मानं दृष्ट्वा तमात्मानं निर्विशेषं मयि सर्वाधिष्ठाने परे ब्रह्मणि द्रक्ष्यसि । ब्रह्माभिन्नमात्मानं द्रक्ष्यसीत्यर्थः ।  
+एवंविधं ज्ञानं प्राप्यापि भीष्मद्रोणादिगुरुस्वजनवधजनितात्पापान्मुक्तो न स्यामेवेत्याशङ्कावन्तमर्जुनमालक्ष्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदिति । शास्त्राचार्यमुखतो यज्ज्ञानं ज्ञात्वा ऽनुभूय यथेदानीं स्वव्यतिरेकेण बन्धून् कल्पयित्वा तन्निमित्तं मोहं गतो ऽसि, न पुनरेवं मोहं यास्यसि । हे पाण्डव ! येन ज्ञानेनाशेषेण तूलाविद्याविलसितब्रह्मादिस्तम्बान्तभूतानि तदविद्याभावाभावप्रकाशकप्रत्यगात्मनि तदभेदेन द्रक्ष्यसि ; अथो अनन्तरं कबलीकृताविद्याद्वयतत्कार्ये वासुदेवे मयि तान्येव प्रत्यगात्मावशेषितानि भूतानि द्रक्ष्यसि । प्रत्यगभिन्नब्रह्मस्वरूपेणैव सर्वभूतानि द्रक्ष्यसीति भावः ।  
+निष्पापानामेवेहास्मिन्नेव जन्मनि गुरूपदिष्टज्ञानमात्रेण ब्रह्मात्मसाक्षात्कारः स्यादेव । तद्विपरीतस्य मम त्वदुपदिष्टज्ञानमात्रतः कथं वृजिनतरणं येन ब्रह्मात्मसाक्षात्कारो भवेदिति तत्राह—
 </details>
 </details>
 
@@ -176,6 +199,11 @@ known in the Upanisads.' Moreover, the greatness of this Knowledge is:
 सर्वान्तर्यामिणि। द्रक्ष्यसीत्येतत्पश्यसीति व्याख्यातं इदानीमपि
 ज्ञान्येवेति ज्ञापयितुम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having gained the knowledge (to be imparted to thee) thou shalt not again fall into this confusion, O Pandava. Hence, by that knowledge thou shalt see all beings without exception in Me, the Atman.
+</details>
 </details>
 
 </div>
@@ -193,6 +221,25 @@ known in the Upanisads.' Moreover, the greatness of this Knowledge is:
 <details><summary>शङ्करनारायणः</summary>
 
 4.34-35 Tat etc. Yaj=jnatva etc. This : the knowledge. By prostration : by devotion. By iniry : by the consideration of pros and cons, by good reasoning etc. By service : by practice. You should learn \[this\], For, those that are endowed with knowledge i.e., your own different sense-organs, that are exceedingly favoured by consciousness, will point out nearby i.e., will lead the truth to you if you remain practising in the said manner. For this, it has been said that they (sense-organs) are capable of showing the truth i.e., they show nothing but the truth. That has been said : 'The Yoga alone is the teacher of Yoga \[practice\]' and 'On \[reaching\] that \[seeded Yoga\] \[there arises\] an insight, truth-bearing' (YS, I, 48). If 'those that are endowed with knowledge' is interpreted to mean 'other wise persons', then it would amount to say that what the Bhagavat Himself had taught is untruth. Or, the purpose of saying in this manner may be to teach a conventional rule : Other persons too should learn from the men of wisdom only by prostration etc., and not by any other means. The \[locatives\] atmani 'in your Self' and mayi 'in Me' are in the same-case-relationship, and they mean 'in your Soul that has attained (realised Its) identity with Me'. Atho is an expletive. In order to established the \[total\] sameness (identity) of the Absolute with the \[individual\] Self, a certain characteristic mark \[of the two\], is mentioned \[here\]. If the non-sameness (non-identity) \[of these two\] is intended, then the meanings 'choice' etc., \[of atho\] have no relevance here. Saying that 'the sin also perishes' in the first verse \[of following two\], in order to clarify the earlier statement 'all actions, leaving no bit, \[meet their end in knowledge' - verse 33 above\]; indicating, by 'all actions' - in the second verse-that the suggested meaning of 'leaving no bit (verse 33)' is 'not even a bit of mental impression \[of actions\] survives'; \[the Lord\] explains-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यज्ज्ञात्वा न पुनर्मोहमेवं यास्यसि पांडव ।  
+येन भूतान्यशेषेण द्रक्ष्यस्यात्मन्यथो मयि ॥ ३५ ॥
+
+यज्ज्ञात्वा सम्यक् प्रतिपद्य पुनः तत्प्रतिपत्तेरुत्तरकालम् एवम्  
+अवश्यानुष्ठेये वैरिवधलक्षणे स्वधर्मे एव अधर्मप्रतिपत्तिरूपेण  
+प्रकारेण मोहं विपर्ययलक्षणमज्ञानं न प्राप्यसि; येन च  
+ज्ञानेन करणभूतेन सर्वभूतानि चराचरप्राणभृतो मयि  
+परमकारणे, तथा आत्मनि स्थितानि द्रक्ष्यसि । किमुक्तं भवति ।  
+परमकारणाभिन्नात् स्वात्मनः सर्वभूतानां  
+वास्तवमभेदमनेन ज्ञानेन साक्षात्करिष्यसि । अत्र स्वयं  
+ज्ञानमुपदिशन्नपि ज्ञानिनस्ते ज्ञानमुपदेक्ष्यन्ति इति भगवान्  
+यदाह, तत्र साक्षात्तत्त्वानुभवलक्षणे विशेषज्ञाने अर्जुनस्य  
+अभिकांक्षोत्पादनं प्रयोजनम् । यतः क्रमेण  
+उत्पन्नविशेषज्ञानजिज्ञासातिशयं  
+भगवांस्तत्त्वमनुभावयिष्यत्येव ॥ ३५ ॥
 </details>
 </details>
 
@@ -270,6 +317,16 @@ known in the Upanisads.' Moreover, the greatness of this Knowledge is:
 delusion; एवम् thus; यास्यसि will get; पाण्डव O Pandava; येन by this;
 भूतानि beings; अशेषेण all; द्रक्ष्यसि (thou) shalt see; आत्मनि in (thy)
 Self; अथो also; मयि in Me.Commentary That; the knowledge of the Self mentioned in the previous verse; that is to be learnt from the Brahmanishtha Guru through prostration; estioning and service. When you acire this knowledge you will not be again subject to confusion or error. You will behold that underlying basic unity. You will behold or directly cognise through internal experience or intuition that all beings from the Creator down to a blade of grass exist in your own Self and also in Me. (Cf.IX.15XVIII.20)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Acquiring which, O son of Pāṇḍu, you will no more be thus deluded; by which you will see all creatures in yourself and then in Me.
+</details>
+
+<details><summary>Telang</summary>
+
+Having learnt that, O son of Pându! you will not again fall thus into delusion; and by means of it, you will see all beings, without exception, first in yourself, and then in me.
 </details>
 </details>
 

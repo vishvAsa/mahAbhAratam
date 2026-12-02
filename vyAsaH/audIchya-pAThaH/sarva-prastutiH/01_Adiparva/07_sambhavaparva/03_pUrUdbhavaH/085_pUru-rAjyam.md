@@ -119,6 +119,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'The excellent monarch Yayati, the son of Nahusha, having received Puru's youth, became exceedingly gratified. And with it he once more began to indulge in his favourite pursuits to the full extent of his desires and to the limit of his powers, according to seasons, so as to derive the greatest pleasure therefrom. And, O king, in nothing that he did, he acted against the precepts of his religion as behoved him well. He gratified the gods by his sacrifices; the pitris, by Sraddhas; the poor, by his charities; all excellent Brahmanas, by fulfilling their desires; all persons entitled to the rites of hospitality, with food and drink; the Vaisyas, by protection; and the Sudras, by kindness. And the king repressed all criminals by proper punishments. And Yayati, gratifying all sections of his subjects, protected them virtuously like another Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिथीनन्नपानैश्च विशश्च परिपालनैः ।  
@@ -130,6 +137,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे अतिथियोंको अन्न और जल देकर, वैश्योंको उनके धन-वैभवकी रक्षा करके, शूद्रोंको दयाभावसे, लुटेरोंको कैद करके तथा सम्पूर्ण प्रजाको धर्मपूर्वक संरक्षणद्वारा प्रसन्न रखते थे। इस प्रकार साक्षात् दूसरे इन्द्रके समान राजा ययातिने समस्त प्रजाका पालन किया॥४-५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परिभूतः सयौवनैः इत्यत्र सयौवनैः समानयौवनैः पुम्भिः ।
+
+न हस्तिनम् इत्यत्र भुङ्क्ते पालयति । नारोहतीत्यर्थः१ । पीठकं पीठाकारेण कृतविमानम् ।
 </details>
 </details>
 
@@ -171,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the monarch possessed of the prowess of a lion, with youth and every object of enjoyment under control, enjoyed unlimited happiness without transgressing the precepts of religion. And the king became very happy in thus being able to enjoy all the excellent objects of his desires. And he was only sorry when he thought that those thousand years would come to an end. And having obtained youth for a thousand years, the king acquainted with the mysteries of time, and watching proper Kalas and Kashthas sported with (the celestial damsel) Viswachi, sometimes in the beautiful garden of Indra, sometimes in Alaka (the city of Kuvera), and sometimes on the summit of the mountain Meru on the north. And when the virtuous monarch saw that the thousand years were full, he summoned his son, Puru, and addressed him thus, 'O oppressor of foes, with thy youth, O son, I have enjoyed the pleasures of life, each according to its season to the full extent of my desires, to the limit of my powers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +399,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Our desires, however, are never gratified by indulgence. On the other hand, with indulgence, they only flame up like fire with libations of sacrificial butter. If a single person were owner of everything on Earth--all her yields of paddy and barley, her silver, gold, and gems, her animals and women, he would not still be content. Thirst of enjoyment, therefore, should be given up. Indeed, true happiness belongeth to them that have cast off their thirst for worldly objects--a thirst which is difficult to be thrown off by the wicked and the sinful, which faileth not with the failing life, and which is truly the fatal disease of man. My heart hath for a full thousand years been fixed upon the objects of desires. My thirst for these, however, increaseth day by day without abating. Therefore, I shall cast it off, and fixing my mind on Brahma I shall pass the rest of my days with the innocent deer in the forest peacefully and with no heart for any worldly objects. And O Puru, I have been exceedingly gratified with thee! Prosperity be thine! Receive back this thy youth! Receive thou also my kingdom. Thou art, indeed, that son of mine who has done me the greatest services.'
+
+"Vaisampayana continued, 'Then Yayati, the son of Nahusha, received back his decrepitude. And his son Puru received back his own youth. And Yayati was desirous of installing Puru, his youngest son, on the throne.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिपेदे जरां राजा ययातिर्नाहुषस्तदा।  
@@ -396,6 +422,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 वैशम्पायन उवाच।  
 प्रतिपेदे जरां राजा ययातिर्नाहुषस्तदा।  
 यौवनं प्रतिपेदे च पूरुः स्वं पुनरात्मवान्॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रथयुग्यानाम् इत्यत्र रथयुग्यानां रथयुगयोग्यानां अश्वतरीवृषभादीनाम् अध्वा तदारो(हे)हणगमनयोग्यमार्गः ।
 </details>
 </details>
 
@@ -432,6 +463,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the four orders, with the Brahmanas at their head, then addressed the monarch thus, 'O king, how shall thou bestow thy kingdom on Puru, passing over thy eldest son Yadu born of Devayani, and, therefore, the grandson of the great Sukra?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं शुक्रस्य नप्तारं देवयान्याः सुतं प्रभो।  
@@ -457,6 +493,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, Yadu is thy eldest son; after him hath been born Turvasu; and of Sarmishtha's sons, the first is Drahyu, then Anu and then Puru.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदुर्ज्येष्ठस्तव सुतो जातस्तमनु तुर्वसुः।  
@@ -466,6 +507,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘यदु आपके ज्येष्ठ पुत्र हैं। उनके बाद तुर्वसु उत्पन्न हुए हैं। तदनन्तर शर्मिष्ठाके पुत्र क्रमशः द्रुह्यु, अनु और पूरु हैं॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स चोडुप्लवसन्तार इत्यत्र उडुप्लवसन्तारः, उडुवत् नक्षत्रवत् इतस्ततः सञ्चरन् यः प्लवः तस्य सन्तारः नौकोत्तारको भव ।
 </details>
 </details>
 
@@ -562,6 +608,12 @@ _ययातिने कहा—_ ब्राह्मण आदि सब �
 
 मातेति । अनौरसोऽपि यः पुत्रवद्वर्तते स एव पुत्रो नत्वन्यः ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मातापित्रोर्वचनकृत् इत्यत्र पथ्यस्य ज्वरितः पिता क्षीरं देहीति  
+वदति चेत् न देयम् । अतः ‘पथ्यस्य’ इत्युक्तम् । ‘कलअं देहि’ इत्युक्ते न देयम् । अतः विहितस्य शास्त्रविहितस्येत्युक्तम् । पथ्यस्य विहितस्य च अनुकूलं यथा भवति तथा मातापित्रोर्वचनकृदिति योग्यपदाध्याहारेण योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,6 +628,13 @@ _ययातिने कहा—_ ब्राह्मण आदि सब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How doth the youngest deserve the throne, passing all his elder brothers over? This we represent to thee! O, conform to virtuous practice.'
+
+"Yayati then said, 'Ye four orders with Brahmanas at their head, hear my words as to why my kingdom should not be given to my eldest son. My commands have been disobeyed by my eldest son, Yadu. The wise say that he is no son who disobeyeth his father. That son, however, who doth the bidding of his parents, who seeketh their good, who is agreeable to them, is indeed, the best of sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +651,12 @@ _ययातिने कहा—_ ब्राह्मण आदि सब �
 
 ‘पुत्’ यह नरकका नाम है। नरकको दुःखरूप ही मानते हैं पुत् नामक नरकसे त्राण (रक्षा) करनेके कारण ही लोग इहलोक और परलोकमें पुत्रकी इच्छा करते हैं। अपने अनुरूप पुत्र देवताओं, ऋषियों और पितरोंके पूजनका अधिकारी होता है। जो बहुत-से मनुष्योंके लिये गुणकारक (लाभदायक) हो, उसीको ज्येष्ठ पुत्र कहते हैं। वह गुणकारक पुत्र ही इहलोक और परलोकमें ज्येष्ठके अंशका भागी होता है। जो उत्तम गुणोंसे सम्पन्न है, वही पुत्र श्रेष्ठ माना गया है, दूसरा नहीं। गुणहीन पुत्र व्यर्थ कहा गया है। धर्मज्ञ पुरुष पुत्रके ही कारण पितरोंके धर्मका बखान करते हैं।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अग्निप्रस्पन्दनपर इत्यत्र अग्नेः प्रस्पन्दनम् आहुतिदानेन ऊर्ध्वज्वलनं तत्र परः तात्पर्यवान् भविष्यसि ।  
+पुतीति नरकस्याख्या इत्यत्र पुन्नाम्नो नरकस्य पुतीत्यपि सञ्ज्ञा । अतः पुतीति नरकस्याख्येत्युक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -601,6 +666,11 @@ _ययातिने कहा—_ ब्राह्मण आदि सब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have been disregarded by Yadu and by Turvasu, too. Much I have been disregarded by Drahyu and by Anu also.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -628,6 +698,11 @@ _ययातिने कहा—_ ब्राह्मण आदि सब �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By Puru alone hath my word been obeyed. By him have I been much regarded. Therefore, the youngest shall be my heir. He took my decrepitude.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूरुणा तु कृतं वाक्यं मानितं च विशेषतः।  
@@ -637,6 +712,11 @@ _ययातिने कहा—_ ब्राह्मण आदि सब �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पूरुने मेरी आज्ञाका पालन किया; मेरी बातको अधिक आदर दिया है, इसीने मेरा बुढ़ापा ले रखा था। अतः मेरा यह छोटा पुत्र ही वास्तवमें मेरे राज्य और धनको पानेका अधिकारी है॥२७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वेदोक्तं सम्भवं मह्यम् इत्यत्र सम्यक् भवः शोभनं यस्मात्तत्सम्भवं शोभनं कर्म । हृदयान्मनस एवोद्भवो यस्य वनितादिविषयसेवनस्य तत् हृदयोद्भवम् । अनेन पूरुणा मम पुत्रेण, कृत्स्नं तथ्यं, जातम् एतद्दत्तयौवनेन यज्ञादिकर्माप्यनुष्ठितम् । नानाविषयभोगा अपि भुक्ताः । तस्मादयमेव राज्यमर्हतीति भावः ।
 </details>
 </details>
 
@@ -650,6 +730,11 @@ _ययातिने कहा—_ ब्राह्मण आदि सब �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, Puru is my friend. He did what was so agreeable to me. It hath also been commanded by Sukra himself, the son of Kavi, that, that son of mine who should obey me will become king after me and bring the whole Earth under his sway. I, therefore, beseech thee, let Puru be installed on the throne.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम कामः स च कृतः पूरुणा मित्ररूपिणा।  
@@ -661,6 +746,11 @@ _ययातिने कहा—_ ब्राह्मण आदि सब �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पूरुने मित्ररूप होकर मेरी कामनाएँ पूर्ण की हैं। स्वयं शुक्राचार्यने मुझे वर दिया है कि ‘जो पुत्र तुम्हारा अनुसरण करे, वही राजा एवं समस्त भूमण्डलका पालक हो’। अतः मैं आपलोगोंसे विनयपूर्ण आग्रह करता हूँ कि पूरुको ही राज्यपर अभिषिक्त करें॥२८-२९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भवतोऽनुनयामि इत्यत्र भवतः युष्मान् अनुनयामि सान्त्वयामि । ॥ इति एकविंशोऽध्यायः ॥
 </details>
 </details>
 
@@ -676,6 +766,11 @@ _ययातिने कहा—_ ब्राह्मण आदि सब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The people then said, 'True it is, O king, that, that son who is accomplished and who seeketh the good of his parents, deserveth prosperity even if he be the youngest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -696,6 +791,13 @@ _प्रजावर्गके लोग बोले—_ जो पुत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, doth Puru, who hath done the good, deserve the crown. And as Sukra himself hath commanded it, we have nothing to say to it.'
+
+"Vaisampayana continued., 'The son of Nahusha, thus addressed by the contented people, then installed his son, Puru, on the throne.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -722,6 +824,11 @@ _प्रजावर्गके लोग बोले—_ जो पुत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having bestowed his kingdom on Puru, the monarch performed the initiatory ceremonies for retiring into the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरजानपदैस्तुष्टैरित्युक्तो नाहुषस्तदा ।  
@@ -742,6 +849,11 @@ _वैशम्पायनजी कहते हैं—_ नगर और �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And soon after he left his capital, followed by Brahmanas and ascetics.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्त्वा च पूरवे राज्यं वनवासाय दीक्षितः।  
@@ -761,6 +873,11 @@ _वैशम्पायनजी कहते हैं—_ नगर और �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The sons of Yadu are known by the name of the Yadavas: while those of Turvasu have come to be called the Yavanas. And the sons of Drahyu are the Bhojas, while those of Anu, the Mlechchhas. The progeny of Puru, however, are the Pauravas, amongst whom, O monarch, thou art born, in order to rule for a thousand years with thy passions under complete control.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

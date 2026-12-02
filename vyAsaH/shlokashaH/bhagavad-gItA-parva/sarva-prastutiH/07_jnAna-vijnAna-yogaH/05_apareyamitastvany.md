@@ -41,6 +41,11 @@ title = "05 अपरेयमितस्त्वन्याम्"
 7.5 This is My lower Prakrti. But know My higher Prakrti which is different from this, i.e., whose nature is different from this inanimate Prakrti constituting the objects of enjoyment to animate beings. It is
 'higher', i.e., is more pre-eminent compared to the lower Prakrti which is constituted only of inanimate substances. This higher Nature of Mine is the individual self. Know this as My higher Prakrti through which the whole inanimate universe is sustained.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But this (Nature) is inferior; know My other Nature, superior (than that),—the jīva (=soul),—by which, O Strong-armed! this Universe is sustained.'
+</details>
 </details>
 
 </div>
@@ -277,6 +282,7 @@ jagat, world; dharyate, is upheld, by permeating it.
 व्याकरवाणि इति श्रुतेः। नहि जीवरहितं धारयितुं शक्यमित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 अपरेति। इयं पूर्वोक्ताष्टधा भिन्ना प्रकृतिरपरा। इतस्त्वन्यां जीवभूतां मे प्रकृतिं परां विद्धि। हे महाबाहो! ययेदं जगद् धार्यते। प्रकृतिशब्दार्थमाह`—`ममात्मभूतामिति। मत्स्वरूपभूतामित्यर्थः। पूर्वश्लोकोक्तप्रकृतिस्तु ईश्वरस्वभावभूतेति विवेकः। जीवभूतां जीवयति चेतयति देहमिति जीवः तद्रूपाम् , क्षेत्रं जानातीति क्षेत्रज्ञः; देहेन्द्रियाद्यनात्मपदार्थः सर्वोऽपि क्षेत्रमित्युच्यते, व्यक्ती- भविष्यत्ययमंशः त्रयोदशाध्याये, [^१_३६९]आत्मा कूटस्थः, तल्लक्षणां तत्स्वरूपाम्। अनेन ईश्वरस्वरूपं जीव एवेति जीवेश्वराभेदः स्पष्टः। 
@@ -296,6 +302,23 @@ jagat, world; dharyate, is upheld, by permeating it.
 [^२_३६९]: विकारसामान्यनिषेधे हि भोक्तृत्वरूपो विकारोऽपि निषिद्धो भवति। जीवस्य भोक्तृत्वाभावे कस्य भोक्तृत्वमित्यत आह—अहंवृत्तीति। ‘इदं हि कर्तृत्वं भोक्तृत्वं च सत्त्वक्षेत्रज्ञयोरितरेतरस्वभावाविवेककृतं कल्प्यते। परमार्थतस्तु नान्यतरस्यापि संभवति, अचेतनत्वात् सत्त्वस्य, अविक्रियत्वाच्च क्षेत्रज्ञस्य’(ब्र.सू. १.२.१२ ) इति भाष्यमिहानुसंधेयम्। तथा द्र.भ.गी. १३- २१। 
 
 [[३६९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+This is the inferior (Prakriti); but as distinct from this know thou My superior Prakriti, the very life, O mighty-armed, by which this universe is upheld.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अपरेयमिति । या पूर्वोक्ता प्रकृतिः सेयमपरामान्ना चापरा परप्रकृतेर्भिन्ना निकृष्टा च अनृतत्वाज्जडत्वाद्दुःखात्मकत्वादशुद्धत्वात्पुरुषाधीनत्वात्तद्ध्येयत्वात् ज्ञानेन तन्निवर्त्यत्वाच्च तदपेक्षया निकृष्टत्वम् । ऽपराया अपरावैलक्षण्यद्योतनार्थस्तुशब्दः । इत उक्तायाः प्रकृतेरन्यां भिन्नां विलक्षणां च परां शुद्धत्वेन तदुपजीव्यत्वेन सत्तास्फूर्तिप्रदत्वेन च श्रेष्ठाम् । ऽपरास्य शक्तिर्विविधैव श्रूयतेऽ इति प्रसिद्धां मे प्रकृतिं जीवभूतां क्षेत्रज्ञरूपां विद्धि विजानीहि । यया क्षेत्रज्ञरूपया परया प्रकृत्यान्तरङ्गस्थया जगदिदं धार्यते सर्वत्र देहेन्द्रियादिरूपं जगज्जीवेन खलु धार्यते । अहं ममेत्यभिमानेन तोषणपोषणरक्षणादिक्रिया संपाद्यते । तथा बहिरपि घटोऽयं पटोऽयमिति सत्तास्फूर्तिप्रदानेन नामरूपादिभेदकल्पनया भोग्यत्वसंभावनया विनियोगेन च जगतो निर्वाहो᳙ऽप्यनेनैव क्रियत इत्यर्थः ।  
+उक्तस्य प्रकृतिद्वयस्य कार्यमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अपरेति । हे महाबाहो ! या प्रकृतिर्मायाशक्तिरष्टधा भिन्नेति प्रतिपादिता सेयमपरा निकृष्टा परार्थत्वेन जडत्वात् । अचेतनसर्गमेकीकर्तुमष्टधा प्रकृतिपरिणाममुक्त्वा पुनश्चेतनसर्गमेकीकर्तुं जीवस्यापि प्रकृतित्वं प्रतिपादयति—इतस्त्वन्यामिति । इतो जडात्मकप्रकृतेरन्या विलक्षणा प्रकृतिः ममानपायिन्यस्ति ययेदं परिदृश्यमानं जगत् तत्तत्प्राणिकर्मानुरोधेन धार्यते तां पूर्वोक्तप्रकृतेरन्यां जीवभूतां क्षेत्रज्ञस्वरूपां मे मम परमेश्वरस्य परां प्रकृतिं विद्धि । चेतनाचेतनयोरेकीकरणाय जीवस्यापि प्रकृतित्वमुक्तमिति भावः ।  
+एवं प्रकृतिद्वयमुक्त्वा तद्द्वारा स्वस्य जगत्स्रष्टृचादिकारणतामाह—
 </details>
 </details>
 
@@ -338,6 +361,11 @@ jagat, world; dharyate, is upheld, by permeating it.
 जडेत्यवरत्वोपपादनम्। श्रीः परा इत्यस्योपपादनमियं धार्यते तयेत्यादि।
 अनन्ता देशतः गुणतश्च। परा मुख्या। अनादिनिधना नत्वव्यक्तवद्विक्रियावती।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This is the inferior [Prakriti]. But as other than this, know My Prakriti who is the higher and, O Mighty-armed, remains the life [of all], by whom this world is sustained.
+</details>
 </details>
 
 </div>
@@ -353,6 +381,12 @@ jagat, world; dharyate, is upheld, by permeating it.
 <details><summary>शङ्करनारायणः</summary>
 
 7.4-5 Bhumih etc. Apard etc. \[The demonstrative\] 'this' denotes what is being perceived \[as objects\] through sense-organs by all men at the stage of mundane life. This is only one and at the same time is divided eigth-fold. Therefore the universe is one and unitary, because it is made of one single material cause. By this statement, monism is demonstrated even while following the Prakrti theory. The selfsame Prakrti has become the living one i.e., the personal Soul. Hence it is superior \[to what has become eight-fold\]. It also belongs to Me alone and not to anybody else. This Prakrti is \[thus\] two-fold and varied in the form of the universe consisting of the knowables and the knower. That is why this Prakrti (the basic material nature), being the substratum of all beings reflected on the surface of the clean mirror, viz., the Self , is nothing but Self's own nature and \[hence\] never leaves Him. This world : the Earth etc. \[mentioned in the 4th verse\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अपरेयमितस्त्वन्यां प्रकृतिं विद्धि मे पराम् ।  
+जीवभूतां महाबाहो ययेदं धार्यते जगत् ॥ ५ ॥
 </details>
 </details>
 
@@ -481,6 +515,16 @@ know thou that my Superior Nature is the very Life which sustains the universe.
 
 7.5 अपरा lower; इयम् this; इतः from this; तु but; अन्याम् different;
 प्रकृतिम् nature; विद्धि know; मे My; पराम् higher; जीवभूताम् the very lifeelement; महाबाहो O mightyarmed; यया by which; इदम् this; धार्यते is upheld; जगत् world.Commentary The eightfold Nature described in the previous verse is the inferior Nature. It constitutes the Kshetra or the field or matter. It is impure. It generates evil and causes bondage. But the superior Nature is pure. It is My very Self; Kshetrajna (knower of the field or Spirit) by which life is sustained; and that which enters within the whole world and upholds it. It is the very lifeelement or the principle of Selfconsciousness; by which this universe is sustained.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This is My lower Prakriti; different from this, O mighty-armed one, know that higher Prakriti of Mine in the form of the individual soul (Jiva) by which this world is sustained.
+</details>
+
+<details><summary>Telang</summary>
+
+But this is a lower (form of my) nature. Know (that there is) another (form of my) nature, and higher than this, which is animate, O you of mighty arms! and by which this universe is upheld.
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "019 पाण्डवोंके दुःखसे दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Draupadi said, 'This O Bharata, that I am going to tell thee is another great grief of mine. Thou shouldst not blame me, for I tell thee this from sadness of heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु ते महद् दुःखं यत् प्रवक्ष्यामि भारत।  
@@ -53,6 +58,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who is there whose grief is not enhanced at sight of thee, O bull of the Bharata race, engaged in the ignoble office of a cook, so entirely beneath thee and calling thyself as one of Vallava caste?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What can be sadder than this, that people should know thee as Virata's cook, Vallava by name, and therefore one that is sunk in servitude?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूपकारं विराटस्य बल्लवं त्वां विदुर्जनाः।  
@@ -104,6 +119,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, when thy work of the kitchen is over, thou humbly sittest beside Virata, calling thyself as Vallava the cook, then despondency seizeth my heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +165,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the king of kings in joy maketh thee fight with elephants, and the women of the inner apartments (of the palace) laugh all the while, then I am sorely distressed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शार्दूलैर्महिषैः सिंहैरागारे योध्यसे यदा।  
@@ -165,6 +190,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When thou fightest in the inner apartments with lions, tigers, and buffaloes, the princess Kaikeyi looking on, then I almost swoon away. And when Kaikeyi and those maidservants, leaving their seats, come to assist me and find that instead of suffering any injury in limbs mine is only a swoon, the princess speaks unto her women, saying, 'Surely, it is from affection and the duty begot of intercourse that this lady of sweet smiles grieveth for the exceedingly powerful cook when he fights with the beasts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +224,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sairindhri is possessed of great beauty and Vallava also is eminently handsome. The heart of woman is hard to know, and they, I fancy, are deserving of each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नेहात् संवासजाद् धर्मात् सूदमेषा शुचिस्मिता ॥ ८ ॥  
@@ -222,6 +257,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is, therefore, likely that the Sairindhri invariably weepeth (at such times) on account of her connection with her lover.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +313,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then, they both have entered this royal family at the same time. And speaking such words she always upbraideth me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रुध्यन्तीं मां च सम्प्रेक्ष्य समशङ्कत मां त्वयि।  
@@ -292,6 +337,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding me wroth at this, she suspects me to be attached to thee.' When she speaketh thus, great is the grief that I feel. Indeed, on beholding thee, O Bhima of terrible prowess, afflicted with such calamity, sunk as I already am in grief on account of Yudhishthira. I do not desire to live.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +368,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That youth who on a single car had vanquished all celestials and men, is now, alas, the dancing master of king Virata's daughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः सदेवान् मनुष्यांश्च सर्वांश्चैकरथोऽजयत्।  
@@ -338,6 +393,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Pritha's son of immeasurable soul, who had gratified Agni in the forest of Khandava, is now living in the inner apartments (of a palace) like fire hid in a well.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽतर्पयदमेयात्मा खाण्डवे जातवेदसम् ।  
@@ -357,6 +417,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, the bull among men, Dhananjaya, who was ever the terror of foes, is now living in a guise that is despaired by all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +447,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, he whose mace-like arms have been cicatrized in consequence of the strokes of his bow-string, alas that Dhananjaya is passing the days in grief covering his wrists with bracelets of conchs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +504,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, that Dhananjaya the twang of whose bow-string and the sound of whose leathern fences made every foe tremble, now entertains only gladdened women with his songs. Oh, that Dhananjaya whose head was formerly decked with a diadem of solar splendour, is now wearing braids ending in unsightly curls.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किरीटं सूर्यसंकाशं यस्य मूर्द्धन्यशोभत।  
@@ -453,6 +528,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bhima, beholding that terrible bowman, Arjuna, now wearing braids and in the midst of women, my heart is stricken with woe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +576,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That high-souled hero who is master of all the celestial weapons, and who is the repository of all the sciences, now weareth ear-rings (like one of the fair sex). That youth whom kings of incomparable prowess could not overpower in fight, even as the waters of the mighty ocean cannot overleap the continents, is now the dancing-master of king Virata's daughters and waits upon them in disguise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्प्रष्टुं राजसहस्राणि तेजसाप्रतिमानि वै।  
@@ -533,6 +618,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bhima, that Arjuna the clatter of whose car-wheels caused the entire earth with her mountains and forests, her mobile and immobile things to tremble, and whose birth dispelled all the sorrows of Kunti, that exalted hero, that younger brother of thine, O Bhimasena, now maketh me weep for him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य स्म रथघोषेण समकम्पत मेदिनी।  
@@ -555,6 +645,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding him coming towards me, decked in golden ear-rings and other ornaments, and wearing on the wrists bracelets of conchs, my heart is afflicted with despondency.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूषितं तमलंकारैः कुण्डलैः परिहाटकैः।  
@@ -575,6 +670,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Dhananjaya who hath not a bowman equal unto him on earth in prowess, now passeth his days in singing, surrounded by women.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य नास्ति समो वीर्ये कश्चिदुर्व्यां धनुर्धरः।  
@@ -594,6 +694,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that son of Pritha who in virtue, heroism and truth, was the most admired in the world, now living in the guise of a woman, my heart is afflicted with sorrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +721,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I behold, the godlike Partha in the music-hall like an elephant with rent temples surrounded by she-elephants in the midst of females, waiting before Virata the king of the Matsyas, then I lose all sense of directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +761,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Surely, my mother-in-law doth not know Dhananjaya to be afflicted with such extreme distress. Nor doth she know that descendant of the Kuru race, Ajatasatru, addicted to disastrous dice, to be sunk in misery.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -735,6 +850,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, beholding the youngest of you all, Sahadeva, superintending the kine, in the guise of a cowherd, I grow pale.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा दृष्ट्वा यवीयांसं सहदेवं गवां पतिम्।  
@@ -760,6 +880,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Always thinking of Sahadeva's plight, I cannot, O Bhimasena, obtain sleep,--what to speak you of the rest?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्य वृत्तानि चिन्तयन्ती पुनः पुनः।  
@@ -780,6 +905,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not know, O mighty-armed one, what sin Sahadeva may have committed for which that hero of unbaffled prowess suffereth such misery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न विन्दामि महाबाहो सहदेवस्य दुष्कृतम्।  
@@ -799,6 +929,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of the Bharatas, beholding that beloved brother of thine, that bull among men, employed by Matsya in looking after his kine, I am filled with woe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +960,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing that hero of proud disposition gratifying Virata, by living at the head of his cowherds, attired in robes dyed in red. I am attacked with fever.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संरब्धं रक्तनेपथ्यं गोपालानां पुरोगमम्।  
@@ -849,6 +989,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My mother-in-law always applauds the heroic Sahadeva as one possessed of nobility, excellent behaviour, and rectitude of conduct. Ardently attached to her sons, the weeping Kunti stood, embracing Sahadeva while he was about to set out (with us) for the great forest. And she addressed me saying, "Sahadeva is bashful and sweet-speeched, and virtuous. He is also my favourite child.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -879,6 +1024,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Yajnaseni, tend him in the forest day and night. Delicate and brave, devoted to the king, and always worshipping his elder brother, do thou, O Panchali, feed him thyself.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1069,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Pandava, beholding that foremost of warriors, Sahadeva, engaged in tending kine, and sleeping at night on calf-skins, how can I bear to live?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा व्यापृतं गोषु वत्सचर्मक्षपाशयम्।  
@@ -944,6 +1099,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He again who is crowned with the three attributes of beauty, arms, and intelligence, is now the superintendent of Virata's steeds. Behold the change brought on by time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्रिभिर्नित्यसम्पन्नो रूपेणास्त्रेण मेधया ।  
@@ -963,6 +1123,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Granthika (Nakula), at sight of whom hostile hosts fled from the field of battle, now traineth horses in the presence of the king, driving them with the speed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -989,6 +1154,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, I now see that handsome youth wait upon the gorgeously decked and excellent Virata, the king of the Matsyas, and display horses before him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपश्यमेनं श्रीमन्तं मत्स्यं भ्राजिष्णुमुत्तमम्।  
@@ -1013,6 +1183,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Pritha, afflicted as I am with all these hundred kinds of misery on account of Yudhishthira, why dost thou, O chastiser of foes, yet deem me happy?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1053,6 +1228,11 @@ _द्रौपदी बोली—_ भारत! अब जो दुःख
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen now to me, O son of Kunti, as I tell thee of other woes far surpassing these. What can be sadder to me than miseries so various as these should emaciate me while ye are alive.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "036 व्यासजीकी आज्ञासे धृतर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'Having seen his sons and grandsons with all their friends and followers, what, indeed, did that ruler of men, viz., Dhritarashtra, and king Yudhishthira also, do?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा पुत्रांस्तथा पौत्रान् सानुबन्धान्‌ जनाधिपः।  
@@ -74,6 +79,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Beholding that exceedingly wonderful sight, viz., the re-appearance of his children, the royal sage, Dhritarashtra, became divested of his grief and returned (from the banks of the Bhagirathi) to his retreat. The common people and all the great Rishis, dismissed by Dhritarashtra, returned to the places they respectively wished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतरस्तु जनः सर्वस्ते चैव परमर्षयः।  
@@ -94,6 +104,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The high-souled Pandavas, accompanied by their wives, and with a small retinue, went to the retreat of the high-souled monarch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवास्तु महात्मानो लघुभूयिष्ठसैनिकाः ।  
@@ -113,6 +128,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Satyavati's son, who was honoured by regenerate Rishis and all other persons, arrived at the retreat, addressed Dhritarashtra, saying,--'O mighty-armed Dhritarashtra. O son of Kuru's race, listen to what I say.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +156,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast heard diverse discourses from Rishis of great knowledge and sacred deeds, of wealth of penances and excellence of blood, of conversance with the Vedas and their branches, of piety and years, and of great eloquence. Do not set thy mind again on sorrow. He that is possessed of wisdom is never agitated at ill luck.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -161,6 +186,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast also heard the mysteries of the deities from Narada of celestial form. Thy children have all attained, through observance of Kshatriya practices, to that auspicious goal which is sanctified by weapons. Thou hast seen how they move about at will in great happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं देवरहस्यं ते नारदाद् देवदर्शनात् ॥ ८ ॥  
@@ -182,6 +212,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This Yudhishthira of great intelligence is awaiting thy permission, with all his brothers and wives and kinsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरः स्वयं धीमान् भवन्तमनुरुध्यते।  
@@ -202,6 +237,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou dismiss him. Let him go back to his kingdom and rule it. They have passed more than a month in thus residing in the woods. The station of sovereignty should always be well guarded.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसर्जयैनं यात्वेष स्वराज्यमनुशासताम् ।  
@@ -221,6 +261,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, O thou of Kuru's race, thy kingdom has many foes.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +306,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Vyasa of incomparable energy, the Kuru king, well-versed in words, summoned Yudhishthira and said unto him,--'O Ajatasatru, blessings on thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +376,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou listen to me, with all thy brothers. Through thy grace, O king, grief no longer stands in my way. I am living as happily, O son, with thee here as if I were in the city called after the elephant. With thee as my protector, O learned one, I am enjoying all agreeable objects. I have obtained from thee all those services which a son renders to his sire. I am highly gratified with thee. I have not the least dissatisfaction with thee, O mighty-armed one. Go now, O son, without tarrying here any longer. Meeting with thee, my penances are being slackened. This my body, endued with penances, I have been able to sustain only in consequence of my meeting with thee. These two mothers of thine, subsisting now upon fallen leaves of trees, and observing vows similar to mine, will not live long.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातरौ ते तथैवेमे शीर्णपर्णकृताशने।  
@@ -347,6 +402,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana and others, who have become denizens of the other world, have been seen by us, through the puissance of Vyasa's penances and through (the merit of) this my meeting with thee. O sinless one, the purpose of my life has been attained. I now wish to set myself to the practice of the austerest of penances. It behoveth thee to grant me permission.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +430,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On thee now the obsequial cake, the fame and achievements, and the race of our ancestors, rest. O mighty-armed one, do thou then depart either tomorrow or this very day. Do not tarry, O son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वय्यद्य पिण्डः कीर्तिश्च कुलं चेदं प्रतिष्ठितम्।  
@@ -389,6 +454,15 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O chief of Bharata's race, thou hast repeatedly heard what the duties are of kings. I do not see what more I can say unto thee. I have no longer any need with thee, O thou of great puissance.' [^g15_15_36_2_n1]
+
+[^g15_15_36_2_n1]: The Bengal reading manah is incorrect. It should be punah.
+
+"Vaisampayana continued, 'Unto the (old) monarch who said so, king Yudhishthira replied,--'O thou that art conversant with every rule of righteousness, it behoveth thee, not to cast me off in this way.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +509,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am guilty of no fault. Let all my brothers and followers depart as they like. With steadfast vows I shall wait upon thee and upon these two mothers of mine.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं गच्छन्तु मे सर्वे भ्रातरोऽनुचरास्तथा।  
@@ -456,6 +535,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto him Gandhari then said,--'O son, let it not be so. Listen, the race of Kuru is now dependant on thee. The obsequial cake also of my father-in-law depends on thee. Depart then, O son. We have been sufficiently honoured and served by thee. Thou shouldst do what the king says. Indeed, O son, thou shouldst obey the behests of thy sire.'
+
+"Vaisampayana continued,--'Thus addressed by Gandhari, King Yudhishthira, rubbing his eyes which were bathed in tears of affection, said these words of lament.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +590,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'The king casts me off, as also Gandhari of great fame. My heart, however, is bound to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसर्जयति मां राजा गान्धारी च यशस्विनी।  
@@ -523,6 +614,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How shall I, filled as I am with grief, leave thee?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +640,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not, however, at the same time, venture to obstruct thy penances, O righteous lady. There is nothing higher than penances. It is by penances that one attains to the Supreme. O queen, my heart no longer turns as of old towards kingdom. My mind is wholly set upon penances now. The whole Earth is empty now. O auspicious lady, she does not please me any longer. Our kinsmen have been reduced in number. Our strength is no longer what it was before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममापि न तथा राज्ञि राज्ये बुद्धिर्यथा पुरा।  
@@ -563,6 +664,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Panchalas have been wholly exterminated. They exist in name only. O auspicious lady, I do not behold any one that may assist as their re-establishment and growth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -584,6 +690,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them have been consumed to ashes by Drona on the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चालाः सुभृशं क्षीणाः कथामात्रावशेषिताः।  
@@ -604,6 +715,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those that remained were slain by Drona's son at night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे हि भस्मसान्नीतास्ते द्रोणेन रणाजिरे।  
@@ -623,6 +739,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Chedis and the Matsyas, who were our friends, no longer exist. Only the tribes of the Vrishnis are all that remain, Vasudeva having upheld them. Beholding only the Vrishnis I wish to live. My desire of life, however, is due to my wish of acquiring merit and not wealth or enjoyment. Do thou cast auspicious looks upon us all. To obtain thy sight will be difficult for us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -666,6 +787,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king will commence to practise the most austere and unbearable of penances.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा महाबाहुः सहदेवो युधां पतिः ॥ ३६ ॥  
@@ -687,6 +813,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words, that lord of battle, the mighty-armed Sahadeva, with eyes bathed in tears, addressed Yudhishthira, saying,--'O chief of Bharata's race, I dare not leave my mother. Do thou return to the capital soon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +842,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall practise penances, O puissant one. Even here I shall emaciate my body by penances, engaged in serving the feet of the king and of these my mothers.' Unto that mighty-armed hero, Kunti, after an embrace, said--'Depart, O son. Do not say so. Do my bidding. Do all of you go hence. Let peace be yours. Ye sons, let happiness be yours. By your stay here, our penances will be obstructed. Bound by the ties of my affection for thee, I shall fall off from my high penances. Therefore, O son, leave us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच ततः कुन्ती परिष्वज्य महाभुजम् ॥ ३९ ॥  
@@ -733,6 +869,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Short is the period that we have of life, O thou of great puissance.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपरोधो भवेदेवमस्माकं तपसः कृते।  
@@ -754,6 +895,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By these and diverse other speeches of Kunti, the minds of Sahadeva and king Yudhishthira were composed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संस्तम्भितं वाक्यैः कुन्त्या बहुविधैर्मनः ॥ ४२ ॥  
@@ -773,6 +919,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those foremost ones of Kuru's race, having received the permission of their mother as also of the (old) monarch, saluted the latter and began to take his leave.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -819,6 +970,11 @@ _युधिष्ठिर बोले—_ महाराज! आपके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Gladdened by auspicious blessings, we shall return to the capital. Indeed, O king, having received thy permission, we shall leave this retreat, freed from every sin.' Thus addressed by the high-souled king Yudhishthira the just, that royal sage, viz., Dhritarashtra, blessed Yudhishthira and gave him permission. The king comforted Bhima, that foremost of all persons endued with great strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स राजर्षिर्धर्मराज्ञा महात्मना ॥ ४५ ॥  
@@ -838,6 +994,11 @@ _युधिष्ठिर बोले—_ महाराज! आपके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with great energy and great intelligence, Bhima showed his submissiveness to the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +1023,11 @@ _युधिष्ठिर बोले—_ महाराज! आपके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Embracing Arjuna and clasping those foremost of men, viz., the twins also, and blessing them repeatedly, the Kuru king gave them permission to depart. They worshipped the feet of Gandhari and received her blessings also. Their mother Kunti then smelt their heads, and dismissed them. They then circumambulated the king like calves, when prevented from sucking their dams. Indeed, they repeatedly walked round him, looking steadfastly at him. Then all the ladies of the Kaurava household, headed by Draupadi, worshipped their father-in-law according to the rites laid down in the scriptures, and took his leave. Gandhari and Kunti embraced each of them, and blessing them bade them go.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -889,6 +1055,11 @@ _युधिष्ठिर बोले—_ महाराज! आपके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their mothers-in-law instructed them as to how they should conduct themselves. Obtaining leave, they then departed, with their husbands. Then loud sounds were heard, uttered by the charioteers that said,--'Yoke, yoke,'--as also of camels that grunted aloud and of steeds that neighed briskly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदीप्रमुखाश्चैव सर्वाः कौरवयोषितः ॥ ५० ॥  
@@ -912,6 +1083,13 @@ _युधिष्ठिर बोले—_ महाराज! आपके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Yudhishthira, with his wives and troops and all his kinsmen, set out for Hastinapura."' [^g15_15_36_5_n1]
+
+[^g15_15_36_5_n1]: Nripam pradakshinam chakru is the construction. Nivarana has snanapanat understood after it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

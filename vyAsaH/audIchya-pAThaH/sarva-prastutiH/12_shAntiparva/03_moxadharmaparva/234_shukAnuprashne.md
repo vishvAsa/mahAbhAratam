@@ -29,6 +29,11 @@ title_full = "234 ब्राह्मणोंका कर्तव्य औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'Thou hadst asked me about the Creation of all beings; I have now narrated that to thee in full. Listen to me as I tell thee now what the duties are of a Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतग्रामे नियुक्तं यत् तदेतत् कीर्तितं मया।  
@@ -48,6 +53,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The rituals of all ceremonies for which sacrificial fees are enjoined, commencing with Jatakarma and ending with Samavartana, depend for their performance upon a preceptor competent in the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -69,6 +79,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having studied all the Vedas and having displayed a submissive behaviour towards his preceptor during his residence with him, and having paid the preceptor's fee, the youth should return home with a thorough knowledge of all sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधीत्य वेदानखिलान् गुरुशुश्रूषणे रतः।  
@@ -88,6 +103,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Receiving the permission of his preceptor, he should adopt one of the four modes of life and live in it in due observance of its duties till he casts off his body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +129,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should either lead a life of domesticity with spouses and engaged in creating offspring, or live in the observance of Brahmacharya; or in the forest in the company of his preceptor, or in the practice of the duties laid down for a yati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजासर्गेण दारैश्च ब्रह्मचर्येण वा पुनः।  
@@ -129,6 +154,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A life of domesticity is said to be the root of all the other modes of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहस्थस्त्वेष धर्माणां सर्वेषां मूलमुच्यते।  
@@ -148,6 +178,13 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A self-restrained householder who has conquered all his attachments to worldly objects always attains to success (in respect of the great object of life). A Brahmana, by begetting children, by acquiring a knowledge of the Vedas, and by performing sacrifices, pays off the three debts he owes. He should then enter the other modes of life, having cleansed himself by his acts.
+
+He should settle in that place which he may ascertain to be the most sacred spot on earth, and he should strive in all matters that lead to fame, for attaining to a position of eminence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +227,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The fame of Brahmanas increases through penances that are very austere, through mastery of the various branches of knowledge, through sacrifices, and through gifts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +283,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, a person enjoys endless regions of the righteous (in the next world) as long as his deeds or the memory thereof lasts in this world. A Brahmana should teach, study, officiate at other people's sacrifices, and offer sacrifices himself. He should not give away in vain or accept other people's gifts in vain. Wealth, sufficient in quantity, that may come from one who is assisted in a sacrifice, from a pupil, or from kinsmen (by marriage) of a daughter, should be spent in the performance of sacrifice or in making gifts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याज्यतः शिष्यतो वापि कन्याया वा धनं महत्।  
@@ -267,6 +314,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wealth coming from any of these sources should never be enjoyed by a Brahmana singly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहमावसतो ह्यस्य नान्यत् तीर्थं प्रतिग्रहात्।  
@@ -288,6 +340,13 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For a Brahmana leading a life of domesticity there is no means save the acceptance of gifts for the sake of the deities, or Rishis, or Pitris, or preceptor or the aged, or the diseased, or the hungry. Unto those that are persecuted by unseen foes, or those that are striving to the best of their power to acquire knowledge, one should make gifts from one's own possessions, including even cooked food, more than one can fairly afford. Unto a deserving person there is nothing that cannot be given.
+
+They that are good and wise deserve to have even the prince of steeds, called Uchchaisravas, belonging to Indra himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +378,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of high vows (king) Satyasandha, having, with due humility, offered his own life-breaths for saving those of a Brahmana, ascended to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुनीय यथाकामं सत्यसंधो महाव्रतः।  
@@ -338,6 +402,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sankriti's son Rantideva, having given only lukewarm water to the high-souled Vasishtha, ascended to heaven and received high honours there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +428,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Atri's royal son Indradamana, possessed of great intelligence, having given diverse kinds of wealth to a deserving person, acquired diverse regions of felicity in the next world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्रेयश्चेन्द्रदमनो ह्यर्हते विविधं धनम्।  
@@ -378,6 +452,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Usinara's son Sivi, having given away his own limbs and the dear son of loins for the sake of a Brahmana, ascended to heaven from this world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +478,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pratardana, the ruler of Kasi, having given away his very eyes to a Brahmana, obtained great fame both here and hereafter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतर्दनः काशिपतिः प्रदाय नयने स्वके।  
@@ -418,6 +502,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Devavridha, having given away a very beautiful and costly umbrella, with eight golden ribs, proceeded to heaven with all the people of his kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +534,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sankriti of Atri's race, possessed of great energy, having given instruction to his disciples on the subject of Impersonal Brahma, proceeded to regions of great felicity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांकृतिश्च तथाऽऽत्रेयः शिष्येभ्यो ब्रह्म निर्गुणम्।  
@@ -464,6 +558,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Amvarisha of great prowess, heaving given unto the Brahmanas eleven Arvudas of kine, proceeded to heaven with all the people of his kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +584,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Savitri, by giving away her ear-rings, and king Janamejaya, by giving away his own body, both proceeded to high regions of felicity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सावित्री कुण्डले दिव्ये शरीरं जनमेजयः।  
@@ -504,6 +608,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yuvanaswa, the son of Vrishadarbha, by giving away diverse kinds of gems, a fine mansion, and many beautiful women, ascended to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -531,6 +640,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nimi, the ruler of the Videhas, gave away his kingdom, Jamadagni's son (Rama) gave away the whole earth; and Gaya gave away the earth with all her towns and cities, unto the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमी राष्ट्रं च वैदेहो जामदग्न्यो वसुन्धराम्।  
@@ -550,6 +664,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once when the clouds ceased to pour, Vasishtha, resembling Brahman himself, kept alive all creatures like Prajapati keeping them alive (by his energy and kindness).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +690,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Karandhama's son Marutta of cleansed soul, by giving away his daughter to Angiras, speedily ascended to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करन्धमस्य पुत्रस्तु कृतात्मा मरुतस्तथा।  
@@ -590,6 +714,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Brahmadatta, the ruler of the Panchalas, possessed of superior intelligence, by giving away two precious jewels called Nidhi and Sankha unto some of the foremost of the Brahmanas, obtained many regions of felicity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -617,6 +746,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Mitrasaha, having given his own dear wife Madayanti unto the high-souled Vasishtha, ascended to heaven with that wife of his.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा मित्रसहश्चापि वसिष्ठाय महात्मने।  
@@ -636,6 +770,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The royal sage Sahasrajit, possessed of great fame having cast off dear life itself for the sake of a Brahmana, ascended to regions of great felicity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +796,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Satadyumna, having given to Mudgala a mansion made of gold and full of every object of comfort and use, ascended to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वकामैश्च सम्पूर्णं दत्त्वा वेश्म हिरण्मयम्।  
@@ -676,6 +820,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king of the Salwas, known by the name of Dyutimat, possessed of great prowess, gave unto Richika his entire kingdom and ascended to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -717,6 +866,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Royal sage Madiraswa, by giving away his daughter of slender waist to Hiranyahasta, ascended to such regions as are held in esteem by the very gods. The royal sage Lomapada, of great prowess, by giving away his daughter Santa to Rishyasringa, obtained the fruition of all his wishes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मदिराश्वश्च राजर्षिर्दत्त्वा कन्यां सुमध्यमाम्।  
@@ -736,6 +890,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Prasenajit, of great energy, by giving away a hundred thousand kine with calves, ascended to excellent regions of felicity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +935,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These and many others, possessed of great and well-ordered souls and having their senses under control, ascended, by means Of gifts and penances, to heaven. Their fame will last as long as the earth herself will last. All of them have, by gifts, sacrifices and procreation of issue, proceeded to heaven.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

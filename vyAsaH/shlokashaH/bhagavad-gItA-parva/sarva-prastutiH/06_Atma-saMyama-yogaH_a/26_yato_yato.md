@@ -40,6 +40,11 @@ title = "26 यतो यतो"
 
 6.26 Wherever the mind, on account of its fickle and unsteady nature, wanders, because of its proclivity to sense-objects, he should, subduing the mind everywhere with effort, bring it under control in order to remain in the self alone by contemplating on the incomparable bliss therein.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'From thence and thence to whence the fickle, unsteady mind rambles, shall it again be forced back; and placed under the power of ātma alone.'
+</details>
 </details>
 
 </div>
@@ -186,6 +191,7 @@ mind of the yogi merges in the Self Itself.
 नियम्यैतदात्मन्येव वशं नयेदिति।
 </details>
 
+
 <details><summary>रामरायः - २६</summary>
 
 यत इति श्लोकमवतारयति— तत्रेति। योगारम्भे इत्यर्थः। चञ्चलमस्थिरं मनः यतो यतो निःसरति\[निश्चरति\] ततस्तत एतन्नियम्यात्मन्येव वशं नयेत्। यतोयतः ततस्ततः इति च वीप्सार्थे द्विर्भावः। निमित्तादिति। मनसो निःसरणक्रियां प्रति हेतुभूतादित्यर्थः। मनो हि शब्दाद्यर्थः\[शब्दाद्यर्थं ग्रहीतुं?\] श्रोत्रादिद्वारा बहिर्निर्गच्छति। स्वाभाविकदोषादिति। मनसः प्रवृत्तिस्वभाव- त्वादित्यर्थः। अग्नेरौष्ण्यादिवद् मनसः प्रवृत्तिरेव स्वभावः, न तु निवृत्तिरिति भावः। स्वाभाविकः स्वभावसिद्धः। स चासौ दोषः प्रवृत्तिरूपः स्वाभाविकदोषः, तस्मादित्यक्षरार्थः। सङ्कल्पविकल्पात्मकस्य मनसः प्रवृत्तिरेव स्वभावः, प्रवृत्तेः सङ्कल्पविकल्पपूर्वक- त्वादिति रहस्यम्। स्वाभाविकदोषो रागादिरिति वा। कथं नियमनम्? अत आह— तत्तदिति। निमित्तभूतानां शब्दादीनां तेषां तेषां विषयाणां याथात्म्यं मृषात्वरूपम् , तस्य निरूपणेन हेतुना। अभावीकृत्य तत्तन्निमित्तान्यभावरूपाणि कृत्वा - मृषैवायं शब्दादिप्रत्ययः, न तु वस्तुतः शब्दादयः सन्ति - आत्मान्यस्य सर्वस्य मिथ्यात्वादित्येवं विवेकज्ञानेन मनसः शब्दादिषु प्रवृत्तिं वारयित्वेत्यर्थः। 
@@ -193,6 +199,25 @@ mind of the yogi merges in the Self Itself.
 एवं मनसः शब्दादिसकाशान्निवर्तने तत्तद्याथात्म्यरूपणमेकं हेतुमुक्त्वा अन्यमाह— वैराग्यभावनया चेति। क्षयिष्णुत्वात् सातिशयत्वाद् दुःखोदर्कत्वाच्च न विषयेषु सक्तव्यमित्येवं विषयवैराग्यमुत्पाद्येत्यर्थः। वैराग्यस्य विरागत्वस्य भावना चिन्तनं तयेत्यक्षरार्थः। आत्मन्येवेति। न तु विषयेष्वित्येवकारार्थः। मनसो विषयपारवश्यं वारयित्वा स्वाधीनतां सम्पादयेदित्यर्थः। एवं पूर्वोक्तप्रकारेण मनसो विषयप्रवृत्तिवारणपूर्वकमात्मप्रावण्यापादनेनेत्यर्थः। प्रशाम्यति प्रकर्षेणोपशमं प्राप्नोति। आत्मन्येव लयं प्राप्नोतीत्यर्थः। ‘प्रशान्तमनस’मित्युत्तरश्लोके मनः प्रशान्तेर्वक्ष्यमाणत्वादिह तदानुगुण्येन भाष्ये वाक्यशेष उक्त इति बोध्यम्॥२६॥
 
 [[३३९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+By whatever cause the wavering and unsteady mind wanders away, from that let him restrain it and bring it back direct under the control of the Self.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यत इति । वासनावेगाच्चञ्चलं चपलं रागादिदोषग्रस्तत्वादस्थिरमव्यवस्थं मनः स्वविषयमात्मानमनादृत्य वासनया वा रागादिना वा हठाद्वा ज्ञातमज्ञातं च सत् यतो यतो यं यं विषयमुद्दिश्य निश्चरति निर्गच्छति ततस्ततस्तस्मात्तस्माद्विषयान्नियम्य तत्रतत्र विषये मिथ्यात्वं दुःखप्रदत्वं बन्धकत्वमात्मव्यतिरेकेणासत्त्वं चोद्भाव्य वैरस्यमापाद्यैवैतन्मनः पुनराकृष्य चिद्भावं गमयित्वात्मन्येव वशं नयेत् । आत्मनि नित्यत्वचिद्रूपत्वाखण्डानन्दैकरसत्वस्वरूपत्वादरेसोउर्चेगुप्रकाशनेन रुचिं संपाद्य नियमेनात्मस्थमेव कुर्यादित्यर्थः ।  
+पुनःपुनर्विषयेभ्यस्तत्तद्दोषोद्घाटनपूर्वक्रमाकृष्य मन आत्मन्येव स्थापयित्वाऽत्यन्तश्रद्धया चिरकालं नित्यनिरन्तरं चित्प्रत्ययावृत्तिमेव कुर्वतो योगिनो यतेर्बाह्यवासनानां तत्प्रत्ययानां च निःशेषसंक्षये सति यदा ब्रह्मणि मनः प्रशान्तिमति तदा सुखं ब्राह्ममनुत्तममाविर्भवतीत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यत इति । आरुरुक्ष्ववस्थायां साधको मुनिः स्वभावतः चलम् अत एवास्थिरं मनः प्रत्यग्भावं विहाय रजोगुणाद्युद्रेकेण यतो यतो विषयनिमित्तात् बहिर्निश्चरति ततस्ततो विषयनिमित्तादेतन्मनो नियम्य प्रत्यगात्मन्येव वशं नयेत् प्रत्याहरणं कुर्यादित्यर्थः । यद्वा, आरूढावस्थायाम् आरूढो मुनिस्तु स्वमनो निर्बीजरूपमपि पूर्ववासनया प्रत्यगभिन्नब्रह्मभावोन्मुक्तमिव चञ्चलवदस्थिरवद्यतो यतः स्वकल्पितात् शब्दादिविषयनिमित्तान्निश्चरतीव प्रतिभाति, स्वेन साकं स्वकल्पितशब्दादीनां प्रत्यगभिन्नब्रह्मातिरेकेणाभावप्रमाणतः स्वाध्यस्तत्वेन, ततस्ततः कामसंकल्पादिविजृम्भितमिथ्याभूतनामरूपात्मकमहामोहादेतन्मनो नियम्य पृथक्कृत्य सर्वत्रातति व्याप्नोतीत्यात्मा, तस्मिन् प्रत्यगभिन्ने परमात्मन्येव यत्र कुत्र वा वर्तमानविषयाधिष्ठानचैतन्ये वा वशमैक्यं नयेत् कुर्यादित्यर्थः ।  
+‘ यत्र यत्र मनो याति यमिनो विषयेच्छया । तत्र तत्र न किं ब्रह्म ततस्तद् ब्रह्म निष्ठितम् ॥ ’  
+इत्यादिस्मृतेः ।  
+एवं पुनः पुनरभ्यासपाटवेनारुरुक्षोरारूढस्य वा स्वकल्पितत्वेन गुणत्रयमहामोहे तनुतां गते सति इदानीं मन्मनो ब्रह्मभावं गतमिदानीं तृष्णया बहिर्निर्गतमिति भ्रान्तौ ब्रह्मातिरेकेण मनो नास्तीति प्रबोधतो निर्मूलितायां सत्यां तत्परत्वेन विभातं निरतिशयं सुखं स्वयमेवाविर्भवतीत्युपदिशति—
 </details>
 </details>
 
@@ -214,6 +239,11 @@ mind of the yogi merges in the Self Itself.
 चोक्तंआद्यादिभ्य उपसंख्यानं वार्ति. इति। अन्यथा द्वारमात्रनियमे स्मरणस्य
 को निवारयिता षष्ठ्या ह्यत्र भाव्यं सप्तमी तु कथं इत्यत आह **आत्म**नीति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Wherever the fickle mind wanders without being steady, from every such (object), he should restrain the mind and bring it under the control of Atman alone.
+</details>
 </details>
 
 </div>
@@ -223,12 +253,18 @@ mind of the yogi merges in the Self Itself.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥6.26 6.28॥ न च विषयव्युपरममात्रमेव प्राप्यमित्युच्यते यत इत्यादि अधिगच्छतीत्यन्तम्। यतो यतो मनो निवर्तते तन्निवर्तनसमनन्तरमेव आत्मनि शमयेत्। अन्यथा अप्रतिष्ठं चित्तं पुनरपि विषयानेवावलम्बते। तत्र आत्मनि शान्तचित्तं योगिनं कर्मभूतं सुखं कर्तृभूतम् उपैति। अनेनैव क्रमेण योगिनां सुखेन ब्रह्मावाप्तिः न तु कष्टयोगादिनेति तात्पर्यम्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.26 See Comment under 6.28
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् ।  
+ततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ॥ २७ ॥
 </details>
 </details>
 
@@ -305,6 +341,16 @@ from that let him restrain it and bring it under the control of the Self alone.
 चञ्चलम् restless; अस्थिरम् unsteady; ततःततः from that; नियम्य having restrained; एतत् this; आत्मनि in the Self; एव alone; वशम् (under)
 control; नयेत् let (him) bring.Commentary In this verse the Lord gives the method to control the mind. Just as you drag the bull again and again to your house when it runs out; so also you will have to drag the mind to your point or centre or Lakshya again and again when it runs towards the external objects. If you give good cotton seed extract;
 sugar; plantains; etc.; to the bull; it will not turn away but will remain in your house. Even so if you make the mind taste the eternal bliss of the Self within little by little by the practice of concentration; it will gradually abide in the Self only and will not run towards the external objects of the senses. Sound and the other objects only make the mind restless and unsteady. By knowing the defects of the objects of sensual pleasure; by understanding their illusory nature; by the cultivation of discrimination between the Real and the unreal and also dispassion; and by making the mind understand the glory and the splendour of the Self you can wean the mind entirely away from sensual objects and fix it firmly on the Self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Wheresoever the restless and unsteady mind wanders, from that very object it should be restrained and brought under the control of the Self alone.
+</details>
+
+<details><summary>Telang</summary>
+
+Wherever the active and unsteady mind breaks forth, there one should ever restrain it, and fix it steadily on the self alone.
 </details>
 </details>
 

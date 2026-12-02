@@ -29,6 +29,11 @@ title_full = "128 वायुके द्वारा धर्माधर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vayu said, 'I shall recite some duties the observance of which is fraught with happiness to mankind. Do ye listen also with concentrated attention to certain transgressions with the secret causes upon which they depend.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंचिद् धर्मं प्रवक्ष्यामि मानुषाणां सुखावहम्।  
@@ -54,6 +59,11 @@ _वायुदेवने कहा—_ मैं मनुष्योंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man who offers for the four months of the rainy season sesame and water (unto the Pitris), and food, according to the best of his power, unto a Brahmana well-conversant with the duties, who duly pours libations on the sacred fire, and makes offerings of rice boiled in sugared milk, who gives lamps in honour of the Pitris, with sesame and water,--verily he who does all this with faith and concentrated attention acquires all the merits that attach to a hundred sacrifices in which animals are offered to the deities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निकार्यं च कर्तव्यं परमान्नेन भोजनम्।  
@@ -75,6 +85,11 @@ _वायुदेवने कहा—_ मैं मनुष्योंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen to this other high mystery that is unknown to all. That man who thinks it all right when a Sudra ignites the fire upon which he is to pour libations or who does not see any fault when women who are incompetent to assist at Sraddhas and other rites are allowed to assist at them, really becomes stained with sin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _वायुदेवने कहा—_ मैं मनुष्योंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The three sacrificial fires become enraged with such a person. In his next life he has to take birth as a Sudra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +147,11 @@ _वायुदेवने कहा—_ मैं मनुष्योंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His Pitris, together with the deities are never gratified with him. I shall now recite what the expiations are which one must go through for cleansing oneself from such sins. Listen to me with attention. By performing those expiatory acts, one becomes happy and free from fever. Fasting all the while, one should, for three days, with concentrated attention, pour libation, on the sacred fire, of the urine of the cow mixed with cowdung and milk and ghee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितरश्च न तुष्यन्ति सह देवैर्विशेषतः।  
@@ -154,6 +179,11 @@ _वायुदेवने कहा—_ मैं मनुष्योंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The deities accept the offerings of such a man on the expiration of a full year. His Pitris also, when the time comes for him for performing the Sraddha, become gratified with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +215,13 @@ _वायुदेवने कहा—_ मैं मनुष्योंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have thus recited what is righteous and what is unrighteous, with all their unknown details, in respect of human beings desirous of attaining to heaven. Verily, men who abstain from these transgressions or who having committed them undergo the expiatory rites indicated, succeed, in attaining to heaven when they leave this world." [^g13_13_128_1_n1]
+
+[^g13_13_128_1_n1]: A Brahmana's fire should never be ignited by a Sudra. Women also should never be allowed to assist at Sraddhas for arranging the offerings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

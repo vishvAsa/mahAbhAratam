@@ -29,6 +29,11 @@ title_full = "062 अर्जुनका सब योद्धाओं औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Then, O thou of the Bharata race, all the great car-warriors of the Kurus, united together, began to assail Arjuna to the best of their might from all sides. But that hero of immeasurable soul completely covered all those mighty car-warriors with clouds of arrows, even as the mist covereth the mountains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ संगम्य सर्वे ते कौरवाणां महारथाः।  
@@ -85,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the roars of huge elephants and conchs, mingling together, produced a loud up roar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नदद्भिश्च महानागैर्ह्रेषमाणैश्च वाजिभिः ।  
@@ -104,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And penetrating through the bodies of elephants and horses as also through steel coats of mail, the arrows shot by Partha fell by thousands. And shooting shafts with the utmost celerity, the son of Pandu seemed in that contest to resemble the blazing sun of an autumnal midday. And afflicted with fear, the car-warriors began to leap down from their cars and the horse-soldiers from horse-back, while the foot-soldiers began to fly in all directions. And loud was the clatter made by Arjuna's shafts as they cleft the coats of mail belonging to mighty warriors, made of steel, silver, and copper. And the field was soon covered with the corpses of warriors mounted on elephants and horses, all mangled by the shafts of Partha of great impetuosity like unto sighing snakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +225,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then it seemed as if Dhananjaya, bow in hand, was dancing on the field of battle. And sorely affrighted at the twang of the Gandiva resembling the noise of the thunder, many were the combatants that fled from that terrible conflict.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छन्नमायोधनं सर्वं शरीरैर्गतचेतसाम् ।  
@@ -248,6 +268,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the field of battle was bestrewn with severed heads decked with turbans, ear-rings and necklaces of gold, and the earth looked beautiful by being scattered all over with human trunks mangled by shafts, and arms having bows in their grasp and hands decked with ornaments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +329,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, in consequence of heads cut off by whetted shafts ceaselessly falling on the ground, it seemed as if a shower of stones fell from the sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिरसां पात्यमानानामन्तरा निशितैः शरैः।  
@@ -324,6 +354,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that Partha of formidable prowess, displaying his fierceness, now ranged the field of battle, pouring the terrible fire of his wrath upon the sons of Dhritarashtra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +406,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding the fierce prowess of Arjuna who thus scorched the hostile host, the Kuru warriors, in the very presence of Duryodhana, became dispirited and ceased to fight. And, O Bharata, having struck terror into that host and routed those mighty car-warriors, that fore-most of victors, ranged on the field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वित्रासयित्वा तत् सैन्यं द्रावयित्वा महारथान्।  
@@ -391,6 +431,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son of Pandu then created on the field of battle a dreadful river of blood, with waving billows, like unto the river of death that is created by Time at the end of the Yuga, having the dishevelled hair of the dead and the dying for its floating moss and straw, with bows and arrows for its boats, fierce in the extreme and having flesh and animal juices for its mire. And coats of mail and turbans floated thick on its surface. And elephants constituted its alligators and the cars its rafts. And marrow and fat and blood constituted its currents. And it was calculated to strike terror into the hearts of the spectators. And dreadful to behold, and fearful in the extreme, and resounding with the yells of ferocious beasts, keen edged weapons constituted its crocodiles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रावर्तयन्नदीं घोरां शोणितोदां तरङ्गिणीम्।  
@@ -410,6 +455,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Rakshasas and other cannibals haunted it from one end to the other. And strings of pearls constituted its ripples, and various excellent ornaments, its bubbles. And having swarms of arrows for its fierce eddies and steeds for its tortoises, it was incapable of being crossed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +506,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty car warrior constituted its large island, and it resounded with the bleat of conchs and the sound of drums.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीक्ष्णशस्त्रमहाग्राहां क्रव्यादगणसेविताम् ।  
@@ -477,6 +532,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the river of blood that Partha created was incapable of being crossed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरसंघमहावर्तां नागनक्रां दुरत्ययाम् ।  
@@ -497,6 +557,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, so swift-handed was Arjuna that the spectators could not perceive any interval between his taking up an arrow, and fixing it on the bow-string, and letting it off by a stretch of the Gandiva.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

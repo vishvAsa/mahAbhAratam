@@ -42,6 +42,11 @@ title = "12 तत्रैकाग्रम् मनः"
 'established a firm seat,' a seat made of wood or similar material,
 which is neither too high nor too low; which is covered with cloth, deer-skin and Kusa grass in the reverse order; seated on it in a way which promotes the serenity of mind; having the mind concentrated on Yoga; and holding the activities of the mind and senses in check in all ways - he should practise 'Yoga', i.e., practise the vision of the self for 'the purification of the self,' i.e., to end his bondage.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'There into the seat, let one enter and let the mind be made one-pointed, restraining all activities of the mind and the senses, and let concentration be practised, for ātma-purification.
+</details>
 </details>
 
 </div>
@@ -139,9 +144,21 @@ should be:
 सततंयुञ्ज्याद्योगमात्मविशुद्धयेयुक्त आसीत मत्परः इत्यादि बहुकृत्वः।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 तत्रेति। तत्रासने उपविश्य यतचित्तेन्द्रियक्रियःसन् मन एकाग्रं कृत्वा आत्मविशुद्धये योगं युञ्ज्यात्। एकाग्रमिति। एकमग्रं चिन्तनीयमस्येत्येकाग्रम्। ‘एकाग्रमेकताने स्यादेकाग्रं चाप्यनाकुले’ इति विश्वः। एकतानं सावधानम् , आत्मैकध्यानपरमिति यावत्। इदं च मनसो विषयप्रत्याहारं विना न सम्भवतीत्यभिप्रेत्याह— सर्वविषयेभ्य उपसंहृत्येति। निवर्त्येत्यर्थः। आत्मविशुद्धये आत्मा नात्र कूटस्थः, तस्य सर्वपवित्रीकरणचणस्य स्वतः पवित्रतमस्य भवितव्यशुद्ध्यभावात्। किन्तु मन एवेत्याह— अन्तःकरणमिति। तस्य शुद्धिर्नाम रागादिदोषाभावः, प्रसन्नतेति यावत्॥१२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Making the mind one-pointed, with the actions of the mind and the senses controlled, let him, seated there on the seat, practise Yoga for the purification of the self.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तत्रेति । निदिध्यासुस्तत्रोक्तलक्षण आसने उपविश्य स्वयं यतचित्तेन्द्रियक्रियः इदमेव योगिनो योगसिद्धेरुत्तममन्तरङ्गसाधनमित्युक्तमपि पुनरुपदिशति-यतचित्तेन्द्रियक्रिय इति । यता संयता सम्यङ्निरुद्धा चित्तस्योभयेन्द्रियाणां च क्रिया स्वाभाविकी चेष्टा विषयप्रवृत्तिर्येन सं यतचित्तेन्द्रियक्रियो भूत्वा मनो मनोवृत्तिस्तामेकाग्रं लक्ष्यस्यैवाभिमुखं कृत्वा सम्यक्प्रत्यक्प्रवणं कृत्वेत्यर्थः । एवंलक्षणसंपन्नो यतिरात्मविशुद्धये आत्मनो विशुद्धिरविद्यातत्कार्यदेहेन्द्रियादावन्यत्राहंममेदमित्याद्यसत्प्रत्ययानां तत्कारणवासनानां च निःशेषनिवृत्तिरेवात्मनोऽन्तःकरणस्य विशुद्धिस्तत्सिद्धये योगं ब्रह्मण्येवात्मभावेन पुरुषं योजयतीति योगः समाधिस्तं युञ्ज्यात् । प्रत्यक्प्रत्ययसंतानं कुर्यादित्यर्थः ।  
+पुनरपि योगाङ्गान्येव सिद्धेरन्तराण्युपदिशन्नेवंलक्षणः सन्नेव यतिः समाधिं कुर्यादित्याह-
 </details>
 </details>
 
@@ -160,6 +177,11 @@ should be:
 ॥6.12 6.14॥ उपविश्यासन इत्यत्रापि योगशब्द एवमेव व्याख्येय इत्याह
 योगमिति। स्थानविवेकार्थं युञ्ज्यादित्युक्तम् कुर्यादिति यावत्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+On such a seat having sat down and restrained the functions of the mind and other organs and devoted the mind to the One Thing, one should practise Yoga for the purification of the mind (or the self).
+</details>
 </details>
 
 </div>
@@ -169,12 +191,18 @@ should be:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥6.10 6.15॥ ननु जितात्मनः इत्युक्तम् तत्कथं तज्जय इत्याशङ्क्य आरुरुक्षोः कश्चिदुपायः कायसमत्वादिकः +++(SN कायसमुद्धारकः)+++ चित्तसंयम उपदिश्यते योगीत्यादि अधिगच्छतीत्यन्तम्। आत्मानं च चित्तं च युञ्जीत एकाग्रीकुर्यात्। सततमिति न परिमितं कालम्। एकाकित्वादिषु सत्सु एतद्युज्यते +++(N युञ्जीत)+++ नान्यथा। आसनस्थैर्यात् कालस्थैर्ये +++(S कालस्थैर्यम्)+++ चित्तस्थैर्यम्। चित्तक्रियाः संकल्पात्मनः अन्याश्चेन्द्रियक्रिया येन यताः नियमं नीताः। धारयन् यत्नेन। नासिकाग्रस्यावलोकने सति दिशामनवलोकनम्। मत्परमतया युक्त आसीत +++(N आसीत्)+++ इत्यर्थः +++(S omits इत्यर्थः)+++। एवमात्मानं युञ्जतः समादधतः शान्तिर्जायते यस्यां संस्थापर्यन्तकाष्ठा मत्प्राप्तिः +++(K प्राप्तिर्योगोऽस्तीति)+++।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.12 See Comment under 6.15
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तत्रैकाग्रं मनः कृत्वा यतचित्तेन्द्रियक्रियः ।  
+उपविश्यासने युञ्ज्याद्योगमात्मविशुद्धये ॥ १३ ॥
 </details>
 </details>
 

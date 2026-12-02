@@ -96,6 +96,11 @@ _संजय कहते हैं—_ महाराज! आपसमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cherishing feelings of hostility towards one another, the terrible battle in which they took part lasted for a short space of time about sunset, increasing the population of Yama's kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्यानि रौद्राणि भयानकानि  
@@ -120,6 +125,11 @@ _संजय कहते हैं—_ महाराज! आपसमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And car-warriors and horsemen by thousands were strewn over the field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्मोह्य सर्वान् युधि कीर्तिमन्तो  
@@ -143,6 +153,11 @@ _संजय कहते हैं—_ महाराज! आपसमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhishma the son of Santanu excited with wrath, began to slaughter the troops of the high-souled Pandavas with his straight shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +261,11 @@ _संजय कहते हैं—_ महाराज! आपसमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with his arrows he began to despatch the combatants of the Panchalas to the domains of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते नैव शक्याः सहसा विजेतुं  
@@ -269,6 +289,11 @@ _संजय कहते हैं—_ महाराज! आपसमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the grandsire, having thus broken the ranks of the Pandavas at last withdrew his troops and retired, O king, to his encampment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +366,11 @@ _संजय कहते हैं—_ महाराज! आपसमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And king Yudhishthira also, beholding both Dhrishtadyumna and Vrikodara, smelt their heads, and filled with joy, retired to his tents."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

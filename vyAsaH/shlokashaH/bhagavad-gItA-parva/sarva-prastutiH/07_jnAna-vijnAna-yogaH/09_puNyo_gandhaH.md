@@ -40,6 +40,11 @@ title = "09 पुण्यो गन्धः"
 
 7.8 - 7.11 All these entities with their peculiar characteristic are born from Me alone. They depend on Me; inasmuch as they constitute My body, they exist in Me alone. Thus I alone exist while all of them are only My modes.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'And, the odour of the earth, and the glow of the fire, I am. The life in all beings, and the austerityfootnote{Meditation combined with mortification of the flesh.} of the austere (tapasvi) I am.'
+</details>
 </details>
 
 </div>
@@ -132,6 +137,7 @@ that austerity.
 सर्वं तपः समुच्चीयते।
 </details>
 
+
 <details><summary>रामरायः - ९</summary>
 
 पुण्य इति। इदं पुण्यत्वविशेषणं रसादीनामपि देयमित्याह—उपलक्षणार्थमिति। पृथिव्यादिषु स्वाभाविकाः गन्धादयः पुण्याः; आगन्तुकास्त्वपुण्या इत्याह— अपुण्यत्वं त्विति। अविद्या चाधर्मश्चाविद्याधर्मौ, तदादीनपेक्षत इति तथोक्तम्। भूतविशेषसंसर्गो निमित्तं हेतुर्यस्य तत् तथोक्तम्। अविद्याधर्मादिप्रयुक्तभूतविशेषसंसर्गजन्या गन्धादयोऽपुण्या इत्यर्थः। यथा [^१_३७५]पृथिवीजलसंयोगजन्यौ जल- गन्धपृथिवीरसौ, तद्वदिति भावः। अयं च पृथिवीजलसंयोगादिः संसारिणां भोगार्थमविद्याऽधर्मादिवशाद् भवतीत्याह—अविद्या ऽधर्माद्यपेक्षमिति। तत्र सर्वस्याविद्यकत्वादविद्यावशाद् भवतीति सिद्धमेव। अधर्मवशात् तु दुःखहेतुर्गन्धः कर्दमादिजन्यः। आदिपदाद् धर्मवशाज्जलचन्दनसंयोगादिजन्यसुगन्धोऽप्यागन्तुक इति बोध्यम्। एवं रसादिष्वपि। जीवन्त्यनेनेति जीवनम् अन्नमित्यर्थः, ‘अन्नाद्भूतानि जायन्ते। जातान्यन्नेन जीवन्ति, अन्नं प्रयन्त्यभिसंविशन्ति’ इति श्रुतेः। भूतानामन्नकार्यत्वात् सर्वमन्ने प्रतिष्ठितमित्यर्थः। अद्यत इत्यन्नं व्रीह्यादिमयं जलं च। एवं कारणे रसादौ कार्यस्य जलादेः प्रोतत्वमुक्त्वा, अथाकारणेऽपि तपसि तपस्विनां प्रोतत्वमाह`—` तपश्चेति। 
@@ -141,6 +147,23 @@ that austerity.
 [^१_३७५]: वैशेषिकनये तु पृथिव्यां विजातीयतेजःसंयोगरूपपाकजन्यः रसगन्धादिः। जलादौ गन्धप्रतीतिस्तु औपाधिकी। अत्र ‘चन्दना- गर्वादेरुदकादिसम्बन्धजक्लेदादिजमौपाधिकं दौर्गन्ध्यम्’इति ईशावास्योपनिषद्भाष्यमनुसंधेयम्।  
 
 [[३७५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And I am the agreeable odour in the earth and the brilliance in the fire, the vitality in all beings, and I am the austerity in ascetics.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच । पुण्यो गन्ध इति । पृथिव्यां चाहं पुण्यो गन्धोऽस्मि पुण्यो मनोहरश्च शुद्धश्च । गन्धस्य मनोहरत्वशुद्धत्वोक्तिरबाकाशादिकारणभूतरसशब्दादीनामुपलक्षणार्थम् । पञ्चानामपि पृथिव्यादिकारणानां गन्धरसादीनां वास्तवं यन्मनोहरत्वं शुद्धत्वं तद्योगिप्रत्यक्षम् । दुष्टत्वं तु कार्यद्रव्यान्तरसंसर्गादेव जायते भोक्तृकर्मानुरूपेण नतु स्वभावतोऽस्ति । यो मनोहरः शुद्धो गन्धस्तेन रूपेण पृथिव्यां तिष्ठामि । गन्धात्मके स्वकारणे मयि पृथिवी प्रोता गन्धात्मके मयि गन्धमयात्मना तिष्ठतीत्यर्थः । विभावसावग्नावहं तेजोऽस्मि तेजःस्वरूपे स्वकारणे मय्यग्निः प्रोतः मत्सत्तया तेजोमयो भूत्वा मदभिन्नः सन् मदात्मना तेजःस्वरूपे मयि तिष्ठतीत्यर्थः । सर्वेषु भूतेषु प्राणिश्वहं जीवनमस्मि । जीवनं जीवनकारणमन्नादिस्तेन रूपेण भुक्तान्नरसात्मना प्राणिषु तिष्ठामि । ततस्तेऽन्नरसात्मके स्वकारणे मयि प्रोतास्ततो मत्सत्तयान्नरसमया भूत्वा तदात्मना मय्यन्नरसात्मके तिष्ठन्तीत्यर्थः । तपः कृच्छ्रचान्द्रा[...]णादिकं चित्तैकाग्र्यं वा पञ्चाग्निमध्यावस्थानं वा येषामस्ति ते तपस्विनस्तेषु चाहं तपोऽस्मि तपोरूपेण तिष्ठामि । ततस्ते तपोमये मयि प्रोतास्तपोमात्रात्मकाः सन्तस्तपःस्वरूपे मयि तिष्ठन्ति नतु मत्तो व्यतिरिच्यन्त इत्यर्थः । ननु तपस्विनां तपस्त्वपां रसवत्कारणं न भवति किंतु धर्मः, तपसः कारणत्वे सिद्धे खलु तव कारणभावस्तेषां कारणमात्रत्वं च संगद्येत तदभावे कथमुच्यते तपश्वास्मि तपस्विष्वितिचेन्न । धर्मस्यापि तपसः स्वर्गादिफलजनकत्वेन कारणत्वसंभवात् धर्मवतां यो धर्मः स्वर्गादिफलहेतुः सोऽप्यहमेव यथा व्यवहारहेतुर्धर्माविरुद्धः कामो वक्ष्यमाणस्तद्वत्ततो धर्मिणो धर्मस्वरूपे मयि मदात्मना तिष्ठन्ति धर्ममात्रस्य मत्स्वरूपत्वं धर्मिणां तन्मात्रत्वं च बोधयितुं तपश्वास्मीत्युक्तम् । तप इति धर्ममात्रस्योपलक्षणम् । ननु कार्यस्य कारणमात्रत्वं घटादौ दृष्टं श्रुतं च कथं धर्मिणो धर्ममात्राकारता धर्मे तन्मात्रत्वेनावस्थानं च संभवतीति चेदुच्यते । वह्नेर्दाहकत्वं धर्मः सचाग्निं सर्वतो व्याप्य तिष्ठति दाहकत्वस्याग्नौ सर्वत्रोपलम्भात्तद्विनाग्नेः पृथक्स्वरूपाभावात् तदाकारता तदात्मना तत्रावस्थानं च दृश्यते तद्वत्सर्वत्र द्रष्टव्यम् ।  
+ननु ऽआकाशाद्वायुर्वायोरग्निःऽ इत्यादिना पूर्वपूर्वस्य कारणत्वमुत्तरोत्तरस्य तु कार्यत्वं श्रूयते ततस्तत्तत्कारणे तत्तत्कार्यं प्रोतं भवति कथं त्वय्यश्रुतकारणत्वे त्वय्यादिकं प्रोतमित्युच्यत इत्याशङ्कायां न ऽआत्मन आकाशः संभूतःऽ इत्यात्मशब्दवाच्यान्मत्त एवेश्वरादाकाशस्य संभूतिश्रवणादहमेव सर्वजगदुत्पत्तेः प्रकृष्टं कारणमित्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पुण्य इति । पृथिव्यां पुण्यः सहजो गन्धः गन्धतन्मात्रमहमस्मि ; गन्धतन्मात्रे मयि पृथिव्याः प्रोतत्त्वात् । तथा विभावसावग्नौ तेजो दीप्तिश्चाहम् ; दीप्तिस्वरूपे मयि विभावसोः प्रोतत्त्वात् । तथा सर्वाणि भूतानि येन जीवन्ति सर्वेषु भूतेषु तज्जीवनमहम्; जीवनशब्देन प्राणादिधारणमायुरुच्यते; जीवनभूते मयि ब्रह्मादिस्तम्बान्तभूतानां प्रोतत्त्वात् । तथा तपस्विषु वानप्रस्थादिषु द्वंद्वसहनरूपं कृच्छ्रचान्द्रायणादिरूपं सदसद्विवेकरूपं वा तपो ऽस्मि; नानाविधतपःस्वरूपे मयि तपस्विनां प्रोतत्त्वात् ।  
+बीजबुद्धितोजांस्यहमेवेत्याह-
 </details>
 </details>
 
@@ -271,6 +294,11 @@ that austerity.
 तदुपजीवनेन स्थित्यभावः। कुत एतत् इत्यत आह **उक्तं चे**ति। न केवलं
 मुक्तविरोधादिति चार्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And in Earth I am the pure fragrance; and in Fire I am the heat; in all beings I am the life; and in the austere I am the austerity.
+</details>
 </details>
 
 </div>
@@ -288,6 +316,12 @@ that austerity.
 <details><summary>शङ्करनारायणः</summary>
 
 7.9 Punyah etc. By its own nature pure is that smell which exists in the earth as its exclusive property. The foulness, the excessiveness \[of th smell\] are due to contamination of other elements. That has been stated \[elsewhere\] as : '\[A particular thing\] becomes hard because of the excess of the properties of the earth; foul-smelling on account of the rise of the fire-properties; and stiff due to liberality (excess) of the properties of water' and so on.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+पुण्यः पृथिव्यां गन्धोऽस्मि तेजश्चास्मि विभावसौ ।  
+जीवनं सर्वभूतेषु तपश्चास्मि तपस्विषु ॥ ९ ॥
 </details>
 </details>
 
@@ -367,6 +401,16 @@ that austerity.
 brilliance; च and; अस्मि am (I); विभावसौ in fire; जीवनम् life;
 सर्वभूतेषु in all beings; तपः austerity; च and; अस्मि am (I); तपस्विषु
 in ascetics.Commentary In Me as odour in the earth woven in Me as brilliance is the fire woven in Me as life all beings are woven in Me as austerity all ascetics are woven. I am the support (Adhishthanam or Asraya) for everything.I am the power or Sakti which helps the ascetics to control the mind and the senses.Krishna says; I am the agreeable odour. If Arjuna had asked Him; Then who is the disagreeable odour; He would have replied; It is also I.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am pure odour in earth, brightness in fire, life in all beings and austerity in the ascetics.
+</details>
+
+<details><summary>Telang</summary>
+
+I am 'Om ' in all the Vedas, sound in space, and manliness in human beings; I am the fragrant smell in the earth, refulgence in the fire; I am life in all beings, and penance in those who perform penance.
 </details>
 </details>
 

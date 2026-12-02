@@ -44,6 +44,11 @@ title = "43 एवम् बुद्धेः"
 
 3.43 Thus, understanding desire, which is higher than even the intellect, to be the fore antagonistic to Jnana Yoga, and establishing the mind by means of the intellect in Karma Yoga, slay, i.e., destroy this foe, in the shape of desire which is difficult to overcome.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'O strong-armed! thus knowing this (lust = kāma) which surpasses buddhi, and steadying the manas with (thy) buddhi², destroy the irrepressible lust-shaped foe.*
+</details>
 </details>
 
 </div>
@@ -130,6 +135,7 @@ characteristics.
 तद्गुणत्वेनं कीर्तिता।
 </details>
 
+
 <details><summary>रामरायः - ४३</summary>
 
 एवमिति। एवं पूर्वोक्तविधया बुद्धेः परम् आत्मानं बुद्ध्वा; अनेन किमाश्रय इति प्रश्नस्योत्तरमायातम् - आत्मज्ञानाश्रय इति, आत्माश्रय इति वा। आत्मानं मनः, न तु सच्चिदानन्दम् , तस्याचलत्वेन स्तम्भनानवकाशात्। सति हि चलने स्तम्भनमवकाशं लभते। मनस्तु चञ्चलत्वादपेक्षते स्तम्भनम्। आत्मनेत्यस्यार्थमाह— स्वेनैवेति। स्वयमेवेति यावत्। स्वबुद्ध्यैवेति फलितार्थः। समाधायेति। समाहितं कृत्वा निश्चलमनाःसन्नित्यर्थः। दुरासदमिति। सीदतेर्विशरणगत्यवसादनार्थकत्वाद् गत्यर्थानां ज्ञानार्थत्वाद् दुरासदं दुष्प्रापं दुर्ज्ञेयमिति यावत्। दुःखेनासत्तुं शक्यो दुरासद इति समासः। दुःखेनासदो यस्येति तु फलितार्थकथनम्। ‘ईषद्दुःसुषु कृच्छ्राकृच्छ्रार्थेषु खल्’ इति खल्। न च दुष्प्रजा इत्यादिवद् बहुव्रीहिरेवेति वाच्यम् ; ‘प्रादिभ्यो धातुजस्य वाच्यो वा चोत्तरपदलोपः’ इति वार्तिकाद् , अत्र धातुजाभावात्। दुष्प्रजा इत्यत्र तु दुष्टा\[दुःस्था\] प्रजा यस्येति धातुजः स्थाशब्दोऽस्ति। ष्ठा गतिनिवृत्ताविति धातुजातो हि स शब्दः। अत्र तु दुःखेनेत्युक्तत्वाद् दुरित्युपसर्गात् परस्य खशब्दस्य धातुजत्वाभावात्। यदि तु बहुव्रीहिसमास एव वक्तव्य इत्याग्रहः, तर्हि दुस्थः दुष्कर इति वा आसदो यस्य तमिति विग्रहो वाच्यः। 
@@ -143,6 +149,26 @@ characteristics.
 ॥इति श्रीशाङ्करभगवद्गीताभाष्यतृतीयाध्यायव्याख्याभूते भाष्यार्कप्रकाशे बेल्लङ्कोण्डोपनामकरामकविकृते तृतीयोऽध्यायः॥
 
 श्री हयग्रीवार्पणमस्तु। (कीलकसंवत्सरकार्तिकबहुलचतुर्दश्यामस्य समाप्तिः)
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thus knowing Him who is superior to reason, subduing the self by the self, slay thou, O mighty-armed, the enemy in the form of desire, hard to conquer.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे कर्मयोगो नाम तृतीयोऽध्यायः ।  
+एवमिति । महाबाहो इति विशेषणं मुमुक्षोः कामरूपशत्रुसंहरणपटीयस्त्वद्योतनार्थम् । बुद्धेर्बुद्ध्यादेः सर्वदृश्यस्य परं विलक्षणं द्रष्टारमखण्डानन्दैकरसमात्मानमयमेवाहमस्मीत्येवं स्वात्मना सम्यग्बुद्ध्वात्मन्येवात्मबुद्धिं दृढां कृत्वा त्वमात्मानं कामस्याश्रयभूतं कारणभूतं चान्तःकरणमात्मना स्वस्वरूपेणान्तर्बहिः पूर्णेनाखण्डैकरसेन संस्तभ्य संयोज्यारोपितं नामरूपग्रहणमकृत्वा तदधिष्ठानभूतब्रह्मदर्शन एव नियोज्य सर्वं ब्रह्मैवेति सर्वत्र ब्रह्मदर्शनादन्यत्र दुरासदं दुर्जयं जेतुमशक्यस्वभावं कामरूपं शत्रुं जहि विध्वंसय । विशिष्य विषयग्रहणमेव कामाविर्भूतिकारणं सर्वत्र ब्रह्मदृष्ट्या तदग्रहणमेव कामविनाशनहेतुरतः सर्वं ब्रह्मैव पश्यन् कामं निर्मूलयेत्यर्थः । अत्र ऽन कर्मणामनारम्भात्ऽ इति कर्मयोगमुपक्रम्य मुमुक्षोस्तत्यागनिन्दनपूर्वकं बहुवचनैः कर्मण एव कर्तव्यत्वं प्रतिपाद्य अहंममेति संसारस्य प्रवृत्तिलक्षणस्य कारणं काम एवेति काममाहात्म्यं वर्णयित्वा, कर्मणा प्राप्तचित्तशुद्धेः पुरुषस्य ज्ञानयोगनिष्ठया तज्जयः कर्तव्य इति वदता भगवता ऽयदा सर्वे प्रमुच्यन्ते कामा येऽस्य हृदि श्रिताःऽ इत्यादिश्रुतिप्रमाणककामनिर्मोक एव मोक्ष इति सूचितं भवति । तेन मोक्षहेतोर्ज्ञानयोगस्यैव प्राधान्यं कर्मयोगस्योपसर्जनतैवेत्यस्याध्यायस्य ज्ञानयोगपर्यवसायित्वात्तत्परत्वमेवेति सिद्धम् ।  
+इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीमदानन्दात्मसरस्वती शिष्यश्रीशंकरानन्दसरस्वतीकृतौ गीतातात्पर्यबोधिन्यां तृतीयोऽध्यायः ॥  
+द्वितीयाध्याये तदनन्तराध्याये च कर्मयोगैकोपायस्य ज्ञानयोगस्यैव ऽएषा ब्राह्मी स्थितिःऽ इति, ऽसंस्तभ्यात्मानमात्मनाऽ इत्यादिवचनैर्मोक्षकसाधनत्वं प्रतिपाद्याधुना तस्यैव योग्यस्य ऽएष पन्था एतत्कर्मऽ ऽएतद्ब्रह्मऽ इत्यादिश्रुतिप्रमाणकत्वे सिद्धेऽपि सिद्धपरम्पराभ्युपगतत्वेनापि प्रामाण्यं सूचयितुमिदमाह श्रीभगवान्—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इति श्रीमद्भगवद्गीतासूपनिष० कर्मयोगो नाम तृतीयो ऽध्यायः एवमिति । इन्द्रियद्वयोत्थकामादिविक्रया बुद्धेरेव नात्मनः आत्मनस्तावदिन्द्रियद्वयप्रकाशकत्वेन तद्भावाभावप्रयुक्तगुणदोषास्पृष्टत्वेन निरतिशयसूक्ष्मत्वेन सर्वप्रत्यक्त्वेन च बुद्ध्यादेः परत्वादित्येवमुक्तप्रकारेण बुद्धेरन्तःकरणात् परं प्रत्यगात्मानं परमात्माभेदेन ब्रह्मैवाहमहमेव ब्रह्मेति बुद्ध्वा तद्भावापन्नात्मना ऽखण्डाकारबुद्धिवृत्त्या संकल्पविकल्पात्मकमात्मानं मनः संस्तभ्य कामसंकल्पादिवृत्तिशून्यं कृत्वा दुरासदशत्रुहननदक्षत्वात्तव हे महाबाहो ! मन्निष्ठाद्वयबहिर्मुखजनदुरासदं कुबुद्धिभिः काम्यत इति कामः इच्छाशरीरत्वात् कामरूपं शत्रुं मदाविर्भूतशत्रुगन्धासहनिष्कामकर्मयोगफलीभूतप्रत्यगभिन्नब्रह्मज्ञानखड्गेन जहि । समूलमुन्मूल्य विरूपनाशं कुरु । इतिशब्दः अध्यायपरिसमाप्त्यर्थः ।  
+उपायोपेयकलितनिष्ठाद्वयपरायणाः । यत्कैवल्यपदं यान्ति स हरिर्मे परा गतिः ॥ इति श्रीमद्भगद्गीतार्थप्रकाशिकायां तृतीयो ऽध्यायः स्वोक्तनिष्ठाद्वयस्येह प्राचीनत्वप्रसिद्धये । प्रोक्तं विवस्वते निष्ठाद्वयमित्यब्रवीद्धरिः ॥  
+एवमुपायोपेयभूतकर्मज्ञाननिष्ठयोरुक्तत्वात् अनेनैव सर्ववेदान्तार्थस्य परिसमाप्तत्वेन वक्तव्यान्तराभावात् किमर्थमुत्तरग्रन्थाआरम्भ इत्येवं प्राप्ते तत्रोच्यते । यतो ऽर्जुनप्ररोचनाय निष्ठाद्वयमिदानीमेव भणितमेतदतो न पारमार्थिकं कुत्राप्यदर्शनात् इति केचिद्भ्रान्ताः प्रतियोगिनो मुसलकिसलयधिषणाः स्वाविद्याऽऽवृतदृष्टयः सन्तो निर्दोषे भागवतनिष्ठाद्वये कृत्रिमत्वशङ्काकलङ्कप्रभावत इतो ऽपि पतिता भूत्वा जात्वपि स्वपदं गन्तुमयोग्यतापदं भजेरन्निति भगवतः परमदयालुत्वेन तेष्वपि कृपया तेषामेवाशङ्काऽनुत्पत्तये स्वस्य नित्यत्वसर्वगतत्वसर्वज्ञत्वब्रह्मादिस्तम्बान्तदेशिकत्वप्रकटनाय च पुरा सर्गादाविदमेव निष्ठाद्वयं विवस्वते मया प्रोक्तम् । विवस्वच्छिष्यप्रशिष्यादिपरंपराभिः सर्वत्र व्याप्तमिति गुरुशिष्यपरंपरोपन्यासतो वंशकथनपूर्वकं स्वोक्तनिष्ठाद्वयमनादिसिद्धमिति स्तुवन् श्रीभगवानुवाच—इममिति त्रिभिः ।
 </details>
 </details>
 
@@ -159,6 +185,11 @@ characteristics.
 <details><summary>जयतीर्थः</summary>
 
 ॥3.43॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Having thus perceived Him who is higher than Buddhi and having restrained the mind by reason, O Mighty-armed, slay the enemy called Desire, difficult to overcome.
 </details>
 </details>
 
@@ -177,6 +208,26 @@ characteristics.
 <details><summary>शङ्करनारायणः</summary>
 
 3.42-43 Indriyani etc. Evam etc. 'Because the sense-organs are different from the sense-objects that indicate the foe \[in estion\]; from them the mind is different; from that too different is the intellect; what is instrinsically different from the intellect also is the Self; so due to wrath, risen at the sense-organs, how can there be a disturbance in the mind, in the intellect or in the Self ;' Let one contemplate in this manner. This is what is meant here. This is intention of the experts of the Rahasya \[literature\] : The Supreme I-consciousness viz., the awareness 'All I am', which remains beyond the intellect, and the essence of which allows no difference-that is indeed the highest identity. Therefore no furstration (or cut) can be for That which is complete all around; hence wrath etc., do not rise \[in It\]. Therefore, taking hold of the Supreme Energy which in essence is Consciousness, you must slay the foe, the wrath which is ignorance in essence.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवं बुद्धेः परं बुद्धा संस्तभ्यात्मानमात्मना ।  
+जहि शत्रुं महाबाहो कामरूपं दुरासदम् ॥ ४८ ॥
+
+एवं यथोक्तप्रकारेण बुद्धेः परम् एनं शत्रुं बुद्ध्वा  
+सुदुर्लक्ष्यत्वात् परमदुर्जयं मत्वा अत एव आत्मनैव आत्मानं  
+संस्तभ्य धैर्यं लम्बयित्वा दुरासदं दुःखेन आसादयितुं  
+परिभवितुं शक्यमेनं जहि घातय । कीदृशम् । कामरूपं कामो  
+विषयेषु अभिलाषो रूपं यस्य, स तथाविधः । पूर्वं हि  
+कामक्रोधाद्यात्मना अस्य अवस्थितिरुक्ता । तेन यद्यपि अयं  
+सुसूक्ष्मत्वात् दुर्जयः, तथापि अस्य पूर्वोक्तेन प्रकारेण  
+कामात्मिकामवस्थितिं निघ्नन् तद्विहनने समर्थो  
+भविष्यस्येवेत्यर्थः । एवं भगवता क्षत्रियोचितेनैव प्रकारेण  
+अर्जुनः प्रस्तुतोपदेशफलप्राप्तिप्रतिद्वन्द्विनोऽहंकारस्य निवर्हणे  
+समुत्साहितः । त्वया हि महेन्द्रेण अपि दुर्जया वहवः शत्रवः  
+सहायनिरपेक्षेण बहुशो निपातिताः, तदेनमपि शत्रुमात्मैकसहायो  
+निपातयितुमर्हसीति ॐ ॥ ४८ ॥
 </details>
 </details>
 
@@ -270,6 +321,30 @@ having known; संस्तभ्य restraining; आत्मानम् the
 of the form of desire; दुरासदम् hard to coner.Commentary Restrain the lower self by the higher Self. Subdue the lower mind by the higher mind.
 It is difficult to coner desire because it is of a highly complex and incomprehensible nature. But a man of discrimination and dispassion who does constant and intense Sadhana can coner it ite easily. Desire is the ality of Rajas. If you increase the Sattvic ality in you; you can coner desire. Rajas cannot stand before Sattva.Even though desire is hard to coner; it is not impossible. The simple and direct method is to appeal to the Indwelling Presence (God) through prayer and Japa.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal;
 the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the third discourse entitledThe Yoga of Action.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thus knowing that which is beyond the intellect, and controlling the self (mind) by the self (intellect), kill, O mighty-armed one (Arjuna), the enemy in the form of desire, which is difficult to conquer.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus knowing that which is higher than the understanding, and restraining (your)self by (your)self, O you of mighty arms! destroy this unmanageable enemy in the shape of desire. [^telang_3_p5_n1] [^telang_3_p5_n2] [^telang_3_p5_n3] [^telang_3_p5_n4] [^telang_3_p5_n5] [^telang_3_p5_n6] [^telang_3_p5_n7]
+
+[^telang_3_p5_n1]: Vide p. 50 supra.
+
+[^telang_3_p5_n2]: I. e. knowledge, mentioned in the next sentence, for which construction p. 71 and p. 98 may be compared.
+
+[^telang_3_p5_n3]: Which becomes more powerful the more it is fed.
+
+[^telang_3_p5_n4]: The mind is that which ponders over things as such or such the understanding is that which finally determines (cf. Lewes' History of Philosophy, II, 463-465). These and the senses are the 'seat' of desire, because the perception of an object by the sense, the pondering over it by the mind, and the determination about it by the understanding are the preliminaries to the awakening of the desire; supra, p. 50.
+
+[^telang_3_p5_n5]: Knowledge is from books or teachers, experience is the result of personal perception.
+
+[^telang_3_p5_n6]: Kathopanishad, p. 114; and see also pp. 148, 149.
+
+[^telang_3_p5_n7]: I. e. the supreme Being, as in the Kathopanishad.
 </details>
 </details>
 

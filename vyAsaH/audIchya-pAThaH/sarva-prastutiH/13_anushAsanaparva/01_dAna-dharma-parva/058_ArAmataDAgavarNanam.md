@@ -29,6 +29,11 @@ title_full = "058 जलाशय बनानेका तथा बगीच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'I desire, O chief of the Bharatas, to hear from thee what the rewards are which are attached, O best of the Kurus, to the planting of trees and the digging of tanks.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरामाणां तडागानां यत् फलं कुरुपुंगव।  
@@ -74,6 +79,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'A piece of land that is agreeable to the sight, fertile, situate in the midst of delightful scenes adorned with diverse kinds of metals, and inhabited by all sorts of creatures, is regarded as the foremost of sports. A particular portion of such land should be selected for digging a tank. I shall tell thee, in due order, about the different kinds of tanks. I shall also tell thee what the merits also are that attach to the digging of tanks (with the view of drawing water for the benefit of all creatures). The man who causes a tank to be dug becomes entitled to the respect and worship of the three worlds. A tank full of water is as agreeable and beneficial as the house of a friend. It is gratifying to Surya himself. It also contributes to growth to the deities. It is the foremost of all things that lead to fame (with respect to the person who causes it to be excavated). The wise have said that the excavation of a tank contributes to the aggregate of three, Righteousness, Wealth and Pleasure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः क्षेत्रविशेषाश्च तडागानां च बन्धनम्।  
@@ -93,6 +103,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A tank is said to be properly excavated, if it is made on a piece of land that is inhabited by respectable persons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +169,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A tank is said to be subservient to all the four purposes of living creatures. Tanks, again, are regarded as constituting the excellent beauty of a country.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्विधानां भूतानां तडागमुपलक्षयेत् ।  
@@ -173,6 +193,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The deities and human beings and Gandharvas and Pitris and Uragas and Rakshasas and even immobile beings--all resort to a tank full of water as their refuge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +219,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, therefore, tell thee what the merits are that have been said by great Rishis to be attached to tanks, and what the rewards are that are attainable by persons that cause them to be excavated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् तांस्ते प्रवक्ष्यामि तडागे ये गुणाः स्मृताः।  
@@ -213,6 +243,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wise have said that that man reaps the merit of an Agnihotra sacrifice in whose tank water is held in the season of the rains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +269,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The high reward in the world that is reaped by the person who makes a gift of a thousand kine is won by that man in whose tank water is held in the season of autumn.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरत्काले तु सलिलं तडागे यस्य तिष्ठति।  
@@ -253,6 +293,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The person in whose tank water occurs in the cold season acquires the merit of one who performs a sacrifice with plentiful gifts of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +325,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That person in whose tanks water occurs in the season of dew, wins, the wise have said, the merits of an Agnishtoma sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य वै शैशिरे काले तडागे सलिलं भवेत्।  
@@ -299,6 +349,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man in whose well-made tank water occurs in the season of spring acquires the merit of the Atiratra sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,6 +581,13 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man in whose tank water occurs in the season of summer acquires, the Rishis say, the merits that attach to a horse-sacrifice. That man rescues all his race in whose tank kine are seen to allay their thirst and from which righteous men draw their water. That man in whose tank kine slake their thirst as also other animals and birds, and human beings, acquires the merits of a horse-sacrifice.
+
+Whatever measure of water is drunk from one's tank and whatever measure is taken therefrom by others for purposes of bathing, all become stored for the benefit of the excavator of the tank and he enjoys the same for unending days in the next world. Water, especially in the other world, is difficult to obtain, O son. A gift of drink produces eternal happiness. Make gifts of sesame here. Make gifts of water. Do thou also give lamps (for lighting dark places.) While alive and awake, do thou sport in happiness with kinsmen. These are acts which thou shalt not be able to achieve in the other world. The gift of drink, O chief of men, is superior to every other gift. In point of merit it is distinguished above all other gifts. Therefore, do thou make gifts of water. Even thus have the Rishis declared what the high merits of the excavation of tanks are I shall now discourse to thee on the planting of trees. Of immobile objects six classes have been spoken of.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लभते नाम लोके च पितृभिश्च महीयते।  
@@ -545,6 +607,13 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are Vrikshas, Gulmas, Latas, Vallis, Twaksaras, and Trinas of diverse kinds. These are the several kinds of vegetables. Listen now to the merit that attaches to their planting. By planting trees one acquires fame in the world of men and auspicious rewards in the world hereafter. Such a man is applauded and reverenced in the world of the Pitris. Such a man's name does not perish even when he becomes a citizen of the world of deities.
+
+The man who plants trees rescues the ancestors and descendants of both his paternal and maternal lines. Do thou, therefore, plant trees, O Yudhishthira! The trees that a man plants become the planter's children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -586,6 +655,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no doubt about this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्पैः सुरगणान् वृक्षाः फलैश्चापि तथा पितॄन्।  
@@ -605,6 +679,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Departing from this world, such a man ascends to Heaven. Verily many eternal regions of bliss become his. Trees gratify the deities by their flowers; the Pitris by their fruits; and all guests and strangers by the shadow they give. Kinnaras and Uragas and Rakshasas and deities and Gandharvas and human beings, as also Rishis, all have recourse to trees as their refuge. Trees that bear flowers and fruits gratify all men. The planter of trees is rescued in the next world by the trees he plants like children rescuing their own father. Therefore, the man that is desirous of achieving his own good, should plant trees by the side of tanks and cherish them like his own children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -626,6 +705,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The trees that a man plants are, according to both reason and the scriptures, the children of the planter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्पिताः फलवन्तश्च तर्पयन्तीह मानवान्।  
@@ -645,6 +729,11 @@ _भीष्मजी बोले—_ राजन्! जो देखने�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Brahmana who excavates a tank, and he that plants trees, and he that performs sacrifices, are all worshipped in heaven even as men that are devoted to truthfulness of speech. Hence one should cause tanks to be excavated and trees to be planted, worship the deities in diverse sacrifices, and speak the truth.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

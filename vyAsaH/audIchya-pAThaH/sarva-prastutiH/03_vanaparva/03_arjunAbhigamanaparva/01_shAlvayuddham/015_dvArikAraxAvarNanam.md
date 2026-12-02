@@ -35,6 +35,11 @@ title_full = "015 सौभनाशकी विस्तृत कथाके
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O illustrious Vasudeva of mighty arms, tell thou in detail of the death of the lord of Saubha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेव महाबाहो विस्तरेण महामते।  
@@ -64,6 +69,13 @@ _युधिष्ठिरने कहा—_ महाबाहो! वस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My curiosity hath not been appeased by the narration.'
+
+"Vasudeva said, 'O mighty-armed king, hearing that the son of Srutasravas (Sisupala) had been slain by me, Salwa, O best of the Bharata race, came to the city of Dwaravati! And, O son of Pandu, the wicked king, stationing his forces in array, besieged that city around and above.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +142,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And stationing himself in the upper regions, the king began his fight with the city.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रस्थोऽथ महीपालो योधयामास तां पुरीम्।  
@@ -186,6 +203,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that encounter commenced with a thick shower of weapons from all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोपशल्यप्रतोलीका साट्टाट्टालकगोपुरा ।  
@@ -212,6 +234,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, the city at that time was well-fortified on all sides, according to the science (of fortification), with pennons, and arches, and combatants, and walls and turrets, and engines, and miners, and streets barricaded with spiked wood-works and towers and edifices with gate-ways well-filled with provisions, and engines for hurling burning brands and fires, and vessels, of deer-skins (for carrying water), and trumpets, tabors, and drums, lances and forks, and Sataghnis, and plough-shares, rockets, balls of stone and battle-axes and other weapons and shield embossed with iron, and engines for hurling balls and bullets and hot liquids!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +274,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the city was also well-defended by numerous cars, and, O tiger among Kurus, by Gada and Shamva and Uddhava and others, and by warriors of prowess tried in battle, all well-born and capable of encountering any foe! And these all placing themselves on commanding posts, aided by cavalry and standard-bearers, began to defend the town. And Ugrasena and Uddhava and others, to prevent carelessness, Proclaimed throughout the city that nobody should drink.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +323,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all the Vrishnis and the Andhakas, well-knowing that they would be slain by Salwa if they behaved carelessly, remained sober and watchful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमत्तेष्वभिघातं हि कुर्याच्छाल्वो नराधिपः।  
@@ -321,6 +358,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the police soon drove out of the city all mimes and dancers and singers of the Anartta country.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +421,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all the bridges over rivers were destroyed, and boats forbidden to ply, and the trenches (around the city) were spiked with poles at the bottom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदपानाः कुरुश्रेष्ठ तथैवाप्यम्बरीषकाः ।  
@@ -404,6 +451,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the land around the city for full two miles was rendered uneven, and holes and pits were dug thereon, and combustibles were secreted below the surface. Our fort, O sinless one, is naturally strong and always well-defended and filled with all kinds of weapons!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृत्या विषमं दुर्गं प्रकृत्या च सुरक्षितम्।  
@@ -424,6 +476,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in consequence of the preparations made, our city was more prepared than ever to meet the foe. And, O chief of the Bharatas, in consequence of all this, the city looked like that of Indra himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरक्षितं सुगुप्तं च सर्वायुधसमन्वितम्।  
@@ -443,6 +500,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, at the time of Salwa's approach, nobody could either enter or leave the town of the Vrishnis and the Andhakas without presenting the sign that had been agreed upon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +551,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all the streets of the town and the open spaces were filled with numerous elephants and horses!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्तवेतनभक्तं च दत्तायुधपरिच्छदम् ।  
@@ -514,6 +581,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O thou of mighty arms, the combatants were all specially gratified with allowances and wages, and rations, and weapons, and dresses!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कुप्यवेतनी कश्चिन्न चातिक्रान्तवेतनी।  
@@ -538,6 +610,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And amongst the combatants there was none who was not paid in gold, and none who was not paid at all, and none who was not somehow obliged, and none who was not of tried valour! And, O thou of eyes like lotus-leaves, it was thus Dwaraka, abounding in well-ordered arrangements, was defended by Ahuka (Ugrasena)!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "133 महादेवजीका धर्मसम्बन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Maheswara said, 'Searching your memories, excellent are the duties ye all have recited. Listen all of you now to me as I declare some mysteries relating to religion and duty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सारमुद्‌धृत्य युष्माभिः साधुधर्म उदाहृतः।  
@@ -54,6 +59,11 @@ _(ऋषि, मुनि, देवता और पितरोंसे) म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Only those persons whose understanding has been set on religion and who are possessed of faith, should be instructed in respect of those mysteries of duty and religion that are fraught with high merits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां धर्माश्रिता बुद्धिः श्रद्दधानाश्च ये नराः।  
@@ -74,6 +84,11 @@ _(ऋषि, मुनि, देवता और पितरोंसे) म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hear what the merits are that become his who, with heart free from anxiety, gives food everyday, for a month, to kine and contents himself with one meal a day throughout such period. The kine are highly blessed. They are regarded as the most sacred of all sacred things.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निरुद्विग्नस्तु यो दद्यान्मासमेकं गवाह्निकम्।  
@@ -93,6 +108,11 @@ _(ऋषि, मुनि, देवता और पितरोंसे) म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, it is they that are upholding the three worlds with the deities, the Asuras, and human beings. Respectful services rendered to them are fraught with high merit and grave consequences. That man who every day gives food to kine advances every day in religious merit. Formerly, in the Krita age I had expressed my approval of these creatures. Afterwards Brahman, born of the primeval lotus, solicited me (to show kindness towards kine). It is for this reason that a bull to this day stands as the device on my standard overhead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +160,11 @@ _(ऋषि, मुनि, देवता और पितरोंसे) म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I always sport with kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया ह्येता ह्यनुज्ञाताः पूर्वमासन् कृते युगे।  
@@ -159,6 +184,11 @@ _(ऋषि, मुनि, देवता और पितरोंसे) म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hence should kine be worshipped by all. Kine are possessed of great power. They are givers of boons. If worshipped, they would grant boons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +210,13 @@ _(ऋषि, मुनि, देवता और पितरोंसे) म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That person who gives food to kine even for a single day receives from those beneficent creatures for that act a fourth part of the merits he may win by all his good acts in life.'" [^g13_13_133_1_n1]
+
+[^g13_13_133_1_n1]: Anujnatah literally implies permitted. These creatures, i.e., the kine, were permitted by me, means, perhaps, that they became my favourites. Brahman, it is said, solicited Maheswara to accept some kine in gift. The latter did accept some, and adopt from that time the device of the bull on his flag.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

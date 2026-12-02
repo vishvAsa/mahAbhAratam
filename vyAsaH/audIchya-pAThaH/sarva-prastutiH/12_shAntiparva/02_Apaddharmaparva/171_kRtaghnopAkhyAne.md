@@ -29,6 +29,13 @@ title_full = "171 गौतमका राक्षसराजके यहा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Led into a spacious apartment, Gautama was introduced to the king of the Rakshasas. Worshipped by the latter (with the usual offerings), he took his seat on an excellent seat. The king asked him about the race of his birth and his practices, his study of the Vedas and his observance of the Brahmacharya vow. The Brahmana, however, without answering the other queries, only stated his name and race. The king having ascertained only the name and the race of his guest, and seeing that he was destitute of Brahmanic splendour and Vedic studies, next enquired about the country of his residence.'
+
+"The Rakshasa said, 'Where is thy residence, O blessed one, and to what race does thy wife belong?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स विदितो राज्ञः प्रविश्य गृहमुत्तमम्।  
@@ -74,6 +81,13 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell us truly, do not fear. Trust us without anxiety.'
+
+"Gautama said, 'I belong by birth to the Middle country. I live in a village of hunters. I have married a Sudra spouse who had been a widow. All this that I tell you is the truth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मवर्चसहीनस्य स्वाध्यायोपरतस्य च ।  
@@ -98,6 +112,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'The king then began to reflect as to what he should do. Indeed, the king began to think how he might succeed in acquiring merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +143,11 @@ _राक्षसराज बोले—_ भद्र! तुम्हा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He said unto himself. 'This man is by birth a, Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्यदेशप्रसूतोऽहं वासो मे शबरालये।  
@@ -149,6 +173,11 @@ _गौतमने कहा—_ राक्षसराज! मेरा ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is, again a friend of the high-souled Rajadharman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजा विममृशे कथं कार्यमिदं भवेत्।  
@@ -170,6 +199,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He has been sent to me by that son of Kasyapa. I must do what is agreeable to my friend. He is very intimate with me. Indeed, he is my brother, and a dear relative. He is truly a friend of my heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +229,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On this day of the month of Kartika, a thousand Brahmanas of the foremost order are to be entertained in my house. This Gautama also shall be entertained with them and I shall give wealth unto him too. This is a sacred day. Gautama has come hither as a guest. The wealth that is to be given away (unto the Brahmanas) is ready. What is there then to think of?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्तिक्यामद्य भोक्तारः सहस्रं मे द्विजोत्तमाः।  
@@ -217,6 +256,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Just about this time a thousand Brahmanas, possessed of great learning, with persons purified by baths and adorned (with sandalpaste and flowers) and attired in long robes of linen, came to the palace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सहस्रं विप्राणां विदुषां समलंकृतम्।  
@@ -236,6 +280,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Rakshasa king Virupaksha, O monarch, received the guests, as they came, duly and according to the rites laid down in the scriptures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +311,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the command of the king, skins were spread out for them. The royal servants then, O best of the Bharatas, placed mats of Kusa grass on the ground. Those foremost of Brahmanas, having been duly worshipped by the king sat down on those seats.
+
+The Rakshasa chief once more worshipped his guests, as provided by the ordinance, with sesame seeds, green blades of grass, and water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +360,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some amongst them were selected for representing the Viswedevas, the Pitris, and the deities of fire. These were smeared with sandal-paste, and flowers were offered unto them. They were also adored with other kinds of costly offerings. After such worship, every one of them looked as effulgent as the moon in the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वेदेवाः सपितरः साग्नयश्चोपकल्पिताः ।  
@@ -335,6 +396,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then bright and polished plates of gold, adorned with engravings, and filled with excellent food prepared with ghee and honey, were given unto those Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +484,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Every year (on the days of full moon) of the months of Ashadha and Magha, a large number of Brahmanas used to receive from the Rakshasa chief, after proper honours, the best kinds of food that they desired. Especially, on the day of full moon in the month of Kartika, after the expiry of autumn, the king used to give unto the Brahmanas much wealth of diverse kinds, including gold, silver, jewels, gems, pearls, diamonds of great value, stones of the lapis lazuli variety, deer-skins, and skins of the Ranku deer.
+
+Indeed, O Bharata, throwing a heap of wealth of many kinds for giving it away as Dakshina (unto his regenerate guests), the mighty Virupaksha, addressing those foremast of Brahmanas, said unto them, 'Take from these jewels and gems as much as ye wish and can hope to bear away.' And he also used to say unto them, O Bharata, these words: 'Taking those plates of gold and vessels which you have used for your dinner, go ye away, O foremost of Brahmanas.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +577,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When these words were uttered by the high-souled Rakshasa king (on the occasion of that particular feast), those bulls among Brahmanas took as much wealth as each desired. Worshipped with those costly jewels and gems, those best of Brahmanas, attired in excellent robes, became filled with delight. Once more, the Rakshasa king, having restrained the Rakshasas that had come to his palace from diverse lands, addressed those Brahmanas and said, 'This one day, ye regenerate ones, ye need have no fear from the Rakshasas here. Sport ye as ye wish, and then go away with speed.' The Brahmanas then, leaving that spot, went away in all directions with great speed. Gautama also, having taken up a heavy quantity of gold without any loss of time, went away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तान् राक्षसेन्द्रश्च द्विजानाह पुनर्वचः।  
@@ -533,6 +611,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Carrying the burthen with difficulty, he reached that same banian (under which he had met the crane). He sat himself down, fatigued, toil worn, and hungry.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रदुद्रुवुः सर्वे विप्रसंघाः समन्ततः।  
@@ -554,6 +637,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While Gautama was resting there, that best of birds viz., Rajadharman, O king, came there.
+
+Devoted to friends, he gladdened Gautama by bidding him welcome. By flapping his wings he began to fan his guest and dispel his fatigue. Possessed of great intelligence, he worshipped Gautama, and made arrangements for his food. Having eaten and refreshed himself, Gautama began to think, 'Heavy is this load that I have taken of bright gold, moved by covetousness and folly. I have a long way to travel.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +693,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have no food by which to support life on my way. What should I do for supporting life?' Even these were his thoughts then. It so happened that even upon much thinking he failed to see any food which he could eat on the way.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भुक्तवान् सुविश्रान्तो गौतमोऽचिन्तयत्‌ तदा।  
@@ -627,6 +722,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ungrateful as he was, O tiger among men, even this was the thought that he then conceived, 'This prince of cranes, so large and containing a heap of flesh, stayeth by my side. Staying and bagging him, I shall leave this spot and go along with great speed.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

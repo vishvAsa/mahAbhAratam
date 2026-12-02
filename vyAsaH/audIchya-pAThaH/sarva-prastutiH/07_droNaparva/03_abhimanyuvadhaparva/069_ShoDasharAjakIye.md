@@ -29,6 +29,11 @@ title_full = "069 राजा पृथुका चरित्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Vena's son, king Prithu, O Srinjaya, we hear, fell a prey to death, In the Rajasuya sacrifice he performed, the great Rishis installed him as Emperor (of the world). He vanquished all, and his achievements, became known (all over the world). For this he came to be called Prithu (the celebrated).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथुं वैन्यं च राजानं मृतं सृञ्जय शुश्रुम।  
@@ -53,6 +58,11 @@ _नारदजी कहते हैं—_ सृंजय! वेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And because he protected all people from wounds and injuries, for this he became a true Kshatriya. Beholding Vena's son, Prithu, all his subjects said, We are highly pleased with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _नारदजी कहते हैं—_ सृंजय! वेनके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of this affection that he enjoyed of his subjects he came to be called a Raja.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथुं वैन्यं प्रजा दृष्ट्वा रक्ताः स्मेति यदब्रुवन्।  
@@ -99,6 +114,11 @@ _नारदजी कहते हैं—_ सृंजय! वेनके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+During the time of Prithu, the earth, without being cultivated, yielded crops in sufficiency. All the kine, again, yielded milk whenever they were touched. Every lotus was full of honey. The Kusa blades were all of gold, agreeable to the touch, and otherwise delightful. And the subjects of Prithu made clothes of these blades and the beds also on which they lay.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकृष्टपच्या पृथिवी आसीद्‌ वैन्यस्य कामधुक्।  
@@ -118,6 +138,11 @@ _नारदजी कहते हैं—_ सृंजय! वेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the fruits were soft and sweet and like unto Amrita (in taste).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +189,11 @@ _नारदजी कहते हैं—_ सृंजय! वेनके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And these constituted the food of his subjects, none amongst whom had ever to starve. And all men in Prithu's time were hale and hearty. And all their wishes were crowned with fruition. They had nothing to fear. On trees, or in caves, they dwelt as they liked. His dominions were not distributed into provinces and towns. The people lived happily and in joy as each desired.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरोगाः सर्वसिद्धार्था मनुष्या ह्यकुतोभयाः।  
@@ -204,6 +234,13 @@ _नारदजी कहते हैं—_ सृंजय! वेनके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When king Prithu went to the sea, the waves became solid.
+
+The very mountains used to yield him openings that he might pass through them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य संस्तम्भिता ह्यापः समुद्रमभियास्यतः।  
@@ -233,6 +270,11 @@ _नारदजी कहते हैं—_ सृंजय! वेनके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The standard of his car never broke (obstructed by anything). Once on a time, the tall trees of the forest, the mountains, the gods, the Asuras, men, the snakes, the seven Rishis, the Apsaras, and the Pitris, all came to Prithu, seated at his ease, and addressing him, said, 'Thou art our Emperor. Thou art our king. Thou art our protector and Father. Thou art our Lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वनस्पतयः शैला देवासुरनरोरगाः।  
@@ -256,6 +298,11 @@ _नारदजी कहते हैं—_ सृंजय! वेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O great king, give us boons after our own hearts, through which we may, for ever, obtain gratification and joy.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +355,11 @@ _नारदजी कहते हैं—_ सृंजय! वेनके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto them Prithu, the son of Vena, said, So be it. Then taking up his Ajagava bow and some terrible arrows the like of which existed not, he reflected for a moment. He then addressed the Earth, saying, 'Coming quickly, O Earth! Yield to these the milk they desire. From that, blessed be thou, I will give them the food they solicit.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुहितृत्वेन मां वीर संकल्पयितुमर्हसि।  
@@ -327,6 +379,11 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by him, the Earth said, 'It behoveth thee, O hero, to regard me as thy daughter.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +405,13 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Prithu answered, So be it!--And then that great ascetic, his passions under control, made all arrangements (for milking the Earth. Then the entire assemblage of creatures began to milk the Earth). And first of all, the tall trees of the forest rose for milking her, The Earth then, full of affection, stood there desiring a calf, a milker, and vessels (wherein to hold the milk).
+
+Then the blossoming Sala became the calf, the Banian became the milker, torn buds became the milk, and the auspicious fig tree became the vessel.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +465,11 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Next, the mountains milked her). The Eastern hill, whereon the Sun rises, became the calf; the prince of mountains, viz., Meru, became the milker; the diverse gems and deciduous herbs became the milk; and the stones became the vessels (for holding that milk). Next, one of the gods became the milker, and all things capable of bestowing energy and strength became the coveted milk.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दोग्धा चासीत्‌ तदा देवो दुग्धमूर्जस्करं प्रियम् ॥ १९ ॥
@@ -431,6 +500,11 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Asuras then milked the Earth, having wine for their milk, and using an unbaked pot for their vessel. In that act, Dwimurddhan became the milker, and Virochana, the calf.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुरा दुदुहुर्मायामामपात्रे तु ते तदा।  
@@ -450,6 +524,11 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The human beings milked the Earth for cultivation and crops. The self-created Manu became their calf, and Prithu himself the milker.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +550,11 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Next, the Snakes milked the Earth, getting poison as the milk, and using a vessel made of a gourd, Dhritarashtra became the milker, and Takshaka the calf. The seven Rishis, capable of producing everything by their fiat, then milked the Earth, getting the Vedas as their milk.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलाबुपात्रे च तथा विषं दुग्धा वसुंधरा।  
@@ -491,6 +575,11 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vrihaspati became the milker, the Chhandas were the vessel, and the excellent Soma, the calf. The Yakshas, milking the Earth, got the power of disappearance at will as the milk in an unbaked pot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तर्षिभिर्ब्रह्म दुग्धा तथा चाक्लिष्टकर्मभिः।  
@@ -510,6 +599,11 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisravana (Kuvera) became their milker, and Vrishadhvaja their calf.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +630,13 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Gandharvas and the Apsaras milked all fragrant perfumes in a vessel made of a lotus-leaf.
+
+Chitraratha became their calf, and the puissant Viswaruchi their milker. The Pitris milked the Earth, getting Swaha as their milk in a vessel of silver.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यगन्धान् पद्मपात्रे गन्धर्वाप्सरसोऽदुहन् ।  
@@ -555,6 +656,11 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yama, the son of Vivaswat, became their calf, and (the Destroyer Antaka) their milker.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +702,11 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even thus was the Earth milked by that assemblage of creatures who all got for milk what they each desired. The very calves and vessels employed by them are existing to this day and may always be seen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञैश्च विविधैरिष्ट्वा पृथुर्वैन्यः प्रतापवान्।  
@@ -621,6 +732,11 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The powerful Prithu, the son of Vena, performing various sacrifices, gratified all creatures in respect of all their desires by gifts of articles agreeable to their hearts. And he caused golden images to be made of every article on earth, and bestowed them all on the Brahmanas as his great Horse-sacrifice, The king caused six and sixty thousand elephants to be made of gold, and all those he gave away unto the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -669,6 +785,11 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And this whole earth also the king caused to be decked with jewels and gems and gold, and gave her away unto the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमां च पृथिवीं सर्वां  
@@ -694,6 +815,11 @@ _वसुधा बोली—_ वीर! तुम मुझे अपनी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he died, O Srinjaya, who was superior to thee as regards the four cardinal virtues and who, superior to thee, was, therefore, much superior to thy son thou shouldst not, saying 'Oh, Swaitya, Oh, Swaitya,' grieve for the latter who performed no sacrifice and made no sacrificial present.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

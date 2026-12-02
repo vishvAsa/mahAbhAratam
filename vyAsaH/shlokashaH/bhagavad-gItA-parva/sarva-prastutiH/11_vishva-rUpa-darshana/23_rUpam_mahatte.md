@@ -42,6 +42,11 @@ title = "23 रूपम् महत्ते"
 
 11.23 Beholding Your mighty form, as described earlier, which is an exceedingly terrifying figure because of the large teeth - all the worlds, described earlier and containing three kinds of beings, friendly, antagonistic and neutral, and I myself too have become panic-stricken.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘The worlds are put into a tremor, and Myself too, at seeing, O Strong-armed! Thy Magnificent Image, of many faces and many eyes, of many arms and feet, many breasts, and terror-striking tushes.’
+</details>
 </details>
 
 </div>
@@ -112,6 +117,7 @@ even aham, I. The reason of that is this:
 सर्वे लोका भयेन पीडिता इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २३</summary>
 
 रूपमिति। हे महाबाहो! बहुवक्त्रनेत्रं बहुबाहूरुपादं बहूदरं बहुदंष्ट्राकरालं महत् ते रूपं दृष्ट्वा लोकाः प्रव्यथिताः। तथाऽहमपि प्रव्यथितः। लोकशब्दो लक्षणया लोकस्थपर इत्याह— लौकिकाः प्राणिन इति। न च ‘लोकस्तु भुवने जने’ इति कोशादभिधयैव तदर्थागम इति वाच्यम् ; [^१_५३३]शब्दस्यानेकार्थत्वस्यान्याय्यत्वात्। एक एवाभिधेयोऽर्थः, अन्ये तु लाक्षणिका एव। लाक्षणिका अर्था अपि कोशेऽभिधेयैः सह सङ्गृहीताः नानार्थत्वलाभायेति। ‘व्यथ भयचलनयो’रिति धातुः। तत्र चलनार्थमाश्रित्याह— प्रचलिता इति। तत्र हेतुमाह— भयेनेति। भयार्थाश्रयणे तु भीता इत्येव सिध्यति, न तु भीत्या चलिता इति। अत आश्रितश्चलनार्थ इति बोध्यम्। तथा लोकवदित्यर्थः॥२३॥
@@ -119,6 +125,24 @@ even aham, I. The reason of that is this:
 [^१_५३३]: लोकशब्दस्य भुवनवाचकस्य तद्वर्तिजने लक्षणयैव प्रवृत्तिसंभवे न जनेऽपि शक्तिकल्पना, गौरवादिति भावः।  
 
 [[५३३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having seen Thy immeasurable Form, possessed, O Mighty-armed, of many mouths and eyes, of many arms and thighs and feet, and of many stomachs, and fearful with many tusks, the worlds are terrified, and I also.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+रूपमिति त्रिभिः । बहूनि बहुविधानि च वक्त्राणि च नेत्राणि च यस्मिन् तद्बहुवक्त्रनेत्रम् । वहवो वाहव ऊरवश्च पादाश्च यस्मिन् तद्बहुवांहूरुपादम् । बहुभिर्दंष्ट्राभिः करालं विकृतं महदतिपरिमाणं ते रूपं स्वरूपं दृष्ट्वा लोकाः प्राणिनः सर्वे प्रव्यथिताः प्रकर्षेण व्यथिताः प्रव्यथिता महाव्यथां प्राप्तास्तथैवाहमपि व्यथितोऽस्मीत्यर्थः ।  
+व्यथाप्रतिकारणमेव स्पष्टयति-  
+नभःस्पृशमिति । हिशब्दोऽवधारणार्थः । हे विष्णो सर्वव्यापिन् । नभःस्पृशमभ्रंकषम् । यद्वा नभोवत्सर्वं स्पृशतीति नभःस्पृशं सर्वव्यापकं तेजोविशेषेण दीप्तं जाज्वल्यमानम् अनेकवर्णं वर्ण्यन्त इति वर्णा रूपाण्यनेकान्यनेकविधानि यत्र तदनेकवर्णं ब्रह्मादिनानाविधविचित्ररूपविशेषविशिष्टम् व्यात्तानि विस्फारितान्याननानि यत्र तं व्यात्ताननम् सूर्यमण्डलवद्दीप्तानि विशालानि विकृतानि च नेत्राणि यत्र तं दीप्तविशालनेत्रं त्वां दृष्ट्वैव प्रव्यथितान्तरात्मा भयक्षुब्धान्तरङ्गः सन् धृतिं धैर्य शमं मनःस्वास्थ्यं च न विन्दाम्यतिचकितोऽस्मीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+रूपमिति । हे महाबाहो ! ते तव बहूनि वक्त्राणि नेत्राणि च यस्मिन् तत् बहुवक्त्रनेत्रम् । बहवो बाहव ऊरवः पादाश्च यस्मिन् तत् बहुबाहूरुपादम् । बहून्युदराणि यस्मिन् तत् बहूदरम् । बहीभिः दंष्ट्राभिः करालं विकृतं महदतिप्रमाणं रूपं दृष्ट्वा यथा लोकाः प्रव्यथिताः तथा ऽहमपीत्यर्थः ।  
+स्वभीतौ हेत्वन्तरमाह—
 </details>
 </details>
 
@@ -136,6 +160,11 @@ even aham, I. The reason of that is this:
 
 ॥11.23॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Seeing Thy great form of many mouths and eyes, O Mighty-armed, of many arms, thighs and feet, of many breasts, terrific with fearful teeth, the worlds are terror-struck, as also am I.
+</details>
 </details>
 
 </div>
@@ -151,6 +180,21 @@ even aham, I. The reason of that is this:
 <details><summary>शङ्करनारायणः</summary>
 
 11.23 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यादृशं रूपं दृष्ट्वा ते एवंविधाः संवृत्ताः, तत्  
+वर्णयितुमाह -
+
+रूपं महत्ते बहुवक्त्रनेत्रं  
+महाबाहो बहुबाहूरुपादम् ।  
+बहूदरं बहुदंष्ट्राकरालं  
+दृष्ट्वा लोकाः प्रव्यथितास्तथाहम् ॥ २३ ॥
+
+स्पष्टार्थः श्लोकः ॥ २३ ॥
+
+प्. २५१) तद्रूपदर्शनेन विशेषतः स्वामवस्थां दर्शयितुमाह-
 </details>
 </details>
 
@@ -229,6 +273,16 @@ its innumerable eyes and limbs and terrible jaws, I myself and all the worlds ar
 
 11.23 रूपम् form; महत् immeasurable; ते Thy; बहुवक्त्रनेत्रम् with many mouths and eyes; महाबाहो O,mightyarmed; बहुबाहूरुपादम् with many arms;
 thighs and feet; बहूदरम् with many stomachs. बहुदंष्ट्राकरालम् fearful with many teeth; दृष्ट्वा having seen; लोकाः the worlds; प्रव्यथिताः are terrified; तथा also; अहम् I.Commentary Lokah The worlds -- all living beings in the world. Here is the cause of my fear. Arjuna describes below the nature of the Cosmic Form which has caused terror in his heart.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O mighty-armed one, seeing Your great form consisting of many mouths and eyes, many arms, thighs and feet, and many bellies, and fearful with many tusks, the worlds are awe-struck, and so am I.
+</details>
+
+<details><summary>Telang</summary>
+
+Seeing your mighty form, with many mouths and eyes, with many arms, thighs, and feet, with many stomachs, and fearful with many jaws, all people, and I likewise, are much alarmed, O you of mighty arms!
 </details>
 </details>
 

@@ -41,6 +41,11 @@ title = "09 न च"
 
 9.9 But actions like uneal creation do not bind Me. There can be no imputation of cruelty etc., to Me, because the previous actions (Karmas) of individual selves are the causes for the ineality of conditions like that of gods etc. I am untouched by the ineality. I sit, as it were, apart from it as one unconcerned. Accordingly, the author of the Vedanta-sutras says: 'Not ineality and cruelty, on account of (creation) being dependent, for so scripture declares' (Br. Su., 2.1.34), and 'If it be said that there is no Karma on account of non-distinction, it is replied that it is not proper to say so, because it is beginningless ৷৷.' (Ibid., 2.1.35). \[The idea is this: Creation has no first beginning. It is an eternal cyclic process of creation and dissolution of the universe. So the differentiation of Karma, Jiva and Isvara even before creation has to be accepted. Only in the creative cycle the differentiation becomes patent, and in the dissolved condition it remains latent.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Never do those acts, Dhanañjaya! fetter Me; (for) I am, (or do sit) indifferent as one with no attachment for those acts.'
+</details>
 </details>
 
 </div>
@@ -150,6 +155,7 @@ this multitude of beings.' In order to dispel this doubt the Lord says:
 तदुभयसत्त्वे तु कोशकार इव कर्मभिर्बध्यते मूढ इत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - ९</summary>
 
 नेति। ननु चौर्यसेवादिकर्मानुगुणचोरभृत्यादिशिक्षणरक्षणादिवशाद् राज्ञ इव, कर्मानुगुणविषमभूतसृष्टिवशादीश्वरस्य धर्माधर्मादिसम्बन्धः स्यादिति शङ्कते— तर्हीति। विषममिति क्रियाविशेषणम्। तन्निमित्ताभ्यां विषमभूतसर्गनिमित्ताभ्याम्। हे धनञ्जय! उदासीनवदासीनं तेषु कर्मस्वसक्तं मां तानि कर्माणि न च निबध्नन्ति; न च नैवेत्यर्थः। तानि कानीत्यत आह— भूतेति। विषमसर्गस्य निमित्तानि भूतग्रामस्य सम्बन्धीनि कर्माणि पूर्वप्रपञ्चार्जितानि अदृष्टानि पुण्यापुण्यरूपाणि मां परमेश्वरं न निबध्नन्ति, किन्तु भूतग्राममेव निबध्नन्ति। सुखदुःखादिसंसारसम्पादनद्वारेति भावः। 
@@ -165,6 +171,24 @@ this multitude of beings.' In order to dispel this doubt the Lord says:
 [^१_४६८]: अत्र मुद्रितपुस्तके (‘आन्ध्रे गव्वपुरुगु’) इति अधिकः पाठः। 
 
 [[४६८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Nor do these acts, O Dhananjaya, bind Me, remaining like one unconcerned, unattached to those acts.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+न चेति । चकारस्त्वर्थः । तानि भूतसृष्टिसंहारादीनि कर्माणि प्रकृतिकर्तृकानि । मां तु परमात्मानमसङ्गमविक्रयं तटस्थं न निबध्नन्ति मम बन्धाय न भवन्ति । मां न स्पृशन्तीत्यर्थः । स्वस्य तटस्थत्वमेव प्रतिपादयति—उदासीनवदिति । तेषु प्रकृतिकर्तृकेषु सृष्ट्यादिकर्मस्वसक्तं । सक्तिर्नाम संयोगसंबन्धस्तद्रहितमसङ्गत एवोदासीनवत् उदासीनस्तूष्णीमवस्थाता तटस्थस्तद्वदासीनं प्रकृतितत्कार्याणां साक्षित्वेन दूरतः स्थितं मां तत्कर्माणि न स्पृशन्तीत्यर्थः । एतेनोपाधितद्धर्मतत्कर्मस्वसक्तं तत्साक्षित्वेन स्थितमाकाशवदसङ्गमविक्रियमात्मानं यो विजानाति ब्रह्मविद्यतिः स कर्मभिरुपाधिकर्तृकैर्विहितप्रतिषिद्धैर्न निबध्यत इति सूचितं भवति ।  
+यदुक्तं स्वस्य प्रकृतिकर्तृकेषु कर्मस्वसङ्गत्वमुदासीत्त्वं च तदेव विस्पष्टयति—  
+दशमोऽध्यायः । पूर्वाध्यायान्ते ‘मन्मना भव मद्भक्तः’ इत्यर्जुनं प्रति मुमुक्षुस्त्वं चित्तशुद्धये तज्जन्यज्ञानद्वारा कैवल्यसिद्धये च सविशेषं मां ब्रह्मोपास्स्वेत्युक्तं, इदानीं मन्दप्रज्ञस्य मुमुक्षोस्तस्यैव तीव्रमोक्षेच्छया स्वोपास्तौ क्षिप्रप्रवृत्तिसिद्धये स्वोपास्तेः फलं स्वस्य च परमात्मन उपास्यस्य सर्वज्ञत्वं सर्वैश्वरत्वं सर्वार्थप्रदातृत्वं भक्तानुग्राहकत्वं विभूतिविशेषं च प्रतिपादयितुं दशमाध्याय आरभ्यते । तत्रादावर्जुनस्य श्रोतुरुपास्तौ रुच्युत्पत्तये मनो रञ्जयितुमिदं श्रीभगवानुवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न चेति । हे धनंजय ! यद्भूतग्रामकृतपुण्यपापवासनाऽनुरोधिविषमसृष्टिनिमित्तकर्मलेपतो जीववदनीश्वरत्वं मयि शङ्कसे, तानि कर्माणि न च मां निबध्नन्ति । विषमं कर्म कुर्वतः तत्प्रयुक्तो बन्धः स्यादिति शङ्कमानं प्रत्याह--असक्तमिति । तेषु विषमसृष्टिहेतुषु पुण्यपापकर्मसु करोमीदं कर्म ममेदूमिति च कर्तृत्वाद्यभिमानविकलत्वादसक्तमसङ्गोदासीनस्वभावं परमेश्वरं तानि कर्माणि कथं बध्नीयुः ? तत्कथमिति तत्राह--आसीनमिति । यथा कश्चिदुदासीनो विवदमानयोर्हानिं वृद्धिं वा प्रपन्नयोरप्युपेक्षको निर्विकारो भवति, तथा कूटस्थरूपेणासीनं नित्यशुद्धबुद्धापरिमप्तानन्दं फल्गुफलवन्ति कर्माणि स्प्रष्टुमपि न पारयन्तीत्यर्थः । एवं मद्भावारूढस्य यस्य कस्यचित्फलकामनाकर्तृत्वाभिमानाभावो धर्माधर्माश्लेषे कारणमिति भावः ।  
+तवेश्वरस्य जगत्स्रष्टृत्वं तत्रोदासीनत्वं च तमःप्रकाशवद्विरुद्धमित्याशङ्क्याह—
 </details>
 </details>
 
@@ -198,6 +222,11 @@ this multitude of beings.' In order to dispel this doubt the Lord says:
 \[भ.नी.श.92\] इत्यादि तन्निरासाय श्रुत्युपपत्ती प्राह -- **न कर्मणे**ति।
 नियामयति नियच्छति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And those acts do not bind Me down, O Dhananjaya,—Me who sit as if indifferent, unattached to those acts.
+</details>
 </details>
 
 </div>
@@ -207,12 +236,40 @@ this multitude of beings.' In order to dispel this doubt the Lord says:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥9.9 -- 9.10॥ न चेति। मयेति। न च मेऽस्ति कर्मबन्धः; औदासीन्येन वर्तमानोऽहं यतः। अत एवाहं जगन्निर्माणे अनाश्रितव्यापारत्वात् हेतुः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 9.9 See Comment under 9.10
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नच मां तानि कर्माणि निबध्नन्ति धनञ्जय ।  
+उदासीनवदासीनमसक्तं तेषु कर्मसु ॥ १० ॥
+
+तानि सर्गसंहारादिरूपाणि कर्माणि न पुनर्मां बध्नन्ति  
+मन्मायोद्भावितनानाक्षेत्रज्ञवत् नियमितविपाकारम्भकत्वादिना न  
+परतन्त्रीकुर्वन्ति । यथा क्षेत्रज्ञानां कर्माणि  
+जात्यायुर्भोगलक्षणविपाकारम्भकत्वेन  
+संसारबन्धकारणत्वमापद्यन्ते, न तथा सर्गादिकर्माणि  
+ममेत्यर्थः । कीदृशं सन्तं मां न निबध्नन्ति, इति हेतुगर्भं  
+विशेषणमाह तेषु कर्मसु असक्तत्वान् ममत्वादिग्रहाभावेन  
+अनिमग्रचित्तत्वात् उदासीनवत् तटस्थवत् आसीनं स्थितम् । यथा  
+परकीयकर्मसु परो नैतानि मम तत्तत्फलदानि इति  
+मन्यमानस्ताटस्थ्यमनुभवंस्तैस्तैः कर्मभिः  
+स्वफलभोक्तृत्वादिना न नियम्यते, तथा सर्गादिभिः कर्मभिर्न  
+निबध्यः, । यतस्तानि सर्गादीनि कर्माणि  
+अचिन्त्यवैभवस्वमायोद्भावितान्योन्यभेदान्
+
+प्. २०३) क्सेत्रज्ञान् प्रति, मम सर्वतः स्वेच्छामात्रेण  
+तथावभासकत्वमेव कर्तृत्वम् । क्षेत्रज्ञा एव हि मन्मायामोहिताः  
+सन्तोऽन्योन्यभेदेन अवभासमानानां भावानां  
+सर्गाद्यवस्थायोगित्वं प्रतिपद्यन्ते, मम पुनरेते सर्वे  
+भावास्तत्तत्सर्गाद्यवस्थाजुषोऽपि अद्वयचिन्मात्रलक्षणात् स्वभावात्  
+न भिद्यन्ते, इति । अनेन तेषु कर्मसु उदासीनवदासीनं मामेतानि न  
+निबध्नन्तीति उक्तम् । एव च अर्थः प्रागेव पुनः पुनः
 </details>
 </details>
 
@@ -297,6 +354,16 @@ unattached to those acts.
 असक्तम् unattached; तेषु in those; कर्मसु acts.Commentary These acts Creation and dissolution of the universe. I am the only cause of dissolution of the universe. I am the only cause of Nature and its activities and yet; being indifferent to everythin; I do nothing. Nor do I cause anything to be done.I remain as one neutral or indifferent or unconcerned. I have no attachment for the fruits of those actions.
 Further I have not go the egoistic feeling of agency I do this. I know that the Self is actionless. Therefore the actions involved in creation and dissolution do not bind Me.As in the case of Isvara so in the case of others also the absence of the egoistic feeling of agency and the absense of attachment to the fruits of action is the cause of freedom
 (from Dharma and Adharma; virtue and evil) The ignorant man who works with egoism and who expects rewards for his action is bound by his own actions like the silkworm in the cocoon.Just as the neutral referee or umpire in a cricket or football match is not affected by the victory or defeat of the parties; so also the Lord is not affected by the creation and destruction of this world as He remains unconcerned or indifferent and as He is a silent and changeless witness. (Cf.IV.14)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+These acts (of creation, etc.) do not bind Me, O Arjuna, who remain unattached to them like one indifferent.
+</details>
+
+<details><summary>Telang</summary>
+
+But, O Arguna! these actions do not fetter me, who remain like one unconcerned, and who am unattached to those actions.
 </details>
 </details>
 

@@ -54,6 +54,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wheels of cars were broken; banners were torn; umbrellas fell down on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य द्रोणः शितैर्बाणैस्तीक्ष्णधारैरजिह्मगैः ।  
@@ -202,6 +207,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dragging broken yokes, steeds ran away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्यं मृत्युभयं कृत्वा तावकान् पाण्डवा ययुः।  
@@ -274,6 +284,13 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arms with swords in grasp, and heads decked with ear-rings fell down. Cars, dragged by mighty elephants, thrown down on the ground, were reduced to fragments. Steeds with riders fell down, severely wounded by elephants. That fierce battle went on, without anybody showing any regard for any one. 'Oh father!--Oh son!--Where art thou, friend?--Wait!--Where dost thou go!--Strike!--Bring! Slay this one!'--these and diverse other cries, with loud laughs and shouts, and roars were uttered and heard there. The blood of human beings and steeds and elephants, mingled together. The earthy dust disappeared. The hearts of all timid persons became cheerless. Here a hero getting his car-wheel entangled with the car-wheel of another hero, and the distance being too near to admit of the use of other weapons, smashed that other's head by means of his mace. Brave combatants, desirous of safety where there was no safety, dragged one another by the hair, and fought fiercely with fists, and teeth and nails.
+
+Here was a hero whose upraised arm with sword in grasp was cut off, There another's arm was lopped off with bow, or arrow or hook in grasp.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरो बाणविनिर्भिन्नो रथादन्यश्च मारिष।  
@@ -326,6 +343,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here one loudly called upon another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -383,6 +405,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There another turned his back on the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +578,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here one severed another's head from his trunk, getting him within reach.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरस्याश्वस्य नागस्य समसज्जत शोणितम् ॥ २५ ॥  
@@ -607,6 +639,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There another rushed with loud shouts Upon an enemy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +713,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here one was filled with fear at another's roar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यः प्राप्तस्य चान्यस्य शिरः कायादपाहरत्।  
@@ -729,6 +771,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There another slew with sharp shafts a friend or a foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -787,6 +834,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here an elephant, huge as a hill, slain with a long shaft, fell down en the field and lay like a flat island in a river during the summer season.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमाविग्नमभवन्न प्राज्ञायत किञ्चन ॥ ३४ ॥  
@@ -812,6 +864,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There an elephant, with sweat trickling down its body, like a mountain with rills flowing adown its breast, steed, having crushed by its tread a car-warrior with his steeds and charioteer on the field. Beholding brave warriors, accomplished in arms and covered with blood, strike one another, they that were timid and of weak hearts, lost their senses. In fact, all became cheerless. Nothing could any longer be distinguished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -865,6 +922,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Overwhelmed with the dust raised by the troops, the battle became furious.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृह्णीताद्रवतान्योन्यं विभीता विनिकृन्तत ॥ ३७ ॥  
@@ -896,6 +958,13 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the commander of the Pandava forces saying, 'This is the time,' speedily led the Pandavas on those heroes that are always endued with great activity.
+
+Obeying his behest, the mighty-armed Pandavas, smiting (the Katirava army) proceeded towards Drona's car like swans towards a lake,--'Seize him,'---'Do not fly away,'--'Do not fear,'--'Cut into pieces,'--these uproarious cries were heard in the vicinity of Drona's car. Then Drona and Kripa, and Karna and Drona's son, and king Jayadratha, and Vinda and Anuvinda of Avanti, and Salya, received those heroes. Those irresistible and invincible warriors, however, viz., the Panchalas and the Pandavas, inspired by noble sentiments, did not, though afflicted with shafts, avoid Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणः कृपः कर्णो द्रौणी राजा जयद्रथः ॥ ३८ ॥  
@@ -926,6 +995,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Drona, excited with great rage, shot hundreds of shafts, and caused a great carnage amongst the Chedis, the Panchalas, and the Pandavas. The twang of his bowstring and the slaps of his palms, were, O sire, heard on all sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -984,6 +1058,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they resembled the roar of thunder and struck fear into the hearts of all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य ज्यातलनिर्घोषः शुश्रुवे दिक्षु मारिष ॥ ४१ ॥  
@@ -1009,6 +1088,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, Jishnu, having vanquished large number of Samsaptakas, quickly came to that place where Drona was grinding the Pandava troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1036,6 +1120,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having crossed many large lakes whose waters were constituted by blood, and whose fierce billows and eddies were constituted by shafts, and having slain the Samsaptakas, Phalguni showed himself there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताञ्छरौघान् महावर्तान्‌ शोणितोदान् महाह्रदान् ॥ ४३ ॥  
@@ -1061,6 +1150,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of great fame and endued as he was with the energy of the Sun himself, Arjuna's emblem, viz., his banner bearing the ape, was beheld by us to blaze with splendour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1088,6 +1182,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having dried up the Samsaptaka ocean by means of weapons that constituted his rays, the son of Pandu then blasted the Kurus also, as if he were the very Sun that arises at the end of the Yuga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संशप्तकसमुद्रं तमुच्छोष्यास्त्रगभस्तिभिः ॥ ४५ ॥  
@@ -1113,6 +1212,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Arjuna scorched all the Kurus by the heat of his weapons, like the fire that appears at the end of the Yuga, burning down all creatures. Struck by him with thousands of shafts, elephant warriors and horsemen and car-warriors fell down on the earth, with dishevelled hair, and exceedingly afflicted with those arrowy showers, some uttered cries of distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1140,6 +1244,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others set up loud shouts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन बाणसहस्रौघैर्गजाश्वरथयोधिनः ॥ ४७ ॥  
@@ -1165,6 +1274,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some struck with the shafts of Partha, fell down deprived of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1192,6 +1306,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Recollecting the practices of (good) warriors, Arjuna struck not those combatants among the foe that had fallen down, or those that were retreating, or those that were unwilling to fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामुत्पतितान् कांश्चित्‌ पतितांश्च पराङ्‌मुखान् ॥ ४९ ॥  
@@ -1217,6 +1336,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Deprived of their cars and filled with wonder, almost all the Kauravas, turning away from the field, uttered cries of Oh and Alas and called upon Karna (for protection).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1244,6 +1368,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing that din made by the Kurus, desirous of protection, Adhiratha's son (Karna), loudly assuring the troops with the words 'Do not fear' proceeded to face Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमाधिरथिराक्रन्दं विज्ञाय शरणैषिणाम् ॥ ५१ ॥  
@@ -1269,6 +1398,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then (Karna) that foremost of Bharata car-warriors, that delighter of all the Bharatas, that first of all persons acquainted with weapons, invoked into existence the Agneya weapon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1296,6 +1430,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhananjaya, however, baffled by means of his own arrowy downpours the flights of arrows shot by Radha's son, that warrior of the blazing bow, that hero of bright shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य दीप्तशरौघस्य दीप्तचापधरस्य च ॥ ५३ ॥  
@@ -1321,6 +1460,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And similarly, Adhiratha's son also baffled the shafts of Arjuna of supreme energy. Resisting Arjuna's weapons thus by his own, Karna uttered loud shouts and shot many shafts at his antagonist.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1353,6 +1497,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Dhristadyumna and Bhima and the mighty car-warrior Satyaki, all approached Karna, and each of them pierced in with three straight shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नश्च भीमश्च सात्यकिश्च महारथः ॥ ५५ ॥  
@@ -1378,6 +1527,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Radha, however, checking Arjuna's weapons by his own arrowy showers, cut off with three sharp shafts the bows of those three warriors. Their bows cut off, they looked like snakes without poison. Hurling darts at their foe from their respective cars, they uttered loud leonine shouts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1431,6 +1585,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those fierce darts of great splendour and great impetuosity, looking like snakes, hurled from those mighty arms, coursed impetuously towards Karna's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ता भुजाग्रैर्महावेगा निसृष्टा भुजगोपमाः ॥ ५८ ॥  
@@ -1457,6 +1616,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cutting each of those darts with three straight arrows and speeding many arrows at the same time at Partha, the mighty Karna uttered a loud shout.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ता निकृत्य शरव्रातैस्त्रिभिस्त्रिभिरजिह्मगैः ॥ ५९ ॥  
@@ -1482,6 +1646,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna piercing Karna with seven shafts, despatched the latter's younger brother by means of his sharp shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1514,6 +1683,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slaying Satrunjaya thus with six arrows, Partha, with a broad-headed shaft, struck off Vipatha's head as the latter stood on his car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शत्रुंजयं हत्वा पार्थः षड्भिरजिह्मगैः ॥ ६१ ॥  
@@ -1539,6 +1713,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the very sight of the Dhritarashtras, therefore, as also of the Suta's son, the three uterine brothers of the latter were despatched by Arjuna unaided by any one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1592,6 +1771,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhima, jumping down from his own car, like a second Garuda, slew with his excellent sword five and ten combatants amongst those that supported Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनस्तु रथमास्थाय धनुरादाय चापरम् ॥ ६४ ॥  
@@ -1617,6 +1801,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Mounting once more on his car and taking up another bow, he pierced Karna with ten shafts and his charioteer and steeds with five. Dhrishtadyumna also taking up a sword and a bright shield; despatched Charmavarman and also Vrihatkshatra, the ruler of the Naishadhas. The Panchala prince then, mounting upon his own car and taking up another bow, pierced Karna with three and seventy shafts, and uttered a loud roar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1670,6 +1859,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sini's grandson also, of splendour equal to that of Indra himself, taking up another bow pierced Suta's son with four and sixty shafts and roared like a lion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैनेयोऽप्यन्यदादाय धनुरिन्दुसमद्युतिः ॥ ६७ ॥  
@@ -1695,6 +1889,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And cutting off Karna's bow with a couple of well-shot shafts, he once more pierced Karna on the arms and the chest with three arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1722,6 +1921,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king Duryodhana, and Drona and Jayadratha, rescued Karna from the Satyaki-ocean, as the former was about to sink into it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो द्रोणो राजा चैव जयद्रथः ॥ ६९ ॥  
@@ -1747,6 +1951,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And foot-soldiers and steeds and cars and elephants, belonging to thy army and numbering by hundreds, all accomplished in smitting rushed to the spot where Karna was frightening (his assailants).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1774,6 +1983,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Dhrishtadyumna, and Bhima and Subhadra's son, and Arjuna himself, and Nakula, and Sahadeva, began to protect Satyaki in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नश्च भीमश्च सौभद्रोऽर्जुन एव च ॥ ७१ ॥  
@@ -1800,6 +2014,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even thus went on that fierce battle for the destruction of bowmen belonging to thy army and of the enemy's.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेष महारौद्रः क्षयार्थं सर्वधन्विनाम् ॥ ७२ ॥  
@@ -1825,6 +2044,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the combatants fought, reckless of their very lives. Infantry and cars and steeds and elephants were engaged with cars and infantry. Car-warriors were engaged with elephants and foot-soldiers and steeds, and cars and foot-soldiers were engaged with cars and elephants. And steeds were seen engaged with steeds, and elephants with elephants, and foot-soldiers with foot-soldiers. Even thus did that battle, marked by great confusion, take place, enhancing the delight of cannibals and carnivorous creatures, between those high-souled men facing one another fearlessly. Indeed, it largely swelled the population of Yama's kingdom. Large numbers of elephants and cars and foot-soldiers and steeds were destroyed by men, cars, steeds and elephants. And elephants were slain by elephants, and car-warriors with weapons upraised by car-warriors, and steeds by steeds, and large bodies of foot-soldiers. And elephants were slain by cars, and large steeds by large elephants and men by steeds; and steeds by foremost of car-warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1856,6 +2080,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With tongues lolling out, and teeth and eyes pressed out of their places, with coats of mail and ornaments crushed into dust, the slaughtered creatures fell down on the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1917,6 +2146,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others, again, of terrible mien were struck and thrown down on the earth by others armed with diverse and excellent weapons and sunk into the earth by the tread of steeds and elephants, and tortured and mangled by heavy cars and car wheels.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हता नररथवाजिकुञ्जरै-  
@@ -1940,6 +2174,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And during the progress of that fierce carnage so delightful to beasts of prey and carnivorous birds and cannibals, mighty combatants, filled with wrath, and slaughtering one another careered over the field putting forth all their energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2000,6 +2239,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then when both the hosts were broken and mangled, the warriors bathed in blood, looked at each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमोदने श्वापदपक्षिरक्षसां  
@@ -2023,6 +2267,11 @@ _संजय कहते हैं—_ महाराज! अपनी से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, the Sun went to his chambers in the western hills, and both the armies, O Bharata, slowly retired to their respective tents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

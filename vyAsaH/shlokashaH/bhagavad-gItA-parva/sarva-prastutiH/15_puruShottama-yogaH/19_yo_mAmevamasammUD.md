@@ -42,6 +42,11 @@ title = "19 यो मामेवमसम्मूढो"
 
 15.19 He who, without delusion, knows the Supreme Person as Myself, as already stated, i.e., knows Me, as differing in kind from the perishable and the imperishable Persons, because of My being immutable and because of My being distinguished from them as pervading, supporting and ruling etc., by nature - such a devotee knows all. He knows all that is to be known as the means of attaining Me. He worships Me in 'every way,' i.e., whatever ways of worshipping Me have been prescribed as the means of attaining Me, he worships Me by all these modes of worship. Whatever love is evoked in Me towards one approaching Me by all forms of knowledge having Me for their object, and whatever love is roused up in Me towards those who practise various modes of worship having Me for their object - all that in a unified form is generatd in Me towards one who has the knowledge of Me as described. Now, Sri Krsna eulogises this knowledge of the Supreme Person:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Thus, whoso wise (man), Bhārata! knows Me as the Prushottama, knows all and serves Me in every manner.'
+</details>
 </details>
 
 </div>
@@ -118,6 +123,7 @@ its fruit, it is being euligized:
 विदधदवतारं मुहुरहो महो वारंवारं भजत कुशलारम्भकृतिनः।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 य इति। य एवमसम्मूढः सन् मां पुरुषोत्तमं जानाति, हे भारत! स सर्वविद् भवति, मां सर्वभावेन भजति। सम्मोह आत्मा- नात्माविवेकः। ज्ञानप्रकारं दर्शयति— अयमहमस्मीति। पुरुषोत्तमं प्रत्यगभिन्नं परमात्मानम् , परमात्माभिन्नं प्रत्यगात्मानमिति वा, क्षराक्षरविलक्षणं चैतन्यमिति परमार्थः। सर्वभावेनेति। आत्मैवेदं सर्वमिति बुद्ध्येत्यर्थः। सर्वात्मकतयेति। सर्वात्मभावेन इत्यर्थः। मां परमात्मानं भजति प्राप्नोति, परमात्मसायुज्यं लभते। निर्मुक्तोपाधिःसन् परिपूर्णचैतन्यात्मनाऽवतिष्ठत इति यावत्। यः परमात्माभिन्नं प्रत्यगात्मानमयमहमस्मीति साक्षात्कुरुते, तस्य ज्ञातव्यांशशेषाभावात् सर्ववित्त्वं, देहावसाने परमात्मसायुज्यं च भवतीति फलितार्थः। यद्वा भजति सेवते। तथा च य एवमात्मानमपरोक्षतया वेद स विद्वान् यावद्देहापायं सर्वं विषयजातं सेवमानोऽपि स्वसेव्यमानं सर्वं तद् ब्रह्मेत्येव वेदेति ब्रह्मैव सेवते। ब्रह्म हि सर्वात्मकं ‘सर्वं ब्रह्मे’ति श्रुतेरिति फलितार्थः। 
@@ -125,6 +131,23 @@ its fruit, it is being euligized:
  यत्तु रामानुजः - ईश्वरं पुरुषोत्तमं ज्ञात्वा सर्वप्रकारैर्भजते जीव इति, तन्मन्दम् ; अज्ञैरपीश्वरस्य सेव्यमानत्वात्॥१९॥
 
 [[८०४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who, undeluded,footnote{Never looking upon the physical body, etc., as himself or as belonging to himself.—A.} thus knows Me, the Highest Spirit, he, knowing all, worships Me with his whole being, O Bhârata.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यो मामिति । जन्मानेकसहस्रेषु श्रद्धाभक्तिभ्यां सत्कर्माराधितपरमेश्वरप्रसादपात्रीभूतः शुद्धात्मा दैवसंपद्विशिष्टो यो मुमुक्षुरधिकारी शमदमसंन्यासादिसाधनसंपत्त्या कृतश्रवणादिजन्यज्ञानेनैवं प्रतिपादितलक्षणं नित्यत्वेश्वरत्वादिधर्मवत्त्वेन क्षराक्षरविलक्षणं पुरुषोत्तमं सर्वसंसारधर्मनिर्मुक्तं सदानन्दैकरसमद्वितीयं मां परमात्मानं जानात्ययमेवाहमिति स्वात्मना साक्षाद्विजानाति । स सर्ववित्सर्वं ब्रह्मैवेत्यपरोक्षतया सर्वं ब्रह्मैव वेत्तीति सर्ववित्सर्वज्ञस्तत एवासंमूढः देहेन्द्रियादिष्वहंममेति बुद्धिर्यस्य स संमूढस्तद्विलक्षणोऽसंमूढः देहादावहंभावममभावनिर्मुक्तः सन् । सर्वभावेनाहमेवेदं सर्वमिति भावः सर्वभावस्तेन सर्वभावेन सार्वात्म्येन सर्वात्मभावापत्त्या मां भजति प्राप्नोति । पतितेऽस्मिन् देहे पूर्णात्मना तिष्ठतीत्यर्थः । यद्वा यो मुमुक्षुरसंमूढः विषयाशाग्रहग्रस्तः संमूढस्तद्विलक्षणोऽसंमूढः सर्वैषणाभ्यो व्युत्थितः सन् मामेवंलक्षणं पुरुषोत्तमं स्वात्मना जानाति स सर्ववित् सर्वभावेन सर्वं ब्रह्मैवेति सर्वत्र ब्रह्मैकदृष्ट्या मां भजति ज्ञानतत्फलप्रतिबन्धराहित्याय सदा मामनुसंधत्ते ब्रह्मज्ञानस्य तन्निष्ठायाः फलं निर्मानमोहत्वादिसाधनसंपत्त्या सर्वभावेन मां सदा भजमानस्तदव्ययं पदं गच्छतीति पूर्वमेवोक्तमिति बोद्धव्यम् ।  
+‘अशोच्यानन्वशोचस्त्वम्’ इत्यारभ्योपदिष्टगीताशास्त्रस्येदमुपलक्षणं कृत्वा पञ्चदशाध्यायलक्षणमिदं शास्त्रमतिरहस्यमेतदर्थं बुद्ध्वा पुमान् कृतार्थो भवतीति प्रतिपादयन्नध्यायमुपसंहरति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+य इति । हे भारत ! श्रुत्याचार्यप्रसादात्तत्त्वज्ञानकबलितमूलाज्ञानावरणस्वान्तो यो ऽसंमूढो विद्वानेवमुक्तप्रकारेण यथोक्तविशेषणविशिष्टं पुरुषोत्तमं मां जानाति सर्वप्रत्यगभिन्नपरमात्मा ऽस्मीत्यपरोक्षीकरोति सर्वभावेन सर्वात्मकतया मां पुरुषोत्तमं भजति, सो ऽयं विद्वान् सर्वात्मानं मां वेत्तीति सर्ववित् सर्वज्ञो भवति । सर्वात्मभावलक्षणां विदेहमुक्तिं प्राप्नोतीत्यर्थः ।  
+स्वतत्त्वज्ञानिनः कैवल्यफलमुक्त्वा ऽध्यायर्थमुपसंहरति—
 </details>
 </details>
 
@@ -141,6 +164,11 @@ its fruit, it is being euligized:
 <details><summary>जयतीर्थः</summary>
 
 ॥15.19॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+He who undeluded thus understands Me to be Purushottama, he is the knower of all and, O Bharata, he worships Me with all his heart.
 </details>
 </details>
 
@@ -247,6 +275,16 @@ knowing all, worships Me with his whole being (heart), O Arjuna.
 पुरुषोत्तमम् the Supreme Purusha; सः he; सर्ववित् allknowing; भजति
 worships; माम् Me; सर्वभावेन with his whole being (heart); भारत O Bharata.Commentary The glory of the knowledge of the Self is described in this verse.Asammudhah Undeluded; free from delusion. The undeluded does not identify himself with the physical body. He never looks upon the physical body; the lifeforce; senses; mind; intellect and the causal body as the Self or as belonging to himself; because he is resting in his own essential nature as ExistenceKnowledgeBliss Absolute and because he identifies himself with Brahman or the Supreme Being.That aspirant who knows that Sri Krishna is not a human being and that He is the highest Purusha or the Supreme Being is undeluded. Such an aspirant or devotee alone worships Him with his whole being. He is the Sarvavit or Sarvajna; allknower. He knows and realises that Lord Krishna; the supreme Lord; is the Inner Self of all beings. He beholds the One in the many; and the many in the One. For him there is neither high nor low;
 neither pleasure nor pain; neither virtue nor vice; neither good nor evil; neither likes nor dislikes.Me The Lord as specified above.Sarvavit One who knows everything in detail.Knows that I am He.Sarvabhavena With all his heart; with his whole being; wholeheartedly with his whole thought devoted exclusively to the Self of all with his whole mind centred on the Supreme Self alone.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who, being thus undeluded, knows Me, the supreme Being, worships Me in all respects, O descendant of Bharata, and becomes all-knowing.
+</details>
+
+<details><summary>Telang</summary>
+
+He who, undeluded, thus knows me the best of beings, worships me every way, O descendant of Bharata! knowing everything.
 </details>
 </details>
 

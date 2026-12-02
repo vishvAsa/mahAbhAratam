@@ -29,6 +29,11 @@ title_full = "295 सत्यवान् और सावित्रीका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'Having pondered over these words (of Narada) about his daughter's marriage, the king began to make arrangements about the nuptials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कन्याप्रदाने स तमेवार्थं विचिन्तयन्।  
@@ -54,6 +59,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And summoning all the old Brahmanas, and Ritwijas together with the priests, he set out with his daughter on an auspicious day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वृद्धान् द्विजान् सर्वानृत्विजः सपुरोहितान्।  
@@ -74,6 +84,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And arriving at the asylum of Dyumatsena in the sacred forest, the king approached the royal sage on foot, accompanied by the twice-born ones.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेध्यारण्यं स गत्वा च द्युमत्सेनाश्रमं नृपः।  
@@ -93,6 +108,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there he beheld the blind monarch of great wisdom seated on a cushion of Kusa grass spread under Sala tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +146,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after duly reverencing the royal sage, the king in an humble speech introduced himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +187,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, offering him the Arghya, a seat, and a cow, the monarch asked his royal guest,--Wherefore is this visit?--Thus addressed the king disclosed everything about his intentions and purpose with reference to Satyavan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य सर्वमभिप्रायमितिकर्तव्यतां च ताम्।  
@@ -186,6 +216,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Aswapati said, 'O royal sage, this beautiful girl is my daughter named Savitri. O thou versed in morality, do thou, agreeably to the customs of our order, take her from me as thy daughter-in-law!' Hearing these words, Dyumatsena said, 'Deprived of kingdom, and taking up our abode in the woods, we are engaged in the practice of virtue as ascetics with regulated lives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +278,11 @@ _द्युमत्सेन बोले—_ महाराज! हम र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unworthy of a forest life, how will thy daughter, living in the sylvan asylum, bear this hardship?' Aswapati said, 'When my daughter knoweth, as well as myself, that happiness and misery come and go (without either being stationary), such words as these are not fit to be used towards one like me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखं च दुःखं च भवाभवात्मकं  
@@ -295,6 +335,11 @@ _अश्वपतिने कहा—_ राजन्! सुख और द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, I have come hither, having made up my mind! I have bowed to thee from friendship; it behoveth thee not, therefore, to destroy my hope! It behoveth thee not, also, to disregard me who, moved by love, have come to thee! Thou art my equal and fit for an alliance with me, as indeed, I am thy equal and fit for alliance with thee! Do thou, therefore, accept my daughter for thy daughter-in-law and the wife of the good Satyavan!' Hearing these words Dyumatsena said, 'Formerly I had desired an alliance with thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुरूपो हि युक्तश्च त्वं ममाहं तवापि च।  
@@ -325,6 +370,11 @@ _अश्वपतिने कहा—_ राजन्! सुख और द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But I hesitated, being subsequently deprived of my kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +421,13 @@ _द्युमत्सेन बोले—_ महाराज! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let this wish, therefore, that I had formerly entertained, be accomplished this very day. Thou art, indeed, a welcome guest to me!'
+
+"Then summoning all the twice-born ones residing in the hermitages of that forest, the two kings caused the union to take place with due rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वान् समानाय्य द्विजानाश्रमवासिनः।  
@@ -390,6 +447,11 @@ _द्युमत्सेन बोले—_ महाराज! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having bestowed his daughter with suitable robes and ornaments, Aswapati went back to his abode in great joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +477,11 @@ _द्युमत्सेन बोले—_ महाराज! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Satyavan, having obtained a wife possessed of every accomplishment, became highly glad, while she also rejoiced exceedingly upon having gained the husband after her own heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +529,11 @@ _द्युमत्सेन बोले—_ महाराज! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when her father had departed, she put off all her ornaments, and clad herself in barks and cloths dyed in red. And by her services and virtues, her tenderness and self-denial, and by her agreeable offices unto all, she pleased everybody.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिचारैर्गुणैश्चैव प्रश्रयेण दमेन च।  
@@ -507,6 +579,11 @@ _द्युमत्सेन बोले—_ महाराज! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she gratified her mother-in-law by attending to her person and by covering her with robes and ornaments. And she gratified her father-in-law by worshipping him as a god and controlling her speech. And she pleased her husband by her honeyed speeches, her skill in every kind of work, the evenness of her temper, and by the indications of her love in private.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव प्रियवादेन नैपुणेन शमेन च।  
@@ -527,6 +604,11 @@ _द्युमत्सेन बोले—_ महाराज! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thus, O Bharata, living in the asylum of those pious dwellers of the forest, they continued for some time to practise ascetic austerities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तत्राश्रमे तेषां तदा निवसतां सताम्।  
@@ -546,6 +628,11 @@ _द्युमत्सेन बोले—_ महाराज! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the words spoken by Narada were present night and day in the mind of the sorrowful Savitri.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

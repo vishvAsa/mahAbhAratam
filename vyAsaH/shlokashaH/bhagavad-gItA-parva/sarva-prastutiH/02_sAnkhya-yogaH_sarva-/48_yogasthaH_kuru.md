@@ -49,6 +49,11 @@ Sri Krsna makes this clear in the following verse:
 2.48 Abandoning the attachment to kingdom, relatives etc., and established in Yoga, engage in war and such other activities. Perform these with eanimity as regards success and failure resulting from victory etc., which are inherent in them. This eanimity with regard to success and failure is called here by the term Yoga, in the expression
 'established in Yoga.' Yoga is eanimity of mind which takes the form of evenness in success and failure. Sri Krsna explains why this is repeatedly said:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Equanimous, (yogastha), Dhanañjaya!footnote{An epithet of Arjuna, lit: 'the despiser of wealth.'} and without attachment, do works. The equal mindedness as regards fulfilment or failure, is called yoga.'
+</details>
 </details>
 
 </div>
@@ -158,6 +163,7 @@ success and failure; ucyate, is called; yogah, Yoga.
 दृष्टादृष्टसर्वफलपरित्यागेन सर्वकर्मकर्तव्यतेति विशेषः।
 </details>
 
+
 <details><summary>रामरायः - ४८</summary>
 
 योगस्थ इति। ‘हे धनञ्जय! सङ्गं त्यक्त्वा सिद्ध्यसिद्ध्योः समो भूत्वा योगस्थःसन् कर्माणि कुरु’ इत्यन्वयः। फलप्रयुक्तेनेति। फलाभिसन्धिमतेत्यर्थः। अथवा प्रयुक्तं प्रयोग इति भावे क्तः, प्रसङ्ग इति यावत्। पुंसेति शेषः। फलप्रसङ्गेन कर्म न कर्तव्यम्। फलमभिसन्धाय कर्म न कुर्याद् विवेकीत्यर्थः। इति शङ्कायामिति शेषः। उच्यते भगवतेति शेषः। कर्माणि कुर्वित्यत्र किमर्थमित्याशङ्कां पूरयति— केवलमीश्वराराधनार्थमिति। तत्रापि ईश्वराराधनत्वेऽपीत्यर्थः। ईश्वरप्रीतावपि स्पृहा न कार्येत्यर्थः। ईश्वरप्रीत्याशाया अपि सिद्ध्यसिद्धिशङ्कादिना चित्तचाञ्चल्यहेतुत्वादिति भावः। तद्विपर्ययजेति। तच्छब्देन चित्तशुद्धिः परामृश्यते। चित्तशुद्धेर्विपर्ययश्च चित्ताशुद्धिः, तस्माज्जायत इति तज्जा। ज्ञानप्राप्तौ रागः, तदप्राप्तौ द्वेषश्च न कर्तव्य इति भावः। योगस्थशब्दगतयोगशब्दार्थं भगवानेव तुरीयपादेन वक्तीत्याह— कोऽसौ योग इत्यादि। उच्यत इति। शास्त्रज्ञैरिति शेषः। 
@@ -165,6 +171,23 @@ success and failure; ucyate, is called; yogah, Yoga.
 यत्तु रामानुजः - राज्यबन्धुप्रभृतिषु सङ्गं त्यक्त्वा, तदन्तर्भूतविजयादिसिद्ध्यसिद्ध्योः समो भूत्वेति, तत्तुच्छम् ; ‘मा फलेषु कदाचने’त्यनेनैव राज्यादिफलसङ्गस्याकर्तव्यत्वस्योक्तत्वात्। बन्धुप्रभृतिषु सङ्गाकर्तव्यत्वस्य ‘अशोच्यानि’त्यारभ्य ‘न त्वं शोचितुम- र्हसी’त्येतदन्तेन ग्रन्थेन प्रतिपादितत्वात्। प्रधानफलसिद्ध्यसिद्ध्योः समत्वमुपेक्ष्य तदन्तर्भूतविजयादिसिद्ध्यसिद्धिसमत्ववचनस्यायुक्त- त्वात्। प्रधानफलसिद्ध्यसिद्धिसमत्वस्य इतः प्रागनुक्तत्वाच्च। ‘सुखदुःखे समे कृत्वा’ इति श्लोके जयापजयसमत्वस्योक्तत्वाच्च॥४८॥
 
 [[११५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Steadfast in devotion do thy works, O Dhanamjaya, casting off attachment, being the same in success and failure. Evenness is called Yoga.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+योगस्थ इति । ऽनिर्दोषं हि समं ब्रह्मऽ इति वक्ष्यमाणं ब्रह्मात्र समशब्देनोच्यते । समस्य भावः समत्वं तदेव ज्ञानेन युज्यते प्राप्यत इति योग इत्युच्यते । तस्मिन् योगे ब्रह्मणि स्वस्य तद्भावापत्तैयतदेकापेक्षया तिष्ठतीति योगस्थो मोक्षककामः सन् त्वं सङ्गं एतैर्मम दुरितक्षयोऽस्त्विति प्रतिबन्धिवृत्तिरस्त्विति वा, प्रसीदत्वीश्वरो मह्यमिति वा, कर्मजन्यं फलं मे भूयादिति वा, सङ्गः कामस्तं कर्मसु त्यक्त्वा प्रारब्धस्य कर्मणः साङ्गतासिद्धिस्तदभावोऽसिद्धिः, ईश्वरप्रसादप्राप्तिः सिद्धिस्तदप्राप्तिरसिद्धिः, चित्तप्रसक्तिः सिद्धिस्तदभावोऽसिद्धिरित्यादिसिद्ध्यसिद्ध्योः समो हर्षविषादशून्यो भूत्वा कर्माणि क्लेशात्मकान्यपि विहितानीति बुद्ध्या कुर्वित्यर्थः ।  
+मोक्षेच्छयैव फलानपेक्षया समबुद्ध्या च कर्माणि नित्यानि नैमित्तिकानि च कुर्वतश्चित्तशुद्धिर्यदा जायते कर्मभिस्तत्फलैश्च भोग्यैर्न किमप्यस्ति तुच्छैरित्यलंबुद्धिलक्षणा तदा निकृष्टफलदे कर्मण्यनास्थया ज्ञानयोग एवादर्तव्य इति बोधयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+योगस्थ इति । हे धनंजय ! योगः परमेश्वरनिष्ठा, तत्र स्थितः सन् स्वाश्रमोचितवेदोक्तकर्माणि कुरु निर्वर्तयेत्यर्थः । तत्र सङ्गं कर्तृकारकक्रियाफलाभिनिवेशम् ईश्वरस्त्वनेन कर्मणा तुष्यत्विति वा सङ्गं त्यक्त्वा कर्म कार्यमित्यर्थः । कीदृशो भूत्वा तत्कार्यमिति तत्राह — सम इति । कयोरिति तत्राह — सिद्धयसिद्धयोरिति । परमेश्वराराधनलक्षणनिष्कामकर्मानुष्ठानतः चित्तशुद्धिद्वारा ज्ञानप्राप्तिलक्षणा सिद्धिः, तद्विपर्ययोत्था ऽसिद्धिः, तयोः सिद्धयसिद्धयोः समो भूत्वा वेदोक्तकर्माणि कुर्वित्यर्थः । को ऽसौ योगस्तत्राह — समत्वमिति । ज्ञानप्राप्त्यप्राप्त्योः समत्वं हर्षविषादराहित्यमेव योग उच्यते ।  
+समत्वबुद्धियुक्तस्य कर्मणः चित्तशुद्धिहेतुत्वेन वरत्वं तद्विपरीतस्य कर्मणः तदभावादवरत्वमाह—
 </details>
 </details>
 
@@ -198,6 +221,11 @@ success and failure; ucyate, is called; yogah, Yoga.
 व्याख्यातः। मन्दास्तु पृथगेवैते विशेषणे कल्पयिष्यन्तीति तदनुजिघृक्षया
 इदमुदितमिति भावः। स एव यत्समत्वमिति शेषः। योगैकदेशे योगशब्दः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Taking thy stand on Yoga do the duties, O Dhananjaya, renouncing attachment, being alike in success and failure; (this) state of being alike is called Yoga.
+</details>
 </details>
 
 </div>
@@ -214,6 +242,32 @@ success and failure; ucyate, is called; yogah, Yoga.
 <details><summary>शङ्करनारायणः</summary>
 
 2.48 Yogasthah etc. Being established in Yoga you must perform actions. Evenness \[of mind\] is the Yoga.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।  
+सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥ ४९ ॥
+
+इह शास्त्रविहितानां कर्मणामनुष्ठाने  
+यथोक्तात्माद्वैतज्ञाननिष्ठत्वलक्षणः समाधिर्योग उच्यते । यथा  
+कपिलादिप्रणीतस्य सांख्यसंज्ञकस्य ज्ञानस्य पातञ्जलादिप्रणीते  
+चित्तवृत्तिनिरोधलक्षणे योगे निष्ठा, तथा इह उपदिष्टस्य  
+आत्माद्वयज्ञानस्य कर्मानुष्ठानसमाधौ निष्ठा, इति योगशब्देन  
+सोऽपि उक्तः । तत्र तादृशे योगे स्थितः आश्रमान्तरपरिहारेण  
+कृतप्रतिष्ठः सन् यथोक्तानि कर्माणि अनुतिष्ठ । कथम् । सङ्गं  
+तत्तदभिसंहितफलप्राप्तिहेतुत्वप्रतिपत्त्या  
+तावन्मात्रोपायलीनचित्तत्त्वं परिहृत्य, अत एव सिद्धौ फलसम्पत्तौ,  
+असिद्धौ च तद्विघाते द्वयोरपि निर्विकारत्वात् समो निर्विशेषो भूत्वा  
+यथोक्तज्ञाननिष्ठत्वात्  
+नित्यपरिपूर्णयथोक्तात्मतत्त्वप्रत्यवमर्शजनितानन्दतृप्तस्य  
+कर्मणः फलेन अनित्येन सिद्धेन असिद्धेन वा न कश्चित्  
+सुखदुःखात्मको विशेष इति सर्वसाम्यदशाधिरूढो
+
+प्. ४७) भूत्वा यथोक्तयोगनिष्ठो भव । यतः समत्वं सर्वासु  
+अवस्थासु विकारलेशासंस्पृष्टत्वमेव योग उच्यते साम्यप्राप्तिरेव  
+अस्य निष्ठेत्यर्थः ॥ ४९ ॥  
+अत एव एतद्योगनिष्ठस्य योगिनो लक्षणमाह
 </details>
 </details>
 
@@ -302,6 +356,18 @@ for, the even-mindedness is said to be the Yoga.
 attachment; त्यक्त्वा having abandoned; धनञ्जय O Dhananjaya;
 सिद्ध्यसिद्ध्योः in success and failure; समः the smae; भूत्वा having become; समत्वम् evenness of mind; योगः Yoga; उच्यते is called.Commentary Dwelling in union with the Divine perform actions merely for Gods sake with a balanced mind in success and failure. Eilibrium is Yoga. The attainment of the knowledge of the Self through purity of heart obtained by doing actions without expectation of fruits is success (Siddhi).
 Failure is the nonattainment of knowledge by doing actions with expectation of fruit. (Cf.III.9IV.14IV.20).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Established in Yoga, O Dhananjaya (Arjuna), perform actions, giving up attachment, and unconcerned as to success or failure; (this) equanimity is called Yoga.
+</details>
+
+<details><summary>Telang</summary>
+
+Having recourse to devotion, O Dhanañgaya!
+
+perform actions, casting off (all) attachment, and being equable in success or ill-success; (such) equability is called devotion.
 </details>
 </details>
 

@@ -30,6 +30,11 @@ title_full = "151 ब्रह्महत्याके अपराधी ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Thus addressed, Janamejaya replied unto the sage, saying, 'Thou rebukest one that deserves to be rebuked. Thou censurest one that is deserving of censure. Thou upbraidest me and my acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः प्रत्युवाच तं मुनिं जनमेजयः।  
@@ -63,6 +68,11 @@ _भीष्मजी कहते हैं—_ राजन्! मुनि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I implore thee to be graceful towards me. All my acts have been sinful. I burn, however, with repentance as if I am in the midst of blazing fire! My mind, in remembrance of my deeds, is exceedingly cheerless. Verily, I am much afraid of Yama. How can I bear to live without extracting that dart from my heart?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं हीदं दुष्कृतं मे ज्वलाम्यग्नाविवाहितः ॥ २ ॥  
@@ -94,6 +104,11 @@ _भीष्मजी कहते हैं—_ राजन्! मुनि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Saunaka, suppressing all thy wrath, instruct me now. Formerly I used to show regard for Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +144,11 @@ _भीष्मजी कहते हैं—_ राजन्! मुनि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I solemnly declare that I shall once more show the same regard for thee. Let not my line be extinct. Let not the race in which I am born sink into the dust.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानासं ब्राह्मणानां भूयो वक्ष्यामि साम्प्रतम्।  
@@ -155,6 +175,11 @@ _भीष्मजी कहते हैं—_ राजन्! मुनि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is not proper that they who have wronged Brahmanas and have for that, in consequence of the injunctions of the Vedas, forfeited all claim to the respect of the world and to social intercourse with their fellowmen, should have any bearer of their names for continuing their races.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +210,11 @@ _भीष्मजी कहते हैं—_ राजन्! मुनि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am overwhelmed with despair. I, therefore, repeat my resolves (about mending my conduct). I pray you to protect me like sages that do not accept gifts protecting the poor. Sinful wights abstaining from sacrifices never attain to heaven. Leaving (this world), they have to pass their time in the pits of hell like Pullindas and Khasas. Ignorant that I am, give me wisdom like a learned preceptor to his pupil or like a sire to his son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्ययज्ञा अमुं लोकं प्राप्नुवन्ति कथञ्चन।  
@@ -209,6 +239,17 @@ _भीष्मजी कहते हैं—_ राजन्! मुनि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Be gratified with me, O Saunaka!' [^g12_12_151_1_n1] [^g12_12_151_1_n2]
+
+[^g12_12_151_1_n1]: Here amum (the accusative of adas) evidently means 'that' and not 'this.' I think the reference, therefore, is to heaven and not to this world.
+
+[^g12_12_151_1_n2]: These are Mleccha tribes of impure behaviour.
+
+"Saunaka said, 'What wonder is there that a person destitute of wisdom should do many improper acts?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +319,11 @@ _शौनकने कहा—_ यदि अज्ञानी मनुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowing this, a. person of real wisdom is never angry with creatures (when they become guilty of folly).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञाप्रासादमारुह्य अशोच्य शोचते जनात्।  
@@ -309,6 +355,11 @@ _शौनकने कहा—_ यदि अज्ञानी मनुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By ascending upon the top of wisdom's palace, one grieves for others, one's own self being then too pure for becoming an object of other people's grief. In consequence of one's wisdom one surveys all creatures in the world like a person on a mountain-top surveying people below. The person who becomes an object of censure with good men, who hates good men and who hides himself from their view, never succeeds in obtaining any blessing and never understands the propriety of acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चोपलभ्यते तेन न चाश्चर्याणि कुर्वते।  
@@ -339,6 +390,11 @@ _शौनकने कहा—_ यदि अज्ञानी मनुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou knowest what the energy and the nobility of the Brahmana is as laid down in the Vedas and other scriptures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +451,13 @@ _शौनकने कहा—_ यदि अज्ञानी मनुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Act now in such a way that tranquillity of heart may be thine and let Brahmanas be thy refuge, If the Brahmanas cease to be angry with thee, that will ensure thy felicity in heaven. If, again, thou repentest in sin, thy sight will be clear and thou wilt succeed in beholding righteousness.'
+
+"Janamejaya said, 'I am repenting of my sins. I will never again seek to extinguish virtue. I desire to obtain blessedness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुतप्ये च पापेन न च धर्मं विलोपये।  
@@ -424,6 +487,13 @@ _जनमेजयने कहा—_ शौनक! मुझे अपने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Be thou gratified with me.'
+
+"Saunaka said, 'Dispelling arrogance and pride, O king, I wish thee to show regard for me! Employ thyself in the good of all creatures, ever remembering the mandates of righteousness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +552,11 @@ _शौनक बोले—_ नरेश्वर! मैं तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am not reproving thee from fear or narrowness of mind or covetousness. Listen now, with these Brahmanas here, to the words of truth I utter. I do not ask for anything. I shall, however, instruct thee in the ways of righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं न केनचिच्चार्थी त्वां च धर्मादुपाह्वये।  
@@ -507,6 +582,11 @@ _शौनक बोले—_ नरेश्वर! मैं तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All persons will croak and bray and cry fie on me (for what I am going to do). They will even call me sinful. My kinsmen and friends will discard me. Without doubt, however, my kinsmen and friends, hearing the words I speak, will succeed in vigorously crossing the difficulties of life. Some that are possessed of great wisdom will understand (my motives) rightly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वक्ष्यन्ति मामधर्मज्ञं त्यक्ष्यन्ति सुहृदो जनाः।  
@@ -526,6 +606,11 @@ _शौनक बोले—_ नरेश्वर! मैं तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know, O child, what my views are, O Bharata, in respect of the Brahmanas. Do thou (after listening to me) act in such away that they may, through my efforts, obtain every blessing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +666,17 @@ _शौनक बोले—_ नरेश्वर! मैं तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou also, O king, pledge thy word that thou wilt not again injure the Brahmanas.' [^g12_12_151_4_n1] [^g12_12_151_4_n2]
+
+[^g12_12_151_4_n1]: i.e., for my instructions.
+
+[^g12_12_151_4_n2]: So great was the repugnance felt for the slayer of a Brahmana that to even talk with him was regarded a sin. To instruct such a man in the truths of the Vedas and of morality was to desecrate religion itself.
+
+"Janamejaya said, 'I swear, touching even thy feet, that I shall never again, in thought, word, or deed, injure the Brahmanas.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

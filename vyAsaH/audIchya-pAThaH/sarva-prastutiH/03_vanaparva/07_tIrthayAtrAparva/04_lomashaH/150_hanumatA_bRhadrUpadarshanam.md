@@ -140,6 +140,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhimasena said, 'Without beholding thy former shape, I will never go away. If I have found favour with thee, do thou then show me thine own shape."
+
+Vaisampayana continued, "Being thus addressed by Bhima, the monkey with a smile showed him that form of his in which he had bounded over the main. And wishing to gratify his brother, Hanuman assumed a gigantic body which (both) in length and breadth increased exceedingly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्घलाङ्गूलमाविध्य दिशो व्याप्य स्थितः कपिः।  
@@ -193,6 +200,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that monkey of immeasurable effulgence stood there, covering the plantain grove furnished with trees, and elevating himself to the height reached by the Vindhya. And the monkey, having attained his lofty and gigantic body like unto a mountain, furnished with coppery eyes, and sharp teeth, and a face marked by frown, lay covering all sides and lashing his long tail. And that son of the Kurus, Bhima, beholding that gigantic form of his brother, wondered, and the hairs of his body repeatedly stood on end. And beholding him like unto the sun in splendour, and unto a golden mountain, and also unto the blazing firmament, Bhima closed his eyes. Thereupon Hanuman addressed Bhima with a smile, saying, 'O sinless one, thou art capable of beholding my size up to this extent. I can, however, go on swelling my size as long as I wish. And, O Bhima, amidst foes, my size increaseth exceedingly by its own energy.'
+
+Vaisampayana said, "Witnessing that dreadful and wonderful body of Hanuman, like unto the Vindhya mountain, the son of the wind-god became bewildered. Then with his down standing erect, the noble-minded Bhima, joining his hands, replied unto Hanuman saying (there), 'O lord, by me have been beheld the vast dimensions of thy body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदद्भुतं महारौद्रं विन्ध्यपर्वतसंनिभम् ।  
@@ -224,6 +238,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou (now), O highly powerful one, decrease thyself by thy own power.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्टं प्रमाणं विपुलं शरीरस्यास्य ते विभो।  
@@ -243,6 +262,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Surely I cannot look at thee, like unto the sun risen, and of immeasurable (power), and irrepressible, and resembling the mountain Mainaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +288,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O hero, to-day this wonder of my heart is very great, that thou remaining by his side, Rama should have encountered Ravana personally.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्मयश्चैव मे वीर सुमहान् मनसोऽद्य वै।  
@@ -283,6 +312,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Depending on the strength of thy arms, thou wert capable of instantly destroying Lanka, with its warriors, and horses, elephants and chariots.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +343,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Surely, O son of the wind-god, there is nothing that is incapable of being achieved by thee; and in fight, Ravana together with his followers was no match for thee single-handed."
+
+Vaisampayana continued, "Thus addressed by Bhima, Hanuman, the chief of monkeys, answered in affectionate words uttered in solemn accents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +406,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"O mighty-armed one, O Bharata, it is even as thou sayest. O Bhimasena, that worst of Rakshasas was no match for me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाबाहो यथा वदसि भारत।  
@@ -384,6 +430,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But if I had slain Ravana--that thorn of the worlds--the glory of Raghu's son would have been obscured;--and for this it is that I left him alone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +456,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By slaying that lord of the Rakshasas together with his followers, and bringing back Sita unto his own city, that hero hath established his fame among men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन वीरेण तं हत्वा सगणं राक्षसाधमम्।  
@@ -424,6 +480,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Now, O highly wise one, being intent on the welfare of thy brothers, and protected by the wind-god, do thou go along a fortunate and auspicious way.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +510,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of the Kurus, this way will lead thee to the Saugandhika wood. (Proceeding in this direction), thou wilt behold the gardens of Kuvera, guarded by Yakshas and Rakshasas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +561,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou not pluck the flowers (there) personally by thy own force; for the gods deserve regard specially from mortals. O best of the Bharata race, the gods confer their favour (upon men), (being propitiated) by offerings, and homas, and reverential salutations, and recitation of mantras, and veneration, O Bharata. Do thou not, therefore, act with rashness, O child; and do thou not deviate from the duties of thy order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलिहोमनमस्कारैर्मन्त्रैश्च भरतर्षभ ।  
@@ -514,6 +585,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sticking to the duties of thy order, do thou understand and follow the highest morality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +615,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without knowing duties and serving the old, even persons like unto Vrihaspati cannot understand profit and religion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +647,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should ascertain with discrimination those cases in which vice goeth under the name of virtue, and virtue goeth under the name of vice,--(cases) in which people destitute of intelligence become perplexed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मो यत्र धर्माख्यो धर्मश्चाधर्मसंज्ञितः।  
@@ -591,6 +677,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From religious observances proceedeth merit; and in merit are established the Vedas; and from the Vedas sacrifices come into existence; and by sacrifices are established the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचारसम्भवो धर्मो धर्मे वेदाः प्रतिष्ठिताः।  
@@ -615,6 +706,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods are maintained by the (celebration of) sacrifices prescribed by the Vedas and the religious ordinances; while men maintain themselves by (following) the ordinances of Vrihaspati and Usanas and also by these avocations, by which the world is maintained,--serving for wages, (receiving) taxes, merchandise, agriculture and tending kine and sheep. The world subsisteth by profession. The (study of the) three Vedas and agriculture and trade and government constitutes, it is ordained by the wise, the professions of the twice born ones; and each order maintaineth itself by following the profession prescribed for it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +774,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when these callings are properly pursued, the world is maintained with ease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयी वार्ता दण्डनीतिस्तिस्रो विद्या विजानताम्।  
@@ -708,6 +809,13 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, however, people do not righteously lead their lives, the world becometh lawless, in consequence of the want of Vedic merit and government.
+
+And if people do not resort to (their) prescribed vocations, they perish, but by regularly following the three professions, they bring about religion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +862,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The religion of the Brahmanas consisteth in the knowledge of the soul and the hue of that order alone is universally the same. The celebration of sacrifices, and study and bestowal of gifts are well-known to be the three duties common (to all these orders). Officiating at sacrifices, teaching and the acceptance of gifts are the duties of a Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विजातीनामृतं धर्मो ह्येकश्चैवैकलक्षणः ।  
@@ -785,6 +898,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To rule (the subjects) is the duty of the Kshatriya; and to tend (cattle), that of the Vaisya, while to serve the twice-born orders is said to be the duty of the Sudra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याजनाध्यापनं विप्रे धर्मश्चैव प्रतिग्रहः।  
@@ -804,6 +922,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Sudras cannot beg alms, or perform homas, or observe vows; and they must dwell in the habitation of their masters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -829,6 +952,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy vocation, O son of Kunti, is that of the Kshatriya, which is to protect (the subjects). Do thou carry out thy own duties, in an humble spirit, restraining thy senses. That king alone can govern, who taketh counsel of experienced men, and is helped by honest, intelligent and learned ministers; but a king who is addicted to vices, meeteth with defeat. Then only is the order of the world secured, when the king duly punisheth and conferreth favours.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -861,6 +989,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, it is necessary to ascertain through spies the nature of the hostile country, its fortified places and the allied force of the enemy and their prosperity and decay and the way in which they retain the adhesion of the powers they have drawn to their side.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृद्धैः सम्मन्त्र्य सद्भिश्च बुद्धिमद्भिः श्रुतान्वितैः।  
@@ -885,6 +1018,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Spies are among the important auxiliaries of the king; and tact, diplomacy, prowess, chastisement, favour and cleverness lead to success. And success is to be attained through these, either in separation, or combined--namely, conciliation, gift, sowing dissensions, chastisement, and sight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -976,6 +1114,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O chief of the Bharatas, polity hath for its root diplomacy; and diplomacy also is the main qualification of spies. And polity, if well judged conferreth success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रमूला नयाः सर्वे चाराश्च भरतर्षभ।  
@@ -996,6 +1139,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, in matters of polity the counsels of Brahmanas should be resorted to.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रिया मूढेन बालेन लुब्धेन लघुनापि वा।  
@@ -1015,6 +1163,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in secret affairs, these should not be consulted,--namely, a woman, a sot, a boy, a covetous person a mean-minded individual, and he that betrayeth signs of insanity. Wise men only should be consulted, and affairs are to be despatched through officers that are able. And polity must be executed through persons that are friendly; but dunces should in all affairs be excluded.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1041,6 +1194,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In matters religious, pious men; and in matters of gain, wise men; and in guarding families, eunuchs; and in all crooked affairs, crooked men, must be employed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्मिकान् धर्मकार्येषु अर्थकार्येषु पण्डितान्।  
@@ -1060,6 +1218,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the propriety or impropriety of the resolution of the enemy, as also their strength or weakness, must be ascertained through one's own as well as hostile spies. Favour should be shown to honest persons that have prudently sought protection; but lawless and disobedient individuals should be punished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1086,6 +1249,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the king justly punisheth and showeth favour, the dignity of the law is well maintained, O son of Pritha, thus have I expounded, unto thee the hard duties of kings difficult to comprehend. Do thou with equanimity observe these as prescribed for thy order. The Brahmanas attain heaven through merit, mortification of the senses, and sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्ध‌्या स्वप्रतिपन्नेषु कुर्यात् साधुष्वनुग्रहम्।  
@@ -1110,6 +1278,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Vaisyas attain excellent state through gifts, hospitality, and religious acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1158,6 +1331,11 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Kshatriyas attain the celestial regions by protecting and chastising the subjects, uninfluenced by lust, malice, avarice and anger. If kings justly punish (their subjects), they go to the place whither repair meritorious persons.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

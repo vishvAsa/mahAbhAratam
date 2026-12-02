@@ -31,6 +31,11 @@ title_full = "137 भरद्वाजका पुत्रशोकसे व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'O son of Kunti, Bharadwaja returned to his hermitage after performing the ritual duties of the day, and having collected the sacrificial fuel. And because his son had been slain, the sacrificial fires which used to welcome him everyday, did not on that day come forward to welcome him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरद्वाजस्तु कौन्तेय कृत्वा स्वाध्यायमाह्निकम्।  
@@ -69,6 +74,11 @@ _लोमशजी कहते हैं—_ कुन्तीनन्दन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And marking this change in the Agnihotra, the great sage asked the blind Sudra warder seated there, saying, 'Why is it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैकृतं त्वग्निहोत्रे स लक्षयित्वा महातपाः।  
@@ -90,6 +100,11 @@ _लोमशजी कहते हैं—_ कुन्तीनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Sudra, that the fires rejoice not at sight of me? Thou too dost not rejoice as is thy wont. Is it all well with my hermitage? I hope that my son of little sense had not gone to the sage Raivya. Answer speedily, O Sudra, all these questions of mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +165,11 @@ _शूद्र बोला—_ भगवन्! अवश्य ही आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My mind misgiveth me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकाल्यमानस्तेनायं शूलहस्तेन रक्षसा ।  
@@ -181,6 +201,11 @@ _शूद्र बोला—_ भगवन्! अवश्य ही आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Sudra said, 'Thy son of little sense had gone to the sage Raivya, and therefore it is that lie lieth prostrate (on the ground), having been slain by a powerful demon. Being attacked by the Rakshasa, holding a spear, he attempted to force his way into this room, and I therefore barred his way with my arms. Then desirous of having water in an unclean state, as he stood hopeless, he was slain by the vehement Rakshasa, carrying a spear in his hand.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स विहताशोऽत्र जलकामोऽशुचिर्ध्रुवम्।  
@@ -200,6 +225,11 @@ _शूद्र बोला—_ भगवन्! अवश्य ही आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On hearing from the Sudra of this great calamity, Bharadwaja, sorely afflicted with grief, began to lament, embracing his dead son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +261,11 @@ _शूद्र बोला—_ भगवन्! अवश्य ही आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he said, 'O my son, it is for the good of the Brahmanas that thou didst practise penances, with the intention that the Vedas unstudied by any Brahmana whatever might be manifest unto thee. Thy behaviour towards the Brahmanas had always been for their good, and thou hadst also been innocent in regard to all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां किलार्थाय ननु त्वं तप्तवांस्तपः।  
@@ -250,6 +285,11 @@ _भरद्वाजने कहा—_ बेटा! तुमने ब्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, alas! (at last) thou didst lapse into rudeness. I had prohibited thee, O my son, from visiting the residence of Raivya; but alas! to that very hermitage, (destructive to thee) as the god of death himself, Yama, didst thou repair.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +312,11 @@ _भरद्वाजने कहा—_ बेटा! तुमने ब्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Evil-minded is that man, who, (knowing that I am an old man), and also that (Yavakri) was my only son, had given way to wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +360,11 @@ _भरद्वाजने कहा—_ बेटा! तुमने ब्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is through the agency of Raivya that I have sustained the loss of my child. Without thee, O my son, I shall give up my life, the most precious thing in the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाहं पुत्रशोकेन देहं त्यक्ष्यामि किल्बिषी।  
@@ -345,6 +395,11 @@ _भरद्वाजने कहा—_ बेटा! तुमने ब्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In grief for the death of my son, I renounce my life; but this I say that Raivya's eldest son shall in a short time kill him although he be innocent. Blessed are those to whom children have never been born, for they lead a happy life, without having to experience the grief (incident to the death of a child).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +453,11 @@ _भरद्वाजने कहा—_ बेटा! तुमने ब्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who in this world can be more wicked than those who from affliction, and deprived of their sense by sorrow consequent upon the death of a child, curse even their dearest friend! I found my son dead, and, therefore, have cursed my dearest friend. Ah! what second man can there be in this world, destined to suffer so grievous a misfortune!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परासुश्च सुतो दृष्टः शप्तश्चेष्टः सखा मया।  
@@ -422,6 +482,11 @@ _भरद्वाजने कहा—_ बेटा! तुमने ब्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having lamented long Bharadwaja cremated his son and then himself entered into a full-blazing fire.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

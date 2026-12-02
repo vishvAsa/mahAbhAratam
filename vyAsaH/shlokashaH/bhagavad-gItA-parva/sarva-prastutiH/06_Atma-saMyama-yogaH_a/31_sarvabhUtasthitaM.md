@@ -40,6 +40,11 @@ title = "31 सर्वभूतस्थितं यो"
 
 6.31 (iii) The Yogin who, fixed in the state of Yoga in oneness because he has the same form of uncontracted knowledge (as Myself), worships Me steadfastly by renouncing the differences of the Prakrti (i.e., of the body) - then that Yogin, even while coming out of Yoga, howsoever he may live, views Me only, when viewing his own self and all other beings. The meaning is that he views his similarity to Myself in his own self and in the self of all beings. Now Sri Krsna proceeds to speak of the maturest stage beyond this:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'He, taking his stand in unity, worshippeth Me, Abidant in all beings,—that yogī, in whatever condition he be, dwelleth in Me.'
+</details>
 </details>
 
 </div>
@@ -147,6 +152,7 @@ Furthermore,
 वर्तमानोऽपीतिहत्वापि स इमांल्लोकान्न हन्ति न निबध्यते इतिवत्।
 </details>
 
+
 <details><summary>रामरायः - ३१</summary>
 
 सर्वेति। य एकत्वमास्थितःसन् सर्वभूतस्थितं मां भजति स योगी सर्वथा वर्तमानोऽपि मयि वर्तते। अत्र पूर्ववाक्यं पूर्वोक्तसम्यग्दर्शनानुवादपरम् , द्वितीयं तु तत्फलप्रदर्शनपरमिति विवेकः। यस्मादिति। यस्मात् सर्वात्मैकत्वदर्शी विद्वानहमेव, न तु मत्तोऽन्य इत्येवकारार्थः। तस्मात् स मय्येव वर्तत इत्याह सर्वेति श्लोकेन भगवान्। ‘सर्वभूतस्थ’मिति, ‘यो मां पश्यति सर्वत्रे’ति च पूर्वोक्तश्लोकद्वयार्थभूतं सम्यग्दर्शनमनेन श्लोकेनानूद्य तत्फलं मोक्षो विधीयत इत्यन्वयः। तत्र ‘सर्वभूतस्थितं यो मां भजत्येकत्व- मास्थित’ इत्येतद् व्याख्यातप्रायमिति न तस्य भाष्यं कृतम्। एकत्वं स्वात्माभेदमित्यर्थः। आस्थितः प्राप्तः। भजति प्राप्नोति, पश्यतीति यावत्। सेवाया द्वैतिविषयाया अद्वैतात्मन्ययोगात्। 
@@ -162,6 +168,23 @@ Furthermore,
 यत्तु रामानुजः— मयि वर्तते मत्साम्यमेव पश्यतीत्यर्थः इति, तत्तुच्छम् ; तत्पदाभ्यां तदर्थालाभस्य सर्वविदितत्वात्। आत्मपरमात्मनोर्द्वयोर्वस्तुनोर्दर्शने सति रत्नदर्पणयोरिव तत्साम्यं सुबोधं स्यात् , न तु तदस्ति। न हि समाधौ अन्यत्र वा द्वयोर्दर्शनं सम्भवति, किन्त्वात्मन एकस्यैव, अनुभवमात्रस्यैव समाधौ परिशेषात् , अनुभवरूपत्वाच्चात्मनः। यदि चतुर्भुजत्वादिमत्पिण्डः परमात्मा, द्विभुजत्वादिमत्पिण्डो जीवात्मा च स्यात् , तर्हि बुद्धिद्वयं स्यात् , तत्रापि न साम्यस्यास्त्यवकाशः, ईश्वरविग्रहस्या- प्राकृतत्वाज्जीवविग्रहस्य च प्राकृतत्वात्। यदि तु स्वभिन्नः परमात्मा स्वेन दृष्टः स्यात् तर्हि परमात्मनो ज्ञेयत्वं स्यात्। तद्धि न सहते श्रुतिः `–` ‘साक्षी चेता केवलो निर्गुणश्चे’त्यादिः; ‘नान्योऽतोऽस्ति द्रष्टे’ति च परमात्मनो ज्ञातृत्वमेव ब्रूते श्रुतिः, न तु ज्ञेयत्वम्। सति च ज्ञेयत्वे घटादिवज्जड एव स्यात् परमात्मा अनित्यश्च। तदेवम् आत्मपरमात्मरूपवस्तुद्वयदर्शनासम्भवान्नास्ति तत्साम्यस्यावकाशः ॥३१॥
 
 [[३४५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whoso, intent on unity, worships Me who abide in all beings, that Yogin dwells in Me, whatever his mode of life.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सर्वभूतस्थितमिति । ‘एकमेवाद्वितीयं ब्रह्म नेह नानास्ति किंचन’ ‘सर्वं ह्येतद्ब्रह्म’ ‘अयमात्मा ब्रह्म’ ‘अहं ब्रह्मास्मि’ इत्यादिश्रुत्यर्थविचारसमुत्थज्ञानबलेन योगानुष्ठानसमुत्पन्नानुभूतिबलेन चैकत्वमास्थितः सर्वमिदमहं च ब्रह्मैवेति सदैकत्वमेवास्थितः सर्वं ब्रह्मैवेति दृढनिश्चययुक्तो भूत्वा यो ब्रह्मविद्यतिः सर्वभूतस्थं महदादिस्थूलपर्यन्तं सर्वभूतजातं बहिरन्तः सदैकरूपेणाऽयःपिण्डमग्निरिव सर्वतो व्याप्य तिष्ठतीति सर्वभूतस्थं मां निर्विशेषं परं ब्रह्म भजति । ब्रह्मैवाहमिति प्रत्यग्दृष्ट्या स्वं मामेव साक्षाद्विज्ञाय मद्भावं यो भजतीत्यर्थः । स योगी मद्भावापन्नो ब्रह्मवित्सर्वथा वर्तमानः स्वप्रारब्धानुरूपेण विविधचेष्टावद्देहचेष्टया लोकदृष्ट्या बालवन्मूढवदुन्मत्तवच्छिष्टवदशिष्टवत्प्रतीयमानोऽपि स्वदृष्ट्या निर्विकारब्रह्मात्मनैव स्थितो ब्रह्मवित्तमः, पतितेऽस्मिन् देहे मयि वर्तते मदात्मना मयि तिष्ठति । यद्वा मयीति तृतीयार्थे सप्तमी । मया ब्रह्मात्मना तिष्ठति विदेहमुक्तिं प्राप्नोतीत्यर्थः ।  
+‘सर्वभूतसुहृच्छान्तः’ इति ‘ज्ञानमुत्पद्यते पुंसां क्षयात्पापस्य कर्मणः’ इति स्मरणात्सर्वभूतसुहृत्तया मनोवाक्कायकर्मभिः प्राणिपीडामकुर्वत एव श्रवणं मननं तज्जन्यज्ञानं च तत्फलं मोक्षश्च सिध्यति नान्यथा, अतो मुमुक्षोर्यतेः श्रवणादिनिष्ठस्य स्वसाम्येन सर्वप्राणिनां सुखं दुःखं च परिज्ञाय तेषामुपद्रवः कथंचिदपि न कर्तव्य इति बोधयितुमिदमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सर्वेति । यो ब्रह्मात्मनिष्ठो योगी सर्वभूतान्तर्यामित्वेन सर्वप्रत्यक्त्वेन सर्वाधिष्ठानत्वेन स्वेतरसर्वशून्यत्वेन च स्थितं मां ब्रह्माहमहमेव ब्रह्मेत्येकत्वमैक्यमास्थितः सन् भवति, स सर्वथा सर्वप्रकारेण परारोपितप्रातिभासिकदेहस्थितिमात्रप्रयोजनयथोचितचेष्टाभिः वर्तमानो ऽपि मदभेदेन वासुदेवे मयि वर्तते मद्भावापन्नस्य सर्वथा वर्तमानो ऽपीति यथेच्छाचरणोक्तिरौपचारिकी, मद्भावकबलितचित्तद्वयस्य प्रवृत्तिनिवृत्तिव्यापारलेशस्याप्यनवकाशादित्यर्थः ।  
+नानाप्रकारेण मां भजतां मध्ये सर्वभूतानुकम्पी श्रेष्ठ इत्याह—
 </details>
 </details>
 
@@ -198,6 +221,11 @@ Furthermore,
 प्रमाणमाह **आह चेति**। कियन्महदिति शेषः। कर्मणः प्रारब्धस्य बाहुल्यात्
 प्राबल्यात्। लोके प्रवृत्तिकर्मणो बाहुल्येन चित्तविक्षेपादिति वा।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who turned to one thing worships Me present in all beings, he, the Yogi in whatever way he be, is (still) in Me.
+</details>
 </details>
 
 </div>
@@ -213,6 +241,12 @@ Furthermore,
 <details><summary>शङ्करनारायणः</summary>
 
 6.31 Sarva - etc. Whosoever is completely possessed of the knowledge of this kind, he necessarily realises the Bhagavat as one and immanent in all and does not get stained \[by any of his actions\] is whatever condition he is.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सर्वभूतस्थितं यो मां भजत्येकत्वमास्थितः ।  
+सर्वथा वर्तमानोऽपि स योगी मयि वर्तते ॥ ३२ ॥
 </details>
 </details>
 
@@ -286,6 +320,16 @@ Furthermore,
 worships; एकत्वम् unity; आस्थितः established; सर्वथा in every way;
 वर्तमानः remaining; अपि also; सः that; योगी Yogi; मयि in Me; वर्तते
 abides.Commentary He who has dissolved all duality in the underlying unity; who is thus established in unity; who worships Me; i.e.; who has realised Me as the Self of all; dwells always in Me; whatever his mode of living may be. He is ever liberated.Sadana lived in God though he was a butcher because his mind was ever fixed at the lotus feet of the Lord.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who worships Me residing in all beings in a spirit of unity, becomes a Yogi and, whatever his mode of life, lives in Me.
+</details>
+
+<details><summary>Telang</summary>
+
+The devotee who worships me abiding in all beings, holding that all is one, lives in me, however he may be living.
 </details>
 </details>
 

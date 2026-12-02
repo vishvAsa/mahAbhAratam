@@ -37,6 +37,13 @@ title_full = "126 पाण्डु और माद्रीकी अस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana continued, 'Dhritarashtra then said, 'O Vidura, celebrate the funeral ceremonies of that lion among kings viz., Pandu, and of Madri also, in right royal style. For the good of their souls, distribute cattle, cloths, gems and diverse kinds of wealth, every one receiving as much as he asketh for.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डोर्विदुर सर्वाणि प्रेतकार्याणि कारय।  
@@ -52,6 +59,13 @@ _धृतराष्ट्र बोले—_ विदुर! राजा�
 
 सप्तविंशत्यधिकशततमः अध्यायः पाण्डोरिति ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पाण्डोरवभृतं कृत्वा इत्यत्र अवभृतं पितृमेधानन्तरं माङ्गलिकस्नानम् ।  
+ततो मन्त्रमकुर्वन्त ते समेत्य तपस्विन इत्यत्र ‘मन्त्रमकुर्वन्त’ इति वचनात् ‘तस्मात् कृत्यं परीक्षध्वमिति होवाच धर्मवित्’ इति वचनाच्च माद्रीपाण्ड्वोर्देहौ विना पाण्डवानेव गृहीत्वा हस्तिनपुरं प्रत्यस्माभिर्गते सति दुर्योधनादयः ‘आहुः केचिन्न कस्यैते कस्यैत इति चापरे । यदा चिरं मृतः पाण्डुः कथं तस्येति चापर’ इति अनुक्रमणिकाध्याये प्रागुक्तप्रकारेण सर्वथा पाण्डवानपहसिष्यन्ति । अतस्तयोरुभयोरपि शरीरस्थानीये अभिनवास्थिनी सहैव सङ्गृह्य वयं च सर्वे पाण्डवैः सहैव  
+गत्वा अधिसभं ते अस्थिनी सर्वेषां प्रदर्शयिष्याम इत्येको मन्त्रः । तथा यद्यपि शतशृङ्गपर्वते पाण्डोर्माद्र्याश्च शास्त्रोक्तविधिना सङ्क्षेपतः सर्वमप्यौर्ध्व(दै)दैहिकं कर्म कृतम् । तथापि महाराजोजितसर्वसम्भ्रमैः सह दम्पत्योरुभयोरप्यौर्ध्व(दै)दैहिकं कर्म भीष्मधृतराष्ट्रविदुरदुर्योधनादीनां बन्धूनां सकलपौरजनानां च समक्षपि कारयितव्यम् । अस्थ्‌यभावे च औदासीन्यं कुर्युः । अतोऽपि द्वयोरस्थिनी सहैव नयाम इति च मन्त्रमकुर्वन्तेति योजना । तस्मात् ‘पाण्डोर्विदुर सर्वाणि प्रेतकार्याणि कारय’ इत्यादिना वक्ष्यमाणा पुनः संस्कारकथा, ‘शरीरे चैव तापसा’ इति ‘इमे तयोः शरीरे द्वे’ इति स्थलद्वयेऽप्युक्तशरीरे च नानुपपन्ने । अस्थ्नामपि शरीरैकदेशत्वेन शरीरत्वात् ‘अस्थीनि तीरे गङ्गायां गाङ्गेनाप्युदकेन च । प्लावयित्वा’ इत्यादिना उपरि मूल एव बहुशः अस्थ्नां वक्ष्यमाणत्वाच्च उभयत्रापि शरीरपदेन तयोरस्थीन्येवोच्यन्ते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -64,6 +78,11 @@ _धृतराष्ट्र बोले—_ विदुर! राजा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Make arrangements also for Kunti's performing the last rites of Madri in such a style as pleaseth her. And let Madri's body be so carefully wrapped up that neither the Sun nor Vayu (god of wind) may behold it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पशून् वासांसि रत्नानि धनानि विविधानि च।  
@@ -75,6 +94,12 @@ _धृतराष्ट्र बोले—_ विदुर! राजा�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पाण्डु और माद्रीके लिये नाना प्रकारके पशु, वस्त्र, रत्न और धन दान करो। इस अवसरपर जिनको जितना चाहिये, उतना धन दो। कुन्तीदेवी माद्रीका जिस प्रकार सत्कार करना चाहें, वैसी व्यवस्था करो। माद्रीकी अस्थियोंको वस्त्रोंसे अच्छी प्रकार ढँक दो, जिससे उसे वायु तथा सूर्य भी न देख सकें॥२-३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रदायोपनिधिं राजा इत्यत्र उपनिधिं निक्षेपद्रव्यमिव प्रदाय । ऽनिक्षेपः स्यादुपनिधिःऽ इति हलः ।  
+शुकः परमधर्मज्ञ इत्यत्र शुकः प्रागुक्तः शय्याꣳतेः पुत्रः^१ शुको नाम राजर्षिः ।
 </details>
 </details>
 
@@ -110,6 +135,13 @@ _धृतराष्ट्र बोले—_ विदुर! राजा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Lament not for the sinless Pandu. He was a worthy king and hath left behind him five heroic sons equal unto the celestials themselves.'
+
+"Vaisampayana continued, 'Then Vidura, O Bharata, saying, 'So be it,' in consultation with Bhishma, fixed upon a sacred spot for the funeral rites of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +202,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The family priests went out of the city without loss of time, carrying with them the blazing sacred fire fed with clarified butter and rendered fragrant therewith.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +279,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then friends, relatives, and adherents, wrapping it up in cloth, decked the body of the monarch with the flowers of the season and sprinkled various excellent perfumes over it. And they also decked the hearse itself with garlands and rich hangings. Then placing the covered body of the king with that of his queen on that excellent bier decked out so brightly, they caused it to be carried on human shoulders. With the white umbrella (of state) held over the hearse with waving yak-tails and sounds of various musical instruments, the whole scene looked bright and grand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रत्नानि चाप्युपादाय बहूनि शतशो नराः।  
@@ -290,6 +332,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hundreds of people began to distribute gems among the crowd on the occasion of the funeral rites of the king. At length some beautiful robes, and white umbrellas and larger yak-tails, were brought for the great ceremony. The priests clad in white walked in the van of the procession pouring libations of clarified butter on the sacred fire blazing in an ornamental vessel. And Brahmanas, and Kshatriyas, and Vaisyas, and Sudras by thousands followed the deceased king, loudly wailing in these accents, 'O prince, where dost thou go, leaving us behind, and making us forlorn and wretched for ever?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याजकैः शुक्लवासोभिर्हूयमाना हुताशनाः ।  
@@ -322,6 +369,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 वे कहते जाते थे—‘हाय! ये महाराज हमलोगोंको छोड़कर, हमें सदाके लिये भारी दुःखमें डालकर और हम सबको अनाथ करके कहाँ जा रहे हैं’॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृत्वा नाथान्परोऽनाथान् क्व यास्यति नराधिप इत्यत्र अनाथान् अस्मान् नाथान् याचकान् कृत्वा, ऽना(थ्ल)थृ याच्ञायाम्ऽ इति धातुः । क्व यास्यतीति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -333,6 +385,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhishma, and Vidura, and the Pandavas, also all wept aloud. At last they came to a romantic wood on the banks of the Ganga. There they laid down the hearse on which the truthful and lion-hearted prince and his spouse lay.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +417,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then they brought water in many golden vessels, washed the prince's body besmeared before with several kinds of fragrant paste, and again smeared it over with sandal paste.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्य शरीरं तु सर्वगन्धाधिवासितम्।  
@@ -378,6 +440,21 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कालीयकादिग्धं कृष्णागुरुलिप्तम् ॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततस्तस्य शरीरं तत् इत्यत्र शरीरं शरीरमिव लुप्तोपमाः शरीरं शरीरस्थानीयान्यस्थीनि वा ।
+
+तमकूजमिवाज्ञाय इत्यत्र कूजः कूजनं ध्वनिः तद्रहितं स्तम्भमिव स्थितमित्यर्थः ।  
+॥ इति अष्टषष्टितमोऽध्यायः ॥  
+॥ अथ एकोनसप्ततितमोऽध्यायः ॥  
+ऋषीणां सत्यसङ्कल्पत्वात् पाण्डोः पुनरपि प्रेतकर्मादिकं कार्यमिति धृतराष्ट्रस्यैव स्वप्नोऽभूदित्याह- श्राद्धं दास्यामि पाण्डोस्तु स्वप्ने दर्शितवान् हि माम् इति ।  
+धृतराष्ट्र उवाच - पाण्डोर्विदुर^३ सर्वाणि प्रेतकार्याणि कारय । राजवद्राजसिंहस्य माद्र्याश्चैव विशेषतः ।  
+पाण्डोर्विदुर सर्वाणि प्रेतकार्याणि^४ कारय । राजवद्राजसिंहस्य माद्र्याश्चैव विशेषत इति वचनात्, ‘आच्छन्नः स तु वासोभिः जीवन्निव नरर्षभः । शुशुभे पुरुषव्याघ्रो महार्हशयनोचित’ इति वचनाच्च,  
+पुनर्भीष्मादयः सर्वे नागरिकाः केवलमस्थ्नामेव राजयोग्यविभवायोगात् द्रष्टृनयनकौतुकजननायोगाच्च माद्रीपाण्ड्वोरुभयोः नवरत्नखचिते द्वे सौवर्णप्रतिमे १अस्थीनि च शिबिकोपरि संस्थाप्य गन्धपुष्पादिभिरलङ्कृत्य अस्थ्ना सह नीत्वा प्रतिमे विप्राणां दानं दत्त्वा अस्थ्नां पलाशविधिना पुनर्दाहमकुर्वन् इत्यपि कथा कथितप्राया । अतो न कश्चित्क्षुद्रोपद्रवः ।
+
+तथा तुङ्गरसेन च इत्यत्र तुङ्गरसो नाम नानापरिमलैः संस्कृततैलविशेषः ।
 </details>
 </details>
 
@@ -417,6 +494,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They then dressed it in a white dress made of indigenous fabrics. And with the new suit on, the king seemed as if he was living and only sleeping on a costly bed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (हयमेधाग्निना सर्वे याजकाः सपुरोहिताः।  
@@ -445,6 +527,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"When the other funeral ceremonies also were finished in consonance with the directions of the priests, the Kauravas set fire to the dead bodies of the king and the queen, bringing lotuses, sandal-paste, and other fragrant substances to the pyre.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुङ्गपद्मकमिश्रेण चन्दनेन सुगन्धिना ।  
@@ -470,6 +557,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then seeing the bodies aflame, Kausalya burst out, 'O my son, my son!'--and fell down senseless on the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तयोः शरीरे द्वे दृष्ट्वा मोहवशं गता।  
@@ -480,6 +572,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 उस समय उन दोनोंकी अस्थियोंको देखकर माता कौसल्या (अम्बालिका) ‘हा पुत्र! हा पुत्र!’ कहती हुई सहसा मूर्च्छित हो पृथ्वीपर गिर पड़ी॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हा हा पुत्रेति कौसल्या इत्यत्र कौसल्या कोसलविषयजाता काशिराजसुता पाण्डोर्माता अम्बालिका ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -489,6 +586,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing her down the citizens and the inhabitants of the provinces began to wail from grief and affection for their king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +612,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the birds of the air and the beasts of the field were touched by the lamentations of Kunti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्त्याश्चैवार्तनादेन सर्वाणि च विचुक्रुशुः।  
@@ -530,6 +637,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhishma, the son of Santanu, and the wise Vidura, and the others also that were there, became disconsolate.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा भीष्मः शान्तनवो विदुरश्च महामतिः।  
@@ -549,6 +661,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus weeping, Bhishma, Vidura, Dhritarashtra, the Pandavas and the Kuru ladies, all performed the watery ceremony of the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +707,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when all this was over, the people, themselves filled with sorrow, began to console the bereaved sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतोदकांस्तानादाय पाण्डवाञ्छोककर्शितान् ।  
@@ -611,6 +733,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Pandavas with their friends began to sleep on the ground. Seeing this the Brahmanas and the other citizens also renounced their beds. Young and old, all the citizens grieved on account of the sons of king Pandu, and passed twelve days in mourning with the weeping Pandavas.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

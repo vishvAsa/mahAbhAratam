@@ -30,6 +30,11 @@ title_full = "134 स्कन्ददेवका धर्मसम्बन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Skanda said, 'I shall now declare a duty that is approved of by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममाप्यनुमतो धर्मस्तं शृणुध्वं समाहिताः।  
@@ -63,6 +68,11 @@ _स्कन्दने कहा—_ देवताओ! अब एकाग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do ye listen to it with concentrated attention. That person who takes a little earth from the horns of a bull of blue complexion, smears his body therewith for three days, and then performs his ablutions, acquires great merits. Hear what those merits are. By such an act he would wash away every stain and evil, and attain to sovereign sway hereafter. As many times he takes his birth in this world, so many times does he become celebrated for his heroism. Listen now to another mystery unknown to all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोधयेदशुभं सर्वमाधिपत्यं परत्र च ॥ २ ॥  
@@ -94,6 +104,11 @@ _स्कन्दने कहा—_ देवताओ! अब एकाग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking a vessel of copper and placing therein some cooked food after having mixed it with honey, one should offer it as Vali unto the rising moon on the evening of the day when that luminary is at full. Do ye learn, with faith, what the merits are of the person that acts in this way. The Sadhyas, the Rudras, the Adityas, the Viswedevas, the twin Aswins, the Maruts, and the Vasus, all accept that offering. By such an offering Soma increases as also the ocean, that vast receptacle of waters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +156,13 @@ _स्कन्दने कहा—_ देवताओ! अब एकाग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This duty that is declared by me and that is unknown to all, if performed, is certainly fraught with great happiness.'
+
+"Vishnu said, 'That person who, endued with faith and freed from malice, listens every day with concentrated attention to the mysteries in respect of religion and duty that are preserved by the high-souled deities and those mysteries also of the same kind that are preserved by the Rishis, has never to succumb to any evil. Such a person becomes also freed from every fear. That man who, with his senses under thorough control, reads these sections which treat of these auspicious and meritorious duties, together with their mysteries,--duties that have been declared (by the previous speakers), acquires all the merits that attach to their actual performance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मगुह्यानि सर्वाणि देवतानां महात्मनाम्।  
@@ -163,6 +185,11 @@ _भगवान् विष्णु बोले—_ जो देवता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sin can never overmaster him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च धर्माः शुभाः पुण्याः सरहस्या उदाहृताः।  
@@ -183,6 +210,11 @@ _भगवान् विष्णु बोले—_ जो देवता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, such a man can never be stained with faults of any kind. Indeed, one wins abundant merits by reading these mysteries (as declared), or by reciting them to others, or by hearing them recited. The deities and the Pitris eat, for ever the Havya and the Kavya offered by such a creature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +243,11 @@ _भगवान् विष्णु बोले—_ जो देवता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both these, in consequence of the virtues of the offerer become inexhaustible. Even such is the merit that attaches to the person who, with concentrated attention, recites these mysteries to foremost of Brahmanas on days of the full moon or the new moon. Such a person, in consequence of such an act, becomes steady in the observance of all duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +278,11 @@ _भगवान् विष्णु बोले—_ जो देवता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beauty of form and prosperity also become his. He succeeds, besides this, in becoming the favourite, for all time, of the Rishis and the deities and the Pitris.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वापि पापकं कर्म महापातकवर्जितम्।  
@@ -266,6 +308,13 @@ _भगवान् विष्णु बोले—_ जो देवता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If a person becomes guilty of all sins save those which are classed as grave or heinous, he becomes cleansed of them all by only listening to the recitation of these mysteries about religion and duty.'
+
+"Bhishma continued, 'Even these, O king of men, are the mysteries in respect of religion and duty dwelling in the breasts of the deities. Held in high respect by all the gods and promulgated by Vyasa, they have now been declared by me for thy benefit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् धर्मरहस्यं वै देवतानां नराधिप।  
@@ -285,6 +334,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! दे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One who is conversant with religion and duty thinks that this excellent knowledge is superior (in value) to even the whole earth full of riches and wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +361,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! दे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This knowledge should not be imparted to one that is bereft of faith, or to one that is an atheist, or to one that has fallen away from the duties of his order, or to one that is destitute of compassion, or to one that is devoted to the science of empty disputations, or to one that is hostile to one's preceptors, or to one that thinks all creatures to be different from oneself.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

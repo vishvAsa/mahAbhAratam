@@ -29,6 +29,11 @@ title_full = "038 नारदजीके सम्मुख युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'When such a fate overtook that high-souled monarch who was engaged in austere penances, notwithstanding the fact of his having such kinsmen as ourselves all alive, it seems to me, O regenerate one, that the end of human beings is difficult to guess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा महात्मनस्तस्य तपस्युग्रे च वर्ततः।  
@@ -48,6 +53,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, who would have thought that the son of Vichitraviryya would thus be burnt to death. He had a hundred sons each endued with mighty arms and possessed of great prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +99,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king himself had the strength of ten thousand elephants. Alas, even he has been burnt to death in a forest-conflagration! Alas, he who had formerly been fanned with palm leaves by the fair hands of beautiful women was fanned by vultures with their wings after he had been burnt to death in a forest-conflagration!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं पुरा पर्यवीजन्त तालवृन्तैर्वरस्त्रियः।  
@@ -108,6 +123,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who was formerly roused from sleep every morning by bands of Sutas and Magadhas had to sleep on the bare ground through the acts of my sinful self.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +149,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not grieve for the famous Gandhari who had been deprived of all her children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च शोचामि गान्धारीं हतपुत्रां यशस्विनीम्।  
@@ -148,6 +173,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Observing the same vows as her husband, she has attained to those very regions which have become his. I grieve, however, for Pritha who, abandoning the blazing prosperity of her sons, became desirous of residing in the woods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +199,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fie on this sovereignty of ours, fie on our prowess, fie on the practices of Kshatriyas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिग् राज्यमिदमस्माकं धिग् बलं धिक् पराक्रमम्।  
@@ -188,6 +223,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though alive, we are really dead!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +249,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O foremost of superior Brahmanas, the course of Time is very subtle and difficult to understand, inasmuch as Kunti, abandoning sovereignty, became desirous of taking up her abode in the forest. How is it that she who was the mother of Yudhishthira, of Bhima, of Vijaya, was burnt to deathlike a helpless creature. Thinking of this I become stupefied. In vain was the deity of fire gratified at Khandava by Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्य जननी भीमस्य विजयस्य च।  
@@ -228,6 +273,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ingrate that he is, forgetting that service he has burnt to death the mother of his benefactor! Alas, how could that deity burn the mother of Arjuna. Putting on the guise of a Brahmana, he had formerly come to Arjuna for soliciting a favour. Fie on the deity of fire!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +299,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fie on the celebrated success of Partha's shafts!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +346,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is another incident, O holy one, that appears to me to be productive of greater misery, for that lord of Earth met with death by union with a fire that was not sacred. How could such a death overtake that royal sage of Kuru's race who, after having ruled the whole Earth, was engaged in the practice of penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तपस्विनस्तस्य राजर्षेः कौरवस्य ह ॥ १४ ॥  
@@ -310,6 +370,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that great forest there were fires that had been sanctified with mantras. Alas, my father has made his exit from this world, coming in contact with an unsanctified fire!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +416,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I suppose that Pritha, emaciated and reduced to a form in which all her nerves became visible, must have trembled in fear and cried aloud, saying,--O son Yudhishthira, and awaited the terrible approach of the conflagration. She must have also said,--O Bhima, rescue me from this danger--when she, my mother, was surrounded on all sides by that terrible conflagration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीम पर्याप्नुहि भयादिति चैवाभिवाशती ॥ १७ ॥  
@@ -371,6 +441,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Among all her sons, Sahadeva, was her darling. Alas, that heroic son of Madravati did not rescue her.' Hearing these lamentations of the king, those persons that were present there began to weep, embracing each other. In fact, the five sons of Pandu were so stricken with grief that they resembled living creatures at the time of the dissolution of the universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवः प्रियस्तस्याः पुत्रेभ्योऽधिक एव तु ॥ १८ ॥  
@@ -390,6 +465,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sound of lamentations uttered by those weeping heroes, filling the spacious chambers of the palace, escaped therefrom and penetrated the very welkin."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

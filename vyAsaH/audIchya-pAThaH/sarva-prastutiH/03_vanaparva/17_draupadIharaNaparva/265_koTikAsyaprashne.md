@@ -31,6 +31,11 @@ title_full = "265 कोटिकास्यका द्रौपदीसे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kotika said, "Excellent lady, who art thou that standest alone, leaning on a branch of the Kadamva tree at this hermitage and looking grand like a flame of fire blazing at night time, and fanned by the wind? Exquisitely beautiful as thou art, how is it that thou feelest not any fear in these forests?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 का त्वं कदम्बस्य विनाम्य शाखा-  
@@ -66,6 +71,11 @@ _कोटिक बोला—_ सुन्दर भौंहोंवाल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Methinks thou art a goddess, or a Yakshi, or a Danavi, or an excellent Apsara, or the wife of a Daitya, or a daughter of the Naga king, or a Rakshasi or the wife of Varuna, or of Yama, or of Soma, or of Kuvera, who, having assumed a human form, wanderest in these forests.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +131,11 @@ _कोटिक बोला—_ सुन्दर भौंहोंवाल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, hast thou come from the mansions of Dhatri, or of Vidhatri, or of Savitri, or of Vibhu, or of Sakra? Thou dost not ask us who we are, nor do we know who protects thee here!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धातुर्विधातुः सवितुर्विभोर्वा  
@@ -149,6 +164,11 @@ _कोटिक बोला—_ सुन्दर भौंहोंवाल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Respectfully do we ask thee, good lady, who is thy powerful father, and, O, do tell us truly the names of thy husband, thy relatives, and thy race, and tell us also what thou dost here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +200,11 @@ _कोटिक बोला—_ सुन्दर भौंहोंवाल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As for us, I am king Suratha's son whom people know by the name of Kotika, and that man with eyes large as the petals of the lotus, sitting on a chariot of gold, like the sacrificial fire on the altar, is the warrior known by the name of Kshemankara, king of Trigarta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +243,11 @@ _कोटिक बोला—_ सुन्दर भौंहोंवाल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And behind him is the famous son of the king of Pulinda, who is even now gazing on thee. Armed with a mighty bow and endued with large eyes, and decorated with floral wreaths, he always liveth on the breasts of mountains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मात् परस्त्वेष महाधनुष्मान्  
@@ -247,6 +277,11 @@ _कोटिक बोला—_ सुन्दर भौंहोंवाल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The dark and handsome young man, the scourge of his enemies, standing at the edge of that tank, is the son of Suvala of the race of Ikshwaku.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +320,11 @@ _कोटिक बोला—_ सुन्दर भौंहोंवाल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And if, O excellent lady, thou hast ever heard the name of Jayadratha, the king of Sauviras, even he is there at the head of six thousand chariots, with horses and elephants and infantry, and followed by twelve Sauvira princes as his standard-bearers, named Angaraka, Kunjara, Guptaka, Satrunjaya, Srinjaya, Suprabiddha, Prabhankara, Bhramara, Ravi, Sura, Pratapa and Kuhana, all mounted on chariots drawn by chestnut horses and every one of them looking like the fire on the sacrificial altar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +373,11 @@ _कोटिक बोला—_ सुन्दर भौंहोंवाल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The brothers also of the king, viz., the powerful Valahaka, Anika, Vidarana and others, are among his followers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यापरे भ्रातरोऽदीनसत्त्वा  
@@ -361,6 +406,11 @@ _कोटिक बोला—_ सुन्दर भौंहोंवाल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These strong-limbed and noble youths are the flowers of the Sauvira chivalry. The king is journeying in the company of these his friends, like Indra surrounded by the Maruts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौवीरवीराः प्रवरा युवानो  
@@ -382,6 +432,11 @@ _कोटिक बोला—_ सुन्दर भौंहोंवाल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O fine-haired lady, do tell us that are unacquainted (with these matters), whose wife and whose daughter thou art."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

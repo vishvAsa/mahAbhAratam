@@ -29,6 +29,11 @@ title_full = "021 भीमसेन और द्रौपदीका सं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhima said, 'Fie on the might of my arms and fie on the Gandiva of Falguni, inasmuch as thy hands, red before, now become covered with corns.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिगस्तु मे बाहुबलं गाण्डीवं फाल्गुनस्य च।  
@@ -53,6 +58,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I would have caused a carnage in Virata's court but for the fact that Kunti's son eyed me (by way of forbidding it), or like a mighty elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I would, without ado, have crushed the head of Kichaka intoxicated with the pride of sovereignty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा कीचकस्याहं पोथयामि पदा शिरः।  
@@ -103,6 +118,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When, O Krishna, I beheld thee kicked by Kichaka, I conceived at that instant a wholesale slaughter of the Matsyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +167,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira, however, forbade me by a glance, and, O beauteous lady, understanding his intention I have kept quiet. That we have been deprived of our kingdom, that I have not yet slain the Kurus, that I have not yet taken the heads of Suyodhana and Karna, and Suvala's son Sakuni, and the wicked Duhsasana, these acts and omissions, O lady, are consuming every limb of mine. The thought of those abides in my heart like a javelin implanted in it. O thou of graceful hips, do not sacrifice virtue, and, O noble-hearted lady, subdue thy wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च राष्ट्रात् प्रच्यवनं कुरूणामवधश्च यः।  
@@ -175,6 +200,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If king Yudhishthira hear from thee such rebukes, he will surely put an end to his life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं तु समुपालम्भं त्वत्तो राजा युधिष्ठिरः।  
@@ -194,6 +224,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If also Dhananjaya and the twins hear thee speak thus, even they will renounce life. And if these, O slender-waisted maiden, give up life. I also shall not be able to bear my own.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +251,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In olden days Sarjati's daughter, the beautiful Sukanya, followed into the forest Chyavana of Bhrigu's race, whose mind was under complete control, and over whom, while engaged in ascetic meditation, the ants had built a hill. Thou mayst have heard that Indrasena also who in beauty was like unto Narayani herself, followed her husband aged a thousand years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +292,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou mayst have heard that Janaka's daughter Sita, the princess of Videha, followed her lord while living in dense woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुहिता जनकस्यापि वैदेही यदि ते श्रुता।  
@@ -271,6 +316,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that lady of graceful hips, Rama's beloved wife, afflicted with calamities and persecuted by the Rakshasas, at length regained the company of Rama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +342,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Lopamudra also, O timid one, endued with youth and beauty, followed Agastya, renouncing all the objects of enjoyment unattainable by men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोपामुद्रा तथा भीरु वयोरूपसमन्विता।  
@@ -312,6 +367,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the intelligent and faultless Savitri also followed the heroic Satyavan, the son of Dyumatsena, alone into the world of Yama. Even like these chaste and beautiful ladies that I have named, thou, O blessed girl, bloomest with every virtue. Do thou spend a short while more that is measured by even a half month.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्युमत्सेनसुतं वीरं सत्यवन्तमनिन्दिता ।  
@@ -331,6 +391,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the thirteenth year is complete, thou wilt (again) become the Queen regnant of a king.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +442,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, Draupadi said, 'Unable, O Bhima, to bear my griefs, it is from grief alone that I have shed these tears.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (सत्येन ते शपे चाहं भविता नान्यथेति ह।  
@@ -422,6 +492,11 @@ _भीमसेन बोले—_ देवि! मेरे बाहुब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not censure Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्तयैतन्मया भीम कृतं बाष्पप्रमोचनम्।  
@@ -441,6 +516,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nor is there any use in dwelling on the past. O Bhima of mighty strength, come quickly forward to the work of the hour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +546,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bhima, Kaikeyi, jealous of my beauty, always pains me by her endeavours to prevent the king from taking a fancy to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,6 +602,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And understanding this disposition of hers, the wicked-souled Kichaka of immoral ways constantly solicits me himself. Angry with him for this, but then suppressing my wrath I answer that wretch deprived of sense by lust, saying, 'O Kichaka, protect thyself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमहं कुपिता भीम पुनः कोपं नियम्य च।  
@@ -536,6 +626,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am the beloved queen and wife of five Gandharvas. Those heroes in wrath will slay thee that art so rash.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -557,6 +652,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, Kichaka of wicked soul replied unto me, saying, 'I have not the least fear of the Gandharvas, O Sairindhri of sweet smiles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः सुदुष्टात्मा कीचकः प्रत्युवाच ह।  
@@ -576,6 +676,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will slay hundred thousand Gandharvas, encountering them in battle. Therefore, O timid one, do thou consent.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +707,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing all this, I again addressed the lust-afflicted Suta, saying, 'Thou art no match for those illustrious Gandharvas. Of respectable percentage and good disposition, I ever adhere to virtue and never wish for the death of any one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ते चाब्रुवं मत्तं कामातुरमहं पुनः।  
@@ -621,6 +731,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for this that thou I vest, O Kichaka!' At this, that wight of wicked soul burst out into a loud laughter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -648,6 +763,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it came to pass that Kaikeyi previously urged by Kichaka, and moved by affection for her brother, and desirous of doing him a good turn, despatched me to him, saying 'Do thou, O Sairindhri, fetch wine from Kichaka's quarter's!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +799,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On beholding me the Suta's son at first addressed me in sweet words, and when that failed, he became exceedingly enraged, and intended to use violence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतपुत्रस्तु मां दृष्ट्वा महत् सान्त्वमवर्तयत्।  
@@ -703,6 +828,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Understanding the purpose of the wicked Kichaka, I speedily rushed towards the place where the king was.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +884,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Felling me on the ground the wretch then kicked me in the very presence of the king himself and before the eyes of Kanka and many others, including charioteers, and royal favourites, and elephant-riders, and citizens.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेक्षते स्म विराटस्तु कङ्कस्तु बहवो जनाः।  
@@ -779,6 +914,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I rebuked the king and Kanka again and again.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपालब्धो मया राजा कङ्कश्चापि पुनः पुनः।  
@@ -803,6 +943,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king, however, neither prevented Kichaka, nor inflicted any chastisement on him. The principal ally of king Virata in war, the cruel Kichaka reft of virtue is loved by both the king and the queen. O exalted one, brave, proud, sinful, adulterous, and engrossed in all objects of enjoyment, he earneth immense wealth (from the king), and robs the possessions of others even if they cry in distress. And he never walketh in the path of virtue, nor doth he any virtuous act. Of wicked soul, and vicious disposition, haughty and villainous, and always afflicted by the shafts of Kama, though repulsed repeatedly, if he sees me again, he will outrage me. I shall then surely renounce my life. Although striving to acquire virtue (on my death) your highly meritorious acts will come to naught.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -860,6 +1005,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye that are now obeying your pledge, ye will lose your wife.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहरेदपि वित्तानि परेषां क्रोशतामपि।  
@@ -911,6 +1061,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By protecting, one's wife one's offspring are protected, and by protecting one's offspring, one's own self is protected.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शने दर्शने हन्याद् यदि जह्यां च जीवितम्।  
@@ -960,6 +1115,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it is because one begets one's own self in one's wife that the wife is called Jaya by the wise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1014,6 +1174,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The husband also should be protected by the wife, thinking,--How else will he take his birth in my womb?--I have heard it from Brahmanas expounding the duties of the several orders that a Kshatriya hath no other duty than subduing enemies. Alas, Kichaka kicked me in the very presence of Yudhishthira the Just, and also of thyself, O Bhimasena of mighty strength. It was thou, O Bhima, that didst deliver me from the terrible Jatasura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियस्य सदा धर्मो नान्यः शत्रुनिबर्हणात्।  
@@ -1044,6 +1209,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was thou also that with thy brothers didst vanquish Jayadratha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयद्रथं तथैव त्वमजैषीर्भ्रातृभिः सह।  
@@ -1063,6 +1233,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou now slay this wretch also who hath insulted me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1085,6 +1260,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Presuming upon his being a favourite of the king, Kichaka, O Bharata, hath enhanced my woe. Do thou, therefore, smash this lustful wight even like an earthen pot dashed upon a stone. If, O Bharata, tomorrow's sun sheds his rays upon him who is the source of many griefs of mine, I shall, surely, mixing poison (with some drink), drink it up,--for I never shall yield to Kichaka. Far better it were, O Bhima, that I should die before thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1120,6 +1300,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana Continued, 'Having said this, Krishna, hiding her face in Bhima's breast began to weep. And Bhima, embracing her, consoled her to the best of his power.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा प्रारुदत् कृष्णा भीमस्योरःसमाश्रिता।  
@@ -1142,6 +1327,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having abundantly consoled that slender-waisted daughter of Drupada by means of words fraught with grave reason and sense, he wiped with his hands her face flooded with tears. And thinking of Kichaka and licking with his tongue the corners of his mouth, Bhima, filled with wrath thus spake to that distressed lady.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -39,6 +39,13 @@ title_full = "045 जरत्कारुको अपने पितरों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Meanwhile the great ascetic Jaratkaru wandered over the whole earth making the place where evening fell his home for the night. And gifted with ascetic power, he roamed, practising various vows difficult to be practised by the immature, and bathing also in various sacred waters. And the Muni had air alone for his food and was free from desire of worldly enjoyment. And he became daily emaciated and grew lean-fleshed. And one day he saw the spirits of his ancestors, heads down, in a hole, by a cord of virana roots having only one thread entire. And that even single thread was being gradually eaten away by a large rat dwelling in that hole. And the Pitris in that hole were without food, emaciated, pitiable, and eagerly desirous of salvation. And Jaratkaru, approaching the pitiable one, himself in humble guise, asked them, 'Who are ye hanging by this cord of virana roots?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु जरत्कारुर्महातपाः।  
@@ -91,6 +98,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्हीं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The single weak root that is still left in this cord of virana roots already eaten away by the rat, dwelling in this hole, is itself being gradually eaten away by the same rat with his sharp teeth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +159,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्हीं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The little that remains of that single thread will soon be cut away. It is clear ye shall then have to fall down into this pit with faces downwards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के भवन्तोऽवलम्बन्ते वीरणस्तम्बमाश्रिताः ।  
@@ -167,6 +184,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्हीं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing you with faces downwards, and overtaken by this great calamity, my pity hath been excited.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीरणस्तम्बके मूलं यदप्येकमिह स्थितम्।  
@@ -186,6 +208,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्हीं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What good can I do to you. Tell me quickly whether this calamity can be averted by a fourth, a third, or even by the sacrifice of a half of this my asceticism, O, relieve yourselves even with the whole of my asceticism. I consent to all this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +276,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्हीं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do ye as ye please.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवापि समग्रेण तरन्तु तपसा मम।  
@@ -273,6 +305,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्हीं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Pitris said, 'Venerable Brahmacharin, thou desirest to relieve us. But, O foremost of Brahmanas, thou canst not dispel our affliction by thy asceticism. O child, O first of speakers, we too have the fruits of our asceticism. But, O Brahmana, it is for the loss of children that we are falling down into this unholy hell. The grandsire himself hath said that a son is a great merit. As we are about to be cast in this hole, our ideas are no longer clear. Therefore, O child, we know thee not, although thy manhood is well-known on earth. Venerable thou art and of good fortune, thou who thus from kindness grievest for us worthy of pity and greatly afflicted.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +374,11 @@ _पितरोंने कहा—_ विप्रवर! आप बूढ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Brahmana, listen, who we are.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संतानं हि परो धर्म एवमाह पितामहः।  
@@ -363,6 +405,11 @@ _पितरोंने कहा—_ विप्रवर! आप बूढ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We are Rishis of the Yayavara sect, of rigid vows. And, O Muni, from loss of children, we have fallen down from a sacred region. Our severe penances have not been destroyed; we have a thread yet. But we have only one thread now.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +461,11 @@ _पितरोंने कहा—_ विप्रवर! आप बूढ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It matters little, however, whether he is or is not.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति त्वेकोऽद्य नस्तन्तुः सोऽपि नास्ति यथा तथा।  
@@ -433,6 +485,11 @@ _पितरोंने कहा—_ विप्रवर! आप बूढ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unfortunate as we are, we have a thread in one, known as Jaratkaru. The unfortunate one has gone through the Vedas and their branches and is practising asceticism alone. He being one with soul under complete control, desires set high, observant of vows, deeply engaged in ascetic penances, and free from greed for the merits or asceticism, we have been reduced to this deplorable state. He hath no wife, no son, no relatives. Therefore, do we hang in this hole, our consciousness lost, like men having none to take care of them. If thou meetest him, O, tell him, from thy kindness to ourselves, Thy Pitris, in sorrow, are hanging with faces downwards in a hole. Holy one, take a wife and beget children. O thou of ascetic wealth, thou art, O amiable one, the only thread that remaineth in the line of thy ancestors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +515,11 @@ _पितरोंने कहा—_ विप्रवर! आप बूढ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Brahmana, the cord of virana roots that thou seest we are hanging by, is the cord representing our multiplied race. And, O Brahmana, these threads of the cord of virana roots that thou seest as eaten away, are ourselves who have been eaten up by Time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +571,11 @@ _पितरोंने कहा—_ विप्रवर! आप बूढ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This root thou seest hath been half-eaten and by which we are hanging in this hole is he that hath adopted asceticism alone. The rat that thou beholdest is Time of infinite strength. And he (Time) is gradually weakening the wretch Jaratkaru engaged in ascetic penances tempted by the merits thereof, but wanting in prudence and heart. O excellent one, his asceticism cannot save us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितरस्तेऽवलम्बन्ते गर्ते दीना अधोमुखाः।  
@@ -534,6 +601,11 @@ _पितरोंने कहा—_ विप्रवर! आप बूढ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, our roots being torn, cast down from higher regions, deprived of consciousness by Time, we are going downwards like sinful wretches. And upon our going down into this hole with all our relatives, eaten up by Time, even he shall sink with us into hell. O child, whether it is asceticism, or sacrifice, or whatever else there be of very holy acts, everything is inferior. These cannot count with a son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +644,11 @@ _पितरोंने कहा—_ विप्रवर! आप बूढ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O child, having seen all, speak unto that Jaratkaru of ascetic wealth. Thou shouldst tell him in detail everything that thou hast beheld. And, O Brahmana, from thy kindness towards us, thou shouldst tell him all that would induce him to take a wife and beget children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -615,6 +692,11 @@ _पितरोंने कहा—_ विप्रवर! आप बूढ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Amongst his friends, or of our own race, who art thou, O excellent one, that thus grievest for us all like a friend? We wish to hear who thou art that stayest here.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

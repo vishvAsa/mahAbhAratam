@@ -35,6 +35,11 @@ title_full = "032 (श्रीमद्भगवद्\u200cगीताया�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'What is that Brahman, what is Adhyatma, what is action, O best of male beings? What also has been said to be Adhibhuta, and what is called Adhidaiva?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं तद् ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम।  
@@ -59,6 +64,13 @@ _अर्जुनने कहा—_ हे पुरुषोत्तम! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who is here Adhiyajna, and how, in this body, O slayer of Madhu? And how at the time of departure art thou to be known by those that have restrained their self'?--
+
+"The Holy One said, 'Brahman is the Supreme and indestructible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +101,11 @@ _अर्जुनने कहा—_ हे पुरुषोत्तम! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Adhyatma is said to be its own manifestation. The offering (to any godhead in a sacrifice) which causeth the production and development of all--this is called action. Remembering me alone in (his) last moments, he that, casting off his body, departeth (hence), cometh into my essence. There is no doubt in this. Whichever form (of godhead) one remembereth when one casteth off, at the end, (his) body, unto that one he goeth, O son of Kunti, having habitually meditated on it always. Therefore, think of me at all times, and engage in battle. Fixing thy mind and understanding on me, thou wilt, without doubt, come even to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +177,11 @@ _अधिभूतं क्षरो भावः_ ३_ पुरुषश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thinking (of the Supreme) with a mind not running to other objects and endued with abstraction in the form of uninterrupted application, one goeth, O son of Pritha, unto the Divine and Supreme male Being.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +256,11 @@ _अधिभूतं क्षरो भावः_ ३_ पुरुषश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who at the time of his departure, with a steady mind, endued with reverence, with power of abstraction, and directing the life-breath called Prana between the eye-brows, thinketh of that ancient seer, who is the ruler (of all), who is minuter than the minutest atom, who is the ordainer of all, who is inconceivable in form, and who is beyond all darkness, cometh unto that Divine and Supreme Male Being, I will tell thee in brief about that seat which persons conversant with the Vedas declare to be indestructible, which is entered by ascetics freed from all longings, and in expectation of which (people) practise the vows of Brahmacharins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सर्वेषु कालेषु मामनुस्मर युध्य च।  
@@ -275,6 +302,13 @@ _अभ्यासयोगयुक्तेन_ ३_ चेतसा ना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Casting off (this) body, he who departeth, stopping up all the doors, confining the mind within the heart, placing his own life-breath called Prana between the eye-brows, resting on continued meditation, uttering this one syllable Om which is Brahman, and thinking of me, attaineth to the highest goal. He who always thinketh of me with mind ever withdrawn from all other objects, unto that devotee always engaged on meditation, I am, O Partha, easy of access. High-souled persons who have achieved the highest perfection, attaining to me, do not incur re-birth which is the abode of sorrow and which is transient, All the worlds, O Arjuna, from the abode of Brahman downwards have to go through a round of births, on attaining to me, however, O son of Kunti, there is no re-birth.
+
+They who know a day of Brahman to end after a thousand Yugas, and a night (of his) to terminate after a thousand Yugas are persons that know day and night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परमं पुरुषं दिव्यं याति पार्थानुचिन्तयन् ॥ ८ ॥
@@ -313,6 +347,11 @@ _अभ्यासयोगयुक्तेन_ ३_ चेतसा ना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the advent of (Brahman's) day everything that is manifest springeth from the unmanifest; and when (his) night cometh, into that same which is called unmanifest all things disappear. That same assemblage of creatures, springing forth again and again, dissolveth on the advent of night, and springeth forth (again), O son of Pritha, when day cometh, constrained (by the force of action, etc.).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कविं पुराणमनुशासितार  
@@ -348,6 +387,11 @@ _अभ्यासयोगयुक्तेन_ ३_ चेतसा ना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is, however, another entity, unmanifest and eternal, which is beyond that unmanifest, and which is not destroyed when all the entities are destroyed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +450,11 @@ _ओमित्येकाक्षरं ब्रह्म व्याह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is said to be unmanifest and indestructible. They call it the highest goal, attaining which no one hath to come back. That is my Supreme seat. That Supreme Being, O son of Pritha, He within whom are all entities, and by whom all this is permeated, is to be attained by reverence undirected to any other object.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः प्रयाति त्यजन् देहं स याति परमां गतिम्॥१३॥
@@ -450,6 +499,11 @@ _अनन्यचेताः_ ७_ सततं यो मां_ ८_ स्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will tell thee the times, O bull of Bharata's race, in which devotees departing (from this life) go, never to return, or to return. The fire, the Light, the day, the lighted fortnight, the six months of the northern solstice, departing from here, the persons knowing Brahma go through this path to Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः ॥ १४ ॥
@@ -482,6 +536,13 @@ _अनन्यचेताः_ ७_ सततं यो मां_ ८_ स्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Smoke, night, also the dark-fortnight (and) the six months of the southern solstice, (departing) through this path, devotee, attaining to the lunar light, returneth.
+
+The bright and the dark, these two paths, are regarded to be the eternal (two paths) of the universe. By the one, (one) goeth never to return; by the other, one (going) cometh back. Knowing these two paths, O son of Pritha, no devotee is deluded.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।  
@@ -512,6 +573,13 @@ _अनन्यचेताः_ ७_ सततं यो मां_ ८_ स्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, at all times, be endued with devotion, O Arjuna. The meritorious fruit that is prescribed for the (study of the) Vedas, for sacrifices, for ascetic austerities and for gifts, a devotee knowing all this (that hath been said here), attaineth to it all, and (also) attaineth the Supreme and Primeval seat.'
+
+"The Holy One said, 'Now I will tell thee that art without envy that most mysterious knowledge along with experience, knowing which thou wilt be freed from evil. This is royal science, a royal mystery, highly cleansing, directly apprehensible, consistent with the sacred laws, easy to practise, (and) imperishable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन ।  
@@ -540,6 +608,11 @@ _अनन्यचेताः_ ७_ सततं यो मां_ ८_ स्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those persons, O chastiser of foes, who have no faith in this sacred doctrine, not attaining to me, return to the path of this world that is subject to destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +691,11 @@ _अनन्यचेताः_ ७_ सततं यो मां_ ८_ स्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This entire universe is pervaded by me in my unmanifest form.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -742,6 +820,15 @@ _अनन्यचेताः_ ७_ सततं यो मां_ ८_ स्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All entities are in me, but I do not reside in them. Nor yet are all entities in me. Behold my divine power. Supporting all entities and producing all entities, myself doth not (yet) reside in (those) entities. As the great and obiquitious atmosphere always occupieth space, understand that all entities reside in me in the same way. All entities, O son of Kunti, attain to my nature at the close of a Kalpa. I create them again at the beginning of a Kalpa. Regulating my own (independent) nature I create again and in this whole assemblage of entities which is plastic in consequence of its subjection to nature. Those acts, however, O Dhananjaya, do not fetter me who sitteth as one unconcerned, being unattached to those acts (of creation). Through me, the overlooker, primal nature produceth the (universe of) mobiles and immobiles. For the reason, O son of Kunti, the universe passeth through its rounds (of birth and destruction).
+
+Not knowing my supreme nature of the great lord of all entities, ignorant people of vain hopes, vain acts, vain knowledge, confounded minds, wedded to the delusive nature of Asuras and Rakshasas, disregard me (as one) that hath assumed a human body. But high-souled ones, O son of Pritha, possessed of divine nature, and with minds directed to nothing else, worship me, knowing (me) to be the origin of all entities and undestructible. Always glorifying me, (or) striving with firm vows, (or) bowing down to me, with reverence and ever devoted, (they) worship me. Others again, performing the sacrifice of knowledge, worship me, (some) as one, (some) as distinct, (some) as pervading the universe, in many forms. I am the Vedic sacrifice, I am the sacrifice enjoined in the Smritis, I am Swadha, I am the medicament produced from herbs; I am the mantra, I am the sacrificial libation, I am the fire, and I am the (sacrificial) offering. I am the father of this universe, the mother, the creator, grandsire; (I am) the thing to be known, the means by which everything is cleaned, the syllable Om, the Rik, the Saman and the Yajus, (I am) the goal, the supporter, the lord, the on-looker, the abode, the refuge, the friend, the source, the destruction, the support, the receptacle; and the undestructible seed. I give heat, I produce and suspend rain; I am immortality, and also death; and I am the existent and the non-existent, O Arjuna.
+
+They who know the three branches of knowledge, also drink the Soma juice, and whose sins have been cleansed worshipping me by sacrifices, seek admission into heaven; and these attaining to the sacred region of the chief of the gods, enjoy in heaven the celestial pleasure of the gods. Having enjoyed that celestial world of vast extent, upon exhaustion of their merit they re-enter the mortal world. It is thus that they who accept the doctrines of the three Vedas and wish for objects of desires, obtain going and coming. Those persons who, thinking (of me) without directing their minds to anything else, worship me, of those who are (thus) always devoted (to me)--I make them gifts and preserve what they have.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः।  
@@ -784,6 +871,11 @@ _अग्निर्ज्योतिरहः_ ३ ४_ शुक्लः_ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even those devotees who, endued with faith worship other godheads even they, O son of Kunti, worship me alone, (though) irregularly. I am the enjoyer, as also the lord, of all sacrifices. They, however, do not know me truly; hence they fall off (from heaven).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -833,6 +925,11 @@ _धूमो_ ३_ रात्रिस्तथा_ ४_ कृष्णः_ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They whose vows are directed to the Pitris attain to the Pitris; who direct (their) worship to the inferior spirits called Bhutas attain to Bhutas; they who worship me, attain even to myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते ॥ २५ ॥
@@ -869,6 +966,13 @@ _धूमो_ ३_ रात्रिस्तथा_ ४_ कृष्णः_ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They who offer me with reverence, leaf, flower, fruit, water--that offered with reverence, I accept from him whose self is pure. Whatever thou dost, whatever eatest, whatever drinkest, whatever givest, whatever austerities thou performest, manage it in such a way, O son of Kunti, that it may be an offering to me.
+
+Thus mayst thou be freed from the fetters of action having good and evil fruits. With self endued with renunciation and devotion, thou wilt be released and will come to me. I am alike to all creatures; there is none hateful to me, none dear. They, however, who worship me with reverence are in me and I also am in them. If even a person of exceedingly wicked conduct worshippeth me, without worshipping any one else, he should certainly be regard as good, for his efforts are well-directed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते।  
@@ -900,6 +1004,11 @@ _धूमो_ ३_ रात्रिस्तथा_ ४_ कृष्णः_ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Such a person) soon becometh of virtuous soul, and attaineth to eternal tranquillity. Know, O son of Kunti, that none devoted to me is ever lost. For, O son of Pritha, even they who may be of sinful birth, women, Vaisyas, and also Sudras, even they, resorting to me, attain to the supreme goal. What then (shall I say) of holy Brahmanas and saints who are my devotees?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैते सृती पार्थ जानन् योगी मुह्यति कश्चन।  
@@ -930,6 +1039,11 @@ _धूमो_ ३_ रात्रिस्तथा_ ४_ कृष्णः_ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having come to this transient and miserable world, be engaged in my worship. Fix thy mind on me; be my devotee, my worshipper; bow to me; and thus making me thy refuge and applying thy self to abstraction, thou wilt certainly come to me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

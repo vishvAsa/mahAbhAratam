@@ -34,6 +34,13 @@ title_full = "300 सूर्यका स्वप्नमें कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said,--"What, O Brahmana, was that great fear entertained by Yudhishthira in respect of Karna, for which Lomasa had conveyed to the son of Pandu a message of deep import from Indra in these words, That intense fear of thine which thou dost never express to any one, I will remove after Dhananjaya goeth from hence? And, O best of ascetics, why was it that the virtuous Yudhishthira never expressed it to any one?"
+
+Vaisampayana said, "As thou askest me, O tiger among kings, I will relate that history unto thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्‌ तत्‌ तदा महद् बह्मल्ँलोमशो वाक्यमब्रवीत्।  
@@ -79,6 +86,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! लोम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou listen to my words, O best of the Bharatas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं ते राजशार्दूल कथयामि कथामिमाम्।  
@@ -106,6 +118,11 @@ _वैशम्पायनजीने कहा—_ नृपश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After twelve years (of their exile) had passed away and the thirteenth year had set in, Sakra, ever friendly to the sons of Pandu, resolved to beg of Karna (his ear-rings).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वादशे समतिक्रान्ते वर्षे प्राप्ते त्रयोदशे।  
@@ -131,6 +148,11 @@ _वैशम्पायनजीने कहा—_ नृपश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O mighty monarch, ascertaining this intention of the great chief of the celestials about (Karna's) ear-rings, Surya, having effulgence for his wealth, went unto Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +205,11 @@ _वैशम्पायनजीने कहा—_ नृपश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O foremost of kings, while that hero devoted to the Brahmanas and truthful in speech was lying down at night at his ease on a rich bed overlaid with a costly sheet, the effulgent deity, filled with kindness and affection for his son, showed himself, O Bharata, unto him in his dreams.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वप्नान्ते निशि राजेन्द्र दर्शयामास रश्मिवान्।  
@@ -207,6 +234,11 @@ _वैशम्पायनजीने कहा—_ नृपश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And assuming from ascetic power the form of a handsome Brahmana versed in the Vedas, Surya sweetly said unto Karna these words for his benefit, 'O son, do thou O Karna, listen to these words of mine, O thou foremost of truthful persons!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +266,11 @@ _वैशम्पायनजीने कहा—_ नृपश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O mighty-armed one, I tell thee to-day from affection, what is for thy great good!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्ण मद्वचनं तात शृणु सत्यभृतां वर।  
@@ -253,6 +290,11 @@ _वैशम्पायनजीने कहा—_ नृपश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With the object, O Karna, of obtaining thy ear-rings, Sakra, moved by the desire of benefiting the sons of Pandu, will come unto thee, disguised as a Brahmana! He, as Well as all the world, knoweth thy character, viz., that when solicited by pious people, thou givest away but never takest in gift!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +342,11 @@ _वैशम्पायनजीने कहा—_ नृपश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou, O son, givest unto Brahmanas wealth or any other thing that is asked of thee and never refusest anything to anybody.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि तात ददास्येव ब्राह्मणेभ्यः प्रयाचितम्।  
@@ -319,6 +366,11 @@ _वैशम्पायनजीने कहा—_ नृपश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowing thee to be such, the subduer himself of Paka will come to beg of thee thy ear-rings and coat of mail. When he beggeth the ear-rings of thee, it behoveth thee not to give them away, but to gratify him with sweet speeches to the best of thy power.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +412,11 @@ _वैशम्पायनजीने कहा—_ नृपश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this, is for thy supreme good!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुण्डलार्थे ब्रुवंस्तात कारणैर्बहुभिस्त्वया ।  
@@ -379,6 +436,13 @@ _वैशम्पायनजीने कहा—_ नृपश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While asking thee for the ear-rings, thou shalt, with various reasons, repeatedly refuse Purandara who is desirous of obtaining them, offering him, instead, various other kinds of wealth, such as gems and women and kine, and citing various precedents. If thou, O Kama, givest away thy beautiful ear-rings born with thee, thy life being shortened, thou wilt meet with death! Arrayed in thy mail and ear-rings, thou wilt, O bestower of honours, be incapable of being slain by foes in battle! Do thou lay to heart these words of mine! Both these jewelled ornaments have sprung from Amrita. Therefore, they should be preserved by thee, if thy life is at all dear to thee."
+
+"Hearing these words, Kama said, 'Who art thou that tellest me so, showing me such kindness? If it pleaseth thee, tell me, O illustrious one, who thou art in the guise of a Brahmana!'--The Brahmana thereupon said, 'O son, I am he of a thousand rays!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +484,11 @@ _वैशम्पायनजीने कहा—_ नृपश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Out of affection, I point out to thee the path!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कवचेन समायुक्तः कुण्डलाभ्यां च मानद।  
@@ -439,6 +508,11 @@ _वैशम्पायनजीने कहा—_ नृपश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Act thou according to my words, as it is for thy great good to do so!' Kama replied, 'Surely, this itself is highly fortunate for me that the god himself of splendour addresses me today, seeking my welfare. Listen, however, to these words of mine! May it please thee, O bestower of boons, it is only from affection that I tell thee this! If I am dear to thee, I should not be dissuaded from the observance of my vow!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +616,11 @@ _कर्णने कहा—_ जिसके हितका अनुस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou that are possessed of the wealth of effulgence, the whole world knoweth this to be my vow that, of a verity, I am prepared to give away life itself unto superior Brahmanas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसादये त्वां वरदं प्रणयाच्च ब्रवीम्यहम्।  
@@ -590,6 +669,11 @@ _कर्णने कहा—_ जिसके हितका अनुस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O best of all rangers of the sky, Sakra cometh to me, disguised as a Brahmana, to beg for the benefit of the sons of Pandu, I will, O chief of the celestials, give him the ear-rings and the excellent mail, so that my fame which hath spread over the three worlds may not suffer any diminution! For persons like us, it is not fit to save life by a blame-worthy act. On the contrary, it is even proper for us to meet death with the approbation of the world and under circumstances bringing fame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यागच्छति मां शक्रो ब्राह्मणच्छद्मना वृतः।  
@@ -632,6 +716,11 @@ _कर्णने कहा—_ जिसके हितका अनुस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, will I bestow upon Indra the ear-rings with my coat of mail! If the slayer himself of Vala and Vritra cometh to ask for the ear-rings for the benefit of the sons of Pandu, that will conduce to my fame, leading at the same time to his infamy!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहमिन्द्राय दास्यामि कुण्डले सह वर्मणा।  
@@ -651,6 +740,11 @@ _कर्णने कहा—_ जिसके हितका अनुस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou possessed of splendour, I wish for fame in this world, even if it is to be purchased with life itself, for they that have fame enjoy the celestial regions, while they that are destitute of it are lost.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -704,6 +798,11 @@ _कर्णने कहा—_ जिसके हितका अनुस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fame keepeth people alive in this world even like a mother, while infamy killeth men even though they may move about with bodies undestroyed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीर्तिर्हि पुरुषं लोके संजीवयति मातृवत्।  
@@ -729,6 +828,11 @@ _कर्णने कहा—_ जिसके हितका अनुस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lord of the worlds, O thou possessed of the wealth of effulgence, that fame is the life of men is evidenced by an ancient sloka sung by the Creator himself,--In the next world it is fame that is the chief support of a person, while in this world pure fame lengthens life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -804,6 +908,11 @@ _कर्णने कहा—_ जिसके हितका अनुस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, by giving away my ear-rings and mail with both of which I was born I will win eternal fame! And by duly giving away the same to Brahmanas according to the ordinance, by offering up my body (as a gift to the gods) in the sacrifice of war, by achieving feats difficult of performance, and by conquering my foes in fight, I will acquire nothing but renown. And by dispelling on the field of battle the fears of the affrighted that may beg for their lives, and relieving old men and boys and Brahmanas from terror and anxiety, I will win excellent fame and the highest heaven. My fame is to be protected with the sacrifice of even my life. Even this, know thou, is my vow!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीतानामभयं दत्त्वा संग्रामे जीवितार्थिनाम्।  
@@ -833,6 +942,11 @@ _कर्णने कहा—_ जिसके हितका अनुस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By giving away such a valuable gift to Maghavan disguised as a Brahmana, I will, O god, acquire in this world the most exalted state.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

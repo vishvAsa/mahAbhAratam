@@ -40,6 +40,11 @@ title = "14 असौ मया"
 
 16.14 This enemy has been slain by me, powerful as I am. I shall slay other enemies also - I who am heoric and valiant. What is the use of the conception of destiny, which is only an imagination of weak people of little understanding; Similarly: I am 'the lord,' viz., I am independent, and I am also the ruler of others. I am the 'enjoyer,' viz., I am the enjoyer through my own powers, and not through good fortune etc. I am 'successful,' viz., I am successful by myself and not through any destiny etc. Likewise, I am strong and happy by myself.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+(Say they): 'By me has this foe been slain; and others too I am going to slay. I am Lord, I am the enjoyer, I am self-existent, I am powerful and happy.'
+</details>
 </details>
 
 </div>
@@ -115,9 +120,21 @@ be but a burden to the earth!
 स्वतोऽपि बलवानत्योजस्वी; सुखी सर्वथा निरोगः।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 असाविति। तपस्विनो दीनाः। एते शत्रवः। सिद्धः सम्पन्नः। कैरित्यत आह— पुत्रैरिति। पुत्रैः पौत्रैर्नप्तृभिश्चाहं सिद्धः; मानुषैः मनुष्यैः सिद्धः। पुत्रादिभिः केवलं न, किन्तु बलसुखाभ्यामपि सिद्ध एवेत्याह— बलवान् सुखी चेति॥१४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"That enemy has been slain by me, and others also shall I slay. I am a lord, I enjoy, I am successful, strong and healthy.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+असाविति । असौ दुर्जयो देवदत्तनामकः शत्रुर्मया हतः । तथाविधानपरानपि शत्रून् हनिष्ये, कस्यापि मत्त्तुल्यैश्वर्याभावादहमेवेश्वरः, तथा ऽहमेव भोगी स्याम्, अहमेव सिद्धपुरुषः, अतीव बलवानहम्, अतीव सुखीत्यादि मनोरज्यं करोतीत्यर्थः ।  
+सर्वप्रकारैः मत्तुल्यः को ऽपि नास्तीत्यभिमन्यत इत्याह—
 </details>
 </details>
 
@@ -134,6 +151,11 @@ be but a burden to the earth!
 <details><summary>जयतीर्थः</summary>
 
 ॥16.14॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+"I have slain that foe and I shall slay others also; the Lord am I; I am the (blessed) enjoyer; I am accomplished of all purpose, full of strength (powerful) and happy;
 </details>
 </details>
 
@@ -218,6 +240,16 @@ be but a burden to the earth!
 16.14 असौ that; मया by me; हतः slain; शत्रुः enemy; हनिष्ये (I) shall slay; च and; अपरान् others; अपि also; ईश्वरः Lord; अहम् I; अहम् I; भोगी
 the enjoyer; सिद्धः perfect; अहम् I; भोगी the enjoyer; सिद्धः perfect;
 अहम् I; बलवान् powerful; सुखी happy.Commentary I will be the lord of all I survey. I will kill everyone who will not serve me. In fact I am the lord of all creation. I will be successful in all my undertakings. I have got plenty of landed property; cattle and immense wealth. I have got plenty of children and grandchildren. Even Indra is not eal to me. I am not an ordinary man. I am very powerful; strong; healthy and happy in every respect.In this verse there is a description of the vain imaginations of the people of demoniacal nature.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"That enemy has been slain by me, and others too I will slay. I am the Lord, I am full of enjoyments, I am successful, powerful and happy.
+</details>
+
+<details><summary>Telang</summary>
+
+'This have I obtained to-day; this wish I will obtain; this wealth is mine; and this also shall be mine; this foe I have killed; others too I will destroy; I am lord, I am the enjoyer, I am perfect, strong, happy; I have wealth; I am of noble birth; who else is like me?
 </details>
 </details>
 

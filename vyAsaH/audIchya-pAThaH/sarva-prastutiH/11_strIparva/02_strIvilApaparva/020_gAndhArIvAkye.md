@@ -31,6 +31,11 @@ title_full = "020 गान्धारीद्वारा श्रीकृ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Gandhari said, ‘He whose might and courage were regarded, O Keshava, as a one and half times superior to those of his sire and thee, he who resembled a fierce and proud lion, he who, without a follower, alone pierced the impenetrable array of my son, he who proved to be the death of many, alas, he now sleepeth there, having himself succumbed to death! I see, O Krishna, the splendour of that son of Arjuna, of that hero of immeasurable energy, Abhimanyu, hath not been dimmed even in death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्यर्धगुणमाहुर्यं बले शौर्ये च केशव।  
@@ -78,6 +83,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There, the daughter of Virata, the daughter-in-law of the wielder of gandiva, that girl of faultless beauty overwhelmed with grief at sight of her heroic husband, is indulging in lamentations!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा विराटदुहिता स्नुषा गाण्डीवधन्वनः।  
@@ -104,6 +114,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That young wife, the daughter of Virata, approaching her lord, is gently rubbing him, O Krishna, with her hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेषा हि समागम्य भार्या भर्तारमन्तिके।  
@@ -125,6 +140,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Formerly, that highly intelligent and exceedingly beautiful girl, inebriated with honeyed wines, used bashfully to embrace her lord, and kiss the face of Subhadra’s son, that face which resembled a full-blown lotus and which was supported on a neck adorned with three lines like those of a conch-shell.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +202,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Taking of her lord’s golden coat of mail, O hero, that damsel is gazing now on the blood-dyed body of her spouse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवेक्षमाणा तं बाला कृष्ण त्वामभिभाषते।  
@@ -228,6 +253,13 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding her lord, O Krishna, that girl addresses thee and says, "O lotus-eyed one, this hero whose eyes resembled thine, hath been slain. In might and energy, and prowess also, he was thy equal, O sinless one! He resembled thee very much in beauty.
+
+Yet he sleeps on the ground, slain by the enemy!" Addressing her own lord, the damsel says again, "Thou wert brought up in every luxury. Thou usedst to sleep on soft skins of the ranku deer. Alas, does not thy body feel pain today by lying thus on the bare ground?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्यन्तं सुकुमारस्य राङ्कवाजिनशायिनः ।  
@@ -247,6 +279,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Stretching thy massive arms adorned with golden angadas, resembling a couple of elephant’s trunks and covered with skin hardened by frequent use of the bow, thou sleepest, O lord, in peace, as if exhausted with the toil of too much exercise in the gymnasium.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +325,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, why dost thou not address me that am weeping so? I do not remember to have ever offended thee. Why dost thou not speak to me then?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स्मराम्यपराधं ते किं मां न प्रतिभाषसे।  
@@ -307,6 +349,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Formerly, thou usedst to address me even when thou wouldst see me at a distance. O reverend sir, whither wilt thou go, leaving behind thee the much-respected Subhadra, these thy sires that resemble the very celestials, and my own wretched self distracted with woe?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +407,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, O Krishna, gathering with her hands the blood-dyed locks of her lord and placing his head on her lap, the beautiful damsel is speaking to him as if he were alive, "How couldst those great car-warriors slay thee in the midst of battle,--thee that art the sister’s son of Vasudeva and the son of the wielder of gandiva?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्रीयं वासुदेवस्य पुत्रं गाण्डीवधन्वनः।  
@@ -385,6 +437,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, fie on those warriors of wicked deeds, Kripa and Karna and Jayadratha and Drona and Drona’s son, by whom thou wert deprived of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +469,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What was the state of mind of those great car-warriors at that time when they surrounded thee, a warrior of tender years, and slew thee to my grief?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथर्षभाणां सर्वेषां कथमासीत् तदा मनः।  
@@ -437,6 +499,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How couldst thou, O hero, who had so many protectors, be slain so helplessly in the very sight of the Pandavas and the Pancalas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +531,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding thee, O hero, slain in battle by many persons united together, how is that tiger among men, that son of Pandu, thy sire, able to bear the burden of life?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा बहुभिराक्रन्दे निहतं त्वां पिता तव।  
@@ -490,6 +562,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither the acquisition of a vast kingdom nor the defeat of their foes conduces to the joy of the Parthas bereft of thee, O lotus-eyed one!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न राज्यलाभो विपुलः शत्रूणां च पराभवः।  
@@ -515,6 +592,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By the practice of virtue and self-restraint, I shall very soon repair to those regions of bliss which thou hast acquired by the use of weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +650,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Protect me, O hero, when I repair to those regions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामिदानीं नरव्याघ्र श्लक्ष्णया स्मितया गिरा।  
@@ -620,6 +707,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When one’s hour does not come, one cannot die, since, wretched that I am, I still draw breath after seeing thee slain in battle. Having repaired to the region of the pitris, whom else, like me, dost thou address now, O tiger among men, in sweet words mingled with smiles? Without doubt, thou wilt agitate the hearts of the apsaras in heaven, with thy great beauty and thy soft words mingled with smiles! Having obtained the regions reserved for persons of righteous deeds, thou art now united, O son of Subhadra, with the apsaras! While sporting with them, recollect at times my good acts towards thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्य पुण्यकृताल्ँलोकानप्सरोभिः समेयिवान् ।  
@@ -645,6 +737,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy union with me in this world had, it seems, been ordained for only six months, for in the seventh, O hero, thou hast been bereft of life!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +769,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Krishna, the ladies of the royal house of Matsya are dragging away the afflicted Uttara, baffled of all her purposes, while lamenting in this strain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवचनामेतामपकर्षन्ति दुःखिताम् ।  
@@ -698,6 +800,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those ladies, dragging away the afflicted Uttara, themselves still more afflicted than that girl, are weeping and uttering loud wails at sight of the slain Virata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरामपकृष्यैनामार्तामार्ततराः स्वयम् ।  
@@ -723,6 +830,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Mangled with the weapons and shafts of Drona, prostrate on the ground, and covered with blood, Virata is encompassed by screaming vultures and howling jackals and crowing ravens. Those black-eyed ladies, approaching the prostrate form of the Matsya king over which carnivorous birds are uttering cries of joy, are endeavouring to turn the body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +888,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Weakened by grief and exceedingly afflicted, they are unable to do what they intend. Scorched by the Sun, and worn out with exertion and toil, their faces have become colourless and pale.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसामातपतप्तानामायासेन च योषिताम् ।  
@@ -802,6 +919,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold also, O Madhava, those other children besides Abhimanyu--Uttara, Sudakshina the prince of the Kambhojas, and the handsome Lakshmana--all lying on the field of battle!’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

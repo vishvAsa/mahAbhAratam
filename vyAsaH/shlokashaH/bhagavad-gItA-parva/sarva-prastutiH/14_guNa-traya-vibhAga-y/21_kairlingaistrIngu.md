@@ -43,6 +43,11 @@ title = "21 कैर्लिङ्गैस्त्रीन्गुणा�
 
 14.21 Arjuna said By what signs, namely, distinguishing features, is a man who has crossed beyond these three Gunas, Sattva and the rest, characterised; What is his behaviour; With what kind of behaviour is he associated and how does it serve as a sign for knowing his state; Such is the meaning. How does he, i.e., by what means does he cross beyond the three Gunas, the Sattva and the rest;
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'By what signs is he to be (recognized), O Lord! who has surmounted these three qualities? What is his conduct, and how doth he step beyond these qualities?'
+</details>
 </details>
 
 </div>
@@ -123,9 +128,27 @@ endowed with;", listen to them:'
 प्रश्नः।
 </details>
 
+
 <details><summary>रामरायः - २१</summary>
 
 कैरिति। प्रश्नबीजमिति। जीवन्मुक्तेः प्रोक्तत्वाज्जीवन्मुक्तस्य लक्षणादिजिज्ञासा जाताऽर्जुनस्येति भावः। एतान् त्रीन् गुणानतीतो विद्वान् कैर्लिङ्गैरुपलक्षितो भवति? किमाचारश्च भवति? विद्वानेतान् त्रीन् गुणान् कथं चातिवर्तते? गुणातीतस्य कानि लक्षणानीति प्रथमः प्रश्नः। क आचार इति द्वितीयः। गुणातिक्रमणे किं साधनमिति तृतीयः। तत्राचारप्रश्नस्यापि लक्षणे पर्यवसानं बोध्यम्। आचारविशेषस्यापि जीवन्मुक्तचिह्नत्वात्। ततश्च प्रश्नद्वयमेवेह पर्यवसन्नम्। अत एव गुणातीतस्य लक्षणं गुणातीतत्वोपायं चार्जुनेन पृष्टः इति वक्ष्यति भाष्यकारो भगवान्॥२१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+By what marks, O Lord, is he known who has crossed beyond those three guṇas? What is his conduct, and how does he pass beyond those three guṇas?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कैरिति । प्रकृष्टभास्वररूपत्वात्प्रभुश्चिद्घनस्तस्य संबुद्धिः हे प्रभो, एतानुक्तलक्षणान् त्रीन् गुणान् अतीत: समतिक्रम्य ब्रह्मात्मना स्थितो ब्रह्मविद्यतिः कैर्लिङ्गैर्लक्षणैर्ज्ञातो भवति । गुणातीतस्य सिद्धस्य कानि लक्षणानि यैरयं गुणातीत इति ज्ञातुं शक्यत इत्यर्थः । गुणातीतस्य किमाचारः कीदृग्विध आचारः । किमयं वैदिकमाचरति किं लौकिकमाचरतीति वा उत यथेष्टमाचरतीत्यर्थः । एतान् स्वस्वविकारैः सागरोपमान् त्रीन् सत्त्वादिगुणान् । तुशब्दः साधनस्य दुर्लभत्वद्योतनार्थः । कथं तु केन प्रकारेणातिवर्तते केनोपायेनायं गुणत्रयातिक्रमणं करोतीत्येतत्प्रश्नत्रयं सम्यग्वक्तव्यमित्यर्थः ।  
+तत्र प्रथमप्रश्नस्योत्तरं वक्तुं श्रीभगवानुवाच —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कैरिति । हे प्रभो ! कैः कीदृशैरात्मन्युत्पन्नैः लिङ्गैः देही ब्रह्मात्मनिष्ठ एतान् गुणानतीतो भवतीति गुणातीतलक्षणप्रश्नः । किमाचारः तदाचारः कीदृशः इति तच्चर्याप्रश्नः । कथं च केनोपायेन त्रीनप्येतान् गुणानतीत्य वर्तते ।  
+द्वितीयाध्याये स्थितप्रज्ञस्य का भाषेत्यादिप्रश्नानुरूपं प्रतिवचनमुक्तमपि पुनर्विशेषबुभुत्सया पृच्छतीति तदभिप्रायानुरोधेन तल्लक्षणादिकं श्रीभगवानुवाच—प्रकाशं चेति सप्तभिः । तत्रैकेन लक्षणमाह—
 </details>
 </details>
 
@@ -143,6 +166,11 @@ endowed with;", listen to them:'
 
 ॥14.21॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said : With what characteristics is he endowed who has overcome the three qualities. O Lord. By what course of conduct and by what means does he overcome the three Gunas.
+</details>
 </details>
 
 </div>
@@ -159,6 +187,19 @@ endowed with;", listen to them:'
 
 14.21 Kaih etc. But, if he has a body then how could he have transcended the Strands ; He lives certainly in one way or other with some mental modification, which is necessarily one a among the three Strands, With this intention Arjuna raises the estion. Now \[by way of giving\] answer
 -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ गुणातीतस्वरूपं विशेषतो जिज्ञासुरर्जुन उवाच -
+
+कैर्लिङ्गैस्त्रीन् गुणानेतानतीतो भवति प्रभो ।  
+किमाचारः कथं चैतांस्त्रीन् गुणानतीवर्तते ॥ २१ ॥
+
+कैर्लिङ्गैः अभिव्यञ्जकैर्लक्षणैः एतान् उक्तरूपान् गुणानतीतो  
+भवति तेभ्यो विमुक्तः संपद्यते । यश्च गुणातीतः, स किमाचारः किं  
+तस्य चेष्ठितमित्यर्थः । केन च प्रकारेण एतानतिवर्तते व्यतिक्रामति  
+गुणातीतत्वप्राप्तिहेतुः को विधिरिति ॥ २१ ॥
 </details>
 </details>
 
@@ -237,6 +278,17 @@ who has transcended these three Strands, exist ; Of what behaviour is he
 these; अतीतः crossed; भवति becomes; प्रभो O Lord; किमाचारः what (is his)
 conduct; कथम् how; च and; एतान् these; त्रीन् three; गुणान् Gunas;
 अतिवर्तते goes beyond.Commentary Arjuna said O Lord; by what characteristics may a man be recognised as having gone beyond the three alities What is the behaviour of that Trigunatita sage (one who has gone beyond the three alities) and how does he go beyond the world and is above the Gunas Tell me that.These are the characteristics of the sage who has gone beyond the Gunas others should cultivate them.Just as a king is able to remove the grievances and sorrows of his servants; so also the Lord is able to remove the sorrows of His devotees. That is the reason why Arjuna addresses Sri Krishna as Lord and uses the term Prabhu. By using this word; Arjuna hinted to the Lord that He alone was capable of relieving his sorrows and pains. (Cf.II.54)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+By what characteristics, O Lord, is one who has transcended these three Gunas known? What is his conduct, and how does he transcend these three Gunas?
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+What are the characteristics, O lord! of one who has transcended these three qualities? What is his conduct, and how does he transcend these three qualities?
 </details>
 </details>
 

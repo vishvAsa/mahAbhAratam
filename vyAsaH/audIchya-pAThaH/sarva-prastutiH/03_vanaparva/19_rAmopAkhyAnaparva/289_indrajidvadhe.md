@@ -29,6 +29,11 @@ title_full = "289 श्रीराम-लक्ष्मणका सचेत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'Learning that Kumbhakarna had with his followers, fallen in battle as also that great warrior Prahasta, and Dhumraksha too of mighty energy, Ravana then addressed his heroic son Indrajit saying, 'O slayer of foes, slay thou in battle Rama and Sugriva and Lakshmana. My good son, it was by thee that this blazing fame of mine had been acquired by vanquishing in battle that wielder of the thunderbolt, the thousand-eyed Lord of Sachi! Having the power of appearing and vanishing at thy will, slay thou, O smiter of foes, my enemies by means, O thou foremost of all wielders of weapons, of thy celestial arrows received as boons (from the gods)! Rama and Lakshmana and Sugriva are incapable of enduring the bare touch of thy weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुभौ पतितौ दृष्ट्वा भ्रातरौ रामलक्ष्मणौ।  
@@ -53,6 +58,17 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What shall I say, therefore, of their followers? That cessation of hostilities which could not be brought about by either Prahasta or Kumbhakarna in battle, be it thine, O mighty-armed one, to bring about! Slaying my enemies with all their army by means of thy keen-edged shafts, enhance my joy to-day, O son, as thou didst once before by vanquishing Vasava!' Thus addressed by him. Indrajit said--So be it,--and encased in mail he quickly ascended his chariot, and proceeded, O king, towards the field of battle. And then that bull amongst Rakshasas loudly announcing his own name, challenged Lakshmana endued with auspicious marks, to a single combat.
+
+And Lakshmana, thus challenged, rushed towards that Rakshasa, with his bow and arrows, and striking terror into his adversary's heart by means of the flapping of his bow-string on the leathern case of his left hand. And the encounter that took place between those warriors that defied each other's prowess and each of whom was desirous of vanquishing the other, and both of whom were conversant with celestial weapons, was terrible in the extreme. But when the son of Ravana found that he could not by his arrows gain any advantage over his adversary, that foremost of mighty warriors mustered all his energy. And Indrajit then began to hurl at Lakshmana with great force numberless javelins. The son of Sumitra, however, cut them into fragments by means of his own keen-edged arrows. And those javelins, thus cut into pieces by the keen-edged arrows of Lakshmana, dropped down upon the ground. Then the handsome Angada, the son of Vali, taking up a large tree, rushed impetuously at Indrajit and struck him with it on the head. Undaunted at this, Indrajit of mighty energy sought to smite Angada with a lance. Just at that juncture, however, Lakshmana cut into pieces the lance taken up by Ravana's son. The son of Ravana then took up a mace and struck on the left flank that foremost of monkeys, the heroic Angada who was then staying close beside him. Angada, the powerful son of Vali, little recking that stroke, hurled at Indrajit a mighty Sal stem.
+
+And hurled in wrath by Angada for the destruction of Indrajit, that tree, O son of Pritha, destroyed Indrajit's chariot along with his horses and charioteer. And thereupon jumping from his horseless and driverless car, the son of Ravana disappeared from sight, O king, by aid of his powers of illusion. And beholding that Rakshasa, abundantly endued with powers of illusion, disappear so suddenly, Rama proceeded towards that spot and began to protect his troops with care. Indrajit, however, with arrows, obtained as boons from the gods, began to pierce both Rama and mighty Lakshmana in every part of their bodies. Then the heroic Rama and Lakshmana both continued to contend with their arrows against Ravana's son who had made himself invisible by his powers of illusion. But Indrajit continued to shower in wrath all over those lions among men his keen-edged shafts by hundreds and thousands. And seeking that invisible warrior who was ceaselessly showering his arrows, the monkeys penetrated into every part of the firmament, armed with huge masses of stone. Them as well as the two brothers, however, the invisible Rakshasa began to afflict with his shafts. Indeed, the son of Ravana, concealing himself by his powers of illusion, furiously attacked the monkey host. And the heroic brothers Rama and Lakshmana, pierced all over with arrows, dropped down on the ground like the Sun and the Moon fallen down from the firmament.'"
+
+"Markandeya said, 'Beholding both the brothers Rama and Lakshmana prostrate on the ground, the son of Ravana tied them in a net-work of those arrows of his which he had obtained as boons. And tied by Indrajit on the field of battle by means of that arrowy net, those heroic tigers among men resembled a couple of hawks immured in a cage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +96,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding those heroes prostrate on the ground pierced with hundreds of arrows, Sugriva with all the monkeys stood surrounding them on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ दृष्ट्वा पतितौ भूमौ शतशः सायकैश्चितौ।  
@@ -99,6 +120,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king of the monkeys stood there, accompanied by Sushena and Mainda and Dwivida, and Kumuda and Angada and Hanuman and Nila and Tara and Nala.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +146,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vibhishana, having achieved success in another part of the field, soon arrived at that spot, and roused those heroes from insensibility, awakening them by means of the weapon called, Prajna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं देशमागम्य कृतकर्मा विभीषणः।  
@@ -140,6 +171,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Sugriva soon extracted the arrows from their bodies. And by means of that most efficacious medicine called the Visalya, applied with celestial mantras, those human heroes regained their consciousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशल्यौ चापि सुग्रीवः क्षणेनैतौ चकार ह।  
@@ -159,6 +195,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the arrow having been extracted from their bodies, those mighty warriors in a moment rose from their recumbent posture, their pains and fatigue thoroughly alleviated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +226,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding Rama the descendant of Ikshwaku's race, quite at his ease, Vibhishana, O son of Pritha, joining his hands; told him these words, 'O chastiser of foes, at the command of the king of the Guhyakas, a Guhyaka hath come from the White mountains, bringing with him his water!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +284,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O great king, this water is a present to thee from Kuvera, so that all creatures that are invisible may, O chastiser of foes, become visible to thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमम्भः कुबेरस्ते महाराजः प्रयच्छति।  
@@ -264,6 +315,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This water laved over the eyes will make every invisible creature visible to thee, as also to any other person to whom thou mayst give it!'--Saying--So be it,--Rama took that sacred water, and sanctified his own eyes therewith.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन मृष्टनयनो भूतान्यन्तर्हितान्युत ।  
@@ -283,6 +339,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the high-minded Lakshmana also did the same.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +365,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sugriva and Jambuvan, and Hanuman and Angada, and Mainda and Dwivida, and Nila and many other foremost of the monkeys, laved their eyes with that water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुग्रीवजाम्बवन्तौ च हनुमानङ्गदस्तथा ।  
@@ -323,6 +389,17 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thereupon it exactly happened as Vibhishana had said, for, O Yudhishthira, soon did the eyes of all these became capable of beholding things that could not be seen by the unassisted eye! [^g3_3_287_1_n1] [^g3_3_287_1_n2] [^g3_3_287_1_n3]
+
+[^g3_3_287_1_n1]: This weapon could restore an insensible warrior to consciousness, as the Sam-mohana weapon could deprive one of consciousness.
+
+[^g3_3_287_1_n2]: Visalya a medicinal plant of great efficacy in healing cuts and wounds. It is still cultivated in several parts of Bengal. A medical friend of the writer tested the efficacy of the plant known by that name and found it to be much superior to either gallic acid or tannic acid in stopping blood.
+
+[^g3_3_287_1_n3]: The Guhyakas occupy, in Hindu mythology, a position next only to that of the gods, and superior to that of the Gandharvas who are the celestial choristers. The White mountain is another name of Kailasa, the peak where Siva hath his abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +431,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Meanwhile, Indrajit, after the success he had won, went to his father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +477,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having informed him of the feats he had achieved, he speedily returned to the field of battle and placed himself at the van of his army.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकृताह्निकमेवैनं जिघांसुर्जितकाशिनम् ।  
@@ -419,6 +506,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Sumitra then, under Vibhishana's guidance, rushed towards that wrathful son of Ravana coming back, from desire of battle, to lead the attack.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +537,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Lakshmana, excited to fury and receiving a hint from Vibhishana, and desiring to slay Indrajit who had not completed his daily sacrifice, smote with his arrows that warrior burning to achieve success. And desirous of vanquishing each other, the encounter that took place between them was exceedingly wonderful like that (in days of yore) between the Lord of celestials and Prahrada. And Indrajit pierced the son of Sumitra with arrows penetrating into his very vitals. And the son of Sumitra also pierced Ravana's son with arrows of fiery energy. And pierced with Lakshmana's arrows, the son of Ravana became senseless with wrath. And he shot at Lakshmana eight shafts fierce as venomous snakes. Listen now, O Yudhishthira, as I tell thee how the heroic son of Sumitra then took his adversary's life by means of three winged arrows possessed of the energy and effulgence of fire! With one of these, he severed from Indrajit's body that arm of his enemy which had grasped the bow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +615,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With the second he caused that other arm which had held the arrows, to drop down on the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकेनास्य धनुष्मन्तं बाहुं देहादपातयत्।  
@@ -558,6 +660,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With the third that was bright and possessed of the keenest edge, he cut off his head decked with a beautiful nose and bright with ear-rings. And shorn of arms and head, the trunk became fearful to behold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनिकृत्तभुजस्कन्धं कबन्धं भीमदर्शनम् ।  
@@ -579,6 +686,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having slain the foe thus, that foremost of mighty men then slew with his arrows the charioteer of his adversary. And the horses then dragged away the empty chariot into the city. And Ravana then beheld that car without his son on it. And hearing that his son had been slain, Ravana suffered his heart to be overpowered with grief. And under the influence of extreme grief and affliction, the king of the Rakshasas suddenly cherished the desire of killing the princess of Mithila.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +722,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seizing a sword, the wicked Rakshasa hastily ran towards that lady staying within the Asoka wood longing to behold her lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोकवनिकास्थां तां रामदर्शनलालसाम् ।  
@@ -629,6 +746,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Avindhya beholding that sinful purpose of the wicked wretch, appeased his fury. Listen, O Yudhishthira, to the reasons urged by Avindhya!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -696,6 +818,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That wise Rakshasa said, 'Placed as thou art on the blazing throne of an empire, it behoveth thee not to slay a woman! Besides, this woman is already slain, considering that she is a captive in thy power! I think, she would not be slain if only her body were destroyed. Slay thou her husband! He being slain, she will be slain too! Indeed, not even he of an hundred sacrifices (Indra) is thy equal in prowess! The gods with Indra at their head, had repeatedly been affrighted by thee in battle!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि ते विक्रमे तुल्यः साक्षादपि शतक्रतुः।  
@@ -716,6 +843,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With these and many other words of the same import, Avindhya succeeded in appeasing Ravana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधैर्वाक्यैरविन्ध्यो रावणं तदा।  
@@ -735,6 +867,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the latter did, indeed, listen to his counsellor's speech. And that wanderer of the night, then, resolved to give battle himself sheathed his sword, and issued orders for preparing his chariot.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

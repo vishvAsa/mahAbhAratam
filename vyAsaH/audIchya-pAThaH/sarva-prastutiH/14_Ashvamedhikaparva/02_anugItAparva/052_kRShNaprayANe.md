@@ -29,6 +29,11 @@ title_full = "052 श्रीकृष्णका अर्जुनके स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After this, Krishna ordered Daruka, saying--Let my car be yoked.--Within a very short space of time Daruka informed (his master), saying,--It has been yoked.--The son of Pandu then commanded all his attendants, saying,--Prepare yourselves and be ready.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभ्यनोदयत् कृष्णो युज्यतामिति दारुकम्।  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We shall repair to-day to the city named after the elephant. Thus addressed, O king, those troops accoutred themselves, and informed Pritha's son of immeasurable energy, saying,--Everything is equipt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those two, viz., Krishna and the son of Pandu, ascended their car and proceeded on the journey, the loving friends engaged the while in delightful conversation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ रथमास्थाय प्रयातौ कृष्णपाण्डवौ।  
@@ -113,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto Vasudeva seated on the car, Dhananjaya of great energy once more said these words, O chief of Bharata's race!--O perpetuator of the Vrishni race, the king has obtained victory through thy grace. All his foes have been slain, and he has recovered his kingdom without a thorn in it (to make it disagreeable). O slayer of Madhu, through thee the Pandavas are endued with a powerful protector.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +173,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having obtained thee for our raft we have crossed the Kuru ocean.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +236,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou that hast this universe for thy handiwork, salutations to thee, O Soul of the universe, O best of all beings in the universe. I know thee in that measure in which I am approved by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्तेजः सम्भवो नित्यं भूतात्मा मधुसूदन।  
@@ -235,6 +265,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of Madhu, the soul of every creature is always born of thy energy. Playful sport (in the from of creation, preservation, and destruction) is thine. Earth and sky, O lord, are thy illusion.
+
+This whole universe, consisting of mobile and immobile objects, is established on thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +359,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou createst, by modification, the four orders of Being (viz., viviparous, oviparous, filth-born, and vegetables). Thou createst the Earth, the Welkin, and Heaven, O slayer of Madhu. The stainless lunar light is thy smile. The seasons are thy senses. The ever-moving wind is thy breath, and death, existing eternally, is thy wrath. In thy grace is the goddess of prosperity. Verily, Sree is always established in thee, O thou of the highest intelligence. Thou art the sport (in which creatures engage); thou art their contentment; thou their intelligence, thou their forgiveness, thou their inclinations, thou their beauty. Thou art the universe with its mobile and immobile objects. At the end of the cycle, it is thou, O sinless one, that art called destruction. I am incapable of reciting all thy qualities in course of even a long period. Thou art the Soul and the Supreme Soul. I bow to thee, O thou of eyes like the petals of the lotus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदीर्घेणापि कालेन न ते शक्या गुणा मया।  
@@ -341,6 +383,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou that art irresistible, I have learnt it from Narada and Devala and the Island-born (Vyasa), and the Kuru grandsire also, that all this (universe) rests on thee. Thou art the one Lord of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +409,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This, O sinless one, that thou hast declared unto me in consequence of thy favour for myself, I shall duly accomplish in its entirety, O Janarddana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +447,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Exceedingly wonderful is this which thou hast done from desire of doing what is agreeable to us, viz., the destruction in battle of the Kaurava (prince), the son of Dhritarashtra. Thai host had been burnt by thee which I (subsequently) vanquished in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं चाद्‌भुतमत्यन्तं कृतमस्मत्प्रियेप्सया ॥ १७ ॥  
@@ -426,6 +483,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That feat was achieved by thee in consequence of which victory became mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया दग्धं हि तत्सैन्यं मया विजितमाहवे ॥ १८ ॥  
@@ -452,6 +514,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By the power of thy intelligence was shown the means by which was duly affected the destruction of Duryodhana in battle, as also of Karna, as of the sinful icing of the Sindhus; and Bhurisravas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +549,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall accomplish all that which, O son of Devaki, pleased with me thou hast declared to myself. I do not entertain any scruple in this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं च प्रीयमाणेन त्वया देवकिनन्दन।  
@@ -504,6 +576,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Repairing to king Yudhishthira of righteous soul, I shall, O sinless one, urge him to dismiss thee, O thou that art conversant with every duty. O lord, thy departure for Dwaraka meets with my approbation. Thou shalt soon see my maternal uncle, O Janarddana. Thou shalt also see the irresistible Valadeva and other chiefs of the Vrishni race.--Thus conversing with each other, the two reached the city named after the elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +640,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They then, with cheerful hearts, and without any anxiety, entered the palace of Dhritarashtra which resembled the mansion of Sakra. They then saw, O monarch, king Dhritarashtra, and Vidura of great intelligence, and king Yudhishthira and the irresistible Bhimasena, and the two sons of Madri by Pandu;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ गत्वा धृतराष्ट्रस्य गृहं शक्रगृहोपमम् ॥ २५ ॥  
@@ -594,6 +676,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+and the unvanquished Yuyatsu, seated before Dhritarashtra and Gandhari of great wisdom, and Pritha, and the beautiful Krishna, and the other ladies of Bharata's race with Subhadra counting first. They also saw all those ladies that used to wait upon Gandhari. Then approaching king Dhritarashtra, those two chastisers of foes announced their names and touched his feet. Indeed, those high-souled ones also touched the feet of Gandhari and Pritha and king Yudhishthira the Just, and Bhima. Embracing Vidura also, they enquired after his welfare.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +714,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the company of all those persons, Arjuna and Krishna then approached king Dhritarashtra (again).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +779,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Night came and then king Dhritarashtra of great intelligence dismissed all those perpetuators of Kuru's race as also Janarddana for retiring to their respective chambers. Permitted by the king all of them entered their respective apartments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निशि महाराजो धृतराष्ट्रः कुरूद्वहान् ॥ ३२ ॥  
@@ -716,6 +813,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Krishna of great energy proceeded to the apartments of Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयगृहानेव ययौ कृष्णस्तु वीर्यवान्।  
@@ -743,6 +845,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Worshipped duly and furnished with every object of comfort and enjoyment, Krishna of great intelligence passed the night in happy sleep with Dhananjaya as his companion. When the night passed away and morning came, the two heroes, finishing their morning rites and dealing their persons properly, proceeded to the mansion of king Yudhishthira the just. There Yudhishthira the just, of great might, sat with his ministers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -773,6 +880,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The two high-souled ones, entering that well-adorned chamber, beheld king Yudhishthira the just like the two Aswins beholding the chief of the celestials. Meeting the king, he of Vrishni's race as also that foremost hero of Kuru's race, obtaining the permission of Yudhishthira who was highly pleased with them, sat themselves down. Then the king, gifted with great intelligence, seeing those two friends, became desirous of addressing them. Soon that best of monarchs, that foremost of speakers addressed them in the following words.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -839,6 +951,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Ye heroes, ye foremost ones of Yadu's and Kuru's race, it seems that ye two are desirous of saying something to me. Do ye say what is in your mind. I shall soon accomplish it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवक्षू हि युवां मन्ये वीरौ यदुकुरूद्वहौ।  
@@ -866,6 +983,11 @@ _युधिष्ठिर बोले—_ यदुकुल और कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not hesitate.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः फाल्गुनस्तत्र धर्मराजानमब्रवीत् ।  
@@ -887,6 +1009,11 @@ _युधिष्ठिर बोले—_ यदुकुल और कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus addressed, Phalguna, well conversant with speech, humbly approached king Yudhishthira the just and then said these words.--'Vasudeva here, of great prowess, O king, is long absent from home. He desires, with thy permission, to see his sire. Let him go, if thou thinkest it meet, to the city of the Anarttas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -915,6 +1042,13 @@ _युधिष्ठिर बोले—_ यदुकुल और कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee; O hero, to grant him permission!'
+
+"Yudhishthira said, 'O lotus-eyed one, blessed be thou. O slayer of Madhu, do thou go this very day to the city of Dwaravati for seeing, O puissant one, that foremost one of Sura's race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्डरीकाक्ष भद्रं ते गच्छ त्वं मधुसूदन।  
@@ -934,6 +1068,11 @@ _युधिष्ठिरने कहा—_ कमलनयन मधुस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O mighty-armed Kesava, thy departure is approved by me. Thou hast not seen my maternal uncle as also the goddess Devaki, for a long time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -955,6 +1094,11 @@ _युधिष्ठिरने कहा—_ कमलनयन मधुस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meeting my maternal uncle and repairing to Valadeva also, O giver of honours, thou wilt, O thou of great wisdom, worship both of them at my word as they deserve.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेत्य मातुलं गत्वा बलदेवं च मानद।  
@@ -974,6 +1118,11 @@ _युधिष्ठिरने कहा—_ कमलनयन मधुस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou also think of me daily as also of Bhima, that foremost of mighty men, and of Phalguna and Nakula and Sahadeva, O giver of honours.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1000,6 +1149,11 @@ _युधिष्ठिरने कहा—_ कमलनयन मधुस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having seen the Anarttas, and thy sire, O mighty-armed one, and the Vrishnis, thou wilt come back to my horse-sacrifice, O sinless one. Do thou then depart, taking with thee diverse kinds of gems and various sorts of wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1029,6 +1183,13 @@ _युधिष्ठिरने कहा—_ कमलनयन मधुस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, O hero of the Satwata race, also take with thee whatever else thou likest. It is through thy grace, O Kesava, that the whole Earth, O hero, has come under our dominion and all our foes have been slain.' [^g14_14_52_4_n1]
+
+[^g14_14_52_4_n1]: Krishna's father Vasudeva is maternal uncle. Yudhishthira asks Krishna to worship Vasudeva and Valadeva on his behalf, i.e., he charges Krishna to bear to them a message of respect and love from him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गच्छ रत्नान्यादाय विविधानि वसूनि च।  
@@ -1050,6 +1211,13 @@ _युधिष्ठिरने कहा—_ कमलनयन मधुस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When king Yudhishthira the just of Kuru's race said so, Vasudeva, that foremost of men, said these words (in reply).
+
+"Vasudeva said, 'O mighty-armed one, all jewels and gems, all wealth, and the entire Earth, are thine and thine alone. Whatever wealth exists in my, abode, thou, O lord, art always the owner thereof.' Unto him Yudhishthira, the son of Dharma, said,--'Be it so'--and then duly worshipped (Krishna) the eldest brother, endued with great energy, of Gada. Vasudeva then proceeded to his paternal aunt (Kunti).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1097,6 +1265,11 @@ _युधिष्ठिरने कहा—_ कमलनयन मधुस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duly honouring her, he circumambulated her person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्यथोक्तः प्रतिपूजितस्तदा  
@@ -1120,6 +1293,11 @@ _युधिष्ठिरने कहा—_ कमलनयन मधुस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He was properly accosted by her in return, and then by all the others having Vidura for their first. The four-armed eldest brother of Gada then set out from Nagapura on his excellent car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1145,6 +1323,11 @@ _युधिष्ठिरने कहा—_ कमलनयन मधुस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Placing his sister, the lady Subhadra, on the car, the mighty-armed Janarddana then, with the permission of both Yudhishthira and (Kunti) his paternal aunt, set out, accompanied by a large train of citizens.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथे सुभद्रामधिरोप्य भाविनीं  
@@ -1168,6 +1351,11 @@ _युधिष्ठिरने कहा—_ कमलनयन मधुस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The hero who had the foremost of apes on his banner, as also Satyaki, and the two sons of Madravati, and Vidura of immeasurable intelligence, and Bhima himself whose tread resembled that of a prince of elephants, all followed Madhava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1193,6 +1381,11 @@ _युधिष्ठिरने कहा—_ कमलनयन मधुस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janarddana of mighty energy causing all those extenders of the Kuru kingdom and Vidura also to return, addressed Daraka, and Satyaki, saying,--'Urge the steeds to speed.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवर्तयित्वा कुरुराष्ट्रवर्धनां-  
@@ -1216,6 +1409,13 @@ _युधिष्ठिरने कहा—_ कमलनयन मधुस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that grinder of hostile masses, viz., Janarddana of great prowess, accompanied by Satyaki, the foremost one of Sini's race, proceeded to the city of the Anarttas, after having slain all his foes, like He of a hundred sacrifices proceeding to Heaven (after slaughtering all his foes).' [^g14_14_52_6_n1]
+
+[^g14_14_52_6_n1]: The city of Hastinapura is sometimes called Nagapura, both Hasti and Naga being words expressive of the elephant. 'The city called after the elephant' is the usual description of the Kuru capital.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

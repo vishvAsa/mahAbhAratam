@@ -29,6 +29,11 @@ title_full = "224 इन्द्रका देवसेनाके साथ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The lady replied, 'I am a daughter of Prajapati (the lord of all creatures, Brahma) and my name is Devasena. My sister Daityasena has ere this been ravished by Kesin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं प्रजापतेः कन्या देवसेनेति विश्रुता।  
@@ -61,6 +66,11 @@ _कन्या बोली—_ देवेन्द्र! मैं प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We two sisters with our maids habitually used to come to these Manasa mountains for pleasures with the permission of Prajapati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदैवावां भगिन्यौ तु सखीभिः सह मानसम्।  
@@ -87,6 +97,11 @@ _कन्या बोली—_ देवेन्द्र! मैं प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the great Asura Kesin used daily to pay his court to us. Daityasena, O conqueror of Paka, listened to him, but I did not. Daityasena was, therefore, taken away by him, but, O illustrious one, thou hast rescued me with thy might.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं चावां प्रार्थयते हर्तुं केशी महासुरः।  
@@ -106,6 +121,11 @@ _कन्या बोली—_ देवेन्द्र! मैं प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And now, O lord of the celestials, I desire that thou shouldst select an invincible husband for me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +152,11 @@ _कन्या बोली—_ देवेन्द्र! मैं प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To this Indra replied, 'Thou art a cousin of mine, thy mother being a sister of my mother Dakshayani, and now I desire to hear thee relate thine own prowess.' The lady replied, 'O hero with long arms, I am Avala (weak) but my husband must be powerful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम मातृष्वसेयी त्वं माता दाक्षायणी मम।  
@@ -157,6 +182,11 @@ _इन्द्र बोले—_ शुभे! तुम मेरी मौ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And by the potency of my father's boon, he will be respected by gods and Asuras alike.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अबलाहं महाबाहो पतिस्तु बलवान् मम।  
@@ -181,6 +211,11 @@ _कन्या बोली—_ महाबाहो! मैं तो अब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indra said, 'O blameless creature, I wish to hear from thee, what sort of power thou wishest thy husband to possess.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +244,13 @@ _इन्द्रने पूछा—_ देवि! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The lady replied, 'That manly and famous and powerful being devoted to Brahma, who is able to conquer all the celestials, Asuras, Yakshas, Kinnaras, Uragas, Rakshasas, and the evil-minded Daityas and to subdue all the worlds with thee, shall be my husband.' [^g3_3_223_1_n1]
+
+[^g3_3_223_1_n1]: Avala is a common name of women. It means one who has no vala or strength or power. The word is also used as an adjective.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवयक्षाणां किन्नरोरगरक्षसाम् ।  
@@ -236,6 +278,11 @@ _कन्या बोली—_ देवराज! जो देवता, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'On hearing her speech, Indra was grieved and deeply thought within himself, 'There is no husband for this lady, answering to her own description.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रस्तस्या वचः श्रुत्वा दुःखितोऽचिन्तयद् भृशम्।  
@@ -256,6 +303,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that god adorned with sun-like effulgence, then perceived the Sun rising on the Udaya hill, and the great Soma (Moon) gliding into the Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापश्यत् स उदये भास्करं भास्करद्युतिः।  
@@ -275,6 +327,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It being the time of the new Moon, he of a hundred sacrifices, at the Raudra moment, observed the gods and Asuras fighting on the Sunrise hill. And he saw that the morning twilight was tinged with red clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +359,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he also saw that the abode of Varuna had become blood-red.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोहितैश्च धनैर्युक्तां पूर्वां संध्यां शतक्रतुः।  
@@ -328,6 +390,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he also observed Agni conveying oblations offered with various hymns by Bhrigu, Angiras, and others and entering the disc of the Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृगुभिश्चाङ्गिरोभ्यश्च हुतं मन्त्रैः पृथग्विधैः।  
@@ -348,6 +415,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he further saw the twenty four Parvas adorning the Sun, and the terrible Soma also present in the Sun under such surroundings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्व चैव चतुर्विंशं तदा सूर्यमुपस्थितम्।  
@@ -367,6 +439,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And observing this union of the Sun and the Moon and that fearful conjunction of theirs, Sakra thought within himself, This terrific conjunction of the Sun and the Moon forebodeth a fearful battle on the morrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +484,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the river Sindhu (Indus) too is flowing with a current of fresh blood and the jackals with fiery laces are crying to the Sun. This great conjunction is fearful and full of energy. This union of the Moon (Soma) with the Sun and Agni is very wonderful. And if Soma giveth birth to a son now, that son may become the husband of this lady. And Agni also hath similar surroundings now, and he too is a god.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +536,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the two begetteth a son, that son, may become the husband of this lady.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनयेद् यं सुतं सोमः सोऽस्या देव्याः पतिर्भवेत्।  
@@ -475,6 +562,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With these thoughts that illustrious celestial repaired to the regions of Brahma, taking Devasena with him. And saluting the Grandsire he said unto him, 'Do thou fix a renowned warrior as husband of this lady.' Brahma replied, 'O slayer of Asuras, it shall be; as thou hast intended. The issue of that union will be mighty and powerful accordingly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +615,11 @@ _ब्रह्माजीने कहा—_ दानवसूदन! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That powerful being will be the husband of this lady and the joint leader of thy forces with thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भविष्यति सेनानीस्त्वया सह शतक्रतो।  
@@ -543,6 +640,11 @@ _ब्रह्माजीने कहा—_ दानवसूदन! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, the lord of the celestials and the lady bowed unto him and then repaired to the place where those great Brahmanas, the powerful celestial Rishis, Vasistha and others, lived. And with Indra at their head, the other gods also, desirous of drinking the Soma beverage, repaired to the sacrifices of those Rishis to receive their respective shares of the offerings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +704,11 @@ _ब्रह्माजीने कहा—_ दानवसूदन! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having duly performed the ceremonies with the bright blazing fire, those great-minded persons offered oblations to the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टिं कृत्वा यथान्यायं सुसमिद्धे हुताशने ॥ २७ ॥  
@@ -630,6 +737,11 @@ _ब्रह्माजीने कहा—_ दानवसूदन! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Adbhuta fire, that carrier of oblations, was invited with mantras. And coming out of the solar disc, that lordly fire duly repaired thither, restraining speech. And, O chief of Bharata's race, that fire entering the sacrificial fire that had been ignited and into which various offerings were made by the Rishis with recitations of hymns, took them with him and made them over to the dwellers of heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -664,6 +776,11 @@ _ब्रह्माजीने कहा—_ दानवसूदन! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while returning from that place, he observed the wives of those high-souled Rishis sleeping at their ease on their beds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्क्रामंश्चाप्यपश्यत्‌ स पत्नीस्तेषां महात्मनाम्।  
@@ -690,6 +807,11 @@ _ब्रह्माजीने कहा—_ दानवसूदन! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those ladies had a complexion beautiful like that of an altar of gold, spotless like moon-beams, resembling fiery flames and looking like blazing stars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुक्मवेदिनिभास्तास्तु चन्द्रलेखा इवामलाः ।  
@@ -709,6 +831,11 @@ _ब्रह्माजीने कहा—_ दानवसूदन! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing those wives of the illustrious Brahmanas with eager eyes, his mind became agitated and he was smitten with their charms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +877,11 @@ _ब्रह्माजीने कहा—_ दानवसूदन! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Restraining his heart he considered it improper for him to be thus agitated. And he said unto himself, The wives of these great Brahmanas are chaste and faithful and beyond the reach of other people's desires. I am filled with desire to possess them. I cannot lawfully cast my eyes upon them, nor ever touch them when they are not filled with desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैताः शक्या मया द्रष्टुं स्प्रष्टुं वाप्यनिमित्ततः।  
@@ -774,6 +906,19 @@ _ब्रह्माजीने कहा—_ दानवसूदन! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall, therefore, gratify myself daily with only looking at them by becoming their Garhapatya (house-hold) fire.' [^g3_3_223_2_n1] [^g3_3_223_2_n2] [^g3_3_223_2_n3]
+
+[^g3_3_223_2_n1]: According to the Hindus, the sun rises from and sets behind two hills respectively. He rises from the Udaya or Sun-rise hill and sets behind the Asta or sun-set hill.
+
+[^g3_3_223_2_n2]: Raudra--belonging to Rudra, the god of fury, violence, war, &c.
+
+[^g3_3_223_2_n3]: Devasena literally means the celestial army. This fable seems to be an allegorical representation of the attempts made by Indra to procure a leader for the celestial host.
+
+"Markandeya continued, The Adbhuta fire, thus transforming himself into a house-hold one, was highly gratified with seeing those gold-complexioned ladies and touching them with his flames. And influenced by their charms he dwelt there for a long time, giving them his heart and filled with an intense love for them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -821,6 +966,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And baffled in all his efforts to win the hearts of those Brahmana ladies, and his own heart tortured by love, he repaired to a forest with the certain object of destroying himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामसंतप्तहृदयो देहत्यागविनिश्चितः ।  
@@ -840,6 +990,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A little while before, Swaha, the daughter of Daksha, had bestowed her love on him. The excellent lady had been endeavouring for a long time to detect his weak moments; but that blameless lady did not succeed in finding out any weakness in the calm and collected fire-god.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -889,6 +1044,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But now that the god had betaken himself to a forest, actually tortured by the pangs of love, she thought, 'As I too am distressed with love, I shall assume the guise of the wives of the seven Rishis, and in that disguise I shall seek the fire-god so smitten with their charms. This done, he will be gratified and my desire too will be satisfied.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

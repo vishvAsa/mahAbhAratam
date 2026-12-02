@@ -42,6 +42,11 @@ title = "06 एतद्योनीनि भूतानि"
 
 7.6 Know that all beings from Brahma down to a tuft of grass, who have their origin in these two Prakrtis of Mine, are aggregated forms of the self and of inanimate matter. Irrespective of whether they are existing in a superior or inferior form, the selves and inanimate matter are mixed together in them. On account of their origination in My two Prakrtis, they are Mine. So, know that because the entire universe has its origination in these two Prakrtis which have their origination in Me, I am myself the origin and dissolution of the entire universe. For the same reason, I am its Lord (Sesin). It is proved on the basis of the Srutis and Smrtis that these two, Prakrti and Purusa (matter and the self), which form the aggregate of all animate and inanimate beings, have the Supreme Person as their cause. This is evident from Sruti and Smrti texts like the following: 'The Mahat resolves into Avyakta, Avyakta into Aksara, Aksara into Tamas, and Tamas becomes one with the Supreme Lord' (Su. U., 2); 'O sage, distinct from the form of Visnu, the Supreme Lord, the two forms, Prakrti and Purusa, arise' (V. P., 1.2.24); and 'What was described by Me as Prakrti in its dual form of the manifest and the unmanifest, and the Purusa do merge in the Supreme Self, and the Supreme Self is the support of all. He is the Supreme Lord named Visnu, exalted in the Vedas and Vedanta' (V. P., 6.4.38-39).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That all beings, understand, have these (two Natures) as their womb. And I am the Origin as well as the End of all the Kosmos'.footnote{Cp. with XIV-3. Bh: Gi: and Māṇḍ: Upᵒ II-4. This verse refers thus to the Principle of the Īṣvara, thus constituting the three-fold Constituents of the Kosmos, of which Achit (verse 4) and Chit (verse 5), are the material and spiritual substances, evolving from Īṣvara, their Identity or Viṣishtādvaita. Śrī Rāmānuja's Monism is very nearly the Monism of Spinoza, who would say:}
+</details>
 </details>
 
 </div>
@@ -118,6 +123,7 @@ therefore-
 चेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ६</summary>
 
 एतदिति। परापरे इति। क्षेत्रज्ञलक्षणा परा प्रकृतिः, क्षेत्रलक्षणा त्वपरेति विवेकः। इदम्प्रत्ययविषयः भूम्यादिः क्षेत्रम् , अहम्प्रत्ययविषयस्तु चिदात्मा क्षेत्रज्ञ इति विवेकः। न चाहङ्कारोऽप्यहम्प्रत्ययविषय इति वाच्यम् , ममाहङ्कार इति प्रतीत्या अहङ्कारस्य केवलाहम्प्रत्ययविषयत्वाभावात्। न च - ममात्मेति प्रतीत्या आत्माऽपि केवलाहम्प्रत्ययविषयो नेति - वाच्यम् , स्वरूपवाचित्वात् तत्रात्मशब्दस्य। न चाहम्प्रत्ययविषयत्वस्यापि सत्त्वादहङ्कारस्य पाक्षिकात्मत्वं स्यादिति वाच्यम् , अनात्मनः पाक्षिकात्मत्वस्या- सम्भवात् ; आत्मतादात्म्याध्यासप्रयुक्तत्वाच्च तदहम्प्रत्ययविषयत्वस्येति। 
@@ -165,6 +171,23 @@ therefore-
 [^२_३७२]: ‘न जायते म्रियते वा’ इति कठोपनिषदि श्रुतम्। 
 
 [[३७२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Know that all beings have their birth in these. So, I am the source and dissolution of the whole universe.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एतदिति । एतन्निरुक्तलक्षणं प्रकृतिद्वयं योनिः कारणं येषां तानि एतद्योनीनि भवन्ति जन्मना सत्तां भजन्तीति भूतानि ब्रह्मादिस्तम्बान्तानि जंगमानि स्थावराणि च वृत्तवर्तमानवर्तिष्यमाणानि जनिमन्ति सर्वाण्यपीत्युपधारय । अवधारयेत्यर्थः । ननु त्वत्प्रकृत्योरेव जगत्कारणत्वे ऽयतो वा इमानि भूतानिऽ इत्यादिश्रुतिप्रसिद्धं जगत्कारणत्वं तव कुत इत्याकाङ्क्षायां तत्कार्यं यज्जगज्जननं तन्मत्कार्यमेव भवति, मद्ध्याप्त्या खलु तयोर्जगज्जननशक्तिर्न तु केवलयोः, यथा जीवव्याप्त्या देहस्य पुण्यपापक्रियाकरणशक्तिर्न तु केवलस्य । तथात्वे तस्यैव स्वर्गादिभोगप्रसङ्गात्तत्तस्तदुपाधिकस्य जीवस्यैव तत्करणं यथा, तथैतद्द्वयोपाधिः कस्य ममैव सर्वज्ञस्य सर्वजगज्जनकत्वम् । यतः ऽसोऽकामयत बहु स्याम्ऽ इति ममैवं बहुभवनसंकल्पः श्रूयते । ततोऽहमेव सर्वजगत्कारणमित्याह—अहमिति । कृत्स्नस्य स्थूलस्य सूक्ष्मस्य कारणस्य च सर्वस्य जगतोऽहमेव प्रभवः प्रभवत्यस्मादिति प्रभवः उपादानम् । तथा प्रलयश्च उपसर्गवशात्प्रलीयते निष्पाद्यतेऽनेनेति प्रलयो निमित्तकारणं चोभयमप्यहमेवेत्यर्थः ।  
+केचिद्ब्रह्मणो व्यतिरिक्तं कारणं कल्पयित्वा जगतस्तत्कारणाधारत्वं श्रुतिविरुद्धं वर्णयन्ति तन्मतनिरासं कुर्वन् सर्वाधारोऽहमेवेत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एतदिति । एते क्षेत्रक्षेत्रज्ञरूपे प्रकृती योनी कारणभूते येषां तानि एतद्योनीनि । एवं प्रकृतिद्वयतश्चेतनाचेतनात्मकानि सर्वाणि भवन्तीति भूतानीत्युपधारय निश्चिन्विर्त्यर्थः । तत्रैका ऽनृतजडदुःखात्मिका स्थूलसूक्ष्मकारणदेहरूपेण परिणमते । मदंशत्वेन चेतनात्मिका ऽपरा प्रकृतिस्तु सर्वत्र भोक्तृत्वेन जडप्रकृतितत्कार्यमनुप्रविश्य तत्सर्वं धारयति । उभयोः प्रकृत्योः मत्तः संभूतत्वेन ते च मदीये प्रकृती । अतो ऽहमेव सप्रकृतिकस्य कृत्स्नस्य जगतः प्रकृत्यवच्छिन्नचैतन्यात् भवत्याविर्भवतीति प्रभवश्च, नित्यनैमित्तिकप्राकृतात्यन्तभेदेन चतुर्धा प्रलीयत इति प्रलयः तिरोभावश्च, तथा तयोराविर्भावतिरोभावयोः प्रकृतिद्वयद्वारा अहमेव परमकारणमित्यर्थः ।  
+प्रकृतिद्वयद्वारा अहमेव परमकारणमिति यदुक्तं तद्विचार्यम्; प्रकृतिद्वयस्य तावत् जगत्तद्धारणरूपत्वेन च कारणत्वसंभवात् स्वेतरवस्त्वन्तरशून्यत्वादीश्वरस्य जगत्कारणता कथमित्यपेक्षायामपरायाः प्रकृतेः अचेतनत्वेन जडत्वात् परायाश्चेतनत्वे ऽपि किंचिज्ज्ञत्वादेवं जडत्वकिंचिज्ज्ञत्वस्वरूपप्रकृतिद्वयस्य कार्यकारणताऽनुपपत्त्या स्वजद्दृष्ट्या स्वेतरवस्त्वन्तरशून्यसर्वज्ञेश्वरस्य स्वरूपेण कार्यकारणताऽभावे ऽपि स्वाजद्दृष्ट्या कार्यत्वं कारणत्वं चोपपद्यतेतरामित्याचष्टे—
 </details>
 </details>
 
@@ -215,6 +238,11 @@ therefore-
 महिमातिशयलाभायैवं व्याख्यातम्। एतेनयस्मान्मम प्रकृती योनी सर्वभूतानां
 ततोऽहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा शां. इति व्याख्यानमपहसितं भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Understand that all beings are of these sources. I am equally the origination and dissolution, the source and the end, of the whole world.
+</details>
 </details>
 
 </div>
@@ -224,12 +252,52 @@ therefore-
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥7.6 7.7॥ एतद्योनीनि इति। मत्तः इति। उपधारय अभ्यासाहितानुभवक्रमेण ( अभ्यासानुभव ) आत्मसमीपे कुरु। एवं च त्वमेवोपधारय यत् अहं वासुदेवो भूतः +++(S K वासुदेवीभूतः)+++ सर्वस्य प्रभवः प्रलयश्च। अहम् +++(N omit the sentence अहं प्रदर्शितम्)+++ इत्यनेन प्रकृतिपुरुषपुरुषोत्तमेभ्यो व्यतिरिक्तोऽपि ईश्वरः सर्वथा सर्वानुगतत्वेन स्थित इति साङ्ख्ययोगयोर्नास्ति भेदवादः इति प्रदर्शितम्। सूत्रे मणिगणा इव यथा तन्तुरनवध्रियमाणरूपोऽपि अन्तर्लीनतया स्थितः एवमहं सर्वत्र।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 7.6 See Comment under 7.7
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. १६०) सर्वभावानुगतसत्त्वादिगुणत्रयरूपा जडा या प्रकृतिः सा  
+इयमष्टधा अष्टाभिः प्रकारैर्भिन्ना विभागं प्राप्ता । के ते अष्टौ  
+प्रकाराः । भूमिरित्यादयः, तत्र भूम्यादिभिः पञ्चभिः  
+अप्ययक्रमनिर्दिष्टैः प्रकारैः कारणभूतानि सूक्ष्माणि निर्दिष्टानि  
+वेदितव्यानि, तैश्च कार्यभूतानि पृथिव्यादीनि पञ्च स्थूलभेदानि  
+एकैकापायपञ्चादिगुणानि संगृहीतानि, बुद्धिकर्मेन्द्रियवर्गश्च  
+दशसंख्यः, इति भूम्यादिभिः पञ्चभिः तत्त्वविंशतिराक्षिप्ता ।  
+मनश्च सर्वेन्द्रियनायकं, बुद्धिर्निश्चयात्मिका, अहङ्कारो देहादिषु  
+अनात्मभूतेषु आत्मप्रत्ययः, इति त्रिविधमन्तःकरणमिति  
+त्रयोविंशतिसंख्यः कार्यकारणवर्गः । तदनुगुणं च  
+त्रैगुण्यात्मकं प्रधानं कारणमिति तत्त्वचतुर्विंशतिरूपा  
+जडत्वेन अवभासमाना प्रकृतिः । इयं च  
+परावक्ष्यमाणजीवभूतप्रकृत्यपेक्षया स्थूला, यतोऽसौ जडा  
+वेद्यापरतन्त्राविन्श्वरा सती चेतनाद् वेदकात् स्वतन्त्रात् नित्याच्च  
+जीवतत्त्वात् अपकृष्टा, अत एवाह - इतः उक्तायाः प्रकृतेः पुनः अन्यां  
+विलक्षणां परां प्रकृष्टां जीवभूतां मायावशात्  
+अन्योन्यभिन्नत्वेन अवभासमानक्षेत्रज्ञत्वं प्राप्तां विद्धि जानीहि  
+। कीदृशीम् । यया कर्तृभूतया इदं यथोक्ततत्त्वव्रातमयं  
+जगद्धार्यते जीवलक्षणपरप्रकृतिनिबद्धा जगत्पदार्थसितिः । एवं  
+मायावभासितपरापरभेदेन जडचेतने द्वे प्रकृती ॥ ४ ॥ ५ ॥
+
+एतद्योनीनि भूतानि सर्वाणीत्युपधारय ।  
+अहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा ॥ ६ ॥
+
+एवं यथाप्रतिपादितस्वरूपे मदीये प्रकृती योनिः  
+उत्पत्तिकारणं येषां तादृंशि सर्वाणि भूतानि इत्युपधारय  
+निश्चयेन बुद्ध्यस्व । जीवभूता हि प्रकृतिश्चित्स्वरूपत्वाव्यभिचारात्  
+वस्तुतः
+
+प्. १६१) परमकारणात् परमात्मनो मत्तः परमेश्वरादभिन्नापि  
+मन्मायावशात् भेदमिव आपन्ना जडया प्रकृत्या अनादित्वेन  
+सम्बद्धा सती तामेव गुणात्मिकां प्रकृतिं महदादिभावेन  
+परिणतामात्मत्वेन अभिमन्यमाना सुखादिसाधनभावेन  
+चेतनाचेतननानाभावरूपं विषयमपेक्षते, - इत्यनादिः  
+प्रकृतिपुरुषसम्बन्धो जगतः कारणमिति एते प्रकृती सर्वभूतानां  
+योनिरित्युक्तम् । तथा च वक्ष्यति -
 </details>
 </details>
 
@@ -316,6 +384,16 @@ beings; सर्वाणि all; इति thus; उपधारय know; अ�
 also.Commentary These two Natures; the inferior and the superior; are the womb of all beings. As I am the source of these two Prakritis or Natures also; I am the cause of this universe. The whole universe originates from Me and dissolves in Me.In the Brahma Sutras (chapter 1;
 section 1; aphorism 2) it is said; Janmadyasya yatah meaning that Brahman is that omniscient and omnipotent cause from which proceed the origin; subsistence and dissolution of this world.Just as the mind is the material cause and also the seer (Drashta) for the objects seen in a dream; so also Isvara is the material cause of this world
 (UpadanaKarana) and also the seer (Drashta). He is also the efficient or the instrumental cause (NimittaKarana). (Cf.XIV.3)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Know that all beings have these two for their origin; I am the origin of the entire universe as also its destroyer.
+</details>
+
+<details><summary>Telang</summary>
+
+Know that all things have these (for their) source. I am the producer and the destroyer of the whole universe.
 </details>
 </details>
 

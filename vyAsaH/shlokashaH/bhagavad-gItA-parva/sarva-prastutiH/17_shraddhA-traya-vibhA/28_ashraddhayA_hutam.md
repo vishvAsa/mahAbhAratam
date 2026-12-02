@@ -42,6 +42,11 @@ title = "28 अश्रद्धया हुतम्"
 
 17.28 Offerings etc., when performed without faith, are Asat (i.e., unreal, bereft of efficiency), although they might be what has been enjoined by the Sastras. Why so; Because it is naught here or hereafter; it will not lead to release nor to any desirable result in Samsara.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'What without faith is given, what Tapas done, and what is done, (Yajna) is called A-SAT, Pārtha! which is neither for here nor for hereafter.'
+</details>
 </details>
 
 </div>
@@ -169,6 +174,7 @@ being endowed with such disciplines as hearing and and thinking
 कृत इति सिद्धम्।
 </details>
 
+
 <details><summary>मूलम् - २८</summary>
 
 तत्र च एवं सति सर्वत्र यज्ञादिकर्मसु सर्वं साद्गुण्यं सात्त्विकत्वं च। श्रद्धया ॐ तत् सदिति निर्देशे कृते सति हि कर्मणः साद्गुण्यादिसम्प्राप्तिः। 
@@ -180,6 +186,30 @@ being endowed with such disciplines as hearing and and thinking
 श्रीहयग्रीवार्पणमस्तु 
 
 [[८४०]] [[८४१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whatever is sacrificed, given, or done, and whatever austerity is practised, without faith, it is called 'asat,' O Pârtha; it is naught here or hereafter.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच यज्ञ इति । यज्ञे श्रौतादौ तपसि शारीरादौ दाने च कन्यादानादौ या स्थितिरवस्थानं सा च विद्वद्भिः सदित्युच्यते । यज्ञादीनामश्रद्धादिदोषोपपत्तौ साधुत्वसिद्धये सच्छब्दः प्रयुज्यत इत्यर्थः । तदर्थीयं । अत्र तच्छब्देन लोकशास्त्रप्रसिद्धः परमेश्वरो गृह्यते । तदर्थीयं परमेश्वरार्थकं कर्म च सदित्येवाभिधीयते । अश्रद्धादिदोषप्राप्तौ यज्ञादीनां साङ्गुण्याय ॐ तत्सदिति ब्रह्मणो नामत्रयं प्रयुज्यत इत्युक्त्या सात्त्विक्या श्रद्धयैव मुमुक्षुभिर्यज्ञदानादिकर्म नियमेन कर्तव्यमिति पर्यवसितं नान्यथेत्यर्थः ।  
+श्रद्धाविधुरस्य कर्मणो निष्फलत्वमाह—
+
+इति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे त्रिगुणविभागयोगो नाम सप्तदशोऽध्यायः ।  
+अश्रद्धयेति । अश्रद्धया श्रौते स्मार्ते च कर्मणि यदग्नौ हुतं यदन्नादिकादिकं ब्राह्मणेभ्यो दत्तं, यच्छारीरादिलक्षणं तपस्तप्तं, यदन्यत् स्तोत्रमन्त्रजपादिकं कर्म कृतं भवति तत्सर्वमसन्रिष्फलमेव भवति । तदेव विस्पष्टयति—नचेति । शरीरादिवहुप्रयासेन कृतं भक्तिश्रद्धाविधुरं यत्सर्वं कर्म प्रेत्य परलोकसुखाय न भवति नो इह ऐहिकसुखाय च न भवति श्रद्धावैधुर्यान्मन्त्रादिलोपाच्च तत्कर्म देवा अपि नानुमन्यन्ते नैव च शिष्टा अप्यतः श्रद्धाशून्यं कर्म निष्फलमेवेत्यर्थः । ननु ‘अश्रद्धया देयम्’ इति विधिवलादश्रद्धया कृतमपि कर्म दानादि फलवदेव स्यादिति चेत्सत्यम् । यद्यप्यश्रद्धया देयमिति श्रूयते, तथापि ‘केवलाघो भवति केवलादी’ इति केवलादिनो महापापिष्टतमत्वप्राप्तौ तन्निवृत्तये त्वश्रद्धया देयमिति दयया श्रुत्योच्यते नतु विधीयते ‘यतिश्च ब्रह्मचारी च विद्यार्थी गुरुपोषकः । अध्वगः क्षीणवृत्तिश्च’ इत्यादिषु भिक्षुकेष्वन्येषु वा दोषवत्सु सत्सु न तेषु श्रोत्रियस्य श्रद्धा जायते गृहस्थैकशरणानां तेषां गत्यन्तराभावादश्रद्धयापि च दातव्यमेवेत्युच्यते । ‘अश्रद्धया देयं ह्रिया देयम्’ इति, ‘यथा मातरमाश्रित्य सर्वे जीवन्ति जन्तवः । वर्तन्ते गृहिणं तद्वदाश्रित्येतर आश्रमाः’ इति न्यायेन सर्वाश्रमिणां गृहस्थैकशरणत्वात् ‘दानमेव गृहस्थस्य’ इति गृहिणो दानैकप्रधानत्वस्मरणाच्च यथाकथंचिदार्थेभ्योऽश्रद्धया वा ह्रिया वा भिया वाऽवश्यं दातव्यमिति दानस्यावश्यकरणीयत्वं सूच्यते ‘अश्रद्धया देयम्’इत्यादिना । ततो नायं विधिः । अन्यथा ‘श्रद्धया देयं’ ‘श्रद्धयाग्निः समिध्यते श्रद्धया हूयते हविः’ ‘श्रद्धां कामस्य मातरम्’ इति सर्वस्यापि कर्मणः श्रद्धाप्रधानत्वविधिवैयर्थ्यप्रसङ्गात् । तस्माच्छ्रौतं स्मार्तं च कर्म सर्वं श्रद्धयैव कर्तव्यमिति सिद्धम् ।  
+इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमदानन्दात्मसरस्वतीशिष्यश्रीशंकरानन्दसरस्वतीकृतौ गीतातात्पर्यबोधिन्यां सप्तदशोऽध्यायः ।  
+ॐ सात्त्विक्या श्रद्धया समन्वितस्य सात्त्विकैर्यज्ञतपोदानादिभिः परिशुद्धात्मन एव ब्राह्मणादेर्ज्ञानाधिकार इति सूचयितुं श्रद्धया यज्ञतपोदानादीनां हेयत्वोपादेयत्वविज्ञानाय तेषां सात्त्विकत्वादिभेदं च विभज्य सम्यग् दर्शयित्वाधुना त्यागसंन्यासशब्दयोरेकार्थत्वं काम्यनिषिद्धयोरेव त्याज्यत्वं नित्यानां तु यज्ञदानादीनां नियमेन कर्तव्यत्वं त्यागस्य सात्त्विकत्वादिभेदं नैष्कर्म्यसिद्धिलक्षणज्ञानस्य कर्मणश्च कर्तुश्च बुद्धेर्धृतेश्च सुखस्य च सात्त्विकत्वं राजसत्वं तामसत्वं च ब्राह्मणादीनां कर्माणि च तैः प्रसन्नान्तःकरणस्य ज्ञानं तद्गतो यतेर्ज्ञाननिष्ठां च परमात्मस्वरूपवेदनप्रकारं ब्रह्मप्राप्तिं चैवमादिकं सर्वस्य गीताशास्त्रस्य सर्वोपनिषदां चार्थं सर्वं संगृह्यैकत्र प्रतिपादयितुमष्टादशाध्याय आरभ्यते । तत्रादौ ऽमयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसाऽ इति ऽये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराःऽ इति, ऽसंन्यासयोगयुक्तात्माऽ इति च, ऽत्यक्त्वा कर्मफलासङ्गंऽ इति, ऽसर्वकर्मफलत्यागम्ऽ इति च तत्र तत्र कर्मसंन्यासकर्मफलत्यागौ प्रतिपादितौ, कर्मफलत्यागेन कर्मानुष्ठानं कर्मसंन्यासं चोक्तं स्मृत्वा एकस्मिन्नेवाश्रमे तयोरनुष्ठानानुपपत्तिं मन्यमानस्तदनुष्ठानप्रकारं ज्ञातुमिच्छुरर्जुन उवाच —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इति श्रीमद्भगवद्गीतासु० श्रद्धात्रयविभागयोगो नाम सप्तदशो ऽध्यायः ।  
+अश्रद्धयेति । अश्रद्धया ऽग्नौ हुतं ब्राह्मणेभ्यो दत्तं कृच्छ्रचान्द्रायणादि तपस्तप्तं स्तुतिनमस्कारादिकं यत्किंचित्कर्म कृतं च यत् हे पार्थ ! तत्सर्वमसदित्युच्यते मत्प्राप्तावहेतुत्वात् । न च तद्बहुलायासकृतमपि प्रेत्य मृत्वा ऽपि परमार्थफलाय कल्पते विगुणत्वात् । नो इहास्मिन् लोके ऽपि शर्म प्रयच्छति अयशस्करत्वात् । तद्विपरीतानां शास्त्रार्थज्ञानाभावे ऽपि श्रद्धावतां राजसतामसाहारादित्यागेन सात्त्विकाहारादिसेवया सत्त्वप्रधानानां ज्ञानद्वारा विदेहकैवल्यं सिध्यतीति भावः । इतिशब्दः अध्यायपरिसमाप्त्यर्थः ।  
+इति श्रीमद्भगवद्गीताऽर्थप्रकाशिकायां सप्तदशो ऽध्यायः ॥ सर्ववेदान्तसिद्धान्तगीताशास्त्रार्थनिर्णयम् । पार्थायाष्टादशेनाह संक्षेपात्परमेश्वरः ॥  
+सर्ववेदान्तानां सिद्धान्तो गीताशास्त्रकृत्स्नार्थस्य चास्मिन्नध्याये संग्रहेण वक्तव्य इत्यष्टादशो ऽध्याय आरभ्यते । पूर्वोक्तार्थानामत्रावगम्यमानत्वात् अर्जुनस्तु ऽसर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशीऽ ऽनवद्वारे पुरे देहे नैव कुर्वन्न कारयन्ऽ ऽयस्त्वात्मरतिरेव स्यात्ऽ ऽतस्य कार्यं न विद्यतेऽ ऽसंन्यासयोगयुक्तात्माऽ इत्यादिना कायिकवाचिकमानसकर्मणां संन्यासो वर्णितः । तथा च ऽत्यक्त्वा कर्मफलासङ्गं नित्यतृप्तो निराश्रयःऽ ऽसर्वकर्मफलत्यागं ततः कुरु यतात्मवान्ऽ इत्यादिना कर्मफलमात्रत्यागतः कर्मानुष्ठानमुक्तम् । न हि मिथो विरुद्धं सर्वज्ञो भगवानुपदिशेत् । अतः कर्मसंन्यासकर्मफलत्यागयोरविरोधं बुभुत्सुरर्जुन उवाच—
 </details>
 </details>
 
@@ -202,6 +232,11 @@ being endowed with such disciplines as hearing and and thinking
 फलोद्देशरहितत्वात्तदर्थं ब्रह्मविषयम्। एवं तच्छब्दानां ब्रह्मशब्दानाम्।
 यज्ञादिषु सन्निधेरवगततद्रूपत्वात् तत्प्रतिमात्वात् तस्योक्तप्रकारेण
 यज्ञादीनामनुष्ठातुः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Whatsoever is offered into the fire, given in charity, or practised as austerity, or performed, (though strictly in accordance with the rules of Sastra), but without faith (in the Lord), it is called Asat, O Partha; it is in vain (in the world hereafter); and it is in vain even here.
 </details>
 </details>
 
@@ -302,6 +337,16 @@ austerity; तप्तम् is practised; कृतम् performed; च and; 
 असत् Asat; इति thus; उच्यते is called; पार्थ O Partha; न not; च and; तत्
 that; प्रेत्य hereafter (after death); न not; इह here.Commentary Asat That which changes form and has no permanent existence. It does not mean nonexistence as such.Acts of sacrifice; austerity and gift that are performed without faith; under pressure; or to prevent some sort of trouble or to gratify a craving; are Asat in their nature. They yield no permanent benefit or fruit to anybody.Any sacrifice; austerity or gift done without dedicating it to the Lord will be of no avail to the doer in this earthly life here or in the life beyond hereafter. It would be as useless as showers of rain falling on rocky ground or pouring oblations of ghee (clarified butter) on cold ashes. If you have no faith you will become egoistic and obstinate. Your heart will become hard. If you perform even hundreds of sacrifices without faith; without the spirit of selfsurrender to the Lord; even if you distribute the wealth of the whole world in charity without faith in and devotion to the Lord;
 all these would be worthless and useless. The sages will not appreciate such sacrifices or gifts. Energy; money and time are simply wasted.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the seventeenth discourse entitledThe Yoga of the Division of the Threefold Faith. ,
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Offering oblations, making gifts, austerities practised, or anything else done—without faith, are called 'Asat' O Pārtha; they fructify neither hereafter nor here.
+</details>
+
+<details><summary>Telang</summary>
+
+Whatever oblation is offered, whatever is given, whatever penance is performed, and whatever is done, without faith, that, O son of Prithâ! is called 'Asat,' and that is nought, both after death and here.
 </details>
 </details>
 

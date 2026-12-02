@@ -29,6 +29,11 @@ title_full = "065 राजा शशबिन्दुका चरित्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'King Sasavindu, O Srinjaya, we hear, fell a prey to death. Of great beauty and of prowess incapable of being baffled, he performed diverse sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शशबिन्दुं च राजानं मृतं सृञ्जय शुश्रुम।  
@@ -61,6 +66,11 @@ _नारदजी कहते हैं—_ सृंजय! मेरे स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That high-souled monarch had one hundred thousand wives. From each of those wives were born a thousand sons. All those princes were endued with great prowess. They performed millions of sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य भार्यासहस्राणां शतमासीन्महात्मनः ।  
@@ -80,6 +90,11 @@ _नारदजी कहते हैं—_ सृंजय! मेरे स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accomplished in the Vedas, those kings performed many foremost of sacrifices. All of them were cased (on occasions of battle) in golden coats of mail. And all of them were excellent bowmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +121,11 @@ _नारदजी कहते हैं—_ सृंजय! मेरे स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All these princes born of Sasavindu performed Horse-sacrifices. Their father, O best of monarchs, in the Horse-sacrifices he had performed, gave away, (as sacrificial presents), all those sons unto the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +173,11 @@ _नारदजी कहते हैं—_ सृंजय! मेरे स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behind each of those princes were hundreds upon hundreds of cars and elephants and fair maidens decked in ornaments of gold. With each maiden were a hundred elephants; with each elephant, a hundred cars; with each car a hundred steeds, adorned with garlands of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजपुत्रं तदा कन्यास्तपनीयस्वलंकृताः ।  
@@ -172,6 +197,11 @@ _नारदजी कहते हैं—_ सृंजय! मेरे स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With each of those steeds were a thousand kine; and with each cow were fifty goats.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +223,11 @@ _नारदजी कहते हैं—_ सृंजय! मेरे स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The highly blessed Sasavindu gave away unto the Brahmanas, in the great Horse-sacrifice of his such unlimited wealth. The king caused as many sacrificial stakes of gold to be made for that great Horse-sacrifice of his as is the number, double of sacrificial stakes of wood in other sacrifices of the kind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् धनमपर्याप्तमश्वमेधे महामखे ।  
@@ -213,6 +248,11 @@ _नारदजी कहते हैं—_ सृंजय! मेरे स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There were mountains of food and drink of the height of about two miles each. Upon the completion of' his Horse-sacrifice, thirteen such mountains of food and drink remained (untouched).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वार्क्षाश्च यूपा यावन्त अश्वमेधे महामखे।  
@@ -232,6 +272,11 @@ _नारदजी कहते हैं—_ सृंजय! मेरे स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His kingdom abounded in people that were contented and well-fed. And it was free from all inroads of evil and the people were perfectly happy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +302,11 @@ _नारदजी कहते हैं—_ सृंजय! मेरे स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having ruled for many long years, Sasavindu, at last, ascended to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +334,11 @@ _नारदजी कहते हैं—_ सृंजय! मेरे स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he died, O Srinjaya, who was superior to thee in respect of the four cardinal virtues and who superior to thee was, therefore, much more superior to thy son, thou shouldst not, saying, 'Oh, Swaitya, Oh Swaitya', grieve for the latter who performed no sacrifice and made no sacrificial present.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

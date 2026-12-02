@@ -29,6 +29,11 @@ title_full = "086 धृतराष्ट्रका भगवान् श्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'O Vidura, Janardana hath set out from Upaplavya. He is now staying at Vrikasthala and will come here tomorrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपप्लव्यादिह क्षत्तरुपायातो जनार्दनः ।  
@@ -53,6 +58,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Janardana is the leader of the Ahukas, the foremost person amongst all the members of the Sattwata race, is high-souled, and endued with great energy and great might.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +90,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, Madhava is the guardian and protector of the Prosperous kingdom of Vrishnis and is the illustrious Great-Grandsire of even the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्फीतस्य वृष्णिराष्ट्रस्य भर्ता गोप्ता च माधवः।  
@@ -105,6 +120,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Vrishnis adore the wisdom of the intelligent Krishna, even as the Adityas, the Vasus, and the Rudras adore the wisdom of Vrihaspati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृष्ण्यन्धकाः सुमनसो यस्य प्रज्ञामुपासते।  
@@ -125,6 +145,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O virtuous one, I will in thy presence, offer worship unto that illustrious scion of Dasarha's race. Listen to me about that worship. I will give him sixteen cars made of gold, each drawn by four excellent and well-adorned steeds of uniform colour and of the Vahlika breed. O Kaurava, I will give him eight elephants with temporal juice always trickling down and tusks as large as poles of ploughs, capable of smiting hostile ranks, and each having eight human attendants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै पूजां प्रयोक्ष्यामि दाशार्हाय महात्मने।  
@@ -144,6 +169,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will give him a century of handsome maid-servants of the complexion of gold, all virgins, and man-servants I will give him as, many.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +220,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will give him eighteen thousand woolen blankets soft to the touch, all presented to us by the hill-men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दासीनामप्रजातानां शुभानां रुक्मवर्चसाम् ।  
@@ -230,6 +265,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will also give him a thousand deer-skins brought from China and other things of the kind that may be worthy of Kesava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजिनानां सहस्राणि चीनदेशोद्भवानि च।  
@@ -250,6 +290,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will also give him this serene gem of the purest rays that shines day and night, for Kesava alone deserves it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवा रात्रौ च भात्येष सुतेजा विमलो मणिः।  
@@ -269,6 +314,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This car of mine drawn by mules that makes a round of full fourteen Yojanas a day, I will also give him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +360,13 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will place before him every-day-provisions eight times greater than what is necessary for the animals and attendants that form his train. Mounted on their cars, having their person well-adorned, all my sons and grandsons, save Duryodhana, will go out to receive him. And thousands of graceful and well-decked dancing girls will go out on foot to receive the illustrious Kesava. And the beautiful girls that will go out of the town for receiving Janardana will go out unveiled. Let all the citizens with their wives and children behold the illustrious slayer of Madhu wit h as much respect and devotion as they show when casting their eyes on the morning sun. Let the canopy all round, at my command, be crowded with pendants and banners, and let the road, by which Kesava will come, be well-watered and its dusts removed. Let Dussasana's abode, which is better than Duryodhana's, be cleansed and well-adorned without delay. That mansion consisting of many beautiful buildings, is pleasant and delightful, and abounds with the wealth of all seasons. It is in that abode that all my wealth, as also Duryodhana's, are deposited. Let all that scion of the Vrishni race deserves be given unto him.'"
+
+"Vidura said, 'O monarch, O best of men, thou art respected by three worlds. Thou, O Bharata, art loved and regarded by every body. Venerable in year as thou art, what thou wilt say at this age cap never be against the dictates of the scriptures or the conclusions of well-directed reason, for thy mind is ever calm. Thy subjects, O king, are well-assured that, like characters on stone, light in the sun, and billows in the ocean, virtue resideth in thee permanently. O monarch, every one is honoured and made happy in consequence of thy numerous virtues. Strive, therefore, with thy friends and kinsmen to retain those virtues of thine. Oh, adopt sincerity of behaviour. Do not from folly, cause a wholesale destruction of thy sons, grandsons, friends, kinsmen, and all that are dear to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम पुत्राश्च पौत्राश्च सर्वे दुर्योधनादृते।  
@@ -329,6 +386,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is much, O king, that thou wishes to give unto Kesava as thy guest. Know, however, that Kesava deserves all this and much more, aye, the whole earth itself. I truly swear by my own soul that thou dost not wish to give all this unto Krishna either from motives of virtue or for the object of doing what is agreeable to him. O giver of great wealth, all this betrays only deception, falsehood, and insincerity. By the external acts, O king, I know thy secret purpose. The five Pandavas, O king, desire only five villages. Thou, however, dost not wish to give them even that. Thou art, therefore, unwilling to make peace. Thou seekest to make the mighty-armed hero of Vrishni's race thy own by means of thy wealth; in foot, by this means, thou seekest to separate Kesava from the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +412,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I tell thee, however, that thou art unable, by wealth, or attention, or worship, to separate Krishna from Dhananjaya. I know magnanimity of Krishna; I know firm devotion of Arjuna towards him, I know that Dhananjaya, who is Kesava's life, is incapable of being given up by the latter. Save only a vessel of water, save only the washing of his feet, save only the (usual) enquiries after the welfare (of those he will see), Janardana will not accept any other hospitality or set his eyes on any other thing. Offer him, however, O king, that hospitality which is the most agreeable to that illustrious one deserving of every respect, for there is no respect that may not be offered to Janardana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नगरादपि याः काश्चिद् गमिष्यन्ति जनार्दनम्।  
@@ -369,6 +436,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Give unto Kesava, O king, that object in expectation of which, from desire of benefiting both parties, he cometh to the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +481,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kesava desires peace to be established between thee and Duryodhana on one side and the Pandavas on the other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +531,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Follow his counsels, O, monarch. Thou art their father, O king, and the Pandavas are thy sons. Thou art old, and they are children to thee in years, behave as father towards them, that are disposed to pay thee filial regard."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

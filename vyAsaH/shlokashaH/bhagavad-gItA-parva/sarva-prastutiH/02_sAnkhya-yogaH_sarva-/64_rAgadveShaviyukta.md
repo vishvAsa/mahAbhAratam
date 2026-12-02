@@ -40,6 +40,11 @@ title = "64 रागद्वेषवियुक्तैस्तु"
 
 2.64 Having focussed, in the way already described, the mind on Me - the Lord of all and the auspicious object of meditation, he who goes through, i.e., considers with contempt the sense-objects, with senses under control and free from hate and attraction by reason of all impurities of mind being burnt out - such a person has a disciplined self, i.e., disciplined mind. He attains serenity. The meaning is that his mind will be free of impurities.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'With senses bereft of longings and loathings, and kept under control, the man who despises delights, and whose mind is in his bidding, obtains pellucidnessfootnote{Prasāda is 'the serene and blessed mood' of the poet. Serene contentment or benignant tranquillity.} of mind.'
+</details>
 </details>
 
 </div>
@@ -150,6 +155,7 @@ This is being answered:
 प्रश्नस्योत्तरमुक्तं भवति।
 </details>
 
+
 <details><summary>रामरायः - ६४</summary>
 
 रागेति। रागद्वेषवियुक्तैरिन्द्रियैर्विषयांश्चरन् विधेयात्मा तु प्रसादमधिगच्छति। तत्पुरःसरेति। तौ रागद्वेषौ पुरःसरौ यस्याः सा तत्पुरःसरा, रागद्वेषप्रयुक्तेत्यर्थः। प्रवृत्तिरिति। विषयेष्विति शेषः। स्वाभाविकी स्वभावादागता - स्वभावसिद्धेति यावत्। चरन्निति। ‘चर गतिभक्षणयो’रिति धातुः। तत्र ‘ये गत्यर्थास्ते ज्ञानार्थाः’ इति न्यायात् चरतेर्ज्ञानार्थत्वमित्यभिप्रेत्याह— उपलभमान इति। अनुभवन्नित्यर्थः।इच्छातो विधेय इति। स्वेच्छाधीन इत्यर्थः। स्वाधीन इति यावत्। स्वास्र्ह्यमिति। मनःक्षोभाभावमित्यर्थः। 
@@ -157,6 +163,29 @@ This is being answered:
 अत्र चरन्नित्यस्य तिरस्कृत्य वर्तमान इति रामानुजेनोक्तम् ; तत्तुच्छम् ; चरतेस्तादृशार्थालाभात्। चरतिरत्र आक्रमणरूप- गतिपरः, भक्षणार्थः संहारपरो वा, तेन तिरस्कारार्थलाभ इति वेदान्तदेशिकः; तत्तुच्छम् ; गमनाक्रमणयोर्भेदात्। प्राप्त्याक्रमणयोस्तु भवति कथञ्चिदभेदः, तथापि नाक्रमणात् तिरस्कारलाभः। तथा भक्षणसंहारयोरपि भेद एव, भक्षणस्याहिंसात्मकत्वात् , संहारस्य च हिंसात्मकत्वात्। व्याघ्रः पुरुषं भक्षयतीत्यादौ कथञ्चिद्भक्षणस्य हिंसात्मकत्वेऽपि न तिरस्काररूपत्वं भक्षणस्य। भक्षणं ह्यनुभवः, तिरस्कारस्तु तत्रानादरः। स ह्यननुभवे पर्यवस्यति, अन्नं तिरस्कृत्य भक्ष्यान् भक्षयतीत्यादिप्रसिद्धेः। तस्माच्चरतेः तिरस्कारार्थकत्व- मप्रमाणम् ॥६४॥
 
 [[१३१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He attains peace, who, self-controlled, approaches objects with senses devoid of love and hatred and brought under his own control.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+रागेति । रागद्वेषयोर्बीजं विषयेष्विष्टत्वानिष्टत्वबुद्धिरेव दोषदर्शनेन तस्यां परित्यक्तायामिन्द्रियाणि रागद्वेषवियुक्तानि भवन्ति तैः रागद्वेषवियुक्तैः । विषयेष्वसत्त्वतुच्छत्वबन्धकत्वबुद्ध्या रागद्वेषाभ्यां वियोजितैरित्यर्थः । तत एवात्मवश्यैरात्मनः स्वस्य वश्यैः संकोचव्याकोचयोर्वशवर्तिभिः प्रसन्नैरिन्द्रियैस्तु विषयान्नरसादीननिषिद्धान् । तत्रापि प्राणत्राणमात्रपर्याप्तान् चरन् भुञ्जानो ब्रह्मविद्यतिर्विधेयात्मा विधेयः इन्द्रियशुद्ध्या समाधिना च निर्मुक्तरागादिदोषतया शुद्धत्वेन स्वाधीन आत्मा मनो यस्य स विधेयात्मा सन् । प्रसादं चित्तस्य स्वास्थ्यमत्यन्तनिर्मलतां गच्छति । ऽआहारशुद्धौ सत्त्वशुद्धिः सत्त्वशुद्धौ ध्रुवा स्मृतिःऽ इति श्रवणादिन्द्रियशुद्ध्या चित्तशुद्धिः सिध्यतीत्यर्थः ।  
+नित्यं समाधिनिष्ठया चेन्द्रियाणां मनसश्च शुद्धिलक्षणं प्रसादं संपादितवतो विदुषस्तत्सिद्धेः फलमाह—
+
+प्रसाद इति । इन्द्रियशुद्धिसिद्धेः प्रसादे प्राप्ते सति अस्य विदुषः सर्वदुःखानाम् । अत्र दुःखशब्देन तद्धेतवो विक्षेपा लक्ष्यन्ते । तेषां सर्वेषां विक्षेपाणां हानिर्निःशेषनिवृत्तिरुपजायते । तत एव आशु शीघ्रमेव प्रसन्नचेतसो निर्मलात्मनस्तस्य बुद्धिः सर्वत्र ब्रह्मदर्शिनी प्रज्ञा पर्यवतिष्ठते । प्रतिष्ठिता भवतीत्यर्थः ।  
+नित्यानित्यविवेकवैराग्याभ्यां तीव्रमुमुक्षुतया च सर्वं संन्यस्य मुमुक्षवो ये यतयः श्रवणं कुर्वन्ति तेषां मुक्तिः सम्यग्ज्ञानेन विना न सिध्यति, सम्यग्ज्ञानं च समाधिं विना, समाधिश्चेन्द्रियनिग्रहं विना, इन्द्रियनिग्रहोऽपि निःशेषरागादित्यागं विना न सिध्यतीति । यततो ह्यपि कौन्तेय इत्यादिना रागद्वेषपरित्यागमिन्द्रियनिग्रहं समाध्यनुष्ठानं च प्रतिपाद्य ध्यायतो विषयान्पुंस इति ज्ञानिनोऽपि बहिर्मुखस्य ज्ञाननाशाद्यनर्थनिपातं प्रतिपाद्येदानीं बहुधा श्रुतश्रावितवेदान्तस्य पठनपाठनमात्रेण आत्मानं कृतार्थं मन्यमानस्य मुमुक्षोरालस्येन दुर्बुद्ध्या च ध्यानादावप्रवृत्तस्य समाधिरवश्यं कर्तव्य इति सूचयितुं तदकर्तुरनर्थमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+रागद्वेषेति । इष्टविषये स्पृहा रागश्च तद्विपरीतविषये द्वेषश्च रागद्वेषौ ; ताभ्यां वियुक्तैः पृथग्भूतैः, अत एव आत्मनो मनसो दासषद्वश्यैश्चक्षुरादिभिरिन्द्रियैः शरीरस्थितिमात्रप्रयोजनान्यथाऽनुपपत्त्या ऽवर्जनीयानन्नपानादीन्विषयांश्चरन्नश्नन्सन् विधेयो वशीकृत आत्मा ऽन्तःकरणं यस्य सो ऽयं विधेयात्मा योगी प्रसादं चित्तस्वास्थ्यमधिगच्छति । ब्रह्मणि स्थिरचित्तो भवतीत्यर्थः ।  
+एवं मनःप्रसादे किं स्यादिति तत्राह-
+
+प्रसाद इति । अस्य श्रवणाद्यनुष्ठानवतो यतेः मनःप्रसादे स्थैर्ये सति तद्विपर्यये सत्यनिवार्याणामाध्यात्मिकादिसर्वदुःखानां हानिर्नाश उपजायते । एवं निःशेषमाध्यात्मिकदुःखनाशे किं स्यादिति तत्राह—बुद्धिः पर्यवतिष्ठत इति । हि यस्मात् कामसंकल्पादिवृत्तिसहस्राकुण्ठितत्वेन प्रसन्नं प्रत्यक्परचिदैक्यभावापन्नं चेतो यस्य तस्य प्रसन्नचेतसो यतेः, आशु शीघ्रं बुद्धिः विजातीयप्रत्ययतिरस्कारपूर्वकं ब्रह्मैवाहमहमेव ब्रह्मेति सजातीयप्रत्ययप्रवाहफलीभूताखण्डाकारचरमवृत्तिः प्रत्यक्परविभागासहसत्तासामान्यब्रह्मणि उपाधिविनिर्मुक्तं घटाकाशमिव परि समन्तादवतिष्ठते । स्वभावकबलितस्वाविद्यातत्कार्यजालविदेहकैवल्यरूपेणावतिष्ठत इत्यर्थः ।  
+यतो रागद्वेषवियुक्तैरिन्द्रियैः देहस्थितिमात्रप्रयोजनयदच्छाप्राप्तान्नपानादिभोगानसङ्गतया ऽश्नतः प्रसन्नचेतसो यतेः कृतकृत्यता प्रतिपादिता खलु ; अतः कृतकृत्यताहेतवे मुमुक्षुभिरवश्यमप्रमादेनेन्द्रियद्वयनिग्रहः कर्तव्य इति व्यतिरेकमुखेण कथयति—
 </details>
 </details>
 
@@ -197,6 +226,11 @@ This is being answered:
 नामात्मधर्म इति प्रतीयते तन्निवृत्त्यर्थमाह **प्रसाद**मिति।
 प्रसन्नचेतस इति वक्ष्यमाणत्वादिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But he who with the senses free of Like and Dislike and obedient to self (him) experiences their objects, finds an obedient mind and attains serenity (of mind).
+</details>
 </details>
 
 </div>
@@ -212,6 +246,12 @@ This is being answered:
 <details><summary>शङ्करनारायणः</summary>
 
 2.64 See Comment under 2.68
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+रागद्वेषविमुक्तैस्तु विषयानिन्द्रियैश्चरन् ।  
+आत्मवश्यैर्विधेयात्मा प्रसादमधिगच्छति ॥ ६६ ॥
 </details>
 </details>
 
@@ -296,6 +336,16 @@ attains serenity \[of disposition\].
 विषयान् objects; इन्द्रियैः with senses; चरन् moving (amongst);
 आत्मवश्यैः selfrestrained; विधेयात्मा the selfcontrolled; प्रसादम् to peace; अधिगच्छति attains.Commentary The mind and the senses are naturally endowed with the two currents of attraction and repulsion.
 Therefore; the mind and the senses like certain objects and dislike certain other objects. But the disciplined man moves among senseobjects with the mind and the senses free from attraction and repulsion and mastered by the Self; attains to the peace of the Eternal. The senses and the mind obey his will; as the disciplined self has a very strong will. The disciplined self takes only those objects which are ite necessary for the maintenance of the body without any love or hatred. He never takes those objects which are forbidden by the scriptures.In this verse Lord Krishna gives the answer to Arjunas fourth estion; How does a sage of steady wisdom move about (Cf.III.7.19;25XVIII.9).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But that person of controlled self who moves about amidst sense-objects with the senses governed by the self and free from attachment and aversion,—he attains serenity.
+</details>
+
+<details><summary>Telang</summary>
+
+But the self-restrained man who moves among objects with senses under the control of his own self, and free from affection and aversion, obtains tranquillity.
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "053 च्यवन मुनिके द्वारा रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'After the Rishi had disappeared, what did the king do and what also did highly-blessed spouse do? Tell me this, O grandsire!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नन्तर्हिते विप्रे राजा किमकरोत् तदा।  
@@ -59,6 +64,11 @@ _युधिष्ठिरने पूछा—_ पितामह! च्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Having lost sight of the Rishi, the king, overwhelmed with shame, toil-worn and losing his senses, returned to his palace, accompanied by his queen. Entering his mansion in a cheerless mood, he spoke not a word with any one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदृष्ट्वा स महीपालस्तमृषिं सह भार्यया।  
@@ -78,6 +88,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He thought only of that conduct of Chyavana. With a despairing heart he then proceeded to his chamber. There he saw the son of Bhrigu stretched as before on his bed. Beholding the Rishi there, they wondered much. Indeed, they began to reflect upon that very strange incident. The sight of the Rishi dispelled their fatigue. Taking their seats once more by his side, they again set themselves to gently press his feet as before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +134,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile, the great ascetic continued to sleep soundly as before. Only, he now lay on another side. Endued with great energy, he thus passed another period measured by one and twenty day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्मितौ तमृषिं दृष्ट्वा तदाश्चर्यं विचिन्त्य च।  
@@ -138,6 +158,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Agitated by their fears, the royal couple showed no change in their attitude or sentiment towards the Rishi. Awaking then from his slumber, the ascetic addressed the king and the queen, saying, 'Do ye rub my body with oil. I wish to have a bath.' Famishing and toil-worn though they were they readily assented, and soon approached the Rishi with a costly oil that had been prepared by boiling it a hundred times.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +204,13 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While the Rishi was seated at his ease, the king and the queen, restraining speech, continued to rub him.
+
+Endued with high ascetic merit the son of Bhrigu did not once utter the word 'Sufficient.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिबुद्धस्तु स मुनिस्तौ प्रोवाच विशाम्पते।  
@@ -198,6 +230,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhrigu's son, however, saw that the royal couple were totally unmoved.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +276,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rising up suddenly, he entered the bathing chamber.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तौ निर्विकारौ तु लक्षयामास भार्गवः।  
@@ -261,6 +303,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The diverse article necessary for a bath and such as were fit for a king's use, were ready there. Without honouring, however, any of those articles by appropriating them to his use, the Rishi once more disappeared there and then by his Yoga-power, in the very sight of king Kusika (and his spouse). This, however, O chief of the Bharatas, failed to disturb the equanimity of the royal couple. The next time the puissant Rishi was seen seated, after a bath on the throne.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लृप्तमेव तु तत्रासीत् स्नानीयं पार्थिवोचितम्।  
@@ -282,6 +329,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, it was from that place that he then showed himself to the king and the queen, O delighter of the Kurus. With a cheerful face, king Kusika, together with his wife, then offered the Rishi cooked food with great reverence. Endued with wisdom, and with heart totally unmoved, Kusika made this offer. 'Let the food be brought' were the words that were then uttered by the ascetic. Assisted by his spouse, the king soon brought thither the food. There were diverse kinds of meat and different preparations also thereof. There was a great variety of vegetables also and pot-herbs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +381,13 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There were juicy cakes too among those viands, and several agreeable kinds of confectionery, and solid preparations of milk. Indeed, the viands offered presented different kinds of taste.
+
+Among them there was also some food--the produce of the wilderness--such as ascetics liked and took. Diverse agreeable kinds of fruit, fit to be eaten by kings, were also there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनीयतामिति मुनिस्तं चोवाच नराधिपम्।  
@@ -354,6 +413,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There were Vadaras and Ingudas and Kasmaryas and Bhallatakas. Indeed, the food that was offered contained such things as are taken by persons leading a domestic mode of life as also such things as are taken by denizens of the wilderness. Through fear of the Rishi's curse, the king had caused all kinds of food to be collected and dressed for his guest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -383,6 +447,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All this food, brought from the kitchen, was placed before Chyavana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ सर्वमुपन्यस्तमग्रतश्च्यवनस्य तत् ।  
@@ -404,6 +473,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A seat was also placed for him and a bed too was spread.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +525,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The viands were then caused to be covered with white cloths.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यसंस्कृतमन्नं तु विविधं राजवेश्मनि।  
@@ -473,6 +552,13 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon, however, Chyavana of Bhrigu's race set fire to all the things and reduced them to ashes. Possessed of great intelligence, the royal couple showed no wrath at this conduct of the Rishi, who once more, after this made himself invisible before the very eyes of the king and the queen. The Royal sage Kusika thereupon stood there in the same posture for the whole night, with his spouse by his side, and without speaking a word. Endued with great prosperity, he did not give way to wrath. Every day, good and pure food of diverse kinds, excellent beds, abundant articles needed for bath, and cloths of various kinds, were collected and kept in readiness in the palace for the Rishi. Indeed, Chyavana failed to notice any fault in the conduct of the king.
+
+Then the regenerate Rishi, addressing king Kusika, said unto him, 'Do thou with thy spouse, yoke thyself unto a car and bear me on it to whichever place I shall direct.' Without the least scruple, the king answered Chyavana endued with wealth of asceticism, saying, 'So be it!' and he further enquired of the Rishi, asking, 'Which car shall I bring? Shall it be my pleasure-car for making progress of pleasure, or, shall it be my battle-car?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वस्त्रं च विविधाकारमभवत् समुपार्जितम्।  
@@ -494,6 +580,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the delighted and contented monarch, the ascetic said unto him, 'Do thou promptly equip that car of thine with which thou penetratest into hostile cities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -575,6 +666,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed that battle-car of thine, with every weapon, with its standard and flags, its darts and javelins and golden columns and poles, should be made ready. Its rattle resembles the tinkling of bells. It is adorned with numerous arches made of pure gold. It is always furnished with high and excellent weapons numbering by hundreds!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स तं तथेत्युक्त्वा कल्पयित्वा महारथम्।  
@@ -594,6 +690,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king said, 'So be it!' and soon caused his great battle-car to be equipped. And he yoked his wife thereto on the left and his own self on the right. And the king placed on the car, among its other equipments, the goad which had three handles and which had a point at once hard as the thunderbolt and sharp as the needle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +722,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having placed every requisite upon the car, the king said unto the Rishi, 'O holy one, whither shall the car proceed?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् क्व रथो यातु ब्रवीतु भृगुनन्दन।  
@@ -643,6 +749,13 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O, let the son of Bhrigu issue his command!
+
+This thy car shall proceed to the place which thou mayst be pleased to indicate.' Thus addressed the holy man replied unto the king, saying, 'Let the car go hence, dragged slowly, step by step.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु भगवान् प्रत्युवाचाथ तं नृपम्।  
@@ -664,6 +777,13 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Obedient to my will, do ye two proceed in such a way that I may not feel any fatigue, I should be borne away pleasantly, and let all thy people see this progress that I make through their midst. Let no person that comes to me, as I proceed along the road, be driven away. I shall make gifts of wealth unto all. Unto them amongst the Brahmanas that may approach me on the way, I shall grant their wishes and bestow upon all of them gems and wealth without stint. Let all this be accomplished, O king, and do not entertain any scruples.' Hearing these words of the Rishi, the king summoned his servants and said, 'Ye should, without any fear, give away whatever the ascetic will order.' Then jewels and gems in abundance, and beautiful women, and pairs of sheep, and coined and uncoined gold, and huge elephants resembling hills or mountain summits, and all the ministers of the king, began to follow the Rishi as he was borne away on that car. Cries of 'Oh' and 'Alas' arose from every part of the city which was plunged in grief at that extraordinary sight. And the king and the queen were suddenly struck by the Rishi with that goad equipped with sharp point. Though thus struck on the back and the cheeks, the royal couple still showed no sign of agitation.
+
+On the other hand, they continued to bear the Rishi on as before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +847,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Trembling from head to foot, for no food had passed their lips for fifty nights, and exceedingly weak, the heroic couple somehow succeeded in dragging that excellent car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रत्नान्यनेकानि स्त्रियो युग्यमजाविकम्।  
@@ -777,6 +902,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Repeatedly and deeply cut by the goad, the royal couple became covered with blood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेपमानौ निराहारौ पञ्चाशद्‌रात्रकर्षितौ ।  
@@ -802,6 +932,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O monarch, they then looked like a couple of Kinsuka trees in the flowering season.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -843,6 +978,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The citizens, beholding the plight to which their king and queen had been reduced, became afflicted with great grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वन्द्वशश्चाब्रुवन् सर्वे पश्यध्वं तपसो बलम्।  
@@ -869,6 +1009,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Filled with fear at the prospect of the curse of the Rishi, they kept silent under their misery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो भगवतो वीर्यं महर्षेर्भावितात्मनः।  
@@ -888,6 +1033,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Gathering in knots they said unto each other, 'Behold the might of penances! Although all of us are angry, we are still unable to look at the Rishi! Great is the energy of the holy Rishi of cleaned soul! Behold also the endurance of the king and his royal spouse!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,6 +1064,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though worn out with toil and hunger, they are still bearing the car!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स निर्विकारौ तु दृष्ट्वा भृगुकुलोद्वहः।  
@@ -939,6 +1094,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Bhrigu notwithstanding the misery he caused to Kusika and his queen, failed to mark any sign of dissatisfaction or agitation in them.'
+
+"Bhishma continued, 'The perpetuator of Bhrigu's race beholding the king and the queen totally unmoved, began to give away very largely (wealth obtained from the king's treasury) as if he were a second Lord of Treasures. At this act also, king Kusika Showed no mark of dissatisfaction. He did as the Rishi commanded (in the matter of those gifts).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -986,6 +1148,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing all this, that illustrious and best of ascetics became delighted. Coming down from that excellent car, he unharnessed the royal couple. Having freed them, he addressed them duly. Indeed, the son of Bhrigu, in a soft, deep, and delighted voice, said, 'I am ready to give an excellent boon unto you both!' Delicate as they were, their bodies had been pierced with the goad.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्निग्धगम्भीरया वाचा भार्गवः सुप्रसन्नया।  
@@ -1005,6 +1172,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That best of ascetics, moved by affection, softly touched them with his hands whose healing virtues resembled those of nectar itself, O chief of the Bharatas. Then the king answered, 'My wife and I have felt no toil!' Indeed, all their fatigue had been dispelled by the puissance of the Rishi, and hence it was that the king could say so unto the Rishi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1028,6 +1200,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Delighted with their conduct, the illustrious Chyavana said unto them, 'I have never before spoken an untruth. It must, therefore, be as I have said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीन्नृपो वाक्यं श्रमो नास्त्यावयोरिह।  
@@ -1049,6 +1226,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This spot on the banks of the Ganga is very delightful and auspicious. I shall, observant of a vow, dwell for a little while here, O king! Do thou return to thy city. Thou are fatigued! Thou shalt come again.
+
+Tomorrow, O king, thou shalt, returning with thy spouse, behold me even here. Thou shouldst not give way to wrath or grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1097,6 +1281,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The time is come when thou shalt reap a great reward! That which is coveted by thee and which is in thy heart shall verily be accomplished.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च मन्युस्त्वया कार्यः श्रेयस्ते समुपस्थितम्।  
@@ -1124,6 +1313,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the Rishi, king Kusika, with a delighted heart, replied unto the Rishi in these words of grave import, 'I have cherished no wrath or grief, O highly-blessed one! We have been cleansed and sanctified by thee, O holy one!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1155,6 +1349,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We have once more become endued with youth. Behold our bodies have become exceedingly beautiful and possessed of great strength. I do not any longer see those wounds and cicatrices that were caused by thee on our persons with thy goad. Verily, with my spouse, I am in good health.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतोदेन व्रणा ये मे सभार्यस्य त्वया कृताः।  
@@ -1180,6 +1379,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I see my goddess become as beautiful in body as an Apsara. Verily, she is endued with as much comeliness and splendour as she had ever been before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1207,6 +1411,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All this, O great ascetic, is due to thy grace. Verily, there is nothing astonishing in all this, O holy Rishi of puissance ever unbaffled.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव प्रसादसंवृत्तमिदं सर्वं महामुने।  
@@ -1232,6 +1441,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the king, Chyavana said unto him, 'Thou shalt, with thy spouse, return hither tomorrow, O monarch!' With these words, the royal sage Kusika was dismissed. Saluting the Rishi, the monarch, endued with a handsome body, returned to his capital like unto a second chief of the celestials. The counsellors then, with the priest, came out to receive him.
+
+His troops and the dancing women and all his subjects, also did the same. Surrounded by them all, king Kusika, blazing with beauty and splendour, entered his city, with a delighted heart, and his praises were hymned by bards and encomiasts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1284,6 +1500,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having entered his city and performed all his morning rites, he ate with his wife. Endued with great splendour, the monarch then passed the night happily. Each beheld the other to be possessed anew of youth. All their afflictions and pains having ceased, they beheld each other to resemble a celestial. Endued with the spendour they had obtained as a boon from that foremost of Brahmanas, and possessed as they were of forms that were exceedingly comely and beautiful, both of them passed a happy night in their bed. Meanwhile, the spreader of the feats of Bhrigu's race, viz., the Rishi possessed of the wealth of penances, converted, by his Yoga-power, that delightful wood on the bank of the Ganga into a retreat full of wealth of every kind and adorned with every variety of jewels and gems in consequence of which it surpassed in beauty and splendour the very abode of the chief of the celestials."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

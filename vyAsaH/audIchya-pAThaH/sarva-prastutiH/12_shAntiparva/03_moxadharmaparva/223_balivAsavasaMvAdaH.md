@@ -29,6 +29,11 @@ title_full = "223 इन्द्र और बलिका संवाद—�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Tell me, O grandsire, by adopting what sort of intelligence may a monarch, who has been divested of prosperity and crushed by Time's heavy bludgeon, still live on this earth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा बुद्ध्या महीपालो भ्रष्टश्रीर्विचरेन्महीम्।  
@@ -54,6 +59,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old narrative of the discourse between Vasava and Virochana's son, Vali.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -73,6 +83,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One day Vasava, after having subjugated all the Asuras, repaired to the Grandsire and joining his hands bowed to him and enquired after the whereabouts of Vali.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +130,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me, O Brahman, where I may now find that Vali whose wealth continued undiminished even though he used to give it away as lavishly as he wished. He was the god of wind. He was Varuna. He was Surya. He was Soma. He was Agni that used to warm all creatures. He became water (for the use of all). I do not find where he now is.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वायुर्वरुणश्चैव स रविः स च चन्द्रमाः।  
@@ -142,6 +162,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O Brahman, tell me where I may find Vali now. Formerly, it was he who used to illumine all the points of the compass (as Surya) and to set (when evening came). Casting off idleness, it was he who used to pour rain upon all creatures at the proper season.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +202,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not now see that Vali. Indeed, tell me, O Brahmana, where I may find that chief of the Asuras now.'
+
+"Brahman said, 'It is not becoming in thee, O Maghavat, to thus enquire after Vali now.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतत् ते साधु मघवन् यदेनमनुपृच्छसि।  
@@ -196,6 +228,11 @@ _ब्रह्माजीने कहा—_ मघवन्! यह तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should not, however, speak an untruth when one is questioned by another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +265,11 @@ _ब्रह्माजीने कहा—_ मघवन्! यह तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this reason, I shall tell thee the whereabouts of Vali. O lord of Sachi, Vali may now have taken his birth among camels or bulls or asses or horses, and having become the foremost of his species may now be staying in an empty apartment.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि स्म बलिना ब्रह्मन् शून्यागारे समेयिवान्।  
@@ -253,6 +295,13 @@ _इन्द्रने पूछा—_ ब्रह्मन्! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sakra said, 'If, O Brahman, I happen to meet with Vali in an empty apartment, shall I slay him or spare him? Tell me how I shall act.'
+
+"Brahman said, 'Do not, O Sakra, injure Vali, Vali does not deserve death. Thou shouldst, on the other hand, O Vasava, solicit instruction from him about morality, O Sakra, as thou pleasest.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा स्म शक्र बलिं हिंसीर्न बलिर्वधमर्हति।  
@@ -277,6 +326,11 @@ _ब्रह्माजीने कहा—_ इन्द्र! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Thus addressed by the divine Creator, Indra roamed over the earth, seated on the back of Airavata and attended by circumstances of great splendour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +359,11 @@ _भीष्मजी कहते हैं—_ राजन्! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He succeeded in meeting with Vali, who, as the Creator had said, was living in an empty apartment clothed in the form of an ass.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ददर्श स बलिं खरवेषेण संवृतम्।  
@@ -329,6 +388,11 @@ _भीष्मजी कहते हैं—_ राजन्! भगवा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sakra said, 'Thou art now, O Danava, born as an ass subsisting on chaff as thy food. This thy order of birth is certainly a low one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +439,11 @@ _इन्द्र बोले—_ दानव! तुम गदहेकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dost thou or dost thou not grieve for it? I see what I had never seen before, viz., thyself brought under the sway of thy enemies, divested of prosperity and friends, and shorn of energy and prowess. Formerly, thou used to make progress through the worlds with thy train consisting of thousands of vehicles and thousands of kinsmen, and to move along, scorching everybody with thy splendour and counting us as nought.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +493,11 @@ _इन्द्र बोले—_ दानव! तुम गदहेकी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Daityas, looking up to thee as their protector, lived under thy sway. Through thy power, the earth used to yield crops without waiting for tillage. Today, however, I behold thee overtaken by this dire calamity. Dost thou or dost thou not indulge in grief for this?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाऽऽतिष्ठः समुद्रस्य पूर्वकूले विलेलिहन् ॥ १८ ॥  
@@ -451,6 +525,11 @@ _इन्द्र बोले—_ दानव! तुम गदहेकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When formerly thou usedst, with pride reflected in thy face, to divide on the eastern shores of the ocean thy vast wealth among thy kinsmen, what was the state of thy mind then? Formerly, for many years, when blazing with splendour, thou usedst to sport, thousands of celestial damsels used to dance before thee. All of them were adorned with garlands of lotuses and all had companions bright as gold. What, O lord of Danavas, was the state of thy mind then and what is it now? Thou hadst a very large umbrella made of gold and adorned with jewels and gems.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +560,11 @@ _इन्द्र बोले—_ दानव! तुम गदहेकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Full two and forty thousand Gandharvas used in those days to dance before thee. In thy sacrifices thou hadst a stake that was very large and made entirely of gold. On such occasions thou wert to give away millions upon millions of kine. What, O Daitya, was the state of thy mind then? Formerly, engaged in sacrifice, thou hadst gone round the whole earth, following the rule of the hurling of the Samya: What was the state of thy mind then?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +622,11 @@ _इन्द्र बोले—_ दानव! तुम गदहेकी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not now behold that golden jar of thine, nor that umbrella of thine, nor those fans.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा च पृथिवीं सर्वां यजमानोऽनुपर्यगाः।  
@@ -559,6 +648,15 @@ _इन्द्र बोले—_ दानव! तुम गदहेकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I behold not also, O king of the Asuras, that garland of thine which was given to thee by the Grandsire.' [^g12_12_223_7_n1] [^g12_12_223_7_n2]
+
+[^g12_12_223_7_n1]: The Burdwan translator renders the second line as "six thousand Gandharvas used to dance before thee seven kinds of dance."
+
+[^g12_12_223_7_n2]: Both the vernacular translators have misunderstood this verse. A samya is explained as a little wooden cane measuring about six and thirty fingers breadth in altitude. What Vali did was to go round the Earth (anuparyagah, i.e., parihrityagatavan) throwing or hurling a samya. When thrown from a particular point by a strong man, the samya clears a certain distance. This space is called a Devayajana. Vali went round the globe, performing sacrifices upon each such Devayajana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -584,6 +682,11 @@ _इन्द्र बोले—_ दानव! तुम गदहेकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vali said, 'Thou seest not now, O Vasava, my jar and umbrella and fans.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +760,11 @@ _बलिने कहा—_ देवेश्वर! यहाँ तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou seest not also my garland, that gift of the Grandsire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुहायां निहितानि त्वं मम रत्नानि पृच्छसि।  
@@ -703,6 +811,11 @@ _बलिने कहा—_ देवेश्वर! यहाँ तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those precious possessions of mine about which thou askest are now buried in the darkness of a cave. When my time comes again, thou wilt surely behold them again. This conduct of thine, however, does not become thy fame or birth. Thyself in prosperity, thou desirest to mock me that am sunk in adversity. They that have acquired wisdom, and have won contentment therefrom, they that are of tranquil souls, that are virtuous and good among creatures, never grieve in misery nor rejoice in happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि दुःखेषु शोचन्ते न प्रहृष्यन्ति चर्धिषु।  
@@ -722,6 +835,11 @@ _बलिने कहा—_ देवेश्वर! यहाँ तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Led, however, by a vulgar intelligence, thou indulgest in brag, O Purandara! When thou shalt become like me thou shalt not then indulge in speeches like these.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

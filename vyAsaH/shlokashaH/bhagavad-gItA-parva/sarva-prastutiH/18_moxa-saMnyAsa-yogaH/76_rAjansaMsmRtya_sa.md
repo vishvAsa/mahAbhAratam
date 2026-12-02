@@ -40,6 +40,11 @@ title = "76 राजन्संस्मृत्य संस्मृत्�
 
 18.76 Remembering this auspicious and wondrous dialogue between Sri Krsna and Arjuna, directly heard by me, I rejoice again and again.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+More and more do I joy, King! the oftener and oftener I recollect this Marvellous and Holy Colloquy between Keśava and Arjuna.
+</details>
 </details>
 
 </div>
@@ -100,9 +105,27 @@ muhuh, muhuh, every moment.
 प्रतिक्षणं रोमाञ्चितो भवामीति वा।
 </details>
 
+
 <details><summary>रामरायः - ७६</summary>
 
 राजन्निति। हे राजन् ! इमं पुण्यमद्भुतं केशवार्जुनयोः संवादं संस्मृत्य संस्मृत्य मुहुर्मुहुर्हृष्यामि च। संस्मृत्य संस्मृत्येति नित्यार्थे द्विर्भावः। कदा संस्मृत्येत्यत आह—प्रतिक्षणमिति। क्षणे क्षण इत्यर्थः। श्रवणेनापीति। किं पुनस्तदर्थानुष्ठानेनेति भावः। गीताशास्त्रस्याबन्धकत्वात् पुण्यप्रदमिति नोक्तम् , किन्तु पापहरमित्युक्तमिति बोध्यम्। हृष्यामि हर्षं प्राप्नोमि॥७६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+O king, remembering every moment this wonderful and holy dialogue between Kesava and Arjuna, I rejoice again and again.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+राजन्निति । पुण्यं पुण्यकरं पावनं श्रवणपठनाभ्यां ज्ञानाज्ञानकृतसर्वपापविध्वंसकं केशवार्जुनयोः संवादमुक्तलक्षणमिमं गीताख्यं ग्रन्थं श्रुतं मुहुर्मुहुश्च स्मृत्वा स्मृत्वा हृष्यामि । किं मया जन्मान्तरशतेष्वपुण्यं कृतं किं तप्तं किं दत्तं किं हुतं किं दृष्टं वा न जाने येन तयोरिदं संवादलक्षणं गीताशास्त्रं मया श्रुतमित्यर्थः ।  
+विश्वरूपसंदर्शनजां तृप्तिं वर्णयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+राजन्निति । हे राजन् धृतराष्ट्र ! सकृच्छ्रवणमात्रतः सर्वपापहरत्वात् पुण्यं केशवार्जुनयोः अद्भुतममं संवादं संस्मृत्य संस्मृत्य मुहुर्मुहुः हृष्यामि ॥  
+भगवद्रूपस्मर णतो ऽपि हृष्यामीत्याह-
 </details>
 </details>
 
@@ -119,6 +142,11 @@ muhuh, muhuh, every moment.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.76॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+King, remembering; remembering this marvellous and sacred dialogue between Kesava and Arjuna, I rejoice again and again.
 </details>
 </details>
 
@@ -256,6 +284,16 @@ the more I lose myself in joy.
 18.76 राजन् O King; संस्मृत्य having remembered; संस्मृत्य having remembered; संवादम् the dialogue; इमम् this; अद्भुतम् wonderful;
 केशवार्जुनयोः between Kesava and Arjuna; पुण्यम् holy; हृष्यामि (I)
 rejoice; च and; मुहुः again; मुहुः again.Commentary Rajan King Dhritarashtra to whom the Gita is narrated by Sanjaya.Punyam Holy because the mere hearing of the dialogue destroys a multitude of sins and makes the hearer pious and Godfearing and turns his mind towards God.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O king, recalling often this wonderful and sacred dialogue between Keshava and Arjuna, I rejoice again and again.
+</details>
+
+<details><summary>Telang</summary>
+
+O king! remembering and (again) remembering this wonderful and holy dialogue of Kesava and Arguna, I rejoice over and over again.
 </details>
 </details>
 

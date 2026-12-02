@@ -61,6 +61,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! शची�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What it is I shall say, O king, so that thou mayst do what I like.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवर्धितश्च ऋषिभिर्हव्यकव्यैश्च भाविनि ।  
@@ -104,6 +109,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! शची�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is an indulgence that I ask from thy love for me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +255,11 @@ _इन्द्राणी बोलीं—_ जगत्पते! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou grantest it, I shall be at thy disposal. Indra had horses for carrying him, and elephants, and cars. I want thee to have, O king of the gods, a novel vehicle, such as never belonged to Vishnu, or Rudra, or the Asuras, or the Rakshasas, O lord. Let a number of highly dignified Rishis, united together, bear thee in a palanquin. This is what commends itself to me. Thou shouldst not liken thyself to the Asuras or the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रस्य वाजिनो वाहा हस्तिनोऽथ रथास्तथा ॥ ११ ॥  
@@ -295,6 +310,11 @@ _इन्द्राणी बोलीं—_ जगत्पते! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou absorbest the strength of all by thy own strength as soon as they look at thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासुरेषु न देवेषु तुल्यो भवितुमर्हसि।  
@@ -326,6 +346,13 @@ _इन्द्राणी बोलीं—_ जगत्पते! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is none so strong as to be able to stand before thee.'
+
+"Salya continued, 'Thus addressed, Nahusha was very much pleased. And the lord of the deities said to that lady of faultless features, 'O lady of the fairest complexion, thou hast spoken of a vehicle never heard of before. I like it exceedingly, O goddess. I am in thy power, O thou of lovely face. He cannot be a feeble person who employeth Rishis for bearing him. I have practised austerities, and am mighty. I am the lord of the past, the present, and the future. The Universe would be no more if I were in rage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +413,11 @@ _नहुषने कहा—_ सुन्दरि! तुमने तो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole Universe is established in me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यल्पवीर्यो भवति यो वाहान् कुरुते मुनीन्।  
@@ -407,6 +439,11 @@ _नहुषने कहा—_ सुन्दरि! तुमने तो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of sweet smiles, the gods, the Asuras and Gandharvas, and snakes, and Rakshasas are together unable to cope with me when I am in rage. Whomsoever I gaze upon I divest him of his energy. Therefore, thy request I shall no doubt fulfil, O goddess. The seven Rishis, and also the regenerate Rishis, shall carry me. See our greatness and splendour, O lady of lovely complexion.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +467,11 @@ _नहुषने कहा—_ सुन्दरि! तुमने तो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Salya continued, 'Having thus addressed that goddess of lovely face, and having dismissed her thus, he harnessed to his heavenly car a number of saints devoted to the practice of austerities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +543,11 @@ _शल्य कहते हैं—_ राजन्! सुन्दर म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A disregarder of Brahmanas, endued with power and intoxicated with pride, capricious, and of vicious soul, he employed those saints to carry him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषेण विसृष्टा च बृहस्पतिमथाब्रवीत्।  
@@ -520,6 +567,13 @@ _शल्य कहते हैं—_ राजन्! सुन्दर म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, dismissed by Nahusha, Sachi went to Vrihaspati and said, 'But little remaineth of the term assigned by Nahusha to me. But compassionate unto me who respect thee so, and quickly find out Indra.'
+
+"The illustrious Vrihaspati then said to her, 'Very good, thou needst not, O goddess, fear, Nahusha of vicious soul. Surely, he shall not long retain his power. The wretch, in fact, is already gone, being regardless of virtue and because, O lovely dame, of his employing the great saints to carry him. And I shall perform a sacrifice for the destruction of this vicious wretch, and I shall find out Indra. Thou needst not fear. Fare thee well.' And Vrihaspati of great power then kindled a fire in the prescribed form, and put the very best offerings upon it in order to ascertain where the king of the gods was.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +595,11 @@ _शल्य कहते हैं—_ राजन्! सुन्दर म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having put his offerings, O king, he said to the Fire, 'Search out Indra.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भेतव्यं त्वया देवि नहुषाद् दुष्टचेतसः।  
@@ -561,6 +620,11 @@ _शल्य कहते हैं—_ राजन्! सुन्दर म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there upon that revered god, the eater of burnt offerings, assumed of his own accord a wonderful feminine form and vanished from sight at that very spot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +653,13 @@ _शल्य कहते हैं—_ राजन्! सुन्दर म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And endued with speed of the mind, he searched everywhere, mountains and forests, earth and sky, and came back to Vrihaspati within the twinkling of the eye. And Agni said, Vrihaspati, nowhere in these places do I find the king of the gods. The waters alone remain to be searched. I am always backward in entering the waters. I have no ingress therein. O Brahmana, what I am to do for thee.' The preceptor of the gods then said to him, 'O illustrious god, do thou enter the water.'
+
+"Agni said, 'I cannot enter the water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -644,6 +715,11 @@ _शल्य कहते हैं—_ राजन्! सुन्दर म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therein it is extinction that awaits me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -704,6 +780,11 @@ _अग्निदेव बोले—_ बृहस्पते! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I place myself in thy hand, O thou of great effulgence. Mayst thou fare well!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे तत्र गतिर्ब्रह्मन् किमन्यत् करवाणि ते।  
@@ -748,6 +829,11 @@ _अग्निदेव बोले—_ मैं जलमें नही�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fire rose from water, the military caste rose from the priestly caste; and iron had its origin in stone. The power of these which can penetrate all other things, hath no operation upon the sources from which they spring.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

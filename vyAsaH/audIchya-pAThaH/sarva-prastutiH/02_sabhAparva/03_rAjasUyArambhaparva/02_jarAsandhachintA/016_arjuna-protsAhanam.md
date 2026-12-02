@@ -33,6 +33,11 @@ title_full = "016 जरासंधको जीतनेके विषयम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said,--'Desirous of the imperial dignity but acting from selfish motives and relying upon courage alone, how, O Krishna, can I despatch ye (unto Jarasandha)?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्राड्‌गुणमभीप्सन् वै युष्मान् स्वार्थपरायणः।  
@@ -58,6 +63,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both Bhima and Arjuna, I regard as my eyes, and thee, O Janardana as my mind. How shall I live, deprived of my eyes and mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमार्जुनावुभौ नेत्रे मनो मन्ये जनार्दनम्।  
@@ -77,6 +87,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yama himself cannot vanquish in battle the mighty host of Jarasandha that is endued, besides, with terrible valour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +118,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What valour can ye exhibit against it. This affair that promises to terminate otherwise may lead to great mischief. It is my opinion, therefore, that the proposed task should not be undertaken. Listen, O Krishna, to what I for one think.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +156,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Janardana, desisting from this act seemeth to me to be beneficial. My heart to-day is afflicted. The Rajasuya appeareth to me difficult of accomplishment.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +199,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said,--"Arjuna who had obtained that excellent of bows and that couple of inexhaustible quivers, and that car with that banner, as also that assembly room, now addressed Yudhishthira and said,--'I have obtained, O king, a bow and weapons and arrows and energy and allies and dominions and fame and strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +268,11 @@ _अर्जुनने कहा—_ राजन्! धनुष, शस्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those are always difficult of acquisition, however much they may be desired. Learned men of repute always praise in good society nobleness of descent. But nothing is equal to might. Indeed, O monarch, there is nothing I like more than prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुले जन्म प्रशंसन्ति वैद्याः साधु सुनिष्ठिताः।  
@@ -263,6 +298,11 @@ _अर्जुनने कहा—_ राजन्! धनुष, शस्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Born in a race noted for its valour, one that is without valour is scarcely worthy of regard. One, however, possessed of valour, that is born in a race not noted for it, is much superior to the former.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतवीर्यकुले जातो निर्वीर्यः किं करिष्यति।  
@@ -282,6 +322,11 @@ _अर्जुनने कहा—_ राजन्! धनुष, शस्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, O king, is a Kshatriya in every thing who increaseth his fame and possessions by the subjugation of his enemies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +398,11 @@ _अर्जुनने कहा—_ राजन्! धनुष, शस्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he that is possessed of valour, though destitute of all (other) merits, will vanquish his foes. One, however, that is destitute of valour, though possessed of every (other) merit, can scarcely accomplish anything. Every merit exists by the side of valour in an incipient state. Concentration of attention, exertion and destiny exist as the three causes of victory. One, however, that is possessed of valour doth not yet deserve success if he acts carelessly. It is for this that an enemy endued with strength sometimes suffers death at the hands of his foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन द्वारेण शत्रुभ्यः क्षीयते सबलो रिपुः ॥ १३ ॥
@@ -377,6 +427,11 @@ _अर्जुनने कहा—_ राजन्! धनुष, शस्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As meanness overtakes the weak, so folly sometimes overtakes the strong. A king, therefore, that is desirous of victory, should avoid both these causes of destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैन्यं यथा बलवति तथा मोहो बलान्विते।  
@@ -396,6 +451,11 @@ _अर्जुनने कहा—_ राजन्! धनुष, शस्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, for the purpose of our sacrifice, we endeavour to slay Jarasandha and rescue the kings kept by him for a cruel purpose, there is no higher act which we could employ ourselves in.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +488,11 @@ _अर्जुनने कहा—_ राजन्! धनुष, शस्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, however, we do not undertake the task, the world will always think us incompetent. We have certainly the competence, O king! Why should you, therefore, regard us as incompetent?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनारम्भे हि नियतो भवेदगुणनिश्चयः।  
@@ -452,6 +517,11 @@ _अर्जुनने कहा—_ राजन्! धनुष, शस्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those that have become Munis desirous of achieving tranquillity of souls, obtain yellow robes with ease. So if we vanquish the foe, the imperial dignity will easily be ours. We shall, therefore fight the foe."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

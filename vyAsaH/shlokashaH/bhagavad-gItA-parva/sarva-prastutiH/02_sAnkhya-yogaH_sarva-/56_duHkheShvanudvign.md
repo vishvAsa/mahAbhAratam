@@ -42,6 +42,11 @@ title = "56 दुःखेष्वनुद्विग्नमनाः"
 
 2.56 Even when there are reasons for grief like separation from beloved ones, his mind is not perturbed, i.e., he is not aggrieved. He has no longing to enjoy pleasures, i.e., even though the things which he likes are near him, he has no longing for them. He is free from desire and anger; desire is longing for objects not yet obtained; he is free from this. Fear is affliction produced from the knowledge of the factors which cause separation from the beloved or from meeting with that which is not desirable; he is free from this. Anger is a disturbed state of one's own mind which produces affliction and which is aimed at another sentient being who is the cause of separation from the beloved or of confrontation with what is not desirable. He is free from this. A sage of this sort, who constantly meditates on the self, is said to be of firm wisdom. Then, the next state below this is described:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That 'muni' is called steady-willed, whose mind is unagitated by affliction, and unelated by happiness; who is free from love, fear and anger.'footnote{This stage is called Ek-endriya-Samjñā.}
+</details>
 </details>
 
 </div>
@@ -200,11 +205,30 @@ fear and anger.
 रागभयक्रोधरहितश्च भवेदित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - ५६</summary>
 
 दुःखेष्विति। ‘एवंविधो मुनिः स्थितधीरित्युच्यते’ इत्यन्वयः। आध्यात्मिकादिष्वित्यादिपदादाधिदैविकाधिभौतिकयोर्ग्रहणम्। तापानां दुःखहेतुत्वाद् दुःखेष्वित्यौपचारिकप्रयोगः। तत्राध्यात्मिका ज्वरादिजन्याः, आधिभौतिका व्याघ्रसर्पादिजन्याः, आधिदैविकाः शीतवातातपादिजन्यास्तापा इति विवेकः। दुःखप्राप्ताविति। आध्यात्मिकादितापप्रयुक्तदुःखप्राप्तावित्यर्थः। न च दुःखेष्वित्यस्य तापार्थमुक्त्वा दुःखप्राप्ताविति पुनःपदान्तरकल्पना दुष्टेति वाच्यम् ; दुःखेष्विति बहुवचनान्न तस्य साक्षाद्दुःखार्थवचनं युक्तम्। अतो दुःखहेतुषु तापेष्वित्युक्तिर्युक्तेति। प्राप्तेष्विति। ननु प्राप्येषु सुखेषु भवतीच्छा पुंसः, न तु प्राप्तेषु, इच्छायाः फलावसानत्वादित्यत आह— नाग्निरिवेति। इन्धनाद्याधाने काष्ठाज्यादिनिधाने यथाऽग्निर्वर्धते, तथा सुखप्राप्तौ यस्य सुखानि नानुविवर्धन्ते, स सुखेषु विगतस्पृहः। अयमाशयः— अन्नप्राप्तौ यथा अन्नेच्छा निवर्तते पुंसस्तथा धनप्राप्तौ धनेच्छा निवर्तमाना न दृष्टा। एवं सुखप्राप्तावपि सुखेच्छा न निवर्तते, पुनरपि ‘इतोऽधिकं मे सुखं स्या’दिति सुखेच्छा वर्धत एव। यथा काष्ठाज्यादिप्राप्तावपि नाग्नेः काष्ठाद्याशा निवर्तते, ‘नाग्निस्तृप्यति काष्ठानाम्’ इति न्यायात् किन्तु सा वर्धत एव। यदग्नेः\[यद्यग्नेः\] काष्ठादिभ्यस्तृप्तिस्तर्हि तत्र निक्षिप्तं काष्ठादिकं सोऽग्निः पुनर्न दहेदेव। नैवं लोके दृश्यते, परं त्वतीव प्रवृद्धजिह्वःसन् काष्ठादिकं प्रार्थयत्येव। तस्मान्न सुखप्राप्त्या सुखेच्छाया निवृत्तिरिति युक्तमुक्तं सुखेषु प्राप्तेष्विति। तदेति। पूर्वश्लोकाद् यदातदाशब्दयोरिहानुवृत्तिः। ‘यदा मुनिरेवंविधो भवति, तदा स्थितप्रज्ञ इत्युच्यते’ इत्यन्वयः। यद्वा पुरुष इति शेषः। यदा पुरुष एवंविधो मुनिर्भवति, तदा स्थितप्रज्ञ इत्युच्यत इति। न चात्र मुनिशब्दस्य संन्यासस्य \[संन्यास्य\]र्थबोधकत्वे विवदितव्यम् ; मुनिर्मननशीलः; सर्वकर्मसंन्यासिनस्तु इतरव्यापाराभावादात्ममननशीलतोपपद्यते, न गृहिण इति। न च कथमसंन्यासिनां वसिष्ठादीनां मुनित्वमिति वाच्यम् ; गृहिणोऽपि ते त्यक्तसर्वकर्माणो वनमाश्रित्य निरन्तरमात्ममननं कुर्वन्त्येवेति मुनयस्ते संन्यासिन एवेति॥५६॥
 
 [[१२५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He whose heart is not distressed in calamities, from whom all longing for pleasures has departed, who is free from attachment, fear and wrath, he is called a sage, a man of steady knowledge.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दुःखेष्विति । दुःखेषु दुःखप्रापकेषु ज्वरशूलशिरोवेदनादिष्वाध्यात्मिकेषु, चौंरादिव्याघ्रादिष्वाधिभौतिकेषु, वर्षवातातपादिष्वाधिदैविकेषूपद्रवेषु प्राप्तेषु सत्सु । स्वयमनुद्विग्नमनाः अनुद्विग्नं किं करोमि क्वगच्छामीति विक्षेपव्यथाविधुरं मनो यस्य सोऽनुद्विग्नमनाः समाधिनिष्ठया तैरक्षोभितचित्त इत्यर्थः । तथा सुखेषु सुखप्रापकेषु मिष्टान्नरसादिषु स्वयं प्राप्तेषु विगतस्पृहः विगता विशिष्य निर्गता स्पृहा रसनादीन्द्रियलौल्यं यस्य स विगतस्पृहः । स्वानन्दरसास्वादामत्त्या तेष्वादररहित इत्यर्थः । वीतरागभयक्रोधः उपकारिणि रागः प्रीतिः, अत्यन्ताऽपकारिणि क्रोधोऽप्रीतिः, आसन्ने मरणहेतौ भयं चैतत्त्रितयं स्वात्मनिष्ठया वीतं न प्राप्तं येन स वीतरागभयक्रोधः । प्रीत्यप्रीतिभयहेतूनां प्रीत्यादीनां तत्कार्याणां चाविषयीभूत इत्यर्थः । दुःखादिषु विषादाद्यनुदये हेतुमाह—मुनिरिति । श्रुतं दृष्टं च स्पृष्टं च सर्वं प्रत्यग्दृष्ट्या ब्रह्मैव मनुते पश्यति जानाति नतु तत्तदाकारेणेति मुनिर्ब्रह्मनिष्ठः एवंलक्षणो यः स स्थितधीः स्थितप्रज्ञः सिद्ध इत्युच्यत इत्यर्थः । एतेन दुःखादिबाह्यानालम्बिन एव सद्ब्रह्मनिष्ठावत एव सम्यग्ज्ञानं सम्यक् ज्ञानिन एव विदेहमुक्तिरिति सूचितं भवति । संसिद्धो ब्रह्मविद्यतिरापत्सु संपत्सु न किंचिद्वदति किंतु तूष्णीमेव स्वात्मना तिष्ठतीति किं प्रभाषेतेत्यस्य प्रश्नस्योत्तरं दत्तम् ।  
+श्रवणादिना विज्ञातात्मतत्त्वो विदेहकैवल्यार्थी सन् ज्ञानपरिपाकाय समाधौ प्रवृत्तः साधको य एवं वर्तते तस्यैव ज्ञाननिष्ठा सिध्यतीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दुःखेष्विति । समाधितः कादाचित्कव्युत्थानसमये ऽपि यदृच्छया समागतेष्वाध्यात्मिकादिदुःखेष्वनुद्विग्नमक्षुभितं मनो यस्य सो ऽनुद्विग्नमनाः ; दुःखे प्राप्ते बलान्निगृह्यानुद्विग्नचित्तो भवतु, सुखेषु तु स्पृहा अनिवार्येति तत्राह -- सुखेषु विगतस्पृह इति । यदृच्छासंप्राप्तविषयजनितेषु सुखेष्वपि विगता स्पृहा तृष्णा यस्य सो ऽयं विगतस्पृहः ; सुखदुःखविषयकस्पृहाऽभावे ऽपि रागभयक्रोधानामनिवार्यत्वात्कथमुक्तलक्षणा सिद्धिरिति तत्राह-- वीतरागभयक्रोध इति । विषयाभिलाषो रागश्च द्वैतदर्शनजं भयं च कामापूरणसंजातः क्रोधश्च रागभयक्रोधाः वीता यस्मात् सो ऽयं वीतरागभयक्रोधः ; प्रत्यगभिन्नब्रह्मातिरेकेण विषयाभावात् न रागप्रसक्तिः । स्वस्यैवाद्वैतत्वान्न भयावकाशः । तथा च नित्यशान्तिस्वरूपत्वात् न क्रोधप्रसङ्गः । दुःखसुखरागभयक्रोधाद्यस्पृष्टब्रह्मात्मस्वरूपमननान्मुनिः संन्यासी प्रातिभासिकसुखदुःखादिवृत्तौ प्रादु-  
+भूतायामपि सामान्यजनवत्तद्वशमप्राप्य ब्रह्मण्येव स्थिता तद्भावापन्ना धीः यस्य सो ऽयं सर्वदा स्थितधीः स्थितप्रज्ञ इत्युच्यते ।  
+विदुषो ऽविदुष इव शुभाशुभप्राप्त्युत्थहर्षविषादयोर्वर्जनीयत्वात्स्थितप्रज्ञता कथमित्यत्र ऽस्थितधीः किं प्रभाषेतऽ इति द्वितीयप्रश्नोत्तरच्छलेन तच्छङ्कां शिथिलयति-य इति त्रिभिः ।
 </details>
 </details>
 
@@ -238,6 +262,11 @@ fear and anger.
 शोभनत्वभ्रान्तिःरसो रागो रक्तिः इत्येतैः काम उच्यते तथा शोभनाध्यास
 उच्यते इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He whose mind is unagitated amid pains, who is destitute of longing for pleasures, of passion and fear and anger,—he is called a sage of steadfast wisdom.
+</details>
 </details>
 
 </div>
@@ -253,6 +282,25 @@ fear and anger.
 <details><summary>शङ्करनारायणः</summary>
 
 2.56 Dukkhesu etc. Only that sage whose mental attitude is free from desire and hatred in the midst of pleasure and pain, and not anyone else, is a man-of-stabilized-intellect. This is also proper. For-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः ।  
+वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ॥ ५८ ॥
+
+इह कर्मफलभूते सुखदुःखे प्राप्स्यमाने प्राप्ते च  
+द्विप्रकारतया सर्वप्राणिनां विकारहेतुत्वमापद्येते । अयं तु  
+उक्तलक्षणः स्थितप्रज्ञः प्राप्स्यमानेषु सत्सु दुःखेषु  
+अनुद्विग्नमनाः निर्भयचित्त एव भवति,  
+यथोक्तपरिपूर्णात्मस्वरूपलब्धप्रतिष्ठत्वात्  
+सर्वसाम्यसमाधिमापन्नः, तथा भयं  
+सुखप्रतीघातहेतोरशक्यप्रतीकारात् सन्त्रासः, तथा क्रोधः  
+शक्यप्रतीकारं तथाविधं प्रति रोषः, एते वीता विगता यस्य, स  
+तथाविधः स्थितप्रज्ञः उच्यते ॥ ५८ ॥  
+एवं प्राप्स्यमानसुखदुःखनिर्विकारतया स्थितप्रज्ञस्य  
+लक्षणविशेषमुक्त्वा, प्राप्तसुखदुःखस्य निर्विकारतया तं  
+प्रतिपादयितुमाह
 </details>
 </details>
 
@@ -326,6 +374,16 @@ fear and anger.
 उच्यते (he) is called.Commentary Lord Krishna gives His answer to the second part of Arjunas estion as to the conduct of a sage of steady wisdom in the 56th; 57th and 58th verses.The mind of a sage of steady wisdom is not distressed in calamities. He is not affected by the three afflictions (Taapas) -- Adhyatmika (arising from diseases or disorders in ones own body); Adhidaivika (arising from thunder; lightning; storm;
 flood; etc.); and Adhibhautika (arising from scorpions; cobras; tigers;
 etc.). When he is placed in an affluent condition he does not long for sensual pleasures. (Cf.IV.10).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who is unperturbed in misery and free from desires amidst pleasures, who is devoid of all attachment, fear and anger—that sage is said to be of steady wisdom.
+</details>
+
+<details><summary>Telang</summary>
+
+He whose heart is not agitated in the midst of calamities, who has no longing for pleasures, and from whom (the feelings of) affection, fear, and wrath have departed, is called a sage of steady mind.
 </details>
 </details>
 

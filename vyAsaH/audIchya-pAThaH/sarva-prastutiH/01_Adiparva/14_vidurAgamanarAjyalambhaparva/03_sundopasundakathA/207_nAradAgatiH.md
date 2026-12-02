@@ -37,6 +37,13 @@ title_full = "207 पाण्डवोंके यहाँ नारदजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Rajya-labha Parva)
+
+"Janamejaya said, 'O thou possessed of ascetic wealth, what did those high-souled ones, my grandsires, the illustrious Pandavas, do, after obtaining the kingdom of Indraprastha?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्प्राप्य राज्यं तदिन्द्रप्रस्थं तपोधन।  
@@ -68,6 +75,11 @@ _जनमेजयने पूछा—_ तपोधन! इस प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How did their wife Draupadi obey them all? How is it also that no dissensions arose amongst those illustrious rulers of men, all attached to one wife, viz., Krishna?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +127,11 @@ _जनमेजयने पूछा—_ तपोधन! इस प्रक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of the wealth of asceticism, I wish to hear everything in detail regarding the behaviour towards one another of those rulers of men after their union with Krishna.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोतुमिच्छाम्यहं सर्वं विस्तरेण तपोधन।  
@@ -139,6 +156,11 @@ _जनमेजयने पूछा—_ तपोधन! इस प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Those scorchers of foes, the Pandavas, having obtained their kingdom, at the command of Dhritarashtra, passed their days in joy and happiness at Khandavaprastha with Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +188,11 @@ _वैशम्पायनजीने कहा—_ राजन्! धृ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Yudhishthira. endued with great energy and ever adhering to truth, having obtained the sovereignty, virtuously ruled the land, assisted by his brothers. And the sons of Pandu, endued with great wisdom and devoted to truth and virtue, having vanquished all their foes, continued to live there in great happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +239,11 @@ _वैशम्पायनजीने कहा—_ राजन्! धृ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those bulls among men, seated on royal seats of great value, used to discharge all the duties of government.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुर्वाणाः पौरकार्याणि सर्वाणि पुरुषर्षभाः।  
@@ -242,6 +274,11 @@ _वैशम्पायनजीने कहा—_ राजन्! धृ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And one day, while all those illustrious heroes were so seated, there came unto them the celestial Rishi Narada, in course of his wanderings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +338,11 @@ _वैशम्पायनजीने कहा—_ राजन्! धृ�
 
 सम्पूर्ण प्राणियोंद्वारा पूजित महान् तपस्वी एवं तेजस्वी देवर्षि नारद बड़े-बड़े नगरोंसे विभूषित और सम्पूर्ण प्राणियोंके आश्रयभूत राष्ट्रोंका अवलोकन करते हुए वहाँ आये। विप्रवर नारद सम्पूर्ण वेदान्तशास्त्रके ज्ञाता तथा समस्त विद्याओंके पारंगत पण्डित हैं। वे परमतपस्वी तथा ब्राह्मतेजसे सम्पन्न हैं; न्यायोचित बर्ताव तथा नीतिमें निरन्तर निरत रहनेवाले सुविख्यात महामुनि हैं।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्राह्मेण तपसा व्रत इत्यत्र ब्राह्मेण ब्रह्मसम्बन्धिना तपसा ऽतप आलोचनेऽ इति धातोः तपसा आलोचनेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -341,6 +383,17 @@ _वैशम्पायनजीने कहा—_ राजन्! धृ�
 
 उन्होंने धर्म-बलसे परात्पर परमात्माका ज्ञान प्राप्त कर लिया है। वे शुद्धात्मा, रजोगुणरहित, शान्त, मृदु तथा सरल स्वभावके ब्राह्मण हैं। वे देवता, दानव और मनुष्य सबको धर्मतः प्राप्त होते हैं। उनका धर्म और सदाचार कभी खण्डित नहीं हुआ है। वे संसारभयसे सर्वथा रहित हैं। उन्होंने सब प्रकारसे विविध वैदिक धर्मोंकी मर्यादा स्थापित की है। वे ऋग्वेद, सामवेद और यजुर्वेदके विद्वान् हैं। न्यायशास्त्रके पारंगत पण्डित हैं। वे सीधे और ऊँचे कदके तथा शुक्ल वर्णके हैं। वे निष्पाप नारद अधिकांश समय यात्रामें व्यतीत करते हैं। उनके मस्तकपर सुन्दर शिखा शोभित है। वे उत्तम कान्तिसे प्रकाशित होते हैं। वे देवराज इन्द्रके दिये हुए दो बहुमूल्य वस्त्र धारण करते हैं। उनके वे दोनों वस्त्र उज्ज्वल, महीन, दिव्य, सुन्दर और शुभ हैं। दूसरोंके लिये दुर्लभ एवं उत्तम ब्रह्मतेजसे युक्त वे बृहस्पतिके समान बुद्धिमान् नारदजी राजा युधिष्ठिरके महलमें उतरे।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अयोनिजश्च गदित इत्यत्र ब्रह्मणोऽङ्गजातत्वात् अयोनिज इति श्रुतिभिर्गदितः । परात् उत्तमाद्ब्रह्मादिजीवसमूहात् परतरं अतिशयेनोत्तमं नारायणं प्राप्तः प्रकर्षेण जानन्नित्यर्थः ।
+
+धर्मेणाधिगतः सर्वैः इत्यत्र इत्थम्भूतलक्षणे तृतीया । धर्मेण सहितं सन् देवदानवमानवैः अधिगतः प्राप्तः ॥
+
+भक्षेषु विविधेषु च इत्यत्र पापेषु कर्मसु क्षीणः, विविधेषु पापेषु भक्षेषु च क्षीण इति योजना ।
+
+ऋजुरारोहवान् इत्यत्र ऋजुः ऋजुगण इव आरोहवान् मोक्षमार्गारोहणवान् । ‘शल्को मधुरभाषण’ इत्यभिधानात् शल्को मधुरभाषणः । भूयिष्ठपथिकः बहुतरशास्त्रमार्गपान्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -378,6 +431,18 @@ _वैशम्पायनजीने कहा—_ राजन्! धृ�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 संहिताशास्त्रमें सबके लिये स्थित और उपस्थित मानवधर्म तथा क्रमप्राप्त धर्मके वे पारगामी विद्वान् हैं। वे गाथा और साममन्त्रोंमें कहे हुए आनुषंगिक धर्मोंके भी ज्ञाता हैं तथा अत्यन्त मधुर सामगानके पण्डित हैं। मुक्तिकी इच्छा रखनेवाले सब लोगोंके हितके लिये नारदजी स्वयं ही प्रयत्नशील रहते हैं। कब किसका क्या कर्तव्य है, इसका उन्हें पूर्ण ज्ञान है। वे बुद्धिमानोंमें श्रेष्ठ हैं और मनको नाना प्रकारके धर्ममें लगाये रखते हैं। उन्हें जानने योग्य सभी अर्थोंका ज्ञान है। वे सबमें समभाव रखनेवाले हैं और वेदविषयक सम्पूर्ण संदेहोंका निवारण करनेवाले हैं। अर्थकी व्याख्याके समय सदा संशयोंका उच्छेद करते हैं। उनके हृदयमें संशयका लेश भी नहीं है। वे स्वभावतः धर्मनिपुण तथा नाना धर्मोंके विशेषज्ञ हैं। लोप, आगमधर्म तथा वृतिसंक्रमणके द्वारा प्रयोगमें आये हुए एक शब्दके अनेक अर्थोंको, पृथक्-पृथक् श्रवणगोचर होनेवाले अनेक शब्दोंके एक अर्थको तथा विभिन्न शब्दोंके भिन्न-भिन्न अर्थोंको वे पूर्णरूपसे देखते और समझते हैं।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+संहितायां च सर्वेषाम् इत्यत्र सर्वेषां वेदानां संहितायां स्थितस्य द्विपदस्य ‘अग्निमीऌए, यज्ञस्य देवं’ इत्यादिरूपेण असमस्तपदद्वयाश्रितस्य सर्वस्य क्रमधर्मस्य, उपस्थितस्य समस्तपदात्मकत्वात् सदा अन्योन्यपदसमीप एव स्थितस्य ‘पुरोहितं, रत्नधातमं’ इत्याद्याकारकद्विखण्डसञ्ज्ञकस्य सर्वस्य क्रमधर्मस्य च पारगः ।
+
+साम्नां परमवल्गुना इत्यत्र परमवल्गुना आत्मना स्वस्वभावेन सर्वमोक्षिभ्यः सर्वमोक्षयोग्यजीवेभ्यः तदुद्धारायेति यावत् । कृतिमान प्रयत्तवान् कृत्यवित् कार्यवित् साम्नां गाथाः समनुसञ्जज्ञे सं सम्यक् अनु तत्तल्लक्षणमनुसृत्य सञ्जज्ञे अन्तर्णीतो णिच्, सम्यक् जनयामास श्रावयामासेत्यर्थः ।
+
+च्छेत्ता निगमसंशयान् इत्यनेन कर्ममीमांसायां देवमीमांसायां ब्रह्म मीमांसायां निपुण इति सूचितम् । मीमांसानैपुण्यं विना संशयच्छेदा योगात् ।
+
+अर्थनिर्वचने नित्यं संशयच्छिदसंशय इत्यत्र अर्थानां पृथिव्याद्यर्थानां निर्वचने ऽगन्धवती पृथिवी, सांसिद्धिकद्रवत्ववत्य आपः, शुक्लभास्वरं तेजऽ इत्यादिनिर्वचने नित्यं असंशयः संशयरहितः परेषां संशयच्छिच्चेत्यर्थः । अनेन ब्रह्मतर्कोक्तलक्षणशास्त्रे च निपुण इति सूचितम् ।  
+प्रकृत्या धर्मकुशल इत्यत्र प्रकृत्याः जडप्रकृतेः धर्माः विकाराः चतुर्विंशतितत्वानि तेषु कुशलः । अनेन पुराणप्रक्रियायां च निपुण इति सूचितम् । नानाधर्मविशारदः नानाधर्माः चतुराश्रमधर्माः चतुर्वर्णधर्माश्च तेषु कुशलः विशारदः । अनेन तत्तदाचारकाण्डेष्वपि निपुण इति सूचितम् ।
 </details>
 </details>
 
@@ -435,6 +500,19 @@ _वैशम्पायनजीने कहा—_ राजन्! धृ�
 
 [*]: कण्ठ, तालू, मूर्धा, दन्त और ओष्ठ—इन पाँच स्थानों अथवा पाँच आभ्यन्तर प्रयत्नोंके भेदसे पाँच प्रकारके अक्षरसमूह कहे गये हैं। अ इ उ ऋ लृ ये पाँच ही मूल स्वर हैं, अन्य स्वर इन्हींके दीर्घ आदि भेद अथवा संधिज हैं।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वरे स्वरे च विविध इत्यत्र विविध उदात्तानुदात्तस्वरितप्रचयादि  
+भेदेन नानाप्रकारे वेदाक्षरस्थस्वरे स्वरे, त्रिविधेषु वृत्तेषु समविषमार्धसमभेदेन त्रिविधेषु वृत्तेषु शार्दूलविक्रीडितादिवृत्तेषु , समस्थानेषु ‘अकुहविसर्जनीयानां कण्ठः, इचुयशानां तालु, ऋटुरषाणां मूर्धा, विवृतमूष्मणां स्वराणां च’ इत्यादिना समस्थानप्रयत्नेषु वर्णेषु, समाम्नातेषु सम्यक् पाणिन्‍यादिना ‘भू सत्तायाम्’ इत्यादिना अर्थवत्तया प्रदर्शितेषु धातुषु सर्वमाख्यातं तिङाद्यादेशसमूहं उद्दिशन् स्वयमुच्चारयन् उद्देशानां उच्चारणप्रकाराणां समाख्याता सम्यक् परेषां व्याख्याता च । अभिसन्धिषु पदानामभितः सन्धिषु दध्यत्र शम्येत्रेत्यादिसन्धिषु तत्वं जानातीति स तथोक्तः । पदानि सुप्तिङन्तपदानि, अङ्गानि ‘यस्मात्प्रत्ययविधिस्तदादि प्रत्ययेऽङ्गम्’ इत्यनेन विहितान्यङ्गसञ्ज्ञकप्रातिपदिकादिशब्दस्वरूप्राणि अनुस्मरन् । कालधर्मेण भूतभवद्‍भविष्यदाख्यकालधर्मेण निर्दिष्टं ‘भूते लिट् वर्तमाने लट् शेषे लृट्’ इति निर्दिष्टं यथार्थं अर्थमनतिक्रम्य वर्तमानं अभूत् भवति भविष्यतीत्यादिपदसमूहं अविचारयन् इदमदो वेति विचारो विपक्षाचारः संशयः तमकुर्वन् । इदमित्थमेवेति निश्चित्य जानन्निति यावत् ।
+
+चिकीर्षितं च यो वेत्ता इत्यत्र चिकीर्षितं प्रत्यययोगेन कर्तुमभीप्सितं शब्दप्रवृत्तिस्वरूपं वेत्ता । चर्करीतेन यङ्लुगन्तप्रयोगेन संयुतं सम्बद्धं बोभवीति नानदीति अचीकरत् अनददित्यादिशब्दरूपं, यङ्लुगन्तपदस्य चर्करीतमिति पूर्वाचार्याणां सञ्ज्ञा । युतं मिश्रितं अद्यतनकालसम्बद्धमिति यावत् । समयं पूर्वदिनरूपकालं उत्तरदिनरूपकालं वा अपेक्ष्य अकार्षीत् अकरोदित्यादिरूपेण वा कर्तेत्यादिरूपेण वा भाषितं हृदयरूपं वेत्ति । आत्मने आत्मनेपदे परस्मै परस्मैपदे च स्वरसंस्कारयोगवित्, स्वरसंस्कारस्य अनुदात्तस्वरितादिस्वरसंस्कारस्य योगवित् अनुदात्तङितः स्वरितङितश्च योगे आत्मनेपदं, शेषं कर्तरि परस्मैपदमित्येवमादिना तदतिरिक्तस्वरयोगे परस्मैपदमिति प्रयोगवैचित्र्यं जानन्नित्यर्थः । एषां स्वराणाम् अकारादिस्वराणां अकारोकारयोगे ओकार इत्यादि सन्ध्यक्षरप्रकारं स्वयं ज्ञाता । इमानेव स्वरान् शिष्यान् प्रति बोद्धा बोधयिता च । प्रचननः प्रकृष्टं वचनं यस्य स तथोक्तः, ज्ञात्वा वाक्यप्रयोगं कुर्वन्नित्यर्थः । उक्तवाक्यानां श्रुतौ तत्र तत्रोक्तशब्दानाम् एकताम् एकवचनान्ततां बहुतां बहुवचनान्ततां, तथाशब्देन द्विवचनान्ततां च विज्ञाता ।
+
+बोद्धा हि विविधानर्थान् इत्यत्र विविधान् मुख्यलाक्षणिकोपचारभेदेन नानार्थान्, विविधान् व्यतिक्रमान् ‘सुप्तिङुपग्रहलिङ्गनराणां  
+कालहलस्वरकर्तृयङां च । व्यत्ययमिच्छति शास्त्रकृदेषां सोऽपि च सिध्यति बाहुलकेन’ इत्युक्तव्यत्ययान् बोद्धा । बहुशः ‘अस्तेर्भूः’ इत्यादिबहुस्थलेषु विधिना वैयाकरणविधिना आदेशानां अभेदतः अभेदं एकत्वं एकस्मिन् स्थानिनि आदेशानामप्येकत्वं समीक्षिता । बहुशः ‘लटः शतृशानचौ’ इत्यादिबहुस्थलेषु आदेशानां भेदतः भेदं एकस्मिन् स्थानिनि बहुत्वं च समीक्षितेत्यर्थः । विधिना वैयाकरणविधिनैव वञ्चनानां गूढक्रियया वञ्चयन्ति जनाति(नि?)ति वञ्चनपदेन ‘देवैरपि दुराधर्षो पुरीं रावणपालिताम् । लक्ष्मणेन सह भ्रात्रा कथं त्वं रघुनन्दनैः’ इत्यादिगूढक्रियाः श्लोकाः कथ्यन्ते । अत्र हि हे रघुनन्दन देव कथमैरिति क्रिया निगूढा । एतादृशवञ्चनानां वञ्चकश्लोकानामपि समीक्षिता सम्यगीक्षिता ।
+
+नानार्थकुशलस्तत्र तद्धितेषु च कृत्सु च इत्यत्र तत्र वैयाकरणशास्त्रे तद्धितेषु ‘तद्धिता’ इत्यधिकृत्य विहितेषु प्रत्ययेषु, कृत्सु कृत्सञ्ज्ञकप्रत्ययेषु च नानार्थकुशलः नानार्थकथनकौशल्यवान् । वर्णतः स्वरतः अर्थतः वाचां परिभूषयिता अलङ्कर्ता । नियतं प्रतिधातुकं धातून् धातून् प्रति प्रत्ययानां तव्यादिप्रत्ययानां समाख्याता सम्यग्योगं कृत्वा, कर्तव्यं करणीयं कार्यमित्यादिरूपेण व्यवहर्ता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -447,6 +525,11 @@ _वैशम्पायनजीने कहा—_ राजन्! धृ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the Rishi, Yudhishthira offered him his own handsome seat. And after the celestial Rishi had been seated, the wise Yudhishthira duly offered him the Arghya with his own hands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +572,11 @@ _वैशम्पायनजीने कहा—_ राजन्! धृ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king also informed the Rishi of the state of his kingdom. The Rishi accepting the worship, became well-pleased, and eulogising him with benedictions, commanded the king to take his seat. Commanded by the Rishi, the king took his seat. Then the king sent word unto Krishna (in the inner apartments) of the arrival of the illustrious one. Hearing of the Rishi's arrival Draupadi, purifying herself properly, came with a respectful attitude to where Narada was with the Pandavas. The virtuous princess of Panchala, worshipping the celestial Rishi's feet, stood with joined hands before him, properly veiled, The illustrious Narada, pronouncing various benedictions on her, commanded the princess to retire. After Krishna had retired, the illustrious Rishi, addressing in private all the Pandavas with Yudhishthira at their head, said, 'The renowned princess of Panchala is the wedded wife of you all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीर्भिर्वर्धयित्वा च तमुवाचास्यतामिति ।  
@@ -514,6 +602,11 @@ _वैशम्पायनजीने कहा—_ राजन्! धृ�
 
 सुसंवीता सम्यक्कृतावगुण्ठना ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पञ्च चाक्षरजातीनि स्वरसञ्ज्ञानि यानि च इत्यत्र अक्षर जातीनि केवलहलन्ताक्षराणां जातयो येषु तानि पञ्च कु चु टु तु पु इति पञ्चनामानि, स्वरसञ्ज्ञानि स्वरैः सम्यक् ज्ञायन्त इति स्वरसञ्ज्ञानि क ख ग घ ङ इत्यादिरूपाणि च सम्यगाख्यता देवर्षिर्नारदः यदृच्छया आजगामेति योजना । पदवाक्यप्रमाणाख्यसकलशास्त्रेष्वपि निपुण इति भावः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +621,11 @@ _वैशम्पायनजीने कहा—_ राजन्! धृ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Establish a rule amongst yourselves so that disunion may not arise amongst you.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +647,11 @@ _नारदजी बोले—_ पाण्डवो! यशस्वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There were, in former days, celebrated throughout the three worlds, two brothers named Sunda and Upasunda living together and incapable of being slain by anybody unless each slew the other. They ruled the same kingdom, lived in the same house, slept on the same bed, sat on the same seat, and ate from the same dish.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुन्दोपसुन्दौ हि पुरा भ्रातरौ सहितावुभौ।  
@@ -569,6 +672,11 @@ _नारदजी बोले—_ पाण्डवो! यशस्वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And yet they killed each for the sake of Tilottama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकराज्यावेकगृहावेकशय्यासनाशनौ ।  
@@ -588,6 +696,11 @@ _नारदजी बोले—_ पाण्डवो! यशस्वि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Yudhishthira, preserve your friendship for one another and do that which may not produce disunion amongst you.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +732,11 @@ _नारदजी बोले—_ पाण्डवो! यशस्वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"On hearing this, Yudhishthira asked, 'O great Muni, whose sons were Asuras called Sunda and Upasunda? Whence arose that dissension amongst them, and why did they slay each other?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुन्दोपसुन्दावसुरौ कस्य पुत्रौ महामुने।  
@@ -643,6 +761,11 @@ _युधिष्ठिरने पूछा—_ महामुने! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whose daughter also was this Tilottama for whose love the maddened brothers killed each other? Was she an Apsara (water nymph) or the daughter of any celestial?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -674,6 +797,11 @@ _युधिष्ठिरने पूछा—_ महामुने! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou whose wealth is asceticism, we desire, O Brahmana, to hear in detail everything as it happened. Indeed, our curiosity hath become great.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

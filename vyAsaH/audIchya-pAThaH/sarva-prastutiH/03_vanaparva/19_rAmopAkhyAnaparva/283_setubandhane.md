@@ -29,6 +29,11 @@ title_full = "283 वानर-सेनाका संगठन, सेतु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'It was on the breast of that very hill where Rama was seated with those foremost of monkeys that great monkey chiefs at the command of Sugriva, began to flock together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत्रैव रामस्य समासीनस्य तैः सह।  
@@ -53,6 +58,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The father-in-law of Vali, the illustrious Sushena, accompanied by a thousand crores of active apes, came to Rama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those two foremost of monkeys endued with mighty energy, viz., Gaya and Gavakshya, each accompanied by a hundred crores of monkeys, showed themselves there. And, O king, Gavakshya also of terrible mien and endued with a bovine tail, showed himself there, having collected sixty thousand crores of monkeys.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिकोटिसहस्राणि प्रकर्षन् प्रत्यदृश्यत ।  
@@ -119,6 +134,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the renowned Gandhamadana, dwelling on the mountains of the same name, collected a hundred thousand crores of monkeys.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +166,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the intelligent and mighty monkey known by the name of Panasa mustered together fifty-two crores of monkeys.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पनसो नाम मेधावी वानरः सुमहाबलः।  
@@ -165,6 +190,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that foremost and illustrious of monkeys named Dadhimukha of mighty energy mustered a large army of monkeys possessed of terrible prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +281,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Jamvuvan showed himself there with a hundred thousand crores of black bears of terrible deeds and faces having the Tilaka mark. And these and many other chiefs of monkey-chiefs, countless in number, O king, came there for aiding Rama's cause. And endued with bodies huge as mountain-peaks and roaring like lions, loud was the uproar that was heard there made by those monkeys running restlessly from place to place. And some of them looked like mountain-peaks, and some looked like buffaloes.
+
+And some were of the hue of autumnal clouds and the faces of some were red as vermillion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गिरिकूटनिभाः केचित् केचिन्महिषसंनिभाः ।  
@@ -261,6 +298,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 कोई पर्वत-शिखरके समान ऊँचे थे तो कोई भैंसोंके सदृश मोटे और काले। कितने ही वानर शरद्-ऋतुके बादलोंकी तरह सफेद दिखायी देते थे, कितनोंके ही मुख सिन्दूरके समान लाल रंगके थे॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पिष्टहिङ्गुलिकानना इत्यत्र हिङ्गुलिका इङ्गलीकमिति रक्तधातुविशेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -270,6 +312,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some rose high, and some fell down, and some cut capers, and some scattered the dust, as they mustered together from various directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +337,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that monkey army, vast as the sea at full tide, encamped there at Sugriva's bidding.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +364,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after those foremost of monkeys had mustered from every direction, the illustrious descendant of Raghu, with Sugriva by his side, set out in an auspicious moment of a very fair day under a lucky constellation, accompanied by that host arrayed in order of battle, as if for the purpose of destroying all the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +426,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Hanuman, the son of the Wind-god, was in the van of that host, while the rear was protected by the fearless son of Sumitra. And surrounded by the monkey-chiefs, those princes of Raghu's house with fingers cased in guana skin, shone, as they went, like the Sun and the Moon in the midst of the planets.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बद्धगोधाङ्गुलित्राणौ राघवौ तत्र जग्मतुः।  
@@ -388,6 +450,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that monkey host armed with stones and Sala and Tala trees, looked very much like a far-extending field of corn under the morning sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +487,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that mighty army, protected by Nala and Nila and Angada and Kratha and Mainda and Dwivida, marched forth for achieving the purpose of Raghava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नलनीलाङ्गदक्राथमैन्दद्विविदपालिता ।  
@@ -441,6 +513,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And encamping successively, without interruption of any kind, on wide and healthy tracts and valleys abounding with fruits and roots and water and honey and meat, the monkey host at last reached the shores of the briny sea.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +549,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And like unto a second ocean, that mighty army with its countless colours, having reached the shores of sea, took up its abode there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वितीयसागरनिभं तद् बलं बहुलध्वजम्।  
@@ -491,6 +573,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the illustrious son of Dasaratha, addressing Sugriva amongst all those foremost monkeys, spoke unto him these words that were suited to the occasion, 'This army is large. The ocean also is difficult to cross. What contrivance, therefore, commends itself to thee for crossing the ocean?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +619,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At these words, many vain-glorious monkeys answered, 'We are fully able to cross the sea.' This answer, however, was not of much use, as all could not avail of that means.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रान्ये व्याहरन्ति स्म वानरा बहुमानिनः।  
@@ -552,6 +644,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some of the monkeys proposed to cross the sea in boats, and some in rafts of various kinds. Rama, however, conciliating them all, said, 'This cannot be.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिन्नौभिर्व्यवस्यन्ति केचिच्च विविधैः प्लवैः।  
@@ -571,6 +668,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'The sea here is a full hundred Yojanas in width.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +720,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the monkeys, ye heroes, will not be able to cross it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्तीर्णं चैव नः सैन्यं हन्याच्छिद्रेण वै परः।  
@@ -643,6 +750,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This proposal, therefore, that ye have made, is not consonant to reason. Besides we have not the number of boats necessary for carrying all our troops. How, again, can one like us raise such obstacles in the way of the merchants? Our army is very large. The foe wilt make a great havoc if a hole is detected. Therefore, to cross the sea in boats and rafts doth not recommend itself to me. I will, however, pray to the Ocean for the necessary means. Foregoing food, I will lie down on the shore. He will certainly show himself to me.
+
+If, however, he doth not show himself, I will chastise him then by means of my great weapons that are more blazing than fire itself and are incapable of being baffled!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं त्विमं जलनिधिं समारप्स्याम्युपायतः।  
@@ -664,6 +778,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 समारप्स्यामि आराधयिष्यामि ॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रतिशेष्याम्युपवसन् इत्यत्र प्रतिशेष्यामि शयनं करिष्यामि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -673,6 +792,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words, both Rama and Lakshmana touched water and duly laid themselves down on a bed of kusa grass on the seashore.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -714,6 +838,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The divine and illustrious Ocean then that lord of male and female rivers, surrounded by aquatic animals, appeared unto Rama in a vision.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सागरस्तु ततः स्वप्ने दर्शयामास राघवम्।  
@@ -724,6 +853,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 तब नदों और नदियोंके स्वामी श्रीमान् समुद्रदेवने जल-जन्तुओंके साथ प्रकट होकर स्वप्नमें श्रीरामचन्द्रजीको दर्शन दिया॥३३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सागरस्तु ततः स्वप्न इत्यत्र स्वप्ने इव अन्यैरदृष्टत्वात् रामेणैकेनैव दृष्टत्वात् स्वप्न इत्युक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -733,6 +867,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And addressing Rama in sweet accents, the genius of the Ocean, surrounded by countless mines of gems, said, 'O son of Kausalya, tell me what aid, O bull among men, I am to render thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -749,6 +888,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 मधुरं वचः इदं श्रृण्वित्याहेति शेषेण योज्यम् ॥३४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कौसल्यामातरित्येवम् इत्यत्र कौसल्या माता यस्य तत्सम्बुद्धिः, हे रामेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -758,6 +902,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I also have sprung from the race of Ikshwaku and am, therefore, a relative of thine!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -769,6 +918,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 ‘नरश्रेष्ठ! कहो, मैं यहाँ तुम्हारी क्या सहायता करूँ? सगरपुत्रोंसे संवर्धित होनेके कारण मैं भी इक्ष्वाकुवंशीय तथा तुम्हारा भाई-बन्धु हूँ’। यह सुनकर श्रीरामचन्द्रजीने उससे कहा—॥३५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऐक्ष्वाकोरस्मि ते ज्ञातिः इत्यत्र ऐक्ष्वाकोः ते अहं ज्ञातिरस्मि, ममापि सगरकुमारनिर्मितत्वेन सागरत्वात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -778,6 +932,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rama replied unto him, saying, 'O lord of rivers, male and female, I desire thee to grant me a way for my troops, passing along which I may slay the Ten-headed (Ravana), that wretch of Pulastya's race!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -799,6 +958,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou dost not grant the way I beg of thee, I will then dry thee up by means of my celestial arrows inspired with mantras!' And hearing these words of Rama, the genius of Varuna's abode, joining his hands, answered in great affliction, 'I do not desire to put any obstacle in thy way. I am no foe of thine!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येवं याचतो मार्गं न प्रदास्यति मे भवान्।  
@@ -819,6 +983,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen, O Rama, to these words, and having listened, do what is proper! If, at thy command, I get a way for the passage of thy army, others then, from strength of their bows, will command me to do the same!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं ब्रुवतः श्रुत्वा रामस्य वरुणालयः।  
@@ -838,6 +1007,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In thy army there is a monkey of the name of Nala, who is a skilful mechanic.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -883,6 +1057,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And endued with great strength, Nala is the son of Tashtri, the divine artificer of the Universe. And whether it is wood, or grass or stone, that he will throw into my waters, I will support the same on my surface, and thus wilt thou have a bridge (over which to pass)!' And having said these words, the genius of the Ocean disappeared. And Rama awaking, called Nala unto him and said, 'Build thou a bridge over the sea! Thou alone, I am sure, art able to do it!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -944,6 +1123,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was by this means that the descendant of Kakutstha's race caused a bridge to be built that was ten Yojanas in width and a hundred Yojanas in length.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनोपायेन काकुत्स्थः सेतुबन्धमकारयत् ।  
@@ -964,6 +1148,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And to this day that bridge is celebrated over all the world by the name of Nala's bridge. And having completed that bridge, Nala, of body huge as a hill, came away at the command of Rama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नलसेतुरिति ख्यातो योऽद्यापि प्रथितो भुवि।  
@@ -974,6 +1163,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 वह आज भी भूमण्डलमें ‘नलसेतु’ के नामसे विख्यात है। श्रीरामजीकी आज्ञा मानकर समुद्रने उस पर्वताकार पुलको अपने ऊपर धारण किया॥४५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धार्यते गिरिसन्निभ इत्यत्र धार्यते यथा अधो न गच्छति तथा समुद्रेणैव धार्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -983,6 +1177,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And while Rama was on this side of the ocean, the virtuous Vibhishana, the brother of the king of the Rakshasas accompanied by four of his counsellors, came unto Rama. And the high-souled Rama received him with due welcome.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1003,6 +1202,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sugriva, however, feared, thinking he might be a spy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1025,6 +1229,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 प्रणिधिच्छलकृत् गुप्तचारो वा। 'प्रणिधिर्ना खले चरे' इति मेदिनी ॥४७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रणिधिः स्यादिति स्म ह इत्यत्र प्र प्रति निधीयते अनेनेति प्रणिधिः शत्रुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1034,6 +1243,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Raghu, meanwhile perfectly satisfied (with Vibhishana) in consequence of the sincerity of his exertions and the many indications of his good conduct, worshipped him with respect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1054,6 +1268,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he also installed Vibhishana in the sovereignty of all the Rakshasas and made him his own junior counsellor, and a friend of Lakshmana's.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1101,6 +1320,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was under Vibhishana's guidance, O king, that Rama with all his troops crossed the great ocean by means of that bridge in course of a month. And having crossed the ocean and arrived at Lanka, Rama caused its extensive and numerous gardens to be devastated by his monkeys.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गत्वा समासाद्य लङ्कोद्यानान्यनेकशः।  
@@ -1111,6 +1335,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 तत्पश्चात् उन्होंने लंकाकी सीमामें पहुँचकर वानरोंद्वारा वहाँके बहुत-से बड़े-बड़े उद्यानोंको छिन्न-भिन्न करा दिया॥५१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततो गत्वा समासाद्य इत्यत्र ततः तेन सेतुना लङ्काप्रदेशं गत्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1120,6 +1349,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while Rama's troops were there, two of Ravana's counsellors and officers, named Suka and Sarana, who had come as spies, having assumed the shape of monkeys, were seized by Vibhishana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1141,6 +1375,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when those wanderers of the night assumed their real Rakshasa forms, Rama showed them his troop and dismissed them quietly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिपन्नौ यदा रूपं राक्षसं तौ निशाचरौ।  
@@ -1160,6 +1399,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having quartered his troops in those woods that skirted the city, Rama then sent the monkey Angada with great wisdom as his envoy to Ravana."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -42,6 +42,11 @@ title = "21 अमी हि"
 
 11.21 These hosts of superior Devas beholding You as the foundation of the universe, rejoice and move towards You. Among them, some in fear, on seeing Your extremely terrible and wonderful form, 'extol,' namely pronounce sentences in the form of praise, according to their knowledge. Others, the bands of seers and Siddhas, knowers of the truth, higher and lower, saying 'Hail,' glorify You in hymns of abounding praise which are suitable to the Lord.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Verily into Thee, do the Sura-hosts enter, some in fright, clasping their palms and lauding Thee. Saying ‘all hail,’ the Maharshis and the Siddha-hosts lavish on Thee hymns of praise.’
+</details>
 </details>
 
 </div>
@@ -134,11 +139,23 @@ further,
 परिपूर्णार्थाभिः।
 </details>
 
+
 <details><summary>रामरायः - २१</summary>
 
 अमी इति। अमी सुरसङ्घास्त्वां विशन्ति हि। केचिद् भीताः अत एव प्राञ्जलयः सन्तो गृणन्ति। महर्षिसिद्धसङ्घाः त्वां स्वस्तीत्युक्त्वा पुष्कलाभिः स्तुतिभिः स्तुवन्ति। अमी इत्यस्यार्थमाह— युध्यमाना इति। प्रत्यक्षेण दृश्यमाना युद्धं कुर्वन्तो भीष्मादयो योद्धारः। ननु कथमेषां सुरसङ्घत्वम्? अत आह— ये त्विति। मनुष्याणामिव संस्थानम् आकारोऽवयवसन्निवेशो येषां ते मनुष्यसंस्थानाः। मनुष्यजात्यवतीर्णा इत्यर्थः। विशन्तीति। अनेन भगवतैव भीष्मादयः संह्रियन्त इति सूच्यते। इदमेव ‘अमी च त्वा’(भगी ११-२६) इति श्लोकेन स्फुटं वक्ष्यते॥२१॥
 
 [[५३२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Into Thee, indeed, enter these hosts of Suras; some extol Thee in fear with joined palms; "May it be well!" thus saying, bands of great Ṛishis and Siddhas praise Thee with hymns complete.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अमी इति । उभयोर्वाहिन्योः स्थिता युध्यमाना अमी भूभारापनयनायावतीर्णाः सुराणां संघा वस्वादयो मनुष्याकृतिं स्वीकृत्य भीताः सन्तः त्वा त्वां विशन्ति । यद्वा असुरसंघाः भूभारभूता दुर्योधनादयः त्वां विशन्तो दृश्यन्ते । तत्र केचित् भीता दूरादेव स्थित्वा प्राञ्जलयः सन्तः त्वां गृणन्ति रक्ष रक्षेत्युच्चैर्घोषयन्ति । केचिद्युद्धे प्रत्युपस्थिते पलायितुमशक्ताः सन्तः उत्पातादिनिमित्तान्युपलभ्य वेपमाना भूत्वा पश्यन्ति । केचित् महर्षीणां सिद्धानां च संघाः स्वस्त्यस्तु जगत इत्युक्त्वा पुष्कलाभिरभिदावाक्यगोचराभिः स्तुतिभिः स्तुवन्ति ।  
+रुद्रादयो ऽपि त्वद्रूपं विस्मिताः पश्यन्तीत्याह—
 </details>
 </details>
 
@@ -156,6 +173,11 @@ further,
 
 ॥11.21॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+These throngs of gods indeed enter Thee; some afraid with joined hands praise Thee; crying 'all hail' the multitudes of Maharshis and Siddhas sing Thee (fullest) praises pregnant (with) Thy excellent qualities.
+</details>
 </details>
 
 </div>
@@ -171,6 +193,21 @@ further,
 <details><summary>शङ्करनारायणः</summary>
 
 11.21 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अमी हि त्वा सुरसंघा विशन्ति  
+केचिद्भीताः प्राञ्जलयो गृणन्ति ।  
+प्. २५०) स्वस्तीति चोक्त्वैव महर्षिसंघाः  
+स्तुवन्ति त्वां स्तुतिभिः पुष्कलाभिः ॥ २१ ॥
+
+अमी यस्मात् त्वां दुष्टक्षयाय आविष्कृतदारुणाकारं  
+शक्रादिदेवसमूहाः विशन्ति त्वयि एव लीयन्ते । केचिच्च भीताः  
+सन्त्रस्ताः सन्तः प्राञ्जलयः विरचितकरपुटाः गृणन्ति स्तुतीः पठन्ति ।  
+अतश्च महर्षिसंघाः मुनिप्रवरसार्था जगत्क्षेमाय  
+स्वस्तिशब्दमुच्चार्य पुष्कलाभिः मुख्यार्थत्वात् संबद्धाभिः  
+स्तुतिभिः तत्तच्चरितोदीरणैः त्वां स्तुवन्ति प्रशंसन्तीति ॥ २१ ॥
 </details>
 </details>
 
@@ -246,6 +283,16 @@ further,
 गृणन्ति extol; स्वस्ति may it be well; इति thus; उक्त्वा having said;
 महर्षिसिद्धसङ्घाः bands of great Rishis and Siddhas; स्तुवन्ति paise;
 त्वाम् Thee; स्तुतिभिः with hymns; पुष्कलाभिः complete.Commentary Pushkalabhih means complete or wellworded praises or praises full of deep meanings.Great sages like Narada and perfected ones like Kapila praise Thee with inspiring hymns.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Verily, these hosts of gods are entering into You, some being frightened are praising You with joined palms, while the bands of great sages and perfected souls, uttering the word 'peace', are praising You with numerous hymns.
+</details>
+
+<details><summary>Telang</summary>
+
+For here these groups of gods are entering into you. Some being afraid are praying with joined hands, and the groups of great sages and Siddhas are saying 'Welfare!' and praising you with abundant (hymns) of praise.
 </details>
 </details>
 

@@ -35,6 +35,13 @@ title_full = "101 सत्यवतीके गर्भसे चित्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'O monarch, after the nuptials were over, king Santanu established his beautiful bride in his household.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (चेदिराजसुतां ज्ञात्वा दाशराजेन वर्धिताम्।  
@@ -68,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ सत्यवत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon after was born of Satyavati an intelligent and heroic son of Santanu named Chitrangada. He was endued with great energy and became an eminent man.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शान्तनवो धीमान् सत्यवत्यामजायत।  
@@ -88,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ सत्यवत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The lord Santanu of great prowess also begat upon Satyavati another son named Vichitravirya, who became a mighty bowman and who became king after his father. And before that bull among men, viz., Vichitravirya, attained to majority, the wise king Santanu realised the inevitable influence of Time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापरं महेष्वासं सत्यवत्यां सुतं प्रभुः।  
@@ -107,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ सत्यवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after Santanu had ascended to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +154,11 @@ _वैशम्पायनजी कहते हैं—_ सत्यवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhishma, placing himself under the command of Satyavati, installed that suppressor of foes, viz., Chitrangada, on the throne, who, having soon vanquished by his prowess all monarchs, considered not any man as his equal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +212,11 @@ _वैशम्पायनजी कहते हैं—_ सत्यवत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding that he could vanquish men, Asuras, and the very gods, his namesake, the powerful king of the Gandharvas, approached him for an encounter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं क्षिपन्तं सुरांश्चैव मनुष्यानसुरांस्तथा।  
@@ -237,6 +269,11 @@ _गन्धर्वने कहा—_ राजकुमार! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Between that Gandharva and that foremost one of the Kurus, who were both very powerful, there occurred on the field of Kurukshetra a fierce combat which lasted full three years on the banks of the Saraswati. In that terrible encounter characterised by thick showers of weapons and in which the combatants ground each other fiercely, the Gandharva, who had greater prowess or strategic deception, slew the Kuru prince.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनास्य सुमहद् युद्धं कुरुक्षेत्रे बभूव ह।  
@@ -265,6 +302,11 @@ _गन्धर्वने कहा—_ राजकुमार! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having slain Chitrangada--that first of men and oppressor of foes--the Gandharva ascended to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हत्वा तु नरश्रेष्ठं चित्राङ्गदमरिंदमम्।  
@@ -290,6 +332,11 @@ _गन्धर्वने कहा—_ राजकुमार! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When that tiger among men endued with great prowess was slain, Bhishma, the son of Santanu, performed, O king, all his obsequies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् पुरुषशार्दूले निहते भूरितेजसि।  
@@ -309,6 +356,11 @@ _गन्धर्वने कहा—_ राजकुमार! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then installed the boy Vichitravirya of mighty arms, still in his minority, on the throne of the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +382,11 @@ _गन्धर्वने कहा—_ राजकुमार! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vichitravirya, placing himself under the command of Bhishma, ruled the ancestral kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचित्रवीर्यः स तदा भीष्मस्य वचने स्थितः।  
@@ -349,6 +406,11 @@ _गन्धर्वने कहा—_ राजकुमार! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he adored Santanu's son Bhishma who was conversant with all the rules of religion and law; so, indeed, Bhishma also protected him that was so obedient to the dictates of duty.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

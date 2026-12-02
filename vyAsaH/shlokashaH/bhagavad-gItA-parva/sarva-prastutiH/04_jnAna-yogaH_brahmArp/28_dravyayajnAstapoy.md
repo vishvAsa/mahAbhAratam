@@ -42,6 +42,11 @@ title = "28 द्रव्ययज्ञास्तपोयज्ञा"
 
 4.28 Some Karma Yogins perform the sacrifice of material objects. Some worship the gods with materials honestly acired. Some practise charity, some engage themselves in sacrifices and in making oblations into the sacred fire. All these perform sacrifice with material objects. Some do the sacrifice of austerity by devoting themselves to Krcchra, Candrayana, fast, etc. Others perform the sacrifice of Yoga. Some devote themselves to making pilgrimages to sacred sanctuaries and holy places. Here the term Yoga means pilgrimages to sacred sancturaries and holy places as the context relates to aspects of Karma Yoga. Some are devoted to recitation of Vedic texts and some to learning their meaning. They are all devoted to the practice of self-control and of strict vows, i.e., they are men to steady resolution.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Some do wealth-sacrifices; some, tapas-sacrifices; some yoga-sacrifices; some, svādhyāya-sacrifices; and some yatis of fixed resolve, go in for jñāna-sacrifices.'
+</details>
 </details>
 
 </div>
@@ -189,11 +194,30 @@ verse.\] Further,
 निवृत्तिरिति द्रष्टव्यम्। इतराणि च फलानि सकामानां योगाशास्त्रे कथितानि।
 </details>
 
+
 <details><summary>रामरायः - २८</summary>
 
 द्रव्येति। द्रव्यं यज्ञो येषां ते द्रव्ययज्ञाः। साक्षाद्द्रव्यस्य यज्ञत्वरूपक्रियात्वाभावादाह— द्रव्यविनियोगमिति। अतीर्थे द्रव्य- विनियोगस्य व्यर्थत्वेन यज्ञतुल्यत्वाभावादाह— तीर्थेष्विति। गङ्गादिपुण्यक्षेत्रेष्वित्यर्थः। पात्रेष्विति वा। तपः कृच्छ्रचान्द्रायणादिलक्षणं यज्ञो येषां ते तपोयज्ञाः। योगयज्ञा इति। योगः पातञ्जलाभिमत ईश्वरप्रणिधानात्मकः। आत्मदर्शनयज्ञव्यावृत्त्यर्थमाह— शास्त्रार्थपरिज्ञानमिति। शास्त्रं वेदवेदाङ्गादिरूपम्। संशितव्रताः अपरे यतयः द्रव्ययज्ञास्तपोयज्ञा योगयज्ञाः स्वाध्यायज्ञानयज्ञाश्च भवन्तीत्यन्वयः। नात्र द्रव्ययज्ञादीनामेकस्मिन् पुरुषे समुच्चयः, किन्तु केचिद् द्रव्ययज्ञाः, केचित् तपोयज्ञाः, केचिद् योगयज्ञाः, केचित् स्वाध्याययज्ञाः, केचिज्ज्ञानयज्ञाश्च भवन्तीति। अपरे इति पदस्य आवृत्त्या लभ्यतेऽयमर्थः॥२८॥
 
 [[२४४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Others are sacrificers by their wealth, sacrificers by austerity, sacrificers by Yogas, sacrificers by reading and knowledge, ascetics of rigid vows.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+द्रव्येति । उक्तेभ्योऽपरे केचन मुमुक्षुवो द्रव्ययज्ञाः सत्पात्रेषु नियमेन श्रद्धया द्रव्यनिक्षेपणमयमेवास्माकं यज्ञ इति ये कुर्वन्ति ते द्रव्ययज्ञाः । केचन तपोयज्ञाः तपश्चान्द्रायणप्राजापत्याद्युपवासाअच्तिवेरूपं वा इदमेवास्माकं यज्ञ इति ये कुर्वन्ति ते तपोयज्ञाः । केचन योगयज्ञाः योग आसनप्राणायामादिभिः स्वाङ्गैर्युक्तो लक्ष्ये चित्तस्थैर्यलक्षण एव यज्ञो येषां ते योगयज्ञाः । तथा केचन स्वाध्यायज्ञानयज्ञाः । अन्ते श्रूयमाणो यज्ञशब्दः प्रत्येकं संबध्यते । तेन स्वाध्याययज्ञाः ज्ञानयज्ञा इति रूपद्वयम् । ऽतस्य वा एतस्य यज्ञस्य द्वावनध्यायौ यदात्माऽशुचिर्यदेशःऽ इति श्रुत्युक्तानध्यायद्वयं त्यक्त्वा सर्वदा वेदपारायणमेवास्माकं यज्ञ इत्यध्ययनविधिं नियमेन ये कुर्वन्ति ते स्वाध्याययज्ञाः । तथा केचन ज्ञानयज्ञाः ज्ञानं ज्ञानशास्त्रपरिशीलनमिदं नो यज्ञ इति सदा ये कुर्वन्ति ते ज्ञानयज्ञाः । एवं मोक्षार्थं यतयो यत्नशीलाः संशितव्रतास्तत्र तत्र स्वस्वनिष्ठायां संशितमतितीक्ष्णं व्रतं नियमो येषां ते संशितव्रता बहवः सन्तीति द्रव्यत्यागस्य तपसो योगस्य स्वाध्यायावृत्तेः शास्त्रपरिशीलनस्य च यज्ञत्वं सूचितं भवति ।  
+प्राणायामोऽपि मुमुक्षोः पापक्षयार्थिनो यज्ञ एव सं कर्तव्य इति सूचयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+द्रव्येति । अपरे धनिकाः पुण्यतीर्थेषु यज्ञबुद्ध्या ये द्रव्ययज्ञं कुर्वन्ति ते द्रव्ययज्ञाः । द्रव्ययज्ञाधिकारिणं निरूप्य तपोयज्ञाधिकारिणं निरूपयति—तप इति । अपरे तापसाः कृच्छ्रचान्द्रायणादिकं तपो यज्ञबुद्ध्या ये कुर्वन्ति ते तपोयज्ञाः । योगयज्ञाधिकारिणं प्रकटयति—योगेति । तथा ऽपरे योगिनो यमनियमासनप्राणायामप्रत्याहारधारणाध्यानसमाधिभिः चित्तवृत्तिनिरोधं यज्ञबुद्ध्या ये कुर्वन्ति ते योगयज्ञाः, ‘योगश्चित्तवृत्तिनिरोधः’ इति योगसूत्रात् । स्वाध्याययज्ञाधिकारिणं निरूपयति—स्वाध्यायेति । ऋगाद्यभ्यासः स्वाध्यायः स एव यज्ञो येषां ते स्वाध्याययज्ञाः, ‘स्वाध्यायो ऽध्येतव्यः’ इति श्रुतेः । ज्ञानयज्ञाधिकारिणं निर्दिशति—ज्ञानेति । श्रुत्याचार्योपदेशलब्धं ज्ञानं येषां ते ज्ञानयज्ञाः । व्रतयज्ञाधिकारिणमादिशति— संशितव्रता इति । अपरे सिद्धयर्थं यतन्त इति यतयः सिद्धा उच्यन्ते । संशितान्यस्खलितानि व्रतानि यज्ञबुद्ध्या ये सिद्धाः कुर्वन्ति ते संशितव्रता यतयः सिद्धपदं प्राप्ता इत्यर्थः । यद्वा अस्मिन्श्लोके यज्ञचतुष्टयमेव केचिन्मन्यन्ते । तत्र पूर्वार्धतो यज्ञत्रयं ज्ञेयम् । उत्तरार्धेनैको यज्ञ इति । तत्र यज्ञत्रयस्योक्तत्वाच्चतुर्थं यज्ञमाह—अपर इति । अपरे ब्रह्मापरोक्षार्थं यतन्त इति यतयः संन्यासिनः सम्यक् शितं तीक्ष्णीकृतं व्रतं ब्रह्मचर्याहिंसाऽ-  
+परिग्रहसत्यवचनादिकं येषां ते संशितव्रताः ‘ब्रह्मचर्यमहिंसां चापरिग्रहं च सत्यं च यत्नेनेह रक्षतः’ इत्यादिश्रुत्यनुरोधेनास्खलितस्वाश्रमोचिताचरणव्रतपरायणाः सन्तः स्वाध्यारोपितातद्यज्ञानाम् ‘नेति नेति’ इति निरासकत्वात् स्वाध्यायो वेदान्तः, तच्छ्रवणमनननिदिध्यासनतो यद्ब्रह्मापरोक्षज्ञानं तदेव यज्ञो येषां ते स्वाध्यायज्ञानयज्ञाः कृतकृत्या इत्यर्थः । ‘वेदान्तविज्ञानसुनिश्चितान्थाः संन्यासयोगाद्यतयः शुद्धसत्त्वाः । ते ब्रह्मलोकेषु परान्तकाले परामृताः परिमुच्यन्ति सर्वे ॥ ’ इति श्रुतेः ।  
+केवलहठयोगिनः किं कुर्वन्तीति तत्राह—
 </details>
 </details>
 
@@ -220,6 +244,11 @@ verse.\] Further,
 तपोयज्ञत्वं किं न स्यात् इत्यत आह **तदर्पण एवे**ति। अनेनैव प्रकारेण
 यज्ञत्वसम्पादनं नान्यथेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Yet others are who perform sacrifice with substances, the sacrifice of austerity, the sacrifice of meditation, the sacrifice of studying the Vedas and of acquiring knowledge; all who make great efforts possess self-control and fulfil difficult vows.
+</details>
 </details>
 
 </div>
@@ -243,6 +272,24 @@ verse.\] Further,
 <details><summary>शङ्करनारायणः</summary>
 
 4.27-28 Sarvani etc. Dravyayajnak etc. Again all the activities of their sense-organs, the activities of their mind, and the activities of their vital airs, such as issuing through the mouth and nose, driving down the urine etc., other \[seekers\] established in the fire of concentration, named Yoga, which is the means for subduing the self i.e., the mind, and which is set ablaze by i.e., to be filled with, knowledge. The idea is this : With their intellect that has completely abandoned all other activities due to their concentration on the object, they receive the object that is being perceived on conceived. That has been stated in the Sivopanisad : 'When the intellect, concentrated on a certain object, not rejected, would not go to another object, at that time the meditation, remaining in the core of the objects, blossoms very much.' Thus the Yoga-sacrifices are explained. So far the performers of the material-object-sacrifices, the austerity-sacrifices, and the yoga-sacrifices have been defined. Those, who are the performers of the svadhyaya-knowledge-sacrifices are defined now \[as\] -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+द्रव्ययज्ञास्तपोयज्ञा योगयज्ञास्तथापरे ।  
+स्वाध्यायज्ञानयज्ञाश्च यतयः संशितव्रताः ॥ २८ ॥
+
+प्. १०६) अपाने जुह्वति प्राणं प्राणेऽपानं तथापरे ।  
+प्राणापानगती रुद्धा प्राणायामपरायणाः ॥ २९ ॥
+
+अपरे नियताहाराः प्राणान्प्राणेषु जुह्वति ।
+
+द्रव्येण हविरादिना यज्ञः पाकयज्ञादिर्यागविधिर्येषां, ते  
+द्रव्ययज्ञाः तत्तद्देवतायजनप्रधानक्रतुक्रियानुष्ठायिनः  
+सम्भवन्तीति शेषः । ते च गार्हस्थ्याश्रमवर्तिनः प्राधान्येन अत्र  
+अभिप्रेताः, यतो गृहस्थानामेव द्रव्यसाधने देवयज्ञे मुख्यतया  
+अधिकारः । तत्र पाकयज्ञाः सर्ववर्णसाधारणा यतः शूद्रस्य अपि  
+पाकयज्ञैः स्वयं यजेत् ।
 </details>
 </details>
 
@@ -321,6 +368,16 @@ through austerity, through yoga, and through study and knowledge; others are asc
 (persons of selfrestraint); संशितव्रताः persons of rigid vows.Commentary Some do sacrifice by distributing their wealth to the deserving as charity some offer their Tapas (austerities) as sacrifice some practise the eight limbs of Raja Yoga; viz.; Yama (the five great vows); Niyama
 (the canons of conduct); Asana (posture); Pranayama (restraint of breath); Pratyahara (withdrawal of the senses); Dharana (concentration);
 Dhyana (meditation) and Samadhi (superconscious state); and offer this Yoga as a sacrifice some study the scriptures and offer it as sacrifice.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There are others who sacrifice through gifts, others (again) who sacrifice through penance, and still others who sacrifice through Yoga; while there are others, aspirants of austere vows, who sacrifice through knowledge from scriptural studies.
+</details>
+
+<details><summary>Telang</summary>
+
+Others perform the sacrifice of wealth, the sacrifice of penance, the sacrifice of concentration of mind, the sacrifice of Vedic study, and of knowledge, and others are ascetics of rigid vows.
 </details>
 </details>
 

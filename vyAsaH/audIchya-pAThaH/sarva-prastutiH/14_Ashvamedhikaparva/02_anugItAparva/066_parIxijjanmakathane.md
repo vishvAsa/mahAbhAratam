@@ -29,6 +29,11 @@ title_full = "066 श्रीकृष्णका हस्तिनापु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Meanwhile, Vasudeva of great energy accompanied by the Vrishnis, came to the city called after the elephant. While leaving that city for returning to his own Dwaraka, he had been requested by the son of Dharma to come back.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु वासुदेवोऽपि वीर्यवान्।  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hence, knowing that the time fixed for the horse-sacrifice had come, that foremost of men came back (to the Kuru capital).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -81,6 +91,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Accompanied by the son of Rukmini, by Yuyudhana, by Charudeshna, by Samva, by Gada, by Kritavarman, by the heroic Sarana, by Nisatha, and by the Unmukha, Vasudeva came with Valadeva at the head of the train, with Subhadra also accompanying him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रौक्मिणेयेन सहितो युयुधानेन चैव ह।  
@@ -108,6 +123,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, that hero came for seeing Draupadi and Uttara and Pirtha and for comforting those Kshatriya ladies of distinction who had been bereft of many of their protectors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +163,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding those heroes come, king Dhritarashtra, as also the high-souled Vidura, received them with due honours.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानागतान् समीक्ष्यैव धृतराष्ट्रो महीपतिः।  
@@ -163,6 +188,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That foremost of men, viz., Krishna of great energy, well adored by Vidura and Yuyutsu, continued to reside in the Kuru capital.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैव न्यवसत् कृष्णः स्वर्चितः पुरुषोत्तमः।  
@@ -182,6 +212,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was while the Vrishni heroes, O Janamejaya, were residing in the Kuru city, O king, that thy sire, that slayer of hostile heroes, was born. The royal Parikshit, O monarch, afflicted by the Brahma weapon (of Aswatthaman), upon coming out of the womb, lay still and motionless, for life he had not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +260,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By his birth he had gladdened the citizens but soon plunged them into grief. The citizens, learning of the birth of the prince, uttered a leonine shout.
+
+That noise proceeded to the utmost verge of every point of the compass.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृष्टानां सिंहनादेन जनानां तत्र निःस्वनः।  
@@ -251,6 +293,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon, however, (when it was known that the prince was bereft of life), that noise ceased. With great haste Krishna, his senses and mind considerably affected, with Yuyudhana in his company, entered the inner apartments of the palace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सोऽतित्वरः कृष्णो विवेशान्तःपुरं तदा।  
@@ -271,6 +318,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He beheld his own paternal aunt (Kunti) coming, loudly weeping and calling upon him repeatedly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्वरितमायान्तीं ददर्श स्वां पितृष्वसाम्।  
@@ -290,6 +342,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behind her were Draupadi and the famous Subhadra, and the wives of the relatives of the Pandavas, all weeping piteously.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +394,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meeting Krishna, Kunti, that daughter of the Bhoja race, said unto him, O foremost of monarchs, these words in a voice chocked with tears, 'O Vasudeva, O mighty-armed hero, Devaki by having borne thee, has come to be regarded as an excellent genetrix. Thou art our refuge, and our glory. This race (of Pandu) depends upon thee for its protector.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेव महाबाहो सुप्रजा देवकी त्वया।  
@@ -356,6 +418,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Yadava hero, O puissant one, this child of thy sister's son, has come out of the womb, slain by Aswatthaman. O Kesava, do thou revive him. O delighter of the Yadavas, even this was vowed by thee, O puissant one, when Aswatthaman had inspired the blade of grass into a Brahma-weapon of mighty energy. Indeed, O Kesava, thy words were even these, I shall revive that child if he comes out of the womb dead.--That child, O son, has been born dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +444,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold him, O foremost of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया ह्येतत् प्रतिज्ञातमैषीके यदुनन्दन।  
@@ -396,6 +468,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee, O Madhava, to rescue Uttara and Subhadra and Draupadi and myself, and Dharma's son (Yudhishthira), and Bhima and Phalguna, and Nakula, and the irresistible Sahadeva. In this child are bound the life-breaths of the Pandavas and myself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +514,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of the Dasarha race, on him depends the obsequial cake of Pandu, as also of my father-in-law, and of Abhimanyu too, blessed be thou, that darling nephew of thine who was so very like unto thee. Do thou accomplish today what will be beneficial to all these.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् प्राणाःसमायत्ताः पाण्डवानां ममैव च।  
@@ -463,6 +545,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I urge thee earnestly, O Janarddana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्योश्च भद्रं ते प्रियस्य सदृशस्य च।  
@@ -482,6 +569,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Uttara, O slayer of foes, always repeats the words said unto her by Abhimanyu. Without doubt, O Krishna, those words were highly agreeable to her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +596,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of the Dasarha race, Arjuna's son said unto this daughter of Virata,--Thy son, O blessed girl, will go to my maternal uncles. Taking up his residence with the Vrishnis and Andhakas, he will obtain from them the science of arms, indeed, diverse wonderful weapons and the whole of the science of politics and morality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +636,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even these were the words, O son, that that slayer of hostile heroes, viz., the son of Subhadra, that irresistible hero, said unto Uttara. from his affection for her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +682,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O slayer of Madhu, bowing our heads unto thee, we pray thee for making those words of Abhimanyu true. In view also of the time that has come, do thou accomplish what is highly beneficial.
+
+Having said these words unto that hero of the Vrishni's race, Pritha of large eyes, raised her arms upwards and with the other ladies in her company, fell down on the Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु वार्ष्णेयं पृथा पृथुललोचना।  
@@ -599,6 +708,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of them, with eyes rendered muddy by tears, repeatedly exclaimed, saying, 'Alas, the son of Vasudeva's nephew has been born dead.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +739,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After Kunti had said so, Janarddana took hold of her, O Bharata, and gently raising her from the Earth, comforted her as follows.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

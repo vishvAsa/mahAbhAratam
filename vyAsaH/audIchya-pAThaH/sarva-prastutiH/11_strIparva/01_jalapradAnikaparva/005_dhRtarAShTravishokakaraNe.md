@@ -29,6 +29,11 @@ title_full = "005 गहन वनके दृष्टान्तसे स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, ‘Tell me in detail everything about the ways of that intelligence by which this wilderness of duties may be safely covered.’
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं धर्मगहनं बुद्ध्या समनुगम्यते।  
@@ -58,6 +63,11 @@ _धृतराष्ट्रने कहा—_ विदुर! यह ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vidura said, ‘Having bowed down to the Self-create, I will obey thy behest by telling thee how the great sages speak of the wilderness of life. A certain brahmana, living in the great world, found himself on one occasion in a large inaccessible forest teeming with beasts of prey.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +115,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It abounded on every side with lions and other animals looking like elephants, all of which were engaged in roaring aloud. Such was the aspect of that forest that Yama himself would take fright at it. Beholding the forest, the heart of the brahmana became exceedingly agitated. His hair stood on end, and other signs of fear manifested themselves, O scorcher of foes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहव्याघ्रगजर्क्षौघैरतिघोरं महास्वनैः ।  
@@ -136,6 +151,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Entering it, he began to run hither and thither, casting his eyes on every point of the compass for finding out somebody whose shelter he might seek.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +208,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wishing to avoid those terrible creatures, he ran in fright. He could not succeed, however, in distancing them or freeing himself from their presence. He then saw that that terrible forest was surrounded with a net, and that a frightful woman stood there, stretching her arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +271,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That large forest was also encompassed by many five-headed snakes of dreadful forms, tall as cliffs and touching the very heavens. Within it was a pit whose mouth was covered with many hard and unyielding creepers and herbs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चशीर्षधरैर्नागैः शैलैरिव समुन्नतैः ॥ ९ ॥  
@@ -271,6 +301,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The brahmana, in course of his wanderings, fell into that invisible pit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +333,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He became entangled in those clusters of creepers that were interwoven with one another, like the large fruit of a jack tree hanging by its stalk. He continued to hang there, feet upwards and head downwards. While he was in that posture, diverse other calamities overtook him. He beheld a large and mighty snake within the pit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पपात स द्विजस्तत्र निगूढे सलिलाशये ॥ ११ ॥  
@@ -323,6 +363,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He also saw a gigantic elephant near its mouth. That elephant, dark in complexion, had six faces and twelve feet. And the animal gradually approached that pit covered with creepers and trees. About the twigs of the tree (that stood at the mouth of the pit), roved many bees of frightful forms, employed from before in drinking the honey gathered in their comb about which they swarmed in large numbers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +401,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Repeatedly they desired, O bull of Bharata’s race, to taste that honey which though sweet to all creatures could, however, attract children only. The honey (collected in the comb) fell in many jets below. The person who was hanging in the pit continually drank those jets.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +514,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Employed, in such a distressful situation, in drinking that honey, his thirst, however, could not be appeased.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां मधूनां बहुधा धारा प्रस्रवते तदा ॥ १८ ॥  
@@ -495,6 +550,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unsatiated with repeated draughts, the person desired for more. Even then, O king, he did not become indifferent to life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चास्य तृष्णा विरता पिबमानस्य संकटे ॥ १९ ॥  
@@ -520,6 +580,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even there, the man continued to hope for existence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +614,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A number of black and white rats were eating away the roots of that tree. There was fear from the beasts of prey, from that fierce woman on the outskirts of that forest, from that snake at the bottom of the well, from that elephant near its top, from the fall of the tree through the action of the rats, and lastly from those bees flying about for tasting the honey.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -591,6 +661,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that plight he continued to dwell, deprived of his senses, in that wilderness, never losing at any time the hope of prolonging his life.’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

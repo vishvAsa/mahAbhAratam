@@ -29,6 +29,11 @@ title_full = "052 भीष्मका अपनी असमर्थता �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Hearing these words of Krishna fraught with Morality and profit, Santanu's Bhishma, answered him in the following words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णस्य तद् वाक्यं धर्मार्थसहितं हितम्।  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'O master of all the worlds, O mighty-armed one, O Siva, O Narayana, O thou of unfading glory, hearing the words spoken by thee I have been filled with joy. But what words (of instruction), O master of speech, can I say in thy presence, when especially in all the subjects of speech have been dealt with in the speech?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever in either world should be done or is done, proceeds from thy intelligent self, O god! That person who is competent to discourse on the subject of heaven in the presence of the chief of the gods himself is competent to discourse on the interpretation of morality and pleasure and profit and salvation in thy presence. My mind, O slayer of Madhu, is exceedingly agitated by the pain of arrow-wounds. My limbs are weak. My understanding is not clear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च किंचित् क्वचिल्लोके कर्तव्यं क्रियते च यत्।  
@@ -144,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am so afflicted, O Govinda, by these shafts resembling poison or fire that I have not power to utter anything. My strength is abandoning me. My life-breaths are hastening to leave me. The very vitals of my body are burning.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शराभितापाद् व्यथितं मनो मे मधुसूदन।  
@@ -184,6 +204,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My understanding is clouded. From weakness my utterance is becoming indistinct. How then can I venture to speak?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलं मे प्रजहातीव प्राणाः संत्वरयन्ति च।  
@@ -204,6 +229,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O enhancer of (the glory of) Dasarha's race, be gratified with me. O mighty-armed one, I will not say anything. Pardon me (for my unwillingness).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दौर्बल्यात् सज्जते वाङ् मे स कथं वक्तुमुत्सहे।  
@@ -223,6 +253,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The very master of speech (Vrihaspati), in speaking in thy presence, will be overcome by hesitation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +319,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I cannot any longer distinguish the points of the compass, nor the sky from the earth! Through thy energy, O slayer of Madhu, I am only barely alive.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं त्वयि स्थिते कृष्णे शाश्वते लोककर्तरि।  
@@ -309,6 +349,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, thyself speak for the good of king Yudhishthira the just, for thou art the ordainer of all the ordinances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपन्नमिदं वाक्यं कौरवाणां धुरन्धरे।  
@@ -328,6 +373,15 @@ _भगवान् श्रीकृष्ण बोले—_ भीष्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How, O Krishna, when thou, the eternal creator of the universe, art present, can one like me speak (on such subjects) like a disciple in the presence of the preceptor?' [^g12_12_52_2_n1]
+
+[^g12_12_52_2_n1]: The Vedas constitute the speech of the Supreme Being. Everything about morality occurs in them.
+
+"Vasudeva said, 'The words spoken by thee are worthy of thee that art the foremost one of Kuru's race, thee that art endued with great energy, thee that art of great soul, and thee that art possessed of great patience and conversant with every subject. Regarding what hast thou said unto me about the pain of thy arrow-wounds, receive, O Bhishma, this boon that I grant thee, O puissant one, from my grace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +409,11 @@ _भगवान् श्रीकृष्ण बोले—_ भीष्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Discomfort and stupefaction and burning and pain and hunger and thirst shall not, O son of Ganga, overcome thee, O thou of unfading glory!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते ग्लानिर्न ते मूर्छा न दाहो न च ते रुजा।  
@@ -381,6 +440,11 @@ _भगवान् श्रीकृष्ण बोले—_ भीष्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy perceptions and memory, O sinless one, shall be unclouded.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानानि च समग्राणि प्रतिभास्यन्ति तेऽनघ।  
@@ -406,6 +470,11 @@ _भगवान् श्रीकृष्ण बोले—_ भीष्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The understanding shall not fail thee. The mind, O Bhishma, freed from the qualities of passion and darkness, will always be subject to the quality of goodness, like the moon emerged from the clouds. Thy understanding will penetrate whatever subject connected with duty, morality, or profit, thou wilt think upon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वस्थं च मनो नित्यं तव भीष्म भविष्यति।  
@@ -425,6 +494,11 @@ _भगवान् श्रीकृष्ण बोले—_ भीष्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O tiger among kings, obtaining celestial vision, thou wilt, O thou of immeasurable prowess, succeed in beholding the four orders of created things.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +568,13 @@ _भगवान् श्रीकृष्ण बोले—_ भीष्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with the eye of knowledge, thou wilt, O Bhishma, behold, like fishes in a limpid stream, all created things that thou mayst endeavour to recollect!' [^g12_12_52_3_n1]
+
+[^g12_12_52_3_n1]: Literally, 'Everything thou knowest shall appear to thee by inward light.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संसरन्तं प्रजाजालं संयुक्तो ज्ञानचक्षुषा।  
@@ -524,6 +605,11 @@ _भगवान् श्रीकृष्ण बोले—_ भीष्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then those great Rishis, with Vyasa amongst them, adored Krishna with hymns from the Richs, the Yajuses, and the Samans.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते व्याससहिताः सर्व एव महर्षयः।  
@@ -543,6 +629,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A celestial shower of flowers belonging to every season fell on that spot where he of Vrishni's race, with Ganga's son and the son of Pandu were.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +660,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Celestial instruments of every kind played in the welkin and the tribes of Apsaras began to sing. Nothing of evil and no portent of any evil kind were seen there. An auspicious, pleasant, and pure breeze, bearing every kind of fragrance, began to blow. All the points of the compass became clear and quiet, and all the animals and birds began to rove in peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +718,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon after, like a fire at the extremity of a great forest, the divine Surya of a thousand rays was seen to descend to the west.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुहूर्ताद् भगवान् सहस्रांशुर्दिवाकरः।  
@@ -648,6 +749,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great Rishis then, rising up, saluted Janardana and Bhishma and king Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महर्षयः सर्वे समुत्थाय जनार्दनम्।  
@@ -667,6 +773,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon this, Kesava, and the sons of Pandu, and Satyaki, and Sanjaya, and Saradwata's son Kripa, bowed in reverence to those sages. Devoted to the practice of righteousness, those sages, thus worshipped by Kesava and others, speedily proceeded to their respective abodes, saying, 'We will return tomorrow.' After this, Kesava and the Pandavas, saluting Bhishma and circumambulating him, ascended their handsome cars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +851,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those heroes then proceeded, accompanied by many other cars decked with golden Kuvaras, and infuriated elephants looking like mountains and steeds fleet as Garudas, and foot-soldiers armed with bows and weapons. That army, moving with great speed, proceeded in two divisions, one in the van and the other in the rear of those princes. The scene resembled the two currents of the great river Narmada at the point where it is divided by the Rikshavat mountains standing across it. Gladdening that great host, the divine Chandramas rose before it in the firmament, once more inspiring with moisture, by his own force, the terrestrial herbs and plants whose juice had been sucked up by the Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथैः काञ्चनचित्रकूबरै-  
@@ -805,6 +921,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that bull of Yadu's race and the sons of Pandu, entering the (Kuru) city whose splendour resembled that of the city of Indra itself, proceeded to their respective mansions like tired lions seeking their caves.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

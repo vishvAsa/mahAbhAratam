@@ -29,6 +29,11 @@ title_full = "292 मार्कण्डेयजीके द्वारा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'It was thus, O mighty-armed one, that Rama of immeasurable energy had suffered of old such excessive calamity in consequence of his exile in the woods!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाबाहो रामेणामिततेजसा ।  
@@ -54,6 +59,11 @@ _मार्कण्डेयजी कहते हैं—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O tiger among men, do not grieve, for, O chastiser of foes, thou art Kshatriya! Thou too treadest in the path in which strength of arms is to be put forth,--the path that leadeth to tangible rewards. Thou hast not even a particle of sin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा शुचः पुरुषव्याघ्र क्षत्रियोऽसि परंतप।  
@@ -78,6 +88,11 @@ _मार्कण्डेयजी कहते हैं—_ महाबा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even the celestials with Indra at their head, and the Asuras have to tread in the path that is trod by thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +120,11 @@ _मार्कण्डेयजी कहते हैं—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was after such afflictions that the wielder of the thunderbolt, aided by the Maruts, slew Vritra, and the invincible Namuchi and the Rakshasi of long tongue! He that hath assistance, always secureth the accomplishment of all his purposes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहत्य निहतो वृत्रो मरुद्‌भिर्वज्रपाणिना।  
@@ -124,6 +144,11 @@ _मार्कण्डेयजी कहते हैं—_ महाबा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What is that which cannot be vanquished in battle by him that hath Dhananjaya for his brother? This Bhima, also, of terrible prowess, is the foremost of mighty persons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +170,11 @@ _मार्कण्डेयजी कहते हैं—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The heroic and youthful sons of Madravati again are mighty bowmen. With allies such as these, why dost thou despair, O chastiser of foes?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं च बलिनां श्रेष्ठो भीमो भीमपराक्रमः।  
@@ -165,6 +195,11 @@ _मार्कण्डेयजी कहते हैं—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These are capable of vanquishing the army of the wielder himself of the thunderbolt with the Maruts in the midst.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एभिः सहायैः कस्मात् त्वं विषीदसि परंतप।  
@@ -184,6 +219,11 @@ _मार्कण्डेयजी कहते हैं—_ महाबा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having these mighty bowmen of celestial forms for thy allies, thou, O bull of Bharata race, art sure to conquer in battle all thy foes!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +252,11 @@ _मार्कण्डेयजी कहते हैं—_ महाबा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, this Krishna, the daughter of Drupada, forcibly abducted by the wicked-minded Saindhava from pride of strength and energy, hath been brought back by these mighty warriors after achieving terrible feats! Behold, king Jayadratha was vanquished and lay powerless before thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +288,11 @@ _मार्कण्डेयजी कहते हैं—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The princess of Videha was rescued with almost no allies by Rama after the slaughter in battle of the Ten-necked Rakshasa of terrible prowess!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असहायेन रामेण वैदेही पुनराहृता।  
@@ -263,6 +313,11 @@ _मार्कण्डेयजी कहते हैं—_ महाबा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the allies of Rama (in that contest) were monkeys and black-faced bears, creatures that were not even human! Think of all this, O king in thy mind!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य शाखामृगा मित्राण्यृक्षाः कालमुखास्तथा।  
@@ -282,6 +337,11 @@ _मार्कण्डेयजी कहते हैं—_ महाबा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O foremost of Kurus, grieve not for all (that hath occurred), O bull of the Bharata race! Illustrious persons like thee never indulge in sorrow, O smiter of foes!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +367,11 @@ _मार्कण्डेयजी कहते हैं—_ महाबा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "It was thus that the king was comforted by Markandeya. And then that high-souled one, casting off his sorrows, once more spoke unto Markandeya."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

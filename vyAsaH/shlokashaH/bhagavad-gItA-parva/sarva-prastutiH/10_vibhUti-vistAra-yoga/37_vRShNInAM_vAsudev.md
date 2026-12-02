@@ -40,6 +40,11 @@ title = "37 वृष्णीनां वासुदेवोऽस्मि"
 
 10.37 Here the Supreme Vibhuti (manifestation) is that of being the son of Vasudeva, because no other meaning is possible. Of sons of Pandu, I am Dhananjaya or Arjuna. Of sages who perceive truth by meditation, I am Vyasa. The seers are those who are wise.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of the Vṛishṇisfootnote{See Geneal: Tree at end, Lec: I.} I am Vāsudeva; of the Pāṇḍavas, Dhanañjayafootnote{'The Conqueror of wealth'=Arjuna.}; of the Munīs also, I am Vyāsa; (and) of Sages, I am Uśanas.footnote{Uśanas=Śukra=the Son of Bhṛigu,=the priest, and preceptor of the Daityas.}
+</details>
 </details>
 
 </div>
@@ -96,11 +101,28 @@ know the past, present and future), I am the omniscient Usanas
 सूक्ष्मार्थविवेकिनां मध्ये उशना कविरिति ख्यातः शुक्रोऽहम्।
 </details>
 
+
 <details><summary>रामरायः - ३७</summary>
 
 वृष्णीनामिति। वृष्णयो यादवाः। कोऽसौ वासुदेवः? अत आह— अयमेवेति। तव यस्मिन् सखेति बुद्धिः स वसुदेवसूनु- रित्यर्थः। रामावतारवत् कृष्णावतारस्यापीश्वरे कल्पितत्वादीश्वरविभूतित्वम्। धनं जयतीति धनञ्जयः इति व्युत्पत्त्या निखिलराज- विजयित्वरूपोत्कर्षः सिद्धोऽर्जुनस्येति द्योत्यते। कृष्णार्जुनयोर्नरनारायणावतारत्वेन कृष्णस्येवार्जुनस्यापि विष्ण्ववतारत्वाद् वा उत्कर्षः। नरनारायणौ हि विष्ण्वंशसम्भूतावृषी। 
 
 अत्र वृष्णीनामहमिति, पाण्डवानां त्वमिति चोक्तेऽस्मत्त्वच्छब्दाभ्यां ग्रहणमात्मनः स्यात्। वासुदेवो धनञ्जयः इत्युक्ते तु यो वसुदेवाज्जातः स कार्यकरणसङ्घात एव वासुदेवशब्देन, येन शत्रूणां धनं जितं स सङ्घात एवार्जुनशब्देन च ग्राह्यः स्यात्। तयोश्च सङ्घातयोरीश्वरविभूतित्वं युक्तमीश्वरे कल्पितत्वाद् , आत्मनस्तु न युक्तमात्मन एवेश्वरत्वादिति बोध्यम्। मुनयो मननशीलाः सर्वपदार्थज्ञा वा। तेषां मध्ये व्यासः उत्कृष्टः, आत्मस्वरूपमननशीलत्वात् सूत्रपुराणादिप्रबन्धकर्तृत्वेन वेदविभाजनेन च सर्वज्ञत्वाच्च। वेदान् व्यस्यति विभजतीति हि व्यास इति व्युत्पत्तिः। ‘व्यासो नारायणो हरि’रिति नारायणांशत्वाद्वा व्यासस्योत्कर्षः। क्रान्तदर्शिनो दूरदृष्टयः। भूतभविष्यद्वृत्तान्तवेदनशीला इति यावत्। उशना शुक्रः कविरिति पर्यायाः। उशनाभिधः कविः शुक्रोऽहमित्यर्थः। शुक्रस्य विपश्चित्प्राथम्यं तु ‘न कश्चिन्नोपनयते पुमानन्यत्र भार्गवात्। शेषसम्प्रतिपत्तिस्तु बुद्धिमत्स्ववतिष्ठते’ इति प्रसिद्धम्। नीतिशास्त्रादिकर्तृत्वाच्च॥३७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of the Vrishnis I am Vâsudeva, of the Pândavas I am Dhananjaya, and of the saints I am Vyâsa, of the sages I am Usanâs the sage.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+वृष्णीनामिति । कवीनां तत्त्वज्ञानां मध्ये उशना शुक्नोऽहम् ३७
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+वृष्णीनामिति । वृष्णीनां मध्ये वसुदेवस्यापत्यमहमस्मीत्याहवासुदेव इति । परमार्थतत्त्वोपदेष्टृत्वात् । पाण्डवानां त्वमेवाहमित्याहधनंजय इति । मुनीनां वेदार्थमननशीलानां व्यासो ऽप्यहमित्याहव्यास इति । कवीनां क्रान्तदर्शिनां शुक्नो ऽस्मीत्याह—उशना कविरिति । कविशब्दो ऽत्र यौगिको न रूढः ।  
+दण्डनीतिमौनज्ञानानि मदैश्वर्यत्वेनोपास्यानीत्याह—
 </details>
 </details>
 
@@ -137,6 +159,11 @@ know the past, present and future), I am the omniscient Usanas
 इत्यर्थः; स व्यासः। कुतः वीति हेतोः। कोऽर्थः तमपोऽर्थो हि विशब्दः उत्तरत
 उपरिष्टात् यच्च किञ्चिदिति भगवतः सर्वगतत्वे प्रमाणम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of the Vrishnis I am Vasudeva; of the Pandavas, Dhananjaya; of the sages too I am Vyasa; of the learned, Usana the learned;
+</details>
 </details>
 
 </div>
@@ -146,12 +173,18 @@ know the past, present and future), I am the omniscient Usanas
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.37 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+वृष्णीनां वासुदेवोऽस्मि पाण्डवानां धनञ्जयः ।  
+मुनीनामप्यहं व्यासः कवीनामुशना कविः ॥ ३७ ॥
 </details>
 </details>
 
@@ -230,6 +263,16 @@ among the sages I am Vyasa; among the Poets I am Usanas, the poet.
 10.37 वृष्णीनाम among the Vrishnis; वासुदेवः Vaasudeva; अस्मि (I) am;
 पाण्डवानाम् among the Pandavas; धनञ्जयः Dhananjaya; मुनीनाम् among the sages; अपि also; अहम् I; व्यासः Vyasa; कवीनाम् among poets; उशनाः
 Usanas; कविः the poet.Commentary Vrishnis are Yadavas or the descendants of Yadu. I am the foremost among them.Usanas is Sukracharya; the preceptor of the demons.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of the Vrishnis I am Vāsudeva, of the Pāṇḍavas I am Dhananjaya (Arjuna), of sages I am Vyāsa, of seers I am the seer Ushanas.
+</details>
+
+<details><summary>Telang</summary>
+
+I am Vâsudeva among the descendants of Vrishni, and Arguna among the Pândavas. Among sages also, I am Vyâsa; and among the discerning ones, I am the discerning Usanas.
 </details>
 </details>
 

@@ -43,6 +43,11 @@ title = "36 अवाच्यवादांश्च बहून्"
 
 2.36 Moreover, your enemies, the sons of Dhrtarastra, will make many remarks unutterably slanderous and disparaging to heroes, saying, 'How can this Partha stand in the presence of us, who are heroes, even for a moment; His prowess is elsewhere than in our presence.' Can there be anything more painful to you than this; You yourself will understand that death is preferable to subjection to disparagement of this kind. Sri Krsna now says that for a hero, enemies being slain by oneself and oneself being slain by enemies are both conducive to supreme bliss.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘They will also be using language (to thee) unutterable and derogatory, and speak of thy ability with contumely. Is there anything more painful than this?’
+</details>
 </details>
 
 </div>
@@ -118,11 +123,29 @@ is no greater pain than it.
 ततोऽधिकं किमपि दुःखं तास्तीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ३६</summary>
 
 अवाच्येति। वक्तुमयोग्या अवाच्याः॥३६॥
 
 [[९९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thy enemies, too, scorning thy power, will talk many abusive words. What is more painful than that?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अवाच्यवादानिति । अहिताः शत्रवो दुर्योधनकर्णविकर्णादयस्तव सामर्थ्यमत्रादृश्यमानं पौरुषं पराक्रमं च निन्दन्तः रणात्पलायितवतस्तव शौर्यं किमिति कुत्सयन्तः सन्तश्चावाच्यवादान् वक्तुमनर्हानवाच्यान् वादान् धिक्शब्दपूर्वकान् दूषणशब्दानेकधा इतो वदिष्यन्ति । ततः कर्णकठोरेभ्यो मर्मघातिभ्यो दूषणवचनेभ्यो दुःखतरं क्षत्रियस्याभिमानिनः शूरस्य किंतु किमस्ति । न ततोऽन्यद्दुःखतरमस्तीत्यर्थः ।  
+ननु युद्धे कृते गुर्वादिबधवशाच्छिष्टनिन्दा स्यादकृते शत्रुनिन्दा स्यादुभयथापि निन्दादुःखमेव फलाय भवति न ततोऽन्यदस्तीत्याशङ्कायां न कृते युद्धे यागवद्युद्धस्य स्वधर्मत्वादुर्वादिहिंसायाः पशुहिंसावत्तदन्तःपातित्वान्न शिष्टनिन्दा नापि च शत्रुनिन्दास्ति जयेऽप्यजये च युद्धेन इष्टफलमस्तीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अवाच्येति । तवाहिताः शत्रवः त्वत्सामर्थ्यं पराक्रमं निन्दन्तः सन्तो बहूनवाच्यवादान् अवक्तव्यशब्दान् वदिष्यन्ति । भीष्मादिवधप्रयुक्तक्लेशतः स्वसामर्थ्यनिन्दा सोढुं शक्येति तत्राह—तत इति । ततः स्वनिन्दाप्रयुक्तदुःखात् दुःखतरं किमस्ति ? न किमपीत्यर्थः ।  
+ऽ यद्वा जयेमऽ इत्यादि यदुक्तं तत्राह—
 </details>
 </details>
 
@@ -140,6 +163,11 @@ is no greater pain than it.
 
 ॥2.36॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thine enemies will utter many a reproach unworthy to be spoken, slandering thy prowess and ability; than which what could possibly be greater misery?
+</details>
 </details>
 
 </div>
@@ -149,13 +177,18 @@ is no greater pain than it.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.34 2.38॥ यद्भयाच्च भवान् युद्धात् निवर्तते +++(K निवर्तेत)+++ तदेव शतशाखमुपनिपतिष्यति भवत इत्याह  
-अथ चेत्यादि। श्लोकपञ्चकमिदम् अभ्युपगम्यवादरूपमुच्यते +++(N उपगम्य)+++ यदि लौकिकेन व्यवहारेणास्ते भवान् तथाप्यवश्यानुष्ठेयमेतत्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.36 See Comment under 2.37
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अवाच्यवादांश्च बहून्वदिष्यन्ति तवाहिताः ।  
+निन्दन्तस्तव सामर्थ्यं ततो दुःखतरं नु किम् ॥ ३७ ॥
 </details>
 </details>
 
@@ -224,6 +257,16 @@ is no greater pain than it.
 many; वदिष्यन्ति will say; तव thy; अहिताः enemies; निन्दन्तः cavilling;
 तव thy; सामर्थ्यम् power; ततः than this; दुःखतरम् more painful; नु
 indeed; किम् what.Commentary There is really no pain more unbearable and tormenting that that of slander thus incurred.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And your enemies will be saying many unmentionable things, decrying your prowess. What can be more painful than that?
+</details>
+
+<details><summary>Telang</summary>
+
+Your enemies, too, decrying your power, will speak much about you that should not be spoken. And what, indeed, more lamentable than that?
 </details>
 </details>
 

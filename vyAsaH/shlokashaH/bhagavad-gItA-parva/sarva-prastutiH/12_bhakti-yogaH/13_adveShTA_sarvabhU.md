@@ -49,6 +49,11 @@ pleasure and pain) due to the inevitable contact of sense-objects. He is
 'self-restrained', namely, he controls the activities of his mind. He is
 of 'firm conviction' regarding the meanings taught in the science of the self. His 'mind and reason are dedicated to Me' i.e., his mind and reason are dedicated to Me in the form 'Bhagavan Vasudeva alone is propitiated by disinterested activities, and when duly propitiated, He wil bring about for me the direct vision of the self.' Such a devotee of mine, i.e., who works in this manner as a Karma Yogin, is dear to Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso is non-hater of any being, benign and clement, exempt from selfishness and self-love, unaffected by pain and pleasure, patient;
+</details>
 </details>
 
 </div>
@@ -195,6 +200,7 @@ unperturbed even when abused or assaulted;
 दुःखसुखे यस्य सः। अतएव क्षमी आक्रोशनताडनादिनापि न विक्रियामापद्यते।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 ननु अविदुषामेव कर्मयोगः कर्मफलत्यागाच्छ्रेयः साधनमिति कथमुच्यते? विदुषामपि स एवेत्यत आह— अत्र चेति। अत्र प्रकरणे। आत्मेश्वरभेदम् आत्मनःसकाशाद् ईश्वरस्य भेदम्। अज्ञानकार्यमिदं भेददर्शनमिति भावः। कर्मानुष्ठानादि चेति। उक्तमिति शेषः। आदिपदात् फलत्यागस्य ग्रहणम्। न च भेदमाश्रित्योक्तमिति कथं वक्तुं शक्यत इति वाच्यम् ; उपास्यस्य विश्वरूपस्य उपासकस्य स्वस्य च भेदं विना उपासनायोगात्। विश्वरूपे देवे ईश्वरभ्रमं, मनुष्यदेहे जीवभ्रमं च विधाय हि विश्वरूपं भक्तो ध्यायति। यज्ञादिकं कर्मापि ‘इन्द्रादिराराध्यदेवता मत्तोऽन्यः, आराधको ब्राह्मणोऽहमन्यः’ इति भेदबुद्धिना[^१_५७६] हि क्रियते। तस्माज्जीवेश्वरभेदमा- श्रित्यैव विश्वरूपध्यानादिकमत्रोक्तम्। स च भेदोऽज्ञविषय इति प्रकृतवचनान्यप्यज्ञविषयाण्येव। किमत्र लिङ्गम्? अत आह— अथैतदिति। अशक्तिर्ह्यज्ञानकार्यम्। किमनेनाशक्तिवचनेन सूचितम्? अत आह— नेति। अज्ञस्याक्षरोपासनं, विज्ञस्य कर्मयोगश्च नोपपद्यत इति सूचितं भगवतेत्यर्थः। अशक्तस्याज्ञस्यैव योगादिविधानात् शक्तस्य विज्ञस्य तन्न विहितमिति गम्यत इति भावः। 
@@ -245,6 +251,26 @@ unperturbed even when abused or assaulted;
 
 ममप्रत्यय इति। देहादौ ममायमिति ज्ञानम्। अहम्प्रत्यय इति। देहादावहमित्यभिमानः। इदं द्वयं ह्यज्ञानामस्ति `-`ब्राह्मणोऽहं ज्योतिष्टोमं करोमीति, मम हस्ते कृष्णमृगशृङ्गोऽस्तीति च तेषां प्रत्ययात्। संन्यासी तु - नाहं देहादिः, न मम देहादिना कोऽपि सङ्गो ऽसङ्गस्येति च प्रत्येतीति तद्द्वयरहितः। समेति। द्वेषजनकं दुःखं, रागजनकं सुखम् ; दुःखजनके द्वेषाभावः, सुखजनके रागाभावश्च यस्य स उच्यते समदुःखसुख इति। द्वेषप्रवर्तकं दुःखं, रागप्रवर्तकं सुखं च स्वनिष्ठद्वेषप्रवर्तकत्वरागप्रवर्तकत्वरूपविरुद्धधर्मप्रहाणेन परस्परं समं भवति। द्वेषजनकत्वरहिते दुःखे, रागजनकत्वरहिते सुखे च गुणत्वरूपस्य वस्तुत्वरूपस्य वा समानस्यैव धर्मस्य सत्त्वात् , अत उक्तम् — समदुःखसुख इति। समे तुल्ये द्वेषप्रवर्तकत्वरागप्रवर्तकत्वरूपधर्माभावात् पदार्थत्वरूपेण परस्परं समाने सुखदुःखे यस्य स समदुःखसुखः। इदं चोक्तं प्राक् ‘दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः’ इति। इदं च समदुःखसुखत्वम् — सर्वं मिथ्येति, निर्विशेषचिन्मात्रोऽहमिति च ज्ञानाभावे न सिध्येदेवेति ज्ञानिन एवायं धर्मः। आक्रुष्टोऽधिक्षिप्तः, अभिहतस्ताडितो वा योऽविक्रिय आस्ते स क्षमीत्युच्यते। अयं च देहादावहङ्कारममकारशून्यस्य ज्ञानिन एव धर्मः। सति त्वभिमाने ताडनादिजन्यदुःखादिविकारः स्यादेव। अभिमानाभावे तु वल्मीकत्यक्तसर्पनिर्मोकताडनादिना यथा सर्पस्य न कोपादिविकारः, तथाऽमुष्यापि। सर्पस्य निर्मोक इव ज्ञानिनो देहेऽपि अहम्ममाभिमानाभावस्य तुल्यत्वात्। कर्मिणस्तु अभिमानसत्त्वान्न क्षमा॥१३॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who hates no single being, who is friendly and compassionate to all, who is free from attachment and egoism, to whom pain and pleasure are equal, who is enduring, ever content and balanced in mind, self-controlled, and possessed of firm conviction, whose thought and reason are directed to Me, he who is (thus) devoted to Me is dear to Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अद्वेष्टेत्यादिना । सर्वभूतानां सर्वेषामपि प्राणिनामद्वेष्टा द्वेषो नामाप्रीतिस्तामात्मन उपद्रवं कुर्वतोऽपि जन्तोर्यस्य कस्यापि न करोति मनोवाक्कायकर्मभिर्नाचरतीत्यद्वेष्टा । निर्विकल्पसमाधिनिष्ठया निर्मूलितभेदप्रत्ययत्वादहमेवेदं सर्वमिति सर्वात्मभावापन्नस्य विदुषो द्वैतप्रत्ययानुत्पत्तौ स्वस्वरूपे सर्वत्र प्रीतिमत्तया द्वेषबुद्ध्यसंभवात्सर्वेषामपि भूतानामद्वेष्टैव भवति ब्रह्मविद्यतिः । सत्येकस्मिन् रागे तदपकारिषु द्वेषः स्यात्सर्वात्मभावापन्नस्यैकत्र रागासंभवाद्विदुषो युक्तं सर्वभूताद्वेष्टृत्वं । अद्वेष्टेत्युक्त्या विदुषो रागद्वेषाद्यभावस्तेन मुक्तेः प्रतिबन्धाभावश्च सूचितो भवति । किंच सर्वेषां भूतानां मित्रवदनुकूलतया वर्तत इति मैत्रः स्वात्मभूतेषु भूतेषु सर्वत्र मित्रवद्वर्तनं विदुषो युक्तम् । मित्रत्वसिद्धेः कारणमाह—करुण इति । करुणयैव सर्वेषामानुकूल्ये वर्तते नतु गुणबुद्ध्या गुणस्यापि दोषवद्बन्धकत्वात् । करुण इत्यत्र मत्वर्थेऽच्प्रत्ययः । अद्वेष्टृत्वादिधर्मत्रितयसिद्धेः कारणमाह—निर्मम इति । परदेहवत्स्वदेहान्निर्गतो ममभावो यस्य स निर्ममः । रागद्वेषहेतोर्ममतावन्धान्निर्मुक्त इत्यर्थः । तदभावादेवामुष्याद्वेष्टृत्वादिकर्मत्रितयसिद्धिः । निर्ममत्वसिद्धेः कारणमाहनिरहंकार इति । ब्रह्मैवाहमिति परे ब्रह्मण्येवात्मभावापत्त्या देहान्निःशेषेण निर्गताहंबुद्धिर्यस्य स निरहंकारः निरन्तरब्रह्मनिष्ठया ब्रह्मण्येव निरूढात्मबुद्धेरेव देहादावहंभावो विच्छिद्यते तत एव निर्ममत्वं सिध्यति । नहि देहेऽहंबुद्धौ सत्यां ममतेष्वदपि गच्छति ततो देहेऽहंभावाऽभावादेव विदुषो निर्ममत्वं तत एव समदुःखसुखः समे अनिष्टत्वेष्टत्वबुद्धिं त्यक्त्वाकरूपेण गृहीते दुःखसुखे द्वेषरागयोजनके यस्य ब्रह्मनिष्ठया तिष्ठतो यतेः स समदुःखसुखः । सुखदुःखयोः प्राप्तौ हर्षविषादरहित इत्यर्थः । उभयत्र समबुद्धिसिद्धेर्हेतुमाह—क्षमीति । तितिक्षुराध्यात्मिकादिदुःखानां संतापविलापरहित्येन सहनशील एव क्षमीत्यर्थः । ऽवृक्ष इव तिष्ठासेच्छिद्यमानो न कुप्येत न कम्पेतऽ इति श्रुतेः ।  
+तर्हि कथं स्थातव्यमित्यत आह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अद्वेष्टेति । सर्वेषां भूतानामद्वेष्टा स्वात्मातिरेकेण भूतभौतिकजातशून्यत्वात् । अद्वेष्टेत्यादिविशेषणविशिष्टो यः संन्यासी स मे प्रियभक्त इत्यन्वयः । स्वात्मापकारिणममित्रत्वेन पश्यतः सर्वभूताद्वेष्टृत्वं कुत इति तत्राह — मैत्र इति । स्वामित्रभूतानामपि स्वात्मत्वेन मित्रत्वात् सर्वभूतानां मैत्रः । मित्रतया वर्तनात् सर्वत्राद्वेष्टृत्वमुपपद्यते । करुणाविहीनस्य कुत्र वा मित्रतोपपद्यत इति तत्राह — करुण एव चेति । सर्वभूतानां करुणया ऽवलोकनात् दुःखितेषु तद्दुःखमार्जनोपायचिन्तकत्वाच्च सर्वभूतमित्रतोपपद्यत इत्यर्थः । इदं मे स्यादिति ममकाराविष्टस्य करुणा कुत इति तत्राह— निर्मम इति । देहधारणमात्रोपयोगिभक्तोपनीतभिक्षाऽऽदाविदं ममेति ममकारविकलत्वात् निर्गतो ममकारो यस्मात् स निर्ममः । स्वदेहादन्यत्र ममकाराभावे ऽपि स्वदेहादावहंकारः स्यादिति तत्राह — निरहंकार इति । ऽयथैव मृन्मयः कुम्भस्तद्वद्देहो ऽपि चिन्मयःऽ इति श्रुत्यनुरोधेन देहादावपि निर्गतो ऽहंकारो यस्मात् स निरहंकारः । सुखादिवैषम्यं पश्यतो निरहंकारता कथमिति तत्राह — समेति । द्वेषरागायोः प्रवर्तके दुःखसुखे यस्य समे स समदुःखसुखः । वैषम्यहेत्वज्ञानाभावात् क्षमाविकलस्य समत्वं किमिति तत्राह — क्षमीति । स्वाङ्गजनैः ताडितो ऽप्याकृष्टः सन्नविक्रिय एवावतिष्ठत इति क्षमावान् । ‘कुध्यन्तं न प्रतिक्रुध्येदाकृष्टः कुशलं वदेत् । ताडितः संनिरुद्धो वा वृत्त्या वा परितापितः ॥ विष्ठितो मूत्रितो वा ऽज्ञैर्बहुधैवं प्रकम्पितः । श्रेयस्कामः कृच्छ्रगत आत्मना ऽऽत्मानमुद्धरेत् ॥ ऽ  
+इत्यादिश्रुतेः । केनाप्यसंतुष्टस्य क्षमित्वं कथमिति तत्राह—संतुष्ट इति । अवर्जनीयशरीरस्थितिहेतोर्भैक्षादेर्लाभे ऽलाभे ऽप्यविकृतचित्तो भूत्वा बाह्यमनपेक्ष्य सततं स्वानन्देनैव संतुष्टत्वात् ।  
+ऽअप्राप्तं हि परित्यज्य संप्राप्ते समतां गतः । अहृष्टखेदाखेदो यः संतुष्ट इति कथ्यते ॥ ऽ  
+इति श्रुतेः । अयोगिनः संतुष्टिः कथमिति तत्राह—योगीति । प्रत्यक्परैक्यज्ञानं योगस्तद्वान्हान्योत्गगी, तस्य परमानन्दपारावारमग्नचित्तत्वात् । अयतात्मनो योगित्वं कुत इति तत्राह—यतात्मेति । स्वार्थतो यतो नियतः आत्मा करणग्रामो येन स यतात्मा । निगृहीतेन्द्रियद्वयत्वादृढनिश्चयवतो यतात्मता कथमिति तत्राह—दृढनिश्चय इति । ब्रह्मैवेदं सर्वमहं चेति दृढो निश्चयो यस्य स दृढनिश्चयः । त्वय्यनर्पितमनोबुद्धेः दृढनिश्चयता केति तत्राह— मयीति । प्रत्यगभिन्नब्रह्मरूपे मय्यर्पिते दृढं निवेशिते मनोबुद्धी यस्य संन्यासिनः स मय्यर्पितमनोबुद्धिः । एवंविशेषणविशिष्टो यो मद्भक्तः स मे मम प्रियः मन्निष्कलभक्तिनिष्ठाऽऽरूढत्वात् मत्सकलभक्तिनिष्ठेभ्यो विशिष्यते । ऽतेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते । प्रियो हि ज्ञानिनो ऽत्यर्थमहं स च मम प्रियः ॥ उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम् । ऽ इत्युक्तत्वात् ॥ १३, १४ ॥  
+कुत्राप्युद्वेगादिराहित्यमपि मन्निष्कलभक्तिनिष्ठलक्षणमाह—
+</details>
 </details>
 
 </div>
@@ -261,6 +287,11 @@ unperturbed even when abused or assaulted;
 
 ॥12.13॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who does not think evil to any being, who is friendly and full of compassion, without attachment and egoism, equal (possessing equanimity) under pleasure and pain, and is forgiving, ever content and practising the yoga of duties and contemplation, with the mind restrained firm in conclusions, who with the mind and reason (Buddhi) entrusted to Me becomes My devotee,—he is beloved of Me
+</details>
 </details>
 
 </div>
@@ -270,12 +301,18 @@ unperturbed even when abused or assaulted;
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥12.13 -- 12.14॥ अद्वेष्टेति। सन्तुष्ट इति। मैत्री अमत्सरता यस्य +++(N यस्मात् for यस्य)+++ अस्तीति +++(omits इति)+++। एवं करुणः +++(S;N करुणा)+++। ममामी इत्यादिः ( ममापीत्यादि) ममकारः अहमुदारः अहं तेजस्वी अहं सहनः +++(S;;N तेजस्वी असहनः)+++ इत्यादिः अहंकारः एतौ यस्य न स्तः। क्षमा अपकारिणं शत्रुं प्रत्य \[प्य\] द्वेषबुद्धिः। सततं योगी; व्यवहारावस्थायामपि प्रशान्तान्तःकरणत्वात्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 12.13 See Comment under 12.14
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।  
+निर्ममो निरहङ्कारः समदुःखसुखः क्षमी ॥ १३ ॥
 </details>
 </details>
 
@@ -359,6 +396,16 @@ who is even minded in pain and pleasure and is endowed with forbearance;
 friendly; करुणः compassionate; एव even; च and; निर्ममः without mineness;
 निरहङ्कारः without egoism; समदुःखसुखः balanced in pleasure and pain;
 क्षमी forgiving.Commentary Lord Krishna gives a description of the nature of a Bhagavata or a sage in the following eight verses. These eight verses are called Amritashtakam.The devotee who is established in God bears illwill to none. He looks on all with love and great compassion. He regards all beings as himself. He does not hate even a single being; not even the creature which gives him intense pain. He who entertains mercy towards suffering people and tries to relieve their sufferings is a man of Karuna. He puts himself in the position of the sufferer and feels the pain himself. Mercy is a divine attribute. God is allmerciful. If you wish to hold communion with the Lord; and if you desire to attain Godhead; you must also become allmerciful.The perfect devotee offers full security of life (Abhayadana) to all beings. He is a Paramahamsa Sannyasi. The devotee only can really understand the mysterious ways of the Lord. He beholds the Lord everywhere. He sees the Lord in all creatures. That is the reason why he has eal vision. He is like the sun or the river. The sun sheds its light eally on a palace or a cottage. Anyone can drink the water of a river. A river enches the thirst of cows as well as tigers and lions. The idea of mineness and Iness never arises in the devotees mind. He has no sense of mine and thine. He is indifferent to pleasure and pain. He is not attached to pleasant objects. He does not hate the objects that give him pain. He is as forgiving as the earth. He is not affected a bit when anybody insults; abuses or beats him.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Non-envious, friendly, and compassionate towards all beings, free from ideas of possession and ego-consciousness, sympathetic in pain and pleasure, forgiving, always contented, contemplative, self-controlled, of firm conviction with his mind and intellect dedicated to Me—such a devotee of Mine is dear to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+That devotee of mine, who hates no being, who is friendly and compassionate, who is free from egoism, and from (the idea that this or that is) mine, to whom happiness and misery are alike, who is forgiving, contented, constantly devoted, self-restrained, and firm in his determinations, and whose mind and understanding are devoted to me, he is dear to me.
 </details>
 </details>
 

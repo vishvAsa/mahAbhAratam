@@ -38,6 +38,13 @@ title_full = "157 जटासुरके द्वारा द्रौपद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Thus dwelling with the Brahmanas in that best of mountains, in expectation of Arjuna's return, when the Pandavas had grown confident and when all those Rakshasas together with Bhima's son had departed, one day while Bhimasena was away, a Rakshasa all of a sudden carried off Yudhishthira the just and the twins and Krishna. That Rakshasa (in the guise of a Brahmana) had constantly remained in the company of the Pandavas, alleging that he was a high-class Brahmana, skilled in counsel, and versed in all the Sastras. His object was to possess himself of the bows, the quivers and the other material implements belonging to the Pandavas; and he had been watching for an opportunity of ravishing Draupadi. And that wicked and sinful one was named Jatasura. And, O king of kings, Pandu's son (Yudhishthira) had been supporting him, but knew not that wretch like unto a fire covered with ashes.
+
+"And once on a day while that represser of foes, Bhimasena, was out a hunting, he (the Rakshasa), seeing Ghatotkacha and his followers scatter in different directions and seeing those vow-observing great rishis, of ascetic wealth, viz.; Lomasa and the rest, away for bathing and collecting flowers, assumed a different form, gigantic and monstrous and frightful; and having secured all the arms (of the Pandavas) as also Draupadi, that wicked one fled away taking the three Pandavas. Thereupon that son of Pandu, Sahadeva, extricated himself with exertion, and by force snatched the sword named Kausika from the grasp of the enemy and began to call Bhimasena, taking the direction in which that mighty one had gone. And on being carried off Yudhishthira the just, addressed him (that Rakshasa), saying, 'O stupid one, thy merit decreaseth (even by this act of thine). Dost thou not pay heed unto the established order of nature? Whether belonging to the human race, or to the lower orders, all pay regard to virtue,--more specially the Rakshasas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तान् परिविश्वस्तान् वसतस्तत्र पाण्डवान्।  
@@ -102,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the first instance, they knew virtue better than others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +206,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having considered all these, thou ought to adhere to virtue. O Rakshasa, the gods, the pitris, the Siddhas, the rishis, the Gandharvas, the brutes and even the worms and ants depend for their lives on men; and thou too liveth through that agency. If prosperity attendeth the human race, thy race also prospereth; and if calamities befall the former, even the celestials suffer grief. Being gratified by offerings, do the gods thrive. O Rakshasa, we are the guardians, governors and preceptors of kingdoms. If kingdoms become unprotected, whence can proceed prosperity and happiness? Unless there be offence, a Rakshasa should not violate a king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मस्य राक्षसा मूलं धर्मं ते विदुरुत्तमम्।  
@@ -217,6 +234,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O man-eating one, we have committed no wrong, ever so little.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +311,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Living on vighasa, we serve the gods and others to the best of our power.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अणुरप्यपचारश्च नास्त्यस्माकं नराशन ।  
@@ -333,6 +360,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And we are never intent upon bowing down to our superiors and Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +417,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A friend, and one confiding, and he whose food hath been partaken of, and he that hath afforded shelter, should never be injured.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृथामरणमर्हश्च वृथाद्य न भविष्यसि।  
@@ -418,6 +455,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 न भविष्यसि मरिष्यसि ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भारिकः समपद्यत इत्यत्र ‘भारवाहस्तु भारिक’ इत्यभिधानात् भारिकः दैत्यस्य शिरसि भारं दिशन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -448,6 +490,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast lived in our place happily, being duly honoured.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा भैष्ट राक्षसान्मूढाद् गतिरस्य मया हृता।  
@@ -473,6 +520,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O evil-minded one, having partaken of our food, how canst thou carry us off? And as thy acts are so improper and as thou hast grown in age without deriving any benefit and as thy propensities are evil, so thou deservest to die for nothing, and for nothing wilt thou die to-day. And if thou beest really evil-disposed and devoid of all virtue, do thou render us back our weapons and ravish Draupadi after fight. But if through stupidity thou must do this deed, then in the world thou wilt only reap demerit and infamy O Rakshasa, by doing violence to this female of the human race, thou hast drunk poison, after having shaken the vessel.' Thereupon, Yudhishthira made himself ponderous to the Rakshasa. And being oppressed with the weight, he could not proceed rapidly as before. Then addressing Draupadi, Nakula and Sahadeva, Yudhishthira said, 'Do ye not entertain any fear of this wretched Rakshasa, I have checked his speed. The mighty-armed son of the Wind-god may not be far away; and on Bhima coming up at the next moment, the Rakshasa will not live.' O king, staring at the Rakshasa bereft of sense, Sahadeva addressed Yudhishthira, the son of Kunti, saying, 'What can be more meritorious for a Kshatriya than to fall in fight, or defeat a foe? O repressor of foes, we will fight and either this one will slay us, or we shall slay him, O mighty-armed one. Verily this is the place and time. O king. And, O thou of unfailing prowess, the time hath come for the display of our Kshatriya virtue. It behoveth us to attain heaven either by gaining victory or being slain. If the sun sets to-day, the Rakshasa living yet, O Bharata, I will not any more say that I am a Kshatriya. Ho! Ho! Rakshasa. say! I am Pandu's son, Sahadeva. Either, after having killed me, carry off this lady, or being slain, lie senseless here.'
+
+"Madri's son, Sahadeva, was speaking thus, when Bhimasena made his appearance, with a mace in his hand, like unto Vasava himself wielding the thunder-bolt. And here he saw his two brothers and the noble-minded Draupadi (on the shoulders of the demon), and Sahadeva on the ground rebuking the Rakshasa and also that stupid Rakshasa himself deprived of sense by Fate, going round in different directions through bewilderment caused by Destiny. And finding his brothers and Draupadi being carried off, Bhima of mighty strength was fired with wrath, and addressed the Rakshasa, saying, 'I had ere this found thee out for a wicked wight from thy scrutiny of our weapons; but as I had no apprehension of thee, so I had not slain thee at that time. Thou wert in the disguise of a Brahmana--nor didst thou say anything harsh unto us. And thou didst take delight in pleasing us. And thou also didst not do us wrong. And, furthermore, thou wert our guest. How could I, therefore, slay thee, who wert thus innocent of offence, and who wert in the disguise of a Brahmana? He that knowing such a one to be even a Rakshasa, slayeth him, goes to hell. Further, thou canst not be killed before the time cometh. Surely to-day thou hast reached the fullness of thy time in as much as thy mind hath been thus turned by the wonder-performing Fate towards carrying off Krishna. By committing thyself to this deed, thou hast swallowed up the hook fastened to the line of Fate. So like unto a fish in water, whose mouth hath been hooked, how canst thou live to-day?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +577,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shall not have to go whither thou intendest to, or whither thou hadst already gone mentally; but thou shall go whither have repaired Vaka and Hidimva.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयन्तो हन्यमाना वा प्राप्तुमर्हाम सद्‌गतिम्।  
@@ -559,6 +618,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus addressed by Bhima, the Rakshasa in alarm put them down; and being forced by Fate, approached for fight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -599,6 +663,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with his lips trembling in anger he spake unto Bhima, saying, 'Wretch!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्था तु त्वयि मे नास्ति यतोऽसि न हतस्तदा।  
@@ -613,6 +682,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 आस्था त्वन्मारणे आदरः ॥४१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आस्थानं त्वयि मे नास्ति इत्यत्र आस्थानम् आस्था विश्वास इत्यर्थः ।
 </details>
 </details>
 
@@ -689,6 +763,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 वडिशो मत्स्यवेधनम्। भविष्यसि जीविष्यसि ॥४५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+बडिशोऽयं त्वया ग्रस्त इत्यत्र ‘बडिशो मत्स्यबन्धनम्’ इत्यभिधानात् बडिशः मत्स्यबन्धनमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -739,6 +818,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have not been bewildered; I had been delaying for thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रवीच्च पुनर्भीमं रोषात् प्रस्फुरिताधरः।  
@@ -758,6 +842,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To day will I offer oblations of thy blood to those Rakshasas who, I had heard, have been slain by thee in fight' Thus addressed, Bhima, as if bursting with wrath, like unto Yama himself at the time of the universal dissolution, rushed towards the Rakshasa, licking the corners of his mouth and staring at him as he struck his own arms with the hands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -780,6 +869,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अस्त्रेण लोहितेन ॥४९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तवास्रेणोदकक्रियाम् इत्यत्र ‘रुधिरेऽसृग्लोहितास्ररक्षतजशोणितं’ इत्यभिधानात् अस्रं रक्तम् । ॥ इति सप्तपञ्चाशदधिकशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -794,6 +888,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing Bhima waiting in expectation of fight, the Rakshasa also darted towards him in anger, like unto Vali towards the wielder of the thunderbolt, repeatedly gaping and licking the corners of his mouth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -865,6 +964,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when a dreadful wrestling ensued between those two, both the sons of Madri, waxing exceeding wroth rushed forward; but Kunti's son, Vrikodara, forbade them with a smile and said, 'Witness ye! I am more than a match for this Rakshasa. By my own self and by my brothers, and by my merit, and by my good deeds, and by my sacrifices, do I swear that I shall slay this Rakshasa.' And after this was said, those two heroes, the Rakshasa and Vrikodara challenging each other, caught each other by the arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यवारयत् तौ प्रहसन् कुन्तीपुत्रो वृकोदरः।  
@@ -890,6 +994,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they not forgiving each other, then there ensued a conflict between the infuriated Bhima and the Rakshasa, like unto that between a god and a demon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -931,6 +1040,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And repeatedly uprooting trees, those two of mighty strength struck each other, shouting and roaring like two masses of clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोरासीत् सम्प्रहारः क्रुद्धयोर्भीमरक्षसोः ।  
@@ -971,6 +1085,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those foremost of athletes, each wishing to kill the other, and rushing at the other with vehemence, broke down many a gigantic tree by their thighs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभञ्जतुर्महावृक्षानूरुभिर्बलिनां वरौ ।  
@@ -990,6 +1109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus that encounter with trees, destructive of plants, went on like unto that between the two brothers Vali and Sugriva--desirous of the possession of a single woman. Brandishing trees for a moment, they struck each other with them, shouting incessantly. And when all the trees of the spot had been pulled down and crushed into fibres by them endeavouring to kill each other, then, O Bharata, those two of mighty strength, taking up rocks, began to fight for a while, like unto a mountain and a mighty mass of clouds. And not suffering each other, they fell to striking each other with hard and large crags, resembling vehement thunder-bolts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1045,6 +1169,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then from strength defying each other, they again darted at each other, and grasping each other by their arms, began to wrestle like unto two elephants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1113,6 +1242,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And next they dealt each other fierce blows. And then those two mighty ones began to make chattering sounds by gnashing their teeth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुष्टिभिश्च महाघोरैरन्योन्यमभिजघ्नतुः ।  
@@ -1132,6 +1266,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at length, having clenched his fist like a five-headed snake, Bhima with force dealt a blow on the neck of the Rakshasa. And when struck by that fist of Bhima, the Rakshasa became faint, Bhimasena stood, catching hold of that exhausted one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1183,6 +1322,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then the god-like mighty-armed Bhima lifted him with his two arms, and dashing him with force on the ground, the son of Pandu smashed all his limbs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत एनं महाबाहुर्बाहुभ्याममरोपमः ।  
@@ -1202,6 +1346,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And striking him with his elbow, he severed from his body the head with bitten lips and rolling eyes, like unto a fruit from its stem.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1228,6 +1377,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Jatasura's head being severed by Bhimasena's might, he fell besmeared with gore, and having bitten lips.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संदष्टौष्ठं विवृत्ताक्षं फलं वृक्षादिव च्युतम्।  
@@ -1248,6 +1402,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having slain Jatasura, Bhima presented himself before Yudhishthira, and the foremost Brahmanas began to eulogise him (Bhima) even as the Marutas (eulogise) Vasava."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

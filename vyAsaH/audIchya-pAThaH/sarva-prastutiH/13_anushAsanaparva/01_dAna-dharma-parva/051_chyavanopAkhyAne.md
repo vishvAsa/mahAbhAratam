@@ -29,6 +29,11 @@ title_full = "051 राजा नहुषका एक गौके मोल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'King Nahusha hearing the pass to which Chyavana was reduced, quickly proceeded to that spot accompanied by his ministers and priest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषस्तु ततः श्रुत्वा च्यवनं तं तथागतम्।  
@@ -54,6 +59,19 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having cleansed himself duly, the king, with joined palms and concentrated attention, introduced himself unto the high-souled Chyavana. The king's priest then worshipped with due ceremonies that Rishi, O monarch, who was observant of the vow of truth and endued with a high soul, and who resembled a god himself (in splendour and energy).'
+
+"Nahusha said, 'Tell me, O best of regenerate persons, what act shall we do that may be agreeable to thee? However difficult that act may be, there is nothing, O holy one, that I shall not be able to accomplish at thy bidding.'
+
+"Chyavana said, 'These men that live by catching fish have all been tried with labour. Do thou pay them the price that may be set upon me along with the value of these fish.'
+
+"Nahusha said, 'Let my priest give unto these Nishadas a thousand coins as a price for purchasing these sacred one as he himself has commanded.'
+
+"Chyavana said, 'A thousand coins cannot represent my price.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शौचं कृत्वा यथान्यायं प्राञ्जलिः प्रयतो नृपः।  
@@ -73,6 +91,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! च�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The question depends upon your discretion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +121,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! च�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Give them a fair value, settling with thy own intelligence what it should be.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +177,11 @@ _च्यवनने कहा—_ राजन्! मछलियोंस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Nahusha said, 'Let, O learned Brahmana, a hundred thousand coins be given unto these Nishadas. Shall this be thy price, O holy one, or dost think otherwise?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रं दीयतां मूल्यं निषादेभ्यः पुरोहित।  
@@ -174,6 +207,11 @@ _तब नहुषने अपने पुरोहितसे कहा—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Chyavana said, 'I should not be purchased for a hundred thousand coins, O best of monarchs! Let a proper price be given unto them. Do thou consult with thy ministers.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रं नाहमर्हामि किं वा त्वं मन्यसे नृप।  
@@ -198,6 +236,13 @@ _च्यवनने कहा—_ नरेश्वर! मैं एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Nahusha said, 'Let my priest give unto these Nishadas a crore of coins. If even this does not represent thy price, let more be paid unto them.'
+
+"Chyavana said, 'O king, I do not deserve to be purchased for a crore of coins or even more.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +294,11 @@ _च्यवनने कहा—_ नृपश्रेष्ठ! मुझ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let that price be given unto those men which would be fair or proper.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोटिः प्रदीयतां मूल्यं निषादेभ्यः पुरोहित।  
@@ -273,6 +323,11 @@ _नहुषने कहा—_ पुरोहितजी! आप इन न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou 'consult with the Brahmanas.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +354,11 @@ _च्यवनने कहा—_ महातेजस्वी नरेश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Nahusha said, 'Let half of my kingdom or even the whole be given away unto these Nishadas. I think that would represent thy price.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्धं राज्यं समग्रं वा निषादेभ्यः प्रदीयताम्।  
@@ -323,6 +383,11 @@ _नहुष बोले—_ ब्रह्मन्! यदि ऐसी ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What, however, dost thou think, O regenerate one?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +419,11 @@ _च्यवनने कहा—_ पृथ्वीनाथ! आपका �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Chyavana said, 'I do not deserve to be purchased with half thy kingdom or even the whole of it, O king! Let thy price which is proper be given unto these men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +473,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou consult with the Rishis.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +533,11 @@ _नहुषने कहा—_ भगवन्! आप मुझे भृग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Hearing these words of the great Rishi, Nahusha became afflicted with great grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्याद्धि भगवान् क्रुद्धस्त्रैलोक्यमपि केवलम्।  
@@ -477,6 +557,11 @@ _नहुषने कहा—_ भगवन्! आप मुझे भृग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With his ministers and priest he began to deliberate on the matter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -503,6 +588,11 @@ _नहुषने कहा—_ भगवन्! आप मुझे भृग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There then came unto king Nahusha an ascetic living in the woods and subsisting upon fruit and roots and born of a cow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषस्य वचः श्रुत्वा गविजातः प्रतापवान्।  
@@ -524,6 +614,13 @@ _भीष्मजी कहते हैं—_ राजन्! नहुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That best of regenerate persons, addressing the monarch, O king, said these words, 'I shall soon gratify thee. The Rishi also will be gratified. I shall never speak an untruth.--no, not even in jest, what then need I say of other occasions? Thou shouldst, without any scruple, do what I bid thee.'
+
+"Nahusha said, 'Do thou, O illustrious one, say what the price is of that great Rishi of Bhrigu's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +650,11 @@ _भीष्मजी कहते हैं—_ राजन्! नहुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O, save me from this terrible pass, save my kingdom, and save my race!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषस्तु ततः श्रुत्वा महर्षेर्वचनं नृप।  
@@ -572,6 +674,17 @@ _भीष्मजी कहते हैं—_ राजन्! नहुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the holy Chyavana became angry, he would destroy the three worlds: what need I say them of my poor self who is destitute of penances and who depends only upon the might of his arm? O great Rishi, do thou become the raft unto us that have all fallen into a fathomless ocean with all our counsellors and our priest! Do thou settle what the price should be of the Rishi.'
+
+"Bhishma said, 'Hearing these words of Nahusha, the ascetic born of a cow and endued with great energy spoke in this strain, gladdening the monarch and all his counsellors, 'Brahmanas, O king, belong to the foremost of the four orders. No value, however great, can be set upon them. Cows also are invaluable. Therefore, O chief of men, do thou regard a cow as the value of the Rishi.' Hearing these words of the great Rishi, Nahusha became, O king, filled with joy along with all his counsellors and priest. Proceeding then to the presence of Bhrigu's son, Chyavana, of rigid vows, h e addressed him thus, O monarch, for gratifying him to the best of his ability.'
+
+'Nahusha said, 'Rise, rise, O regenerate Rishi, thou hast been purchased. O son of Bhirgu, with a cow as thy price. O foremost of righteous persons, even this, I think, is thy price.'
+
+"Chyavana said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +736,11 @@ _नहुषने कहा—_ धर्मात्माओंमें श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Yes, O king of kings, I do rise up. I have been properly purchased by thee, O sinless one! I do not, O thou of unfading glory, see any wealth that is equal to kine. To speak of kine, to hear others speak of them, to make gifts of kine, and to see kine, O king, are acts that are all applauded, O hero, and that are highly auspicious and sin-cleansing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठाम्येष राजेन्द्र सम्यक् क्रीतोऽस्मि तेऽनघ।  
@@ -663,6 +781,11 @@ _च्यवनने कहा—_ निष्पाप राजेन्द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kine are always the root of prosperity. There is no fault in kine. Kine always afford the best food, in the form of Havi, unto the deities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावो लक्ष्म्याः सदा मूलं गोषु पाप्मा न विद्यते।  
@@ -683,6 +806,11 @@ _च्यवनने कहा—_ निष्पाप राजेन्द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sacred Mantras, Swaha and Vashat, are always established upon kine. Kine are the chief conductresses of sacrifices. They constitute the mouth of sacrifice. They bear and yield excellent and strength-giving nectar. They receive the worship of all the worlds and are regarded as the source of nectar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वाहाकारवषट्‌कारौ गोषु नित्यं प्रतिष्ठितौ।  
@@ -702,6 +830,11 @@ _च्यवनने कहा—_ निष्पाप राजेन्द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On earth, kine resemble fire in energy and form. Verily, kine represent high energy, and are bestowers of great happiness upon all creatures. That country where kine, established by their owners, breathe fearlessly, shines in beauty. The sins, also of that country are all washed off. Kine constitute the stairs that lead to heaven. Kine are adorned in heaven itself. Kine are goddesses that are competent to give everything and grant every wish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +876,11 @@ _च्यवनने कहा—_ निष्पाप राजेन्द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is nothing else in the world that is so high or so superior!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निविष्टं गोकुलं यत्र श्वासं मुञ्चति निर्भयम्।  
@@ -763,6 +901,13 @@ _च्यवनने कहा—_ निष्पाप राजेन्द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g13_13_51_16_n1]
+
+[^g13_13_51_16_n1]: There is no fault in kine, etc., and kine are like fire etc. The Hindu idea is that kine are cleansing or sanctifying. The Rishis discovered that the magnetism of the cow is something that is possessed of extraordinary virtues. Give the same kind of food to a cow and a horse. The horse-dung emits an unhealthy stench, while the cowdung is an efficacious disinfectant. Western science has not yet turned its attention to the subject, but there can be little doubt that the urine and dung of the cow possess untold virtues.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावः स्वर्गस्य सोपानं गावः स्वर्गेऽपि पूजिताः।  
@@ -782,6 +927,11 @@ _च्यवनने कहा—_ निष्पाप राजेन्द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, "Even this is what I say unto thee on the subject of the glory and superiority of kine, O chief of Bharata's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -828,6 +978,11 @@ _इसके बाद निषादोंने कहा—_ मुने! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am competent to proclaim a part only of the merits that attach to kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हवींषि सर्वाणि यथा ह्युपभुङ्क्ते हुताशनः।  
@@ -867,6 +1022,11 @@ _इसके बाद निषादोंने कहा—_ मुने! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have not the ability to exhaust the subject!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -938,6 +1098,11 @@ _च्यवन बोले—_ निषादगण! किसी दीन-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then Nishadas said, 'O ascetic, thou hast seen us and hast also spoken with us. It has been said that friendship with those that are good, depends upon only seven words. Do thou then, O lord, show us thy grace. The blazing sacrificial fire eats all the oblations of clarified butter poured upon it. Of righteous soul, and possessed of great energy thou art among men, a blazing fire in energy. We propitiate thee, O thou of great learning! We surrender ourselves to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्य प्रभावात् ते महर्षेर्भावितात्मनः।  
@@ -957,6 +1122,13 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, for showing us favour, take back from us this cow.' [^g13_13_51_18_n1]
+
+[^g13_13_51_18_n1]: Saptopadam mitram means that by speaking only seven words or walking only seven steps together, two persons, if they be good, become friends.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -978,6 +1150,13 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Chyavana said, 'The eye of a person that is poor or that has fallen into distress, the eye of an ascetic, or the eye of a snake of virulent poison, consumes a man with his very roots, even as a fire that, blazing up with the assistance of the wind, consumes a stack of dry grass or straw. I shall accent the cow that ye desire to present me. Ye fishermen, freed from every sin, go ye to heaven without any delay, with these fishes also that ye have caught with your nets.'
+
+"Bhishma continued, 'After this, in consequence of the energy of the great Rishi of cleansed soul, those fishermen along with all those fish through virtue of those words that he had uttered, proceeded to heaven. King Nahusha, beholding the fishermen ascending to heaven with those fishes in their company, became filled with wonder, O chief of Bharata's race. After this, the two Rishis, viz., the one born of a cow and the other who was Chyavana of Bhrigu's race, gladdened king Nahusha by granting him many boons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ गविजश्चैव च्यवनश्च भृगूद्वहः।  
@@ -997,6 +1176,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Nahusha of great energy, that lord of all the earth, filled with joy, O best of the Bharatas, said, 'Sufficient!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1018,6 +1202,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like unto a second Indra, the chief of the celestials, he accepted the boon about his own steadiness in virtue. The Rishis having granted him the boon, the delighted king worshipped them both with great reverence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जग्राह धर्मे स स्थितिमिन्द्रनिभो नृपः।  
@@ -1038,6 +1227,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards Chyavana, his vow having been completed, he returned to his own asylum. The Rishi that had taken his birth from the cow, and who was endued with great energy, also proceeded to his own retreat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाप्तदीक्षश्च्यवनस्ततोऽगच्छत् स्वमाश्रमम् ।  
@@ -1057,6 +1251,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Nishadas all ascended to heaven as also the fishes they had caught, O monarch. King Nahusha, too, having obtained those valuable boons, entered his own city. I have thus, O son, told thee everything respecting what thou hadst asked me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1079,6 +1278,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The affection that is generated by the sight alone of others as also by the fact of living with them, O Yudhishthira, and the high-blessedness of kine too, and the ascertainment of true righteousness, are the topics upon which I have discoursed. Tell me, O hero what else is in thy breast.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -33,6 +33,11 @@ title_full = "054 भगवान् श्रीकृष्ण और भी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'When that tiger among men, of righteous soul and great energy, firmly adhering to truth and with passions under complete control, viz., the son of Santanu and Ganga, named Devavrata or Bhishma of unfading glory, lay on a hero's bed with the sons of Pandu sitting around him, tell me, O great sage, what converse ensued in that meeting of heroes after the slaughter of the troops.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मात्मनि महावीर्ये सत्यसंधे जितात्मनि।  
@@ -78,6 +83,11 @@ _जनमेजयने पूछा—_ महामुने! धर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'When Bhishma that chief of the Kurus, lay on his bed of arrows, many Rishis and Siddhas, O king, headed by Narada, came to that spot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरतल्पगते भीष्मे कौरवाणां धुरन्धरे।  
@@ -99,6 +109,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The unslain remnant of the (assembled) kings with Yudhishthira at their head, and Dhritarashtra and Krishna and Bhima and Arjuna and the twins also came there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +165,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those high-souled persons, approaching the grandsire of the Bharatas who looked like the Sun himself dropped from the firmament, indulged in lamentations for him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तकालं समाचक्षे भीष्मोऽयमनुयुज्यताम् ।  
@@ -174,6 +194,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Narada of godlike features reflecting for a short while, addressed all the Pandavas and the unslain remnant of the kings saying, 'The time, I think, has come for you to question Bhishma (on subject of morality and religion), for Ganga's son is about to expire like the Sun that is on the point of setting.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +225,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is about to cast off his life-breaths. Do you all, therefore, solicit him to discourse to you? He is acquainted with the varied duties of all the four orders. Old in years, after abandoning his body he will obtain high regions of bliss. Solicit him, therefore, without delay, to clear the doubts that exists in your minds.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +262,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by Narada, those princes approached Bhishma, but unable to ask him anything, looked at one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते नारदेन भीष्ममीयुर्नराधिपाः ।  
@@ -259,6 +294,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Yudhishthira the son of Pandu, addressing Hrishikesa said, "There is no one else than Devaki's son that can question the grandsire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोवाच हृषीकेशं पाण्डुपुत्रो युधिष्ठिरः।  
@@ -284,6 +324,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O foremost one of Yadu's race, do thou, therefore, O slayer of Madhu, speak first.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रव्याहर यदुश्रेष्ठ त्वमग्रे मधुसूदन।  
@@ -303,6 +348,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou, O sire, art the foremost of us all and thou art conversant with every duty and practice." Thus addressed by the son of Pandu, the illustrious Kesava of unfading glory, approaching the unconquerable Bhishma, spoke unto him as follows.'
+
+"Vasudeva said, 'Hast thou, O best of kings, passed the night happily? Has thy understanding become unclouded? Does thy knowledge, O sinless one, shine in thee by inward light?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +385,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I hope thy heart no longer feels pain and thy mind is no longer agitated.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +436,11 @@ _भगवान् श्रीकृष्ण बोले—_ नृपश्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Burning, stupefaction, fatigue, exhaustion, illness, and pain, through thy grace, O thou of Vrishni's race, have all left me in a single day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दाहो मोहः श्रमश्चैव क्लमो ग्लानिस्तथा रुजा।  
@@ -399,6 +461,11 @@ _भीष्मजी बोले—_ वृष्णिनन्दन! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of incomparable splendour, all that is past, all that is future, and all that is present, I behold as clearly as a fruit placed in my hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च भूतं भविष्यच्च भवच्च परमद्युते।  
@@ -418,6 +485,11 @@ _भीष्मजी बोले—_ वृष्णिनन्दन! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the duties declared in the Vedas, all those laid down in the Vedantas, I behold clearly, O thou of unfading glory, in consequence of the boon thou hast granted to me. The duties that have been declared by persons of learning and righteous behaviour, dwell in my remembrance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +515,11 @@ _भीष्मजी बोले—_ वृष्णिनन्दन! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am conversant also, O Janardana, with the duties and practices prevailing in particular countries and among particular tribes and families. Everything relating again to the four modes of life has come back to my recollection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,6 +547,11 @@ _भीष्मजी बोले—_ वृष्णिनन्दन! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am acquainted also, O Kesava, with the duties that relate to king-craft.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्ष्वाश्रमधर्मेषु योऽर्थः स च हृदि स्थितः।  
@@ -489,6 +571,11 @@ _भीष्मजी बोले—_ वृष्णिनन्दन! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever should at whatever time be said, I would say, O Janardana! Through thy grace, I have acquired an auspicious understanding. Strengthened by meditation on thee, feel as if I have become a young man again.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +602,11 @@ _भीष्मजी बोले—_ वृष्णिनन्दन! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through thy favour, O Janardana, I have become competent to discourse on what is beneficial (for the world). Why, however, O holy one, dost thou not thyself discourse to Pandu's son upon all that is good? What explanation hast thou to give in respect of this?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युवेवास्मि समावृत्तस्त्वदनुध्यानबृंहितः ।  
@@ -534,6 +626,11 @@ _भीष्मजी बोले—_ वृष्णिनन्दन! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me quickly, O Madhava!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,6 +767,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'Know, O thou of Kuru's race, that I am the root of fame and of everything that leads to good. All things, good or bad, proceed from me. Who on earth will wonder if the moon be said to be of cool rays? Similarly, who will wonder if I were described as one possessed of the full measure of fame? I have, however, resolved to enhance thy fame, O thou of great splendour! It is for this, O Bhishma, that I have just inspired thee with great intelligence. As long, O lord of earth, as the earth will last, so long will thy fame travel with undiminished lustre through all the worlds. Whatever, O Bhishma, thou wilt say unto the inquiring son of Pandu, will be regarded on earth to be as authoritative as the declarations of that Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च त्वं वक्ष्यसे भीष्म पाण्डवायानुपृच्छते।  
@@ -710,6 +812,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That person who will conduct himself here according to the authority of thy declarations, will obtain hereafter the reward of every meritorious act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मात् कारणाद् भीष्म मतिर्दिव्या मया हि ते।  
@@ -729,6 +836,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुरु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this reason, O Bhishma, I have imparted to thee celestial understanding so that thy fame maybe enhanced on earth. As long as a man's fame lasts in the world, so long are his achievements said to live. The unslain remnant of the (assembled) kings are sitting around thee, desirous of listening to thy discourses on morality and duty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +866,13 @@ _भगवान् श्रीकृष्णने कहा—_ कुरु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou speak unto them, O Bharata! Thou art old in years and thy behaviour is consistent with the ordinance of the Srutis. Thou art well conversant with the duties of kings and with every other science of duty. No one has ever noticed the slightest transgression in thee from thy every birth. All the kings know thee to be conversant with all the sciences of morality and duty. Like a sire unto his sons do thou, therefore, O king, discourse unto them of high morality. Thou hast always worshipped the Rishis and the gods. It is obligatory on thee to discourse on these subjects in detail unto persons desirous of listening to discourse on morality and duty. A learned person, especially when solicited by the righteous, should discourse on the same. The sages have declared this to be a duty. O puissant one, if thou dost not speak on such subjects, thou wilt incur sin. Therefore, questioned by thy sons and grandsons, O learned one, about the eternal duties (of men), do thou, O bull among the Bharatas, discourse upon them on the subject.'" [^g12_12_54_5_n1]
+
+[^g12_12_54_5_n1]: The sense is, I who have already the full measure of fame can scarcely add to my fame by doing or saying anything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

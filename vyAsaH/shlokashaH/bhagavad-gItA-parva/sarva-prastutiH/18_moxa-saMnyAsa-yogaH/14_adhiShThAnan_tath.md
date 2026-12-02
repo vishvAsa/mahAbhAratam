@@ -146,6 +146,11 @@ Self as established in the aphorism: 'But from the Supreme, because the scriptur
 (severally) also is responsible for it. In the same way each individual
 is answerable to Nature's law in the form of positive and negative ;ndments.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘The Seat and the Actor, and the various Instruments, and their several Functions of various sorts and then Divinity as well, the fifth.’
+</details>
 </details>
 
 </div>
@@ -285,6 +290,7 @@ relation to these four; pancamam, the fifth-completing the five.
 दैवमादित्यादिचक्षुराद्यनुग्राहकमित्यधिष्ठानादिदेवतानामप्युपलक्षणम्।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 अधिष्ठानमिति। अधिष्ठानमाश्रयः। कस्याश्रयः? अत आह— इच्छेति। प्राणिनामिच्छादयो हि शरीरेऽभिव्यज्यन्ते, भोगा- यतनत्वाच्छरीरस्य। सुषुप्तिमृतिमूर्छासु शरीररहितस्य जीवस्य सुखदुःखादिसम्भोगादर्शनात्। तस्मादिच्छाद्यभिव्यक्तिरूपसंसाराश्रय- त्वादधिष्ठानं शरीरम्। उपाधिलक्षण इति। अन्तःकरणस्वरूपः। अहंवृत्तिः इदंवृत्तिरित्यन्तःकरणं द्विधा। तत्र– अहंवृत्तिर्विज्ञानमयो भोक्ता, इदंवृत्तिस्तु मनः करणमिति विवेकः। तस्मादहङ्कारः कर्ता। तेन हि चिदाभाससंयुक्तेन देहादितादात्म्याध्यासात् कर्माणि क्रियन्ते, तत्फलानि भुज्यन्ते चेति कर्ता भोक्ता च सः। तत्तादात्म्याध्यासात्तु प्रत्यगात्मनः कर्तृत्वभोक्तृत्वापत्तिः। शब्दाद्युपलब्धिः शब्दस्पर्शरूपाद्यनुभवः। द्वादशसङ्ख्यमिति। दशेन्द्रियाणि मनो बुद्धिश्चेति। विविधा बहुविधा, पृथग् असङ्कीर्णा, चेष्टा व्यापारः। कस्य चेष्टेत्यत आह—वायवीयेति। वायोः प्राणवायोरियं वायवीया। का सा चेष्टेत्यत आह— प्राणापानाद्येति। प्राणः प्राणनम् , अपानो विसर्जनम् , आदिपदादुदानादिवायुचेष्टा गिलनादयो ग्राह्याः। अनेन च चेष्टापदेन तदाश्रयः प्राणवायुर्ग्राह्यः। यद्वा चेष्ट्यतेऽनयेति चेष्टा, वायोर्भूतस्येमाः वायवीयाः वायुविकाराः प्राणापानाद्याः प्राणापानादिवायवो ‘विविधा च पृथक् चेष्टा’ इत्यनेनोच्यन्त इत्यर्थः। अन्नमयोऽधिष्ठानम् , प्राणमयश्चेष्टा, मनोमयः करणं, विज्ञानमयः कर्तेति बोध्यम्। दैवम् आदित्यादि। आदिपदाद् दिग्वातप्रचेतोऽश्वि- वह्नीन्द्रोपेन्द्रमित्रादिग्रहणम्। चक्षुरादीत्यादिपदाच्च श्रोत्रादिग्रहणम्। आदित्यादिदेवतानुग्रहादेव चक्षुरादयः स्वस्वकार्यं निर्वर्तयन्ती- त्यनुग्राहकत्वं चक्षुरादीनां दैवस्य। 
@@ -294,6 +300,23 @@ relation to these four; pancamam, the fifth-completing the five.
 [^१_८६४]: अविक्रियस्य प्रेरकत्वे दृष्टान्तान्तरमिदम्। शब्दादिविषयाणां तत्तदिन्द्रियप्रेरकत्वमपीदृशमेवेति बोध्यम्। 
 
 [[८६४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The seat and actor and the various organs, and the several functions of various sorts, and the Divinity also, the fifth among these;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अधिष्ठानमिति । अधिष्ठानं सुखदुःखभोगायतनं करणानामाश्रयो वा शरीरम् । तथाशब्दश्चार्थः । कर्ता च कर्ता भोक्ताहमिति सर्वत्राहंमानी साभासाहंकारो विज्ञानात्मा पृथग्विधं बाह्याभ्यन्तरभेदेन द्विधा विभक्तं करणं ज्ञानेन्द्रियाणि कर्मेन्द्रियाणि मनो बुद्धिश्चेति द्वादशविधं करणं च पृथक् दशधा भिन्ना चोर्ध्वादिगतिभेदेन विविधा नानाप्रकारा चेष्टा वायुचेष्टाविशेषाः प्राणादयो नागादयश्च दश । अत्रेतेषु क्रियानिष्पत्तिकारणत्वेन प्रोक्तेष्वधिष्ठानादिषु चतुर्षु । चकारस्त्वर्थः । एवकारोऽतिरिक्तव्यवच्छेदार्थः । पञ्चमं तु दैवमेव श्रोत्रादीन्द्रियप्रवर्तकं दिग्वातादित्यलक्षणं सर्वकर्मसिद्धिकारणं दैवमेव नान्यदस्तीत्यर्थः । यद्यपि पञ्चैतानीति पञ्चत्वसंख्ययैव कारणान्तराभावः सिध्यति, तथापि पुनरेवकारः पुरुषस्य मयेदं क्रियत इति दृष्टेऽप्यदृष्टेऽपि च कर्मणि कर्तृत्वभ्रमापनोदनार्थः । नन्यदृष्टेश्वरादीनामपि क्रियासिद्धिकारणत्वसंभवात्पञ्चैतानीति पञ्चसंख्यावधारणाभ्यामतिरेकव्यवच्छेदोऽनुपपन्न एवेति चेत्सत्यम् । ऽबलाद्दैवेन नीयतेऽ इति, ऽएष एव साधु ऽकर्म कारयतिऽ इति श्रवणादस्त्येवादृष्टेश्वरादेरपि कारणत्वं, तथापि ऽयो दिक्षु तिष्ठन् दिग्भ्योऽन्तरःऽ इतीश्वरस्य दिगादीनामन्तर्यामित्वश्रवणात्तदन्तस्थतया तेष्वेव दिगाद्यधिदैवतेष्वन्तर्भावः कर्त्राश्रयत्वाददृष्टस्य कर्त्र्यन्तर्भावस्ततो न काचिदनुपपत्तिरतोऽधिष्ठानादीनामेव पञ्चानां सर्वकर्मनिष्पत्तिकारणत्वमिति सिद्धम् ।  
+उक्तमेवार्थं विस्पष्टयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अधिष्ठानमिति । इच्छाद्वेषसुखज्ञानादीनामधिष्ठानं शरीरम् इच्छादीनामाश्नयत्वात् तथा चिज्जडग्रन्थिरहंकारः कर्ता प्रवर्तकत्वात् चक्षुरादिपृथग्विधं करणं च कार्यतः स्वरूपतश्च विविधाः पृथग्भूताः प्राणादीनां चेष्टा व्यापाराः, एतेषु पञ्चमं चक्षुराद्यनुग्राहकं दैवं तदन्तर्यामि चैतन्यं वा पञ्चसंख्यापूरकमित्यर्थः ।  
+तेषामधिष्ठानादीनां सर्वकर्महेतुत्वं विवृणोति—
 </details>
 </details>
 
@@ -348,6 +371,11 @@ relation to these four; pancamam, the fifth-completing the five.
 **दैवमदृष्टमि**ति। उक्तमर्थं श्रुतिसम्मत्याऽपि समर्थयते -- **तथा चे**ति।
 देह इत्युपलक्षणम्। हेतुः कारणम्। कर्म हेत्विति क्वचित्पाठः; तत्र छान्दसो
 लिङ्गव्यत्ययः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The place, the actor, the various instruments, the different and distinct kinds of activity and the Daiva is here the fifth.
 </details>
 </details>
 
@@ -474,6 +502,16 @@ different; चेष्टाः functions; दैवम् the presiding deity;
 अत्र here; पञ्चमम् the fifth.Commentary Now listen to the characteristics of these five; of which the body is the first. It is termed the support or the seat. The body is the seat of desire; hatred;
 happiness; misery; knowledge and the like. The individual soul experiences through the body the pleasure and pain that arise through contact with matter. Egoism is the agent or the doer or the enjoyer.
 Nature does actions but through delusion the individual soul takes to himself the credit of their execution and; therefore; he is called the agent.Karta The enjoyer putting on the nature or properties of the limiting adjuncts with which he comes into contact.Karanam prithagvidham Various organs such as the organ of hearing; by which the individual soul hears the sound; etc. organs of knowledge and action and the mind.Daivam The presiding deity such as the Sun and the other gods by whose help the eye and the other organs perform their respective functions destiny.Cheshta Play of energy in the organs or the senses during the action.Absence of any of these factors will make action impossible.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The seat of action and likewise the agent, the various senses, the different and manifold efforts—the presiding divinity being the fifth of these.
+</details>
+
+<details><summary>Telang</summary>
+
+The substratum, the agent likewise, the various sorts of organs, and the various and distinct movements, and with these the deities, too, as the fifth.
 </details>
 </details>
 

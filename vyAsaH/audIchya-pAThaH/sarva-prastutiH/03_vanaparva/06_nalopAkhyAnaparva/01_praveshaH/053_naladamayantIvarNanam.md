@@ -78,6 +78,11 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And defeating me a second time, they have sent me to distressful exile in this great forest, clad in deer skins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईप्सितो वरनारीणामुदारः संयतेन्द्रियः ।  
@@ -124,6 +129,11 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At present I am leading a distressful life in the woods in grief of heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स प्रजार्थे परं यत्नमकरोत् सुसमाहितः।  
@@ -168,6 +178,11 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those harsh and cruel speeches they addressed me on the occasion of that gambling match, and the words of my afflicted friends relating to the match at dice and other subjects, are all stored up in my remembrance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्तीं दमं दान्तं दमनं च सुवर्चसम्।  
@@ -207,6 +222,11 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Recollecting them I pass the whole night in (sleepless) anxiety.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +279,11 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deprived also (of the company) of the illustrious wielder of the Gandiva, on whom depend the lives of us all, I am almost deprived of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीव रूपसम्पन्ना श्रीरिवायतलोचना ।  
@@ -299,6 +324,11 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh, when shall I see the sweet-speeched and large-hearted Vibhatsu so full of kindness and activity, return to us, having obtained all weapons?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नलश्च नरशार्दूलो लोकेष्वप्रतिमो भुवि।  
@@ -323,6 +353,11 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Is there a king on this earth who is more unfortunate than myself?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +409,11 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hast thou ever seen or heard of any such before?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशक्नुवन् नलः कामं तदा धारयितुं हृदा।  
@@ -419,6 +459,11 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To my thinking, there is no man more wretched than I am.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्तरिक्षगो वाचं व्याजहार नलं तदा।  
@@ -463,6 +508,11 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'O great king, O son of Pandu, thou sayest, 'There is no person more miserable than I am' O sinless monarch, if thou wilt listen, I will relate unto thee the history of a king more wretched than thyself?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +619,11 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "And thereupon the king said unto the ascetic, 'O illustrious one, tell me, I desire to hear the history of the king who had fallen into such a condition.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्ति नलो नाम निषधेषु महीपतिः।  
@@ -630,6 +685,13 @@ _बृहदश्वने कहा—_ धर्मराज! निषध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'O king, O thou that never fallest off, listen attentively with thy brothers, I will narrate the history of a prince more miserable than thyself. There was a celebrated king among the Nishadhas, named Virasena. He had a son named Nala, versed in (the knowledge of) virtue and wealth. It hath been heard by us that, that king was deceitfully defeated by Pushkara, and afflicted with calamity, he dwelt in the woods with his spouse. And, O king, while he was living in the forest, he had neither slaves nor cars, neither brother nor friends with him. But thou art surrounded by thy heroic brothers like unto the celestials, and also by foremost regenerate ones like unto Brahma himself. Therefore, it behoveth thee not to grieve.'
+
+"Yudhishthira said, 'I am anxious to hear in detail, O thou foremost of eloquent men, the history of the illustrious Nala. It behoveth thee therefore to relate it unto me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

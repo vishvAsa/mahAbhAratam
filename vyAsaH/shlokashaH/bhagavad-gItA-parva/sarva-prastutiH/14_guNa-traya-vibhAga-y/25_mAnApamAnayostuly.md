@@ -42,6 +42,11 @@ title = "25 मानापमानयोस्तुल्यस्तुल�
 'intelligent,' namely, proficient in discrimination between the Prakrti and the self; who, therefore, regards blame and praise as alike, namely,
 who treats with eality praise and blame looking upon good and evil alities as born of identification with bodies such as those of men etc., and as such unconnected with his real self; who is the 'same in honour and dishonour' because these are feelings based on the misconception that the body is the self, and as a conseence of such discrimination between the body and the self, 'looks alike on friend and foe,' because he understands that ther is no connection between them and himself; and who has thus abandoned all entrprises in which embodied beings are involved - he who is like this, is said to have risen above the Gunas. Now Sri Krsna states the main method (technie) for transcending such Gunas:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Equal-minded for honour or ignominy; the same towards friends and foes; retired from all effort;—such an one is called the surmounter of the qualities.'
+</details>
 </details>
 
 </div>
@@ -148,6 +153,7 @@ transcended the alities. Now the Lord gives the reply to the estion,
 गुणातीतस्योक्तं धर्मजातमयत्नसिद्धं लक्षणत्वेन तिष्ठतीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २५</summary>
 
 मानेति। मानः पूजा, अवमानः तिरस्कारः, तयोस्तुल्यः समः। साम्यमेवाह— निर्विकार इति। मानप्रयुक्तश्चित्तस्य हर्षः, अवमानप्रयुक्तः खेदश्च नास्त्यस्येत्यर्थः। ननूदासीनस्य कथं मित्रारिपक्षसद्भावः? पक्षद्वयप्रवेशराहित्यं ह्यौदासीन्यमत आह— [^१_७६२]यद्यपीति। परेष्वन्येषु जनेषु विषये मित्रारिभावः— ममायं मित्रम् , अयमरिरिति प्रत्ययोऽस्य तत्त्वविदो यद्यपि नास्ति, तथापि परेषां प्रतिभासः प्रतीतिः सम्भवतीत्यन्वयः। प्रतिभासमेव दर्शयति—वयमिति। अस्य तत्त्वविदो वयं मित्राणि, अस्य वयमरातयः शत्रव इति। तदभिप्रायेणेति। अन्यजनदृष्ट्येत्यर्थः। आरभ्यन्ते क्रियन्त इत्यारम्भाः दृष्टादृष्टार्थानि कर्माणि। ननु भोजनादिकर्मपरित्यागे शरीरमेव पतेद् , अत आह— देहेति। देहधारणमात्रं निमित्तं प्रयोजनं येषां तेषां कर्मणाम् , तेभ्यः कर्मभ्यः इति वा। व्यतिरेकेण तान्यविहायेत्यर्थः। देहधारणमात्रनिमित्तकर्मेतरसर्वकर्मपरित्यागीति यावत्। 
@@ -161,6 +167,23 @@ transcended the alities. Now the Lord gives the reply to the estion,
 [^१_७६३]: ‘दर्शितधर्मजातम्’ इति पठितुं युक्तम्। 
 
 [[७६३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The same in honour and disgrace, the same towards friends and enemies, abandoning all undertakings,—he is said to have crossed beyond the guṇas.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मानेति । मान उपचारैर्बहूकरणं अपचारैर्लघूकरणमपमानस्तयोरुभयोस्तुल्यः स्वप्रारब्धवशात्तयोर्विषयभूते देहे आत्मत्वभावनाभावादुभयत्राप्यविक्रिय इत्यर्थः । पूजावमानयोर्मुखविकासवैवर्ण्यादिविकारहितत्वेन समचित्तत्वं जीवन्मुक्तस्य लिङ्गम् । यद्यपि सर्वं ब्रह्मैव पश्यतो ब्रह्मविद्वर्येः प्रियाप्रियमित्रामित्रादिभेददृष्टिर्न संभवति तथापि यदिष्टमिव भुज्यते तत्प्रियमिति यदनिष्टमिवोदास्यते तदप्रियमिति, यस्तु ब्रह्मविच्चर्यां दृष्ट्वानुमोदते स मित्रपक्षः यस्तु नानुमोदते सोऽरिपक्षः इति लोकदृष्ट्या संभवति तयोर्मित्रारिपक्षयोः स्वबुद्धिदोषेणैव मित्रामित्रभावं गतयोरुभयोस्तुल्यः समदर्शी सर्वत्र समदर्शनमेव जीवन्मुक्तस्य परप्रत्यक्षं लिङ्गं । किंच सर्वारम्भपरित्यागी ममामुना भवितव्यमिति फलकाम्यायारभ्यन्त इत्यारम्भाः कर्माणि दृष्टादृष्टफलविषयकाणि श्रौतानि स्मार्तान्युपासनालक्षणानि च यानि कान्याश्रमोचितानि च शारीरव्यतिरिक्तानि लौकिकान्यपि च कर्माणि सर्वारम्भा इति सर्वपदेन गृह्यन्ते । ब्रह्मभावापन्नतयावाप्तसकलकामतवात्तान्सर्वारम्भसाध्यशून्यत्वबुद्ध्या परित्यक्तुं शीलमस्यास्तीति सर्वारम्भपरित्यागी । नहि ब्रह्मभावापन्नस्याप्तकामस्य श्रोत्रियस्याकामहतस्य ब्रह्मविदः कर्मणा साध्यमस्ति यस्मिन्सति कर्मणः कर्तव्यता स्यात्तदभावात्सर्वारम्भपरित्यागो युक्त एव । ननु कर्मसाध्याश्चोपास्तिसाध्याश्च सार्वभौमादिब्रह्मान्ता आनन्दविशेषाः शतोत्तरगुणिताः सन्त्येव विदुषोऽप्याशास्या इतिचेन्न । नित्यनिरतिशयानपायिब्रह्मानन्दरसानुभूतेर्विदुषस्तदाशाऽसंभवात्तेषां क्रियाजन्यत्वेनानित्यत्वादल्पत्वादसत्त्वाच्च विदुदाशास्यत्वानुपपत्तेः । ऽएतस्यैवानन्दस्यान्यानि भूतानि मात्रामुपजीवन्तिऽ इति न्यायेन तेषामपि ब्रह्मानन्दान्तर्भूतत्वाद्ब्रह्मानन्दावाप्त्या शतेपञ्चाशन्न्यायेन तदवाप्तेश्च संभवाद्ब्रह्मविदो महात्मनः सर्वात्मभावापन्नस्य न प्राप्तव्यशेषोऽस्ति । नहि सार्वात्म्यसिद्धिः प्राप्तव्यशेषश्चैकस्य संभवति । तस्माद्ब्रह्मविदः सर्वकर्मसंन्यासो युक्त एवेति सिद्धम् । एतेन किमाचार इत्यस्य प्रश्नस्य पूर्णवृत्त्या सर्वत्रौदासीन्यं विना न किंचिदस्याचार इत्युत्तरं दत्तम् । निष्कर्मत्वं विदुषो जीवन्मुक्तत्वे परप्रत्यक्षं लिङ्गमिति च सूचितं भवति । गुणातीतः समदुःखत्वादिलक्षणलक्षितो यः स एव गुणातीतः । गुणेषु देहेन्द्रियादिषु प्रतिबिम्बप्रतिच्छायामरदेहेष्विवात्मभावमुत्सृज्य गुणकार्यविलक्षणे तद्धर्मकर्माद्यस्पृष्टे स्वस्वरूपे परे ब्रह्मणि तदात्मना स्थित्वा प्रकाशं च प्रवृत्तिं च मोहं च योऽतिक्रामति स गुणातीत इत्युच्यते । गुणानां गुणकार्याणामविषय इति कृत्वा जीवन्मुक्तो ब्रह्मविद्यतिस्तल्लक्षणज्ञैरयं गुणातीत इति निगद्यत इत्यर्थः ।  
+कथं त्वेतांस्त्रीन् गुणानतिवर्तते इति पृष्टस्य तृतीयप्रश्नस्योत्तरमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मानेति । स्वसमगोष्ठ्यां बहुमत्यवमतिलक्षणयोः मानापमानयोः स्वहिताहितकारिणौ मित्रारिपक्षौ, तयोर्मित्रारिपक्षयोरपि तुल्यः मानापमानहिताहितहेतुदेहादावात्मत्वात्मीयत्वाभिमानाभावात् । यद्यपि गुणातीतस्य मित्रादिप्रतिभासो नास्ति, तथा ऽपि वयमस्य मित्राण्यरयश्चेति परेषां प्रतिभासः संभवतीति कृत्वा तुल्यो मित्रारिपक्षयोरित्युक्तम् । इहामुत्रफलहेतुभूतानि सर्वाणि नित्यनैमित्तिककाम्यप्रतिषिद्धकर्माणि मनोवाक्कायत आरभ्यन्त इत्यारम्भाः, तान् सर्वारम्भान् परित्यक्तुं संन्यसितुं शीलमस्येति सर्वारम्भपरित्यागी देहधारणामात्रनिमित्तातिरिक्तसर्वकर्मपरित्यागीत्यर्थः । एवंभूतो यः संन्यासी वर्तते स गुणातीत इत्युच्यते ।  
+‘उदासीनवत्’ इत्यादि ‘गुणातीतः स उच्यते’ इत्यन्तं गुणातीतलक्षणमुक्त्त्वेदानीं त्रीन् गुणान् कथमतिवर्तत इति तृतीयप्रश्नस्योत्तरमाचष्टे—
 </details>
 </details>
 
@@ -181,6 +204,11 @@ transcended the alities. Now the Lord gives the reply to the estion,
 तुल्यत्ववाचिनः शब्दस्यार्थ इत्यर्थः। प्रायः सर्वानित्याद्युक्तरीत्येति
 भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who is the same when honoured or disregarded, the same whether friends or foes are acting, and who has given up all undertakings,—he is called Gunatita, i.e., one that has overcome the influence of the three gunas.
+</details>
 </details>
 
 </div>
@@ -196,6 +224,45 @@ transcended the alities. Now the Lord gives the reply to the estion,
 <details><summary>शङ्करनारायणः</summary>
 
 14.23-25 Udasinavad etc. upto ucyate. He, who is ignorant i.e., he who does not distinguish \[even the existence and nonexistence of the Strands\] - he alone is wise, because of his correct knowledge. That is why he is not shaken i.e., he does not fall from his own nature. The means in this regard is the firm conviction : 'The exertion that \[in found in my body etc.\] is nothing but the innate nature of the body, the sense-organs etc.; and I am unconcerned with any fruit \[of any action\]'.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सत्त्वगुणात्मिका चेयमतोऽविपरीता विवेकख्यातिरित्यतस्तस्यां  
+विरक्तं चित्तं तामपि ख्यातिं निरुणद्धि ।
+
+इति उक्तम् । कर्मयोगिनस्तु गुणातीतदशाधिरूढस्य विशेषोऽयमुक्तः  
+यत्प्रकाशमपि प्रवृत्तं न द्वेष्टि, नच तस्य निवृत्तिमभिकाङ्क्षति ।  
+तथाहि सति द्वेषरागानुषङ्गात् गुणातीतता न घटते । तेन  
+विशुद्धस्वभावाप्रच्युतसंविदः प्रकाशादीनि प्रवृत्तानि निवृत्तानि  
+वा हेयतया उपादेयतया वा यस्य द्वेषरागौ न उद्भावयतः, स  
+गुणातीत उच्यते; तदेतत् गुणातीतलिङ्गमित्यर्थः । तस्य लिङ्गान्तरमाह  
+उदासीनवदासीनः इत्यादि । यो गुणैः प्रवृत्तैर्निवृत्तैर्वा न विचाल्यते  
+स्वरूपात् न प्रच्याव्यते, स गुणातीत इति स्वरूपः । कुतो न विचाल्यते इति  
+हेतुगर्भं विशेषणमाह उदासीनवदासीन इति यः परस्य सुखं  
+दुःखं वा प्रवर्तमानं तेन अमिश्रीभूतचित्तत्वात् स्वस्थो  
+निर्विकारस्तटस्थ एव पश्यति, स उदासीन इति उच्यते । तेन तुल्यः स एव  
+प्रकाशादिप्रवृत्तिनिवृत्त्योः परकीययोरिव निर्विकार एव आसीनः  
+स्वरूपविश्रान्तः । अत एव गुणा वर्तन्ते प्रवृत्तिमनुभवन्तीति । एतावति  
+यो ज्ञो बोद्धा सन् तिष्ठति स्वस्थितिं भजते, अत एव नेङ्गते न स्वरूपात्  
+चलति, स गुणातीत उच्यते तदस्य लिङ्गमित्यर्थः । एतेन  
+कैर्लिङ्गैर्गुणातीतो भवतीत्यत्र उत्तरमुक्तम् । किमाचार इत्यत्र  
+उत्तरमाह समदुःखसुख इत्यादि । दुःखसुखस्वप्ना इति  
+रजःसत्त्वतमोवृत्तय उक्ताः । समा अविशेषेण निरूप्यमाणत्वात्  
+तुल्यास्ते यस्य स तथोक्तः । न सुखे प्रीयते, न दुःखं द्वेष्टि, न स्वप्ने  
+मुह्यतीत्येवंविधस्तस्य समाचारः । तुल्यो मित्रारिपक्षयोः
+
+प्. ३१५) इत्येतदन्तमनयैव दिशा किमाचार इत्यस्य उत्तरमेतत् । कथं च  
+एतान् गुणानतिवर्तते इत्यत्र उत्तरमाह सर्व इत्यादि  
+सर्वेषामारम्भाणां  
+यज्ञतपोदानादिक्रियाविषयाणामुद्यमानां  
+निरतिशयनिजानन्दनिर्भरनिर्भयस्वात्मोपासाप्रवणत्वात् फलस्य  
+स्वर्गादिभोगप्राप्तिलक्षणस्य त्यागी निरभिसन्धानत्वात् वर्जयिता  
+ज्ञाननिष्ठत्वेन फलाभिसन्धिशून्यतया  
+शास्त्रोक्तस्वकर्मानुष्ठानलक्षणो  
+विधिर्गुणातीतत्वप्राप्तिहेतुरित्यर्थः ॥ २२-२४ ॥
+
+गुणातीतत्वप्राप्तिहेतुं परं विधिमाह -
 </details>
 </details>
 
@@ -267,6 +334,11 @@ transcended the alities. Now the Lord gives the reply to the estion,
 <details><summary>शिवानन्दः - टीका</summary>
 
 14.25 मानापमानयोः in honour and dishonour; तुल्यः the same; तुल्यः the same; मित्रारिपक्षयोः to friend and foe; सर्वारम्भपरित्यागी abandoning all undertakings; गुणातीतः crossed the Gunas; सः he; उच्यते is said.Commentary He keeps a balanced mind in honour and dishonour. He is the same to friend and foe. He is not affected by the dual throng. He has risen above the Gunas. He rests in his own essential nature as ExistenceKnowledgeBliss Absolute. He abids in his own Self. He is a Gunatita (one who has transcended the alities of Nature) who is not affected by the play of the alities. He keeps an even outlook amidst changes. He maintains a clam eilibrium.He abandons all actions that can bring visible or invisible fruits or results but he does actions that are necessary for the bare maintenance of his body. The alities described in verses 23; 24 and 25; such as indifference; etc.; are the means for attaining liberation. They represent the ideal that you should have before you. The aspirant should cultivate them. But one attains knowledge of the Self when he abides in his own true nature. These attributes form part and parcel of his nature and serve as marks to indicate that he has crossed beyond the three alities.The Lord gives in the following verse the answer to the third estion of Arjuna How does one go beyond the three alities
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The same in honour and dishonour, the same towards friend and foe, habituated to renounce all actions—such a person is said to have transcended the Gunas.
 </details>
 </details>
 

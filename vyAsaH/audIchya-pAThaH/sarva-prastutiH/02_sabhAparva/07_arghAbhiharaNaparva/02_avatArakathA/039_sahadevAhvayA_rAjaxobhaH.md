@@ -178,6 +178,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sisupala-badha Parva)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आविध्यदजितं कृष्णं भविष्यद्‌भूतजल्पकः ॥ ७ ॥  
@@ -206,6 +211,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said,--Beholding that vast assembly of kings agitated with wrath, even like the terrific sea agitated by the winds that blow at the time of the universal dissolution, Yudhishthira addressing the aged Bhishma, that chief of intelligent men and the grandsire of the Kurus, even like Puruhita (Indra) that slayer of foes, of abundant energy addressing Vrihaspati, said,--'This vast ocean of kings, hath been agitated by wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +252,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me, O Grandsire, what I should do in view of this. O Grandsire, now what I should do that my sacrifice may not be obstructed and my subjects may not be injured.'
+
+"When king Yudhishthira the just, conversant with morality, said this, Bhishma the grandsire of the Kurus, spoke these words in reply,--'Fear not, O tiger of the Kurus. Can the dog slay the lion? I have before this found out a way that is both beneficial and comfortable to practise. As dogs in a pack approaching the lion that is asleep bark together, so are all these lords of earth. Indeed, O child, like dogs before the lion, these (monarchs) are barking in rage before the sleeping lion of the Vrishni race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +307,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Achyuta now is like a lion that is asleep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थितः सेनापतिर्योऽहं मन्यध्वं किं तु साम्प्रतम्।  
@@ -317,6 +339,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Until he waketh up, this chief of the Chedis--this lion among men--maketh these monarchs look like lions. O child, O thou foremost of all monarchs, this Sisupala possessed of little intelligence is desirous of taking along with him all these kings, through the agency of him who is the soul of the universe, to the regions of Yama. Assuredly, O Bharata Vishnu hath been desirous of taking back unto himself the energy that existeth in this Sisupala. O Chief of all intelligent men, O son of Kunti, the intelligence of this wicked-minded king of the Chedis, as also of all these monarchs, hath become perverse. Indeed, the intelligence of all those whom this tiger among men desireth to take unto himself, becometh perverse even like that of this king of the Chedis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +379,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Yudhishthira, Madhava is the progenitor as also the destroyer of all created beings of the four species, (oviparous, etc.,) existing in the three worlds.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +429,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued--Then the ruler of Chedis, having heard these words of Bhishma, addressed the latter, O Bharata, in words that were stern and rough."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

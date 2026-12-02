@@ -35,6 +35,13 @@ title_full = "138 युधिष्ठिरका युवराजपदप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana continued, 'After the expiration, O king, of a year from this, Dhritarashtra, moved by kindness for the people, installed Yudhishthira, the son of Pandu, as the heir-apparent of the kingdom on account of his firmness, fortitude, patience, benevolence, frankness and unswerving honesty (of heart).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संवत्सरस्यान्ते यौवराज्याय पार्थिव।  
@@ -64,6 +71,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And within a short time Yudhishthira, the son of Kunti, by his good behaviour, manners and close application to business, overshadowed the deeds of his father.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽदीर्घेण कालेन कुन्तीपुत्रो युधिष्ठिरः।  
@@ -79,6 +91,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 अदीर्घेणेति च्छेदः शीलं विनयादिः सदाचारः । वृत्तं शौर्यतेज आदिमत्त्वाविष्करणम् । समाधिः प्रजानां समाधानम् ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पित्र्यामन्तर्दधे कीर्तिम् इत्यत्र अन्तर्दधे अन्तर्हितामकरोत् । ऽपुत्रादिच्छेत् पराभवम्ऽ इति वचनात् स्वकीर्तेरधिकत्वेन सा कीर्तिस्तिरोहिताऽभूदिति भावः । यद्वा, अन्तः स्वहृदये दधे पाण्डोः कीर्तिं दधारेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -88,6 +105,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the second Pandava, Vrikodara, began to receive continued lessons from Sankarshana (Valarama) in encounters with the sword and the mace and on the chariot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +130,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after Bhima's education was finished, he became in strength like unto Dyumatsena himself and continuing to live in harmony with his brothers, he began to exert his prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arjuna became celebrated for the firmness of his grasp (of weapons), for his lightness of motion, precision of aim, and his proficiency in the use of the Kshura, Naracha, Vala and Vipatha weapons, indeed, of all weapons, whether straight or crooked or heavy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +196,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 तस्या ईशमर्जुनं जितनिद्रम् ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लक्ष्यवेध्ये च मोक्षे च इत्यत्र लक्ष्यस्य वेध्ये वेदनयोग्ये कौशले, छायां दृष्ट्वा लक्ष्यदर्शनादिचमत्कार इत्यर्थः । क्षुरनाराचविपाटाद्याः शरजातिविशेषाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -181,6 +218,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Drona certified that there was none in the world who was equal to Arjuna in lightness of hand and general proficiency.
+
+"One day, Drona, addressing Arjuna before the assembled Kaurava princes, said, 'There was a disciple of Agastya in the science of arms called Agnivesa. He was my preceptor and I, his disciple. By ascetic merit I obtained from him a weapon called Brahmasira which could never be futile and which was like unto thunder itself, capable of consuming the whole earth. That weapon, O Bharata, from what I have done, may now pass from disciple to disciple. While imparting it to me, my preceptor said, 'O son of Bharadwaja, never shouldst thou hurl this weapon at any human being, especially at one who is of poor energy. Thou hast, O hero, obtained that celestial weapon. None else deserveth it. But obey the command of the Rishi (Agnivesa).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +266,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 अल्पर्वार्येषु अमानुषेषु त्वया ग्राहान्मां मोचयता प्राप्तं प्रागेव ॥१२॥
 
 समयो विद्यालाभादनन्तरं गुरवे दक्षिणादानम् ॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तीर्थात्तीर्थगतम् इत्यत्र ऽनिपानागमयोस्तीर्थमृषिजुष्टजले गुरौऽ इत्यभिधानात् तीर्थात् प्रागेकस्माद्गुरोः तीर्थगतं पुनर्गुर्र्वन्तरे प्रापितं अस्त्रं मया त्वयि सङ्क्रामितम् ।
 </details>
 </details>
 
@@ -284,6 +333,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, look here, Arjuna, give me now the preceptorial fee in the presence of these thy cousins and relatives.' When Arjuna, on hearing this, pledged his word that he would give what the preceptor demanded, the latter said, 'O sinless one, thou must fight with me when I fight with thee.' And that bull among the Kuru princes thereupon pledged his word unto Drona and touching his feet, went away northward. Then there arose a loud shout covering the whole earth bounded by her belt of seas to the effect that there was no bowman in the whole world like unto Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावादगमच्छब्दो महीं सागरमेखलाम् ।  
@@ -303,6 +357,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, indeed, Dhananjaya, in encounters with the mace and the sword and on the chariot as also with the bow, acquired wonderful proficiency. Sahadeva obtained the whole science of morality and duties from (Vrihaspati) the spiritual chief of celestials, and continued to live under the control of his brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +384,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Nakula, the favourite of his brothers taught by Drona, became known as a skilful warrior and a great car-warrior (Ati-ratha).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +417,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 विनीतः शिक्षितः अतिरथेषु उदितः ख्यातः ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वां तामखिलां नीतिं पातालधिपतेस्तथा इत्यत्र पातालधिपतिः शेषः तद्रूपाद्बलरामादित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -364,6 +433,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Arjuna and the other Pandava princes became so powerful that they slew in battle the great Sauvira who had performed a sacrifice extending over three years, undaunted by the raids of the Gandharvas. And the king of the Yavanas himself whom the powerful Pandu even had failed to bring under subjection was brought by Arjuna under control.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +467,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then again Vipula, the king of the Sauviras, endued with great prowess, who had always shown a disregard for the Kurus, was made by the intelligent Arjuna to feel the edge of his power. And Arjuna also repressed by means of his arrows (the pride of) king Sumitra of Sauvira, also known by the name of Dattamitra who had resolutely sought an encounter with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +528,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The third of the Pandava princes, assisted by Bhima, on only a single car subjugated all the kings of the East backed by ten thousand cars. In the same way, having conquered on a single car the whole of the south, Dhananjaya sent unto the kingdom of the Kurus a large booty.
+
+"Thus did those foremost of men, the illustrious Pandavas, conquering the territories of other kings, extend the limits of their own kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवैकरथो गत्वा दक्षिणामजयद् दिशम्।  
@@ -494,6 +580,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But beholding the great prowess and strength of those mighty bowmen, king Dhritarashtra's sentiments towards the Pandavas became suddenly poisoned, and from that day the monarch became so anxious that he could hardly sleep.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

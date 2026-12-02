@@ -35,6 +35,15 @@ title_full = "037 माताके शापसे बचनेके लि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'That best of snakes, viz., Vasuki, hearing the curse of his mother, reflected how to render it abortive. He held a consultation with all his brothers, Airavata and others, intent upon doing what they deemed best for themselves.'
+
+"And Vasuki said, 'O ye sinless ones, the object of this curse is known to you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातुः सकाशात् तं शापं श्रुत्वा वै पन्नगोत्तमः।  
@@ -98,6 +107,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth us to strive to neutralise it. Remedies certainly exist for all curses, but no remedy can avail those cursed by their mother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं शापो यथोद्दिष्टो विदितं वस्तथानघाः।  
@@ -125,6 +139,11 @@ _वासुकि बोले—_ निष्पाप नागगण! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing that this curse hath been uttered in the presence of the Immutable, the Infinite, and the True one, my heart trembleth. Surely, our annihilation hath come. Otherwise why should not the Immutable Lord prevent our mother while uttering the curse?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्ययस्याप्रमेयस्य सत्यस्य च तथाग्रतः।  
@@ -140,6 +159,11 @@ _वासुकि बोले—_ निष्पाप नागगण! म�
 
 सत्यस्य सत्यलोकपतेः अग्रतः अव्ययस्य जरामरणवर्जितस्य। अप्रमेयस्य अनन्तमाहात्म्यस्य। ब्रह्मणोऽग्रे शप्ता इति श्रुत्वा॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अव्ययस्याप्रमेयस्य इत्यत्र अव्ययस्य अप्रमेयस्य सत्यस्य ऽसत्यः को हंसवाहनःऽ इति वचनात् ब्रह्मणः । अग्रतः अग्रे इत्यर्थः । अनेन कद्रूआ शापदानसमये ब्रह्माऽपि दैवशात्तत्रागत इति सूचितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +173,11 @@ _वासुकि बोले—_ निष्पाप नागगण! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, let us consult today how we may secure the safety of the snakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +240,12 @@ _वासुकि बोले—_ निष्पाप नागगण! म�
 अनामयं कुशलं मा नः कालोत्यगात् प्राक्सत्रारम्भात्प्रतीकारः कर्तव्यः इत्यर्थः॥७॥
 
 अपीति यथा गूढमग्निं मन्त्रेण देवा अपश्यन् एवं मोक्षणे हेतुं पश्यामेत्यर्थः॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपि मन्त्रयमाणा हि इत्यत्र पुरा भृगुऋषिशापादूढं अत एव नष्टम् अदृष्टं गुहागतं गिरिगुहान्तर्गतम् अग्निं यथा देवः ब्रह्मा स्पर्शादिव पवित्रीकरणसमर्थस्य तव सर्वभक्षणेऽप्यपवित्रभक्षणं कदाऽपि न स्यादित्युपायेन शापान्मोचयित्वा पुनरुज्जीवयामास तथा मन्त्रयमाणा वयमपि मोक्षणे शापमोक्षणे अस्मदुज्जीवने च हेतुं हेतुभूतं कश्चन देवं वा ब्राह्मणं वा पश्याम इति योजना ।  
+विनाशकरणं हितम् इत्यत्र सर्पाणां विनाशकरणं जनमेजयस्य हितं कर्म पराभवेत् मध्ये ꣡केनचिदन्तरायेण पराभवेत्तथा कार्यमिति योजना ।
 </details>
 </details>
 
@@ -284,6 +319,13 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let us not waste time. All of you are wise and discerning. We will consult together and find out the means of deliverance as (did) the gods of yore to regain lost Agni who had concealed himself within a cave, so that Janamejaya's sacrifice for the destruction of the snakes may not take place, and so that we may not meet with destruction.'
+
+"Sauti continued, 'Thus addressed all the offspring of Kadru assembled together, and, wise in counsels, submitted their opinions to one another. One party of the serpents said, 'We should assume the guise of superior Brahmanas, and beseech Janamejaya, saying, 'This (intended) sacrifice of yours ought not to take place.' Other snakes thinking themselves wise, said, 'We should all become his favourite counsellors. He will then certainly ask for our advice in all projects. And we will then give him such advice that the sacrifice may be obstructed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एके तत्राब्रुवन् नागा वयं भूत्वा द्विजर्षभाः।  
@@ -335,6 +377,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king, the foremost of wise men, thinking us of sterling worth will certainly ask us about his sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नः प्रक्ष्यति सर्वेषु कार्येष्वर्थविनिश्चयम्।  
@@ -370,6 +417,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 
 ‘हम वहाँ बहुत विश्वस्त एवं सम्मानित होकर रहेंगे। अतः बुद्धिमानोंमें श्रेष्ठ राजा जनमेजय यज्ञके विषयमें हमारी सम्मति जाननेके लिये अवश्य पूछेंगे। उस समय हम स्पष्ट कह देंगे—‘यज्ञ न करो’॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स नो बहुमतान् इत्यत्र बुद्धौ बहुमतान्नः यज्ञार्थं पृच्छतीति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -379,6 +431,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We will say, 'It must not be!' And pointing to many serious evils in this and the next worlds, we will take care that the sacrifice may not take place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +451,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रेत्य दोषाः हिंसाकृता नरकाः इह दोषा पुरराष्ट्रदंशादयः। हेतुभिर्विप्रशापामोघत्वाभिः कारणैस्तन्मूलैर्विप्रावज्ञादिभिः प्रदर्शितैरिति शेषः। तथा च न सर्पस्यापराधोऽस्तीति उक्त्या यज्ञं निषत्स्याम इत्यर्थः॥१५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हेतुभिः कारणैश्चैव इत्यत्र हेतुभिः हिंसात्वादधर्मसाधनमित्याद्यनुमानैः कारणैः कृतेऽपि यज्ञे मृतस्य तव पितुः पुनरागमनं न भवतीत्यादिकारणैः ।
 </details>
 </details>
 
@@ -437,6 +499,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, let one of the snakes, approaching, bite the person who, intending the monarch's good, and well-acquainted with the rites of the snake-sacrifice, may be appointed as the sacrificial priest, so that he will die. The sacrificial priest dying, the sacrifice will not be completed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चान्ये सर्पसत्रज्ञा भविष्यन्त्यस्य चर्त्विजः।  
@@ -477,6 +544,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We will also bite all those who, acquainted with the rites of the snake-sacrifice, may be appointed Ritwiks of the sacrifice, and by that means attain our object.' Other snakes, more virtuous and kind, said, 'O, this counsel of yours is evil. It is not meet to kill Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्यक्सद्धर्ममूला वै व्यसने शान्तिरुत्तमा।  
@@ -492,6 +564,12 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 
 सम्यगित। सम्यगविकलः सतां धर्मः देवब्राह्मणप्रार्थना तन्मूला। वसने आपदि शान्तिः आपन्नाशः। एकभूपहत्यादोषोऽनेकर्त्विगादिवधेन मार्ज्यते चेतावद्दोषापमार्जने कृत्स्नजगद्वधः कर्तव्यो भवष्यतीत्याह। अधर्मेति। सधर्ममूलेतिपाठे मूलं कृष्णो ब्रह्म च ब्राह्मणाश्चेत्युक्तेः विष्णुवेदब्राह्मणरुपं धर्ममूलं समानमविरद्धं यस्यां सा सधर्ममूलेत्यर्थः॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सम्पत्सुधर्ममूला इत्यत्र सम्पत् सुधर्ममूला शोभनधर्म एव मूलं यस्याः सा तथोक्ता ।  
+॥ इति विंशोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -501,6 +579,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In danger, that remedy is proper, which is blessed on the practices of the righteous. Unrighteousness finally destroyeth the world.' Other serpents said, 'We will extinguish the blazing sacrificial fire by ourselves becoming clouds luminous with lightning and pouring down showers.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +629,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Other snakes, the best of their kind, proposed, 'Going, by night, let us steal away the vessel of Soma juice. That will disturb the rite. Or, at that sacrifice, let the snakes, by hundreds and thousands, bite the people, and spread terror around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +681,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, let the serpents defile the pure food with their food-defiling urine and dung.' Others said, 'Let us become the king's Ritwiks, and obstruct his sacrifice by saying at the outset, 'Give us the sacrificial fee.' He (the king), being placed in our power, will do whatever we like.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -648,6 +741,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others there said, 'When the king will sport in the waters, we will carry him to our home and bind him, so that that sacrifice will not take place!' Other serpents who deemed themselves wise, said, 'Approaching the king, let us bite him, so that our object will be accomplished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे त्वब्रुवंस्तत्र नागाः पण्डितमानिनः ॥ २७ ॥  
@@ -677,6 +775,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By his death the root of all evil will be torn up. This is the final deliberation of us all, O thou who hearest with thy eyes! Then, do speedily what thou deemest proper.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा नो नैष्ठिकी बुद्धिः सर्वेषामीक्षणश्रवः।  
@@ -702,6 +805,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said this, they looked intently at Vasuki, that best of snakes. And Vasuki also, after reflecting, answered saying, 'Ye snakes, this final determination of you doth not seem worthy of adoption.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा समुदैक्षन्त वासुकिं पन्नगोत्तमम्।  
@@ -721,6 +829,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The advice of you all is not to my liking. What shall I say which would be for your good?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +859,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think the grace of the illustrious Kasyapa (our father) can alone do us good. Ye snakes, my heart doth not know which of all your suggestions is to be adopted for the welfare of my race as also of me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -797,6 +915,13 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That must be done by me which would be to your weal. It is this that makes me so anxious, for the credit or the discredit (of the measure) is mine alone.'"
+
+So ends the thirty-seventh section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

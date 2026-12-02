@@ -33,6 +33,11 @@ title_full = "084 ययातिका अपने पुत्र यदु, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yayati said to him, 'Thou art sprung from my heart, O son! But thou refusest to give me thy youth. Therefore, thy most cherished desires shall never be fulfilled. Thou shalt be king only in name, of that region where there are no roads for (the passage of) horses and cars and elephants, and good vehicles, and asses, and goats and bullocks, and palanquins; where there is swimming only by rafts and floats.' Yayati next addressed Anu and said, 'O Anu, take my weakness and decrepitude.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरां प्राप्य ययातिस्तु स्वपुरं प्राप्य चैव हि।  
@@ -89,6 +94,11 @@ _ययातिने कहा—_ तात! कविपुत्र शु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall with thy youth enjoy the pleasures of life for a thousand years.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +267,11 @@ _ययातिने कहा—_ तात! तुम मेरे हृद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To this Anu replied, 'Those that are decrepit always eat like children and are always impure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णे वर्षसहस्रे तु पुनर्दास्यामि यौवनम्।  
@@ -307,6 +322,11 @@ _तुर्वसु बोले—_ तात! काम-भोगका न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They cannot pour libations upon fire in proper times.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वं मे हृदयाज्जातो वयः स्वं न प्रयच्छसि।  
@@ -347,6 +367,11 @@ _ययातिने कहा—_ तुर्वसो! तू मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, I do not like to take thy decrepitude.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुदारप्रसक्तेषु तिर्यग्योनिगतेषु च ।  
@@ -376,6 +401,13 @@ _ययातिने कहा—_ तुर्वसो! तू मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yayati said to him, 'Thou art sprung from my heart, thou givest not thy youth. Thou findest so many faults in decrepitude. Therefore, decrepitude shall overcome thee! And, O Anu, thy progeny also as soon as they attain to youth, shall die. And thou shalt also not be able to perform sacrifices before fire.'
+
+"Yayati at last turned to his youngest child, Puru, and addressing him said, 'Thou art, O Puru, my youngest son!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +453,11 @@ _ययातिने कहा—_ द्रुह्यो! कान्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But thou shall be the first of all!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +514,11 @@ _द्रुह्यु बोले—_ पिताजी! बूढ़ा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Decrepitude, wrinkles, and whiteness of hair have come over me in consequence of the curse of Kavya called also Usanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वं मे हृदयाज्जातो वयः स्वं न प्रयच्छसि।  
@@ -499,6 +541,11 @@ _ययाति बोले—_ द्रुह्यो! तू मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have not yet however, been satiated with my youth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +731,11 @@ _ययातिने [पूरुसे] कहा—_ पूरो! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Puru, take thou this my weakness and decrepitude!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः प्रत्युवाच पूरुः पितरमञ्जसा।  
@@ -738,6 +790,11 @@ _वैशम्पायनजी कहते हैं—_ ययातिक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With thy youth I shall enjoy for some years the pleasures of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिपत्स्यामि ते राजन् पाप्मानं जरया सह।  
@@ -762,6 +819,11 @@ _वैशम्पायनजी कहते हैं—_ ययातिक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when a thousand years have passed away, I shall give back to thee thy youth and take back my own decrepitude.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -807,6 +869,13 @@ _ययाति बोले—_ वत्स! पूरो! मैं तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Thus addressed by the king, Puru answered with humility, 'I shall do, O monarch, as thou bidest me. I shall take, O king, thy weakness and decrepitude. Take thou my youth and enjoy as thou listest the pleasures of life. Covered with thy decrepitude and becoming old, I shall, as thou commandest, continue to live, giving thee my youth.' Yayati then said, 'O Puru, I have been gratified with thee. And being gratified, I tell thee that the people in thy kingdom shall have all their desires fulfilled.'
+
+"And having said this, the great ascetic Yayati, then thinking of Kavya, transferred his decrepitude unto the body of the high-souled Puru.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

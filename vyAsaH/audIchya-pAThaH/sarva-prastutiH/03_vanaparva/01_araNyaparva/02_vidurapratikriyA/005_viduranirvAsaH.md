@@ -35,6 +35,11 @@ title_full = "005 पाण्डवोंका काम्यकवनमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Desirous of living in the forest, those bulls of the Bharata race, the Pandavas, with their followers, setting out from the banks of the Ganges went to the field of Kurukshetra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवास्तु वने वासमुद्दिश्य भरतर्षभाः।  
@@ -60,6 +65,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And performing their ablutions in the Saraswati, the Drisadwati and the Yamuna, they went from one forest to another, travelling in an westernly direction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्वतीदृषद्वत्यौ यमुनां च निषेव्य ते।  
@@ -79,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at length they saw before them the woods, Kamyaka, the favourite haunt of Munis, situated by a level and wild plain on the banks of the Saraswati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +119,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in those woods, O Bharata, abounding in birds and deer, those heroes began to dwell, entertained and comforted by the Munis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +167,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vidura always longing to see the Pandavas, went in a single car to the Kamyaka woods abounding in every good thing. And arriving at Kamyaka on a car drawn by swift steeds, he saw Yudhishthira the just, sitting with Draupadi at a retired spot, surrounded by his brothers and the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गत्वा विदुरः काम्यकं त-  
@@ -170,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing Vidura approach from a distance with swift steps, the virtuous king addressed brother, Bhimasena, saying, 'With what message doth Kshatta come to us?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Doth he come hither, despatched by Sakuni, to invite us again to a game of dice? Doth the little-minded Sakuni intend to win again our weapons at dice?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्नायं वचनात् सौबलस्य  
@@ -223,6 +258,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bhimasena, challenged by any one addressing me,--Come, I am unable to stay. And if our possession of the Gandiva becomes doubtful, will not the acquisition of our kingdom also be so.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +298,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'O king, the Pandavas then rose up and welcomed Vidura. And received by them, that descendant of the Ajamida line (Vidura) sat in their midst and made the usual enquiries. And after Vidura had rested awhile, those bulls among men asked him the reason of his coming.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्थाय विदुरं पाण्डवेयाः  
@@ -281,6 +326,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vidura began to relate unto them in detail everything connected with the bearing of Dhritarashtra the son of Amvika.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +365,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vidura said, 'O Ajatasatru, Dhritarashtra called me, his dependant, before him and honouring me duly said, 'Things have fared thus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +512,11 @@ _विदुरजी बोले—_ अजातशत्रो! राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Now, do thou tell me what is good for the Pandavas as well as for me. I pointed out what was beneficial to both the Kauravas and Dhritarashtra. But what I said was not relished by him, nor could I hit upon any other course. What I advised was, O Pandavas, highly beneficial, but the son of Amvika heeded me not. Even as medicine recommendeth itself not to one that is ill, so my words failed to please the king. And, O thou without a foe, as all unchaste wile in the family of a man of pure descent cannot be brought back to the path of virtue, so I failed to bring Dhritarashtra back. Indeed, as a young damsel doth not like a husband of three score, even so Dhritarashtra did not like my words. Surely, destruction will overtake the Kuru race, surely Dhritarashtra will never acquire good fortune. For, as water dropped on a lotus-leaf doth not remain there, my counsels will fail to produce any effect to Dhritarashtra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्रुद्धो धृतराष्ट्रोऽब्रवीन्मां  
@@ -485,6 +545,11 @@ _विदुरजी बोले—_ अजातशत्रो! राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The incensed Dhritarashtra told me, O Bharata, go thou thither where thou likest Never more shall I seek thy aid in ruling the earth or my capital,--O best of monarchs, forsaken by king Dhritarashtra, I come to thee for tendering good counsel. What I had said in the open court, I will now repeat unto thee. Listen, and bear my words in mind,--that wise man who bearing all the gross wrong heaped upon him by his enemies, patiently bideth his time, and multiplieth his resources "even as men by degrees turn a small fire: into a large one, ruleth alone this entire earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +580,11 @@ _विदुरजी बोले—_ अजातशत्रो! राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that (in prosperity) enjoyeth his substance with his adherents findeth in them sharers of his adversity,--this is the best means of securing adherents, and it is said that he that hath adherents, winneth the sovereignty of the world! And, O Pandava, divided thy prosperity with thy adherents, behave truthfully towards them, and converse with them agreeably!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लेशैस्तीव्रैर्युज्यमानः सपत्नैः  
@@ -543,6 +613,11 @@ _विदुरजी बोले—_ अजातशत्रो! राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Share also your food with them!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +653,13 @@ _विदुरजी बोले—_ अजातशत्रो! राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And never boast thyself in their presence! This behaviour increaseth the prosperity of kings!'
+
+"Yudhishthira said, 'Having recourse to such high intelligence, undisturbed by passion, I will do as thou counsellest! And whatever else thou mayst counsel in respect of time and place, I will carefully follow entirely.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

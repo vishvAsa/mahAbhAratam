@@ -41,6 +41,11 @@ title = "04 मन्यसे यदि"
 11.4 If You think that Your form as all-creator, as all-ruler and as all-supporter, can be seen by me, then, O Lord of Yoga - Yoga is the property of having knowledge and other auspicious attributes, for it will be said later on: 'Behold My Lordly Yoga' (11.8) - O treasure of knowledge, strength, sovereignty, valour, power and glory which are inconceivable in any one else! Reveal Yourself to me completely.
 'Avyayam' (completely) is an adverb. The meaning is, 'Reveal everything about Yourself to me.' Thus, prayed to by Arjuna, who was desirous to know, and whose voice was therefore choked with fervour, the Lord said as follows to him:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Master!footnote{The 35th and 300th name of Vishṇu=the Master of hearts(Prabhu)} shouldst Thou deem Me fit to see (the Form), then do Thou, Yogeṣvara! reveal Thyself to me in all (things).'
+</details>
 </details>
 
 </div>
@@ -112,11 +117,29 @@ Self. Being thus implored by Arjuna,
 दर्शय चाक्षुषज्ञानविषयीकारय आत्मानमैश्वररूपविशिष्टमव्ययमक्षयम्।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 मन्यस इति। हे प्रभो ! तद् रूपं मया द्रष्टुं शक्यमिति मन्यसे यदि, ततस्तर्हि , हे योगेश्वर ! अव्ययमात्मानं मे त्वं दर्शय। [^१_५२५]योगिनः इति जात्येकवचनम्। योगिनामित्यर्थः। योगा इति चित्तसमाधानविशेषाः अणिमादयो वा तेषाम् , ईश्वरः प्रभुर्नियन्ता। एतेन सर्वा अपि योगशक्तय ईश्वरपरतन्त्रा इति सूचितम्। ‘योगिनो योगाः’ इति पाठान्तरे योगशब्दस्य योगिपरत्वम् अर्शआद्यजन्तत्वादिति बोध्यम्। ‘ततः’ इत्यस्य तर्हीत्यर्थमनाश्रित्य, ‘तस्मादि’ति कारणार्थत्वमाश्रित्य, यत्तदोर्नित्यसम्बन्धाद् ‘यतः’ इति पदमध्याहृत्य, पदान्तराध्याहारेण वाक्यं सृजति— यस्मादहमतीवार्थी द्रष्टुमिति। अर्थी काङ्क्षावान्। मदर्थमिति मद्वाञ्छापरिपूर्णार्थमेव, न तु नटस्य रामादिवेषपरिदर्शनमिव तव विश्वरूपसंदर्शनं स्वप्रयोजनार्थमिति भावः। अव्ययम् अवधिरहितमित्यर्थः। आत्मानं जगन्मयं त्वामित्यर्थः॥४॥
 
 [^१_५२५]:‘योगिनो योगानामीश्वरो’ इति रा.पा. भाति।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+If Thou, O Lord, thinkest it possible for me to see it, do Thou, then, O Lord of Yogins, show me Thy Eternal Self.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मन्यस इति । सृष्टिस्थितिप्रलयप्रवेशनियमनसमर्थत्वात् हे प्रभो, तव स्वरूपं मया द्रष्टुं शक्यमिति यदि मन्यसे जानासीच्छसि वा । ब्रह्मात्मकत्वदर्शनलक्षणो ज्ञानयोगो योगस्तस्येश्वर हे योगेश्वर, ततो मे त्वं दर्शयात्मानं स्वरूपमव्ययं अव्ययस्योपाधित्वादव्ययफलहेतुत्वाद्वाऽव्ययं । यदुपास्त्या शुद्धात्मा सन् पुमान् मुक्तो भवति ।  
+एवं प्रार्थितोऽर्जुनेन श्रीभगवानुवाच —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मन्यस इति । स्वाविद्यापदतत्पर्याविर्भावतिरोभावहेतुत्वात् हे प्रभो ! तावकं वैराजं यद्विश्वरूपं तत् मया अर्जुनेन द्रष्टुं शक्यमिति मन्यसे यदि, योगिन एव योगाः, तेषामधीश्वरत्वात् हे योगेश्वर ! तदा त्वं मे स्वात्मानमव्ययं वैराजं भावं दर्शय । यतो ऽहं दिदृक्षुः, अतस्त्वया दर्शयितव्यमिति भावः ।  
+परमदयालुरर्जुनेनैवं प्रार्थितं स्वरूपं दिदर्शयिषुः श्रीभगवानुवाच— पश्येत्यादिभिश्चतुर्भिः ।
 </details>
 </details>
 
@@ -154,6 +177,22 @@ Self. Being thus implored by Arjuna,
 <details><summary>शङ्करनारायणः</summary>
 
 11.4 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मन्यसे यदि तच्छक्यं मया द्रष्टुमिति प्रभो ।  
+योगीश्वर ततो मे त्वं दर्शयात्मानमव्ययम् ॥ ४ ॥
+
+हे प्रभो परमेश्वर तत् तथाविधं तात्त्विकं रूपं  
+परमयोगिभिरपि प्रार्थ्यमानदर्शनं मया मनुष्यमात्रेण  
+द्रष्टुं साक्षात् प्रेक्षितुं शक्यं सह्यमिति यदि मन्यसे जानासि, यदि  
+मम इयतीं योग्यतां संभावयसि, ततस्त्वं योगीश्वर  
+सहजसिद्धनिरतिशययोगत्वात्
+
+प्. २४३) प्रयत्नसाध्ययोगानां सर्वेषां योग्यन्तराणां प्रभो मे  
+मह्यं अव्ययम् अनादिनिधनं आत्मानं स्वरूपं दर्शय  
+प्रत्यक्षीकुरु इति ॥ ४ ॥
 </details>
 </details>
 
@@ -239,6 +278,18 @@ then, O Lord of the Yogins, show me Thy imperishable Self.
 then; मे me; त्वम् Thou; दर्शय show; आत्मानम् (Thy) Self; अव्ययम्
 imperishable.Commentary Arjuna is very keen and eager to see the Cosmic Form of the Lord. He prays to Him to grant him the vision. This supreme vision can be obtained only through His grace.Yogesvara also means the Lord of Yoga. A Yogi is one who is endowed with the eight psychic powers
 (Siddhis). The Lord of the Yogins is Yogesvara. And; Yoga is identity of the individual soul with the Absolute. He who is able to bestow this realisation of identity on the deserving spiritual aspirant is Yogesvara.He Who is able to create; preserve; destroy; veil and graciously release is the Lord. (These five actions; Panchakriyas; are known respectively as Srishti; Sthiti; Samhara; Tirodhana and Anugraha.)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O Lord, if You think that (form of Yours) can be seen by me, then, O Lord of Yogis, show me Your eternal Self.
+</details>
+
+<details><summary>Telang</summary>
+
+If, O lord! you think that it is possible for me to look upon it, then, O lord of the possessors of mystic power! show your inexhaustible form to me. [^telang_11_p1_n1]
+
+[^telang_11_p1_n1]: Madhusûdana takes power to mean capacity of becoming small or great, of obtaining what is wanted, &c.; the so-called eight Bhûtis.
 </details>
 </details>
 

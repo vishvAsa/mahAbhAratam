@@ -39,6 +39,13 @@ title_full = "232 मन्दपालका अपने बाल-बच्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Khandava-daha Parva continued)
+
+"Vaisampayana said, 'O thou of Kuru's race, the Rishi Mandapala became very anxious about his children, although he had spoken of them to the god of fierce rays. Indeed, his mind was not in peace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्दपालोऽपि कौरव्य चिन्तयामास पुत्रकान्।  
@@ -54,6 +61,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 त्रयस्त्रिंशदधिकद्विशततमोऽध्यायः मन्दपाल इति । उक्त्वा मम पुत्रान्मा दहेति प्रार्थ्यापि ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मन्दपालोपि कौरव्य इत्यत्र अशीतांशुं अग्निं प्रति प्रागुक्तवान् मम पुत्रान् मा दहेत्युक्तवानपि सः मन्दपालः न तप्यते स्म न, नातप्यतेति न । पुत्रस्नेहात्तापमकरोदेवेति भावः ।  
+नासमञ्जसवेत्ता इत्यत्र तेषु पुत्रेषु असमञ्जसं अमङ्गलम् अग्निभयात् मरणमित्यर्थः । वेत्ता शङ्किता न । तेषु मानसं नास्ति । किन्तु तामेवेत्यादि योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -63,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Distressed on account of his sons, he addressed Lapita (his second wife with whom he then was), saying, 'O Lapita, as my children are incapable of the power of moving, how are they?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the fire will grow in strength and the wind begin to blow violently, my children will scarcely be able to save themselves. How will their mother be able to rescue them? That innocent woman will be afflicted with great sorrow when she will find herself unable to save her offspring.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं त्वशक्ता त्राणाय माता तेषां तपस्विनी।  
@@ -134,6 +157,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh, how will she compose herself, uttering various lamentations on account of my children who are all incapable of taking wing or rising up into the air.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +194,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh, how is Jaritari, my son, and how is Sarisrikka, and how is Stamvamitra, and how is Drona, and how also is their helpless mother?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरितारिः कथं पुत्रः सारिसृक्कः कथं च मे।  
@@ -185,6 +218,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Unto the Rishi Mandapala thus weeping in the forest, Lapita, O Bharata, thus replied, under the influence of jealousy, 'Thou need not worry for thy children who, as thou hast assured me, are all Rishis endued with energy and prowess!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +263,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They can have no fear from fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +339,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Didst thou not speak to Agni in my presence, in their behalf? Has not the illustrious deity promised to save them? One of the regents of the universe as Agni is, he will never falsify his speech. Thou hast no anxiety, nor is thy heart inclined towards benefiting friends.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि पक्षवता न्याय्यं निःस्नेहेन सुहृज्जने।  
@@ -311,6 +359,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 न हीति । पक्षवता सहायवता । सुहृज्जनेन निःस्नेहेन नितरां स्नेहवता शक्तेन च पीड्यमान आत्मा पुत्रदाररूपः कथं च न उपद्रष्टुम् उपेक्षितुं न हि न्याय्यम् ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न हि पक्षवता इत्यत्र सुहृज्जने स्वसुहृज्जने निःस्नेहेन स्नेहरहितेन पक्षवता अन्यत्र पक्षवता पुरुषेण पीड्यमानः आत्मा जीवः उपस्प्रष्टुं उपपन्नतया करेण स्प्रष्टुमपि कथञ्चन शक्यो न । एतत् स्नेहरहितपुरुषकरस्पर्शनं न्याय्यं न हि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -320,6 +373,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is only by thinking of her--my rival (Jarita) that thou art so distracted! Certain it is that the love thou bearest to me is not equal to what thou hadst for her at first. He that hath two parties dividing his attention, can easily behold one of those suffer all sorts of pangs; but he should not disregard the party that is next to his heart. Then go thou to Jarita, for whom thy heart is sorrowing!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +415,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As for myself, I shall henceforth wander alone, as a fit reward for my having attached myself to a wicked person.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहमेवं चरे लोके यथा त्वमभिमन्यसे।  
@@ -382,6 +445,11 @@ _मन्दपालने कहा—_ अरी! तू जैसा सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing these words, Mandapala replied, 'I do not wander over the earth with such intentions as thou conceivest. It is only for the sake of progeny that I am here. And even those that I have are in danger. He who casteth off what he hath for the sake of what he may acquire, is a wicked person. The world disregardeth and insulteth him. (Therefore, go I must). As for thyself thou art free to do what thou choosest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतं हित्वा च भाव्यर्थे योऽवलम्बेत् स मन्दधीः।  
@@ -397,6 +465,11 @@ _मन्दपालने कहा—_ अरी! तू जैसा सम
 
 भूतं जरितायामपत्यम् । भाव्यर्थे त्वयि जनयितव्ये अपत्ये ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भूतं हित्वा इत्यत्र भूतं जातमपत्यं हित्वा तथा लोकानवमत्य भविष्यत्वे भविष्यदपत्यवान् भविष्यन्, तादर्थ्ये सप्तमी । तद्भावाय ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -406,6 +479,11 @@ _मन्दपालने कहा—_ अरी! तू जैसा सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This blazing fire that licketh up the trees causeth sorrow in my anxious heart and raiseth therein evil presentiments.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +516,11 @@ _मन्दपालने कहा—_ अरी! तू जैसा सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Meanwhile, after the fire had left the spot where the Sarngakas dwelt, Jarita, much attached to her children, hastily came thither to see how they were. She found that all of them had escaped from the fire and were perfectly well. Beholding their mother, they began to weep, though safe and sound. She too shed tears upon beholding them alive.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् देशादतिक्रान्ते ज्वलने जरिता पुनः।  
@@ -459,6 +542,11 @@ _वैशम्पायनजी कहते हैं—_ जब अग्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 जरितानामतः जरा सञ्जाता अस्याः सा जरिता । सर्वेन्द्रियव्याकुला ॥१७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्माद्देशात् इत्यत्र महात्मनि ज्वलने, यत्र शा(ङ्गं) र्ङकाः स्थिताः तस्माद्देशात् अतिक्रान्ते अतिक्रम्य गते सति । यत्र शा(ङ्गं) र्ङकाः स्थिताः तं देशमप्यदग्ध्वा पुरतो गते सतीत्यर्थः ।
 </details>
 </details>
 
@@ -490,6 +578,11 @@ _वैशम्पायनजी कहते हैं—_ जब अग्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she embraced, one by one, all her weeping children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्रूणि मुमुचे तेषां दर्शनात् सा पुनः पुनः।  
@@ -510,6 +603,11 @@ _वैशम्पायनजी कहते हैं—_ जब अग्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Just at that time, O Bharata, the Rishi Mandapala arrived there. But none of his sons expressed joy, upon beholding him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभ्यगच्छत् सहसा मन्दपालोऽपि भारत।  
@@ -519,6 +617,11 @@ _वैशम्पायनजी कहते हैं—_ जब अग्�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! इतनेमें ही मन्दपाल मुनि भी सहसा वहाँ आ पहुँचे; किंतु उन बच्चोंमेंसे किसीने भी उस समय उनका अभिनन्दन नहीं किया॥२०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अथ ते सर्व इत्यत्र ते सर्वे सुताः चिरोषितत्वात् एकवारं नाभ्यजानन्त । पुनः गुरुत्वात् स्वपितृत्वात् तपसः विशेषतश्च अभ्यजानन्त ।
 </details>
 </details>
 
@@ -530,6 +633,15 @@ _वैशम्पायनजी कहते हैं—_ जब अग्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishi, however, began to speak to them one after another and unto Jarita also, repeatedly. But neither his sons nor Jarita spoke anything well or ill unto him in return.'
+
+"Mandapala then said, 'Who amongst these is thy first born, and who the next after him? And who is the third, and who the youngest? I am speaking unto thee woefully; why dost thou not reply to me? I left thee, it is true, but I was not happy where I was.'
+
+"Jarita then said, 'What hast thou to do with the eldest of these, and what with him that is next?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लालप्यमानमेकैकं जरितां च पुनः पुनः।  
@@ -539,6 +651,11 @@ _वैशम्पायनजी कहते हैं—_ जब अग्�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे एक-एक बच्चेसे बोलते और जरिताको भी बारबार बुलाते, परंतु वे लोग उन मुनिसे भला या बुरा कुछ भी नहीं बोले॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लालप्यमाना इत्यत्र जरिता लालप्यमाना आस । तैः शिशुभिः साध्वसाधु वा नोच्यत इति सम्बन्धः ।
 </details>
 </details>
 
@@ -575,6 +692,11 @@ _मन्दपालने पूछा—_ प्रिये! तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And what with the third and what with the youngest?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवन्तं दुःखार्तं किं मां न प्रतिभाषसे।  
@@ -584,6 +706,11 @@ _मन्दपालने पूछा—_ प्रिये! तुम्�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मैं इस प्रकार दुःखसे आतुर होकर तुमसे पूछ रहा हूँ, तुम मुझे उत्तर क्यों नहीं देती? यद्यपि मैंने तुम्हें त्याग दिया था, तो भी यहाँसे जानेपर मुझे शान्ति नहीं मिलती थी॥२३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृतवानपि इत्यत्र हव्यमश्नातीति हव्याशोऽग्निः तस्मिन् इमान् शिशून् कृतवानप्यहं इतः जीवद्भ्यः शिशुभ्यः परां शान्तिं लभ इति सम्बन्धः ।
 </details>
 </details>
 
@@ -620,6 +747,11 @@ _जरिता बोली—_ तुम्हें ज्येष्ठ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go now unto that Lapita of sweet smiles and endued with youth, unto whom thou didst go of old, beholding me deficient in everything!' Mandapala replied, 'As regards females, there is nothing so destructive of their happiness whether in this or the other world as a co-wife and a clandestine lover.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां त्वं मां सर्वतो हीनामुत्सृज्यासि गतः पुरा।  
@@ -645,6 +777,11 @@ _जरिता बोली—_ तुम्हें ज्येष्ठ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is nothing like these two that, inflames the fire of hostility and causes such anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स्त्रीणां विद्यते किंचिदमुत्र पुरुषान्तरात्।  
@@ -660,6 +797,11 @@ _मन्दपालने कहा—_ परलोकमें स्त्
 
 स्त्रीणाम् अमुत्र परलोके पुरुषान्तरादृते सापत्नकं च ऋतेन्यत् तृतीयम् अर्थनाशनं पुरुषार्थघातकं नास्ति ॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न स्त्रीणां विद्यत इत्यत्र स्त्रीणां अन्यत्र देशान्तरे पुरुषान्तरात् पुरुषस्य स्वभर्तुः अन्तरं व्यवधानं सम्पाद्येति ल्यब्लोपनिमित्ता पञ्चमी । यत् सापत्न्रिकं सपत्नीसहितत्वं तदृते किञ्चिदप्रियं न विद्यत इति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -674,6 +816,13 @@ _मन्दपालने कहा—_ परलोकमें स्त्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even the auspicious and well-behaved Arundhati, celebrated amongst all creatures, had been jealous of the illustrious Vasishtha of great purity of mind and always devoted to the good of his wife. Arundhati insulted even the wise Muni amongst the (celestial) seven. In consequence of such insulting thoughts of hers, she has become a little star, like fire mixed with smoke, sometimes visible and sometimes invisible, like an omen portending no good (amongst a constellation of seven bright stars representing the seven Rishis). I look to thee for the sake of children. I never wronged thee, like Vasishtha who never wronged his wife. Thou hast, therefore, by thy jealousy behaved towards me like Arundhati of old towards Vasishtha. Men should never trust women even if they be wives. Women, when they have become mothers, do not much mind serving their husbands.'
+
+"Vaisampayana continued, 'After this, all his children came forward to worship him. And he also began to speak kindly towards them all, giving them every assurance.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -708,6 +857,11 @@ _मन्दपालने कहा—_ परलोकमें स्त्
 
 निमित्तं भर्तुर्लक्षणमिव पश्यति कपटेन । अत एव नाभिरूपा प्रच्छन्नवेषा । तेन हेतुना लक्ष्याऽलक्ष्या च ॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लक्ष्याऽलक्ष्या इत्यत्र कदाचिल्लक्ष्या कदाचिदलक्ष्या कदाचिदनुकूला कदाचिन्नानुकूला च निमित्तमिव सेवादिनिमित्तं यथाऽस्ति तथा लक्ष्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -733,6 +887,11 @@ _मन्दपालने कहा—_ परलोकमें स्त्
 
 इष्टम् आप्तं तथारुन्धतीव शङ्कमाना । त्वमिव सापि तथैव । मयि अपत्यहेतोर्व्याकुले सति सा लपितापि तथैव वर्तते ॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इष्टमेवम् इत्यत्र सा अरुन्धती एवं मद्गत् गते स्वभर्तरि इष्टं सख्यं हित्वा यथा त्वं तथैव च वर्तते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -757,6 +916,11 @@ _मन्दपालने कहा—_ परलोकमें स्त्
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 यतः स्त्रीणामाप्तो नास्तीत्याह । न हीति । कार्यं भर्तृशुश्रूषादि । अनुध्याति मनसिकरोति ॥३१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हितं कार्यम् इत्यत्र हितं स्वहितम् । ॥ इति श्रीमन्महाभारते शतसहस्रिकायां संहितायां वैयासिक्यामादिपर्वणि खाण्डववनदाहे (मयदर्शने) कविकुलतिलकभाविसमीरश्रीमद्वादिराजतीर्थपूज्यचरणविरचितलक्षालङ्काराख्यटीकायां द्विशततमोऽध्यायः ॥ ॥ आदिपर्व समाप्तम् ॥
 </details>
 </details>
 

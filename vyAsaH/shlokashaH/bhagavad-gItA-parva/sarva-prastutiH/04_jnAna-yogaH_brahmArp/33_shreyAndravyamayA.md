@@ -42,6 +42,11 @@ title = "33 श्रेयान्द्रव्यमयाद्यज्�
 
 4.33 Karma Yoga has two aspects - knowledge and material ingredients. Of these two, the component of knowledge is superior to the component of material ingredients. Knowledge is the culmination of all actions and of everything else, accessories and other things helpful. This knowledge alone, which is to be obtained by all means, is practised as comprehended in Karma Yoga. And this knowledge being regularly practised, reaches gradually what is ultimately attainable i.e., the vision of the self.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The wisdom-element, Parantapafootnote{'Harasser of foes,' a nom de guerre of Arjuna.}! is superior in the yajñas, requiring a profusion of material.footnote{Dravya means any material required for an act, and therefore includes money.} complete act, Pārtha!footnote{Arjuna (see note 1, p 15).} ultimately ends in wisdom.'footnote{A confusion will arise here in the mind of the student, as to why karma was all the while extolled, and now jñāna is extolled. Are they separate, or the one in the other? These doubts will be cleared up in an Introduction.}
+</details>
 </details>
 
 </div>
@@ -172,6 +177,7 @@ answer is being given:
 यज्ञादिश्रुतेरश्ववत् इति न्यायाच्चेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ३३</summary>
 
 श्रेयानिति। सिद्धाः लोकतः सिद्धाः पुरुषार्था धर्मार्थकामाः प्रयोजनानि येषां तैः, यद्वा सिद्धाः लोकशास्त्राभ्यां सिद्धाः पुरुषार्थश्चत्वारः प्रयोजनानि येषां तैः, अथवा सिद्धः, न तु साध्यः, पुरुषार्थो मोक्षः प्रयोजनं येषां तैः। परम्परयेति भाव इति। यद्वा सिद्धं पुरुषार्थभूतं पुरुषापेक्षितलक्षणं प्रयोजनं येषां तैस्तथोक्तैरिति। यज्ञाः साध्यपुरुषार्थप्रयोजनाः, अथवा परम्परया सिद्धपुरुषार्थप्रयोजनाः। ज्ञानं तु साक्षात्सिद्धपुरुषार्थप्रयोजनम्। तस्माज्ज्ञानस्य स्तुतिरुच्यत इति भावः। [^१_२४७]यज्ञैर्ज्ञानस्य स्तुतिर्नाम अस्मदपेक्षया ज्ञानमुत्कृष्टमिति यज्ञाः प्रतिपादयन्तीत्यर्थः। यज्ञविदो ज्ञानं सर्वयज्ञोत्कृष्टमिति वदन्तीति यावत्। अचेतनानां यज्ञानां स्तावकत्वासम्भवात्। 
@@ -200,6 +206,23 @@ answer is being given:
 
 अत्र रामानुजः— उभयाकारे कर्मणि कर्मांशाज्ज्ञानांशः श्रेयानिति व्याचख्यौ, तदयुक्तम् , कर्मणः उभयाकारत्वस्यैवासिद्धेः। कर्म सर्वथा कर्माकारमेव, ज्ञानं ज्ञानाकारमेव। न हि कर्मज्ञानयोरितरेतराकारत्वं सम्पादयितुं शक्यते। किञ्च ज्ञानकर्मोभयांशयुक्तस्य कथं कर्मत्वम्? अपि तु उभयत्वमेव स्यात्॥३३॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Superior is wisdom-sacrifice to the sacrifice with objects, O harasser of thy foes. All action, without exception, O son of Pṛithâ, is comprehended in wisdom.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+श्रेयानिति । द्रव्यमयात् द्रव्यमन्त्रतन्त्रक्रियाश्रमसाध्यादनित्याल्पस्वर्गादिफलहेतोर्यज्ञादुक्तात्सर्वयज्ञजातानित्यनिरन्तरानन्दरूपमोक्षैकफलदो ज्ञानयज्ञः श्रेयान् श्रेष्ठतरसंप्राप्तिः । यत्र ज्ञाने पुंसः कर्तव्यं श्रौतं स्मार्तं लौकिकं यच्च यावच्च तत्सर्वं कर्माखिलं खिलं शेषः स न विद्यते यत्र तदखिलं निःशेषं परिसमाप्यते समाप्तितं भवति । वेलां प्राप्तस्य यथा गन्तव्यं नास्ति तथा ज्ञानं प्राप्तवतः कर्तव्यं किंचिन्नास्तीत्यर्थः । यद्वा यत्र ज्ञाने संप्राप्ते कर्म ब्रह्मकल्पशतार्जितं संचितमागामि च प्रवृत्तमप्रवृत्तं च सर्वमखिलं निरवशेषं परिसमाप्यते ज्ञानशक्त्या सूर्यप्रभया तम इव कर्म सर्वं निर्मूलयत इत्यर्थः । यद्वा ऽयथा कृताय विजितायाधरेयाः संयन्तिऽ इत्येतच्छ्रुत्युक्तरीत्या लोके सर्वत्र पुण्यशरीरिभिर्यज्ञदानतपोव्रतादिरूपं यद्यत्पुण्यं क्रियते तत्सर्वं यस्मिन् ज्ञाने संप्राप्ते विदुषा परिसमाप्यते संप्राप्तं भवति । यत्प्राप्त्या सर्वकर्मणामनुष्ठाता विद्वान्भवतीत्यर्थः ।  
+एवं विशेषणविशिष्टं ज्ञानं कथं मे सिध्येदित्याकाङ्क्षायामाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+श्रेयानिति । हे परंतप ! उक्तलक्षणो ज्ञानयज्ञः श्रेयान् प्रशस्यतरः । कस्माच्छ्रेयस्त्वमिति तत्राह—द्रव्येति । स्वाविद्यातत्कार्यरूपात् द्रव्यमयात् देवादियज्ञात् । यतो द्रव्यादियज्ञानां कर्तृकारकक्रियाफलात्मकत्वेन मायामात्रत्वं तद्विपरीतत्वेन तन्निवर्तकत्वादतो ज्ञानयज्ञस्य श्रेयस्त्वं युक्तमित्यर्थः । ज्ञानस्य यद्यप्यस्ति मनोव्यापाराधीनत्वं शुद्धसत्त्वपरिणतं मनो ज्ञानमिति विवक्षितत्वात्, तथा ऽपि प्रत्यगभिन्नब्रह्मणः तदन्यत्रोपलब्ध्यभावेन ज्ञानस्य वृत्तित्वे ऽपि श्रेयस्त्वं युक्तमेवेत्यर्थः । उक्ते ऽर्थे हेत्वन्तरमाह—सर्वमिति । हे पार्थ ! यतः प्रत्यगभिन्नब्रह्मज्ञाने, खिलं निष्फलम्, तन्न भवतीत्यखिलं फलसहितं सर्वं कर्म परिसमाप्यते, ब्रह्मात्मनिष्ठस्य स्वव्यतिरेकेण क्रियाकारकफलाभावात् । अतो ज्ञानस्य श्रेयस्त्वम्, कर्मनियमादिजालशतमपि यत्र पर्यवसितं सकलसाधनसमेतमिति नैष्कर्म्यसिद्धिकारैरुक्तत्वात् ।  
+प्रशस्यतरं चेदेवं ज्ञानं केनोपायेन तत्प्राप्तिरिष्यत इति तत्राह—
+</details>
 </details>
 
 </div>
@@ -221,6 +244,18 @@ answer is being given:
 सम्पूर्णता सफलता सा च ज्ञाने सतीति सन्निधानाज्ज्ञानलक्षणेनैव फलेनेति
 भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Better than the sacrifice of substances is the sacrifice of wisdom, O Parantapa ; every act, be it the smallest, O Partha, finds its accomplishment in wisdom.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+सर्वं कर्म आखिलम् आ समन्तादल्पं ज्ञाने परिसमाप्यते . ज्ञाने जाते पूर्यते .  
+"समाप्तविद्यान् धनुषि श्रेष्ठान् यान् सप्त मन्यसे ."  
+इतिवत् समाप्तिशब्दोऽत्र पूर्तिवाची . "ज्ञानासिनाऽत्मनः . छित्वैनं संशयं योगमातिष्ठ .." इति पुनर्योगकथनात् .. ३३ ..
+</details>
 </details>
 
 </div>
@@ -236,6 +271,24 @@ answer is being given:
 <details><summary>शङ्करनारायणः</summary>
 
 4.33 Sreyan etc. The sacrifice, illuminated by knowledge, is much more superior to the sacrifice consisting of materials exclusively. The exclusive nature \[of it\] is indicated by the suffix mayat \[in dravyamaya\]. For, all actions attain their finality in knowledge.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ एतस्य ज्ञानप्रशंसार्थमाह
+
+श्रेयान्द्रव्यमयाद्यज्ञाज्ज्ञानयज्ञः परन्तप ।  
+सर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यते ॥ २३ ॥
+
+द्रव्यमयाद्यज्ञात् इति  
+यथोक्तप्रतिपादितप्रभेदयज्ञोपलक्षणार्थं वेदितव्यम् । तेन  
+सर्वेभ्यो यज्ञेभ्यो ज्ञानयज्ञः श्रेयान् प्रशस्यतरः । ज्ञानमयो  
+हि यज्ञः सर्वान् द्रव्ययज्ञादीन् मोक्षफलान् सम्पादयति, तेन ज्ञाने  
+सति सर्वयज्ञा एव भवन्तीति उक्तं भवति । सर्वयज्ञनिष्ठत्वेन हि  
+ज्ञानस्य ज्ञानयज्ञत्वं, मोक्षफलं ज्ञानं नतु पृथक् यस्मात्  
+यथोके ज्ञाने द्रव्ययज्ञादिविभागेन सर्वं समस्तं कर्माखिलं  
+स्वगतिविशेषापेक्षया समग्रं ज्ञाने परिसमाप्यते प्रविलयं  
+गच्छति कृतमपि दग्धबीजवत् स्वफलप्रसवसामर्थ्यं न भजते ॥ ३३ ॥
 </details>
 </details>
 
@@ -318,6 +371,16 @@ O Arjuna, the climax of action is always Realisation.
 4.33 श्रेयान् superior; द्रव्यमयात् with objects; यज्ञात् than sacrifice; ज्ञानयज्ञः knowledgesacrifice; परन्तप O Parantapa; सर्वम्
 all; कर्म action; अखिलम् in its entirely; पार्थ O Partha; ज्ञाने in knowledge; परिसमाप्यते is culminated.Commentary Sacrifices with material objects cause material effects and bring the sacrificer to this world for the enjoyment of the fruits; while wisdomsacrifice leads to Moksha.
 Therefore wisdomsacrifice is superior to the sacrifice performed with material objects. Just as rivers join the ocean; so do all actions join knowledge; i.e.; they culminate in knowledge. All actions purify the heart and lead to the dawn of knowledge of the Self.All actions that are performed as offerings unto the Lord with their fruits are contained in the knowledge of Brahman. (Cf.IX.15X.25XVIII.70)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The sacrifice through knowledge is superior to sacrifices performed with materials, O scorcher of foes; all actions in their entirety, O Pārtha, are comprised in knowledge.
+</details>
+
+<details><summary>Telang</summary>
+
+The sacrifice of knowledge, O terror of (your) foes! is superior to the sacrifice of wealth, for action, O son of Prithâ! is wholly and entirely comprehended in knowledge.
 </details>
 </details>
 

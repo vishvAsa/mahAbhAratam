@@ -42,6 +42,11 @@ title = "31 आख्याहि मे"
 
 11.31 Who are You of this terrible form, what do You intend to do; I wish to know. For I do not know Your intended actions. Tell me this. Salutations to You, O Supreme God! Salutations to You, Lord of everything! Say with what object and for what purpose You have assumed this form of the destroyer. Assume a pleasing form. The Lord, the charioteer of Arjuna, being estioned, 'What is Your intention in assuming a terrible form when revealing Your cosmic sovereignty out of overflowing love for Your proteges;' - He spoke to the following effect: The manifestation of a terrible form by Me is to point out that I Myself am operative for the annihilation of the entire world of kings headed by the sons of Dhrtarastra, without any effort on your (Arjuna's) part. Reminding Arjuna of this, is to goad him to fight:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘(Pray) rehearse, who Thou art, this dreadful Form? salutation to Thee, O Deva-chief!, be merciful; Thee, the Primitive, I wish well to learn. Thy work I do not indeed understand.’
+</details>
 </details>
 
 </div>
@@ -112,9 +117,27 @@ tava, Your; pravrttim, actions!
 प्रजानामि तव प्रवृत्तिं चेष्टाम्।
 </details>
 
+
 <details><summary>रामरायः - ३१</summary>
 
 आख्याहीति। उग्ररूपो भवान् कः? मे आख्याहि। हे देववर! ते नमोऽस्तु। प्रसीद। आद्यं भवन्तं विज्ञातुमिच्छामि। हि तव प्रवृत्तिं न प्रजानामि। मया तव विश्वरूपं जिज्ञासितं प्रार्थितं च। त्वया तु व्यात्ताननत्वादिभिरतिघोरं रूपं दर्शितम्। तत्र पृच्छामि कस्त्वमिति। किं विश्वरूपः स एवायं त्वम्? यद्वा तवेदं विश्वरूपादन्यद् रूपम्? अथवा त्वत्तोऽयमन्यः पुरुषः कश्चिद् घोराकृतिः, तव सौम्यपुरुषत्वादिति?। चेष्टामिति। एवं घोरं रूपं धृत्वा त्वया किं वा चिकीर्षितम्? तदहं न जाने इत्यर्थः॥३१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Tell me who thou art, so fierce in form. I bow to Thee, O God Supreme; have mercy. I desire to know Thee, the Original Being. I know not indeed Thy doing.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+आख्याहीति । हे देववर देवताश्रेष्ठ, ते नमोऽस्तु त्वां नमस्कृत्य पृच्छामि । प्रसीद औग्र्यं त्यक्त्वा प्रसन्नो भव । उग्ररूपः उग्रस्य प्रलयकालरुद्रस्य रूपमिव रूपमाकारो यस्य । यद्वा उग्रं सर्वलोकभयंकरं रूपं यस्य स उग्ररूपः । को भवान् प्रलयकालरुद्रो वा प्रलयाग्निर्वा महामृत्युर्वा कालान्तको वा परमपुरुषो वाऽन्यो वा तव स्वरूपं प्रवृत्तिं च मे मह्यमाख्याहि कथय । आसमन्तादत्तुं प्रवृत्त आद्यः यद्वा आदौ भव आद्यस्तं जगतः संहारकर्तॄणामग्रेसरं जगदाद्यमीश्वरं वा भवन्तं विज्ञातुमिच्छामि कथयेत्यर्थः । ननु मदीयं स्वरूपं मच्चेष्टादर्शनेनैव ज्ञातुं शक्यते को भवानिति कोऽयं प्रश्न इत्यत आह— नहीति । हि यस्मादहं मनुष्यः किंचिज्ज्ञश्च तस्मात्तव प्रवृत्तिं न प्रजानाम्यतस्त्वमेव ब्रूहीत्यर्थः ।  
+कालोऽस्मीति । लोकक्षयकृल्लोकानां भूमेर्भारायमाणानां प्राणिनां क्षयं नाशनं करोतीति लोकक्षयकृत्प्रवृद्धः प्रचण्डः कालोऽस्मि । सर्वप्राणिसंहारहेतुः कालोहमित्यर्थः । इति स्वं ख्यापयित्वा स्वप्रवृत्तिमाह— लोकानिति । इहात्र समवेतान् लोकान् जनान् समाहर्तुं प्रवृत्तोऽस्मि । ननु लोकसंहारार्थं प्रवृत्तेन त्वया मां विना संहारः कर्तुं न शक्य इत्यत आह— ऋतेऽपीति । प्रत्यनीकेषु प्रतिपक्षसेनास्ववस्थिताः सजीभूय वर्तमानास्तव दुर्जया भीष्मद्रोणकर्णादयस्ते च सर्वे त्वामृतेऽपि त्वत्प्रवृत्त्यभावेऽपि नभविष्यन्ति न स्थास्यन्ति । मयि महामृत्युऔ समुपस्थिते के नु जीविष्यन्ति । सर्वेपि म्रियन्त इत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+आख्याहीति । उग्ररूपः क्रूरकलेबरो भवान् कः ? त्वद्रूपस्यैवमदृष्टपूर्वत्वात् मे मह्यं भवत्स्वरूपमाख्याहि कृपयापदिश । स्वरूपोपदेशात् पुरा तत्प्रतिपित्सुना प्रह्वीभावः कर्तव्य इति सूचयति—नमो ऽस्त्विति । देवानां ब्रह्मादीनामपि प्रवरत्वात् हे देववर ! ते तुभ्यं नमो ऽस्तु । प्रसीद प्रसन्नो भवेत्यर्थः । जानन्नपि किं मां ज्ञातुमिच्छसीति तत्राह—न हीति । हि यस्मात्तवेश्वरस्य प्रवृत्तिं यदर्थं प्रवृत्तो ऽसीति न प्रजानामि तस्मादादौ भवमाद्यं भवन्तमहं विशेषेण यथावज्ज्ञातुमिच्छामि । केवलकृपया तावकं भावं प्रकटयेत्यर्थः ।  
+एवमर्जुनेन प्रार्थितः स्वाभिप्रायं श्रीभगवानुवाच—कालो ऽस्मीति त्रिभिः ।
 </details>
 </details>
 
@@ -148,6 +171,11 @@ tava, Your; pravrttim, actions!
 तद्धर्मांश्चाक्षरत्वादीन् ज्ञात्वा तदन्यधर्मज्ञानार्थमेव प्रश्न
 इत्येवमुक्तमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Pray, tell me: Who art Thou of terrible form? Bow to Thee, have mercy, the foremost Deity; Thee the first of all I wish to understand well, for I do not understand Thy course.
+</details>
 </details>
 
 </div>
@@ -163,6 +191,18 @@ tava, Your; pravrttim, actions!
 <details><summary>शङ्करनारायणः</summary>
 
 11.31 Akhyahi etc. I do not clearly comprehend Your behaviour : I.e. with what intention this terrific nature of this sort \[has been assumed by You\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. २५४) यत एवं परमप्रशान्तचिन्मात्रस्वभावस्य तव घोरं  
+रूपं पश्यामि, ततो देववर सकलसुरोत्तम तुभ्यं नमः प्रसादं  
+च कुरु । को भवानुग्ररूपः संप्रवृत्त इति मह्यमाचक्ष्व । यस्मात्  
+तव एवंविधघोररूपग्रहणे प्रवृत्तिं प्रसरं न जानामि तत्त्वतो न  
+अवगच्छामि, अत आद्यं परमकारणं भवन्तं विज्ञातुं विशेषेण  
+बोद्धुम् इच्छामि इति ॥ ३२ ॥  
+केन हेतुना कः सन् त्वमेवं घोररूपां शक्तिमाविष्करोषीति  
+विज्ञप्तो भगवानुवाच -
 </details>
 </details>
 
@@ -244,6 +284,27 @@ tava, Your; pravrttim, actions!
 have mercy; विज्ञातुम् to know; इच्छामि (I) wish; भवन्तम् Thee; आद्यम्
 the original Being; न not; हि indeed; प्रजानामि (I) know; तव Thy;
 प्रवृत्तिम् doing.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Tell me who You are, of ferocious form; salutations to You; O great God, be pleased. I like to know You, the primeval Being; for I do not comprehend Your inclination.
+</details>
+
+<details><summary>Telang</summary>
+
+Tell me who you are in this fierce form. Salutations be to thee, O chief of the gods! Be gracious. I wish to know you, the primeval, one, for I do not understand your actions. [^telang_11_p4_n1] [^telang_11_p4_n2] [^telang_11_p4_n3] [^telang_11_p4_n4]
+
+[^telang_11_p4_n1]: The words are the same as at p. 97 infra, where see the note.
+
+[^telang_11_p4_n2]: Seeing signs of some great cataclysm, they say, 'May it be well with the universe,' and then proceed to pray to you.
+
+[^telang_11_p4_n3]: I. e. Karna, who was really the eldest brother of the Pândavas, but having been immediately on birth abandoned by Kuntî, was brought up by a charioteer. Karna was told of his, true origin by Bhîshma on his deathbed, and advised to join the Pândavas, but he declined.
+
+[^telang_11_p4_n4]: By reason of the ruggedness and distortion of face.
+
+The Deity said:
+I am death, the destroyer of the worlds, fully developed, and I am now active about the overthrow of the worlds.
 </details>
 </details>
 

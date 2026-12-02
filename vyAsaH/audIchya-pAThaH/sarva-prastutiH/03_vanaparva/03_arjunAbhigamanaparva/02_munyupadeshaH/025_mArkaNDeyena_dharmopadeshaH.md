@@ -37,6 +37,11 @@ title_full = "025 महर्षि मार्कण्डेयका पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Having fallen into distress, those princes thus obtained at last a pleasant habitation in that forest. And there in those woods abounding with Sala trees and washed by the Saraswati, they who were like so many Indras, began to sport themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् काननं प्राप्य नरेन्द्रपुत्राः  
@@ -69,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the illustrious king, that bull of the Kuru race, set himself to please all the Yatis and Munis and the principal Brahmanas in that forest, by offerings of excellent fruits and roots. And their priest, Dhaumya endued with great energy, like unto a father to those princes, began to perform the sacrificial rites of Ishti and Paitreya for the Pandavas residing in that great forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +121,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there came, as a guest, unto the abode of the accomplished Pandavas living in the wood after loss of their kingdom, the old Rishi Markandeya, possessed of intense and abundant energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपेत्य राष्ट्राद् वसतां तु तेषा-  
@@ -128,6 +143,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 राष्ट्रात् अपेत्य निर्गत्य वने वसतां तीव्रं दुःसहं समृद्धं पुष्कलं च तेजो यस्य ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समादाय जघन्यमीयुः इत्यत्र जघने समीपे विद्यमानाः जघन्याः यथा भवन्ति तथा जघन्यं ईयुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -139,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that bull of the Kuru race, the high-souled Yudhishthira, possessed of unrivalled strength and prowess, paid his homage unto that great Muni, reverenced by celestials and Rishis of men, and possessed of the splendour of blazing fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +188,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that illustrious and all-knowing Muni, of unrivalled energy, beholding Draupadi and Yudhishthira and Bhima and Arjuna, in the midst of the ascetics, smiled, recollecting Rama in his mind. And Yudhishthira the just, apparently grieved at this, asked him, saying, 'All these ascetics are sorry for seeing me here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +257,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why is it that thou alone smilest, as if an glee, in the presence of these?' Markandeya replied, 'O child', I too am sorry and do not smile in glee! Nor doth pride born of joy possess my heart! Beholding to-day the calamity, I recollect Rama, the son of Dasaratha, devoted to truth!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तात हृष्यामि न च स्मयामि  
@@ -250,6 +285,11 @@ _मार्कण्डेयजी बोले—_ तात! न तो म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even that Rama, accompanied by Lakshman, dwelt in the woods at the command of his father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +315,11 @@ _मार्कण्डेयजी बोले—_ तात! न तो म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Pritha, I beheld him in days of old ranging with his bow on the top of the Rishyamuka hills! The illustrious Rama was like unto Indra, the lord of Yama himself, and the slayer of Namuchi! Yet that sinless one had to dwell in the forest at the command of his father, accepting it as his duty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रनेत्रप्रतिमो महात्मा  
@@ -292,6 +337,11 @@ _मार्कण्डेयजी बोले—_ तात! न तो म
 
 सहस्रनेत्रः प्रतिमा रूपान्तरं यस्य । 'देवानामस्मि वासवः' इत्युक्तत्वात् । अत एव यमस्य नियन्तुरपि नेता निर्वाहकः नमुचेश्च हन्ता इति सर्वमिन्द्रकर्म तस्यैव कर्मेत्यर्यः ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सहस्रनेत्रप्रतिम इत्यत्र यः यमस्य जेता नेता, नमुचेश्च हन्ता, तस्य सहस्रनेत्रस्य प्रतिमा यस्य स इति योजना । स्वधर्मं अनयत् आचरत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -303,6 +353,11 @@ _मार्कण्डेयजी बोले—_ तात! न तो म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The illustrious Rama was equal unto Sakra in prowess, and invincible in battle. And yet he had to range the forest renouncing all pleasures! Therefore should no one act unrighteously, saying,--I am mighty!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +388,11 @@ _मार्कण्डेयजी बोले—_ तात! न तो म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kings Nabhaga and Bhagiratha and others, having subjugated by truth this world bounded by the seas, (finally) obtained, O child, all the region hereafter. Therefore, should no one act unrighteously, saying,--I am mighty!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूपाश्च नाभागभगीरथादयो  
@@ -357,6 +417,11 @@ _मार्कण्डेयजी बोले—_ तात! न तो म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O exalted of men, the virtuous and truthful king of Kasi and Karusha was called a mad dog for having renounced his territories and riches!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलर्कमाहुर्नरवर्य सन्तं  
@@ -380,6 +445,11 @@ _मार्कण्डेयजी बोले—_ तात! न तो म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, should no one act unrighteously, saying,--I am mighty! O best of men, O son of Pritha, the seven righteous Rishis, for having observed the ordinance prescribed by the Creator himself in the Vedas, blaze in the firmament. Therefore, should no one act unrighteously, saying,--I am mighty!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +480,11 @@ _मार्कण्डेयजी बोले—_ तात! न तो म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, O king, the mighty elephants, huge as mountain cliffs and furnished with tusks, transgress not, O exalted of men, the laws of the Creator! Therefore, should none act unrighteously saying, Might is mine! And, O foremost of monarchs, behold all the creatures acting according to their species, as ordained by the Creator. Therefore, should none act unrighteously, saying, Might is mine. O son of Pritha, in truth, and virtue, and proper behaviour, and modesty, thou hast surpassed all creatures, and thy fame and energy are as bright as fire or the Sun! Firm in thy promises, O illustrious one, having passed in the woods thy painful exile, thou wilt again, O king, snatch from the Kauravas thy blazing prosperity with the help of thy own energy!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाबलान् पर्वतकूटमात्रान्  
@@ -427,6 +502,11 @@ _मार्कण्डेयजी बोले—_ तात! न तो म
 
 पशवोऽपि बलवानस्मीति दर्पणाधर्मं न चरन्तीत्याह । महाबलानिति । 'विषाणं दन्तशृङ्गयोः' इति कोशः ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ईशो बलस्य इत्यत्र बलस्य सेनायाः ईश इति कृत्वा अधर्मं न चरेत् । अतः समर्थोऽपि रामः वने विचरन् आसेति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -438,6 +518,11 @@ _मार्कण्डेयजी बोले—_ तात! न तो म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Having spoken these words unto Yudhishthira (seated) in the midst of the ascetics with friends, the great Rishi having also saluted Dhaumya and all the Pandavas set out in a northerly direction!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +569,11 @@ _मार्कण्डेयजी बोले—_ तात! न तो म
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 विभा प्रभा सैव वसु वित्तं यस्य ॥१७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यथानुवृत्त्या यथोक्तवृद्धसेवया । यथाश्रिया यथोक्तवैराग्यादिसम्पदा ।
 </details>
 </details>
 

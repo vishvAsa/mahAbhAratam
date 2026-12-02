@@ -45,6 +45,11 @@ title = "13 देहिनोऽस्मिन्यथा देहे"
 
 2.13 As the self is eternal, one does not grieve, thinking that the self is lost, when an embodied self living in a body gives up the state of childhood and attains youth and other states. Similarly, the wise men, knowing that the self is eternal, do not grieve, when the self attains a body different from the present body. Hence the selves, being eternal, are not fit objects for grief. This much has to be done here; the eternal selves because of Their being subject ot beginningless Karma become endowed with bodies suited to Their Karmas. To get rid of this bondage (of bodies), embodied beings perform duties like war appropriate to their stations in life with the help of the same bodies in an attitude of detachment from the fruits as prescribed by the scripture. Even to such aspirants, contacts with sense-objects give pleasure and pain, arising from cold, heat and such other things. But these experiences are to be endured till the acts enjoined in the scriptures come to an end. The Lord explains the significance immediately afterwards:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+As are childhood, youth and senility in this body, so is translation to other bodies. No wise manfootnote{i.e., mukti must be the grandest of delusions; and the whole system of Vedāntism (a-dvaitism), all its texts and sayings, its precepts and promises, its āchārya and adhikārī (qualified pupil) are therefore built like a house (as Rāmānuja suggests) upon an imaginary mathematical line.” Dialogues on Hindu Philosophy p: 421. Ṣrī Yāmunāchārya argues thus :—To whom is Moksha? To jīv-ātma (individual soul)? But individual soul is to you a non-entity, so that Moksha is to an unreal jīva, which is a reductio ad absurdum. And therefore follow this advice when any one comes to preach you this kind of Moksha :—‘Aham-artha-vināṣaṣ-chet moksha-ity adhyavasyati, apasarῤed asau moksha-kathā-prastāva-gandha taḥ.’ Read also verse: 4, Decem: 8, Cent: 2, Vol: II. Bhagavad-vishaya. 1. Dhīra is translated as wise man from the root ‘dhiyā ramate.’} errs (or gets deluded) in that.
+</details>
 </details>
 
 </div>
@@ -200,11 +205,30 @@ so; dhirah, an intelligent person; na, does not; muhyati, get deluded.
 नित्यत्वविभुत्वस्थापनात्।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 देहिन इति। किं तर्हीति। एकस्याविक्रियस्यैवात्मनः द्वितीयतृतीयावस्थाप्राप्तिर्यथा दृष्टेत्यन्वयः। तत्रशब्दार्थमाह— एवं सतीति। एवं देहाद् देहान्तरप्राप्तौ सत्यामित्यर्थः। कौमाराद् यौवनावस्थाप्राप्तिरिवेति एवंशब्दार्थः॥१३॥
 
 [[५०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Just as in this body the embodied (Self) passes into childhood and youth and old age, so does He pass into another body. There the wise man is not distressed.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+देहिन इति । अस्मिन् देहे त्वविक्रियात्मनैवैकरूपेणाहमहमिति सर्वदा तिष्ठत एव देहिनः देह एवात्मोपलम्भादात्मा देहीत्युच्यते । तस्य देहिनो देहोपाधिमत आत्मनः कौमारं कुमारस्येदं कौमारं । वपुरिति शेषः । यूनः इदं यौवनं वपुः । जरा जरोपलक्षितं जीर्णवपुश्च यथा येन प्रकारेणायाति । कौमारं जहतः सत एव यौवनं । यौवनं जहतः सत एव जरठं वपुरन्वागच्छति, तथैव एतत् स्थूलं जहतः सत एव देहान्तरमन्यो देहश्चायात्यविनश्यत एवात्मनः । ‘जीवापेतं वाव किलेदं म्रियते न जीवो म्रियते’इति श्रवणात् । किंच जाग्रत्स्वप्नदेहयोः सुषुप्तौ नाशे सत्यात्मसद्भावो न ज्ञायते तथापि सुषुप्तोत्थितः स्वयं यः स्वप्नमद्राक्षं यः सुखमस्वाप्सं सोऽहमिदानीं जागर्मीति स्वप्रत्यभिज्ञाबलेन जाग्रत्स्वप्नसुषुप्तिष्वात्मनः सत्त्वं नित्यत्वं च यथा जानाति तथा एतद्देहनाशानन्तरमप्यात्मनः सत्त्वं नित्यत्वं च विज्ञाय धीरो विद्वान् आत्मतत्त्वज्ञः अतस्तत्रात्मनो नित्यत्वविषये न मुह्यति । गतजन्मन्यन्नाद्याहारवान् भवितुमर्हति । इदानीं स्वयमुपदेशमन्तरेणैव स्तन्याहारप्रवृत्तत्वाद्यन्नैवं तन्नैवं यथा प्रतिमादिः । आत्मा देहान्तरेष्वागच्छत्सु सत्सु तिष्ठति नित्यत्वाद्यथात्र कौमारादिदेहेषु प्राप्तेषु सत्सु तिष्ठति तथेत्युक्तप्रत्यक्षश्रुत्यनुमानैरात्मनो जन्मान्तरेषु सद्भावं विज्ञाय तेन नित्यत्वमेव निश्चिल्यात्मास्ति वा नवेति पण्डितो न भ्रमतीत्यर्थः ।  
+यद्यपि प्रत्यक्षानुमानश्रुतिस्मृतिभिस्त्वंपदलक्ष्यार्थ आत्मा नित्य एवेति विजानामि तथापि भीष्मादिशब्दवाच्यार्थानां म्रियमाणानां वियोगजं दुःखं सोढुं न शक्यत इत्याशयवन्तमर्जुनमालक्ष्य ब्रह्मविद्भिरनात्मविषयकसुखदुःखानुसंधानं न कर्तव्यं, किंतु शरीरान्तरासक्त्या प्रारब्धवशात्प्राप्तमध्यात्मिकादि त्रिविधदुःखं यत्तत्सोढ्वा तीव्रमुमुक्षया सदा ब्रह्मानुसंधानमेव कर्तव्यमिति सूचयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+देहिन इति । देहो ऽस्यास्तीति देही, तस्य देहिनो देहाभिमानवतः अस्मिन्वर्तमाने स्थूलदेहे यथा येन प्रकारेण कुमारस्य भावः कौमारं बाल्यावस्था, यूनो भावो यौवनं मध्यमावस्था, देहेन्द्रियपाटवं जरयतीति जरा चरमावस्था इत्येतास्तिस्रो ऽवस्था मिथो विलक्षणाः आबालगोपालं साधारण्यो  
+भवन्ति, एवमवस्थात्रयाभिमानिनो लोकस्य बालो युवा वृद्ध इत्यभिमानव्यापारभेददर्शनात् कथमविक्रियत्वमित्यत्रोच्यते--प्रथमावस्थाऽपाये द्वितीयावस्थाऽऽगमे चापायागमयोरभावाद्यो ऽहं बालो बालकैः क्रीडामन्वभूवं स एव यौवने दारादिभिः सुखी स्याम् । यो ऽहं युवा स एव स्थविरो भवामीत्यवस्थात्रये व्यभिचारिण्यपि स्वस्याव्यभिचारित्वेनैकत्वानुभवात् बालो ऽहमित्याद्यभिमानव्यापाराणां कौमाराद्यवस्थात्रयास्पदस्थूलशरीरनिष्ठत्वादात्मनः तद्विलक्षणत्वेनाविक्रियत्वं सिद्धम् । तथा पूर्वदेहादन्यो देहो देहान्तरं तत्प्राप्तिः देहान्तरप्राप्तिरपि लिङ्गदेहनिष्ठा जातमात्रस्य शिशोः पूर्ववासनातः स्तन्यपानादिप्रवृत्तिदर्शनात् । यतो जन्मनाशौ देहादेरेव तद्विपरीतस्यात्मनो नोपपद्येते अतः तत्र देहादिनिष्ठजन्मनाशयोः श्रुत्याचार्यप्रसादलब्धपरमार्थभावारूढत्वेन धीरो ज्ञानी न मुह्यति । देहे जाते मृते वा जातो मृतो वा ऽहमिति न मोहमापद्यते स्वस्य नित्यत्वेनाविक्रियत्वादित्यर्थः ।  
+विदुष आत्मनाशनिमित्तमोहाभावे ऽपि सुखवियोगदुःखसंयोगनिमित्तो मोहः स्यादिति तत्राह--
 </details>
 </details>
 
@@ -434,6 +458,11 @@ so; dhirah, an intelligent person; na, does not; muhyati, get deluded.
 त्ववस्थावतोऽपीत्येतदनुपयुक्तं वैषम्यं निष्कप्रदानेन पटग्रहणदर्शनादिति
 भावनोक्तं **धीर** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Just as childhood, youth (and) old age (befall) the dweller of the body while in the same body, so also change of body befalls (him); the wise one therefore does not become perplexed thereat.
+</details>
 </details>
 
 </div>
@@ -446,11 +475,42 @@ so; dhirah, an intelligent person; na, does not; muhyati, get deluded.
 ॥2.13 2.14॥ एवमर्थद्वयमाह  
   
 न हीत्यादि। अहं हि नैव नासम् अपि तु आसम् एवं त्वम् अमी च राजानः। आकारान्तरे च सति यदि शोच्यता तर्हि कौमारात् यौवनावाप्तौ किमिति न शोच्यते यो धीरः स न शोचति। धैर्यं च +++(N धैर्ये च)+++ एतच्छरीरेऽपि यस्यास्था नास्ति तेन सुकरम्। अतस्त्वं धैर्यमन्विच्छ।
+
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.12-13 Na hi etc. Dehinah etc Never indeed did I not exist, but I did exist \[always\]. Likewise are you and these kings. If there can be lamentability for one, on attaining change in physical form then why is one not lamented over when one attains the youth from the boyhood ; He, who is wise, does not lament. But, wisdom is easily attainable for him whose concern is not even for this \[present\] body. Therefore you must seek wisdom.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा ।  
+तथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति ॥ १४ ॥
+
+अस्मिन् वर्तमानबुद्ध्या परिगृहीते देहे यथा अस्य देहिनः  
+तत्संवेदितुरात्मनः कौमारं कुमारभावो बाल्यं, तथा यौवनं  
+तारुण्यं, तथा जरा वृद्धभावः इत्यवस्थात्रयमनित्यं तेन देहिना  
+भूतादित्वेन अनुसन्धीयमानं सम्बध्यते, तथा तेनैव निदर्शनेन  
+इतो देहादन्यस्य देहस्य प्राप्तिस्तस्य आत्मनो देहद्वयव्यापकस्य  
+स्थितैव । तत्र अतत्त्वज्ञो मोहं गच्छति शरीरविनाशे शरीरिणमपि  
+विनष्टं मन्यते, धीरस्तु पण्डितस्तत्त्ववित् तत्र न मुह्यति न तं
+
+प्. २४) शरीरविनाशे नष्टं मन्यते नित्यमेव तमवगच्छति । किमनेन  
+उक्तं भवति । यथा बाल्याद्यवस्थाविनाशे न कश्चिदात्मविनाशं  
+मन्यते प्रतिपत्तारमात्मानमेकं स्थितं मन्यते, तथैव  
+नानादेहसम्बन्धमतीतानागतत्वेन अनुसन्दधानः किंतु सर्वः  
+कश्चित् प्रतिपत्ता बाल्याद्यवस्था अतीतानागतत्वेन अनुसन्दधानः  
+प्रबुद्धो नित्यमात्मानमवगच्छति । एताभिश्च स्थूलाभिः  
+कौमाराद्यवस्थाभिस्तद्गताः सूक्ष्मा जागरादयोऽपि अवस्थाः  
+प्रतिपादिता वेदितव्याः । तथाहि तासु अन्योन्यभिन्नरूपासु  
+प्रवर्तमानासु उत्पादविनाशवतीषु उपलब्धृत्वेन एकेन लक्षणेन  
+युक्तस्ताभ्योऽत्यन्तविलक्षणस्वभाव आत्मा सर्वस्य  
+स्वसंवेदनसिद्धो व्यापकत्वेन व्यवस्थितः ॥ १४ ॥  
+तदनेन मायैकीकृतदेहदेहिव्यतिरेकोपपत्तिप्रतिपादनद्वारेण  
+पारमार्थिकमात्माद्वैतमुपक्रम्य इदानीं यथाप्रतिपादिते  
+आत्मस्वरूपे येन हेतुना सर्वजन्तवो मुह्यन्ति अन्यथैव तं  
+प्रतिपद्यन्ते, तत्प्रतिपादनपूर्वं तत्प्रतिषेधोपायमपि उपदेष्टुमाह
 </details>
 </details>
 
@@ -534,6 +594,16 @@ youth and old age, so also does it pass into another body; the firm man does not
 2.13 देहिनः of the embodied (soul); अस्मिन् in this; यथा as; देहे in body; कौमारम् childhood; यौवनम् youth; जरा old age; तथा so also;
 देहान्तरप्राप्तिः the attaining of another body; धीरः the firm; तत्र
 thereat; न not; मुह्यति grieves.Commentary -- Just as there is no interruption in the passing of childhood into youth and youth into old age in this body; so also there is no interruption by death in the continuity of the ego. The Self is not dead at the termination of the stage; viz.; childhood. It is certainly not born again at the beginning of the second stage; viz.; youth. Just as the Self passes unchanged from childhood to youth and from yourth to old age; so also the Self passes unchanged from one body into,another. Therefore; the wise man is not at all distressed about it.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even as the embodied self attains in this body childhood, youth, and old age, so does it attain another body; the wise man does not get deluded at this.
+</details>
+
+<details><summary>Telang</summary>
+
+As, in this body, infancy and youth and old age (come) to the embodied (self), so does the acquisition of another body; a sensible man is not deceived about that The contacts of the senses, O son of Kuntî! which produce cold and heat, pleasure and pain, are not permanent, they are ever coming and going.
 </details>
 </details>
 

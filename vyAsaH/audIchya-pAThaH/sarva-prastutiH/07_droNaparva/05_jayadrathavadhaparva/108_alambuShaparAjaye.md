@@ -29,6 +29,11 @@ title_full = "108 द्रौपदीपुत्रोंके द्वा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'The illustrious son of Somadatta pierced each of the sons of Draupadi, those great bowmen, with five arrows, and once more with seven arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदेयान् महेष्वासान् सौमदत्तिर्महायशाः ।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Much afflicted, O lord, by that fierce warrior, they were stupefied and knew not for some time what to do.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते पीडिता भृशं तेन रौद्रेण सहसा विभो।  
@@ -74,6 +84,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that crusher of foes, Satanika, the son of Nakula, piercing Somadatta's son, that bull among men, with a couple of arrows, uttered in joy a loud roar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाकुलिश्च शतानीकः सौमदत्तिं नरर्षभम्।  
@@ -93,6 +108,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The other brothers then, struggling vigorously, quickly pierced the wrathful son of Somadatta, each with three straight shafts. Then the illustrious son of Somadatta, O monarch, sped at them five shafts, piercing each of them in the chest with one shaft.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +154,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those five brothers, thus pierced by that high-souled warrior with his shafts, surrounded that hero on every side and began to pierce him deeply with their shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते भ्रातरः पञ्च शरैर्विद्धा महात्मना।  
@@ -154,6 +179,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the son of Arjuna, filled with rage, despatched with keen shafts, the four steeds of Saumadatti to the region of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्जुनिस्तु हयांस्तस्य चतुर्भिर्निशितैः शरैः।  
@@ -173,6 +203,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Bhimasena, cutting off the bow of the illustrious son of Somadatta, uttered a loud shout and pierced his foe with many sharp arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +235,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Yudhishthira then, cutting off Saumadatti's standard, felled it en the earth, while the son of Nakula felled the enemy's charioteer from his niche in the car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यौधिष्ठिरिर्ध्वजं तस्य छित्त्वा भूमावपातयत्।  
@@ -226,6 +266,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the son of Sahadeva, ascertaining the foe to be on the point of leaving the field in consequence of the brothers, cut off, with a razor-faced arrow, the head of that illustrious warrior.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साहदेविस्तु तं ज्ञात्वा भ्रातृभिर्विमुखीकृतम्।  
@@ -245,6 +290,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That head, decked with ear-rings of gold, fell on the earth and adorned the field like the sun of brilliant effulgence that rises at the end of the Yuga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +316,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the head of the high-souled son of Somadatta thus fallen on the ground, thy troops, O king, overcome with fear, fled in all directions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौमदत्तेः शिरो दृष्ट्वा निहतं तन्महात्मनः।  
@@ -285,6 +340,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Rakshasa Alamvusha in that battle, filled with rage, fought with the mighty Bhimasena, like Ravana's son (Indrajit) with (Rama's brother) Lakshmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +366,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that Rakshasa and that human warrior engaged in fight, all creatures experienced both joy and wonder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रयुद्धौ रणे दृष्ट्वा तावुभौ नरराक्षसौ।  
@@ -326,6 +391,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhima, O king, laughing the while, pierced that wrathful prince of Rakshasa, viz., Rishyasringa's son (Alamvusha), with nine keen shafts. Then that Rakshasa, thus pierced in battle, uttered a loud and awful sound, and rushed, with all his followers, against Bhima. Piercing Bhima then with five straight shafts, he quickly destroyed in that battle, thirty cars supporting Bhima. And once more destroying four hundred cars of Bhimasena, the Rakshasa pierced Bhimasena himself with winged arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्ष्यशृङ्गिं ततो भीमो नवभिर्निशितैः शरैः।  
@@ -345,6 +415,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mighty Bhima deeply pierced by the Rakshasa, sat down on the terrace of his car, overcome by a swoon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +468,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of the Wind-god then, recovering his senses, became filled with rage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनश्चतुःशतान् हत्वा भीमं विव्याध पत्रिणा।  
@@ -420,6 +500,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drawing his excellent and terrible bow that was capable of bearing a great strain, he afflicted Alamvusha, in every part of his body, with keen shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +534,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, the Rakshasa who resembled a huge mass of antimony, looked resplendent O king, like a flowering Kinsuka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +594,13 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whilst being struck in that battle with those shafts sped from the bow of Bhima, the Rakshasa recollected the slaughter of his brother (Vaka) by the illustrious Pandava. Assuming then an awful form, he addressed Bhima, saying, 'Wait a little in this battle, O Partha!
+
+Behold today my prowess. O thou of wicked understanding, that foremost of Rakshasas, viz., the mighty Vaka, was my brother. It is true he was slain by thee. But that took place out of my sight.' Having said these words unto Bhima, Alamvusha made himself invisible, and began to cover Bhimasena with a dense shower of arrows. Upon the disappearance of the Rakshasa, Bhima, O monarch, covered the welkin with straight shafts. Thus afflicted by Bhima, Alamvusha soon returned to his car. And soon again, he entered into the bowels of the earth and once more becoming little he suddenly soared into the sky. Alamvusha, assumed countless forms. Now becoming subtle and now huge and gross, he began to roar like the clouds. And he uttered diverse kinds of words and speeches all around. And from the welkin there fell thousands of arrowy torrents, as also darts, and Kunapas, and lances, and spiked maces, and short arrows, and scimitars, and swords, and thunders also. That awful downpour of arrows caused by the Rakshasa, slew the troops of Pandu's son on the field of battle. And in consequence of that arrowy downpour, many elephants also of the Pandava army were slain, and many steeds also, O king, and many foot-soldiers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +670,13 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And a river was caused there, whose waters were blood and whose eddies were constituted by cars. And it abounded with elephants that constituted its alligators. And the umbrellas of car-warriors constituted its swans, and the flesh and marrow of animals, its mire.
+
+And it teemed with the (cut off) arms of human beings that constituted its snakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -648,6 +752,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was haunted by many Rakshasas and other cannibals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तयः कणपाः प्रासाः शूलपट्टिशतोमराः।  
@@ -715,6 +824,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it wafted away, O king, countless Chedis and Panchalas and Srinjayas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +920,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding him, O monarch, careering so fearlessly in that battle and seeing his prowess, the Pandavas became filled with anxiety; and joy filled the hearts of thy troops then. And amongst the latter, loud and terrible sounds of musical instruments, making the hair stand on end, arose. Hearing that loud uproar made by thy troops, the son of Pandu could not bear it, as a snake cannot bear the clap of human palms. With eyes red as copper in rage, with glances that like fire consumed every thing, the son of the Wind-god, like Tvashtri himself, aimed the weapon known by the name of Tvashtri. From that weapon were produced thousands of arrows on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्रोधाभिताम्राक्षो निर्दहन्निव पावकः।  
@@ -825,6 +944,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in consequence of those arrows, a universal rout was seen among thy troops.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -846,6 +970,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That weapon, shot in battle by Bhimasena, destroying the effective illusion produced by the Rakshasa, greatly afflicted the Rakshasa himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदस्त्रं प्रेरितं तेन भीमसेनेन संयुगे।  
@@ -865,6 +994,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Struck in every part of his body by Bhimasena, the Rakshasa, then abandoning Bhimasena, fled towards the division of Drona. Upon the defeat of that prince of Rakshasa by the high-souled Bhima, the Pandavas caused every point of the compass to resound with their leonine roars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -905,6 +1039,11 @@ _संजय कहते हैं—_ राजन्! महायशस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And filled with joy, they worshipped the mighty son of Marut, like the Maruts worshipping Sakra after the defeat in battle of Prahlada.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

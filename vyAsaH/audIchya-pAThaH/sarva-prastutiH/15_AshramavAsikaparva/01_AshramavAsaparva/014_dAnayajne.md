@@ -29,6 +29,11 @@ title_full = "014 राजा धृतराष्ट्रके द्वा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said,--'Thus addressed by Vidura, king Dhritarashtra became highly pleased, O monarch, with the act of Yudhishthira and Jishnu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरेणैवमुक्तस्तु धृतराष्ट्रो जनाधिपः ।  
@@ -52,6 +57,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Inviting then, after proper examination, thousands of deserving Brahmanas and superior Rishis, for the sake of Bhishma, as also of his sons and friends, and causing a large quantity of food and drink to be prepared, and cars and other vehicles and clothes, and gold and jewels and gems, and slaves both male and female, and goats and sheep, and blankets and costly articles to be collected, and villages and fields, and other kines of wealth to be kept ready, as also elephants and steeds decked with ornaments, and many beautiful maidens who were the best of their sex, that foremost of kings gave them away for the advancement of the dead, naming each of them in due order as the gifts were made.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Naming Drona, and Bhishma, and Somadatta, and Valhika, and king Duryodhana, and each one of his other sons, and all his well-wishers with Jayadratha numbering first, those gifts were made in due order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्दिश्योद्दिश्य सर्वेभ्यो ददौ स नृपसत्तमः।  
@@ -100,6 +115,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With the approval of Yudhishthira, that Sraddha-sacrifice became characterised by large gifts of wealth and profuse presents of jewels and gems and other kinds of treasure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +143,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tellers and scribes on that occasion, under the orders of Yudhishthira, ceaselessly asked the old king.--Do thou command, O monarch, what gifts should be made to these. All things are ready here.--As soon as the king spoke, they gave away what he directed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिशं यत्र पुरुषा गणका लेखकास्तदा।  
@@ -144,6 +169,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto him that was to receive a hundred, a thousand was given, and unto him that was to receive a thousand was given ten thousand, at the command of the royal son of Kunti.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +215,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like the, clouds vivifying the crops with their downpours, that royal cloud gratified the Brahmanas by downpours of wealth. After all those gifts had been distributed, the king, O thou of great intelligence, then deluged the assembled guests of all the four orders with repeated surges of food and drink of diverge tastes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽनन्तरमेवात्र सर्ववर्णान् महामते ।  
@@ -207,6 +242,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily, the Dhritarashtra-ocean, swelling high, with jewels and gems for its waters, rich with the villages and fields and other foremost of gifts constituting its verdant islands, heaps of diverse kinds of precious articles for its rich caves, elephants and steeds for its alligators and whirlpools, the sound of Mridangas for its deep roars, and clothes and wealth and precious stories for its waves, deluged the Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वस्त्रधनरत्नौघो मृदङ्गनिनदो महान्।  
@@ -228,6 +268,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was even in this way, O king, that that monarch made gifts for the advancement in the other world of his sons and grandsons and Pitris as also of himself and Gandhari.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +314,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At last when he became tired with the task of making gifts in such profusion, that great Gift-sacrifice carne to an end. Even thus did that king of Kuru's race perform his Gift-sacrifice. Actors and mimes continually danced and sang on the occasion and contributed to the merriment of all the guests. Food and drink of diverse tastes were given away in large quantities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स राजा कौरव्य चक्रे दानमहाक्रतुम्।  
@@ -288,6 +338,15 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Making gifts in this way for ten days, the royal son of Amvika, O chief of Bharata's race, became freed from the debts he owed to his sons and grandsons."' [^g15_15_14_1_n1] [^g15_15_14_1_n2]
+
+[^g15_15_14_1_n1]: The usual way in which gifts are made at the present day on occasions of Sraddhas and marriages or other auspicious rites very nearly resembles what is described here. Instead of dedicating each gift with mantras and water and making it over to the receiver, all the articles in a heap are dedicated with the aid of mantras. The guests are then assembled, and are called up individually. The Adhyaksha or superintendent, according to a list prepared, names the gifts to be made to the guest called up. The tellers actually make them over, the scribes noting them down.
+
+[^g15_15_14_1_n2]: Each gift that was indicated by Dhritarashtra was multiplied ten times at the command of Yudhishthira.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

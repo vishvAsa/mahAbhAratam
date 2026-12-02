@@ -29,6 +29,11 @@ title_full = "042 विपुलका गुरुकी आज्ञासे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Having accomplished his preceptor's behest, Vipula practised the most severe penances. Possessed of great energy, he at last regarded himself as endued with sufficient ascetic merit, Priding himself upon the feat he had achieved, he wandered fearlessly and contentedly over the earth, O monarch, regarded by all as one possessed of great fame for what he had done.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपुलस्त्वकरोत् तीव्रं तपः कृत्वा गुरोर्वचः।  
@@ -74,6 +79,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The puissant Bhargava regarded that he had conquered both the worlds by that feat of his as also by his severe penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ लोकौ जितौ चापि तथैवामन्यत प्रभुः।  
@@ -93,6 +103,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After some time had passed away, O delighter of the Kurus, the occasion came for a ceremony of gifts to take place with respect to the sister of Ruchi. Abundant wealth and corn were to be given away in it. Meanwhile, a certain celestial damsel endued with great beauty, was journeying through the skies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +154,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From her body as she coursed through the welkin, some flowers dropped down on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः शरीरात् पुष्पाणि पतितानि महीतले।  
@@ -158,6 +178,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those flowers possessed of celestial fragrance fell on a spot not far from the retreat of Ruchi's husband. As the flowers lay scattered on the ground, they were picked up by Ruchi of beautiful eyes. Soon after an invitation came to Ruchi from the country of the Angas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +209,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sister, referred to above, of Ruchi, named Prabhavati, was the spouse of Chitraratha, the ruler of the Angas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या हि भगिनी तात ज्येष्ठा नाम्ना प्रभावती।  
@@ -204,6 +234,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ruchi, of very superior complexion, having attached those flowers to her hair, went to the palace of the king of the Angas in answer to the invitation she had received.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिनह्य तानि पुष्पाणि केशेषु वरवर्णिनी।  
@@ -223,6 +258,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding those flowers on her hair the queen of the Angas, possessed of beautiful eyes, urged her sister to obtain some for her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +289,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ruchi, of beautiful face, speedily informed her husband of that request of her sister. The Rishi accepted the prayer of his sister-in-law.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा भर्त्रे सर्वमाचष्ट रुचिः सुरुचिरानना।  
@@ -268,6 +313,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Summoning Vipula into his presence Devasarman of severe penances commanded his disciple to bring him some flowers of the same kind, saying, 'Go, go!' Accepting without hesitation the behest of his preceptor, the great ascetic Vipula, O king, answered, 'So be it!' and then proceeded to that spot whence the lady Ruchi had picked up the flowers that were coveted by her sister. Arrived at that spot where the flowers (picked up by Ruchi) had fallen from the welkin, Vipula saw some others still lying scattered. They were all as fresh as if they had been newly plucked from the plants whereon they had grown. None of them had drooped in the least. He took up those celestial flowers of great beauty. Possessed of celestial fragrance, O Bharata, Vipula got them there as the result of his severe penances. The accomplisher of his preceptor's behest, having obtained them, he felt great delight and set out speedily for the city of Champa adorned with festoons of Champaka flowers. As he proceeded, he saw on his way a human couple moving in a circle hand in hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +340,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One of them made a rapid step and thereby destroyed the cadence of the movement.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +401,13 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this reason, O king, a dispute arose between them.
+
+Indeed, one of them charged the other, saying, 'Thou hast made a quicker step!' The other answered, 'No, verily', as each maintained his own opinion obstinately, each, O king, asserted what the other denied, and denied what the other asserted. While thus disputing with each other with great assurance, an oath was then heard among them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +504,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, each of them suddenly named Vipula in what they uttered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्विस्पर्धतोरेवं शपथोऽयमभूत् तदा ।  
@@ -461,6 +528,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The oath each of them took was even this, 'That one amongst us two who speaketh falsely, shall in the next world, meet with the end which will be the regenerate Vipula's!' Hearing these words of theirs, Vipula's face became very cheerless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +585,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He began to reflect, saying unto himself, 'I have undergone severe penances. The dispute between this couple is hot. To me, again, it is painful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मिथुनस्यास्य किं मे स्यात् कृतं पापं यथा गतिः।  
@@ -532,6 +609,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What is the sin of which I have been guilty that both these persons should refer to my end in the next world as the most painful one among those reserved for all creatures?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +636,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thinking in this strain, Vipula, O best of monarchs, hung down his head, and with a cheerless mind began to recollect what sin he had done. Proceeding a little way he beheld six other men playing with dice made of gold and silver. Engaged in play, those individuals seemed to him to be so excited that the hair on their bodies stood on end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +676,13 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They also (upon a dispute having arisen among them) were heard by Vipula to take the same oath that he had already heard the first couple to take.
+
+Indeed, their words had reference in the same way to Vipula, 'He amongst us who, led by cupidity, will act in an improper way, shall meet with that end which is reserved for Vipula in the next world!' Hearing these words, however, Vipula, although he strove earnestly to recollect failed to remember any transgression of his from even his earliest years, O thou of Kuru's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -636,6 +730,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily he began to burn like a fire placed in the midst of another fire. Hearing that curse, his mind burnt with grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रदध्यौ तथा राजन्नग्नावग्निरिवाहितः ।  
@@ -655,6 +754,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this state of anxiety a long time elapsed. At last he recollected the manner in which he had acted in protecting his preceptor's wife from the machinations of Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +791,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'I had penetrated the body of that lady, placing limb within limb, face within face, Although I had acted in this way, I did not yet tell my preceptor the truth!' Even this was the transgression.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लक्षणं लक्षणेनैव वदनं वदनेन च।  
@@ -718,6 +827,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of Kuru's race which Vipula recollected in himself. Indeed, O blessed monarch, without doubt that was the transgression which he had actually committed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदात्मनि कौरव्य दुष्कृतं विपुलस्तदा।  
@@ -737,6 +851,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Coming to the city of Champa, he gave the flowers to his preceptor. Devoted to superiors and seniors, he worshipped his preceptor in due form.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

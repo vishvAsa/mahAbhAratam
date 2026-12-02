@@ -85,6 +85,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'When that powerful, high-souled, and mighty being was born, various kinds of fearful phenomena occurred.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयश्च महाघोरान् दृष्ट्वोत्पातान् समन्ततः।  
@@ -111,6 +116,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the nature of males and females, of heat and cold, and of such other pairs of contraries, was reversed. And the planets, the cardinal points and the firmaments became radiant with light and the earth began to rumble very much. And the Rishis even, seeking the welfare of the world, while they observed all these terrific prodigies on all sides, began with anxious hearts to restore tranquillity in the universe. And those who used to live in that Chitraratha forest said, This very miserable condition of ours hath been brought about by Agni cohabiting with the six wives of the seven Rishis.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +149,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Others again who had seen the goddess assume the disguise of a bird said, 'This evil hath been brought about by a bird.' No one ever imagined that Swaha was the authoress of that mischief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +184,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But having heard that the (new born) male child was hers, she went to Skanda and gradually revealed to him the fact that she was his mother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुपर्णी तु वचः श्रुत्वा ममायं तनयस्त्विति।  
@@ -179,6 +199,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 गरुडीने लोगोंकी बातें सुनकर कहा—‘यह मेरा पुत्र है।’ फिर उसने धीरेसे स्कन्दके पास जाकर कहा—‘बेटा! मैं तुम्हें जन्म देनेवाली माता हूँ’॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अहं प्रजापतेः कन्या इत्यत्र प्रजापतेः दक्षप्रजापतेः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -188,6 +213,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those seven Rishis, when they heard that a son of great power had been born (to them), divorced their six wives with the exception of the adorable Arundhati, because all the dwellers of that forest protested that those six persons had been instrumental in bringing forth the child.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +246,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Swaha too, O king, said again and again to the seven Rishis, saying, 'Ye ascetics, this child is mine, your wives are not his mother.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षड्भिरेव तदा जातमाहुस्तद्वनवासिनः ।  
@@ -233,6 +268,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 षड्भिरेव तदा जातमाहुस्तद्वनवासिनः।  
 सप्तर्षीनाह च स्वाहा मम पुत्रोऽयमित्युत॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आख्यातं त्वहमिच्छामि इत्यत्र इच्छामि श्रोतुमिच्छामि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -243,6 +283,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The great Muni Viswamitra had, after the conclusion of the sacrifices of the seven Rishis, followed unseen the god of fire, while the latter was tortured with lust.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +317,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, therefore, knew everything as it happened and he was the first to seek the protection of Mahasena. And he offered divine prayers to Mahasena and all the thirteen auspicious rites appertaining to childhood, such as the natal and other ceremonies, were all performed by the great Muni in respect of that child.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +424,12 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 अन्वजानाच्च स्वाहाया रूपान्यत्वं महामुनिः।  
 अब्रवीच्च मुनीन् सर्वान्नापराध्यन्ति वै स्त्रियः॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पर्व चैव चतुर्विंशात् इत्यत्र सूर्याचन्द्रमसोर्मेलनात् सूर्यस्य प्रियाणि अमावास्याख्यद्वादशपर्वाणि, चन्द्रस्य प्रियाणि पौर्णमास्याख्यद्वादशपर्वाणि, एवं चतुर्विंशात्, चतुर्विंशादात्मकं पर्वेल्यर्थः ।  
+अजानात्तच्च स्वाहाया रूपान्यत्वम् इत्यत्र रूपान्यत्वं रूपान्तरत्वम् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +446,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And for the good of the world he promulgated the virtues of the six-faced Skanda, and performed ceremonies in honour of the cock, the goddess Sakti, and the first followers of Skanda. And for this reason he became a great favourite of the celestial youth. That great Muni then informed the seven Rishis, of the transformations of Swaha and told them that their wives were perfectly innocent. But though thus informed the seven Rishis abandoned their spouses unconditionally.
+
+Markandeya continued, The celestials having heard of the prowess of Skanda, all said to Vasava, 'O Sakra, do thou kill Skanda without delay for his prowess is unbearable. And if thou dost not exterminate him, he will conquer the three worlds with ourselves, and overpowering thee, will himself become the mighty lord of the celestials.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +491,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Perplexed in mind, Sakra replied unto them, 'This child is endowed with great prowess. He can himself destroy the Creator of the Universe, in battle putting forth his might.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तानुवाच व्यथितो बालोऽयं सुमहाबलः ॥ १९ ॥  
@@ -458,6 +526,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I venture not, therefore, to do away with him.' To this the gods replied, 'Thou hast no manliness in thee, in that thou talkest in this manner. Let the great Mothers of the Universe repair to-day to Skanda.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽब्रुवन् नास्ति ते वीर्यं यत एवं प्रभाषसे।  
@@ -474,6 +547,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 तेऽब्रुवन् नास्ति ते वीर्यं यत एवं प्रभाषसे।  
 सर्वास्त्वद्याभिगच्छन्तु स्कन्दं लोकस्य मातरः॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्कन्दं लोकस्य मातर इत्यत्र लोकस्य मातरः ब्राह्मीमाहेश्वर्यादिसप्तमातरः ।
 </details>
 </details>
 
@@ -531,6 +609,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 अभिनन्दस्व नः सर्वाः प्रस्तुताः स्नेहविक्लवाः।  
 तासां तद्वचनं श्रुत्वा पातुकामः स्तनान् प्रभुः॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रसुताः स्नेहविक्लवा इत्यत्र प्रसुताः स्रुतस्तनक्षीराः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -560,6 +643,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They can master at will any degree of energy. Let then kill this child.' 'It shall be so.'--the mothers replied. And then they went away. But on beholding that he was possessed of great might, they became dispirited, and considering that he was invincible, they sought his protection and said unto him, 'Do thou, O mighty being, become our (adopted) son. We are full of affection for thee and desirous of giving thee suck. Lo, the milk oozes from our breasts!' On hearing these words, the mighty Mahasena became desirous of sucking their breasts and he received them with due respect and acceded to their request. And that mightiest of mighty creatures then beheld his father Agni come towards him. And that god, who is the doer of all that is good, was duly honoured by his son, and in company with the Mothers, he stayed there by the side of Mahasena to tend him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -591,6 +679,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 उस समय सम्पूर्ण मातृकाओंके क्रोधसे जो एक नारीमूर्ति प्रकट हुई थी, वह हाथमें त्रिशूल ले धायकी भाँति अपने पुत्रके समान प्रिय स्कन्दकी सब ओरसे रक्षा करने लगी॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वासां तत्र नारीणाम् इत्यत्र क्रोधसमुद्भवा नारी चामुण्डा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -600,6 +693,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that lady amongst the Mothers who was born of Anger with a spike in hand kept watch over Skanda even like a mother guarding her own offspring, and that irascible red-coloured daughter of the Sea, who lived herself on blood, hugged Mahasena in her breast and nursed him like a mother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,6 +709,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 लाल सागरकी एक क्रूर स्वभाववाली कन्या थी, जिसका रक्त ही भोजन था। वह महासेनको पुत्रकी भाँति हृदयसे लगाकर सर्वतोभावेन उनकी रक्षा करने लगी॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लोहितस्योदधेः इत्यत्र सन्ध्यारागसमये लोहितस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -620,6 +723,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Agni transforming himself into a trader with a goat's mouth and followed by numerous children began to gratify that child of his with toys in that mountain abode of his." [^g3_3_225_3_n1]
+
+[^g3_3_225_3_n1]: Anger personified is a deity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +756,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 अग्निर्भूत्वा नैगमेयश्छागवक्रो बहुप्रजः।  
 रमयामास शैलस्थं बालं क्रीडनकैरिव॥२९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नैजमेषश्छागवक्त्र इत्यत्र नैजमेषः सर्वाङ्गस्वभावतो मेषः, वक्त्रमात्रं छागवत् अजवत् यस्य स च्छागवक्त्रः ।
 </details>
 </details>
 

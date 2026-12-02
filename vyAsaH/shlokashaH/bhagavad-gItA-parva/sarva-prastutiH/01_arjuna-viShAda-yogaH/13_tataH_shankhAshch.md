@@ -42,6 +42,11 @@ title = "13 ततः शङ्खाश्च"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+(Following suit), there rang in the air deafening notes sent from other conches, drums and tabors (paṇava), trumpets (ānaka) and cowhorns (gomukha).
+</details>
 </details>
 
 </div>
@@ -93,9 +98,27 @@ starts from 2.10.
 शब्दस्तुमुलो महानासीत्तथापि न पाण्डवानां क्षोभो जात इत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 **तत इति**। शङ्खादयो वाद्य-विशेषाः सहसैव **अभ्य् अहन्यन्त** वादिताः सेना-चारि-पुरुषैर् इति भावः। स **शब्दो** ध्वनिस् **तुमुलः** सङ्कुलो ऽभवत् ॥१३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Then, all at once, conches and kettledrums, cymbols, drums and horns were played upon, and the sound was a tumultuous uproar.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तत इति । ततः भीष्मशङ्खनिनादेनोत्पन्नरणोत्साहैर्द्रोणादिसर्वसैनिकैः स्वस्वशङ्खाश्च सेनाचरैर्भेर्यश्च पणवानकगोमुखाः पणवाद्या वाद्यविशेषाश्च सहसात्वरयैवाभ्यहन्यन्त । शङ्खभेर्यादिहननसमुत्पन्नो यः शब्दो ध्वनिः स तुमुलः संकीर्णः सन्महानभूदित्यर्थः ।  
+एवं दुर्योधनसेनाप्रवृत्तिमुक्त्वा पाण्डवसेनाप्रवृत्तिमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तत इति । ततः भीष्मयुद्धप्रवृत्त्यनन्तरम्, इतरैः द्रोणप्रभृतिभिः, शङ्खाश्च भेर्यश्च पणवानकगोमुखाख्या वाद्यविशेषाश्च सहसैवाभ्यहन्यन्त अभितस्ताडिताः । स शङ्खादिप्रयुक्तः शब्दः तुमुलः अधिको ऽभवत् ।  
+कौरवानीकयुद्धोत्साहानन्तरं पाण्डवयुद्धोत्साहमाह—तत इत्यादिभिः पञ्चभिः ।
 </details>
 </details>
 
@@ -115,6 +138,11 @@ starts from 2.11.
 ॥1.13॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+At the same time were sounded the conches, wardrums tabors, and drums, horns, and the sound became tumultuous.
+</details>
 </details>
 
 </div>
@@ -130,6 +158,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत् ।  
+ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ ॥ १४ ॥
 </details>
 </details>
 
@@ -207,6 +241,16 @@ and cow-horns were sounded; that sound was tumultuous.
 पणवानकगोमुखाः tabors; drums and cowhorns; सहसा एव ite suddenly;
 अभ्यहन्यन्त blared forth; सः that; शब्दः sound; तुमुलः tremendous; अभवत्
 was.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Then, all of a sudden, conchs, kettle-drums, trumpets, drums, and horns blared forth; that sound was tumultuous.
+</details>
+
+<details><summary>Telang</summary>
+
+And then all at once, conchs, and kettledrums, and tabors, and trumpets were played upon; and there was a tumultuous din.
 </details>
 </details>
 

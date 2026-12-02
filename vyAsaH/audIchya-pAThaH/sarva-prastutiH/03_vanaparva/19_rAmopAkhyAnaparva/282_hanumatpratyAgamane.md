@@ -29,6 +29,11 @@ title_full = "282 श्रीरामका सुग्रीवपर को
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'Meanwhile the illustrious descendant of Raghu, along with his brother, hospitably treated by Sugriva, continued to dwell on the breast of the Malyavat hill, beholding every day the clear blue sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राघवः सहसौमित्रिः सुग्रीवेणाभिपालितः ।  
@@ -78,6 +83,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And one night, while gazing from the mountain-top on the bright moon in the cloudless sky surrounded by planets and stars and stellar bodies, that slayer of foes was suddenly awakened (to a remembrance of Sita) by the cold breezes fragrant with the perfumes of the lily, lotus and other flowers of the same species.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभाते लक्ष्मणं वीरमभ्यभाषत दुर्मनाः।  
@@ -97,6 +107,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And virtuous Rama, dejected in spirits at the thought of Sita's captivity in the abode of the Rakshasa, addressed the heroic Lakshmana in the morning saying, 'Go, Lakshmana and seek in Kishkindhya that ungrateful king off the monkeys, who understand well his own interest and is even now indulging in dissipations, that foolish wretch of his race whom I have installed on a throne and to whom all apes and monkeys and bears owe allegiance, that fellow for whose sake, O mighty-armed perpetuator of Raghu's race, Vali was slain by me with thy help in the wood of Kishkindhya! I regard that worst of monkeys on earth to be highly ungrateful, for, O Lakshmana, that wretch hath now forgotten me who am sunk in such distress!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +198,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think he is unwilling to fulfil his pledge, disregarding, from dullness of understanding, one who hath done him such services!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असौ मन्ये न जानीते समयप्रतिपालनम्।  
@@ -203,6 +223,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou findest him lukewarm and rolling in sensual joys, thou must then send him, by the path Vali hath been made to follow, to the common goal of all creatures!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि तावदनुद्युक्तः शेते कामसुखात्मकः।  
@@ -222,6 +247,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, on the other hand, thou seest that foremost of monkeys delight in our cause, then, O descendant of Kakutstha, shouldst thou bring him hither with thee! Be quick, and delay not!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +278,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by his brother, Lakshmana ever attentive to the behests and welfare of his superiors, set out taking with him his handsome bow with string and arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो लक्ष्मणो भ्रात्रा गुरुवाक्यहिते रतः।  
@@ -272,6 +307,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And reaching the gates of Kishkindhya he entered the city unchallenged. And knowing him to be angry, the monkey-king advanced to receive him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +340,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with his wife, Sugriva the king of the monkeys, with a humble heart, joyfully received him with due honours. And the dauntless son of Sumitra then told him what Rama had said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं सदारो विनीतात्मा सुग्रीवः प्लवगाधिपः।  
@@ -327,6 +372,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having heard everything in detail, O mighty monarch, Sugriva, the king of the monkeys with his wife and servants, joined his hands, and cheerfully said unto Lakshmana, that elephant among men, these words: 'I am, O Lakshmana, neither wicked, nor ungrateful, nor destitute of virtue!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +407,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hear what efforts I have made for finding out Sita's place of captivity!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्मि लक्ष्मण दुर्मेधा नाकृतज्ञो न निर्घृणः।  
@@ -376,6 +431,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have despatched diligent monkeys in all directions. All of them have stipulated to return within a month. They will, O hero, search the whole earth with her forests and hills and seas, her villages and towns and cities and mines.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +477,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Only five nights are wanting to complete that month, and then thou wilt, with Rama, hear tidings of great joy!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मासः पञ्चरात्रेण पूर्णो भवितुमर्हति।  
@@ -443,6 +508,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Thus addressed by that intelligent king of the monkeys, the high-souled Lakshmana became appeased, and he in his turn worshipped Sugriva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो लक्ष्मणस्तेन वानरेन्द्रेण धीमता।  
@@ -462,6 +532,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And accompanied by Sugriva, he returned to Rama on the breast of the Malyavat hill. And approaching him, Lakshmana informed him of the beginning already made in respect of his undertaking.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -503,6 +578,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And soon thousands of monkey-chiefs began to return, after having carefully searched the three quarters of the earth, viz., the North, the East and the West.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचख्युस्तत्र रामाय महीं सागरमेखलाम्।  
@@ -522,6 +602,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But they that had gone towards the South did not make their appearance And they that came back represented to Rama, saying that although they had searched the whole earth with her belt of seas, yet they could not find either the princess of Videha or Ravana. But that descendant of Kakutstha's race, afflicted at heart, managed to live yet, resting his hopes (of hearing Sita's tidings) on the great monkeys that had gone towards the South.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -548,6 +633,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"After the lapse of two months, several monkeys seeking with haste the presence of Sugriva, addressed him, saying, 'O king, that foremost of monkeys, the son of Pavana, as also Angada, the son of Vali, and the other great monkeys whom thou hadst despatched to search the southern region, have come back and are pillaging that great and excellent orchard called Madhuvana, which was always guarded by Vali and which hath been well-guarded by thee also after him!' Hearing of this act of liberty on their part, Sugriva inferred the success of their mission, for it is only servants that have been crowned with success that can act in this way.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +684,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that intelligent and foremost of monkeys communicated his suspicions to Rama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वालिपुत्रोऽङ्गदश्चैव ये चान्ये प्लवगर्षभाः।  
@@ -634,6 +729,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Rama also, from this, guessed that the princess of Mithila had been seen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद् रामाय मेधावी शशंस प्लवगर्षभः।  
@@ -659,6 +759,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Hanuman and the other monkeys, having refreshed themselves thus, came towards their king, who was then staying with Rama and Lakshmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -686,6 +791,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, observing the gait of Hanuman and the colour of his face, Rama was confirmed in the belief that Hanuman had really seen Sita.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतिं च मुखवर्णं च दृष्ट्‌वा रामो हनूमतः।  
@@ -711,6 +821,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those successful monkeys with Hanuman at their head, duly bowed unto Rama and Lakshmana and Sugriva. And Rama then taking up his bow and quiver, addressed those monkeys, saying, 'Have you been successful?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -738,6 +853,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Will ye impart life unto me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानुवाचानतान् रामः प्रगृह्य सशरं धनुः।  
@@ -757,6 +877,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Will ye once more enable me to reign in Ayodhya after having slain my enemy in battle and rescued the daughter of Janaka?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -803,6 +928,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With the princess of Videha unrescued, and the foe unslain in battle, I dare not live, robbed of wife and honour!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवचनं रामं प्रत्युवाचानिलात्मजः ।  
@@ -822,6 +952,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Rama, the son of Pavana, replied unto him, saying, 'I bring thee good news, O Rama; for Janaka's daughter hath been seen by me. Having searched the southern region with all its hills, forests, and mines for some time, we became very weary. At length we beheld a great cavern.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -844,6 +979,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having beheld it, we entered that cavern which extended over many Yojanas. It was dark and deep and overgrown with trees and infested by worms. And having gone a great way through it, we came upon sun-shine and beheld a beautiful palace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -875,6 +1015,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was, O Raghava, the abode of the Daitya Maya. And there we beheld a female ascetic named Prabhavati engaged in ascetic austerities. And she gave us food and drink of various kinds. And having refreshed ourselves therewith and regained our strength, we proceeded along the way shown by her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयस्य किल दैत्यस्य तदासीद् वेश्म राघव।  
@@ -903,6 +1048,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At last we came out of the cavern and beheld the briny sea, and on its shores, the Sahya, the Malaya and the great Dardura mountains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तया दत्तानि भोज्यानि पानानि विविधानि च।  
@@ -925,6 +1075,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And ascending the mountains of Malaya, we beheld before us the vast ocean. And beholding it we felt sorely grieved in mind. And dejected in spirits and afflicted with pain and famishing with hunger, we despaired of returning with our lives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मलयमारुह्य पश्यन्तो वरुणालयम्।  
@@ -945,6 +1100,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Casting our eyes on the great ocean extending over many hundreds of Yojanas and abounding in whales and alligators and other aquatic animals, we became anxious and filled with grief. We then sat together, resolved to die there of starvation. And in course of conversation we happened to talk of the vulture Jatayu. Just then we saw a bird huge as a mountain, of frightful form, and inspiring terror into every heart, like a second son of Vinata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेकशतविस्तीर्णं योजनानां महोदधिम् ।  
@@ -964,6 +1124,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And coming upon us unawares for devouring us, he said, 'Who are ye that are speaking thus of my brother Jatayu?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1007,6 +1172,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am his elder brother, by name Sampati, and am the king of birds. Once upon a time, we two, with the desire of outstripping each other, flew towards the sun. My wings got burnt, but those of Jatayu were not. That was the last time I saw my beloved brother Jatayu, the king of vultures! My wings burnt, I fell down upon the top of this great mountain where I still am!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽस्मानतर्कयद् भोक्तुमथाभ्येत्य वचोऽब्रवीत् ।  
@@ -1031,6 +1201,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सत्पदं गतवन्ताविति शेषः ॥४९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सोऽस्मानतर्कयद्भोक्तुम् इत्यत्र सः अस्मानभ्येत्य अतर्कयत् प्रायोपवेशगतानूहयामास । अथ भोक्तुं वचः अब्रवीदिति योजना ।
 </details>
 </details>
 
@@ -1070,6 +1245,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When he finished speaking, we informed him of the death of his brother in a few words and also of this calamity that hath befallen thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैवं वदतोऽस्माभिर्हतो भ्राता निवेदितः ॥ ५१ ॥  
@@ -1097,6 +1277,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, the powerful Sampati heating this unpleasant news from us, was greatly afflicted and again enquired of us, saying, 'Who is this Rama and why was Sita carried off and how was Jatayu slain? Ye foremost of monkeys I wish to hear everything in detail!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1128,6 +1313,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We then informed him of everything about this calamity of thine and of the reason also of our vow of starvation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याहं सर्वमेवैतद् भवतो व्यसनागमम् ॥ ५४ ॥  
@@ -1155,6 +1345,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king of birds then urged us (to give up our vow) by these words of his: 'Ravana is, indeed, known to me. Lanka is his capital. I beheld it on the other side of the sea in a valley of the Trikuta hills!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1232,6 +1427,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 ततः पितरमाविश्य पुप्लवेऽहं महार्णवम्।  
 शतयोजनविस्तीर्णं निहत्य जलराक्षसीम्॥५९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततः पितरमाविश्य इत्यत्र दक्षिणस्यां दिशि झंझामारुतरूपं पितरमाविश्येत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1241,6 +1441,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sita must be there. I have little doubt of this!' Hearing these words of his, we rose up quickly and began, O chastiser of foes, to take counsel of one another for crossing the ocean! And when none dared to cross it, I, having recourse to my father, crossed the great ocean which is a hundred Yojanas in width. And having slain the Rakshasis on the waters, I saw the chaste Sita within Ravana's harem, observing ascetic austerities, eager to behold her lord, with matted locks on head, and body besmeared with filth, and lean, and melancholy and helpless. Recognising her as Sita by those unusual signs, and approaching that worshipful lady while alone, I said, 'I am, O Sita, an emissary of Rama and monkey begotten by Pavana!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1269,6 +1474,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of having a sight of thee, hither have I come travelling through the skies!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1333,6 +1543,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Protected by Sugriva, that monarch of all the monkeys, the royal brothers Rama and Lakshmana are in peace! And Rama, O lady, with Sumitra's son, hath enquired of thy welfare! And Sugriva also, on account of his friendship (with Rama and Lakshmana) enquireth of thy welfare. Followed by all the monkeys, thy husband will soon be here.
+
+Confide in me, O adorable lady, I am a monkey and not a Rakshasa!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सखिभावाच्च सुग्रीवः कुशलं त्वानुपृच्छति।  
@@ -1360,6 +1577,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by me, Sita seemed to meditate for a moment and then replied to me, saying, 'From the words of Avindhya I know that thou art Hanuman! O mighty-armed one, Avindhya is an old and respected Rakshasa!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1392,6 +1614,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He told me that Sugriva is surrounded by counsellors like thee. Thou mayst depart now!' And with these words she gave me this jewel as a credential. And, indeed, it was by means of this jewel that the faultless Sita had been able to support her existence. And the daughter of Janaka further told me as a token from her, that by thee, O tiger among men, a blade of grass (inspired with Mantras and thus converted into a fatal weapon) had once been shot at a crow while ye were on the breast of the mighty hill known by the name of Chitrakuta! And this she said as evidence of my having met her and hers being really the princess of Videha. I then caused myself to be seized by Ravana's soldiers, and then set fire to the city of Lanka!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथितस्तेन सुग्रीवस्त्वद्विधैः सचिवैर्वृतः ।  
@@ -1416,6 +1643,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 धारिता जीवनं प्राप्ता इदानीमेतद्वियोगादत्यन्तं व्याकुलायास्तस्या लाभार्थं शीघ्रं यतितव्यमिति भावः ॥६९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धारिता येन वैदेहि इत्यत्र येन मणिना धारिता जीविता ।
 </details>
 </details>
 
@@ -1444,6 +1676,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 क्षिप्तामिषीकां काकाय चित्रकूटे महागिरौ।  
 भवता पुरुषव्याघ्र प्रत्यभिज्ञानकारणात्॥७०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्षिप्तामिषीकाम् इत्यत्र इषीकां प्रत्यभिज्ञानकारणं कथयामासेति पूर्वेण सम्बन्धः ।
 </details>
 </details>
 

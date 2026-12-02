@@ -29,6 +29,11 @@ title_full = "057 संजयद्वारा पाण्डवोंकी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Whom hast thou, O Sanjaya, seen to have, from affection, arrived there, and who will, on behalf of the Pandavas, fight my son's forces?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कांस्तत्र संजयापश्यः प्रीत्यर्थेन समागतान्।  
@@ -59,6 +64,11 @@ _धृतराष्ट्रने पूछा—_ संजय! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'I have seen Krishna, the foremost of the Andhakas and the Vrishnis, arrived there, and Chekitana, as also Satyaki, otherwise called Yuyudhana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुख्यमन्धकवृष्णीनामपश्यं कृष्णमागतम् ।  
@@ -78,6 +88,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those two mighty car-warriors, proud of their strength and famed over all the world, have joined the Pandavas, each with a separate Akshauhini of troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +115,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Drupada, the king of the Panchalas, surrounded by his ten heroic sons--Satyajit and others--headed by Dhrishtadyumna, and well-protected by Sikhandin, and having furnished his soldiers with every necessary thing, hath come there with a full Akshauhini, desirous of honouring Yudhishthira.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +145,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that lord of earth, Virata, with his two sons Sankha and Uttara, as also with those heroes Suryadatta and others--headed by Madiraksha and surrounded by one Akshauhini of troops, hath thus accompanied by brothers and sons, joined the son of Pritha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटः सह पुत्राभ्यां शङ्खेनैवोत्तरेण च।  
@@ -146,6 +171,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Jarasandha, the king of Magadha, and Dhrishtaketu, the king of the Chedis, have separately come there, each accompanied by an Akshauhini of troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +203,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the five brothers of Kekaya, all having purple flags, have joined the Pandavas, surrounded by an Akshauhini of troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केकया भ्रातरः पञ्च सर्वे लोहितकध्वजाः।  
@@ -192,6 +227,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then numbering to this extent, have I seen assembled there, and these, on behalf of the Pandavas, will encounter the Dhartarashtra host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +253,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That great car-warrior, Dhrishtadyumna, who is acquainted with human, celestial, Gandharva and Asura arrays of battle, leadeth that host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो वेद मानुषं व्यूहं दैवं गान्धर्वमासुरम्।  
@@ -232,6 +277,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, Bhishma, the son of Santanu, has been assigned to Sikhandin as his share; and Virata with all his Matsya warriors will support Sikhandin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +309,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty king of the Madras hath been assigned to the eldest son of Pandu as his share, though some are of opinion that those two are not well-matched.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठस्य पाण्डुपुत्रस्य भागो मद्राधिपो बली।  
@@ -278,6 +333,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana with his sons and his ninety-nine brothers, as also the rulers of the east and the south, have been assigned to Bhimasena as his share.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +359,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Karna, the son of Vikartana, and Jayadratha the king of the Sindhus, have been assigned to Arjuna as his share.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्य तु भागेन कर्णो वैकर्तनो मतः।  
@@ -318,6 +383,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those heroes also on the earth who are incapable of being withstood and who are proud of their might, have been accepted by Arjuna as his share.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +409,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those mighty bowmen, the five royal brothers of Kekaya, will put forth their strength in battle, accepting the Kekaya warriors (on Dhritarashtra's side) as antagonists.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महेष्वासा राजपुत्रा भ्रातरः पञ्च केकयाः।  
@@ -359,6 +434,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in their share are included the Malavas also, and the Salwakas, as also, the two famous warriors of the Trigarta host who have sworn to conquer or die.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामेव कृतो भागो मालवाः शाल्वकास्तथा।  
@@ -378,6 +458,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the sons of Duryodhana and Dussasana, as also king Vrihadvala, have been assigned to Subhadra's son as his share.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +490,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those great bowmen, the sons of Draupadi, having cars furnished with gold-embroidered banners, all headed by Dhrishtadyumna, will, O Bharata, advance against Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदेया महेष्वासाः सुवर्णविकृतध्वजाः ।  
@@ -424,6 +514,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Chekitana on his car desireth to encounter Somadatta in single combat with him, while Satyaki is anxious to battle against the Bhoja chief, Kritavarman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +540,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the heroic son of Madri, Sahadeva, who setteth up terrible roars in battle, hath intended to take as his share thy brother-in-law, the son of Suvala.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्तु माद्रेयः शूरः संक्रन्दनो युधि।  
@@ -464,6 +564,13 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Nakula also, the son of Madravati, hath intended to take as his share the deceitful Uluka and the tribes of the Saraswatas. As for all the other kings of the earth, O Monarch, who will go to battle, the sons of Pandu have, by naming them, distributed them in their own respective shares. Thus hath the Pandava host been distributed into divisions. Do thou now, without delay, with thy sons, act as thou thinkest best.'
+
+"Dhritarashtra said, 'Alas, all my foolish sons, addicted to deceitful dice, are already dead when it is the mighty Bhima with whom they desire to encounter in the field of battle. All the kings of the earth too, consecrated by Death himself for sacrifice, will rush to the Gandiva, like so many moths into fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +616,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Methinks my host is already put to flight by those illustrious warriors formerly injured by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -567,6 +679,11 @@ _धृतराष्ट्र बोले—_ संजय! समरभू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who, indeed, shall follow to battle my warriors, whose ranks will be broken by the sons of Pandu in the encounter?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानः पार्थिवाः सर्वे प्रोक्षिताः कालधर्मणा।  
@@ -591,6 +708,11 @@ _धृतराष्ट्र बोले—_ संजय! समरभू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of them are mighty car-warriors, possessed of great bravery, of famous achievements, endued with great prowess, equal unto the fiery sun in energy, and all victorious in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +763,13 @@ _धृतराष्ट्र बोले—_ संजय! समरभू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those that have Yudhishthira for their leader, the slayer of Madhu for their protector, the heroic Savyasachin and Vrikodara for their warriors, and Nakula, and Sahadeva, and Dhrishtadyumna, the son of Prishata, and Satyaki, and Drupada, and Dhrishtaketu with his son, and Uttamaujas, and the unconquerable Yudhamanyu of the Panchalas, and Sikhandin, and Kshatradeva, and Uttara, the son of Virata, and Kasayas, the Chedis, the Matsyas, the Srinjayas, Vabhru the son of Virata, the Panchalas, and the Prabhadrakas, for fighting for them, those, indeed, from whom Indra himself cannot, if they are unwilling, snatch this earth,--those heroes, cool and steady, in fight, who can split the very mountains--alas, it is with them that are endued with every virtue and possessed of superhuman prowess that this wicked son of mine, O Sanjaya, desireth to fight, disregarding me even though I am crying myself hoarse!'
+
+"Duryodhana said, 'Both the Pandavas and ourselves are of the same race; both they and we tread upon the same earth, why dost thou think that victory will declare itself for only the Pandavas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -714,6 +843,11 @@ _दुर्योधन बोला—_ पिताजी! हम कौर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhishma, Drona, Kripa, the unconquerable Karna, Jayadratha, Somadatta, and Aswatthaman-all mighty bowmen and endued with great energy,--are incapable of being vanquished by Indra himself united with the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -860,6 +994,11 @@ _धृतराष्ट्र बोले—_ संजय! मेरा य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What sayst thou then, O father of the Pandavas? Ali these noble and heroic kings of the earth, bearing weapons, O father, are quite capable, for my sake, of withstanding the Pandavas, while the latter are not capable of even gazing at my troops. I am powerful enough to encounter in battle the Pandavas with their sons. O Bharata, all those rulers of the earth, who are anxious for my welfare, will certainly seize all the Pandavas like a herd of young deer by means of net. I tell thee, in consequence of our crowds of cars and snares of arrows, the Panchalas and the Pandavas will all be routed.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानाति हि यथा भीष्मः पाण्डवानां यशस्विनाम्।  
@@ -887,6 +1026,13 @@ _धृतराष्ट्र बोले—_ संजय! मेरा य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'O Sanjaya, this my son speaketh like a mad man, for he is incapable of vanquishing in battle Yudhishthira the just. This Bhishma truly knoweth the might of the famous, powerful, virtuous, and high-souled Pandavas and their sons, for he doth not wish a battle with those illustrious ones. But tell me again O Sanjaya, of their movements. Tell me, who are inciting those illustrious and mighty bowmen endued with great activity, like priests enkindling (Homa) fires with libations of clarified butter?'
+
+"Sanjaya said, 'O Bharata, Dhrishtadyumna is always urging the Pandavas to war, saying, 'Fight ye, best among the Bharatas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -922,6 +1068,11 @@ _धृतराष्ट्र बोले—_ संजय! मेरा य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not entertain the least fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नः सदैवैतान् संदीपयति भारत।  
@@ -943,6 +1094,11 @@ _संजयने कहा—_ भारत! धृष्टद्युम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All those rulers of the earth, who, courted by Dhritarashtra's son, will become in that fierce encounter target of showers of weapons,--indeed, I alone will encounter all those angry kings assembled together with their relatives, like a whale seizing little fishes from the water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -974,6 +1130,11 @@ _संजयने कहा—_ भारत! धृष्टद्युम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhishma and Drona and Kripa and Karna and Drona's son and Salya and Suyodhana,--them all I withstand, like the bank resisting the swelling sea.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मं द्रोणं कृपं कर्णं द्रौणिं शल्यं सुयोधनम्।  
@@ -997,6 +1158,11 @@ _संजयने कहा—_ भारत! धृष्टद्युम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto him saying thus, the virtuous king Yudhishthira said, 'The Panchalas and the Pandavas wholly depend upon thy prowess and steadiness. Rescue us safely from the war. I know, O mighty-armed one, that thou art firm in the duties of the Kshatriya order. Thou art, indeed, quite competent to smite alone the Kauravas. When the latter, eager for fight, will stand before us, what thou, O repressor of foes, wilt arrange, will certainly be for our good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1034,6 +1200,11 @@ _संजयने कहा—_ भारत! धृष्टद्युम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this is the opinion of those acquainted with the scriptures, that the hero, who, displaying his prowess, relieth those that after the rout run away from the battle-field, seeking for protection, is to be bought with a thousand. Thou, O bull among men, art brave, mighty, and powerful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवता यद् विधातव्यं तन्नः श्रेयः परंतप।  
@@ -1064,6 +1235,11 @@ _संजयने कहा—_ भारत! धृष्टद्युम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, thou art that deliverer of those that are over-powered with fear on the field of battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं शूरश्च वीरश्च विक्रान्तश्च नरर्षभ।  
@@ -1088,6 +1264,11 @@ _संजयने कहा—_ भारत! धृष्टद्युम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the righteous Yudhishthira the son of Kunti said this, Dhrishtadyumna fearlessly addressed me in these words, 'Go thou, O Suta, without delay, and say unto all those that have come to fight for Duryodhana, say unto the Kurus of the Pratipa dynasty with the Vahlikas, the son of Saradwata and Karna and Drona, and Drona's son, and Jayadratha, and Dussasana, and Vikarna and king Duryodhana, and Bhishma,--Do not suffer yourselves to be slain by Arjuna, who is protected by the celestials. Before that happens, let some good man approach Yudhishthira and entreat that son of Pandu, that best of men, to accept the kingdom (surrendered by them) without delay.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1148,6 +1329,11 @@ _संजयने कहा—_ भारत! धृष्टद्युम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no warrior on the earth like unto Savyasachin, son of Pandu, of prowess incapable of being baffled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतादृशो हि योधोऽस्ति पृथिव्यामिह कश्चन।  
@@ -1167,6 +1353,11 @@ _संजयने कहा—_ भारत! धृष्टद्युम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The celestial car of the holder of Gandiva is protected by the very gods. He is incapable of being vanquished by human beings. Do not, therefore, bend your mind to war!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

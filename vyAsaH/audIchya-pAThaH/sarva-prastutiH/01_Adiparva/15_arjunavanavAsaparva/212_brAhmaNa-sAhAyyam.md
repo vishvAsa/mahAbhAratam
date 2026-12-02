@@ -42,6 +42,13 @@ title_full = "212 अर्जुनके द्वारा ब्राह्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Arjuna-vanavasa Parva)
+
+"Vaisampayana said, 'The Pandavas, having established such a rule, continued to reside there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते समयं कृत्वा न्यवसंस्तत्र पाण्डवाः।  
@@ -67,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By the prowess of their arms they brought many kings under their sway.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां मनुजसिंहानां पञ्चानाममितौजसाम् ।  
@@ -86,6 +98,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Krishna became obedient unto all the five sons of Pritha, those lions among men, of immeasurable energy. Like the river Saraswati decked with elephants, which again take pleasure in that stream, Draupadi took great delight in her five heroic husbands and they too took delight in her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +145,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 महात्मा पाण्डवोंके धर्मानुसार बर्ताव करनेके कारण समस्त कुरुवंशी निर्दोष एवं सुखी रहकर निरन्तर उन्नति करने लगे॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नामर्षन् कुरवः सर्वे हीनदोषान् सुखान्वितान् इत्यत्र ऽनामर्षन्ऽ इति पाठे स्पष्टोऽर्थः । ऽव्यवर्धन्ऽ इति पाठे विरुद्धतया अवर्धन् । विरोधमेव वर्धयाञ्चक्रुरित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -137,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in consequence of the illustrious Pandavas being exceedingly virtuous in their practice, the whole race of Kurus, free from sin, and happy, grew in prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"After some time, O king, it so happened that certain robbers lifted the cattle of a Brahmana, and while they were carrying away the booty, the Brahmana, deprived of his senses by anger, repaired to Khandavaprastha, and began to reprove the Pandavas in accents of woe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियमाणे धने तस्मिन् ब्राह्मणः क्रोधमूर्च्छितः।  
@@ -178,6 +210,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmana said, 'Ye Pandavas, from this your dominion, my kine are even now being taken away by force by despicable and wicked wretches! Pursue ye the thieves. Alas, the sacrificial butter of a peaceful Brahmana is being taken away by crows! Alas, the wretched jackal invadeth the empty cave of a lion! A king that taketh the sixth part of the produce of the land without protecting the subject, hath been called by the wise to be the most sinful person in the whole world. The wealth of a Brahmana is being taken away by robbers! Virtue itself is sustaining a diminution! Take me up by the hand, ye Pandavas for I am plunged in grief!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियते गोधनं क्षुद्रैर्नृशंसैरकृतात्मभिः ।  
@@ -187,6 +224,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘पाण्डवो! हमारे गाँवसे कुछ नीच, क्रूर और पापात्मा चोर जबरदस्ती गोधन चुराकर लिये जा रहे हैं। उसकी रक्षाके लिये दौड़ो॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वोऽस्मद्विषयात् इत्यत्र वः राज्ये विद्यमानात् अस्माद्ग्रामादित्यर्थः ।
 </details>
 </details>
 
@@ -259,6 +301,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 हस्तधारणा क्रियताम् अभयं दीयतामित्यर्थः ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्राह्मणस्वे हृत इत्यत्र ब्राह्मणस्वे ब्राह्मणद्रव्ये ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +321,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Dhananjaya, the son of Kunti, heard those accents of the Brahmana weeping in bitter grief. As soon as he heard those accents, he loudly assured the Brahmana, saying, 'No fear!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +355,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But it so happened that the chamber where the illustrious Pandavas had their weapons was then occupied by Yudhishthira the just with Krishna. Arjuna, therefore, was incapable of entering it or, going alone with the Brahmana, though repeatedly urged (to do either) by the weeping accents of the Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +410,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Summoned by the Brahmana, Arjuna reflected, with a sorrowful heart, Alas, this innocent Brahmana's wealth is being robbed!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियमाणे धने तस्मिन् ब्राह्मणस्य तपस्विनः।  
@@ -388,6 +450,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 उपक्षेपणजः उपेक्षाजन्यः अधर्म इति छेदः ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उपप्रेक्षणजोऽधर्म इत्यत्र उपप्रेक्षणजः उपेक्षणाज्जातः अधर्मः ।  
+यद्यस्य कुरवो द्वारि इत्यत्र अस्मद्गृहद्वारि अस्य ब्राह्मणस्य कुरवः [आ]र्तध्वनिः, रोदनध्वनिरिति यावत्; यद्यस्ति । अस्य कर्षणं नाशनं [ना]हं न करोमि तर्हीत्युत्तरेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -397,6 +465,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I should certainly dry up his tears.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +495,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He hath come to our gate, and is weeping even now. If I do not protect him, the king will be touched with sin in consequence of my indifference; our own irreligiousness will be cited throughout the kingdom, and we shall incur a great sin. If, disregarding the king, I enter the chamber, without doubt I shall be behaving untruthfully towards the monarch without a foe. By entering the chamber, again, I incur the penalty of an exile in the woods. But I must overlook everything. I care not if I have to incur sin by disregarding the king. I care not if I have to go to the woods and die there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +557,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Virtue is superior to the body and lasteth after the body hath perished!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मो वै महानस्तु वने वा मरणं मम।  
@@ -504,6 +587,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhananjaya, arriving at this resolution, entered the chamber and talked with Yudhishthira. Coming out with the bow, he cheerfully told the Brahmana, 'Proceed, O Brahmana, with haste, so that those wretched robbers may not go much ahead of us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -567,6 +655,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall accompany thee and restore unto thee thy wealth that hath fallen into the hands of the thieves.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽनुसृत्य महाबाहुर्धन्वी वर्मी रथी ध्वजी।  
@@ -594,6 +687,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Dhananjaya, capable of using both his arms with equal skill, armed with the bow and cased in mail and riding in his war-chariot decked with a standard, pursued the thieves, and piercing them with his arrows, compelled them to give up the booty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +729,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Benefiting the Brahmana thus by making over to him his kine, and winning great renown, the hero returned to the capital.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजमुवाचेदं व्रतमादिश मे प्रभो।  
@@ -661,6 +764,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bowing unto all the elders, and congratulated by everybody, Partha at last approached Yudhishthira, and addressing him, said, 'Give me leave, O lord, to observe the vow I took. In beholding thee sitting with Draupadi, I have violated the rule established by ourselves. I shall therefore go into the woods, for this is even our understanding.' Then Yudhishthira, suddenly hearing those painful words, became afflicted with grief, and said in an agitated voice, 'Why!' A little while after, king Yudhishthira in grief said unto his brother Dhananjaya of curly hair who never departed from his vows, these words, 'O sinless one, if I am an authority worthy of regard, listen to what I say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो धर्मराजस्तु सहसा वाक्यमप्रियम् ॥ २८ ॥  
@@ -690,6 +798,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 समयः अनुप्रवेष्टुर्द्वाशवार्षिको वनवासनियमः ॥२८॥
 
 सज्जमानया स्खलन्त्या ॥२९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रमाणमस्ति यदि त इत्यत्र मत्तः प्रमाणमेव वचनं निस्सरतीति ते [मति]र्यद्यस्ति, तर्हीत्युत्तरेणान्वयः ।
 </details>
 </details>
 
@@ -732,6 +845,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O hero, full well do I know the reason why thou hadst entered my chamber and didst what thou regardest to be an act disagreeable to me. But there is no displeasure in my mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरोरनुप्रवेशो हि नोपघातो यवीयसः।  
@@ -747,6 +865,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 उपघातोऽनिष्टः । विधिलोपको धर्मघ्नः ॥३२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गुरोरनुप्रवेशेन इत्यत्र गुरोरनुप्रवेशेन गुरो रमणगृहानुप्रवेशेन यवीयसः कनिष्ठस्य उपघातः धर्मोपघातः न । ज्येष्ठस्य पितृसमत्वात् [भार्यायाश्च] मातृसमत्वात् कनिष्ठस्य पुत्रसमत्वात् अनवसरे मातापित्रोः [प्र]वेशः पुत्रस्य न दोष इति भावः । ज्येष्ठस्य यवीयसोऽनुप्रवेशः [कनिष्ठस्य] रमणगृहानुप्रवेशः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -756,6 +879,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The younger brother may, without fault, enter the chamber where the elder brother sitteth with his wife. It is only the elder brother that acts against the rules of propriety by entering the room where the younger brother sitteth with his wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -793,6 +921,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O thou of mighty arms, desist from thy purpose. Do what I say. Thy virtue hath sustained no diminution. Thou hast not disregarded me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न व्याजेन चरेद् धर्ममिति मे भवतः श्रुतम्।  
@@ -812,6 +945,11 @@ _अर्जुन बोले—_ प्रभो! मैंने आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna, hearing this, replied, 'I have heard, even from thee, that quibbling is not permitted in the discharge of duty. I cannot waver from truth. Truth is my weapon.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -837,6 +975,11 @@ _अर्जुन बोले—_ प्रभो! मैंने आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Obtaining then the king's permission, Arjuna prepared himself for a forest-life; and he went to the forest to live there for twelve years.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

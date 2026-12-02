@@ -35,6 +35,17 @@ title_full = "089 ययाति और अष्टकका संवाद"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Yayati said, 'I am Yayati, the son of Nahusha and the father of Puru. Cast off from the region of the celestials and of Siddhas and Rishis for having disregarded every creature, I am falling down, my righteousness having sustained diminution. In years I am older than you; therefore, I have not saluted you first. Indeed, the Brahmanas always reverence him who is older in years or superior in learning or in ascetic merit.'
+
+"Ashtaka then replied, 'Thou sayest, O monarch, that he who is older in years is worthy of regard. But it is said that he is truly worthy of worship who is superior in learning and ascetic merit.'
+
+"Yayati replied to this, 'It is said that sin destroyeth the merits of four virtuous acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं ययातिर्नहुषस्य पुत्रः  
@@ -98,6 +109,11 @@ _ययातिने कहा—_ महात्मन्! मैं नह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vanity containeth the element of that which leadeth to hell.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवादीस्त्वं वयसा यः प्रवृद्धः  
@@ -109,6 +125,13 @@ _ययातिने कहा—_ महात्मन्! मैं नह�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _अष्टक बोले—_ राजन्! आपने कहा है कि जो अवस्थामें बड़ा हो, वही अधिक सम्माननीय कहा जाता है। परंतु द्विजोंमें तो जो विद्या और तपस्यामें बढ़ा-चढ़ा हो, वही पूज्य होता है॥३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अविद्वांश्चेत् इत्यत्र अविद्वांश्चेत् वयसा वृद्ध इति कृत्वा स पुरुषो  
+नाभिवाद्यः । स्म प्रसिद्धम् । यो वै विद्वान् (सः) वयसा वृद्धो न, स एव पूज्य इति सम्बन्धः ।  
+प्रतिकूलं कर्मणां पापमाहुः इत्यत्र पापलोक्यं नरकादिपापलोकसाधनं पापं कर्मणां सत्कर्मणां प्रापणे सत्कर्मफलभूतस्वर्गादिपुण्यलोकप्रापणे तद्वर्तने तेषां सत्कर्मणां प्रवर्तने अनुष्ठाने च प्रतिकूलमाहुः । केचित्कृत्वाऽपि पापं तन्निगूहयन्तः सन्ध्यादिकर्माचरन्ति । छद्मना रात्रौ कृतागम्यागमनादिपापप्रतिबन्धेन प्रातस्तत्कृतसन्ध्यावन्दनादिपुण्यात् स्वर्गादिफलं न भवति । प्राकट्येन पापं कुर्वाणास्तु लोकभयाभावात् सन्ध्यामेव नाचरीतीति भावः । तस्मात्सन्तः असतां तत्पापं नानुवर्तन्ति । ऽपापे न वर्तन्तेऽ इत्येतावता पूर्त्तौ नानुवर्तन्ति इति पदं पापे वर्तमानानामनुसरणमपि न कुर्वन्तीति सूचयितुम् । चशब्दात्पुण्यमेवाचरन्ति च । लोकशिक्षार्थं भगवानपि पापं नाचरीति, किमुतान्य इति सूचयितुं परस्मैपदम् । यदा आत्मा कश्चिज्जीवः एषां सज्जनानामनुकूलवादी भवति तदा सोऽपि पापं नानुवर्तते । अनुकूलवादित्वमपि बहुपुण्यसाध्यमिति सूचयितुं यदा इत्युक्तम् ।
 </details>
 </details>
 
@@ -156,6 +179,11 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The virtuous never follow in the footsteps of the vicious. They act in such a way that their religious merit always increaseth. I myself had great religious merit, but all that, however, is gone. I will scarcely be able to regain it even by my best exertions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभूद् धनं मे विपुलं गतं तद्  
@@ -173,6 +201,11 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 
 अभूद्धनं मे विपुलं गतं तदिति । तद्दम्भादिराहित्येन प्रसिद्धं धनं पुण्यं मे मम विपुलं यदभूत्तद्गतं नष्टं दर्पादित्यर्थः । पुनरिदानीं तच्चेष्टमानोऽपि तत्पुनर्नाधिगन्ताऽस्मि । एवं प्रधार्य मामिकां गतिं ज्ञात्वा धीरो धियमीरयन् धीदोषेण कामादिनाऽनभिभूतो भवेदित्यर्थः ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अभूद्धनं म इत्यत्र विपुलं बहु महत् श्रेष्ठं धनं मे अभूत् । विचेष्टमानः विषयेषु चेष्टमानः अहं तद्धनं अधिगन्ता ज्ञाता नास्मि । विषयलम्पटस्य मम धनवार्तैव नाभूदिति भावः । यद्वा विचेष्टमानः चेष्टारहितः मृतः तद्धनं अधिगन्ता प्राप्तो नास्मि । मरणानन्तरं तद्धनं मम पृष्ठतः नागतमिति भावः । तस्माद्धनं प्रधार्य मदीयमिति निश्चित्य आत्महिते स्वोदरभरणे निविष्टः जीवन् जीवनमात्रे तात्पर्यवान् यः पुरुषो वर्तते सः अव अधस्तात् नरके गमनमित्यर्थः । न जानाति । अथवा सः धनलुब्धः पुरुषः आत्मानं नावजानाति मम जन्म वृथा गतमिति कदाऽप्यवज्ञां न करोति । यद्वा आत्महिते निविष्टः स्वस्य हितं जानन्नित्यर्थः । धनं सुकृतारख्यधनं प्रधार्य स्वर्गे अन्वागमनशीलमिति निश्चित्य जीवन्नेव यः वर्तते सः तत्पुण्यधनं नावजानाति किमनेनेत्यवज्ञां न करोति । किन्तुं पुनः पुनरार्जयत्येवेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -184,6 +217,11 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding my fate, he that is bent upon (achieving) his own good, will certainly suppress vanity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +240,11 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 
 वीतमोहो मानमकुर्वन् ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महाधनो यो यजते स यज्ञैः इत्यत्र यो यज्ञैर्यजते यः सुविनीतबुद्धिः स पुरुषः वेदानधीत्य तपसा देहं योज्य दिवम् इयादिति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -215,6 +258,11 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who having acquired great wealth performeth meritorious sacrifices, who having acquired all kinds of learning remaineth humble, and who having studied the entire Vedas devoteth himself to asceticism with a heart withdrawn from all mundane enjoyments, goeth to heaven. None should exult in having acquired great wealth. None should be vain of having studied the entire Vedas. In the world men are of different dispositions. Destiny is supreme. Both power and exertion are all fruitless. Knowing Destiny to be all-powerful, the wise, whatever their portions may be, should neither exult nor grieve. When creatures know that their weal and woe are dependent on Destiny and not on their own exertion or power, they should neither grieve nor exult, remembering that Destiny is all powerful. The wise should ever live contented, neither grieving at woe nor exulting at weal. When Destiny is supreme, both grief and exultation are unbecoming. O Ashtaka, I never suffer myself to be overcome by fear, nor do I ever entertain grief, knowing for certain that I shall be in the world what the great disposer of all hath ordained. Insects and worms, all oviparous creatures, vegetable existences, all crawling animals, vermin, the fish in the water, stones, grass, wood--in fact, all created things, when they are freed from the effects of their acts, are united with the Supreme Soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +290,12 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 
 एतदेवाह । न जात्विति । धनेन तपसा । तर्हि त्वमेव कुतोहङ्कारं कृतवानित्यत आह । नानेति । जीवलोकेऽस्मिन् जीवा नानाभावाः। पृथक्स्वभावाः । केचिद्धर्मरुचयः । केचिद्विपरीताः । यतो दैवाधीनाः । अत एव नष्टा वृथाभूता चेष्टा उद्योगः अधिकारो योग्यता च येषां ते तथा । मूढानां पुण्ये पण्डितानां पापे च प्रवृत्तिकरं दैवमेव बलवदित्यर्थः। एवं विद्वांस्तत्तत्प्राप्य न विहन्येत । तत्तत्सुखं दुःखं वा प्राप्य न विहन्येत हर्षविषादाभ्यामात्मानं न हिंस्यादित्यर्थः ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न जातु हृष्येन्महता धनेन इत्यत्र नानाभावाः ‘ईश्वरोऽहमहं भोगी सिद्धोऽहं बलवान् सुखी’ इत्यादिप्रकारेण नानादुर्भावनासहिताः बहवः कंसजरासन्धाद्याः दैवाधीनाः सन्तः नष्टौ चेष्टाधिकारौ चेष्टा सज्जनद्रोहादिचेष्टा, अधिकारः राज्याधिकारश्च येषां ते तथोक्ता जाताः । तस्माद्धनमदादिकं न कर्तव्यमिति भावः ।  
+तत्तत्प्राप्य इत्यत्र तत्तत् तस्मिन् काले जातं दुःखं प्राप्य न विहन्येत कराभ्यां स्वोरस्ताडनादिना न विहन्येतेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -253,6 +307,11 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Happiness and misery are both transient.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +329,11 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 एतदेव विवृणोति सुखं हीति द्वाभ्याम् ॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सुखं हि जन्तुः इत्यत्र सुखमात्मशक्त्या नेति स्फोरणाय दुःखं च सहैव गृहीतम् ।
 </details>
 </details>
 
@@ -324,6 +388,11 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 
 भयं तु ते व्येतु विषादमोहाविति यदष्टकेनोक्तं तत्रोत्तरमाह भये इति । धाता दिष्टम् ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लभितेति मत्वा इत्यत्र तथा लभिता लाभवान् इति मत्वा मे सन्तापो नासीदिति सम्बन्धः । ‘भविता’ इति पाठे स्पष्टोर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -335,6 +404,11 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Ashtaka, why should I grieve?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +432,11 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अहभिवान्येऽपि दिष्टाधीना एवेत्याह । संस्वेदजा इति । एतेऽपि दिष्टक्षये पुण्यपापोच्छेदे स्वां प्रकृतिं परं ब्रह्म भजन्ति प्राप्नुवन्ति । आरोहक्रमेण मोक्षयोग्यां योनिं प्राप्येति शेषः । यद्वा जाबालोपनिषदि । अविमुक्तं प्रकृत्य । अत्र हि जन्तोः प्राणेषुत्क्रममाणेषु रुद्रस्तारकं ब्रह्म व्याचष्टे येनासावमृती भूत्वा मोक्षी भवतीति जन्तुपदेन प्राणिमात्रसाधारणेन संस्वेदजादीनामपि साक्षाद्वाराणस्यां मोक्षाधिकारदर्शनात् । आथर्वणे रामतापनीये मणिकर्णिकायां वा क्षेत्रे गङ्गायां वा तटे पुनरित्युपक्रम्य कृमिकीटकादयोप्याशु मुक्ताः सन्तु न चान्यथेति जन्तुशब्दविवरणाच्चास्तु साक्षादेव स्वेदजादीनामपि दिष्टक्षयस्तेन मोक्षयोग्यां योनिं प्राप्येत्यध्याहारदोषोप्यपास्तः । अत्राप्याश्वमेधिके संवर्तमरुत्तीये एतद्दर्शितम् । उन्मत्तवेषं बिभ्रत्स चङ्क्रमीति यथासुखम् । 'वाराणस्यां महाराज दर्शनेप्युर्महेश्वरम् । तस्या द्वारं समासाद्य न्यसेथाः कुणपं क्वचित्। तं दृष्ट्वा यो 'निवर्तेत स संवर्तो महीपते' । इति कुणपदर्शनेन महेश्वरदर्शनासिद्धिं सूचयता वाक्यजातेन ॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दिष्टक्षय इत्यत्र दिष्टक्षये उद्दिष्टकालक्षये स्वां प्रकृतिं भजन्ते; तत्तद्देहाः स्वकारण एव विलीना भवन्तीत्यर्थः । अश्माऽपि अशनिपातादिना चूर्णीभवति; किमु देहादिरिति सूचनायाश्मनो इति ग्रहणम् ।
 </details>
 </details>
 
@@ -394,6 +473,12 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 
 अहं तु दिष्टक्षयाभावात्प्राप्तेऽपि दुःखेन तप्ये इत्याह अनित्यतामिति ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किं कार्यं वै किं च कृत्वा न तप्य इत्यत्र इदानीं गगने लम्बमानेन मया किं कार्यं वै; किमपि कर्तुं न शक्यते । किं च कृत्वा सञ्जनावमानादिमहापापमहमेव कृत्वा न तप्ये । स्वकृतापराधपरिहारस्यायं कालो न । अतः स्वकृतापराधफलमवश्यं मयैव भोक्तव्यमिति च मत्वा न तप्ये ।  
+नास्ति निष्ठा इत्यत्र नितरां स्थितिर्निष्ठा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -405,6 +490,11 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We can never know how we are to act in order to avoid misery. Therefore, none should grieve for misery.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +524,11 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Possessed of every virtue, king Yayati who was the maternal grandfather of Ashtaka, while staying in the welkin, at the conclusion of his speech, was again questioned by Ashtaka. The latter said, 'O king of kings, tell me, in detail, of all those regions that thou hast visited and enjoyed, as well as the period for which thou hast enjoyed each. Thou speakest of the precepts of religion even like the clever masters acquainted with the acts and sayings of great beings!' Yayati replied, 'I was a great king on Earth, owning the whole world for my dominion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +588,11 @@ _अष्टक बोले—_ महाराज! आपने जिन-ज
 
 तानिति । क्षेत्रज्ञवत् क्षेत्रं महाभूतादिधृत्यं तं तज्जानन्तो नारदादयः क्षेत्रज्ञास्तद्वत् ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्षेत्रज्ञवत् सर्वसाक्षिभूतपरमात्मवत् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +610,11 @@ _अष्टक बोले—_ महाराज! आपने जिन-ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Leaving it, I acquired by dint of religious merit many high regions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजाहमासमिह सार्वभौम-  
@@ -521,6 +626,11 @@ _अष्टक बोले—_ महाराज! आपने जिन-ज
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _ययातिने कहा—_ अष्टक! मैं पहले समस्त भूमण्डलमें प्रसिद्ध चक्रवर्ती राजा था। तदनन्तर सत्कर्मोंद्वारा बड़े-बड़े लोकोंपर मैंने विजय प्राप्त की और उनमें एक हजार वर्षोंतक निवास किया। इसके बाद उनसे भी उच्चतम लोकमें जा पहुँचा॥१५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततः महतो लोकान् सूर्यचन्द्रादिलोकान् अजयं प्राप्तोऽस्मि । ऽजि प्राप्तौऽ इति धातुः । ततः सूर्यादिलोकात् परं उपरितनं ध्रुवादिलोकम् ।
 </details>
 </details>
 
@@ -534,6 +644,11 @@ _ययातिने कहा—_ अष्टक! मैं पहले स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There I dwelt for a full thousand years, and then I attained to a very high region the abode of Indra, of extraordinary beauty having a thousand gates, and extending over a hundred yojanas all round. There too, I dwelt a full thousand years and then attained to a higher region still. That is the region of perfect beatitude, where decay never exists, the region, viz., that of the Creator and the Lord of Earth, so difficult of attainment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुरीं पुरुहूतस्य रम्यां  
@@ -545,6 +660,11 @@ _ययातिने कहा—_ अष्टक! मैं पहले स
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वहाँ सौ योजन विस्तृत और एक हजार दरवाजोंसे युक्त इन्द्रकी रमणीय पुरी प्राप्त हुई। उसमें मैंने केवल एक हजार वर्षोंतक निवास किया और उसके बाद उससे भी ऊँचे लोकमें गया॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततः ध्रुवादिलोकात् पुरुहूतस्य पुरीं अमरावतीम् । ततः परं लोकं जनलोकादिलोकम् । ततः ब्रह्मणो लोकात् परं उपरि विद्यमानम् अमुक्तगम्यं सान्तानिकादिलोकम् ।
 </details>
 </details>
 
@@ -588,6 +708,11 @@ _ययातिने कहा—_ अष्टक! मैं पहले स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There also I dwelt for a full thousand years, and then attained to another very high region viz., that of the god of gods (Vishnu) where, too, I had lived in happiness. Indeed, I dwelt in various regions, adored by all the celestials, and possessed of prowess and splendour equal unto those of the celestials themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स देवदेवस्य निवेशने च  
@@ -611,6 +736,11 @@ _ययातिने कहा—_ अष्टक! मैं पहले स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Capable of assuming any form at will, I lived for a million years in the gardens of Nandana sporting with the Apsaras and beholding numberless beautiful trees clad in flowery vesture and sending forth delicious perfume all round.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -636,6 +766,11 @@ _ययातिने कहा—_ अष्टक! मैं पहले स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after many, many years had elapsed, while still residing there in enjoyment of perfect beatitude, the celestial messenger of grim visage, one day, in a loud and deep voice, thrice shouted to me--Ruined! Ruined! Ruined!--O lion among kings, this much do I remember.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्थितं मां देवसुखेषु सक्तं  
@@ -648,6 +783,11 @@ _ययातिने कहा—_ अष्टक! मैं पहले स
 
 वहाँ रहकर मैं देवलोकके सुखोंमें आसक्त हो गया। तदनन्तर बहुत अधिक समय बीत जानेपर एक भयंकर रूपधारी देवदूत आकर मुझसे ऊँची आवाजमें तीन बार बोला—‘गिर जाओ, गिर जाओ, गिर जाओ’॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रिः प्लुतेन इत्यत्र प्लुतेन दीर्घेण ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -659,6 +799,11 @@ _ययातिने कहा—_ अष्टक! मैं पहले स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I was then fallen from Nandana, my religious merits gone! I heard in the skies, O king, the voices of the celestials exclaiming in grief,--Alas! What a misfortune!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +835,11 @@ _ययातिने कहा—_ अष्टक! मैं पहले स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yayati, with his religious merits destroyed, though virtuous and of sacred deeds, is falling!--And as I was falling, I asked them loudly, 'Where, ye celestials, are those wise ones amongst whom I am to fall?' They pointed out to me this sacred sacrificial region belonging to you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो कष्टं क्षीणपुण्यो ययातिः  
@@ -713,6 +863,11 @@ _ययातिने कहा—_ अष्टक! मैं पहले स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the curls of smoke blackening the atmosphere and smelling the perfume of clarified butter poured incessantly upon fire, and guided thereby, I am approaching this region of yours, glad at heart that I come amongst you.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -745,6 +900,11 @@ _ययातिने कहा—_ अष्टक! मैं पहले स
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तैरिति । देशिकम् उपदेष्टारम् । धूम एवापाङ्ग इव सूचको यस्य तं धूमापाङ्गं प्रतीतः हृष्टः ॥२३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+देशिकं यज्ञभूमे इत्यत्र यज्ञभूमेर्देशिकं यज्ञभूमिदेशादुत्पन्नम् । प्रतीतं मां प्रति इतं प्राप्तं, प्रसिद्धं वा ।
 </details>
 </details>
 

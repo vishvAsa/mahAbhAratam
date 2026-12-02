@@ -42,6 +42,11 @@ title = "26 अथ चैनम्"
 
 2.26 Besides, if you consider this self as identical with the body, which is constantly born and constantly dies - which is nothing other than these characteristics of the body mentioned above -, even then it does not become you to feel grief; because, birth and death are inevitable for the body, whose nature is modification.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'If thou wouldst think this (ātmā) as repeatedly taking births and repeatedly dying, even then hast thou, O mighty-armed! no reason to grieve.'
+</details>
 </details>
 
 </div>
@@ -162,6 +167,7 @@ inevitable.
 शोकः सर्वथा नोचित इत्यर्थः प्रथमश्लोकस्य।
 </details>
 
+
 <details><summary>रामरायः - २६</summary>
 
 अथ चेति। अथ च एनं नित्यजातं नित्यं मृतं वा मन्यसे, हे महाबाहो! तथापि त्वमेवं शोचितुं नार्हसीत्यन्वयः। अव्ययानामनेकार्थत्वादाह— अथ चेत्यभ्युपगमार्थ इति। अथ च आत्मनः अनित्यत्वेऽभ्युपगतेऽपीत्यर्थः। यथा लोकप्रसिद्ध्या आत्मानं ‘क्रुद्धो जातः तृप्तो जातः हृष्टो जात इत्यन्तःकरणविक्रियाभेदमनु विक्रियते आत्मा’ इति मन्यसे इत्यन्वयः। यद्वा ‘क्रुद्धो जातस्तृप्तो जातो हृष्टो जात इति लोकप्रसिद्ध्या’ इत्यन्वयः। अन्यत् तुल्यम्। यथा च ‘तत्प्रत्ययविनाशमनु विनश्यत्यात्मा’ इति लोकप्रसिद्ध्या मन्यसे। तथा प्रत्यनेकशरीरोत्पत्तिं जातो जात आत्मेति मन्यसे, तथा नित्यं वा सदाऽपि प्रत्यनेकशरीरमृतिं मृतो मृत आत्मेति मन्यसे इत्यन्वयः। नित्यमपि जायत इति नित्यजातः, नित्यमपि म्रियत इति नित्यं वा मृत इति चार्थः। 
@@ -175,6 +181,24 @@ inevitable.
 आत्मनीति विषयसप्तमी। महाबाहो! इति सम्बुद्धिर्धीरत्वद्योतनार्था। ततश्च नायं शोको धीरस्य तवोचित इति भावः। 
 
 अत्राह रामानुजः— अथ नित्यजातं नित्यमृतं देहमेवैनमात्मानं मनुषे - इति; तदसत् ; मूले देहपदाभावात् ; आस्तिकस्या- र्जुनस्य नास्तिकबौद्धादिवद् देहे आत्मबुद्ध्यभावात्। किन्तु ‘देहातिरिक्त आत्मा अस्त्येव; स तु न जन्मादिविकारहीनः, देहोदय- मनूत्पन्नत्वाद् देहनाशमनु विनष्टत्वादि’त्येवार्जुनस्य मतिः; पुत्रो जातः पुत्रो नष्ट इति लोकव्यवहारात्। मृते पुत्रदेहे दृश्यमानेऽपि पुत्रो नष्ट इति शोचति हि पित्रादिलोकः। तस्मादर्जुनोऽपि न देहमात्मानं मन्यते; किन्तु देहवदात्मानं जन्मनाशयुक्तं मन्यत इति रामानुजभाष्यमसत्॥२६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But even if thou thinkest of Him as ever being born and ever dying, even then, O mighty-armed, thou oughtst not to grieve thus.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अथ चेति । महाबाहो इति साभिप्रायं संबोधनम् । चशब्दो यद्यर्थः । अथवा एनमुक्तमात्मानं नित्यजातं यदा यदा देहोत्पत्तिस्तदातदा देहेन सह जातमुत्पन्नं देहे मृते देहेन सहैनं नित्यं मृतं च मूढलोकवत्त्वं यदि मन्यसे तथापि तस्मिन् पक्षेऽप्येवं ऽनार्हा वयं हन्तुं धार्तराष्ट्रान्स्वबान्धवान्ऽ इत्युक्तरीत्या शोचितुं नार्हसि ।  
+अस्मिन्पक्षेऽपि शोकस्याकर्तव्यत्वे हेतुमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अथ चेति । हे महाबाहो! देहादिसंबन्धास्पृष्टत्वेन नित्यमेनं प्रकृतमात्मानं देहे जाते मृते वा जातं मृतं वा ऽथ च मन्यसे । अथ-चशब्दो यद्यर्थः । पुण्यपापतत्फलयोरात्मगामित्वेन मूढदृष्ट्या जन्ममरणसत्त्वे ऽपि  
+तयोरवश्यंभावित्वेनानिवार्यत्वात् । तथा ऽप्येवं पूर्ववन्नानुशोचितुमर्हसि, न योग्यो भवसीत्यर्थः ।  
+शोकस्याकर्तव्यत्वे हेत्वन्तरमाह—
 </details>
 </details>
 
@@ -203,6 +227,11 @@ inevitable.
 व्याख्यानं निरस्तं भवति। ध्रुवं जन्म मृतस्य च 2।27
 इत्युत्तरवाक्यविरोधात्अव्यक्तादीनि 2।28 इत्यनेनापि विरोधात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Or if thou thinkest of him as ever born or as ever dead, even then, O mighty armed, it is not fit that thou grievest.
+</details>
 </details>
 
 </div>
@@ -218,6 +247,30 @@ inevitable.
 <details><summary>शङ्करनारायणः</summary>
 
 2.26 Atha va etc. On the other hand if you deam 'This' to be the body and to be born constantly,-because its stream does not stop-even then, there is no necessity to lament. Or, if, following the \[Vainasika Buddhists' ;\] doctrine of continuous decay of things, you deem This to be constantly dying, even then where is the need for lamenting ; If you, in the same manner, deem the Self to be constantly born or to be constantly dying on account of Its contacts and separations with bodies, even then it is unwarranted, on every account, on the part of the men of rational thinking, to lament. Otherwise this \[division of\] permanence and impermanence does not stand reasoning. For-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथवैनं नित्यजातं नित्यं वा मन्यसे मृतम् ।  
+तथापि त्वं महाबाहो नैनं शोचितुमर्हसि ॥ २७ ॥
+
+अथवा मदुपदिष्टोपपत्तिक्रमेण  
+यथोक्तमर्थमप्रतिपद्यमानः त्वम् एनम् आत्मानं नित्यजातं  
+नित्यं वा मृतं मन्यसे तथापि
+
+प्. ३३) तेनापि प्रकारेण नैनं विनाशित्वेन शोचितुमर्हसि । इदमत्र  
+तात्पर्यम्- आत्मविषया द्वयी प्रतिपत्तिः संभाव्यते नित्यो वा  
+स्यादनित्यो वा, तृतीयः पक्षो न संभवति । तत्र नित्यत्वप्रतिपत्त्या यदि  
+एनं नित्यजातमेव सदैव उत्पन्नं विनाशरहितं मन्यसे, तथापि अस्य  
+अविनाशित्वात् शोकस्य कोऽवसरः । अथ विनाशित्वप्रतिपत्त्या नित्यमेव  
+मृतं सत्तारहितमेनं मन्यसे, तथापि नित्यविनष्टत्वादस्य  
+शोचनीयत्वाभावः । अन्ये तु एवं व्याचक्षते- यद्येनमात्मानं  
+नित्यं सदैव जन्ममरणाभ्यामनुषक्तमनित्यत्वात् मन्यसे, तथापि  
+एनं शोचितुं न अर्हसि ॥ २७ ॥
+
+एतमेव जन्ममरणप्रवाहाविच्छेदं कैश्चिन्नित्यत्वेन (क० ग०  
+पु० कैश्चिदनित्यत्वेन अवगम्यमानस्यापि आत्मन इति पाठः । ) अवगम्य  
+मानमस्य आत्मनः प्रतिपादयितुमाह
 </details>
 </details>
 
@@ -294,6 +347,16 @@ inevitable.
 नित्यम् constantly; वा or; मन्यसे thinkest; मृतम् dead; तथापि even then;
 त्वम् thou; महाबाहो mightyarmed; न not; एवम् thus; शोचितुम् to grieve;
 अर्हसि (thou) oughtest.Commentary Lord Krishna here; for the sake of argument; takes up the popular supposition. Granting that the Self is again and again born whenever a body comes into being; and again and again dies whenever the body dies; O mightyarmed (O Arjuna of great valour and strength); thou shouldst not grieve thus; because birth is inevitable to want is dead and death is inevitable to what is born. This is the inexorable or unrelenting Law of Nature.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If, however, you think that it (self) is perpetually born and perpetually dies, even then, O mighty-armed one, you ought not to grieve for it.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore knowing it to be such, you ought not to grieve, But even if you think that it is constantly born, and constantly dies, still, O you of mighty arms! you ought not to grieve thus.
 </details>
 </details>
 

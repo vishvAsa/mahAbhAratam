@@ -37,6 +37,11 @@ title_full = "010 कुबेरकी सभाका वर्णन"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said,--'Possessed of great splendour, the assembly house of Vaisravana, O king, is a hundred yojanas in length and seventy yojanas in breadth. It was built, O king, by Vaisravana himself using his ascetic power.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सभा वैश्रवणी राजञ्छतयोजनमायता ।  
@@ -69,6 +74,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessing the splendour of the peaks of Kailasa, that mansion eclipses by its own the brilliance of the Moon himself. Supported by Guhyakas, that mansion seems to be attached to the firmament. Of celestial make, it is rendered extremely handsome with high chambers of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा निर्जिता राजन् स्वयं वैश्रवणेन सा।  
@@ -93,6 +103,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Extremely delightful and rendered fragrant with celestial perfumes, it is variegated with numberless costly jewels. Resembling the peaks of a mass of white clouds, it seems to be floating in the air.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +153,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Painted with colours of celestial gold, it seems to be decked with streaks of lightning.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्या हेममयैरङ्गैर्विद्युद्भिरिव चित्रिता ।
@@ -158,6 +178,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Within that mansion sitteth on an excellent seat bright as the sun and covered with celestial carpets and furnished with a handsome footstool, king Vaisravana of agreeable person, attired in excellent robes and adorned with costly ornaments and ear-rings of great brilliance, surrounded by his thousand wives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +222,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Delicious and cooling breezes murmuring through forests of tall Mandaras, and bearing fragrance of extensive plantations of jasmine, as also of the lotuses on the bosom of the river Alaka and of the Nandana-gardens, always minister to the pleasure of the King of the Yakshas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्दाराणामुदाराणां वनानि परिलोडयन् ।  
@@ -223,6 +253,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There the deities with the Gandharvas surrounded by various tribes of Apsaras, sing in chorus, O king, notes of celestial sweetness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +287,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Misrakesi and Rambha, and Chitrasena, and Suchismita; and Charunetra, and Gritachi and Menaka, and Punjikasthala; and Viswachi Sahajanya, and Pramlocha and Urvasi and Ira, and Varga and Sauraveyi, and Samichi, and Vududa, and Lata--these and a thousand other Apsaras and Gandharvas, all well-skilled in music and dance, attend upon Kuvera, the lord of treasures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +326,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that mansion, always filled with the notes of instrumental and vocal music, as also with the sounds of dance of various tribes of Gandharvas, and Apsaras hath become extremely charming and delicious.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिशं दिव्यवादित्रैर्नृत्यगीतैश्च सा सभा।  
@@ -318,6 +363,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Gandharvas called Kinnaras, and others called Naras, and Manibhadra, and Dhanada, and Swetabhadra and Guhyaka; Kaseraka, Gandakandu, and the mighty Pradyota; Kustumvuru, Pisacha, Gajakarna, and Visalaka, Varaha-Karna, Tamraushtica, Falkaksha, and Falodaka; Hansachuda, Sikhavarta, Vibhishana, Pushpanana, Pingalaka, Sonitoda and Pravalaka; Vrikshavaspa-niketa, and Chiravasas--these O Bharata, and many other Yakshas by hundred and thousands always wait upon Kuvera.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +409,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The goddess Lakshmi always stayeth there, also Kuvera's son Nalakuvera. Myself and many others like myself often repair thither.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +468,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many Brahmana Rishis and celestial Rishis also repair there often.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवान् भूतसङ्घैश्च वृतः शतसहस्रशः ॥ २१ ॥  
@@ -453,6 +513,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many Rakshasas, and many Gandharvas, besides those that have been named, wait upon the worship, in that mansion, the illustrious lord of all treasures. And, O tiger among kings, the illustrious husband of Uma and lord of created things, the three-eyed Mahadeva, the wielder of the trident and the slayer of the Asura called Bhaga-netra, the mighty god of the fierce bow, surrounded by multitudes of spirits in their hundreds and thousands, some of dwarfish stature, some of fierce visage, some hunch-backed, some of blood-red eyes, some of frightful yells, some feeding upon fat and flesh, and some terrible to behold, but all armed with various weapons and endued with the speed of wind, with the goddess (Parvati) ever cheerful and knowing no fatigue, always waiteth here upon their friend Kuvera, the lord of treasures. And hundreds of Gandharva chiefs, with cheerful hearts and attired in their respective robes and Viswavasu, and Haha and Huhu; and Tumvuru and Parvatta, and Sailusha; and Chitrasena skilled in music and also Chitraratha,--these and innumerable Gandharvas worship the lord of treasures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहृष्टाः शतशश्चान्ये बहुशः सपरिच्छदाः।  
@@ -483,6 +548,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Chakradhaman, the chief of the Vidyadharas, with his followers, waiteth in that mansion upon the lord of treasures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +603,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Kinnaras by hundreds and innumerable kings with Bhagadatta as their chief, and Druma, the chief of the Kimpurushas, and Mahendra, the chief of the Rakshasas, and Gandhamadana accompanied by many Yakshas and Gandharvas and many Rakshasas wait upon the lord of treasures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसाधिपतिश्चैव महेन्द्रो गन्धमादनः ।  
@@ -562,6 +637,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The virtuous Vibhishana also worshippeth there his elder brother the lord Kuvera (Croesus). The mountains of Himavat, Paripatra, Vindhya, Kailasa, Mandara, Malaya, Durdura, Mahendra, Gandhamadana, Indrakila, Sunava, and Eastern and the Western hills--these and many other mountains, in their personified forms, with Meru standing before all, wait upon and worship the illustrious lord of treasures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +678,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious Nandiswaras, and Mahakala, and many spirits with arrowy ears and sharp-pointed mouths, Kaksha, Kuthimukha, Danti, and Vijaya of great ascetic merit, and the mighty white bull of Siva roaring deep, all wait in that mansion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नन्दीश्वरश्च भगवान् महाकालस्तथैव च।  
@@ -623,6 +708,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Besides these many other Rakshasas and Pisachas (devils) worship Kuvera in that assembly house. The son of Pulastya (Kuvera) formerly used always to worship in all the modes and sit, with permission obtained, beside the god of gods, Siva, the creator of the three worlds, that supreme Deity surrounded by his attendants. One day the exalted Bhava (Siva) made friendship with Kuvera. From that time, O king, Mahadeva always sitteth on the mansion of his friend, the lord of treasures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -663,6 +753,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those best of all jewels, those princes of all gems in the three worlds, viz., Sankha and Padma, in their personified forms, accompanied by all the jewels of the earth (also in their personified forms) worship Kuvera."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निधिप्रवरमुख्यौ च शङ्खपद्मौ धनेश्वरौ।  
@@ -688,6 +783,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"This delightful assembly house of Kuvera that I have seen, attached to the firmament and capable of moving along it, is such, O king. Listen now to the Sabha I describe unto thee, belonging to Brahma the Grandsire."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

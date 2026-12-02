@@ -29,6 +29,11 @@ title_full = "069 राजा विराट और उत्तरकी व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Uttara said, 'The kine have not been recovered by me, nor have the foe been vanquished by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मया निर्जिता गावो न मया निर्जिताः परे।  
@@ -53,6 +58,11 @@ _उत्तरने कहा—_ पिताजी! मैंने गौ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All that hath been accomplished by the son of a deity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +90,11 @@ _उत्तरने कहा—_ पिताजी! मैंने गौ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Capable of striking like a thunderbolt, that youth of celestial origin, beholding me running away in fear, stopped me and himself mounted on my car. It was by him that the kine have been recovered and the Kauravas vanquished. The deed, O father, is that hero's and not mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन ता निर्जिता गावः कुरवश्च पराजिताः।  
@@ -101,6 +116,13 @@ _उत्तरने कहा—_ पिताजी! मैंने गौ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was he that repulsed with arrows Kripa and Drona and Drona's son of powerful energy, and the Suta's son and Bhishma. That mighty hero then spoke unto the affrighted prince Duryodhana who was running away like the leader of a head of elephants, these words, 'O prince of the Kuru race, I do not see that thou art safe by any means even at Hastinapura. Protect thy life by putting forth thy might. Thou shalt not escape me by flight. Therefore, make up thy mind for fight. If victorious, the sovereignty of the earth will be thine, or if slain, heaven itself will be thine.'
+
+'Thus addressed, king Duryodhana--that tiger among men surrounded by his counsellors,--sighing on his car like a snake turned back, showered arrows endued with the speed and force of thunderbolts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +179,11 @@ _उत्तरने कहा—_ पिताजी! मैंने गौ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding all this, venerable sire, my thighs began to quake. Then that celestial youth pierced with arrows the Kuru army consisting of leonine warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मोक्ष्यसे पलायंस्त्वं राजन् युद्धे मनः कुरु।  
@@ -203,6 +230,11 @@ _उत्तरने कहा—_ पिताजी! मैंने गौ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having pierced and afflicted that crowd of cars, that youth, stout as the lion, laughed at them and robbed them of their clothes and attires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा रोमहर्षोऽभूदूरुकम्पश्च मारिष।  
@@ -229,6 +261,13 @@ _उत्तरने कहा—_ पिताजी! मैंने गौ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the six great car-warriors of the Kurus were vanquished by that hero alone, even like herds of animals ranging in the forest by a single tiger in rage.'
+
+"Virata said, 'Where is that mighty-armed and famous youth of celestial origin, that hero who recovered in battle my wealth that had been seized by the Kurus?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +305,11 @@ _उत्तरने कहा—_ पिताजी! मैंने गौ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am anxious to behold and worship that mighty warrior of celestial origin who hath saved thee and my kine also.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +420,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Uttara replied, 'The mighty son of a deity disappeared there and then. I think, however, that he will show himself either tomorrow or the day after.'
+
+"Vaisampayana continued, 'Virata, that owner of a large army, remained ignorant of the son of Pandu who was thus described unto him by Uttara, and who was living in the palace in disguise. And permitted by the high-souled Virata, Partha presented with his own hands the garments he had brought, unto Virata's daughter. And the beautiful Uttara, obtaining those new and costly clothes of diverse kinds, became highly glad, along with the son of the Matsya king.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

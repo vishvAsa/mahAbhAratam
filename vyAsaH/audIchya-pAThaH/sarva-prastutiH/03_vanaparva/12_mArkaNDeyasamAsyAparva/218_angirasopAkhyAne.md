@@ -29,6 +29,11 @@ title_full = "218 अंगिराकी संततिका वर्णन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Markandeya continued, 'O ornament of Kuru's race, he (Angiras) who was the third son of Brahma had a wife of the name of Subha. Do thou hear of the children he had by her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मणो यस्तृतीयस्तु पुत्रः कुरुकुलोद्वह।  
@@ -53,6 +58,11 @@ _मार्कण्डेयजी कहते हैं—_ कुरुक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His son Vrihaspati, O king, was very famous, large-hearted and of great bodily vigour. His genius and learning were profound, and he had a great reputation as a counsellor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +95,11 @@ _मार्कण्डेयजी कहते हैं—_ कुरुक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhanumati was his first-born daughter. She was the most beautiful of all his children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजासु तासु सर्वासु रूपेणाप्रतिमाभवत्।  
@@ -109,6 +124,11 @@ _मार्कण्डेयजी कहते हैं—_ कुरुक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Angiras's second daughter was called Raga. She was so named because she was the object of all creature's love.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +155,11 @@ _मार्कण्डेयजी कहते हैं—_ कुरुक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Siniwali was the third daughter of Angiras. Her body was of such slender make that she was visible at one time and invisible at another; and for this reason she was likened to Rudra's daughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां कपर्दिसुतामाहुर्दृश्यादृश्येति देहिनः ।  
@@ -150,6 +175,11 @@ _मार्कण्डेयजी कहते हैं—_ कुरुक
 
 कपर्दिनो रुद्रस्य सुतामिव सुतां चन्द्रकलां ललाटे धृतत्वात् दृश्यादृश्यरूपाम् । तत्र हेतुः तनुत्वादिति । तेन सूक्ष्मचन्द्रयुक्तत्वं लक्ष्यते । चतुर्दशीयुक्ताऽमावास्या सिनीवाली । 'या पूर्वाऽमावास्या सा निनीवाली योत्तरा सा कुहूः' इति श्रुतेः ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यां कपर्दिसुताम् इत्यत्र कपर्दीनाम्नी अङ्गिरसः पत्नी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -159,6 +189,11 @@ _मार्कण्डेयजी कहते हैं—_ कुरुक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Archismati was his fourth daughter, she was so named from her great refulgence. And his fifth daughter was called Havishmati, so named from her accepting havis or oblations.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +226,11 @@ _मार्कण्डेयजी कहते हैं—_ कुरुक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sixth daughter of Angiras was called Mahismati the pious.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महामखेष्वाङ्गिरसी दीप्तिमत्सु महामते ।  
@@ -215,6 +255,13 @@ _मार्कण्डेयजी कहते हैं—_ कुरुक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O keen-witted being, the seventh daughter of Angiras is known by the name of Mahamati, who is always present at sacrifices of great splendour, and that worshipful daughter of Angiras, whom they call unrivalled and without portion, and about whom people utter the words kuhu kuhu wonder, is known by the name of Kuhu.' [^g3_3_217_1_n1]
+
+[^g3_3_217_1_n1]: Raga means love.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

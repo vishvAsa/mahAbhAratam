@@ -59,6 +59,13 @@ _कर्ण बोला—_ देवि! मैं राधा तथा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Karna said, 'I am Karna, son of Radha and Adhiratha. For what, O lady, hast thou come here? Tell me what I am to do for thee?'
+
+"Kunti said, 'Thou art Kunti's son, and not Radha's. Nor is Adhiratha thy father. Thou, O Karna, art not born in the Suta order. Believe what I say. Thou wert brought forth by me while a maiden. I held thee first in my womb.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौन्तेयस्त्वं न राधेयो न तवाधिरथः पिता।  
@@ -79,6 +86,11 @@ _कुन्तीने कहा—_ कर्ण! तुम राधाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son, thou wert born in the palace of Kuntiraja.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कानीनस्त्वं मया जातः पूर्वजः कुक्षिणा धृतः।  
@@ -98,6 +110,11 @@ _कुन्तीने कहा—_ कर्ण! तुम राधाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Karna, that divine Surya who blazeth forth in light and maketh everything visible, O foremost of all wielders of weapons, begat thee upon me. O irresistible one, thou, O son, wert brought forth by me in my father's abode, decked with (natural) ear-rings and accoutred in a (natural) coat of mail, and blazing forth in beauty. That thou, without knowing thy brothers, shouldst, therefore, from ignorance, wait upon Dhritarashtra's son, is not proper.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +156,11 @@ _कुन्तीने कहा—_ कर्ण! तुम राधाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is improper in thee especially, O son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं भ्रातॄनसम्बुद्ध्य मोहाद् यदुपसेवसे।  
@@ -158,6 +180,11 @@ _कुन्तीने कहा—_ कर्ण! तुम राधाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gratification of one's father and one's mother, who is the sole displayer of affection (for her child), hath, O son, in the matter of ascertaining the duties of men, been declared to be the highest of all duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +211,11 @@ _कुन्तीने कहा—_ कर्ण! तुम राधाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Acquired formerly by Arjuna, the prosperity of Yudhishthira hath, from avarice, been wrested by wicked persons. Snatching it back from Dhritarashtra's sons, do thou enjoy that prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेनार्जितां पूर्वं हृतां लोभादसाधुभिः।  
@@ -203,6 +235,11 @@ _कुन्तीने कहा—_ कर्ण! तुम राधाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the Kurus behold today the union of Karna and Arjuna. Beholding thee and thy brother united together in bonds of brotherly love, let those wicked persons bow down unto ye.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +265,11 @@ _कुन्तीने कहा—_ कर्ण! तुम राधाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let Karna and Arjuna be named in the same breath as Rama and Janardana. If you two are united together, what cannot be accomplished in the world?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +302,11 @@ _कुन्तीने कहा—_ कर्ण! तुम राधाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Karna, surrounded by thy brothers, thou wilt, without doubt, blaze forth like Brahma Himself, surrounded by the gods on the platform of a great sacrifice. Endued with every virtue, thou art the first of all my relations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्ण शोभिष्यसे नूनं पञ्चभिर्भ्रातृभिर्वृतः।  
@@ -279,6 +326,11 @@ _कुन्तीने कहा—_ कर्ण! तुम राधाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let not the epithet Suta's son attach to thee. Thou art a Partha, endued with great energy.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

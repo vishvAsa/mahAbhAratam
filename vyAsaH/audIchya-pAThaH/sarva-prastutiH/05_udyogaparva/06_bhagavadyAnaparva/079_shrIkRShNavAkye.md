@@ -211,6 +211,11 @@ _श्रीभगवान् बोले—_ महाबाहु पाण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Moreover, his sinful inclinations are fed by his counsellors Sakuni and Karna and his brother Dussasana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथापि बुद्धिं पापिष्ठां वर्धयन्त्यस्य मन्त्रिणः ॥ ७ ॥  
@@ -236,6 +241,11 @@ _श्रीभगवान् बोले—_ महाबाहु पाण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 8–9)</summary>
+
+Suyodhana will never make peace by giving up the kingdom, without, O Partha, undergoing at our hands a wholesale destruction with his kinsmen. King Yudhishthira the just doth not wish to give up the kingdom submissively. The wicked-minded Duryodhana also will not at our solicitation surrender the kingdom. I, therefore, think that it is scarcely proper to deliver Yudhishthira's message to him. The sinful Duryodhana of Kuru's race will not, O Bharata, accomplish the objects spoken of by Yudhishthira. If he refuses compliance, he will deserve death at the hands of all. Indeed, he deserves death at my hands, as also, O Bharata, of every one since in your childhood he always persecuted you all, and since that wicked and sinful wretch robbed you of your kingdom and could not bear the sight of Yudhishthira's prosperity. Many a time, O Partha, he strove to withdraw me from thee, but I never reckoned those wicked attempts of his. Thou knowest, O thou of mighty arms, what the cherished intentions of Duryodhana are, and thou knowest also that I seek the welfare of king Yudhishthira the just. Knowing, therefore, Duryodhana's heart and what my most cherished wishes are, why then dost thou, O Arjuna, entertain such apprehensions in respect of myself like one unacquainted with everything? That grave act also which was ordained in heaven is known to thee, How then, O Partha, can peace be concluded with the foe? What, however, O Pandavas, is capable of being done by either speech or act, will all be done by me. Do not, however, O Partha, expect peace to be possible with the foe. About a year ago, on the occasion of attacking Virata's kine, did not Bhishma, on their way back, solicit Duryodhana about this very peace so beneficial to all?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +311,11 @@ _श्रीभगवान् बोले—_ महाबाहु पाण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 10–19)</summary>
+
+Believe me, they have been defeated even then when their defeat was resolved by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +507,11 @@ _श्रीभगवान् बोले—_ महाबाहु पाण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 20–21)</summary>
+
+Indeed, Suyodhana doth not consent to part with the smallest portion of the kingdom for even the shortest period of time. As regards myself, I am ever obedient to the commands of Yudhishthira, and, therefore, the sinful acts of that wicked wretch must have again to be revolved in my mind!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

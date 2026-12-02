@@ -52,6 +52,13 @@ title = "35 श्रेयान्स्वधर्मो विगुणः"
 
 3.35 Therefore Karma Yoga is better than Jnana Yoga. For, it forms one's own duty, since it is natural to one and easy to perform, and though defective, is free from liability to interruption and fall. Jnana Yoga, on the other hand, though performed well for some time, constitutes the duty of another, as it is difficult to practise for one conjoined with Prakrti. It is therefore liable to interruption. For a person who lives practising Karma Yoga - which is his duty because he is alified for it - even death without success in one birth does not matter. For, in the next birth with the help of the experience already gained in the previous birth, it will be possible for him to perform Karma Yoga without any impediments. Jnana Yoga is fraught with fear because of the possibility of errors for anyone who is conjoined to Prakrti. It is another's duty, on account of it being not easily adoptable by him.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Though wanting in merit, better is one's own Dharmafootnote{Prescribed duty. The ways of virtue.} than another's Dharmafootnote{Prescribed duty. The ways of virtue.} well performed. In one's own Dharma, death is noble; others' Dharmafootnote{Prescribed duty. The ways of virtue.} is danger-fraught.'footnote{Cp. XVIII-45 to 48; Vish: Pur. III-7-20; Bhāg. XI-21-2.}
+
+46½. 'Better one's own Dharma, (though) void of merit, than doing another's Dharma even though it be done excellently well.'
+</details>
 </details>
 
 </div>
@@ -155,6 +162,7 @@ etc.
 दुर्मार्गवाहकाः इति।
 </details>
 
+
 <details><summary>रामरायः - ३५</summary>
 
 श्रेयानिति। ‘प्रशस्यस्य श्रः’ इति श्रादेश ईयसुनि प्रत्यय इत्यभिप्रायादाह— प्रशस्यतर इति। स्वः स्वीयः स्ववर्णाश्रमविहित इत्यर्थः। न साक्षात्[^१_१८९] स्वधर्मस्य परधर्माच्छ्रेयस्त्वं वक्तुं शक्यम् , ब्राह्मणधर्मस्य संन्यासस्य शूद्रधर्मात् सेवादिरूपादश्रेयस्करत्वसिद्धेः; किं त्वनुष्ठानद्वारैवेत्यभिप्रायादाह— अनुष्ठीयमान इति। अनुष्ठीयमानः स्वधर्मः स्वनुष्ठितात् परधर्माच्छ्रेयानित्यर्थः। सद्गुणस्यापि परधर्मस्यानुष्ठानाद् विगुणस्यापि स्वधर्मस्यानुष्ठानं श्रेय इति परमार्थः। सुष्ठु अनुष्ठितः स्वनुष्ठितः। सुशब्दार्थमेवाह— साद्गुण्येनेति। सद्गुणत्वात् परधर्मः सुष्ठु स्वेन सम्पादित इत्यर्थः। स्वधर्मस्य निधनाधिकरणत्वाभावादाह— स्थितस्येति। किमपेक्षयाऽस्य श्रेयस्त्वम्? अत आह— परधर्मे स्थितस्य जीवितादिति। यः परधर्ममवलम्ब्य जीवति, तस्मात् स्वधर्माचरणेन मृत एव गरीयानित्यर्थः। तत्र हेतुं स्वयमेवाक्षिपति— कस्मादिति। एतेन क्षत्रियस्य तव सगुणस्यापि परधर्मस्य भिक्षान्नभोजनस्य स्वीकारेण जीवनादपि स्वधर्मे युद्धे प्रवृत्त्या पाक्षिकं मरणमपि श्रेय एव। किं पुनर्विजय इत्यर्जुनं प्रति कृष्णोपदेशः सूचितः॥३५॥
@@ -162,6 +170,25 @@ etc.
 [^१_१८९]: साक्षादिति। अनुष्ठानमद्वारीकृत्येत्यर्थः। संन्यासस्येत्यनन्तरम् अननुष्ठीयमानस्येति शेषः। तथा च तस्य शूद्रधर्मात् श्रेयस्करत्वासिद्धिः इति भावः। ‘श्रेयस्त्वासिद्धेः’ इति पाठः संभाव्यते, प्रक्रमानुसारात्। 
 
 [[१८९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Better one's own duty, though devoid of merit, than the duty of another well discharged. Better is death in one's own duty; the duty of another is productive of danger.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+श्रेयानिति । वर्णाश्रमिणामयं परमोपदेशः क्रियते भगवता शृण्वन्तु मुमुक्षवः स्वनुष्ठितात् यथाशास्त्रं सु सम्यङ्गियमेनानुष्ठितादाचरितात्परधर्माद्विगुणोऽपि व्यङ्गोऽप्यसम्यगनुष्ठितोऽपि स्वधर्मः कर्तव्यत्वेन स्वस्य यः शास्त्रेण विहितः स एव स्वधर्मः पुरुषस्य श्रेयान् श्रेष्ठतरः विद्युक्तत्वात् । यथा कर्मणः परधर्मत्वाद्यतेः ज्ञानजपस्तोत्रादिकर्मापेक्षया ज्ञानसाधनश्रवणाद्येकप्रयोजनः सर्वकर्मसंन्यास एव श्रेष्ठो धर्मस्तथा कर्मसंन्यासस्य परधर्मत्वाद्वृहिणोऽपि सर्वकर्मसंन्यासापेक्षया ज्ञानसाधनसत्त्वशुद्ध्येकप्रयोजनः कर्मयोग एव श्रेष्ठो धर्मः । एवमेवेतरेषां वर्णाश्रमिणां च परधर्मापेक्षया स्वधर्म एव श्रेयस्कर इत्यर्थः । किंच सुतरां परधर्मे परित्यज्य स्वल्पे व्यङ्गेऽपि वा स्वधर्मे नियमेन वर्तमानस्य निधनं मरणं श्रेयः श्रेयसे स्वर्गायाऽपवर्गाय वा भवति न क्वचिदप्यश्रेयसे नरकाय । स्वधर्मं संपरित्यज्य वांगगोचरेऽपि परमधर्मे वर्तमानस्य निधनं क्वचिच्छ्रेयसे न भवति, किंतु परधर्मो भयावहः नियमेन सम्यगनुष्ठितोऽपि  
+परधर्मो भयं यमदूतेभ्यो नरकं चावहति संपादयतीति भयावहः । नरकगर्भवासादिदुःखप्रवाहहेतुरेव भवतीत्यर्थः ।  
+ऽयद्यपि ध्यायतो विषयान्ऽ इति, ऽइन्द्रियस्येन्द्रियस्यऽ इति च पुरुषस्य जननमरणायनर्थपरम्परागमनकारणं निरूपितं तथापि विशेषतस्तत्स्वरूपं तदधिष्ठानं तज्जयोपायं च विज्ञातुकामोऽर्जुनः स्वयं विस्मृतवत्तदेव पृच्छति । संसारकारणे विज्ञाते पण्डितैस्तदुपायेन परिहर्तुं शक्यत इत्यर्जुन उवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+श्रेयानिति । स्वस्य क्षत्रियस्य धर्मः स्वधर्मः युद्धादिः स्वधर्मो विगुणो ऽङ्गविकलो ऽपि श्रेयान् प्रशस्यतरः, कस्मात् ? साङ्गोपाङ्गतया स्वनु-  
+ष्ठितात् परिव्राडादिधर्मादहिंसारूपात् । परधर्मापेक्षया स्वधर्मस्य दुष्टत्वेन तन्नानुष्ठेयमिति तत्राह - श्रेय इति । स्वधर्मे प्रवृत्तस्य निधनमपि श्रेयः स्वर्गादिप्रापकत्वात् । परधर्मानुष्ठातुः को दोष इति तत्राह - भयेति । परेषां धर्मः परधर्मः रौरवादिनरकहेतुत्वेन भयमावहतीति भयावहः स्यात् निषिद्धत्वेन शिष्टगर्हितत्वात् । स्वधर्मो विगुणो ऽपि श्रेयानित्यर्थः ।  
+इन्द्रियार्थध्यानगोचरौ रागद्वेषौ श्रेयोमार्गपरिपन्थिनाविति भगवतोक्तमवधार्य तन्मूलं ज्ञातुमिच्छन्नर्जुन उवाच—
 </details>
 </details>
 
@@ -183,6 +210,11 @@ etc.
 स्मारितं द्वितीयमाक्षेपमाशङ्क्य परिहरतीत्यर्थः। यद्यपि कर्म कर्तव्यं
 तथापि उग्रमवर्जनीयरागद्वेषं न कुर्यामिति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+More meritorious is one's own duty, be it defective, than the duty of another that is well discharged; better to die doing one's own duty; the duty of another brings fear.
+</details>
 </details>
 
 </div>
@@ -198,6 +230,29 @@ etc.
 <details><summary>शङ्करनारायणः</summary>
 
 3.34-35 Indriyasya etc., Sreyan etc. A person living the worldly life does entertain likes or dislikes towards every sense-object. For, due to his total ignorance he imagines that actions are performed only by his Self. Thus there is this difference between a man of knowledge and a man of worldly life, eventhough they perform alike their \[respective\] worldly activities such as eating etc. The established view of ours \[in this regard\] is this : For a person, who, freed from attachment in every way, Performs his own duty, there is hardly any bond of merit or demerit. Indeed one's own duty never disappears from one's heart and it is certainly rooted there deeply as a natural taste. Not a single creature is born without that. Hence it should not be given up.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् ।  
+स्वधर्मे निधनं श्रेयः परधर्मोदयादपि ॥ ३५ ॥
+
+यो यस्य वर्णाश्रमनैयत्येन शास्त्रविहितो धर्मः सदाचारः  
+स्वत्वेन व्यवस्थितः, स कुतश्चित् कारणात् मुख्येन कल्पेन  
+अनुष्ठीयमानत्वात् विगुणः अपि स्वैर्गुणैर्विरहितोऽपि सन् स्वनुष्ठितात्  
+सुष्ठु सम्पूर्णसंविधानतया अनुष्ठितादाचरितात् परधर्मात्  
+विजातीयसमाचारात् श्रेयान् प्रशस्यतरः  
+शास्त्रविहितातिक्रमविहिताननुष्ठानजप्रत्यवायदोषस्य अभावात् । यत  
+एवं स्वधर्मेऽनुष्ठीयमाने पारलौकिकशुभफलाप्तिः, अतस्तस्मिन्  
+स्वधर्मे सति निधनं मरणमपि यत्, तत् श्रेयः प्रशस्यतरं तत् स्यात्  
+परसम्बन्धिनो धर्मात् स्वनुष्ठितात् सतः य उदयो  
+राज्यलाभादिस्तस्मादपि तस्य लोकान्तरे विरुद्धफलहेतुत्वात् ॥ ३५ ॥
+
+प्. ८५) एवमात्मज्ञाननिष्ठतया  
+शास्त्रचोदितस्वकर्मानुष्ठानमपवर्गलक्षणसिद्धिहेतुरिति  
+भगवत्प्रतिपादितसकलप्रकरणसिद्धान्तं श्रुत्वा  
+प्रतिपादितस्वरूपस्य आत्मनः पारतन्त्र्यमेवंविधमनुपपन्नं  
+मन्यमानोऽर्जुन उवाच
 </details>
 </details>
 
@@ -282,6 +337,16 @@ etc.
 3.35 श्रेयान् better; स्वधर्मः ones own duty; विगुणः devoid of merit;
 परधर्मात् than the duty of another; स्वनुष्ठितात् than well discharged;
 स्वधर्मे in ones own duty; निधनम् death; श्रेयः better; परधर्मः anothers duty; भयावहः fraught with fear.Commentary It is indeed better for man to die discharging his own duty though destitute of merit than for him to live doing the duty of another though performed in a perfect manner. For the duty of another has its pitfalls. The duty of a Kshatriya is to fight in a righteous battle. Arjuna must fight. This is his duty. Even if he dies in the discharge of his own duty; it is better for him. He will go to heaven. He should not do the duty of another man. This will bring him peril. He should not stop from fighting and enter the path of renunciation. (Cf.XVIII.47).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Better is one's own duty, though defective, than another's duty well performed. Death in one's own duty is better; the duty of another is fraught with fear.
+</details>
+
+<details><summary>Telang</summary>
+
+One's own duty, though defective, is better than another's duty well performed. Death in (performing) one's own duty is preferable; the (performance of the) duty of others is dangerous.
 </details>
 </details>
 

@@ -33,6 +33,13 @@ title_full = "113 राजा पाण्डुका पत्नियों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'Pandu, then, at the command of Dhritarashtra, offered the wealth he had acquired by the prowess of his arms to Bhishma, their grand-mother Satyavati and their mothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्राभ्यनुज्ञातः स्वबाहुविजितं धनम् ।  
@@ -58,6 +65,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he sent portion of his wealth to Vidura also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुराय च वै पाण्डुः प्रेषयामास तद् धनम्।  
@@ -79,6 +91,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the virtuous Pandu gratified his other relatives also with similar presents. Then Satyavati and Bhishma and the Kosala princes were all gratified with the presents Pandu made out of the acquisitions of his prowess. And Ambalika in particular, upon embracing her son of incomparable prowess, became as glad as the queen of heaven upon embracing Jayanta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +127,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with the wealth acquired by that hero Dhritarashtra performed five great sacrifices that were equal unto a hundred great horse-sacrifices, at all of which the offerings to Brahmanas were by hundreds and thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य वीरस्य विक्रान्तैः सहस्रशतदक्षिणैः।  
@@ -137,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"A little while after, O bull of Bharata's race, Pandu who had achieved a victory over sloth and lethargy, accompanied by his two wives, Kunti and Madri, retired into the woods. Leaving his excellent palace with its luxurious beds, he became a permanent inhabitant of the woods, devoting the whole of his time to the chase of the deer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रयुक्तस्तु कुन्त्या च माद्र्या च भरतर्षभ।  
@@ -158,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And fixing his abode in a delightful and hilly region overgrown with huge sala trees, on the southern slope of the Himavat mountains, he roamed about in perfect freedom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +232,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The handsome Pandu with his two wives wandered in those woods like Airavata accompanied by two she-elephants. And the dwellers in those woods, beholding the heroic Bharata prince in the company of his wives, armed with sword, arrows, and bow, clad with his beautiful armour, and skilled in all excellent weapons, regarded him as the very god wandering amongst them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भारतं सह भार्याभ्यां खड्‌गबाणधनुर्धरम्।  
@@ -228,6 +265,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And at the command of Dhritarashtra, people were busy in supplying Pandu in his retirement with every object of pleasure and enjoyment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य कामांश्च भोगांश्च नरा नित्यमतन्द्रिताः।  
@@ -253,6 +295,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Meanwhile the son of the ocean-going Ganga heard that king Devaka had a daughter endued with youth and beauty and begotten upon a Sudra wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +327,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bringing her from her father's abode, Bhishma married her to Vidura of great wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु वरयित्वा तामानीय भरतर्षभः।  
@@ -299,6 +351,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vidura begot upon her many children like unto himself in accomplishments.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

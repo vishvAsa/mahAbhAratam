@@ -29,6 +29,11 @@ title_full = "006 नारदजीकी आज्ञासे मरुत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'The ancient legend of Vrihaspati and the wise Marutta is cited in this connection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -54,6 +59,11 @@ _व्यासजी कहते हैं—_ राजन्! इस प्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On hearing of the compact made by Angira's son Vrihaspati with the lord of the gods (Indra), king Marutta made the necessary preparations for a great sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवराजस्य समयं कृतमाङ्गिरसेन ह।  
@@ -73,6 +83,13 @@ _व्यासजी कहते हैं—_ राजन्! इस प्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The eloquent grandson of Karandhama, (Marutta) having conceived the idea of a sacrifice in his mind, went to Vrihaspati and addressed him thus, 'O worshipful ascetic, I have intended to perform the sacrifice which thou didst propose to me once on a previous occasion and in accordance with thy instructions, and I now desire to appoint thee as officiating priest in this sacrifice, the materials whereof have also been collected by me.--O excellent one, thou art our family priest, therefore do thou take those sacrificial things and perform the sacrifice thyself.'
+
+Vrihaspati said, 'O lord of the earth, I do not desire to perform thy sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +165,11 @@ _बृहस्पतिजीने कहा—_ राजन्! अब म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have been appointed as priest by the Lord of the gods (Indra) and I have promised to him to act as such.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पित्र्यमस्मि तव क्षेत्रं बहु मन्ये च ते भृशम्।  
@@ -172,6 +194,13 @@ _मरुत्त बोले—_ विप्रवर! मैं आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Marutta said, 'Thou art our hereditary family priest, and for this reason I entertain great regard for thee, and I have acquired the right of being assisted at sacrifices by thee, and therefore it is meet that thou shouldst officiate as priest at my sacrifice.'
+
+Vrihaspati said, 'Having, O Marutta, acted as priest to the Immortals, how can I act as such to mortal men, and whether thou dost depart hence or stay, I tell thee, I have ceased to act as priest to any but the Immortals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +229,11 @@ _बृहस्पतिजीने कहा—_ मरुत्त! अम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, I am unable to act as thy priest now.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वां याजयितास्म्यद्य वृणु यं त्वमिहेच्छसि।  
@@ -224,6 +258,13 @@ _बृहस्पतिजीने कहा—_ मरुत्त! अम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And according to thy own desire, thou canst appoint any one as thy priest who will perform thy sacrifice.'
+
+Vyasa said, 'Thus told, king Marutta became confused with shame, and while returning home with his mind oppressed by anxiety, he met Narada on his way. And that monarch on seeing the divine Rishi Narada stood before him with due salutation, with his hands clasped together. Then Narada addressing him thus said,--O royal sage, thou seemest to be not well-pleased in thy mind; is all well with thee?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +306,11 @@ _व्यासजी कहते हैं—_ राजन्! बृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Where hast thou been, O sinless one, and whence the cause of this thy mental disquietude?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजर्षे नातिहृष्टोऽसि कच्चित् क्षेमं तवानघ।  
@@ -291,6 +337,11 @@ _व्यासजी कहते हैं—_ राजन्! बृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, if there be no objection to thy telling it to me, do thou, O best of kings, disclose (the cause of thy anxiety) to me, so that, O prince, I may allay the disquietude of thy mind with all my efforts.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोतव्यं चेन्मया राजन् ब्रूहि मे पार्थिवर्षभ।  
@@ -310,6 +361,11 @@ _व्यासजी कहते हैं—_ राजन्! बृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, 'Thus addressed by the great Rishi Narada, king Marutta informed him of the rebuff he had received from his religious preceptor.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +398,11 @@ _व्यासजी कहते हैं—_ राजन्! बृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Marutta said, 'Seeking for a priest to officiate at my sacrifice, I went to that priest of the Immortals, Vrihaspati, the son of Angira, but he did not choose to accept my offer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतोऽस्म्यङ्गिरसः पुत्रं देवाचार्यं बृहस्पतिम्।  
@@ -369,6 +430,11 @@ _मरुत्तने कहा—_ नारदजी! मैं अंग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having met with this rebuff from him, I have no desire to live any longer now, for by his abandoning me thus, I have, O Narada, become contaminated with sin.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्याख्यातश्च तेनाहं जीवितुं नाद्य कामये।  
@@ -393,6 +459,13 @@ _मरुत्तने कहा—_ नारदजी! मैं अंग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vyasa said, 'Thus told by that king, Narada, O mighty prince, made this reply to him with words which seemed to revive that son of Avikshit.'
+
+Narada said, 'The virtuous son of Angira, Samvarta by name is wandering over all the quarters of the earth in a naked state to the wonder of all creatures; do thou, O prince, go to him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +493,11 @@ _व्यासजी कहते हैं—_ महाराज! राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If Vrihaspati does not desire to officiate at thy sacrifice, the powerful Samvarta, if pleased with thee, will perform thy sacrifice.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +527,13 @@ _नारदजी बोले—_ राजन्! अंगिराके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Marutta said, 'I feel as if instilled with new life, by these thy words, O Narada, but O the best of speakers, do thou tell me where I can find Samvarta, and how I can remain by his side, and how I am to act so that he may not abandon me, for I do not desire to live if I meet with a rebuff from him also.'
+
+Narada said, 'Desirous of seeing Maheswara, O prince, he wanders about at his pleasure in the city of Varanasi, in the garb of a mad man. And having reached the gate of that city, thou must place a dead body somewhere near it, and the man who shall turn away on seeing the corpse, do thou, O prince, know that man to be Samvarta, and knowing him, do thou follow his footsteps wheresoever that powerful man chooses to go and finding him (at length) in a lonely place thou must seek his protection with thy hands clasped together in supplication to him. And if he enquires of thee as to the person who has given thee the information about his own self, do thou tell him that Narada has informed thee about Samvarta. And if he should ask thee to follow me, thou must tell him without any hesitation, that I have entered into the fire.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +710,11 @@ _व्यासजी कहते हैं—_ राजन्! यह सु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vyasa said, 'Having signified his assent to the proposal of Narada, that royal sage after duly worshipping him, and taking his permission, repaired to the city of Varanasi, and having reached there, that famous prince did as he had been told, and remembering the words of Narada, he placed a corpse at the gate of the city.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गत्वा यथोक्तं स पुर्या द्वारे महायशाः।  
@@ -645,6 +735,11 @@ _व्यासजी कहते हैं—_ राजन्! यह सु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And by coincidence, that Brahmana also entered the gate of the city at the same time. Then on beholding the corpse, he suddenly turned away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यौगपद्येन विप्रश्च पुरीद्वारमथाविशत् ।  
@@ -664,6 +759,11 @@ _व्यासजी कहते हैं—_ राजन्! यह सु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on seeing him turn back, that prince, the son of Avikshit followed his footsteps with his hands clasped together, and with the object of receiving instruction from him. And then finding him in a lonely place, Samvarta covered the king with mud and ashes and phlegm and spittle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +836,11 @@ _व्यासजी कहते हैं—_ राजन्! यह सु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And though thus worried and oppressed by Samvarta, the king followed that sage with his hands clasped together in supplication and trying to appease him. At length overcome with fatigue, and reaching the cool shade of a sacred fig tree with many branches, Samvarta desisted from his course and sat himself to rest.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

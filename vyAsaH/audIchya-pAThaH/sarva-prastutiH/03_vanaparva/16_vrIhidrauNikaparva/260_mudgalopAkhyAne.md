@@ -29,6 +29,11 @@ title_full = "260 दुर्वासाद्वारा महर्षि 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said, "Why did that high-souled one give away a drona of corn? And, O eminently pious one, to whom and in what prescribed way did he give it? Do thou tell me this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रीहिद्रोणः परित्यक्तः कथं तेन महात्मना।  
@@ -50,6 +55,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Surely, I consider the life of that virtuous person as having borne fruit with whose practices the possessor himself of the six attributes, witnessing everything, was well pleased."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -81,6 +91,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'There lived, O king, in Kurukshetra a virtuous man (sage), Mudgala by name. And he was truthful, and free from malice, and of subdued senses. And he used to lead the Sila and Unchha modes of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिलोञ्छवृत्तिर्धर्मात्मा मुद्‌गलः संयतेन्द्रियः ।  
@@ -110,6 +125,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And although living like a pigeon, yet that one of mighty austerities entertained his guests, celebrated the sacrifice called Istikrita, and performed other rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिथिव्रती क्रियावांश्च कापोतीं वृत्तिमास्थितः।  
@@ -126,6 +146,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कापोतीं वृत्तिमल्पसङ्ग्रहरूपाम् । इष्टीकृतमिष्टिभिरेव निर्वर्त्यं न तु पश्वादिना । सत्रं यज्ञम् ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कापोतीं वृत्तिमाश्रित इत्यत्र यथा कपोतः शिलायाः कणं कणमार्जयति, तद्वच्छिलोञ्छवृत्त्या अल्पल्पसङ्ग्रहरूपा वृत्तिः कापोतीत्युच्यते, ताम् ।
 </details>
 </details>
 
@@ -156,6 +181,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that sage together with his son and wife, ate for a fortnight, and during the other fortnight led the life of a pigeon, collecting a drona of corn.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +232,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And celebrating the Darsa and Paurnamasya sacrifices, that one devoid of guile, used to pass his days by taking the food that remained after the deities and the guests had eaten. And on auspicious lunar days, that lord of the three worlds, Indra himself, accompanied by the celestials used, O mighty monarch, to partake of the food offered at his sacrifice. And that one, having adopted the life of a Muni, with a cheerful heart entertained his guests also with food on such days. And as that high-souled one distributed his food with alacrity, the remainder of the drona of corn increased as soon as a guest appeared.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रीहिद्रोणस्य तद्ध्यस्य ददतोऽन्नं महात्मनः।  
@@ -233,6 +268,13 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And by virtue of the pure spirit in which the sage gave a way, that food of his increased so much that hundreds upon hundreds of learned Brahmanas were fed with it. [^g3_3_258_2_n1]
+
+[^g3_3_258_2_n1]: Picking up for support (1) ears of corn and (2) individual grains, left on the field by husbandmen after they have gathered and carried away the sheaves, are called the Sila and the Unchha modes of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छतान्यपि भुञ्जन्ति ब्राह्मणानां मनीषिणाम्।  
@@ -263,6 +305,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And, O king, it came to pass that having heard of the virtuous Mudgala observant of vows, the Muni Durvasa, having space alone for his covering, his accoutrements worn like that of maniac, and his head bare of hair, came there, uttering, O Pandava various insulting words. And having arrived there that best of Munis said unto the Brahmana. 'Know thou, O foremost of Brahmanas, that I have come hither seeking for food. Thereupon Mudgala said unto the sage, 'Thou art welcome!' And then offering to that maniac of an ascetic affected by hunger, water to wash his feet and mouth, that one observant of the vow of feeding guests, respectfully placed before him excellent fare. Affected by hunger, the frantic Rishi completely exhausted the food that had been offered unto him. Thereupon, Mudgala furnished him again with food.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +346,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 विकचः हसन्मुण्डो वा ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विकचः परुषा वाच इत्यत्र विगतः कचः केशभारो यस्य स तथोक्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -332,6 +384,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then having eaten up all that food, he besmeared his body with the unclean orts and went away as he had come.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +434,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this manner, during the next season, he came again and ate up all the food supplied by that wise one leading the Unchha mode of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं द्वितीये सम्प्राप्ते यथाकाले मनीषिणः।  
@@ -402,6 +464,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, without partaking any food himself, the sage Mudgala again became engaged in collecting corn, following the Unchha mode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निराहारस्तु स मुनिरुञ्छमार्जयते पुनः।  
@@ -422,6 +489,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hunger could not disturb his equanimity. Nor could anger, nor guile, nor a sense of degradation, nor agitation, enter into the heart of that best of Brahmanas leading the Unchha mode of life along with his son and his wife.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न क्रोधो न च मात्सर्यं नावमानो न सम्भ्रमः।  
@@ -432,6 +504,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 स्त्री-पुत्रसहित अन्नके दाने चुनते हुए विप्रवर मुद्‌गलके हृदयमें क्रोध, द्वेष, घबराहट तथा अपमान प्रवेश नहीं कर सके॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सपुत्रदारमुञ्छं तम् इत्यत्र उञ्छम् उञ्छवृत्तिमन्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -441,6 +518,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this way, Durvasa having made up his mind, during successive seasons presented himself for six several times before that best of sages living according to the Unchha mode; yet that Muni could not perceive any agitation in Mudgala's heart; and he found the pure heart of the pure-souled ascetic always pure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +560,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 न चास्य मनसा कश्चिद्विकारं ददृशे मुनिः।  
 शुद्धसत्त्वस्य शुद्धं स ददृशे निर्मलं मनः॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मानसं मनस्सम्बन्धिनं विकारम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -487,6 +574,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, well-pleased, the sage addressed Mudgala, saying, There is not another guileless and charitable being like thee on earth. The pangs of hunger drive away to a distance the sense of righteousness and deprive people of all patience.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +599,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The tongue, loving delicacies, attracteth men towards them. Life is sustained by food. The mind, moreover, is fickle, and it is hard to keep it in subjection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +630,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The concentration of the mind and of the senses surely constitutes ascetic austerities. It must be hard to renounce in a pure spirit a thing earned by pains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहारप्रभवाः प्राणा मनो दुर्निग्रहं चलम्।  
@@ -543,6 +645,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 ‘भोजनसे ही प्राणोंकी रक्षा होती है। चंचल मनको रोकना अत्यन्त कठिन होता है। मन और इन्द्रियोंकी एकाग्रताको ही निश्चितरूपसे तप कहा गया है’॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मनसश्चेन्द्रियाणाम् इत्यत्र मनसः इन्द्रियाणां च दुःखं यथा भवति तथा श्रमेण उपार्जितं वित्तं युक्तेन वैराग्ययोगवता चेतसा त्यक्तुम् एकाग्रं मनः त्वया निश्चितमिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -552,6 +659,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yet, O pious one, all this hath been duly achieved by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -575,6 +687,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In thy company we feel obliged and gratified. Self-restraint, fortitude, justice, control of the senses and of faculties, mercy, and virtue, all these are established in thee. Thou hast by the deeds conquered the different worlds and have thereby obtained admission into paths of beautitude.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +724,13 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ah! even the dwellers of heaven are proclaiming thy mighty deeds of charity. O thou observant of vows, thou shalt go to heaven even in thine own body. [^g3_3_258_3_n1]
+
+[^g3_3_258_3_n1]: Naked.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो दानं विघुष्टं ते सुमहत् स्वर्गवासिभिः।  
@@ -627,6 +751,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Whilst the Muni Durvasa was speaking thus, a celestial messenger appeared before Mudgala, upon a car yoked with swans and cranes, hung with a neat work of bells, scented with divine fragrance, painted picturesquely, and possessed of the power of going everywhere at will.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं वदतस्तस्य तदा दुर्वाससो मुनेः।  
@@ -646,6 +775,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he addressed the Brahmana sage, saying, 'O sage, do thou ascend into this chariot earned by thy acts. Thou hast attained the fruit of thy asceticism!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +828,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"As the messenger of the gods was speaking thus, the sage told him, 'O divine messenger, I desire that thou mayst describe unto me the attributes of those that reside there. What are their austerities, and what their purposes?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवंवादिनमृषिर्देवदूतमुवाच ह ।  
@@ -716,6 +855,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O messenger of the gods, what constitutes happiness in heaven, and what are the disadvantages thereof? It is declared by virtuous men of good lineage that friendship with pious people is contracted by only walking with them seven paces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सतां साप्तपदं मैत्रमाहुः सन्तः कुलोचिताः।  
@@ -732,6 +876,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 सतां साप्तपदं मित्रमाहुः सन्तः कुलोचिताः।  
 मित्रतां च पुरस्कृत्य पृच्छामि त्वामहं विभो॥३५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सतां सप्तपदम् इत्यत्र सप्त पदानि अभ्युत्थानपदानि प्रियवाक्यपदानि वा यस्य तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -741,6 +890,11 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lord, in the name of that friendship I ask thee, 'Do thou without hesitation tell me the truth, and that which is good for me now. Having heard thee, I shall, according to thy words, ascertain the course I ought to follow.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -35,6 +35,13 @@ title_full = "165 द्रोणके द्वारा द्रुपदक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+
+"The Brahmana said, 'At that region where the Ganga entered the plains there lived a great Rishi, devoted to the austerest of penances. Of rigid vows and great wisdom, he bore the name Bharadwaja.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गाद्वारं प्रति महान् बभूवर्षिर्महातपाः।  
@@ -59,6 +66,11 @@ _आगन्तुक ब्राह्मणने कहा—_ गंगा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One day, on coming to the Ganga to perform his ablutions, the Rishi saw the Apsara Ghritachi, who had come before, standing on the bank after her ablutions were over. And it so happened that a wind arose and disrobed the Apsara standing there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +122,11 @@ _आगन्तुक ब्राह्मणने कहा—_ गंगा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Rishi beholding her thus disrobed, felt the influence of desire. Though practising the vow of continence from his very youth, as soon as he felt the influence of desire, the Rishi's vital fluid came out. And as it came out, he held it in a pot (drana), and of that fluid thus preserved in a pot was born a son who came to be called Drona (the pot-born).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां संसक्तमनसः कौमारब्रह्मचारिणः ।  
@@ -135,6 +152,11 @@ _आगन्तुक ब्राह्मणने कहा—_ गंगा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Drona studied all the Vedas and their several branches.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समभवद् द्रोणः कुमारस्तस्य धीमतः।  
@@ -154,6 +176,11 @@ _आगन्तुक ब्राह्मणने कहा—_ गंगा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bharadwaja had a friend named Prishata who was the king of Panchalas. And about the time that Drona was born, Prishata also obtained a son named Drupada.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +202,11 @@ _आगन्तुक ब्राह्मणने कहा—_ गंगा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that bull amongst Kshatriyas, Prishata's son, going every day to that asylum of Bharadwaja, played and studied with Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नित्यमाश्रमं गत्वा द्रोणेन सह पार्षतः।  
@@ -184,6 +216,11 @@ _आगन्तुक ब्राह्मणने कहा—_ गंगा
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियशिरोमणि पृषतकुमार द्रुपद प्रतिदिन भरद्वाज मुनिके आश्रमपर जाकर द्रोणके साथ खेलते और अध्ययन करते थे॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जनस्तस्याथ रक्षस इत्यत्र रक्षसो जनः सेवकजनः ।
 </details>
 </details>
 
@@ -196,6 +233,11 @@ _आगन्तुक ब्राह्मणने कहा—_ गंगा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after Prishata's death, Drupada succeeded him on the throne. Drona about this time heard that (the great Brahmana hero) Rama (on the eve of his retiring into the weeds) was resolved to give away all his wealth. Hearing this, the son of Bharadwaja repaired unto Rama who was about to retire into the woods and addressing him, said, 'O best of Brahmanas, know me to be Drona who hath come to thee to obtain thy wealth.' Rama replied, saying, 'I have given away everything. All that I now have is this body of mine and my weapons. O Brahmana, thou mayest ask of me one of these two, either my body or my weapons.' Then Drona said, 'It behoveth thee, sir, to give me all thy weapons together with (the mysteries of) their use and withdrawal.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +281,11 @@ _परशुरामजीने कहा—_ ब्रह्मन्! अ�
 
 एकतमम् एकतरम् अस्त्रसमुदायस्याविवक्षितत्वाद्वा तमप् ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रतिश्रयार्थं तद्वेश्म इत्यत्र प्रतिश्रयार्थम् आवासार्थम् । ब्राह्मणस्य पाण्डवानुकूलब्राह्मणस्य ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -253,6 +300,11 @@ _परशुरामजीने कहा—_ ब्रह्मन्! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Brahmana continued, 'Then Rama of Bhrigu's race, saying, 'So be it,' gave all his weapons unto Drona, who obtaining them regarded himself as crowned with success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +351,11 @@ _आगन्तुक ब्राह्मणने कहा—_ तब भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drona obtaining from Rama the most exalted of all weapons, called the Brahma weapon, became exceedingly glad and acquired a decided superiority over all men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रहृष्टमना द्रोणो रामात् परमसम्मतम्।  
@@ -329,6 +386,13 @@ _आगन्तुक ब्राह्मणने कहा—_ तब भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the son of Bharadwaja, endued with great prowess went to king Drupada, and approaching that monarch, that tiger among men, said, 'Know me for thy friend.' Hearing this Drupada said, 'One of low birth can never be the friend of one whose lineage is pure, nor can one who is not a car-warrior have a car-warrior for his friend. So also one who is not a king cannot have a king as his friend. Why dost thou, therefore, desire (to revive our) former friendship?'
+
+"The Brahmana continued, 'Drona, gifted with great intelligence, was extremely mortified at this, and settling in his mind some means of humiliating the king of the Panchala he went to the capital of the Kurus, called after the name of an elephant. Then Bhishma, taking with him his grandsons, presented them unto the wise son of Bharadwaja as his pupils for instruction, along with various kinds of wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +494,11 @@ _आगन्तुक ब्राह्मणने कहा—_ बुद्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Drona, desirous of humiliating king Drupada, called together his disciples and addressed them, 'Ye sinless ones, it behoveth you, after you have been accomplished in arms, to give me as preceptorial fee something that I cherish in my heart.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणः शिष्यांस्ततः पार्थानिदं वचनमब्रवीत्।  
@@ -439,6 +508,17 @@ _आगन्तुक ब्राह्मणने कहा—_ बुद्
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब द्रोणने सब शिष्योंको एकत्र करके, जिनमें कुन्तीके पुत्र तथा अन्य लोग भी थे, द्रुपदको कष्ट देनेके उद्देश्यसे इस प्रकार कहा—॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रभावं विनयं शिष्यान् द्रोणस्य चरितानि च । क्षात्रेण च बलेनास्य पराजेतुं हि नाशकत् इत्यत्र स द्रुपदः द्रोणस्य प्रभावं विनयं शिष्यान् चरितानि च क्षात्रेण क्षत्रसम्बन्धिना बलेन स्वबलेन अस्य निरस्य पराजेतुं पराभावयितुं नाशकदिति योजना ।
+
+स बुद्ध्वा बलबुद्धिं तु इत्यत्र बलबुद्धिं तपोबलबुद्धिमन्तं कनीयांसं कनिष्ठं उपयाजं उप समीपे ह्वरे नम्रीभूय तिष्ठामि । ऽह्वर अङ्गकौटिल्येऽ इति धातुः । इति बुद्ध्वा निश्चित्येति योजना ।
+
+धृष्टद्युम्नो महेश्वासः कथं द्रोणस्य मृत्यत इत्यत्र यो धृष्टद्युम्नः, द्रोणस्य मृत्युता तस्य कथमिति य(त)च्छब्दाध्याहारेण योजना ।
+
+समानीय ततः शिष्यान् द्रुपदस्यासुखाय वै इत्यत्र तत्र पाञ्चालयान् शिष्यान् । समानीयं सम्यङ्नीत्वा द्रुपदस्यासुखायाब्रवीदिति पूर्वेणान्वयः ।
 </details>
 </details>
 
@@ -499,6 +579,11 @@ _आगन्तुक ब्राह्मणने कहा—_ बुद्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Arjuna and others said unto their preceptor, 'So be it.'--After a time when the Pandavas became skilled in arms and sure aims, demanding of them his fee, he again told them these words, 'Drupada, the son of Prishata, is the king of Chhatravati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्षतो द्रुपदो नामच्छत्रवत्यां नरेश्वरः।  
@@ -520,6 +605,11 @@ _आगन्तुक ब्राह्मणने कहा—_ बुद्
 
 छत्रवत्याम् अहिच्छत्रे ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्रुपदो नाम वेत्रवत्यां नरेश्वर इत्यत्र वेत्राणि परितो वर्तन्ते यस्यां सा वेत्रवती नगरी तस्याम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -532,6 +622,13 @@ _आगन्तुक ब्राह्मणने कहा—_ बुद्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Take away from him his kingdom, and give it unto me.' Then the Pandavas, defeating Drupada in battle and taking him prisoner along with his ministers, offered him unto Drona, who beholding the vanquished monarch, said, 'O king, I again solicit thy friendship; and because none who is not a king deserveth to be the friend of a king, therefore, O Yajnasena, I am resolved to divide thy kingdom amongst ourselves. While thou art the king of the country to the south of Bhagirathi (Ganga), I will rule the country to the north.'
+
+"The Brahmana continued, 'The king of the Panchalas, thus addressed by the wise son of Bharadwaja, told that best of Brahmanas and foremost of all persons conversant with weapons, these words, 'O high-souled son of Bharadwaja, blest be thou, let it be so, let there be eternal friendship between us as thou desirest!' Thus addressing each other and establishing a permanent bond between themselves, Drona and the king of Panchala, both of them chastisers of foes, went away to the places they came from. But the thought of that humiliation did not leave the king's mind for a single moment. Sad at heart, the king began to waste away.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +648,18 @@ _आगन्तुक ब्राह्मणने कहा—_ बुद्
 
 ततः पाण्डुसुताः पञ्च निर्जित्य द्रुपदं युधि।  
 द्रोणाय दर्शयामासुर्बद्ध्वा ससचिवं तदा॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महेन्द्रमिव दुर्धर्षम् इत्यत्र महेन्द्रमिव दुर्धर्षं पाञ्चालमिति सम्बन्धः ।
+
+न चै न सम्भवेत् सर्वम् इत्यत्र महात्मसु ब्राह्मणेषु सर्वं कार्यं न सम्भवेदिति न, सर्वमपि सम्भवेदेवेति योजना ।
+
+भीतास्समनुबोधाना इत्यत्र सं सम्यक् अनु वरदातृवचनादनन्तरं बोधनं अनेन बहुभोजिना ब्राह्मणेन इदं कृतमिति बोधनं येषां ते तथोक्ताः । पशुमद्दधिमत् इत्यत्र पशुमत् भक्षणयोग्यमृगादि पशुमांसवत् ।  
+अतः प्रयतितं राज्य इत्यत्र राज्ये तादर्थ्ये सप्तमी । राज्यार्थं प्रयतितं प्रयत्नः कृतः ।
+
+अगच्छनेकचक्रां त इत्यत्र ते बहिस्र्स्थिताः पाण्डवाः १एकचक्रानगरीमगच्छन् ॥ ॥ इति द्वादशाधिकशततमोऽध्यायः ॥
 </details>
 </details>
 
@@ -643,6 +752,11 @@ _आगन्तुक ब्राह्मण कहता है—_ बु�
 ब्राह्मण उवाच।  
 एवमुक्तो हि पाञ्चाल्यो भारद्वाजेन धीमता।  
 उवाचास्त्रविदां श्रेष्ठं द्रोणं ब्राह्मणसत्तमम्॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सोऽहं क्षात्राद्वलाद्धीन इत्यत्र क्षात्रात् केवलं क्षात्रात् ब्रह्मतेजः तव ब्रह्मतेजः प्रपेदिवानिति सम्बन्धः ।
 </details>
 </details>
 

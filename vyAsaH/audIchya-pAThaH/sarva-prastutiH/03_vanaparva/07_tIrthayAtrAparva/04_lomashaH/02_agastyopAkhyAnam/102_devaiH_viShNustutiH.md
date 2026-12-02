@@ -29,6 +29,11 @@ title_full = "102 कालेयोंद्वारा तपस्विय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'The Kalakeyas then having recourse to that receptacle of waters, which is the abode of Varuna, began their operations for the destruction of the universe. And during the darkness of the night those angry Daityas began to devour the Munis they found in woody retreats and sacred spots.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्रं ते समाश्रित्य वारुणं निधिमम्भसः।  
@@ -81,6 +86,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those wicked wretches devoured in the asylum of Vasishtha, Brahmanas to the number of a hundred and eighty, besides nine other ascetics.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसिष्ठस्याश्रमे विप्रा भक्षितास्तैर्दुरात्मभिः ।  
@@ -106,6 +116,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, proceeding to the asylum of Chyavana that was inhabited by many Brahmacharis, they devoured a century of Brahmanas that lived upon fruit and roots alone. And they began to do all this during the darkness of the night, while they entered the depths of the sea by day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +153,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they slew a full score of Brahmanas of subdued souls and leading a Brahmacharya mode of life and living upon air and water alone, in the retreat of Bharadwaja. And it was thus that those Danavas the Kalakeyas, intoxicated with prowess of arms and their lives nearly run out, gradually invaded all the asylums of the Rishis during the darkness of the night, slaughtering numerous Brahmanas. And, O best of men, although the Danavas behaved in this way towards the ascetics in woody retreats, yet men failed to discover anything of them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +242,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And every morning people saw the dead bodies of Munis emaciated with frugal diet, lying on the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कलशैर्विप्रविद्धैश्च स्रुवैर्भग्नैस्तथैव च ।  
@@ -273,6 +298,13 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And many of those bodies were without flesh and without blood, without marrow, without entrails, and with limbs separated from one another.
+
+And here and there lay on the ground heaps of bones like masses of conch shells.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संक्षीयमाणाश्च मानवा मनुजेश्वर।  
@@ -293,6 +325,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the earth was scattered over with the (sacrificial) contents of broken jars and shattered ladles for pouring libations of clarified butter and with the sacred fires kept with care by the ascetics.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिद् गुहाः प्रविविशुर्निर्झरांश्चापरे तथा।  
@@ -312,6 +349,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the universe afflicted with the terror of the Kalakeyas, being destitute of Vedic studies and vashats and sacrificial festivals and religious rites, became entirely cheerless. And, O king, when men began to perish in this way, the survivors, afflicted with fear, fled for their lives in all directions. And some fled to caverns and some behind mountain-streams and springs and some through fear of death, died without much ado. And some who were brave and mighty bowmen cheerfully went out and took great trouble in tracking the Danavas. Unable, however, to find them out, for the Asuras had sought refuge in the depths of the sea, these brave men came back to their homes gratified with the search.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +405,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O lord of men, when the universe was being thus destroyed, and when sacrificial festivals and religious rites had been suspended, the gods became deeply afflicted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगत्युपशमं याते नष्टयज्ञोत्सवक्रिये ।  
@@ -384,6 +431,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And gathering together with Indra in their midst they began, from fear, to take counsel of one another. And repairing unto the exalted and uncreate Narayana--that unvanquished god of Vaikuntha--the celestials sought his protection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +484,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And bowing unto the slayer of Madhu, the gods addressed him, saying, 'O lord, thou art the creator, the protector, and the slayer of ourselves as well as of the universe. It is thou who has created this universe with its mobile and immobile creatures. O thou of eyes like lotus leaves, it was thou who in days of yore hadst for the benefit of all creatures raised from the sea the sunken earth, assuming also the form of a boar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया भूमिः पुरा नष्टा समुद्रात् पुष्करेक्षण।  
@@ -458,6 +515,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O best of male beings, assuming also the form of half-man and half-lion, thou hadst slain in days of yore that ancient Daitya of mighty prowess known by the name of Hiranyakasipu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदिदैत्यो महावीर्यो हिरण्यकशिपुः पुरा।  
@@ -477,6 +539,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that other great Asura also, Vali by name, was incapable of being slain by any one. Assuming the form of a dwarf, thou exiledest him from the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +565,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O lord, it was by thee that that wicked Asura, Jambha by name, who was a mighty bowman and who always obstructed sacrifices, was slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुरश्च महेष्वासो जम्भ इत्यभिविश्रुतः।  
@@ -518,6 +590,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Achievements like these, which cannot be counted, are thine. O slayer of Madhu, we who have been afflicted with fear, have thee for our refuge. It is for this, O god of gods, that we inform thee of our present troubles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमादीनि कर्माणि येषां संख्या न विद्यते।  
@@ -537,6 +614,11 @@ _लोमशजी कहते हैं—_ राजन्! वरुणक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Protect the worlds, the gods, and Sakra also, from a terrible fear.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

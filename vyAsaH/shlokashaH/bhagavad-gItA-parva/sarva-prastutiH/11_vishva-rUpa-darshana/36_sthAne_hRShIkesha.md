@@ -45,6 +45,11 @@ title = "36 स्थाने हृषीकेश"
 
 11.36 Arjuna said: 'Sthane' means rightly or it is but proper. It is but proper that the whole world of gods, Gandharvas, Siddhas, Yaksas, Kinnaras, Kimpurusas, etc., who have foregathered with a desire to see the battle, should be delighted with You and love You after beholding You by Your grace. You are the Lord of all. Rightly after beholding You, the Raksasas flee in fear on all sides, and rightly all the host of Siddhas, namely, the host of Siddhas who are favourable to You, pay their homage to You. The connection with what was said earlier is that all this is as it ought to be. He further proceeds to explain how all this is right:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Worthily, Hṛishīkeṣa! doth the universe rejoice and revel at Thy glory. Panic-struck, the Rākshasas flee to all quarters; and the Siddha-ranks salute Thee.
+</details>
 </details>
 
 </div>
@@ -136,11 +141,30 @@ of delight etc.:
 अयं श्लोको रक्षोघ्नमन्त्रत्वेन मन्त्रशास्त्रे प्रसिद्धः।
 </details>
 
+
 <details><summary>रामरायः - ३६</summary>
 
 स्थान इति। हे हृषीकेश! तव प्रकीर्त्या जगत् प्रहृष्यति, अनुरज्यते च। तदेतत् स्थाने। रक्षांसि भीतानि सन्ति दिशो द्रवन्ति। सर्वे सिद्धसङ्घाश्च नमस्यन्ति। तच्च स्थाने। यद्वा विषय इति शेषः। तद् भगवान् स्थाने विषयः। एवमुत्तरत्रापि। अत्र चत्वारि वाक्यानि। चतुर्ष्वपि स्थानेपदस्यानुवृत्तिः। तत्पदस्य विषयपदस्य च चतुर्ष्वपि शेष इति च बोध्यम्। तत् जगतः प्रहर्षणं स्थाने युक्तम्। तत् जगतोऽनुरञ्जनं च स्थाने युक्तम्। तद् रक्षसां पलायनं स्थाने। तत् सिद्धसङ्घनमस्करणं स्थाने। एवं तत् तस्माद् भगवान् स्थाने युक्तो विषय इति। कस्य भगवान् युक्तो विषयः? अत आह— हर्षादीति। आदिपदाद् अनुरागपलायननमस्कारग्रहणम्। हर्षादीनां विषयो हर्षादिविषयः। भगवतो हर्षादिविषयत्वं युक्तमित्यर्थः। नन्वीश्वरस्य परस्य कीर्तौ श्रुतायां कुतो जगतः प्रहर्षः? अत आह— सर्वभूतसुहृदिति। यतो भगवानीश्वरः सर्वभूतसुहृत् , तस्मात् स्वसुहृद ईश्वरस्य कीर्तिश्रवणाज्जगतः प्रहर्षणमुचितमेवेति भावः। इदं च सर्वभूतसुहृत्त्वमुपलक्षणं सर्वभूतात्मत्वस्य। स्वसुहृदः स्वात्मभूतस्य चेश्वरस्य कीर्तिश्रवणाज्जगतः प्रहर्षणमनुरञ्जनं च युक्तमेवेति भावः। के ते सिद्धाः? अत आह— कपिलादीनामिति॥३६॥
 
 [[५४०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+It is meet, O Hrishîkesa, that the world is delighted and rejoices by Thy praise ; Râkshasas fly in fear to all quarters, and all hosts of Siddhas bow to Thee.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एतदिति । किरीट्यर्जुनो भयभक्तिभ्यां वेपमानः कम्पमानः सन् कृताञ्जलिर्भूत्वा केशवस्यैतदुक्तप्रकारकं वचनं श्रुत्वा हस्ताभ्यां नमस्कृत्वा साष्टाङ्गं च भूमौ प्रणम्य सगद्गदं हर्षातिशयेनानन्दाश्रुजलवेगेन च कुण्ठितकण्ठध्वनि यथा तथा भीतभीतोऽत्यन्तभययुक्तः सन् भूय एवेदं वचनं कृष्णमाह ।  
+स्थाने इति । हे हृषीकेश, तव प्रकीर्त्या त्वन्महत्त्वकीर्तनेन श्रुतेन सर्वं जगत् प्रहृष्यति प्रकृष्टं हर्षं वहतीति यत्तत् स्थाने युक्तं तव सर्वजगद्धर्षविषयत्वमित्यर्थः । तव प्रकीर्त्या जगत्त्वय्यनुरज्यते अनुरागं चोपेतीति यत्तत् स्थाने युक्तं तव तदनुरक्तिविषयत्वमित्यर्थः । तव प्रकीर्त्या भीतानि रक्षांसि दिशो द्रवन्तीति यत्तत् स्थाने युक्तं तव रक्षःपलायनहेतुत्वमित्यर्थः । सिद्धसङ्घाः सिद्धानां देवताविशेषाणां सङ्घास्त्वां नमस्यन्तीति यत्तत् स्थाने युक्तं तव सर्वदेवनमस्कारविषयत्वमित्यर्थः । यद्वा हे हृषीकेश, ‘कालोऽस्मि लोकक्षयकृत् प्रवृद्धो लोकान् समाहर्तुमिह प्रवृत्तः’ इति भूमेर्भारायमाणसर्वदुष्टलोकसंहारार्थं प्रवृत्तोऽस्मीत्युक्तलक्षणया तव प्रकीर्त्या प्रकृष्टवचनेन श्रुतेन जगत्साधुलोकः प्रहृष्यति संतोपमुपैतीति यत्तद् स्थाने युक्तं । सर्वेश्वरेण सर्वलोकत्राणपरायणेन भवता सर्वदुष्टसंहारे क्रियमाणे साधूनां प्रहर्षणं युक्तमेवेत्यर्थः । तव प्रकीर्त्या जगत् साधुलोकस्त्वयि भक्तवत्सले सर्वभूतसुहृदि परमात्मन्यनुरज्यते अनुरागं वहतीति यत्तत् स्थाने युक्तं । लोकोपद्रवनिवारणोद्युक्ते परमकृपालौ परमेश्वरे त्वयि साधूनामनुरागजननं युक्तमेवेत्यर्थः । तव प्रकीर्त्या दुष्टान् संहर्तुं प्रवृत्तोस्मीति तव प्रकृष्टवचनेन श्रुतेन रक्षांसि भीतानि राक्षसाः सर्वे भीताः सन्तो दिशो द्रवन्ति दिक्कोणान् प्रति पलायन्ते । तव प्रकीर्त्या सर्वलोकसुखकाङ्क्षिणः सिद्धसङ्घाः सर्वे त्वां नमस्यन्ति । सिद्धा इति देवजात्युपलक्षणम् । देवऋषिसिद्धगन्धर्वचारणादयः सर्वे स्वामिन् तत्तथैव कर्तव्यमिति प्रार्थनापूर्वकं त्वां प्रणमन्तीत्यर्थः ।  
+भगवतः सर्वदेवनमस्कार्यत्वे हेतून्वदन् काका सर्वनमस्कार्यत्वमापादयति ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+स्थान इति । स्थान इत्यव्ययम् । युक्तमित्यर्थः । किं तद्युक्तम् ? हे हृषीकेश ! तव प्रकीर्त्या भक्तवत्सलो भगवानिति त्वन्माहाऽऽत्म्यसंकीर्तनेन न केवलमहमेव हृष्यामि, किं तु जगत्सर्वं प्रहृष्यतीति यत्तत् स्थाने युक्तम् । किं च सर्वेश्वरः सर्वात्मा सर्वभूतसुहृदित्यहमिव जगदप्यनुरज्यत इति यत्तदपि स्थाने युक्तम् । जगत्प्रहृष्यत्यनुरज्यत इत्युक्त्या रक्षांसां जगदन्तःपातित्वेन भगवति हर्षानुरागौ स्यातामित्यत आह—द्रवन्तीति । रक्षांसि भीतानि सन्ति दिशो यथेच्छं पलायन्ते । अस्मद्दौरात्म्योत्पाटनेनास्मान् कृतार्थीकर्तुं भगवदाविर्भाव इत्यज्ञानात् तत्पलायनं यत्तदपि युक्तमेव । यागव्रततपोदानमन्त्रतन्त्रादिसिद्धानां संघाः विशुद्धचित्तत्वात् नमस्यन्तीति यत्तदपि युक्तमेव, न चित्रमित्यर्थः ।  
+उक्ते ऽर्थे हेत्वन्तरमाह—
 </details>
 </details>
 
@@ -186,6 +210,11 @@ of delight etc.:
 उत्पद्यन्ते उदयं गच्छन्ति सूर्यकृतैश्च। अत्रापि
 पूर्ववद्बोधनादेर्हेतुहेतुमद्भावो ज्ञातव्यः। ईशानत्वादावप्युक्तो हेतुः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said. It is just, O Hrishikésa, that with Thy great glory the world is delighted and becomes devoted (to Thee); the evil spirits being afraid run in all directions and the throngs of Siddhas are all worshipping Thee.
+</details>
 </details>
 
 </div>
@@ -201,6 +230,22 @@ of delight etc.:
 <details><summary>शङ्करनारायणः</summary>
 
 11.36 Sthane etc. By high glory : by highly singing the glory.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कृष्णं किमर्जुनः प्राहेत्याह -
+
+स्थाने हृषिकेश तव प्रकीर्त्या  
+जगत् प्रहृष्यत्यनुरज्यते च ।  
+रक्षांसि भीतानि दिशो द्रवन्ति  
+सर्वे नमस्यन्ति च सिद्धसंघाः ॥ ३७ ॥
+
+प्. २५६) इत्थं सर्वशक्तेः सर्वेश्वरस्य तव प्रकीर्त्या प्रशंसया  
+सर्वं जगत् प्रहर्षं भजते, अत एव च त्वयि अनुरक्तं भवति । तथा  
+तद्व्यापकानि रक्षांसि यातुधाना भयात् यतस्ततः पलायन्ते  
+सिद्धसंघाः देवविशेषसमूहाः समस्ताः प्रणमन्ति च । तत् सर्वं  
+स्थाने युक्तम् ॥ ३७ ॥
 </details>
 </details>
 
@@ -286,6 +331,17 @@ of delight etc.:
 and; रक्षांसि the demons; भीतानि in fear; दिशः to all arters; द्रवन्ति
 fly; सर्वे all; नमस्यन्ति bow (to Thee); च and; सिद्धसङ्घाः the hosts of the perfected ones.Commentary Praise description of the glory of the Lord. The Lord is the object worthy of adortion; love and delight;
 because He is the Self and friend of all beings.The Lord is the object of adoration; love and delight for the following reason also. He is the primal cause even of Brahma; the Creator of the universe.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: It is mete, O Hrishikesha (Krishna), that by Your glorification the world gets delighted and attracted (towards You), the demons, getting frightened, run in all directions, and all the hosts of perfected beings bow down to You.
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+It is quite proper, O Hrishîkesa! that the universe is delighted and charmed by your renown, that the demons run away affrighted in all directions, and that all the assemblages of Siddhas bow down,(to you).
 </details>
 </details>
 

@@ -31,6 +31,13 @@ title_full = "046 युधिष्ठिर और श्रीकृष्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–4)</summary>
+
+"Janamejaya said, 'It behoveth thee, O learned Brahmana, to tell me what was next done by Yudhishthira the mighty-armed son of Dharma after he had regained his kingdom. It behoveth thee to tell me also, O Rishi, what the heroic Hrishikesa, the supreme master of the three worlds did after this.'
+
+"Vaisampayana said, 'Listen to me, O king, as I narrate in detail, O sinless one, what the Pandavas, headed by Vasudeva, did after this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिदं परमाश्चर्यं ध्यायस्यमितविक्रम ।  
@@ -110,6 +117,11 @@ _युधिष्ठिरने पूछा—_ अमितपराक्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 5–7)</summary>
+
+Having obtained his kingdom, O monarch, Kunti's son Yudhishthira appointed each of the four orders of men to their respective duties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेङ्गन्ति तव रोमाणि स्थिरा बुद्धिस्तथा मनः।  
@@ -180,6 +192,11 @@ _युधिष्ठिरने पूछा—_ अमितपराक्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 8–9)</summary>
+
+The (eldest) son of Pandu gave unto a thousand high-souled Brahmanas of the Snataka order a thousand Nishkas each.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि कर्ता विकर्ता च क्षरं चैवाक्षरं च हि।  
@@ -219,6 +236,11 @@ _युधिष्ठिरने पूछा—_ अमितपराक्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 10–11)</summary>
+
+He then gratified the servants that were dependant on him and the guests that came to him, including persons that were undeserving and those that held heterodox views, by fulfilling their wishes. Unto his priest Dhaumya he gave kine in thousands and much wealth and gold and silver and robes of diverse kinds. Towards Kripa, O monarch, the king behaved in the way one should towards one's preceptor. Observant of vows, the king continued to honour Vidura greatly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +302,11 @@ _श्रीकृष्णने कहा—_ राजन्! बाण-श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That foremost of charitable men gratified all persons with gifts of food and drink and robes of diverse kinds and beds and seats.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य ज्यातलनिर्घोषं विस्फूर्जितमिवाशनेः ।  
@@ -299,6 +326,11 @@ _श्रीकृष्णने कहा—_ राजन्! बाण-श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having restored peace to his kingdom, the king, O best of monarchs, possessed of great fame, paid due honour unto Yuyutsu and Dhritarashtra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +357,11 @@ _श्रीकृष्णने कहा—_ राजन्! बाण-श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–20)</summary>
+
+Placing his kingdom, at the disposal of Dhritarashtra, of Gandhari, and of Vidura, king Yudhishthira continued to pass his days happily. Having gratified everybody, including the citizens, in this way, Yudhishthira, O bull of Bharata's race, then proceeded with joined hands to the presence of the high-souled Vasudeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +509,11 @@ _श्रीकृष्णने कहा—_ राजन्! बाण-श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He beheld Krishna, of the hue of a blue cloud, seated on a large sofa adorned with gold and gems.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् युधिष्ठिर गाङ्गेयं भीष्मं भीमपराक्रमम्।  
@@ -491,6 +533,11 @@ _श्रीकृष्णने कहा—_ राजन्! बाण-श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Attired in yellow robes of silk and decked with celestial ornaments, his person blazed with splendour like a Jewel set on gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +563,11 @@ _श्रीकृष्णने कहा—_ राजन्! बाण-श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 23–24)</summary>
+
+His bosom adorned with the Kaustubha gem, he looked like the Udaya mountain that decked the rising Sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +608,11 @@ _श्रीकृष्णने कहा—_ राजन्! बाण-श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 25–27)</summary>
+
+So beautiful did he look that there is no simile in the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +678,11 @@ _श्रीकृष्णने कहा—_ राजन्! बाण-श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 28–35)</summary>
+
+Approaching the high-souled one who was Vishnu himself in incarnate form, king Yudhishthira addressed him sweetly and smilingly, saying, 'O foremost of intelligent men, hast thou passed the night happily? O thou of unfading glory, are all thy faculties in their full vigour? O foremost of intelligent persons, is it all right with thy understanding? We have got back our kingdom and the whole earth has come under our control, O divine lord, through thy grace, O refuge of the three worlds and, O thou of three steps, through thy grace have we won victory and obtained great fame and have not fallen away from the duties of our order!' Unto that chastiser of foes, viz., king Yudhishthira the just who addressed him in that strain the divine Krishna said not a word, for he was then rapt in meditation."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

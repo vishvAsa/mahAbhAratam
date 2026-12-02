@@ -29,6 +29,11 @@ title_full = "041 विपुलका देवराज इन्द्रस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Bhishma said, One day the chief of the celestials assuming a form of celestial beauty, came to the retreat of the Rishi, thinking that the opportunity he had been expecting had at last come.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचित् देवेन्द्रो दिव्यरूपवपुर्धरः।  
@@ -60,6 +65,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily, O king, having assumed a form unrivalled for comeliness and exceedingly tempting to women and highly agreeable to look at, Indra entered the ascetic's asylum.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपमप्रतिमं कृत्वा लोभनीयं जनाधिप।  
@@ -86,6 +96,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He saw the body of Vipula staying in a sitting posture, immovable as a stake, and with eyes destitute of vision, like a picture drawn on the canvas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ददर्श तमासीनं विपुलस्य कलेवरम्।  
@@ -105,6 +120,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he saw also that Ruchi was seated there, adorned with eyes whose ends were extremely beautiful, possessed of full and rotund hips, and having a deep and swelling bosom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +146,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Her eyes were large and expansive like the petals of the lotus, and her face was as beautiful and sweet as the moon at full.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तमालोक्य सहसा प्रत्युत्थातुमियेष ह।  
@@ -146,6 +171,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing Indra come in that guise, the lady wished to rise up and offer him a welcome. Her wonder having been excited at the unrivalled beauty of form which the person possessed, she very much wished to ask him as to who he was. Although, however, she wished to rise up and offer him a welcome, yet her limbs having been restrained by Vipula who was dwelling within her, she failed, O king, to do what she wished. In fact, she was unable to move from the place where she sat. The chief of the celestials then addressed her in agreeable words uttered with a sweet voice. Indeed, he said, 'O thou of sweet smiles, know that I am Indra, arrived here for thy sake! Know, O sweet lady, that I am afflicted by the deity of desire provoked by thoughts of thee! O thou of beautiful brows, I have come to thy presence. Time wears off.' These words that Indra spoke were heard by the ascetic Vipula. Remaining within the body of his preceptor's wife, he saw everything that occurred.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थातुकामा तु सती विष्टब्धा विपुलेन सा।  
@@ -165,6 +195,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The lady of faultless beauty, though she heard what Indra said, was, however, unable to rise up for welcoming or honouring the chief of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +241,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Her senses restrained by Vipula, she was unable to utter a word in reply.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवंवादिनं शक्रं शुश्राव विपुलो मुनिः।  
@@ -231,6 +271,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That scion of Bhrigu's race, of mighty energy, judging from the indications afforded by the body of his preceptor's wife that she was not unwilling to receive Indra with kindness, restrained her limbs and senses all the more effectually, O king, by his Yoga-powers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +325,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With Yoga-bonds he bound up all her senses. Beholding her seated without any indication of agitation on her person, the lord of Sachi, abashed a little, once more addressed that lady who was stupefied by the Yoga-powers of her husband's disciple, in these words, 'Come, come, O sweet lady!' Then the lady endeavoured to answer him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बबन्ध योगबन्धैश्च तस्याः सर्वेन्द्रियाणि सः।  
@@ -310,6 +360,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vipula, however restrained the words that she intended to utter. The words, therefore, that actually escaped her lips (under the influence of Vipula) were.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तां वाचं गुरोः पत्न्या विपुलः पर्यवर्तयत्।  
@@ -329,6 +384,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'What is the reason of thy coming hither?' These words adorned with grammatical refinements, issued out of her mouth that was as beautiful as the moon. Subject to the influence of another, she uttered these words, but became rather ashamed for uttering them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +412,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing her, Purandara became exceedingly cheerless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरन्दरश्च तत्रस्थो बभूव विमना भृशम्।  
@@ -374,6 +439,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Observing that awkward result, the chief of the celestials, O monarch, adorned with a thousand eyes saw every thing with his spiritual eye. He then beheld the ascetic staying within the body of the lady. Indeed, the ascetic remained within the body of his preceptor's wife like an image or reflection on a mirror. Beholding the ascetic endued with the terrible might of penances, Purandara, O monarch, fearing the Rishi's curse, trembled in fright.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +471,15 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vipula then, possessed of high ascetic might, left the body of his preceptor's wife and returned to his own body that was lying near. He then addressed the terrified Indra in the following words: [^g13_13_41_1_n1] [^g13_13_41_1_n2]
+
+[^g13_13_41_1_n1]: Pura has little force here, implying 'first'. In the first place, know that I have come to thee,
+
+[^g13_13_41_1_n2]: Ladies spoke in Prakrita and not in Sanskrit. The latter is refined, the former is unrefined. Hence Indra's surprise at hearing Sanskrit words from the lady's lips.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +513,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vipula said, 'O wicked-souled Purandara, O thou of sinful mind, O wretch that hast no control over thy senses, neither the deities nor human beings will worship thee for any length of time! Hast thou forgotten it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजितेन्द्रिय दुर्बुद्धे पापात्मक पुरन्दर।  
@@ -453,6 +537,11 @@ _विपुलने कहा—_ ‘पापात्मा पुरन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Sakra,--does it not still dwell in thy remembrance,--that Gautama had cursed thee in consequence of which thy body became disfigured with a thousand sex-marks, which, owing to the Rishi's compassion, were afterwards changed into organs of vision?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +598,11 @@ _विपुलने कहा—_ ‘पापात्मा पुरन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know that thou art of an exceedingly foolish understanding, that thy soul is uncleansed, and that thou art of an exceedingly unstable mind! O fool, know that this lady is being protected by me. O sinful wretch, go back to that place whence thou tamest. O thou of foolish soul, I do not consume thee today into ashes with my energy. Verily, I am filled with compassion for thee. It is for this that I do not, O Vasava, wish to burn thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं त्वामद्य मूढात्मन् दहेयं हि स्वतेजसा।  
@@ -555,6 +649,11 @@ _विपुलने कहा—_ ‘पापात्मा पुरन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My preceptor, endued with great intelligence, is possessed of terrible might. With eyes blazing with wrath, he would, if he saw thee, have burnt thy sinful self today. Thou shouldst not, O Sakra, do like this again.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवं तु शक्र कर्तव्यं पुनर्मान्याश्च ते द्विजाः।  
@@ -580,6 +679,11 @@ _विपुलने कहा—_ ‘पापात्मा पुरन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmanas should be regarded by thee. See that thou dost not, with thy sons and counsellors, meet with destruction, afflicted by the might of the Brahmanas. Thou thinkest that thou art an immortal and that, therefore, art at liberty to proceed in this way. Do not, however, disregard the Brahmanas. Know that there is nothing unattainable by penance.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -612,6 +716,11 @@ _विपुलने कहा—_ ‘पापात्मा पुरन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Hearing these words of the high-souled Vipula, Sakra without saying anything, and overwhelmed with shame, made himself invisible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् श्रुत्वा वचनं शक्रो विपुलस्य महात्मनः।  
@@ -638,6 +747,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A moment after he had gone away, Devasarman of high ascetic merit, having accomplished the sacrifice he had intended to perform, came back to his own asylum.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तयाते तस्मिंस्तु देवशर्मा महातपाः।  
@@ -657,6 +771,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When his preceptor came back, Vipula, who had done an agreeable deed, gave, unto him his wife of faultless beauty whom he had successfully protected against the machinations of Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +797,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of tranquil soul and full of reverence for his preceptor, Vipula respectfully saluted him and stood in his presence with a fearless heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्य च शान्तात्मा स गुरुं गुरुवत्सलः।  
@@ -698,6 +822,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After his preceptor had rested a while and when he was seated with his wife on the same seat, Vipula represented unto him everything that Sakra had done.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्रान्ताय ततस्तस्मै सहासीनाय भार्यया।  
@@ -717,6 +846,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of Vipula, that foremost of Munis, endued with great prowess, became highly gratified with him for his conduct and disposition, his penances, and his observances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,6 +878,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Observing Vipula's conduct towards himself--his preceptor--and his devotion also, and noting his steadiness in virtue, the puissant Devasarman exclaimed, "Excellent, excellent!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपुलस्य गुरौ वृत्तिं भक्तिमात्मनि तत्प्रभुः।  
@@ -763,6 +902,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The righteous-souled Devasarman, receiving his virtuous disciple with a sincere welcome, honoured him with a boon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -790,6 +934,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, Vipula, steady in virtue obtained from his preceptor the boon that he would never swerve or fall away from righteousness. Dismissed by his preceptor he left his abode and practised the most severe austerities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थितिं च धर्मे जग्राह स तस्माद् गुरुवत्सलः।  
@@ -809,6 +958,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Devasarman also, of severe penances, with his spouse, began from that day to live in those solitary woods, perfectly fearless of him who had slain Vala and Vritra.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

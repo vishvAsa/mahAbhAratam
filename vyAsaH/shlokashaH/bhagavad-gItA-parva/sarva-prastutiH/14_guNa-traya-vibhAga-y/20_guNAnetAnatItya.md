@@ -40,6 +40,11 @@ title = "20 गुणानेतानतीत्य"
 
 14.20 The embodied self - 'crossing beyond these three Gunas,' the Sattva and the rest, which 'arise in the body,' i.e., spring from Prakrti transformed into the form of the body - perceives the self as different from the Gunas and as of the form of knowledge only. Released thus from birth, death, old age and sorrow, It experiences the immortal self. This is what is meant by My likeness. Arjuna now wants to know about the characteristics of one who has transcended the Gunas and the means of such transcendence:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Transcending these three body-bred qualities, the embodied (ego), freed from the pains of death and age, tastes immortality.'footnote{Cp: Vish; Pur; I-7-47; "Guṇa-traya-mayam etc."}
+</details>
 </details>
 
 </div>
@@ -119,6 +124,7 @@ Immortality, even in this life, by going beyond the alities-
 विद्वानमृतं मोक्षं मद्भावमन्ते प्राप्नोति।
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 गुणानिति। देही देहसमुद्भवानेतान् त्रीन् गुणानतीत्य जन्ममृत्युजरादुःखैर्विमुक्तः सन्नमृतमश्नुते। जीवन्नेवेति। अश्नुत इति वर्तमानधातुनिर्देशादधिगच्छत्यतिवर्तत इति पूर्वोत्तरग्रन्थसन्दर्भाच्च जीवन्नेवेत्युक्तम्। मायोपाधिभूतानिति। मायापरिणामत्वाद् गुणाः मायाया उपाधिभूताः, यथा मृदो घटाकार उपाधिः। यद्वा मिथ्याभूताः आत्मन उपाधयः इति वा। देहस्य समुद्भवो येभ्यस्तान् देहसमुद्भवान्। सत्त्वादिगुणपरिणामत्वाद् देहस्येति भावः। देहस्योत्पत्तिं प्रति बीजभूतान् कारणभूतान्। यद्यपि जन्मादयो दुःखहेतुत्वाद् दुःखानि, तथापि तदतिरिक्तरोगादिसङ्ग्रहाय दुःखग्रहणम्। यद्वा जन्ममृत्युजरा दुःखहेतवः। दुःखं तु तज्जन्यं रोगादिजन्यं च। एवं दुःखतत्कारणोभयसंग्रहार्थं जन्ममृत्युजरादुःखैरित्युक्तिः। अथवा येऽन्ये दुःखहेतवस्ते सर्वे जन्ममृत्युजराप्रयुक्ता एवेति दुःखतद्धेतुजन्मादित्रयरूपकार्यकारणविमुक्तिकथनाय जन्ममृत्युजरादुःखैरित्युक्तम्।  
@@ -132,6 +138,23 @@ Immortality, even in this life, by going beyond the alities-
 यत्तु रामानुजः— अमृतमात्मानमनुभवति, एष मद्भाव इत्यर्थ इति। तत्तुच्छम् , आत्मेश्वरयोर्भिन्नत्वेन कथमात्मप्राप्तेर्भगव- द्भावत्वम्? न च यथाऽहमीश्वर आत्मानमनुभवामि, तथा जीवोऽप्यात्मानमनुभवतीत्यर्थ इति वाच्यम् ; मद्भावशब्दादुक्तार्थालाभात्। न च ‘मम साधर्म्यमागताः’ इति पूर्वोक्तानुगुण्येनेहापि मद्भाव इत्यस्य मत्साधर्म्यमित्यर्थः इति वाच्यम् , मद्भावपदानुरोधेन मम साधर्म्यमित्यस्यापि मदभेद इत्येवार्थ इति वक्तुं शक्यत्वात्। नापि ‘परमं साम्यमुपैती’ति श्रुतिप्रामाण्याद् मद्भाव इत्यस्य मत्साम्यमित्यर्थ इति वाच्यम् ; ‘ब्रह्मविद् ब्रह्मैव भवती’त्यादिश्रुत्यन्तरानुरोधेन ‘परमं साम्यमुपैती’ति श्रुतेरपि ब्रह्माभेदप्राप्तिपरत्व- निश्चयात्। न च ‘यथोदकं शुद्धे शुद्धमासिक्तं तादृगेन भवति। एवं मुनेर्विजानत आत्मा भवति गौतम॥’ इति श्रुतिरिह प्रमाणमिति वाच्यम् ; शुद्धस्योदकस्येव शुद्धस्यात्मनो न भेदः। यस्तूपाधिप्रयुक्तो भेदः, स उपाधिनाशान्नष्ट इति जीवस्य ब्रह्माभेद एव तच्छ्रुतितात्पर्यात्। कलशे गृहीतं गङ्गोदकं गङ्गायां पुनः कलशादवतारितं चेद् गङ्गाऽभेदमेवायाति। गङ्गातः कलशोदकस्य यो भेदकः कलशात्मक उपाधिस्तस्य त्यागात्। न तु गङ्गासाम्यं प्रयाति, साम्यस्य तत्रादर्शनात्। साम्यं हि वस्तुद्वयोपलब्ध्यधीनम्। प्रकृते तु जलरूपमेकमेव वस्तूपलभ्यत इति कथं साम्यावकाशः? एवमीश्वरचैतन्याज्जीवचैतन्यस्य यो भेदक उपाधिरन्तःकरणात्मकस्तस्य विद्यया नाशे सति जीवचैतन्यमीश्वरचैतन्याभेदमेव प्रपद्यते, न तु साम्यं भेदकाभावेन भेदाभावात्। न ह्यन्तःकरणनाशानन्तरं चैतन्यद्वयोपलम्भः, येन साम्यस्यावकाशः स्यात्। तस्मादुपाधिसद्भावदशायामेव जीवेश्वरयोः साम्यं ज्ञातृत्वादिरूपं, न तूपाधिराहित्य इति न प्रकृतश्रुतेः जीवेश्वरसाम्यप्रतिपादकत्वं, किन्तु तदभेदप्रतिपादकत्वमेव। न हि घटे नष्टे सति घटाकाशमहाकाशयोः साम्यं भवितुमर्हति, किन्त्वभेद एव। न च तादृगेवेति तादृक्छब्दस्वारस्यात् साम्यपरत्वं श्रुतेरिति वाच्यम् ; तादृक्छब्दस्यापि तदभेद एव तात्पर्यात्। न हि न्यायविरुद्धमर्थं श्रुतिरप्यभिप्रेयात्। नापि ‘परेण परधर्मा च भवत्येव समेत्य वै’ इति वसिष्ठसंहितानुसारात् साम्यस्वीकार इति वाच्यम् ; किमुपाधिं परित्यज्य परेण समेति जीवः, उतापरित्यज्य? यदि परित्यज्य समेति, तर्हि परधर्मा भवतीत्यस्य पराभेदं प्राप्नोतीत्येवार्थः। द्वितीये तु— परसदृशधर्म इत्येवार्थः। अस्मिन् पक्षे तु समेत्येत्यस्यानुपपत्तिः। सति भेदकोपाधौ तत्सङ्गत्ययोगात्। न च घटपटयोरिव सङ्गतिरिह वाच्या, निरवयवासङ्गचैतन्यस्य तादृशसङ्गायोगात्। यदि तु शङ्खचक्रादिमानीश्वरोऽत्र परशब्देन विवक्षितस्तर्हि समेत्येत्यस्य सान्निध्यं प्राप्येत्यर्थः। सगुणमुक्तश्चायं जीवः करणकलेबरादिमानेवेति स्वयमपि शङ्खचक्रादिमत्त्वरूपमीश्वरसाधर्म्यं प्राप्नुयादेव। तस्मान्नेयं स्मृतिर्जीवेश्वराभेदं श्रुतिशतसिद्धं निरोद्धुमीष्ट इति। किञ्च ‘यो वै भूमा तदमृत’मिति श्रुतेरमृतशब्दस्य भूमब्रह्मवाचित्वे सति तमर्थं विहाय जीवब्रह्मभेदं कल्पयित्वा जीवरूपमर्थं वर्णयतस्तव साहसिक्यं प्रति को नाम बुधो न विस्मयेतेति॥२०॥
 
 [[७५८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having crossed beyond these three guṇas, which are the source of the body, the embodied one is freed from birth, death, decay and pain, and attains the immortal.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+गुणानिति । मेघाच्छिन्नमादित्यं मेघतत्काथैरस्पृष्टं च यथा, तथा देहेन्द्रियादिभ्यो भिन्नं देहतत्कार्यैरस्पृष्टमेवात्मानमकर्तारमभोक्तारं च विदित्वा, देही ब्रह्मविद्यतिरेतान् चित्तप्रसादरागमोहलोभादिभिर्लिङ्गैर्ज्ञायमानान् सुखज्ञानकर्मप्रवृत्तिप्रमादादिष्वेव पुरुषस्य तात्पर्यमापाद्य ज्ञानं तत्फलं च प्रतिबध्नतस्तत एव देहसमुद्भवान् देहस्य समुद्भवो येभ्यस्ते देहसमुद्भवा देहारम्भकाः स्वपरिणामविशेषैर्दयासत्यशौचविनयदानशीलत्वादिभिः सात्त्विकै रागद्वेषलोभासूयादिभी राजसैर्मोहाभिनिवेशाहंकारममकारादिभिस्तामसैश्च विकारैः पुण्यपापाभ्यां च सत्त्वादिगुणा एव देहोत्पत्तिहेतवो भवन्ति । तानेतान उक्तलक्षणान् त्रीन् सत्त्वादिगुणान् गुणकर्माश्वाविद्याकामादीनतीत्य प्रत्यग्वृत्त्या सर्वमिदमहं च ब्रह्मैवेति सर्वत्र ब्रह्ममात्रदर्शनाग्निना गुणान् गुणकार्यभूतानहंममेदमित्यादिविपरीतप्रत्ययान् सर्वान् निर्दह्य सत्तामात्रात्मको भूत्वा जन्ममृत्युजरादुःखैर्देहसंबन्धसंभावितैर्विमुक्तः जन्मादिदुःखैरस्पृष्टः सन्नमृतं विदेहकैवल्यमश्नुते नित्याखण्डानन्दैकरसाद्वितीयब्रह्मात्मना तिष्ठतीत्यर्थः ।  
+देहव्यतिरिक्तात्मवेत्ता यतिर्जीवन्नेव त्रीन् गुणानतीत्य मुक्तो भवतीति श्रुत्वातिविस्मितः सन् गुणातीतस्य लक्षणान्याचारं च गुणातिक्रमणोपायं च पृष्ट्वा ज्ञातुमर्जुन उवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+गुणानिति । देहेन्द्रियाद्याकारः समुद्भवः परिणामो येषां गुणानां तान् देहसमुद्भवान् देहोत्पत्तिबीजभूतानेतान् त्रीनपि गुणानतीत्य देही देहातिरिक्तप्रत्यगभिन्नब्रह्मज्ञानी जन्म च मृत्युश्च जरा च दुःखं च, तैर्जन्ममृत्युजरादुःखैः जीवन्नेव विमुक्तः सन् अमृतं भूमानन्दलक्षणं कैवल्यमश्नुते ।  
+गुणानेतानतीत्यामृतमश्नुत इति प्रश्नबीजमुपलभ्य गुणातीतलक्षणं तदाचारं गुणत्यागोपायं च बुभुत्सुरर्जुन उवाच—
 </details>
 </details>
 
@@ -156,6 +179,11 @@ Immortality, even in this life, by going beyond the alities-
 कर्तृत्वाभावे। मोक्षधर्मे परमेश्वरस्य कर्तृत्वमुक्तं तद्विरोधश्चेति
 वाक्यशेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The dweller of the body having overcome these three qualities that have displayed themselves in this body becomes free from birth and death, old age and misery, and attains to Amrita (the immortal, i.e., the Para Brahman.)
+</details>
 </details>
 
 </div>
@@ -171,6 +199,26 @@ Immortality, even in this life, by going beyond the alities-
 <details><summary>शङ्करनारायणः</summary>
 
 14.16-20 Karmanah etc. upto asnute. Here, there are certain unconnected verses that have been concocted. They are of the nature of repetition, and hence they have to be necessarily rejected. A mode of life transcending these Strands turn to be nothing but emancipation.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. ३१२) गुणानेतानतीत्य त्रीन् देही देहसमुद्भवान् ।  
+जन्ममृत्युजरादुःखैर्विमुक्तोऽमृतमश्नुते ॥ २० ॥
+
+शरीरविषयादिभावेन परिणताः सर्वे प्रकृतिविकाररूपा  
+भावा देहसमुद्भवाः, सति हि देहे शरीरविषयात्मकत्वेन  
+समुद्भवन्तीति तदात्मनैव उपलभ्यतामभिप्रपद्यन्ते । तत् एतान्  
+प्रतिपादितस्वरूपान् त्रीन् सत्त्वादीन् गुणान्वेदकैकस्वभावात् स्वात्मनो  
+व्यतिरेचनेन अतीत्य निस्तीर्य देही क्षेत्रज्ञस्तद्व्यतिरेचनादेव शरीरादितो  
+निवृत्ताहङ्कारममकाराभिमानत्वात् शुद्धचिन्मात्रस्वभाव एव  
+प्रतिष्ठिततात्त्विकाहङ्कारो गुणमयशरीरादिभावप्रतिबद्धैः  
+जन्ममृत्युजरादुःखैः उत्पादविनाशपरिणामक्लेशैः विमुक्तो  
+विवर्जितः सन् अमृतं परं ब्रह्म परमात्मानं अश्नुते प्राप्नोति  
+तदभेदं गच्छतीत्यर्थः । किमनेन उक्तं भवति । गुणेभ्यः  
+प्रतिपादितस्वरूपेभ्य आत्मनः स्वाभाविकविविक्तत्वभावना  
+भूतप्रकृतेर्मोक्षो, नतु शरीरविषयादिरूपायास्तस्याः  
+परिहारमात्रं मोक्ष इति ॥ २० ॥
 </details>
 </details>
 
@@ -255,6 +303,46 @@ and attains to immortality.
 जन्ममृत्युजरादुःखैः from birth; death; decay and pain; विमुक्तः freed;
 अमृतम् immortality; अश्नुते attains to.Commentary Just as a river is absorbed in the ocean; so also he who has; while still alive; gone beyond the alities which form the seed from which all bodies have sprung and of which they are composed; is absorbed in Me. He ever enjoys the bliss of the Eternal. He attains release or Moksha. He attains to My Being.When the Lord said that the wise man crosses beyond the three alities and attains immortality; Arjuna became inspired with the desire of learning more about it. Just as he has asked a estion about the sage of steady wisdom in chapter II; verse 54; he now asks Lord Krishna about the characteristics of a sage who has crossed over the three alities.
 How does he act What is his conduct or behaviour How has he gone beyond the alities
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Having transcended these three Gunas, which are the cause of this body, the embodied self, bereft of birth, death, old age and misery, attains immortality.
+</details>
+
+<details><summary>Telang</summary>
+
+The embodied (self), who transcends these three qualities, from which bodies are produced, attains immortality, being freed from birth and death and old age and misery. [^telang_14_p1_n1] [^telang_14_p1_n2] [^telang_14_p1_n3] [^telang_14_p1_n4] [^telang_14_p1_n5] [^telang_14_p1_n6] [^telang_14_p1_n7] [^telang_14_p1_n8] [^telang_14_p1_n9] [^telang_14_p1_n10] [^telang_14_p1_n11] [^telang_14_p1_n12] [^telang_14_p1_n13] [^telang_14_p1_n14] [^telang_14_p1_n15]
+
+[^telang_14_p1_n1]: I. e. 'are not destroyed,' Madhusûdana; 'do not fall,' Sankara; are not born,' Srîdhara, and apparently Râmânuga.
+
+[^telang_14_p1_n2]: I. e. the 'nature' spoken of before.
+
+[^telang_14_p1_n3]: These constitute nature. We must understand nature, with Professor Bhândârkar, as the hypothetical cause of the soul's feeling itself limited and conditioned. If nature is understood, as it usually is, to mean matter, its being made up of the qualities is inexplicable. Interpreted idealistically, as suggested by Professor Bhândârkar, the destruction of it spoken of at the close of the last chapter also becomes intelligible. By means of knowledge of the soul, the unreality of these manifestations is understood and nature is destroyed.
+
+[^telang_14_p1_n4]: Pleasure and knowledge appertain to the mind, not the self, hence they are described as constituting bonds, when erroneously connected with the self, Sankara and Srîdhara. They constitute 'bonds,' because the self when brought into contact with them, strives to obtain them, Râmânuga.
+
+[^telang_14_p1_n5]: Carelessness about duty, owing to being intent on something else. Cf. Sutta Nipâta, pp. 51-91; Dhammapada. stanza 21; Kathopanishad, p. 152.
+
+[^telang_14_p1_n6]: The effects of each quality assert themselves, when the other two are held in check.
+
+[^telang_14_p1_n7]: I. e. the senses of perception.
+
+[^telang_14_p1_n8]: Activity = always doing something or another; performance, &c. = rearing large mansions, &c. want of tranquillity = perpetual agitation of mind, 'this I will do now, then, that, and next the other;' desire = to obtain everything that one comes across.
+
+[^telang_14_p1_n9]: I. e. doing absolutely nothing.
+
+[^telang_14_p1_n10]: The highest manifestations of Brahman, viz. the Hiranyagarbha, &c., say Srîdhara and Madhusûdana. Nîlakantha also suggests that 'those who know the highest' means gods.
+
+[^telang_14_p1_n11]: Lower creation, such as birds, beasts, &c.
+
+[^telang_14_p1_n12]: Cf. Sutta Nipâta, p. 16.
+
+[^telang_14_p1_n13]: I. e. are born as gods, &c., middle,' as men, &c.; 'down,' as brutes, &c.
+
+[^telang_14_p1_n14]: I. e. what has been called Kshetragña before, the supervising principle within one.
+
+[^telang_14_p1_n15]: Bodies are developments of the qualities, say the commentators, which is not incompatible with the explanation of qualities given above. As to transcending qualities, cf. p. 48 supra.
 </details>
 </details>
 

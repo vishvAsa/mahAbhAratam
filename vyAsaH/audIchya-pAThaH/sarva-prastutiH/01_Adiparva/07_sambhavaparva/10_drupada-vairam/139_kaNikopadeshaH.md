@@ -37,6 +37,11 @@ title_full = "139 कणिकका धृतराष्ट्रको कू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा पाण्डुसुतान्‌ वीरान् बलोद्रिक्तान् महौजसः।  
@@ -62,6 +67,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'On hearing that the heroic sons of Pandu endued with excess of energy had become so mighty, king Dhritarashtra became very miserable with anxiety. Then summoning unto his side Kanika, that foremost of minister, well-versed in the science of politics and an expert in counsels the king said, 'O best of Brahmanas, the Pandavas are daily overshadowing the earth. I am exceedingly jealous of them. Should I have peace or war with them? O Kanika, advise me truly, for I shall do as thou biddest.
+
+"Vaisampayana continued, 'That best of Brahmanas, thus addressed by the king, freely answered him in these pointed words well-agreeing with the import of political science."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आहूय मन्त्रज्ञं राजशास्त्रार्थवित्तमम्।  
@@ -82,6 +94,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 राजशास्त्रं दण्डनीतिशास्त्रम् ॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मन्त्रिणं सौबलस्य च इत्यत्र मन्त्रिणं दुर्मन्त्रदातारं कलिङ्गमित्यर्थः ।
 </details>
 </details>
 
@@ -123,6 +140,11 @@ _धृतराष्ट्र बोले—_ द्विजश्रेष�
 
 उत्सक्ताः उत्कर्षेण सर्वत्र व्याप्ताः षञ्जसङ्गेऽस्य रूपम् । असूये गुणवत्त्वेऽपि दोषवत्त्वेन पश्यामि । तेभ्य इति चतुर्थ्या तेषु कोपादेवं पश्यामि न तु अज्ञानादिति गम्यते । क्रुधदुहेति स्मरणात् । पाण्डवैः सह सन्धिकारणं विग्रहकारणं वा तयोरन्यतरप्रयोजकं सन्धिविग्रहकारणं त्वं ममाचक्ष्व ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भारद्वाज तदाचक्ष्व इत्यत्र भारद्वाज (भा) भरद्वाजकुलोत्पन्न इति कलिङ्गस्य सम्बुद्धिः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +159,11 @@ _धृतराष्ट्र बोले—_ द्विजश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Listen to me, O sinless king, as I answer thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +184,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O best of Kuru kings, it behoveth thee not to be angry with me after hearing all I say.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 भीमसेनदुर्योधनयोरर्जुनकर्णयोश्च वैरस्याचिकित्स्यत्वादसम्भावनीयं सन्धिं त्यक्त्वा विग्रहमेवाश्रित्याह । नित्यमिति । उद्यतो न तु क्षिप्तो दण्डो येन स तथा । अपकृष्ठान् भीषयेदेव न तुच्छिन्द्यान्न वा उपेक्षेतेति भावः । समेषु नित्यं विवृतपौरुषः स्यात् । समानम् उत्कृष्टं बलं सम्पाद्य हन्यादेवेत्यर्थः । उत्कृष्टेषु च शत्रुषु अच्छिद्रः स्यात् । स्वस्य न्यूनं कोशबलादिकं ते यथा न जानन्तिं तथा स्थेयम् । छिद्रदर्शी दूरामात्यत्वप्रतिकूलदेशावस्थितत्वादीनि च्छिद्राणि तदृर्शी स्यात् । तथा भूत्वा च तदेव विवरमनुसृत्य शत्रुं हन्यादित्याह । परेषां विवरानुग इति ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अच्छिद्रः आच्छादितस्वदोषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +244,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kings should ever be ready with uplifted maces (to strike when necessary), and they should ever increase their prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +304,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 तथा स्वयं सम्यकू कार्त्स्न्येन कृतं निष्पादितं कार्यं तत्करणशीलः स्यात् । शत्रुशेषं नावशेषयेदित्यर्थः । तत्र दृष्टान्तः । कण्टकः इति । दुश्छिन्नः अर्धच्छिन्नःआस्रावं व्रणम् ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रक्षेद्विवृतमात्मन इत्यत्र विवृतं विचारम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -273,6 +320,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Carefully avoiding all faults themselves they should ceaselessly watch over the faults of their foes and take advantage of them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +352,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 उपसंहरति वधमिति कथं वधः कर्तव्य इत्याह सुविदीर्णमिति । सुविक्रान्तमपि शत्रुं काले आपदि आपन्नम् आलभ्य सुविदीर्णं विनष्टं कुर्वीत । तथा सुयुद्धमपि शत्रुम् आपदि काले सुपलायितं कुर्वीत । यस्य च भावेन भावलक्षणमिति सप्तमी । आपदा शत्रोर्विदारणकालो लक्षणीय इत्यर्थः । आपदि आपदीति द्वित्वं यदा शत्रोरापत्तदा तदेत्कर्तव्यं न तु अनुबन्धादिकं सौभ्रात्रादिकं वा विचारयेत् । सार्धश्लोकः ॥१०॥
 
 मध्यमं प्रत्येवमुक्त्वाऽधमोऽपि नोपेक्षणीय इत्याह । नावज्ञेय इति ॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आपदामथ कालेषु इत्यत्र सुविस्सतीर्णं सुविक्रान्तं सुयुद्धकुशलमपलायिनमपि पुरुषम् आपदां कालेषु तस्यापदां कालेषु, अथ तस्मिन्नेव क्षणे हन्यादिति योजना ।
 </details>
 </details>
 
@@ -336,6 +393,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the king is always ready to strike, everybody feareth him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुर्यात् तृणमयं चापं शयीत मृगशायिकाम्।  
@@ -350,6 +412,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अयं शत्रुः चापं तृणमयं तृणवन्निष्प्रयोजनं कुर्यात् । क्षात्रं धर्मं त्यक्त्वा शत्रुगृहे भिक्षाभुगपि स्यादित्यर्थः । ननु सिद्धस्तर्हि पुरुषार्थ इति चेत्तत्राह । शयीत मृगशायिकाम् । मृगहन्तुः शय्यां शयीत शेते । यथा व्याधो मृगान्विश्वासयितुं मृषा निद्राति विश्वस्तेषु च तेषु प्रहरति एवं स हन्तुमेवाकारं गोपयतीत्यर्थः । उप संहरति । सान्त्वेति तु तस्मात् । तमेवं कपटेन वशे स्थितं स्वयमपि सान्त्वादिना विश्वास्य हन्यादेवेत्यर्थः ॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुणात्तृणमयं चाशु इत्यत्र कुणादिति ल्यब्लोपनिमित्ता पञ्चमी । कुणं कृमिविशेषं दृष्टान्तीकृत्य तृणमयं स्वाच्छादकतृणप्रधानो यथा भवति तथा मृतशायिकां मृतस्य शायिकां शयनप्रकारं आश्रित्य शयीत; नानोपायैः स्वमरणं परिहरेदित्यर्थः ।
 </details>
 </details>
 
@@ -404,6 +471,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 बलाधिकमुद्दिश्याह । हन्यादिति । अमित्रं सहजशत्रुं दायादं दानेन तत्परिचारकान्वशीकृत्य विषाद्युपायैर्हन्यात् । तथा सम्प्रति दासभूतमपि पूर्वापकारिणं हन्यादेवेत्युक्तं भवति । अत्रोपायमाह हन्यादिति । परपक्षस्य क्लृप्तान् ऐश्वर्यमन्न्रोत्साहान् ऐश्वर्यं तदीयदुर्गाद्याक्रमणेन । मन्त्रं चारैः । उत्साहमाप्तद्वारा तेजो वधेन । तथा पञ्चैते त्वया यौवराज्याद्भ्रंशनीया इति भावः । तथा पञ्च ‘अमात्यराष्ट्रदुर्गाणि कोशो दण्डश्च पञ्चम' इति प्रकृतिपञ्चकहनने शत्रोरैश्वर्यभ्रंशो भवतीत्यर्थः । दण्डोत्र सैन्यम् । 'साम्ना दानेन भेदेन दण्डेनोद्बन्धनेन वा । विषेण वह्निना वापि प्रकृतीः पञ्च निर्हरेत्' इत्याह सप्तेति । उद्बन्धनं प्रमत्तस्य पाशेन मारणम् । यद्वा उद्बन्धनादिना मूलं शत्रुमेव नाशयेत् ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हन्यात्त्रीन् पञ्च सप्तेति परपक्षस्य सर्वश इत्यत्र परपक्षस्य इति नीतिशास्त्रोक्तप्रकारेण त्रीन् उत्साहशक्तिमन्त्रशक्तिप्रभुशक्त्याख्यान् त्रीन्, इति नीतिशास्त्रोक्तप्रकारेण पञ्च सामदानभेददण्डसेनासन्नाहाख्यान् पञ्च । यद्वा, ‘सहायः साधनोपायो विभागो देशकालयोः । विपत्तेश्च प्रतीकारः सिद्धिः पञ्चाङ्गमित्यपि’ इति वचनात् सहायाद्यङ्गपञ्चकं (वा) । इति नीतिशास्त्रोक्तप्रकारेण सप्त स्वाम्यमात्यजनपददण्डदुर्गकोशमित्राख्यान् सप्त च हन्यादिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -429,6 +501,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 अन्नपानताम्बूलादिद्वारा तद्भृत्यान् भेदयित्वा विषादिना नाशयेत्किमितरैरित्याह । मूलमेवेति ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततोऽन्यानन्तरान् इत्यत्र अन्ते समीपे रमन्त इत्यन्तराः तान् सहायभूतानित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -438,6 +515,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore the king should ever have recourse to chastisement in all he doeth. He should so conduct himself that, his foe may not detect any weak side in him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +566,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But by means of the weakness he detecteth in his foe he should pursue him (to destruction).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्न्याधानेन यज्ञेन काषायेण जटाजिनैः।  
@@ -498,6 +585,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 दम्भादिनापि शत्रुर्जेय इत्याह । अग्न्याधानेनेति ॥१९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लोकं प्रस्तावयित्वैवम् इत्यत्र एवं छद्मकृतपूर्वोक्तजटाजिनाग्निहोत्रादिभिः लोकं प्रस्तावयित्वा विश्वासयित्वा ततः स्वावसरे सति लुप्येत् नाशयेत् ।
 </details>
 </details>
 
@@ -530,6 +622,12 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 अङ्कुशम् अङ्कुशवत्परचित्ताकर्षणम् । शौचमग्न्याधानादि । अत्र दृष्टान्तः । आनाम्येति । आनामयित्वा ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अङ्कुशं शौचमित्याहुः इत्यत्र शौचं छद्मना कृतशौचं अङ्कुशं परवशीकरणहेतुत्वात् अङ्कुशमित्याहुः ।  
+पक्वं पक्वं प्रशातयत् इत्यत्र शातयेत् छिन्द्यात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -539,6 +637,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He should always conceal, like the tortoise concealing its body, his means and ends, and he should always keep back his own weakness from, the sight of others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -604,6 +707,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having begun a particular act, he should ever accomplish it thoroughly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं सान्त्वेन दानेन भेदैर्दण्डेन वा पुनः ॥ २४ ॥  
@@ -636,6 +744,13 @@ _धृतराष्ट्रने पूछा—_ कणिक! साम, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, a thorn, if not extracted wholly, produceth a festering sore. The slaughter of a foe who doeth thee evil is always praiseworthy. If the foe be one of great prowess, one should always watch for the hour of his disaster and then kill him without any scruples. If he should happen to be a great warrior, his hour of disaster also should be watched and he should then be induced to fly. O sire, an enemy should never be scorned, however contemptible. A spark of fire is capable of consuming an extensive forest if only it can spread from one object to another in proximity. Kings should sometimes feign blindness and deafness, for if impotent to chastise, they should pretend not to notice the faults that call for chastisement. On occasions, such as these, let them regard their bows as made of straw. But they should be always on the alert like a herd of deer sleeping in the woods. When thy foe is in thy power, destroy him by every means open or secret. Do not show him any mercy, although he seeketh thy protection. A foe, or one that hath once injured thee, should be destroyed by lavishing money, if necessary, for by killing him thou mayest be at thy ease. The dead can never inspire fear. Thou must destroy the three, five and seven (resources) of thy foes. Thou must destroy thy foes root and branch. Then shouldst thou destroy their allies and partisans. The allies and partisans can never exist if the principal be destroyed. If the root of the tree is torn up, the branches and twigs can never exist as before. Carefully concealing thy own means and ends, thou shouldst always watch thy foes, always seeking their flaws. Thou shouldst, O king, rule thy kingdom, always anxiously watching thy foes. By maintaining the perpetual fire by sacrifices, by brown cloths, by matted locks, and by hides of animals for thy bedding, shouldst thou at first gain the confidence of thy foes, and when thou has gained it thou shouldst then spring upon them like a wolf. For it hath been said that in the acquisition of wealth even the garb of holiness might be employed as a hooked staff to bend down a branch in order to pluck the fruits that are ripe. The method followed in the plucking of fruits should be the method in destroying foes, for thou shouldst proceed on the principle of selection. Bear thy foe upon thy shoulders till the time cometh when thou canst throw him down, breaking him into pieces like an earthen pot thrown down with violence upon a stony surface. The foe must never be let off even though he addresseth thee most piteously. No pity shouldst thou show him but slay him at once. By the arts of conciliation or the expenditure of money should the foe be slain. By creating disunion amongst his allies, or by the employment of force, indeed by every means in thy power shouldst thou destroy thy foe.'
+
+"Dhritarashtra said, 'Tell me truly how a foe can be destroyed by the arts of conciliation or the expenditure of money, or by producing disunion or by the employment of force.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् यथावृत्तं वने निवसतः पुरा ॥ २५ ॥  
@@ -664,6 +779,11 @@ _कणिकने कहा—_ महाराज! इस विषयमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Kanika replied, 'Listen, O monarch, to the history of a jackal dwelling in days of yore in the forest and fully acquainted with the science of politics. There was a wise jackal, mindful of his own interests who lived in the company of four friends, viz., a tiger, a mouse, a wolf, and a mongoose.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -708,6 +828,11 @@ _कणिकने कहा—_ महाराज! इस विषयमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One day they saw in the woods a strong deer, the leader of a herd, whom, however, they could not seize for his fleetness and strength. They thereupon called a council for consultation. The jackal opening the proceedings said, 'O tiger, thou hast made many an effort to seize this deer, but all in vain simply because this deer is young, fleet and very intelligent. Let now the mouse go and eat into its feet when it lieth asleep. And when this is done, let the tiger approach and seize it. Then shall we all, with great pleasure feast on it.' Hearing these words of the jackal, they all set to work very cautiously as he directed. And the mouse ate into the feet of the deer and the tiger killed it as anticipated. And beholding the body of the deer lying motionless on the ground, the jackal said unto his companions, 'Blessed be ye! Go and perform your ablutions. In the meantime I will look after the deer.' Hearing what the jackal said, they all went into a stream.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असकृद् यतितो ह्येष हन्तुं व्याघ्र वने त्वया ॥ २८ ॥  
@@ -741,6 +866,13 @@ _गीदड़ने कहा—_ भाई बाघ! तुमने वन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the jackal waited there, deeply meditating upon what he should do. The tiger endued with great strength, returned first of all to the spot after having performed his ablutions. And he saw the jackal there plunged in meditation. The tiger said, 'Why art thou so sorrowful, O wise one! Thou art the foremost of all intelligent beings. Let us enjoy ourselves today by feasting on this carcass.' The jackal said, 'Hear, O mighty-armed one, what the mouse hath said. He hath even said, O, fie on the strength of the king of the beasts! This deer hath been slain by me. By might of my arm he will today gratify his hunger.' When he hath boasted in such a language, I, for my part, do not wish to touch this food.' The tiger replied, 'If, indeed, the mouse hath said so, my sense is now awakened. I shall, from this day, slay with the might of my own arms, creatures ranging the forest and then feast on their flesh.' Having said this, the tiger went away.
+
+"And after the tiger had left the spot, the mouse came. And seeing the mouse come, the jackal addressed him and said, 'Blest be thou, O mouse, but listen to what the mongoose hath said. He hath even said, The carcass of this deer is poison (the tiger having touched it with his claws). I will not eat of it. On the other hand, if thou, O jackal, permittest it, I will even slay the mouse and feast on him.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -793,6 +925,11 @@ _गीदड़ने कहा—_ भाई बाघ! तुमने वन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing this the mouse became alarmed and quickly entered his hole.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृगालवचनात् तेऽपि गताः सर्वे नदीं ततः।  
@@ -844,6 +981,11 @@ _गीदड़ने कहा—_ भाई बाघ! तुमने वन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after the mouse had gone, the wolf, O king, came there having performed his ablutions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं शोचसि महाप्राज्ञ त्वं नो बुद्धिमतां वरः।  
@@ -884,6 +1026,11 @@ _गीदड़ बोला—_ महाबाहो! चूहेने (त
 
 मृगराजस्य व्याघ्रस्य ॥३६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धिंग्बलं मृगराजस्य इत्यत्र मृगराजस्य व्याघ्रस्य । मृगो हत इत्यत्र मृगः सिंहः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -893,6 +1040,11 @@ _गीदड़ बोला—_ महाबाहो! चूहेने (त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing the wolf come, the jackal said unto him, 'The king of the beasts hath been angry with thee. Evil is certain to overtake thee. He is expected here with his wife. Do as thou pleasest.' Thus was the wolf also, fond of animal flesh, got rid of by the jackal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -921,6 +1073,11 @@ _गीदड़ बोला—_ महाबाहो! चूहेने (त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the wolf fled, contracting his body into the smallest dimensions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -985,6 +1142,11 @@ _गीदड़ बोला—_ चूहा भाई! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was then that the mongoose came. And, O king, the jackal, seeing him come, said, 'By the might of my arm have I defeated the others who have already fled. Fight with me first and then eat of this flesh as you please.' The mongoose replied, 'When, indeed, the tiger, the wolf, and the intelligent mouse have all been defeated by thee, heroes as they are, thou seemest to be a greater hero still. I do not desire to fight with thee.' Saying this, the mongoose also went away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगमांसं न खादेयं गरमेतन्न रोचते।  
@@ -1009,6 +1171,11 @@ _गीदड़ बोला—_ चूहा भाई! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Kanika continued, 'When they all had thus left the place, the jackal, well-pleased with the success of his policy, alone ate up that flesh. If kings always act in this way, they can be happy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1040,6 +1207,11 @@ _गीदड़ बोला—_ चूहा भाई! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus should the timid by exciting their fears, the courageous by the arts of conciliation, the covetous by gift of wealth, and equals and inferiors by exhibition of prowess be brought under thy sway. Besides all this, O king, that I have said, listen now to something else that I say.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमागतमिदं वाक्यमब्रवीज्जम्बुकस्तदा ।  
@@ -1069,6 +1241,11 @@ _गीदड़ बोला—_ चूहा भाई! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Kanika continued, 'If thy son, friend, brother, father, or even the spiritual preceptor, anyone becometh thy foe, thou shouldst, if desirous of prosperity, slay him without scruples.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1190,6 +1367,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By curses and incantations, by gift of wealth, by poison, or by deception, the foe should be slain. He should never be neglected from disdain. If both the parties be equal and success uncertain, then he that acteth with diligence groweth in prosperity. If the spiritual preceptor himself be vain, ignorant of what should be done and what left undone, and vicious in his ways, even he should be chastised. If thou art angry, show thyself as if thou art not so, speaking even then with a smile on thy lips.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लुब्धमर्थप्रदानेन समं न्यूनं तथौजसा।  
@@ -1200,6 +1382,13 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 लोभीको धन देकर तथा बराबर और कमजोरको पराक्रमसे वशमें करे। राजन्! इस प्रकार आपसे नीतियुक्त बर्तावका वर्णन किया गया। अब दूसरी बातें सुनिये॥५१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मृगमांसं न खादेयम् इत्यत्र खादितुं योग्यं खादेयं, अस्मद्विधस्य परम् उत्तममपि तन्मृगमांसं खादेयं न ।
+
+अर्थे पर्यवतिष्ठेरन् इत्यत्र यथा अर्थे पर्यवतिष्ठेरन् तथा कर्तव्या इति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1209,6 +1398,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Never reprove any one with indications of anger (in thy speech).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1296,6 +1490,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O Bharata, speak soft words before thou smitest and even while thou art smiting! After the smiting is over, pity the victim, and grieve for him, and even shed tears.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रुद्धोऽप्यक्रुद्धरूपः स्यात् स्मितपूर्वाभिभाषिता ।  
@@ -1323,6 +1522,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Comforting thy foe by conciliation, by gift of wealth, and smooth behaviour, thou must smite him when he walketh not aright.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्वासयेच्चापि परं सान्त्वधर्मार्थवृत्तिभिः ।  
@@ -1344,6 +1548,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 अस्य एनं विचलिते विचलने सति ॥५७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यदा बिचलितः पथि इत्यत्र विगतं चलितं चलनं यस्य स तथोक्तः पथि चलनासमर्थो यदा तदा पहरेदित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1353,6 +1562,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shouldst equally smile the heinous offender who liveth by the practice of virtue, for the garb of virtue simply covereth his offences like black clouds covering the mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1398,6 +1612,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shouldst burn the house of that person whom thou punishest with death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1455,6 +1674,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thou shouldst never permit beggars and atheists and thieves to dwell in thy kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न विश्वसेदविश्वस्ते विश्वस्ते नातिविश्वसेत्।  
@@ -1507,6 +1731,13 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By a sudden sally or pitched battle by poison or by corrupting his allies, by gift of wealth, by any means in thy power, thou shouldst destroy thy foe. Thou mayest act with the greatest cruelty. Thou shouldst make thy teeth sharp to give a fatal bite. And thou should ever smite so effectually that thy foe may not again raise his head. Thou shouldst ever stand in fear of even one from whom there is no fear, not to speak of him from whom there is such. For if the first be ever powerful he may destroy thee to the root (for thy unpreparedness). Thou shouldst never trust the faithless, nor trust too much those that are faithful, for if those in whom thou confidest prove thy foes, thou art certain to be annihilated. After testing their faithfulness thou shouldst employ spies in thy own kingdom and in the kingdoms of others. Thy spies in foreign kingdoms should be apt deceivers and persons in the garb of ascetics.
+
+Thy spies should be placed in gardens, places of amusement, temples and other holy places, drinking halls, streets, and with the (eighteen) tirthas (viz., the minister, the chief priest, the heir-presumptive, the commander-in-chief, the gate-keepers of the court, persons in the inner apartments, the jailor, the chief surveyor, the head of the treasury, the general executant of orders, the chief of the town police, the chief architect, the chief justice, the president of the council, the chief of the punitive department, the commander of the fort, the chief of the arsenal, the chief of the frontier guards, and the keeper of the forests), and in places of sacrifice, near wells, on mountains and in rivers, in forests, and in all places where people congregate. In speech thou shouldst ever be humble, but let thy heart be ever sharp as razor. And when thou art engaged in doing even a very cruel and terrible act, thou shouldst talk with smiles on thy lips. If desirous of prosperity, thou shouldst adopt all arts--humility, oath, conciliation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्यानेषु विहारेषु देवतायतनेषु च।  
@@ -1534,6 +1765,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Worshipping the feet of others by lowering thy head, inspiring hope, and the like.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाचा भृशं विनीतः स्याद् हृदयेन तथा क्षुरः।  
@@ -1560,6 +1796,13 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, a person conversant with the rules of policy is like a tree decked with flowers but bearing no fruit; or, if bearing fruit, these must be at a great height not easily attainable from the ground; and if any of these fruits seem to be ripe care must be taken to make it appear raw. Conducting himself in such a way, he shall never fade.
+
+Virtue, wealth and pleasure have both their evil and good effects closely knit together. While extracting the effects that are good, those that are evil should be avoided. Those that practise virtue (incessantly) are made unhappy for want of wealth and the neglect of pleasure. Those again in pursuit of wealth are made unhappy for the neglect of two others. And so those who pursue pleasure suffer for their inattention to virtue and wealth. Therefore, thou shouldst pursue virtue, wealth and pleasure, in such a way that thou mayest not have to suffer therefrom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अञ्जलिः शपथः सान्त्वं शिरसा पादवन्दनम्।  
@@ -1584,6 +1827,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With humiliation and attention, without jealousy and solicitous of accomplishing thy purpose, shouldst thou, in all sincerity, consult with the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1631,6 +1879,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 एवं नानोपायैः शत्रूणां दण्डमुक्त्वा नीतिमाह । त्रिवर्ग इति । त्रिवर्गे धर्मार्थकामेषु त्रिविधा त्रिप्रकारा पीडा । एक एकैकेन प्रकारेण पीड्यत इत्यर्थः । तथा अनुपश्चाद्वध्यत इत्यनुबन्धः फलं तदपि तथैव त्रिविधं शुभं पीडास्तु न शुभाः । त्रिवर्गं परस्परापीडया सेवेतेत्यर्थः ॥६९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रिवर्गे त्रिविधा पीडा इत्यत्र त्रिवर्गे धर्मार्थकामे त्रिविधा पीडा अस्ति । यद्वक्ष्यति– ऽधर्मोऽतिचरितः पीडाम्ऽ इत्युत्तरश्लोके । त्रिवर्गे अनुबन्धाः सहकारिणाश्च सन्ति । धर्मे स्नानशौचाद्याः । अर्थे कृषिवाणिज्याद्याः । कामे पुत्रमित्रकलत्राद्याः । धर्मः अतिचरितः अत्यन्तमाचरितः सूर्योदयमारभ्यास्तमयपर्यन्तमाचरित इत्यर्थः । द्वाभ्यां अर्थकामपीडाभ्यां सह पीडां शरीरपीडां प्रयच्छति । शरीरं कृशं स्यात्, अर्थोपि न सिध्येत्, कामोपि न सिध्येदित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1640,6 +1893,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When thou art fallen, thou shouldst raise thyself by any means, gentle or violent; and after thou hast thus raised thyself thou shouldst practise virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1665,6 +1923,13 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that hath never been afflicted with calamity can never have prosperity. This may be seen in the life of one who surviveth his calamities. He that is afflicted with sorrow should be consoled by the recitation of the history of persons of former times (like those of Nala and Rama). He whose heart hath been unstrung by sorrow should be consoled with hopes of future prosperity. He again who is learned and wise should be consoled by pleasing offices presently rendered unto him.
+
+He who, having concluded a treaty with an enemy, reposeth at ease as if he hath nothing more to do, is very like a person who awaketh, fallen down from the top of a tree whereon he had slept.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1692,6 +1957,13 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A king should ever keep to himself his counsels without fear of calumny, and while beholding everything with the eyes of his spies, he should take care to conceal his own emotions before the spies of his enemies. Like a fisherman who becometh prosperous by catching and killing fish, a king can never grow prosperous without tearing the vitals of his enemy and without doing some violent deeds. The might of thy foe, as represented by his armed force, should ever be completely destroyed, by ploughing it up (like weeds) and mowing it down and otherwise afflicting it by disease, starvation, and want of drink. A person in want never approacheth (from love) one in affluence; and when one's purpose hath been accomplished, one hath no need to approach him whom he had hitherto looked to for its accomplishment. Therefore, when thou doest anything never do it completely, but ever leave something to be desired for by others (whose services thou mayest need). One who is desirous of prosperity should with diligence seek allies and means, and carefully conduct his wars. His exertions in these respects should always be guided by prudence. A prudent king should ever act in such a way that friends and foes may never know his motive before the commencement of his acts.
+
+Let them know all when the act hath been commenced or ended, and as long as danger doth not come, so long only shall thou act as if thou art afraid. But when it hath overtaken thee, thou must grapple with it courageously.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा येन केनैव मृदुना दारुणेन च।  
@@ -1717,6 +1989,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who trusteth in a foe who hath been brought under subjection by force, summoneth his own death as a crab by her act of conception.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न संशयमनारुह्य नरो भद्राणि पश्यति।  
@@ -1732,6 +2009,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 संशयं प्राणसङ्कटम् ॥७३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न संशयमस्ततिच् नोइसे प्लचेहोल्देर्रुह्य नरो भद्राणि पश्यति । संशयं तु अनारुह्य गदी जीवति पश्यति इत्यत्र बहुतरनदीप्रवाहे बहुतरवैरिकटके चागते सति तर्तुं शक्यते न वा, जेतुं शक्यते न वेति संशयमस्ततिच् नोइसे प्लचेहोल्देर्रुह्य तरणजयाद्युपायमनालोच्य च औद्धत्यादेव गच्छन् नरो भद्राणि न पश्यति । गदी व्याधिग्रस्तः संशयं अजीर्त्यादिसंशयं आरुह्य तत्परिहर्तुमगदं च स्वीकुर्वन् जीवति, भद्राणि पश्यति च । सर्वकार्येष्वपि विचारपरो भवेदिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1741,6 +2023,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shouldst always reckon the future act as already arrived (and concert measures for meeting it), else, from want of calmness caused by haste, thou mayest overlook an important point in meeting it when it is before thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1757,6 +2044,12 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 परिभवेत् शोकेन तमतीतेन नलरामाद्याख्यानेन । अनागतेन । कालान्तरे तव श्रेयो भविष्यतीत्याशाप्रदर्शनेन । पण्डितं प्रत्युत्पन्नेन वर्तमानेन धनादिना सान्त्वयेत् ॥७४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यस्य बुद्धिः परिभवेत्तमतीतेन सान्त्वयेत् । अनागतेन दुर्बुद्धिं प्रत्युत्पन्नेन पण्डितम् इत्यत्र यस्य अज्ञस्य बुद्धिः उपरितनकार्यात् परिभवेत् निवृत्ता भवेत् कृतेऽपि फलं भविष्यति न वेति भीत्या प्रागेव  
+कुण्ठिता स्यात् तं अतीतेन अतीतकृतकर्मफलेन सान्त्वयेत् । दुर्बुद्धिं पूर्वकृतकर्मणां क्वचित्फलादर्शनात् निष्फलमेवेदमिति दुर्बुद्धिमन्तं कुतर्किणं अनागतेन फलेन सान्त्वयेत् यथा पुत्रेष्टिकृतः एकपुत्रनाशेऽपि पुनर्जीवित्युत्रान्तरं जायते तथा तवापि अनुकूलकालाद्यभावेन सकृत्फलाभावेऽपि कालान्तरे फलं भविष्यतीति सान्त्वयेत् । स्वानिष्टं स्वकृतपापफलमिति जानन्तं पण्डितं तु प्रत्युत्पन्नेन तात्कालिकफलेनैव सान्त्वयेदित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1766,6 +2059,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A person desirous of prosperity should always exert with prudence, adopting his measures to time and place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1791,6 +2089,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He should also act with an eye to destiny as capable of being regulated by mantras and sacrificial rites; and to virtue, wealth, and pleasure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1848,6 +2151,13 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is well-known that time and place (if taken into consideration) always produce the greatest good. If the foe is insignificant, he should not yet be despised, for he may soon grow like a palmyra tree extending its roots or like a spark of fire in the deep woods that may soon burst into an extensive conflagration. As a little fire gradually fed with faggots soon becometh capable of consuming even the biggest blocks, so the person who increaseth his power by making alliances and friendships soon becometh capable of subjugating even the most formidable foe. The hope thou givest unto thy foe should be long deferred before it is fulfilled;
+
+and when the time cometh for its fulfilment, invent some pretext for deferring it still. Let that pretext be shown as founded upon some reason, and let that reason itself be made to appear as founded on some other reason. Kings should, in the matter of destroying their foes, ever resemble razors in every particular; unpitying as these are sharp, hiding their intents as these are concealed in their leathern cases, striking when the opportunity cometh as these are used on proper occasions, sweeping off their foes with all their allies and dependants as these shave the head or the chin without leaving a single hair. O supporter of the dignity of the Kurus, bearing thyself towards the Pandavas and others also as policy dictateth, act in such a way that thou mayest not have to grieve in future. Well do I know that thou art endued with every blessing, and possessed of every mark of good fortune. Therefore, O king, protect thyself from the sons of Pandu!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्शितं व्याधितं क्लिन्नमपानीयमघासकम् ।  
@@ -1872,6 +2182,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, the sons of Pandu are stronger than their cousins (thy sons); therefore, O chastiser of foes, I tell thee plainly what thou shouldst do.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1999,6 +2314,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen to it, O king, with thy children, and having listened to it, exert yourselves (to do the needful).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनागतं हि बुध्येत यच्च कार्यं पुरः स्थितम्।  
@@ -2024,6 +2344,11 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, act in such a way that there may not be any fear for thee from the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2152,6 +2477,13 @@ _कणिक कहते हैं—_ इस प्रकार उन सब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, adopt such measures consonant with the science of policy that thou mayest not have to grieve in the future.'
+
+"Vaisampayana continued, 'Having delivered himself thus Kanika returned to his abode, while the Kuru king Dhritarashtra became pensive and melancholy.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

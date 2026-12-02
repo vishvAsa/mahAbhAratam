@@ -41,6 +41,11 @@ title = "53 श्रुतिविप्रतिपन्ना ते"
 
 2.53 Here 'Sruti' means hearing (and not the Veda). When your intellect, which, by hearing from us, has become specially enlightened, having for its object the eternal, unsurpassed and subtle self - which belongs to a class different from all other entities -, then the intellect is firmly fixed, i.e., in a single psychosis and stands unshaken. In such a concentrated mind, purified by the performance of duties without attachment, will be generated true Yoga, which consists in the vision of the self. What is said is this: Karma Yoga, which presupposes the knowledge of the real nature of the self obtained from the scriptures, leads to a firm devotion to knowledge known as the state of firm wisdom; and the state of 'firm wisdom;' which is in the form of devotion to knowledge, generates the vision of the self; this vision is here called Yoga. Arjuna, thus taught, estions about the nature of 'firm wisdom' which constitutes the means for the attainment of Yoga and which itself is attainable through Karma Yoga which consists in work with detachment, and also about the mode of behaviour of a man of 'firm wisdom.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'When thy reason (or will), enlightened by thy hearing (us), can unshakably be rested in thy mind, then shalt thou attain to 'yoga.'footnote{This verse is aphoristic of all the Yoga philosophy. See Introduction.}
+</details>
 </details>
 
 </div>
@@ -167,6 +172,7 @@ supreme Goal.\] asked:
 भविष्यसीत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - ५३</summary>
 
 ‘श्रुती’ति श्लोकमवतारयति— मोहेति। आत्मानात्मविवेकाच्छादकस्य मोहकलिलस्यात्यये नाशे सति आत्मानात्मविवेक- रूपा प्रज्ञा लभ्यते पुंसा। तादृशश्च पुरुषः कर्मयोगजं परमार्थयोगं सांख्ययोगरूपं फलं कदा प्राप्स्यसि? इत्येतदहं वच्मि, तत् त्वं शृणु; श्रुतिविप्रतिपन्ना ते बुद्धिः यदा निश्चला सती समाधावचला सती स्थास्यति, तदा योगमवाप्स्यसीत्यन्वयः। अनेकेषां साध्यानां साधनानां सम्बन्धानां च प्रकाशनं याभिस्ताभिः श्रुतिभिः प्रवृत्तिनिवृत्तिलक्षणैः श्रवणैः, प्रवृत्तिनिवृत्ती लक्षणं स्वरूपं येषां तैः तथोक्तैर्वेदैः हेतुभिः विप्रतिपन्ना विप्रतिपत्तिं प्राप्ता नानाप्रतिपन्ना बहुभेदं प्राप्तेत्यर्थः। प्रवृत्तिनिवृत्तिधर्मप्रतिपादकवेदश्रवणात् ‘किं कर्म कुर्याम् , किंवा प्रव्रजेयम् , किंवा वनं विशेयम्? कर्मस्वपि किं काम्यानि कुर्याम् , अथवा नित्यानि?’ इत्येवं बहुविधविकल्पान् प्राप्तेति भावः। निश्चलाचलपदयोः पौनरुक्त्यं वारयति—विक्षेपेति। विक्षेपो बुद्धेरात्मस्वरूपात् प्रच्युतिः, विषयचिन्तेति यावत्। तत्रापीति। आत्मन्यपीत्यर्थः। विकल्पो बुद्धिवृत्तिः। विवेकप्रज्ञाम् ‘अयमात्मा, इदमनात्मा’ इति विवेकरूपं ज्ञानम्। यावदर्थमाह— समाधिमिति। चित्तसमाधानमित्यर्थः। निर्विकल्पसमाधिमिति यावत्। सुषुप्ताविव लयरहितं, जाग्रत्स्वप्नयोरिव विक्षेपरहितम् ‘अहं ब्रह्म’ इत्याकारकवृत्तिशून्यं च सदन्तःकरणं यत् केवलमात्मस्वरूपानुसन्धानपरं वर्तते, तदेव निर्विकल्पसमाधिरिति फलितार्थः। यदा स्वस्यान्तःकरणं निर्विकल्पं निर्विक्षेपं च सदात्मनि स्थिरं वर्तते, तदा निर्विकल्पसमाधिशाल्यहमिति ज्ञातव्यं त्वयेति श्लोकनिष्कृष्टार्थः। निर्विकल्पसमाधावात्मस्वरूपसाक्षात्कारे सति ‘अयमात्मा, इदमनात्मा’ इति विवेकः सुखेन भवति पुंस इति भावः। एतेन ज्ञानयोगस्य समाधिरेव परा काष्ठेति सूचितम्। न च यमनियमाद्यष्टाङ्गलक्षणयोगस्यैव समाधिः परा काष्ठेति वाच्यम् ; मनःसंयमसाध्यस्य समाधेः सांख्ययोगयोरुभयोरपि परमावधित्वात्। मनःसंयमस्तु केषाञ्चित् प्राणायामादियोगसाध्यः, केषाञ्चिदात्मानात्मविवेचनरूपसांख्य- साध्य इति विवेकः। अत एव ‘एकं सांख्यं च योगं च यः पश्यति स पश्यति’ इति वक्ष्यति भगवान्। 
@@ -182,6 +188,23 @@ supreme Goal.\] asked:
 [^१_१२१]: निर्विकल्पसमाधेः ब्रह्मात्मसाक्षात्कारस्य च एकविषयकत्वेऽपि प्रमाणजन्यत्वेन ब्रह्मात्मसाक्षात्कारस्याविद्यानिवर्तकत्वं विशेषः ब्रह्मानन्दीयादौ निरूपितः।
 
 [[१२१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When thy mind, perplexed by what thou hast heard, shall stand firm and steady in the Self, then wilt thou attain Yoga.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+श्रुतीति । ऋगादिभिः श्रुतिभिः कुत्रचित्कर्मविशेषास्तत्फलविशेषास्तन्महत्त्वविशेषाः प्रतिपाद्यन्ते, कुत्रचिदुपास्तिविशेषास्तत्फलविशेषास्तन्महत्त्वविशेषाः प्रतिपाद्यन्ते, कुत्रचिद्ब्रह्म सगुणं तन्माहात्म्यं तत्फलस्य औत्कृष्ट्यं च प्रतिपाद्यते, कुत्रचिन्निर्गुणं ब्रह्म तज्ज्ञानं तन्माहात्म्यं तत्फलप्राशस्त्यं च प्रतिपाद्यते । एतत्सर्वं श्रुतवतो विप्रतिपत्तिः— किं सर्वेषां प्राधान्यं, उत सगुणस्य, उत निर्गुणस्य, उतोभयेषामित्येवं श्रुतिवाक्यैर्विप्रतिपन्ना संशयाविष्टा बहुविक्षेपवती ते बुद्धिः प्रज्ञया शास्त्रं सर्वमवलोक्य श्रुतिस्मृतियुक्तिबलेन गुरूपदेशेन च ‘सर्वे वेदा यत्पदमामनन्तिऽ इति न्यायेन सर्वस्यापि शास्त्रस्य महत्तात्पर्यं निर्विशेषे एव ब्रह्मणि पर्यवसितमिति परिज्ञाय विप्रतिपत्तीः सर्वाः परित्यज्य निश्चला निर्विशेषा भूत्वा समाधौ समाधीयते चित्तमस्मिन्निति समाधिःपरंब्रह्म तस्मिन् तदाकारेणैवाचला चलनहेतूनां बाह्यवासनानां नाशांदविक्रिया निश्चला सती यदा स्थास्यति तदा योगं प्रज्ञास्थैर्यलक्षणमवाप्स्यसि । यद्वा ऽसत्यं ज्ञानमनन्तं ब्रह्मऽ, ऽसर्वं ब्रह्मैतदात्म्यमिदं सर्वंऽ, ऽसद्भीदं सर्वं चिद्दीदं सर्वंऽ, ऽतत्त्वमसिऽ, ऽअयमात्माब्रह्मऽ, ऽतदेतद्ब्रह्मापूर्वमनपरमनन्तरमबाह्यंऽ, ऽब्रह्मैवेदं सर्वंऽ इत्यादिश्रुतिभिः सर्वस्य ब्रह्ममात्रत्वप्रतिपत्तिजनकाभिर्विशेषप्रतिपत्तिमती या सा श्रुतिविप्रतिपन्ना सर्वे ब्रह्मैवेति श्रुतिभिः संभावितविशिष्टज्ञानवतीत्यर्थः । ततएव निश्चला विक्षेपनिर्मुक्ता । नहि परमाप्तवाक्यश्रवणेन वाप्यधिष्ठानसंदर्शनेन वा सद्बुद्धेर्विप्रतिपत्तिर्विक्षेपो वा संभवति । अत एवं सम्यक्श्रवणेन मननेन च संपन्ना ते बुद्धिः समाधावसंप्रज्ञाताख्ये अचला निर्वातस्थदीपवन्निश्चला निष्कम्पा भूत्वा यदा यस्मिन्काले चित्तपरिपाकावस्थायां स्थास्यति स्थिता भविष्यति तदा त्वं योगं ज्ञानयोगमप्रतिबद्धं प्राप्स्यसि । योगारूढो भविष्यसीत्यर्थः ।  
+श्रवणमननाभ्यां विज्ञातात्मतत्त्वस्य विदुषः समाधिना प्रज्ञास्थैर्यसिद्धिं श्रुत्वा स्थितप्रज्ञस्य लक्षणं विज्ञातुकामोऽर्जुनः पृच्छति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+श्रुतीति । वैदिकलौकिकानुकूलानेकसाध्यसाधनप्रवृत्तिनिवृत्तिप्रकाशकश्रुतिभिः वेदवाक्यश्रवणैः पुरा विप्रतिपन्ना विक्षिप्ता बुद्धिः ते तव यदा यस्मिन्काले विक्षेपद्वयविकलत्वात् निश्चला संशयविपर्यासहेतुकामसंकल्परहितत्वादचला सती, समाधीयते ऽस्मिन् स्वाज्ञानतत्कार्यजातमिति समाधिरन्तःकरणम्, तद्भावाभावप्रकाशकः प्रत्यगात्मा वा ; तस्मिन्समाधौ स्थास्यति स्थिरीभूता भविष्यति, तदा तस्मिन्काले विवेकवैराग्यसत्कृतनिष्कामकर्मयोगप्राप्यं सांख्ययोगं तत्फलभूतं प्रत्यक्परचितोर्योगं वा अवाप्स्यसि ।  
+पूर्वश्लोके भगवदुक्तप्रश्नबीजावष्टम्भतः तत्त्वज्ञलक्षणं जिज्ञासुरर्जुन उवाच—
 </details>
 </details>
 
@@ -218,6 +241,11 @@ supreme Goal.\] asked:
 प्राप्तफलः। योगशब्देन तत्फलमुपलक्ष्यत इति भावः।
 श्लोकद्वयेप्येतदवस्थाप्राप्तिर्योगानुष्ठानावधिरिति तात्पर्यम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+When thy reason at conflict with Srutis shall stand unshaken (and) when in deep meditation it shall be unperturbed, then shalt thou attain unto Yoga.
+</details>
 </details>
 
 </div>
@@ -233,6 +261,29 @@ supreme Goal.\] asked:
 <details><summary>शङ्करनारायणः</summary>
 
 2.52-53 Yada te etc. Sruti-etc. At the time, when the determining facult with regard to the Yoga is attained, the clear sign of recognizing it, is this : An attitude of futility about the revealed literature that has to be listened to, that has been listened to and that is being declared. What has been declared by the above is this : 'This present view of yours about the ruination of your race is out of place and it is due to the influence of your deceptive notion, born of mental impressions created by your listening to the teachings of those scriptures that favour the observers who are fallen deep into the course of ignorance. But, that view shall vanish when the respect for such a teaching disappears.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+श्रुतिविप्रतिपन्ना ते यदा स्थास्यति निश्चिता ।  
+समाधावचला बुद्धिस्तदा योगमवाप्स्यसि ॥ ५५ ॥
+
+यदा यस्मिन् काले त्वम् अस्य उपदिष्टस्य ज्ञानस्य  
+उपपन्नत्वमात्रप्रतिपत्त्या मोहकलिलं  
+अनादिजन्माभ्यस्तदेहाद्यात्मप्रत्ययस्वरूपमज्ञानकर्दमं  
+व्यतितरिष्यसि विपर्ययत्वप्रतिपत्त्या लङ्घयिष्यसि तदा इदं श्रुतम्,  
+इदं श्रोतव्यमितिसंशयाविष्टजनोचितयोर्नानाशास्त्रविषययोः  
+श्रोतव्यश्रुतयोः निर्वेदं विरागं
+
+प्. ५०) गमिष्यसि ॥ ततश्च निश्चयाभावात्, इदं श्रुतम्, इदं  
+श्रोतव्यमितिविचिकित्साविष्टतया या श्रुतिर्नानाशास्त्रश्रवणं, तस्या  
+अनुपादेयत्वात् विप्रतिपन्ना प्रतिकूला सती तव मतिः निश्चिता  
+यथोक्तात्मज्ञाननिवृत्तसंदेहा, अत एव अचला विकल्पैर्बलवद्भिरपि  
+अप्रकम्प्या सती यदा स्थास्यति अस्मिन् समाधौ स्थितिं प्रतिष्ठां  
+लप्स्यते तदा अनेन क्रमेण यथोक्तं योगं कर्मसमाधिलक्षणम्  
+अवाप्स्यसि प्रतिपत्स्यसे ॥ ५५ ॥  
+अथ ते तदा मतिः स्थास्यति इति भगवद्वचनं श्रुत्वा,  
+स्थितप्रज्ञत्वस्य सम्यक् तत्त्वमनवगच्छन्
 </details>
 </details>
 
@@ -314,6 +365,16 @@ stands unperturbed in blissful contemplation of the Infinite, then hast thou att
 steady; बुद्धिः intellect; तदा then; योगम् Selfrealisation; अवाप्स्यसि
 (thou) shalt attain.Commentary When your intellect which is tossed about by the conflict of opinions regarding the Pravritti Marga (the path of action) and the Nivritti Marga (the path of retirement or renunciation)
 has become immovable without distraction and doubt and firmly established in the Self; then thou shalt attain Selfrealisation or knowledge of the Self (AtmaJnana).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When your understanding (now) perplexed by hearing will rest in Samādhi (the Lord), unwavering and steady, then you shall attain Yoga.
+</details>
+
+<details><summary>Telang</summary>
+
+When your mind, confounded by what you have heard, will stand firm and steady in contemplation, then will you acquire devotion.
 </details>
 </details>
 

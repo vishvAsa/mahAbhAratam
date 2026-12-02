@@ -39,6 +39,11 @@ title_full = "059 जूएके अनौचित्यके सम्बन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"The sons of Pritha with Yudhishthira at their head, having entered that assembly house, approached all the kings that were present there. And worshipping all those that deserved to be worshipped, and saluting others as each deserved according to age, they seated themselves on seats that were clean and furnished with costly carpets.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविश्य तां सभां पार्था युधिष्ठिरपुरोगमाः।  
@@ -77,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After they had taken their seats, as also all the kings, Sakuni the son of Suvala addressed Yudhishthira and said, 'O king, the assembly is full. All had been waiting for thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु तत्रोपविष्टेषु सर्वेष्वथ नृपेषु च।  
@@ -101,6 +111,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let, therefore, the dice be cast and the rules of play be fixed, O Yudhishthira.'
+
+'Yudhishthira replied, 'Deceitful gambling is sinful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +149,11 @@ _शकुनि बोला—_ महाराज युधिष्ठिर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no Kshatriya prowess in it. There is certainly no morality in it. Why, then, O king, dost thou praise gambling so? The wise applaud not the pride that gamesters feel in deceitful play.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृतिर्देवनं पापं न क्षात्रोऽत्र पराक्रमः।  
@@ -156,6 +178,13 @@ _युधिष्ठिरने कहा—_ राजन्! जूआ त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Sakuni, vanquish us, not like a wretch, by deceitful means.'
+
+Sakuni said,--'That high-souled player who knoweth the secrets of winning and losing, who is skilled in baffling the deceitful arts of his confrere, who is united in all the diverse operations of which gambling consisteth, truly knoweth the play, and he suffereth all in course of it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +253,11 @@ _शकुनि बोला—_ जिस अंकपर पासा पड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Pritha, it is the staking at dice, which may be lost or won that may injure us. And it is for that reason that gambling is regarded as a fault. Let us, therefore, O king, begin the play. Fear not. Let the stakes be fixed. Delay not!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षग्लहः सोऽभिभवेत् परं न-  
@@ -247,6 +281,11 @@ _शकुनि बोला—_ जिस अंकपर पासा पड�
 
 यत्तु देवनं पापमित्युक्तं तत्राह अक्षग्लह इति । पाशाधीनो ग्लहः पणो जयपराजयरूपो व्यवहारः स प्रतिकूलश्चेत् नः युष्माकम् अस्माकं च दीव्यतां मध्ये परम् अभिभवेत् । तेनैव अक्षग्लहेनैव दोषः पराभवाख्यो भवति नत्वत्र स्वेच्छया कपटं कर्तुं शक्यं दैवाधीनत्वादक्षपातस्येत्यर्थः । पाणं पणनीयं द्रव्यं च कुरुष्व । वचनेन प्रत्यक्षेण वा पुरः कुरुष्वेत्यर्थः ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अक्षग्रह इत्यत्र सः अक्षग्रहः अक्षेषु क्रियमाणः पणः अभिभवेत् पराभवं प्रापयेत् । तेनैव पराभवाख्यकारणेनैव कालः विहारकालः भवति । इदं पराभवप्रापणं आत्थ ३ ‘अमार्गेण नोऽजैषीरि’ति वदताऽमार्गेण जयस्य त्वयैवोक्तत्वादिति भावः । पाणं पणं कुरुष्वेति क्रियावृत्त्या योजना ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -263,6 +302,11 @@ _शकुनि बोला—_ जिस अंकपर पासा पड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said,--'That best of Munis, Devala, the son of Asita, who always instructeth us about all those acts that may lead to heaven, hell, or the other regions, hath said, that it is sinful to play deceitfully with a gamester. To obtain victory in battle without cunning or stratagem is the best sport. Gambling, however, as a sport, is not so.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +327,12 @@ _युधिष्ठिरने कहा—_ मुनिश्रेष्�
 
 द्विविधं देवनम् अक्षैः शास्त्रैश्च । तत्राद्यम् इति ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इमानि शोकद्वाराणि इत्यत्र यः मायया कितवैः सह इदं पापं देवनं सदा सञ्चरते, सः इमानि शोकद्वाराणि वित्तव्ययपापादीनि सञ्चरते गम्यगाचरति । युद्धधर्मेण जयस्तु जय एव । तत् तस्मात्कारणात् तत् युद्धमेव परं उत्तमम् । भाषाभिः म्लेच्छादिभाषाभिः नेच्छन्ति व्यवहर्तुं  
+नेच्छन्ति । शिक्षितुं दुर्जनान् शिक्षितुम् । तत् विद्वान् त्वं मातिदेवीः अति धर्ममतिक्रम्य मा देवीः मा जैषीश्च । निकृतेः कापट्यात् कृतेन एतेन देवनेन तव वित्तं अस्य दुर्योधनस्य अद्य युज्यते किमिति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -292,6 +342,11 @@ _युधिष्ठिरने कहा—_ मुनिश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those that are respectable never use the language of the Mlechchas, nor do they adopt deceitfulness in their behaviour. War carried on without crookedness and cunning, this is the act of men that are honest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +379,11 @@ _युधिष्ठिरने कहा—_ मुनिश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not, O Sakuni, playing desperately, win of us that wealth with which according to our abilities, we strive to learn how to benefit the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तितो ब्राह्मणान् नूनं रक्षितुं प्रयतामहे।  
@@ -355,6 +415,11 @@ _युधिष्ठिरने कहा—_ मुनिश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even enemies should not be vanquished by desperate stakes in deceitful play. I do not desire either happiness or wealth by means of cunning. The conduct of one that is a gamester, even if it be without deceitfulness, should not be applauded.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृत्या कामये नाहं सुखान्युत धनानि वा।  
@@ -385,6 +450,11 @@ _युधिष्ठिरने कहा—_ मुनिश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sakuni said,--'O Yudhishthira, it is from a desire of winning, which is not a very honest motive, that one high-born person approacheth another (in a contest of race superiority).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोत्रियः श्रोत्रियानेति निकृत्यैव युधिष्ठिर।  
@@ -400,6 +470,11 @@ _शकुनि बोला—_ युधिष्ठिर! श्रोत�
 
 निकृत्या जिगीषाख्येन नचिकर्मणा । 'बहूनि मे अकृता कर्त्वानि युध्यैत्वेन सन्त्वेन पृच्छै' इति मन्त्रवर्णात् युद्धेन वादेन वा जिगीषा नीचमेव कर्म । तथापि जनाः व्यावहारिका लोकास्ते जिगीषया शत्रुं प्रति गतिं निकृतिं नीचकर्मत्वेन नाहुः । श्रुतेर्विरक्तविषयत्वादित्यर्थः । अकृता वर्तुमयोग्यानि कर्त्वानि कर्तव्यानि भविष्यन्ति । तान्येवाह त्वेन एकेन युध्यै स्वेन सम्पृच्छै इति श्रुत्यर्थः ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अश्रोत्रियः श्रुतितत्त्वमजानानः । सुतः पुत्रः, तं यः श्रोत्रियः निकृत्या अभ्येति, यो विद्वान् अविदुषः निकृत्या अभ्येति, तामेव निकृतिमाहुः । अन्यैः सह निकृतिः न दोषायेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -409,6 +484,11 @@ _शकुनि बोला—_ युधिष्ठिर! श्रोत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So also it is from a desire of defeating, which is not a very honest motive, that one learned person approacheth another (in a contest of learning). Such motives, however, are scarcely regarded as really dishonest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +515,13 @@ _शकुनि बोला—_ युधिष्ठिर! श्रोत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So also, O Yudhishthira, a person skilled at dice approacheth one that is not so skilled from a desire of vanquishing him. One also who is conversant with the truths of science approacheth another that is not from desire of victory, which is scarcely an honest motive. But (as I have already said) such a motive is not really dishonest. And, O Yudhishthira, so also one that is skilled in weapons approacheth one that is not so skilled; the strong approacheth the weak. This is the practice in every contest. The motive is victory, O Yudhishthira. If, therefore, thou, in approaching me, regardest me to be actuated by motives that are dishonest, if thou art under any fear, desist then from play.'
+
+"Yudhishthira said,--'Summoned, I do not withdraw.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +581,11 @@ _शकुनि बोला—_ युधिष्ठिर! श्रोत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is my established vow. And, O king, Fate is all powerful. We all are under the control of Destiny.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहूतो न निवर्तेयमिति मे व्रतमाहितम्।  
@@ -526,6 +618,11 @@ _युधिष्ठिरने कहा—_ राजन्! मैं ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With whom in this assembly am I to play? Who is there that can stake equally with me? Let the play begin.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् समागमे केन देवनं मे भविष्यति।  
@@ -556,6 +653,11 @@ _युधिष्ठिरने कहा—_ राजन्! मैं ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana said,--'O monarch, I shall supply jewels and gems and every kind of wealth. And it is for me that this Sakuni, my uncle, will play.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं दातास्मि रत्नानां धनानां च विशाम्पते ॥ २० ॥  
@@ -580,6 +682,11 @@ _दुर्योधन बोला—_ महाराज! दाँवप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said,--'Gambling for one's sake by the agency of another seemeth to me to be contrary to rule. Thou also, O learned one, will admit this. If, however, thou art still bent on it, let the play begin.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

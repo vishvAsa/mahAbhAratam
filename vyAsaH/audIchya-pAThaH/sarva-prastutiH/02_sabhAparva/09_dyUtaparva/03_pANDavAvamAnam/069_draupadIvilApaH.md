@@ -52,6 +52,11 @@ _द्रौपदी बोली—_ हाय! मेरा जो कार
 
 पुरस्तादिति । तावत्प्रतीक्ष दुःप्रज्ञ दुःशासननराधमेत्यतः परं पुरस्तादिति पठन्ति केचित् । प्रतीक्ष प्रतीक्षस्व ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुरस्तात्करणीयम् इत्यत्र कार्यं दुःशासनहस्तच्छेदाख्यकार्यम् । विह्वला कृताऽस्मीति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -86,6 +91,11 @@ _द्रौपदी बोली—_ हाय! मेरा जो कार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 3–6)</summary>
+
+Vaisampayana said,--"The kings present in that assembly, from tear of Duryodhana, uttered not a word, good or ill, although they beheld Draupadi crying piteously in affliction like a female osprey, and repeatedly appealing to them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +200,11 @@ _द्रौपदीने कहा—_ हा! मैं स्वयंव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 7–8)</summary>
+
+And the son of Dhritarashtra beholding those kings and sons and grand sons of kings all remaining silent, smiled a little, and addressing the daughter of the king of Panchala, said,--O Yajnaseni, the question thou hast put dependeth on thy husbands--on Bhima of mighty strength, on Arjuna, on Nakula, on Sahadeva. Let them answer thy question. O Panchali, let them for thy sake declare in the midst of these respectable men that Yudhishthira is not their lord, let them thereby make king Yudhishthira the just a liar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृष्यन्ति कुरवश्चेमे मन्ये कालस्य पर्ययम्।  
@@ -235,6 +250,11 @@ _द्रौपदीने कहा—_ हा! मैं स्वयंव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 9–10)</summary>
+
+Thou shalt then be freed from the condition of slavery. Let the illustrious son of Dharma, always adhering to virtue, who is even like Indra, himself declare whether he is not thy lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्म्यां स्त्रियं सभां पूर्वे न नयन्तीति नः श्रुतम्।  
@@ -244,6 +264,13 @@ _द्रौपदीने कहा—_ हा! मैं स्वयंव�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मैंने सुना है, पहले लोग धर्मपरायणा स्त्रीको कभी सभामें नहीं लाते थे, किंतु इन कौरवोंके समाजमें वह प्राचीन सनातनधर्म नष्ट हो गया है॥९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यत् यस्मात् इदं द्यूतम् ।
+
+धर्मं स्त्रियः सभां पूर्णाम् इत्यत्र ‘स्याद्धर्ममस्त्रियाम्’ इत्यभिधानात् धर्ममिति नपुंसकम् । नयन्तीति नञः सम्बन्धः ।
 </details>
 </details>
 
@@ -270,6 +297,11 @@ _द्रौपदीने कहा—_ हा! मैं स्वयंव�
 
 पाण्डूनां पाण्डवानाम् । आर्षस्तद्धितलुक्। पार्षतस्य धृष्टद्युम्नस्य । कथम् इयां प्राप्नुयाम् ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पार्थिवानां सभामिमाम् इत्यत्र कथं नीतेति योग्यक्रियया सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -279,6 +311,11 @@ _द्रौपदीने कहा—_ हा! मैं स्वयंव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At his words, accept thou the Pandavas or ourselves without delay.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +336,11 @@ _द्रौपदीने कहा—_ हा! मैं स्वयंव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 12–13)</summary>
+
+Indeed, all the Kauravas present in this assembly are floating in the ocean of thy distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +393,11 @@ _द्रौपदीने कहा—_ हा! मैं स्वयंव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with magnanimity, they are unable to answer thy question, looking at thy unfortunate husbands.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तवानस्मि कल्याणि धर्मस्य परमा गतिः।  
@@ -370,6 +417,11 @@ _भीष्मजीने कहा—_ कल्याणि! मैं प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 15–17)</summary>
+
+Vaisampayana continued,--"Hearing these words of the Kuru king, all who were present in the assembly loudly applauded them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +463,11 @@ _भीष्मजीने कहा—_ कल्याणि! मैं प�
 
 ननु बलवत्तरस्त्वमेव सत्यं ब्रूहीत्यत आह नेति । विवेक्तुं विविच्य वक्तुम् । अयमस्याशयः यद्येतामजितासीति वक्ष्ये तदा न्यायं विना पीडितैषा सद्यः कोपेन कौरवान्नाशयेत् । तथा च द्रौपद्यपमानजो वा कुरुनाशजो वा दोषो महानिति संशये धर्मतत्त्वस्य सूक्ष्मत्वाद्दुर्विवेकत्वम् । देवकार्यमेव कौरवनाशेन भवतीत्यशक्यम् । सर्वेषां वध्यानामिह सम्प्रयोगाभावात् गहनमिदम् । पाण्डवानामशस्त्रत्वात् परदासत्वाच्च । तत्स्वामिनां कौरवाणां नाशनं द्रौपद्या अपि दोषाय स्वामि स्वामिनाशस्य सुतरामकार्यत्वादिति हेतुत्रयं विविच्याकथने इति ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कार्यस्यास्य च गौरवात् इत्यत्र अस्य भविष्यतः भूभारहरणार्यस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -446,6 +503,11 @@ _भीष्मजीने कहा—_ कल्याणि! मैं प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And shouting approvingly, they made signs unto one another by motions of their eyes and lips. And amongst some that were there, sounds of distress such as 'O! and 'Alas!" were heard.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलेषु जाताः कल्याणि व्यसनैराहता भृशम्।  
@@ -467,6 +529,11 @@ _भीष्मजीने कहा—_ कल्याणि! मैं प�
 
 इदमेव वृत्तं तद्भर्तारोप्यास्थिता अतस्त्वमपि तथैवातिष्ठस्वेति द्वाभ्यामाह कुलेष्विति ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुले जाता इत्यत्र भृशं व्यसनाभ्यागता एते धर्मान्मार्गान्न च्यवन्ते । ‘वधूर्जाया स्नुषा’ इत्यभिधानात् त्वं नः अस्माकं सर्वेषां वधूः स्नुषा यथा तथा भवसीति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -476,6 +543,11 @@ _भीष्मजीने कहा—_ कल्याणि! मैं प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at these words of Duryodhana, so delightful (to his partisans), the Kauravas present in that assembly became exceedingly glad.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +576,11 @@ _भीष्मजीने कहा—_ कल्याणि! मैं प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the kings, with faces turned sideways, looked upon Yudhishthira conversant with the rules of morality, curious to hear what he would say.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

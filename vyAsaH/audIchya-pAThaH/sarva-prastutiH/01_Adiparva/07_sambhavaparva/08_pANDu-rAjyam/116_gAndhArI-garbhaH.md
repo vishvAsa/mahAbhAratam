@@ -33,6 +33,13 @@ title_full = "116 धृतराष्ट्रके सौ पुत्रो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Janamejaya said, 'Please recite the names of Dhritarashtra's sons according to the order of their birth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठानुज्येष्ठतां तेषां नामानि च पृथक् पृथक्।  
@@ -86,6 +93,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! धृत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Their names, O king, according to the order of birth, are Duryodhana, Yuyutsu, Duhsasana, Duhsaha, Duhsala, Jalasandha, Sama, Saha, Vinda and Anuvinda, Durdharsha, Suvahu, Dushpradharshana, Durmarshana and Durmukha, Dushkarna, and Karna; Vivinsati and Vikarna, Sala, Satwa, Sulochana, Chitra and Upachitra, Chitraksha, Charuchitra, Sarasana, Durmada and Durvigaha, Vivitsu, Vikatanana; Urnanabha and Sunabha, then Nandaka and Upanandaka; Chitravana, Chitravarman, Suvarman, Durvimochana; Ayovahu, Mahavahu, Chitranga, Chitrakundala, Bhimavega, Bhimavala, Balaki, Balavardhana, Ugrayudha; Bhima, Karna, Kanakaya, Dridhayudha, Dridhavarman, Dridhakshatra, Somakitri, Anudara; Dridhasandha, Jarasandha, Satyasandha, Sada, Suvak, Ugrasravas, Ugrasena, Senani, Dushparajaya, Aparajita, Kundasayin, Visalaksha, Duradhara; Dridhahasta, Suhasta, Vatavega, and Suvarchas; Adityaketu, Vahvashin, Nagadatta, Agrayayin; Kavachin, Krathana, Kunda, Kundadhara, Dhanurdhara; the heroes, Ugra and Bhimaratha, Viravahu, Alolupa; Abhaya, and Raudrakarman, and Dridharatha; Anadhrishya, Kundabhedin, Viravi, Dhirghalochana Pramatha, and Pramathi and the powerful Dhirgharoma; Dirghavahu, Mahavahu, Vyudhoru, Kanakadhvaja; Kundasi and Virajas. Besides these hundred sons, there was a daughter named Duhsala.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +196,11 @@ _वैशम्पायनजीने कहा—_ (जनमेजय! ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All were heroes and Atirathas, and were well-skilled in warfare. All were learned in the Vedas, and all kinds of weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे त्वतिरथाः शूराः सर्वे युद्धविशारदाः।  
@@ -205,6 +222,11 @@ _वैशम्पायनजीने कहा—_ (जनमेजय! ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O, king, worthy wives were in time selected for all of them by Dhritarashtra after proper examination. And king Dhritarashtra, O monarch, also bestowed Duhsala, in proper time and with proper rites, upon Jayadratha (the king of Sindhu).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

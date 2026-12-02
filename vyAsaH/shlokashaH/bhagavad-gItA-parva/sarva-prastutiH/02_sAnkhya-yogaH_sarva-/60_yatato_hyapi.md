@@ -40,6 +40,11 @@ title = "60 यततो ह्यपि"
 
 2.60 Except by the experience of the self, the hankering for objects will not go away. When the hankering for the sense-objects does not go away, the senses of even a wise man, though he is ever striving to subdue them, become refractory, i.e., become violent and carry away perforce the mind. Thus, the subduing of the senses depends on the vision of the self, and the vision of the self depends on the subduing of the senses. Conseently, i.e., because of this mutual dependence, firm devotion to knowledge is difficult to achieve.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Forsooth, Kaunteya!footnote{A matronymic of Arjuna. (=son of Kunti)} the turbulent senses forcibly seduce away the mind of even the sedulous sage.'footnote{Cf: 'The roving eye misleads the careless heart.' Cowper.}
+</details>
 </details>
 
 </div>
@@ -144,11 +149,29 @@ so, therefore,
 मनो हरन्तीति।
 </details>
 
+
 <details><summary>रामरायः - ६०</summary>
 
 यतत इति। हे कौन्तेय! हि यततो विपश्चितः पुरुषस्य मनोऽपि प्रमाथीनीन्द्रियाणि प्रसभं हरन्ति। प्रयत्नमिति। प्रज्ञास्थैर्य- लाभार्थमिति भावः। मेधाविनो बुद्धिमतः मनोऽपीति, किं पुनर्मूर्खस्य मनः इत्यपेरर्थः। मनःपुरुषयोस्तादात्म्याध्यासादाह— विषयाभिमुखं पुरुषमिति। विषयाभिमुखमनस्कं पुरुषमित्यर्थः। विषयाभिमुखं पुरुषाध्यस्तमन इति वाऽर्थः। विषयाभिमुखं पुरुषं हि यस्मादिन्द्रियाणि प्रमथ्नन्ति तत इन्द्रियाणि प्रमाथीनीत्युच्यन्त इति भावः। प्रमथ्नन्तीत्यस्यार्थमाह— विक्षोभयन्तीति। तस्याप्यर्थ- माह— आकुलीकुर्वन्तीति। एवं प्रमथनशीलत्वादिन्द्रियाणि तावदाकुलीकृत्य मनो हरन्तीत्याह— आकुलीकृत्येति। प्रसभमित्यस्य यावदर्थमाह— प्रकाशमेवेति। पश्यत इति। पुरुषस्येति शेषः। कीदृशं मनो हरन्तीत्यत आह— विवेकविज्ञानयुक्तं मन इति। विपश्चितो मन इत्यस्यार्थतः सिद्धं विवेकविज्ञानयुक्तमिति। ‘आत्मैक एवानवद्यः, विषयास्तु दुष्टा एव’ इति जानत एव पुरुषस्य मनः प्रकाशमेवेन्द्रियाणि विषयाभिमुखं कृत्वा व्याकुलीकृत्य निष्प्रज्ञं कुर्वन्तीत्यर्थः॥६०॥
 
 [[१२८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The dangerous senses, O son of Kuntî, forcibly carry away the mind of a wise man, even while striving (to control them).
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यतत इति । हि यस्मात्कारणाद्यततः समाधिना ज्ञानस्याऽप्रतिबन्धत्वसिद्धये प्रयत्नं कुर्वतः । समाधौ तिष्ठतोऽपीत्यर्थः । विपश्चितः विषयजातं मायिकमसत्तुच्छमिति विषयप्रवृत्तिर्बन्धाय भवतीति च विजानतोऽपि पुरुषस्य मुमुक्षोर्मनः । मनुते ब्रह्मनेनेति मनः । सर्वत्र सदवलोकनकारणम् । इन्द्रियाणि प्रमाथीनि प्रमथितुं विषयदर्शनमात्रेण व्याकुलीकर्तुं शीलं येषां तानि प्रमाथीनीन्द्रियाणि रागादिदोषग्रस्तानि । प्रसभं बलात्कारेणास्य पश्यतः सतो विवेकयुक्तमपि मनः हरन्ति गृहीत्वा विषयेषु पातयन्ति । स्वरूपाच्च्यावयन्तीत्येतदिन्द्रियनिग्रहमकुर्वतः स्वरूपभ्रंश एव विदुषो महाननर्थः ।  
+यस्मादेवं तस्मादिन्द्रियसंयमवत एव स्थितप्रज्ञत्वमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यतत इति । हे कौन्तेय ! विक्षेपहेतुं पराग्भावं विहाय तद्विपरीतप्रत्यग्भावारोहणाय निश्चितबुद्धिर्विपश्चित् , तस्य विपश्चितः शास्त्रार्थज्ञानिनो विषयेषु भूयो भूयो दोषदर्शनपूर्वकमिन्द्रियनिग्रहाय यततो ऽपि श्रुत्याचार्यप्रसादलब्धज्ञानसंस्कृतं मनो ऽन्तःकरणं प्रसभं बलात्प्रमथ्नन्ति विक्षोभयन्तीति प्रमाथीनि प्रमथनशीलानि चक्षुरादीनीन्द्रियाणि हरन्ति । उक्तार्थप्रसिद्धिद्योतको हिशब्दः ।  
+एवं निग्राहासक्तमन्तःकरणं प्रमथ्येन्द्रियाणि हरन्ति चेत् किं कर्तव्यमिति तत्राह—
 </details>
 </details>
 
@@ -180,6 +203,11 @@ so, therefore,
 क्षोभणशीलानि न तेन विजितानीति भावः। पुरुषस्य इत्यनेनोभयत्रास्यान्वयं
 दर्शयति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Exert though he may, O Kunti's son, be he the learned, the turbulent senses of the person, indeed, carry his mind away.
+</details>
 </details>
 
 </div>
@@ -195,6 +223,12 @@ so, therefore,
 <details><summary>शङ्करनारायणः</summary>
 
 2.60 Yattasyapi etc. For, the mind of that ascetic too is carried away by the sense-organs. Or, the expression yattasya api denotes 'even of one who exerts'. \[So\], it is but the mind that is to be subdued by a man of Yoga. Thus the second \[estion\] is decided.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यत्तस्यापि हि कौन्तेय पुरुषस्य विपश्चितः ।  
+इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः ॥ ६२ ॥
 </details>
 </details>
 
@@ -268,6 +302,16 @@ so, therefore,
 2.60 यततः of the striving; हि indeed; अपि even; कौन्तेय O Kaunteya (son of Kunti); पुरुषस्य of man; विपश्चितः (of the) wise; इन्द्रियाणि the senses; प्रमाथीनि turbulent; हरन्ति carry away; प्रसभम् violently; मनः
 the mind.Commentary The aspirant should first bring the senses under his control. The senses are like horses. If you keep the horses under your perfect control you can reach your destinaton safely. Turbulent horses will throw you down on the way. Even so the turbulent senses will hurl you down into the objects of the senses and you cannot reach your spiritual destination; viz.; Param Dhama (the supreme abode) or the abode of eternal peace and immortality or Moksha (final liberation).
 (Cf.III.33V.14).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The turbulent senses, O son of Kunti, forcibly lead astray the mind of even the struggling wise person.
+</details>
+
+<details><summary>Telang</summary>
+
+The boisterous senses, O son of Kuntî! carry away by force the mind even of a wise man, who exerts himself (for final emancipation).
 </details>
 </details>
 

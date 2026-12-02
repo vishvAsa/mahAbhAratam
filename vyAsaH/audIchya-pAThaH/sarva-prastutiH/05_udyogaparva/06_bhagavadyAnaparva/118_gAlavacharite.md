@@ -29,6 +29,11 @@ title_full = "118 उशीनरका ययातिकन्या माध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'The illustrious Madhavi, faithful to her promise, abandoning that prosperity and once more becoming a maiden, followed the footsteps of the Brahmana Galava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तां श्रियं त्यक्त्वा कन्या भूत्वा यशस्विनी।  
@@ -53,6 +58,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Galava, whose heart was set upon the accomplishment of his own business, reflecting upon what he should do next then went to the city of the Bhojas for waiting upon king Usinara. And arrived before that king of unbaffled prowess, Galava addressed him, saying, 'This maiden will bear thee two royal sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, begetting upon her two sons equal unto the Sun and the Moon, thou mayst attain all thy objects both here and hereafter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यां भवानवाप्तार्थो भविता प्रेत्य चेह च।  
@@ -113,6 +128,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As her dower, however, O thou that art conversant with every duty, thou shalt have to give me four hundred steeds of lunar splendour, each having ear black of hue. This effort of mine for obtaining the steeds is only on account of my preceptor, otherwise I myself have nothing to do with them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +174,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou art able to accept (my terms), do as I bid thee without any hesitation. O royal sage, thou art now childless. Beget, O king, a couple of children. With offspring so begot as a raft, save they Pitris and thyself also. O royal sage, he that hath fruit in the shape of offspring to enjoy, never falleth from heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनपत्योऽसि राजर्षे पुत्रौ जनय पार्थिव।  
@@ -173,6 +198,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nor hath such a person to go to that frightful hell whither the childless are doomed to go.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +224,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these and other words of Galava, king Usinara. replied unto him, saying, 'I have heard what thou, O Galava, hast said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्चान्यच्च विविधं श्रुत्वा गालवभाषितम्।  
@@ -213,6 +248,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My heart also is inclined to do thy bidding. The Supreme Ordainer, however, is all-powerful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +279,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have only two hundred steeds of the kind indicated by thee, O best of Brahmanas. Of other kinds, I have many thousands moving about in my dominions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शते द्वे तु ममाश्वानामीदृशानां द्विजोत्तम।  
@@ -258,6 +303,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will, O Galava, beget only one son upon her, by treading the path that hath been told by others such as Haryyaswa and Divodasa. I will act after their manner in the matter of the dower.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +349,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of Brahmanas, my wealth exists for only my subjects residing in the city and the country, and not for my own comforts and enjoyment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामतो हि धनं राजा पारक्यं यः प्रयच्छति।  
@@ -318,6 +373,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king, O virtuous one, who giveth away for his own pleasure the wealth that belongeth to others, can never earn virtue or fame.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +399,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let this maiden, endued with the radiance of a celestial girl, be presented to me. I will accept her for begetting only one child.' Hearing these and many other words that Usinara spoke, that best of Brahmanas, Galava, then applauded the monarch and gave him the maiden. And making Usinara accept that damsel, Galava went into the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु बहुधा कन्यामुक्तवन्तं नराधिपम्।  
@@ -358,6 +423,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And like a righteous man enjoying the prosperity (won by his deeds), Usinara began to sport with and enjoy that damsel in valleys and dales of mountains by fountains and falls of rivers, in mansions, delightful chambers, variegated gardens, forests and woods, agreeable places, and terraces of houses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +473,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, in due time, was born unto him a son of the splendour of the morning sun, who afterwards became an excellent king, celebrated by the name Sivi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य समये जज्ञे पुत्रो बालरविप्रभः।  
@@ -422,6 +497,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after the birth of that son, the Brahmana Galava came to Usinara, and taking back from him the maiden went, O king, to see the son of Vinata.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

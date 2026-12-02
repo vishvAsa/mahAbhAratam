@@ -33,6 +33,13 @@ title_full = "215 अर्जुनके द्वारा वर्गा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Arjuna-vanavasa Parva continued)
+
+"Vaisampayana said, 'Then that bull of Bharata's race went to the sacred waters on the banks of the southern ocean, all adorned with the ascetics residing there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समुद्रे तीर्थानि दक्षिणे भरतर्षभ।  
@@ -57,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there lay scattered five such regions where also dwelt many ascetics. But those five waters themselves were shunned by all of them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +102,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those sacred waters were called Agastya, and Saubhadra and Pauloma of great holiness, and Karandhama of great propitiousness yielding the fruits of a horse-sacrifice unto those that bathed there, and Bharadwaja, that great washer of sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +163,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That foremost one among the Kurus, beholding those five sacred waters, and finding them uninhabited, and ascertaining also that they were shunned by the virtuous ascetics dwelling around, asked those pious men with joined hands, saying, 'Why O ascetics, are these five sacred waters shunned by utterers of Brahma?' Hearing him, the ascetics replied, 'There dwell in these waters five large crocodiles which take away the ascetics that may happen to bathe in them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपस्विनस्ततोऽपृच्छत् प्राञ्जलिः कुरुनन्दनः ।  
@@ -170,6 +192,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for this, O son of Kuru's race, that these waters are shunned.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +223,11 @@ _तपस्वी बोले—_ कुरुनन्दन! उन ती�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words of the ascetics, that foremost of men endued with mighty arms, though dissuaded by them went to behold those waters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां श्रुत्वा महाबाहुर्वार्यमाणस्तपोधनैः ।  
@@ -216,6 +248,11 @@ _वैशम्पायनजी कहते हैं—_ उनकी ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arrived at the excellent sacred water called Saubhadra after a great Rishi, the brave scorcher of all foes suddenly plunged into it to have a bath. As soon as that tiger among men had plunged into the water a great crocodile (that was in it) seized him by the leg.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सौभद्रमासाद्य महर्षेस्तीर्थमुत्तमम् ।  
@@ -235,6 +272,11 @@ _वैशम्पायनजी कहते हैं—_ उनकी ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the strong-armed Dhananjaya the son of Kunti, that foremost of all men endued with might, seized that struggling ranger of the water and dragged it forcibly to the shore.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +318,11 @@ _वैशम्पायनजी कहते हैं—_ उनकी ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But dragged by the renowned Arjuna to the land, that crocodile became (transformed into) a beautiful damsel bedecked with ornament. O king, that charming damsel of celestial form seemed to shine for her beauty and complexion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्कृष्ट एव ग्राहस्तु सोऽर्जुनेन यशस्विना।  
@@ -309,6 +356,11 @@ _वैशम्पायनजी कहते हैं—_ उनकी ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhananjaya, the son of Kunti, beholding that strange sight, asked that damsel with a pleased heart, 'Who art thou, O beautiful one?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +423,11 @@ _वर्गा बोली—_ महाबाहो! मैं नन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why hast thou been a ranger of the waters? Why also didst thou commit such a dreadful sin?' The damsel replied, saying, 'I am, O mighty-armed one, an Apsara that sported in the celestial woods. I am, O mighty one, Varga by name, and ever dear unto the celestial treasurer (Kuvera).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टा धनपतेर्नित्यं वर्गा नाम महाबल।  
@@ -390,6 +447,11 @@ _वर्गा बोली—_ महाबाहो! मैं नन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have four other companions, all handsome and capable of going everywhere at will. Accompanied by them I was one day going to the abode of Kuvera. On the way we beheld a Brahmana of rigid vows, and exceedingly handsome, studying the Vedas in solitude.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +500,11 @@ _वर्गा बोली—_ महाबाहो! मैं नन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole forest (in which he was sitting) seemed to be covered with his ascetic splendour. He seemed to have illuminated the whole region like the Sun himself. Beholding his ascetic devotion of that nature and his wonderful beauty, we alighted in that region, in order to disturb his meditations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्य इव तं देशं कृत्स्नं सर्वं व्यकाशयत्।  
@@ -465,6 +532,11 @@ _वर्गा बोली—_ महाबाहो! मैं नन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Myself and Saurabheyi and Samichi and Vudvuda and Lata, approached that Brahmana, O Bharata, at the same time. We began to sing and smile and otherwise tempt that Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +567,11 @@ _वर्गा बोली—_ महाबाहो! मैं नन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O hero, that Brahmana (youth) set not his heart even once upon us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च नास्मासु कृतवान् मनो वीर कथंचन।  
@@ -514,6 +591,11 @@ _वर्गा बोली—_ महाबाहो! मैं नन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His mind fixed on pure meditation, that youth of great energy suffered not his heart to waver, O bull among Kshatriyas, the glance he cast upon us was one of wrath. And he said, staring at us, 'Becoming crocodiles, range ye the waters for a hundred years.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

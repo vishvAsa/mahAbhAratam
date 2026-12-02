@@ -35,6 +35,11 @@ title_full = "159 कुन्तीके पूछनेपर ब्राह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Vaka-vadha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुतोमूलमिदं दुःखं ज्ञातुमिच्छामि तत्त्वतः।  
@@ -65,6 +70,13 @@ _कुन्तीने पूछा—_ ब्रह्मन्! आपल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Kunti said, 'I desire to learn from you the cause of this grief, for I will remove it, if possible.'
+
+"The Brahmana replied, 'O thou of ascetic wealth, thy speech is, indeed worthy of thee. But this grief is incapable of being removed by any human being.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपन्नं सतामेतद् यद् ब्रवीषि तपोधने।  
@@ -92,6 +104,11 @@ _ब्राह्मणने कहा—_ तपोधने! आप जो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Not far from this town, there liveth a Rakshasa of the name of Vaka, which cannibal is the lord of this country and town. Thriving on human flesh, that wretched Rakshasa endued with great strength ruleth this country. He being the chief of the Asuras, this town and the country in which it is situate are protected by his might. We have no fear from the machinations of any enemy, or indeed from any living soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +173,11 @@ _ब्राह्मणने कहा—_ तपोधने! आप जो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fee, however, fixed for that cannibal is his food, which consists of a cart-load of rice, two buffaloes, and a human being who conveyeth them unto him. One after another, the house-holders have to send him this food. The turn, however, cometh to a particular family at intervals of many long years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकैकश्चापि पुरुषस्तत् प्रयच्छति भोजनम्।  
@@ -180,6 +202,11 @@ _ब्राह्मणने कहा—_ तपोधने! आप जो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If there are any that seek to avoid it, the Rakshasa slayeth them with their children and wives and devoureth them all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +234,11 @@ _ब्राह्मणने कहा—_ तपोधने! आप जो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is, in this country, a city called Vetrakiya, where liveth the king of these territories.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +297,11 @@ _ब्राह्मणने कहा—_ तपोधने! आप जो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is ignorant of the science of government, and possessed of little intelligence, he adopts not with care any measure by which these territories may be rendered safe for all time to come. But we certainly deserve it all, inasmuch as we live within the dominion of that wretched and weak monarch in perpetual anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाः कस्य वक्तव्याः कस्य वाच्छन्दचारिणः।  
@@ -296,6 +333,11 @@ _ब्राह्मणने कहा—_ तपोधने! आप जो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Brahmanas can never be made to dwell permanently within the dominions of any one, for they are dependent on nobody, they live rather like birds ranging all countries in perfect freedom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानं प्रथमं विन्देत् ततो भार्यां ततो धनम्।  
@@ -320,6 +362,11 @@ _ब्राह्मणने कहा—_ तपोधने! आप जो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It hath been said that one must secure a (good) king, then a wife, and then wealth. It is by the acquisition of these three that one can rescue his relatives and sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +393,11 @@ _ब्राह्मणने कहा—_ तपोधने! आप जो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But as regards the acquisition of these three, the course of my actions hath been the reverse. Hence, plunged into a sea of danger, am suffering sorely.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽयमस्माननुप्राप्तो वारः कुलविनाशनः ।  
@@ -365,6 +417,11 @@ _ब्राह्मणने कहा—_ तपोधने! आप जो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That turn, destructive of one's family, hath now devolved upon me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +443,11 @@ _ब्राह्मणने कहा—_ तपोधने! आप जो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall have to give unto the Rakshasa as his fee the food of the aforesaid description and one human being to boot. I have no wealth to buy a man with. I cannot by any means consent to part with any one of my family, nor do I see any way of escape from (the clutches of) that Rakshasa. I am now sunk in an ocean of grief from which there is no escape.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतिं चैव न पश्यामि तस्मान्मोक्षाय रक्षसः।  
@@ -405,6 +467,11 @@ _ब्राह्मणने कहा—_ तपोधने! आप जो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall go to that Rakshasa today, attended by all my family in order that that wretch might devour us all at once'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

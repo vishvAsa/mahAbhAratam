@@ -29,6 +29,11 @@ title_full = "075 श्रीकृष्णका अर्जुनको क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'After Partha had vowed the death of the ruler of the Sindhus, the mighty-armed Vasudeva addressed Dhananjaya and said,--With the consent of thy brothers (alone, but without consulting me), thou hast sworn, saying--I will slay the ruler of the Sindhus! This hath been an act of great rashness (on thy part)! Without consulting me, thou hast taken up a great weight (upon thy shoulders)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिज्ञाते तु पार्थेन सिन्धुराजवधे तदा।  
@@ -85,6 +90,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, how shall we escape the ridicule of all men?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असम्मन्त्र्य मया सार्धमतिभारोऽयमुद्यतः ।  
@@ -104,6 +114,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I had sent some spies into the camp of Dhritarashtra's son. Those spies, quickly coming unto me, gave me this information, viz., that after thou, O lord, hadst vowed to slay the ruler of the Sindhus, loud leonine shouts, mingled with the sounds of (our) musical instruments, were heard by the Dhritarashtras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +166,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of that uproar, the Dhritarashtras, with their well-wishers, became terrified,--These leonine shouts are not, causeless!--thought they, and waited (for what would ensue).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन शब्देन वित्रस्ता धार्तराष्ट्राः ससैन्धवाः।  
@@ -171,6 +191,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, an uproarious din then arose amongst the Kauravas, of their elephants and steeds and infantry.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमहान् शब्दसम्पातः कौरवाणां महाभुज।  
@@ -190,6 +215,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And a terrible rattle was also heard of their cars.--Having heard of the death of Abhimanyu, Dhananjaya, deeply afflicted will in wrath come out in the night for battle!--Than king even thus, they waited (ready for battle). While preparing themselves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +247,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of eyes like lotus-petals, they then learnt truly the vow about the slaughter of the ruler of the Sindhus, made by thee that art wedded to truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैर्यतद्भिरियं सत्या श्रुता सत्यवतस्तव।  
@@ -236,6 +271,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all the counsellors of Suyodhana became heartless and frightened like little animals. As regards king Jayadratha, that ruler of the Sindhus and the Sauviras, overwhelmed with grief and becoming thoroughly cheerless he stood up and entered his own tent with all his counsellors. Having consulted (with them) about every remedy that could benefit him at a time when he stood in need of consultation, he proceeded to the assembly of the (allied) kings and there said these words unto Suyodhana--Dhananjaya thinking me to be the slayer of his son, will tomorrow encounter me in battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +316,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He hath, in the midst of his army, vowed to stay me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +368,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That vow of Savyasachin the very gods and Gandharvas and Asuras and Uragas and Rakshasas cannot venture to frustrate! Protect me, therefore, ye all in battle!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां न देवा न गन्धर्वा नासुरोरगराक्षसाः।  
@@ -342,6 +392,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let not Dhananjaya, placing his foot on your head, succeed in hitting the mark! Let proper arrangements be made in respect of this matter!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +423,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, if, O delighter of the Kurus, you think that you will not succeed in protecting me in battle, grant me permission then, O king, so that I may return home!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ रक्षा न मे संख्ये क्रियते कुरुनन्दन।  
@@ -387,6 +447,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed (by Jayadratha), Suyodhana became cheerless and sat, hanging down his head. Ascertaining that Jayadratha was in a great fright, Suyodhana began to reflect in silence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +525,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the Kuru king to be greatly afflicted, king Jayadratha, the ruler of the Sindhus, slowly said these words having a beneficial reference to himself--I do not behold here that bowman of superior energy who can baffle with his arms the weapons of Arjuna in great battle! Who, even if it be Satakratu himself, will stay in front of Arjuna having Vasudeva for his ally, while wielding the bow Gandiva?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवसहायस्य गाण्डीवं धुन्वतो धनुः।  
@@ -480,6 +550,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is heard that lord Maheswara himself of supreme energy had been encountered, before this, by Partha on foot, on the mountains of Himvat!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महेश्वरोऽपि पार्थेन श्रूयते योधितः पुरा।  
@@ -499,6 +574,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Urged by the chief of the celestials, he slew on a single car, a thousand Danavas dwelling in Hiranyapura!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +605,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That son of Kunti is now allied with Vasudeva of great intelligence. I think that he is competent to destroy the three worlds including the very gods. I wish that you will either grant me permission (to leave the field for my home) or that the high-souled and heroic Drona with his son will protect me! Or, I would await thy pleasure!--O Arjuna, (thus addressed by Jayadratha) king Suyodhana humbly beseeched the preceptor in this matter. All remedial measures have been adopted. Cars and steeds have been arranged.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +682,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Karna and Bhurisravas, and Drona's son, and the invincible Vrishasena, and Kripa, and the ruler of the Madras, these six will be in (Jayadratha's) van.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णो भूरिश्रवा द्रौणिर्वृषसेनश्च दुर्जयः।  
@@ -617,6 +707,15 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drona will form an array half of which will be a Sakata and half a lotus. In the middle of the leaves of that lotus will be a needle-mouthed array.
+
+Jayadratha, that ruler of the Sindhus, difficult of being conquered in battle, will take his stand, by it, protected by heroes! In (the use of) the bow, in weapons, in prowess, in strength, and also in lineage, those six car-warriors, O Partha are without doubt, exceedingly difficult of being borne. Without first vanquishing those six car-warriors, access to Jayadratha will not to be had. Think, O Arjuna, of the prowess of each of those six, O tiger among men, when united together, they are not capable of being easily vanquished! We should, therefore, once again, take counsel with well-wishing counsellors, conversant with policy, for our benefit and for the success of our object!'"
+
+"Arjuna said, 'These six car-warriors of the Dhritarashtra army whom thou regardest to be so strong their (united) energy, I think is not equal to even half of mine! Thou shalt see, O slayer of Madhu, the weapons of all these cut off and baffled by me when I go against them for slaying Jayadratha! In the very sight of Drona and all his men, I will fell the head of the ruler of the Sindhus, on the earth, beholding which they will indulge in lamentations. If the Siddhas, the Rudras, the Vasus, with the Aswins, the Maruts with Indra: (at their head) the Viswadevas with other gods, the Pitris, the Gandharvas, Garuda, the Ocean, the mountains, the firmament, Heaven, Earth, the point of the compass (cardinal and subsidiary), and the regents of those points, all the creatures that are domestic and all that are wild, in fact if all the mobile and the immobile beings together, become the protectors of the ruler of the Sindhus, yet, O slayer of Madhu, shalt thou behold Jayadratha slain by me tomorrow in battle with my arrows! O Krishna, I swear by Truth, I touch my weapons (and swear by them), that I shall, O Kesava, at the very outset, encounter that Drona, that mighty bowman, who hath become the protector of that sinful wretch Jayadratha! Suyodhana thinks that this game (of battle) resteth on Drona! Therefore, piercing through the very van commanded by Drona himself, I shall get at Jayadratha! Thou shalt tomorrow behold the mightiest of bowmen riven by me in battle by means of my shafts endued with fierce energy, like summits of a hill riven by the thunder, Blood shall flow (in torrents) from the breasts of fallen men and elephants and steeds, split open by whetted shafts failing fast upon them! The shafts shot from Gandiva, fleet as the mind or the wind, will deprive thousands of men and elephants and steeds of life! Men will behold in tomorrow's battle those weapons which I have obtained from Yama and Kaurva and Varuna and Indra and Rudra! Thou shalt behold in tomorrow's battle the weapons of all those who come to protect the ruler of the Sindhus, baffled by me with my Brahma weapon! Thou shalt in tomorrow's battle, O Kesava, behold the earth strewn by me with the heads of kings cut off by the force, of my shafts! (Tomorrow) I shall gratify all cannibals, rout the foe, gladden my friends, and crush the ruler of the Sindhus! A great offender, one who hath not acted like a relative, born in a sinful country, the ruler of the Sindhu, slain by me, will sadden his own. Thou shalt behold that ruler of the Sindhus, of sinful behaviour, and brought up in every luxury, pierced by me with my shafts! On the morrow, O Krishana, I shall do that which shall make Suyodhana think that there is no other bowman in the world who is equal to me! My Gandiva is a celestial bow! I myself am the warrior. O bull among men! Thou, O Hrishikesa, art the charioteer! What is that I will not be able to vanquish? Through thy grace, O holy one, what is there unattainable by me in battle? Knowing my prowess to be incapable of being resisted, why, O Hrishikesa, dost thou, yet rebuke me? As Lakshmi is ever present in Soma, as water is ever present in the Ocean, know this, O Janarddana, that even so is my vow ever accomplished! Do not think lightly of my weapons! Do not think lightly of my tough bow! Do not think lightly of the might of my arms!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +750,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not think lightly of Dhananjaya! I shall go to battle in such a way that I shall truly win and not lose! When I have vowed it, know that Jayadratha hath already been slain in battle!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुष्यस्त्रे च वीर्ये च प्राणे चैव तथौरसे ॥ २८ ॥  
@@ -679,6 +783,13 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, in the Brahmana is truth; verily, in the righteous is humility; verily, in sacrifice is prosperity; verily, in Narayana is victory!
+
+"Sanjaya continued,--'Having said these words unto Hrishikesa, the son of Vasudeva, having himself said so unto his own self, Arjuna in a deep voice, once more addressed lord Kesava, saying--Thou shouldst O Krishna, so act that my car may be well equipt as soon as this night dawns, since grave is the task that is at hand!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

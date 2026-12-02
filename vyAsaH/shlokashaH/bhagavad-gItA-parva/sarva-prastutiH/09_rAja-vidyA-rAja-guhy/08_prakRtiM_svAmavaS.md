@@ -40,6 +40,11 @@ title = "08 प्रकृतिं स्वामवष्टभ्य"
 
 9.8 Operating My Prakrti, with its wonderfully variegated potency, I develop it eightfold and send forth this fourfold aggregate of beings, gods, animals, men and inanimate things, time after time. All these entities are helpless, being under the sway of My Prakrti comprising the three Gunas which can cause delusion. If this is so, it may be urged, inealities of creation can be said to affect the Lord with cruelty, partiality etc. To this, the Lord answers:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Again and again do I, resorting to My Nature, emit all this multitude of beings, lying helpless in the power of Nature'.
+</details>
 </details>
 
 </div>
@@ -115,11 +120,29 @@ virtue and vice as a result of that act;' In aswer the Lord says this"
 स्वप्नप्रपञ्चम्।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 प्रकृतमिति। अहं स्वां प्रकृतिमवष्टभ्य प्रकृतेर्वशादवशमिमं कृत्स्नं भूतग्रामं पुनःपुनर्विसृजामि। कुतः प्रकृतिमवष्टभ्य विसर्जनं भूतग्रामस्य? अत आह— प्रकृतितो जातमिति। इदमुपलक्षणं प्रकृत्यां लीनमित्यस्य। भूतग्रामलयोदययोः , प्रकृत्याधारत्वात् प्रकृत्याश्रयणं विना नेश्वरस्य भूतग्रामसर्जनं सम्भवतीति भावः। न चैवमीश्वरस्येश्वरत्वभङ्गः , प्रकृतिवशीकरणस्यैवेश्वरत्वात्। जीवो हि प्रकृतिपरतन्त्रः। तस्मादीश्वरः स्वमायया सर्वं जगत् प्रतिकल्पं पुनःपुनरुत्पादयति, प्रतिप्रलयं च पुनःपुनर्मायायां विलापयति। एवमपि विचित्रप्राणिसर्गप्रयुक्तवैषम्यनैर्घृण्ये नेश्वरस्येत्याह— प्रकृतेर्वशादवशमिति। प्रकृतिः स्वभावो धर्माधर्मसंस्कारः प्राक्तनजन्मार्जितः आत्मनिष्ठः कर्मपर्यायः। स्वस्वकर्मानुगुणं सृजतः ईश्वरस्य न वैषम्यादिदोषप्रसक्तिरिति भावः॥८॥
 
 [[४६७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Resorting to My Prakriti, I again and again send forth this whole multitude of beings, powerless under the control of the Prakriti.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+प्रकृतिमिति । मायाख्यां स्वां स्वोपाधिभूतां प्रकृतिं शुद्धसत्त्वात्मिकामवष्टभ्योपादायाऽहं परमेश्वरः प्रकृतेर्वशात् । अविद्यास्मिताभिनिवेशरागद्वेधात्मिकायाः प्रकृतेः स्वभावादवशमस्वतन्त्रमनादिसंसारवासनाग्रस्तामिमं परिदृश्यमानं देवतिर्यगादिलक्षणं भूतग्रामं प्राणिजातं सर्वं संहृत्य पुनः पुनर्विसृजामि । तदीयकर्मानुरूपेण नानायोनिषूत्पादयामीत्यर्थः । एतेन प्राणिनां कर्म निमित्तमात्रमहमेव स्रष्टा भर्ता संहर्ता नेता च न मत्तोऽन्यः कश्चिदस्तीति सूचितं भवति । तथाच श्रुतिः ऽएष सर्वेश्वर एष भूतानाम्ऽ इति ।  
+नन्वेवं भूतग्रामं नानायोनिषु जनयतः पुनः पुनः संहरतः स्वर्गं नरकं च गमयतस्तवपि पुण्यपापकर्मसंश्लेषः स्यादित्याशङ्कायां न । भूतानां संहारः सृष्टिः सुखदुःखादिफलप्रापणं च सर्वं प्रकृतेरेव कर्म । नात्मनो ममाविक्रियस्यासङ्गस्याव्यक्तमूर्तेस्तत्कर्मलेशसंबन्धो वस्तुतः किंचिदस्तीति प्रकृतिकर्तृकेषु सृष्ट्यादिषु स्वस्यासङ्गोदासीनत्वमेव प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+प्रकृतिमिति । स्वेतरवस्त्वन्तरशून्यः परमेश्वरो ऽप्यहं स्वां स्वाधीनां प्रकृतिमवष्टभ्याधिष्ठाय प्रलयकाले मदीयप्रकृतौ प्रलीनं स्वाज्ञानतत्कार्यस्वभावरूपा प्रकृतिस्तद्वशात् तत्पारतन्त्र्यात् अवशमस्वतन्त्रं कृत्स्नमिमं चतुर्विधं भूतग्राममनादिसंसारे विशेषेण सृजामि । कदा ? पुनः पुनः प्रतिकल्पमित्यर्थः । वीप्सातः संसारस्यानादित्वं द्योत्यते ।  
+स्वाज्ञानपरवशं भूतग्रामं विषमं विदधतस्तव तत्तद्धर्मादिसंबन्धतो जीववदनीश्वरत्वं किं न स्यादित्याकाङ्क्षायामाह-
 </details>
 </details>
 
@@ -163,6 +186,11 @@ virtue and vice as a result of that act;' In aswer the Lord says this"
 **त्वमेवेति**। एतत्सर्जने एतस्य लोकस्य सृष्ट्याम्। अन्यस्मिन्नपि पालनादौ
 सर्वकर्मणि। तस्मान्मायावशत्वादेवावशम्; एतदेतं स्रक्ष्यसि सृजसि।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Making use of My own Prakriti, I again and again bring out the whole of this multitude of beings which are under the power of Prakriti.
+</details>
 </details>
 
 </div>
@@ -178,6 +206,19 @@ virtue and vice as a result of that act;' In aswer the Lord says this"
 <details><summary>शङ्करनारायणः</summary>
 
 9.8 Prakrtim etc. Taking hold of My own nature : By this much \[of statement\] it is explained that this host of Beings, though itself insentient, attains luminosity as it is linked to the Absolute nature of \[Consciousness\]
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्रक्र्तिं स्वामवष्टम्य विसृजामि पुनः पुनः ।  
+भूतग्राममिमं कृत्स्नमवशं प्रकृतेर्वशात् ॥ ९ ॥
+
+स्वां प्रकृतिं निजं स्वभावं, न अन्यत् किञ्चित् कारणान्तरम्  
+अवष्टभ्य अवलम्ब्य इमं सर्वं भूतग्रामं प्राणिसमूहं  
+पुनः पुनः भूयो भूयोऽनादिप्रबन्धप्रवृत्तकल्पादिकालकल्पनया  
+सृजामि एवमुद्भावयामि प्रकृतेः एव वशात्  
+मत्स्वभावपारतन्त्र्यादेव अवशम् अस्वतन्त्रम् । कल्पान्ते च तथैव  
+संहरामीति अत्र अनुवर्तनीयम् ॥ ९ ॥
 </details>
 </details>
 
@@ -261,6 +302,16 @@ nature.
 (I) send forth; पुनः again; पुनः again; भूतग्रामम् multitude of beings;
 इमम् this; कृत्स्नम् all; अवशम् helpless; प्रकृतेः of Nature; वशात् by force.Commentary The Lord leans on; presses or embraces Nature. He invigorates and fertilises Nature which had gone to sleep at the end of the Mahakalpa or universal dissolution and projects again and again this whole multitude of beings. He gazes at each level and plane after plane comes into being.The term Prakriti denotes or indicates the five Kleshas or afflictions; viz.; Avidya (ignorance); Asmita (egoism); Raga (likes);
 Dvesha (dislikes) and Abhinivesa (clinging to earthly life). (Cf.IV.6)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Presiding over My Nature (Prakriti), I again and again send forth this entire aggregate of helpless beings, according to their nature.
+</details>
+
+<details><summary>Telang</summary>
+
+Taking the control of my own nature, I bring forth again and again this whole collection of entities, without a will of its own, by the power of nature.
 </details>
 </details>
 

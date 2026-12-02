@@ -28,6 +28,11 @@ title_full = "196 सेदुक और वृषदर्भका चरि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "The son of Pandu again addressed the Rishi and said, 'Speak thou unto us of the high fortune of royal Kshatriyas!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूय एव महाभाग्यं कथ्यतामित्यब्रवीत् पाण्डवः ॥ १ ॥
@@ -50,6 +55,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Markandeya said, 'There were two kings of the name of Vrishadarbha and Seduka and both of them were conversant with morals and with weapons of attack and defence. And Seduka knew that Vrishadarbha had from his boyhood an unuttered vow that he would give no other metal unto Brahmanas save gold and silver. And once on a time a Brahmana having completed his study of the Vedas came unto Seduka and uttering a benediction upon him begged of him wealth for his preceptor, saying, 'Give me a thousand steeds.' And thus addressed, Seduka said unto him, 'It is not possible for me to give thee this for thy preceptor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +132,11 @@ _तब मार्कण्डेयजीने कहा—_ ‘महार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, go thou unto king Vrishadarbha, for, O Brahmana, he is a highly virtuous king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं गच्छ वृषदर्भसकाशम्। राजा परम-धर्मज्ञो ब्राह्मण तं भिक्षस्व। स ते दास्यति तस्यैतदुपांशुव्रतमिति॥७॥
@@ -139,6 +154,11 @@ _तब मार्कण्डेयजीने कहा—_ ‘महार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Go and beg of him. He will grant thy request. Even this is his unuttered vow.' Hearing these words that Brahmana went to Vrishadarbha and begged of him a thousand steeds, and the king thus solicited, struck the Brahmana with a whip and thereupon the Brahmana said, 'Innocent as I am, why dost thou attack me thus?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +206,11 @@ _तब मार्कण्डेयजीने कहा—_ ‘महार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Brahmana was on the point of cursing the king, when the latter said, 'O Brahmana, dost thou curse him that doth not give thee what thou askest? Or, is this behaviour proper for a Brahmana?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तं शपन्तं राजाऽऽह। विप्र किं यो न ददाति तुभ्यमुताहोस्विद् ब्राह्मण्यमेतत्॥१०॥
@@ -213,6 +238,11 @@ _तब मार्कण्डेयजीने कहा—_ ‘महार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Brahmana said, 'O king of kings, sent unto thee by Seduka, I come before thee for this.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +274,11 @@ _ब्राह्मणने कहा—_ ‘राजाधिराज! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king said, 'I will give thee now whatever tribute may come to me before the morning expire. How indeed, can I send away the man empty-handed who hath been whipped by me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वाह्णे ते दास्यामि यो मेऽद्य बलिरागमिष्यति। यो हन्यते कशया कथं मोघं क्षेपणं तस्य स्यात्॥१२॥
@@ -267,6 +302,11 @@ _राजा बोले—_ ब्रह्मन्! आज जो भी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having said this the king gave unto that Brahmana the entire proceeds of that day and that was more than the value of a thousand horses.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "135 विदुला और उसके पुत्रका �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vidula said, 'If, having fallen into such a plight, thou wishest to give up manliness, thou shalt then have, in no time, to tread the path that is trod by those that are low and wretched.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णायसस्येव च ते संहत्य हृदयं कृतम्।  
@@ -53,6 +58,11 @@ _पुत्र बोला—_ माँ! तेरा हृदय तो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Kshatriya, who, from desire of life, displayeth not his energy according to the best of his might and prowess, is regarded as a thief. Alas, like medicine to a dying man, these words that are fraught with grave import, and are proper and reasonable, do not make any impression on thee! It is true, the king of the Sindhus hath many followers. They are, however, all discounted. From weakness, and ignorance of proper means, they are waiting for the distress of their master (without being able to effect a deliverance for themselves by their own exertions).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +109,11 @@ _पुत्र बोला—_ माँ! तेरा हृदय तो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards others (his open enemies), they will come to thee with their auxiliaries if they behold thee put forth thy prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमाभरणकृत्येन किं भोगैर्जीवितेन वा।  
@@ -123,6 +138,13 @@ _पुत्र बोला—_ माँ! तेरा हृदय तो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Uniting with them, seek refuge now in mountain fastness, waiting for that season when calamity will overtake the foe, as it must, for he is not free from disease and death. By name thou art Sanjaya (the victorious). I do not, however, behold any such indication in thee. Be true to thy name. Be my son. Oh, do not make thy name untrue. Beholding thee while a child, a Brahmana of great foresight and wisdom, said, 'This one falling into great distress will again win greatness.' Remembering his words, I hope for thy victory. It is for that, O son, I tell thee so, and shall tell thee again and again.
+
+That man who pursueth the fruition of his objects according to the ways of policy and for the success of whose objects other people strive cordially, is always sure to win success. Whether what I have is gained or lost, I will not desist, with such a resolve, O Sanjaya, O learned one, engage in war, without withdrawing thyself from it. Samvara hath said, 'There is no more miserable state than that in which one is anxious for his food from day to day.' A state such as his hath beer said to be more unhappy than the death of one's husband and sons. That which hath been called poverty is only a form of death. As regards myself, born in a high race, I have been transplanted from one take into another. Possessed of every auspicious thing, and worshipped by my husband, my power extended over all. Staying in the midst of friends, our friends formerly beheld me decked in costly garlands and ornaments, with body well-washed, attired in excellent robes, and myself always cheerful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +174,11 @@ _माता बोली—_ तात संजय! विद्वानो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When thou wilt behold both me and thy wife weakened (from want of food), thou wilt then, O Sanjaya, scarcely desire to live.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +223,15 @@ _माता बोली—_ तात संजय! विद्वानो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of what use will life be to thee when thou wilt behold all our servants engaged in attending on us, our preceptors and our ordinary and extraordinary priests, leaving us from want of sustenance? If, again, I do not now see in thee those laudable and famous achievements in which thou wert formerly engaged, what peace can my heart know?
+
+If I have to say--Nay--to a Brahmana, my heart will burst, for neither I nor my husband ever said--Nay--to a Brahmana before. We were the refuge of others, without ourselves having ever taken refuge with others. Having been such, if I have to support life by depending on another, I will surely cast off my life. Be thou our means of crossing the ocean that is difficult to cross. In the absence of boats, be thou our boat. Make for us a place where place there is none. Revive us that are dead. Thou art competent to encounter all foes if thou dost not cherish the desire of life. If, however, thou art for adopting this mode of life that is fit only for a eunuch, then with troubled soul and depressed heart it would be better for thee to sacrifice thy life. A brave man winneth fame by slaying even a single foe. By slaying Vritra, Indra became the great Indra and acquired the sovereignty of all the gods and the cup for drinking Soma, and the lordship of all the worlds. Proclaiming his name in battle, challenging his foes accoutred in steel, and grinding or slaying the foremost warriors of hostile ranks, when a hero winneth far-extending fame in fair fight, his enemies then are pained and bow down unto him. They that are cowards become helpless and contribute by their own conduct to bestow every object of desire on those that are skilled and brave and that fight reckless of their lives.
+
+Whether kingdoms be overtaken by mighty ruin, or whether life itself be endangered, they that are noble never desist till they exterminate the foes within their reach. Sovereignty is either the door of heaven or Amrita.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविद्या वै महत्यस्ति यामिमां संश्रिताः प्रजाः।  
@@ -220,6 +256,11 @@ _माता बोली—_ तात संजय! विद्वानो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Regarding it as one of these, and bearing it in mind that is now shut against thee, fall thou like a burning brand in the midst of thy foes. O king, slay thy foes in battle. Observe the duties of thy order. Let me not behold thee cheerless, O enhancer of the fears of thy foes. Let me not in dejection behold thee standing in misery, surrounded by our sorrowing selves and rejoicing foes. Rejoice, O son, and make thyself happy in the possession of wealth in the company of the daughters of the Sauviras and do not, in weakness of heart, be ruled over by the daughters of the Saindhavas. If a young man like thee, who is possessed of beauty of person, learning and high birth, and world-wide fame, acteth in such unbecoming a way, like a vicious bull in the matter of bearing its burthen, then that, I think, would be equal to death itself. What peace can my heart know if I behold thee uttering laudatory speeches in honour of others or walking (submissively) behind them?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +289,11 @@ _माता बोली—_ तात संजय! विद्वानो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh, never was one born in this race that walked behind another. O son, it behoveth thee not to live as a dependant on another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +327,17 @@ _माता बोली—_ तात संजय! विद्वानो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I know what the eternal essence of Kshatriya virtues is as spoken of by the old and the older ones and by those coming late and later still.
+
+Eternal and unswerving, it hath been ordained by the Creator himself. He that hath, in this world, been born as a Kshatriya in any high race and hath acquired a knowledge of the duties of that order, will never from fear or the sake of sustenance, bow down to any body on earth. One should stand erect with courage and not bow down, for exertion is manliness. One should rather break in the joints than yield in this world here to any body. A high-souled Kshatriya should always roam like an infuriated elephant. He should, O Sanjaya, bow down unto Brahmanas only, for the sake of virtue. He should rule over all other orders, destroying all evil-doers. Possessed of allies, or destitute of them, he should be so as long as he liveth.'"
+
+"Kunti said, 'Hearing these words of his mother the son said, O ruthless and wrathful mother, O thou that thinkest highly of martial heroism, thy heart is surely made of steel beat into that shape. Fie on Kshatriya practices, in accordance with which thou urgest me to battle, as if I were a stranger to thee, and for the sake of which thou speakest to me--thy only son--such words as if thou wert not my mother. If thou beholdest me not, if thou art dissociated with me--thy son, of what use then would the whole earth be to thee, of what use all thy ornaments and all the means of enjoyment, indeed, of what use would life itself be to thee?'
+
+"The mother said, 'All the acts of those that are wise, are (undertaken), O son, for the sake of virtue and profit. Eyeing these (virtue and profit) only, I urge thee, O Sanjaya, to battle. The fit hour hath come for exhibiting thy prowess. If at such a time thou dost not resort to action, then disrespected by the people thou wouldst do that which would be most disagreeable to me. If, O Sanjaya, thou art about to be stained with infamy and I do not (from affection) tell thee anything, then that affection, worthless and unreasonable, would be like that of the she-ass's for her young. Do not tread the path that is disapproved by the wise and adopted by the fool. Great is the ignorance here. Innumerable creatures of the world have taken refuge in it. If thou, however, adoptest the behaviour of the wise, thou wilt then be dear to me. Indeed, if thou hast recourse to virtue and profit, if with God above thou reliest upon human exertion, if thy conduct becometh like that of the good, then it is by this and not by any other means that thou wilt become dear to me. He that taketh delight in sons and grandsons that are well-instructed (enjoyeth a delight that is real). He, on the other hand, that taketh delight in a son who is destitute of exertion, refractory, and wicked minded, hath not the very object accomplished for which a son is desired. Those worst of men that never do what is proper and always do what is censurable, do not obtain happiness here or hereafter. A Kshatriya, O Sanjaya, hath been created for battle and victory. Whether he winneth or perisheth, he obtaineth the region of Indra. The happiness that a Kshatriya obtaineth by reducing his foes to subjection is such that the like of it doth not exist in heaven in the sacred region of Indra. Burning with wrath, a Kshatriya of great energy, if vanquished many times, should wait desiring to vanquish his foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +509,11 @@ _माता बोली—_ तेरे इस कथनसे मुझे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without either casting away his own life or slaying his foes, how can he obtain peace of mind by any other course?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ त्वां पूजयिष्यामि हत्वा वै सर्वसैन्धवान्।  
@@ -520,6 +582,11 @@ _पुत्र बोला—_ माँ! मेरे पास न तो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that is possessed of wisdom regardeth anything little as disagreeable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्मे परिणतप्रज्ञे सम्यक् प्रब्रूहि पृच्छते।  
@@ -580,6 +647,11 @@ _माता बोली—_ बेटा! पहलेकी सम्पत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto that person to whom anything little becomes agreeable, that little (ultimately) becometh a source of pain. The man that hath not what is desirable soon becometh wretched.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां कर्मणां तात फले नित्यमनित्यता।  
@@ -605,6 +677,13 @@ _माता बोली—_ बेटा! पहलेकी सम्पत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, he soon feeleth every want and is lost like the Ganga on entering the ocean.'
+
+"The son said, 'Thou shouldst not, O mother, give expression to such views before thy son. Show him kindness now, staying by his side, like a silent and dumb being.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -637,6 +716,11 @@ _माता बोली—_ बेटा! पहलेकी सम्पत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The mother said, 'Great is my gratification since thou sayest so.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -701,6 +785,11 @@ _माता बोली—_ बेटा! पहलेकी सम्पत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I who may be urged (by thee to what is my duty) am thus urged by thee. I shall, therefore, urge thee more (for doing what thou shouldst do). I will, indeed, honour thee then when I will behold thee, crowned with complete success after the slaughter of all the Saindhavas.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मङ्गलानि पुरस्कृत्य ब्राह्मणांश्चेश्वरैः सह ॥ ३० ॥  
@@ -735,6 +824,13 @@ _माता बोली—_ बेटा! पहलेकी सम्पत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The son said, 'Without wealth, without allies, how can success and victory be mine? Conscious of this exceedingly miserable state of mine, I have myself abstained from desire of kingdom, like an evil-doer abstaining from desire of heaven. If, therefore, O thou of mature wisdom, thou seest any means (by which all this can be effected), speak fully of it to me as I ask thee, for I shall do all that thou mayst command me to do.'
+
+"The mother said, 'Do not disgrace thy soul, O son, by anticipations of failure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निदर्शनान्युपायांश्च बहून्युद्धर्षणानि च ।  
@@ -768,6 +864,11 @@ _माता बोली—_ बेटा! पहलेकी सम्पत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Objects unattained have been attained; while those attained have been lost. The accomplishment of objects should never be sought with wrath and folly. In all acts, O son, the attainment of success is always uncertain. Knowing that success is uncertain, people still act, so that they sometimes succeed, and sometimes do not. They, however, who abstain from action, never obtain success. In the absence of exertion, there is but one result, viz., the absence of success. There are, however, two results in the case of exertion, viz., the acquisition of success or its non-acquisition. He, O prince, who hath settled beforehand that all acts are uncertain in respect of their results, maketh both success and prosperity unattainable by himself. This will be,--with such a belief should one, casting off all sloth, exert and wake up and address himself to every act. That wise king, who, O son, engageth in acts, having performed all auspicious rites and with the gods and the Brahmanas on his side, soon winneth success. Like the sun embracing the east, the goddess of prosperity embraceth him. I see thou hast shown thyself fit for the various suggestions and means and encouraging speeches thou hast had from me. Display (now) thy prowess. It behoveth thee to win, by every exertion, the object thou hast in view. Bring together to thy own side those that are angry (with thy foes), those that are covetous, those that have been weakened (by thy foes), those that are jealous (of thy foes), those that have been humiliated (by them), those that always challenge (them) from excess of pride, and all others of this class.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -831,6 +932,11 @@ _माता बोली—_ बेटा! पहलेकी सम्पत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By this means thou wilt be able to break the mighty host (of thy enemy) like an impetuous and fierce-rising tempest scattering the clouds. Give them (thy would be allies) wealth before it is due, seek their food, be up and doing, and speak sweetly unto them all. They will then do the good, and place thee at their head. When the enemy cometh to know that his foe hath become reckless of his life, then is he troubled on the latter's account, from a snake living in his chamber? If, knowing one to be powerful, one's enemy doth not strive to subjugate him, he should at least make one friendly by the application of the arts of conciliation, gift, and the like. Even that would be tantamount to subjugation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदैव शत्रुर्जानीयात् सपत्नं त्यक्तजीवितम्।  
@@ -887,6 +993,11 @@ _माता बोली—_ बेटा! पहलेकी सम्पत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Obtaining a respite by means of the art of conciliation, one's wealth may increase.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -949,6 +1060,11 @@ _माता बोली—_ बेटा! पहलेकी सम्पत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And if one's wealth increaseth, one is worshipped and sought as a refuge by one's friends. If, again, one is deprived of wealth, one is abandoned by friends and relatives, and more than that mistrusted and even despised by them. It is perfectly impossible for him to ever regain his kingdom, who, having united himself with his foe, liveth confidently.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

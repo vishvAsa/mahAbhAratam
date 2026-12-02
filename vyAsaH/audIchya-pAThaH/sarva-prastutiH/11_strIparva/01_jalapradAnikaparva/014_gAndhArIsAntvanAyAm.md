@@ -29,6 +29,11 @@ title_full = "014 पाण्डवोंको शाप देनेके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Commanded by Dhritarashtra, those bulls of Kuru’s race, the Pandava brothers, accompanied by Keshava, then proceeded to see Gandhari.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्राभ्यनुज्ञातास्ततस्ते कुरुपाण्डवाः ।  
@@ -60,6 +65,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The faultless Gandhari, afflicted with grief on account of the death of her hundred sons, recollecting that king Yudhishthira the just had slain all his enemies, wished to curse him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ज्ञात्वा हतामित्रं युधिष्ठिरमुपागतम्।  
@@ -87,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Understanding her evil intentions towards the Pandavas, the son of Satyavati addressed himself for counteracting them at the very outset. Having cleansed himself by the sacred and fresh water of the Ganga, the great rishi, capable of proceeding everywhere at will with the fleetness of the mind, came to that spot. Capable of seeing the heart of every creature with his spiritual vision and with his mind directed towards it, the sage made his appearance there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +153,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great ascetic merit and ever intent on saying what was for the benefit of creatures, the rishi, addressing his daughter-in-law at the proper moment, said, ‘Do not avail thyself of this opportunity for denouncing a curse. On the other hand, utilize it for showing thy forgiveness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स स्नुषामब्रवीत् काले कल्यवादी महातपाः।  
@@ -168,6 +188,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shouldst not be angry with the Pandavas, O Gandhari! Set thy heart on peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +225,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Restrain the words that are about to fall from thy lips. Listen to my advice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तास्यष्टादशाहानि पुत्रेण जयमिच्छता ।  
@@ -226,6 +256,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy son, desirous of victory, had besought thee every day for the eighteen days that battle lasted, saying, "O mother, bless me who am fighting with my foes." Implored every day in these words by thy son desirous of victory, the answer thou always gavest him was, "Thither is victory where righteousness is!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तथा याच्यमाना त्वं काले काले जयैषिणा।  
@@ -245,6 +280,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not, O Gandhari, remember that any words spoken by thee have become false. Those words, therefore, that thou, implored by Duryodhana, saidst unto him, could not be false. Thou art always employed in the good of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +337,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having without doubt reached the other shore in that dreadful battle of Kshatriyas, the sons of Pandu have certainly won the victory and a measure of righteousness that is much greater. Thou wert formerly observant of the virtue of forgiveness. Why wouldst thou not observe it now? Subdue unrighteousness, O thou that art conversant with righteousness. There is victory where righteousness is.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमाशीला पुरा भूत्वा साद्य न क्षमसे कथम्।  
@@ -316,6 +361,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Remembering thy own righteousness and the words spoken by thyself, restrain thy wrath, O Gandhari! Do not act otherwise, O thou that art beautiful in speech.’ Hearing these words, Gandhari said, ‘O holy one, I do not cherish any ill feelings towards the Pandavas, nor do I wish that they should perish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +392,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence, however, of grief for the death of my sons, my heart is very much agitated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन्नाभ्यसूयामि नैतानिच्छामि नश्यतः ।  
@@ -362,6 +417,11 @@ _गान्धारी बोली—_  भगवन्! मैं पाण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know that I should protect the Pandavas with as much care as Kunti herself protects them, and that Dhritarashtra also should protect them as I should.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव कुन्त्या कौन्तेया रक्षितव्यास्तथा मया।  
@@ -381,6 +441,11 @@ _गान्धारी बोली—_  भगवन्! मैं पाण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through the fault of Duryodhana and of Shakuni the son of Subala, and through the action of Karna and Duhshasana, extermination of the Kurus hath taken place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +473,11 @@ _गान्धारी बोली—_  भगवन्! मैं पाण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this matter the slightest blame cannot attach to Vibhatsu or to Pritha’s son Vrikodara, or to Nakula or Sahadeva, or to Yudhishthira himself. While engaged in battle, the Kauravas, swelling with arrogance and pride, have fallen along with many others (that came to their aid).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापराध्यति बीभत्सुर्न च पार्थो वृकोदरः।  
@@ -427,6 +497,11 @@ _गान्धारी बोली—_  भगवन्! मैं पाण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am not grieved at this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +536,11 @@ _गान्धारी बोली—_  भगवन्! मैं पाण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But there has been one act done by Bhima in the very presence of Vasudeva (that moves my resentment). The high-souled Vrikodara, having challenged Duryodhana to a dreadful encounter with mace, and having come to know that my son, while careering in diverse kinds of motion in the battle, was superior to him in skill, struck the latter below the navel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं तु कर्माकरोद् भीमो वासुदेवस्य पश्यतः।  
@@ -482,6 +562,11 @@ _गान्धारी बोली—_  भगवन्! मैं पाण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is this that moves my wrath. Why should heroes, for the sake of their lives, cast off obligations of duty that have been determined by high-souled persons conversant with every duty?’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

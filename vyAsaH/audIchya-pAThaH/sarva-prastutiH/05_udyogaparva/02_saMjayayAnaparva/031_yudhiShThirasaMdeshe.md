@@ -29,6 +29,11 @@ title_full = "031 युधिष्ठिरका मुख्य-मुख्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O Sanjaya, the righteous and the unrighteous, the young and the old, the weak and the strong, are all under the control of the Creator, It is that Supreme Lord who imparteth knowledge to the child and childishness to the learned, according to his own will.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत सन्तमसन्तं वा बालं वृद्धं च संजय।  
@@ -99,6 +104,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If Dhritarashtra ask thee about our strength, tell him everything truly, having cheerfully consulted with everyone here and ascertained the truth. O son of Gavalgana, repairing unto the Kurus, thou wilt salute the mighty Dhritarashtra, and touching his feet enquire after his welfare speaking in our name.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावल्गणे कुरून् गत्वा धृतराष्ट्रं महाबलम्।  
@@ -118,6 +128,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when seated in the midst of the Kurus, tell him from us.--The sons of Pandu, O king, are living happily in consequence of thy prowess. It was through thy grace, O repressor of foes, that those children of tender years had obtained a kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +154,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having first bestowed a kingdom on them, thou shouldst not now be indifferent to them, for destruction then would overtake them!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव प्रसादाद् बालास्ते प्राप्ता राज्यमरिंदम।  
@@ -158,6 +178,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The whole of this kingdom, O Sanjaya, is not fit to be owned by one person.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +277,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell him again, from us.--O sire, we wish to live united.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपापां यदुपैक्षस्त्वं कृष्णामेतां सभागताम्।  
@@ -283,6 +313,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not suffer thyself to be vanquished by foes.--Thou shouldst again, O Sanjaya, bending thy head, in my name salute the grandsire of the Bharatas, Bhishma, the son of Santanu. Having saluted our grandsire, he should then be told.--By thee, when Santanu's race was about to be extinct, it was revived. Therefore, O sire, do that according to thy own judgment by which thy grandsons may all live in amity with one another. Thou shouldst then address Vidura also, that adviser of the Kurus, saying.--Counseleth peace, O amiable one, from desire of doing good unto Yudhishthira.--Thou shouldst address the unforbearing prince Duryodhana also, when seated in the midst of the Kurus, beseeching him again and again, saying,--The insults thou hadst offered to innocent and helpless Draupadi in the midst of the assembly, we will quietly bear, simply because we have no mind to see the Kurus slain. The other injuries also, both before and after that, the sons of Pandu are quietly bearing, although they are possessed of might to avenge them. All this, indeed, the Kauravas know. O amiable one, thou hadst even exiled us dressed in deer-skins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं पूर्वापरान् क्लेशानतितिक्षन्त पाण्डवाः।  
@@ -302,6 +337,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We are bearing that also because we do not want to see the Kurus slain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +369,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dussasana, in obedience to thee, had dragged Krishna, disregarding Kunti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् कुन्तीं समतिक्रम्य कृष्णां केशेष्वधर्षयत्।  
@@ -348,6 +393,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That act also will be forgiven by us. But, O chastiser of foes, we must have our proper share of the kingdom. O bull among men, turn thy coveting heart from what belongeth to others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +424,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Peace then, O king, will be amongst our gladdened selves. We are desirous of peace; give us even a single province of the empire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शान्तिरेवं भवेद् राजन् प्रीतिश्चैव परस्परम्।  
@@ -393,6 +448,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Give us even Kusasthala, Vrikasthala, Makandi, Varanavata, and for the fifth any other that thou likest. Even this will end the quarrel.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +479,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Suyodhana, give unto thy five brothers at least five villages,--O Sanjaya, O thou of great wisdom, let there be peace between us and our cousins. Tell him also,--Let brothers follow brothers, let sires unite with sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातॄणां देहि पञ्चानां पञ्च ग्रामान् सुयोधन।  
@@ -440,6 +505,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the Panchalas mingle with the Kurus in merry laughter. That I may see the Kurus and the Panchalas whole and sound, is what I desire. O bull of the Bharata race, with, cheerful hearts let us make peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,6 +540,11 @@ _युधिष्ठिर बोले—_ संजय! साधु-अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Sanjaya, I am equally capable of war and peace. I am prepared to acquire wealth as well as to earn virtue. I am fit enough for severity as for softness.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

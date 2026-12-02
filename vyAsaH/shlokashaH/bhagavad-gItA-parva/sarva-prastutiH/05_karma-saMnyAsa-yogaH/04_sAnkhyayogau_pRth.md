@@ -40,6 +40,11 @@ title = "04 साङ्ख्ययोगौ पृथग्बालाः"
 
 5.4 Those who say that Karma Yoga and Jnana Yoga are distinct because of the difference in results, are children, i.e., are persons with incomplete knowledge; they do not know the entire truth. The meaning is that they do not possess true knowledge, who say that Karma Yoga results in Jnana Yoga only and that Jnana Yoga alone results in the vision of the self and that the two are thus distinct because of the difference in their fruits. But on the contrary as both have only the vision of the self as the fruit, a person who is firmly set in one of them, wins that one fruit common to both. Sri Krsna further expounds the same:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Sāṅkhya and Yoga are different,' say children, not savants. Whoso is well established in one, reapeth the fruits of both.'
+</details>
 </details>
 
 </div>
@@ -200,6 +205,7 @@ one; The answer is:
 कृतवान्सन्नुभयोर्विन्दते फलं ज्ञानोत्पत्तिद्वारेण निःश्रेयसमेकमेव।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 सांख्येति। सांख्ययोगयोः शब्दतोऽर्थतश्च पार्थक्यसम्भवात् कथमपृथक्त्वम्? अत आह— विरुद्धेति। विरुद्धे अत एव भिन्ने फले ययोस्तौ तथोक्तौ। फलेऽभेदादपृथक्त्वमित्यर्थः। 
@@ -211,6 +217,23 @@ one; The answer is:
 ननु अर्जुनेन संन्यासस्य ज्ञानहीनसंन्यासत्वेनाभिप्रेतत्वेऽपि कर्मयोगस्य न ज्ञानशून्यत्वेनाभिप्रेतत्वं वक्तुं शक्यम् , ज्ञानशून्यकर्मानुष्ठानस्य कर्मयोगशब्दवाच्यत्वाभावात् , फलाभिसन्ध्यादिपूर्वककर्मानुष्ठानस्य च संसारहेतुत्वेन निःश्रेयसफलाभावात् , तादृशकर्माचरणस्य ज्ञानहीनसंन्यासाद् विशिष्टत्वस्य वक्तुमयुक्तत्वाच्च। एवं सति केवलं कर्मयोगमभिप्रेत्यार्जुनेन प्रश्नः कृतः तदुपायसमत्वबुद्धित्वादियुक्तः स एव योगशब्दवाच्य इति च भाष्यकारोक्तमसङ्गतम् , ‘ज्ञानोत्पत्तिहेतुत्वेन उभौ यद्यपि निःश्रेयसकरौ’ इति स्ववचनव्याघातश्चेति चेत्? मैवम् ; कर्मयोगोऽत्र कर्मानुष्ठानम् ; स च फलसङ्गादिवर्जित एवेति चित्तशुद्धिहेतुत्वेन निःश्रेयसफलक एव। अयमेव कर्मयोगः ‘सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते’ इति समत्वबुद्धिशमादिविशेषयुक्तःसन् योगशब्दवाच्य इति॥४॥
 
 [[२७४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Children, not the wise, speak of Sânkhya and Yoga as distinct. He who is rightly devoted to even one obtains the fruits of both.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सांख्ययोगाविति । बालाः वेदान्तशास्त्रार्थरहस्यवेदिनः केचिद्विद्वांसः सांख्ययोगौ सांख्यं सर्ववेदान्तैः सम्यक्तत्परत्वेन ख्यायते प्रतिपाद्यत इति सांख्यं परं ब्रह्म तत्प्राप्तेः परमकारणत्वात्सांख्यं ज्ञाननिष्ठाङ्गभूतः संन्यासयोगः कर्मयोगस्तावभौ सांख्ययोगौ क्रिययाधिकारित आश्रमेण च पृथग्यथा भिन्नौ तथा फलेनापि भिन्नाविति साधनतः फलतश्च भेदं वदन्ति । ‘कर्मणा पितृलोकः’ ‘स्वर्गे वा एते लोकं यन्ति’ इत्यादिवाक्यैः ‘संन्यासयोगाद्यतयः शुद्धसत्त्वाः’, ‘नैष्कर्म्यसिद्धिं परमां संन्यासेनाधिगच्छति’ इत्यादिवाक्यैश्च संन्यासकर्मयोगयोः साधनभेदं फलभेदं च प्रतिपादयन्तीत्यर्थः । श्रुतिस्मृतिप्रामाण्यात्तयोः फलपार्थक्यं युक्तमेवेत्यत आह—नेति । पण्डिता वेदान्तशास्त्रपारगास्तद्रहस्यवेदिनो ब्रह्मविदस्तु तयोः फलमेकमेव वदन्ति तत्कथमिति चेदुच्यते । तत्त्वमस्यादिवाक्यानि पुंसश्चित्तशुद्ध्यभावे ब्रह्मत्त्वं बोधयितुं न शक्नुवन्ति । चित्तशुद्धिश्च कर्मोपासनाभ्यां विना न सिद्ध्यति, कर्मोपासनयोः प्रवृत्तिश्च कर्मेश्वर्योर्महत्त्वस्तुतिं विना न सिध्यत्यतः श्रुतैरेवार्थवादवाक्यैः ‘पश्यति पुत्रम्’ इत्यादिभिः ‘एष सर्वेश्वर एष सर्वज्ञः’ इत्यादिवाक्यैश्च कर्मेश्वरयोर्महत्त्वे प्रतिपाद्यमाने फलानुषक्त्या कर्मण्युपास्तौ च प्रवृत्तस्य ताभ्यां शुद्धात्मन एवोपदिष्टं तत्त्वज्ञानं फलति । अतो ज्ञानसिद्धेः कारणं चित्तशुद्धिस्तत्कारणं कर्मैवेत्यतः कर्मणो मोक्ष एव फलं ज्ञानसाधनत्वात्संन्यासस्यापि ‘विद्यां चाविद्यां च यस्तद्वेदोभयं सह । अविद्यया मृत्युं तीर्त्वा विद्ययाऽमृतमश्नुते’ इति श्रवणादविद्यया मृत्युं ज्ञानप्रतिबन्धमतीत्य ज्ञानेनामृतं मोक्षमश्नुत इति ज्ञानकर्मयोगयोर्ज्ञानसंन्यासयोश्च साध्यसाधनभावावगमात् ज्ञानफलं तत्फलमेवेति सांख्ययोगयोरेकमेव फलं मोक्ष इति पण्डिता मन्यन्ते । तस्मात्कारकादेरेव भेदो न तु तयोः फलतो भेद इति सिद्धं यतस्ततः सांख्ययोगयोरेकमपि । अपिशब्दो वार्थः । उभयोर्मध्ये सांख्यं वा कर्मयोगं वा सम्यगस्थितः समनुतिष्ठन् मुमुक्षुरुभयोरपि फलं मोक्षाख्यं विन्दते प्राप्नोतीति सांख्यकर्मयोगयोर्मोक्षं प्रत्यन्तरङ्गबहिरङ्गभावेन कालतोप्यल्पत्वानल्पत्वाभ्यां च साध्यसाधनभावेनाप्युभयोस्तरतमभावे विद्यमानेपि गजाश्वयोरिव तयोः समत्वप्रतिपादनमनधिकारिणः कर्मैव कर्तव्यं न तु संन्यास इति सूचनार्थम् ।  
+यदुक्तं सांख्ययोगयोरेकफलत्वं पुनस्तदेव विस्पष्टयन् तदेकत्वदर्शिनं स्तौति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सांख्ययोगाविति । ज्ञाननिष्ठावाचिसांख्यशब्देन तदङ्गं सर्वकर्मसंन्यासो गृह्यते । निष्कामकर्मानुष्ठानलक्षणः कर्मयोगः तावेव सांख्ययोगावित्युक्तौ संन्यासस्य ज्ञानपूर्वकत्वात् कर्मयोगस्य सिद्ध्यसिद्धिग्नमत्वबुद्धिकलितत्वादनुष्ठानतः फलतश्च पृथक् भिन्नफलात्मकाविति बाला अविवेकिनो वदन्ति, शास्त्रार्थपरिज्ञानाभावात् । शास्त्रार्थपरिज्ञानिनः पण्डितास्तु उपायोपेयभूतयोः सांख्ययोगयोर्मध्ये सम्यगेकमप्यास्थितो विद्वान् सर्वकर्मसंन्यासलक्षणसांख्यबुद्धिफलं मोक्षः, समत्वबुद्धिकलितनिष्कामकर्मानुष्ठानलक्षणयोगफलमपि ज्ञानद्वारा मोक्षः, तयोः फलवैषम्याभावात् उभयोः कर्मसंन्यासकर्मानुष्ठानयोरपि निःश्रेयसफलं विन्दत इति प्रवदन्तीत्यर्थः ।  
+उक्तार्थमेव स्पष्टयति—
 </details>
 </details>
 
@@ -251,6 +274,11 @@ one; The answer is:
 ज्ञानान्तरङ्गमिति विद्वांस एव मन्यन्त इत्यत आह **ये त्वि**ति। बाला
 अविवेकिनः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Sankhya and Yoga are, the young say, separate (from each other), but not the wise; he who properly observes (or follows) even one obtains the fruit of both.
+</details>
 </details>
 
 </div>
@@ -260,12 +288,30 @@ one; The answer is:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥5.4 5.5॥ साँख्ययोगाविति। यत्साङ्ख्यैरिति। इदं साङ्ख्यं +++(S साङ्ख्यज्ञानम्)+++ अयं च योगः इति न भेदः। एतौ हि नित्यसंबद्धौ। ज्ञानं न योगेन विना योगोऽपि न तेन विनेति। अत एकत्वमनयोः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 5.4 See Comment under 5.5
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. ११८) सांख्ययोगौ पृथग्बालाः प्रवदन्ति न पण्डिताः ।  
+एकमप्यास्थितः सम्यगुभयोर्विन्दते फलम् ॥ ४ ॥
+
+साङ्ख्यं यथाप्रतिपादितात्मतत्त्वज्ञानम् ।  
+योगस्तदविरहविधानविहितबन्धसामर्थ्यानां विहितानां  
+कर्मणामनुष्ठानम् । तौ  
+नित्यमन्योन्यावियोगप्रतिलभ्यसंपूर्णस्वरूपत्वादभिन्नौ । बालाः  
+तत्त्वज्ञानव्यवहारव्युत्पत्तिरहितत्वात् बालिशाः पृथक्  
+भिन्नपुरुषानुष्ठेयतया विविक्तावस्थानौ प्रवदन्ति व्याचक्षते नतु  
+पण्डिताः परमार्थविदः । यत एकमपि सांख्यं योगं वा सम्यक्  
+यथाप्रतिपादितेन रूपेण आस्तितः समाश्रितः सन् उभयोः द्वयोरपि  
+साङ्ख्ययोगयोः फलं कैवल्यलक्ष्णं विन्दते लभते । किमुक्तं  
+भवति । यथा उक्तसाङ्ख्यापरसंज्ञविज्ञानरूपं योगमन्तरेण  
+फलपर्यवसायि न भवत्येव, योगोऽपि साङ्ख्यरहितस्तथैवेति ॥ ४ ॥
 </details>
 </details>
 
@@ -353,6 +399,16 @@ not the wise. If any man knows one, he enjoys the fruit of both.
 न not; पण्डिताः the wise; एकम् one; अपि even; आस्थितः established in;
 सम्यक् truly; उभयोः of both; विन्दते obtains; फलम् fruit.Commentary Children the ignorant people who have no knowledge of the Self; and who have only a theoretical knowledge of the scriptures.Children or ignorant people only say that knowledge and the performance of action are different and produce distinct and opposite results. But the wise who have the knowledge of the Self say that they produce the same result only; viz.; Moksha or liberation. He who is duly established in,one; he who truly lives in one; Sankhya or Yoga; obtains the fruits of both.
 Therefore there is no diversity in the result or the fruit. This is the gist of this verse. (Cf.VI.2)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The ignorant say that knowledge and (selfless) action are different, (but) not the wise; practising thoroughly even one, a person attains to the fruit of both.
+</details>
+
+<details><summary>Telang</summary>
+
+Children--not wise men--talk of sankhya and yoga as distinct. One who pursues either well obtains the fruit of both.
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "075 दमयन्तीके आदेशसे केशिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'Hearing everything, Damayanti became oppressed with grief, and suspecting the person to be Nala, said unto Kesini, 'O Kesini, go thou again, and examine Vahuka, and staying in silence at his side mark thou his conduct. And, O beauteous one, whenever he happens to do anything skilful, do thou observe well his act while accomplishing it. And, O Kesini, whenever he may ask water or fire, with the view of offering him obstruction, thou shalt be in no hurry to give it. And marking everything about his behaviour, come thou and tell me. And whatever human or super-human thou seest in Vahuka, together with anything else, should all be reported unto me.' And thus addressed by Damayanti, Kesini went away, and having marked the conduct of that person versed in horse-lore, she came back. And she related unto Damayanti all that had happened, indeed, everything of human and superhuman that she had witnessed in Vahuka. And Kesini said, 'O Damayanti, a person of such control over the elements I have never before seen or heard of.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्ती तु तच्छ्रुत्वा भृशं शोकपरायणा।  
@@ -73,6 +78,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whenever he cometh to low passage, he never stoopeth down, but seeing him, the passage itself groweth in height so that he may pass through it easily.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +130,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at his approach, impassable narrow holes open wide. King Bhima had sent various kinds of meat--of diverse animals, for Rituparna's food. And many vessels had been placed there for washing the meat. And as he looked upon them, those vessels became filled (with water).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सर्वं समीक्ष्य त्वं चरितं मे निवेदय।  
@@ -146,6 +161,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having washed the meat, as he set himself to cook, he took up a handful of grass and held it in the sun, when fire blazed up all on a sudden. Beholding this marvel, I have come hither amazed. Further, I have witnessed in him another great wonder. O beauteous one, he touched fire and was not burnt. And at his will, water falling floweth in a stream.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +250,11 @@ _केशिनीने कहा—_ दमयन्ती! उसका प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, I have witnessed another greater wonder still.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रस्वमासाद्य संचारं नासौ विनमते क्वचित्।  
@@ -256,6 +281,11 @@ _केशिनीने कहा—_ दमयन्ती! उसका प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He took up some flowers, began to press them slowly with his hands. And pressed by his hand, the flowers did not lose their original forms, but, on the contrary, became gayer and more odorous than before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +356,11 @@ _केशिनीने कहा—_ दमयन्ती! उसका प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having beheld wonderful things I have come hither with speed.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +438,11 @@ _केशिनीने कहा—_ दमयन्ती! उसका प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa continued, 'Hearing of these acts of the virtuous Nala, and discovering him from his behaviour, Damayanti considered him as already recovered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्ती तु तच्छ्रुत्वा पुण्यश्लोकस्य चेष्टितम्।  
@@ -431,6 +471,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And from these indications suspecting that Vahuka was her husband, Damayanti once more weepingly addressed Kesini in soft words, saying, 'O beauteous one, go thou once more, and bring from the kitchen without Vahuka's knowledge some meat that hath been boiled and dressed (by him).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +516,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus commanded, Kesini, ever bent on doing what was agreeable to Damayanti, went to Vahuka, and taking some hot meat came back without loss of time. And Kesini gave that meat, O son of the Kuru race, unto Damayanti. And Damayanti who had formerly often partaken of meat dressed by Nala, tasted the meat that was brought by her hand-maid. And she thereupon decided Vahuka to be Nala and wept aloud in grief of heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्त्यै ततः प्रादात् केशिनी कुरुनन्दन।  
@@ -508,6 +558,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, overwhelmed with grief, and washing her face, she sent her two children with Kesini. And Vahuka, who was the king in disguise, recognising Indrasena with her brother, advanced hastily, and embracing them, took them up on his lap. And taking up his children like unto the children of the celestials, he began to weep aloud in sonorous accents, his heart oppressed with great sorrow. And after having repeatedly betrayed his agitation, Naishadha suddenly left children, and addressed Kesini, saying, 'O fair damsel, these twins are very like my own children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +623,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding them unexpectedly, I shed tears. If thou comest to me frequently people may think evil, for we are guests from another land. Therefore. O blessed one, go at thy ease.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "181 भगवान् श्रीकृष्णका अर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'How, O Janardana, for our good, and by what means, were those lords of the earth, viz., Jarasandha and the others, slain?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमस्मद्धितार्थं ते कैश्च योगैर्जनार्दन।  
@@ -59,6 +64,11 @@ _अर्जुनने पूछा—_ जनार्दन! आपने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, If Jarasandha, and the ruler of the Chedis, and the mighty son of the Nishada king, had not been slain, they would have become terrible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरासंधश्चेदिराजो नैषादिश्च महाबलः ।  
@@ -79,6 +89,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, Duryodhana would have chosen those foremost of car-warriors (for embracing his side). They had always been hostile to us, and, accordingly, they would all have adopted the side of the Kauravas. All of them were heroes and mighty bowmen accomplished in weapons and firm in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्तानवश्यं वृणुयाद् रथसत्तमान् ।  
@@ -98,6 +113,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the celestials (in prowess), they would have protected Dhritarashtra's sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +145,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the Suta's son, and Jarasandha, and the ruler of the Chedis, and the son of the Nishada adopting the son of Suyodhana, would have succeeded in conquering the whole earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतपुत्रो जरासंधश्चेदिराजो निषादजः ।  
@@ -144,6 +169,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen, O Dhananjaya, by what means they were slain. Indeed, without the employment of means, the very gods could not have conquered them in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +195,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Each of them, O Partha, could fight in battle with the whole celestial host protected by the Regents of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकैको हि पृथक् तेषां समस्तां सुरवाहिनीम्।  
@@ -185,6 +220,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(On one occasion), assailed by Valadeva, Jarasandha, excited with wrath, hurled for our destruction a mace capable of slaying all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरासंधो हि रुषितो रौहिणेयप्रधर्षितः।  
@@ -204,6 +244,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with the splendour of fire, that mace coursed towards us dividing the welkin like the line on the head that parts the tresses of a woman, and with the impetuosity of the thunder hurled by Sakra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +276,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that mace thus coursing towards us the son of Rohini hurled the weapon called Sthunakarna for baffling it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामापतन्तीं दृष्ट्वैव गदां रोहिणिनन्दनः।  
@@ -257,6 +307,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Its force destroyed by the energy of Valadeva's weapon, that mace fell down on the earth, splitting her (with its might) and making the very mountains tremble.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रवेगप्रतिहता सा गदा प्रापतद् भुवि।  
@@ -276,6 +331,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There was a terrible Rakshasa of the name Jara, endued with great prowess. She, O prince, had united that slayer of foes, and, therefore, was the latter called Jarasandha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +357,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Jarasandha had been made up of two halves of one child. And because it was Jara that had united those two halves, it was for this that he came to be called Jarasandha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वाभ्यां जातो हि मातृभ्यामर्धदेहः पृथक् पृथक्।  
@@ -317,6 +382,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Rakshasa woman, O Partha, who was there within the earth, was slain with her son and kinsmen by means-of that mace and the weapon of Sthunakarna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु भूमिं गता पार्थ हता ससुतबान्धवा।  
@@ -336,6 +406,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Deprived of his mace in that great battle, Jarasandha was afterwards slain by Bhimasena in thy presence, O Dhananjaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +436,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the valiant Jarasandha had stood armed with his mace, the very gods with Indra at their head could not have slain him in battle. O best of men! for thy good, the Nishada's son also, of prowess incapable of being baffled, was, by an act of guile, deprived of his thumb by Drona, assuming the position of his preceptor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +482,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proud and endued with steady prowess, the Nishada's son, with fingers cased in leathern gloves, looked resplendent like a second Rama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु बद्धाङ्‌गुलित्राणो नैषादिर्दृढविक्रमः।  
@@ -421,6 +506,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Undeprived of thumb, Ekalavya, O Partha, was incapable of being vanquished in battle by the gods, the Danavas, the Rakshasas, and the Uragas (together).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +532,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of firm grasp, accomplished in weapons, and capable of shooting incessantly day and night, he was incapable of being looked at by mere men. For thy good, he was slain by me on the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमु मानुषमात्रेण शक्यः स्यात् प्रतिवीक्षितुम्।  
@@ -461,6 +556,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with great prowess, the ruler of the Chedis was slain by me before thy eyes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +582,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He also was incapable of being vanquished in battle by the gods and the Asuras together. I was born to slay him as also the other enemies of the gods, with thy assistance, O tiger among men, from desire of benefiting the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +615,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hidimva and Vaka and Kirmira have all been slain by Bhimasena. All those Rakshasas were endued with might equal to that Ravana and all of them were destroyers of Brahmanas and sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिडिम्बवककिर्मीरा भीमसेनेन पातिताः ॥ २३ ॥  
@@ -536,6 +646,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, Alayudha, possessed of large powers of illusion, had been slain by Hidimva's son. Hidimva's son also, I have slain by the employment of means, viz., through Karna with his dart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतस्तथैव मायावी हैडिम्बेनाप्यलायुधः ॥ २४ ॥  
@@ -560,6 +675,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If Karna had not slain him with his dart in great battle, I myself would have had to slay Bhima's son Ghatotkacha. From desire of benefiting you, I did not slay him before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +707,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Rakshasa was inimical to Brahmanas and sacrifices. Because he was a destroyer of sacrifices and of a sinful soul, therefore hath he been thus slain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +741,13 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sinless one, by that act as a means, the dart given by Sakra, hath also been rendered futile. O son of Pandu, they that are destroyers of righteousness are all slayable by me. Even that is the vow made by me, for establishing righteousness.
+
+Whither the Vedas and truth and self-restraint and purity and righteousness and modesty and prosperity and wisdom and forgiveness are always to be met with, thither I myself always remain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -649,6 +781,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou needst not be at all anxious about Karna's slaughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मसंस्थापनार्थं हि प्रतिज्ञैषा ममाव्यया।  
@@ -676,6 +813,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will tell you the means by which you will slay him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न विषादस्त्वया कार्यः कर्णं वैकर्तनं प्रति ॥ ३० ॥  
@@ -702,6 +844,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vrikodara also will succeed in slaying Suyodhana. I will tell thee, O son of Pandu, the means by which that will have to be compassed. Meanwhile, the uproar made by the hostile army is increasing. Thy troops also are flying away on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुयोधनं चापि रणे हनिष्यति वृकोदरः ॥ ३१ ॥  
@@ -727,6 +874,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having achieved their objects, the Kauravas are destroying thy host. Indeed, Drona, that foremost of all smiters, is scorching us in battle.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

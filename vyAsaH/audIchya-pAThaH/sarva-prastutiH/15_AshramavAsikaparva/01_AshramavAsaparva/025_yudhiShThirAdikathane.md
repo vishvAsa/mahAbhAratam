@@ -53,6 +53,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said. 'O Yudhishthira, art thou in peace and happiness, with all thy brothers and the inhabitants of the city and the provinces?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽब्रुवन् ज्ञातुमिच्छामः कतमोऽत्र युधिष्ठिरः।  
@@ -99,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Are they that live in dependance on thee also happy?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +350,11 @@ _संजय बोले—_ ये जो विशुद्ध सुवर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Are they ministers, and servitors, and all thy seniors and preceptors also, happy? Are those also that live in thy dominions free from fear? Dost thou follow the old and traditional conduct of rulers of men? Is thy treasury filled without disregarding the restraints imposed by justice and equity?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं तु निष्टप्तसुवर्णगौरी  
@@ -363,6 +378,11 @@ _संजय बोले—_ ये जो विशुद्ध सुवर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dost thou behave as thou shouldst towards foes, neutrals, and allies?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -416,6 +436,11 @@ _संजय बोले—_ ये जो विशुद्ध सुवर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dost thou duly look after the Brahmanas, always making them the first gifts (ordained in sacrifices and religious rites)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

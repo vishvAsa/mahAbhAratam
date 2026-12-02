@@ -35,6 +35,13 @@ title_full = "011 डुण्डुभकी आत्मकथा तथा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Pauloma Parva continued)
+
+"Sauti continued 'The Dundubha then said, 'In former times, I had a friend Khagama by name. He was impetuous in his speech and possessed of spiritual power by virtue of his austerities. And one day when he was engaged in the Agni-hotra (Fire-sacrifice), I made a mock snake of blades of grass, and in a frolic attempted to frighten him with it. And anon he fell into a swoon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सखा बभूव मे पूर्वं खगमो नाम वै द्विजः।  
@@ -63,6 +70,11 @@ _डुण्डुभने कहा—_ तात! पूर्वकाल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On recovering his senses, that truth-telling and vow-observing ascetic, burning with wrath, exclaimed, 'Since thou hast made a powerless mock snake to frighten me, thou shalt be turned even into a venomless serpent thyself by my curse.' O ascetic, I well knew the power of his penances; therefore with an agitated heart, I addressed him thus, bending low with joined hands, 'Friend, I did this by way of a joke, to excite thy laughter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +128,11 @@ _डुण्डुभने कहा—_ तात! पूर्वकाल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee to forgive me and revoke thy curse.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याहं तपसो वीर्यं जानन्नासं तपोधन।  
@@ -159,6 +176,11 @@ _डुण्डुभने कहा—_ तात! पूर्वकाल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing me sorely troubled, the ascetic was moved, and he replied, breathing hot and hard. 'What I have said must come to pass. Listen to what I say and lay it to thy heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्तु वक्ष्यामि ते वाक्यं शृणु तन्मे तपोधन।  
@@ -179,6 +201,11 @@ _डुण्डुभने कहा—_ तात! पूर्वकाल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O pious one! when Ruru the pure son of Pramati, will appear, thou shall be delivered from the curse the moment thou seest him. Thou art the very Ruru and the son of Pramati. On regaining my native form, I will tell thee something for thy good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पत्स्यति रुरुर्नाम प्रमतेरात्मजः शुचिः।  
@@ -198,6 +225,11 @@ _डुण्डुभने कहा—_ तात! पूर्वकाल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And that illustrious man and the best of Brahmanas then left his snake-body, and attained his own form and original brightness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +252,11 @@ _डुण्डुभने कहा—_ तात! पूर्वकाल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then addressed the following words to Ruru of incomparable power, 'O thou first of created beings, verily the highest virtue of man is sparing the life of others. Therefore a Brahmana should never take the life of any creature. A Brahmana should ever be mild.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +307,11 @@ _डुण्डुभने कहा—_ तात! पूर्वकाल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is the most sacred injunction of the Vedas. A Brahmana should be versed in the Vedas and Vedangas, and should inspire all creatures with belief in God.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदवेदाङ्गविन्नाम सर्वभूताभयप्रदः ।  
@@ -300,6 +342,13 @@ _डुण्डुभने कहा—_ तात! पूर्वकाल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He should be benevolent to all creatures, truthful, and forgiving, even as it is his paramount duty to retain the Vedas in his memory. The duties of the Kshatriya are not thine. To be stern, to wield the sceptre and to rule the subjects properly are the duties of the Kshatriya. Listen, O Ruru, to the account of the destruction of snakes at the sacrifice of Janamejaya in days of yore, and the deliverance of the terrified reptiles by that best of Dwijas, Astika, profound in Vedic lore and might in spiritual energy.'"
+
+And so ends the eleventh section of the Pauloma Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

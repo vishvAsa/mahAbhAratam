@@ -31,6 +31,11 @@ title_full = "014 उपश्रुति देवीकी सहायता
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Salya said, 'Thus addressed by Sachi, the illustrious god said to her again, 'This is not the time for putting forth valour. Nahusha is stronger than I am. O beautiful lady, he hath been strengthened by the Rishis with the merits of offerings to the gods and the Pitris. I shall have recourse to policy now. Thou wilt have to carry it out, O goddess. O lady, thou must do it secretly and must not disclose it to any person. O lady of a beautiful waist, going to Nahusha in private, tell him, O lord of the Universe, thou must visit me mounted on a nice vehicle borne by Rishis. In that case I shall be pleased and shall place myself at thy disposal. This shouldst thou tell him.' And thus addressed by the king of the gods, his lotus-eyed consort expressed her consent and went to Nahusha. And Nahusha, having seen her, smilingly addressed her, saying, 'I welcome thee, O lady of lovely thighs. What is thy pleasure, O thou of sweet smiles. Accept me, O lady of propitious looks, who am devoted to thee. What is thy will, O spirited dame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनां रूपिणी साध्वीमुपातिष्ठदुपश्रुतिः ।  
@@ -103,6 +108,11 @@ _उपश्रुति बोलीं—_ देवि! मैं उपश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall do thy wish, O lady of propitious looks and slender waist.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षिप्रमन्वेहि भद्रं ते द्रक्ष्यसे सुरसत्तमम्।  
@@ -158,6 +168,11 @@ _उपश्रुति बोलीं—_ देवि! मैं उपश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nor needst thou be bashful, O thou of lovely hips.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापश्यत् सरो दिव्यं नानाशकुनिभिर्वृतम्।  
@@ -197,6 +212,11 @@ _उपश्रुति बोलीं—_ देवि! मैं उपश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Have trust in me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +258,11 @@ _उपश्रुति बोलीं—_ देवि! मैं उपश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the name of truth I swear, O goddess, that I shall do thy bidding.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा च सुसूक्ष्मेण रूपेणावस्थितं प्रभुम्।  
@@ -257,6 +282,11 @@ _उपश्रुति बोलीं—_ देवि! मैं उपश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sachi said, 'O lord of Universe, I wanted the time that thou hast assigned to me. Thereafter, O lord of the gods, thou shalt be my husband.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +329,11 @@ _उपश्रुति बोलीं—_ देवि! मैं उपश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have a wish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +381,11 @@ _उपश्रुति बोलीं—_ देवि! मैं उपश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Attend and hear, O king of the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

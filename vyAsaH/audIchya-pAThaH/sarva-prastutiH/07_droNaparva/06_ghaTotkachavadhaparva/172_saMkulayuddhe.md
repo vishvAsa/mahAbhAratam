@@ -74,6 +74,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Beholding his own army routed while being slaughtered by those illustrious heroes, thy son, well-acquainted with words, O monarch, quickly repairing unto Karna and Drona, that foremost of all victors in battle, wrathfully said these words, 'This battle has been set on foot by you two in rage, having seen the ruler of the Sindhus slain by Savyasachin. You are beholding with indifference the slaughter of my army by the forces of the Pandavas, although you two are fully competent to vanquish those forces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवद्भ््यामिह संग्रामः क्रुद्धाभ्यां सम्प्रवर्तितः।  
@@ -114,6 +119,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If you two now abandon me, you should have, in the beginning, told me of it, 'We two shall vanquish the sons of Pandu in battle.' Even these were the words, ye givers of honours, that ye then said unto me. Hearing these words of yours, I sanctioned these proceedings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यहं भवतोस्त्याज्यो न वाच्योऽस्मि तदैव हि।  
@@ -133,6 +143,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I would never have provoked these hostilities with the Parthas,--hostilities that are so destructive of heroic combatants (if ye had told me otherwise). If I do not deserve to be abandoned by you two, ye bulls among men, then fight according to the true measure of your prowess, ye heroes endued with great prowess.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +189,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus pierced by the goad of speech of thy son, those two heroes once more engaged in battle, like two snakes vexed with sticks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाक्प्रतोदेन तौ वीरौ प्रणुन्नौ तनयेन ते।  
@@ -198,6 +218,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those two foremost of car-warriors, those two bowmen above all bowmen in the world, rushed with speed against the Parthas headed by the grandson of Sini and by others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +250,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, the Parthas uniting together, and accompanied by all their troops, advanced against those two heroes, who were roaring repeatedly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव सहिताः पार्थाः सर्वसैन्येन संवृताः।  
@@ -244,6 +274,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the great bowman, Drona, that foremost of all wielders of weapons, excited with rage, quickly pierced (Satyaki), that bull amongst the Sinis, with ten arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +300,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Karna pierced him with ten arrows, and thy son with seven, and Vrishasena pierced him with ten, and Suvala's son with seven. In that impervious wall of Kauravas around the grandson of Sini, these also stationed themselves, encompassing him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +332,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Drona slaughtering the Pandava army in that battle, the Somakas quickly pierced him from every side with showers of arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +369,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Drona began to take the lives of Kshatriyas, O monarch, like the sun destroying darkness around him by his rays.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र द्रोणोऽहरत् प्राणान् क्षत्रियाणां विशाम्पते ॥ १४ ॥  
@@ -349,6 +399,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We then heard, O monarch, a loud uproar amongst the Panchalas, who called upon one another, while they were being slaughtered by Drona. Some abandoning sons, some sires, some brothers, some uncles, some their sister's sons, some their relatives and kinsmen, fled away with speed, for saving their own lives. Some, again, deprived of their senses, ran against Drona himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +431,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, many were the combatants of the Pandava army that were then despatched to the other world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +488,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus afflicted by that illustrious hero, the Pandava host, that night, O king, fled away, throwing down their blazing torches all around, in the very sight of Bhimasena and Arjuna and Krishna and the twins and Yudhishthira and Prishata's son. The world being enveloped in darkness, nothing could be seen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तथा पाण्डवी सेना पीड्यमाना महात्मना।  
@@ -450,6 +515,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of the light that was amongst the Katirava troops, the flight of the foe could be ascertained.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमसा संवृते लोके न प्राज्ञायत किंचन।  
@@ -470,6 +540,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those mighty car-warriors, viz., Drona and Karna, O king, pursued the flying host, scattering numerous shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रवमाणं तु तत् सैन्यं द्रोणकर्णौ महारथौ।  
@@ -489,6 +564,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing the Panchalas slaughtered and routed, Janardana becoming cheerless, said these words unto Phalguna, 'Dhrishtadyumna and Satyaki, accompanied by the Panchalas, had proceeded against those great bowmen, viz., Drona and Karna, shooting many shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +615,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This large host of ours hath been broken and routed (by them) with showers of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतयोः शरवर्षेण प्रभग्ना नो महारथाः।  
@@ -555,6 +640,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though their flight is sought to be checked, they are still incapable of being rallied, O son of Kunti!--Beholding the host fly away, through fear, ye Pandava warriors, cast away your fears!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां तु विद्रवतीं दृष्ट्वा ऊचतुः केशवार्जुनौ।  
@@ -574,6 +664,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accompanied by all the forces and arraying then, in good order, both of us, with uplifted weapons, are even now proceeding against Drona and the Suta's son for withstanding them.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +730,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Janardana beholding Vrikodara advancing, once more addressed Arjuna, the son of Pandu, as if for gladdening him, in these words, 'Yonder Bhima, who taketh delight in battle, surrounded by the Somakas and the Pandavas, is coming against those mighty car-warriors, viz., Drona and Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृकोदरमथायान्तं दृष्ट्वा तत्र जनार्दनः।  
@@ -674,6 +774,11 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Supported by him, as also by the many mighty car-warriors among the Pandavas, fight now, O son of Pandu, for assuring all your troops.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -720,6 +825,13 @@ _संजय कहते हैं—_ प्रजानाथ! अपनी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those two tigers among men, viz., the son of Pandu and he of Madhu's race, approaching Drona and Karna, took up their station at the head of battle.'
+
+"Sanjaya continued, 'Then that vast force of Yudhishthira once more returned to battle, proceeding to the place where Drona and Karna were grinding their foes in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत् पुनरावृत्तं युधिष्ठिरबलं महत्।  
@@ -760,6 +872,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At dead of night, a fierce encounter took place, resembling that of two oceans swelling at moon-rise. Then the warriors of thy army, throwing away from their hands the blazing lamps held by them, fought with the Pandavas fearlessly and madly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्सृज्य पाणिभ्यां प्रदीपांस्तव वाहिनी।  
@@ -779,6 +896,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On that terrible night when the world was enveloped with gloom and dust, the combatants fought with one another, guided only by the names they uttered.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -800,6 +922,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The names uttered by the kings contending in battle, were heard, O monarch, there, like what happens, O king, at a Swayamvara or self-choice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्रूयन्त हि नामानि श्राव्यमाणानि पार्थिवैः।  
@@ -820,6 +947,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Suddenly, a silence overspread the field of battle, and lasted for a moment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निःशब्दमासीत् सहसा पुनः शब्दो महानभूत्।  
@@ -839,6 +971,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, again, a loud uproar was heard made by the angry combatants, victors and vanquished. Thither where blazing lamps were seen, O bull of Kuru's race, thither rushed those heroes like insects (towards a blazing fire).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -865,6 +1002,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as the Pandavas, O king, and the Kauravas, contended with each other in battle, the darkness of night thickened around them.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

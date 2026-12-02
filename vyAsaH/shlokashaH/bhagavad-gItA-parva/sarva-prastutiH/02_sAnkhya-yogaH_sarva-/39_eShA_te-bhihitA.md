@@ -47,6 +47,11 @@ title = "39 एषा तेऽभिहिता"
 2.39 'Sankhya' means 'intellect,' and the truth about the Atman, which is determinable by the intellect, is 'Sankhyam'. Concerning the nature of the self which has to be known, whatever Buddhi has to be taught, has been taught to you in the passage beginning with, 'It is not that I did not exist' (II.12) and ending with the words, 'Therefore, you shall not grieve for any being' (II.30). The disposition of mind (Buddhi) which is reired for the performance of works preceded by knowledge of the self and which thus constitutes the means of attaining release, that is here called by the term Yoga. It will be clearly told later on, 'Work done with desire for fruits is far inferior to work done with evennes of mind' (II. 49). What Buddhi or attitude of mind is reired for making your act deserve the name of Yoga, listen to it now. Endowed with that knowledge, you will be able to cast away the bondage of Karma.
 'Karma-bandha' means the bondage due to Karma i.e., the bondage of Samsara. Now Sri Krsna explains the glory of works associated with the Buddhi to be described hereafter:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'This knowledge in ṣāṅkhyafootnote{Sāṅkhya is literally a numeral, and therefore counting. The Sāṅkhya system counts the 24 material categories, and declares ātmā the 25th spiritual category. The term therefore means 'the counting forth of spirit as distinct from matter,' as explained by Vijñāna Bhikshu in his commentaries on Sāṅkhya Sūtras. The same interpretation is given by Śaṅkara in his commentaries on Bhagavad-gīta and on Vishṇu-Sahasranāma-bhāshya.} has been told thee; as for that of yogafootnote{Sāṅkhya is literally a numeral, and therefore counting. The Sāṅkhya system counts the 24 material categories, and declares ātmā the 25th spiritual category. The term therefore means 'the counting forth of spirit as distinct from matter,' as explained by Vijñāna Bhikshu in his commentaries on Sāṅkhya Sūtras. The same interpretation is given by Śaṅkara in his commentaries on Bhagavad-gīta and on Vishṇu-Sahasranāma-bhāshya.}, hear it, united with which thou shalt cast off karma-bondage.'
+</details>
 </details>
 
 </div>
@@ -265,6 +270,7 @@ the attainment of Knowledge through God's grace. This is the idea.
 त्वध्याहारदोषः कर्मपदवैयर्थ्यं च परिहर्तव्यम्।
 </details>
 
+
 <details><summary>रामरायः - ३९</summary>
 
 एष इति। ‘स्वधर्ममपि चावेक्ष्य’ इत्येवमादिभिः श्लोकैरुक्तः शोकमोहापनये लौकिको न्याय एष उपदेशः प्रासङ्गिकः प्रसङ्गादागतः; प्रसङ्गादुक्त इति यावत्। न त्वस्मिन्नुपदेशे वक्तुस्तात्पर्यमस्तीत्याह— न तु तात्पर्येणेति। तत्र हेतुमाह— परमार्थेति। इह परमार्थदर्शनमेव प्रकृतं, न तु लौकिकदर्शनमिति तुशब्दार्थः। तच्चोक्तमिति। ‘अशोच्यानि’त्यारभ्य ‘न त्वं शोचितुमर्हसी’त्येतदन्तेन ग्रन्थेनेति भावः। तेऽभिहिता एषा बुद्धिः सांख्ये सांख्यविषयेत्यर्थः। एषा सांख्ये बुद्धिस्तेऽभिहितेति वाऽन्वयः। एतावता ग्रन्थसन्दर्भेण ते सांख्यबुद्धिरुपदिष्टेति परमार्थः। सांख्यशब्दार्थमाह— [^१_१०१]परमार्थवस्तुविवेक इति। सप्तम्यर्थमाह— विषय इति। बुद्धिं विशिनष्टि— साक्षादिति। शोकमोहादिरूपो यः संसारहेतुभूतो दोषः तस्य साक्षान्निवृत्तिकारणमित्यर्थः। ज्ञानेनाज्ञाननाशे सति तत्कार्यशोक- मोहादिनाश इति भावः। योगशब्दार्थमाह— तत्प्राप्तीत्यादिना। तस्य सांख्यस्य प्राप्तौ उपायः साधनं, तस्मिन्। निःसङ्गतया फलाभिसन्धिराहित्येन। द्वन्द्वप्रहाणं शीतोष्णादिद्वन्द्वसहनम्। ईश्वरस्याराधनमेवार्थो यस्मिन् तस्मिन् , परमेश्वरप्रीत्यर्थमिति सङ्कल्प- पूर्वकमनुष्ठिते इत्यर्थः। कोऽसौ योगः? अत आह— कर्मयोग इति। तत्स्वरूपमाह— कर्मानुष्ठान इति। समाधिरपि कर्मयोग एवेत्याह—समाधियोग इति। यमनियमाद्यष्टाङ्गयोग इत्यर्थः। एतावता योगे इत्यस्य कर्मानुष्ठानयोगानुष्ठानात्मककर्मयोगविषया- मित्यर्थः सिद्धः। तत्प्राप्त्युपायेत्यनेन च सांख्ययोगादुत्तमाधिकारिविषयात् कर्मयोगस्यापकर्षः सूचितः। न हि संसारकारणाज्ञाननिवृत्तौ साक्षात् साधनेन सांख्ययोगेन परम्परासाधनं कर्मयोगस्तुल्यः स्यात्। न च वैयर्थ्यं शङ्क्यम् , योगस्य सांख्योपजीव्यत्वात्। प्ररोचनार्थं रुच्युत्पादनार्थम्। ‘यवागूं पिब शिखा ते वर्धिष्यते’ इति वाक् यवदिति भावः। ज्ञानप्राप्त्यैवेति। न तु साक्षादित्येवकारार्थः। कर्मयोगादीश्वरप्रसादः; आदिपदाच्चित्तशुद्धिः, तेन निमित्तेन ज्ञानप्राप्तिरिति परम्परया योगात् कर्मबन्धप्रहाणमिति भावः। 
@@ -276,6 +282,23 @@ the attainment of Knowledge through God's grace. This is the idea.
 अत्राह रामानुजः— संख्या बुद्धिः; बुद्ध्या निर्धारणीयमात्मतत्त्वं सांख्यम् ; ज्ञातव्ये आत्मतत्त्वे तज्ज्ञानाय या बुद्धिरभिधेया, ‘न त्वेवाहम्’ इत्यारभ्य ‘तस्मात्सर्वाणि भूतानि न त्वं शोचितुमर्हसी’त्यन्तेन सैषा तेऽभिहिता। आत्मज्ञानपूर्वकमोक्षसाधनकर्मानुष्ठाने यो बुद्धियोगो वक्तव्यः, स इह योगशब्देनोच्यते इति; तदसत् ; ‘या, अभिधेया, सा’ इति पदत्रयस्य मूलाद् बहिः प्रकल्पनस्या- प्रमाणत्वात्। मूलकर्तुरेतद्विवक्षासत्त्वे ‘सैषा तेऽभिहिता’ इत्येव वक्तव्यत्वात्। तज्ज्ञानाय या बुद्धिरित्यसङ्गतार्थकं वाक्यम्; ज्ञानस्यैव बुद्धित्वेन बुद्धेर्ज्ञानार्थत्वस्यासम्भवात् ; न हि स्वयमेव स्वार्थं भवति यत्किमपि। तथा कर्मणां मोक्षसाधनत्वं श्रुतिविरुद्धम् , ‘नास्त्यकृतः कृतेन’ ‘नान्यः पन्था विद्यतेऽयनाय’ इत्यादिश्रुतेः। आत्मज्ञानस्यैव मोक्षसाधनत्वं च श्रुतिसिद्धम् , ‘तरति शोकमात्मवित्’ ‘ब्रह्मविद् ब्रह्मैव भवति’ इत्यादिश्रुतेः। आत्मज्ञस्य कर्मसु प्रवृत्तिरेव न सम्भवति। ‘निष्कलं निष्क्रियं शान्तम्’ ‘साक्षी चेता केवलो निर्गुणश्च’ इत्यादिना अकर्त्रभोक्त्रविक्रियसाक्षिचैतन्यात्मकमात्मानं विदुषः कथं कर्मसु प्रवृत्तिः? कर्माणि हि कर्त्रादिकारकव्यापारसाध्यानि। तथा ‘कर्मानुष्ठाने या बुद्धिर्वक्तव्या तामिमां शृणु’ इत्यनेनैव विवक्षितार्थसिद्धेः, ‘कर्मानुष्ठाने यो बुद्धियोगो वक्तव्यः, तत्र या बुद्धिर्वक्तव्या, तामिमां शृणु’ इति कोऽयं वक्रः पन्थाः? कर्मानुष्ठानविषयबुद्धेः कर्मानुष्ठानविषयबुद्धियोगविषयबुद्धेर्वैलक्षण्यस्य दुर्वचत्वात्॥३९॥
 
 [[१०१]] [[१०२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+This, which has been taught to thee, is wisdom concerning Sânkhya. Now, listen to wisdom concerning Yoga, which possessing thou shalt cast off the bond of action.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एषेति । सांख्ये ऽयया तदक्षरमधिगम्यतेऽ इति ब्रह्मविद्भिः ऋषिभिः सम्यक् ख्यायते पश्यत इति संख्या परविद्या तया संख्यया ऽयत्तदद्रेश्यमग्राह्यम्ऽ इत्यादिना प्रतिपाद्यत इति सांख्यं निर्विशेषं परं ब्रह्म तस्मिन् सांख्ये ब्रह्मणि विषये या बुद्धिरभिहिता ऽन जायते म्रियतेऽ इत्यादिना परंब्रह्म विषयीकृत्य पूर्वं यज्ज्ञानं ते तुभ्यमुपदिष्टं सैषा बुद्धिः तज्ज्ञानमारूढस्यैवाश्रयणीयं नत्वारुरुक्षोः । आरुरुक्षोस्तव चित्तशुद्ध्यै श्रद्धयेश्वरार्पणबुद्ध्या निरभिमानेनाकामनया च सुखदुःखादिषु समबुद्ध्या च कर्मयोग एव कर्तव्यः नतु ज्ञानयोगस्तव । एवं कर्तव्ये योगे कर्मयोगे त्विमां वक्ष्यमाणलक्षणां बुद्धिं ज्ञानं शृणु । हे पार्थ, यया बुद्ध्या युक्तः समन्वितो वक्ष्यमाणोपदेशप्रकारेण कर्मयोगे वर्तमानः सन् त्वं कर्मबन्धं जन्ममृत्युजरादिभिः पुनःपुनः पुरुषं बध्नाति योजयतीति बन्धः कर्मैव बन्धः कर्मबन्धस्तं प्रहास्यसि । बन्धकेभ्यः सर्वेभ्यः कर्मभ्यो वैदिककर्मानुष्ठानसंभावितचित्तशुद्ध्युत्पन्नाऽकर्त्रात्मविज्ञानबलेन निष्क्रान्तो भविष्यसीत्यर्थः । नन्वीश्वर एव कर्ता कारयिता कर्मणां फलभोक्ता चेत्यव्यवसायात्मिकयैव बुद्ध्या कर्मबन्धप्रहाणे सति किमकर्त्रात्मज्ञानेन कर्मबन्धान्मुक्तो भविष्यसीति मध्ये कर्मबन्धस्यात्मज्ञाननिवर्त्यत्वकल्पनयेति चेद्ब्रवानत्र प्रष्टव्यः, किं कर्मणामीश्वरार्पणमात्रेण कर्मबन्धनिवृत्तिरुच्यते उतेश्वर एव कर्ता कारयितेत्युक्तिमात्रेण वा कर्मबन्धनिवृत्तिरिति । नाद्यः । तावन्मात्रेण नैष्कर्म्यासंभवात् । ऽनादत्ते कस्यचित्पापं न चैव सुकृतं विभुःऽ इति परमेश्वरस्य भक्तैर्दत्तसुकृतदुष्कृतादेरनादानस्मरणादङ्गीकृतेऽप्यस्मिन् पक्षे शतकोटिब्रह्मकल्पेषु कृतानाम समर्पितानां सुकृतादिकर्मणां निवृत्त्यसंभवाच्च । भक्तेरिदानींतनत्वात्तेषां तत्समर्पणायोगायदा जन्मारब्धं तदारभ्यास्त्येव भक्तिरिति चेन्न । तथात्वे जन्मान्तर एव तद्य मुक्तिप्रसङ्गात् ‘लोकत्रयाधिपतिमप्रतिमप्रभावमीषत्प्रणम्यशिरसः प्रभविष्णुमीशम् । जन्मान्तरप्रलयकल्पसहस्रजातमाशु प्रणाशमुपयाति नरस्य पापम् ॥ ’ इति सकृत्प्रणतेः संसारमहासागरतारकमित्यादिभक्तवाक्यानामप्रामाण्यप्रसङ्गाच्च । तत्रापि च पापस्यैव नाशो नतु पुण्यस्य । न द्वितीयः । ‘अयुद्धेन हतो वाली तस्येदं कर्मणः फलम्’ इति स्वकृतकर्मण एवापरिहार्यत्वे ईश्वरस्य परकृतकर्मपरिहारायोगात्ततोऽविक्रियात्मविज्ञानादेव पुरुषस्य सर्वकर्मनिवृत्तिर्वक्तव्या । तथाच श्रुतिः—‘सर्वं पाप्मानं तरति’, ‘क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे’ इत्यादि । तर्हि ‘बुद्ध्या युक्तो यया पार्थ’ इति वचनस्य का गतिरिति चेत्तस्य फलाभिसंधिराहित्येन कृतं कर्म बन्धाय न भवतीति कर्मस्तुत्या मुमुक्षुभिर्निष्कामत्येन चित्तशुद्ध्यै कर्म कर्तव्यमिति कर्मविधिपरत्वमेव गतिरिति ब्रूमस्ततोऽविक्रियात्मविज्ञानादेव कर्मबन्धन्निवृत्तिरिति सिद्धम् ।  
+उक्तमेव कर्मयोगं मुमुक्षुप्रवृत्तये स्तौति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एषेति । हे पार्थ ! ब्रह्मात्मतत्त्वं सम्यक् ख्यायते प्रकाश्यत इति संख्या, प्रत्यक्परैक्यविषयकविज्ञानं सांख्यम्; तस्मिन्सांख्ये स्वाज्ञानतत्कार्यनिवर्तकप्रत्यगभिन्नब्रह्मापरोक्षात्मिकैषा स्वज्ञानरूपिणी बुद्धिः ते तुभ्यम् अभिहिता आख्याता । सेयं सांख्यबुद्धिनिष्ठा स्वफलप्राप्तौ न कर्मयोगबुद्धिमपेक्षते । स्वाज्ञानागतस्य मोहस्य स्वज्ञानं विना निवृत्त्यसंभवात् ध्रौव्यात् ‘नान्यः पन्था विद्यते ऽयनाय’ इति श्रुतेः । तथा ऽपि तव चित्तशुद्ध्यभावात् न सा बुद्धिः सफला भवति । तद्बुद्धिप्रतिबन्धकमशुद्धचित्तत्वमित्यर्थः । यत एवमतः चित्तशुद्ध्यर्थं पूर्वोक्तबुद्धिसाधनीभूते कर्मयोगे फलेच्छात्यागपूर्वकमेश्वराराधनरूपामिमां वक्ष्यमाणलक्षणां बुद्धिं शृणु । अर्जुनप्ररोचनाय कर्मानुष्ठानविषयां बुद्धिं स्तौति-ययेति । यया फलाकाङ्क्षाविकलया परमेश्वरार्पणकृतनित्यकर्मानुष्ठानलक्षणया बुद्ध्या युक्तः सन् ईश्वरप्रसादलब्धापरोक्षज्ञानद्वारा धर्माधर्मसंबन्धः कर्मबन्धः, तं कर्मबन्धं प्रहास्यसि । सांख्यबुद्धिनिष्ठो भूत्वा विमोक्ष्यस इत्यर्थः ।  
+कृष्यादिवत्कर्मणां विघ्नबाहुल्येनानियतफलत्वात् कर्मानुष्ठानकर्मबन्धयोः विरोधाभावात् कर्मानुष्ठानमकिंचित्करमिति तत्राह—
 </details>
 </details>
 
@@ -344,6 +367,11 @@ the attainment of Knowledge through God's grace. This is the idea.
 वाङ्मात्रमुक्तं किन्तु तव बोधो यथोत्पद्यते
 तथेत्यप्रसिद्धपदोपादानप्रयोजनमित्युक्तं भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This knowledge in respect of Sankhya has been imparted to thee; and in respect of Yoga, too, listen to this (what follows), imbued with which knowledge, O Partha, thou shalt cast away the bonds of Karma.
+</details>
 </details>
 
 </div>
@@ -359,6 +387,35 @@ the attainment of Knowledge through God's grace. This is the idea.
 <details><summary>शङ्करनारायणः</summary>
 
 2.39 Esa te etc. And this knowledge in th form of determination has been declared \[to you\] for your sankhya, i.e., perfect knowledge. Now, how the self-same determinate knowledge is also taught for the Yoga i.e., dexerity in action - in that manner only you must listen to by means of which determinate knowledge you shall avoid the binding nature of the actions. Truely, the actions do not themselves bind as they are insentient. Hence, it is the Self which binds Itself by means of the actions in the form of mental impressions.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एषा तेऽभिहिता सांख्ये बुद्धिर्योगे त्विमां शृणु ।  
+बुद्ध्या युक्तो यया पार्थ कर्मबन्धं प्रहास्यसि ॥ ४० ॥
+
+इदमात्मादि सत्, इदं देहादि असत् इति  
+हेयोपादेयपदार्थपरिगणना संख्या । तामधिकृत्य कृतं  
+शास्त्रमन्वर्थतया मुख्यं सांख्यमिह उच्यते, तद्धेतुकं  
+ज्ञानमपि सांख्यं नतु कपिलादिप्रणीतं तस्य  
+नानात्मवादपरमार्थत्वात् । तस्मिन् सांख्ये विषये एषा प्रबन्धेन  
+प्रतिपादिता बुद्धिः प्रज्ञा तव उपदिष्टा, यया प्रज्ञया तत्  
+सांख्यं सम्यक् युज्यते बुध्यते वा । उक्तज्ञानसमधिगम्येन  
+परमार्थलक्षणेन अर्थेन सम्बन्धो योगः, तद्धेतुकत्वात् कर्मैव इह  
+योगशब्देन उक्तम् । नहि केवलस्य ज्ञानस्य योगार्थसम्बन्धहेतुत्वं  
+संभवति, किंतु तदनुगतस्य कर्मण एवेति प्रबन्धेन वक्ष्यते ।  
+इत्येवंविधे योगे कर्मणि इमां वक्ष्यमाणां बुद्धिं शृणु  
+अवधारय यया (ख० पु० यया किं कर्म किमकर्मेति कर्मतत्त्वं  
+मोक्षकारणतया विज्ञायत इति पाठः । ) कर्मैव तत्त्वतो  
+मोक्षकारणतया विज्ञायते । अत एव आह यया वक्ष्यमाणया  
+बुद्ध्या युक्तः सम्बद्धस्त्वं कर्मकृतं
+
+प्. ३९) ज्ञानशून्यजनविषयं बन्धमस्वातन्त्र्यं प्रहास्यसि  
+त्यक्ष्यसि । तादृशं हि कर्मानुष्ठानमिह उपदेक्ष्यते, येन  
+सकलसंमूढजनबन्धहेतोरपि कर्मणो मोक्षहेतुत्वमेव  
+पर्यवस्यति ॥ ४० ॥  
+अत एव अस्य कर्मयोगस्य  
+चित्तवृत्तिनिरोधलक्षणयोगातिरिक्तशक्तितां प्रतिपादयितुमाह
 </details>
 </details>
 
@@ -451,6 +508,16 @@ Now listen to wisdom concerning Yoga, endowed with which, O Arjuna, thou shalt c
 बुद्धिः wisdom; योगे in the Yoga; तु indeed; इमाम् this; श्रृणु hear;
 बुद्ध्या with wisdom; युक्तः endowed with; यया which; पार्थ O Partha;
 कर्मबन्धम् bondage of Karma; प्रहास्यसि (thou) shalt cast off.Commentary Lord Krishna taught Jnana (knowledge) to Arjuna till now. (Sankhya Yoga is the path of Vedanta or Jnana Yoga; which treats of the nature of the Atman or the Self and the methods to attain Selfrealisation. It is not the Sankhya philosophy of sage Kapila.) He is now giving to teach Arjuna the technie or secret of Karma Yoga endowed with which he (or anybody else) can break through the bonds of Karma. The Karma Yogi should perform work without expectation of fruits of his actions; without the idea of agency (or the notin I do this); without attachment; after annihilating or going beyond all the pairs of opposites such as heat and cold; gain and loss; victoyr and defeat; etc. Dharma and Adharma; or merit and demerit will not touch that Karma Yogi who works without attachment and egoism. The Karma Yogi consecrates all his works and their fruits as offerings unto the Lord (Isvararpanam) and thus obtains the grace of the Lord (Isvaraprasada).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The (requisite) mental attitude towards the Self has just been taught to you, now hear about it in respect of the way of action (Karma-Yoga), being endowed with which (attitude), O Pārtha, you will get rid of the bondage of actions.
+</details>
+
+<details><summary>Telang</summary>
+
+The knowledge here declared to you is that relating to the Sânkhya,. Now hear that relating to the Yoga. Possessed of this knowledge, O son of Prithâ! you will cast off the bonds of action. In this (path to final emancipation) nothing that is commenced becomes abortive; no obstacles exist;
 </details>
 </details>
 

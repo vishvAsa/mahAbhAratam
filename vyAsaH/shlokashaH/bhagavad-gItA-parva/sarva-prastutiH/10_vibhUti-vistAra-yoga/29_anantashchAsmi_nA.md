@@ -40,6 +40,11 @@ title = "29 अनन्तश्चास्मि नागानाम्"
 
 10.26 - 10.29 Of trees I am Asvattha which is worthy of worship. Of celestial seers I am Narada. Kamadhuk is the divine cow. I am Kandarpa, the cause of progeny. Sarpas are single-headed snakes while Nagas are many-headed snakes. Aatic creatures are known as Yadamsi. Of them I am Varuna. Of subdures, I am Yama, the son of the sun-god.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of Nāgas, I am Ananta; of aquatic denizens, I am Varuṇa; of Piṭrisfootnote{Pitṛis = Vairājas or Somapās, Agnishvāttas, Barhishads (incorporeal classes = 3). Somapās, Havishmantas, Ājyapas, Sukālins (corporeal classes = 4). See Manu III-194-199, Harivamṣa; and Yajur-Veda.}, I am Aryamā; and of Judges, I am Yama.'
+</details>
 </details>
 
 </div>
@@ -94,6 +99,7 @@ am Yama.
 कुर्वतां मध्ये यमोऽहमस्मि।
 </details>
 
+
 <details><summary>रामरायः - २९</summary>
 
 अनन्त इति। नागभेदानां बहुशिरसामित्यर्थः। निर्विषाणामिति श्रीधरः। शेषस्य सहस्रशिरस्कत्वात् तज्जातीयत्वम् , तत उत्कर्षश्च। यादसां जलजन्तूनाम्। वरुणस्यापि जलस्थित्या जलजन्तुत्वात् तत उत्कर्षस्तस्य कृतः। कोऽसौ वरुणः? अत आह— अब्देवतानां राजेति। अबभिमानिन्यो देवता अब्देवताः [^१_५१०]गङ्गाकृष्णादयः, तासां राजा प्रभुः। समुद्रस्य नदीपतित्वात् समुद्रस्यापि पतिरयं वरुणो गङ्गादिदेवताप्रभुरेवेति भावः। यद्यपि यादःशब्दोऽभिधया मत्स्यादिजलजन्तुवाची, वरुणश्च देवजातीयः। तथापि यादःशब्दो लक्षणया जलवासिप्राणिवाचीति बोध्यम्। पितॄणाम् अग्निष्वात्तादीनां मध्ये अर्यमा तन्नामकः पितृराजोऽहमस्मि। संयमनं दण्डः, शिक्षेति यावत्। यमो यमधर्मराजः। अप्रतिहतदण्डो हि स उत्कृष्टः॥२९॥
@@ -101,6 +107,22 @@ am Yama.
 [^१_५१०]: गङ्गाद्या नद्यः। 
 
 [[५१०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And Ananta of snakes I am, I am Varuṇa of water-beings, and Aryaman of Pitṛis I am, I am Yama of controllers.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अनन्त इति । नागानां मध्ये अनन्तः शेषोऽहं । यादसां जलदेवतानां मध्ये वरुणोऽहं । संयमतां दुष्टनिग्रहं कुर्वतां मध्ये यमोऽहम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अनन्त इति । नागभेदानामादिशेषो ऽस्मीत्याह—अनन्तश्चास्मीति । धरणीधरत्वात् । यादसां जलाभिमानिदेवतानां तत्पतिरहमस्मीत्याह— वरुण इति । पितॄणामर्यमेत्याह—अर्यमा चास्मीति । पितृराजत्वात् । संयमनं निग्रहं कुर्वतां वैवस्वतो ऽस्मीत्याह—यम इति । चण्डशासनत्वात् ।  
+प्रह्लादकालमृगेन्द्रवैनतेया मद्विभूतित्वेन समाराध्या इत्याह—
 </details>
 </details>
 
@@ -118,6 +140,11 @@ am Yama.
 
 ॥10.29॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And Ananta am I of Nagas (many-headed serpents); Varuna, of the dwellers in water, am I; and of Pitris I am Aryaman; Yama, of those that govern, am I;
+</details>
 </details>
 
 </div>
@@ -127,12 +154,18 @@ am Yama.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.29 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. २३५) अनन्तश्चास्मि नागानां वरुणो यादसामहम् ।  
+पितॄणामर्यमा चास्मि यमः संयमतामहम् ॥ २९ ॥
 </details>
 </details>
 
@@ -207,6 +240,16 @@ Aryaman among the Manes I am; I am Yama among the governors.
 
 10.29 अनन्तः Ananta; च and; अस्मि (I) am; नागानाम् among Nagas; वरुणः
 Varuna; यादसाम् among watergods; अहम् I; पितॄणाम् among the Pitris or ancestors; अर्यमा Aryaman; च and; अस्मि (I) am; यमः Yama; संयमताम् among governors; अहम् I.Commentary Ananta is the king of hooded serpents or cobras. He is firecoloured.Varuna is the king of the watergods.Waterdeities The gods connected with waters.Aryaman is the king of the manes.I am Yama; the witness of the acts of all living beings; who keeps account of the good and bad actions of the people.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Among non-poisonous snakes I am Ananta, of acquatic beings I am Varuṇa, of the manes I am Aryaman, of regulators I am Yama.
+</details>
+
+<details><summary>Telang</summary>
+
+Among Nâga snakes I am Ananta; I am Varuna among aquatic beings. And I am Aryaman among the manes, and Yama among rulers.
 </details>
 </details>
 

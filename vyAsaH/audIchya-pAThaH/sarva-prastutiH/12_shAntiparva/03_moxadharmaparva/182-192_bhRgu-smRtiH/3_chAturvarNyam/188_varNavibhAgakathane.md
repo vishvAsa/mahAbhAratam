@@ -29,6 +29,11 @@ title_full = "188 वर्णविभागपूर्वक मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhrigu said, 'Brahman first created a few Brahmanas who came to be called Prajapatis (lords of creation). Possessed of splendour equal to that of the fire or the Sun, they were created out of the energy of that First-born Being.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असृजद् ब्राह्मणानेव पूर्वं ब्रह्मा प्रजापतीन्।  
@@ -53,6 +58,11 @@ _भृगुजी कहते हैं—_ मुने! ब्रह्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The puissant Lord then created Truth, Duty, Penance, the eternal Vedas, all kinds of pious acts, and Purity, for enabling creatures to attain to heaven (by practising them).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _भृगुजी कहते हैं—_ मुने! ब्रह्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After this, the Deities and the Danavas, the Gandharvas, the Daityas, the Asuras, the great snakes, the Yakshas, the Rakshasas, the Serpents, the Pisachas, and human beings with their four divisions, viz., Brahmanas, Kshatriyas, Vaisyas, and Sudras, O best of regenerate ones, and all the other orders of creatures that exist, were created.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवगन्धर्वा दैत्यासुरमहोरगाः ।  
@@ -98,6 +113,11 @@ _भृगुजी कहते हैं—_ मुने! ब्रह्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The complexion the Brahmanas obtained was white; that which the Kshatriyas obtained was red; that which the Vaisyas got was yellow; and that which was given to the Sudras was black.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +149,11 @@ _भृगुजी कहते हैं—_ मुने! ब्रह्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bharadwaja said, 'If the distinction between the four orders (of human beings) be made by means only of colour (attribute), then it seems that all the four orders have been mingled together. Lust, wrath, fear, cupidity, grief, anxiety, hunger, toil, possess and prevail over all men. How can men be distinguished by the possession of attributes?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +210,11 @@ _भरद्वाजने पूछा—_ प्रभो! यदि चा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The bodies of all men emit sweat, urine, faeces, phlegm, bile, and blood. How then can men be distributed into classes?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामः क्रोधो भयं लोभः शोकश्चिन्ता क्षुधा श्रमः।  
@@ -209,6 +239,15 @@ _भरद्वाजने पूछा—_ प्रभो! यदि चा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of mobile objects the number is infinite; the species also of immobile objects are innumerable. How, then, can objects of such very great diversity be distributed into classes?' [^g12_12_188_2_n1]
+
+[^g12_12_188_2_n1]: The commentator explains that the words expressive of hue or colour really mean attributes. What is intended to be said is that the Brahmanas had the attribute of Goodness (Sattwa); the second order had the attribute of Passion (Rajas); the third got a mixture of the two, i.e., both goodness and passion (Sattwa and Rajas); while the lowest order got the remaining attribute, viz., Darkness (Tamas).
+
+"Bhrigu said, 'There is really no distinction between the different orders. The whole world at first consisted of Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +299,11 @@ _भरद्वाजने पूछा—_ प्रभो! यदि चा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Created (equal) by Brahman, men have, in consequence of their acts, become distributed into different orders.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न विशेषोऽस्ति वर्णानां सर्व ब्राह्ममिदं जगत्।  
@@ -292,6 +336,11 @@ _भृगुजीने कहा—_ मुने! पहले वर्ण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that became fond of indulging in desire and enjoying pleasures, possessed of the attributes of severity and wrath, endued with courage, and unmindful of the duties of piety and worship,--these Brahmanas possessing the attribute of Passion,--became Kshatriyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामभोगप्रियास्तीक्ष्णाः क्रोधनाः प्रियसाहसाः ।  
@@ -316,6 +365,11 @@ _भृगुजीने कहा—_ मुने! पहले वर्ण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those Brahmanas again who, without attending to the duties laid down for them, became possessed of both the attributes of Goodness and Passion, and took to the professions of cattle-rearing and agriculture, became Vaisyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +396,11 @@ _भृगुजीने कहा—_ मुने! पहले वर्ण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those Brahmanas again that became fond of untruth and injuring other creatures, possessed of cupidity,--engaged in all kinds of acts for a living, and fallen away from purity of behaviour, and thus wedded to the attribute of Darkness, became Sudras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिंसानृतप्रिया लुब्धाः सर्वकर्मोपजीविनः ।  
@@ -367,6 +426,11 @@ _भृगुजीने कहा—_ मुने! पहले वर्ण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Separated by these occupations, Brahmanas, falling away from their own order, became members of the other three orders. All the four orders, therefore, have always the right to the performance of all pious duties and of sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतैः कर्मभिर्व्यस्ता द्विजा वर्णान्तरं गताः।  
@@ -391,6 +455,11 @@ _भृगुजीने कहा—_ मुने! पहले वर्ण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even thus were the four orders at first created equal by Brahman who ordained for all of them (the observances disclosed in) the words of Brahma (in the Vedas). Through cupidity alone, many fell away, and became possessed by ignorance. The Brahmanas are always devoted to the scriptures on Brahma; and mindful of vows and restraints, are capable of grasping the conception of Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +511,11 @@ _भृगुजीने कहा—_ मुने! पहले वर्ण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their penances therefore, never go for nothing. They amongst them are not Brahmanas that are incapable of understanding that every created thing is Supreme Brahma. These, falling away, became members of diverse (inferior) orders.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म चैव परं सृष्टं ये न जानन्ति तेऽद्विजाः।  
@@ -466,6 +540,11 @@ _भृगुजीने कहा—_ मुने! पहले वर्ण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Losing the light of knowledge, and betaking themselves to an unrestrained course of conduct, they take birth as Pisachas and Rakshasas and Pretas and as individuals of diverse Mleccha species. The great Rishis who at the beginning sprang into life (through Brahman's Will) subsequently created, by means of their penances, men devoted to the duties ordained for them and attached to the rites laid down in the Eternal Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +607,13 @@ _भृगुजीने कहा—_ मुने! पहले वर्ण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That other Creation, however, which is eternal and undecaying, which is based upon Brahma and has sprung from the Primeval God, and which has its refuge upon yoga, is a mental one.'" [^g12_12_188_3_n1]
+
+[^g12_12_188_3_n1]: The distinction here laid down seems to be this: the eternal creation is due to the yoga or mental action of the Primeval Deity. That creation which we behold is the result of the penances of those sages who were first created. Perhaps, what is intended to be said is that the principle of life, of life proceeding from life, and primal matter with space, etc., are all due to the fiat of God; while all visible and tangible objects, resulting from the action of those principles and from primal matter and space, are attributable to the ancient sages.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

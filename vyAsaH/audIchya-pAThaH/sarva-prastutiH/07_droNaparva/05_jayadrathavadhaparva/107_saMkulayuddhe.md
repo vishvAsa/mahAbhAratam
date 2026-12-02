@@ -29,6 +29,11 @@ title_full = "107 कौरव-सेनाके क्षेमधूर्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Kshemadhurti, O monarch, pierced the advancing Vrihatkshatra of great valour, that prince of the Kaikeyas, with many arrows in the chest. King Vrihatkshatra then, O monarch, desirous of piercing through Drona's division, quickly struck his antagonist with ninety straight shafts. Kshemadhurti, however, filled with rage, cut off, with a sharp well-tempered, and broad-headed shaft, the bow of that high-souled prince of the Kaikeyas. Having cut off his bow, Kshemadhurti then, with a keen and straight shaft, quickly pierced in that encounter that foremost of all bowmen. Then Vrihatkshatra, taking up another bow and smiling (at his foe), soon made the mighty car-warrior Kshemadhurti steedless and driverless and carless. And with another broad-headed shaft that was well-tempered and sharp, he cut off, from the trunk of his royal antagonist his head blazing with (a pair of) ear-rings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहत्क्षत्रमथायान्तं कैकेयं दृढविक्रमम् ।  
@@ -134,6 +139,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That head, graced with only locks and a diadem, suddenly cut off, fell down on the earth and looked resplendent like a luminary fallen from the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपरेण भल्लेन पीतेन निशितेन च।  
@@ -174,6 +184,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having slain his foe, the mighty car-warrior Vrihatkshatra became filled with joy and fell with great force upon thy troops for the sake of the Parthas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं निहत्य रणे हृष्टो बृहत्क्षत्रो महारथः।  
@@ -199,6 +214,13 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The great bowman Viradhanwan, O Bharata, endued with great prowess, resisted Dhrishtaketu who was advancing against Drona. Encountering each other, those two heroes having arrows for their fangs, and both endued with great activity, struck each other with many thousands of arrows.
+
+Indeed, those two tigers among men fought with each other, like two leaders of elephantine herds in the deep woods with fury. Both endued with great energy, they fought, each desirous of slaying the other, like two enraged tigers in a mountain-cave.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +262,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That combat, O monarch, became exceedingly fierce.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुभौ नरशार्दूलौ युयुधाते परस्परम्।  
@@ -259,6 +286,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Deserving to be witnessed, it became highly wonderful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +312,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The very Siddhas and the Charanas, in large numbers, witnessed it with wonder-waiting eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् युद्धमासीत् तुमुलं प्रेक्षणीयं विशाम्पते।  
@@ -299,6 +336,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Viradhanwan, O Bharata, with a laugh, cut off in rage Dhrishtaketu's bow in twain by means of broad-headed arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +368,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Abandoning that broken bow, the ruler of the Chedis, that mighty car-warrior took up a fierce dart made of iron and equipped with a golden staff.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदुत्सृज्य धनुश्छिन्नं चेदिराजो महारथः।  
@@ -345,6 +392,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bending with his hands, O Bharata, that dart of fierce energy towards the car of Viradhanwan, Dhrishtaketu hurled it carefully and with great force. Struck with great force by that hero-slaying dart, and his heart pierced by it through, Viradhanwan, quickly fell down on the earth from his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +437,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon the fall of that hero, that mighty car-warrior among the Trigartas, thy army, O lord, was broken by the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +515,13 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Thy son) Durmukha sped sixty shafts at Sahadeva, and uttered a loud shout in that battle, challenging that son of Pandu. The son of Madri, then., filled with rage, pierced Durmukha with many keen arrows, smiling the while, the brother striking the brother. Be.
+
+holding the mighty Durmukha fighting furiously, Sahadeva, then, O Bharata, once more struck him with nine shafts. Endued with great strength, Sahadeva then cut off Durmukha's standard with a broad-headed arrow and struck down his four steeds with four other arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं रणे रभसं दृष्ट्वा सहदेवं महाबलम्।  
@@ -504,6 +568,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then with another broad. headed arrow, well-tempered and sharp, he cut off, from his trunk, the head of Durmukha's charioteer that shone with a pair of ear-rings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापरेण भल्लेन पीतेन निशितेन ह।  
@@ -523,6 +592,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And cutting off Durmukha's large bow with a razor-faced arrow, Sahadeva pierced Durmukha himself in that battle with five arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +618,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Durmukha fearlessly jumping down from that steedless car, mounted the car, O Bharata, of Niramitra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हताश्वं तु रथं त्यक्त्वा दुर्मुखो विमनास्तदा।  
@@ -563,6 +642,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that slayer of hostile heroes, viz., Sahadeva, filled with rage slew in that great battle Niramitra in the midst of his division with a broad-headed arrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +674,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, prince Niramitra, the son of the ruler of the Trigartas, fell down from his car, afflicting thy army with great grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पपात रथोपस्थान्निरमित्रो जनेश्वरः।  
@@ -609,6 +698,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slaying him, the mighty-armed Sahadeva looked resplendent like Rama, the son of Dasaratha, after slaying the mighty (Rakshasa) Khara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +724,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that mighty car-warrior, viz., prince Niramitra slain, loud cries of Oh and Alas arose, O monarch, among the Trigarta warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हाहाकारो महानासीत् त्रिगर्तानां जनेश्वर।  
@@ -649,6 +748,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nakula, O king, in a moment vanquished thy son Vikarna of large eyes. This seemed highly wonderful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +780,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vyaghradatta, by means of his straight shafts, made Satyaki invisible with his steeds and driver and standard in the midst of his division.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिं व्याघ्रदत्तस्तु शरैः संनतपर्वभिः।  
@@ -695,6 +804,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The brave grandson of Sini, baffling those shafts with great lightness of hand, felled Vyaghradatta by means of his arrows, with his steeds and driver and standard.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -716,6 +830,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the fall, O lord, of that prince of the Magadhas, the latter, struggling vigorously, rushed against Yuyudhana from all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुमारे निहते तस्मिन् मागधस्य सुते प्रभो।  
@@ -736,6 +855,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Scattering their shafts and lances by thousands, and sharp arrows and spears and mallets and thick clubs, those brave warriors fought in that battle with that invincible hero of the Satwata race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -764,6 +888,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great might, invincible Satyaki, that bull among men, with the greatest ease and laughing the while, vanquished them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तु सर्वान् स बलवान् सात्यकिर्युद्धदुर्मदः ॥ ३५ ॥  
@@ -789,6 +918,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Magadhas were nearly exterminated. A small remnant flew from the field. Beholding this, thy army, already afflicted with the arrows of Yuyudhana, broke, O lord!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -816,6 +950,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that foremost one of Madhu's race, having slaughtered ill battle thy troops, that illustrious hero, looked resplendent as he shook his bow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाशयित्वा रणे सैन्यं त्वदीयं माधवोत्तमः ॥ ३७ ॥  
@@ -842,6 +981,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The army, O king, was thus routed by that high-souled one of the Satwata race. Indeed, frightened by that hero of long arms, none approached him for fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भज्यमानं बलं राजन् सात्वतेन महात्मना ॥ ३८ ॥  
@@ -867,6 +1011,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Drona filled with rage and rolling his eyes, himself rushed impetuously towards Satyaki, of feats incapable of being baffled.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

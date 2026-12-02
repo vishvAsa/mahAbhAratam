@@ -45,6 +45,11 @@ title = "11 यतन्तो योगिनश्चैनम्"
 Its light of knowledge illuminates even the luminaries such as the sun, moon and fire which help the senses to see by removing the darkness that prevents the contact of the senses with their objects as described (in the verses): 'That supreme light ৷৷. is Mine' (15.6) and 'An everlasting part of Myself having become the (bound) self in the world of life'
 (15.7). Now, He declares that even the lights of the sun and other luminaries, which form particular developments of Prakrti, are Vibhutis of the Lord:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'And the persisting Yogis perceive him who in body dwells; but if they be of mind unrefined and impotent, they perceive him not in spite of their effort.'
+</details>
 </details>
 
 </div>
@@ -130,6 +135,7 @@ of limiting adjuncts, are parts, just as spaces enclosed in pot etc. are
 नानुपश्यन्तीत्येतद्विवरणम्।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 यतन्त इति। यतन्तो योगिनश्चात्मन्यवस्थितमेनं पश्यन्ति। अकृतात्मानोऽचेतसस्तु यतन्तोऽप्येनं न पश्यन्ति।केचित्त्विति। ज्ञानचक्षुषः पश्यन्तीति पूर्वमुक्तत्वात् तेभ्योऽन्ये योगिन इमेऽपि पश्यन्तीत्युच्यत इत्यर्थः। उत्तमानां श्रवणादिवशादेवात्मसाक्षात्कारः, मन्दबुद्धीनां तु योगवशादात्मसाक्षात्कार इत्याह— यतन्तो योगिन इति। चशब्दो ज्ञानिसमुच्चयार्थः। योगोऽत्र न कर्मयोगः, तस्यात्म- साक्षात्कारं प्रति व्यवहितसाधनत्वात् , किन्तु ध्यानयोग एवेत्याह— समाहितचित्ता इति। ध्यानादिना येषां चित्तमात्मप्रवणं जातं त इत्यर्थः। चित्तसमाधानं चाभ्याससाध्यमित्यभिप्रेत्याह— यतन्त इति। प्रयत्नोऽभ्यासः। कथं पश्यन्तीत्यत आह— अयमिति। उपलभन्ते साक्षात्कुर्वन्ति। जानन्तीति यावत्। आत्मानमिति भावः। स्वस्यामिति। स्वकीयायामित्यर्थः। यदवच्छिन्नोऽयमात्मा तद्बुद्धावित्यर्थः। कैरकृतात्मत्वम्? अत आह— शास्त्रादिप्रमाणैरिति। शास्त्राचार्योपदेशशमदमादिभिर्येषां मनः संस्कृतं न भवति, ते ऽकृतात्मानः। अत एव अचेतसः आत्मानात्मविवेकविधुराः, ते यतन्तोऽपि। [^१_७९०]केन साधनेन यतनम्? अत आह— तपसेति। कीदृशं तपः? अत आह— इन्द्रियजयेनेति। इन्द्रियाणां जयो विषयेष्वप्रवृत्तिर्यस्माद् भवति तदिन्द्रियजयं, तेन तपसा। तपसा इन्द्रियजयेनेति साधनद्वयं वा। तपः कृच्छ्रचान्द्रायणादिकम्। इन्द्रियाणि विषयेभ्यः समाकृष्य बलादात्मवश्यानि कुर्वन्नप्ययमविवेकी शास्त्रादि- संस्कारराहित्येन चित्तशुद्ध्यभावाद् दुश्चरितान्नोपरमते। नाप्यस्य मनसि कामक्रोधादिदर्पः शाम्यतीत्यभिप्रेत्याह— दुश्चरितादिति। दुष्टं च तच्चरितं प्रवृत्तिश्च दुश्चरितं, तस्मात् अनुपरताः मनसा स्वभावानुगुणं दुष्टमेव ध्यायन्तीत्यर्थः। तत्र हेतुमाह— अशान्तदर्पा इति। अशान्तो दर्पः कामक्रोधाद्युद्भवो वेगो येषां ते तथोक्ताः। एवंविधाः प्रयत्नं कुर्वन्तोऽप्येनं न पश्यन्ति। किं पुनः प्रयत्नमकुर्वन्त इति अपिशब्दार्थः। तस्मान्मुमुक्षुर्यथाधिकारं श्रवणादौ योगे वा प्रवर्तेतात्मसाक्षात्कारार्थमिति सिद्धम्। 
@@ -139,6 +145,23 @@ of limiting adjuncts, are parts, just as spaces enclosed in pot etc. are
 [^१_७९०]: ‘शास्त्रादिप्रमाणैः अकृतात्मानः तपसेन्द्रियजयेन च यतन्तोऽपि दुश्चरिताद्यनुपरमात् नैनं पश्यन्ति’- इति रामकविसंमता योजना। ‘तपसेन्द्रियजयेन च अकृतात्मानः शास्त्रादिप्रमाणैः यतन्तोऽपि नैनं पश्यन्ति’ - इत्यन्येषां योजना। 
 
 [[७९०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Those who strive, endued with Yoga, perceive Him dwelling in the self; though striving, those of unrefined self, devoid of wisdom, perceive Him not.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यतन्त इति । शास्त्राचार्यात्मेश्वरप्रसादसंपन्ना भूत्वा सदसद्विवेकतीव्रवैराग्यशमदमादिसाधनसंपत्त्या यतन्तः श्रवणमननादिभिर्ज्ञानसिद्धयै प्रयत्नवन्तः सन्तस्तेन लब्धज्ञाना ये यतयो योगिनो भवन्ति ‘लक्ष्यैक्यतां समासाद्य निर्विकारतयात्मनि । मनसो निश्चलत्वेन स्थितियोंग इतीर्यते’ । इत्युक्तलक्षणस्तीव्रमौक्षेच्छावैराग्याभ्यां बहिःप्रावण्येनैव मुख्येन चित्तस्यात्मन्यविकारात्मना स्थितिरूपो योगो येषां ते योगिनः स्वात्मन्येवाहितचित्ता भवन्ति तेऽपि चात्मनि बुद्धाववस्थितं बुद्ध्यादिप्रकाशकमात्मानं पश्यन्ति । अयमेवाहमिति स्वात्मना साक्षात्कृत्य स्वमकर्तारमभोक्तारमसंसारिणमेव पश्यन्तीत्यर्थः । मत्प्रसादरहिता ये तु यतन्तः श्रवणमननादिभिरात्मसाक्षात्कारसिद्धये बहुधा प्रयत्नं कुर्वन्तः शृण्वन्तः श्रावयन्तोऽप्यकृतात्मानः अकृतो बाह्यवासनानिर्वषयकर्मास्त्रादिगोचरभिरवशीकृतो बहिरैव प्रवाह्रायमान आत्मा चित्तं येषां ते अकृतात्मानः अविद्यास्मितारागद्वेषाभिनिवेशविशिष्टास्त एवाचेतसो विवेकशून्या बहिर्मुखा न पश्यन्ति । अयमेवाहमस्मीत्यात्मानं निर्विशेषं परं ब्रह्म स्वात्मत्वेन न जानन्तीत्यर्थः ।  
+यस्माद्यत्नवतामप्यकृतात्मनां मत्प्रसादाभावादात्मसाक्षात्काराभावस्तस्मान्मुमुक्षोर्मत्प्रसादसिद्धयै मदुपास्तिरवश्यं कर्तव्या, सर्वत्र मद्बुद्ध्या मदुपास्तिं कुर्वतां रागादिदोषा न भवन्ति, तेन चित्तप्रसादो ज्ञानं च सिध्यतीति बोधयितुं स्वस्य सर्वात्मत्वं प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यतन्त इति । केचिद्विशुद्धचित्ता योगिनः श्रवणमनननिदिध्यासनैः यतन्तः सन्तः स्वात्मन्यन्तःकरणे तत्साक्षित्वेनावस्थितमेनं प्रत्यञ्चमात्मानं परमात्माभेदेन पश्यन्ति । ब्रह्मैवाहमहमेव ब्रह्मेत्यपरोक्षतया जानन्तीत्यर्थः । श्रुत्याचार्यप्रसादात्तच्छास्त्रादिप्रमाणैरकृतो ऽसंस्कृत आत्मा ऽन्तःकरणं येषां ते ऽकृतात्मानः केचद्योगिनः श्रवणादिभिर्यतन्तो ऽपि विषयतृष्णया ब्रह्मात्मभावापन्नं चेतो येषां न विद्यते ते अचेतसो भूत्वा प्रकृतमेनमात्मानमयमहमस्मीति न पश्यन्ति, विषयव्यापारानुपरतत्त्वात् ।  
+सर्वावभासको ऽप्यादित्यो यत्पदमवभासयितुं न पारयति, जीवन्मुक्तपूगो यत्पदं प्राप्य न पुनरावर्तते, यत्पदं सर्वात्मकत्वेन सर्वव्यवहारास्पदं भवति, तत्पदं प्रकटयितुं स्वविभूतिसंक्षेपमादिशति भगवान्वासुदेवःयदिदि चतुर्भिः ।
 </details>
 </details>
 
@@ -158,6 +181,17 @@ of limiting adjuncts, are parts, just as spaces enclosed in pot etc. are
 **यतन्त** इति। आत्मा जीवश्चेत्सर्वदाऽकृत एव; शरीरं चेदसम्भव इत्यत आह --
 **अकृते**ति। आत्मा बुद्धिः; अकृतत्वं चाशुद्धत्वम्। केशान् करोतीत्यादौ
 शोधनेऽपि करोतेः प्रयोगादिति भावः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The Yogins, striving for it, see Him standing within their self; those striving, those whose mind is not made (pure), wanting discrimination, do not see Him.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+भूङ्क्ते हिरः शुभान् भोगानिन्द्रियेषु व्यवस्थितः .  
+पूर्णानन्दोऽपि भगवान् क्रीडया भूङ्क्त एव तु .. ९-१२ ..
 </details>
 </details>
 
@@ -257,6 +291,11 @@ selfless service and charity; who have not subdued their senses; who have not pr
 having reached which the aspirants do not return to this Samsara or the world of birth and death; of which the individual souls are only imaginary parts appearing so on account of the limiting adjunct
 (ignorance); just as the ether in the pot appears to be limited though it is one with the,universal ether -- is the essence of all worldly experiences.Just as the ether in the pot becomes identical with the universal ether when the limiting adjunct (pot) is broken; so also the individual soul becomes identical with the Supreme Being when the limiting adjunct (ignorance) is destroyed through the knowledge of the Self or Selfrealisation born of meditation on the right significance of the great sentences of the Upanishads; viz.; TatTvamAsi (That thou art)
 or AhamBrahmaAsmi (I am the Supreme Being). Then he realises that Brahman is the essence of all and tht He is the basis of all experiences.In order to make Arjuna understand this; the Lord gives a brief summary of His manifestations in the following four verses. A description is given here of the allpervasiveness of the Self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Yogis who strive see him seated in themselves, but those who are not self-controlled, being thoughtless, do not see him in spite of striving.
 </details>
 </details>
 

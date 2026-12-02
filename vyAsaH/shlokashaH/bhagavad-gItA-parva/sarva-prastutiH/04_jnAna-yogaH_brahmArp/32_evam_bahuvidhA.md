@@ -40,6 +40,11 @@ title = "32 एवम् बहुविधा"
 
 4.32 Thus there are many kinds of Kamra Yoga, which are spread out for the attainment of the Brahman. That means, they lead to the realisaion of the true nature of the individual self. Know that all these are forms of Karma Yoga, which have been previoulsy defined and diversified, as born of actions. That means, know them as resulting from occasional and obligatory rites performed day by day. Knowing thus, observing them in the manner prescribed, you will be released. It has been stated that actions have the form of knowledge because of the inclusion of knowledge in them. Now Sri Krsna explains the predominance of the component of knowledge in such actions which include knowledge within themselves.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Thus have the varieties of yajña been expounded, as means leading to brahma (ātma). Know them all as springing from action (karma), Knowing thus, thou shalt be emancipated.'
+</details>
 </details>
 
 </div>
@@ -132,9 +137,27 @@ extolled: How;
 अस्मात्संसारबन्धनादिति शेषः।
 </details>
 
+
 <details><summary>रामरायः - ३२</summary>
 
 एवमिति। वेदे क्वोक्ताः इमे यज्ञाः इत्यत आह— वाचि हि प्राणं जुहुम इत्यादय इति। आदिशब्देन ‘प्राणे वा वाचं यो ह्येव प्रभवः स एवाप्ययः’ इति वाक्यस्य ग्रहणम्। ननु वेदोक्तानां यज्ञानां कर्मजत्वज्ञानात् कथं मोक्ष आत्मन इत्यत आह— अनात्मजानित्यादि। सर्वेषां यज्ञानां वाङ्मनःकायसाध्यानामनात्मजत्वे ज्ञाते सति निर्व्यापारात्मतत्त्वज्ञानं जायते, तस्माच्च तत्त्वज्ञानान्मुच्यत इति। विमोक्ष्यस इत्युक्ते कस्मादित्याकाङ्क्षा जाता, तत्पूरणायाह— अशुभादिति॥३२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thus manifold sacrifices are spread at the mouth of Brahman. Know them all as born of action. Thus knowing, thou shalt be liberated.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एवमिति । ऽदैवमेवापरे यज्ञम्ऽ इत्येवमाद्या बहुविधा बहुप्रकारा निरुक्ता यज्ञाः सर्वे ब्रह्मणो वेदस्य मुखे मुखेनैव वितता विस्तृताः । प्रतिपादिता इत्यर्थः । ननु ऽयज्ञविदो यान्ति ब्रह्म सनातनम्ऽ इति यज्ञानामपि साक्षान्मोक्षसाधनत्वं प्रतीयते किं ज्ञानप्रयासेनेत्याशङ्कायां । न । तेषामपि कर्मत्वेन ऽन कर्मणा न प्रजयाऽ इत्यादिवहुश्रुतिविरोधान्न नित्यफलदातृत्वं किंत्वनित्यफलदत्वमिति सूचयितुमाह-कर्मजानिति । ऽक्रियां कुर्वद्धि कारकम्ऽ इति स्मरणात्कर्मभ्यः कर्मकारकेभ्यो जाताः कर्मजा वागादीन्द्रियसंभवांस्तान् कर्मजान् कर्माण्येव तान् सर्वान् यज्ञान् विद्धि । नन्वपूर्वाः खलु यज्ञा वागादीन्द्रियव्यापारजा एवेति चेदपूर्वत्वे वा तेषां कर्मत्वं न व्यभिचरति । अतएवाऽनित्यफलदत्वमेवं ज्ञात्वा नित्यफलदं ज्ञानं प्राप्य संसारान्मोक्ष्यसे न त्वनित्यफलदान्यज्ञानित्यर्थः ।  
+तत एव ज्ञानयज्ञं ऽब्रह्मार्पणम्ऽ इत्यनेन मन्त्रेण वर्णितं दैवादिभ्यो यज्ञेभ्यो व्यवहितसाधनेभ्यः साक्षान्मोक्षैकसाधनत्वादुत्कर्षयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एवमिति । एवमुक्तप्रकारेण बहुविधा देवादियज्ञाः ब्रह्मणो वेदस्य मुखं द्वारम् , तस्मिन् मुखे वितताः, वेदद्वारेण सर्वत्र प्रकाशिता इत्यर्थः । वेदा मन्निःश्वासत्वेन खलु ते प्रमाणपदं भजन्ति । तथा सति स्वकपोलकल्पिता अपि यज्ञाः कथमप्रमाणतापदमर्हन्तीति भावः । मत्स्र्वकपोलकल्पनाभावत एव द्रव्यादियज्ञान् तूलाविद्याविकारत्वेन मनोवाक्कायकर्मसंभूतान् कर्मजाननात्मरूपान्विद्धि । यतो निर्व्यापारो ऽहमात्मा, अतो द्रव्ययज्ञादयो न मद्रूचापाराः, निर्व्यापारं प्रत्यगभिन्नं ब्रह्मास्मीति ज्ञात्वा ऽपरोक्षीकृत्य स्वाविद्याप्रतिभासंसृतिव्यापृतिरूपादशुभान्मोक्ष्यसे विमुक्तो भवतीत्यर्थः ।  
+ब्रह्मार्पणमित्यादिना प्रतिपादितो यो ऽयं ज्ञानयज्ञः तस्य साधनत्वेनानेकयज्ञाः प्रतिपादिताः; तेषामुपयेत्वात् ज्ञानयज्ञ एव श्रेयानित्याह—
 </details>
 </details>
 
@@ -172,6 +195,11 @@ extolled: How;
 व्यर्थमित्यत आह **एवमि**ति। कर्मजान्विद्धि इत्यनेन कथमर्जुनस्य
 शङ्कापरिहारः इत्यत आह **युद्धमि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thus, of many kinds are the sacrifices, in detail all offered to Brahman (lit. spread out in the face of Brahman); know them all as resulting from action; having thus understood, thou seekest release.
+</details>
 </details>
 
 </div>
@@ -187,6 +215,30 @@ extolled: How;
 <details><summary>शङ्करनारायणः</summary>
 
 4.32 Evam etc. All these sacrifices have been detailed in the mouth of i.e., at the entrance to, i.e., as means to \[attain\], the Brahman. In them there lies the practice of actions as common factor. By knowing in this manner, you too shall attain liberation from bondage. The speciality here is this :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ एतेषां सर्वयज्ञानां कर्मजत्वप्रतिपादनेन  
+ज्ञानयज्ञत्वापत्तिं प्रतिपादयितुमाह
+
+एवं बहुविधा यज्ञा वितता ब्रह्मणो मुखे ।  
+कर्मजान्विद्धि तान्सर्वानेवं ज्ञात्वा विमोक्ष्यसे ॥ ३२ ॥
+
+एवं यथोक्तेन प्रकारेण भूरिप्रकाराः यज्ञाः ब्रह्मणः  
+वेदादेः शास्त्रस्य मुखे तद्द्वारेणेत्यर्थः वितताः  
+स्वगतिविशेषप्रतिपादनक्रमेण विस्तारिताः । तांश्च सर्वान्कर्मजान्  
+वाङ्मनःकायव्यापारनिर्वर्त्यत्वात् क्रियासमुद्भवान् विद्धि न  
+अन्यथा एषामात्मलाभोपपत्तिरिति निश्चिनु । येऽपि हि  
+बुद्धिमात्रसाधना यज्ञास्तेषु  
+तादृक्सूक्ष्मबुद्धिव्यापाराव्यभिचारः स्थित एव । ततः  
+सहसृष्टत्वादशक्यपरिहाराणां कर्मात्मकानां यज्ञानां  
+यथोक्तज्ञाननिष्ठतया अनुष्ठानमपवर्गसिद्धिरिति । एवं ज्ञात्वा  
+सम्यक् प्रतिपद्य विमोक्ष्यसे स्वयमेव केवलीभविष्यसि न  
+निमित्तान्तरमपेक्षिष्यसे
+
+प्. १११) इति समुच्चयज्ञानस्य मोक्षं प्रति सौकर्यप्रतिपादनाय  
+विमोक्ष्यसे इति कर्मकर्तरि प्रयोगः ॥ ३२ ॥
 </details>
 </details>
 
@@ -268,6 +320,16 @@ at the mouth or face of Brahman). Know them all as born of action and thus knowi
 ब्रह्मणः of Brahman (or of the Veda); मुखे in the face; कर्मजान् born of action; विद्धि know (thou); तान् them; सर्वान् all; एवम् thus; ज्ञात्वा
 having known; विमोक्ष्यसे thou shalt be liberated.Commentary The word Brahmanah has also been interpreted to mean In the Vedas.Various kinds of sacrifices are spread out at the mouth of Brahman; i.e.; they are known from the Vedas. Know that they are born of action; because the Self is beyond action. If you realise that these actions do not concern me; they are not my actin; and I am actionless; you will surely be liberated from the bondage of Samsara by this right knowledge.
 (Cf.IX.27XIII.15)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thus various sacrifices are prescribed by the Vedas. Know all these to be born of action; knowing thus you will be free.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus sacrifices of various sorts are laid down in the Vedas. Know them all to be produced from action, and knowing this you will be released (from the fetters of this world).
 </details>
 </details>
 

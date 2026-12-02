@@ -33,6 +33,11 @@ title_full = "166 भीष्मकी अनुमति पाकर यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'When that foremost person among the Kauravas, viz., Bhishma, was lying on a bed of arrows,--a bed that is always coveted by heroes,--and when the Pandavas, were sitting around him, my great grandsire Yudhishthira of much wisdom, heard these expositions of mysteries with respect to the subject of duty and had all his doubts solved. He heard also what the ordinance are that apply to the subjects of gifts, and thus had all his doubts removed with respect to the topics of righteousness and wealth. It behoveth thee, O learned Brahmana, to tell me now what else did the great Pandava king do.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरतल्पगते भीष्मे कौरवाणां धुरन्धरे।  
@@ -93,6 +98,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'When Bhishma became silent, the entire circle of king (who were seated around him) became perfectly silent. Indeed, they all sat motionless there, like figures painted on canvass. Then Vyasa the son of Satyavati, having reflected for a moment, addressed the royal son of Ganga, saying, 'O king, the Kuru chief Yudhishthira has been restored to his own nature, along with all brothers and followers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तमिव च ध्यात्वा व्यासः सत्यवतीसुतः।  
@@ -137,6 +147,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With Krishna of great intelligence by his side, he bends his head in reverence unto thee. It behoveth thee to give him leave for returning to the city.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो भगवता व्यासेन पृथिवीपतिः।  
@@ -156,6 +171,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the holy Vyasa, the royal son of Santanu and Ganga dismissed Yudhishthira and his counsellors. The royal son of Santanu, addressing his grandson in a sweet voice, also said, 'Do thou return to the city, O king! Let fever of thy heart be dispelled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +203,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou adore the deities in diverse sacrifices distinguished by large gifts of food and wealth, like Yayati himself, O foremost of kings, endued with devotion and self-restraint.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजस्व विविधैर्यज्ञैर्बह्वन्नैः स्वाप्तदक्षिणैः ।  
@@ -209,6 +234,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Devoted to the practice of the Kshatriya order, do thou, O son of Pritha, gratify the Pitris and the deities. Thou shalt then earn great benefits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रधर्मरतः पार्थ पितॄन् देवांश्च तर्पय।  
@@ -228,6 +258,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, let the fever of thy heart be dispelled. Do thou gladden all thy subjects. Do thou assure them and establish peace among all. Do thou also honour all thy well-wishers with such rewards as they deserve!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +284,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let all thy friends and well-wishers live, depending on thee for their means, even as birds live, depending for their means upon a full-grown tree charged with fruit and standing on a sacred spot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनु त्वां तात जीवन्तु मित्राणि सुहृदस्तथा।  
@@ -268,6 +308,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the hour comes for my departure from this world, do thou come here, O king. The time when I shall take leave of my body is that period when the sun, stopping in his south-ward course, will begin to return northwards!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +355,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Kunti answered, 'So be it!' And saluted his grandsire with reverence and then set out, with all his relatives and followers, for the city called after the elephant. Placing Dhritarashtra at the head and also Gandhari who was exceedingly devoted to her lord, and accompanied by the Rishis and Kesava, as also by the citizens and the inhabitants of the country and by his counsellors, O monarch, that foremost one of Kuru's race entered the city named after the elephant.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

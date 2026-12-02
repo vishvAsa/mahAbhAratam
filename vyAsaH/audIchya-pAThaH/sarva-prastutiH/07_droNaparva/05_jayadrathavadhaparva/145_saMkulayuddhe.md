@@ -29,6 +29,11 @@ title_full = "145 अर्जुनका जयद्रथपर आक्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'After the Kuru warrior Bhurisravas had been slain under those circumstances, tell me, O Sanjaya, how proceeded the battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदवस्थे हते तस्मिन् भूरिश्रवसि कौरवे।  
@@ -59,6 +64,11 @@ _धृतराष्ट्रने पूछा—_ संजय! उस अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'After Bhurisravas had proceeded to the other world, O Bharata, the mighty-armed Arjuna urged Vâsudeva, saying, "Urge the steeds, O Krishna, to greater speed for taking me to the spot where king Jayadratha is.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिश्रवसि संक्रान्ते परलोकाय भारत।  
@@ -80,6 +90,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sinless one, the sun is quickly proceeding towards the Asta hills.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +175,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O tiger among men, this great task should be achieved by me. The ruler of the Sindhus is, again, protected by many mighty car-warriors among the Kuru army. Urge thou the steeds, therefore, O Krishna, in such a way that I may, by slaying Jayadratha before the sun sets, make my vow true.' Then the mighty-armed Krishna conversant with horse-lore, urged those steeds of silvery hue towards the car of Jayadratha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णो महाबाहू रजतप्रतिमान् हयान्।  
@@ -210,6 +230,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O king, many leaders of the Kuru army, such as Duryodhana and Karna and Vrishasena and the ruler of the Sindhus himself, rushed with speed, O king, against Arjuna whose shafts were never baffled and who was proceeding, on his car drawn by steeds of great fleetness. Vibhatsu, however, getting at the ruler of the Sindhus who was staying before him, and casting his glances upon him, seemed to scorch him with his eyes blazing with wrath. Then, king Duryodhana, quickly addressed the son of Radha. Indeed, O monarch, thy son Suyodhana said unto Karna, 'O son of Vikartana, that time of battle hath come at last.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनश्च कर्णश्च वृषसेनोऽथ मद्रराट्।  
@@ -229,6 +254,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O high-souled one, exhibit now thy might.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +286,13 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Karna, act in such a way that Jayadratha may not be slain by Arjuna!
+
+O foremost of men, the day is about to expire, strike now the foe with clouds of shafts! If the day expire, O foremost of men, victory, O Karna, will certainly be ours!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजा राधेयं त्वरितोऽब्रवीत्।  
@@ -277,6 +314,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the ruler of the Sindhus can be protected till the setting of the sun, then Partha, his vow being falsified, will enter into blazing fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +386,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O giver of honours, the brothers, then, of Arjuna, with all their followers, will not be able to live for even a moment in a world that is destitute of Arjuna!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनर्जुनायां च भुवि मुहूर्तमपि मानद।  
@@ -364,6 +411,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the death of the sons of Pandu, the whole of the earth, O Karna, with her mountains and waters and forests, we will enjoy without a thorn on our side!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनष्टैः पाण्डवेयैश्च सशैलवनकाननाम् ।  
@@ -383,6 +435,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O giver of honours, it seems that Partha, who without ascertaining what is practicable and what is impracticable, made this vow in battle, was afflicted by destiny itself, his judgment having taken a misdirected course!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +466,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, O Karna, the diadem-decked son of Pandu must have made this vow about the slaughter of Jayadratha for his own destruction!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनमात्मविनाशाय पाण्डवेन किरीटिना ।  
@@ -428,6 +490,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How, O son of Radha, when thou art alive will Phalguna succeed in slaying the ruler of the Sindhus before the sun goes to the Asta hills?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +516,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How will Dhananjaya slay Jayadratha in battle when the latter is protected by the king of the Madras and by the illustrious Kripa?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षितं मद्रराजेन कृपेण च महात्मना।  
@@ -468,6 +540,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How will Vibhatsu, who seems to have been urged on by Fate, get at the ruler of the Sindhus when the latter if protected by Drona's son, by myself, and Duhsasana? Many are the heroes engaged in fight. The sun is hanging low in the sky.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +566,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Partha will not even get at Jayadratha in battle, O giver of honours.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युध्यन्ते बहवः शूरा लम्बते च दिवाकरः।  
@@ -509,6 +591,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou therefore, O Karna, with myself and other brave and mighty car-warriors, with Drona's son and the ruler of the Madras and Kripa fight with Partha in battle, exerting thyself with the greatest firmness and resolution.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +624,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by thy son, O sire, the son of Radha replied unto Duryodhana, that foremost one among the Kurus, in these words, 'Deeply hath my body been pierced in battle by the brave bowman Bhimasena, capable of striking vigorously with repeated showers of arrows. O giver of honours, that I am yet present in battle is because that one like me should be present here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु राधेयस्तव पुत्रेण मारिष ॥ २४ ॥  
@@ -563,6 +655,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Scorched with the powerful shafts of Bhimasena, every limb of mine is suffering from torturing pain I shall, however, for all that, fight to the best of my powers. My life itself is for thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +695,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall strive my best so that this foremost one of the sons of Pandu may not succeed in slaying the ruler of the Sindhus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाङ्गमिङ्गति किंचिन्मे संतप्तस्य महेषुभिः।  
@@ -618,6 +720,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As long as I shall fight, shooting my whetted shafts, the heroic Dhananjaya, capable of drawing the bow with even his left hand, will not succeed in getting at the ruler of the Sindhus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,6 +836,13 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All that a person, bearing love and affection to thee and always solicitous of thy good, may do, shall be done by me, O thou of Kuru's race! As regards victory, that depends on destiny. I shall in battle today exert myself to my utmost for the sake of the ruler of the Sindhus, and for achieving thy good.
+
+O king, victory, however, is dependent on destiny.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य युद्धं कुरुश्रेष्ठ मम पार्थस्य चोभयोः ॥ ३२ ॥  
@@ -754,6 +868,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Relying on my manliness, I shall fight with Arjuna today for thy sake, O tiger among men! Victory, however, is dependent on destiny. O chief of the Kurus, let all the troops behold today the fierce battle, making the very hair stand on end, that takes place between myself and Arjuna.' While Karna and the Kuru king were thus talking to each other in battle, Arjuna began, with his keen arrows, to slaughter thy host. With his broad-headed arrows of great sharpness he began to cut off in that battle the arms, looking like spiked clubs or the trunks of elephants, of unreturning heroes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -781,6 +900,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty-armed hero also cut off their heads with whetted shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिच्छेद निशितैर्बाणैः शूराणामनिवर्तिनाम् ॥ ३४ ॥  
@@ -806,6 +930,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vibhatsu also cut off the trunks of elephants and the necks of steeds and the Akshas of cars all around, as also blood-dyed horsemen, armed with spears and lances, with razor-faced arrows into two or three fragments. And steeds and foremost of elephants and standards and umbrellas and bows and Yalk-tails and heads fell fast on all sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -885,6 +1014,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Consuming thy host like a blazing fire consuming a heap of dry grass, Partha soon caused the earth to be covered with blood. And the mighty and invincible Partha, of prowess incapable of being baffled, causing an immense slaughter in that army of thine, soon reached the ruler of the Sindhus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कक्षमग्निरिवोद्धूतः प्रदहंस्तव वाहिनीम् ॥ ३८ ॥  
@@ -937,6 +1071,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Protected by Bhimasena and by Satwata, Vibhatsu, O chief of the Bharatas, looked resplendent like a blazing fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीभत्सुर्भीमसेनेन सात्वतेन च रक्षितः ॥ ४० ॥  
@@ -962,6 +1101,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Phalguna in that state, the mighty bowmen of thy army, those bulls among men, endued with wealth of energy, could not brook him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -989,6 +1133,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Duryodhana and Karna and Vrishasena and the ruler of the Madras, and Aswatthaman and Kripa and the ruler of the Sindhus himself, excited with wrath and fighting for the sake of the Sindhu king, encompassed the diadem-decked Arjuna on all sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1047,6 +1196,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All those warriors, skilled in battle, placing the ruler of the Sindhus at their back, and desirous of slaying Arjuna and Krishna, surrounded Partha, that hero conversant with battle, who was then dancing along the track of his car, producing fierce sounds with the bowstring and his palms and resembling the Destroyer himself with wide-opened mouth. The sun then had assumed a red hue in the sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्धवं पृष्ठतः कृत्वा जिघांसन्तोऽच्युतार्जुनौ ॥ ४५ ॥  
@@ -1072,6 +1226,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of his (speedy) setting, the Kaurava warriors, bending their bows with arms, resembling the (tapering) bodies of snake sped their shafts in hundreds towards Phalguna, resembling the rays of the sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1125,6 +1284,13 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cutting off those shafts thus sped towards him, into two, three, or eight fragments the diadem-decked Arjuna, invincible in battle, pierced them all in that encounter. Then Aswatthaman, bearing on his banner the mark of a lion's tail, displaying his might, began, O king, to resist Arjuna. Indeed, the son of Saradwata's daughter piercing Partha with ten shafts and Vâsudeva with seven, stayed in the track of Arjuna's car, protecting the ruler of the Sindhus.
+
+Then, many foremost ones among the Kurus, great car-warriors, all encompassed Arjuna, on all sides with a large throng of cars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहलाङ्‌गूलकेतुस्तु दर्शयन् वीर्यमात्मनः ॥ ४८ ॥  
@@ -1176,6 +1342,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Stretching their bows and shooting countless shafts, they began to protect the ruler of the Sindhus, at the command of thy son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1229,6 +1400,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We then beheld the prowess of the brave Partha as also the inexhaustible character of his shafts, and the might, too, of his bow Gandiva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्थस्य शूरस्य बाह्वोर्बलमदृश्यत ॥ ५२ ॥  
@@ -1254,6 +1430,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Baffling with his own weapons those of Drona's son and Kripa, he pierced every one of those warriors with nine shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1281,6 +1462,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, Drona's son pierced him with five and twenty arrows, and Vrishasena with seven, and Duryodhana pierced him with twenty, and Karma and Salya each with three. And all of them roared at him and continued to pierce him frequently, and shaking their bows, they surrounded him on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं द्रौणिः पञ्चविंशत्या वृषसेनश्च सप्तभिः ॥ ५४ ॥  
@@ -1306,6 +1492,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And soon they caused their cars to be drawn up in a serried line around Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1359,6 +1550,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desirous of the (speedy) setting of the sun, those mighty car-warriors of the Kaurava army, endued with great activity, began to roar at Arjuna, and shaking their bows, covered him with showers of keen arrows like cloud pouring rain on a mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त एनमभिनर्दन्तो विधुन्वाना धनूंषि च ॥ ५७ ॥  
@@ -1384,6 +1580,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those brave warriors, with arms resembling heavy clubs, also discharged on that occasion, O king, on Dhananjaya's body celestial weapons. Having caused an immense slaughter in thy army, the mighty and invincible Dhananjaya, of prowess incapable of being baffled came upon the ruler of the Sindhus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1437,6 +1638,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Karna, however, O king, with his arrows, resisted him in that battle in the very sight, O Bharata, of Bhimasena and Satwata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं कर्णः संयुगे राजन् प्रत्यवारयदाशुगैः ॥ ६० ॥  
@@ -1463,6 +1669,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty-armed Partha, in the very sight of all the troops, pierced the Suta's son, in return, with ten arrows, on the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पार्थो दशभिर्बाणैः प्रत्यविध्यद् रणाजिरे ॥ ६१ ॥  
@@ -1488,6 +1699,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Satwata, O sire, pierced Karna with three arrows. And Bhimasena pierced him with three arrows, and Partha himself, once more, with seven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1567,6 +1783,13 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty car-warrior, Karna, then pierced each of those three warriors with sixty arrows. And thus, O king, raged that battle between Karna alone (on one side) and the many (on the other). The prowess, O sire, that we then beheld of the Suta's son was wonderful in the extreme, since, excited with wrath in battle, he singly resisted those three great car-warriors. Then the mighty-armed Phalguna, in that battle, pierced Karna, the son of Vikartana, in all his limbs with a hundred arrows. All his limbs bathed in blood, the Suta's son of great prowess and bravery, pierced Phalguna in return with fifty arrows. Beholding that lightness of hand displayed by him in battle, Arjuna brooked it not. Cutting off his bow, that hero, viz., Dhananjaya, the son of Pritha, quickly pierced Karna in the centre of the chest with nine arrows, Then Dhananjaya, with great speed at a time, when speed was necessary shot in that battle a shaft of solar effulgence for the destruction of Karna.
+
+Drona's son, however, with a crescent-shaped arrow, cut off that shaft as it coursed impetuously (towards Karna). Thus cut off by Aswatthaman, that shaft fell down on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फाल्गुनस्तु महाबाहुः कर्णं वैकर्तनं रणे ॥ ६५ ॥  
@@ -1593,6 +1816,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with great prowess, the Suta's son, then, O king, took up another bow, and covered the son of Pandu with several thousands of arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1663,6 +1891,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Partha, however, like the wind dispersing flight of locusts, dispelled with his own arrows that extraordinary shower of arrows issuing out of Karna's bow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां बाणवृष्टिमतुलां कर्णचापसमुत्थिताम् ।  
@@ -1682,6 +1915,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna, displaying his lightness of hands, covered Karna, in that battle, with his arrows, in the very sight of all thy troops. Karna also, that slayer of hosts, desirous of counteracting Arjuna's feat, covered Arjuna with several thousands of arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1723,6 +1961,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Roaring at each other like two bulls, those lions among men, those mighty car-warriors, shrouded the welkin with clouds of straight shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमापतन्तं वेगेन द्रौणिश्चिच्छेद सायकम्।  
@@ -1763,6 +2006,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Each rendered invisible by the other's arrowy showers, they continued to strike each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ वृषाविव नर्दन्तौ नरसिंहौ महारथौ।  
@@ -1783,6 +2031,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they roared at each other and pierced each other with their wordy darts, saying, 'I am Partha, wait'--or, 'I am Karna, wait', O Phalguna! Indeed these two heroes fought with each other wonderfully, displaying great activity and skill.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदृश्यौ च शरौघैस्तौ निघ्नन्तावितरेतरम्।  
@@ -1802,6 +2055,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the sight they presented was such that other warriors became witnesses of that battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1835,6 +2093,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And applauded by Siddhas, Charnas and Pannagas, they fought with each other, O king, each desirous of slaying the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेक्षणीयौ चाभवतां सर्वयोधसमागमे ।  
@@ -1862,6 +2125,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Duryodhana, O king addressing thy warriors, said, 'Carefully protect the son of Radha! Without slaying Arjuna he would not abstain from battle. Even this is what Vrisha told me.' Meanwhile, O monarch, beholding the prowess of Karna, Arjuna, of white steeds, with four shafts shot from the bow-string drawn to the ear, despatched the four steeds of Karna to Yama's domain. And he also felled with a broad-headed arrow, Karna's charioteer from his niche in the car. And he covered Karna himself with clouds of shafts in the very sight of thy son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1917,6 +2185,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus shrouded with arrows the steedless and driverless Karna, stupefied by that arrowy shower, knew not what to do.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छादयामास स शरैस्तव पुत्रस्य पश्यतः।  
@@ -1944,6 +2217,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding him made carless, Aswatthaman, O king, caused him to ride on his car, and continued to fight with Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा विरथं दृष्ट्वा रथमारोप्य तं तदा ॥ ८४ ॥  
@@ -1970,6 +2248,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the ruler of the Madras pierced the son of Kunti with thirty arrows. Saradwata's son pierced Vâsudeva with twenty arrows. And he struck Dhananjaya also with a dozen shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2000,6 +2283,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the ruler of the Sindhus pierced each with four arrows, and Vrishasena also pierced each of them, O king, with seven arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्भिः सिन्धुराजश्च वृषसेनश्च सप्तभिः।  
@@ -2021,6 +2309,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kunti's son, Dhananjaya, pierced all of them in return. Indeed, piercing Drona's son with four and sixty shafts, and the ruler of the Madras with a hundred, and the Sindhu king with ten broad-headed arrows, and Vrishasena with three arrows and Saradwata's son with twenty, Partha uttered a loud shout.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2044,6 +2337,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desirous of baffling the vow of Savyasachin, thy warriors, excited with wrath, quickly rushed at Dhananjaya from all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते प्रतिज्ञाप्रतीघातमिच्छन्तः सव्यसाचिनः ।  
@@ -2065,6 +2363,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna, frightening the Dhartarashtras, invoked into existence the Varuna weapon on all sides. The Kauravas, however, on their costly cars, pouring showers of arrows, advanced against the son of Pandu. But, O Bharata, in course of that stupefying and fierce engagement, fraught with the greatest confusion, that price, viz., Arjuna, decked with diadem and gold chain never lost his senses. On the other hand, he continued to pour showers of arrows. Desirous of recovering the kingdom and recollecting all the wrongs he had suffered for twelve years in consequence of the Kurus, the high-souled and immeasurable Arjuna darkened all the points of the compass with shafts from Gandiva. The welkin seemed ablaze with meteors. Innumerable crows, alighting from the sky, perched on the bodies (of dead combatants). Meanwhile, Arjuna continued to slay the foe with his Gandiva, like Mahadeva slaying the Asuras with his Pinaka equipped with tawny string.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2118,6 +2421,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the illustrious Kiritin, that subjugator of (hostile) ranks, dispersing the shafts of the foe by means of his own formidable bow, slaughtered with his arrows many foremost ones among the Kurus, mounted on their foremost of steeds and elephants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2202,6 +2510,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then many kings, taking up heavy maces and clubs of iron and swords and darts and diverse other kinds of powerful weapons, assuming terrible forms, rushed suddenly against Partha in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदाश्च गुर्वीः परिघानयस्मया-  
@@ -2225,6 +2538,11 @@ _संजयने कहा—_ भारत! भूरिश्रवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna, bending with his arms his formidable bow Gandiva which resembled the bow of Indra himself and whose twang was as loud as the roar of the clouds congregating at the end of the Yuga, and laughing the while, went on consuming thy troops and increasing the population of Yama's kingdom. Indeed, that hero caused those enraged warriors with their cars and elephants and with the foot-soldiers and bowmen supporting them, to be deprived of their arms and lives and thus to swell the population of Yama's domain.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

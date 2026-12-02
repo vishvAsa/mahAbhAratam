@@ -43,6 +43,11 @@ title_full = "022 शाल्ववधोपाख्यानकी समा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva continued, 'Then O thou foremost of the Bharata race, taking up my beautiful bow, I began to cut off with my arrows the heads of the enemies of the celestials, from off that car of costly metals!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं भरतश्रेष्ठ प्रगृह्य रुचिरं धनुः।  
@@ -67,6 +72,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And I began to discharge from the Sharanga many well-looking arrows of the forms of snakes, capable of going at a great height and possessing intense energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +109,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O perpetuator of the Kuru race, I could not then see the car of costly metals, for it had vanished, through illusion! I was then filled with wonder!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नादृश्यत तदा सौभं कुरुकुलोद्वह।  
@@ -118,6 +133,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That host of Danvas then, O Bharata, of frightful visages and hair, set up a loud howl while I was waiting for it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +170,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In that fierce battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्त्रं शब्दसाहं वै त्वरमाणो महारणे।  
@@ -174,6 +199,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I then, with the object of destroying them, fixed on my bow-string the weapon capable of piercing the foes if but his sound was inaudible. Upon this, their shouts ceased. But those Danavas that had sent up that shout were all slain by those shafts of mine blazing as the Sun himself, and capable of striking at the perception of sound alone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +230,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after the shout had ceased at one place, O mighty king, another yell proceeded from another quarter. Thitherto also I sent my shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नुपरते शब्दे पुनरेवान्यतोऽभवत् ।  
@@ -220,6 +255,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this way, O Bharata, the Asuras began to send up yells in all the ten quarters above and across. These were all slain by me, viz., those that were in the skies and that were invisible, with arrows of diverse forms, and celestial weapons inspired with mantras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दश दिशः सर्वास्तिर्यगूर्ध्वं च भारत।  
@@ -239,6 +279,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O hero, that car of precious metals capable of going anywhere at will, bewildering my eyes, reappeared at Pragjyotisha!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +310,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then the destroying Danavas of fierce forms suddenly drowned me with a mighty shower of rocks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो लोकान्तकरणो दानवो दारुणाकृतिः।  
@@ -285,6 +335,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O thou foremost of monarchs, torrents of rocks falling upon me covered me up, and I began to grow like an ant-hill (with its summits and peaks)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं पर्वतवर्षेण वध्यमानः पुनः पुनः।  
@@ -304,6 +359,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And covered along with my horses and charioteer and flagstaffs, with crags on all sides, I disappeared from sight altogether. Then those foremost of heroes of the Vrishni race who were of my army were, struck with panic, and all on a sudden began to fly in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +410,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding me in that plight, O king, the heaven, the firmament, and the earth were filled with exclamation of Oh! and Alas! And then, O monarch, my friends filled with sorrow and grief began to weep and wail with heavy hearts! And delight filled the hearts of the enemies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हाहाकृतमभूत् सर्वं किल विशाम्पते।  
@@ -390,6 +455,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O thou who never waverest, I heard of this after I had defeated the foe!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विषतां च प्रहर्षोऽभूदार्तिश्चाद्विषतामपि ।  
@@ -415,6 +485,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then wielding the thunderbolt, that favourite (weapon) of Indra, capable of riving stones, I destroyed that entire mass of crags!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहमिन्द्रदयितं सर्वपाषाणभेदनम् ।  
@@ -439,6 +514,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But my steeds, afflicted with the weight of the stones and almost on the point of death began to tremble.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +577,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding me, all my friends rejoiced again even as men rejoice on seeing the sun rise in the sky, dispersing the clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पर्वतभारार्त्तान् मन्दप्राणविचेष्टितान् ।  
@@ -528,6 +613,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing my horses almost in their last gasp for breath, afflicted with that load of stones, my charioteer said unto me in words suitable to the occasion, 'O thou of the Vrishni race, behold Salwa the owner of the car of precious metals sitting (yonder). Do not disregard him! Do thou exert thyself! Do thou abandon thy mildness and consideration for Salwa. Slay Salwa, O thou of mighty arms!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साधु सम्पश्य वार्ष्णेय शाल्वं सौभपतिं स्थितम्।  
@@ -548,6 +638,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Kesava, do not let him live!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्दवं सखितां चैव शाल्वादद्य व्यपाहर।  
@@ -567,6 +662,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O hero, O thou destroyer of those that are not thy friends (enemies), an enemy should be slain with every exertion!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +693,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even a weak enemy who is under the feet of a man endued with strength, should not be disregarded by the latter: that (shall I say) of one that dareth us to the fight? Therefore, O thou tiger among men, putting forth every exertion, slay him, O lord, O thou foremost of the Vrishni race! Do thou not delay again! This one is not capable of being vanquished by milder measures. And he cannot in my opinion be thy friend who is fighting thee and who devastated Dwaraka!' O Kaunteya, hearing such words of my charioteer, and knowing that what he said was true, I directed my attention to the fight (afresh), with the view of slaying Salwa and destroying the car of costly metals!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +732,13 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O hero, saying unto Daruka, 'Stay a moment' I fixed on my bow-string my favourite weapon of fire, blazing and of celestial origin, of irresistible force, and incapable of being baffled, bursting with energy, capable of penetrating into everything, and of great splendour!
+
+And saying, 'Destroy the car of precious metals together with all those enemies that are in it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारुकं चाब्रुवं वीर मुहूर्तं स्थीयतामिति।  
@@ -656,6 +768,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I launched with the might of my arms and in wrath with mantras, the great powerful discus Sudarsana which reduceth to ashes in battle Yakshas and Rakshasas and Danavas and kings born in impure tribes, sharp-edged like the razor, and without stain, like unto Yama the destroyer, and incomparable, and which killeth enemies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -713,6 +830,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And rising into the sky, it seemed like a second sun of exceeding effulgence at the end of the Yuga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपं सुदर्शनस्यासीदाकाशे पततस्तदा ।  
@@ -732,6 +854,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And approaching the town of Saubha whose splendour had disappeared, the discus went right through it, even as a saw divideth a tall tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -758,6 +885,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And cut in twain by the energy of the Sudarsana it fell like the city of Tripura shaken by the shafts of Maheswara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विधा कृतं ततः सौभं सुदर्शनबलाद्धतम्।  
@@ -777,6 +909,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after the town of Saubha had fallen, the discus came back into my hands, And taking it up I once more hurled it with force saying, 'Go thou unto Salwa.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -798,6 +935,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The discus then cleft Salwa in twain who in that fierce conflict was at the point of hurling a heavy mace. And with its energy it set the foe ablaze.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शाल्वं गदां गुर्वीमाविध्यन्तं महाहवे।  
@@ -817,6 +959,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after that brave warrior was slain, the disheartened Danava women fled in all directions, exclaiming Oh! and Alas! And taking my chariot in front of the town of Saubha I cheerfully blew my conch and gladdened the hearts of my friends. And beholding their town, high as the peak of the Meru, with its palaces and gate-ways utterly destroyed, and all ablaze, the Danavas fled in fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -884,6 +1031,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having thus destroyed the town of Saubha and slain Salwa, I returned to the Anarttas and delighted my friends. And, O king, it is for this reason that I could not come to the city named after the elephant (Hastinapura), O destroyer of hostile heroes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं निहत्य समरे सौभं शाल्वं निपात्य च।  
@@ -911,6 +1063,13 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O warrior, if I had come, Suyodhana would not have been alive or the match at dice would not have taken place. What can I do now? It is difficult to confine the waters after the dam is broken!'"
+
+Vaisampayana continued, "Having addressed the Kaurava thus, that foremost of male persons, of mighty arms, the slayer of Madhu, possessed of every grace, saluting the Pandavas, prepared for departure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -974,6 +1133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty-armed hero reverentially saluted Yudhishthira the just, and the king in return and Bhima also smelt the crown of his head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्य महाबाहुर्धर्मराजं युधिष्ठिरम् ।  
@@ -994,6 +1158,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he was embraced by Arjuna, and the twins saluted him with reverence. And he was duly honoured by Dhaumya, and worshipped with tears by Draupadi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिष्वक्तश्चार्जुनेन यमाभ्यां चाभिवादितः ।  
@@ -1013,6 +1182,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And causing Subhadra and Abhimanyu to ascend his golden car, Krishna, mounted it himself, worshipped by the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1040,6 +1214,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And consoling Yudhishthira, Krishna set out for Dwaraka on his car resplendent as the sun and unto which were yoked the horses Saivya and Sugriva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैब्यसुग्रीवयुक्तेन रथेनादित्यवर्चसा ।  
@@ -1060,6 +1239,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after he of the Dasharha race had departed, Dhristadyumna, the son of Prishata, also set out for his own city, taking with him the sons of Draupadi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रयाते दाशार्हे धृष्टद्युम्नोऽपि पार्षतः।  
@@ -1079,6 +1263,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king of Chedi, Dhrishtaketu also, taking his sister with him set out for his beautiful city of Suktimati, after bidding farewell to the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1150,6 +1339,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, the Kaikeyas also, with the permission of Kunti's son possessed of immeasurable energy, having reverentially saluted all the Pandavas, went away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समवायः स राजेन्द्र सुमहाद्भुतदर्शनः।  
@@ -1174,6 +1368,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Brahmanas and the Vaisyas and the dwellers of Yudhishthira's kingdom though repeatedly requested to go, did not leave the Pandavas. O foremost of king, O bull of the Bharata race, the multitude that surrounded those high-souled ones in the forest of Kamyaka looked extraordinary. And Yudhishthira, honouring those high-minded Brahmanas, in due time ordered his men, saying 'Make ready the car.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

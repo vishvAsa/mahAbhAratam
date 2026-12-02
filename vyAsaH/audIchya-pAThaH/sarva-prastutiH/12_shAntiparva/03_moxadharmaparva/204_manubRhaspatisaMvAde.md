@@ -29,6 +29,11 @@ title_full = "204 आत्मा एवं परमात्माके स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Manu said, 'As in a dream this manifest (body) lies (inactive) and the enlivening spirit in its subtile form, detaching itself from the former, walks forth after the same manner, in the state called deep slumber (or death), the subtile form with all the senses becomes inactive and the Understanding, detached from it remains awake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा व्यक्तमिदं शेते स्वप्ने चरति चेतनम्।  
@@ -69,6 +74,11 @@ _मनु कहते हैं—_ बृहस्पते! जैसे स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The same is the case with Existence and Non-Existence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एव लुलिते तस्मिन् यथा रूपं न पश्यति।  
@@ -88,6 +98,11 @@ _मनु कहते हैं—_ बृहस्पते! जैसे स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As when quantity of water is clear, images reflected in it can be seen by the eye, after the same manner, if the senses be unperturbed, the Soul is capable of being viewed by the understanding. If, however, the quantity of water gets stirred, the person standing by it can no longer see those images. Similarly, if the senses become perturbed, the Soul can no longer be seen by the understanding. Ignorance begets Delusion. Delusion affects the mind. When the mind becomes vitiated, the five senses which have the mind for their refuge become vitiated also.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +144,13 @@ _मनु कहते हैं—_ बृहस्पते! जैसे स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surcharged with Ignorance, and sunk in the mire of worldly objects, one cannot enjoy the sweets of contentment or tranquillity. The Soul (thus circumstanced), undetached from its good and evil acts, returns repeatedly unto the objects of the world, in consequence of sin one's thirst is never slaked. One's thirst is slaked only when one's sin is destroyed.
+
+In consequence of attachment to worldly objects, which has a tendency to perpetuate itself, one wishes for things other than those for which one should wish, and accordingly fails to attain to the Supreme. From the destruction of all sinful deeds, knowledge arises in men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तर्षच्छेदो न भवति पुरुषस्येह कल्मषात्।  
@@ -148,6 +170,11 @@ _मनु कहते हैं—_ बृहस्पते! जैसे स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon the appearance of Knowledge, one beholds one's Soul in one's understanding even as one sees one's own reflection in a polished mirror.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +222,11 @@ _मनु कहते हैं—_ बृहस्पते! जैसे स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One obtains misery in consequence of one's senses being unrestrained. One obtains happiness in consequence of one's senses being restrained.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसृतैरिन्द्रियैर्दुःखी तैरेव नियतैः सुखी।  
@@ -235,6 +267,11 @@ _मनु कहते हैं—_ बृहस्पते! जैसे स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, one should restrain one's mind by self-effort from objects apprehended by the senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तात् प्रसृतं ज्ञानं ततो बुद्धिस्ततो मनः।  
@@ -254,6 +291,11 @@ _मनु कहते हैं—_ बृहस्पते! जैसे स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Above the senses is the mind; above the mind is the understanding; above the understanding is the Soul; above the Soul is the Supreme or Great. From the Unmanifest hath sprung the Soul; from the Soul hath sprung the Understanding; from the Understanding hath sprung the Mind. When the Mind becomes associated with the senses, then it apprehends sound and the other objects of the senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +325,13 @@ _मनु कहते हैं—_ बृहस्पते! जैसे स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who casts off those objects, as also all that are manifest, he who liberates himself from all things that arise from primordial matter, being so freed, enjoys immortality. The Sun rising diffuses his rays. When he sets, he withdraws unto himself those very rays that were diffused by him. After the same manner, the Soul, entering the body, obtains the fivefold objects of the senses by diffusing over them his rays represented by the senses.
+
+When, however, he turns back, he is said to set by withdrawing those rays unto himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्यन् हि सविता यद्वत्सृजते रश्मिमण्डलम्।  
@@ -304,6 +353,11 @@ _मनु कहते हैं—_ बृहस्पते! जैसे स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Repeatedly led along the path that is created by acts, he obtains the fruits of his acts in consequence of his having followed the practice of acts. Desire for the objects of the senses keeps away from a person who does not indulge in such desire. The very principle of desire, however, leaves him who has beheld his soul, which, of course, is entirely free from desire. When the Understanding, freed from attachment to the objects of the senses, becomes fixed in the mind, then does one succeed in attaining to Brahma, for it is there that the mind with the understanding withdrawn into it can possibly be extinguished. Brahma is not an object of touch, or of hearing, or of taste, or of sight, or of smell, or of any deductive inference from the Known. Only the Understanding (when withdrawn from everything else) can attain to it. All objects that the mind apprehends through 'the senses are capable of being withdrawn into the mind; the mind can be withdrawn into the understanding; the Understanding can be withdrawn into the Soul, and the Soul into the Supreme. The senses cannot contribute to the success of the mind. The mind cannot apprehend the Understanding. The Understanding cannot apprehend the manifested Soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +398,11 @@ _मनु कहते हैं—_ बृहस्पते! जैसे स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Soul, however, which is subtile, beholds those all.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

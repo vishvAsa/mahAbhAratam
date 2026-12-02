@@ -29,6 +29,11 @@ title_full = "135 कर्दमिलक्षेत्र आदि तीर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'Here, O king, is visible the river Samanga, whose former name was Madhuvila, and yonder is the spot named Kardamila, the bathing place of Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा मधुविला राजन् समङ्गा सम्प्रकाशते।  
@@ -44,6 +49,11 @@ _लोमशजी कहते हैं—_ राजन्! यह मधु
 
 एषेति । मधुविलेति अष्टावक्राङ्गसमीकरणात्पूर्वं समङ्गाया एव नाम ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समङ्गा सम्प्रकाशत इत्यत्र समङ्गा समङ्गानाम्नी नदी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -53,6 +63,11 @@ _लोमशजी कहते हैं—_ राजन्! यह मधु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The lord of Sachi, when fallen into misery in consequence of having slain Vritra, became freed from his sin, by performing his ablutions in this Samanga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -73,6 +88,11 @@ _लोमशजी कहते हैं—_ राजन्! यह मधु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here, O bull among men, is the spot where the Mainaka mountain hath sunk into the interior of the earth; and it is hence called Vinasana. For obtaining sons, here Aditi in days of yore had cooked that celebrated food, (presided over by the Supreme Being).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +121,11 @@ _लोमशजी कहते हैं—_ राजन्! यह मधु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O ye bulls among men, ascended this lofty mountain and put an end to your inglorious misery unworthy to be uttered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एनं पर्वतराजानमारुह्य भरतर्षभाः ।  
@@ -126,6 +151,11 @@ _लोमशजी कहते हैं—_ राजन्! यह मधु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here, O king, before thee is the Kanakhala range, the favourite resort of sages. 'And yonder is the mighty river Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते कनखला राजन्नृषीणां दयिता नगाः।  
@@ -145,6 +175,11 @@ _लोमशजी कहते हैं—_ राजन्! यह मधु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here, in ancient times, the holy sage Sanatkumara attained ascetic success. O scion of the Ajamidha race, by performing thy ablutions here in this river, thou wilt be freed from all thy sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +201,11 @@ _लोमशजी कहते हैं—_ राजन्! यह मधु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Kunti, do thou together with thy ministers, touch (the waters) of this lake called Punya, and this mountain Bhrigutunga and also (the water of) these two rivers, called Tushniganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपां ह्रदं च पुण्याख्यं भृगुतुङ्गं च पर्वतम्।  
@@ -185,6 +225,11 @@ _लोमशजी कहते हैं—_ राजन्! यह मधु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here, O Kunti's son, appeareth the hermitage of the sage Sthulasiras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +261,11 @@ _लोमशजी कहते हैं—_ राजन्! यह मधु
 
 पाण्डुनन्दन! यह रैभ्यका सुन्दर आश्रम प्रकाशित हो रहा है, जहाँ विद्वान् भरद्वाजपुत्र यवक्रीत नष्ट हो गये थे॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यवक्रीतो व्यनश्यत इत्यत्र भारद्वाजः भरद्वाजपुत्रः यवक्रीतः यवक्रीतनामुकः, यवक्रीरिति तस्यैव नाम ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -230,6 +280,13 @@ _लोमशजी कहते हैं—_ राजन्! यह मधु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Resign here thy anger and sense of self-importance. There, O son of Pandu, is seen the beautiful hermitage of Raivya, where perished Bharadwaja's son, Yavakari, profound in Vedic lore.'"
+
+"Yudhishthira said, 'How did the mighty sage, Yavakri, son of the ascetic Bharadwaja, acquire profundity in the Vedas? And how also did he perish?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +307,11 @@ _युधिष्ठिरने पूछा—_ ब्रह्मन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am anxious to hear all this, just as it happened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +338,13 @@ _युधिष्ठिरने पूछा—_ ब्रह्मन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I take delight in listening to the narration of the deeds of god-like men.'"
+
+"Lomasa said, 'Bharadwaja and Raivya were two friends. And they dwelt here, ever taking the greatest pleasure in each other's company.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरद्वाजश्च रैभ्यश्च सखायौ सम्बभूवतुः।  
@@ -296,6 +365,11 @@ _लोमशजीने कहा—_ राजन्! भरद्वाज �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Now, Raivya had two sons, named Arvavasu and Paravasu. And, Bharadwaja, O Bharata's son, had an only son, named Yavakri. Raivya and his two sons were versed in the Vedas, while Bharadwaja practised asceticism.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रैभ्यस्य तु सुतावास्तामर्वावसुपरावसू ।  
@@ -315,6 +389,11 @@ _लोमशजीने कहा—_ राजन्! भरद्वाज �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O son of Bharata, from their boyhood, the friendship subsisting between those two was unequalled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +419,11 @@ _लोमशजीने कहा—_ राजन्! भरद्वाज �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sinless one, the highspirited Yavakri finding that his father, who practised asceticism, was slighted by the Brahmanas, while Raivya with his sons was greatly respected by them, was overwhelmed with sorrow, and became sore aggrieved.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +451,11 @@ _लोमशजीने कहा—_ राजन्! भरद्वाज �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, O son of Pandu, he entered upon severe austerities, for (obtaining) a knowledge of the Vedas. And he exposed his body to a flaming fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्यतप्यत तेजस्वी मन्युनाभिपरिप्लुतः ।  
@@ -387,6 +476,11 @@ _लोमशजीने कहा—_ राजन्! भरद्वाज �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By thus practising the most rigid austerities, he caused anxiety in the mind of Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स समिद्धे महत्यग्नौ शरीरमुपतापयन्।  
@@ -406,6 +500,11 @@ _लोमशजीने कहा—_ राजन्! भरद्वाज �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Indra, O Yudhishthira, went to him and addressed him saying, 'Wherefore, O sage, hast thou become engaged in practising such rigid austerities?' Yavakri said, 'O thou adored of celestial hosts, I am practising severe penances, because I wish that such a knowledge of the Vedas as hath never been acquired by any Brahmana whatever, may be manifest unto me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +551,11 @@ _यवक्रीतने कहा—_ देववृन्दपूजि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O conqueror of Paka, these endeavours of mine have been for Vedic lore. O Kausika, by the force of my asceticism. I purpose to obtain all sorts of knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वाध्यायार्थं समारम्भो ममायं पाकशासन।  
@@ -477,6 +581,11 @@ _यवक्रीतने कहा—_ देववृन्दपूजि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O lord, a knowledge of the Vedas as learnt through teachers, is acquired in a long time. Therefore, (with the view of attaining in short time a proficiency in the Vedas), I have put forth these high endeavours.' Indra said, 'O Brahmana sage, the way that thou hast adopted is not the proper way.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालेन महता वेदाः शक्या गुरुमुखाद् विभो।  
@@ -501,6 +610,11 @@ _यवक्रीतने कहा—_ देववृन्दपूजि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What for, O Brahamana, wilt thou destroy thyself? Go and learn from the lips of a preceptor.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +646,11 @@ _इन्द्र बोले—_ विप्रर्षे! तुम ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'O son of Bharata, having said this, Sakra went away, and Yavakri of immeasurable energy, once more directed his attention to asceticism.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा गतः शक्रो यवक्रीरपि भारत।  
@@ -551,6 +670,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! ऐ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, we have heard that carrying on severe austerities he again greatly agitated Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +781,11 @@ _यवक्रीतने कहा—_ देवराज! यदि इस 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the god Indra, slayer of Vala, again came unto that great sage, who was engaged in austere penances; and forbade him, saying, Thou art striving with the object that Vedic lore may be manifest unto thee as well as unto thy father; but thy exertions can never be successful, nor is this act of thine well-advised.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निश्चयं तमभिज्ञाय मुनेस्तस्य महात्मनः।  
@@ -678,6 +807,13 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yavakri said, 'O lord of the celestials, if thou wilt not do for me what I want, I shall, observing stricter vows, practise still severer penances. O lord of celestials! know that if thou do not fulfil all my desires, I shall then cut off my limbs and offer them as a sacrifice into a blazing fire.'
+
+"Lomasa said, 'Knowing the determination of that high-souled sage, the sagacious Indra reflected and hit upon some expedient to dissuade him. Then Indra assumed the guise of an ascetic Brahmana, hundreds of years old, and infirm, and suffering from consumption. And he fell to throwing up a dam with sands, at that spot of the Bhagirathi to which Yavakri used to descend for performing ablutions. Because Yavakri, chief of the Brahmanas, paid no heed to Indra's words, the latter began to fill the Ganga with sands. And without cessation, he threw handfuls of sand into the Bhagirathi, and began to construct the dam attracting the notice of the sage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +855,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when that bull among the sages, Yavakri, saw Indra thus earnestly engaged in constructing the dam, he broke into laughter, and said the following words, 'What art thou engaged in, O Brahmana, and what is thy object?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वालुकामुष्टिमनिशं भागीरथ्यां व्यसर्जयत् ।  
@@ -759,6 +900,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why dost thou, for nothing, make this mighty endeavour?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिदं वर्तते ब्रह्मन् किं च ते ह चिकीर्षितम्।  
@@ -783,6 +929,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indra said, 'I am trying, O my son, to dam the Ganga so that there may be a commodious passage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -833,6 +984,11 @@ _यवक्रीतने कहा—_ तपोधन! यहाँ अग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+People experience considerable difficulty in crossing and recrossing (the river) by boat.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -897,6 +1053,15 @@ _यवक्रीतने कहा—_ देवेश्वर पाकश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yavakri said, 'O thou of ascetic wealth, thou canst not dam up this mighty current. O Brahmana, desist from, what is impracticable, and take up something that is practicable.' Indra said, 'O sage, I have imposed on myself this heavy task, even as, for obtaining a knowledge of the Vedas, thou hast begun these penances, which can never be fruitful.' Yavakri said, 'If, O chief of the celestials, those efforts of mine be fruitless, even as those of thy own, then, O lord of heavenly hosts, be thou pleased to do for me what is practicable. Vouchsafe unto me boons whereby I may excel other men.'
+
+"Lomasa said 'Then Indra granted boons, as was prayed for by the mighty ascetic, Indra said, 'As thou desirest, the Vedas will be manifest unto thee, yea--even unto thy father. And all thy other desires will also be fulfilled. Return home, O Yavakri.'
+
+"Having thus obtained the object of his desire, Yavakri came unto his father and said, The Vedas, O father, will be manifest unto thee as well as unto myself and I have obtained boons whereby we shall excel all men.' Thereat Bharadwaja said, 'O my son, as thou hast obtained the objects of thy desire, thou wilt be proud.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै प्रादाद् वरानिन्द्र उक्तवान् यान् महातपाः।  
@@ -956,6 +1121,11 @@ _यवक्रीतने कहा—_ पिताजी! आपको औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when thou art puffed up with pride and hast also become uncharitable, destruction will soon overtake thee. O my son, there is a current anecdote narrated by the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्पस्ते भविता तात वराल्ँलब्ध्वा यथेप्सितान्।  
@@ -982,6 +1152,11 @@ _भरद्वाज बोले—_ तात! इस तरह मनोव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In ancient times, O son, there lived a sage named Valadhi, possessed of great energy. And in grief for the death of a child, he practised the severest penances to have a child that should be immortal. And he obtained a son even as he desired. But the gods, though very favourably disposed (towards him), did not yet make his son immortal like unto the gods. They said, 'On condition can a mortal being be made immortal. Thy son's life, however, shall depend on some instrumental cause.' Thereupon, Valadhi said, 'O chiefs of the celestials, these mountains have been existing eternally, and indestructible, let them be the instrumental cause of my son's life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1078,6 +1253,11 @@ _बालधि बोले—_ देववरो! जैसे ये पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afterwards a son was born to the sage, named Medhavi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पुत्रस्तदा जज्ञे मेधावी क्रोधनस्तदा।  
@@ -1118,6 +1298,11 @@ _भरद्वाज कहते हैं—_ यवक्रीत! तद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he was of a very irritable temper. And hearing of (the incident of his birth), he grew haughty, and began to insult the sages. And he ranged over the earth, doing mischief to the munis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यापचक्रे मेधावी तं शशाप स वीर्यवान्।  
@@ -1137,6 +1322,11 @@ _भरद्वाज कहते हैं—_ यवक्रीत! तद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And one day, meeting with the learned sage Dhannushaksha endued with energy. Medhavi maltreated him. Thereupon, the former cursed him, saying, 'Be thou reduced to ashes.' Medhavi, however, was not reduced to ashes. Then Dhannushaksha caused the mountain which was the instrumental cause of Medhavi's life, to be shattered by buffaloes. And the boy perished, with the destruction of the instrumental cause of his life. And embracing his dead son, Medhavi's father began to bewail his fate. Now hear from me, O my son, what was chanted by the sages conversant with the Vedas, when they found the sage mourning. A mortal on no condition whatever can overcome what hath been ordained by Fate, Lo! Dhannushaksha succeeded in shattering even the mountain by buffaloes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1183,6 +1373,11 @@ _भरद्वाज कहते हैं—_ यवक्रीत! तद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus young ascetics, puffed up with pride for having obtained boons, perish in a short time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लालप्यमानं तं दृष्ट्वा मुनयः परमार्तवत्।  
@@ -1228,6 +1423,11 @@ _भरद्वाज कहते हैं—_ यवक्रीत! तद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Be thou not one of them. This Raivya, O my son, is possessed of great energy, and his two sons are like him. Therefore, be thou vigilant--so as never to approach him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं लब्ध्वा वरान् बाला दर्पपूर्णास्तपस्विनः।  
@@ -1247,6 +1447,11 @@ _भरद्वाज कहते हैं—_ यवक्रीत! तद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O my son, Raivya is a great ascetic of an irritable temper.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1299,6 +1504,11 @@ _भरद्वाज कहते हैं—_ यवक्रीत! तद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When angry, he can do thee harm.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं करिष्ये मा तापं तात कार्षीः कथंचन।  
@@ -1323,6 +1533,11 @@ _यवक्रीत बोले—_ पिताजी! मैं ऐसा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yavakri said, 'I shall do as thou biddest me. Of father, do thou not by any means entertain anxiety for that. Raivya deserveth my regard even as thou, my father.' Having replied unto his father in these sweet words, Yavakri, fearing nothing and nobody, began to delight in wantonly offending other munis."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

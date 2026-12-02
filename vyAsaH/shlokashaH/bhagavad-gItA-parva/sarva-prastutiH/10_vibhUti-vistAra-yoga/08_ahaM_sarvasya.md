@@ -42,6 +42,11 @@ title = "08 अहं सर्वस्य"
 
 10.8 I am the 'origin', namely, the cause of originating everything in this universe consisting of wonderful sentient and non-sentient beings. From Me proceed everything. Thinking thus of My sovereignty, natural and unhindered, and knowing Me as endowed with a multitude of auspicious attributes like condescension, beauty, parental affection etc., the wise or the men of knowledge worship Me with devotion endowed as I am with all auspicious attributes. 'Bhava' is a particular disposition, here a loving disposition, of the mind. The meaning is that they worship Me with intense yearning of the heart. How;
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'I am the Origin of all; from Me operates everything. So do the wise comprehend Me, and with thoughts imbued with devotion, worship Me.'
+</details>
 </details>
 
 </div>
@@ -127,6 +132,7 @@ bhajante, adore; mam, Me. Besides,
 सन्तो मां भजन्ते।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 विदुषां सम्यग्दर्शनमेव दर्शयतीत्याह— कीदृशेनेति। अहमिति। अस्मच्छब्दोऽत्र लक्षणया चिन्मात्रपर इत्याह— परं ब्रह्मेति। वासुदेवशब्दो वसन्ति जगन्त्यस्मिन्निति व्युत्पत्त्या परमात्मपरः। वसति जगतीति व्युत्पत्त्या प्रत्यगात्मपरश्च। तथा च प्रत्यगभिन्नः परमात्मा वासुदेव इति वासुदेवाख्यः। प्रभव उपादानम् , उत्पत्तिहेतुरिति यावत्। मत्त एवेति। वासुदेवाख्यात् परब्रह्मण एवेत्यर्थः। जगतः स्थितिनाशादयोऽपि मत्त एव भवन्तीत्यर्थः। माम् आत्मानम्। 
@@ -138,6 +144,25 @@ bhajante, adore; mam, Me. Besides,
 यत्तु रामानुजः— ‘ईश्वरः श्रीकृष्णो जगत्सृष्ट्यादिहेतु’रिति ज्ञात्वा श्रीकृष्णाख्यं ब्रह्म बुधा भक्तियुक्ता भजन्ते इति। तन्मन्दम् ; श्रीकृष्णावतारात् पूर्वोत्तरकालस्थानां कृष्णावतारेऽपि दूरस्थानां श्रीकृष्णभजनासम्भवात् , सन्निहितानामपि विदुषां श्रीकृष्णदेहे ईश्वरबुद्ध्ययोगात् , आत्मनश्च सर्वव्यापित्वादिति॥८॥
 
 [[४९८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I am the source of all; from Me everything evolves; thus thinking the wise worship Me, endowed with contemplation.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अहमिति । अहं निर्विशेषः परमात्मैव मायाशवलितः सन् सर्वस्य प्रपञ्चस्य प्रभवः प्रभवत्यस्मादिति प्रभव उपादानं कार्यं सर्वं कारणमात्रमेवेति न्यायेन सर्वं परमात्मस्वरूपमेवेति च मत्तः परमात्मनः सकाशादेव बुद्धिर्ज्ञानमित्युक्तरीत्या मोक्षसाधनं मोक्षश्च बन्धसाधनं संसारश्च सर्गश्चाभ्युदयः सर्वं प्रवर्तते । प्राणिनां प्रवृत्तिर्निवृत्तिश्च सिध्यत्यतः सर्वकारणं ममेश्वर एवेति मत्वा श्रुतियुक्तिगुरूपूक्तिभिर्निश्चित्य बुधाः परोक्षज्ञानिनो मुमुक्षवः भावसमन्विताः भावः सर्वं ब्रह्मैवेत्येवंलक्षणस्तेन समन्विताः सर्वत्र मद्भावनायुक्ताः सन्तः सर्वदा मां सर्वात्मकं परमात्मानं भजन्ते शृण्वते मन्वते ध्यायन्त्येवमुपासत इत्यर्थः ।  
+तदुपास्तिप्रकारमेवाह—  
+प्रतीयमानस्यास्य सर्वस्य जगतोऽहमेव परं ब्रह्म प्रभवः उपादानं मय्येव सर्वं प्रतीतमित्यर्थः । मत्तो मत्सन्निधानादेव सर्वं जगत्प्रवर्तत इत्यर्थः । इत्येवं जगत्प्रतीतेस्तत्प्रवृत्तेश्च स्वमेव परं ब्रह्म कारणं मत्वा बुधा ब्रह्मविदो भावसमन्विता भावो ब्रह्मण्येवात्मभावस्तेन समन्विताः समेताः सन्तो मां परं ब्रह्म भजन्ते ब्रह्मैवाहमहमेव ब्रह्मेत्यनुसंदधत इत्यर्थः ।  
+तद्भजनप्रकारमेवाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अहमिति । प्रकर्षेण भवत्यस्मादिति प्रभवः । सर्वस्य जगतः परमकारणमहमेव । सर्वकारणता तवास्तु तत्प्रवृत्तिहेतुता कस्य ? कुतः सर्वं प्रवर्तत इत्यत आह—मत्त इति । मत्तः सर्वान्तर्यामिरूपात्सर्वज्ञेश्वरादेव बुद्धिर्ज्ञानमसंमोह इत्यादि सर्वं प्रवर्तते । एवं जानतः फलमाह—भजन्त इति । इत्येवंप्रकारेणावगतपरमार्थतत्त्वा बुधाः सर्वत्र मद्भावसमन्विताः सर्वप्रकृतित्वसर्वेश्वरत्वसर्वज्ञत्वसर्वात्मत्वादिविशेषणविशिष्टं मां प्रत्यगभेदेन मत्वा भजन्ते । मन्निष्ठा भवन्तीत्यर्थः ।  
+त्वन्निष्ठायामुपायः क इत्यपेक्षायां प्रत्यगभिन्नब्रह्मणो ऽन्यत्र चित्तप्रचारविकलत्वं मद्भजनपरमसाधनमित्यादिशति—
 </details>
 </details>
 
@@ -157,6 +182,11 @@ bhajante, adore; mam, Me. Besides,
 तत्किमर्थं पुनरुच्यते इत्यतस्तात्पर्यान्तरमाह -- **सन्ति** **चे**ति।
 उक्तफले विश्वासजननार्थमिति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I am the source of everything; from Me everything derives its activity (from Me everything proceeds); having understood this the wise full of devotion worship Me.
+</details>
 </details>
 
 </div>
@@ -166,12 +196,36 @@ bhajante, adore; mam, Me. Besides,
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.6 -- 10.11॥ महर्षय इत्यादि भास्वता इत्यन्तम्। परस्परबोधनया अन्योन्यबोधस्फारसंक्रमणात् सर्व एव हि प्रमातारः एक ईश्वर इति विततव्याप्त्या +++(S;;N वितत्य व्याप्त्या)+++ सुखेनैव सर्वशक्तिकसर्वगतस्वात्मरूपताधिगमेन +++(S -- ताधिशयनेन अधिगमेन)+++ माहेश्वर्यमेषामिति भावः +++(After इति भावः ;N add तेषां सततयुक्तानाम् इत्यतः प्रभृति अध्यायान्ता टीका उट्टङ्किता युगपद्धि वेद्या। तेषामेव अनु च अर्जुनप्रश्नपद्यानि षट् उल्लिखति। श्रीभगवान् अथवा बहुना इति पर्यन्तानि पद्यानि 23,वक्ति॥ These sentences are obviously of some copyist. It is to be noted however that the Mss. generally contain seven (not six)+++ verses of Arjuna and then 24 +++(not 23)+++ verses of the hagavan) ।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.8 See Comment under 10.11
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अयं सर्वस्य प्रभव इतः सर्वं प्रवर्तते ।  
+इति मत्वा भजन्ते मां बुधा भावसमन्विताः ॥ ८ ॥
+
+बुधा मां भजन्ते मदीच्छयैव दैवप्रकृत्याश्रयसर्गंभावत्वात्
+
+प्. २२५) मदनुग्रहपात्रभूततया समाविर्भूतबोधाः सन्तो  
+मुख्यविपश्चितो मां यथोक्तरूपमुपासते, नतु अन्ये  
+आसुरसर्गभावाः, ततो मत्समाधिना युज्यन्ते । ते च किं कृत्वा  
+समुपासते । इति मत्वा एवं मत्स्वरूपं निश्चित्य । कथम् । अयं  
+परमेश्वरः परमात्मा सर्वस्य भावजातस्य प्रभवः  
+उत्पत्तिकारणं यस्मात् बहुशः  
+प्रतिपादितोपपत्तिवशादेतद्व्यतिरिक्तकारणान्तराभावात् इतः  
+एतस्मादेव हेतोः सर्वम् इदं प्रवर्तते प्रसरतीति । इदमत्र तात्पर्यम्  
+द्विविधं ज्ञानं  
+निर्विकल्पपरमार्थप्रतिपादकशास्त्रोपदेशदृढप्रतिपत्तिजनकमेकम्,  
+तद्वशात् च क्रमेण तत्त्वसाक्षात्कारप्रभवमपरम् । तद्वन्तो बुधा  
+अपि द्विविधाः । ततो यथोक्तमद्विभूतियोगज्ञा मत्समाधिना युज्यन्ते इति  
+नात्र संशयः इत्युक्तम् ॥ ८ ॥
+
+ये तु मां भजन्ते, तेषामेवंविधं चेष्टितमित्याह -
 </details>
 </details>
 
@@ -269,6 +323,16 @@ and enjoy the eternal bliss of the immortal; inner Self; their own nondual Atman
 They are steadfast in Yoga. They are endowed with unshakable Yoga. They are enthroned in Yoga. They worship the Supreme in contemplation and enjoy the indescribable bliss of Nirvikalpa Samadhi.Para Brahman; known as Vaasudeva; is the source of the whole world. From Him alone evolves the whole world with all its changes; viz.; existence (Sthiti);
 destruction (Nasa); action (Kriya); fruit (Phala) and enjoyment (Bhoga).
 Understanding thus; the wise adore the Supreme Being and engage themselves in profound meditation on the Absolute. (Cf.IX.10)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am the source of all, everything is produced out of Me, knowing thus the wise worship Me with devotion.
+</details>
+
+<details><summary>Telang</summary>
+
+The wise, full of love, worship me, believing that I am the origin of all, and that all moves on through me.
 </details>
 </details>
 

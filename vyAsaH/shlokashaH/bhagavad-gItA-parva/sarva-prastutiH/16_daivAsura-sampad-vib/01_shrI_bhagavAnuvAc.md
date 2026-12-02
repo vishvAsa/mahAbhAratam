@@ -67,6 +67,11 @@ title = "01 श्री भगवानुवाच"
 'study of the Vedas' is devotion to the Vedic study with the conviction that all the teachings of the Vedas deal with the Lord, with His glorious nature and with the mode of worshipping Him. 'Austerity' is the practice of penances like Krchra, Candrayana, vow on the twelfth day of the lunar fortnight, etc., which foster capability for performing acts pleasing to the Lord. 'Uprightness' consists of the oneness of thought,
 word and deed in one's dealings with others.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Fearlessness, purity of heart, settlement in Jñāna-yoga, charity, self-restraint and sacrifices, sacred study, penance, uprightness;
+</details>
 </details>
 
 </div>
@@ -260,6 +265,7 @@ Further,
 -- आर्जवं अवक्रत्वं श्रद्दधानेषु श्रोतृषु स्वज्ञातार्थासंगोपनम्।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 प्रकृतयः स्वभावाः। नवम इति। ‘मोघाशा मोघकर्माणो मोघज्ञाना विचेतसः। राक्षसीमासुरीं चैव प्रकृतिं मोहिनीं श्रिताः॥
@@ -267,6 +273,22 @@ Further,
 महात्मानस्तु मां पार्थ दैवीं प्रकृतिमाश्रिताः। भजन्त्यनन्यमनसो ज्ञात्वा भूतादिमव्ययम्॥’ इति तत्रोक्तत्वादिति भावः। सङ्क्षेपेणो- क्तार्थस्य विस्तरेण कथनमिह सङ्गतिरिति बोध्यम्। किमर्थं तत्प्रदर्शनम्? अत आह— तत्रेति। प्रकृतित्रयमध्य इत्यर्थः। संसारेति। ‘दैवी सम्पद् विमोक्षाय निबन्धायासुरी मते’ति वक्ष्यमाणत्वादिहैवेति भावः। आदानायेति। धर्मवत् स्वीकारायेत्यर्थः। इतरयोः राक्षस्याः आसुर्याश्चेत्यर्थः। परिवर्जनायेति। अधर्मवदिति भावः। दैवी विज्ञाता ग्रहणयोग्या, आसुरी राक्षसी च विज्ञाता परित्याग- योग्येति तद्विज्ञानमावश्यकमिति तद्विज्ञानार्थमाह भगवानिममध्यायं षोडशमिति भावः। अभयमिति। ‘द्वितीयाद्वै भयं भवती’ति श्रुतेरद्वितीयब्रह्मज्ञानसाध्यमिदमभयं भयाभावः। देहादिकं सर्वमनित्यमिति निश्चयाद् व्याध्यादिभ्यो भयाभावोऽभयमिति वा। न तु नास्तिकवद् नरकादेर्भयाभावः इहाभयमित्युक्तमिति भ्रमितव्यम् , तस्यासुरसम्पद्विषयत्वात्। शुद्धसत्त्वभावेनेति। निष्कापट्येनेत्यर्थः। अन्तरेकमर्थं निधाय बहिरन्यार्थस्य कथनं कपटस्वभावः, तद्विपरीतोऽयं शुद्धसत्त्वस्वभावः। यदन्तर्बहिश्चैकरूप्येण वर्तनम्। स्वात्मसंवेद्यतापादनं स्वानुभवापादनम्। एषेति। अभयादित्रिकमित्यर्थः। का दैवीत्यत आह— सात्त्विकीति। सात्त्विकीं लक्षयति— यत्रेति। यत्र च ब्रह्मचर्याग्निहोत्रादौ, येषां ब्रह्मचारिगृहस्थादीनाम्। यत्र च इज्याध्ययनयुद्धादौ, येषां ब्राह्मणक्षत्रियादीनामिति वा। या प्रकृतिः स्वभावः, प्रवृत्तिरिति यावत्। सम्भवति सा सात्त्विकीत्युच्यते। स्वस्ववर्णाश्रमविहितानुष्ठानं सात्त्विकी प्रकृतिरित्यर्थः। शक्तिमनतिक्रम्य यथाशक्ति स्वशक्त्यनुगुणमित्यर्थः। अन्नादीनाम् अन्नधान्यधनादीनां संविभागः अर्थ्यादिभ्यो यथार्हं विभजनम्। उपरमो निर्व्यापारता। वक्ष्यतीति। शान्तिरित्यनेनेति भावः। अदृष्टार्थमिति। आमुष्मिकफलकमित्यर्थः। इदं विशेषणं स्वाध्याये तपसि चान्वेति। शारीरादीति। ‘देवद्विजगुरुप्राज्ञपूजनं शौचमार्जवम्। ब्रह्मचर्यमहिंसा च शारीरं तप उच्यते॥ अनुद्वेगकरं वाक् यं सत्यं प्रियहितं च यत्। स्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते॥ मनःप्रसादः सौम्यत्वं मौनमात्मविनिग्रहः। भावसंशुद्धिरित्येतत् तपो मानसमुच्यते॥’ इत्यनन्तराध्याये वक्ष्यति। ऋजुत्वमवक्रत्वम् , समस्वभाव इति यावत्॥१॥  
 
 [[८०७]] [[८०८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Fearlessnessfootnote{Devout observance of scriptural precepts without doubting.—A.}, purity of heart, steadfastness in knowledge and Yoga; alms-giving, self-restraint and worship, study of one's own (scriptures), austerity, uprightness;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अभयमिति । अभयं भयाभावः आध्यात्मिकाद्युपद्रवेषु प्राप्तेष्वपि मनसि भयरहित्यं परेषां भयानूत्पादनं वा सर्वशास्त्रज्ञतया निर्विचिकित्सं सर्वकर्मानुष्ठातृत्वं वा अभयशब्दार्थः । सत्वसंशुद्धिः सत्वस्यान्तःकरणस्य संशुद्धिः शुद्धता रागद्वेषलोभमोहासूयामत्सरा हंकारादिदोषानाश्रयत्वं । ज्ञानयोगव्यवस्थितिः ज्ञानयोगः श्रवणमननादिस्तत्रैव मनसो विशिष्यावस्थितिर्व्यवस्थितिः सदा तदेकप्रावण्यम् । दानमार्थिभ्यः श्रद्धया यथाशक्त्या अन्नाद्यर्थसमर्पणं । दमो दुर्वेत्तेर्वाह्यकरणानामुपरमश्चेतसो दण्डनं वा दमः । चकारः समुच्चयार्थः । यज्ञः श्रौतोऽग्निहोत्रदर्शपौर्णमाससोमयागादिः । चकारात् स्मार्तः स्थालीपाकादिश्च गृह्यते । स्वाध्यायः ब्रह्मयज्ञदेवयज्ञादीनामप्युपलक्षणम् । तपः देवद्विजगुरुप्राज्ञपूजनादि शारीरं वाचिकं मानसिकं च वक्ष्यमाणं त्रिविधमपि । आर्जवं मनोवाक्कायकर्मसु सर्वत्र सदैकरूपता ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अभयमिति । भयहेतुद्वैताभावात् अभयं भयादर्शनम् । सत्त्वस्यान्तःकरणस्य संशुद्धिः व्यवहारकाले ऽपि परवञ्चनानृतादिवर्जनपूर्वकं शुद्धसत्त्वभावेन स्थितिः । श्रुत्याचार्यमुखतः प्रत्यगभेदेन ब्रह्मवेदनं ज्ञानम्; तज्ज्ञानं लब्ध्वेन्द्रियद्वयेनेन्द्रियद्वयार्थाग्रहणेन यद् ब्रह्मात्मैक्यध्यानं तदेव योगः ; तयोर्ज्ञानयोगयोः व्यवस्थितिः तन्निष्ठाप्रधानैषा दैवी संपत् । यथोक्ताधिकारिणि ब्रह्मविद्योपदेशो दानम् । बाह्यकरणनिग्रहो दमश्च । चशब्दादन्तःकरणनिग्रहश्च गृह्यते । अग्निष्टोमादिर्यज्ञश्च । चशब्दात् स्मार्तो देवयज्ञादिः गृह्यते । ऋगाद्यध्ययनं स्वाध्यायः । आत्मानात्मयाथाऽऽत्म्यालोचनं तपः । सर्वदा ऋजुत्वमार्जवम् ।  
+अहिंसाऽऽदिरपि दैवी संपदित्याह—
 </details>
 </details>
 
@@ -295,6 +317,11 @@ Further,
 वक्ष्यमाणान्तर्गतं यदत्र पृथगुच्यते तद्व्यतिरिक्तमेव; तच्च
 प्रधानस्यैवोपलक्षणत्वोपपत्तेर्नोपवासादीति भावेन सप्रमाणकमाह -- **तप**
 इति।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: Absence of fear, serenity of mind, steadfast pursuit of knowledge, charity, restraint of the senses, sacrificing, the study of Vedas, austerity, uprightness;
 </details>
 </details>
 
@@ -432,6 +459,11 @@ verses 1 to 3; which belong to the aspirant who practises a particular form of Y
 viz.; Sattvic; Rajasic and Tamasic (see chapter XVII; 20 to 22). It opens the gates of heaven. It will bring nearer the means of liberation.
 Just as the tree gives fruit and shade without distinction; so also give to him who needs; without distinction; with a cheerful heart.Dama Selfrestraint; selfcontrol; control of the external senses. The control of the inner senses or the mind is described in the next verse.The practice of selfcontrol annihilates the union between the senses and the sensual objects. It separates the senses from their respective objects.
 The aspirant will not allow the wind of the sensual objects to blow through the gateway of his senses. He keeps the senses under the strictest restraint. He lights the fire of dispassion at all the ten gates of the body. He takes rigid vows. He observes Mauna (the vow of silence) and celibacy. He is moderate in his diet. He keeps the golden medium in everything. He checks the outgoing tendencies of the mind and the senses. He induces the mind and the senses to turn backwards towards their source. Just as an enemy is cut down by means of a weapon; so also every tendency towards sensual objects is cut down by the practice of selfcontrol. All internal promptings; cravings and Vasanas should be burnt in the fire of renunciation; at the ten gates of the senses. As householders cannot practise perfect control of the senses; even moderation or regulated and disciplined life will constitute selfrestraint for them. The practice of selfcontrol includes forgiveness; harmlessness; truth; steadiness and,patience.Yajna Sacrifice. The fireworship (Agnihotra) and the like enjoined in the Vedas and also the sacrifice to the gods (DevaYajna) or worship of the gods; PitriYajna; BhutaYajna; ManushyaYajna and BrahmaYajna enjoined in the scriptures (Smritis).Svadhyaya Study of the Vedas in order to attain the unseen fruits.Tapas Austerity; moritification of the body and other forms of penance. True Tapas is meditation on the Self. It is fixing the mind on Brahman or the Self. It is to separate oneself from the physical body and the other four sheaths and to identify oneself with the Absolute. It is to turn the mind towards the soul. The three kinds of Tapas mentioned in chapter XVII; verses 14 to 16 come under this category.Arjavam Straightforwardness. This is conducive to the attainment of knowledge. The aspirant should always be candid; upright or straightforward. Straightforwardness should be his constant attitutde. A just and truthful man alone can be straightforward. He is respected by the people. He is liked by all. He attains success in all his endeavours. He never hides facts or truth.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Fearlessness, purity of heart, steadfastness in the Yoga of knowledge, charity, self-control, sacrifice, study of the Vedas, austerity, uprightness,
 </details>
 </details>
 

@@ -31,6 +31,11 @@ title_full = "274 श्रीराम आदिका जन्म तथा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'O bull of the Bharata race, even Rama suffered unparalleled misery, for the evil-minded Ravana, king of the Rakshasas, having recourse to deceit and overpowering the vulture Jatayu, forcibly carried away his wife Sita from his asylum in the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तमप्रतिमं दुःखं रामेण भरतर्षभ।  
@@ -60,6 +65,11 @@ _मार्कण्डेयजीने कहा—_ भरतश्रे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, Rama, with the help of Sugriva, brought her back, constructing a bridge across the sea, and consuming Lanka with his keen-edged arrows.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्याजहार तां रामः सुग्रीवबलमाश्रितः।  
@@ -85,6 +95,11 @@ _मार्कण्डेयजीने कहा—_ भरतश्रे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'In what race was Rama born and what was the measure of his might and prowess?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्मिन् रामः कुले जातः किंवीर्यः किम्पराक्रमः।  
@@ -104,6 +119,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whose son also was Ravana and for what was it that he had any misunderstanding with Rama? It behoveth thee, O illustrious one, to tell me all this in detail; for I long to hear the story of Rama of great achievements!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +150,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'Listen, O prince of Bharata's race, to this old history exactly as it happened! I will tell thee all about the distress suffered by Rama together with his wife. There was a great king named Aja sprung from me race of Ikshwaku. He had a son named Dasaratha who was devoted to the study of the Vedas and was ever pure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजो नामाभवद् राजा महानिक्ष्वाकुवंशजः।  
@@ -149,6 +174,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Dasaratha had four sons conversant with morality and profit known by the names, respectively, of Rama, Lakshmana, Satrughna, and the mighty Bharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +200,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Rama had for his mother Kausalya, and Bharata had for his mother Kaikeyi, while those scourge of their enemies Lakshmana and Satrughna were the sons of Sumitra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामस्य माता कौसल्या कैकेयी भरतस्य तु।  
@@ -189,6 +224,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Janaka was the king of Videha, and Sita was his daughter. And Tashtri himself created her, desiring to make her the beloved wife of Rama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +254,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have now told thee the history of both Rama's and Sita's birth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +289,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सम्पूर्ण जगत्‌के स्वामी, सबकी सृष्टि करनेवाले, प्रजापालक, महातपस्वी और स्वयम्भू साक्षात् भगवान् ब्रह्माजी ही रावणके पितामह थे॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पितामहो रावणस्य इत्यत्र रावणपितुर्विश्रवसः पुलस्त्यस्य देहार्धरूपत्वात् ब्रह्मा रावणंस्य पितामहः ।
 </details>
 </details>
 
@@ -281,6 +331,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And now, O king, I will relate unto thee birth of Ravana. That Lord of all creatures and the Creator of the Universe viz., the Self-create Prajapati himself--that god possessed of great ascetic merit--is the grandfather of Ravana. And Pulastya hath a mighty son called Vaisravana begotten of a cow. But his son, leaving his father, went to his grandfather. And, O king, angered at this, his father then created a second self of himself. And with half of his own self that regenerate one became born of Visrava for wrecking a vengeance on Vaisravana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +384,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the Grandsire, pleased with Vaisravana, gave him immortality, and sovereignty of all the wealth of the Universe, the guardianship of one of the cardinal points, the friendship of Isana, and a son named Nalakuvera.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईशानेन तथा सख्यं पुत्रं च नलकूबरम्।  
@@ -348,6 +408,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he also gave him for his capital Lanka, which was guarded by hosts of Rakshasas, and also a chariot called Pushpaka capable of going everywhere according to the will of the rider. And the kingship of the Yakshas and the sovereignty over sovereigns were also his.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

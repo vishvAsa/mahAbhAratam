@@ -31,6 +31,11 @@ title_full = "290 राम और रावणका युद्ध तथा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, The Ten-necked (Ravana), excited to fury at the death of his beloved son, ascended his car decked with gold and gems. And surrounded by terrible Rakshasas with various kinds of weapons in their hands, Ravana rushed towards Rama, fighting with numerous monkey-chief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्रुद्धो दशग्रीवः प्रिये पुत्रे निपातिते।  
@@ -58,6 +63,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding him rushing in wrath towards the monkey army, Mainda and Nila and Nala and Angada, and Hanuman and Jamvuman, surrounded him with all their troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमाद्रवन्तं संक्रुद्धं मैन्दनीलनलाङ्गदाः ।  
@@ -77,6 +87,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those foremost of monkeys and bears began to exterminate with trunks of trees, the soldiers of the Ten-necked (Ravana), in his every sight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding the enemy slaughtering his troops, the Rakshasa king, Ravana, possessed of great powers of illusion, began to put them forth. And forth from his body began to spring hundreds and thousands of Rakshasas armed with arrows and lances and double-edged swords in hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स सैन्यमालोक्य वध्यमानमरातिभिः।  
@@ -118,6 +138,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rama, however, with a celestial weapon slew all those Rakshasas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य देहविनिष्क्रान्ताः शतशोऽथ सहस्रशः।  
@@ -137,6 +162,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king of the Rakshasas then once more put forth his prowess of illusion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +193,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Ten-faced, producing from his body numerous warriors resembling, O Bharata, both Rama and Lakshmana, rushed towards the two brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +250,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then those Rakshasas, hostile to Rama and Lakshmana and armed with bows and arrows, rushed towards Rama, and beholding that power of illusion put forth by the king of Rakshasas, that descendant of Ikshwaku's race, the son of Sumitra, addressed Rama in these heroic words, 'Slay those Rakshasas, those wretches with forms like thy own!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्वा राक्षसेन्द्रस्य मायामिक्ष्वाकुनन्दनः।  
@@ -235,6 +275,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Rama, thereupon slew those and other Rakshasas of forms resembling his own.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जहीमान् राक्षसान् पापानात्मनः प्रतिरूपकान्।  
@@ -254,6 +299,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that time Matali, the charioteer of Indra, approached Rama on the field of battle, with a car effulgent as the Sun and unto which were yoked horses of a tawny hue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +332,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Matali said, 'O son of Kakutstha's race, this excellent and victorious car, unto which have been yoked this pair of tawny horses, belonging to the Lord of celestials! It is on this excellent car, O tiger among men, that Indra hath slain in battle hundreds of Daityas and Danavas! Therefore, O tiger among men, do thou, riding on the car driven by me, quickly slay Ravana in battle! Do not delay in achieving this!' Thus addressed by him, the descendant of Raghu's race, however, doubted the truthful words of Matali, thinking this is another illusion produced by the Rakshasas--Vibhishana then addressed him saying, 'This, O tiger among men, is no illusion of the wicked Ravana! Ascend thou this chariot quickly, for this, O thou of great effulgence, belongeth to Indra!' The descendant of Kakutstha then cheerfully said unto Vibhishana, 'So be it', and riding on that car, rushed wrathfully upon Ravana.
+
+And when Ravana, too, rushed against his antagonist, a loud wail of woe was set up by the creatures of the Earth, while the celestials in heaven sent forth a leonine roar accompanied by beating of large drums.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +372,11 @@ _मातलि बोला—_ पुरुषसिंह श्रीरा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The encounter then that took place between the Ten-necked Rakshasa and that prince of Raghu's race, was fierce in the extreme.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +436,11 @@ _मातलि बोला—_ पुरुषसिंह श्रीरा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, that combat between them hath no parallel elsewhere.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हाहाकृतानि भूतानि रावणे समभिद्रुते ॥ १८ ॥  
@@ -405,6 +472,11 @@ _मातलि बोला—_ पुरुषसिंह श्रीरा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Rakshasa hurled at Rama a terrible javelin looking like Indra's thunderbolt and resembling a Brahmana's curse on the point of utterance. Rama, however, quickly cut into fragments that javelin by means of his sharp arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलब्धोपममन्यत्र तयोरेव तथाभवत् ।  
@@ -426,6 +498,11 @@ _मातलि बोला—_ पुरुषसिंह श्रीरा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding that most difficult feat, Ravana was struck with fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +531,11 @@ _मातलि बोला—_ पुरुषसिंह श्रीरा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But soon his wrath was excited and the Ten-necked hero began to shower on Rama whetted arrows by thousands and tens of thousands and countless weapons of various kinds, such as rockets and javelins and maces and battle-axes and darts of various kinds and Shataghnis and whetted shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रायुतशो रामे शस्त्राणि विविधानि च।  
@@ -480,6 +562,11 @@ _मातलि बोला—_ पुरुषसिंह श्रीरा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding that terrible form of illusion displayed by the Ten-necked Rakshasa, the monkeys fled in fear in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +602,13 @@ _मातलि बोला—_ पुरुषसिंह श्रीरा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the descendant of Kakutstha, taking out of his quiver an excellent arrow furnished with handsome wings and golden feathers and a bright and beautiful head, fixed it on the bow with Brahmastra mantra. And beholding that excellent arrow transformed by Rama, with proper mantras into a Brahma weapon, the celestials and the Gandharvas with Indra at their head, began to rejoice.
+
+And the gods and the Danavas and the Kinnaras were led by the display of that Brahma weapon to regard the life of their Rakshasa foe almost closed. Then Rama shot that terrible weapon of unrivalled energy, destined to compass Ravana's death, and resembling the curse of a Brahmana on the point of utterance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +671,11 @@ _मातलि बोला—_ पुरुषसिंह श्रीरा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as soon, O Bharata, as that arrow was shot by Rama from his bow drawn to a circle, the Rakshasa king with his chariot and charioteer and horses blazed up, surrounded on all sides by a terrific fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुक्तमात्रेण रामेण दूराकृष्टेन भारत ॥ २९ ॥  
@@ -606,6 +705,11 @@ _मातलि बोला—_ पुरुषसिंह श्रीरा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding Ravana slain by Rama of famous achievements, the celestials, with the Gandharvas and the Charanas, rejoiced exceedingly. And deprived of universal dominion by the energy of the Brahma weapon, the five elements forsook the illustrious Ravana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रहृष्टास्त्रिदशाः सहगन्धर्वचारणाः ।  
@@ -625,6 +729,11 @@ _मातलि बोला—_ पुरुषसिंह श्रीरा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And were consumed by the Brahma weapon, the physical ingredients of Ravana's body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -656,6 +765,11 @@ _मातलि बोला—_ पुरुषसिंह श्रीरा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His flesh and blood were all reduced to nothingness,--so that the ashes even could not be seen.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

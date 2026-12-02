@@ -39,6 +39,13 @@ title_full = "145 वारणावतमें पाण्डवोंका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Jatugriha Parva continued)
+
+"Vaisampayana said, 'Then all the citizens (of Varanavata) on hearing that the son of Pandu had come, were filled with joy at the tidings, speedily came out of Varanavata, in vehicles of various kinds numbering by thousands, taking with them every auspicious article as directed by the Sastras, for receiving those foremost of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वाः प्रकृतयो नगराद् वारणावतात्।  
@@ -77,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the people of Varanavata, approaching the sons of Kunti blessed them by uttering the Jaya and stood surrounding them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समासाद्य कौन्तेयान् वारणावतका जनाः।  
@@ -97,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That tiger among men, viz., the virtuous Yudhishthira thus surrounded by them looked resplendent like him having the thunderbolt in his hands (viz., Indra) in the midst of the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैर्वृतः पुरुषव्याघ्रो धर्मराजो युधिष्ठिरः।  
@@ -116,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those sinless ones, welcomed by the citizens and welcoming the citizens in return, then entered the populous town of Varanavata decked with every ornament.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +179,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Entering the town those heroes first went, O monarch, to the abodes of Brahmanas engaged in their proper duties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नगराधिकृतानां च गृहाणि रथिनां तदा।  
@@ -176,6 +203,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those foremost of men then went to the abodes of the officials of the town, and then of the Sutas and the Vaisyas and then to those of even the Sudras, O bull of Bharata's race, thus adored by the citizens, the Pandavas at last went with Purochana going before them, to the palace that had been built for them, Purochana then began to place before them food and drink and beds and carpets, all of the first and most agreeable order. The Pandavas attired in costly robes, continued to live there, adored by Purochana and the people having their homes in Varanavata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +275,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"After the Pandavas had thus lived for ten nights, Purochana spoke to them of the mansion (he had built) called 'The Blessed Home,' but in reality the cursed house.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशरात्रोषितानां तु तत्र तेषां पुरोचनः।  
@@ -268,6 +305,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those tigers among men, attired in costly dress, entered that mansion at the instance of Purochana like Guhyakas entering the palace (of Siva) on the Kailasa mount.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ते पुरुषव्याघ्रा विविशुः सपरिच्छदाः।  
@@ -288,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The foremost of all virtuous men, Yudhishthira, inspecting the house, said unto Bhima that it was really built of inflammable materials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्चागारमभिप्रेक्ष्य सर्वधर्मभृतां वरः ।  
@@ -307,6 +354,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Smelling the scent of fat mixed with clarified butter and preparations of lac, he said unto Bhima, 'O chastiser of foes, this house is truly built of inflammable materials! Indeed, it is apparent that such is the case! The enemy, it is evident, by the aid of trusted artists well-skilled in the construction of houses, have finely built this mansion, after procuring hemp, resin, heath, straw, and bamboos, all soaked in clarified butter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +395,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This wicked wretch, Purochana, acting under the instruction of Duryodhana, stayeth here with the object of burning me to death when he seeth me trustful. But, O son of Pritha, Vidura of great intelligence, knew of this danger, and, therefore, hath warned me of it beforehand. Knowing it all, that youngest uncle of ours, ever wishing our good from affection hath told us that this house, so full of danger, hath been constructed by the wretches under Duryodhana acting in secrecy.'
+
+"Hearing this, Bhima replied, 'If, sir, you know this house to be so inflammable, it would then be well for us to return thither where we had taken up our quarters first.' Yudhishthira replied, 'It seems to me that we should rather continue to live here in seeming unsuspiciousness but all the while with caution and our senses wide awake and seeking for some certain means of escape. If Purochana findeth from our countenances that we have fathomed designs, acting with haste he may suddenly burn us to death. Indeed, Purochana careth little for obloquy or sin. The wretch stayeth here acting under the instruction of Duryodhana. If we are burnt to death, will our grandfather Bhishma be angry? Why will he, by showing his wrath, make the Kauravas angry with him? Or, perhaps, our grandfather Bhishma and the other bull of Kuru's race, regarding indignation at such a sinful act to be virtuous, may become wrathful. If however, from fear of being burnt, we fly from here, Duryodhana, ambitious of sovereignty will certainly compass our death by means of spies. While we have no rank and power, Duryodhana hath both; while we have no friends and allies, Duryodhana hath both; while we are without wealth, Duryodhana hath at his command a full treasury. Will he not, therefore, certainly destroy us by adopting adequate means? Let us, therefore, by deceiving this wretch (Purochana) and that other wretch Duryodhana, pass our days, disguising ourselves at times.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शणसर्जरसंव्यक्तमानीय गृहकर्मणि ।  
@@ -367,6 +426,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 मुजः शरवल्कः ॥१५॥
 
 इममापदं भाविनीं दृष्टवान् तर्कतः तेन हेतुना अशिवं गृहमित्यस्मान् बोधितवान् इति सम्बन्धः ॥१७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वहितैराप्तैः इत्यत्र स्वस्य पुरोचनस्य हितैरित्यर्थः ।
+
+आपदं तेन मां पार्थ इत्यत्र तेन कपटकृतत्वकारणेन दुर्योधनेन कृतामापदं वा मां विदुरः तदा आगमनकाले बोधितवानिति योजना ।
+
+यदि तच्छक्यमस्माभिः श्रोतुं न च न दोषवत् इत्यत्र अस्माभिः श्रोतुं शक्यं नेति न । दोषवच्च नेति योजना ।
 </details>
 </details>
 
@@ -415,6 +483,11 @@ _भीमसेन बोले—_ भैया! यदि आप यह म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let us also lead a hunting life, wandering over the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह यत्तैर्निराकारैर्वस्तव्यमिति रोचये ।  
@@ -429,6 +502,11 @@ _युधिष्ठिर बोले—_ भाई! हमलोगों�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 योगरूपकेण गृहवासकर्तव्यतामाह । इहेति । निराकारैः अनाविष्कृतबाह्यचेष्ठैः इष्टां गतिं निरुपद्रवं मार्गम् । पक्षे इह देहे निराकारैराकारविशेषमनालम्ब्य स्थेयं यत्तैः शमादिपरैः अप्रमत्तैः स्मृतिमद्भिः ध्रुवां गतिं मोक्षम् ॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इह यत्तैर्निराकारैर्वस्तव्यमिति रोचते । तुष्टैरिव विचिन्वद्भिर्गतिमन्यां ध्रुवामित इत्यत्र यत्तैः सन्नद्धैः निराकारैः निर्गतकुपिताकारैः तुष्टैरिव सन्तुष्टैरिव विद्यमानैः इतः अन्यां ध्रुवां गतिं निस्सरणमार्गं विचिन्वद्भिः विचारयद्भिरस्माभिः इह इहैव वस्तव्यमिति रोचत इति योजना ।
 </details>
 </details>
 
@@ -491,6 +569,11 @@ _युधिष्ठिर बोले—_ भाई! हमलोगों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We shall then, if we have to escape our enemies, be familiar with all paths.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि चेह प्रदग्धेषु भीष्मोऽस्मासु पितामहः।  
@@ -522,6 +605,11 @@ _युधिष्ठिर बोले—_ भाई! हमलोगों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We shall also, this very day, cause a subterranean passage to be dug in our chamber in great secrecy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवापीह दग्धेषु भीष्मोऽस्माकं पितामहः।  
@@ -536,6 +624,11 @@ _युधिष्ठिर बोले—_ भाई! हमलोगों�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 दग्धेषु अस्मासु अग्निदेषु कोपो धर्म इत्येव कारणं कृत्वा भीष्मोन्ये च कुप्येरन् ॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उपपन्नं तु दग्धेषु कुलवंशानुकीर्तिताः । कुप्येरन् यदि धर्मज्ञास्तथाऽन्ये कुरुपुङ्गवा इत्यत्र कुले सत्कुले वंशे क्षत्रवंशे च अनुकीर्तिताः प्रसिद्धाः अन्ये कुरुपुङ्गवाश्च दग्धेषु वंशप्रवर्तकेष्वस्मासु दग्धेषु सत्सु यदि कुप्येरन् तर्हि उपपन्नं तु उपपन्नमेवेति योजना ।
 </details>
 </details>
 
@@ -642,6 +735,11 @@ _युधिष्ठिर बोले—_ भाई! हमलोगों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If we act in this way, concealing what we do from all, fire shall never be able to consume us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भौमं च बिलमद्यैव करवाम सुसंवृतम्।  
@@ -666,6 +764,11 @@ _युधिष्ठिर बोले—_ भाई! हमलोगों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We shall live here, actively doing everything for our safety but with such privacy that neither Purochana nor any of the citizens of Varanavata may know what we are after.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

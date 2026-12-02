@@ -35,6 +35,11 @@ title_full = "055 दुर्योधनका धृतराष्ट्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana said,--'He that is devoid of intellect but hath merely heard of many things, can scarcely understand the real import of the scriptures, like the spoon that hath no perception of the taste of the soup it toucheth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य नास्ति निजा प्रज्ञा केवलं तु बहुश्रुतः।  
@@ -59,6 +64,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou knowest everything, but yet confoundest me. Like a boat fastened to another, thou and I are tied to each other. Art thou unmindful of thy own interests? Or, dost thou entertain hostile feeling towards me?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +126,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These thy sons and allies are doomed to destruction, inasmuch as they have thee for their ruler, for thou describest as attainable in the future what is to be done at the present moment. He often trippeth whose guide acts under the instructions of others. How then can his followers expect to come across a right path?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परनेयोऽग्रणीर्यस्य स मार्गान् प्रति मुह्यति।  
@@ -140,6 +155,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, thou art of mature wisdom; thou hast the opportunity to listen to the words of old, and thy senses also are under thy control. It behoveth thee not to confound us who are ready to seek our own interests.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +188,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vrihaspati hath said that the usage of kings are different from those of common people. Therefore kings should always attend to their own interests with vigilance. The attainment of success is the sole criterion that should guide the conduct of a Kshatriya. Whether, therefore, the means is virtuous or sinful, what scruples can there be in the duties of one's own order?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकवृत्ताद् राजवृत्तमन्यदाह बृहस्पतिः ।  
@@ -194,6 +219,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that is desirous of snatching the blazing prosperity of his foe, should, O bull of the Bharata race, bring every direction under his subjection like the charioteer taming the steeds with his whip.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +264,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those used to handling weapons say that, a weapon is not simply an instrument that cuts but is a means, whether covert or overt, that can defeat a foe. Who is to be reckoned a foe and who a friend, doth not depend on one's figure or dimensions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +315,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that paineth another is, O king, to be regarded a foe by him that is pained. Discontent is the root of prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममत्वं हि न कर्तव्यमैश्वर्ये वा धनेऽपि वा।  
@@ -299,6 +339,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O king, I desire to be discontented. He that striveth after the acquisition of prosperity is, O king, a truly politic person. Nobody should be attached to wealth and affluence, for the wealth that hath been earned and hoarded may be plundered. The usages of kings are even such. It was during a period of peace that Sakra cut off the head of Namuchi after having given a pledge to the contrary, and it was because he approved of this eternal usage towards the enemy that he did so.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +380,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 
 ब्राह्मणं सन्न्यासिनम् ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्पो बिलशयानिव इत्यत्र बिले शेरत इति बिलशयाः मूषिकाः । कुलं राष्ट्रं विनाशिता इत्यत्र विनाशिता विनाशयिता । केवलं तेन चात्मानम् इत्यत्र तेन नाशेन सः नष्टः द्विजः राजा वा आत्मानं वंशं भृत्यं सबन्धुकं राष्ट्रं च नाशयतीति योग्यक्रियाध्याहारेण योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -344,6 +394,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like a snake that swalloweth up frogs and other creatures living in holes, the earth swalloweth up a king that is peaceful and a Brahmana that stirreth not out of home. O king, none can by nature be any person's foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +425,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is one's foe, and not anybody else, who hath common pursuits with one. He that from folly neglecteth a growing foe, hath his vitals cut off as by a disease that he cherished without treatment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रुपक्षं समृध्यन्तं यो मोहात् समुपेक्षते।  
@@ -390,6 +450,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A foe, however insignificant, if suffered to grow in prowess, swalloweth one like the white ants at the root of a tree eating off the tree itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पोऽपि ह्यरिरत्यर्थं वर्धमानः पराक्रमैः।  
@@ -409,6 +474,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, O Ajamida, let not the prosperity of the foe be acceptable to thee. This policy (of neglecting the foe) should always be borne on their heads by the wise even like a load. He that always wisheth for the increase of his wealth, ever groweth in the midst of his relatives even like the body naturally growing from the moment of birth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +532,13 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 
 जन्मवृद्धिमिव जन्मप्रभृति जीवद्देहादेर्या वृद्धिः स्वाभाविकी तामिव एधते वर्धते सद्यः अर्थानां वृद्धिर्येन सः सद्योवृद्धिः विक्रमः पराक्रमः ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जन्मवृद्धिमिवार्याणाम् इत्यत्र आर्याणां जन्मवृद्धिं जन्मना वृद्धिं सत्कुलप्रसूतत्वमिव ।
+
+अनावृत्तस्य इत्यत्र न विद्यते आवृत्तं आवर्तनं युधिष्ठिरश्रियः आकर्षणं यस्य स तथोक्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -471,6 +548,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Prowess conferreth speedy growth. Coveting as I do the prosperity of the Pandavas. I have not yet made it my own. At present I am a prey to doubts in respect of my ability. I am determined to resolve those doubts of mine. I will either obtain that prosperity of theirs, or lie down having perished in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +584,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king when the state of my mind is such, what do I care now for life, for the Pandavas are daily growing while our possessions know no increase?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

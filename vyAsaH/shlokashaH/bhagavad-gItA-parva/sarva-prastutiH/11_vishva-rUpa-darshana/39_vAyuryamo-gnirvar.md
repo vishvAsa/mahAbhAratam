@@ -46,6 +46,11 @@ title = "39 वायुर्यमोऽग्निर्वरुणः"
 
 11.39 You alone are the great-grandsire of all and also grandfather etc. The Prajapatis are the fathers of all creatures. Hiranyagarbha (Brahma), the father of the Prajapatis, is the grandsire of all creatures. You, being the father of even Hiranyagarbha, are great grandfather of all creatures. You alone are denoted by the several terms by which these beings are known. Such is the meaning. Beholding the Lord in a most marvellous form, Arjuna, bent with great awe, saluted Him from all sides with his eyes widely open from joy.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+38½. 'Vāyu, and Yama, Agni and Varuṇa, and the moon art Thou; the Grand-sire and the Great Grand-sire'.
+</details>
 </details>
 
 </div>
@@ -127,6 +132,7 @@ also,
 सूच्यते।
 </details>
 
+
 <details><summary>रामरायः - ३९</summary>
 
 वायुरिति। वाय्वादयः प्रजापत्यन्ता विभूतयः। प्रपितामह इति माहात्म्यकथनम्। तत्र पितामहस्तु विभूतिरेव। यदि तु ब्रह्मा यन्नाभिकमलात्प्रसूतः स पद्मनाभो विग्रहविशेष इह विवक्षित इत्युच्येत, तर्हि प्रपितामहः पद्मनाभोऽपि विभूतिरेव। ब्रह्मणि तस्यापि कल्पितत्वात्। 
@@ -134,6 +140,23 @@ also,
 ननु सङ्ख्यायाः क्रियाभ्यावृत्तिगणने कृत्वसुच्प्रत्ययस्य विहितत्वात् , सहस्रकृत्वः इत्यनेन बहुशो नमस्कारक्रियाभ्यावृत्तेरुक्त- त्वात् पुनश्च भूयोऽपीत्यादिर्व्यर्थ इत्याशङ्क्य समाधत्ते— बहुश इति। यद्यपितथाप्योः शेषः। यद्यपि बहुशो नमस्कारक्रियाभ्यावृत्तिगणनं कृत्वसुचा उच्यते, तथापि पुनश्च भूयोऽपीति श्रद्धाभक्त्यतिशयादात्मनोऽपरितोषं दर्शयति। यद्वा श्रद्धाभक्त्यतिशयाद् उच्यत इति शेषः। तेन चात्मनोऽपरितोषं दर्शयतीति। अपरितोषं नमस्कारक्रियायामसन्तुष्टिम्। तृप्त्यभावमिति यावत्। बहुवारं नमस्कुर्वतोऽप्यर्जुनस्य पुनःपुनस्तं नमस्कुर्यामित्येव बुद्धिरास, तृप्त्यभावाद् , यथा वा बहुवारं प्रेक्षमाणस्यापि कामिनीं कामुकस्य पुनः पुनस्तां पश्येयमित्येव बुद्धिः, तद्वदिति भावः॥३९॥
 
 [[५४३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thou art Vâyu, Yama, Agni, Varuna, the Moon, Prajâpati, and the Great Grand-Father. Hail! Hail to Thee! a thousand times, and again and again hail! hail to Thee!
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+वायुरिति । वायुः यमः अग्निः वरुणः शशाङ्कश्चन्द्रः प्रजापतिः सर्वलोकपितामहश्चतुर्मुखश्च प्रपितामहस्तत्पिता विष्णुरपि त्वमेवेत्यर्थः । एवं सर्वं त्वमेवेति भगवतः सार्वात्म्यं सार्धेन प्रतिपाद्याधुना श्रद्धाभक्तिवेगेन सर्वात्मानं परमेश्वरं नमस्करोति सार्धेन नमोनमस्तेस्त्वित्यादिना । स्पष्टोऽयमर्थः ।  
+भक्तिवेगोत्थसंतोषातिशयेन स्तुवन् पुनः सर्वतो नमस्करोति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+वायुरिति । वायुः सर्वप्राणिजीवनभूतत्वात्त्वमसि । यमः स्वावासिप्रतिबन्धिपापशोधकत्वात् त्वमेवासि । त्वमग्निः पुरुषार्थप्रापकत्वात् । त्वं वरुणो जगज्जीवनहेतुत्वात् । त्वं शशाङ्कः प्राणिसंतापहारित्वात् । त्वं प्रजापतिः काश्यपादिरूपेण जगत्स्रष्टृत्वात् । प्रपितामहो ऽपि त्वमेव पितामहश्चतुराननः, तस्यापि जनकत्वात् । एवं सर्वात्मकत्वेन भगवन्तमपरोक्षीकृत्य स्वानन्दपरवशः सन् नमस्करोति—नम इति । सहस्रकृत्वः ते तुभ्यं नमो नमो ऽस्तु । पुनश्च भूयो ऽपि नमो नमस्त इति श्रद्धाभक्त्यतिशयख्यापनार्थम् ।  
+प्रकारान्तरेण भगवद्भावमनुभूय स्वाभिमुखीकरणाय प्रह्वीभावं करोति—
 </details>
 </details>
 
@@ -165,6 +188,11 @@ also,
 सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति
 भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thou art Vayu and Yama, Agni, Varuna, Sasanka, Prajapati; and Thou art the grandsire. Bow to Thee a thousand times again and again; again and again I bow to Thee.
+</details>
 </details>
 
 </div>
@@ -180,6 +208,14 @@ also,
 <details><summary>शङ्करनारायणः</summary>
 
 11.39 See comment under 11.40.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+वायुर्यमोऽग्निर्वरुणः शशाङ्कः  
+प्रजापतिस्त्वं प्रपितामहश्च ।  
+अनादिमानप्रतिमप्रभावः  
+सर्वेश्वरः सर्वमहाविभूतिः ॥ ४० ॥
 </details>
 </details>
 
@@ -262,6 +298,16 @@ and again salutations, salutations unto Thee.
 नमःनमः salutations; ते to Thee; अस्तु be; सहस्रकृत्वः thousand times;
 पुनः again; च and; भूयः again; अपि also ; नमःनमः salutations; ते to Thee.Commentary Prajapati Marichi and others were the seven mindborn sons of Brahma. Kasyapa descended from Marichi and from Kasyapa came all other progeny. Therefore; Marichi; Kasyapa and others are known as Prajapatis or the gods or progeny. The word Prajapati here is interpreted by some as Kasyapa and other Prajapatis. But as the word has been used here in the singular number it is appropriate to take Brahma as Prajapati. Brahma is the grandfather (Pitamaha) of Kasyapa. Brahma or the Hiranyagarbha is the Karya Brahman (effect). Isvara is the Karana Brahman (the cause for Brahma). Therefore; Isvara is the greatgrandfather. He is the father of,even Brahma.Isvara has Maya as the limiting adjunct. Maya is His causal body. Isvara has no plane. Maya is in an undifferentiated state. She is in a state where the alities of Nature (Gunas) are in eilibrium. When the eilibrium is disturbed through the will of Isvara; the three Gunas; Brahma; Vishnu and Siva manifest.Thou art the moon alludes to and includes the sun also.Punah;
 Bhuyah Again. Salutations a thousand times and again salutations. This indicates that Arjuna had intense faith in and boundless devotion for Lord Krishna. He was not satisfied even if he prostrated himself a thousand times.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+You are the Wind-god, Death, Fire, the Sea-god, the moon, Prajāpati (Brahmā) and also the great-grandsire; salutations, a thousandfold salutation to You; salutations again and again to You, salutations.
+</details>
+
+<details><summary>Telang</summary>
+
+You are the wind, Yama, fire, Varuna, the moon, you Pragâpati, and the great grandsire. Obeisance be to thee a thousand times, and again and again obeisance to thee!
 </details>
 </details>
 

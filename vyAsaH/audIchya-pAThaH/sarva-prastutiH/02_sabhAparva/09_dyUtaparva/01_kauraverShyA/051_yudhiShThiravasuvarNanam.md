@@ -72,6 +72,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duryodhana said,--'Listen now, O Bharata, about all the most costly articles I saw, belonging unto the sons of Pandu, and brought one after another by the kings of the earth. Beholding that wealth of the foe, I lost my reason and scarcely knew myself. And, O Bharata, listen as I describe that wealth consisting of both manufactures and the produce of the land. The king of Kamboja gave innumerable skins of the best king, and blankets made of wool, of the soft fur of rodents and other burroughers, and of the hair of cats,--all inlaid with threads of gold. And he also gave three hundred horses of the Titteti and the Kalmasha species possessing noses like parrots.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाविदं मूढमात्मानं दृष्ट्वाहं तदरेर्धनम्।  
@@ -99,6 +104,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he also gave three hundred camels and an equal number of she-asses, all fattened with the olives and the Pilusha. And innumerable Brahmanas engaged in rearing cattle and occupied in low offices for the gratification of the illustrious king Yudhishthira the just waited at the gate with three hundred millions of tribute but they were denied admission into the palace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 और्णान्‌ बैलान् वार्षदंशान् जातरूपपरिष्कृतान्।  
@@ -125,6 +135,15 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 और्णान्मेषरोमजान् । बैलान्बिलवासिमूषकादिरोमजान् । वार्षदंशान् बिडालरोमजान् । जातरूपपरिष्कृतान्सुवर्णतन्तुभिर्वा तद्बिन्दुभिर्वा चित्रितान् । और्णाः प्रावाराः अन्यान्यजिनानीति वा विभागः ॥३॥
 
 तित्तिरिकल्माषान् तित्तिरिपक्षिवञ्चित्रान् उष्ट्राः वाम्यः गर्दभाश्वसङ्करजाः उभयेऽपि पील्वादिना पुष्टिं गताः ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+और्णांश्चैलान् वार्षदंशान् इत्यत्र ‘ऊर्णा मेषादिलोम्नि स्यात्’ इत्यभिधानात् और्णान् ऊऊर्णकृतचित्रकम्बलादीन्, वार्षदंशान् वृषभ-दंशनशीलत्वाद्वृषदंशा व्याघ्रादयस्तत्सम्बन्धिचर्मनर्मनखादीन् ।
+
+अश्वांस्तित्तिरिकल्माषान् इत्यत्र तित्तिरिपक्षिवत् कृष्णपाण्डुरान् त्रिदशान् त्रिः त्रिवारं दशवर्षाणि येषां ते तथोक्ताः, त्रिदशवयस्का-नित्यर्थः । पीलुशमीङ्गुदैः ‘पीलगुडफलसंसी’ इत्यभिधानात् द्राक्षाखर्जूरनारिकेलादयः पीलवः, शमी शमीवृक्षः, इङ्गुदोऽपि  
+पुष्पलताविशेषः तैः पुष्टान् अश्वादीन् चतुष्पदः । ‘पुष्टाः’ इति पाठे त्रिगर्तानां विशेषणम् ।  
+गोपानसेन गोपानाम् इत्यत्र गोपानसेन गोपानां आनसेन अनरसम्बन्धिना नानाभारेण सहिताः ।
 </details>
 </details>
 
@@ -167,6 +186,13 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 गोवासनाः बलीवर्दपोषकाः क्षेत्रादिवृत्तिमन्तो ब्राह्मणाः तथा दासनीयाः दास्ययोग्याः शूद्रादयः ब्राह्मणा एव वा तादृशा यथोक्तं मूर्खान् ब्राह्मणान्प्रकृत्य पुष्करप्रादुर्भावे 'यस्य नैवं श्रुतं राजन्न गृहीतं विशाम्पते । कामं तं धार्मिको राजा शूद्रकर्माणि कारयेत्' इति । अस्मिन्पक्षे त्रिखर्वं त्रीणि याजनाध्यापनप्रतिग्रहाः खर्वाणि न्युब्जानि धनलाभरूपफलहीनानि येषां ते त्रिखर्वाः विद्याध्ययनसत्कर्मशून्यत्वात् याजनादिहीना इत्यर्थः । तैस्त्रिखर्वसञ्ज्ञैः प्रदेयो बलिस्त्रिखर्वबलिस्तमित्यर्थः । वारिता इत्यनेन तेषाम् अत्यन्तहीनता दर्शिता ॥५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वसान्नयान्यदूष्या इत्यत्र ‘हृन्मेदस्तु वपा वसा’ इत्यभिधानात् वसया मत्स्यमृगादीनां हृन्मेदसा अन्नं येषां ते वसान्नाः, तथापि यानतः स्वस्वजातितः अदूष्याः दूषयितुमयोग्याः, वसान्नाश्च ते यान्यदूष्याश्च वसान्नयान्यदूष्याः । यद्वा वसान्ना म्लेच्छविशेषाः, यान्यदूष्याः स्त्रीराज्याधिपतयः । त्रिगर्ताः त्रिगर्तदेशस्थाः ।
+
+त्रैखर्वो रथमुख्यांश्च इत्यत्र त्रैखर्वः त्रिखर्वविषयाधिपती राजा ।
 </details>
 </details>
 
@@ -220,6 +246,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hundred upon hundreds of Brahmanas possessing wealth of kine and living upon the lands that Yudhishthira had given them, came there with their handsome golden Kamandalus filled with clarified butter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुचिरं दर्शनीयं च भूषितं विश्वकर्मणा॥  
@@ -260,6 +291,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And though they had brought such tribute, they were refused admission into the palace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नः पाण्डवाश्च सात्यकिः केशवोऽष्टमः।  
@@ -291,6 +327,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इन्होंने मुझको तथा दूसरे भूमिपालोंको मूर्च्छित हुआ देख जोर-जोरसे हँसना आरम्भ किया। उस समय अर्जुनने अत्यन्त प्रसन्न होकर एक श्रेष्ठ ब्राह्मणको पाँच सौ हृष्ट-पुष्ट बैल दिये। वे बैल गाड़ीका बोझ ढोनेमें समर्थ थे और उनके सींगोंमें सोना मढ़ा गया था।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्विजमुख्याय शङ्खदात्रे ब्राह्मणाय ।
 </details>
 </details>
 
@@ -331,6 +372,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 काश्मीरनरेशने मीठे तथा रसीले शुद्ध अंगूरोंके गुच्छे भेंट किये थे। साथ ही सब प्रकारकी उपहार-सामग्री लेकर उन्होंने पाण्डुनन्दन युधिष्ठिरकी सेवामें उपस्थित की थी।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+काश्मीरराजो माद्धीकम् इत्यत्र ऽशुण्डापानं मदस्थानम्ऽ इत्यभिधानात् शुण्डापानयोग्यत्वात् मदकरत्वाद्वा शुण्डनामकम मधु मधुरं माद्धीकं मद्यम् ।
 </details>
 </details>
 
@@ -396,6 +442,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 
 इसके सिवा, उन्होंने दूसरे भूपालोंसे दक्षिण समुद्रके निकटसे सैकड़ों उत्तरीय वस्त्र, शंख, रत्न तथा अन्य उपहार-सामग्री लेकर पाण्डुनन्दन युधिष्ठिरको समर्पित की।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रवालं च परं गतम् इत्यत्र परं पेषणादिना उत्तमस्वभावं गतं प्राप्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -415,6 +466,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पाण्ड्यनरेशने मलय और दर्दुरपर्वतके श्रेष्ठ चन्दनके छियानबे भार युधिष्ठिरको भेंट किये। फिर उतने ही शंख भी समर्पित किये।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दार्दुरं चन्दनम् इत्यत्र दार्दुरं दर्दुरेण क्रूरेण ग्रन्थिकोटरादिना सहितम् ।
 </details>
 </details>
 
@@ -618,6 +674,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Sudra kings that dwelt in the regions on the seacoast, brought with them, O king, hundred thousands of serving girls of the Karpasika country, all of beautiful features and slender waist and luxuriant hair and decked in golden ornaments; and also many skins of the Ranku deer worthy even of Brahmanas as tribute unto king Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं दासीसहस्राणां कार्पासिकनिवासिनाम् ॥ ८ ॥  
@@ -688,6 +749,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the tribes Vairamas, Paradas, Tungas, with the Kitavas who lived upon crops that depended on water from the sky or of the river and also they who were born in regions on the sea-shore, in woodlands, or countries on the other side of the ocean waited at the gate, being refused permission to enter, with goats and kine and asses and camels and vegetable, honey and blankets and jewels and gems of various kinds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रकृष्टैर्वर्तयन्ति धान्यैर्ये च नदीमुखैः।  
@@ -719,6 +785,12 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 
 फलजं मधूकादिजातीयम् ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इन्द्रवृष्टैः इत्यत्र इन्द्रवृष्ट्युद्भवैः, नाद्यमुखैः नदीभवानि नाद्यानि, मुखपदेन तटाकजानि गृह्यन्ते ।  
+अश्मसारमयं भाण्डम् इत्यत्र ऽगिरिसारमश्मसारं लोहं कालायसं तथा शस्त्रम्ऽ इत्यभिधानात् अश्मसारमयं लोहमयम् । शुभ्रदन्ततनूनस इत्यत्र शुभ्राः दन्ताः तनूः शरीरं नाः नासिका च येषां तान् शुभ्रदन्ततनूनसः गजानित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -730,6 +802,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that great warrior king Bhagadatta, the brave ruler of Pragjyotisha and the mighty sovereign of the mlechchas, at the head of a large number of Yavanas waited at the gate unable to enter, with a considerable tribute comprising of horses of the best breed and possessing the speed of the wind. And king Bhagadatta (beholding the concourse) had to go away from the gate, making over a number of swords with handles made of the purest ivory and well-adorned with diamonds and every kind of gems.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -760,6 +837,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many tribes coming from different regions, of whom some possess two eyes, some three and some had eyes on their foreheads, and those also called Aushmikas, and Nishadas, and Romakas, some cannibals and many possessing only one leg.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -796,6 +878,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I say, O king, standing at the gate, being refused permission to enter. And these diverse rulers brought as tribute ten thousand asses of diverse hues and black necks and huge bodies and great speed and much docility and celebrated all over the world. And these asses were all of goodly size and delightful colour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्व्यक्षांस्त्र्यक्षाल्ँललाटाक्षान् नानादिग्भ्यः समागतान् ।  
@@ -827,6 +914,15 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 
 नानावर्णान् रासभान् ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एकपादांश्च इत्यत्र एकस्मिन् सूक्ष्मपात्रे पादाः पादचतुष्टयं येषां ते एकपादाः तान् शिक्षितानिति भावः ।
+
+एकपादकाः एकपादाख्यदेशस्थाः ।
+
+गोशीर्षकम् इत्यत्र ‘तैलप(र्णा)र्णिकगोशीर्षहरिचन्दनमस्त्रियां’ इत्यभिधानात् श्रेष्ठचन्दनेष्ववान्तरविशेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -837,6 +933,13 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they were all bred on the coast of Vankhu. And there were many kings that gave unto Yudhishthira much gold and silver. And having given much tribute they obtained admission into the palace of Yudhishthira. The people that came there possessing only one leg gave unto Yudhishthira many wild horses, some of which were as red as the cochineal, and some white, and some possessing the hues of the rainbow and some looking like evening clouds, and some that were of variegated colour. And they were all endued with the speed of the mind. And they also gave unto the king enough gold of superior quality. I also saw numberless Chins and Sakas and Uddras and many barbarous tribes living in the woods, and many Vrishnis and Harahunas, and dusky tribes of the Himavat, and many Nipas and people residing in regions on the sea-coast, waiting at the gate being refused permission to enter. And the people of Valhika gave unto him as tribute ten thousand asses, of goodly size and black necks and daily running two hundred miles, And those asses were of many shapes. And they were well-trained and celebrated all over the world.
+
+And possessed of symmetrical proportion and excellent colour, their skins were pleasant to the touch. And the Valhikas also presented numerous blankets of woollen texture manufactured in Chin and numerous skins of the Ranku deer, and clothes manufactured from jute, and others woven with the threads spun by insects.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,6 +975,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they also gave thousands of other clothes not made of cotton, possessing the colour of the lotus. And these were all of smooth texture. And they also gave soft sheep-skins by thousands. And they also gave many sharp and long swords and scimitars, and hatchets and fine-edged battle-axes manufactured in the western countries.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रगोपकवर्णाभाञ्छुकवर्णान् मनोजवान् ॥ २१ ॥  
@@ -905,6 +1013,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having presented perfumes and jewels and gems of various kinds by thousands as tribute, they waited at the gate, being refused admission into the palace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -948,6 +1061,13 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Sakas and Tukhatas and Tukharas and Kankas and Romakas and men with horns bringing with them as tribute numerous large elephants and ten thousand horses, and hundreds and hundreds of millions of gold waited at the gate, being refused permission to enter.
+
+And the kings of the eastern countries having presented numerous valuable articles including many costly carpets and vehicles and beds, and armours of diverse hues decked with jewels and gold and ivory, and weapons of various kinds, and cars of various shapes and handsome make and adorned with gold, with well-trained horses trimmed with tiger skins, and rich and variegated blankets for caprisoning elephants, and various kinds of jewels and gems, arrows long and short and various other kinds of weapons, obtained permission to enter the sacrificial palace of the illustrious Pandava!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमाणरागस्पर्शाढ्यं बाह्लीचीनसमुद्भवम् ।  
@@ -986,6 +1106,18 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 
 रसान् रेसवन्ति तर्बुजादीनि गन्धान् गन्धवन्ति मृगमदादीनि ॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कालेयकं च रूप्यं च इत्यत्र कालेयकं ज्वालामुख्याख्यकालीदेशः काश्मीरदेशः, तत्र भवं कालेयकं कुङ्कुमम् ।
+
+तक्कोलांश्च इत्यत्र ‘तक्कोलंक कोशफलम्’ इत्यभिधानात् तक्कोलंक कोशफलसञ्ज्ञितं परिमलद्रव्यम् । दन्ताः गजदन्ताः । जातिफलं जाजिफलम् । ‘जायिकायी’ इत्यपभ्रंशभाषा ।
+
+चीनान् हूणाम् इत्यत्र अन्तरवासिनः समुद्रद्वीपवासिनः चीनान् हूणाम् चीनहूणादिजातिविशेषवतो म्लेच्छविशेषान् । हारिषुरिति तेषामधिपतिः कश्चित् ।
+
+उष्णीषकं करम् इत्यत्र किट्टजं ऽगोर्दं किट्टं मलोऽस्त्रियाम्ऽ इत्यभिधानात् लोहमलेन कृतं, पट्टजं पट्टतन्तूद्भवं, प्रमाणेन तत्तच्छिरसामपेक्षितप्रमाणेन रागस्पर्शेन च आढ्यं, बाह्निदेशे चीनदेशे च समुद्भवं उष्णीपकं शिरोवेष्टनमेव करम् उपायनम्, उपलक्षणं चैतत् । तत्कृतकञ्चुकप्रावरणादिकं करमुपायनं प्रशंसन् चीनहूणादिजातिविशेषांश्च प्रकर्षेण धर्मराजाय शंसन् सः हारिषुः द्वारपालैः द्वारं अलभ्यत प्राप्यत । अन्तः प्रवेशित इत्यर्थः ।  
+खर्वटादयोपि जातिविशेषाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1015,6 +1147,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 महागजान्दूरगमान्गणितानर्बुदान्हयान्॥३०॥  
 शतशश्चैव बहुशः सुवर्णं पद्मसम्मितम्।  
 बलिमादाय विविधं द्वारि तिष्ठन्ति वारिताः॥३१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किट्टीकृतं किट्टवत्पिण्डाकारेण कृतं सुवर्णम् ।
 </details>
 </details>
 
@@ -1082,6 +1219,14 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 वैयाघ्रपरिवारितान् व्याघ्रचर्मणा परिवृतान् । परिस्तोमान् गजकम्बलान् । 'परिस्तोमः कुथो द्वयोः' इत्यमरः ॥३४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उच्चावचान् महान् मह्यम् इत्यत्र मह्यं राजभिः प्रेषितान् बहून् उच्चावचान् महान् ४ऽमह उद्धव उत्सवःऽ इत्यभिधानात् उत्सवान् ।
+
+भुक्ताभुक्तकृतं नैव इत्यत्र आ कुब्जवामनान्, कुब्जः पादयोरेव ह्रस्वः, वामनः सर्वाङ्गेष्वपि ह्रस्वः तान् मर्यादीकृत्य सर्वं प्राणिजातं,  
+भुक्ताभुक्तकृतं भावप्रधानो निर्देशः । भुक्ततया अभुक्ततया च कृतं नैव, सर्वे च भुक्ततयैव कृता इति भावः । अभुक्ता न विद्यते भुक्तं भोजनं यस्याः सा । याज्ञसेनी द्रौपदी प्रति प्रति अवैक्षत् दृष्टवती । स्वभोजनात्पूर्वं भोजनरहितः कोऽपि नास्ति खल्विति प्रत्येकं विचारितवतीति भावः ।
 </details>
 </details>
 

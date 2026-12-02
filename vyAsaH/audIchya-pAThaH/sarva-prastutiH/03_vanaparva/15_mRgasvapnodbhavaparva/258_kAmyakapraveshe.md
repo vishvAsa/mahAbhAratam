@@ -30,6 +30,11 @@ title_full = "258 पाण्डवोंका काम्यकवनमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, 'After having delivered Duryodhana, what did the mighty sons of Pandu do in that forest? It behoveth thee to tell me this.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनं मोक्षयित्वा पाण्डुपुत्रा महाबलाः।  
@@ -60,6 +65,11 @@ _जनमेजयने पूछा—_ दुर्योधनको गन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Once on a time, as Yudhishthira lay down at night in the Dwaita woods, some deer, with accents choked in tears, presented themselves before him in his dreams. To them standing with joined hands, their bodies trembling all over that foremost of monarchs said, 'Tell me what ye wish to say. Who are ye?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शयानं कौन्तेयं रात्रौ द्वैतवने मृगाः।  
@@ -76,6 +86,11 @@ _वैशम्पायनजीने कहा—_ तदनन्तर ए
 वैशम्पायन उवाच।  
 ततः शयानं कौन्तेयं रात्रौ द्वैतवने मृगाः।  
 स्वप्नान्ते दर्शयामासुर्बाष्पकष्ठा युधिष्ठिरम्॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वप्नान्ते दर्शयामासुः इत्यत्र स्वप्नान्ते स्वप्नमध्ये ।
 </details>
 </details>
 
@@ -107,6 +122,11 @@ _वैशम्पायनजीने कहा—_ तदनन्तर ए
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And what do ye desire?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ताः पाण्डवेन कौन्तेयेन यशस्विना।  
@@ -126,6 +146,11 @@ _वैशम्पायनजीने कहा—_ तदनन्तर ए
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus accosted by Kunti's son--the illustrious Pandava, those deer, the remnant of those that had been slaughtered, replied unto him, saying, 'We are, O Bharata, those deer that are still alive after them that had been slaughtered. We shall be exterminated totally. Therefore, do thou change thy residence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +177,11 @@ _वैशम्पायनजीने कहा—_ तदनन्तर ए
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O mighty king, all thy brothers are heroes, conversant with weapons; they have thinned the ranks of the rangers of the forest. We few--the remnants,--O mighty-minded one, remain like seed. By thy favour, O king of kings, let us increase.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवतो भ्रातरः शूराः सर्व एवास्त्रकोविदाः।  
@@ -171,6 +201,11 @@ _वैशम्पायनजीने कहा—_ तदनन्तर ए
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing these deer, which remained like seed after the rest had been destroyed trembling and afflicted with fear, Yudhishthira the just was greatly affected with grief. And the king, intent on the welfare of all creatures, said unto them, 'So be it. I shall act as ye have said.' Awaking after such a vision, that excellent king, moved by pity towards the deer, thus spake unto his brothers assembled there, 'Those deer that are alive after them that have been slaughtered, accosted me at night, after I had awakened, saying, 'We remain like the cues of our lines.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +269,11 @@ _वैशम्पायनजीने कहा—_ तदनन्तर ए
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Blest be thou! Do thou have compassion on us.' And they have spoken truly. We ought to feel pity for the dwellers of the forest. We have been feeding on them for a year together and eight months.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं प्रतिबुद्धः स रात्र्यन्ते राजसत्तमः।  
@@ -246,6 +286,11 @@ _वैशम्पायनजीने कहा—_ तदनन्तर ए
 
 इस प्रकार रात बीतनेपर जब सबेरे उनकी नींद खुली, तब वे नृपतिशिरोमणि हिंसक पशुओंके प्रति दयाभावसे द्रवित हो अपने सब भाइयोंसे बोले—‘बन्धुओ! रातको सपनेमें मरनेसे बचे हुए इस वनके पशुओंने मुझसे कहा है—‘राजन्! आपका भला हो। हम अपनी वंशपरम्पराके एक-एक तन्तुमात्र शेष रह गये हैं। अब हमलोगोंपर दया कीजिये’॥१०-११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनुभूताः स्म भद्रं त इत्यत्र अनु अनुकूलतया भूताः अनुभूताः । ॥ इति पञ्चाशदधिकद्विशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -255,6 +300,11 @@ _वैशम्पायनजीने कहा—_ तदनन्तर ए
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let us, therefore, again (repair) to the romantic Kamyakas, that best of forests abounding in wild animals, situated at the head of the desert, near lake Trinavindu. And there let us pleasantly pass the rest of our time.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +366,11 @@ _वैशम्पायनजीने कहा—_ तदनन्तर ए
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O king, the Pandavas versed in morality, swiftly departed (thence), accompanied by the Brahmanas and all those that lived with them, and followed by Indrasena and other retainers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पाण्डवाः शीघ्रं प्रययुर्धर्मकोविदाः ॥ १४ ॥  
@@ -345,6 +400,11 @@ _वैशम्पायनजीने कहा—_ तदनन्तर ए
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And proceeding along the roads walked (by travellers), furnished with excellent corn and clear water, they at length beheld the sacred asylum of Kamyaka endued with ascetic merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते यात्वानुसृतैर्मार्गैः स्वन्नैः शुचिजलान्वितैः।  
@@ -370,6 +430,11 @@ _वैशम्पायनजीने कहा—_ तदनन्तर ए
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as pious men enter the celestial regions, those foremost of the Bharata race, the Kauravas, surrounded by those bulls among Brahmanas entered that forest."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

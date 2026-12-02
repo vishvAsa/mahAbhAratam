@@ -57,6 +57,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Thus urged by Drona, king Duryodhana, filled with rage set his heart on battle. And thy son, Duryodhana, then said unto Karna, 'Behold, the diadem-decked son of Pandu, with Krishna alone for helpmate, penetrated into the array formed by the preceptor, an array that the gods themselves could not pierce, and in the very sight of the illustrious Drona struggling in battle and of many other foremost of warriors, slew the ruler of the Sindhus. Behold, O son of Radha, many foremost of kings lying on the earth, slain in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रवीच्च तदा कर्णं पुत्रो दुर्योधनस्तव।  
@@ -88,6 +93,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Partha unaided by any one, in the very sight of the illustrious Drona and myself, vigorously exerting ourselves like a host of inferior animals-slain by a lion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य राधेय पृथ्वीशाः पृथिव्यां प्रवरा युधि ॥ ४ ॥  
@@ -113,6 +123,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Sakra hath reduced my host to a small remnant of what it was.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +155,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How, indeed, could Phalguna, in spite of the resistance offered by Drona in battle, accomplish his vow by slaying the ruler of the Sindhus? If Drona had not himself willed it, O hero, how could the son of Pandu, in battle, have pierced that impenetrable array, overcoming his struggling preceptor? Truly, Phalguna is exceedingly dear to the illustrious preceptor!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +189,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this, the latter gave him admittance, without having fought with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +235,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold my misfortune!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दयितः फाल्गुनो नित्यमाचार्यस्य महात्मनः।  
@@ -229,6 +259,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having in the first instance promised protection unto the ruler of the Sindhus, Drona, that scorcher of foes, gave unto the diadem-decked Arjuna admittance into the array! If he had in the beginning granted permission to the ruler of the Sindhus for his return home, without doubt, such an awful carnage would then have never occurred.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +305,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयद्रथो जीवितार्थी गच्छमानो गृहान् प्रति।  
@@ -309,6 +349,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Jayadratha, in hopes of saving his life, had desired to return home.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +395,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having obtained from Drona a promise of protection in battle, it was I, a fool that I was, who prevented him from going.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमेकरथेनाजौ बहूनां नः प्रपश्यताम्।  
@@ -369,6 +419,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, today my brothers having Chitrasena for their head, have all perished in the very sight of our wretched selves.' [^g7_7_151_1_n1]
+
+[^g7_7_151_1_n1]: This is a triplet in the Bengal texts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +479,11 @@ _कर्ण बोला—_ भाई! तुम आचार्यकी न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Karna said, 'Do not blame the preceptor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येनं समतिक्रम्य प्रविष्टः श्वेतवाहनः।  
@@ -445,6 +507,11 @@ _कर्ण बोला—_ भाई! तुम आचार्यकी न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Brahmana is fighting according to the measure of his power and courage and regardless of his very life. If Arjuna, of white steeds, having transgressed him, penetrated into our array, the slightest fault does not, for that, attach to the preceptor. Phalguna is accomplished in weapons, possessed of great activity, endued with youth; he is a hero who has mastered all arms; he is distinguished for the celerity of his movements. Armed with celestial weapons and mounted on his ape-bannered car, the reins of whose steeds again were in the hands of Krishna, cased in impenetrable armour, and taking his celestial bow Gandiva of unfading might, the valiant Arjuna, scattering keen arrows, and proud of the strength of his arms, transgressed Drona. There is nothing to wonder at this. The preceptor, on the other hand is, O king, old and incapable of proceeding quickly. He is also, O king, incapable of exercising his arms long. It was for this that Phalguna, of white steeds and having Krishna for his charioteer, succeeded in transgressing the preceptor. For this reason also, I do not see any fault in Drona. For all that, when Arjuna, of white steeds, penetrated into our array, having transgressed the preceptor it seems that the latter, however skilled in weapons, is incapable of vanquishing the Pandavas in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +556,11 @@ _कर्ण बोला—_ भाई! तुम आचार्यकी न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think that which is ordained by Fate never occurs otherwise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +609,11 @@ _कर्ण बोला—_ भाई! तुम आचार्यकी न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And since, O Suyodhana, in spite of ourselves fighting to the utmost extent of our powers, the ruler of the Sindhus has been slain in battle, it seems that Fate is all-powerful. With thyself we had all been exerting to the utmost of our might on the field of battle. Fate, however, baffling our exertions, did not smile on us. We have always exerted to injure the Pandavas, relying both on deceit and prowess. Whatever act, O king, a person afflicted by Fate does, is frustrated by Fate, however, much the person himself may strive to achieve it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवादिष्टेऽन्यथाभावो न मन्ये विद्यते क्वचित्।  
@@ -569,6 +646,11 @@ _कर्ण बोला—_ भाई! तुम आचार्यकी न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever, indeed, a man endued with perseverance should do, ought to be done fearlessly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +706,11 @@ _कर्ण बोला—_ भाई! तुम आचार्यकी न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Success depends on Fate!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् कर्तव्यं मनुष्येण व्यवसायवता सदा।  
@@ -646,6 +733,11 @@ _कर्ण बोला—_ भाई! तुम आचार्यकी न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By deceit the sons of Pritha were beguiled as also by the administration of poison, O Bharata! Burnt they were in the palace of lac, vanquished they were at dice. In accordance with the dictates of statecraft, they were exited into the woods. All these, though done by us with care, have been baffled by Fate. Fight with resolution, O king, setting Fate at nought. Between thee and them, both striving to the best of your prowess even Fate may prove auspicious to that party which excels the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृत्या वञ्चिताः पार्था विषयोगैश्च भारत।  
@@ -667,6 +759,11 @@ _कर्ण बोला—_ भाई! तुम आचार्यकी न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No wise measures have been adopted by the Pandavas with the aid of superior intelligence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -692,6 +789,11 @@ _कर्ण बोला—_ भाई! तुम आचार्यकी न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nor, O hero, do we see, O perpetuator of Kuru's race, that thou hast done anything unwise from want of intelligence!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -724,6 +826,11 @@ _कर्ण बोला—_ भाई! तुम आचार्यकी न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is Fate that decides the result of acts, wise or unwise; Fate, ever intent on its own purposes is awake when all else sleeps.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवं प्रमाणं सर्वस्य सुकृतस्येतरस्य वा।  
@@ -748,6 +855,11 @@ _कर्ण बोला—_ भाई! तुम आचार्यकी न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vast was thy host, and thy warriors are many. Even thus the battle began. With their small force, much greater and consisting of men capable of smiting effectually, hath been much reduced.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -805,6 +917,15 @@ _कर्ण बोला—_ भाई! तुम आचार्यकी न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I fear, it is the work of Fate, that has frustrated our exertions.' [^g7_7_151_2_n1]
+
+[^g7_7_151_2_n1]: I render the second line freely, following Nilakantha.
+
+"Sanjaya continued, 'While they were discoursing thus, O king, the Pandava divisions appeared for battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्भाषमाणानां बहु तत् तज्जनाधिप।  
@@ -824,6 +945,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then occurred a fierce battle between thy warriors and theirs, in which cars and elephants encountered one another. All this, however, O king, was due to thy evil policy!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

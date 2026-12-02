@@ -29,6 +29,11 @@ title_full = "048 दुःखित धृतराष्ट्रका सं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "These feats of Pritha's son endued with immeasurable energy, were certainly marvellous. O Brahmana, what did Dhritarashtra of great wisdom say, when he heard of them?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्यद्भुतमिदं कर्म पार्थस्यामिततेजसः ।  
@@ -44,6 +49,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! अमि�
 
 अत्यद्भुतमिदं कर्मेत्यादेरध्यायद्वयस्य तात्पर्यं परोत्कर्षे श्रुते स्वनाशशङ्कया मूढस्तप्यत इति॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रतिगृह्य प्रतिग्राह्य ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! अमि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Amvika's son, king Dhritarashtra, having heard of Arjuna's arrival and stay at Indra's abode, from Dwaipayana, that foremost of Rishis, spake unto Sanjaya, saying, 'O charioteer, dost thou know in detail the acts of the intelligent Arjuna, of which I have heard from beginning to end?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +119,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O charioteer, my wretched and sinful son is even now engaged in a policy of the most vulgar kind. Of wicked soul, he will certainly depopulate the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमत्तो ग्राम्यधर्मेषु मन्दात्मा पापनिश्चयः।  
@@ -124,6 +144,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious person whose words even in jest are true, and who hath Dhananjaya to fight for him, is sure to win the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य नित्यमृता वाचः स्वैरेष्वपि महात्मनः।  
@@ -139,6 +164,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 
 ऋताः सत्याः ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यस्य धर्मराजस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +179,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who that is even beyond the influence of Death and Decay will be able to stay before Arjuna, when he will scatter his barbed and sharp-pointed arrows whetted on stone? My wretched sons, who have to fight with the invincible Pandavas are indeed, all doomed. Reflecting day and night, I see not the warrior amongst us that is able to stay in battle before the wielder of the Gandiva. If Drona, or Karna, or even Bhishma advance against him in battle, a great calamity is likely to befall the earth. But even in that case, I see not the way to our success Karna is kind and forgetful. The preceptor Drona is old, and the teacher (of Arjuna) Arjuna, however, is wrathful, and strong, and proud, and of firm and steady prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यतः कर्णिनाराचांस्तीक्ष्णाग्रांश्च शिलाशितान् ।  
@@ -158,6 +193,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो पत्थरपर रगड़कर तेज किये गये हैं, जिनके अग्रभाग बड़े तीखे हैं, उन कर्णि नामक नाराचोंका प्रहार करनेवाले अर्जुनके आगे कौन योद्धा ठहर सकता है? जराविजयी मृत्यु भी उनका सामना नहीं कर सकती॥६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अस्यतः कर्णिनाराचान् इत्यत्र कर्ण एषां वर्तत इति कर्णिनः आकर्णान्ताकृष्टा इत्यर्थः । ते च ते नाराचाश्च ।
 </details>
 </details>
 
@@ -189,6 +229,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As all these warriors are invincible, a terrible fight will take place between them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव च न पश्यामि युधि गाण्डीवधन्वनः।  
@@ -198,6 +243,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मैं दिन-रात विचार करनेपर भी यह नहीं समझ पाता कि युद्धमें ‘गाण्डीवधन्वा’ अर्जुनका सामना कौन रथी कर सकता है?॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्य गाण्डीवधन्वनः युधि योधिनं अर्जुनं यः अभियात्, तं न पश्यामि ।
 </details>
 </details>
 
@@ -236,6 +286,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them are heroes skilled in weapons and of great reputation. They would not wish for the sovereignty of the world, if it was to be purchased by defeat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घृणी कर्णः प्रमादी च आचार्यः स्थविरो गुरुः।  
@@ -253,6 +308,13 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 
 घृणी दयालुः । प्रमादी अनवहितः संरम्भी उद्यमी ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वेऽपि अस्त्रविदः, सर्वे महद्यशः प्राप्ताः, सर्वेऽपि परैः शत्रुभिरजिताश्च । अत एव ते सर्वे एकैकस्य सर्वेभ्यः ईश्वरत्वं न वाञ्छेरन् । समानस्कन्धत्वादिति भावः ।
+
+अस्ताः ‘असु क्षेपणे’ इति धातोः प्रयुक्ताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -262,6 +324,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, peace will be restored only on the death of these or of Phalguna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +356,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The slayer of Arjuna, however, existeth not, nor doth one that can vanquish him. Oh, how shall that wrath of his which hath myself for its object be pacified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु हन्तार्जुनस्यास्ति जेता वास्य न विद्यते।  
@@ -315,6 +387,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Equal unto the chief of the celestials, that hero gratified Agni at Khandava and vanquished all the monarchs of the earth on the occasion of the great Rajasuya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिदशेशसमो वीरः खाण्डवेऽग्निमतर्पयत् ।  
@@ -334,6 +411,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Sanjaya, the thunder-bolt falling on the mountain top, leaveth a portion unconsumed; but the shafts, O child, that are shot by Kiriti leave not a rack behind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +437,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the rays of the sun heat this mobile and immobile universe, so will the shafts shot by Arjuna's hands scorch my sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा हि किरणा भानोस्तपन्तीह चराचरम्।  
@@ -365,6 +452,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 
 जैसे सूर्यकी किरणें चराचर जगत्‌को संतप्त करती हैं, उसी प्रकार अर्जुनकी भुजाओंद्वारा चलाये गये बाण मेरे पुत्रोंको संतप्त कर देंगे॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तप्यन्ति मे सुतान् इत्यत्र मे सुतान् तप्यन्ति । तृप्यतीतिवत् तप्यतीत्यपि पदम् । तपन्तीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -374,6 +466,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It seemeth to me that the Chamus of the Bharatas, terrified at the clatter of Arjuna's chariot-wheels, are already broken through in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +493,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 
 अपीति ।सव्यसाचिनः रथघोषेणापि तत् तत्र रणे ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपीमां रथघोषण इत्यत्र इमां महीं सर्वतः विदीर्णेवेति सम्बन्धः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -407,6 +509,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vidhatri hath created Arjuna as an all-consuming Destroyer. He stayeth in battle as a foe, vomitting and scattering swarms of arrows. Who is there that will defeat him?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +547,15 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 यत् यद्वा उद्वमन् निषङ्गादुद्धरन् । प्रवपन् प्रेरयन् । स्थाता स्थास्यति । आततायी शस्त्रपाणिः । यथोक्तम् 'अग्निदो गरदश्चैव शस्त्रपाणिर्धनापहः । क्षेत्रदारापहारी च षडेते आततायिनः॥' अपारणीयः अनुल्लङ्घनीयः जेतुमशक्यः ॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+य उद्धरन् प्रवपन्न इत्यत्र उद्धरन् बाणान् प्रवपंश्च, तथा आततायी ऽआततायी वधोद्यतऽ इत्यभिधानात् शत्रुवधोद्यतो यः किरीटी ।
+
+दुर्योधनं प्रति दुर्योधनमुद्दिश्येत्यर्थः । तथ्यमनतिक्रम्य वर्तमानं यथातथ्यम् ।
+
+एकादशतनुः स्थाणुः इत्यत्र रुद्राणामेकादशत्वात् एकादश तनवो यस्य स तथोक्तः ।
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "012 अर्जुनका भीमको समझाना �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'O Bhima, thou art my elder brother and, therefore, my senior and preceptor. I dare not say anything more than what I have already said. The royal sage Dhritarashtra deserves to be honoured by us in every respect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीम ज्येष्ठो गुरुर्मे त्वं नातोऽन्यद् वक्तुमुत्सहे।  
@@ -49,6 +54,11 @@ _अर्जुन बोले—_ भैया भीमसेन! आप म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that are good, they that are distinguished above the common level, they that break not the distinctions which characterise the good, remember not the wrongs done to them but only the benefits they have received.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स्मरन्त्यपराद्धानि स्मरन्ति सुकृतान्यपि।  
@@ -68,6 +78,11 @@ _अर्जुन बोले—_ भैया भीमसेन! आप म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of the high-souled Phalguna, the righteous-souled Yudhishthira, the son of Kunti, addressed Vidura and said these words, 'Instructed by me, O Kshattri, do thou say unto the Kuru king that I shall give him as much wealth from my treasury as he wishes to give away for the obsequies of his song, and of Bhishma and others among his well-wishers and benefactors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +124,11 @@ _अर्जुन बोले—_ भैया भीमसेन! आप म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let not Bhima be cheerless at this!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मादीनां च सर्वेषां सुहृदामुपकारिणाम्।  
@@ -134,6 +154,11 @@ _अर्जुन बोले—_ भैया भीमसेन! आप म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having said these words, king Yudhishthira the just, highly applauded Arjuna. Meanwhile Bhimasena began to cast angry glances at Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा धर्मराजस्तमर्जुनं प्रत्यपूजयत् ।  
@@ -153,6 +178,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Yudhishthira, endued with great intelligence, once more addressed Vidura and said, 'It behoves not king Dhritarashtra to be angry with Bhimasena.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +204,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This Bhima of great intelligence was greatly afflicted by cold and rain and heat and by a thousand other griefs while residing in the woods. All this is not unknown to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिक्लिष्टो हि भीमोऽपि हिमवृष्ट्‌यातपादिभिः।  
@@ -193,6 +228,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, however, instructed by me, say unto the king, O foremost one of Bharata's race, that he may take from my house whatever articles he wishes and in whatever measure also he likes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +254,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shalt also tell the king that he should not allow his heart to dwell on this exhibition of pride in which Bhima, deeply afflicted, has indulged.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्मात्सर्यमयं भीमः करोति भृशदुःखितः।  
@@ -233,6 +278,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever wealth I have and whatever Arjuna has in his house, the owner thereof is king Dhritarashtra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +304,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this thou shouldst tell him. Let the king make gifts unto the Brahmanas. Let him spend as largely as he likes. Let him free himself from the debt he owes to his sons and well-wishers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददातु राजा विप्रेभ्यो यथेष्टं क्रियतां व्ययः।  
@@ -273,6 +328,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let him be told besides,--O Monarch, this very body of mine is at thy disposal and all the wealth I have. Know this, and let there be no doubt in this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

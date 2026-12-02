@@ -29,6 +29,11 @@ title_full = "058 राजा शिबिके यज्ञ और दान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, Usinara's son, Sivi also, O Srinjaya, we hear, fell a prey to death. That king had, as it were, put a leathern girdle around the earth, making the earth with her mountains and islands and seas and forests resound with the clatter of his car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिबिमौशीनरं चापि मृतं सृञ्जय शुश्रुम।  
@@ -53,6 +58,11 @@ _नारदजी कहते हैं—_ सृंजय! जिन्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The vanquisher of foes, viz., king Sivi. always slew the foremost of foes. He performed many sacrifices with presents in profusion unto the Brahmanas. That monarch of great prowess and great intelligence had acquired enormous wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -81,6 +91,11 @@ _नारदजी कहते हैं—_ सृंजय! जिन्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In battle: he won the applause of all Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -113,6 +128,11 @@ _नारदजी कहते हैं—_ सृंजय! जिन्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having brought the whole earth under subjection, he performed many Horse-sacrifices, without any obstruction, which were productive of great merit giving away (as sacrificial present) a thousand crores of golden nishkas, and many elephants and steeds and other kinds of animals, much grain, and many deer and sheep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निरर्गलैर्बहुफलैर्निष्ककोटिसहस्रदः ।  
@@ -141,6 +161,11 @@ _नारदजी कहते हैं—_ सृंजय! जिन्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And king Sivi gave away the sacred earth consisting of diverse kinds of soil unto the Brahmanas. Indeed, Usinara's son, Sivi, gave away as many kine as the number of rain-drops showered on the earth, or the number of stars in the firmament, or the number of sand-grains or, the bed of Ganga, or the number of rocks that constitute the mountain called Meru, or the number of gems or of (aquatic) animals in the ocean. The Creator himself hath not met with and will not meet within the past, the present, or the future, another king capable of bearing the burdens that king Sivi bore. Many were the sacrifices, with every kind of rites, that king Sivi performed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +223,11 @@ _नारदजी कहते हैं—_ सृंजय! जिन्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In those sacrifices, the stakes, the carpets, the houses, the walls, and the arches, were all made of gold. Food and drink, agreeable to the taste and perfectly clean were kept in profusion. And the Brahmanas that repaired to them could be counted by myriads and myriads. Abounding with viands of every description, nothing but agreeable words such as give away and take were heard there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यासन् विविधा यज्ञाः सर्वकामैः समन्विताः ॥ ९ ॥  
@@ -223,6 +253,11 @@ _नारदजी कहते हैं—_ सृंजय! जिन्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Milk and curds were collected in large lakes. In his sacrificial compound, there were rivers of drink and white hills of food. 'Bathe, and drink and eat as ye like,' these were the only words heard there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +289,11 @@ _नारदजी कहते हैं—_ सृंजय! जिन्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Gratified with his righteous deeds, Rudra granted Sivi a boon, saying, As thou givest away, let thy wealth, thy devotion,--thy fame, thy religious acts, the love that all creatures bear thee, and the heaven (thou attain), be all inexhaustible.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +335,13 @@ _नारदजी कहते हैं—_ सृंजय! जिन्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having obtained all these desirable boons, even Sivi, when the time came, left this world for heaven. When, O Srinjaya, he died who was superior to thee, was much superior to thy son, thou shouldst not, saying, 'Oh, Swaitya, Oh, Swaitya', grieve for thy son who performed no sacrifice and made no sacrificial present.'" [^g7_7_58_1_n1]
+
+[^g7_7_58_1_n1]: The word in the original Murddhabhishikta, which literally means one whose coronal locks have undergone the ceremony of the sacred investiture. Hence, it is used to denote Kshatriyas or persons of the royal order.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

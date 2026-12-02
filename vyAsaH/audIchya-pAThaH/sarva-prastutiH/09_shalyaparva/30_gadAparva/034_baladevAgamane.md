@@ -58,6 +58,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'When that fierce battle, O monarch, was about to commence, and when all the high-souled Pandavas had taken their seats, indeed, having heard that battle between those two heroes, both of whom were his disciples, was about to begin, Rama, whose banner bore the device of the palmyra palm, and who owns the plough for his weapon, came to that spot. Beholding him, the Pandavas, with Keshava, filled with joy advanced towards him, and receiving him, worshipped him with due rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा परमप्रीताः पाण्डवाः सहकेशवाः।  
@@ -77,6 +82,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Their worship over, they then, O king, said unto him these words, "Witness, O Rama, the skill, in battle, of thy two disciples!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +110,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rama then casting his eyes on Krishna and the Pandavas, and looking at Duryodhana also of Kuru's race who was standing there armed with mace, said, "Two and forty days have passed since I left home. I had set out under the constellation Pushya and have come back under Sravana. I am desirous, O Madhava, of beholding this encounter with the mace between these two disciples of mine!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +152,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At that time the two heroes, Duryodhana and Vrikodara, looked resplendent as they stood on the field, both armed with maces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदा गदाहस्तौ दुर्योधनवृकोदरौ ॥ ७ ॥  
@@ -162,6 +182,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Yudhishthira, embracing him owning the plough for his weapon, duly enquired about his welfare and bade him welcome.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +219,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those two great bowmen, the two illustrious Krishnas, filled with joy, cheerfully saluted the hero having the plough for his weapon and embraced him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णौ चापि महेष्वासावभिवाद्य हलायुधम् ॥ ९ ॥  
@@ -219,6 +249,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, the two sons of Madri and the five sons of Draupadi saluted Rohini's son of great strength and stood (at a respectful distance).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +281,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhimasena of great strength and thy son, O monarch, both with uplifted maces (in their arms), worshipped Valadeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनोऽथ बलवान् पुत्रस्तव जनाधिप ॥ ११ ॥  
@@ -272,6 +312,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The other kings honoured him by bidding him welcome, and then all of them said unto Rama, "Witness this encounter, O thou of mighty arms!" Even thus those mighty car-warriors said unto the high-souled son of Rohini.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +347,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with immeasurable energy, Rama, having embraced the Pandavas and the Srinjayas, enquired after the welfare of all the (other) kings. Similarly, all of them, approaching, enquired after his welfare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिष्वज्य तदा रामः पाण्डवान् सहसृञ्जयान्।  
@@ -330,6 +380,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The hero of the plough, having in return saluted all the high-souled Kshatriyas, and having made courteous enquiries about each according to their years, affectionately embraced Janardana and Satyaki. Smelling their heads, he enquired after their welfare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव ते समासाद्य पप्रच्छुस्तमनामयम्।  
@@ -352,6 +407,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those two, in return, O king, duly worshipped him, their superior, joyfully, like Indra and Upendra worshipping Brahman, the lord of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +440,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Dharma's son, O Bharata, said these words unto that chastiser of foes, the son of Rohini, "Behold, O Rama, this formidable encounter between the two brothers!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीद् धर्मसुतो रौहिणेयमरिंदमम् ॥ १८ ॥  
@@ -405,6 +470,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus worshipped by those great car-warriors, the elder brother of Keshava, of mighty arms and great beauty, took his seat amongst them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +502,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Clad in blue robes and possessed of a fair complexion, Rama, as he sat amidst those kings, looked resplendent like the moon in the firmament, encompassed by multitudes of stars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बभौ राजमध्यस्थो नीलवासाः सितप्रभः ॥ २० ॥  
@@ -457,6 +532,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that dreadful encounter, making the very hair stand on end, took place between those two sons of thine, O king, for terminating the quarrel (that had raged for many years).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

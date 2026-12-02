@@ -29,6 +29,11 @@ title_full = "279 रावणद्वारा जटायुका वध, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'That heroic king of the vultures, Jatayu, having Sampati for his uterine brother and Arjuna himself for his father, was a friend of Dasaratha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सखा दशरथस्यासीज्जटायुररुणात्मजः ।  
@@ -53,6 +58,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding his daughter-in-law Sita on the lap of Ravana, that ranger of the skies rushed in wrath against the king of the Rakshasas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +141,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the vulture addressed Ravana, saying, 'Leave the princess of Mithila, leave her I say!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पक्षतुण्डप्रहारैश्च शतशो जर्जरीकृतम् ।  
@@ -187,6 +202,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How canst thou, O Rakshasa, ravish her when I am alive? If thou dost not release my daughter-in-law, thou shalt not escape from me with life!' And having said these words Jatayu began to tear the king of the Rakshasas with his talons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्य गृध्रराजं स भिन्नाभ्रशिखरोपमम्।  
@@ -212,6 +232,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he mangled him in a hundred different parts of his body by striking him with his wings and beaks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र यत्र तु वैदेही पश्यत्याश्रममण्डलम्।  
@@ -231,6 +256,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And blood began to flow as copiously from Ravana's body as water from a mountain spring. And attacked thus by that vulture desirous of Rama's good, Ravana, taking up a sword, cut off the two wings of that bird.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +333,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having slain that king of the vultures, huge as a mountain-peak shooting forth above the clouds, the Rakshasa rose high in the air with Sita on his lap. And the princess of Videha, wherever she saw an asylum of ascetics, a lake, a river, or a tank, threw down an ornament of hers. And beholding on the top of a mountain five foremost of monkeys, that intelligent lady threw down amongst them a broad piece of her costly attire. And that beautiful and yellow piece of cloth fell, fluttering through the air, amongst those five foremost of monkeys like lightning from the clouds. And that Rakshasa soon passed a great way through the firmament like a bird through the air. And soon the Rakshasa beheld his delightful and charming city of many gates, surrounded on all sides by high walls and built by Viswakrit himself. And the king of the Rakshasa then entered his own city known by the name of Lanka, accompanied by Sita.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राकारवप्रसम्बाधां निर्मितां विश्वकर्मणा ।  
@@ -328,6 +363,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And while Sita was being carried away, the intelligent Rama, having slain the great deer, retraced his steps and saw his brother Lakshmana (on the way).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं हृतायां वैदेह्यां रामो हत्वा महामृगम्।  
@@ -347,6 +387,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding his brother, Rama reproved him, saying, 'How couldst thou come hither, leaving the princess of Videha in a forest that is haunted by the Rakshasa?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +418,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And reflecting on his own enticement to a great distance by that Rakshasa in the guise of a deer and on the arrival of his brother (leaving Sita alone in the asylum), Rama was filled with agony.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगरूपधरेणाथ रक्षसा सोऽपकर्षणम् ।  
@@ -392,6 +442,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And quickly advancing towards Lakshmana while reproving him still, Rama asked him, 'O Lakshmana, is the princess of Videha still alive? I fear she is no more!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +474,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Lakshmana told him everything about what Sita had said, especially that unbecoming language of hers subsequently. With a burning heart Rama then ran towards the asylum.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तत् सर्वमाचख्यौ सीताया लक्ष्मणो वचः।  
@@ -438,6 +498,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on the way he beheld a vulture huge as a mountain, lying in agonies of death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +524,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And suspecting him to be a Rakshasa, the descendant of the Kakutstha race, along with Lakshmana rushed towards him, drawing with great force his bow to a circle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसं शङ्कमानस्तं विकृष्य बलवद् धनुः।  
@@ -478,6 +548,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty vulture, however, addressing them both, said, 'Blessed be ye, I am the king of the vultures, and friend of Dasaratha!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +609,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of his, both Rama and his brother put aside their excellent bow and said, 'Who is this one that speaketh the name of our father in these woods?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +721,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then they saw that creature to be a bird destitute of two wings, and that bird then told them of his own overthrow at the hands of Ravana for the sake of Sita. Then Rama enquired of the vulture as to the way Ravana had taken. The vulture answered him by a nod of his head and then breathed his last.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वने महति तस्मिंस्तु रामः सौमित्रिणा सह।  
@@ -660,6 +745,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having understood from the sign the vulture had made that Ravana had gone towards the south, Rama reverencing his father's friend, caused his funeral obsequies to be duly performed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -686,6 +776,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those chastisers of foes, Rama and Lakshmana, filled with grief at the abduction of the princess of Videha, took a southern path through the Dandaka woods beholding along their way many uninhabited asylums of ascetics, scattered over with seats of Kusa grass and umbrellas of leaves and broken water-pots, and abounding with hundreds of jackals. And in that great forest, Rama along with Sumatra's son beheld many herds of deer running in all directions. And they heard a loud uproar of various creatures like what is heard during a fast spreading forest conflagration.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -717,6 +812,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And soon they beheld a headless Rakshasa of terrible mien.
+
+And that Rakshasa was dark as the clouds and huge as a mountain, with shoulders broad as those of a Sola tree, and with arms that were gigantic. And he had a pair of large eyes on his breast, and the opening of his mouth was placed on his capacious belly. And that Rakshasa seized Lakshmana by the hand, without any difficulty. And seized by the Rakshasa the son of Sumitra, O Bharata, became utterly confounded and helpless. And casting his glances on Rama, that headless Rakshasa began to draw Lakshmana towards that part of his body where his mouth was. And Lakshmana in grief addressed Rama, saying, 'Behold my plight!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -763,6 +865,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The loss of thy kingdom, and then the death of our father, and then the abduction of Sita, and finally this disaster that hath overwhelmed me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हरणं चैव वैदेह्या मम चायमुपप्लवः।  
@@ -789,6 +896,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, I shall not behold thee return with the princess of Videha to Kosala and seated on thy ancestral throne as the ruler of the entire Earth!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं त्वां सह वैदेह्या समेतं कोसलागतम्।  
@@ -809,6 +921,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They only that are fortunate will behold thy face, like unto the moon emerged from the clouds, after thy coronation bath in water sanctified with Kusa grass and fried paddy and black peas!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रक्ष्यन्त्यार्यस्य धन्या ये कुशलाजशमीदलैः।  
@@ -828,6 +945,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the intelligent Lakshmana uttered those and other lamentations in the same strain. The illustrious descendant, however, of Kakutstha's race undaunted amid danger, replied unto Lakshmana, saying, 'Do not, O tiger among men, give way to grief! What is this thing when I am here?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -854,6 +976,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cut thou off his right arm and I shall cut off his left.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा विषीद नरव्याघ्र नैष कश्चिन्मयि स्थिते।  
@@ -873,6 +1000,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while Rama was still speaking so, the left arm of the monster was severed by him, cut off with a sharp scimitar, as if indeed, that arm were a stalk of the Tila corn.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -984,6 +1116,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty son of Sumitra then beholding his brother standing before him struck off with his sword the right arm also of that Rakshasa. And Lakshmana also began to repeatedly strike Rakshasa under the ribs, and then that huge headless monster fell upon the ground and expired quickly. And then there came out from the Rakshasa's body a person of celestial make. And he showed himself to the brothers, staying for a moment in the skies, like the Sun in his effulgence in the firmament. And Rama skilled in speech, asked him, saying, 'Who art thou? Answer me who enquire of thee? Whence could such a thing happen? All this seems to me to be exceedingly wonderful!' Thus addressed by Rama, that being replied unto him, saying, 'I am, O prince, a Gandharva of the name of Viswavasu! It was through the curse of a Brahmana that I had to assume the form and nature of a Rakshasa. As to thyself, O Rama, Sita hath been carried away with violence by king Ravana who dwelleth in Lanka. Repair thou unto Sugriva who will give thee his friendship. There, near enough to the peak of Rishyamuka is the lake known by the name of Pampa of sacred water and cranes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याचचक्षे गन्धर्वो विश्वावसुरहं नृप।  
@@ -1031,6 +1168,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There dwelleth, with four of his counsellors, Sugriva, the brother of the monkey-king Vali decked with a garland of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसते तत्र सुग्रीवश्चतुर्भिः सचिवैः सह।  
@@ -1050,6 +1192,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Repairing unto him, inform of thy cause of sorrow. In plight very much like thy own, he will render thee assistance. This is all that we can say.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1071,6 +1218,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wilt, without doubt, see the daughter of Janaka! Without doubt Ravana and others are known to the king of the monkeys!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावच्छक्यमस्माभिर्वक्तुं द्रष्टासि जानकीम् ।  
@@ -1090,6 +1242,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words, that celestial being of great effulgence made himself invisible, and those heroes, both Rama and Lakshmana, wondered much."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

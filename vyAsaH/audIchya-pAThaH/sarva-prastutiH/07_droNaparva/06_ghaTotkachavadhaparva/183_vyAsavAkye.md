@@ -33,6 +33,13 @@ title_full = "183 धृतराष्ट्रका पश्चात्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'I see, O sire, that this act of Karna and Duryodhana and Suvala's son, Sakuni, and of thyself, in especial, hath been very much against the dictates of policy. Indeed, when you knew that dart could always slay one person in battle, and that it was incapable of being either borne or baffled by the very gods with Vasava at their head, why then, O Sanjaya, was it not hurled by Karna at Devaki's son, or Phalguna, while he was engaged with this in battle before?'
+
+"Sanjaya said, 'Returning from battle every day, O monarch, all of us, O foremost one of Kuru's race, used to debate in the night and say unto Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णदुर्योधनादीनां शकुनेः सौबलस्य च।  
@@ -68,6 +75,11 @@ _धृतराष्ट्र बोले—_ तात संजय! कर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tomorrow morning, O Karna, this dart should be hurled at either Kesava or Arjuna.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +123,11 @@ _संजयने कहा—_ प्रजानाथ! कुरुकु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When, however, the morning came, O king, through destiny, both Karna and the other warriors forgot that resolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवमेव परं मन्ये यत् कर्णो हस्तसंस्थया।  
@@ -132,6 +149,11 @@ _संजयने कहा—_ प्रजानाथ! कुरुकु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think destiny to be supreme, since Karna, with that dart in his hands, did not slay in battle either Partha or Devaki's son, Krishna. Indeed, because his understanding was afflicted by destiny itself, it is for this that he did not, stupefied by the illusion of the gods, hurl that fatal dart of Vasava, though he had it in his hand, at Devaki's son, Krishna for his destruction or at Partha endued with prowess like Indra's, O lord!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -167,6 +189,11 @@ _संजयने कहा—_ प्रजानाथ! कुरुकु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Ye are destroyed by destiny, by your own understanding, and by Kesava. Vasava's dart is lost, having effected the slaughter of Ghatotkacha who was as insignificant as straw.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +260,11 @@ _धृतराष्ट्र बोले—_ संजय! निश्च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Karna, and my sons, as all the other kings, through his highly impolitic act, have already entered the abode of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च तेऽभ्यद्रवन् द्रोणं व्यूढानीकाः प्रहारिणः।  
@@ -254,6 +286,11 @@ _धृतराष्ट्र बोले—_ संजय! निश्च�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me now how the battle once more raged between the Kurus and the Pandavas after the fall of Hidimva's son. How did they that rushed against Drona, arrayed in order of battle and well-skilled in smiting, viz., the Srinjaya and the Panchalas, fight? How, indeed, did the Pandus and Srinjaya withstand the smiting Drona, when the latter proceeding against them, penetrated into their host, excited with wrath at the slaughter of Bhurisravas and Jayadratha, reckless of his very life, and resembling a yawning tiger or the Destroyer himself with wide open mouth?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +322,11 @@ _धृतराष्ट्र बोले—_ संजय! निश्च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What also did they do in battle, O sire, viz., Drona's son and Karna and Kripa and others headed by Duryodhana that protected the preceptor?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्यं ये च तेऽरक्षन् दुर्योधनपुरोगमाः।  
@@ -305,6 +347,11 @@ _धृतराष्ट्र बोले—_ संजय! निश्च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me, O Sanjaya, how my warriors in that battle covered with their shafts Dhananjaya and Vrikodara who were solicitous of slaying Bharadwaja's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भारद्वाजं जिघांसन्तौ सव्यसाचिवृकोदरौ ।  
@@ -324,6 +371,11 @@ _धृतराष्ट्र बोले—_ संजय! निश्च�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How, indeed, did these excited with wrath at the death of the ruler of the Sindhus, and those at the death of Ghatotkacha, each side unable to brook their loss, fight that nocturnal battle?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +410,11 @@ _धृतराष्ट्र बोले—_ संजय! निश्च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Upon the slaughter, that night, O king, of the Rakshasa, Ghatotkacha, by Karna, thy troops, filled with joy, uttered loud shouts. In that dark hour of the night, they fell impetuously upon the Pandava troops and began to slay them. Seeing all this, king Yudhishthira became exceedingly cheerless, O chastiser of foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हते घटोत्कचे राजन् कर्णेन निशि राक्षसे।  
@@ -380,6 +437,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty-armed son of Pandu, then addressed Bhimasena and said, 'O thou of mighty arms, resist Dhritarashtra host. In consequence of the slaughter of Hidimva's son, a great stupefaction overwhelms me.' Having ordered Bhimasena thus, he sat down on his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +470,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With tearful face and sighing repeatedly, the king became exceedingly cheerless at the sight of Karna's prowess. Beholding him so afflicted, Krishna said these words, 'O son of Kunti, let not such grief be thine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +505,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such cheerlessness does not become thee, O chief of the Bharatas, as it does an ordinary person.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +564,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rise, O king, and fight. Bear the heavy burden, O lord! If cheerlessness overtakes thee, our victory becomes uncertain.' Hearing these words of Krishna, Dharma's son, Yudhishthira, wiping his eyes with his hands, replied unto Krishna, saying, 'O thou of mighty arms, the excellent path of duty is not unknown to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा कृष्णस्य वचनं धर्मराजो युधिष्ठिरः ॥ २६ ॥  
@@ -544,6 +621,13 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The dire consequences of a Brahmana's slaughter are his that forgets the services he receives at other's hands. Whilst we were living in the woods the high-souled son of Hidimva, although then a mere child did us many services, O Janardana!
+
+Learning that Partha, having white steeds, had departed for the acquisition of weapons, that great bowman (viz., Ghatotkacha), O Krishna, came to me at Kamyaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माकं हि वनस्थानां हैडिम्बेन महात्मना ॥ २८ ॥  
@@ -570,6 +654,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He dwelt with us till Dhananjaya's reappearance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +709,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whilst proceeding over many inaccessible fastnesses, he himself carried on his back the tired princess of Panchala. The feats he achieved, O lord, show that he was skilled in all modes of warfare. Indeed, that high-souled one accomplished many difficult feats for my benefit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरम्भाच्चैव युद्धानां यदेष कृतवान् प्रभो।  
@@ -639,6 +733,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My affection for Ghatotkacha, that prince of the Rakshasas is twice that, O Janardana, which I naturally bear towards Sahadeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -686,6 +785,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That mighty-armed one was devoted to me. I was dear to him and he was dear to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य सैन्यानि वार्ष्णेय द्राव्यमाणानि कौरवैः।  
@@ -705,6 +809,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for this that, scorched by grief, O thou of Vrishni's race, I have become so cheerless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -731,6 +840,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, O thou of Vrishni's race, our troops afflicted and routed by the Kauravas. Behold, those mighty car-warriors, viz., Drona and Karna, are contending earnestly in battle. Behold, the Pandava host crushed at dead of night, like an extensive forest of heath by a couple of infuriated elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादृत्य बलं बाह्वोर्भीमसेनस्य माधव।  
@@ -750,6 +864,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Disregarding the might of Bhimasena's son, as also the variety of weapon that Partha bears, the Kauravas are putting forth their prowess, Yonder, Drona and Karna and king Suyodhana, having slain the Rakshasa in battle, are uttering loud roars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +890,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How, O Janardana, when we are alive and thyself too, could Hidimva's son be slain while engaged with the Suta's son?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं वास्मासु जीवत्सु त्वयि चैव जनार्दन।  
@@ -791,6 +915,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having caused a great slaughter amongst us, and in the very sight of Savyasachin, Karna, O Krishna, hath slain Bhimasena's son of great strength, the Rakshasa, Ghatotkacha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदर्थीकृत्य नः सर्वान् पश्यतः सव्यसाचिनः।  
@@ -810,6 +939,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Abhimanyu was slain by the wicked Dhartarashtras, the mighty car-warrior Savyasachin, O Krishna, was not present in that battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -851,6 +985,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We also were all held in check by the illustrious ruler of the Sindhus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपदिष्टो वधोपायः कर्णस्य गुरुणा स्वयम्।  
@@ -870,6 +1009,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drona, with his son (Aswatthaman), became the cause of that act. The preceptor himself told Karna the means of Abhimanyu's slaughter. While Abhimanyu was battling with the sword it was the preceptor himself that cut off that weapon. And while fallen into such distress, Kritavarman most cruelly slew the steeds and the two Parshni drivers (of the boy).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -891,6 +1035,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Other great bowmen then despatched the son of Subhadra. For a little offence, O Krishna, was the ruler of the Sindhus slain by the wielder of Gandiva. O foremost one among the Yadavas, that act did not give me great joy. If the slaughter of foes is just and should be achieved by the Pandavas, then Drona and Karna should have been slain before this. This is what I think.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1068,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull among men, those two are the root of our woes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि शत्रुवधो न्याय्यो भवेत् कर्तुं हि पाण्डवैः ॥ ४६ ॥  
@@ -944,6 +1098,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Obtaining those two (as his allies) in battle, Suyodhana has become confident. Indeed, when it was Drona that should have been slain or the Suta's son with his followers, the mighty-armed Dhananjaya slew the Sindhu king whose connection with the affair was very remote.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -971,6 +1130,13 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The punishment of the Suta's son should certainly by undertaken by me.
+
+I shall, therefore, O hero, now fight for slaying the Suta's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र वध्यो भवेद् द्रोणः सूतपुत्रश्च सानुगः ॥ ४८ ॥  
@@ -997,6 +1163,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty-armed Bhimasena is now engaged with Drona's division.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1027,6 +1198,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words, Yudhishthira quickly proceeded against Karna, holding his formidable bow and blowing his conch fiercely.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ययौ तूर्णं त्वरमाणो युधिष्ठिरः।  
@@ -1047,6 +1223,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, surrounded by a Panchala and Prabhadraka force of a thousand cars, three hundred elephants and five thousand horses, Sikhandin speedily followed in the wake of the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1075,6 +1256,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the mail-clad Panchalas and the Pandavas headed by Yudhishthira beat their drums and blew their conchs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भेरीःसमाजघ्नुः शङ्खान् दध्मुश्च दंशिताः ॥ ५३ ॥  
@@ -1101,6 +1287,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this time Vasudeva of mighty arms, addressing Dhananjaya said, 'Filled with wrath, yonder proceedeth Yudhishthira with great speed from desire of slaying the Suta's son. It is not proper that thou shouldst rely upon him in this.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1131,6 +1322,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words, Hrishikesa quickly urged the steeds. Indeed, Janardana followed in the wake of the king who was now at a distance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा हृषीकेशः शीघ्रमश्वानचोदयत् ।  
@@ -1151,6 +1347,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At that time, seeing Dharma's son, Yudhishthira, whose mind was afflicted by grief and who seemed to be scorched as if by fire, rush with speed from desire of slaying the Suta's son, Vyasa approached him and said these words.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1184,6 +1385,11 @@ _संजयने कहा—_ राजन्! जब रातमें क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, By good luck, Phalguna liveth still although he had encountered Karna in battle. Indeed, Karna had kept his dart, desirous of slaying Savyasachin, O bull of Bharata's race, by good luck Jishnu did not engage in single combat with Karna. Each of them in that case challenging the other, would have shot his celestial weapons on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णमासाद्य संग्रामे दिष्ट्या जीवति फाल्गुनः ॥ ५८ ॥  
@@ -1213,6 +1419,11 @@ _व्यासने कहा—_ राजन्! बड़े सौभा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The weapons of the Suta's son would have been destroyed by Arjuna. The former then afflicted by the latter, would certainly have hurled Indra's dart in that battle. O Yudhishthira! O foremost one of Bharata's race, (if this had come to pass), then great would have been thy grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1247,6 +1458,11 @@ _व्यासने कहा—_ राजन्! बड़े सौभा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O giver of honours, by good luck the Rakshasa hath been slain in battle by the Suta's son. Indeed, Ghatotkacha hath been slain by death himself making the dart of Vasava an instrument only.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या रक्षो हतं युद्धे सूतपुत्रेण मानद।  
@@ -1267,6 +1483,11 @@ _व्यासने कहा—_ राजन्! बड़े सौभा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For thy good it is, O sire, that the Rakshasa hath been slain in battle. Do not yield to anger, O foremost one of Bharata's race, and do not set thy heart on grief. O Yudhishthira, this is the end of all creatures in this world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1295,6 +1516,11 @@ _व्यासने कहा—_ राजन्! बड़े सौभा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Uniting with thy brothers and all the illustrious kings (of the host), fight with the Kauravas in battle, O Bharata!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1326,6 +1552,11 @@ _व्यासने कहा—_ राजन्! बड़े सौभा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the fifth day from this, the earth will be thine. O tiger among men, always think of virtue. With a cheerful heart, O son of Pandu, practise kindness (to all creatures), penances, charity, forgiveness, and truth. Victory is there where righteousness is.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं च पुरुषव्याघ्र धर्ममेवानुचिन्तय।  
@@ -1351,6 +1582,13 @@ _व्यासने कहा—_ राजन्! बड़े सौभा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words unto the son of Pandu, Vyasa made himself invisible there and then.'" [^g7_7_183_5_n1]
+
+[^g7_7_183_5_n1]: 66 is a triplet in the Bengal texts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

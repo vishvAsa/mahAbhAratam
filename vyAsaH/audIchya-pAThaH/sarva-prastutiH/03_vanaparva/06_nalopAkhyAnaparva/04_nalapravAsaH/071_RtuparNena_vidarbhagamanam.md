@@ -29,6 +29,11 @@ title_full = "071 राजा ऋतुपर्णका विदर्भद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa continued, 'Having heard the words of Sudeva king Rituparna, soothing Vahuka with gentle words, said, 'O Vahuka, thou art well-skilled in training and guiding horses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा वचः सुदेवस्य ऋतुपर्णो नराधिपः।  
@@ -61,6 +66,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If it pleases thee, I intend to go to Damayanti's Swayamvara in course of a single day.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदर्भान् यातुमिच्छामि दमयन्त्याः स्वयंवरम्।  
@@ -81,6 +91,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, O son of Kunti, by that king, Nala felt his heart to be bursting in grief. And the high-souled king seemed to burn in sorrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्य कौन्तेय तेन राज्ञा नलस्य ह।  
@@ -100,6 +115,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he thought within himself, 'Perhaps Damayanti in doing this is blinded by sorrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +164,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, perhaps, she hath conceived this magnificent scheme for my sake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +217,13 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, cruel is the deed that the innocent princess of Vidarbha intends to do, having been deceived by my sinful and low self of little sense. It is seen in the world that the nature of woman is inconstant. My offence also hath been great; perhaps she is acting so, because she hath no longer any love for me owing to my separation from her. Indeed, that girl of slender waist, afflicted with grief on my account and with despair, will not certainly do anything of the kind, when especially, she is the mother of offspring (by me). However whether this is true or false, I shall ascertain with certitude by going thither. I will, therefore, accomplish Rituparna's and my own purpose also.' Having resolved thus in his mind, Vahuka, with his heart in sorrow, spake unto king Rituparna, with joined hands, saying, 'O monarch, I bow to thy behest, and, O tiger among men, I will go to the city of the Vidarbhas in a single day.
+
+O king!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति निश्चित्य मनसा बाहुको दीनमानसः।  
@@ -214,6 +246,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O monarch, at the command of the royal son of Bhangasura, Vahuka went to the stables and began to examine the horses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परीक्षामश्वानां चक्रे राजन् स बाहुकः।  
@@ -234,6 +271,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And repeatedly urged by Rituparna to make haste, Vahuka after much scrutiny and careful deliberation, selected some steeds that were lean-fleshed, yet strong and capable of a long journey and endued with energy and strength of high breed and docility, free from inauspicious marks, with wide nostrils and swelling cheeks, free from faults as regards the ten hairy curls, born in (the country of) Sindhu, and fleet as the winds. And seeing those horses, the king said somewhat angrily, 'What is this, that thou wishest to do? Thou shouldst not jest with us. How can these horses of mine, weak in strength and breath, carry us?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +319,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 तेजः कान्तिविशेषः बलं शक्तिः कुलं जातिविशेषः । शीलं सादिचित्तानुसारिता हीनैर्लक्षणैः शतपदीप्रभृतिभिर्वर्जितान् । प्रोथं नासिका । हनुः अधरं मुखफलकम् ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पृथुप्रोथान्महाहनून् इत्यत्र ऽस्त्रियां स्फिजौ कटिः प्रोथ उपस्थो वक्ष्यमाणयोःऽ इत्यभिधानात् पृथुः पुष्टः प्रोथः कटिप्रदेशः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -286,6 +333,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And how shall we be able to go this long way by help of these?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +387,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 ते त्वया न विप्रलब्धव्याः न वञ्चनीयाः । बलं भारसाहिष्णुता । प्राणो वेगवत्ता । वक्ष्यन्ति वहनं करिष्यन्ति । अध्वानं निःशब्दं महत् अतिदूरे दमयन्त्याः पुनर्भूत्वात्तद्वरणे महती लज्जा तथा च अवृते महत्तरा लज्जेति प्रच्छन्नतयैव तत्र गतमपि वेगवशादगतमिव यथा भवति तथा गन्तव्यमिति भावः ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वक्ष्यन्तीमे हयोत्तमा इत्यत्र वक्ष्यन्ति वहिष्यन्ति ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -349,6 +406,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vahuka replied, 'Each of these horses bears one curl on his forehead, two on his temples, four on his sides, four on his chest, and one on his back.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +438,11 @@ _बाहुकने कहा—_ राजन्! ललाटमें ए�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, these steeds will be able to go to the country of the Vidarbhas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +493,13 @@ _ऋतुपर्ण बोले—_ बाहुक! तुम अश्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, O king, thou thinkest of choosing others, point them out and I shall yoke them for thee.' Rituparna rejoined, 'O Vahuka, thou art versed in the science of horses and art also skillful (in guiding them). Do thou speedily yoke those that thou thinkest to be able.' Thereupon the skillful Nala yoked upon the car four excellent steeds of good breed that were, besides, docile and fleet.
+
+And after the steeds had been yoked, the king without loss of time mounted upon the car, when those best of horses fell down upon the ground on their knees. Then, O king, that foremost of men, the blessed king Nala began to soothe horses endued with energy and strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +563,11 @@ _ऋतुपर्ण बोले—_ बाहुक! तुम अश्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And raising them up with the reins and making the charioteer Varshneya sit on the car, he prepared to set out with great speed. And those best of steeds, duly urged by Vahuka, rose to the sky, confounding the occupant of the vehicle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रश्मिभिश्च समुद्यम्य नलो यातुमियेष सः।  
@@ -516,6 +595,11 @@ _ऋतुपर्ण बोले—_ बाहुक! तुम अश्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding those steeds gifted with the speed of the wind thus drawing the car, the blessed king of Ayodhaya was exceedingly amazed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु दृष्ट्वा तानश्वान् वहतो वातरंहसः।  
@@ -538,6 +622,11 @@ _ऋतुपर्ण बोले—_ बाहुक! तुम अश्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And noticing the rattle of the car and also the management of the steeds, Varshneya reflected upon Vahuka's skill in guiding horses. And he thought, 'Is he Matali, the charioteer of the king of the celestials? I find the same magnificent indications in the heroic Vahuka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथघोषं तु तं श्रुत्वा हयसंग्रहणं च तत्।  
@@ -559,6 +648,11 @@ _ऋतुपर्ण बोले—_ बाहुक! तुम अश्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, hath Salihotra versed in the science of horses taken this human shape so beautiful?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +679,11 @@ _ऋतुपर्ण बोले—_ बाहुक! तुम अश्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, is it king Nala the reducer of hostile towns that hath come here?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उताहोस्विद् भवेद् राजा नलः परपुरंजयः।  
@@ -604,6 +703,11 @@ _ऋतुपर्ण बोले—_ बाहुक! तुम अश्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, it may be that this Vahuka knoweth the science that Nala knoweth, for I perceive that the knowledge of Vahuka is equal to that of Nala.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +729,11 @@ _ऋतुपर्ण बोले—_ बाहुक! तुम अश्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Further, Vahuka and Nala are of the same age. This one, again, may not be Nala of high prowess, but somebody of equal knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि चेदं वयस्तुल्यं बाहुकस्य नलस्य च।  
@@ -644,6 +753,11 @@ _ऋतुपर्ण बोले—_ बाहुक! तुम अश्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Illustrious persons, however, walk this earth in disguise in consequence of misfortune, or agreeably to the ordinance of the scriptures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -685,6 +799,11 @@ _ऋतुपर्ण बोले—_ बाहुक! तुम अश्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That this person is of unsightly appearance need not change my opinion; for Nala, I think, may even be despoiled of his personal features. In respect of age this one equals Nala. There is difference, however, in personal appearance. Vahuka, again is endued with every accomplishment. I think, therefore, he is Nala.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयःप्रमाणं तत्तुल्यं रूपेण तु विपर्ययः।  
@@ -709,6 +828,11 @@ _ऋतुपर्ण बोले—_ बाहुक! तुम अश्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having thus reasoned long in his mind, O mighty monarch, Varshneya, the (former) charioteer of the righteous Nala, became absorbed in thought.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -735,6 +859,11 @@ _ऋतुपर्ण बोले—_ बाहुक! तुम अश्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that foremost of kings Rituparna, also, beholding the skill of Vahuka in equestrian science experienced great delight, along with his charioteer Varshneya. And thinking of Vahuka's application and ardour and the manner of his holding the reins, the king felt exceedingly glad.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

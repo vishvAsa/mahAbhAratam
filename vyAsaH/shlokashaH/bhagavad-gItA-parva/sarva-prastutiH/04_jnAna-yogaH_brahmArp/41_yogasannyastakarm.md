@@ -40,6 +40,11 @@ title = "41 योगसन्न्यस्तकर्माणञ्"
 
 4.41 The countless ancient Karmas which constitute the cause of bondage, do not bind him who has renounced actions through Karma Yoga in the manner explained before, who has sundered all doubts concerning the self by the knowledge of the self in the manner explained before, and who is of steady mind, i.e., unshakable, with the mind focussed steadily on the meaning that has been forth.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'No deeds bind him, Dhanañjayafootnote{Arjuna, (see note, 2, p. 70).}!, whose works are yoga-dedicated, whose doubts are wisdom-cut, whose mind is firmly-fixt'
+</details>
 </details>
 
 </div>
@@ -156,6 +161,7 @@ gets ruined-
 हे धनंजय।
 </details>
 
+
 <details><summary>रामरायः - ४१</summary>
 
 योगेति। ज्ञानसञ्छिन्नसंशयम् अत एव योगसन्न्यस्तकर्माणमात्मवन्तं, हे धनञ्जय! कर्माणि न निबध्नन्ति धर्माधर्माख्यानि कर्माणीत्यन्वयः। आत्मा मनः, तद्वान् आत्मवान् , तमात्मवन्तम्। ननु न हि कस्यापि मनोऽभावोऽस्ति, येनात्मवन्तमित्युच्येतेत्यत आह—अप्रमत्तमिति। [^१_२५७]प्रशंसायां मतुब्विधानात् आत्मवन्तं प्रशस्तमनसमित्यर्थः। मनसः प्राशस्त्यं च प्रमादाभावप्रयुक्तमेवे- त्यभिप्रेत्याह— अप्रमत्तमिति। अवहितमनस्कमित्यर्थः। मनोधर्मस्य प्रमादाभावस्य पुरुषे आरोपादुक्तम् अप्रमत्तमिति। न हि वस्तुतः पुरुषस्य प्रमादादिधर्मवत्ता, निर्धर्मकात्मस्वरूपत्वात् पुरुषस्य। गुणचेष्टाः सत्त्वादिगुणकृतनिग्रहादिचेष्टाः रज्जवः पशुमिव कर्माणि पुरुषं न निबध्नन्तीति वक्तुमयुक्तत्वादाह— अनिष्टादीति। अनिष्टादिरूपफलारम्भद्वारा पुरुषं न निबध्नन्तीत्यर्थः। 
@@ -165,6 +171,23 @@ gets ruined-
 [^१_२५७]:  भूमनिन्दाप्रशंसासु नित्ययोगेऽतिशायने। संसर्गेऽस्ति विवक्षायां भवन्ति मतुबादयः॥
 
 [[२५७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Him who has renounced actions by Yoga, whose doubts have been cloven asunder by wisdom, who is self-possessed, actions bind not, O Dhanamjaya.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+योगेति । ज्ञानसंछिन्नसंशयं ज्ञानं परावरयोरखण्डैकरसत्वसंदर्शनलक्षणं तेन ज्ञानेन निरन्तरसमाधिनिष्पन्नाप्रतिबद्धभावेन संछिन्ना निःशेषं निर्मूलिताः संशयाः, मोक्षः कर्मणा वा ज्ञानेन वा, ज्ञानं च परोक्षं वाऽपरोक्षं वा, मोक्षो ज्ञानेन सिद्ध्यति वा नवेत्येवमादयः सर्वे यस्य तं ज्ञानसंछिन्नसंशयमत एव योगसंन्यस्तकर्माणं ‘सर्वमिदमहं च ब्रह्मैव’ इति सर्वस्य जगतः स्वस्य च ब्रह्ममात्रत्वदर्शनं योगस्तेन संन्यस्तानि विश्लेषितानि, सम्यङ्नितरामस्तानी ब्रह्मणि ब्रह्मात्मना लयं गतानीति वा कर्माणि संचितान्यागामीनि च सर्वाणि यस्य तं योगसंन्यस्तकर्माणमात्मवन्तमप्रमत्तं । यद्वात्मैव बहिरन्तः सर्वत्र वृत्तेर्विषयत्वेनास्यास्ति नान्यदित्यात्मवान् तमात्मवन्तं ब्रह्मविदं कर्माणि स्वप्नवदाभासरूपाणि शरीरयात्रामानैकप्रयोजनानि देहचेष्टारूपाणि योगाग्निन्निर्दग्धत्वान्निर्वर्याणि न निबध्नन्ति बन्धाय न कल्पन्ते । शुक्तिदृष्टया रजतप्रत्ययवद्ब्रह्मदृष्टया विनश्यन्तीत्यर्थः । एतेन ब्रह्मविदां यतीनां योगेनैव सर्वकर्मसंन्यासः कर्तव्यः कर्मणामबन्धकत्वायेति सूचितं भवति ।  
+यथा ब्रह्मवित्तमो ज्ञानसंछिन्नसंशयत्वायोगांन्यस्तसर्वकर्मा सन् कर्मबन्धनिर्मुक्तस्तथा त्वमपि ज्ञानसंछिन्नसंशयो भूत्वा योगसंन्यस्तकर्मा सन् कर्मनिष्ठो भवेत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+योगेति । हे धनंजय ! मदाराधनलक्षणनिष्कामकर्मानुष्ठानजनितचित्तशुद्ध्यनन्तरभावि प्रत्यगभिन्नब्रह्मदर्शनं ज्ञानम्, तेन संछिन्नः संशयो यस्य तं ज्ञानसंछिन्नसंशयम्; निर्विभागसत्तासामान्यब्रह्मापरोक्षदर्शनं योगः, तेनैव संन्यस्तानि गलितानि देहेन्द्रियचेष्टारूपाणि कर्माणि यस्य तं योगसंन्यस्तकर्माणम्, अखण्डसमाधियोगेन स्वरूपाच्च्युत आत्मा ऽन्तःकरणं यस्य तमात्मवन्तमप्रमत्तं ब्रह्मात्मनिष्ठं परारोपितशरीरधारणमात्रप्रयोजनदेहेन्द्रियादिव्यापारात्मकानि कर्माणि न निबध्नन्ति, न पुनर्जन्मादिफलमारभन्त इत्यर्थः ; ‘क्षीयन्ते चास्य कर्माणि’ इति श्रुतेः ।  
+यस्माद्योगद्वयविषयसंशयवान्विनश्यति यस्मात्तद्विपर्ययवान् कर्मभिर्ननिबध्यते तस्मात् स्वपुरुषार्थप्रतिबन्धकसंशयश्छेत्तव्यः इति निगमयति—
 </details>
 </details>
 
@@ -182,6 +205,11 @@ gets ruined-
 
 ॥4.41॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Him whose heart is set on the Lord and actions are offered to Him, whose doubts are dispelled (lit. cut) by wisdom, whose master is the Supreme Lord,—him actions do not bind, O Dhananjaya, (i.e., he attains release).
+</details>
 </details>
 
 </div>
@@ -197,6 +225,21 @@ gets ruined-
 <details><summary>शङ्करनारायणः</summary>
 
 4.41 Yoga-etc. Renunciation of actions becomes possible only through Yoga and not otherwise. This has been discussed also \[in the seel\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+योगसंन्यस्तकर्माणं ज्ञानसंच्छिन्नसंशयम् ।  
+आत्मवन्तं न कर्माणि निबध्नन्ति धनञ्जय ॥ ४१ ॥
+
+योगेन यथोक्तेन ज्ञानसंस्कृतकर्मसमाधिना संन्यस्तानि  
+अनित्यसुखात्मकफलाभिसन्धिविरहात् त्यक्तानि क्रियमाणानि एव
+
+प्. ११५) तिरस्कृतानि कर्माणि येन तादृशं, तथा ज्ञानेन  
+सदसत्पदार्थनिश्चयप्रतिपत्तिरूपेण यथोक्तेन बोधेन संच्छिन्नो  
+निकृत्तमूलः संशयः सन्देहो येन तं तादृशम्, अत एव  
+सत्यात्मप्रतिपत्तिवशात् आत्मवन्तं न कर्माणि शुभाशुभानि  
+निबध्नन्ति सुखदुःखलक्षणफलदानेन न स्वतस्त्रीकुर्वन्ति ॥ ४१ ॥
 </details>
 </details>
 
@@ -277,6 +320,16 @@ actions through Yoga; who has cut off his doubts by the sword of knowledge; and 
 ज्ञानसंछिन्नसंशयम् one whose doubts are rent asunder by knowledge;
 आत्मवन्तम् possessing the self; न not; कर्माणि actions; निबध्नन्ति bind;
 धनञ्जय O Dhananjaya.Commentary Sri Madhusudana Sarasvati explains Atmavantam as always watchful.He who has attained to Selfrealisation renounces all actions by means of Yoga or the knowledge of Brahman. As he is established in the knowledge of the identity of the individual soul with the,Supreme Soul; all his doubts are cut asunder. Actions do not bind him as they are burnt in the fire of wisdom and as he is always watchful over himself. (Cf.II.48III.9IV.20)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+(But) he who has renounced (the fruit of) actions through Yoga, whose doubts have been destroyed by knowledge, and who is self-possessed, O Dhananjaya (Arjuna), is not bound by actions.
+</details>
+
+<details><summary>Telang</summary>
+
+Actions, O Dhanañgaya! do not fetter one who is self-possessed, who has renounced action by devotion, and who has destroyed misgivings by knowledge.
 </details>
 </details>
 

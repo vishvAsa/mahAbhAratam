@@ -35,6 +35,11 @@ title_full = "167 भीष्मके अन्त्येष्टि-सं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Then the royal son of Kunti, having duly honoured the citizens and the inhabitants of the province, dismissed them to their respective homes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुन्तीसुतो राजा पौरजानपदं जनम्।  
@@ -160,6 +165,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandava king then consoled these women, who had lost their heroic husbands and sons in the battle, with abundant gift of wealth. Having recovered his kingdom, Yudhishthira of great wisdom caused himself to be duly installed on the throne. That foremost of men then assured all his subjects by diverse acts of good will. That foremost of righteous men then set himself to earn the substantial blessing of the Brahmanas, of the foremost military officers, and the leading citizens. The blessed monarch having passed fifty nights in the capital recollected the time indicated by his grandsire as the hour of his departure from this world. Accompanied by a number of priests he then set out of the city named after the elephant, having seen that the sun ceasing to go southwards had begun to proceed in his northward course. Yudhishthira the son of Kunti took with him a large quantity of clarified butter and floral garlands and scents and silken cloths and excellent sandalwood and Aquilaria Agallocha and dark sloe wood, for cremating the body of Bhishma. Diverse kinds of costly garlands and gems also were among those stores.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घृतं माल्यं च गन्धांश्च क्षौमाणि च युधिष्ठिरः।  
@@ -188,6 +198,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Placing Dhritarashtra ahead and queen Gandhari celebrated for her virtues, and his own mother Kunti and all his brothers also, Yudhishthira of great intelligence, accompanied by Krishna and Vidura of great wisdom, as also by Yuyutsu and Yuyudhana, and by his other relatives and followers forming a large train, proceeded, his praises hymned the while by eulogists and bards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रं पुरस्कृत्य गान्धारीं च यशस्विनीम्।  
@@ -211,6 +226,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sacrificial fires of Bhishma were also borne in the procession. Thus accompanied, the king set out from his city like a second chief of the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +259,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon he came upon the spot where the son of Santanu was till lying on his bed of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निश्चक्राम पुरात् तस्माद् यथा देवपतिस्तथा।  
@@ -258,6 +283,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He beheld his grandsire waited upon with reverence by Parasara's son Vyasa of great intelligence, by Narada, O royal sage, by Devala and Asita, and also by the remnant of unslain kings assembled from various parts of the country.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +377,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the king saw that his high-souled grandsire, as he lay on his heroic bed, was guarded on all sides by the warriors appointed for that duty. Alighting from his car, King Yudhishthira with his brothers saluted his grandsire, the chastiser of all foes. They also saluted the Rishis with the island-born Vyasa at their head. They were saluted in return by them. Accompanied by his priests each of whom resembled the grandsire Brahman himself, as also by his brothers, Yudhishthira of unfading glory then approached that spot whereon Bhishma lay on his bed of arrows surrounded by these reverend Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋत्विग्भिर्ब्रह्मकल्पैश्च भ्रातृभिः सह धर्मजः।  
@@ -369,6 +404,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then king Yudhishthira the just, at the head of his brothers, addressed that foremost one of Kuru's race, viz., the son of the River Ganga, as he lay on that bed of his, saying, 'I am Yudhishthira, O king!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरोऽहं नृपते नमस्ते जाह्नवीसुत।  
@@ -388,6 +428,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Salutations to thee, O son of the River Janhavi! If thou hearest me still, tell me what I am to do for thee! Bearing with me thy sacrificial fires, I have come here, O king, and wait upon thee at the hour indicated!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +454,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Preceptors of all branches of learning, Brahmanas, Ritwiks, all my brothers, thy son, viz., king Dhritarashtra of great energy, are all here with my counsellors as also Vasudeva of great prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रश्च ते महातेजा धृतराष्ट्रो जनेश्वरः।  
@@ -429,6 +479,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The remnant of unslain warriors, and all the denizens of Kurujangala, are also here. Opening thy eyes, O chief of Kuru's race, do thou behold them!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतशिष्टाश्च राजानः सर्वे च कुरुजांगलाः।  
@@ -448,6 +503,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever should be done on this occasion has all been arranged and provided for by me. Indeed, at this hour which thou hadst indicated, all things have been kept ready!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +533,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed by Kunti's son of great intelligence, the son of Ganga opened his eyes and saw all the Bharatas assembled there and standing around him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +579,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty Bhishma then, taking the strong hand of Yudhishthira, addressed him in a voice deep as that of the clouds. That thorough master of words said, 'By good luck, O son of Kunti, thou hast come here with all thy counsellors, O Yudhishthira! The thousand-rayed maker of day, the holy Surya has begun his northward course. I have been lying on my bed here for eight and fifty nights.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या प्राप्तोऽसि कौन्तेय सहामात्यो युधिष्ठिर।  
@@ -540,6 +610,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Stretched on these sharp-pointed arrows I have felt this period to be as long as if it was a century.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टपञ्चाशतं रात्र्यः शयानस्याद्य मे गताः।  
@@ -559,6 +634,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Yudhishthira, the lunar month of Magha has come. This is, again, the lighted fortnight and a fourth part of it ought by this (according to my calculations) be over.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +665,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said so unto Yudhishthira the son of Dharma, Ganga's son Bhishma then saluted Dhritarashtra and said unto him as follows.'
+
+"Bhishma said, 'O king, thou art well-conversant with duties. All thy doubts, again, relating to the science of wealth have been well-solved. Thou hast waited upon many Brahmanas of great learning. The subtle sciences connected with the Vedas, all the duties of religion, O king, and the whole of the four Vedas, are well-known to thee! Thou shouldst not grieve, therefore, O son of Kuru! That which was pre-ordained has happened. It could not be otherwise. Thou hast heard the mysteries relating to the deities from the lips of the island-born Rishi himself. Yudhishthira and his brothers are morally as much thy sons as they are the sons of Pandu. Observant of the duties of religion, do thou cherish and protect them. In their turn, they are always devoted to the service of their seniors. King Yudhishthira the just is pure-souled. He will always prove obedient to thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु गाङ्गेयो धर्मपुत्रं युधिष्ठिरम्।  
@@ -609,6 +696,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I know that he is devoted to the virtue of compassion or abstention from injury. He is devoted to his seniors and preceptors. Thy sons were all wicked-souled. They were wedded to wrath and cupidity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +768,11 @@ _भीष्मजी बोले—_ राजन्! तुम धर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Overwhelmed by envy, they were all of wicked behavior.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा पाण्डोः सुता राजंस्तथैव तव धर्मतः।  
@@ -716,6 +813,11 @@ _भीष्मजी बोले—_ राजन्! तुम धर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee not to grieve for them!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव पुत्रा दुरात्मानः क्रोधलोभपरायणाः।  
@@ -740,6 +842,11 @@ _भीष्मजी बोले—_ राजन्! तुम धर्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having said this much unto Dhritarashtra of great wisdom, the Kuru hero then addressed Vasudeva of mighty arms.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +873,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'O holy one, O god of all gods, O thou that art worshipped by all the deities and Asuras, O thou that didst cover the three worlds with three steps of thine, salutations to thee, O wielder of the conch, the discus, and the mace!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् देवदेवेश सुरासुरनमस्कृत ।  
@@ -786,6 +898,11 @@ _भीष्मजी बोले—_ भगवन्! देवदेवे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art Vasudeva, thou art of golden body, thou art the one Purusha (or active agent), thou art the creator (of the universe), thou art of vast proportions. Thou art Jiva. Thou art subtle. Thou art the Supreme and eternal Soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवो हिरण्यात्मा पुरुषः सविता विराट्।  
@@ -805,6 +922,11 @@ _भीष्मजी बोले—_ भगवन्! देवदेवे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, O lotus-eyed one, rescue me, O foremost of all beings!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -831,6 +953,11 @@ _भीष्मजी बोले—_ भगवन्! देवदेवे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, give me permission, O Krishna, to depart from this world, O thou that art Supreme felicity, O foremost of all beings! The sons of Pandu should ever be protected by thee. Thou art, indeed, already their sole refuge. Formerly, I spoke to the foolish Duryodhana of wicked understanding that thither is Righteousness where Krishna is, and that there is victory where Righteousness is. I further counselled him that relying on Vasudeva as his refuge, he should make peace with the Pandavas. Indeed, I repeatedly told him, 'This is the fittest time for thee to make peace! The foolish Duryodhana of wicked understanding, however, did not do my bidding. Having caused a great havoc on earth, at last, he himself laid down his life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्ष्याश्च ते पाण्डवेया भवान् येषां परायणम्।  
@@ -856,6 +983,11 @@ _भीष्मजी बोले—_ भगवन्! देवदेवे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thee, O illustrious one, I know to be that ancient and best of Rishis who dwelt for many years in the company of Nara, in the retreat of Vadari.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वां तु जानाम्यहं देवं पुराणमृषिसत्तमम्।  
@@ -876,6 +1008,11 @@ _भीष्मजी बोले—_ भगवन्! देवदेवे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The celestial Rishi Narada told me this, as also Vyasa of austere penances. Even they have said unto me that. Thyself and Arjuna are the old Rishis Narayana and Nara born among men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा मे नारदः प्राह व्यासश्च सुमहातपाः।  
@@ -895,6 +1032,11 @@ _भीष्मजी बोले—_ भगवन्! देवदेवे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, O Krishna, grant me leave, I shall cast off my body. Permitted by thee, I shall attain to the highest end!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -921,6 +1063,11 @@ _भीष्मजी बोले—_ भगवन्! देवदेवे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'I give thee leave, O Bhishma! Do thou, O king, attain to the status of the Vasus, O thou of great splendour, thou hast not been guilty of a single transgression in this world. O royal sage, thou art devoted to thy sire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुजानामि भीष्म त्वां वसून् प्राप्नुहि पार्थिव।  
@@ -940,6 +1087,13 @@ _भगवान् श्रीकृष्णने कहा—_ पृथ्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art, therefore, like a second Markandeya! It is for that reason that death depends upon thy pleasure even as thy slave expectant of reading thy pleasure!'
+
+"Vaisampayana continued, 'Having said these words, the son of Ganga once more addressed the Pandavas headed by Dhritarashtra, and other friends and well-wishers of his, 'I desire to cast off my lifebreaths. It behoveth you to give me leave. Ye should strive for attaining to truth. Truth constitutes the highest power. Ye should always live with Brahmanas of righteous conduct, devoted to penances, ever abstaining from cruel behaviour, and who have their souls under control!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1033,6 +1187,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words unto his friends and embraced them all, the intelligent Bhishma once more addressed Yudhishthira, saying, 'O king, let all Brahmanas, especially those that are endued with wisdom, let them who are preceptors, let those who are priests capable of assisting as sacrifices, be adorable in thy estimation.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -109,6 +109,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'When three-fourths of that night had worn away, the battle, O king, once more commenced between the Kurus and the Pandavas. Both sides were elated with joy. Soon after, Aruna, the charioteer of Surya, weakening the splendour of the moon, appeared, causing the welkin to assume a coppery hue. The east was soon reddened with the red rays of the sun that resembled a circular plate of gold. Then all the warriors of the Kuru and the Pandava hosts, alighting from cars and steeds and vehicles borne by men, stood, with joined hands, facing the sun, and uttered the prayers of the twilight of dawn.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथाश्वांश्च मनुष्ययाना-  
@@ -130,6 +135,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Kuru army having been divided into two bodies, Drona, with Duryodhana before him, proceeded (with one of those divisions) against the Somakas, the Pandavas, and the Panchalas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +167,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the Kuru host divided into two bodies, Madhava addressed Arjuna and said, 'Keeping thy foes to thy left, place this division (commanded by Drona) to thy right.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वैधीकृतान् कुरून् दृष्ट्वा माधवोऽर्जुनमब्रवीत्।  
@@ -177,6 +192,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Obedient to the counsels of Madhava in respect of the Kurus, Dhananjaya moved to the left of those two mighty bowmen, viz., Drona, and Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स माधवमनुज्ञाय कुरुष्वेति धनंजयः।  
@@ -196,6 +216,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Understanding the intentions of Krishna, that subjugator of hostile cities, viz., Bhimasena, addressing Partha who was then staying at the van of battle, said these words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +246,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhimasena said, 'O Arjuna, O Vibhatsu, listen to these words of mine. The time for that object for which Kshatriya ladies bring forth sons has now come.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +299,11 @@ _भीमसेन बोले—_ अर्जुन! अर्जुन! ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If at such a time thou dost not strive to win prosperity, thou shalt then act meanly like a veritable wretch. Putting forth thy prowess, pay the debt thou owest to Truth, Prosperity, Virtue, and Fame! O foremost of warriors, pierce this division, and keep these to thy right.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यश्रीधर्मयशसां वीर्येणानृण्यमाप्नुहि ।  
@@ -294,6 +329,11 @@ _भीमसेन बोले—_ अर्जुन! अर्जुन! ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Thus urged by Bhima and Kesava, Savyasachin prevailing over Drona and Karna, began to resist the foe all round.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सव्यसाची भीमेन चोदितः केशवेन च।  
@@ -314,6 +354,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many foremost of Kshatriyas (among the Kurus), putting forth all their prowess, failed to withstand Arjuna who advanced at the very van of his troops, and who, like a raging conflagration, was consuming the foremost ones among his foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +386,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Duryodhana and Karna, and Sakuni, the son of Suvala, covered Kunti's son, Dhananjaya, with showers of shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +444,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Baffling the weapons of all those warriors, that foremost of all persons well-skilled in weapons, O monarch, covered them (in return) with his shafts. Aiming at their weapons with his (and thus baffling them all), Arjuna, endued with great lightness of hand and possessing a complete control over his senses, pierced every one of those warriors with ten keen-pointed shafts. The welkin was then covered with dust. Thick showers of arrows fell. Darkness set in, and a loud and terrible uproar arose. When such was the state of things, neither the welkin, nor the earth, nor the points of the compass, could any longer be seen. Stupefied by the dust, all the troops became blind. Neither the foe, O king, nor we, could distinguish each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रैरस्त्राणि संवार्य लघुहस्तो जितेन्द्रियः ॥ १६ ॥  
@@ -445,6 +500,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this reason, the kings began to fight, guided by conjecture and the names they uttered.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +558,13 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deprived of their cars, car-warriors, O king, encountering one another, lost all order and became a tangled mass.
+
+Their steeds killed and drivers slain, many of them, becoming inactive, preserved their lives and looked exceedingly affrighted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरथा रथिनो राजन् समासाद्य परस्परम् ॥ २० ॥  
@@ -523,6 +590,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slain steeds with riders deprived of lives were seen to lie on slain elephants as if stretched on mountain-breasts. Then Drona, moving away from that battle towards the north took up his station there., and seemed to resemble a smokeless fire. Beholding him move away from the battle towards the north, the Pandava troops, O king, began to tremble.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -628,6 +700,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, beholding Drona resplendent and handsome and blazing with energy, the enemy, inspired with fright became pale and wavered on the field, O Bharata!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्राजमानं श्रिया युक्तं ज्वलन्तमिव तेजसा ॥ २५ ॥  
@@ -653,6 +730,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While summoning the hostile army to battle, and looking like an elephant in rut, the enemy became perfectly hopeless of vanquishing him, like the Danavas hopeless of vanquishing Vasava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +788,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some among them became perfectly cheerless, and some, endued with energy, became inspired with wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हस्तैर्हस्ताग्रमपरे प्रत्यपिंषन् नराधिपाः ॥ २८ ॥  
@@ -731,6 +818,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some were filled with wonder, and some became incapable of brooking (the challenge). And some of the kings squeezed their hands, and some deprived of their senses by rage, bit their lips. And some whirled their weapons, and some rubbed their arms; and some, possessed of great energy and souls under complete control, rushed against Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -758,6 +850,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Panchalas particularly, afflicted with the shafts of Drona, O monarch, though suffering great pain, continued to contend in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चालास्तु विशेषेण द्रोणसायकपीडिताः ॥ ३० ॥  
@@ -783,6 +880,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Drupada and Virata proceeded, in that battle, against Drona, that invincible warrior, who was thus careering on the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -810,6 +912,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O king, the three grandsons of Drupada, and those mighty bowmen, viz., the Chedis, also proceeded against Drona in that encounter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदस्य ततः पौत्रास्त्रय एव विशाम्पते ॥ ३२ ॥  
@@ -835,6 +942,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drona, with three sharp shafts, took the lives of the three grandsons of Drupada. Deprived of lives, the princes fell down on the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +974,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drona next vanquished in that battle the Chedis, the Kaikeyas, and the Srinjayas. That mighty car-warrior, viz., the son of Bharadwaja, then vanquished all Matsyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणोऽजयद् युद्धे चेदिकैकेयसृञ्जयान् ॥ ३४ ॥  
@@ -888,6 +1005,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Drupada, filled with wrath, and Virata, in that battle, shot showers of shafts, O king, at Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु द्रुपदः क्रोधाच्छरवर्षमवासृजत् ॥ ३५ ॥  
@@ -913,6 +1035,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Baffling that arrowy shower, Drona, that grinder of Kshatriyas, covered both Drupada and Virata with his shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -966,6 +1093,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Shrouded by Drona, both those warriors, with rage, began to pierce him on the field of battle with their arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणो महाराज क्रोधामर्षसमन्वितः ॥ ३८ ॥  
@@ -992,6 +1124,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Drona, O monarch, filled with wrath and desire of revenge, cut off, with a couple of broad-headed shafts, the bows of both his antagonists.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विराटः कुपितः समरे तोमरान् दश ॥ ३९ ॥  
@@ -1017,6 +1154,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Virata, filled with wrath, sped in that encounter ten lances and ten shafts at Drona from desire of slaying him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1070,6 +1212,13 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Drupada, in anger, hurled at Drona's car a terrible dart made of iron and decked with gold and resembling a large snake. Drona cut off, with a number of sharp and broad-headed arrows, those ten lances (of Virata), and with certain other shafts that dart (of Drupada) decked with gold and stones of lapis lazuli.
+
+Then that grinder of foes, viz., the son of Bharadwaja, with a couple of well-tempered and broad-headed shafts, despatched both Drupada and Virata unto the abode of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणः सुपीताभ्यां भल्लाभ्यामरिमर्दनः ॥ ४२ ॥  
@@ -1098,6 +1247,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon the fall of Virata and Drupada, and the slaughter of the Kshatriyas, the Chedis, the Matsyas, and the Panchalas, and upon the fall of those three heroes, viz., the three grandsons of Drupada, the high-souled Dhrishtadyumna, beholding those feats of Drona, became filled with rage and grief, and swore in the midst of all the ear-warriors, saying, 'Let me lose merits of all my religious acts as also my Kshatriya and Brahma energy, if Drona escape me today with life, or if he succeed in vanquishing me!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1191,6 +1345,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having taken that oath in the midst of all the bowmen, that slayer of hostile heroes, viz., the prince of the Panchalas, supported by his own division, advanced against Drona. The Panchalas then began to strike Drona from one side, and Arjuna from another. Duryodhana, and Karna, and Sakuni, the son of Suvala, and the uterine brothers of Duryodhana (stationed), according to their precedence, began to protect Drona in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चालास्त्वेकतो द्रोणमभ्यघ्नन् पाण्डवैः सह।  
@@ -1218,6 +1377,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drona being thus protected in battle by those illustrious warriors, the Panchalas though struggling vigorously, could not even gaze at him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्ष्यमाणं तथा द्रोणं सर्वैस्तैस्तु महारथैः ॥ ४९ ॥  
@@ -1243,6 +1407,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Bhimasena, O sire, became highly angry with Dhrishtadyumna and, O bull among men, that son of Pandu pierced Dhrishtadyumna with these fierce words:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1274,6 +1443,11 @@ _संजय कहते हैं—_ राजन्! भगवान् श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhimasena said, 'What man is there who being regarded as a Kshatriya and who taking his birth in the race of Drupada and who being the foremost of all persons possessing a knowledge of weapons, would only thus look at his foe stationed before him? What man having seen his sire and son slain, and especially, having sworn such an oath in the midst of the king, would thus be indifferent to his enemy? Yonder stands Drona like a fire swelling with its own energy. Indeed, with bow and arrows constituting his fuel, he is consuming with his energy all the Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1333,6 +1507,11 @@ _भीमसेन बोले—_ द्रुपदके कुलमें
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon will he annihilate the Pandava army. Stand ye (as spectators) and behold my feat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष वैश्वानर इव समिद्धः स्वेन तेजसा ॥ ५३ ॥  
@@ -1359,6 +1538,11 @@ _भीमसेन बोले—_ द्रुपदके कुलमें
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Against Drona himself will I proceed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा करोति निःशेषां पाण्डवानामनीकिनीम् ॥ ५४ ॥  
@@ -1384,6 +1568,11 @@ _भीमसेन बोले—_ द्रुपदके कुलमें
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words, Vrikodara, filled with rage, penetrated into Drona's array, began to afflict and rout that host. Then the Panchalaprince Dhrishtadyumna, also, penetrating into that large host, engaged himself with Drona in battle. The battle became furious. Such a fierce encounter we had never seen or heard of before, O king, as that which now took place at sunrise of that day. The cars, O sire, were seen to be entangled with one another. The bodies of embodied creatures deprived of lives were scattered all over the field. Some, while proceeding towards another part of the field, were, on the way, assailed by others. Some, while flying away, were struck on their backs, and others on their sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1437,6 +1626,11 @@ _भीमसेन बोले—_ द्रुपदके कुलमें
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That general engagement continued to rage fiercely.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव नस्तादृशं युद्धं दृष्टपूर्वं न च श्रुतम् ॥ ५७ ॥  
@@ -1488,6 +1682,11 @@ _भीमसेन बोले—_ द्रुपदके कुलमें
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Soon, however, the morning sun rose.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

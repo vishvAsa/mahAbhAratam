@@ -40,6 +40,11 @@ title = "33 येषामर्थे काङ्क्षितम्"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+For whom we seek (by fight) possessions, joys and comforts,—those very men, risking lives and fortunes, stand for contest! (viz):
+</details>
 </details>
 
 </div>
@@ -90,9 +95,27 @@ starts from 2.10.
 स्वबन्धूनामुपभोगाय धनाशा संभवेदिति तद्वारणाय पृथग्धनग्रहणम्।
 </details>
 
+
 <details><summary>रामरायः - ३३</summary>
 
 येषामिति। नः अस्माभिः येषामर्थे राज्यं काङ्क्षितं, भोगाः काङ्क्षिताः, सुखानि च काङ्क्षितानि, त इमे प्राणान् धनानि च त्यक्त्वा युद्धेऽवस्थिताः॥३३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+They for whose sake dominion, enjoyments and pleasures are sought by us are here standing, having staked their life and wealth: teachers, fathers, sons as well as grandfathers; maternal uncles, fathers-in-law, grandsons, brothers-in-law as also (other) relatives.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+येषामिति । अकार्यशतेनापि पोषणीयानां येषां पितृपुत्रादीनामर्थे निमित्ते राज्यं भोगाः सुखानि च काङ्क्षितं नोऽस्माभिः काङ्क्षितानि भवन्ति । नः इति तृतीयार्थे षष्ठी । त एव पित्रादय इमे प्राणान् धनानि च त्यक्त्वा युद्धे युद्धनिमित्तमवस्थिताः । जीविताशां त्यक्त्वा युद्धे मर्तुमागत्य तिष्ठन्तीत्यर्थः ।  
+के ते इत्याकाङ्क्षायामाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+येषामिति । येषां बन्धूनामर्थे राज्यं काङ्क्षितं भोगाः सुखानि च काङ्क्षितानि त इमे बान्धवा आचार्यादयः प्राणान् धनानि च त्यक्त्वा युद्धार्थमवस्थिताः तिष्ठन्तीत्यर्थः ॥ ३३, ३४ ॥  
+दयया धार्तराष्ट्रादीनहत्वा तूष्णीं तिष्ठसि चेत् त्वां धार्तराष्ट्रा बाधिष्यन्तेतराम् ; ततस्तान्हत्वा राज्यं प्राप्स्यसीति तत्राह—
 </details>
 </details>
 
@@ -121,12 +144,18 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.30 1.34॥ न च श्रेयोऽनुपश्यामीत्यादि। अमी आचार्यदयः इति विशेषबुद्ध्या +++(N शेषबुद्ध्या)+++ बुद्धौ आरोप्यमाणाः वधकर्मतया अवश्यं पापदायिनः। तथा भोगसुखादिदृष्टार्थमेतद्युद्धं क्रियते इति बुद्ध्या क्रियमाणं युद्धे +++(S युद्धेषु वध्य K युद्धेष्ववध्य )+++ वध्यहननादि तदवश्यं पातककारि इति पूर्वपक्षाभिप्रायः। अत एव स्वधर्ममात्रतयैव कर्माणि अनुतिष्ठ न विशेषधियेति उत्तरं दास्यते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 1.30 1.34 Na ca sreyah, etc., upto mahikrte. Those who are wrongly conceived as object of slaying, with the individualizing idea that 'these are my teachers etc.'8 would necessarily generate sin. Similarly, the act of slaying even of those deserving to be slain in the battle-if undertaken with the idea that 'This battle is to be fought for the apparent results like pleasures, happiness etc.'- then it generates sin necessarily. This idea lurks in the objection \[of Arjuna\]. That is why a reply is going to be given \[by Bhagavat\] as 'You must undertake actions simply as your own duty, and not with an individualizing idea'.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+त इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च ।  
+आचार्याः पितरः पुत्रास्तथैव च पितामहाः ॥ ३४ ॥
 </details>
 </details>
 
@@ -207,6 +236,11 @@ stand here in battle, having renounced life and wealth.
 राज्यम् kingdom; भोगाः enjoyment; सुखानि pleasures; च and; ते they; इमे
 these; अवस्थिताः stand; युद्धे in battle; प्राणान् life; त्यक्त्वा
 having abandoned; धनानि wealth; च and.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+They for whose sake we desire sovereignty, enjoyments and pleasures, are gathered here for battle, giving up (their) lives and wealth.
 </details>
 </details>
 

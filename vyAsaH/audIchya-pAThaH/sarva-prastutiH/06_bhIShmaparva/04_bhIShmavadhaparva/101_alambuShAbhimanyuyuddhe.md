@@ -31,6 +31,11 @@ title_full = "101 अभिमन्युके द्वारा अलम्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said, "How, O Sanjaya, did Alamvusha resist in combat the heroic son of Arjuna smiting many of our mighty car-warriors in battle? And how also did that slayer of hostile heroes, viz., the son of Subhadra, fight with Rishyasringa's son? Tell me all this in detail, exactly as it happened in that fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्जुनिं समरे शूरं विनिघ्नन्तं महारथान्।  
@@ -59,6 +64,13 @@ _धृतराष्ट्रने पूछा—_ संजय! समर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What also did Bhima, that foremost of car-warriors, and the Rakshasa Ghatotkacha, and Nakula, and Sahadeva and the mighty car-warrior Satyaki, and Dhananjaya, do with my troops in battle? Tell me all this truly, O Sanjaya, for thou art skilled (in narration)."
+
+Sanjaya said, "I will presently describe to thee, O sire, the awful battle that took place between that foremost of the Rakshasas and the son of Subhadra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +102,11 @@ _धृतराष्ट्रने पूछा—_ संजय! समर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will also describe to thee the prowess that Arjuna put forth in battle, and Bhimasena the son of Pandu and Nakula, and Sahadeva, as also the warriors of thy army headed by Bhishma and Drona, all of whom fearlessly achieved wonderful feats of diverse kinds, Alamvusha, uttering loud shouts and repeatedly roaring at Abhimanyu, rushed impetuously against that mighty car-warrior in battle, saying, 'Wait, Wait'--Abhimanyu also, repeatedly roaring like a lion, rushed with at great force at that mighty bowman, viz., the son of Rishyasringa, who was an implacable foe of the former's sire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +186,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon then those two foremost of car-warriors, man and Rakshasa, on their cars, encountered each other, like a god and Danava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समीयतुः संख्ये त्वरितौ नरराक्षसौ ॥ १० ॥  
@@ -194,6 +216,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That best of Rakshasa were endued with powers of illusion, while Phalguni's son was acquainted with celestial weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मायावी राक्षसश्रेष्ठो दिव्यास्त्रश्चैव फाल्गुनिः ॥ ११ ॥
@@ -218,6 +245,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Abhimanyu, O king, pierced Rishyasringa's son in that battle with three sharp shafts and once more with five.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +277,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alamvusha, also, excited with wrath, speedily pierced Abhimanyu in the chest with nine shafts like a guide piercing an elephant with hooks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलम्बुषोऽपि संक्रुद्धः कार्ष्णिं नवभिराशुगैः।  
@@ -264,6 +301,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O Bharata, that wanderer of the night, endued with great activity, afflicted Arjuna's son in that combat with a thousand arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +332,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Abhimanyu excited with rage, pierced that prince of the Rakshasas in his wide chest with nine straight shafts of great sharpness. Piercing through his body these penetrated into his very vitals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +365,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that best of Rakshasas, his limbs mangled by them, looked beautiful like a mountain overgrown with flowering Kinsukas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तस्य विविशुस्तूर्णं कायं निर्भिद्य मर्मसु।  
@@ -345,6 +397,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bearing those shafts of golden wings on his body, that mighty prince of Rakshasas looked radiant like a mountain on fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संधारयाणश्च शरान् हेमपुङ्खान् महाबलः ॥ १७ ॥  
@@ -370,6 +427,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the vindictive son of Rishyasringa, inflamed with wrath, covered Abhimanyu, who was equal unto Mahendra himself, with clouds of winged arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +459,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those sharp shafts resembling the rods of Yama himself, shot by him, pierced Abhimanyu through and entered the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन ते विशिखा मुक्ता यमदण्डोपमाः शिताः ॥ १९ ॥  
@@ -423,6 +490,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And similarly the gold-decked arrows shot by Arjuna's son, piercing Alamvusha through, entered the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवार्जुनिना मुक्ताः शराः कनकभूषणाः ॥ २० ॥  
@@ -448,6 +520,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Subhadra then, in that battle, with his straight shafts, obliged the Rakshasa to turn his back upon the field, like Sakra repulsing Maya in days of old. That scorcher of foes, the Rakshasa, then, thus repulsed and struck repeatedly by his adversary, exhibited his great powers of illusion by causing a thick darkness to set in.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +605,13 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then all the combatants there, O king, were covered by that darkness. Neither could Abhimanyu be seen, nor could friends be distinguished from foes in that battle. Abhimanyu, however, beholding that thick and awful gloom, invoked into existence. O son of Kuru's race, the blazing solar weapon.
+
+Thereupon, O king, the universe once more became visible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युश्च तद् दृष्ट्‌वा घोररूपं महत्तमः ॥ २४ ॥  
@@ -558,6 +642,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thus he neutralised the illusion of that wicked Rakshasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां चाभिजघ्निवान् मायां राक्षसस्य दुरात्मनः।  
@@ -584,6 +673,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that prince of men, excited with wrath and endued with great energy, covered that foremost of Rakshasa in that battle with many straight shafts. Diverse other kinds of illusion were conjured up there by that Rakshasa. Conversant with all weapons, the son of Phalguni however, neutralised them all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +732,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rakshasa then, his illusions all destroyed, and himself struck with shafts, abandoned his car even there, and fled away in great fear. After that Rakshasa addicted to unfair fight had been thus vanquished, the son of Arjuna began to grind thy troops in battle, like a juice-blind prince of wild elephants agitating a lake overgrown with lotus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् विनिर्जिते तूर्णं कूटयोधिनि राक्षसे ॥ २९ ॥  
@@ -667,6 +766,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhishma the son of Santanu, beholding his troops routed, covered Subhadra's son with a thick shower of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शान्तनवो भीष्मः सैन्यं दृष्ट्‌वाभिविद्रुतम्।  
@@ -686,6 +790,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then many mighty car-warriors of the Dhartarashtra army, standing in a ring round that single hero, began to strike him forcibly with their shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -709,6 +818,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That hero then, who resembled his sire in prowess and who was equal to Vasudeva in valour and might,--that foremost of all wielders of weapons,--achieved diverse feats in that battle that were worthy of both his sire and maternal uncle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेषां रथिनां वीरः पितुस्तुल्यपराक्रमः।  
@@ -730,6 +844,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the heroic Dhananjaya, excited with wrath and desirous of rescuing his son, arrived at the spot where the latter was slaughtering thy troops as he came along.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +876,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And similarly, O king, thy sire Devavrata in that battle approached Partha like Rahu approaching the sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव समरे राजन् पिता देवव्रतस्तव।  
@@ -776,6 +900,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then thy sons, O monarch, supported by cars, elephants, and steeds, surrounded Bhishma in that battle and protected him from every side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -797,6 +926,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And so also the Pandavas, O king, clad in mail and surrounding Dhananjaya, engaged in fierce battle, O bull of Bharata's race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पाण्डवा राजन् परिवार्य धनंजयम्।  
@@ -816,6 +950,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Saradwat's son (Kripa), O king, pierced Arjuna who was staying in front of Bhishma, with five and twenty shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -837,6 +976,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, like a tiger attacking an elephant, Satyaki, approaching Kripa, pierced him with many whetted shafts from desire of doing what was agreeable to the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्युद्‌गम्याथ विव्याध सात्यकिस्तं शितैः शरैः।  
@@ -857,6 +1001,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gautama in return, excited with wrath, quickly pierced him of Madhu's race in the chest with nine arrows winged with the feathers of the Kanka bird.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गौतमोऽपि त्वरायुक्तो माधवं नवभिः शरैः।  
@@ -876,6 +1025,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sini's grandson also, excited with wrath, and forcibly drawing his bow, quickly sped at him an arrow capable of taking his life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -929,6 +1083,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fiery son of Drona, however, excited with wrath, cut in twain that arrow as it coursed impetuously towards Kripa, resembling Indra's bolt in effulgence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुत्सृज्याथ शैनेयो गौतमं रथिनां वरः।  
@@ -968,6 +1127,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon that foremost of car-warriors, viz., Sini's grandson, abandoning Gautama, rushed in battle towards Drona's son like Rahu in the firmament against the Moon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1089,6 +1253,13 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drona's son, however, O Bharata, cut Satyaki's bow in twain. After his bow had thus been cut off, the former began to strike the latter with his shafts.
+
+Satyaki then, taking up another bow capable of bearing a great strain and slaughtering the foe, struck Drona's son, O king, in the chest and arms with six shafts. Pierced therewith and feeling great pain, for a moment he was deprived of his senses, and he sat down on the terrace of his car, catching hold of his flag-staff. Regaining his consciousness then, the valiant son of Drona, excited with rage afflicted him of Vrishni's race in that battle, with one long shaft. That shaft, piercing Sini's grandson through, entered the earth like a vigorous young snake entering its hole in the season of spring. And with another broad-headed arrow, Drona's son in that battle cut off the excellent standard of Satyaki.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकोऽपि महाराज शरजालं निहत्य तत्।  
@@ -1108,6 +1279,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having achieved this feat he uttered a leonine roar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1129,6 +1305,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And once more, O Bharata, he covered his adversary with a shower of fierce shafts like the clouds, O king covering the Sun after summer is past, Satyaki also, O monarch, baffling that arrowy shower, soon covered the son of Drona with diverse showers of arrows That slayer of hostile heroes, viz., the grandson of Sini, freed from that arrowy shower like the Sun from the clouds, began to scorch the son of Drona (with his energy). Swelling with rage the mighty Satyaki once more covered his foe with a thousand arrows and uttered a loud shout.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शराणां च सहस्रेण पुनरेव समुद्यतः।  
@@ -1148,6 +1329,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding his son then thus afflicted like the Moon by Rahu, the valiant son of Bharadwaja rushed towards the grandson of Sini.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1169,6 +1355,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desirous, O king, of rescuing, his son who was afflicted by the Vrishni hero, Drona, in that great battle, pierced the latter with a shaft of exceeding sharpness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विव्याध च सुतीक्ष्णेन पृषत्केन महामृधे।  
@@ -1188,6 +1379,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Satyaki then, abandoning the mighty car-warrior Aswatthaman, pierced Drona himself in that battle with twenty arrows of exceeding sharpness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1209,6 +1405,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon after, that scorcher of foes and mighty car-warrior, viz., Kunti's son of immeasurable soul, excited with wrath, rushed in that battle against Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदन्तरममेयात्मा कौन्तेयः शत्रुतापनः ।  
@@ -1228,6 +1429,11 @@ _संजयने कहा—_ आर्य! मैं बड़े दुः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Drona and Partha encountered each other in fierce combat like the planets Budha and Sukra, O king, in the firmament.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

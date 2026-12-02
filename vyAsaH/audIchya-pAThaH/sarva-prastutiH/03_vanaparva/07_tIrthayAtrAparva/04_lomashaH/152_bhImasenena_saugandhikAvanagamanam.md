@@ -29,6 +29,11 @@ title_full = "152 भीमसेनका सौगन्धिक वनमे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "When that foremost of monkeys had gone away, Bhima, the best of strong men, began to range the huge Gandhamadana along that path.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते तस्मिन् हरिवरे भीमोऽपि बलिनां वरः।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he went on, thinking of Hanuman's body and splendour unrivalled on earth, and also of the greatness and dignity of Dasaratha's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुस्मरन् वपुस्तस्य श्रियं चाप्रतिमां भुवि।  
@@ -75,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And proceeding in search of the place filled with lotuses of that kind, Bhima beheld romantic woods, and groves, and rivers, and lakes graced with trees bearing blossoms, and flowery woodlands variegated with various flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, he beheld herds of mad elephants besmeared with mud, resembling masses of pouring clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्तवारणयूथानि पङ्कक्लिन्नानि भारत ।  
@@ -117,6 +137,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that graceful one went on with speed, beholding by the wayside woods wherein there stood with their mates deer of quick glances, holding the grass in their mouths.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +163,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And fearless from prowess, Bhimasena, as if invited by the breeze-shaken trees of the forest ever fragrant with flowers, bearing delicate coppery twigs, plunged into the mountainous regions inhabited by buffaloes, bears and leopards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महिषैश्च वराहैश्च शार्दूलैश्च निषेवितम्।  
@@ -157,6 +187,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on the way, he passed by lotus-lakes haunted by maddened black-bees, having romantic descents and woods, and on account of the presence of lotus-buds, appearing as if they had joined their hands (before Bhima).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +233,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having for his provisions on the journey the words of Draupadi, Bhima went on with speed, his mind and sight fixed on the blooming slopes of the mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मज्जमानमनोदृष्टिः फुल्लेषु गिरिसानुषु ।  
@@ -217,6 +257,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the sun passed the meridian, he saw in the forest scattered over with deer, a mighty river filled with fresh golden lotuses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +289,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And being crowded with swans and Karandavas, and graced with Chakravakas, the river looked like a garland of fresh lotuses put on by the mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हंसकारण्डवयुतां चक्रवाकोपशोभिताम् ।  
@@ -264,6 +314,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in that river that one of great strength found the extensive assemblage of Saugandhika lotuses, effulgent as the rising sun, and delightful to behold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां नद्यां महासत्त्वः सौगन्धिकवनं महत्।  
@@ -283,6 +338,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding it, Pandu's son thought within himself that his object had been gained, and also mentally presented himself before his beloved worn out by exile."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

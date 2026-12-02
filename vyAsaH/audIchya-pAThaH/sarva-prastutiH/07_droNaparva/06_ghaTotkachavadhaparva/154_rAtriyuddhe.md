@@ -31,6 +31,11 @@ title_full = "154 रात्रियुद्धमें पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Having said all those words unto my son, Duryodhana, who is ever disobedient to my commands, when that mighty bowman endued with great strength, viz., the preceptor Drona, penetrated in wrath into the Pandava host, and when that hero, stationed on his car, careered over the field, how did the Pandavas check his course?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तदा प्राविशत् पाण्डूनाचार्यः कुपितो बली।  
@@ -78,6 +83,11 @@ _धृतराष्ट्रने पूछा—_ संजय! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who protected the right wheel of the preceptor's car in that dreadful battle? Who also protected his left when he fiercely slaughtered the foe? Who were those brave warriors that followed that fighting hero at his back? Who were those, then, that stood in front of that car-warrior? When that unvanquished and great bowman, that foremost of all bearers of weapons, dancing along the track of his car, entered the Pandavas host, I think, his foes felt an excessive and unseasonable cold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के चास्य पृष्ठतोऽन्वासन् वीरा वीरस्य योधिनः।  
@@ -118,6 +128,11 @@ _धृतराष्ट्रने पूछा—_ संजय! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think, they trembled like kine exposed to wintry blasts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्प्राविशन्महेष्वासः पञ्चालानपराजितः ।  
@@ -137,6 +152,11 @@ _धृतराष्ट्रने पूछा—_ संजय! मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How did that bull among car-warriors, who consumed all the troops of the Panchalas like a raging conflagration, meet with his death?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +188,11 @@ _धृतराष्ट्रने पूछा—_ संजय! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Having slain the ruler of the Sindhus in the evening, Partha, after his meeting with Yudhishthira and the great bowman, viz., Satyaki, both proceeded towards Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सायाह्ने सैन्धवं हत्वा राज्ञा पार्थः समेत्य च।  
@@ -195,6 +220,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Yudhishthira, and Bhimasena, the son of Pandu, each with a separate division of the army, quickly proceeded against Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा युधिष्ठिरस्तूर्णं भीमसेनश्च पाण्डवः।  
@@ -215,6 +245,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, the intelligent Nakula, and the invincible Sahadeva, and Dhrishtadyumna with his own division, and Virata, and the ruler of the Salwas, with a large force, proceeded against Drona in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +278,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, king Drupada, the father of Dhrishtadyumna, protected by the Panchalas proceeded, O king, against Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदश्च तथा राजा पञ्चालैरभिरक्षितः ॥ ११ ॥  
@@ -268,6 +308,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the sons of Draupadi, and the Rakshasa Ghatotkacha, accompanied by their forces, proceeded against Drona of great splendour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +340,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Prabhadraka-Panchalas also six thousand strong, and all effectual smiters, proceeded against Drona placing Sikhandin at their head. Other foremost of men and mighty car-warriors among the Pandavas, uniting together, O bull among men, proceeded against Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभद्रकाश्च पञ्चालाः षट्सहस्राः प्रहारिणः ॥ १३ ॥  
@@ -321,6 +371,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When those heroic warriors, O bull among the Bharatas, proceeded to battle, the night became pitch dark, enhancing the terrors of the timid.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेतरे नरव्याघ्राः पाण्डवानां महारथाः ॥ १४ ॥  
@@ -346,6 +401,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And during that hour of darkness, O king, many were the warriors that laid down their lives. And that night also proved the death of many elephants and steeds and foot-soldiers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +464,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On that night of pitch darkness, yelling jackals everywhere inspired great fear with their blazing mouths.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां रजन्यां घोरायां नदन्त्यः सर्वतः शिवाः ॥ १७ ॥  
@@ -429,6 +494,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fierce owls, perching on the standards of Kauravas and hooting therefrom, foreboded fears. Then, O king, a fierce uproar arose among the troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +527,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Mingling with the loud beat of drums and cymbals, grunts of elephants, neighings of steeds, and stampings of horse-hoofs, that uproar spread everywhere.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +562,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, in that hour of evening, fierce was the battle that took place between Drona, O king, and all of the Srinjayas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -540,6 +620,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The world having been enveloped in darkness, nothing could be noticed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरस्याश्वस्य नागस्य समसज्जत शोणितम् ॥ २३ ॥  
@@ -566,6 +651,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The welkin was covered with the dust raised by the combatants. Blood of man and horse and elephant mingled together. The earthy dust then disappeared. All of us became perfectly cheerless. During that night, like the sounds of a burning forest of bamboos on a mountain, frightful sounds were heard of clashing weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रात्रौ वंशवनस्येव दह्यमानस्य पर्वते ॥ २४ ॥  
@@ -591,6 +681,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With the sounds of Mridangas and Anakas and Vallakis and Patahas, with the shouts (of human beings) and the neigh (of steeds), a dreadful confusion set in everywhere, O lord! When the field of battle was enveloped in darkness, friends, O king, could not be distinguished from foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -644,6 +739,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All were possessed with a madness in that night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भौमं रजोऽथ राजेन्द्र शोणितेन प्रणाशितम् ॥ २७ ॥  
@@ -669,6 +769,13 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The earthen dust that had arisen, O king, was soon allayed with showers of blood. Then, in consequence of golden coats of mail and the bright ornaments of the warriors, that darkness was dispelled.
+
+The Bharata host then, adorned with gems and gold (and abounding with darts and standards), looked like the firmament in the night, O bull of Bharata's race, bespangled with stars. The field of battle then resounded with the yells of jackals and the cawings of crows, with the grunts of elephants, and the shouts and cries of the warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -701,6 +808,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those sounds, mingling together, produced a loud uproar, making the hair stand on end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोमायुबलसंघुष्टा शक्तिध्वजसमाकुला ॥ २९ ॥  
@@ -727,6 +839,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That uproar filled all the points of the compass like the report of Indra's thunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राभवन्महाशब्दस्तुमुलो लोमहर्षणः ॥ ३० ॥  
@@ -752,6 +869,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At dead of night, the Bharata host seemed illuminated with the Angadas, the ear-rings, the cuirasses, and the weapons of combatants. There elephants and cars, adorned with gold, looked in that night like clouds charged with lightning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -805,6 +927,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Swords and darts and maces and scimitars and clubs and lances and axes, as they fell, looked like dazzling flashes of fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋष्टिशक्तिगदाबाणमुसलप्रासपट्टिशाः ॥ ३३ ॥  
@@ -834,6 +961,13 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana was the gust of wind that was the precursor (of that tempest-like host). Cars and elephants constituted its dry clouds. The loud noise of drums and other instruments formed the peal of its thunders. Abounding with standards, bows formed to lightning flashes. Drona and the Pandavas formed its pouring clouds. Scimitars and darts and maces constituted its thunders. Shafts formed its downpour, and weapons (of other kinds) its incessant gusts of wind. And the winds that blew were both exceedingly hot and exceedingly cold. Terrible, stunning and fierce, it was destructive of life.
+
+There was nothing that could afford shelter from it. Combatants, desirous of battle entered into that frightful host on that dreadful night resounding with terrible noises, enhancing the fears of the timid and the delight of heroes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -895,6 +1029,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And during the progress of that fierce and dreadful battle in the night, the Pandus and the Srinjayas, united together, rushed in wrath against Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रात्रियुद्धे महाघोरे वर्तमाने सुदारुणे ॥ ३८ ॥  
@@ -947,6 +1086,11 @@ _संजयने कहा—_ राजन्! सायंकाल सि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All these, however, O king, that advanced right against the illustrious Drona, were either obliged to turn back or despatched to the abode of Yama. Indeed, on that night, Drona alone pierced with his shafts, elephants in thousands and cars in tens of thousands and millions of millions of foot-soldiers and steeds.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

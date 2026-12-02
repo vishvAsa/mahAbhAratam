@@ -29,6 +29,11 @@ title_full = "015 संजयका युद्धके वृत्तान
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said,--"Deserving as thou art, this question is, indeed, worthy of thee, O great king. It behoveth thee not, however, to impute this fault to Duryodhana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वद्युक्तोऽयमनुप्रश्नो महाराज यथार्हसि ।  
@@ -53,6 +58,11 @@ _संजयने कहा—_ महाराज! आपने जो ये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man who incurreth evil as the consequence of his own misconduct, should not attribute that misconduct to others. O great king, the man that doth every kind of injury to other men, deserveth to be slain by all men in consequence of those censurable deeds of his.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +109,11 @@ _संजयने कहा—_ महाराज! आपने जो ये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandavas unacquainted with the ways of wickedness had, for a long time, with their friends and counsellors, looking up to thy face, borne the injuries (done to them) and forgiven them, dwelling in the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकारो निकृतिप्रज्ञैः पाण्डवैस्त्वत्प्रतीक्षया ।  
@@ -120,6 +135,11 @@ _संजयने कहा—_ महाराज! आपने जो ये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Of steeds and elephants and kings of immeasurable energy that which hath been seen by the aid of Yoga-power, hear, O lord of earth, and do not set thy heart on sorrow. All this was pre-destined, O king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +168,17 @@ _संजयने कहा—_ महाराज! आपने जो ये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having bowed down to thy father, that (wise and high-souled) son of Parasara, through whose grace, (through whose boon bestowed on me,) I have obtained excellent and celestial apprehension, sight beyond the range of the visual sense, and hearing, O king, from great distance, knowledge of other people's hearts and also of the past and the future, a knowledge also of the origin of all persons transgressing the ordinances, the delightful power of coursing through the skies, and untouchableness by weapons in battles, listen to me in detail as I recite the romantic and highly wonderful battle that happened between the Bharatas, a battle that makes one's hair stand on end. [^g6_6_15_2_n1] [^g6_6_15_2_n2]
+
+[^g6_6_15_2_n1]: The words "high-souled" and also "through whose boon bestowed of me occur in the 9th sloka following.
+
+[^g6_6_15_2_n2]: Vyotthiopatti vijananam, Vyutthita is a very doubtful word.
+
+"When the combatants were arrayed according to rule and when they were addrest for battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +222,11 @@ _संजयने कहा—_ महाराज! आपने जो ये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana, O king, said these words to Dussasana,--O Dussasana, let cars be speedily directed for the protection of Bhishma, and do thou speedily urge all our divisions (to advance).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +273,11 @@ _संजयने कहा—_ महाराज! आपने जो ये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That hath now come to me of which I had been thinking for a series of years, viz., the meeting of the Pandavas and the Kurus at the head of their respective troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं स मामभिप्राप्तो वर्षपूगाभिचिन्तितः।  
@@ -256,6 +297,11 @@ _संजयने कहा—_ महाराज! आपने जो ये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not think that there is any act more important (for us) in this battle than the protecting of Bhishma. If protected he will slay the Pandavas, the Somakas, and the Srinjayas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +355,11 @@ _संजयने कहा—_ महाराज! आपने जो ये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That warrior of pure soul said,--'I will not slay Sikhandin. It is heard that he was a female before. For this reason he should be renounced by me in battle. For this, Bhishma should be particularly protected. Let all my warriors take up their positions, resolved to slay Sikhandin. Let also all the troops from the east, the west, the south, and the north, accomplished in every kind of weapon, protect the grandsire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् भीष्मो रक्षितव्यो विशेषेणेति मे मतिः।  
@@ -328,6 +379,11 @@ _संजयने कहा—_ महाराज! आपने जो ये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even the lion of mighty strength, if left unprotected may be slain by the wolf.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +405,11 @@ _संजयने कहा—_ महाराज! आपने जो ये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let us not, therefore, cause Bhishma to be slain by Sikhandin like the lion slain by the jackal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरक्ष्यमाणं हि वृको हन्यात् सिंहं महाबलम्।  
@@ -369,6 +430,11 @@ _संजयने कहा—_ महाराज! आपने जो ये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhamanyu protects the left wheel, and Uttamauja protects the right wheel of Phalguni. Protected by those two, Phalguni himself protects Sikhandin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वामं चक्रं युधामन्युरुत्तमौजाश्च दक्षिणम्।  
@@ -388,6 +454,11 @@ _संजयने कहा—_ महाराज! आपने जो ये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Dussasana, act in such a way that Sikhandin who is protected by Phalguni and whom Bhishma will renounce, may not slay Ganga's son."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

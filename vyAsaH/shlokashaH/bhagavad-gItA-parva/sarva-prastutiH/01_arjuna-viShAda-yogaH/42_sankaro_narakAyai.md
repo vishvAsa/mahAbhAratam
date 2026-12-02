@@ -40,6 +40,11 @@ title = "42 सङ्करो नरकायैव"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+The intermingling is verily damnation to both the caste-demolishers and the caste itself. For, deprived of the offerings of food, water and rites, the manes (pitaraḥ)footnote{Departed ancestors, to whom periodical offerings of food &c., are made by the surviving relatives.} of these (men) do indeed fall.
+</details>
 </details>
 
 </div>
@@ -96,9 +101,27 @@ starts from 2.10.
 एतैर्दोषैरुत्साद्यन्ते उत्सन्नाः क्रियन्ते। विनाश्यन्त इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ४२</summary>
 
 सङ्कर इति। सङ्करः कुलघ्नानां वंशनाशकानां, कुलस्य च नरकायैव भवति। हि यतः एषां पितरः लुप्तपिण्डोदकक्रियाः सन्तः पतन्ति॥४२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Confusion of castes leads the family of these destroyers of families also to hell; for, their forefathers fall (down to hell), deprived of the offerings of pinda (rice-ball) and water.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+संकर इति । कुलधर्मव्यवस्थापकपुरुषनाशकाः कुलघ्नास्तेषां च कुलस्य च संकरो नरकायैव भवति । कुलहन्तारः सांकर्यसंपादकाः संकीर्णाः सांकर्यसमुत्पन्नाश्च सर्वे नरके पतन्तीत्यर्थः ! आस्तामेषोऽनर्थ इतोऽप्यधिकतरोऽस्तीत्याह—पतन्तीति । हिक्षार्थे प्रसिद्धयर्थो वा । एषां कुलघ्नानां कुलस्य च संकीर्णकानां च ये पितरः स्वर्गस्थास्तेऽपि लुप्तपिण्डोदकक्रियाः सन्तस्तेषामेव दोषेण स्वयं च नरके पतन्ति । ऽसंकीर्णकानां पितरश्च्यवन्ते नात्र संशयःऽ इति प्रसिद्धेः ।  
+इतोऽपि कुलघ्नानामेवानर्थं प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+संकर इति । कुलघ्नानां कुलस्य च वर्णसंकरो नरकायैव भवति । पुत्राद्यभावे एषां पितरः, लुप्ताः पिण्डोदकक्रियाः येषां ते लुप्तपिण्डोदकक्रियाः प्रेतत्वनिवृत्त्यभावात् नरके पतन्तीत्यर्थः ।  
+उक्तदोषमुपसंहरति—दोषैरिति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -127,12 +150,18 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.35 1.44॥ निहत्येत्यादि। आततायिनां हनने पापमेव कर्तृ। अतोऽयमर्थः पापेन तावदेतेऽस्मच्छत्रवो हताः परतन्त्रीकृताः। तांश्च निहत्यास्मानपि पापमाश्रयेत् +++(S omits पापम्)+++। पापमत्र लोभादिवशात् +++(S लोभवशात्)+++ कुलक्षयादिदोषादर्शनम् +++(S दोषदर्शनम्)+++। अत एव कुलादिधर्माणामुपक्षेपं +++(K कुलक्षयादि N क्षेपकम्)+++ करोति स्वजनं हि कथमित्यादिना।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 1.35 1.44 Nihatya etc. upto anususruma. Sin alone is the agent in the act of slaying these desperadoes. Therefore here the idea is this : These ememies of ours have been slain, i.e., have been take possession of, by sin. Sin would come to us also after slaying them. Sin in this context is the disregard, on account of greed etc., to the injurious conseences like the ruination of the family and the like. That is why Arjuna makes a specific mention of the \[ruin of the\] family etc., and of its duties in the passage 'How by slaying my own kinsmen etc'. The act of slaying, undertaken with an individualizing idea about its result, and with a particularizing idea about the person to be slain, is a great sin. To say this very thing precisely and to indicate the intensity of his own agony, Arjuna says only to himself \[see next sloka\]:
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. १५) पतन्ति पितरो ह्येषां लुप्तपिण्डोदकक्रियाः ।  
+दोषैरेतैः कुलघ्नानां वर्णसंकरकारकैः ॥ ४३ ॥
 </details>
 </details>
 
@@ -193,6 +222,16 @@ starts from 2.11.
   
 कुलस्य of the family; च and; पतन्ति fall; पितरः the forefathers; हि
 verily; एषां their; लुप्तपिण्डोदकक्रियाः deprived of the offerings of ricall and water.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The mixture of castes in the family only leads its destroyers to hell; their ancestors fall (from heaven), for they are deprived of the offerings of funeral cakes and drink.
+</details>
+
+<details><summary>Telang</summary>
+
+In consequence of the predominance of impiety, O Krishna! the women of the family become corrupt; and the women becoming corrupt, O descendant of Vrishni! intermingling of castes results; that intermingling necessarily leads the family and the destroyers of the family to hell; for when the ceremonies of (offering) the balls of food and water (to them) fail, their ancestors fall down (to hell).
 </details>
 </details>
 

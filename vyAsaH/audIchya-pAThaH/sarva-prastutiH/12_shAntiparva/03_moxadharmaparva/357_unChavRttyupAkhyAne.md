@@ -29,6 +29,11 @@ title_full = "357 नागपत्नीके द्वारा ब्रा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Proceeding by many delightful forests and lakes and sacred waters, the Brahmana at last arrived at the retreat of a certain ascetic.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वनानि विचित्राणि तीर्थानि च सरांसि च।  
@@ -48,6 +53,11 @@ _भीष्मजी कहते हैं—_ राजन्! वह ब्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arrived there, he enquired of him, in proper words, about the Naga of whom he had heard from his guest, and instructed by him he pursued his journey.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -69,6 +79,11 @@ _भीष्मजी कहते हैं—_ राजन्! वह ब्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With a clear idea of the purpose of his journey, the Brahmana then reached the house of the Naga. Entering it duly, he proclaimed himself in proper words, saying,--Ho! who is there!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभिगम्य यथान्यायं नागायतनमर्थवित् ।  
@@ -89,6 +104,11 @@ _भीष्मजी कहते हैं—_ राजन्! वह ब्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am a Brahmana, come hither as a guest!--Hearing these words, the chaste wife of the Naga, possessed of great beauty and devoted to the observance of all duties, showed herself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् तस्य वचनं श्रुत्वा रूपिणी धर्मवत्सला।  
@@ -108,6 +128,11 @@ _भीष्मजी कहते हैं—_ राजन्! वह ब्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Always attentive to the duties of hospitality, she worshipped the guest with due rites, and welcoming him, said, 'What can I do for you?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ _भीष्मजी कहते हैं—_ राजन्! वह ब्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'O lady, I am sufficiently honoured by thee with the sweet words thou hast said unto me. The fatigue of my journey has also been dispelled. I desire, O blessed lady, to see thy excellent lord. This is my high object. This is the one object of my desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्रान्तोऽभ्यर्चितश्चास्मि भवत्या श्लक्ष्णया गिरा।  
@@ -153,6 +183,11 @@ _ब्राह्मणने कहा—_ देवि! आपने मध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for this reason that I have come today to the residence of the Naga, thy husband.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +220,11 @@ _ब्राह्मणने कहा—_ देवि! आपने मध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The wife of the Naga said, 'Reverend sir, my husband has gone to drag the car of Surya for a month. O learned Brahmana, he will be back in fifteen days, and will, without doubt show himself unto thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्यः सूर्यरथं वोढुं गतोऽसौ मासचारिकः।  
@@ -204,6 +244,11 @@ _नागपत्नीने कहा—_ विप्रवर! मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have thus told thee the reason of my husband's absence from home. Be that as it may, what else is there that I can do for thee? Tell me this!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +274,11 @@ _नागपत्नीने कहा—_ विप्रवर! मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'O chaste lady, I have come hither with the object of seeing thy husband. O reverend dame, I shall dwell in the adjacent forest, waiting for his return. When thy husband comes back, do kindly tell him that I have arrived at this place impelled by the desire of seeing him. Thou shouldst also inform me of his return when that event occurs. O blessed lady, I shall, till then, reside on the banks of the Gomati, waiting for his return and living all the while upon frugal fare. Having said this repeatedly unto the wife of the Naga, that foremost of Brahmanas proceeded to the banks of the Gomati for residing there till the time of the Naga's return.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

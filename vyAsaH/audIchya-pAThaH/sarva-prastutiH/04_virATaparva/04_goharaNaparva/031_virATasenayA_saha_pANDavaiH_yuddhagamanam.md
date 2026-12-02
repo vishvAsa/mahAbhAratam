@@ -31,6 +31,11 @@ title_full = "031 चारों पाण्डवोंसहित राज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'O mighty king, entering into king Virata's service, and dwelling in disguise in his excellent city, the high-souled Pandavas of immeasurable prowess, completed the promised period of non-discovery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तेषां महाराज तत्रैवामिततेजसाम् ।  
@@ -60,6 +65,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after Kichaka had been slain, that slayer of hostile heroes, the mighty king Virata began to rest his hopes on the sons of Kunti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीचके तु हते राजा विराटः परवीरहा।  
@@ -84,6 +94,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was on the expiry of the thirteenth year of their exile, O Bharata, that Susarman seized Virata's cattle by thousands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +142,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the cattle had been seized, the herdsman of Virata came with great speed to the city, and saw his sovereign, the king of Matsyas, seated on the throne in the midst of wise councillors, and those bulls among men, the sons of Pandu, and surrounded by brave warriors decked with ear-rings and bracelets.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तैस्त्वभिनिर्याय मत्स्यराजस्य गोधने॥  
@@ -151,6 +171,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And appearing before that enhancer of his dominion--King Virata seated in court--the herdsman bowed down unto him, and addressed him, saying, 'O foremost of kings, defeating and humiliating us in battle along with our friends the Trigartas are seizing thy cattle by hundreds and by thousands. Do thou, therefore, speedily rescue them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +222,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh, see that they are not lost to thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जवेन महता गोपः पुरमथाव्रजत्।  
@@ -217,6 +247,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words, the king arrayed for battle the Matsya force abounding in cars and elephants and horses and infantry and standards.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +310,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And kings and princes speedily put on, each in its proper place, their shining and beautiful armour worthy of being worn by heroes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् परीप्सस्व राजेन्द्र मा नेशुः पशवस्तव।  
@@ -326,6 +366,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Virata's beloved brother, Satanika, put on a coat of mail made of adamantine steel, adorned with burnished gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भानुमन्ति विचित्राणि शूरसेव्यानि भागशः।  
@@ -358,6 +403,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Madirakshya, next in birth to Satanika, put on a strong coat of mail plated with gold and capable of resisting every weapon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वपारसवं वर्म कल्याणपटलं दृढम् ॥ १२ ॥  
@@ -389,6 +439,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the coat of mail that the king himself of the Matsyas put on was invulnerable and decked with a hundred suns, a hundred circles, a hundred spots, and a hundred eyes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +481,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the coat of mail that Suryadatta put on was bright as the sun, plated with gold, and broad as a hundred lotuses of the fragrant (Kahlara) species. And the coat of mail that Virata's eldest son, the heroic Sanksha, put on was impenetrable and made of burnished steel, and decked with a hundred eyes of gold. And it was thus that those god-like and mighty warriors by hundreds, furnished with weapons, and eager for battle, each donned his corselet.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -480,6 +540,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then they yoked unto their excellent cars of white-hue steeds equipped in mail.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूपस्करेषु शुभ्रेषु महत्सु च महारथाः ॥ १७ ॥  
@@ -511,6 +576,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then was hoisted--Matsya's glorious standard on his excellent car decked with gold and resembling the sun or the moon in its effulgence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्यचन्द्रप्रतीकाशे रथे दिव्ये हिरण्मये ॥ १८ ॥  
@@ -536,6 +606,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And other Kshatriya warriors also raised on their respective cars gold-decked standards of various shapes and devices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +647,13 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And king Matsya then addressed his brother Satanika born immediately after him, saying, 'Kanka and Vallava and Tantripala and Damagranthi of great energy will, as it appears to me fight, without doubt.
+
+Give thou unto them cars furnished with banners and let them case their persons in beautiful coats of mail that should be both invulnerable and easy to wear. And let them also have weapons. Bearing such martial forms and possessed of arms resembling the trunk of mighty elephants, I can never persuade myself that they cannot fight.' Hearing these words of the king, Satanika, O monarch, immediately ordered cars for those sons of Pritha, viz., the royal Yudhishthira, and Bhima, and Nakula, and Sahadeva, and commanded by the king, the charioteers, with cheerful hearts and keeping loyalty in view, very soon got cars ready (for the Pandavas).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +714,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those repressers of foes then donned those beautiful coats of mail, invulnerable and easy to wear, that Virata had ordered for those heroes of spotless fame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेषामपि दीयन्तां रथा ध्वजपताकिनः।  
@@ -654,6 +741,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And mounted on cars yoked with good steeds, those smiters of hostile ranks, those foremost of men, the sons of Pritha, set out with cheerful hearts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +849,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, those mighty warriors skilled in fight, those bulls of the Kuru race and sons of Pandu, those four heroic brothers possessed of prowess incapable of being baffled, mounting on cars decked with gold, together set out, following Virata's wake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तरस्विनश्छन्नरूपाः सर्वे युद्धविशारदाः ।  
@@ -809,6 +906,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And infuriate elephants of terrible mien, full sixty years of age, with shapely tusks and rent temples and juice trickling down and looking (on that account) like cloud pouring rain and mounted by trained warriors skilled in fight, followed the king like unto moving hills.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमाश्च मत्तमातङ्गाः प्रभिन्नकरटामुखाः ।  
@@ -846,6 +948,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the principal warriors of Matsya who cheerfully followed the king had eight thousand cars, a thousand elephants and sixty thousand horses. And, O bull among the Bharatas, that force of Virata, O king, as it marched forth marking the footprints of the cattle looked exceedingly beautiful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशारदानां मुख्यानां हृष्टानां चारुजीविनाम्।  
@@ -876,6 +983,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on its march that foremost of armies owned by Virata, crowded with soldiers armed with strong weapons, and abounding in elephants, horses and cars, looked really splendid.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

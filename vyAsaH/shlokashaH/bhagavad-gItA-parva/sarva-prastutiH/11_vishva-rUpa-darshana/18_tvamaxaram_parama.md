@@ -44,6 +44,13 @@ title = "18 त्वमक्षरम् परमम्"
 
 11.18 You alone are the Supreme 'Imperishable Person' indicated as that which ought to be realised in such Upanisadic passages as: 'Two sciences are to be known' (Mun. U., 1.1.4). You alone are the 'Supreme Substratum' of the universe, i.e., supreme support of this universe. You are 'immutable', namely, not liable to mutation. Whatever might be your attributes and divine manifestations, You remain unchanged in Your form. You alone are the guardian of 'the eternal law' - You who protect the eternal Dharma of the Veda by incarnations like this. I know you are the everlasting Person. I know You are the eternal Person, described in such passages as, 'I know this great Purusa' (Tai. A., 3.12.7) and 'Person who is higher than the high' (Mun. U., 3.2.8). You, who were till now known to me as the most distinguished of the race of Yadu, have been realised by me now through direct perception as of this nature, i.e., of a nature unknown to me before. Such is the meaning.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Thou art to be known as the Supreme Imperi-
+
+shable; Thou art the great Shelter of this Kosmos; Thou art the Undecaying; the Shield of the Permanent Dharma; and I ken, Thou art the Primal Purusha.'
+</details>
 </details>
 
 </div>
@@ -127,9 +134,22 @@ belief-what is meant by me. Moreover,
 सनातनश्चिरन्तनः पुरुषो यः परमात्मा स एव त्वं मे मतो विदितोसि।
 </details>
 
+
 <details><summary>रामरायः - १८</summary>
 
 त्वमिति। त्वं वेदितव्यमक्षरं परममसि। त्वमस्य विश्वस्य परं निधानमसि। त्वं शाश्वतधर्मगोप्ता अव्ययोऽसि। त्वं सनातनः पुरुष इति मे मतोऽसि। अक्षरम् अविनाशि। परमं निरतिशयम्। फलितमाह— ब्रह्मेति। तस्यैव सर्वातिशयत्वेन निरतिशयत्वात्। कैर्वेदितव्यम्? अत आह— मुमुक्षुभिरिति। तेषामेव मुक्त्यर्थं ब्रह्मजिज्ञासुत्वादिति भावः। सनातनः पुराणः॥१८॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thou art the Imperishable, the Supreme Being worthy to be known. Thou art the great Abode of this Universe; Thou art the undying Guardian of the Eternal Dharma, Thou art the ancient Purusha, I deem.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+त्वमक्षरमिति । अक्षरं निरवयवत्वान्निराश्रयत्वात्क्रियानाश्रयत्वात्क्रिद्याऽविषयत्वादनन्तत्वाच्च न क्षरतीत्यक्षरं नित्यकूटस्थं ऽएतद्वै तदक्षरं गार्गिऽ इति श्रुतेः । तत एव परममुत्तमोत्तमं ऽअव्यक्तात्तु परः पुरुषःऽ इति श्रुतेः । तत एव परमार्थत्वात्परमपुरुषार्थत्वाच्च वेदितव्यं मुमुक्षुभिर्ज्ञातव्यं ऽस आत्मा स विज्ञेयःऽ इति श्रुतेः वेदितव्यं परमं यदक्षरं निर्विशेषं परं ब्रह्म तत्त्वमेव । तथापि जगद्वीजं मत्तोऽन्यदस्तीत्यत आह—त्वमस्येति । अस्य महदादिस्थूलपर्यन्तस्य विश्वस्य सर्वविकारजातस्य यन्निधानं निधीयते सर्वमस्मिन्निति निधानं जगद्वीजमव्याकृताख्यं त्वमेव ऽप्रकृतिश्च प्रतिज्ञादृष्टान्तानुपरोधात्ऽ इति । परस्मात् ऽन सन्नासन्न सदसदिति आत्मन एव त्रैविध्यं सर्वत्र योनित्वमपिऽ इति श्रुतेः । ऽमत्तः परतरम्ऽ इति स्मृतेश्च । ननु यद्यप्यहमेव परं ब्रह्म निर्विशेषं जगत्कारणं चाहमेव तथापि मत्तोऽन्यः कश्चिदीश्वरोस्ति ज्ञातव्य उपास्यश्चेत्यत आह—त्वमव्यय इति । न विद्यते व्ययो ज्ञानाज्ञानाभ्यामन्यैर्वा विनाशो यस्य सोऽव्ययो नित्यः शाश्वतधर्मगोप्ता शश्वद्भवतीति शाश्वतो वेदस्तेनोक्ता ये धर्मा ज्ञानकर्मादयस्तेषां गोप्ता वर्णाश्रमधर्मरक्षकः सृष्ट्यादिकर्ता ईश्वरोऽपि त्वमेव । ऽएष भूताधिपतिरेष भूतपाल एष सेतुर्विधरण एषां लोकानामसंभेदायऽ इति श्रुतेः । ननु निर्विशेषं परं ब्रह्म सविशेषमपरं ब्रह्माप्यहमेव तथापि मत्तोऽन्यो जीवोऽस्ति भेदायेत्यत आह—सनातन इति । न जीवो म्रिययत इति श्रवणात् सनातनो नित्यः पुरुषः पुरि शयनात्पुरुष आत्मापि त्वमेव ऽअयमात्मा ब्रह्मऽ इति श्रुतेः ।  
+ननु ऽसत्यं ज्ञानमनन्तं ब्रह्मऽ ऽयतो वा इमानिऽ ऽएष सर्वेश्वरःऽ ऽप्रज्ञानं ब्रह्मऽ इत्यादिश्रुतिप्रामाण्यं त्वया यदुक्तं तत्सत्यमेव । तथापि मत्तोऽभिन्नं जगदस्तीत्याशङ्कायां ऽसर्वं खल्विदं ब्रह्मऽ इत्यादिश्रुत्यर्थमवष्टभ्य तदपि त्वमेवेत्याह—  
+अनादीति । अनादिमध्यान्तमादिमध्यान्तरहितं वीराणां कर्म वीर्यमनन्तमपारं वीर्यं यस्य तमनन्तवीर्यं अनन्तबाहुं अनन्ताः संख्यातीता बाहवो यस्य तमनन्तबाहुं । शशिसूर्यो नेत्रे यस्य तं शशिसूर्यनेत्रं । दीप्तः शिखाभिर्ज्वल्यमानो हुताशो वक्त्रं यस्य तं दीप्तहुताशवक्त्रम् । स्वतेजसा सूर्यवत्तपन्तं प्रज्वलन्तं त्वामिदं विश्वं पश्यामि इदं विश्वं त्वमेवेति त्वदभिन्नं विश्वं पश्यामि । त्वां विश्वात्मना स्थितं पश्यामीत्यर्थः ।
 </details>
 </details>
 
@@ -147,6 +167,11 @@ belief-what is meant by me. Moreover,
 
 ॥11.18॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thou art the supreme Akshara, the supreme object of knowledge. Thou art of this universe the highest support; Thou art changeless, the guardian of the eternal Dharma (virtue); Thou art the eternal Purusha; Thou art concluded (as such) by me.
+</details>
 </details>
 
 </div>
@@ -162,6 +187,23 @@ belief-what is meant by me. Moreover,
 <details><summary>शङ्करनारायणः</summary>
 
 11.18 Tvam aksaram etc. Guardian of the pious acts of the Satvatas. Satvatas are the same as the Satvatas i.e. those who are established in the Truth that does not take cognizance of any difference between the Action (11.Spanda) and the Consciousness; the Truth which is nothing but Existentiality and is in the form of Awarenes. Their pious act is that act \[of meditation\] of theirs which - on account of its being continously engaged in the process of undertaking and rejecting \[things\] - consists of the act of emanation and absorption, and is the most superior of all the paths \[leading to salvation\]. The Lord protects that pious act. This is the secret in this chapter and it has been made almost clear by me (11.Ag.) in my (11.Ag.'s) Vivrti (11.Commentary) on the Devistotra (11.Goddess-Hymn). That is self-evident to the learned readers, with critical accuman, and initiation. Hence, why to take recourse to the verbiage of explaining again and again what is already known very clearly.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+त्वमक्षरं परमं वेदितव्यं  
+त्वमस्य विश्वस्य परं निधानम् ।  
+प्. २४८) त्वमव्ययः सात्त्वतधर्मगोप्ता  
+सनातनस्त्वं पुरुषो मतो मे ॥ १८ ॥
+
+अक्षरं स्वरूपप्रच्युतिलक्षणक्षोभरहितं यत् परमं  
+निरुत्तरं वेद्यं ज्ञेयं तत्त्वं, तत् भवान् । तथा अस्य  
+अनन्तप्रपञ्चस्य जगतः परं प्रकृष्टं निधानं त्वयि एतत् सर्वं  
+जगत् निविशते । ननु अस्ति जगतो निधानं प्रधानं, यत्र तत् प्रलये  
+निधीयते । सत्यमस्ति तत् प्रधानम् । तदपि परमकारणे भगवति निलीयते,  
+तत एव च प्रभवतीति प्रधानस्य अपि निधानत्वात् त्वं परमं  
+निधानं जगत इति उक्तम् । तथा कालावच्छेदाविषयत्वात् अव्ययः  
+अक्षयः सात्त्वतधर्मगोप्ता त्वम् । सदिति ब्रह्मनाम यद्वक्ष्यति
 </details>
 </details>
 
@@ -247,6 +289,16 @@ imperishable; शाश्वतधर्मगोप्ता Protector of the 
 ancient; त्वम् Thou; पुरुषः Purusha; मतः thought; मे of me.Commentary VisvasyaNidhaanam Treasurehouse of this universe; also means abode or refuge or the substratum of this universe. It is because of this that all the beings in the universe are preserved and protected. He is the inexhaustibel source to Whom the devotee turns at all times. Deluded indeed are they that ignore this divine treasurehouse and runa fter the shadow of the objects of the senses which do not contain even an iota of pleasure.Veditavyam To be known by the aspirants or seekrs of liberation; through Sravana (hearing of the scriptures); Manana
 (reflection) and Nididhyasana (meditation).Avyayah means inexhaustible;
 unchanging; undying.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+You are the imperishable, the Supreme, the thing to be known, You are the supreme resting place of this universe, You are undecaying and the preserver of the eternal religion; I regard You as the primeval Being.
+</details>
+
+<details><summary>Telang</summary>
+
+You are indestructible, the supreme one to be known. You are the highest support of this universe. You are the inexhaustible protector of everlasting piety. I believe you to be the eternal being.
 </details>
 </details>
 

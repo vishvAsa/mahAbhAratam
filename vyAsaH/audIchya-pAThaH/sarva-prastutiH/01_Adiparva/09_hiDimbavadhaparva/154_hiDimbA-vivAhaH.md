@@ -45,6 +45,13 @@ title_full = "154 युधिष्ठिरका भीमसेनको ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Hidimva-vadha Parva continued)
+
+"Vaisampayana said, 'Bhima, beholding Hidimva following them, addressed her, saying, 'Rakshasas revenge themselves on their enemies by adopting deceptions that are incapable of being penetrated. Therefore, O Hidimva, go thou the way on which thy brother hath gone.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तानेवापतत् तूर्णं भगिनी तस्य रक्षसः।  
@@ -74,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Yudhishthira beholding Bhima in rage, said, 'O Bhima, O tiger among men, however enraged, do not slay a woman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं ते दर्शनादेव मन्मथस्य वशं गता।  
@@ -85,6 +97,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _हिडिम्बाने कहा—_ (आर्यपुत्र!) आपके दर्शनमात्रसे मैं कामदेवके अधीन हो गयी और अपने भाईके क्रूरतापूर्ण वचनोंकी अवहेलना करके आपका ही अनुसरण करने लगी। उस भयंकर आकृतिवाले राक्षसपर आपने जो पराक्रम प्रकट किया है, उसे मैंने अपनी आँखों देखा है; अतः मैं सेविका आपके शरीरकी सेवा करना चाहती हूँ।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सा त्वामेवानिरुन्धति इत्यत्र निरोधं प्रतिकूलं कुर्वाणा न भवतीति अनिरुन्धती, सेवमानेति यावत् ।
+
+अहं शुश्रूषुरिच्छेयम् इत्यत्र शुश्रूषुः परिचर्यां कुर्वती अहं तव गात्रं निषेवितुमिच्छामि, अङ्गसङ्गमच्छामीति यावत् ।
 </details>
 </details>
 
@@ -131,6 +150,11 @@ _भीमसेन बोले—_ हिडिम्बे! राक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Pandava, the observance of virtue is a higher duty than the protection of life. Hidimva, who had come with the object of slaying us, thou hast already slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रुद्धोऽपि पुरुषव्याघ्र भीम मा स्म स्त्रियं वधीः।  
@@ -158,6 +182,11 @@ _यह सुनकर युधिष्ठिरने कहा—_ पु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This woman is the sister of that Rakshasa, what can she do to us even if she were angry?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वधाभिप्रायमायान्तमवधीस्त्वं महाबलम् ।  
@@ -183,6 +212,11 @@ _यह सुनकर युधिष्ठिरने कहा—_ पु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then Hidimva reverentially saluting Kunti and her son Yudhishthira also, said, with joined palms, 'O revered lady, thou knowest the pangs that women are made to feel at the hands of the deity of love.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिडिम्बा तु ततः कुन्तीमभिवाद्य कृताञ्जलिः।  
@@ -207,6 +241,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blessed dame, these pangs, of which Bhimasena hath been the cause, are torturing me. I had hitherto borne these insufferable pangs, waiting for the time (when thy son could assuage them). That time is now come, when I expected I would be made happy. Casting off my friends and relations and the usage of my race, I have, O blessed lady, chosen this son of thine, this tiger among men, as my husband. I tell thee truly, O illustrious lady, that if I am cast off by that hero or by thee either, I will no longer bear this life of mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +287,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O thou of the fairest complexion, it behoveth thee to show me mercy, thinking me either as very silly or thy obedient slave.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया ह्युत्सृज्य सुहृदः स्वधर्मं स्वजनं तथा।  
@@ -267,6 +311,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O illustrious dame, unite me with this thy son, my husband.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +364,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued as he is with the form of a celestial, let me go taking him with me wherever I like. Trust me, O blessed lady, I will again bring him back unto you all. When you think of me I will come to you immediately and convey you whithersoever ye may command.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्त्रानेन महाभागे संयोजय सुतेन ह।  
@@ -342,6 +396,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will rescue you from all dangers and carry you across inaccessible and uneven regions. I will carry you on my back whenever ye desire to proceed with swiftness. O, be gracious unto me and make Bhima accept me. It hath been said that in a season of distress one should protect one's life by any means. He, that seeketh to discharge that duty should not scruple about the means. He, that in a season of distress keepeth his virtue, is the foremost of virtuous men. Indeed, distress is the greatest danger to virtue and virtuous men. It is virtue that protecteth life; therefore is virtue called the giver of life. Hence the means by which virtue or the observance of a duty is secured can never be censurable.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +431,16 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 वहिष्यामि प्रापयिष्यामि आर्ष इट् प्रवक्ष्यामीति पाठेऽपिवहेरेव रूपम् । गतिं गम्यं देशम् ॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न यातुधान्यहं त्वार्ये न चास्मि रजनीचरी । ईशा रक्षस्सुता याऽस्मि राज्ञि सालकटङ्कटी ॥ पुत्रेण तव संयुक्ता युवतिर्देववर्णिनी इत्यत्र हे राज्ञि कुन्ति ईशा सर्वेश्वरेण, ईट्शब्दस्य तृतीयान्तं रूपमिदम् । ईश्वराज्ञयेत्यर्थः । या अहं सालकटङ्कटी सालवनेषु सञ्चरणे सति अयस्सारोपमस्वाङ्गशिलासंघट्टनेन कटङ्कटध्वानो येभ्यस्ते सालकटङ्कटाः, वनसञ्चारिणो राक्षसा इति यावत्, तेषां सम्बन्धिनी सालकटङ्कटी । यद्वा सालेन सालवृक्षेण कटस्य वन्यकरिकुम्भस्थलस्य कटं सङ्कटं येभ्यस्ते राक्षसाः सालकटङ्कटाः तेषां सम्बन्धिनी सालकटङ्कटी, रक्षस्सुता हिडिम्बमातुरुदराञ्जाता अस्मि । हे आर्ये सा अहं यातुधानी यातूनि यातनास्तीव्रवेदनाः धीयन्तेऽस्यामिति यातुधानी  
+अन्धन्तमोयोग्या जातिराक्षसी नास्मि । रजनीचरी रजनीचरस्यंयं रजनीचरी राक्षसपत्‍न्यपि इतः पूर्वं नास्मि । किन्तु देववर्णिनी देववर्णवती युवतीः, देवनारीत्यर्थः । अस्मि । अतस्तव पुत्रेण संयुक्ता भवामीति योजना । ईश्वराज्ञया शापवशाद्राक्षसयोनौ जाताऽप्यहं स्वभावाद्देवाङ्गनैव । अतो भीमस्य सङ्गं योग्यैवेति भावः ॥
+
+पृष्ठेन वो वहिष्यामि विमानं सुकृतानिव इत्यत्र सु शोभनं कृतं कर्म येषां ते सुकृताः पुण्यात्मानः तान् विमानमिव ।
+
+एवं ब्रुवन्ती ह तथा प्रत्याख्याता क्रियां प्रति । भूम्यां दुष्कृतिनो लोकान् गमिष्येऽहं न संशय इत्यत्र एवं उक्तविधया भवत्सङ्गयोग्या भवामीति ब्रुवन्ती अहं तथा तथापि मया यथोक्तं तथा क्रियां भवत्सेवादिर्कियां प्रति प्रत्याख्याता निराकृता सती भूम्यां दुष्कृतिनः आत्महत्याख्यपापकारिणः लोकान् गमिष्यामि; संशयो न । भवद्भिरनङ्गीकारे देहमेव त्यजामीति भावः । विवाहावसरत्वात् पाणिनेवात्महननं सूचितं; न तु स्पष्टमुक्तम् ।
 </details>
 </details>
 
@@ -428,6 +497,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 व्यसनं बाधकम् ॥१४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तन कामादापदस्तु, अस्माकं का साऽऽपदित्यत आहव्यसनं ह्येव धर्मस्य धर्मिणामापदुच्यते । पुण्यात् प्राणान् धारयति पुण्यं वै प्राणधारणम् इति । अयमर्थः – धर्मिणां भवादृशानां योषितां धर्मस्य मम पाणिग्रहणेन मयि स्थितकामाख्यापत्परिहार-  
+रूपधर्मस्य व्यसनं विशेषेण निरसनमेव आपत् । यद्यपि भवतामन्या आपन्नास्ति । मदभीष्टप्रदानारूपपरोपकाररूपभवद्योग्यधर्मत्याग एव भवतामापदिति भावः । अपि न भवादृगुत्तमाधिकार्यपि पुण्यादेव प्राणान् धारयति । भवत्प्राणधारणकारणत्वेन मयोच्यमानं तच्च पुण्यं अस्मदादिवत् प्राचीनपुण्यमात्रं न । प्राचीनपुण्यमात्रेण उदरभरणस्य खरसूकरादिहीनयोनिसदृशत्वेन उत्तमत्वासम्पादकत्वात् । किन्तु कृपणानामस्मदादीनामभीष्टफलदानेन अस्मत् प्राणस्य यत् धारणं परिपालनं तदेवाधिकारिकपुरुषाणां युष्माकं पुण्यम् । तत्तज्जीवकृतकर्मफलदानेन तांस्तान् जीवाननुगृह्णीध्वमिति भवतां या हरेराज्ञा तत्करणरूपतया हरेः परमानुग्रहहेतुत्वेन महापुण्यरूपत्वात् अस्मिन् पुण्ये सत्येव यत्प्राणधारणं तदेव भवतां प्राणधारणमित्युच्यते । नो चेद्भगवदाज्ञोलङ्घयितृत्वेन जीवन्मृतत्वमेव स्यादिति भावः । तस्माद्भवदुचितधर्माभावाख्यभवदापत्परिहराय भवदुचितपुण्यसम्पादनाय च मम परिग्रहः कार्य इति हिडिम्बीहृदयम् ॥
 </details>
 </details>
 
@@ -494,6 +569,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘मैं महती कामवेदनासे पीड़ित एक नारी हूँ, अतः आप मेरी भी रक्षा कीजिये। साधु पुरुष धर्म, अर्थ, काम और मोक्षकी सिद्धिके सभी पुरुषार्थोंके लिये शरणागतोंपर दया करते हैं। धर्मानुरागी महर्षि दयाको ही श्रेष्ठ धर्म मानते हैं। मैं दिव्य ज्ञानसे भूत और भविष्यकी घटनाओंको देखती हूँ। अतः आपलोगोंके कल्याणकी बात बता रही हूँ। यहाँसे थोड़ी ही दूरपर एक उत्तम सरोवर है। आपलोग आज वहाँ जाकर उस सरोवरमें स्नान करके वृक्षके नीचे विश्राम करें। कुछ दिन बाद कमलनयन व्यासजीका दर्शन पाकर आपलोग शोकमुक्त हो जायँगे। दुर्योधनके द्वारा आपलोगोंका हस्तिनापुरसे निकाला जाना, वारणावत नगरमें जलाया जाना और विदुरजीके प्रयत्नसे आप सब लोगोंकी रक्षा होनी आदि बातें उन्हें ज्ञानदृष्टिसे ज्ञात हो गयी हैं। वे महात्मा व्यास शालिहोत्र मुनिके आश्रममें निवास करेंगे। उनके आश्रमका वह पवित्र वृक्ष सर्दी, गर्मी और वर्षाको अच्छी तरह सहनेवाला है। वहाँ केवल जल पी लेनेसे भूख-प्यास दूर हो जाती है। शालिहोत्र मुनिने अपनी तपस्याद्वारा पूर्वोक्त सरोवर और वृक्षका निर्माण किया है। वहाँ कादम्ब, सारस, हंस, कुररी और कुरर आदि पक्षी संगीतकी ध्वनिसे मिश्रित मधुर गीत गाते रहते हैं’।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्मार्थकाममोक्षेषु दयां कुर्वन्ति साधव इत्यत्र धर्मार्थकाममोक्षेषु स्वाधीनतया सत्स्वपि साधवो हीनेषु दयामेव कुर्वन्तीति योजना ॥  
+॥ इति द्व्यधिकशततमोऽध्यायः ॥
 </details>
 </details>
 
@@ -668,6 +749,13 @@ _युधिष्ठिर बोले—_ हिडिम्बे! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing these words of Hidimva, Yudhishthira said. 'It is even so, O Hidimva, as thou sayest. There is no doubt of it. But, O thou of slender waist, thou must act even as thou hast said. Bhima will, after he hath washed himself and said his prayers and performed the usual propitiatory rites, pay his attentions to thee till the sun sets. Sport thou with him as thou likest during the day, O thou that art endued with the speed of the mind! But thou must bring back Bhimasena hither every day at nightfall.'
+
+"Vaisampayana continued, 'Then Bhima, expressing his assent to all that Yudhishthira said, addressed Hidimva, saying, 'Listen to me, O Rakshasa woman! Truly do I make this engagement with thee that I will stay with thee, O thou of slender waist, until thou obtainest a son.' Then Hidimva, saying, 'So be it,' took Bhima upon her body and sped through the sides. On mountain peaks of picturesque scenery and regions sacred to the gods, abounding with dappled herds and echoing with the melodies of feathered tribes, herself assuming the handsomest form decked with every ornament and pouring forth at times mellifluous strains. Hidimva sported with the Pandava and studied to make him happy. So also, in inaccessible regions of forests, and on mountain-breasts overgrown with blossoming trees on lakes resplendent with lotuses and lilies, islands of rivers and their pebbly banks, on sylvan streams with beautiful banks and mountain-currents, in picturesque woods with blossoming trees and creepers in Himalayan bowers, and various caves, on crystal pools smiling with lotuses, on sea-shores shining with gold and pearls, in beautiful towns and fine gardens, in woods sacred to the gods and on hill-sides, in the regions of Guhyakas and ascetics, on the banks of Manasarovara abounding with fruits and flowers of every season Hidimva, assuming the handsomest form, sported with Bhima and studied to make him happy. Endued with the speed of the mind, she sported with Bhima in all these regions, till in time, she conceived and brought forth a mighty son begotten upon her by the Pandava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरेणैवमुक्ता कुन्त्या चाङ्केऽधिरोपिता ।  
@@ -772,6 +860,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of terrible eyes and large mouth and straight arrowy ears, the child was terrible to behold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत् कालेन भवति पुत्रस्योत्पादनं शुभे।  
@@ -833,6 +926,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of lips brown as copper and sharp teeth and loud roar, of mighty arms and great strength and excessive prowess, this child became a mighty bowman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैलशृङ्गेषु रम्येषु देवतायतनेषु च।  
@@ -890,6 +988,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of long nose, broad chest, frightfully swelling calves, celerity of motion and excessive strength, he had nothing human in his countenance, though born of man.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -953,6 +1056,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he excelled (in strength and prowess) all Pisachas and kindred tribes as well as all Rakshasas. And, O monarch, though a little child, he grew up a youth the very hour he was born. The mighty hero soon acquired high proficiency in the use of all weapons. The Rakshasa women bring forth the very day they conceive, and capable of assuming any forms at will, they always change their forms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमानुषं मानुषजं भीमवेगं महाबलम्।  
@@ -999,6 +1107,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the bald-headed child, that mighty bowman, soon after his birth, bowing down to his mother, touched her feet and the feet also of his father.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सद्यो हि गर्भान् राक्षस्यो लभन्ते प्रसवन्ति च।  
@@ -1018,6 +1131,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His parents then bestowed upon him a name.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1043,6 +1161,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His mother having remarked that his head was (bald) like unto a Ghata (water-pot), both his parents thereupon called him Ghatotkacha (the pot-headed).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1076,6 +1199,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Ghatotkacha who was exceedingly devoted to the Pandavas, became a great favourite with them, indeed almost one of them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1159,6 +1287,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then Hidimva, knowing that the period of her stay (with her husband) had come to an end, saluted the Pandavas and making a new appointment with them went away whithersoever she liked.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं कुरूणां कुले जातः साक्षाद् भीमसमो ह्यसि।  
@@ -1205,6 +1338,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Ghatotkacha also--that foremost of Rakshasas--promising unto his father that he would come when wanted on business, saluted them and went away northward. Indeed, it was the illustrious Indra who created (by lending a portion of himself) the mighty car-warrior Ghatotkacha as a fit antagonist of Karna of unrivalled energy, in consequence of the dart he had given unto Karna (and which was sure to kill the person against whom it would be hurled).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -64,6 +64,11 @@ _जनमेजयने पूछा—_ मुने! भाइयोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said,--"O thou foremost of all conversant with the Vedas, how did that game at dice take place, fraught with such evil to the cousins and through which my grand-sires, the son of Pandu, were plunged into such sorrow? What kings also were present in that assembly, and who amongst them approved of the gambling match and who amongst them forbade it?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के च तत्र सभास्तारा राजानो ब्रह्मवित्तम।  
@@ -85,6 +90,11 @@ _जनमेजयने पूछा—_ मुने! भाइयोंम�
 
 सभास्ताराः सभासदः ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ये च तत्र सभास्तारा इत्यत्र सभास्ताराः सभ्याः । ऽसभासदः सभास्ताराः सभ्याः सामाजिकाश्च तेऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -94,6 +104,11 @@ _जनमेजयने पूछा—_ मुने! भाइयोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sinless one, O chief of regenerate ones, I desire thee to recite in detail all about this, which, indeed, was the cause of the destruction of the world."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +135,11 @@ _जनमेजयने पूछा—_ मुने! भाइयोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Santi said,--"Thus addressed by the king, the disciple of Vyasa, endued with great energy and conversant with the entire Vedas, narrated everything that had happened."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततो राज्ञा व्यासशिष्यः प्रतापवान्।  
@@ -144,6 +164,11 @@ _सौति कहते हैं—_ राजाके इस प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"O best of the Bharatas, O great king, if thou desirest to hear, then listen to me as I narrate to thee everything again in detail.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +196,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Ascertaining the opinion of Vidura, Dhritarashtra the son of Amvika, calling Duryodhana told him again in private--'O son of Gandhari, have nothing to do with dice. Vidura doth not speak well of it. Possessed of great wisdom, he will never give me advice that is not for my good. I also regard what Vidura sayeth as exceedingly beneficial for me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +242,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do that, O son, for I regard it all as for thy good also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हितं हि परमं मन्ये विदुरो यत् प्रभाषते।  
@@ -243,6 +278,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Vidura knoweth with all its mysteries the science (of political morality) that the illustrious and learned and wise Vrihaspati, the celestial Rishi who is the spiritual guide of Vasava--had unfolded unto the wise chief of the immortals. And O son, I always accept what Vidura adviseth. O king, as the wise Uddhava is ever regarded amongst the Vrishnis, so is Vidura possessed of great intelligence esteemed as the foremost of the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +333,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O son, have nothing to do with dice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +392,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is evident that dice soweth dissensions. And dissensions are the ruin of the kingdom. Therefore, O son, abandon this idea of gambling. O son, thou hast obtained from us what, it hath been ordained, a father and a mother should give unto their son, viz., ancestral rank and possessions. Thou art educated and clever in every branch of knowledge, and hast been brought up with affection in thy paternal dwelling. Born the eldest among all thy brothers, living within thy own kingdom, why regardest thou thyself as unhappy? O thou of mighty arms, thou obtainest food and attire of the very best kind and which is not obtainable by ordinary men. Why dost thou grieve yet. O son, O mighty-armed one, ruling thy large ancestral kingdom swelling with people and wealth, thou shinest as splendidly as the chief of the celestials in heaven. Thou art possessed of wisdom. It behoveth thee to tell me what can be the root of this grief that hath made thee so melancholy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यमाज्ञापयन् भासि दिवि देवेश्वरो यथा।  
@@ -385,6 +435,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana replied,--'I am a sinful wretch, O king, because I eat and dress beholding (the prosperity of the foes). It hath been said that man is a wretch who is not filled with jealousy at the sight of his enemy's prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्नाम्याच्छादयामीति प्रपश्यन् पापपूरुषः ।  
@@ -409,6 +464,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O exalted one, this kind of prosperity of mine doth not gratify me. Beholding that blazing prosperity of the son of Kunti, I am very much pained.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +495,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I tell thee strong must be my vitality, in as much as I am living even at the sight of the whole earth owning the sway of Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वां च पृथिवीं चैव युधिष्ठिरवशानुगाम्।  
@@ -460,6 +525,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Nipas, the Chitrakas, the Kukkuras, the Karaskaras, and the Lauha-janghas are living in the palace of Yudhishthira like bondsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवर्जिता इवाभान्ति नीपाश्चित्रककौकुराः ।  
@@ -475,6 +545,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 
 आवर्जिताः दासवद्वशगाः ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपजीवा इव इत्यत्र कारस्कराः कुर्वन्तीति काराः करा येषां ते तथोक्ताः, कराभ्यां बहुकार्यकरणसमर्था इत्यर्थः । लोहवद्दृढा जङ्घा येषां ते लोहजङ्घाः, पदाभ्यां बहुदूरगमनेऽप्यालस्यरहिता इत्यर्थः । एतादृशाः किङ्कराः किङ्करनामकदैत्यगणाः । यद्वा कारस्करा लोहजङ्घाश्च जातिविशेषा एव । अपजीवा इव अपगतो जीवो येषां ते अपजीवाः, मृता इव प्रतिकूल्यकरणे असमर्था इत्यर्थः । अपजीवाः अपहृतं, जीवयतीति व्युत्पत्त्या जीवो जीवनधनं यैस्ते त इव । धनं दत्त्वा सङ्गृहीतभटा इव युधिष्ठिरनिवेशने निम्नाः ऽनिम्नः परवशो मतःऽ इत्यभिधानात् सर्वोक्तकारिणो भृत्याः सन्तः आ समन्तात् नगरस्योपरि परितश्च आभान्ति प्रकाशन्ते । करणगमनादावतिसमर्था एते दैत्याः धर्मराजभवने दासानुदासास्सन्तः तिष्ठन्तीति भावः । अन्त्याः भुवः कोणे वर्तमानः, पर्युदस्ताः परितः उत्कर्षेण अस्तं राष्ट्रं यैस्ते पर्युदस्ताः गिरिकन्दरादिषु विद्यमानाश्चोराः भूतपिशाचादयश्च युधिष्ठिरनिवेशने निम्ना इव आभान्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -484,6 +559,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Himavat, the ocean, the regions on the sea-shore, and the numberless other regions that yield jewels and gems, have all acknowledged superiority of the mansion of Yudhishthira in respect of wealth it containeth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +596,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Monarch, regarding me as the eldest and entitled to respect, Yudhishthira having received me respectfully, appointed me in receiving the jewels and gems (that were brought as tribute).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठोऽयमिति मां मत्वा श्रेष्ठश्चेति विशाम्पते।  
@@ -531,6 +616,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 
 ज्येष्ठो वयोऽधिकः श्रेष्ठः प्रशस्यतमः युक्तो नियुक्तः ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ज्येष्ठोऽहमिति इत्यत्र ज्येष्ठः वयोज्येष्ठः, श्रेष्ठः गुणैः श्रेष्ठः, युक्तः नियुक्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -540,6 +630,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, the limit and the like of the excellent and invaluable jewels that were brought there have not been seen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +651,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 
 अर्धहारिणां बहुमूल्यवतां रत्नानाम् अश्वगजादितत्तज्जात्युत्कृष्टवस्तूनां पुरःस्थितानां प्रान्तापरान्तौ देशत इयत्तावधारणं चक्षुषा न कर्तुं शक्यमित्यर्थः ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उपस्थितानाम् इत्यत्र रत्नानां, रत्नहारिणां जनानां च पारं अन्तं अपरं आदिं च न पश्यामि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -565,6 +665,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And O king, my hands were fatigued in receiving that wealth. And when I was tired, they that brought those valuable articles from distant regions used to wait till I was able to resume my labour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +698,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bringing jewels from the lake Vindu, the Asura architect Maya constructed (for the Pandavas) a lake-like surface made of crystal. Beholding the (artificial) lotuses with which it was filled, I mistook it, O king for water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतां विन्दुसरोरत्नैर्मयेन स्फाटिकच्छदाम् ।  
@@ -618,6 +728,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 
 स्फाटिकाः छदा इव छदाः उपकण्ठस्थसोपानादयो यस्यास्ताम् । बिन्दुसरसः सकाशात् आहृतैः रत्नैः ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृतां बिन्दुसरोरत्नैः इत्यत्र बिन्दुसरोरत्नैः बिन्दुसरसः समीपस्थ[ ]पर्वसभारत्नैः मयेन कृताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -629,6 +744,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing me draw up my clothes (while about to cross it), Vrikodara (Bhima) laughed at me, regarding me as wanting in jewels and having lost my head at the sight of the affluence of my enemy. If I had the ability, I would, O king, without the loss of a moment, slay Vrikodara for that. But, O monarch, if we endeavour to slay Bhima now, without doubt, ours will be the fate of Sisupala. O Bharata, that insult by the foe burneth me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -642,6 +762,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 
 उस समय वहाँ यदि मैं समर्थ होता तो भीमसेनको वहीं मार गिराता। राजन्! यदि मैं भीमसेनको मारनेका उद्योग करता तो मेरी भी शिशुपालकी-सी ही दशा हो जाती; इसमें संशय नहीं है। भारत! शत्रुके द्वारा किया हुआ उपहास मुझे दग्ध किये देता है॥२७-२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुष्करिणीं सभां मत्वेति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -651,6 +776,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once again, O king, beholding a similar lake that is really full of water but which I mistook for a crystal surface, I fell into it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -671,6 +801,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At that, Bhima with Arjuna once more laughed derisively, and Draupadi also accompanied by other females joined in the laughter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +847,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That paineth my heart exceedingly. My apparel having been wet, the menials at the command of the king gave me other clothes. That also is my great sorrow. And O king, hear now of another mistake that I speak of. In attempting to pass through what is exactly of the shape of a door but through which there was really no passage, I struck my forehead against stone and injured myself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -765,6 +905,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The twins Nakula and Sahadeva beholding from a distance that I was so hit at the head came and supported me in their arms, expressing great concern for me. And Sahadeva repeatedly told me, as if with a smile,--'This O king, is the door. Go this way!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच सहदेवस्तु तत्र मां विस्मयन्निव।  
@@ -784,6 +929,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhimasena, laughing aloud, addressed me and said,--'O son of Dhritarashtra, this is the door.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -805,6 +955,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king I had not even heard of the names of those gems that I saw in that mansion. And it is for these reasons that my heart so acheth."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नामधेयानि रत्नानां पुरस्तान्न श्रुतानि मे।  
@@ -824,6 +979,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 <details><summary>अनुवाद (हिन्दी - समाप्ति) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार श्रीमहाभारत सभापर्वके अन्तर्गत द्यूतपर्वमें दुर्योधनसंतापविषयक पचासवाँ अध्याय पूरा हुआ॥५०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न श्रुतानि इत्यत्र तेषां वाक्यानि न श्रुतानि, मुखानि न दृष्टानि ।
 </details>
 </details>
 

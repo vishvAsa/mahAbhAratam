@@ -79,6 +79,11 @@ _भीष्मजीने कहा—_ राजन्! शास्त्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'In this world, O Bharata, acts good and bad attach themselves to man for the purpose of producing fruits for enjoyment or endurance. Is man, however, to be regarded as their doer or is he not to be regarded so?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां तत्त्वमज्ञाय यथारुचि तथा भवेत्।  
@@ -99,6 +104,11 @@ _भीष्मजीने कहा—_ राजन्! शास्त्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Doubt fills my mind with respect to this question.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +150,11 @@ _भीष्मजीने कहा—_ राजन्! शास्त्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to hear this in detail from thee, O grandsire!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन चापरे विप्राः स्वभावं कर्म चापरे।  
@@ -159,6 +174,11 @@ _भीष्मजीने कहा—_ राजन्! शास्त्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection, O Yudhishthira, is cited the old narrative of a discourse between Prahlada and Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +202,11 @@ _भीष्मजीने कहा—_ राजन्! शास्त्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The chief of the Daityas, viz., Prahlada, was unattached to all worldly objects.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +319,11 @@ _भीष्मजीने कहा—_ राजन्! शास्त्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His sins had been washed away. Of respectable parentage, he was possessed of great learning.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाहेदं तं भगवान् सनन्तं  
@@ -341,6 +371,11 @@ _भीष्मजीने कहा—_ राजन्! शास्त्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Free from stupefaction and pride, ever observant of the quality of goodness, and devoted to various vows, he took praise and censure equally.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +427,11 @@ _भीष्मजीने कहा—_ राजन्! शास्त्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of self-restraint, he was then passing his time in an empty chamber.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्चर्यमिति मत्वा ते ययुर्हैमं महागिरिम्।  
@@ -411,6 +451,11 @@ _भीष्मजीने कहा—_ राजन्! शास्त्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Conversant with the origin and the destruction of all created objects, mobile and immobile, he was never angry with things that displeased him and never rejoiced at the accession of objects that were agreeable. He cast an equal eye upon gold and a clump of earth. Steadily engaged in study of the Soul and in acquiring Emancipation, and firm in knowledge, he had arrived at fixed conclusions in respect of truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +479,11 @@ _भीष्मजीने कहा—_ राजन्! शास्त्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Acquainted with what is supreme and what is not so among all things, omniscient and of universal sight, as he was seated one day in a solitary chamber with his senses under complete control, Sakra approached him, and desirous of awakening him, said these words, 'O king, I behold all those qualities permanently residing in thee by which a person wins the esteem of all. Thy understanding seems to be like that of a child, free from attachment and aversion. Thou knowest of the Soul. What, thinkest thou, is the best means by which a knowledge of the Soul may be attained? Thou art now bound in cords, fallen off from thy former position, brought under the sway of thy foes, and divested of prosperity. Thy present circumstances are such as may well inspire grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +533,11 @@ _भीष्मजीने कहा—_ राजन्! शास्त्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yet how is it, O Prahlada, that thou dost not indulge in grief?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +601,11 @@ _भीष्मजीने कहा—_ राजन्! शास्त्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Is this due, O son of Diti, to the acquisition of wisdom or is it on account of thy fortitude? Behold thy calamities, O Prahlada, and yet thou seemest like one that is happy and tranquil.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाह पूर्वं युष्मासु ह्यशरीरी द्विजोत्तमाः।  
@@ -565,6 +625,11 @@ _सनत्कुमार बोले—_ द्विजोत्तमो!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus urged by Indra, the chief of the Daityas, endued with determinate conclusions in respect of truth, replied unto the former in these sweet words indicative of great wisdom.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणुध्वं परमं कारणमस्ति। स एव सर्वं विद्वान्‌ बिभेति न गच्छति। कुत्राहं कस्य नाहं केन केनेत्यवर्तमानो विजानाति।
@@ -583,6 +648,11 @@ _सनत्कुमार बोले—_ द्विजोत्तमो!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Prahlada said, 'He who is unacquainted with the origin and the destruction of all created objects, is, in consequence of such ignorance, stupefied.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स युगतो व्यापी । स पृथक् स्थितः । तदपरमार्थम् ।
@@ -600,6 +670,11 @@ _सनत्कुमार बोले—_ द्विजोत्तमो!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, however, who is conversant with these two things, is never stupefied.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -637,6 +712,11 @@ _सनत्कुमार बोले—_ द्विजोत्तमो!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All kinds of entities and non-entities come into being or cease in consequence of their own nature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +758,11 @@ _सनत्कुमार बोले—_ द्विजोत्तमो!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No kind of personal exertion is needed (for the production of such phenomena).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिते वित्त विप्रेन्द्रा भक्षणे चरणे परः।  
@@ -717,6 +802,11 @@ _सनत्कुमार बोले—_ द्विजोत्तमो!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the absence, therefore, of personal exertion, it is evident that no personal agent exists for the production of all this that we perceive.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -780,6 +870,11 @@ _सनत्कुमार बोले—_ द्विजोत्तमो!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But though (in reality) the person (or the chit) never does anything, yet (through the influence of Ignorance) a consciousness in respect of angry overspreads itself on it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेष जगत्सृष्टिं कुरुते मायया प्रभुः।  
@@ -827,6 +922,11 @@ _सनत्कुमार बोले—_ द्विजोत्तमो!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who regards himself as the doer of acts good or bad, possesses a wisdom that is vitiated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रणम्य विप्रेन्द्रा ज्ञानसागरसम्भवम्।  
@@ -868,6 +968,11 @@ _भीष्मजी कहते हैं—_ राजन्! इस प्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such a person is, according to my judgment, unacquainted with the truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -971,6 +1076,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O Sakra, the being called person were really the actor, then all acts undertaken for his own benefit would certainly be crowned with success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असक्तं धूतपाप्मानं कुले जातं बहुश्रुतम्।  
@@ -1041,6 +1151,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+None of those acts would be defeated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ ते लक्ष्यते बुद्धिः समा बालजनैरिह।  
@@ -1093,6 +1208,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Among even persons struggling their utmost the suspension of what is not desired and the occurrence of what is desired are not to be seen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञालाभात् तु दैतेय उताहो धृतिमत्तया।  
@@ -1144,6 +1264,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What becomes then of personal exertion?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवृत्तिं च निवृत्तिं च भूतानां यो न बुद्ध्यते।  
@@ -1191,6 +1316,11 @@ _प्रह्लादजी बोले—_ देवराज! जो प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the case of some, we see that without any exertion on their part, what is not desired is suspended and what is desired is accomplished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरुषार्थस्य चाभावे नास्ति कश्चिच्च कारकः।  
@@ -1230,6 +1360,17 @@ _प्रह्लादजी बोले—_ देवराज! जो प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This then must be the result of Nature. Some persons again are seen to present extraordinary aspects, for though possessed of superior intelligence they have to solicit wealth from others that are vulgar in features and endued with little intelligence. Indeed, when all qualities, good or bad, enter a person, urged by Nature, what ground is there for one to boast (of one's superior possessions)? All these flow from Nature. This is my settled conclusion. Even Emancipation and knowledge of self, according to me, flow from the same source. [^g12_12_222_3_n1] [^g12_12_222_3_n2]
+
+[^g12_12_222_3_n1]: Existence comes into being and ceases. Non-existence also comes into being and ceases. This is the grammatical construction. The words, of course, imply only the appearance and disappearance of all kinds of phenomena.
+
+[^g12_12_222_3_n2]: This refers to the theory set forth in the previous sections about the Soul's real inactivity amidst its seeming activity in respect of all acts.
+
+"In this world all fruits, good or bad, that attach themselves to persons, are regarded as the result of acts. I shall now discourse to thee in full on the subject of acts. Listen to me. As a crow, while eating some food, proclaims the presence of that food (to the members of its species) by its repeated cawing, after the same manner all our acts only proclaim the indications of Nature. He who is acquainted with only the transformations of Nature but not with Nature that is supreme and exists by herself, feels stupefaction in consequence of his ignorance. He, however, who understands the difference between Nature and her transformations is never stupefied. All existent things have their origin in Nature. In consequence of one's certainty of conviction in this respect, one would never be affected by pride or arrogance. When I know what the origin is of all the ordinances of morality and when I am acquainted with the unstability of all objects, I am incapable, O Sakra, of indulging in grief. All this is endued with an end. Without attachments, without pride, without desire and hope, freed from all bonds, and dissociated from everything, I am passing my time in great happiness, engaged in beholding the appearance and disappearance of all created objects. For one that is possessed of wisdom, that is self-restrained, that is contented, that is without desire and hope, and that beholds all things with the light of self-knowledge, no trouble or anxiety exists, O Sakra! I have no affection or aversion for either Nature or her transformations. I do not behold any one now who is my foe nor any one who is mine own. I do not O, Sakra, at any time covet either heaven, or this world, or the nether regions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1397,6 +1538,11 @@ _प्रह्लादजी बोले—_ देवराज! जो प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is not the case that there is no happiness in understanding the Soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकारानेव यो वेद न वेद प्रकृतिं पराम्।  
@@ -1443,6 +1589,11 @@ _प्रह्लादजी बोले—_ देवराज! जो प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the Soul, being dissociated from everything, cannot enjoy felicity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेद धर्मविधिं कृत्स्नं भूतानां चाप्यनित्यताम्।  
@@ -1469,6 +1620,11 @@ _प्रह्लादजी बोले—_ देवराज! जो प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence I desire nothing.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्ममो निरहंकारो निराशीर्मुक्तबन्धनः ।  
@@ -1488,6 +1644,13 @@ _प्रह्लादजी बोले—_ देवराज! जो प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sakra said, 'Tell me the means, O Prahlada, by which this kind of wisdom may be attained and by which this kind of tranquillity may be made one's own. I solicit thee.'
+
+"Prahlada said, 'By simplicity, by heedfulness, by cleansing the Soul, by mastering the passions, and by waiting upon aged seniors, O Sakra, a person succeeds in attaining to Emancipation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1529,6 +1692,11 @@ _प्रह्लादजी बोले—_ देवराज! जो प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know this, however, that one acquires wisdom from Nature, and that the acquisition of tranquillity also is due to the same cause.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नोर्ध्वं नावाङ्न तिर्यक् च न क्वचिच्छक्र कामये।  
@@ -1553,6 +1721,11 @@ _प्रह्लादजी बोले—_ देवराज! जो प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, everything else that thou perceivest is due to Nature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1585,6 +1758,11 @@ _इन्द्रने कहा—_ प्रह्लादजी! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus addressed by the lord of the Daityas, Sakra became filled with wonder, and commended those words, O king, with a cheerful heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1632,6 +1810,11 @@ _प्रह्लादने कहा—_ इन्द्र! सरलत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The lord of the three worlds then, having worshipped the lord of the Daityas, took his leave and proceeded to his own abode.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

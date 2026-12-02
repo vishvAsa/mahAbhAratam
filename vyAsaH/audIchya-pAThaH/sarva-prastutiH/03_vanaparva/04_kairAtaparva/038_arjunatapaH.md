@@ -116,6 +116,11 @@ _जनमेजय बोले—_ भगवन्! अनायास ही 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Kairata Parva)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदिच्छाम्यहं श्रीतुं त्वत्प्रसादाद् द्विजोत्तम।  
@@ -146,6 +151,11 @@ _जनमेजय बोले—_ भगवन्! अनायास ही 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janemejaya said, "O illustrious one, I desire to hear in detail the history of the acquisition of weapons by Arjuna of spotless deeds. O tell me how that tiger among men, Dhananjaya, of mighty arms and possessed of great energy, entered that solitary forest without fear. And, O thou foremost of those acquainted with the Veda, what also did Arjuna do while dwelling there? How also were the illustrious Sthanu and the chief of the celestials gratified by him? O thou best of regenerate ones, I desire to hear all this under thy favour. Thou art omniscient; thou knowest all about the gods and all about men. O Brahmana, the battle that took place of old between Arjuna--that foremost of smiters never defeated in battle--and Bhava was highly extraordinary and without parallel. It maketh one's hair stand on end to hear of it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्यद्भुततमं ब्रह्मन् रोमहर्षणमर्जुनः ।  
@@ -175,6 +185,11 @@ _जनमेजय बोले—_ भगवन्! अनायास ही 
 
 दैन्यहर्षातिविस्मयात् दैन्यं नाशभयात् । हर्षो महादेवप्रतिभटत्वात् । विस्मयः तत्प्रसादेनालौकिकसामर्थ्यलाभात् ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यच्छ्रुत्वा नरसिंहानाम् इत्यत्र नरसिंहानां नरश्रेष्ठानाम् । स्वेषां तादृशशौर्याभावाद्दैन्यम् । पार्थानां पृथ्वीसम्बन्धिनां राज्ञाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -184,6 +199,11 @@ _जनमेजय बोले—_ भगवन्! अनायास ही 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even the hearts of those lions among men--the brave sons of Pritha--trembled in consequence of wonder and joy and a sense of their own inferiority.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +273,15 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O tell me in full what else Arjuna, did I do not see even the most trivial thing to Jishnu that is censurable. Therefore, recite to me in full the history of that hero."
+
+Vaisampayana said, "O tiger among Kurus, I shall recite to thee that narration, excellent and extensive and unrivalled, in connection with the illustrious hero. O sinless one, hear in detail the particulars about Arjuna's meeting with the three-eyed god of gods, and his contact with the illustrious god's person!
+
+"At Yudhishthira's command, Dhananjaya of immeasurable prowess set out (from Kamyaka) to obtain a sight of Sakra, the chief of the celestials and of Sankara, the god of gods. And the strong-armed Arjuna of great might set out armed with his celestial bow and a sword with golden hilt, for the success of the object he had in view, northwards, towards the summit of the Himavat. And, O king, that first of all warriors in the three worlds, the son of Indra, with a calm mind, and firmly adhering to his purpose, then devoted himself, without the loss of any time, to ascetic austerities. And he entered, all alone, that terrible forest abounding with thorny plants and trees and flowers and fruits of various kinds, and inhabited by winged creatures of various species, and swarming with animals of diverse kinds, and resorted to by Siddhas and Charanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +381,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the son of Kunti entered that forest destitute of human beings, sounds of conchs and drums began to be heard in the heavens. And a thick shower of flowers fell upon the earth, and the clouds spreading over the firmament caused a thick shade. Passing over those difficult and woody regions at the foot of the great mountains, Arjuna soon reached the breast of the Himavat; and staying there for sometime began to shine in his brilliancy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्पवर्षं च सुमहन्निपपात महीतले।  
@@ -397,6 +431,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 
 वल्गु मधुरम् ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दीर्घाꣳ च विपुलावर्ताम् इत्यत्र दीर्घां दीर्घिकाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -406,6 +445,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he beheld there numerous trees with expanding verdure, resounding with the melodious notes of winged warblers. And he saw there rivers with currents of the lapis lazuli, broken by the fierce eddies here and there, and echoing with the notes of swans and ducks and cranes. And the banks of those rivers resounded with the mellifluous strains of the male Kokilas and the notes of peacocks and cranes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +471,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty warrior, beholding those rivers of sacred and pure and delicious water and their charming banks, became highly delighted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनोहरवनोपेतास्तस्मिन्नतिरथोऽर्जुनः ।  
@@ -446,6 +495,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the delighted Arjuna of fierce energy and high soul then devoted himself to rigid austerities in that delightful and woody region.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +546,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Clad in rags made of grass and furnished with a black deerskin and a stick, he commenced to eat withered leaves fallen upon the ground. And he passed the first month, by eating fruits at the interval of three nights; and the second by eating at the interval of the six nights; and the third by eating at the interval of a fortnight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णे पूर्णे त्रिरात्रे तु मासमेकं फलाशनः।  
@@ -518,6 +577,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the fourth month came, that best of the Bharatas--the strong-armed son of Pandu--began to subsist on air alone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +618,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With arms upraised and leaning upon nothing and standing on the tips of his toes, he continued his austerities. And the illustrious hero's locks, in consequence of frequent bathing took the hue of lightning or the lotus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदोपस्पर्शनाच्चास्य बभूवुरमितौजसः ।  
@@ -564,6 +633,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 
 अमित तेजस्वी महात्मा अर्जुनके सिरकी जटाएँ नित्य स्नान करनेके कारण विद्युत् और कमलोंके समान हो गयी थीं॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सदोपस्पर्शनात् इत्यत्र उपस्पर्शनम् उदकस्पर्शनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -573,6 +647,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all the great Rishis went together unto the god of the Pinaka for representing unto him about the fierce asceticism of Pritha's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +674,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And bowing unto that god of gods, they informed him of Arjuna's austerities saying, 'This son of pritha possessed of great energy is engaged in the most difficult of ascetic austerities on the breast of the Himavat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +705,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 
 धूमाययन् धूमवतीरिव कुर्वन् ॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धूमापयन् दिश इत्यत्र धूमं आपयन् प्रापयन् धूमापयन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -631,6 +720,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Heated with his asceticism, the earth is smoking all round, O god of gods. We do not know what his object is for which he is engaged in these austerities. He, however, is causing us pain. It behoveth thee to prevent him!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -664,6 +758,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of those munis with souls under perfect control, the lord of all creatures--the husband of Uma said, 'It behoveth you not to indulge in any grief on account of Phalguna!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -700,6 +799,11 @@ _महादेवजीने कहा—_ महर्षियो! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Return ye all cheerfully and with alacrity to the places whence ye have come. I know the desire that is in Arjuna's heart. His wish is not for heaven, nor for prosperity, nor for long life. And I will accomplish, even, this day, all that is desired by him.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्य स्वर्गस्पृहा काचिन्नैश्वर्यस्य तथाऽऽयुषः।  
@@ -725,6 +829,11 @@ _महादेवजीने कहा—_ महर्षियो! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "The truth-speaking Rishis, having heard these words of Mahadeva, became delighted, and returned to their respective abodes."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा शर्ववचनमृषयः सत्यवादिनः ।  
@@ -744,6 +853,11 @@ _वैशम्पायनजी कहते हैं—_ भगवान्
 <details><summary>अनुवाद (हिन्दी - समाप्ति) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार श्रीमहाभारत वनपर्वके अन्तर्गत कैरातपर्वमें महर्षियों तथा भगवान् शंकरके संवादसे सम्बन्ध रखनेवाला अड़तीसवाँ अध्याय पूरा हुआ॥३८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यथास्वं स्वमाश्रममनतिक्रम्य यथास्वम् ।
 </details>
 </details>
 

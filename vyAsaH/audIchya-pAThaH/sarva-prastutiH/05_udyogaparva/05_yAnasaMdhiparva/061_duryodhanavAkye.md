@@ -29,6 +29,11 @@ title_full = "061 दुर्योधनद्वारा आत्मप्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Hearing these words of his father, the passionate son of Dhritarashtra inflamed with great wrath, again said these words, of envy, of 'Thou thinkest the Parthas having the celestials for their allies, are incapable of being vanquished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितुरेतद् वचः श्रुत्वा धार्तराष्ट्रोऽत्यमर्षणः।  
@@ -74,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let this thy fear, O best of kings, be dispelled. The gods attained to their divinity for absence of desire, covetousness, and of enmity, as also for their indifference to all worldly affairs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकामद्वेषसंयोगलोभद्रोहाच्च भारत ।  
@@ -105,6 +115,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Formerly, Dwaipayana-Vyasa and Narada of great ascetic austerities, and Rama, the son of Jamadagni, told us this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति द्वैपायनो व्यासो नारदश्च महातपाः।  
@@ -124,6 +139,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods never like human beings engage in work, O bull of the Bharata race, from desire, or wrath, or covetousness, or envy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +165,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, if Agni, or Vayu, or Dharma, or Indra, or the Aswins had ever engaged themselves in works from worldly desire, then the sons of Pritha could never have fallen into distress.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा ह्यग्निश्च वायुश्च धर्म इन्द्रोऽश्विनावपि।  
@@ -164,6 +189,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not, therefore, by any means, indulge in such anxiety, because the gods, O Bharata, always set their eyes on affairs worthy of themselves. If, however, envy or lust become noticeable in the gods in consequence of their yielding to desire, then, according to what has been ordained by the gods themselves, such envy or Just can never prevail. Charmed by me, Agni will be instantly extinguished, even if he blazes up all around for consuming all creatures. The energy with which the gods are endued is, indeed, great, but know, O Bharata, that mine is greater than that of the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +244,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the Earth herself cleaves in twain, or mountain crests split, I can re-unite them, O king, by my incantations before the eyes of all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +301,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If for the destruction of this universe of animate and inanimate, mobile and immobile creatures, there happeneth a terrific tempest or stony shower of loud roar, I can always, from compassion for created beings, stop it before the eyes of all. When the waters are solidified by me, even cars and infantry can move over them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदीर्यमाणां वसुधां गिरीणां शिखराणि च।  
@@ -310,6 +350,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is I who set agoing all the affairs of both gods and Asuras. Unto whatever countries I go with my Akshauhinis on any mission, my steeds move whithersoever I desire. Within my dominions there are no fearful snakes, and protected by my incantations, creatures within my territories are never injured by others that are frightful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तम्भितास्वप्सु गच्छन्ति मया रथपदातयः।  
@@ -350,6 +395,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The very clouds, O king, pour, as regards those dwelling in my dominions, showers as much as they desire and when they desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भयानकानि विषये व्यालादीनि न सन्ति मे।  
@@ -369,6 +419,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All my subjects, again, are devoted to religion and are never subject to calamities of season.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +445,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Aswins, Vayu, Agni, Indra with the Maruts, and Dharma will not venture to protect my foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्विनावथ वाय्वग्नी मरुद्भिः सह वृत्रहा।  
@@ -409,6 +469,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If these had been able to protect by their might my adversaries, never would the sons of Pritha have fallen into such distress for three and ten years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +499,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I tell thee truly that neither gods, nor Gandharvas nor Asuras nor Rakshasas are capable of saving him who hath incurred my displeasure; I have never before been baffled as regards the reward to punishment that I intended to bestow or inflict on friend or foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +556,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If ever, O repressor of foes, I said this is to be,--that hath always been. People, therefore, have always known me as a speaker of truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भविष्यतीदमिति वा यद् ब्रवीमि परंतप।  
@@ -526,6 +601,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All persons can bear witness to my greatness, the fame of which hath spread all around. I mention this, O king, for thy information and not from pride. Never had I, O king, praised myself before, for to praise one's own self is mean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यहं श्लाघनो राजन् भूतपूर्वः कदाचन।  
@@ -545,6 +625,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou wilt hear of defeat of the Pandavas and the Matsyas, the Panchalas and the Kekayas, of Satyaki and Vasudeva, at my hands. Indeed, as rivers, on entering the ocean, are entirely lost in it, so the Pandavas with all their followers, on approaching me, will all be annihilated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +677,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My intelligence is superior, my energy is superior, my prowess is superior, my knowledge is superior, my resources are superior by far to those of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परा बुद्धिः परं तेजो वीर्यं च परमं मम।  
@@ -618,6 +708,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever knowledge of weapons is in the Grandsire, in Drona, and Kripa, and Salya, and Shalya, exist in me as well.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहश्च द्रोणश्च कृपः शल्यः शलस्तथा।  
@@ -637,6 +732,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Having said these words, O Bharata, Duryodhana, that repressor of foes, again asked Sanjaya, in order to ascertain the proceedings of Yudhishthira bent upon war.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

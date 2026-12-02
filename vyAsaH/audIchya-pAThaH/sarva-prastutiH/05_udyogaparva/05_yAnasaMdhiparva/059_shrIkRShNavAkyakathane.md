@@ -29,6 +29,11 @@ title_full = "059 संजयका धृतराष्ट्रके पू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said, 'Tell me, O thou of great wisdom, what high-souled Vasudeva and Dhananjaya said. I am anxious to hear from thee all about this.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदब्रूतां महात्मानौ वासुदेवधनंजयौ ।  
@@ -58,6 +63,11 @@ _धृतराष्ट्रने पूछा—_ महाप्राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Listen, O king, as I tell thee the state in which I found Krishna and Dhananjaya. I will also, O Bharata, tell thee what those heroes said; O king, with looks bent down and hands joined together, and with senses well restrained, I entered the inner apartments for conferring with those gods among men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +116,11 @@ _संजयने कहा—_ भरतवंशी नरेश! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither Abhimanyu nor the Twins can repair to that place where are the two Krishnas and Draupadi and lady Satyabhama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवाभिमन्युर्न यमौ तं देशमभियान्ति वै।  
@@ -146,6 +161,11 @@ _संजयने कहा—_ भरतवंशी नरेश! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There I beheld those chastisers of foes, exhilarated with Bassia wine, their bodies adorned with garlands of flowers. Attired in excellent robes and adorned with celestial ornaments, they sat on a golden dais, decked with numerous gems, and covered over with carpets of diverse texture and hue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैकरत्नविचित्रं तु काञ्चनं महदासनम्।  
@@ -170,6 +190,11 @@ _संजयने कहा—_ भरतवंशी नरेश! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And I beheld Kesava's feet resting upon Arjuna's lap while those of the high-souled Arjuna rested upon the laps of Krishna and Satyabhama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +236,11 @@ _संजयने कहा—_ भरतवंशी नरेश! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Partha then pointed out to me (for a seat) a foot-stool made of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वरेखातलौ पादौ पार्थस्य शुभलक्षणौ।  
@@ -231,6 +261,11 @@ _संजयने कहा—_ भरतवंशी नरेश! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Touching it with my hand, I seated myself down on the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्यामौ बृहन्तौ तरुणौ शालस्कन्धाविवोद्‌गतौ।  
@@ -250,6 +285,13 @@ _संजयने कहा—_ भरतवंशी नरेश! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when he withdraw his feet from the foot-stool, I beheld auspicious marks on both his soles. Those consisted of two longitudinal lines running from heels to fore-toe, O sire, endued with black complexions, of high statures, and erect like Sala trunks, beholding those youthful heroes, both seated on the same seat, a great fear seized me.
+
+They seemed to me to be Indra and Vishnu seated together, though Duryodhana of dull sense knoweth it no consequence of his reliance on Drona and Bhishma and on the loud vaunts of Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +343,11 @@ _संजयने कहा—_ भरतवंशी नरेश! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That very moment, I was convinced that the wishes of Yudhishthira the just, who had those two for obeying his orders, were certain to succeed. Being hospitably entertained with food and drink, and honoured with other courtesies, I conveyed to them thy message, placing my joined hands on my head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृतश्चान्नपानाभ्यामासीनो लब्धसत्क्रियः ।  
@@ -320,6 +367,11 @@ _संजयने कहा—_ भरतवंशी नरेश! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Partha, removing Kesava's auspicious foot from his lap, with his hand scarred by the flappings of the bow-string, urged him to speak.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +394,11 @@ _संजयने कहा—_ भरतवंशी नरेश! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sitting up erect like Indra's banner, adorned with every ornament, and resembling Indra himself in energy, Krishna then addressed me. And the words which that best of speakers said were sweet, charming and mild, though awful and alarming to the son of Dhritarashtra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +446,13 @@ _संजयने कहा—_ भरतवंशी नरेश! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the words uttered by Krishna, who alone is fit to speak, were of correct emphasis and accent, and pregnant with meaning, though heart-rending in the end. And Vasudeva said, 'O Sanjaya, say thou these words unto the wise Dhritarashtra and in the hearing of that foremost of the Kurus, Bhishma, and also of Drona, having first saluted at our request, O Suta, all the aged ones and hawing enquired after the welfare of the younger ones, 'Do ye celebrate diverse sacrifices, making presents unto the Brahmanas, and rejoice with your sons and wives, for a great danger threatens ye?
+
+Do ye give away wealth unto deserving persons, beget desirable sons, and do agreeable offices to those that are dear to thee, for king Yudhishthira is eager for victory?' While I was at a distance, Krishna with tears addressing me said, 'That debt, accumulating with time, hath not yet been paid off by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +565,11 @@ _भगवान् श्रीकृष्णने कहा—_ संजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye have provoked hostilities with that Savyasachin, who hath for his bow the invincible Gandiva, of fiery energy, and who hath me for his helpmate.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजोमयं दुराधर्षं गाण्डीवं यस्य कार्मुकम्।  
@@ -521,6 +590,11 @@ _भगवान् श्रीकृष्णने कहा—_ संजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who, even if he were Purandara himself, would challenge Partha having me for his help-mate, unless, of course, his span of life were full?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्‌द्वितीयं पुनः पार्थं कः प्रार्थयितुमिच्छति।  
@@ -540,6 +614,11 @@ _भगवान् श्रीकृष्णने कहा—_ संजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that is capable of vanquishing Arjuna in battle is, indeed, able to uphold the Earth with his two arms, to consume all created things in anger and hurl the celestials from Heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -567,6 +646,11 @@ _भगवान् श्रीकृष्णने कहा—_ संजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Among the celestials, Asuras, and men, among Yakshas, Gandharvas, and Nagas, I do not find the person that can encounter Arjuna in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवासुरमनुष्येषु यक्षगन्धर्वभोगिषु ।  
@@ -586,6 +670,11 @@ _भगवान् श्रीकृष्णने कहा—_ संजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That wonderful story which is heard of an encounter in the city of Virata between a single person on one side and innumerable warriors on the other, is sufficient proof of this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +696,11 @@ _भगवान् श्रीकृष्णने कहा—_ संजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That ye all fled in all directions being routed in the city of Virata by that son of Pandu singly, is sufficient proof of this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकेन पाण्डुपुत्रेण विराटनगरे यदा।  
@@ -626,6 +720,11 @@ _भगवान् श्रीकृष्णने कहा—_ संजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Might, prowess, energy, speed, lightness of hand, indefatiguableness, and patience are not to be found in any one else save Partha.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -652,6 +751,11 @@ _भगवान् श्रीकृष्णने कहा—_ संजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus spoke Hrishikesa cheering up Partha by his words and roaring like rain-charged clouds in the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्यब्रवीद्‌धृषीकेशः पार्थमुद्धर्षयन् गिरा ।  
@@ -671,6 +775,11 @@ _भगवान् श्रीकृष्णने कहा—_ संजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having heard these words of Kesava, the diadem-decked Arjuna, of white steeds, also spoke to the same effect.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -46,6 +46,11 @@ title = "02 ज्ञानन् तेऽहम्"
 
 7.2 I will declare to you in full this knowledge having Me for its object, along with Vijnana or distinguishing knowledge. Vijnana is that knowledge of God in which His nature is distinguished form all things. I am distinguished from all things, animate and inanimate, as the only Being opposed to all that is evil and endowed with infinitely great manifestation of countless multiples of attributes of all kinds which are auspicious, unsurpassed and without limit. I will declare to you that knowledge which has My essence as its object. Why say much; I shall declare to you that knowledge knowing which nothing else remains to be known again in relation to Myself. Sri Krsna declares that this knowledge, which will now be taught, is difficult to attain:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘That wisdom, with greater wisdom, I shall, in entirety, disclose to thee,—knowing which there shall remain naught else here to be known.’
+</details>
 </details>
 
 </div>
@@ -155,6 +160,7 @@ How so; This is being answered:
 सन्मात्रपरिशेषात्तन्मात्रज्ञानेनैव त्वं कृतार्थो भविष्यसीत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 ज्ञानमिति। किंविषयं ज्ञानम्? अत आह—तच्च मद्विषयमिति। ज्ञानं शास्त्रार्थपरिज्ञानम् , विज्ञानं तस्य स्वानुभवकरणमिति प्रागुक्तम्। ज्ञानस्य विज्ञानसाहित्यप्रतिपादनं च - ज्ञानस्यानुभवपर्यवसायित्वं, स्वानुभवसिद्धस्यैव ज्ञानस्य प्रामाण्यं चेत्येतद् द्योतयितुं कृतम्। एवं च स्वानुभवयुक्तं नाम स्वस्य सर्वज्ञेश्वरस्यानुभवसिद्धमित्यर्थः। तेन च वक्ष्यमाणज्ञानस्य परमप्रामाण्यं सिद्धं भवति। यथानुभवं तव शास्त्रार्थज्ञानं वक्ष्यामीति परमार्थः। यद्वा सविज्ञानं यथा तथेति क्रियाविशेषणम्। तथा च मदुक्तं ज्ञानं यथा तवानुभवारूढं भवेत् तथा ज्ञानं वक्ष्यामीत्यर्थः। अस्य च ज्ञानस्य ईश्वरविषयत्वादाह—मत्तत्त्वज्ञ इति। सर्वज्ञो भवतीति। ईश्वरतत्त्वस्यैवात्मत्वादीश्वरस्य च सर्वज्ञत्वादात्मवित् पुरुषः सर्वज्ञ एवेत्यर्थः। अथवा ममेश्वरस्य तत्त्वं प्रत्यगभिन्नं ब्रह्मैव, यस्तद् वेद स सर्वज्ञ एव, सर्वस्य ब्रह्मत्वादित्यभिप्रायः।  
@@ -191,6 +197,23 @@ How so; This is being answered:
 
 [[३६४]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I shall fully teach thee this knowledge combined with experience, which being known, nothing more besides here remains to be known.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ज्ञानमिति । अहं ते तुभ्यं ज्ञानं मद्विषयकं इदमधुना वक्ष्यमाणं सविज्ञानं विज्ञानसहितमुपदेशोत्तरक्षणभाव्यनुभवसंयुक्तमशेषतः यावता वस्त्वनुभूयते तावदशेषं वक्ष्याम्युपदेक्ष्यामि । यज्ज्ञात्वा मयोपदिष्टं यज्ज्ञानं प्राप्येह ब्रह्मविषये तव भूयः पुनर्ज्ञातव्यं प्राप्तव्यमन्यत्पुरुषार्थसाधनं नावशिष्यते नापेक्ष्यते । अनेनैव कृतार्थो भविष्यसीत्यर्थः । यद्वा जगद्गुरुरेषोऽहं ते मुमुक्षवे शुद्धात्मने तुभ्यं ज्ञानं ‘सत्यं ज्ञानमनन्तं ब्रह्म’ इति श्रवणाज्ज्ञानैकस्वरूपमिदं विद्वद्भिः प्रत्यक्षेणानुभूयमानमहमर्थत्वेन साक्षादपरोक्षमिवि वा इदंतया निर्दिष्टं ब्रह्म सविज्ञानमनुभवसहितं तदनुभवो यथा स्यात्तथाऽशेषतः समग्रं वक्ष्याम्युपदेक्ष्यामि । यज्ज्ञात्वा यत्साक्षादनुभूय । यस्मिन्विज्ञात इत्यर्थः । इह भूयः पुनर्ने विज्ञातव्यं वस्त्ववशिष्यते । ‘येनाश्रुतं श्रुतं भवत्यमतं मतमविज्ञातं विज्ञातम्’ इति ‘कस्मिन्नु भगवो विज्ञाते सर्वमिदं विज्ञातं भवति’ इत्येकविज्ञानेन सर्वविज्ञानश्रवणान्मयि परे ब्रह्मणि विज्ञाते न विदुषः पुनर्शेयान्तरावरोषो विद्यते । मत्तत्त्वज्ञो यः स सर्वज्ञो भवतीत्यर्थः ।  
+नन्वहमर्थत्वे ब्रह्मणः कथं तज्ज्ञानं ब्रह्मैवाहमिति सर्वत्र नोपलभ्यत इतिचेत्सत्यम् । नोपलभ्यते यद्यपि ‘यत्साक्षादपरोक्षाद्ब्रह्म’ इति श्रुत्याव्युच्यते ब्रह्मणः साक्षादपरोक्षत्वं, तथाप्यनेकजन्मार्जितपुण्यपुञ्जसमुद्भावित्तचित्तपरिपाक समुत्पन्नविवेकवैराग्यशमदमसंन्यासाद्युत्तमसाधनवतामेव परमेश्वरानुग्रहपात्रीभूतानां श्रवणमननादिभिस्तज्ज्ञानं सिध्यति नतु मलिनचित्तानामीश्वरकृपादूरवर्तिनां कामानलदंदह्यमानानां सर्वगतांस्यर्कप्रभा यथान्धानामतेव स्वज्ञानं दुर्लभमित्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ज्ञानमिति । यन्मयोच्यमानं ज्ञात्वेह श्रेयोमार्गे तव भूयः पुनरन्यत् ज्ञातव्यं नावशिष्यते, तेनैव कृतार्थो भविष्यसीत्यर्थः । श्रुत्याचार्यमुखतो यथाविधि ज्ञातं ज्ञानम्, तदेव पुनरनुभवारूढं विज्ञानम्, तत्सहितमिदं तत्पदलक्ष्यगोचरं मत्स्वरूपज्ञानं ते तुभ्यं वक्ष्यामि ।  
+त्वद्विषयकज्ञानं किमतिदुर्लभमिति तत्राह—
+</details>
 </details>
 
 </div>
@@ -211,6 +234,11 @@ How so; This is being answered:
 विज्ञानपदार्थमाह **विज्ञानमि**ति। अस्यैव वक्ष्यमाणत्वादपरस्य तदभावादिति
 भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This Gnana with Vignana I shall describe to thee leaving nothing to remain; having known which there remains nothing else here to be again known.
+</details>
 </details>
 
 </div>
@@ -226,6 +254,25 @@ How so; This is being answered:
 <details><summary>शङ्करनारायणः</summary>
 
 7.1-2 Mayi etc. Jnanam etc. The words jnana and vijnana mean \[respectively\] 'knowledge' and 'action'. There remains nothing apart from these \[two\]. For, all the knowables are rooted in the knowledge and action.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ज्ञानं तेऽहं सविज्ञानमिदं वक्ष्याम्यशेषतः ।  
+यज्ज्ञात्वा न पुनः किञ्चिज्ज्ञातव्यमवशिष्यते ॥ २ ॥
+
+इदं समनन्तरप्रस्तुतं  
+जगत्प्रपञ्चपरमार्थप्रतिपत्तिविषयं  
+मत्स्वरूपसाकल्यसंवित्तिविषयं च ज्ञानं उपपत्त्युपन्यासरूपं  
+शास्त्रं तदुभयसाक्षात्कारहेतुना विशिष्टेन ज्ञानेन सहितं  
+अशेषतः
+
+प्. १५९) कथयिष्यामि, यत्प्रतिपद्य भूयो बोद्धव्यं वस्त्वन्तरं न  
+किञ्चिदवशिष्यते, यदवगमात् विदितसकलवेद्यः कृतकृत्यो  
+भविष्यसीत्यर्थः ॥ २ ॥
+
+एतयोश्च ज्ञानविज्ञानयोर्यत्संवेदनमेव फलं पर्यवस्यति,  
+तच्च परमरहस्यत्वात् न सर्वसुलभं यतः -
 </details>
 </details>
 
@@ -307,6 +354,16 @@ How so; This is being answered:
 anything else; ज्ञातव्यम् what ought to be known; अवशिष्यते
 remains.Commentary Jnanam is Paroksha Jnanam or indirect knowledge of Brahman obtained through the study of the Upanishads. Vijnanam is Visesha Jnanam; i.e.; Aparoksha Jnanam obtained through direct Selfrealisation (intuitional wisdom).In this verse the Lord praises knowledge in order to make Arjuna follow His instruction closely with rapt attention; faith and interest. The Lord says I shall teach thee in full. You will attain to omniscience or perfect knowledge of the Self;
 after knowing which nothing more remains to be known here. If anyone attains the knowledge of the Self; he will know everything. That is the reason why Saunaka; the great householder; approacehd Angirasa respectfully and asked What is that; O Lord; which being known all this becomes known (Cf.XIII.11)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I shall tell you without reserve about this knowledge (Jñāna) together with realization (Vijnāna), knowing which there remains nothing further to be known here.
+</details>
+
+<details><summary>Telang</summary>
+
+I will now tell you exhaustively about knowledge together with experience; that being known, there is nothing further left in this world to know.
 </details>
 </details>
 

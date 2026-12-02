@@ -29,6 +29,11 @@ title_full = "264 जयद्रथका द्रौपदीको देख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "These great warriors of the race of Bharata sojourned like immortals in the great forest of Kamyaka, employed in hunting and pleased with the sight of numerous wild tracts of country and wide reaches of woodland, gorgeous with flowers blossoming in season.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् बहुमृगेऽरण्ये अटमाना महारथाः।  
@@ -80,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the sons of Pandu, each like unto Indra and the terror of his enemies, dwelt there for some time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवा मृगयाशीलाश्चरन्तस्तन्महद् वनम् ।  
@@ -101,6 +111,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And one day those valiant men, the conquerors of their foes, went about in all directions in search of game for feeding the Brahmanas in their company, leaving Draupadi alone at the hermitage, with the permission of the great ascetic Trinavindu, resplendent with ascetic grandeur, and of their spiritual guide Dhaumya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +140,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, the famous king of Sindhu, the son of Vriddhakshatra was, with a view to matrimony, proceeding to the kingdom of Salwa, dressed in his best royal apparel and accompanied by numerous princes. And the prince halted in the woods of Kamyaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -161,6 +181,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in that secluded place, he found the beautiful Draupadi, the beloved and celebrated wife of the Pandavas, standing at the threshold of the hermitage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापश्यत् प्रियां भार्यां पाण्डवानां यशस्विनीम्।  
@@ -180,6 +205,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she looked grand in the superb beauty of her form, and seemed to shed a lustre on the woodland around, like lightning illuminating masses of dark clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +236,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they who saw her asked themselves, 'Is this an Apsara, or a daughter of the gods, or a celestial phantom?' And with this thought, their hands also joined together. They stood gazing on the perfect and faultless beauty of her form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्सरा देवकन्या वा माया वा देवनिर्मिता।  
@@ -225,6 +260,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Jayadratha, the king of Sindhu, and the son of Vriddhakshatra, struck with amazement at the sight of that lady of faultless beauty, was seized with an evil intention.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +317,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And inflamed with desire, he said to the prince named Kotika, 'Whose is this lady of faultless form? Is she of the human kind? I have no need to marry if I can secure this exquisitely beautiful creature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवाहार्थो न मे कश्चिदिमां प्राप्यातिसुन्दरीम्।  
@@ -296,6 +341,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking her with me, I shall go back to my abode, Oh sir, and enquire who she is and whence she has come and why also that delicate being hath come into this forest beset with thorns. Will this ornament of womankind, this slender-waisted lady of so much beauty, endued with handsome teeth and large eyes, accept me as her lord?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +372,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall certainly regard myself successful, if I obtain the hand of this excellent lady. Go, Kotika, and enquire who her husband may be.' Thus asked, Kotika, wearing a kundala, jumped out of his chariot and came near her, as a jackal approacheth a tigress, and spake unto her these words.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

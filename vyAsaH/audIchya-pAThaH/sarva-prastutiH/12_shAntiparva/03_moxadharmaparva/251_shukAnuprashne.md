@@ -31,6 +31,11 @@ title_full = "251 ब्रह्मवेत्ता ब्राह्मण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'One should not show any affection for scents and tastes and other kinds of enjoyment. Nor should one accept ornaments and other articles contributing to the enjoyment of the senses of scent and taste. One should not covet honour and achievements and fame. Even this is the behaviour of a Brahmana possessed of vision.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धान् रसान् नानुरुन्ध्यात् सुखं वा  
@@ -52,6 +57,11 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that hath studied all the Vedas, having waited dutifully on his preceptor and observed the vow of Brahmacharya, he that knows all the Richs, Yajuses, and Samans, is not a regenerate person.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One that behaves towards all creatures as if one is their kinsman, and one that is acquainted with Brahma, is said to be conversant with all the Vedas. One that is divested of desire (being contented with knowledge of the Soul), never dies. It is by such a behaviour and such a frame of mind that one becomes a truly regenerate person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातिवत् सर्वभूतानां सर्ववित् सर्ववेदवित्।  
@@ -98,6 +113,11 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having performed only various kinds of religious rites and diverse sacrifices completed with gift of Dakshina, one does not acquire the status of a Brahmana if he is devoid of compassion and hath not given up desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +191,11 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When one ceases to fear all creatures and when all creatures cease to fear one, when one never desires for anything nor cherishes aversion for anything, then he is said to attain to the status of Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामबन्धनमेवैकं नान्यदस्तीह बन्धनम् ।  
@@ -213,6 +238,11 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When one abstains from injuring all creatures in thought, speech, and act, then he is said to acquire the status of Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपूर्यमाणमचलप्रतिष्ठं  
@@ -235,6 +265,13 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is only one kind of bondage in this world, viz., the bondage of desire, and no other.
+
+One that is freed from the bondage of desire attains to the status of Brahma. Freed from desire like the Moon emerged from murky clouds, the man of wisdom, purged of all stains, lives in patient expectation of his time. That person into whose mind all sorts of desire enter like diverse streams falling into the ocean without being able to enhance its limits by their discharge, succeeds in obtaining tranquillity, but not he who cherishes desire for all earthly objects. Such a person becomes happy in consequence of the fruition of all his wishes, and not he who cherishes desire for earthly objects. The latter, even if he attains to heaven, has to fall away from it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कामकान्तो न तु कामकामः  
@@ -255,6 +292,11 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Vedas have truth for their recondite object. Truth hath the subjugation of the senses for its recondite object. The subjugation of the senses hath charity for its recondite object. Charity hath penance for its recondite object. Penance hath renunciation for its recondite object. Renunciation hath happiness for its recondite object.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदस्योपनिषत् सत्यं सत्यस्योपनिषद् दमः।  
@@ -274,6 +316,11 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Happiness hath heaven for its recondite object. Heaven hath tranquillity for its recondite object. For the sake of contentment thou shouldst wish to obtain a serene understanding which is a precious possession, being indicative of Emancipation, and which, scorching grief and all purposes or doubts together with thirst, destroys them completely in the end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +368,11 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One possessed of those six attributes, viz., contentment, grieflessness, freedom from attachment, peacefulness, cheerfulness, and freedom from envy, is sure to become full or complete.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशोको निर्ममः शान्तः प्रसन्नात्मा विमत्सरः।  
@@ -340,6 +392,11 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that, transcending all consciousness of body, know the Soul which resides within the body and which is understood by only persons of wisdom with the aid of the six entities (already mentioned, viz., the Vedas and truth, etc.) when endowed with only the attribute of Sattwa, and with the aid also of the other three (viz., instruction, meditation and Yoga), succeed in attaining to Emancipation. The man of wisdom, by understanding the Soul which presides within the body, which is divested of the attributes of birth and death, which exists in its own nature, which being uninvested with attributes requires no act of purification, and which is identical with Brahma, enjoys beatitude that knows no termination.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +438,11 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gratification that the man of wisdom obtains by restraining his mind from wandering in all directions and fixing it wholly on the Soul is such that its like cannot be attained by one through any other means.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्प्रचारं मनः कृत्वा प्रतिष्ठाप्य च सर्वशः।  
@@ -400,6 +462,11 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is said to be truly conversant with the Vedas who is conversant with that which gratifies one whose stomach is empty, which pleases one who is indigent, and which invigorates one whose limbs are dry.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +508,13 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Suspending his senses that have been duly restrained from unworthy indulgence, he who lives engaged in Yoga meditation, is said to be a Brahmana.
+
+Such a person is said to be distinguished above others. Such a person is said to derive his joys from the Soul. With reference to one who lives after having weakened desire and devoting himself to the highest topic of existence, it should be said that his happiness is continuously enhanced like the lunar disc (in the lighted fortnight).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाहितं परे तत्त्वे क्षीणकाममवस्थितम्।  
@@ -460,6 +534,11 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the Sun dispelling darkness, felicity dispels the sorrows of that Yogin who transcends both the gross and the subtile elements, as also Mahat and the Unmanifest. Decrepitude and death cannot assail that Brahmana who has got beyond the sphere of acts, who has transcended the destruction of the Gunas themselves, and who is no longer attached to worldly objects. Indeed, when the Yogin, freed from everything, lives in a state transcending both attachment and aversion, he is said to transcend even in this life his senses and all their objects. That Yogin, who having transcended Prakriti attains to the Highest Cause, becomes freed from the obligation of a return to the world in consequence of his having attained to that which is the highest.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

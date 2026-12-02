@@ -29,6 +29,11 @@ title_full = "049 भीष्मका दुर्योधनको संध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'In the midst, O Bharata, of all those assembled kings, Bhishma, the son of Santanu, then said these words unto Duryodhana, 'Once on a time, Vrihaspati and Sakra went to Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समवेतेषु सर्वेषु तेषु राजसु भारत।  
@@ -56,6 +61,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Maruts also with Indra, the Vasus with Agni, the Adityas, the Sadhyas, the seven celestial Rishis, the Gandharvas, Viswavasu, and the beautiful tribes of the Apsaras, all approached the ancient Grandsire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतिश्चोशना च ब्रह्माणं पर्युपस्थितौ।  
@@ -77,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having bowed down unto the Lord of the universe, all those dwellers of heaven sat around him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +118,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Just then, the two ancient deities, the Rishis Nara and Narayana, as if drawing unto themselves by their own energy the minds and energies of all who were present there, left the place.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां मनश्च तेजश्चाप्याददानाविवौजसा ।  
@@ -122,6 +142,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, Vrihaspati asked Brahma, saying,--Who are these two that leave the place without worshipping thee? Tell us, O Grandsire, who are they?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +174,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus asked, Brahma said, 'These two, endued with ascetic merit, blazing with effulgence and beauty, illuminating both the earth and the heaven, possessed of great might, and pervading and surpassing all, are Nara and Narayana, dwelling now in the region of Brahman having arrived from the other world. Endued with great might and prowess, they shine in consequence of their own asceticism. By their acts they always contribute to the joy of the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +208,11 @@ _ब्रह्माजी बोले—_ बृहस्पते! ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Worshipped by the gods and the Gandharvas, they exist only for the destruction of Asuras.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतौ हि कर्मणा लोकं नन्दयामासतुर्ध्रुवम्।  
@@ -204,6 +239,11 @@ _ब्रह्माजी बोले—_ बृहस्पते! ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Having heard these words, Sakra went to the spot where those two were practising ascetic austerities, accompanied by all the celestials and having Vrihaspati at their head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगाम शक्रस्तच्छ्रुत्वा यत्र तौ तेपतुस्तपः।  
@@ -223,6 +263,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At that time, the dwellers of heaven had been very much alarmed in consequence of a war raging between themselves and the Asuras. And Indra asked that illustrious couple to grant him a boon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +293,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus solicited, O best of the Bharata race, those two said,--Name thou the boon.--Upon this Sakra said unto them,--Give us your aid.--They then said unto Sakra,--We will do what thou wishest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then it was with their aid that Sakra subsequently vanquished the Daityas and the Danavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ शक्रमब्रूतां करिष्यावो यदिच्छसि।  
@@ -299,6 +354,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The chastiser of foes, Nara, slew in battle hundreds and thousands of Indra's foes among the Paulomas and the Kalakhanjas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +386,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was this Arjuna, who, riding on a whirling car, severed in battle, with a broad-headed arrow, the head of the Asura Jambha while the latter was about to swallow him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष भ्रान्ते रथे तिष्ठन् भल्लेनापाहरच्छिरः।  
@@ -350,6 +415,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was he who afflicted (the Daitya city of Hiranyapura) on the other side of the ocean, having vanquished in battle sixty thousands of Nivatakavachas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +451,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was this conqueror of hostile towns, this Arjuna of mighty arms, that gratified Agni, having vanquished the very gods with Indra at their head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +502,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Narayana also hath, in this world, destroyed in the same way numberless other Daityas and Danavas. Even such are those two of mighty energy that are now seen united with each other. It hath been heard by us that the two heroic and mighty car-warriors, Vasudeva and Arjuna, that are now united with each other, are those same ancient gods, the divine Nara and Narayana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवार्जुनौ वीरौ समवेतौ महारथौ।  
@@ -447,6 +527,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Amongst all on earth they are incapable of being vanquished by the Asuras and the gods headed by Indra himself. That Narayana is Krishna, and that Nara is Falguna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +590,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, they are one Soul born in twain. These two, by their acts, enjoy numerous eternal and inexhaustible regions, and are repeatedly born in those worlds when destructive wars are necessary. For this reason their mission is to fight. Just this is what Narada, conversant with the Vedas, had said unto the Vrishnis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् कर्मैव कर्तव्यमिति होवाच नारदः।  
@@ -532,6 +622,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When thou, O Duryodhana, wilt see Kesava with conch-shell and discus, and mace in hand, and that terrible wielder of the bow, Arjuna, armed with weapons, when thou wilt behold those eternal and illustrious ones, the two Krishnas seated on the same car, then wilt thou, O child, remember these my words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शङ्खचक्रगदाहस्तं यदा द्रक्ष्यसि केशवम्।  
@@ -554,6 +649,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why should not such danger threaten the Kurus when thy intellect, O child, hath fallen off from both profit and virtue?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नोचेदयमभावः स्यात् कुरूणां प्रत्युपस्थितः।  
@@ -573,6 +673,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou heedest not my words, thou shalt then have to hear of the slaughter of many, for all the Kauravas accept thy opinion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +700,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art alone in holding as true the opinion, O bull of the Bharata race, only three persons, viz., Karna, a low-born Suta's son cursed by Rama, Sakuni, the son of Suvala, and thy mean and sinful brother Dussasana.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +732,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Karna said. 'It behoveth thee not, O blessed grandsire, to use such words towards me, for I have adopted the duties of the Kshatriya order without falling off from those of my own.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -671,6 +786,11 @@ _कर्ण बोला—_ पितामह! आपने मेरे प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besides, what wickedness is there in me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि पाण्डवान् सर्वान्‌ हनिष्यामि रणे स्थितान् ॥ ३१ ॥  
@@ -696,6 +816,11 @@ _कर्ण बोला—_ पितामह! आपने मेरे प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have no sin known to any one of Dhritarashtra's people. I have never done any injury to Dhritarashtra's son; on the other hand, I will slay all the Pandavas in battle. How can they that are wise make peace again with those that have before been injured? It is always my duty to do all that is agreeable to king Dhritarashtra, and especially to Duryodhana, for he is in possession of the kingdom.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -733,6 +858,11 @@ _कर्ण बोला—_ पितामह! आपने मेरे प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having listened to these words of Karna, Bhishma the son of Santanu, addressing king Dhritarashtra, again said, 'Although this one often boasteth saying,--I shall slay the Pandavas,--yet he is not equal to even a sixteenth part of high-souled Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +909,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know that the great calamity that is about to overtake thy sons of wicked souls, is the act of this wretched son of a Suta!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनयो योऽयमागन्ता पुत्राणां ते दुरात्मनाम्।  
@@ -798,6 +933,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Relying upon him, thy foolish son Suyodhana hath insulted those heroes of celestial descent, those chastiser of all foes. What, however, is that difficult feat achieved by this wretch before that is equal to any of those achieved of old by every one of the Pandavas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -839,6 +979,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding in the city of Virata his beloved brother slain by Dhananjaya who displayed such prowess, what did this one then do?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा विराटनगरे भ्रातरं निहतं प्रियम्।  
@@ -859,6 +1004,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Dhananjaya, rushing against all the assembled Kurus, crushed them and took away their robes, was this one not there then?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहितान् हि कुरून् सर्वानभियातो धनंजयः।  
@@ -878,6 +1028,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When thy son was being led away as a captive by the Gandharvas on the occasion of the tale of the cattle, where was this son of a Suta then who now belloweth like a bull?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -904,6 +1059,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even there, it was Bhima, and the illustrious Partha, and the twins, that encountered the Gandharvas and vanquished them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ननु तत्रापि भीमेन पार्थेन च महात्मना।  
@@ -923,6 +1083,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ever beautiful, and always unmindful of both virtue and profit, these, O bull of the Bharata race, are the many false things, blessed be thou, that this one uttereth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -944,6 +1109,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Having heard these words of Bhishma, the high-souled son of Bharadwaja, having paid due homage unto Dhritarashtra and the assembled kings, spoke unto him these words, 'Do that, O king, which the best of the Bharatas, Bhishma, hath said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मस्य तु वचः श्रुत्वा भारद्वाजो महामनाः।  
@@ -963,6 +1133,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee not to act according to the words of those that are covetous of wealth. Peace with the Pandavas, before the war breaks out, seems to be the best.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -984,6 +1159,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Everything said by Arjuna and repeated here by Sanjaya, will, I know, be accomplished by that son of Pandu, for there is no bowman equal unto him in the three world!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1036,6 +1216,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without regarding, however, these words spoken by both Drona and Bhishma, the king again asked Sanjaya about the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादृत्य तु तद् वाक्यमर्थवद् द्रोणभीष्मयोः।  
@@ -1055,6 +1240,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From that moment, when the king returned not a proper answer to Bhishma and Drona, the Kauravas gave up all hopes of life.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

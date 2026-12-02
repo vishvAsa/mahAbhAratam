@@ -31,6 +31,11 @@ title_full = "144 सात्यकिके भूरिश्रवाद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Unvanquished by Drona, and Radha's son and Vikarna and Kritavarman, how could the heroic Satyaki, never before checked in battle, having after his promise to Yudhishthira crossed the ocean of the Kaurava troops, being humiliated by the Kuru warrior Bhurisravas and forcibly thrown on the ground?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजितो द्रोणराधेयविकर्णकृतवर्मभिः ।  
@@ -72,6 +77,11 @@ _धृतराष्ट्रने पूछा—_ संजय! जो व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Hear, O king, about the origin, in the past times, of Sini's grandson, and of how Bhurisravas also came to be descended. This will clear thy doubts. Atri had for son Soma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन्निहोत्पत्तिं शैनेयस्य यथा पुरा।  
@@ -92,6 +102,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soma's son was called Vudha. Vudha had one son, of the splendour of the great Indra, called Pururavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रेः पुत्रोऽभवत् सोमः सोमस्य तु बुधः स्मृतः।  
@@ -111,6 +126,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Pururavas had a son called Ayus. Ayus had for his son Nahusha. Nahusha had for his son Yayati who was a royal sage equal to a celestial.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +154,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yayati had by Devayani Yadu for his eldest son. In Yadu's race was born a son of the name of Devamidha of Yadu's race had a son named Sura, applauded in the three worlds. Sura had for his son that foremost of men, viz., the celebrated Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातेर्देवयान्यां तु यदुर्ज्येष्ठोऽभवत् सुतः।  
@@ -156,6 +181,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Foremost in bowmanship, Sura was equal to Kartavirya in battle. In Sura's race and equal unto Sura in energy was, born Sini, O king!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुष्यनवरः शूरः कार्तवीर्यसमो युधि।  
@@ -175,6 +205,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+About this time, O king, occurred the Swayamvara. of the high-souled Devaka's daughter, in which all the Kshatriyas were present.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +231,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In that self-choice, Sini vanquishing all the kings, quickly took up on his car the princess Devaki for the sake of Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र वै देवकीं देवीं वसुदेवार्थमाशु वै।  
@@ -216,6 +256,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the princess Devaki on Sini's car, that bull among men, viz., the brave Somadatta of mighty energy could not brook the sight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्वा देवकीं शूरो रथस्थां पुरुषर्षभ।  
@@ -235,6 +280,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A battle, O king, ensued between the two which lasted for half a day and was beautiful and wonderful to behold. The battle that took place between those two mighty men was a wrestling encounter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +311,13 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That bull among men, viz., Somadatta, was forcibly thrown down on the earth by Sini.
+
+Uplifting his sword and seizing him by the hair, Sini struck his foe with his foot, in the midst of many thousands of kings who stood as spectators all around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +426,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At last, from compassion, he let him off, saying, 'Live!' Reduced to that plight by Sini, Somadatta, O sire, under the influence of wrath began to pay his adorations to Mahadeva for inducing the latter to bless him. That great lord of all boon-giving deities viz., Mahadeva, became gratified with him and asked him to solicit the boon he desired. The royal Somadatta then solicited the following boon, 'I desire a soon, O divine lord, who will strike Sini's son in the midst of thousands of kings and who will in battle strike him with his foot.' Hearing these words, O king, of Somadatta, the god saying, 'So be it,' disappeared then and there. It was in consequence of the gift of that boon that Somadatta subsequently obtained the highly charitable Bhurisravas for son, and it was for this, Somadatta's son threw down Sini's descendant in battle and struck him, before the eyes of the whole army, with his foot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा सोमदत्तस्य पार्थिव।  
@@ -428,6 +490,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have now told thee, O king, what thou hadst asked me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यतां सर्वसैन्यानां पदा चैनमताडयत्।  
@@ -448,6 +515,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the Satwata hero is incapable of being vanquished in battle by even the foremost of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि शक्यो रणे जेतुं सात्वतो मनुजर्षभैः।  
@@ -467,6 +539,13 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Vrishni heroes are all of sure aim in battle, and are conversant with all modes of warfare. They are vanquishers of the very gods, the Danavas and the Gandharvas. They are never confounded. They always fight, relying upon their own energy.
+
+They are never dependent on others. None, O lord, are seen in this world to be equal to the Vrishni's.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +572,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+None, O bull of Bharata's race, have been, are, or will be equal in might to the Vrishni's. They never show disrespect to their kinsmen. They are always obedient to the commands of those that are reverend in years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तुल्यं वृष्णिभिरिह दृश्यते किंचन प्रभो।  
@@ -513,6 +597,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The very gods and Asuras and Gandharvas, the Yakshas, the Uragas and the Rakshasas cannot vanquish the Vrishni heroes, what need be said of men, therefore, in battle?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +630,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They never covet also the possessions of those that ever render them aid on any occasion of distress. Devoted to the Brahmanas and truthful in speech, they never display any pride although they are wealthy. The Vrishnis regard even the strong as weak and rescue them from distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +665,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Always devoted to the gods, the Vrishnis are self-restrained, charitable, and free from pride.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थान् नावमन्यन्ते दीनानभ्युद्धरन्ति च।  
@@ -591,6 +690,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for this that the prowess, of the Vrishnis is never baffled. A person may remove the mountains of Meru or swim across the ocean but cannot defeat the Vrishnis. I have told thee everything about which thou hadst thy doubts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +727,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All this, however, O king of the Kurus, that is happening is due to thy evil policy, O best of men!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -31,6 +31,11 @@ title_full = "207 श्रीकृष्णसे सम्पूर्ण भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O grandsire, O thou of great wisdom, I desire to hear in detail, O chief of the Bharatas, of that lotus-eyed and indestructible one, who is the Creator of everything but who has been created by none, who is called Vishnu (in consequence of his pervading everything), who is the origin of all creatures and unto whom all creatures return, who is known by the names of Narayana and Hrishikesa and Govinda and Kesava, and who is incapable of being vanquished by any one.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामह महाप्राज्ञ पुण्डरीकाक्षमच्युतम् ।  
@@ -58,6 +63,11 @@ _युधिष्ठिरने कहा—_ भरतश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'I have heard of this subject from Jamadagni's son Rama, while he discoursed on it, from the celestial Rishi Narada, and from Krishna-Dwaipayana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतोऽयमर्थो रामस्य जामदग्न्यस्य जल्पतः।  
@@ -78,6 +88,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Asita-Devala, O son, Valmiki of austere penances, and Markandeya, speak of Govinda as the Most Wonderful and the Supreme.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असितो देवलस्तात वाल्मीकिश्च महातपाः।  
@@ -97,6 +112,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kesava, O chief of Bharata's race, is the divine and puissant Lord of all. He is called Purusha, and pervades everything, having made himself many.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +139,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen now, O Yudhishthira of mighty arms, to those attributes which great Brahmanas say are to be met with in the high-souled wielder of Saranga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +170,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall also, O prince of men, recite to thee those acts which persons conversant with old histories ascribe to Govinda.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +216,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is said to be the Soul of all creatures, the high-souled one, and the foremost of all beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सृष्ट्वा पृथिवीं चैव सर्वभूतेश्वरः प्रभुः।  
@@ -206,6 +241,13 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He created (by his will) the five-fold elements, viz., Wind, Light, Water, Space, and Earth. That puissant Lord of all things, that high-souled one, that foremost of all beings, having created the earth, laid himself down on the surface of the waters. While thus floating upon the waters, that foremost of all beings, that refuge of every kind of energy and splendour, created Consciousness, the first-born of beings in the universe. We have heard that He created Consciousness along with the Mind,--Consciousness which is the refuge of all created things. That Consciousness upholds all creatures and both the past and the future.
+
+After that great Being, O mighty-armed one, viz., Consciousness, had sprung, an exceedingly beautiful lotus, possessed of effulgence like the Sun's, grew out of the navel of the Supreme Being (floating on the waters).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +306,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O son, the illustrious and divine Brahman, the Grandsire of all creatures, sprang into existence from that lotus, irradiating all the points of the horizon with his effulgence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र भगवान् देवः पुष्करे भ्राजयन् दिशः।  
@@ -283,6 +330,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the high-souled Grandsire had, O mighty-armed one, thus sprung from the primeval lotus, a great Asura of the name of Madhu, having no beginning, started into birth, springing from the attribute or Darkness (Tamas).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +376,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The foremost of all Beings, (viz., the Supreme Divinity), for benefiting Brahman, slew that fierce Asura of fierce deeds, engaged even then in the fierce act (of slaying the Grand-sire). From this slaughter, O son, (of the Asura named Madhu), all the gods and the Danavas and men came to call that foremost of all righteous persons by the name of Madhusudana (slayer of Madhu).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तात वधात् सर्वे देवदानवमानवाः।  
@@ -343,6 +400,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After this, Brahman created, by a flat of his will, seven sons with Daksha completing the tale. They were Marichi, Atri, Angiras, Pulastya, Pulaha, Kratu, (and the already mentioned Daksha).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +432,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The eldest born, viz., Marichi, begat, by a fiat of his will, a son named Kasyapa, full of energy and the foremost of all persons conversant with Brahma. From his toe, Brahman had, even before the birth of Marichi, created a son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरीचिः कश्यपं तात पुत्रमग्रजमग्रजः।  
@@ -389,6 +456,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That son, O chief of Bharata's race, was Daksha, the progenitor of creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +482,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto Daksha were first born three and ten daughters, O Bharata, the eldest of whom was called Diti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पूर्वमजायन्त दश तिस्रश्च भारत।  
@@ -429,6 +506,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Marichi's son Kasyapa, O sire, who was conversant with all duties and their distinctions, who was of righteous deeds and great fame, became the husband of those thirteen daughters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -450,6 +532,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The highly-blessed Daksha (besides the three and ten already spoken of) next begat ten other daughters. The progenitor of creatures, viz., the righteous Daksha, bestowed these upon Dharma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पाद्य तु महाभागस्तासामवरजा दश।  
@@ -469,6 +556,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dharma became father of the Vasus, the Rudras of immeasurable energy, the Viswedevas, the Sadhyas, and the Maruts, O Bharata. Daksha next begat seven and twenty other younger daughters. The highly-blessed Soma became the husband of them all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +584,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The other wives of Kasyapa gave birth to Gandharvas, horses, birds, kine, Kimpurushas, fishes, and trees and plants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपराश्च यवीयस्यस्ताभ्योऽन्याः सप्तविंशतिः ।  
@@ -514,6 +611,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Aditi gave birth to the Adityas. the foremost ones among the gods, and possessed of great strength. Amongst them Vishnu took birth in the form of a dwarf. Otherwise called Govinda, he became the foremost of them all. Through his prowess, the prosperity of the gods increased.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यानदितिर्जज्ञे देवश्रेष्ठान् महाबलान् ।  
@@ -533,6 +635,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Danavas were vanquished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +661,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The offspring of Diti were the Asuras. Danu gave birth to the Danavas having Viprachitti for their foremost. Diti gave birth to all the Asuras of great strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विप्रचित्तिप्रधानांश्च दानवानसृजद् दनुः ।  
@@ -573,6 +685,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The slayer of Madhu also created the Day and the Night, and the Season in their order, and the Morn and the Even. After reflection, he also created the clouds, and all the (other) immobile and mobile objects.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +711,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of abundant energy, he also created the Viswas and the earth with all things upon her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रध्याय सोऽसृजन्मेघांस्तथा स्थावरजङ्गमान् ।  
@@ -614,6 +736,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the highly blessed and puissant Krishna, O Yudhishthira, once again created from his mouth a century of foremost Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णो महाभागः पुनरेव युधिष्ठिर।  
@@ -633,6 +760,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From his two arms, he created a century of Kshatriyas, and from his thighs a century of Vaisyas. Then, O bull of Bharata's race, Kesava created from his two feet a century of Sudras. Possessed of great ascetic merit, the slayer of Madhu, having thus created the four orders of men, made Dhatri (Brahman) the lord and ruler of all created beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -680,6 +812,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of immeasurable effulgence, Brahman became also the expositor of the knowledge of the Vedas. And Kesava made him, called Virupaksha, the ruler of the spirits and ghosts and of those female beings called the Matrikas (mothers).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदविद्याविधातारं ब्रह्माणममितद्युतिम् ।  
@@ -699,6 +836,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he made Yama the ruler of the Pitris and of all sinful men. The Supreme Soul of all creatures also made Kuvera the lord of all treasures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -720,6 +862,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then created Varuna the lord of waters and governor of all aquatic animals. The puissant Vishnu made Vasava the chief of all the deities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यादसामसृजन्नाथं वरुणं च जलेश्वरम्।  
@@ -739,6 +886,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In those times, men lived as long as they chose to live, and were without any fear of Yama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -760,6 +912,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sexual congress, O chief of the Bharatas, was then not necessary for perpetuating the species. In those days offspring were begotten by flat of the will.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैषां मैथुनो धर्मो बभूव भरतर्षभ।  
@@ -780,6 +937,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the age that followed, viz., Treta, children were begotten by touch alone. The people of that age even, O monarch, were above the necessity of sexual congress.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्रेतायुगे काले संस्पर्शाज्जायते प्रजा।  
@@ -799,6 +961,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was in the next age, viz., Dwapara, that the practice of sexual congress originated, O king, to prevail among men. In the Kali age, O monarch, men have come to marry and live in pairs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -840,6 +1007,15 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g12_12_207_3_n1]
+
+[^g12_12_207_3_n1]: Samavartin is another name for Yama the punisher of the wicked.
+
+"I have now told thee of the supreme Lord of all creatures. He is also called the Ruler of all and everything. I shall now, O son of Kunti, speak to thee about the sinful creatures of the earth. Listen to me. Those men, O king, are born in the southern region and are called Andrakas, Guhas, Pulindas, Savaras, Chuchukas, Madrakas. Those that are born in the northern region, I shall also mention.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षिणापथजन्मानः सर्वे नरवरान्ध्रकाः ।  
@@ -860,6 +1036,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are Yamas, Kamvojas, Gandharas, Kiratas and Barbaras. All of them, O sire, are sinful, and move on this Earth, characterised by practices similar to those of Chandalas and ravens and vultures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -888,6 +1069,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the Krita age, O sire, they were nowhere on earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वपाकबलगृध्राणां सधर्माणो नराधिप ॥ ४४ ॥  
@@ -914,6 +1100,13 @@ _भीष्मजी बोले—_ युधिष्ठिर! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is from the Treta that they have had their origin and began to multiply, O chief of Bharata's race. When the terrible period came, joining Treta and the Dwapara, the Kshatriyas, approaching one another, engaged themselves in battle. [^g12_12_207_4_n1]
+
+[^g12_12_207_4_n1]: Nirapekshan is explained by Nilakantha as nirayameva ikshante tan, i.e., those who have their gaze directed towards hell alone. The Burdwan translator takes it as indicative of houseless or nomadic habits, upon what authority, it is not plain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1278,6 +1471,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g12_12_207_4_n2]
+
+[^g12_12_207_4_n2]: K.P. Singha takes Naravara as the name of a tribe. Of course, it is a careless blunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतमाराध्य गोविन्दं गता मुक्तिं महर्षयः।  
@@ -1297,6 +1497,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus, O chief of Kuru's race, this universe was started into birth by the high-souled Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1341,6 +1546,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That observer of all the worlds, viz., the celestial Rishi Narada, has said that Krishna is the Supreme God.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवं देवर्षिराचष्ट नारदः सर्वलोकदृक् ॥ ४७ ॥
@@ -1366,6 +1576,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even Narada, O king, admits the supremacy of Krishna and his eternity, O mighty-armed chief of Bharata's race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदोऽप्यथ कृष्णस्य परं मेने नराधिप।  
@@ -1385,6 +1600,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus, O mighty-armed one, is Kesava of unvanquishable prowess. That lotus-eyed one, is not a mere man. He is inconceivable.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

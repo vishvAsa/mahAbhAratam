@@ -58,6 +58,11 @@ title_full = "033 भीमसेनका पुरुषार्थकी प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Vaisampayana said, "Hearing these words of Yajnaseni, Bhimasena, sighing in wrath, approached the king and addressed him, saying, 'Walk, O monarch, in the customary path trodden by good men, (before thee) in respect of kingdoms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याज्ञसेन्या वचः श्रुत्वा भीमसेनो ह्यमर्षणः।  
@@ -90,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What do we gain by living in the asylum of ascetics, thus deprived of virtue, pleasure, and profit?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्यस्य पदवीं धर्म्यां व्रज सत्पुरुषोचिताम्।  
@@ -114,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is not by virtue, nor by honesty, nor by might, but by unfair dice, that our kingdom hath been snatched by Duryodhana. Like a weak offal-eating jackal snatching the prey from mighty lions, he hath snatched away our kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -155,6 +170,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 विघसो भूतबलिशेषः श्वकाकादियोग्यस्तद्भक्षकेन शुनकेनेत्यर्थः ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आमिषं विघसाशेन इत्यत्र ‘विघसं भुक्तशेषं स्यात्’ इति वचनात् भाण्डस्थमुर्वरितमन्नं, पत्रस्थमुच्छिष्टं चेति द्विविधमपि विघसमित्युच्यते । तत्राद्यं यजमानयोग्यम् । द्वितीयं शुनो योग्यम् । अतोऽत्र विघसाशः श्वा । आमिषं यज्ञयोग्यं मांसरूपं हविः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -164,6 +184,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why, O monarch, in obedience to the trite merit of sticking to a promise, dost thou suffer such distress, abandoning that wealth which is the source of both virtue and enjoyments? It was for thy carelessness, O king, that our kingdom protected by the wielder of the Gandiva and therefore, incapable of being wrested by Indra himself, was snatched from us in our very sight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अनवधानेन प्रमादेन पश्यतामित्यनादरे षष्ठी ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भवतोऽनवधानेन इत्यत्र ऽप्रमादोऽनवधानताऽ इत्यभिधानात् अनधानेन प्रमादेन, अविचारेणेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -214,6 +244,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was for thee, O monarch, that, ourselves living, our prosperity was snatched away from us like a fruit from one unable to use his arms, or like kine from one incapable of using his legs. Thou art faithful in the acquisition of virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +265,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 कुणीनां हस्तविकलानाम् । पड्गूनां पादविकलानां षष्ठी पूर्ववत् । भवतः कृते भवन्निमित्तम्॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुणीनामिव बिल्वानि इत्यत्र ऽस्यादेडे बधिरः कुब्जे जडुलः कुकरे कुणिःऽ इत्यभिधानात् कुणिः कुत्सितकरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -239,6 +279,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was to please thee, O Bharata, that we have suffered ourselves to be overwhelmed with such dire calamity. O bull of the Bharata race, it was because we were subject to thy control that we are thus tearing the hearts of our friends and gratifying our foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +299,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 धर्मकामे धर्मेच्छायाम् । प्रतीतस्य विश्वस्तस्य । धर्मकाम्या प्रतीतस्येति पाठे धर्मेच्छायां विश्वस्तस्य ॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्मकामप्रतीतस्य इत्यत्र धर्मस्य कामः कामना तेन प्रतीतस्य प्रसिद्धस्य ।
 </details>
 </details>
 
@@ -286,6 +336,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 शास्त्रैः शमवचनैः भवतां भासमानानां योगिनाम् ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आत्मानं भवतः शास्त्र इत्यत्र भवतः शास्त्रे शासने ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -295,6 +350,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That we did not, in obedience to thee, even then slay the sons of Dhritarashtra, is an act of folly on our part that grieveth me sorely. This thy abode, O king, in the woods, like that of any wild animal, is what a man of weakness alone would submit to.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +366,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘आपके शासनको मानकर जो हमलोगोंने उसी समय इन धृतराष्ट्रपुत्रोंको मार नहीं डाला, वह दुष्कर्म हमें आज भी संताप दे रहा है॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यद्वयं हि तदैवैतान् धार्तराष्ट्रान्निहन्म हि इत्यत्र तदैव अक्षक्रीडाकाल एव एतान् धार्तराष्ट्रान् तत् द्यूतं च निहन्म हि । भवतः शास्त्रं शासनं आज्ञामास्थाय यद्दुष्कृतं कर्तव्यस्याकरणं, तत् नः तपतीति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -315,6 +380,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Surely, no man of might would ever lead such a life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +401,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 मृगचर्यामिव एनां वनचर्याम् । अबलस्थैर्निषेवितामित्येकं पदम् । बलवद्भिरसेवितामित्यर्थः॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अथैनाम् इत्यत्र मृगचर्यामिव विद्यमानां एनां वनसंचाररूप[वृ]त्तिम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -340,6 +415,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This thy course of life is approved neither by Krishna, nor Vibhatsu, nor by Abhimanyu, nor by the Srinjayas, nor by myself, nor by the sons of Madri. Afflicted with the vows, thy cry is Religion!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +441,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Religion!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवान् धर्मो धर्म इति सततं व्रतकर्शितः।  
@@ -376,6 +461,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 न आपन्न इति सबन्धः ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिद्राजन् इत्यत्र निर्वेदात् राज्ये वैराग्यात् तामिमां क्लीबजीविकां [ना]पन्नः कच्चिदिति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -385,6 +475,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hast thou from despair been deprived of thy manliness? Cowards alone, unable to win back their prosperity, cherish despair, which is fruitless and destructive of one's purposes. Thou hast ability and eyes. Thou seest that manliness dwelleth in us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +491,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘अपनी खोयी हुई राज्यलक्ष्मीका उद्धार करनेमें असमर्थ दुर्बल मनुष्य ही निष्फल और स्वार्थनाशक वैराग्यका आश्रय लेते हैं और उसीको प्रिय मानते हैं॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अशक्ताः श्रियम् इत्यत्र आत्मनः श्रियमाहर्तुमशक्ताः परस्यैव प्रियं [कु]र्वन्ते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -405,6 +505,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is because thou hast adopted a life of peace that thou feelest not this distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +537,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These Dhritarashtras regard us who are forgiving, as really incompetent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मानमी धार्तराष्ट्राः क्षममाणानलं सतः।  
@@ -446,6 +556,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अलं समर्थान्सतः ॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तद्दुःखं नाहवे वध इत्यत्र नाहवे युद्धाभावेऽपि ।
 </details>
 </details>
 
@@ -467,6 +582,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘ऐसी दशामें यदि हम पीठ न दिखाकर युद्धमें निष्कपटभावसे लड़ते रहें और उसमें हमारा वध भी हो जाय तो वह कल्याणकारक है; क्योंकि युद्धमें मरनेसे हमें उत्तम लोकोंकी प्राप्ति होगी॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्र चेत् इत्यत्र तत्र युद्धे अजिह्मं अकुटिलं यथा भवति तथा युध्यमानानां वधश्चेदिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -476,6 +596,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This, O king, grieveth me more than death in battle. If we all die in fair fight without turning our backs on the foe, even that would be better than this exile, for then we should obtain regions of bliss in the other world. Or, if, O bull of the Bharata race, having slain them all, we acquire the entire earth, that would be prosperity worth the trial. We who ever adhere to the customs of our order, who ever desire grand achievements, who wish to avenge our wrongs, have this for our bounden duty.
+
+Our kingdom wrested from us, if we engage in battle, our deeds when known to the world will procure for us fame and not slander. And that virtue, O king, which tortureth one's own self and friends, is really no virtue. It is rather vice, producing calamities. Virtue is sometimes also the weakness of men. And though such a man might ever be engaged in the practice of virtue, yet both virtue and profit forsake him, like pleasure and pain forsaking a person that is dead. He that practiseth virtue for virtue's sake always suffereth. He can scarcely be called a wise man, for he knoweth not the purposes of virtue like a blind man incapable of perceiving the solar light. He that regardeth his wealth to exist for himself alone, scarcely understandeth the purposes of wealth. He is really like a servant that tendeth kine in a forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +639,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘हम अपने क्षत्रिय-धर्मके अनुष्ठानमें संलग्न हो वैरका बदला लेना चाहते हैं और संसारमें महान् यशका विस्तार करनेकी अभिलाषा रखते हैं, अतः हमारे लिये सब प्रकारसे युद्ध करना ही उचित है॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वथा कार्यम् इत्यत्र एवं प्रतिचिकीर्षतां प्रतिकर्तुं विपरीतं कर्तुमिच्छतां दुर्योधनादीनां विषये वैरं सर्वथा नः कार्यमिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -536,6 +668,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कृत्यलक्षणे करणीयस्वरूपे ॥२०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आत्मार्थं युध्यमानानाम् इत्यत्र कृत्यलक्षणे कर्तुं योग्यस्य युद्धस्य लक्षणे विदिते सति, आत्मार्थं युध्यमानानां पुरुषाणां राज्ये अन्यैः हत्वा हृतेऽपि प्रशंसैव; गर्हणा नेति योजना ।
 </details>
 </details>
 
@@ -567,6 +704,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कुधर्मं तनोतीति कुधर्मतत् कुधर्मबीजमित्यर्थः ॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कर्शिताथौ हि इत्यत्र कर्शितः नाशितः अर्थो येन स तथोक्तः ।
 </details>
 </details>
 
@@ -603,6 +745,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He again that pursueth wealth too much without pursuing virtue and enjoyments, deserveth to be censured and slain by all men. He also that ever pursueth enjoyments without pursuing virtue and wealth, loseth his friends and virtue and wealth also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य धर्मो हि धर्मार्थं क्लेशभाङ् न स पण्डितः।  
@@ -623,6 +770,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 धर्मार्थं न त्वर्थकामार्थम् अर्थं प्रयोजनम् ॥२३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यस्य धर्मो हि इत्यत्र धर्मः अल्पो धर्मः धर्मार्थक्लेशभाक् बहुतरधर्मार्थक्लेशभाक् । धर्मस्य धर्मशास्त्रस्य ।
 </details>
 </details>
 
@@ -655,6 +807,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 सा हि धर्मार्थरूपा हि ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यस्य च इत्यत्र यस्य अर्थः अर्थार्थ एव वृद्ध्यादिना पुनः पुनरर्थसम्पत्त्यर्थ एव । भृतकः ऽभृतको भृतिभुक्ऽ इति वचनात् धर्मक्रयेण भोजनं कुर्वन् आर्जकः पुण्यं यथा रक्षते, सः अर्थेनार्थार्जकोऽपि तादृगेव स्यात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -664,6 +821,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Destitute of virtue and wealth such a man, indulging in pleasure at will, at the expiration of his period of indulgence, meeteth with certain death, like a fish when the water in which it liveth hath been dried up.
+
+It is for these reasons that they that are wise are ever careful of both virtue and wealth, for a union of virtue and wealth is the essential requisite of pleasure, as fuel is the essential requisite of fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +843,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अतिवेलम् अत्यन्तम्॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अतिवेलम् इत्यत्र अतिवेलम् अत्यन्तम् । इतरौ धर्मकामौ ।
 </details>
 </details>
 
@@ -715,6 +884,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pleasure hath always virtue for its root, and virtue also is united with pleasure. Know, O monarch, that both are dependent on each other like the ocean and the clouds, the ocean causing the clouds and the clouds filling the ocean. The joy that one feeleth in consequence of contact with objects of touch or of possession of wealth, is what is called pleasure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य धर्मार्थहीनस्य कामान्ते निधनं ध्रुवम्।  
@@ -729,6 +903,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कामतो रममाणस्य तस्य कामान्ते निधनमिति सम्बन्धः ॥२७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्रीडतो रममाणस्य इत्यत्र क्रीडतः इतस्ततश्चेष्टां कुर्वतः ।
 </details>
 </details>
 
@@ -750,6 +929,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘इसलिये विद्वान् पुरुष कभी धर्म और अर्थके सम्पादनमें प्रमाद नहीं करते हैं। धर्म और अर्थ कामकी उत्पत्तिके स्थान हैं (अर्थात् धर्म और अर्थसे ही कामकी सिद्धि होती है) जैसे अरणि अग्निका उत्पत्तिस्थान है॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रकृतिस्थो हि इत्यत्र प्रकृतितया स्थितः प्रकृतिस्थः पुरुषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -759,6 +943,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It existeth in the mind, having no corporeal existence that one can see. He that wisheth (to obtain) wealth, seeketh for a large share of virtue to crown his wish with success. He that wisheth for pleasure, seeketh wealth, (so that his wish may be realised). Pleasure however, yieldeth nothing in its turn.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +963,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अर्थपरिग्रहः अर्थार्थमेवालम्बनीयः इतरेतरयोर्नीतौ धर्मादर्थः प्रणीयतेऽर्थाच्च धर्म इत्यर्थः । मेघादुदधिपुष्टिदधेर्मेघपूर्तिरिव ॥२९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्मः मूलं यस्य धर्ममूलः । अर्थात् ग्रहः ग्रहणं यस्य स तथोक्तः । इतरेतरयोर्नीतौ इतरेतरयोः सकाशान्नीतौ प्राप्तौ ।
 </details>
 </details>
 
@@ -800,6 +994,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 द्रव्यस्य स्रक्चन्दनादेः । स्पर्शः अर्थस्य स्वर्णादेः। संयोगो लाभः ॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्रव्यार्थस्पर्शसंयोग इत्यत्र द्रव्यं परिमलादिद्रव्यम् । अर्थः धनम् । स्पृश्यत इति स्पर्शो वस्त्रवनितादिकम् । सः मनःप्रसादः चित्तस्य सङ्कल्पो यस्मिन् असौ काम्यत इति कामः पुरुषार्थः । अस्य द्रव्याख्यपुरुषार्थकामस्य शरीरं न दृश्यत इति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -809,6 +1008,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One pleasure cannot lead to another, being its own fruit, as ashes may be had from wood, but nothing from those ashes in their turn. And, O king, as a fowler killeth the birds we see, so doth sin slay the creatures of the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -845,6 +1049,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 उपयोगः साक्षात्प्रीत्युत्पादनेन कृतार्थत्वम् । काष्ठाद्भस्मसाध्यं न तु भस्मतोऽपि भस्मान्तरं साध्यमस्ति तद्वत् ॥३२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उपयोगात्फलस्यैव इत्यत्र फलस्य उपयोगात् भक्षणादिव । एकफलभक्षणानन्तरं तस्मात्फलात् फलान्तरं यथा नास्ति तथेत्यर्थः । काष्ठात् भस्मेव भस्मनि जाते पुनस्तस्मादेव काष्ठात् यथा काष्ठान्तरं न ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -856,6 +1065,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, therefore, who misled by pleasure or covetousness, beholdeth not the nature of virtue, deserveth to be slain by all, and becometh wretched both here and here-after.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -884,6 +1098,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 प्रकृतिं स्वरूपम् ॥३४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऽवैतंसिकः कौटिकश्च मांसिकश्च समं त्रयम्ऽ१ इत्यमरः । मांसोपजीवी वैतंसिकः शकुनान् पक्षिणः यथा हन्ति, तथा तस्मिन्मांसे भुक्ते क्रीते वा पुनस्तस्मादेव मांसात् मांसान्तरं यथा न लभते, तथा पण्डितः कामात् कामान्तरं न लभते । अधर्मस्य अधर्मकरणस्यापि एतत् विहितकामकरणमेव रूपं रूपकमुपमा । स्वस्त्रीगमनादिव परस्त्रीगमनादपि तात्कालिकमेव सुखम्, न तु पुनः सुखान्तरसाधकमिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -893,6 +1112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is evident, O king, that thou knowest that pleasure may be derived from the possession of various objects of enjoyment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -915,6 +1139,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 व्यक्तमिति । अर्थः प्रयोजनं कामाख्यं सद्रव्येण स्त्रीधनगोहस्त्यश्वात्मना परिगृह्यत इति द्रव्यपरिग्रहः । अस्य द्रव्यस्य प्रकृतिं स्त्र्यादिरूपाम् । विकृतिं त्यागभोगादिरूपाम् ॥३५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+व्यक्तं ते विदितो राजन् इत्यत्र द्रव्यपरिग्रहः गजतुरगादिद्रव्यान्तरपरिग्रहवान् । अस्य अर्थस्य प्रकृतिं मूलकारणम्, स्वपित्रार्जितभूमिमित्यर्थः । भूयसीं भूयोऽपि विद्यमानां प्रकृतिं प्र प्रकर्षस्य, अभिवर्धनस्येत्यर्थः । कृतिं करणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -924,6 +1153,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou also well knowest their ordinary states, as well as the great changes they undergo.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -940,6 +1174,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 तस्य स्त्रीधनादिरूपद्रव्यस्य नाशे अदर्शने अभावे । विनाशे लब्धस्य वियोगे । जरामरणे स्त्रीगोऽश्वादीनां सोऽयमनर्थः स्त्रीपरामर्शराज्यनाशादिरूपः। अनर्थपरिहाराय धर्मोऽपि लङ्घनीय इति भावः ॥३६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्य अर्थस्य नाशम् आशाया अप्यभावः, नसमासोऽयं, निशेषमित्यर्थः । जरया मरणेन वा विनाशं च अनर्थमिति मन्यन्ते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -950,6 +1189,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At their loss or disappearance occasioned by decrepitude or death, ariseth what is called distress. That distress, O king, hath now overtaken us. The joy that ariseth from the five senses, the intellect and the heart, being directed to the objects proper to each, is called pleasure. That pleasure, O king, is, as I think, one of the best fruits of our actions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -985,6 +1229,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus, O monarch, one should regard virtue, wealth and pleasure one after another. One should not devote one self to virtue alone, nor regard wealth as the highest object of one's wishes, nor pleasure, but should ever pursue all three. The scriptures ordain that one should seek virtue in the morning, wealth at noon, and pleasure in the evening.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1041,6 +1290,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 कामं पूर्वे वयसि चरेत्॥४१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्मं पूर्व इत्यत्र पूर्वे दिवसस्य पूर्वभागे, अरुणोदयमारभ्य मध्याह्न पर्यन्तं धर्मं अनु अनुसृत्य चरेत् । मध्ये मध्याह्नमारभ्य रात्रेः प्रथमयामपर्यन्तं धनं अनु अनुसृत्य चरेत् । जघन्ये तदुपरितनकाले काममिति विवेकः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1050,6 +1304,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The scriptures also ordain that one should seek pleasure in the first portion of life, wealth in the second, and virtue in the last. And, O thou foremost of speakers, they that are wise and fully conversant with proper division of time, pursue all three, virtue, wealth, and pleasure, dividing their time duly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1072,6 +1331,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of the Kuru race, whether independence of these (three), or their possession is the better for those that desire happiness, should be settled by thee after careful thought.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1098,6 +1362,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 प्राप्तिं महोदयं वा राज्यलाभजम् । ’प्राप्तिर्लाभे महोदये' इति विश्वः । तत् मोक्षाख्यं श्रेयः दुःखं दुःखदम् ॥४४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्राप्तं स्वस्वकाले प्राप्तं सोपायं तत्तदुपायेन सहितं तत् धर्मादिकं आशु क्रियतामिति सम्बन्धः । जीवितं ह्यातुरस्यैव इत्यत्र अन्तरवर्तिनः धर्मादीन् विना वर्तिनः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1107,6 +1376,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thou shouldst then, O king, unhesitatingly act either for acquiring them, or abandoning them all. For he who liveth wavering between the two doubtingly, leadeth a wretched life. It is well known that thy behaviour is ever regulated by virtue. Knowing this thy friends counsel thee to act.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1132,6 +1406,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Gift, sacrifice, respect for the wise, study of the Vedas, and honesty, these, O king, constitute the highest virtue and are efficacious both here and hereafter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1184,6 +1463,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These virtues, however, cannot be attained by one that hath no wealth, even if, O tiger among men, he may have infinite other accomplishments. The whole universe, O king, dependeth upon virtue.
+
+There is nothing higher than virtue. And virtue, O king, is attainable by one that hath plenty of wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्ममूलं जगद् राजन् नान्यद् धर्माद्‌ विशिष्यते।  
@@ -1219,6 +1505,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 क्लेब्येन कातर्येण वेत्तुं लब्धुम् ॥४९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न चार्थो भैक्ष्यचर्येण इत्यत्र क्लैब्येन क्लीबवत्तूष्णीमवस्थानेन ‘विद्ल लाभे’ इति धातोः वेत्तुं लब्धुम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1228,6 +1519,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wealth cannot be earned by leading a mendicant life, nor by a life of feebleness. Wealth, however, can be earned by intelligence directed by virtue. In thy case, O king, begging, which is successful with Brahmanas, hath been forbidden.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1260,6 +1556,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O bull amongst men, strive for the acquisition of wealth by exerting thy might and energy. Neither mendicancy, nor the life of a Sudra is what is proper for thee. Might and energy constitute the virtue of the Kshatriya in especial. Adopt thou, therefore, the virtue of thy order and slay the enemies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भैक्ष्यचर्या न विहिता न च विट्शूद्रजीविका।  
@@ -1284,6 +1585,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Destroy the might of Dhritarashtra's sons, O son of Pritha, with my and Arjuna's aid. They that are learned and wise say that sovereignty is virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1311,6 +1617,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Acquire sovereignty, therefore, for it behoveth thee not to live in a state of inferiority.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदारमेव विद्वांसो धर्मं प्राहुर्मनीषिणः।  
@@ -1325,6 +1636,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 उदारम् ईश्वरभावम् अवरे अनैश्वर्ये ॥५३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उदारमेव इत्यत्र उदारम् उत्कृष्टं स्वस्वविहितवर्तनम् । अवरे अविहितवर्तने ।
 </details>
 </details>
 
@@ -1357,6 +1673,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 क्रूरं हिंसात्मकं क्षात्रं कर्म यस्य ॥५४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्रूरकर्माभिजातोऽसि इत्यत्र क्रूरं दुष्टनिग्रहाख्यं कर्म यस्मिन् तद्राजकुलं क्रूरकर्म इत्युच्यते, तस्मिन् जातः असि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1366,6 +1687,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Awake, O king, and understand the eternal virtues (of the order).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1412,6 +1738,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By birth thou belongest to an order whose deeds are cruel and are a source of pain to man.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स क्षात्रं हृदयं कृत्वा त्यक्त्वेदं शिथिलं मनः।  
@@ -1452,6 +1783,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 न भूतिम् अनैश्वर्यं न पुनःश्रियं नास्ति पुनः श्रीर्ययेति न भूतेरेव विशेषणम् । उभयत्र नैकधेतिवन्न शब्देन समासः । व्यजयत् पराभूतवान् ॥५८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न हि केवलधर्मार्थम् इत्यत्र यः पार्थिवः केवलधर्मेण अभूतिं अमङ्गलमजयत् । पुनः श्रियं नाजयत् शत्रुकरादपहृत्य स्ववशां नाकरोत्, सोऽपि पृथिवीं न शास्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1461,6 +1797,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cherish thy subjects and reap the fruit thereof.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1477,6 +1818,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 जिह्वां जिह्वायाः प्रियं साध्वन्नम् उत्कोचमित्यर्थः । क्षुद्राणां शत्रुपक्षीयाणां निकृत्या भेदरूपेण छलेन । शल्यकः व्याधः । स हि मृगेभ्यो भक्ष्यं दत्वा विश्वास्य हत्वा आहारं लभते तद्वत् । शल्यकः श्वावित् क्षुद्रान्मधुमक्षिकाविशेषान् जिह्वां दत्वा बहिर्निःसार्य भक्षयति तद्वज्जिह्वां वाचं दत्त्वा शत्रून् जहीति प्राञ्चः ॥५९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जिह्मं दत्वा इत्यत्र लुब्धचेतसां क्षुद्राणां नीचानां जिह्मं कपटवचनं दत्वा निकृत्याऽपि राज्यं यो राजा लभते, स एव पृथिवीं शास्तीति पूर्वेण सम्बन्धः । शल्यकः शतसूचीभिराच्छादितसर्वाङ्गत्वात् शतसूचिगात्रिज्ञतः पक्षिविशेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1486,6 +1832,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That can never be a reproach. Even this, O king, is the virtue ordained by God himself for the order to which thou belongest! If thou tallest away therefrom, thou wilt make thyself ridiculous. Deviation from the virtues of one's own order is never applauded.
+
+Therefore, O thou of the Kuru race, making thy heart what it ought to be, agreeably to the order to which thou belongest, and casting away this course of feebleness, summon thy energy and bear thy weight like one that beareth it manfully. No king, O monarch, could ever acquire the sovereignty of the earth or prosperity or affluence by means of virtue alone. Like a fowler earning his food in the shape of swarms of little easily-tempted game, by offering them some attractive food, doth one that is intelligent acquire a kingdom, by offering bribes unto low and covetous enemies. Behold, O bull among kings, the Asuras, though elder brothers in possession of power and affluence, were all vanquished by the gods through stratagem. Thus, O king, everything belongeth to those that are mighty. And, O mighty-armed one, slay thy foes, having recourse to stratagem.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1522,6 +1875,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 बलवतः शत्रून् परां निकृतिं संवत्सरशब्दं मीमांसकन्यायेन दिनपरं कुर्विति भावः ॥६१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एवं बलवताम् इत्यत्र अतिबुद्ध्या अतिशयितबुद्ध्या सर्वं कार्यं भवति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1531,6 +1889,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is none equal unto Arjuna in wielding the bow in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1579,6 +1942,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 सत्त्वेन बलेन प्रमाणेन सङ्घेन । उत्साहेन शत्रुपक्षीयैः सहसन्धानलक्षणेन सूत्रेण । प्रमाणं नित्यमर्यादासङ्घवादिप्रमादिषु । उत्साहस्तूद्यमे सूत्रे इति विश्वः । अप्रमादी महोत्साहीत्यपि पाठः॥६३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सत्त्वेन कुरुते युद्धम् इत्यत्र सुबलवान् प्रमाणे धर्मशास्त्रे उत्साहादपि दुष्टान् प्रति युद्धं न कुरुते । गजतुरगादिसेनासन्नाहादपि उत्साहात् युद्धं न कुरुते, किन्तु सत्त्वेनैव युद्धं कुरुते । अतस्त्वमपि सत्त्वस्थो भव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1588,6 +1956,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nor is there anybody that may be equal unto me in wielding the mace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1603,6 +1976,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सत्त्वादन्यस्य वितथत्वे हेतुः न त्विति। प्रसक्तम् उपकारकत्वेन प्रत्यासन्नम् इष्टमित्यर्थः॥६४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सत्त्वं हि मूलमर्थस्य इत्यत्र प्रसक्तं प्रकर्षेण सक्तं स्थिरम् । सत्त्वाभावे अर्थार्जनमेव न । कथञ्चिदार्जने वृक्षच्छायावत् नित्यदा स्थिरं न भवेदिति भावः ।
 </details>
 </details>
 
@@ -1635,6 +2013,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अर्थत्यागोऽपीति । दुर्योधने राज्यार्पणं न श्रेयसेऽपि तु खरकण्डूयनवदपकारायैव । यथा स्वरकण्डूयनं स्पर्शदोषात्सद्यो दुःखदस्नाननिमित्तं गोकण्डूयनवच्च परत्र न हितम् एवमेतदपीति श्लोकद्वयार्थः ॥६५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अर्थत्याग इत्यत्र श्रेयांसं भूयां सम् । बहुतरव्रीहिलाभाय भूमावल्पबीजावापवत् बहुधनलाभाय अल्पार्थत्यागोऽपि कार्य इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1644,6 +2027,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Strong men, O monarch, engage in battle depending on their might, and not on the force of numbers nor on information of the enemy's plans procured through spies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1665,6 +2053,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 विपणः प्रतिज्ञा न कार्यः न निर्वाह्यः ॥६६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अर्थेन तु सम इत्यत्र यत्र द्यूतादौ सकृत् धनोदयो लब्धः । पुनरर्थेन समः, सम इत्युपलक्षणम् । अधिकोऽप्यस्ति । विपणं अक्षग्रहं करकण्डूयनं सकृत्सुखदायकं, पश्चात् महादुःखकारणम् इत्यर्थः ।
 </details>
 </details>
 
@@ -1691,6 +2084,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 एवमेव बीजौपम्येन प्रतिज्ञानिर्वाहजमल्पं धर्मं त्यक्त्वा राज्यलाभजे दानयागादिर्महान्धर्म आदर्तव्य इत्यर्थः ॥६७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एवमेव इत्यत्र एवं बीजावापवत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1700,6 +2098,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O son of Pandu exert thy might. Might is the root of wealth. Whatever else is said to be its root is really not such.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1722,6 +2125,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 युवानम् अल्पबुद्धिम् । 'यदेकः स्थविरो वेत्ति न तत्तरुणकोटयः' इत्युक्तेः । दुर्बलमित्यपि पाठः ॥६८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मित्रैर्भिन्दन्ति तैर्मित्रैः सह भेदं कुर्वन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1731,6 +2139,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As the shade of the tree in winter goeth for nothing, so without might everything else becometh fruitless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1747,6 +2160,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 पक्वबुद्धेः सर्वत्र सावधानस्य मित्राणि दुर्भेद्यानि अतस्तादृशे दुर्योधने बलमेत्र श्रेय इत्याह सत्त्वेनेति । युद्धेनैव शत्रुजये कृते प्रजाः स्वाधीना भवन्ति न तूद्यमेन निग्रहेण न होत्राभिः सान्त्वेन आह्वानैः ॥६९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सत्त्वे न कुरुते युद्धम् इत्यत्र यः सत्त्वे सत्यपि । सः मात्राभिः अंशंदैतैरित्यर्थः । नञः प्रत्येकं सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1756,6 +2174,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wealth should be spent by one who wisheth to increase his wealth, after the manner, O son of Kunti, of scattering seeds on the ground. Let there be no doubt then in thy mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1788,6 +2211,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Where, however, wealth that is more or even equal is not to be gained, there should be no expenditure of wealth. For investment of wealth are like the ass, scratching, pleasurable at first but painful afterwards. Thus, O king of men, the person who throweth away like seeds a little of his virtue in order to gain a larger measure of virtue, is regarded as wise. Beyond doubt, it is as I say. They that are wise alienate the friends of the foe that owneth such, and having weakened him by causing those friends to abandon him thus, they then reduce him to subjection. Even they that are strong, engage in battle depending on their courage. One cannot by even continued efforts (uninspired by courage) or by the arts of conciliation, always conquer a kingdom. Sometimes, O king, men that are weak, uniting in large numbers, slay even a powerful foe, like bees killing the despoiler of the honey by force of numbers alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा राजन् प्रजाः सर्वाः सूर्यः पाति गभस्तिभिः।  
@@ -1803,6 +2231,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 यथेति । अत्ति रसशोषणेन पाति वर्षेण तथा त्वं दुर्योधनादीन्वशमानीय पालयेत्यर्थः ॥७१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यथा राजन् इत्यत्र सायं प्रातः पाति । मध्याह्ने औष्ण्याद्धन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1812,6 +2245,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(As regards thyself), O king, like the sun that sustaineth as well as slayeth creatures by his rays, adopt thou the ways of the sun. To protect one's kingdom and cherish the people duly, as done by our ancestors, O king, is, it hath been heard by us, a kind of asceticism mentioned even in the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1837,6 +2275,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By ascetism, O king, a Kshatriya cannot acquire such regions of blessedness as he can by fair fight whether ending in victory or defeat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1890,6 +2333,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अपेयात् अपगच्छेत् व्यवसितः निश्चितः ॥७४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपेयात् गच्छेत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1899,6 +2347,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding, O king, this thy distress, the world hath come to the conclusion that light may forsake the Sun and grace the Moon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1940,6 +2393,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, good men separately as well as assembling together, converse with one another, applauding thee and blaming the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्न मोहान्न कार्पण्यान्न लोभान्न भयादपि।  
@@ -1959,6 +2417,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is this, moreover, O monarch, viz., that both the Kurus and the Brahmanas, assembling together, gladly speak of thy firm adherence to truth, in that thou hast never, from ignorance, from meanness, from covetousness, or from fear, uttered an untruth. Whatever sin, O monarch, a king committeth in acquiring dominion, he consumeth it all afterwards by means of sacrifices distinguished by large gifts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1985,6 +2448,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like the Moon emerging from the clouds, the king is purified from all sins by bestowing villages on Brahmanas and kine by thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेभ्यो ददद् ग्रामान् गाश्च राजन् सहस्रशः।  
@@ -2004,6 +2472,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Almost all the citizens as well as the inhabitants of the country, young or old, O son of the Kuru race, praise thee, O Yudhishthira!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2025,6 +2498,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This also, O Bharata, the people are saying amongst themselves, viz., that as milk in a bag of dog's hide, as the Vedas in a Sudra, as truth in a robber, as strength in a woman, so is sovereignty in Duryodhana. Even women and children are repeating this, as if it were a lesson they seek to commit to memory. O represser of foes, thou hast fallen into this state along with ourselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वदृतौ क्षीरमासक्तं ब्रह्म वा वृषले यथा।  
@@ -2040,6 +2518,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 परस्यापि राज्यानर्हत्वादवरोपणमुचितमित्याह श्वदृताविति । श्वदृतौ सारमेयचर्मकोशे ब्रह्म वेदः वृषले शूद्रे ॥८१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+श्वदृतौ शूनश्चर्मकृतपात्रविशेषे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2049,6 +2532,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, we also are lost with thee for this calamity of thine. Therefore, ascending in thy car furnished with every implement, and making the superior Brahmanas utter benedictions on thee, march thou with speed, even this very day, upon Hastinapura, in order that thou mayst be able to give unto Brahmanas the spoils of victory.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2140,6 +2628,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surrounded by thy brothers, who are firm wielders of the bow, and by heroes skilled in weapons and like unto snakes of virulent poison, set thou out even like the slayer Vritra surounded by the Marutas. And, O son of Kunti, as thou art powerful, grind thou with thy might thy weak enemies, like Indra grinding the Asuras; and snatch thou from Dhritarashtra's son the prosperity he enjoyeth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाचयित्वा द्विजश्रेष्ठानद्यैव गजसाह्वयम् ।  
@@ -2179,6 +2672,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no mortal that can bear the touch of the shafts furnished with the feathers of the vulture and resembling snakes of virulent poison, that would be shot from the Gandiva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि गाण्डीवमुक्तानां शराणां गार्ध्रवाससाम्।  
@@ -2204,6 +2702,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, there is not a warrior, nor an elephant, nor a horse, that is able to bear the impetus of my mace when I am angry in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स वीरो न मातङ्गो न च सोऽश्वोऽस्ति भारत।  
@@ -2223,6 +2726,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why, O son of Kunti, should we not wrest our kingdom from the foe, fighting with the aid of the Srinjayas and Kaikeyas, and the bull of the Vrishni race? Why, O king, should we not succeed in wresting the (sovereignty of the) earth that is now in the hands of the foe, if, aided by a large force, we do but strive?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2244,6 +2752,14 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सृञ्जयादिभिः सहायैः स्विदिति विस्मयेन शिरश्चालने ॥८९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अरिहा अरिणा चक्रेण अरीन् शत्रून् हन्तीति अरिहा नारायणः, स इव ।
+
+सृञ्जयैः सह कौन्तेयैः इत्यत्र कौन्तेयैः कुन्त्याः सम्बन्धिभिः कुन्तिभोजविषयस्थैरित्यर्थः ।  
+॥ इति त्रयस्त्रिंशोऽध्यायः ॥
 </details>
 </details>
 

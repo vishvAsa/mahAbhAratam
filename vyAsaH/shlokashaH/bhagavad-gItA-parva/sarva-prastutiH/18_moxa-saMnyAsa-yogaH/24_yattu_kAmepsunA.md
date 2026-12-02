@@ -40,6 +40,11 @@ title = "24 यत्तु कामेप्सुना"
 
 18.24 But whatever act is performed by one who seeks to gratify his desires, viz., by one who desires the results of his action and with the feeling of egoism, viz., has the misconceived notion that oneself is the agent; and with a great deal of effort - such an act is of the nature of Rajas. Here va (or) is used in the sense of ca (and). Whatever action is performed by one who possesses the misconceived notion, 'This action demanding enormous effort is performed entirely by me' - it is said to be Rajasika.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But that Act is declared Rājasa, which is done with desire-aim and egotism, and attended with great effort.'
+</details>
 </details>
 
 </div>
@@ -135,6 +140,7 @@ Punah (again) is used to complete the meter.
 सात्त्विकसर्वविशेषणव्यतिरेको दर्शितः।
 </details>
 
+
 <details><summary>रामरायः - २४</summary>
 
 यदिति। कामेप्सुना साहङ्कारेण वा पुनर्बहुलायासं यत्तु कर्म क्रियते तद् राजसमुदाहृतम्। कामेप्सुना कृतं साहङ्कारेण कृतं च पुनर्बहुलायासं कर्म राजसमित्युच्यत इत्यर्थः। ननु ‘अहं करोमी’ति कर्तृत्वाभिमानपुरःसरं कर्मिणा कर्मणः क्रियमाणत्वात् कथं निरहङ्कारत्वं कर्मिणः स्याद् येनोच्येत – ‘साहङ्कारेण यत् क्रियते’ इति। अत आह—नेति। तत्त्वज्ञानापेक्षया ‘साहङ्कारेण वे’ति नोक्तम् , निरहङ्कारतत्त्वविदपेक्षया साहङ्कारेणेति नोक्तमित्यर्थः। ‘अहं करोमी’त्याकारकोऽहङ्कारो नेह ग्राह्यः, किन्तु ‘वैश्वदेव्यहम् सोमयाज्यहम् आड्योऽहम् अभिजनवानहम्’ इत्यादिरात्मोत्कर्षप्रधानोऽहङ्कारो ग्राह्यः इति भावः। लौकिकोऽतत्त्ववित् , श्रोत्रिय- श्छान्दसः, निरहङ्कारः अहमेवोत्कृष्ट इत्यहङ्काररहितः इत्यर्थः। तदपेक्षयाऽयं कर्मी साहङ्कारः, यः आत्मानं कर्मिषूत्कृष्टं मन्यते। ननु साहङ्कारप्रतियोगितया निरहङ्कारश्रोत्रियग्रहणमिति किम्? निरहङ्कारस्तत्त्वविदेव गृह्यताम् , अत आह—यो हीति। परमार्थनिरहङ्कार इति। अनात्मस्वात्माभिमानरूपवास्तवाहङ्कारशून्य इत्यर्थः। कामेप्सुत्वबहुलायासकर्तृत्वयोः प्राप्तिस्तस्य नास्ति। ततश्चाप्राप्तस्य निषेधायोगाद् नेह निरहङ्कारस्तत्त्वविद् ग्राह्य इत्यर्थः। 
@@ -146,6 +152,23 @@ Punah (again) is used to complete the meter.
 ननु कुतस्तत्त्वविदस्तत्प्राप्तिर्नास्तीत्यत आह—सात्त्विकस्यापीति। अनात्मविदिति छेदः। न तु निरहङ्कार आत्मवित् कर्तेत्यर्थः। नन्वेवं कर्ममात्रकर्तृत्वस्याहङ्कारपूर्वकत्वे कर्तुरनात्मविदश्च साहङ्कारत्वे कथं लौकिकश्रोत्रियनिरहङ्कारपुरुषसिद्धिः? यदपेक्ष- येह साहङ्कारेण वेत्युक्तम्? अत आह—लौकिकैरिति। निरहङ्कार इति। गर्वशून्य इति भावः। 
 
 ननु वा इत्यनेनैव पुनःशब्दार्थलाभे कुतः पुनःशब्दप्रयोगः? अत आह—पुनरिति। कामेप्सुकर्तृकं साहङ्कारकर्तृकं च बहुलायासं कर्म राजसमिति निष्कर्षः। कर्मणो राजसत्वे कामेप्सुकर्तृकत्वं साहङ्कारकर्तृत्वं बहुलायासत्वं चेति हेतुत्रयम्। तत्र कामेप्सु- कर्तृकत्वबहुलायासत्वयोः साहङ्कारकर्तृकत्वबहुलायासत्वयोर्वा समुच्चयः। वाशब्दस्य चार्थाभ्युपगमे तु त्रयाणामपि समुच्चयः। पुनः- शब्दस्यापि विकल्पार्थाभ्युपगमे त्रयाणामपि प्रत्येकं हेतुत्वमिति बोध्यम्। एवं कर्मणः सात्त्विकत्वे चाकामप्रेप्सुकर्तृकत्वं रागद्वेषा-(दि) प्रयुक्तत्वं सङ्गरहितत्वं नित्यत्वं चेति हेतुचतुष्टयं समुच्चित्य वा, प्रत्येकं वेति बोध्यम्॥२४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But the action which is done by one longing for pleasures or done by the egotistic, costing much trouble, that is declared to be Râjasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यत्त्विति । तुशब्दो वैलक्षण्यार्थः । वा चार्थः । पुनरप्यर्थः । कामेप्सुना काम्यत इति कामः कर्मफलं तमाप्तुमिच्छता कामेप्सुना साहंकारेणापि च अहमिदं कर्म करोमि फलायेत्यभिनिवेशोऽहंकारस्तद्रहितः सात्विकः पूर्वोक्तस्त्वयं राजसस्तेनापि च युक्तत्वात्साहंकारोऽहमिदं करोमीत्यभिमानाडम्बरयुक्तस्तेन साहंकारेणापि च कर्त्रा बहुलायासं बाहुभ्यां नदीतरणे यथा तथा बहुलो महानायासः श्रमो यस्मिन्कर्मण्याचमनादौ भवति तद्बहुलायासं यत्तु कर्म क्रियते तत्कर्म राजसं फलकामनया चाहंकारेणापि रजःकार्येण युक्तेनाधिकारिणा क्रियमाणत्वाद्राजसं तत्कर्मेति त्रिभिरुदाहृतमित्यर्थः ।  
+तामसं कर्माह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यत्त्विति । कामेप्सुना फलेच्छुना मत्लमो ऽन्यः श्रोत्रियः को ऽस्तीति साहंकारेण वा यत्कर्म क्रियते, यत्तु पुनः फल्गुफलापेक्षया बहुलायाससाध्यं तत्कर्म राजसमुदाहृतम् । रजोगुणप्राणिनिर्वर्त्यमित्यर्थः ।  
+तामसं कर्माह—
 </details>
 </details>
 
@@ -162,6 +185,11 @@ Punah (again) is used to complete the meter.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.24॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+But the action which is performed by one bent upon some desire with Abhimana, which involves great labour—that is called Râjasa.
 </details>
 </details>
 
@@ -255,6 +283,11 @@ action; साहङ्कारेण with egoism; वा or; पुनः agai
 phalepsuna The Rajasic or passionate man expects pleasures as fruits of action. A liberated sage alone is absolutely free from egoism. He will not dream even of a reward for the action; because all his desires are gratified when he realises Brahman. He is an Aptakama. (Aptakamasya ka spriha) How can there be longing or craving in a sage in whom all desires are gratified or burnt by the fire of SelfknowledgeEven the performer of a pure act; who has no knowledge of the Self is egoistic.
 If such be the case; the Rajasic and Tamasic workers are much more egoistic. In worldly parlance we speak of a learned Pundit This Pundit is a very modest; unassuming; and egoless Brahmana.Now listen; O Arjuna;
 to the characteristics of action that is of darkness.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But an action that is done by a person seeking desire or possessed of conceit, and that with much trouble, is declared to be Rājasika.
 </details>
 </details>
 

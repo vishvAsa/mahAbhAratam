@@ -66,6 +66,11 @@ taste and smell. Desire, hatred, pleasure and pain, being the transformation of 
 'In the experience of pleasure and pain, the self is said to be the cause' (13.20). The combination of elements serves as the support
 (Adhrti) of the intelligent self. As such, the word Adhrti means substratum. The combination of material elements has arisen as the substratum for the self to experience pleasure and pain, and for aciring worldly experiences and the final release. The combination of elements is formed by substances commencing from the Prakrti and ending with the earth; it is the basis of senses which are endowed with the modifications of the nature of desire, hatred, pleasure and pain. These form a Sanghata or an association of elements. It serves as the basis of the experience of pleasure and pain by the individual self. This is what is said of the Ksetra. This Ksetra has been explained briefly with its modifications and effects. Now certain alities, the effects of the Ksetra, worthy of being acired as being the means for securing the knowledge of the self, are enumerated.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Reverence, Simplicity, Harmlessness, Forbearance, Rectitude, Teachers' service, Purity, Faith, Self-control.
+</details>
 </details>
 
 </div>
@@ -235,6 +240,7 @@ which a monk is said to be steadfast in Knowledge:
 परिगणनमित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ७</summary>
 
 इच्छेति। यज्जातीयमिति। यस्यां जातौ भवमित्यर्थः। सुखात्मकं सुखहेतुभूतमित्यर्थः। अर्थं पदार्थं चूतफलादिकमिति भावः। उपलब्धवान् अनुभूतवान्। समुपलभमानः पश्यन्। सुखहेतुरिति हेतोः पुनस्तमर्थं समादातुमिच्छतीत्यन्वयः। सेयमिति। पूर्वा- नुभूतसजातीयसुखहेतुपदार्थादानकामना इच्छेत्युच्यते। इच्छा अन्तःकरणस्य धर्मः, ज्ञेयत्वात् सुखादिवदिति, इच्छा क्षेत्रं, ज्ञेयत्वाद् देहादिवदिति च प्रयोगौ सूचयति— अन्तःकरणस्येत्यादिना। तथेति पूर्ववाक्यार्थसमाप्तिद्योतकमव्ययम्। अनुकूलमिति। यस्मिन् ममेदमनुकूलमिति बुद्धिः पुंसां तत् सुखम्। किंस्वरूपं तदित्यत आह— सत्त्वात्मकमिति। अन्तःकरणसत्त्वगुणपरिणामविशेष एव सुखमित्यर्थः। एतद्विपरीतं दुःखमित्याह— प्रतिकूलात्मकमिति। [^१_६५३]सङ्घाते या चेतना सा च क्षेत्रमेव। सङ्घातशब्दार्थमाह— देहेति। संहतिः संश्लेषः। तस्मिन् तप्ते लोहपिण्डेऽग्निरिव अभिव्यक्ता आत्मचैतन्याभासरसविद्धा अन्तःकरणवृत्तिः चेतना। अभिव्यक्ता प्रकटीभूता, तत्तादात्म्यं प्राप्तेति यावत्। आत्मनो यश्चैतन्याभासः चित्प्रतिफलनं स एव रसः तेन विद्धा व्याप्ता। अन्तःकरणस्य वृत्तिः परिणामविशेषः। स्थूलोऽहं, काणोऽहं, सुख्यहमित्याद्याकारिका सा चेतनेत्युच्यते। धृतिर्धैर्यम्। अवसादं शैथिल्यात्मकं नाशं। विष्टभ्य संस्तभ्य।  
@@ -263,6 +269,23 @@ which a monk is said to be steadfast in Knowledge:
 
 [[६५४]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Humility, modesty, innocence, patience, uprightness, service of the teacher, purity, steadfastness, self-control;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इच्छेति । भोग्यानीच्छलयनेयेति इच्छा रागः विषयेषु प्रीतिः द्वेषोऽप्रीतिः इच्छा द्वेष इति सत्त्वगुणानां शमदमदयाक्षान्त्यादीनां तमोगुणानां निद्रालस्यमोहादीनामुपलक्षणम् । इच्छाद्वेषादयो राजससात्त्विकतामसाः सर्वे क्षेत्रान्तःपातिनोऽन्तःकरणस्य धर्मत्वात् क्षेत्रं स्वयमेतैर्जन्मादिभिश्च धर्मि भवति इच्छाद्वेषादिभिः पुण्यापुण्यकर्महेतुत्वात् स्वयमेव कर्मि च भवति । इच्छादीनां पुण्यादिकर्मणां च क्षेत्रधर्मत्वेन ज्ञेयत्वेन च क्षेत्रत्वमेव । इष्टानिष्टवस्तुसान्निध्यात्प्रतीयमानं सुखं दुःखं चान्तःकरणपरिणामविशेषत्वात्तद्धर्मविव न त्वात्मधर्मौ । अयं रागोऽयं द्वेष इति इदं सुखमिदं दुःखमिति ज्ञायमानत्वात्सुखदुःखेच्छाद्वेषप्रयत्नधर्माधर्मादीनामात्मधर्मत्वे ज्ञेयत्वानुपपत्तेः । ज्ञायन्ते हि घटवत्सुखदुःखेच्छादयो धर्मास्ततस्तेषां रूपवदनात्मधर्मत्वमेव । यद्यपि तार्किकैः सुखदुःखादय आत्मधर्मा इत्युररीकृतं तर्ह्यप्यात्मनोऽन्तःकरणस्यैव धर्मा नतु प्रतीचः । निरवयवसावयवयोः संयोगसमवायान्यतरासंभवात्तयोरयुतसिद्धत्वाभावाच्च न ह्यात्मा गुणी भवति । ऽकेवलो निर्गुणश्चऽ इति श्रुतेः । नापि क्रियावान् । ऽनिष्फलं निष्क्रियम्ऽ इति श्रुतेः । निष्कलत्वान्नाप्यवयवी असङ्गत्वादात्मनो न येन केनापि संयोगः समवायश्च संभवति । तेषां यदि आत्मधर्मत्वं तर्हि नित्यत्वं चैतन्यवत्सदोपलभ्यमानत्वं च स्यात्ततो रागद्वेषसुखदुःखादिधर्मकं जन्मजरादिधर्मकं च क्षेत्रमेवेति सिद्धम् । तत एव भगवतापि इच्छा द्वेषः सुखं दुःखमितीच्छादीनां क्षेत्रान्तःपातित्वमेव प्रतिपादितम् । किंच संघातः करचरणादिसंहतिरूपो देहोऽपि क्षेत्रमेव । बुद्धौ तप्तायःपिण्डे अग्निरिव य आत्मचैतन्याभासो बुद्धिवृत्तिविशिष्टः शब्दादिविषयावभासकः स एव चेतना सा च बुद्ध्या सह साक्षिणो विषयत्वेन ज्ञेयत्वात्तद्भावभावित्वाच्च क्षेत्रमेव । धृतिः धैर्यलक्षणो बुद्धिवृत्तिविशेषः सापि ज्ञेयत्वात् क्षेत्रमेव । धृतिरिति कामसंकल्पविचिकित्सादीनामिदंकारममकारादिसर्वप्रत्ययानामुपलक्षणम् । तेन यद्यदात्मनो ज्ञेयं तत्तत्सर्वं क्षेत्रमेवेति सिद्धम् । सविकारं विकारैर्महदादिभिः शब्दादिभिश्च सह वर्तत इति सविकारं सधर्मं चैतत् क्षेत्रं समासेन ते समुदाहृतं सम्यङ्निरूपितमित्यर्थः ।  
+एवं महाभूतान्यहंकार इत्यादिना क्षेत्रस्य स्वरूपं निरूप्याथ क्षेत्रज्ञे निरूपितव्ये सति तज्ज्ञानं तत्साधनाभावे न सिध्यति जिज्ञासोस्तन्नियतसाधनसंपत्तिमत्तस्तज्ज्ञानं सुलभमित्यादौवेवात्मज्ञानोत्पत्तिसाधनान्याह पञ्चभिः—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इच्छेति । यादृशं सुखं पुरा ऽनुभूतं पुनस्तादृशं समादातुमिच्छा ऽन्तःकरणधर्मः । तथा यादृशो ऽर्थः दुःखहेतुत्वेनानुभूतः पुनस्तमर्थं द्वेष्टीति सो ऽयं द्वेषः । तथा ऽनुकूलविषयजं सुखम् । तथा प्रतिकूलविषयजं दुःखम् । तथा देहेन्द्रियाणां संहतिः संघातः । तदभिव्यक्तान्तःकरणवृत्तिश्चेतना, तप्तायःपिण्डवदात्मचैतन्याभासरसविद्धत्वात् । यया ध्रियन्ते देहेन्द्रियाणि सेयं धृतिः । इच्छाऽऽदिग्रहणं कामसंकल्पादिवृत्तीनामुपलक्षणार्थम् । ऽकामः संकल्पो विचिकित्सा श्रद्धा ऽश्रद्धा धृतिरधृतिर्हीर्धीर्भीरित्येतत्सर्वं मन एव꣡ऽ इति श्रुतेः । इच्छाऽऽद्यन्तःकरणवृत्तिसहस्राणां दृश्यत्वेन ज्ञेयत्वादेव न ते क्षेत्रज्ञधर्माः, किं तु क्षेत्रधर्मा एवेत्युपसंहरति- एतदिति । महाभूतादिधृत्यन्तविकारेण सह वर्तत इति सविकारं समासेन तदेतत्क्षेत्रं यत्संहतिरिदं शरीरं तत्क्षेत्रमित्युदाहृतं व्याख्यातमित्यर्थः ।  
+क्षेत्रस्येयत्तां प्रतिपाद्य तद्याथाऽऽत्म्यज्ञानोदितवैराग्यस्य क्षेत्रज्ञयाथाऽऽत्म्यज्ञानाधिकारः स्यादिति तज्ज्ञानसाधनमादावुच्यते-
+</details>
 </details>
 
 </div>
@@ -281,6 +304,11 @@ which a monk is said to be steadfast in Knowledge:
 इत्युक्तम्; तत्र न ज्ञायते किं क्षेत्रं के च तद्विकारा इत्यत आह --
 **इच्छादय** इति। पूर्वं क्षेत्रमिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Absence of self-praise, absence of pretentiousness, harmlessness, forbearance, straightforwardness, service of preceptors, purity, steadfastness, especially restraint of mind.
+</details>
 </details>
 
 </div>
@@ -298,6 +326,64 @@ which a monk is said to be steadfast in Knowledge:
 <details><summary>शङ्करनारायणः</summary>
 
 13.6-7 Mahabhutani etc. Iccha etc. The Unmanifest : the \[prime\] material cause. The organs : together with the mind, they are eleven in number. The object of the snese - organs : the colour etc., that are five in number. Sensibility : the perceiving energy i.e. the Individual Soul. Feeling of satisfaction (or self-;nd) : It is well known that at the last moment, when a given action is \[just\] begun or accomplished and desire, anger etc. (come up and accomplished) there arises - in the case of everone from Brahma (personal god) down to the worm-a feeling of satisfaction (or self-;nd) as 'This much is ite sufficient for me; what is the use of another one ; Let me always be in this manner',-a feeling which upholds one's life, and is in the form of consolation and which is called by the expression raga in the highly secret ;ndments. (5-6) The Field has been explained as above; so also the Field-sensitizer. Now \[what conduces to the true\] knowledge is mentioned as-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इच्छा द्वेषः सुखं दुःखं संघातश्चेतना धृतिः ।  
+एतत् क्षेत्रं समासेन सविकारमुदाहृतम् ॥ ६ ॥
+
+एतत् महाभूतादिवस्तुसमुदायात्मकं क्षेत्रं विकारसंयुक्तं  
+विकारग्रहणात् प्रकृतिभूतसंयुक्तमपि संक्षेपेण कथितम् । तत्र  
+महाभूतशब्देन व्यापकत्वादिमहत्त्वे सति तन्मात्राण्येव उक्तानि  
+वेदितव्यानि । यतः श्लोकार्धेन कारणभूतं पदार्थचतुष्टयं  
+सङ्गृहीतम् । तत्र अहङ्कारः अस्मीतिप्रत्ययोऽस्मिताशब्देन क्वचिदुक्तः ।  
+बुद्धिः निश्चयात्मकं ज्ञानं महत्तत्त्वमिति प्रसिद्धम् । तथा  
+अव्यक्तं गुणत्रयात्मिका प्रकृतिः । एतानि चत्वारि कारणभूतानि  
+स्थुलादिक्रमेण निर्दिष्टानि । तानि च पृथिव्यादीनां भूतानां  
+तन्मात्राणि कारणम् । अहङ्कारस्तैजसवैकारिकभूतादिभेदेन  
+त्रिविधः । तत्र तैजसत्वेन मनसः कारणम्, वैकारिकत्वेन इन्द्रियाणाम्,  
+भूतात्मत्वेन तन्मात्राणाम्, इति अहङ्कारस्य त्रिविधगुणात्मकस्य  
+कारणत्वम् । केचित्तु अहङ्कारतन्मात्रलक्षणस्य षट्कस्य मत्तत्त्वं  
+कारणमाहुः, केचिदहङ्कारस्यैवेति बुद्धेः कारणत्वम् । बुद्धेश्च  
+गुणत्रयरूपा प्रकृतिरव्यक्तशब्देन उक्ता कारणमिति  
+कारणभूतवस्तुचतुष्टयप्रतिपादनेन यद्विकारि इति प्रक्रान्तोऽर्थो  
+निर्णीतः । अत्र हि अव्यक्तं स्वाधिकारापेक्षया मूलकारणम् ।  
+अहङ्कारश्च बुद्धिकार्यः सन् इन्द्रियादिकारणम् । तन्मात्राणि  
+अहङ्कारकार्याणि बुद्धिकार्याणि वा पृथिव्यादिकारणमिति  
+चतुर्णामपि कारणत्वात् विकारित्वम् । अथ कार्यवर्गं  
+प्रतिपादयितुमाह इन्द्रियाणि पञ्च बुद्धीन्द्रियाणि श्रोत्रादीनि  
+प्रसिद्धानि, पञ्च वागादीनि
+
+प्. २८१) कर्मेन्द्रियाण्यपि तत्त्वम्, मनश्च एकादशं  
+संकल्पविकल्पात्मकम् । पञ्च इन्द्रियगोचराः इति इन्द्रियगोचरशब्देन  
+यद्यपि शब्दादयो भूतगुणा उच्यन्ते, तथापि महाभूतानां  
+स्वगुणोपलब्धिद्वारेण स्वरूपोपलब्धेरिन्द्रियगोचरशब्देन  
+स्थूलान्येव भूतानि उक्तानि यतः षोडशकोऽसौ विकारवर्गः, एष च  
+कार्य एव, न कारणमिति । एवं सांख्यदर्शनप्रसिद्धा  
+तत्त्वचतुर्विंशतिरेषा शरीरभावेन व्यवस्थिता क्षेत्रज्ञज्ञेयत्वात्  
+क्षेत्रमिति उक्ता । इदानीं तु दर्शनान्तरेषु  
+तत्तत्प्रक्रियाविशेषसमाश्रयणेन यो यः पदार्थसंग्रहः कृतो  
+भवति, तस्य सर्वस्य प्रमेयत्वानतिक्रमादस्मत्पक्षे क्षेत्रत्वमेवेति  
+प्रतिपादयितुमाह इच्छेत्यादि । कैश्चिदिच्छाद्वेषसुखदुःखादय  
+आत्मधर्मत्वेन अभ्युपगतास्ते वेद्यत्वात्क्षेत्रमेव । तथा  
+शरीरेन्द्रियादिसमुदायः संघातः । चेतना चेत्यतेऽनयेति कृत्वा  
+ज्ञानं बुद्धिवृत्तिः । धृतिः  
+प्राणादिधारणानिबन्धनमहंप्रत्ययः । एतत्सर्वं  
+वेद्यत्वानतिक्रमात् क्षेत्रमेवेत्यस्य श्लोकार्धस्य तात्पर्यम् । अत्र तु  
+प्रमात्रेकस्वभावस्य आत्मनः कथं प्रमेयत्वं, कथं वा  
+सर्वव्यवहारानुपपत्तिसिद्धानुसंधातृलक्षणस्वरूपस्य तस्य  
+असम्भवः, कथं वा देशकालाद्यनवच्छिन्नमहिम्नो  
+यावज्जीवभावित्वं, इत्यादिनानाप्रवादप्रतिक्षेपाय बहवो विपश्चितः  
+कृतपरिश्रमाः । सा च तत्त्वस्य साध्यमानावस्था  
+सन्दिग्धबुद्धित्वदशानुत्तीइर्णपुरुषविषयतया । अस्यां  
+सिद्धान्तकथायामीश्वरानुग्रहाविर्भूतविशुद्धश्रद्धादिगुणापि"  
+सुनितसंशयादिदोषाभावनिर्मलप्रज्ञोपदेश्यपुरुषविशेषविषया-  
+यामुपन्यस्तायां मतिकालुष्यादृते न किञ्चित् प्रयोजनम् । नहि  
+सुसिद्धं सुरसमाहारविशेषमास्वादयन्तं पुरुषं प्रति  
+तत्साधनावस्थाप्रतिपादनेन प्रस्तुताहारवैरस्यजननमात्रातिरिक्तः  
+कश्चिदुपकारः संभवतीति  
+अकाण्डपाण्डित्यप्रकटनताण्डवाडम्बरविडम्बितात्मनां
 </details>
 </details>
 
@@ -392,6 +478,11 @@ proclivity or tendency or taste. Desire is the fuel. Thought is the fire. If you
 Hatred also is field because it is knowable. The modification that arises in the mind when your desire is not fulfilled is called hatred.Pleasure is agreeable; peaceful; made of Sattva. This is also the field because it is knowable.Pain is disagreeable or unpleasant. It is also the field because it is knowable.Sanghata Aggregate; the combination of the body and the senses or the bundle of the 35 components of the body.Chetana Intelligence is a mental state which manifests itself in the aggregate just as fire manifests itself in a ball of iron. This is also the field because it is knowable. Chetana means consciousness and also the activity of the vital airs.Dhriti Firmness; courage; fortitude. It is a Sattvic modification of the mind.
 The body; the senses and the mind are sustained by firmness when they are depressed and agitated. The five elements are antagonistic to each other. Water destroys earth. Fire dries up water. Water puts out fire.
 Wind puts out a lamp (fire). Ether absorbs the wind. The five elements fight amongst themselves and yet they (that have a natural dislike for one another) dwell together ite amicably in the same body. Each element beautifully cooperates with the others in carrying on the common functions of the body harmoniously. Each element nourishes the other elements also with its own alities. Dhriti is firmness or the power by which these fighting elements are held in union and harmony and kept in a state of steadiness and balance. This is also the field because it is knowable.Desire and the other alities that are spoken of in this verse stand for all the alities of the mind. The field that is mentioned in the first verse has been dealth with in all its different forms in the fifth and the sixth verses.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Humility, unostentatiousness, harmlessness, forbearance, uprightness, service to the Guru, purity, steadiness, self-control, dispassion for sense-objects and absence of egoism, seeing misery and evil in birth, death, old age and sickness, non-attachment and non-identification with son, wife, home, etc., always being even-minded whether good or evil befalls, unswerving devotion to Me through the Yoga of non-separation, resorting to solitude, and aversion for company, always being devoted to spiritual knowledge, perception of the aim of the knowledge of Truth—all this is called knowledge. What is different from this is ignorance.
 </details>
 </details>
 

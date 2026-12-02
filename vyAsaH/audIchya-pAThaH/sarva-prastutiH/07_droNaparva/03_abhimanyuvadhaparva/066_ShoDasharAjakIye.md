@@ -29,6 +29,11 @@ title_full = "066 राजा गयका चरित्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Gaya, the son of Amartarayas, O Srinjaya, we hear, fell a prey to death, That king, for a hundred years, ate nothing but what remained of the libations of clarified butter poured into the sacrificial fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गयं चामूर्तरयसं मृतं सृञ्जय शुश्रुम।  
@@ -59,6 +64,11 @@ _नारदजी कहते हैं—_ सृंजय! राजा अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Agni (gratified with his proof of great devotion) offered to give him a boon. Gaya solicited the boon (desired), saying, 'I desire to have a thorough knowledge of the Vedas through ascetic penances, through practice of Brahmacharya, and of vows and rules, and through the grace of my superiors. I desire also inexhaustible wealth, through practice of the duties of my own order and without injury to others. I wish also that I may always be able to make gifts unto the Brahmanas, with devotion. Let me also procreate sons upon wives belonging to my own order and not upon others. Let me be able to give away food with devotion. Let my heart always delight in righteousness. O (Agni) thou supreme cleanser, let no impediment overtake me while I am engaged in acts for the attainment of religious merit.' Saying 'Be it so,' Agni disappeared then and there. And Gaya also, acquiring all he had asked for, subjugated his foes in fair fight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +117,11 @@ _नारदजी कहते हैं—_ सृंजय! राजा अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Gaya then performed, for a full hundred years, diverse kinds of sacrifices with profuse presents unto the Brahmanas and the vows called Chaturmasyas and others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दर्शपौर्णमासाभ्यां कालेष्वाग्रयणेन च।  
@@ -134,6 +149,11 @@ _नारदजी कहते हैं—_ सृंजय! राजा अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Every year, for a century, the king gave (unto the Brahmanas) one hundred and sixty thousand kine, ten thousand steeds, and one crore gold (nishkas) upon rising (on the completion of his sacrifices). Under every constellation also he gave away the presents ordained for each of these occasions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +183,11 @@ _नारदजी कहते हैं—_ सृंजय! राजा अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the king performed various sacrifices like another Soma or another Angiras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +234,11 @@ _नारदजी कहते हैं—_ सृंजय! राजा अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In his great Horse-sacrifice, king Gaya, making a golden earth, gave her away unto the Brahmanas. In that sacrifice, the stakes of king Gaya were exceedingly costly, being of gold, decked with gems delightful to all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जाम्बूनदमया यूपाः सर्वे रत्नपरिच्छदाः।  
@@ -228,6 +258,11 @@ _नारदजी कहते हैं—_ सृंजय! राजा अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Capable of killing every wish, Gaya gave those stakes unto well-pleased Brahmanas and other people. The diverse classes of creatures dwelling in the ocean, the woods, the islands, the rivers male and female, the waters, the towns, the provinces, and even in heaven, were all gratified with wealth and food distributed at Gaya's sacrifices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +285,11 @@ _नारदजी कहते हैं—_ सृंजय! राजा अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they all said, 'No other sacrifice can come up to this one of Gaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +315,11 @@ _नारदजी कहते हैं—_ सृंजय! राजा अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sacrificial altar of Gaya was thirty Yojanas in length, six and twenty Yojanas in width, and twenty Yojanas in height. And it was made entirely of gold, and overspread with pearls and diamonds and gems. And he gave away this altar unto the Brahmanas, as also robes and ornaments. And the munificent monarch also gave unto the Brahmanas other presents of the kind laid down (in the scriptures).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +355,11 @@ _नारदजी कहते हैं—_ सृंजय! राजा अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the completion of that sacrifice five and twenty hills of food remained untouched, and many lakes and several beautifully flowing rivulets of juicy drinks, and many heaps, besides, of robes and ornaments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र भोजनशिष्टस्य पर्वताः पञ्चविंशतिः ॥ १८ ॥  
@@ -339,6 +389,11 @@ _नारदजी कहते हैं—_ सृंजय! राजा अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in consequence of the merit of that great sacrifice, Gaya came to be well-known in the three worlds. And due to that sacrifice are the eternal Banian and the sacred Brahmasara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य प्रभावाच्च गयस्त्रिषु लोकेषु विश्रुतः।  
@@ -359,6 +414,15 @@ _नारदजी कहते हैं—_ सृंजय! राजा अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he died, O Srinjaya, who was superior to thee in respect of four cardinal virtues and who superior to thee, was, therefore, much superior to thy son, thou shouldst not, saying, 'Oh, Swaitya, Oh, Swaitya,' grieve for the latter who performed no sacrifice and made no sacrificial present.'" [^g7_7_66_1_n1] [^g7_7_66_1_n2]
+
+[^g7_7_66_1_n1]: These are the methods by which he sought knowledge of the Vedas.
+
+[^g7_7_66_1_n2]: 'Nakshatra-dakshina is explained by Nilakantha as Nakshatra vihitro-Dakshina.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -70,6 +70,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said, "Tender, possessed of a graceful presence, and deserving of every luxury as thou art, what office wilt thou, O heroic Nakula, discharge while living in the dominions of that king? Tell me all about it!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं त्वं नकुल कुर्वाणस्तत्र तात चरिष्यसि।  
@@ -122,6 +127,11 @@ _नकुल बोले—_ राजन्! मैं राजा विर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nakula said, "Under the name of Granthika, I shall become the keeper of the horses of king Virata. I have a thorough knowledge (of this work) and am skilful in tending horses. Besides, the task is agreeable to me, and I possess great skill in training and treating horses; and horses are ever dear to me as they are to thee, O king of the Kurus. At my hands even colts and mares become docile; these never become vicious in bearing a rider or drawing a car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रन्थिको नाम नाम्नाहं कर्मैतत् सुप्रियं मम।  
@@ -151,6 +161,15 @@ _नकुल बोले—_ राजन्! मैं राजा विर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those persons in the city of Virata that may enquire of me, I shall, O bull of the Bharata race, say,--Formerly I was employed by Yudhishthira in the charge of his horses. Thus disguised, O king, I shall spend my days delightfully in the city of Virata. No one will be able to discover me as I will gratify the monarch thus! [^g4_4_3_2_n1] [^g4_4_3_2_n2]
+
+[^g4_4_3_2_n1]: The sloka commencing with Adushta and ending ratheshu cha does not occur in texts except those in Bengal.
+
+[^g4_4_3_2_n2]: A difference reading is observable here. The sense, however, is the same.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +203,13 @@ _नकुल बोले—_ राजन्! मैं राजा विर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said, "How wilt thou, O Sahadeva, bear thyself before that king? And what, O child, is that which thou wilt do in order to live in disguise."
+
+Sahadeva replied, "I will become a keeper of the kine of Virata's king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेव कथं तस्य समीपे विहरिष्यसि।  
@@ -209,6 +235,11 @@ _युधिष्ठिरने सहदेवसे पूछा—_ भै
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am skilled in milking kine and taking their history as well as in taming their fierceness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोसंख्याता भविष्यामि विराटस्य महीपतेः।  
@@ -233,6 +264,11 @@ _सहदेवने कहा—_ महाराज! मैं राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Passing under the name of Tantripal, I shall perform my duties deftly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +320,11 @@ _सहदेवने कहा—_ महाराज! मैं राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let thy heart's fever be dispelled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +378,11 @@ _सहदेवने कहा—_ महाराज! मैं राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Formerly I was frequently employed to look after thy kine, and, O Lord of earth, I have a particular knowledge of that work. And, O monarch, I am well-acquainted with the nature of kine, as also with their auspicious marks and other matters relating to them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहमेवं चरिष्यामि प्रीतिरत्र हि मे सदा।  
@@ -371,6 +417,11 @@ _सहदेवने कहा—_ महाराज! मैं राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I can also discriminate bulls with auspicious marks, the scent of whose urine may make even the barren being forth child. Even thus will I live, and I always take delight in work of this kind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +475,11 @@ _युधिष्ठिर बोले—_ यह द्रुपदकुम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, no one will then be able to recognise me, and I will moreover gratify the monarch,"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माल्यगन्धानलङ्कारान् वस्त्राणि विविधानि च।  
@@ -456,6 +512,13 @@ _युधिष्ठिर बोले—_ यह द्रुपदकुम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira said, "This is our beloved wife dearer to us than our lives. Verily, she deserveth to be cherished by us like a mother, and regarded like an elder sister. Unacquainted as she is with any kind of womanly work, what office will Krishna, the daughter of Drupada, perform? Delicate and young, she is a princess of great repute. Devoted to her lords, and eminently virtuous, also, how will she live? Since her birth, she hath enjoyed only garlands and perfume? and ornaments and costly robes."
+
+Draupadi replied, "There is a class of persons called Sairindhris, who enter the services of other. Other females, however (that are respectable) do not do so. Of this class there are some. I shall give myself out as a Sairindhri, skilled in dressing hair. And, O Bharata, on being questioned by the king, I shall say that I served as a waiting woman of Draupadi in Yudhishthira's household. I shall thus pass my days in disguise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +563,11 @@ _द्रौपदीने कहा—_ भारत! इस जगत्‌�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And I shall serve the famous Sudeshna, the wife of the king. Surely, obtaining me she will cherish me (duly).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मगुप्ता चरिष्यामि यन्मां त्वं परिपृच्छसि ॥ २० ॥  
@@ -534,6 +602,15 @@ _द्रौपदीने कहा—_ भारत! इस जगत्‌�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not grieve so, O king." [^g4_4_3_6_n1]
+
+[^g4_4_3_6_n1]: An independent female artisan working in another person's house.--Wilson.
+
+"Yudhishthira said, "O Krishna, thou speakest well. But O fair girl, thou wert born in a respectable family.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कल्याणं भाषसे कृष्णे  
@@ -562,6 +639,11 @@ _युधिष्ठिर बोले—_ कृष्णे! तुमन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Chaste as thou art, and always engaged in observing virtuous vows, thou knowest not what is sin. Do thou, therefore, conduct thyself in such a way that sinful men of evil hearts may not be gladdened by gazing at thee."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

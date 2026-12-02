@@ -27,6 +27,7 @@ title = "22 न मे"
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः - मूलम्</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.22॥
@@ -37,6 +38,7 @@ title = "22 न मे"
 
 इत्य् उच्यते "न मे पार्थ" इत्यादि-श्लोक-त्रयेण।  
 </details>
+
 
 ॥3.22॥**न मे** सर्वेश्वरस्य +अवाप्तसमस्तकामस्य सर्वज्ञस्य सत्यसङ्कल्पस्य  
 
@@ -72,6 +74,7 @@ title = "22 न मे"
 इत्याशयः।
 </details>
 
+
 **त्रिषु लोकेषु** देव-मनुष्यादि-रूपेण स्वच्छन्दतो वर्तमानस्य  
 किञ्चिद् अपि **कर्तव्यम् अस्ति**  
 
@@ -93,6 +96,7 @@ title = "22 न मे"
 इति। 
 </details>
 
+
 यतः **अनवाप्तं** कर्मणा अवाप्तव्यं न किञ्चिद् अप्य् अस्ति।  
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -102,6 +106,7 @@ title = "22 न मे"
 उत्तर-श्लोक-पर्यालोचन-सिद्धं प्रयोजनम् आह —  
 "अथापि लोक-रक्षायै" इति।  
 </details>
+
 
 अथापि लोक-रक्षायै **कर्मण्य् एव वर्ते।**
 
@@ -128,6 +133,11 @@ title = "22 न मे"
 <details><summary>आदिदेवानन्दः</summary>
 
 3.22 For Me, who is the Lord of all, who has all desires fulfilled, who is omniscient, whose will is always true, and who, at My own will, remains in the three worlds in the forms of gods, men and such other beings, there is nothing whatever to achieve. Therefore though there is for Me nothing 'unacired', i.e., nothing yet to be acired by work, I go on working for the protection of the world.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'In all the three worlds,footnote{The "three worlds" is a world-conception. Richard Garbe in his address before the Philological Congress at Chicago, 1893, says: "It may be here remarked, by the way, that the Pythagoreans, and Ocellus in particular, distinguish as parts of the world, the heaven, the earth, and the interval between them, which they term, lofty and aërial." . . . . . "Pythagoras, as after him Ocellus, peoples the middle or aërial region with demons, as heaven with Gods, and the earth with men. Here again they agree precisely with the Hindus, who place the Gods above, man beneath, and spiritual creatures flitting unseen, in the intermediate regions."} Pārtha!footnote{See note 1, p. 15.} naught is there (binding) for Me to do; naught is there not gained or to gain. Yet I am in work.'
 </details>
 </details>
 
@@ -193,9 +203,27 @@ in action.
 मत्समोऽहमिव वर्तितुमर्हसीति दर्शयति।
 </details>
 
+
 <details><summary>रामरायः - २२</summary>
 
 नेति। हे पार्थ, मे त्रिषु लोकेषु किञ्चन कर्तव्यं नास्ति; अनवाप्तमवाप्तव्यं च किञ्चन मे नास्ति। कर्मण्येव वर्ते च। मां किमिति। मद्दृष्टान्तेन लोकसङ्ग्रहकर्तव्यतायां विषये तव वर्तमाना विप्रतिपत्तिः स्वयमेव निराकरणीयेत्यर्थः। अप्राप्तस्य प्राप्त्यर्थं लोकाः कर्म कुर्व- न्तीति प्रसिद्धम् , स्वर्गाद्यर्थं ज्योतिष्टोमादौ लोकानां प्रवृत्तिदर्शनात्। अवाप्तसमस्तकामः परिपूर्णो भगवान् वासुदेवस्तु कमर्थमुद्दिश्य कर्मणि प्रवर्तेत? न कमपि। तथापि कर्मणि वर्तत एव वासुदेवो लोकसङ्ग्रहार्थमित्यर्थः॥२२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I have nothing whatsoever to achieve in the three worlds, O son of Prithâ, nor is there anything unattained that should be attained; yet I engage in action.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+न मे इति । हे पार्थ, षड्गुणैश्वर्यसंपन्नस्यावाप्तसर्वकामस्य सर्वेश्वरस्य मे यत्किंचित्कार्यमाप्तव्यमर्थमुद्दिश्य कर्तव्यं कर्म नास्ति, तत्कुतः अनवाप्तमप्राप्तं सत् मम क्रिययाऽवाप्तव्यं प्राप्तव्यं वस्तु किंचिदपि त्रिषु लोकेषु न विद्यते । गृहस्वामिनो गृहस्थद्रव्यवद्ब्रह्माण्डस्थं सर्वं वस्तु ब्रह्माण्डस्वामिनो मे प्राप्तमेव भवति नतु प्राप्तव्यं किंचिदस्ति, एवं महाभाग्यवैराग्यज्ञानसमृद्धोऽप्यहं लोकसंग्रहात्मके कर्मणि वर्ते एव हि । चकारो ह्यर्थः । मम वैदिके लौकिके च कर्मणि प्रवर्तनं भवतां प्रत्यक्षसिद्धमिति हिः प्रसिद्धिबोधनार्थः ।  
+ननु सर्वेश्वरस्य तव लोकसंग्रहोऽपि न कर्तव्यः अनर्थाभावादित्याशङ्क्य, न । ‘अश्रेष्ठः श्रेष्ठानुसारी’ इति न्यायेन सर्वज्ञोऽयं कृष्ण इति सर्वे मदनुसारिणो भवन्ति । मय्यकर्मणि सति सर्वेऽप्यकर्माणो भवेयुस्तेन लोकक्षतिरुत्पद्यते । अतः कर्म मम कर्तव्यमेवेत्याशयेनाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न म इति । हे पार्थ ! वाग्गोचरनिराकारपरब्रह्मस्वरूपो ऽहमेवेति सर्ववेदान्तप्रसिद्धत्वेन ज्ञानिभिः भावनीयस्य परमेश्वरस्य मे मम त्रिषु लोकेषु तदुपलक्षितेष्वनन्तकोटिब्रह्माण्डेषु किंचनाण्वपि न कर्तव्यं कर्मास्ति, स्वेतरकलनाऽभावात्; ‘निरस्ताविद्यातमोमोहो ऽहमेव’ इति श्रुतेः । अनवाप्तावाप्तये त्वया ऽपि किंचित्कर्तव्यं स्यादिति तत्राह—नेति । अनवाप्तं सदवाप्तव्यं प्रापणीयं न मे वस्तुजातमस्ति, अवाप्तसमस्तकामत्वात् ; ‘आत्मकाम आप्तकामो निष्कामो जीर्णकामः’ इत्यादिश्रुतेः । तव आप्तकामत्वेन कर्मणो ऽकिंचित्करत्वात् त्वया ऽपि कर्म नानुष्ठेयमिति तत्राह—वर्त इति । कर्मकरणाकरणाभ्यामभ्युदयप्रत्यवायाभावे ऽपि त्वादृशलोकस्योन्मार्गनिरसनाय स्वनिःश्वासभूतश्रुतिस्मृतिचोदिते नित्यादिकर्मणि प्राकृतलोकवद्वर्त एव च, ‘एष सेतुर्विधरण एषां लोकानामसंभेदाय꣡’ इति श्रुतेः । अवधारणचकाराभ्यामेवं कर्मणि वर्तमानं मां न पश्यसि किमिति द्योत्यते ।  
+ईश्वरप्रसादतो झटिति सम्यग्ज्ञानार्थं खलु लोकसंग्रहाय कर्मानुष्ठानम् । तव सम्यग्ज्ञानप्राप्त्येश्वरत्वात् त्वया लोकसंग्रहार्थं कर्म न कर्तव्यमिति तत्राह—
 </details>
 </details>
 
@@ -213,6 +241,21 @@ in action.
 
 ॥3.22॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Nothing, O Partha there is for Me to do; in the three worlds there is nothing unattained that might be attained; still I am actually at work.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+"ममैव केवलं नास्ति केनाप्यर्थस्तथाप्यहम् .  
+कर्मकृल्लोकरक्षायै तस्मात्कुर्वीत मत्परः .." इति कृष्णसंहितायाम् .  
+"रक्षया वाऽथ सृष्ट्या वा संहृत्यादेर्न तु क्वचित् .  
+अर्थो विष्णोस्तथाप्येष स्वभावात्सर्वकर्मकृत् ..  
+मत्तो नृत्तादिकं यद्वत्कुर्यात्सुखविशेषतः .  
+परमानन्दरूपत्वात् कुर्याद्विष्णुस्तथैव तु .." इति बर्कश्रुतिः .. २२-२६ ..
+</details>
 </details>
 
 </div>
@@ -228,6 +271,20 @@ in action.
 <details><summary>शङ्करनारायणः</summary>
 
 3.21-22 Yad yad acarati etc. Na me etc. The Bhagavat cities Himself as an example to illustrate the idea that to favour the world is the \[only\] purpose for such a person to exert in action, eventhough he has already attained whatever is to be attained, and is fully satisfied in his mind.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किञ्चन ।  
+नानवाप्तमवाप्तव्यं प्रवर्तेऽथच कर्मणि ॥ २२ ॥
+
+हे पार्थ मम स्वार्थसाधनतया कर्तव्यं कार्यं न किञ्चित्  
+अस्ति यस्मात् त्रिषु लोकेषु समस्ते जगति अनवाप्तं  
+पूर्वमनासादितमिदानीम् अवाप्तव्यं स्वेच्छापूरणाय लब्धव्यं  
+न किञ्चिदस्ति । अलब्धलाभार्थे हि सर्वः कश्चित् स्वकार्यमारभते,  
+मम तु यथाप्रतिपादिततत्त्वज्ञाननिष्ठाप्रतिष्ठितप्रज्ञस्य न किञ्चित्  
+प्राप्यमस्ति । अतश्च तादृशोऽपि सन् लोकवत् कर्मणि शास्त्रविहिते प्रवर्ते  
+सततमुद्युक्तो भवामि । अनेन
 </details>
 </details>
 
@@ -298,6 +355,18 @@ in action.
 (duty); त्रिषु in the three; लोकेषु worlds; किञ्चन anything; न not;
 अनवाप्तम् unattained; अवाप्तव्यम् to be attained; वर्ते am; एव also; च
 and; कर्मणि in action.Commentary I am the Lord of the universe and therefore I have no personal grounds to engage. Myself in action. I have nothing to achieve as I have all divine wealth; as the wealth of the universe is Mine; and yet I engage Myself in action.Why do you not follow My example Why do you not endeavour to prevent the masses from following the wrong path by setting an example yourself If you set an example; people will follow you as you are a leader with noble alities.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I have no duty to perform, O Pārtha,footnote{Son of Pṛthā or Kuntī, i.e., Arjuna.} (Arjuna) nor is there anything in the three worlds unattained which is to be attained, still I am engaged in action.
+</details>
+
+<details><summary>Telang</summary>
+
+There is nothing, O son of Prithâ!
+
+for me to do in (all) the three worlds, nothing to acquire which has not been acquired. Still I do engage in action.
 </details>
 </details>
 

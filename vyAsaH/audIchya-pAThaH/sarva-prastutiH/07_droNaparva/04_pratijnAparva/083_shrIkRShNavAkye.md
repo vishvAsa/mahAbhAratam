@@ -29,6 +29,11 @@ title_full = "083 अर्जुनकी प्रतिज्ञाको स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Then king Yudhishthira, the son of Kunti, saluting Devaki's son Janardana, and cheerfully addressed him saying 'Hast thou passed the night happily, O slayer of Madhu?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा प्रतिनन्द्य जनार्दनम्।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Are all thy perceptions clear, O thou of unfading glory?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखेन रजनी व्युष्टा कच्चित् ते मधुसूदन।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vasudeva also made similar enquiries of Yudhishthira. Then the orderly came and represented that the other Kshatriya warriors were waiting to be introduced.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Commanded by the king, the man introduced that concourse of heroes, consisting of Virata and Bhimasena and Dhrishtadyumna and Satyaki, and Dhrishtaketu, the ruler of the Chedis, and the mighty car-warriors, Drupada, and Sikhandin, and the twins (Nakula and Sahadeva), and Chekitana, and the ruler of the Kalikayas, and Yuyutsu, of Kuru's race, and Uttamaujas of the Panchalas, 'and Yudhamanyu, and Suvahu, and the (five) sons of Draupadi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातश्च राज्ञा स प्रावेशयत तं जनम्।  
@@ -122,6 +142,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These and many other Kshatriyas, approaching that high-souled bull among the Kshatriyas, sat down on excellent seats.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च बहवः क्षत्रियाः क्षत्रियर्षभम्।  
@@ -142,6 +167,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those mighty and high-souled heroes of great splendour viz., Krishna and Yuyudhana, both sat on the same seat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकस्मिन्नासने वीरावुपविष्टौ महाबलौ ।  
@@ -161,6 +191,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then in the hearing of them all, Yudhishthira addressing the lotus-eyed slayer of Madhu, and said unto him these sweet words: 'Relying on thee alone, we, like the celestial one, the deity of a thousand eyes, seek, victory in battle and eternal happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +237,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art aware, O Krishna, of the deprivation of our kingdom, our exile at the hands of the foe, and all our diverse woes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि राज्यविनाशं च द्विषद्भिश्च निराक्रियाम्।  
@@ -226,6 +266,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lord of all, O thou that art compassionate unto those that are devoted to thee, upon thee wholly rests the happiness of us all and our very existence, O slayer of Madhu! O thou of Vrishni's race, do that by which my heart may ever rest on thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +297,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do also that, O Lord, by which the proposed vow of Arjuna may be realised. O, rescue us today from this ocean of grief and rage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथा कुरु वार्ष्णेय यथा त्वयि मनो मम।  
@@ -271,6 +321,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Madhava, become thou today a boat unto us that are desirous of crossing (that ocean).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +347,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The car-warriors desirous of slaying the foe cannot, in battle, do that (for the success of his object) which, O Krishna, the car-driver can do, if he exerts himself carefully.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि तत् कुरुते संख्ये रथी रिपुवधोद्यतः।  
@@ -311,6 +371,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Janardana, as thou always savest the Vrishnis in all calamities, even so it behoveth thee to save us from this distress, O mighty-armed one!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +408,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bearer of the conch, discus, and mace, rescue the sons of Pandu sunk in the fathomless and boatless Kuru-ocean, by becoming a boat unto them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमगाधेऽप्लवे मग्नान् पाण्डवान् कुरुसागरे।  
@@ -362,6 +432,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I bow to thee, O God of the lord of the gods, O thou that art eternal, O supreme Destroyer, O Vishnu, O Jishnu, O Hari, O Krishna, O Vaikuntha, O best of mate beings!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +463,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Narada described thee as that ancient and best of Rishis (called Narayana) that giveth boons, that beareth the bow Saranga, and that is the foremost of all. O Madhava, make those words true.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदस्त्वां समाचख्यौ पुराणमृषिसत्तमम् ।  
@@ -407,6 +487,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed in the midst of that assembly by king Yudhishthira the just, Kesava, that foremost of speakers, replied unto Yudhishthira in a voice deep as that of clouds charged with rain, saying, 'In all the worlds including that of the celestials, there is no bowman equal to Dhananjaya, the son of Pritha! Possessed of great energy. accomplished in weapons, of great prowess and great strength, celebrated in battle, ever wrathful, and of great energy, Arjuna is the foremost of men. Youthful in years bull-necked, and of long arms, he is endued with great strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +517,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Treading like a lion or a bull, and exceedingly beautiful he will slay all thy foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +595,11 @@ _श्रीकृष्ण बोले—_ राजन्! देवता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards myself, I will do that by which Arjuna, the son of Kunti, may be able to consume the troops of Dhritarashtra's son like a swelling conflagration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं च तत् करिष्यामि यथा कुन्तीसुतोऽर्जुनः।  
@@ -525,6 +620,11 @@ _श्रीकृष्ण बोले—_ राजन्! देवता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This very day, Arjuna will, by his arrows despatch that vile wretch of sinful deeds, that slayer of Subhadra's son, (viz., Jayadratha), to that road from which no traveller comes back.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य तं पापकर्माणं क्षुद्रं सौभद्रघातिनम्।  
@@ -544,6 +644,11 @@ _श्रीकृष्ण बोले—_ राजन्! देवता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Today vultures and hawks and furious jackals and other carnivorous creatures will feed on his flesh.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +676,11 @@ _श्रीकृष्ण बोले—_ राजन्! देवता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Yudhishthira, if even all the gods with Indra become his protectors today, Jayadratha will still, slain in the thick of battle, repair to Yama's capital.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यस्य देवा गोप्तारः सेन्द्राः सर्वे तथाप्यसौ।  
@@ -590,6 +700,11 @@ _श्रीकृष्ण बोले—_ राजन्! देवता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having slain the ruler of the Sindhus, Jishnu will come to thee (in the evening). Dispel thy grief and the fever (of thy heart), O king, and be thou graced with prosperity.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

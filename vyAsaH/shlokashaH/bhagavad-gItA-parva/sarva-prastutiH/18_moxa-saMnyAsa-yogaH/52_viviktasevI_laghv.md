@@ -45,6 +45,11 @@ title = "52 विविक्तसेवी लघ्वाशी"
 (tendencies) which nourish (egoism), and the resulting pride, desire,
 wrath and possessiveness. 'With no feeling of mine' means free from the notion that what does not belong to oneself belongs to oneself; 'Who is tranil' means, who finds sole happiness in experiencing the self. One who has become like this and performs the Yoga of meditation becomes worthy for the state of Brahman. The meaning is that, freed from all bonds, he experiences the self as It really is.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'With solitude selected; on light diet living; in speech, body and will governed; to Dhyāna-Yoga ever devoted, to dispassion wedded.;
+</details>
 </details>
 
 </div>
@@ -152,9 +157,27 @@ longing for objects seen or unseen-. Further,
 स्पृहाविरोधि चित्तपरिणामं समुपाश्रितः सम्यङ्निश्चलत्वेन नित्यमाश्रितः।
 </details>
 
+
 <details><summary>रामरायः - ५२</summary>
 
 विविक्तेति। विविक्ता विजनाः पूताश्च। लघ्वाशी स्वल्पाहार इत्येतत्। ननु किमर्थं विविक्तसेवालघ्वशनयोर्ग्रहणम्? अत आह—निद्रादीति। पत्तनादिजनसहितदेशसेवया ग्राम्यकथाप्रसङ्गः स्यात् ; सुरूपसुगन्ध्यादिद्रव्यदर्शनाच्चित्तेन्द्रियविक्षेपश्च स्यात्। बह्वशनात्तु निद्रामदादयः स्युरिति भावः। यतेति। वाङ्नियमः कायनियमो मानसनियमश्चेति नियमत्रयमस्यावश्यकं वाचिककायिक- मानसिकव्यापारनिवृत्त्यर्थम्। ततश्च मौनी जितासनो जितमानसश्च भूत्वेति सिद्धम्। अत एवाह—एवमुपरतसर्वकरणः सन्निति। उपरतानि निर्व्यापाराणि सर्वाण्यन्तर्बहिःस्थानि करणानि मनइन्द्रियाणि यस्य स तथोक्तः। ध्यानयोगौ परौ यस्य स ध्यानयोगपरः। परशब्दश्चात्र लक्षणया कर्तव्यपर इत्याह—परत्वेनेति। उत्कृष्टं हि कर्तव्यमिति मन्यते लोकः। योगशब्दार्थमाह—आत्मेति। आत्मनि विषये चित्तस्य यदेकाग्रीकरणं तद् योग इत्युच्यते। नित्यं सदाऽपि ध्यानयोगपरः। सर्वदाऽपि ध्यानयोगावेवास्य कर्तव्यौ, न तु मन्त्र- जपादिकमिति भावः। तदेवाह—नित्यग्रहणमिति। नित्यमिति पदं काकाक्षिन्यायेन वैराग्येऽप्यन्वेतीत्याह—नित्यमेवेति। न तु कदा- चिदपि दृष्टेष्वदृष्टेषु चेष्टेषु विषयेषु रागः कर्तव्य इत्यर्थः॥५२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Resorting to a sequestered spot, eating but little, speech and body and mind subdued, always engaged in meditation and concentration, endued with dispassion;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+विविक्तसेवीति । विविक्तसेवी विविक्तान् विजनानेव देशानरण्यनदीपुलिनगिरिकंदरगुहादीन् चित्तप्रसादतदेकाग्रतासिद्ध्यर्थं सेवितुं शीलमस्यास्तीति विविक्तसेवी सर्वदा भवेन्निदिध्यासुर्यतिः । तथा लघ्वाशी च स्याल्लघु यथा तथाशितुं शीलमस्यास्तीति लघ्वाशी । लघ्वशनशीलस्यैव नैश्चल्येन समाधिनिष्ठासंभवात् । यद्वा लघु गुरुत्वरहितद्रव्यमश्नीयादिति लघ्वाशी । लघुपदं हितमितमेध्यानामप्युपलक्षणम् । तेन लघु हितं मितं मेध्यं चान्नम्नीयान्निदिध्यासुर्यतिरिरित सिद्धम् । यतवाक्कायमानसश्च भवेत् । यतानि संयतानि सम्यङ् निरुद्धानि बाह्यप्रवृत्तेः सम्यग्विमुखीकृतानि वाक्कायमानसानि येन स यतवाक्कायमानसः । विषयचिन्तनेन मनः स्थूलमेव भवति नतु तनुत्वं गच्छति, वासना च प्रवर्धते, मनोनाशाय वासनाक्षयाय क्रियमाणः समाधिर्गजस्नानवन्निष्फल एव भवति । ततः सदा विषयचिन्तारहित्येन भवितव्यम् । तथा वाक्प्रवृत्त्या त्वमहमदमद इत्यादिविपरीतप्रत्यया न विनश्यन्ति, द्वैतमेव प्रवर्धते रोगिणोऽपथ्येन रोगवृद्धिवत् । ततः सदा मौनेन भवितव्यम् । कायेन कर्मसु प्रवृत्त्या कर्तृतादात्म्यं कर्मवासना स समाधिकाले कायचलनेन मनसश्चेन्द्रियाणां च चलनं समाधिविघ्नश्च भवति यतस्ततो वासनाक्षयाय मनोनाशाय च प्रवृत्तस्य यतेर्विषयाननुसंधानेन मौनेन नैष्कर्म्येण च सर्वदा भवितव्यमित्युच्यते यतवाक्कायमानस इति । एतत्सिद्धये हेतुमाह—वैराग्यमिति । दृश्ये मिथ्यात्वबुद्ध्या तुच्छत्वबुद्ध्या च भोक्तुमनुसंधातुं च विषयेभ्यो विगता निर्गतो राग इच्छा यस्य स विरागस्तस्य भावो वैराग्यं सर्वत्रेच्छाराहित्यं नित्यमविच्छिन्नं समुपाश्रितः सन् । एवं शुद्धबुद्धित्वादिसाधनयुक्तो ब्रह्मविद्यतिर्नित्यं निरन्तरम् । नित्यमिति विशेषणं देहलीदीपन्यायेनोभयत्र संबध्यते । नित्यपदं निदिध्यासोरनुष्ठानान्तराभावसूचनार्थम् । ततः सर्वदा ध्यानयोगपरः ध्यानं च योगश्च ध्यानयोगौ तत्र परो ध्यानयोगपरः । प्रत्यगभिन्ने सच्चिदानन्दैकरसे निर्विशेषेऽद्वितीये परे ब्रह्मण्यधिष्ठाने आरोपितनामरूपादिविजातीयप्रत्ययतिरस्कारपूर्वकं बहिरन्तः सर्वत्र ब्रह्ममात्रैकविषयाणां सत्प्रत्ययानां प्रत्यग्भावापन्नया वृत्त्या निरन्तरतैलधारावदविच्छिन्नया यत्प्रवाहीकरणं तद्ध्यानम् । विजातीयप्रत्ययानन्तरितानां केवलसत्प्रत्ययानामेव चिरकालनित्यनिरन्तराभ्यासवशाद्विक्षेपकाणां वासनानां संक्षये सति तनुतां गताया बुद्धिवृत्तेर्ब्रह्मणि ब्रह्माकारेण निवातस्थलदीपवद्यो निश्चलीभावः स एव योगस्तयोर्ध्यानयोगयोरोक्तलक्षणयोर्नित्यं परः सन् तद्ध्यानयोगनिष्ठासंपन्न एव यतिः परिपक्वज्ञानो भवतीत्यर्थः ।  
+एवं बहुकालं निरन्तरसमाधिनिष्ठामेव कुर्वतो ब्रह्मविद्यतेः समाध्यग्निनिर्दग्धाशेषवासनाग्रन्थेर्निःशेषनिवृत्तविपरीतभावस्य सम्यक्परिपक्वविज्ञानसिद्धेः फलमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+विविक्तेति । विविक्तदेशान् नदीपुलिनगिरिकंदरादीन् सेवितुं शीलमस्येति विविक्तसेवी लध्वशनमशितुं शीलमस्येति लघ्वाशी विविक्तसेवालध्वशनाभ्यां वाक् च कायश्च मानसं च वाक्कायमानसानि यतानि संयतानि यस्य सो ऽयं यतवाक्कायमानसः सन् ध्यानं प्रत्यगभेदेन ब्रह्मानुसंधानं तत्रैव मनएकाग्रीकरणं योगः, तौ ध्यानयोगौ परत्वेन कर्तव्यौ यस्य सः ध्यानयोगपरायणो भूत्वा दृष्टादृष्टविषयेषु विरागस्य भावो वैराग्यं वैतृष्ण्यं नित्यं सम्यगुपाश्रितः सन् ब्रह्मभूयाय कल्पत इत्यर्थः ।  
+ततः किमिति तत्राह—
 </details>
 </details>
 
@@ -171,6 +194,11 @@ longing for objects seen or unseen-. Further,
 <details><summary>जयतीर्थः</summary>
 
 ॥18.52॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Dwelling in solitude, living upon small fare, exercising control over speech, body and mind, being always bent upon practising meditation, which is the means, having be taken himself to Vairagya.
 </details>
 </details>
 
@@ -273,6 +301,16 @@ in a cave or on the seashore or in a jungle. During the Christmas and Easter hol
 Meditate on the Self or on the Lord Hari with four hands; or on Lord Krishna; Rama or Siva. Be regular in your meditation and gradually increase the period of meditation from 15 minutes to 3 or 6 hours at a sitting. If you are a wholetimed aspirant; spend the whole time in meditation. If you are not able to do this; do Likhita Japa (writing the Mantra) and Kirtan (singing the Names and glories of the Lord). Study religious books in the interval. Only advanced aspirants can meditate for a long time. Watch the mind and cultivate dispassion. Energy will leak out through the senses if you are careless and nonvigilant. If energy leaks out; you cannot have good meditation. Dispassion is indifference to sensual enjoyments herein and hereafter; absence of desire for visible and invisible objects. You must have steady; lasting and sustained dispassion. It should not wane. It should be a constant attitude of the mind. You must be fully established in dispassion.In doing the Anushthana for 40 days live on milk and fruits or light diet.
 Take only 3 or 4 articles of food. Take one meal only. Sleep on the floor. Observe celibacy and the vow of silence. Do not come out of the room. Speak little if you do not observe perfect silence. Do the Anushthana on the banks of the Ganga or any sacred river. Try to do one or several Purascharanas of your Ishta Mantra. If there are five letters
 (syllables in English) in the Mantra; 500;000 repetitions of the Mantra will constitute one Purascharana.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Resorting to a sequestered place, eating little, controlled in speech, body and mind, always devoted to the Yoga of contemplation. cultivating dispassion.
+</details>
+
+<details><summary>Telang</summary>
+
+A man possessed of a pure understanding, controlling his self by courage, discarding sound and other objects of sense, casting off affection and aversion; who frequents clean places, who eats little, whose speech, body, and mind are restrained, who is always intent on meditation and mental abstraction, and has recourse to unconcern, who abandoning egoism, stubbornness, arrogance, desire, anger, and (all) belongings, has no (thought that this or that is) mine, and who is tranquil, becomes fit for assimilation with the Brahman.
 </details>
 </details>
 

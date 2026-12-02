@@ -109,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रीडन्तीनां तु कन्यानां वने चैत्ररथोपमे।  
@@ -135,6 +140,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sukra continued, 'Know, then, O Devayani, that he that mindeth not the evil speeches of others, conquereth everything! The wise say that he is a true charioteer who without slackening holdeth tightly the reins of his horses. He, therefore, is the true man that subdueth, without indulging in his rising wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +176,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 7–8)</summary>
+
+Know thou, O Devayani, that by him is everything conquered, who calmly subdueth his rising anger.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तयोर्मिथस्तत्र विरोधः समजायत ।  
@@ -175,6 +190,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजेन्द्र! उस समय वस्त्रोंकी अदला-बदलीको लेकर देवयानी और शर्मिष्ठा दोनोंमें वहाँ परस्पर बड़ा भारी विरोध खड़ा हो गया॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सः इन्द्रः ।
 </details>
 </details>
 
@@ -206,6 +226,11 @@ _देवयानी बोली—_ अरी दानवकी बेट�
 
 समुदाचरः सदाचारः ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समुदाचारहीनाया इत्यत्र सं सम्यक् उत् उत्कृष्ट आचारः समुदाचारः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +245,11 @@ _देवयानी बोली—_ अरी दानवकी बेट�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 9–10)</summary>
+
+He is regarded as a man who by having recourse to forgiveness, shaketh off his rising anger like a snake casting off its slough He that suppresseth his anger, he that regardeth not the evil speeches of others, he that becometh not angry, though there be cause, certainly acquireth the four objects for which we live (viz., virtue, profit, desire, and salvation) Between him that performeth without fatigue sacrifices every month for a hundred years, and him that never feeleth angry at anything, he that feeleth not wrath is certainly the higher. Boys and girls, unable to distinguish between right and wrong, quarrel with each other. The wise never imitate them.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +299,12 @@ _शर्मिष्ठाने कहा—_ अरी! मेरे पि�
 
 आदुन्वस्वेति । ‘अत्र यथा इन्द्रेण युजातरुषेमवृत्रमित्यत्र उः सिप्शप् चेतिबहुलं छन्दसीति बाहुलकाद्विकरणत्रयम् । एवमिहाप्यार्षत्वात् श्नुः शप् चेतिविकरणद्वयम् । आदुन्वस्व आभिमुख्येन वक्षस्ताडनादिना सन्ताम्पं प्राप्नुहि । विदुन्वस्व पांसुषु लुण्ठनादिना । द्रुह्य द्रोहं चिरकालिकं क्रोधं कुरु । कुप्यस्व सद्यः परानिष्टफलो यत्नः कोपस्तं कुरु । रिक्ता दरिद्रा ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आधून्वस्व विधून्वस्व इत्यत्र आ समन्तात् धून्वस्व हस्तादिकं भवत्यः पश्यन्तु भवत्यः पश्यन्त्विति चालय । विधून्वस्व मां प्रत्येव वि वैपरीत्येन चालय । प्रतियोद्धारं त्वां प्रति योद्धारं ब्राह्मणकन्यास मूहमेव त्वं लप्स्यसे । तव समानस्कन्धया विप्रकन्या कलहं कुरु । अहं तु  
+राजकन्या त्वां न गणयामीति योजना । द्रुह्य द्रोहं कुरु । कुप्य कोपं कुरु । इति लोटि मध्यमपुरुषैकवचनम् । अत एव हे भिक्षुकीति सम्बुद्धिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -305,6 +341,11 @@ _शर्मिष्ठाने कहा—_ अरी! मेरे पि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 12–19)</summary>
+
+Devayani, on hearing this speech of her father, said, 'O father, I know, also what the difference is between anger and forgiveness as regards the power of each.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुच्छ्रयं देवयानीं गतां सक्तां च वाससि ॥ १२ ॥  
@@ -320,6 +361,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रतियोद्धारं प्रहर्तारं शत्रुं मामेव । समुच्छ्रयं सत्यवचनेन महत्त्वम् ॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शर्मिष्ठा प्राक्षिपत्कूप इत्यत्र देवयानीमिति योग्यपदाध्याहारः ।
 </details>
 </details>
 
@@ -371,6 +417,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 युग्याः रथवाहकाः । हयाः केवलाश्वाः । उदकं पीयतेऽस्मादिति उदपानं कूपम्॥१५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+श्रान्तयुग्यहय इत्यत्र श्रान्ताः युग्याः रथयुगयोग्याः हया यस्य स तथोक्तः ।
 </details>
 </details>
 
@@ -539,6 +590,11 @@ _ययातिने कहा—_ भद्रे! मैं राजा न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But when a disciple behaveth disrespectfully, he should never be forgiven by the preceptor if the latter is really desirous of benefiting the former.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष मे दक्षिणो राजन् पाणिस्ताम्रनखाङ्‌गुलिः ॥ २० ॥  
@@ -583,6 +639,11 @@ _ययातिने कहा—_ भद्रे! मैं राजा न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, I do not desire to live any longer in a country where evil behaviour is at a premium.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामथो ब्राह्मणीं राजा विज्ञाय नहुषात्मजः ॥ २२ ॥  
@@ -615,6 +676,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अवटात् गर्तात् ॥२३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उज्जहार ततोऽवटात् इत्यत्र अवटात् भूगर्तरूपात् कूपात् । २ऽगर्तावटी भुवि श्वभ्रे सरन्ध्रे सुषिरं त्रिषुऽ इत्यमरः ।
 </details>
 </details>
 
@@ -656,6 +722,11 @@ _देवयानी बोली—_ नरेश्वर! यदि तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 24–34)</summary>
+
+The wise man desirous of good, should not dwell among those sinfully inclined men who always speak ill of good behaviour and high birth. But there should one live,--indeed, that hath been said to be the best of dwelling places,--where good behaviour and purity of birth are known and respected.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +877,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 नियच्छन्ति प्रयच्छन्ति । आत्मदोषैर्हेतुभिः स्वकर्मभिरेव सुखदुःखे जनात्प्राप्येते न तु जनस्यापराध इत्यर्थः ॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आचष्ट ते महाप्राज्ञ इत्यत्र शर्मिष्ठया निमित्तेन वने वन एव गता अस्मीति देवयानी ते आचष्टेति योजना ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -916,6 +992,11 @@ _देवयानी बोली—_ पिताजी! मुझे अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 35–37)</summary>
+
+The cruel words uttered by Vrishaparvan's daughter burn my heart even as men, desirous of kindling a fire, burn the dry fuel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं मामाह शर्मिष्ठा दुहिता वृषपर्वणः।  
@@ -950,6 +1031,11 @@ _देवयानी बोली—_ पिताजी! मुझे अप�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तात! यदि सचमुच मैं स्तुति करनेवाले और दान लेनेवालेकी बेटी हूँ, तो मैं शर्मिष्ठाको अपनी सेवाओंद्वारा प्रसन्न करूँगी। यह बात मैंने अपनी सखीसे कह दी थी॥३६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इत्युक्ता हि सखी मया इत्यत्र सखी शर्मिष्ठायाः सखी यद्येवं तर्हि शर्मिष्ठां प्रसादयिष्य इति हे तात मया उक्ता । शर्मिष्ठां प्रत्येव वक्तुं भीतया तत्सखीमाहूयेत्थमुक्तमिति भावः ।
 </details>
 </details>
 
@@ -1006,6 +1092,11 @@ _शुक्राचार्यने कहा—_ देवयानी! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 38–39)</summary>
+
+I do not think anything more miserable for a man in the three worlds than to adore one's enemies blessed with good fortune, himself possessing none.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृषपर्वैव तद् वेद शक्रो राजा च नाहुषः।  
@@ -1020,6 +1111,14 @@ _शुक्राचार्यने कहा—_ देवयानी! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 नाहुषो ययातिः । मम ऐश्वरं निर्द्वन्द्वमप्रतिपक्षं बलमस्ति ॥३८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अचिन्त्यं ब्रह्म कल्याणि इत्यत्र हे कल्याणि एषोऽहम् अचिन्त्यं क्षत्रियादिभिश्चिन्तयितुमप्यशक्यं ब्रह्म ब्राह्मणोऽस्मि । अतो वृषपर्णाऐव मत्सेवा कर्तव्या । अहं तु मत्तोऽपि नीचस्य तस्य गायी वन्दिकश्च न । परं ब्रह्मास्मीत्यर्थस्तु वृषपर्वणोऽपि साम्यात् न प्रकृतोपयोगी । निर्द्वन्द्वं प्रतिद्वन्द्वरहितम्, असदृशमिति यावत् । ऐश्वरम् ईश्वरप्रतिपादकम् अचिन्त्यम् अनन्तत्वाच्चिन्तयितुमशक्यम् । ब्रह्म वेदः मम बलं हि । हिशब्देन गानादिकमवैदिकानामिति सूचयति । गर्ह्यं निन्द्यं कर्म ।  
+जैह्म्यं जिह्मस्य कुटिलस्य सम्बन्धि अनृतम् । ‘अधर्मतो न’ इति वदता क्वचिद्धर्मसंकटे अस्तीति सूचितम् ।  
+॥ इति पञ्चदशोऽध्यायः ॥  
+॥ अथ षोडशोऽध्यायः ॥
 </details>
 </details>
 
@@ -1055,6 +1154,11 @@ _शुक्राचार्यने कहा—_ देवयानी! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 40–41)</summary>
+
+It hath been indeed said by the learned that for such a man even death would be better.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

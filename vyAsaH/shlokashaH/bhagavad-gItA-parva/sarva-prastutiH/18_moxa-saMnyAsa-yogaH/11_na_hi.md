@@ -45,6 +45,11 @@ title = "11 न हि"
 'Agnihotra, the full moon and new moon sacrifices, Jyotistoma etc., and also the five great sacrifices are enjoined by the Sastras only for the attainment of their results like heaven. They are not purposeless. Even
 the injunction with regard to obligatory and occasional ceremonies is enjoined because they yield results, as implied in the following passage: "For householders, Prajapatya ceremony" (V.P., 1.6.37). Therefore, as the performance of actions has to be understood as a means for attaining their respective results, the accruing of agreeable and disagreeable results is inevitable, even though they are performed without any desire for fruits, just as a seed sown must grow into a tree and bear fruit. Hence, actions ought not to be performed by an aspirant for release, because the results are incompatible with release. Sri Krsna answers such objections:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Verily, for on vested in a body, to desert work wholesale, is not feasible; but he is called the Renouncer who resigns the fruit of work.'footnote{The gist of all these verses is contained in XVIII-66 which with Commentary should be studied.}
+</details>
 </details>
 
 </div>
@@ -160,6 +165,7 @@ renunciation of all actions; This is being stated:
 देहभृता शक्यते कर्तुमिति स एव मुख्यया वृत्त्या त्यागीत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 न हीति। हि देहभृता अशेषतः कर्माणि त्यक्तुं न शक् यम्। यस्तु कर्मफलत्यागी स त्यागीत्यभिधीयते शिष्टैः। अबाधितमात्म- कर्तृत्वविज्ञानम् ‘अहं कर्ते’त्येवंरूपं ज्ञानं यस्य तत्तया हेतुना। तस्येति। कर्मण्यधिकृतस्य कर्त्रात्मदर्शिनोऽज्ञस्येत्यर्थः। कर्मफल- त्यागेनेति। कर्मफलत्यागपूर्वकमित्यर्थः। चोदितकर्मानुष्ठान एवेति। विहितकर्मानुष्ठान इत्यर्थः। तत्त्याग इति। कर्मत्याग इत्यर्थः। देहभृदिति। न हि दण्डमिवात्मा देहं बिभर्ति येन देहभृदित्युच्येत। नापि पय इव घट आत्मा देहं बिभर्ति। किन्तु ‘ममायं देहः’ इति, ‘मनुष्योऽह’मिति चाहंममाभिमानपूर्वकं देहं बिभर्त्यात्मा। यदा पुनरात्मनः शरीरेऽहंममाभिमानाभावः, तदा सुषुप्तौ शरीरं हि निश्चेष्ट- तया वर्तते। अत आह—देहात्माभिमानवान् देहभृदित्युच्यत इति। कः पुनर्नोच्यते देहभृदिति? अत आह—न विवेकीति। नन्विह देहभृच्छब्देन विवेक् यप्युच्यताम्? अत आह—स हीति। अत इति। विवेकिनः कर्माधिकाराभावादित्यर्थः। तेनेति। अविवेकिनेत्यर्थः। शक् यमिति। ३नेत्यस्यात्रान्वयान्न शक् यमित्यर्थः। 
@@ -173,6 +179,24 @@ renunciation of all actions; This is being stated:
 [^१_८६०]: भाष्ये प्रथमश्रुतस्येति शेषः। ‘अज्ञेन शक्यम्’ इति रा.पा. भाति। यथास्थिते तु पुनर्नकारोऽन्व- यार्थः। 
 
 [[८६०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Verily, it is not possible for an embodied being to abandon actions completely; he who abandons the fruits of actions is verily said to be an abandoner.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नहीति । हि यस्मात्कारणाद्देहभृता देहमयमेवाहमिति स्वात्मना बिभर्तीति देहभृद्देहात्मबुद्धिरज्ञ एव कर्माधिकारी नत्वात्मज्ञस्तस्य कूटस्थमेवात्मानं सर्वदृश्यविलक्षणं पश्यतो विदुषो देहात्मत्वबुद्ध्यसंभवात्कर्माधिकारानुपपत्तेरहं कर्तेति कर्तृत्वाभिमानिन एवं देहाद्यहंबुद्धेः कर्मण्यधिकारस्ततो देहभृताऽनात्मज्ञेन अशेषतोऽशेषाणि नित्यनैमित्तिककाम्यप्रतिषिद्धान्यन्याऊन्यपि च कर्माणि त्यक्तुं संन्यसितुं न शक्यम् । तस्याकर्त्रात्मज्ञानाभावात् । यस्त्वकर्त्रात्मज्ञानवान् भवति तस्यैवाशेषकर्मसंन्यास उपपद्यते नत्वन्यस्य । तस्माद्यस्त्वनात्मज्ञः कर्म्मण्यधिकृतः सन् कर्मफलत्यागी भवति स एव त्यागी सर्वकर्मसंन्यासी निष्काम इत्यभिधीयते । सर्वेषामपि कर्मणां तत्फलानां चेश्वरार्पितत्वे सत्यकर्मसादृश्यसंभवादयं स्वयं नित्यकर्म्मप्यकर्म्मेति स्तूयते, मुमुक्षूणामत्रैव सात्विकत्यागे प्रवृत्तिसिद्धये । यद्वा सात्विकत्यागस्वरूपं सात्विकत्यागनिष्ठस्य तन्निष्ठासंजातसत्त्वशुद्धिं तत्संभावितज्ञानं तत्फलं नैष्कर्म्यसिद्धिं च प्रतिपाद्याथ सदसद्विवेकशून्यानां पूर्वोक्तानां राजसतामसत्यागवतामाभासत्यागित्वं वस्तुतः कर्मित्वमनिष्टादिफलवत्त्वं च बोधयितुं यज्ञोऽध्ययनं दानमित्यादिश्रुत्युक्तानां नित्यनैमित्तिककर्मणामीश्वरार्पणबुद्ध्या समनुष्ठितवतः सात्विकत्यागिन एव स्वधर्मानुष्ठानसमुत्पन्नचित्तशुद्ध्या संप्राप्तात्मयाथात्म्यविज्ञानस्य कुशलादिसर्वकर्मसंन्यासिनोऽकर्मित्वमनिष्टादिफलरहितत्वं च प्रतिपादयति—नहीति द्वाभ्याम् ।
+
+कैश्चित्पण्डितैरेव बौद्धस्वभावैर्मोहात्मिकया तमोदूषितबुद्ध्या किमनेन कर्मणेत्यश्रद्धया सर्वस्यापि च कर्मणस्त्यागो राजसोऽश्रुतस्तामसः क्रियते तथा पण्डितैरेव कैश्चिदलसैर्देहसौख्येच्छुभिर्देहायाससाध्यं सर्वं कर्म दुःखमेवेति रजदोषदूषितबुद्ध्या सर्वस्यापि कर्मणस्त्यागो राजसोऽश्रुत एव क्रियते तेषां राजसतामसत्यागिनां कर्मत्याग आभासिक एव नतु क्रियया सिध्यति । हि यस्मात्कारणाद्देहभृता देहं स्वभावत एव क्रियावत्प्राणेन्द्रियमनोबुद्ध्यादिकरणसंघातविशिष्टमयमेवाहमिति स्वस्वरूपत्वेन बिभर्तीति देहभृत् तेन देहात्मबुद्धिना पुरुषेण कर्माणि कालेकाले कर्तव्यत्वेनाप्रयत्नतः प्राप्तानि पुण्यान्यपुण्यान्यन्यानि चाशेषतोऽशेषेण त्यक्तुं संन्यसितुं न शक्यम् । कर्म त्यक्तमित्याभासमात्रमेव कर्मत्यागो नतु वस्तुतः सिध्यति । कर्मकर्तृकारकव्यतिरिक्तात्मज्ञानाभावात् । स्वतएव चेष्टावद्देहात्मबुद्धित्वाच्च बुद्धिपूर्वकमबुद्धिपूर्वकं वाप्यपुण्यपुण्याचरणमस्त्येव । तस्मात्ते त्यागिनः सर्वकर्मसंन्यासिनो न भवन्तीत्यर्थः । तर्हि कः संन्यासीयत आह—यस्त्विति । तुशब्दोऽस्य तामसादिवैलक्षण्यबोधनार्थः । यस्तु कर्मफलत्यागी यज्ञदानादिकर्माणि कृत्वा पूर्वोक्तरीत्या सर्वकर्मफलत्यागं करोति स एव त्यागी संन्यासीत्यभिधीयते । निष्कर्मत्वसिद्धिप्रकारज्ञैः पण्डितैः स एव सर्वकर्मसंन्यासीत्युच्यते । नत्वितरे तामसत्यागादयः । आपातदृष्ट्या ते कर्मसंन्यासिनोऽपि सम्यग्विचार्यमाणे तु कर्मिण एव भवन्ति । विहिताकरणप्रत्यवायत्वाद्भ्रमप्रमादादिषु पुण्यापुण्यकर्मवत्त्वाच्च न तेषामशेषकर्मसंन्यासः संभवति ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न हीति । देहं बिभर्तीति देहभृत् देहाभिमानी कर्मण्यधिकृतो ऽज्ञो जनः, तेन देहभृता कर्माण्यशेषतः त्यक्तुं न हि शक्यम् । यस्मादेवं तस्मात् यस्त्वज्ञः कर्मण्यधिकृतो नित्यादिकर्म कुर्वन् कर्मफलाभिसंधिमात्रत्यागी भवति, सो ऽयं कर्म्यपि सन् त्यागी संन्यासीत्यभिधीयते स्तूयत इत्यर्थः । देहाभिमानिना कर्म त्यक्तुमशक्यमित्युक्त्या देहाभिमानविकलेन निःशेषतः सर्वाणि कर्माणि त्यक्तुं शक्यमिति द्योत्यते ।  
+कर्म तत्फलमाचष्टे—
 </details>
 </details>
 
@@ -192,6 +216,11 @@ renunciation of all actions; This is being stated:
 अतोन हि देहभृता इति किमुच्यते इत्यत आह -- **अन्य** इति।
 सर्वकर्मपरित्यागलक्षणस्त्यागार्थस्त्यागशब्दार्थः।
 पूर्वपक्षबीजनिरासार्थमिति शेषः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+For it is not possible for the dweller of the body to abandon all action completely; but he who renounces the fruit of action is called really the relinquisher.
 </details>
 </details>
 
@@ -294,6 +323,18 @@ renunciation of all actions; This is being stated:
 कर्मफलत्यागी relinisher of the fruits of actions; सः he; त्यागी
 relinisher; इति thus; अभिधीयते is called.Commentary He who has assumed a human body and yet grumbles at having to perform actions is verily a fool. Can fire that is endowed with heat as its natural property ever think of getting rid of it So long as you are living in this body you cannot entirely relinish action. Lord Krishna says to Arjuna Nor can anyone; even for an instant remain actionless for helplessly is everyone driven to action by the alities born of Nature (Cf.III.5). Nature (and your own nature; too) will urge you to do actions. You will have to abandon the idea of agency and the fruits of actions. Then you are ite safe. No action will bind you.The ignorant man who identifies himself with the body and who thinks that he is himself the doer of all actions should not abandon actions. It is impossible for him to relinish actions. He will have to perform all the prescribed duties while relinishing their fruits.Dehabhrita A wearer of the body An embodied being; i.e.; he who identifies himself with the body. A man who has discrimination between the Real and the unreal; the Eternal and the transient; cannot be called a bodywearer; because he does not think that he is the doer of actions -- vide chapter II.21 (He who knows Him Who is indestructible; eternal; unborn; undiminishing -- how can that man slay;
 O Arjuna; or cause to be slain).When the ignorant man who is alified for action does the prescribed duties; relinishing the desire for the fruits of his actions; he is called a Tyagi; although he is active. This title Tyagi is given to him for the sake of courtesy.The relinishment of all actions is possible only for him who has attained Selfrealisation and who is; therefore; not a wearer of the body; i.e.; does not hink that the body is the Self. (Cf.III.5)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Action cannot be entirely relinquished by an embodied being. He who relinquishes the fruit of action, is called a relinquisher.
+
+performing action, relinquishes the fruit of action is called a real relinquisher.
+</details>
+
+<details><summary>Telang</summary>
+
+Since no embodied (being) can abandon actions without exception, he is said to be possessed of abandonment, who abandons the fruit of action.
 </details>
 </details>
 

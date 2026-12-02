@@ -41,6 +41,11 @@ title = "15 ज्ञानयज्ञेन चाप्यन्ये"
 
 9.15 Other high-minded persons worship Me by singing My names, etc., already described; and they also perform the sacrifice called knowledge. They worship Me, who, by being 'characterised by diversity in various ways' in the form of the cosmos, is a multiform, namely, having all entities as modes (Prakaras) and also as One (the Prakari). The purport is this: The Lord Vasudeva alone, having the body comprising animate and inanimate entities in an extremely subtle form (in the state of Cosmic dissolution) incapable of distinctness by name and form, resolves by His unfailing true will power: 'May I become embodied in gross animate and inanimate entities, distinguished variously by name and form.' He alone then abides, with the variegated cosmos as His body, comprising gods, animals, men and immobile things. They worship Me by contemplating on Me thus. Therefore Sri Krsna declares: 'I, having the universe for My body, alone abide'.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Others again worship Me with the Sacrifice of Knowledge,footnote{Or what may be called the 'homage of intellectual worship'.} and (so) meditate on Me as the Unity, the Distinctivity, the Diversity, the Infinity?'footnote{This verse explains the pure mental form of contemplative devotion without bodily service).}
+</details>
 </details>
 
 </div>
@@ -141,6 +146,7 @@ says:
 उत्तरोत्तराणां क्रमेण पूर्वपूर्वभूमिलाभः।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 ज्ञानेति। अन्ये मोघाशा इति श्लोकोक्तेभ्य इतरे। महात्मान इत्यर्थः। मां ज्ञानयज्ञेन यजन्तःसन्त उपासतेऽपि च। अपिचेत्यस्य एवेत्यर्थः। तत्र केचिदेकत्वेन मामुपासते, परे पृथक्त्वेन मामुपासते, इतरे विश्वतोमुखं मामुपासते। एवं महात्मानो मां बहुधोपासते इत्यन्वयः। ईश्वरं चापीत्यनेनान्योपासनायाः प्राप्तत्वादाह— अन्यामुपासनां परित्यज्येति। ईश्वरमेवेत्यर्थः। न त्वीश्वरमन्यं चेति। अन्योपासना चेह यक्षरक्षःपिशाचाद्युपासनेति बोध्यम्। क्षुद्रकामार्थं हि ते तैरुपास्यन्ते क्षुद्रैः। तच्चेश्वरविषयं ज्ञानं बहुविधमिति शेषः। एवं ज्ञानस्य बहुविधत्वाज्ज्ञानयज्ञेन यजनं च बहुविधमिति भावः। 
@@ -171,6 +177,23 @@ says:
 
 [[४७८]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Worshipping by the wisdom-sacrifice, others adore Me, the All-faced, in various ways, as One, as different.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ज्ञानयज्ञेनेति । ज्ञानयज्ञेन ज्ञानं ब्रह्मात्मैकत्वविषयं तदेव ब्रह्मोपास्तेः साधनत्वाद्यज्ञ इत्युच्यते । इज्यतेऽनेनेति यज्ञः ज्ञानमेव यज्ञो ज्ञानयज्ञस्तेन ज्ञानयज्ञेन चाप्यन्ये केचिदपक्रान्तरात्मानो यजन्तो ब्रह्मैवाहमहमेव ब्रह्मेति स्वं ब्रह्मैव भावयन्तः सन्तो मां प्रत्यगभिन्नं परं ब्रह्मोपासते विपरीतभावनाविच्छित्त्यै नित्यमनुसंदधते । अपिशब्दः केचन कर्मिणः कर्मयज्ञेनोपासत इति सूचनार्थः । ननु ज्ञानयज्ञेन कथं तत्रोपास्तिर्भेदेनाभेदेन वा कर्तव्येत्याकाङ्क्षायां ऽस यश्चायम्ऽ इति, ऽअयमात्मा ब्रह्मऽ इति, ऽअहं ब्रह्मास्मिऽ इत्यादिश्रुत्यर्थं ब्रह्मविदाचार्यमुखतः सरहस्यं सम्यगवगाह्य तमेवार्थं श्रुत्युक्तविशेषैः स्वात्मना सम्यगनुभूय भूयो भेदमनालम्ब्य तदेकत्वमेव सदा भावयितुं ये तु शक्तास्तैरेकत्वेनोपासितव्यमशक्तैर्भेदेनेति बोधयितुमाह—एकत्वेन पृथक्त्वेनेति । ज्ञानयज्ञेन ये तूपासनं कुर्वन्ति मुख्याधिकारिणः परमहंसा यतयस्त एकत्वेनाऽभेदेन ब्रह्मैवाहमिति स्वाभिन्नं मामुपासते । ये तु मध्यमाधिकारिणो हंसकुटीचकादयस्ते तु पृथक्त्वेन भेदेन विश्वतोमुखं सर्वात्मकं मां बहुधानेकप्रकारं ऽआदित्यो ब्रह्मऽ इति, ऽमनो ब्रह्मऽ इति, ऽओमित्येतेनैवाक्षरेणऽ इत्यादिश्रुत्युक्तरीत्या बहुधा भेदेनोपासते । तत्राप्यमधिकारिणः केचन मुमुक्षवो वैदिकाः ऽसोमेन यक्ष्येऽ इत्यादिना कर्मसङ्गेन मामिन्द्रादिरूपमुपासते, तत्रापि केचन शिवविष्णुब्रह्मादिरूपं मां तन्त्रेण वैदिकेनोपासते ।  
+ननु ऽयत्तदद्रेश्यम्ऽ इति, ऽतदरूपमनामयंऽ, ऽदिव्यो ह्यमूर्तः पुरुषःऽ इति, परस्य ब्रह्मणो नामरूपाद्यभाव एव श्रूयते, कथं नाम रूपादिशून्यस्य तव दृश्येष्विन्द्रादिषु शिवादिषु च ब्रह्मबुद्धयोपास्तिरुपपद्यत इत्याकाङ्क्षायां ऽइन्द्रो मायाभिः पुरुरूप ईयतेऽ ऽमायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम्ऽ ऽतस्यावयवभूतैस्तु व्याप्तं सर्वमिदं जगत्ऽ ऽएकं सद्विप्रा बहुधा वदन्तिऽ ऽइन्द्रं मित्रं वरुणमग्निमाहुःऽ इत्यादिश्रुतिभिः परस्य ब्रह्मणो ममैव मायया सविशेषत्वं सर्वात्म्यं च प्रतिपाद्यते । तत इन्द्रादयः शिवादयः क्रतुयज्ञमन्त्रादयश्च जगच्च सर्वमप्यहमेवेति स्वस्य विश्वतोमुखत्वं प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ज्ञानेति । उत्तमाधिकारिणः केचिदन्ये सर्वकर्मसंन्यासलक्षणब्रह्मनिष्ठार्हाः संन्यासिनः प्रत्यग्ब्रह्मणोरेकत्वेन वासुदेवः सर्वमिति सर्वात्मैकत्वदर्शनं ज्ञानं तदेव यज्ञः तेन ज्ञानयज्ञेन यजन्तः अनुसंधानं कुर्वन्तः सन्तो मामद्वैतभावनयोपासते । चापिशब्दाभ्यां प्रत्यग्ब्रह्मणोरभेदभावना द्योत्यते । तेषां कुत्रापि द्वैतभानं न भातीत्यर्थः । मध्यमाधिकारिणः कथमुपासत इति तत्राह—पृथक्त्वेनेति । केचिन्मध्यमाधिकारिणो यो ऽसौ भगवान् विष्णुः सो ऽयमादित्यचन्द्रादिरूपेणावस्थितः इति पृथक्त्वेनोपासते । मन्दाधिकारिणः कथमुपासत इति तत्राह—बहुधेति । केचिन्मन्दाधिकारिणो बहुधा बहुप्रकारेण विश्वतोमुखं विराड्भावं प्रतिपद्य चेतनाचेतनेषु भगवान्नेक एवावस्थित इत्युपासते, ‘एको देवो बहुधा संनिविष्टः’ इति श्रुतेः ।  
+एकस्त्वं बहुधा कथमुपास्यो भवसीति तत्राह—अहमिति चतुर्भिः ।
+</details>
 </details>
 
 </div>
@@ -196,6 +219,11 @@ says:
 कथमित्यत आगमेनैव दर्शयति -- **शुक्लमिवे**ति। इवशब्दोऽप्यर्थः।
 प्रकारान्तरेण व्याख्याति -- **दैवमेवे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And worshipping by Gnanayagna some others also meditate on Me of the omnipresent form as one, as different, in various ways.
+</details>
 </details>
 
 </div>
@@ -211,6 +239,26 @@ says:
 <details><summary>शङ्करनारायणः</summary>
 
 9.13-15 Mahatmanah etc., upto Visvato-mukham. Divine nature i.e., of goodness. Offering sacrifices : i.e., by means of sacrifices with the external materials. But others worship Me with knowledge-sacrifice only. Hence through knowledge some \[worship Me\] as One, while others \[worship Me\] as Many through the action-Yoga. However all conceive Me alone, as their highest goal. But, action certainly abounds in the idea of duality, because it is coextensive with hosts of different causes (karakas). So how can it lead to the Absolute state ; It is answered \[as\] :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ज्ञानयज्ञेन चाप्यन्ये यजन्तो मामुपासते ।  
+एकत्वेन पृथक्त्वेन बहुधा विश्वतोमुखम् ॥ १६ ॥
+
+पूर्वेभ्यः प्रसिद्धभक्तिप्रकाराश्रयणेन मद्यजनपरेभ्यः अन्ये  
+विलक्षणा ज्ञानेन विशुद्धसंविन्मात्रमत्स्वरूपचिन्तनैकलक्षणेन  
+यज्ञेन यागविधिना यजन्तः पूजयन्तश्च मामुपासते सेवन्ते ।  
+कथं मां ज्ञानयज्ञेन उपासते । एकत्वेन  
+सकलप्रपञ्चपरिहारादभिन्नैकसंविन्मात्रमत्स्वरूपतया, तथा  
+पृथक्त्वेन नानात्वेन, अत एव बहुधा अनेकेन ज्ञानेन  
+क्रियाद्युपचरणीयविचित्राकृत्यादिभिन्नरूपतया । वस्तुतः कीदृशम् ।  
+विश्वतोमुखं सर्वतः सर्व एव उपासनीयाभेदात् मुखं  
+प्रत्यभिज्ञाकारणं यस्य, तं तादृशम् । इदमत्र तात्पर्यम्  
+द्विविधः पारमार्थिको मत्स्वरूपोपासाक्रमः । एकः  
+संविन्मात्रैकतत्त्वविषयज्ञानमात्रसाधनः, अपर एकस्यैव  
+तत्त्वस्य नानाजगद्भावनानाशक्तिसमूहत्वात् तद्द्वारेण तस्य तस्य  
+उपासनमिति ॥ १६ ॥
 </details>
 </details>
 
@@ -298,6 +346,16 @@ others; यजन्तः sacrificing; माम् Me;,उपासते worh
 पृथक्त्वेन as different; बहुधा in various ways; विश्वतोमुखम् the Allfaced.Commentary Others too sacrificing by the wisdomsacrifice; i.e.;
 seeing the Self in all; adore Me the One and the manifold; present everywhere. They regard all the forms they see as the forms of God; all sounds they hear as the names of God. They give all objects they eat as offerings unto the Lord in vaious ways.Some adore Him with the knowledge that there is only one Reality; the Supreme Being Who is ExistenceKnowledgeBliss. They identify themselves with the Truth or Brahman. This is the Monistic view of the Vedantins. Some worship Him making a distinction between the Lord and themselves with the attitude of master and servant. This is the view of the Dualistic School of philosophy. Some worship Him with the knowledge that He exists as the various divinities; Brahma; Vishnu; Rudra; Siva; etc.Visvatomukham Others worship Him who has assumed all the manifold forms in the world;
 Who exists in all the forms as the Allfaced (the one Lord exists in all the different forms with His face on all sides; as it were). (Cf.IV.33)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Worshipping through the knowledge-sacrifice others adore Me, either as identical or as separate, or they adore Me, the manifold, in different forms.
+</details>
+
+<details><summary>Telang</summary>
+
+And others again, offering up the sacrifice of knowledge, worship me as one, as distinct, and as all-pervading in numerous forms.
 </details>
 </details>
 

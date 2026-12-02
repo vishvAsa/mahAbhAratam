@@ -29,6 +29,11 @@ title_full = "004 भीष्मजीका कर्णको प्रोत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Unto him who was talking thus, the aged Kuru grandsire with a cheerful heart, said these words adapted to both time and place: 'Like the ocean unto rivers, like the Sun unto all luminous bodies, like the righteous unto Truth, like a fertile soil unto seeds, like the clouds unto all creatures, be thou the refuge of thy relatives and friends!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य लालप्यतः श्रुत्वा कुरुवृद्धः पितामहः।  
@@ -85,6 +90,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like the celestials upon him of a thousand eyes, let thy kinsmen depend on thee. Be thou the humiliator of thy foes, and the enhancer of the joys of thy friends. Be thou unto the Kauravas as Vishnu unto the dwellers of heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानहा भव शत्रूणां मित्राणां नन्दिवर्धनः।  
@@ -104,6 +114,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of doing what was agreeable to Dhritarashtra's son, thou didst with the might and prowess of own arms, O Karna, vanquish the Kamvojas having proceeded to Rajpura.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +140,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many kings, amongst whom Nagnajit was the foremost, while staying in Girivraja, as also the Amvashthas, the Videhas, and the Gandharvas, were all vanquished by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गिरिव्रजगताश्चापि नग्नजित्प्रमुखा नृपाः ।  
@@ -145,6 +165,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kiratas, fierce in battle, dwelling in the fastness of Himavat, were formerly, O Karna, made by thee to own Duryodhana's sway.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिमवद्‌दुर्गनिलयाः किराता रणकर्कशाः ।  
@@ -164,6 +189,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so also, the Utpalas, the Mekalas, the Paundras, the Kalingas, the Andhras, the Nishadas, the Trigartas, and the Valhikas, were all vanquished by thee, O Karna, in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +220,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In many other countries, O Karna, impelled by the desire of doing good to Duryodhana, thou didst, O hero, vanquish many races and kings of great energy. Like Duryodhana, O child, with his kinsmen, and relatives, and friends, be thou also the refuge of all the Kauravas. In auspicious words I command thee, go and fight with the enemy. Lead the Kurus in battle, and give victory unto Duryodhana. Thou art to us our grandson even as Duryodhana is.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +298,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+According to the ordinance, all of us also are as much thine as Duryodhana's!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवान् पौत्रसमोऽस्माकं यथा दुर्योधनस्तथा।  
@@ -282,6 +322,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wise, O foremost of men, say that the companionship of the righteous with the righteous is a superior relationship to that born of the same womb.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +348,13 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without falsifying, therefore, thy relationship with Kurus, protect thou the Kaurava host like Duryodhana, regarding it as thy own. [^g7_7_4_1_n1]
+
+[^g7_7_4_1_n1]: The second fine of 12 is read incorrectly in the Bengal text. Instead of tathapi the true reading (as in the Bombay edition) is tavapi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सत्यसंगतो भूत्वा ममेदमिति निश्चितः।  
@@ -322,6 +374,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Hearing these words of his, Vikartana's. son Karna, reverentially saluting Bhishma's feet, (bade him farewell) and came to that spot where all the Kaurava bowmen were.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +400,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Viewing that wide and unparalleled encampment of the vast host, he began to cherish (by words of encouragement) those well-armed and broad-chested warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभिवीक्ष्य नरौघाणां स्थानमप्रतिमं महत्।  
@@ -363,6 +425,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the Kauravas headed by Duryodhana were filled with joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +457,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding the mighty-armed and high-souled Karna come to the field and station himself at the head of the whole army, for battle, the Kauravas received him with loud shouts and slapping of arm-pits and leonine roars and twang of bows and diverse other kinds of noise.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

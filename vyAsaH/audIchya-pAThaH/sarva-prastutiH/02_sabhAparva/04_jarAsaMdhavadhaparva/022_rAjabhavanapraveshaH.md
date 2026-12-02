@@ -83,6 +83,11 @@ _जरासंध बोला—_ ब्राह्मणो! मुझे �
 
 कथम् अरिं मन्यध्वं तद्द्रूत एषः सत्यवचनस्य समयः मर्यादा ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वैकृते चासति इत्यत्र विरुद्धं कुर्वन् विकृत् विकृतो भावः वैकृतं वैरमित्यर्थः । सतां समय एष हि इत्यत्र एष हि वक्ष्यमाणो हि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -122,6 +127,13 @@ _जरासंध बोला—_ ब्राह्मणो! मुझे �
 
 उपहन्ति चात्मानम्‌ ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+योऽनागसि इत्यत्र यः क्षत्रियः अपि अन्योऽपि अनागसि प्रसृजति आगसि न प्रसृजति तस्मात् अर्थधर्मोपघातात् अर्थधर्मयोरुपघातो यस्मात्स तथोक्तः तस्मात्पुरुषात् मनः समुपतप्यते । एष सतां समय इति पूर्वेणान्वयः ।
+
+अतोऽन्यथा इत्यत्र लोकधर्मज्ञः महाव्रतश्च सन् पुरुषः अतः स्वविहितस्वभावात् अन्यथा वैपरीत्ये आचरन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -132,6 +144,11 @@ _जरासंध बोला—_ ब्राह्मणो! मुझे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 5–6)</summary>
+
+"Jarasandha said,--'I do not recollect if I ever acted injuriously towards ye! Even upon a careful mental scrutiny I fail to see the injury I did unto ye. When I have never done ye an injury, why, ye Brahmanas do ye regard me, who am innocent, as your foe?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैलोक्ये क्षत्रधर्मो हि श्रेयान् वै साधुचारिणाम्।  
@@ -141,6 +158,11 @@ _जरासंध बोला—_ ब्राह्मणो! मुझे �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सत्कर्म करनेवाले क्षत्रियोंके लिये तीनों लोकोंमें क्षत्रियधर्म ही श्रेष्ठ है। धर्मज्ञ पुरुष क्षत्रियके लिये अन्य धर्मकी प्रशंसा नहीं करते॥५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रैलोक्य इत्यत्र क्षत्रधर्मान्निमित्तात् श्रेयांसं श्रेष्ठं मां अनागसं प्रजानन्तः प्रमादात् इति उक्तप्रकारेण जल्पथ ।
 </details>
 </details>
 
@@ -182,6 +204,11 @@ _जरासंध बोला—_ ब्राह्मणो! मुझे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O, answer me truly, for this, indeed, is the rule followed by the honest. The mind is pained at the injury to one's pleasure and morality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलकार्यं महाबाहो कश्चिदेकः कुलोद्वहः।  
@@ -214,6 +241,13 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Kshatriya who injures an innocent man's (sources of) pleasure and morality even if he be otherwise a great warrior and well-versed in all rules of morality, obtains, without any doubt the fate of sinners (hereafter) and falls off from prosperity. The practices of the Kshatriyas are the best of those that are honest in the three worlds Indeed, those that are acquainted with morality applaud the Kshatriya practices. Adhering to those practices of my order with steady soul, I never injure those that are under me. In bringing this charge, therefore, against me, it appears that ye speak erroneously!'
+
+"Krishna said,--'O thou of mighty arms, there is a certain person of the head of a (royal) line who upholdeth the dignity of his race At his command have we come against thee. Thou hast brought, O king, many of the Kshatriyas of the world as captives (to thy city.) Having perpetrated that wicked wrong how dost thou regard thyself as innocent? O best of monarchs, how can a king act wrongfully towards other virtuous kings?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया चोपहृता राजन् क्षत्रिया लोकवासिनः।  
@@ -233,6 +267,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But thou, O king, treating other kings with cruelty, seekest to offer them as sacrifice unto the god Rudra!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +293,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Vrihadratha, this sin committed by thee may touch even us, for as we are virtuous in our practices, we are capable of protecting virtue. The slaughter of human being as sacrifice unto the gods is never seen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मांस्तदेनो गच्छेद्धि कृतं बार्हद्रथ त्वया।  
@@ -269,6 +313,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 
 एनोपगच्छेत्‌ एनः पापं कर्तृ उपगच्छेत्प्राप्नुयात्‌ सन्धिराषः॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अस्मांस्तदेन इत्यत्र बृहद्रथस्यापत्यं पुमान् बार्हद्रथिः तस्य सम्बुद्धिः बार्हद्रथे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -278,6 +327,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why dost thou, therefore, seek to perform a sacrifice unto god Sankara by slaughtering human beings? Thou art addressing persons belonging to thy own order as animals (fit for sacrifice)!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +343,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 
 किसी देवताकी पूजाके लिये मनुष्योंका वध कभी नहीं देखा गया। फिर तुम कल्याणकारी देवता भगवान् शिवकी पूजा मनुष्योंकी हिंसाद्वारा कैसे करना चाहते हो?॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समालम्भः सम्यगालम्भनं हिंसा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -298,6 +357,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 12–23)</summary>
+
+Fool as thou art, who else, O Jarasandha, is capable of behaving in this way?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +383,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ननु ’ब्राह्मणे ब्राह्मणमालभेत’ इत्यादिनां सर्वजातीयानां सर्वकर्मणां मानुषाणामालम्भो देवतार्थं वधः श्रूयते इत्याशङ्क्याह सवर्णो हीति ॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सवर्णोऽपि इत्यत्र सवर्णः ब्राह्मणत्वादिवर्णसहितः विवर्णानां विगतवर्णानां वर्णबाह्यानामपीत्यर्थः । हिंसनं न कुर्यात् । सवर्णानां हिंसनं न कुर्यादिति किं वाच्यं इति सम्बन्धः ।
 </details>
 </details>
 
@@ -360,6 +429,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 
 तुम अपने ही जाति-भाइयोंके हत्यारे हो और हमलोग संकटमें पड़े हुए दीन-दुःखियोंकी रक्षा करनेवाले हैं; अतः सजातीय बन्धुओंकी वृद्धिके उद्देश्यसे हम तुम्हारा वध करनेके लिये यहाँ आये हैं॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ते त्वा इत्यत्र ते वयं त्वा त्वाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -379,6 +453,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! तुम जो यह मान बैठे हो कि इस जगत्‌के क्षत्रियोंमें मेरे समान दूसरा कोई नहीं है, यह तुम्हारी बुद्धिका बहुत बड़ा भ्रम है॥१५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नास्ति लोक इत्यत्र सः अस्मानतीत्य नृसिंहोद्योगः ।
 </details>
 </details>
 
@@ -425,6 +504,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 
 नरश्रेष्ठ! स्वर्गप्राप्तिका ही उद्देश्य रखकर रणयज्ञकी दीक्षा लेनेवाले क्षत्रिय अपने अभीष्ट लोकोंपर विजय पाते हैं, यह बात तुम्हें भलीभाँति जाननी चाहिये॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तान्विद्धि इत्यत्र ये पूर्वोक्तविधया जयन्ते तानस्मान्विद्धीति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,6 +539,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 स्वर्गेति ब्रह्म वेदः यशः तपो वेदोक्तं कर्म च स्वर्गयोनिः सुखहेतुः । युद्धे मृत्युश्च अव्यमिचारवान्‌ स्वर्गहेतुः वेदादीनाम् अव्रतादीन्‌ प्रति स्वर्गहेतुत्वं नास्ति युद्धे मृत्युस्तु न तथेत्यर्थः ॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वर्गयोनिस्तप इत्यत्र युद्धे तपः शत्रुतपनमित्यर्थः । विजयसम्बन्धी वैजयिकः ।
 </details>
 </details>
 
@@ -518,6 +607,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 
 स्वर्गमार्गहेतोर्विग्रहो वैरम् अस्माभिः सह यथा तव पुण्यातिशयात्‌ न तथान्यस्यास्ति अत्र हेतुः क्षत्रियावमान इत्याह मागधैरिति सैन्यैरेव न बाहुबलेन॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अस्य ७ स्यात् स्वर्गं इत्यत्र यथा तव भुवि निग्रहीतुं शत्रुनिग्रहणं कर्तुं मनः स्यात्, तथा अस्य इन्द्रस्य स्वर्गमास्थाय निग्रहीतुं त्वदादिशत्रुसंहारं कर्तुं मनः स्यात् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -542,6 +636,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 विषह्यम् असह्यं विगतः सह्यः सोढुं योग्यः सोढा यस्य तत्‌ यद्वा तव एतावत्‌ बलम् अस्माकं विषह्यं सुसहम्‌ ॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विषह्यमेतत् इत्यत्र ‘विर्निषेधे पृथग्भावे’ इति वचनात् विषह्यं असह्यम् ।
 </details>
 </details>
 
@@ -573,6 +672,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One always obtaineth the fruits of whatever acts one performeth under whatever circumstances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दम्भोद्भवः कार्तवीर्य उत्तरश्च बृहद्रथः।  
@@ -582,6 +686,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 दम्भोद्भव, कार्तवीर्य अर्जुन, उत्तर तथा बृहद्रथ—ये सभी नरेश अपनेसे बड़ोंका अपमान करके अपनी सेनासहित नष्ट हो गये॥२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+श्रेयसो ह्यवमत्य इत्यत्र श्रेयसः श्रेष्ठान् ।
 </details>
 </details>
 
@@ -593,6 +702,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 25–27)</summary>
+
+Therefore, desirous as we are of helping all distressed people, we have, for the prosperity of our race, come hither to slay thee, the slaughterer of our relatives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -666,6 +780,11 @@ _जरासंधने कहा—_ श्रीकृष्ण! मैं �
 
 अजितः अन्यैरिति शेषः । पर्यवस्थाता शत्रुः ॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अहमादद्मि कश्चन इत्यत्र जयतीति जित् अजितम् अजयशीलं न आदद्मि ऽदद दानेऽ इति धातोः युद्धाय नाङ्गीकरोमि । जितः जयशीलस्य मम अग्रे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -676,6 +795,11 @@ _जरासंधने कहा—_ श्रीकृष्ण! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 28–32)</summary>
+
+Thou thinkest that there is no man among the Kshatriyas (equal to thee). This, O king, is a great error of judgment on thy part. What Kshatriya is there, O king, who endued with greatness of soul and recollecting the dignity of his own parentage, would not ascend to eternal heaven that hath not its like anywhere, falling in open fight? Know O bull among men, that Kshatriyas engage themselves in battle, as persons installed in sacrifices, with heaven in view, and vanquish the whole world!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियस्यैतदेवाहुर्धर्म्यं कृष्णोपजीवनम् ।  
@@ -685,6 +809,11 @@ _जरासंधने कहा—_ श्रीकृष्ण! मैं �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 श्रीकृष्ण! क्षत्रियके लिये तो यह धर्मानुकूल जीविका बतायी गयी है कि वह पराक्रम करके शत्रुको अपने वशमें लाकर फिर उसके साथ मनमाना बर्ताव करे॥२८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृष्णोपजीवनम् इत्यत्र एतत् वक्ष्यमाणं, हे कृष्ण इति सम्बुद्धिः । कामतः स्वेच्छानुसारेण ।
 </details>
 </details>
 
@@ -805,6 +934,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 33–44)</summary>
+
+Study of the Vedas, great fame, ascetic penances, and death in battle, are all acts that lead to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययोस्ते नामनी राजन् हंसेति डिम्भकेति च।  
@@ -819,6 +953,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 हंसडिम्भकाविव कौशिकचित्रसेनावित्याह ययोरिति ॥३३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तौ तु सेनापती इत्यत्र हंसेति डिभकेति च पूर्वं विद्यमानौ तौ तु जरासन्धस्य सेनापती काले अतीतकाले कथितौ मृताविति कथितौ । प्राक् तौ सेनापती, इदानीं कौशिकचित्रसेनाविति भावः ।
 </details>
 </details>
 
@@ -864,6 +1003,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 मधुभिः यादवैः ॥३५॥
 
 न हन्तुम् इयेषेत्यन्वयः तत्र हेतुः ब्राह्मीमिति ॥३६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तर्हि जरासन्धोऽपि प्रागेव कृष्णेन कस्मान्न हत इत्यत आहस्मृत्वा पुरुषशार्दूलम् इत्यादि । ब्राह्मणाज्ञां ब्रह्मणश्चतुर्मुखस्य सम्बन्धिनी ब्राह्मणी सा च सा आज्ञा च । ऽवायुर्भीमो भूत्वा जरासन्धं घातयत्विऽति चतुर्मुखस्याज्ञां पुरस्कृत्येत्यर्थः ।
 </details>
 </details>
 
@@ -1125,6 +1269,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 45–46)</summary>
+
+The attainment of heaven by the three other acts may be uncertain, but death in battle hath that for its certain consequence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽवतीर्य ततो राजा खड्‌गमुद्‌धृत्य निर्मलम्।  
@@ -1164,6 +1313,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 47–48)</summary>
+
+Death in battle is the sure cause of triumph like Indra's.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1205,6 +1359,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is graced by numerous merits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यास्त्वमष्टमं गर्भं जातमात्रं महीपते।  
@@ -1226,6 +1385,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 50–52)</summary>
+
+It is for this reason that he of a hundred sacrifices (Indra) hath become what he is, and by vanquishing the Asuras he ruleth the universe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1298,6 +1462,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 53–57)</summary>
+
+Hostility with whom else than thee is so sure of leading to heaven, proud as thou art of the excessive strength of thy vast Magadha host?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1405,6 +1574,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 58–59)</summary>
+
+Don't disregard others, O king. Valour dwelleth in every man. O king of men, there are many men whose valour may be equal or superior to thine. As long as these are not known, so long only art thou noted for thy valour. Thy prowess, O king, can be borne by us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते क्लिश्यमानास्तु पुण्डरीकाक्षमच्युतम् ।  
@@ -1449,6 +1623,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 60–61)</summary>
+
+It is, therefore, that I say so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः श्रुत्वा जरासंधो माधवेन हतं युधि।  
@@ -1490,6 +1669,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king of Magadha, cast off thy superiority and pride in the presence of those that are thy equals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उग्रसेनं च वृष्णींश्च महाबलसमन्वितः।  
@@ -1513,6 +1697,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Go not, O king, with thy children and ministers and army, into the regions of Yama. Damvodhava, Kartavirya, Uttara, and Vrihadratha, were kings that met with destruction, along with all their forces, for having disregarded their superiors. Desirous of liberating the captive monarchs from thee, know that we are certainly not Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "145 कबूतरीका कबूतरसे शरणाग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Hearing those piteous lamentations of the pigeon on the tree, the she-pigeon seized by the fowler began to say to herself as follows.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विलपतस्तस्य श्रुत्वा तु करुणं वचः।  
@@ -59,6 +64,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The she-pigeon said, 'Whether I have any merit or not, verily there is no limit to any good fortune when my dear lord thus speaks of me. She is no wife with whom her lord is not content.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहोऽतीव सुभाग्याहं यस्या मे दयितः पतिः।  
@@ -78,6 +88,11 @@ _कबूतरी बोली—_ अहो! मेरा बड़ा सौ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the case of women, if their lords be gratified with them all the deities also become so. Since the marriage union takes place in the presence of fire, the husband is the wife's highest deity. That wife with whom her husband is not pleased becomes consumed into ashes, even like a creeper adorned with bunches of flowers in a forest conflagration.' Having reflected thus, the she-pigeon, afflicted with woe, and immured by the fowler within his cage, thus spoke unto her woe-stricken lord, 'I shall say what is now beneficial for thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +149,11 @@ _कबूतरी बोली—_ अहो! मेरा बड़ा सौ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing me follow thou my counsel, O dear lord, be thou the rescuer of a suppliant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति संचिन्त्य दुःखार्ता भर्तारं दुःखितं तदा ॥ ५ ॥  
@@ -173,6 +193,11 @@ _कबूतरी बोली—_ अहो! मेरा बड़ा सौ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This fowler lies here by thy abode, afflicted with cold and hunger. Do him the duties of hospitality. The sin that a person commits by slaying a Brahmana or that mother of the world, viz., a cow, is equal to that which one incurs by suffering a suppliant to perish (from want of help).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +245,11 @@ _कबूतरी बोली—_ अहो! मेरा बड़ा सौ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art possessed of knowledge of self. It ever behoves one like thee, therefore, to follow that course which has been ordained for us as pigeons by the order of our birth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माकं विहिता वृत्तिः कापोती जातिधर्मतः ॥ ९ ॥  
@@ -239,6 +269,11 @@ _कबूतरी बोली—_ अहो! मेरा बड़ा सौ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It has been heard by us that the householder who practises virtue according to the measure of his abilities, wins hereafter inexhaustible regions of bliss. Thou hast sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +296,11 @@ _कबूतरी बोली—_ अहो! मेरा बड़ा सौ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast progeny. O bird, casting off all kindness for thy own body, therefore, and for winning virtue and profit, offer worship to this fowler so that his heart may be pleased. Do not, O bird, indulge in any grief on my account.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं संतानवानद्य पुत्रवानसि च द्विज ॥ ११ ॥  
@@ -282,6 +322,11 @@ _कबूतरी बोली—_ अहो! मेरा बड़ा सौ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(See, how unimportant I am!) Thou mayst continue to live, taking other wives!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्कृते मा च संतापं कुर्वीथास्त्वं विहङ्गम।  
@@ -301,6 +346,11 @@ _कबूतरी बोली—_ अहो! मेरा बड़ा सौ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The amiable she-pigeon, overcome with sorrow, and casting her eyes upon her lord from the fowler's cage within which she had been immured, said these words unto him.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

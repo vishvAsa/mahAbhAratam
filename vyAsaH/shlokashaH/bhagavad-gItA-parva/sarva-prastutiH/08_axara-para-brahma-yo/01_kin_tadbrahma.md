@@ -45,6 +45,11 @@ title = "01 किन् तद्ब्रह्म"
 
 8.1 8.2 Arjuna said What are that brahman, Adhyatma and Karma which have been mentioned as what should be known by those who aspire for release from old age and death while they take refuge with the Lord; What are Adhibuta and Adhidaiva, which should be known by the aspirants for wealth; Who is Adhiyajna that is to be known by the three groups as their dying hour. In what manner are You to be known by these three groups who are self-controlled;
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'O Purushottama!footnote{insight, for enlightenment. These can be grouped as Class B [nearly corresponding to jijñāsu]. Lastly there are the prayers that ask for nothing, that consist in contemplation and adoration of the Divine Perfection, in intense aspiration for union with God--the ecstasy of the mystic, the meditation of the sage, the soaring rapture of the saint. These we will call class C [corresponding to jñānī]. Vide notes 2, 3, 4 of P: 243; and 1 of P: 244.}, What is Tad-Brahma? What is Adhyātma? What is Karma? What again is that which was called Adhibhūta; and what is Adhidaiva?
+</details>
 </details>
 
 </div>
@@ -143,9 +148,20 @@ title = "01 किन् तद्ब्रह्म"
 चैतन्यं वां।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 हे पुरुषोत्तम! यद् आत्मभक्ता विदुरित्युक्तम् , तद् ब्रह्म किम्? \[अध्यात्मं किम्?\] तत् कर्म किम्? अधिभूतं किं प्रोक्तं शास्त्रज्ञैः? अधिदैवं च किमुच्यते? (अधिभूतं किम्? अधिदैवं च किमित्यर्थः।) किं किं वस्तु ब्रह्माध्यात्मादिशब्दैरुच्यत इत्यर्थः॥१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+What is that Brahman ? What about the Individual Self (Adhyâtma) ? What is action (Karma), O Purushottama ? And what is declared to be the physical region (Adhibhûta) ? And what is the divine region (Adhidaiva) said to be ? And how and who is Adhiyajña (the Entity concerned with Sacrifice) here in this body, O Madhusûdana, and how at the time of death art Thou to be known by the self-controlled ?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किं तदिति । परावरयोरुभयोरपि ब्रह्मशब्दार्थत्वादत्र विवक्षितं परं वा किमपरं वा ब्रह्म तदुच्यतां । आत्मानं देहमधितिष्ठतीत्यध्यात्मत्वं प्राणेन्द्रियादीनां प्रतीचश्च संभवति । तस्मात् किमध्यात्मं प्राणो वा श्रोत्रादिर्वा उत आत्मा वा । कर्मणोऽपि श्रौतं स्मार्तं लौकिकं चेति त्रैविध्यात्कर्मशब्देन किं विवक्षितम् । भूतानां कार्यकारणभेदेन पृथिव्यादिभेदेन चानेकत्वसंभवादधिभूतमिति किं प्रोक्तम् । किंचाधिदैवमित्यग्न्यादयो देवाः सर्वे वा उतैकदेशो वा तत्संबन्धि यत्किंचित्क्रियान्तरं वा किमुच्यते ।
 </details>
 </details>
 
@@ -169,6 +185,11 @@ title = "01 किन् तद्ब्रह्म"
 तेनानन्तर्यलक्षणाऽपि सङ्गतिः सिद्धा तत्प्रसङ्गेनैव
 मरणकालकर्तव्याद्युपदेशात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: What is that Brahman, what is the Adhyatma, what is Karma, O Purushottama? And what is declared to be the Adhibhuta and what is spoken of as Adhidaiva?
+</details>
 </details>
 
 </div>
@@ -178,12 +199,23 @@ title = "01 किन् तद्ब्रह्म"
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥8.1 -- 8.2॥ ते ब्रह्म तद्विदुः इत्यादिना यत् भगवता उपक्षिप्तं तत् प्रश्ननवकपूर्वकं +++(S पूर्वं)+++ निर्णयति ( निर्णाययति N निर्वर्णयति) --किं तद् ब्रह्मेति। अधियज्ञ इति। अधियज्ञः कथम् \[कश्च\] कोऽत्र देहे तिष्ठति इति शेषः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 8.1 See Comment under 8.2
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ सप्तमेऽध्याये प्रतिपादितज्ञानविदो  
+भक्तिलक्षणविज्ञानविशारदा ब्रह्मादीन् प्रकारान् विदुरिति यत्  
+भगवता उक्तं, ततस्तेषां प्रकाराणां  
+संजातस्वरूपजिज्ञासोऽर्जुन उवाच -
+
+किं तद्ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम ।  
+अधिभूतं च किं प्रोक्तमधिदैवं किमुच्यते ॥ १ ॥
 </details>
 </details>
 
@@ -271,6 +303,17 @@ O best among men; What is declared to be Adhibhuta; And, what is Adhidaiva said 
 च and; किम् what; प्रोक्तम् declared; अधिदैवम् Adhidaiva; किम् what;
 उच्यते is called.Commentary In the last two verses of the seventh chapter Lord Krishna had used certain philosophical and technical terms such as Adhyatma; Adhibhuta; Adhidaiva and Adhiyajna. Arjuna does not understand the meaning of these terms. So he proceeds to ask the Lord the above estions for their elucidation. Lord Krishna gives the answers succinctly to the above estions in their order.Some treat this chapter as Abhyasa Yoga because in this chapter verses 7; 8; 10; 12; 13 and 14 deal with spiritual practices. Verse 7 treats of Karma and Bhakti Yoga combined (giving the hands to the service of humanity or society and fixing the mind on the Lord). Verse 8 deals with Abhyasa Yoga. Verses 10; 12 and 13 treat of Hatha Yoga (how to raise the lifeforce t the Ajna Chakra and the Sahasrara and the Brahmarandhra). Verse 14 treats of the easy Yoga of constant Namasmarana or remembering the names of the Lord constantly. This alone will help the spiritual aspirant to approach the Lord easily.The nature of Brahman; the individual Self (Adhyatma); the nature of action; the nature of the objective universe or phenomena
 (Adhibhuta); knowledge of the shining ones (Adhidaiva); and the secret of sacrifice (Adhiyajna) are described in this discourse. The perfect sage will have perfect knowledge. He will have perfect knowledge of not only the manifested Brahman but also of the transcendental Brahman and the why of the universe; etc.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna Said: 1. what is that Brahman, what is Adhyātma, and what is action, O best of men? What is called the Adhibhuta and what is said to be the Adhidaiva?
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+What is that Brahman, what the Adhyâtma, and what, O best of beings! is action? And what is called the Adhibhûta?
 </details>
 </details>
 

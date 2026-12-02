@@ -29,6 +29,11 @@ title_full = "072 गौओंके लोक और गोदानविष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Thou hast, O grandsire, discoursed to me the topic of gifts of kine in speaking of the Rishi Nachiketa Thou hast also impliedly discoursed, O puissant one, on the efficacy and pre-eminence of that act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तं ते गोप्रदानं वै नाचिकेतमृषिं प्रति।  
@@ -54,6 +59,11 @@ _युधिष्ठिरने पूछा—_ प्रभो! आपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast also told me, O grandsire of great intelligence, of the exceedingly afflicting character of the calamity that overtook the high-souled king Nriga in consequence of a single fault of his.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृगेण च महद्दुःखमनुभूतं महात्मना।  
@@ -74,6 +84,11 @@ _युधिष्ठिरने पूछा—_ प्रभो! आपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He had to dwell for a tong time at Dwaravati (in the form of a mighty lizard) and how Krishna became the cause of his rescue from that miserable plight. I have, however, one doubt. It is on the subject of the regions of kine. I desire to hear, in detail, about those regions which are reserved for the residence of persons that make gifts of kine.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वारवत्यां यथा चासौ निविशन्त्यां समुद्धृतः।  
@@ -93,6 +108,11 @@ _युधिष्ठिरने पूछा—_ प्रभो! आपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is recited the old narrative of the discourse between Him who sprang from the primeval lotus and him who performed a hundred sacrifices.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +138,11 @@ _युधिष्ठिरने पूछा—_ प्रभो! आपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sakra said, 'I see, O Grandsire, that those who are residents of the region of kine transcend by their resplendence the prosperity of the denizens of heaven and pass them by (as beings of an inferior station).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +194,11 @@ _इन्द्रने पूछा—_ भगवन्! मैं देख�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This has raised a doubt in my mind. Of what kind, O holy one, are the regions of kine? Tell me all about them, O sinless one! Verily, what is the nature of those regions that are inhabited by givers of kine? I wish to know this of what kind are those regions?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीदृशा भगवल्ँलोका गवां तद् ब्रूहि मेऽनघ।  
@@ -195,6 +225,11 @@ _इन्द्रने पूछा—_ भगवन्! मैं देख�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What fruits do they bring? What is the highest object there which the denizens thereof succeeds in winning? What are its virtues? How also do men, freed from every kind of anxiety, succeed in going to those regions?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीदृशाः किंफलाः किंस्वित् परमस्तत्र को गुणः।  
@@ -220,6 +255,11 @@ _इन्द्रने पूछा—_ भगवन्! मैं देख�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For what period does the giver of a cow enjoy the fruits that are borne by his gift? How may persons make gifts of many kine and how may they make gifts of a few kine?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कियत्कालं प्रदानस्य दाता च फलमश्नुते।  
@@ -239,6 +279,11 @@ _इन्द्रने पूछा—_ भगवन्! मैं देख�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What are the merits attaching to gifts of many kine and what those that attach to gifts of a few only? How also do persons become givers of kine without giving any kine in reality? Do thou tell me all this. How does one making gifts of even many kine, O puissant lord, become the equal of one that has made gift of only a few kine?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +311,11 @@ _इन्द्रने पूछा—_ भगवन्! मैं देख�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How also does one who make gifts of only a few kine succeed in becoming the equal of one who has made gifts of many kine?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं वा बहुदाता स्यादल्पदात्रा समः प्रभो।  
@@ -285,6 +335,11 @@ _इन्द्रने पूछा—_ भगवन्! मैं देख�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What kind or Dakshina is regarded as distinguished for pre-eminence in the matter of gifts of kine? It behoveth thee, O holy one, to discourse unto me on all this agreeably to truth.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

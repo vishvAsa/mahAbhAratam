@@ -29,6 +29,11 @@ title_full = "124 धृतराष्ट्रके अनुरोधसे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'O holy one, it is even so as thou, O Narada, sayest. My wish also is precisely such, but, O holy one, I have no power (to carry them out)!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन्नेवमेवैतद् यथा वदसि नारद।  
@@ -59,6 +64,11 @@ _धृतराष्ट्र बोले—_ भगवन् नारद! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The Kuru king, having said these words unto Narada, then addressed Krishna and said, 'Thou hast, O Kesava, told me that which leadeth to heaven, what is beneficial to the world, consistent with virtue, and fraught with reason. I am not, however, O sire, independent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततः कृष्णमभ्यभाषत कौरवः।  
@@ -80,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana never doth what is agreeable to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +125,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, O mighty-armed Krishna, O best of persons, strive to persuade that foolish and wicked son of mine, who disobeyeth my commands. O mighty-armed one, he never listeneth to the beneficial words, O Hrishikesa, of Gandhari, or of wise Vidura, or of other friends headed by Bhishma, all of whom seek his good. Do thou, therefore, thyself counsel that crooked, senseless, and wicked-souled prince, of evil disposition and sinful heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शृणोति महाबाहो वचनं साधुभाषितम् ॥ ४ ॥  
@@ -139,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By doing this, O Janardana, thou shalt have done that noble act which a friend should ever do.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +223,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, he of Vrishni's race, conversant with the truths of virtue and profit, approached nearer to the ever-wrathful Duryodhana and said unto him these sweet words, 'O Duryodhana, O best of the Kurus, listen to these words of mine, uttered especially for thy good, as also, O Bharata, for that of thy followers, Thou art born in a race that is distinguished for its great wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन निबोधेदं मद्वाक्यं कुरुसत्तम ॥ ८ ॥  
@@ -250,6 +280,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee to act righteously as I indicate.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दौष्कुलेया दुरात्मानो नृशंसा निरपत्रपाः ॥ १० ॥  
@@ -275,6 +310,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of learning and endued with excellent behaviour, thou art adorned with every excellent quality.
+
+They that are born in ignoble families, or are wicked-souled, cruel, and shameless, they only, O sire, act in the way that seemeth acceptable to thee. In this world, the inclinations of those only that are righteous seem to be consistent with the dictates of virtue and profit. The inclinations, however, of those that are unrighteous seem to be perverse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +344,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull of Bharata's race, the disposition that thou art repeatedly manifesting is of that perverse kind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +379,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Persistence in such behaviour is sinful, frightful, highly wicked, and capable of leading to death itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमनर्थं परिहरन्नात्मश्रेयः करिष्यसि ।  
@@ -352,6 +404,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is besides, causeless, while, again, thou canst not, O Bharata, adhere to it long. If by avoiding this which is productive only of woe, thou wilt achieve thy own good, if, O chastiser of foes, thou wilt escape from the sinful and disreputable deeds of thy brothers, followers, and counsellors, then, O tiger among men, make peace, O bull among the Bharatas, with the sons of Pandu who are all endued with great wisdom and great bravery with great exertion and great learning an all of whom have their souls under complete control.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +439,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such conduct will be agreeable to and conducive to the happiness of Dhritarashtra who is endued with great wisdom, of grandsire (Bhishma), Drona, the high-souled Kripa, Somadatta, wise Vahlika, Aswatthaman, Vikarna, Sanjaya, Vivingsati, and of many of thy kinsmen, O chastiser of foes, and many of thy friends also.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +659,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole world, O sire, will derive benefit from that peace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सतां मतमतिक्रम्य योऽसतां वर्तते मते।  
@@ -637,6 +704,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art endued with modesty, born in a noble race, hast learning and kindness of heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽसत्सेवी वृथाचारो न श्रोता सुहृदां सताम्।  
@@ -656,6 +728,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Be obedient, O sire, to the commands of thy father, and also of thy mother, O bull of Bharata's race. They that are good sons always regard that to be beneficial which their fathers command. Indeed, when overtaken by calamity, every one recollects the injunctions of his father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -717,6 +794,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Peace with the Pandavas, O sire, recommend itself to thy father. Let it, therefore, O chief of the Kurus recommend itself to thee also with thy counsellors. That mortal who having listened to the counsels of friends doth not act according to them, is consumed at the end by the consequences of his disregard, like him who swalloweth the fruit called Kimpaka. He that from folly doth not accept beneficial counsels, unnerved by procrastination and unable to attain his object, is obliged to repent at last. He, on the other hand, who having listened to beneficial counsels accepteth them at once, abandoning his opinion, always winneth happiness in the world. He that rejects the words of well-meaning friends, regarding those words as opposed to his interest, but accepts words that are really so opposed, is soon subjugated by his foes. Disregarding the opinions of the righteous he that abideth by the opinions of the wicked, soon maketh his friends weep for him in consequence of his being plunged into distress.
+
+Forsaking superior counsellors he that seeketh the advice of inferior ones, soon falleth into great distress and succeedeth not in saving himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मिथ्योपचरितास्तात जन्मप्रभृति बान्धवाः ।  
@@ -748,6 +832,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That companion of the sinful, who behaveth falsely and never listeneth to good friends, who honoureth strangers but hateth those that are his own, is soon, O Bharata, cast off by the Earth. O bull of Bharata's race, having quarrelled with those (the sons of Pandu), thou seekest protection from others viz., those that are sinful, incapable, and foolish. What other man is there on earth besides thee, who, disregarding kinsmen, that are all mighty charioteers, and each of whom resembleth Sakra himself, would seek protection and aid from strangers? Thou hast persecuted the sons of Kunti, from their very birth. They have not been angry with thee, for the sons of Pandu are indeed virtuous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयापि प्रतिपत्तव्यं तथैव भरतर्षभ।  
@@ -773,6 +862,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Although thou hast behaved deceitfully towards the Pandavas from their very birth, yet, O mighty-armed one, those distinguished persons have acted generously towards thee. It behoveth thee, therefore, O bull of Bharata's race, to act towards those principal kinsmen of thine with equal generosity. Do not yield thyself to the influence of wrath. O bull of Bharata's race, the exertions of the wise are always associated with virtue, profit, and desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -818,6 +912,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, indeed, all these three cannot be attained, men follow at least virtue and profit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -944,6 +1043,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, again, these three are pursued separately, it is seen that they that have their hearts under control, choose virtue;
+
+they that are neither good nor bad but occupy a middle station, choose profit, which is always the subject of dispute; while they that are fools choose the gratification of desire. The fool that from temptation giveth up virtue and pursueth profit and desire by unrighteous means, is soon destroyed by his senses. He that speaketh profit and desire, should yet practise virtue at the outset, for neither profit nor desire is (really) dissociated from virtue. O king, it hath been said that virtue alone is the cause of the three, for he that seeketh the three, may, by the aid of virtue alone, grow like fire when brought into contact with a heap of dry grass. O bull of Bharata's race, thou seeketh, O sire, by unrighteous means this extensive empire, flourishing with prosperity and well-known to all the monarchs of the earth. O king, he that behaveth falsely towards those that live and conduct themselves righteously, certainly cutteth down his own self, like a forest with an axe. One must not seek to confound his understanding whose overthrow one doth not like, for, if one's understanding is confounded, one can never devote his attention to what is beneficial.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तस्य हि मतिं छिन्द्याद् यस्य नेच्छेत्‌ पराभवम्।  
@@ -966,6 +1072,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One that hath his soul under control never, O Bharata, disregardeth anybody in the three worlds,--no, not even the commonest creature, far less those bulls among men, the sons of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -999,6 +1110,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that surrendereth himself to the influence of anger loseth his sense of right and wrong. Rank growth must always be cut off.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैर्हि सम्प्रीयमाणस्त्वं सर्वान् कामानवाप्स्यसि।  
@@ -1031,6 +1147,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, O Bharata, this is the proof. At present, O sire, union with the sons of Pandu is better for thee than thy union with the wicked. If thou makest peace with them, thou mayst obtain the fruition of all thy wishes. O best of kings, while enjoying the kingdom that has been founded by the Pandavas, thou seekest protection from others, disregarding the Pandavas themselves. Reposing the cares of thy state on Dussasana, Durvisaha, Karna, and Suvala's son, thou desirest the continuance of thy prosperity, O Bharata. These, however, are far inferior to the Pandavas in knowledge, in virtue, in capacity for acquiring wealth, and in prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासने दुर्विषहे कर्णे चापि ससौबले ॥ ४५ ॥  
@@ -1057,6 +1178,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O Bharata, (let alone the four I have mentioned) all these kings together, with thee at their head, are incapable of even looking at the face of Bhima, when angry, on the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैते तव पर्याप्ता ज्ञाने धर्मार्थयोस्तथा ॥ ४६ ॥  
@@ -1082,6 +1208,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sire, this force consisting of all the kings of the earth is, indeed, at thy elbow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1110,6 +1241,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There are also Bhishma, and Drona, and this Karna, and Kripa, and Bhurisrava, and Somadatta, and Aswatthaman, and Jayadratha. All these together are incapable of fighting against Dhananjaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1140,6 +1276,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Arjuna is incapable of being vanquished in battle even by all the gods, Asuras, men, and Gandharvas. Do not set thy heart for battle. Seest thou the man in any of the royal races of the earth, who having encountered Arjuna in battle can return home safe and sound? O bull of Bharata's race, what advantage is there in a universal slaughter?
+
+Show me a single man who will defeat that Arjuna, by defeating whom alone victory may be thine?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1219,6 +1362,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who will encounter that son of Pandu in battle, who had vanquished all the celestials with the Gandharvas, Yakshas and Pannagas at Khandavaprastha?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स देवान् सगन्धर्वान् सयक्षासुरपन्नगान्।  
@@ -1260,6 +1408,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then also the marvellous account that is heard of what happened at Virata's city, touching that encounter between one and many, is sufficient proof of this, Hopest thou to vanquish in battle Arjuna who when excited with rage is invincible, irresistible, ever-victorious, and undeteriorating Arjuna, that hero, who gratified the God of gods, Siva himself in fight? With myself again as his second when that son of Pritha will rush to the field of battle against an enemy, who is there that is competent to challenge him then?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धे येन महादेवः साक्षात् संतोषितः शिवः।  
@@ -1288,6 +1441,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Can Purandara himself do so?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद् द्वितीयं पुनः पार्थं कः प्रार्थयितुमर्हति।  
@@ -1314,6 +1472,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that would vanquish Arjuna in battle would support the Earth on his arms, consume in rage the whole population of the Earth, and hurl the very gods from heaven. Look at thy sons, thy brothers, kinsmen, and other relatives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहुभ्यामुद्वहेद् भूमिं दहेत् क्रुद्ध इमाः प्रजाः।  
@@ -1333,6 +1496,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let not these chiefs of Bharata's race all perish on thy account.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1354,6 +1522,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let not the race of Kauravas be exterminated or reduced. O king, let not people say that thou art the exterminator of thy race and the destroyer of its achievements.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्तु शेषं कौरवाणां मा पराभूदिदं कुलम्।  
@@ -1373,6 +1546,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those mighty car-warriors, the Pandavas (if peace be made) will install thee as the Yuvaraja, and thy father Dhritarashtra, that lord of men, as the sovereign of this extensive empire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1413,6 +1591,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not, O sire, disregard the prosperity that is awaiting thee and is sure to come.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

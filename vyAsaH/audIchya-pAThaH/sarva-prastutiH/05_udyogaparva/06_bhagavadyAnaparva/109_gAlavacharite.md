@@ -29,6 +29,11 @@ title_full = "109 दक्षिण दिशाका वर्णन"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Garuda continued, 'In days of yore, Vivaswat, having performed a sacrifice, gave this quarter away as a present (Dakshina) unto his preceptor, And it is for this that this region is known by the name of Dakshina (south).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं विवस्वता पूर्वं श्रौतेन विधिना किल।  
@@ -54,6 +59,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is here that the Pitris of the three worlds have their habitation. And, O Brahmana, it is said that a class of celestials subsisting upon smoke alone also live there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र लोकत्रयस्यास्य पितृपक्षः प्रतिष्ठितः।  
@@ -78,6 +88,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those celestials also that go by the name of Viswedevas always dwell in this region along with the Pitris. Worshipped in sacrifices in all the worlds, they are equal sharers with the Pitris. This quarter is called the second door of Yama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +125,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is here that the periods allotted to men are calculated in Trutis and Lavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् द्वितीयं देवस्य द्वारमाचक्षते द्विज।  
@@ -140,6 +160,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this region always dwell the celestial Rishis, the Pitriloka Rishis, and the royal Rishis, in great happiness. Here are religion and truth. It is here that the acts (of persons) exhibit their fruits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +211,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This region, O best of the twice-born, is the goal of the acts of the dead. It is this region, O best of regenerate persons, whither all must repair. And as creatures are all overwhelmed by darkness, they cannot, therefore, come hither in bliss.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा दिक् सा द्विजश्रेष्ठ यां सर्वः प्रतिपद्यते।  
@@ -211,6 +241,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here, O bull among regenerate persons, are many thousands of Malevolent Rakshasas in order to be seen by the sinful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैर्ऋतानां सहस्राणि बहून्यत्र द्विजर्षभ।  
@@ -230,6 +265,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here, O Brahmana, in the bowers on the breast of Mandara and in the abodes of regenerate Rishis, the Gandharvas chant psalms, stealing away both the heart and the intellect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +295,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was here that Raivata (a Daitya), hearing the Sama hymns sung in a sweet voice, retired to the woods, leaving his wife and friends and kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +328,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this region, O Brahmana, Manu and Yavakrita's son together set a limit which Surya can never overstep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र सावर्णिना चैव यवक्रीतात्मजेन च।  
@@ -308,6 +358,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was here that the illustrious descendant of Pulastya, Ravana, the king of the Rakshasas, undergoing ascetic austerities, solicited (the boon of) immortality from the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र राक्षसराजेन पौलस्त्येन महात्मना।  
@@ -327,6 +382,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was here that (the Asura) Vritra, in consequence of his wicked conduct, incurred the enmity of Sakra. It is in this region that lives of diverse forms all come and are then dissociated into their five (constituent) elements.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +413,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is in this region, O Galava, that men of wicked deeds rot (in tortures). It is here that the river Vaitarani flows, filled with the bodies of persons condemned to hell. Arrived here, persons attain to the extremes of happiness and misery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र दुष्कृतकर्माणो नराः पच्यन्ति गालव।  
@@ -378,6 +443,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reaching this region, the sun droppeth sweet waters and thence proceeding again to the direction named after (Vasishtha), once more droppeth dew, It was here that I once obtained (for food), a prodigious elephant battling with an enormous tortoise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +512,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was here that the great sage Chakradhanu took his birth from Surya. That divine sage afterwards came to be known by the name of Kapila, and it was by him that the (sixty thousand) sons of Sagara were afflicted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र चक्रधनुर्नाम सूर्याज्जातो महानृषिः ॥ १७ ॥  
@@ -468,6 +543,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was here that a class of Brahmanas named Sivas, fully mastering the Vedas, became crowned with (ascetic) success. Having studied all the Vedas they at last attained eternal salvation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र सिद्धाः शिवा नाम ब्राह्मणा वेदपारगाः ॥ १८ ॥  
@@ -493,6 +573,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this region is the city called Bhogavati that is ruled by Vasuki, by the Naga Takshaka and also by Airavata. They that have to journey hither (after death) encounter here a thick gloom. And so thick is that gloom that it cannot be penetrated by either the Sun himself or by Agni.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +635,13 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Worthy of worship as thou art, even thou shalt have to pass this road. Tell me now if thou wishest to sojourn towards this direction. Else, I listen to an account of the western direction.'" [^g5_5_109_1_n1]
+
+[^g5_5_109_1_n1]: Small divisions of time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "061 अर्जुनका उत्तरकुमारको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Having defeated Vikartana's son, Arjuna said unto the son of Virata, 'Take me towards that division where yonder device of a golden palmyra is seen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वैकर्तनं जित्वा पार्थो वैराटिमब्रवीत्।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There our grandfather, Santanu's son, like unto a celestial, waiteth, desirous of an encounter with me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र शान्तनवो भीष्मो रथेऽस्माकं पितामहः।  
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 अत्र शान्तनवो भीष्मो रथेऽस्माकं पितामहः।  
 क्वाङ्क्षमाणो मया युद्धं तिष्ठत्यमरदर्शनः ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शतह्रदां जृम्भमाणाम् इत्यत्र ‘शतह्रदा ह्रादिनी तटिद्विद्युत्’ इत्यभिधानात् शतह्रदा विद्युत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -81,6 +96,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, beholding that mighty host thronged with cars and horses and elephants, Uttara, sorely pierced with arrows, said, 'O hero, I am no longer able to guide thy excellent steeds. My spirits droop and my mind is exceedingly bewildered.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 यह सुनकर उत्तरने, जो बाणोंसे अत्यन्त घायल हो चुका था, रथों, हाथियों और घोड़ोंसे भरी हुई विशाल सेनाकी ओर देखकर कहा—‘वीर! अब मैं युद्धभूमिमें आपके उत्तम घोड़ोंको नहीं सँभाल सकूँगा। मेरे प्राण बड़ी व्यथामें हैं और मन व्याकुल-सा हो रहा है’॥३-४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भीष्मं भीष्मस्य वाजिभिः इत्यत्र भीष्मं भयङ्करं भीष्मस्य रथानीकं वाजिभिरगाहतेति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -103,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the directions seem to be whirling before my eyes in consequence of the energy of the celestial weapons used by thee and the Kurus. I have been deprived of my senses by the stench of fat and blood and flesh. Beholding all this, from terror my mind is, as it were, cleft in twain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +183,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Never before had I beheld such a muster of horses in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदृष्टपूर्वः शूराणां मया संख्ये समागमः।  
@@ -177,6 +212,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at the flapping of fences, and the blare of conchs, the leonine roars made by the warriors and the shrieks of elephants, and the twang of the Gandiva resembling the thunder, I have, O hero, been so stupefied that I have been deprived of both hearing and memory. And, O hero, beholding thee incessantly drawing to a circle, in course of the conflict, the Gandiva which resembleth a circle of fire, my sight faileth me and my heart is rent asunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलातचक्रप्रतिमं मण्डलं सततं त्वया।  
@@ -197,6 +237,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing thy fierce form in battle, like that of the wielder of the Pinaka while inflamed with wrath, and looking also at the terrible arrows shot by thee, I am filled with fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +287,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I fail to see when thou takest up thy excellent arrows, when thou fixest them on the bow-string, and when thou lettest them off. And though all this is done before my eyes, yet, deprived of my senses, I do not see it. My spirits are drooping and earth itself seems to be swimming before me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +340,11 @@ _अर्जुन बोले—_ नरश्रेष्ठ! डरो म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have no strength to hold the whip and the reins.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजपुत्रोऽसि भद्रं ते कुले मत्स्यस्य विश्रुते।  
@@ -317,6 +372,11 @@ _अर्जुन बोले—_ नरश्रेष्ठ! डरो म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, Arjuna said, 'Do thou not fear. Assure thyself. Thou also hast, on the field of battle performed, O bull among men, wonderful feats.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महाबाहुर्वैराटिं नरसत्तमः ।  
@@ -336,6 +396,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blessed be thou, thou art a prince and born in the illustrious line of Matsyas. It behoveth thee not to feel dispirited in chastising thy foes. Therefore, O prince, stationed on my car, muster all thy fortitude and hold the reins of my steeds, O slayer of foes, when I once more become engaged in battle.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +431,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having said this unto Virata's son, that best of men and foremost of car-warriors, the mighty-armed Arjuna, again addressed the son of Virata, saying. 'Take me without delay to the van of Bhishma's division. I will cut off his very bow-string in the battle. Thou shalt behold today the celestial weapons of blazing beauty, shot by me, look like flashes of lightning disporting amid the clouds in the sky. The Kauravas shall behold the gold decked back of my Gandiva today, and assembled together the foe shall dispute, saying,--By which hand of his, the right or the left, doth he should? And I shall cause a dreadful river (of death) to flow today towards the other world with blood for its waters and cars for its eddies, and elephants for its crocodiles. I shall today, with my straight arrows, extirpate the Kuru forest having hands and feet and heads and backs and arms for the branches of its trees. Alone, bow in hand, vanquishing the Kuru host, a hundred paths shall open before me like those of a forest in conflagration. Struck by me thou shalt today behold the Kuru army moving round and round like a wheel (unable to fly off the field). I shall show thee today my excellent training in arrows and weapons. Stay thou on my car firmly, whether the ground be smooth or uneven. I can pierce with my winged arrows even the mountain of Sumeru that stands touching the very heavens.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +557,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I slew of old, at Indra's command, hundreds and thousands of Paulomas and Kalakhanjas in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमिन्द्रस्य वचनात् संग्रामेऽभ्यहनं पुरा।  
@@ -506,6 +581,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have obtained my firmness of grasp from Indra, and my lightness of hand from Brahman, and I have learnt various modes of fierce attack and defence amid crowds of foes from Prajapati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +612,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I vanquished, on the other side of the great ocean, sixty thousands of car-warriors--all fierce archers--residing in Hiranyapura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं पारे समुद्रस्य हिरण्यपुरवासिनाम्।  
@@ -557,6 +642,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, now I defeat the multitudinous host of the Kurus like a tempest scattering a heap of cotton. With my fiery arrows I shall today set the Kuru-forest to fire, having banners for its trees, the foot-soldiers for its shrubs, and the car-warriors for its beasts of prey.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +683,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 रथसिंहगणैः आ समन्तात् युतम् ॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रथसिंहमनाक्षिप्य इत्यत्र रथसिंहं रथश्रेष्ठम् अनाक्षिप्य अनिक्षिप्य अस्थापयित्वेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -626,6 +721,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like unto the wielder of the thunderbolt overthrowing the Danavas, alone I shall, with my straight arrows, bring down from the chambers of their cars the mighty warrior of the Kuru army stationed therein and struggling in the conflict to the best of their power. I have obtained from Rudra the Raudra, from Varuna the Varuna from Agni the Agneya, from the god of Wind the Vayava, and from Sakra the thunderbolt and other weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रौद्रं रुद्रादहं ह्यस्त्रं वारुणं वरुणादपि।  
@@ -646,6 +746,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall certainly exterminate the fierce Dhartarashtra-forest though protected by many leonine warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -671,6 +776,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Virata's son, let thy fears be dispelled.'
+
+"Vaisampayana continued, 'Thus assured by Savyasachin, the son of Virata penetrated into that fierce array of cars protected by Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -707,6 +819,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 रणभूमिमें कौरवोंको जीतनेकी इच्छासे आते हुए महाबाहु अर्जुनको कठोर कर्म करनेवाले गंगानन्दन भीष्मने बिना किसी घबराहटके रोक दिया॥३४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परीप्सन् भारतं रण इत्यत्र भारतं सैन्यं परीप्सन् परिपातुमिच्छन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -716,6 +833,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Ganga, however, of fierce deeds, cheerfully withstood the mighty-armed hero advancing from desire of vanquishing the heroes in battle. Jishnu, then, confronting Bhishma, cut off his standard clean off at the roots by shooting a gold-decked arrow pierced by which it fell to the ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,6 +866,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at this, four mighty warriors, Dussasana and Vikarna and Dussaha and Vivingsati, skilled in weapons and endued with great energy, and all decked with handsome garlands and ornaments, rushed towards that terrible bowman. And advancing towards Vibhatsu--that fierce archer, these all encompassed him around.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चित्रमाल्याभरणाः कृतविद्या मनस्विनः।  
@@ -765,6 +892,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the heroic Dussasana pierced the son of Virata with a crescent-shaped arrow and he pierced Arjuna with another arrow in the breast. And Jishnu, confronting Dussasana, cut off by means of a sharp-edged arrow furnished with vulturine wings his adversary's bow plaited with gold, and then pierced his person in the breast by means of five arrows. And afflicted by the arrows of Partha. Dussasana fled, leaving the combat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -821,6 +953,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 एनं दुःशासनम् ॥४०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तदैन्द्रं पञ्चवार्षिकम् इत्यत्र चत्वारो दिशः ऊर्ध्वं चेति पञ्चसु दिक्षु वार्षिकं शरवर्षसम्बन्धि शरवर्षणशीलमिति यावत् । पञ्चे प्रपञ्चे शरवर्षणशीलं वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -830,6 +967,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vikarna, the son of Dhritarashtra, pierced Arjuna--that slayer of hostile heroes, by means of sharp and straight arrows furnished with vulturine wings. But the son of Kunti within a moment hit him also in the forehead with straight shafts. And pierced by Arjuna, he fell down from his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -871,6 +1013,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at this, Dussaha, supported by Vivingsati, covered Arjuna with a cloud of sharp arrows, impelled by the desire of rescuing his brother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्थमभिद्रुत्य दुःसहः सविविंशतिः।  
@@ -890,6 +1037,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhananjaya, however, without the least anxiety, pierced both of them almost at the same instant by means of couple of keen-edged arrows and then slew the steeds of both.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -911,6 +1063,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there upon, both those sons of Dhritarashtra, deprived of their steeds and their bodies mangled were taken away by the warrior behind them who had rushed forward with other cars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ हताश्वौ विभिन्नाङ्गौ धृतराष्ट्रात्मजावुभौ।  
@@ -930,6 +1087,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the unvanquished Vibhatsu, the mighty son of Kunti, decked with diadem and sure of aim, simultaneously attacked all sides with his arrows.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "35 यया स्वप्नम्"
 
 18.35 That Dhrti by which a foolish person does not give up, i.e. persists in, sleep, and sensuous indulgence through the activities of the mind, vital force etc., - that Dhrti is of the nature of Tamas. The terms fear, grief and depression indicate the objects generating fear, grief etc. That Dhrti by which one maintains the activities of the mind, the vital force etc., as a means for these, is of the nature of Tamas.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is Tāmasa-Purpose, Pārtha! by which the fool doth not shake off slumber, dread, grief, despair and folly.'
+</details>
 </details>
 
 </div>
@@ -109,11 +114,29 @@ division of results and happiness:
 मन्यते दुर्मेधा विवेकासमर्था धृतिः सा पार्थ; तामसी।
 </details>
 
+
 <details><summary>रामरायः - ३५</summary>
 
 ययेति। दुर्मेधाः यया स्वप्नं भयं शोकं विषादं मदमेव च न विमुञ्चति, हे पार्थ ! सा धृतिस्तामसी भवति। विषयेति। आत्मनो विषयसेवामेव बहु मन्यमानःसन् येन मत्त इव भवति, स मद इत्यर्थः। स्वप्नभयादय एव मया नित्यं कर्तव्या इति मनस्यनुसन्धाय तदर्थं मनःप्राणेन्द्रियक्रिया यया धारयति पुरुषः, सा धृतिस्तामसीत्यर्थः। एवंविधाया धृतेर्बुद्धिवृत्तेर्दुष्टत्वाद् दुर्बुद्धेः पुरुषस्यैवेदृशी धृतिरित्याह —दुर्मेधा इति। दुष्टा मेधा बुद्धिर्यस्य स दुर्मेधाः। ‘नित्यमसिच् प्रजामेधयो’रित्यसिच्। फलमनभिसन्धाय, स्वप्नभयादिकं विहाय, मोक्षार्थं मनआदिक्रियाः पुरुषेण धृत्या धारयितव्या मुमुक्षुणेति श्लोकत्रयार्थः॥३५॥
 
 [[८९१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That with which a stupid man does not give up sleep, fear, grief, depression and lust, that firmness, O Pârtha, is Tâmasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ययेति । दुष्टा तमोदोषदूषिता मेधा बुद्धिर्यस्य स दुर्मेधाः दुर्भगः पुरुषः यया धृत्या स्वप्नं निद्रां भयं शोकं विषादं च मदमेव सदा धारयते नतु क्वचिदपि मुञ्चति सा निद्रादीनां धात्री धृतिस्तामसीत्युच्यते । सर्वव्यवहारहेतोर्बुद्धेस्त्रैविध्ये सिद्धे तद्द्वारभूतानां श्रोत्रादिकरणानामपि सात्त्विकत्वादिभेदसद्भावः सूचितः ।  
+एवं गुणभेदेन कर्तॄणां कारणानां कर्मणां च त्रैविध्यमुक्त्वा कर्मफलस्य सुखस्यापि त्रैविध्यं वदन् सात्त्विकसुखस्य स्वरूपमाह द्वाभ्याम्-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ययेति । हे पार्थ ! आत्मानात्मविवेकवैकल्येन दुष्टा मेधा यस्य स यो ऽयं दुर्मेधाः पुरुषो यया धृत्या स्वप्नं निद्रां भयं त्रासं शोकं विषण्णतां सर्वप्रकारेण मत्तुल्यः को ऽपि नास्तीति मदमेव च कदा ऽपि न विमुञ्चति, तस्य सा धृतिः तामसी स्मृतेत्यर्थः ।  
+सुखस्यापि त्रैविध्यं प्रतिजानीते—
 </details>
 </details>
 
@@ -130,6 +153,11 @@ division of results and happiness:
 <details><summary>जयतीर्थः</summary>
 
 ॥18.35॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+That by which one of corrupt understanding does not give up sleep, fear, grief, despondency and intoxication,—that Dhriti, O Partha, is of Tâmasa nature.
 </details>
 </details>
 
@@ -224,6 +252,16 @@ despair; मदम् conceit; एव indeed; च and; न not; विमुञ�
 दुर्मेधाः a stupid man; धृतिः firmness; सा that; पार्थ O Arjuna; तामसी
 Tamasic (dark).Commentary The man who is an embodiment of darkness is made up of every possible kind of evil. He is very indolent and sinful.
 He is inordinately addicted to sleep. He considers these to be only proper. He experiences sorrow on account of his evil actions. As he is very much attached to the body he entertains great fear. He is ever discontented at heart. He is lustful and selfconceited. He does not know how to behave. He is rude and insolent. He indulges much in sensual pleasures.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The tenacity by which a stupid person does not give up sleep, fear, grief, depression and pride, is Tamasika, O Partha.
+</details>
+
+<details><summary>Telang</summary>
+
+But, O Arguna! that courage is passionate, by which one adheres to piety, lust, and wealth, and through attachment wishes, O son of Prithâ! for the fruit, That courage is dark, O son of Prithâ! by which an undiscerning man does not give up sleep, fear, sorrow, despondency, and folly.
 </details>
 </details>
 

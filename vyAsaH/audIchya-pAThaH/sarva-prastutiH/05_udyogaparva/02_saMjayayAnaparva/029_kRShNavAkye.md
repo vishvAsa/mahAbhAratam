@@ -31,6 +31,11 @@ title_full = "029 संजयकी बातोंका प्रत्यु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Krishna said, 'I desire, O Sanjaya, that the sons of Pandu may not be ruined; that they may prosper, and attain their wishes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविनाशं संजय पाण्डवाना-  
@@ -89,6 +94,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, I pray for the prosperity of king Dhritarashtra whose sons are many. For evermore, O Sanjaya, my desire hath been that I should tell them nothing else than that peace would be acceptable to king Dhritarashtra. I also deem it proper for the sons of Pandu. A peaceful disposition of an exceedingly rare character hath been displayed by Pandu's son in this matter. When Dhritarashtra and his sons, however, are so covetous, I do not see why hostility should not run high?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदुष्करस्तत्र शमो हि नूनं  
@@ -121,6 +131,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou canst not pretend, O Sanjaya, to be more versed than I am or Yudhishthira. is, in the niceties of right and wrong. Then why dost thou speak words of reproach with reference to the conduct of Yudhishthira who is enterprising, mindful of his own duty, and thoughtful, from the very beginning, of the welfare of his family, agreeably to the injunctions (of treatises of morality)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +179,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With regard to the topic at hand, the Brahmanas have held opinions of various kinds. Some say that success in the world to come depends upon work. Some declare that action should be shunned and that salvation is attainable by knowledge. The Brahmanas say--that though one may have a knowledge of eatable things, yet his hunger will not be appeased unless he actually eats.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +250,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those branches of knowledge that help the doing of work, bear fruit, but not other kinds, for the fruit of work is of ocular demonstration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽयं विधिर्विहितः कर्मणैव  
@@ -259,6 +284,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A thirsty person drinks water, and by that act his thirst is allayed. This result proceeds, no doubt, from work. Therein lies the efficacy of work. If anyone thinks that something else is better than work, I deem, his work and his words are meaningless. In the other world, it is by virtue of work that the gods flourish. It is by work that the wind blows. It is by virtue of work that the sleepless Surya rises every day and becomes the cause of day and night, and Soma passes through the months and the fortnights and the combinations of constellations. Fire is kindled of itself and burns by virtue of work, doing good to mankind. The sleepless goddess Earth, sustains by force this very great burden. The sleepless rivers, giving satisfaction to all (organised) beings, carry their waters with speed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणामी भान्ति देवाः परत्र  
@@ -287,6 +317,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sleepless Indra, possessed of a mighty force, pours down rain, resounding the heaven and the cardinal points. Desirous of being the greatest of the gods, he led a life of austerities such as a holy Brahmana leads. Indra gave up pleasure, and all things agreeable to the heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +353,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He sedulously cherished virtue and truth and self-control, and forbearance, and impartiality, and humanity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतन्द्रिता भारमिमं महान्तं  
@@ -341,6 +381,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was by work that he attained a position the highest (of all). Following the above course of life, Indra attained the high sovereignty over the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +418,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vrihaspati, intently and with self-control, led in a proper manner that life of austerities which a Brahmana leads. He gave up pleasure and controlled his senses and thereby attained the position of the preceptor of the celestials. Similarly, the constellations in the other world, by virtue of work, and the Rudras, the Adityas, the Vasus, king Yama, and Kuvera, and the Gandharvas, the Yakshas, and the celestial nymphs, all attained their present position by work.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -416,6 +466,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the other world, the saints shine, following a life of study, austerity and work (combined).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमो राजा वैश्रवणः कुबेरो  
@@ -439,6 +494,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowing, O Sanjaya, that this is the rule followed by the best of Brahmanas, and Kshatriyas, and Vaisyas, and thou being one of the wisest men,--why art thou making this endeavour on behalf of those sons of Kurus? Thou must know that Yudhishthira is constantly engaged in the study of the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +532,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is inclined to the horse-sacrifice and the Rajasuya. Again, he rides horses and elephants, is arrayed in armour, mounts a car, and takes up the bow and all kinds of weapons. Now, if the sons of Pritha can see a course of action not involving the slaughter of the sons of Kuru, they would adopt it. Their virtue would then be saved, and an act of religious merit also would be achieved by them, even if they would have then to force Bhima to follow a conduct marked by humanity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +602,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the other hand, if in doing what their forefathers did, they should meet with death under inevitable destiny, then in trying their utmost to discharge their duty, such death would even be worthy of praise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उताहो त्वं मन्यसे शाम्यमेव  
@@ -571,6 +641,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Supposing thou approvest of peace alone I should like to hear what thou mayst have to say to this question,--which way doth the injunction of religious law lie, viz., whether it is proper for the king to fight or not?--Thou must, O Sanjaya, take into thy consideration the division of the four castes, and the scheme of respective duties allotted to each. Thou must hear that course of action the Pandavas are going to adopt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +705,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then mayst thou praise or censure, just as it may please thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (अधीयीत क्षत्रियोऽथो यजेत  
@@ -655,6 +735,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A Brahmana should study, offer sacrifices, make charities, and sojourn to the best of all holy places on the earth; he should teach, minister as a priest in sacrifices offered by others worthy of such help, and accept gifts from persons who are known.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +772,13 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, a Kshatriya should protect the people in accordance with the injunctions of the law, diligently practise the virtue of charity, offer sacrifices, study the whole Veda, take a wife, and lead a virtuous householder's life. If he be possessed of a virtuous soul, and if he practise the holy virtues, he may easily attain the religion of the Supreme Being. A Vaisya should study and diligently earn and accumulate wealth by means of commerce, agriculture, and the tending of cattle.
+
+He should so act as to please the Brahmanas and the Kshatriyas, be virtuous, do good works, and be a householder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -722,6 +814,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The following are the duties declared for a Sudra from the olden times. He should serve the Brahmanas and submit to them; should not study; sacrifices are forbidden to him; he should be diligent and be constantly enterprising in doing all that is for his good. The king protects all these with (proper) care, and sets all the castes to perform their respective duties. He should not be given to sensual enjoyments. He should be impartial, and treat all his subjects on an equal footing. The King should never obey the dictates of such desires as are opposed to righteousness. If there be any body who is more praise-worthy than he, who is well-known and gifted with all the virtues, the king should instruct his subjects to see him. A bad (king), however, would not understand this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -788,6 +885,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Growing strong, and inhuman and becoming a mark for destiny's wrath, he would cast covetous eye on the riches of others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रेयांस्तस्माद् यदि विद्येत कश्चि-  
@@ -823,6 +925,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then comes war, for which purpose came into being weapons, and armour, and bows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा गृध्येत् परभूतौ नृशंसो  
@@ -850,6 +957,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indra invented these contrivances, for putting the plunderers to death. He also contrived armours, and weapons, and bows. Religious merit is acquired by putting the robbers to death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रेणैतद् दस्युवधाय कर्म  
@@ -876,6 +988,13 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many awful evils have manifested themselves on account of the Kurus having been unrighteous, and unmindful of law and religion. This is not right, O Sanjaya.
+
+Now, king Dhritarashtra with his sons, hath unreasonably seized what lawfully belonged to Pandu's son. He minds not the immemorial law observable by kings. All the Kurus are following in the wake. A thief who steals wealth unseen and one who forcibly seizes the same, in open day-light, are both to be condemned, O Sanjaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +1025,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What is the difference between them and Dhritarashtra's sons? From avarice he regards that to be righteous which he intends to do, following the dictates of his wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र राजा धृतराष्ट्रः सपुत्रो  
@@ -934,6 +1058,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The shares of the Pandavas is, no doubt, fixed. Why should that share of theirs be seized by that fool? This being the state of things, it would be praiseworthy for us to be even killed in fight. A paternal kingdom is preferable to sovereignty received from a stranger. These time-honoured rules of law, O Sanjaya, thou must propound to the Kurus, in the midst of the assembled kings,--I mean those dull-headed fools who have been assembled together by Dhritarashtra's son, and who are already under the clutches of death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1028,6 +1157,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Look once more at that vilest of all their acts,--the conduct of the Kurus in the council-hall. That those Kurus, at whose head stood Bhishma did not interfere when the beloved wife of the sons of Pandu, daughter of Drupada, of fare fame, pure life, and conduct worthy of praise, was seized, while weeping, by that slave of lust. The Kurus all, including young and old, were present there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते मदान्मृत्युवशाभिपन्नाः  
@@ -1087,6 +1221,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If they had then prevented that indignity offered to her, then I should have been pleased with Dhritarashtra's behaviour. It would have been for the final good of his sons also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चेत् तदा ते सकुमारवृद्धा  
@@ -1122,6 +1261,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dussasana forcibly took Krishna into the midst of the public hall wherein were seated her fathers-in-law.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनः प्रातिलोम्यान्निनाय  
@@ -1156,6 +1300,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Carried there, expecting sympathy, she found none to take her part, except Vidura. The kings uttered not a word of protest, solely because they were a set of imbeciles. Vidura alone spoke words of opposition, from a sense of duty,--words conceived in righteousness addressed to that man (Duryodhana) of little sense. Thou didst not, O Sanjaya, then say what law and morality were, but now thou comest to instruct the son of Pandu!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1193,6 +1342,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Krishna, however, having repaired to the hall at that time made everything right, for like a vessel in the sea, she rescued the Pandavas as also herself, from that gathering ocean (of misfortunes)! Then in that hall, while Krishna stood, the charioteer's son addressed her in the presence of her fathers-in-law saying, 'O Daughter of Drupada thou hast no refuge. Better betake thyself as a bond-woman to the house of Dhritarashtra's son. Thy husbands, being defeated, no longer exist. Thou hast a loving soul, choose some one else for thy lord.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1243,6 +1397,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This speech, proceeding from Karna, was a wordy arrow, sharp, cutting all hopes, hitting the tenderest parts of the organisation, and frightful. It buried itself deep in Arjuna's heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो बीभत्सोर्हृदये प्रोत आसी-  
@@ -1273,6 +1432,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the sons of Pandu were about to adopt the garments made of the skins of black deer, Dussasana spoke the following pungent words, 'These all are mean eunuchs, ruined, and damned for a lengthened time.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णाजिनानि परिधित्समानान्  
@@ -1301,6 +1465,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sakuni, the king of the Gandhara land, spoke to Yudhishthira at the time of the game of dice the following words by way of a wily trick, 'Nakula hath been won by me from you, what else have you got? Now you should better stake your wife Draupadi'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1337,6 +1506,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+You know, O Sanjaya, all these words of an approbrious kind which were spoken at the time of the game of dice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानासि त्वं संजय सर्वमेतद्  
@@ -1372,6 +1546,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to go personally to the Kurus, in order to settle this difficult matter. If without injury to the Pandava cause I succeed in bringing about this peace with the Kurus, an act of religious merit, resulting in very great blessings, will then have been done by me; and the Kurus also will have been extricated from the meshes of death. I hope that when I shall speak to the Kurus words of wisdom, resting on rules of righteousness, words fraught with sense and free from all tendency to inhumanity, Dhritarashtra's son will, in my presence, pay heed to them. I hope that when I arrive, the Kurus will pay me due respect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहापयित्वा यदि पाण्डवार्थं  
@@ -1400,6 +1579,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Else thou mayst rest assured that those vicious sons of Dhritarashtra, already scorched by their own vicious acts, will be burnt up by Arjuna and Bhima ready for battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1430,6 +1614,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Pandu's sons were defeated (at the play), Dhritarashtra's sons spoke to them words that were harsh and rude.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतोऽन्यथा रथिना फाल्गुनेन  
@@ -1458,6 +1647,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But when the time will come, Bhima will, no doubt, take care to remind Duryodhana of those words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1488,6 +1682,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duryodhana is a big tree of evil passions; Karna is its trunk; Sakuni is its branches; Dussasana forms its abundant blossoms and fruits; (while) the wise king Dhritarashtra is its toots.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुयोधनो मन्युमयो महाद्रुमः  
@@ -1517,6 +1716,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira is a big tree of righteousness; Arjuna is its trunk; and Bhima is its branches; the sons of Madri are its abundant flowers and fruits; and its roots are myself and religion and religious men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1567,6 +1771,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Dhritarashtra with his sons constitutes a forest, while, O Sanjaya, the sons of Pandu are its tigers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनं राजा धृतराष्ट्रः सपुत्रो  
@@ -1589,6 +1798,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not, oh, cut down the forest with its tigers, and let not the tigers be driven away from the forest. The tiger, out of the woods, is easily slain; the wood also, that is without a tiger, is easily cut down. Therefore, it is the tiger that protects the forest and the forest that shelters the tiger.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्वनो वध्यते व्याघ्रो निर्व्याघ्रं छिद्यते वनम्।  
@@ -1608,6 +1822,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Dhritarashtras are as creepers, while, O Sanjaya, the Pandavas are Sala trees. A creeper can never flourish unless it hath a large tree to twine round. The sons of Pritha are ready to wait upon Dhritarashtra as, indeed, those repressors of foes are ready for war. Let king Dhritarashtra now do what may be proper for him to do. The virtuous and the high-souled sons of Pandu, though competent to be engaged in fight, are yet now in place (with their cousins). O learned man, represent all this truly (to Dhritarashtra).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -48,6 +48,11 @@ title = "12 तस्य सञ्जनयन्हर्षम्"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+“The Kuru ancestor, the famous old Bhīshma then, to infuse cheer into him (Duryodhana), made a lion’s roar and blew his conchshell.
+</details>
 </details>
 
 </div>
@@ -127,11 +132,28 @@ starts from 2.10.
 शताऽवश्यंभावित्वरूपवर्तमानत्वे व्याख्यातव्यः।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 **तस्येति**। प्रतापवान् **कुरु-वृद्धः** कुरुषु वृद्धः **पितामहो** भीष्मः, **तस्य** दुर्योधनस्य हर्षं **सञ्जनयन्** सम्यग् उत्पादयन् सन् उच्चैः सिंह-नादं **विनद्य** कृत्वेत्य् अर्थः। शङ्खं **दध्मौ** पूरयामास। सर्वोत्कृष्टतम-स्व-सामर्थ्य-प्रदर्शनार्थम् इति भावः ॥१२॥
 
 [[१९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+His mighty grandsire, (Bhîshma), the oldest of the Kauravas, in order to cheer him, sounded on high a lion's roar and blew his conch.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तस्येति । प्रतापवान्कुरुवृद्धः पितामहो भीष्मः तथैव जयं संपादयिष्यामीति सूचयन्निव तस्य दुर्योधनस्य हर्षं संपादयन् सिंहनादं विनद्य कृत्वा खमुच्चैरुदात्तं शङ्खं दध्मौ पूरयामास ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तस्येति । प्रख्यातपराक्रमत्वात्प्रतापवान् । कुरूणां कौरवाणां वयसा बुद्धितो वा वृद्धत्वात्कुरुवृद्धः । पाण्डुधृतराष्ट्रपितुरग्रजत्वात्पितामहो भीष्माचार्यः । तद्वशवर्तित्वेन तस्य दुर्योधनस्य हर्षं संजनयन् यथाबलं स्वपौरुषख्यापनार्थमुच्चैः सिंहनादं विनद्य कृत्वा शङ्खमपि दध्मौ, मुखवायुना शङ्खं पूरितवानित्यर्थः ।  
+राजाभिप्रायानुरोधेन भीष्मप्रवृत्त्यनन्तरमन्ये ऽपि प्रवृत्ता इत्याह—
 </details>
 </details>
 
@@ -151,6 +173,11 @@ starts from 2.11.
 ॥1.12॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In order to cheer him, the aged Kuru, the grandsire (Bhishma) the glorious, made a lion's roar and blew his conch.
+</details>
 </details>
 
 </div>
@@ -166,6 +193,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सिंहनादं विनद्योच्चैः शंखं दध्मौ प्रतापवान् ।  
+ततः शंखाश्च भेर्यश्च पणवानकगोमुखाः ॥ १३ ॥
 </details>
 </details>
 
@@ -247,6 +280,16 @@ the seniormost among the Kurus, roared highly a lion-roar and blew his conchshel
 1.12 तस्य his (Duryodhanas); संजयन् causing; हर्षम् joy; कुरुवृद्धः
 oldest of the Kurus; पितामहः grandfather; सिंहनादम् lions roar; विनद्य
 having sounded; उच्चैः loudly; शङ्खम् conch; दध्मौ blew; प्रतापवान् the glorious.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Gladdening his (Duryodhana's) heart, the powerful eldest of the Kurus, the grandsire, thundered forth a lion's roar, and blew his conch.
+</details>
+
+<details><summary>Telang</summary>
+
+Then his powerful grandsire, Bhîshma, the oldest of the Kauravas, roaring aloud like a lion, blew his conch, (thereby) affording delight to Duryodhana.
 </details>
 </details>
 

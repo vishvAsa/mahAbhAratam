@@ -43,6 +43,11 @@ title = "74 इत्यहं वासुदेवस्य"
 
 18.74 Sanjaya said Thus, in this way have I been hearing, this wondrous and thrilling dialogue, as it took place between Vasudeva, the son of Vasudeva, and His paternal aunt's son Arjuna, who is a Mahatman, one possessed of a great intelligence, and who has resorted to the feet of Sri Krsna.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Thus did I hear the discourse between Vāsudeva and the highly wise Pārtha, so wondrous as to set the hairs athrill.
+</details>
 </details>
 
 </div>
@@ -111,11 +116,29 @@ end.
 दर्शितं स्पष्टमन्यत्।
 </details>
 
+
 <details><summary>रामरायः - ७४</summary>
 
 इतीति। अहं रोमहर्षणमद्भुतमि(ती)मं महात्मनो वासुदेवस्य पार्थस्य च संवादमश्रौषम्॥७४॥
 
 [[१०१६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thus have I heard this wonderful dialogue between Vâsudeva and the high-souled Pârtha, which makes the hair stand on end.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इतीति । ‘सर्वभूताधिवासं यद्भूतेषु च वसत्यपिऽ इति श्रुतलक्षणलक्षितत्वाद्वासुदेवः सर्वज्ञः परमेश्वरस्तस्य वासुदेवस्य महात्मनो महानुभावस्य पार्थस्य चार्जुनस्य इत्युक्तप्रकारं संवादं प्रश्नप्रतिवचनरूपमिमं गीताग्रंथमद्भुतमत्यन्तविस्मयकरम् । रोमहर्षणमश्रुतपूर्वत्वेनातिगम्भीरत्वेनामेयार्थत्वेनातिलोकत्वेनाद्भुतरसत्वेन च रोमाञ्चावहं तयोः संवादमहमश्रौषं श्रुतवानस्मि ।  
+कथमश्रौषीरित्याकाङ्क्षायां स्वगुरोः प्रसादादित्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इतीति । इत्येवमुक्तप्रकारेणाहमत्यन्तविस्मयहेतुत्वादद्भुतं रोमाञ्चकरत्वात् रोमहर्षणं महाऽऽत्मनो वासुदेवस्य पार्थस्य च संवादमिममश्रौषं श्रुतवानस्मीत्यर्थः ।  
+कस्मादेवं श्रुतवानसीत्यपेक्षायामाह-
 </details>
 </details>
 
@@ -132,6 +155,11 @@ end.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.74॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Sanjaya said: Such I heard this wonderful dialogue between Vasudeva and Partha of great understanding, which causes my hair to stand on end.
 </details>
 </details>
 
@@ -272,6 +300,17 @@ end.
 
 18.74 इति thus; अहम् I; वासुदेवस्य of Krishna; पार्थस्य of Arjuna; च
 and; महात्मनः highsouled; संवादम् dialogue; इमम् this; अश्रौषम् (I) have heard; अद्भुतम् wonderful; रोमहर्षणम् which causes the hair to stand on end.Commentary Wonderful because it deals with Yoga and transcendental spiritual matters that pertain to the mysterious immortal Self.Whenever good; higher emotions manifest themselves in the heart the hair stands on end. Devotees often experience this horripilation.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thus have I heard this wonderful dialogue between Vasudeva and the high-souled Pārtha, that causes my hair to stand on end.
+</details>
+
+<details><summary>Telang</summary>
+
+Sañgaya said:
+Thus did I hear this dialogue between Vâsudeva and the high-minded son of Prithâ, (a dialogue) wonderful and causing the hair to stand on end.
 </details>
 </details>
 

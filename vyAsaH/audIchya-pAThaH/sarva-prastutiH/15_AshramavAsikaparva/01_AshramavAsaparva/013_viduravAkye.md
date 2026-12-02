@@ -29,6 +29,11 @@ title_full = "013 विदुरका धृतराष्ट्रको य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Thus addressed by king Yudhishthira, Vidura, that foremost of all intelligent persons, returned to Dhritarashtra and said unto him these words of grave import.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु राज्ञा स विदुरो बुद्धिसत्तमः।  
@@ -48,6 +53,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'I at first reported thy message to king Yudhishthira. Reflecting on thy words, Yudhishthira of great splendour applauded them highly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vibhatsu also, of great energy, places all his mansions, with all the wealth therein, as also his very life-breaths, at thy disposal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीभत्सुश्च महातेजा निवेदयति ते गृहान्।  
@@ -88,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy son, king Yudhishthira, too, offers thee, O royal sage, his kingdom and life-breath and wealth and all else that belongs to him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +129,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhima, however, of mighty arms, recollecting all his innumerable sorrows, has with difficulty given his consent, breathing many heavy sighs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमश्च सर्वदुःखानि संस्मृत्य बहुलान्युत।  
@@ -128,6 +153,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That mighty-armed hero, O monarch, was solicited by the righteous king as also by Vibhatsu, and induced to assume relations of cordiality towards thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +199,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Yudhishthira the just, his prayed thee not to give way to dissatisfaction for the improper conduct which Bhima has displayed at the recollection of former hostilities. This is generally the behaviour of Kshatriyas in battle, O king, and this Vrikodara is devoted to battle and the practices of Kshatriyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रायो हि धर्मोऽयं क्षत्रियाणां नराधिप।  
@@ -188,6 +223,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both myself and Arjuna, O king, repeatedly beg thee for pardoning Vrikodara. Be gracious unto us. Thou art our lord. Whatever wealth we have, thou mayst give away as thou likest, O ruler of Earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +249,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou, O Bharata. art the Master of this kingdom and of all lives in it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् ददातु भवान् वित्तं यावदिच्छसि पार्थिव।  
@@ -229,6 +274,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the foremost one of Kuru's race give away, for the obsequial rites of his sons, all those foremost of gifts which should be given to the Brahmanas. Indeed, let him make those gifts unto persons of the regenerate order, taking away from our mansions jewels and gems, and kine, and slaves both mate and female, and goats and sheep. Let gifts be made unto also those that are poor or sightless or in great distress, selecting the objects of his charity as he likes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +302,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let, O Vidura, large pavilions be constructed, rich with food and drink of diverse tastes collected in profusion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीनान्धकृपणेभ्यश्च तत्र तत्र नृपाज्ञया ॥ १२ ॥  
@@ -273,6 +328,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let reservoirs of water be constructed for enabling kine to drink, and let other works of merit be accomplished.--Even these were the words said unto me by the king as also by Pritha's son Dhananjaya. It behoveth thee to say what should be done next.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति मामब्रवीद् राजा पार्थश्चैव धनंजयः।  
@@ -292,6 +352,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After Vidura had said these words, O Janamejaya, Dhritarashtra his satisfaction at them and set his heart upon making large presents on the day of full moon in the month of Kartika."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

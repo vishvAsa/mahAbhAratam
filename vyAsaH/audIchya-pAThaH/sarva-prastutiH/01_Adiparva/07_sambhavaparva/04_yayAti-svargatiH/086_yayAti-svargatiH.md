@@ -33,6 +33,13 @@ title_full = "086 वनमें राजा ययातिकी तपस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'King Yayati, the son of Nahusha, having thus installed his dear son on the throne, became exceedingly happy, and entered into the woods to lead the life of a hermit. And having lived for some time into forest in the company of Brahmanas, observing many rigid vows, eating fruits and roots, patiently bearing privations of all sorts, the monarch at last ascended to heaven. And having ascended to heaven he lived there in bliss. But soon, however, he was hurled down by Indra. And it hath been heard by me, O king, that, though hurled from heaven, Yayati, without reaching the surface of the Earth, stayed in the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स नाहुषो राजा ययातिः पुत्रमीप्सितम्।  
@@ -100,6 +107,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 निपतन्प्रच्युतः स्वर्गादप्राप्तो मेदिनीतलम्।  
 स्थित आसीदन्तरिक्षे स तदेति श्रुतं मया॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स तदेति श्रुतं मया इत्यत्र श्रुतं मुनीनां प्रवादाच्छ्रुतम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -110,6 +122,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have heard that some time after he again entered the region of the celestials in company with Vasuman, Ashtaka, Pratarddana, and Sivi.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +195,11 @@ _जनमेजयने पूछा—_ मुने! किस कर्म�
 
 विप्रवर! मैं ये सारी बातें पूर्णरूपसे यथावत् सुनना चाहता हूँ। इन ब्रह्मर्षियोंके समीप आप इस प्रसंगका वर्णन करें॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+देवर्षिगणसन्निधौ इत्यत्र देवसमाना ऋषयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -187,6 +209,13 @@ _जनमेजयने पूछा—_ मुने! किस कर्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'I desire to hear from thee in detail why Yayati, having first obtained admission into heaven, was hurled therefrom, and why also he gained re-admittance. Let all this, O Brahmana, be narrated by thee in the presence of these regenerate sages. Yayati, lord of Earth, was, indeed, like the chief of the celestials. The progenitor of the extensive race of the Kurus, he was of the splendour of the Sun. I desire to hear in full the story of his life both in heaven and on Earth, as he was illustrious, and of world-wide celebrity and of wonderful achievements.'
+
+"Vaisampayana said, 'Indeed, I shall recite to thee the excellent story of Yayati's adventures on Earth and in heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +262,11 @@ _जनमेजयने पूछा—_ मुने! किस कर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That story is sacred and destroyeth the sins of those that hear it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते कथयिष्यामि ययातेरुत्तमां कथाम्।  
@@ -261,6 +295,11 @@ _वैशम्पायनजी बोले—_ जनमेजय! यय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"King Yayati, the son of Nahusha, having installed his youngest son, Puru, on the throne after casting his sons with Yadu for their eldest amongst the Mlechchhas, entered the forest to lead the life of a hermit. And the king eating fruits and roots lived for some time in the forest. Having his mind and passions under complete control, the king gratified by sacrifices the Pitris and the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +335,11 @@ _वैशम्पायनजी बोले—_ जनमेजय! यय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he poured libations of clarified butter upon the fire according to the rites prescribed for those leading the Vanaprastha mode of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +391,11 @@ _वैशम्पायनजी बोले—_ जनमेजय! यय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the illustrious one entertained guests and strangers with the fruit of the forest and clarified butter, while he himself supported life by gleaning scattered corn seeds. And the king; led this sort of life for a full thousand years. And observing the vow of silence and with mind under complete control he passed one full year, living upon air alone and without sleep.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +453,11 @@ _वैशम्पायनजी बोले—_ जनमेजय! यय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he passed another year practising the severest austerities in the midst of four fires around and the Sun overhead. And, living upon air alone, he stood erect upon one leg for six months. And the king of sacred deeds ascended to heaven, covering heaven as well as the Earth (with the fame of his achievements).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

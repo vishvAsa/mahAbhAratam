@@ -29,6 +29,11 @@ title_full = "032 ब्राह्मण-रूपधारी धर्म �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'In this connection is cited the old narrative, O lady, of the discourse between a Brahmana and (king) Janaka. King Janaka (on a certain occasion), desirous of punishing him, said unto a Brahmana who had become guilty of some offence, 'Thou shalt not dwell within my dominions.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -74,6 +79,11 @@ _ब्राह्मणने कहा—_ भामिनि! इसी प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, the Brahmana replied unto that best of kings, saying, 'Tell me, O king, what the limits are of the territories subject to thee. I desire, O lord, to dwell within the dominions of another king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्रत्युवाचाथ ब्राह्मणो राजसत्तमम्।  
@@ -113,6 +123,11 @@ _ब्राह्मणने कहा—_ भामिनि! इसी प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, I wish to obey thy behest, O lord of Earth, agreeably to the scriptures.--Thus addressed by that celebrated Brahmana, the king, hearing repeated and hot sighs, said not a word in reply. Like the planet Rahu overwhelming the Sun, a cloudedness of understanding suddenly overwhelmed that king of immeasurable energy as he sat plunged in thought.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +169,11 @@ _ब्राह्मणने कहा—_ भामिनि! इसी प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When that cloudedness of understanding passed away and the king became comforted, he spoke after a short while these words unto that Brahmana.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाश्वास्य ततो राजा विगते कश्मले तदा।  
@@ -178,6 +198,11 @@ _ब्राह्मणने कहा—_ भामिनि! इसी प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Janaka said, 'Although a (large) inhabited tract is subject to me within this ancestral kingdom of mine, yet I fail to find my dominion, searching through the whole Earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +229,11 @@ _जनकने कहा—_ ब्रह्मन्! यद्यपि ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I failed to find it on the Earth, I then searched Mithila (for it). When I failed to find it in Mithila, I then searched for it among my own children. When I failed to find it even there, a cloudedness of understanding came over me. After that cloudedness of understanding passed away, intelligence came back to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +262,13 @@ _जनकने कहा—_ ब्रह्मन्! यद्यपि ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then I thought that I have no dominion, or that everything is my dominion. Even this body is not mine, or the whole Earth is mine. At the same time, O best of regenerate persons, I think that that is as much mine as it is of others. Do thou, therefore, dwell (here) as long as thy choice leads thee, and do thou enjoy as long as thou pleasest.'
+
+"The Brahmana said, 'When there is a large inhabited tract in thy ancestral kingdom, tell me, depending upon what understanding, has the idea of meum been got rid of by thee. What also is that understanding depending upon which thou hast come to the conclusion that everything constitutes thy dominion?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +304,11 @@ _जनकने कहा—_ ब्रह्मन्! यद्यपि ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What, indeed, is the notion through which thou hast no dominion, or everything is thy dominion?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा मम तथान्येषामिति मन्ये द्विजोत्तम।  
@@ -296,6 +338,11 @@ _जनकने कहा—_ ब्रह्मन्! यद्यपि ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Janaka said, 'All conditions here, in all affairs, have been understood by me to be terminable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +395,11 @@ _ब्राह्मणने कहा—_ राजन्! जब बाप-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hence, I could not find that which should be called mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +459,11 @@ _जनकने कहा—_ ब्रह्मन्! इस संसार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Considering) whose is this, I thought of the Vedic text about anybody's property, I could not, therefore, find, by my understanding, what should be (called) mine. Depending upon this notion, I got rid of idea of mineness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतां बुद्धिं समाश्रित्य ममत्वं वर्जितं मया।  
@@ -431,6 +488,11 @@ _जनकने कहा—_ ब्रह्मन्! इस संसार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hear now what that notion is depending upon which I came to the conclusion that I have dominion everywhere. I do not desire for my own self those smells that are even in my nose. Therefore, the earth, subjugated by me, is always subject to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +520,11 @@ _जनकने कहा—_ ब्रह्मन्! इस संसार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not desire for my own self those tastes that exist in contact with even my tongue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहमात्मार्थमिच्छामि रसानास्येऽपि वर्ततः ।  
@@ -477,6 +544,11 @@ _जनकने कहा—_ ब्रह्मन्! इस संसार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, water, subjugated by me, is always subject to me. I do not desire for my own self the colour or light that appertains to my eye. Therefore, light subjugated by me, is always subject to me. I do not desire for my own self those sensations of touch which are in contact with even my skin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +595,11 @@ _जनकने कहा—_ ब्रह्मन्! इस संसार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, the wind, subjugated by me, is always subject to me. I do not desire for my own self those sounds which are in contact with even my ear. Therefore sounds, subjugated by me, are always subject to me. I do not desire for my own self the mind that is always in my mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -576,6 +653,11 @@ _जनकने कहा—_ ब्रह्मन्! इस संसार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore the mind, subjugated by me, is subject to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवेभ्यश्च पितृभ्यश्च भूतेभ्योऽतिथिभिः सह।  
@@ -595,6 +677,21 @@ _जनकने कहा—_ ब्रह्मन्! इस संसार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All these acts of mine are for the sake of the deities, the Pitris, the Bhutas, together with guests. --The Brahmana then, smiling, once more said unto Janaka,--Know that I am Dharma, who have come here today for examining thee. Thou art verily the one person for setting this wheel in motion, this wheel that has the quality of Goodness for its circumference, Brahmin for its nave, and the understanding for its spokes, and which never turns back!'" [^g14_14_32_4_n1] [^g14_14_32_4_n2] [^g14_14_32_4_n3] [^g14_14_32_4_n4] [^g14_14_32_4_n5]
+
+[^g14_14_32_4_n1]: The conditions referred to are affluence and indigence, as explained by Nilakantha.
+
+[^g14_14_32_4_n2]: This is, rather, obscure. Nilakantha observes that the Vedic text referred to is: 'Do not covet anybody's property.' What Janaka says seems to be this: Thinking of this prohibition about coveting other people's property, I thought how could it be ascertained what belongs to others.
+
+[^g14_14_32_4_n3]: The sense seems to be this: the property of smell attaches to earth. I do not desire smell for my own enjoyment. If it is perceived, it is perceived by the organ of smell. The earth, therefore, is subject to me, not I to the earth. I have transcended my sensations, and, therefore, the objects to which they inhere. The whole world represents only the objects of the sensations. The latter being mastered, the whole world has been mastered by me.
+
+[^g14_14_32_4_n4]: i.e., I live and act for these and not my own self.
+
+[^g14_14_32_4_n5]: Nilakantha's reading is erroneous, Brahma-labhasya should be Brahmana-bhasya. So also durvarasya is incorrect. Nemi may also mean the line or track that is made by a wheel as it moves. If taken in this sense, it would mean 'that is confined to, or that cannot deviate from the track constituted by goodness'. The nave, Brahman, is, of course, the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

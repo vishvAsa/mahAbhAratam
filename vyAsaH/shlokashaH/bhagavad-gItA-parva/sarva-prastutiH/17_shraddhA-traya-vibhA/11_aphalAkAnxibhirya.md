@@ -40,6 +40,11 @@ title = "11 अफलाकाङ्क्षिभिर्यज्ञो"
 
 17.11 That sacrifice is marked by Sattva which is offered by those desiring no fruits, with the 'conviction', i.e., with the idea that it ought to be performed or that it should be offered for its own sake as worship of the Lord as enjoined in the injunctions of the Sastras, i.e., with hymns, right materials and proper rituals.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+That Law-sanctioned Sacrifice (yajña) is Sātvika, which is done regardless of fruit, with such resolve of mind as: '(this) ought to be done.'
+</details>
 </details>
 
 </div>
@@ -114,11 +119,28 @@ sacrifice which is sattvikah, done through sattva.
 सात्त्विको ज्ञेयः।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 अफलेति। अफलाकाङ्क्षिभिः यष्टव्यमेवेति मनः समाधाय विधिदृष्टो यो यज्ञ इज्यते स सात्त्विकः। यजेतेत्यादिविधिदर्शनात् केवलं मया यष्टव्यं, न तु फलमाकाङ्क्षितव्यमिति मनोनिश्चयपूर्वकं यथाविधि क्रियमाणो यज्ञः सात्त्विक इत्युच्यत इत्यर्थः॥११॥
 
 [[८३०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That worship is Sâttvic which is offered by men desiring no fruit, as enjoined in the Law, with a fixed resolve in the mind that they should merely worship.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अफलेति । यष्टव्यमेवानेन म्मेश्वरप्रीतिलक्षणः पुरुषार्थः सिध्यतीति मनः समाधाय मनसो नैश्चल्यमापद्य श्रद्धाभक्तिभ्यामफलाकाङ्क्षिभिर्निष्कामैः श्रोत्रियैस्तन्त्रमन्त्रार्थवेदिभिर्विधिदृष्टो विध्युक्तनियमोपेतो यो यज्ञ इज्यते स सात्विको यज्ञ इत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अफलेति । फल्गुतया लीयन्त इति फलानि, तेषामाकाङ्क्षा फलाकाङ्क्षा, सा येषां न विद्यते ते अफलाकाङ्क्षिणः, तैरफलाकाङ्क्षिभिः पुरुषैरीश्वराराधनलक्षणनिष्कामधिया यज्ञकर्म यष्टव्यमेवेति मनः समाधाय विधिना ऽऽवश्यकतया दृष्टो विहितो यो यज्ञः इज्यते अनुष्ठीयते स सात्त्विको यज्ञः चित्तशुद्धिहेतुत्वात् ।  
+सात्त्विकयज्ञमुक्त्वा राजसयज्ञं दर्शयति—
 </details>
 </details>
 
@@ -135,6 +157,11 @@ sacrifice which is sattvikah, done through sattva.
 <details><summary>जयतीर्थः</summary>
 
 ॥17.11॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+It is the Sâtvika yagna which is performed as prescribed in Sastra by those that do not desire the fruit, with the resolution of mind that sacrifices ought to be made by all means.
 </details>
 </details>
 
@@ -230,6 +257,16 @@ without the least taint of desire for reward; with the mind fixed on the sacrifi
 (Nishkamya Bhava) as an auxiliary to the attainment of the knowledge of the Self. Such selfless and desireless actions purify the mind and prepare the aspirant for the reception of divine light or knowledge of the Self. The Sattvic nature of a man forces him to do such selfless and desireless sacrifices. He does not care even for his own emancipation.
 He performs them with the firm belief that they ought to be done. He does them with the firm resolve that sacrifice is a duty.Yajna here is not limited to the ceremonial sacrifice. It is used in a broad sense.
 Any unselfish action done without attachment; without agency or egoism and without expectation of reward; as an offering unto the Lord; is a Yajna or sacrifice.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That sacrifice which is performed according to scriptural injunctions by men desiring no fruit and with their mind fixed on it for its own sake is Sāttvika.
+</details>
+
+<details><summary>Telang</summary>
+
+That sacrifice is good which, being prescribed in (scripture) ordinances, is performed by persons not wishing for the fruit (of it), and after determining (in their) mind that the sacrifice must needs be performed.
 </details>
 </details>
 

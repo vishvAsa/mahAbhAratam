@@ -109,6 +109,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! देव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Salya said, 'Now then Nahusha, the king of the gods, looked at her and said, 'O thou of sweet smiles, I am the Indra of all the three worlds. O thou of beautiful thighs and fair complexion, accept me as thy lord!' That chaste goddess, thus addressed by Nahusha, was terrified and quaked like a plantain-stalk at a breezy spot. She bowed her head to Brahma, and joining her hands spoke to Nahusha, the king of the gods, of awful mien, said, 'O lord of the deities, I desire to obtain time. It is not known what hath become of Indra, or where he is. Having enquired into the truth regarding him, if, O lord, I obtain no news of him, then I shall visit thee; this tell I thee for truth.' Thus addressed by Indra's queen, Nahusha was pleased.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो न जग्राह तद्वचः काममोहितः।  
@@ -129,6 +134,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! देव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Nahusha said, 'Let it be so, O lady of lovely hips, even as thou art telling me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहल्या धर्षिता पूर्वमृषिपत्नी यशस्विनी।  
@@ -148,6 +158,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! देव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou wilt come, after having ascertained the news.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +214,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! देव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope thou wilt remember thy plighted truth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्राणीमानयिष्यामो यथेच्छसि दिवस्पते ।  
@@ -224,6 +244,11 @@ _देवता बोले—_ स्वर्गलोकके स्वा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dismissed by Nahusha, she of auspicious looks stepped out; and that famous lady went to the abode of Vrihaspati. And, O best of kings, the gods with Agni at their head, when they heard her words, deliberated, intent upon what would promote the interests of Indra. And they then joined the powerful Vishnu, the God of gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा तं तदा देवा ऋषिभिः सह भारत।  
@@ -243,6 +268,11 @@ _शल्यने कहा—_ युधिष्ठिर! नहुषस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And skilled in making speeches, the uneasy gods spoke the following words to him, 'Indra, the lord of all the gods, hath been overpowered by the sin of Brahmanicide.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +294,11 @@ _उन्होंने कहा—_ ‘देवर्षिप्रवर!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou, O lord of the gods, art the first-born, the ruler of the universe, and our refuge. Thou hadst assumed the form of Vishnu for the protection of all beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते त्वां देवाः सगन्धर्वा ऋषयश्च महाद्युते।  
@@ -283,6 +318,11 @@ _उन्होंने कहा—_ ‘देवर्षिप्रवर!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Vritra was killed through thy energy, Indra was overwhelmed by the sin of Brahmanicide. O best of all the gods, prescribe the means of setting him free.' Having heard these words of the gods, Vishnu said, 'Let Indra. offer sacrifice to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +370,11 @@ _उन्होंने कहा—_ ‘देवर्षिप्रवर!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even I shall purify the holder of the thunderbolt. The chastiser of Paka, having performed the holy horse-sacrifice, will fearlessly regain his dignity as lord of the gods. And the wicked-minded Nahusha will be led to destruction by his evil deeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहमिच्छामि नहुषं पतिं देवर्षिसत्तम।  
@@ -354,6 +399,11 @@ _उन्होंने कहा—_ ‘देवर्षिप्रवर!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For a certain period, ye gods, ye must be patient, being vigilant at the same time.' Having heard these words of Vishnu, words that were true, and pleasant like ambrosia to their ears, the gods, with their preceptor, and with the Rishis proceeded to that spot where Indra was uneasy with fear. And there, O king, was performed a great horse-sacrifice, capable of removing the sin of Brahmanicide, for the purification of the high-minded and great Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +450,11 @@ _बृहस्पतिने कहा—_ इन्द्राणी! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the lord of the gods,--O Yudhishthira, divided the sin of Brahmanicide among trees and rivers and mountains and the earth and women.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -480,6 +535,11 @@ _बृहस्पतिने कहा—_ इन्द्राणी! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having distributed it thus among those beings and parted with it, Indra was free from fever. And rid of his sin, he came to himself. And at that place, the slayer of the Asura Vala, quaked when he looked at Nahusha, before whom all animated beings felt cowed, and who was unapproachable by virtue of the boon the Rishis had granted to him. And the divine husband of Sachi vanished from sight once again. And invisible to all beings, he wandered biding his time. And Indra having disappeared, Sachi fell into grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -576,6 +636,11 @@ _बृहस्पतिजीने कहा—_ देवगण! शुभ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And exceedingly miserable, she bewailed, 'Alas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुविघ्नः सुराः कालः कालः कालं नयिष्यति।  
@@ -628,6 +693,11 @@ _शल्य कहते हैं—_ राजन्! उनके इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Indra, if ever I have made a gift, or made offering to the gods, or have propitiated my spiritual guides, if there is any truth in me, then I pray that my chastity may remain inviolate. I bow myself to this goddess Night,--holy, pure, running her course during this the northern journey of the sun, let my desire be fulfilled.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +764,11 @@ _देवता बोले—_ देवि! यह समस्त चरा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saying this, she, in a purified condition of body and soul, worshipped the goddess Night. And in the name of her chastity and truth she had recourse to divination. And she asked, 'Show me the place where the king of the gods is.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विनिश्चयं कृत्वा इन्द्राणी कार्यसिद्धये।  
@@ -713,6 +788,15 @@ _देवता बोले—_ देवि! यह समस्त चरा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let truth be verified by truth.' And it was thus that she addressed the goddess of Divination.' [^g5_5_13_1_n1] [^g5_5_13_1_n2]
+
+[^g5_5_13_1_n1]: i.e., passage of the sun from the winter to the summer solstice.
+
+[^g5_5_13_1_n2]: Divination was practised by reference to the stars in the night.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

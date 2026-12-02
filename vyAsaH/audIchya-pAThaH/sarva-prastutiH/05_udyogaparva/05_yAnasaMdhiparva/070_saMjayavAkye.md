@@ -29,6 +29,13 @@ title_full = "070 भगवान् श्रीकृष्णके विभ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'I request thee, O Sanjaya, to tell me again of the lotus-eyed Krishna; for, by being acquainted with the import of his names, I may, O son, obtain that most exalted of male beings.'
+
+"Sanjaya said, 'The auspicious names (of Kesava) have been previously heard by me. Of those I will tell thee as many as I know.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयो मे पुण्डरीकाक्षं संजयाचक्ष्व पृच्छतः।  
@@ -59,6 +66,11 @@ _धृतराष्ट्र बोले—_ संजय! तुम भग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kesava, however, is immeasurable, being above the power of speech to describe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं मे वासुदेवस्य नामनिर्वचनं शुभम्।  
@@ -83,6 +95,11 @@ _संजयने कहा—_ राजन्! मैंने वसुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is called Vasudeva in consequence of his enveloping all creatures with the screen of illusion, or of his glorious splendour, or of his being the support and resting-place of the gods. He is called Vishnu because of his all-pervading nature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +126,11 @@ _संजयने कहा—_ राजन्! मैंने वसुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is called Madava, O Bharata, because of his practising as a Muni, concentration of mind on truth and Yoga-absorption. He is called Madhusudana because of his having slain the Asura Madhu, and also because of his being the substance of the twenty-four objects of knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मौनाद् ध्यानाच्च योगाच्च विद्धि भारत माधवम्।  
@@ -133,6 +155,11 @@ _संजयने कहा—_ राजन्! मैंने वसुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Born of the Sattwata race, he is called Krishna because he uniteth in himself what are implied by the two words Krishi which signifieth 'what existeth' and na which signifieth 'eternal peace'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +186,11 @@ _संजयने कहा—_ राजन्! मैंने वसुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is called Pundarikaksha from Pundarika implying his high and eternal abode, and Aksha implying 'indestructible'; and he is called Janardana because he striketh fear into the hearts of all wicked beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्डरीकं परं धाम नित्यमक्षयमव्ययम्।  
@@ -183,6 +215,11 @@ _संजयने कहा—_ राजन्! मैंने वसुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is called Sattwata, because the attribute of Sattwa is never dissociated from him and also because he is never dissociated from it; and he is called Vrishabhakshana from Vrishabha implying the 'Vedas' and ikshana implying 'eye', the union of the two signifying that the Vedas are his eyes, or the Vedas are the eyes through which he may be seen, That conqueror of hosts is called Aja, or unborn', because he hath not taken his birth from any being in the ordinary way.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +252,11 @@ _संजयने कहा—_ राजन्! मैंने वसुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Supreme Soul is called Damodara because unlike the gods his effulgence is increate and his own, and also because he hath self-control and great splendour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जायते जनित्रायमजस्तस्मादनीकजित् ।  
@@ -239,6 +281,11 @@ _संजयने कहा—_ राजन्! मैंने वसुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is called Hrishikesa, from Hrishika meaning 'eternal happiness' and Isa meaning 'the six divine attributes', the union signifying one having joy, happiness, and divinity. He is called Mahavahu, because he upholdeth the earth and the sky with his two arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +318,11 @@ _संजयने कहा—_ राजन्! मैंने वसुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is called Adhakshaja, because he never falleth down or suffereth any deterioration, and is called Narayana from his being the refuge of all human beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधो न क्षीयते जातु यस्मात् तस्मादधोक्षजः।  
@@ -296,6 +348,11 @@ _संजयने कहा—_ राजन्! मैंने वसुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is called Purusottama from Puru implying 'he that createth and preserveth' and so meaning 'he that destroyeth, the union signifying one that createth, preserveth, and destroyeth the universe'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +386,11 @@ _संजयने कहा—_ राजन्! मैंने वसुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He possesseth a knowledge of all things, and, therefore, is called Sarva, Krishna is always in Truth and Truth is always in him, and Govinda is Truth's Truth. Therefore, he is called Satya. He is called Vishnu because of his prowess, and Jishnu because of his success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्ये प्रतिष्ठितः कृष्णः सत्यमत्र प्रतिष्ठितम् ॥ १२ ॥  
@@ -359,6 +421,11 @@ _संजयने कहा—_ राजन्! मैंने वसुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is called Ananta from his eternity, and Govinda from his knowledge of speech of every kind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

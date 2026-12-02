@@ -29,6 +29,11 @@ title_full = "169 पाण्डवपक्षके रथी आदिका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'I have now, O king, indicated who thy Rathas are and who thy Atirathas and half Rathas. Listen now to the tale of Rathas and Atirathas among the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते रथास्तवाख्यातास्तथैवातिरथा नृप ।  
@@ -54,6 +59,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou feelest any curiosity, listen then, O king, with these monarchs, to the tale of Rathas in the army of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि कौतूहलं तेऽद्य पाण्डवानां बले नृप।  
@@ -73,6 +83,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king himself, son of Pandu and Kunti, is a mighty Ratha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, O sire, be will glide along the field of battle like a blazing fire; Bhimasena, O king, is regarded equal to eight Rathas. In an encounter with the mace or even with arrows, there is none equal to him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +141,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with the strength of ten thousand elephants, and filled with pride, in energy he is superhuman. Those two bulls among men, the sons of Madri, are both Rathas. In beauty, they are equal to the twin Aswinis, and they are endued with great energy. Stationed at the head of their divisions, all of them, remembering their great sufferings, without doubt, wander along the field like so many Indras!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +199,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them are endued with high souls, and are tall in stature like the trunks of Sala trees. Taller than other men by half-a-cubit in stature, all the sons of Pandu are brave as lions and endued with great strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्व एव महात्मानः शालस्तम्भा इवोद्‌गताः ॥ ७ ॥  
@@ -200,6 +230,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of them, O sire, have practised Brahmacharya vows and other ascetic austerities. Endued with modesty, those tigers among men are possessed of fierce strength like the veritable tigers. In speed, in smiting, and in crushing (foes), all of them are more than human.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +265,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them, on the occasion of the campaign of universal conquest, vanquished great kings, O bull of Bharata's race! No other men can wield their weapons, maces, and shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जवे प्रहारे सम्मर्दे सर्व एवातिमानुषाः।  
@@ -252,6 +292,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O Kaurava, there are no men that can even string their bows, or uplift their maces, or shoot their arrows in battle. In speed, in hitting the aim, in eating, and in sports on the dust, they used to beat all of you even when they were children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +334,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of fierce might they will, when they encounter this force, exterminate it in battle. A collision, therefore, with them is not desirable. Each of them can alone slay all the kings of the earth!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सैन्यं समासाद्य सर्व एव बलोत्कटाः ॥ १३ ॥  
@@ -314,6 +364,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That which happened, O great king, on the occasion of the Rajasuya sacrifice, had occurred before thy very eyes!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +396,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Remembering the sufferings of Draupadi and the harsh speeches uttered after their defeat at dice, they will wander in battle like so many Rudras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपद्याश्च परिक्लेशं द्यूते च परुषा गिरः ॥ १५ ॥  
@@ -366,6 +426,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards Gudakesha, of reddish eyes, having Narayana for his ally, there is not among both the armies any brave car-warrior that can be regarded as his equal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +461,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let men alone, it hath not been heard by us that even among gods, Asuras, Uragas, Rakshasas and Yakshas, there ever was born before, or there ever will be born hereafter, any car-warrior like unto him!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि देवेषु सर्वेषु नासुरेषूरगेषु च ॥ १७ ॥  
@@ -423,6 +493,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O great king, intelligent Partha owneth that car which is furnished with the banner bearing the device of the ape; the driver of that car is Vasudeva! Dhananjaya himself is the warrior who fighteth from it;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समायुक्तो महाराज रथः पार्थस्य धीमतः।  
@@ -442,6 +517,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+his, again, is that celestial bow called Gandiva; he owneth again those steeds fleet as the wind; his coat of mail is impenetrable and of celestial make; his two large quivers are inexhaustible; his arms have been obtained from the great Indra, Rudra, Kuvera, Yama and Varuna; and upon his car, again, are those maces of frightful mien, and diverse other great weapons having the thunderbolt amongst them!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +564,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What car-warrior can be regarded as his equal, who, stationed on a single car' slew in battle a thousand Danavas, having their abode in Hiranyapura?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वज्रादीनि च मुख्यानि नानाप्रहरणानि च।  
@@ -511,6 +596,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Inflamed with wrath, possessed of great might and prowess, incapable of being baffled, that mighty-armed warrior, while protecting his own army, will certainly exterminate thy troops!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष हन्याद्धि संरम्भी बलवान् सत्यविक्रमः ॥ २३ ॥  
@@ -537,6 +627,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Myself and preceptor (Drona) among the two armies, and no third car-warrior, O great king, can advance against Dhananjaya, that scatterer of arrowy showers!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +668,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pouring his shafts, like the very clouds during the rainy season when propelled by mighty winds, that son of Kunti when Vasudeva as his second, steppeth for battle! He is skilful and young, while both of us are old and worn out!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीमूत एव घर्मान्ते महावातसमीरितः।  
@@ -607,6 +707,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! ये 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words of Bhishma, and recollecting with trembling heart, the well-known valour of the sons of Pandu and thinking of it, as if it were present before their eyes, the massive arms of kings, decked with bracelets and smeared with sandal-paste, seemed to hang down divested of might.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

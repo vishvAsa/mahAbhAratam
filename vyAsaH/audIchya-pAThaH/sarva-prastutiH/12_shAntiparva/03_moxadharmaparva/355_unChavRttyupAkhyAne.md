@@ -29,6 +29,11 @@ title_full = "355 अतिथिद्वारा नागराज पद्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The guest continued, 'For all that, O Brahmana, I shall endeavour to instruct thee duly. Listen to me as I recite to thee that which I have heard from my preceptor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपदेशं तु ते विप्र करिष्येऽहं यथाक्रमम्।  
@@ -50,6 +55,11 @@ _अतिथिने कहा—_ विप्रवर! मेरे गु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that place whence, in course of a former creation, the wheel of righteousness was set in motion, in that forest which is known by the name of Naimisha, and which is situate on the banks of the Gomati, there is a city called after the Nagas. There, in that region, all the deities, being assembled together, had in days of old performed a grand sacrifice. There the foremost of earthly kings, Mandhatri, vanquished Indra, the chief of the celestials. A mighty Naga, of righteous soul, dwells in the city that stands in that region. That great Naga is known by the name of Padmanabha or Padma. Walking in the triple path (of acts, knowledge, and adoration) he gratifies all creatures in thought, word, and deed. Reflecting upon all things with great care, he protects the righteous and chastises the wicked by adopting the quadruple policy of conciliation, provoking dissensions, making gifts or bribes, and using force. Repairing thither, thou shouldst put to him the questions thou wishest. He will show thee truly what the highest religion is. That Naga is always fond of guests. Endued with great intelligence, he is well conversant with the scriptures. He is possessed of all desirable virtues the like of which are not to be noticed in any other person. By disposition he is always observant of those duties which are performed with or in water. He is devoted to the study of the Vedas. He is endued with penances and self-restraint.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +151,11 @@ _अतिथिने कहा—_ विप्रवर! मेरे गु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He has great wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमतिक्रम्य विधिना प्रष्टुमर्हसि काङ्क्षितम्।  
@@ -181,6 +196,11 @@ _अतिथिने कहा—_ विप्रवर! मेरे गु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He performs sacrifice, makes gifts, abstains from inflicting injury and practises forgiveness. His conduct in all respects is excellent. Truthful in speech and freed from malice, his behaviour, is good and his senses are under proper control.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृत्या नित्यसलिलो नित्यमध्ययने रतः।  
@@ -200,6 +220,11 @@ _अतिथिने कहा—_ विप्रवर! मेरे गु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He eats after feeding all his guests and attendants. He is kind of speech. He has knowledge of what is beneficial and what is simple and right and what is censurable. He takes stock of what he does and what he leaves undone. He never acts with hostility towards any one. He is always engaged in doing what is beneficial to all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +247,13 @@ _अतिथिने कहा—_ विप्रवर! मेरे गु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He belongs to a family that is as pure and stainless as the water of a lake in the midst of the Ganges.'" [^g12_12_355_1_n1]
+
+[^g12_12_355_1_n1]: The commentator explains that nityah-salilah means pure as water. I think this is not the sense of the word here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

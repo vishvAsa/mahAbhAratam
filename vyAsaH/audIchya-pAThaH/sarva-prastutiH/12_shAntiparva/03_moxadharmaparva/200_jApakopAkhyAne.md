@@ -29,6 +29,11 @@ title_full = "200 जापक ब्राह्मण और राजा इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Tell me, O grandsire, what reply was given by either the Brahmana or the monarch to Virupa after the conclusion of the latter's speech. What kind of end was it, amongst those described by thee, that they obtained? What, indeed, was the discourse that happened between them, and what did they do there?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमुत्तरं तदा तौ स्म चक्रतुस्तस्य भाषिते।  
@@ -86,6 +91,11 @@ _युधिष्ठिरने पूछा—_ पितामह! उस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'The Brahmana, saying, 'Let it be as thou hast said, 'worshipped Dharma and Yama and Time and Mrityu and Heaven, all of whom were worthy of worship. He also worshipped all those foremost of Brahmanas that had come there by bending his head unto them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्येवं प्रतिश्रुत्य धर्मं सम्पूज्य च प्रभो।  
@@ -132,6 +142,11 @@ _भीष्मजीने कहा—_ प्रभो! तब ‘बहु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Addressing the monarch then, he said, 'Endued with the reward of my recitations, O royal sage, attain thou to a position of eminence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +203,11 @@ _राजाने कहा—_ विप्रवर! यदि इस प्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With thy leave I shall set myself to my recitations again.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतः प्रयत्नः सुमहान् सर्वेषां संनिधाविह।  
@@ -233,6 +253,17 @@ _ब्राह्मणने कहा—_ राजन्! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of great might, the goddess Savitri gave me a boon, saying, 'Let thy devotion to recitations be continuous.'
+
+"The king said, 'If thy success (in recitation) has b.-come fruitless (in consequence of thy having given away those fruits unto me), and if thy heart be set upon practising again, go, O learned Brahmana, half and half with me, and let the reward of thy recitations themselves be thine.' [^g12_12_200_3_n1]
+
+[^g12_12_200_3_n1]: In the second line saraddham is not an indeclinable; or, if it be taken as such, the sense may still remain unaltered. What the monarch does is to call upon the Brahmana to share with the monarch the rewards that the monarch had won.
+
+"The Brahmana said, 'Thou hast made strenuous efforts before all these persons (for making me a sharer of the rewards in store for thee as the consequences of thy own acts). Let us then become equal in respect of our rewards (in next life), and let us go to receive that end which is ours.' Knowing the resolve to which they came there, the chief of the gods came to that spot, accompanied by the deities and the Regents of the world. The Sadhyas, the Viswas, the Mantras, diverse kinds of loud and sweet music, the Rivers, the Mountains, the Seas, the Sacred Waters, the Penances, the Ordinances about yoga, the Vedas, the Sounds that accompany the singing of the Samans, Saraswati, Narada, Parvata, Viswavasu, the Hahas, the Huhus, the Gandharva Chitrasena with all the members of his family, the Nagas, the Sadhyas, the Munis, the god of gods, viz., Prajapati, and the inconceivable and thousand-headed Vishnu himself, came there. Drums and trumpets were beat and blown in the firmament. Celestial flowers were rained down upon those high-souled beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यवसायं तयोस्तत्र विदित्वा त्रिदशेश्वरः।  
@@ -267,6 +298,11 @@ _भीष्मजी कहते हैं—_ राजन्! उन दो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bands of Apsaras danced all around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +350,11 @@ _भीष्मजी कहते हैं—_ राजन्! उन दो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Heaven, in his embodied form, came there. Addressing the Brahmana, he said, 'Thou hast attained to success. Thou art highly blessed.' Next addressing the monarch, he said, 'Thou also, O king, hast attained to success.' Those two persons then, O monarch (viz., the Brahmana and the king), having done good to each other, withdrew their senses from the objects of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तौ सहितौ राजन्नन्योन्यविधिना ततः।  
@@ -340,6 +381,11 @@ _भीष्मजी कहते हैं—_ राजन्! उन दो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fixing the vital breaths Prana, Apana, Samana, Udana and Vyana in the heart, they concentrated the mind in Prana and Apana united together.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +449,11 @@ _भीष्मजी कहते हैं—_ राजन्! उन दो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They then placed the two united breaths in the abdomen, and directed their gaze to the tip of the nose and then immediately below the two eye-brows. They next held the two breaths, with the aid of the mind, in the spot that intervenes between the two eye-brows, bringing them there very gradually.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तालुदेशमथोद्दाल्य ब्राह्मणस्य महात्मनः ।  
@@ -429,6 +480,11 @@ _भीष्मजी कहते हैं—_ राजन्! उन दो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With bodies perfectly inactive, they were absorbed with fixed gaze. Having control over their souls, they then placed the soul within the brain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +516,11 @@ _भीष्मजी कहते हैं—_ राजन्! उन दो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then piercing the crown of the high-souled Brahmana a fiery flame of great splendour ascended to heaven. Loud exclamations of woe, uttered by all creatures, were then heard on all sides. Its praises hymned by all, that splendour then entered Brahman's self. The Great grandsire, advancing forward, addressed that splendour which had assumed a form of the tallness of a span, saying, 'Welcome!' And once more he uttered these words, 'Verily, Reciters attain to the same end with the yogins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयश्चैवापरं प्राह वचनं मधुरं तदा।  
@@ -490,6 +551,11 @@ _भीष्मजी कहते हैं—_ राजन्! उन दो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The attainment by the yogin of his end is an object of direct vision unto all these (here assembled).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +615,11 @@ _भीष्मजी कहते हैं—_ राजन्! उन दो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards Reciters, there is this distinction, that the honour is ordained for them of Brahman's advancing forward to receive them (after their departure from earth). Dwell thou in me.' Thus spoke Brahman and once more imparted consciousness into that splendour. Indeed, the Brahmana then, freed from all anxieties, entered the mouth of the Creator. The monarch (Ikshvaku) also, after the same manner, entered the divine Grandsire like that foremost of Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजाप्येतेन विधिना भगवन्तं पितामहम्।  
@@ -589,6 +660,11 @@ _भीष्मजी कहते हैं—_ राजन्! उन दो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The (assembled) deities saluted the self-born and said, 'A very superior end is, indeed, ordained for Reciters. This exertion (that we have seen thee put forth) is for Reciters. As regards ourselves, we came hither for beholding it. Thou hast made these two equal, rendered them equal honour, and bestowed upon them an equal end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जापकार्थमयं यत्नो यदर्थं वयमागताः।  
@@ -613,6 +689,15 @@ _भीष्मजी कहते हैं—_ राजन्! उन दो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The high end that is reserved for both yogins and Reciters has been seen by us today. Transcending all regions (of felicity), these two are capable of going whithersoever they wish.' [^g12_12_200_4_n1]
+
+[^g12_12_200_4_n1]: The sense seems to be that yogins attain to Brahma even here; whereas Reciters attain to him after death.
+
+"Brahman said, 'He also that would read the great Smriti (viz., the Veda), and he too, who would read the other auspicious Smritis that follow the former (viz., Manu's and the rest), would, in this way, attain to the same region with me. He also who is devoted to yoga, will, without doubt, acquire in this manner, after death, the regions that are mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,6 +773,13 @@ _ब्रह्माजीने कहा—_ देवताओ! जो म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I go hence. Go ye all to your respective places for the accomplishment of your ends.'
+
+"Bhishma continued, 'Having said these words, that foremost of gods disappeared there and then. The assembled deities, having previously taken his leave, returned to their respective abodes. All those high-souled beings, having honoured Dharma, proceeded with well-pleased hearts, O monarch, walking behind that great deity. These are the rewards of reciters and this their end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा स तदा देवस्तत्रैवान्तरधीयत।  
@@ -727,6 +819,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऐसा क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have described them to thee as I myself had heard of them. What else, O monarch, dost thou wish to hear of?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

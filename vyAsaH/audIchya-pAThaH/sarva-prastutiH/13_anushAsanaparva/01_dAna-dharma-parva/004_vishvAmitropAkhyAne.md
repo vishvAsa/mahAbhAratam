@@ -29,6 +29,11 @@ title_full = "004 आजमीढके वंशका वर्णन तथ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Listen truly in detail, O son of Pritha, how in olden times Viswamitra attained to the status of a Brahmana Rishi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयतां पार्थ तत्त्वेन विश्वामित्रो यथा पुरा।  
@@ -54,6 +59,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was, O foremost of Bharata's descendants, in the race of Bharata, a king of the name of Ajamida, who performed many sacrifices and was the best of all virtuous men. His son was the great king named Jahnu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरतस्यान्वये चैवाजमीढो नाम पार्थिवः।  
@@ -73,6 +83,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ganga was the daughter of this high-minded prince.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +115,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The farfamed and equally virtuous Sindhudwipa was the son of this prince. From Sindhudwipa sprung the great royal sage Valakaswa. His son was named Vallabha who was like a second Dharma in embodied form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यात्मजस्तुल्यगुणः सिन्धुद्वीपो महायशाः ।  
@@ -119,6 +139,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His son again was Kusika who was refulgent with glory like unto the thousand-eyed Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +169,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kusika's son was the illustrious King Gadhi who, being childless and desiring to have a son born unto him, repaired to the forest. Whilst living there, a daughter was born unto him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +206,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She was called Satyavati by name, and in beauty of appearance she had no equal on Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कन्या जज्ञे सुतात् तस्य वने निवसतः सतः।  
@@ -201,6 +236,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious son of Chyavana, celebrated by the name of Richika, of the race of Bhrigu, endued with austere penances, sought the hand of this lady.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां वव्रे भार्गवः श्रीमांश्च्यवनस्यात्मसम्भवः।  
@@ -225,6 +265,13 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Gadhi, the destroyer of his enemies, thinking him to be poor, did not bestow her in marriage upon the high-souled Richika. But when the latter, thus dismissed, was going away, the excellent king, addressing him said,--'If thou givest me a marriage dower thou shalt have my daughter for thy wife.'
+
+"Richika said, 'What dower, O king, shall I offer thee for the hand of thy daughter? Tell me truly, without feeling any hesitation in the matter. Gadhi said,--'O descendant of Bhrigu, do thou give me a thousand horses fleet as the wind, and possessing the hue of moon-beams, and each having one ear black.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +383,11 @@ _गाधिने कहा—_ भृगुनन्दन! आप मुझ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Then that mighty son of Chyavana who was the foremost of Bhrigu's race, besought the deity Varuna, the son of Aditi, who was the lord of all the waters.--O best of gods, I pray to thee to give me a thousand horses, all endued with the speed of the wind and with complexion as effulgent as the moon's, but each having one ear black.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भृगुशार्दूलश्च्यवनस्यात्मजः प्रभुः।  
@@ -381,6 +433,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The god Varuna, the son of Aditi, said to that excellent scion of Bhrigu's race,--Be it so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति वरुणो देव आदित्यो भृगुसत्तमम्।  
@@ -412,6 +469,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wheresoever thou shalt seek, the horses shalt arise (in thy presence).--As soon as Richika thought of them, there arose from the waters of Ganga thousand high-mettled horses, as lustrous in complexion as the moon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्यातमात्रमृचीकेन हयानां चन्द्रवर्चसाम् ।  
@@ -431,6 +493,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Not far from Kanyakubja, the sacred bank of Ganga is still famous among men as Aswatirtha in consequence of the appearance of those horses at that place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +519,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Richika, that best of ascetics, pleased in mind, gave those thousand excellent horses unto Gadhi as the marriage-dower.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वै गाधये तात सहस्रं वाजिनां शुभम्।  
@@ -471,6 +543,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Gadhi, filled with wonder and fearing to be cursed, gave his daughter, bedecked with jewels, unto that son of Bhrigu. That foremost of regenerate Rishis accepted her hand in marriage according to the prescribed rites.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +569,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The princess too was well-pleased at finding herself the wife of that Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जग्राह विधिवत् पाणिं तस्या ब्रह्मर्षिसत्तमः।  
@@ -511,6 +593,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That foremost of regenerate Rishis, O Bharata, was well pleased with her conduct and expressed a wish to grant her boon. The princess, O excellent king, related this to her mother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +623,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mother addressed the daughter that stood before her with down-cast eyes, saving,--It behoves thee, O my daughter, to secure a favour for me also from thy husband.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +675,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That sage of austere penances is capable of granting a boon to me, the boon, viz. of the birth of a son to me.--Then, O king, returning quickly to her husband Richika, the princess related to him all that had been desired by her mother. Richika said,--By my favour, O blessed one, she will soon give birth to a son possessed of every virtue. May thy request be fulfilled. Of thee too shall be born a mighty and glorious son who, endued with virtue, shall perpetuate my race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा त्वरितं गत्वा तत् सर्वं प्रत्यवेदयत्।  
@@ -622,6 +719,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Truly do I say this unto thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -669,6 +771,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When you two shall bathe in your season, she shall embrace a peepul tree, and thou, O excellent lady, shalt likewise embrace a fig tree, and by so doing shall ye attain the object of your desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरुद्वयमिदं चैव मन्त्रपूतं शुचिस्मिते।  
@@ -695,6 +802,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sweetly-smiling lady, both she and you shall have to partake of these two sacrificial offerings (charu) rated with hymns, and then shall ye obtain sons (as desired).--At this, Satyavati, delighted at heart, told her mother all that had been said by Richika as also of the two balls of charu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सत्यवती हृष्टा मातरं प्रत्यभाषत।  
@@ -714,6 +826,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mother, addressing her daughter Satyavati, said:--O daughter, as I am deserving of greater consideration from thee than thy husband, do thou obey my words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +857,13 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The charu, duly consecrated with hymns, which thy husband has given to thee, do thou give unto me and thyself take the one that has been prescribed for me.
+
+O sweetly-smiling one of blameless character, if thou hast any respect for my word, let us change the trees respectively designed for us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्त्रा य एष दत्तस्ते चरुर्मन्त्रपुरस्कृतः।  
@@ -759,6 +883,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Every one desires to possess an excellent and stainless being for his own son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -800,6 +929,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The glorious Richika too must have acted from a similar motive in this matter, as will appear in the end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मे त्वच्चरौ भावः पादपे च सुमध्यमे।  
@@ -819,6 +953,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this reason, O beautiful girl, my heart inclines towards thy charu, and thy tree, and thou too shouldst consider how to secure an excellent brother for thyself.--The mother and the daughter Satyavati having acted in this way, they both, O Yudhishthira, became big with child.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -859,6 +998,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that great Rishi, the excellent descendant of Bhrigu, finding his wife quick with child, was pleased at heart, and addressing her, said,--O excellent lady, thou hast not done well in exchanging the charu as will soon become apparent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +1050,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is also clear that thou hast changed the trees.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैलोक्यविख्यातगुणं त्वं विप्रं जनयिष्यसि।  
@@ -927,6 +1076,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I had placed the entire accumulated energy of Brahma in thy charu and Kshatriya energy in the charu of thy mother. I had so ordered that thou wouldst give birth to a Brahmana whose virtues would be famous throughout the three worlds, and that she (thy mother) would give birth to an excellent Kshatriya. But now, O excellent lady, that thou hast reversed the order (of the charu) so, thy mother will give birth to an excellent Brahmana and thou too, O excellent lady, will give birth to a Kshatriya terrible in action.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -958,6 +1112,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast not done will, O lady, by acting thus out of affection for thy mother.--Hearing this, O king the excellent lady Satyavati, struck with sorrow, fell upon the ground like a beautiful creeper cut in twain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा श्रुत्वा शोकसंतप्ता पपात वरवर्णिनी।  
@@ -985,6 +1144,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Regaining her senses and bowing unto her lord with head (bent), the daughter of Gadhi said to her husband, that foremost one of Bhrigu's race,--O regenerate Rishi, O thou that art foremost amongst those versed in Brahma, do thou take pity on me, thy wife, who is thus appeasing thee and so order that a Kshatriya son may not be born unto me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1021,6 +1185,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let my grandson be such a one as will be famous for his terrible achievements, if it be thy desire, but not my son, O Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं ममोग्रकर्मा वै पौत्रो भवितुमर्हति।  
@@ -1046,6 +1215,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou confer this favour on me.--Be it so,--said that man of austere penances to his wife and then, O king, she gave birth to a blessed son named Jamadagni.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1073,6 +1247,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The celebrated wife of Gadhi too gave birth to the regenerate Rishi Viswamitra versed in the knowledge of Brahma, by favour of that Rishi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वामित्रं चाजनयद् गाधिभार्या यशस्विनी।  
@@ -1092,6 +1271,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The highly devout Viswamitra, though a Kshatriya, attained to the state of a Brahmana and became the founder of a race of Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1118,6 +1302,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His sons became high-souled progenitors of many races of Brahmanas who were devoted to austere penances, learned in the Vedas, and founders, of many clans.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1157,6 +1346,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The adorable Madhuchcchanda and the mighty Devrat, Akshina, Sakunta, Vabhru, Kalapatha, the celebrated Yajnavalkya, Sthula of high vows, Uluka, Mudgala, and the sage Saindhavayana, the illustrious Valgujangha and the great Rishi Galeva, Ruchi, the celebrated Vajra, as also Salankayana, Liladhya and Narada, the one known as Kurchamuka, and Vahuli, Mushala, as also Vakshogriva, Anghrika, Naikadrik, Silayupa, Sita, Suchi, Chakraka, Marrutantavya, Vataghna, Aswalayana, and Syamayana, Gargya, and Javali, as also Susruta, Karishi, Sangsrutya, and Para Paurava, and Tantu, the great sage Kapila, Tarakayana, Upagahana, Asurayani, Margama, Hiranyksha, Janghari, Bhavravayani, and Suti, Bibhuti, Suta, Surakrit, Arani, Nachika, Champeya, Ujjayana, Navatantu, Vakanakha, Sayanya, Yati, Ambhoruha, Amatsyasin, Srishin, Gardhavi Urjjayoni, Rudapekahin, and the great Rishi Naradin,--these Munis were all sons of Viswamitra and were versed in the knowledge of Brahma. O king Yudhishthira, the highly austere and devout Viswamitra, although a Kshatriya (by descent), became a Brahmana for Richika having placed the energy of supreme Brahma (in the charu), O foremost prince of Bharata's race, I have now related to you, with all details, the story of the birth of Viswamitra who was possessed of energy of the sun, the moon, and the fire-god. O best of kings, if thou hast any doubt with regard to any other matter, do thou let me know it, so that I may remove it.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

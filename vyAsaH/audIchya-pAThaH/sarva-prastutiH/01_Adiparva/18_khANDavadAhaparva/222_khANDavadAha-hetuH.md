@@ -45,6 +45,13 @@ title_full = "222 अग्निदेवका खाण्डववनको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Khandava-daha Parva continued)
+
+"Vaisampayana said, 'Then that Brahmana addressed Arjuna and Vasudeva of the Satwata race, saying, 'Ye who are now staying so near unto Khandava are the two foremost of heroes on earth. I am a voracious Brahmana that always eateth much.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽब्रवीदर्जुनं चैव वासुदेवं च सात्वतम्।  
@@ -76,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of the Vrishni race, and O Partha, I solicit you to gratify me by giving me sufficient food.' Thus addressed by the Brahmana, Krishna and the son of Pandu answered him, saying, 'O, tell us what kind of food will gratify thee so that we may endeavour to give it thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +139,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious Brahmana, thus replied to, said unto those heroes who were enquiring after the kind of food he sought, 'I do not desire to eat ordinary food. Know that I am Agni!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स भगवानब्रवीत् तायुभौ ततः।  
@@ -163,6 +180,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Give me that food which suiteth me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहमन्नं बुभुक्षे वै पावकं मां निबोधतम्।  
@@ -183,6 +205,11 @@ _ब्राह्मणदेवताने कहा—_ वीरो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This forest of Khandava is always protected by Indra. And as it is protected by the illustrious one, I always fail to consume it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमिन्द्रः सदा दावं खाण्डवं परिरक्षति।  
@@ -202,6 +229,11 @@ _ब्राह्मणदेवताने कहा—_ वीरो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that forest dwelleth, with his followers and family, a Naga, called Takshaka, who is the friend of Indra. It is for him that the wielder of the thunderbolt protecteth this forest. Many other creatures also are thus protected here for the sake of Takshaka. Desiring to consume the forest I succeed not in my attempts in consequence of Indra's prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +286,11 @@ _ब्राह्मणदेवताने कहा—_ वीरो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding me blazing forth, he always poureth upon me water from the clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मां प्रज्वलितं दृष्ट्‌वा मेघाम्भोभिः प्रवर्षति।  
@@ -273,6 +310,13 @@ _ब्राह्मणदेवताने कहा—_ वीरो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, I succeed not in consuming the forest of Khandava, although I desire very much to do so. I have now come to you--you who are both skilled in weapons! If you help me I will surely consume this forest: for even this is the food that is desired by me! As ye are conversant with excellent weapons, I pray you to prevent those showers from descending and any of the creatures from escaping, when I begin to consume this forest!'
+
+"Janamejaya said, 'Why did the illustrious Agni desire to consume the forest of Khandava that was filled with various living creatures and protected by the chief of the celestials? When Agni consumed in wrath the forest of Khandava, it is evident there was a grave cause. I desire, O Brahmana, to hear all this in detail from thee. Tell me, O sage, how the Khandava forest was consumed in days of yore.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +362,11 @@ _ब्राह्मणदेवताने कहा—_ वीरो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'O chief of men, I will narrate to you the story of the conflagration of Khandava as told by Rishis in the Purana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +486,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been heard, O king, in the Purana that there was a celebrated king of the name of Swetaki who was endued with strength and prowess and who was equal unto Indra himself. No one on earth has equalled him in sacrifices, charity, and intelligence. Swetaki performed the five great sacrifices and many others, at all of which the presents unto Brahmanas were large. The heart of that monarch, O king, was always set upon sacrifices, religious rites, and gifts of all kinds. And king Swetaki of great intelligence, assisted by his Ritwiks performed sacrifices for many long years, till those sacrificial priests with eyes afflicted by the continued smoke and becoming very weak, left that monarch, wishing never more to assist at his sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौराणः श्रूयते राजन् राजा हरिहयोपमः।  
@@ -488,6 +542,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king, however, repeatedly asked those Ritwiks to come to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य नान्याभवद् बुद्धिर्दिवसे दिवसे नृप।  
@@ -513,6 +572,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But they came not to his sacrifice in consequence of the painful state of their eyes. The king, therefore, invited at the command of his own Ritwiks, others like unto them, and completed the sacrifice that he had begun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋत्विग्भिः सहितो धीमानेवमीजे स भूमिपः।  
@@ -535,6 +599,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After some days had elapsed, king Swetaki desired to perform another sacrifice which should extend for a hundred years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +692,15 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the illustrious monarch obtained not any priest to assist him in it.
+
+The celebrated king then, with his friends and relatives, casting off all sloth, repeatedly courted his priests with great persistence, by bowing down unto them, by conciliatory speeches, and by gifts of wealth. All of them, however, refused to accomplish the purpose which that king of immeasurable energy had in view. Then that royal sage, getting angry, addressed those Brahmanas sitting in their asylums, and said, 'If, ye Brahmanas, I were a fallen person, or, if, I were wanting in homage and service to you, I should then deserve to be abandoned without scruple by you and by other Brahmanas at the same time. But as I am neither degraded nor wanting in homage to you, it behoveth you not to obstruct the performance by me of my sacrifice or to abandon me thus, ye foremost of Brahmanas, without adequate reason. I seek, ye Brahmanas, your protection! It behoveth you to be propitious unto me. But, ye foremost of Brahmanas, if you abandon me from enmity alone or any improper motive, I shall go unto other priests for their assistance in this sacrifice of mine, and conciliating them by sweet words and gifts, I shall represent unto them the business I have on hand, so that they may accomplish it.' Having said this, the monarch became silent. And, O chastiser of foes, when those priests well knew that they could not assist at the king's sacrifice, they pretended to be angry, and addressing that best of monarchs said, 'O best of kings, thy sacrifices are incessant!
+
+By assisting thee always, we have all been fatigued.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चाश्रमस्थान् राजर्षिस्तानुवाच रुषान्वितः।  
@@ -673,6 +751,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as we have been wearied in consequence of these labours, it behoveth thee to give us leave.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सान्त्वदानादिभिर्वाक्यैस्तत्त्वतः कार्यवत्तया ।  
@@ -715,6 +798,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sinless one, from loss of judgment thou canst not wait (but urgest us repeatedly).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा वचनं विरराम स पार्थिवः।  
@@ -738,6 +826,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Go unto Rudra! He will assist at thy sacrifice!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +859,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing those words of censure and wrath, king Swetaki became angry. And the monarch wending to the mountains of Kailasa, devoted himself to asceticism there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साधिक्षेपं वचः श्रुत्वा संक्रुद्धः श्वेतकिर्नृपः।  
@@ -785,6 +883,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, the monarch began to worship Mahadeva, with fixed attention, and by observing the most rigid vows. And foregoing all food at times, he passed a long period.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +909,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The monarch ate only fruits and roots sometimes at the twelfth and sometimes at the sixteenth hour of the whole day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदाचिद् द्वादशे काले कदाचिदपि षोडशे।  
@@ -825,6 +933,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Swetaki stood for six months, rapt in attention, with arms upraised and steadfast eyes, like the trunk of a tree or a column rooted to the ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -846,6 +959,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, Sankara at last gratified with that tiger among kings, who was undergoing such hard penances, showed himself unto him. And the god spake unto the monarch in a calm and grave voice, saying, 'O tiger among kings, O chastiser of foes, I have been gratified with thee for thy asceticism! Blest be thou!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा नृपशार्दूलं तप्यमानं महत् तपः।  
@@ -865,6 +983,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ask now the boon that thou, O king, desirest.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -886,6 +1009,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of Rudra of immeasurable energy, the royal sage bowed unto that deity and replied, saying, 'O illustrious one, O thou that art worshipped by the three worlds, if thou hast been gratified with me, then, O god of gods, assist me thyself, O lord of the celestials, in my sacrifice!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -947,6 +1075,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words spoken by the monarch, the illustrious god was gratified, and smilingly said, 'We do not ourselves assist at sacrifices: but as thou, O king, hast undergone severe penances, desirous of obtaining a boon, I will, O chastiser of foes, assist at thy sacrifice, upon, O king, this condition.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्माकमेष विषयो वर्तते याजनं प्रति ॥ ४५ ॥  
@@ -989,6 +1122,11 @@ _वैशम्पायनजीने कहा—_ महाराज जन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Rudra continued, 'If, O king of kings, thou canst, for twelve years, pour without intermission libations of clarified butter into the fire, thyself leading all the while the life of a Brahmacharin with rapt attention, then thou shalt obtain from me what thou askest.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समा द्वादश राजेन्द्र ब्रह्मचारी समाहितः।  
@@ -1018,6 +1156,11 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Swetaki, thus addressed by Rudra, did all that he was directed to do by the wielder of the trident. And after twelve years had elapsed, he again came unto Maheswara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तश्च रुद्रेण श्वेतकिर्मनुजाधिपः ॥ ४८ ॥  
@@ -1046,6 +1189,11 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sankara, the Creator of the worlds upon seeing Swetaki, that excellent monarch, immediately said, in great gratification, 'I have been gratified by thee, O best of kings, with this thy own act! But, O chastiser of foes, the duty of assisting at sacrifices properly belongeth to Brahmanas. Therefore, O oppressor of foes, I will not myself assist at thy sacrifice today.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1092,6 +1240,11 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is on earth an exalted Brahmana who is even a portion of my own self.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतोऽहं त्वां स्वयं नाद्य याजयामि परंतप।  
@@ -1117,6 +1270,11 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is known by the name of Durvasa. Even that Brahmana endued with great energy will assist you in thy sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्वासा इति विख्यातः स हि त्वां याजयिष्यति।  
@@ -1136,6 +1294,11 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let, therefore, every preparation be made.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1162,6 +1325,11 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words uttered by Rudra, the king, returning to his own capital, began to collect all that was necessary. After everything had been collected, the monarch again presented himself before Rudra and said, 'Every necessary article hath been collected, and all my preparations are complete, through thy grace, O god of gods! Let me, therefore, be installed at the sacrifice tomorrow.' Having heard these words of that illustrious king, Rudra summoned Durvasa before him and said. 'This, O Durvasa, is that best of monarchs called Swetaki. At my command, O best of Brahmanas, assist even this king in his sacrifice.' And the Rishi Durvasa said unto Rudra, 'So be it.' Then the sacrifice for which king Swetaki had made those preparations, took place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1225,6 +1393,13 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the illustrious monarch's sacrifice was performed according to the ordinance and in proper season. And the gifts, on that occasion, unto the Brahmanas were large. And after that monarch's sacrifice had come to an end, all the other priests who had come to assist at it went away with Durvasa's leave. All other Sadasyas also of immeasurable energy, who had been installed at that sacrifice, then went away.
+
+That exalted monarch then entered his own palace, worshipped by exalted Brahmanas conversant with the Vedas, eulogised by chanters of panegyrical hymns and congratulated by the citizens.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् परिसमाप्ते तु राज्ञः सत्रे महात्मनः।  
@@ -1265,6 +1440,13 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Such was the history of that best of monarchs, the royal sage Swetaki, who, when the time came, ascended to heaven, having won great renown on earth, and accompanied by the Ritwiks and the Sadasyas that had helped him in life.'
+
+"Vaisampayana continued, 'At that sacrifice of Swetaki, Agni had drunk clarified butter for twelve years. Indeed, clarified butter had been poured into Agni's mouth in a continuous stream for that period. Having drunk so much butter, Agni, satiated, desired not to drink butter again from the hand of anybody else at any other sacrifice. Agni became pale, having lost his colour, and he could not shine as before. He felt a loss of appetite from surfeit, and his energy itself decreased and sickness afflicted him. Then when the drinker of sacrificial libations perceived that his energy was gradually diminishing, he went to the sacred abode of Brahman that is worshipped by all. Approaching the great Deity seated on his seat, Agni said, 'O exalted one, Swetaki hath (by his sacrifice) gratified me to excess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1307,6 +1489,11 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even now I am suffering from surfeit which I cannot dispel.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1353,6 +1540,11 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Lord of the universe, I am being reduced both in splendour and strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1401,6 +1593,11 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to regain, through thy grace, my own permanent nature.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरुचिश्चाभवत्‌ तीव्रा तां न शक्नोम्यपोहितुम्।  
@@ -1432,6 +1629,11 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words from Hutavaha, the illustrious Creator of all things smilingly replied unto him, saying, 'O exalted one, thou hast eaten, for twelve years, a continuous stream of sacrificial butter poured into thy mouth!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1483,6 +1685,11 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this that illness hath seized thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा देवनियोगेन यत् त्वया भस्मसात् कृतम्।  
@@ -1520,6 +1727,11 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O Agni, grieve not for it. Thou shalt soon regain thy own nature. I shall dispel this surfeit of thine and the time for it is even come. The dreadful forest Khandava, that abode of the enemies of the gods, which thou hadst of old once consumed to ashes at the request of the gods, hath now become the home of numerous creatures. When thou will have eaten the fat of those creatures, thou shalt regain thy own nature. Proceed thither in haste to consume that forest with its living population. Thou wilt then be cured of thy malady.' Hearing the words that fell from the lips of the Supreme Deity, Hutasana proceeded with great speed and soon reached the forest of Khandava in great vigour. Arrived there, he suddenly blazed forth in anger, assisted by Vayu. Beholding Khandava on fire the dwellers (in the forest) that were there, made great efforts to extinguish the conflagration. Elephants by hundreds of thousands, speeding in anger, brought water in their trunks and scattered it upon the fire. Thousands of many-hooded snakes, mad with anger, hastily began to scatter upon fire much water from those many hoods of theirs. And so, O bull of Bharata's race, the other creatures dwelling in that forest, by various appliances and efforts, soon extinguished the fire. In this way, Agni blazed forth in Khandava repeatedly, even for seven times.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1577,6 +1789,11 @@ _रुद्र बोले—_ राजेन्द्र! यदि तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was in this way that the blazing fire was extinguished there as often by the denizens of that forest.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -43,6 +43,11 @@ title = "43 शौर्यन् तेजो"
 'Steadiness' is the capacity to complete a work that has been started despite obstacles. 'Adroitness' is the ability in executing all works.
 'Apalayana' is not fleeing in a battle though one is convinced of one's death. 'Generosity' is parting with one's own possessions to others even to its entirety. 'Lordliness' is the capacity to govern all others. This is the duty of a Ksatriya born of his inherent nature.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Bravery, fire, constancy, adroitness, and not retreating in battle, benevolence, and the nature to rule;—these are duties native to the Kshatriya.’
+</details>
 </details>
 
 </div>
@@ -122,9 +127,27 @@ who have to be ruled.
 क्षत्रियजातेर्विहितं कर्म स्वभावजं सत्त्वोपसर्जनरजोगुणस्वभावजम्।
 </details>
 
+
 <details><summary>रामरायः - ४३</summary>
 
 शौर्यमिति। शौर्यं पराभिभवनसामर्थ्यम् , तेजः परैरप्रधर्ष्यत्वम्। का सा धृतिः? अत आह—सर्वेति। उत्तम्भितस्य उच्चैः स्तम्भितस्य। अपराङ्मुखीभावः पृष्ठाप्रदर्शनमित्यर्थः। दानं द्रव्यत्यागः। प्रभुशक्तिर्नियमनशक्तिः। नन्वीश्वरधर्मोऽयम् , न जीवधर्मः, अत आह—ईशितव्यान् प्रतीति। स्वपरिपाल्यप्रजाः प्रतीत्यर्थः। यद्वा स्वपूज्ये देवब्राह्मण ईशनं कथं क्षत्रियस्येत्यत आह—ईशित- व्यान् प्रतीति॥४३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Bravery, boldness, fortitude, promptness, not flying from battle, generosity and lordliness are the duties of the Kshatriyas, born of nature.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+शौर्यमिति । शूरस्य भावः शौर्यं पराक्रमो वीराणामपि संहरणसामर्थ्यम् । तेजः प्रागल्भ्यं भगवतामपि दुर्धर्षत्वम् । धृतिर्विपदि चित्तस्य वैकल्यराहित्यं धैर्यं । दाक्ष्यं दक्षस्य भावो दाक्ष्यं प्रातिकूल्यशतेऽपि स्वकार्यनिर्वाहसामर्थ्यम् । च युद्धेत्वपलायनं प्राणान्तेऽप्यपराङ्मुखत्वम् । दानं पात्रेभ्यो वित्तसमर्पणम् । ईश्वरभाव ऐश्वर्यं प्रभावातिशयेन सर्वनियन्तृत्वं धर्मेण प्रजापरिपालनमित्यर्थः । चकारोऽपिश्चोक्तसमुच्चयार्थः । शौर्याद्यैश्वर्यान्तं सर्वं कर्म स्वभावजं सत्वमिश्ररजःप्रकृतितो बाह्वोरूत्पत्तितो वा प्राप्तं क्षात्रं क्षत्रियजातेरर्हं कर्तव्यं शास्त्रेण विहितमित्यर्थः ।  
+वैश्यशूद्रयोः कर्माह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+शौर्यमिति । शूरस्य भावः शौर्यम् । प्रागल्भ्यं तेजः । यया ऽऽविष्टस्यावसादो न भवति सा धृतिः । सर्वजनश्लाघनीयकार्येष्वप्रमादतय्रा प्रवृत्तिः दक्षस्य भावो दाक्ष्यम् । युद्धे चाप्यपलायनं शत्रोरपृष्ठप्रदानम् । अर्थिनां याच्ञापूरणं दानम् । ईशितव्यान्र्पति स्वशक्तिप्रकटीकरणमीश्वरभावश्च क्षत्रियजातेः कर्तव्यं कर्म क्षात्रं क्षत्रियस्वभावजमित्यर्थः ।  
+वैश्यशूद्रयोः कर्माचष्टे—
 </details>
 </details>
 
@@ -141,6 +164,68 @@ who have to be ruled.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.43॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Dauntlessness, majesty, courage, skill (dexterity), and also not fleeing from battle, generosity, the quality of a ruler (the ruling character), form the Kshatriya's duty born of his own nature.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+ऽशौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायनम् .  
+दानमीश्वरभावश्च क्षत्रियेऽन्ये गुणा अपिऽ .. ४३ ..
+
+ऽक्षत्रियोनब्रह्मगुणो वैश्यः कृष्यादिजीवनः .  
+तत ऊनः शमाद्यैर्यः शुश्रूषुः शूद्र उच्यते ..  
+अधिकाश्चेद् गुणाः शूद्रे ब्रह्माणादिः स उच्यते .  
+ब्राह्मणोऽप्यल्पगुणकः शूद्र एवेति कीर्तितः .  
+नरोऽपि यो देवगुणो देवो ज्ञेयो नृतां गतः ..ऽ  
+इति च . ऽस्वकर्मणा तमभ्यर्च्यऽ इति वचनात् क्षत्रियादिष्वपि शमाद्यनुवृत्तिः ज्ञायते . न हिशमादिकं विना .स्याभितोऽर्चनं भवति . सम्यक् शमादिभिरर्चनं ह्यभ्यर्चनम् . न च शमादीन् विना सिद्धिं विन्दति . ऽयज्ञदानतपःकर्म न त्याज्यम्ऽ इत्युक्तत्वाच्च . ऽशमो मन्निष्ठता बुद्धेर्दम इन्द्रियनिग्रह इति भगवते . न च क्षतिरियादिभिरपि शौचतपःशमादिभिर्हीनैर्भवितव्यमिति तत्तद्धर्मेषूच्यते . युक्ता ह्येतैः सर्वगुणैर्जनकतलाधारादयः . अतो युद्धेऽप्यपलायनमैश्वर्यं च क्षत्रियस्य विशेषगुणौ . तौ च कृष्यादयो जीवानार्थं शूश्रूषा याजनंजीवनार्थं प्रतिग्रहश्चेत्येत एवान्येषां परधर्माः .  
+ऽशौर्यं तेजो धृतिर्दाक्ष्यं दानं च क्षत्रियेऽधिकाः .  
+तद्धीना ब्राह्मणे तस्माद्वैश्ये शूद्रे ततोऽल्पकाः ..  
+अध्यापनं च शूश्रूषा जीवनार्थमृते सताम् .  
+विप्रादिषु क्रमाज्ज्ञेयाः शूद्रस्याध्यापनं विना .  
+एते नैसर्गिका भावाः स्याद्भावोऽन्योऽपि च क्वचित् ..  
+बलाद्विरुद्धभावस्तु हेयः स्वाभाविकोऽपि यः .  
+अनिसर्गोऽपि हि शुभो वर्धनीयः प्रयत्नतः ..  
+याजनैश्वर्यपूर्वास्तु नान्यैः कार्याः शुभा अपि .  
+अपलायनं च शूद्राणां ब्रह्मक्षत्रार्थमिष्यते ..ऽ इति च .  
+ऽप्रसह्य वित्ताहरणं शारीरो दण्ड एव च .  
+अशिष्याणां शासनं च तथैवार्थविनाशनम् ..  
+एष ईश्वरभावः स्यान्न कार्यः क्षत्रियेतरैः .  
+सर्वे विधर्मिणः शास्याः क्षत्रियैर्यत्नतः सदा ..  
+अङ्गाद्याहानिकृद्दण्डः शिष्येषु ब्राह्मणादिभिः .  
+कार्यो देहेऽपि शिष्यश्च स्वामिना स्वेन वाऽर्पितः ..  
+पुत्रानुजादयः सर्वे शिष्या एव निसर्गतः .  
+गुरवश्चैव मित्राणि सखिसब्रह्मचारिणः ..  
+संबन्धिनश्च सर्वेऽपि तत्तद्योग्यतयाऽखिसैः .  
+शिक्षणीयेषु भावेषु शिक्षणीयाः प्रयत्नतः ..  
+उन्मादे बन्धनाद्यैर्वा ताडनं न गुरोः क्वचित् .  
+पापं चरन्तस्त्वन्येऽपि सर्वैर्दृष्टिपथं गताः .  
+शक्तितो वारणीयाः स्युर्देशकालानुसारतः ..  
+तदुत्तमविरोद्धारः सन्त्याज्या गुरवोऽपि तु .  
+यथाशक्त्यनुशास्यैव कालतोऽपि न चेच्छुभाः ..  
+विष्णौ परमभक्तस्तु न त्याज्यः शास्य एव च .  
+शिक्षयंश्च गुरून् शिष्यो गुरुवन्नैव शिक्षयेत् ..  
+गहान्तो नानुशास्याश्च विरुद्धाचरिता अपि .  
+यदि च स्वाधिकानां ते विरोधं नैव कुर्वते ..ऽ इत्यादि च .  
+ऽआपत्सु विप्रः क्षात्रं तु विशां वा धर्ममाचरेत् .  
+क्षात्रासिद्धौ न शूद्रस्तु विप्रक्षत्रिययोः क्वचित् ..  
+क्षत्रियो ब्राह्ममापत्सु तदापत्सु विशामपि .  
+क्षत्रियो विप्रधर्माऽपि नैव भैक्ष्याप्रतिग्रही ..  
+वैश्य आपत्सु शौद्रं तु धर्ममेकं न चापरम् .  
+शूद्र आपत्सु विड्‌धर्मा तदापत्सु च कारुकः ..  
+शूद्रस्तु वैश्यधर्माऽपि नैव वेदाक्षरो भवेत् .  
+अत्यापदि क्षत्रियोऽपि पादशुश्रूषणं विना ..  
+शौद्रधर्मं चरन् विप्रक्षत्रियेषु न दुष्यति .  
+येषु कर्मसु याच्यः स्यात् स्वामिनाऽपि न याचिता ..  
+शौद्राण्यपि स्वधर्मत्वे क्षत्रियस्यापदो यदि .  
+आत्मनश्चेद् बलाधिक्यं सानुबन्धादपि प्रभोः ..  
+धर्मार्थं सेवतोऽर्थार्थं विप्रधर्मादिकाद्वरः .  
+प्रभुणा याच्यवृत्तिस्तु विशेषेणापि धर्मभाक् ..  
+बाह्वोर्बलोऽधिको यः स्यात् क्षत्रियो विद्ययाऽधिकः .  
+विप्रो भागवतौ चैतौ सेशा लोकास्तयोरिमे ..ऽ इत्यादि व्यासस्मृतौ .. ४४-४८ ..
 </details>
 </details>
 
@@ -233,6 +318,16 @@ fortitude, capability, and also not retreating from battle, generosity and lordl
 dexterity; युद्धे in battle; च and; अपि also; अपलायनम् not fleeing;
 दानम् generosity; ईश्वरभावः lordliness; च and; क्षात्रम् of Kshatriyas;
 कर्म action; स्वभावजम् born of nature.Commentary It is the first duty of Kshatriya (man of the warrior class or of royal blood) to be brave and chivalrous. Bravery is that sublime virtue through which one is naturally strong; vigorous and courageous. In the face of the most terrible calamity the mind will not be in the least perturbed. The Kshatriya is firm under any unfavourable or trying conditions or circumstances. He does not get the least depression of spirit even when he is in adverse circumstances. It is the skill by which the reason finds out its path amidst all untoward circumstances and eventually attains its goal. This is firmness; fortitude or courage.Dakshya Promptness He is able to decide rightly on the spot in matters that deman prompt attention doing without confusion; of duties which present themselves all of a sudden and demand prompt action.As the sunflower always turns its face towards the sun so does he always face his enemies. He will ever avoid turning his back to them on the field of battle. He is absolutely fearless. Just as a tree gives away its flowers and fruits freely to whoever desires them; as the jasmine sends out its sweet fragrace in every direction; so will a Kshatriya generously give to another whatever may be asked of him. His charity is boundless.Lordliness A Kshatriya king enjoys sovereignty over his subjects owing to the sure protection he grants them; exercises ruling power over his subjects who are to be ruled; and raises the rod of chastisement to punish the unrighteous or the wicked.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Heroism, boldness, firmness, dexterity, not fleeing from the battle, generosity and lordliness, are the duties of a Kshatriya born of his nature.
+</details>
+
+<details><summary>Telang</summary>
+
+Valour, glory, Courage, dexterity, not slinking away from battle, gifts, exercise of lordly power, this is the natural duty of Kshatriyas.
 </details>
 </details>
 

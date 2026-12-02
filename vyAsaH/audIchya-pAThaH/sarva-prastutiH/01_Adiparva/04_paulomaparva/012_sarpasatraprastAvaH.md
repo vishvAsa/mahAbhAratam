@@ -33,6 +33,13 @@ title_full = "012 जनमेजयके सर्पसत्रके वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Pauloma Parva continued)
+
+"Sauti continued, 'Ruru then asked, 'O best of Dwijas, why was king Janamejaya bent upon destroying the serpents?--And why and how were they saved by the wise Astika? I am anxious to hear all this in detail.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं हिंसितवान् सर्पान् स राजा जनमेजयः।  
@@ -57,6 +64,11 @@ _रुरुने पूछा—_ द्विजश्रेष्ठ! र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Rishi replied, 'O Ruru, the important history of Astika you will learn from the lips of Brahmanas.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -83,6 +95,11 @@ _रुरुने पूछा—_ द्विजश्रेष्ठ! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saying this, he vanished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोष्यसि त्वं रुरो सर्वमास्तीकचरितं महत्।  
@@ -107,6 +124,11 @@ _ऋषिने कहा—_ ‘रुरो! तुम कथावाचक 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'Ruru ran about in search of the missing Rishi, and having failed to find him in all the woods, fell down on the ground, fatigued. And revolving in his mind the words of the Rishi, he was greatly confounded and seemed to be deprived of his senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +156,13 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Regaining consciousness, he came home and asked his father to relate the history in question. Thus asked, his father related all about the story.'"
+
+So ends the twelfth section in the Pauloma Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -37,6 +37,13 @@ title_full = "205 धृतराष्ट्रकी आज्ञासे व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Viduragamana Parva continued)
+
+"Vaisampayana said, 'Hearing these various speeches, Dhritarashtra said, The learned Bhishma, the son of Santanu, and the illustrious Rishi Drona, and thyself also (O Vidura), have said the truth and what also is most beneficial to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मः शांतनवो विद्वान् द्रोणश्च भगवानृषिः।  
@@ -61,6 +68,11 @@ _धृतराष्ट्र बोले—_ विदुर! शंतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, as those mighty car-warriors, the heroic sons of Kunti. are the children of Pandu, so are they, without doubt, my children according to the ordinance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +134,11 @@ _धृतराष्ट्र बोले—_ विदुर! शंतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as my sons are entitled to this kingdom, so are the sons of Pandu certainly entitled to it. Therefore, hasten to bring hither the Pandavas along with their mother, treating them with affectionate consideration. O thou of Bharata's race, bring also Krishna of celestial beauty along with them. From sheer good fortune the sons of Pritha are alive; and from good fortune alone those mighty car-warriors have obtained the daughter of Drupada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या जीवन्ति ते पार्था दिष्ट्या जीवति सा पृथा।  
@@ -141,6 +158,11 @@ _धृतराष्ट्र बोले—_ विदुर! शंतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is from good fortune alone that our strength hath increased, and it is from good fortune alone that Purochana hath perished. O thou of great splendour, it is from good fortune that my great grief hath been killed!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +191,11 @@ _धृतराष्ट्र बोले—_ विदुर! शंतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then Vidura, at the command of Dhritarashtra, repaired, O Bharata, unto Yajnasena and the Pandavas. And he repaired thither carrying with him numerous jewels and various kinds of wealth for Draupadi and the Pandavas and Yajnasena also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जगाम विदुरो धृतराष्ट्रस्य शासनात्।  
@@ -190,6 +217,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arrived at Drupada's abode, Vidura conversant with every rule of morality and deep in every science, properly accosted the monarch and waited upon him. Drupada received Vidura in proper form and they both enquired after each other's welfare.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +268,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vidura then saw there the Pandavas and Vasudeva. As soon as he saw them he embraced them from affection and enquired after their well being. The Pandavas also along with Vasudeva, in due order, worshipped Vidura of immeasurable intelligence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श पाण्डवांस्तत्र वासुदेवं च भारत।  
@@ -259,6 +296,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Vidura, O king, in the name of Dhritarashtra repeatedly enquired with great affection after their welfare. He then gave, O monarch, unto the Pandavas and Kunti and Draupadi, and unto Drupada and Drupada's sons, the gems and various kinds of wealth that the Kauravas had sent through him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +336,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of immeasurable intelligence, the modest Vidura then, in the presence of the Pandavas and Keshava, addressed the well-behaved Drupada thus:
+
+"With thy ministers and sons, O monarch, listen to what I say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रोवाच चामितमतिः प्रश्रितं विनयान्वितः।  
@@ -320,6 +369,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Dhritarashtra, with ministers, sons, and friends, hath with a joyous heart, O king, repeatedly enquired after thy welfare. And, O monarch, he hath been highly pleased with this alliance with thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +406,11 @@ _विदुरने कहा—_ राजन्! आप अपने मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+So also, O king, Bhishma of great wisdom, the son of Santanu, with all the Kurus, enquired after thy welfare in every respect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा भीष्मः शांतनवः कौरवैः सह सर्वशः।  
@@ -372,6 +431,11 @@ _विदुरने कहा—_ राजन्! आप अपने मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drona also of great wisdom the son of Bharadwaja and thy dear friend, embracing thee mentally, enquired of thy happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भारद्वाजो महाप्राज्ञो द्रोणः प्रियसखस्तव।  
@@ -391,6 +455,11 @@ _विदुरने कहा—_ राजन्! आप अपने मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king of Panchalas, Dhritarashtra and all the Kurus, in consequence of this alliance with thee regard themselves supremely blest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +491,11 @@ _विदुरने कहा—_ राजन्! आप अपने मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Yajnasena, the establishment of this alliance with thee hath made them happier than if they had acquired a new kingdom. Knowing all this, O monarch, permit the Pandavas to re-visit their ancestral kingdom. The Kurus are exceedingly eager to behold the sons of Pandu. These bulls among men have been long absent (from their kingdom). They as well as Pritha must be very eager to behold their city.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +557,11 @@ _विदुरने कहा—_ राजन्! आप अपने मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all the Kuru ladies and the citizens and our subjects are eagerly waiting to behold Krishna the Panchala Princess. This, therefore, is my opinion, O monarch, that thou shouldst, without delay, permit the Pandavas to go thither with their wife. And after the illustrious Pandavas, O king, will have received thy permission to go thither, I shall send information unto Dhritarashtra by quick messengers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णामपि च पाञ्चालीं सर्वाः कुरुवरस्त्रियः।  
@@ -529,6 +608,11 @@ _विदुरने कहा—_ राजन्! आप अपने मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O king, will the Pandavas set out with Kunti and Krishna.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -129,6 +129,11 @@ _छन्दांसि यस्य पर्णानि यस्तं व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Holy One said, 'They say that the Aswattha, having its roots above and branches below, is eternal, its leaves are the Chhandas. He who knoweth it, knoweth the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _ऊर्ध्वमूलमधःशाखमश्वत्थं प्राहुरव्ययम् ।_  
@@ -150,6 +155,11 @@ _छन्दांसि यस्य पर्णानि यस्तं व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Downwards and upwards are stretched its branches which are enlarged by the qualities; its sprouts are the objects of senses. Downwards its roots, leading to action, are extended to this world of men. Its form cannot here (below) be thus known, nor (its) end, nor (its) beginning, nor (its) support. Cutting, with the hard weapon of unconcern, this Aswattha of roots firmly fixed, then should one seek for that place repairing whither one returneth not again (thinking)--I will seek the protection of that Primeval Sire from whom the ancient course of (worldly) life hath flowed.--Those that are free from pride and delusion, that have subdued the evil of attachment, that are steady in the contemplation of the relation of the Supreme to the individual self, from whom desire hath departed, freed from the pairs of opposites known by the names of pleasure and pain (and the like), repair, undeluded, to that eternal seat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +223,11 @@ _निर्मानमोहा_ १_ जितसङ्गदोषा_ २
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sun lighteth not that [seat], nor the moon, nor fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _निर्मानमोहा_ १_ जितसङ्गदोषा_ २
@@ -269,6 +284,11 @@ _अध्यात्मनित्या_ ३_ विनिवृत्तक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whither going none returneth, that is my supreme seat. An eternal portion of Me is that which, becoming an individual soul in the world of life, draweth to itself the (five) senses with the mind as the sixth which all depend on nature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तद्‌भासयते सूर्यो न शशाङ्को न पावकः।  
@@ -299,6 +319,11 @@ _ममैवांशो जीवलोके_ १_ जीवभूतः स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the sovereign (of this bodily frame) assumeth or quitteth (a) body, it departeth taking away these, like the wind (taking away) perfumes from their seats.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _ममैवांशो जीवलोके_ १_ जीवभूतः सनातनः।_  
@@ -328,6 +353,11 @@ _गृहीत्वैतानि_ ५_ संयाति वायुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Presiding over the ear, the eye, (the organs of) touch, taste, and smell, and also over the mind, he enjoyeth all objects of senses. They that are deluded do not see (him) when quitting or abiding in (the body), when enjoying or joined to the qualities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -383,6 +413,11 @@ _गृहीत्वैतानि_ ५_ संयाति वायुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They (however) see that have the eye of knowledge. Devotees exerting (towards that end) behold him dwelling in themselves. They (however) that are senseless and whose minds are not restrained, behold him not, even while exerting (themselves).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्क्रामन्तं स्थितं वापि भुञ्जानं वा गुणान्वितम्।  
@@ -409,6 +444,11 @@ _गृहीत्वैतानि_ ५_ संयाति वायुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That splendour dwelling in the sun which illumines the vast universe, that (which is) in the moon, and that (which is) in the fire, know that splendour to be mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +536,11 @@ _गृहीत्वैतानि_ ५_ संयाति वायुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Entering into the earth I uphold creatures by my force; and becoming the juicy moon I nourish all herbs. Myself becoming the vital heat (Vaiswanara) residing in the bodies of creatures that breathe, (and) uniting with the upward and the downward life-breaths, I digest the four kinds of food. I am seated in the hearts of all. From Me are memory and knowledge and the loss of both.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं वैश्वानरो भूत्वा प्राणिनां देहमाश्रितः।  
@@ -524,6 +569,11 @@ _गृहीत्वैतानि_ ५_ संयाति वायुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am the objects of knowledge to be known by (the aid of) all the Vedas. I am the author of the Vedantas, and I alone am the knower of the Vedas. There are these two entities in the world, viz., the mutable and the immutable. The mutable is all (these) creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -584,6 +634,11 @@ _क्षरः सर्वाणि भूतानि कूटस्थो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The unchangeable one is called the immutable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः ।  
@@ -613,6 +668,11 @@ _क्षरः सर्वाणि भूतानि कूटस्थो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But there is another, the Supreme Being, called Paramatman, who was the Eternal Lord, pervading the three worlds, sustaineth (them) (and) since I transcend the mutable, and am higher than even the immutable; for this I am celebrated in the world (among men) and in the Veda as Purushottama (the Highest Being).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मात् क्षरमतीतोऽहमक्षरादपि चोत्तमः ।  
@@ -639,6 +699,11 @@ _स सर्वविद्_ ३_ भजति मां सर्वभाव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who, without being deluded, knoweth Me as this Highest Being,--he knowing all, O Bharata, worshippeth Me in every way. Thus, O sinless one, hath this knowledge, forming the greatest of mysteries, been declared by Me (to thee).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -668,6 +733,29 @@ _इति गुह्यतमं_ ६_ शास्त्रमिदमु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowing this, O Bharata, one will become gifted with intelligence, and will have done all he needs do.' [^g6_6_39_1_n1] [^g6_6_39_1_n2] [^g6_6_39_1_n3] [^g6_6_39_1_n4] [^g6_6_39_1_n5] [^g6_6_39_1_n6] [^g6_6_39_1_n7] [^g6_6_39_1_n8] [^g6_6_39_1_n9]
+
+[^g6_6_39_1_n1]: The 'Aswattha' is the sacred Indian fig tree, here emblematical of the course of worldly life. Its roots are above; those roots are the Supreme Being. Its branches are below, these being the inferior deities. Its leaves are the sacred hymns of the Vedas, i.e., as leaves keep the tree alive and even conduce to its fruits, so the Vedas support this tree and lead to salvation.
+
+[^g6_6_39_1_n2]: Upwards and downwards i.e., from the highest to the lowest of created things. Enlarged by the qualities, i.e., the qualities appearing as the body, the senses, etc. The sprouts are the objects of sense, being attached to the senses themselves as sprouts to branches. The roots extending downwards are the desires for diverse enjoyments. Thus Telang, following the commentators.
+
+[^g6_6_39_1_n3]: Joined to the qualities, i.e., perceiving objects of sense or experiencing pleasure and pain.
+
+[^g6_6_39_1_n4]: "Atmani" in the first line is "in the body" as explained by Sreedhara and others: "in the understanding" as explained by Sankara. It seems, however, to be used in the general senses of "themselves", without particular reference to either body or understanding. An Akritatman is one whose soul is not made or formed; generally, "a person of unsubdued passions."
+
+[^g6_6_39_1_n5]: There can be no question that Soma here means the moon and not the Soma juice quaffed in sacrifices, or sap. It is the moon that supports, nourishes all herbs and numerous passages may be quoted from Hindu sacred literature to show this. Mr. Davies, therefore, clearly errs in rendering Soma as "the savoury juice."
+
+[^g6_6_39_1_n6]: The four kinds of food are: that which is masticated, that which is sucked, that which is licked, and that which is drunk.
+
+[^g6_6_39_1_n7]: Apohanam is loss or removal. It is a well-known word and its application here is very natural. I am memory and knowledge (to those that use them for virtuous acts). I am the loss of these faculties (to those that engage in unrighteous acts). Mr. Davies erroneously renders it as "The power of reason."
+
+[^g6_6_39_1_n8]: Kutashtha is rendered by K. T. Telang as "the unconcerned one", by Mr. Davies as "the lord on high." I incline to the scholiasts who explain it as "the uniform or the unchangeable one."
+
+[^g6_6_39_1_n9]: Sarvabhavena is explained by Sankara by Sarvatma-chintaya (thinking Me to be the soul of everything). Sreedhara explains it as Sarvaprakarena. Why may it not mean "with the whole soul" or "with excess of love."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

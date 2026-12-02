@@ -40,6 +40,11 @@ title = "23 गतसङ्गस्य मुक्तस्य"
 
 4.23 Of a person whose attachment to all objects is gone because of his mind being established in the knowledge of the self, who is therefore liberated from accepting all worldly possessions and who is engaged in the performance of sacrifices etc., as described above - in the case of such a person his beginningless load of Karma, which is the cause of his bondgae, is completely dissolved, i.e., destroyed without leaving any residue. So far the nature of Karma as having the form of knowledge has been described as emerging from constant contemplation on the nature of the self as different from Prakrti. And now Sri Krsna says that all actions together with their ancillaries, have the form of knowledge because of constant contemplation by the aspirant on the Supreme Person who is the Supreme Brahman, as being his soul.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'All karma' entirely ceases for him, who has ceased from attachment, who has renounced all, whose mind is wisdom-absorbed, and who works for yajña (sacrifice).'
+</details>
 </details>
 
 </div>
@@ -159,9 +164,33 @@ totally without producing its result; This is being answered: Because,
 तत्त्वदर्शनाद्विलीयते। विनश्यतीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २३</summary>
 
 गतेति। एवं श्लोकद्वयेन निवृत्तिमार्गरतस्य संन्यासिनः स्थितिं प्रदर्श्याथ पुनः प्रवृत्तिमार्गस्थात्मविदः स्थितिं वक्तीत्याह— त्यक्त्वा कर्मेत्यादिनाऽवतारिकाग्रन्थेन। यतेरिति। यतते मोक्षाय प्रयत्नं करोतीति यतिः, तस्य यतमानस्येत्यर्थः, न तु संन्यासिन इति। ज्ञान एव आत्मदर्शने एव। यज्ञनिर्वृत्त्यर्थमिति। प्रारब्धयज्ञसमाप्त्यर्थमाचरतः व्याप्रियमाणस्य, यज्ञं निर्वर्तयत इत्यर्थः। न च यज्ञाये- श्वरप्रीत्यर्थमिति वाच्यम् , आत्मविदोऽस्य ईश्वरप्रीत्यर्थकसङ्कल्पासम्भवात्। अयं ह्यात्मानमेवेश्वरं जानाति। ततश्चात्मप्रीत्यर्थमेवेत्युक्तं स्यात्। तच्चानिष्टम्। स्वप्रीतिरूपेऽपि फले सङ्गस्याकर्तव्यत्वात्। न च यज्ञनिर्वृत्तिरप्यस्य व्यर्थैवेति वाच्यम् , लोकसङ्ग्रहार्थत्वात्। समग्रमित्यत्र समित्युपसर्गस्य सहेत्यर्थः। अग्रेण फलेन सम् सह वर्तत इति समग्रम्। आत्मविदनुष्ठितं कर्म फलेन सह विनश्यतीत्यर्थः। आत्मविदा कृतो यज्ञः स्वर्गादिफलं न जनयतीति यावत्। फलाभिसन्ध्यहङ्काराद्यभावादिति भावः॥२३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of the man whose attachment is gone, who is liberated, whose mind is established in knowledge, who acts for the sake of sacrifice,—his whole action melts away.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+गतसङ्गस्येति । मुक्तस्य ब्रह्मण्येवात्मभावापत्त्याऽहंममाभिनिवेशेन विमुक्तस्य निरहंकृतेरतएव गतसङ्गस्य सज्जते पुमाननेन कर्मस्विति सङ्गः कामः स गतो यस्य तस्य गतसङ्गस्य निष्कामस्यात एव ज्ञानावस्थितचेतसः ज्ञानं सर्वत्र ब्रह्मदर्शनलक्षणं तत्रैवावस्थितं चेतो यस्य तस्य ज्ञानावस्थितचेतसः दृश्यावगाहिन्या वृत्तेः सदा ब्रह्माकारतामेवापादयतो यज्ञाय विष्णवे । यद्वा श्रौतैः स्मार्तैश्च कर्मभिर्देवान् यजन्तीति यज्ञाः ब्राह्मणादयस्तेभ्यः । जातावेकवचनम् । यज्ञाय लोकहितायैवाचरतः कर्माणि कुर्वतः आधिकारिकस्य नित्यमनुष्ठीयमानं कर्म समग्रं करणत्रयनिर्वर्तितं सर्वं, कर्माकर्मादिलक्षणं वा सर्वं प्रविलीयते । ब्रह्मबुद्ध्या प्रविलापितं सत्समूलं विनश्यति न जन्मादिफलाय कल्पत इत्यर्थः ।  
+प्रविलापनप्रकारमेवाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदच्छेति । स्वकीयं प्रयत्नमन्तरेण यदृच्छया समागतः यो ऽन्नवस्त्रादिलाभः सो ऽयं यदृच्छालाभः, तेनैव संतुष्टः समुत्पन्नालंत्वित्वात् । द्वंद्वोत्थदुःखस्य दुःसहत्वात् तद्वतः संतुष्टिः कथमिति तत्राह—द्वंद्वातीत इति । समाधितः कादाचित्कव्युत्थानकाले द्वंद्वाक्रान्तो ऽप्यविषण्णचित्तत्वात् द्वंद्वातीतो भूत्वा सदा संतुष्टो भवतीत्यर्थः । तादृशमपि केचन निन्दन्ति ; तेषु मात्सर्योदितचित्तक्षोभतः तुष्टेरवकाशः कुत इति तत्राह—विमत्सर इति । सर्वत्र ब्रह्मात्मदृष्ट्या विगतो मत्सरो यस्य सो ऽयं विमत्सरः, स्वभिन्ननिन्दकाभावतः कुत्रापि मात्सर्यानवकाशात् । मात्सर्याभावे ऽपि यदृच्छाप्राप्तलाभालाभयोः हर्षविषादौ स्यातामिति तत्राह-सम इति । यदृच्छाप्राप्तशरीरस्थितिमात्रप्रयोजनभिक्षासिद्धयसिद्धयोः समः अकर्मप्रत्यक्परचिदैक्यज्ञानकबलितविषयत्वादेवंभूतः । कर्मादावकर्मार्दिदर्शी संन्यासी परारोपितप्रातिभासिकशरीरस्थितिमात्रप्रयोजनभिक्षाऽऽदिकर्म कृत्वा ऽपि स्वदृष्ट्या तत्कर्तृत्वाभावेन ज्ञानाग्निदग्धकर्मत्वात् न निबध्यते ।  
+अकर्मब्रह्मात्मदर्शनसंपत्त्या कर्मादावकर्मादिदर्शिनः सर्वकर्मसंन्यास एवाधिकारो नान्यत्र, प्रारब्धवेगतः पूर्ववत्कर्मणि प्रवृत्तस्यापि तन्मूलाज्ञानस्य ज्ञानाग्निदग्धत्वात् लोकसंग्रहबुद्ध्या तत्कृतं स्वाश्रमोचितं कर्माकर्मैव भवतीत्युपसंहरति—
+
+गतसङ्गस्येति । श्रुतिस्मृत्यनुगृहीतस्वाश्रमोचितदेहेन्द्रियादिचेष्टारूपकर्मतत्फलेषु क्षयिष्णुत्वबन्धहेतुत्वादिदोषदृष्ट्या गतो विगतः सङ्गो यस्य तस्य गतसङ्गस्य, कर्तव्याकर्तव्यरूपधर्माधर्मविभ्रमात् मुक्तस्य, प्रत्यगभिन्नब्रह्मज्ञानतत् साधनश्रवणादाववस्थितं चेतो यस्य तस्य ज्ञानावस्थितचेतसः, ऽयज्ञो वै विष्णुःऽ इति श्रुत्या यज्ञाय,  
+‘नैवेद्यार्थं महाविष्णो स्वादु माधूकरं शुचि । आनयिष्यामि भगवन् . . . . . ॥ ’  
+इत्यादिना यज्ञशब्दवाच्यविष्णोराराधनाय कर्माचरतः, कर्मादावकर्मादिदर्शिनो यतेरग्रेण फलेन समं वर्तत इति समग्रं कर्म प्रविलीयते, अकर्मैव भवतीत्यर्थः ।  
+‘अवश्यमनुभोक्तव्यं कृतं कर्म शुभाशुभम् । नाभुक्तं क्षीयते कर्म कल्पकोटिशतैरपि ॥ ’  
+इति वचनात् स्वफलमदत्त्वा समग्रं कर्म कथं प्रविलीयत इत्याकाङ्क्षायां देहात्मभावारूढानां स्वभेदेनार्पणादिक्रियाकर्तृकारकफलदृष्टीनां तथात्वे ऽपि तद्व्यतिरिक्तप्रत्यगभिन्नब्रह्मभावारूढानां स्वव्यतिरेकेणार्पणादिकर्मतत्फलाभावात् स्वफलमदत्त्वा समग्रं कर्म प्रविलीयत एवेति प्रत्याययति-
 </details>
 </details>
 
@@ -187,6 +216,11 @@ totally without producing its result; This is being answered: Because,
 व्याख्यातं भवति। ज्ञानस्य विषयसापेक्षत्वात्तं प्रदर्शयन् व्याचष्टे
 **ज्ञाने**ति आत्मज्ञानस्याप्युपलक्षणमेतत्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of him who loosed from attachment and become released with mind steadied by wisdom, does duties towards Yagna, of him all action melts away.
+</details>
 </details>
 
 </div>
@@ -202,6 +236,25 @@ totally without producing its result; This is being answered: Because,
 <details><summary>शङ्करनारायणः</summary>
 
 4.23 Gatasangasya etc. For sacrifice (yajnaya) : The singular number is to be construed with the class \[yajnatva\]. \[Hence the meaning is\] : 'The sacrifice' that are being defined in the seel. It has been said 'for the sake of sacrifice etc.' Now their general nature, \[the Lord\] describes :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+गतसंगस्य मुक्तस्य ज्ञानावस्थितचेतसः ।  
+यज्ञायारभतः कर्म समग्रं प्रविलीयते ॥ २३ ॥
+
+यथोक्ते ज्ञानेऽवस्थितचेतसः प्रतिलब्धप्रतिष्ठप्रज्ञस्य अत एव  
+निवृत्तविषयाभ्यासंगस्य ततश्च मुक्तस्य  
+आत्मानात्मविवेकसमाधिसिद्धिलाभात् देहाद्यात्मप्रत्ययरूपात्  
+महतो बन्धनात् निष्क्रान्तस्य सतो वक्ष्यमाणप्रभेदाय यज्ञाय  
+यजनाय तदर्थं कर्म शास्त्रविहितां क्रियामारभमाणस्य कुर्वत  
+एव समग्रं कायिकवाचिकमानसिकभेदेन संग्रहात्  
+त्रिप्रकारमवान्तरभेदेन तु अपरिसंख्येयं विलीयते विगलति  
+ब्रह्मप्राप्तिहेतुत्वात् विनश्वरफलारम्भकत्वलक्षणं स्वरूपमस्य  
+नश्यतीत्यर्थः ॥ २३ ॥  
+कथं क्रियमाणमेव कर्म प्रविलीयते, - इति  
+विवेकसमाधिसिद्धिनान्तरीयिकां ब्रह्माद्वैतसिद्धिं  
+कर्मप्रविलयकारणभूतां प्रतिपादयितुमाह
 </details>
 </details>
 
@@ -278,6 +331,40 @@ his actions, being done as a sacrifice, leave no trace behind.
 4.23 गतसङ्गस्य one who is devoid of attachment; मुक्तस्य of the liberated; ज्ञानावस्थितचेतसः whose mind is established in knowledge;
 यज्ञाय for sacrifice; आचरतः acting; कर्म action; समग्रम् whole;
 प्रविलीयते is dissolved.Commentary One who is free from attachment; who is liberated from the bonds of Karma; whose mind is centred and rooted in wisdom; who performs actions for the sake of sacrifice; in order to please the Lord -- all his actions with their results melt away. His actions are reduced to nothing. They are; in fact; no actions at all.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who is devoid of attachment, free, whose mind is established in knowledge, and who does work as a sacrifice (for the Lord)—his entire action melts away.
+</details>
+
+<details><summary>Telang</summary>
+
+The acts of one who is devoid of attachment, who is free, whose mind is fixed on knowledge, and who performs action for (the purpose of) the sacrifice are all destroyed. [^telang_4_p3_n1] [^telang_4_p3_n2] [^telang_4_p3_n3] [^telang_4_p3_n4] [^telang_4_p3_n5] [^telang_4_p3_n6] [^telang_4_p3_n7] [^telang_4_p3_n8] [^telang_4_p3_n9] [^telang_4_p3_n10] [^telang_4_p3_n11] [^telang_4_p3_n12]
+
+[^telang_4_p3_n1]: Nature is what goes to the formation of the material form in which he is born; the 'power' includes knowledge, omnipotence, &c. It is delusive because he is still really 'unborn.'
+
+[^telang_4_p3_n2]: Cf. Sutta Nipâta, p. 73.
+
+[^telang_4_p3_n3]: Cf. infra, p. 61.
+
+[^telang_4_p3_n4]: I. e. I give to each worshipper what is proper for him.
+
+[^telang_4_p3_n5]: The original words used here occur before in a different sense (see p. 55). Here the meaning is that to whomsoever directly addressed, all worship is worship of me (see p. 84). In the whole passage, Krishna says that the Deity is not chargeable with partiality on account of the variety of human qualities and states.
+
+[^telang_4_p3_n6]: Such as acquisition of sons, cattle, &c.
+
+[^telang_4_p3_n7]: Devoted though performing all actions.
+
+[^telang_4_p3_n8]: 'Appropriating nothing,' at Sutta Nipâta, p. 101, seems to be the same idea. 'Self' just before this means senses.
+
+[^telang_4_p3_n9]: Preferably, perhaps, 'with the body only.' But Sankara rejects this.
+
+[^telang_4_p3_n10]: Cf. infra, p. 101; and Sutta Nipâta, p. 12.
+
+[^telang_4_p3_n11]: The commentators vary in their interpretations of this word (mukta), but the common point appears to be 'free from attachment to worldly concerns,' Cf. Sutta Nipâta, p. 8.
+
+[^telang_4_p3_n12]: Sacrifice here apparently means every act for the attainment of the supreme; cf. supra, p. 53. In Âsvalâyana Grihya-sûtra III, 1, 5, a text is cited meaning 'salutation verily is a sacrifice.'
 </details>
 </details>
 

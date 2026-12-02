@@ -43,6 +43,11 @@ title = "37 अयतिः श्रद्धयोपेतो"
 
 6.37 - 6.39 Arjuna said What way does he go, who has embarked on Yoga endowed with faith, but who by inadeacy of exertion in practice, does not gain success in Yoga and has his mind wandering from Yoga; Does he not perish like a small piece of cloud torn from a large mass of cloud - perish without reaching another large mass of cloud; Now does he not fall away from both (sides); He has no support and is confused on the path leading to the Brahman. He is without any support in the sense that Karma or rituals which constitutes the means of heaven etc., does not give support for a person who is devoid of attachment to fruits; for Karma is the means for generating its own fruits. He is also confused in the path leading to the Brahman on which he has just begun to traverse; He has lost his way. Does he then get lost by falling down from both sides, these being attainment of heaven on the one hand and liberation on the other. Does he not thus perish; You should remove this doubt altogether from my mind; for there is no other remover of this doubt than You, who always perceive directly all matters simultaneously.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Which way goeth he, Kṛishṇa! who, ardent, yet for want of application, hath his mind moved away from yoga, and (hence) doth not reach yoga-perfection?'
+</details>
 </details>
 
 </div>
@@ -177,6 +182,7 @@ whose memory has been lost;
 शास्त्रोक्तमोक्षसाधनानुष्ठायित्वाच्छास्त्रगर्हितकर्मशून्यत्वाच्च।
 </details>
 
+
 <details><summary>रामरायः - ३७</summary>
 
 अयतिरिति। योगाभ्यासकरणेनेति। असंन्यासिनो योगमार्गानधिकारादिति भावः। योगमार्गाद् ध्यानमार्गात्। मरणकाल इति। तदानीं कफवातदोषवशादिति भावः। चलितं विक्षिप्तं चित्तं यस्य सः। न हि म्रियमाणस्य चित्तसमाधानं सुकरमिति भावः। नाशमिति। कर्मतत्फलसंन्यासादैहिकामुष्मिकभोगभ्रंशः, योगस्य चासमाप्तत्वान्मोक्षाद् भ्रंश इत्युभयभ्रंशरूपो नाश इति भावः। गृहस्थस्य कर्मफलभ्रंशरूपनाशासम्भवात् , मोक्षभ्रंशमात्रेण नाशस्य दुर्वचत्वान्नायं गृहस्थविषयः प्रश्नः, किन्तु संन्यासिविषय एवेति प्रागेव व्यवस्थापितमाचार्यैः। 
@@ -184,6 +190,24 @@ whose memory has been lost;
 अयतिः श्रद्धयोपेतः योगाच्चलितमानसः संन्यासीति शेषः, प्रकरणात्। योगसंसिद्धिमप्राप्य हे कृष्ण! कां गतिं गच्छति। यतत इति यतिः, न यतिरयतिः अयतमानः। यावदर्थमाह— अप्रयत्नवानिति। यद्वा गतिरितिवद् यतिरिति भावप्रत्ययान्तः। न विद्यते यतिः प्रयत्नो यस्य सोऽयतिः अप्रयत्नः। प्रयत्नोऽस्यास्तीति प्रयत्नवान् स न भवतीत्यप्रयत्नवानिति भाष्ये विग्रहः। आफलोदयं प्रयत्नरहित इत्यर्थः। सुतरामप्रयत्नत्वे योगाच्चलितमानस इति वक्तुमयुक्तत्वात्। श्रद्धाऽत्र योगमार्गविषयिण्येव प्रकरणादित्याह— योगमार्ग इति। विषयसप्तमी। आस्तिक्यबुद्धिः अस्ति दिष्टम् (इति) मतिर्यस्य स आस्तिकः, तद्भाव आस्तिक्यं तद्बुद्धिः। योगप्राप्यमोक्षादौ अस्तित्वबुद्धिरित्यर्थः। गम्यते प्राप्यत इति गतिः। भ्रष्टेनानेन किं प्राप्यत इत्यर्थः॥३७॥
 
 [[३५०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who strives not, but who is possessed of faith, whose mind wanders away from Yoga,—having failed to attain perfection in Yoga, what end, O Krishna, does he meet ?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अयतिरिति । योगानुष्ठानेनैव सम्यग्ज्ञानं तेनैव मोक्ष इति निश्चयपूर्वकयास्तिक्यबुद्धयोपेतः संपन्नोऽप्ययतिः यतते योगसिद्धयै यत्नं करोतीति यतिः समाध्यनुष्ठानयत्नवान् स न भवतीत्ययतिः ऽश्रेयांसि बहुविघ्नानि भवन्ति महतामपिऽ इति न्यायेन प्रतिबन्धककर्मवशात्संप्राप्तविचित्रविघ्नविशेषैः समाधिप्रमत्तस्तत एव योगाच्चलितमानसः ब्रह्मैवाहमिति ब्रह्मप्येवात्मना धीनैश्चल्यं योगस्तस्माद्योगादन्तकालेऽन्यथा वा चलितं बाह्यवासनया दुष्कर्मणा च विपरीताभावাপন্নं मानसं यस्य स चलितमानसो विनष्टस्मृतिरेवंलक्षणो योगी यतिर्योगसंसिद्धिं विदेहमुक्त्या पुरुषं योजयतीति योगः सम्यग्ज्ञानं तस्य संसिद्धिर्निरन्तरसमाध्यनुष्ठित्याऽप्रतिबद्धता ऽसर्वमिदमहं च ब्रह्मैवऽ इत्यप्रतिबद्धं सम्यग्दर्शनं योगसंसिद्धिस्तां समाधिफलमप्राप्य स्वयं मृत्वा कां गतिं गच्छति । अत्र कामित्यविज्ञातपदार्थज्ञानार्थकः किंशब्दो नत्वाक्षेपायर्थकः । गम्यत इति गतिस्तेन प्राप्तव्योऽर्थः क इत्यर्थः । स्वर्गसंपादककर्मानुष्ठानाभावात्स्वर्गप्राप्त्यभावः, विष्ण्वादिदेवतोपास्यभावात्तल्लोकप्राप्त्यभावः, समाधिसंभावितसम्यग्दर्शनाभावान्मुक्तिप्राप्त्यभावः, पापाचरणाभावादुर्योगिदुर्गतिप्राप्त्यभावश्च । ततोऽप्राप्तयोगसंसिद्धेर्यतेः का वा गतिर्भविष्यति तां वदेत्यभिप्रायः । नन्वत्र कां गतिं कृष्ण गच्छतीत्यर्जुनस्य प्रश्नोऽनुपपन्न एव भवति । योगसंसिद्धेरप्राप्तत्वेऽपि यतेरेतस्य प्राक्तनपुण्यकर्मसंभवात्तदनुरूपस्वर्गादिलोकप्राप्त्युपपत्तेरितिचेन्न । तेषां चित्तशुद्धावेवोपक्षीणत्वात् । ऽजन्मान्तरसहस्रेषु यज्ञदानतपोऽध्वरैः ।
+
+नराणां क्षीणपापानां कृष्णभक्तिः प्रजायते ॥ स्ववर्णाश्रमधर्मेण तपसा हरितोषणात् । साधनं प्रभवेत्पुंसां वैराग्यादिचतुष्टयम् ॥ नित्यनैमित्तिकैरेव नियमेनेश्वरार्पितैः । बहुजन्मकृतैर्विप्रः सत्त्वशुद्धिं समश्नुतेऽ ॥ ऽस्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवःऽ इतिच । प्राक्तनानामीश्वरार्पितानां पुण्यकर्मणां चित्तशुद्ध्येकप्रयोजनवत्त्वस्मरणात् । ननु तर्हि ऽसंन्यासाद्ब्रह्मणः स्थानम्ऽ इत्यादिस्मृतिप्रसिद्धसंन्यासक्रियामात्रलभ्या ब्रह्मलोकगतिर्विद्यत एवेतिचेन्न । तत्संन्यासस्यान्यथासिद्धत्वात् । ऽएतमेव प्रवाजिनो लोकमिच्छन्तः प्रव्रजन्तिऽ ऽसंन्यस्य श्रवणं कुर्यात्ऽ इत्यादिश्रुतिस्मृतिविहितसंन्यासस्य श्रुत्यङ्गत्वेन श्रवणाद्यर्थसिद्धावेवोपक्षीणशक्तिकत्वाद्व्रह्मलोकप्रापकत्वानुपपत्तेः । यथा ऽज्योतिष्टोमेन स्वर्गकामो यजेतऽ इति विहितज्योतिष्टोमयागस्य स्वर्गप्रापणे एवोपकृतसंकल्पत्वात्स्वर्गप्रापण एव सामर्थ्यं नतु ब्रह्मादिलोकप्रापणे । तथा श्रवणाद्यर्थसिद्धावेवोपकृतस्य विविदिषासंन्यासस्य श्रवणाद्यर्थप्रापण एव सामर्थ्यं नतु फलान्तरप्रापणे । ऽस यथाकामो भवति तत्क्रतुर्भवति यत्क्रतुर्भवति तत्कर्म कुरुते यत्कर्म कुरुते तदभिसंपद्यतेऽ इति श्रुतिनियमात्ततः श्रवणाद्यङ्गत्वेन कृतस्य विविदिषासंन्यासस्य, श्रवणादावेवोपक्षीणत्वायत्तेस्तदतिरिक्तपुण्यकर्मानुपलम्भाच्च युक्त एवाऽर्जुनस्य प्रश्न इति सिद्धम् । ननु तर्हि ऽसंन्यासाद्ब्रह्मणः स्थानम्ऽ इत्यादिस्मृतिवाक्यानामपार्थक्यं स्यादितिचेदुच्यते ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अयतिरिति । हे कृष्ण ! ध्यानयोगश्रद्धयोपेतो योगी प्रारब्धक्षयलक्षणमरणकाले स्वाधीनताऽभावादयतिः योगाभ्यासाप्रयत्नवान्, अत एव योगाच्चलितमानसो भ्रष्टस्मृतिः सन्योगी योगफलसिद्धिं कैवल्यमप्राप्य कां गतिं गच्छति ।  
+प्रश्नाभिप्रायं प्रकटयति—
 </details>
 </details>
 
@@ -201,6 +225,11 @@ whose memory has been lost;
 
 ॥6.37 6.39॥ अचतुर्थाश्रमीति प्रतीतिनिरासायाह **अयतिरि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said : He who does not exert himself, (but) has faith, and who, the mind having been disturbed from Yoga, fails of the Yoga-accomplishment,—what way does he go, O Krishna.
+</details>
 </details>
 
 </div>
@@ -210,14 +239,37 @@ whose memory has been lost;
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥6.37 6.39॥ अयतः इत्यादि नह्युपपद्यते इत्यन्तम्। प्राप्ताद्योगात् यदि ( N यस्य instead यदि) चलितेऽपि चित्ते श्रद्धा न हीयते। विनष्टश्रद्धौ हि सिद्धयोगोऽपि सर्वं निष्फलं कुरुते। उक्तं हि यदा प्राप्यापि विज्ञानं दूषितं चित्तविभ्रमात्।  
-  
-तदैव ( तदैवम्) ध्वंसते शीघ्र तूलराशिवानलात्॥ योगस्य सम्यक् सिद्धौ अजातायां किं लोकान्निष्क्रान्तः सम्यक् च ब्रह्मणि न निलीन +++(K न लीन इति)+++ इति नश्येत् अथवा ब्रह्मणि अप्रतिष्ठितत्वात् विनश्यति परलोकबाधाय इति प्रश्नः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.37 See Comment under 6.39
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अयतः श्रद्धयोपेतो योगाच्चलितमानसः ।  
+लिप्समानः सतां मार्गं प्रमूढो ब्रह्मणः पथि ॥ ३८ ॥
+
+अनेकचित्तो विभ्रान्तो मोहस्यैव वशं गतः ।  
+अप्राप्य योगसंसिद्धिं कां गतिं कृष्ण गच्छति ॥ ३९ ॥
+
+आप्तोपदिष्टादुपायात् निःसंशयतया फलस्य सम्भावना  
+श्रद्धा इति किलोक्ता, तयोपेतः श्रद्धावान् अत एव सतां  
+सत्पुरुषाणामुत्तमफलार्थिनां पुंसां मार्ग पन्थानं  
+प्रेप्सुरपि यदि योगात् उक्तलक्षणात् समाधेः चलितमानसः  
+विच्युतचित्तवृत्तिः, अत एव अयतः यत्नशून्यः; ततश्च ब्रह्मणः परस्य  
+उपेयस्य तत्त्वस्य पथि प्राप्युपायरूपे मार्गे प्रमूढः प्रकर्षेण  
+मूढः सम्यग्ज्ञानरहितः । अतश्चोपायानिश्चयात् अनेकचित्तः  
+विकल्पाकुलत्वात् प्रतिक्षणं चञ्चलत्वाद् बहुविधमनोवृत्तिरत एव  
+विभ्रान्तः न क्वचिल्लब्धस्थितिः, यतो मोहस्यैव अज्ञनस्य वशं गतः  
+विधेयतां प्राप्तः स्यात् । तदेव दोषसामग्र्या योगसंसिद्धिं  
+समाधिलाभमप्राप्तः सन् कां गतिं गच्छति तस्यैवंविधस्य  
+श्रद्धामात्रैकालम्बनस्य परिशिष्टोपायरहितस्य देहादूर्ध्वं  
+कीदृशे योन्यन्तरे गमनमित्यर्थः ॥ ३८-३९ ॥
+
+तदेव पृच्छति -
 </details>
 </details>
 
@@ -296,6 +348,17 @@ O Krsna !
 
 6.37 अयतिः uncontrolled; श्रद्धया by faith; उपेतः possessed; योगात् from Yoga; चलितमानसः one whose mind wanders away; अप्राप्य not having attained; योगसंसिद्धिम् perfection in Yoga; काम् which; गतिम् end; कृष्ण
 O Krishna; गच्छति meets.Commentary He has faith in the efficacy of Yoga but he is not able to control the senses and the mind. He has no concentration of mind. His mind wanders away when the last breath departs from his body and he loses the memory also. Having failed to achieve perfection in Yoga; i.e.; Selfrealisation or the knowledge of the Self; what path will he tread; and what end will such a man,meet
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna asked: He who, though endowed with faith, strives not, and whose mind wanders from Yoga—failing to attain the fruition of Yoga, what goal, O Krishna, does a person attain..
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+What is the end of him, O Krishna! who does not attain the consummation of his devotion, being not assiduous, and having a mind shaken off from devotion, (though) full of faith?
 </details>
 </details>
 

@@ -39,6 +39,13 @@ title_full = "013 जरत्कारुका अपने पितरों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva)
+
+"Saunaka said, 'For what reason did that tiger among kings, the royal Janamejaya, determine to take the lives of the snakes by means of a sacrifice? O Sauti, tell us in full the true story.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं राजशार्दूलः स राजा जनमेजयः।  
@@ -89,6 +96,11 @@ _शौनकजीने पूछा—_ सूतजी! राजाओं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell us also why Astika, that best of regenerate ones, that foremost of ascetics, rescued the snakes from the blazing fire. Whose son was that monarch who celebrated the snake-sacrifice? And whose son also was that best of regenerate ones?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महदाख्यानमास्तीकं यथैतत् प्रोच्यते द्विज ॥ ४ ॥  
@@ -120,6 +132,13 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'O best of speakers, this story of Astika is long. I will duly relate it in full, O listen!'
+
+"Saunaka said, 'I am desirous of hearing at length the charming story of that Rishi, that illustrious Brahmana named Astika.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -155,6 +174,11 @@ _शौनकजीने कहा—_ सूतनन्दन! पुरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'This history (first) recited by Krishna-Dwaipayana, is called a Purana by the Brahmanas. It was formerly narrated by my wise father, Lomaharshana, the disciple of Vyasa, before the dwellers of the Naimisha forest, at their request.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +223,11 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I was present at the recital, and, O Saunaka, since thou askest me, I shall narrate the history of Astika exactly as I heard it. O listen, as I recite in full that sin-destroying story.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमास्तीकमाख्यानं तुभ्यं शौनक पृच्छते।  
@@ -218,6 +247,11 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The father of Astika was powerful like Prajapati. He was a Brahma-charin, always engaged in austere devotions. He ate sparingly, was a great ascetic, and had his lust under complete control.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +274,15 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he was known by the name of Jaratkaru. That foremost one among the Yayavaras, virtuous and of rigid vows, highly blessed and endued with great ascetic power, once undertook a journey over the world. He visited diverse places, bathed in diverse sacred waters, and rested where night overtook him. Endued with great energy, he practised religious austerities, hard to be practised by men of unrestrained souls. The sage lived upon air only, and renounced sleep for ever. Thus going about like a blazing fire, one day he happened to see his ancestors, hanging heads down in a great hole, their feet pointing upwards. On seeing them, Jaratkaru addressed them, saying:
+
+'Who are you thus hanging heads down in this hole by a rope of virana fibres that is again secretly eaten into on all sides by a rat living here?'
+
+"The ancestors said, 'We are Rishis of rigid vows, called Yayavaras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +371,11 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We are sinking low into the earth for want of offspring.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानब्रवीत् स दृष्ट्वैव जरत्कारुः पितामहान्।  
@@ -406,6 +454,13 @@ _पितर बोले—_ ब्रह्मन्! हमलोग कठ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We have a son named Jaratkaru. Woe to us! That wretch hath entered upon a life of austerities only! The fool doth not think of raising offspring by marriage! It is for that reason, viz., the fear of extinction of our race, that we are suspended in this hole. Possessed of means, we fare like unfortunates that have none! O excellent one, who art thou that thus sorrowest as a friend on our account? We desire to learn, O Brahmana, who thou art that standest by us, and why, O best of men, thou sorrowest for us that are so unfortunate.'
+
+"Jaratkaru said, 'Ye are even my sires and grandsires I am that Jaratkaru! O, tell me, how I may serve you.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माकं संततिस्त्वेको जरत्कारुरिति स्मृतः।  
@@ -435,6 +490,11 @@ _पितर बोले—_ ब्रह्मन्! हमलोग कठ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The fathers then answered, 'Try thy best, O child, to beget a son to extend our line. Thou wilt then, O excellent one, have done a meritorious art for both thyself and us. Not by the fruits of virtue, not by ascetic penances well hoarded up, acquireth the merit which one doth by becoming a father. Therefore, O child, by our command, set thy heart upon marriage and offspring. Even this is our highest good.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -480,6 +540,11 @@ _पितर बोले—_ ब्रह्मन्! हमलोग कठ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Jaratkaru replied, 'I shall not marry for my sake, nor shall I earn wealth for enjoyment, but I shall do so for your welfare only.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम पूर्वे भवन्तो वै पितरः सपितामहाः।  
@@ -524,6 +589,11 @@ _पितर बोले—_ तात! तुम हमारे कुलक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+According to this understanding, I shall, agreeably to the Sastric ordinance, take a wife for attaining the end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +710,11 @@ _जरत्कारुने कहा—_ पितामहगण! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall not act otherwise. If a bride may be had of the same name with me, whose friends would, besides, willingly give her to me as a gift in charity, I shall wed her duly. But who will give his daughter to a poor man like me for wife. I shall, however, accept any daughter given to me as alms. I shall endeavour, ye sires, even thus to wed a girl! Having given my word, I will not act otherwise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दरिद्राय हि मे भार्यां को दास्यति विशेषतः।  
@@ -679,6 +754,13 @@ _जरत्कारुने कहा—_ पितामहगण! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon her I will raise offspring for your redemption, so that, ye fathers, ye may attain to eternal regions (of bliss) and may rejoice as ye like.'"
+
+So ends the thirteenth section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

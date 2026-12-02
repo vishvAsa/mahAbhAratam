@@ -40,6 +40,11 @@ title = "12 यदादित्यगतन् तेजो"
 
 15.12 That brilliance of the sun and other luminaries which illumines the whole universe - that brilliance belongs to Me. Know that this capacity of illumining is granted to them by Me who have been worshipped severally by them. Sri Krsna states that the power in the earth to support all those that reside on it belongs to Him alone:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Know that light in the sun which lights up all the Kosmos, that in the moon, and that in fire, as Mine.'
+</details>
 </details>
 
 </div>
@@ -176,6 +181,7 @@ transparent, so is it here. Further,
 अन्यथा तन्मामकं विद्धीत्येतावद्बूयात्तेजोग्रहणमन्तरेणैवेति भावः।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 यदिति। आकाशस्य घटाकाशादय इव यस्य पदस्य जीवाः अंशा इत्यन्वयः। के ते जीवाः? अत आह— उपाधिभेदमनु- विधीयमाना इति। अन्तःकरणाद्युपाधिभेदमनुसृत्य भिन्ना इव प्रतीयमाना इत्यर्थः। मायया भिन्ना इव क्रियमाणा इति वा। सर्वस्यात्मा सर्वात्मा, तत्त्वं सर्वात्मत्वम्। सर्वव्यवहारास्पदत्वं सूर्यचन्द्रादिसर्वजगदधिष्ठानत्वमित्यर्थः। भासनधारणपचनादिसर्वव्यवहाराधिष्ठान- त्वमिति वा। तत् पदमेव सर्वस्यात्मेति, तस्मिन्नेव पदे सर्वं जगत् सर्वो व्यवहारश्च कल्पित इति विवक्षुरित्यर्थः। आदित्यगतं यत् तेजोऽखिलं जगद् भासयते, चन्द्रमसि वर्तमानं यत् तेजोऽखिलं जगद् भासयते, अग्नौ वर्तमानं यत् तेजोऽखिलं जगद् भासयते, तत् तेजो मामकं विद्धि। यद्वा आदित्यगतं यत् तेजोऽखिलं जगद् भासयते, चन्द्रमसि यत् तेजो वर्तते, अग्नौ च यत् तेजो वर्तते, तत् तेजो मामकं विद्धि। सूर्यचन्द्राग्निषु यस्तेजोरूपः प्रधानांशः स मदीय एवेत्यर्थः। मन्मायामयत्वात् तस्येति भावः। ममैव मायाशक्तिविशेषः सूर्यादिषु तेजोरूपेण स्थित्वा सर्वं जगदवभासयतीति परमार्थः। 
@@ -202,6 +208,22 @@ transparent, so is it here. Further,
 
 रामानुजस्तु मामकं तेजो मया तेभ्यो दत्तमित्याह। तन्मन्दम् ; ममेदं मामकमिति व्युत्पत्तिस्वारस्यभङ्गात्। न ह्यन्यस्मै दत्तां गां कोऽपि मामिकेयं गौरिति ब्रूते। स्वत्वनिवृत्तिपूर्वकपरकीयत्वानुकूलव्यापारो हि दानम्। ततश्च दत्ते वस्तुनि कथमीश्वरस्य स्वत्वम्? येन ममेदं तेज इति ब्रूयात्। न च भूतपूर्वगत्या मामकमित्युक्तमिति वाच्यम् ; पूर्वं मामकमिति साक्षादेव तत्कथनस्य न्याय्यत्वात्। ‘तत्पूर्वं विद्धि मामक’मिति हि श्लोकः कर्तुं शक् यते। किञ्च सूर्यादिभ्यस्तेजोदानात् प्राक् किमयमीश्वरस्तेजस्वी, उत न? आद्ये, ‘अशब्दमस्पर्शमरूपमव्यय’मिति श्रुतिविरोधः। द्वितीये, स्वस्यैव तेजोऽभावे कथमन्यस्मै प्रदानं तस्य सम्भवति? किञ्च भगवतः सकाशात् तेजसः प्राप्तेः प्राक् किं सूर्यादयस्तेजोमया उत जलमयाः, अथवा पृथिवीमयाः, यद्वा वायुमयाः, उत स्विदाकाशमयाः? नाद्यः, तेजसः प्राप्तेः प्राक् तेजोमयत्वायोगात्। न द्वितीयतृतीयौ, प्रमाणाभावात्। न चतुर्थपञ्चमौ, नीरूपत्वप्रसङ्गात्। यद्यपि चन्द्रस्य जलमयत्वं वक्तुं शक् येत। सूर्याग्न्योस्तु न तद् वक्तुं शक् यमिति बोध्यम्। अपि च यदि सूर्यादीनां प्रकाशः स्वाभाविकधर्मो न स्यात् तर्हि कदाचिदप्रकाशः स्यादेव तेषाम्। संयोगस्य वियोगान्तत्वेन संयुक्तधर्मस्य विनाशसम्भवात्। न हि प्रकाशात्मकानां सूर्यादीनां स्वरूपनाशं विना प्रकाशनाशः सम्भवति। मेघाद्यावरणात्तु अस्माकमेव सूर्यादिप्रकाशादर्शनम् , न तु तेषां प्रकाशनाशः। तस्मात् प्रकाशात्मका एव सूर्यादयो भगवता सृष्टाः मायया। न तु सूर्यादीन् सृष्ट्वा पश्चात् तेभ्योऽदिशत् तेजः। यथा रसगन्धाद्यात्मक- जलपृथिव्यादयः इति स्थितम्॥१२॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That light which residing in the sun illumines the whole world, that which is in the moon and in the fire, that light do thou know to be Mine.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यदिति चतुर्भिः । आदित्यगतं आदित्यस्य बहिरन्तश्च सर्वतो व्याप्य वर्तमानं यत्तेजोऽखिलं जगत् भासयते । तथा यच्चन्द्रमसि तेजः जगद्भासयते, तथा यदग्नौ तेजः जगद्भासयते तत्तेजो मामकं विद्धि । ‘यदग्ने रोहितं रूपम्’ इतिन्यायेनादित्यादीनां तेजोव्यतिरेकेण पृथक्स्वरूपाभावात्तेजोमात्रत्वमेवेति सिद्धम् । सूर्यचन्द्राग्न्यात्मकं तेजो माकमित्यत्र राहोः शिर इतिवत् मच्छब्दतेजःश ब्दार्थयोरेकत्वमेव । तेन सूर्यचन्द्रादयस्त्वहमेव मम विभूतित्वात्तत्र मद्बुद्धिः कर्तव्येति बोधितं भवति ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदिदि । आदित्यगतं यत्तेजो दीप्तिरखिलं जगद्भासयते, चन्द्रमस्यग्नौ च यद्यत्स्वभास्यभासकं तेजो वर्तते, तदेतदखिलं तेजो मामकमिति विद्धि । यद्वा, आदित्यचन्द्राग्न्यादिगतं प्रत्यक्तेजो मामकं वैष्णवं विजानीहीत्यर्थः । चेतनाचेतनेषु चैतन्यज्योतिषः समत्वात् यदादित्यगतमित्यादि विशेषणं कथमुपपद्यत इत्यपेक्षायामादित्यादीनामत्यन्तसत्त्वोपाधित्त्वेन तद्गतचैतन्यस्फूर्तेः सर्वजनप्रत्यक्षत्वाद्यदादित्यगतमिति तद्विशिष्यते न तु तत्रैवाधिकमिति । यथा दर्पणकुड्यादौ पार्थिवत्वेन समे ऽपि दर्पणस्य स्वच्छत्वेन तत्र सौरं तेजः स्फुटमवगम्यते, न तथा कुड्यादौ, तेन न च सौरतेजसः सर्वसमप्रकाशकत्वव्याहतिस्तद्वदित्यर्थः ।  
+इतश्च प्रकृतपदस्य सार्वात्म्यं स्फोरयति—
+</details>
 </details>
 
 </div>
@@ -221,6 +243,11 @@ transparent, so is it here. Further,
 इत्यत आह -- **पूर्वोक्तमेवे**ति। अधश्च मूलान्यनुसन्ततानि \[15।2\] इति
 यत्सर्वान्तर्यामिस्वरूपं विज्ञानमुक्तं; यच्चोर्ध्वशब्देन सर्वोत्तमत्वं
 तदध्यायशेषेण प्रपञ्चयतीत्यर्थः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+What Tejas (lustre) in the sun illuminates the whole world, and what in the moon and what in fire, that Tejas know thou to be Mine.
 </details>
 </details>
 
@@ -324,6 +351,16 @@ that which is in the moon and in the fire know that light to be Mine.
 यत् which; च and; अग्नौ in the fire; तत् that; तेजः light; विद्धि know;
 मामकम् Mine.Commentary The immanence of the Lord as the allilluminating light of consciousness is described in this verse.I am the cause and the source of the light by which the sun illumines the world; as also the reflected light of the sun in the moon and that of fire.Tejah Light The light of consciousness.If that is so; an objector says The light of consciousness exists alike in all moving and unmoving objects. Then why has the Lord mentioned this special alification of light as residing in the sun; moon and fire Please explain. We say The higher manifestation of the light of consciousness in the sun; etc.; is due to a large concentration of Sattva in them. Sattva is very brilliant and luminous in them. That is the reason why there is this special alification.Here is an illustration. The face of a man is not at all reflected on a wall;
 piece of wood or a block of stone; but the same face is reflected beautifully in a very clean mirror. The degree of clearness of the reflection in the mirror is acording to the degree of transparency of the mirror. The more the transparency of the mirror; the better the reflection of the face the less the transparency; the worse the reflection. Even so Gods light shines in the sun and also in the pure heart of a devotee.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The light in the sun which illumines the world and that in the moon and the fire—know that light to be Mine.
+</details>
+
+<details><summary>Telang</summary>
+
+Know that glory (to be) mine which, dwelling in the sun, lights up the whole world, or in the moon or fire.
 </details>
 </details>
 

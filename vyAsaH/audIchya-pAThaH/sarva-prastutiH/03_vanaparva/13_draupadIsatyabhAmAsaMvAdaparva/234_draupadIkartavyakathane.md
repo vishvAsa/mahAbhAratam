@@ -31,6 +31,11 @@ title_full = "234 पतिदेवको अनुकूल करनेका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Draupadi said, 'I shall now indicate to thee, for attracting the heart of thy husbands a way that is free from deceit. By adopting it duly, dear friend, thou will be able to draw away thy lord from other females.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं तु ते मार्गमपेतमोहं  
@@ -48,6 +53,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 
 इममिति । आच्छेत्स्यसि । बलात् हरिष्यसि । कामिनीभ्यः सपत्नीभ्यः ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यस्मिन् यथा इत्यत्र यस्मिन् भर्तरि यथा अपेक्षितं तथा वर्तमाना । भर्तारमाच्छेत्स्यसि कामिनीभ्य इत्यत्र कामिनीभ्यः इतरकामिनीभ्यः भर्तारमाच्छेत्स्यसि भर्तृमनसो विनिवृत्तिं करिष्यसि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -60,6 +70,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In all the worlds, including that of the celestials, there is no god equal, O Satyabhama, unto the husband.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतादृशं दैवतमस्ति सत्ये  
@@ -71,6 +86,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सत्ये! स्त्रियोंके लिये देवताओंसहित सम्पूर्ण लोकोंमें पतिके समान दूसरा कोई देवता नहीं है। पतिके प्रसादसे नारीकी सम्पूर्ण कामनाएँ पूर्ण हो सकती हैं, और यदि पति ही कुपित हो जाय तो वह नारीकी सभी आशाओंको नष्ट कर सकता है॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यथा पतिस्तस्य इत्यत्र तस्य प्रसादे ।
 </details>
 </details>
 
@@ -111,6 +131,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he is gratified with thee, thou mayst have (from thy husband) every object of desire; when he is angry, all these may be lost. It is from her husband that the wife obtaineth offspring and various articles of enjoyment. It is from thy husband that thou mayst have handsome beds and seats, and robes and garlands, and perfumes, and great fame and heaven itself hereafter. One cannot obtain happiness here by means that are easy. Indeed, the woman that is chaste, obtains weal with woe. Always adore Krishna, therefore, with friendship and love physical sufferings. And do thou also act in a way, by offering handsome seats and excellent garlands and various perfumes and prompt service, that he may be devoted to thee, thinking, 'I am truly loved by her!' Hearing the voice of thy lord at the gate, rise thou up from thy seat and stay in readiness within the room. And as soon as thou seest him enter thy chamber, worship him by promptly offering him a seat and water to wash his feet.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +194,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And even when he commands a maidservant to do anything, get thou up and do it thyself. Let Krishna understand this temper of thy mind and know that thou adorest him with all thy heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रेषितायामथ चैव दास्या-  
@@ -192,6 +222,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Satyabhama, whatever thy lord speaketh before thee, do not blab of it even if it may not deserve concealment,--for if any of thy co-wives were to speak of it unto Vasudeva, he might be irritated with thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +252,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Feed thou by every means in thy power those that are dear and devoted to thy lord and always seek his good. Thou shouldst, however, always keep thyself aloof from those that are hostile to and against thy lord and seek to do him injury, as also from those that are addicted to deceit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियांश्च रक्तांश्च हितांश्च भर्तु-  
@@ -241,6 +281,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Foregoing all excitement and carelessness in the presence of men, conceal thy inclinations by observing silence, and thou shouldst not stay or converse in private even with thy sons, Pradyumna and Samva. Thou shouldst form attachments with only such females as are high-born and sinless and devoted to their lords, and thou shouldst always shun women that are wrathful, addicted to drinks, gluttonous, thievish, wicked and fickle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मदं प्रमादं पुरुषेषु हित्वा  
@@ -258,6 +303,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 
 रहिते विजने ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रहिते कदाचित् इत्यत्र रहिते एकान्ते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -269,6 +319,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behaviour such as this is reputable and productive of prosperity; and while it is capable of neutralising hostility, it also leadeth to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +342,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 
 चण्डाः क्रूराः । शौण्डाः पराभिभवसमर्थाः । महाशनाः बहुभुजः । दुष्टाः द्वेषाद्याक्रान्ताः । स्त्रियो वर्ज्या इति शेषः ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चण्डाश्च शौण्डा इत्यत्र ऽशुण्डापानं मदस्थानम्ऽ इत्यभिधानात् शौण्डाः मद्यपायिन्यः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -298,6 +358,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, worship thou thy husband, decking thyself in costly garlands and ornaments and smearing thyself with unguents and excellent perfumes."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +396,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 भगदैवतं भाग्यकरम् ॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एतद्यशस्यम् इत्यत्र एतत् पातिव्रत्यसन्तुष्टभर्तृप्रसादाख्यं भगवेतनं यशस्यमित्यादियोजना ।
 </details>
 </details>
 

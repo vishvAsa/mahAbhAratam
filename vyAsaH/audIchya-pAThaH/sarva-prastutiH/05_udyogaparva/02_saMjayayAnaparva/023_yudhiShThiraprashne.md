@@ -29,6 +29,11 @@ title_full = "023 संजयका युधिष्ठिरसे मिल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Having beard these words of king Dhritarashtra Sanjaya went to Upaplavya to see the Pandavas of immeasurable strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञस्तु वचनं श्रुत्वा धृतराष्ट्रस्य संजयः।  
@@ -61,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having approached king Yudhishthira, the son of Kunti, he made obeisance to him first and then spoke.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु राजानमासाद्य कुन्तीपुत्रं युधिष्ठिरम्।  
@@ -82,6 +92,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Gavalgana, by name Sanjaya and by caste a Suta, cheerfully spoke unto Ajatasatru, 'How lucky, O king, that I see you hale, attended by friends and little inferior to the great Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +127,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The aged and wise king Dhritarashtra, the son of Ambika, hath enquired about your welfare. I hope Bhimasena is well, and that Dhananjaya, that foremost of the Pandavas, and these two sons of Madri, are well.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनामयं पृच्छति त्वाऽऽम्बिकेयो  
@@ -135,6 +155,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I hope princess Krishna also, the daughter of Drupada, is well,--she who never swerves from the path of truth, that lady of great energy, that wife of heroes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +201,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope she is well with her sons,--she in whom are centred all your dearest joys and whose welfare you constantly pray for.'
+
+"Yudhishthira said, 'O Sanjaya, the son of Gavalgana, hath thy journey here been safe? We are pleased with thy sight. I ask thee in return how thou art. I am, O learned man, in excellent health with my younger brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावल्गणे संजय स्वागतं ते  
@@ -200,6 +232,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Suta, after a long while do I now receive news of the aged king of the Kurus, that descendant of Bharata. Having seen thee, O Sanjaya, I feel as if I have seen the king himself, so pleased I am! Is our aged grandsire Bhishma, the descendant of Kuru, endued with great energy and the highest wisdom and always devoted to the practices of his own order, O sire, in health?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिरादिदं कुशलं भारतस्य  
@@ -223,6 +260,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I hope he still retains all his former habits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +295,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope the high-souled king Dhritarashtra, the so-n of Vichitravirya, is in health with his sons. I hope the great king Vahlika, the son of Pratipa, endued with great learning, is also in health.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् राजा धृतराष्ट्रः सपुत्रो  
@@ -277,6 +324,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope, O sire, that Somadatta is in health, and Bhurisravas, and Satyasandha, and Sala, and Drona with his son, and the Brahmana Kripa are also well. I hope all those mighty bowmen are free from disease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सोमदत्तः कुशली तात कच्चिद्  
@@ -300,6 +352,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Sanjaya, all those greatest and best of bowmen, endued with the highest intelligence and versed in letters, and occupying the very top of those who wield weapons, have attached themselves to the Kurus. I hope those bowmen receive their honours due.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +393,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope they are free from disease. How happy are they in whose kingdom dwells the mighty and handsome bowman, the well-behaved son of Drona!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्मानं तात लभन्त एते  
@@ -365,6 +427,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope Yuyutsu, the highly intelligent son of Dhritarashtra by his Vaisya wife is in health. I hope, O sire, the adviser Karna, whose counsels are followed by the dull-headed Suyodhana, is in health.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्यापुत्रः कुशली तात कच्चि-  
@@ -388,6 +455,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I hope, the aged ladies, the mothers of the Bharata race, and the kitchen-maidens, the bond-maids, the daughters-in-law, the boys, the sister's sons, and 'the sisters, and the daughters' sons of Dhritarashtra's house are all free from trouble. O sire, I hope the king still allows their former subsistence to the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +489,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I hope, O Sanjaya, Dhritarashtra's son hath not seized those gifts to the Brahmanas that I made. I hope Dhritarashtra with his sons meets in a spirit of forbearance any over-bearing conduct on the part of the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +553,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope he never neglects to make provision for them, that being the sole highway to heaven. For this is the excellent and clear light that hath been provided by the Creator in this world of living beings. If like dull-headed persons, the sons of Kuru do not treat the Brahmanas in a forbearing spirit, wholesale destruction will overtake them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतज्ज्योतिश्चोत्तमं जीवलोके  
@@ -504,6 +586,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I hope king Dhritarashtra and his son try to provide for the functionaries of state. I hope there are no enemies for theirs, who, disguised as friends, are conspiring for their ruin. O sire, I hope none of these Kurus talk of our having committed any crimes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +621,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope Drona and his son and the heroic Kripa do not talk of our having been guilty in any way.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्न पापं कथयन्ति तात  
@@ -557,6 +649,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I hope all the Kurus look up to king Dhritarashtra and his sons as the protectors of their tribe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +719,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope when they see a horde of robbers, they remember the deeds of Arjuna, the leader in all fields of battle. I hope they remember the arrows shot from the Gandiva, which course through the air in a straight path, impelled onwards by the stretched bow-string in contact with the fingers of his hand, and making a noise loud as that of the thunder. I have not seen the warrior that excels or even rivals Arjuna who can shoot by a single effort of his hand sixty-one whetted and keen-edged shafts furnished with excellent feathers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापश्यं कंचिदहं पृथिव्यां  
@@ -657,6 +759,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do they remember Bhima also, who, endued with great activity causeth hostile hosts arrayed in battle to tremble in dread, like an elephant with rent temples agitating a forest of reeds?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदापाणिर्भीमसेनस्तरस्वी  
@@ -685,6 +792,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do they remember the mighty Sahadeva, the son of Madri, who in Dantakura conquered the Kalingas, shooting arrows by both the left and right hand?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +827,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do they remember Nakula, who, O Sanjaya, was sent, under your eye, to conquer the Sivis and the Trigartas, and who brought the western region under my power?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा जेतुं नकुलः प्रेषितोऽयं  
@@ -738,6 +855,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do they remember the disgrace that was theirs when under evil counsels they came to the woods of Dwaitavana on pretence of taking away their cattle?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -768,6 +890,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those wicked ones having been over-powered by their enemies were afterwards liberated by Bhimasena and Arjuna, myself protecting the rear of Arjuna (in the fight that ensued) and Bhima protecting the rear of the sons of Madri, and the wielder of the Gandiva coming out unharmed from the press of battle having made a great slaughter of the hostile host,--do they remember that?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं पश्चादर्जुनमभ्यरक्षं  
@@ -796,6 +923,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is not by a single good deed, O Sanjaya, that happiness can here be attained, when by all our endeavours we are unable to win over the son of Dhritarashtra!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

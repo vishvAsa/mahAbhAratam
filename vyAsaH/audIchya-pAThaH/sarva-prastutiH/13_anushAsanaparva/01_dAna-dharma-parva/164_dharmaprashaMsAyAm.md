@@ -29,6 +29,11 @@ title_full = "164 भीष्मका शुभाशुभ कर्मों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'If one does acts oneself that are good or causes others to accomplish them, one should then expect to attain to the merits of righteousness. Similarly, if one does acts oneself that are evil, and causes others to accomplish them, one should never expect to attain to the merits of righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्यते यच्च क्रियते सच्चासच्च कृताकृतम्।  
@@ -54,6 +59,11 @@ _भीष्मजीने कहा—_ बेटा! मनुष्य ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At all times, it is Time that, entering the understandings of all creatures, sets them to acts of righteousness or unrighteousness, and then confer felicity or misery upon them. When a person, beholding the fruits of Righteousness, understands Righteousness to be superior, it is then that he inclines towards Righteousness and puts faith in it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काल एव सर्वकाले निग्रहानुग्रहौ ददत्।  
@@ -78,6 +88,11 @@ _भीष्मजीने कहा—_ बेटा! मनुष्य ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One, however, whose understanding is not firm, fails to put faith in it, As regards faith in Righteousness, it is this (and nothing else). To put faith in Righteousness is the indication of the wisdom of all persons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +125,11 @@ _भीष्मजीने कहा—_ बेटा! मनुष्य ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One that is acquainted with both (i.e., what should be done and what should not be done), with a view to opportuneness, should, with care and devotion, achieve what is right. Those Righteous men who have in this life been blessed with affluence, acting of their own motion, take particular care of their souls so that they may not, in their next lives, have to take birth as persons with the attribute of Passion predominating in them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावन्मात्रमेतद्धि भूतानां प्राज्ञलक्षणम् ।  
@@ -135,6 +155,13 @@ _भीष्मजीने कहा—_ बेटा! मनुष्य ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Time (which is the supreme disposer of all things) can never make Righteousness the cause of misery.
+
+One should, therefore, know that the soul which is righteous is certainly pure (i.e., freed from the element of evil and misery).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा ह्युपस्थितैश्वर्याः प्रजायन्ते न राजसाः।  
@@ -159,6 +186,11 @@ _भीष्मजीने कहा—_ बेटा! मनुष्य ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards Unrighteousness, it may be said that, even when of large proportions, it is incapable of even touching Righteousness which is always protected by Time and which shines like a blazing fire. These are the two results achieved by Righteousness, viz., the stainlessness of the soul and unsusceptibility of being touched by Unrighteousness. Verily, Righteousness is fraught with victory. Its effulgence is so great that it illumines the three worlds. A man of wisdom cannot catch hold of a sinful person and forcibly cause him to become righteous. When seriously urged to act righteously, the sinful only act with hypocrisy, impelled by fear. They that are righteous among the Sudras never betake themselves to such hypocrisy under the plea that persons of the Sudra order are not permitted to live according to any of the four prescribed modes. I shall tell thee particularly what the duties truly are of the four orders. So far as their bodies are concerned, the individuals belonging to all the four orders have the five primal elements for the constituent ingredients. Indeed, in this respect, they are all of the same substance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +237,13 @@ _भीष्मजीने कहा—_ बेटा! मनुष्य ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For all that, distinctions exist between them in respect of both practices relating to life or the world and the duties of righteousness.
+
+Notwithstanding these distinctions, sufficient liberty of action is left to them in consequence of which all individuals may attain to an equality of condition.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्यावेतौ हि धर्मेण धर्मो हि विजयावहः।  
@@ -229,6 +268,11 @@ _भीष्मजीने कहा—_ बेटा! मनुष्य ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The regions of felicity which represent the consequences or rewards of Righteousness are not eternal, for they are destined to come to an end. Righteousness, however, is eternal. When the cause is eternal, why is the effect not so? The answer to this is as follows. Only that Righteousness is eternal which is not promoted by the desire of fruit or reward. (That Righteous, however, which is prompted by the desire of reward, not eternal. Hence, the reward though undesired that attaches to the first kind of Righteousness, viz., attainment of identity with Brahman, is eternal. The reward, however, that attaches to that Righteousness prompted by desire of fruit. Heaven is not eternal). All men are equal in respect of their physical organism. All of them, again, are possessed of souls that are equal in respect of their nature. When dissolution comes, all else dissolve away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +326,11 @@ _भीष्मजीने कहा—_ बेटा! मनुष्य ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What remains is the inceptive will to achieve Righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषेण च वक्ष्यामि चातुर्वर्ण्यस्य लिङ्गतः।  
@@ -334,6 +383,11 @@ _भीष्मजीने कहा—_ बेटा! मनुष्य ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That, indeed, reappears (in next life) of itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां तुल्यदेहानां सर्वेषां सदृशात्मनाम्।  
@@ -358,6 +412,13 @@ _भीष्मजीने कहा—_ बेटा! मनुष्य ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When such is the result (that is, when the enjoyments and endurance of this life are due to the acts of a past life), the inequality of lot discernible among human beings cannot be regarded in any way anomalous.
+
+So also, it is seen that those creatures that belong to the intermediate orders of existence are equally subject, in the matter of their acts, to the influence of example.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

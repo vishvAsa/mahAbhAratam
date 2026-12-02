@@ -45,6 +45,11 @@ title = "16 आब्रह्मभुवनाल्लोकाः"
 (prosperity and power) can be obtained. But they are destructible and those who attain them are subject to return. Therefore destruction,
 i.e., return is unavoidable for the aspirants for Aisvarya, as the regions where it is attained perish. On the contrary there is no rirth to those who attain Me, the Omniscient, who has true resolves, whose sport is creation, sustentation and dissolution of the entire universe, who is supremely compassionate and who is always of the same form. For these reasons there is no destruction in the case of those who attain Me. He now elucidates the time-period settled by the Supreme Person's will in regard to the evolution and dissolution of the worlds upto the cosmic sphere of Brahma and of those who are within them.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'All regions, Arjuna! from Brahmā's home downward, are of the nature, from which there is return. Whereas attaining Me, Kaunteya! precludes re-birth evermore.
+</details>
 </details>
 
 </div>
@@ -138,6 +143,7 @@ time. How;
 पुनरावृत्तिः प्रतीयते।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 आ ब्रह्मेति। त्वत्तोऽन्यत् किं वा पदं प्राप्ताः पुनरावर्तन्त इति प्रश्ने उच्यते—आ ब्रह्मेति। आ इति छेदः। अभिविध्यर्थ- कोऽयमाङ्। आ ब्रह्मभुवनाद् ब्रह्मभुवनमभिव्याप्य। फलितमाह— सह ब्रह्मभुवनेनेति। सर्वेषां लोकानामुपरि वर्तमानः ब्रह्माण्डाद् बहिस्स्थः हिरण्यगर्भस्वामिकः द्विपरार्धावसानः सगुणमुक्तिक्षेत्रमर्चिरादिमार्गावधिः सत्यलोको ब्रह्मभुवनम्। ‘स एतान् ब्रह्म गमयती’ति, ‘तान् वैद्युतान् पुरुषोऽमानव\[मानस\] एत्य ब्रह्मलोकान् गमयति, ते तेषु लोकेषु पराः परावतो वसन्ति’ इति च श्रुतेः। बहुवचनं तु तदवान्तरकैलासवैकुण्ठलोकसंग्रहार्थम्। 
@@ -198,6 +204,27 @@ time. How;
 
 [[४३७]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+(All) worlds including the world of Brahmâ are subject to returning again, O Arjuna; but, on reaching Me, O son of Kuntî, there is no rebirth.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+आब्रह्मति । अत्र ब्रह्मशब्देन चतुर्मुख उच्यते । सहस्रयुगपर्यन्तमिति कालनिर्णयश्रवणात् । आब्रह्मभुवनात् भवन्ति भूतान्यत्रेति, सन्तीति वा भुवनं ब्रह्मणो भुवनं ब्रह्मभुवनं सत्यलोकः आब्रह्मभुवनात् ब्रह्मलोकमारभ्य सर्वे लोकाः पुनरावर्तिनः पुण्यवशात् प्राप्तान् पुनरावर्तयन्ति पुनर्भवमेव पुण्यक्षयान्ते प्रापयन्तीति पुनरावर्तिनः सत्यलोकादिलोकास्तत्तल्लोकगतानां पुनरावृत्तिरस्त्येव यावत्संपातमिति । ऽनाकस्य पृष्ठे ते सुकृतेऽनुभूत्वेमं लोकं हीनतरं वा विशन्तिऽ इति श्रवणात् । न विद्यते अकं दुःखं यत्रेति सत्यलोकस्यैव नाकत्वं युक्तं तदन्यत्र विद्यमानानां दैत्येभ्यः क्वचित् प्रलयाग्नेश्च दुःखसंभवादुक्तश्रुतिबलात् सत्यादिलोकगतानामपि पुनरावृत्तिः प्रामाणिकी । ननूक्तश्रुतिबलाद्ब्रह्मभावं गतानां ब्रह्मविदामपि युक्ता पुनरावृत्तिरित्याशङ्कायां । न । ऽतदधिगम उत्तरपूर्वाघयोरश्लेषविनाशौऽ इति, ऽयथेषीकातूलमग्नौ प्रोतं प्रदूयेतैवं हास्य सर्वे पाप्मानः प्रहूयन्तेऽ इति, ऽतस्यैव स्यात्पदवित्तं विदित्वा न लिप्यते कर्मणा पापकेनऽ इति, ऽसर्वे पाप्मानं तरतिऽ इत्यादिश्रुतिभिर्ब्रह्मविदः सर्वपापप्रदाहो लेपाभावश्च प्रतिपाद्यते यतस्ततः ऽकर्मणा जायते जन्तुः कर्मणैव प्रलीयतेऽ इति, ऽप्राप्यान्तं कर्मणस्तस्य यत्किंचेह करोत्ययम् । तस्माल्लोकात्पुनरेत्यस्मै लोकाय कर्मणेऽ इत्यादिश्रुतिस्मृत्युक्तप्रकारेण निर्दग्धकर्मणामेव शेषकर्मानुभूत्यै पुनरावृत्तिर्न तु ज्ञानाग्निनिर्दग्धाशेषकर्मणां ब्रह्मविदाम् । तेषामावृत्त्यै कर्मशेषाभावान्न पुनरावृत्तिः प्रामाणिकी । ‘नच पुनरावर्तते’ इत्यनेकधा तन्निषेधाच्च न तेषां पुनरावर्तनमस्तीति तुशब्देनैव व्यावर्तयन्नाह—मामिति । हे कौन्तेय शुद्धकुलोत्पन्नार्जुन, मां सत्यज्ञानादिलक्षणं सदानन्दैकरसं परमात्मानमुपेत्य पूर्णात्मना तिष्ठतो ब्रह्मवित्तमस्य तु पुनर्जन्म पुनरावृत्तिर्न विद्यते । नास्तीत्यर्थः । यद्वा मामुपेत्य तु विद्वान् पुनर्जन्म पुनरावृत्तिं न विद्यते न प्राप्नोति । ‘विद सत्तायाम्’ इति धातोः प्राप्यर्थता वा, विन्देतेर्वा दिवाद्यन्तःपातित्वं द्रष्टव्यम् ।  
+एवं स्वं प्राप्तवतः पुनरावृत्यभावं प्रतिपाद्येदानीं सत्यादिलोकेषु नित्यत्वनित्यसुखत्वानार्तत्वबुद्ध्या पुण्यकर्माणि कृत्वा गत्वा पुनरागच्छन्तो निर्गच्छन्तः पुनःपुनर्जायमाना म्रियमाणाः सन्तः प्राणिनः सर्वे सर्वदा दुःखमेवानुभवन्ति प्ररोचनोक्तिभिर्मुह्यमाना अन्धपरम्परावत् गच्छन्तमनुगच्छन्ति च, न कोऽप्यत्र वृत्तं विचारयति न तपति न विरज्यते अहो कष्टमज्ञत्वमिति तेषां सदसद्विवेकवैराग्यासत्त्यागसद्रुपादानप्रवृत्तिसिद्धये सत्यादिलोकानां कालपरिच्छिन्नानां ब्रह्मणो दिवारात्रिभ्यामाविर्भावं तिरोभावं च तद्दिवारात्रिभ्यां प्राणिनामपि सर्वेषामुत्पत्तिं प्रलयं च प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+आ ब्रह्मेति । हे अर्जुन ! भवन्त्यस्मिन् भूतानीति भुवनम् , ब्रह्मणः चतुराननस्य भुवनं ब्रह्मलोकः तस्मादा ब्रह्मभुवनात् ब्रह्मलोकेन सह सर्वे लोकाः पुनरावर्तिनः ब्रह्मलोकस्यापि कालपरिच्छिन्नत्वेन नश्वरत्वात् तल्लोकप्राप्तिहेतुपुण्यकर्मानुष्ठानमहिम्ना ब्रह्मलोकं प्रविष्टानामति पुनरावृत्तिदर्शनात् ज्ञानकर्मसमुच्चयानुष्ठानेन केवलयोगाभ्यासेन संन्यस्य ज्ञानाभावे ऽपि,  
+‘ स्वशाखोपनिषद्गीता विष्णोर्नामसहस्रकम् । श्रीरुद्रं प्रणवं चैव नित्यमावर्तयेद्यतिः ॥ ’  
+इति स्मृत्यनुरोधेन स्वाश्रमोक्तकर्मानुष्ठानेन च ये ब्रह्मलोकं प्रविष्टाः ते तत्र चतुराननसंसदि वेदान्तश्रवणादिजनितसम्यग्ज्ञानसंपन्ना भूत्वा ‘ न च पुनरावर्तते ’ इति श्रुत्यनुरोधेन ब्रह्मणा सह मुक्तिं लभन्ते । दीर्घकालेन मुक्ता भवन्तीत्यर्थः । त्वां प्रपन्नानामपि न सद्योमुक्तिः स्यादिति तत्राह— नेति । हे कौन्तेय ! सम्यग्ज्ञानोत्कृष्टफलं ब्रह्मैवाहमहमेव ब्रह्मेति प्रत्यगभिन्नब्रह्मरूपं मामुपेत्य वर्तमानानां तु ‘ ज्ञानसमकालमेव मुक्तः कैवल्यं याति ’ इति श्रुत्या सद्योमुक्तिं विना पुनर्जन्म धूमादिमार्गप्रविष्टानामिव पुनरावृत्तिरर्चिरादिमार्गंतो ब्रह्मलोकं प्रविष्टानामिव क्रममुक्तिर्वा न विद्यते । ज्ञानसमकालमेवाविद्याद्वयतत्कार्यजातान्मुक्तत्वात् ‘ एतद्यो वेद निहितं गुहायां सो ऽविद्याग्रन्थिं विकिरतीह सोम्य । ’  
+‘ क्षीरं क्षीरे यथा क्षिप्तं तैलं तैले जलं जले । संयुक्तमेकतां याति तथा ऽऽत्मन्यात्मविन्मुनिः ॥ घटे नष्टे यथा व्योम व्योमैव भवति स्वयम् । तथैवोपाधिविलये ब्रह्मैव ब्रह्मवित्स्वयम् ॥ दर्शनादर्शने हित्वा स्वयं केवलरूपतः । य आस्ते कपिशार्दूल ब्रह्म न ब्रह्मवित्स्वयम्ऽ ॥ इत्यादिश्रुतिभ्यः ।  
+ऽतपस्विनो दानशीला वीतरागास्तितिक्षवः । त्रिलोक्या उपरि स्थानं लभन्ते शोकवर्जिताः ॥ ऽ  
+इति स्मृत्यनुरोधेन भूरादिलोकत्रयं प्रविष्टानां पुनरावृत्तिसंभवे ऽपि महर्लोकादिलोकचतुष्टयगतानामपुनरावृत्तिश्रौव्यात् ब्रह्मलोकसहिता लोकाः कथं पुनरावर्तिन इत्यपेक्षायां दिनपक्षमासत्वयनसंवत्सरादिकलसंख्यापरिच्छिन्नत्वादात्मलोकमृते सर्वे लोकाः पुनरावर्तिन एवेत्याह -
+</details>
 </details>
 
 </div>
@@ -226,6 +253,13 @@ time. How;
 मामुपेत्यावस्थितस्य पुनर्जन्म न विद्यत इति। अन्यथा मामुपेत्य
 पुनर्जन्मेत्युक्तत्वात् उत्तरार्धवैयर्थ्यं च।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The worlds beginning with the world of Brahma return again and again, O Arjuna; but having reached Me, he has no birth again.
+
+The worlds from the world of Brahma are for returning, O Arjuna; but there is no birth, O Kunti's son, (for him) who has come to Me.
+</details>
 </details>
 
 </div>
@@ -241,6 +275,30 @@ time. How;
 <details><summary>शङ्करनारायणः</summary>
 
 8.16 A Brhma etc. \[This verse\] has been interpreted by all as 'There is rirth even for those who have reached the world of Brhma (the personal god).' If this interpretation is accepted, then it would amount to the proposition that going to the worlds that are higher than that \[of Brahma\], is emancipation \[from rirth\]. However according to us, with our inner sight blurred by the powerful darkness of doubt, this interpretation does not seem to touch the heart \[of the text\]. Hence, the following is the wick of the lamp brought from the Agama literature : Till Brahman : Till the status of the Supreme Brahman is attained. Till then all are subject to return (to rirth) from each and every world, whether it lies adjacently, or above or below \[the world of Brahman\]; men run round like a wheel wandering without stop from one place to another. But who knows in this manner viz., 'from all the world there is return' ; For, it is heard \[in the Puranas\] that \[the personal gods like\] Brahma etc., themselves exist indeed for a very long period. How is it that they too are subject to return again ; If they are subject to return, will they not be of the nature of having birth and death ; Expecting this objection, \[the Lord\] says :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवं च यथोक्तेन नयेन मत्समाश्रयणमेकमुपायं  
+वर्जयित्वा न अन्यत् किंचिदपुनरावृत्तिकारणं संभवतीत्याह -
+
+आ ब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन ।  
+मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ॥ १६ ॥
+
+परमप्रकृष्टतपोयज्ञदानादिपुण्यकर्मप्राप्यो ब्रह्मणः  
+प्रजापतेर्लोको ब्रह्मलोकः, तमवधिं कृत्वा यानि कानिचित्  
+पुण्यकर्मप्राप्याणि लोकान्तराणि संभवन्ति, तेषु ये लोकाः  
+तत्तत्क्रियानुष्ठातृत्वात् लब्धोपपत्तयो जनाः, ते  
+यथोक्तज्ञानशून्यत्वात् तासां क्रियाणामनुष्ठितानामन्तवत्त्वे  
+सति पुनरावर्तिनः भूयः संसारवर्त्मनि प्रादुर्भाविनः । मां  
+पुनर्यथोक्तज्ञाननिर्मलभक्तिमात्रैकोपायगम्यं  
+परब्रह्मस्वरूपं परमेश्वरम् उपेत्य  
+तादात्म्यप्रतिपत्तिपर्यन्तमाश्रित्य पुनर्जन्म संसारभूमावुत्पत्तिः  
+न विद्यते एव । मामुपेत्य भूयो न जायन्ते इति  
+उपायजननक्रिययोरेककर्तृत्वमत्र अवगन्तव्यम् ॥ १६ ॥
+
+अथ कथं ब्रह्मलोकवासिनोऽपि पुनरावर्तन्ते, न  
+पुनर्मत्प्रपन्ना इत्यत्र क्रमेण कारणमाह -
 </details>
 </details>
 
@@ -318,6 +376,16 @@ time. How;
 पुनरावर्तिनः subject to return; अर्जुन O Arjuna; माम् Me; उपेत्य having attained; तु but; कौन्तेय O Kaunteya; पुनर्जन्म rirth; न not; विद्यते
 is.Commentary Those devotees who practise Daharopasana (a kind of meditation on the mystic space in the heart) and other devotees who reach Brahmaloka through the path of the gods (Devayana) and attain gradual liberation (KramaMukti) will not return again to this world. But those who reach Brahmaloka through the practice of the Panchagni Vidya
 (a ritual) will enjoy life in Brahmaloka and come back to this world.All the worlds are subjected to return because they are limited or conditioned by time.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All the worlds, O Arjuna, including the world of Brahmā are subject to recurrence, but after attaining Me there is no rebirth, O son of Kunti.
+</details>
+
+<details><summary>Telang</summary>
+
+All worlds, O Arguna! up to the world of Brahman, are (destined) to return. But, O son of Kuntî! after attaining to me, there is no birth again.
 </details>
 </details>
 

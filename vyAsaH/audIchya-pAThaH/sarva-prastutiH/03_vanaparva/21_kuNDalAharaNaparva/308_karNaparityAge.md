@@ -46,6 +46,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 तत इति । दशोत्तरे एकादशे शुक्ले पक्षे प्रतिपदि चन्द्र झ्व बाल उद्भूतः माघशुक्लप्रतिपदि कर्णनिषेकजन्मेत्यर्थः ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शुक्ले दशोत्तरे पक्ष इत्यत्र दशोत्तरे दशदिनोत्तरे शुक्ले पक्षे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -306,6 +311,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 14–16)</summary>
+
+And may the Adityas and the Vasus, the Rudras and the Sadhyas, the Viswadevas and the Maruts, and the cardinal points with the great Indra and the regents presiding over them, and, indeed, all the celestials, protect thee in every place! Even in foreign lands I shall be able to recognise thee by this mail of thine!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्या वसवो रुद्राः साध्या विश्वे च देवताः।  
@@ -338,6 +348,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 ‘बेटा! तेरे पिता भगवान् भुवनभास्कर धन्य हैं, जो अपनी दिव्य दृष्टिसे नदीकी धारामें स्थित हुए तुझको देखेंगे॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चक्षुषा वाहिनीगतम् इत्यत्र वाहिनी प्रवाहिनी नदी । ॥ इति षण्णवत्यधिकद्विशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -347,6 +362,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 17–19)</summary>
+
+Surely, thy sire, O son, the divine Surya possessed of the wealth of splendour, is blessed, for he will with his celestial sight behold thee going down the current!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +412,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Blessed also is that lady who will, O thou that are begotten by a god, take thee for her son, and who will give thee suck when thou art thirsty!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्या द्रक्ष्यन्ति पुत्र त्वां भूमौ संसर्पमाणकम्।  
@@ -411,6 +436,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 21–22)</summary>
+
+And what a lucky dream hath been dreamt by her that will adopt thee for her son, thee that is endued with solar splendour, and furnished with celestial mail, and adorned with celestial ear-rings, thee that hast expansive eyes resembling lotuses, a complexion bright as burnished copper or lotus leaves, a fair forehead, and hair ending in beautiful curls!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +488,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 23–24)</summary>
+
+O son, she that will behold thee crawl on the ground, begrimed with dust, and sweetly uttering inarticulate words, is surely blessed!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुदती पुत्रशोकार्ता निशीथे कमलेक्षणा।  
@@ -498,6 +533,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she also, O son, that will behold thee arrive at thy youthful prime like maned lion born in Himalayan forests, is surely blessed!'"
+
+"O king, having thus bewailed long and piteously, Pritha laid the basket on the waters of the river Aswa. And the lotus-eyed damsel, afflicted with grief on account of her son and weeping bitterly, with her nurse cast the basket at dead of night, and though desirous of beholding her son often and again, returned, O monarch, to the palate, fearing lest her father should come to know of what had happened. Meanwhile, the basket floated from the river Aswa to the river Charmanwati, and from the Charmanwati it passed to the Yamuna, and so on to the Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मञ्जूषा त्वश्वनद्याः सा ययौ चर्मण्वतीं नदीम्।  
@@ -517,6 +559,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 26–27)</summary>
+
+And carried by the waves of the Ganga, the child contained in the basket came to the city of Champa ruled by a person of the Suta tribe. Indeed, the excellent coat of mail and those ear-rings made of Amrita that were born with his body, as also the ordinance of Destiny, kept the child alive."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

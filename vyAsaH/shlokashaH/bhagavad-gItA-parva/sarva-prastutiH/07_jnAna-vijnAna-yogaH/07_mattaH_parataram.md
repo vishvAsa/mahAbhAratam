@@ -42,6 +42,13 @@ title = "07 मत्तः परतरम्"
 
 7.7 I am absolutely superior to all in two ways: 1) I am the cause of both the Prakrtis and I am also their controlling master (Sesin). This controllership over inanimate nature is exercised through the animate Prakrti (the Jivas) who form the inner controller (Sesin) of their bodies which are constituted of inanimate nature. 2) I am supreme to all in another sense also - as the possessor of knowledge, power, strength etc., in an infinite degree. There is no entity other than Me with such attributes of an eal or superior nature. The aggregate of all the animate and inanimate things, whether in their causal state or in the state of effect, is strung on Me who abides as their Self, as a row of gems on a thread. They depend on Me. And it is proved that the universe of inanimate and animate beings exists as the body with Brahman (i.e. the Supreme Person) as their Self as declared by the Antaryami-brahmana and other texts: 'He whose body is the earth' (Br. U., 3.7-3), 'He whose body is the self' (Br. U. Madh., 3.7.22), and 'He is the inner self of all beings, without evil, He is the Lord in the supreme heaven, He is the one Narayana' (Su. U., 7). Thus, as everything constitutes the body of the Supreme Person forming only a mode of His who is their Self, the Supreme Person alone exists, and all things (which we speak of as diversity) are only His modes. Therefore all terms used in common parlance for different things, denote Him only. Sri Krsna shows this by coordinating some important ones among these entities with Himself.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+6½. Naught whatsoever, higher than I, exists, Dhanañjaya!footnote{See note : 2, p. 70.}
+
+'Like unto a row of gems strung on a string, all this is threaded by Me.'
+</details>
 </details>
 
 </div>
@@ -192,6 +199,7 @@ strung on You; This is being answered:
 कारणत्वे। कनककुण्डलादिवदिति तु योग्यो दृष्टान्तः।
 </details>
 
+
 <details><summary>रामरायः - ७</summary>
 
 मत्त इति। हे धनञ्जय! मत्तोऽन्यत् परतरं किञ्चिदपि नास्ति। [^१_३७३]मत्तोऽन्यत् किञ्चित् परतरं नास्तीति वा। सूत्रे मणिगणा इव मयीदं सर्वं प्रोतम्। यस्मात् तस्मादिति। यस्मादहं सर्वस्य जगतः प्रभवः, प्रलयश्च तस्मादित्यर्थः। अन्यशब्दसत्त्वादत्र परतरशब्दो नान्यपरः, पौनरुक्त्यात् , किन्तु कारणपर इत्याह`—`कारणान्तरमिति। कारणस्य कार्यापेक्षयोत्कृष्टत्वात् परशब्दवाच्यत्वम् ।अतिशयेन परं परतरम् , प्रधानकारणमित्यर्थः। मृदादिकारणे घटादिकार्यस्यानुगतत्वदर्शनादाह`—`मयि सर्वमिदं प्रोतमिति। मयि प्रत्यगभिन्ने ब्रह्मणि इदं प्रमेयं सर्वं जगत् प्रोतम्। दृष्टान्तमाह भाष्यकारः`—`दीर्घपटतन्तुवदिति। यथैकस्यां[^२_३७३] दीर्घतन्तौ पटः प्रोतः, तद्वदित्यर्थः। घटाकारपरिणतमृदि घट इव जगदाकारपरिणतमायायां जगदनुगतम्। तादृशमायाधिष्ठानत्वादात्मनोऽपि जगदनुस्यूतत्वव्यवहार इति भावः। साक्षादन्तर्यामिण्यात्मन्यपीदं जगदनुगतम्। कथमित्यत्र दृष्टान्तमाह मूलकारः`—`सूत्रे मणिगणा इवेति। यथा सूत्रे मणिगणाः प्रकर्षेण ग्रथितास्तथा आत्मनि जगदित्यर्थः। एवं दृष्टान्तद्वयसाधारण्यायैव प्रोतशब्दस्य अनुगतप्रग्रथितरूपार्थद्वयकथनं भाष्ये। एतेन अन्तःप्रविष्टेन सूत्रेण मणिगणा यथा धार्यन्ते, तथा अन्तःप्रविष्टजीवप्रकृत्या जगद् धार्यत इति दृष्टान्तः सूचितः॥७॥
@@ -201,6 +209,23 @@ strung on You; This is being answered:
 [^२_३७३]:पुंलिङ्गनिर्देशो युक्तः। 
 
 [[३७३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+There is naught else higher than I, O Dhananjaya: in Me all this is woven as clusters of gems on a string.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मत्त इति । मत्तः प्रकृत्युपाधिकात्सत्यादिलक्षणात्परमेश्वरात्परतरं कारणं सांख्यपरिकल्पितप्रधानशब्दवाच्यं नैयायिकपरिगृहीतपरमाणुलक्षणं वा अन्यद्वा किंचिद्दीपदपि नास्ति । प्रकृत्यादीनां कारणत्वे प्रमाणाभावात् । ऽयतो वाऽ इत्यादिश्रुतिरेव प्रमाणमितिचेन्न । ऽईक्षतेर्नाशब्दम्ऽ इत्याद्यधिकरणजातेन जगत्कारणस्य चेतनत्वादिधर्मत्वप्रतिपादनेन श्रुत्यर्थाविषयतया प्रकृत्यादेः कारणत्वस्य निरस्तत्वात् । ऽयः सर्वज्ञः सर्वविद्यस्य ज्ञानमयं तपःऽ इति, ऽएष सर्वेश्वर एष सर्वज्ञ एषोऽन्तर्याम्येष योनिः सर्वस्यऽ, ऽप्रभवाप्ययौ हि भूतानाम्ऽ इत्यादिश्रुतिप्रसिद्धत्वादहमेव चेतनः सर्वज्ञः सर्वजगत्कारणमित्यर्थः । किंच ऽकस्मिन्सर्वे संप्रतिष्ठिता भवन्तीत्युपक्रम्य श्रुत्या रसातलादिब्रह्मान्तान्सर्वलोकानपोह्य ऽसर्वे लोका आत्मनि ब्रह्मणि मणय इवौताः प्रोताश्चऽ इति सर्वलोकानां सर्वात्मनि ब्रह्मण्येवैतप्रोतत्वप्रतिपादनाल्लोकानां प्रकृत्याद्याधारत्वं मिथ्या कर्तुमहमेव सर्वाधार इत्याह—मयीति । सूत्रे मणिगणा इव मय्येव स्वकारणे सर्वाधिष्ठाने ब्रह्मणीदं चराचरात्मकं व्याकृतादिस्थूलान्तं जगत्सर्वं प्रोतमनुगतं भवति । तन्तुषु पटवत् सूत्रे मणिगणवत् मत्सत्तामेवानुवृत्त्य तिष्ठति न पृथग्विद्यत इत्यर्थः । ननु दृष्टान्ते तावदस्य मण्याधारसूत्रस्य तत्र प्रोतसौवर्णादिमणीनां च यथा भेदस्तथा त्वयि प्रोतस्य जगतस्तदाधारस्य च तवापि भेदो युक्त एवेतिचेन्न । सूक्ष्मबुद्ध्या युक्त्या च विचार्यमाणे भेदादर्शनात्स्थूलबुद्धीनां सूत्रस्य मणीनां च भेदे प्रतीयमानेऽपि सूक्ष्मबुद्धीनां युक्त्या विचार्यमाणे सूत्रमणिगणयोराधाराधेययोर्द्वयोरपि भौतिकत्वेनैकत्वमेवावगम्यते नतु भेदः । तत्र रूपव्यक्तिविशेषकृतो भेदो विद्यत एवेति चेन्न । तस्य मूढव्यवहृत्यै कल्पितत्वेनाप्रामाणिकत्वाद्रूपत्वावच्छिन्नरूपस्य सर्वत्रैकत्वसिद्धे तद्विशेषस्यौपाधिकत्वेनास्वाभाविकत्वान्मिथ्यात्वोपपत्तेः चित्रपटेऽपि सर्वत्रानुगतरूपस्यैकत्वदर्शनात् भौतिकत्वसामान्यस्य सर्वानुगतत्वात्तद्विशिष्टस्य वस्तुन एकत्वोपपत्त्या सर्वमिदं भौतिकमिति सर्वत्र भौतिकैकप्रत्यये जाते तत्र व्यक्तिविशेषकल्पितप्रत्ययानुदयात् अयं समुद्र इत्यत्र तरङ्गफेनबुद्बुदादिप्रत्ययादर्शनात् प्रधाने गृहीतेऽप्रधानग्रहणस्यान्याय्यत्वाच्चक्तिविशेषकृतभेदासिद्धेः । यथैकस्या एव भूमेः स्वास्थ्यगृह्यादिकल्पनया भेदव्यवहारस्तथा भौतिकत्वेनैकत्वेपि सूत्रादौ सूत्रमिति मणिरिति भेदो व्यवहारायैव कल्पितो न वास्तवः । तथात्वे भौतिकत्वाभावप्रसङ्गात् भेदस्य निरूपयितुमशक्यत्वाच्च तदेकत्वमेवाभ्युपगन्तव्यं यथा दृष्टान्ते तथैव दार्ष्टान्तिकेऽपि ब्रह्मजगतोरप्येकत्वमेवाङ्गीकर्तव्यम् । अन्यथा ऽब्रह्मैवेदं सर्वम्ऽ इत्याद्यद्वैतप्रतिपादकश्रुतिविरोधप्रसङ्गादित्यर्थः ।  
+तस्मादेव ऽयदग्ने रोहितं रूपं तेजसस्तद्रूपं यच्छुक्लं तदपां यत्कृष्णं तदन्नस्यापागादग्नेरग्नित्वं वाचारम्भणं विकारो नामधेयं त्रीणि रूपाणीत्येव सत्यम्ऽ ऽयदादित्यस्य रोहितं रूपम्ऽ इत्यादिश्रुत्युक्तप्रकारेण रसप्रभाप्रणवादिरूपेणाब्वादेः कारणात्मना तिष्ठतः स्वस्मात्पृथगवर्कादीनां सत्ताभावं प्रतिपादयति स्वाभिन्नत्वसिद्धये—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मत्त इति । हे धनंजय ! मत्तः सर्वज्ञेश्वरात् परतरमन्यत् कार्यकारणान्तरं न किंचिदस्ति । यस्मादेवं दीर्घसूत्रे मणिगणा इव सूत्रादिस्वरूपे मयि मिथः कार्यकारणात्मकं जगत्सर्वं प्रोतं ग्रथितमनुस्यूतम् । तस्मादहमेव कार्यकारणरूपेणावस्थित इत्यर्थः ।  
+जगदाविर्भावतिरोभावहेतुता तवास्तु, न तत्स्थितिहेतुता स्यात्; रसादिष्वबादीनां प्रोतत्वेन विद्यमानत्वात् कथं त्वय्येव सर्वं प्रोतमित्युक्तं तत्राह—रसो ऽहमिति पञ्चभिः ।
 </details>
 </details>
 
@@ -225,6 +250,11 @@ strung on You; This is being answered:
 प्रतीतेरित्यतो योजयति **मत्त** इति। अन्यथा तरपोऽन्यशब्दस्य च
 वैयर्थ्यादिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Than Me there is nothing else higher, O Dhananjayà; and on Me all this stands even as series of beads do on a string (thread).
+</details>
 </details>
 
 </div>
@@ -240,6 +270,22 @@ strung on You; This is being answered:
 <details><summary>शङ्करनारायणः</summary>
 
 7.6-7 Etadyonini etc. Mattah etc. Keep them nearby : You should place them in your neihbourhood following the method of experience augmented by practice. Or \[it may mean that\] You should bear in mind that I, the Vasudeva, am both the origin and destruction of all beings. What is indicated by 'I' is this : Even though \[it is viewed that\] the Absolute (Isvara) is distinct from the Prakrti, Soul and Supreme Soul, It remains by all means immanent in all; hence there is no room for the theory of dualism of the Sankhya and the Yoga schools. Just as the pearls on the string. Just as the string does exist unobserved in the interior \[in a necklace\] though its form remains undetected, in the same fashion I remain in all.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मत्तः परतरं नान्यत्किञ्चिदस्ति धनञ्जय ।  
+मयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव ॥ ७ ॥
+
+जडा प्रकृतिरपरा इत्युक्ता, तदपेक्षया जीवभूता परा इति ।  
+एतयोस्तु कारणभूतोऽहं परतरः इति मत्तः अन्यत् किञ्चित् वस्त्वन्तरं  
+न संभवति यत् मत्कारणत्वेन परतमं स्यात्, अहमेव
+
+प्. १६२) कारणं निरुत्तरमित्यर्थः । यत इदं सर्वं भावजातं मयि  
+सर्वाश्रयभूते प्रोतं अनुस्यूतम् । कथम् । एकस्मिन् तन्तौ यथा  
+परस्परपृथग्भूता अपि मणिगणाः व्यवस्थितिमनुभवन्ति, तथा  
+मन्मायोद्भावितान्योन्यभेदाश्चराचरा भावा मय्येव  
+एकस्मिन्नाश्रये तिष्ठन्तीत्यर्थः ॥ ७ ॥
 </details>
 </details>
 
@@ -322,6 +368,16 @@ All this is strung on Me like pearls on a string.
 अस्ति is; धनञ्जय O Dhananjaya; मयि in Me; सर्वम् all; इदम् this; प्रोतम्
 is strung; सूत्रे on a string; मणिगणाः clusters of gems; इव
 like.Commentary There is no other cause of the universe but Me. I alone am the the cause of the universe. This illustration of gems and thread illustrates only the idea that all beings and the whole world are threaded on the Lord. The thread is not the cause of the gems. As Brahman is all in all there is nothing whatever higher than It.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Higher than Myself there is nothing else, O Dhananjaya (Arjuna). In Me all this is strung like gems in a string.
+</details>
+
+<details><summary>Telang</summary>
+
+There is nothing else, O Dhanañgaya! higher than myself; all this is woven upon me, like numbers of pearls upon a thread.
 </details>
 </details>
 

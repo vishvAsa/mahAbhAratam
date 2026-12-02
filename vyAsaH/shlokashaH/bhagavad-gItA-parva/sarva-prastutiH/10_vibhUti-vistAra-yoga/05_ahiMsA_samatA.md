@@ -46,6 +46,11 @@ is freedom from the delusion of perceiving as silver the mother-of-pearl etc., w
 'Infamy' is notoriety of possessing bad alities. The workings of the mind which are in accordance with fame and infamy must be understood here, because it is the subject-matter of the context. Austerity and beneficence are to be understood in the same way. All these mental faculties - these functioning of the mind - resulting either in activity or inactivity, are from Me alone, i.e., are dependent on My volition.
 Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of all beings, have their activity dependent on My Will.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Harmlessness and Equanimity; Amiability, Austerity and Beneficence, Fame and Notoriety: all these diversities proceed from Myself.'
+</details>
 </details>
 
 </div>
@@ -136,11 +141,18 @@ Self.\] from God, in accordanced with their actions. Moreover,
 लोकमहेश्वरत्वमित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 अहिंसेति। सन्तोषमेव विवृणोति— पर्याप्तेति। लभ्यन्त इति लाभास्तेषु पर्याप्तबुद्धिः अलम्बुद्धिः। तृप्तिरिति यावत्। संयमो नियमनम्। शरीरपीडनम् उपवासादिनेति भावः। शक्तिमनतिक्रम्य यथाशक्ति। संविभागो धनधान्यादेरर्थिभ्यो विभजनम्। अधर्मो निमित्तं यस्याः सा अधर्मनिमित्ता अकीर्तिः दुष्कीर्तिः। भूतानां पृथग्विधा भावा मत्त एव भवन्ति। नन्वेकस्य क्षमादिसद्गुणसर्जनाद् अन्यस्याकीर्त्यादिदुर्गुणसर्जनाच्चेश्वरस्य वैषम्यदोषप्रसक्तिरत आह— स्वकर्मानुरूपेणेति। स्वेषां भूतानां यानि कर्माणि पुण्यपापादि- लक्षणान्यदृष्टानि, तदनुरूपेण॥५॥
 
 [[४९६]]
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अहिंसेति । अहिंसा जन्तुसामान्यापीडा । समता शत्रुमित्रादिषु विषमबुद्धिविकलता । तुष्टिर्विषयालमतिः । इन्द्रियद्वयसंयमनं तपः । दानं सर्वस्वत्यागः । यशः कीर्त्तिः इष्टापूर्तादिनिमित्ता । तद्विपरीतमयशः । एते बुद्ध्यादयो भावाः स्वेनैव भवन्ति, न त्वेत्यत आह—भवन्तीति । भूतानां पृथग्विधा बुद्ध्यादयो भावाः स्वस्वकर्मानुसारेण मत्त एवेश्वरात् भवन्ति न स्वतः, कारणं विना कार्यानुत्पत्तेः ।  
+सामान्यभावास्त्वत्तो भवन्तु महर्षयः स्वेनैवेति तत्राह—
 </details>
 </details>
 
@@ -159,6 +171,11 @@ Self.\] from God, in accordanced with their actions. Moreover,
 ॥10.5॥ सुखशब्दागतार्थतया तुष्टिशब्दं सप्रमाणकं व्याचष्टे --
 **तुष्टिरि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Harmlessness, equanimity, contentment, piety (austerity), charity, fame, ill-repute; all these various attributes of beings proceed from Me alone.
+</details>
 </details>
 
 </div>
@@ -174,6 +191,12 @@ Self.\] from God, in accordanced with their actions. Moreover,
 <details><summary>शङ्करनारायणः</summary>
 
 10.1-5 The subject-matter that has been indicated in the previous nine chapters - the same in being detailed here in this chapter by citing individual instances. That is why \[the Bhagavat\] says 'Yet again etc.' (10.X, 1). He thus indicates 'Hear the subject matter, which has already been related to you, but which once again being explained in order to make it clear'. Arjuna too says in the seel likewise 'Tell me once again etc.' (10.X, 18). This is the purport of \[this\] chapter. Other items are clear by mere reciting. Hence, why to repeat them ; However, whatever is doubtful that shall be decided \[then and there\]. Bhuyah etc. upto prthagvidhah. Steadiness is that which induces one.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अहिंसा समता तुष्टिस्तपो दानं यशोऽयशः ।  
+भवन्ति भावा भूतानां मत्त एव पृथग्विधाः ॥ ५ ॥
 </details>
 </details>
 

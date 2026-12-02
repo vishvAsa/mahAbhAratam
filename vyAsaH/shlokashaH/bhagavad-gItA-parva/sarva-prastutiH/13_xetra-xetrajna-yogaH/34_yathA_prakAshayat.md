@@ -40,6 +40,11 @@ title = "34 यथा प्रकाशयत्येकः"
 
 13.34 As the 'one sun' illumines 'all this world' by his radiance, so the 'knower of the body' illumines the entire Ksetra, i.e., the body, by Its own knowledge, within and without and from head to toe, by conceiving 'This my body is of this nature.' This self of the said nature is totally different from the body, because It is the knower of the body. The body is the object of Its knowledge and is therefore different from It, even as the illuminating sun is totally different from the illumined world.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+They attain to the Transcendent, who by the wisdom-eye ken the difference betwixt Kshetra and Kshetrajña, also (do they attain) deliverance from matter manifest.'
+</details>
 </details>
 
 </div>
@@ -121,6 +126,7 @@ meant for summarizing the idea of the whole of this chapter:
 सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन बाह्यः इति श्रुतेः।
 </details>
 
+
 <details><summary>रामरायः - ३४</summary>
 
 यथेति। एको रविर्यथाकृत्स्नमिमं लोकं प्रकाशयति, हे भारत! क्षेत्री तथा कृत्स्नं क्षेत्रं प्रकाशयति। यथा सूर्यः प्रतिपुरुषं दृश्यमानोऽप्येकः सन्नेव समस्तं जगदवभासयति तथा क्षेत्रज्ञ ईश्वरः प्रतिदेहं दृश्यमानोऽप्येकः सन्नेव समस्तं क्षेत्रं प्रकाशयति। तस्माद् द्रष्टृपुरुषभेदेऽपि सूर्यैकत्ववद् देहभेदेऽप्यात्मैकत्वमेव। तत्रानेकत्वबुद्धिस्तु भ्रम एव, ‘एको देवः सर्वभूतेषु गूढः’ इति मन्त्रवर्णाच्च। तथा सर्वावभासकस्यापि सूर्यस्य यथा न सर्वदोषलेपस्तथा सर्वावभासकस्य सर्वज्ञस्य क्षेत्रज्ञस्य न क्षेत्रदोषलेपश्चेति भावः। उभयथाऽपीत्युक्तमेवार्थं प्रपञ्चयति— रविवदिति। सर्वक्षेत्रेष्वात्मन एकत्वे अलेपत्वे च रविर्दृष्टान्तभूत इत्यर्थः। अलेपक इति। लेपकरहित इत्यर्थः। अमुं लेपयितुं कोऽपि न शक्नोतीत्यर्थः। लेपकाभावादेव लेपरहित इति भावः। अलेप इति बहुव्रीहेः कप्रत्यय इति वा। लेपरहित इत्यर्थः। प्रकाशयतीत्यनेन च भासकस्य भास्यगुणदोषसम्बन्धो नास्तीति सूच्यते। दीपचक्षुःसूर्यादीनां घटादिगत- नैल्यादिगुणदोषसम्बन्धादर्शनादिति भावः। अत एवासङ्गस्वप्रकाशः आत्मा। सत्त्वादिगुणादिसङ्गस्तस्मिन्नविद्ययाऽध्यस्त एव, न तात्त्विक इति सिद्धमसंसारीश्वरत्वं क्षेत्रज्ञस्य। यत् किलोपन्यस्तमादौ ‘क्षेत्रज्ञं चापि मां विद्धी’ति, तदिह समापितम्। 
@@ -128,6 +134,11 @@ meant for summarizing the idea of the whole of this chapter:
 रामानुजस्तु - एकैकं क्षेत्रमेकैकः क्षेत्रज्ञो भासयतीत्युवाच, तदसत् - कृत्स्नं क्षेत्रमिति कृत्स्नत्वविशेषणसङ्कोचायोगात्। आपादतलमस्तकं सर्वं शरीरं भासयतीत्यर्थो हि क्षेत्रं भासयतीत्यनेनैव सिध्येत्। न च प्रतिदेहं भिन्ना एवात्मानः, अन्यथा सुखादि- व्यवस्थाऽसिद्धेरिति वाच्यम् ; सुखादीनामन्तःकरणधर्मत्वेनान्तःकरणानां भेदेन च तद्व्यवस्थोपपत्तेः। न च साक्ष्येकत्वे चैत्रसाक्ष्यनु- भूतस्य मैत्रान्तःकरणेनानुसन्धानप्रसङ्ग इति वाच्यम् ; साक्षिणा यदन्तःकरणावच्छेदेन यदनुभूतं तेनैवान्तःकरणेन तत् स्मर्यत इत्यतिप्रसङ्गाभावात्॥३३॥
 
 [[७३२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+They who by the eye of wisdom perceive the distinction between Kshetra and Kshetrajña, and the dissolution of the Cause of beings,—they go to the Supreme.
 </details>
 </details>
 
@@ -145,6 +156,11 @@ meant for summarizing the idea of the whole of this chapter:
 
 ॥13.34॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those who perceive by the eye of wisdom such difference between Kshetra and Kshetragna and who understand That from which the souls obtain release from the Bhutas and Prakriti,—those attain to the Highest.
+</details>
 </details>
 
 </div>
@@ -160,6 +176,32 @@ meant for summarizing the idea of the whole of this chapter:
 <details><summary>शङ्करनारायणः</summary>
 
 13.31-34 Yada etc. upto na upalipyate. When \[a man of Yoga\] perceives the mutual difference i.e., separateness of all beings (all mutually different beings) in the very Self on account of Its all pervasive nature and realises the said difference as having sprung up from the Self alone - even then he does not get any stain. For \[in that case\] he would be the creator (or performer) of all. For, he is none but the Supreme Self; and though residing in the body, he is not stained just as the Eather is \[not stained\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवं सर्वात्मना कर्मफलसंपर्काभावेऽपि  
+अनन्यसाधारणप्रकाशकत्वधर्मयोगात् स एव एकः  
+क्षेत्रक्षेत्रज्ञव्यवहारप्रकाशक इत्युपमानान्तरेण दर्शयितुमाह  
+-
+
+यथा प्रकाशयत्येकः कृत्स्नं लोकमिमं रविः ।  
+क्षेत्रं क्षेत्री तथा कृत्स्नं प्रकाशयति भारत ॥ ३३ ॥
+
+यथा येन प्रकारेण अयं सकललोकप्रत्यक्षपरिदृश्यस्वभावो  
+भगवान् भास्कारः कृत्स्नम् अखिलं लोकं नानाभावमयं विश्वम्  
+एक एव असहायः प्रकाशयति स्वस्वरूपं लम्भयति, तेन एव प्रकारेण  
+अयं क्षेरी सर्वक्षेत्रज्ञव्यापक एकः परमात्मा
+
+प्. ३०१) क्षेत्रं प्रकाशयति इति । किमुक्तं भवति ।  
+प्रकाश्यवस्तुनानात्वात् प्रकाशस्य परमात्मधर्मस्य यदि परं  
+नानात्वोपचारः परमार्थतस्तु एक एव  
+सकलप्रकाश्यवस्तुप्रकाशकः । प्रकाशकत्वमात्रे च  
+उपमानोपमेयभावो रविक्षेत्रिणोः । यथा हि रविर्भावानां  
+प्रकाशको, न तथा च क्षेत्री । तथाहि कुतश्चित् कारणात् लब्धात्मनां  
+घटगवादीनामर्थानामभिव्यञ्जकत्वमात्रेण रविः प्रकाशको न  
+जनकत्वेन, क्षेत्री तु प्रकाश्यत्वापादनेन एव तान् जनयति, अतो  
+जनकत्वं तस्य, इति प्राक् प्रतिपादितमेव ॥ ३३ ॥
 </details>
 </details>
 
@@ -236,6 +278,16 @@ meant for summarizing the idea of the whole of this chapter:
 world; इमम् this; रविः sun; क्षेत्रम् the field; क्षेत्री the Lord of the field (Paramatma); तथा so; कृत्स्नम् the whole; प्रकाशयति illumines;
 भारत O descendant of Bharata (Arjuna).Commentary The Supreme Self is one. It illumines the whole matter from the Unmanifested down to the blade of grass or a lump of clay; from the great elements down to firmness or fortitude. (Cf. verses 5 and 6.) Just as the sun is one;
 just as the sun illumines the whole world; just as the sun is not tainted; so also the Self is One in all bodies; It illumines all the bodies and It is not contaminated.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those who thus perceive with the eye of knowledge the difference between the Kshetra and the Kshetrajna, as also (the means of) freedom from the cause of beings (Nature)—attain the Supreme.
+</details>
+
+<details><summary>Telang</summary>
+
+As the sun singly lights up all this world, so the Kshetragña, O descendant of Bharata! lights up the whole Kshetra.
 </details>
 </details>
 

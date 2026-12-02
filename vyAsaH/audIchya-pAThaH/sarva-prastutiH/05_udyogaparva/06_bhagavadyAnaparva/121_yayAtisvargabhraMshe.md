@@ -29,6 +29,11 @@ title_full = "121 ययातिका स्वर्गलोकसे पत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Removed from his place and pushed away from his seat with heart trembling in fear, and consumed by burning remorse, with his garlands dimmed in lustre and his knowledge clouded, shorn of his crown and bracelets, with head swimming and every limb relaxed divested of ornaments and robes, incapable of being recognised, sometimes not seeing the other residents of heaven, filled with despair, and his understanding a perfect blank, king Yayati fell headlong towards the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ प्रचलितः स्थानादासनाच्च परिच्युतः।  
@@ -76,6 +81,11 @@ _नारदजी कहते हैं—_ राजन्! तत्पश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And before the king fell down, he thought within himself, 'What inauspicious and sinful thought was entertained by me in consequence of which I am hurled from my place?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदृश्यमानस्तान् पश्यन्नपश्यंश्च पुनः पुनः।  
@@ -103,6 +113,11 @@ _नारदजी कहते हैं—_ राजन्! तत्पश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all the kings there, as also the Siddhas and the Apsaras, laughed at seeing Yayati losing his hold, and on the point of falling down. And soon, O king, at the command of the king of the gods, there came a person whose business it was to hurl down those whose merits were exhausted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु तत्रैव राजानः सिद्धाश्चाप्सरसस्तथा।  
@@ -123,6 +138,11 @@ _नारदजी कहते हैं—_ राजन्! तत्पश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And coming there, he said unto Yayati, 'Extremely intoxicated with pride, there is none whom thou hast not disregarded.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैत्य पुरुषः कश्चित् क्षीणपुण्यनिपातकः।  
@@ -142,6 +162,11 @@ _नारदजी कहते हैं—_ राजन्! तत्पश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence of this thy pride, heaven is no longer for thee. Thou deservest not a residence here, O son of a king. Thou art not recognised here, go and fall down.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +193,11 @@ _नारदजी कहते हैं—_ राजन्! तत्पश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even thus the celestial messenger spoke unto him, Nahusha's son then said, repeating the words three times, 'If fall I must, let me fall amongst the righteous.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +231,11 @@ _नारदजी कहते हैं—_ राजन्! तत्पश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And saying this, that foremost of persons that had won high regions by their acts, began to think of the particular region whereon he should fall.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिष्यंश्चिन्तयामास गतिं गतिमतां वरः।  
@@ -227,6 +262,11 @@ _नारदजी कहते हैं—_ राजन्! तत्पश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding meanwhile four mighty kings, viz., Pratardana, Vasumanas, Sivi, the son of Usinara, and Ashtaka, assembled together in the woods of Naimisha, the king fell amongst them. And those monarchs were then engaged in gratifying the lord of the celestials by performance of the sacrifice known by the name of Vajapeya. And the smoke arising from their sacrificial altar reached the very gates of heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +299,11 @@ _नारदजी कहते हैं—_ राजन्! तत्पश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the smoke that rose thus, looked like a river connecting both the earth and the heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामध्वरजं धूमं स्वर्गद्वारमुपस्थितम् ॥ ११ ॥  
@@ -286,6 +331,11 @@ _नारदजी कहते हैं—_ राजन्! तत्पश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it resembled the sacred stream Ganga while descending from heaven to earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +375,11 @@ _नारदजी कहते हैं—_ राजन्! तत्पश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And smelling that smoke and guiding his course by it, Yayati, the lord of the universe, descended on the earth. And the king thus fell amongst those four lions among rulers, who were all endued with great beauty, who were foremost of all the performers of sacrifices, who were, indeed, his own relatives, and who resembled the four regents of the four quarters, and looked like four mighty sacrificial fires. And thus, in consequence of the exhaustion of his merits, the royal sage Yayati fell amongst them. And beholding him blazing with beauty, those kings asked him, saying, "Who art thou? Of what race, country, or city art thou?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्षु हुतकल्पेषु राजसिंहमहाग्निषु ।  
@@ -346,6 +401,11 @@ _नारदजी कहते हैं—_ राजन्! तत्पश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Art thou a Yaksha, or a god, a Gandharva, or a Rakshasa? Thou does not seem to be a human being. What object hast thou in view?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +438,11 @@ _नारदजी कहते हैं—_ राजन्! तत्पश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus questioned, Yayati answered, 'I am the royal sage Yayati. Fallen am I from heaven in consequence of the expiration of my virtue. Having desired to fall amongst the righteous, I have fallen amongst you.' The kings then said, 'O foremost of persons, may that wish of thine, be realized. Accept thou our virtues and the fruits of all our sacrifices.' Yayati replied saying, 'I am not a Brahmana competent to accept a gift.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +500,11 @@ _वे राजा बोले—_ पुरुषशिरोमणे! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the other hand, I am a Kshatriya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं प्रतिग्रहधनो ब्राह्मणः क्षत्रियो ह्यहम्।  
@@ -462,6 +532,11 @@ _ययातिने कहा—_ प्रतिग्रह ही जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nor is my heart inclined towards lessening the virtues of others.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु मृगचर्याक्रमागताम्।  
@@ -484,6 +559,11 @@ _नारदजी कहते हैं—_ इसी समय उन रा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada continued, 'About this time, Madhavi, in course of her purposeless wanderings, came there. Beholding her, those monarchs saluted her and said, 'What object hast thou in coming here? What command of thine shall we obey? Thou deservest to command us, for all of us are thy sons, O thou that art endued with wealth of asceticism!' Hearing these words of theirs, Madhavi was filled with delight and approaching then her father, she reverentially saluted Yayati. And touching the heads of all her sons, that lady engaged in ascetic austerities said to her father, 'Being my sons these all are thy daughter's sons, O king of kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तद् भाषितं श्रुत्वा माधवी परया मुदा।  
@@ -504,6 +584,11 @@ _नारदजी कहते हैं—_ इसी समय उन रा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are not strangers to thee. These will save thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्पृष्ट्वा मूर्धनि तान् पुत्रांस्तापसी वाक्यमब्रवीत्।  
@@ -523,6 +608,11 @@ _नारदजी कहते हैं—_ इसी समय उन रा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The practice is not new, its origin extends to antiquity. I am thy daughter Madhavi, O king, living in the woods after the manner of the deer. I also have earned virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +639,11 @@ _नारदजी कहते हैं—_ इसी समय उन रा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Take thou a moiety.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +674,11 @@ _नारदजी कहते हैं—_ इसी समय उन रा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And because, O king, all men have a right to enjoy a portion of the merits earned by their offspring, it is for this that they desire to have daughter's sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पार्थिवाः सर्वे शिरसा जननीं तदा ॥ २६ ॥  
@@ -608,6 +708,11 @@ _नारदजी कहते हैं—_ इसी समय उन रा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this was the case with thyself, O king (when thou madest me over to Galava).' At these words of their mother, those monarchs saluted her, and bowing down unto also their maternal grandsire, repeated those very words in a loud, incomparable, and sweet voice, and making, as it were, the whole earth resounded therewith, in order to rescue that maternal grandsire of theirs who had fallen down from heaven. And at that time Galava also came there, and addressing Yayati, said, 'Accepting an eighth part of my ascetic austerities, ascend thou to heaven again.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

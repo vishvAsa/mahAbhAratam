@@ -40,6 +40,11 @@ title = "19 ज्ञानङ् कर्म"
 
 18.19 The knowledge of action which ought to be done, the act to be performed, and the performer of the act are threefold, each of them being divided in accordance with Sattva etc., Listen about these, which are differentiated according to the Gunas.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Knowledge and Actor are (each) threefold as differenced by the Guṇas, declared in the Science of the Guṇas. Hear from Me their true nature as well.'
+</details>
 </details>
 
 </div>
@@ -181,6 +186,7 @@ knowledge is being stated:
 येनात्मसंबन्धिता स्यादित्युच्यत इति विशेषः।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 ज्ञानमिति। गुणसङ्ख्याने ज्ञानं कर्म च कर्ता च त्रिधैव भवतीति प्रोच्यते। तान्यपि त्वं यथावच्छृणु। अथेति। कर्मचोदनाकर्म- संग्रहयोस्त्रैविध्यप्रदर्शनान्तरमित्यर्थः। क्रिया कर्म, कारकं ज्ञानं, फलं तद्भोक्ता कर्ता, तेषां क्रियाकारकफलानाम्। यद्वा फलशब्देन सुखग्रहणम् , सर्वेषामित्यनेन तु कर्तृबुद्धिधृतीनां ग्रहणम्। ज्ञानमिति। ‘ज्ञानं ज्ञेय’मिति श्लोकोक्तं बुद्धिवृत्तिरूपं कारकं ज्ञानकरणमिह ज्ञानशब्देनोच्यते। ‘करणं कर्मे’त्यत्रोक्तं कर्म नेह कर्मशब्देन ग्राह्यम् , किन्तु ‘कर्मसंग्रहः’ इति समागतकर्मैवेत्याह—कर्म क्रियेति। कारकमिति। द्वितीयाकारकमित्यर्थः। पारिभाषिकमिति। ‘कर्तुरीप्सिततमं कर्मे’ति व्याकरणपरिभाषासिद्धमित्यर्थः। यश्चोपाधिलक्षणो भोक्ता कर्ता च ‘परिज्ञाता’ इति ‘कर्ता’ इति च निर्दिष्टः, तस्यैव चिदाभासस्येह कर्तृशब्देन ग्रहणमित्याह—कर्ता च निर्वर्तक इति। कारकव्यापारो हि कर्तृपरतन्त्रः। जीवश्च चक्षुरादिभिर्दर्शनादिक्रिया निर्वर्तयतीति निर्वर्तकः क्रियाणाम्। त्रिधैवेति। सात्त्विकत्वराजसत्व- तामसत्वरूपेणेत्यर्थः। गुणव्यतिरिक्तेति। सात्त्विकत्वादिव्यतिरिक्तेत्यर्थः। गुणानां सङ्ख्यानं यत्र तद् गुणसङ्ख्यानम्। ननु कापिलशास्त्रस्य कथं प्रमाणत्वम्? अत आह—तदपीति। एकदेशे विरुद्धमप्यन्यदेशेऽविरुद्धमेव कापिलमपि शास्त्रं तर्कादिशास्त्रवत्। ततश्चाविरुद्धांशो ग्राह्य एवेति भावः। कापिलोत्तरमीमांसयोर्गुणभोक्तृविषयेऽविरोधः। सत्त्वादिगुणविशिष्टबुद्धिभोगस्य आत्मन्यारोपादात्मनो भोक्तृत्वम् इति सम्प्रतिपन्नत्वात्। क्व पुनर्विरोधः? अत आह—परमार्थेति। कापिलैर्ब्रह्मणोऽनभ्युपगतत्वान्न ब्रह्मात्मैकत्वदर्शनं तत्रास्तीति भावः। गुणभोक्तृविषय इत्यत्र गुणविषये भोक्तृजीवविषये चेति वाऽर्थः। ननु कुतः कापिलस्येहोपादानम्? अत आह—ते हीति। अभियुक्ताः विद्वांसः, कुशला इति यावत्। गुणानां गौणानां गुणमयबुद्ध्यादीनां च व्यापाराणां निरूपणं प्रतिपादनं तस्मिन् विषये। स्तुत्यर्थमिति। तन्त्रान्तरेऽपि प्रसिद्धमिदम् , न केवलमस्मिन्नेव तन्त्रे इति स्तुतिः। ज्ञानादीनीत्यादिपदात् कर्मादिग्रहणम्। भेदजातानि भेदसमूहान्। ननु स्वोक्तं सर्वं शृण्वन्तमर्जुनं प्रति पुनः शृण्विति वचनं व्यर्थम् , अत आह—वक्ष्यमाण इति। चित्तसमाधानार्थमिति शृण्वित्युक्तम् इत्यर्थः। 
@@ -192,6 +198,23 @@ knowledge is being stated:
 [^२_८७८]: ‘ज्ञातृकर्तारौ त्वेकमेव कारकम् । कर्म तु सुखत्रैविध्ये कथ्यते।’ इति पाठः स्यात्।
 
 [[८७८]] [[८७९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Knowledge and action, and the agent, are said in the science of the guṇas to be of three kinds only, according to the distinction in guṇas. Hear thou duly of them.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ज्ञानमिति । गुणसंख्याने गुणाः सत्वादयस्तत्कार्याणि च सम्यक्ख्यायन्ते प्रतिपाद्यन्ते यत्र तद्गुणसंख्यानं सांख्यशास्त्रं तस्मिन्गुणसंख्याने कापिले शास्त्रे । ज्ञानमुक्तलक्षणं पदार्थबोधः कर्म च श्रौतस्मार्तादिलक्षणं कर्ता कर्मनिर्वर्तकश्चेत्येतत्त्रयं गुणभेदतः सत्त्वादिगुणभेदेन त्रिधैव त्रिविधमेव भवति । ज्ञानादीनां सत्त्वादिगुणकृतत्रैविध्यव्यतिरेकेण विधान्तराभावनिर्धारणार्थ एवकारः । चकारौ समुच्चयार्थौ । घटः पट इत्यादिज्ञानस्य तामसज्ञान एवान्तर्भावात् । ज्ञायतेऽनेनेति ज्ञानं साधारणं सत्त्वादिगुणभेदात्सात्विकं राजसं तामसमिति त्रिधैव भवति । तथैव कर्मापि कर्तापि त्रिधैव भवतीति कपिलादिभिः प्रोच्यत इत्यर्थः । यथावद्यथाशास्त्रं सांख्यशास्त्रे यथा प्रोक्तं तथा गुणभेदेन भिन्नानि ज्ञानादीन्यपि मया च वक्ष्यमाणानि शृणु । श्रुत्वा सारग्रहणेऽतितत्परो भवेत्यर्थः ।  
+तत्र ज्ञानस्य त्रैविध्यं प्रतिपादयन्नादौ बहुजन्मभिः सत्ववृत्त्या सर्वकर्मफलपरित्यागपूर्वकमीश्वरार्पणबुद्ध्या समनुष्ठितसात्विककर्मसमुत्पादितं यच्छुद्धसत्वं सकृच्छ्रवणमात्रेण तत्त्वावधारणशक्तं तस्मादुत्पन्नस्यात्मैकत्वदर्शनलक्षणस्य सात्विकज्ञानस्य लक्षणमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ज्ञानमिति । कार्यभेदेन सत्त्वादिगुणाः ख्यायन्ते प्रतिपाद्यन्ते ऽस्मिन्निति गुणसंख्यानं कापिलं शास्त्रम् । तस्मिन् गुणसंख्याने ज्ञानं कर्म च क्रिया न कारकमोप्सिततमत्वात् कर्ता च क्रियानिर्वर्तकत्वात् सत्त्वादिगुणभेदतः प्रत्येकं त्रिधैव प्रोच्यते, तान्यपि वक्ष्यमाणानि ज्ञानादीनि यथावच्छृणु । त्रिधैवेत्येवकारतः सत्त्वादिगुणत्रयातिरेकेण जात्यन्तराभावो द्योत्यते ।  
+इदानीं ज्ञानस्य तावत् त्रैविध्यमुच्यते—सर्वभूतेष्विति त्रिभिः ।
 </details>
 </details>
 
@@ -212,6 +235,11 @@ knowledge is being stated:
 **पुनरि**ति। मोक्षसाधनं प्रागपि गुणभेदानामुक्तत्वात्पुनरित्युक्तम्।
 गुणसङ्ख्यानशब्देन कापिलं शास्त्रमुच्यत इति भावेनाऽऽह -- **गुणे**ति। तच्च
 वैदिकमभिप्रेतम्।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Knowledge, action and actor are severally threefold only from the difference of Satva and other qualities. This is said in the Gunasankhyana; hear of them also as they are.
 </details>
 </details>
 
@@ -313,6 +341,16 @@ knowledge is being stated:
 of three kinds; एव only; गुणभेदतः according to the distinction of Gunas;
 प्रोच्यते are declared; गुणसंख्याने in the science of Gunas (Sankhya philosophy); यथावत् duly; श्रृणु hear; तानि them; अपि also.Commentary The three alities overpower the whole of creation with their special nature and bring it entirely under their control. The nature of action;
 the actor and his knowledge are threefold according to the Gunas that is predominant. If all the three are Sattvic; then the action will not bind the man.Karta The doer of the actions.The science of the Gunas here referred to is Kapilas system of philosophy. Though the Sankhya system is opposed to Vedanta with reference to the Supreme Truth; viz.; the oneness or nonduality of Brahman; yet it is an authority on the science of the Gunas.I shall describe knowledge; action and actor; as also their various distinctions caused by different Gunas; scientifically and rationally. Hear My teachings; O Arjuna; with rapt attention. You will be immensely benefited.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Knowledge, action and agent are declared in the science of the Gunas to be of three kinds only, according to the distinction of the Gunas; of them also hear duly.
+</details>
+
+<details><summary>Telang</summary>
+
+Knowledge and action and agent are declared in the enumeration of qualities (to be) of three classes only, according to the difference of qualities. Hear about these also as they really are.
 </details>
 </details>
 

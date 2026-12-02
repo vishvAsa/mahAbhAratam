@@ -29,6 +29,11 @@ title_full = "219 बृहस्पतिकी संततिका वर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Vrishaspati had a wife (called Tara) belonging to the lunar world. By her, he had six sons partaking of the energy of fire, and one daughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतेश्चान्द्रमसी भार्याऽऽसीद् या यशस्विनी।  
@@ -54,6 +59,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fire in whose honour oblations of clarified butter are offered at the Paurnamasya and other sacrifices, was a son of Vrishaspati called Sanju; he was of great ascetic merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहुतिष्वेव यस्याग्नेर्हविषाद्यं विधीयते ।  
@@ -78,6 +88,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the Chaturmasya (four-monthly) and Aswamedha (horse) sacrifices, animals are offered first in his honour, and this powerful fire is indicated by numerous flames.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +120,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanju's wife was called Satya, she was of matchless beauty and she sprang from Dharma (righteousness) for the sake of truth. The blazing fire was his son, and he had three daughters of great religious merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शंयोरप्रतिमा भार्या सत्या सत्याथ धर्मजा।  
@@ -129,6 +149,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The fire which is honoured with the first oblations at sacrifices is his first son called Bharadwaja.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +205,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The second son of Sanju is called Bharata in whose honour oblations of clarified butter are offered with the sacrificial ladle (called Sruk) at all the full moon (Paurnamasaya) sacrifices. Beside these, three sons of whom Bharata is the senior, he had a son named Bharata and a daughter called Bharati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिस्रः कन्या भवन्त्यन्या यासां स भरतः पतिः।  
@@ -205,6 +235,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Bharata fire is the son of Prajapati Bharata Agni (fire). And, O ornament of Bharata's race, because he is greatly honoured, he is also called the great.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरतो भरतस्याग्नेः पावकस्तु प्रजापतेः।  
@@ -229,6 +264,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vira is Bharadwaja's wife; she gave birth to Vira. It is said by the Brahmanas that he is worshipped like Soma (with the same hymns) with offerings of clarified butter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +296,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is joined with Soma in the secondary oblation of clarified butter and is also called Rathaprabhu, Rathadhwana and Kumbhareta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +333,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He begot a son named Siddhi by his wife Sarayu, and enveloped the sun with his splendour and from being the presiding genius of the fire sacrifice he is ever mentioned in the hymns in praise of fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरय्वां जनयत् सिद्धिं भानुं भाभिः समावृणोत्।  
@@ -319,6 +369,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the fire Nischyavana praises the earth only; he never suffers in reputation, splendour and prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु न च्यवते नित्यं यशसा वर्चसा श्रिया।  
@@ -346,6 +401,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sinless fire Satya blazing with pure flame is his son. He is free from all taint and is not defiled by sin, and is the regulator of time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपाप्मा कलुषैर्मुक्तो विशुद्धश्चार्चिषा ज्वलन्।  
@@ -370,6 +430,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That fire has another name Nishkriti, because he accomplished the Nishkriti (relief) of all blatant creatures here. When properly worshipped he vouchsafes good fortune.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +461,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His son is called Swana, who is the generator of all diseases; he inflicts severe sufferings on people for which they cry aloud, and moves in the intelligence of the whole universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुकूजन्ति येनेह वेदनार्ताः स्वयं जनाः।  
@@ -421,6 +491,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the other fire (Vrihaspati's third son) is called Viswajit by men of spiritual wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु विश्वस्य जगतो बुद्धिमाक्रम्य तिष्ठति।  
@@ -445,6 +520,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The fire, which is known as the internal heat by which the food of all creatures is digested, is the fourth son of Vrihaspati known through all the worlds, O Bharata, by the name of Viswabhuk.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +557,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is self-restrained, of great religious merit, and is a Brahmacharin and he is worshipped by Brahmanas at the Paka-sacrifices. The sacred river Gomati was his wife and by her all religious-minded men perform their rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचारी यतात्मा च सततं विपुलव्रतः।  
@@ -501,6 +586,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that terrible water-drinking sea fire called Vadava is the fifth son of Vrihaspati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +617,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This Brahmic fire has a tendency to move upwards and hence it is called Urdhvabhag, and is seated in the vital air called Prana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वडवाग्निः पिबत्यम्भो योऽसौ परमदारुणः।  
@@ -551,6 +646,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sixth son is called the great Swishtakrit; for by him oblations became swishta (su, excellently, and ishta, offered) and the udagdhara oblation is always made in his honour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +677,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when all creatures are claimed, the fire called Manyauti becomes filled with fury. This inexorably terrible and highly irascible fire is the daughter of Vrihaspati, and is known as Swaha and is present in all matter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +715,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(By the respective influence of the three qualities of sattwa, rajas and tamas, Swaha had three sons). By reason of the first she had a son who was equalled by none in heaven in personal beauty, and from this fact he was surnamed by the gods as the Kama-fire. (By reason of the second) she had a son called the Amogha or invincible fire, the destroyer of his enemies in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिदिवे यस्य सदृशो नास्ति रूपेण कश्चन।  
@@ -642,6 +752,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Assured of success he curbs his anger and is armed with a bow and seated on a chariot and adorned with wreaths of flowers. (From the action of the third quality) she had a son, the great Uktha (the means of salvation) praised by (akin to) three Ukthas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहर्षाद् धारयन् क्रोधं धन्वी स्रग्वी रथे स्थितः।  
@@ -666,6 +781,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is the originator of the great word and is therefore known as the Samaswasa or the means of rest (salvation).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

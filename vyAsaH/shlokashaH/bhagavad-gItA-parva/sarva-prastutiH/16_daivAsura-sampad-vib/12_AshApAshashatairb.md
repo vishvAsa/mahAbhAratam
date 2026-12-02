@@ -40,6 +40,11 @@ title = "12 आशापाशशतैर्बद्धाः"
 
 16.12 They are 'bound by hundreds of fetters of hope,' viz., bound by hundreds of fetters in the form of hope. They are given over to 'desire and anger,' viz., they are intent solely on desire and anger. To satisfy their sensual desires, they endeavour for wealth through immortal means.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Bound by the bonds of a hundred hopes, and given up to lust and wrath, (they) un-justly yearn for hoarding up wealth to minister to gratify (their) lust.'
+</details>
 </details>
 
 </div>
@@ -111,11 +116,29 @@ for righteous acts. Their intentions, too, are of this kind:
 तत्तृष्णानुवृत्तेर्विषयप्राप्तिवर्धमानतृष्णत्वरूपो लोभो दर्शितः।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 आशेति। सर्वत इति। सर्वेषु विषयेष्वित्यर्थः। आकृष्यमाणा इति। आशापाशशतैरिति कर्तृ। तत्तद्विषयविषयास्तास्ता आशाः पुरुषं तत्तद्विषयान् प्रत्याकर्षन्तीत्ययमाशापाशबन्धो जीवस्येत्यर्थः। पुरुषस्य चेदमाकर्षणमन्तःकरणतादात्म्याध्यासप्रयुक्तमिति मन्तव्यम्। कामभोगो विषयानुभवः तस्मै कामभोगार्थम्। किमीहन्त इति पृच्छति—किमिति। प्रचयाः राशयः। अर्थाः धनानि। अर्थसञ्चयान् प्रतीहन्त इत्यन्वयः। अर्थसञ्चयसङ्ग्रहार्थं व्याप्रियन्त इत्यर्थः। यद्वा सञ्चयाः प्रचयाः, सञ्चयनानीत्यर्थः। अर्थान् सञ्चेतुं व्याप्रियन्त इत्यर्थः। ईहन्त इच्छन्तीत्यर्थे त्विच्छामात्रमेव; न तु तत्र प्रवृत्तिरिति सिध्येत् , तच्चानिष्टमिति बोध्यम्। कामोपभोगार्थमपि नामी न्यायेन कृष्यादिना धनं सञ्चिन्वन्तीत्याह— अन्यायेनेति। कञ्चिदन्यायविशेषं दर्शयति— परस्वेति। परस्वं परधनं तदपहरणं चौर्यादिना परस्वापहरणम्। आदिपदात् परक्षेत्रापहरणादिसङ्ग्रहः॥१२॥
 
 [[८१६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Bound by hundreds of bands of hope, given over to lust and wrath, they strive to secure by unjust means hoards of wealth for sensual enjoyment.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच—आशेति । आशापाशशतैर्बद्धाः आशा अप्राप्तार्थाभिलाषास्ता एव पाशा बन्धनरज्जवस्तेषां शतैर्बद्धाः । कामक्रोधपरायणाः आसुराः कामभोगार्थं कामानां स्त्रगादिविषयाणां भोगार्थमेव नतु दानार्थं नापि धर्मार्थं च । किंतु विषयानुभवायैव अन्यायेन शास्त्रविरुद्धेन मार्गेण कपटवञ्चनादिरूपेणार्थसंचयान् संपादानीहन्ते कुर्वन्तीत्यर्थः ।  
+अन्यायेनार्थसंपादनपराणामासुराणां हृदये संकल्पप्रकारमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+आशेति । आसुराः पुरुषाः, आशा एव पाशाः, तेषां शतैर्बद्धा इतस्तत आकृष्यमाणाः सन्तः, कामक्रोधौ परमयनं येषां ते कामक्रोधपरायणा भूत्वा, कामितविषयभोगार्थं कामभोगप्रयोजनाय न धर्मार्थम्, अन्यायेन चौर्यादिना ऽर्थानां संचयान्नाशीनीहन्ते इच्छन्ति ।  
+तेषां मनोरज्यप्रभावतो नरकप्राप्तिं प्रकटयति—इदमिति चतुर्भिः ।
 </details>
 </details>
 
@@ -132,6 +155,11 @@ for righteous acts. Their intentions, too, are of this kind:
 <details><summary>जयतीर्थः</summary>
 
 ॥16.12॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Bound down by a hundred ties of hope, abiding solely in (addicted to) lust and revenge, they seek to hoard wealth by unjust means for the purpose of sensual enjoyment (for the gratification of their lust.) ;
 </details>
 </details>
 
@@ -219,6 +247,16 @@ they strive to obtain by unlawful means hoards to wealth for sensual enjoyments.
 16.12 आशापाशशतैः by a hundred ties of hope; बद्धाः bound;
 कामक्रोधपरायणाः given over to lust and anger; ईहन्ते (they) strive (to attain); कामभोगार्थम् for sensual enjoyment; अन्यायेन by unlawful means;
 अर्थसञ्चयान् hoards of wealth.Commentary They murder people and rob them of their wealth in order to have sensual enjoyments. They amass wealth for sensepleasure only; but not for doing righteous actions. They have no mercy. They are very cruel. They are held in bondage by a hundred ties of expectation. They harbour in their hearts a craving for all kinds of sensual objects. Various sorts of desires crop up in their mind. When their desires are not gratified they become furious. They acire wealth by unjust means. Hope or expectation binds a man to the wheel of Samsara.,Therefore hope is likened to a cord or a rope. There is no end to their cravings. Though they possess enormous wealth their cravings are not appeased. They multiply daily. These people become hopeless victims of greed.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Bound by a hundred ties of expectation and given to lust and anger, they strive to collect by foul means hoards of wealth for sense gratification.
+</details>
+
+<details><summary>Telang</summary>
+
+Indulging in boundless thoughts ending with death, given up to the enjoyment of objects of desire, being resolved that that is all, bound down by nets of hopes in hundreds, given up to anger and desire, they wish to obtain heaps of wealth unfairly for enjoying objects of desire.
 </details>
 </details>
 

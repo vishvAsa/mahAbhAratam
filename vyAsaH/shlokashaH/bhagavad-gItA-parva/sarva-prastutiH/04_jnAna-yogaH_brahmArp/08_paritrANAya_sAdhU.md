@@ -27,10 +27,12 @@ title = "08 परित्राणाय साधूनाम्"
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः - मूलम्</summary>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 अधुना धर्मग्लानिर् दृश्यमाने सत्य् अपि कुतो नावतरतीत्यत्र - इदम् अपि लक्षणम् अनुसन्धेयम्।
 </details>
+
 
 > ॥4.8॥ साधव उक्त-लक्षण-धर्म-शीला वैष्णवाग्रेसरा,  
 मत्-समाश्रयणे प्रवृत्ता,  
@@ -61,6 +63,11 @@ title = "08 परित्राणाय साधूनाम्"
 <details><summary>आदिदेवानन्दः</summary>
 
 4.8 The good are those who follow the Dharma, as defined above. They are the foremost among the Vaisnavas, who have taken refuge in Me. While My name, acts and form are inaccessible to speech and thought, these devotees cannot get support, sustenance etc., for themselves without perceiving Me. They regard even a moment's time without Me as a thousand Kalpas. They become broken in every limb because of the separation from Me. So I am born from age to age in the forms of gods, men etc., for protecting them by affording them the opportunity to behold My form and acts and to converse with Me. I am born also for the destruction of those who are opposed to such devotees and for the restoration of declining Vedic Dharma, which consists of My worship. The main purpose of incarnation is the revealing of His adorable form, so that all may worship Him. The destruction of the wicked is secondary only. There is no specific restrictions of the Yugas like Krta, Treta etc., for the appearance of Divine Incarnations.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'For protecting the virtuous and destroying (punishing) the wicked, and for firmly re-installing dharma, am I born from yuga to yugafootnote{Kṛita-Yuga with Sandhis = 4800 × 360 = 1,728,000 mortal years. / Tretā-Yuga do. do. = 3600 × 360 = 1,296,000 do. do. / Dvāpara-Yuga do. do. = 2400 × 360 = 864,000 do. do. / Kali-Yuga do. do. = 1200 × 360 = 432,000 do. do. / Total. 4,320,000 = a Mahā-Yuga. Also vide note 29 p: 135. (Read Vishṇu-purāṇa, I-3).} (age to age).'
 </details>
 </details>
 
@@ -134,6 +141,7 @@ Myself; yuge yuge, in every age.
 संभवामि पूर्ववत्। युगे युगे प्रतियुगम्।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 परित्राणायेति। साधूनां परित्राणाय, दुष्कृतां विनाशाय, धर्मसंस्थापनार्थाय च युगे युगे अहं सम्भवामि। साधूनां सन्मार्गस्थानां देवर्ष्यादीनाम्। 
@@ -143,6 +151,23 @@ Myself; yuge yuge, in every age.
 [^१_२०३]: वि.पु. १.१९.८५।
 
 [[२०३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+For the protection of the good, for the destruction of evil-doers, for the firm establishment of religion, I am born in every age.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+परित्राणायेति । प्राणात्ययेऽपि ये स्वधर्मं न त्यजन्ति त एव साधवस्तेषां स्वधर्मैकशरणानां परित्राणाय तेषां विनैव प्रार्थनामिहपरलोकयोर्विच्छित्तिर्यथा न स्यात्तथा रक्षणं परित्राणं तस्मै । एतेन साधुभिरीश्वर एवास्माकं त्रातेति धैर्येण स्वधर्मे स्थातव्यमिति सूचितं भवति । किंच दुष्कृतां येतु त्रिभिरपि करणैः शास्त्रनिषिद्धमेव कुर्वन्ति नान्यत्ते दुष्कृतो जगद्दूषणास्तेषां समूलविनाशाय च धर्मसंस्थापनार्थाय च धर्मस्य सतामभ्युदयनिःश्रेयसहेतोरधर्मस्य न्यक्कारपूर्वकं संस्थापनार्थाय धर्मस्याधिकारिभिः सर्वैर्नियमेन यथाशास्त्रमनुष्ठापनमेव संस्थापनं तदेवार्थः प्रयोजनं तस्मै युगे युगे कृतादौ भूयोभूयः स्वमायया स्वयमेव संभवाम्यवतरामीत्यर्थः । एतेन साधुपरिपालनरसाधुविनाशनं धर्मसंस्थापनं क्षतत्रितयमेव भगवदवतारस्य प्रयोजनमिति सूचितं भवति । यज्ञादिधर्मेण संरक्षितेन देवा वर्धन्ते वृष्टयश्च ताभिरन्नमन्नेन प्राणिनः सर्वे जीवन्त्यतो धर्मसंरक्षणमात्रेण विश्वं सर्वं रक्षितमेव भवतीति भावः ।  
+दुष्टानां शिष्टानां च निग्रहानुग्रहार्थं धर्मसंस्थापनार्थं च विवस्वदादिभ्यो योगोपदेशाय च मायया संभावितानि यानि शरीराणि यानि तैः कृतानि कर्माणि तान्येतानि च सर्वाणि वस्तुतो ब्रह्ममात्रमेवेति यो जानाति स मुक्तिं गच्छतीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+परित्राणायेति । मदाज्ञारूपश्रुतिस्मृत्यनुगृहीतसन्मार्गगन्तृत्वेन साधु कृत्यं स्वपदप्राप्तिसाधनं येषां तेषां साधूनां परित्राणाय परितो रक्षणार्थं मदाज्ञोल्लङ्घनेन दुष्टं कृत्यं साधुजनसंतापकरं येषां तेषां दुष्कृतां विनाशाय च उपायोपेयभूतनिष्ठाद्वयात्मकधर्मसंस्थापनार्थाय च युगे युगे प्रतियुगं संभवामि तत्तत्कार्योचितमवतारं करोमीत्यर्थः । न च जगत्परिपालने प्रवृत्तस्य परमेश्वरस्य दुष्कृतामपि जगदन्तःपातित्वेन तद्धननमननुरूपमिति वाच्यम्, तद्धननस्यापि तत्पालनहेतुत्वात् । स्वपदप्राप्तिहेतुस्वाज्ञारूपनिष्ठाद्वयवैमुख्येन ये दुष्टत्वं प्रतिपन्नाः, तेषां दौष्ट्योत्पाटनेन पुनस्तैः निष्ठाद्वयमनुष्ठाप्य साधून् कृत्वा परिपालयितृत्वात् तद्धननमपि स्वानुरूपमेवेत्यर्थः ।  
+ममेश्वरस्य जन्म मायिकम्, जगत्सर्गस्थितिभङ्गलक्षणं यत्कर्म तदपि मायिकं न पारमार्थिकमिति जानतः स्वपदप्राप्तिं प्रकटयति—
 </details>
 </details>
 
@@ -171,6 +196,11 @@ Myself; yuge yuge, in every age.
 भवतीत्यत उक्तम् **स्वभावेन चे**ति। अत्रैव प्रमाणान्याह **तथा ही**ति।
 अयमेष इयमिच्छा। अत्र प्रवृत्तिषु विरुद्धेषुं लोकविपरीतेच्छुम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+For the protection of the righteous, for the destruction of the evil-doers and for the purpose of firmly establishing Dharma I appear in every yuga (age).
+</details>
 </details>
 
 </div>
@@ -180,12 +210,37 @@ Myself; yuge yuge, in every age.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥4.5 4.9॥ बहूनि इत्यादि अर्जुन इत्यन्तम्। श्रीभगवान् किल पूर्णषाड्गुण्यत्वात् शरीरसंपर्कमात्ररहितोऽपि स्थितिकारित्वात् कारुणिकतया आत्मांशं सृजति। आत्मा पूर्णषाड्गुण्यः अंशः उपकारकत्वेन अप्रधानभूतो +++(N omit अ)+++ यत्र तत् आत्मांशं शरीरं गृह्णाति इत्यर्थः। अत एवास्य जन्मदिव्यम् यत आत्ममायया योगप्रज्ञया स्वस्वातन्त्रयशक्त्या +++(omits स्व)+++ आरब्धम् न कर्मभिः। कर्मापि दिव्यम् फलदानासमर्थत्वात्। यश्चैवमेतत्तत्त्वं वेत्ति आत्मन्यप्येवमेव मन्यते सोऽवश्यं भगवद्वासुदेवतत्त्वं जानाति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 4.8 See Comment under 4.9
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+परित्राणाय साधूनां विनाशाय च दुष्कृताम् ।  
+धर्मसंस्थापनार्थाय संभवामि युगे युगे ॥ ८ ॥
+
+यदा यदा यत्र यत्र काले धर्मस्य  
+वर्णाश्रमनियमविभक्तस्य
+
+प्. ९५) सदाचारस्य ग्लानिः उपक्षयो भवति ततश्च तद्विपरीतस्य  
+अधर्मस्य वर्णादिव्यवस्थाव्युत्थानहेतोर्दुष्टाचारस्य अभ्युत्थानम्  
+उद्भवो भवति, तदा तत्र तत्र काले अहं परमकारणभूतस्य  
+आत्मनः कंचित् कंचिदंशं शक्तिलेशं  
+स्वेच्छापरिकल्पितजगत्क्रीडापरिरक्षणाय सृजामि उत्पादयामि । अतो  
+देवासुरसर्गविभेदेन स्वयमवभासिते जगति दैवसर्गभाजां  
+शास्त्रोपदेशविषयभूतानां साधूनां  
+सत्त्वगुणोत्कर्षनिर्मलप्रज्ञानां परित्राणाय  
+सत्क्रियाविघातहेतुभ्यो विघ्नेभ्यो रक्षणाय तथा दुष्कृतां  
+शास्त्रीयनियमातिक्रमात् जगत्स्थितिविप्लावकदुष्टकर्मकारिणामसतां  
+विनाशाय प्रध्वंसाय, अत एव धर्मस्य  
+जातिदेशकालादिप्रविभक्तविशेषस्य सदाचारस्य संस्थापनार्थाय  
+सम्यक्प्ररोपणाय प्रतियुगं तेन तेन आकारेण समुद्भवामि  
+उत्पत्तिमत्तां दर्शयामि, नतु वस्तुतोऽहं  
+जन्मविनाशादिभावविकारकलंकस्पर्शमनुभवामि ॥
 </details>
 </details>
 
@@ -264,6 +319,16 @@ and establishing virtue, I manifest Myself in every age.
 
 4.8 परित्राणाय for the protection; साधूनाम् of the good; विनाशाय for the destruction; च and; दुष्कृताम् of the wicked; धर्मसंस्थापनार्थाय for the establishment of righteousness; संभवामि (I) am born; युगे युगे in every age.Commentary Sadhunam The good who lead a life of righteousness; who utiles their bodies in the service of humanity; who are free from selfishness; lust and greed; and who devote their lives to divine contemplation.Dushkritam Evildoers who lead a life of unrighteousness;
 who break the laws of the society; who are vain and are dishonest and greedy; who injure others; who take possession of the property of others by force; and who commit atrocious crimes of various sorts.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For the protection of the righteous and the destruction of the wicked, and for the establishment of religion, I come into being from age to age.
+</details>
+
+<details><summary>Telang</summary>
+
+I am born age after age, for the protection of the good, for the destruction of evil-doers, and the establishment of piety.
 </details>
 </details>
 

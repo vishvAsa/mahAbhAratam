@@ -29,6 +29,11 @@ title_full = "299 शाल्वदेशकी प्रजाके अनु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'When the night had passed away, and the solar orb had risen, those ascetics, having performed their morning rites, assembled together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां रात्र्यां व्यतीतायामुदिते सूर्यमण्डले।  
@@ -53,6 +58,11 @@ _मार्कण्डेयजी कहते हैं—_ जब वह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And although those mighty sages again and again spake unto Dyumatsena of the high fortune of Savitri, yet they were never satisfied. And it so happened, O king, that there came to that hermitage a large body of people from Salwa. And they brought tidings of the enemy of Dyumatsena having been slain by his own minister.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +128,11 @@ _मार्कण्डेयजी कहते हैं—_ जब वह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they related unto him all that had happened, viz., how having heard that the usurper had been slain with all his friends and allies by his minister, his troops had all fled, and how all the subjects had become unanimous (on behalf of their legitimate king), saying, 'Whether possessed of sight or not, even he shall be our king!' And they said, 'We have been sent to thee in consequence of that resolve.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन निश्चयेनेह वयं प्रस्थापिता नृप।  
@@ -169,6 +184,11 @@ _मार्कण्डेयजी कहते हैं—_ जब वह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This car of thine, and this army also consisting of four kinds of forces, have arrived for thee! Good betide thee, O King! Do thou come! Thou hast been proclaimed in the city. Do thou for ever occupy the station belonging to thy lather and grand-father!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्षुष्मन्तं च तं दृष्ट्‌वा राजानं वपुषान्वितम्।  
@@ -195,6 +215,11 @@ _मार्कण्डेयजी कहते हैं—_ जब वह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding the king possessed of sight and able-bodied, they bowed down their heads, their eyes expanded with wonder. Then having worshipped those old and Brahmanas dwelling in the hermitage and honoured by them in return, the king set out for his city.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभिवाद्य तान् वृद्धान् द्विजानाश्रमवासिनः।  
@@ -214,6 +239,11 @@ _मार्कण्डेयजी कहते हैं—_ जब वह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And surrounded by the soldiers, Saivya also accompanied by Savitri, went in a vehicle furnished with shining sheets and borne on the shoulders of men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +265,11 @@ _मार्कण्डेयजी कहते हैं—_ जब वह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the priests with joyful hearts installed Dyumatsena on the throne with his high-souled son as prince-regent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभिषिषिचुः प्रीत्या द्युमत्सेनं पुरोहिताः।  
@@ -255,6 +290,11 @@ _मार्कण्डेयजी कहते हैं—_ जब वह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after the lapse of a long time, Savitri gave birth to a century of sons, all warlike and unretreating from battle, and enhancing the fame of Salwa's race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कालेन महता सावित्र्याः कीर्तिवर्धनम्।  
@@ -274,6 +314,11 @@ _मार्कण्डेयजी कहते हैं—_ जब वह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she also had a century of highly powerful uterine brothers born unto Aswapati, the lord of the Madras, by Malavi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +359,11 @@ _मार्कण्डेयजी कहते हैं—_ जब वह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus, O son of Pritha, did Savitri raise from pitiable plight to high fortune, herself, and her father and mother, her father-in-law and mother-in-law, as also the race of her husband. And like that gentle lady Savitri, the auspicious daughter of Drupada, endued with excellent character, will rescue you all."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +409,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Thus exhorted by that high-souled sage, the son of Pandu, O king, with his mind free from anxiety, continued to live in the forest of Kamyaka. The man that listeneth with reverence to the excellent story of Savitri, attaineth to happiness, and success in everything, and never meeteth with misery!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

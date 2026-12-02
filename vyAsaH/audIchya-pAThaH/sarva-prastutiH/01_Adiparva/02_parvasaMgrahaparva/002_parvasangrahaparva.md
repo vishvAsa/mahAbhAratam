@@ -86,6 +86,11 @@ title_full = "002 समन्तपंचकक्षेत्रका वर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Rishis said, 'O son of Suta, we wish to hear a full and circumstantial account of the place mentioned by you as Samanta-panchaya.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समन्तपञ्चकमिति यदुक्तं सूतनन्दन ।  
@@ -100,6 +105,11 @@ _ऋषि बोले—_ सूतनन्दन! आपने अपने 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 पर्वसङ्ग्रहपर्व एवं प्रथमेऽध्याये सूत्रितानामर्थानां प्रकरणशो विभागं शिष्याणामवधानाय प्रदर्शयिष्यन् वैराग्यमुत्पादयितुं कुरुषु परशुरामकृतं क्षत्रक्षयं प्रसङ्गात्प्रदर्शयति । समन्तेति । 'समन्तपञ्चकं नाम पुण्यं द्विजनिषेवितम् । गतवानस्मि तं देशं युद्धं यत्राभवत्पुरा' इत्यादिना यदुक्तम् । एतत्सर्वं तं देशं तद्युद्धं च श्रोतुमिच्छामहे वयम् ॥१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कालः सृजति तत्सर्वम् इत्यादौ ‘कल ज्ञाने’ इति धातोः कालपदेन कालनियामकः सर्वज्ञो विष्णुरुच्यते ।
 </details>
 </details>
 
@@ -120,6 +130,11 @@ _ऋषि बोले—_ सूतनन्दन! आपने अपने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'Listen, O ye Brahmanas, to the sacred descriptions I utter O ye best of men, ye deserve to hear of the place known as Samanta-panchaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणुध्वं मम भो विप्रा ब्रुवतश्च कथाः शुभाः।  
@@ -135,6 +150,12 @@ _उग्रश्रवाजीने कहा—_ साधुशिरो�
 
 मम मत्तः कथा अन्याः ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनुक्रामणमध्यायमहोरात्र्या च सन्चितम् इत्यत्र यथा सत्यं च अनृतं च अहोरात्र्या सन्चितं सम्बद्धम् । रात्रौ चोरपिशाचादीनां सञ्चाराद्यर्थाऽनृतस्य रात्र्याश्च सम्बन्धः, दिवा देवर्षिमनुष्यादीनां सञ्चाराद्यथा सत्यस्य अह्नश्च सम्बन्धस्तथा भारतश्रावपुण्येन सकलभारत-  
+श्रवणजनितपुण्येनार्थानुक्रमणमध्यायं सञ्चितं सम्बद्धं सन्तः प्राहुरिति योजना । नवनीतं यथा दध्न इत्युत्तरश्लोकात् यथातथापदयोरत्राप्यावृत्तिः । उत्तरश्लोकेऽपि नवनीतादिकं यथा दध्यादेः सारभूतं तथा सङ्ग्रहाध्यायोऽपि भारतस्य सारभूत इति दार्ष्टान्तिकमध्याहृत्य योजना कर्तव्या । सकलभारतश्रवणजनितपुण्यं अनुक्रमणिकाध्यायश्रवणमात्राद्भवतीति भावः । लोके गोब्राह्मणहननाद्यथा महापापं तथा गोब्राह्मणरक्षणात् महापुण्यमित्यादिव्यवहारदर्शनात्सम्बन्धमात्रघटनाय हीनोऽपि दृष्टान्त इति ज्ञेयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +167,11 @@ _उग्रश्रवाजीने कहा—_ साधुशिरो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the interval between the Treta and Dwapara Yugas, Rama (the son of Jamadagni) great among all who have borne arms, urged by impatience of wrongs, repeatedly smote the noble race of Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +200,11 @@ _उग्रश्रवाजीने कहा—_ साधुशिरो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when that fiery meteor, by his own valour, annihilated the entire tribe of the Kshatriyas, he formed at Samanta-panchaka five lakes of blood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सर्वं क्षत्रमुत्साद्य स्ववीर्येणानलद्युतिः।  
@@ -195,6 +226,11 @@ _उग्रश्रवाजीने कहा—_ साधुशिरो�
 
 रौधिरान् रुधिरपूर्णान् ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आर्षं श्रद्धासमन्वित इत्यत्र आर्षं ऋषियोग्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -206,6 +242,11 @@ _उग्रश्रवाजीने कहा—_ साधुशिरो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We are told that his reason being overpowered by anger he offered oblations of blood to the manes of his ancestors, standing in the midst of the sanguine waters of those lakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +278,11 @@ _उग्रश्रवाजीने कहा—_ साधुशिरो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was then that his forefathers of whom Richika was the first having arrived there addressed him thus, 'O Rama, O blessed Rama, O offspring of Bhrigu, we have been gratified with the reverence thou hast shown for thy ancestors and with thy valour, O mighty one! Blessings be upon thee. O thou illustrious one, ask the boon that thou mayst desire.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +317,11 @@ _उग्रश्रवाजीने कहा—_ साधुशिरो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Rama said, 'If, O fathers, ye are favourably disposed towards me, the boon I ask is that I may be absolved from the sins born of my having annihilated the Kshatriyas in anger, and that the lakes I have formed may become famous in the world as holy shrines.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि मे पितरः प्रीता यद्यनुग्राह्यता मयि।  
@@ -294,6 +345,11 @@ _परशुरामजीने कहा—_ यदि आप सब हम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Pitris then said, 'So shall it be. But be thou pacified.' And Rama was pacified accordingly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +378,11 @@ _परशुरामजीने कहा—_ यदि आप सब हम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The region that lieth near unto those lakes of gory water, from that time hath been celebrated as Samanta-panchaka the holy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां समीपे यो देशो ह्रदानां रुधिराम्भसाम्।  
@@ -343,6 +404,11 @@ _परशुरामजीने कहा—_ यदि आप सब हम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wise have declared that every country should be distinguished by a name significant of some circumstance which may have rendered it famous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +434,11 @@ _परशुरामजीने कहा—_ यदि आप सब हम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the interval between the Dwapara and the Kali Yugas there happened at Samanta-panchaka the encounter between the armies of the Kauravas and the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरे चैव सम्प्राप्ते कलिद्वापरयोरभूत्।  
@@ -389,6 +460,11 @@ _परशुरामजीने कहा—_ यदि आप सब हम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that holy region, without ruggedness of any kind, were assembled eighteen Akshauhinis of soldiers eager for battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +532,11 @@ _परशुरामजीने कहा—_ यदि आप सब हम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Brahmanas, having come thereto, they were all slain on the spot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यश्च रमणीयश्च स देशो वः प्रकीर्तितः।  
@@ -508,6 +589,11 @@ _ऋषियोंने पूछा—_ सूतनन्दन! अभी-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus the name of that region, O Brahmanas, hath been explained, and the country described to you as a sacred and delightful one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिण्याः परीमाणं नराश्वरथदन्तिनाम् ।  
@@ -517,6 +603,13 @@ _ऋषियोंने पूछा—_ सूतनन्दन! अभी-�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिणी सेनामें कितने पैदल, घोड़े, रथ और हाथी होते हैं? इसका हमें यथार्थ वर्णन सुनाइये; क्योंकि आपको सब कुछ ज्ञात है॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ध्रियमाणं ततोऽधिकम् इत्यत्र ततः वेदात्, महत्त्वे गुरुत्वे च विषये अधिकम् उच्चं यथा भवति तथा ध्रियमाणमासीत् ।
+
+तपो न कल्कोऽध्ययनं न कल्कः स्वाभाविको वेदविधिर्न कल्कः । प्रसह्यवित्ताहरणं न कल्कस्तान्येव भावोपहतानि कल्क इत्यत्र स्वाभाविको वेदविधिरित्यत्रोक्तं स्वाभाविकपदं विशेष्यलिङ्गानुसारेण सर्वत्रान्वेतव्यम् । स्वाभाविकं श्रौतविधिस्वभावादेव प्राप्तं; न तु फलार्थितयेत्यर्थः । तपः यतिवानप्रस्थयोर्धर्मभूतं तपः कल्कः ‘कल बन्धने’ इति धातोः बन्धनं न; किं नाम निवॄत्तधर्मरूपत्वान्मोक्षहेतुरेवेति भावः । एवं ब्रह्मचारिणां स्वाभाविकमध्ययनं, गृहस्थानां स्वाभाविको वेदविधिः वेदविहितं यज्ञादिकर्म, क्षत्रियाणां स्वाभाविकं प्रसह्यवित्ताहरणं प्रकर्षेण सहनयोग्यषष्ठांशरूपवित्ताहरणं, अपराधिनि प्रसह्य बलात्कारेण वित्ताहरणं च पूर्ववन्निवृत्तिकर्मरूपत्वात्कल्को न । तान्येव तपआदीन्येव भावेन मोक्षातिरिक्तफलकामनया उपहतानि विष्णोरप्रीतिजनकत्वेनान्तवत्फलत्वेन च नष्टप्रायाणीत्यर्थः । विष्णुलोकप्रापकमोक्षकामनाया अविघातकत्वात्तद्व्यवच्छेदाय भावोपहतानीत्युक्तम् । येन भावेन उपरि महाफलोपहतिर्भवति स एव भावो वर्ज्य इति भावः । कल्कः बन्धनं, पुनः पुनः संसारबन्धहेतुभूतमित्यर्थः । ॥ इति प्रथमोऽध्यायः ॥
 </details>
 </details>
 
@@ -562,6 +655,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have mentioned the whole of what relateth to it as the region is celebrated throughout the three worlds.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पत्तिं तु त्रिगुणामेतामाहुः सेनामुखं बुधाः।  
@@ -584,6 +682,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Rishis said, 'We have a desire to know, O son of Suta, what is implied by the term Akshauhini that hath been used by thee. Tell us in full what is the number of horse and foot, chariots and elephants, which compose an Akshauhini for thou art fully informed.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयो गुल्मा गणो नाम वाहिनी तु गणास्त्रयः।  
@@ -605,6 +708,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'One chariot, one elephant, five foot-soldiers, and three horses form one Patti; three pattis make one Sena-mukha; three sena-mukhas are called a Gulma; three gulmas, a Gana; three ganas, a Vahini; three vahinis together are called a Pritana; three pritanas form a Chamu; three chamus, one Anikini; and an anikini taken ten times forms, as it is styled by those who know, an Akshauhini.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +740,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O ye best of Brahmanas, arithmeticians have calculated that the number of chariots in an Akshauhini is twenty-one thousand eight hundred and seventy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिण्याः प्रसंख्याता रथानां द्विजसत्तमाः।  
@@ -643,6 +756,15 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 श्रेष्ठ ब्राह्मणो! गणितके तत्त्वज्ञ विद्वानोंने एक अक्षौहिणी सेनामें रथोंकी संख्या इक्कीस हजार आठ सौ सत्तर (२१,८७०) बतलायी है। हाथियोंकी संख्या भी इतनी ही कहनी चाहिये॥२३-२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पञ्चषष्टिसहस्राणि इत्यत्र अश्वानां षष्टिसहस्राणि, तदुपरि पञ्चसहस्राणि । सहस्राणीति पदमुभयत्रापि सम्बध्यते । शतानि च दशोत्तराणि षट्, षट् शतानि तदुपरि दश चेत्यर्थः । अनीकिन्याः दशगुणतया गणने सति एवमस्माभिरुक्तप्रकारेण रथादीनां सङ्ख्या सम्पन्ना भवति । अस्याश्चतुरङ्गसेनासङ्ख्याया मेलने सति या सङ्ख्या तामक्षौहिणीमाहुः । इयं च अक्षौहिणीसङ्ख्या चतुरङ्गसेनागणनायामेव । न तु धनादिगणनायाम् । धनादिगणकास्तु क्षोणी महाक्षोणी इत्येव सङ्ख्यां वदन्ति । न त्वक्षौहिणीम् । अत एव ‘अक्षौहिणी सेना’ इति वैयाकरणा आहुः ।
+
+अक्षौहिण्याः प्रसङ्ख्यानम् इत्यत्र सहस्राण्येकविंशतिः एकविंशतिसहस्राणीत्यर्थः ।
+
+उपरि एकविंशतिसहस्रादुपर्यष्टौ शतानि भूयः सप्ततिश्च । इयं रथानां सङ्ख्या । एवमेव गजानामपि सङ्ख्या ।
 </details>
 </details>
 
@@ -666,6 +788,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 निष्पाप ब्राह्मणो! एक अक्षौहिणीमें पैदल मनुष्योंकी संख्या एक लाख नौ हजार तीन सौ पचास (१,०९,३५०) जाननी चाहिये॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ज्ञेयं शतसहस्रम् इत्यत्र नराणां शतसहस्रं लक्षमित्यर्थः । तथा नव सहस्राणि त्रीणि शतानि च पञ्चाशच्च । इयं नराणां सङ्ख्येत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -677,6 +804,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The measure of elephants must be fixed at the same number.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +831,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O ye pure, you must know that the number of foot-soldiers is one hundred and nine thousand, three hundred and fifty, the number of horse is sixty-five thousand, six hundred and ten.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -748,6 +885,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 पिण्डिताः एकीभूताः । सन्धिरार्षः ॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पिण्डेनाष्टादशैव इत्यत्र पिण्डेन अन्नानां पिण्डीकरणमिव कुरुपाण्डवसेनानां यदन्योन्यमेलनं स पिण्ड इत्युच्यते । तृतीय सप्तम्यर्थे । पिण्डीकरणे सतीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -790,6 +932,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These, O Brahmanas, as fully explained by me, are the numbers of an Akshauhini as said by those acquainted with the principles of numbers. O best of Brahmanas, according to this calculation were composed the eighteen Akshauhinis of the Kaurava and the Pandava army.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहानि युयुधे भीष्मो दशैव परमास्त्रवित्।  
@@ -812,6 +959,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Time, whose acts are wonderful assembled them on that spot and having made the Kauravas the cause, destroyed them all. Bhishma acquainted with choice of weapons, fought for ten days. Drona protected the Kaurava Vahinis for five days. Kama the desolator of hostile armies fought for two days; and Salya for half a day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहनी युयुधे द्वे तु कर्णः परबलार्दनः।  
@@ -833,6 +985,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After that lasted for half a day the encounter with clubs between Duryodhana and Bhima. At the close of that day, Aswatthaman and Kripa destroyed the army of Yudishthira in the night while sleeping without suspicion of danger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -873,6 +1030,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'O Saunaka, this best of narrations called Bharata which has begun to be repeated at thy sacrifice, was formerly repeated at the sacrifice of Janamejaya by an intelligent disciple of Vyasa. It is divided into several sections; in the beginning are Paushya, Pauloma, and Astika parvas, describing in full the valour and renown of kings. It is a work whose description, diction, and sense are varied and wonderful. It contains an account of various manners and rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्तु शौनक सत्रे ते भारताख्यानमुत्तमम्।  
@@ -903,6 +1065,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is accepted by the wise, as the state called Vairagya is by men desirous of final release.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -957,6 +1124,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As Self among things to be known, as life among things that are dear, so is this history that furnisheth the means of arriving at the knowledge of Brahma the first among all the sastras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1013,6 +1185,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is not a story current in this world but doth depend upon this history even as the body upon the foot that it taketh.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतिहासोत्तमे यस्मिन्नर्पिता बुद्धिरुत्तमा ।  
@@ -1027,6 +1204,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 उत्तमा चरमा बुद्धिर्ब्रह्मविद्याख्यान्तःकरणवृत्तिः ॥३९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इतिहासोत्तमे हास्मिन्नर्पिता बुद्धिरुत्तमा इत्यत्र स्वरव्यञ्जनयोः स्वरे व्यञ्जने च, जात्येकवचनं, स्वरेषु व्यञ्जनेषु च । कृत्स्ना परिपूर्णा, परिपूर्णतया उच्चारितेति यावत् । लोकानित्यत्र पुनातीति योग्यक्रियाध्याहारः ।
 </details>
 </details>
 
@@ -1045,6 +1227,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As masters of good lineage are ever attended upon by servants desirous of preferment so is the Bharata cherished by all poets. As the words constituting the several branches of knowledge appertaining to the world and the Veda display only vowels and consonants, so this excellent history displayeth only the highest wisdom.
+
+'Listen, O ye ascetics, to the outlines of the several divisions (parvas) of this history called Bharata, endued with great wisdom, of sections and feet that are wonderful and various, of subtile meanings and logical connections, and embellished with the substance of the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1065,6 +1254,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 पर्वणाम् उपक्रमोपसंहारैकरूप्यादिना एकमर्थं पूरयन्ति कार्त्स्न्येन प्रतिपादयन्ति । तानि पर्वाणि प्रकरणानि तेषां सङ्ग्रहः सम्यक् विविच्य ग्रहो यस्मिन् स पर्वसङ्ग्रहो द्वितीयं पर्व ॥४१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अस्य प्रज्ञाभिपन्नस्य इत्यत्र प्रज्ञया सर्वज्ञव्यासप्रज्ञया अभिपन्नस्य प्राप्तस्य कृतस्येत्यर्थः ।
+
+पर्वानुक्रमणं पूर्वं द्वितीयं पर्वसङ्ग्रहः इत्यत्र पौष्यादिभविष्यत्पर्वान्तशतपर्वणां अनुक्रमणं क्रमेण निरूपणं पूर्वं पूर्वं क्रियमाणम् । पर्वसङ्ग्रहः तत्तत्पर्वसु प्रतिपाद्यप्रमेयाणां सङ्ग्रहः सङ्क्षेपेण निरूपणं क्रियत इति यत् तत् द्वितीयं, पर्वानुक्रमणादुपरितनमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1076,6 +1272,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'The first parva is called Anukramanika; the second, Sangraha; then Paushya; then Pauloma; the Astika; then Adivansavatarana. Then comes the Sambhava of wonderful and thrilling incidents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1092,6 +1293,12 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 अत्र केवलस्य सोपाख्यानस्य च भारतस्य स्मरणे आद्ययोः पर्वणोस्तात्पर्यं पौष्यादि त्रयस्य तूक्तमेवेति पर्व पञ्चकतात्पर्यमुक्तम् । तत्रास्तीके कर्मप्राधान्यमुक्तं तत्कर्मिणो देवभावं प्राप्यापीह जन्म लभन्ते । इत्यादावंशावतरणमुक्तं षष्ठे । अंशावतारणं देवानां भूमौ भागशोवतरणम् आदिः प्रथमं पर्वेत्यर्थः । तेन पूर्वोक्ता सूतप्रतिज्ञा सङ्गच्छते सम्भवे । अत्र लब्धजन्मनामपि न तेषां नियमेन स्वर्गतिः । किन्तु सर्पनागादितामसयोनिप्राप्तिरपि कर्मवशाद्भवतीत्युक्तं सप्तमे । तत्राप्यर्थार्थिनो बन्धूनप्यन्यायेन घ्नन्तीति जातुषे दर्शितमष्टमे । तथा कामुकाः स्त्रियो बन्धूनपि घातयन्तीत्यविश्वसनीयास्ता इति हैडिम्बे नवमे दर्शितम् । श्वशूकरभक्ष्यस्यापि शरीरस्यार्थे परप्राणानपि पामराः प्रत्यहमाददते इति बकवधे दशमे सूचितम् । ततः कष्टतरां गतिं तमः प्रधानाः प्राणिनः प्राप्नुवन्तीति प्रबन्धेन परीक्ष्य लोकान् कर्मचितान् ब्राह्मणो निर्वेदमायान्नास्त्यकृतः कृतेनेति श्रुत्यर्थ उपबृंहितः । एवमग्रेऽपि तत्तदाख्यानतात्पर्योन्नयनेन राजसानां सात्विकानां च गतिः परीक्षणीया । अग्रे प्रतिप्रकरणं वक्ष्यमाणत्वादिह ग्रन्थविस्तरभयान्न प्रपञ्च्यते ॥४२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पौष्यं पौलोममास्तीकम् इत्यत्र पौलोमं पुलोमा नाम भृगुऋषेः पत्नी तत्सम्बन्धि पौलोमम् । आदिवंशावतारणम् । ततः सम्भव-  
+पूर्वोक्तमद्भुतं देवनिर्मितम् इत्यत्र ततः आस्तीकपर्वानन्तरं आदिवंशावतारणं आदिवंशश्च अवतारणं च आदिवंशावतारणे इति प्राग्द्वन्द्वसमासः । ऽतदा निष्क्षत्रिये लोके भार्गवेण कृते सति । ब्राह्मणान् क्षत्रिया राजन् गर्भार्थिन्योऽभिचक्रमुःऽ इत्यादिनोक्तो भार्गवरामात् सकलक्षत्रसंहारे जाते सति पुनः क्षत्रियस्त्रीषु ब्राह्मणेभ्यो जातो यः क्षत्रियवंशः स एक आदिवंशः । ऽततो ब्रह्मर्षिवंशेषु पार्थिवर्षिकुलेषु च । जज्ञिरे राजशार्दूल यथाकामं दिवौकसःऽ इत्यादिनोक्तं यद्देवानामंशावतरणमिदमेकमंशावतारणम् । ऽहन्त ते कथयिष्यामिऽ इत्यारभ्य ऽअत्र वंशः समाप्यतेऽ इत्यत्र समाप्तितो देवादीनां च दानवादीनां यो वंशः अयमपर आदिवंशः । ऽश्रोतुमिच्छामि तत्त्वेन मानुषेषु महात्मनाम् । जन्म कर्म च भूतानामेतेषामानुपू‌र्वशःऽ इत्यत्र मानुषेषु भूतानां जातानाम् एतेषां पूर्वोक्तानां देवादीनामित्यारभ्योक्तं, ऽइति देवासुराणां ते गन्धर्वाप्सरसां तथा । अंशावतरणं राजन्ऽ इत्यत्र समापितं तेषामेव दानवानां देवानां च एकैकांशेन यद्भुमाववतरणमिदमपरमंशावतरणम् । एवं द्विविधावादिवंशौ द्विविधे चावतारणे यत्र क्रमेणानुवर्ण्येते तदादिवंशावतारणमिति सम्भवपर्वणः विशेषणम् । न तु तदपि पर्वान्तरम् । देवनिर्मितं व्यासरूपिणा साक्षाद्देवेन नारायणेनैव निर्मितम् । अस्याः सम्भवपर्वकथायाः वध्यानां दैत्यानां घातकानां देवानां च कथारूपत्वेन अतिपुण्यकथात्वद्योतनाय विशेषणत्रयमिदम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1103,6 +1310,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then comes Jatugrihadaha (setting fire to the house of lac) and then Hidimbabadha (the killing of Hidimba) parvas; then comes Baka-badha (slaughter of Baka) and then Chitraratha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1119,6 +1331,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 चैत्ररथम् अङ्गारपर्णचरितं पर्व ॥४३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पर्व चैत्ररथं तथा इत्यत्र चित्ररथाख्यगन्धर्वकथाकथकं चैत्ररथं पर्व ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1130,6 +1347,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The next is called Swayamvara (selection of husband by Panchali), in which Arjuna by the exercise of Kshatriya virtues, won Draupadi for wife. Then comes Vaivahika (marriage).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1152,6 +1374,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then comes Viduragamana (advent of Vidura), Rajyalabha (acquirement of kingdom), Arjuna-banavasa (exile of Arjuna) and Subhadra-harana (the carrying away of Subhadra).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1186,6 +1413,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After these come Harana-harika, Khandava-daha (the burning of the Khandava forest) and Maya-darsana (meeting with Maya the Asura architect).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुभद्राहरणादूर्ध्वं ज्ञेया हरणहारिका ।  
@@ -1201,6 +1433,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 हरणं दायः पारिबर्हमिति यावत् । तस्य हारिकासमानयनं खाण्डवदाहो मयदर्शन चैकैकं पर्व ॥४६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सुभद्राहरणादूर्ध्वं ज्ञेयं हरणहारितम् इत्यत्र हरेरिदं हारि तस्य भावः हारिता, हरणस्य सुभद्राहरणस्य हारिता हरिसम्बन्धिता हर्य्यनुकूलतेति यावत्; हरणे सति हारितं पलायितं अन्वागतबलं वा, महायुद्धकरणेऽपि सकलयादवानामङ्गेषु शरघाताकरणेन हरणस्य हारिता मनोहारिता वा, कन्यया सह, ह्रियत इति व्युत्पत्त्या हरणस्य कन्याधनस्य हारिता इन्द्रप्रस्थं प्रति नेतृता यत्र प्रतिपाद्यते तत्पर्व हरणहारितमित्युच्यते । ऽहारिकम्ऽ इति पाठे हरणस्य कन्याधनस्य हारः हरणं यत्र निरूप्यते तद्धरणहारिकमिति । तच्च सुभद्राहरणात् सुभद्राहरणाख्यपर्वणः ऊर्ध्वं ज्ञेयमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1212,6 +1449,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then come Sabha, Mantra, Jarasandha, Digvijaya (general campaign).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1228,6 +1470,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 सभापर्व सभारचनं पर्व । मन्त्रो राजसूयार्थं मन्त्रणम् ॥४७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मन्त्रपर्व ततः परम् इत्यत्र मन्त्रपर्व राजसूयादेरालोचनपर्वत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1240,6 +1487,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After Digvijaya come Raja-suyaka, Arghyaviharana (the robbing of the Arghya) and Sisupala-badha (the killing of Sisupala).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्व दिग्विजयादूर्ध्वं राजसूयिकमुच्यते ।  
@@ -1249,6 +1501,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर राजसूय, अर्घाभिहरण और शिशुपाल-वधपर्व कहे गये हैं॥४८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततोऽर्घ्याहरणं पर्व इत्यत्र अर्घ्याहरणं {@१@}अग्रपूजायां कृष्णस्यार्घ्याद्याहरणं पर्व ।
 </details>
 </details>
 
@@ -1261,6 +1518,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After these, Dyuta (gambling), Anudyuta (subsequent to gambling), Aranyaka, and Krimira-badha (destruction of Krimira).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1283,6 +1545,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 अनुद्यूतं पुनर्द्यूतम् ॥४९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनुद्यूतमतः परम् इत्यत्र द्वितीयवारं कृतं द्यूतम् अनुद्यूतम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1294,6 +1561,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Arjuna-vigamana (the travels of Arjuna), Kairati. In the last hath been described the battle between Arjuna and Mahadeva in the guise of a hunter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1322,6 +1594,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After this Indra-lokavigamana (the journey to the regions of Indra); then that mine of religion and virtue, the highly pathetic Nalopakhyana (the story of Nala).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रलोकाभिगमनं पर्व ज्ञेयमतः परम्।  
@@ -1349,6 +1626,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After this last, Tirtha-yatra or the pilgrimage of the wise prince of the Kurus, the death of Jatasura, and the battle of the Yakshas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीर्थयात्रा ततः पर्व कुरुराजस्य धीमतः।  
@@ -1358,6 +1640,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर बुद्धिमान् कुरुराजका तीर्थयात्रापर्व, जटासुरवधपर्व और उसके बाद यक्षयुद्धपर्व है॥५२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुरुराजस्य धीमतः इत्यत्र कुरुराजोऽर्जुनः । यक्षयुद्धमतः परम् इत्यत्र यक्षयुद्धं भीमादीनां यक्षवाक्योल्लङ्घनेन जलपाने सति यक्षकोपेन भूमौ निप्तनं, धर्मराजस्य वाग्युद्धं वा ।
 </details>
 </details>
 
@@ -1370,6 +1657,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the battle with the Nivata-kavachas, Ajagara, and Markandeya-Samasya (meeting with Markandeya).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1402,6 +1694,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the meeting of Draupadi and Satyabhama, Ghoshayatra, Mirga-Swapna (dream of the deer). Then the story of Brihadaranyaka and then Aindradrumna. Then Draupadi-harana (the abduction of Draupadi), Jayadratha-bimoksana (the release of Jayadratha).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवादश्च ततः पर्व द्रौपदीसत्यभामयोः।  
@@ -1421,6 +1718,14 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 ऐन्द्रद्युम्नमित्यत्र क्रमो न विवक्षितः । सङ्ख्यायां तात्पर्यात् । समास्यान्तर्गतं चेदं पर्व॥५५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पर्व प्रायोपवेशनम् इत्यत्र लज्जया दुर्योधनप्रायोपवेशनम् ।
+
+व्रीहिद्रोणकमाख्यानम् इत्यत्र द्रोणकं प्रस्थविशेषः । व्रीहीणां  
+द्रोणकं मुद्गलेन दुर्वाससे दीयमानं यत्र प्रतिपाद्यते तद्व्रीहिद्रोणकमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1432,6 +1737,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the story of 'Savitri' illustrating the great merit of connubial chastity. After this last, the story of 'Rama'. The parva that comes next is called 'Kundala-harana' (the theft of the ear-rings). That which comes next is 'Aranya' and then 'Vairata'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1457,6 +1767,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the entry of the Pandavas and the fulfilment of their promise (of living unknown for one year).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुण्डलाहरणं पर्व ततः परमिहोच्यते।  
@@ -1473,6 +1788,12 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 कुण्डलाहरणं कर्णस्य । आरणेयम् अरणीहरणं ब्राह्मणस्य । धर्मेण प्रवेशो विराटनगरे । समयस्य प्रतिज्ञातस्य प्राक् प्रवेशाद्यर्थस्य ॥५७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुण्डलाहरणात्तत्र इत्यत्र इन्द्रेण कर्णस्य कुण्डलाहरणात् प्रतिपादितादेकं पर्वेत्यर्थः ।  
+आरणेयं तत इत्यत्र मृगरूपेण यमेन ब्राह्मणस्यारणीभाण्डहरणम् आरणेयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1484,6 +1805,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the destruction of the 'Kichakas', then the attempt to take the kine (of Virata by the Kauravas). The next is called the marriage of Abhimanyu with the daughter of Virata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1506,6 +1832,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 अभिमन्योः अर्जुनपुत्रस्य ॥५८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कीचकानां वधं पर्व इत्यत्र ‘षष्ठ्या आक्रोशः’ इति वचनात् कीचकानां वधो यत्र प्रतिपाद्यते तत्कीचकानां वधमित्यलुक्समासः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1521,6 +1852,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The next you must know is the most wonderful parva called Udyoga. The next must be known by the name of 'Sanjaya-yana' (the arrival of Sanjaya). Then comes 'Prajagara' (the sleeplessness of Dhritarashtra owing to his anxiety). Then Sanatsujata, in which are the mysteries of spiritual philosophy. Then 'Yanasaddhi', and then the arrival of Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1555,6 +1891,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the story of 'Matali' and then of 'Galava'. Then the stories of 'Savitri', 'Vamadeva', and 'Vainya'.
+
+Then the story of 'Jamadagnya and Shodasarajika'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानसन्धिस्ततः पर्व भगवद्यानमेव च।  
@@ -1580,6 +1923,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 भगवद्यानं कौरवान् प्रति ॥६१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यानसन्धिः इत्यत्र द्रुपदपुरोहितस्य सन्ध्यर्थं यानं यानसन्धिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1591,6 +1939,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the arrival of Krishna at the court, and then Bidulaputrasasana. Then the muster of troops and the story of Sheta. Then, must you know, comes the quarrel of the high-souled Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1613,6 +1966,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the march to the field of the troops of both sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1640,6 +1998,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The next hath been called numbering the Rathis and Atirathas. Then comes the arrival of the messenger Uluka which kindled the wrath (of the Pandavas). The next that comes, you must know, is the story of Amba. Then comes the thrilling story of the installation of Bhishma as commander-in-chief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1683,6 +2046,12 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 अभिषेचनं सैनापत्ये॥६६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कीर्त्यते चापत्रोपाख्यानम् इत्यत्र अपगतं त्रं रक्षकं यस्य तदपत्रं सेनानायकसहितं विप्रवैश्यशूद्राख्यवर्णत्रयसैन्यं, तस्य जयो नाभूदिति विप्रस्य सेनापत्येऽभिषेचनं च यत्र दुर्योधनेन कीर्त्यते तदपश्रोपाख्यानम् ।  
+श्वेतस्य वासुदेवस्य इत्यत्र श्वेतस्य राज्ञो बहुकथाश्रयं वासुदेवस्योपाख्यानमित्यर्थः । यद्वा श्वेतस्य बलरामस्य, वासुदेवस्य च बहुकथाश्रयमुपाख्यानमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1694,6 +2063,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The next is called the creation of the insular region Jambu; then Bhumi; then the account about the formation of islands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1710,6 +2084,12 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 जम्बूखण्डविनिर्माणं जम्बूद्वीपसन्निवेशः भूमिपर्वण्येव द्वीपविस्तारकीर्तनम् ॥६७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जम्बूषण्डविनिर्माणम् इत्यत्र जम्बूषण्डस्य जम्बूद्वीपस्य विनिर्माणं करणं यत्र सञ्जयेन धृतराष्ट्राय वर्ण्यते तज्जम्बूषण्डविनिर्माणम् ।  
+भूमिपर्व तत इत्यत्र भूगोलं वर्णयत्पर्व भूमिपर्वेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1721,6 +2101,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then comes the 'Bhagavat-gita'; and then the death of Bhishma. Then the installation of Drona; then the destruction of the 'Sansaptakas'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1743,6 +2128,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the death of Abhimanyu; and then the vow of Arjuna (to slay Jayadratha). Then the death of Jayadratha, and then of Ghatotkacha. Then, must you know, comes the story of the death of Drona of surprising interest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1771,6 +2161,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The next that comes is called the discharge of the weapon called Narayana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणवधः पर्व विज्ञेयं लोमहर्षणम्।  
@@ -1792,6 +2187,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, you know, is Karna, and then Salya. Then comes the immersion in the lake, and then the encounter (between Bhima and Duryodhana) with clubs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1820,6 +2220,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then comes Saraswata, and then the descriptions of holy shrines, and then genealogies. Then comes Sauptika describing incidents disgraceful (to the honour of the Kurus).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सारस्वतं ततः पर्व तीर्थवंशानुकीर्तनम्।  
@@ -1829,6 +2234,12 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर सारस्वतपर्व है, जिसमें तीर्थों और वंशोंका वर्णन किया गया है। इसके बाद है अत्यन्त बीभत्स सौप्तिकपर्व॥७२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सारस्वतं तत इत्यत्र सरः अगाधस्थलं क्वचित् क्वचिद्यस्यां सा सर-  
+स्वती, नाम्ना च प्रत्यक्संरस्वती तत्सम्बन्धिनी कथा यत्रोच्यते तत्सारस्वतम् । सरस्वत्याः सम्बन्धि सारस्वतम् ।
 </details>
 </details>
 
@@ -1841,6 +2252,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then comes the 'Aisika' of harrowing incidents.
+
+Then comes 'Jalapradana' oblations of water to the manes of the deceased, and then the wailings of the women.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1869,6 +2287,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The next must be known as 'Sraddha' describing the funeral rites performed for the slain Kauravas. Then comes the destruction of the Rakshasa Charvaka who had assumed the disguise of a Brahmana (for deceiving Yudhishthira).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्राद्धपर्व ततो ज्ञेयं कुरूणामौर्ध्वदेहिकम्।  
@@ -1896,6 +2319,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the coronation of the wise Yudhishthira. The next is called the 'Grihapravibhaga'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आभिषेचनिकं पर्व धर्मराजस्य धीमतः।  
@@ -1912,6 +2340,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 आभिषेचनिकं पर्व धर्मराजसर्य धीमतः।  
 प्रविभागो गृहाणां च पर्वोक्तं तदनन्तरम्॥७५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुरुराजस्य धीमत इत्यत्र कुरुराजस्य धर्मराजस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1923,6 +2356,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then comes 'Santi', then 'Rajadharmanusasana', then 'Apaddharma', then 'Mokshadharma'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1951,6 +2389,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those that follow are called respectively 'Suka-prasna-abhigamana', 'Brahma-prasnanusana', the origin of 'Durvasa', the disputations with Maya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुकप्रश्नाभिगमनं ब्रह्मप्रश्नानुशासनम् ।  
@@ -1977,6 +2420,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The next is to be known as 'Anusasanika'. Then the ascension of Bhishma to heaven. Then the horse-sacrifice, which when read purgeth all sins away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2005,6 +2453,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The next must be known as the 'Anugita' in which are words of spiritual philosophy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽऽश्वमेधिकं पर्व सर्वपापप्रणाशनम् ।  
@@ -2027,6 +2480,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those that follow are called 'Asramvasa', 'Puttradarshana' (meeting with the spirits of the deceased sons), and the arrival of Narada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्व चाश्रमवासाख्यं पुत्रदर्शनमेव च।  
@@ -2036,6 +2494,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसके बाद आश्रमवासिक, पुत्रदर्शन और तदनन्तर नारदागमनपर्व कहे गये हैं॥८०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुत्रदर्शनमेव च इत्यत्र पुत्रदर्शनं धृतराष्ट्रस्य व्यासप्रसादान्मृतदुर्योधनादीनां दर्शनम् ।
 </details>
 </details>
 
@@ -2048,6 +2511,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The next is called 'Mausala' which abounds with terrible and cruel incidents. Then comes 'Mahaprasthanika' and ascension to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2070,6 +2538,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then comes the Purana which is called Khilvansa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2097,6 +2570,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this last are contained 'Vishnuparva', Vishnu's frolics and feats as a child, the destruction of 'Kansa', and lastly, the very wonderful 'Bhavishyaparva' (in which there are prophecies regarding the future).
+
+The high-souled Vyasa composed these hundred parvas of which the above is only an abridgement: having distributed them into eighteen, the son of Suta recited them consecutively in the forest of Naimisha as follows:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2177,6 +2657,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'In the Adi parva are contained Paushya, Pauloma, Astika, Adivansavatara, Samva, the burning of the house of lac, the slaying of Hidimba, the destruction of the Asura Vaka, Chitraratha, the Swayamvara of Draupadi, her marriage after the overthrow of rivals in war, the arrival of Vidura, the restoration, Arjuna's exile, the abduction of Subhadra, the gift and receipt of the marriage dower, the burning of the Khandava forest, and the meeting with (the Asura-architect) Maya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समासो भारतस्यायमत्रोक्तः पर्वसंग्रहः ।  
@@ -2211,6 +2696,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 तत्र कस्मिन्महापर्वणि कत्यवान्तरपर्वाणि तेषु च के केऽर्थाः प्रतिपाद्याः । एकैकस्मिन्महापर्वणि श्लोकसङ्ख्या च का इत्येतद्वक्तुमुपक्रमते । समास इति । अयं बुद्धिस्थोऽनुक्रमण्यध्यायः । स च भारतस्य समासः सङ्क्षेपपर्वेत्यर्थः । अत्र प्रस्तुते द्वितीयेऽध्याये पर्वसङ्ग्रहः । एवं पौष्यादिभिश्च मयदर्शनान्तैः सप्तदशभिश्चैवमेकोनविंशत्या पर्वभिरादिपर्व । आदित्वं चास्य न प्राथम्यात्किन्तु सर्वेषामादिरुत्पत्तिरिंह कीर्त्यत इति । एवं सभादीनामपि सञ्ज्ञा तत्तदेकैकार्थप्राधान्याद्बोध्या । अत्रायं सङ्ग्रहः । “आदौ सभारण्यविराटउद्यमे भीष्मे गुरौ सूर्यजशल्यसौप्तिके । स्त्रीशान्तिदानाश्वमखाश्रमस्थितौ मौसल्ययानद्युगमे खिलेषु च" पर्वाणिधृ १८ त्यङ्क ९ नृप १६ वार्धी ४ ट् ११ धी ५ मै ८ क १ केट् ४ त्रि ३ धीः ५ वार्द्धी ४ दु १ द्वि २ त्रि ३ भू १ भू १ भू १ ग्रामा ३ श्चेति शतं क्रमादीति ॥८५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समासो भारतस्य इत्यत्र समासः सङ्कोचेन कथनम् । पर्वणि पर्वणि विद्यमानकथायाः सङ्ग्रहो यत्र स पर्वसङ्ग्रह इति समासस्य विशेषणम् । पर्वपर्वस्थकथायाः सङ्कोचेन कथनमिति यावत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2224,6 +2714,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Paushya parva treats of the greatness of Utanka, and the Pauloma, of the sons of Bhrigu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2251,6 +2746,12 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 शास्त्रोल्लङ्घनतो वह्निपुलोमानाववापतुः । शापमृत्यू इति पुनः पौलोमे तुर्य ईरितम् । लोकान्मन्त्रान्महेन्द्राच्च ब्राह्मणे वीर्यमद्भुतम् । तक्षको येन खे तस्थावित्यास्तीकेऽनुवर्णितम् । अन्याय्यमपि मात्रोक्तं सद्यो यो नानुतिष्ठति । तं भस्मीकुर्वते विप्रावेदश्चाहिगणं यथा ॥ मिथ्यावादेन ये दासीकृतास्तत्सन्ततिः स्वकाम् ॥ सन्ततिं नाशयत्येव गरुत्मानिव पन्नगान् आयुर्हानिर्महान् शोको हिंसायां चाति सम्भ्रमः ॥ रुरोरिव भवन्त्येव दारसक्तस्य दुर्मतेः । प्रजया पैतृकमृणं छेतुं दारान् करोति चेत् ॥ तदा जरत्कारुरिव कार्यान्ते प्रव्रजेद्गृहात् ॥९०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उदङ्कस्योपवर्णितम् इत्यत्र उदङ्कस्य उदङ्कनामकऋषेः ।  
+श्लोकाग्रं च सहस्रस्य इत्यत्र श्लोकाग्रं श्लोकप्रमाणम् । २ऽअग्रं पुरःशिखामानश्रेष्ठादिषु फलादिषुऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2270,6 +2771,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Astika describes the birth of Garuda and of the Nagas (snakes), the churning of the ocean, the incidents relating to the birth of the celestial steed Uchchaihsrava, and finally, the dynasty of Bharata, as described in the Snake-sacrifice of king Janamejaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2323,6 +2829,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Sambhava parva narrates the birth of various kings and heroes, and that of the sage, Krishna Dwaipayana: the partial incarnations of deities, the generation of Danavas and Yakshas of great prowess, and serpents, Gandharvas, birds, and of all creatures; and lastly, of the life and adventures of king Bharata--the progenitor of the line that goes by his name--the son born of Sakuntala in the hermitage of the ascetic Kanwa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैत्यानां दानवानां च यक्षाणां च महौजसाम्।  
@@ -2355,6 +2866,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This parva also describes the greatness of Bhagirathi, and the births of the Vasus in the house of Santanu and their ascension to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2403,6 +2919,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this parva is also narrated the birth of Bhishma uniting in himself portions of the energies of the other Vasus, his renunciation of royalty and adoption of the Brahmacharya mode of life, his adherence to his vows, his protection of Chitrangada, and after the death of Chitrangada, his protection of his younger brother, Vichitravirya, and his placing the latter on the throne: the birth of Dharma among men in consequence of the curse of Animondavya; the births of Dhritarashtra and Pandu through the potency of Vyasa's blessings (?) and also the birth of the Pandavas; the plottings of Duryodhana to send the sons of Pandu to Varanavata, and the other dark counsels of the sons of Dhritarashtra in regard to the Pandavas; then the advice administered to Yudhishthira on his way by that well-wisher of the Pandavas--Vidura--in the mlechchha language--the digging of the hole, the burning of Purochana and the sleeping woman of the fowler caste, with her five sons, in the house of lac; the meeting of the Pandavas in the dreadful forest with Hidimba, and the slaying of her brother Hidimba by Bhima of great prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजोंऽशानां च सम्पातो भीष्मस्याप्यत्र सम्भवः।  
@@ -2423,6 +2944,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 क्षेत्रवीजे विना द्रोणधृष्टद्युम्नवपुर्जनिः । केवलात्कर्मण इतिप्रोक्तं सम्भवपर्वणि ॥१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रसूतिर्वरदानजा इत्यत्र शूद्रयोनावपि व्यासस्य पुत्रो भवेति वरदानाज्जाता प्रसूतिः ।
 </details>
 </details>
 
@@ -2507,6 +3033,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 अविश्वास्याः स्त्रियः कामाद्धातयन्त्यपि बान्धवान् । इति दर्शितवान्व्यासो हिडिम्बवधपर्वणि ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सुरङ्गोपक्रमक्रिया इत्यत्र सुरङ्गो नाम लाक्षागृहे भूमिं खनित्वा अन्तर्मार्गकरणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2522,6 +3053,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The birth of Ghatotkacha; the meeting of the Pandavas with Vyasa and in accordance with his advice their stay in disguise in the house of a Brahmana in the city of Ekachakra; the destruction of the Asura Vaka, and the amazement of the populace at the sight; the extra-ordinary births of Krishna and Dhrishtadyumna;
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2539,6 +3075,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 यस्मिन्गेहे पुरे वापि वसेत्पुण्यतमो जनः । उपकुर्यात्तमित्येवमुक्तं बकवधेऽपि च ॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अज्ञातचर्या पाण्डूनाम् इत्यत्र एकचक्रनगरे ब्राह्मणवेषेण स्वस्वरूपमाच्छाद्य सञ्चरणम् ।
 </details>
 </details>
 
@@ -2593,6 +3134,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+the departure of the Pandavas for Panchala in obedience to the injunction of Vyasa, and moved equally by the desire of winning the hand of Draupadi on learning the tidings of the Swayamvara from the lips of a Brahmana; victory of Arjuna over a Gandharva, called Angaraparna, on the banks of the Bhagirathi, his contraction of friendship with his adversary, and his hearing from the Gandharva the history of Tapati, Vasishtha and Aurva. This parva treats of the journey of the Pandavas towards Panchala, the acquisition of Draupadi in the midst of all the Rajas, by Arjuna, after having successfully pierced the mark; and in the ensuing fight, the defeat of Salya, Kama, and all the other crowned heads at the hands of Bhima and Arjuna of great prowess; the ascertainment by Balarama and Krishna, at the sight of these matchless exploits, that the heroes were the Pandavas, and the arrival of the brothers at the house of the potter where the Pandavas were staying; the dejection of Drupada on learning that Draupadi was to be wedded to five husbands; the wonderful story of the five Indras related in consequence; the extraordinary and divinely-ordained wedding of Draupadi; the sending of Vidura by the sons of Dhritarashtra as envoy to the Pandavas; the arrival of Vidura and his sight to Krishna; the abode of the Pandavas in Khandava-prastha, and then their rule over one half of the kingdom;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गारपर्णं निर्जित्य गङ्गाकूलेऽर्जुनस्तदा ।  
@@ -2617,6 +3163,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 सूर्यस्य कन्यान्तपतीं नष्टं राज्यं च लब्धवान् । वसिष्ठस्य प्रसादेन राजा संवरणो यथा । वसिष्ठस्य शतं पुत्रान्नाशयामास कौशिकः । नैनं बबाधिरे ब्रह्महत्यास्तास्तपसो बलात् ॥ प्राज्ञः खलार्दितो देहं सन्त्यक्षति न तु क्षमाम् । न शशाप वसिष्ठो हि पुत्रघ्नमपिकौशिकम् ॥ कौशिके क्रौर्यतपसी राधेये शौर्यभीरुते । खले च वाचि माधुर्यं बीजसंस्कारसङ्करात् ॥ ब्राह्मणो गर्भसंस्थोऽपि माननीय मनीषिणाम् । और्वो हि मातुरूरुस्थः क्षत्रमन्धमचीकरत् ॥१२॥
 
 लोकवेदविरोधेऽपि मातुर्वाक्यं न लङ्घयेत् । इत्येकस्यां रेमिऽरेमी पञ्चेत्युक्तं स्वयंवरे ॥ ननु वेदविरुद्धेयमेकस्या बहुभर्तृता । नैकस्यै बहवो नैका द्वौ पती इति च श्रुती ॥ ' नैकस्यै बहवः सह पतय इति तस्मान्नैका द्वौ पती विन्दते' इति च श्रुतिविशेषः । 'अग्नीन्पञ्चक्रमात्प्राप्य हव्यमेति मनुष्यताम् । अग्नयस्त्वग्निरर्कः क्ष्मा पुरुषो योषिदित्यपि ॥ अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते । आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाः ॥ द्रोणोवह्निचतुष्कोत्थो योषिदग्नेरभावतः । अग्नित्रयोत्थितासीता भूत्थापित्रोरभावतः ॥ अग्निद्वयोत्थिता देवा न स्पृशन्ति क्षितिं हिते । देवजाः पार्थ माद्रेया भूपुमग्निविवर्जिताः । क्षिप्तमात्रं हविर्वह्नौ मिथुनत्वमुपागतम् । एकाग्निजावतः पुत्रौ द्रुपदस्य सुराधिकौ ॥ सर्वे सर्वात्मका देवा विरजोवयवा यतः । सर्वे एव समाः सर्वेऽनन्ता इति हि वेदगीः ॥ न तेषां व्यभिचारोस्ति न चेत्सूर्ययमौ कथम् । पितापुत्रौ सतीं कुन्तीमुपेयातां सुरोत्तमौ ॥ द्रौपदीं देवजां पार्था देवजा यदि भुञ्जते । न तेषामत्र दोषोऽस्ति देवा एव हि ते स्वयम् ॥ श्रूयते न हि वै देवान् पापं गच्छति सर्वथा । तस्माद्यज्ञैर्देवभावं प्रार्थयीत निरेनसम् ॥ एतद्वैवाहिके व्यासो नानाख्यानोपबृंहणैः । दर्शयामास लोकानां संशयस्यापनुत्तये ॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तापत्यमथ वासिष्ठम् इत्यत्र तापत्यं तपती नाम कुरुवंशमूलीभूतकुरोर्माता तत्सम्बन्ध्युपाख्यानं तापत्यम् ।
 </details>
 </details>
 
@@ -2674,6 +3225,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 पञ्चेन्द्राणामुपाख्यानमत्रैवाद्भुतमुच्यते।  
 द्रौपद्या देवविहीतो विवाहश्चाप्यमानुषः॥११७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्रौपद्या दैवविहितो विवाहश्चाप्यमानुष इत्यत्र अमानुषः मानुषागोचरो दैवविहितो विवाहः प्रतिवासरं कन्यायाः, प्रतिदिनं यो विवाहः स इत्यर्थः । प्रसिद्धद्रौपदीविवाहस्य मनुष्यकृतत्वेन मनुष्यगोचरत्वेन चामानुषत्वदैवविहितत्वयोरयोगाद्दैनन्दिन एवायं विवाहः । यद्वा दौपद्या एकस्त्रीत्वदर्शनान्मानुषाणामयोग्यतया भातः देवैस्तस्या एव दिव्यदृष्ट्या पञ्चस्त्रीत्वदर्शनात् विहितश्च प्राथमिक एव विवाहः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2719,6 +3275,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+the fixing of turns by the sons of Pandu, in obedience to the injunction of Narada, for connubial companionship with Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खाण्डवप्रस्थवासश्च तथा राज्यार्धसर्जनम् ।  
@@ -2750,6 +3311,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In like manner hath the history of Sunda and Upasunda been recited in this. This parva then treats of the departure of Arjuna for the forest according to the vow, he having seen Draupadi and Yudhishthira sitting together as he entered the chamber to take out arms for delivering the kine of a certain Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुन्दोपसुन्दयोस्तद्वदाख्यानं परिकीर्तितम् ।  
@@ -2769,6 +3335,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 एकात्मानोऽपि भिद्यन्ते स्त्रीभिः सुन्दोपसुन्दवत् । तस्मात्सख्युरपि स्त्रीभिर्न सम्भाषेत बुद्धिमान् । विप्रार्थान्पालयेज्ज्ञात्वाप्यापदं द्वादशाब्दिकीम् । इति दर्शितवान् व्यास आर्जुन्या तीर्थयात्रया॥१२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उलूप्या सह सङ्गम इत्यत्र उलूपी नाम नागकन्यका ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2784,6 +3355,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This parva then describes Arjuna's meeting on the way with Ulupi, the daughter of a Naga (serpent); it then relates his visits to several sacred spots; the birth of Vabhruvahana; the deliverance by Arjuna of the five celestial damsels who had been turned into alligators by the imprecation of a Brahmana, the meeting of Madhava and Arjuna on the holy spot called Prabhasa; the carrying away of Subhadra by Arjuna, incited thereto by her brother Krishna, in the wonderful car moving on land and water, and through mid-air, according to the wish of the rider; the departure for Indraprastha, with the dower; the conception in the womb of Subhadra of that prodigy of prowess, Abhimanyu; Yajnaseni's giving birth to children; then follows the pleasure-trip of Krishna and Arjuna to the banks of the Jamuna and the acquisition by them of the discus and the celebrated bow Gandiva; the burning of the forest of Khandava;
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2902,6 +3478,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+the rescue of Maya by Arjuna, and the escape of the serpent,--and the begetting of a son by that best of Rishis, Mandapala, in the womb of the bird Sarngi. This parva is divided by Vyasa into two hundred and twenty-seven chapters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षेर्मन्दपालस्य शाङ्ग‌र्या तनयसम्भवः ।  
@@ -2922,6 +3503,12 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 पित्र्यादृणादमुक्तस्य सकलं सुकृतं वृथा । वियोनावप्यतः पुत्रान् जनयेन्मन्दपालवत् । शार्ङ्गकान्स्वतपोरक्षन्नागं मातार्जुनोमयम् । भवाग्निं ततुकामेतिस्त्रोनतान् शरणं व्रजेत् ॥२९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महर्षेर्मन्दपालस्य शाङ्ग्य तनयसम्भव इत्यत्र शाङ्ग नाम काकाः कोकिला इतिवत् बहुसन्तानवन्तः पक्षिषु जातिविशेषाः । शाङ्गस्य  
+पक्षिणः पत्नी शार्ङ्गी । पूर्वजन्मनि मन्दपालाख्यऋषिर्बहुसन्तानलाभाय स्वयमपि शार्ङ्गो भूत्वा जरितानाम्न्यां शार्ङ्गजातौ जातायां पक्षिण्यां पुत्रानजनयदिति कथां सङ्ग्रहीतुं शार्ङ्ग्या तनयसम्भव इत्युक्तम् । ‘स्वार्थे कप्रत्ययः’ इति वचनात् शार्ङ्गका इति च तत्र कथिताः ।
 </details>
 </details>
 
@@ -2956,6 +3543,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These two hundred and twenty-seven chapters contain eight thousand eight hundred and eighty-four slokas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2994,6 +3586,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The second is the extensive parva called Sabha or the assembly, full of matter. The subjects of this parva are the establishment of the grand hall by the Pandavas; their review of their retainers; the description of the lokapalas by Narada well-acquainted with the celestial regions; the preparations for the Rajasuya sacrifice; the destruction of Jarasandha; the deliverance by Vasudeva of the princes confined in the mountain-pass; the campaign of universal conquest by the Pandavas; the arrival of the princes at the Rajasuya sacrifice with tribute; the destruction of Sisupala on the occasion of the sacrifice, in connection with offering of arghya; Bhimasena's ridicule of Duryodhana in the assembly; Duryodhana's sorrow and envy at the sight of the magnificent scale on which the arrangements had been made; the indignation of Duryodhana in consequence, and the preparations for the game of dice; the defeat of Yudhishthira at play by the wily Sakuni; the deliverance by Dhritarashtra of his afflicted daughter-in-law Draupadi plunged in the sea of distress caused by the gambling, as of a boat tossed about by the tempestuous waves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वितीयं तु सभापर्व बहुवृत्तान्तमुच्यते।  
@@ -3016,6 +3613,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 ततः शतगुणा ब्राह्मी लभ्या विष्णोः समर्चनात् । इत्युक्त्या नारदः पार्थं यज्ञेशार्चामचीकरत् । बहूनां यो वधेयतस्तं छलेनापि निर्दहेत् । जरासन्धवधेनैतद्दर्शितं मुनिना मुने ॥३३॥
 
 वित्तार्जनं मखायैव महतामिति दर्शयन् । ऊचे दिग्विजयादूर्ध्वं राजसूयक्रतुक्रियाम् ॥३४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किङ्कराणां च दर्शनम् इत्यत्र सभास्थितधर्मराजकैङ्कर्यार्थं नानादेशादागतानां ऋषीणां राज्ञां द्युलोकादागतानां गन्धर्वाणां किन्नराणां अप्सरसां च तस्यां सभायामेव परितो दर्शनं किङ्कराणां दर्शनम् । मूलरूपविवक्षया ऋषयोऽपि किङ्करा इति भावः ।  
+मैत्रेयशापोत्सर्गश्च विदुरस्य प्रवास हिस् नम् इति कथाद्वयं पाण्डववनगमनानन्तरं धृतराष्ट्रसभायामिति ज्ञेयम् ।  
+तत्किर्मीरवधाख्यानम् इत्यत्र तस्मिन् काम्यकवने यः किर्मीरवधस्तत्किर्मीरवधाख्यानं, मूले, कृतमित्यर्थः ।
 </details>
 </details>
 
@@ -3112,6 +3716,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The endeavours of Duryodhana to engage Yudhishthira again in the game; and the exile of the defeated Yudhishthira with his brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र द्यूतार्णवे मग्नां द्रौपदीं नौरिवार्णवात्।  
@@ -3167,6 +3776,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These constitute what has been called by the great Vyasa the Sabha Parva. This parva is divided into seventh-eight sections, O best of Brahmanas, of two thousand, five hundred and seven slokas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3244,6 +3858,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then comes the third parva called Aranyaka (relating to the forest) This parva treats of the wending of the Pandavas to the forest and the citizens, following the wise Yudhishthira, Yudhishthira's adoration of the god of day; according to the injunctions of Dhaumya, to be gifted with the power of maintaining the dependent Brahmanas with food and drink: the creation of food through the grace of the Sun: the expulsion by Dhritarashtra of Vidura who always spoke for his master's good; Vidura's coming to the Pandavas and his return to Dhritarashtra at the solicitation of the latter; the wicked Duryodhana's plottings to destroy the forest-ranging Pandavas, being incited thereto by Karna; the appearance of Vyasa and his dissuasion of Duryodhana bent on going to the forest; the history of Surabhi; the arrival of Maitreya; his laying down to Dhritarashtra the course of action; and his curse on Duryodhana; Bhima's slaying of Kirmira in battle; the coming of the Panchalas and the princes of the Vrishni race to Yudhishthira on hearing of his defeat at the unfair gambling by Sakuni; Dhananjaya's allaying the wrath of Krishna; Draupadi's lamentations before Madhava; Krishna's cheering her; the fall of Sauva also has been here described by the Rishi; also Krishna's bringing Subhadra with her son to Dwaraka; and Dhrishtadyumna's bringing the son of Draupadi to Panchala; the entrance of the sons of Pandu into the romantic Dwaita wood; conversation of Bhima, Yudhishthira, and Draupadi;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धौम्योपदेशात् तिग्मांशुप्रसादादन्नसम्भवः ।  
@@ -3282,6 +3901,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+the coming of Vyasa to the Pandavas and his endowing Yudhishthira with the power of Pratismriti; then, after the departure of Vyasa, the removal of the Pandavas to the forest of Kamyaka; the wanderings of Arjuna of immeasurable prowess in search of weapons; his battle with Mahadeva in the guise of a hunter; his meeting with the lokapalas and receipt of weapons from them; his journey to the regions of Indra for arms and the consequent anxiety of Dhritarashtra; the wailings and lamentations of Yudhishthira on the occasion of his meeting with the worshipful great sage Brihadaswa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3478,6 +4102,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here occurs the holy and highly pathetic story of Nala illustrating the patience of Damayanti and the character of Nala.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गमनं काम्यके चापि व्यासे प्रतिगते ततः।  
@@ -3497,6 +4126,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the acquirement by Yudhishthira of the mysteries of dice from the same great sage; then the arrival of the Rishi Lomasa from the heavens to where the Pandavas were, and the receipt by these high-souled dwellers in the woods of the intelligence brought by the Rishi of their brother Arjuna staving in the heavens; then the pilgrimage of the Pandavas to various sacred spots in accordance with the message of Arjuna, and their attainment of great merit and virtue consequent on such pilgrimage; then the pilgrimage of the great sage Narada to the shrine Putasta; also the pilgrimage of the high-souled Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3522,6 +4156,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here is the deprivation of Karna of his ear-rings by Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3618,6 +4257,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 स्वर्गे प्रवृत्तिः स्वर्गीयवृत्तान्तः ॥६३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वर्गे प्रवृत्तिः इत्यत्र अर्जुनस्य स्वर्गे प्रवृत्तिरिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3650,6 +4294,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here also is recited the sacrificial magnificence of Gaya;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुलस्त्यतीर्थयात्रा च नारदेन महर्षिणा।  
@@ -3672,6 +4321,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+then the story of Agastya in which the Rishi ate up the Asura Vatapi, and his connubial connection with Lopamudra from the desire of offspring.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगस्त्यमपि चाख्यानं यत्र वातापिभक्षणम्।  
@@ -3692,6 +4346,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ऋषेरगस्त्यस्य ॥६७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लोपामुद्राभिगमनम् इत्यत्र लोपामुद्रा नामागत्यपत्नी १ऽअगस्त्यः कुम्भसम्भवः । मैत्रावरुणिरस्यैव लोपामुद्रा सधर्मिणीऽ इत्यमरः ।
 </details>
 </details>
 
@@ -3734,6 +4393,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the story of Rishyasringa who adopted Brahmacharya mode of life from his very boyhood; then the history of Rama of great prowess, the son of Jamadagni, in which has been narrated the death of Kartavirya and the Haihayas; then the meeting between the Pandavas and the Vrishnis in the sacred spot called Prabhasa; then the story of Su-kanya in which Chyavana, the son of Bhrigu, made the twins, Aswinis, drink, at the sacrifice of king Saryati, the Soma juice (from which they had been excluded by the other gods), and in which besides is shown how Chyavana himself acquired perpetual youth (as a boon from the grateful Aswinis).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्तवीर्यवधो यत्र हैहयानां च वर्ण्यते।  
@@ -3774,6 +4438,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 देवत्वं देवतानां हि ब्राह्मण्याच्च्यवनो यतः । शर्यातियज्ञे नासत्यौ कृतवान्सोमपायिनौ । सोमस्य पीतं पानं तद्वन्तौ सोमपीतिनौ ॥१७०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सौकन्यकमुपाख्यानम् इत्यत्र सुकन्या नाम शर्यातिनृपतेः पुत्री, तत्सम्बन्धि सौकन्यकम् ।
 </details>
 </details>
 
@@ -3820,6 +4489,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 पुत्रेण पशुभूतेन याजको नरकं याति न याज्यः पापमाचरन् जन्तुं हत्वा सोमकाय शतं पुत्रान्ददद्यथा ॥७२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जन्तूपाख्यानमत्रैव इत्यत्र जन्तुर्नाम सोमकाख्यनृपतेः पुत्रः, तस्योपाख्यानं जन्तूपाख्यानम् । अत्र अरण्यपर्वणि । यत्र पुत्रेण प्राग्जातेन जन्तुनामकेनायजत् स सोमकस्तस्य पुत्रस्य वपामुद्धृत्य वपया होमे क्रियमाणे तद्धूमाघ्राणमात्रेण शतपत्नीनां गर्भे सति मृतजन्तुज्येष्ठकं पुत्रशतं लेभ इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3851,6 +4525,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 अजिज्ञासत् परीक्षितवान् उत्कृत्यापि स्वमांसानि दत्वा वाप्यखिलं वपुः । शिबिः कपोतमिव च त्रायेत शरणागतम् ॥७३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इन्द्राग्नी यत्र धर्मश्च इत्यत्र शिबिं नृपं जिज्ञासन्तौ श्येनकपोतरूपाविन्द्राग्नी यत्र प्रतिपादितौ, धर्मः शरणागतपरिपालनाख्यधर्मश्च प्रतिपादितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3865,6 +4544,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then hath been described the history of king Mandhata; then the history of prince Jantu; and how king Somaka by offering up his only son (Jantu) in sacrifice obtained a hundred others; then the excellent history of the hawk and the pigeon; then the examination of king Sivi by Indra, Agni, and Dharma; then the story of Ashtavakra, in which occurs the disputation, at the sacrifice of Janaka, between that Rishi and the first of logicians, Vandi, the son of Varuna; the defeat of Vandi by the great Ashtavakra, and the release by the Rishi of his father from the depths of the ocean.
+
+Then the story of Yavakrita, and then that of the great Raivya: then the departure (of the Pandavas) for Gandhamadana and their abode in the asylum called Narayana; then Bhimasena's journey to Gandhamadana at the request of Draupadi (in search of the sweet-scented flower).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3887,6 +4573,12 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 नैयायिकानां मुख्येन युक्तिरेव बलीयसी । न तु श्रुतिरिति मन्यमानेन ॥७५॥
 
 सागरं प्राप्तं सागरं गतं पितरं कहोडम् । ऋषिः अष्टावक्रः । न वेद्यं युक्तितो लभ्यं न च वेद्यो गुरुं विना । अष्टावक्रयवक्रीतकथाभ्यामेतदीरितम् ॥७६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अष्टावक्रीयमत्रैव इत्यत्र अष्टावक्राख्य ऋषिः तत्सम्बन्ध्युपाख्यानमष्टावक्रीयम् । यत्र उपाख्याने बन्दिनः जनकराजस्य स्तुतिपाठकान् विजित्य सागरं प्राप्तं सागरे निपातितं पितरं कहोऌअनामानं ऋषिरष्टावक्रो लब्धवान् । वरुणसुतः कश्चिद्विद्वान् बन्दी जनकराजस्य द्वारि  
+स्थित्वाऽऽगतान् ब्राह्मणान् प्रति धर्मं पृच्छति । उत्तरदानेऽसमर्थान् विप्रान् समुद्रजले निक्षिपति । एवमष्टावक्रपितुः कहोऌअस्यापि पराजये सति तं समुद्रजले निक्षिप्तवान् । ततोऽष्टावक्रः स्वयमागत्य प्रश्नानामुत्तरं दत्वा बन्दिनं पराभाव्य तेनोदके निपातितं, स्वपुत्रे तस्मिन्नेव बन्दिनि प्रीत्या वरुणेनाविहिंसितं च स्वपितरं कहोऌअं अन्यांश्च विप्रान् तन्मुखेनैव लब्धवानिति वक्ष्यमाणकथायाः सङ्ग्रहोऽयम् ।
 </details>
 </details>
 
@@ -3927,6 +4619,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 सौगन्धिकार्थे कल्हारार्थे 'सौगन्धिकं तु कल्हारे पद्मरागेपिकत्तृणे' इति मेदिनी । नलिनीं पुष्करिणीम् । अधर्षयत् आकुलीकृतवान् ॥७८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यत्र मन्दारपुष्पार्थ इत्यत्र मन्दान् आ समन्तात् रमयतीति मन्दारं सौगन्धिकम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3960,6 +4657,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhima's meeting on his way, in a grove of bananas, with Hanuman, the son of Pavana of great prowess; Bhima's bath in the tank and the destruction of the flowers therein for obtaining the sweet-scented flower (he was in search of); his consequent battle with the mighty Rakshasas and the Yakshas of great prowess including Hanuman; the destruction of the Asura Jata by Bhima; the meeting (of the Pandavas) with the royal sage Vrishaparva; their departure for the asylum of Arshtishena and abode therein: the incitement of Bhima (to acts of vengeance) by Draupadi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4041,6 +4743,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then is narrated the ascent on the hills of Kailasa by Bhimasena, his terrific battle with the mighty Yakshas headed by Hanuman; then the meeting of the Pandavas with Vaisravana (Kuvera), and the meeting with Arjuna after he had obtained for the purpose of Yudhishthira many celestial weapons; then Arjuna's terrible encounter with the Nivatakavachas dwelling in Hiranyaparva, and also with the Paulomas, and the Kalakeyas; their destruction at the hands of Arjuna; the commencement of the display of the celestial weapons by Arjuna before Yudhishthira, the prevention of the same by Narada; the descent of the Pandavas from Gandhamadana;
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4128,6 +4835,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+the seizure of Bhima in the forest by a mighty serpent huge as the mountain; his release from the coils of the snake, upon Yudhishthira's answering certain questions; the return of the Pandavas to the Kamyaka woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमोक्षयद् यत्र चैनं प्रश्नानुक्त्वा युधिष्ठिरः।  
@@ -4199,6 +4911,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here is described the reappearance of Vasudeva to see the mighty sons of Pandu; the arrival of Markandeya, and various recitals, the history of Prithu the son of Vena recited by the great Rishi; the stories of Saraswati and the Rishi Tarkhya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवादश्च सरस्वत्यास्तार्क्ष्यर्षेः सुमहात्मनः ।  
@@ -4218,6 +4935,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After these, is the story of Matsya; other old stories recited by Markandeya; the stories of Indradyumna and Dhundhumara; then the history of the chaste wife; the history of Angira, the meeting and conversation of Draupadi and Satyabhama; the return of the Pandavas to the forest of Dwaita; then the procession to see the calves and the captivity of Duryodhana; and when the wretch was being carried off, his rescue by Arjuna; here is Yudhishthira's dream of the deer;
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4274,6 +4996,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+then the re-entry of the Pandavas into the Kamyaka forest, here also is the long story of Vrihidraunika.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4351,6 +5078,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here also is recited the story of Durvasa; then the abduction by Jayadratha of Draupadi from the asylum; the pursuit of the ravisher by Bhima swift as the air and the ill-shaving of Jayadratha's crown at Bhima's hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्वाससोऽप्युपाख्यानमत्रैव परिकीर्तितम् ।  
@@ -4401,6 +5133,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here is the long history of Rama in which is shown how Rama by his prowess slew Ravana in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामायणमुपाख्यानमत्रैव बहुविस्तरम् ।  
@@ -4425,6 +5162,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here also is narrated the story of Savitri; then Karna's deprivation by Indra of his ear-rings; then the presentation to Karna by the gratified Indra of a Sakti (missile weapon) which had the virtue of killing only one person against whom it might be hurled; then the story called Aranya in which Dharma (the god of justice) gave advice to his son (Yudhishthira); in which, besides is recited how the Pandavas after having obtained a boon went towards the west.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4466,6 +5208,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 कर्णो दाता पात्रमिन्द्रो देयं स्वात्मसमं धनम् । शक्त्या विनिमयात्तज्जो धर्मो नाभ्यभवद्रिपुम् । आरणेयम् अरणीहरणम् । धर्मेण मृगरूपिणा । सर्वत्र चोदितार्थानामुपसंहारवर्णनम् । आरणेये धर्मपार्थसंवादव्याजतः कृतम् ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आरणेयमुपाख्यानम् इत्यत्र ‘यत्र धर्मानुशासनम्’ इति पाठे स्पष्टोऽर्थः । ‘यत्र धर्मोन्वगात्सुतम्’ इति पाठे विभक्तिव्यत्यासेन सुतं धर्मसुतः युधिष्ठिरः, धर्मः धर्मं मृगरूपं स्वपितरं, अन्वगात् अरणीभाण्डलाभायान्वगमदिति योजना । यद्वा धर्मो यक्षरूपी मृगरूपी यमः, सुतं स्वसुतं युधिष्ठिरं, अन्वगात् वरान् प्रदातुमनुकूलरूपोऽगात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4477,6 +5224,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These are all included in the third Parva called Aranyaka, consisting of two hundred and sixty-nine sections.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4505,6 +5257,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The number of slokas is eleven thousand, six hundred and sixty-four.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकादशसहस्राणि श्लोकानां षट् शतानि च।  
@@ -4526,6 +5283,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The extensive Parva that comes next is called Virata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4599,6 +5361,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandavas arriving at the dominions of Virata saw in a cemetery on the outskirts of the city a large shami tree whereon they kept their weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च प्रवृत्तिस्तैर्लब्धा पाण्डवानां महात्मनाम्।  
@@ -4664,6 +5431,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here hath been recited their entry into the city and their stay there in disguise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समस्ता यत्र पार्थेन निर्जिताः कुरवो युधि।  
@@ -4683,6 +5455,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the slaying by Bhima of the wicked Kichaka who, senseless with lust, had sought Draupadi; the appointment by prince Duryodhana of clever spies; and their despatch to all sides for tracing the Pandavas; the failure of these to discover the mighty sons of Pandu; the first seizure of Virata's kine by the Trigartas and the terrific battle that ensued; the capture of Virata by the enemy and his rescue by Bhimasena; the release also of the kine by the Pandava (Bhima); the seizure of Virata's kine again by the Kurus; the defeat in battle of all the Kurus by the single-handed Arjuna; the release of the king's kine; the bestowal by Virata of his daughter Uttara for Arjuna's acceptance on behalf of his son by Subhadra--Abhimanyu--the destroyer of foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4712,6 +5489,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These are the contents of the extensive fourth Parva--the Virata. The great Rishi Vyasa has composed in these sixty-seven sections. The number of slokas is two thousand and fifty.
+
+"Listen then to (the contents of) the fifth Parva which must be known as Udyoga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4746,6 +5530,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While the Pandavas, desirous of victory, were residing in the place called Upaplavya, Duryodhana and Arjuna both went at the same time to Vasudeva, and said, "You should render us assistance in this war." The high-souled Krishna, upon these words being uttered, replied, "O ye first of men, a counsellor in myself who will not fight and one Akshauhini of troops, which of these shall I give to which of you?" Blind to his own interests, the foolish Duryodhana asked for the troops; while Arjuna solicited Krishna as an unfighting counsellor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4848,6 +5637,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then is described how, when the king of Madra was coming for the assistance of the Pandavas, Duryodhana, having deceived him on the way by presents and hospitality, induced him to grant a boon and then solicited his assistance in battle; how Salya, having passed his word to Duryodhana, went to the Pandavas and consoled them by reciting the history of Indra's victory (over Vritra). Then comes the despatch by the Pandavas of their Purohita (priest) to the Kauravas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्रराजं च राजानमायान्तं पाण्डवान् प्रति।  
@@ -4884,6 +5678,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then is described how king Dhritarashtra of great prowess, having heard the word of the purohita of the Pandavas and the story of Indra's victory decided upon sending his purohita and ultimately despatched Sanjaya as envoy to the Pandavas from desire for peace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैचित्रवीर्यस्य वचः समादाय पुरोधसः।  
@@ -4913,6 +5712,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here hath been described the sleeplessness of Dhritarashtra from anxiety upon hearing all about the Pandavas and their friends, Vasudeva and others. It was on this occasion that Vidura addressed to the wise king Dhritarashtra various counsels that were full of wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा च पाण्डवान् यत्र वासुदेवपुरोगमान्।  
@@ -4934,6 +5738,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was here also that Sanat-sujata recited to the anxious and sorrowing monarch the excellent truths of spiritual philosophy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4959,6 +5768,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the next morning Sanjaya spoke, in the court of the King, of the identity of Vasudeva and Arjuna. It was then that the illustrious Krishna, moved by kindness and a desire for peace, went himself to the Kaurava capital, Hastinapura, for bringing about peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5016,6 +5830,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then comes the rejection by prince Duryodhana of the embassy of Krishna who had come to solicit peace for the benefit of both parties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्याख्यानं च कृष्णस्य राज्ञा दुर्योधनेन वै।  
@@ -5056,6 +5875,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here hath been recited the story of Damvodvava; then the story of the high-souled Matuli's search for a husband for his daughter: then the history of the great sage Galava; then the story of the training and discipline of the son of Bidula.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षेश्चापि चरितं कथितं गालवस्य वै।  
@@ -5075,6 +5899,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the exhibition by Krishna, before the assembled Rajas, of his Yoga powers upon learning the evil counsels of Duryodhana and Karna; then Krishna's taking Karna in his chariot and his tendering to him of advice, and Karna's rejection of the same from pride.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5116,6 +5945,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 अनुमन्त्रितः उपजापितः उपायपूर्वं भेदपूर्वम् । शौटीर्यात् गर्वात् । अपि त्रैलोक्यराज्यस्य हेतोर्विश्वस्तमाश्रितम् । न त्यजेद्देहनाशेऽपीत्युक्तं कर्णोपजापतः॥३६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उपायपूर्वं शौण्डः स्यात् इत्यत्र सामाद्युपायपूर्वं सर्वोऽपि लोकः शौण्डः नीतिकुशलः स्यादिति लोकशिक्षार्थं कृष्णेन कर्णोऽनुमन्त्रित इति योजना । ‘उपायपूर्वं शौण्डीयान्’ इति पाठे अतिशयेन शौण्डः शौण्डीयानिति कृष्णस्यैव विशेषणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5125,6 +5959,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the return of Krishna, the chastiser of enemies from Hastinapura to Upaplavya, and his narration to the Pandavas of all that had happened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5152,6 +5991,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was then that those oppressors of foes, the Pandavas, having heard all and consulted properly with each other, made every preparation for war.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तस्य वचनं श्रुत्वा मन्त्रयित्वा च यद्धितम्।  
@@ -5177,6 +6021,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then comes the march from Hastinapura, for battle, of foot-soldiers, horses, charioteers and elephants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5224,6 +6073,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 निन्दन्त्यसन्तोऽपि सतो बैडालव्रतिका इति । युधिष्ठिरमिवोलूक इत्यूचे बादरायणः ॥४०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+श्वो भाविनि महायुद्धे दूतस्तु क्रूरवादिना इत्यत्र ‘क्रूरं वद’ इति वादिना दुर्योधनेन ।
 </details>
 </details>
 
@@ -5306,6 +6160,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the tale of the troops by both parties. Then the despatch by prince Duryodhana of Uluka as envoy to the Pandavas on the day previous to the battle. Then the tale of charioteers of different classes. Then the story of Amba. These all have been described in the fifth Parva called Udyoga of the Bharata, abounding with incidents appertaining to war and peace. O ye ascetics, the great Vyasa hath composed one hundred and eighty-six sections in this Parva. The number of slokas also composed in this by the great Rishi is six thousand, six hundred and ninety-eight.
+
+"Then is recited the Bhishma Parva replete with wonderful incidents. In this hath been narrated by Sanjaya the formation of the region known as Jambu. Here hath been described the great depression of Yudhishthira's army, and also a fierce fight for ten successive days. In this the high-souled Vasudeva by reasons based on the philosophy of final release drove away Arjuna's compunction springing from the latter's regard for his kindred (whom he was on the eve of slaying). In this the magnanimous Krishna, attentive to the welfare of Yudhishthira, seeing the loss inflicted (on the Pandava army), descended swiftly from his chariot himself and ran, with dauntless breast, his driving whip in hand, to effect the death of Bhishma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः परं विचित्रार्थं भीष्मपर्व प्रचक्षते ॥ २४४ ॥  
@@ -5376,6 +6237,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this, Krishna also smote with piercing words Arjuna, the bearer of the Gandiva and the foremost in battle among all wielders of weapons. In this, the foremost of bowmen, Arjuna, placing Shikandin before him and piercing Bhishma with his sharpest arrows felled him from his chariot. In this, Bhishma lay stretched on his bed of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डिनं पुरस्कृत्य यत्र पार्थो महाधनुः।  
@@ -5395,6 +6261,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This extensive Parva is known as the sixth in the Bharata. In this have been composed one hundred and seventeen sections.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5422,6 +6293,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The number of slokas is five thousand, eight hundred and eighty-four as told by Vyasa conversant with the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5616,6 +6492,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then is recited the wonderful Parva called Drona full of incidents. First comes the installation in the command of the army of the great instructor in arms, Drona: then the vow made by that great master of weapons of seizing the wise Yudhishthira in battle to please Duryodhana; then the retreat of Arjuna from the field before the Sansaptakas, then the overthrow of Bhagadatta like to a second Indra in the field, with the elephant Supritika, by Arjuna; then the death of the hero Abhimanyu in his teens, alone and unsupported, at the hands of many Maharathas including Jayadratha; then after the death of Abhimanyu, the destruction by Arjuna, in battle of seven Akshauhinis of troops and then of Jayadratha; then the entry, by Bhima of mighty arms and by that foremost of warriors-in-chariot, Satyaki, into the Kaurava ranks impenetrable even to the gods, in search of Arjuna in obedience to the orders of Yudhishthira, and the destruction of the remnant of the Sansaptakas. In the Drona Parva, is the death of Alambusha, of Srutayus, of Jalasandha, of Shomadatta, of Virata, of the great warrior-in-chariot Drupada, of Ghatotkacha and others; in this Parva, Aswatthaman, excited beyond measure at the fall of his father in battle, discharged the terrible weapon Narayana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संशप्तकावशेषं च कृतं निःशेषमाहवे।  
@@ -5667,6 +6548,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the glory of Rudra in connection with the burning (of the three cities). Then the arrival of Vyasa and recital by him of the glory of Krishna and Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आग्नेयं कीर्त्यते यत्र रुद्रमाहात्म्यमुत्तमम्।  
@@ -5691,6 +6577,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the great seventh Parva of the Bharata in which all the heroic chiefs and princes mentioned were sent to their account. The number of sections in this is one hundred and seventy. The number of slokas as composed in the Drona Parva by Rishi Vyasa, the son of Parasara and the possessor of true knowledge after much meditation, is eight thousand, nine hundred and nine.
+
+"Then comes the most wonderful Parva called Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5728,6 +6621,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this is narrated the appointment of the wise king of Madra as (Karna's) charioteer. Then the history of the fall of the Asura Tripura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः परं कर्णपर्व प्रोच्यते परमाद्भुतम् ॥ २७० ॥  
@@ -5746,6 +6644,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 अतः परं कर्णपर्व प्रोच्यते परमाद्भुतम्॥२७०॥  
 सारथ्ये विनियोगश्च मद्रराजस्य धीमतः।  
 आख्यातं यत्र पौरामं त्रिपुरस्य निपातनम्॥२७१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आख्यानं यत्र पौराणाम् इत्यत्र पौराणां त्रिपुरवासिनामित्यर्थः ।
 </details>
 </details>
 
@@ -5773,6 +6676,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 प्रयाणे परुषश्चात्र संवादः कर्णशल्ययोः।  
 हंसकाकीयमाख्यानं तत्रैवाक्षेपसंहितम्॥२७२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हंसकाकीयमाख्यानम् इत्यत्र हंसकाकाभ्यां दूरगमनविषये विवादे कृते सति किञ्चित्कालं त्वरया गतः काकः पुनरशक्तः सन् वृक्षाग्रे निषसाद । हंसस्तु पूर्वमारभ्य शनैः शनैर्गच्छन् सुखेन मानससरोवरं प्रति जगाम । एवं गर्वी त्वं कर्ण ! आरब्धकार्यस्य नान्तं पश्यसि । अर्जुनस्तु नाहंवादी क्षमावानारब्धकार्यस्यान्तं सुखेन गमिष्यतीत्येकाक्षेपसंहितं हंसकाकयोः सम्बन्ध्याख्यानं हंसकाकीयम् । अत्रैव कर्णपर्वण्येव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5782,6 +6690,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the application to each other by Karna and Salya of harsh words on their setting out for the field, then the story of the swan and the crow recited in insulting allusion: then the death of Pandya at the hands of the high-souled Aswatthaman; then the death of Dandasena; then that of Darda; then Yudhishthira's imminent risk in single combat with Karna in the presence of all the warriors; then the mutual wrath of Yudhishthira and Arjuna; then Krishna's pacification of Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5802,6 +6715,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this Parva, Bhima, in fulfilment of his vow, having ripped open Dussasana's breast in battle drank the blood of his heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5833,6 +6751,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna slew the great Karna in single combat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5879,6 +6802,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Readers of the Bharata call this the eighth Parva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वैरथे यत्र पार्थेन हतः कर्णो महारथः।  
@@ -5905,6 +6833,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The number of sections in this is sixty-nine and the number of slokas is four thousand, nine hundred and sixty-tour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकोनसप्ततिः प्रोक्ता अध्यायाः कर्णपर्वणि।  
@@ -5930,6 +6863,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then hath been recited the wonderful Parva called Salya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5977,6 +6915,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After all the great warriors had been slain, the king of Madra became the leader of the (Kaurava) army. The encounters one after another, of charioteers, have been here described. Then comes the fall of the great Salya at the hands of Yudhishthira, the Just. Here also is the death of Sakuni in battle at the hands of Sahadeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6086,6 +7029,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 समवाये समये । 'युद्धान्ते तीर्थयात्रां यत्प्रब्रूते बादरायणः । तेन जानीमहे हिंसा धर्म्यापि दुरितप्रदा ॥२८६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सरस्वत्याश्च तीर्थानाम् इत्यत्र सरस्वत्याः प्रत्यक्संरस्वत्याः नद्याः, तीर्थानां तन्निकटस्थानां उपदेवनदीनदत्रितकूपादितीर्थानां पुण्यता परिकीर्तितेति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6096,6 +7044,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon only a small remnant of the troops remaining alive after the immense slaughter, Duryodhana went to the lake and creating for himself room within its waters lay stretched there for some time. Then is narrated the receipt of this intelligence by Bhima from the fowlers: then is narrated how, moved by the insulting speeches of the intelligent Yudhishthira, Duryodhana ever unable to bear affronts, came out of the waters. Then comes the encounter with clubs, between Duryodhana and Bhima; then the arrival, at the time of such encounter, of Balarama: then is described the sacredness of the Saraswati; then the progress of the encounter with clubs; then the fracture of Duryodhana's thighs in battle by Bhima with (a terrific hurl of) his mace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6131,6 +7084,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These all have been described in the wonderful ninth Parva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकोनषष्टिरध्यायाः पर्वण्यत्र प्रकीर्तिताः ।  
@@ -6157,6 +7115,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this the number of sections is fifty-nine and the number of slokas composed by the great Vyasa--the spreader of the fame of the Kauravas--is three thousand, two hundred and twenty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रीणि श्लोकसहस्राणि द्वे शते विंशतिस्तथा।  
@@ -6178,6 +7141,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then shall I describe the Parva called Sauptika of frightful incidents. On the Pandavas having gone away, the mighty charioteers, Kritavarman, Kripa, and the son of Drona, came to the field of battle in the evening and there saw king Duryodhana lying on the ground, his thighs broken, and himself covered with blood. Then the great charioteer, the son of Drona, of terrible wrath, vowed, 'without killing all the Panchalas including Drishtadyumna, and the Pandavas also with all their allies, I will not take off armour.' Having spoken those words, the three warriors leaving Duryodhana's side entered the great forest just as the sun was setting.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6228,6 +7196,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 दंशनं कवचम् ॥२९४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अविमोक्ष्यामि दंसनं इत्यत्र दंशनं कवचम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6237,6 +7210,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While sitting under a large banian tree in the night, they saw an owl killing numerous crows one after another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6265,6 +7243,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the sight of this, Aswatthaman, his heart full of rage at the thought of his father's fate, resolved to slay the slumbering Panchalas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6295,6 +7278,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And wending to the gate of the camp, he saw there a Rakshasa of frightful visage, his head reaching to the very heavens, guarding the entrance. And seeing that Rakshasa obstructing all his weapons, the son of Drona speedily pacified by worship the three-eyed Rudra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6347,6 +7335,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then accompanied by Kritavarman and Kripa he slew all the sons of Draupadi, all the Panchalas with Dhrishtadyumna and others, together with their relatives, slumbering unsuspectingly in the night. All perished on that fatal night except the five Pandavas and the great warrior Satyaki. Those escaped owing to Krishna's counsels, then the charioteer of Dhrishtadyumna brought to the Pandavas intelligence of the slaughter of the slumbering Panchalas by the son of Drona. Then Draupadi distressed at the death of her sons and brothers and father sat before her lords resolved to kill herself by fasting. Then Bhima of terrible prowess, moved by the words of Draupadi, resolved, to please her; and speedily taking up his mace followed in wrath the son of his preceptor in arms. The son of Drona from fear of Bhimasena and impelled by the fates and moved also by anger discharged a celestial weapon saying, 'This is for the destruction of all the Pandavas'; then Krishna saying. 'This shall not be', neutralised Aswatthaman's speech. Then Arjuna neutralised that weapon by one of his own.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6436,6 +7429,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 भीमसेनभयाद्यत्र दैवेनाभिप्रचोदितः।  
 अपाण्डवायेति रुषा द्रौणिरस्त्रमवासडदत्॥३०६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपाण्डवाय च रुषा इत्यत्र अपाण्डवाय अपाण्डवत्वाय ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6456,6 +7454,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 किंतु भगवान् श्रीकृष्णने अश्वत्थामाके रोषपूर्ण वचनको शान्त करते हुए कहा—_‘मैवम्’_ —‘पाण्डवोंका विनाश न हो।’ साथ ही अर्जुनने अपने दिव्यास्त्रद्वारा उसके अस्त्रको शान्त कर दिया॥३०७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मैवमित्यब्रवीत्कृष्ण इत्यत्र तद्वचः अश्वत्थाम्नः प्रतिज्ञारूपं वचनं शमयन् स्वसामर्थ्येन व्यर्थीकुर्वन् कृष्णः एवं मा न स्यादेव । सत्यसन्धस्य श्रीकृष्णस्य प्रतिज्ञाग्रे अश्वत्थाम्नः प्रतिज्ञा मिथ्यैवाभूदिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6465,6 +7468,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing the wicked Aswatthaman's destructive intentions, Dwaipayana and Krishna pronounced curses on him which the latter returned.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6476,6 +7484,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 उस समय पापात्मा द्रोणपुत्रके द्रोहपूर्ण विचारको देखकर द्वैपायन व्यास एवं श्रीकृष्णने अश्वत्थामाको और अश्वत्थामाने उन्हें शाप दिया। इस प्रकार दोनों ओरसे एक-दूसरेको शाप प्रदान किया गया॥३०८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृष्णद्वैपायनादीनां शापाच्चान्योन्यकारिता इत्यत्र शापात् ‘पूयशोणितगन्धाङ्गो भव’ इत्यादिरूपेणाश्वत्थाम्नि कृष्णकृतशापान्निमित्तात्, अनन्तरं वा, ल्यब्लोपनिमित्ता पञ्चमीति वचनात् तं शापमनुसृत्य वा, कृष्णद्वैपायनादीनां अन्योन्यकारिता अन्यस्य अन्येनैनापि करणं अन्योन्यकारिता नाम । एवञ्चान्यस्य कृष्णकृतशापस्यान्यैर्व्यासादिभिरपि कारिता अनुमत्या कर्तृता अन्योन्यकारितेत्युक्तं भवति । व्यासकृतानुमतौ नारदादीनामप्यन्तर्भावादादिपदं बहुवचनञ्च । लोके तु अन्यस्य घटस्य अन्यं पटं प्रति कारित्वं, पुनरन्यस्य तस्य पटस्य अन्यं घटं प्रति कारित्वं अन्योन्यकारित्वमित्यगत्या अन्योन्यपदयोरावृत्त्या योजना । इह तु लाघवत् अन्यस्यान्येनापि कारिता अन्योन्यकारिता । अतो नापूर्वमिदम् !
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6485,6 +7498,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Pandava then deprived the mighty warrior-in-chariot Aswatthaman, of the jewel on his head, and became exceedingly glad, and, boastful of their success, made a present of it to the sorrowing Draupadi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6517,6 +7535,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus the tenth Parva, called Sauptika, is recited. The great Vyasa hath composed this in eighteen sections.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वै दशामं पर्व सौप्तिकं समुदाहृतम्।  
@@ -6543,6 +7566,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The number of slokas also composed (in this) by the great reciter of sacred truths is eight hundred and seventy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्लोकानां कथितान्यत्र शतान्यष्टौ प्रसंख्यया।  
@@ -6562,6 +7590,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this Parva has been put together by the great Rishi the two Parvas called Sauptika and Aishika.
+
+"After this hath been recited the highly pathetic Parva called Stri, Dhritarashtra of prophetic eye, afflicted at the death of his children, and moved by enmity towards Bhima, broke into pieces a statue of hard iron deftly placed before him by Krishna (as substitute of Bhima).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6584,6 +7619,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 सौप्तिकैषीके आख्याने अत्र पर्वणि सम्बद्धे इत्यर्थः ॥३१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सौप्तिकैषीकसम्बन्ध इत्यत्र सुप्तौ कृतं धृष्टद्युम्नादीनां हननं सौप्तिकं, ऐषीकं इषीकायां प्रयुक्तं ब्रह्मास्त्रमैषीकं तयोः सम्बन्धः प्रतिपादकत्वं यस्मिंस्तत्तथोक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6597,6 +7637,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vidura, removing the distressed Dhritarashtra's affection for worldly things by reasons pointing to final release, consoled that wise monarch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6632,6 +7677,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then hath been described the wending of the distressed Dhritarashtra accompanied by the ladies of his house to the field of battle of the Kauravas. Here follow the pathetic wailings of the wives of the slain heroes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्य चात्रैव कौरवायोधनं तथा।  
@@ -6657,6 +7707,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the wrath of Gandhari and Dhritarashtra and their loss of consciousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विलापो वीरपत्नीनां यत्रातिकरुणः स्मृतः।  
@@ -6676,6 +7731,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the Kshatriya ladies saw those heroes,--their unreturning sons, brothers, and fathers,--lying dead on the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6702,6 +7762,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the pacification by Krishna of the wrath of Gandhari distressed at the death of her sons and grandsons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रपौत्रवधार्तायास्तथात्रैव प्रकीर्तिता ।  
@@ -6721,6 +7786,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the cremation of the bodies of the deceased Rajas with due rites by that monarch (Yudhishthira) of great wisdom and the foremost also of all virtuous men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6748,6 +7818,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then upon the presentation of water of the manes of the deceased princes having commenced, the story of Kunti's acknowledgment of Karna as her son born in secret. Those have all been described by the great Rishi Vyasa in the highly pathetic eleventh Parva. Its perusal moveth every feeling heart with sorrow and even draweth tears from the eyes. The number of sections composed is twenty-seven. The number of slokas is seven hundred and seventy-five.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तोयकर्मणि चारब्धे राज्ञामुदकदानिके ।  
@@ -6769,6 +7844,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 'अर्थार्थी वधमाप्नोति विलपन्ति च तस्त्रियः । तस्मादर्थं न लिप्सेत श्रेयोर्थी धार्तराष्ट्रवत् ॥ द्विनवाक्षौहिणीर्हत्वा लेमे राज्यं युधिष्ठिरः । एवं भूतक्षयेणैव भवत्यर्थः सतामपि ॥ बन्धूनपि नयेद्युद्धे स्वर्गं श्राद्धैश्च तर्पयेत् । इत्येवं निर्मलं क्षात्रं कर्मोक्तं तोयकर्मणि ॥३२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यद्यपि तोयकर्मणि सर्वेषाम् इत्यादिकं स्त्रीपर्वान्तिमाध्यायप्रमेयम् । तथापि सर्वेषां राज्ञामेवोदकदानं कृतम् । कृष्णशापाभिभूतचित्तेन कल्याविष्टेन अत एव कृष्णावमन्त्रा अश्वत्थाम्ना मृतस्यापि स्वपितुर्ब्राह्मणस्य जलदानाद्यौर्ध्वदेहिकं कर्म न कृतमिति सूचनार्थं प्रसङ्गादिह कथितम् । अत एवोपरितनस्त्रीपर्वार्थसङ्ग्रहेऽस्याकथनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6780,6 +7860,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Twelfth in number cometh the Santi Parva, which increaseth the understanding and in which is related the despondency of Yudhishthira on his having slain his fathers, brothers, sons, maternal uncles and matrimonial relations. In this Parva is described how from his bed of arrows Bhishma expounded various systems of duties worth the study of kings desirous of knowledge; this Parva expounded the duties relative to emergencies, with full indications of time and reasons. By understanding these, a person attaineth to consummate knowledge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6811,6 +7896,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mysteries also of final emancipation have been expatiated upon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6844,6 +7934,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the twelfth Parva the favourite of the wise. It consists of three hundred and thirty-nine sections, and contains fourteen thousand, seven hundred and thirty-two slokas.
+
+"Next in order is the excellent Anusasana Parva. In it is described how Yudhishthira, the king of the Kurus, was reconciled to himself on hearing the exposition of duties by Bhishma, the son of Bhagirathi. This Parva treats of rules in detail and of Dharma and Artha; then the rules of charity and its merits; then the qualifications of donees, and the supreme ride-regarding gifts. This Parva also describes the ceremonials of individual duty, the rules of conduct and the matchless merit of truth. This Parva showeth the great merit of Brahmanas and kine, and unraveleth the mysteries of duties in relation to time and place. These are embodied in the excellent Parva called Anusasana of varied incidents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6903,6 +8000,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this hath been described the ascension of Bhishma to Heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6966,6 +8068,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is the thirteenth Parva which hath laid down accurately the various duties of men. The number of sections, in this is one hundred and forty-six.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् त्रयोदशं पर्व धर्मनिश्चयकारकम्।  
@@ -6986,6 +8093,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The number of slokas is eight thousand.
+
+"Then comes the fourteenth Parva Aswamedhika.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्लोकानां तु सहस्राणि प्रोक्तान्यष्टौ प्रसंख्यया।  
@@ -7005,6 +8119,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this is the excellent story of Samvarta and Marutta. Then is described the discovery (by the Pandavas) of golden treasuries; and then the birth of Parikshit who was revived by Krishna after having been burnt by the (celestial) weapon of Aswatthaman. The battles of Arjuna the son of Pandu, while following the sacrificial horse let loose, with various princes who in wrath seized it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7045,6 +8164,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then is shown the great risk of Arjuna in his encounter with Vabhruvahana the son of Chitrangada (by Arjuna) the appointed daughter of the chief of Manipura. Then the story of the mongoose during the performance of the horse-sacrifice. This is the most wonderful Parva called Aswamedhika. The number of sections is one hundred and three. The number of slokas composed (in this) by Vyasa of true knowledge is three thousand, three hundred and twenty.
+
+"Then comes the fifteenth Parva called Asramvasika.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दग्धस्यास्त्राग्निना पूर्वं कृष्णात् संजीवनं पुनः।  
@@ -7084,6 +8210,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 संशयं प्राणान्तं गङ्गाशापमोक्षार्थं धनञ्जयो दर्शितः । ‘कृशेन श्रद्धया दत्तमत्यल्पमपि सज्जने । अश्वमेधाधिकं पुण्यं तत इत्याह नाकुले’ ॥४२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+संशयं चात्र जग्मिवान् इत्यत्र संशयं प्राणसंशयं, तथा मणिदर्शनं च उलूप्या पातालादानीतामृतसञ्जीवनमणेर्दर्शनं च जग्मिवानिति सम्बन्धः । वैष्णवं धर्मं, अयुध्यतः पितामहस्य भीष्मस्य हननेन जातपापस्य प्रायश्चित्तार्थं स्वपुत्रेण बभ्रुवाहेनैव वधो जात इति यत् इमं वैष्णवं विष्णुप्रीतिकरत्वात् वैष्णवं धर्मं चात्रैव उलूपी अर्जुनायाब्रवीत् । मरुद्दर्शनम् इत्यत्र अत्र यज्ञे मरुतां देवानां दर्शनं मरुद्दर्शनम् । पुनरप्यापर्वान्तं वैष्णवं धर्ममेव व्यासोऽस्मिन् पर्वणि सविस्तरमाचख्यौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7096,6 +8227,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this, Dhritarashtra, abdicating the kingdom, and accompanied by Gandhari and Vidura went to the woods. Seeing this, the virtuous Pritha also, ever engaged in cherishing her superiors, leaving the court of her sons, followed the old couple. In this is described the wonderful meeting through the kindness of Vyasa of the king (Dhritarashtra) with the spirits of his slain children, grand-children, and other princes, returned from the other world. Then the monarch abandoning his sorrows acquired with his wife the highest fruit of his meritorious actions. In this Parva, Vidura after having leaned on virtue all his life attaineth to the most meritorious state.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7137,6 +8273,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The learned son of Gavalgana, Sanjaya, also of passions under full control, and the foremost of ministers, attained, in the Parva, to the blessed state. In this, Yudhishthira the just met Narada and heard from him about the extinction of the race of Vrishnis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7204,6 +8345,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is the very wonderful Parva called Asramvasika. The number of sections in this is forty-two, and the number of slokas composed by Vyasa cognisant of truth is one thousand five hundred and six.
+
+"After this, you know, comes the Maushala of painful incidents.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विचत्वारिंशदध्यायाः पर्वैतदभिसंख्यया ।  
@@ -7241,6 +8389,12 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 इसीमें यह बात आयी है कि वे श्रेष्ठ यदुवंशी वीर क्षारसमुद्रके तटपर आपसके युद्धमें अस्त्र-शस्त्रोंके स्पर्शमात्रसे मारे गये। ब्राह्मणोंके शापने उन्हें पहले ही पीस डाला था॥३५४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शस्त्रस्पर्शहता युधि इत्यत्र शस्त्रसमानक्रूरैरकाख्यतृण(विशेष)स्पर्शहताः ।  
+आपाने पानगलिता इत्यत्र आ सम्यक् मद्यपाने सति तेन पानेन गलिताः दुर्बुद्धौ पतिताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7250,6 +8404,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this, those lion-hearted heroes (of the race of Vrishni) with the scars of many a field on their bodies, oppressed with the curse of a Brahmana, while deprived of reason from drink, impelled by the fates, slew each other on the shores of the Salt Sea with the Eraka grass which (in their hands) became (invested with the fatal attributes of the) thunder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7266,6 +8425,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 आपाने सुरापानस्थाने । पानकलिताः सुरापानेन वशीकृताः । एरकानिर्गन्थितृणम् ॥३५५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एरकारूपिभिः शस्त्रैः इत्यत्र एरकाः लवणसमुद्रतीरस्थक्रूरतृणविशेषाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7275,6 +8439,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this, both Balarama and Kesava (Krishna) after causing the extermination of their race, their hour having come, themselves did not rise superior to the sway of all-destroying Time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7300,6 +8469,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this, Arjuna the foremost among men, going to Dwaravati (Dwaraka) and seeing the city destitute of the Vrishnis was much affected and became exceedingly sorry.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7351,6 +8525,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then after the funeral of his maternal uncle Vasudeva the foremost among the Yadus (Vrishnis), he saw the heroes of the Yadu race lying stretched in death on the spot where they had been drinking. He then caused the cremation of the bodies of the illustrious Krishna and Balarama and of the principal members of the Vrishni race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरं वासुदेवस्य रामस्य च महात्मनः।  
@@ -7361,6 +8540,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 वहाँसे भगवान् श्रीकृष्ण, महात्मा बलराम तथा प्रधान-प्रधान वृष्णिवंशी वीरोंके शरीरोंको लेकर उन्होंने उनका संस्कार सम्पन्न किया॥३५९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शरीरं वासुदेवस्य इत्यत्र मोहार्थं कृष्णेन प्रदर्शितं प्राकृतशरीरम् । न तु विश्वम्भरस्वशरीरम् । तथा सति विश्वस्यापि दाहप्रसङ्गादिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7370,6 +8554,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then as he was journeying from Dwaraka with the women and children, the old and the decrepit--the remnants of the Yadu race--he was met on the way by a heavy calamity. He witnessed also the disgrace of his bow Gandiva and the unpropitiousness of his celestial weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7397,6 +8586,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing all this, Arjuna became despondent and, pursuant to Vyasa's advice, went to Yudhishthira and solicited permission to adopt the Sannyasa mode of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7428,6 +8622,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the sixteenth Parva called Maushala The number of sections is eight and the number of slokas composed by Vyasa cognisant of truth is three hundred and twenty.
+
+"The next is Mahaprasthanika, the seventeenth Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7494,6 +8695,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"In this, those foremost among men the Pandavas abdicating their kingdom went with Draupadi on their great journey called Mahaprasthana. In this, they came across Agni, having arrived on the shore of the sea of red waters. In this, asked by Agni himself, Arjuna worshipped him duly, returned to him the excellent celestial bow called Gandiva. In this, leaving his brothers who dropped one after another and Draupadi also, Yudhishthira went on his journey without once looking back on them. This the seventeenth Parva is called Mahaprasthanika. The number of sections in this is three. The number of slokas also composed by Vyasa cognisant of truth is three hundred and twenty.
+
+"The Parva that comes after this, you must know, is the extraordinary one called Svarga of celestial incidents. Then seeing the celestial car come to take him, Yudhishthira moved by kindness towards the dog that accompanied him, refused to ascend it without his companion. Observing the illustrious Yudhishthira's steady adherence to virtue, Dharma (the god of justice) abandoning his canine form showed himself to the king. Then Yudhishthira ascending to heaven felt much pain. The celestial messenger showed him hell by an act of deception. Then Yudhishthira, the soul of justice, heard the heart-rending lamentations of his brothers abiding in that region under the discipline of Yama. Then Dharma and Indra showed Yudhishthira the region appointed for sinners. Then Yudhishthira, after leaving the human body by a plunge in the celestial Ganges, attained to that region which his acts merited, and began to live in joy respected by Indra and all other gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7610,6 +8818,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is the eighteenth Parva as narrated by the illustrious Vyasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आप्लुत्याकाशगङ्गायां देहं त्यक्त्वा स मानुषम्।  
@@ -7633,6 +8846,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The number of slokas composed, O ascetics, by the great Rishi in this is two hundred and nine.
+
+"The above are the contents of the Eighteen Parvas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7665,6 +8885,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the appendix (Khita) are the Harivansa and the Vavishya. The number of slokas contained in the Harivansa is twelve thousand."
+
+These are the contents of the section called Parva-sangraha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7724,6 +8951,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sauti continued, "Eighteen Akshauhinis of troops came together for battle. The encounter that ensued was terrible and lasted for eighteen days. He who knows the four Vedas with all the Angas and Upanishads, but does not know this history (Bharata), cannot be regarded as wise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो विद्याच्चतुरो वेदान्‌ साङ्गोपनिषदो द्विजः।  
@@ -7749,6 +8981,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vyasa of immeasurable intelligence, has spoken of the Mahabharata as a treatise on Artha, on Dharma, and on Kama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थशास्त्रमिदं प्रोक्तं धर्मशास्त्रमिदं महत्।  
@@ -7768,6 +9005,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those who have listened to his history can never bear to listen to others, as, indeed, they who have listened to the sweet voice of the male Kokila can never hear the dissonance of the crow's cawing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7800,6 +9042,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the formation of the three worlds proceedeth from the five elements, so do the inspirations of all poets proceed from this excellent composition.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतिहासोत्तमादस्माज्जायन्ते कविबुद्धयः ।  
@@ -7821,6 +9068,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 लोकसन्धिवियस्त्रयः आध्यात्माधिभूताधिदैवानां सम्यग्विधयो रचनाः ॥३८५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लोकाः संविधयस्त्रय इत्यत्र सम्यग्विधिः निर्माणं विधिविहितकरणं वा येषु त इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7830,6 +9082,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O ye Brahman, as the four kinds of creatures (viviparous, oviparous, born of hot moisture and vegetables) are dependent on space for their existence, so the Puranas depend upon this history. As all the senses depend for their exercise upon the various modifications of the mind, so do all acts (ceremonials) and moral qualities depend upon this treatise. There is not a story current in the world but doth depend on this history, even as body upon the food it taketh.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7845,6 +9102,12 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 विषये देशे अन्तरित्यर्थः । पुराणम् अष्टादशभेदं पद्मादि । चतुर्विधाः जरायुजाण्डजस्वेदजोद्भिज्जाः॥३८६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अस्याख्यानस्य विषय इत्यत्र पुराणं मध्ये मध्ये भारतप्रशंसाकर्तृपुराणम् ।  
+१अन्तरिक्षस्य विषय इत्यत्र अन्तः द्यावापृथिव्योर्मध्ये ईक्ष्यत इत्य२न्तरिक्षः सूर्यः । चतुर्विधाः ब्राह्मणक्षत्रियवैश्यशूद्राः ।
 </details>
 </details>
 
@@ -7871,6 +9134,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 क्रियाः लौकिक्यो वैदिक्यश्च तासां गुणाः उत्कृष्टफलसाघनानि । अथवा क्रियाः दानध्यानादयः । गुणाः शमादयः मनसि इन्द्रियाणीवात्र सर्वे शास्त्रार्थाः प्रतिष्ठिता इत्यर्थः ॥८७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्रिया गुणानाम् इत्यत्र क्रिया नानाविधग्रन्थक्रिया तत्रत्यगुणानाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7880,6 +9148,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All poets cherish the Bharata even as servants desirous of preferment always attend upon masters of good lineage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7903,6 +9176,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even as the blessed domestic Asrama can never be surpassed by the three other Asramas (modes of life) so no poets can surpass this poem.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं कविवरैः सर्वैराख्यानमुपजीव्यते ।  
@@ -7922,6 +9200,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 विशेषणे अतिशयकरणे । अनेन ग्रन्थस्य सर्वोत्कृष्टत्वमुक्तम् ॥३९०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अभिजात इवेश्वर इत्यत्र अभितः जातः मत्स्यकूर्मादिरूपेणाविर्भूतः ईश्वरो नारायण इव । श्रीः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7933,6 +9216,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Ye ascetics, shake off all inaction. Let your hearts be fixed on virtue, for virtue is the one only friend of him that has gone to the other world. Even the most intelligent by cherishing wealth and wives can never make these their own, nor are these possessions lasting. The Bharata uttered by the lips of Dwaipayana is without a parallel; it is virtue itself and sacred. It destroyeth sin and produceth good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7962,6 +9250,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that listeneth to it while it is being recited hath no need of a bath in the sacred waters of Pushkara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -7996,6 +9289,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A Brahmana, whatever sins he may commit during the day through his senses, is freed from them all by reading the Bharata in the evening.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदह्ना कुरुते पापं ब्राह्मणस्त्विन्द्रियैश्चरन्।  
@@ -8027,6 +9325,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever sins he may commit also in the night by deeds, words, or mind, he is freed from them all by reading Bharata in the first twilight (morning).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् रात्रौ कुरुते पापं कर्मणा मनसा गिरा।  
@@ -8048,6 +9351,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that giveth a hundred kine with horns mounted with gold to a Brahmana well-posted up in the Vedas and all branches of learning, and he that daily listeneth to the sacred narrations of the Bharata, acquireth equal merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8072,6 +9380,13 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As the wide ocean is easily passable by men having ships, so is this extensive history of great excellence and deep import with the help of this chapter called Parva sangraha."
+
+Thus endeth the section called Parva-sangraha of the Adi Parva of the blessed Mahabharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

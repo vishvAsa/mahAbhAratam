@@ -42,6 +42,11 @@ title = "28 यथा नदीनाम्"
 
 11.28 - 11.29 These innumerable kings rush to their destruction in Your flaming mouths, even as many torrents of rivers flow towards the ocean and moths rush into a blazing fire.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Like unto the waters of rivers flowing rapidly seaward, so do these heroes of the human world pour into Thy blazing mouths.'
+</details>
 </details>
 
 </div>
@@ -100,9 +105,27 @@ and how; In answer Arjuna says:
 विशन्ति वक्त्राण्यभितः सर्वतो ज्वलन्ति। अभिविज्वलन्ति इति वा पाठः।
 </details>
 
+
 <details><summary>रामरायः - २८</summary>
 
 यथेति। कथं विशन्तीति धार्तराष्ट्रादय इति कर्तुःशेषः। यथा नदीनां बहवोऽम्बुवेगाः समुद्रमभिमुखा एव द्रवन्ति, तथाऽमी नरलोकवीरा अभिविज्ज्वलन्ति तव वक्त्राणि विशन्ति। समुद्रे नदीनामम्बुवेगा इव, तव वक्त्रेषु धार्तराष्ट्रादयो विशन्तीत्यर्थः। समुद्रस्थानीयं विराड्रूपं, नदीसङ्गमस्थलस्थानीयानि मुखानि, नदीजलस्थानीयास्तु धार्तराष्ट्रादय इति विवेकः॥२८॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+As many torrents of rivers flow direct towards the sea, so do these heroes in the world of men enter Thy flaming mouths.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यथेति । नरलोके मर्त्यलोके वीराः शूरा नरलोकवीरा भीष्मादयः । शिष्टः स्पष्टार्थः ।  
+किमर्थं वक्राणि प्रविशन्तीत्याकाङ्क्षायां प्रवेशनप्रयोजनं सदृष्टान्तमुपपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यथेति । यथा अनेकमार्गप्रवृत्तानां गङ्गाऽऽदिनदीनां बहवो ऽम्बुवेगाः प्रवाहाः समुद्राभिमुखाः सन्तः समुद्रमेव द्रवन्ति प्रविशन्ति, तथा ऽमी नरलोकवीराः ते भीष्मादयः अभितो विज्वलन्ति सर्वतः प्रदीन्यमानानि तव वक्त्राणि प्रविशन्ति ।  
+नदीदृष्टान्तेनाबुद्धिपूर्वकप्रवेशमुक्त्वा पतङ्गदृष्टान्तेन बुद्धिपूर्वकप्रवेशमाचष्टे—
 </details>
 </details>
 
@@ -120,6 +143,11 @@ and how; In answer Arjuna says:
 
 ॥11.28॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Just as the numerous currents of water of rivers run towards the sea alone, so do these warroirs of the mortal world enter the flaming mouths of Thine.
+</details>
 </details>
 
 </div>
@@ -135,6 +163,19 @@ and how; In answer Arjuna says:
 <details><summary>शङ्करनारायणः</summary>
 
 11.28 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+त्वत्तेजसा निहता नूनमेते  
+तथाहीमे त्वच्छरीरे प्रविष्टाः ।  
+यथा नदीनां बहवोऽम्बुवेगाः  
+समुद्रमेवाभिमुखा द्रवन्ति ॥ २९ ॥
+
+तथा तवामी नरलोकवीरा  
+विशन्ति वक्त्राण्यभितो ज्वलन्ति ।  
+यथा प्रदीप्तं ज्वलनं पतङ्गा  
+विशन्ति नाशाय समृद्धवेगाः ॥ ३० ॥
 </details>
 </details>
 
@@ -210,6 +251,16 @@ even so these heroes in the world of men enter Thy flaming mouths.
 so; तव Thy; अमी these; नरलोकवीराः heroes in the world of men; विशन्ति
 enter; वक्त्राणि mouths; अभिविज्वलन्ति flaming.Commentary Ami These warriors such as Bhishma. Arjuna is now seeing all these warriors,whom he did not wish to kill; rushing to death. His delusion has vanished. He thinks now This battle cannot be avoided. It has the sanction of the Supreme Lord. Why should I worry about the inevitable The Lord has already destroyed these warriors. I am only an instrument in His hands.
 No sin can touch me even if I kill them. This is a just cause also.Why and how do they enter Arjuna says --
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+As many currents of water from rivers flow towards the sea alone, even so do those heroes in the world of men enter Your mouths, flaming all round.
+</details>
+
+<details><summary>Telang</summary>
+
+As the many rapid currents of a river's waters run towards the sea alone, so do these heroes of the human world enter your mouths blazing all round.
 </details>
 </details>
 

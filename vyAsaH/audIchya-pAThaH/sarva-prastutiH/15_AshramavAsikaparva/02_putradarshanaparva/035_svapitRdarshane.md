@@ -51,6 +51,11 @@ _वैशम्पायनजी कहते हैं—_ कुरुश्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'King Dhritarashtra had never beheld his own sons. Obtaining eye-sight through the grace of the Rishi, he beheld, for the first time, O perpetuator of Kuru's race, those children of his that were very like his own self. That foremost of men, viz., the Kuru monarch, had learnt all the duties of kings, as also the Vedas and the Upanishadas, and had acquired certitude of understanding (from the same source). Vidura of great wisdom attained to high success through the power of his penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा राजधर्मांश्च ब्रह्मोपनिषदं तथा।  
@@ -79,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ कुरुश्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhritarashtra also attained to great success in consequence of having met the ascetic Vyasa.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +137,11 @@ _सौति कहते हैं—_ राजा जनमेजयके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'If Vyasa, disposed to grant me a boon, kindly show me my sire in that form which he had, clad as he used to be clad, and as old as he was when he departed from this world, I may then believe all that thou hast told me. Such a sight will be most agreeable to me. Indeed, I shall regard myself crowned with success. I shall have gained a certainty of conclusion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तद्रूपवयसमागतं नृपतिं दिवः ।  
@@ -146,6 +161,11 @@ _सौति कहते हैं—_ राजा जनमेजयके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O, let my wish be crowned with fruition through the grace of that foremost of Rishis.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +188,11 @@ _सौति कहते हैं—_ राजा जनमेजयके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti said,--'After king Janamejaya had said these words, Vyasa of great energy and intelligence showed his grace and brought Parikshit (from the other world). King Janamejaya beheld his royal father, possessed of great beauty, brought down from Heaven, in the same form that he had and of the same age as he was (at the time of leaving this world). The high-souled Samika also, and his son Sringin, were similarly brought there. All the counsellors and ministers of the king beheld them. King Janamejaya. performing the final bath in his sacrifice, became highly glad. He poured the sacred water on his father, even as he caused it to be poured on himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सोऽवभृथे राजा मुदितो जनमेजयः।  
@@ -189,6 +214,11 @@ _सौति कहते हैं—_ राजा जनमेजयके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having undergone the final bath, the king addressed the regenerate Astika who had sprung from the race of the Yayavaras and who was the son of Jaratkaru, and said these words,--'O Astika, this sacrifice of mine is fraught with many wonderful incidents, since this my sire has been seen by me--he who has dispelled all my sorrows.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नात्वा स नृपतिर्विप्रमास्तीकमिदमब्रवीत् ।  
@@ -208,6 +238,11 @@ _सौति कहते हैं—_ राजा जनमेजयके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Astika said, 'The performer of that sacrifice in which the ancient Rishi, the Island-born Vyasa, that vast receptacle of penances, is present, is sure, O foremost one of Kuru's race, to conquer both the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +289,11 @@ _आस्तीक बोले—_ कुरुकुलश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of the Pandavas, thou hast heard a wonderful history. The snakes have been consumed into ashes and have followed the footsteps of thy sire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं विचित्रमाख्यानं त्वया पाण्डवनन्दन।  
@@ -273,6 +313,11 @@ _आस्तीक बोले—_ कुरुकुलश्रेष्ठ!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through thy truthfulness, O monarch, Takshaka has with difficulty escaped a painful fate.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +339,11 @@ _आस्तीक बोले—_ कुरुकुलश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishis have all been worshipped. Thou hast seen also the end that has been attained by thy high-souled sire. Having heard this sin-cleansing history thou hast achieved abundant merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तः सुविपुलो धर्मः श्रुत्वा पापविनाशनम्।  
@@ -313,6 +363,11 @@ _आस्तीक बोले—_ कुरुकुलश्रेष्ठ!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The knots of thy heart have been untied through sight of this foremost of person. They that are the supporters of the wings of Righteousness, they that are of good conduct and excellent disposition, they at sight of whom sins become attenuated,--we should all bow to them.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +394,11 @@ _आस्तीक बोले—_ कुरुकुलश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'Having heard this from that foremost of regenerate ones, King Janamejaya worshipped that Rishi, repeatedly honouring him in every way.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा द्विजश्रेष्ठात् स राजा जनमेजयः।  
@@ -358,6 +418,11 @@ _सौति कहते हैं—_ शौनक! विप्रवर आ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Conversant with all duties he then asked the Rishi Vaisampayana of unfading glory about the sequel, O best of ascetics, of king Dhritarashtra's residence in the woods.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

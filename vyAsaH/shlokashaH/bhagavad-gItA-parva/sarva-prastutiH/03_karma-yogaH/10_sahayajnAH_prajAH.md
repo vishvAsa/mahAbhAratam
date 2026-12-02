@@ -71,6 +71,11 @@ title = "10 सहयज्ञाः प्रजाः"
 
 3.10 As there is the scriptural text beginning with 'The Lord of Universe' (Tai. Na., 11.3), it is justifiable to take the term Prajapati in its wider connotation and interpret it to mean Narayana who is the Lord of all beings, the creator of the universe and the Self of the universe. In the beginning, i.e., during the creation, He, the Lord of beings, saw all beings helpless by their conjunction with beginningless non-conscient matter, bereft of the distinctions of name and form, and submerged in Himself. They were incapable of attaining the major ends of human existence, being almost one with non-conscient matter. He, the supremely compassionate, with a desire to resuscitate them, created them together with sacrifice in order that they might perform sacrifices as His worship and said: 'By this sacrifice, shall you prosper,' i.e., multiply and prosper. May this sacrifice fulfil your supreme object of desire called release (Moksa) and also the other desires that are in conformity with it. How, then, should this be done;
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Creating beings along with Yajñas,footnote{Cp. ‘Tasmād Yajñāt sarva hutaḥ’ Tait: Up°. Purusha-Sūkta, 9-10.} Prajāpatifootnote{A term generally applied to the four-faced Brahmā, the lord commissioned to create his own single} spoke (thus) in the past :—"With this, multiply; verily it is all-desire-giver (kāmadhuk)."
+</details>
 </details>
 
 </div>
@@ -149,6 +154,7 @@ objects of desire (kama), particular results, is istakama-dhuk. How;
 वस्तुस्वभावादुत्पत्तौ न विशेषः। विस्तरेण चाग्रे प्रतिपादयिष्यते।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 सहेति। पुरा प्रजापतिः सहयज्ञाः प्रजाः सृष्ट्वा ‘अनेन प्रसविष्यध्वम् , एष व इष्टकामधुगस्तु’ इत्युवाच। इतश्चेति। यज्ञद्वारा देवमनुष्ययोरुपकार्योपकारकभावसत्त्वाददेवयाजिनश्चोरत्वादयज्ञशिष्टान्नाशनस्य किल्बिषहेतुत्वाद् यज्ञशिष्टान्नाशनस्य किल्बिषमोच- कत्वाच्चेत्यर्थः। प्रजापतिः ब्रह्मा। अनेन प्रसविष्यध्वमिति। अनेनेति करणे हेतौ वा तृतीया। सुकृतमिति शेषः। प्रसवशब्दार्थमाह— वृद्धिरिति। अन्यार्थमाह— उत्पत्तिरिति। सुकृतं वर्धयध्वम् उत्पादयध्वमिति वाऽर्थः। 
@@ -156,6 +162,23 @@ objects of desire (kama), particular results, is istakama-dhuk. How;
 यत्तु रामानुजः— आत्मनो वृद्धिं कुरुध्वमिति, तदसत् , आत्मनः वृद्धिक्षयादिविक्रियारहितत्वात्॥१०॥
 
 [[१६८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having first created mankind together with sacrifices, the Prajâpati said, "By this shall ye propagate; let this be to you the cow of plenty.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सहयज्ञा इति द्वाभ्याम् । पुरा सृष्ट्यादौ प्रजापतिर्ब्रह्मा श्रुत्युक्तैर्यज्ञैः सह प्रजाः ब्राह्मणादिवर्णान्सृष्ट्वा ताः प्रजा उवाच यूयमनेन यज्ञेन श्रौतेन स्मार्तेन च प्रसविष्यध्वं चरुपुरोडाशादिद्रव्यैर्देवानां प्रीतिमुत्पादयध्वम् । एष देवानुद्दिश्य श्रद्धया कृतो यज्ञोऽपि वः इष्टानिच्छाया विषयभूतान्काम्यन्त इति कामाः फलविशेषास्तान्दोग्धीतीष्टकामधुक् भवतु । निष्कामानां ज्ञानप्रतिबन्धकदुरितक्षयाय सकामानां स्वर्गसुखाय भवेदित्यभिप्रायः ।  
+कथमयं यज्ञोऽस्माकमिष्टार्थाय भवतीत्यत आह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सहेति । प्रजानां सृष्ट्यादिहेतुत्वात् प्रजापतिश्चतुर्मुखः पुरा सर्गादौ यज्ञेन सह वर्तन्त इति सहयज्ञाः यज्ञाधिकारिणः त्रैवर्णिकात्मनः प्रजाः सृष्ट्वोवाच । किमुवाचेति तत्राह - प्रसविष्यध्वमिति । यूयमनेन यज्ञेन प्रसविष्यध्वम् उत्तरोत्तराभिवृद्धिं कुरुतेत्यर्थः । कथमस्माभिरनेन यज्ञेन वृद्धिः कर्तुं शक्येति तत्राह-कामधुगिति । एष यज्ञः वो युष्माकमिष्टान् कामानभिप्रेतान्विषयान् दोग्धीति इष्टकामधुगस्तु भवतु ।  
+कथं पुनः यज्ञस्याभीष्टफलहेतुत्वं देवताप्रसादसम्यग्ज्ञानाभ्यामृते ऽभ्युदयनिःश्रेयसयोर्दुष्प्राप्तत्वादिति तत्राह--
 </details>
 </details>
 
@@ -175,6 +198,11 @@ objects of desire (kama), particular results, is istakama-dhuk. How;
 **अत्रे**ति। वर्णाश्रमोचितस्य कर्मणः सर्वथा कर्तव्यत्वे स्तुतिर्निन्दा
 परकृतिः पुराकल्पोऽर्थवादः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In the beginning Brahma created mankind together with sacrifices and spoke (to them): “By means of this, obtain (your wishes); be this to you the giver of the desired enjoyments.”
+</details>
 </details>
 
 </div>
@@ -190,6 +218,22 @@ objects of desire (kama), particular results, is istakama-dhuk. How;
 <details><summary>शङ्करनारायणः</summary>
 
 3.10 Saha-etc. The lord of creatures, the Supreme Soul, created creatures, just together with actions. It has also been declared by Him that the procreation i.e., lineage of creatures is through actions alone; these alone would give them what is desired viz., either the cycle of birth-and-death or emancipation - the cycle of birth-and-death is due to attachment and emancipation, due to the freedom from attachment. The sense-objects deserve to be enjoyed only by those for whom emancipation is the most important. This is declared :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. ६९) सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः ।
+
+प्रजाशब्देन अत्र कर्मभूमिजन्मानः परज्ञानरहिताः  
+स्वर्गादिगार्थिनो मनुष्या एव गृह्यन्ते तेषामेव  
+प्रक्रान्तप्रजापत्युपदेशषयत्वोपपत्तेः । तेन प्रजापतिः  
+परमेश्वरेच्छाकल्पितसर्गलक्षणर्माधिकारो देवताविशेषो यथोक्ताः  
+प्रजाः सहयज्ञाः यज्ञेन नादेवतायजनात्मकेन विधिविशेषेण सह  
+सार्धं सृष्ट्वा निर्माय वाच उपदिदेश ॥
+
+किमुवाच, इत्याह
+
+अनेन प्रसविष्यध्वमेष वोऽस्त्विष्टकामधुक् ॥ १० ॥
 </details>
 </details>
 
@@ -276,6 +320,16 @@ together with necessary action, the Lord of creatures declared : 'By means of th
 
 3.10 सहयज्ञाः together with sacrifice; प्रजाः mankind; सृष्ट्वा having created; पुरा in the beginning; उवाच said; प्रजापतिः Prajapati; अनेन by this; प्रसविष्यध्वम् shall ye propagate; एषः this; वः your; अस्तु let be; इष्टकामधुक् milch cow of desires.Commentary Prajapati is the Creator or Brahma. Kamadhuk is another name for the cow Kamadhenu. Kamadhenu is the cow of Indra from which everyone can milk whatever one desires.
 (Cf.VIII.4IX.2427X.25).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Prajāpatifootnote{The Projenitor of all the worlds; one of the deities of the Hindu Trinity who is entrusted with the function of projecting the world.}, creating of yore, beings who co-exist with a sacrifice, said: "By this you multiply, let this yield you covetable objects of desire.
+</details>
+
+<details><summary>Telang</summary>
+
+The Creator, having in olden times created men together with the sacrifice, said: 'Propagate with this. May it be the giver to you of the things you desire.
 </details>
 </details>
 

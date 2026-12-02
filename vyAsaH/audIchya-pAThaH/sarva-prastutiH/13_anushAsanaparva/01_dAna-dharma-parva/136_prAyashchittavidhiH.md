@@ -99,6 +99,13 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Thou hast told me in full of those from whom food may be accepted and of those from whom it should not be taken. But I have grave doubts on one point. Do thou, O sire, enlighten me, do thou tell me what expiation a Brahmana should make (for the sin he incurs) upon accepting the different kinds of food, those especially offered in honour of the gods and the oblations made to the manes.'
+
+"Bhishma said, 'I shall tell thee, O prince, how high-souled Brahmanas may be absolved from all sin incurred by accepting food from others. In accepting clarified butter, the expiation is made by pouring oblations on the fire, reciting the Savitri hymn. In accepting sesamum, O Yudhishthira, the same expiation has to be made.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घृतप्रतिग्रहे चैव सावित्री समिदाहुतिः।  
@@ -155,6 +162,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In accepting meat, or honey, or salt, a Brahmana becomes purified by standing till the rising of the sun. If a Brahmana accepts gold from any one, he becomes cleansed of all sins by silently reciting the great Vedic prayer (Gayatri) and by holding a piece of iron in his hand in the presence of the public.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चनं प्रतिगृह्याथ जपमानो गुरुश्रुतिम्।  
@@ -180,6 +192,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In accepting money or clothes or women or gold, the purification is the same as before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +255,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In accepting food, or rice boiled in milk and sugar, or sugarcane juice, or sugar-cane, or oil, or any sacred thing, one becomes purified by bathing thrice in the course of the day, viz., at morn, noon and eve.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपानहौ च च्छत्रं च प्रतिगृह्यौर्ध्वदेहिके।  
@@ -257,6 +279,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If one accepts, paddy, flowers, fruits, water, half-ripe barley, milk, or curdled milk, or anything made of meal or flour, the expiation is made by reciting the Gayatri prayer a hundred times. In accepting shoes or clothes at obsequial ceremonies, the sin is destroyed by reciting devoutly the same hymn a hundred times.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +312,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The acceptance of the gift of land at the time of an eclipse or during the period of impurity, is expiated by observing a fast during three successive nights.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णपक्षे तु यः श्राद्धं पितॄणामश्नुते द्विजः।  
@@ -304,6 +336,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmana who partakes of oblations offered to deceased ancestors, in course of the dark fortnight, is purified by fasting for a whole day and night. Without performing his ablutions a Brahmana should not say his evening prayers, nor betake himself to religious meditation, nor take his food a second time. By so doing he is purified.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +366,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this reason, the Sraddha of deceased ancestors has been ordained to be performed in the afternoon and then the Brahmana who has been invited beforehand should be feasted, The Brahmana who partakes of food at the house of a dead person on the third day after the death, is purified by bathing three times daily for twelve days.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +429,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the expiration of twelve days, and going through the purification ceremonies duly, the sin is destroyed by giving clarified butter to Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वादशाहे व्यतीते तु कृतशौचो विशेषतः।  
@@ -417,6 +464,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If a man takes any food in the house of a dead person, within ten days after the death, he should go through all the expiations before mentioned, and should recite the Savitri hymn and do the sin-destroying Ishti and Kushmanda penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +520,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmana who takes his food in the house of a dead person for three nights, becomes purified by performing his ablutions thrice daily for seven days, and thus attains all the objects of his desire, and is never troubled by misfortunes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिद्धिमाप्नोति विपुलामापदं चैव नाप्नुयात् ॥ १९ ॥
@@ -486,6 +543,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmana who takes his food in the company of Sudras is purged from all impurity by duly observing the ceremonies of purification.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +594,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmana who takes his food in the company of Vaisyas is absolved from sin by living on alms for three successive nights.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियैः सह योऽश्नीयाद् ब्राह्मणोऽप्येकभोजने।  
@@ -551,6 +618,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If a Brahmana takes his food with Kshatriyas, he should make expiation by bathing with his clothes on. By eating with a Sudra from off the same plate the Sudra loses his family respectability; the Vaisya by eating from off the same plate with a Vaisya, loses his cattle and friends. The Kshatriya loses his prosperity, and the Brahmana his splendour and energy. In such cases, expiations should be made, and propitiatory rites should be observed, and oblations offered to the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +650,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Savitri hymn should be recited and the Revati rites and Kushmanda penances should be observed with the view of destroying the sin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रायश्चित्तं च शान्तिं च जुहुयात् तेन मुच्यते।  
@@ -603,6 +680,11 @@ _भीष्मजीने कहा—_ राजन्! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If any of the above four classes partake of food partly eaten by a person of any other class, the expiation is undoubtedly made by smearing the body with auspicious substances like Rochana, Durva grass, and turmeric.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -36,6 +36,13 @@ title_full = "075 दक्ष, वैवस्वत मनु तथा उन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'Hear now, as I recite the recorded genealogy, that is sacred and subservient to religion, profit and pleasure, of these royal sages--Daksha, the lord of creation, Manu, the son of Surya, Bharata, Ruru, Puru, and Ajamidha. I shall also recite to thee, O sinless one, the genealogies of the Yadavas and of the Kurus and of the king of the Bharata line. These genealogies are sacred and their recitation is a great act of propitiation. That recitation conferreth wealth, fame and long life. And, O sinless one, all these I have named shone in their splendour and were equal unto the great Rishis in energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजापतेस्तु दक्षस्य मनोर्वैवस्वतस्य च।  
@@ -74,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Prachetas had ten sons who were all devoted to asceticism and possessed of every virtue. They burnt, of old, by the fire emanating from their mouths, several plants of poisonous and innumerable large trees that had covered the Earth and became a source of great discomfort to man.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजोभिरुदिताः सर्वे महर्षिसमतेजसः ॥ ३ ॥  
@@ -108,6 +120,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After these ten, was born another named Daksha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेभ्यः प्राचेतसो जज्ञे दक्षो दक्षादिमाः प्रजाः।  
@@ -127,6 +144,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is from Daksha that all creatures have sprung. Therefore is he, O tiger among men, called the Grandfather. Born of Prachetas the Muni Daksha, uniting himself with Virini, begat a thousand sons of rigid vows, all like himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +175,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Narada taught these thousand sons of Daksha the excellent philosophy of Sankhya as a means of salvation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रसंख्यान् सम्भूतान् दक्षपुत्रांश्च नारदः।  
@@ -168,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 मोक्षं मोक्षहेतुम् । साङ्ख्यज्ञानं विवेकजं विज्ञानम् । एतेन ज्ञाततत्त्वाः प्रजा न कामयन्त इति दर्शितम् । तथा च श्रुतिः । ' किं प्रजया करिष्यामो येषां नोयमात्माऽयं लोकः' इति ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मोक्षमध्यापयामास इत्यत्र मोचयतीति व्युत्पत्त्या मोक्षमिति ज्ञानस्य विशेषणम् । साङ्ख्यज्ञानं तत्वसङ्ख्यासम्बन्धितया साङ्ख्यपदोक्तं सच्छास्त्रं तत्वसङ्ख्यानाख्यं पाञ्चरात्रं वा साङ्ख्यं तज्जनितं ज्ञानम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -177,6 +209,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Janamejaya, the lord of creation, Daksha, then, from the desire of making creatures, begat fifty daughters. And he made all of them his appointed daughters (so that their sons might be his sons also for the performance of all religious acts).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +246,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he bestowed ten of his daughters on Dharma, and thirteen on Kasyapa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददौ दश स धर्माय कश्यपाय त्रयोदश।  
@@ -230,6 +272,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he gave twenty-seven to Chandra, who are all engaged in indicating time. And Kasyapa, the son of Marichi, begat on the eldest of his thirteen wives, the Adityas, the celestials endued with great energy and having Indra as their head and also Vivaswat (the Sun). And of Vivaswat was born the lord Yama. And Martanda (Vivaswat) also begat another son after Yama, gifted with great intelligence and named Manu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +331,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Manu was endued with great wisdom and devoted to virtue. And he became the progenitor of a line.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मात्मा स मनुर्धीमान् यत्र वंशः प्रतिष्ठितः।  
@@ -303,6 +355,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in Manu's race have been born all human beings, who have, therefore, been called Manavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -327,6 +384,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it is of Manu that all men including Brahmanas, Kshatriyas, and others have been descended, and are, therefore, all called Manavas. Subsequently, O monarch, the Brahmanas became united with the Kshatriyas. And those sons of Manu that were Brahmanas devoted themselves to the study of the Vedas. And Manu begat ten other children named Vena, Dhrishnu, Narishyan, Nabhaga, Ikshvaku, Karusha, Saryati, the eighth, a daughter named Ila, Prishadhru the ninth, and Nabhagarishta, the tenth. They all betook themselves to the practices of Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +418,13 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 चतुर्थान्नाभागादन्योऽयन्ना भागारिष्टो दशमः ॥१७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नाशीस्त्वं योजयामास दिगन्तज्ञानकर्मसु इत्यत्र न विद्यते आशिः आशा येषां ते नाशिषः तेषां भावः नाशीस्त्वं, यतित्वमित्यर्थः । भूप्रदक्षिणेन दिगन्तानां ज्ञानमेव कर्म स्वकर्तव्यं येषां ते तथोक्ताः ।
+
+तथैवात्राष्टमीम् इति इलाया अपि वैवस्वतमनुकुमारित्त्वकथनात् कुमारपरम्परया सूर्यवंशः कुमारीपरम्परया सोमवंशश्च वैवस्वतमन्वन्तरारम्भकालमारभ्यैव प्रवृत्तः । अतः कार्त्तवीर्यार्जुनस्याष्टाविंशतिमकृतयुगे भार्गवरामेण समागमो न्यायप्राप्त इति न काचिदनुपपत्तिः ।
 </details>
 </details>
 
@@ -392,6 +461,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besides these, Manu had fifty other sons on Earth. But we heard that they all perished, quarrelling with one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा वै तस्याभवन्माता पिता चैवेति नः श्रुतम्।  
@@ -409,6 +483,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 मातैव लब्धपुम्भावा राज्यदानात्पिताप्यभूत् । मुख्यः पिता तु बुध एव । त्रयोदशद्वीपाः । अवान्तरभेदात् । ते च स्वर्णप्रस्थचन्द्रशुक्ल आवर्तनो रमणको मन्दरहरिणः पाञ्चजन्यः सिंहलोलङ्कारोमकपत्तनं सिद्धपुरं यमकोटिरित्येकादशजम्बूद्वीपस्योपद्वीपाः । द्वादशो जम्बुद्वीपः प्लक्षादिषट्कं चेत्यष्टादशद्वीपाः । प्लक्षादिषट्कस्यैकत्वविवक्षया त्रयोदश ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रयोदश समुद्रस्य द्वीपान् इत्यत्र समुद्रस्य लवणसमुद्रस्य अन्तर्गतलङ्काद्यावान्तरद्वीपषट्कैः सहिताः समुद्रस्य जात्येकवचनमिदम् । सप्तसमुद्राणां सम्बन्धिनो ये सप्तद्वीपाः ते त्रयोदशद्वीपाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -419,6 +498,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The learned Pururavas was born of Ila. It hath been heard by us that Ila was both his mother and father. And the great Pururavas had sway over thirteen islands of the sea. And, though a human being, he was always surrounded by companions that were superhuman. And Pururavas intoxicated with power quarrelled with the Brahmanas and little caring for their anger robbed them of their wealth. Beholding all this Sanatkumara came from the region of Brahman and gave him good counsel, which was, however, rejected by Pururavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +556,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 अनुदर्शं दर्शो दर्शनं स पश्चाद्यस्य श्रुतियुक्त्युपदेशोऽनुदर्शस्तम् । ततस्तदुपदेशमित्यर्थः । पाठान्तरे तु अनुदर्शयाञ्चक्रे पूर्वराजचरितमिति शेषः । 'तं पातयां प्रथममास पपात पश्चात्' इत्यादौ दर्शनेनामतानुप्रयोगयोस्तत इति व्यवधानेऽपि न दोषः ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शप्तः सद्यो व्यनश्यत इत्यत्र व्यनश्यत राज्यात् भ्रष्टो बभूव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -487,6 +576,13 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the wrath of the great Rishis was excited, and the avaricious monarch, who intoxicated with power, had lost his reason, was immediately destroyed by their curse.
+
+"It was Pururavas who first brought from the region of the Gandharvas the three kinds of fire (for sacrificial purpose). And he brought thence, the Apsara Urvasi also. And the son of Ila begat upon Urvasi six sons who were called Ayus, Dhimat, Amavasu and Dhridhayus, and Vanayus, and Satayus. And it is said that Ayus begat four sons named Nahusha, Vriddhasarman, Rajingaya, and Anenas, on the daughter of Swarbhanu. And, O monarch, Nahusha, of all the sons of Ayus, being gifted with great intelligence and prowess ruled his extensive kingdom virtuously.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +631,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And king Nahusha supported evenly the Pitris, the celestials, the Rishis, the Brahmanas, the Gandharvas, the Nagas, the Rakshasas, the Kshatriyas, and the Vaisyas. And he suppressed all robber-gangs with a mighty hand. But he made the Rishis pay tribute and carry him on their backs like bests of burden.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्यं शशास सुमहद् धर्मेण पृथिवीपते।  
@@ -565,6 +666,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, conquering the very gods by the beauty of his person, his asceticism, prowess, and energy, he ruled as if he were Indra himself. And Nahusha begat six sons, all of sweet speech, named Yati, Yayati, Sanyati, Ayati, and Dhruva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +713,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yati betaking himself to asceticism became a Muni like unto Brahman himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिर्नाहुषः सम्राडासीत् सत्यपराक्रमः ।  
@@ -628,6 +739,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yayati became a monarch of great prowess and virtue. He ruled the whole Earth, performed numerous sacrifices, worshipped the Pitris with great reverence, and always respected the gods. And he brought the whole world under his sway and was never vanquished by any foe. And the sons of Yayati were all great bowmen and resplendent with every virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +767,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, they were begotten upon (his two wives) Devayani and Sarmishtha. And of Devayani were born Yadu and Turvasu, and of Sarmishtha were born Drahyu, Anu, and Puru.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवयान्यामजायेतां यदुस्तुर्वसुरेव च ।  
@@ -670,6 +791,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, having virtuously ruled his subjects for a long time, Yayati was attacked with a hideous decrepitude destroying his personal beauty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -696,6 +822,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And attacked by decrepitude, the monarch then spoke, O Bharata, unto his sons Yadu and Puru and Turvasu and Drahyu and Anu these words, 'Ye dear sons, I wish to be a young man and to gratify my appetites in the company of young women.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जराभिभूतः पुत्रान् स राजा वचनमब्रवीत्।  
@@ -716,6 +847,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do you help me therein.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यौवनेन चरन् कामान् युवा युवतिभिः सह।  
@@ -731,6 +867,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 साह्यं सोढुं मर्षितुं योग्यम् । जराग्रहणजं दुःखं कुरुत अङ्गीकुरुत । साह्यं साहायकं वा ॥३८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+साह्यं कुरुत पुत्रका इत्यत्र सहेत्यस्य भावः साह्यं, सहायमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -740,6 +881,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To him his eldest son born of Devayani then said, 'What needest thou, O king? Dost thou want to have your youth?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -765,6 +911,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yayati then told him, 'Accept thou my decrepitude, O son!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +952,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 व्रतनिर्बन्धात् शुक्रशापाच्च कामरूपः पुरुषार्थो हीनः ॥४१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कामार्त्ः परिहीण इत्यत्र परिहीणः कामेन परिहीणः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -810,6 +966,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With thy youth I would enjoy myself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -838,6 +999,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+During the time of a great sacrifice I have been cursed by the Muni Usanas (Sukra).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते न तस्य प्रत्यगृह्णन् यदुप्रभृतयो जराम्।  
@@ -855,6 +1021,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 ते ज्ञया तव आज्ञया पूर्वरूपम् आकारलोपो वार्षः ॥४४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+राजंश्चराभिनवया इत्यत्र अभिनवया तन्वा ऽचर गतिभक्षणयोःऽ इति धातोः चर भुङ्क्ष्व । स्थास्यामि ते ज्ञया इत्यत्र ज्ञया आज्ञया आ सम्यक् ज्ञा ह्याज्ञा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -864,6 +1035,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son, I would enjoy myself with your youth. Take any of you this my decrepitude and with my body rule ye my kingdom. I would enjoy myself with a renovated body. Therefore, ye my sons, take ye my decrepitude.' But none of his sons accepted his decrepitude.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -885,6 +1061,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then his youngest son Puru said unto him, 'O king, enjoy thyself thou once again with a renovated body and returned youth!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरवेणाथ वयसा राजा यौवनमास्थितः।  
@@ -904,6 +1085,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall take thy decrepitude and at thy command rule thy kingdom.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -930,6 +1116,13 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, the royal sage, by virtue of his ascetic power then transferred his own decrepitude unto that high-souled son of his and with the youth of Puru became a youth; while with the monarch's age Puru ruled his kingdom.
+
+"Then, after a thousand years had passed away, Yayati, that tiger among kings, remained as strong and powerful as a tiger. And he enjoyed for a long time the companionship of his two wives. And in the gardens of Chitraratha (the king of Gandharvas), the king also enjoyed the company of the Apsara Viswachi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -966,6 +1159,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 कामानां कामभोगेन अवेत्य कामसेवया तृप्त्यभावं ज्ञात्वा ॥४९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अवेक्ष्य मनसा तस्य इत्यत्र तस्य कामस्य तृप्तिं ऽनाध्यगच्छत्ऽ इत्यत्रोक्ता(म्)तृप्तिं मनसा अवेक्ष्येति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -975,6 +1173,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But even after all this, the great king found his appetites unsatiated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1001,6 +1204,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king, then recollected the following truths contained in the Puranas, 'Truly, one's appetites are never satiated by enjoyment. On the other hand, like sacrificial butter poured into the fire, they flame up with indulgence. Even if one enjoyed the whole Earth with its wealth, diamonds and gold, animals and women, one may not yet be satiated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवी रत्नसम्पूर्णा हिरण्यं पशवः स्त्रियः।  
@@ -1021,6 +1229,12 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 एकस्य कामिनः सर्वे नालमपर्याप्तं शमं कामशान्तिम् ॥५१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यत्पृथिव्यां व्रीहियवम् इत्यत्र व्रीहयश्च यवाश्च व्रीहियवम् ।  
+ऽहिरण्यम्ऽ इति जात्येकवचनम् । एवञ्च पृथिव्यां यावन्तो व्रीहयः यावन्ति हिरण्यानि यावन्तः पशवः यावत्यः स्त्रियः तदेतत्सर्वं एकस्य कामातुरस्य पुरुषस्य नालम् । एतावदपि नालं चेत् स्वर्गस्थमपि सर्वं सङ्ग्राह्यम् । शमः किंनिमित्त इति शङ्कापरिहाराय ऽइतिऽ इत्युक्तम् । इति अनेन प्रकारेण मत्वा विचार्य यन्नालमिति प्रागुक्तं, तदेव महता प्रयत्नेनापि दुर्लभम् । इतोऽतिरिक्तं तु सुतरां दुर्लभम् । अत आशाया अपर्यवसानात् असाध्यपरम्पराविषयिणी अलाभेन सदा दुःखदायिनी च आशैवेयं त्याज्येत्येतावत्प्रकारान् मत्वा विचारयेति भावः ।
 </details>
 </details>
 
@@ -1057,6 +1271,13 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is only when man doth not commit any sin in respect of any living thing, in thought, deed, or speech, it is then that he attaineth to purity as that of Brahman. When one feareth nothing, when one is not feared by anything, when one wisheth for nothing, when one injureth nothing, it is then that one attaineth to the purity of Brahman.' The wise monarch seeing this and satisfied that one's appetites are never satiated, set his mind at rest by meditation, and took back from his son his own decrepitude. And giving him back his youth, though his own appetites were unsatiated, and installing him on the throne, he spoke unto Puru thus, 'Thou art my true heir, thou art my true son by whom my race is to be continued. In the world shall my race be known by thy name.'
+
+"Vaisampayana continued, 'Then that tiger among kings, having installed his son Puru on the throne, went away to the mount of Bhrigu for devoting himself to asceticism. And, having acquired great ascetic merit, after long years, he succumbed to the inevitable influence of Time. He left his human body by observing the vow of fasting, and ascended to heaven with his wives.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा चायं न बिभेति यदा चास्मान्न बिभ्यति।  
@@ -1077,6 +1298,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अयमेव कामः किञ्चिद्विव्रितः क्रोधो भवति सोऽपि स्वपरभयदायी नाशनीय इत्याह । यदा चेति । भयेच्छाद्वेषराहित्यादेव ब्रह्म सम्पद्यत इत्यर्थः ॥५३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न बिभेति यदा चायम् इत्यत्र अयं ज्ञानी यदा न बिभेति लोकान्न बिभेति सर्वत्र निराशत्वादिति भावः । अस्मात् लोकाः यदा न बिभ्यति अतिशान्तत्वादिति भावः ।
 </details>
 </details>
 

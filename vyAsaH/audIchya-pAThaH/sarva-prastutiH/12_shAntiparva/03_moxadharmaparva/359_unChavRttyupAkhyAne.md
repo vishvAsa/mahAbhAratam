@@ -49,6 +49,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Upon the expiry of the period of full fifteen days, the Naga chief (Padmanabha), having finished his task of dragging the car of Surya and obtained the latter's permission, came back to his own house. Beholding him come back, his spouse approached him quickly for washing his feet and dutifully discharging other tasks of a similar nature. Having gone through these tasks, she took her seat by his side, The Naga then, refreshed from fatigue, addressed his dutiful and chaste wife, saying, I hope, my dear wife, that during my absence thou hast not been unmindful of worshipping the deities and guests agreeably to the instructions I gave thee, and according to the ordinances laid down in the scriptures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं भार्याप्युपचक्राम पादशौचादिभिर्गुणैः ।  
@@ -68,6 +73,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I hope, without yielding to that uncleansed understanding which is natural to persons of thy sex, thou hast, during my absence from home, been firm in the observance of the duties of hospitality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +124,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I trust that thou hast not transcended the barriers of duty and righteousness.'
+
+"The wife of the Naga said, 'The duty of disciples is to wait with reverence upon their preceptor accomplishing his bidding; that of Brahmanas is to study the Vedas and bear them in memory; that of servants is to obey the commands of their masters; that of the king is to protect his people by cherishing the good and chastising the wicked.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्याणां गुरुशुश्रूषा विप्राणां वेदधारणम्।  
@@ -153,6 +170,11 @@ _नागपत्नीने कहा—_ शिष्योंका धर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is said that the duties of a Kshatriya embrace the protection of all creatures from wrong and oppression. The duty of the Sudra is to serve with humility persons of the three regenerate orders, viz., Brahmanas, Kshatriyas and Vaisyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +216,11 @@ _नागपत्नीने कहा—_ शिष्योंका धर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The religion of the house-holder, O chief of the Nagas, consists in doing good to all creatures. Frugality of fare and observance of vow in due order, constitute merit (for persons of all classes) in consequence of the connection that exists between the senses and the duties of religion. Who am I? Whence have I come?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं कस्य कुतो वापि कः को मे ह भवेदिति।  
@@ -214,6 +241,11 @@ _नागपत्नीने कहा—_ शिष्योंका धर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What are others to me and what am I to others?--these are the thoughts to which the mind should ever be directed by him who leads that course of life which leads to Emancipation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिव्रतात्वं भार्यायाः परमो धर्म उच्यते।  
@@ -233,6 +265,11 @@ _नागपत्नीने कहा—_ शिष्योंका धर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Chastity and obedience to the husband constitute the highest duty of the wife. Through thy instruction, O chief of the Nagas, I have learnt this well.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +317,11 @@ _नागपत्नीने कहा—_ शिष्योंका धर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I, therefore, that am well conversant with my duty, and that have thee for my husband--thee that art devoted to righteousness,--O, why shall I, swerving from the path of duty, tread along the path of disobedience and sin? During thy absence from home, the adorations to the deities have not fallen off in any respect. I have also, without the slightest negligence, attended to the duties of hospitality towards persons arrived as guests in thy abode. Fifteen days ago a Brahmana has come here. He has not disclosed his object to me. He desires to have an interview with thee. Dwelling the while on the banks of the Gomati he is anxiously expecting thy return.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्ताष्टदिवसास्त्वद्य विप्रस्येहागतस्य वै ।  
@@ -320,6 +362,11 @@ _नागपत्नीने कहा—_ शिष्योंका धर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of rigid vows, that Brahmana is sitting there, engaged in the recitation of the Vedas. O chief of the Nagas, I have made a promise to him to the effect that I would despatch thee to him as soon as thou wouldst come back to thy abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं त्वनेन नागेन्द्र सत्यपूर्वं समाहिता।  
@@ -339,6 +386,15 @@ _नागपत्नीने कहा—_ शिष्योंका धर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of mine, O best of Nagas, it behoveth thee to repair thither. O thou that hearest with thy eyes, it behoveth thee to grant unto that regenerate person the object that has brought him hither!'" [^g12_12_359_2_n1] [^g12_12_359_2_n2]
+
+[^g12_12_359_2_n1]: This verse seems to be unintelligible. I think the sense is this. Frugality of fare and observance of vows constitute merit for person of all classes. These imply the restraint of the senses, for if the senses be not restrained, no one can observe vows or practise frugality. There is a connection, thus between the duties of religion and the senses.
+
+[^g12_12_359_2_n2]: Darsana-sravas means one who hears with the eye. The Nagas or snakes are believed to have no ears, but to use their eyes both for seeing and hearing. Who the Nagas of the Mahabharata or the Puranas were, it is difficult to determine. They seem to have been a superior order of beings, having their abode in the nether regions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

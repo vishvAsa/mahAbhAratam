@@ -42,6 +42,11 @@ title = "11 शुचौ देशे"
 'established a firm seat,' a seat made of wood or similar material,
 which is neither too high nor too low; which is covered with cloth, deer-skin and Kusa grass in the reverse order; seated on it in a way which promotes the serenity of mind; having the mind concentrated on Yoga; and holding the activities of the mind and senses in check in all ways - he should practise 'Yoga', i.e., practise the vision of the self for 'the purification of the self,' i.e., to end his bondage.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'In a pure place, let him prepare a firm seat, neither too high nor too low, made of kuṣafootnote{'Poa cynosuroides', a grass which plays a great part in all Brāhmaṇa-rites,}-grass, deerskin, and a sheet, (one over the other).'
+</details>
 </details>
 
 </div>
@@ -131,9 +136,27 @@ which is neither too high nor too low; which is covered with cloth, deer-skin an
 इति परासनव्यावृत्त्यर्थं तस्यापि परेच्छानियमाभावेन योगविक्षेपकरत्वात्।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 शुचाविति। प्राप्तयोगलक्षणं योगारूढलक्षणं च वक्तव्यम् , तत्फलादिकं च वक्तव्यमित्यतो हेतोरारभ्यते उत्तरग्रन्थ इति शेषः। शुचौ स्वभावतः शुद्धे , परिशुद्धे संस्कारतो विविक्ते विजने वा, निःसंसारे इत्यर्थः। संसारः पशुशिश्वादिः। शुचौ देशे नात्युच्छ्रितं नातिनीचं चेलाजिनकुशोत्तरं स्थिरमात्मन आसनं प्रतिष्ठाप्य इत्यन्वयः। आसनं दार्वादिमयं पीठम्। विपरीत इति। कुशाजिनचेलानीत्यर्थः। आसनस्योपरि कुशाः, तदुपर्यजिनं, तदुपरि चेलं चेति क्रमः। प्रतिष्ठाप्य स्थापयित्वा॥११॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having in a cleanly spot established a firm seat, neither too high nor too low, with cloth, skin, and kusa grass thereon;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+शुचाविति । शुचौ मार्जनप्रोक्षणादिक्रियया स्वभावेन वा शुद्धे विजने देशे प्रदेशे नदीतीरगुहादावात्मनः स्वस्यैव ध्यानयोग्यमासनं नात्युच्छ्रितमत्यन्तौन्नत्यरहितम् । अत्युन्नतत्वे क्वचित्पारवश्येन चलनपतनादिविघ्नप्रसङ्गात्ततो नातितुङ्गं नातिनीचमनिम्नं च । तथात्वे शैत्योष्ण्यपाषाणादिघर्षण क्लेशप्रसङ्गात्तत्तस्तदुभयविलक्षणम् । तत्रापि चैलाजिनकुशोत्तरं चैल्रं वस्त्रं, अजिनं वैयाघ्रं कार्ष्णं वा, कुशा दर्भा उत्तरमुपर्युपरि व्युत्क्रमेण यस्य तच्चैलाजिनकुशोत्तरमधः कुशैस्ततोऽजिनेन ततो वस्त्रेणाच्छादितमित्यर्थः । वस्त्रं यद्यपि स्मृत्या निषिद्धं ऽवस्त्रं दारिद्र्यदुःखाय दारु रोगाय चोपलःऽ इति तद्गृहस्थविषयं न यतिविषयमिति द्रष्टव्यम् । ध्याता स्वस्यैत्रमासनमचलं स्थिरं निश्चलं यथा तथा प्रतिष्ठाप्य । कल्पयित्वेत्यर्थः ।  
+एवमासनमुक्त्वा तत्र कर्तव्यमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+शुचाविति । स्वभावतः संस्कारतो वा शुचौ देशे स्वात्मनः स्वस्य स्थिरमचलमभिमान्यादिरोगानुत्पत्तये नात्युच्छ्रितं नातिनीचमादौ कुशास्ततो व्याघ्राजिनं कृष्णाजिनं वा ततश्चैलमिति यत्तच्चैलाजिनकुशोत्तरमासनं प्रतिष्ठाप्य तत्रासने उपविश्यैकाग्रं विक्षेपराहित्येन प्रत्यग्भावानूढं मनः कृत्वा यता नियता स्वान्तर्बाह्यविलसितचित्तेन्द्रियाणां क्रिया यस्य सो ऽयं यतचित्तेन्द्रियक्रियः सन्नात्मनो ऽन्तःकरणस्य शुद्धये ब्रह्मात्मनोर्यौगमैक्यानुसंधानं युञ्ज्यादभ्यस्येदित्यर्थः ॥ ११, १२ ॥  
+योगाधिकारिणः चित्तैकाग्र्योपायं शरीरधारणामाह—सममिति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -156,6 +179,11 @@ which is neither too high nor too low; which is covered with cloth, deer-skin an
 सामान्यशब्दोऽपि प्रकरणाद्विशेषेऽवतिष्ठते इत्यर्थः। आत्मशब्दस्यात्र
 विवक्षितमर्थमाह **आत्मानमि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In some hallowed spot having for himself adopted a firm seat which is neither too high nor too low, with cloth, deer-skin and Darbha-grass spread one over the other.
+</details>
 </details>
 
 </div>
@@ -165,12 +193,18 @@ which is neither too high nor too low; which is covered with cloth, deer-skin an
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥6.10 6.15॥ ननु जितात्मनः इत्युक्तम् तत्कथं तज्जय इत्याशङ्क्य आरुरुक्षोः कश्चिदुपायः कायसमत्वादिकः +++(SN कायसमुद्धारकः)+++ चित्तसंयम उपदिश्यते योगीत्यादि अधिगच्छतीत्यन्तम्। आत्मानं च चित्तं च युञ्जीत एकाग्रीकुर्यात्। सततमिति न परिमितं कालम्। एकाकित्वादिषु सत्सु एतद्युज्यते +++(N युञ्जीत)+++ नान्यथा। आसनस्थैर्यात् कालस्थैर्ये +++(S कालस्थैर्यम्)+++ चित्तस्थैर्यम्। चित्तक्रियाः संकल्पात्मनः अन्याश्चेन्द्रियक्रिया येन यताः नियमं नीताः। धारयन् यत्नेन। नासिकाग्रस्यावलोकने सति दिशामनवलोकनम्। मत्परमतया युक्त आसीत +++(N आसीत्)+++ इत्यर्थः +++(S omits इत्यर्थः)+++। एवमात्मानं युञ्जतः समादधतः शान्तिर्जायते यस्यां संस्थापर्यन्तकाष्ठा मत्प्राप्तिः +++(K प्राप्तिर्योगोऽस्तीति)+++।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.11 See Comment under 6.15
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+शुचौ देशे प्रतिष्ठाप्य स्थिरमासनमात्मनः ।  
+नात्युच्छ्रितं नातिनीचं चैलाजिनकुशोत्तरम् ॥ १२ ॥
 </details>
 </details>
 
@@ -248,6 +282,16 @@ which is neither too high nor too low; which is covered with cloth, deer-skin an
 स्थिरम् firm; आसनम् seat; आत्मनः his own; न not; अत्युच्छ्रितम् very high; न not; अतिनीचम् very low; चैलाजिनकुशोत्तरम् a cloth; skin and Kusagrass; one over the other.Commentary In this verse the Lord has prescribed the external seat for practising meditation. Details of the pose are given in verse 13.Spread the Kusagrass on the ground first.
 Over this spread a tigerskin or deerskin over this spread a white cloth.Sit on a naturally clean spot; such as the bank of a river. Or;
 make the place clean; wherever you want to practise meditation.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+In a clean spot fixing his seat firm, neither too high nor too low, made of the Kusha grass, skin and cloth one on top of the other—sitting on that, with the activities of the mind and the senses controlled, concentrating his mind, he should practise Yoga for the purification of the mind.
+</details>
+
+<details><summary>Telang</summary>
+
+Fixing his seat firmly in a clean place, not too high nor too low, and covered over with a sheet of cloth, a deerskin, and (blades of) Kusa (grass),--and there seated on (that) seat, fixing his mind exclusively on one point, with the workings of the mind and senses restrained, he should practice devotion for purity of self.
 </details>
 </details>
 

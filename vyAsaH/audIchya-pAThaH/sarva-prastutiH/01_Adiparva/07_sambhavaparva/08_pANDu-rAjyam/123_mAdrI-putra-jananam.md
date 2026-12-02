@@ -33,6 +33,13 @@ title_full = "123 नकुल और सहदेवकी उत्पत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'After the birth of Kunti's sons and also of the hundred sons of Dhritarashtra the daughter of the king of the Madras privately addressed Pandu, saying, 'O slayer of foes, I have no complaint even if thou beest unpropitious to me. I have, O sinless one, also no complaint that though by birth I am superior to Kunti yet I am inferior to her in station.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीपुत्रेषु जातेषु धृतराष्ट्रात्मजेषु च।  
@@ -59,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not grieve, O thou of Kuru's race, that Gandhari hath obtained a hundred sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +119,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This, however, is my great grief that while Kunti and I are equal, I should be childless, while it should so chance that thou shouldst have offspring by Kunti alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वपत्यसंतानं कुन्तिराजसुता मयि।  
@@ -126,6 +143,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the daughter of Kuntibhoja should so provide that I should have offspring, she would then be really doing me a great favour and benefiting thee likewise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +179,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She being my rival, I feel a delicacy in soliciting any favour of her. If thou beest, O king, propitiously disposed to me, then ask her to grant my desire.'
+
+"Hearing her, Pandu replied, 'O Madri, I do revolve this matter often in my own mind, but I have hitherto hesitated to tell thee anything, not knowing how thou wouldst receive it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममाप्येष सदा माद्रि हृद्यर्थः परिवर्तते।  
@@ -181,6 +210,11 @@ _पाण्डु बोले—_ माद्री! यह बात मे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Now that I know what your wishes are, I shall certainly strive after that end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +247,13 @@ _पाण्डु बोले—_ माद्री! यह बात मे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think that, asked by me, Kunti will not refuse.'
+
+"Vaisampayana continued, 'After this, Pandu addressed Kunti in private, saying, 'O Kunti, grant me some more offspring for the expansion of my race and for the benefit of the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +309,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O blessed one, provide thou that I myself, my ancestors, and thine also, may always have the funeral cake offered to us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा मन्त्रविदो विप्रास्तपस्तप्त्वा सुदुष्करम्।  
@@ -308,6 +354,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O, do what is beneficial to me, and grant me and the world what, indeed, is the best of benefits. O, do what, indeed, may be difficult for thee, moved by the desire of achieving undying fame. Behold, Indra, even though he hath obtained the sovereignty of the celestials, doth yet, for fame alone, perform sacrifices. O handsome one, Brahmanas, well-acquainted with the Vedas, and having achieved high ascetic merit, do yet, for fame alone, approach their spiritual masters with reverence. So also all royal sages and Brahmanas possessed of ascetic wealth have achieved, for fame only, the most difficult of ascetic feat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा त्वं माद्रीं प्लवेनैव तारयैनामनिन्दिते।  
@@ -338,6 +389,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O blameless one, rescue this Madri as by a raft (by granting her the means of obtaining offspring), and achieve thou imperishable fame by making her a mother of children.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +427,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Thus addressed by her lord, Kunti readily yielded, and said unto Madri, 'Think thou, without loss of time, of some celestial, and thou shall certainly obtain from him a child like unto him.' Reflecting for a few moments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो माद्री विचार्यैवं जगाम मनसाश्विनौ।  
@@ -391,6 +452,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Madri thought of the twin Aswins, who coming unto her with speed begat upon her two sons that were twins named Nakula and Sahadeva, unrivalled on earth for personal beauty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलं सहदेवं च रूपेणाप्रतिमौ भुवि।  
@@ -410,6 +476,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as soon as they were born, an incorporeal voice said, 'In energy and beauty these twins shall transcend even the twin Aswins themselves.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +533,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed possessed of great energy and beauty, they illumined the whole region.
+
+"O king, after all the children were born the Rishis dwelling on the mountain of a hundred peaks uttering blessings on them and affectionately performing the first rites of birth, bestowed appellations on them. The eldest of Kunti's children was called Yudhishthira, the second Bhimasena, and the third Arjuna, and of Madri's sons, the first-born of the twins was called Nakula and the next Sahadeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठं युधिष्ठिरेत्येवं भीमसेनेति मध्यमम्।  
@@ -501,6 +579,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those foremost sons born at an interval of one year after one another, looked like an embodied period of five years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -555,6 +638,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And king Pandu, beholding his children of celestial beauty and of super-abundant energy, great strength and prowess, and of largeness of soul, rejoiced exceedingly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच पृथा राजन् रहस्युक्ता तदा सती।  
@@ -584,6 +672,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the children became great favourites of the Rishis, as also of their wives, dwelling on the mountain of a hundred peaks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +808,11 @@ _वृष्णियोंने कहा—_ महायशस्वी व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Some time after, Pandu again requested Kunti on behalf of Madri. Addressed, O king, by her lord in private, Kunti replied, 'Having given her the formula of invocation only once, she hath, O king, managed to obtain two sons. Have I not been thus deceived by her, I fear, O king, that she will soon surpass me in the number of her children. This, indeed, is the way of all wicked women. Fool that I was, I did not know that by invoking the twin gods I could obtain at one birth twin children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसुदेवस्तथेत्युक्त्वा विससर्ज पुरोहितम् ।  
@@ -764,6 +862,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I beseech thee, O king, do not command me any further.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पाण्डुः क्रियाः सर्वाः पाण्डवानामकारयत्।  
@@ -791,6 +894,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let this be the boon granted (by thee) to me.'
+
+"Thus, O king, were born unto Pandu five sons who were begotten by celestials and were endued with great strength, and who all lived to achieve great fame and expand the Kuru race. Each bearing every auspicious mark on his person, handsome like Soma, proud as the lion, well-skilled in the use of the bow, and of leonine tread, breast, heart, eyes, neck and prowess, those foremost of men, resembling the celestials themselves in might, began to grow up. And beholding them and their virtues growing with years, the great Rishis dwelling on that snowcapped sacred mountain were filled with wonder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -824,6 +934,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the five Pandavas and the hundred sons of Dhritarashtra--that propagator of the Kuru race--grew up rapidly like a cluster of lotuses in a lake.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

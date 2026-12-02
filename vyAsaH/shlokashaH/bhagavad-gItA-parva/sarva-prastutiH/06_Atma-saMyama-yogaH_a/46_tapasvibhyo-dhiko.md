@@ -40,6 +40,11 @@ title = "46 तपस्विभ्योऽधिको योगी"
 
 6.46 Whatever end of human endeavour is attained by mere austerity, by knowledge of different subjects (i.e., different from experience of the self) and by mere rituals like the horse-sacrifice etc., greater than all these is the end achieved through Yoga. Conseently the Yogin is superior to those who practise austerity, to those who possess learning and to those who perform rituals. Therefore, O Arjuna, become a Yogin. Thus, so far the vision of the self, which has been expounded in the teaching of Prajapati as forming a part of supreme Vidya, has been taught; then Sri Krsna extols that supreme Vidya:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The yogī ranks higher than the tapasvis, higher yet than the jñānīs; higher is he than the karmis. Hence, Arjuna! become thou the yogī.'
+</details>
 </details>
 
 </div>
@@ -124,6 +129,7 @@ so, tasmat, therefore; O Arjuna, bhava, do you become a yogi.
 संबोधनार्थः।
 </details>
 
+
 <details><summary>रामरायः - ४६</summary>
 
 तपस्विभ्य इति। कथं नित्यमुक्तेभ्यः ज्ञानिभ्यः योगिनः आधिक्यम्? अत आह— ज्ञानमत्र शास्त्रार्थपाण्डित्यमिति। न तु ब्रह्मात्मैक्यज्ञानमित्यर्थः। मुक्तिं प्रति ज्ञानस्य साक्षात्साधनत्वात् , ज्ञानसाधनयोगस्य परम्परासाधनत्वाच्चेति भावः। तस्मादिति। यस्माद् ध्यानयोगी तपस्व्याद्यधिकस्तस्मादित्यर्थः। आधिक्यस्यैव सर्वैराकाङ्क्ष्यमाणत्वादिति भावः। 
@@ -131,6 +137,23 @@ so, tasmat, therefore; O Arjuna, bhava, do you become a yogi.
 ननु क्षत्रियस्याज्ञस्य ते कर्मयोग एवाधिकार इति ‘कुरु कर्मैव तस्मात्त्वम् , कर्मण्येवाधिकारस्ते’ इत्यादिना भगवता पूर्वमर्जुनं प्रत्युपदिष्टम्। इदानीं तु योगी भवेत्युच्यते। ध्यानयोगश्च संन्यासिन एव, न तु गृहस्थस्येति सिद्धान्तितम्। क्षत्रियस्य नास्ति संन्यासाधिकार इति स्थापितम्। अतः कथमुच्यते योगी भवार्जुनेति चेत्? नैष दोषः; युद्धादिरूपं कर्मयोगमनुष्ठाय, ततः संन्यस्य योगी भवार्जुनेति श्रीकृष्णतात्पर्यात्। न च क्षत्रियस्य संन्यासेऽनधिकार इति वाच्यम् ; शिखायज्ञोपवीतत्यागादिरूपसमन्त्रकमुख्यसंन्यासे क्षत्रियस्यानधिकारेऽपि दारापत्यादिसर्वपरिग्रहपरित्यागरूपामुख्यसंन्यासेऽधिकारोऽस्त्येव, मुचुकुन्दादीनां क्षत्रियाणां सर्वपरिग्रह- परित्यागपूर्वकं कस्मिंश्चिद् विजने देशे ध्यानयोगावस्थितत्वस्य पुराणादिष्ववगमाद् , एतादृशसंन्यासस्यैव क्षत्रियस्य विहितत्वेन विध्यतिक्रमदोषाभावाच्च। न चैवं संन्यासिन एव ध्यानयोगेऽधिकारे कथमसंन्यासिनां वसिष्ठादीनां ध्यानयोगित्वमिति वाच्यम् ; लोकातीतचरितानां तेषामिहोदाहरणस्यायुक्तत्वात्। तत्त्वविदो हि ते यथाप्रारब्धं यथा कथञ्चिद् वर्तन्ते। प्रपञ्चितं चैतदधस्ताद् बहुशः। ज्ञानमिति। योगिनः सर्वाधिकत्वे फलितमाह— तस्मादिति॥४६॥
 
 [[३५७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+A Yogin is deemed superior to men of austerity, and superior to even men of knowledge;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तपस्विभ्य इति । तपस्विनस्तापसाः कृच्छ्रचान्द्रायणादिपञ्चाग्निमध्यस्थत्वादितपोभिरतामुमुक्षवस्तेभ्यो योगी उक्तलक्षणो ब्रह्मविद्यतिरधिको भवति । तपसा कल्मषं हन्तीति स्मरणात्तेषां तपसः पापनिवृत्त्येकप्रयोजनवत्वेनाल्पफलत्वात्तेभ्योऽल्पप्रयोजनवद्भ्यः प्राजापत्यादिलोकगामिभ्यो ज्ञाननिष्ठया पुनरावृत्तिनिर्मुक्तविदेहमुक्तिपथगामी ब्रह्मविदुत्तमोऽधिको भवतीत्यर्थः । ज्ञानिभ्यो मीमांसादिशास्त्रार्थविद्भ्योऽप्यधिक उत्तमो मतः संमतः । तेषां शास्त्रार्थज्ञानस्य धर्मानुष्ठानानुष्ठापनैकप्रयोजनत्वेनाल्पफलकत्वात् । यद्यपि ऽयस्तु व्याकुरुते वाचं यस्तु मीमांसते गिरम् । तावुभौ पुण्यकर्माणौ पङ्क्तिपावनपावनौ ॥ ऽ इति तेषां पुण्यकर्मत्वं पावकत्वं च विद्यते, तथापि तेन पुण्यलोकप्राप्तिः पुनरावृत्तिरप्यस्यतस्तेभ्य उक्तलक्षणो योग्येवाधिको भवति । किंच कर्मिभ्योऽग्निहोत्रादिवैदिककर्मनिष्ठेभ्यश्च योग्येवाधिको भवति । यद्यपि ऽअपाम सोमममृता अभूमऽ इति ऽअक्षय्यं ह वै चातुर्मास्ययाजिनः सुकृतं भवतिऽ इति कर्मिणाममृतत्वं सुकृतस्याक्षय्यत्वं च श्रूयते, तथापि तस्याग्निष्टोमादिपुण्यकर्मापेक्षयाक्षय्यत्वं नतु स्वाभाविकं तथैवामरत्वं च मर्त्यापेक्षया पुनःपुनर्मरणराहित्यं न तु मुक्तिः । यतः ऽनाकस्य पृष्ठे ते सुकृतेऽनुभूत्वेमं लोकं हीनतरं वा विशन्तिऽ इति कर्मिणां पुनरावृत्तिः श्रूयते । ततः कर्मिभ्यश्च निरुक्तलक्षणो योग्येवाधिक उत्तमो भवति । चकार उक्तेभ्योऽनुक्तेभ्यः सांख्ययोगादिमतनिष्ठेभ्यः सर्वेभ्यो ज्ञाननिष्ठो ब्रह्मविदेव श्रेष्ठ इति ज्ञापनार्थः । यस्मादेवं तस्मान्मुमुक्षुश्चेत्त्वं योगी भव । हे अर्जुन, योगनिष्ठाजनितसम्यग्ज्ञानबलेन पुनरावृत्तिरहितं ब्राह्मं पदं विंदेहकैवल्याख्यं प्राप्स्यसीत्यर्थः ।  
+विदेहमुक्तेरसाधारणकारणसम्यग्ज्ञानसिद्धये समाधिनिष्ठायामधिष्ठितवतो योगिनः परमपुरुषार्थसाधकत्वात्तापंसादिभ्योऽधिकत्वं प्रतिपाद्येदानीं सर्वदा समाध्यनुष्ठानाभावे श्रवणश्रावणकोव्यापि सम्यक् ज्ञानं न सिध्यति । तदभावे विदेहमुक्तिश्च । ततो मुमुक्षोर्यतेरवश्यं समाधिः कर्तव्य इति ज्ञापयितुं तस्य समाधिश्रमाद्वाह्यतो देशकालमूलबन्धासननियमादिश्रमरहितं समाधिं सूचयितुमिच्छया तन्निष्ठावन्तं स्तौति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तपस्विभ्य इति । हे अर्जुन ! कृच्छ्रचान्द्रायणादिरूपं तपः, तस्मिन् निष्ठा येषां ते तपस्विनः, तेभ्यः तपस्विभ्यः योग्यधिक इति मतः । योग्यपेक्षया ज्ञान्यधिक इति तत्राह—ज्ञानीति । केवलशास्त्रार्थपरिज्ञानं येषां ते ज्ञानिनः तेभ्यो ऽपि योग्यधिकः । निष्कामकर्मानुष्ठातारो योग्यधिका इति तत्राह-कर्मिभ्य इति । ईश्वरार्पणबुद्ध्या चित्तशुद्धिपर्यवसायि निष्कामकर्मानुष्ठानं ये कुर्वन्ति ते कर्मिणः तेभ्यः कर्मिभ्यश्चापि प्रत्यग्भिन्नब्रह्मापरोक्षसम्यग्ज्ञानारूढो योगी अधिक इति मतो निश्चितः । यस्मादेवं तस्मात् त्वमसंप्रज्ञातसमाधिलक्षणध्यानयोगी भव ।  
+विराडाद्युपासका बहवो वर्तन्ते, तेषां मध्ये कतमः श्रेयानिति तत्राह-
 </details>
 </details>
 
@@ -162,6 +185,11 @@ so, tasmat, therefore; O Arjuna, bhava, do you become a yogi.
 इत्येतद्योगज्ञानविषयमेव न तद्ब्रह्मज्ञानविषयमित्येतत्पुराणवाक्येन
 स्थापयति **अज्ञात्वे**ति। योगमिति शेषः। साधनाधिकं साधनेष्वधिकम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Yogi is superior to those that practise austerities; he is decidedly superior to even the learned. The Yogi is superior even to those that perform Karma (duties); therefore be thou Yogi; O Arjuna.
+</details>
 </details>
 
 </div>
@@ -177,6 +205,18 @@ so, tasmat, therefore; O Arjuna, bhava, do you become a yogi.
 <details><summary>शङ्करनारायणः</summary>
 
 6.46 Tapasvibhyah etc. The superiority \[of Yogin\] over the men of austerities has already been indicated. The knowledge is the fruit of Yoga. Hence Yogin's superiority over the men of knowledge. He is superior to men of action, because he alone knows how to perform action. The God-discarding difficult Yoga, does not itself yield success. This is stated \[as\]-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. १५७) तपस्विभ्योऽधिको योगी ज्ञानिभ्योऽपि मतोऽधिकः ।  
+कर्मिभ्यश्चाधिको योगी तस्माद्योगी भवार्जुन ॥ ४८ ॥
+
+सुतीव्रस्यापि तपोमात्रस्य अन्तवत्फलत्वात् तपस्विभ्यः योगी  
+नित्यनिरुत्तरानन्दमयसमाधिमान् अधिकः प्रकृष्टः, ज्ञानिभ्योऽपि  
+केवलज्ञानमात्रशरणेभ्यः, तथा कर्मिभ्यः  
+यज्ञादिकेवलकर्मवद्भ्यः अधिकः तस्मात् त्वं यथोपदिष्टं योगं  
+स्वीकृत्य सर्वोत्कृष्टो योगी भव ॥ ४८ ॥
 </details>
 </details>
 
@@ -255,6 +295,16 @@ he is also superior to men of action; therefore be thou a Yogi, O Arjuna.
 than the wise; अपि even; मतः thought; अधिकः superior; कर्मिभ्यः than the men of action; च and; अधिकः superior; योगी the Yogi; तस्मात् therefore;
 योगी a Yogi; भव be; अर्जुन O Arjuna.Commentary Tapasvi One who observes the austerities of speech; mind and body prescribed in chapter XVII. 14;
 15 and 16.Jnani One who has a knowledge of the scriptures (an indirect knowledge or theoretical knowledge of the Self).Karmi He who performs the Vedic rituals.To all these the Yogi is superior; for he has the direct knowledge of the Self through intuition or direct cognition through Nirvikalpa Samadhi. (Cf.V.2XII.12XIII.24)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Yogi is regarded as greater than ascetics, greater than even men of knowledge and greater also than those devoted to work; therefore be a Yogi, O Arjuna.
+</details>
+
+<details><summary>Telang</summary>
+
+The devotee is esteemed higher than the performers of penances, higher even than the men of knowledge, and the devotee is higher than the men of action; therefore, O Arguna! become a devotee.
 </details>
 </details>
 

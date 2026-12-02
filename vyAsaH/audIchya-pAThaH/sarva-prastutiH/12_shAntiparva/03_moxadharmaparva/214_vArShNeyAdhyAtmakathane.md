@@ -29,6 +29,11 @@ title_full = "214 ब्रह्मचर्य तथा वैराग्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'I shall now tell thee what the means are (for conquering the senses) as seen with the eye of the scriptures. A person, O king, will attain to the highest end by the help of such knowledge and by framing his conduct accordingly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रोपायं प्रवक्ष्यामि यथावच्छास्त्रचक्षुषा ।  
@@ -48,6 +53,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Amongst all living creatures man is said to be the foremost.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -69,6 +79,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Among men, those that are regenerate have been called the foremost; and amongst the regenerate, they that are conversant with the Vedas. These last are regarded as the souls of all living creatures. Indeed, those Brahmanas that are conversant with the Vedas are regarded as all-seeing and omniscient. They are persons who have become conversant with Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतात्मभूतास्ते सर्वज्ञाः सर्वदर्शिनः ।  
@@ -88,6 +103,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As a blind man, without a guide, encounters many difficulties on a road, so has a person destitute of knowledge to encounter many obstacles in the world. For this reason, those that are possessed of knowledge are regarded as superior to the rest. Those that are desirous of acquiring virtue practise diverse kinds of rites according to the dictates of the scriptures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +149,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They do not, however, succeed in attaining to Emancipation, all that they gain being those good qualities of which I shall presently speak. Purity of speech, of body, and of mind, forgiveness, truth, steadiness, and intelligence,--these good qualities are displayed by righteous persons observant of both kinds of religion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाग्देहमनसां शौचं क्षमा सत्यं धृतिः स्मृतिः।  
@@ -154,6 +179,13 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That which is called Brahmacharya (religion of abstention or yoga) is regarded as the means of attaining to Brahma. That is the foremost of all religions. It is by the practice of that religion that one obtains the highest end (viz., Emancipation). Brahmacharya is divested of all connection with the five vital breaths, mind, understanding, the five senses of perception, and the five senses of action.
+
+It is on that account free from all the perceptions that the senses give. It is heard only as a word, and its form, without being seen, can only be conceived. It is a state of existence depending only on the mind. It is free from all connection with the senses. That sinless state should be attained to by the understanding alone. He that practises it duly attains to Brahma; he that practises it half and half, attains to the condition of the gods; while he that practises it indifferently, takes birth among Brahmanas and possessed of learning attains to eminence. Brahmacharya is exceedingly difficult to practise. Listen now to the means (by which one may practise it).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +230,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That regenerate person who betakes himself to it should subdue the quality of Passion as soon as it begins to manifest itself or as soon as it begins to be powerful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +282,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One that has betaken oneself to that vow should not speak with women. He should never cast his eyes on an undressed woman. The sight of women, under even indifferent circumstances, fills all weak-minded men with Passion. If a person (while observing this vow) feels a desire for woman rising in his heart, he should (as an expiation) observe the vow called Krichcchra and also pass three days in water. If desire is entertained in course of a dream, one should, diving in water, mentally repeat for three times the three Riks by Aghamarshana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योषितां न कथा श्राव्या न निरीक्ष्या निरम्बराः।  
@@ -264,6 +306,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That wise man who has betaken himself to the practice of this vow should, with an extended and enlightened mind, burn the sins in his mind which are all due to the quality of Passion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +356,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the duct that bears away the refuse of the body is very closely connected with the body, even so the embodied Soul is very closely connected with the body that confines it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुणपामेध्यसंयुक्तं यद्वदच्छिद्रबन्धनम् ।  
@@ -349,6 +401,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The different kinds of juices, passing through the network of arteries, nourish men's wind and bile and phlegm, blood and skin and flesh, intestines and bones and marrow, and the whole body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दश विद्याद् धमन्योऽत्र पञ्चेन्द्रियगुणावहाः।  
@@ -369,6 +426,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know that there are ten principal ducts. These assist the functions of the five senses. From those ten branch out thousands of other ducts that are minuter in form. Like rivers filling the ocean at the proper season, all these ducts, containing juices nourish the body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेताः शिरा नद्यो रसोदा देहसागरम्।  
@@ -388,6 +450,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Leading to the heart there is a duct called Manovaha. It draws from every part of the human body the vital seed which is born of desire. Numerous other ducts branching out from that principal one extend into every part of the body and bearing the element of heat cause the sense of vision (and the rest).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +496,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the butter that lies within milk is churned up by churning rods, even so the desires that are generated in the mind (by the sight or thought of women) draw together the vital seed that lies within the body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पयस्यन्तर्हितं सर्पिर्यद्वन्निर्मथ्यते खजैः ।  
@@ -454,6 +526,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the midst of even our dreams passion having birth in imagination assails the mind, with the result that the duct already named, viz., Manovaha, throws out the vital seed born of desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +558,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great and divine Rishi Atri is well-conversant with the subject of the generation of the vital seed. The juices that are yielded by food, the duct called Manovaha, and the desire that is born of imagination,--these three are the causes that originate the vital seed which has Indra for its presiding deity. The passion that aids in the emission of this fluid is, therefore, called Indriya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षिर्भगवानत्रिर्वेद तच्छ्रुक्रसम्भवम् ।  
@@ -507,6 +589,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those persons who know that the course of vital seed is the cause of (that sinful state of things called) intermixture of castes, are men of restrained passions. Their sins are regarded to have been burnt off, and they are never subjected to rebirth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये वै शुक्रगतिं विद्युर्भूतसंकरकारिकाम्।  
@@ -526,6 +613,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that betakes himself to action simply for the purposes of sustaining his body, reducing with the aid of the mind the (three) attributes (of Goodness, Passion, and Darkness) into a state of uniformity, and brings at his last moments the vital breaths to the duct called Manovaha, escapes the obligation of rebirth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +639,13 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Mind is sure to gain Knowledge. It is the Mind that takes the form of all things. The minds of all high-souled persons, attaining to success through meditation, become freed from desire, eternal, and luminous.
+
+Therefore, for destroying the mind (as mind), one should do only sinless deeds and freeing oneself from the attributes of Passion and Darkness, one is sure to attain to an end that is very desirable. Knowledge (ordinarily) acquired in younger days becomes weakened with decrepitude.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भविता मनसो ज्ञानं मन एव प्रजायते।  
@@ -566,6 +665,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A person, however, of ripe understanding succeeds, through the auspicious effects of past lives, in destroying his desires.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -606,6 +710,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such a person, by transcending the bonds of the body and the senses like a traveller crossing a path full of obstacles, and transgressing all faults he sees, succeeds in tasting the nectar (of Emancipation).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

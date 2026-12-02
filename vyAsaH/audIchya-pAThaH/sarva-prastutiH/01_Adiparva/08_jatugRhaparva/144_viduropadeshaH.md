@@ -41,6 +41,13 @@ title_full = "144 पाण्डवोंकी वारणावत-यात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Jatugriha Parva continued)
+
+"Vaisampayana said, 'Meanwhile the Pandavas got into their cars, yoking thereto some fine horses endued with the speed of wind. While they were on the point of entering their cars, they touched, in great sorrow, the feet of Bhishma, of king Dhritarashtra, of the illustrious Drona, of Kripa, of Vidura and of the other elders of the Kuru race. Then saluting with reverence all the older men, and embracing their equals, receiving the farewell of even the children, and taking leave of all the venerable ladies in their household, and walking round them respectfully, and bidding farewell unto all the citizens, the Pandavas, ever mindful of their vows, set out for Varanavata. And Vidura of great wisdom and the other bulls among the Kurus and the citizens also, from great affliction, followed those tigers among men to some distance. And some amongst the citizens and the country people, who followed the Pandavas, afflicted beyond measure at beholding the sons of Pandu in such distress, began to say aloud, 'King Dhritarashtra of wicked soul seeth no things with the same eye.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवास्तु रथान् युक्तान् सदश्वैरनिलोपमैः।  
@@ -108,6 +115,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kuru monarch casteth not his eye on virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरश्च महाप्राज्ञस्तथान्ये कुरुपुङ्गवाः ।  
@@ -155,6 +167,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither the sinless Yudhishthira, nor Bhima the foremost of mighty men, nor Dhananjaya the (youngest) son of Kunti, will ever be guilty (of the sin of waging a rebellious war).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि पापमपापात्मा रोचयिष्यति पाण्डवः।  
@@ -174,6 +191,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When these will remain quiet, how shall the illustrious son of Madri do anything? Having inherited the kingdom from their father, Dhritarashtra could not bear them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +248,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How is that Bhishma who suffers the exile of the Pandavas to that wretched place, sanctions this act of great injustice? Vichitravirya, the son of Santanu, and the royal sage Pandu of Kuru's race both cherished us of old with fatherly care.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितेव हि नृपोऽस्माकमभूच्छांतनवः पुरा।  
@@ -246,6 +273,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But now that Pandu that tiger among men, hath ascended to heaven, Dhritarashtra cannot bear with these princes his children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्मिन् पुरुषव्याघ्रे देवभावं गते सति।  
@@ -262,6 +294,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 स तस्मिन्पुरुषव्याघ्रे देवभावं गते सति।  
 राजपुत्रानिमान्बालान्धृतराष्ट्रो न मृष्यति॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स तस्मिन् पुरुषव्याघ्रेऽदृष्टभावम् इत्यत्र अदृष्टभावं मरणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -271,6 +308,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We who do not sanction this exile shall all go, leaving this excellent town and our own homes, where Yudhishthira will go.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +338,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Unto those distressed citizens talking in this way, the virtuous Yudhishthira, himself afflicted with sorrow, reflecting for a few moments said, 'The king is our father, worthy of regard, our spiritual guide, and our superior.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +392,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To carry out with unsuspicious hearts whatever he biddeth, is indeed, our duty. Ye are our friends. Walking round us and making us happy by your blessings, return ye to your abodes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्तः सुहृदोऽस्माकमस्मान् कृत्या प्रदक्षिणम्।  
@@ -375,6 +427,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the time cometh for anything to be done for us by you, then, indeed, accomplish all that is agreeable and beneficial to us.' Thus addressed, the citizens walked round the Pandavas and blessed them with their blessings and returned to their respective abodes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तास्तदा पौराः कृत्वा चापि प्रदक्षिणम्।  
@@ -394,6 +451,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And after the citizens had ceased following the Pandavas, Vidura, conversant with all the dictates of morality, desirous of awakening the eldest of the Pandavas (to a sense of his dangers), addressed him in these words. The learned Vidura, conversant with the jargon (of the Mlechchhas), addressed the learned Yudhishthira who also was conversant with the same jargon, in the words of the Mlechchha tongue, so as to be unintelligible to all except Yudhishthira.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +497,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 न केवलं पौरेभ्य एव तद्वचनं गोपनीयमपि तु समीपस्थैरपि युधिष्ठिरादन्यैर्न ज्ञातुं शक्यमित्याह । प्राज्ञ इति । प्राज्ञो बुद्धिमाननेकभाषाभिज्ञत्वात् । प्राज्ञत्वमेवाह । प्राज्ञप्रलापज्ञ इति । प्रकर्षेणाज्ञानां पशुप्रायाणां वेदविरोधिनां म्लेच्छानां प्रलापोनर्थकं सम्यक्प्रकृतिप्रत्ययविभागेनानिष्पन्नत्वादर्थानवबोधकं वचनं देशभाषारूपं लुप्तवर्णम् अधिकवर्णं विकृतवर्णं च पदजातं यत्र तादृशभाषाभिज्ञ इत्यर्थः । तत्र लुप्तवर्णं काण्वशतपथे इन्द्रेणासुरान्प्रति भवतामग्नौ इमां चित्राख्यां मदीयाम् इष्टकामुपधास्ये इति पृष्टे उपहीत्यसुखचनम् । तथा आदास्ये इत्युक्ते आहीति प्रतिवचनम् । तत्र उपधेहि आदेहीति वक्तव्ये वर्णलोपः । अधिकवर्नं तु गौरिति वक्तव्ये गावी गोणी गोता गोपोतलिकेति प्रयुञ्जते । तथा विकृतवर्णे ते सुरा हेलयो हेलय इति वदन्तः परावभूवुरिति । अरय इत्यपेक्षिते रेफस्थाने लकारः प्रयुज्यते वेदेपि असुरभाषानुवादे तेनेयं शङ्काप्यपास्ता । यद्यपि युधिष्ठिरं प्रति विदुरेण म्लेच्छभाषया उक्तं तथापि व्यासेन तत्संस्कृतेनैवोपनिबद्धमिति । आदिपर्वणि नानादेशभाषाश्चात्र ग्रथ्यन्त इति प्रतिज्ञानात् । स एवं प्राज्ञः प्राज्ञप्रलापज्ञश्च विदुरो युधिष्ठिरं प्रलापज्ञं म्लेच्छभाषाभिज्ञम् इदं वक्ष्यमाणं वचो म्लेच्छभाषारूपं प्राज्ञः प्रकर्षेणाजानतः । प्राज्ञं प्रकर्षेण अर्थतो ज्ञातुमशक्यम् अज्ञापकम् अर्थानामनवबोधकं वा । कथं तर्हि तेन वचनेनास्यापि बोधो भविष्यतीत्याशङ्क्याह । प्रलापज्ञः प्रलापज्ञमिति प्रलापं जानतः । प्रलापज्ञापकं प्रलापज्ञमिति पूर्वार्धे शब्दतो म्लेच्छभाषाभिज्ञत्वमुक्तम् । इह त्वर्थतस्तदभिज्ञत्वमित्यपौनरुक्त्यम् । प्राज्ञ इति प्रलापज्ञ इति च उत्तरार्धे क्विबन्तस्य षष्ठ्यन्तस्य रूपे । प्राज्ञं प्रलापज्ञमिति तु अन्तर्भावितण्यर्थात् ज्ञाधातोः कप्रत्ययान्तस्य रूपे । वचो वचनीयमवश्यं वक्तव्यमित्यर्थः । अत एवाब्रवीत् अत्रोत्तरार्धं गौडपाठ एव दृश्यते । तदभावे तु पूर्वार्धादेवायमर्थः प्रत्येतव्यः । सर्वथापि म्लेच्छभाषयोक्तोर्थो म्लेच्छभाषयैव सङ्गृह्यत इति तात्पर्यम् । अन्यथा अलोहमित्याद्यपि व्यासो नावक्ष्यत् । यथाश्रुतं जातुषमेव गृहं भवद्दाहार्थे तत्र कृतमिति म्लेच्छभाषया विदुरेण युधिष्ठिरो बोधित इत्येव तेनोक्तं स्यात् ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्राज्ञः प्राज्ञप्रलापज्ञ इत्यादिविदुरनिगूढोक्तिरूपषट्पद्यानामयं भावः – प्राज्ञः स्वयं कुशलः प्राज्ञप्रलापज्ञः प्राज्ञस्य सञ्ज्ञया वदतः कुशलस्य प्रलापं यो जानाति स तथोक्तः । इदं उपरि वक्ष्यमाणं सञ्ज्ञावचनं विज्ञाय आपदं स्वपीडारूपसङ्कटं यथा निस्तरेत्तथा कुर्यात् इति नीतिकथनव्याजेन धर्मराजं प्रत्येव बुद्धिकथनम् । ये पुरुषाः अलोहं लोहव्यतिरिक्तं निशितं शरीरपरिकृन्तनं शस्त्रं कपटगृहादिरूपशस्त्रम् । शरीरं परितः कृन्ततीत्युक्त्या स्वोक्तशस्त्रस्य सर्वाङ्गव्रणकारित्त्वं सूचयति । तान् प्रतिघातविदः स्ववैरिनाशककपटतन्त्रवेत्तॄन् तथा स्वचिकीर्षितप्रकारेण न घ्नन्ति । ऽयो वेत्ति न च तं घ्नन्ति प्रतिघातमिमं द्विषऽ इति पाठे इमं प्रतिघातं यो वेत्ति तं द्विषः न घ्नन्तीति योजना । कक्षघ्नं वननाशकं, शिशिरघ्नं हिमनाशकं, महाकुक्षेः बलं ओजश्च यस्मात्तत्तथोक्तम् । वननाशकत्वतुहिनौषधत्वभुक्तान्नपाचकत्वरूपलिङ्गेन तच्छस्त्रं अग्निरूपमिति सूचयति । ईदृग्रूपं शस्त्रं मानुषदेहो न संहेतेति मत्वा आत्मानं स्वदेहं यो रक्षति स जीवति । अचक्षुः अन्धः पन्थानं मार्गं न वेत्ति । अचक्षुर्दर्शोपि न वेत्ति । अधृतिः अधैर्यवान् भूतिं ऐश्वर्यं नाप्नोति । एतत्त्रमेयं मया बोधितस्त्वं बुध्यस्वेति भीमं प्रति क्षत्ताऽऽह । अनेन चक्षुष्मता त्वया दाहकगृहान्नि र्गमनमार्गः गन्तव्या दिक् च बोद्धुं शक्यत इति, तमोनिबिडगुहान्तर्गमने धीरेण च भवितव्यमिति च सूचितम् । धीरः अनासैर्दत्तं अलोहजं शस्त्रं विषदूषितभक्ष्यादिरूपशस्त्रं नादत्ते । अनेन भवद्वैरिणः  
+विषान्नादिकं दास्यन्ति, तन्न भोक्तव्यमिति सूचितम् । श्वाविट् शल्यकः । ऽशललः शल्यकः श्वाविट्ऽ इति हलः । शरणं रक्षकम् । ऽशरणं गृहरक्षित्रोःऽ इत्यमरः । स्वपक्षद्वयमासाद्य हुताशनात् वनानलात् प्रमुच्येतेत्युक्त्या स्वबाहुबलेनाग्निं निस्तरेति सूचितम् । धीर इत्युक्त्या इदं सर्वं भीमेनैव कर्तव्यमिति सूचयति । चरन्मार्गान्विजानातीत्यनेन अन्धकारेऽपि अग्रे अग्रे चरणं सञ्चारयित्वा गुहामार्गो ज्ञेय इति सूचयति । नक्षत्रैर्विन्दते दिश इत्यनेन गुहानिर्गमनानन्तरं नक्षत्रवीथीं ज्ञात्वा हास्तिनपट्टणव्यरिक्तमार्गेणैव गन्तव्यमिति सूचयति । आत्मना बुद्ध्या पञ्च आत्मनः स्वप्रतिनिधिभूतान् पञ्चजीवान् पाञ्चनस्य स्वस्त्रीयान् पीडयन् सः मदुक्तकारी न पीड्यते । अपि च आत्मना चित्तेन आत्मनः स्वस्य पञ्च पञ्चेत्यावृत्त्या योजनीयम् । ज्ञानेन्द्रियाणि कर्मेन्द्रियाणि च पीडयन् जयन् सः सदुक्तकारी न पीड्यते शत्रुभिर्न पीड्यते । शत्रून् जित्वा वसुधां प्राप्स्यतीति भावः । ऽजितेन्द्रियश्च वसुधां प्राप्स्यसीति वचोऽब्रवीत्ऽ इति वक्ष्यमाणत्वादियमपि योजना आवश्यकी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -469,6 +537,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He said, 'He that knoweth the schemes his foes contrive in accordance with the dictates of political science, should, knowing them, act in such a way as to avoid all danger. He that knoweth that there are sharp weapons capable of cutting the body though not made of steel, and understandeth also the means of warding them off, can never be injured by foes. He liveth who protecteth himself by the knowledge that neither the consumer of straw and wood nor the drier of the dew burneth the inmates of a hole in the deep woods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +609,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The blind man seeth not his way: the blind man hath no knowledge of direction. He that hath no firmness never acquireth prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाचक्षुर्वेत्ति पन्थानं नाचक्षुर्विन्दते दिशः।  
@@ -596,6 +674,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Remembering this, be upon your guard. The man who taketh a weapon not made of steel (i.e., an inflammable abode) given him by his foes, can escape from fire by making his abode like unto that of a jackal (having many outlets). By wandering a man may acquire the knowledge of ways, and by the stars he can ascertain the direction, and he that keepeth his five (senses) under control can never be oppressed y his enemies.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरन् मार्गान् विजानाति नक्षत्रैर्विन्दते दिशः।  
@@ -623,6 +706,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Thus addressed, Pandu's son, Yudhishthira the just replied unto Vidura, that foremost of all learned men, saying, 'I have understood thee.' Then Vidura, having instructed the Pandavas and followed them (thus far), walked around them and bidding them farewell returned to his own abode. When the citizens and Bhishma and Vidura had all ceased following, Kunti approached Yudhishthira and said, 'The words that Kshattri said unto thee in the midst of many people so indistinctly as if he did not say anything, and thy reply also to him in similar words and voice, we have not understood. If it is not improper; for us to know them I should then like to hear everything that had passed between him and thee.'
+
+"Yudhishthira replied, 'The virtuous Vidura said unto me that we should know that the mansion (for our accommodation at Varanavata) hath been built of inflammable materials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः प्रत्युवाच धर्मराजो युधिष्ठिरः।  
@@ -642,6 +732,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He said unto me, 'The path of escape too shall not be unknown to thee,'--and further,--'Those that can control their senses can acquire the sovereignty of the whole world.'--The reply that I gave unto Vidura was, 'I have understood thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -783,6 +878,11 @@ _युधिष्ठिरने कहा—_ माँ! जिनकी ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The Pandavas set out on the eighth day of the month of Phalguna when the star Rohini was in the ascendant, and arriving at Varanavata they beheld the town and the people.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

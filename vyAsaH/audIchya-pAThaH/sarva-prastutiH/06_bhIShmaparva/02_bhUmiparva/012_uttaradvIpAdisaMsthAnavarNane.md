@@ -29,6 +29,11 @@ title_full = "012 कुश, क्रौंच और पुष्कर आद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'O Kauravya, that which is heard about the islands in the north, I will recount to thee, O Great king. Listen to me now. (Thither in the north) is the ocean whose waters are clarified butter. Then is the ocean whose waters are curds. Next cometh the ocean whose waters are wine, and then is another ocean of water. The islands, O king, are double in area of one another as they proceed further and further towards the north.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरेषु च कौरव्य द्वीपेषु श्रूयते कथा।  
@@ -53,6 +58,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they are surrounded, O king, by these oceans.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the island that is in the middle, there is a large mountain called Goura made of red arsenic; on the western island, O king, is the mountain Krishna that is the favourite (abode) of Narayana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गौरस्तु मध्यमे द्वीपे गिरिर्मानःशिलो महान्।  
@@ -119,6 +134,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There Kesava guardeth celestial gems (in profusion), and thence, inclined to grace, he bestoweth happiness on creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र रत्नानि दिव्यानि स्वयं रक्षति केशवः।  
@@ -138,6 +158,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Along with the kingdoms there, O king, the (celestial) clump of Kusa grass in Kusadwipa, and the Salmali tree in the island of Salmalika, are adored.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +184,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the Krauncha island also, the mountain called Maha-krauncha that is a mine of all kinds of gems is, O king, always adored by all the four orders of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रौञ्चद्वीपे महाक्रौञ्चो गिरी रत्नचयाकरः।  
@@ -179,6 +209,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(There), O monarch, is the mountain called Gomanta that is huge and consists of all kinds of metals, and whereon always resideth, mingling with those that have been emancipated, the puissant Narayana, otherwise called Hari, graced with prosperity and possessed of eyes like lotus leaves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +242,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In Kusadwipa, O king of kings, there is another mountain variegated with corals and called after the name of that island itself. This mountain is inaccessible and made of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुशद्वीपे तु राजेन्द्र पर्वतो विद्रुमैश्चितः ॥ ९ ॥  
@@ -233,6 +273,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of great splendour, O Kauravya, there is a third mountain there that is called Sumida. The sixth is called Harigiri.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +328,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These are the six principal mountains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृतीयं सुरथाकारं चतुर्थं कम्बलं स्मृतम्।  
@@ -310,6 +360,15 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The intervening spaces between one another of these six mountains increaseth in the ratio of one to two as they proceed further and further towards the north. The first Varsha is called Audhido; the second is Venumandala; the third is called Suratha; the fourth is known by the name of Kamvala; the fifth Varsha is called Dhritimat; and the sixth is named Prabhakara; the seventh Varsha is called Kapila. These are the seven successive Varshas. In these, gods and Gandharvas, and other creatures of the universe, sport and take delight. In these Varshas the inhabitants never die. There, O king, are no robbers, nor any tribes of Mlecchas. All the residents are almost white in complexion, and very delicate, O king. [^g6_6_12_1_n1]
+
+[^g6_6_12_1_n1]: The second line of the 3rd sloka is read variously. The Bombay edition incorrectly reads 'Parvataccha' etc. etc.,; the Bengal reading is evameva etc. etc. The Bengal reading is better, although the true reading, I apprehend, is Evametais &c., &c.
+
+"'As regards the rest of the islands, O ruler of men, I will recount all that hath been heard by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +412,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen, O monarch, with an attentive mind. In the Krauncha island, O great king, there is a large mountain called Krauncha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाश्रुतं महाराज तदव्यग्रमनाः शृणु।  
@@ -380,6 +444,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Next to Krauncha is Vamanaka; and next to Vamanaka is Andhakara. And next to Andhakara, O king, is that excellent of mountains called Mainaka. After Mainaka, O monarch, is that best of mountains called Govinda; and after Govinda, O king, is the mountain called Nivida.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +480,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O multiplier of thy race, the intervening spaces between one another of these mountains increaseth in the ratio of one to two. I will now tell thee the countries that lie there. Listen to me as I speak of them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परस्तु द्विगुणस्तेषां विष्कम्भो वंशवर्धन।  
@@ -436,6 +510,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The region near Krauncha is called Kusala; that near Vamanaka is Manonuga. The region next to Manonuga, O perpetuator of Kuru's race, is called Ushna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +542,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After Ushna is Pravaraka; and after Pravaraka is Andhakaraka. The country after Andhakaraka is named Munidesa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उष्णात् परः प्रावरकः प्रावारादन्धकारकः।  
@@ -483,6 +567,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After Munidesa the region is called Dundubhiswana teeming with Siddhas and Charanas. The people are almost white in complexion, O king. All these countries, O monarch, are the habitations of gods and Gandharvas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +599,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In (the island of) Pushkara is a mountain called Pushkara that abounds with jewels and gems.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्करे पुष्करो नाम पर्वतो मणिरत्नवान् ॥ २४ ॥
@@ -535,6 +629,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There always dwelleth the divine Prajapati himself. Him all the gods and great Rishis always adore with gratifying words and worship reverently, O king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -564,6 +663,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Diverse gems from Jamvudwipa are used there. In all these islands, O king, Brahmacharyya, truth, and self-control of the dwellers, as also their health and periods of life, are in the ratio of one to two as the islands are more and more remote (northwards). O king, the land in those islands, O Bharata, comprises but one country, for that is said to be one country in which one religion is met with. The Supreme Prajapati himself, upraising the rod of chastisement, always dwelleth there, protecting those islands. He, O monarch, is the king. He is their source of bliss. He is the father, and he is the grand-father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,6 +792,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He it is, O best of men, that protecteth all creatures there, mobile or immobile.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परं समा नाम दृश्यते लोकसंस्थितिः।  
@@ -719,6 +828,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cooked food, O Kauravya, cometh there of itself and the creatures eat it daily. O mighty-armed one. After these regions is seen a habitation of the name of Sama. It is of a starry-shape having four corners, and it hath, O king, thirty-three mandalas. There dwell, O Kauravya, four princely elephants adored by all. They are, O best of the Bharatas, Vamana, and Airavata, and another, and also Supratika. O king, with rent cheeks and mouth, I do not venture to calculate the proportions of these four elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तिष्ठन्ति कौरव्य चत्वारो लोकसम्मताः।  
@@ -744,6 +858,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Their length, breadth and thickness have for ever remained unascertained. There in those regions, O king, winds blow irregularly from all directions. These are seized by those elephants with the tips of their trunks which are of the complexion of the lotus and endued with great splendour and capable of drawing up everything in their way. And soon enough after seizing them they then always let them out.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -780,6 +899,21 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The winds, O king, thus let out by those respiring elephants, come over the Earth and in consequence thereof creatures draw breath and live.' [^g6_6_12_2_n1] [^g6_6_12_2_n2] [^g6_6_12_2_n3] [^g6_6_12_2_n4] [^g6_6_12_2_n5]
+
+[^g6_6_12_2_n1]: Vamanaka and Vamana are the same words the final ka being a suffix causing no difference of meaning. So Andhakaraka and Andhakara are the same.
+
+[^g6_6_12_2_n2]: Dig-gaja, i.e. an elephant supporting the globe. There are four such in Hindu mythology or ten according to some accounts.
+
+[^g6_6_12_2_n3]: i.e., with the juice trickling down from their cheeks and mouth. In the season of rut, a peculiar kind of juice issues from several parts of an elephant's body. It is believed to be the temporal-juice. The stronger and fierce the elephant, the greater the quantity of the juice that issues out its body.
+
+[^g6_6_12_2_n4]: Tasya (singular of Tad) and sa (masculine singular of Tad) both refer to the four elephants, Gaja-chatushtaya in singular.
+
+[^g6_6_12_2_n5]: Asamyadha lit. "Unbound" or "unrestrained," i.e. freely or irregularly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -827,6 +961,13 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said,--'Thou hast, O Sanjaya, told me everything about the first subject very elaborately. Thou hast also indicated the positions of the islands. 'Tell now, O Sanjaya, about what remains.'
+
+"Sanjaya said,--'Indeed, O great king, the islands have all been described to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परो वै विस्तरोऽत्यर्थं त्वया संजय कीर्तितः ॥ ३८ ॥  
@@ -859,6 +1000,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen now to what I truly say about the heavenly bodies and about Swarbhanu, O chief of the Kauravas, as regards its dimensions. It is heard, O king, that the planet Swarbhanu is globular.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -894,6 +1040,11 @@ _संजय बोले—_ महाराज! मैंने द्वी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Its diameter is twelve thousand Yojanas, and its circumference, because it is very large, is forty-two thousand Yojanas, O sinless one, as said by the learned of olden times. The diameter of the moon, O king, is stated to be eleven thousand Yojanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -945,6 +1096,11 @@ _संजय बोले—_ महाराज! मैंने द्वी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Its circumference, O chief of the Kurus, is stated to be thirty-eight thousand nine hundred Yojanas of the illustrious planet of cool rays.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्कम्भेण कुरुश्रेष्ठ त्रयस्त्रिंशत् तु मण्डलम्।  
@@ -966,6 +1122,11 @@ _संजय बोले—_ महाराज! मैंने द्वी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It hath been heard that the diameter of the beneficent, fast going and light-giving Sun, O thou of Kuru's race, is ten thousand Yojanas, and his circumference, O king, is thirty-five thousand eight hundred miles, in consequence of his largeness, O sinless one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -997,6 +1158,11 @@ _संजय बोले—_ महाराज! मैंने द्वी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These are the dimensions reckoned here, O Bharata, of Arka. The planet Rahu, in consequence of his greater bulk, envelops both the Sun and the Moon in due times. I tell thee this in brief. With the eye of science, O great king, I have now told thee all that thou hadst asked. Let peace be thine. I have now told thee about the construction of the universe as indicated in the Shastras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् प्रमाणमर्कस्य निर्दिष्टमिह भारत।  
@@ -1027,6 +1193,17 @@ _संजय बोले—_ महाराज! मैंने द्वी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Kauravya, pacify thy son Duryodhana. ' [^g6_6_12_4_n1] [^g6_6_12_4_n2]
+
+[^g6_6_12_4_n1]: It is a remarkable fact that the ratio between the diameter and the circumference of a circle was roughly known to the ancient Hindus. The circumference is nearly, as stated here, three times and a half of the diameter. The next ratio, of course, is slightly less, being three and one-seventh.
+
+[^g6_6_12_4_n2]: The first word of this sloka is variously read. 'Yathadishtam' is the Bengal reading, while the Bombay reading 'Yathoddishtam.' If the latter reading were adopted, the meaning would be as indicated (in the Sastras). The second line literally rendered, is "pacify thy son Duryodhana." But how Dhritarashtra is to pacify his son having listened to the geographical digression, is not easy to see.
+
+"Having listened to this charming Bhumi Parva, O chief of the Bharatas, a Kshatriya becometh endued with prosperity, obtaineth fruition of all his desires, and winneth the approbation of the righteous. The king who listeneth to this on days of the full-moon or the new-moon, carefully observing vows all the while, hath the period of his life, his fame and energy, all enhanced. His (deceased) sires and grandsires become gratified.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1103,6 +1280,13 @@ _संजय बोले—_ महाराज! मैंने द्वी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast now heard of all the merits that flow from this Varsha of Bharata where we now are!'" [^g6_6_12_5_n1]
+
+[^g6_6_12_5_n1]: For Sadhusattamas of the Bengal texts, the Bombay edition reads Sadhusammatas. I adopt the last.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

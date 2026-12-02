@@ -31,6 +31,11 @@ title_full = "026 (श्रीमद्भगवद्\u200cगीताया�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said,--"Unto him thus possessed with pity, his eyes filled and oppressed with tears, and desponding, the slayer of Madhu said these words."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा कृपयाविष्टमश्रुपूर्णाकुलेक्षणम् ।  
@@ -61,6 +66,13 @@ _संजय बोले—_ इस प्रकार करुणासे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Holy One said,--"Whence, O Arjuna, hath come upon thee, at such a crisis, this despondency that is unbecoming a person of noble birth, that shuts one out from heaven, and that is productive of infamy? Let no effeminacy be thine, O son of Kunti. This suits thee not. Shaking off this vile weakness of hearts, arise, O chastiser of foes.--"
+
+Arjuna said,--"How, O slayer of Madhu, can I with arrows contend in battle against Bhishma and Drona, deserving as they are.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुतस्त्वा कश्मलमिदं विषमे समुपस्थितम्।  
@@ -85,6 +97,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of foes, of worship? Without slaying (one's) preceptors of great glory, it is well (for one), to live on even alms in this world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +133,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By slaying preceptors, even if they are avaricious of wealth, I should only enjoy pleasures that are bloodstained!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं भीष्ममहं संख्ये द्रोणं च मधुसूदन।  
@@ -142,6 +164,11 @@ _अर्जुन बोले—_ हे मधुसूदन! मैं र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We know not which of the two is of greater moment to us, viz., whether we should conquer them or they should conquer us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +205,11 @@ _अर्जुन बोले—_ हे मधुसूदन! मैं र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By slaying whom we would not like to live,--even they, the sons of Dhritarashtra, stand before (us). My nature affected by the taint of compassion, my mind unsettled about (my) duty, I ask thee. Tell me what is assuredly good (for me).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +251,11 @@ _अर्जुन बोले—_ हे मधुसूदन! मैं र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am thy disciple.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्पण्यदोषोपहतस्वभावः  
@@ -248,6 +285,19 @@ _अर्जुन बोले—_ हे मधुसूदन! मैं र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O, instruct me, I seek thy aid. I do not see (that) which would dispel that grief of mine blasting my very senses, even if I obtain a prosperous kingdom on earth without a foe or the very sovereignty of the gods. '" [^g6_6_26_3_n1] [^g6_6_26_3_n2] [^g6_6_26_3_n3] [^g6_6_26_3_n4]
+
+[^g6_6_26_3_n1]: The commentators betray their ingenuity by emphasizing the word ishubhis (with arrows), explaining, "how can I encounter them with arrows whom I cannot encounter with even harsh words?"
+
+[^g6_6_26_3_n2]: Arthakaman is an adjective qualifying Gurun. Some commentators particularly Sreedhara, suggest that it may, instead, qualify bhogan. The meaning, however, in that case would be far-fetched.
+
+[^g6_6_26_3_n3]: Sreedhara explains that Karpanya is compassion (for kinsmen), and dosha is the fear of sin (for destroying a race). The first compound, therefore, according to him, means,--"My nature affected by both compassion and fear of sin, etc. It is better, however, to take Karpanya itself as a dosha (taint or fault). K. T. Telang understands it in this way. Upahata, however, is affected and not contaminated.
+
+[^g6_6_26_3_n4]: What Arjuna says here is that "Even if I obtain such a kingdom on Earth, even if I obtain the very kingship of the gods, I do not yet see that will dispel that grief which will overtake me if I slay my preceptor and kinsmen." Telang's version is slightly ambiguous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि प्रपश्यामि ममापनुद्याद्  
@@ -274,6 +324,11 @@ _अर्जुन बोले—_ हे मधुसूदन! मैं र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sanjaya said,--Having said this unto Hrishikesa, that chastiser of foes-Gudakesa--(once more) addressed Govinda, saying,--'I will not fight,'--and then remained silent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +361,13 @@ _संजय बोले—_ हे राजन्! निद्राको 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto him overcome by despondency, Hrishikesa, in the midst of the two armies, said. [^g6_6_26_4_n1]
+
+[^g6_6_26_4_n1]: The Bengal texts have Parantapa with a Visarga, thus implying that it refers to Gudakesa. The Bombay edition prints it without the Visarga, implying that it is in the vocative case, referring to Dhritarashtra, the listener.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +451,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Holy One said,--'Thou mournest those that deserve not to be mourned.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देहिनोऽस्मिन् यथा देहे कौमारं यौवनं जरा।  
@@ -439,6 +506,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou speakest also the words of the (so-called) wise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ।  
@@ -464,6 +536,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those, however, that are (really) wise, grieve neither for the dead nor for the living. It is not that, I or you or those rulers of men never were, or that all of us shall not hereafter be. Of an Embodied being, as childhood, youth, and, decrepitude are in this body, so (also) is the acquisition of another body. The man, who is wise, is never deluded in this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +569,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The contacts of the senses with their (respective) objects producing (sensations of) heat and cold, pleasure and pain, are not permanent, having (as they do) a beginning and an end. Do thou.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविनाशि तु तद् विद्धि येन सर्वमिदं ततम्।  
@@ -516,6 +598,11 @@ _अन्तवन्त इमे देहा नित्यस्योक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, endure them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +657,11 @@ _अन्तवन्त इमे देहा नित्यस्योक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For the man whom these afflict not, O bull among men, who is the same in pain and pleasure and who is firm in mind, is fit for emancipation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जायते म्रियते वा कदाचि-  
@@ -599,6 +691,11 @@ _अन्तवन्त इमे देहा नित्यस्योक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no (objective) existence of anything that is distinct from the soul; nor non-existence of anything possessing the virtues of the soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाविनाशिनं नित्यं य एनमजमव्ययम्।  
@@ -626,6 +723,11 @@ _अन्तवन्त इमे देहा नित्यस्योक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This conclusion in respect of both these hath been arrived at by those that know the truths (of things).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -733,6 +835,11 @@ _अव्यक्तोऽयमचिन्त्योऽयमविका�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know that [the soul] to be immortal by which all this [universe] is pervaded.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ चैनं नित्यजातं नित्यं वा मन्यसे मृतम्।  
@@ -757,6 +864,11 @@ _अव्यक्तोऽयमचिन्त्योऽयमविका�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No one can compass the destruction of that which is imperishable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -847,6 +959,15 @@ _अव्यक्तोऽयमचिन्त्योऽयमविका�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been said that those bodies of the Embodied (soul) which is eternal, indestructible and infinite, have an end. Do thou, therefore, fight, O Bharata.
+
+He who thinks it (the soul) to be the slayer and he who thinks it to be the slain, both of them know nothing; for it neither slays nor is slain. It is never born, nor doth it ever die; nor, having existed, will it exist no more. Unborn, unchangeable, eternal, and ancient, it is not slain upon the body being perished. That man who knoweth it to be indestructible, unchangeable, without decay, how and whom can he slay or cause to be slain? As a man, casting off robes that are worn out, putteth on others that are new, so the Embodied (soul), casting off bodies that are worn out, entereth other bodies that are new. Weapons cleave it not, fire consumeth it not; the waters do not drench it, nor doth the wind waste it. It is incapable of being cut, burnt, drenched, or dried up. It is unchangeable, all-pervading, stable, firm, and eternal. It is said to be imperceivable, inconceivable and unchangeable. Therefore, knowing it to be such, it behoveth thee not to mourn (for it). Then again even if thou regardest it as constantly born and constantly dead, it behoveth thee not yet, O mighty-armed one, to mourn (for it) thus. For, of one that is born, death is certain; and of one that is dead, birth is certain. Therefore. it behoveth thee not to mourn in a matter that is unavoidable. All beings (before birth) were unmanifest. Only during an interval (between birth and death), O Bharata, are they manifest; and then again, when death comes, they become (once more) unmanifest.
+
+What grief then is there in this? One looks upon it as a marvel; another speaks of it as a marvel. Yet even after having heard of it, no one apprehends it truly. The Embodied (soul), O Bharata, is ever indestructible in everyone's body. Therefore, it behoveth thee not to grieve for all (those) creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देही नित्यमवध्योऽयं देहे सर्वस्य भारत।  
@@ -872,6 +993,11 @@ _अव्यक्तोऽयमचिन्त्योऽयमविका�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Casting thy eyes on the (prescribed) duties of thy order, it behoveth thee not to waver, for there is nothing else that is better for a Kshatriya than a battle fought fairly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -904,6 +1030,11 @@ _अव्यक्तोऽयमचिन्त्योऽयमविका�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arrived of itself and (like unto) an open gate of heaven, happy are those Kshatriyas, O Partha, that obtain such a fight. But if thou dost not fight such a just battle, thou shalt then incur sin by abandoning the duties of thy order and thy fame. People will then proclaim thy eternal infamy, and to one that is held in respect, infamy is greater (as an evil) than death itself. All great car-warriors will regard thee as abstaining from battle from fear, and thou wilt be thought lightly by those that had (hitherto) esteemed thee highly. Thy enemies, decrying thy prowess, will say many words which should not be said. What can be more painful than that? Slain, thou wilt attain to heaven; or victorious, thou wilt enjoy the Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदृच्छया चोपपन्नं स्वर्गद्वारमपावृतम् ।  
@@ -928,6 +1059,11 @@ _अव्यक्तोऽयमचिन्त्योऽयमविका�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, arise, O son of Kunti, resolved for battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1055,6 +1191,11 @@ _अव्यक्तोऽयमचिन्त्योऽयमविका�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Regarding pleasure and pain, gain and loss, victory and defeat, as equal, do battle for battle's sake and sin will not be thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ।  
@@ -1080,6 +1221,11 @@ _अव्यक्तोऽयमचिन्त्योऽयमविका�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This knowledge, that hath been communicated to thee is (taught) in the Sankhya (system).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1143,6 +1289,11 @@ _नेहाभिक्रमनाशोऽस्ति प्रत्यव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen now to that (inculcated) in Yoga (system).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन ।  
@@ -1172,6 +1323,11 @@ _नेहाभिक्रमनाशोऽस्ति प्रत्यव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of that knowledge, thou, O Partha, wilt cast off the bonds of action.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1205,6 +1361,13 @@ _नेहाभिक्रमनाशोऽस्ति प्रत्यव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this (the Yoga system) there is no waste of even the first attempt. There are no impediments. Even a little of this (form of) piety delivers from great fear. Here in this path, O son of Kuru, there is only one state of mind, consisting in firm devotion (to one object, viz., securing emancipation). The minds of those, however, that are not firmly devoted (to this), are many-branched (un-settled) and attached to endless pursuits. That flowery talk which, they that are ignorant, they that delight in the words of the Vedas, they, O Partha, that say that there is nothing else, they whose minds are attached to worldly pleasures, they that regard (a) heaven (of pleasures and enjoyments) as the highest object of acquisition,--utter and promises birth as the fruit of action and concerns itself with multifarious rites of specific characters for the attainment of pleasures and power,--delude their hearts and the minds of these men who are attached to pleasures and power cannot be directed to contemplation (of the divine being) regarding it as the sole means of emancipation. The Vedas are concerned with three qualities, (viz., religion, profit, and pleasure).
+
+Be thou, O Arjuna, free from them, unaffected by pairs of contraries (such as pleasure and pain, heat and cold, etc.), ever adhering to patience without anxiety for new acquisitions or protection of those already acquired, and self-possessed, whatever objects are served by a tank or well, may all be served by a vast sheet of water extending all around; so whatever objects may be served by all the Vedas, may all be had by a Brahmana having knowledge (of self or Brahma). Thy concern is with work only, but not with the fruit (of work).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1261,6 +1424,11 @@ _नेहाभिक्रमनाशोऽस्ति प्रत्यव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let not the fruit be thy motive for work; nor let thy inclination be for inaction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।  
@@ -1292,6 +1460,11 @@ _नेहाभिक्रमनाशोऽस्ति प्रत्यव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Staying in devotion, apply thyself to work, casting off attachment (to it), O Dhananjaya, and being the same in success or unsuccess. This equanimity is called Yoga (devotion).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनंजय।  
@@ -1319,6 +1492,11 @@ _दूरेण ह्यवरं कर्म बुद्धियोगा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Work (with desire of fruit) is far inferior to devotion, O Dhananjaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1577,6 +1755,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seek thou the protection of devotion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः।  
@@ -1631,6 +1814,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that work for the sake of fruit are miserable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यततो ह्यपि कौन्तेय पुरुषस्य विपश्चितः।  
@@ -1682,6 +1870,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He also that hath devotion throws off, even in this world, both good actions and bad actions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्यायतो विषयान् पुंसः सङ्गस्तेषूपजायते।  
@@ -1732,6 +1925,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, apply thyself to devotion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1792,6 +1990,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Devotion is only cleverness in action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना।  
@@ -1845,6 +2048,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wise, possessed of devotion, cast off the fruit born of action, and freed from the obligation of (repeated) birth, attain to that region where there is no unhappiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1903,6 +2111,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When thy mind shall have crossed the maze of delusion, then shalt thou attain to an indifference as regards the hearable and the heard.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1967,6 +2180,11 @@ _श्रीभगवान् बोले—_ हे अर्जुन! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When thy mind, distracted (now) by what thou hast heard (about the means of acquiring the diverse objects of life), will be firmly and immovably fixed on contemplation, then wilt thou attain to devotion.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

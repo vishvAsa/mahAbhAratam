@@ -29,6 +29,11 @@ title_full = "184 तपस्वी तथा स्वधर्मपराय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"The sons of Pandu said to the high-souled Markandeya, 'We long to hear of the greatness of the Brahmanas Do thou tell us of it!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्कण्डेयं महात्मानमूचुः पाण्डुसुतास्तदा ।  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus asked, the revered Markandeya, of austere virtue and high spiritual energy, and proficient in all departments of knowledge, replied, 'A strong-limbed, handsome young prince of the race of the Haihayas, a conqueror of hostile cities, (once) went out hunting. And (while) roaming in the wilderness of big trees and thickets of grass, he saw, at no great distance from him, a Muni with the skin of a black antelope for his upper garment, and killed him for a deer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pained at what he had done, and his senses paralysed with grief, he repaired to the presence of the more distinguished of the Haihaya chiefs. The louts-eyed prince related to them the particulars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हैहयानां कुलकरो राजा परपुरंजयः।  
@@ -103,6 +118,11 @@ _मार्कण्डेयजी बोले—_ हैहयवंशी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On hearing the account, O my son, and beholding the body of the Muni who had subsisted on fruits and roots, they were sorely afflicted in mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +197,11 @@ _मार्कण्डेयजी बोले—_ हैहयवंशी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they all set out enquiring here and there as they proceeded, as to whose son the Muni might be.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चापि हिंसितं तात मुनिं मूलफलाशिनम्।  
@@ -196,6 +221,11 @@ _मार्कण्डेयजी बोले—_ हैहयवंशी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they soon after reached the hermitage of Arishtanemi, son of Kasyapa. And saluting that great Muni, so constant in austerity, they all remained standing, while the Muni, on his part, busied himself about their reception. And they said unto the illustrious Muni, 'By a freak of destiny, we have ceased to merit thy welcome: indeed, we have killed a Brahmana!' And the regenerate Rishi said to them, 'How hath a Brahmana come to be killed by you, and say where may be he? Do ye all witness the power of my ascetic practices!' And they, having related everything to him as it had happened went back, but found not the body of the dead Rishi on the spot (where they had left it). And having searched for him, they returned, ashamed and bereft of all perception, as in a dream. And then, O thou conqueror of hostile cities, the Muni Tarkshya, addressed them, saying, 'Ye princes, can this be the Brahmana of your killing? This Brahmana, endowed with occult gifts from spiritual exercises, is, indeed, my son!' Seeing that Rishi, O lord of the earth, they were struck with bewilderment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +251,11 @@ _मार्कण्डेयजी बोले—_ हैहयवंशी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they said, 'What a marvel! How hath the dead come to life again?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +317,11 @@ _मार्कण्डेयजी बोले—_ हैहयवंशी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Is it the power of his austere virtue by which he hath revived again?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु तत् सर्वमखिलमाख्यायास्मै यथातथम्।  
@@ -341,6 +381,11 @@ _मार्कण्डेयजी बोले—_ हैहयवंशी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We long to hear this, O Brahmana, if, indeed, it can be divulged?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते च दृष्ट्वैव तमृषिं विस्मयं परमं गताः।  
@@ -381,6 +426,11 @@ _मार्कण्डेयजी बोले—_ हैहयवंशी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To them, he replied, 'Death, O lords of men, hath no power over us! I shall tell ye the reason briefly and intelligibly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोतुमिच्छामहे विप्र यदि श्रोतव्यमित्युत।  
@@ -404,6 +454,11 @@ _मार्कण्डेयजी बोले—_ हैहयवंशी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We perform our own sacred duties; therefore, have we no fear of death; we speak well of Brahmanas but never think any ill of them; therefore hath death no terror for us. Entertaining our guests with food and drink, and our dependants with plenty of food, we ourselves (then) partake of what is left; therefore we are not afraid of death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +497,11 @@ _मार्कण्डेयजी बोले—_ हैहयवंशी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We are peaceful and austere and charitable and forbearing and fond of visiting sacred shrines, and we live in sacred places; therefore we have no fear of death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -506,6 +566,11 @@ _मार्कण्डेयजी बोले—_ हैहयवंशी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And we live in places inhabited by men who have great spiritual power; therefore hath death no terror for us. I have briefly told ye all! Return ye now all together, cured of all worldly vanity. Ye have no fear of sin!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वै लेशमात्रं वः समाख्यातं विमत्सराः।  
@@ -536,6 +601,11 @@ _मार्कण्डेयजी बोले—_ हैहयवंशी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying amen, O foremost scion of Bharata's race, and saluting the great Muni, all those princes joyously returned to their country."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

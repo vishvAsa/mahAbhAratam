@@ -54,6 +54,11 @@ title = "30 साधिभूताधिदैवम् माम्"
 those seekers of fortune who know Me as being connected with the higher material entities' (Adhibhuta) and 'with that which is higher to divinities' (Adhidaiva) i.e., the self in Its lordship - resmles a repetition, it is really an injunction on account of the meaning not being known otherwise. The statement of knowing Me as being connected with the sacrifice is also enjoined as an injunction for all the three types of differently alified aspirants (those who aspire for Kaivalya, wealth and liberation) without any difference, because of the nature of the subject matter, that being sacrificial. None of the three types of aspirants can give up the performance of the great sacrifices and other rituals in the form of periodical and occasional rituals. They know Me at the hour of death in a way corresponding with their objectivies. Because of the term ca (too) in 'they too,' those who have been mentioned before as 'striving for release from old age and death' are also to be understood along with the others as knowing Me at the hour of death. By this, even the Jnanin knows Me as being connected with the sacrifice on account of the nature of the meaning of the subject treated
 (i.e., sacrifice). They also know Me even at the hour of death in a way corresponding with their objective. The purport is that, besides the others mentioned earlier like the knower of the Self, those others who are now described as knowing Him with Adhibhuta, Adhidaiva and Adhiyajna are to be included among those who will know Him at the time of death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Those, the others, (have to) know Me as Adhibhūtafootnote{For Mahā-yajñas, read note 2, p: 96,}, as Adhidaiva, and as Adhiyajña; and all of them (have to) know Me, at time of death, mind-collected.’
+</details>
 </details>
 
 </div>
@@ -148,6 +153,7 @@ of awareness, of Brahman even at the critical moment of death.\]
 निरूपितम्।
 </details>
 
+
 <details><summary>रामरायः - ३०</summary>
 
 साधिभूतेति। ये मद्भक्ता अधिभूताधिदैवाधियज्ञसहितं मां विदुः, ते युक्तचेतसः, प्रयाणकालेऽपि मां विदुश्च, जीवद्दशायां दृढाभ्यासविषयस्यैव वस्तुनो मरणकालेऽपि स्मरणसम्भवात्। तथा च ‘याऽन्ते मतिः सा गति’रिति न्यायेनान्ते नारायणस्मरणसिद्ध्यर्थं जीवद्दशायां नारायणभजनमवश्यं कर्तव्यं विषयेषु सङ्गं त्यक्त्वा मुमुक्षुभिः। भरतो हि मृगसङ्गेनान्ते मृगं स्मरन् न मुक्तिं ययौ, अपि तु मृगजन्मैव। अतः परब्रह्मसायुज्यायान्ते नारायणस्मरणमावश्यकं पुंसाम्। तच्च नारायणस्मरणं नारायणनामोच्चारणमात्रं न, किं तर्हि? प्रत्यगात्मनो नारायणस्य यत्तत्त्वं सच्चिदानन्दलक्षणं तस्य स्मरणं सच्चिदानन्दं ब्रह्माहमस्मीति। तच्च विषयेषु रागद्वेषौ विहाय प्रत्यगात्मनि मनसः समर्पणं विना न सम्भवतीत्यभिप्रेत्याह`—`युक्तचेतस इति। 
@@ -161,6 +167,25 @@ of awareness, of Brahman even at the critical moment of death.\]
 इति श्रीबेल्लङ्कोण्डोपनामकरामकविकृते श्रीमच्छङ्करभगवद्गीताभाष्यार्कप्रकाशे ज्ञानविज्ञानयोगो नाम सप्तमोऽध्यायः॥७॥
 
 [[४१०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Those who realise Me in the Adhibhûta (physical region), in the Adhidaiva (the divine region) and in the Adhiyajña (region of Sacrifice), realise Me even at the time of departure, steadfast in mind.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+साधिभूताधिदैवमिति । कार्यं सर्वमधिभूतं अधिदैवं हिरण्यगर्भश्चाक्ष्यादिकमप्येताभ्यां सह वर्तत इति साधिभूताधिदैवं अधिभूताधिदैवरूपेण स्थितं । अधियज्ञो यज्ञादिदेवता तेन सह वर्तत इति साधियज्ञमधियज्ञात्मना स्थितं च मां परं ब्रह्म सर्वात्मकं ये विदुः अध्यात्माधिभूताधिदैवाद्याकारेण सर्वात्मना प्रतीयमानं मां परं ब्रह्म ये नित्यनिरन्तरसमाधिनिष्ठया संभावितारहितप्रवृत्त्या ब्रह्मैवेदं सर्वमिति सर्वं ब्रह्मैव विदुस्ते मय्येव ब्रह्मणि युक्तचेतसः समाहितचित्ता भूत्वा प्रयाणकाले उत्क्रान्तिसमयेऽपि च देहेन्द्रियप्राणमनोबुद्ध्यादीनां व्याकुलीभावकालेऽपि विपरीतभावरहित्येन सर्वात्मानमेव मां विदुः पश्यन्ति, नतु मत्तो भिन्नं देहेन्द्रियादिकं वात्मानं वा वेदनक्रियां वा प्राणिजातं वा देवतान्तरं वा न शृण्वन्ति न पश्यन्ति न स्मरन्ति चेत्यर्थः ।  
+सप्तमाध्यायान्ते त्वदृश्यत्वादिगुणं निर्विशेषं प्रमाणगम्य परं ब्रह्म स्वात्मनाधिगन्तुमशक्तानां मन्दप्रज्ञानां भेददर्शनहेतुभूतबाह्यवासनापटलनिःशेषनिवृत्त्या चित्तप्रसादसिद्धौ निर्विशेषज्ञानयोग्यता सेत्स्यतीति सगुणब्रह्मोपासनमुपक्रम्य, ‘ते ब्रह्म तद्विदुःऽ इत्यादिना अध्यात्माधिभूताधिदैवाधियज्ञादीनां ब्रह्माभिन्नत्वदर्शनलक्षणमुपासनं सूचयित्वा, इदानीं ब्रह्मादीनां स्वरूपं विविच्य दर्शयितुं प्रयाणकाले मुमुक्षोः कर्तव्यं ध्यातव्यं प्राप्तव्यं च वस्तु प्रतिपादयितुं पुनरावृत्तिसहितरहितस्थानयोः स्वरूपं बोधयितुं कर्मिणामुपासकानां च गन्तव्यं मार्गं प्रदर्शयितुं चाष्टमाध्याय आरभ्यते । तत्रादौ ते ब्रह्मेत्यादिना निर्दिंष्टानां ब्रह्मादिपदानामनेकार्थत्वात्त्र योग्यमर्थमजानानस्तद्बुभुत्सयार्जुन उवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इति श्रीमद्भगवद्गीतासु० ज्ञानविज्ञानयोगो नाम सप्तमो ऽध्यायः ॥  
+साधिभूतेति । अधिभूतादिशब्दार्थं भगवानुत्तराध्याये वक्ष्यतीति न व्याख्यातम् । ये अध्यात्मकर्माधिभूताधिदैवाधियज्ञविदो मद्भक्ताः अधिभूतं चाधिदैवं चाधिभूताधिदैवम् । तेन सह वर्तत इति साधिभूताधिदैवम्, अधियज्ञेन सह वर्तत इति साधियज्ञं च मां परमेश्वरं विदुः, ते अध्यात्मदिपञ्चब्रह्मविदो मयि वासुदेवे युक्तमेकीभूतं चेतो येषां ते युक्तचेतसः सन्तः प्राणप्रयाणकाले ऽपि प्रत्यगभेदेन मां विदुः; तदानीं व्याकुलतया मां न विस्मरन्ति । यत एवमतो मद्भक्तानां न योगभ्रंशशङ्का सेढुं पारयति । इतिशब्दः अध्यायपरिसमाप्त्यर्थः ।  
+यदभिन्ननिमित्तैककारणं जगतां नृणाम् । चरमे जन्मनि प्राप्य ज्ञानं तन्मे प्रसीदतु ॥ इति श्रीमद्भगवद्गीताऽर्थप्रकाशिकायां सप्तमो ऽध्यायः ॥ पार्थप्रश्नानुरोधेन ब्रह्माध्यात्मदिभेदतः । सप्तपर्यायसर्वस्वमष्टमेनाह माधवः ॥  
+सप्तमाध्यायान्ते ऽते ब्रह्म तद्विदुः कृत्स्नम्ऽ इत्यादिना भगवदुपदिष्टप्रश्नबीजमुपलभ्य ब्रह्माध्यात्मदिसप्तविधार्थं जिज्ञासुरर्जुन उवाच — किमिति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -177,6 +202,11 @@ of awareness, of Brahman even at the critical moment of death.\]
 <details><summary>जयतीर्थः</summary>
 
 ॥7.30॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Those who know Me together with Adhibhuta and Adhidaiva, and with Adhiyagna and also at the time of departing,—those are the persons devoting their mind (to contemplation).
 </details>
 </details>
 
@@ -201,6 +231,12 @@ of awareness, of Brahman even at the critical moment of death.\]
 <details><summary>शङ्करनारायणः</summary>
 
 7.30 Yesam etc. upto yukta-cetasah. Those, in whom the darkness (ignorance) has totally vanished, and the Self is well secured due to the decaying of the good and bad effects of actions-they break off the canopy of their \[castle of the\] mighty delusion and realise everything as the Brahman studded (purified) with the rays of the Bhagavat, emerging out of the darkness of old age and death; and realise 'what governs the Self, the beings, the deities and the sacrifices are all My own different aspects'. They also experience Me at the time of their journey, on account of their having internal organ permanently immersed in the thought of the Bhagavat. For, those who remember the Bhagavat even earlier, since their birth-they at the last momnet would very well remember the Absolute Lord. \[Hence\] it is good to simply keep silent with regard to those who opine 'What is the use of worshiping since \[the time of\] birth ;'
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+साधिभूताधिदैवं मां साधियज्ञं तथा विदुः ।  
+प्रयाणकालेऽपि च मां ते विदुर्युक्तचेतसः ॥ ३० ॥
 </details>
 </details>
 
@@ -285,6 +321,16 @@ at the time of death; अपि even; च and; माम् Me; ते they; व
 who have taken refuge in Me; who know Me as the knowledge of elements in the physical plane; as the knowledge of the gods in the celestial or mental plane; as the knowledge of the sacrifice in the realm of sacrifice; are not affected by death. They do not lose their memory.
 They continue to keep up the consciousness of Me even at the time of their departure from this world. Those who worship Me along with these three know Me even at the time of death. (Cf.VIII.25)(This chapter is known by the names Vijnana Yoga and Jnana Yoga also.)Thus in the Upanishads of the glorious Bhagavad Gita; the Science of the Eternal;
 the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the seventh discourse entitledThe Yoga of Wisdom and Realisation. ,
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those who know Me together with what concerns beings, the gods and sacrifices—fix their mind (on Me) and know Me even at the time of death.
+</details>
+
+<details><summary>Telang</summary>
+
+And those who know me with the Adhibhûta, the Adhidaiva, and the Adhiyagña, having minds devoted to abstraction, know me at the time of departure (from this world).
 </details>
 </details>
 

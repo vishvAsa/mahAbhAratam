@@ -35,6 +35,13 @@ title_full = "029 कश्यपजीका गरुडको हाथी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti continued, 'A certain Brahmana with his wife had entered the throat of that ranger of the skies. The former began to burn the bird's throat like a piece of flaming charcoal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य कण्ठमनुप्राप्तो ब्राह्मणः सह भार्यया।  
@@ -62,6 +69,11 @@ _उग्रश्रवाजी कहते हैं—_ निषादो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Him Garuda addressed, saying, 'O best of Brahmanas, come out soon from my mouth which I open for thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रुवाणमेवं गरुडं ब्राह्मणः प्रत्यभाषत।  
@@ -87,6 +99,11 @@ _उग्रश्रवाजी कहते हैं—_ निषादो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A Brahmana must never be slain by me, although he may be always engaged in sinful practices.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतामपि निषादीं त्वं परिगृह्याशु निष्पत।  
@@ -102,6 +119,11 @@ _गरुडने कहा—_ ब्राह्मण! तुम इस न
 
 सम्भावय सञ्जीवय ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रजाः सर्वा विभावसुम् इत्यत्र विभावसुं कोणाधिपतिं अग्निम् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +138,15 @@ _गरुडने कहा—_ ब्राह्मण! तुम इस न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto Garuda who had thus addressed him that Brahmana said, 'O, let this woman of the Nishada caste, who is my wife, also come out with me.' And Garuda said, 'Taking the woman also of the Nishada caste with thee, come out soon. Save thyself without delay since thou hast not yet been digested by the heat of my stomach.'
+
+"Sauti continued, 'And then that Brahmana, accompanied by his wife of the Nishada caste, came out, and praising Garuda wended whatever way he liked. And when that Brahmana had come out with his wife, that lord of birds, fleet as the mind, stretching his wings ascended the skies. He then saw his father, and, hailed by him, Garuda, of incomparable prowess made proper answers. And the great Rishi (Kasyapa) then asked him, 'O child, is it well with thee? Dost thou get sufficient food every day? Is there food in plenty for thee in the world of men?'
+
+"Garuda replied, 'My mother is ever well.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +193,11 @@ _उग्रश्रवाजी कहते हैं—_ उनके ऐ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so is my brother, and so am I. But, father, I do not always obtain plenty of food, for which my peace is incomplete.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +259,11 @@ _कश्यपजीने पूछा—_ बेटा! तुमलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am sent by the snakes to fetch the excellent amrita.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माता मे कुशला शाश्वत् तथा भ्राता तथा ह्यहम्।  
@@ -255,6 +296,11 @@ _गरुडने कहा—_ मेरी माता सदा कुश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, I shall fetch it today for emancipating my mother from her bondage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि सर्पैः प्रहितः सोममाहर्तुमुत्तमम्।  
@@ -286,6 +332,11 @@ _गरुडने कहा—_ मेरी माता सदा कुश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My mother command me, saying, 'Eat thou the Nishadas.' I have eaten them by thousands, but my hunger is not appeased. Therefore, O worshipful one, point out to me some other food, by eating which, O master, I may be strong enough to bring away amrita by force. Thou shouldst indicate some food wherewith I may appease my hunger and thirst.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मात्रा चात्र समादिष्टो निषादान् भक्षयेति ह।  
@@ -307,6 +358,11 @@ _गरुडने कहा—_ मेरी माता सदा कुश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Kasyapa replied, 'This lake thou seest is sacred. It hath been heard, of even in the heavens. There is an elephant, with face downwards, who continually draggeth a tortoise, his elder brother. I shall speak to you in detail of their hostility in former life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् भक्ष्यं त्वमपरं भगवन् प्रदिशस्व मे।  
@@ -323,6 +379,11 @@ _गरुडने कहा—_ मेरी माता सदा कुश�
 
 तस्माद्भक्ष्यं त्वमपरं भगवन्प्रदिशस्व मे।  
 यद्भुक्त्वाऽमृतमाहर्तुं समर्थः स्यामहं प्रभो॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+निगीर्णं बडिशं यथा इत्यत्र निगीर्णं आस्यान्तर्निक्षिप्तं बडिशं मत्स्यवेधनम् । ऽबडिशं मत्स्यवेधनम्ऽ इत्यमरः ।
 </details>
 </details>
 
@@ -365,6 +426,11 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Just listen as I tell you why they are here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र कूर्माग्रजं हस्ती सदा कर्षत्यवाङ्‌मुखः।  
@@ -387,6 +453,11 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 
 कूर्माग्रजं कूर्मभूतं ज्येष्ठभ्रातरम् ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुत्र मा साहसं कार्षीः इत्यत्र सहसा कर्तुं योग्यं साहसं सहसा शाखोत्सर्जनमिति यावत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -397,6 +468,11 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"There was of old a great Rishi of the name of Vibhavasu. He was exceedingly wrathful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +503,13 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He had a younger brother of the name of Supritika. The latter was averse to keeping his wealth jointly with his brother's. And Supritika would always speak of partition. After some time his brother Vibhavasu told Supritika, 'It is from great foolishness that persons blinded by love of wealth always desire to make a partition of their patrimony. After effecting a partition they fight with each other, deluded by wealth. Then again, enemies in the guise of friends cause estrangements between ignorant and selfish men alter they become separated in wealth, and pointing out faults confirm their quarrels, so that the latter soon fall one by one. Absolute ruin very soon overtakes the separated. For these reasons the wise never speak approvingly of partition amongst brothers who, when divided, do not regard the most authoritative Sastras and live always in fear of each other. But as thou, Supritika, without regarding my advice impelled by desire of separation, always wishest to make an arrangement about your property, thou shall become an elephant.' Supritika, thus cursed, then spake unto Vibhavasu, 'Thou also shall become a tortoise moving in the midst of the waters.'
+
+"And thus on account of wealth those two fools, Supritika and Vibhavasu, from each other's curse, have become an elephant and a tortoise respectively.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभागं कीर्तयत्येव सुप्रतीको हि नित्यशः।  
@@ -441,6 +524,18 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 विभागं करिष्यामीति कीर्तयत्येव न तु कृतवान् ॥१७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वं विष्णुः सुरसत्तम इत्याद्यैक्यव्यपदेशस्तु विष्णवादीनां गरुडे सन्निहितत्वात्, अयोऽग्निरितिवत् । अन्यथा ऽनास्ति नारायणसमं न भूतं न भविष्यतिऽ इत्युपक्रमविरोधः । विष्णुवाहनस्यैव विष्णुत्वासम्भवाद्युक्तिविरोधश्च । एवमन्यत्राप्यूह्यम् ।  
+अरिष्टं व्रज पन्थानम् इत्यत्र अरिष्टं क्षेमम् । ऽअरिष्टं क्षेममाख्यातम्ऽ इत्युत्पलमाला ।  
+॥ इति एकादशोऽध्यायः ॥  
+॥ अथ त्रयोदशोऽध्यायः ॥  
+स नेच्छति धनं भ्रात्रा इत्यत्र एकस्थं एकाकारतया स्थितं, अविभक्तमिति यावत् ।  
+प्रजाहितार्थमारम्भ इत्यत्र मातृदास्येन गरुडस्यापि सर्पदास्ये जगदुपद्रवकारिणां सर्पाणां शिक्षाभावेन स्वदास्यपरिहारोऽपि प्रजाहितार्थमेवेति भावः ।
+
+वितिमिरदभ्रगोचरम् इत्यत्र वितिमिरे स्वतेजसि दभ्रगोचरं अल्पं विषयीक्रियमाणं, तेजसामन्तः स्पष्टतया अदृश्यमित्यर्थः । गरुडमुपेत्य गोचरम् इत्यत्र गोचरं दिक्षु चरन्तमित्यर्थः । ऽदिक्नेत्रघृणिभूजले । लक्ष्यदृष्ट्या स्त्रियां पुंसि गौःऽ इत्यमरः ।
 </details>
 </details>
 
@@ -517,6 +612,11 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Owing to their wrath, they have both become inferior animals. And they are engaged in hostilities with each other, proud of their excessive strength and the weight of their bodies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् विभागं भ्रातॄणां न प्रशंसन्ति साधवः।  
@@ -533,6 +633,12 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 'कनिष्ठान्पुत्रवत्पश्येज्ज्येष्ठो भ्राता पितुः समः' इति गुरुशास्त्रे अलङ्घनीये शासने अनिबद्धानाम् अतिशङ्किनां मर्यादाभङ्गभयेन ॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गुरुशास्त्रेण बद्धानाम् इत्यत्र गुरुशास्त्रेण बहुशास्त्रेण बद्धानां सम्बद्धानां, शास्त्रकोविदानामित्यर्थः । अन्योन्यमवशङ्किनां अन्योन्यमवमानकरणे शङ्कावतां साधूनां त्वं नियन्तुं न शक्यो हीति योजना ।  
+न तां वार्धः परीणाहेच्छतचर्मा महानणुः इत्यत्र शतचर्मा महिषाणां शतस्य चर्मभिर्निर्मितः महान् आयामेन महान् अतिदीर्घः बहुयोजनपर्यन्तमायत इत्यर्थः । अणुः विस्तारेणाणुः । सूक्ष्माङ्गुलिवत् सूक्ष्मतया रचितः इत्यर्थः । वार्धः ऽबारुऽ इत्यपभ्रंशभाषया कथ्यमानश्चर्मकृतरज्जुविशेषः । तां या गरुद्धृता शाखा तां न परीणाहेत् परितो न वेष्टयेत् । ऽणह बन्धनेऽ इति धातुः । अनेन शाखाया अतिस्थूलत्वं वर्तुलाकारत्वं गरुडस्य बलाधिक्यं चोक्तं भवति ।
 </details>
 </details>
 
@@ -564,6 +670,11 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in this lake those two beings of huge bodies are engaged in acts according to their former hostility. Look here, one amongst them, the handsome elephant of huge body, is even now approaching. Hearing his roar, the tortoise also of huge body, living within the waters, cometh out, agitating the lake violently. And seeing him the elephant, curling his trunk, rusheth into the water. And endued with great energy, with motion of his tusks and fore-part of his trunk and tail and feet, he agitates the water of the lake abounding with fishes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शप्तस्त्वेवं सुप्रतीको विभावसुमथाब्रवीत् ।  
@@ -590,6 +701,11 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the tortoise also of great strength, with upraised head, cometh forward for an encounter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -633,6 +749,12 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 रोष और लोभरूपी दोषके सम्बन्धसे उन दोनोंको तिर्यक्-योनिमें जाना पड़ा है। वे दोनों विशालकाय जन्तु पूर्व जन्मके वैरका अनुसरण करके अपनी विशालता और बलके घमण्डमें चूर हो एक-दूसरेसे द्वेष रखते हुए इस सरोवरमें रहते हैं। इन दोनोंमें एक जो सुन्दर महान् गजराज है, वह जब सरोवरके तटपर आता है, तब उसके चिग्घाड़नेकी आवाज सुनकर जलके भीतर शयन करनेवाला विशालकाय कछुआ भी पानीसे ऊपर उठता है। उस समय वह सारे सरोवरको मथ डालता है॥२५—२७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रोषरोषानुषङ्गेण इत्यत्र एकस्य रोषं प्रत्यन्यस्य रोषो रोषरोषा-  
+नुषङ्गः । ऽरोषदोषानुषङ्गे(ण)नऽ इति पाठे स्पष्टोऽर्थः । प्रमाणबलदर्पितौ इत्यत्र प्रमाणं देहस्य प्रकृष्टं मानं देहस्थौल्यमित्यर्थः । तच्च बलञ्च ताभ्यां दर्पितौ ।
 </details>
 </details>
 
@@ -681,6 +803,11 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the elephant is six yojanas in height and twice that measure in circumference. And the height of the tortoise also is three yojanas and his circumference ten.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षडुच्छ्रितो योजनानि गजस्तद्‌द्विगुणायतः ।  
@@ -691,6 +818,11 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 
 हाथीका शरीर छः योजन ऊँचा और बारह योजन लंबा है। कछुआ तीन योजन ऊँचा और दस योजन गोल है॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कूर्मस्त्रियोजनोत्सेध इत्यत्र उत्सेधः कायस्यौन्नत्यम् । १ऽउत्सेधः काय उन्नतिःऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -700,6 +832,11 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Eat thou up both of them that are madly engaged in the encounter and bent upon slaying each other, and then accomplish the task that thou desirest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +858,11 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 उपयुज्य भुक्त्वा ईहितम् ईप्सितम् ॥३१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उपयुज्य एतौ गजकच्छपौ भक्षयित्वा कर्म साधय ।
 </details>
 </details>
 
@@ -756,6 +898,11 @@ _कश्यपजी बोले—_ बेटा! यह महान् प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Eating that fierce elephant which looketh like a huge mountain and resembleth a mass of dark clouds, bring thou amrita.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -804,6 +951,15 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'Having said so unto Garuda, he (Kasyapa) blessed him, saying, 'Blest be thou when thou art in combat with the gods. Let water pitchers filled to the brim, Brahmanas, kine, and other auspicious objects, bless thee, thou oviparous one. And, O thou of great strength, when thou art engaged with the gods in combat, let the Riks, the Yajus, the Samas, the sacred sacrificial butter, all the mysteries (Upanishads), constitute thy strength.'
+
+"Garuda, thus addressed by his father, wended to the side of that lake. He saw that expanse of clear water with birds of various kinds all around. And remembering the words of his father, that ranger of the skies possessed of great swiftness of motion, seized the elephant and the tortoise, one in each claw. And that bird then soared high into the air. And he came upon a sacred place called Alamva and saw many divine trees. And struck by the wind raised by his wings, those trees began to shake with fear. And those divine trees having golden boughs feared that they would break. And the ranger of the skies seeing that those trees capable of granting every wish were quaking with fear, went to other trees of incomparable appearance. And those gigantic trees were adorned with fruits of gold and silver and branches of precious gems. And they were washed with the water of the sea. And there was a large banian among them, which had grown into gigantic proportions, that spoke unto that lord of bird coursing towards it with the fleetness of the mind, 'Sit thou on this large branch of mine extending a hundred yojanas and eat the elephant and the tortoise.' When that best of birds, of great swiftness and of body resembling a mountain, quickly alighted upon a bough of that banian tree, the resort of thousands of winged creatures-that bough also full of leaves shook and broke down.'"
+
+So ends the twenty-ninth section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -891,6 +1047,14 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 कनके कनकाचले स्थिताः शाखिनः कनकशाखिनः ॥४०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तवापराधाद्देवेश इत्यत्र प्रमादात् वालखिल्यानां तपसः अनवधानात्, अत एव जातात् अपराधात् तदपहासोल्लङ्घनरूपात् ।
+
+न नोऽभाङ्क्षीत् इत्यत्र अयं गरुत्मान् नः अस्मान् न अभाङ्क्षीत्  
+भग्नान्नाकार्षीदिति समकम्पन्तेति योजना । ऽभञ्जो आमर्दनेऽ इति धातोः लुङि अभाङ्क्षीदिति रूपं निष्पन्नम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -915,6 +1079,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 रोह्येव रौहिणो वटः स्वार्थे तद्धितः । राक्षसवायसादिवत् रोही रोहितकेश्वत्थवटपादपयोः पुमानिति मेदिनी ॥४२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्र रोहिणपादप इत्यत्र रोहिणो वटः । ऽरोहिणस्तु वटः स्मृतःऽ इति वागुरिः ।
 </details>
 </details>
 
@@ -980,6 +1149,11 @@ _वटवृक्ष बोला—_ पक्षिराज! यह जो 
 
 ततो द्रुमं पतगसहस्रसेवितं महीधरप्रतिमवपुः प्रकम्पयन्।  
 खगोत्तमो द्रुतमभिपत्य वेगवान् भञ्जतामविरलपत्रसञ्चयाम्॥४४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वदेहरूपाण्यादाय इत्यत्र स्वदेहं रूपयन्ति प्रकाशयन्तीति कृत्वा स्वदेहरूपाणि शस्त्राणीत्यर्थः ।
 </details>
 </details>
 

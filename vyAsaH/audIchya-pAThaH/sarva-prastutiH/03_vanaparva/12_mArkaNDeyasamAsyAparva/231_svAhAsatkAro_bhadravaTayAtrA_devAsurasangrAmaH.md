@@ -29,6 +29,11 @@ title_full = "231 स्कन्दद्वारा स्वाहादे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Markandeya continued, "When Skanda had bestowed these powers, Swaha appeared to him and said, 'Thou art my natural son,--I desire that thou shalt grant exquisite happiness to me."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा स्कन्देन मातॄणामेवमेतत् प्रियं कृतम्।  
@@ -54,6 +59,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Skanda replied, 'What sort of happiness dost thou wish to enjoy?'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इच्छाम्यहं त्वया दत्तां प्रीतिं परमदुर्लभाम्।  
@@ -78,6 +88,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Swaha replied, 'O mighty being, I am the favourite daughter of Daksha, by name Swaha; and from my youthful days I have been in love with Hutasana (the Fire-god); but that god, my son, does not understand my feelings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +141,11 @@ _स्वाहा बोली—_ महाबाहो! मैं प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to live for ever with him (as his wife).'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हव्यं कव्यं च यत्किंचिद् द्विजानां मन्त्रसंस्तुतम्।  
@@ -153,6 +173,13 @@ _स्कन्द बोले—_ देवि! आजसे सन्मा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Skanda replied, 'From this day, lady, all the oblations that men of virtuous character, who swerve not from the path of virtue, will offer to their gods or ancestors with incantation of purifying hymns by Brahmanas, shall always be offered (through Agni) coupled with the name of Swaha, and thus, excellent lady, wilt thou always live associated with Agni, the god of fire.'"
+
+"Markandeya continued, Thus addressed and honoured by Skanda, Swaha was greatly pleased; and associated with her husband Pavaka (the Fire-god), she honoured him in return.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता ततः स्वाहा तुष्टा स्कन्देन पूजिता।  
@@ -173,6 +200,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then Brahma, the lord of all creatures, said to Mahasena, 'Do thou go and visit thy father Mahadeva, the conqueror of Tripura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ब्रह्मा महासेनं प्रजापतिरथाब्रवीत्।  
@@ -192,6 +224,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rudra coalescing with Agni (the Fire-god) and Uma with Swaha have combined to make thee invincible for the well-being of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +261,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the semen of the high-souled Rudra cast into the reproductive organ of Uma was thrown back upon this hill, and hence the twin Mujika and Minjika came into being. A portion of it fell into the Blood Sea, another portion, into the rays of the sun, another upon the earth and thus was it distributed in five portions. Learned men ought to remember that these thy various and fierce-looking followers living on the flesh of animals were produced from the semen'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उमायोन्यां च रुद्रेण शुक्रं सिक्तं महात्मना।  
@@ -248,6 +290,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Be it so,' so saying, the high-souled Mahasena with fatherly love, honoured his father Maheswara."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +321,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Men who are desirous of acquiring wealth, should worship those five classes of spirits with the sun flower, and for alleviation of diseases also worship must be rendered to them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्कपुष्पैस्तु ते पञ्च गणाः पूज्या धनार्थिभिः।  
@@ -293,6 +345,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The twin Mujika and Minjika begotten by Rudra must always be respected by persons desiring the welfare of little children; and persons who desire to have children born to them must always worship those female spirits who live on human flesh and are produced in trees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +391,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus all Pisachas are said to be divided into innumerable classes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेते पिशाचानामसंख्येया गणाः स्मृताः।  
@@ -353,6 +415,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And now, O king, listen to the origin of the bells and standards of Skanda. Airavata (Indra's elephant) is known to have had two bells of the name of Vaijayanti, and the keen-witted Sakra had them brought to him, and personally gave them to Guha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +441,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Visakha took one of those bells and Skanda the other. The standards of both Kartikeya and Visakha were of a red colour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एका तत्र विशाखस्य घण्टा स्कन्दस्य चापरा।  
@@ -393,6 +465,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That mighty god Mahasena was pleased with the toys that had been given to him by the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +491,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surrounded by hosts of gods and Pisachas and seated on the Golden Mountain, he looked splendid in all the grandeur of prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स संवृतः पिशाचानां गणैर्देवगणैस्तथा।  
@@ -433,6 +515,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that mountain covered with fine forests, also looked grand in his companionship, just as the Mandara hill abounding with excellent caves shines with the rays of the sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +542,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The White Mountain was adorned with whole tracts of wood-land covered with blossoming Santanaka flowers and with forests of Karavira, Parijata, Jana and Asoke trees,--as also with wild tracts overgrown with Kadamva trees; and it abounded with herds of celestial deer and flocks of celestial birds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +590,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the rumbling of clouds serving the purpose of musical instruments sounded like the murmur of an agitated sea, and celestial Gandharvas and Apsaras began to dance. And there arose a great sound of joy from the merriment of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र दिव्याश्च गन्धर्वा नृत्यन्तेऽप्सरसस्तथा।  
@@ -517,6 +614,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus the whole world with Indra himself seemed to have been transferred to the White Mountain. And all the people began to observe Skanda with satisfaction in their looks, and they did not at all feel tired of doing so."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +647,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Markandeya continued, "When that adorable son of the Fire-god was anointed as leader of the celestial army, that grand and happy lord, Hara (Mahadeva) riding with Parvati in a chariot shining with sunlike refulgence repaired to a place called Bhadravata. His excellent chariot was drawn by a thousand lions and managed by Kala. They passed through blank space, and seemed as if they were about to devour the sky; and striking terror into the heart of all creatures in the mobile divisions of the worlds, those maned beasts flitted through the air, uttering fearful growls.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -606,6 +713,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that lord of all animals (Mahadeva) seated in that chariot with Uma, looked like the sun with flames of lightning illuminating masses of clouds begirt with Indra's bow (rainbow).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् रथे पशुपतिः स्थितो भात्युमया सह ॥ ३१ ॥  
@@ -631,6 +743,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He was preceded by that adorable Lord of riches riding on the backs of human beings with his attendant Guhyakas riding in his beautiful car Pushpaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -658,6 +775,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sakra too riding on his elephant Airavata and accompanied by other gods brought up the rear of Mahadeva, the granter of boons, marching in this way at the head of the celestial army.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐरावतं समास्थाय शक्रश्चापि सुरैः सह ॥ ३३ ॥  
@@ -683,6 +805,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the great Yaksha Amogha with his attendants--the Jambhaka Yakshas and other Rakshasas decorated with garlands of flowers--obtained a place in the right wing of his army; and many gods of wonderful fighting powers in company with the Vasus and the Rudras, also marched with the right division of his army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -767,6 +894,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the terrible-looking Yama too in company with Death marched with him. (followed by hundreds of terrible diseases); and behind him was carried the terrible, sharp-pointed, well-decorated trident of Siva, called Vijaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमस्य पृष्ठतश्चैव घोरस्त्रिशिखरः शितः ॥ ३७ ॥  
@@ -793,6 +925,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Varuna, the adorable lord of waters with his terrible Pasa, and surrounded by numerous aquatic animals, marched slowly with the trident.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुग्रपाशो वरुणो भगवान् सलिलेश्वरः ॥ ३८ ॥  
@@ -818,6 +955,15 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the trident Vijaya was followed by the Pattisa of Rudra guarded by maces, balls, clubs and other excellent weapons. And the Pattisa, O king, was followed by the bright umbrella of Rudra and the Kamandalu served by the Maharshis; [^g3_3_230_8_n1] [^g3_3_230_8_n2]
+
+[^g3_3_230_8_n1]: A kind of missile.
+
+[^g3_3_230_8_n2]: Another kind of weapon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -871,6 +1017,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+and on it progressed in the company of Bhrigu, Angiras and others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य दक्षिणतो भाति दण्डो गच्छन् श्रिया वृतः ॥ ४१ ॥  
@@ -896,6 +1047,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And behind all these rode Rudra in his white chariot, re-assuring the gods with the exhibition of his powers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -923,6 +1079,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And rivers and lakes and seas, Apsaras, Rishis, Celestials, Gandharvas and serpents, stars, planets, and the children of gods, as also many women, followed him in his train. These handsome-looking ladies proceeded scattering flowers all around; and the clouds marched, having made their obeisance to that god (Mahadeva) armed with the Pinaka bow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -994,6 +1155,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And some of them held a white umbrella over his head, and Agni (the Fire god) and Vayu (the god of winds) busied themselves with two hairy fans (emblems of royalty). And, O king, he was followed by the glorious Indra accompanied by the Rajarshis, and singing the praise of that god with the emblem of the bull.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चामरे चापि वायुश्च गृहीत्वाग्निश्च धिष्ठितौ।  
@@ -1021,6 +1187,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Gauri, Vidya, Gandhari, Kesini, and the lady called Mitra in company with Savitri, all proceeded in the train of Parvati, as also all the Vidyas (presiding deities of all branches of knowledge) that were created by the learned.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1056,6 +1227,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rakshasa spirit who delivers to different battalions the commands which are implicitly obeyed by Indra and other gods, advanced in front of the army as standard-bearer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य कुर्वन्ति वचनं सेन्द्रा देवाश्चमूमुखे।  
@@ -1080,6 +1256,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that foremost of Rakshasas, by name Pingala, the friend of Rudra, who is always busy in places where corpses are burnt, and who is agreeable to all people, marched with them merrily, at one time going ahead of the army, and falling behind again at another, his movements being uncertain. Virtuous actions are the offerings with which the god Rudra is worshipped by mortals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1122,6 +1303,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who is also called Siva, the omnipotent god, armed with the Pinaka bow, is Maheswara. He is worshipped in various forms.
+
+"The son of Krittika, the leader of the celestial army, respectful to Brahmanas, surrounded by the celestial forces, also followed that lord of the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्रं सत्कर्मभिर्मर्त्याः पूजयन्तीह दैवतम्।  
@@ -1149,6 +1337,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then Mahadeva said these weighty words to Mahasena, 'Do thou carefully command the seventh army corps of the celestial forces.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवसेनापतिस्त्वेवं देवसेनाभिरावृतः ।  
@@ -1175,6 +1368,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Skanda replied, 'Very well, my lord! I shall command the seventh army corps. Now tell me quickly if there is anything else to be done.'
+
+"Rudra said, 'Thou shall always find me in the field of action. By looking up to me and by devotion to me shalt thou attain great welfare.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1251,6 +1451,13 @@ _रुद्रने कहा—_ पुत्र! काम पड़ने�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'With these words Maheswara received him in his embrace, and then dismissed him. And, O great king, after the dismissal of Skanda, prodigies of various kinds occurred to disturb the equanimity of the gods.'
+
+"The firmament with the stars was in a blaze, and the whole universe in a state of utter confusion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा विससर्जैनं परिष्वज्य महेश्वरः।  
@@ -1270,6 +1477,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The earth quaked and gave forth a rumbling sound, and darkness overspread the whole world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1291,6 +1503,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then observing this terrible catastrophe, Sankara with the estimable Uma, and the celestials with the great Maharshis, were much exercised in mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1319,6 +1536,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when they had fallen into this state of confusion, there appeared before them a fierce and mighty host armed with various weapons, and looking like a mass of clouds and rocks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1349,6 +1571,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those terrible and countless beings, speaking different languages directed their movements towards the point where Sankara and the celestials stood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यद्रवद् रणे देवान् भगवन्तं च शङ्करम्।  
@@ -1376,6 +1603,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They hurled into the ranks of the celestial army flights of arrows in all directions, masses of rock, maces, sataghnis, prasas and parighas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वताश्च शतघ्न्यश्च प्रासासिपरिघा गदाः।  
@@ -1402,6 +1634,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The celestial army was thrown into a state of confusion by a shower of these terrible weapons and their ranks were seen to waver.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1486,6 +1723,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Danavas made a great havoc by cutting up their soldiers, horses, elephants, chariots and arms. And the celestial troops then seemed as if they were about to turn their backs upon the enemy. And numbers of them fell, slain by the Asuras, like large trees in a forest burnt in a conflagration. Those dwellers of heaven fell with their heads, separated from their bodies, and having none to lead them in that fearful battle, they were slaughtered by the enemy. And then the god Purandara (Indra), the slayer of Vala, observing that they were unsteady and hard-pressed by the Asuras, tried to rally them with this speech, 'Do not be afraid, ye heroes, may success attend your efforts! Do ye all take up your arms, and resolve upon manly conduct, and ye will meet with no more misfortune, and defeat those wicked and terrible-looking Danavas. May ye be successful! Do ye fall upon the Danavas with me.'
+
+"The dwellers of heaven were re-assured on hearing this speech from Sakra; and under his leadership, they again rushed against the Danavas. And then the thirty-three crores of gods and all the powerful Marutas and the Sadhyas with the Vasus returned to the charge. And the arrows which they angrily discharged against the enemy drew a large quantity of blood from the bodies of the Daityas and of their horses and elephants. And those sharp arrows passing through their bodies fell upon the ground, looking like so many snakes falling from the sides of a hill. And, O king, the Daityas pierced by those arrows fell fast on all sides, looking like so many detached masses of clouds. Then the Danava host, struck with panic at that charge of the celestials on the field of battle, wavered at that shower of various weapons. Then all the gods loudly gave vent to their joy, with arms ready to strike; and the celestial bands too struck up various airs. Thus took place that encounter, so fearful to both sides: for all the battle-field was covered with blood and strewn with the bodies of both gods and Asuras. But the gods were soon worsted all on a sudden, and the terrible Danavas again made a great havoc of the celestial army. Then the Asuras, drums struck up and their shrill bugles were sounded; and the Danava chiefs yelled their terrific war-cry.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तद् विद्रुतं सैन्यं दृष्ट्वा देवः पुरंदरः ॥ ६८ ॥  
@@ -1524,6 +1768,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then a powerful Danava, taking a huge mass of rock in his hands, came out of that terrible Daitya army.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानवान् प्रत्ययुध्यन्त शक्रं कृत्वा व्यपाश्रयम्।  
@@ -1551,6 +1800,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He looked like the sun peering forth from against a mass of dark clouds. And, O king, the celestials, beholding that he was about to hurl that mass of rock at them, fled in confusion. But they were pursued by Mahisha, who hurled that hillock at them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैर्विसृष्टान्यनीकेषु क्रुद्धैः शस्त्राणि संयुगे ॥ ७३ ॥  
@@ -1576,6 +1830,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O lord of the world, by the falling of that mass of rock, ten thousand warriors of the celestial army were crushed to the ground and breathed their last.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1683,6 +1942,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And this act of Mahisha struck terror into the hearts of the gods, and with his attendant Danavas he fell upon them like a lion attacking a herd of deer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमन्योन्यसंयुक्तं युद्धमासीत् सुदारुणम् ॥ ७८ ॥  
@@ -1717,6 +1981,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when Indra and the other celestials observed that Mahisha was advancing to the charge, they fled, leaving behind their arms and colours.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1866,6 +2135,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Mahisha was greatly enraged at this, and he quickly advanced towards the chariot of Rudra; and reaching near, he seized its pole with his hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स महिषः क्रुद्धस्तूर्णं रुद्ररथं ययौ।  
@@ -1893,6 +2167,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when Mahisha in a fit of rage had thus seized the chariot of Rudra, all the Earth began to groan and the great Rishis lost their senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा रुद्ररथं क्रुद्धो महिषः सहसा गतः।  
@@ -1917,6 +2196,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Daityas of huge proportions, looking like dark clouds, were boisterous with joy, thinking that victory was assured to them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1943,6 +2227,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And although that adorable god (Rudra) was in that plight, yet he did not think it worth while to kill Mahisha in battle; he remembered that Skanda would deal the deathblow to that evil-minded Asura.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1975,6 +2264,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the fiery Mahisha, contemplating with satisfaction the prize (the chariot of Rudra) which he had secured, sounded his war-cry, to the great alarm of the gods and the joy of the Daityas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महिषोऽपि रथं दृष्ट्वा रौद्रो रुद्रस्य चानदत्।  
@@ -1995,6 +2289,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the gods were in that fearful predicament, the mighty Mahasena, burning with anger, and looking grand like the Sun advanced to their rescue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् भये घोरे देवानां समुपस्थिते।  
@@ -2014,6 +2313,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that lordly being was clad in blazing red and decked with a wreath of red flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2041,6 +2345,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And cased in armour of gold he rode in a gold-coloured chariot bright as the Sun and drawn by chestnut horses. And at his sight the army of the daityas was suddenly dispirited on the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथमादित्यसंकाशमास्थितः कनकप्रभम् ।  
@@ -2060,6 +2369,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O great king, the mighty Mahasena discharged a bright Sakti for the destruction of Mahisha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2081,6 +2395,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That missile cut off the head of Mahisha, and he fell upon the ground and died.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा मुक्ताभ्यहरत् तस्य महिषस्य शिरो महत्।  
@@ -2100,6 +2419,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And his head massive as a hillock, falling on the ground, barred the entrance to the country of the Northern Kurus, extending in length for sixteen Yojanas though at present the people of that country pass easily by that gate.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2126,6 +2450,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"It was observed both by the gods and the Danavas that Skanda hurled his sakti again and again on the field of battle, and that it returned to his hands, after killing thousands of the enemy's forces. And the terrible Danavas fell in large numbers by the arrows of the wise Mahasena.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2160,6 +2489,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then a panic seized them, and the followers of Skanda began to slay and eat them up by thousands and drink their blood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रायः शरैर्विनिहता महासेनेन धीमता ॥ ९९ ॥  
@@ -2188,6 +2522,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they joyously exterminated the Danavas in no time, just as the sun destroys darkness, or as fire destroys a forest, or as the winds drive away the clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2254,6 +2593,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in this manner the famous Skanda defeated all his enemies. And the gods came to congratulate him, and he, in turn, paid his respects to Maheswara. And that son of Krittika looked grand like the sun in all the glory of his effulgence. And when the enemy was completely defeated by Skanda and when Maheswara left the battle-field, Purandara embraced Mahasena and said to him, 'This Mahisha, who was made invincible by the favour of Brahma hath been killed by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

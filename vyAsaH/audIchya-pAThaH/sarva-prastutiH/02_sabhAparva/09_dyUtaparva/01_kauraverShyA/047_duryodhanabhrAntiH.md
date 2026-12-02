@@ -41,6 +41,11 @@ title_full = "047 दुर्योधनका मयनिर्मित स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"That bull among men, Duryodhana, continued to dwell in that, assembly house (of the Pandavas). And with Sakuni, the Kuru prince slowly examined the whole of that mansion, and the Kuru prince beheld in it many celestial designs, which he had never seen before in the city called after the elephant (Hastinapore). And one day king Duryodhana in going round that mansion came upon a crystal surface. And the king, from ignorance, mistaking it for a pool of water, drew up his clothes. And afterwards finding out his mistake the king wandered about the mansion in great sorrow. And sometime after, the king, mistaking a lake of crystal water adorned with lotuses of crystal petals for land, fell into it with all his clothes on. Beholding Duryodhana fallen into the lake, the mighty Bhima laughed aloud as also the menials of the palace. And the servants, at the command of the king, soon brought him dry and handsome clothes. Beholding the plight of Duryodhana, the mighty Bhima and Arjuna and both the twins--all laughed aloud. Being unused to putting up with insults, Duryodhana could not bear that laugh of theirs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसन् दुर्योधनस्तस्यां सभायां पुरुषर्षभ।  
@@ -120,6 +125,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Concealing his emotions he even did not cast his looks on them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्थले निपतितो दुर्मना व्रीडितो नृपः।  
@@ -164,6 +174,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding the monarch once more draw up his clothes to cross a piece of dry land which he had mistaken for water, they all laughed again.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जले निपतितं दृष्ट्वा भीमसेनो महाबलः।  
@@ -187,6 +202,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king sometime after mistook a closed door made of crystal as open. And as he was about to pass through it his head struck against it, and he stood with his brain reeling. And mistaking as closed another door made of crystal that was really open, the king in attempting to open it with stretched hands, tumbled down.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +282,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And coming upon another door that was really open, the king thinking it as closed, went away from it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वारं तु वितताकारं समापेदे पुनश्च सः।  
@@ -294,6 +319,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, king Duryodhana beholding that vast wealth in the Rajasuya sacrifice and having become the victim of those numerous errors within the assembly house at last returned, with the leave of the Pandavas, to Hastinapore.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +360,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the heart of king Duryodhana, afflicted at sight of the prosperity of the Pandavas, became inclined to sin, as he proceeded towards his city reflecting on all he had seen and suffered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवश्रीप्रतप्तस्य ध्यायमानस्य गच्छतः ।  
@@ -351,6 +386,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding the Pandavas happy and all the kings of the earth paying homage to them, as also everybody, young and old, engaged in doing good unto them, and reflecting also on the splendour and prosperity of the illustrious sons of Pandu, Duryodhana, the son of Dhritarashtra, became pale.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +453,13 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In proceeding (to his city)
+
+with an efflicted heart, the prince thought of nothing else but that assembly house and that unrivalled prosperity of the wise Yudhishthira. And Duryodhana, the son of Dhritarashtra, was so taken up with his thoughts then that he spoke not a word to Suvala's son even though the latter addressed him repeatedly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमत्तो धृतराष्ट्रस्य पुत्रो दुर्योधनस्तदा।  
@@ -432,6 +479,13 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sakuni, beholding him absent-minded, said,--'O Duryodhana, why art thou proceeding thus'?
+
+"Duryodhana replied,--O uncle, beholding this whole earth owning the sway of Yudhishthira in consequence of the might of the illustrious Arjuna's weapons and beholding also that sacrifice of the son of Pritha like unto the sacrifice of Sakra himself of great glory among the celestials, I, being filled with jealousy and burning day and night, am being dried up like a shallow tank in the summer season.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +569,11 @@ _दुर्योधनने कहा—_ मामाजी! मैंन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, when Sisupala was slain by the chief of the Satwatas, there was no man to take the side of Sisupala.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य सात्वतमुख्येन शिशुपालो निपातितः।  
@@ -540,6 +599,11 @@ _दुर्योधनने कहा—_ मामाजी! मैंन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Consumed by the fire of the Pandava, they all forgave that offence; otherwise who is there that could forgive it?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दह्यमाना हि राजानः पाण्डवोत्थेन वह्निना।  
@@ -559,6 +623,11 @@ _दुर्योधनने कहा—_ मामाजी! मैंन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That highly improper act of grave consequence done by Vasudeva succeeded in consequence of the power of the illustrious son of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,6 +680,11 @@ _दुर्योधनने कहा—_ मामाजी! मैंन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And so many monarchs also brought with them various kinds of wealth for king Yudhishthira, the son of Kunti, like tribute-paying Vaisyas! Beholding Yudhishthira's prosperity of such splendour, my heart burneth, efflicted with jealously, although it behoveth me not to be jealous.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रियं तथाऽऽगतां दृष्ट्वा ज्वलन्तीमिव पाण्डवे।  
@@ -636,6 +710,11 @@ _दुर्योधनने कहा—_ मामाजी! मैंन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Having reflected in this way, Duryodhana, as if burnt by fire, addressed the king of Gandhara again and said,--'I shall throw myself upon a flaming fire or swallow poison or drown myself in water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +755,11 @@ _दुर्योधनने कहा—_ मामाजी! मैंन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I cannot live.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -728,6 +812,11 @@ _दुर्योधनने कहा—_ मामाजी! मैंन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What man is there in the world possessed of vigour who can bear to see his foes in the enjoyment of prosperity and himself in destitution?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईश्वरत्वं पृथिव्याश्च वसुमत्तां च तादृशीम्।  
@@ -747,6 +836,11 @@ _दुर्योधनने कहा—_ मामाजी! मैंन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore I who bear to see that accession of prosperity and fortune (in my foes) am neither a woman nor one that is not a woman, neither also a man nor one that is not a man. Beholding their sovereignty over the world and vast affluence, as also that sacrifice, who is there like me that would not smart under all that? Alone I am incapable of acquiring such royal prosperity; nor do I behold allies that could help me in the matter. It is for this that I am thinking of self-destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -773,6 +867,11 @@ _दुर्योधनने कहा—_ मामाजी! मैंन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that great and serene prosperity of the son of Kunti, I regard Fate as supreme and exertions fruitless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवमेव परं मन्ये पौरुषं च निरर्थकम्।  
@@ -793,6 +892,11 @@ _दुर्योधनने कहा—_ मामाजी! मैंन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Suvala, formerly I strove to compass his destruction. But baffling all my efforts he hath grown in prosperity even like the lotus from within a pool of water. It is for this that I regard Fate as supreme and exertions fruitless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतो यत्नो मया पूर्वं विनाशे तस्य सौबल।  
@@ -812,6 +916,11 @@ _दुर्योधनने कहा—_ मामाजी! मैंन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, the sons of Dhritarashtra are decaying and the sons of Pritha are growing day by day. Beholding that prosperity of the Pandavas, and that assembly house of theirs, and those menials laughing at me, my heart burneth as if it were on fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -858,6 +967,11 @@ _दुर्योधनने कहा—_ मामाजी! मैंन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O uncle, know me now as deeply grieved and filled with jealousy, and speak of it to Dhritarashtra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

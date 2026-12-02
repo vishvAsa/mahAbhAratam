@@ -29,6 +29,11 @@ title_full = "052 धृतराष्ट्रद्वारा अर्ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'He whom we have never heard to speak a falsehood, he who hath Dhananjaya to fight for him, may have the sovereignty of even the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य वै नानृता वाचः कदाचिदनुशुश्रुम।  
@@ -61,6 +66,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Reflecting from day to day I do not find the warrior who may, on his car, advance in battle against the wielder of Gandiva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैव च न पश्यामि युधि गाण्डीवधन्वनः।  
@@ -86,6 +96,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When that wielder of Gandiva will shoot winged arrows and Nalikas and shafts capable of piercing the breast of warriors, there is no rival of his in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यतः कर्णिनालीकान् मार्गणान् हृदयच्छिदः।  
@@ -107,6 +122,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If those bulls among men, those heroes,--Drona and Karna,--those foremost of mighty men, versed in weapons and invincible in battle, withstand him, the result may be very doubtful, but I am sure that the victory will not be mine. Karna is both compassionate and heedless, and preceptor is aged and hath affection for this pupil.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +155,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Partha, however, is able and mighty, of firm grasp (of the bow).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थो बलवान् पार्थो दृढधन्वा जितक्लमः।  
@@ -160,6 +185,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Terrible will be the encounter between them, without resulting in any one's defeat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे ह्यस्त्रविदः शूराः सर्वे प्राप्ता महद् यशः।  
@@ -180,6 +210,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Conversant with weapons and endued with heroism, all of them have earned great fame. They may relinquish the very sovereignty of the gods, but not the chance of winning victory. There would be peace, without doubt, upon the fall of either of these two (Drona and Karna) or of Falguna, There is none, however, who can either slay or vanquish Arjuna. Alas, how may his wrath that hath been excited against my foolish sons be pacified. Others there are acquainted with the use of weapons, that conqueror are conquered; but it is heard that Falguna always conquereth. Three and thirty years have passed away since the time, when Arjuna, having invited Agni, gratified him at Khandava, vanquishing all the celestials. We have never heard of his defeat anywhere, O child. Like the case of Indra, victory is always Arjuna's, who hath for his charioteer in battle Hrishikesa, endued with the same character and position.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +273,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We hear that the two Krishnas on the same car and the stringed Gandiva,--these three forces,--have been united together.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +338,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards ourselves, we have not a bow of that kind, or a warrior like Arjuna, or a charioteer like Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णावेकरथे यत्तावधिज्यं गाण्डिवं धनुः ॥ १२ ॥  
@@ -323,6 +368,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The foolish followers of Duryodhana are not aware of this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +400,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Sanjaya, the blazing thunderbolt falling on the head leaveth something undestroyed, but the arrows, O child, shot by Kiritin leave nothing undestroyed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषयेदशनिर्दीप्तो विपतन् मूर्ध्नि संजय ॥ १४ ॥  
@@ -375,6 +430,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even now I behold Dhanajaya shooting his arrows and committing a havoc around, picking off heads from bodies with his arrowy showers!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +467,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even now I behold the arrowy conflagration, blazing all around, issuing from the Gandiva, consuming in battle the ranks of my sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि बाणमयं तेजः प्रदीप्तमिव सर्वतः ॥ १६ ॥  
@@ -433,6 +498,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even now it seemeth to me that, struck with panic at the rattle of Savyasachin's car, my vast army consisting of diverse forces is running away in all directions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि सारथ्यघोषेण भयार्ता सव्यसाचिनः ॥ १७ ॥  
@@ -458,6 +528,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As a tremendous conflagration, wandering in all directions, of swelling flames and urged by the wind, consumeth dry leaves and grass, so will the great fame of Arjuna's weapons consume all my troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +563,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kiritin, appearing as a foe in battle, will vomit innumerable arrows and become irresistible like all destroying Death urged forward by the Supreme Ordainer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदोद्वमन् निशितान् बाणसंघां-  
@@ -511,6 +591,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I shall constantly hear of evil omens of diverse kinds happening in the homes of the Kurus. and around them and on the field of battle, then will destruction, without doubt, overtake the Bharats.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

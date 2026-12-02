@@ -42,6 +42,11 @@ title = "24 तस्मादोमित्युदाहृत्य"
 
 17.24 After pronouncing Om, the Vedas are recited. Thus the connection of the syllable Om with the Vedas and the rituals enjoined in the Vedas such as sacrifices has been described. As the Vedas are connected with the word Om, all belonging to the three stations of life who memorise the Vedas and perform the rituals inculcated in them, are included in the expression, 'expounders of the Vedas.' Now, He describes the manner by which the word Tat is connected with them:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'With Brahmavādis, therefore, all Veda-enjoined acts, Sacrifice (yajña), Gift (dāna) and Austerity (tapas) always begin with the repetition of OM.'
+</details>
 </details>
 
 </div>
@@ -108,6 +113,7 @@ syllable Om.
 सर्वस्योच्चारणादिति स्तुत्यतिशयः।
 </details>
 
+
 <details><summary>रामरायः - २४</summary>
 
 तस्मादिति। तस्माद् ब्रह्मवादिनां विधानोक्ता यज्ञदानतपःक्रियाः सततमोमित्युदाहृत्य प्रवर्तन्ते। तस्मादिति। ब्रह्मनिर्देशत्वा- दोङ्कारादित्रयस्येत्यर्थः। यज्ञश्च दानं च तपश्च यज्ञदानतपांसि, तान्येव क्रियाः यज्ञदानतपःक्रियाः। ब्रह्म वेदः, तद् वदितुं शीलं येषां ते ब्रह्मवादिनः, वैदिका इत्यर्थः। नात्र परब्रह्मवाची ब्रह्मशब्दः, परब्रह्मविदां कर्मप्रवृत्त्ययोगात्। प्रपञ्चितं चैतदधस्तात्। अत्र ‘ओमित्याश्रावयत्योमिति शंसत्योमित्युद्गायती’ति छान्दोग्यमनुसन्धेयम्। 
@@ -115,6 +121,23 @@ syllable Om.
 यत्तु रामानुजः— वेदाश्चोमित्युदाहृत्यारभ्यन्ते। ओमिति शब्दान्वितवेदधारणात् तदन्वितयज्ञादिकर्मकरणाच्च ब्राह्मणाना- मप्योमिति शब्दान्वय इति। तदेतद् मूलाद्बहिःकल्पितमुपेक्ष्यम्॥२४॥
 
 [[८३७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Therefore, with the utterance of 'Om,' are the acts of sacrifice, gift and austerity, as enjoined in the scriptures, always begun by the students of Brahmanfootnote{'Brahman' here means 'Veda.'—A.}.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तस्मादिति । यस्मादेतन्नामत्रितयं ब्रह्मवाचकत्वेन वेदादिजनकत्वेन च पवित्रतममिति मतं, तस्मादोमित्युदाहृत्य कर्मारम्भे तदन्ते चोंकारमुच्चार्य ब्रह्मवादिनां ब्रह्म वेदास्तदर्थं च वदितुं शीलमेषामस्ति ते ब्रह्मवादिनो वेदवेदार्थपारगा ब्राह्मणास्तेषां ब्रह्मवादिनां विधानाक्ताः विद्युक्ता यज्ञदानतपःक्रियाः सर्वाः कचिदश्रद्धादिनाङ्गवैकल्येऽप्याद्यन्तयोरमोमित्युच्चारणेन सततं यथोक्तलक्षणैः संपूर्णं यथा तथा प्रवर्तन्ते प्रकर्षेण वर्तन्ते प्रवर्तन्ते । प्रकृष्टाः साङ्गाः सात्विका भवन्तीत्यर्थः ।  
+एवमोंकारस्य कर्मसांग्गुण्यसंपादने विनियोगमुक्त्वा तत्पदस्य विनियोगमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तस्मादिति । यस्मादेवं ब्रह्मणो निर्देशः प्रकटितः तस्मादोमित्युदाहृत्योच्चार्य ब्रह्मवादिनां वेदवादिनामिदं कर्तव्यमिदं न कर्तव्यमिति विधायकत्वात् विधानं शास्त्रम्, तेनोक्ताः चोदिताः यज्ञदानतपसां क्रियाः सततं प्रवर्तन्ते अङ्गलोपे ऽपि साङ्गा भवन्तीत्यर्थः ।  
+ब्रह्मणः प्रथमनिर्देशमुक्त्वा द्वितीयनिर्देशमाह—
 </details>
 </details>
 
@@ -131,6 +154,11 @@ syllable Om.
 <details><summary>जयतीर्थः</summary>
 
 ॥17.24॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Therefore, with the utterance of the syllable Aum commence the acts of sacrifice, charity and austerity of Brahmavadins, as described in Sastra.
 </details>
 </details>
 
@@ -231,6 +259,16 @@ gift and austerity as enjoined in the scriptures, always begun by the students o
 यज्ञदानतपःक्रियाः the acts of sacrifice; gift and austerity; प्रवर्तन्ते
 begin; विधानोक्ताः as enjoined in the scriptures; सततम् always;
 ब्रह्मवादिनाम् of the students of Brahman. Commentary Those who are knowers of the scriptures have a vivid impression of Om in their minds by means of meditation and then they will utter the Pranava with the proper attitude and feeling. Then meditating on Om and uttering it; they perform the sacrifices. Just as a hillstick is very useful in climbing a hill; just as a boat is very useful in crossing a river; so also Om is very useful and important at the commencement of an action or sacrifice.It is not desirable to renounce actions or sacrifices to attain union with the Lord. What is wanted is total and perfect surrender of all actions to God. Sacrifice; charity and austerity are not hindrances to the attainment of Selfrealisation on the contrary the attainment of liberation is rendered easy by their performance without any selfish desires or egoism.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore the acts of sacrifice, gift and austerity enjoined by the ordinance, on the part of the followers of the Vedas, by uttering the word 'Om', are always begun well.
+</details>
+
+<details><summary>Telang</summary>
+
+Hence, the performance by those who study the Brahman, of sacrifices, gifts, and penances, prescribed by the ordinances (of scripture), always commence after saying 'Om.'
 </details>
 </details>
 

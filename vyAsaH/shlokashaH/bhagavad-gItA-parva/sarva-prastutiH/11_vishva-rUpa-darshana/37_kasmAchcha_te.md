@@ -46,6 +46,11 @@ title = "37 कस्माच्च ते"
 
 11.37 O Mahatman, for what reason should Brahma and others not bow down to You, who are great and are the First Being and the Creator even of Brahma, namely, Hiranyagarbha; O Infinite, O Lord of the gods, O You who have the universe for Your abode! You are the 'Aksara'. What does not perish, is the Aksara, here, the 'principle of individual self'; for the individual self does not perish as established in Sruti passages: 'The intelligent self is not born, nor dies' (Ka. U., 1.2.18). You alone are the 'existent and the non-existent,' the principle of Prakrti, in its condition as effect and in its condition as cause. This is denoted by the terms 'Sat' (existent) and 'Asat' (non-existent). You alone are the state of effect denoted by the term 'Sat', which is the state of diversification by names and forms, and also the state of cause, denoted by the tetm 'Asat', which is the state incapable of such divisions and diversities. 'What is beyond both' - what is beyond Prakrti and the individual self associated with the Prakrti, as also from the principle of liberated selves who are different from those associated with Prakrti, i.e., bound souls. You alone are that also. Therefore:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+36½. 'O noble Soul! how should they not in veneration bend to Thee, the Sublime, the Creator prior even to Brahmā?
+</details>
 </details>
 
 </div>
@@ -163,6 +168,7 @@ nothing else. This is the idea. He praises again:
 एतैर्हेतुभिस्त्वां सर्वे नमन्तीति न किमपि चित्रमित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ३७</summary>
 
 कस्मादिति। हर्षादीनां विषयो हर्षादिविषयः, तत्त्वे। भगवत्कीर्तिश्रवणादिना जगतो हर्षादिलाभाद् भगवान् हर्षादिविषय इत्युच्यते। कथमेते न नमस्कुर्युः? अपि तु सर्वथाऽपि नमस्कुर्युरेवेत्यर्थः। अत इति। यस्मादेवं सर्वे त्वामेव नमस्कुर्युस्तस्मादित्यर्थः। त्वमेव हर्षादीनां नमस्कारस्य च स्थाने विषयः। स्थानेपदार्थमाह— अर्ह इति। प्रजापतिद्वारा सर्वजगत्स्रष्टुर्ब्रह्मणोऽपि प्रधानजीवस्य यः उत्पादकः, स हि सर्वाधिक इति हर्षादेर्युक्तविषय इत्यर्थः। एतेन क्षुद्रदेवतादीनां हर्षाद्यनर्हविषयत्वं सूचितम्।  
@@ -176,6 +182,24 @@ nothing else. This is the idea. He praises again:
 अविकारित्वाद् नित्यत्वात् सत्यत्वाच्च सदसद्वैलक्षण्यमक्षरस्य। यदक्षरमिति। ब्रह्मविद्भिः यद् वस्तु अक्षरत्वेन निर्णीयोच्यते, तद् वस्तु , ब्रह्मेति यावत् , त्वमेव। अन्यत्तु त्वन्न भवतीत्यर्थः। 
 
 यत्तु रामानुजः— ‘अक्षरं जीवः स त्वमेव, सत् कार्यावस्थप्रकृतिस्त्वमेव, असत् कारणावस्थप्रकृतिस्त्वमेव, ताभ्यां प्रकृति- पुरुषाभ्यां परं मुक्तजीवस्वरूपं यत् तदपि त्वमेव’ इति। तन्मन्दम्। अनेकवाक्यकल्पनाया गौरवाद् , अप्रमाणत्वाच्च, ‘वायुर्यमः’ इति श्लोकार्थेन विभूतिनिर्देशेऽप्यन्यत्र तदभावेनात्रापि विभूतिनिर्देशकल्पनाया अनुचितत्वात् , स्वरूपकथनपरत्वादस्योत्तरश्लोकस्य च, बद्धात्ममुक्तात्मनोः स्वरूपैकत्वेन तद्भेदकल्पनस्यान्याय्यत्वाच्च॥३७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And how should they not, O Mighty Being, bow to Thee, Greater (than all else), the Primal Cause even of Brahmâ, O Infinite Being, O Lord of Gods, O Abode of the Universe ; Thou art the Imperishable, the Being and the non-Being, That which is the Supreme.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कस्मादिति । चकारस्त्वर्थः । महान्महत्तरः सर्वोत्कृष्ट आत्मा स्वभावो यस्य स हे महात्मन्, ते तुभ्यं सिद्धादयः सर्वे देवाः कस्मात्तु हेतोर्न नमेरन् केन हेतुना त्वां न नमेयुः । सर्वप्रकारैर्विचार्यमाणे त्वामेव नमस्करिष्यन्तीत्यर्थः । नन्वहमपि लोकसाधारणः केन विशेषेण  
+मह्यं नमस्कुर्युरित्याशङ्कायां न ज्ञानैश्वर्यबलवीर्यतेजःशक्तिविशेषैः परमार्थतश्च भवानेव सर्वोत्तमः सर्वनमस्कर्ये इति । सर्वनमस्कर्यत्वे हेतूनाह— गरीयसे इत्यादिना । गरीयसे ज्ञानादिभिरुक्तैर्विशेषैर्यः सर्वोत्तमः सर्वगरीयान् तस्मै गरीयसे गुरुतराय । ज्ञानादिभिः सर्वेभ्यो गरीयस्त्वादित्यर्थः । किंच ब्रह्मणोऽप्यादिकर्त्रे ब्रह्मणो हिरण्यगर्भस्य सर्वभूतपतेरपि सर्वाराध्यस्यादिकर्त्रे आदिर्जनिकारणं कर्ता नियामकः स चासौ कर्ता च तस्मै । तस्यापि स्रष्टृत्वादीश्वरत्वाच्च तव सर्वनमस्कर्यत्वे किं वक्तव्यमित्यर्थः । पुनरपि हेत्वन्तराण्याह—अनन्तेति । हे अनन्त देवेश जगन्निवासेत्यन्तत्वाद्देवानामीश्वरत्वाज्जगन्निवासत्वाच्च सर्वदेवनमस्कार्योऽसीत्यर्थः । अनन्तश्चात्मा ऽयो देवानामधिपो यस्मꣳल्लोका अधिश्रिताःऽ इति श्रुतेः । ननु ममानन्तत्वं न संभवति जगत्तत्कारणाभ्यां व्यवधानादित्याशङ्कायामाह—सदसदिति । नामरूपाभ्यामस्तीति यन्निर्दिश्यते तत्सत्कार्यं जगत्तद्विलक्षणमसदजगत्कारणमव्याकृतं तदुभयं सदसच्च त्वमेव । ऽसर्वं ह्येतद्ब्रह्मऽ इति श्रुतेः । ननु सदसद्रूपत्वेऽपि ममानन्तत्वं न संभवति परेण ब्रह्मणा व्यवधानादित्यत आह—त्वमक्षरमिति ॥ तत्परं तयोर्जगदव्याकृतयोः कार्यकारणयोर्नित्यत्वेन सच्चिदानन्दरूपत्वेन निरतिशयरू महत्त्वेनातिसूक्ष्मत्वेन परं विलक्षणं कारणं च ऽयो वा एतदक्षरं गार्ग्यविदित्वाऽ इत्यादिश्रुतिप्रसिद्धं यदक्षरं कदापि केनापि कथंचिदपि न क्षरतीत्यक्षरं नित्यकूटस्थं सच्चिदानन्दैकरसमद्वितीयं निर्विशेषं तत्परं ब्रह्म त्वमेव त्वत्तो नान्यत्ततोऽनन्तत्वं सिद्धं ऽसत्यं ज्ञानमनन्तं ब्रह्मऽ इति श्रुतेः । यत एवं ततः सर्वदेवनमस्कार्यत्वं तव युक्तमिति तात्पर्यार्थः ।  
+ब्रह्मैवेदं सर्वमित्यादिश्रुत्यर्थाविष्टम्भेन सविशेषं निर्विशेषं च सर्वं त्वमेवेति भगवतः सर्वात्म्यं प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कस्माच्चेति । महानक्षुद्र आत्मा ऽन्तःकरणमस्येति हे महाऽऽत्मन्! यस्यान्तः इयत्तेति परिच्छेदो न विद्यते स त्वमनन्तः, त्रिविधपरिच्छेदशून्यत्वात् हे अनन्त ! ब्रह्मादिसकलदेवानामपि नियन्तृत्वात् हे देवदेव ! जगतामन्तर्यामित्वेन तदधिष्ठानत्वेन वा स्थितत्वात् हे जगन्निवास ! तव महाऽऽत्मत्वमपरिच्छिन्नत्वं सर्वनियन्तृत्वं सर्वाश्रयत्वं च सर्वनमस्कारादियोग्यत्वे कारणम् । यतः सर्वस्माद्गरीयसे गुरुतराय विराड्भावमापन्नस्य ब्रह्मणः चतुराननस्याप्यादिकर्त्रे मूलकारणभूताय च तुभ्यं कस्माद्धेतोः ते सर्वे प्राणिनो न नमेरन् नमस्कारं न कुर्युः ? अतस्त्वमेव हर्षादीनां नमस्कारस्य चास्पदमित्यर्थः । सर्वास्पदत्वे ऽपि कालत्रये स्वरूपान्न क्षरतीति व्युत्पत्त्या यद्वेदान्ते श्रूयते तदक्षरं ब्रह्म त्वमेव । ऽएतद्ध्येवाक्षरं ब्रह्मऽ इति श्रुतेः । ऽयदक्षरं वेदविदो वदन्तिऽ तत्किं सदसदात्मकम् ? नेत्याहतत्परमिति । चक्षुरादिविषयो घटादिकं सत्, तद्विपरीतमसत्, परमाक्षरातिरेकेण सदसतोर्भावात् सदसच्च तदेवेत्युपचर्यते । परमार्थतस्तु सदसतोः परत्वेन विभानात् सदसत्परं तदेव त्वमित्यर्थः । ऽअन्यदेव तद्विदितादथो अविदितादधिऽ इति श्रुतेः ।  
+महाऽऽत्मत्वादिभिर्नवभिर्हेतुभिः सर्वनमस्कार्यतामुक्त्वा संप्रति जगत्स्रष्टृत्वादिकर्तृत्वेनापि तदेव द्रढयति-
 </details>
 </details>
 
@@ -207,6 +231,11 @@ nothing else. This is the idea. He praises again:
 सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति
 भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And why should they not bow to Thee, O perfect Lord—Thee, the most exalted, the first Maker even of Brahma; Infinite, God of gods, the abiding place of the world; Thou art the Akshara (imperishable) which is far higher than the world of Sat and Asat.
+</details>
 </details>
 
 </div>
@@ -222,6 +251,25 @@ nothing else. This is the idea. He praises again:
 <details><summary>शङ्करनारायणः</summary>
 
 11.37 Kasmat etc. Existent (11.Sat) : i.e. as a purport of words (11.or as material object). Non-existent (11.Asat) : Because, the Absolute does not become an object of perception. Or Asat signifies negation; \[in fact\] it is also well connected with the words which denote it directly, or indicate it indirectly by denoting what contains it; it also enjoys a form (11.becomes an object) of knowledge (11.of its own); and \[hence\] is has no separate existence other than the existence of the Absolute Brahman ; (11.It is) beyond both the existent and non-existent : For, It is realised when the knowledge of both of them disappears. (11.38)
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कस्माच्च ते न नमेरन् महात्मन्  
+गरीयसे ब्रह्मणोऽप्यादिकर्त्रे ।  
+अनन्त देवेश जगन्निवास  
+त्वमक्षरं सदसतः परं यत् ॥ ३८ ॥
+
+अथवा कस्मात् कुतश्च हेतोरेते सिद्धादयस्तुभ्यं न नमेयुः  
+महात्मन् परमपुरुष । कीदृशाय ते तुभ्यम् । ब्रह्मणोऽपि  
+प्रजापतेरपि गरीयसे परमगुरवे यत आदिकर्त्रे आद्याय स्रष्ट्रे तस्यापि  
+जन्महेतवे । अनन्त अपरिच्छिन्नमाहात्म्य देवेश सकलसुरनाथ  
+जगन्निवास समस्तभुवनैकनिधान यतस्त्वं सतः  
+इन्द्रियगोचरादिदन्तावधारणीयात् वस्तुनो यत् परं व्यतिरिक्तम्, तथा  
+असतश्च अभावरूपादपि यत् परमक्षरम् अविकारं निरुत्तरं  
+परमार्थसतत्त्वम्, अतो वेदकैकस्वभावमनन्यवेद्यं  
+परमकारणं त्वां कथं ते सिद्धा विदितवेद्याः सन्तो न  
+नमस्येयुरिति तात्पर्यमिति ॥ ३८ ॥
 </details>
 </details>
 
@@ -308,6 +356,16 @@ He is the imperishable. So He is the proper object of worship; love and delight.
 This world is Asat. This body is Asat.The words Sat and Asat mean here the manifested and the unmanifested which form the adjuncts of the Akshara (imperishable). In reality the Akshara transcends both these.
 The word Akshara is applied in the Gita sometimes to the Unmanifest
 (Nature) and sometimes to the Supreme Being.Ananta is He Who is free from the three kinds of limitations (of time; space and thing) which have already been explained.Arjuna again praises the Lord thus
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And why should they not, O noble soul, salute You the original Agent, who are greater than even Brahmā? O infinite being, O ruler of the gods, O abode of the world, You are the imperishable, the manifest and the unmanifest, and that which is beyond both.
+</details>
+
+<details><summary>Telang</summary>
+
+And why, O high-souled one! should they not bow down to you (who are) greater than Brahman, and first cause? O infinite lord of gods! O you pervading the universe! you are the indestructible, that which is, that which is not, and what is beyond them.
 </details>
 </details>
 

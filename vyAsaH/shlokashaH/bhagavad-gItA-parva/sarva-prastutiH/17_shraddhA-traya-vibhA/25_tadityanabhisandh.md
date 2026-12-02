@@ -42,6 +42,11 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 
 17.25 Whatever acts such as the study of the Vedas, sacrifices, austerities and gifts are done without aiming at results by those of the first three stations, seeking only final release - these are designated by the term Tat referring to the brahman, since they constitute the means for attainment of brahman. For it is well known that the term Tat signifies brahman, as in the following passage: He is Sah,Vah, Kah, Kim, Yat, Tat, Padam, Anuttamam.' (M.B., 13.254.91). Thus, the study of the Vedas, sacrifices etc., which are the means of attaining release, have been stated; the connection of Tat has been spoken of since the word Tat signifies them (i.e., the study of Vedas etc.). The connection of the term Tat with the three stations is shown because of their practising the study of the Vedas etc., in the way stated. In order to show how the term Sat is connected with these, Sri Krsna shows the etymology of the term Sat, as it is prevalent in the world:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'With TAT, are acts of Yajña Tapas, and of Gift, performed by Moksha-aspirants, wishing not for fruit.'
+</details>
 </details>
 
 </div>
@@ -113,9 +118,27 @@ stated. Thereafter, the use of the word sat is bieng presently stated:
 मोक्षकाङ्क्षिभिः क्रियन्ते तस्मादतिप्रशस्तमेतत्।
 </details>
 
+
 <details><summary>रामरायः - २५</summary>
 
 तदिति। ओमित्यस्य विनियोगं दर्शयित्वा तदित्यस्य दर्शयति। मोक्षकाङ्क्षिभिस्तदित्युच्चार्य फलमनभिसन्धाय यज्ञतपःक्रिया विविधा दानक्रियाश्च क्रियन्ते। क्रियन्त इति क्रियाः कर्माणि, न तु करणं क्रिया, क्रियत इत्यनेनानन्वयात्। मुमुक्षुभिरिति। चित्तशुद्धि- ज्ञानप्राप्तिद्वारा मोक्षाभिलाषिभिरित्यर्थः। न हि मुमुक्षूणां विदुषां संन्यासिनां क्रियाधिकारोऽस्ति॥२५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+With 'Tat,' without aiming at the fruits, are the acts of sacrifice and austerity and the various acts of gift performed by the seekers of moksha.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तदितीति । उदाहृत्येति पदं पूर्वोक्तमनुवर्तते । मोक्षकाङ्क्षिभिर्मोक्षैककामैः । एतेन पूर्वोक्तानां कामित्वं सूचितम् । मुमुक्षुभिर्ब्राह्मणैः फलं कर्मजन्यमनभिसंधाय संकल्पाननपेक्ष्य चेश्वरार्पणबुद्ध्या चित्तशुद्धये कर्मारम्भादौ तदिति पदमुदाहृत्य समुच्चार्य यज्ञदानतपःक्रियाः श्रौतादयो यज्ञक्रियाः, शारीरादयस्तपःक्रियाः, कन्यागवादिभेदेन विविधा दानक्रियाश्च क्रियन्ते । श्रद्धाद्यङ्गलोपे सति तत्पदप्रयोगेण सगुणाः क्रियन्त इत्यर्थः ।  
+एवमोंतच्छब्दयोर्विनियोगमुक्त्वाथ सच्छब्दस्य विनियोगमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तदिति । मोक्षकाङ्क्षिभिः पुरुषैः तदिति ब्रह्मणो द्वितीयनिर्देशमुच्चार्य यज्ञादिकर्मफलमनभिसंधाय यज्ञक्रियाः तपःक्रियाश्च क्षेत्रहिरण्यादिभेदेन विविधा दानक्रियाश्च क्रियन्ते निर्वर्त्यन्ते ।  
+ब्रह्मणस्तृतीयं निर्देशं निर्दिशति—सदिति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -134,6 +157,11 @@ stated. Thereafter, the use of the word sat is bieng presently stated:
 ॥17.25॥ तदित्यनभिसन्धाय इति वाक्यं ब्रह्मणीव यज्ञादावपि तच्छब्दस्य
 प्रवृत्तिं प्रतिपादयतीति ज्ञापयितुं योजयति -- **तदि**ति। वेदोक्तं
 स्वर्गादिकम्।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+With the belief that Tat is their resort, and without thinking of that reward, the acts of sacrifice and austerity, and various charitable acts are performed by those that only seek Moksha.
 </details>
 </details>
 
@@ -243,6 +271,16 @@ the acts of sacrifice and austerity and the various acts of gifts are performed 
 They are freed from egoism and the bondage of Karma. They attain Selfrealisation through purity of heart caused by selfless; motiveless and desireless actions.The actions that is ennobled and sanctified by uttering Om at the beginning and which is offered to That is transformed into the nature of Brahman. All actions in their entirety; O Arjuna;
 culminate in wisdom (IV.33). He who does the actions with the spirit of sacrifice becomes Brahman eventually.Tat is symbolic of the presentation of all the fruits of all such activities to Brahman. If you utter Tat;
 it is tantamount to saying; They are nt mine. What has been begun with Om is given away to Brahman with the utterance of Tat.The use of Sat is described in the following verse.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Uttering 'Tat', the various acts of sacrifice, austerity and charity are performed by the seekers of Liberation without aiming at their fruit.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who desire final emancipation perform the various acts of sacrifice and penance, and the various acts of gift, without expectation of fruit, after (saying) 'Tad.'
 </details>
 </details>
 

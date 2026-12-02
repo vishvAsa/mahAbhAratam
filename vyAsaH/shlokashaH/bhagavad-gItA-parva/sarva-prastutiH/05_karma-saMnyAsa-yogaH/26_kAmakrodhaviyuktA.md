@@ -40,6 +40,11 @@ title = "26 कामक्रोधवियुक्तानां"
 
 5.26 To those who are free from desire and wrath; 'who are wont to exert themselves' i.e., who are practising self-control; whose 'thought is controlled,' i.e., whose minds are subdued; 'who have conered them,' i.e., whose minds are under their control - to such persons the beatitude of the Brahman is close at hand. The beatitude of the Brahman is already in hand to persons of this type. Sri Krsna concludes the examination of Karma Yoga already stated, as reaching the highest point in the practice of mental concentration (Yoga) having for its object the vision of the self:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Brahma-nirvāṇa is everywhere for them who, are weaned from lust and wrath; who are perseverers (yatayaḥ); who have restrained the mind; who have mastered the mind.'
+</details>
 </details>
 
 </div>
@@ -117,11 +122,30 @@ the Lord gave instruction through some verses in the form of aphorisms:
 मोक्षो वर्तते नित्यत्वात् नतु भविष्यति साध्यत्वाभावात्।
 </details>
 
+
 <details><summary>रामरायः - २६</summary>
 
 कामेति। कामक्रोधवियुक्तानां यतचेतसां विदितात्मनां यतीनां ब्रह्मनिर्वाणमभितो वर्तते। अभित उभयत इति। देहत्यागात् प्रागनन्तरं चेत्यर्थः। ईश्वरे अर्पितः सर्वो भावो येन तेन पुरुषेण, ईश्वरे ब्रह्मण्याधाय क्रियमाणः कर्मयोगश्च सत्त्वशुद्ध्यादिक्रमेण मोक्षाय भवतीति शेषः। इति भगवान् पदेपदे प्रतिपदमब्रवीत् , वक्ष्यति चोत्तरत्र॥२६॥
 
 [[३००]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+To the devotees who are free from desire and anger, who have controlled their thought, and who have known the Self, Brahman's bliss exists everywhere.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कामक्रोधवियुक्तानामिति । काम इच्छाविशेषः वस्तुष्विष्टताबुद्ध्या मनसो बहिःप्रवृत्तिहेतुः । कामव्याघाते जायमाने वस्तुष्वनिष्टतबुद्ध्या मनसो बहिःप्रवृत्तेरेव हेतुर्बुद्धिवृत्तिविशेषः क्रोधः । एतद्वयमेव श्रवणमननसमाधिविच्छित्तेः परमकारणं तद्वतो ज्ञानं न सिध्यति समाधिश्च ताभ्यां समाधौ विच्छिन्ने सति सम्यग् ज्ञानं शतधा श्रुतवतोऽपि न संभवति तदभावे मोक्षाभावस्ततो मुमुक्षोः समाधित्सोर्यतेः कामक्रोधराहित्येनावश्यं भवितव्यमिति सूचयितुं पुनः पुनरुक्तमपि कामक्रोधपरित्यागं तदविस्मरणाय स्मारयति—कामक्रोधवियुक्तानामिति । कामक्रोधाभ्यामुक्तलक्षणाभ्यां वियुक्तानामेत्र यतीनां शान्तानां यतचेतसां सर्वात्मनि प्रत्यगभिन्ने ब्रह्मण्येव यतं नियमेन स्थापितं चेतो येषां तेषां सर्वदा ब्रह्मण्येव तिष्ठतामतएव विदितात्मनामयमेवाहमिति साक्षात्वात्मत्वेन विदितः सर्वात्मक आत्मा निर्विशेषः परमात्मा यैस्तेषां सम्यग्विदितात्मतत्त्वानामेव ब्रह्मविदामभित उभयतो जीवद्दशायां विदेहदशायां च ब्रह्मनिर्वाणं ब्रह्मानन्दानुभूतिर्वर्तते सिध्यतीत्यर्थः । एतेन कामक्रोधादिकं विक्षेपकारणं दूरतस्त्यक्त्वा समाधिनिष्ठायामेव तिष्ठतो यतेः सम्यग्ज्ञानं तत्फलं मोक्षश्च सिध्यतीति सूचितं भवति ।  
+संयतात्मनामिति सम्यग्ज्ञानसिद्धेस्तत्फलसिद्धेश्च समाधिः परमकारणमिति सूचयित्वा तमेव समाधियोगं ससाधनमुपदिदिक्षुस्तस्य सूत्रभूतं श्लोकत्रयमाह । तत्रादौ श्लोकद्वयेन निदिध्यासोरन्तरङ्गसाधनानि षट्कव्यान्युपदिशति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कामेति । यतीनां परमहंसपरिव्राजकशिखामणीनाम् अभितः उभयथा ऽपि स्वशरीरे स्थिते मृते वा स्वेतरात्मप्रपञ्चारोपापवादविभ्रमातीतत्वेन प्रसिद्धं ब्रह्मनिर्वाणं विदेहकैवल्यं वर्तते नेतरेषामित्यर्थः । अनियतचेतसां यतित्वानुपपत्त्या तत्प्राप्यब्रह्मनिर्वाणं कथमिति तत्राह—यतेति । स्वेतर-  
+विषयतो यतं निगृहीतं चेतो येषां तेषां यतचेतसां यतित्वं निरङ्कुशमित्यर्थः । कामक्रोधयोः सतोः यतचेतस्त्वं कुत इति तत्राह—कामेति । रागमूलः कामश्च द्वेषमूलः क्रोधश्च कामक्रोधौ, ताभ्यां वियुक्तानां जीर्णकामक्रोधानां न यतचेतस्त्वव्याघात इत्यर्थः । केवलकामक्रोधवेगसहिष्णूनां ज्ञानाभावे ऽपि मुक्तिः स्यादिति तत्राह—विदितात्मनामिति । ब्रह्मैवाहमहमेव ब्रह्मेति प्रत्यगभेदेन परमात्मा यैर्विदितः तेषां विदितात्मनां विदितात्मतासुदृढसेतुकुण्ठितकामक्रोधवेगानामेव ब्रह्मनिर्वाणावाप्तिः, अन्यथा केवलकामक्रोधवेगसहिष्णूनां मुक्तिलाभे पाषाणादीनामनुत्पन्नकामक्रोधवेगानामपि मुक्तिर्वक्तव्या स्यात् ; तस्माद्विदितात्मनां यतीनामेवाभितो ब्रह्मनिर्वाणावाप्तिर्निरङ्कुशेत्यर्थः ।  
+एवं विशेषणविशिष्टानां सद्योमुक्तिं प्रतिपाद्याथ तादृशाधिकारविधुराणां मुमुक्षूणां सद्योमुक्तिप्रापकसम्यग्ज्ञानान्तरङ्गसाधनीभूतं ध्यानयोगमाह—स्पर्शानिति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -142,6 +166,11 @@ the Lord gave instruction through some verses in the form of aphorisms:
 ज्ञानिलक्षणं भवत्येव। सौलभ्यवाचि किमप्यत्र न प्रतीयत इत्यतस्तदुपादाय
 व्याचष्टे **अभित** इति सर्वदेशकालेष्वित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+For those who are free from love and hate, who are striving for it and have restrained the mind and have known the Atman, the bodiless Brahman is everywhere.
+</details>
 </details>
 
 </div>
@@ -157,6 +186,18 @@ the Lord gave instruction through some verses in the form of aphorisms:
 <details><summary>शङ्करनारायणः</summary>
 
 5.26 Kama - etc. For them at all times i.e., at all stages, there is Brahman-Existence, the ultimately true one, and it does not look for the time of control \[of the mind (mediation)\]
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कामक्रोधविमुक्तानां यतीनां यतचेतसाम् ।  
+अभितो ब्रह्म निर्वाणं वर्तते विदितात्मनाम् ॥ २५ ॥
+
+प्. १३२) ये रागद्वेषादिदोषरहितत्वेन यतचेतसो निगृहीतान्तःकरणाः,  
+नतु विषयवियुक्तत्वेन; तेषां विदितात्मनां  
+विज्ञातपरमकारणस्वरूपाणां मुख्यलक्षणयुक्तानां  
+यतीनां परमयोगिनां यथोक्तं निर्वाणं ब्रह्म अभितः  
+सांमुख्येन वर्तते ॥ २५ ॥
 </details>
 </details>
 
@@ -231,6 +272,16 @@ the Lord gave instruction through some verses in the form of aphorisms:
 (hearing of the scriptures); Manana (reflection) and Nididhyasana
 (meditation); who are established in Brahman or who are steadily devoted to the knowledge of the Self attain liberation or Moksha instantaneously
 (Kaivalya Moksha). Karma Yoga leads to Moksha step by step (Krama Mukti). First comes purification of the mind; then knowledge; then renunciation of all actions and eventually Moksha.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sages who are free from passion and anger, who have controlled their mind, and who have realized the Self, attain absorption in Brahman here and hereafter.
+</details>
+
+<details><summary>Telang</summary>
+
+To the ascetics, who are free from desire and wrath, and whose minds are restrained, and who have knowledge of the self, the Brahmic bliss is on both sides (of death).
 </details>
 </details>
 

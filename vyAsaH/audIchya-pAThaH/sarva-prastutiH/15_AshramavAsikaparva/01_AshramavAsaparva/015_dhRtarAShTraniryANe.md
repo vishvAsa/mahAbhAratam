@@ -30,6 +30,11 @@ title_full = "015 गान्धारीसहित धृतराष्ट�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said,--'The royal son of Amvika, viz., Dhritarashtra, having settled the hour of his departure for the woods, summoned those heroes, the Pandavas. Possessed of great intelligence, the old monarch, with Gandhari, duly accosted those princes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रभाते राजा स धृतराष्ट्रोऽम्बिकासुतः।  
@@ -51,6 +56,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having caused the minor rites to be performed, by Brahmanas conversant with the Vedas, on that day which was the day of full moon in the month of Kartika, he caused the fire which he worshipped daily to be taken up. Leaving his usual robes he wore deer-skins and barks, and accompanied by his daughters-in-law, he set out of his mansion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -74,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the royal son of Vichitraviryya thus set out, a loud wail was uttered by the Pandava and the Kaurava ladies as also by other women belonging to the Kaurava race. The king worshipped the mansion in which he had lived with fried paddy and excellent flowers of diverse kinds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He also honoured all his servants with gifts of wealth, and then leaving that abode set out on his journey.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो लाजैः सुमनोभिश्च राजा  
@@ -123,6 +143,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then O son, king Yudhishthira, trembling all over, with utterance choked with tears, said these words in a loud voice, viz.,--'O righteous monarch, where dost thou go?--and fell down in a swoon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजा प्राञ्जलिर्वेपमानो  
@@ -146,6 +171,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arjuna, burning with great grief, sighed repeatedly. That foremost of Bharata princes, telling Yudhishthira that he should not behave in that manner, stood cheerlessly and with heart plunged into distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +205,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vrikodara, the heroic Phalguna, the two sons of Madri, Vidura, Sanjaya, Dhritarashtra's son by his Vaisya wife, and Kripa, and Dhaumya, and other Brahmanas, all followed the old monarch, with voices choked in grief. Kunti walked ahead, bearing on her shoulders the hand of Gandhari who walked with her bandaged eyes. King Dhritarashtra walked confidently behind Gandhari, placing his hand on her shoulder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृकोदरः फाल्गुनश्चैव वीरौ  
@@ -203,6 +238,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drupada's daughter Krishna, she of the Sattwata race, Uttara the daughter-in-law of the Kauravas, who had recently become a mother, Chitrangada, and other ladies of the royal house-hold, all proceeded with the old monarch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा कृष्णा द्रौपदी सात्वती च  
@@ -226,6 +266,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wail they uttered on that occasion, O king, from grief, resembled the loud lamentations of a swarm of she-ospreys. Then the wives of the citizens,--Brahmanas and Kshatriyas and Vaisyas and Sudras,--also came out into the streets from every side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +319,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At Dhritarashtra's departure, O king, all the citizens of Hastinapore became as distressed as they had been, O monarch, when they had witnessed the departure of the Pandavas in former days after their defeat at the match at dice. Ladies that had never seen the sun or the moon, came out into the streets on the occasion, in great grief, when king Dhritarashtra proceeded towards the great forest."' [^g15_15_15_1_n1]
+
+[^g15_15_15_1_n1]: As Dhritarashtra was blind, his queen Gandhari, whose devotion to her lord was very great, had, from the days of her marriage, kept her eyes bandaged refusing to look on the world which her lord could not see.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

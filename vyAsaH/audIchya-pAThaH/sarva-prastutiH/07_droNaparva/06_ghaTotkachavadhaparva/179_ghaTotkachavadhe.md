@@ -29,6 +29,11 @@ title_full = "179 घटोत्कचका घोर युद्ध तथ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Having slain Alayudha, the Rakshasa Ghatotkacha became filled with delight. Standing at the head of the army he began to utter diverse kinds of shouts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्यालायुधं रक्षः प्रहृष्टात्मा घटोत्कचः।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing those loud roars of his that made elephants tremble, a great fear, O monarch, entered into the hearts of thy warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तं तुमुलं शब्दं श्रुत्वा कुञ्जरकम्पनम्।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the mighty son of Bhimasena engaged with Alayudha, the mighty-armed Karna rushed against the Panchalas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He pierced Dhrishtadyumna and Sikhandin, each with ten strong and straight shafts sped from his bow drawn to its fullest stretch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशभिर्दशभिर्बाणैर्धृष्टद्युम्नशिखण्डिनौ ।  
@@ -113,6 +133,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With a number of other powerful shafts, the Suta's son then caused Yudhamanyu and Uttamaujas, and the great car-warrior Satyaki to tremble.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +179,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The bows of those warriors also, O king, while they were engaged in striking Karna from all sides, were seen to be drawn into circles. On that night, the twang of their bow-strings and the rattle of their car-wheels (mingling together), became loud and deep as the roar of the clouds at the close of summer. The nocturnal battle, O monarch, resembled a gathering mass of clouds. The twang of bow-string and the rattle of car-wheels constituted its roar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां ज्यातलनिर्घोषो रथनेमिस्वनश्च ह।  
@@ -175,6 +205,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The bows (of warriors) constituted its lightning flashes; and showers of shafts formed its downpour of rain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +240,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Standing immovable like a hill and possessed of the strength of a prince of mountains, that grinder of foes, viz., Vikartana's son, Karna, O king, destroyed that wonderful shower of arrows shot at him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदद्‌भुतं शैल इवाप्रकम्पो  
@@ -228,6 +268,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Devoted to the good of thy sons, the high-souled Vaikartana, in the battle, began to strike his foes with lances endued with the force of thunder, and with whetted shafts, equipped with beautiful wings of gold. Soon the standard of some were broken and cut down by Karna, and the bodies of others pierced and mangled by him with keen arrows; and soon some were deprived of drivers, and some of their steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +298,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Exceedingly afflicted by the Suta's son in that battle, many of them entered the force of Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संछिन्नभिन्नध्वजिनश्च केचित्  
@@ -276,6 +326,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding them broken and compelled to retreat, Ghatotkacha became mad with rage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +356,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Mounted on that excellent car of his that was decked with gold and jewels, he uttered a leonine roar and approaching Vikartana's son, Karna, pierced him with shafts endued with the force of thunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्थाय तं काञ्चनरत्नचित्रं  
@@ -325,6 +385,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both of them began to cover the welkin with barbed arrows, and cloth-yard shafts, and frog-faced arrows, and Nalikas and Dandas and Asanis and arrows bearing heads like the calf's tooth or the boar's ear, and broad-headed shafts, and shafts pointed like horns, and others bearing heads like razors. The welkin, covered with that arrowy shower, looked, in consequence of those gold-winged shafts of blazing splendour coursing horizontally through it, as if hung with garland of beautiful flowers. Each endued with prowess equal to that of the other, they struck each other equally with powerful weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ कर्णिनाराचशिलीमुखैश्च  
@@ -348,6 +413,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+None could, in that battle, find any mark of superiority in either of those excellent heroes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -383,6 +453,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, that battle between the son of Surya and Bhima's son, characterised by a thick and heavy shower of weapons, looked exceedingly beautiful and presented almost an unrivalled sight like the fierce encounter between Rahu and Surya in the welkin.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +516,11 @@ _संजय कहते हैं—_ राजन्! राक्षस अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'When Ghatotkacha, O king, that foremost of all persons conversant with weapons, found that he could not prevail over Karna, he invoked into existence a fierce and mighty weapon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कचं यदा कर्णो न विशेषयते नृप।  
@@ -460,6 +540,11 @@ _संजय कहते हैं—_ राजन्! जब अस्त्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With that weapon, the Rakshasa first slew the steeds of Karna and then the latter's driver. Having achieved that feat, Hidimva's son quickly made himself invisible.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +570,11 @@ _संजय कहते हैं—_ राजन्! जब अस्त्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'When the Rakshasa fighting by deceitful means thus disappeared, tell me, O Sanjaya, what the warriors of my army thought.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +615,11 @@ _धृतराष्ट्रने पूछा—_ संजय! बता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, Seeing the Rakshasa disappear, all the Kauravas loudly said, Appearing next, the Rakshasa, fighting deceitfully, will certainly slay Karna.' Then Karna, endued with wonderful lightness in the use of weapons, covered all sides with showers of shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तर्हितं राक्षसेन्द्रं विदित्वा  
@@ -549,6 +644,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The welkin being covered with the darkness caused by that thick arrowy shower, all creatures became invincible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्णो लघुचित्रास्त्रयोधी  
@@ -572,6 +672,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So great was the lightness of hand displayed by the Suta's son, that none could mark when he touched his quivers with his fingers, when he fixed his arrows on the bowstring, and when he aimed and sped them off. The entire welkin seemed to be shrouded with his arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +706,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then a fierce and terrible illusion was invoked into existence by the Rakshas in the welkin. We beheld in the sky what appeared to us to be a mass of red clouds resembling the fierce flame of a blazing fire. From that cloud issued flashes of lightning, and many blazing brands, O Kuru king! And tremendous roars also issued therefrom, like the noise of thousands of drums beat at once.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +764,13 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from it fell many shafts winged with gold, and darts, lances and heavy clubs, and other similar weapons, and battle-axes, and scimitars washed with oil, and axes of blazing edges, and spears, and spiked maces emitting shining rays, and beautiful maces of iron, and long darts of keen points, and heavy maces decked with gold and twined round with string's, and Sataghnis, all around.
+
+And large rocks fell from it, and thousands of thunderbolts with loud report, and many hundreds of wheels and razors of the splendour of fire. Karna shooting showers of shafts, failed to destroy that thick and blazing downpour of darts and lances and clubs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शराः प्रापतन् रुक्मपुङ्खाः  
@@ -681,6 +798,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Loud became the uproar then of falling steeds slain by those shafts, and mighty elephants struck with thunder, and great car-warriors deprived of life by other weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +876,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afflicted by Ghatotkacha with that terrible shower of arrows all around, that host of Duryodhana was seen to wander in great pain over the field. With cries of Oh and Alas, and exceedingly cheerless, that wandering host seemed on the point of being annihilated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुभीमनानाविधशस्त्रपातै-  
@@ -784,6 +911,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The leaders, however, in consequence of the nobility of their hearts, fled not away with faces turned from the field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हाहाकृतं सम्परिवर्तमानं  
@@ -807,6 +939,13 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that exceedingly frightful and awful shower of mighty weapons, caused by the Rakshasa's illusion, failing upon the field, and seeing their vast army incessantly slaughtered, the sons became inspired with great fear. Hundreds of jackals with tongues blazing like fire and terrible yells, began to cry. And, O king, the (Kaurava) warriors beholding the yelling Rakshasas, became exceedingly distressed. Those terrible Rakshasas with fiery tongues and blazing mouths and sharp teeth, and with forms huge as hills, stationed in the welkin, with darts in grasp looked like clouds pouring torrents of rain.
+
+Struck and crushed with those fierce shafts and darts and lances and maces and spiked clubs of blazing splendour; and thunder-bolts and Pinakas and Asanis and disci and Sataghnis, the (Kaurava) troops began to fall down. The Rakshasas began to pour upon the warriors of thy son long darts, and treacle and Sataghnis, and Sthunas made of black iron and twined with strings of jute. Then all the combatants became stunned.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -880,6 +1019,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Brave warriors, with weapons broken or loosened from their grasp, or deprived of heads, or with fractured limbs began to fall down on the field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैराहतास्ते शरशक्तिशूलै-  
@@ -936,6 +1080,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in consequence of the failing rocks, steeds and elephants and cars began to be crushed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकीर्णान्त्रा विहतैरुत्तमाङ्गैः  
@@ -959,6 +1108,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those Yatudhanas of terrible forms created by Ghatotkacha with the aid of his powers of illusion pouring that thick shower of mighty weapons spared neither those that were terrified nor those that begged for quarter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -990,6 +1144,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+During that cruel carnage of Kuru heroes, brought on by Death himself, during that extermination of Kshatriyas the Kaurava warriors suddenly broke and fled with speed, crying aloud, 'Fly, ye Kauravas! All is lost!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् घोरे कुरुवीरावमर्दे  
@@ -1014,6 +1173,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods Indra at their head are slaying us for the sake of the Pandavas!' At that time there was none that could rescue the sinking Bharata troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पलायध्वं कुरवो नैतदस्ति  
@@ -1037,6 +1201,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+During that fierce uproar and rout and extermination of the Kauravas, the camps losing their distinctive features, the parties could not be distinguished from each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1068,6 +1237,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, during that terrible rout in which the soldiers showed no regard for one another, every side of the field, when looked at, seemed to be empty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मर्यादे विद्रवे घोररूपे  
@@ -1096,6 +1270,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Only Karna, O king, could be seen there, drowned in that shower of weapons. Then Karna covered the welkin with his shafts, contending with that celestial illusion of the Rakshasa. The Suta's son, endued with modesty and achieving the most difficult and noble feats, did not lose his senses in that battle. Then, O king, all the Saindhavas and Valhikas affrightedly looked at Karna who kept his senses in that fight. And they all worshipped him, while they looked at the triumph of the Rakshasa. Then a Sataghni equipped with wheels, hurled by Ghatotkacha, slew the four steeds of Karna simultaneously. These. dropped down on the ground, on their knees, deprived of life, teeth, eyes, and tongues. Then jumping down from his steedless car and seeing the Kauravas flying away, and beholding his own celestial weapon baffled by the Rakshasa illusion, Karna, without losing his senses, turned his mind inwards and began to reflect on what he should next do. At that time all the Kauravas, beholding Karna and that terrible illusion (of the Rakshasa) cried out saying, 'O Karna, slay the Rakshasa soon with thy dart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1199,6 +1378,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These Kauravas and the Dhartarashtras are on the point of being annihilated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रुवन् कुरवः सर्व एव  
@@ -1222,6 +1406,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What will Bhima and Arjuna do to us?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1253,6 +1442,13 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slay this wretched Rakshasa at dead of night, who is consuming us all.
+
+They that will escape from this dreadful encounter to-day will fight with the Parthas in battle. Therefore, slay this terrible Rakshas now with that dart given thee by Vasava. O Karna, let not these great warriors, the Kauravas, these princes that resemble Indra himself, be all destroyed in this nocturnal battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादेनं राक्षसं घोररूपं  
@@ -1276,6 +1472,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Karna, seeing the Rakshasa alive at dead of night, and the Kuru army struck with fear, and hearing also the loud wails of the latter set his heart upon hurling his dart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1335,6 +1536,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Inflamed with rage like a wrathful lion and unable to brook the assaults of the Rakshasa, Karna took up that foremost of victory-giving and invincible darts, desirous of compassing the destruction of Ghatotkacha. Indeed, that dart, O king, which he had kept and adored for years for (achieving) the slaughter of Pandu's son in battle, that foremost of darts which Sakra himself had given to the Suta's son in exchange for the latter's ear-rings, that blazing and terrible missile twined with strings and which seemed to thirst for blood, that fierce weapon which looked like the very tongue of the Destroyer or the sister of Death himself, that terrible and effulgent dart, Naikartana, was now hurled at the Rakshasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यासौ राजन्निहिता वर्षपूगान्  
@@ -1362,6 +1568,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that excellent and blazing weapon capable of piercing the body of every foe, in the hands of the Suta's son, the Rakshasa began to fly away in fear assuming a body gigantic as the foot of the Vindhya mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1459,6 +1670,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, seeing that dart in Karna's hand, all creatures in the sky, O king, uttered loud cries. Fierce winds began to blow, and thunders with loud report began to fall on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं चान्यच्चित्रमाश्चर्यरूपं  
@@ -1482,6 +1698,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Destroying that blazing illusion of Ghatotkacha and piercing right through his breast that resplendent dart soared aloft in the night and entered a starry constellation in the firmament. Having fought, using diverse beautiful weapons, with many heroic Rakshasa and human warriors, Ghatotkacha, then uttering diverse terrible roars, fell, deprived of life with that dart of Sakra. This also is another exceedingly wonderful feat that the Rakshasa accomplished for the destruction of his foes, that at a time when his heart was pierced by that dart, he shone resplendent, O king, like a mighty mountain or a mass of clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1507,6 +1728,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, having assumed that terrible and awful form, Bhimasena's son of frightful deeds fell down.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद् रूपं भैरवं भीमकर्मा  
@@ -1531,6 +1757,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When dying, O king, he fell upon a portion of thy army and pressed those troops down by the weight of his own body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतद् रक्षः स्वेन कायेन तूर्ण-  
@@ -1554,6 +1785,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Quickly falling down, the Rakshasa with his gigantic and still increasing body, desirous of benefiting the Pandavas, slew a full Akshauhini of thy troops while he himself breathed his last. Then a loud uproar arose there made up of leonine shouts and blare of conchs and the beat of drums and cymbals. The Kauravas indeed, beholding the illusion of the Rakshasa destroyed and the Rakshasa himself slain uttered loud shouts of joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1584,6 +1820,11 @@ _संजयने कहा—_ महाराज! राक्षसरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Karna, worshipped by the Kurus as Sakra had been by the Maruts upon the slaughter of Vritra, ascended behind the car of thy son, and becoming the observed of all, entered the Kuru host.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -42,6 +42,13 @@ title = "78 यत्र योगेश्वरः"
 
 18.78 Wherever there is Sri Krsna, the son of Vasudeva, the 'Yogesvara' who is the ruler of the various manifestations of Nature pertaining to all intelligent and non-intelligent entities that have high and low forms, and on whose volition depend the differences in the essential natures, existences and the activities of all things other than Himself, and wherever there is Arjuna, the archer, who is his paternal aunt's son and who took sole refuge at His feet - in such places there always will be present fortune, victory, wealth and sound morality. Such is my firm conviction.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+(In short), I trow that where there dwells Yoga's Lord, Kṛishṇa, (and) where the bow-bearer Pārtha, there shall eternally dwell Fortune and Victory, Power and Virtue.
+
+(Where these Personages dwell, or read, heard or spoken of, together,footnote{Esoterically, these personages are Nārāyaṇa and Nara, dwelling together as Teacher and Pupil in eternal companionship. Doubtless connected with Nerens and Nerieds (vide G. P. Tiele's Outlines of Ancient Religions, P. 148).}) there do ever (or permanently) dwell Fortune (śrīḥ), Victory (vijaya), Power (or Prosperity, bhūti) and Virtue (or Law or Righteousness, nīti).
+</details>
 </details>
 
 </div>
@@ -157,6 +164,7 @@ nitih, prudence. Such is me, my ; matih, conviction.
 व्याख्यानमेतद्विहितं सुबोधं समर्पितं तच्चरणाम्बुजेषु॥ ,
 </details>
 
+
 <details><summary>रामरायः - ७८</summary>
 
 यत्रेति। एवं सञ्जयोक्तं श्रुत्वाऽपि दुर्योधनविजयाकाङ्क्षिणं सर्वात्मनाऽन्धं धृतराष्ट्रं दृष्ट्वा प्राह सञ्जयः— यत्रेति। यत्र योगेश्वरः कृष्णोऽस्ति, यत्र धनुर्धरः स पार्थोऽस्ति, तत्र श्रीर्विजयो भूतिर्नीतिश्च ध्रुवेति मम मतिः। सर्वेषां योगानां यद्बीजं कारणं गीताशास्त्रं तस्य तत्प्रभवत्वात् स कृष्णः प्रभवः कारणं यस्य तत्त्वात् ; कृष्णेनोक्तत्वादित्यर्थः। यद्वा सर्वस्यापि योगलक्षणस्य बीजस्य तत्प्रभवत्वात्। अथवा सर्वेषामपि योगिनां यद्योगबीजमस्ति, तस्य तत्प्रभवत्वात् ; यद्वा सर्वयोगबीजस्य सत्त्वगुणस्य तत्प्रभवत्वात् सर्वमपि योगात्मकं बीजम् ; तस्मादीश्वरानुग्रहादित्यर्थः; प्रभवति वर्धते अङ्कुरीभवतीति वा तत्प्रभवं, तस्य भावस्तत्प्रभवत्वं, तस्मात् ; यद्वा योगो बीजं यस्य तद् योगबीजम् , सर्वं च तद् योगबीजं च सर्वयोगबीजं तस्य सर्वस्यापि योगफलस्येत्यर्थः। तत्प्रभवत्वाद् ईश्वरजन्यत्वाद् , ईश्वराधीनत्वादिति यावत्। नास्य धनुः सर्वसाधारणमिति द्योतयितुमाह—गाण्डीवधन्वेति। गाण्डीवं धनुर्यस्य स गाण्डीवधन्वा। श्रीः सम्पद् ध्रुवा। विजयो जयो ध्रुव इति लिङ्गविपरिणामेन योज्यम्। भूतिशब्दार्थमाह—श्रियो विशेष इति। सम्पद्विस्तार इत्यर्थः। ध्रुवा अव्यभिचारिणी; सत्येत्यर्थः। शाश्वतेति वा। राज्ञः समीपे भृत्यस्य विनयेन भवितव्यत्वात् ‘ध्रुवा नीतिरिति ध्रुव’मिति नोक्तम् ; किन्तु ‘मतिर्ममे’त्युक्तम्। कृष्णार्जुनवति पक्षे श्रीविजयादिकं वस्तुतो भविष्यतु\[ति\] वा, मा वा। मम तु भविष्यत्येवेति प्रतिभातीति विनय- प्रदर्शनम्। वस्तुतो भविष्यत्येवेति निश्चय एव सञ्जयस्य, दृष्टकृष्णमाहात्म्यत्वाद् विश्वरूपप्रसङ्गे - इतीदमभिप्रेत्याह भगवान् भाष्य- कारः— मम त्विति। तुशब्दादन्येषां भवदादीनामन्यथा प्रतिभातु नामेति सूच्यते। ममेति इति भाष्यपाठे तु इतिशब्दो भाष्यसमाप्ति- वाचीति बोध्यम्॥७८॥
@@ -166,6 +174,26 @@ nitih, prudence. Such is me, my ; matih, conviction.
 मोक्षसंन्यासयोगो मोक्षप्रदकर्मसंन्यासयोगप्रतिपादक इत्यर्थः। सर्वधर्मानिति चरमश्लोके तस्यैव प्रतिपादितत्वादिति भावः। 
 
 [[१०१८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Wherever is Krishna, the Lord of Yoga, wherever is Arjuna, the archer, there fortune, victory, prosperity and polity are established, I deem.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यत्रेति । योगेश्वरः योगास्तेजोबलपौरुषविद्याराज्यजयधनधान्यपुत्रपौत्राद्यभ्युदयानां घटनास्तेषामीश्वरः । यद्वा ‘विद्याविद्ये ईशते यस्तु सोऽन्यःऽ इति श्रवणात् युज्यते आभ्यामिति योगौ विद्याविद्ये ईशितुं शीलमस्यास्तीति योगेश्वरः । यद्वा युज्यते समाधीयते चित्तमेतेष्विति योगाः ऐहिकामुष्मिकसुखविशेषाः कर्मसाध्या उपास्तिसाध्याश्च तेषां प्रदाने शक्त ईश्वरो योगेश्वरः । यद्वा योगो ज्ञानयोगः कर्मयोगो वा तयोः फलसिद्धेरीश्वराधीनत्वाद्वयोगेश्वरः ऽसंसारमोक्षस्थितिवन्धहेतुःऽ इति श्रुतेः । एवंलक्षणः परमात्मा श्रीकृष्णो यत्र यस्मिन् पक्षे तिष्ठति धनुर्धरो धनुर्विद्यापारगोऽतिरथौ गाण्डीवधन्वार्जुनः यत्र यस्मिन् पक्षे तिष्ठति तत्र तस्मिन् पक्ष एव ध्रुवा अव्यभिचारिणी नीतिः शास्त्रदृष्टा मर्यादा तिष्ठति । धर्मस्तत्रैव तिष्ठतीत्यर्थः । ऽयतो धर्मस्ततो जयःऽ इति न्यायेन विजयोऽपि तत्रैव तिष्ठतीत्यर्थः । श्रीर्ध्रुवा निश्चला राज्यलक्ष्मीस्तत्रैव तिष्ठति । भूतिर्गजतुरगधनधान्यादिसंपत्तिस्तत्र तस्मिन्नेव पक्षे ध्रुवा निश्चला तिष्ठतीति मम मतिर्निश्चयः । त्वमतः पुत्राणां जयाशां परित्यजेत्यर्थः । गुरुभ्रात्रादिहिंसालक्षणं घोरं कर्माहं कृत्वा पापी स्यां तेन नरकं यास्यामीत्यनात्मकर्तृके कर्मण्यकर्तारमेवात्मानं कर्तारं भोक्तारं मत्वा मोहेन शोचतोऽर्जुनस्य मोहसागरे निमग्नस्योद्धरणमात्मयाथात्म्यविज्ञानेन विना नान्येन सिध्यत्यात्मयाथात्म्यविज्ञानं च तत्त्वंपदार्थयोः शोधितयोरेकत्वप्रतिपादनेन विना न सिध्यत्यतस्तयोः शोधनं कर्तव्यमिति । ऽनत्वेवाहं जातु नासम्ऽ इत्यारभ्य प्रथमषट्केन त्वंपदार्थं शोधयित्वा द्वितीयेन तत्पदार्थं च शोधयित्वा तृतीयेन तयोरेकत्वं प्रतिपाद्य कर्तृत्वभोक्तृत्वाद्वविद्यातत्कार्यसंबन्धरहितं सर्वसंसारधर्मनिर्मुक्तमात्मतत्त्वं बोधयित्वा तस्यैव बोधस्याप्रतिबन्धत्वसिद्धये ज्ञाननिष्ठामुपदिश्य तत्परिपक्कज्ञानेन ऽभक्त्या मामभिजानाति यावान्यश्चास्मि तत्त्वतः । ततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम्ऽ इत्यात्मयाथात्म्यावधारणं तेन ब्रह्मप्राप्तिश्च प्रतिपादिता, ततः सर्वस्या अपि गीतायाः प्रतिपाद्यं प्रत्यगभिन्नं परं ब्रह्मैव तज्ज्ञानमेव मोक्षसाधनमिति पर्यवसितम् । तथैव सर्वस्या अपि गीतायाः श्रवणं कृतवतोऽर्जुनस्योक्तिरप्यनुभवारूढा ऽनष्टो मोहः स्मृतिर्लब्धाऽ इति ज्ञानेनाज्ञाननिवृत्तिं तत्फलभूतमात्मलाभं च बोधयति । अतः सिद्धं ज्ञानमेव मोक्षस्य परमकारणमिति । तथाच श्रुतिः ऽज्ञानादेव तु कैवल्यंऽ ऽतमेव विदित्वातिमृत्युमेति नान्यः पन्था विद्यतेऽयनायऽ इति ऽएषा तेऽभिहिता सांख्येऽ इति ज्ञानयोगमुपदिश्य स्वेनोपदिष्टज्ञानसंपादने पुरुषस्य प्रज्ञामान्द्यमालक्ष्य ऽबुद्धिर्योगे त्विमां शृणुऽ इति कर्मयोगमुपक्रम्य ऽबुद्धौ शरणमन्विच्छ ऽयोगः कर्मसु कौशलम्ऽ इति ज्ञानयोगं च पुनः प्रस्तुत्य ऽज्ञानयोगेन सांख्यानां कर्मयोगेन योगिनाम्ऽ इति तयोर्विषयभेदव्यवस्थां कृत्वा राजसतामसत्यागनिन्दापूर्वकं सात्विकत्यागस्यैव श्रेष्ठत्वमुक्त्वा तच्चापि परमेश्वरप्रीत्यै कर्तव्यमिति निश्चित्य कर्मनिष्ठया परिशुद्धचित्तस्य ज्ञानं प्राप्तवतो ज्ञाननिष्ठा विहिता । ततः कर्मयोगो ज्ञानयोगस्य साधनमेव भवति नतु साक्षान्मोक्षकारणमित्येव सिद्धान्तितं भवति । अत्र गीताया ज्ञानकर्मयोगयोरेव द्वयोरुपक्रमोपसंहारदर्शनाद्योगान्तरस्य न प्राधान्यं प्रतीयते अमानित्वादेष्टृत्वशुद्धबुद्धित्वादयो यथाज्ञानतत्फलसिद्धिसाधनानि तथा मुमुक्षुत्वनिष्ठावत्त्वसात्विकश्रद्धाभक्तिमत्त्वादयः कर्मफलसिद्धिसामनानीति सिद्धं सर्वमनवद्यम् ।  
+कालकूटसमो दोषो यस्य कण्ठे लवायते । गुणोऽपि वा कलामात्रो यस्य भूषणायते सतः । तमहं पुरुषं वन्देऽविद्यादोषहरं परम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यत्रेति । यत्र यस्मिन् पाण्डवपक्षे योगानां योगिनां चेश्वरः श्रीकृष्णो भगवान् वर्तते, यत्र च पार्थो गाण्डीवधनुर्धरो जागर्ति तत्रैव ध्रुवा राज्यश्रीः ध्रुवो विजयः ध्रुवा विभूतिः ध्रुवा नीतिः न्यायो ऽपीति मे मतिः निश्चयः । इतिशब्दः शास्त्रपरिसमाप्त्यर्थः ।  
+येन वेदान्तसिद्धान्तसारः सम्यक्प्रकाशितः । यान्ति यज्ज्ञानतो मुक्तिं तस्मिन्शाम्यतु मे मनः ॥ येन पार्थाय गीताऽन्त्यषट्कतस्तत्त्वमर्थयोः । लक्ष्यैक्यं भणितं मे ऽद्य कैवल्यं स प्रयच्छतु ॥  
+इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीवासुदेवेन्द्रशिष्यश्रीरामचन्द्रेन्द्रकृतौ श्रीमद्भगवद्गीताऽर्थप्रकाशिकायामष्टादशो ऽध्यायः ॥  
+नैष्कर्म्योपनिषद्ब्रह्मजृम्भिता षट्सहस्रिका । गीताऽर्थबोधिनी सेह त्रिपात्रारायणार्पिता ॥  
+ॐ श्रीमद्विश्वाधिष्ठानपरमहंससद्गुरुरामचन्द्राय नमः ॥
 </details>
 </details>
 
@@ -197,6 +225,11 @@ nitih, prudence. Such is me, my ; matih, conviction.
   
 अक्षोभ्यतीर्थगुरुणा शुकवच्छिक्षितस्य मे। वचोभिरमृतप्रायैः प्रीयन्तां
 सततं बुधाः॥3॥
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Where Krïshna, the Master of Yogas, is, where Partha bearing the bow stands, there, it is my conclusion, certain are Sri, Victory, Bhûti and Nîtî.
 </details>
 </details>
 
@@ -432,6 +465,20 @@ wherever; पार्थः Arjuna; धनुर्धरः the archer; तत
 prosperity; विजयः victory; भूतिः happiness; ध्रुवा firm; नीतिः policy;
 मतिः conviction; मम my.Commentary This verse is called the Ekasloki Gita; i.e.; Bhagavad Gita in one verse. Repetition of even this one verse bestows the benefits of reading the whole of the scripture.Wherever On that side on which.Yogesvarah The Lord of Yoga.
 Krishna is called the Lord of Yogas as the seed of all Yogas comes forth from Him.Dhanurdharah The wielder of the bow called the Gandiva. There On the side of the Pandavas.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the eighteenth discourse entitledThe Yoga of Liberation by Renunciation.OM SHANTIH SHANTIH SHANTIH ,,
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Where there is Sri Krishna, the Lord of Yoga, and where there is Pārtha, the wielder of the bow, there are sure fortune, victory, prosperity and statesmanship. Such is my conviction.
+</details>
+
+<details><summary>Telang</summary>
+
+Wherever (is) Krishna, the lord of the possessors of mystic power, wherever (is the (great) archer, the son of Prithâ, there in my opinion (are) fortune, victory, prosperity, and eternal justice. [^telang_18_p4_n1] [^telang_18_p4_n2]
+
+[^telang_18_p4_n1]: The work is so called, as it refers to devotion.
+
+[^telang_18_p4_n2]: Prosperity is the greater development of fortune.
 </details>
 </details>
 

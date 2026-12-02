@@ -82,6 +82,13 @@ title = "02 श्री भगवानुवाच"
 
 13.2 The body which is cognised in identity with the experiencing self by co-ordinate predication (Samanadhikaranya) in the propositions, 'I am a god, 'I am a man,' 'I am fat,' 'I am slender' etc., is described by those who know the real nature of the body as only the Field (Ksetra) of experience for the experiencing self, who is distinct from the body. Those who know this, namely, those who know the exact nature of the self, call It the Field-knower (Ksetrajna). That knower who knows the body, as divided into its different members and as their collectivity, can say 'I know it, the body, as an object.' The person with this perception is the one who is called the Ksetrajna or the Field-knower, who must necessarily be different from the Field (Ksetra), which is the object of this knowledge. It is true that at the time of perceiving an object like a pot which is different from one's body, the seer who thinks 'I am a god who sees it' or 'I am a man who sees it' etc., is putting himself as identical with the body through co-ordinate predication. In the same way he experiences the body as an object of knowledge when he says 'I know this body.' Thus if the body is an object of knowledge, it must be different from the knowing self. Therefore, the Field-knower (Ksetrajna). The knower, is other than the body which is an object of knowledge like a jar, etc. But this knowledge which arises by way of co-ordinate predication is justified on the ground that the body is inseparable from oneself; for it constitutes an attribute of the self like 'cow-ness' of the cow etc. The knowing self is however unie in being an eternal and subtle form of knowledge. But this is inaccessible to the ordinary man's organs of vision; it is accessible only to a mind refined by Yoga. The ignorant see the knower only in the form of Prakrti because of close proximity to or union with Prakrti. Sri Krsna thus declares later on: 'When in identiciation with the Gunas he departs or stays or experiences, the deluded perceive him not. They, who have the eye of knowledge, see' (15.10).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Know Me, also, Bhārata! the Kshetrajña in all the Kshetras. I deem that is knowledge,—the knowledge of Kshetra and the Kshetrajña.’
+
+' . . . . . , and ahaṅkāra; thus constituting My eight-fold differentiated Nature (prakṛiti=matter)' (Gi,: VII-
+</details>
 </details>
 
 </div>
@@ -701,6 +708,7 @@ The answer is, no.
 विलक्षणवचनव्यक्त्यैकत्र कर्तृपदोपादानेव च निर्दिशति भगवान्।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 एवम् अर्जुनप्रश्नानुरोधेन भगवताऽपि पदार्थषट्कमेवोक्तं च, ‘इदं शरीरं क्षेत्रम्’ इति, ‘एतद् यो वेत्ति स क्षेत्रज्ञः’ इति, ‘तत्त्वार्थ- ज्ञान\[तत्त्वज्ञानार्थ\]दर्शनम् , एतज्ज्ञानमिति प्रोक्तम्’ इति, ‘भूतभर्तृ च तज्ज्ञेयम्’ इति, ‘पुरुषं प्रकृतिं चैव विद्ध्यनादी उभावपि’ इति च वक्ष्यमाणत्वात्।
@@ -757,6 +765,28 @@ The answer is, no.
 
 [[५९२]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And do thou also know Me as Kshetrajna in all Kshetras, O Bhârata. The knowledge of Kshetra and Kshetrajna is deemed by Me as the knowledge
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एवमिदं शरीरं क्षेत्रमेतद्यो वेत्ति स क्षेत्रज्ञ इत्यनात्मनोप्यात्मनश्च स्वरूपं गृहप्रदीपवत् विभज्य दर्शयित्वा क्षेत्रज्ञस्यात्मनः श्रुत्यादिप्रमाणसिद्धं ब्रह्माभिन्नत्वं प्रतिपादयति ब्रह्मणः परोक्षत्वसद्वितीयत्वनिवृत्तये आत्मनोप्यात्यन्तिकसंसारनिवृत्तये चानन्दरूपत्वसिद्धये च—
+
+क्षेत्रज्ञमिति । भायामरखण्डवृत्तावेव सदा रमत इति हेभारत, सर्वक्षेत्रेषु सर्वेषु ब्रह्मादिस्तम्बपर्यन्तेषु क्षेत्रेषूक्तलक्षणेषु शरीरेषु यः क्षेत्रज्ञस्तत्तत्क्षेत्रतद्धर्मतत्कर्मतदवस्थानां च ज्ञाता एकः परिपूर्णोपि स्वयं घटादिभिराकाशवदविद्यया स्वात्मनि कल्पितैस्तैस्तैरुपाधिभिः सुखदुःखादिप्रत्ययैश्च विभक्त इव प्रतिशरीरमह महमियहं प्रत्ययार्थत्वेन स्थितः सर्वप्रत्ययसाक्षी प्रत्यग्लक्षणस्तमुक्तलक्षणेन सर्वेभ्यः क्षेत्रेभ्यः सम्यग्विभक्तं तत्तदुपाधितद्धर्मतत्कर्माद्यस्पृष्टं तत्तच्छब्दप्रत्ययागोचरमाकाशवन्निराकारं निर्विकारं निरञ्जनं कूटस्थासङ्गचिद्रूपमात्मानं मां सर्वश्रुतिप्रसिद्धं सत्यज्ञानादिलक्षणं निर्विशेषं परं ब्रह्म विद्धि । ऽअयमात्मा ब्रह्मऽ इति श्रवणादात्मानं परं ब्रह्मेत्यवगच्छेत्यर्थः । सर्वशरीरेष्वात्मैकत्वं पूर्वमेव प्रतिपादितं सर्वक्षेत्रेष्वहमर्थत्वेन स्थित आत्मा ब्रह्मैवेति अवेहीत्यर्थः । एवं क्षेत्राद्विभक्तं क्षेत्रज्ञं च मामेव यथा वेत्सि तथा क्षेत्रस्याविद्याकार्यत्वेन स्वतः सत्ताभावान्मयि ब्रह्मप्यधिष्ठाने कल्पितं क्षेत्रमपि मामेव विद्धि अवेहि । अत्रापि हि क्षेत्रस्य क्षेत्रज्ञवत् ब्रह्माभिन्नत्वं बोधयति । अन्यथा द्वैतहेतोर्देहादिप्रपञ्चस्य पृथग्विद्यमानत्वे ब्रह्मणोऽद्वितीयत्वं न सिध्यति तदभावे अद्वैतश्रुतिविरोधः स्यात्ततः क्षेत्रज्ञं च क्षेत्रमपि मां विद्धीति द्वयोरपि ब्रह्मत्वप्रतिपादनं युक्तम् । तेन च स्वापेक्ष्यं च प्रयोजनं तयोर्ब्रह्माभिन्नत्वज्ञानदृढीकरणमेव ततः क्षेत्रं क्षेत्रज्ञश्च सर्वं ब्रह्मैवेति सिद्धम् ।
+
+तथाच श्रुतिस्मृतिश्च ऽभोक्ता भोज्यं प्रेरितारं च मत्वा सर्वं प्रोक्तं त्रिविधं ब्रह्ममेतत्ऽ ऽवासुदेवात्मकान्याहुः क्षेत्रं क्षेत्रज्ञ एव चऽ इति । ननु क्षेत्रक्षेत्रज्ञयोरुभयोरपि यदीष्टं ब्रह्ममात्रत्वं तर्हि सर्वं ब्रह्मैवेत्युक्त्या सर्वस्य ब्रह्ममात्रत्वं सिध्यति किमिदं शरीरं कौन्तेयेत्यादिग्रन्थगौरवेणेति न शङ्कनीयम् । इदं शरीरं क्षेत्रमिति प्रकृतिं प्राकृतं च सर्वं दृश्यं क्षेत्रमेवेत्यनात्मस्वरूपं निरूप्य एतद्यो वेत्ति स क्षेत्रज्ञ इति क्षेत्रज्ञस्यात्मनः क्षेत्रतद्धर्मतत्कर्मतदवस्थासंबन्धलेशराहित्ये प्रतिपादिते क्षेत्राद्विभिन्नमकर्तारमभोक्तारमविकारमविक्रियं कूटस्थासङ्गचिद्रूपं क्षेत्रज्ञमेव स्वं साक्षाद्विदितवतः सतामसतां च देहेन्द्रियादिव्यापाराणां सर्वदा तटस्थमेवात्मानं प्रत्यग्वृत्त्या पश्यतो विदुषः क्षेत्रधर्मैः कर्तृत्वभोक्तृत्वादिभिर्जरा रोगादिभिश्च तत्कर्मभिः पुण्यपापैस्तद्गोचरैर्मानावमानैश्च विक्षेपो न संभवत्येवं जीवन्मुक्तिसुखं चागामिसंचितादिसर्वकर्मक्षयश्च सिध्यति । क्षेत्रज्ञं चापि मां विद्धीति न्यायेन क्षेत्रं क्षेत्रज्ञं स्वं सर्वं च ब्रह्मैव पश्यतस्तु द्वैतप्रत्ययाभावात् सर्वदा वासनाक्षयो मनोनाशश्च । ततः प्रारब्धक्षयान्ते विदेहकैवल्यं तत्सुखं च सिध्यतीतीममर्थं सूचयितुं क्षेत्रक्षेत्रज्ञयोर्विभजनं तयोर्ब्रह्ममात्रत्वं च प्रतिपाद्याधुना क्षेत्रक्षेत्रज्ञयोर्ब्रह्माभिन्नत्वदर्शनलक्षणमेव ज्ञानं मुक्तेः परमकारणमिति निश्चिनोति— क्षेत्रक्षेत्रज्ञयोरिति ।
+
+यद्यपि पुरुषः प्रकृतेर्भिन्नस्तद्गुणकर्मसंबन्धलेशशून्यः सदाऽसङ्गचिद्रूप एवेत्येवंलक्षणं प्रकृतिपुरुषयोः परस्परभिन्नत्वविज्ञानं मुक्तेः परमकारणमिति सांख्या मन्यन्ते तथापि प्रकृतिसान्निध्यात् बाधितानुवृत्त्या पुरुषस्य पुनः पुनः संसारः प्रतीयते नतु निःशेषेण निवर्तते । निःशेषसंसारनिवृत्तिः खलु मोक्षो ब्रह्मात्मनावस्थानलक्षणः । ‘निरञ्जनः परमं साम्यमुपैति’ इत्यादिश्रुतिप्रसिद्धः । स एष परावरैकत्वज्ञानैकलभ्यः । ‘तस्मिन् दृष्टे परावरे’ इति श्रवणात्ततः परावरैकत्वविषयकमेव ज्ञानं निःशेषसंसारध्वान्तविध्वंसकं विदेहमुक्तेः परमकारणमिति मत्वोच्यते— क्षेत्रक्षेत्रज्ञयोरिति । क्षेत्रक्षेत्रज्ञयोः प्रकृतिपुरुषयोर्ज्ञानं यत्तयोर्याथात्म्यवेदनं सर्वमिदमहं च ब्रह्मैवेति प्रत्यग्दृष्ट्या क्षेत्रस्य क्षेत्रज्ञस्य च ब्रह्ममात्रत्वदर्शनलक्षणं तदेव सम्यग्ज्ञानमात्यन्तिकसंसारनिवृत्तिकारणमिति सर्वज्ञस्य म मेश्वरस्य मतमभिमतं निश्चय इत्यर्थः । यद्वा येन ज्ञानेन क्षेत्रक्षेत्रज्ञयोस्तत्त्वं ज्ञाता ज्ञेयं च सर्वं ब्रह्मैवेत्यवगम्यते तदेव मम ब्रह्मणो ज्ञानमिति मतम् । क्षेत्रक्षेत्रज्ञयोरप्रतिबद्धवृत्त्या ब्रह्ममात्रत्वावगमनमेव ब्रह्मज्ञानं कैवल्यकारणमिति ऋषीणामभिमतं निश्चितमित्यर्थः । ननु सर्वक्षेत्रेषु क्षेत्रज्ञ आत्मा ब्रह्मैवेति जीवेश्वरयोरेकत्वमनुपपन्नं प्रत्यक्षादिसर्वप्रमाणविरोधात् प्रत्यक्षेणऽ हि जीवस्य जन्ममृत्युसुखदुःखादिलक्षणः संसारः कर्मै कनिबन्धन उपलभ्यते ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इदमिति । हे कौन्तेय ! घटवत्परिदृश्यमानमिदं बाल्याद्यवस्थाभिराध्यात्मिकादिदुःखैश्च शीर्यत इति शरीरमिन्द्रियद्वयसंघातास्पदत्वेन भोगायतनत्वात् । क्षेतारं कर्षकं त्रायत इति क्षेत्रम् । तत्र यद्वद्वीजमुप्तं फलति तद्वद्यत्र कर्मफलं निष्पद्यते तदेतत्क्षेत्रमिति शब्देनाभिधीयते, संसारफलोद्भवभूमित्वात् । इत्थं दृश्यत्वेन क्षेत्रस्वरूपमभिधाय तद्विलक्षणत्वेन तद्दृष्टारं विशिनष्टि-क्षेत्रज्ञ इति । उपदेशमन्तरैतत्क्षेत्रमहंममाभिमानास्पदत्वेन यो वेत्ति तमेवं संसारिणं तत्क्षेत्रक्षेत्रज्ञस्वरूपं विदन्तीति तद्विदः क्षेत्रज्ञ इति शब्देन प्राहुः कथयन्ति ।  
+व्यष्टिक्षेत्रज्ञं संसारित्वेन निर्दिश्य समष्टिक्षेत्रज्ञमसंसारित्वेन परामृशन् क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यज्ञानमेव कैवल्यसाधनमित्युपदिशति-
+</details>
 </details>
 
 </div>
@@ -781,6 +811,11 @@ The answer is, no.
 पिण्डीकरणे मिश्रत्वादप्रतिपत्तिरेवेत्यत उक्तम् -- **विविच्ये**ति।
 प्रकरणशुद्ध्येत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And know Me alone as Kshetragna in all Kshetras, O Bharata, the knowledge of Kshetra and Kshetragna is concluded to be the knowledge of Me.
+</details>
 </details>
 
 </div>
@@ -790,12 +825,43 @@ The answer is, no.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥13.2 -- 13.3॥ क्वचित् श्रुतौ क्षेत्रज्ञ उपास्यः इति श्रूयते। स च किमात्मा; उत ईश्वरः अथ तृतीयः कश्चिदन्य एव इति प्रश्नाशङ्कायाम् -- श्रीभगवानादिशतिं -- इदमिति; क्षेत्रज्ञमिति। संसारिणां शरीरं क्षेत्रम्; यत्र कर्मबीजप्ररोहः। अत एव तेषामात्मा आगन्तुककालुष्यरूषितः क्षेत्रज्ञ उच्यते। प्रबुद्धानां तदेव क्षेत्रम्। अन्वर्थभेदस्तु तद्यथा -- क्षिणोति कर्मबन्धमुपभोगेन; त्रायते जन्ममरणभयात् इति। तांश्च प्रति परमात्मा वासुदेवः +++(S; वासुदेवाख्यः)+++ क्षेत्रज्ञः। एतत्क्षेत्रं +++(S;N यो वेदयति। वेदेत्यन्तर्भा यो वेदयति अन्तर्भा -- )+++ यो वेद; वेदयति इत्यन्तर्भावितण्यर्थो +++(N -- ण्यर्थोऽत्र)+++ विदिः। तेन यत्प्रसादादचेतनमिदं चेतनीभावमायाति स एव क्षेत्रज्ञो नान्यः कश्चित्। विशेषस्तु परिमितव्याप्तिकं रूपमालम्ब्य आत्मेति भण्यते अपरिच्छिन्नसर्वक्षेत्रव्याप्त्या परमात्मा भगवान् वासुदेवः। ममेति कर्मणि षष्ठी अहमनेन ज्ञानेन ज्ञेयः इत्यर्थः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 13.2 See Comment under 13.3
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. २७७) श्रीभगवानुवाच -
+
+इदं शरीरं कौन्तेय क्षेत्रमित्यभिधीयते ।  
+एतद्यो वेद तं प्राहुः क्षेत्रज्ञमिति तद्विदः ॥ १ ॥
+
+इदं सर्वप्रमातृप्रसिद्धतया व्यवस्थितं शरीरं देहः  
+क्षेत्रसाधर्म्यात् क्षेत्रमिति उच्यते क्षेत्रसंज्ञया कथ्यते । यथा  
+कुसूलादिगतानां धान्यादिबीजानां  
+मूलस्तम्बशाखाशिलादिविशेषप्रसवाभिव्यक्त्यधिकरणः  
+पृथिव्युद्देशः क्षेत्रमित्युच्यते, तथा कर्माशयसंभृतानां  
+कर्मणां  
+जात्यायुर्भोगलक्षणविपाकविशेषाभिव्यक्त्यधिकरणभूतं  
+शरीरमपि इदं क्षेत्रमिति उच्यते । तेन तत्कर्मविपाकास्पदत्वेन  
+यदनुभूयते, तत् शरीरमिति वेदितव्यम् । एतत् च एवं विधं क्षेत्रं यो  
+वेद जानाति, तं तद्विदः क्षेत्रज्ञस्वरूपज्ञाः क्षेत्रज्ञमिति  
+विदुर्जानते । किमनेन उक्तं भवति । अस्मिन् शरीरे द्विप्रकारा प्रतिपत्तिरेव  
+स्थिता सर्वदेहिनामहन्तया इदन्तया च । तथाच अहं ब्राह्मणो  
+यज्ञदत्तः इत्यादिना देहमहन्तया व्यवस्यन्ति, कदाचित् ममेदं  
+शरीरं इतीदन्तया व्यवस्यन्ति; अतो व्यवसायिता प्रमाता तावत्  
+कश्चिदत्र विद्यत एव । यश्च अंशः प्रमातृतया प्रतीयते, स क्षेत्रज्ञो  
+जीवश्चेतनः इति प्रतिपत्तव्यः । एवमस्मिन् शरीरे यद्यत् वेद्यतया  
+वेदकसंबन्धमात्रात् प्रतीयते, तत् क्षेत्रांशतया वेदितव्यम् । योऽसौ  
+वेदकतया प्रतीयते, स क्षेत्रज्ञ आत्मा इति वेदितव्यः । एतावत्येव  
+नित्यावहितत्वं शरीरशरीरिणोर्विवेकज्ञानकारणम् । तच्च  
+वेद्यवेदकसंबन्धमात्रनिबन्धनसकलपरापरव्यवहाराणामपि  
+सर्वदेहिनां मायानिमीलिततत्त्वदृशां स्वप्नेऽपि न उन्मिषति,  
+यावदीश्वरानुग्रहशक्त्यैव सा तत्त्वदृक्
 </details>
 </details>
 
@@ -898,6 +964,17 @@ His knowers call Him properly as 'Field-sensitizer'.
 the field; इति thus; अभिधीयते is called; एतत् this; यः who; वेत्ति
 knows; तम् him; प्राहुः (they) call; क्षेत्रज्ञः the knower of the field; इति thus; तद्विदः the knowers of that.Commentary Kshetra literally means field. The body is so called because the fruits
 (harvest) of actions in the form of pleasure and pain are reaped in it as in a field. The physical; the mental and the causal bodies go to constitute the totality of the field. It is not the physical body alone that forms the field.He who knows the field and he who beholds it as distinct from himself through knowledge is the knower of the field or matter.Those who know them The sages.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And know the Kshetrajna (embodied self) in all the bodies (Kshetras) to be Myself, O descendant of Bharata. The knowledge of the Kshetra and Kshetrajna (i.e., matter and spirit) is, in My opinion, true knowledge.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+This body, O son of Kuntî! is called Kshetra, and the learned call him who knows it the Kshetragña..
 </details>
 </details>
 

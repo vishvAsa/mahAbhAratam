@@ -48,6 +48,11 @@ title = "10 यातयामङ् गतरसम्"
 
 17.10 Stale (Yatayamam) means that food which has lost its original state, being kept for a long time. Tasteless (Gatarasam) means that which has lost its natural taste. Putrid (Puti) means emitting a bad smell. Decayed (Paryusitam) means aciring a rancidity by lapse of time. Refuse (Ucchistam) means the food that has remained over after being partaken by persons other than Gurus, etc. Unclean (Amedhyam) is that which is not fit for offering in sacrifice or worship. The meaning is that, being unfit for offering in worship, they cannot become the sacrificial remainder. Foods of this kind which promote the growth of Tamas are dear to those who are characterised by Tamas. Food (Bhojana) means that which is eaten. Tamasik food promotes further increase of Tamas. Hence, those persons who care for their own welfare by the growth of Sattva, should eat food charaterised by Sattva.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Dear to Tāmasa-men is food which is stale, changed, stinking, and putrid; refuse and foul.'footnote{Vide: Yoga-tatvopanishat: "Yoga-vighna-karmāhāraṁ varjayed yogavittamaḥ, lavaṇaṁ sarṣhapaṁ ch-āmlaṁ ushṇaṁ rūkshaṁ cha etc."}
+</details>
 </details>
 
 </div>
@@ -139,6 +144,7 @@ stated:
 दृष्टविरोधमात्रं; तामसवर्गे तु दृष्टादृष्टविरोध इत्यतिशयः।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 यातयाममिति। यातो यामः पाकस्य नियमो यस्य तद् यातयामं, यावत्कालं यस्य पाकः कर्तव्यस्तावत्कालं तस्य पाकेऽकृते सति तदन्नं यातयाममित्युच्यते। इदमेवाह— मन्दपक्वमिति। मन्दमल्पं यथा तथा पक्वं मन्दपक्वम्। ‘पचो वः’ इति निष्ठायां वः। न चानुपसृष्टस्य यमधातोर्नियमार्थो नास्तीति वाच्यम् ; द्योतकत्वनियमादुपसर्गाणां, धातूनामेवानेकार्थत्वात्। ननु यातो यामः श्रेष्ठांशो यस्य तद् यातयामं निर्वीर्यमित्यक्लिष्टार्थस्य कुतः परित्यागः? अत आह— निर्वीर्यस्येति। आहारस्य रसो हि वीर्यम्। 
@@ -157,6 +163,22 @@ stated:
 
 [^१_८३०]: कर्मव्युत्पत्तेरित्यर्थः।
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The food which is stale, tasteless, putrid and rotten, refuse and impure, is dear to the Tâmasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यातेति । यातयामं मन्दपक्वं, गतरसं अतिपक्वं, पूति दुर्गन्धि, पर्युषितं पुरातनं, उच्छिष्टं भोजनशेषं, अमेध्यमयज्ञशेषं भोजनं तामसप्रियम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यातयाममिति । यस्य पक्वस्यौदनादेः शैत्यावस्थाहेतुः यामो यातः तद्यातयामम्, निष्पीडितसारं गतरसम्, दुर्गन्धं पूति, दिनान्तरपक्वं पर्युषितम्, अन्यभुक्तावशिष्टमुच्छिष्टम्, अभक्ष्यत्वात्कलञ्जाद्यमेध्यम्, एवंविधं भोजनं तामसप्रकृतिविशिष्टपुरुषभोज्यं प्रियम् । सात्त्विकप्रकृतिमिच्छतैतदपि त्याज्यमित्यर्थः ।  
+अथेदानीं यज्ञस्यापि त्रैविध्यमुच्यते—अफलेति त्रिभिः ।
+</details>
 </details>
 
 </div>
@@ -172,6 +194,11 @@ stated:
 <details><summary>जयतीर्थः</summary>
 
 ॥17.10॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The favourite food of Tâmasa people is what has been left to remain over a Yâma or has lost its previous flavour, what is stinking, or what was cooked days before, the leavings and what is unclean.
 </details>
 </details>
 
@@ -267,6 +294,16 @@ is the food liked by the Tamasic.
 (Ganja); Bhang; opium; cocaine; Charas; Chandoo; all stale and putrid articles; are Tamasic.Yatayamam Stale; literally means cooked three hours ago. Yatayamam and Gatarasam mean the same thing.Paryushitam Rotten The cooked food which has been kept overnight.Uchchishtam What is left on the plate after a meal.The man whose taste is of a Tamasic nature will eat food in the afternoon that has been cooked on the previous day. He also likes that which is halfcooked or burnt to a cinder. He and all the members of his family sit together and eat from the same dish or plate; food that has been mixed into a mess by his children.The food eaten by Tamasic people is stale; dry; without juice;
 unripe or overcooked. They do not relish it; till it begins to rot and ferment. They take prohibited foods and drinks. They take liors;
 fermented toddy; etc. They are horrible people with devilish tendencies.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The food that is pretty cold worthless, putrid, stale partly eaten and impure is liked by the Tāmasika.
+</details>
+
+<details><summary>Telang</summary>
+
+And the food which is cold, tasteless, stinking, stale, impure, and even leavings, are liked by the dark.
 </details>
 </details>
 

@@ -61,6 +61,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "While, O great king, Duryodhana was entering (the city), the panegyrists eulogized the prince of unfailing prowess. And others also eulogized that mighty bowman and foremost of kings. And sprinkling over him fried paddy and sandal paste the citizens said, 'By good luck it is, O king, that thy sacrifice hath been completed without obstruction.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लाजैश्चन्दनचूर्णैश्च विकीर्य च जनास्ततः।  
@@ -81,6 +86,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And some, more reckless of speech, that were present there, said unto that lord of the earth, 'Surely this thy sacrifice cannot be compared with Yudhishthira's: nor doth this come up to a sixteenth part of that (sacrifice).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे त्वब्रुवंस्तत्र वातिकास्तं महीपतिम्।  
@@ -96,6 +106,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 वातिकाः वातरोगोपहृतचेतस उचितभाषणानभिज्ञाः ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वादिकास्तं महीपतिम् इत्यत्र वादिकाः यथास्थितस्य व्यक्तवचनशीलाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -105,6 +120,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus spake unto that king some that were reckless of consequences. His friends, however, said, This sacrifice of thine hath surpassed all others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +146,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yayati and Nahusha, and Mandhata and Bharata, having been sanctified by celebrating such a sacrifice, have all gone to heaven.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +179,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing such agreeable words from his friends, that monarch, O bull of the Bharata's race, well-pleased, entered the city and finally his own abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एता वाचः शुभाः शृण्वन् सुहृदां भरतर्षभ ॥ ६ ॥  
@@ -180,6 +210,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O king, worshipping the feet of his father and mother and of others headed by Bhishma, Drona and Kripa, and of the wise Vidura, and worshipped in turn by his younger brothers, that delighter of brothers sat down upon an excellent seat, surrounded by the latter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +266,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Suta's son, rising up, said, 'By good luck it is, O foremost of the Bharata race, that this mighty sacrifice of thine hath been brought to a close. When, however, the sons of Pritha shall have been slain in battle and thou wilt have completed the Rajasuya sacrifice, once again, O lord of men, shall I honour thee thus.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या ते भरतश्रेष्ठ समाप्तोऽयं महाक्रतुः।  
@@ -259,6 +299,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that mighty king, the illustrious son of Dhritarashtra, replied unto him, 'Truly hath this been spoken by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +340,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When, O foremost of men, the wicked-minded Pandavas have been slain, and when also the grand Rajasuya hath been celebrated by me, then thou shalt again, O hero, honour me thus.' And having said this, O Bharata, the Kaurava embraced Karna, and began, O mighty king, to think of the Rajasuya, that foremost of sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महाराज कर्णमाश्लिष्य भारत ॥ १३ ॥  
@@ -321,6 +371,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that best of kings also addressed the Kurus around him, saying, 'When shall I, ye Kauravas, having slain all the Pandavas, celebrate that costly and foremost of sacrifices, the Rajasuya.' Then spake Karna unto him, saying, 'Hear me, O elephant among kings!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +408,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+So long as I do not slay Arjuna, I shall not allow any one to wash my feet, nor shall I taste meat. And I shall observe the Asura vow and whoever may solicit me (for any thing), I never shall say, 'I have it not.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीत् तदा कर्णः शृणु मे राजकुञ्जर।  
@@ -372,6 +432,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 कीलालजं मांसं तद्धि घनीभूतं रुधिरमेव । 'कीलालं रुधिरे तोये' इति मेदिनी । असुरं सुरारहितं च व्रतं स्वनियमं करिष्ये मद्यं मांसं च त्यक्ष्ये इत्यर्थः ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पादौ न धावये तावत् इत्यत्र ‘धावृ शोधन’ इति धातोः यथा रजोपहारेण कान्तिविशेषो भवति, तथा दास्यादीनां करेण पादक्षालनम् । ॥ इति एकोनपञ्चाशदधिकद्विशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -381,6 +446,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Karna had thus vowed to slay Phalguna in battle, those mighty charioteers and bowmen, the sons of Dhritarashtra, sent up a loud cheer; and Dhritarashtra's sons thought that the Pandavas had already been conquered.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +484,13 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that chief of kings, the graceful Duryodhana, leaving those bulls among men, entered his apartment, like the lord Kuvera entering the garden of Chitraratha. And all those mighty bowmen also, O Bharata, went to their respective quarters. [^g3_3_255_1_n1]
+
+[^g3_3_255_1_n1]: The vow of the Asuras was (according to the Burdwan Pundits) never to drink wine. It is more rational to suppose that Karna swears to give up the refined manners and practices of the Aryas and adopt those of the Asuras till the consummation of the cherished desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +534,13 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Meanwhile those mighty bowmen, the Pandavas, excited by the words the messenger had spoken, became anxious, and they did not (from that time)
+
+experience the least happiness. Intelligence, further, O foremost of kings, had been brought by spies regarding the vow of the Suta's son to slay Vijaya. Hearing this, O lord of men, Dharma's son became exceedingly anxious.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयश्च चारै राजेन्द्र प्रवृत्तिरुपपादिता।  
@@ -477,6 +561,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And considering Karna of the impenetrable mail to be of wonderful prowess, and remembering all their woes, he knew no peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +594,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that high-souled one filled with anxiety, made up his mind to abandon the woods about Dwaitavana abounding with ferocious animals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चिन्तापरीतस्य बुद्धिर्जज्ञे महात्मनः ॥ २४ ॥  
@@ -532,6 +626,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Meanwhile the royal son of Dhritarashtra began to rule the earth, along with his heroic brothers as also with Bhishma and Drona and Kripa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +662,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with the assistance of the Suta's son crowned with martial glory, Duryodhana remained ever intent on the welfare of the rulers of the earth, and he worshipped the foremost of Brahmanas by celebrating sacrifices with profuse gifts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनः प्रिये नित्यं वर्तमानो महीभृताम्।  
@@ -582,6 +686,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that hero and subduer of foes, O king, was engaged in doing good to his brothers, concluding for certain in his mind that giving and enjoying are the only use of riches."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -112,6 +112,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Khandava-daha Parva continued)
+
+"Vaisampayana said, 'Then Havyavahana (Agni) in anger and disappointment, with his ailment uncured, went back to the Grandsire. And he represented unto Brahman all that had happened: The illustrious deity, reflecting for a moment, said unto him, 'O sinless one. I see a way by which thou mayest consume the forest of Khandava today in the very sight of Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भविष्यतः सहायौ ते नरनारायणौ तदा।  
@@ -133,6 +140,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those old deities, Nara and Narayana, have become incarnate in the world of men to accomplish the business of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +213,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are called on earth Arjuna and Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनं वासुदेवं च यौ तौ लोकोऽभिमन्यते।  
@@ -220,6 +237,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are even now staying in the forest of Khandava. Solicit them for aiding thee in consuming that forest. Thou shalt then consume the forest even if it be protected by the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +293,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They will certainly prevent the population of Khandava from escaping, and thwart Indra also (in aiding any one in the escape). I have no doubt of this!' Hearing these words, Agni came in haste unto Krishna and Partha. O king, I have already told thee what he said, having approached the illustrious pair. O tiger among kings, hearing those words of Agni who was desirous of consuming the forest of Khandava against the will of Indra, Vibhatsu said unto him these words well-suited to the occasion, I have numberless excellent celestial weapons with which I can fight even many wielders of the thunderbolt. But, O exalted one, I have no bow suited to the strength of my arms, and capable of bearing the might I may put forth in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तु वचनं त्वरितो हव्यवाहनः।  
@@ -304,6 +331,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence of the lightness of my hands also I require arrows that must never be exhausted. My car also is scarcely able to bear load of arrows that I would desire to keep by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +377,11 @@ _अर्जुन बोले—_ भगवन्! मेरे पास ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire celestial steeds of pure white, possessing the speed of the wind; and a car possessing the splendour of the sun and the clatter of whose wheels should resemble the roar of the clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरैश्च मेऽर्थो बहुभिरक्षयैः क्षिप्रमस्यतः।  
@@ -367,6 +404,11 @@ _अर्जुन बोले—_ भगवन्! मेरे पास ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, there is no weapon suited to Krishna's energy and with which Madhava can slay Nagas and Pisachas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वांश्च दिव्यानिच्छेयं पाण्डुरान् वातरंहसः।  
@@ -388,6 +430,11 @@ _अर्जुन बोले—_ भगवन्! मेरे पास ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O exalted one, it behoveth thee to give us the means by which success may be achieved and by which we may thwart Indra in pouring his showers upon that extensive forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +461,11 @@ _अर्जुन बोले—_ भगवन्! मेरे पास ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Pavaka, we are ready to do all that manliness and prowess can do. But, O exalted one, it behoveth thee to give us the adequate means.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -31,6 +31,11 @@ title_full = "022 अपनी-अपनी स्त्रियोंसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Gandhari said, ‘Slain by Bhimasena, behold, the lord of Avanti lies there! Vultures and jackals and crows are feeding upon that hero! Though possessed of many friends, he lies now perfectly friendless!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवन्त्यं भीमसेनेन भक्षयन्ति निपातितम्।  
@@ -62,6 +67,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, O slayer of Madhu, having made a great slaughter of foes, that warrior is now lying on the bed of a hero, covered with blood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पश्य कदनं कृत्वा शूराणां मधुसूदन।  
@@ -81,6 +91,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Jackals, and kankas, and other carnivorous creatures of diverse kinds, are dragging him now. Behold the reverses brought about by Time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +123,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His wives, assembled together, and crying in grief, are sitting around that hero who in life was a terrible slayer of foes but who now lies on the bed of a hero.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शयानं वीरशयने शूरमाक्रन्दकारिणम् ।  
@@ -127,6 +147,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, Pratipa’s son Bahlika, that mighty bowman possessed of great energy, slain with a broad-headed shaft, is now lying on the ground like a sleeping tiger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +178,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though deprived of life, the colour of his face is still exceedingly bright, like that of the moon at full, risen on the fifteenth day of the lighted fortnight!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +212,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Burning with grief on account of the death of his son, and desirous of accomplishing his vow, Indra’s son (Arjuna) hath slain there that son of Vriddhakshatra!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रशोकाभितप्तेन प्रतिज्ञां चाभिरक्षता ।  
@@ -209,6 +244,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold that Jayadratha, who was protected by the illustrious Drona, slain by Partha bent on accomplishing his vow, after penetrating through eleven Akshauhinis of troops. Inauspicious vultures, O Janardana, are feeding upon Jayadratha, the lord of the Sindhu-Sauviras, full of pride and energy!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिन्धुसौवीरभर्तारं दर्पपूर्णं मनस्विनम् ।  
@@ -229,6 +269,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though sought to be protected by his devoted wives, see, O Acyuta, carnivorous creatures are dragging his body away to a jungle in the vicinity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संरक्ष्यमाणं भार्याभिरनुरक्ताभिरच्युत ।  
@@ -248,6 +293,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Kamboja and Yavana wives of that mighty-armed lord of the Sindhus and the Sauviras are waiting upon him for protecting him (from the wild beasts).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +327,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At that time, O Janardana, when Jayadratha, assisted by the Kekayas, endeavoured to ravish Draupadi, he deserved to be slain by the Pandavas! From regard, however, for Duhshala, they set him free on that occasion. Why, O Krishna, did they not show some regard for that Duhshala once more?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा कृष्णामुपादाय प्राद्रवत् केकयैः सह।  
@@ -299,6 +354,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That daughter of mine, of tender years, is now crying in grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैषा मम सुता बाला विलपन्ती च दुःखिता।  
@@ -319,6 +379,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She is striking her body with her own hands and censuring the Pandavas. What, O Krishna, can be a greater grief to me than that my daughter of tender years should be a widow and all my daughters-in-law should become lordless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु दुःखतरं कृष्ण परं मम भविष्यति।  
@@ -338,6 +403,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, alas, behold, my daughter Duhshala, having cast off her grief and fears, is running hither and thither in search of the head of her husband. He who had checked all the Pandavas desirous of rescuing their son, after causing the slaughter of a vast force, at last himself succumbed to death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +454,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, those wives of his, with faces as beautiful as the moon, are crying, sitting around that irresistible hero who resembled an infuriated elephant!’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

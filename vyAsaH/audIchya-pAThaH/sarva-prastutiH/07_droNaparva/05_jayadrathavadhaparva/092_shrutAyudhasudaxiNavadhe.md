@@ -29,6 +29,11 @@ title_full = "092 अर्जुनका द्रोणाचार्य औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Held in check by them, that foremost of car-warriors, viz., Partha of great might and prowess, was quickly pursued by Drona from behind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संनिरुद्धस्तु तैः पार्थो महाबलपराक्रमः।  
@@ -73,6 +78,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Pandu, however, like diseases scorching the body, blasted that army, scattering his sharp shafts and resembling on that account the sun himself scattering his countless rays of light.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +130,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And steeds were pierced, and cars with riders were broken and mangled, and elephants were overthrown.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां संयच्छतां संख्ये परस्परमजिह्मगैः।  
@@ -165,6 +180,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And umbrellas were cut off and displaced, and vehicles were deprived of their wheels.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं द्रोणः पञ्चविंशत्या मर्मभिद्भिरजिह्मगैः।  
@@ -184,6 +204,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the combatants fled on all sides, exceedingly afflicted with arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +256,13 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even thus progressed that fierce battle between those warriors and Arjuna encountering each other. Nothing could be distinguished. With his straight shafts, Arjuna, O monarch, made the hostile army tremble incessantly. Firmly devoted to truth, Arjuna then, of white steeds desirous of accomplishing his vow rushed against the foremost of car-warriors, viz., Drona of red steeds. Then the preceptor, Drona, struck his disciple, viz., the mighty bowman Arjuna, with five and twenty straight shafts capable of reaching the very vitals. Thereupon, Vibhatsu, that foremost of all wielders of weapons, quickly rushed against Drona, shooting arrows capable of baffling the force of counter arrows, shot at him. Invoking into existence then the Brahma weapon, Arjuna, of immeasurable soul, baffled with his straight shafts those shot so speedily at him by Drona.
+
+The skill we then beheld of Drona was exceedingly wonderful, since Arjuna, though young, and though struggling vigorously, could not pierce Drona with a single shaft.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदद्भुतमपश्याम द्रोणस्याचार्यकं युधि ।  
@@ -255,6 +287,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like a mass of clouds pouring torrents of rain, the Drona cloud rained shower on the Partha-mountain. Possessed of great energy, Arjuna received that arrowy downpour, O king, by invoking the Brahma weapon, and cut off all those arrows by arrows of his own. Drona then afflicted Partha of white steeds with five and twenty arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +333,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he struck Vasudeva with seventy arrows on the chest and arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणस्तु पञ्चविंशत्या श्वेतवाहनमार्दयत् ।  
@@ -315,6 +357,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Partha then, of great intelligence, smiling the while resisted the preceptor in that battle who was incessantly shooting sharp arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +383,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those two foremost of car-warriors, while thus struck by Drona, avoided that invincible warrior, who resembled the raging Yuga fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तौ वध्यमानौ तु द्रोणेन रथसत्तमौ।  
@@ -355,6 +407,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Avoiding those sharp shafts shot from Drona's bow, the diadem-decked son of Kunti, adorned with garlands of flowers, began to slaughter the host of the Bhojas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +433,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, avoiding the invincible Drona who stood immovable like the Mainaka mountain, Arjuna took up his position between Kritavarman and Sudakshina the ruler of the Kamvojas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽन्तरा कृतवर्माणं काम्बोजं च सुदक्षिणम्।  
@@ -395,6 +457,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that tiger among men, viz., the ruler of the Bhojas, coolly pierced that invincible and foremost descendant of Ruru with ten arrows winged with Kanka feathers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -416,6 +483,13 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Arjuna pierced him, O monarch, in that battle with a hundred arrows.
+
+And once more he pierced him with three other arrows, stupefying that hero of the Satwata race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमर्जुनः शतेनाजौ राजन् विव्याध पत्रिणाम्।  
@@ -435,6 +509,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ruler of the Bhojas then, laughing the while, pierced Partha and Vasudeva each with five and twenty arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +535,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arjuna then, cutting off Kritavarman's bow, pierced him with one and twenty arrows resembling blazing flames of fire or angry snakes of virulent poison.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यार्जुनो धनुश्छित्त्वा विव्याधैनं त्रिसप्तभिः।  
@@ -475,6 +559,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Kritavarman, that mighty car-warrior, taking up another bow, pierced Arjuna in the chest, O Bharata, with five arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +585,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And once more he pierced Partha with five sharp arrows. Then Partha struck him in return in the centre of the chest with nine arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनश्च निशितैर्बाणैः पार्थं विव्याध पञ्चभिः।  
@@ -515,6 +609,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the son of Kunti obstructed before the car of Kritavarman, he of Vrishni's race thought that no time should be wasted.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +635,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Krishna addressing Partha, said, Do not show any mercy to Kritavarman! Disregarding thy relationship (with him), crush and slay him!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णोऽब्रवीत्‌ पार्थं कृतवर्मणि मा दयाम्।  
@@ -555,6 +659,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna, stupefying Kritavarman with his arrows, proceeded, on his swift steeds, to the division of the Kamvojas. Seeing Arjuna of white steeds penetrate into the Kamvoja force, Kritavarman became filled with wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -576,6 +685,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Taking his bow with arrows fixed thereon, he then encountered the two Panchala princes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षितस्तु हार्दिक्यः प्रविष्टे श्वेतवाहने।  
@@ -595,6 +709,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Kritavarman, with his arrows resisted those two Panchala princes as they advanced, following Arjuna for protecting his wheels.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +739,13 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Kritavarman, the ruler of the Bhojas, pierced them both with sharp shafts, striking Yudhamanyu with three, and Uttamaujas with four.
+
+Those two princes in return each pierced him with ten arrows. And once more, Yudhamanyu shooting three arrows and Uttamaujas shooting three cut off Kritavarman's standard and bow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +820,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the son of Hridika, taking up another bow, and becoming infuriated with rage, deprived both those warriors of their bows and covered them with arrows. Then those two warriors, taking up and stringing two other bows, began to pierce Kritavarman. Meanwhile Vibhatsu penetrated into the hostile army. But those two princes, resisted by Kritavarman, obtained no admittance into the Dhritarashtra host, although those bulls among men struggled vigorously. Then Arjuna of white steeds quickly afflicted in that battle the divisions opposed to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनान्तरेण बीभत्सुर्विवेशामित्रवाहिनीम् ।  
@@ -721,6 +852,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That slayer of foes, however, slew not Kritavarman although he had got him within reach..
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनीकान्यर्दयन् युद्धे त्वरितः श्वेतवाहनः ॥ ३४ ॥  
@@ -747,6 +883,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Partha thus proceeding, the brave king Srutayudha, filled with wrath, rushed at him, shaking his large bow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्‌वा तु तथा यान्तं शूरो राजा श्रुतायुधः॥३५॥  
@@ -772,6 +913,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he pierced Partha with three arrows, and Janardana with seventy. And he struck the standard of Partha with a very sharp arrow having a razor-like head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -851,6 +997,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Arjuna, filled with wrath deeply pierced his antagonist with ninety straight shafts, like (a rider) striking a mighty elephant with the hook.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यार्जुनो धनुश्छित्त्वा शरावापं निकृत्य च ॥ ३९ ॥  
@@ -903,6 +1054,13 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Srutayudha, however, could not, O king, brook that act of prowess on the part of Pandu's son. He pierced Arjuna in return with seven and seventy shafts.
+
+Arjuna then cut off Srutayudha's bow and then his quiver, and angrily struck him on the chest with seven straight shafts. Then, king Srutayudha, deprived of his senses by wrath, took up another bow and struck the son of Vasava with nine arrows on the latter's arms and chest. Then Arjuna, that chastiser of foes laughing the while, O Bharata, afflicted Srutayudha with many thousands of arrows. And that mighty car-warrior quickly slew also the latter's steeds and charioteer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनः स्मयन्नेव श्रुतायुधमरिंदमः ॥ ४१ ॥  
@@ -928,6 +1086,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with great strength the son of Pandu then pierced his foe with seventy arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -955,6 +1118,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the valiant king Srutayudha abandoning that steedless car, rushed in that encounter against Partha, uplifting his mace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हताश्वं रथमुस्तृज्य स तु राजा श्रुतायुधः ॥ ४३ ॥  
@@ -980,6 +1148,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The heroic king Srutayudha was the son of Varuna, having for his mother that mighty river of cool water called Parnasa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1007,6 +1180,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His mother, O king, had for the sake of her son, begged Varuna saying, 'Let this my son become unslayable on earth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य माताब्रवीद् राजन् वरुणं पुत्रकारणात् ॥ ४५ ॥  
@@ -1032,6 +1210,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Varuna, gratified (with her), had said, 'I give him a boon highly beneficial to him, viz., a celestial weapon, by virtue of which this thy son will become unslayable on earth by foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1059,6 +1242,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No man can have immortality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति चाप्यमरत्वं वै मनुष्यस्य कथंचन ॥ ४७ ॥  
@@ -1084,6 +1272,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of rivers, every one who hath taken birth must inevitably die. This child, however, will always be invincible by foes in battle, through the power of this weapon. Therefore, let thy heart's fever be dispelled.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1111,6 +1304,13 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words, Varuna gave him, with mantras, a mace. Obtaining that mace, Srutayudha became invincible on earth.
+
+Unto him, however, illustrious Lord of the waters again said, 'This mace should not be hurled at one who is not engaged in fight. If hurled at such a person, it will come back and fall upon thyself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा वरुणः प्रादाद् गदां मन्त्रपुरस्कृताम् ॥ ४९ ॥  
@@ -1137,6 +1337,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O illustrious child, (if so hurled) it will then course in an opposite direction and slay the person hurling it.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1167,6 +1372,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It would seem that when his hour came, Srutayudha disobeyed that injunction. With that hero-slaying mace he attacked Janardana, The valiant Krishna received that mace on one of his well-formed and stout shoulders.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाकरोत्‌ स तद्वाक्यं प्राप्ते काले श्रुतायुधः।  
@@ -1187,6 +1397,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It failed to shake Sauri, like the wind failing to shake the Vindhya mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिजग्राह तां कृष्णः पीनेनांसेन वीर्यवान्।  
@@ -1206,6 +1421,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That mace, returning unto Srutayudha himself, struck that brave and wrathful king staying on his car, like an ill-accomplished act of sorcery injuring the performer himself, and slaying that hero fell down on the earth. Beholding the mace turn back and Srutayudha slain, loud cries of Alas and Oh arose there among the troops, at the sight of Srutayudha that chastiser of foes, slain by a weapon of his own. And because, O monarch, Srutayudha had hurled that mace at Janardana who was not engaged in fighting it slew him who had hurled it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1232,6 +1452,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Srutayudha perished on the field, even in the manner that Varuna had indicated. Deprived of life, he fell down on the earth before the eyes of all the bowmen. While falling down, that dear son of Parnasa shone resplendent like a tall banian with spreading boughs broken by the wind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1260,6 +1485,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all the troops and even all the principal warriors fled away, beholding Srutayudha, that chastiser of foes, slain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1350,6 +1580,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, the son of the ruler of the Kamvojas, viz., the brave Sudakshina, rushed on his swift steeds against Phalguna that slayer of foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः काम्बोजराजस्य पुत्रः शूरः सुदक्षिणः।  
@@ -1369,6 +1604,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Partha, then, O Bharata, sped seven shafts at him. Those shafts passing through the body of that hero, entered the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1390,6 +1630,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deeply pierced those shafts sped in battle from Gandiva, Sudakshina pierced Arjuna in return with ten shafts winged with Kanka feathers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽतिविद्धः शरैस्तीक्ष्णैर्गाण्डीवप्रेषितैर्मृधे ।  
@@ -1409,6 +1654,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And piercing Vasudeva with three shafts, he once more pierced Partha with five.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1449,6 +1699,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O sire, Partha, cutting off Sudakshina's bow, lopped off the latter's standard. And the son of Pandu pierced his antagonist with a couple of broad-headed arrows of great sharpness. Sudakshina, however, piercing Partha once more with three arrows, uttered a leonine shout. Then the brave Sudakshina, filled with wrath, hurled at the wielder of Gandiva a terrible dart made wholly of iron and decked with bells.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1498,6 +1753,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That dart blazing as a large meteor, and emitting sparks of fire, approaching that mighty car-warrior pierced him through and fell down on the earth. Deeply struck by that dart and overcome with a swoon, Arjuna soon enough recovered. Then that hero of mighty energy, licking the corners of his mouth, that son of Pandu, of inconceivable feats, pierced his foe, along with his steeds, standard, bow, and charioteer, with four and ten shafts winged with Kanka feathers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्त्या त्वभिहतो गाढं मूर्च्छयाभिपरिप्लुतः।  
@@ -1529,6 +1789,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With other arrows, countless in number, Partha then cut Sudakshina's car into fragments. And then the son of Pandu pierced Sudakshina, the prince of the Kamvojas, whose purpose and prowess had both been baffled, with a sharp arrow in the chest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथं चान्यैः सुबहुभिश्चक्रे विशकलं शरैः।  
@@ -1556,6 +1821,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the brave prince of the Kamvojas, his coat of mail cut off, his limbs weakened, his diadem and Angadas displaced, fell head downwards, like a pole of Indra when hurled from an engine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भिन्नवर्मा स्रस्ताङ्ग प्रभ्रष्टमुकुटाङ्गदः ॥ ७१ ॥  
@@ -1582,6 +1852,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like a beautiful Karnikara tree in the spring, gracefully growing on a mountain summit with beautiful branches, lying on the earth when uprooted by the wind, the prince of the Kamvojas lay on the bare ground deprived of life, though deserving of the costliest bed, decked with costly ornaments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1617,6 +1892,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Handsome, possessed of eyes that were of a coppery hue, and bearing on his head a garland of gold, endued with the effulgence of fire, the mighty-armed Sudakshina, the son of the ruler of the Kamvojas, overthrown by Partha with his shafts, and lying on the earth, reft of fife, looked resplendent like a beautiful mountain with a level top.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1670,6 +1950,11 @@ _संजय कहते हैं—_ रथियोंमें श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all the troops of thy son fled away, beholding Srutayudha, and Sudakshina the prince of the Kamvojas, slain.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

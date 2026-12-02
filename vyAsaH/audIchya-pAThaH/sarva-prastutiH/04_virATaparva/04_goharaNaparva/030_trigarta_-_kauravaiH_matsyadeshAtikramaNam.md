@@ -29,6 +29,11 @@ title_full = "030 सुशर्माके प्रस्तावके अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Discomfited before, O monarch, many a time and oft by Matsya's Suta Kichaka aided by the Matsyas and the Salyas, the mighty king of the Trigartas, Susarman, who owned innumerable cars, regarding the opportunity to be a favourable one, then spoke the following words without losing a moment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ राजा त्रिगर्तानां सुशर्मा रथयूथपः।  
@@ -55,6 +60,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, forcibly vanquished along with his relatives by the mighty Kichaka, king Susarman, eyeing Karna in askance, spoke these words unto Duryodhana, 'My kingdom hath many a time been forcibly invaded by the king of the Matsyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -93,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty Kichaka was that king's generalissimo.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असकृन्मत्स्यराज्ञा मे राष्ट्रं बाधितमोजसा।  
@@ -119,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Crooked and wrathful and of wicked soul, of prowess famed over all the world, sinful in deeds and highly cruel, that wretch, however, hath been slain by the Gandharvas, Kichaka being dead, king Virata, shorn of pride and his refuge gone, will, I imagine, lose all courage I think, we ought now to invade that kingdom, if it pleases thee, O sinless one, as also the illustrious Karna and all the Kauravas. The accident that hath happened is, I imagine, a favourable one for us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रूरोऽमर्षी स दुष्टात्मा भुवि प्रख्यातविक्रमः।  
@@ -138,6 +158,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let us, therefore, repair to Virata's kingdom abounding in corn.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +224,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We will appropriate his gems and other wealth of diverse kinds, and let us go to share with each other as regards his villages and kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आददामोऽस्य रत्नानि विविधानि वसूनि च।  
@@ -239,6 +269,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, invading his city by force, let us carry off by thousands his excellent kine of various species. Uniting, O king, the forces of the Kauravas and the Trigartas, let us lift his cattle in droves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौरवैः सह संगत्य त्रिगर्तैश्च विशाम्पते।  
@@ -258,6 +293,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, uniting our forces well, we will check his power by forcing him to sue for peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, destroying his entire host, we will bring Matsya under subjection. Having brought him under subjection by just means, we will live in our kingdom happily, while thy power also will, without doubt, be enhanced.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वशे न्यायतः कृत्वा सुखं वत्स्यामहे वयम्।  
@@ -310,6 +355,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of Susarman, Karna addressed the king, saying, 'Susarman hath spoken well; the opportunity is favourable and promises to be profitable to us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वचनं तस्य कर्णो राजानमब्रवीत्।  
@@ -329,6 +379,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, if it pleases thee, O sinless one, let us, drawing up our forces in battle array and marshalling them in divisions, speedily set out.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +410,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, let the expedition be managed as Saradwata's son Kripa, the preceptor Drona, and the wise and aged grandsire of the Kurus may think.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +458,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Consulting with each other, let us, O lord of earth, speedily set out to attain our end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्यन्तं वा प्रणष्टास्ते प्राप्ता वापि यमक्षयम्।  
@@ -432,6 +497,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What business have we with the sons of Pandu, destitute as they are of wealth, might, and prowess? They have either disappeared for good or have gone to the abode of Yama? We will, O king, repair without anxiety to Virata's city, and plunder his cattle and other wealth of diverse kinds.'
+
+"Vaisampayana continued, 'Accepting these words of Karna, the son of Surya, king Duryodhana speedily commanded his brother Dussasana, born immediately after him and always obedient to his wishes, saying, 'Consulting with the elders, array without delay, our forces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजा वाक्यमादाय तस्य तत्।  
@@ -465,6 +537,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We will, with all the Kauravas go to the appointed place. Let also the mighty warrior, king Susarman, accompanied by a sufficient force with vehicles and animals, set out with the Trigartas for the dominions of Matsyas. And let Susarman proceed first, carefully concealing his intention. Following in their wake, we will set out the day after in close array, for the prosperous dominions of king Matsya. Let the Trigartas, however, suddenly repair to the city of Virata, and coming upon the cowherds, seize that immense wealth (of kine).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोद्देशं च गच्छामः सहितास्तत्र कौरवैः।  
@@ -491,6 +568,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We also marching in two divisions, will seize thousands of excellent kine furnished with auspicious marks.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +621,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then, O Lord of earth, those warriors, the Trigartas, accompanied by their infantry of terrible prowess, marched towards the south-eastern direction, intending to wage hostilities with Virata from the desire of seizing his kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गवां शतसहस्राणि श्रीमन्ति गुणवन्ति च।  
@@ -566,6 +653,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Susarman set out on the seventh day of the dark fortnight for seizing the kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते स्म गत्वा यथोद्दिष्टां दिशं वह्नेर्महीपते।  
@@ -592,6 +684,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then, O king, on the eighth day following of the dark fortnight, the Kauravas also accompanied by all their troops, began to seize the kine by thousands."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "125 श्राद्धके विषयमें देवद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Tell me, O grandsire, how a poor man, desirous of achieving his own good, should bear himself after having acquired the status of humanity and come into this region of acts that is so difficult to attain. Tell me also what is the best of all gifts, and what should be given under what circumstances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जन्म मानुष्यकं प्राप्य कर्मक्षेत्रं सुदुर्लभम्।  
@@ -54,6 +59,11 @@ _युधिष्ठिरने पूछा—_ पितामह! मन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me, O son of Ganga, who art truly deserving of honour and worship. It behoveth thee to discourse to us on these mysteries.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानानामुत्तमं यच्च देयं यच्च यथा यथा।  
@@ -78,6 +88,13 @@ _युधिष्ठिरने पूछा—_ पितामह! मन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus questioned by that famous monarch, viz., the son of Pandu, Bhishma explained (in these words) unto that king these high mysteries appertaining to duty.'
+
+"Bhishma said, 'Listen to me with concentrated attention, O king, as I explain to thee, O Bharata, these mysteries appertaining to duties, after the same manner in which the holy Vyasa had explained them to me in days of yore. This subject is a mystery to the very deities, O monarch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +141,11 @@ _भीष्मजीने कहा—_ राजन्! भरतनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yama of stainless deeds, with the aid of vows well-observed and Yoga meditation, had acquired the knowledge of these mysteries as the high fruits of his penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवगुह्यमिदं राजन् यमेनाक्लिष्टकर्मणा ।  
@@ -148,6 +170,11 @@ _भीष्मजीने कहा—_ राजन्! भरतनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What pleases what deity, what pleases the Pitris, the Rishis, the Pramathas (associates of Mahadeva), the goddess Sri, Chitragupta (the recording assistant of Yama), and the mighty Elephants at the cardinal points of the compass, what constitutes the religion of the Rishis--the religion, which has many mysteries and which is productive of high fruits,--the merits of what are called great gifts, and the merits that attach to all the sacrifices, he who knows these, O sinless one, and knowing acts according to his knowledge, becomes freed from stains if he has stains and acquires the merits indicated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +216,11 @@ _भीष्मजीने कहा—_ राजन्! भरतनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Equal to ten butchers is one oilman. Equal to ten oilmen is one drinker of alcohol. Equal to ten drinkers of alcohol is one courtezan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चैतदेवं जानीयाज्ज्ञात्वा वा कुरुतेऽनघ।  
@@ -208,6 +240,11 @@ _भीष्मजीने कहा—_ राजन्! भरतनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Equal to ten courtezans is a single (territorial) chief. A great king is said to be equal to half of these all. Hence, one should not accept, gifts from these.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +302,11 @@ _भीष्मजीने कहा—_ राजन्! भरतनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the other hand, one should attend to the science, that is sacred and that has righteousness for its indications, of the aggregate of three (viz., Religion, Wealth, and Pleasure).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मव्याकरणं पुण्यं रहस्यश्रवणं महत्।  
@@ -292,6 +334,11 @@ _भीष्मजीने कहा—_ राजन्! भरतनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst these, Wealth and Pleasure are naturally attractive. Hence, one should, with concentrated attention, listen to the sacred expositions of Religion (in particular), for the fruits are very great of listening to the mysteries of Religion. One should certainly hear every topic connected with Religion as ordained by the deities themselves. In it is contained the ritual in respect of the Sraddha in which have been declared the mysteries connected with the Pitris. The mysteries connected with all the deities have also been explained there. It comprehends the duties and practices, productive of great merit, of the Rishis also, together with the mysteries attaching to them. It contains an exposition of the merits o f great sacrifices and those that attach to all kinds of gifts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितॄणां यत्र गुह्यानि प्रोच्यन्ते श्राद्धकर्मणि।  
@@ -313,6 +360,11 @@ _भीष्मजीने कहा—_ राजन्! भरतनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those men who always read the scriptures bearing on these topics, those who bear them properly in their mind, and he who, having listened to them, follows them in practice, are all regarded to be as holy and sinless as the puissant Narayana himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +390,11 @@ _भीष्मजीने कहा—_ राजन्! भरतनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The merits that attach to the gift of kine, those that belong to the performance of ablutions in sacred waters, those that are won by the performance of sacrifices,--all these are acquired by that man who treats guests with reverence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +446,11 @@ _भीष्मजीने कहा—_ राजन्! भरतनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They who listen to these scriptures, they who are endued with faith, and they who have a pure heart, it is well-known, conquer many regions of happiness. Those righteous men who are endued with faith, become cleansed of all stains and no sin can touch them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुच्यते किल्बिषाच्चैव न स पापेन लिप्यते।  
@@ -435,6 +497,11 @@ _भीष्मजीने कहा—_ राजन्! भरतनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such men always increase in righteousness and succeed in attaining to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यौ तौ कामगुणोपेतावश्विनौ भिषजां वरौ।  
@@ -480,6 +547,11 @@ _भीष्मजीने कहा—_ राजन्! भरतनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Once on a time, a celestial messenger, coming to the court of Indra of his own accord, but remaining invisible, addressed the chief of the deities in these words, 'At the command of those two deities who are the foremost of all physicians, and who are endued with every desirable attribute, I have come to this place where I behold human beings and Pitris and the deities assembled together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रथमः कस्य दातव्यो मध्यमः क्व च गच्छति।  
@@ -499,6 +571,11 @@ _भीष्मजीने कहा—_ राजन्! भरतनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why, indeed, is sexual congress interdicted for the man who performs a Sraddha and for him also who eats at a Sraddha (for the particular day)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +627,11 @@ _पितर बोले—_ आकाशचारियोंमें श्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why are three rice-balls offered separately at a Sraddha? Unto whom should the first of those balls be offered? Unto whom should the second one be offered? And whose has it been said is the third or remaining one?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्राद्धं दत्त्वा च भुक्त्वा च पुरुषो यः स्त्रियं व्रजेत्।  
@@ -571,6 +653,11 @@ _पितर बोले—_ आकाशचारियोंमें श्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire to know all this.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +690,13 @@ _पितर बोले—_ आकाशचारियोंमें श्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the celestial messenger had said these words connected with righteousness and duty, the deities who were seated towards the east, the Pitris also, applauding that ranger of the sky, began as follows.'
+
+"The Pitris said, 'Welcome art thou, and blessings upon thee! Do thou listen, O best of all rangers of the sky! The question thou hast asked is a high one and fraught with deep meaning. The Pitris of that man who indulges in sexual congress on the day he performs a Sraddha, or eats at a Sraddha have to lie for the period of a whole month on his vital seed. As regards the classification of the rice-balls offered at a Sraddha, we shall explain what should be done with them one after another. The first rice-ball should be conceived as thrown into the waters. The second ball should be given to one of the wives to eat. The third ball should be cast into the blazing fire. Even this is the ordinance that has been declared in respect of the Sraddha. Even this is the ordinance that is followed in practice according to the rites of religion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष श्राद्धविधिः प्रोक्तो यथा धर्मो न लुप्यते।  
@@ -634,6 +728,11 @@ _पितर बोले—_ आकाशचारियोंमें श्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Pitris of that man who act according to this ordinance become gratified with him and remain always cheerful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,6 +787,11 @@ _देवदूतने पूछा—_ पितृगण! आपलोग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The progeny of such a man increases and inexhaustible wealth always remains at his command.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्यमं तु तदा पत्नी भुङ्क्तेऽनुज्ञातमेव हि ॥ ३० ॥  
@@ -714,6 +818,11 @@ _देवदूतने पूछा—_ पितृगण! आपलोग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The celestial messenger said, 'Thou hast explained the division of the rice-balls and their consignment one after another to the three (viz., water, the spouse, and the blazing fire), together with the reasons thereof. Whom does that rice-tall which is consigned to the waters reach?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र यस्त्वन्तिमः पिण्डो गच्छते जातवेदसम् ॥ ३१ ॥  
@@ -739,6 +848,11 @@ _देवदूतने पूछा—_ पितृगण! आपलोग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How does it, by being so consigned, gratify the deities and how does it rescue the Pitris?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +886,11 @@ _देवदूतने पूछा—_ पितृगण! आपलोग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The second ball is eaten by the spouse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमहानेष प्रश्नो वै यस्त्वया समुदीरितः ॥ ३३ ॥  
@@ -802,6 +921,11 @@ _पितरोंने कहा—_ आकाशचारी देवदू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That has been laid down in ordinance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -865,6 +989,11 @@ _पितरोंने कहा—_ आकाशचारी देवदू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How do the Pitris of that man (whose spouse eats the ball) become the eaters thereof?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपो गच्छति यो ह्यत्र शशिनं ह्येष प्रीणयेत्।  
@@ -905,6 +1034,11 @@ _पितरोंने कहा—_ आकाशचारी देवदू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The last ball goes into the blazing fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हव्यवाहे तु यः पिण्डो दीयते तन्निबोध मे।  
@@ -926,6 +1060,15 @@ _पितरोंने कहा—_ आकाशचारी देवदू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How does that ball succeed in finding its way to thee, or who is he unto whom it goes? I desire to bear this,--that is, what are the ends attained by the rice-balls offered at Sraddhas when thus disposed of by being cast into the water, given to the spouse, and thrown into the blazing fire! [^g13_13_125_5_n1]
+
+[^g13_13_125_5_n1]: The reason is the declarations in the scriptures to that effect.
+
+"The Pitris said, 'Great is this question which thou hast asked. It involves a mystery and is fraught with wonder. We have been exceedingly gratified with thee, O ranger of the sky! The very deities and the Munis applaud acts done in honour of the Pitris. Even they do not know what the certain conclusions are of the ordinances in respect of the acts done in honour of the Pitris. Excepting the high souled, immortal, and excellent Markandeya, that learned Brahmana of great fame, who is ever devoted to the Pitris, none amongst them is conversant with the mysteries of the ordinances in respect of the Pitris. Having heard from the holy Vyasa what the end is of the three rice-balls offered at the Sraddha, as explained by the Pitris themselves in reply to the question of the celestial messenger, I shall explain the same to thee. Do thou hear, O monarch, what the conclusions are with respect to the ordinances about the Sraddha. Listen with rapt attention, O Bharata, to me as I explain what the end is of the three rice-balls. That rice-ball which goes into water is regarded as gratifying the deity of the moon. That deity, thus gratified, O thou of great intelligence, gratifies in return the other deities and the Pitris also with them. It has been laid down that the second rice-ball should be eaten by the spouse (of the man that performs the Sraddha). The Pitris, who are ever desirous of progeny, confer children on the woman of the house. Listen now to me as I tell thee what becomes of the rice-ball that is cast into the blazing fire. With that ball the Pitris are gratified and as the result thereof they grant the fruition of all wishes unto the person offering it. I have thus told thee everything about the end of the three rice-balls offered at the Sraddha and consigned to the three (viz., water, the spouse, and the fire).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -964,6 +1107,11 @@ _पितरोंने कहा—_ आकाशचारी देवदू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Brahmana who becomes the Ritwik at a Sraddha constitutes himself, by that act, the Pitri of the person performing the Sraddha. Hence, he should abstain that day from sexual intercourse with even his own spouse. O best of all rangers of the sky, the man who eats at Sraddha should bear himself with purity for that day. By acting otherwise, one surely incurs the faults I have indicated. It cannot be otherwise. Hence, the Brahmana who is invited to a Sraddha for eating the offerings should eat them after purifying himself by a bath and bear himself piously for that day by abstaining from every kind of injury or evil.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये मया कथिता दोषास्ते तथा स्युर्न चान्यथा।  
@@ -984,6 +1132,15 @@ _पितरोंने कहा—_ आकाशचारी देवदू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The progeny of such a person multiply and he also who feeds him reaps the same reward.' [^g13_13_125_6_n1]
+
+[^g13_13_125_6_n1]: The sense, as explained by the commentator, is this: the Brahmana who becomes the Ritwik and eats at a Sraddha becomes a Pitri of the person performing the Sraddha. Hence, when his identity has been changed, he should, on that day, abstain from sexual congress with even his own spouse. By indulging in such congress, he incurs the sin of adultery.
+
+"Bhishma continued, 'After the Pitris said so, a Rishi of austere penances, named Vidyutprabha, whose form shone with splendour like that of the sun, spoke.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजा विवर्धते चास्य यश्चैवं सम्प्रयच्छति।  
@@ -1003,6 +1160,11 @@ _पितरोंने कहा—_ आकाशचारी देवदू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having heard those mysteries of religion as propounded by the Pitris, he addressed Sakra, saying, 'Stupefied by folly, men slay numerous creatures born in the intermediate orders, such as worms and ants and snakes and sheep and deer and birds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1084,6 +1246,13 @@ _पितरोंने कहा—_ आकाशचारी देवदू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Heavy is the measure of sin they incur by these acts. What, however, is the remedy? When this question was asked, all the gods and Rishis endued with wealth of penances and the highly blessed Pitris, applauded that ascetic.'
+
+"Sakra said, 'Thinking in one's mind of Kurukshetra and Gaya and Ganga and Prabhasa and the lakes of Pushkara, one should dip one's head in water. By so doing one becomes cleansed of all one's sins like Chandramas freed from Rahu. One should bathe in this way for three days in succession and then fast for every day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरुक्षेत्रं गयां गङ्गां प्रभासं पुष्कराणि च ॥ ४८ ॥  
@@ -1113,6 +1282,11 @@ _इन्द्र बोले—_ मुने! मनुष्यको च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besides this, one should touch (after bathing) the back of a cow and bow one's head to her tail.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्र्यहं स्नातः स भवति निराहारश्च वर्तते।  
@@ -1139,6 +1313,11 @@ _इन्द्र बोले—_ मुने! मनुष्यको च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vidyutprabha, after this, once more addressing Vasava, said, 'I shall declare a rite that is more subtle. Listen to me, O thou of a hundred sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विद्युत्प्रभो वाक्यमभ्यभाषत वासवम्।  
@@ -1158,6 +1337,11 @@ _इन्द्र बोले—_ मुने! मनुष्यको च�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rubbed with the astringent powder of the hanging roots of the banian and anointed with the oil of Priyangu, one should eat the Shashtika paddy mixed with milk. By so doing one becomes cleansed of all one's sins. Listen now to another mystery unknown to many but which was discovered by the Rishis with the aid of meditation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1184,6 +1368,15 @@ _इन्द्र बोले—_ मुने! मनुष्यको च�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I heard it from Vrihaspati while he recited it in the presence of Mahadeva. O chief of the deities, do thou hear it with Rudra in thy company, O lord of Sachi! If a person, ascending a mountain, stands there on one foot, with arms upraised and joined together, and abstaining from food looks at a blazing fire, he acquires the merits of severe penances and obtains the rewards that attach to fasts. Heated by the rays of the sun, he becomes cleansed of all his sins. One who acts in this way in both the summer and the winter seasons, becomes freed from every sin. Cleansed of every sin, one acquires a splendour of complexion for all time. Such a man blazes with energy like the Sun or shines in beauty like the Moon!' After this, the chief of the deities, viz., he of a hundred sacrifices, seated in the midst of the gods, then sweetly addressed Vrihaspati, saying these excellent words, 'O holy one, do thou duly discourse on what those mysteries of religion are that are fraught with happiness to human beings, and what the faults are which they commit, together with the mysteries that attach to them!' [^g13_13_125_8_n1]
+
+[^g13_13_125_8_n1]: Batakashaya is explained by the commentator as substance that is named by pounding the hanging roots of the banian. The Priyangu here mentioned is not the Aglaia Roxburghiana but the seed called Rajasarshapa, i.e., Brassica juncea; Sinapis ramasa, Roxb. The Shashtika paddy is that which ripens in sixty days.
+
+"Vrihaspati said, 'They who pass urine, facing the sun, they who do not show reverence for the wind, they who do not pour libations on the blazing fire, they who milk a cow whose calf is very young, moved by the desire of obtaining from her as much milk as possible, commit sins. I shall declare what those faults are, O lord of Sachi!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1212,6 +1405,11 @@ _इन्द्र बोले—_ मुने! मनुष्यको च�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou listen to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1271,6 +1469,11 @@ _इन्द्र बोले—_ मुने! मनुष्यको च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Sun, Wind, the bearer of sacrificial oblations, O Vasava, and kine who are the mothers of all creatures, were created by the Self born himself, for rescuing all the worlds, O Sakra!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्ये त्रिदशवर्गस्य देवराजः शतक्रतुः।  
@@ -1318,6 +1521,11 @@ _इन्द्र बोले—_ मुने! मनुष्यको च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These are the deities of human beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिमेहन्ति ये सूर्यमनिलं द्विषते च ये।  
@@ -1360,6 +1568,11 @@ _बृहस्पतिजीने कहा—_ शचीपते! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen all of ye to the conclusions of religion. Those wicked men and wicked women who pass urine facing the sun, live in great infamy for six and eighty years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकांस्तारयितुं शक्ता मर्त्येष्वेतेषु देवताः।  
@@ -1380,6 +1593,19 @@ _बृहस्पतिजीने कहा—_ शचीपते! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man, O Sakra, who cherishes no reverence for the wind, gets children that fall away prematurely from the womb of his spouse. Those men who do not pour libations on the blazing fire find that the fire, when they do ignite it for such rites as they wish to perform, refuses to eat their libations. Those men who drink the milk of kine whose calves are very young, never get children for perpetuating their races. Such men see their children, die and their races shrink. Even these are the consequences of the acts referred to, as observed by regenerate persons venerable for age in their respective races. Hence, one should always avoid that which has been interdicted, and do only that which has been directed to be done, if one is desirous of achieving prosperity. This that I say unto thee is very true.' After the celestial preceptor had said this, the highly blessed deities, with the Maruts, and the highly blessed Rishis questioned the Pitris, saying, 'Ye Pitris, at what acts of human beings, who are generally endued with little understanding, do ye become gratified? What gifts, made in course of such rites as are gone through for improving the position of deceased persons in the other world, become inexhaustible in respect of their efficacy? By performing what acts can men become freed from the debt they owe to the Pitris? We desire to hear this. Great is the curiosity we feel.' [^g13_13_125_9_n1] [^g13_13_125_9_n2] [^g13_13_125_9_n3]
+
+[^g13_13_125_9_n1]: The sense seems to be that the libations, few and far between, of men who do not daily worship their fire are not borne by the fire to the destined places.
+
+[^g13_13_125_9_n2]: Kshirapah means those that depend on the lacteal sustenance, hence, little children.
+
+[^g13_13_125_9_n3]: Aurddhsadehikam danam means gifts made in course of Sraddhas and other rites that are observed for improving the position of a deceased person.
+
+"The Pitris said, 'Ye highly blessed ones, the doubt existing in your minds has been properly propounded. Listen as we declare what those acts are of righteous men that gratify us. Bulls endued with blue complexion should be set free. Gifts should be made to us, on the day of the new moon, of sesame seeds and water. In the season of rains, lamps should be lighted. By these acts of men, they can free themselves from the debt they owe to the Pitris. Such gifts never become vain. On the other hand, they become inexhaustible and productive of high fruits. The gratification we derive from them is regarded to be inexhaustible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1435,6 +1661,11 @@ _बृहस्पतिजीने कहा—_ शचीपते! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those men who, endued with faith, beget offspring, rescue their deceased ancestors from miserable Hell'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीरं तु बालवत्सानां ये पिबन्तीह मानवाः ॥ ६६ ॥  
@@ -1464,6 +1695,11 @@ _बृहस्पतिजीने कहा—_ शचीपते! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of the Pitris, Vriddha-Gargya, possessed of wealth of penances and high energy, became filled with wonder so that the hair on his body stood erect. Addressing them he said, 'Ye that are all possessed of wealth of penances, tell us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1634,6 +1870,13 @@ _पितरोंने कहा—_ महाभाग देवताओ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g13_13_125_10_n1]
+
+[^g13_13_125_10_n1]: What is meant by the gift of lamps is the lighting of lamps in the sky. These are placed on long poles which are fastened to the tallest trees.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रद्दधानाश्च ये मर्त्या आहरिष्यन्ति संततिम् ॥ ७५ ॥  
@@ -1681,6 +1924,11 @@ _पितरोंने कहा—_ महाभाग देवताओ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+what the merits are that attach to the setting free of bulls endued with blue complexion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1766,6 +2014,11 @@ _पितरोंने कहा—_ मुने! छोड़े हुए 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What merits, again, attach to the gift of lamps in the season of rains and the gift of water with sesame seeds?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्षासु दीपदानेन शशिवच्छोभते नरः ॥ ८० ॥  
@@ -1792,6 +2045,11 @@ _पितरोंने कहा—_ मुने! छोड़े हुए 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Pitris said, 'If a bull of blue complexion, upon being set free, raises a (small) quantity of water with its tail, the Pitris (of the person that has set that bull free) become gratified with that water for full sixty thousand years. The mud such a bull raises with its horns from the banks (of a river or lake), succeeds, without doubt, in sending the Pitris (of the person that sets the animal free) to the region of Soma. By giving lamps in the season of rains, one shines with effulgence like Soma himself. The man who gives lamps is never subject to the attribute of Darkness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1823,6 +2081,11 @@ _पितरोंने कहा—_ मुने! छोड़े हुए 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those men who make gifts, on the day of the new moon, of sesame seeds and water, mixed with honey and using a vessel of copper, O thou that art possessed of wealth of penances, are regarded as duly performing a Sraddha with all its mysteries. These men get children of sound health and cheerful minds. The merit acquired by the giver of the Pinda (to the Pitris) takes the form of the growth of his race. Verily, he who performs these acts with faith, becomes freed from the debt he owes to the Pitris.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृष्टपुष्टमनास्तेषां प्रजा भवति नित्यदा।  
@@ -1849,6 +2112,11 @@ _पितरोंने कहा—_ मुने! छोड़े हुए 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even thus has been laid down the proper time for the performance of the Sraddha, the ordinance in respect of the rites to be observed, the proper person that should be fed at the Sraddha, and the merits that attach to it. I have declared everything to thee in due order.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

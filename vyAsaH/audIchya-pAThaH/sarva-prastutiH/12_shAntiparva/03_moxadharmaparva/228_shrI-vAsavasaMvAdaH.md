@@ -74,6 +74,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Tell me, O grandsire, the indications of future greatness and future fall in respect of a person.'
+
+"Bhishma said, 'The mind itself, blessed be thou, indicates the premonitory symptoms of one's future prosperity and future fall. In this connection is cited the old story of the discourse between Sree and Sakra. Listen to it, O Yudhishthira!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -95,6 +102,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The great ascetic Narada, of energy whose effulgence is as immeasurable as Brahma itself, with sins all destroyed, capable of beholding through the prosperity of his penances both this and the other world at once, and the equal of the celestial Rishis in the region of the Creator, roved according to his pleasure through the triple world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +138,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One day, rising up at dawn, he wished to perform his ablutions, and for that purpose went to the river Ganga as she issued out of the pass known by the name of Dhruva and plunged into the stream.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदाचित् प्रातरुत्थाय पिस्पृक्षुः सलिलं शुचि।  
@@ -145,6 +162,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At that time the thousand-eyed Indra also, the wielder of the thunderbolt, and the slayer of Samvara and Paka, came to the very bank where Narada was.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +213,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishi and the deity, both of souls under perfect command, finished their ablutions, and having completed their silent recitations, sat together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्ववृत्तव्यपेतानि कथयन्तौ समाहितौ ।  
@@ -218,6 +245,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They employed the hour in reciting and listening to the excellent narratives told by the great celestial Rishis descriptive of many good and high deeds. Indeed, with concentrated attention the two were engaged in such pleasant discourse on ancient history. While sitting there they beheld the rising Sun casting his thousand rays right before him. Seeing the full orb, both of them stood up and hymned his praises. Just at that time they beheld in the sky, in a direction opposite to that of the rising star of day, some luminous object, resplendent as blazing fire and that seemed to be a second star of day. And they saw, O Bharata, that that luminous object was gradually approaching towards them both.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +302,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Riding upon Vishnu's vehicle adorned with Garuda and Surya himself, that object blazed forth with unrivalled splendour, and seemed to illumine the three worlds. The object they saw was none other than Sree herself, attended by many Apsaras endued with splendid beauty. Indeed, she looked like a large solar disc herself, possessed of effulgence resembling that of fire. Adorned with ornaments that looked like veritable stars, she wore a wreath that resembled a garland of pearls. Indra saw that goddess called Padma having her habitation in the midst of lotuses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राभिरूपशोभाभिरप्सरोभिः पुरस्कृताम् ।  
@@ -292,6 +329,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Descending from her foremost of cars, that unrivalled lady began to approach towards the lord of the three worlds and the celestial Rishi Narada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सावरुह्य विमानाग्रादङ्गनानामनुत्तमा ।  
@@ -313,6 +355,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Followed by Narada, Maghavat also proceeded towards that lady. With joined hands, he offered himself up to her, and versed as he was with all things, he worshipped her with reverence and sincerity never surpassed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +413,19 @@ _इन्द्र बोले—_ चारुहासिनि! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The adorations over, the lord of celestials, O king, addressed Sree in the following words.' [^g12_12_228_2_n1] [^g12_12_228_2_n2]
+
+[^g12_12_228_2_n1]: The words are Dhruvadwarabhavam. The commentator is silent. Probably a Himalayan Pass. The vernacular translators think it is the region of the Pole-star that is intended. Dhruva is a name of Brahman the Creator. It may mean, therefore, the river as it issues out of Brahman's loka or region. The Pauranic myth is that issuing from the foot of Vishnu, the stream enters the Kamandalu of Brahman and thence to the earth.
+
+[^g12_12_228_2_n2]: The reader of Lord Lytton's works may, in this connection, be reminded of the discourse between Mejnour and the neophyte introduced to him by Zanoni, in course of their evening rambles over the ridges of the Appenines.
+
+"Sakra said, 'O thou of sweet smiles, who, indeed, art thou and for what business hast thou come here? O thou of fair brows, whence dost thou come and whither wilt thou proceed, O auspicious lady?'
+
+"Sree said, 'In the three worlds full of the seeds of auspiciousness, all creatures, mobile and immobile, strive with their whole hearts to win an association with me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्येषु त्रिषु लोकेषु सर्वे स्थावरजङ्गमाः।  
@@ -385,6 +445,11 @@ _लक्ष्मीने कहा—_ इन्द्र! तीनों �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am that Padma, that Sree decked with lotuses, who sprang from the lotus that blooms at the touch of the rays of Surya, for the prosperity of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +472,11 @@ _लक्ष्मीने कहा—_ इन्द्र! तीनों �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am called Lakshmi, Bhuti, and Sree, O slayer of Vala! I am Faith, I am Intelligence, I am Affluence, I am Victory, and I am Immutability. I am Patience, I am Success, I am Prosperity. I am Swaha, I am Swadha, I am Reverence, I am Fate, and I am Memory.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +508,11 @@ _लक्ष्मीने कहा—_ इन्द्र! तीनों �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I dwell at the van and on the standards of victorious and virtuous sovereigns, as also in their homes and cities and dominions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञां विजयमानानां सेनाग्रेषु ध्वजेषु च।  
@@ -457,6 +532,11 @@ _लक्ष्मीने कहा—_ इन्द्र! तीनों �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I always reside, O slayer of Vala, with those foremost of men, viz., heroes panting after victory and unretreating from battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +558,11 @@ _लक्ष्मीने कहा—_ इन्द्र! तीनों �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I also reside for ever with persons that are firmly attached to virtue, that are endued with great intelligence, that are devoted to Brahma, that are truthful in speech, that are possessed of humility, and that are liberal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मनित्ये महाबुद्धौ ब्रह्मण्ये सत्यवादिनि।  
@@ -497,6 +582,13 @@ _लक्ष्मीने कहा—_ इन्द्र! तीनों �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Formerly, I dwelt with the Asuras in consequence of my disposition of being bound by truth and merit Seeing, however, that the Asuras have assumed adverse natures, I have left then and wish to reside in thee.'
+
+"Sakra said, 'O thou of fair face, in consequence of what behaviour of the Asuras didst thou dwell with them?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +614,13 @@ _लक्ष्मीने कहा—_ इन्द्र! तीनों �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What didst thou see there for which thou hast come hither, having deserted the Daityas and the Danavas?'
+
+"Sree said, I attach myself steadfastly to those that are devoted to the duties of their own order, to those that never fall away from patience, to those that take a pleasure in walking along the path which leads to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -555,6 +654,11 @@ _इन्द्रने कहा—_ सुमुखि! दैत्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I always reside with those that are distinguished for liberality, for study of the scriptures, for sacrifices, for other scriptural rites, and for worship of Pitris, deities, preceptors, seniors, and guests.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वधर्ममनुतिष्ठत्सु धैर्यादचलितेषु च ।  
@@ -574,6 +678,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Formerly, the Danavas used to keep their abodes clean, to keep their women under control, to pour libations on the sacrificial fire, to wait dutifully on their preceptors, to restrain their passions, to be obedient to the Brahmanas, and to be truthful in speech.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -681,6 +790,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They were full of faith; they kept their wrath under control; they practised the virtue of charity; they never envied others; they used to maintain their friends and advisers, and their spouses; they were never jealous. Formerly, they never assailed one another, filled with wrath. They were all contented and never felt pain at the sight of other people's affluence and prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संतुष्टभृत्यसचिवाः कृतज्ञाः प्रियवादिनः ।  
@@ -701,6 +815,15 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They were all charitable and economical; of respectable conduct, and endued with compassion. They were excessively inclined to grace, possessed of simplicity of conduct, steadfast in faith, and had their passions under complete control. They used to keep their servants and counsellors contented, and were grateful and endued with sweet speech.
+
+They used to serve every one as each deserved in consequence of his position and honour. They were endued with shame. They were of rigid vows. They used to perform their ablutions on every sacred day. They used to smear themselves properly with perfumes and suspicious unguents. They were also to adorn their persons duly. They were observant of fasts and penances, were trustful, and utterers of Vedic hymns. The Sun never rose upon them while they lay asleep. They never outslept the moon. They always abstained from curds and pounded barley. They used every morning to look at clarified butter and other auspicious articles, and with senses withdrawn they used to recite the Vedas and worship Brahmanas with gifts. Their discourse was always virtuous, and they never accepted gifts. They always went to sleep at midnight and never slept during the day. They always used to take pleasure in showing compassion for the distressed, the helpless, the aged, the weak, the sick, and women, and enjoyed all their possessions by sharing these with them. They always used to assume and comfort the agitated, the cheerless, the anxious, the terrified, the diseased, the weak and emaciated, the robbed, and the afflicted. They followed the dictates of virtue and never injured one another. They were ready and well-disposed for action of every kind (that deserved to be accomplished). They used to serve and wait with reverence upon seniors and aged individuals.
+
+They duly worshipped Pitris, deities, and guests, and ate every day what was left after gratifying these.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं पर्वसु सुस्नाताः स्वनुलिप्ताः स्वलंकृताः।  
@@ -720,6 +843,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They were firmly devoted to truth and penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -761,6 +889,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+None amongst them ate singly any food that was good, and none had congress with other people's wives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदा हि वदतां धर्मं सदा चाप्रतिगृह्णताम्।  
@@ -780,6 +913,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards compassion, they behaved towards all creatures as towards their own selves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -847,6 +985,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They never allowed the emission of the vital seed into empty space, into inferior animals, into forbidden wombs, or on sacred days.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितॄन् देवातिथींश्चैव यथावत् तेऽभ्यपूजयन्।  
@@ -887,6 +1030,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They were always distinguished for gifts, for cleverness, for simplicity, for hopeful exertion, for humility, for friendliness, and for forgiveness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवाकाशे न पशुषु वियोनौ च न पर्वसु।  
@@ -908,6 +1056,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O puissant one, truth, charity, penance, purity, compassion, soft speeches and absence of animosity towards friends,--all these were always in them. Slumber, procrastination, fretfulness, envy, and want of foresight, discontent, melancholy, cupidity never assailed them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -951,6 +1104,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of the Danavas having been distinguished for these good qualities, I dwelt with them from the beginning of the creation for many yugas together. Times were altered, and that alteration brought about an alteration in the character of the Danavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साहमेवंगुणेष्वेव दानवेष्ववसं पुरा ।  
@@ -970,6 +1128,13 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I saw that virtue and morality deserted them and they began to own the sway of lust and wrath.
+
+Persons, though themselves inferior in attainments, began to cherish animosities towards seniors in age possessed of superior qualifications, and while the latter, possessed of virtue and merit, used to speak upon proper topics in the midst of assemblies, the former began to ridicule or laugh at them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1010,6 +1175,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When reverend seniors in age came, the younger individuals, seated at their ease, refused to adore the former by rising up and saluting them with respect. In the presence of sires, sons began to exercise power (in matters that concerned sires alone).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1057,6 +1227,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that were not in receipt of wages accepted service and shamelessly proclaimed the fact, Those amongst them that succeeded in amassing great wealth by doing unrighteous and censurable deeds came to be held in esteem. During the night they began to indulge in loud screams and shrieks. Their homa fires ceased to send bright and upward flames. Sons began to lord it over sires, and wives dominated over husbands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा धर्मादपेतेन कर्मणा गर्हितेन ये।  
@@ -1076,6 +1251,13 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Mothers, fathers, aged seniors, preceptors, guests, and guides ceased to command respect for their superior status. People ceased to bring up with affection their own offspring but began to desert them. Without giving away the defined portion in alms and reserving the fixed portion for offering it unto the gods, every one ate what he had.
+
+Indeed, without offering their goods to the deities in sacrifices and without sharing them with the Pitris, the gods, guests, and reverend seniors, they appropriated them to their own use shamelessly. Their cooks no longer professed any consideration for purity of mind, deed, and word. They ate what had been left uncovered. Their corn lay scattered in yards, exposed to devastation by crows and rats. Their milk remained exposed, and they began to touch clarified butter with hands unwashed after eating. Their spades, domestic knives, baskets, and dishes and cups of white brass, and other utensils began to lie scattered in their houses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1117,6 +1299,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their housewives abstained from looking after these.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भिक्षां बलिमदत्त्वा च स्वयमन्नानि भुञ्जते।  
@@ -1156,6 +1343,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They no longer attained to the repairs of their houses and walls.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1197,6 +1389,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tethering their animals they abstained from giving them food and drink.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राकारागारविध्वंसान्न स्म ते प्रतिकुर्वते।  
@@ -1217,6 +1414,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Disregarding children that only looked on, and without having fed their dependants, the Danavas ate what they had.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालानां प्रेक्षमाणानां स्वयं भक्ष्यमभक्षयन्।  
@@ -1236,6 +1438,13 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They began to prepare payasa and krisara and dishes of meat and cakes and sashkuli (not for gods and guests) but for their own slaves, and commenced to eat the flesh of animals not killed in sacrifices. They used to sleep even after the sun had risen. They made night of their morns. Day and night disputes and quarrels waxed in every house of theirs. They that were not respectable amongst them no longer showed any respect for those that deserve respect while the latter were seated in any place.
+
+Fallen off from their defined duties, they ceased to reverence those that had betaken themselves to the woods for leading a life of peace and divine contemplation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1283,6 +1492,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Intermixture of castes freely commenced among them. They ceased to attend to purity of person or mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनार्याश्चार्यमासीनं पर्युपासन्न तत्र ह।  
@@ -1303,6 +1517,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Brahmanas learned in the Vedas ceased to command respect among them. Those again that were ignorant of Richs were not condemned or punished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1357,6 +1576,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both were treated on a footing of equality, those, that is, that deserved respect and those that deserved no respect. Their servant girls became wicked in behaviour, and began to wear necklaces of gold and other ornaments and fine robes, and used to remain in their houses or go away before their very eyes. They began to derive great pleasure from sports and diversions in which their women were dressed as men and their men as women. Those amongst their ancestors that were affluent had made gifts of wealth unto deserving persons. The descendants of the donors, even when in prosperous conditions, began to resume, for their unbelief, those gifts. When difficulties threatened the accomplishment of any purpose and friend sought the counsel of friend, that purpose was frustrated by the latter even if he had any interest of the slightest value to subserve by frustrating it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियः पुरुषवेषेण पुंसः स्त्रीवेषधारिणः ॥ ६८ ॥  
@@ -1409,6 +1633,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst even their better classes have appeared traders and dealers in goods, intent upon taking the wealth of others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रेणाभ्यर्थितं मित्रमर्थसंशयिते क्वचित् ॥ ७० ॥  
@@ -1434,6 +1663,13 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Sudras amongst them have taken to the practice of penances.
+
+Some amongst them have begun to study, without making any rules for regulating their hours and food. Others have begun to study, making rules that are useless. Disciples have abstained from rendering obedience and service to preceptors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1484,6 +1720,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Preceptors again have come to treat disciples as friendly companions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशुश्रूषुर्गुरोः शिष्यः कश्चिच्छिष्यसखो गुरुः।
@@ -1509,6 +1750,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fathers and mothers are worn out with work, and have abstained from indulging in festivities. Parents in old age, divested of power over sons, have been forced to beg their food of the latter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता चैव जनित्री च श्रान्तौ वृत्तोत्सवाविव ॥ ७३ ॥  
@@ -1528,6 +1774,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Amongst them, even persons of wisdom, conversant with the Vedas, and resembling the ocean itself in gravity of deportment, have begun to betake themselves to agriculture and such other pursuits. Persons who are illiterate and ignorant have begun to be fed at Sraddhas. Every morning, disciples, instead of approaching preceptors for making dutiful enquiries for ascertaining what acts awaited accomplishment and for seeking commissions which they are to discharge, are themselves waited upon by preceptors who discharge those functions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1555,6 +1806,13 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Daughters-in-law, in the presence of their husbands' mothers and fathers, rebuke and chastise servants and maids, and summoning their husband's lecture and rebuke them. Sires, with great care, seek to keep sons in good humour, or dividing through fear their wealth among children, live in woe and affliction.
+
+Even persons enjoying the friendship of the victims, beholding the latter deprived of wealth in conflagrations or by robbers or by the king, have begun to indulge in laughter from feelings of mockery. They have become ungrateful and unbelieving and sinful and addicted to adulterous congress with even the spouses of their preceptors. They have betaken themselves to eating forbidden food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रातः प्रातश्च सुप्रश्नं कल्पनं प्रेषणक्रियाः ॥ ७५ ॥  
@@ -1580,6 +1838,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They have transgressed all bounds and restraints.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1607,6 +1870,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They have become divested of that splendour which had distinguished them before. In consequence of these and other indications of wicked conduct and the reversal of their former nature, I shall not, O chief of the gods, dwell among them any longer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयत्नेनापि चारक्षच्चित्तं पुत्रस्य वै पिता ॥ ७७ ॥  
@@ -1632,6 +1900,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have, therefore, come to thee of my own accord.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1711,6 +1984,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Receive me with respect, O lord of Sachi! Honoured by thee, O chief of the celestials, I shall receive honour from all other deities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्मां स्वयमनुप्राप्तामभिनन्द शचीपते ॥ ८१ ॥  
@@ -1736,6 +2014,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, where I reside, the seven other goddesses with Jaya for their eighth, who love me, who are inseparably associated with me, and who depend upon me, desire to live. They are Hope, Faith, Intelligence, Contentment, Victory, Advancement, and Forgiveness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1763,6 +2046,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She who forms the eighth, viz., Jaya, occupies the foremost place amongst them, O chastiser of Paka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशा श्रद्धा धृतिः शान्तिर्विजितिः संनतिः क्षमा ॥ ८३ ॥  
@@ -1789,6 +2077,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them and myself, having deserted the Asuras, have come to thy domains. We shall henceforth reside among the deities who are devoted to righteousness and faith.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताश्चाहं चासुरांस्त्यक्त्वा युष्मद्विषयमागताः ॥ ८४ ॥  
@@ -1814,6 +2107,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"After the goddess had said so, the celestial Rishi Narada, and Vasava, the slayer of Vritra, for gladdening her, offered her a joyful welcome. The god of wind,--that friend of Agni, then began to blow gently through heaven, bearing delicious odours, refreshing all creatures with whom he came into contact, and contributing to the felicity of every one of the senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1866,6 +2164,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the deities (hearing the news) assembled together in a pure and desirable spot and waited there in expectation of beholding Maghavat seated with Lakshmi beside him. Then the thousand-eyed chief of the gods, accompanied by Sree and his friend the great Rishi, and riding upon a splendid car drawn by green horses, came into that assembly of the celestials, receiving honour from all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1926,6 +2229,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the great Rishi Narada, whose prowess was known to all the celestials, observing a sign that the wielder of the thunderbolt made and which Sree herself approved of, welcomed the advent of the goddess there and proclaimed it as exceedingly auspicious.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथेङ्गितं वज्रधरस्य नारदः  
@@ -1949,6 +2257,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Heaven's firmament became clear and bright and began to shower nectar upon the region of the self-born Grandsire. The celestial kettle-drums, though struck by none, began to beat, and all the points of the horizon, becoming clear, seemed ablaze with splendour. Indra began to pour rain upon crops that commenced to appear each at its proper season. No one then deviated from the path of righteousness. The earth became adorned with many mines filled with jewels and gems, and the chant of Vedic recitations and other melodious sounds swelled up on the occasion of that triumph of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1980,6 +2293,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Human beings, endued with firm minds, and all adhering to the auspicious path that is trod by the righteous, began to take pleasure in Vedic and other religious rites and acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथर्तु सस्येषु ववर्ष वासवो  
@@ -2010,6 +2328,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men and gods and Kinnaras and Yakshas and Rakshasas all became endued with prosperity and cheerfulness. Not a flower,--what need then be said of fruits,--dropped untimely from a tree even if the god of wind shook it with force. All the kine began to yield sweet milk whenever milked by men, and cruel and harsh words ceased to be uttered by any one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रियाभिरामा मनुजा मनस्विनो  
@@ -2033,6 +2356,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who, from desire of advancement, approach before assemblies of Brahmanas, and read this narrative of the glorification of Sree by all the deities with Indra at their head, deities that are competent to grant every wish,--succeed in winning great prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2087,6 +2415,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These then O chief of the Kurus, are the foremost indications of prosperity and adversity. Urged on by thee, I have told thee all. It behoves thee to bear thyself according to the instructions conveyed herein, understanding them after careful reflection!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

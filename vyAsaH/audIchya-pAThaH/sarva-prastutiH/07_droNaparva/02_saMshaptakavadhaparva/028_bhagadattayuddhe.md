@@ -29,6 +29,11 @@ title_full = "028 संशप्तकोंका संहार करके
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'At Partha's desire, Krishna then urged his white steeds, fleet as the mind and covered in golden armour, towards Drona's divisions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यियासतस्ततः कृष्णः पार्थस्याश्वान् मनोजवान्।  
@@ -61,6 +66,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While that foremost one of the Kurus was thus proceeding towards his brothers who were exceedingly afflicted by Drona, Susarman with his brothers, followed him behind, desirous of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रयान्तं कुरुश्रेष्ठं स्वान् भ्रातॄन् द्रोणतापितान्।  
@@ -80,6 +90,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ever-victorious Arjuna then addressed Krishna, saying, 'O thou of unfading glory, this Susarman here, with his brothers, challengeth me to battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +116,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O slayer of foes, our host, again, is broken (by Drona) towards the north.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्यते चोत्तरेणैव तत् सैन्यं मधुसूदन।  
@@ -121,6 +141,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of these Samsaptakas, my heart wavers today as to whether I should do this or that. Shall I slay the Samsaptakas now, or protect from harm my own troops already afflicted by the foe? Know this to be what I am thinking of, viz., 'Which of these would be better for me?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु संशप्तकान्‌ हन्मि स्वान् रक्षाम्यहितार्दितान्।  
@@ -140,6 +165,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by him, he of Dasarha's race, turned back the car, and took the son of Pandu to where the ruler of the Trigartas was.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -167,6 +197,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Arjuna pierced Susarman with seven shafts, and cut off both his bow and standard with a couple of sharp arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनः सुशर्माणं विद्ध्‌वा सप्तभिराशुगैः।  
@@ -186,6 +221,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then, with six arrows, quickly despatched the brothers of Trigarta king to Yama's abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +247,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Susarman, aiming Arjuna, hurled at him a dart made wholly of iron and looking like a snake, and aiming Vasudeva, hurled a lance at him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भुजगसंकाशां सुशर्मा शक्तिमायसीम्।  
@@ -227,6 +272,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cutting off that dart with three arrows and that lance also with three other arrows, Arjuna, by means of his arrowy showers, deprived Susarman of his senses on his car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तिं त्रिभिः शरैश्छित्त्वा तोमरं त्रिभिरर्जुनः।  
@@ -246,6 +296,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then advancing fiercely (towards thy division), scattering showers of arrows, like Vasava pouring rain, none among thy troops, O king, ventured to oppose.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +333,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a fire consuming heaps of straw as it advances, Dhananjaya advanced, scorching all the mighty car-warriors among the Kauravas by means of his arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो धनंजयो बाणैः सर्वानेव महारथान्।  
@@ -298,6 +358,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a living creature incapable of bearing the touch of fire, thy troops could not bear the irresistible impetuosity of that intelligent son of Kunti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य वेगमसह्यं तं कुन्तीपुत्रस्य धीमतः।  
@@ -317,6 +382,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the son of Pandu, overwhelming the hostile host by means of his arrows, came upon the king of the Pragjyotishas, O monarch, like Garuda swooping down (upon his prey).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +409,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then held in his hands that Gandiva which in battle was beneficial to the innocent Pandavas and baneful to all foes, for the destruction of Kshatriyas brought about, O king, by the fault of thy son who had recourse to deceitful dice for accomplishing his end. Agitated by Partha thus, thy host then, O king, broke like a boat when it strikes against a rock. Then ten thousand bowmen, brave and fierce, firmly resolved to conquer, advanced (to encounter Arjuna).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +462,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With dauntless hearts, those mighty car-warriors all surrounded him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दशसहस्राणि न्यवर्तन्त धनुष्मताम्।  
@@ -406,6 +486,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Capable of bearing any burden, howsoever heavy in battle, Partha took up that heavy burden.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +517,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As an angry elephant of sixty years, with rent temples, crushes an assemblage of lotus stalks, even so did Partha crush that division of thy army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +583,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when that division was being thus crushed, king Bhagadatta, on that same elephant of his, impetuously rushed towards Arjuna. Thereupon, Dhananjaya, that tiger among men, staying on his car, received Bhagadatta. That encounter between Arjuna's car and Bhagadatta's elephant was fierce in the extreme. Those two heroes, viz., Bhagadatta and Dhananjaya, then coursed on the field, the one on his car and the other on his elephant, both of which were equipped according to the rules of science.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कल्पिताभ्यां यथाशास्त्रं रथेन च गजेन च।  
@@ -512,6 +607,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Bhagadatta, like the lord Indra, from his elephant looking like a mass of clouds, poured on Dhananjaya showers of arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +633,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The valiant son of Vasava, however, with his arrows, cut off those arrowy showers of Bhagadatta before they could reach him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चापि शरवर्षं तं शरवर्षेण वासविः।  
@@ -552,6 +657,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king of the Pragjyotishas, then, baffling that arrowy shower of Arjuna, struck both Partha and Krishna, O king, with many shafts and overwhelming both of them with a thick shower of shafts, Bhagadatta then urged his elephant for the destruction of Krishna and Partha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -599,6 +709,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that angry elephant advancing like Death himself, Janardana quickly moved his car in such a way as to keep the elephant on his left.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमापतन्तं द्विरदं दृष्ट्वा क्रुद्धमिवान्तकम्।  
@@ -618,6 +733,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhananjaya, although he thus got the opportunity of slaying that huge elephant with its rider from the back, wished not yet to avail himself of it, remembering the rules of fair fight. The elephant, however, coming upon other elephants and cars and steeds, O king, despatched them all to Yama's abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +766,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding this, Dhananjaya was filled with rage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

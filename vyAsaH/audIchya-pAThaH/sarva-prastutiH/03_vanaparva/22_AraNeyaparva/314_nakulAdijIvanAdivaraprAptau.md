@@ -29,6 +29,11 @@ title_full = "314 यक्षका चारों भाइयोंको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Then agreeable to the words of the Yaksha the Pandavas rose up; and in a moment their hunger and thirst left them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते यक्षवचनादुदतिष्ठन्त पाण्डवाः ।  
@@ -59,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon Yudhishthira said, 'I ask thee that art incapable of being vanquished and that standest on one leg in the tank, what god art thou, for I cannot take thee for a Yaksha!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्येकेन पादेन तिष्ठन्तमपराजितम् ।  
@@ -78,6 +88,11 @@ _युधिष्ठिर बोले—_ इस सरोवरमें �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Art thou the foremost of the Vasus, or of the Rudras, or of the chief of the Maruts? Or art thou the lord himself of the celestials, wielder of the thunder-bolt!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _युधिष्ठिर बोले—_ इस सरोवरमें �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Each of these my brothers is capable of fighting as hundred thousand warriors, and I see not the warrior that can slay them all! I see also that their senses have refreshed, as if they have sweetly awaked from slumber. Art thou a friend of ours, or even our father himself?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम हि भ्रातर इमे सहस्रशतयोधिनः।  
@@ -119,6 +139,11 @@ _युधिष्ठिर बोले—_ इस सरोवरमें �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this the Yaksha replied,-'O child, I am even thy father, the Lord of justice, possessed of great prowess!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखं प्रतिप्रबुद्धानामिन्द्रियाण्युपलक्षये ।  
@@ -134,6 +159,11 @@ _युधिष्ठिर बोले—_ इस सरोवरमें �
 
 सुहृदः सुहृत् । छान्दसमदन्तत्वम् ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सुखप्रतिमबुद्धानाम् इत्यत्र सुखस्य प्रतिमा उपमा यथा भवति तथा सुप्त्वा बुद्धानां प्रबुद्धानां मम भ्रातृणां इन्द्रियाणि उपलक्षये । सुप्त्युत्थितानामेतेषां प्रसन्नचक्षुरादीन्द्रियदर्शने सुखकार्येव सुप्तिस्त्वया दत्ता, न तु दुःखकरो मोह इति भावः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +178,11 @@ _युधिष्ठिर बोले—_ इस सरोवरमें �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know, bull of the Bharata race, that I came hither desirous of beholding thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +203,11 @@ _यक्षने कहा—_ प्रचण्ड पराक्रमी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fame, truth, self-restraint, purity, candour, modesty, steadiness, charity, austerities and Brahmacharya, these are my body! And abstention from injury, impartiality, peace, penances, sanctity, and freedom from malice are the doors (through which I am accessible).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +233,11 @@ _यक्षने कहा—_ प्रचण्ड पराक्रमी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art always dear to me! By good luck thou art devoted to the five; and by good luck also thou hast conquered the six. Of the six, two appear in the first part of life; two in the middle part thereof; and the remaining two at the end, in order to make men repair to the next world. I am, good betide thee, the lord of justice! I came hither to test thy merit. I am well-pleased to witness thy harmlessness; and, O sinless one, I will confer boons on thee. Do thou, O foremost of kings, ask of me boons. I shall surely confer them, O sinless one! Those that revere me, never come by distress!' Yudhishthira said,--'A deer was carrying away the Brahmana's fire-sticks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +291,15 @@ _यक्षने कहा—_ प्रचण्ड पराक्रमी
 
 दिष्ट्या पञ्चसु त्क्तोसि । पञ्चस्वात्मदर्शनसाधनेषु 'शान्तो दान्त उपरतस्तितिक्षुः समाहितो भूत्वात्मन्येवात्मानं पश्यति' इति श्रुत्युक्तेषु शमादिषु दिष्ट्या()र्वपुण्यवशात् रक्तोऽसि तस्य फलं च षट्पदीजयः । पद्यन्ते प्राप्नुवन्ति देहिनमिति । पदानि षडूर्मयो 'योऽशनायापिपासे शोकं मोहं जरां मृत्युमत्येति' इति श्रुत्युक्ताः तेषां षप्णां पदानां समाहारः षट्पदी सा त्वया जिता । तेषु पदेषु द्वे पदे पूर्वजातमात्रस्यह्यशनापिपासे प्रथमं भवतः । द्वे मध्ये शोकमोहौ । शोक इष्टवियोगजश्चित्तस्य सन्तापः । मोहोऽतिपापेन कार्याकार्यप्रतिसन्धानशून्यत्वम् । एते मध्ये मध्यमे वयसि प्राप्नुतः। प्रपञ्चन्तु पञ्चसु महायज्ञेषु 'कामक्रोधौ लोभमोहौ मदमानौ च षट्पदी। षट्पदीं समतिक्रम्य मुच्यते नात्र संशयः' इति व्याचक्रुस्तदध्यात्माधिकाराद्द्वे पूर्वे इति वाक्यशेषासामञ्जस्याच्चोपेक्षितं साम्परायिके जरामृत्यू उत्तरे वयस्युपतिष्ठतः द्वे अन्ते साम्परायिके । सम्भरायः परलोकस्तं प्रति नेतुमुदिते साम्परायिके ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दिष्ट्या पञ्चसु रक्तोऽसि दिष्ट्या ते षट् सदा जिताः । द्वे पूर्वे मध्यमे द्वे च द्वे चान्तेऽसाम्परायके इत्यत्र पञ्चसु पञ्चमहायज्ञेषु वेदपञ्चरात्राख्यपञ्चविद्यासु वा रक्तः अनुरागवान् । द्वे कामक्रोधौ पूर्वे शैशवमारभ्य विद्यमाने; द्वे लोभमोहौ, लोभो धनलोभः मोहः पुत्रमित्रकलत्रादिषु ममतारूपः ऽईश्वरोऽहमहं भोगीऽ त्यादिमिथ्याज्ञानरूपो वा; असाम्परायके मोक्षविरोधिनी द्वे मदो मत्सरश्चेति द्वे, अन्ते वार्धके पुत्रपौत्रधनधान्यादिसम्पत्त्या मदोऽपि प्रायः वार्धके भवतीति भावः । एवं षट् त्वया जिता इति पूर्वेणान्वयः ।  
+स्वनिवासं धृतव्रता इत्यत्र स्वनिवासं स्वेषां अज्ञातनिवासम् ।  
+अपि नस्तद्भवोत् इत्यत्र तत् पुनद्वादशवर्षपर्यन्तं वने निवसनम् ।  
+प्रच्छन्नमेव हरिणा इत्यत्र हरिणा इन्द्रेण बलग्रिहे परबलनिग्रहे । मुनिरूपाय ऽअहं हरे तव पादैकमूलदासानुदासो भविताऽस्मि भूयऽ इत्यादिना हरिस्मरणं कुर्वते ।  
+हुताशनेन यच्चाप इत्यत्र आपः समुद्रोदकानि ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -255,6 +309,11 @@ _यक्षने कहा—_ प्रचण्ड पराक्रमी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, the first boon that I shall ask, is, may that Brahmana's adorations to Agni be not interrupted!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +371,15 @@ _यक्षने कहा—_ प्रचण्ड पराक्रमी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Yaksha said,--'O Kunti's son endued with splendour, it was I who for examining thee, was carrying away, in the guise of a deer, that Brahmana's fire-sticks!" [^g3_3_312_1_n1] [^g3_3_312_1_n2]
+
+[^g3_3_312_1_n1]: That is, tranquillity of mind, self-restraint, abstention from sensual pleasures, resignation, and Yoga meditation.
+
+[^g3_3_312_1_n2]: That is, hunger, thirst, sorrow, bluntness of mortal feeling, decrepitude, and death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरणीसहितं यस्य मृगो ह्यादाय गच्छति।  
@@ -341,6 +409,11 @@ _युधिष्ठिर बोले—_ भगवन्! पहला व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Thereupon that worshipful one said,--'I give thee this boon! Good betide thee! O thou that are like unto an immortal, ask thou a fresh boon!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +465,11 @@ _वैशम्पायनजी कहते हैं—_ इसके ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said,--'We have spent these twelve years in the forest; and the thirteenth year is come. May no one recognise us, as we spend this year somewhere.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्षाणि द्वादशारण्ये त्रयोदशमुपस्थितम् ।  
@@ -422,6 +500,11 @@ _युधिष्ठिर बोले—_ हम बारह वर्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,-'Thereat that worshipful one replied,--'I give this boon unto thee!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददानीत्येव भगवानुत्तरं प्रत्यपद्यत ।  
@@ -442,6 +525,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then reassuring Kunti's son having truth for prowess, he also said, 'Even if, O Bharata, ye range this (entire) earth in your proper forms none in the three worlds shall recognise you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यपि स्वेन रूपेण चरिष्यथ महीमिमाम्।  
@@ -461,6 +549,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye perpetuators of the Kuru race, through my grace, ye will spend this thirteenth year, secretly and unrecognised, in Virata's kingdom! And every one of you will be able at will to assume any form he likes! Do ye now present the Brahmana with his fire-sticks. It was only to test you that I carried them away in the form of a deer! O amiable Yudhishthira, do thou ask for another boon that thou mayst like!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +600,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will confer it on thee. O foremost of men, I have not yet been satisfied by granting boons to thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरणीसहितं चेदं ब्राह्मणाय प्रयच्छत।  
@@ -527,6 +625,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou my son, accept a third boon that is great and incomparable!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवृणीष्वापरं सौम्य वरमिष्टं ददानि ते।  
@@ -546,6 +649,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou, O king, art born of me, and Vidura of portion or mine!" Thereat Yudhishthira said,--'It is enough that I have beheld thee with my senses, eternal God of gods as thou art! O father, whatever boon thou wilt confer on me I shall surely accept gladly!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +686,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+May I, O lord, always conquer covetousness and folly and anger, and may my mind be ever devoted to charity, truth, and ascetic austerities! The Lord of justice said,--'Even by nature, O Pandava, hast thou been endued with these qualities, for thou art the Lord of justice himself!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदेवो मया दृष्टो भवान् साक्षात् सनातनः।  
@@ -597,6 +710,11 @@ _युधिष्ठिर बोले—_ पिताजी! आप सन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou again attain what thou asked for!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +740,11 @@ _युधिष्ठिर बोले—_ पिताजी! आप सन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Having said these words, the worshipful Lord of justice, who is the object of contemplation of all the worlds, vanished therefrom; and the high-souled Pandavas after they had slept sweetly were united with one another. And their fatigue dispelled, those heroes returned to the hermitage, and gave back that Brahmana his firesticks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -649,6 +772,11 @@ _धर्मराजने कहा—_ पाण्डुपुत्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man who pursueth this illustrious and fame-enhancing story of the revival (of the Pandavas) and the meeting of father and son (Dharma and Yudhishthira), obtaineth perfect tranquillity of mind, and sons and grandsons, and also a life extending over a hundred years!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +815,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the mind of that man that layeth this story to heart, never delighteth in unrighteousness, or in disunion among friends, or misappropriation of other person's property, or staining other people's wives, or in foul thoughts!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

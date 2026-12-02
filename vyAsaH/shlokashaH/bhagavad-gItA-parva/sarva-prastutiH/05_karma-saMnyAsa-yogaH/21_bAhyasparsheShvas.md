@@ -41,6 +41,11 @@ title = "21 बाह्यस्पर्शेष्वसक्तात्�
 5.21 He who finds happiness in the self within himself, his mind detached from external contact in the manner already mentioned, i.e., from experience of objects other than the self - such a person abandoning the contemplation on Prakrti or bodily experiences, has his mind engaged in the contemplation on Brahman i.e., the Atman. Thus he attains everlasting bliss which consists in the experience of Brahman
 (the self). Sri Krsna speaks of the abandonment of material pleasure as easy:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+With mind unattached to external contacts (sense-delights), whoso feels delight in ātma (itself), joins himself in mind, to brahma-yoga, and tastes eternal bliss.’
+</details>
 </details>
 
 </div>
@@ -157,6 +162,7 @@ withdraw:
 स्थितिर्भवतीत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २१</summary>
 
 बाह्येति। [^१_२९६]यः बाह्यस्पर्शेष्वसक्तात्मा सन् आत्मनि सुखं विन्दति, ब्रह्मयोगयुक्तात्मा सः अक्षयं सुखमश्नुते। आत्मनि सुखमित्यस्यार्थमाह— आत्मनि यत्सुखं तदिति। आत्मानन्दमित्यर्थः। 
@@ -172,6 +178,25 @@ withdraw:
 [^२_२९६]: ‘ब्रह्मविदाप्नोति परम्’ इत्यादौ ब्रह्मभावापत्तेरेव तत्प्राप्तित्वेन व्यपदेशादिति भावः। 
 
 [[२९६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+With the self unattached to external contacts, he finds the joy which is in the Self; with the Self engaged in the contemplation of Brahman he attains the endless joy.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ऽबाह्यस्पर्शेष्विति । य आत्मतत्त्वज्ञः स्वयं बाह्यस्पर्शेषु मूढैरात्मनो बहिरव कल्पिता बाह्या । इन्द्रियैः स्पृश्यन्ते गृह्यन्त इति स्पर्शाः बाह्याश्च ते स्पर्शाश्च तेषु बाह्यस्पर्शेषु शब्दादिषु तज्जन्यसुखेषु च तुच्छत्वबुद्ध्या बन्धकत्वबुद्ध्या च असक्तोऽप्रवृत्त आत्मा मनो यस्य सोऽसक्तात्मा सन् तीव्रवैराग्येण मनसा विषयग्रहणमकुर्वन् गुहायां वा अन्यत्र रहसि समाहितो भूत्वात्मनि बुद्ध्यादिसाक्षिणि प्रतीचि साक्षात्कृते सति यत्सुखमात्मसाक्षात्कारसंभूतं विन्दत्यनुभवति स एव ब्रह्मविद्ब्रह्मयोगयुक्तात्मा नामरूपग्रहणमकृत्वा चिदाकारवृत्त्या बहिरन्तः सर्वत्र ब्रह्ममात्रदर्शनं ब्रह्मयोगस्तस्मिन् सर्वत्र सदा ब्रह्मदर्शन एव युक्तो नियमित आत्मा मनो यस्य स ब्रह्मयोगयुक्तात्मा सन् व्युत्थानाव्युत्थानयोः सदा सर्वत्र ब्रह्मैवानन्दैकरसं परिपूर्णं पश्यन् ततोऽधिकतरमक्षयं सदा सर्वत्रानन्दैकरसस्य ब्रह्मण एव बुद्धिवृत्तेर्विषयत्वाद्विच्छित्तिरहितं सुखं स्वरूपानन्दमश्नुते । सर्वत्र ब्रह्ममात्रदर्शनपरो ब्रह्मविद्यतिः सदानन्दो भवतीत्यर्थः । अत्रायमभिप्रायः । गुहादौ रहसि समाधिं कुर्वन्तः समाधिकाल एवात्मानन्दानुभवः नतु सर्वदा सर्वत्र, ब्रह्मयोगयुक्तात्मनस्तु बहिरन्तः सदा सर्वत्र ब्रह्मानन्दानुभवो निरर्गल इति ।  
+ननु ऽबाह्यस्पर्शेष्वसक्तात्माऽ इत्युक्तिरनुपयुक्ता ब्रह्मविदः काले विषयसुखमप्यस्तु सुखं ब्राह्मं चाप्यस्तीत्याशङ्कायाम् । न । विषयसुखस्याद्यन्तवत्त्वेन दुःखवत्त्वादल्पत्वात्तुच्छत्वान्न तत्रात्मतत्त्वज्ञः प्रवर्तत इत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+बाह्येति । इन्द्रियापेक्षया बाह्याश्च स्पृश्यन्त इति स्पर्शाः शब्दादिविषयाश्च तेषु बाह्यस्पर्शेषु सक्तिं न करोतीत्यसक्तः पराङ्मुख आत्मा ऽन्तःकरणं यस्य सो ऽयमसक्तात्मा शब्दादिविषयपराङ्मुखः सन् आत्मन्यन्तःकरणे तद्भावाभावप्रकाशकप्रत्यगभिन्नपरमात्मभावापन्ने यदपरिच्छिन्नं सुखं विन्दति लभते,  
+‘समाधिनिर्धूतमलस्य चेतसो निवेशितस्यात्मनि यत्सुखं भवेत् । न शक्यते वर्णयितुं गिरा तदा स्वयं तदन्तःकरणेन गृह्यते ॥ ’  
+इति श्रुतेः । यो यत्सुखं प्राप्य कदाचिदपि न बाह्यमान्तरं वा जानाति सो ऽयं ब्रह्मात्मनिष्ठः संन्यासी तत्सुखस्वरूपप्रत्यगभिन्नब्रह्मणि योगो निर्विकल्पसमाधिः तेन युक्तः तद्भावापन्नः आत्मा ऽन्तःकरणं यस्य स ब्रह्मयोगयुक्तात्मा सन्नक्षय्यमपरिच्छिन्नं प्रत्यक्परचिदैक्यसुखमश्नुते शब्दादिविषयसुखस्य क्षणिकत्वेनाक्षयसुखार्थिनेष्टानिष्टविषयकरागद्वेषावरणोद्घाटनाय स्वार्थेभ्य इन्द्रियाणि निग्रहीतव्यानीत्यर्थः ।  
+यतो बाह्यान्तरिन्द्रियद्वयविजृम्भितविषयद्वयविमुखस्याक्षयसुखावाप्तिर्दर्शिता वैषयिकसुखानामाद्यन्तवत्त्वेन प्रसिद्धत्वादतः तेषु रमणं न कार्यमित्याह—
 </details>
 </details>
 
@@ -204,6 +229,11 @@ withdraw:
 सन्न्यासमात्रेण तिरोभावोपेतं त्वल्पत्वादफलमेवेत्युक्तमेव 5।6।
 व्याख्यानान्तरे तु बहूनां पदानां वैयर्थ्यमिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+What blessedness he feels in his self whose mind is not entangled in the external contacts, he enjoys that blessedness as imperishable when his mind is given to the Yoga (meditation) on Brahman.
+</details>
 </details>
 
 </div>
@@ -219,6 +249,25 @@ withdraw:
 <details><summary>शङ्करनारायणः</summary>
 
 5.21 He, in whom there is no desire for the external touch viz., the object-he thinks says as follows the Bhagawat -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+बाह्यस्पर्शेष्वसक्तात्मा विन्दत्यात्मनि यः सुखम् ।  
+स ब्रह्म योगयुक्तात्मा सुखमव्ययमश्नुते ॥ २० ॥
+
+आत्मनि परस्मिन् तत्त्वे स्वभावसिद्धं यत् सुखं  
+नित्यानन्दलक्षणो धर्मस्तत् बाह्यस्पर्शेषु इदन्तावधार्येषु  
+शब्दादिषु अविरुद्धेषु असक्तात्मा सम्यग्ज्ञानवशादात्मैकनिष्ठत्वे  
+सति अनिमग्नान्तः करणो यो योगी विन्दति उपलभते स योगयुक्तात्मा योगे  
+कर्मसमाधौ युक्तात्मा
+
+प्. १३०) ज्ञाननिष्ठतया नित्यावहितान्तःकरणः सुखम् अक्लेशेन  
+अव्ययम् विच्छिन्नं कृत्वा ब्रह्म परमकारणम् अश्नुते स्वात्मतया  
+व्याप्नोति ॥ २० ॥
+
+कथं बाह्यस्पर्शेषु आत्मवर्ति सुखं योगी न विन्दतीति  
+प्रतिपादयितुमाह -
 </details>
 </details>
 
@@ -300,6 +349,16 @@ he acires undecaying Bliss.
 happiness; सः he; ब्रह्मयोगयुक्तात्मा with the self engaged in the meditation of Brahman; सुखम् happiness; अक्षयम् endless; अश्नुते
 enjoys.Commentary When the mind is not attached to external objects of the senses; when one is deeply engaged in the contemplation of Brahman;
 he finds undecaying bliss in the Self within. If you want to enjoy the imperishable happiness of the Self within; you will have to withdraw the senses from their respective objects and plunge yourself in deep meditation on the Self within. This is the gist of this verse.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He whose mind is unattached to the external objects of the senses attains to the bliss that is in the self; he with his mind identified with Brahman through absorption in It, enjoys undecaying bliss.
+</details>
+
+<details><summary>Telang</summary>
+
+One whose self is not attached to external objects, obtains the happiness that is in (one's) self; and by means of concentration of mind, joining one's self (with the Brahman), one obtains indestructible happiness.
 </details>
 </details>
 

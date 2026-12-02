@@ -29,6 +29,11 @@ title_full = "006 द्रुपदका पुरोहितको दौत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Drupada said, 'Of beings those that are endowed with life are superior. Of living beings those that are endowed with intelligence are superior. Of intelligent creatures men are superior.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतानां प्राणिनः श्रेष्ठाः प्राणिनां बुद्धिजीविनः।  
@@ -61,6 +66,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of men the twice-born are superior. Of the twice-born, students of the Veda are superior. Of students of the Veda those of cultured understanding are superior.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विजेषु वैद्याः श्रेयांसो वैद्येषु कृतबुद्धयः।  
@@ -85,6 +95,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of cultured men practical persons are superior. And finally, of practical men those knowing the Supreme Being are superior. You, it seems to me, are at the very top of those that are of cultured understanding. You are distinguished both for age and learning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +127,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+You are equal in intellect to either Sukra or Vrihaspati, the son of Angiras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञया सदृशश्चासि शुक्रेणाङ्गिरसेन च।  
@@ -131,6 +151,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+You know what kind of man the chief of the Kuru race is, and what kind of man also is Yudhishthira, the son of Kunti. It was with Dhritarashtra's knowledge that the Pandavas were-deceived by their opponents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +177,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though instructed by Vidura he yet follows his son! Sakuni advisedly challenged Yudhishthira to a gambling match although the latter was unskilled in gambling while the former was an adept in it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +210,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unskilled in play, Yudhishthira was guileless and firm in following the rules of the military order. Having thus cheated the virtuous king Yudhishthira, they will, by no means, voluntarily yield up the kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तथा वञ्चयित्वा तु धर्मराजं युधिष्ठिरम् ॥ ७ ॥  
@@ -205,6 +240,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If you speak words of righteousness unto Dhritarashtra, you will certainly gain the hearts of his fighting men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +272,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vidura also will make use of those words of yours and will thus alienate the hearts of Bhishma, and Drona, and Kripa, and others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरश्चापि तद् वाक्यं साधयिष्यति तावकम् ॥ ९ ॥  
@@ -258,6 +303,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the officers of state are alienated and fighting men are backward, the task of the enemy will be to gain back their hearts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमात्येषु च भिन्नेषु योधेषु विमुखेषु च ॥ १० ॥  
@@ -283,6 +333,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the meantime, the Pandavas will, with ease and with their whole hearts, address themselves in preparing the army and in collecting stores. And when the enemy's adherents are estranged, and while you are hanging about them, they will surely not be able to make adequate preparations for war.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +370,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This course seems expedient in this wise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्यमानेषु च स्वेषु लम्बमाने तथा त्वयि ॥ १२ ॥  
@@ -346,6 +406,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On your meeting with Dhritarashtra it is possible that Dhritarashtra may do what you say. And as you are virtuous, you must therefore act virtuously towards them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् प्रयोजनं चात्र प्राधान्येनोपलभ्यते ॥ १३ ॥  
@@ -373,6 +438,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And to the compassionate, you must descant upon the various hardships that the Pandavas have endured. And you must estrange the hearts of the aged persons by discoursing upon the family usages which were followed by their forefathers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +474,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not entertain the slightest doubt in this matter. Nor need you be apprehensive of any danger from them, for you are a Brahmana, versed in the Vedas; and you are going thither as an ambassador, and more specially, you are an aged man.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तेभ्यो भयं तेऽस्ति ब्राह्मणो ह्यसि वेदवित्॥१६॥  
@@ -429,6 +504,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, I ask you to set out without delay towards the Kauravas with the object of promoting the interests of the Pandavas, timing your departure under the (astrological) combination called Pushya and at that part of the day called Jaya.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +541,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus instructed by the magnanimous Drupada, the virtuous priest set out for Hastinapura (the city called after the elephant).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथानुशिष्टः प्रययौ द्रुपदेन महात्मना।  
@@ -487,6 +572,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that learned man, well-versed in the principles of the science of politics, started with a following of disciples towards the Kurus for the sake of promoting the welfare of Pandu's sons.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "089 अर्जुनके द्वारा दुर्मर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–29)</summary>
+
+"Dhritarashtra said, 'When the van of my army thus slaughtered by the diadem-decked (Arjuna) broke and fled, who were those heroes that advanced against Arjuna?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चोदयाश्वान् हृषीकेश यत्र दुर्मर्षणः स्थितः।  
@@ -642,6 +647,13 @@ _संजय कहते हैं—_ राजन्! सव्यसाच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Did any of them actually fight with Arjuna, or) did all, abandoning their determination enter the Sakata array, getting behind the fearless Drona, resembling a solid wall?'
+
+"Sanjaya said, 'When Indra's son Arjuna, O sinless one, began, with his excellent arrows, to break and incessantly slay that force of ours many heroes were either slain, or becoming dispirited, fled away. None in that battle, was capable of even looking at Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

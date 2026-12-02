@@ -108,6 +108,13 @@ _जनमेजयने कहा—_ भगवन्! आपने धृत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Janamejaya said, 'O utterer of Brahma, thou hast recited (everything about) the extraordinary birth among men, of the sons of Dhritarashtra in consequence of the Rishi's grace. Thou hast also said what their names are, according to the order of their birth. O Brahmana, I have heard all these from thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदिच्छाम्यहं श्रोतुमतिमानुषकर्मणाम् ।  
@@ -133,6 +140,11 @@ _जनमेजयने कहा—_ भगवन्! आपने धृत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But tell me now all about the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा पाण्डुर्महारण्ये मृगव्यालनिषेविते ।  
@@ -152,6 +164,11 @@ _वैशम्पायनजी बोले—_ जनमेजय! एक �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While reciting the incarnations on earth of the celestial, the Asuras, and the beings of other classes, thou saidst that the Pandavas were all illustrious and endued with the prowess of gods, and that they were incarnate portion of the celestials themselves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +196,11 @@ _वैशम्पायनजी बोले—_ जनमेजय! एक �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire, therefore, to hear all about those beings of extraordinary achievements beginning from the moment of their birth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च राजन् महातेजा ऋषिपुत्रस्तपोधनः।  
@@ -198,6 +220,15 @@ _वैशम्पायनजी बोले—_ जनमेजय! एक �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Vaisampayana, recite thou their achievements.'
+
+"Vaisampayana said, 'O king, one day Pandu, while roaming about in the woods (on the southern slopes of the Himavat) that teemed with deer and wild animals of fierce disposition, saw a large deer, that seemed to be the leader of a herd, serving his mate. Beholding the animals, the monarch pierced them both with five of his sharp and swift arrows winged with golden feathers. O monarch, that was no deer that Pandu struck at, but a Rishi's son of great ascetic merit who was enjoying his mate in the form of a deer. Pierced by Pandu, while engaged in the act of intercourse, he fell down to the ground, uttering cries that were of a man and began to weep bitterly.
+
+"The deer then addressed Pandu and said, 'O king, even men that are slaves to lust and wrath, and void of reason, and ever sinful, never commit such a cruel act as this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +263,11 @@ _वैशम्पायनजी बोले—_ जनमेजय! एक �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Individual judgment prevaileth not against the ordinance, the ordinance prevaileth against individual judgment. The wise never sanction anything discountenanced by the ordinance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काममन्युपरीता हि बुद्ध्या विरहिता अपि।  
@@ -260,6 +296,11 @@ _मृगने कहा—_ राजन्! जो मनुष्य का
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art born, O Bharata, in a race that hath ever been virtuous. How is it, therefore, that even thou, suffering thyself to be overpowered by passion and wrath losest thy reason?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +338,11 @@ _मृगने कहा—_ राजन्! जो मनुष्य का
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing this, Pandu replied, 'O deer, kings behave in the matter of slaying animals of thy species exactly as they do in the matter of slaying foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रूणां या वधे वृत्तिः सा मृगाणां वधे स्मृता।  
@@ -321,6 +367,11 @@ _पाण्डु बोले—_ शत्रुओंके वधमें
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee not, therefore, to reprove me thus from ignorance. Animals of thy species are slain by open or covert means. This, indeed, is the practice of kings. Then why dost thou reprove me?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +399,15 @@ _पाण्डु बोले—_ शत्रुओंके वधमें
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Formerly, the Rishi Agastya, while engaged in the performance of a grand sacrifice, chased the deer, and devoted every deer in the forest unto the gods in general. Thou hast been slain, pursuant to the usage sanctioned by such precedent. Wherefore reprovest us then? For his especial sacrifices Agastya performed the homa with fat of the deer.'
+
+"The deer then said, 'O king, men do not let fly their arrows at their enemies when the latter are unprepared. But there is a time for doing it (viz., after declaration of hostilities). Slaughter at such a time is not censurable.'
+
+"Pandu replied, 'It is well-known that men slay deer by various effective means without regarding whether the animals are careful or careless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +488,11 @@ _मृगने कहा—_ मनुष्य अपने शत्रु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O deer, why dost thou reprove me?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमत्तमप्रमत्तं वा विवृत्तं घ्नन्ति चौजसा।  
@@ -464,6 +529,11 @@ _पाण्डु बोले—_ मृग! राजालोग नान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The deer then said, 'O, king, I did not blame thee for thy having killed a deer, or for the injury thou hast done to me. But, instead of acting so cruelly, thou shouldst have waited till the completion of my act of intercourse. What man of wisdom and virtue is there that can kill a deer while engaged in such an act? The time of sexual intercourse is agreeable to every creature and productive of good to all. O king, with this my mate I was engaged in the gratification of my sexual desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +582,11 @@ _मृगने कहा—_ राजन्! मैं अपने मार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But that effort of mine hath been rendered futile by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यां मृग्यां च राजेन्द्र हर्षान्मैथुनमाचरम्।  
@@ -537,6 +612,11 @@ _मृगने कहा—_ राजन्! मैं अपने मार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king of the Kurus, as thou art born in the race of the Pauravas ever noted for white (virtuous) deeds, such an act hath scarcely been worthy of thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरवाणां महाराज तेषामक्लिष्टकर्मणाम् ।  
@@ -557,6 +637,11 @@ _मृगने कहा—_ राजन्! मैं अपने मार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, this act must be regarded as extremely cruel, deserving of universal execration, infamous, and sinful, and certainly leading to hell.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृशंसं कर्म सुमहत् सर्वलोकविगर्हितम्।  
@@ -576,6 +661,11 @@ _मृगने कहा—_ राजन्! मैं अपने मार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art acquainted with the pleasures of sexual intercourse. Thou art acquainted also with the teaching of morality and dictates of duty. Like unto a celestial as thou art, it behoveth thee not to do such an act as leadeth to hell.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +714,11 @@ _मृगने कहा—_ राजन्! मैं अपने मार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of kings, thy duty is to chastise all who act cruelly, who are engaged in sinful practices and who have thrown to the winds religion, profit, and pleasure as explained in the scriptures. What hast thou done, O best of men, in killing me who have given thee no offence? I am, O king, a Muni who liveth on fruits and roots, though disguised as a deer. I was living in the woods in peace with all. Yet thou hast killed me, O king, for which I will curse thee certainly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं कृतं ते नरश्रेष्ठ मामिहानागसं घ्नता।  
@@ -651,6 +746,11 @@ _मृगने कहा—_ राजन्! मैं अपने मार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As thou hast been cruel unto a couple of opposite sexes, death shall certainly overtake thee as soon as thou feelest the influence of sexual desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वयोर्नृशंसकर्तारमवशं काममोहितम् ।  
@@ -677,6 +777,11 @@ _मृगने कहा—_ राजन्! मैं अपने मार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am a Muni of the name of Kindama, possessed of ascetic merit. I was engaged in sexual intercourse with this deer, because my feelings of modesty did not permit me to indulge in such an act in human society. In the form of a deer I rove in the deep woods in the company of other deer. Thou hast slain me without knowing that I am a Brahmana, the sin of having slain a Brahmana shall not, therefore, be thine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -720,6 +825,11 @@ _मृगने कहा—_ राजन्! मैं अपने मार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But senseless man, as you have killed me, disguised as a deer, at such a time, thy fate shall certainly be even like mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियया सह संवासं प्राप्य कामविमोहितः।  
@@ -740,6 +850,13 @@ _मृगने कहा—_ राजन्! मैं अपने मार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When, approaching thy wife lustfully, thou wilt unite with her even as I had done with mine, in that very state shalt thou have to go to the world of the spirits. And that wife of thine with whom thou mayst be united in intercourse at the time of thy death shall also follow thee with affection and reverence to the domains of the king of the dead. Thou hast brought me grief when I was happy. So shall grief come to thee when thou art in happiness.'
+
+"Vaisampayana continued, 'Saying this, that deer, afflicted with grief gave up the ghost; and Pandu also was plunged in woe at the sight.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

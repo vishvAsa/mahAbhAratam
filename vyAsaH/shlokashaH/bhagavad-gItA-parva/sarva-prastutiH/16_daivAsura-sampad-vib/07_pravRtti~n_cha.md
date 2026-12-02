@@ -47,6 +47,11 @@ title = "07 प्रवृत्तिञ् च"
 (Daksha Sm., 2.23). Likewise, 'truth' is not found among them, viz.,
 that truthful speech, which is conducive to the welfare of beings and which is in accordance with one's actual knowledge, does not characterise them. Moreover:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The Non-divine know not (the ways of) 'activity' or of 'passivity;' 'Neither cleanliness, nor holy conduct, nor truth is found in them.'
+</details>
 </details>
 
 </div>
@@ -124,11 +129,29 @@ and given to speaking lies. Further,
 मायाविनः प्रसिद्धाः।
 </details>
 
+
 <details><summary>रामरायः - ७</summary>
 
 आ अध्यायपरिसमाप्तेरिति छेदः। अध्यायपरिसमाप्तिपर्यन्तमसुरसम्पदिह वर्ण्यत इत्यर्थः। प्राणिविशेषाः आसुरसम्पच्छालिन इत्यर्थः। तथा प्रदर्शने फलमाह— प्रत्यक्षेति। तस्याः आसुरसम्पदः। प्रत्यक्षेण ज्ञाता ह्यसुरसम्पत् त्यक्तुं शक् यते पुरुषेणेत्यर्थः। प्रवृत्तिमिति। आसुरा जनाः प्रवृत्तिं च निवृत्तिं च न विदुः। शौचं न विदुः। तेष्वाचारोऽपि न विद्यते। सत्यं च न विद्यते। यज्ञादिविहितकर्मणि प्रवृत्तिं, हिंसादिनिषिद्धकर्मणो निवृत्तिं च न विदुरित्याह— यस्मिन्निति। पुरुषार्थस्य स्वर्गादेः साधने कर्तव्ये यज्ञादिकर्मणि विहिते या प्रवृत्तिः प्रवर्तनं तां तत्कर्मविषयतत्प्रवृत्तिमित्यर्थः। तद्विपरीतामिति। प्रवृत्तिविपरीतामित्यर्थः। अनर्थहेतोः नरकादिदुःखहेतोरधर्मान्निवर्तितव्यं पुरुषेणेति शेषः; स्वेनेति वा। सा तस्मान्निवर्तनमित्यर्थः; विधेयप्राधान्यात् स्त्रीत्वम् ; निवृत्तिः इत्युच्यत इति शेषः। तां च निवृत्तिमनर्थहेतोर्निषिद्धकर्मणो निवर्तनमित्यर्थः। आसुराः असुरसम्पच्छालिनोऽसुरांशजा वेति यावत्। न विदुरिति। अज्ञानादेव विहिते कर्मणि न प्रवर्तन्ते, निषिद्धान्नैव निवर्तन्त इत्यर्थः। ‘न केवल’मिति वाक् यस्यानन्तरं ‘किन्तु’ इति शेषः। एवंविधजनानामासुरत्वे को हेतुः? अत आह— अनाचारा इति। मायाविनः परवञ्चकाः। जनाश्चासुराः ‘स्वर्गो नास्ति, नरकं नास्ती’ त्येवं वदन्तः परेषामपि बुद्धिं भेदयन्ति। हिः प्रसिद्धौ। हि यस्मादिति वा। यस्मादसुरा एवंविधास्तस्मादासुरा जनास्तादृशा इत्यर्थः॥७॥
 
 [[८१२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Neither action nor inaction do the demoniac men know; neither purity nor good conduct nor truth is found in them.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+प्रवृत्तिमिति । शास्त्रदृष्टे कर्तव्ये धर्मे प्रवृत्तिं च शास्त्रदृष्टानर्थहेतोरधर्मानिवृत्तिं च आसुरा आसुरस्वभावा रजस्तमोगुणप्रधाना जना न विदुः । धर्ममधर्मं च न जानन्तीत्यर्थः । ननु ऽसत्यं वद । धर्मं चरऽ इत्यादिश्रुतौ विद्यमानायां कथं ते धर्ममधर्मं च न जानन्तीत्याशङ्कायां तेषां तत्राप्रमाणत्वबुद्ध्या विश्वासो नास्तीति सूचयितुमाह—न शौचमिति । कर्तव्याकर्तव्यार्थज्ञानशून्यत्वेन निषिद्धरतेषु तेषु शौचं बाह्यमाभ्यन्तरं च नास्ति ! तथैव आचारोऽपि नास्ति चकाराद्दयापि नास्ति । सत्यं यथार्थभाषणं च नास्ति । दयासत्यशौचाचाररहिता आसुरा इत्यर्थः ।  
+स्वभावानुरूपं तेषां निश्चयमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+प्रवृत्तिमिति । आसुरा जनाः पुरुषार्थसाधनत्वेन धर्मप्रवृत्तिं च स्वानर्थहेतुत्वेनाधर्मनिवृत्तिं च न विदुः न जानन्ति । न केवलं तेषां प्रवृत्तिनिवृत्त्यज्ञानम्, किं तु तेष्वासुरस्वभाववज्जनेषु बाह्यान्तरभेदेन शौचद्वयं न विद्यते । नापि स्वाश्रमोचितसंपत्तिः । सत्यं च यथाऽर्थवचनलक्षणं सत्यमपि न विद्यते ।  
+वेदोक्तधर्माधर्मप्रवृत्तिनिवृत्ती कथं न विदुः, धर्माधर्मानङ्गीकारे कथं जगतः सुखदुःखादिव्यवस्था स्यात्, कथमीश्वराज्ञालक्षणां स्वाश्रमोचितशौचाचारादिनियतिं लङ्घयेयुः, ईश्वरानङ्गीकारे कुतो जगदुत्पत्त्यादि स्यादित्यपेक्षायामाह---
 </details>
 </details>
 
@@ -145,6 +168,11 @@ and given to speaking lies. Further,
 <details><summary>जयतीर्थः</summary>
 
 ॥16.7॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The Asura people know neither what to follow nor what to abstain from; there is in them no purity, no conduct, no truth.
 </details>
 </details>
 
@@ -241,6 +269,16 @@ also; च and; आचारः (right) conduct; न not; सत्यम् trut
 विद्यते is.Commentary The demoniacal do not understand the nature of action and inaction (right abstinence). The idea of a Self apart from the body; doing nothing (actionless) but imply watching the play of the Gunas is something incomprehensible to them. They have no consideration for the interest of others. They work for the sake of their bodies or sensual enjoyment. They are greedy; selfish and cruel. Therefore; they have neither good conduct nor good behaviour. They are untruthful;
 unjust and impure. They do not know what actions they should do in order to attain the goal of life or end of human existence; nor from what actions they should refrain to ward off,evil.Those who are endowed with demoniacal alities are sunk in the mire of ignorance. They are totally ignorant of what is prescribed or what is prohibited action. They have not the least idea of what purity or cleanliness is. Their actions are crooked. They know neither right Pravritti nor right Nivritti. They have no idea of virtue or vice or of scriptural injunctions or prohibitions.
 They will never speak loving words. They are hypocrites and liars.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Persons of a demoniac nature do not know what to do and what to refrain from; they have neither purity nor good conduct nor truth.
+</details>
+
+<details><summary>Telang</summary>
+
+Demoniac persons know not action or inaction, neither purity nor yet (correct) conduct nor veracity are in them.
 </details>
 </details>
 

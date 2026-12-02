@@ -93,6 +93,11 @@ _और्वने कहा—_ पितरो! मैंने क्रो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि कारणतः क्रोधं संजातं क्षन्तुमर्हति।  

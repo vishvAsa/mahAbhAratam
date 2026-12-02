@@ -41,6 +41,11 @@ title = "30 गाण्डीवं स्रंसते"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+The Gāṇḍīvafootnote{The name of Arjuna's bow.} slips from my hand, my skin burns hot, my legs seem to totter, and my head seems to swim;
+</details>
 </details>
 
 </div>
@@ -99,9 +104,20 @@ starts from 2.10.
 भक्तदुःखकर्षित्वं वा कृष्णापदेनोक्तम्॥
 </details>
 
+
 <details><summary>रामरायः - ३०</summary>
 
 गाण्डीवमिति। मे हस्ताद् गाण्डीवं स्रंसते भ्रश्यति। मे त्वक् च परिदह्यत एव। अहमवस्थातुं न शक्नोमि। मे मनः भ्रमतीव॥३०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Gâṇḍîva slips from my hand, and my skin is intensely burning. I am also unable to stand and my mind is whirling round, as it were.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+गाण्डीवमिति । हस्ताद्गाण्डीवं धनुः स्रंसते गलति । त्वकर्म च परितापेन दह्यते । मे मनोऽपि च भ्रमति परवशं गच्छति । अतएव रथे स्थातुं च न शक्नोमि ।
 </details>
 </details>
 
@@ -121,6 +137,11 @@ starts from 2.11.
 ॥1.30॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"And I am not able to stand and my mind is whirling, and I see evil omens, O Kesava,
+</details>
 </details>
 
 </div>
@@ -130,12 +151,18 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.30 1.34॥ न च श्रेयोऽनुपश्यामीत्यादि। अमी आचार्यदयः इति विशेषबुद्ध्या +++(N शेषबुद्ध्या)+++ बुद्धौ आरोप्यमाणाः वधकर्मतया अवश्यं पापदायिनः। तथा भोगसुखादिदृष्टार्थमेतद्युद्धं क्रियते इति बुद्ध्या क्रियमाणं युद्धे +++(S युद्धेषु वध्य K युद्धेष्ववध्य )+++ वध्यहननादि तदवश्यं पातककारि इति पूर्वपक्षाभिप्रायः। अत एव स्वधर्ममात्रतयैव कर्माणि अनुतिष्ठ न विशेषधियेति उत्तरं दास्यते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 1.30 – 1.34 Na ca sreyah, etc., upto mahikrte. Those who are wrongly conceived as object of slaying, with the individualizing idea that 'these are my teachers etc.'8 would necessarily generate sin. Similarly, the act of slaying even of those deserving to be slain in the battle-if undertaken with the idea that 'This battle is to be fought for the apparent results like pleasures, happiness etc.'- then it generates sin necessarily. This idea lurks in the objection \[of Arjuna\]. That is why a reply is going to be given \[by Bhagavat\] as 'You must undertake actions simply as your own duty, and not with an individualizing idea'.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. १४) न च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः ।  
+निमित्तानि च पश्यामि विपरीतानि केशव ॥ ३१ ॥
 </details>
 </details>
 
@@ -209,6 +236,16 @@ starts from 2.11.
 (my) skin; च and; एव also; परिदह्यते burns all over; न not; च and;
 शक्नोमि (I) am able; अवस्थातुम्; to stand; भ्रमति इव seems whirling; च
 and; मे my; मनः mind.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am not able to stand, my mind is reeling, as it were, and I see, O Keshava (Sri Krishna), adverse omens.
+</details>
+
+<details><summary>Telang</summary>
+
+I am unable, too, to stand up; my mind whirls round, as it were; O Kesava!
 </details>
 </details>
 

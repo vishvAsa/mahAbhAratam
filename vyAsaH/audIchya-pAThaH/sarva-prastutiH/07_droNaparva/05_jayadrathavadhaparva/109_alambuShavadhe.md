@@ -29,6 +29,11 @@ title_full = "109 घटोत्कचद्वारा अलम्बुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Having fled away from Bhima, Alamvusha, in another part of the field, careered fearlessly in battle. And while he was thus fearlessly careering in battle, the son of Hidimva rushed impetuously at him and pierced him with keen shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलम्बुषं तथा युद्धे विचरन्तमभीतवत्।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The battle between those two lions among Rakshasas became terrible. Both of them invoked into existence illusions like Sakra and Samvara (in days of old).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः प्रतिभयं युद्धमासीद् राक्षससिंहयोः।  
@@ -74,6 +84,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alamvusha, excited with rage, attacked Ghatotkacha. Indeed, that encounter between those two foremost of Rakshasas resembled that of old between Rama and Ravana, O lord!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +122,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Ghatotkacha having pierced Alamvusha, in the centre of the chest with twenty long shafts, repeatedly roared like a lion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कचस्तु विंशत्या नाराचानां स्तनान्तरे ॥ ४ ॥  
@@ -133,6 +153,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Smilingly, O king, Alamvusha also, repeatedly piercing the invincible son of Hidimva, uttered loud roars in joy, filling the entire welkin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवालम्बुषो राजन् हैडिम्बिं युद्धदुर्मदम् ॥ ५ ॥  
@@ -158,6 +183,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, those two foremost of Rakshasas, endued with great might, became filled with rage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +241,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They fought with each other, displaying their powers of illusion, but without any of them getting any advantage over the other. Each, creating a hundred illusions, stupefied the other. Both accomplished in producing' illusions, O king, that Ghatotkacha displayed in battle, were all destroyed, O monarch, by Alamvusha, producing similar illusions of his own.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां यां घटोत्कचो युद्धे मायां दर्शयते नृप ॥ ८ ॥  
@@ -236,6 +271,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that prince of Rakshasas, viz., Alamvusha, who was accomplished in producing illusions, fight in that manner, the Pandavas became filled with anxiety, they then caused him to be surrounded by many foremost of car-warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +303,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhimasena and others, O monarch, all rushed in rage against him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त एनं भृशसंविग्नाः सर्वतः प्रवरा रथैः ॥ १० ॥  
@@ -288,6 +333,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hemming him, O sire, on all sides by means of numberless cars, they shrouded him from every side with shafts, like men in a forest encompassing an elephant with blazing brands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +391,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Baffling that shower of weapons by means of the illusion of his own weapons, freed himself from that press of cars like an elephant from a forest conflagration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विस्फार्य धनुर्घोरमिन्द्राशनिसमस्वनम् ॥ १३ ॥  
@@ -367,6 +422,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then drawing his terrible bow whose twang resembled the thunder of Indra, he pierced the son of the Wind-god with five and twenty shafts, and Bhimasena's son with five, and Yudhishthira with three, and Sahadeva with seven, and Nakula with three and seventy, and each of the five sons of Draupadi with five shafts, and uttered a loud roar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +457,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhimasena pierced him in return with nine shafts, and Sahadeva with five. And Yudhishthira pierced the Rakshasa with a hundred shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं भीमसेनो नवभिः सहदेवस्तु पञ्चभिः।  
@@ -417,6 +482,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Nakula pierced him with three shafts. The son of Hidimva having pierced him with five hundred shafts, Alamvusha once more pierced him with seventy, and that mighty warrior uttered a loud roar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +541,13 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With that loud roar of Ghatotkacha the earth shook, O king, with her mountains and forests and with her trees and waters.
+
+Deeply pierced on all sides by those great bowmen and mighty car-warriors, Alamvusha pierced each of them in return with five arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽतिविद्धो महेष्वासैः सर्वतस्तैर्महारथैः ॥ १९ ॥  
@@ -496,6 +573,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that Rakshasa, O chief of the Bharatas, viz., the son of Hidimva, filled with rage, pierced that other angry Rakshasa in battle with many shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +631,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that mighty prince of Rakshasas, viz., Alamvusha, deeply pierced, quickly shot countless shafts equipped with wings of gold and whetted on stone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते शरा नतपर्वाणो विविशू राक्षसं तदा ॥ २२ ॥  
@@ -574,6 +661,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those shafts, perfectly straight, all entered the body of Ghatotkacha, like angry snakes of great strength entering a mountain summit. Then the Pandavas, O king, filled with anxiety, and Hidimva's son Ghatotkacha, also sped at their foe from every side clouds of keen shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +719,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus struck in battle by the Pandavas, desirous of victory, Alamvusha mortal as he was, did not know what to do. Then that delighter in battle, viz., the mighty son of Bhimasena, beholding that state of Alamvusha, set his heart upon his destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समरशौण्डो वै भैमसेनिर्महाबलः ॥ २५ ॥  
@@ -658,6 +755,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He rushed with great impetuosity towards the car of the prince of Rakshasas, that car which resembled a burnt mountain summit or a broken heap of antimony. The son of Hidimva, inflamed with wrath, flew from his own car to that of Alamvusha, and seized the latter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेगं चक्रे महान्तं च राक्षसेन्द्ररथं प्रति ॥ २६ ॥  
@@ -683,6 +785,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then took him up from the car, like Garuda taking up a snake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +822,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus dragging him up with his arms, he began to whirl him repeatedly, and then crushed him into pieces, hurling him down on the earth, like a man crushing an earthen pot into fragments by hurling it against a rock.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुत्क्षिप्य च बाहुभ्यामाविध्य च पुनः पुनः ॥ २८ ॥  
@@ -746,6 +858,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with strength and activity, possessed of great prowess, the son of Bhimasena, inflamed with wrath in battle, inspired all the troops with fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बललाघवसम्पन्नः सम्पन्नो विक्रमेण च ॥ २९ ॥  
@@ -771,6 +888,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the limbs broken and bones reduced to fragments, the frightful Rakshasa Alamvusha, thus slain by the heroic Ghatotkacha, resembled a tall Sala uprooted and broken by the wind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -803,6 +925,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the slaughter of that wanderer of the night, the Parthas became very cheerful. And they uttered leonine roars and waved their garments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुमनसः पार्था हते तस्मिन् निशाचरे ॥ ३१ ॥  
@@ -829,6 +956,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy brave warriors, however, beholding that mighty prince or Rakshasas, viz., Alamvusha, slain and lying like a crushed mountain, uttered cries, O monarch, of Oh and Alas. And people, possessed with curiosity, went to view that Rakshasa lying helplessly on the earth like a piece of charcoal (no longer capable of burning). The Rakshasa Ghatotkacha, then, that foremost of mighty beings, having thus slain his foe, uttered a loud shout, like Vasava after slaying (the Asura) Vala.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -879,6 +1011,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having achieved that exceedingly difficult feat, Ghatotkacha, was much applauded by his sires as also by his relatives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कचस्तु तद्धत्वा रक्षो बलवतां वरम्।  
@@ -928,6 +1065,13 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, having felled Alamvusha, like an Alamvusha fruit, he rejoiced exceedingly with his friends. There arose then a loud uproar (in the Pandava army) of conchs and of diverse kinds of arrows.
+
+Hearing that noise the Kauravas uttered loud shouts in reply, filling the whole earth with its echoes.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "30 प्रह्लादश्चास्मि"
 
 10.30 Of those who reckon with the desire to cause evil, I am the god of death - (here an emissary of his who records the time of death of creatures is meant).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of Daityas,footnote{The Projeny of Diti.} I am Prahlāda; of meters, Time, I (am); of animals too, I (am) the lion, and of birds, Vainateya.'
+</details>
 </details>
 
 </div>
@@ -93,9 +98,26 @@ vainateyah, Garuda, the son of Vinata.
 वैनतेयश्च पक्षिणां विनतापुत्रो गरुडः।
 </details>
 
+
 <details><summary>रामरायः - ३०</summary>
 
 प्रह्लाद इति। प्रह्लादस्य भगवद्भक्त्यादिगुणयोगित्वादुत्कर्षः। कालो हि संवत्सराद्यात्मकः। सुखेन सर्वप्राणिनां ब्रह्मादिस्तम्ब- पर्यन्तानामायुष्यं गणयतीति द्रव्यादिगणनाकारिभ्यः साङ्ख्यगणकादिभ्य उत्कृष्टत्वं कालस्य। मृगाः अरण्यचारिणः पशवः हरिणगज- वराहशरभादयः। सिंहव्याघ्रयोरप्यरण्यचारिपशुत्वाविशेषान्मृगजातीयत्वम्॥३०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And Prahlâda am I of Diti's progeny, of reckoners I am Time, and of beasts I am the lord of beasts, and Vainateya of birds.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+प्रह्लाद इति । शुभमशुभं वृद्धिं क्षयं च कलयतां कुर्वतां मध्ये कालोऽहम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+प्रह्लाद इति । दितिपुत्रा दैत्याः, तेषां मध्ये कायाधवो ऽस्मीत्याह—प्रह्लादश्चेति । परमभागवतत्वात्, ऽप्रह्लादो ह वै कायाधवःऽ इति श्रुतेः । गणयतां कालो ऽहमित्याह—कलयतामिति । कलनायाः कालपरिसमाप्तत्वात् । मृगाणां मृगराजोऽहमित्याह—मृगेन्द्र इति । विपुलपराक्रमत्वात् । पक्षिणां पक्षिराजो विनताया अपत्यमहमस्मीत्याह— वैनतेय इति । मनोजवत्वात् ।  
+पवनराममकरजाह्नव्यो मद्भूतित्वेन चिन्त्या इत्याह—
 </details>
 </details>
 
@@ -113,6 +135,11 @@ vainateyah, Garuda, the son of Vinata.
 
 ॥10.30॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And I am Prahlada of the Daityas; I am Kâla (the omniscient) of all those that know; of Mrigas (beasts) I am Mrigendra (the lord of beasts); and Vainateya I am of birds;
+</details>
 </details>
 
 </div>
@@ -122,12 +149,18 @@ vainateyah, Garuda, the son of Vinata.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.30 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्रह्लादश्चास्मि दैत्यानां कालः कलयतामहम् ।  
+मृगाणां च मृगेन्द्रोऽहं वैनतेयश्च पक्षिणाम् ॥ ३० ॥
 </details>
 </details>
 
@@ -202,6 +235,16 @@ And among animals I am the loin, and among birds I am Garuda.
 कालः time; कलयताम् among reckoners; अहम् I; मृगाणाम् among beasts; च
 and; मृगेन्द्रः lion; अहम् I; वैनतेयः son of Vinata (Garuda); च and;
 पक्षिणाम् among birds.Commentary Prahlada; though he was the son of a demon (Hiranyakasipu); was a great devotee of the Lord.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of demons I am Prahlāda, of reckoners I am time, among beasts I am the lion, and among birds I am Garuda.
+</details>
+
+<details><summary>Telang</summary>
+
+Among demons, too, I am Pralhâda. I am the king of death (Kâla, time) among those that count. Among beasts I am the lord of beasts, and the son of Vinatâ among birds.
 </details>
 </details>
 

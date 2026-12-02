@@ -40,6 +40,11 @@ title = "12 दिवि सूर्यसहस्रस्य"
 
 11.12 This is for illustrating that His splendour is infinite. The meaning is that it is of the nature of inexhaustible radiance.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Were a thousand suns to all at once burst forth in the heavens, then might the Majestic Soul's radiance be compared to that brilliance.
+</details>
 </details>
 
 </div>
@@ -108,11 +113,29 @@ excels even this! Further,
 इत्यादिवत्।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 दिवीति। उपमीयतेऽनयेति उपमा उपमानम्। दिवि सूर्यसहस्रस्य भाः युगपदुत्थिता स्याच्चेत् , सा तस्य महात्मनो भासः सदृशी स्यात्। [^१_५२८]सम्भावितोपमाऽलङ्कारः। दिव्येक एव सूर्योऽधुनाऽस्ति; न तस्य भगवद्विश्वरूपसमाना कान्तिः, किं तर्हि? तादृशाः सूर्याः सहस्रं दिवि स्युः, ते च संहता भवेयुः, न तु व्यस्ताः, व्यस्तत्वे कान्त्युत्कर्षालाभात्। तथा च परस्परसंश्लिष्टसहस्रसूर्यसदृश- कान्ति भगवद्विश्वरूपमिति सिद्धम्। तृतीयस्यामिति। मर्त्यपातालापेक्षया स्वर्गस्य तृतीयत्वादिति भावः। सूर्यसहस्रस्य युगपदुत्थानं विना तद्भाया युगपदुत्थानं न सम्भवतीत्यभिप्रेत्याह— युगपदुत्थितस्येति। महात्मन इति। महत्परिमाणदेहस्येत्यर्थः। यावदर्थमाह— विश्वरूपस्येति। पक्षान्तरमाह— यदि वा न स्यादिति। यद्वा सा सदृशी न स्यादित्यर्थः। फलितमाह— तत इति। सूर्यसहस्रभास इत्यर्थः। अतिरिच्यत इति। उत्कृष्टा भवतीत्यर्थः॥१२॥
 
 [^१_५२८]: असम्भावितोपमा इति स्यात्। द्र. काव्यादर्शः २-३९।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+If the splendour of a thousand suns were ever to present itself at once in the sky, that would be like the splendour of that Mighty Being.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दिवीति । दिव्याकाशे युगपदेकदैवोत्थितस्य सूर्याणां सहस्रस्य युगपदुत्थिता समकालोदिता मेघाद्यावरणवर्जिता च या भाः प्रभा विद्यते सा विश्वरूपस्य भासः प्रकाशस्य स्फुरणसंपत्त्या स्वयं यदि सदृशी स्यात् समानकक्षा भवेच्चेत्तदा विश्वरूपप्रकाशस्य सदृशीति वक्तुं शक्यते । द्वयोः स्फुरणसंपत्तौ विचार्यमाणायां सूर्यसहस्रप्रभापेक्षया विश्वरूपप्रकाश एवाधिको भविष्यतीति मन्य इति भावः ।  
+इहैकस्थं जगत्कृत्स्नमिति यथोक्तं भगवता तथैवार्जुनेओऽपि दृष्टवानित्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दिवीति । तृतीयस्यां दिव्यन्तरिक्षे सूर्याणां सहस्रं तस्य युगपदेकस्मिन् काले समुत्थितस्य युगपदेककालावच्छेदेनोत्थिता भाः कान्तिर्यदि सदृशी स्यात् । कस्येत्यत आह — तस्येति । महान् त्रिविधपरिच्छेदशून्यश्चासावात्मा चेति महाऽऽत्मा, तस्य महाऽऽत्मनो विश्वरूपस्य भासः सदृशी स्यात् भवेत् । यदिबोर्देर्शब्दो विश्वरूपस्य भासो वैशिष्ट्यद्योतकः । स्याच्छब्दो निःसंशयार्थः । युगपदुदितसूर्यसहस्रप्रभापुञ्जापेक्षया भगवत्प्रभैवातिरिच्यत इति भावः ।  
+न केवलमनन्तकोटिसूर्यभारूपं दृष्टवान्, किं तु तदेकदेशे विश्वकलनामनुभूतवानित्याह—
 </details>
 </details>
 
@@ -147,6 +170,11 @@ excels even this! Further,
 सकलश्रुतिस्मृतीतिहासपुराणविरोधात्। द्वितीये त्वपरिमितस्य परिमाणोक्त्या
 किञ्चिदपि प्रयोजनं न सिध्यति। कुतो महत् इत्याह -- **न चेति**।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+If the splendour of a thousand suns were to blaze out at once in the sky, that might resemble the glory of Him who is of the universe form.
+</details>
 </details>
 
 </div>
@@ -162,6 +190,23 @@ excels even this! Further,
 <details><summary>शङ्करनारायणः</summary>
 
 11.12 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+दिवि सूर्यसहस्रस्य भवेद् युगपदुत्थिता ।  
+यदि भाः सदृशी सा स्याद् भासस्तस्य महात्मनः ॥ १२ ॥
+
+यदि अन्तरिक्षे समुदितस्य भास्करसहस्रस्य समकालमेव  
+समुत्थिता प्रसृता भाः दीप्तिः कदाचित् भवेत् सा तस्य एकस्य  
+परप्रकाशस्वभावस्य महात्मनः परमपुरुषस्य भासः सदृशी  
+स्यात् तुल्या भवेदिति काक्वा व्याख्येयम्, येन न सदृशी स्यादित्येवं  
+पर्यवस्येत् । नहि  
+अनन्यप्रकाशसकलवस्तुप्रकाशकनिरतिशयप्रकाशात्मनस्तस्य  
+कोटिशोऽपि युगपदुदितानां दिनकराणां  
+दीप्तिस्तत्प्रकाशलेशसादृश्यमपि आसादयितुमर्हतीति ॥ १२ ॥
+
+एवमनुत्तरप्रकाशात्मनि -
 </details>
 </details>
 
@@ -236,6 +281,16 @@ excels even this! Further,
 युगपत् at once (simultaneously); उत्थिता arisen; यदि if; भाः splendour;
 सदृशी like; सा that; स्यात् would be; भासः splendour; तस्य of that;
 महात्मनः of the mighty Being (great soul).Commentary Divi here means in the Antariksha or the sky.Mahatma here refers to the great Soul or the mighty Being; the Cosmic Form.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If the effulgence of a thousand suns were to appear in the skies simultaneously, it might compare somewhat with the splendour of the great form.
+</details>
+
+<details><summary>Telang</summary>
+
+If in the heavens, the lustre of a thousand suns burst forth all at once, that would be like the lustre of that mighty one.
 </details>
 </details>
 

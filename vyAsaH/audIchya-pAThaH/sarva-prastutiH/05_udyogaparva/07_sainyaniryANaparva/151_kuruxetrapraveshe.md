@@ -30,6 +30,11 @@ title_full = "151 पाण्डवपक्षके सेनापतिक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Hearing these words of Janardana, king Yudhishthira the Just, of virtuous soul, addressed his brothers in the presence of Kesava and said, 'Ye have heard all that had happened in the court of the assembled Kurus. Ye have also understood the words uttered by Kesava. Ye, best of men, draw up, therefore, my troops now in battle-array in which they are to fight. Here are seven Akshauhinis of troops assembled for our victory. Hear the names of those seven celebrated warriors that would lead those seven Akshauhinis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनार्दनवचः श्रुत्वा धर्मराजो युधिष्ठिरः।  
@@ -104,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are Drupada, and Virata, and Dhristadyumna, and Sikhandin, and Satyaki, Chekitana, and Bhimasena of great energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तासां ये पतयः सप्त विख्यातास्तान् निबोधत।  
@@ -156,6 +166,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those heroes will be the leaders of my troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +340,17 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them are conversant with the Vedas. Endued with great bravery, all of them have practised excellent vows. Possessed of modesty, all of them are conversant with policy, and accomplished in war. Well-skilled in arrows and weapons, all of them are competent in the use of every kind of weapon. Tell us now, O Sahadeva, O son of Kuru's race, who that warrior, is conversant with all kinds of battle-array, that may become the leader of these seven and may also withstand in battle Bhishma who is like unto a fire having arrows for its flames. Give us thy own opinion, O tiger among men, as who is fit to be our generalissimo.'
+
+"Sahadeva said, 'Closely related to us, sympathising with us in our distress, endued with great might, conversant with every virtue, skilled in weapons, and irresistible in battle, the mighty king of the Matsyas, Virata, relying upon whom we hope to recover our share of the kingdom, will be able to bear in battle both Bhishma and all those mighty car-warriors.'
+
+"Vaisampayana continued, 'After Sahadeva had said this, eloquent Nakula then said these words, 'He that in years, in knowledge of scriptures, in perseverance, in family and birth, is respectable; he that is endued with modesty, strength, and prosperity; he that is well-versed in all branches of learning; he that studied the science of weapons (with the sage Bharadwaja); he, who is irresistible and firmly devoted to truth; he that always challenges Drona and mighty Bhishma; he that belongs to one of the foremost of royal houses; he that is a famous leader of hosts; he that resembles a tree of hundred branches in consequence of sons and grandsons that surround him; that king, who, with his wife, performed, moved by wrath, the austerest of penances for the destruction of Drona; that hero, who is an ornament of assemblies; that bull among monarchs who always cherishes us like a father; that father-in-law of ours, Drupada, should be our generalissimo. It is my opinion that he will be able to withstand both Drona and Bhishma rushing to battle, for that king is the friend of Angira's descendant Drona and is conversant with celestial weapons.'
+
+'After the two sons of Madri had thus expressed their individual opinions, Vasava's son, Savyasachin, who was equal to Vasava himself, said these words, 'This celestial person of the hue of fire and endued with mighty arms, who sprang into life through the power of ascetic penances and the gratification of sages; who issued from the sacrificial fire-hole armed with bow and sword, accoutred in armour of steel, mounted on a car unto which were yoked excellent steeds of the best breed, and the clatter of whose car-wheels was as deep as the roar of mighty masses of clouds; this hero endued with that energy and strength and resembling the very lion in his frame of body and prowess, and possessed of leonine shoulders, arms, chest, and voice like the lion's roar; this hero of great effulgence; this warrior of handsome brows, fine teeth, round cheeks, long arms, of stout make, excellent thighs, large expansive eyes, excellent legs, and strong frame; this prince who is incapable of being penetrated by weapons of any kind, and who looks like an elephant with rent temples; this Dhrishtadyumna, truthful in speech, and with passions under control, was born for the destruction of Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽयं तपःप्रभावेण ऋषिसंतोषणेन च।  
@@ -376,6 +402,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is this Dhrishtadyumna, I think, that will be able to bear Bhishma's arrows which strike with the vehemence of the thunderbolt and look like snakes with blazing mouths, which resemble the messengers of Yama in speed, and fall like flames of fire (consuming everything they touch), and which were borne before by Rama alone in battle. I do not, O king, see the man except Dhrishtadyumna, who is able to withstand Bhishma of great vows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +597,15 @@ _युधिष्ठिर बोले—_ तात! धर्मात्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is just what I think. Endued with great lightness of hand and conversant with all the modes of warfare, accoutred in coat of mail that is incapable of being penetrated by weapons, this handsome hero, resembling the leader of a herd of elephants, is according to my opinion, fit to be our generalissimo.'
+
+"Bhima then said, 'That son of Drupada, Sikhandin, who is born for the destruction of Bhishma, as is said, 'O king, by the sages and Siddhas assembled together, whose form on the field of battle, while displaying celestial weapons, will be seen by men to resemble that of the illustrious Rama himself, I see not, O king, the person who is able to pierce with weapons that Sikhandin, when he is stationed for battle on his car, accoutred in mail. Except the heroic Sikhandin, there is no other warrior who is able to slay Bhishma in single combat. It is for this, O king, that I think Sikhandin is fit to be our generalissimo.'
+
+"Yudhishthira said, 'O sire, the strength and weakness, might and feebleness, of everything in the universe, and the intentions of every person here, are well-known to virtuous Kesava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रवीतु वदतां श्रेष्ठो निशा समभिवर्तते।  
@@ -600,6 +640,11 @@ _युधिष्ठिर बोले—_ तात! धर्मात्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Skilled or unskilled in weapons, old or young, let him be the leader of my forces, who may be indicated by Krishna of Dasarha's race. Even he is the root of our success or defeat. In him are our lives, our kingdom, our prosperity and adversity, our happiness and misery. Even he is the Ordainer and Creator. In him is established the fruition of our desires. Let him, therefore, be the leader of our host, who may be named by Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा धर्मराजस्य धीमतः।  
@@ -627,6 +672,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let that foremost of speakers say, for the night approacheth. Having selected our leader, worshipped our weapons with offerings of flowers and perfumes, we will, at day-break, under Krishna's orders march to the field of battle!'
+
+"Vaisampayana continued, 'Hearing these words of the intelligent king, Yudhishthira the Just, the lotus-eyed Krishna said, eyeing Dhananjaya, the white, O king, I fully approve of all those powerful warriors whom ye have named for becoming the leaders of thy troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -685,6 +737,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them are competent to withstand thy foes. Indeed, they can frighten Indra himself in great battle, let alone the covetous and wicked-minded sons of Dhritarashtra. O thou of mighty arms, for thy good I made great efforts to prevent the battle by bringing about peace. By that we have been freed from the debt we owed to virtue. Fault-finding persons will not be able to reproach us for anything.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतास्त्रं मन्यते बाल आत्मानमविचक्षणः।  
@@ -708,6 +765,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Foolish Duryodhana, destitute of understanding, regardeth himself as skilled in weapons, and though really weak thinketh himself to be possessed of strength. Array thy troops soon, for slaughter is the only means by which they can be made to yield to our demands. Indeed, the sons of Dhritarashtra will never be able to keep their ground when they will behold Dhananjaya with Yuyudhana as his second, and Abhimanyu, and the five sons of Draupadi, and Virata, and Drupada, and the other kings of fierce prowess,--all lords of Akshauhinis. Our army is possessed of great strength, and is invincible and incapable of being withstood. Without doubt, it will slay the Dhartarashtra host. As regards our leader, I would name that chastiser of foes, Dhrishtadyumna.'"
+
+"Vaisampayana said, 'When Krishna had said this, all the monarchs there were filled with joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +836,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the shout sent forth by those delighted kings was tremendous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते तु कृष्णेन सम्प्राहृष्यन्नरोत्तमाः ॥ ४९ ॥  
@@ -826,6 +895,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the troops began to move about with great speed, saying, 'Draw up, Draw up.' And the neighing of steeds and roars of elephants and the clatter of car-wheels and the blare of conchs and the sound of drums, heard everywhere, produced a tremendous din.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदुग्रं सागरनिभं क्षुब्धं बलसमागमम्।  
@@ -852,6 +926,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And teeming with cars and foot-soldiers and steeds and elephants, that invincible host of the marching Pandavas moving hither and thither, donning their coats of mail, and uttering their war-cries, looked like the impetuous current of the Ganga when at its full, agitated with fierce eddies and waves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -880,6 +959,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in the van of that host marched Bhimasena, and the two sons of Madri encased in their coats of mail, and Subhadra's son and the five sons of Draupadi and Dhrishtadyumna of Prishata's race. And the Prabhadrakas and the Panchalas marched behind Bhimasena. And the din made by the marching hosts, filled with joy, was like unto the roars of the deep when the tide is highest on the day of the new moon. Indeed, the tumult was such that it seemed to reach the very heavens.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -910,6 +994,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And capable of breaking hostile ranks, those warriors cased in armour marched thus, filled with joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शब्दः समभवत् समुद्रस्येव पर्वणि।  
@@ -929,6 +1018,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Kunti's son, king Yudhishthira, amongst them marched, taking with him the cars and other vehicles for transport, the food-stores and fodder, the tents, carriages, and draught-cattle, the cash-chests, the machines and weapons, the surgeons and physicians, the invalids, and all the emaciated and weak soldiers, and all the attendants and camp-followers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -995,6 +1089,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And truthful Draupadi, the princess of Panchala, accompanied by the ladies of the household, and surrounded by servants and maids, remained at Upaplavya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपप्लव्ये तु पाञ्चाली द्रौपदी सत्यवादिनी।  
@@ -1014,6 +1113,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And causing their treasure and ladies to be guarded by bodies of soldiers, some of whom were placed as permanent lines of circumvallation and some ordered to move about at a distance from this line, the Pandavas set out with their mighty host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1039,6 +1143,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having made presents of kine and gold to the Brahmanas, who walked around them and uttered blessings, the sons of Pandu commenced the march on their cars decked with jewels.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1066,6 +1175,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the princes of Kekaya, and Dhrishtaketu, and the son of the king of the Kasis, and Srenimat, and Vasudana, and the invincible Sikhandin, all hale and hearty, cased in armour and armed with weapons and decked with ornaments, marched behind Yudhishthira, keeping him in their centre.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1099,6 +1213,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in the rear, were Virata, Yajnasena's son of the Somaka race (Dhrishtadyumna), Susarman, Kuntibhoja, Dhrishtadyumna's sons, forty thousand cars, five times as much cavalry, infantry ten times more numerous (than the last), and sixty thousand elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जघनार्धे विराटश्च याज्ञसेनिश्च सौमकिः।  
@@ -1126,6 +1245,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Anadhrishti, and Chekitana and Dhrishtaketu and Satyaki all marched, surrounding Vasudeva and Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाधृष्टिश्चेकितानो धृष्टकेतुश्च सात्यकिः ।  
@@ -1145,6 +1269,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And reaching the field of Kurukshetra with their forces in battle-array, those smiters, the sons of Pandu, looked like roaring bulls. And entering the field, those chastisers of foes blew their conchs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1166,6 +1295,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vasudeva and Dhananjaya also blew their conchs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽवगाह्य कुरुक्षेत्रं शङ्खान् दध्मुररिंदमाः।  
@@ -1185,6 +1319,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hearing the blare of the conch called Panchajanya, which resembled the roll of the thunder, all the warriors (of the Pandava army) were filled with joy. And the leonine roars of those warriors, endued with lightness of hand and speed of motion, mingling with the blare of conchs and beat of Drums, made the whole earth, the welkin, and the oceans resound therewith.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

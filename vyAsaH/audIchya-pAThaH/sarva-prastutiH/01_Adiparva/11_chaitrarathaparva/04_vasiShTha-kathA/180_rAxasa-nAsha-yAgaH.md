@@ -62,6 +62,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Gandharva continued, 'The Brahmana sage (Parasara) thus addressed by the illustrious Vasishtha restrained his wrath from destroying the worlds. But the Rishi Parasara endued with great energy--the son of Saktri--the foremost of all persons acquainted with the Vedas--performed a grand Rakshasa sacrifice. And remembering the slaughter of (his father) Saktri, the great Muni began to consume the Rakshasas, young and old, in the sacrifice he performed. And Vasishtha did not restrain him from this slaughter of the Rakshasa, from the determination of not obstructing this second vow (of his grandson). And in that sacrifice the great Muni Parasara sat before three blazing fires, himself like unto a fourth fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईजे च स महातेजाः सर्ववेदविदां वरः।  
@@ -81,6 +86,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Saktri, like the Sun just emerging from the clouds, illuminated the whole firmament by that stainless sacrifice of his into which large were the libations poured of clarified butter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +112,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 4–7)</summary>
+
+Then Vasishtha and the other Rishis regarded that Muni blazing with his own energy as if he were the second Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि तं वारयामास वसिष्ठो रक्षसां वधात्।  
@@ -116,6 +131,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 मा भाङ्क्षं न नाशयेयम् ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्वितीयामस्य मा जघ्न इत्यत्र अस्य पराशरस्य द्वितीयां लोकसंहार कालीनप्रतिज्ञोत्तरकालीनां स्वपितृद्रोहिराक्षससंहारप्रतिज्ञां मा जघ्ने न हन्मि । कर्तरि लिट् आत्मनेपदे उत्तमपुरुषस्य रूपमिदम् ।
 </details>
 </details>
 
@@ -192,6 +212,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the great Rishi Atri of liberal soul desirous of ending that sacrifice, an achievement highly difficult for others,--came to that place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परमदुष्प्रापमन्यैर्ऋषिरुदारधीः ।  
@@ -218,6 +243,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there also came, O thou slayer of all foes, Pulastya and Pulaha, and Kratu the performer of many great sacrifices, all influenced by the desire of saving the Rakshasas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा पुलस्त्यः पुलहः क्रतुश्चैव महाक्रतुः।  
@@ -238,6 +268,13 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O thou bull of the Bharata race, Pulastya then, seeing that many Rakshasas had already been slain, told these words unto Parasara that oppressor of all enemies:
+
+'There is no obstruction, I hope, to this sacrifice of thine, O child! Takest thou any pleasure, O child, in this slaughter of even all those innocent Rakshasas that know nothing of thy father's death. It behoveth thee not to destroy any creatures thus. This, O child, is not the occupation of a Brahmana devoted to asceticism. Peace is the highest virtue. Therefore, O Parasara, establish thou peace. How hast thou, O Parasara, being so superior, engaged thyself in such a sinful practice?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुलस्त्यस्तु वधात् तेषां रक्षसां भरतर्षभ।  
@@ -257,6 +294,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 11–12)</summary>
+
+It behoveth not thee to transgress against Saktri himself who was well-acquainted with all rules of morality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +351,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 13–14)</summary>
+
+It behoveth not thee to extirpate any creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शम एव परो धर्मस्तमाचर पराशर।  
@@ -349,6 +396,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 शक्तिं चेति । पुत्रदोषेण पिता नश्यतीत्युक्तम् ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शक्तिनं चापि धर्मज्ञम् इत्यत्र शक्तेः शक्तीत्यपि नामास्तीति ज्ञेयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -358,6 +410,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O descendant of Vasishtha's race, that which befell thy father was brought about by his own curse. It was for his own fault that Saktri was taken hence unto heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +431,12 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 शापात् शक्तिना शप्तो राजा शक्तिमेव भक्षितवान् अतः शक्तेरेवायमपराधो न रक्षसामित्यर्थः ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शापाद्धि शक्तेर्वासिष्ठ इत्यत्र तदा स्वस्य मार्गाप्रदानसमये कल्माषपादं प्रति पुरुषादो भवेति शापे शक्तेरपि पुरुषत्वान्नृपतिस्तमेव भक्षितवान् । हे धीमन् पराशर त्वयैव केचिद्राक्षसाः सत्रेण निहताः ।  
+अतस्तव पितरस्ते ऋषयः अशक्ता न हि । तस्मात् स्वंतपसा तव पितरि शापं स्वभक्षणसमये त्वमेव नष्टो भवेरिति शापं न कुर्वति सति तदा तद्रक्षः यान् मुनीन् भक्षयते ते मुनयः वागस्त्रात् नरवारणा हि नरान् वारयन्तीति नरवारणाः । पुरुषादो भवेति प्राक् शक्तिना कल्माषपादस्य शापे दत्तेऽपि न तेन पुरुषा भक्षिताः । किन्तु विश्वामित्रप्रेषितरक्षसैव भक्षिताः । अतस्तत्र स्वस्य हिंसादोषाभावात् कशाताडनदुःखमूर्च्छितस्तं शापं दैववशाद्दत्तवान् । इह तु त्वं मे नष्टो भवेति शापे साक्षात् स्वस्यैव हिंसादोषप्राप्तेः शक्तिरपि न शशाप । तदनुजाश्च वसिष्ठपुत्रा न शेपुरिति हृदयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -383,6 +446,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Muni, no Rakshasa was capable of devouring Saktri; he himself provided for his own death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +471,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Parasara, Viswamitra was only a blind instrument in that matter. Both Saktri and Kalmashapada, having ascended to heaven are enjoying great happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +502,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, the other sons also of the great Rishi Vasishtha who were younger than Saktri, are even now enjoying themselves with the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च शक्त्यवराः पुत्रा वसिष्ठस्य महामुने।  
@@ -451,6 +529,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O child, O offspring of Vasishtha's son, thou hast also been, in this sacrifice, only an instrument in the destruction of these innocent Rakshasas. O, blest be thou! Abandon this sacrifice of thine. Let it come to an end.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमेतद् वसिष्ठस्य विदितं वै महामुने।  
@@ -470,6 +553,13 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 मुञ्च त्यज ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्षमावन्तम् इत्यत्र मुनिः देहं क्षमावन्तं कृत्वा अहं मन्युं शत्रुङ्कारजनितं कोपमेव ध्रुवं दहेदिति मत्वा शक्तौ शापं न कुर्वति सति ततः अनन्तरम् आत्मनैव स्वहन्तरि क्षमाकरणाख्यात्मापराधेनैव आत्मनः तेन राक्षसेन तदा मृत्युः मरणमभवदित्यन्वयः ।
+
+रक्षसां च समुच्छेद इत्यत्र एष यागः तपस्विनां रक्षसां च समुच्छेदः । यागरक्षसाह्वाने राक्षसयोनौ जातानां सञ्जीवानामपि आगमनेन नाशः स्यादिति भावः । ॥ इति द्वात्रिंशदधिकशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -484,6 +574,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Gandharva continued, 'Thus addressed by Pulastya, as also by the intelligent Vasishtha, that mighty Muni--the son of Saktri then brought that sacrifice to an end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +599,11 @@ _गन्धर्व कहता है—_ अर्जुन! पुलस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 22–23)</summary>
+
+And the Rishi cast the fire that he had ignited for the purpose of the Rakshasas' sacrifice into the deep woods on the north of the Himavat. And that fire may be seen to this day consuming Rakshasas and trees and stones in all seasons.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

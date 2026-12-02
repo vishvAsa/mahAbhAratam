@@ -29,6 +29,11 @@ title_full = "089 विभिन्न नक्षत्रोंमें श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Listen to me, O Yudhishthira, as I tell thee what those optional Sraddhas are that should be performed under the different constellations and that were first spoken of by Yama unto king Sasavindu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमस्तु यानि श्राद्धानि प्रोवाच शशबिन्दवे।  
@@ -53,6 +58,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man who always performs the Sraddha under the constellation Krittika is regarded as performing a sacrifice after establishing the sacred fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such a person, freed from fear, ascends to heaven with his children. He that is desirous of children should perform the Sraddha under the constellation Rohini, while he that is desirous of energy should do it under the constellation Mrigasiras. By performing the Sraddha under the constellation Ardra, a man becomes the doer of fierce deeds. A mortal, by performing the Sraddha under Punarvasu, makes such again by agriculture. The man that is desirous of growth and advancement should perform the Sraddha under Pushya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनकामो भवेन्मर्त्यः कुर्वन् श्राद्धं पुनर्वसौ।  
@@ -120,6 +135,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By doing it under the constellation Aslesha one begets heroic children. By doing it under the Maghas one attains to pre-eminence among kinsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्लेषायां ददच्छ्राद्धं धीरान् पुत्रान् प्रजायते।  
@@ -139,6 +159,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By doing it under the prior Phalgunis, the doer of it becomes endued with good fortune. By doing the Sraddha under the later Phalgunis one attains to many children; while by performing it under Hasta, one attains to the fruition of one's wishes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +189,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By performing it under the constellation Chitra one obtains children endued with great beauty. By doing it under the constellation Swati, one makes much profit by trade.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +221,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man that desires children acquires the fruition of his wish by performing the Sraddha under the constellation Visakha. By doing it under Anuradha one becomes a king of kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुपुत्रो विशाखासु पुत्रमीहन् भवेन्नरः।  
@@ -210,6 +245,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By making offerings in honour of the Pitris under the constellation Jyeshtha with devotion and humility, one attains to sovereignty, O foremost one of Kuru's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +291,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By doing the Sraddha under Mula one attains to health, and by doing it under the prior Ashadha, one acquires excellent fame. By performing it under the later Ashadha one succeeds in roving over the whole world, freed from every sorrow. By doing it under the constellation Abhijit one attains to high knowledge. By doing it under Sravana one, departing from this world, attains to a very high end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्राद्धं त्वभिजिता कुर्वन्‌ भिषक्‌सिद्धिमवाप्नुयात्।  
@@ -277,6 +322,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man that performs the Sraddha under the constellation Dhanishtha becomes the ruler of a kingdom. By doing it under the constellation presided over by Varuna (viz., Satabhisha), one attains to success as a physician.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्यभागी धनिष्ठायां भवेत नियतं नरः।  
@@ -302,6 +352,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By performing the Sraddha under the constellation of the prior Bhadrapada one acquires large property in goats and sheep; while by doing it under the later Bhadrapada one acquires thousands of kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वप्रोष्ठपदाः कुर्वन् बहून् विन्दत्यजाविकान्।  
@@ -322,6 +377,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By performing the Sraddha under the constellation Revati one acquires much wealth in utensils of white brass and copper. By doing it under Aswini one acquires many steeds, while under Bharani one attains to longevity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुकुप्यकृतं वित्तं विन्दते रेवतीं श्रितः।  
@@ -341,6 +401,15 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listening to these ordinances about the Sraddha, king Sasavindu acted accordingly, and succeeded in easily subjugating and ruling the whole earth.'" [^g13_13_89_1_n1] [^g13_13_89_1_n2]
+
+[^g13_13_89_1_n1]: All religious acts are either nitya or kamya. The former imply acts that are obligatory and by doing which no particular merit is acquired but by not doing which sin is incurred. The latter imply those optional acts which, if done, produce merit but which, if omitted, leads to no sin.
+
+[^g13_13_89_1_n2]: Literally, 'set in motion a body of kings,' i.e., become an Overlord."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

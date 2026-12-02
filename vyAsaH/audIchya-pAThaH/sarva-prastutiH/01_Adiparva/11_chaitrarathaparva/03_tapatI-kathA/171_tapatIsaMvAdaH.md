@@ -90,6 +90,11 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 3–18)</summary>
+
+(Chaitraratha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाबभाषे कल्याणी वाचा मधुरया नृपम्।  
@@ -312,6 +317,11 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Gandharva continued, 'When that maiden disappeared, that feller of hostile ranks deprived of his senses by Kama (concupiscence) himself fell down on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धर्वेण विवाहेन मामुपेहि वराङ्गने।  
@@ -342,6 +352,11 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 20–21)</summary>
+
+And as the monarch fell down, that maiden of sweet smiles and prominent and round hips appeared again before him, and smiling sweetly, said unto that perpetuator of Kuru's race these honeyed words, 'Rise, rise, O chastiser of foes!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +393,11 @@ _तपतीने कहा—_ राजन्! मैं ऐसी कन्
 
 भूयः अधिकम् अहरः हृतवानसि ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यथा हि ते मया प्राणाः सम्भृताश्च नरेश्वर । दर्शनादेव भूयस्त्वं तथा प्राणान् ममाहर इत्यत्र यथा दर्शनात् (एव) ते प्राणा मया सम्भृताः तथा मम प्राणान् त्वमपि आहर रक्ष । त्वद्गतकामोत्कर्पेण मरणाभावेऽपि पितुराज्ञोल्लङ्घने सति ममापि मरणं स्यात् । अतः पितुराज्ञां सम्पादयेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -389,6 +409,11 @@ _तपतीने कहा—_ राजन्! मैं ऐसी कन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 22–24)</summary>
+
+Blest be thou; it behoveth thee not, O tiger among kings, to lose thy reason, a celebrated man as thou art in the world.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +469,11 @@ _तपतीने कहा—_ राजन्! मैं ऐसी कन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 25–26)</summary>
+
+Addressed in these honeyed words, the king opened his eyes and saw before him that selfsame girl of swelling hips.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

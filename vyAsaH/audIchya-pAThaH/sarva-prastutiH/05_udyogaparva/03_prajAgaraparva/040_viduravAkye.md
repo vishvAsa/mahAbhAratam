@@ -31,6 +31,11 @@ title_full = "040 धर्मकी महत्ताका प्रतिप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vidura said, 'Worshipped by the good and abandoning pride, that good man who pursueth his objects without outstepping the limits of his power, soon succeedeth in winning fame, for they that are good, when gratified with a person, are certainly competent to bestow happiness on him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽभ्यर्चितः सद्भिरसज्जमानः  
@@ -87,6 +92,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that forsaketh, of his own accord, even a great object owing to its being fraught with unrighteousness, liveth happily, casting off all foes, like a snake that hath cast off its slough. A victory gained by an untruth, deceitful conduct towards the king, and insincerity of intentions expressed before the preceptor,--these three are each equal to the sin of slaying a Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनृते च समुत्कर्षो राजगामि च पैशुनम्।  
@@ -111,6 +121,13 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Excessive envy, death, and boastfulness, are the causes of the destruction of prosperity. Carelessness in waiting upon preceptor, haste, and boastlessness, are the three enemies of knowledge. Idleness, inattention, confusion of the intellect, restlessness, gathering for killing time, haughtiness, pride, and covetous ness,--these seven constitute, it is said, the faults of students in the pursuit of learning. How can they that desire pleasure have knowledge? Students, again, engaged in the pursuit of learning, cannot have pleasure. Votaries of pleasure must give up knowledge, and votaries of knowledge must give up pleasure. Fire is never gratified with fuel (but can consume any measure thereof). The great ocean is never gratified with the rivers it receives (but can receive any number of them).
+
+Death is never gratified even with entire living creatures. A beautiful woman is never gratified with any number of men (she may have).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +213,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, hope killeth patience; Yama killeth growth; anger killeth prosperity; miserliness killeth fame; absence of tending killeth cattle; one angry Brahmana destroyeth a whole kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाग्निस्तृप्यति काष्ठानां नापगानां महोदधिः।  
@@ -224,6 +246,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let goats, brass, silver, honey, antidotes of poison, birds, Brahmanas versed in the Vedas, old relatives, and men of high birth sunk in poverty, be always present in thy house.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +304,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, Manu hath said that goats, bulls, sandal, lyres, mirrors, honey, clarified butter, iron, copper, conch-shells, salagram (the stony-image of Vishnu with gold within) and gorochana should always be kept in one's house for the worship of the gods. Brahmanas, and guests, for all those objects are auspicious.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +380,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sire, I would impart to thee another sacred lesson productive of great fruits, and which is the highest of all teachings, viz., virtue should never be forsaken from desire, fear, or temptation, nay, nor for the sake of life itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाबलान् पश्य महानुभावान्  
@@ -371,6 +408,13 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Virtue is everlasting; pleasure and pain are transitory; life is, indeed, everlasting but its particular phases are transitory. Forsaking those which are transitory, betake thyself to that which is everlasting, and let contentment be thine, for contentment is the highest of all acquisitions.
+
+Behold, illustrious and mighty kings, having ruled lands abounding with wealth and corn, have become the victims of the Universal Destroyer, leaving behind their kingdoms and vast sources of enjoyment. The son brought up with anxious care, when dead, is taken up and carried away by men (to the burning ground).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +466,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With the dishevelled hair and crying piteously, they then cast the body into the funeral pyre, as if it were a piece of wood. Others enjoy the deceased's wealth, while birds and fire feast on the elements of his body. With two only he goeth to the other world, viz., his merits and his sins which keep him company.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +525,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Throwing away the body, O sire, relatives, friends, and sons retrace their steps, like birds abandoning trees without blossoms and fruits. The person cast into the funeral pyre is followed only by his own acts. Therefore, should men carefully and gradually earn the merit of righteousness. In the world above this, and also in that below this, there are regions of great gloom and darkness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माल्लोकादूर्ध्वममुष्य चाधो  
@@ -511,6 +565,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know, O king, that those are regions where the senses of men are exceedingly afflicted. Oh, let not any of those places to thine. Carefully listening to these words, if thou canst act according to them, thou wilt obtain great fame in this world of men, and fear will not be thine here or hereafter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं वचः शक्ष्यसि चेद् यथाव-  
@@ -539,6 +598,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, the soul is spoken of as a river; religious merit constitutes its sacred baths; truth, its water; self-control, its banks; kindness, its waves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +664,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that is righteous purifieth himself by a bath therein, for the soul is sacred, and the absence of desire is the highest merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञावृद्धं धर्मवृद्धं स्वबन्धुं  
@@ -649,6 +718,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, life is a river whose waters are the five senses, and whose crocodiles and sharks are desire and anger. Making self-control thy raft, cross thou its eddies which are represented by repeated births! Worshipping and gratifying friends that are eminent in wisdom, virtue, learning, and years, he that asketh their advice about what he should do and should not do, is never misled. One should restrain one's lust and stomach by patience; one's hands and feet by one's eyes; one's eyes and ears by one's mind; and one's mind and words by one's acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्योदकी नित्ययज्ञोपवीती  
@@ -677,6 +751,15 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Brahmana who never omitteth to perform his ablutions, who always weareth his sacred thread, who always attendeth to the study of the Vedas, who always avoideth food that is unclean, who telleth the truth and performeth acts in honour of his preceptor, never falleth off from the region of Brahma. Having studied the Vedas, poured libations into fire, performed sacrifices, protected subjects, sanctified his soul by drawing weapons for protecting kine and Brahmanas, and died on the field of battle, the Kshatriya attaineth to heaven. Having studied the Vedas, and distributed in proper time, his wealth among Brahmanas, Kshatriyas, and his own dependents, and inhaled the sanctified smoke of the three kinds of fires, the Vaisya enjoyeth heavenly bliss in the other world.
+
+Having properly worshipped Brahmanas, Kshatriyas, and Vaisayas in due order, and having burnt his sins, by gratifying them, and then peacefully casting off his body, the Sudra enjoyeth the bliss of heaven. The duties of the four orders are thus set forth before thee. Listen now to the reason of my speech as I discourse it. Yudhishthira, the son of Pandu, is falling off from the duties of the Kshatriya order. Place him, therefore, O king, in a position to discharge the duties of kings.'
+
+"Dhritarashtra said, It is even so as thou always teachest me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -800,6 +883,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O amiable one, my heart also inclineth that very way of which thou tellest me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतद् यथा त्वं मामनुशाससि नित्यदा।  
@@ -825,6 +913,11 @@ _धृतराष्ट्रने कहा—_ विदुर! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Although, however, I incline in my mind towards the Pandavas even as thou teachest me to do, yet as soon as I come in contact with Duryodhana it turneth off in a different way.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु बुद्धिः कृताप्येवं पाण्डवान् प्रति मे सदा।  
@@ -844,6 +937,11 @@ _धृतराष्ट्रने कहा—_ विदुर! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No creature is able to avert fate. Indeed, Destiny, I think, is certain to take its course; individual exertion is futile.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

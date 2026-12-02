@@ -43,6 +43,11 @@ title_full = "046 उर्वशीका कामपीड़ित होक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, 'Having thus sent away the Gandharva successful in his mission, Urvasi of luminous smiles, moved by the desire of possessing Phalguna, took a bath. And having performed her ablutions, she decked herself in charming ornaments and splendid garlands of celestial odour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विसृज्य गन्धर्वं कृतकृत्यं शुचिस्मिता।  
@@ -79,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And inflamed by the god of love, and her heart pierced through and through by the shafts shot by Manmatha keeping in view the beauty of Arjuna, and her imagination wholly taken up by the thoughts of Arjuna, she mentally sported with him on a wide and excellent bed laid over with celestial sheets. And when the twilight had deepened and the moon was up, that Apsara of high hips sent out for the mansions of Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नानालंकरणैर्हृद्यैर्गन्धमाल्यैश्च सुप्रभैः ।  
@@ -99,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 रूपेण सौन्दर्येण ॥२॥
 
 रमन्ती रमयन्ती ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्नानालङ्कारनेपथ्यैः इत्यत्र ऽआकल्पवेषौ नेपथ्यम्ऽ इत्यभिधानात् अलङ्कारैः वस्त्रालङ्कारैः नेपथ्यैः भूषणैः ।
 </details>
 </details>
 
@@ -129,6 +144,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in that mood and with her crisp, soft and long braids decked with bunches of flowers, she looked extremely beautiful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -161,6 +181,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With her beauty and grace, and the charm of the motions of her eye-brows and of her soft accents, and her own moon like face, she seemed to tread, challenging the moon himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रूक्षेपालापमाधुर्यैः कान्त्या सौम्यतयापि च।  
@@ -192,6 +217,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as she proceeded, her deep, finely tapering bosoms, decked with a chain of gold and adorned with celestial unguents and smeared with fragrant sandal paste, began to tremble. And in consequence of the weight of her bosoms, she was forced to slightly stoop forward at every step, bending her waist exceedingly beautiful with three folds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्याङ्गरागौ सुमुखौ दिव्यचन्दनरूषितौ ।  
@@ -202,6 +232,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 चलते समय सुन्दर हारोंसे विभूषित उर्वशीके उठे हुए स्तन जोर-जोरसे हिल रहे थे। उनपर दिव्य अंगराग लगाये गये थे। उनके अग्रभाग अत्यन्त मनोहर थे। वे दिव्य चन्दनसे चर्चित हो रहे थे॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ववल्गतुः चकम्पाते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -211,6 +246,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And her loins of faultless shape, the elegant abode of the god of love, furnished with fair and high and round hips and wide at their lower part as a hill, and decked with chains of gold, and capable of shaking the saintship of anchorites, being decked with thin attire, appeared highly graceful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +273,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And her feet with fair suppressed ankles, and possessing flat soles and straight toes of the colour of burnished copper and dorsum high and curved like tortoise back and marked by the wearing of ornaments furnished with rows of little bells, looked exceedingly handsome.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +318,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 उसके दोनों चरणोंके गुल्फ (टखने) मांससे छिपे हुए थे। उसके विस्तृत तलवे और अँगुलियाँ लाल रंगकी थीं। वे दोनों पैर कछुएकी पीठके समान ऊँचे होनेके साथ ही घुँघुरुओंके चिह्नसे सुशोभित थे॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गूढगुल्फशिरौ पादौ इत्यत्र ऽनाडी तु धमनिः शिराऽ इत्यभिधानात् गूढा गुल्फयोः शिरा नाडी ययोस्तौ । किङ्किणीकिणौ इत्यत्र किङ्किणीनां सङ्घर्षणात् व्रणाकाररक्तरेखावन्तौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -283,6 +333,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And exhilarated with a little liquor which she had taken, and excited by desire, and moving in diverse attitudes and expressing a sensation of delight, she looked more handsome than usual.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सीधुपानेन चाल्पेन तुष्ट्याथ मदनेन च।  
@@ -292,6 +347,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह अल्प सुरापानसे, संतोषसे, कामसे और नाना प्रकारकी विलासिताओंसे युक्त होनेके कारण अत्यन्त दर्शनीय हो रही थी॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शीधुपानेन इत्यत्र ऽमैरेयमासवः शीधुःऽ इत्यभिधानात् अल्पेन शीधुपानेन मद्यपानेन ।
 </details>
 </details>
 
@@ -304,6 +364,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And though heaven abounded with many wonderful objects, yet when Urvasi proceeded in this manner, the Siddhas and Charanas and Gandharvas regarded her to be the handsomest object they had cast their eyes upon. And the upper half of her body clad in an attire of fine texture and cloudy hues, she looked resplendent like a digit of the moon in the firmament shrouded by fleecy clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +400,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And endued with the speed of the winds or the mind, she of luminous smiles soon reached the mansion of Phalguna, the son of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्राप्ता क्षणेनैव मनःपवनगामिनी।  
@@ -356,6 +426,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O best of men, Urvasi of beautiful eyes, having arrived at the gate of Arjuna's abode, sent word through the keeper in attendance. And (on receiving permission), she soon entered that brilliant and charming palace. But, O monarch, upon beholding her at night in his mansion, Arjuna, with a fearstricken heart, stepped up to receive her with respect and as soon as he saw her, the son of Pritha, from modesty, closed his eyes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +479,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And saluting her, he offered the Apsara such worship as is offered unto a superior. And Arjuna said, 'O thou foremost of the Apsaras, I reverence thee by bending my head down. O lady, let me know thy commands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवादये त्वां शिरसा प्रवराप्सरसां वरे।  
@@ -423,6 +503,13 @@ _अर्जुन बोले—_ देवि! श्रेष्ठ अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I wait upon thee as thy servant.'"
+
+Vaisampayana continued, 'Hearing these words of Phalguna, Urvasi became deprived of her senses. And she soon represented unto Arjuna all that had passed between her and the Gandharva, Chitrasena.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +535,11 @@ _अर्जुन बोले—_ देवि! श्रेष्ठ अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she said, 'O best of men, I shall tell thee all that hath passed between me and Chitrasena, and why I have come hither.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +570,11 @@ _उर्वशीने कहा—_ पुरुषोत्तम! चि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On account of thy coming here, O Arjuna, Mahendra had convened a large and charming assembly, in which celestial festivities were held. Unto that assembly came, O best of men, the Rudras and the Adityas and the Aswins and the Vasus. And there came also numbers of great Rishis and royal sages and Siddhas and Charanas and Yakshas and great Nagas. And, O thou of expansive eyes, the members of the assembly resplendent as fire or the sun or the moon, having taken their seats according to rank, honour, and prowess, O son of Sakra, the Gandharvas began to strike the Vinas and sing charming songs of celestial melody. And, O perpetuator of the Kuru race, the principal Apsaras also commenced to dance. Then, O son of Pritha, thou hadst looked on me only with a steadfast gaze. When that assembly of the celestials broke, commanded by thy father, the gods went away to their respective places.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +612,15 @@ _उर्वशीने कहा—_ पुरुषोत्तम! चि�
 सर्वाप्सरःसु मुख्यासु प्रनृत्तासु कुरूद्वह।  
 त्वं किलानिमिषः पार्थ मामेकां तत्र दृष्टवान्॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वाप्सरस्समस्यासु इत्यत्र ऽसमस्या तु समासार्थाऽ इति वचनात् सर्वाप्सरसां गूढार्थकमियोवार्तासु ।
+
+देववारा वरानने इत्यत्र देवानां वाराः चन्द्रादित्यादयः वाराः सङ्केतिता याभिस्ता देववाराः, देवानां वाराङ्गना इत्यर्थः ।
+
+पितरः सोदरा इत्यत्र तपसा इह स्वर्गे आगता इति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -526,6 +632,11 @@ _उर्वशीने कहा—_ पुरुषोत्तम! चि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the principal Apsaras also went away to their abodes, and others also, O slayer of foes, commanded by thy father and obtaining his leave.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +665,11 @@ _उर्वशीने कहा—_ पुरुषोत्तम! चि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was then that Chitrasena sent to me by Sakra, and arriving at my abode. O thou of eyes like lotus leaves, he addressed me, saying, 'O thou of the fairest complexion, I have been sent unto thee by the chief of the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शक्रेण संदिष्टश्चित्रसेनो ममान्तिकम्।  
@@ -574,6 +690,11 @@ _उर्वशीने कहा—_ पुरुषोत्तम! चि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou something that would be agreeable to Mahendra and myself and to thyself also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्कृतेऽहं सुरेशेन प्रेषितो वरवर्णिनि।  
@@ -593,6 +714,11 @@ _उर्वशीने कहा—_ पुरुषोत्तम! चि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of fair hips, seek thou to please Arjuna, who is brave in battle even like Sakra himself, and who is always possessed of magnanimity.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -645,6 +771,11 @@ _उर्वशीने कहा—_ पुरुषोत्तम! चि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even these, O son of Pritha, were his words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वद्‌गुणाकृष्टचित्ताहमनङ्गवशमागता ।  
@@ -669,6 +800,11 @@ _उर्वशीने कहा—_ पुरुषोत्तम! चि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus, O sinless one, commanded by him and thy father also, I come to thee in order to wait upon thee, O slayer of foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +851,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My heart hath been attracted by thy virtues, and am already under the influence of the god of love. And, O hero, even this is my wish, and I have cherished it for ever!"
+
+Vaisampayana continued, "While in heaven, hearing her speak in this strain, Arjuna was overcome with bashfulness. And shutting his ears with his hands, he said, 'O blessed lady, fie on my sense of hearing, when thou speakest thus to me. For, O thou of beautiful face, thou art certainly equal in my estimation unto the wife of a superior. Even as Kunti here even this is my wish, and I have cherished it for ever!"
+
+[Some text is obviously missing here--JBH] of high fortune or Sachi the queen of Indra, art thou to me, O auspicious one, of this there is no doubt!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा कुन्ती महाभागा यथेन्द्राणी शची मम।  
@@ -741,6 +886,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That I had gazed particularly at thee, O blessed one, is true. There was a reason for it. I shall truly tell it to thee, O thou of luminous smiles!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चेक्षितासि विस्पष्टं विशेषेण मया शुभे।  
@@ -762,6 +912,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the assembly I gazed at thee with eyes expanded in delight, thinking, 'Even this blooming lady is the mother of the Kaurava race.' O blessed Apsara, it behoveth thee not to entertain other feelings towards me, for thou art superior to my superiors, being the parent of my race.'"
+
+"Hearing these words of Arjuna, Urvasi answered, saying, 'O son of The chief of the celestials, we Apsaras are free and unconfined in our choice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -817,6 +974,11 @@ _उर्वशीने कहा—_ वीर देवराजनन्द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee not, therefore, to esteem me as thy superior.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूरोर्वंशे हि ये पुत्रा नप्तारो वा त्विहागताः।  
@@ -852,6 +1014,13 @@ _उर्वशीने कहा—_ वीर देवराजनन्द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sons and grandsons of Puru's race, that have come hither in consequence of ascetic merit do all sport with us, without incurring any sin. Relent, therefore, O hero, it behoveth thee not to send me away. I am burning with desire. I am devoted to thee. Accept me, O thou giver of proper respect.'"
+
+"Arjuna replied, 'O beautiful lady of features perfectly faultless, listen. I truly tell thee. Let the four directions and the transverse directions, let also the gods listen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु सत्यं वरारोहे यत् त्वां वक्ष्याम्यनिन्दिते।  
@@ -872,6 +1041,11 @@ _अर्जुनने कहा—_ वरारोहे! अनिन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sinless one, as Kunti, or Madri, or Sachi, is to me, so art thou, the parent of my race, an object of reverence to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा कुन्ती च माद्री च शची चैव ममानघे।  
@@ -891,6 +1065,11 @@ _अर्जुनने कहा—_ वरारोहे! अनिन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Return, O thou of the fairest complexion: I bend my head unto thee, and prostrate myself at thy feet. Thou deservest my worship as my own mother; and it behoveth thee to protect me as a son.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -916,6 +1095,11 @@ _अर्जुनने कहा—_ वरारोहे! अनिन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Thus addressed by Partha, Urvasi was deprived of her senses by wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1006,6 +1190,13 @@ _उर्वशी बोली—_ अर्जुन! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Trembling with rage, and contracting her brows, she cursed Arjuna, saying, 'Since thou disregardest a woman come to thy mansion at the command of thy father and of her own motion--a woman, besides, who is pierced by the shafts of Kama, therefore, O Partha, thou shalt have to pass thy time among females unregarded, and as a dancer, and destitute of manhood and scorned as a eunuch.'"
+
+Vaisampayana continued, "Having cursed Arjuna thus, Urvasi's lips still quivered in anger, herself breathing heavily all the while. And she soon returned to her own abode. And that slayer of foes, Arjuna also sought Chitrasena without loss of time. And having found him, he told him all that had passed between him and Urvasi in the night. And he told Chitrasena everything as it had happened, repeatedly referring to the curse pronounced upon him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनस्त्वरमाणश्चित्रसेनमरिंदमः ।  
@@ -1038,6 +1229,11 @@ _उर्वशी बोली—_ अर्जुन! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Chitrasena also represented everything unto Sakra. And Harivahana, calling his son unto himself in private, and consoling him in sweet words, smilingly said, 'O thou best of beings, having obtained thee, O child, Pritha hath to-day become a truly blessed mother. O mighty-armed one, thou hast now vanquished even Rishis by the patience and self-control.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवेदयच्च शक्रस्य चित्रसेनोऽपि सर्वशः।  
@@ -1049,6 +1245,11 @@ _उर्वशी बोली—_ अर्जुन! तुम्हार�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 चित्रसेनने भी सारी घटना देवराज इन्द्रसे निवेदन की। तब इन्द्रने अपने पुत्र अर्जुनको बुलाकर एकान्तमें कल्याणमय वचनोंद्वारा सान्त्वना देते हुए मुसकराकर उनसे कहा—‘तात! तुम सत्पुरुषोंके शिरोमणि हो, तुम-जैसे पुत्रको पाकर कुन्ती वास्तवमें श्रेष्ठ पुत्रवाली है’॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सुपुत्राध्य पृथा तात इत्यत्र त्वया पृथा कुन्ती सुपुत्रा शोभनपुत्रवती ।
 </details>
 </details>
 
@@ -1062,6 +1263,11 @@ _उर्वशी बोली—_ अर्जुन! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O giver of proper respect, the curse that Urvasi hath denounced on thee will be to thy benefit, O child, and stand thee in good stead. O sinless one, ye will have on earth to pass the thirteenth year (of your exile), unknown to all. It is then that thou shalt suffer the curse of Urvasi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1095,6 +1301,11 @@ _उर्वशी बोली—_ अर्जुन! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having passed one year as a dancer without manhood, thou shalt regain thy power on the expiration of the term.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन नर्तनवेषेण अपुंस्त्वेन तथैव च।  
@@ -1105,6 +1316,12 @@ _उर्वशी बोली—_ अर्जुन! तुम्हार�
 
 ‘नर्तक वेष और नपुंसक भावसे एक वर्षतक इच्छानुसार विचरण करके तुम फिर अपना पुरुषत्व प्राप्त कर लोगे’॥५९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपुंसाऽऽत्म्येन वै भव इत्यत्र आत्म्येन आत्मनः सम्बन्धी आत्म्यः पुमान् भवतीत्यपुमान् तेन अपुंसा वेषेण भव ।  
+कृतवान् शक्रसदन इत्यत्र कृतं सुकृतं तद्वान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1114,6 +1331,11 @@ _उर्वशी बोली—_ अर्जुन! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus addressed by Sakra, that slayer of hostile heroes, Phalguna, experienced great delight and ceased to think of the curse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1135,6 +1357,11 @@ _उर्वशी बोली—_ अर्जुन! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Dhananjaya, the son of Pandu, sported in regions of heaven with the Gandharva Chitrasena of great celebrity."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रसेनेन सहितो गन्धर्वेण यशस्विना।  
@@ -1154,6 +1381,11 @@ _उर्वशी बोली—_ अर्जुन! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The desires of the man that listeneth to this history of the son of Pandu never run after lustful ends.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1177,6 +1409,11 @@ _उर्वशी बोली—_ अर्जुन! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The foremost of men, by listening to this account of the awfully pure conduct of Phalguna, the son of the lord of the celestials, become void of pride and arrogance and wrath and other faults, and ascending to heaven, sport there in bliss."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदममरवरात्मजस्य घोरं  
@@ -1198,6 +1435,11 @@ _उर्वशी बोली—_ अर्जुन! तुम्हार�
 <details><summary>अनुवाद (हिन्दी - समाप्ति) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार श्रीमहाभारत वनपर्वके अन्तर्गत इन्द्रलोकाभिगमनपर्वमें उर्वशीशाप नामक छियालीसवाँ अध्याय पूरा हुआ॥४६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+य इदममरवरात्मजस्य इत्यत्र इदं शापाशङ्कनं धृतिं कामजयं च ।
 </details>
 </details>
 

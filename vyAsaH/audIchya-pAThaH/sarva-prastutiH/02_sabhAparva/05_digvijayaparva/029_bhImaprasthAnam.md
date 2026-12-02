@@ -38,6 +38,11 @@ title_full = "029 भीमसेनका पूर्व दिशाको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--in the meantime, Bhimasena also endued with great energy, having obtained the assent of Yudhishthira the just marched towards the eastern direction. And the tiger among the Bharatas, possessed of great valour and ever increasing the sorrows of his foes, was accompanied by a mighty host with the full complement of elephants and horses and cars, well-armed and capable of crushing all hostile kingdoms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु भीमसेनोऽपि वीर्यवान्।  
@@ -77,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That tiger among men, the son of Pandu, going first into the great country of the Panchalas, began by various means to conciliate that tribe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा नरशार्दूलः पञ्चालानां पुरं महत् ॥ ३ ॥  
@@ -104,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that hero, that bull of the Bharata race, within a short time, vanquished the Gandakas and the Videhas. That exalted one then subjugated the Dasarnas. There in the country of the Dasarnas, the king called Sudharman with his bare arms fought a fierce battle with Bhimasena.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +155,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhimasena, beholding that feat of the illustrious king, appointed the mighty Sudharman as the first in command of his forces.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +205,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Bhima of terrible prowess marched towards the east, causing the earth itself to tremble with the tread of the mighty host that followed him. Then that hero who in strength was the foremost of all strong men defeated in battle Rochamana, the king of Aswamedha, at the head of all his troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +257,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son of Kunti, having vanquished that monarch by performing feats that excelled in fierceness, subjugated the eastern region. Then that prince of the Kuru race, endued with great prowess going into the country of Pulinda in the south, brought Sukumara and the king Sumitra under his sway.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दक्षिणमागम्य पुलिन्दनगरं महत्।  
@@ -251,6 +281,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O Janamejaya, that bull in the Bharata race, at the command of Yudhishthira the just marched against Sisupala of great energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +327,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king of Chedi, hearing of the intentions of the son of Pandu, came out of his city. And that chastiser of all foes then received the son of Pritha with respect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ समेत्य महाराज कुरुचेदिवृषौ तदा।  
@@ -317,6 +357,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O king, those bulls of the Chedi and the Kuru lines, thus met together, enquired after each other's welfare. Then, O monarch, the king of Chedi offered his kingdom unto Bhima and said smilingly,--'O sinless one, upon what art thou bent?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निवेद्य तद् राष्ट्रं चेदिराजो विशाम्पते।  
@@ -337,6 +382,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhima thereupon represented unto him the intentions of king Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य भीमस्तदाऽऽचख्यौ धर्मराजचिकीर्षितम् ।  
@@ -356,6 +406,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhima dwelt there, O king, for thirty nights, duly entertained by Sisupala. And after this he set out from Chedi with his troops and vehicles."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

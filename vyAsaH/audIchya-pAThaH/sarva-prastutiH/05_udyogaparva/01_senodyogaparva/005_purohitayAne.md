@@ -29,6 +29,11 @@ title_full = "005 भगवान् श्रीकृष्णका द्व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Krishna said, 'These worlds are worthy of the chief of the Somaka tribe, and are calculated to promote the interests of Pandu's son of immeasurable strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपन्नमिदं वाक्यं सोमकानां धुरंधरे।  
@@ -53,6 +58,11 @@ _(तत्पश्चात् भगवान्) श्रीकृष्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As we are desirous of adopting a politic course, this is, no doubt, our first duty; a man acting otherwise would be a great fool.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _(तत्पश्चात् भगवान्) श्रीकृष्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But our relationship to both the Kurus and the Pandus is equal, howsoever these two parties may behave with each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +140,11 @@ _(तत्पश्चात् भगवान्) श्रीकृष्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both you and we have been invited here on the occasion of a marriage. The marriage having now been celebrated, let us go home well-pleased. You are the foremost of kings, both in years and learning; and here we all, no doubt are as if your pupils.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवान् वृद्धतमो राज्ञां वयसा च श्रुतेन च।  
@@ -144,6 +164,11 @@ _(तत्पश्चात् भगवान्) श्रीकृष्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhritarashtra has always entertained a great respect for you; and you are also a friend of the preceptors Drona and Kripa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +215,11 @@ _(तत्पश्चात् भगवान्) श्रीकृष्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I, therefore, ask you to send a message (to the Kurus) in the interests of the Pandavas. We all resolve even upon this that you should send a message unto them. If that chief of the Kuru race should make peace on equitable terms, then the brotherly feelings between the Kuras and the Pandus will sustain no injury.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि तावच्छमं कुर्यान्न्यायेन कुरुपुङ्गवः।  
@@ -215,6 +245,11 @@ _(तत्पश्चात् भगवान्) श्रीकृष्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If on the other hand, the son of Dhritarashtra should wax haughty and from folly refuse to make peace, then, having summoned others, summon us too.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +282,11 @@ _(तत्पश्चात् भगवान्) श्रीकृष्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The holder of Gadiva then will be fired with wrath and the dull-headed and wicked Duryodhana, with his partisans and friends, will meet his fate.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो मन्दः सहामात्यः सबान्धवः।  
@@ -277,6 +317,11 @@ _(तत्पश्चात् भगवान्) श्रीकृष्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'King Virata, then having honoured Krishna, sent him home with his followers and relatives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सत्कृत्य वार्ष्णेयं विराटः पृथिवीपतिः।  
@@ -296,6 +341,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after Krishna had set out for Dwaraka, Yudhishthira and his followers, with king Virata, began to make preparations for war.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +367,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Virata and his relatives sent word to all the monarchs, and king Drupada also did the same.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्प्रेषयामास विराटः सह बान्धवैः।  
@@ -337,6 +392,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at the request of those lions of the Kuru race, as also of the two kings of the Matsyas and the Panchalas, many lords of the earth possessed of great strength, came to the place with cheerful hearts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वचनात् कुरुसिंहानां मत्स्यपाञ्चालयोश्च ते।  
@@ -356,6 +416,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the sons of Dhritarashtra heard that the Pandavas had collected a large army, they also assembled many rulers of the earth. And, O king, at that time the whole land became thronged with the rulers of the earth who were marching to espouse the cause of either the Kurus or the Pandavas. And the land was full of military bands composed of four kinds of forces.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +470,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from all sides the forces began to pour in. And the goddess Earth with her mountains and forests seemed to tremble beneath their tread.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलानि तेषां वीराणामागच्छन्ति ततस्ततः ॥ १७ ॥  
@@ -430,6 +500,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king of the Panchalas, having consulted the wishes of Yudhishthira, despatched to the Kurus his own priest, who was old both in years and understanding.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

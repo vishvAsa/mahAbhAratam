@@ -45,6 +45,11 @@ title = "01 श्री भगवानुवाच"
 
 10.1 The Lord said Listen with rapt attention to these words which I shall utter - words which are supreme and which give you a much wider understanding of My greatness. I shall speak out to you about the rise and growth of devotion to Me, as you are pleased with listening to My greatness and as I too love you.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Hearken, O of mighty arm! to My sublime speech, which, again, I am about to deliver for the good of thee, (My) beloved.'
+</details>
 </details>
 
 </div>
@@ -145,11 +150,29 @@ shall I speak;' In answer to this the Lord says:
 हितकाम्ययेष्टप्राप्तीच्छया॥
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 वृत्तं कीर्तयति— सप्तम इति। सप्तमेऽष्टमे नवमे चाध्याये भगवतस्तत्त्वं प्रकाशितं, विभूतयश्च प्रकाशिताः। भावाः पदार्थाः। ननु तत्त्वस्योक्तत्वात् कुतः पुनर्वचनम्? अत आह— उक्तमपीति। दुःखेन विज्ञातुं शक्यं दुर्विज्ञेयं ज्ञातुमशक्यमित्यर्थः। महान्तौ दीर्घौ आजानुलम्बिनौ बाहू यस्य तत्सम्बुद्धिः महाबाहो ! अनेन भगवदंशसम्भूतत्वात् त्वं भगवद्वाक्यश्रवणार्हः इति सूच्यते। वचसः परमत्वं कथम्? अत आह— निरतिशयवस्तुनः प्रकाशकमिति। निरतिशयं वस्तु ब्रह्म, तस्य परमत्वात् तत्प्रकाशकवाक्यस्यापि परमत्वमिति भावः। प्रतिपाद्यमहिम्नैव वाक्यस्य गौरवादिति तत्त्वम्। प्रीयसे प्रीतिं गच्छसि। प्रीयमाणाय प्रीतिं गच्छते। यथा सुधां पिबन् पुरुषः प्रीयते, तथा मद्वचः शृण्वन् त्वं प्रीयसे। ततः एवं प्रीयमाणत्वात् तव। हितं संसारनिवर्तनात्मकम्। तवेति शेषः। तवैव हिताय मया वक्ष्यते, न तु मदर्थम् , मम पूर्णकामत्वादिति भावः॥१॥
 
 [[४९२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Again, O mighty-armed, listen to My Supreme word, which I, from a desire for thy well-being, shall speak to thee who art delighted.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+भूय इति । हे महाबाहो, ज्ञातव्यस्य वस्तुनः परमसूक्ष्मत्वादुर्विज्ञेयत्वात् सर्वव्यवहारागोचरत्वाच्च भूयः पुनरपि तदेव बोधयितुमुच्यमानं मे मम परमं परमार्थविषयं तन्निष्ठासिद्धिकारणं वचो वचनं शृणु । इदं श्रुत्वा तदर्थं ज्ञात्वा तरिष्यामीति तच्छ्रवणे प्रीयमाणाय प्रीतिं कुर्वते श्रवणोत्सुकायेत्यर्थः । ते तुभ्यं हितकाम्यया हितं नित्यनिरतिशयं सुखं तस्य संपादनेच्छया यद्वक्ष्यामि तच्छृण्वित्यर्थः । एतेन तच्छ्रुत्वा मत्वा तत्त्वं ज्ञात्वा तरिष्यामीति मोक्षैककामाय श्रद्धावत एव तत्त्वोपदेशः कर्तव्य इति सूचितम् ।  
+ननु मम तत्त्वोपदेष्टारो महान्तो व्यासादयः सन्ति तेषां परमं वचः श्रुतवतो ममापि ज्ञानं भविष्यति किमर्थं त्वयैव वक्तव्यमित्यत आह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+भूय इति । हे महाबाहो ! मद्वचने प्रीयमाणाय तुभ्यं मत्तत्त्वज्ञानमुत्पादयितव्यमिति हितकाम्यया पुरैवोक्तमपि तदर्थस्य दुर्विज्ञेयत्वेन त्वया ऽनवधृतत्वात् भूय एव पुनरपि यदल्पं वचो वक्ष्यामि तन्मे परमं वचः शृणु । मद्वचसो ब्रह्मात्मैकत्वबोधकत्वेन परमत्वमुचितमित्यर्थः ।  
+परमवचसस्त्वदन्येनापि वक्तुं शक्यत्वेन त्वद्वचने को विशेष इति तत्राह—
 </details>
 </details>
 
@@ -179,6 +202,11 @@ shall I speak;' In answer to this the Lord says:
 उक्तः; इदानीं भगवद्वचनश्रवणनिमित्तात्सन्तोषप्राप्तिः
 श्रोतृत्वसम्पत्प्रतिपादनायोच्यत इति न विरोध इति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Blessed Lord said : Once more, O mighty-armed, listen to My excellent word; which, desiring thy good, I shall tell thee who art delighted (with My words.)
+</details>
 </details>
 
 </div>
@@ -188,12 +216,45 @@ shall I speak;' In answer to this the Lord says:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.1 -- 10.5॥ प्राक्तनैर्नवभिरध्यायैर्य एवार्थो लक्षितः; स एव प्रतिपदपाठैरस्मिन्नध्याये प्रतायते। तथा चाह -- भूय एव इति। उक्तमेवार्थं स्फुटीकर्तुं +++(;N;K विस्पष्टीकर्तुं)+++ पुनः कथ्यमानं श्रृण्विति। अर्जुनोऽपि एवमेवाभिधास्यति भूयः कथय +++(X; 18)+++ इति। इत्यध्यायतात्पर्यम्। शिष्टं निगदव्याख्यातमिति ( -- व्याख्यानमिति) किं पुनरुक्तेन सन्दिग्धं तु निर्णेष्यते। भूय इत्यादि पृथग्विधा इत्यन्तम्। असंमोहः उत्साहः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.1 See Comment under 10.5
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ दशमोऽध्यायः ।
+
+एवं  
+नवमाध्यायप्रयन्तग्रन्थग्रथितप्रसन्नगम्भीरभणितिभेदाभिहित-  
+ज्ञानविज्ञानादिपरमरहस्यरूपार्थश्रवणादुपजातपरितोष-  
+विशेषतामत्यन्तदुरवधारपरमार्थत्वादस्य अर्थस्य  
+असंतुष्टहृदयतां च अर्जुनस्य उपलक्ष्य,  
+प्रसादातिशयमनुकम्पां च  
+उपगच्छन्ननेकदेशयथोक्तपरतत्त्वसाक्षात्कारकारणभूतनिरति-  
+शयानुग्रहचिकीर्षाविष्कारि वाक्यं भगवानुवाच -
+
+भूय एव महाबाहो शृणु मे परमं वचः ।  
+यत्तेऽहं प्रीयमाणाय वक्ष्यामि हितकाम्यया ॥ १ ॥
+
+यद्यपि प्रायेण निरवशेषमुपदेश्यं वस्तु वितत्य प्रतिपादितं,  
+तथापि तदतिसूक्ष्मत्वात् परमप्रकृष्टप्रज्ञानामपि हृदये झगिति  
+प्रतिष्ठां न लभते, इति भूयः बहुतरमेव पूर्वोक्तं तत् मदीयं  
+परमम् उत्तमार्थप्रतिपादकत्वात् प्रकृष्टमिदं वचनमाकर्णय ।  
+बहुतरवचनकथने कारणमाह यत् वचनं प्रीयमाणाय परितोषं  
+भजते हितकाम्यया आत्यन्तिकानुकूल्यकरणेच्छया तुभ्यं अहं  
+इदानीं कथयिष्यामि । किमनेन उक्तं भवति । यावत्  
+प्रकारान्तरदुर्हरमोहविषविषादहारिणा  
+प्रतिपादितार्थपरमार्थापुर्वपीयूषपरमलेशस्पर्शेन  
+अनाह्लादितं हृदयम्, तावत् कुतः प्रीयमाणत्वम् । अतस्तथाविधस्य हि  
+पुनरुक्तकथनादुद्वेग एवं स्यात् । अतः प्रीयमाणत्वेन  
+आविष्कृतशिष्यगुणविशेषाय तद्धितचिकीर्षुणा दयाविष्टहृदयेन  
+देशिकोत्तमेन विचित्रोक्तिप्रकारैस्तावदुपदेष्टव्यम्, यावदसौ  
+सुगृहीतार्थतया निराकाङ्क्षतामापद्यते, इति भूयोवचनकथनेन  
+भवता न उद्वेजनीयमिति भगवतोऽभिप्रेतम् । अथवा
 </details>
 </details>
 
@@ -291,6 +352,16 @@ Desirous of your good, I shall speak to you who love Me.
 10.1 भूयः again; एव verily; महाबाहो O mightyarmed; श्रृणु hear; मे My;
 परमम् supreme; वचः word; यत् which; ते to thee; अहम् I; प्रीयमाणाय who art beloved; वक्ष्यामि (I) will declare; हितकाम्यया wishing (thy)
 welfare.Commentary I shall repeat what I said before (in the seventh and the ninth discourses). My essential nature and My manifestations have already been pointed out. As it is very difficult to understand the divine nature; I shall describe it once more to you; although it has been described already. I shall tell you of the divine glories and point out in which forms of being I should be thought of.I will speak to you as you are delighted to hear Me. Now your heart is taking delight in Me.The Lord wants to encourage Arjuna and cheer him up and so He Himself comes forward to give instructions to Arjuna even without his reest.Paramam Vachah supreme word. Paramam means supreme; revealing the unsurpassed truth (Niratisaya Vastu which is Brahman).O Arjuna You are immensely delighted with My speech; as if you are drinking the immortalising nectar.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: Hear again, O Mighty-armed one, My supreme word, which I, wishing your welfare, shall tell you who take delight in it.
+</details>
+
+<details><summary>Telang</summary>
+
+Yet again, O you of mighty arms! listen to my excellent words, which, out of a wish for your welfare, I speak to you who are delighted (with them).
 </details>
 </details>
 

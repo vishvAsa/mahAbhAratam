@@ -29,6 +29,11 @@ title_full = "022 कीचक और भीमसेनका युद्ध �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhima said, 'I will, O timid one, do even as thou sayest. I will presently slay Kichaka with all his friends. O Yajnaseni of sweet smiles, tomorrow evening, renouncing sorrow and grief, manage to have a meeting with Kichaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा भद्रे करिष्यामि यथा त्वं भीरु भाषसे।  
@@ -79,6 +84,11 @@ _भीमसेन बोले—_ भद्रे! तू जैसा कह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The dancing-hall that the king of the Matsya hath caused to be erected is used by the girls for dancing during the day. They repair, however, to their homes at night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यैषा नर्तनशालेह मत्स्यराजेन कारिता।  
@@ -114,6 +124,11 @@ _भीमसेन बोले—_ भद्रे! तू जैसा कह
 
 दृढाङ्गं काष्ठफलकमयम् ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दृढाङ्गं सुप्रतिष्ठितम् इत्यत्र दृढानि पट्टमञ्चपादाद्यङ्गानि यस्य तत् दृढाङ्गम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -123,6 +138,11 @@ _भीमसेन बोले—_ भद्रे! तू जैसा कह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There in that hall, is an excellent and well-placed wooden bed-stead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +169,13 @@ _भीमसेन बोले—_ भद्रे! तू जैसा कह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even there I will make him see the spirits of his deceased grandsires. But, O beautiful one, when thou holdest converse with him, thou must manage it so that others may not espy thee."
+
+"Vaisampayana continued, 'Having thus conversed with others, and shed tears in grief, they waited for the dawn of that night with painful impatience.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तौ कथयित्वा तु बाष्पमुत्सृज्य दुःखितौ।  
@@ -169,6 +196,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the night had passed away, Kichaka, rising in the morning, went to the palace, and accosted Draupadi saying, 'Throwing thee down in the court I kicked thee in the presence of the king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां रात्र्यां व्यतीतायां प्रातरुत्थाय कीचकः।  
@@ -188,6 +220,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Attacked by mighty self, thou couldst not obtain protection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +251,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This Virata is in name only the king of the Matsyas. Commanding the forces of this realm it is I, who am the real lord of the Matsyas. Do thou, O timid one, accept me cheerfully. I shall become thy slave.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवादेनेह मत्स्यानां राजा नाम्नायमुच्यते।  
@@ -234,6 +276,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O thou of graceful hips, I will immediately give thee a hundred nishkas, and engage a hundred male and a hundred female servants (to tend thee), and will also bestow on thee cars yoked with she-mules.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां सुखं प्रतिपद्यस्व दासो भीरु भवामि ते।  
@@ -244,6 +291,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 ‘भीरु! सुखपूर्वक मुझे स्वीकार कर लो, फिर तो मैं तुम्हारा दास बन जाऊँगा। सुश्रोणि! मैं तुम्हारे दैनिक खर्चके लिये प्रतिदिन सौ मोहरें देता रहूँगा॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अह्नाय तव इत्यत्र अह्नाय शीघ्रम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -253,6 +305,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O timid lady, let our union take place.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +341,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Draupadi replied, 'O Kichaka, know even this is my condition. Neither thy friends nor thy brothers should know thy union with me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं मे समयं त्वद्य प्रतिपद्यस्व कीचक।  
@@ -308,6 +370,11 @@ _द्रौपदीने कहा—_ कीचक! यदि ऐसी ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am a terror of detection by those illustrious Gandharvas. Promise me this, and I yield to thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +401,11 @@ _द्रौपदीने कहा—_ कीचक! यदि ऐसी ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing this Kichaka said, 'I will, O thou of graceful hips, do even as thou sayest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतत् करिष्यामि यथा सुश्रोणि भाषसे।  
@@ -353,6 +425,11 @@ _कीचक बोला—_ ठीक है। सुश्रोणि! त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Afflicted by the god of love, I will, O beauteous damsel, alone repair to thy abode for union with thee, O thou of thighs round and tapering like the trunks of the plantain,--so that those Gandharvas, effulgent as the sun, may not come to know of this act of thine.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +456,11 @@ _कीचक बोला—_ ठीक है। सुश्रोणि! त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Draupadi said, 'Do thou, when it is dark, go to the dancing-hall erected by the king of the Matsyas where the girls dance during the day, repairing to their respective homes at night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेतन्नर्तनागारं मत्स्यराजेन कारितम् ।  
@@ -399,6 +481,11 @@ _द्रौपदीने कहा—_ कीचक! मत्स्यर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Gandharvas do not know that place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमिस्रे तत्र गच्छेथा गन्धर्वास्तन्न जानते।  
@@ -408,6 +495,11 @@ _द्रौपदीने कहा—_ कीचक! मत्स्यर�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वहाँ अँधेरा रहता है, अतः मुझसे मिलनेके लिये वहीं जाना। उस स्थानको गन्धर्व नहीं जानते। वहाँ मिलनेसे सब दोष दूर हो जायगा; इसमें संशय नहीं है॥१७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्र दोषः परिहृत इत्यत्र दोषः परस्त्रीगमनारूव्यदोषः ।
 </details>
 </details>
 
@@ -542,6 +634,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We shall then without doubt, escape all censure.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तत् कुर्वतः कर्म कालो दीर्घ इवाभवत्।  
@@ -582,6 +679,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Reflecting on the subject of her conversation with Kichaka, that half a day seemed to Krishna as long as a whole month. And the stupid Kichaka also, not knowing that it was Death that had assumed the form of a Sairindhri, returning home experienced the greatest delight. And deprived of sense by lust, Kichaka became speedily engaged in embellishing his person with unguents and garlands and ornaments. And while he was doing all this, thinking of that damsel of large eyes, the day seemed to him to be without an end. And the beauty of Kichaka, who was about to forsake his beauty for ever, seemed to heighten, like the wick of a burning lamp about to expire. And reposing the fullest confidence in Draupadi, Kichaka, deprived of his senses by lust and absorbed in the contemplation of expected meeting, did not even perceive that the day had departed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतसम्प्रत्ययस्तस्याः कीचकः काममोहितः ।  
@@ -607,6 +709,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile, the beautiful Draupadi approaching her husband Bhima of the Kuru race, stood before him in the kitchen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु द्रौपदी गत्वा तदा भीमं महानसे।  
@@ -626,6 +733,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that lady with tresses ending in beautiful curls then spake unto him, saying, 'O chastiser of foes, even as thou hadst directed, I have given Kichaka to understand that our meeting will take place in the dancing-hall. Alone will he come at night to the empty hall.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -647,6 +759,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slay him there, O thou of mighty arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शून्यं स नर्तनागारमागमिष्यति कीचकः।  
@@ -667,6 +784,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, O son of Kunti, repair to that dancing-hall, and take the life, O Pandava, of Kichaka, that son of a Suta intoxicated with vanity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं सूतपुत्रं कौन्तेय कीचकं मददर्पितम्।  
@@ -686,6 +808,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From vanity alone, that son of a Suta slights the Gandharvas. O best of smiters, lift him up from the earth even as Krishna had lifted up the Naga (Kaliya) from the Yamuna. O Pandava, afflicted as I am with grief, wipe thou my tears, and blessed be thou, protect thy own honour and that of thy race.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -737,6 +864,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhima said, 'Welcome, O beauteous lady, Except the glad tidings thou bringest me, I need, O thou of exceeding beauty, no other aid whatever.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वागतं ते वरारोहे यन्मां वेदयसे प्रियम्।  
@@ -756,6 +888,11 @@ _भीमसेन बोले—_ वरारोहे! तुम्हा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The delight that I feel, O thou of great beauty, on hearing from thee about my coming encounter with Kichaka, is equal to what I felt in slaying Hidimva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -777,6 +914,11 @@ _भीमसेन बोले—_ वरारोहे! तुम्हा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I swear unto thee by Truth, by my brothers, and by morality, that I will slay Kichaka even as the lord of the celestials slew Vritra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं भ्रातॄंश्च धर्मं च पुरस्कृत्य ब्रवीमि ते।  
@@ -797,6 +939,11 @@ _भीमसेन बोले—_ वरारोहे! तुम्हा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whether secretly or openly, I will crush Kichaka, and if the Matsyas fight for him, then I will slay them too.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं गह्वरे प्रकाशे वा पोथयिष्यामि कीचकम्।  
@@ -816,6 +963,11 @@ _भीमसेन बोले—_ वरारोहे! तुम्हा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And slaying Duryodhana afterwards, I shall win back the earth. Let Yudhishthira, the son of Kunti, continue to pay homage unto the king of Matsya.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -867,6 +1019,11 @@ _द्रौपदीने कहा—_ प्रभो! तुम वही 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of Bhima, Draupadi said, 'In order that, O lord, thou mayst not have to renounce the truth already pledged to me, do thou, O hero, slay Kichaka in secret.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतत् करिष्यामि यथा त्वं भीरु भाषसे।  
@@ -876,6 +1033,11 @@ _द्रौपदीने कहा—_ प्रभो! तुम वही 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीमसेन बोले—_ ठीक है, भीरु! तुम जैसा कहती हो, वही करूँगा। आज मैं उस कीचकको उसके भाई-बन्धुओंसहित मार डालूँगा॥३६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कालेन नियतम् इत्यत्र कालेन मृत्युना ।
 </details>
 </details>
 
@@ -887,6 +1049,11 @@ _भीमसेन बोले—_ ठीक है, भीरु! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhima assuring her said, 'Even today I shall slay Kichaka together with his friends unknown to others during the darkness of the night.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -939,6 +1106,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, O faultless lady, crush, even as an elephant crusheth a vela fruit, the head of the wicked Kichaka who wisheth for what is unattainable by him!' [^g4_4_22_4_n1]
+
+[^g4_4_22_4_n1]: Some texts read, Vilwam nagaviodhara--i.e., 'As an elephant lifts up a vela fruit.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीचकश्चाप्यलंकृत्य यथाकाममुपागमत् ।  
@@ -948,6 +1122,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इधर कीचक भी इच्छानुसार वस्त्राभूषणोंसे सज-धजकर द्रौपदीके साथ समागमकी अभिलाषासे उसी समय नृत्यशालाके समीप आया॥३९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नाग इवारुज इत्यत्र अरुजः नाशय ।
 </details>
 </details>
 
@@ -981,6 +1160,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Repairing first to the place of assignation at night, Bhima sat down, disguising himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वागतं ततस्तत्र भीममप्रतिमौजसम् ।  
@@ -1011,6 +1195,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he waited there in expectation of Kichaka, like a lion lying in wait for a deer. And Kichaka, having embellished his person as he chose, came to the dancing-hall at the appointed time in the hope of meeting Panchali. And thinking of the assignation, he entered the chamber. And having entered that hall enveloped in deep gloom, that wretch of wicked soul came upon Bhima of incomparable prowess, who had come a little before and who was waiting in a corner. And as an insect approacheth towards a flaming fire, or a puny animal towards a lion, Kichaka approached Bhima, lying down in a bed and burning in anger at the thought of the insult offered to Krishna, as if he were the Suta's Death. And having approached Bhima, Kichaka possessed by lust, and his heart and soul filled with ecstacy smilingly said, 'O thou of pencilled eye-brows, to thee I have already given many and various kinds of wealth from the stores earned by me, as well as hundred maids and many fine robes, and also a mansion with an inner apartment adorned with beauteous and lovely and youthful maid servants and embellished by every kind of sports and amusements And having set all those apart for thee, I have speedily come hither. And all on a sudden, women have begun to praise me, saying, 'There is not in this world any other person like unto thee in beauty and dress!' Hearing this, Bhima said, 'It is well that thou art handsome, and it is well thou praisest thyself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपसंगम्य चैवैनं कीचकः काममोहितः।  
@@ -1034,6 +1223,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think, however, that thou hadst never before this such pleasurable touch! Thou hast an acute touch, and knowest the ways of gallantry.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रापितं ते मया वित्तं बहुरूपमनन्तकम्।  
@@ -1053,6 +1247,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 यत्कृतं यदर्जितं धनादि तत्सर्वं ते तुभ्यं प्रापितं दत्तमितिसम्बन्धः ॥४४॥
 
 अतः परं त्वां समुद्दिश्याहमत्रागतोऽस्मि ॥४५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मया हतांश्चेत् इत्यत्र मुख्यान् मात्स्यान मत्स्यामात्यादीन् ।
 </details>
 </details>
 
@@ -1094,6 +1293,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Skilled in the art of love-making, thou art a favourite with women.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या त्वं दर्शनीयोऽथ दिष्ट्याऽऽत्मानं प्रशंससि।  
@@ -1124,6 +1328,11 @@ _भीमसेन बोले—_ सौभाग्यकी बात ह�
 
 स्पर्शको तो तुम खूब पहचानते हो। इस कलामें बड़े चतुर हो। कामधर्मके विलक्षण ज्ञाता जान पड़ते हो। इस संसारमें स्त्रियोंको प्रसन्न करनेवाला तुम्हारे सिवा दूसरा कोई पुरुष नहीं है॥४८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नाहं चोपासितुं शक्त इत्यत्र तव कीचकान्महाव्यसने समागते सति धर्मराजसेवां कृत्वा न तिष्ठामीति भावः । अन्ये अर्जुनादयः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1138,6 +1347,11 @@ _भीमसेन बोले—_ सौभाग्यकी बात ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is none like thee in this world!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1159,6 +1373,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Saying this, that son of Kunti, the mighty-armed Bhima of terrible prowess, suddenly rose up, and laughingly said, 'Thy sister, O wretch, shall today behold thee dragged by me to the ground, like a mighty elephant, huge as a mountain, dragged to the ground by a lion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य त्वां भगिनी पापं कृष्यमाणं मया भुवि।  
@@ -1179,6 +1398,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thyself slain Sairindhri will live in peace, and we, her husbands, will also live in peace.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निराबाधा त्वयि हते सैरन्ध्री विचरिष्यति।  
@@ -1194,6 +1418,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 निराबाधा त्वयि हते सैरन्ध्री विचरिष्यति।  
 सुखमेव चरिष्यन्ति सैरन्ध्र्याः पतयः सदा ॥५१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कथं वधमुपानीयाम् इत्यत्र राजा धर्मराजः, स्वकृतप्रतिज्ञाया अपरिपूर्त्तेः मरिष्यतीति भावः ।
 </details>
 </details>
 
@@ -1239,6 +1468,17 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying this, the mighty Bhima seized Kichaka by the hairs of his head, which were adorned with garlands. And thus seized with force by the hair, that foremost of mighty persons, Kichaka, quickly freed his hair and grasped the arms of Bhima. And then between those lions among men, fired with wrath, between that chief of the Kichaka clan, and that best of men, there ensued a hand-to-hand encounter, like that between two powerful elephants for a female elephant in the season of spring, or like that which happened in days of yore between those lions among monkeys, the brothers Vali and Sugriva. And both equally infuriate and both eager for victory, both those combatants raised their arms resembling snakes furnished with five hoods, and attacked each other with their nails and teeth, wrought up to frenzy of wrath. Impetuously assailed by the powerful Kichaka in that encounter, the resolute Bhima did not waver a single step. And locked in each other's embraces and dragging each other, they fought on like two mighty bulls.
+
+And having nails and teeth for their weapons, the encounter between them was fierce and terrible like that of two furious tigers. And felling each other in fury, they encountered each other like a couple of elephants with rent temples. And the mighty Bhima then seized Kichaka, and Kichaka, that foremost of strong persons threw Bhima down with violence. And as those mighty combatants fought on, the crash of their arms produced a loud noise that resembled the clatter of splitting bamboos. Then Vrikodara throwing Kichaka down by main force within the room, began to toss him about furiously even as a hurricane tosseth a tree. And attacked thus in battle by the powerful Bhima, Kichaka grew weak and began to tremble. For all that, however, he tugged at the Pandava to the best of his power. And attacking Bhima, and making him wave a little, the mighty Kichaka struck him with his knees and brought him down to the ground. And overthrown by the powerful Kichaka, Bhima quickly rose up like Yama himself with mace in hand. And thus that powerful Suta and the Pandava, intoxicated with strength and challenging each other, grappled with each other at midnight in that solitary place. And as they roared at each other in wrath, that excellent and strong edifice began to shake every moment. And slapped on the chest by the mighty Bhima, Kichaka fired with wrath moved not a single pace.
+
+And bearing for a moment only that onslaught incapable of being born on earth, the Suta, overpowered by Bhima's might, became enfeebled. And seeing him waning weak, Bhima endued with great strength forcibly drew Kichaka towards his breast, and began to press hard. And breathing hard again and again in wrath, that best of victors, Vrikodara, forcibly seized Kichaka by the hair. And having seized Kichaka, the mighty 'Bhima began to roar like a hungry tiger that hath killed a large animal. And finding him exceedingly exhausted, Vrikodara bound him fast with his arms, as one binds a beast with a cord. And then Bhima began for a long while, to whirl the senseless Kichaka, who began to roar frightfully like a broken trumpet. And in order to pacify Krishna's wrath Vrikodara grasped Kichaka's throat with his arms and began to squeeze it. And assailing with his knees the waist of that worst of the Kichakas, all the limbs of whose body had been broken into fragments and whose eye-lids were closed, Vrikodara slew him, as one would slay a beast. And beholding Kichaka entirely motionless, the son of Pandu began to roll him about on the ground.
+
+And Bhima then said, 'Slaying this wretch who intended to violate our wife,--this thorn in the side of Sairindhri, I am freed from the debt I owed to my brothers, and have attained perfect peace.' And having said this, that foremost of men, with eyes red in wrath, relinquished his hold of Kichaka, whose dress and ornaments had been thrown off his person, whose eyes were rolling, and whose body was yet trembling.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1354,6 +1594,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that foremost of mighty persons, squeezing his own hands, and biting his lips in rage, again attacked his adversary and thrust his arms and legs and neck and head into his body like the wielder of the Pinaka reducing into shapeless mass the deer, which form sacrifice had assumed in order to escape his ire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिपत्याथ बाहुभ्यां प्रत्यगृह्णादमर्षितः ।  
@@ -1398,6 +1643,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having; crushed all his limbs, and reduced him into a ball of flesh, the mighty Bhimasena showed him unto Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1464,6 +1714,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And endued with mighty energy that hero then addressed Draupadi, that foremost of all women, saying, 'Come princess of Panchala, and see what hath become of that lustful wretch!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1576,6 +1831,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And saying this, Bhima of terrible prowess began to press with his feet the body of that wicked wight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तं तु स तं वेगं सहित्वा भुवि दुःसहम्।  
@@ -1645,6 +1905,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And lighting a torch then and showing Draupadi the body of Kichaka, that hero addressed her, saying, 'O thou of tresses ending in beautiful curls, those that solicit thee, endued as thou art with an excellent disposition and every virtue, will be slain by me even as this Kichaka hath been, O timid one.' And having accomplished that difficult task so highly agreeable to Krishna--having indeed slain Kichaka and thereby pacified his wrath, Bhima bade farewell to Krishna, the daughter of Drupada, and quickly went back to the kitchen. And Draupadi also, that best of women, having caused Kichaka to be slain had her grief removed and experienced the greatest delight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1748,6 +2013,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And addressing the keepers of the dancing-hall, she said, 'Come ye and behold Kichaka who had violated after other people's wives lieth down here, slain by my Gandharva husbands.' And hearing these words the guards of the dancing hall soon came by thousands to that spot, torches in hand. And repairing to that room, they beheld the lifeless Kichaka thrown on the ground, drenched with blood. And beholding him without arms and legs, they were filled with grief. And as they gazed at Kichaka, they were struck with amazement. And seeing that superhuman act, viz., the overthrow of Kichaka, they said, 'Where is his neck, and where are his legs?' And beholding him in this plight they all concluded that he had been killed by a Gandharva.'"
+
+"Vaisampayana said, 'Then all the relatives of Kichaka, arriving at that place, beheld him there and began to wail aloud, surrounding him on all sides. And beholding Kichaka with every limb mangled, and lying like a tortoise dragged to dry ground from the water, all of them were overcome with exceeding fright, and the bristles of their bodies stood on end. And seeing him crushed all over by Bhima, like a Danava by Indra, they proceeded to take him outside, for performing his funeral obsequies. And then those persons of the Suta clan thus assembled together espied Krishna of faultless limbs hard by, who stood reclining on a pillar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तं भग्नसर्वाङ्गं व्याविद्धनयनाम्बरम्।  
@@ -1774,6 +2046,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all the Kichakas assembled there, exclaimed, 'Let this unchaste woman be slain for whom Kichaka hath himself lost his life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विषीदन्तमाज्ञाय कीचकं पाण्डुनन्दनः।  
@@ -1793,6 +2070,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, without slaying her here, let us cremate her with him that had lusted after her,--for it behoveth us to accomplish in every way what is agreeable to that deceased son of Suta.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1820,6 +2102,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then they addressed Virata, saying, 'It is for her sake that Kichaka hath lost his life. Let him, therefore, be cremated along with her. It behoveth thee to grant this permission.' Thus addressed by them, king Virata, O monarch, knowing fully well the prowess of the Suta gave his assent to Sairindhri being burnt along with the Suta's son. And at this, the Kichakas approaching the frightened and stupefied Krishna of lotus-like eyes, seized her with violence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1863,6 +2150,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And binding that damsel of slender-waist and placing her upon the bier, they set out with great energy towards the cemetary.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पादौ च पाणी च शिरो ग्रीवां च सर्वशः।  
@@ -1887,6 +2179,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, while thus forcibly carried towards the cemetary by those sons of the Suta tribe, the blameless and chaste Krishna living under the protections of her lords, then wailed aloud for the help of her husbands, saying, 'Oh, let Jaya, and Jayanta, and Vijaya and Jayatsena, and Jayadvala listen to my words. The Sutas are taking me away. Let those illustrious Gandharvas endued with speed of hand, the clatter of whose cars is loud and the twang of whose bowstrings in the midst of the mighty conflict are heard like the roar of thunder, listen to my words,--the Sutas are taking me away!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1933,6 +2230,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing those sorrowful words and lamentations of Krishna, Bhima, without a moment's reflection started up from his bed and said, 'I have heard, O Sairindhri the words thou hast spoken.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महाराज भीमो भीमपराक्रमः।  
@@ -1973,6 +2275,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast, therefore, O timid lady, no more fear at the hands of the Sutas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रार्थयन्ति सुकेशान्ते ये त्वां शीलगुणान्विताम्।  
@@ -2000,6 +2307,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having said this, the mighty-armed Bhima desirous of slaying the Kichakas, began to swell his body. And carefully changing his attire, he went out of the palace by a wrong egress. And climbing over a wall by the aid of a tree, he proceeded towards the cemetary whither the Kichakas had gone. And having leapt over the wall, and gone out of the excellent city, Bhima impetuously rushed to where the Sutas were. And, O monarch, proceeding towards the funeral pyre he beheld a large tree, tall as palmyra-palm, with gigantic shoulders and withered top. And that slayer of foes grasping with his arms that tree measuring ten Vyamas, uprooted it, even like an elephant, and placed it upon his shoulders. And taking up that tree with trunk and branches and measuring ten Vyamas, that mighty hero rushed towards the Sutas, like Yama himself, mace in hand. And by the impetus of his rush banians and peepals and Kinsukas falling down on the earth lay in clusters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2029,6 +2341,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding that Gandharva approach them like a lion in fury, all the Sutas trembling with fear and greatly distressed, became panic-struck. And they addressed each other, saying, 'Lo, the powerful Gandharva cometh hither, filled with rage, and with an upraised tree in hand. Let Sairindhri, therefore, from whom this danger of ours hath arisen, be set free.' And beholding the tree that had been uprooted by Bhimasena, they set Draupadi free and ran breathlessly towards the city And seeing them run away, Bhima, that mighty son of the Wind-god, despatched, O foremost of kings, by means of that tree, a hundred and five of them unto the abode of Yama, like the wielder of the thunderbolt slaying the Danavas. And setting Draupadi free from her bonds, he then, O king, comforted her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीचकोऽयं हतः शेते गन्धर्वैः पतिभिर्मम।  
@@ -2049,6 +2366,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that mighty-armed and irrepressible Vrikodara, the son of Pandu, then addressed the distressed princess of Panchala with face bathed in tears, saying, 'Thus, O timid one, are they slain that wrong thee without cause. Return, O Krishna, to the city. Thou hast no longer any fear; I myself will go to the Virata's kitchen by another route.' [^g4_4_22_3_2_n1]
+
+[^g4_4_22_3_2_n1]: Literature, force of his thighs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा भाषितं तस्या नर्तनागाररक्षिणः।  
@@ -2068,6 +2392,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'It was thus, O Bharata, that a hundred and five of those Kichakas were slain. And their corpses lay on the ground, making the place look like a great forest overspread with uprooted trees after a hurricane. Thus fell those hundred and five Kichakas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2109,6 +2438,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And including Virata's general slain before, the slaughtered Sutas numbered one hundred and six. And beholding that exceedingly wonderful feat, men and women that assembled together, were filled with astonishment. And the power of speech, O Bharata, was suspended in every one.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

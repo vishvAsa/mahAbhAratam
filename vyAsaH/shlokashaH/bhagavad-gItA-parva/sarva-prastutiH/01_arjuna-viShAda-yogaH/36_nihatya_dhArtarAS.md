@@ -40,6 +40,11 @@ title = "36 निहत्य धार्तराष्ट्रान्न�
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Janārdana!footnote{The 128th name of God. One etymology is 'Dasyu-trāṇāj-Janārdanaḥ' (Bhārata. Ud. Parva. 71-6.)} what satisfaction derive we from laying low the hosts of Dhṛitarāshtra? To slaughter these enemies is to take sin to ourselves.
+</details>
 </details>
 
 </div>
@@ -129,11 +134,31 @@ starts from 2.10.
 लक्ष्मीपतित्वान्नालक्ष्मीके कर्मणि प्रवर्तयितुमर्हसीति भावः।
 </details>
 
+
 <details><summary>रामरायः - ३६</summary>
 
 निहत्येति। हे जनार्दन ! धार्तराष्ट्रान् निहत्य, तद्धननादित्यर्थः, नः का प्रीतिः स्यात्? न काऽपीत्यर्थः। [^१_२५]मधुसूदन जनार्दनेति सम्बुद्धिद्वयेन दुष्टराक्षसजनहननमेव तवापि सम्मतम् , न त्वाचार्यादिस्वजनहननमिति सूच्यते। एतान् आततायिनः - ‘अग्निदो गरद- श्चैव शस्त्रपाणिर्धनापहः। क्षेत्रदारहरौ चैव षडेते आततायिनः॥’ इत्युक्तलक्षणान् हत्वा, एतद्धननादित्यर्थः, अस्मान् पापमेवाश्रयेत् भजेत्। यद्यपि ‘आततायिनमायान्तं हन्यादेवाविचारयन्’ इति शास्त्रादाततायिहननं धर्म एव, तथापि धर्मेऽप्यधर्मभ्रमादेवमुक्त- मर्जुनेनेति बोध्यम्॥३६॥
 
 [^१_२५]: मधुनामकराक्षसघातक , असुराणां नरकादिप्रापक (द्र.भ.गी. १०-१८) इत्यर्थकसंबुद्धिद्वयसूचितमर्थमाह— मध्विति।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+O Janârdana, what delight shall be ours after killing the sons of Dhritarâshtra? On killing these felons, sin only will take hold of us.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+निहत्येति । धार्तराष्ट्रान् दुर्योधनादीनस्मद्भ्रातृन् सबान्धवान् हत्वा तद्धननेनास्माकं का प्रीतिः स्यात् । अपराधिनः पुत्रस्य शिशोर्हननेन पितुः प्रीतिश्चेदस्माकमेतेषां वधेन प्रीतिः संभवेत् । यथा पुत्रहननेन पितुः शिशुहत्या तथास्माकमपि भ्रातृहत्या स्यात् । ननु ऽअग्निदो गरदश्चैव शस्त्रपाणिर्धनापहः । क्षेत्रदारापहर्त्ता च षडेते ह्याततायिनः ॥ आततायिनमायान्तं हन्यादेवाविचारयन् । नाततायिवधे दोषो हन्तुर्भवति कश्चन ॥ ऽ इति वचनादुक्तसर्वदोषविशिष्टानामेतेषां वधे न कश्चिद्दोष इत्यत आह— पापमेवेति । आतताया उक्ताः षड्विधा दोषा येषां सन्ति ते आततायिनस्तानूक्तदोषवतोऽप्येतान् हत्वा तद्धननेन कर्मणास्मान् पापमेवाश्रयेत् । अत्रायोगव्यवच्छेद एवकारार्थः । यद्यप्यस्याततायिवधो न दोषाय तथापि ऽस एव पापिष्ठतमो यः कुर्यात्कुलनाशनम्ऽ इति । ऽअर्थशास्त्रात्तु बलवद्धर्मशास्त्रमिति स्थितिःऽइति न्यायेन अर्थशास्त्राद्बलवत्त्वाद्धर्मशास्त्रस्य । अत आततायित्वदोषादपि कुलनाशकत्वदोषोऽनर्हः सोऽयमस्माकं स्यादिति भावः ।  
+तर्हि त्वया किं निश्चितमित्यत आह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पापमिति । आततायिनमायान्तमित्यादिकमर्थशास्त्रम् । तच्च धर्मशास्त्राद् दुर्बलम् । तदुक्तं याज्ञवल्क्येन—  
+‘ स्मृत्योर्विरोधे न्यायस्तु बलवान्व्यवहारतः । अर्थशास्त्रात्तु बलवद्धर्मशास्त्रमिति स्थितिः꣢ ॥ ’  
+इति । यस्मादेतद्वधस्याधर्मत्वेनान्याय्यत्वमनिवार्यं स्यात् तस्मात् आततायिनामप्येतेषामाचार्यादीनां वधे ऽस्मान् पापमेवाश्रयेत् । अतो वयं स्वबान्धवान् धार्तराष्ट्रान् हन्तुं नार्हाः न योग्या इत्यर्थः ॥ -३६, ३६- ॥  
+आमुष्मिकसुखाभावे ऽप्यैहिकं सुखं स्यादेवेति तत्राह—
 </details>
 </details>
 
@@ -153,6 +178,11 @@ starts from 2.11.
 ॥1.36॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Only sin will take hold of us in slaying these, for though they are ruffians, we kill our own kinsmen. So it is not fit that we kill the sons of Dhritarashtra, our kinsmen. Indeed how can we be happy, O Madhava, having killed our kith and kin? However, these infatuated with greed do not see (the guilt) in the destruction of the race and do not see the sin in being treacherous (to the lives of) friends. Why should not we (also) see (that it is wise) to turn away from such a sin, O Janardana,—we who clearly perceive the evils in the destruction of races?
+</details>
 </details>
 
 </div>
@@ -162,14 +192,18 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.35 1.44॥ निहत्येत्यादि। आततायिनां हनने पापमेव कर्तृ। अतोऽयमर्थः पापेन तावदेतेऽस्मच्छत्रवो हताः परतन्त्रीकृताः। तांश्च निहत्यास्मानपि पापमाश्रयेत् +++(S omits पापम्)+++। पापमत्र लोभादिवशात् +++(S लोभवशात्)+++ कुलक्षयादिदोषादर्शनम् +++(S दोषदर्शनम्)+++। अत एव कुलादिधर्माणामुपक्षेपं +++(K कुलक्षयादि N  
-  
-क्षेपकम्)+++ करोति स्वजनं हि कथमित्यादिना।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 1.35 1.44 Nihatya etc. upto anususruma. Sin alone is the agent in the act of slaying these desperadoes. Therefore here the idea is this : These ememies of ours have been slain, i.e., have been take possession of, by sin. Sin would come to us also after slaying them. Sin in this context is the disregard, on account of greed etc., to the injurious conseences like the ruination of the family and the like. That is why Arjuna makes a specific mention of the \[ruin of the\] family etc., and of its duties in the passage 'How by slaying my own kinsmen etc'. The act of slaying, undertaken with an individualizing idea about its result, and with a particularizing idea about the person to be slain, is a great sin. To say this very thing precisely and to indicate the intensity of his own agony, Arjuna says only to himself \[see next sloka\]:
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः ।  
+तस्मान्नार्हा वयं हन्तुं धार्तराष्ट्रान्स्ववान्धवान् ॥ ३७ ॥
 </details>
 </details>
 
@@ -267,6 +301,16 @@ sin; एव only; आश्रयेत् would take hold; अस्मान�
   
 Commentary Janardana means one who is worshipped by all for prosperity and salvation -- Krishna.He who sets fire to the house of another; who gives poision; who runs with sword to kill; who has plundered wealth and lands; and who has taken hold of the wife of somody else is an atatayi.
 Duryodhana had done all these evil actions.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+What joy will be ours, O Janārdana (Sri Krishna), by slaying these sons of Dhritarāshtra? Sin alone will overtake us if we kill these aggressors.
+</details>
+
+<details><summary>Telang</summary>
+
+What joy shall be ours, O Ganârdana! after killing Dhritarâshtra's sons? Killing these felons we shall only incur sin.
 </details>
 </details>
 

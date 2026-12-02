@@ -41,6 +41,13 @@ title = "26 श्रोत्रादीनीन्द्रियाण्�
 
 4.26 Others endeavour towards the restraint of the senses like ear and the rest, i.e., keep themselves away from the objects pleasing to the senses. Other Yogins endeavour to prevent the attachment of the senses to sound and other objects of the senses, i.e., they abstain from the sense objects even when they are allowed to be near, by the discriminative process of belittling their valure and enjoyable nature.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+25½. 'Others sacrifice the senses: hearing etc., into the Saṃyamafootnote{Saṃyama is restraining or controlling. It is allegorised as fire, because the function of the sense is burnt up by it. Each sense requires a fire. Hence in the plural 'fires,'}-fires.'
+
+'Others sacrifice the sense-objects: sound etc, into the sense-fires.'
+</details>
 </details>
 
 </div>
@@ -182,9 +189,26 @@ scriputures to be a sacrifice.
 एव तेषां होमः।
 </details>
 
+
 <details><summary>रामरायः - २६</summary>
 
 श्रोत्रादीनीति। संयमो नियमनम्। ननु संयमस्यैकत्वात् कुतः संयमाग्निष्विति बहुत्वम्? अत आह— प्रतीन्द्रियमिति। चक्षुःसंयमो वाक्संयमः श्रोत्रसंयम इत्येवमिन्द्रियभेदात् संयमभेद इति भावः। शब्दादीनिति। ननु इन्द्रियसंयमरूपयज्ञेनैव शब्दादिविषयग्रहणरूपो यज्ञोऽप्युक्त एवेत्यत आह— श्रोत्रादिभिरिति। विरुद्धाविरुद्धसाधारण्येन सर्वविषयाग्रहणं पूर्वस्मिन् यज्ञे, इह तु विरुद्धविषयाग्रहणमेवेति भेद इत्यर्थः॥२६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Others offer hearing and other senses in the fires of restraint; others offer sound and other objects in the fires of the senses.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+श्रोत्रादीनीति । उक्तेभ्योऽन्ये त्वब्रह्मविदो मुमुक्षवो नैष्ठिकब्रह्मचार्यादयः इन्द्रियाणि श्रोत्रादीनि वागादीनि च संयमाग्निषु । संयमो नाम तत्तदिन्द्रियस्य तत्तद्विषयाद्विनिवर्त्य तत्तत्स्थाने निग्रहः । इन्द्रियाणां बहुत्वात्संयमा बहवस्त एवाग्नयस्तेषु संयमाग्निषु चक्षुरादीन्द्रियाहुतीर्जुह्वति । इन्द्रियनिग्रहरूपं यज्ञं कुर्वन्तीत्यर्थः । एतदन्ये गृहिणो मुमुक्षवः स्वधर्मनिष्ठाः शब्दादिविषयाननिषिद्धान् योग्यकाल एवेन्द्रियाग्निषु तन्निक्षेपणाधिकरणत्वादिन्द्रियाण्येवाग्नयस्तेषु जुह्वति । विषयानुभवनियम एव तेषां यज्ञ इत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+श्रोत्रादीनीति । अन्ये नैष्ठिकब्रह्मचारिणः श्रोत्रादिज्ञानेन्द्रियाणि तेषां संयमा एवाग्नयः, तेषु जुह्वति । श्रोत्रादिबाह्येन्द्रियाणां मनसः संयमनास्यैकत्वात् कथं संयमाग्निष्विति बहुवचनमित्याकाङ्क्षायां एकैकेन्द्रियं प्रति संयमो निग्रहो भिद्यत इति बहुवचनमित्यर्थः । इन्द्रियनिग्रहप्रधानास्तिष्ठन्तीति भावः । पञ्चाग्नयः किं कुर्वन्तीति तत्राह--शब्दादीनिति । अन्ये पञ्चाग्नयो गृहस्थाः इन्द्रियाण्येवाग्नयः तेषु शब्दादिविषयान् जुह्वति । श्रोत्राद्यक्षैः शब्दादिविषयग्रहणकाले ऽपि तत्रासक्ताः सन्तः इन्द्रियाण्यग्नित्वेन शब्दादीन् हविष्ट्वेन भावयन्तीत्यर्थः ।  
+ध्याननिष्ठाः किं कुर्वन्तीति तत्राह--
 </details>
 </details>
 
@@ -201,6 +225,17 @@ scriputures to be a sacrifice.
 <details><summary>जयतीर्थः</summary>
 
 ॥4.26॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Others offer the hearing and other senses into the fires of Restraint; still others sacrifice sound and other objects of sense into the fires of the senses.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+"श्रोत्रादीनि" इत्यादिषु इज्यानुक्तेरिज्योऽन्य इति शंकां निवारयति-"वितता ब्रह्मणो मुखे" इति .  
+"सर्वयज्ञैः परं ब्रह्म याज्यं विष्ण्वाख्यमव्ययम्" इति च .. ३२ ..
 </details>
 </details>
 
@@ -219,6 +254,12 @@ scriputures to be a sacrifice.
 <details><summary>शङ्करनारायणः</summary>
 
 4.26 Srotradini etc. But others \[offer\] the sense-organs into the fires of the restrainer. Restrainer : the mind. Its fires are the tongues of flame that are in the form of subdued views of objects and are capable of burning up desires. Into them they offer the sense-organs. Hence, they are the performers of penance-sacrifices. Still others offer objects into the fires of sense-organs that are fully set-blaze by wisdom and that are capable of burning up the fruits \[of actions\]. I.e., they seek enjoyment only for destroying the \[past\] mental impression of differences \[between the enjoyer and the objects of enjoyment\]. This is the secret and sacred truth. Hence I (Ag.) have myself stated in the laghvi Prakriya (the Little Process) as : 'The object of enjoyment does not manifest as different from you, the enjoyer. Because, it is the \[process of\] enjoyment that itself is the identification (or unity) of hte enjoyer and the object of enjoyment'. In the \[work\] Spanda also \[it has been said\] : 'It is the enjoyer himself who remains in all the instances and at all times, in the form of the object of enjoyment'.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+श्रोत्रादीनीन्द्रियाण्यन्ये संयमाग्निषु जुह्वति ।  
+शब्दादीन्विषयानन्य इन्द्रियाग्निषु जुह्वति ॥ २६ ॥
 </details>
 </details>
 
@@ -296,6 +337,16 @@ others offer up their contact with external objects in the sacrificial fire of t
 others; संयमाग्निषु in the fire of restraint; जुह्वति sacrifice;
 शब्दादीन् विषयान् senseobjects such as sound; etc.; अन्ये others;
 इन्द्रियाग्निषु in the fire of the senses; जुह्वति sacrifice.Commentary Some Yogis are constantly engaged in restraining the senses. They gather their senses under the guidance of the Self and do not allow them to come in contact with the sensual objects. This is also an act of sacficie. Others direct their senses only to the pure and unforbidden objects of the senses. This is also a kind of sacrifice.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Others offer the ear and other senses as a sacrifice in the fire of self-control; others, again, offer sound and other objects of the senses in the fires of the senses.
+</details>
+
+<details><summary>Telang</summary>
+
+Others offer up the senses, such as the sense of hearing and others, in the fires of restraint; others offer up the objects of sense, such as sound and so forth, into the fires of the senses.
 </details>
 </details>
 

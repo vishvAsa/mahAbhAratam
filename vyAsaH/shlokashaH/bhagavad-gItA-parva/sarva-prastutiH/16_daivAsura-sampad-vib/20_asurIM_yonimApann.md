@@ -44,6 +44,11 @@ title = "20 असुरीं योनिमापन्ना"
 
 16.20 'These deluded men,' viz., those entertaining perverse knowledge about Me, attain repeatedly births that tend them to be antagonistic to Me. Never 'attaining Me,' viz., never arriving at the knowledge that Vasudeva, the Lord and the ruler of all, truly exists, they go farther and farther down, from that birth, to the lowest level. Sri Krsna proceeds to explain the root-cause of the ruin to the self of demoniac nature:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Entering wombs demoniac, in error spawning from birth to birth, never (do they) find Me, Kaunteya! but drag themselves down the Nether Path.'
+</details>
 </details>
 
 </div>
@@ -133,11 +138,29 @@ become rejected, and which is the root of all evils- is being stated:
 स्थानं सरुजः किं करिष्यति इति।
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 आसुरीमिति। किं तत्र क्षेपणेन फलम्? अत आह— आसुरीमिति। हे कौन्तेय! मूढा जन्मनि जन्मन्यासुरीं योनिमापन्नाः सन्तो मामप्राप्यैव ततोऽधमां गतिं यान्ति। मनुष्या असुरसम्पदा व्याघ्रादियोनावुद्भूय ततः क्रमेण स्थावरत्वलक्षणामधोगतिं प्रपद्यन्त इत्यर्थः। तमोबहुलासु तमःप्रायासु सर्पादियोनिषु जायमानाःसन्त एवाधो गच्छन्तः पूर्वपूर्वस्मादुत्तरोत्तरं निकृष्टं जन्म प्रपद्यमानाःसन्त इत्यर्थः। तस्मादपीति। सर्पादिजन्मनोऽपीत्यर्थः। निकृष्टतमाम् अतिनिकृष्टां स्थावरत्वलक्षणामित्यर्थः। गतिं जन्मेत्यर्थः। ननु निकृष्टं जन्म गच्छतः कथमीश्वरप्राप्तिशङ्का? येन मामप्राप्येत्युच्येत, अत आह— मच्छिष्टेति।मच्छिष्टं मया शासितं साधूनां मार्गं साधुमार्गमपि अप्राप्य , मच्छिष्टानां साधूनां मार्गमिति वा। एतेन मामप्राप्येत्यस्य मच्छिष्टसाधुमार्गमप्यप्राप्येत्यर्थो लाक्षणिक इति सिद्धम्॥२०॥
 
 [[८२०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Entering into demoniac wombs, the deluded ones, in birth after birth, without ever reaching Me, O son of Kuntî, pass into a condition still lower than that.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+आसुरीमिति । अनेकचित्तविभ्रान्ताः कामभोगप्रसक्ता अशुचिव्रता मूढाः स्वकीयदोषातिशयादेव जन्मनि जन्मनि प्रतिजन्माप्यासुरिमेव योनिमापन्नाः सन्तो मामप्राप्य । अत्र मामिति मच्छब्देन स्वप्राप्तिसाधनं लक्ष्यते । मां मत्प्राप्तियोग्यं मानवं देहमप्राप्यैव ततोऽप्यासुरयोन्यपेक्षयाधमां निकृष्टां वृक्षपाषाणादिरूपां वा पैशाचीं वा गतिं गम्यत इति गतिस्तत्तुं यान्ति । नतु तामेव पुनः शुनकादियोनिमपि प्राप्नुवन्तीत्यर्थः । ऽप्रवृत्तिं च निवृत्तिं च जना न विदुःऽ इत्यारभ्य, ऽततो यान्त्यधमां गतिम्ऽ इत्यन्तेन ग्रन्थेन रजस्तमोदोषदूषितान्तरङ्गाणामासुराणां या संपत्तस्याः फलमधोधःपतनं विना कदाचिदपि श्रेयःप्राप्तिर्यस्मान्नास्ति तस्माद्बुद्धिमान् सदा सदसद्विवेकी पुरुषः पुरुषत्वसिद्धेः साकल्याय स्वयं विवेकभ्रंशहेतोर्दुर्योनिप्राप्तेः पूर्वमेवासुरसंपत्तेरविषयो भूत्वा सदा सदसद्विवेकवैराग्याभ्यां परमपुरुषार्थाय यतेतेति सूचितं भवति । तेनासुरसंपद्बन्ध्यायैव न क्वचिन्मोक्षायेति सिद्धम् ।  
+प्रतिपादितायास्त्वासुरसंपत्तेः सर्वस्वमत्रैव पर्यवसितमेतत्त्रितये परित्यक्ते प्रधानमल्लनिबर्हणन्यायेनाऽसुरीसंपत्सर्वापि परित्यक्ता स्यात्ततो मुमुक्षोरवश्यमेतत्त्रितयं त्यक्तव्यम् । एतत्त्यक्त्वा स्वधर्मेण श्रेयःसाधनमनुतिष्ठतः पुंसः परमपुरुषार्थः सिध्यतीति प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+आसुरीमिति । मूलाविद्याऽऽरूढा मूढाः जन्मनि जन्मनि प्रतिजन्म आसुरीं सर्पादियोनिमापन्नाः सन्तः हे कौन्तेय ! मां प्रत्यगभिन्नब्रह्मरूपं वासुदेवमप्राप्यैव ततो ऽप्यधमां मशकादियोनिप्राप्तिलक्षणां कुत्सितां गतिं यान्ति । मामप्राप्यैवेत्येवकारात् निःश्रेयसप्राप्तिः कदाचिदपि तेषां नास्तीति द्योत्यते ।  
+उक्तासुरीदोषपरिहारोपायाभावात् कस्यापि निःश्रेयसप्रवृत्तिर्विरला भवेदित्याशङ्कायामासुरीदोषमूले भगवद्भक्तिखड्गतो निर्मूलिते निःश्रेयसप्रवृत्तिः स्यादित्युपदिशति—त्रिविधमिति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -154,6 +177,11 @@ become rejected, and which is the root of all evils- is being stated:
 <details><summary>जयतीर्थः</summary>
 
 ॥16.20॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Having fallen into the Asura wombs and been deluded in every life, never attaining to Me, O Kunti's son, they go to the lowest depths.
 </details>
 </details>
 
@@ -247,6 +275,16 @@ deluded; जन्मनि जन्मनि in birth after birth; माम�
 यान्ति (they) fall into; अधमाम् lower; गतिम् condition (path or goal).Commentary These degraded Asuras are cast into the demoniacal wombs. They are reduced to the very lowest condition or the most appalling state. They are cast into utter darkness. They fall into lower and yet lower wombs in response to their own satanic desires and actions and their extreme Tamasic nature. From the birth of a tiger; they will get the birth of a serpent from a serpents they will get the birth of a wormfrom that they will get the birth of a tree; etc. In Sanskrit the suffix Tara denotes comparative degree and Tama is superlative degree.
 These people get Nikrishtatama Yonis (the lowest wombs).They do not reach Me as their minds are filled with impurities; as they do not tread the path of righteousness in accordance with the injunctions of the scriptures. The diabolical nature is inimical to spiritual progress.
 Therefore; you will have to annihilate the evil tendencies by cultivating divine alities and the practice of regular meditation. Then and only then will you attain liberation.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Obtaining demoniac bodies, and deluded birth after birth, far from attaining Me, O son of Kunti, they fall into still lower conditions.
+</details>
+
+<details><summary>Telang</summary>
+
+Coming into demoniac wombs, deluded in every birth, they go down to the vilest state, O son of Kuntî! without ever coming to me.
 </details>
 </details>
 

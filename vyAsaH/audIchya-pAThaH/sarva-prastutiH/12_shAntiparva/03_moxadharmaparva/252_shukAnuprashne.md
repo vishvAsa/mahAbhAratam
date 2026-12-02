@@ -29,6 +29,11 @@ title_full = "252 शरीरमें पंचभूतोंके कार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'Unto a disciple that wishes to enquire after Emancipation after having transcended all pairs of opposites and accomplished the concerns of both profit and religion, an accomplished preceptor should first recount all that has been said in the foregoing section, which is elaborate, on the topic of Adhyatma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वन्द्वानि मोक्षजिज्ञासुरर्थधर्मावनुष्ठितः ।  
@@ -69,6 +74,11 @@ _व्यासजी कहते हैं—_ बेटा! जो अर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Space, wind, light, water and earth counted as the fifth, and bhava and abhava and time, exist in all living creatures having the five for their constituent ingredients. Space is unoccupied interval. The organs of hearing consist of space.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरात्मकमाकाशं तन्मयं श्रोत्रमिन्द्रियम् ।  
@@ -88,6 +98,11 @@ _व्यासजी कहते हैं—_ बेटा! जो अर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One conversant with the science of entities endued with form should know that space has sound for its attribute. The feet (that assist at locomotion) have wind for their essence. The vital breaths are made of wind. The sense of touch (skin) has wind for its essence, and touch is the attribute of wind. Heat, the digestive fire in the stomach, light that discovers all things, the warmth that is in the body, and eye counted as the fifth, are all of light which has form of diverse colours for its attribute.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +124,11 @@ _व्यासजी कहते हैं—_ बेटा! जो अर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Liquefied discharges, solubility, and all kinds of liquid matter are of water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तापः पाकः प्रकाशश्च ज्योतिश्चक्षुश्च पञ्चमम्।  
@@ -128,6 +148,11 @@ _व्यासजी कहते हैं—_ बेटा! जो अर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blood, marrow, and all else (in the body) that is cool, should be known to have water for their essence. The tongue is the sense of taste, and taste is regarded as the attribute of water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +174,11 @@ _व्यासजी कहते हैं—_ बेटा! जो अर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All solid substances are of earth, as also bones, teeth, nails, beard, the bristles on the body, hair, nerves, sinews, and skin. The nose is called the sense of scent. The object of that sense, viz., scent, should be known as the attribute of earth. Each subsequent element possesses the attribute or attributes of the preceding one besides its own.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रसनं चेन्द्रियं जिह्वा रसश्चापां गुणो मतः।  
@@ -169,6 +199,11 @@ _व्यासजी कहते हैं—_ बेटा! जो अर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In all living creatures again are the (three) supplementary entities (viz., avidya, kama, and karma). The Rishis thus declared the five elements and the effects and attributes flowing from or belonging to them. The mind forms the ninth in the calculation, and the understanding is regarded as the tenth. The Soul, which is infinite, is called the eleventh.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +256,11 @@ _व्यासजी कहते हैं—_ बेटा! जो अर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is regarded as this all and as the highest. The mind has doubt for its essence. The understanding discriminates and causes certainty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चानां भूतसंघानां संततिं मुनयो विदुः।  
@@ -242,6 +282,11 @@ _व्यासजी कहते हैं—_ बेटा! जो अर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Soul (which, as already said, is infinite), becomes known as Jiva invested with body (or jivatman) through consequences derived from acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकादशस्त्वनन्तात्मा स सर्वः पर उच्यते।  
@@ -262,6 +307,23 @@ _व्यासजी कहते हैं—_ बेटा! जो अर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man who looketh upon the entire assemblage of living creatures to be unstained, though endued with all these entities having time for their essence, has never to recur to acts affected by error.'" [^g12_12_252_1_n1] [^g12_12_252_1_n2] [^g12_12_252_1_n3] [^g12_12_252_1_n4] [^g12_12_252_1_n5] [^g12_12_252_1_n6]
+
+[^g12_12_252_1_n1]: Dwandwani is governed by anushthitah. Mahat here is elaborate. The speaker, having first discussed the subject elaborately, intends to speak of it in brief in this Section.
+
+[^g12_12_252_1_n2]: Panchasu is explained by the commentator as Panchatmakeshu. Hence, he properly points out that bhava and abhava and kala are included by the speaker within bhutas or primary elements. Bhava implies the four entities called karma, samanya, visesha and samavaya. By abhava is meant a negative state with respect to attributes not possessed by a thing. We cannot think of a thing without thinking of it as uninvested with certain attributes whatever other attributes it may possess.
+
+[^g12_12_252_1_n3]: Enlarged, the constructions of the original becomes thus: 'uttareshu (bhuteshu) (purvabhuta) gunah (santi).'
+
+[^g12_12_252_1_n4]: Uttarah imply the three entities known by the names of Avidya (Ignorance), Kama (desire), and Karma (acts). This part of the verse is skipped over by the vernacular translators.
+
+[^g12_12_252_1_n5]: i.e., the soul when invested with Avidya and desire becomes a living creature and engages in acts. It is through consequences then that are derived from acts that the infinite Soul (or Chit) becomes Jivatman.
+
+[^g12_12_252_1_n6]: This is a very difficult verse and no wonder that both the vernacular versions are defective. K.P. Singha gives the substance, skipping over many of the words. The Burdwan translator, though citing largely from the gloss, misunderstands both verse and gloss completely. The grammatical construction is this: Ebhih sarvaih kalatmakaih bhavaih anwitam sarvam yah akalushiam pasyati (sah) samoham karma nanuvartate. Sarvam here refers to pranijatam or the entire assemblage of living creatures. Kalatmakaih bhavaih is punyapapadi samskaratmabhih. Bhavaih is taken by the commentator as equivalent to bhavanabhih. I prefer to take it in the sense of entity. He who looks upon these as akalusham, i.e., as unstained Chit (that is, he who has a knowledge of the Soul), becomes freed from samoham karma, i.e., succeeds in becoming nishkamah in consequence of his acquaintance with atmatattwa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "019 विकर्ण, दुर्मुख, चित्रस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Gandhari said, ‘There, O Madhava, my son Vikarna, applauded by the wise, lieth on the bare ground, slain by Bhima and mangled horribly!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष माधव पुत्रो मे विकर्णः प्राज्ञसम्मतः।  
@@ -59,6 +64,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Deprived of life, O slayer of Madhu, Vikarna lieth in the midst of (slain) elephants like the moon in the autumnal sky surrounded by blue clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +110,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His broad palm, cased in leathern fence, and scarred by constant wielding of the bow, is pierced with difficulty by vultures desirous of feeding upon it. His helpless young wife, O Madhava, is continually endeavouring, without success, to drive away those vultures desirous of feeding on carrion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्य भार्याऽऽमिषप्रेप्सून् गृध्रकाकांस्तपस्विनी ।  
@@ -119,6 +134,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The youthful and brave and handsome Vikarna, O bull among men, brought up in luxury and deserving of every kind of weal, now sleepeth amid the dust, O Madhava!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +160,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though all his vital parts have been pierced with clothyard shafts and bearded arrows and nalikas, yet that beauty of person which was his hath not forsaken this best of the Bharatas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णिनालीकनाराचैर्भिन्नमर्माणमाहवे ।  
@@ -159,6 +184,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, my son Durmukha, that slayer of large band of foes, sleepeth, with face towards the enemy, slain by the heroic Bhimasena in observance of his vow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +236,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His face, O Krishna, half-eaten away by beasts of prey, looketh more handsome, O child, even like the moon on the seventh day of the lighted fortnight. Behold, O Krishna, the face of that heroic son of mine, which is even such. How could that son of mine be slain by foes and thus made to eat the dust?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूरस्य हि रणे कृष्ण पश्याननमथेदृशम्।  
@@ -226,6 +261,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O amiable one, how could that Durmukha, before whom no foe could stand, be slain by foes, O subjugator of celestial regions!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्याहवमुखे सौम्य स्थाता नैवोपपद्यते।  
@@ -245,6 +285,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, O slayer of Madhu, that other son of Dhritarashtra, Citrasena, slain and lying on the ground, that hero who was the model of all bowmen?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +337,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those young ladies, afflicted with grief and uttering piteous cries, are now sitting, with beasts of prey, around his fair form adorned with wreaths and garlands. These loud wails of woe, uttered by women, and these cries and roars of beasts of prey, seem exceedingly wonderful to me, O Krishna!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीणां रुदितनिर्घोषः श्वापदानां च गर्जितम्।  
@@ -312,6 +362,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Youthful and handsome, and always waited upon and served by the most beautiful ladies, my son Vivinsati, O Madhava, sleepeth there, stained with dust. His armour hath been pierced with arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युवा वृन्दारको नित्यं प्रवरस्त्रीनिषेवितः।  
@@ -331,6 +386,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slain in the midst of the carnage, alas, the heroic Vivimshati is now surrounded and waited upon by vultures!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +452,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having in battle penetrated the ranks of the Pandava army, that hero now lieth on the bed of a hero,--on the bed, that is, of an exalted Kshatriya! Behold, O Krishna, his very beautiful face, with a smile playing on it, adorned with excellent nose and fair eyebrows, and resembling the resplendent Moon himself! Formerly a large number of the most beautiful ladies used to wait upon him, like thousands of celestial girls upon a sporting gandharva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एनं हि पर्युपासन्ते बहुधा वरयोषितः।  
@@ -412,6 +477,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who again could endure my son Duhsaha, that slayer of heroic foes, that hero, that ornament of assemblies, that irresistible warrior, that resister of foes?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्तारं परसैन्यानां शूरं समितिशोभनम्।  
@@ -431,6 +501,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The body of Duhsaha, covered with arrows, looks resplendent like a mountain overgrown with flowering karnikaras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +532,11 @@ _गान्धारी बोलीं—_ माधव! यह मेरा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With his garland of gold and his bright armour, Duhsaha, though deprived of life, looks resplendent yet, like a white mountain of fire!’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

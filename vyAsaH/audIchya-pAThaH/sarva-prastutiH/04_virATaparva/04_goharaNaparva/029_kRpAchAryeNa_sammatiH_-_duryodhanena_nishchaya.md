@@ -29,6 +29,11 @@ title_full = "029 कृपाचार्यकी सम्मति और �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–2)</summary>
+
+"Vaisampayana said, 'Then Saradwata's son, Kripa said, 'What the aged Bhishma hath said concerning the Pandavas is reasonable, suited to the occasion, consistent with virtue and profit, agreeable to the ear, fraught with sound reason, and worthy of him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शारद्वतो वाक्यमित्युवाच कृपस्तदा।  
@@ -79,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 3–4)</summary>
+
+Listen also to what I would say on this subject. It behoveth thee to ascertain the track they have followed and their abode also by means of spies, and to adopt that policy which may bring about thy welfare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां चैव गतिस्तीर्थैर्वासश्चैषां प्रचिन्त्यताम्।  
@@ -125,6 +135,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 5–7)</summary>
+
+O child, he that is solicitous of his welfare should not disregard even an ordinary foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +189,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 8–9)</summary>
+
+What shall I say, then, O child, of the Pandavas who are thorough masters of all weapons in battle. When, therefore, the time cometh for the reappearance of the high-souled Pandavas, who, having entered the forest, are now passing their days in close disguise, thou shouldst ascertain thy strength both in thy own kingdom and in those of other kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +247,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 नियतमचञ्चलं नियमेन बुद्ध्यस्व ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वं वै तन्मनसा श्रेय इत्यत्र तत् अस्मदादिभिरुक्तं श्रेयः त्वं आत्मनः अहितं बुध्यसीति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -236,6 +261,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 10–12)</summary>
+
+Without doubt, the return of the Pandavas is at hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +281,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 बोधफलमाह उच्चेति । उच्चादिभेदेन त्रिविधमपि प्रहृष्टं वा अप्रहृष्टं वा ज्ञातव्यम् । उच्चं समं वा स्वबलम् । अप्रहृष्टं चेत् प्रष्टहृबलैः शत्रुभिः सह सन्दधाम सन्धिं करवाम । विपरीतं चेदपि सन्दधाम शरानिति शेषः । सन्धनीयमिति पाठेऽपि तदेवार्थद्वयं ज्ञेयम् । ‘आतो धातोः’ इत्यालोपे अनीयर् प्रत्यये परे भवति । सन्धानीयमिति तु युक्तः पाठः ॥१०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सारं वल्गुफलम् इत्यत्र सारम् उत्तमम्, वल्गु अल्पं फलं यस्य तत् अधमम्, मध्यस्थं मध्यममिति बलस्य विशेषणम् ।
 </details>
 </details>
 
@@ -293,6 +328,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 बलं स्वसैन्यं सुखं यथा स्यात्तथा आभाष्यतां प्रीतिवादेन भक्तवेतनमानदानेन सम्मन्त्रणीयमित्यर्थः। सिद्धिं जयम् ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दण्डेन बलिकर्मणा इत्यत्र बलिकर्मणा बलेः पूजायाः योग्यसेवारूपकर्मणा अनन्यबलिनः असदृशबलिष्ठान् न्यायेन सान्त्वयित्वा, अनन्यदुर्हृदः असदृशदुःखितान् अतिदुर्बलानिति यावत्, बलेन सान्त्वयित्वेति योजना । मित्राणि स्वमित्रजनान् प्रति । हीनस्वबलवाहनैः इत्येतस्य पाण्डवैरिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -302,6 +342,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 13–14)</summary>
+
+When their promised term of exile is over, the illustrious and mighty sons of Pritha, endued with immeasurable prowess, will come hither bursting with energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +454,11 @@ _दुर्योधनने कहा—_ मन्त्रियो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 15–16)</summary>
+
+Do thou, therefore, in order to conclude an advantageous treaty with them, have recourse to sound policy and address thyself to increase thy forces and improve the treasury. O child, ascertaining all these, reckon thou thy own strength in respect of all thy allies weak and strong. Ascertaining the efficiency, and weakness, and indifference of thy forces, as also who amongst them are well-affected and who are disaffected, we should either fight the foe or make treaty with him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वे बाहुबले धैर्ये प्राणे शारीरसम्भवे।  
@@ -461,6 +511,11 @@ _दुर्योधनने कहा—_ मन्त्रियो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having recourse to the arts of conciliation, disunion, chastisement, bribery, presents and fair behaviour, attack thy foes and subdue the weak by might, and win over thy allies and troops and by soft speeches. When thou hast (by these means) strengthened thy army and filled thy treasury, entire success will be thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शङ्के कृष्णानिमित्तं तु भीमसेनेन कीचकः॥  
@@ -484,6 +539,11 @@ _दुर्योधनने कहा—_ मन्त्रियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 18–20)</summary>
+
+When thou hast done all this, thou wilt be able to fight with powerful enemies that may present themselves, let alone the sons of Pandu deficient in troops animals of their own.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,6 +579,11 @@ _दुर्योधनने कहा—_ मन्त्रियो! म�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पितामह भीष्मने युधिष्ठिरके निवासके प्रभावसे देश और जनसमुदायके जो गुण बताये हैं, उनमें भी बहुत-से गुण मत्स्यराष्ट्रमें (दूतोंद्वारा) मेरे सुननेमें आये हैं। इससे मैं मानता हूँ कि पाण्डव राजा विराटके रमणीय नगरमें निवास करते और छद्मवेष धारण करके गुप्तरूपसे विचरते हैं, अतः वहाँकी यात्रा करनी चाहिये।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+श्रुतः कृष्णानिमित्तेन इत्यत्र श्रुतः प्रसिद्धः ।
 </details>
 </details>
 
@@ -556,6 +621,17 @@ _दुर्योधनने कहा—_ मन्त्रियो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 21–22)</summary>
+
+By adopting all these expedients according to the customs of thy order, thou wilt, O foremost of men, attain enduring happiness in due time!'" [^g4_4_29_1_n1] [^g4_4_29_1_n2] [^g4_4_29_1_n3]
+
+[^g4_4_29_1_n1]: The word tirtha here means, as Nilakantha rightly explains spies and not holy spots.
+
+[^g4_4_29_1_n2]: Satram is explained by Nilakantha to mean here 'false disguise.' I think, however, such an interpretation to be far-fetched. It evidently means 'forest',--the use of 'pravisteshu' in connection with it almost settles the point.
+
+[^g4_4_29_1_n3]: This sloka is not correctly printed in any of the texts that I have seen. The reading that I adopt is that the second word is the participle of the root budh and not the instrumental of budhi; the last word again of the second line is a compound of valavatsu and avaleshu instead of (as printed in many books) valavatswavaleshu. Any other reading would certainly be incorrect. I have not consulted the Bombay text.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादन्यतरेणापि लाभोऽस्माकं भविष्यति ।  
@@ -567,6 +643,13 @@ _दुर्योधनने कहा—_ मन्त्रियो! म�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः दोमेंसे एक भी हो जाय, तो भी हमें लाभ ही होगा। इस रणयात्रासे हमारे कोषकी वृद्धि होगी और शत्रुओंका नाश हो जायगा। मत्स्यदेशका राजा विराट मेरे प्रति तिरस्कारका भाव रखकर यह भी कहा करता है कि पूर्वकालमें धर्मराज युधिष्ठिरने जिसका पालन-पोषण किया हो, वह दुर्योधनके अधिकारमें कैसे जा सकता है?।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्मादनन्तरेणापि इत्यत्र तस्मात् गोग्रहणात् अनन्तरेण युद्धायागतपाण्डवदर्शनेन ।
+
+कथं सुयोधनं गच्छेत् इत्यत्र युधिष्ठिरभृतः युधिष्ठिरः भृतो येन स विराट्ः पुरा युद्धात्पूर्वं गच्छेत् शरणं गच्छेत् ।
 </details>
 </details>
 

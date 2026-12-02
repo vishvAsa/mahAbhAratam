@@ -54,6 +54,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Then Kesava, the slayer of Madhu, also called Janardana, having conversed on various agreeable themes with the illustrious sons of Pandu and with those Brahmanas that were headed by Markandeya and having bid them farewell, mounted his car and called for Satyabhama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तैः संविदं कृत्वा यथावन्मधुसूदनः।  
@@ -79,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Satyabhama then, having embraced the daughter of Drupada, addressed her in these cordial words expressive of her feelings towards her: 'O Krishna, let there be no anxiety, no grief, for thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यभामा ततस्तत्र स्वजित्वा द्रुपदात्मजाम्।  
@@ -103,6 +113,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast no cause to pass thy nights in sleeplessness, for thou wilt surely obtain back the earth subjugated by thy husbands, who are all equal unto the gods. O thou of black eyes, women endued with such disposition and possessed of such auspicious marks, can never suffer misfortune long.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +164,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been heard by me that thou shall, with thy husbands, certainly enjoy this earth peacefully and freed from all thorns!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवश्यं च त्वया भूमिरियं निहतकण्टका।  
@@ -173,6 +193,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O daughter of Drupada, thou shalt certainly behold the earth ruled by Yudhishthira after the sons of Dhritarashtra have been slain and the deeds of their hostility avenged!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +225,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wilt soon behold those wives of the Kurus, who, deprived of sense by pride, laughed at thee while on thy way to exile, themselves reduced to a state of helplessness and despair!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यास्ताः प्रव्रजमानां त्वां प्राहसन् दर्पमोहिताः।  
@@ -226,6 +256,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know them all, O Krishna, that did thee any injury while thou wert afflicted, to have already gone to the abode of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव दुःखोपपन्नाया यैराचरितमप्रियम् ।  
@@ -248,6 +283,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy brave sons, Prativindhya by Yudhishthira and Sutasoma by Bhima, and Srutakarman by Arjuna, and Satanika by Nakula, and Srutasena begot by Sahadeva, are well and have become skilled in weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रस्ते प्रतिविन्ध्यश्च सुतसोमस्तथाविधः ।  
@@ -269,6 +309,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like Abhimanyu they are all staying at Dwaravati, delighted with the place. And Subhadra also, cheerfully and with her whole soul, looketh after them like thee, and like thee joyeth in them and deriveth much happiness from them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +341,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, she grieveth in their griefs and joyeth in their joys.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीयते तव निर्द्वन्द्वा तेभ्यश्च विगतज्वरा।  
@@ -316,6 +366,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mother of Pradyumna also loveth them with her whole soul. And Kesava with his sons Bhanu and others watcheth over them with especial affection. And my mother-in-law is ever attentive in feeding and clothing them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भजेत् सर्वात्मना चैव प्रद्युम्नजननी तथा।  
@@ -335,6 +390,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Andhakas and Vrishnis, including Rama and others, regard them with affection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +418,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O beautiful lady, their affection for thy sons is equal unto what they feel for Pradyumna.
+
+"Having said these agreeable and truthful and cordial words, Satyabhama desired to go to Vasudeva's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्यो हि प्रणयस्तेषां प्रद्युम्नस्य च भाविनि।  
@@ -380,6 +447,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the wife of Krishna then walked round the queen of the Pandavas. And having done so the beautiful Satyabhama mounted the car of Krishna. And the chief of the Yadavas, comforting Draupadi with a smile and causing the Pandavas to return, set out for his own city, with swift horses (yoked unto his car)."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

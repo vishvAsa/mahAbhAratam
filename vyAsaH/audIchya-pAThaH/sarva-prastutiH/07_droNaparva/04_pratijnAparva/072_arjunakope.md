@@ -35,6 +35,11 @@ title_full = "072 अभिमन्युकी मृत्युके का
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'When that terrible day, so fraught with the slaughter of creatures, departed, and when the sun set, the beautiful twilight of the evening spread itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ संशप्तकैः सार्धं युध्यमाने धनंजये।  
@@ -68,6 +73,11 @@ _धृतराष्ट्रने पूछा—_ संजय! जब अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The troops, O bull of Bharata's race, of both parties, had retired to their tents. Then the ape-bannered Jishnu, having slain a large number of Samsaptakas by means of his celestial weapons, proceeded towards his tent, mounted on that victorious car of his. And as he was proceeding, he asked Govinda, with voice choked with tears, 'Why is my heart afraid, O Kesava, and why both my speech falter?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +134,11 @@ _संजय बोले—_ भरतश्रेष्ठ! प्राण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Evil omens encounter me, and my limbs are weak. Thoughts of disaster possess my mind without living it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिष्टं चैव मे श्लिष्टं हृदयान्नापसर्पति।  
@@ -148,6 +163,11 @@ _संजय बोले—_ भरतश्रेष्ठ! प्राण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On earth, on all sides, various omens strike me with fear. Of many kinds are those omens and indications, and seen everywhere, foreboding dire calamity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +219,11 @@ _भगवान् श्रीकृष्ण बोले—_ अर्जु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Is it all right with my venerable superior, viz., the king with all his friends?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संध्यामुपास्यैव वीरौ वीरावसादने।  
@@ -218,6 +243,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'It is evident that everything is right with thy brother and his friends. Do not grieve, some trifling evil in another direction will happen.'
+
+"Sanjaya continued, 'Then those two heroes (viz., Krishna and Arjuna), having adored the Twilight, mounted on their car and proceeded, talking of the day's battle so destructive of heroes. Having achieved feats exceedingly difficult of accomplishment, Vasudeva and Arjuna, at last, reached the (Pandava) encampment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +291,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that slayer of hostile heroes, viz., Vibhatsu, beholding the camp joyless and melancholy and everything to be in confusion, addressed Krishna with an agonised heart, and said, 'O Janardana, no auspicious trumpet blows today, its blasts mingled with the beat of drums and the loud blare of conchs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नदन्ति नाद्य तूर्याणि मङ्गल्यानि जनार्दन।  
@@ -284,6 +321,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sweet Vina also is nowhere played upon in accompaniment with slapping of palms. Auspicious and delightful songs fraught with praise are nowhere recited or sung by our bards amongst the troops. The warriors also, all recede hanging down their heads. They do not tell me beholding me, as before, of the feats achieved by them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +354,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Madhava, is it all right with my brothers today? Beholding our own men plunged in grief, I know no peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +390,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Is it all right, O giver of honours, with the ruler of the Panchalas, or Virata, or all our warriors, O thou of unfading glory?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि शुद्‌ध्यति मे भावो दृष्ट्वा स्वजनमाकुलम्।  
@@ -369,6 +421,15 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, Subhadra's son, ever cheerful, doth not today, with his brothers, come out with smiles to receive me returning from battle.' [^g7_7_72_3_n1] [^g7_7_72_3_n2]
+
+[^g7_7_72_3_n1]: Twilight is herself the goddess who is supposed to be adored by certain prayers and on the occasion.
+
+[^g7_7_72_3_n2]: These slaps mark the cadences.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -637,6 +698,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Thus conversing, those two, (viz., Krishna and Arjuna), entered their own camp. And they saw that the Pandavas, all cheerless, were sitting, plunged in great grief. Beholding his brothers and sons, the ape-bannered Arjuna became very cheerless. Not seeing the son of Subhadra there, Arjuna said, 'Pale is the colour I behold of the faces of you all. I do not, again, see Abhimanyu. Nor doth he come to congratulate me. I heard that Drona had today formed the circular array. None amongst you, save the boy Abhimanyu, could break that array. I, however, did not teach him how to come out of that array, after having pierced it. Did you cause the boy to enter that array? Hath that slayer of heroes, viz., the son of Subhadra, that mighty bowman, having pierced that array, through numberless warriors of the enemy in battle, fallen, at last in the fight? Oh, tell me, how that hero of mighty arms and red eyes, born (in our line) like a lion on the mountain breast, and equal unto the younger brother of Indra himself, hath fallen on the field of battle?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृदुकुञ्चितकेशान्तं बालं बालमृगेक्षणम् ।  
@@ -682,6 +748,13 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What warrior, deprived on his senses by Death ventured to slay that dear son of Subhadra, that favourite of Draupadi and Kesava, that child ever loved by Kunti? Equal unto the high-souled Vrishni hero, Kesava, himself in prowess and learning and dignity, how hath he been slain on the field of battle?
+
+The favourite son of that daughter of the Vrishni race, always cherished by me, alas, if I do not see him I will repair to the abode of Yama. With locks ending in soft curls, of tender years, with eyes like those of a young gazelle, with tread like that of an infuriated elephant, tall like a Sala offshoot, of sweet speech accompanied with smiles, quiet, ever obedient to the behest of his superiors, acting like one of mature years though tender in age, of agreeable speech, reft of vanity, of great courage and great energy, of large eyes resembling lotus-petals, kind to those devoted to him, self-restrained, following nothing mean, grateful, possessed of knowledge, accomplished in weapons, unretreating from battle, always delighting in fight, and enhancing the fears of foes, engaged in the welfare of kinsmen, desirous of victory into sires, never striking first, perfectly fearless in battle, alas, if I do not behold that son, I will repair to the abode of Yama. In the counting of car-warriors always reckoned as a Maharatha, superior to me one and a half times, of tender years, of mighty arms, even dear to Pradyumna and Kesava and myself, alas, if I do not behold that son I will repair to the abode of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथेषु गण्यमानेषु गणितं तं महारथम् ॥ ३३ ॥  
@@ -712,6 +785,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of beautiful nose, of beautiful forehead, of fair eyes and eyebrows and lips, if I do not behold that face, what peace can my heart have?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुनसं सुललाटान्तं स्वक्षिभ्रूदशनच्छदम् ॥ ३५ ॥  
@@ -737,6 +815,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Melodious as the voice of the male Kokila, delightful, and sweet as the warblings of the Vina, without listening to his voice, what peace can my heart have?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -790,6 +873,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His beauty was unrivalled, rare even among the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवादनदक्षं तं पितॄणां वचने रतम् ॥ ३८ ॥  
@@ -842,6 +930,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without casting my eyes on that form, what peace can my heart have? Accomplished in saluting (his superiors) with reverence, and always obedient to the behests of his sires, alas, if I do not behold him, what peace can my heart have?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शयानं समुपासन्ति यं पुरा परमस्त्रियः ॥ ४० ॥  
@@ -867,6 +960,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Brave in battle, accustomed to every luxury, deserving of the softest bed, alas, he sleepeth today on the bare earth, as if there is none to take care of him, although he is foremost of those that have protectors to look after them. He on whom, while on his bed, the foremost of beautiful women used to attend, alas, he mangled with shafts, will have inauspicious jackals, prowling over the field, to attend upon him today. He who was formerly roused from his slumbers by singers and bards and panegyrists, alas, he will today be surely awakened by discordant beasts of prey. That beautiful face of his eminently deserved to be shaded by the umbrella, alas, the dust of battle-field will surely befoul today.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -920,6 +1018,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O child, unfortunate that I am, death forcibly takes thee away from me, who was never satiated with looking at thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हा पुत्रकावितृप्तस्य सततं पुत्रदर्शने ॥ ४३ ॥  
@@ -945,6 +1048,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, that abode of Yama, which is always the goal of persons of righteous deeds, that delightful mansion, illuminated today by thy own splendours, is rendered exceedingly beautiful by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -977,6 +1085,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, Yama and Varuna and Satakratu and Kuvera, obtaining thee as a favourite guest, are making much of thy heroic self. Thus indulging in diverse lamentations, like a merchant whose vessel has been sunken.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं वैवस्वतश्च त्वां वरुणश्च प्रियातिथिम् ॥ ४५ ॥  
@@ -1002,6 +1115,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arjuna, afflicted with great grief, asked Yudhishthira, saying, 'O, thou of Kuru's race, hath he ascended to heaven, having caused a great slaughter among the enemy and contended with the foremost warriors in the face of battle? Without doubt, while contending single-handed with foremost of warriors, countless in number, and fighting with vigour and resolution, his heart turned towards me from a desire of help.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1055,6 +1173,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While afflicted by Karna and Drona and Kripa and others with sharp shafts of diverse kinds and bright points, my sons of little strength, must have repeatedly thought, 'My father will in this press be my rescuer.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नूनं बहुभिर्यत्तैर्युध्यमानो नरर्षभैः ॥ ४८ ॥  
@@ -1082,6 +1205,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think, while indulging in such lamentations, he was felled on the ground by cruel warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1118,6 +1246,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, perhaps, when he was begotten by me, when he was the nephew of Madhva, when he was born in Subhadra he could not have uttered such lamentations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा मत्प्रसूतः स स्वस्रीयो माधवस्य च ॥ ५१ ॥  
@@ -1144,6 +1277,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, my heart, hard as it is, is made of the essence of the thunder, since it breaketh not, even though I do not behold that mighty-armed hero of red eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वज्रसारमयं नूनं हृदयं सुदृढं मम ॥ ५२ ॥  
@@ -1169,6 +1307,13 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How could those mighty bowmen of cruel hearts shoot their deep-piercing shafts upon that child of tender years, who, again, Was my son and the nephew of Vasudeva?
+
+That noble-hearted youth who, coming forward every day, used to congratulate me, alas, why doth he not present himself today to me when I come back having slain the foe? Without doubt, overthrown, he lieth today on the bare earth bathed in blood. Beautifying the earth by his body, he lieth like the sun fallen (from the firmament).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1248,6 +1393,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I grieve for Subhadra, who, hearing of the death in battle of her unretreating son, will, afflicted with sorrow, cast away her life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुभद्रामनुशोचामि या पुत्रमपलायिनम् ॥ ५६ ॥  
@@ -1273,6 +1423,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What will Subhadra missing Abhimanyu, say unto me? What also will Draupadi say unto me?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1300,6 +1455,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afflicted with grief as they are, what also shall I say unto them? Without doubt, my heart is made of the essence of the thunder, since it breaketh not in a thousand fragments at the sight of my weeping daughter-in-law, pierced with grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वज्रसारमयं नूनं हृदयं यन्न यास्यति ॥ ५८ ॥  
@@ -1325,6 +1485,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The leonine shouts of the Dhritarashtras swelling with pride did, indeed, enter my ears. Krishna also heard Yuyutsu, censuring the heroes (of the Dhritarashtra army in these words): 'Ye mighty car-warriors, having been unable to vanquish Vibhatsu, and having slain only a child, why do ye rejoice?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1378,6 +1543,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why, having done what is disagreeable to those two, viz., Kesava and Arjuna, in battle, why do you in joy roar like lions, when truly the hour for sorrow is come?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं तयोर्विप्रियं कृत्वा केशवार्जुनयोर्मृधे ॥ ६१ ॥  
@@ -1403,6 +1573,13 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The fruits of this sinful deed of Yours will soon overtake you. Heinous is the crime perpetrated by you.
+
+How long will it not bear its fruits?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1430,6 +1607,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rebuking them in these words, the high-souled son of Dhritarashtra by his Vaisya wife, went away, casting off his weapons afflicted with rage and grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तान् परिभाषन् वै वैश्यापुत्रो महामतिः ॥ ६३ ॥  
@@ -1455,6 +1637,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Krishna, why did you not tell me all this during the battle? I would then have consumed all those car-warriors of cruel hearts.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1488,6 +1675,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Then Vasudeva, consoling Partha who was afflicted with grief on account of his son, who was exceedingly anxious, whose eyes were bathed in tears, and who was, in fact, overwhelmed with this sorrow caused by the slaughter of his child, said unto him, 'Do not yield so to grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रशोकार्दितं पार्थं ध्यायन्तं साश्रुलोचनम् ॥ ६५ ॥  
@@ -1517,6 +1709,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the way of all brave, unretreating heroes, especially of Kshatriyas, whose profession is battle. O foremost of intelligent men, even this is the goal ordained by the authors of our scriptures for unretreating heroes engaged in battle. Death is certain for heroes that do not retreat. There is no doubt that Abhimanyu hath ascended to those regions that are reserved for persons of righteous acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1578,6 +1775,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull of Bharata's race, even this is coveted by all that are brave, viz., that they may die in battle, facing their foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्च सर्ववीराणां काङ्क्षितं भरतर्षभ।  
@@ -1597,6 +1799,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards Abhimanyu, he having slain in battle many heroic and mighty princes, hath met with that death in the face of battle which is coveted by heroes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1618,6 +1825,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not grieve, O tiger among men I The legislators of old have declared this to be the eternal merit of the Kshatriyas, viz., their death in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा शुचः पुरुषव्याघ्र पूर्वैरेष सनातनः।  
@@ -1637,6 +1849,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of the Bharatas, these brothers of thine are all exceedingly cheerless, as also the king, and these thy friends, seeing thee plunged in grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1658,6 +1875,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O giver of honours, comfort them in consoling words. That which should be is known to thee. It behoveth thee not to grieve.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतांश्च वचसा साम्ना समाश्वासय मानद।  
@@ -1677,6 +1899,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus comforted by Krishna of wonderful deeds, Partha then said these words unto all his brothers, with voice choked with sorrow: 'O lord of the earth, I desire to hear how the mighty-armed Abhimanyu, how that hero of large eyes, resembling lotus-petals, fought.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1718,6 +1945,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye will see that I will exterminate the foe with his elephants and cars and steeds, I will exterminate in battle those slayers of my son with all their followers and kinsmen. Ye all are accomplished in arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सनागस्यन्दनहयान् द्रक्ष्यध्वं निहतान् मया।  
@@ -1758,6 +1990,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye all were armed with weapons, how then could Subhadra's son be slain, even if it were the wielder of the thunder-bolt himself with whom he fought?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येवमहमज्ञास्यमशक्तान् रक्षणे मम ।  
@@ -1777,6 +2014,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, if I had known that Pandavas and the Panchalas would be able to protect my son in battle, I myself would have then protected him. Ye were then on your cars, ye were shooting your shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1798,6 +2040,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, how then could Abhimanyu be slain by the foe, causing a great carnage in your ranks?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो वः पौरुषं नास्ति न च वोऽस्ति पराक्रमः।  
@@ -1817,6 +2064,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, ye have no manliness, nor have ye any prowess, since in the very sight of you all was Abhimanyu slain. Or, I should chide my own self, since knowing that ye all are weak, cowardly, and irresolute, I went away!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1838,6 +2090,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, are your coats of mail and weapons of all kinds only ornaments for decking your persons, and were words given to you only for speaking in assemblies, that ye failed to protect my son (even though ye were clad in mail, armed from head to foot, and even though you had assured me in words of your competence)?--Having said these words, Partha sat down, holding bow and his excellent sword.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहोस्विद् भूषणार्थाय वर्म शस्त्रायुधानि वः।  
@@ -1857,6 +2114,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, none could, at that time, even look at Vibhatsu who then resembled the Destroyer himself in wrath, repeatedly drawing deep breaths.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1898,6 +2160,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+None of his friends or kinsmen could venture to look at or speak unto Arjuna, as he sat there exceedingly afflicted with grief on account of his son, and with face bathed in tears. None! Indeed could address him, save Vasudeva or Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भाषितुं शक्नुवन्ति द्रष्टुं वा सुहृदोऽर्जुनम्।  
@@ -1917,6 +2184,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These two, under all circumstances, were acceptable to Arjuna. And because they were highly reverenced and dearly loved, therefore, could they alone address him at such times. Then king Yudhishthira addressing Partha, of eyes like lotus-petals, who was then filled with rage and exceedingly afflicted with grief on account of the death of his son, said these words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

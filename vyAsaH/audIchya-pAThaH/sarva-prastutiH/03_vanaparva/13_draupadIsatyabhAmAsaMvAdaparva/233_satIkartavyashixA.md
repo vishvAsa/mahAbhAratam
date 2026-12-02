@@ -32,6 +32,11 @@ title_full = "233 द्रौपदीका सत्यभामाको स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Draupadi-Satyabhama Samvada)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपासीनेषु विप्रेषु पाण्डवेषु महात्मसु।  
@@ -65,6 +70,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "After those Brahmanas and the illustrious sons of Pandu had taken their seats, Draupadi and Satyabhama entered the hermitage. And with hearts full of joy the two ladies laughed merrily and seated themselves at their ease. And, O king, those ladies, who always spake sweetly to each other, having met after a long time, began to talk upon various delightful topics arising out of the stories of the Kurus and the Yadus. And the slender-waisted Satyabhama, the favourite wife of Krishna and the daughter of Satrajit, then asked Draupadi in private, saying, 'By what behaviour is it, O daughter of Drupada, that thou art able to rule the sons of Pandu--those heroes endued with strength and beauty and like unto the Lokapalas themselves?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथयामासतुश्चित्राः कथाः कुरुयदूत्थिताः ।  
@@ -96,6 +106,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beautiful lady, how is it that they are so obedient to thee and are never angry with thee? Without doubt the sons of Pandu, O thou of lovely features, are ever submissive to thee and watchful to do thy bidding!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव वश्या हि सततं पाण्डवाः प्रियदर्शने।  
@@ -117,6 +132,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me, O lady, the reason of this. Is it practice of vows, or asceticism, or incantation or drug at the time of the bath (in season) or the efficacy of science, or the influence of youthful appearance, or the recitation of particular formulae, or Homa, or collyrium and other medicaments? Tell me now, O princess of Panchala, of that blessed and auspicious thing by which, O Krishna, Krishna may ever be obedient to me."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +167,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"When the celebrated Satyabhama, having said this, ceased, the chaste and blessed daughter of Drupada answered her, saying, 'Thou askedest me, O Satyabhama, of the practices of women that are wicked. How can I answer thee, O lady, about the cause that is pursued by wicked females?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा सत्यभामा विरराम यशस्विनी।  
@@ -166,6 +191,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It doth not become thee, lady, to pursue the questions, or doubt me, after this, for thou art endued with intelligence and art the favourite wife of Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +248,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the husband learns that his wife is addicted to incantations and drugs, from that hour he beginneth to dread her like a serpent ensconced in his sleeping chamber. And can a man that is troubled with fear have peace, and how can one that hath no peace have happiness? A husband can never be made obedient by his wife's incantations. We hear of painful diseases being transmitted by enemies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदैव भर्ता जानीयान्मन्त्रमूलपरां स्त्रियम्।  
@@ -248,6 +283,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘उद्विग्नको शान्ति कैसी? और अशान्तको सुख कहाँ? अतः मन्त्र-तन्त्र करनेसे पति अपनी पत्नीके वशमें कदापि नहीं हो सकता॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पृष्ठतो विजयस्यापि इत्यत्र विजयस्य विजयनामकत्रिशूलस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -257,6 +297,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, they that desire to slay others, send poison in the shape of customary gifts, so that the man that taketh the powders so sent, by tongue or skin, is, without doubt, speedily deprived of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +317,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 औषधादिप्रयोगेऽनिष्टमाह अमित्रेति । गदान् रोगान् ॥१४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मूलप्रवादेन इत्यत्र गदाः व्याधयः । मूलं औषधमूलिका ।
 </details>
 </details>
 
@@ -303,6 +353,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Women have sometimes caused dropsy and leprosy, decrepitude and impotence and idiocy and blindness and deafness in men. These wicked women, ever treading in the path of sin, do sometimes (by these means) injure their husbands. But the wife should never do the least injury to her lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलोदरसमायुक्ताः श्वित्रिणः पलितास्तथा ।  
@@ -318,6 +373,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 जलोदरः उदररोगः वृकोदर इति पाठे कुक्षिव्याधिर्भस्मकनामा । श्वित्रिणः कुष्ठवन्तः ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपुम्भिः सत्कृता इत्यत्र अपुम्भिः क्लीबैः सत्कृताः समानतया कृताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -327,6 +387,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hear now, O illustrious lady, of the behaviour I adopt towards the high-souled sons of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +437,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Keeping aside vanity, and controlling desire and wrath, I always serve with devotion the sons of Pandu with their wives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +514,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 इङ्गितमभिप्रायः अध्यासितः क्षिप्तो यस्मिन् कटाक्षे तस्मात् इङ्गिताध्यासितात् ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इङ्गिताध्यायितादपि इत्यस्य सेवे इत्युत्तरेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -485,6 +560,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Restraining jealousy, with deep devotion of heart, without a sense of degradation at the services I perform, I wait upon my husbands. Ever fearing to utter what is evil or false, or to look or sit or walk with impropriety, or cast glances indicative of the feelings of the heart, do I serve the sons of Pritha--those mighty warriors blazing like the sun or fire, and handsome as the moon, those endued with fierce energy and prowess, and capable of slaying their foes by a glance of the eye. Celestial, or man, or Gandharva, young or decked with ornaments, wealthy or comely of person, none else my heart liketh.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवो मनुष्यो गन्धर्वो युवा चापि स्वलंकृतः।  
@@ -510,6 +590,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I never bathe or eat or sleep till he that is my husband hath bathed or eaten or slept,--till, in fact, our attendants have bathed, eaten, or slept. Whether returning from the field, the forest, or the town, hastily rising up I always salute my husband with water and a seat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभुक्तवति नास्नाते नासंविष्टे च भर्तरि।  
@@ -534,6 +619,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I always keep the house and all household articles and the food that is to be taken well-ordered and clean.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +670,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Carefully do I keep the rice, and serve the food at the proper time. I never indulge in angry and fretful speech, and never imitate women that are wicked.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिरस्कृतसम्भाषा दुःस्त्रियो नानुसेवती ।  
@@ -605,6 +700,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Keeping idleness at distance I always do what is agreeable. I never laugh except at a jest, and never stay for any length of time at the house-gate.
+
+I never stay long in places for answering calls of nature, nor in pleasure-gardens attached to the house. I always refrain from laughing loudly and indulging in high passion, and from everything that may give offence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनर्म चापि हसितं द्वारि स्थानमभीक्ष्णशः।  
@@ -620,6 +722,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अनर्म परिहासहीनम् । हसितं हासः । स्थानं स्थितिम् । अवस्करे तिरस्करोमि किरतेरिदं रूपम् । उत्करे इति वा । निष्कुटेषु गृहारामेषु ॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सप्तमं मारुतस्कन्धम् इत्यत्र मरुतां देवानां सप्तमं स्कन्धं स्वस्कन्धव्यतिरिक्तसप्तदिक्पालानां सप्तसङ्ख्याकं सेनास्कन्धं सेनासमुदायम् ।  
+द्वारि स्थानमभीक्ष्णश इत्यत्र अभीक्ष्णशः क्षणे क्षणे द्वारि स्थानं३ विसर्जये । अवस्करे ‘मूत्रं प्रस्त्राव उच्चारावस्करौ शमलं शकृत्’ इत्यभिधानात् मलमिनिर्मोचनसमये; ‘निष्कुटः कोटरं वा ना वल्लरी मञ्जरी स्त्रियाम्’ इत्यभिधानात् निष्कुटेषु निम्नस्थलेषु चिरं बहुकालं स्थानं अवस्थानं विसर्जये ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -630,6 +738,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O Satyabhama, I always am engaged in waiting upon my lords. A separation from my lords is never agreeable to me. When my husband leaveth home for the sake of any relative, then renouncing flowers and fragrant paste of every kind, I begin to undergo penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -648,6 +761,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 अतिहासातिरोषौ च क्रोधस्थानं च वर्जये।  
 निरताऽहं सदा सत्ये भर्तॄणामुपसेवने॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्रोधनं च विसर्जये इत्यत्र क्रोधनं परस्य क्रोधोत्पादनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -658,6 +776,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever my husband drinketh not, whatever my husband eateth not, whatever my husband enjoyeth not, I ever renounce.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -680,6 +803,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 भर्तृरहितं भर्तृवियोगः ॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सुमनोवर्जकायेता इत्यत्र सुमनांसि पुष्पाणि तेषां वर्जो वर्जनं यस्मिन् स तथोक्तः कायः तेन इता ।
 </details>
 </details>
 
@@ -724,6 +852,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O beautiful lady, decked in ornaments and ever controlled by the instruction imparted to me, I always devotedly seek the good of my lord. Those duties that my mother-in-law had told me of in respect of relatives, as also the duties of alms-giving, of offering worship to the gods, of oblations to the diseased, of boiling food in pots on auspicious days for offer to ancestors and guests of reverence and service to those that deserve our regards, and all else that is known to me, I always discharge day and night, without idleness of any kind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोपदेशं नियता वर्तमाना वराङ्गने ॥ ३२ ॥  
@@ -744,6 +877,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 स्वलङ्कृता सुप्रयता भर्तुः प्रियहिते रता।  
 ये च धर्माः कुटुम्बेषु श्वश्र्व्रा मे कथिताः पुरा॥३३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वलंकृताऽनु प्रयता इत्यत्र अनु भर्तारमनुसृत्य स्वभर्तरि अलंकृते सति स्वलंकृता भवामीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -755,6 +893,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having with my whole heart recourse to humility and approved rules I serve my meek and truthful lords ever observant of virtue, regarding them as poisonous snakes capable of being excited at a trifle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +954,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think that to be eternal virtue for women which is based upon a regard for the husband. The husband is the wife's god, and he is her refuge.
+
+Indeed, there is no other refuge for her. How can, then, the wife do the least injury to her lord?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पत्याश्रयो हि मे धर्मो मतः स्त्रीणां सनातनः।  
@@ -821,6 +971,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘मैं यह मानती हूँ कि पतिके आश्रयमें रहना ही स्त्रियोंका सनातन धर्म है। पति ही उनका देवता है और पति ही उनकी गति है। पतिके सिवा नारीका दूसरा कोई सहारा नहीं है, ऐसे पतिदेवताका भला कौन स्त्री अप्रिय करेगी?॥३७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स देवः स गतिः इत्यत्र गतिः सम्पत्तिः । तस्य पत्युः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -830,6 +985,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I never, in sleeping or eating or adorning any person, act against the wishes of my lord, and always guided by my husbands, I never speak ill of my mother-in-law.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +1022,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O blessed lady, my husbands have become obedient to me in consequence of my diligence, my alacrity, and the humility with which I serve superiors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवधानेन सुभगे नित्योत्थिततयैव च।  
@@ -886,6 +1051,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Personally do I wait every day with food and drink and clothes upon the revered and truthful Kunti--that mother of heroes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -927,6 +1097,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Never do I show any preference for myself over her in matters of food and attire, and never do I reprove in words that princess equal unto the Earth herself in forgiveness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टावग्रे ब्राह्मणानां सहस्राणि स्म नित्यदा।  
@@ -946,6 +1121,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Formerly, eight thousand Brahmanas were daily fed in the palace of Yudhishthira from off plates of gold. And eighty thousand Brahmanas also of the Snataka sect leading domestic lives were entertained by Yudhishthira with thirty serving-maids assigned to each.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -967,6 +1147,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besides these, ten thousand yatis with the vital seed drawn up, had their pure food carried unto them in plates of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशान्यानि सहस्राणि येषामन्नं सुसंस्कृतम्।  
@@ -986,6 +1171,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All these Brahamanas that were the utterers of the Veda, I used to worship duly with food, drink, and raiment taken from stores only after a portion thereof had been dedicated to the Viswadeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1008,6 +1198,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अग्रहारेण वैश्वदेवान्ते प्रथमदेयेनान्नेन ॥४५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तान् सर्वानग्रहारेण इत्यत्र अग्रहारेण श्रेण्याकारगृहसमुदायेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1027,6 +1222,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘कुन्तीनन्दन महात्मा युधिष्ठिरके एक लाख दासियाँ थीं, जो हाथोंमें शंखकी चूड़ियाँ, भुजाओंमें बाजूबंद और कण्ठमें सुवर्णके हार पहनकर बड़ी सजधजके साथ रहती थीं॥४६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कञ्चुकेयूरहारिण्य इत्यत्र कञ्चुः कञ्चुकः ।
 </details>
 </details>
 
@@ -1078,6 +1278,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious son of Kunti had a hundred thousand well-dressed serving-maids with bracelets on arms and golden ornaments on necks, and decked with costly garlands and wreaths and gold in profusion, and sprinkled with sandal paste. And adorned with jewels and gold they were all skilled in singing and dancing. O lady, I knew the names and features of all those girls, as also what they are and what they were, and what they did not. Kunti's son of great intelligence had also a hundred thousand maid-servants who daily used to feed guests, with plates of gold in their hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं दासीसहस्राणि कुन्तीपुत्रस्य धीमतः।  
@@ -1099,6 +1304,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while Yudhishthira lived in Indraprastha a hundred thousand horses and a hundred thousand elephants used to follow in his train. These were the possessions of Yudhisthira while he ruled the earth. It was I however, O lady, who regulated their number and framed the rules to be observed in respect of them; and it was I who had to listen to all complaints about them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1125,6 +1335,16 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अनुयात्रं स्वैरयात्रायामपि परिवारभूतम् ॥५०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अथो क्रुष्टम् इत्यत्र क्रुष्टम् आक्रोशं कुर्वत् ।  
+शतमश्वसहस्राणि दश इत्यत्र शतम् अश्वसहस्राणि, दश सहस्राणि चेत्यर्थः । नागायुतानि दश चेति वा ।
+
+प्रदिशामि शृणोमि च इत्यत्र प्रदिशामि वेतनां प्रदिशामि, तदीयं वाक्यं शृणोमि च ।
+
+अभयो देवलोकस्य इत्यत्र अभयः भयाभावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1134,6 +1354,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, I knew everything about what the maid-servants of the palace and other classes of attendants, even the cow-herds and the shepherds of the royal establishment, did or did not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1160,6 +1385,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O blessed and illustrious lady, it was I alone amongst the Pandavas who knew the income and expenditure of the king and what their whole wealth was.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं राज्ञः समुदयमायं च व्ययमेव च।  
@@ -1179,6 +1409,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those bulls among the Bharatas, throwing upon me the burden of looking after all those that were to be fed by them, would, O thou of handsome face, pay their court to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1200,6 +1435,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And this load, so heavy and incapable of being borne by persons of evil heart, I used to bear day and night, sacrificing my ease, and all the while affectionately devoted to them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमहं भारमासक्तमनाधृष्यं दुरात्मभिः ।  
@@ -1210,6 +1450,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘मुझपर जो भार रखा गया था, उसे दुष्ट स्वभावके स्त्री-पुरुष नहीं उठा सकते थे। परंतु मैं सब प्रकारका सुख-भोग छोड़कर रात-दिन उस दुर्वह भारको वहन करनेकी चेष्टा किया करती थी॥५५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रात्र्यहानि घटामि वै इत्यत्र घटामि घटयामि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1219,6 +1464,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while my husbands were engaged in the pursuit of virtue, I only supervised their treasury inexhaustible like the ever-filled receptacle of Varuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1239,6 +1489,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Day and night bearing hunger and thirst, I used to serve the Kuru princes, so that my nights and days were equal to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1281,6 +1536,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 संवननं वशीकरणम् ॥५८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एतत्संवननं मम इत्यत्र ‘वन सम्भक्तौ’ इति धातोः संवननं भर्तॄणां पूजा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1290,6 +1550,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I used to wake up first and go to bed last.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1317,6 +1582,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This, O Satyabhama, hath ever been my charm for making my husbands obedient to me! This great art hath ever been known to me for making my husbands obedient to me. Never have I practised the charms of wicked women, nor do I ever wish to practise them."
+
+Vaisampayana continued, "Hearing those words of virtuous import uttered by Krishna, Satyabhama, having first reverenced the virtuous princess of Panchala, answered saying, 'O princess of Panchala, I have been guilty, O daughter of Yajnasena, forgive me! Among friends, conversations in jest arise naturally, and without premeditation."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1349,6 +1621,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अभिपन्ना प्रार्थयाना ॥६१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अभिपन्नाऽस्मि इत्यत्र अभिपन्ना ज्ञातवती । सखीनां सोपहासं भाषितं कामकारं इच्छानुसारेण करणं घटते ।
 </details>
 </details>
 

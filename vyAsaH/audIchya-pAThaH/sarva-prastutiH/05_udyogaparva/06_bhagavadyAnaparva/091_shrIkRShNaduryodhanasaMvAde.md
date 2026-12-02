@@ -29,6 +29,11 @@ title_full = "091 श्रीकृष्णका दुर्योधनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–2)</summary>
+
+"Vaisampayana said, 'With Pritha's leave and having walked round her, the chastiser of foes, Govinda, also called Sauri, went to Duryodhana's palace that was furnished with great wealth, adorned with beautiful seats, and was like unto the abode of Purandara himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथामामन्त्र्य गोविन्दः कृत्वा चाभिप्रदक्षिणम्।  
@@ -75,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unobstructed by the orderlies-in-waiting, that hero of great fame crossed three spacious yards in succession and then entered that mansion looking like a mass of clouds, high as the summit of a hill, and blazing forth in splendour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य कक्ष्या व्यतिक्रम्य तिस्रो द्वाःस्थैरवारितः।  
@@ -107,6 +117,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he there beheld Dhritarashtra's son of mighty arms seated on his throne in the midst of a thousand kings and surrounded by all the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र राजसहस्रैश्च कुरुभिश्चाभिसंवृतम् ॥ ४ ॥  
@@ -132,6 +147,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he also beheld there Dussasana and Karna and Sakuni, the son of Suvala, seated on their respective seats by the side of Duryodhana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +179,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on that scion of Dasarha's race entering the court, Dhritarashtra's son of great fame rose up from his seat with his counsellors for honouring the slayer of Madhu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यागच्छति दाशार्हे धार्तराष्ट्रो महायशाः ॥ ६ ॥  
@@ -184,6 +209,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Kesava then greeted Dhritarashtra's sons and all his counsellors as also all the kings that were present there, according to their respective ages.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +241,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Achyuta of Vrishni's race then took his seat on a beautiful seat made of gold and overlaid with carpet embroidered with gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र जाम्बूनदमयं पर्यङ्कं सुपरिष्कृतम् ॥ ८ ॥  
@@ -236,6 +271,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Kuru king then offered unto Janardana a cow, and honey and curds and water, and placed at his service palaces and mansions and the whole kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +303,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then the Kauravas, with all the kings there present, worshipped Govinda on his seat and resembling the sun himself in splendour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गोविन्दमासीनं प्रसन्नादित्यवर्चसम् ॥ १० ॥  
@@ -288,6 +333,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 11–12)</summary>
+
+The worship being over, king Duryodhana invited him of Vrishni's race--that foremost of victors--to eat at his house, Kesava, however did not accept the invitation. The Kuru king Duryodhana seated in the midst of the Kurus, in a gentle voice but with deception lurking behind his words, eyeing Karna, and addressing Kesava, then said, 'Why, O Janardana, dost thou not accept the diverse kinds of viands and drinks, robes and beds that have all been prepared and kept ready for thee?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +391,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast granted aid to both sides; thou art engaged in the good of both parties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्मादन्नानि पानानि वासांसि शयनानि च ॥ १३ ॥  
@@ -373,6 +428,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–22)</summary>
+
+Thou art again the foremost of Dhritarashtra's relations and much loved by him. Thou, O Govinda, also knowest fully, and all things in details, both religion and profit. I, therefore, desire to hear, O bearer of the discus and the mace, what the true reason is of this thy refusal.'
+
+"Vaisampayana continued, 'The high-souled Govinda, of eyes like lotus leaves, then raising his mighty (right) arm, and in a voice deep as that of the clouds, replied unto the king in excellent words fraught with reasons,--words that were clear, distinct, correctly pronounced, and without a single letter dropped, saying, 'Envoys, O king, eat and accept worship only after the success of their missions. Therefore, O Bharata, after my mission becomes successful, thou mayest entertain me and my attendants.' Thus answered, Dhritarashtra's son again said unto Janardana, It behoveth thee not, O Kesava, to behave towards us in this way, Whether thou becomest successful, or unsuccessful, we are endeavouring to please thee, O slayer of Madhu, because of thy relationship with us. It seems, however, that all our efforts. O thou of Dasarha's race, are fruitless. Nor do we see the reason, O slayer of Madhu, in consequence of which, O foremost of men, thou acceptest not the worship offered by us from love and friendship. With thee, O Govinda, we have no hostility, no war. Therefore, on reflection, it will seem to thee that words such as these scarcely become thee.'
+
+"Vaisampayana continued, 'Thus addressed by the king, Janardana of Dasarha's race, casting his eyes on Dhritarashtra's son and ah his counsellors, replied, saying, 'Not from desire, nor from wrath, nor from malice, nor for gain, nor for the sake of argument, nor from temptation, would I abandon virtue. One taketh another's food when one is in distress. At present, however, O king, thou hast not inspired love in me by any act of thine, nor have I myself been plunged into distress. Without any reason, O king, thou hatest, from the moment of their birth, thy dear and gentle brothers,--the Pandavas--endued with every virtue. This unreasonable hatred of thine for the sons of Pritha ill becometh thee. The sons of Pandu are all devoted to virtue. Who, indeed, can do them the least injury? He that hateth them, hateth me; he that loveth them, loveth me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +625,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 23–25)</summary>
+
+Know that the virtuous Pandavas and my own self have but a common soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः प्रत्युवाच धार्तराष्ट्रं जनार्दनः।  
@@ -626,6 +695,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 26–27)</summary>
+
+He, who, following the impulses of lust and wrath, and from darkness of soul, hateth and seeketh to injure one that is possessed of every good quality, is regarded as the vilest of men. That wrathful wretch of every good quality, is regarded as the vilest of men. That wrathful wretch of uncontrolled soul, who, from ignorance and avarice hateth his kinsmen endued with every auspicious quality, can never enjoy his prosperity long.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकस्माद् द्वेष्टि वै राजन् जन्मप्रभृति पाण्डवान्।  
@@ -670,6 +744,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 28–30)</summary>
+
+He, on the other hand, who, by good offices, winneth over persons endued with good qualities, even if he beareth aversion of them within his heart, enjoyeth prosperity and fame for ever and ever.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -791,6 +870,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 32–33)</summary>
+
+Defiled by wickedness, all this food, therefore, deserveth not to be eaten by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमेतन्न भोक्तव्यमन्नं दुष्टाभिसंहितम् ।  
@@ -842,6 +926,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The food supplied by Vidura alone, should, I think, be eaten by me.'
+
+'Having said this unto Duryodhana who was ever incapable of bearing anything against his own wishes, Kesava of mighty arms then came out of that blazing palace of Dhritarashtra's son. And the high-souled Vasudeva of mighty arms, coming out of that mansion, directed his steps towards the abode of the illustrious Vidura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्याय च महाबाहुर्वासुदेवो महामनाः।  
@@ -863,6 +954,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 35–38)</summary>
+
+And while that mighty-armed one staying within Vidura's abode, thither came unto him Drona, and Kripa, and Bhishma, and Vahlika, and many of the Kauravas. And the Kauravas that came there addressed Madhava, the heroic slayer of Madhu, saying, 'O thou of Vrishni's race, we place at thy disposal our houses with all the wealth within them.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -931,6 +1027,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'The slayer of Madhu, of mighty energy, answered them saying, 'Ye may go away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्षत्तान्नपानानि शुचीनि गुणवन्ति च।  
@@ -950,6 +1051,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am much honoured by these your offers.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -976,6 +1082,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after all the Kurus had gone away, Vidura, with great care entertained that unvanquished hero of Dasarha's race with every object of desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

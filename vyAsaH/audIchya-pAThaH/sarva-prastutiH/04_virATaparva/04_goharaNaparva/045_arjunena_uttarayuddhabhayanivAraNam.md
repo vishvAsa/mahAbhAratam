@@ -124,6 +124,11 @@ _अर्जुनने कहा—_ पुरुषसिंह! अब त�
 
 उपासङ्गान् तूणीरान् ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्षिप्रं नह्यीहि वै रथ इत्यत्र ‘णह बन्धने’ इति धातोः सन्नद्धं कुरु ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -138,6 +143,15 @@ _अर्जुनने कहा—_ पुरुषसिंह! अब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Uttara said, 'O hero, mounting on this large car with myself as driver, which division of the (hostile) army wouldst thou penetrate? Commanded by thee, I would drive thee thither?'
+
+"Arjuna said, 'I am pleased with thee, O tiger among men. Thou hast no cause of fear. I will rout all thy foes in battle, O great warrior, And, O thou of mighty arms, be at thy ease. Accomplishing great and terrible feats in the melee, I will fight with thy foes. Tie quickly all those quivers to my car, and take (from among those) a sword of polished blade and adorned with gold.'
+
+"Vaisampayana continued, 'Hearing these words of Arjuna, Uttara cast off all inactivity. And he speedily alighted from the tree, bringing with him Arjuna's weapons. Then Arjuna addressed him, saying, 'Yes, I will fight with the Kurus and recover thy kine. Protected by me, the top of this car will be to thee as a citadel.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +208,11 @@ _अर्जुन बोले—_ मैं कौरवोंसे यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The passages and alleys and other divisions of this car will be the streets and edifices of that fortified city.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संकल्पपक्षविक्षेपं बाहुप्राकारतोरणम् ।  
@@ -221,6 +240,13 @@ _अर्जुन बोले—_ मैं कौरवोंसे यु�
 
 ज्या धनुर्मौर्वी सैव क्षेपणानि गोलासनानि नालिकाख्यानि यस्मिन् । क्रोधेन परजिघांसाहेतुना चित्तवृत्तिविशेषेण निमित्तभूतेन कृतं परिष्कृतं द्वयमपि ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सङ्कल्पगाढपरिखम् इत्यत्र सम्यक्कल्पः कल्पना यस्याः सा सङ्कल्पा गाढपरिखा यस्मिन्, त्रिदण्डतूणसम्बाधं त्रिमानदण्डप्रमाणाः त्रिदण्डाः तूणाः स्थूणाः तेषां सम्बाधा यस्मिन् ।
+
+ज्याक्षेपनिनदारावं ज्याक्षेपनिनदैः सह आरावो वादित्रध्वनिर्यस्मिन्, नेमीनिनददुन्दुभि नेमीनिनदैः सह दुन्दुभयो यस्मिन्, शरैः जालैर्गवाक्षैः वितानैः उल्लोचैश्च आढ्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -230,6 +256,11 @@ _अर्जुन बोले—_ मैं कौरवोंसे यु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These my arms will be its ramparts and gateways. This treble pole and my quiver will constitute defensive works inaccessible to the foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +292,13 @@ _अर्जुन बोले—_ मैं कौरवोंसे यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This my banner--single and grand--will it not alone be equal unto those of thy city? This my bow-string will constitute the catapults and cannons for vomiting forth missiles on the besiezing ghost. My excited wrath will make that fortress formidable, and the clatter of my car-wheels--will it not resemble the kettle-drums of thy capital? Ridden by myself wielding the Gandiva, this car will be incapable of being vanquished by the hostile host, O son of Virata, let thy fear be dispelled.'
+
+"Uttara said, 'I am no longer afraid of these. I know thy steadiness in battle, which is even like unto that of Kesava or Indra himself. But reflecting on this, I am continually bewildered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभेमि नाहमेतेषां जानामि त्वां स्थिरं युधि।  
@@ -285,6 +323,11 @@ _उत्तरने कहा—_ अब मैं उनसे नहीं 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Foolish as I am, I am incapable of arriving at certain conclusion. By what distressful circumstances could a person of such handsome limbs and auspicious signs become deprived of manhood!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +374,13 @@ _उत्तरने कहा—_ अब मैं उनसे नहीं 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, thou seemest to me to be Mahadeva, or Indra, or the chief of the Gandharvas, dwelling in the guise only of one of the third sex.'
+
+"Arjuna said, 'I tell thee truly that I am only observing this vow for a whole year agreeable to the behest of my elder brother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्ये त्वां क्लीबवेषेण चरन्तं शूलपाणिनम्।  
@@ -371,6 +421,11 @@ _उत्तरने कहा—_ अब मैं उनसे नहीं 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, I am not truly one of the neuter sex, but I have adopted this vow of eunuchism from subservience to another's will and from desire of religious merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (उर्वशीशापसम्भूतं क्लैब्यं मां समुपस्थितम्।  
@@ -390,6 +445,11 @@ _उत्तरने कहा—_ अब मैं उनसे नहीं 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _अर्जुन बोले—_ महाबाहो! उर्वशीके शापसे मुझे यह नपुंसकभाव प्राप्त हुआ है। पूर्वकालमें मैं अपने बड़े भाईकी आज्ञासे देवलोकमें गया था। वहाँ सुधर्मा नामक सभामें मैंने उस समय उर्वशी अप्सराको देखा। वह परम सुन्दर रूप धारण करके वज्रधारी इन्द्रके समीप नृत्य कर रही थी। मेरे वंशकी मूलहेतु (जननी) होनेके कारण मैं उसे अपलक नेत्रोंसे देखने लगा। तब वह रातमें सोते समय रमणकी इच्छासे मेरे पास आयी, परंतु मैंने उसे प्रणाम करके (उसकी इच्छाकी पूर्ति न करके) उसका माताके समान सत्कार किया। तब उसने कुपित होकर मुझे शाप दे दिया—‘तुम नपुंसक हो जाओ।’ तब इन्द्रने वह शाप सुनकर मुझसे कहा—‘पार्थ! तुम नपुंसक होनेसे डरो मत। यह तुम्हारे लिये अज्ञातवासके समय उपकारक होगा।’ इस प्रकार देवराज इन्द्रने मुझपर अनुग्रह करके यह आश्वासन दिया और स्वर्गलोकसे यहाँ भेजा। अनघ! वही यह व्रत प्राप्त हुआ था, जिसको मैंने पूरा किया है।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परवान् नाथवान् ।
 </details>
 </details>
 
@@ -439,6 +499,13 @@ _अर्जुन बोले—_ महाबाहो! उर्वशी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O prince, know me now to have completed my vow.'
+
+"Uttara said, 'Thou hast conferred a great favour on me today, for I now find that my suspicion was not altogether unfounded.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परमोऽनुग्रहो मेऽद्य यतस्तर्को न मे वृथा।  
@@ -460,6 +527,11 @@ _उत्तरने कहा—_ नरश्रेष्ठ! आज मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, such a person as thou, O best of men, cannot be of the neuter sex. I have now an ally in battle. I can now fight with the celestials themselves. My fears have been dispelled. What shall I do? Command me now. Trained in driving cars by a learned preceptor I will, O bull among men, hold the reins of thy horses that are capable of breaking the ranks of hostile cars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +560,11 @@ _उत्तरने कहा—_ नरश्रेष्ठ! आज मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know me, O bull among men, to be as competent a charioteer as Daruka of Vasudeva, or Matali of Sakra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारुको वासुदेवस्य यथा शक्रस्य मातलिः।  
@@ -508,6 +585,11 @@ _उत्तरने कहा—_ नरश्रेष्ठ! आज मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The horse that is yoked unto the right-hand pole (of thy car) and whose hoofs as they light on the ground are scarcely visible when running, is like unto Sugriva of Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य याते न पश्यन्ति भूमौ क्षिप्तं पदं पदम्।  
@@ -523,6 +605,11 @@ _उत्तरने कहा—_ नरश्रेष्ठ! आज मु�
 
 याते गमने पदं पदं सर्वमपि पदं भूमौ क्षिप्तं तत उद्गृहीतं वा न पश्यन्ति वेगवत्त्वात् सुग्रीवमेघपुष्पशैब्यबलाहका भगवतोऽश्वास्तत्साम्यमेषां वाहानामुक्तम् ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यस्य यातो न पश्यन्ति इत्यत्र यातः गच्छतः यस्य अश्वस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -532,6 +619,11 @@ _उत्तरने कहा—_ नरश्रेष्ठ! आज मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This other handsome horse, the foremost of his race, that is yoked unto the left pole, is, I regard, equal in speed to Meghapushpa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +644,11 @@ _उत्तरने कहा—_ नरश्रेष्ठ! आज मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This (third) beautiful horse, clad in golden mail, yoked unto the rear-pole on the left, is, I regard, Sivya equal in speed to but superior in strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -584,6 +681,11 @@ _उत्तरने कहा—_ नरश्रेष्ठ! आज मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And this (fourth) horse, yoked to the rear-pole on the right, is regarded as superior to Valahaka in speed and strength. This car is worthy of bearing on the field of battle a bowman like thee, and thou also art worthy of fighting on this car. This is what I think!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽयं वहति मे पार्ष्णिं दक्षिणामभितः स्थितः।  
@@ -603,6 +705,11 @@ _उत्तरने कहा—_ नरश्रेष्ठ! आज मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then Arjuna, endued with great energy, took off the bracelets from his arms and wore on his hands a pair of beautiful gloves embroidered with gold. And he then tied his black and curling locks with a piece of white cloth. And seated on that excellent car with face turned to the east, the mighty-armed hero, purifying his body and concentrating his soul, recalled to his mind all his weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +764,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 पर्यमुञ्चत्त तदा शुभे इति पाठे तु कुण्डले इति शेषः ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततो विमुच्य बाहुभ्याम् इत्यत्र विमुच्य शवाकारचर्मणो विमुच्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -694,6 +806,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all the weapons came, and addressing the royal son of Partha, said, 'We are here, O illustrious one. We are thy servants, O son of Indra.' And bowing unto them, Partha received them unto his hands and replied unto them, saying, 'Dwell ye all in my memory.' And obtaining all his weapons, the hero looked cheerful. And quickly stringing his bow, the Gandiva, he twanged it. And the twang of that bow was as loud as the collision of two mighty bulls. And dreadful was the sound that filled the earth, and violent was the wind that blew on all sides. And thick was the shower of fallen meteors and all sides were enveloped in gloom. And the birds began to totter in the skies and large trees began to shake. And loud as the burst of the thunder, the Kurus knew from that sound that it was Arjuna that drew with his hands the string of his best of bows from his car. And Uttara said, 'Thou, O best of Pandavas, art alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊचुश्च पार्थं सर्वाणि प्राञ्जलीनि नृपात्मजम्।  
@@ -713,6 +830,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These mighty car-warriors are many.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -764,6 +886,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How wilt thou vanquish in battle all these that are skilled in every kind of weapon?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य विक्षिप्यमाणस्य धनुषोऽभून्महाध्वनिः ।  
@@ -791,6 +918,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou, O son of Kunti, art without a follower, while the Kauravas have many.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -845,6 +977,11 @@ _उस समय उत्तर बोला—_ पाण्डवश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this, O thou of mighty arms, that I stay beside thee, stricken with fear.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असहायोऽसि कौन्तेय ससहायाश्च कौरवाः।  
@@ -866,6 +1003,11 @@ _उस समय उत्तर बोला—_ पाण्डवश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bursting out into loud laughter, Partha said unto him, 'Be not afraid, O hero, what friendly follower had I while fighting with the mighty Gandharvas on the occasion of the Ghoshayatra?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच पार्थो मा भैषीः प्रहस्य स्वनवत् तदा ॥ ३५ ॥  
@@ -881,6 +1023,11 @@ _उस समय उत्तर बोला—_ पाण्डवश्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who was my ally while engaged in the terrific conflict at Khandava against so many celestials and Danavas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -902,6 +1049,11 @@ _उस समय उत्तर बोला—_ पाण्डवश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who was my ally when I fought, on behalf of the lord of the celestials against the mighty Nivatakavachas and the Paulomas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवातकवचैः सार्धं पौलोमैश्च महाबलैः।  
@@ -921,6 +1073,11 @@ _उस समय उत्तर बोला—_ पाण्डवश्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And who was my ally, O child, while I encountered in battle innumerable kings at the Swayamvara to the princess of Panchala?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -943,6 +1100,15 @@ _उस समय उत्तर बोला—_ पाण्डवश्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Trained in arms by the preceptor Drona, by Sakra, and Vaisravana, and Yama, and Varuna, and Agni, and Kripa, and Krishna of Madhu's race, and by the wielder of the Pinaka (Siva), why shall I not fight with these? Drive thou my car speedily, and let thy heart's fever be dispelled.'" [^g4_4_45_7_n1] [^g4_4_45_7_n2]
+
+[^g4_4_45_7_n1]: Some texts read,--'One large meteor fell.'
+
+[^g4_4_45_7_n2]: In some editions read,--Bharata dwijam, and Maha-hardam for maha-drumam. The meaning would then be,--'The banners (of the hostile army) began to tremble in the sky, and large lakes were agitated."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

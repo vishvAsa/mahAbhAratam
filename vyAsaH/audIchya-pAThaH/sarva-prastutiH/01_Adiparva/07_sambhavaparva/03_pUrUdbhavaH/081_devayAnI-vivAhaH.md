@@ -70,6 +70,13 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'Yayati then, on returning to his capital which was like unto the city of Indra, entered his inner apartments and established there his bride Devayani. And the monarch, directed by Devayani, established Vrishaparvan's daughter Sarmishtha in a mansion especially erected near the artificial woods of Asokas in his gardens.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन दासीसहस्रेण सार्धं शर्मिष्ठया तदा।  
@@ -116,6 +123,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king surrounded Vrishaparvan's daughter Sarmishtha with a thousand maids and honoured her by making every arrangement for her food and garments. But it was with Devayani that the royal son of Nahusha sported like a celestial for many years in joy and bliss. And when her season came, the fair Devayani conceived. And she brought forth as her first child a fine boy. And when a thousand years had passed away, Vrishaparvan's daughter Sarmishtha having attained to puberty saw that her season had come. She became anxious and said to herself, 'My season hath arrived. But I have not yet chosen a husband. O, what hath happened, what should I do? How am I to obtain the fruition of my wishes? Devayani hath become mother. My youth is doomed to pass away in vain. Shall I choose him also for my husband whom Devayani hath chosen?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिबन्तीर्ललमानाश्च दिव्याभरणभूषिताः ।  
@@ -149,6 +161,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is, indeed, my resolve: that monarch should give me a son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपेणाप्रतिमां तासां स्त्रीणां मध्ये वराङ्गनाम्।  
@@ -179,6 +196,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Will not the virtuous one grant me a private interview?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +234,11 @@ _ययातिने पूछा—_ दो हजार[*] कुमार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'While Sarmishtha was thus busy with her thoughts, the king wandering listlessly came to that very wood of Asokas, and beholding Sarmishtha before him, stood there in silence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आख्यास्याम्यहमादत्स्व वचनं मे नराधिप।  
@@ -231,6 +258,11 @@ _देवयानी बोली—_ महाराज! मैं स्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Sarmishtha of sweet smiles seeing the monarch before her with nobody to witness what might pass, approached him and said with joined palms, 'O son of Nahusha, no one can behold the ladies that dwell in the inner apartments of Soma, of Indra, of Vishnu, of Yama, of Varuna, and of thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +289,11 @@ _देवयानी बोली—_ महाराज! मैं स्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou knowest, O king, that I am both handsome and well-born.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं तु ते सखी दासी कन्येयं वरवर्णिनी।  
@@ -281,6 +318,11 @@ _ययाति बोले—_ सुन्दरी! यह असुरर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I solicit thee, O king!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +373,13 @@ _देवयानी बोली—_ नरश्रेष्ठ! सब ल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My season hath arrived. See that it goeth not in vain.'
+
+"Yayati answered, 'Well do I know that honour of birth is thine, born as thou art in the proud race of the Danavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +448,11 @@ _देवयानीने पूछा—_ महाराज! आप कि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art also gifted with beauty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगलिप्सुरहं भद्रे पानीयार्थमुपागतः ।  
@@ -424,6 +478,11 @@ _ययातिने कहा—_ भद्रे! मैं एक हिं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not, indeed, see even the speck of a fault in thy feature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वाभ्यां कन्यासहस्राभ्यां दास्या शर्मिष्ठया सह।  
@@ -448,6 +507,11 @@ _देवयानीने कहा—_ राजन्! आपका कल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Usanas commanded me, while I was united with Devayani, that never should Vrishaparvan's daughter he summoned to my bed.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +574,11 @@ _देवयानीने कहा—_ नहुषनन्दन! ब्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sarmishtha then said, 'It hath been said, O king, that it is not sinful to lie on the occasion of a joke, in respect of women sought to be enjoyed, on occasions of marriage, in peril of immediate death and of the loss of one's whole fortune. Lying is excusable on these five occasions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +696,11 @@ _ययाति बोले—_ देवि! विज्ञ पुरुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, it is not true that he is fallen who speaks not the truth when asked.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +820,11 @@ _देवयानीने कहा—_ राजन्! मैंने आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both Devayani and myself have been called hither as companions to serve the same purpose. When, therefore, thou hadst said that you wouldst confine thyself to one only amongst as, that was a lie thou hadst spoken.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वरितं देवयान्याथ संदिष्टं पितुरात्मनः।  
@@ -766,6 +845,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yayati replied, 'A king should ever be a model in the eyes of his people. That monarch certainly meets with destruction who speaks an untruth. As for myself, I dare not speak an untruth even if the greatest loss threatens me!' Sarmishtha answered, 'O monarch, one may look upon her friend's husband as her own. One's friend's marriage is the same as one's own. Thou hast been chosen by my friend as her husband. Thou art as much my husband, therefore.' Yayati then said, 'It is, indeed my vow always to grant what one asketh. As thou askest me, tell me then what I am to do.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -823,6 +907,11 @@ _देवयानी बोली—_ तात! ये नहुषपुत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sarmishtha then said, 'Absolve me, O king, from sin. Protect my virtue. Becoming a mother by thee, let me practise the highest virtue in this world. It is said, O king, that a wife, a slave, and a son can never earn wealth for themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृतोऽनया पतिर्वीर सुतया त्वं ममेष्टया।  
@@ -873,6 +962,11 @@ _ययाति बोले—_ भार्गव ब्रह्मन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What they earn always belongeth to him who owneth them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मात् त्वां विमुञ्चामि वृणु त्वं वरमीप्सितम्।  
@@ -897,6 +991,13 @@ _शुक्राचार्यने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am, indeed, the slave of Devayani. Thou art Devayani's master and lord. Thou art, therefore, O king, my master and lord as much as Devayani's! I solicit thee! O, fulfil my wishes!'
+
+"Vaisampayana continued, 'Thus addressed by Sarmishtha, the monarch was persuaded into the truth of all she spoke. He therefore, honoured Sarmishtha by protecting her virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1038,13 @@ _शुक्राचार्यने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they passed some time together. And taking affectionate farewell of each other, they then parted, each returning to whence he or she had come.
+
+"And it came to pass that Sarmishtha of sweet smiles and fair eyebrows conceived in consequence of that connection of hers with that best of monarchs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -984,6 +1092,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, that lotus-eyed lady then in due course of time brought forth a son of the splendour of a celestial child and of eyes like-lotus-petals.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "31 पवनः पवतामस्मि"
 
 10.31 Of moving things, namely, of things whose nature is to move, I am the wind. Of those who bear weapons, I am Rama. Here the ality of bearing weapons is the Vibhuti, as no other sense is possible. Aditya etc., being individual selves, constitute attributes of the Lord, who is their Self as they constitute His body. Therefore they stand in the same position of the attribute as that of bearing weapons.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of fluids, I am Pāvana; of the wearers of weapons, I am Rāma; of the finny tribe, I am the dolphin; of rivers, I am Jāhnavī.footnote{Ganges, the daughter of Jahnu Rishi. (Vide Vishṇu: Pur: IV. 7-3, 4.)}
+</details>
 </details>
 
 </div>
@@ -99,6 +104,7 @@ jahnavi, Ganga; srotasam, among rivers, among streams of water.
 नदीनां मध्ये सर्वनदीश्रेष्ठा जाह्नवी गङ्गाहमस्मि।
 </details>
 
+
 <details><summary>रामरायः - ३१</summary>
 
 पवन इति। पवतां जगत्परिशुद्धिहेतूनां जलाग्न्यादीनां मध्ये वायुरुत्कृष्टः। तस्य निखिलगगनभागचारित्वेन सर्वव्यापित्वात् सर्वपावनत्वमिति। राम इति परशुरामबलरामयोर्व्युदासायाह— दाशरथिरिति। न च दाशरथेरेव कथमुत्कृष्टत्वमिति वाच्यम् ; रामबाणस्य सप्ततालपर्वतभूमीनां युगपत् क्षणादेव भेदकत्वेन, अमोघत्वेन च, रामस्यापि सर्वक्षत्रियहन्तृपरशुरामजेतृत्वेन च राम उत्कृष्टः शस्त्रधारिष्विति। यद्यपि परशुरामोऽप्युत्कृष्टस्तथापि तस्मादपि राम उत्कृष्ट इति दाशरथिरिह निर्दिष्टः। शस्त्रभृतः शस्त्रादिभिर्युद्धकारिणो वीरपुरुषाः भीष्मद्रोणाश्वत्थामकर्णार्जुनरावणकुम्भकर्णादयः। रामस्यापि शस्त्रभृत्त्वात् तदन्तःप्रवेशः। शस्त्र- भृत्त्वम् अत्र जातिः। रामस्तु व्यक्तिरिति विवेकः। अतो राम एवात्र विभूतिः; न तु शस्त्रभृतः। शस्त्रभृतां वृक्षादिस्थानीयत्वाद् रामस्य चाश्वत्थस्थानीयत्वात् तत्तज्जातीयोत्कृष्टपदार्थस्यैव विभूतित्वात्। 
@@ -116,6 +122,23 @@ jahnavi, Ganga; srotasam, among rivers, among streams of water.
 किञ्च ‘आदित्यादयः क्षेत्रज्ञा ईश्वरशरीरत्वाच्छस्त्रभृत्स्थानीयाः, रामस्त्वीश्वरः स्वयमेवे’ति यदुक्तं रामानुजेन ; तच्चासत् । शस्त्रभृतां जीवानां मध्ये शस्त्रभृतो जीवस्यैवोत्कृष्टस्य भगवद्विभूतित्वेन वक्तव्यत्वात् , तं प्राकरणिकमर्थं विहाय जीवेभ्य ईश्वर उत्कृष्ट इति शस्त्रभृद्भ्योऽशस्त्रभृत ईश्वरस्योत्कृष्टीकरणमिहानुचितमिति। 
 
 मकर इति। तस्य जलजन्तुषु मत्स्येषूत्कृष्टत्वं बलक्रौर्यादिमत्त्वेन। अत एव तस्य मत्स्यराजत्वव्यपदेशः। स्रवन्त्यो नद्यः। विष्णुपादोद्भवत्वादिना गङ्गायाः प्राशस्त्यम्॥३१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of purifiers I am the wind, Râma of warriors am I, of fishes I am the shark, of streams I am the Ganges.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+पवन इति । पवतां पावनकर्तॄणां मध्ये पवनो वायुरहं । शस्त्रभृतां मध्ये रामो दाशरथिरहं । स्रोतसां स्रोतोवतीनां नदीनां मध्ये जाह्नवी गङ्गाऽहम् ।  
+आदित्यादिविभूतीनां विष्ण्वादिविभूतिविशेषाणां च स्वमात्रत्वं सूचयितुं विकाराणां सर्वेषामादिर्मध्यं चान्तश्चाहमेव सर्वात्मा परिपूर्ण इत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पवन इति । पवतां पावयितॄणां वायुरहमस्मीत्याह—पवन इति । वायुस्पर्शस्य परिशुद्धिहेतुत्वात् । शस्त्रभृतां दाशरथिरहमस्मीत्याह—राम इति । सत्यप्रतिज्ञाशालित्वादप्रतिद्वंद्वपौरुषत्वाच्च । जलचराणां झषाणामधिपो ऽस्मीत्याह—मकरश्चेति । जलचरसत्त्वानामहिकसत्त्वात् । स्रोतसां नदीनां गङ्गा ऽस्मीत्याह—जाह्नवीति । सरित्प्रवरत्वात् ।  
+सृष्टिस्थितिलयाध्यात्मविद्यावादा मद्भूतित्वेन चिन्त्या इत्याह—
 </details>
 </details>
 
@@ -140,6 +163,11 @@ jahnavi, Ganga; srotasam, among rivers, among streams of water.
 **आनन्देति**। आद्येऽर्थे विग्रहं दर्शयति -- **रश्चे**ति।
 रश्चासावमश्चेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And I am Pavana (the purifier) of purifiers; I am Râma among those that bear weapons; and of fishes I am Makara; of streams I am Jânhavi (Ganga);
+</details>
 </details>
 
 </div>
@@ -149,12 +177,18 @@ jahnavi, Ganga; srotasam, among rivers, among streams of water.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.31 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+पवनः पवतामस्मि रामः शस्त्रभृतामहम् ।  
+झषाणां मकरश्चास्मि स्रोतसामस्मि जाह्नवी ॥ ३१ ॥
 </details>
 </details>
 
@@ -230,6 +264,16 @@ jahnavi, Ganga; srotasam, among rivers, among streams of water.
 am; रामः Rama; शस्त्रभृताम् among wielders of weapons (warriors); अहम्
 I; झषाणाम् among fishes; मकरः Makara (shark); च and; अस्मि (I) am;
 स्रोतसाम् among streams; अस्मि (I) am; जाह्नवी the Ganga.Commentary The holy river Ganga (spelt Ganges in English) was swallowed by Jahnu when she was being brought down by Bhagiratha from heaven. Hence the name Jahnavi for Ganga.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am the wind among those who move fast, of wielders of weapons I am Rāma, among fish I am the Makara, of rivers I am the Gaṅgā.
+</details>
+
+<details><summary>Telang</summary>
+
+I am the wind among those that blow. I am Râma among those that wield weapons. Among fishes I am Makara, and among streams the Gâhnavî.
 </details>
 </details>
 

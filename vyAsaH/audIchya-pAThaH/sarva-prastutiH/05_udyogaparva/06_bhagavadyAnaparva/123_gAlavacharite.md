@@ -29,6 +29,11 @@ title_full = "123 स्वर्गलोकमें ययातिका स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Sent back to heaven by those righteous kings, distinguished by the liberality of their sacrificial presents, Yayati possessed of daughter's sons, dismissed them and reached the celestial regions. Attaining to the eternal region obtained through the merit of his daughter's sons, and adorned by his own deeds, Yayati, bathed in shower of fragrant flowers and hugged by perfumed and delicious breezes, blazed forth with great beauty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सद्भिरारोपितः स्वर्गं पार्थिवैर्भूरिदक्षिणैः ।  
@@ -99,6 +104,11 @@ _नारदजी कहते हैं—_ प्रचुर दक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And cheerfully, received back into heaven with sounds of cymbals, he was entertained with songs and dances by various tribes of Gandharvas and Asuras. And diverse celestial and royal Rishis and Charanas began to pay their adorations to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपगीतोपनृत्तश्च गन्धर्वाप्सरसां गणैः ।  
@@ -118,6 +128,11 @@ _नारदजी कहते हैं—_ प्रचुर दक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And deities worshipped him with an excellent Arghya and delighted him with other honours.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +180,11 @@ _नारदजी कहते हैं—_ प्रचुर दक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after he had thus regained heaven and tranquillity of heart, and had once more become freed from anxiety, the Grandsire, gratifying him by his words said, 'Thou hadst earned the full measure I of virtue by thy earthly deeds, and this region (that thou hadst won) is eternal, as thy deeds are in heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुष्पादस्त्वया धर्मश्चितो लोक्येन कर्मणा।  
@@ -191,6 +211,11 @@ _नारदजी कहते हैं—_ प्रचुर दक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hadst, however, O royal sage, destroyed thy acquisition by thy vanity alone, and thereby covered the hearts of all the denizens of heaven with darkness in consequence of which none of them could recognise thee. And since thou couldst not be recognised, thou wert hurled hence!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +270,11 @@ _नारदजी कहते हैं—_ प्रचुर दक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saved once more by the love and affection of thy daughter's sons, thou hast once more arrived here, and regained this unchangeable, eternal, sacred, excellent, stable, and indestructible region won before by thy own deeds.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +436,13 @@ _ब्रह्माजी बोले—_ राजेन्द्र! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, Yayati said, 'O holy one, I have a doubt, which, it behoveth thee, to dispel. O Grandsire of all the worlds, it behoveth me not to ask any one else. Great was my merit, augmented by a (virtuous) rule over my subjects for many thousands of years and won by innumerable sacrifices and gifts. How could merit (so great) be exhausted so soon in consequence of which I was hurled hence? Thou knowest, O holy one, that the regions created for me were all eternal. Why were all those regions of mine destroyed, O thou of great effulgence? The Grandsire answered, saying, 'Thy merit, augmented by a (virtuous) rule over thy subjects for many thousands of years and won by innumerable sacrifices and gifts, was exhausted by only one fault, in consequence of which thou wert hurled (from this region). That fault, O king of kings, was thy vanity for which thou hadst become an object of contempt with all the residents of heaven. O royal sage, this region can never be rendered eternal by vanity, or pride of strength, or malice, or deceitfulness, or deception. Never disregard those that are inferior, or superior, or in the middle station. There is not a greater sinner than he who is consumed by the fire of vanity. Those men that will converse upon this fall and re-ascension of thine, will, without doubt, be protected even if overtaken by calamity.'
+
+"Narada continued, 'O monarch, even such was the distress into which Yayati fell in consequence of vanity, and such was the distress into which Galava fell owing to his obstinacy. They that desire their own good should listen to friends that wish them well. Obstinacy should never be entertained, for obstinacy is always the root of ruin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष दोषोऽभिमानेन पुरा प्राप्तो ययातिना।  
@@ -446,6 +483,11 @@ _नारदजी कहते हैं—_ राजन्! इस प्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this reason, O son of Gandhari, forsake vanity and wrath, O hero, make peace with the sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् त्वमपि गान्धारे मानं क्रोधं च वर्जय।  
@@ -465,6 +507,11 @@ _नारदजी कहते हैं—_ राजन्! इस प्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Avoid anger, O king, that which is given away, that which is done, the austerities that are practised, the libations that are poured on fire, nor one of these is ever destroyed or suffereth any diminution. None else, again, enjoyeth the fruits of these save he that is their agent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +534,11 @@ _नारदजी कहते हैं—_ राजन्! इस प्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that succeedeth in understanding this truly superior and excellent history, that is approved by persons of great learning as well as by those that are freed from anger and lust, and that is enforced by various references to scriptures and reason, obtaineth a knowledge of virtue and profit and desire, and enjoyeth the sovereignty of the whole world!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -391,6 +391,11 @@ _मार्कण्डेयजी बोले—_ भरतश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 18–19)</summary>
+
+By listening to this story on particular lunations, one becometh blessed with long life and great good fortune.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा देवतेज्याभिवन्दनेन तितिक्षया ।  
@@ -442,6 +447,11 @@ _मार्कण्डेयजी बोले—_ भरतश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 20–24)</summary>
+
+And freed from every anxiety one ceaseth to have any fear of diseases."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

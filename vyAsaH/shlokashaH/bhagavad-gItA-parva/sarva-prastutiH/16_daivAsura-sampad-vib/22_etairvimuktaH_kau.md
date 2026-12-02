@@ -40,6 +40,11 @@ title = "22 एतैर्विमुक्तः कौन्तेय"
 
 16.22 One who has been 'released from these three' - from desire, wrath and greed which constitute the gates of darkness causing erroneous knowledge of Myself -, he works for the good of the self. Gaining knowledge of Myself, he endevaours to be inclined towards Me. From there, he attains the supreme goal, which is Myself. Sri Krsna now teaches that the main cause of this Kind of degeneration is lack of reverence for the Sastras:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The man, Kaunteya! who, from these triple dark portals, is rescued, works for souls' good; thence to the Highest End doth he wend.'
+</details>
 </details>
 
 </div>
@@ -114,11 +119,29 @@ not otherwise. Hence,
 श्रेयश्चाचरति तत ऐहिकं सुखमनुभूय सम्यग्धीद्वारा याति परां गतिं मोक्षम्।
 </details>
 
+
 <details><summary>रामरायः - २२</summary>
 
 एतैरिति। नरः तमोद्वारैरेतैस्त्रिभिर्विमुक्तःसन्नात्मनः श्रेयः आचरति, ततः परां गतिं याति। यत्प्रतिबद्धः यैः कामादिभिः प्रति- बद्धः। तत् श्रेयः। तदपगमात् कामादिप्रतिबन्धापगमात्। आचरति श्रेय इति शेषः। तत इत्यस्यार्थमाह—तदाचरणादिति। श्रेयोऽनुष्ठानादित्यर्थः। परामुत्तमां गतिं देवत्वादिकं याति, मोक्षं च यातीत्याह— मोक्षमपीति। श्रेयोऽनुष्ठानस्य ज्ञानप्राप्तिद्वारा मोक्षस्यापि हेतुत्वादिति भावः॥२२॥
 
 [[८२१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+A man who is released from these, the three gates to darkness, O son of Kuntî, does good to the self, and thereby reaches the Supreme Goal.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एतैरिति । नरो मुमुक्षुरधिकारी ब्राह्मणादिर्विद्वान् तमोद्वारैः तमसो नरकस्य द्वारैर्द्वारभूतैस्त्रिभिरेतैः कामक्रोधलोभैर्विमुक्तो विशिष्य निर्मुक्तः सन्नात्मनः स्वस्य श्रेयःसाधनत्वं स्वाधिकारानुरूपं स्वाश्रमोचितं धर्मं वैदिकं वा श्रवणादिकं वा यदाचरति सम्यगनुतिष्ठति ततस्तेनैवानुष्ठानेन चित्तशुद्धिद्वारा समुत्पन्नात्मज्ञानेन परां गतिं विदेहमुक्तिं याति गच्छतीत्यर्थः ।  
+एवं दम्भदर्पातिमानाद्यासुरसंपत्तिमतां वेदशास्त्रविधिमुल्लङ्घय तदुक्तधर्माधर्मानुदयस्य तत्फलप्रदातारं चापीश्वरमनादृत्य यथेष्टं कामोपभोगेषु परस्वहरणादौ च प्रवृत्तानां पापिष्ठानां पुनरारोहवर्जितमधःपतनं प्रतिपाद्य स्वाज्ञानुल्लङ्घनाय पुनरपि य एवमेव प्रवर्तते सोप्यधोलोकमेव गच्छति न मुक्तिवार्तां स्वप्नेऽपि विन्दतीत्युक्तमेवार्थं द्रढयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एतैरिति । हे कौन्तेय ! तमसो नरकस्य नीचयोनिप्राप्तेरपि द्वारभूतैरेतैः त्रिभिः कामादिभिः विमुक्तः, तेन नरकानर्हत्वात् नरः स्वात्मनः श्रेयःसाधनं निष्कामकर्मतपोयोगभगवद्भक्त्यादिकमाचरति, ततस्तदनुष्ठानप्रभवप्रत्यगभिन्नब्रह्मज्ञानेन स्वाविद्यातत्कार्यलक्षणासुरीसंपदः परां गतिं मुक्तिं याति प्राप्नोति ।  
+सर्वासुरसंपत्त्यागहेतुनिःश्रेयससाधनाचरणस्य शास्त्रमूलकत्वात् तदेव प्रमाणम्, तद्व्यतिरेकेण कामकारेण वर्तमानस्य पूर्वविपरीतफलमाह-
 </details>
 </details>
 
@@ -135,6 +158,11 @@ not otherwise. Hence,
 <details><summary>जयतीर्थः</summary>
 
 ॥16.22॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Getting away from these three gates to hell, O Kaunteya, the man works for his own welfare; thence he reaches the highest goal.
 </details>
 </details>
 
@@ -221,6 +249,16 @@ O Arjuna, works for the good of the self. Hence he reaches the supreme state.
 तमोद्वारैः gates to darkness; त्रिभिः (by) three; नरः the man; आचरति
 practises; आत्मनः for him; श्रेयः what is good; ततः and then; याति goes to; पराम् the Supreme; गतिम् Goal.Commentary When these gates to hell are abandoned; the path to salvation is made clear for the aspirant. He gets the company of sages; which leads to liberation. He gets spiritual instructions and practises them. He hears the scriptures; reflects;
 meditates and attains Selfrealisation.Tamodvara Gate to darkness leading to hell which is full of pain and delusion.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The man who has got rid of these three gates to darkness, O son of Kunti, practises what is good for himself, and thus goes to the supreme Goal.
+</details>
+
+<details><summary>Telang</summary>
+
+Released from these three ways to darkness, O son of Kuntî! a man works out his own welfare, and then proceeds to the highest goal.
 </details>
 </details>
 

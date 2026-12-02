@@ -29,6 +29,11 @@ title_full = "244 पाण्डवोंका गन्धर्वोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Hearing the words of Yudhishthira, those bulls among men, headed by Bhimasena, rose up with faces beaming in joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरवचः श्रुत्वा भीमसेनपुरोगमाः ।  
@@ -143,6 +148,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those mighty warriors, O Bharata, then began to case themselves in impenetrable mail that were besides variegated with pure gold, and armed themselves with celestial weapons of various kinds. And the Pandavas thus cased in mail, and mounted on those chariots furnished with flagstaffs and armed with bows and arrows, looked like blazing fires. And those tigers among warriors, riding upon those well furnished cars drawn by fleet horses, proceeded to that spot without losing a moment. And beholding those mighty warriors--the sons of Pandu--thus proceeding together (for the liberation of Duryodhana), the Kuru army sent forth a loud shout. And soon did those rangers of the sky flushed with victory, and those impetuous warriors, the sons of Pandu, fearlessly encounter each other in that forest. The Gandharvas were flushed with success, and beholding the four brave sons of Pandu coming to battle seated on their cars, they all turned back towards the advancing combatants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कौरवसैन्यानां प्रादुरासीन्महास्वनः ॥ ५ ॥  
@@ -177,6 +187,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, the dwellers of the Gandhamadana, beholding the Pandavas looking like blazing guardians of the world provoked to ire, stood arrayed in order of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा रथागतान्‌ वीरान् पाण्डवांश्चतुरो रणे।  
@@ -203,6 +218,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, in accordance with words of king Yudhishthira of great wisdom, the encounter that took place was a skirmish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +277,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But when Arjuna--that persecutor of foes--saw that the foolish soldiers of the king of Gandharvas could not be made to understand what was good for them by means of a light skirmish, he addressed those invincible rangers of the skies in a conciliatory tone and said, 'Leave ye my brother king Suyodhana.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तान् युधि दुर्धर्षान् सव्यसाची परंतपः ॥ ११ ॥  
@@ -291,6 +316,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by the illustrious son of Pandu, the Gandharvas, laughing aloud, replied unto him saying, 'O child, there is but one in the world whose behests we obey and living under whose rule we pass our days in happiness: O Bharata, we always act as that one only person commandeth us!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त एवमुक्ता गन्धर्वाः पाण्डवेन यशस्विना।  
@@ -313,6 +343,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besides that celestial chief there is none that can command us!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकस्यैव वयं तात कुर्याम वचनं भुवि।  
@@ -334,6 +369,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the Gandharvas, Dhananjaya, the son of Kunti, replied unto them, saying, 'This contact with other people's wives and this hostile encounter with human beings are acts that are both censurable in the king of the Gandharvas and not proper for him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +421,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, leave ye these sons of Dhritarashtra all endued with mighty energy. And liberate ye also these ladies, at the command of king Yudhishthira the just.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृज्यध्वं महावीर्यान् धृतराष्ट्रसुतानिमान् ।  
@@ -401,6 +446,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, ye Gandharvas, ye do not set the sons of Dhritarashtra free peacefully, I shall certainly rescue Suyodhana (and his party) by exerting my prowess.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा साम्ना न मुञ्चध्वं गन्धर्वा धृतराष्ट्रजान्।  
@@ -420,6 +470,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And speaking unto them thus, Pritha's son, Dhananjaya, capable of wielding the bow with his left hand also, then rained a shower of sharp pointed sky-ranging shafts upon those rangers of the firmament.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +501,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus attacked, the mighty Gandharvas then encountered the sons of Pandu with a shower of arrows equally thick, and the Pandavas also replied by attacking those dwellers of heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव शरवर्षेण गन्धर्वास्ते बलोत्कटाः।  
@@ -465,6 +525,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the battle then, O Bharata, that ranged between the active and agile Gandharvas and the impetuous son of Pandu was fierce in the extreme."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

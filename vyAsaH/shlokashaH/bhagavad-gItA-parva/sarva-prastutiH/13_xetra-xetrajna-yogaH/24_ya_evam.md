@@ -40,6 +40,11 @@ title = "24 य एवम्"
 
 13.24 He who 'understands', namely, knows truly with discrimination, the self to be thus, and also the Prakrti as having the aforesaid nature along with Sattva and other Gunas, whose nature will be later examined, is never born again, i.e., is never rorn conjointly with Prakrti again in 'whatever state he may be placed,' i.e., in whatever painful condition he may be placed in the bodies of divinities, men etc. The meaning is that at the time when the body ceases to exist, the self will attain the purified state characterised by boundless knowledge devoid of evil.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'By Dhyāna-yoga some do mentally perceive the soul in the body; by Sāṅkhya-yoga, others; and by Karma-yoga, others again.'footnote{All the Three Paths are here summarized. As to what Saṅkhya and Yoga mean, read, II-39; III-2; V-4-5 and XVIII-13 (Bh: Gī).}
+</details>
 </details>
 
 </div>
@@ -309,6 +314,7 @@ which are the alternative means for the realization of the Self:
 किमु वक्तव्यमित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २४</summary>
 
 य इति। य एवं पुरुषं गुणैः सह, निवर्तितामिति शेषः; प्रकृतिं च वेत्ति स सर्वथा वर्तमानोऽपि भूयो नाभिजायते। कथं पुरुषस्य वेदनम्? अत आह— साक्षादात्मभावेनेति। तदेवाभिनीय दर्शयति— अयमहमस्मीति। अयं प्रत्यगभिन्नः परमात्मा पुरुषो ऽहमस्मीत्यर्थः। ‘अहं ब्रह्मास्मीति, अयमात्मा ब्रह्मे’ति च श्रुतेरिति भावः। कृतात्मसाक्षात्कार इत्यर्थः। अयं घट इति यथा घटमपरोक्षीकृतवांस्तथा स्वात्मानमपि अयमहमस्मीति साक्षात्कृतवानिति यावत्। कया निवर्तिताम्? अत आह— विद्ययेति। विद्यया ब्रह्मात्मसाक्षात्कारेण। सत्यात्मसाक्षात्काररूपसूर्योदये सकार्यमविद्यालक्षणं तमो निवर्तत इत्यर्थः। न च नाशमापादितायाः प्रकृतेः कथं ज्ञानमिति वाच्यम् ; निवृत्तप्रकृतेः ज्ञानाविषयत्वेऽपि प्रकृतिनिवृत्तेर्ज्ञानविषयत्वेन तथोक्तत्वात्। 
@@ -349,6 +355,23 @@ which are the alternative means for the realization of the Self:
 
 [[७०९]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+By meditation some behold the Self in the self by the self, others by Sânkhya-Yoga, and others by Karma-Yoga.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+य एवमिति । जन्मानेकसहस्रसमाराधितपरमेश्वरप्रसादसंपन्नः शुद्धात्मा यो मुमुक्षुरधिकारी ब्राह्मणः स्वयं सदसद्विवेकतीव्रवैराग्यशमदमसंन्यासाद्यन्तरङ्गसाधनसंपत्तिविशिष्टो भूत्वा ब्रह्मविद्गुरुसन्निधौ समनुष्ठितश्रवणादिजन्यज्ञानेनैवमुक्तप्रकारेण प्रकृतिमधिष्ठानाज्ञानतः कार्यकरणकर्तृकर्मफलरूपेण विजृम्भितामनाद्यनिर्व्वाच्यां सर्वानर्थमूलभूतामविद्यां गुणैर्महदादिस्थूलान्तैर्गुणकार्यैर्भोक्तृभोग्यात्मना स्थितैः सह मरोद्देशेनेन जलप्रवाहमिवाधिष्ठानसंदर्शनेन मिथ्याभूतां वेत्ति । तथा पुरुषं क्षेत्रज्ञं च चिदाभासकर्तृककर्तृत्वभोक्तृत्वादिधर्माध्यारोपाधिष्ठानभूतं । विद्यया सम्यक् निरस्ताशेषविशेषं सर्वोपाधिविनिर्मुक्तमुपद्रष्टृत्वादिलक्षणलक्षितमाद्यन्तरहितमाकाशवदत्यन्तविशुद्धमानन्दघनं चिदेकरसमात्मानं परं ब्रह्म वेत्ति । अयमेवाहमस्मि नतु कर्ता भोक्तांसारीत्यतन्निरसनपूर्वकं प्रत्यगभिन्नं परं ब्रह्म प्रत्यग्दृष्ट्या स्वात्मना यो विजानाति स ब्रह्मविद्यतिः सर्वथा सर्वप्रकारेण वर्तमानोपि यद्यपि सर्वात्मदर्शिनो विदुषः शुद्धात्मनः स्वव्यतिरेकेणान्यस्य ग्राह्यादेरभावात्प्रवृत्तिरेव न संभवति । भेददर्शिनो रागादिमतः खलु प्रवृत्तिर्न तु विशुद्धवृत्त्या सर्वं ब्रह्मैव पश्यतः संभवति, तथापि दुष्टादुष्टप्रारब्धवशाद्देहे तदनुरूपेण प्रवृत्ते सति परदृष्ट्या विविधं प्रवृत्तवद्भाति, तथापि स्वदृष्ट्या स्वयमप्रवृत्त एव सन्निष्क्रीयत्वान्नित्यमुक्तत्वान्निर्लेपत्वान्निर्मूलिताशेषकर्मत्वाच्च प्रारब्धक्षयात्पतितेस्मिन् देहे भूयः पुनर्नाभिजायते नोत्पद्यते । पुनरुत्पत्तेः कारणभूतानामविद्याकामादीनां सम्यग् ज्ञानाग्निदग्धत्वेन कारणाभावात्केवलभावं प्राप्नोतीत्यर्थः । किमु वक्तव्यं सद्वृत्तो नाभिजायत इत्यपेरर्थः । प्रकृतिपुरुषयोः स्वरूपं क्षीरनीरवत्सभ्यक् विविच्य विज्ञाय प्रकृतिं च गुणैः सह विद्यया प्रविलाप्य ब्रह्मैवाहमित्यविक्रियब्रह्मात्मना तिष्ठतो यतेः सर्वथा वर्तनं यथेष्टाचरणं न संभवति । अनात्मन्यहंममाभिमानाभावात् । सत्येवानात्मनि देहेन्द्रियादावहंममाभिनिवेशे इदं कर्तव्यमिदं भोक्तव्यमिति इच्छावेगे च पुंसः कर्मणि दृष्टेऽदृष्टे च प्रवृत्तिर्दृश्यते नासति । ततस्तद्विहीनस्य सर्वं ब्रह्मैव पश्यतो ब्रह्मविदः सत्यसति च प्रवृत्तिर्नोपयुज्यते । एवं सर्वत्र ब्रह्मदर्शनप्रपञ्चदर्शनयोः परस्परविरुद्धत्वात् । तर्हि ऽसर्वथा वर्तमानोऽपिऽइति वचनस्य व्याहतिः स्यादिति चेदुच्यते । ब्रह्मविदोपि ब्रह्मात्मना तिष्ठतो देहप्रारब्धवशात् क्वचिदाहारादौ नियमोल्लङ्घनं प्रसज्यते । तेनैतस्य ज्ञानं तत्फलं च प्रतिहन्यत इति मूढानां प्रतिपत्तिस्तां वारयतीदं वचनं भागवतं ऽसर्वथा वर्तमानोपि न स भूयोऽभिजायतेऽ इति । अतो नैतस्य व्याघात इति ।  
+एवं ऽज्ञेयं यत्तत्प्रवक्ष्यामिऽ इत्यादिना निरूपितस्य ब्रह्मणः स्वरूपं विज्ञाय प्रकृतिं च विलाप्य सर्वमिदमहं च ब्रह्मैवेति सर्वं ब्रह्मैव पश्यतो यतेस्तद्विज्ञानस्य फलं विदेहकैवल्यं प्रतिपाद्याऽधुना मुमुक्षूणामेवोत्तममध्यमाधमाधिकारिणां निर्विशेषब्रह्मप्राप्तये तत्तदधिकारादुरूपाणि साधनान्र्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+य इति । एवमुक्तप्रकारेण प्रकृतिप्राकृतसंबन्धास्पृष्टत्वेन सत्तास्फूर्तिसुखस्वरूपतः सर्वत्र पूरणात् पुरुषं क्षेत्रज्ञमयमहमस्मीति गुणैः सत्त्वादिभिः सह वर्तमानां स्वाविद्यालक्षणां प्रकृतिं च स्वविद्यया अभावमापादितां यो वेत्ति स मुनिः सर्वथा सर्वप्रकारेण वर्तमानो ऽपि परदृष्ट्या वर्तमानदेहे स्थिते मृते वा न भूयः पुनः देहान्तरायाभिजायते, देहारम्भकहेत्वज्ञानाभावात् । अपिशब्दतः सुवृत्तो न जायत इति किमु वक्तव्यमिति द्योत्यते ।  
+क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यज्ञानसाधनविकल्पानाचष्टे-
+</details>
 </details>
 
 </div>
@@ -365,6 +388,11 @@ which are the alternative means for the realization of the Self:
 
 ॥13.24॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+By means of contemplation some see Atman through Buddhi in their own body; some others by means of Sankhya; and still others by means of Karma or duties.
+</details>
 </details>
 
 </div>
@@ -380,6 +408,22 @@ which are the alternative means for the realization of the Self:
 <details><summary>शङ्करनारायणः</summary>
 
 13.24 Ya evam etc. a men of Yoga who knows the Material Cause, the Soul, the Strands and their modifications in this manner i.e., by means of this above mentioned Brahman-perception which is in the form 'All are identical with It' - he is certainly emancipated eventhough he behaves in different ways i.e., in whatever manner \[he chooses\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवं प्रकृतिपुरुषेश्वरविवेकलक्षणस्य ज्ञानस्य फलमाह -
+
+य एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सह ।  
+सर्वथा वर्तमानोऽपि न स भूयोऽभिजायते ॥ २३ ॥
+
+यो योगी एवं उक्तेन प्रकारेण पुरुषं नानाक्षेत्रज्ञरूपतया  
+अवस्थितं गुणैः सुखाद्यात्मकविषयभावेन अवस्थितैः सह वेत्ति, स  
+तत्त्वत्रयपरमार्थवेदित्वात् सर्वथा सर्वेणापि प्रकारेण  
+तत्तद्वर्णधर्मात्मकेन तत्तदाश्रमधर्मात्मकेन च वर्तमानः  
+तदनुष्ठातृतया तिष्ठन्नपि भूयः पुनः न अभिजायते न संसारी  
+भवति यथोक्तेन ज्ञानाग्निना संसारप्रसवहेतूनां  
+बीजस्थानीयानां कर्मणां दाहादिति । यथोक्तं
 </details>
 </details>
 
@@ -460,6 +504,16 @@ Similarly; the Karmas which have not begun to generate their fruits or effects c
 Therefore it is proper to say that the liberated sage is not born again.
 He will not take another body when the body through which he attained knowledge perishes. As ignorance; the cause of this body; is destroyed by the knowledge of the Self; birth; the effect of ignorance; is also destroyed. As one takes birth through virtuous and vicious actions; a sage will not take birth as his virtuous and visiouc actions (the whole Sanchita or accumulated Karmas of his previous births) are destroyed by the knowledge of the Self. The Karmas done by him after he has attained Selfrealisation cannot touch him at all as he has neither egoism
 (agency) nor desires. (Cf.XIII.32)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Some see the Self in the Self by the self through meditation, others by (the path of) knowledge, some others by Yoga and (still) others by the path of action.
+</details>
+
+<details><summary>Telang</summary>
+
+He who thus knows nature and spirit, together with the qualities, is not born again, however living.
 </details>
 </details>
 

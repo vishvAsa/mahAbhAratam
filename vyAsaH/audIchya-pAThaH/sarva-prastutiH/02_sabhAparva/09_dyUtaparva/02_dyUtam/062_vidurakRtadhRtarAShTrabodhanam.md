@@ -35,6 +35,11 @@ title_full = "062 धृतराष्ट्रको विदुरकी च
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"During the course of this gambling, certain to bring about utter ruin (on Yudhishthira), Vidura, that dispeller of all doubts, (addressing Dhritarashtra) said, 'O great king, O thou of the Bharata race, attend to what I say, although my words may not be agreeable to thee, like medicine to one that is ill and about to breathe his last.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रवर्तिते द्यूते घोरे सर्वापहारिणि।  
@@ -87,6 +92,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When this Duryodhana of sinful mind had, immediately after his birth, cried discordantly like a jackal, it was well known that he had been ordained to bring about the destruction of the Bharata race. Know, O king, that he will be the cause of death of ye all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् वै पुरा जातमात्रो रुराव  
@@ -119,6 +129,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A jackal is living in thy house, O king, in the form of Duryodhana. Thou knowest it not in consequence of thy folly. Listen now to the words of the Poet (Sukra) which I will quote. They that collect honey (in mountains), having received what they seek, do not notice that they are about to fall. Ascending dangerous heights, abstracted in the pursuit of what they seek, they fall down and meet with destruction. This Duryodhana also, maddened with the play at dice, like the collector of honey, abstracted in what he seeketh, marketh not the consequences.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +175,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 
 माध्विकः मधुपण्यवान् प्रपातं भृगुं प्रपतन्त्यस्मादिति व्युत्पत्तेः मज्जति तत्रैव मधुनि निमग्नो भवति । ततः प्रपतनं चाधिगच्छति ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मधु वै माध्विक इत्यत्र माध्विको मद्यकर्ता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -169,6 +189,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Making enemies of these great warriors, he beholdeth not the fall that is before him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +216,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 
 मधुवत् मधुनेव मत्तो विवशः ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मधुवत् मधुकर्तृवत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -200,6 +230,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is known to thee, O thou of great wisdom, that amongst the Bhojas, they abandoned, for the good of the citizens a son that was unworthy of their race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +246,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 
 महाप्राज्ञ! मुझे मालूम है कि भोजवंशके एक नरेशने पूर्वकालमें पुरवासियोंके हितकी इच्छासे अपने कुमार्गगामी पुत्रका परित्याग कर दिया था॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वे परे वा इत्यत्र स्वे स्वकीये दुर्योधने, परे धर्मराजे वा असमञ्जसं अन्याय्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -220,6 +260,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Andhakas, the Yadavas, and the Bhojas uniting together, abandoned Kansa. And afterwards, when at the command of the whole tribe, the same Kansa had been slain by Krishna that slayer of foes, all the men of the tribe became exceedingly happy for a hundred years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +290,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So at thy command, let Arjuna slay this Suyodhana. And in consequence of the slaying of this wretch, let the Kurus be glad and pass their days in happiness. In exchange of a crow, O great king, buy these peacocks--the Pandavas; and in exchange of a jackal, buy these tigers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +350,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For the sake of a family a member may be sacrificed; for the sake of a village a family may be sacrificed, for the sake of a province a village may be sacrificed and for the sake of one's own soul the whole earth may be sacrificed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यजेत् कुलार्थे पुरुषं ग्रामस्यार्थे कुलं त्यजेत्।  
@@ -319,6 +374,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this was what the omniscient Kavya himself, acquainted with the thoughts of every creature, and a source of terror unto all foes, said unto the great Asuras to induce them to abandon Jambha at the moment of his birth. It is said that a certain king, having caused a number of wild birds that vomited gold to take up their quarters in his own house, afterwards killed them from temptation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +422,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 
 न्यपीडयत् हतवान् लोभात् मांसलोभात् ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सदोपभुग्नः वक्रीभूतः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -371,6 +436,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of foes, blinded by temptation and the desire of enjoyment, for the sake of gold, the king destroyed at the same time both his present and future gains. Therefore, O king, prosecute not the Pandavas from desire of profit, even like the king in story. For then, blinded by folly thou wilt have to repent afterwards, even like the person that killed the birds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +463,13 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 
 आयतिम् उत्तरकालं परलोकम् उपकारिणां वधात् न्यनाशयत् । तदात्वं साम्प्रतम् । इहापि सुखप्राप्यं धनं व्यनाशयत् । तत्तस्मादर्थकामः धनकामः ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आयतिं च ददत्त्वं च इत्यत्र ददतो भावः ददत्त्वम् ।
+
+तथात्वकामः पाण्डूनाम् इत्यत्र अकामः परवित्तेषु कामरहितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,6 +481,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like a flower-seller that plucketh (many flowers) in the garden from trees that he cherisheth with affection from day to day, continue, O Bharata, to pluck flowers day by day from the Pandavas. Do not scorch them to their roots like a fire-producing breeze that reduceth everything to black charcoal. Go not, O king, unto the region of Yama, with thy sons and troops, for who is there that is capable of fighting with the sons of Pritha, together? Not to speak of others, is the chief of the celestials at the head of the celestials themselves, capable of doing so?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

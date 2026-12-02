@@ -29,6 +29,11 @@ title_full = "088 प्रजासे कर लेने तथा कोश-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said: 'Tell me, O grandsire, how should the king should behave if, notwithstanding his great wealth, he desires for more.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा राजा समर्थोऽपि कोशार्थी स्यान्महामते।  
@@ -53,6 +58,11 @@ _युधिष्ठिरने पूछा—_ परम बुद्धि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'A king, desirous of earning religious merit, should devote himself to the good of his subjects and protect them according to considerations of place and time and to the best of his intelligence and power. He should, in his dominions, adopt all such measures as would in his estimation secure their good as also his own.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A king should milk his kingdom like a bee gathering honey from plants. He should act like the keeper of a cow who draws milk from her without boring her udders and without starving the calf.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुदोहं दुहेद् राष्ट्रं भ्रमरा इव पादपम्।  
@@ -134,6 +149,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king should (in the matter of taxes) act like the leech drawing blood mildly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा शल्यकवानाखुः पदं धूनयते सदा।  
@@ -158,6 +178,13 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He should conduct himself towards his subjects like a tigress in the matter of carrying her cubs, touching them with her teeth but never piercing them therewith. He should behave like a mouse which though possessed of sharp and pointed teeth still cuts the feet of sleeping animals in such a manner that they do not at all become conscious of it. A little by little should be taken from a growing subject and by this means should he be shorn. The demand should then be increased gradually till what is taken assumes a fair proportion. The king should enhance the burthens of his subjects gradually like a person gradually increasing the burthens of a young bullock. Acting with care and mildness, he should at last put the reins on them. If the reins are thus put, they would not become intractable. Indeed, adequate measures should be employed for making them obedient.
+
+Mere entreaties to reduce them to subjection would not do.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +211,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is impossible to behave equally towards all men. Conciliating those that are foremost, the common people should be reduced to obedience.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्निव दम्यानि शश्वद् भारं विवर्धयेत्।  
@@ -208,6 +240,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Producing disunion (through the agency of their leaders) among the common people who are to bear the burthens, the king should himself come forward to conciliate them and then enjoy in happiness what he will succeed in drawing from them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +296,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king should never impose taxes unseasonably and on persons unable to bear them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तान् भेदयित्वा तु परस्परविवक्षितान्।  
@@ -304,6 +346,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should impose them gradually and with conciliation, in proper season and according to due forms. These contrivances that I declare unto thee are legitimate means of king-craft. They are not reckoned as methods fraught with deceit. One who seeks to govern steeds by improper methods only makes them furious.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपायान् प्रब्रवीम्येतान् न मे माया विवक्षिता।  
@@ -330,6 +377,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drinking-shops, public women, pimps, actors, gamblers and keepers of gaining houses, and other persons of this kind, who are sources of disorder to the state, should all be checked. Residing within the realm, these afflict and injure the better classes of the subjects.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +432,13 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nobody should ask anything of anyone when there is no distress. Manu himself in days of old has laid down this injunction in respect of all men. If all men were to live by asking or begging and abstain from work, the world would doubtless come to an end. The king alone is competent to restrain and check.
+
+That king who does not restrain his subjects (from sin) earns a fourth part of the sins committed by his people (in consequence of the absence of royal protection).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे तथानुजीवेयुर्न कुर्युः कर्म चेदिह।  
@@ -404,6 +463,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the declaration of the Srutis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +559,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Since the king shares the sins of his subjects like their merits, he should, therefore, O monarch, restrain those subjects of his that are sinful. The king that neglects to restrain them becomes himself sinful. He earns (as already said) a fourth part of their sins as he does a fourth part of their merits. The following faults of which I speak should be checked. They are such as impoverish everyone. What wicked act is there that a person governed by passion would not do? A person governed by passion indulges in stimulants and meat, and appropriates the wives and the wealth of other people, and sets a bad example (for imitation by others).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्यमांसपरस्वानि तथा दारा धनानि च।  
@@ -545,6 +614,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that do not live upon alms may beg in seasons of distress. The king should, observant of righteousness, make gifts unto them from compassion but not from fear. Let there be no beggars in thy kingdom, nor robbers. It is the robbers (and not virtuous men) that give unto beggars. Such givers are not real benefactors of men. Let such men reside in thy dominions as advance the interests of others and do them good, but not such as exterminate others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा ते राष्ट्रे याचनका भूवन्मा चापि दस्यवः।  
@@ -590,6 +664,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those officers, O king, that take from the subjects more than what is due should be punished. Thou shouldst then appoint others so that these will take only what is due.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्ड्यास्ते च महाराज धनादानप्रयोजकाः।  
@@ -614,6 +693,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Agriculture, rearing of cattle, trade and other acts of a similar nature, should be caused to be carried on by many persons on the principle of division of labour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +724,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If a person engaged in agriculture, cattle-rearing, or trade, becomes inspired with a sense of insecurity (in consequence of thieves and tyrannical officers), the king, as a consequence, incurs infamy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरश्चेत्कृषिगोरक्ष्यवाणिज्यं चाप्यनुष्ठितः ।  
@@ -665,6 +754,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king should always honour those subjects of his that are rich and should say unto them, 'Do ye, with me, advance the interest of the people.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनिनः पूजयेन्नित्यं पानाच्छादनभोजनैः ।  
@@ -685,6 +779,13 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In every kingdom, they that are wealthy constitute an estate in the realm. Without doubt, a wealthy person is the foremost of men. He that is wise, or courageous, or wealthy or influential, or righteous, or engaged in penances, or truthful in speech, or gifted with intelligence, assists in protecting (his fellow subjects).
+
+For these reasons, O monarch, do thou love all creatures, and display the qualities of truth, sincerity, absence of wrath, and abstention from injury!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गमेतन्महद् राज्ये धनिनो नाम भारत।  
@@ -704,6 +805,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shouldst thus wield the rod of chastisement, and enhance thy treasury and support thy friends and consolidate thy kingdom thus, practising the qualities of truthfulness and sincerity and supported by thy friends, treasury and forces!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

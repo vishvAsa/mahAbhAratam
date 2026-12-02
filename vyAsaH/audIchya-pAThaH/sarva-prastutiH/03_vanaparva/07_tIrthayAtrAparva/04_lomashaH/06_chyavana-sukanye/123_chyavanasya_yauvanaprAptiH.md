@@ -31,6 +31,11 @@ title_full = "123 अश्विनीकुमारोंकी कृपा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'Once on a time, O king, those celestials, namely the twin Aswins, happened to behold Sukanya, when she had (just) bathed, and when her person was bare. And seeing that one of excellent limbs, and like unto the daughter of the lord of celestials, the nose-born Aswins neared her, and addressed her, saying, 'O thou of shapely thighs, whose daughter art thou?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यचित् त्वथ कालस्य त्रिदशावश्विनौ नृप।  
@@ -58,6 +63,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And what doest thou in this wood? O auspicious one, O thou of excellent grace, we desire to know this, do thou therefore tell us.' Thereupon she replied bashfully unto those foremost of celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्य त्वमसि वामोरु वनेऽस्मिन् किं करोषि च।  
@@ -77,6 +87,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Know me as Sarayati's daughter, and Chyavana's wife.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +116,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereat the Aswins again spake unto her, smiling. 'What for, O fortunate one, hath thy father bestowed thee on a person who is verging on death? Surely, O timid girl, thou shinest in this wood like lightning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +159,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Not in the regions of the celestials themselves, O girl, have our eyes lighted on thy like. O damsel, unadornedand without gay robes as thou art, thou beautifiest this wood exceedingly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाभरणसम्पन्ना परमाम्बरवर्जिता ।  
@@ -158,6 +183,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Still, O thou of faultless limbs, thou canst not look so beautiful, when (as at present) thou art soiled with mud and dirt, as thou couldst, if decked with every ornament and wearing gorgeous apparel.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +209,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why, O excellent girl in such plight servest thou a decrepit old husband, and one that hath become incapable of realising pleasure and also of maintaining thee, O thou of luminous smiles?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्मादेवंविधा भूत्वा जराजर्जरितं पतिम्।  
@@ -199,6 +234,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O divinely beautiful damsel, do thou, forsaking Chyavana accept one of us for husband. It behoveth thee not to spend thy youth fruitlessly.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असमर्थं परित्राणे पोषणे तु शुचिस्मिते।  
@@ -218,6 +258,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus addressed Sukanya answered the celestials saying.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +292,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'I am devoted to my husband, Chyavana: do ye not entertain any doubts (regarding my fidelity). Thereupon they again spake unto her, 'We two are the celestial physicians of note. We will make thy lord young and graceful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +361,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou then select one of us, viz., ourselves and thy husband,--for thy partner. Promising this do thou, O auspicious one, bring hither thy husband.'.. O king, agreeably to their words she went to Bhrigu's son and communicated to him what the two celestials had said. Hearing her message, Chyavana said unto his wife, 'Do thou so.' Having received the permission of her lord, (she returned to the celestials) and said, 'Do ye so.' Then hearing her words, viz., 'Do ye so,' they spoke unto the king's daughter. 'Let thy husband enter into water.' Thereat Chyavana desirous of obtaining beauty, quickly entered into water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (सा भर्त्रा समनुज्ञाता क्रियतामिति चाब्रवीत्।  
@@ -341,6 +396,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The twin Aswins also, O king, sank into the sheet of water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्विनावपि तद् राजन् सरः प्राविशतां तदा।  
@@ -362,6 +422,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the next moment they all came out of the tank in surpassingly beautiful forms, and young and wearing burnished earrings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +455,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all, possessed of the same appearance pleasing to behold, addressed her saying, 'O fortunate one, do thou choose one of us for spouse. And O beauteous one, do thou select him for lord who may please thy fancy.' Finding, however, all of them of the same appearance she deliberated; and at last ascertaining the identity of her husband, even selected him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र वाप्यभिकामासि तं वृणीष्व सुशोभने।  
@@ -416,6 +486,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Having obtained coveted beauty and also his wife, Chyavana, of exceeding energy, well pleased, spake these words unto the nose-born celestials: 'Since at your hands, an old man, I have obtained youth, and beauty, and also this wife of mine, I will, well pleased, make you quaffers of the Soma juice in the presence of the lord of celestials himself. This I tell you truly.' Hearing this, highly delighted, the twins ascendedto heaven; and Chyavana and Sukanya too passed their days happily even like celestials."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

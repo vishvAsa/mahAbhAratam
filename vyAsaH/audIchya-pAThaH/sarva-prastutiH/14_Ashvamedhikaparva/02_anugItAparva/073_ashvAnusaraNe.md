@@ -29,6 +29,11 @@ title_full = "073 सेनासहित अर्जुनके द्वा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'When the hour for initiation came, all those great Ritwijas duly initiated the king in view of the horse-sacrifice. Having finished the rites of binding the sacrificial animals, the son of Pandu, viz., king Yudhishthira the just endued with great energy, the initiation being over, shone with great splendour along with those Ritwijas. The horse that was brought for the horse-sacrifice was let loose, agreeably to the injunctions of the scriptures, that utterer of Brahma, viz., Vyasa himself of immeasurable energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीक्षाकाले तु सम्प्राप्ते ततस्ते सुमहर्त्विजः।  
@@ -99,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king Yudhishthira the just, O monarch, after his initiation, adorned with a garland of gold around his neck, shone in beauty like a blazing fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा धर्मराड् राजन् दीक्षितो विबभौ तदा।  
@@ -118,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having a black deer skin for his upper garment, bearing a staff in hand, and wearing a cloth of red silk, the son of Dharma, possessed of great splendour, shone like a second Prajapati seated on the sacrificial altar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +154,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All his Ritwijas also, O king, were clad in similar robes. Arjuna also shone like a blazing fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवास्यर्त्विजः सर्वे तुल्यवेषा विशाम्पते।  
@@ -158,6 +178,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhananjaya, unto whose car were yoked white steeds, then duly prepared, O king, to follow that horse of the complexion of a black deer, at the command of Yudhishthira. Repeatedly drawing his bow, named Gandiva, O king, and casing his hand in a fence made of iguana skin, Arjuna, O monarch, prepared to follow that horse, O ruler of men, with a cheerful heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All Hastinapore, O king, with very children, came out at that spot from desire of beholding Dhananjaya, that foremost of the Kurus on the eve of his journey.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकुमारं तदा राजन्नागमत् तत्पुरं विभो।  
@@ -224,6 +254,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So thick was the crowd of spectators that came to behold the horse and the prince who was to follow it, that in consequence of the pressure of bodies, it seemed a fire was created.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +280,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Loud was the noise that arose from that crowd of men who assembled together for beholding Dhananjaya the son of Kunti, and it seemed to fill all the points of the compass and the entire welkin. And they said,--'There goes the son of Kunti, and there that horse of blazing beauty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शब्दो महाराज दिशः खं प्रति पूरयन्।  
@@ -265,6 +305,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the mighty-armed hero follows the horse, having armed himself with his excellent bow.'--Even these were the words which Jishnu of noble intelligence heard. The citizens also blessed him, saying,--'Let blessings he thine!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष गच्छति कौन्तेय तुरगश्चैव दीप्तिमान्।  
@@ -284,6 +329,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Go thou safely and come back, O Bharata.' Others, O chief of men uttered these words--'So great is the press that we do not see Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +357,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His bow, however, is visible to us. Even that is celebrated bow Gandiva of terrible twang. Blessed be thou. Let all dangers fly from thy path. Let fear nowhere inspire thee. When he returns we shall behold him, for it is certain that he will come back.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +394,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The high-souled Arjuna repeatedly heard these and similar other sweet words of men and women, O chief of the Bharatas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाद्या मनुष्याणां स्त्रीणां च भरतर्षभ ॥ १६ ॥  
@@ -364,6 +424,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A disciple of Yajnavalkya, who was well-versed in all sacrificial rites and who was a complete master of the Vedas, proceeded with Partha for performing auspicious rites in favour of the hero.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -490,6 +555,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many Brahmanas also, O king, all well-conversant with the Vedas, and many Kshatriyas too, followed the high-souled hero, at the command, O monarch, of Yudhishthira the just. The horse then roamed, O foremost of men, wherever he liked over the Earth already conquered by Pandavas with the energy of their weapons. In course of the horse's wanderings, O king, many great and wonderful battles were fought between Arjuna and many kings. These I shall describe to thee. The horse, O king, roamed over the whole Earth. Know, O monarch, that from the north it turned towards the East. Grinding the kingdoms of many monarchs that excellent horse wandered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र संगणना नास्ति राज्ञामयुतशस्तदा।  
@@ -549,6 +619,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was followed slowly by the great car-warrior Arjuna of white steeds. Countless, O monarch, was the fete of Kshatriyas,--of kings in myriads--who fought with Arjuna on that occasion, for having lost their kinsmen on the geld of Kurukshetra. Innumerable Kiratas also, O king, and Yavanas, all excellent bowmen, and diverse tribes of Mlechechas too, who had been discomfited before (by the Pandavas on the field of Kurukshetra), and many Aryan kings, possessed of soldiers and animals endued with great alacrity, and all irresistible in fight encountered the son of Pandu in battle.
+
+Thus occurred innumerable battles in diverse countries, O monarch, between Arjuna and the rulers of diverse realms who came to encounter him. I shall, O sinless king, narrate to thee those battles only which raged with great fury and which were the principal ones among all he fought.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

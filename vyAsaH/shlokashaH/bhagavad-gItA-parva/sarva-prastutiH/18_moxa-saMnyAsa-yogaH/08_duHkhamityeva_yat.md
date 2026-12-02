@@ -40,6 +40,11 @@ title = "08 दुःखमित्येव यत्कर्म"
 
 18.8 Although actions constitute the indirect menas for release, yet they produce mental depression, since they can be done only by collecting materials involving painful effort and since they cause bodily strain on account of their reiring strenuous exertion. If, on account of such fear, one decides that the practice of knowledge alone should be tried for perfection in Yoga, and abandons actions like the great sacrifices applicable to one's station in life, he practises renunciation rooted in Rajas. Since that is not the meaning of the Sastras, one cannot win the fruit of renunciation in the form of the rise of knowledge. So it will be shown further one: 'That reason by which one erroneously knows, O Arjuna, is Rajasika' (18.31). In fact, actions do not directly cause purity of the mind but indirectly by winning the grace of God.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Whoso, from fear of bodily fatigue, abandons work as of pain, such abstention is Rājasa; no benefit from abandonment doth he derive.’
+</details>
 </details>
 
 </div>
@@ -109,11 +114,29 @@ again, is the renunciation based on sattva;
 नैव लभेन्न लभेत।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 दुःखमिति। यः कर्म दुःखमिति मत्वैव कायक्लेशभयात् त्यजेत् , स राजसं त्यागं कृत्वा त्यागफलं नैव लभेत्। अज्ञानपूर्वकः कर्मत्यागः तामसत्यागः। कायक्लेशभयदुःखपूर्वकः कर्मत्यागस्तु राजसत्यागः। अस्मिन्नेव त्यागद्वये ‘त्याज्यं दोषवद्’ इति पक्षोऽन्त- र्भूतः। अतः स पक्षो दुष्ट एव। अज्ञस्य कर्मण्यधिकृतस्य नियतकर्मपरित्यागेन प्रत्यवायसम्भवान्मोक्षासम्भवाच्च। तस्मादज्ञः कर्मण्य- धिकृतो नियतं कर्मावश्यं कुर्यात्। अज्ञस्यापि संन्यस्तस्य न कर्माधिकारः, अधिकृतस्येति विशेषणात्। अतोऽज्ञस्य संन्यासिनोऽपि नियतकर्मत्यागो न प्रत्यवायावहः। परन्तु अज्ञस्य तस्य संन्यासापेक्षया कर्मयोग एव समीचीनः, पावनत्वात् कर्मयोगस्य, ‘कर्मयोगो विशिष्यते’ इत्युक्तत्वाच्च। तस्मादयुक्त एवाज्ञस्य मोहात् कायक्लेशभयाच्च कर्मत्यागः। सर्वकर्मत्यागस्येति। परमार्थसंन्यासस्येत्यर्थः। विद्वत्संन्यासस्येति यावत्॥ ८॥
 
 [[८५६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whatever act one may abandon because it is painful, from fear of bodily trouble, he practises Râjasic abandonment, and he shall obtain no fruit whatever of abandonment.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दुःखमिति । यथोक्तनियमेन यन्नित्यं कर्तव्यं तत्कर्म श्रमसाध्यत्वाद्दुःखं दुःखात्मकमयासासाध्यमित्येवं निश्चित्याऽलसत्वदोषेण कर्मणः कर्तव्यत्वं विजानन्नपि यः कायक्लेशभयाद्देहेन्द्रियादिक्लेशो भवत्यस्यानुष्ठानेनेति भयात्त्यजेत्त्यजति स पुरुषो देहानुगतरागविशिष्टत्वाद्वाजसं रजोदूषितबुद्धिदोषादागतं राजसं त्यागं कर्मसंन्यासं कृत्वापि त्यागफलं त्यागस्य कर्मसंन्यासस्य फलं चित्तशुद्धिं तज्जन्यज्ञानं तत्फलं मोक्षं च न लभेत् न लभते, किंतु स्ववञ्चनात्मकस्य राजसत्यागस्यानुरूपं विहिताकरणप्रत्यवायतः प्राप्तं फलं नरकमेव प्रतिपद्यत इत्यर्थः । एतेन ऽन सुखाल्लभ्यते सुखम्ऽ इतिन्यायेन स्वधर्मानुष्ठानक्लेशसहिष्णोरेव सिध्यतीति सूचितम् ।  
+फलमग्रे विवक्षन् सात्त्विकत्यागमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दुःखमिति । स कर्ता ब्रह्मज्ञानं विना कायक्लेशभयात् दुःखमिति नित्यं कर्म त्यजेदिति यत्तादृशस्त्यागो राजसो दुःखस्य रजःकार्यत्वात् । स राजसः पुरुषः एवं राजसं त्यागं कृत्वा ज्ञानपूर्वकसर्वकर्मसंन्यासलक्षणस्य त्यागस्य फलं मोक्षं न लभेत् न लभेतेत्यर्थः ।  
+सात्त्विकत्यागं विशिनष्टि—
 </details>
 </details>
 
@@ -130,6 +153,11 @@ again, is the renunciation based on sattva;
 <details><summary>जयतीर्थः</summary>
 
 ॥18.8॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+That one should abandon Karma (duty or action), thinking it to be painful and from fear of bodily suffering (constitutes Râjasa-tyâga); having made Râjasa-tyâga, he shall not at all attain the benefit of Tyâga.
 </details>
 </details>
 
@@ -223,6 +251,16 @@ just because it is painful-that person, having \[thus\] made relinishment, an ac
 कायक्लेशभयात् from fear of bodily trouble; त्यजेत् abandons; सः he;
 कृत्वा performing; राजसम् Rajasic; त्यागम् abandonment; न not; एव even;
 त्यागफलम् the fruit of abandonment; लभेत् obtains.Commentary Phalam Fruit or reward Moksha or emancipation which is the reward of renunciation of all actions accompanied with wisdom.Determination and persistence are reired for the performance of religious duties and actions. One may begin action but may relinish it before it is completed on account of some difficulties or physical suffering. What then is Sattvic renunciation The Lord says --
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If from fear of bodily trouble, one relinquishes action because it is irksome, thus performing a Rājasika relinquishment, one certainly does not obtain the fruit of relinquishment.
+</details>
+
+<details><summary>Telang</summary>
+
+When a man abandons action, merely as being troublesome, through fear of bodily affliction, he does not obtain the fruit of abandonment by making (such) passionate abandonment.
 </details>
 </details>
 

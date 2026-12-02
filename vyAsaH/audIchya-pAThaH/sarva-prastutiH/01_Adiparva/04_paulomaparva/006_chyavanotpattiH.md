@@ -33,6 +33,13 @@ title_full = "006 महर्षि च्यवनका जन्म, उन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Pauloma Parva continued)
+
+"Sauti said, 'O Brahmana, having heard these words from the god of fire, the Rakshasa assumed the form of a boar, and seizing the lady carried her away with the speed of the wind--even of thought.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नेरथ वचः श्रुत्वा तद् रक्षः प्रजहार ताम्।  
@@ -55,6 +62,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 षष्टोऽध्यायः छलवचनाद्वैध एव विधिः श्रेयान् । तयोः साम्यं पश्यन्नग्निः शापं प्राप । आद्यस्य प्राबल्यं मन्वानो राक्षसो नाशं च प्राप्नोति षष्ठाध्यायतात्पर्यम् । अग्नेरथेति ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अग्नेरथ वचः श्रुत्वा इत्यत्र श्रुत्वा, अतिक्रम्य चेति योग्यपदाध्याहारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -64,6 +76,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the child of Bhrigu lying in her body enraged at such violence, dropped from his mother's womb, for which he obtained the name of Chyavana. And the Rakshasa perceiving the infant drop from the mother's womb, shining like the sun, quitted his grasp of the woman, fell down and was instantly converted into ashes. And the beautiful Pauloma, distracted with grief, O Brahmana of the Bhrigu race, took up her offspring Chyavana, the son of Bhrigu and walked away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +106,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Brahma, the Grandfather of all, himself saw her, the faultless wife of his son, weeping. And the Grandfather of all comforted her who was attached to her son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +142,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 सुन्दर कटिप्रदेशवाली पुलोमा दुःखसे मूर्च्छित हो गयी और किसी तरह सँभलकर भृगुकुलको आनन्दित करनेवाले अपने पुत्र भार्गव च्यवनको गोदमें लेकर ब्रह्माजीके पास चली॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सा तमादाय सुश्रोणी इत्यत्र भृगुं नन्दयतीति भृगुनन्दनं, भृगोरानन्दकरमित्यर्थः । भार्गवं भृगुपुत्रं तं च्यवनमादाय ससार स्वाश्रमं प्रति अगमदिति योग्यपदाध्याहारेण योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -131,6 +158,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the drops of tears which rolled down her eyes formed a great river. And that river began to follow the foot-steps of the wife of the great ascetic Bhrigu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -155,6 +187,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Grandfather of the worlds seeing that river follow the path of his son's wife gave it a name himself, and he called it Vadhusara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +218,15 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 सृतिं मार्गम् ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्या मार्गं द्रुतवतीं दृष्ट्वा तु सरितं तदा इत्यत्र च्यवनस्याश्रमं प्रति तस्या मार्गं द्रुतवतीं सरितं दृष्ट्वेति सम्बन्धः ।
+
+आयुर्देवगणा इत्यत्र दर्शश्च पौर्णमासश्च पितृभिः सह देवानां पूजायोग्ये तिथी इति योग्यपदाध्याहारेण योजना । ऽआयुः प्रजां धनं विद्यां स्वर्गं मोक्षं सुखानि चऽ इति स्मृतेः पौर्णमास्यां इष्टिं कृत्वा अर्चतां स्वर्गे बहुकालं आयुर्दातारो देवगणा आयुर्देवगणाः । अमावास्यायामग्नावर्चतां स्वर्गे बहुकालमायुर्दातारः पितृगणा आयुःपितृगणा इति विवेकः ।
+
+देवताः पितरस्तस्मात् इत्यत्र ऽसोमः पितृमान् यमोऽङ्गिरस्वान् अग्निः कव्यवाहनादयो ये पितरःऽ इति वचनात् देवा एव पितरः पितरश्चापि देवता इति एकीभूताश्च दृश्यन्ते (पितर इति ) । पर्वसु संवत्सरान्तर्गतद्वाशामावास्यासु द्वादशपौर्णमासीषु च त एव पृथत्त्वेन दर्शेषु पितृत्वेन पौर्णमासीषु देवत्वेन च दृश्यन्त इति पूर्वेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -191,6 +237,13 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it passeth by the hermitage of Chyavana. And in this manner was born Chyavana of great ascetic power, the son of Bhrigu.
+
+"And Bhrigu saw his child Chyavana and its beautiful mother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +278,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Rishi in a rage asked her, 'By whom wast thou made known to that Rakshasa who resolved to carry thee away? O thou of agreeable smiles, the Rakshasa could not know thee as my wile. Therefore tell me who it was that told the Rakshasa so, in order that I may curse him through anger.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केनासि रक्षसे तस्मै कथिता त्वं जिहीर्षते।  
@@ -240,6 +298,12 @@ _भृगु बोले—_ कल्याणी! तुम्हें ह�
 
 मद्भार्याम् इयं ममैव भार्या न तु मृगोरित्येवं रूपेण त्वां रक्षो न वेदेत्यर्थः । तवेयं भार्येति केन कथिताऽसि ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+केनासि रक्षसे तस्मै कथिता इत्यत्र भृगुपत्नीति केन कथिता असि । ॥ इति षष्ठोऽध्यायः ॥ ॥ अथ सप्तमोऽध्यायः ॥  
+जुह्वते मयि सर्वदा इत्यत्र देवताः पितरश्च लोके उक्तविधया पूज्यन्ते । स्वयं च तासु तासु तिथिषु स्वानेवोद्दिश्य जुह्वते । रूपद्वयविवक्षया दातृत्वं प्रतिग्रहीतृत्वं च तेषामेवेति विवेकः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -249,6 +313,11 @@ _भृगु बोले—_ कल्याणी! तुम्हें ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Pauloma replied, 'O possessor of the six attributes!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +344,13 @@ _भृगु बोले—_ कल्याणी! तुम्हें ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I was identified to the Rakshasa by Agni (the god of fire). And he (the Rakshasa) bore me away, who cried like the Kurari (female osprey). And it was only by the ardent splendour of this thy son that I was rescued, for the Rakshasa (seeing this infant) let me go and himself falling to the ground was turned into ashes.'
+
+"Sauti continued, 'Bhrigu, upon hearing this account from Pauloma, became exceedingly enraged.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निना भगवंस्तस्मै रक्षसेऽहं निवेदिता।  
@@ -284,6 +360,11 @@ _भृगु बोले—_ कल्याणी! तुम्हें ह�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _पुलोमा बोली—_ भगवन्! अग्निदेवने उस राक्षसको मेरा परिचय दे दिया। इससे कुररीकी भाँति विलाप करती हुई मुझ अबलाको वह राक्षस उठा ले गया॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चक्रे संहारमात्मन इत्यत्र आत्मनः संहारं कुण्डादिष्वदर्शनम् ।
 </details>
 </details>
 
@@ -305,6 +386,12 @@ _पुलोमा बोली—_ भगवन्! अग्निदेव�
 
 आपके इस पुत्रके तेजसे मैं उस राक्षसके चंगुलसे छूट सकी हूँ। राक्षस मुझे छोड़कर गिरा और जलकर भस्म हो गया॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न त्वं सर्वशरीरेण इत्यत्र सर्वशरीरेण सर्वप्राणिनामुदरस्थितवैश्वानरशरीरेण, समुद्रान्तस्थितवडवानलाख्यशरीरेण, पातालादिलोकेषु तत्र तत्र स्थितनानाशरीरेण चेत्यर्थः । ते स्थूलतेजोरूपस्य तव उपा-  
+दानभूताः आतानवितानात्मकस्थूलपटस्य उपादानभूतसूक्ष्मतन्तुवत् उपादानभूताः याः सूक्ष्मर्चिषः ता एव सर्वं भक्षयन्ति । स्थूलतेजोरूपस्य तव न कोऽपि दोष इति भावः । तव स्पर्शे सति जलस्पर्शेन अशुचेरेव शुचित्ववत् त्वया भक्ष्यमाणाशुचीनामेव शुचित्वं च स्यादित्युपायान्तरमप्याह- यथा सूर्यांशुभिरिति ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +406,13 @@ _पुलोमा बोली—_ भगवन्! अग्निदेव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in excess of passion the Rishi cursed Agni, saying, 'Thou shalt eat of all things.'"
+
+So ends the sixth section called "the curse on Agni" in the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +433,11 @@ _उग्रश्रवाजी कहते हैं—_ पुलोमा
 <details><summary>अनुवाद (हिन्दी - समाप्ति) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार श्रीमहाभारत आदिपर्वके अन्तर्गत पौलोमपर्वमें अग्निशापविषयक छठा अध्याय पूरा हुआ॥६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+॥ इति सप्तमोऽध्यायः ॥
 </details>
 </details>
 

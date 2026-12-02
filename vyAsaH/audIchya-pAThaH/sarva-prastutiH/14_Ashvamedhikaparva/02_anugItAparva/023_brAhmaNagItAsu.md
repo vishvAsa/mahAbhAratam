@@ -29,6 +29,11 @@ title_full = "023 प्राण, अपान आदिका संवाद 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'In this connection, O blessed lady, is cited the ancient story of what kind the institution is of the five sacrificing priests.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -53,6 +58,15 @@ _ब्राह्मणने कहा—_ प्रिये! अब पञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The learned know this to be a great principle that Prana and Apana and Udana and Samana and Vyana are the five sacrificing priests.'"
+
+"The Brahmana's wife said, 'That naturally there are seven sacrificing priests is what was my former conviction. Let the great principle be declared to 'me as to how, verily, the number is five of the sacrificing priests.'"
+
+'The Brahmana said, 'The wind nursed by Prana afterwards takes birth in Apana. The wind nursed in Apana then becomes developed into Vyana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +122,11 @@ _ब्राह्मणी बोली—_ नाथ! पहले तो म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nursed by Vyana, the wind is then developed into Udana. Nursed in Udana, the wind is then generated as Samana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणेन सम्भृतो वायुरपानो जायते ततः।  
@@ -149,6 +168,11 @@ _ब्राह्मणने कहा—_ प्रिये! वायु �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those good beings in days of yore asked the first-born Grandsire, saying--Do thou say who amongst us is the foremost. He (whom thou wilt indicate) will be our chief.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +235,11 @@ _यह सुनकर प्राणवायुने अपान आदि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Brahmana said, 'He upon whose extinction all the life-breaths become extinct in the bodies of living creatures, he upon whose moving they move, is verily the foremost (among you).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणः प्रालीयत ततः पुनश्च प्रचचार ह।  
@@ -267,6 +296,11 @@ _ब्राह्मण कहते हैं—_ शुभे! यों क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do ye go where ye like.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयि प्रलीने प्रलयं व्रजन्ति  
@@ -294,6 +328,17 @@ _अपानने कहा—_ मेरे लीन होनेपर प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Prana said, 'Upon my extinction all the life-breaths become extinct in the bodies of living creatures. Upon my moving they once more move. I am (therefore) the foremost. Behold, I go into extinction!'
+
+"The Brahmana continued, 'Prana then became extinct and once more moved about. Then Samana and Udana also, O blessed one, said these words--Thou dost not dwell here, pervading all this, as we do. Thou art not the foremost amongst us, O Prana. (Only) Apana is under thy dominion. Prana then moved about, and unto him Apana spoke.'
+
+"Apana said, 'When I become extinct, all the life-winds become extinct in the bodies of living creatures. When I move about, they again move about. I am, therefore, the foremost. Behold, I go into extinction!'
+
+"The Brahmana continued, 'Unto Apana who said so, both Vyana and Udana said--O Apana, thou art not the foremost. (Only) Prana is under thy dominion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यानश्च तमुदानश्च भाषमाणमथोचतुः ।  
@@ -313,6 +358,11 @@ _ब्राह्मण कहते हैं—_ तब व्यान औ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Apana began to move about.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +414,11 @@ _ब्राह्मण कहते हैं—_ तब व्यान औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vyana once more addressed him saying, I am the foremost of all (the life-winds). Listen, for what reason. When I become extinct, all the life-winds become extinct in the bodies of living creatures. When I move about, they once more move about. I am (therefore) the foremost. Behold, I go into extinction!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रालीयत ततो व्यानः पुनश्च प्रचचार ह।  
@@ -391,6 +446,11 @@ _ब्राह्मण कहते हैं—_ तब व्यान क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Brahmana continued, 'Then Vyana went into extinction and once more began to move about.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +509,11 @@ _ब्राह्मण कहते हैं—_ तब व्यान क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this, Prana and Apana and Udana and Samana addressed him, saying, 'Thou art not the foremost among us, O Vyana! (Only) Samana is under thy dominion--Vyana then began to move about and Samana said unto him,--I am the foremost of you all. Listen, for what reason. When I become extinct, all the life-winds become extinct in the bodies of living creatures. When I begin to move about, they once more move about. Hence, I am the foremost. Behold, I go into extinction! Then Samana began to move about.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समानः प्रालिल्ये पुनश्च प्रचचार ह।  
@@ -469,6 +534,11 @@ _ब्राह्मण कहते हैं—_ यह कहकर सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto him Udana said, I am the foremost of all the life-winds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +561,11 @@ _ब्राह्मण कहते हैं—_ यह कहकर सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen, for what reason. When I become extinct, all the life-winds become extinct in the bodies of living creatures. When I move about they once more move about. Hence, I am the foremost.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +595,11 @@ _ब्राह्मण कहते हैं—_ यह कहकर सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, I go into extinction!--Then Udana, after having gone into extinction, began once more to move about, Prana and Apana and Samana and Vyana said, unto him, O Udana, thou art not the foremost one among us, only Vyana is under thy dominion.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +652,11 @@ _ब्राह्मण कहते हैं—_ तदनन्तर व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana continued, 'Unto them assembled together, the Lord of creatures, Brahma, said, 'No one of you is superior to others. Ye are all endued with particular attributes. All are foremost in their own spheres, and all possess special attributes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे स्वविषये श्रेष्ठाः सर्वे चान्योन्यधर्मिणः।  
@@ -598,6 +683,11 @@ _ब्राह्मण कहते हैं—_ तदनन्तर व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus said unto them, that were assembled together, the Lord of all creatures. There is one that is unmoving, and one that is moving. In consequence of special attributes, there are five life-winds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकः स्थिरश्चास्थिरश्च विशेषात् पञ्च वायवः।  
@@ -622,6 +712,11 @@ _ब्राह्मण कहते हैं—_ तदनन्तर व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My own self is one. That one accumulates into many forms. Becoming friendly unto one another, and gratifying one another, depart in peace. Blessings to ye, do ye uphold one another!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

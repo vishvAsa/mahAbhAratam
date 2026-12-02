@@ -29,6 +29,11 @@ title_full = "196 पाण्डव-सेनाका युद्धके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Like Duryodhana, king Yudhishthira also, the son of Kunti and Dharma, ordered out, O Bharata, his heroic warriors headed by Dhrishtadyumna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव राजा कौन्तेयो धर्मपुत्रो युधिष्ठिरः।  
@@ -79,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, he ordered that slayer of foes and commander of force, that leader, steady in prowess, of the Chedis, the Kasis, and the Karushas, viz., Dhrishtaketu, as also Virata, and Drupada, and Yuyudhana, and Sikhandin, and those two mighty bowmen, those two princes of Panchala, viz., Yudhamanyu and Uttamaujas, to set out. Those brave warriors, cased in handsome coats of mail and decked with golden ear-rings, blazed forth like fires on the sacrificial altar when fed with clarified butter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटं द्रुपदं चैव युयुधानं शिखण्डिनम्।  
@@ -99,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, those mighty bowmen looked resplendent like the planets in the firmament.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +144,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that bull among men king Yudhishthira, having duly honoured all his combatants, ordered them to march. And king Yudhishthira ordered excellent provisions of food for those high-souled kings with their troops consisting of infantry, and elephants and horses, and with all their followers, as also for all those that subsisted on mechanical arts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +183,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son of Pandu first ordered Abhimanyu, and Vrihanta, and the five sons of Draupadi, to march with Dhrishtadyumna at their head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युं बृहन्तं च द्रौपदेयांश्च सर्वशः।  
@@ -189,6 +214,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he then despatched Bhima, and Dhananjaya the son of Pandu, in the second division of his forces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमं च युयुधानं च पाण्डवं च धनंजयम्।  
@@ -213,6 +243,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the din made by the men moving and running about for harnessing their steeds and elephants and loading the cars with implements of battle, and the shouts of the cheerful combatants, seemed to touch the very heavens.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +274,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And last of all, the king marched himself, accompanied by Virata and Drupada and the other monarchs (on his side).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयमेव ततः पश्चाद् विराटद्रुपदान्वितः।  
@@ -259,6 +299,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that army of fierce bowmen commanded by Dhrishtadyumna, hitherto stationed in one place, but now extended into columns for marching, looked like the (impetuous) current of Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमधन्वायनी सेना धृष्टद्युम्नेन पालिता।  
@@ -278,6 +323,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The then intelligent Yudhishthira depending on his wisdom, disposed his divisions in a different order, confounding the sons of Dhritarashtra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +351,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Pandu ordered that those mighty bowmen, the (five) sons of Draupadi and Abhimanyu, and Nakula, and Sahadeva, and all the Prabhadrakas, and ten thousand horses, and two thousand elephants, and ten thousand foot-soldiers, and five hundred cars, constituting the first irresistible division of his army, should be placed under the command of Bhimasena.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +389,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he placed in the middle division of his army Virata and Jayatsena, and those two mighty car-warriors, viz., Yudhamanyu and Uttamauja, the two high-souled princes of Panchala, both endued with great prowess and both armed with mace and bow. And in this middle division marched Vasudeva and Dhananjaya. There were (placed) combatants highly accomplished in arms and burning with anger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +486,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst them were steeds ridden by brave warriors, and five thousand elephants, and crowds of cars all around. And foot-soldiers in thousands, that were all brave and armed with bows, swords, and maces, marched behind them, as thousand marched before them. And in that part of that sea of troops, where Yudhishthira himself was, there were stationed numerous lords of earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरो यत्र सैन्ये स्वयमेव बलार्णवे।  
@@ -445,6 +510,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there also were thousands of elephants, and steeds by ten thousands, and cars and foot-soldiers also by thousands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +542,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there also marched, O bull among kings, Chekitana with his own large force, and king Dhrishtaketu, the leader of the Chedis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेकितानः स्वसैन्येन महता पार्थिवर्षभ।  
@@ -491,6 +566,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there also was that mighty bowman, Satyaki, the foremost car-warrior of the Vrishnis, that mighty combatant, surrounded by hundreds and thousands of cars and leading (them to battle)!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +598,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those bulls among men, Kshatrahan and Kshatradeva, mounted on their cars, marched behind, protecting the rear. And there (in the rear) were the waggons, stalls, uniforms, vehicles and draft animals. There also were thousands of elephants and horses by tens of thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रदेवब्रह्मदेवौ रथस्थौ पुरुषर्षभौ ।  
@@ -540,6 +625,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And taking all the invalids and women, and all that were emaciated and weak, and all the animals carrying his treasures, and all his granaries, with the aid of his elephant-divisions, Yudhishthira marched slowly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -575,6 +665,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he was followed by Sauchitti, who steadily adhered to truth and was invincible in battle, and Srenimat, and Vasudeva and Vibhu, the son of the ruler of Kasi, with twenty thousand cars, and hundred million steeds of high mettle, each bearing scores of bells on its limbs, and twenty thousand smiting elephants with tusks as long as plough-shares, all of good breed and divided temples and all resembling moving masses of clouds. Indeed, these usually walked behind those monarchs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमन्वयात् सत्यधृतिः सौचित्तिर्युद्धदुर्मदः ।  
@@ -600,6 +695,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Besides these, O Bharata, the elephants that Yudhishthira had in his seven Akshauhinis, numbering seventy thousand with humour trickling down their trunks and from their mouths, and resembling (on that account) showering clouds, also followed the king, like moving hills.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +730,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Thus was arrayed that terrible force of the intelligent son of Kunti. And relying upon that force he battled with Suyodhana, the son of Dhritarashtra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +781,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Besides those already named, other men by hundreds and thousands and tens of thousands, in divisions numbering by thousands, followed (the Pandava army), roaring loudly. And the warriors by thousands and ten thousands, filled with joy, beat their drums by thousands and blew conchs by tens of thousands!'"
+
+The End of Udyoga Parva
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

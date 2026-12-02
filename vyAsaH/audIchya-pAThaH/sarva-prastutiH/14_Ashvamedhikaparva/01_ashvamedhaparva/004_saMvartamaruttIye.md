@@ -29,6 +29,13 @@ title_full = "004 मरुत्तके पूर्वजोंका पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O righteous one, I am desirous of hearing the history of that royal sage Marutta. Do thou, O Dwaipayana, relate this unto me, O sinless one.'
+
+"Vyasa said, 'O child, in the Krita age Manu was lord (of the Earth) wielding the sceptre.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुश्रूषे तस्य धर्मज्ञ राजर्षेः परिकीर्तनम्।  
@@ -66,6 +73,11 @@ _युधिष्ठिरने पूछा—_ धर्मके ज्ञ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His son was known under the name of Prasandhi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीत् कृतयुगे तात मनुर्दण्डधरः प्रभुः।  
@@ -91,6 +103,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Prasandhi had a son named Kshupa, Kshupa's son was that lord (of men), king Ikshwaku. He, O king, had a hundred sons endowed with pre-eminent piety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसन्धेरभवत् पुत्रः क्षुप इत्यभिविश्रुतः।  
@@ -110,6 +127,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all of them were made monarchs by king Ikshwaku.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +159,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The eldest of them, Vinsa by name became the model of bowmen. Vinsa's son, O Bharata, was the auspicious Vivinsa. Vivinsa, O king, had five and ten sons; all of them were powerful archers, reverencial to the Brahmanas and truthful, gentle and ever speaking fair.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां ज्येष्ठस्तु विंशोऽभूत् प्रतिमानं धनुष्मताम्।  
@@ -158,6 +185,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The eldest brother, Khaninetra, oppressed all his brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +213,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having conquered the entire kingdom rid of all troubles, Khaninetra could not retain his supremacy; nor were the people pleased with him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खनीनेत्रस्तु विक्रान्तो जित्वा राज्यमकण्टकम्।  
@@ -200,6 +237,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And dethroning him, they, O foremost of monarchs, invested his son Suvarcha with the rights of sovereignty and (having effected this) experienced joy (in their hearts).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +263,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing the reverses sustained by his site as well as his expulsion from the empire, he was ever intent on bringing about the welfare of the people, being devoted to the Brahmanas, speaking the truth, practising purity and restraining his senses and thoughts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पितुर्विक्रियां दृष्ट्वा राज्यान्निरसनं च तत्।  
@@ -240,6 +287,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the subjects were well pleased with that high-minded one constant in virtue. But he being constantly engaged in virtuous deeds, his treasures and vehicles became greatly reduced.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +333,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on his treasury having become depleted, the feudatory princes swarming round him began to give him trouble. Being thus oppressed by many foes while his treasury, horses and vehicles were impoverished, the king underwent great tribulation along with his retainers and the denizens of his capital.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पीड्यमानो बहुभिः क्षीणकोशाश्ववाहनः।  
@@ -307,6 +364,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Although his power waned greatly, yet the foes could not slay the king, for his power, O Yudhishthira, was established in righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैनमभिहन्तुं ते शक्नुवन्ति बलक्षये।  
@@ -326,6 +388,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when he had reached the extreme of misery along with the citizens, he blew his hand (with his mouth), and from that there appeared a supply of forces. And then he vanquished all the kings living along the borders of his dominions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +414,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from this circumstance O king, he hath been celebrated as Karandhama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तानजयत् सर्वान् प्रातिसीमान् नराधिपान्।  
@@ -366,6 +438,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His son, (the first) Karandhama who was born at the beginning of the Treta age, equalled Indra himself and was endowed with grace, and invincible even by the immortals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +464,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At that time all the kings were under his control; and alike by virtue of his wealth and for his prowess, he became their emperor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य सर्वे महीपाला वर्तन्ते स्म वशे तदा।  
@@ -406,6 +488,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In short, the righteous king Avikshit by name, became like unto Indra himself in heroism; and he was given to sacrifices, delight took in virtue and held his senses under restraint.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +520,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in energy he resembled the sun and in forbearance Earth herself; in intelligence, he was like Vrihaspati, and in calmness the mountain Himavat himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजसाऽऽदित्यसदृशः क्षमया पृथिवीसमः ।  
@@ -453,6 +545,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that king delighted the hearts of his subjects by act, thought, speech, self-restraint, and forbearance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा मनसा वाचा दमेन प्रशमेन च।  
@@ -472,6 +569,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He performed hundreds of horse-sacrifices, and the potent and learned Angira himself served him as priest. His son surpassed his sire in the possession of good qualities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +601,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Named Marutta, that lord of kings was righteous and o great renown, an possessed the might of ten thousand elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पुत्रोऽतिचक्राम पितरं गुणवत्तया।  
@@ -519,6 +626,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He was like unto Vishnu's second self.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +661,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of celebrating a sacrifice, that virtuous monarch, coming to Mount Meru on the northern side of Himavat, caused thousands of shining golden vessels to be forged. There on a huge golden hill he performed the rites. And goldsmiths made basins and vessels and pans and seats without number. And the sacrificial ground was near this place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +699,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that righteous lord of Earth, king Marutta, along with other princes, performed a sacrifice there.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

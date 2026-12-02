@@ -37,6 +37,13 @@ title_full = "197 द्रौपदीका पाँचों पाण्ड
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Vaivahika Parva continued)
+
+"Vaisampayana said, 'Drupada, on hearing this, observed, O great Rishi, it was only when I had not heard this from thee that I had sought to act in the way I told thee of.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्रुत्वैवं वचनं ते महर्षे  
@@ -54,6 +61,11 @@ _द्रुपद बोले—_ ‘ब्रह्मर्षे! आप�
 
 अष्टनवत्यधिकशततमोऽध्यायः अश्रुत्वेति । विहितस्य दैवोपस्थापितस्य अपयानम् उपेक्षा । तदेव विधानं प्राक्कॄतम् उपपन्नं कर्तुं युक्तम् ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मया पूर्वम् इत्यत्र इदं कार्यं नेति वर्जयित्वा यतितं प्रयत्नितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -65,6 +77,11 @@ _द्रुपद बोले—_ ‘ब्रह्मर्षे! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Now, however, that I know all, I cannot be indifferent to what hath been ordained by the gods. Therefore do I resolve to accomplish what thou hast said. The knot of destiny cannot be untied. Nothing in this world is the result of our own acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +106,11 @@ _द्रुपद बोले—_ ‘ब्रह्मर्षे! आप�
 
 ग्रन्थिर्ग्रथना । स्वकर्मणा इदानीं तनेन विहितं सिद्धं निमित्तं तपः ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दिष्टस्य ग्रन्थिः इत्यत्र ग्रन्थिः तत्कृतकार्यघटना । वरैकहेतोः एको वरः मुख्यवरः तद्धेतोः तत्प्राप्त्यर्थं विहितेष्वेव स्वयंवरोपायेषु मयाऽपि स्वकर्मणा किञ्चिन्निमित्तं कृतम् । तच्चार्जुनेन कृतम् । तत्तस्मात्कारणात् बहूनां पाणिग्रहणमुपपन्नम् । एतत् कृष्णवाक्यं वरं श्रेष्ठं इत्यब्रवीत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -100,6 +122,11 @@ _द्रुपद बोले—_ ‘ब्रह्मर्षे! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That which had been appointed by us in view of securing one only bridegroom hath now terminated in favour of many. As Krishna (in a former life) had repeatedly said, 'O, give me a husband!' the great god himself even gave her the boon she had asked. The god himself knows the right or wrong of this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +158,11 @@ _द्रुपद बोले—_ ‘ब्रह्मर्षे! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards myself, when Sankara hath ordained so, right or wrong, no sin can attach to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि चैवं विहितः शंकरेण  
@@ -142,6 +174,12 @@ _द्रुपद बोले—_ ‘ब्रह्मर्षे! आप�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यदि साक्षात् शंकरने ऐसा विधान किया है तो यह धर्म हो या अधर्म, इसमें मेरा कोई अपराध नहीं है। ये पाण्डवलोग विधिपूर्वक प्रसन्नतासे इसका पाणिग्रहण करें; विधाताने ही कृष्णाको इन पाण्डवोंकी पत्नी बनाया है॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अत्र लोके यथाजोषं यथेच्छम्, अस्याः पाणिं गृह्णन्तु ।  
+जन्य̍र्थमुक्तं बहुरत्नमग्र्यम् इत्यत्र जनी बहुपरिजनवान् धर्मराजः तदर्थमुक्तं अग्र्यं श्रेष्ठं बहुरत्नं रत्नपदोपलक्षितनानापारिबर्हद्रव्यं समर्पयामासेत्यन्वयः ।
 </details>
 </details>
 
@@ -159,6 +197,11 @@ _द्रुपद बोले—_ ‘ब्रह्मर्षे! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let these with happy hearts take, as ordained, the hand of Krishna with the rites.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +239,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then the illustrious Vyasa, addressing Yudhishthira the just, said, 'This day is an auspicious day, O son of Pandu! This day the moon has entered the constellation called Pushya. Take thou the hand of Krishna today, thyself first before thy brothers!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजा यज्ञसेनः सपुत्रो  
@@ -219,6 +267,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Vyasa had said so, king Yajnasena and his son made preparations for the wedding. And the monarch kept ready various costly articles as marriage presents. Then he brought out his daughter Krishna, decked, after a bath, with many jewels and pearls. Then there came to witness the wedding all the friends and relatives of the king, ministers of state, and many Brahmanas and citizens. And they all took their seats according to their respective ranks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +297,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Adorned with that concourse of principal men, with its yard decked with lotuses and lilies scattered thereupon, and beautified with lines of troops, king Drupada's palace, festooned around with diamonds and precious stones, looked like the firmament studded with brilliant stars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य वेश्माग्र्यजनोपशोभितं  
@@ -267,6 +325,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those princes of the Kuru line, endued with youth and adorned with ear-rings, attired in costly robes and perfumed with sandal-paste, bathed and performed the usual religious rites and accompanied by their priest Dhaumya who was possessed of the splendour of fire, entered the wedding hall one after another in due order, and with glad hearts, like mighty bulls entering a cow-pen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +384,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Dhaumya, well-conversant with the Vedas, igniting the sacred fire, poured with due mantras libations of clarified butter into that blazing element. And calling Yudhishthira there, Dhaumya, acquainted with mantras, united him with Krishna. Walking round the fire the bridegroom and the bride took each other's hand. After their union was complete, the priest Dhaumya, taking leave of Yudhishthira, that ornament of battles, went out of the palace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +450,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those mighty car-warriors,--those perpetuators of the Kuru line,--those princes attired in gorgeous dresses, took the hand of that best of women, day by day in succession, aided by that priest. O king, the celestial Rishi told me of a very wonderful and extraordinary thing in connection with these marriages, viz., that the illustrious princess of slender waist regained her virginity every day after a previous marriage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रमेण चानेन नराधिपात्मजा  
@@ -418,6 +491,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 देवर्षिने वहाँ घटित हुई इस अद्भुत, उत्तम एवं अलौकिक घटनाका वर्णन किया है कि सुन्दर कटिप्रदेशवाली महानुभावा द्रौपदी प्रतिवार विवाहके दूसरे दिन कन्याभावको ही प्राप्त हो जाती थी॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इदं च तत्राद्भुतमुत्तमं तदा दधाति कृष्णा वपुषाऽतिमानुषम् । महानुभावा किल साधुमध्यमा बभूव कन्यैव गते गतेऽहनि इत्यत्र अन्यस्य भर्तुरहनि गते गते सति, उपलक्षणं चैतत् । स्वभर्तुरहनि आगते च सति पूर्वपूर्वपत्न्या त्यक्ताभिमाने तस्मिन्नेव देहे उत्तरोत्तरपत्न्या अभिनवाभिमानोत्पत्त्या तदा तदा जातत्वात् स्वस्वदिने सा सा कन्यैव, तदा तया तया सह भर्तुर्मानसो विवाहश्च भवतीति सूचितम् । अस्य चरित्रस्य मानुषेष्वघटितत्वात् अद्भुतमित्युक्तम् । अतो न दोषलेशोऽपि पञ्चद्रौपदीनां पञ्चपाण्डवानां चेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -429,6 +507,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the weddings were over, king Drupada gave unto those mighty car-warriors diverse kinds of excellent wealth. And the king gave unto them one hundred cars with golden standards, each drawn by four steeds with golden bridles.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +530,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 चतुर्युजाम् अश्वचतुष्टययुजाम् । हेममयं खलीनम् अश्वमुखस्थं नियामकं 'लगाम' इति भाषया प्रसिद्धम् । रथप्रसङ्गाद्वा खलीनं युगं तेन मालिनाम् ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चतुर्युजां चतुस्तुरगयुजामिति रथानां विशेषणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -458,6 +546,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he gave them one hundred elephants all possessing auspicious marks on their temples and faces and like unto a hundred mountains with golden peaks. He also gave them a hundred female servants all in the prime of youth and clad in costly robes and ornaments and floral wreaths.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +575,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 पद्मानि गजोत्तमलक्षणानि तद्वतां पद्मिनां श्रीमतां वा । यद्वा हेमशृङ्गिणामिति दृष्टान्तानुगुण्यात्पद्मं पद्माकारं गजपल्याणम् अष्टकोणमष्टस्तम्भं शिखरकलशादियुक्तं तद्वताम् ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गजानामभिपद्मकानाम् इत्यत्र पद्मकानां पद्मशोभिमस्तकानाम् । ऽअभिपद्मजानांऽ इति पाठे अभितः पद्माख्यलक्षणेन सह जातानामित्यर्थः । ऽइभः स्तम्बेरमः पद्मीऽ इत्यमरः । ऽअभिपद्मकानाम्ऽ इति पाठे “अन्तर्मदसमायुक्तो बहिर्मदविवर्जितः । अभिपद्मः स विज्ञेयो गजो गजविशारदैः” इत्यभिधानात् स्पष्टोऽर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -493,6 +591,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the illustrious monarch of the Lunar race gave unto each of those princes of celestial beauty, making the sacred fire a witness of his gifts, much wealth and many costly robes and ornaments of great splendour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +626,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sons of Pandu endued with great strength, after their wedding were over, and after they had obtained Krishna like unto a second Sri along with great wealth, passed their days in joy and happiness, like so many Indras, in the capital of the king of the Panchalas,'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

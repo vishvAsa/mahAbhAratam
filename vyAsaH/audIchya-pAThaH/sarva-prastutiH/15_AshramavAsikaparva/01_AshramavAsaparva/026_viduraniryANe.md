@@ -109,6 +109,11 @@ _धृतराष्ट्रने पूछा—_ महाबाहो य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What need I say of the citizens, and thy servants, and kinsmen,--are they foes, O chief of Bharata's race, gratified with thy behaviour?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानग्रहारैर्वा यथावदनुपश्यसि ।  
@@ -128,6 +133,11 @@ _धृतराष्ट्रने पूछा—_ महाबाहो य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dost thou, O king of kings, adore with devotion the Pitris and the deities?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +160,11 @@ _धृतराष्ट्रने पूछा—_ महाबाहो य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dost thou worship guests with food and drink, O Bharata? Do the Brahmanas in thy dominions, devoted to the duties of their order, walk along the path of righteousness? Do the Kshatriyas and Vaisyas and Sudras also within thy kingdom, and all thy relatives, observe their respective duties?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिथीनन्नपानेन कच्चिदर्चसि भारत ।  
@@ -170,6 +185,11 @@ _धृतराष्ट्रने पूछा—_ महाबाहो य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I hope the women, the children, and the old, among thy subjects, do not grieve (under distress) and do not beg (the necessaries of life).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +235,11 @@ _धृतराष्ट्रने पूछा—_ महाबाहो य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Are the ladies of thy household duly honoured in thy house, O best of men?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +290,11 @@ _युधिष्ठिर बोले—_ राजन्! (मेरे य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope, O monarch, that this race of royal sages, having obtained thee for their king, have not fallen away from fame and glory.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं च माता ज्येष्ठा मे शीतवाताध्वकर्शिता।  
@@ -286,6 +316,13 @@ _युधिष्ठिर बोले—_ राजन्! (मेरे य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Unto the old king who said so, Yudhishthira, conversant with morality and justice, and well-skilled in acts and speech, spoke as follows, putting some questions about his welfare.'
+
+"Yudhishthira said, 'Doth thy peace, O king, thy self-restraint, thy tranquillity of heart, grow? Is this my mother able to serve thee without fatigue and trouble? Will, O king, her residence in the woods be productive of fruits? I hope this queen, who is my eldest mother, who is emaciated with (exposure to) cold and wind and the toil of walking, and who is now devoted to the practice of severe austerities, no longer gives way, to grief for her children of mighty energy, all of whom, devoted to the duties of the Kshatriya order, have been slain on the field of battle. Does she accuse us, sinful wretches, that are responsible for their slaughter?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +348,13 @@ _युधिष्ठिर बोले—_ राजन्! (मेरे य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Where is Vidura, O king? We do not see him here. I hope this Sanjaya, observant of penances, is in peace and happiness.
+
+"Vaisampayana continued, 'Thus addressed, Dhritarashtra answered king Yudhishthira, saying,--'O son. Vidura is well. He is performing austere penances, subsisting on air alone, for he abstains from all other food. He is emaciated and his arteries and nerves have become visible. Sometimes he is seen in this empty forest by Brahmanas.' While Dhritarashtra was saying this Vidura was seen at a distance. He had matted locks on his head, and gravels in his mouth, and was exceedingly emaciated. He was perfectly naked.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +398,11 @@ _वैशम्पायनजी कहते हैं—_ राजा य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His body was besmeared all over with filth, and with the dust of various wild flowers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं ब्रुवतस्तस्य जटी वीटामुखः कृशः।  
@@ -377,6 +426,11 @@ _वैशम्पायनजी कहते हैं—_ राजा य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Kshattri was beheld from a distance, the fact was reported to Yudhishthira. Vidura suddenly stopped, O king, casting his eyes towards the retreat (and seeing it peopled by so many individuals). King Yudhishthira pursued him alone, as he ran and entered the deep forest, sometimes not seen by the pursuer. He said aloud, 'O Vidura, O Vidura, I am king Yudhishthira, thy favourite!'--Exclaiming thus, Yudhishthira, with great exertion, followed Vidura. That foremost of intelligent men, viz., Vidura, having reached a solitary spot in the forest, stood still, leaning against a tree. He was exceedingly emaciated. He retained only the shape of a human being (all his characteristic features having totally disappeared). Yudhishthira of great intelligence recognised him, however, (in spite of such change). Standing before him, Yudhishthira addressed him, saying, 'I am Yudhishthira!' Indeed, worshipping Vidura properly, Yudhishthira said these words in the hearing of Vidura. Meanwhile Vidura eyed the king with a steadfast gaze. Casting his gaze thus on the king, he stood motionless in Yoga. Possessed of great intelligence, he then (by his Yoga-power) entered the body of Yudhishthira, limb by limb. He united his life-breaths with the king's life-breaths, and his senses with the king's senses. Verify, with the aid of Yoga-power, Vidura, blazing with energy, thus entered the body of king Yudhishthira the just. Meanwhile, the body of Vidura continued to lean against the tree, with eyes fixed in a steadfast gaze. The king soon saw that life had fled out of it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +474,11 @@ _वैशम्पायनजी कहते हैं—_ राजा य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At the same time, he felt that he himself had become stronger than before and that he had acquired many additional virtues and accomplishments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं राजा क्षीणभूयिष्ठमाकृतीमात्रसूचितम् ।  
@@ -439,6 +498,11 @@ _वैशम्पायनजी कहते हैं—_ राजा य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of great learning and energy, O monarch, Pandu's son, king Yudhishthira the just, then recollected his own state before his birth among men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +606,11 @@ _वैशम्पायनजी कहते हैं—_ राजा य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with mighty energy, he had heard of Yoga practice from Vyasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलवन्तं तथाऽऽत्मानं मेने बहुगुणं तदा।  
@@ -568,6 +637,11 @@ _वैशम्पायनजी कहते हैं—_ राजा य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Yudhishthira the just, possessed of great learning, became desirous of doing the last rites to the body of Vidura, and wished to cremate it duly. An invisible voice was then heard,--saying,--'O king, this body that belonged to him called Vidura should not be cremated. In him is thy body also. He is the eternal deity of Righteousness. Those regions of felicity which are known by the name of Santanika will be his, O Bharata. He was an observer of the duties of Yatis. Thou shouldst not, O scorcher of foes, grieve for him at all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजश्च तत्रैव संचस्कारयिषुस्तदा ।  
@@ -592,6 +666,11 @@ _वैशम्पायनजी कहते हैं—_ राजा य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, king Yudhishthira the just, returned from that spot, and represented everything unto the royal son of Vichitraviryya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो धर्मराजः स विनिवृत्य ततः पुनः।  
@@ -613,6 +692,13 @@ _वैशम्पायनजी कहते हैं—_ राजा य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this, that king of great splendour, all these men, and Bhimasena and others, became filled with wonder. Hearing what had happened, king Dhritarashtra became pleased and then, addressing the son of Dharma. said,--'Do thou accept from me these gifts of water and roots and fruits. It has been said, O king, that one's guest should take that which one takes oneself.' Thus addressed, Dharma's son answered the king, saying,--'So be it.' The mighty-armed king ate the fruits and roots which the monarch gave him. Then they all spread their beds under a tree and passed that night thus, having eaten fruits and roots and drunk the water that the old king had given them."' [^g15_15_26_4_n1]
+
+[^g15_15_26_4_n1]: Yudhishthira was Dharma's self, Vidura also was Dharma born as a Sudra through the curse of the Rishi Animandavya. Both, therefore, were of the same essence. When Vidura left his human body, he entered the body of Yudhishthira and thus the latter felt himself strengthened greatly by the accession.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

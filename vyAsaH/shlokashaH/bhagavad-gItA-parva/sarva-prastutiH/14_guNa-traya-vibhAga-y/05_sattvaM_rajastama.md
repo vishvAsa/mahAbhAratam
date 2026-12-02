@@ -40,6 +40,11 @@ title = "05 सत्त्वं रजस्तम"
 
 14.5 The three Gunas of Prakrti - Sattva, Rajas and Tamas - are inherent in the essential nature of Prakrti and are particular expressions of it. They can be known only through their effects such as 'brightness' etc. They are not apparent in the unevolved state of Prakrti but become apparent in its transformations as Mahat etc. They bind the self, which is conjoined with bodies such as those of divinities, men etc., composed of the modifications of Prakrti beginning with Mahat and ending with the elements. The self is immutable, i.e., It is not in Its pristine nature conjoined with the Gunas. But the Gunas bind It when residing in the body. The meaning is that they bind It by virtue of the limiting conditions of Its living in the body. Sri Krsna proceeds to speak of the nature of Sattva, Rajas and Tamas and their modes of binding (the self):
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Satvam, Rajas, Tamasfootnote{Vide, note, 1, p: 67.}, are qualities matter-born, which, O Great-armed! bind the imperishable ego in the body.
+</details>
 </details>
 
 </div>
@@ -171,6 +176,7 @@ as it were'.
 करोति न लिप्यते इति।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 सत्त्वमिति। हे महाबाहो! प्रकृतिसम्भवाः सत्त्वं रजस्तम इति गुणा देहेऽव्ययं देहिनं निबध्नन्तीव। ननु रूपसङ्ख्यापरिमाण- संयोगविभागादिवत् सत्त्वादिगुणत्रयस्येन्द्रियवेद्यत्वाभावाद्, ईश्वरशक्तिभूतायाः प्रकृतेश्चाग्निशक्तेरिव द्रव्यत्वाभावाद्, द्रव्याश्रितत्वस्य च गुणलक्षणत्वात् कथं प्रकृत्याश्रयाणां सत्त्वादीनां गुणत्वव्यवहारः? अत आह— गुणा इति पारिभाषिकः शब्द इति। वेदान्तशास्त्रसङ्केत- सिद्धसत्त्वादीनां गुणाः इति संज्ञेत्यर्थः। एवं सत्त्वादीनां गुणसंज्ञायाः पारिभाषिकत्वादेव रूपादीनामिव द्रव्याश्रितत्वलक्षणं गुणत्वं नास्तीत्याह— नेति। सत्त्वादय इति शेषः। रूपादिवद् द्रव्याश्रिता गुणा न भवन्ति। प्रकृतेरद्रव्यत्वात् , सत्त्वादीनां चातीन्द्रियत्वादिति भावः। तस्मादिति। सत्त्वादीनां रूपादिवद् गुणत्वाभावादित्यर्थः। गुणगुणिनोः सत्त्वादिगुणानां तदाश्रयप्रकृतेश्चेत्यर्थः। अत्र शास्त्रे ऽन्यत्वं न विवक्षितम्। यद्वा गुणगुणिनोः रूपघटयोरिव, सत्त्वादिगुणत्रयप्रकृत्योरन्यत्वमत्र न विवक्षितम्। ‘गुणाः प्रकृतिसम्भवाः’ इति सत्त्वादित्रयप्रकृत्योः कार्यकारणभावस्योच्यमानत्वात् कार्यकारणयोश्चानन्यत्वाद् , द्रव्यगुणयोश्चा(न)न्यत्वादिति भावः। तथाहि[^१_७४१]— कारणतन्तुनाशे कार्यपटनाशात् , तन्तुव्यतिरेकेण पटादर्शनाच्च, कारणस्यैव कार्यात्मना परिणामदर्शनाच्च कार्यकारणयोरनन्यत्वं स्फुटम्। अन्धेनापि त्वगिन्द्रियेण रूपव्यतिरेकेण घटस्य गृह्यमाणत्वात् , पृथिवीं विनाऽपि घ्राणेन गन्धस्य गृह्यमाणत्वाच्च, आमचूत- फले समवेतस्य नीलरूपस्य पाकदशायां फलानाशेऽपि नाशसम्भवात् , पीतरूपान्तरस्य फलानुदयेऽप्युत्पत्तिदर्शनाच्च गुणगुणिनोः अन्यत्वं स्फुटम्। तस्माद् घटस्य रूपमिव सत्त्वादयो न प्रकृतेर्गुणाः, किन्तु प्रकृतेः परिणामा एव, मृदः परिणामो घट इव। अमीषु च प्रकृतिपरिणामेषु सत्त्वादिषु गुणव्यवहारः पारिभाषिकः। 
@@ -235,6 +241,17 @@ as it were'.
 
 यच्च देहे वर्तमानत्वोपाधिना निबध्नन्तीति, तदप्ययुक्तम् , घटे वर्तमानत्वोपाधिना गगनस्य घटकृतबन्धाभावाज्जीवस्यापि देहाश्रयगुणकृतबन्धायोगात्। ‘स्वतो बन्धानर्ह’मिति हि त्वयैवोच्यते। शरीरस्थत्वं च न बन्धहेतुरिति ‘शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते’ इत्यनेनोक्तं भगवतैव। तस्मादलेपकस्य बद्धत्वं दुर्घटमेव॥५॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Sattva, Rajas, Tamas, — these guṇas, O mighty-armed, born of Prakṛiti, bind fast in the body the embodied, the indestructible.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सत्त्वमिति । हे महाबाहो ! सत्त्वं रजस्तम इत्येतन्नामानो गुणा न द्रव्याश्रिताः गुणगुणिनोरभेदस्य विवक्षितत्वात् । गुणा इव नित्यपरतन्त्रास्ते कुत उद्भूता इति तत्राह—प्रकृतीति । गुणानां साम्यावस्था प्रकृतिर्मायाशक्तिः संभवो येषां ते प्रकृतिसंभवा गुणा देहे शरीरे देहिनं देहस्वामिनं क्षेत्रज्ञं स्वतः परतो वा न व्येतीत्यव्ययमपि तं निमित्तीकृत्याभिव्यक्ता भवन्तीति निबध्नन्तीत्युच्यते । निबध्नन्तीवेत्यर्थः । देहिनो निर्गुणत्वात् तं कथं स्वकार्यसुखदुःखमोहपाशैः स्प्रष्टुमपि पारयन्ति ।  
+गुणानां मध्ये सत्त्वलक्षणं तन्निबन्धनप्रकारं चाह--
+</details>
 </details>
 
 </div>
@@ -255,6 +272,30 @@ as it were'.
 बन्धोच्छेदसाधनानुष्ठानाय तज्ज्ञापनार्थं जिज्ञासामुत्पादयितुं
 गुणत्रयकृतबन्धप्रकारमादौ तावद्दर्शयतीति नासङ्गतिरित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Gunas produced out of Prakriti, namely, Satva, Rajas and Tamas tie down the undecaying dweller of the body in the body, O Mighty-armed.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+एतेभ्यः सत्त्वादिगुणेभ्योऽन्यं कर्तारमीशं यदा पश्यति तदैवायं ना पुरुषः . अन्यथा पशुसमः . न केवलमन्यत्वेन पश्यन् ना तं कर्तारं विष्णुम् . किन्तु गुणेभ्य उत्तमत्वेन च . कथं स एव ना . यस्मात् मद्भावं सोऽधिगच्छति .  
+"महालक्ष्मीरिति परा भार्या नारायणस्य या .  
+प्रकृतिर्नाम सा ज्ञेया प्रकर्षेण करोति यत् ..  
+तस्यास्तु त्रीणि रूपाणि सत्त्वं नाम रजस्तमः .  
+सृष्टिकाले विभज्यन्ते सत्त्वं श्रीः सद्गुणप्रभा ..  
+रजो रञ्जनकर्तृत्वात् भूः सा सृष्टिकरी यतः .  
+यदावेशादियं पृथ्वी भूमिरित्येव कथ्यते ..  
+जीवानां ग्लपनाद्दुर्गा तम इत्येव कीर्तिता .  
+एताभिस्तिसृभिर्जीवाः सर्वे बद्धा अमुक्तिगाः ..  
+सर्वान् बध्नन्ति सर्वाश्च तथाऽपि तु विशेषतः .  
+श्रीर्देवबन्धिका नृणां भूर्दैत्यानां तथा परा ..  
+एताभ्योऽन्यं परं चैव विष्णुं ज्ञात्वा विमुच्यते .  
+सामर्थ्यातिशयादासां नैताभ्यो विद्यते परः ..  
+इति यावद्विजानाति तावत्तं नृपशुं विदुः .  
+तस्मादाभ्योऽधिकगुणो विष्णुर्ज्ञेयः सदैव च .. " इति महाविष्णुपुराणे .. १६-१९ ..
+</details>
 </details>
 
 </div>
@@ -270,6 +311,33 @@ as it were'.
 <details><summary>शङ्करनारायणः</summary>
 
 14.5 Sattvam etc. This embodied Soul is bound fast by Her (the Mother) by means of Her attributes of the Sattva, the Rajas and the Tamas for the former's enjoyment that continues till his emancipation. The nature of these is detailed one by one -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवमिदमिति परामृश्यमानं स्वरूपमेव प्रकृतिः, न  
+वस्त्वन्तरं किञ्चित्; तस्या अपरस्य ब्रह्मणः  
+प्रकाश्यप्रकाशकभावलक्षणः संबन्धः, स च प्रकाशाद्वैतं  
+विना न घटते प्रकाश्यस्य प्रकाशरूपतामन्तरेण तथा  
+स्वरूपलाभाभावादिति प्रकृतिविषयं तावत्
+
+प्. ३०७) ज्ञानमुक्तम् । इदानीमेवं च लब्धजन्मनस्तस्याः  
+शरीरादिभावेन व्यवस्थितभूतादिविकाररूपायाः कथं निर्मोक्ष  
+इति अभेदार्थविषयं ज्ञानं निर्णीयते । तत्र या एषा  
+प्रतिपादितस्वरूपा प्रकृतिः, सा शरीरविषयभावेन आभासमानैः  
+स्वविकारैः प्रकृत्यादिभिश्च देहिनं बध्नाति येन तत्परिहारादेव ततो  
+निर्मोक्षः स्यात् । किन्तु यैः प्रकारैस्ते संवेद्यतामापद्यन्ते, ते  
+प्रकारा देहिनमहङ्कारममकाराभ्यां निबध्नन्ति, ततस्तेभ्यो  
+निर्मोक्षो भूतप्रकृतिनिर्मोक्षो भवतीति क्रमेण प्रतिपादयितुमाह -
+
+सत्त्वं रजस्तम इति गुणाः प्रकृतिसंभवाः ।  
+निबध्नन्ति महाबाहो देहे देहिनमव्ययम् ॥ ५ ॥
+
+परमार्थतो नित्यत्वात् अव्ययं विनाशरहितमतश्च जन्मरहितमपि  
+देहिनम् आत्मानं यथोक्तप्रकृतिसमुत्था गुणाः सत्त्वाद्यभिधाना  
+वक्ष्यमाणस्वरूपा वक्ष्यमाणेन प्रकारेण निबध्नन्ति  
+विनाशोत्पादकदेहाहङ्कारारोपणतद्धर्मानुविधायित्वादस्वतन्त्री-  
+कुर्वन्ति ॥ ५ ॥
 </details>
 </details>
 
@@ -360,6 +428,16 @@ They bind; fast; as it were; the knower of the field. They have him as the basis
 Yogis and sages have such beautiful arms.These three Gunas are present in all human beings. No one is free from the operation of any one of the three alities of Nature. They are not constant. Sometimes Sattva predominates at other times Rajas or Tamas predominates.Sattva has the characteristic of effulgence. It is also harmony and goodness or purity.
 Rajas is passion or activity. Tamas is inertia or darkness.Analyse all phenomena in terms of these three. Know their characteristics. Stand as a witness of these alities. Do not identify yourself with them. Separate yourself from them. Become a Gunatita. You will attain Supreme Peace;
 immortality and eternal bliss. (Cf.XIII.22)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sattva, Rajas and Tamas—these Gunas, O mighty-armed one, that are born of Nature (Prakriti), bind fast the immutable, embodied being in this body.
+</details>
+
+<details><summary>Telang</summary>
+
+Goodness, passion, darkness, these qualities born from nature, O you of mighty arms! bind down the inexhaustible soul in the body.
 </details>
 </details>
 

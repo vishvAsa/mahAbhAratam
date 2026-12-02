@@ -42,6 +42,11 @@ title = "34 द्रोणञ् च"
 
 11.34 Say Drona, Bhisma, Karna, etc., who have ben chosen for destruction by me alone, as they have transgressed the law of righteousness. Be not distressed, considering, 'How can I slay these teachers, relations and others who are attached to enjoyments;' Do not be thus distressed by thinking about the right and wrong of it, or out of love and compassion for them. These persons are guilty of unrighteousness by siding with the evil-minded Duryodhana. They have been chosen by Me alone for destruction. Therefore fight without doubt. You shall conqer your enemies in battle. In slaying them, there is not the slighest trace of cruelty. The purport is that victory is the sure result.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Smite thou, Droṇa, Bhīshma, Jayadratha, Karṇa, and the other valiant heroes, already by Me smitten. Regret not. Fight. Thou shalt in the contest be victor over thy enemies.
+</details>
 </details>
 
 </div>
@@ -151,9 +156,26 @@ others; rane, in battle.
 इत्यत्रेवात्रापि समुदायान्वयानन्तरं प्रत्येकान्वयो द्रष्टव्यः।
 </details>
 
+
 <details><summary>रामरायः - ३४</summary>
 
 द्रोणमिति। त्वं मया हतं द्रोणं भीष्मं जयद्रथं कर्णं च जहि। तथा मया हतानन्यानपि योधवीरान् जहि। मा व्यथिष्ठाः। युध्यस्व। रणे सपत्नान् जेतासि। आशङ्का ‘मयैते न हनिष्यन्ते, एत एव मां हनिष्यन्ती’त्येवमाकारिका। जयद्रथः सैन्धवः। यस्येति। यो मम पुत्रस्य शिरो भूमौ निपातयिष्यति तस्यापि शिरो भूमौ पतत्वित्यभिसन्धिमत् तपः यस्य पिता चरति चराचरे\[चचारे\]त्यर्थः। एवं च जीवताऽस्य दुर्जयत्वं सिद्धम्। सूर्यपुत्र इति। सूर्यस्य प्रसिद्धतेजआदिगुणवत्त्वात् तत्पुत्रस्य कर्णस्यापि पितृसमानगुणवत्त्वेन दुर्जयत्वमिति भावः। कथमयं सूर्यपुत्रः? अत आह— कानीन इति। कन्याया अपत्यं कानीनः। ‘कन्यायाः कनीन च’ इति कनीनादेशः। सूर्यात् कन्यायां कुन्त्यां जात इत्यर्थः। अनेन च कुन्त्याः प्रथमं प्रभूतोऽयं महासत्त्व इति सूच्यते। जेतासीति लुट् प्रयोगः। जेष्यसीत्यर्थः॥३४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Droṇa and Bhîshma, Jayadratha, Karṇa and other brave warriors, —these, killed by Me, do thou kill; fear not, fight, thou shalt conquer the enemies.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+द्रोणमिति । द्रोणं भीष्मं कर्णं जयद्रथं च तथान्यानपि भगदत्तसौमदत्त्यादींश्च योधवीरान्मया तेजोबलपौरुषाकर्षणेन हतान् हतप्रायांस्त्वं जहि बाणैः पातय । तत्र मा व्यथिष्ठाः द्रोणो दिव्यास्त्रसंपन्न इति, तथाविधः स्वच्छन्दमरणो भीष्म इति वा, सर्ववीर्यशक्तियुक्तः कर्णो दुर्जय इति, पितृवरेणावध्यः सैन्धव इति चेतसीषदपि व्यथां मा कुरु, किंतु मदनुग्रहेण रणे सपत्नान् दुर्योधनादीन् शत्रून् जेतासि जेष्यस्यत्र न संशयः । यस्मादेवं तस्माद्युध्यस्वेति नात्र विधिः । किंतु मुक्तेः कारणं ज्ञानं तत्कारणं च चित्तशुद्धिस्तत्कारणं स्वधर्मानुष्ठितिरिति सूचयन्निव वक्तियुध्यस्वेति । मुमुक्षुस्त्वं स्वधर्ममनुवर्तस्वेति तात्पर्यार्थः । एतेन भक्त्या समाराधितः परमेश्वरः स्वभक्तानां दुर्लभमपि कार्यं सुलभं करोतीति सूचितं भवतीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+द्रोणमिति । येषु योधेषु तस्याशङ्का जाता जेष्यामो न वेति तामाशङ्कामुन्मूलयति भगवान् । तत्र द्रोणो हि ते धनुर्वेदाचार्यो दिव्यास्त्रसंपन्नः । स्वच्छन्दमृत्युः भीष्मो ऽपि तथा परशुरामेण द्वंद्वयुद्धं प्राप्तो ऽपि न च तेन पराजितो भवति । यत्पित्रा ‘यो भूमौ मत्पुत्रशिरः पातयिष्यति तच्छिरः पततु’ इति तपः कृतं सो ऽयं जयद्रथो ऽपि तादृशः । शक्रदत्तामोघशक्तिसंपन्नः सूर्यपुत्रः कर्णो ऽपि तादृशः । तथा ऽन्ये योधवीराः युद्धोत्सुकाः । ते सर्वे कालात्मना मया हताः । यत एवमतः तान् जहि । मा व्यथिष्ठाः तेभ्यो भयं मा कार्षीः । निःशङ्कं युध्यस्व । त्वत्सपत्नान् दुर्योधनप्रभृतीन् जेतासि ।  
+कृष्णार्जुनवृत्तान्तं धृतराष्ट्रं प्रति संजय उवाच—
 </details>
 </details>
 
@@ -180,6 +202,11 @@ others; rane, in battle.
 तत्पितुर्जयद्रथपितुः। शक्तिरस्ति कर्णस्येति शेषः। कर्णो विशेषेणोक्त इति
 वर्तते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Drona and Bhishma and Jayadratha and Karna and so also the other warrior chiefs, slay these already slain by Me; let there be no trouble (in thy heart); fight, thou shalt conquer the foes in battle.
+</details>
 </details>
 
 </div>
@@ -195,6 +222,17 @@ others; rane, in battle.
 <details><summary>शङ्करनारायणः</summary>
 
 11.33-34 Tasmat etc. Drona etc. The world is of the nature of perfect and imperfect knowledge and it is swallowed (11.completely controlled) by the power of the perfect, imperfect and mixed Consciousness. Hence, here an answer is given accordingly by the Bhagavat. This secret is a almost indicated in this chapter. Yet for the benefit of those persons who are capable of understanding only what has been clearly marked, let us (11.Ag.) assume the misfortune of taking the trouble of writing a few lines. What is declared by the Bhagavat - viz., 'As the foes have been slain \[by Me\], be a token cause and win glory', this is by way of answering to what Arjuna has said earlier viz., 'We do not know who, amongst both of us, is more powerful than the other etc. (11.II, 6)'.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+द्रोणं च भीष्मं च जयद्रथं च  
+कर्णं तथान्यानपि लोकवीरान् ।  
+मया हतांस्त्वं जहि मा व्यथिष्ठा  
+युध्यस्व जेतासि रणे सपत्नान् ॥ ३५ ॥
+
+द्रोणादयोऽपि सकललोकैकवीराः कालस्य दुर्जयत्वात् मया  
+व्यापादिता इति तान् सुजयान् मत्वा मा भैषीरिति तात्पर्यम् ॥ ३५ ॥
 </details>
 </details>
 
@@ -277,6 +315,18 @@ fight and thou shalt coner thy enemies in battle.
 रणे in the battle; सपत्नान् the enemies.Commentary Already slain by Me Therefore; O Arjuna; you need not be afraid of incurring sin by killing them.Drona had celestial weapons. He was Arjunas teacher in the science of archery. He was Arjunas beloved and greatest Guru. Bhishma also possessed celetial weapons. He could die only if and when he wanted to die. He once faught singlehanded with Lord Parasurama and was not defeated. So powerful was he.The father of Jayadratha performed penance with a resolve the head of the man who may cause the head of my son to fall on the ground; shall also fall. During the war; however; Arjunas arrow cuts the head and drops it on the lap of the father who;
 inadvertently; makes it fall on the ground he too dies at once. Karna;
 the son of the Sungod; had obtained an unerring missile from Indra.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Kill Drona, Bhishma, Jayadratha, Karna as also other great warriors, already killed by Me; be not distressed. Fight, you will conquer your enemies in battle.
+</details>
+
+<details><summary>Telang</summary>
+
+Drona, and Bhîshma, and Gayadratha, and Karna, and likewise other valiant warriors also, whom I have killed, do you kill. Be not alarmed. Do fight. And in the battle you will conquer your foes. [^telang_11_p5_n1]
+
+[^telang_11_p5_n1]: Arguna, as he could shoot with his left hand as well as the right.--Srîdhara.
 </details>
 </details>
 

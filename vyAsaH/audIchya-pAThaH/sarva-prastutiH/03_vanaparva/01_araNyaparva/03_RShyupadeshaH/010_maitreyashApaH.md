@@ -35,6 +35,11 @@ title_full = "010 व्यासजीका जाना, मैत्रे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'O Muni of profound wisdom, it is even as thou sayest! I know it well as do all these kings!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाप्राज्ञ यथा वदसि नो मुने।  
@@ -60,6 +65,11 @@ _धृतराष्ट्र बोले—_ महाप्राज्ञ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, what thou considerest to be beneficial for the Kurus was pointed out to me, O Muni, by Vidura and Bhishma and Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवांश्च मन्यते साधु यत् कुरूणां महोदयम्।  
@@ -79,6 +89,11 @@ _धृतराष्ट्र बोले—_ महाप्राज्ञ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, if I deserve thy favour, and if thou hast kindness for the Kurus, do thou exhort my wicked son Duryodhana!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +120,11 @@ _धृतराष्ट्र बोले—_ महाप्राज्ञ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'O king, after having seen the Pandava brothers, here cometh the holy Rishi Maitreya, with the desire of seeing us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमायाति वै राजन् मैत्रेयो भगवानृषिः।  
@@ -130,6 +150,11 @@ _व्यासजीने कहा—_ राजन्! ये महर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That mighty Rishi, O king, will admonish thy son for the welfare of this race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष दुर्योधनं पुत्रं तव राजन् महानृषिः।  
@@ -154,6 +179,11 @@ _व्यासजीने कहा—_ राजन्! ये महर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Kauravya, what he adviseth must be followed undoubtingly, for if what he recommendeth is not done, the sage will curse thy son in anger.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +215,11 @@ _व्यासजीने कहा—_ राजन्! ये महर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Saying this, Vyasa departed, and Maitreya made his appearance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ययौ व्यासो मैत्रेयः प्रत्यदृश्यत।  
@@ -204,6 +239,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king with his son respectfully received that way-worn chief of Munis, with offerings of the Arghya and other rites.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +276,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And king Dhritarashtra, the son of Amvika, in words of respect thus addressed the sage, 'O holy one, hath journey from the Kuru-jangala been a pleasant one? Are those heroes, the five Pandavas living happily?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखेनागमनं कच्चिद् भगवन् कुरुजाङ्गलान्।  
@@ -255,6 +300,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do those bulls of the Kuru race intend to stay out their time? Will the brotherly affection of the Kauravas ever be impaired?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Maitreya said, 'Setting out on a pilgrimage to the different shrines, I arrived at Kuru-jangala, and there I unexpectedly saw Yudhishthira the just in the woods of Kamyaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +406,11 @@ _मैत्रेयजीने कहा—_ राजन्! मैं त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O exalted one, many Munis had come there to behold the high-souled Yudhishthira, dwelling in an ascetic asylum, clad in deer-skin and wearing matted locks. It was there, O king of kings, that I heard of the grave error committed by thy sons and the calamity and terrible danger arisen from dice that had overtaken them. Therefore, it is that I have come to thee, for the good of the Kauravas, since, O exalted one, my affection is great for thee and I am delighted with thee! O king, it is not fit that thy sons should on any account quarrel with one another, thyself and Bhishma living. Thou art, O king, the stake at which bulls are tied (in treading cord), and thou art competent to punish and reward!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं त्वामनुप्राप्तः कौरवाणामवेक्षया ।  
@@ -392,6 +452,11 @@ _मैत्रेयजीने कहा—_ राजन्! मैं त�
 
 औपयिकं योग्यम् ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऽयुक्त्तमौपयिकं लभ्यम्ऽ इत्यभिधानात् औपयिकं युक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -401,6 +466,11 @@ _मैत्रेयजीने कहा—_ राजन्! मैं त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why dost thou overlook then this great evil that is about to overtake all?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +482,11 @@ _मैत्रेयजीने कहा—_ राजन्! मैं त�
 
 महाराज! तुम स्वयं इन सबको बाँधकर नियन्त्रणमें रखनेके लिये खंभेके समान हो; फिर पैदा होते हुए इस घोर अन्यायकी क्यों उपेक्षा कर रहे हो॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मेढीभूतः स्वयं राजन् इत्यत्र धान्यनिष्पत्त्यर्थं परिभ्रमतां वृषभाणां बन्धनाय मध्ये स्थितः स्तम्भविशेषो मेढी, तद्वत् पाण्डुपुत्राणां त्वत्पुत्राणां च त्वमेव आधारभूत इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -421,6 +496,11 @@ _मैत्रेयजीने कहा—_ राजन्! मैं त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O descendant of the Kurus, for those wrongs that have been perpetrated in thy court, which are even like the acts of wretched outcasts, thou art not well-thought amongst the ascetics!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +532,11 @@ _मैत्रेयजीने कहा—_ राजन्! मैं त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then turning to the wrathful prince Duryodhana, the illustrious Rishi Maitreya addressed him in these soft words, 'O mighty-armed Duryodhana, O best of all eloquent men, O illustrious one, give heed unto the words I utter for my good!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो व्यावृत्य राजानं दुर्योधनममर्षणम्।  
@@ -482,6 +567,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, seek not to quarrel with the Pandavas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन महाबाहो निबोध वदतां वर।  
@@ -501,6 +591,11 @@ _मैत्रेयजीने कहा—_ महाबाहु दुर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull among men, compass thou thy own good as also of the Pandavas, of the Kurus and of the world!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -548,6 +643,11 @@ _मैत्रेयजीने कहा—_ महाबाहु दुर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All those tigers among men are heroes of high prowess in war, gifted with the strength of ten thousand elephants, with bodies hard as the thunderbolt, holding fast by their promises, and proud of their manliness! they have slain the enemies of the celestials--those Rakshasas capable of assuming any form at will, such as were headed by Hidimva and Kirmira! When those high-souled ones went from hence that Rakshasa of fierce soul obstructed their nocturnal path even like an immoveable hill. And even as a tiger slayeth a little deer, Bhima, that foremost of all endued with strength, and ever delighted in fight, slew that monster.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यव्रतधराः सर्वे सर्वे पुरुषमानिनः।  
@@ -579,6 +679,11 @@ _मैत्रेयजीने कहा—_ महाबाहु दुर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Consider also, O king, how while out on his campaign of conquest, Bhima slew in battle that mighty warrior, Jarasandha, possessing the strength of ten thousand elephants. Related to Vasudeva and having the sons of king Drupada as their brothers-in-law, who that is subject to decrepitude and death would undertake to cope with them in battle?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +721,11 @@ _मैत्रेयजीने कहा—_ महाबाहु दुर
 
 पशुमारेण पशुमारणप्रकारेण ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जघान पशुमारेण इत्यत्र पशून्मारयतीति पशुमारं दंष्ट्राग्रवदनं तेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -625,6 +735,11 @@ _मैत्रेयजीने कहा—_ महाबाहु दुर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull of the Bharata race, let there be peace between thee and Pandavas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -644,6 +759,11 @@ _मैत्रेयजीने कहा—_ महाबाहु दुर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Follow thou my counsels and surrender not thyself to anger!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +803,11 @@ _मैत्रेयजीने कहा—_ महाबाहु दुर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'O king, thus admonished by Maitreya, Duryodhana began to slap his thigh resembling the trunk of the elephant, and smilingly began to scratch the ground with his foot. And the wicked wretch spake not a word, but hung down his head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तु ब्रुवतस्तस्य मैत्रेयस्य विशाम्पते ॥ २८ ॥  
@@ -712,6 +837,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O monarch, beholding Duryodhana thus offer him a slight by scratching the earth silently, Maitreya became angry. And, as if commissioned by fate, Maitreya, the best of Munis, overwhelmed by wrath, set his mind upon cursing Duryodhana!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न किंचिदुक्त्वा दुर्मेधास्तस्थौ किंचिदवाङ्‌मुखः।  
@@ -734,6 +864,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then, with eyes red in anger, Maitreya, touching water, caused the evil-minded son of Dhritarashtra, saying, 'Since, slighting me thou declinest to act according to my words, thou shalt speedily reap the fruit of this thy insolence!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -787,6 +922,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the great war which shall spring out of the wrongs perpetrated by thee, the mighty Bhima shall smash that thigh of thine with a stroke of his mace!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वदभिद्रोहसंयुक्तं युद्धमुत्पत्स्यते महत् ।  
@@ -806,6 +946,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'When the Muni had spoken so, king Dhritarashtra began to pacify the sage, in order that what he had said might not happen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -857,6 +1002,15 @@ _मैत्रेयजीने कहा—_ राजन्! जब तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But Maitreya said, 'O king, if thy son concludeth peace with the Pandavas, this curse of mine, O child, will not take effect, otherwise it must be as I have said!'
+
+"Vaisampayana said, 'Desirous of ascertaining the might of Bhima, that foremost of kings, the father of Duryodhana, then asked Maitreya, saying, 'How was Kirmira slain by Bhima?'
+
+"Maitreya said, 'I shall not speak again unto thee, O king, for my words are not regarded by thy son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विलक्षयंस्तु राजेन्द्रो दुर्योधनपिता तदा।  
@@ -887,6 +1041,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After I have gone away, Vidura will relate everything unto thee!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं वक्ष्यामि ते भूयो न ते शुश्रूषते सुतः।  
@@ -896,6 +1055,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _मैत्रेयजीने कहा—_ राजन्! तुम्हारा पुत्र मेरी बात सुनना नहीं चाहता, अतः मैं तुमसे इस समय फिर कुछ नहीं कहूँगा। ये विदुरजी मेरे चले जानेपर वह सारा प्रसंग तुम्हें बतायेंगे॥३८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नाहं वक्ष्यामि इत्यत्र अहं वक्ष्यामि मे असूया न । ते सुतः न शुश्रूषत इति योजना ।
 </details>
 </details>
 
@@ -911,6 +1075,11 @@ _मैत्रेयजीने कहा—_ राजन्! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And saying this, Maitreya went away to the place whence he had come. And Duryodhana also went out perturbed at the tidings of Kirmira's death (at the hand of Bhima).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

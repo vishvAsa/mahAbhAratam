@@ -40,6 +40,11 @@ title = "05 अशास्त्रविहितङ् घोरम्"
 
 17.5 - 17.6 'Those men who perform terrible pernances not enjoined by the Sastras' - this is illustrative of sacrifices etc., of a similar nature. Those who perform sacrifices, etc., sacrifices which are not enjoined by the Sastras and demand much exertion, those who are possessed of 'ostentation and conceit and are goaded by sensual desire, attachment and passion' - they torture the group of elements such as earth etc., in their bodies. They also torture the individual self which is a part of Myself and is within their bodies. Those who perform such sacrifices etc., know them to be demoniacal in their resolves. The resolve of demons is demoniac resolve. The demons are those who act contrary to My ;ndments. Since they act contrary to My ;ndments, they do not have even a iota of joy, but as stated earlier, they fall a prey to a multitude of calamities. 'They fall into a foul Naraka' (16.16). Now, Sri Krsna, resuming the subject, details the differences according to the Gunas with reference to sacrifice, etc., enjoined by the Sastras. To begin with, he describes three kinds of food, since the growth of Sattva etc., has its source in food, as Srutis declare thus: 'For my dear, the mind consists of food' (Cha. U., 6.5.4) and 'when the food is pure, the man becomes pure' (Cha. U., 7.26.2).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso men practise severe auserties,—unprescribed by Śāstra,—wedded to pretence and self-ness, to lust, longing and ability;
+</details>
 </details>
 
 </div>
@@ -140,11 +145,29 @@ can also mean desirable objects and the desire to enjoy them.\]-.
 कर्मणैवासुरत्वात्तानसुरान्विद्धीति साक्षान्नोक्तमिति च द्रष्टव्यम्।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 अशास्त्रेति। ये जना अचेतसो दम्भाहङ्कारसंयुक्ताः कामरागबलान्विताश्च सन्तः शरीरस्थं भूतग्राममन्तःशरीरस्थं मां चैव कर्शयन्तः सन्तश्चाशास्त्रविहितं घोरं तपस्तप्यन्ते, तानसुरनिश्चयान् विद्धि। शास्त्रविध्युत्सर्ग इति। शास्त्रविधिसामान्ये। तत्रेति। एवं निर्णीते सति। देवपूजादितत्परो देवब्राह्मणगुरुपित्रादिपूजासक्तः। सत्त्वे निष्ठा यस्य स सत्त्वनिष्ठः॥५॥
 
 [[८२७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Those men who practise terrific austerities not enjoined by the scripture, given to hypocrisy and egotism, endued with the strength of lust and passion ;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अशास्त्रेति द्वाभ्याम् । दम्भो मन्त्रतन्त्रवेषभाषादिबाह्यपरिकराटोपः । अहंकारः कुलशीलविद्याश्रमादिभिरुत्कृष्टोऽहमित्यन्तःकरणाटोपस्ताभ्यां संयुक्ताः । कामरागबलान्विताः कामाः ऐहिकामुष्मिकभोग्यपदार्थाः रागस्तेषामुपभोगेच्छा बलमिच्छावेगस्तैः सम्यगन्वितास्तत एवाचेतसोऽविवेकिनो ये मूढाः शरीरस्थं स्थूलशरीर उदरे चान्यत्र विद्यमानं भूतग्रामं स्थूलसूक्ष्मरूपप्राणिसमुदायम् । यद्वा प्राणेन्द्रियग्रामं कर्षयन्तोऽन्नरसाद्यभावेन शोषयन्तो मां चैवान्तःशरीरस्थमन्तःशरीरं बुद्धिः तत्र सर्वप्रकाशकतया विद्यमानं मां चापि प्रत्यग्रूपं कर्षयन्तो मनोबुद्धीन्द्रियाणामुपवासकृतातिश्रान्त्या प्रवृत्त्युपरमे सत्यात्मचैतन्यस्य स्फुरणं न भवति । तदभाव एवास्य प्रत्यगात्मनः कृशीकरणं तत्कुर्वन्तः सन्तो ये जनाः अशास्त्रविहितं न शास्त्रविहितं अशास्त्रविहितं घोरं पीडाकरं तपस्तप्यन्ते उपवासव्रतादिना कायशोषणं कामरागबलानुरूपया श्रद्धया ये कुर्वन्तीत्यर्थः । तानासुरनिश्चयान् आसुराणां निश्चयो येषां तानासुरनिश्चयान् विद्धि । दुष्करव्रतानासुरान् विजानीहीत्यर्थः । एतेनाभासश्रद्धावतां राजसानां तामसानां चासुर्येव संपदिति सूचितम् । तेन सात्त्विकानां दैव्येव संपदिति सिद्धम् ।  
+एवं श्रद्धाभेदेन देवादियजनभेदेन शास्त्रीयाऽशास्त्रीयकर्मानुष्ठानेन च सात्त्विका राजसास्तामसा ज्ञातव्या इति सूचयित्वाऽधुना त्वाहारेण यज्ञेन तपसा दानेन च ते ज्ञातव्या इति सूचयितुमाहारयज्ञतपोदानादीनां सत्त्वादिगुणभेदेन त्रैविध्यं प्रतिपादयति । सात्त्विकैर्मुमुक्षुभिः सात्त्विका एवाहारादयश्चित्तशुद्धये कर्तव्या न त्वितर इति ज्ञापयितुं च—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अशास्त्रविहितमिति । केचित्पुरुषाः शास्त्रविधिमजानन्तो ऽपि पुरातनपुण्यसंस्कारतः सात्त्विका भवन्ति । केचिन्मध्यमा राजसाः, केचिदधमास्तामसाः । ये तु पुनरत्यन्तमन्दभाग्यैनान्विताः पाषण्डसङ्गतस्तदाचारवर्तिनो जनाः यच्छास्त्रबहिर्गतं तदशास्त्रविहितं प्राणिनामात्मनश्च घोरं पीडाकरं तपस्तप्यन्ते । इत्थं तपः कैर्योगतः तप्यन्त इति तत्राह—दम्भेति । दम्भश्च धर्मध्वजित्वं देहादावात्मभावो ऽहंकारश्च, ताभ्यां संयुक्ताः, कामश्च रागश्च कामरागौ तत्संस्कृतं बलं कामरागबलं तेनान्विताः कामरागबलान्विताः ये वर्तन्ते तानासुरनिश्चयान् विद्धि इत्युत्तरेणान्वयः ।  
+पुनस्तानेव प्रकारान्तरेण विशदयति—
 </details>
 </details>
 
@@ -161,6 +184,54 @@ can also mean desirable objects and the desire to enjoy them.\]-.
 <details><summary>जयतीर्थः</summary>
 
 ॥17.5॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Those people who, possessed with vanity and pride, with lust, affection and power, perform horrible Tapas or austerity ordained by something that is not Sastra,
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+श्रद्धेत्यास्तिक्यानिष्ठोक्ता सा येषां देवतोत्तमे ..  
+विष्णौ तद्भक्तबुद्ध्यैव रमाब्रह्मादिकेषु च१ .  
+ते सात्त्विका इति ज्ञेयास्तैरिष्टं विष्णुरेव तु ..  
+श्रीश्च साध्यक्षविद्याख्या ब्रह्मेन्द्राद्याश्च देवताः .  
+विबुधत्वात्तु मन्वाख्या भूञ्जते प्रीतिपूर्वकम् ..  
+व्यामिश्रयाजिनो ये तु विष्ण्वाधिक्ये ससंशयाः .  
+स्वरूपमात्रे देवानां श्रद्धायुक्ताश्च सर्वदा ..  
+राजसास्ते तु विज्ञेयास्तैरिष्टं यक्षराक्षसाः .  
+दीनत्वाद्देवनामानो ब्रह्मेन्द्रादिसनामकाः ..  
+गृह्णन्ति ये हरिं त्वन्यदेवादिसममेव तु१ .  
+नीचं ब्रह्माद्यनत्यं वा मन्यन्ते नेति चाखिलम् ..  
+ततच्छ्रद्धायुतान्ते तु तामसाः परिकीर्तिताः .  
+भूतप्रेतास्तु तैरिषटं शिवस्कन्दादिनामकाः ..  
+साक्षाच्छिवपरीवारा भूञ्जते ह्यतितामसाः .  
+मोक्षः साङ्‌कल्पिकः स्वर्गो भूतादित्वं फलं क्रमात् ..  
+त्यक्त्वाऽपि शास्त्रविहितं मिथ्याज्ञानविवर्जिताः .  
+भक्त्या विष्णुं यजन्ते२ ये निषिद्धचरणोज्झिताः ..  
+तेऽपि यान्ति हरिं शास्त्रविधानस्थाः कुतः पुनः .  
+अशास्त्रविहितं घोरं तप्यन्ते ये तपो३ जनाः ..  
+दम्भाहङ्‌कारसंयुक्ताः कामरागबलान्विताः ..  
+अकृशानपि लक्ष्म्यादीन् देवान् वष्णुपरायणान् .  
+विष्णुं च सर्वदेहस्थं४ कृशत्वेन विजानते ..  
+तेषामल्पगुणत्वेन कल्पनात्ते मो ध्रुवम् .  
+यान्ति ज्ञेयाश्च ते दैत्याः पिशाचा वाऽथ राक्षसाः ..  
+अन्नेश्चैवाथ यज्ञाद्यैः प्रायो इमे नराः .  
+सात्तविकाः सात्त्विकान् कुर्युर्यस्मादन्ये तथेतरान् ..  
+ओंतत्सदिति यद्विष्णोर्नामत्रयमुदाहृतम् .  
+प्रसिद्धं वैदिकं तस्मात् कर्म तद्विषयं१ हि सत् ..  
+तत्राश्रद्धाकृतं तस्मादसदित्येव कीर्त्यते .  
+विप्रा वेदाश्च यज्ञाश्च यस्मादोताः परस्परम् ..  
+विहिता विष्णुना तेन विष्णुरोमिति कीर्तितः .  
+ओतमस्मिन्निदं सर्वमिति चोक्तः स ओमिति ..  
+तस्मादोमिति यज्ञादीन् प्रवर्तन्ते हि वैदिकाः .  
+अनोङ्‌कृतं ह्यासुरं स्याद्यत्तस्मादोङ्‌कृतं त्वपि ..  
+अङ्‌कारार्थहरेः सम्यगज्ञानादासुरं भवेत् .  
+फलं त्वनाभिसन्धाय तद्ब्रह्म स्यान्ममास्पदम् ..  
+इति यत् क्रियते कर्म तन्नामातो जनार्दनः .  
+अभिसंहितं१ हि तत्प्रोक्तं ततं वा स्वगुणैः सदा ..  
+इत्यादि च . "मयं२ प्रधानमुद्दिष्टं स्वरूपं कार्यमेव च"इति शब्दनिर्णये . शास्त्रविहितमपि भगवच्छ्रद्धाविहीनमसदेवेति बक्ष्यति-"अश्रद्धया हुतं"इति . भगवच्छ्रद्धाविरहितत्वादेव चाशास्त्रविहितं भवति . "विष्णुभक्तिविधानार्थं सर्वं शास्त्रं प्रवर्तते"इति पैङ्गिश्रुतिः .. ४-७ ..
 </details>
 </details>
 
@@ -260,6 +331,11 @@ can also mean desirable objects and the desire to enjoy them.\]-.
 given to hypocrisy and egoism; कामरागबलान्विताः by the force of lust and attachment.Commentary There are some who think that the mortification of the body is the proper means to attain the goal of life. They do this in order to attract the people and get money for the gratification of their senses. They stand on one leg with raised hands. This is not real Tapas.
 This is Tamasic Tapas. Bodily torture will not bring emancipation. These men are not acainted with even the first elements of the scriptures.
 They mock at the religious practices of the wise; elderly persons and jeer at learned men. They are puffed up with the vanity of their own greatness. They are proud of their wealth. They perform unauthorised austerities. These persons do severe austerities contrary to the scriptures on the strength of desire and attachment.They take even the lives of children to propitiate their deity. Instead of killing their egoism; they kill many innocent animals in the name of sacrifice but in reality they kill them to satisfy their own palate. Most horrible indeed They speak ill of the scriptures and wander about in the forest of delusion and infatuation. They follow the dictates of passion. They inflict pain on themselves and on others. They practise austerities which cause pain to themselves and to other living beings. Pitiable indeed is their lot. They are doomed to destruction.Kamaragabalanvitah may also be interpreted as possessed of lust; attachment and power.Dambha Ostentation The man of Dambha is desirous that all people should take him for a virtuous man and so he expresses to others his righteous nature. In reality he is not virtuous. He pretends to be what he is not.Ahankara Egoism The egoistic man thinks and feels that he is superior to others in the possession of all virtuous alities.Raga Extreme attachment to sensual objects.Bala Great power of enduring severe pain on account of Raga for sensual objects (pain that accrues from exertion in attaining and preserving the objects).Kama Lust Desire for any object.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those men who practise severe austerities not enjoined by the Scriptures, being given to ostentation and self-conceit, possessed of desire, attachment and pertinacity, and senseless, torture the elements in the body, as also Me residing within it—know them to be of demoniac resolves.
 </details>
 </details>
 

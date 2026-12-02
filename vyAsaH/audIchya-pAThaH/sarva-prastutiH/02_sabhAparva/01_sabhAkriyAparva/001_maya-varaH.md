@@ -38,6 +38,13 @@ title_full = "001 भगवान् श्रीकृष्णकी आज्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sabhakriya Parva)
+
+Om! After having bowed down to Narayana, and Nara, the most exalted male being, and also to the goddess Saraswati, must the word Jaya be uttered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणं नमस्कृत्य नरं चैव नरोत्तमम्।  
@@ -69,6 +76,11 @@ title_full = "001 भगवान् श्रीकृष्णकी आज्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said,--"Then, in the presence of Vasudeva, Maya Danava, having worshipped Arjuna, repeatedly spoke unto him with joined hands and in amiable words,--'O son of Kunti, saved have I been by thee from this Krishna in spate and from Pavaka (fire) desirous of consuming me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीन्मयः पार्थं वासुदेवस्य संनिधौ।  
@@ -98,6 +110,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me what I have to do for thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +146,13 @@ _मयासुर बोला—_ कुन्तीनन्दन! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said,--'O great Asura, everything hath already been done by thee (even by this offer of thine). Blest be thou. Go whithersoever thou likest. Be kind and well-disposed towards me, as we are even kind to and well-pleased with thee!'
+
+"Maya said,--'O bull amongst men, what thou hast said is worthy of thee, O exalted one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतमेव त्वया सर्वं स्वस्ति गच्छ महासुर।  
@@ -154,6 +178,11 @@ _अर्जुनने कहा—_ असुरराज! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But O Bharata, I desire to do something for thee cheerfully.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युक्तमेतत् त्वयि विभो यथाऽऽत्थ पुरुषर्षभ।  
@@ -173,6 +202,13 @@ _मयासुर बोला—_ प्रभो! पुरुषोतम! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am a great artist, a Viswakarma among the Danavas. O son of Pandu, being what I am, I desire to do something for thee.'
+
+"Arjuna said,--'O sinless one, thou regardest thyself as saved (by me) from imminent death. Even if it hath been so, I cannot make thee do anything for me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +240,11 @@ _मयासुर बोला—_ प्रभो! पुरुषोतम! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the same time, O Danava, I do not wish to frustrate thy intentions. Do thou something for Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +309,11 @@ _अर्जुन बोले—_ मयासुर! तुम मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That will be a sufficient requital for my services to thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापि तव संकल्पं मोघमिच्छामि दानव।  
@@ -287,6 +333,11 @@ _अर्जुन बोले—_ मयासुर! तुम मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"Then, O bull of the Bharata race, urged by Maya, Vasudeva reflected for a moment as to what he should ask Maya to accomplish. Krishna, the Lord of the universe and the Creator of every object, having reflected in his mind, thus commanded Maya,--'Let a palatial sabha (meeting hall) as thou choosest, be built (by thee), if thou, O son of Diti, who art the foremost of all artists, desirest to do good to Yudhishthira the just. Indeed, build thou such a palace that persons belonging to the world of men may not be able to imitate it even after examining it with care, while seated within.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +371,11 @@ _अर्जुन बोले—_ मयासुर! तुम मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Maya, build thou a mansion in which we may behold a combination of godly, asuric and human designs.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +438,11 @@ _अर्जुन बोले—_ मयासुर! तुम मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Having heard those words, Maya became exceedingly glad. And he forthwith built a magnificent palace for the son of Pandu like unto the palace of the celestials themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र दिव्यानभिप्रायान् पश्येम हि कृतांस्त्वया।  
@@ -443,6 +504,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Krishna and Partha (Arjuna) after having narrated everything unto king Yudhishthira the just, introduced Maya unto him. Yudhishthira received Maya with respect, offering him the honour he deserved.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णश्च पार्थश्च धर्मराजे युधिष्ठिरे।  
@@ -463,6 +529,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, Maya accepted that honour thinking highly of it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै युधिष्ठिरः पूजां यथार्हमकरोत् तदा।  
@@ -482,6 +553,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O monarch of the Bharata race, that great son of Diti then recited unto the sons of Pandu the history of the Danava Vrisha-parva, and that foremost of artists then, having rested awhile, set himself after much thoughtful planning to build a palace for the illustrious sons of Pandu. Agreeably to the wishes of both Krishna and the sons of Pritha, the illustrious Danava of great prowess, having performed on an auspicious day the initial propitiatory rites of foundation and having also gratified thousands of well-versed Brahmanas with sweetened milk and rice and with rich presents of various kinds, measured out a plot of land five thousand cubits square, which was delightful and exceedingly handsome to behold and which was favourable for construction of a building well-suited to the exigencies of every season."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

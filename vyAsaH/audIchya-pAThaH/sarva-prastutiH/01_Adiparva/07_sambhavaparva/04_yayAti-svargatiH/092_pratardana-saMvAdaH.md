@@ -63,6 +63,11 @@ _अष्टकने पूछा—_ राजन्! सूर्य और 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 2–3)</summary>
+
+And though he might never seek to surround himself with those objects that are procurable in an inhabited place, he might yet obtain them all by virtue of his ascetic power.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिकेतो गृहस्थेषु कामवृत्तेषु संयतः।  
@@ -77,6 +82,11 @@ _ययाति बोले—_ कामवृत्तिवाले गृ
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 उत्तरम् अनिकेत इति । संयतः धारणाध्यानसमाधिमान् । अनिकेतो भिक्षुर्गृहस्थो वा योगी मुच्यत इति पूर्वार्धार्थः । ज्ञानी पूर्वोक्तरूपस्तु सद्यो मुच्यत इत्युत्तरार्धार्थः । अयं भावः । ज्ञानिनः श्रुतियुक्तिभ्यां जगन्मिथ्यात्वनिश्चयात् । क्षणिकेनापि निर्विकल्पसाक्षात्कारेण ब्रह्माद्वैतनिश्चयो भवति । योगिनस्तु तदभावान्निर्विकल्पसमाध्यभ्यासबलेनैव द्वैतविस्मरणं सम्पादनीयमिति विलम्बाच्छ्रमसाध्यामुक्तिरिति । गृहस्थेषु वसन्नपि स्वयं सय्यतः ॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कतरस्त्वेतयोः इत्यत्र एतयोः गृहस्थसंन्यासिनोः ।
 </details>
 </details>
 
@@ -109,6 +119,13 @@ _ययाति बोले—_ कामवृत्तिवाले गृ
 
 अस्यैवमस्मिन् जन्मन्यलब्धोत्तमभूमेर्जन्मान्तरेपि तल्लाभोस्तीत्याह । अप्राप्येति । आयुः साधनं कालं वा । दीर्घम् उक्तविधनिष्ठापर्याप्तम् । विकृतिं दिव्यादिव्यविषयभोगं योगसिद्धिबलेन चरेत् । सोऽपि सौभर्यादिवत्पश्चात्तापं प्राप्तः सन्पुनर्योगं चरति इह जन्मनि जन्मान्तरे वा योगभ्रष्टः स्मृतिप्रामाण्यादित्यर्थः॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अप्राप्य दीर्घमायुस्तु इत्यत्र प्राप्तः विशिष्टकुलं प्राप्तः । विरुद्धा[?]विकृतिः पापम् । अन्यः देहान्तरं गतः तपश्चरेत् तपश्चरेत् ।  
+यद्वै नृशंसं तदसत्यमाहुः इत्यत्र यत् नृशंसं निष्ठुरत्वं भावप्रधानो निर्देशः । तदसत्यमाहुः । निष्ठुरवचनमेवानृतं, न त्वनृतवचनमिति भावः । यस्मिन् असत्ये अनर्थबुद्धिः अनर्थोऽयमिति बुद्धिर्यस्य सोऽनर्थबुद्धिः सः धर्मं सेवते, सः अस्वोऽपि अधनोपि अत एव बहुवित्तसाध्ये यज्ञादौ अनीशश्च असमर्थोपि धर्मं नित्यनैमित्तिकात्मकनिवृत्तिरूपधर्मं अनर्थबुद्धिः अर्थे स्वर्गादौ बुद्धिर्यस्य न सोऽनर्थबुद्धिः सन् सेवते । धारयतीति धर्मो नारायणस्तं च सेवेत । तदेव ऽआर्जवम्ऽ इति वदन्ति, स एव ऽसमाधिःऽ इति, तदेव ऽआढ्यंऽ यज्ञादिभ्योऽप्यतिशयितं च वदन्ति ।  
+क्रीणीष्वैनान् इत्यत्र तृणकेन दूर्वादितृणेन, स्वार्थे कप्रत्ययः । कुत्सिततृणेन वा, दानं नेच्छसि चेत् अस्माकं किञ्चित्तृणमेव क्रयरूपेण दत्त्वा तान् लोकान् क्रीणीष्वेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -118,6 +135,11 @@ _ययाति बोले—_ कामवृत्तिवाले गृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 4–5)</summary>
+
+He may truly be said to dwell in the woods having an inhabited place near to himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +161,11 @@ _ययाति बोले—_ कामवृत्तिवाले गृ
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ज्ञानिनस्तत आधिक्यमाह पापानामिति । यस्तु मानवो ज्ञानी नित्यम् अविनाशिवस्तु ब्रह्माख्यं बिभृयात्तत्वमसीति शास्त्रात्प्रत्यगात्मत्वेनावधारयेत् । सपापानां कर्मणाम् । कर्मणि षष्ठी । तानि सुखं यथष्ट आचरन्नपि मुच्यत एवेत्यर्थः । न लिप्यते कर्मणा पापकेन हत्वापि स इमाँल्लोकान्नहन्ति न निबद्ध्यत इत्यादि शास्त्रात् ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यथा गृहीतं शिशुक इत्यत्र शिशुके कदलीफलादिकं दत्त्वा गृहीतं आभरणादिकं यथा तथा अहमपि शङ्कमानः । अकृतहोमसमाप्तीनां अवभृथायोगात् होमोऽपि समापित इत्याह - अश्वमेधे महायज्ञ इति ।
 </details>
 </details>
 
@@ -192,6 +219,11 @@ _ययाति बोले—_ कामवृत्तिवाले गृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 6–7)</summary>
+
+Again a wise man withdrawn from all earthly objects, might live in a hamlet leading the life of a hermit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केनासि हूतः प्रहितोऽसि राजन्  
@@ -215,6 +247,11 @@ _अष्टकने पूछा—_ राजन्! आपको यहा�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 केन कतरस्यां दिशि प्रहितोसीत्यन्वयः ॥६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+केनासि दूतः प्रहित इत्यत्र केन दूतवत्प्रहितोऽसि । ऽदूतेन केनऽ इति पाठे स्पष्टोऽर्थः ।
 </details>
 </details>
 
@@ -252,6 +289,11 @@ _ययातिने कहा—_ मैं अपने पुण्यक�
 इमं भौमं नरकं क्षीणपुण्यः प्रवेष्टुमुर्वीं गगनाद्विप्रहीणः।  
 उक्त्वाऽहं वः प्रपतिष्याम्यनन्तरं त्वरन्ति मां लोकपा ब्राह्मणा ये॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विद्या चैवमतिमाना च बुद्धिः इत्यत्र विद्या, लोक्यं पापलोकसाधनं सर्वं कर्म च ममाभवत् । अतिमाना बुद्धिश्चाभवत् । तेन भूलोकं प्रति प्रहितोऽस्मीति केन ऽप्रहितोऽस्मिऽ इत्यस्योत्तरम् । मम दुर्बुद्धयैव प्रहितोऽस्मि, न त्वन्येन केनचिदिति भावः । उक्त्वा वः एतावदुक्त्वा । ब्राह्मणाः ब्रह्म अणन्तीति ब्राह्मणाः सकलवेदपारङ्गता इति लोकपालानां विशेषणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -263,6 +305,11 @@ _ययातिने कहा—_ मैं अपने पुण्यक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He may never exhibit the pride of family, birth or learning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +351,11 @@ _ययातिने कहा—_ मैं अपने पुण्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Clad in the scantiest robes, he may yet regard himself as attired in the richest vestments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृच्छामि त्वां मा प्रपत प्रपातं  
@@ -338,6 +390,13 @@ _अष्टक बोले—_ महाराज! मेरा विश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He may rest content with food just enough for the support of life. Such a person, though dwelling in an inhabited place, liveth yet in the woods.
+
+"The person again, who, with passions under complete control, adopteth the vow of silence, refraining from action and entertaining no desire, achieveth success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत् पृथिव्यां विहितं गवाश्वं  
@@ -366,6 +425,11 @@ _ययातिने कहा—_ नरेन्द्रसिंह! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why shouldst thou not, indeed, reverence the man who liveth on clean food, who refraineth from ever injuring others, whose heart is ever pure, who stands in the splendour of ascetic attributes, who is free from the leaden weight of desire, who abstaineth from injury even when sanctioned by religion?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +464,11 @@ _अष्टक बोले—_ राजेन्द्र! स्वर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 12–16)</summary>
+
+Emaciated by austerities and reduced in flesh, marrow and blood, such a one conquereth not only this but the highest world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +522,11 @@ _ययातिने कहा—_ नृपश्रेष्ठ! ब्र�
 
 कृपणो याञ्चा दैन्ययुक्तः । वीरस्य विद्यया दिग्विजयिनः पत्नी तत्र कर्मभूमौसाधु सत्कर्म । विधित्समानः कर्तुमिच्छन् किमु कथं चरेयं नैव कुर्यामित्यर्थः । विवित्समान इति पाठे तत्र स्वर्गे साधुर्लब्धुमिच्छन् ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नाब्राह्मण इत्यत्र अब्राह्मणः ब्राह्मणव्यतिरिक्तः क्षत्रियः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -481,6 +555,12 @@ _ययातिने कहा—_ नृपश्रेष्ठ! ब्र�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _प्रतर्दन बोले—_ वांछनीय रूपवाले श्रेष्ठ पुरुष! मैं प्रतर्दन हूँ और आपसे पूछता हूँ, यदि अन्तरिक्ष अथवा स्वर्गमें मेरे भी लोक हों तो बताइये। मैं आपको पारलौकिक धर्मका ज्ञाता मानता हूँ॥१४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुरा स्वयम्भुविहिते कर्तव्यतया विहिते अश्वमेधे अष्टकादिभिः क्रियमाणाश्वमेधे हूयन्तः होमं कुर्वन्तः । अथवा ब्रह्मणा सह ये षोडशर्त्विजः, हयस्य यान्यङ्गानि तानि हूयन्त इति योजना ।  
+अश्वमेधफलमाह – धूमगन्धं वपा इति ।
 </details>
 </details>
 
@@ -545,6 +625,11 @@ _ययातिने कहा—_ नरेन्द्र! आपके त�
 
 _प्रतर्दन बोले—_ महाराज! वे सभी लोक मैं आपको देता हूँ, आप नीचे न गिरें। जो मेरे लोक हैं वे सब आपके हो जायँ। वे अन्तरिक्षमें हों या स्वर्गमें, आप शीघ्र मोहरहित होकर उनमें चले जाइये॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परिणामे मृगव्रता इत्यत्र परिणामे वार्धके मृगव्रता मृगवत् तृणकणादिभक्षणेन प्राणान् धारयन्ती ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -561,6 +646,11 @@ _प्रतर्दन बोले—_ महाराज! वे सभी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 17–18)</summary>
+
+And when the Muni sits in yoga meditation, becoming indifferent to happiness and misery, honour and insult, he then leaveth the world and enjoyeth communion with Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +693,12 @@ _ययातिने कहा—_ राजन्! कोई भी राज
 
 धर्मपर दृष्टि रखनेवाले राजाको उचित है कि वह प्रयत्नपूर्वक धर्म और यशके मार्गपर ही चले। जिसकी बुद्धि धर्ममें लगी हो उस मेरे-जैसे मनुष्यको जान-बूझकर ऐसा दीनतापूर्ण कार्य नहीं करना चाहिये, जिसके लिये आप मुझसे कह रहे हैं॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुर्यादेवं न कृतं यदन्यैः इत्यत्र अन्यैः यदकृतं तदहमपि न कुर्यामिति नञावृत्त्या योजना ।  
+यदा भवेत्संशयो धर्मकार्य इत्यत्र धर्मकार्ये सम्यक् शेत इति संशयः धर्म एव स्थिरबुद्धिरित्यर्थः । यत् अर्थकामौ न विरुद्ध्येत् स धर्मः । ॥ इति अष्टाविंशोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -622,6 +718,11 @@ _ययातिने कहा—_ राजन्! कोई भी राज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the Muni taketh food like wine and other animals, i. e., without providing for it beforehand and without any relish (like a sleeping infant feeding on the mother's lap), then like the all-pervading spirit he becometh identified with the whole universe and attaineth to salvation.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -668,6 +769,17 @@ _ययातिने कहा—_ राजन्! कोई भी राज
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अन्यै राजभिः यत्प्रतिग्रहाख्यं न कृतं तत् अपूर्वं प्रथमम् अहमेव कथं कुर्यामिति भावः ॥१९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मा मा भ्रष्टेति चाब्रवीत् इत्यत्र हे मातामह स्वर्गात् मा भ्रष्ट भ्रष्टो मा भवेत्यब्रवीच्च । सन्नमाविष्टचेतना इत्यत्र भावे क्तः, सन्नं सादम् ।
+
+पुत्राणामपि पौत्राणाम् इत्यत्र पुत्रपुत्रोऽपि पौत्रः पुत्रीपुत्रोऽपि पौत्र इति माधव्या हृदयम् ।
+
+श्राद्धे श्र(श्रा)पितारः अन्नश्रवणं कुर्वन्तः पाचका इत्यर्थः ।
+
+स काले कालत इत्यत्र स एव श्राद्धकालः (एव), तस्मिन् काले दत्तमेव कालतो दत्तम् ।
 </details>
 </details>
 

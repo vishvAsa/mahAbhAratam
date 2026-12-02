@@ -34,6 +34,11 @@ title_full = "079 श्रीकृष्णका अर्जुनकी व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Then lord Kesava, of eyes like lotus-petals, having entered the unrivalled mansion of Arjuna, touched water, and spread (for Arjuna) on the auspicious and even floor an excellent bed of Kusa blades that were of the hue of the lapis lazuli. And keeping excellent weapons around that bed, he adorned it duly with garlands of flowers and fried paddy, perfumes and other auspicious articles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनस्य भवनं प्रविश्याप्रतिमं विभुः।  
@@ -78,6 +83,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after Partha (also) had touched water, meek and submissive attendants brought the usual nightly sacrifice to the Three-eyed (Mahadeva). Then Partha, with a cheerful soul, having smeared Madhava with perfumes and adorned with floral garlands, presented unto Mahadeva the nightly offering. Then Govinda, with a faint smile, addressed Partha, saying, 'Blessed be thou, O Partha, lay thyself down, I leave thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रीतमनाः पार्थो गन्धमाल्यैश्च माधवम् ॥ ४ ॥  
@@ -112,6 +122,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Placing door-keepers then, and also sentinels well-armed, blessed Kesava, followed by (his charioteer) Daruka, repaired to his own tent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +218,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then laid himself down on his white bed, and thought of diverse measures to be adopted. And the illustrious one (Kesava) of eyes like lotus petals, began for Partha's sake, to think of various means that would dispel (Partha's) grief and anxiety and enhance his prowess and splendour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रशोकाभितप्तेन प्रतिज्ञातो महात्मना ।  
@@ -226,6 +246,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of soul wrapt in yoga, that Supreme Lord of all, viz., Vishnu of wide-spread fame, who always did what was agreeable to Jishnu, desirous of benefiting (Arjuna), lapsed into yoga, and meditation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +282,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was none in the Pandava camp who slept that night.
+
+Wakefulness possessed every one, O monarch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्य पुत्रेण सर्वं तस्मै निवेदितम्।  
@@ -278,6 +310,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And everybody (in the Pandava camp) thought of this, viz.,--The high-souled wielder of Gandiva, burning with grief for the death of his son, hath suddenly vowed the slaughter of the Sindhus. How, indeed, will that slayer of hostile heroes, that son of Vasava, that mighty-armed warrior, accomplish his vow? The high-souled son of Pandu hath, indeed made a most difficult resolve. King Jayadratha is endued with mighty energy. Oh, let Arjuna succeed in fulfilling his vow. Difficult is that vow which he, afflicted with grief on account of his son, hath made. Duryodhana's brothers are all possessed of great prowess. His forces also are countless. The son of Dhritarashtra hath assigned all these to Jayadratha (as his protectors). Oh, let Dhananjaya come back (to the camp), having slain the ruler of the Sindhus in battle. Vanquishing his foes, let Arjuna accomplish his vow. If he fails to slay the ruler of the Sindhus tomorrow, he will certainly enter into blazing fire. Dhananjaya, the son of Pritha, will not falsify his oath. If Arjuna dies, how will the son of Dharma succeed in recovering his kingdom? Indeed, (Yudhishthira) the son of Pandu hath reposed (all his hopes of) victory of Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +347,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If we have achieved any (religious) merit, if we have ever poured libations of clarified butter into fire, let Savyasachin, aided by the fruits thereof, vanquish all his foes.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् हि विजयः कृत्स्नः पाण्डवेन समाहितः।  
@@ -337,6 +379,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus talking, O lord, with one another about the victory (of the morrow), that long night, O king, of theirs, at last, passed away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कथयतां तेषां जयमाशंसतां प्रभो ॥ १९ ॥  
@@ -362,6 +409,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the middle of the night, Janardana, having awaked, remembered Partha's vow, and addressing (his charioteer) Daruka, said, 'Arjuna, in grief for the death of his son, hath vowed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +441,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Daruka, that before tomorrow's sun goes down he will slay Jayadratha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेन प्रतिज्ञातमार्तेन हतबन्धुना ॥ २१ ॥  
@@ -414,6 +471,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing of this, Duryodhana will assuredly take counsel with his counsellors, about how Partha may fail to achieve his object.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +503,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His several Akshauhinis of troops will protect Jayadratha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिण्यो हि ताः सर्वा रक्षिष्यन्ति जयद्रथम् ॥ २३ ॥  
@@ -466,6 +533,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fully conversant with the ways of applying all weapons, Drona also, with his son, will protect him. That matchless hero, the Thousand-eyed (Indra himself), that crusher of the pride of Daityas and Danavas cannot venture to slay him in battle who is protected by Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +565,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I, therefore, will do that tomorrow by which Arjuna, the son of Kunti, may slay Jayadratha before the sun sets.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं श्वस्तत् करिष्यामि यथा कुन्तीसुतोऽर्जुनः ॥ २५ ॥  
@@ -518,6 +595,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My wives, my kinsmen, my relatives, non amongst these is dearer to me than Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +627,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Daruka, I shall not be able to cast my eyes, even for a single moment, on the earth bereft of Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनर्जुनमिमं लोकं मुहूर्तमपि दारुक ॥ २७ ॥  
@@ -570,6 +657,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I tell thee, the earth shall not be reft to Arjuna.
+
+Myself vanquishing them all with their steeds and elephants by putting forth my strength for the sake of Arjuna, I will slay them with Karna and Suyodhana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +696,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the three worlds tomorrow behold my prowess in great battle, when I put forth my valour, O Daruka, for Dhananjaya's sake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वो निरीक्षन्तु मे वीर्यं त्रयो लोका महाहवे ॥ २९ ॥  
@@ -627,6 +726,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tomorrow thousands of kings and hundreds of princes, with their steeds and cars and elephants, will, O Daruka, fly away from battle. Thou shalt tomorrow, O Daruka, behold that army of kings overthrown and crushed with my discus, by myself in wrath for the sake of the son of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -680,6 +784,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tomorrow the (three) worlds with the gods, the Gandharvas, the Pisachas, the Snakes, and the Rakshasas, will know me as a (true) friend of Savyasachin. He that hateth him, hateth me. He that followeth him, followeth me. Thou hast intelligence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वः सदेवाः सगन्धर्वाः पिशाचोरगराक्षसाः ॥ ३२ ॥  
@@ -705,6 +814,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know that Arjuna is half of myself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -797,6 +911,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When morning comes after the expiry of this night, thou, O Daruka, equipping my excellent car according to the rules of military science, must bring it and follow me with it carefully, placing on it my celestial mace called Kaumodaki, my dart and discus, bow and arrows, and every other thing necessary. O Suta, making room on the terrace of my car for my standard and for the heroic Garuda thereon, that adorns my umbrella, and yoking thereto my foremost of steeds named Valahaka and Meghapushpa and Saivya and Sugriva, having cased them in golden mail of the splendour of the sun and fire, and thyself putting on thy armour, stay on it carefully.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छत्रं जाम्बूनदैर्जालैरर्कज्वलनसप्रभैः ॥ ३७ ॥  
@@ -826,6 +945,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon hearing the loud and terrible blast of my conch Panchajanya emitting the shrill Rishava note, thou wilt come quickly to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -858,6 +982,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In course of a single day, O Daruka, I shall dispel the wrath and the diverse woes of my cousin, the son of my paternal aunt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकाह्नाहममर्षं च सर्वदुःखानि चैव ह ॥ ४० ॥  
@@ -884,6 +1013,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By every means shall I strive so that Vibhatsu in battle may slay Jayadratha in the very sight of the Dhartarashtras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वोपायैर्यतिष्यामि यथा बीभत्सुराहवे ॥ ४१ ॥  
@@ -909,6 +1043,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O charioteer, I tell thee that Vibhatsu will certainly succeed in slaying all these for whose slaughter he will strive.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -961,6 +1100,11 @@ _दारुक बोला—_ पुरुषसिंह! आप जिन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Daruka said, 'He is certain to have victory whose charioteership, O tiger among men, hath been taken by thee. Whence, indeed, can defeat come to him? As regards myself, I will do that which thou hast commanded me to do. This night will bring (on its train) the auspicious morn for Arjuna's victory.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -42,6 +42,11 @@ title = "49 मा ते"
 
 11.49 Whatever fear and whatever perlexity have been caused to you by seeing My terrible form, may it cease now. I shall show you the benign form to which you were accustomed before. Behold now that form of Mine.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Be not alarmed, be not much perplexed, beholding this My terrible form of Form. Rid of dread and glad of heart, perceive thou again My former Form.'
+</details>
 </details>
 
 </div>
@@ -113,9 +118,26 @@ holding a conch, a discus and a mace, which is dear to you.
 भयराहित्येन संतोषेण च पश्य।
 </details>
 
+
 <details><summary>रामरायः - ४९</summary>
 
 मेति। ईदृग्घोरं ममेदं रूपं दृष्ट्वा ते व्यथा मास्तु। विमूढभावश्च मास्तु। त्वं व्यपेतभीः प्रीतमनाश्च सन् तदेवेदं मे रूपं प्रपश्य प्रकर्षेण पश्य॥४९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Be not afraid nor bewildered on seeing such a terrible form of Mine as this; free from fear and cheerful at heart, do thou again see this My former form.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मा त इति । बहुबाहूदरादियुक्तमीदृगेवंलक्षणं घोरं भयंकरं रूपं दृष्ट्वा ते व्यथा परितापो मास्तु । विमूढभावश्चित्तव्यामोहश्च मास्तु । किंतु व्यपेतभीः गतभयो भूत्वा प्रीतमनाः सन् तत्कार्ष्णमेव ममेदं रूपं पुनरपि पश्य । दृष्ट्वा प्रशान्तो भवेत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मेति । ईदृगीदृशं घोरं मत्प्रसादतो मद्भावविकलैः द्रष्टुं दुःशक्त्वात् ममेदं विश्वरूपं दृष्ट्वा व्यथा भीः ते मा ऽस्तु । विमूढभावो विक्षिप्तचेतस्त्वं च मा ऽस्तु । त्वं व्यपेतभीः निर्भयो भूत्वा प्रीतमनाः संतुष्टचित्तः सन् त्वया बहुतिथमनुभूतं यत्पुनस्तदेव शङ्खचक्रगदापद्मधरं त्वत्सखं मद्रूपं पश्य ।  
+भगवानेवमर्जुनायोक्त्वा पूर्वरूपं दर्शितवानिति धृतराष्ट्रं प्रति संजय उवाच—
 </details>
 </details>
 
@@ -133,6 +155,11 @@ holding a conch, a discus and a mace, which is dear to you.
 
 ॥11.49॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Be not troubled, be thou not bewildered, because thou hast beheld this, so fearful a form. Fearless and with a heart rejoiced do thou again freely behold this, the very same form of Mine (familiar to thee).
+</details>
 </details>
 
 </div>
@@ -148,6 +175,14 @@ holding a conch, a discus and a mace, which is dear to you.
 <details><summary>शङ्करनारायणः</summary>
 
 11.49 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मा ते व्यथा मा च विमूढता भूद्-  
+दृष्ट्वा रूपं घोरमुग्रं ममेदम् ।  
+व्यपेतभीः प्रीतमनाः पुनस्त्वं  
+तदेव मे रूपमिदं प्रपश्य ॥ ५४ ॥
 </details>
 </details>
 
@@ -222,6 +257,18 @@ holding a conch, a discus and a mace, which is dear to you.
 My; इदम् this; व्यपेतभीः with (thy) fear dispelled; प्रीतमनाः with gladdened heart; पुनः again; त्वम् thou; तत् that; एव even; मे My; रूपम्
 form; इदम् this; प्रपश्य behold.Commentary Former form is the form with four hands with conch; discus; club or mace and lotus.The Lord was Arjuna in a state of terror. Therefore; He withdrew the Cosmic Form and assumed His usual gentle form. He consoled Arjuna and spoke sweet;
 loving words.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Be not agitated, or deluded, seeing this terrible form of Mine; free from fear, and with cheerful mind, see again that very form of Mine.
+</details>
+
+<details><summary>Telang</summary>
+
+Be not alarmed, be not perplexed, at seeing this form of mine, fearful like this. Free from fear and with delighted heart, see now again that same form of mine. [^telang_11_p8_n1]
+
+[^telang_11_p8_n1]: This is the original construction. One suspects that sacrifices and study of the Vedas are meant. Cf. the speech of Krishna on the next page.
 </details>
 </details>
 

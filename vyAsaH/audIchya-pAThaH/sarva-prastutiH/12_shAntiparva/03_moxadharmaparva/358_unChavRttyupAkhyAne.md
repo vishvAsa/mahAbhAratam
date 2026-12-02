@@ -29,6 +29,11 @@ title_full = "358 नागराजके दर्शनके लिये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'The Nagas of that city became exceedingly distressed when they saw that that Brahmana, devoted to the practice of penances, continued to reside in the forest, entirely abstaining all the while from food, in expectation of the arrival of the Naga chief. All the kinsmen and relatives of the great Naga, including his brother and children and wife, assembling together, repaired to the spot where the Brahmana was staying. Arrived on the banks of the Gomati, they beheld that regenerate person seated in a secluded spot, abstaining from food of every kind, observant the while of excellent vows, and engaged in silently reciting certain Mantras. Approaching the presence of the Brahmana and offering him due worship, the kinsmen and relatives of the great Naga said unto him these words fraught with candour:--O Brahmana, endued with wealth of asceticism, this is the sixth day of thy arrival here, but thou sayest no word about thy food, O regenerate one, thou art devoted to righteousness. Thou hast come to us. We two are here in attendance upon thee. It is absolutely necessary that we should do the duties of hospitality to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तेन नरश्रेष्ठ ब्राह्मणेन तपस्विना।  
@@ -48,6 +53,11 @@ _भीष्मजी कहते हैं—_ नरश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We are all relations of the Naga chief with whom thou hast business.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +159,11 @@ _भीष्मजी कहते हैं—_ नरश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Roots or fruits, leaves, or water, or rice or meat, O best of Brahmanas, it behoveth thee to take for thy food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूलं फलं वा पर्णं वा पयो वा द्विजसत्तम।  
@@ -201,6 +216,13 @@ _भीष्मजी कहते हैं—_ नरश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of thy dwelling in this forest under such circumstances of total abstention from food, the whole community of Nagas, young and old, is being afflicted, since this thy fast implies negligence on our part to discharge the duties of hospitality. We have none amongst us that has been guilty of Brahmanicide. None of us has ever lost a son immediately after birth. No one has been born in our race that has eaten before serving the deities or guests or relatives arrived at his residence.
+
+"The Brahmana said, 'In consequence of these solicitations of you all, I may be regarded to have broken my fast.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि नो भ्रूणहा कश्चिज्जातापद्यनृतोऽपि वा।  
@@ -226,6 +248,11 @@ _भीष्मजी कहते हैं—_ नरश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Eight days are wanting for the day to come when the chief of the Nagas will return.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपदेशेन युष्माकमाहारोऽयं कृतो मया।  
@@ -245,6 +272,11 @@ _ब्राह्मणने कहा—_ नागगण! आपलोग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, on the expiry of the eighth night hence, the chief of the Nagas does not come back, I shall then break this fast by eating. Indeed, this vow of abstaining from all food that I am observing is in consequence of my regard for the Naga chief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +298,11 @@ _ब्राह्मणने कहा—_ नागगण! आपलोग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+You should not grieve for what I am doing. Do you all return to whence you came. This my vow is on his account.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्तव्यो न च संतापो गम्यतां च यथागतम्।  
@@ -285,6 +322,13 @@ _ब्राह्मणने कहा—_ नागगण! आपलोग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+You should not do anything in consequence of which this my vow may be broken.--The assembled Nagas, thus addressed by the Brahmana, were dismissed by him, whereupon, O foremost of men, they returned to their respective residences.'" [^g12_12_358_2_n1]
+
+[^g12_12_358_2_n1]: Some of the Bengal texts have dwigunam for dwiruna. Less than ten by two is the meaning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,13 @@ title_full = "053 धृष्टद्युम्न तथा द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said, "Tell me, O Sanjaya, how that great bowman Drona and the Panchala prince of Prishata's race encounter each other in battle, each striving his best. I regard destiny to be superior, O Sanjaya, to exertion, when Santanu's son Bhishma (even) could not escape Pandu's son in battle. Indeed, Bhishma, when enraged in battle could destroy all mobile and immobile creatures, why, O Sanjaya, could he not then by his prowess, escape the son of Pandu in battle?"
+
+Sanjaya said, 'Listen, O king, quietly to this terrific battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं द्रोणो महेष्वासः पाञ्चाल्यश्चापि पार्षतः।  
@@ -104,6 +111,11 @@ _धृतराष्ट्रने पूछा—_ संजय! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Pandu is incapable of being vanquished by the very gods with Vasava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् स्थिरो भूत्वा युद्धमेतत् सुदारुणम्।  
@@ -123,6 +135,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drona with diverse arrows pierced Dhrishtadyumna and felled the latter's charioteer from his niche in the car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +166,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O sire, the enraged hero also afflicted Dhrishtadyumna's four steeds with four excellent shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथास्य चतुरो वाहांश्चतुर्भिः सायकोत्तमैः।  
@@ -168,6 +190,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the heroic Dhrishtadyumna too pierced Drona in the combat with nine sharp arrows and addressed him, saying, 'Wait--Wait'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +216,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Then, again, Bharadwaja's son of great prowess and immeasurable soul, covered with his arrows the wrathful Dhrishtadyumna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुनरमेयात्मा भारद्वाजः प्रतापवान्।  
@@ -208,6 +240,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he took up a dreadful arrow for the destruction of Prishata's son whose force resembled that of Sakra's bolt and which was like a second rod of death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +272,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding that arrow aimed by Bharadwaja in battle, loud cries of oh and alas arose, O Bharata, among all the combatants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हाहाकारो महानासीत् सर्वसैन्येषु भारत।  
@@ -254,6 +296,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then we beheld the wonderful prowess of Dhrishtadyumna insomuch that the hero stood alone, immovable like a mountain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +322,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he cut off that terrible and blazing arrow coming towards him like his own Death, and also showered an arrowy downpour on Bharadwaja's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं च दीप्तं शरं घोरमायान्तं मृत्युमात्मनः।  
@@ -294,6 +346,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding that difficult feat achieved by Dhrishtadyumna, the Panchalas with the Pandavas, filled with delight, set up loud shouts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +372,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that prince, endued with great prowess, desirous of slaying Drona hurled at him a dart of great impetuosity, decked with gold and stones of lapis lazuli.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शक्तिं महावेगां स्वर्णवैदूर्यभूषिताम्।  
@@ -334,6 +396,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon the son of Bharadwaja, smiling the while, cut off into three fragments that dart decked with gold that was coming towards him impetuously.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +422,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding his dart thus baffled, Dhrishtadyumna of great prowess rained arrowy downpours on Drona, O king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तिं विनिहतां दृष्ट्‌वा धृष्टद्युम्नः प्रतापवान्।  
@@ -374,6 +446,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that mighty car-warrior Drona, baffling that arrowy shower, cut off when the opportunity presented, the bow of Drupada's son. His bow (thus) cut off in the combat, that mighty warrior of great fame hurled at Drona a heavy mace endued with the strength of the mountain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +478,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hurled from his hands, that mace coursed through the air for Drona's destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सच्छिन्नधन्वा समरे गदां गुर्वीं महायशाः।  
@@ -420,6 +502,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then we beheld the wonderful prowess of Bharadwaja's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +535,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By (the) lightness (of his car's motion), he baffled that mace decked with gold, and having baffled it, he shot at Prishata's son many shafts of sharp edge, well-tempered, furnished with golden wings, and whetted on stone. And these, penetrating through Prishata's coat of mail, drank his blood in that battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +576,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the high-souled Dhrishtadyumna, taking up another bow, and putting forth his prowess pierced Drona in that encounter with five shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथान्यद् धनुरादाय धृष्टद्युम्नो महारथः।  
@@ -515,6 +612,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then those two bulls among men, both covered with blood, looked beautiful like two blossoming Kinsukas in spring variegated with flowers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुधिराक्तौ ततस्तौ तु शुशुभाते नरर्षभौ।  
@@ -535,6 +637,13 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O king, excited with wrath and putting forth his prowess at the head of his division, Drona once more cut off the bow of Drupada's son.
+
+And then that hero of immeasurable soul covered that warrior whose bow was cut off, with innumerable straight arrows like the clouds showering rain on a mountain. And he also felled his foe's charioteer from his niche in the car. And his four steeds, too, with four sharp arrows, Drona felled in that combat that set up a leonine roar. And with another shaft he cut off the leathern fence that cased Dhrishtadyumna's hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षितस्ततो राजन् पराक्रम्य चमूमुखे।  
@@ -554,6 +663,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His bow cut off, deprived of car, his steeds slain, and charioteer overthrown, the prince of Panchala alighted from his car, mace in hand, displaying great prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -576,6 +690,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But before he could come down from his car, O Bharata, Drona with his shafts cut off that mace into fragments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +720,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This feat seemed wonderful to us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सच्छिन्नधन्वा विरथो हताश्वो हतसारथिः।  
@@ -625,6 +749,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then the mighty prince of the Panchalas of strong arms, taking a large and beautiful shield decked with a hundred moons, and a large scimitar of beautiful make, rushed impetuously from desire of slaying Drona, like a hungry lion in the forest towards an infuriate elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स विपुलं चर्म शतचन्द्रं च भानुमत्।  
@@ -647,6 +776,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then wonderful was the prowess that we behold of Bharadwaja's son, and his lightness (of hand) in the use of weapons, as also the strength of his arms, O Bharata, in as much as, alone, he checked Prishata's son with a shower of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राद्भुतमपश्याम भारद्वाजस्य पौरुषम् ।  
@@ -666,6 +800,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And although possessed of great might in battle, he was unable to proceed further.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +826,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And we behold the mighty car-warrior Dhrishtadyumna staying where he did and warding off those clouds of arrows with his shield, using his arms with great dexterity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवारितस्तु द्रोणेन धृष्टद्युम्नो महारथः।  
@@ -706,6 +850,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mighty-armed Bhima endued with great strength quickly came there, desirous of aiding in battle the high-souled son of Prishata. And he pierced Drona, O king, with seven sharp-pointed arrows, and speedily caused Prishata's son to be taken up on another car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -747,6 +896,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then king Duryodhana urged the ruler of the Kalingas supported by a large division, for the protection of Bharadwaja's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजन् भानुमन्तमचोदयत्।  
@@ -767,6 +921,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that terrible and mighty division of the Kalingas, O ruler of men, rushed against Bhima at the command of thy son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा महती सेना कलिङ्गानां जनेश्वर।  
@@ -786,6 +945,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Drona then, that foremost of car-warriors, abandoning the prince of Panchala, encountered Virata and Drupada together.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -808,6 +972,11 @@ _संजयने कहा—_ राजन्! पाण्डवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Dhrishtadyumna also proceeded to support king Yudhishthira in battle. And then commenced a fierce battle, making the hair stand on end, between the Kalingas and the high-souled Bhima, a battle that was destructive of the universe, terrific, and awful."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

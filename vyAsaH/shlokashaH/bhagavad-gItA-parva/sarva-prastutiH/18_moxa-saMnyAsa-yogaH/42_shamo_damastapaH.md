@@ -44,6 +44,11 @@ title = "42 शमो दमस्तपः"
 
 18.42 'Sama' is the control of the external sense-organs. 'Dama' is the control of the mind. 'Tapas' is the chastisement of the body by controlling enjoyments, as enjoined by the Sastras. 'Sauca' is fitness for performing acts as enjoined by the Sastras. 'Ksanti' is preserving the composure of the mind, though injured by others. 'Arjava' is straightforwardness expressing itself in correct outward manifestation to others in consonance with one's own mind. 'Jnana' is knowledge about the real nature of the higher and lower truths. 'Vijnana' is the knowledge pertaining to exceptional attributes belonging to the Supreme Reality. 'Astikya' or faith is firm conviction in the truth of all things enjoined in the Vedas. The meaning is that it is unshakable by any reason whatever. 'Astikya' is positive conviction in the truth to the following effect: (1) The Lord Vasudeva, the Supreme Person, is signified by the term, Supreme Brahman. (2) He is devoid of even the slightest trace or evil. (3) He possesses countless hosts of auspicious and excellent attributes such as knowledge, strength etc., boundless and natural. (4) To reveal His nature is the sole purpose of the whole of Vedas and the Vedanta and He can be known only through them. (5) He is the sole cause of the universe (6) He is the foundation of the entire universe. (7) He is the actuator of all. (8) All actions taught in the Vedas form His worship. (9) When worshipped through them, He confers fruits known as Dharma, Artha, Kama and Moksa. That such is the meaning has been declared in the following text: 'Indeed I am to be known from all the Vedas' (15.15); 'I am the origin of all; from Me proced everything' (10.8), 'All this is strung on Me' (7.7), 'Knowing me as the enjoyer of all sacrifices and austerities ৷৷. he attains peace' (10.29), There is nothing greater than myself, Arjuna (7.7) 'He from whom proceeds the activity of all beings and by whom all this is pervaded - by worshipping Him with his duty, will a man reach perfection' (18.46); and 'He who knows Me as unborn, without a beginning and the great Lord of the worlds ৷৷.' (10.3) Such are the duties of the Brahmana arising from his inherent nature.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Restraint, governance, austerity, purity, forgiveness, and uprightness; knowledge, wisdom, faith;—these are duties native to Brāhmaṇas.'
+</details>
 </details>
 
 </div>
@@ -164,11 +169,28 @@ gunas born from Nature' (41).
 ब्राह्मणस्य स्वाभाविकीतरेषां तु नैमित्तिकीति न विरोधः।
 </details>
 
+
 <details><summary>रामरायः - ४२</summary>
 
 शम इति। शम इत्यादिकमास्तिक् यान्तं ब्राह्मं स्वभावजं कर्म भवति। ब्राह्मणस्य शमादीनि स्वाभाविकानि कर्माणीत्यर्थः। सत्त्वगुणप्रयुक्तत्वाच्छमादीनामिति भावः। शमोऽन्तरिन्द्रियनिग्रहः, दमो बहिरिन्द्रियनिग्रहः, तपः ब्रह्मचर्यस्वाध्यायाभ्यसनमनः- प्रसादादिकम् , शौचं मृज्जलाभ्यां प्रक्षालनं बाह्यशौचम् , रागादिदोषापनयनमान्तरशौचम् , ज्ञानमात्मादिपदार्थज्ञानम् , विज्ञानं तस्यानुभवापादनम्। अस्ति दिष्टमिति मतिर्यस्य स आस्तिकः, तस्य भाव आस्तिक् यम्। श्रद्दधानता श्रद्धालुता। आगमार्थे शास्त्रोक्तार्थे, शास्त्रं हि प्रमाणमास्तिकानाम्। ‘ब्रह्मा विप्रः प्रजापति’रिति कोशाद् ब्रह्मा ब्राह्मणः तस्येदं ब्राह्मम्॥४२॥
 
 [[८९७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Serenity, self-restraint, austerity, purity, forgiveness, and also uprightness, knowledge, wisdom, faith,—these are the duties of the Brâhmaṇas, born of nature.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+शम इति । शमश्चित्तस्योपरमः दृष्टादृष्टविषये सर्वत्र निःशेषभोगाशानिवृत्तिः । दम इन्द्रियाणामुपरमः निषिद्धार्थेष्वप्रवृत्तिः । तपः सप्तदशे प्रोक्तं शारीरादित्रिविधं तपः । शौचं बाह्याभ्यन्तरा च शुद्धिः अनृतस्य परान्नस्य च त्यागेन वक्त्रस्य जिह्वायाश्च शुद्धिः प्रतिग्रहत्यागेन पाणिशुद्धिर्विहितब्रह्मचर्येण कच्छशुद्धिः रागद्वेषादिदोषत्यागेन मनःशुद्धिः विहिताचरणेन क्रियाशुद्धिरिति षोढा शौचम् । क्षान्तिः क्षमा निन्दाक्रोशताडनादिप्रसक्तावपि चित्तविकारानुदयः । आर्जवं सर्वदा करणत्रयस्यैकरूपत्वम् । ज्ञानं सम्यगधीतवेदशास्त्राणां पदवाक्यार्थज्ञानम् । विज्ञानं त्वनुष्ठानानुष्ठापनक्षमं निरङ्कुशं शास्त्रार्थतत्त्वनिश्चयः । आस्तिक्यमास्तिकत्वमिदमवश्यं कर्तव्यमनेनेश्वरः प्रीयत इति कर्मणि कर्मफले च श्रद्धा । चकारोऽनुक्तयोराचार्यवेदेश्वरेषु भयभक्त्योः समुच्चयार्थः । एवकार एतदेव ब्राह्मणस्य मुमुक्षोः कर्तव्यं कर्मेत्यवधारणार्थः । स्वभावजं केवलसत्त्वप्रकृतितो मुखादुत्पत्तितो वा प्राप्तं ब्राह्मं ब्राह्मणजातेर्ह कर्तव्यं कर्मेदं शास्त्रेण विहितमित्यर्थः । यद्यपि त्रैवर्णिकानां मुमुक्षूणां सर्वेषां शमाद्यास्तिक्यान्तं कर्म मोक्षसाधनत्वेन सममेव भवति तथापि केवलं सत्त्वप्रभवानां ब्राह्मणानां गुडस्य माधुर्यवन्निरुक्तं कर्म स्वाभाविकं नियतं च भवति तदितरेषां तु यत्नसाध्यमिति बोधयितुं ब्राह्मं कर्मेत्युक्तम् । तेन ब्राह्मणानामेव सत्त्वाधिक्याच्छमादिसंपत्तिस्तदेकसाध्ये ज्ञाने तत्फले मोक्षे चाधिकारो नत्वितरेषामिति सूचितं भवति । ततो मोक्षस्य संनिकृष्टं ब्राह्मणजन्म प्राप्तवद्भिः पण्डितैः क्षिप्रं मोक्षाय यतितव्यमिति सिद्धम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+शम इति । अन्तरिन्द्रियनिग्रहः शमः । बाह्येन्द्रियनिग्रहो दमः । कृच्छ्रचान्द्रायणादिकं तपः । बाह्यमाभ्यन्तरमिति द्विविधं शौचम् । सहन क्षान्तिः । सर्वत्रावक्रतै हिस्वार्जवमेव च । शास्त्रजन्यं ज्ञानम् । तदेव स्वानुभूतिरूढं चेद्विज्ञानम् । श्रुत्याचार्यवाक्यश्रद्धैवास्तिक्यम् । ब्राह्मणजातेः स्वभावजमेतत् ब्राह्मं कर्म स्वभावजं सहजमित्यर्थः । स्वभावप्रभवैर्गुणैरित्युक्तत्वात् ।  
+क्षात्रस्वभावकर्माह—
 </details>
 </details>
 
@@ -185,6 +207,20 @@ gunas born from Nature' (41).
 <details><summary>जयतीर्थः</summary>
 
 ॥18.42॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Devotion to the Supreme Being, control over the senses, austerity, purity, forgiveness, and integrity (uprightness), knowledge and wisdom, faith, form the natural (course of) duty of the Brahmana caste.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+ऽशमो दमस्तपः शौचं क्षान्तिरार्जवमेव च .  
+ज्ञानं विज्ञानमास्तिक्यं विप्रकर्म स्वभावजम् ..  
+एते गुणाः किञ्चिदूनाः विप्रात् क्षत्रिय एव च .  
+अधिका वा ब्राह्मणेभ्यः केषुचिच्चक्रवर्तिषु ..  
+ऋषयस्त्वेव विज्ञेयाः कार्तवीर्यादयो नृपाः .. ४२ ..
 </details>
 </details>
 
@@ -280,6 +316,16 @@ straightforwardness, knowledge as also wisdom \[Knowledge refers to the understa
 क्षान्तिः forgiveness; आर्जवम् uprightness; एव even; च and; ज्ञानम्
 knowledge; विज्ञानम् realisation; आस्तिक्यम् belief in God; ब्रह्मकर्म
 (are) the duties of Brahmanas; स्वभावजम् born of nature.Commentary Sama is control of the mind. Dama is control of the senses. Serenity and selfrestraint have already been explained in XVII.2. Austerity of the three kinds has also been explained in XVII.14 to 16.Astikyam Faith in the words of the Guru; in the teachings of the scriptures; in the existence of God; in the life beyond or hereafter and in ones own Self.The mind is absorbed in the Self. This gives peace. Selfrestraint is the helpmate of peace. In obeying the inunctions of the scriptures alone you will attain peace and spiritual progress. You must not argue too much. You must have reverence for and faith in the teaching.As the sandalwood tree is fragrant with its own sweet scent; as a Champaka tree is adorned by its lovely flowers; so also a Brahmana is adorned by these nine virtues which are inseparable from him.Now; O Arjuna; listen to the duties of a Kshatriya.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Serenity, self-control, austerity, purity, forbearance, and also uprightness, knowledge, realization and faith, are the duties of a Brāhmana born of his nature.
+</details>
+
+<details><summary>Telang</summary>
+
+Tranquillity, restraint of the senses, penance, purity, forgiveness, straightforwardness, also knowledge, experience, and belief (in a future world), this is the natural duty of Brâhmanas.
 </details>
 </details>
 

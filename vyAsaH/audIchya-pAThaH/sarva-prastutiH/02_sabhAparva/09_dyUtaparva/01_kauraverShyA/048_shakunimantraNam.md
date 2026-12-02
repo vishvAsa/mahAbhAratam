@@ -37,6 +37,11 @@ title_full = "048 पाण्डवोंपर विजय प्राप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sakuni said.--'O Duryodhana, thou shouldst not be jealous of Yudhishthira. The sons of Pandu are enjoying what they deserve in consequence of their own good fortune. O slayer of foes, O great king, thou couldst not destroy them by repeatedly devising numberless plans, many of which thou hadst even put to practice. Those tigers among men out of sheer luck escaped all those machinations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन न तेऽमर्षः कार्यः प्रति युधिष्ठिरम्।  
@@ -90,6 +95,11 @@ _शकुनि बोला—_ दुर्योधन! तुम्हे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They have obtained Draupadi for wife and Drupada with his sons as also Vasudeva of great prowess as allies, capable of helping them in subjugating the whole world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैर्लब्धा द्रौपदी भार्या द्रुपदश्च सुतैः सह।  
@@ -136,6 +146,11 @@ _शकुनि बोला—_ दुर्योधन! तुम्हे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O king, having inherited the paternal share of the kingdom without being deprived of it they have grown in consequence of their own energy. What is there to make thee sorry for this?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्धश्चानभिभूतार्थैः पित्र्योंऽशः पृथिवीपते ।  
@@ -157,6 +172,11 @@ _शकुनि बोला—_ दुर्योधन! तुम्हे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having gratified Hustasana, Dhananjaya hath obtained the bow Gandiva and the couple of inexhaustible quivers and many celestial weapons. With that unique bow and by the strength of his own arms also he hath brought all the kings of the world under his sway. What is there to make thee sorry for this?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +200,11 @@ _शकुनि बोला—_ दुर्योधन! तुम्हे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having saved the Asura Maya from a conflagration, Arjuna, that slayer of foes, using both his hands with equal skill, caused him to build that assembly house.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निदाहान्मयं चापि मोक्षयित्वा स दानवम्।  
@@ -201,6 +226,11 @@ _शकुनि बोला—_ दुर्योधन! तुम्हे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it is for this also that commanded by Maya, those grim Rakshasas called Kinkaras supported that assembly house. What is there in this to make thee sorry? Thou hast said, O king, that thou art without allies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +255,11 @@ _शकुनि बोला—_ दुर्योधन! तुम्हे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This, O Bharata, is not true. These thy brothers are obedient to thee. Drona of great prowess and wielding the large bow along with his son, Radha's son Karna, the great warrior Gautama (Kripa), myself with my brothers and king Saumadatti--these are thy allies. Uniting thyself with these, conquer thou the whole of the earth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +298,11 @@ _शकुनि बोला—_ दुर्योधन! तुम्हे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana said,--'O king, with thee, as also with these great warriors, I shall subjugate the Pandavas, if it pleases thee. If I can now subjugate them, the world will be mine and all the monarchs, and that assembly house so full of wealth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया च सहितो राजन्नेतैश्चान्यैर्महारथैः।  
@@ -292,6 +332,11 @@ _दुर्योधनने कहा—_ राजन्! यदि तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sakuni replied,--'Dhananjaya and Vasudeva, Bhimasena and Yudhishthira, Nakula and Sahadeva and Drupada with his sons,--these cannot be vanquished in battle by even the celestials, for they are all great warriors wielding the largest bows, accomplished in weapons, and delighting in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयो वासुदेवो भीमसेनो युधिष्ठिरः।  
@@ -313,6 +358,11 @@ _शकुनि बोला—_ राजन्! अर्जुन, श्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O king, I know the means by which Yudhishthira himself may be vanquished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +423,11 @@ _दुर्योधनने कहा—_ मामाजी! यदि म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen to me and adopt it.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -450,6 +505,15 @@ _शकुनि बोला—_ राजन्! कुन्तीनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana said,--'without danger to our friends and other illustrious men, O uncle, tell me if there is any way by which I may vanquish him.'
+
+"Sakuni said,--'The son of Kunti is very fond of dice-play although he doth not know how to play. That king if asked to play, is ill able to refuse. I am skillful at dice. There is none equal to me in this respect on earth, no, not even in the three worlds, O son of Kuru. Therefore, ask him to play at dice. Skilled at dice, I will win his kingdom, and that splendid prosperity of his for thee, O bull among men. But, O Duryodhana, represent all this unto the king (Dhritarashtra). Commanded by thy father I will win without doubt the whole of Yudhishthira's possessions.'
+
+"Duryodhana said 'O son of Suvala, thou thyself represent properly all this to Dhritarashtra, the chief of the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु सर्वं त्वं राज्ञे दुर्योधन निवेदय।  
@@ -474,6 +538,11 @@ _शकुनि बोला—_ राजन्! कुन्तीनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall not be able to do so.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

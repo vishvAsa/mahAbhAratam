@@ -29,6 +29,11 @@ title_full = "152 कार्तवीर्य अर्जुनको दत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Tell us, O king, what is that reward attached to the worship of Brahmanas, seeing which thou worshippest them, O thou of superior intelligence! Indeed, what is that success, flowing from their worship, guided by which thou worshippest them?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कां तु ब्राह्मणपूजायां व्युष्टिं दृष्ट्‌वा जनाधिप।  
@@ -59,6 +64,11 @@ _युधिष्ठिरने कहा—_ जनेश्वर! आप �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited this old narrative of a conversation between Pavana and Arjuna, O Bharata!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -80,6 +90,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with a thousand arms and great beauty the mighty Kartavirya, in days of yore, became the lord of all the world. He had his capital in the city of Mahishmati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +126,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of unbaffled prowess, that chief of the Haihaya race of Kshatriyas swayed the whole earth with her belt of seas, together with all her islands and all her precious mines of gold and gems. Keeping before him the duties of the Kshatriya order, as also humility and Vedic knowledge, the king made large gifts of wealth unto the Rishi Dattatreya. Indeed, the son of Kritavirya thus adored the great ascetic who, becoming pleased with him, asked him to solicit three boons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +165,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus requested by the Rishi in respect of boons, the king addressed him, saying, 'Let me become endued with a thousand arms when I am in the midst of my troops. While, however, I remain at home let me have, as usual only two arms! Indeed, let combatants, when engaged in battle, behold me possessed of a thousand arms, observant also of high vows, let me succeed in subjugating the whole earth by dint of my prowess. Having acquired the earth righteously, let me sway her with vigilance. There is a fourth boon which, O foremost of regenerate persons, I solicit thee to grant. O faultless one, in consequence of the disposition to favour me, it behoveth thee to grant it to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +233,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dependent that I am on thee, whenever I may happen to go wrong, let the righteous come forth to instruct and set me right!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स रथमास्थाय ज्वलनार्कसमद्युतिम्।  
@@ -235,6 +265,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, the Brahmana replied unto the king, saying, 'So let it be!' Even thus were those boons acquired by that king of blazing effulgence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +325,11 @@ _कार्तवीर्य अर्जुनने कहा_ —मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Riding then on his car whose splendour resembled that of fire or the Sun, the monarch, blinded by his great prowess, said, 'Who, indeed, is there that can be regarded as my equal in patience and energy, in fame and heroism, in prowess and strength?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वो ब्रह्मोत्तरो वादो द्वितीयः क्षत्रियोत्तरः।  
@@ -315,6 +355,13 @@ _कार्तवीर्य अर्जुनने कहा_ —मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After he had uttered these words, an invisible voice in the welkin said, 'O ignorant wretch, dost thou not know that the Brahmana is superior to the Kshatriya? The Kshatriya, assisted by the Brahmana rules all creatures!'
+
+"Arjuna said, 'When gratified, I am able to create many creatures. When angry, I am able to destroy all. In thought, word, and deed, I am the foremost. The Brahmana is certainly not above me!' The first proposition here is that the Brahmana is superior to the Kshatriya. The counter-proposition is that the Kshatriya is superior. Thou hast said, O invisible being that the two are united together (in the act upon which the Kshatriya's superiority is sought to be based). A distinction, however, is observable in this. It is seen that Brahmanas take refuge with Kshatriyas. The Kshatriyas never seek the refuge of Brahmanas. indeed, throughout the earth, the Brahmanas, accepting such refuge under the pretence of teaching the Vedas, draw their sustenance from the Kshatriyas. The duty of protecting all creatures is vested in Kshatriyas. It is from the Kshatriyas that the Brahmanas derive their sustenance. How then can the Brahmana be superior to the Kshatriyas?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाः संश्रिताः क्षत्रं न क्षत्रं ब्राह्मणाश्रितम्।  
@@ -339,6 +386,11 @@ _कार्तवीर्य अर्जुनने कहा_ —मैं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Well, I shall from today, bring under my subjection, your Brahmanas who are superior to all creatures but who have mendicancy for their occupation and who are so self-conceited!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +434,11 @@ _कार्तवीर्य अर्जुनने कहा_ —मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What the virgin Gayatri has said from the welkin is not true.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथितं त्वनयासत्यं गायत्र्या कन्यया दिवि।  
@@ -417,6 +474,11 @@ _कार्तवीर्य अर्जुनने कहा_ —मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Robed in skins, the Brahmanas move about in independence. I shall bring those independent wights under my subjection. Deity or man, there is none in the three worlds who can hurl me from the sovereignty I enjoy. Hence, I am certainly superior to the Brahmanas. This world that is now regarded as having Brahmanas for its foremost denizens shall soon be made such as to have Kshatriyas for its foremost denizens. There is none that is capable of bearing my might in battle!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य ब्रह्मोत्तरं लोकं करिष्ये क्षत्रियोत्तरम्।  
@@ -441,6 +503,13 @@ _कार्तवीर्य अर्जुनने कहा_ —मैं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of Arjuna, the welkin-ranging goddess became agitated. Then the god of wind, addressing the king from the sky, said, 'Cast off this sinful attitude. Bow unto the Brahmanas. By injuring them thou wilt bring about troubles on thy kingdom. The Brahmanas will either slay thee, king though thou art, or, endued with great might that they are, they will drive thee away from thy kingdom, despoiling thee of thy energy!' The king, hearing this speech, addressed the speaker, saying, Who, indeed, art thou?' The god of wind answered, 'I am the god of wind and the messenger of the deities! I say unto thee what is for thy benefit.'
+
+"Arjuna said, 'Oh, I see that thou hast today shown thy devotion and attachment to the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +576,11 @@ _कार्तवीर्य अर्जुनने कहा_ —मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me now what kind of earthly creature is the Brahmana!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं राजा कस्त्वमित्याह ततस्तं प्राह मारुतः।  
@@ -556,6 +630,11 @@ _कार्तवीर्य अर्जुनने कहा—_ वाय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me, does a superior Brahmana resemble the Wind in any respect? Or, is he like Water, or Fire, or the Sun, or the Firmament?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

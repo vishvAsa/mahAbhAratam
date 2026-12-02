@@ -40,6 +40,11 @@ title = "06 पश्यादित्यान्वसून्रुद्�
 
 11.6 Behold in My single form (i.e., the many forms in the one form revealed to Arjuna), the twelve Adityas, eight Vasus, eleven Rudras, the two Asvins and forty-nine Maruts. This is just illustrative. Behold all those things directly perceived in this world and those described in the Sastras, and also many marvels, not seen before in all the worlds and in all the Sastras.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Behold the Ādityas, the Vasus, the Rudras, the Aṣvins, and the Maruts. Behold wonders, Bhārata!, many, and never before seen.footnote{‘The Sun, the moon, the stars the seas, the hills and the plains. ‘Are not these, O Soul, the vision of Him Who reigns? Tennyson.}
+</details>
 </details>
 
 </div>
@@ -105,9 +110,21 @@ anyone else in the human world. Not only this much,-
 द्रष्टव्यम्।
 </details>
 
+
 <details><summary>रामरायः - ६</summary>
 
 पश्येति। तत्र कानिचिद् रूपाणि नामभिर्निर्दिशति— पश्यादित्यानिति॥६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Behold the Âdityas, the Vasus, the Rudras, the Asvins, and also the Maruts; behold many marvels never seen before, O Bhârata.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पश्येति । हे भारत ! ममेश्वरस्य तनौ द्वादशादित्यान् अष्ट वसून् एकादश रुद्रान् द्वावश्विनौ सप्त मरुतः पश्य । नानाविधानि रूपाणि पश्येति यदुक्तं तदेव विशदयति—बहूनीति । मनुष्यलोके त्वया अन्येन वा केनचिदप्यदृष्टपूर्वाणि बहूनि रूपाण्यवलोकयेत्यर्थः । नानावर्णाकृतित्वं व्यक्तीकरोति—आश्चर्याणीति । पश्यद्विस्मयास्पदत्वेनाश्चर्याण्यद्भुततमानि मदीयरूपाणि पश्येत्यर्थः ।  
+न केवलमादित्यवस्वाद्येव मद्रूपत्वेन पश्य, किं तु समस्तजगदपि मद्देहस्थं द्रष्टुमर्हसीत्याह—
 </details>
 </details>
 
@@ -125,6 +142,11 @@ anyone else in the human world. Not only this much,-
 
 ॥11.6॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Behold the Adityas, the Vasus, the two Asvins and the Maruts; behold, O Bharata, many marvels never seen ere this.
+</details>
 </details>
 
 </div>
@@ -140,6 +162,12 @@ anyone else in the human world. Not only this much,-
 <details><summary>शङ्करनारायणः</summary>
 
 11.6 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+पश्यादित्यान् वसून् रुद्रानश्विनौ मरुतस्तथा ।  
+बहून्यदृष्टपूर्वाणि पश्याश्चर्याणि पाण्डव ॥ ६ ॥
 </details>
 </details>
 
@@ -210,6 +238,16 @@ anyone else in the human world. Not only this much,-
 11.6 पश्य behold; आदित्यान् the Adityas; वसून् the Vasus; रुद्रान् the Rudras; अश्विनौ the (two) Asvins; मरुतः the Maruts; तथा also; बहूनि
 many; अदृष्टपूर्वाणि never seen before; पश्य see; आश्चर्याणि wonders;
 भारत O Bharata.Commentary Adityas; Vasus; Rudras and Maruts have already been described in the previous chapter.Not these alone Behold also many other wonders never seen before by you or anybody else in this world.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+See the Ādityas, the Vasus, the Rudras, the two Asvins and the Maruts ; see many wonderful (forms) never seen before, O descendant of Bharata.
+</details>
+
+<details><summary>Telang</summary>
+
+See the Âdityas, Vasus, Rudras, the two Asvins, and Maruts likewise. And O descendant of Bharata! see wonders, in numbers, unseen before.
 </details>
 </details>
 

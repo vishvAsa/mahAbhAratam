@@ -66,6 +66,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Hidimva-vadha Parva continued)
+
+"Vaisampayana said, 'Roused from sleep, those tigers among men, with their mother, beholding the extraordinary beauty of Hidimva, were filled with wonder. And Kunti, gazing at her with wonder at her beauty, addressed her sweetly and gave her every assurance. She asked, 'O thou of the splendour of a daughter of the celestials, whose art thou and who art thou? O thou of the fairest complexion, on what business hast thou come hither and whence hast thou come?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुन्ती समीक्ष्यैनां विस्मिता रूपसम्पदा।  
@@ -96,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou art the deity of these woods or an Apsara, tell me all regarding thyself and also why thou stayest here?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वास्य वनस्य त्वं देवता यदि वाप्सराः।  
@@ -120,6 +132,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon Hidimva replied, 'This extensive forest that thou seest, of the hue of blue cloud, is the abode of a Rakshasa of the name of Hidimva. O handsome lady, know me as the sister of that chief of the Rakshasa. Revered dame, I had been sent by that brother of mine to kill thee with all thy children. But on arriving here at the command of that cruel brother of mine, I beheld thy mighty son. Then, O blessed lady, I was brought under the control of thy son by the deity of love who pervadeth the nature of every being, and I then (mentally) chose that mighty son of thine as my husband.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +189,11 @@ _हिडिम्बा बोली—_ देवि! यह जो नील
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I tried my best to convey you hence, but I could not (because of thy son's opposition).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रूरबुद्धेरहं तस्य वचनादागता त्विह।  
@@ -217,6 +239,11 @@ _हिडिम्बा बोली—_ देवि! यह जो नील
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the cannibal, seeing my delay, came hither to kill all these thy children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वृतो मया भर्ता तव पुत्रो महाबलः।  
@@ -257,6 +284,11 @@ _हिडिम्बा बोली—_ देवि! यह जो नील
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But he hath been dragged hence with force by that mighty and intelligent son of thine--my husband.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन मम कान्तेन तव पुत्रेण धीमता।  
@@ -282,6 +314,11 @@ _हिडिम्बा बोली—_ देवि! यह जो नील
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold now that couple--man and Rakshasa--both endued with great strength and prowess, engaged in combat, grinding each other and filling the whole region with their shouts.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकर्षन्तौ महावेगौ गर्जमानौ परस्परम्।  
@@ -306,6 +343,11 @@ _हिडिम्बा बोली—_ देवि! यह जो नील
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing those words of hers, Yudhishthira suddenly rose up and Arjuna also and Nakula and Sahadeva of great energy and they beheld Bhima and the Rakshasa already engaged in fight, eager to overcome each other and dragging each other with great force, like two lions endued with great might.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +389,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The dust raised by their feet in consequence of that encounter looked like the smoke of a forest-conflagration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथान्योन्यं समाश्लिष्य विकर्षन्तौ पुनः पुनः।  
@@ -366,6 +413,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Covered with that dust their huge bodies resembled two tall cliffs enveloped in mist.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +439,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Arjuna, beholding Bhima rather oppressed in the fight by the Rakshasa, slowly, said with smiles on his lips, 'Fear not, O Bhima of mighty arms!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसेन तदा भीमं क्लिश्यमानं निरीक्ष्य च।  
@@ -406,6 +463,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We (had been asleep and therefore) knew not that thou wast engaged with a terrible Rakshasa and tired in fight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +495,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here do I stand to help thee, let me slay the Rakshasa, and let Nakula and Sahadeva protect our mother.' Hearing him, Bhima said, 'Look on this encounter, O brother, like a stranger. Fear not for the result.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साहाय्येऽस्मि स्थितः पार्थ पातयिष्यामि राक्षसम्।  
@@ -458,6 +525,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having come within the reach of my arms, he shall not escape with life.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदासीनो निरीक्षस्व न कार्यः सम्भ्रमस्त्वया।  
@@ -482,6 +554,11 @@ _भीमसेनने कहा—_ अर्जुन! तटस्थ ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna said, 'What need, O Bhima, for keeping the Rakshasa alive so long? O oppressor of enemies, we are to go hence, and cannot stay here longer. The east is reddening, the morning twilight is about to set in. The Rakshasa became stronger by break of day, therefore, hasten, O Bhima! Play not (with thy victim), but slay the terrible Rakshasa soon. During the two twilights Rakshasas always put forth their powers of deception.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +605,11 @@ _अर्जुनने कहा—_ शत्रुओंका दमन �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Use all the strength of thy arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वरस्व भीम मा क्रीड जहि रक्षो बिभीषणम्।  
@@ -564,6 +646,11 @@ _अर्जुनने कहा—_ शत्रुओंका दमन �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'At this speech of Arjuna, Bhima blazing up with anger, summoned the might that Vayu (his father) puts forth at the time of the universal dissolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेनैवमुक्तस्तु भीमो रोषाज्ज्वलन्निव ।  
@@ -590,6 +677,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And filled with rage, he quickly raised high in the air the Rakshasa's body, blue as the clouds of heaven, and whirled it a hundred times. Then addressing the cannibal, Bhima said, 'O Rakshasa, thy intelligence was given thee in vain, and in vain hast thou grown and thriven on unsanctified flesh. Thou deservest, therefore, an unholy death and I shall reduce thee today to nothing. I shall make this forest blessed today, like one without prickly plants. And, O Rakshasa, thou shalt no longer slay human beings for thy food.' Arjuna at this juncture, said, 'O Bhima, if thou thinkest it a hard task for thee to overcome this Rakshasa in combat, let me render thee help, else, slay him thyself without loss of time. Or, O Vrikodara, let me alone slay the Rakshasa. Thou art tired, and hast almost finished the affair.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +717,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Well dost thou deserve rest.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +772,11 @@ _इसके बाद भीम उस राक्षससे बोले�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words of Arjuna, Bhima was fired with rage and dashing the Rakshasa on the ground with all his might slew him as if he were an animal. The Rakshasa, while dying, sent forth a terrible yell that filled the whole forest, and was deep as the sound of a wet drum.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +848,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the mighty Bhima, holding the body with his hands, bent it double, and breaking it in the middle, greatly gratified his brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मार्यमाणो भीमेन ननाद विपुलं स्वनम्।  
@@ -791,6 +898,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Hidimva slain, they became exceedingly glad and lost no time in offering their congratulations to Bhima, that chastiser of all foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिडिम्बं निहतं दृष्ट्‌वा संहृष्टास्ते तरस्विनः।  
@@ -811,6 +923,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Arjuna worshipping the illustrious Bhima of terrible prowess, addressed him again and said, 'Revered senior, I think there is a town not far off from this forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिपूज्य महात्मानं भीमं भीमपराक्रमम्।  
@@ -830,6 +947,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blest be thou, let us go hence soon, so that Duryodhana may not trace us.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -856,6 +978,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then all those mighty car-warriors, those tigers among men, saying, 'So be it,' proceeded along with their mother, followed by Hidimva, the Rakshasa woman.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

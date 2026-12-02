@@ -67,6 +67,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Having vanquished the Kurus in battle, that one with eyes like those of a bull brought back that profuse cattle wealth of Virata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽमृष्यमाणो वचसाभिमृष्टो  
@@ -96,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while the Dhritarashtra, after their rout, were going away, a large number of Kuru-soldiers issuing out of the deep forest appeared with slow steps before Partha, their hearts afflicted with fear. And they stood before him with joined palms and with hair dishevelled. And fatigued with hunger and thirst, arrived in a foreign land, insensible with terror, and confused in mind, they all bowed down unto the son of Pritha and said,--We are thy slaves.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रेक्ष्य कर्णः परिवर्तमानं  
@@ -124,6 +134,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'Welcome, blessed be ye. Go ye away. Ye have no cause of fear. I will not take the lives of them that are afflicted. Ye have my assurance of protection.
+
+"Vaisampayana continued, 'Hearing these words of assurance, the assembled warriors greeted him with benedictions in praise of his achievements and fame and wishing him long life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +336,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Kauravas were unable to confront Arjuna while after routing the foe he proceeded towards the city of Virata, like an elephant with rent temples.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते शङ्खनादेन कुरुप्रवीराः  
@@ -358,6 +380,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having routed the whole army of the Kuru like a violent wind scattering the clouds, that slayer of foes, Partha, regardfully addressing the prince of Matsya, said, 'It is known to thee alone, O child, that the sons of Pritha are all living with thy father. Do not eulogise them upon entering the city, for then the king of the Matsyas may hide himself in fear. On the other hand, entering the city, do thou proclaim in the presence of thy father that the deed is thy own, saying,--By me hath the army of the Kurus been vanquished and by me have the kine been recovered from the foe!'
+
+"Uttara said, 'The feat thou hast achieved is beyond my power. I do not possess the ability to achieve it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा विसंज्ञेषु च तेषु पार्थः  
@@ -385,6 +414,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall not, however, O Savyasachin, discover thee to my father, as long as thou wilt not tell me to do it.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +455,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having vanquished the hostile army and wrested the whole of the cattle wealth from the Kurus, Jishnu returned again to the cemetery and having approached the same Sami tree stood there with body mangled by the arrows of the enemy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रश्मीन् समुत्सृज्य ततो महात्मा  
@@ -444,6 +483,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that terrible monkey blazing like fire ascended into the sky with those other creatures in the flag-staff.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +537,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the illusion created (by Viswakarma) melted away and Uttara's own banner bearing the device of a lion was set up on the car again.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनो भीष्ममपास्य युद्धे  
@@ -522,6 +571,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having replaced the arrows and quivers of those foremost of the Kuru princes, and also that other weapon the (Gandiva) which enhances the fierceness of a battle, the illustrious prince of Matsya set out for the city with a glad heart, having Kiritin as his charioteer. And having achieved an exceedingly mighty feat and slain the foe, Partha also, that slayer of foes, binding his hair into a braid as before, took the reins from Uttara's hands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +643,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that illustrious hero entered the city of Virata, with a cheerful heart rehabilitating himself as Vrihannala, the car-driver of Uttara.'
+
+"Vaisampayana continued, 'When all the Kauravas utterly routed and vanquished, set out in a dejected mood for Hastinapura, Falguna, on his way back, addressed Uttara, saying, 'O prince, O hero of mighty arms, seeing the kine escorted in advance of us by the cowherds, we shall enter Virata's metropolis in the afternoon, having tended the steeds with drink and a bath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -663,6 +724,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the cowherds, despatched by thee, speedily repair to the city with the good news and proclaim thy victory.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् भीष्मवाक्यं हितमीक्ष्य सर्वे  
@@ -688,6 +754,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Agreeable to Arjuna's words, Uttara speedily ordered the messengers, saying, 'Go ye and proclaim the king's victory.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -761,6 +832,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The foe hath been routed, and the kine have been recovered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आमन्त्र्य वीरांश्च तथैव मान्यान्  
@@ -797,6 +873,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Matsya and the Bharata princes having thus consulted together re-approached the same Sami tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -836,6 +917,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And gratified with the victory they had won, and arrived at the foot of the Sami tree, they wore on their persons and took up on their car the ornaments and robes they had left there. And having vanquished the whole hostile army and recovered the whole of the wealth from the Kurus, the heroic son of Virata returned to the city with Vrihannala as his car-driver.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

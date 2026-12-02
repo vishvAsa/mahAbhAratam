@@ -81,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Having said so unto all the Kurus, Bhishma, the son of Santanu, remained silent for sometime, O chastiser of foes He then held forth his life-breaths successively in those parts of his body which are indicated in Yoga. The life-breaths of that high-souled one, restrained duly, then rose up. Those parts of the body of Santanu's son, in consequence of the adoption, of Yoga, from which the life-breaths went up, became soreless one after another. In the midst of those high-souled persons, including those great Rishis with Vyasa at their head, the sight seemed to be a strange one, O king. Within a short time, the entire body of Bhishma became shaftless and soreless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमाश्चर्यमासीच्च मध्ये तेषां महात्मनाम्।  
@@ -108,6 +113,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding it, all those distinguished personages with Vasudeva at their head, and all the ascetics with Vyasa, became filled with wonder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -167,6 +177,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The life-breaths, restrained and unable to escape through any of the outlets, at last pierced through the crown of the head and proceeded upwards to heaven. The celestial kettle-drums began to play and floral showers were rained down. The Siddhas and regenerate Rishis, filled with delight, exclaimed, 'Excellent, Excellent!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदुन्दुभिनादश्च पुष्पवर्षैः सहाभवत् ॥ ७ ॥  
@@ -192,6 +207,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'The life-breaths of Bhishma, piercing through the crown of his head, shot up through the welkin like a large meteor and soon became invisible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +239,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even thus, O great king, did Santanu's son, that pillar of Bharata's race, united himself with eternity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स राजशार्दूल नृपः शान्तनवस्तदा ॥ ९ ॥  
@@ -245,6 +270,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the high-souled Pandavas and Vidura, taking a large quantity of wood and diverse kinds of fragrant scents, made a funeral pyre. Yuyutsu and others stood as spectators of the preparations.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +305,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Yudhishthira and the high-souled Vidura wrapped Bhishma's body with silken cloth and floral garlands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरश्च गाङ्गेयं विदुरश्च महामतिः।  
@@ -301,6 +336,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yuyutsu held an excellent umbrella, over it Bhimasena and Arjuna both held in their hands a couple of yak-tails of pure white.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धारयामास तस्याथ युयुत्सुश्छत्रमुत्तमम् ।  
@@ -321,6 +361,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The two sons of Madri held two head-gears in their hands. Yudhishthira and Dhritarashtra stood at the feet of the lord of the Kurus, taking up palmyra fans, stood around the body and began to fan it softly. The Pitri sacrifice of the high-souled Bhishma was then duly performed. Many libations were poured upon the sacred fire. The singers of Samans sang many Samans.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +402,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then covering the body of Ganga's son with sandal wood and black aloe and the bark wood, other fragrant fuel, and setting fire to the same, the Kurus with Dhritarashtra and others, stood on the right sight of the funeral pyre.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +446,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those foremost ones of Kuru's race, having thus cremated the body of the son of Ganga, proceeded to the sacred Bhagirathi, accompanied by the Rishis. They were followed by Vyasa, by Narada, by Asita, by Krishna, by the ladies of the Bharata race, as also by such of the citizens of Hastinapore as had come to the place. All of them, arrived at the sacred river, duly offered oblation of water unto the high-souled son of Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्कृत्य च कुरुश्रेष्ठं गाङ्गेयं कुरुसत्तमाः ॥ १८ ॥  
@@ -433,6 +488,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The goddess Bhagirathi, after those oblations of water had been offered by them unto her son, rose up from the stream, weeping and distracted by sorrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भागीरथी देवी तनयस्योदके कृते ॥ २१ ॥  
@@ -467,6 +527,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the midst of her lamentations, she addressed the Kurus, 'Ye sinless ones, listen to me as I say unto you all that occurred (with respect to my son). Possessed of royal conduct and disposition, and endued with wisdom and high birth, my son was the benefactor of all the seniors of his race. He was devoted to his sire and was of high vows. He could not be vanquished by even Rama of Jamadagni's race with his celestial weapons of great energy. Alas, that hero has been slain by Sikhandin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कर्ता कुरुवृद्धानां पितृभक्तो महाव्रतः।  
@@ -494,6 +559,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye kings, without doubt, my heart is made of adamant, for it does not break even at the disappearance of that son from my sight!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्मसारमयं नूनं हृदयं मम पार्थिवाः ॥ २५ ॥  
@@ -519,6 +589,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the Self choice at Kasi, he vanquished on a single car the assembled Kshatriyas and ravished the three princesses (for his step-brother Vichitravirya)!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +621,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was no one on earth that equalled him in might.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य नास्ति बले तुल्यः पृथिव्यामपि कश्चन ॥ २७ ॥  
@@ -571,6 +651,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, my heart does not break upon hearing the slaughter of that son of mine by Sikhandin!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +709,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The puissant Krishna, hearing the goddess of the great river indulging in these lamentations consoled her with many soothing words. Krishna said, 'O amiable one, be comforted. Do not yield to grief, O thou of beautiful features! Without doubt, thy son has gone to the highest region of felicity!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाश्वसिहि भद्रे त्वं मा शुचः शुभदर्शने ॥ ३० ॥  
@@ -649,6 +739,13 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He was one of the Vasus of great energy. Through a curse, O thou of beautiful features, he had to take birth among men.
+
+It behoveth thee not to grieve for him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -681,6 +778,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Agreeably to Kshatriya duties, he was slain by Dhananjaya on the field of battle while engaged in battle. He has not been slain, O goddess, by Sikhandin. The very chief of the celestials himself could not slay Bhishma in battle when he stood with stretched bow in hand. O thou of beautiful face, thy son has, in felicity, gone to heaven. All the gods assembled together could not slay him in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एष क्षत्रधर्मेण अयुध्यत रणाजिरे ॥ ३२ ॥  
@@ -712,6 +814,13 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not, therefore, O goddess Ganga, grieve for that son of Kuru's race. He was one of the Vasus, O goddess! Thy son has gone to heaven. Let the fever of thy heart be dispelled.'
+
+"Vaisampayana continued, 'That foremost of all rivers, thus addressed by Krishna and Vyasa, cast off her grief, O great king, and became restored to equanimity. All the kings there present, headed by Krishna, O monarch, having honoured that goddess duly, received her permission to depart from her banks.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -747,6 +856,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The end of Anusasana Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

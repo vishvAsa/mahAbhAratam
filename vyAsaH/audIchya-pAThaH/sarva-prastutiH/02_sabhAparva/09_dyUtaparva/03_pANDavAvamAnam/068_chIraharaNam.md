@@ -58,6 +58,11 @@ title_full = "068 भीमसेनका क्रोध एवं अर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhima said,--'O Yudhishthira, gamblers have in their houses many women of loose character. They do not yet stake those women having kindness for them even.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्ति गेहे बन्धक्यः कितवानां युधिष्ठिर।  
@@ -80,6 +85,11 @@ _भीमसेन बोले—_ भैया युधिष्ठिर! �
 
 भवन्तीति ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भवन्ति वेश्या वर्धक्य इत्यत्र स्वगृह एव निवेशनयोग्या दास्यो वेश्याः । बहूनां पुरुषाणां स्वयोनिं विक्रीय स्वप्रभोर्धनं वर्धयन्त्यो वाराङ्गना वर्धक्यः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -91,6 +101,11 @@ _भीमसेन बोले—_ भैया युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever wealth and other excellent articles the king of Kasi gave, whatever, gems, animals, wealth, coats of mail and weapons that other kings of the earth gave, our kingdom, thyself and ourselves, have all been won by the foes. At all this my wrath was not excited for thou art our lord.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -113,6 +128,11 @@ _भीमसेन बोले—_ भैया युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This, however, I regard as a highly improper act--this act of staking Draupadi. This innocent girl deserveth not this treatment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +160,11 @@ _भीमसेन बोले—_ भैया युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having obtained the Pandavas as her lords, it is for thee alone that she is being thus persecuted by the low, despicable, cruel, and mean-minded Kauravas. It is for her sake, O king, that my anger falleth on thee. I shall burn those hands of thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा ह्यनर्हती बाला पाण्डवान् प्राप्य कौरवैः।  
@@ -159,6 +184,11 @@ _भीमसेन बोले—_ भैया युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sahadeva, bring some fire."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +226,11 @@ _भीमसेन बोले—_ भैया युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Arjuna hearing this, said,--'Thou hast never, O Bhimasena, before this uttered such words as these. Assuredly thy high morality hath been destroyed by these cruel foes. Thou shouldst not fulfil the wishes of the enemy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पुरा भीमसेन त्वमीदृशीर्वदिता गिरः।  
@@ -216,6 +251,11 @@ _अर्जुन बोले—_ भैया भीमसेन! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Practise thou the highest morality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न सकामाः परे कार्या धर्ममेवाचरोत्तमम्।  
@@ -232,6 +272,11 @@ _अर्जुन बोले—_ भैया भीमसेन! तुम�
 न सकामाः परो कार्या धर्ममेवाचरोत्तमम्।  
 भ्रातरं धार्मिकं ज्येष्ठं कोऽतिवर्तितुमर्हति॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न सकामा इत्यत्र समानकामाः सकामाः । धर्मराजं पराभावयितुं शत्रवः कामयन्ते, त्वमपि तद्वन्न कामयेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -241,6 +286,11 @@ _अर्जुन बोले—_ भैया भीमसेन! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whom doth it behave to transgress his virtuous eldest brother? The king was summoned by the foe, and remembering the usage of the Kshatriyas, he played at dice against his will. That is certainly conducive to our great fame.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +322,11 @@ _अर्जुन बोले—_ भैया भीमसेन! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Bhima said,--'If I had not known, O Dhananjaya, that the king had acted according to Kshatriya usage, then I would have, taking his hands together by sheer force, burnt them in a blazing fire."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्मिन् कृतं विद्यां यदि नाहं धनंजय।  
@@ -287,6 +342,11 @@ _भीमसेनने कहा—_ अर्जुन! यदि मैं 
 
 एवमिति । एवं त्वदुक्तप्रकारेण अस्मिन् प्रस्तुते विषये कृतं कुशलं धर्मपालनाख्यं यदि न विद्यां न जानीयां तर्हि बाहू दहेयमेव । यतो जानाम्यतो न दहामीत्यर्थः ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एवमस्मिन् कृत इत्यत्र एवं दृश्यमानप्रकारेण कृते धर्मराजेन कृते सति अस्मिन् धर्मराजे विद्यां धर्मबुद्धिं यदि भवानाह स्म, तर्हि तव च तस्य च सहितौ बाहू अग्नौ प्रक्षिपेयमिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -301,6 +361,11 @@ _भीमसेनने कहा—_ अर्जुन! यदि मैं 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Beholding the Pandavas thus distressed and the princess of Panchala also thus afflicted, Vikarna the son of Dhritarashtra said--'Ye kings, answer ye the question that hath been asked by Yajnaseni.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +387,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If we do not judge a matter referred to us, all of us will assuredly have to go to hell without delay.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याज्ञसेन्या यदुक्तं तद् वाक्यं विब्रूत पार्थिवाः।  
@@ -341,6 +411,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How is that Bhishma and Dhritarashtra, both of whom are the oldest of the Kurus, as also the high-souled Vidura, do not say anything!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +437,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Bharadwaja who is the preceptor of us, as also Kripa, is here. Why do not these best of regenerate ones answer the question?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भारद्वाजश्च सर्वेषामाचार्यः कृप एव च।  
@@ -381,6 +461,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let also those other kings assembled here from all directions answer according to their judgment this question, leaving aside all motives of gain and anger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +524,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye kings, answer ye the question that hath been asked by this blessed daughter of king Drupada, and declare after reflection on which side each of ye is.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स बहुशः सर्वानुक्तवांस्तान् सभासदः।  
@@ -459,6 +549,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus did Vikarna repeatedly appeal to those that were in that assembly. But those kings answered him not one word, good or ill. And Vikarna having repeatedly appealed to all the kings began to rub his hands and sigh like a snake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्त्वा सकृत्‌ तथा सर्वान् विकर्णः पृथिवीपतीन्।  
@@ -478,6 +573,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at last the prince said--'Ye kings of the earth, ye Kauravas, whether ye answer this question or not, I will say what I regard as just and proper. Ye foremost of men, it hath been said that hunting, drinking, gambling, and too much enjoyment of women, are the four vices of kings. The man, that is addicted to these, liveth forsaking virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +636,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And people do not regard the acts done by a person who is thus improperly engaged, as of any authority.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेषु हि नरः सक्तो धर्ममुत्सृज्य वर्तते।  
@@ -560,6 +665,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This son of Pandu, while deeply engaged in one of these vicious acts, urged thereto by deceitful gamblers, made Draupadi a stake. The innocent Draupadi is, besides, the common wife of all the sons of Pandu. And the king, having first lost himself offered her as a stake. And Suvala himself desirous of a stake, indeed prevailed upon the king to stake this Krishna. Reflecting upon all these circumstances, I regard Draupadi as not won."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,6 +721,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing these words, a loud uproar rose from among those present in that assembly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं च कीर्तिता कृष्णा सौबलेन पणार्थिना।  
@@ -635,6 +750,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they all applauded Vikarna and censured the son of Suvala. And at that sound, the son of Radha, deprived of his senses by anger, waving his well-shaped arms, said these words,--'O Vikarna, many opposite and inconsistent conditions are noticeable in this assembly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +807,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like fire produced from a faggot, consuming the faggot itself, this thy ire will consume thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृश्यन्ते वै विकर्णेह वैकृतानि बहून्यपि।  
@@ -702,6 +827,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 
 वैकृतानि विपरीतानि ॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अरणीप्रज इत्यत्र प्रकर्षेण जातः प्रजः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -713,6 +843,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These personages here, though urged by Krishna, have not uttered a word.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -726,6 +861,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 
 रोग यद्यपि शरीरमें ही पलता है, तथापि वह शरीरके ही बलका नाश करता है। पशु घासको ही चरते हैं, फिर भी उसे पैरोंसे कुचल डालते हैं। उसी प्रकार कुरुकुलमें उत्पन्न होकर भी तुम अपने ही पक्षको हानि पहुँचाना चाहते हो। विकर्ण! द्रोण, भीष्म, कृप, अश्वत्थामा, महाबुद्धिमान् विदुर, धृतराष्ट्र तथा गान्धारी—ये तुमसे अधिक बुद्धिमान् हैं।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तृणानि पशव इत्यत्र तृणानि स्वास्तरणतृणानि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -735,6 +875,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They all regard the daughter of Drupada to have been properly won.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -762,6 +907,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou alone, O son of Dhritarashtra in consequence of thy immature years, art bursting with wrath, for though but a boy thou speakest in the assembly as if thou wert old.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं तु केवलबाल्येन धार्तराष्ट्र विदीर्यसे।  
@@ -786,6 +936,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O younger brother of Duryodhana, thou dost not know what morality truly is, for thou sayest like a fool that this Krishna who hath been (justly) won as not won at all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -813,6 +968,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Dhritarashtra, how dost thou regard Krishna as not won, when the eldest of the Pandavas before this assembly staked all his possessions?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं ह्यविजितां कृष्णां मन्यसे धृतराष्ट्रज।  
@@ -832,6 +992,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull of the Bharata race, Draupadi is included in all the possessions (of Yudhishthira). Therefore, why regardest thou Krishna who hath been justly won as not won?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -855,6 +1020,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Draupadi had been mentioned (by Suvala) and approved of as a stake by the Pandavas. For what reason then dost thou yet regard her as not won?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीर्तिता द्रौपदी वाचा अनुज्ञाता च पाण्डवैः।  
@@ -874,6 +1044,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, if thou thinkest that bringing her hither attired in a single piece of cloth, is an action of impropriety, listen to certain excellent reasons I will give.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -897,6 +1072,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of the Kuru race, the gods have ordained only one husband for one woman. This Draupadi, however, hath many husbands. Therefore, certain it is that she is an unchaste woman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको भर्ता स्त्रिया देवैर्विहितः कुरुनन्दन।  
@@ -919,6 +1099,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To bring her, therefore, into this assembly attired though she be in one piece of cloth--even to uncover her is not at all an act that may cause surprise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चैषां द्रविणं किंचिद् या चैषा ये च पाण्डवाः।  
@@ -938,6 +1123,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever wealth the Pandavas had--she herself and these Pandavas themselves,--have all been justly won by the son of Suvala. O Dussasana, this Vikarna speaking words of (apparent) wisdom is but a boy. Take off the robes of the Pandavas as also the attire of Draupadi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -964,6 +1154,11 @@ _कर्णने कहा—_ विकर्ण! इस जगत्‌म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words the Pandavas, O Bharata, took of their upper garments and throwing them down sat in that assembly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा पाण्डवाः सर्वे स्वानि वासांसि भारत।  
@@ -988,6 +1183,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Dussasana, O king, forcibly seizing Draupadi's attire before the eyes of all, began to drag it off her person."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1095,6 +1295,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"When the attire of Draupadi was being thus dragged, the thought of Hari, (And she herself cried aloud, saying), 'O Govinda, O thou who dwellest in Dwaraka, O Krishna, O thou who art fond of cow-herdesses (of Vrindavana). O Kesava, seest thou not that the Kauravas are humiliating me. O Lord, O husband of Lakshmi, O Lord of Vraja (Vrindavana), O destroyer of all afflictions, O Janarddana, rescue me who am sinking in the Kaurava Ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोविन्द द्वारकावासिन् कृष्ण गोपीजनप्रिय ॥ ४१ ॥  
@@ -1135,6 +1340,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Krishna, O Krishna, O thou great yogin, thou soul of the universe, Thou creator of all things, O Govinda, save me who am distressed,--who am losing my senses in the midst of the Kurus.' Thus did that afflicted lady resplendent still in her beauty, O king covering her face cried aloud, thinking of Krishna, of Hari, of the lord of the three worlds. Hearing the words of Draupadi, Krishna was deeply moved. And leaving his seat, the benevolent one from compassion, arrived there on foot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1191,6 +1401,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while Yajnaseni was crying aloud to Krishna, also called Vishnu and Hari and Nara for protection, the illustrious Dharma, remaining unseen, covered her with excellent clothes of many hues.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1279,6 +1494,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O monarch as the attire of Draupadi was being dragged, after one was taken off, another of the same kind, appeared covering her. And thus did it continue till many clothes were seen. And, O exalted on, owing to the protection of Dharma, hundreds upon hundreds of robes of many hues came off Draupadi's person. And there arose then a deep uproar of many many voices. And the kings present in that assembly beholding that most extraordinary of all sights in the world, began to applaud Draupadi and censure the son of Dhritarashtra. And Bhima then, squeezing his hands, with lips quivering in rage, swore in the midst of all those kings a terrible oath in a loud voice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हलहलाशब्दस्तत्रासीद् घोरदर्शनः ।  
@@ -1321,6 +1541,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And Bhima said,--Hear these words of mine, ye Kshatriyas of the world. Words such as these were never before uttered by other men, nor will anybody in the future ever utter them. Ye lords of earth, if having spoken these words I do not accomplish them hereafter, let me not obtain the region of my deceased ancestors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं मे वाक्यमादध्वं क्षत्रिया लोकवासिनः।  
@@ -1342,6 +1567,11 @@ _भीमसेनने कहा—_ देश-देशान्तरके
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tearing open in battle, by sheer force, the breast of this wretch, this wicked-minded scoundrel of the Bharata race, if I do not drink his life-blood, let me not obtain the region of my ancestors."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1370,6 +1600,11 @@ _भीमसेनने कहा—_ देश-देशान्तरके
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Hearing these terrible words of Bhima that made the down of the auditors to stand on end, everybody present there applauded him and censured the son of Dhritarashtra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य ते तद् वचः श्रुत्वा रौद्रं लोमप्रहर्षणम्।  
@@ -1395,6 +1630,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when a mass of clothes had been gathered in that assembly, all dragged from the person of Draupadi, Dussasana, tired and ashamed, sat down.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1422,6 +1662,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding the sons of Kunti in that state, the persons--those gods among men--that were in that assembly all uttered the word 'Fie!'(on the son of Dhritarashtra). And the united voices of all became so loud that they made the down of anybody who heard them stand on end. And all the honest men that were in that assembly began to say,--'Alas! the Kauravas answer not the question that hath been put to them by Draupadi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिक्शब्दस्तु ततस्तत्र समभूल्लोमहर्षणः ।  
@@ -1441,6 +1686,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all censuring Dhritarashtra together, made a loud clamour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1467,6 +1717,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vidura, that master of the science of morality, waving his hands and silencing every one, spake these words;--'Ye that are in this assembly, Draupadi having put her question is weeping helplessly. Ye are not answering her. Virtue and morality are being persecuted by such conduct. An afflicted person approacheth an assembly of good men, like one that is being consumed by fire. They that are in the assembly quench that fire and cool him by means of truth and morality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1498,6 +1753,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The afflicted person asketh the assembly about his rights, as sanctioned by morality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1551,6 +1811,11 @@ _विदुरजी बोले—_ इस सभामें पधार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that are in the assembly should, unmoved by interest and anger, answer the question.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मप्रश्नमतो ब्रूयादार्यः सत्येन मानवः।  
@@ -1570,6 +1835,11 @@ _विदुरजी बोले—_ इस सभामें पधार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye kings, Vikarna hath answered the question, according to his own knowledge and judgment. Ye should also answer it as ye think proper. Knowing the rules of morality, and having attended an assembly, he that doth not answer a query that is put, incurreth half the demerit that attacheth to a lie.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1616,6 +1886,11 @@ _विदुरजी बोले—_ इस सभामें पधार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, on the other hand, who, knowing the rules of morality and having joined an assembly answereth falsely, assuredly incurreth the sin of a lie.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः पुनर्वितथं ब्रूयाद् धर्मदर्शी सभां गतः।  
@@ -1642,6 +1917,13 @@ _विदुरजी बोले—_ इस सभामें पधार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The learned quote as an example in this connection the old history of Prahlada and the son of Angirasa.
+
+"There was of old a chief of the Daityas of the name Prahlada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -1667,6 +1949,13 @@ _विदुरजी बोले—_ इस सभामें पधार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He had a son named Virochana. And Virochana, for the sake of obtaining a bride, quarrelled with Sudhanwan, the son of Angiras. It hath been heard by us that they mutually wagered their lives, saying--I am superior,--I am superior,--for the sake of obtaining a bride. And after they had thus quarrelled with each other, they both made Prahlada the arbitrator to decide between them. And they asked him, saying;--Who amongst us is superior (to the other)? Answer this question. Speak not falsely. Frightened at this quarrel, Prahlada cast his eyes upon Sudhanwan. And Sudhanwan in rage, burning like unto the mace of Yama, told him,--If thou answerest falsely, or dost not answer at all thy head will then be split into a hundred pieces by the wielder of the thunderbolt with that bolt of his.--Thus addressed by Sudhanwan, the Daitya, trembling like a leaf of the fig tree, went to Kasyapa of great energy, for taking counsel with him. And Prahlada said,--'Thou art, O illustrious and exalted one, fully conversant with the rules of morality that should guide both the gods and the Asuras and the Brahmanas as well. Here, however, is a situation of great difficulty in respect of duty. Tell me, I ask thee, what regions are obtainable by them who upon being asked a question, answer it not, or answer it falsely. Kasyapa thus asked answered.--'He that knoweth, but answereth not a question from temptation, anger or fear, casteth upon himself a thousand nooses of Varuna. And the person who, cited as a witness with respect to any matter of ocular or auricular knowledge, speaketh carelessly, casteth a thousand nooses of Varuna upon his own person. On the completion of one full year, one such noose is loosened. Therefore, he that knoweth, should speak the truth without concealment. If virtue, pierced by sin, repaireth to an assembly (for aid), it is the duty of every body in the assembly to take off the dart, otherwise they themselves would be pierced with it. In an assembly where a truly censurable act is not rebuked, half the demerit of that act attacheth to the head of that assembly, a fourth to the person acting censurably and a fourth unto those others that are there. In that assembly, on the other hand, when he that deserveth censure is rebuked, the head of the assembly becometh freed from all sins, and the other members also incur none. It is only the perpetrator himself of the act that becometh responsible for it. O Prahlada, they who answer falsely those that ask them about morality destroy the meritorious acts of their seven upper and seven lower generations. The grief of one who hath lost all his wealth, of one who hath lost a son, of one who is in debt, of one who is separated from his companions, of a woman who hath lost her husband, of one that hath lost his all in consequence of the king's demand, of a woman who is sterile, of one who hath been devoured by a tiger (during his last struggles in the tiger's claws), of one who is a co-wife, and of one who hath been deprived of his property by false witnesses, have been said by the gods to be uniform in degree. These different sorts of grief are his who speaketh false. A person becometh a witness in consequence of his having seen, heard, and understood a thing. Therefore, a witness should always tell the truth. A truth-telling witness never loseth his religious merits and earthly possessions also.' Hearing these words of Kasyapa, Prahlada told his son, "Sudhanwan is superior to thee, as indeed, (his father) Angiras is superior to me. The mother also of Sudhanwan is superior to thy mother. Therefore, O Virochana, this Sudhanwan is now the lord of the life." At these words of Prahlada, Sudhanwan said, "Since unmoved by affection for thy child, thou hast adhered to virtue, I command, let this son of thine live for a hundred years."
+
+"Vidura continued,--Let all the persons, therefore, present in this assembly hearing these high truths of morality, reflect upon what should be the answer to the question asked by Draupadi".
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रह्लादो नाम दैत्येन्द्रस्तस्य पुत्रो विरोचनः।  
@@ -1686,6 +1975,11 @@ _विदुरजी बोले—_ इस सभामें पधार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"The kings that were there hearing these words of Vidura, answered not a word, yet Karna alone spoke unto Dussasana, telling him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1711,6 +2005,11 @@ _विदुरजी बोले—_ इस सभामें पधार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Take away this serving-woman Krishna into the inner apartments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1747,6 +2046,11 @@ _विदुरजी बोले—_ इस सभामें पधार�
 
 विवदनात् मृषावादात् ब्रह्मदण्डः ब्रह्मणा निर्मितः कालदण्डः ब्रह्मशाप इत्यपि केचित् ॥६९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स वै विवदनात् इत्यत्र विवदनात् विरुद्धस्य कथनात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1773,6 +2077,11 @@ _विदुरजी बोले—_ इस सभामें पधार�
 यदि वै वक्ष्यसि मृषा प्रह्लादाथ न वक्ष्यसि।  
 शतघा ते शिरो वज्री वज्रेण प्रहरिष्यति॥७०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यदि वै वक्ष्यसि इत्यत्र न वक्ष्यसि सत्यं न वक्ष्यसि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1783,6 +2092,17 @@ _विदुरजी बोले—_ इस सभामें पधार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thereupon Dussasana began to drag before all the spectators the helpless and modest Draupadi, trembling and crying piteously unto the Pandavas her lords."
+
+Draupadi said,--'Wait a little, thou worst of men, thou wicked-minded Dussasana. I have an act to perform--a high duty that hath not been performed by me yet. Dragged forcibly by this wretch's strong arms, I was deprived of my senses. I salute these reverend seniors in this assembly of the Kurus. That I could not do this before cannot be my fault.'"
+
+Vaisampayana said,--"Dragged with greater force than before, the afflicted and helpless Draupadi, undeserving of such treatment, falling down upon the ground, thus wept in that assembly of the Kurus,--
+
+"'Alas, only once before, on the occasion of the Swayamvara, I was beheld by the assembled kings in the amphitheatre, and never even once beheld afterwards. I am to-day brought before this assembly. She whom even the winds and the sun had seen never before in her palace is to-day before this assembly and exposed to the gaze of the crowd. Alas, she whom the sons of Pandu could not, while in her palace, suffer to be touched even by the wind, is to-day suffered by the Pandavas to be seized and dragged by this wretch. Alas, these Kauravas also suffer their daughter-in-law, so unworthy of such treatment, to be thus afflicted before them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1836,6 +2156,11 @@ _प्रह्लाद बोले—_ महाभाग! आप देव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seemeth that the times are out of joint.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो वै प्रश्नं न विब्रूयाद् वितथं चैव निर्दिशेत्।  
@@ -1886,6 +2211,11 @@ _कश्यपजीने कहा—_ जो जानते हुए भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What can be more distressing to me, than that though high-born and chaste, I should yet be compelled to enter this public court?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साक्षी वा विब्रुवन् साक्ष्यं गोकर्णशिथिलश्चरन्।  
@@ -1906,6 +2236,12 @@ _कश्यपजीने कहा—_ जो जानते हुए भ�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 गोकर्णशिथिलः उभयपक्षस्पर्शी प्रतिमुञ्चति क्षिपति ॥७५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+साक्षी च विब्रुवन् इत्यत्र साक्ष्यं साक्षिसम्बन्धिवचनं विब्रुवन् विपरीततया वदन् । गोकर्णशिथिलं चरन् इत्यत्र गोकर्णशिथिलं गौः आर्तानां प्रश्नवाक् कर्णात् श्रोत्रात् शिथिला विस्रंसिता यथा भवति तथा चरन् आचरन्, औद्धत्यात्तत्प्रश्नवाक्यमेवाशृण्वन्नित्यर्थः । यद्वा गोकर्णशिथिलं गोः प्रष्टुर्वचनस्य कर्णः कर्णनामाकर्णनं तस्मिन्  
+जातेऽपि शिथिलः प्रत्युत्तराच्छिथिलो भ्रंशितो यथा भवति तथा चरन् आचरन्, पृष्टः प्रत्युत्तरमवदन्नित्यर्थः । १ऽयो हि प्रश्नं न विब्रूयाद्वितथं वाऽपि निर्दिशत्ऽ इति प्रागपि अवचनविपरीतवचनयोरुक्तत्वादत्राप्यमेवार्थः ।
 </details>
 </details>
 
@@ -1948,6 +2284,11 @@ _कश्यपजीने कहा—_ जो जानते हुए भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Where is that virtue for which these kings were noted?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्धो धर्मो ह्यधर्मेण सभां यत्रोपपद्यते।  
@@ -1962,6 +2303,11 @@ _कश्यपजीने कहा—_ जो जानते हुए भ�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 धर्मोऽधर्मेण विद्धः । द्वयोर्विवदतोरेकः । स्वयं मिथ्यावादी सन्नितरं धर्मिष्ठं मिथ्यावादीति वदति सोऽयमधर्मेण धर्मस्य वेधः। तत्र अवचनात् मिथ्यावचनात्सन्दिग्धवचनाद्वा ये धर्मशल्यं न निकृन्तन्ति न छिन्दन्ति त एव तेनाधर्मेण विद्धा भवन्ति ॥७७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न चास्य शल्यम् इत्यत्र अस्य धर्मस्य । विद्धाः पापविद्धाः ।
 </details>
 </details>
 
@@ -1998,6 +2344,11 @@ _कश्यपजीने कहा—_ जो जानते हुए भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been heard that the kings of ancient days never brought their wedded wives into the public court.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेना भवति श्रेष्ठो मुच्यन्ते च सभासदः।  
@@ -2008,6 +2359,11 @@ _कश्यपजीने कहा—_ जो जानते हुए भ�
 
 जिस सभामें निन्दाके योग्य मनुष्यकी निन्दा की जाती है, वहाँ सभापति निष्पाप हो जाता है, सभासद भी पापसे मुक्त हो जाते हैं और सारा पाप करनेवालेको ही लगता है॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एनो गच्छति इत्यत्र कर्तारं निन्दाहॅप्राचीनपापकर्तारं निन्द्यं एनः निन्दकानां श्रेष्ठादीनां एनः पापम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2017,6 +2373,11 @@ _कश्यपजीने कहा—_ जो जानते हुए भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, that eternal usage hath disappeared from among the Kauravas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2047,6 +2408,11 @@ _कश्यपजीने कहा—_ जो जानते हुए भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Else, how is it that the chaste wife of the Pandavas, the sister of Prishata's son, the friend of Vasudeva, is brought before this assembly? Ye Kauravas, I am the wedded wife of king Yudhishthira the just, hailing from the same dynasty to which the King belonged. Tell me now if I am a serving-maid or otherwise. I will cheerfully accept your answer. This mean wretch, this destroyer of the name of the Kurus, is afflicting me hard.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृतस्वस्य हि यद् दुःखं हतपुत्रस्य चैव यत्।  
@@ -2076,6 +2442,13 @@ _कश्यपजीने कहा—_ जो जानते हुए भ�
 
 अध्यूढायाः कृतसपत्नीकायाः ॥८३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वार्थाद्भ्रष्टस्य इत्यत्र स्वार्थात् स्वारब्धप्रयोजनात् ।
+
+अध्यूढाः अधिकया सपत्न्या सह ऊढाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2086,6 +2459,13 @@ _कश्यपजीने कहा—_ जो जानते हुए भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye Kauravas, I cannot bear it any longer. Ye kings, I desire ye to answer whether ye regard me as won or unwon. I will accept your verdict whatever it be.'
+
+"Hearing these words, Bhishma answered, I have already said, O blessed one that the course of morality is subtle. Even the illustrious wise in this world fail to understand it always. What in this world a strong man calls morality is regarded as such by others, however otherwise it may really be; but what a weak man calls morality is scarcely regarded as such even if it be the highest morality. From the importance of the issue involved, from its intricacy and subtlety, I am unable to answer with certitude the question thou hast asked. However, it is certain that as all the Kurus have become the slaves of covetousness and folly, the destruction of this our race will happen on no distant date. O blessed one, the family into which thou hast been admitted as a daughter-in-law, is such that those who are born in it, however much they might be afflicted by calamities, never deviate from the paths of virtue and morality. O Princess of Panchala, this conduct of thine also, viz. that though sunk in distress, thou still easiest thy eyes on virtue and morality, is assuredly worthy of thee. These persons, Drona and others, of mature years and conversant with morality, sit heads downwards like men that are dead, with bodies from which life hath departed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2108,6 +2488,11 @@ _कश्यपजीने कहा—_ जो जानते हुए भ�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 समक्षेति साक्षाद्दर्शनाद्वा आप्तवाक्याद्वाऽधिगतस्यार्थस्य धारणात्साक्षीत्यर्थः ॥८४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समक्षं दर्शनात् इत्यत्र इति समक्षं दर्शनं यथा, तथा श्रवणात्, धारणात् पत्रशिलादिषु शासनरूपेण धारणात् ।
 </details>
 </details>
 
@@ -2175,6 +2560,11 @@ _कश्यपजीने कहा—_ जो जानते हुए भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seemeth to me, however, that Yudhishthira is an authority on this question.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रस्नेहं परित्यज्य यस्त्वं धर्मे व्यवस्थितः।  
@@ -2217,6 +2607,11 @@ _सुधन्वाने कहा—_ दैत्यराज! तुम �
 
 _विदुरजी कहते हैं—_ सभासदो! इस प्रकार इस उत्तम धर्ममय प्रसंगको सुनकर आप सब लोग द्रौपदीके प्रश्नके अनुसार यह बतावें कि उसके सम्बन्धमें आपकी क्या मान्यता है?॥८८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मन्यध्वं तत्र इत्यत्र तत्र कृष्णायाः प्रश्ने ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -2231,6 +2626,11 @@ _विदुरजी कहते हैं—_ सभासदो! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth him to declare whether thou art won or not won."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

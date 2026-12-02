@@ -33,6 +33,13 @@ title_full = "002 वेदव्यासजीके द्वारा सं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"Seeing then the two armies (standing) on the east and the west for the fierce battle that was impending, the holy Rishi Vyasa, the son of Satyavati, that foremost of all persons acquainted with the Vedas, that grandsire of the Bharatas, conversant with the past, the present, and the future, and beholding everything as if it were present before his eyes, said these words in private unto the royal son of Vichitravirya who was then distressed and giving way to sorrow, reflecting on the evil policy of his sons.
+
+"Vyasa said,--'O king, thy sons and the other monarchs have their hour arrived. Mustered in battle they will kill one another. O Bharata, their hour having come, they will all perish. Bearing in mind the changes brought on by time, do not yield thy heart to grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पूर्वापरे सैन्ये समीक्ष्य भगवानृषिः।  
@@ -79,6 +86,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, if thou wish to see them (fighting) in battle, I will, O son, grant thee vision. Behold the battle." [^g6_6_2_2_n1]
+
+[^g6_6_2_2_n1]: Rather, "have their periods run out."
+
+"Dhritarashtra said,--'O best of regenerate Rishi, I like not to behold the slaughter of kinsmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +189,11 @@ _व्यासजी बोले—_ राजन्! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, however, through thy potency hear of this battle minutely."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न रोचये ज्ञातिवधं द्रष्टुं ब्रह्मर्षिसत्तम।  
@@ -209,6 +230,11 @@ _धृतराष्ट्रने कहा—_ ब्रह्मर्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued.--"Upon his not wishing to see the battle but wishing to hear of it, Vyasa, that lord of boons, gave a boon to Sanjaya. (And addressing Dhritarashtra he said),--'This Sanjaya, O king, will describe the battle to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +283,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nothing in the whole battle will be beyond this one's eyes.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्षुषा संजयो राजन् दिव्येनैव समन्वितः।  
@@ -276,6 +307,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued, O king with celestial vision, Sanjaya will narrate the battle to thee. He will have knowledge of everything. Manifest or concealed, (happening) by day or by night, even that which is thought of in the mind, Sanjaya shall know everything. Weapons will not cut him and exertion will not fatigue him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +333,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This son of Gavalgani will come out of the battle with life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैनं शस्त्राणि छेत्स्यन्ति नैनं बाधिष्यते श्रमः।  
@@ -316,6 +357,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards myself, O bull of Bharata's race, the fame of these Kurus, as also of all the Pandavas, I will spread.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +389,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not grieve. This is destiny, O tiger among men. It behoveth thee not to give way to grief. It is not capable of being prevented. As regards victory, it is there where righteousness is.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्टमेतन्नरव्याघ्र नाभिशोचितुमर्हसि ।  
@@ -367,6 +418,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"That highly-blessed and holy grandsire of the Kurus, having said so, once more addressed Dhritarashtra and said,--'Great will the slaughter be, O monarch, in this battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +471,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I see here also (numerous) omens indicative of terror. Hawks and vultures, and crows and herons, together with cranes, are alighting on the tops of trees and gathering in flocks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्येना गृध्राश्च काकाश्च कङ्काश्च सहिता बकैः।  
@@ -448,6 +509,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These birds, delighted at the prospect of battle, are looking down (on the field) before them. Carnivorous beasts will feed on the flesh of elephants and steeds. Fierce herons, foreboding terror, and uttering merciless cries, are wheeling across the centre towards the southern region.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यग्रं च प्रपश्यन्ति युद्धमानन्दिनो द्विजाः।  
@@ -476,6 +542,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In both the twilights, prior and posterior, I daily behold, O Bharata, the sun during his rising and setting to be covered by headless trunks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +599,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tri-coloured clouds with their extremities white and red and necks black, charged with lightning, and resembling maces (in figure) envelope the sun in both twilights. I have seen the sun, the moon, and the stars to be all blazing. No difference in their aspect is to be noted in the evening. I have seen this all day and all night. All this forbodes fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्वलितार्केन्दुनक्षत्रं निर्विशेषदिनक्षपम् ।  
@@ -558,6 +634,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On even the fifteenth night of the lighted-fortnight in (the month of) Kartika, the moon, divested of splendour, became invisible, or of the hue of fire, the firmament being of the hue of the lotus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +691,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many heroic lords of earth, kings and princes, endued with great bravery and possessed of arms resembling maces, will be slain and sleep lying down on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरिक्षे वराहस्य वृषदंशस्य चोभयोः।  
@@ -641,6 +727,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Daily I notice in the sky during night time the fierce cries of battling boars and cats. The images of gods and goddesses sometimes laugh, sometimes tremble, and sometimes again these vomit blood through their mouths and sometimes they sweat and sometimes fall down.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवताप्रतिमाश्चैव कम्पन्ति च हसन्ति च।  
@@ -660,6 +751,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O monarch! drums, without being beaten, give sounds, and the great cars of Kshatriyas move without (being drawn by) animals yoked to them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -686,6 +782,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kokilas, wood-peckers, jaws, water-cocks, parrots, crows, and peacocks, utter terrible cries. Here and there, cavalry soldiers, cased in mail, armed with weapons, send forth fierce shouts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोकिलाः शतपत्राश्च चाषा भासाः शुकास्तथा।  
@@ -705,6 +806,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At sun-rise flights of insects, by hundreds are seen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -731,6 +837,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In both twilights, the cardinal quarters seem to be ablaze, and the clouds, O Bharata, shower dust and flesh.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभे संध्ये प्रकाशेते दिशां दाहसमन्विते।  
@@ -756,6 +867,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+She, O king, who is celebrated over the three worlds and is applauded by the righteous, even that (constellation) Arundhati keepeth (her lord) Vasistha on her back. The planet Sani also, O king, appeareth afflicting (the constellation) Rohini.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +917,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sign of the deer in the Moon hath deviated from its usual position. A great terror is indicated. Even though the sky is cloudless, a terrible roar is heard there. The animals are all weeping and their tears are falling fast.'" [^g6_6_2_5_n1]
+
+[^g6_6_2_5_n1]: The Bombay text reads pralahshaye for prajashaye. I have adopted the former.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

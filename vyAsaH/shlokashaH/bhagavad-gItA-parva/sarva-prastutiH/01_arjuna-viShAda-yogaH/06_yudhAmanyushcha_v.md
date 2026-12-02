@@ -40,6 +40,11 @@ title = "06 युधामन्युश्च विक्रान्त"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+The heroic Uttamaujas, the dauntless Saubhadrafootnote{The son of Subhadra and Arjuna=Abhi-manyu.}, and Draupadeyas,footnote{The sons of Draupadi=(1) Prativindhya by Yudhishṭhira, (2) Sūtasoma by Bhīma, (3) Ṣrutakīrti by Arjuna, (4) Ṣatānīka by Nakula, and (5) Ṣrutasena by Sahadeva. (See Geneol: Tree at end of Book).} all of great cars.
+</details>
 </details>
 
 </div>
@@ -119,6 +124,7 @@ starts from 2.10.
 इति
 </details>
 
+
 <details><summary>रामरायः - ६</summary>
 
 **युधामन्युर् इति**। युधामन्युर् उत्तमौजाश् चेति विशेष्ये। तद्-विशेषणे—विक्रान्तो वीर्यवान् इति। **सौभद्रो** ऽभिमन्युः। “तस्येदम्” इत्य् अण्[^३_१८]। द्रौपद्या अपत्यानि द्रौपदेयाः[^४_१८]। “स्त्रीभ्यो ढग्” इति ढक्। एते सर्वे महारथा एव ॥६॥
@@ -127,6 +133,16 @@ starts from 2.10.
 
 [^४_१८]: ४. द्रौपद्याः पञ्च पुत्राः — प्रथमः प्रतिविन्ध्यस् तु सुतसोमस् तथा परः। श्रुतकीर्तिः शतानीकः श्रुतकर्मा च पञ्चमः॥  
 इति श्लोकोक्ताः।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"The heroic Yudhâmanyu and the brave Uttamaujas; the son of Subhadrâ and the sons of Draupadî, all masters of great cars (mahârathas).
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+युधामन्युरिति । युधायां युद्धे मन्युः कोपवेगो यस्य स युधामन्युः उत्तममोजो बलं यस्य स उत्तमौजाः पाञ्चालः । वीर्यवान् सौभद्रः सुभद्रापुत्रः तेजोबलविक्रान्तानपि शत्रून्विविधमीरयति पलाययतीति वीरस्तस्य कर्म वीर्यं तदस्यास्तीति वीर्यवान् । द्रौपद्याः पुत्रा द्रौपदेयाः प्रतिविन्ध्यादयश्चोक्ताः सर्वे महारथाः । ऽआत्मानं सारथिं चाश्वान्रक्षन्नक्षतमायुधैः । यो युध्यत्ययुतैर्वीरैः स महारथ उच्यते ॥ ऽ इत्युक्तलक्षणलक्षितत्वात्सर्वेषां महारथत्वं सिद्धम् ।
 </details>
 </details>
 
@@ -146,6 +162,11 @@ starts from 2.11.
 ॥1.6॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"Yudhamanyu the victorious, Uttamaujas, the undaunted, Subhadra's son (Abhimanyu) and the sons of Draupadi, every one of them being a Maharatha.
+</details>
 </details>
 
 </div>
@@ -155,7 +176,13 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.2 1.9॥ किं वा अनेन बहुपरिगणनेन +++(K omits बहु )+++। इदं तावद्वस्तुतत्त्वम् इत्याह ।
+[[अग्रे व्याख्यातम्]]
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+युधामन्युश्च विक्रान्त उत्तमौजाश्च वीर्यवान् ।  
+सौभद्रो द्रौपदेयाश्च सर्व एव महारथाः ॥ ६ ॥
 </details>
 </details>
 
@@ -234,6 +261,11 @@ maharathas.
 Uttamaujas; च and; वीर्यवान् the brave; सौभद्रः the son of Subhadra;
 द्रौपदेयाः the sons of Draupadi; च and; सर्वे all; एव even; महारथाः
 great carwarriors.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"Yudhāmanyu the powerful, Uttamaujas the valient, the son of Subhadrā, and the sons of Draupadi—all mighty warriors (Mahārathāh).
 </details>
 </details>
 

@@ -61,6 +61,11 @@ title = "01 सन्न्यासस्य महाबाहो"
 
 18.1 Arjuna said Both Sannyasa and Tyaga as a means for release are enjoined in such Srutis: 'Not by rituals, nor by progeny, nor by rituals, nor by progeny, nor by wealth but by Tyaga alone do some attain immortality ৷৷.' (Ma. Na., 5.14). Ascertaining the truth about the Supreme Reality from a knowledge of Vedanta, and becoming purified in mind by the means of Sannyasa Yoga, these Yatis (ascetics), at the dissolution of their bodies, attain the Lord who is higher than the freed selves and become liberated from bondage' (Man. U., 3.2.6). I want to know separately the truth, viz., whether Tyaga and Sannyasa are synonymous or not. The import is this. Do these two terms Sannyasa and Tyaga have different meanings or do they signify the same thing; If they signify different things, I want to know their different natures. If they are synonymous, their identical nature should be elucidated. Then, in order to prove that the nature of both is identical and that it is such and such, the Lord explains, showing the disagreements among some disputants:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of Sannyāsa,footnote{Surrendering oneself to actionless contemplation (= Jñāna-yoga or Sannyāsa in the sense employed in St: 1, 2 and 3., Lec: V) = Positive side of Renunciation.} Strong-armed! and of Tyāga,footnote{Abandonment of action = Negative side of Renunciation.} Hṛishīkeṣa!, I would fain distinctly know the truth, O Keṣi-Slayer.'
+</details>
 </details>
 
 </div>
@@ -188,6 +193,7 @@ put the estion,-
 संशयः।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 ‘प्रजहाति यदा कामान् सर्वान् पार्थ मनोगतान्’, ‘मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा’, ‘त्यक्त्वा कर्मफलासङ्गं नित्यतृप्तो निराश्रयः’, ‘निराशीर्यतचित्तात्मा त्यक्तसर्वपरिग्रहः’, ‘योगसंन्यस्तकर्माणम्’, ‘ज्ञेयः स नित्यसंन्यासी यो न द्वेष्टि न काङ्क्षति’, ‘संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः’, ‘ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः’, ‘युक्तः कर्मफलं त्यक्त्वा शान्तिम् आप्नोति नैष्ठिकीम्’, ‘सर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी’, ‘अनाश्रितः कर्मफलं कार्यं कर्म करोति यः। स संन्यासी च योगी च न निरग्निर्न चाक्रियः॥’, ‘यं संन्यासमिति प्राहुर्योगं तं विद्धि पाण्डव। न ह्यसंन्यस्तसङ्कल्पो योगी भवति कश्चन॥’, ‘सर्वसङ्कल्प- संन्यासी योगारूढस्तदोच्यते’, ‘सङ्कल्पप्रभवान् कामांस्त्यक्त्वा सर्वानशेषतः’, ‘संन्यासयोगयुक्तात्मा विमुक्तो मामुपैष्यसि’, ‘ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः’, ‘सर्वकर्मफलत्यागं ततः कुरु यतात्मवान्’, ‘सर्वारम्भपरित्यागी यो मद्भक्तः स मे प्रियः’, ‘शुभाशुभपरित्यागी भक्तिमान् यः स मे प्रियः’, ‘सर्वारम्भपरित्यागी गुणातीतः स उच्यते’ इति पूर्वाध्यायेषु तत्रतत्र संन्यासस्त्यागश्च निर्दिष्टः। तत्र संन्यासत्यागयोरेकात्मत्वमेवावगम्यते। सम्पूर्वस्तु न्यासशब्दस्त्यागार्थो, न निक्षेपार्थः इति संन्यस्येत्यस्य परित्यज्य इत्यर्थाच्च। पारिव्राज्यस्य परित्यागस्य संन्यासत्वाच्च, परित्यज्य सर्वं व्रजतीति परिव्राडिति व्युत्पत्तेः। एवं संन्यासत्यागयोरेकात्मत्वे सिद्धे सति त्यागसंन्यासयोर्मोक्षं प्रति मार्गद्वयत्वं शिष्टैरुच्यमानम् , ‘न कर्मणा न प्रजया धनेन त्यागेनैकेऽमृतत्वमानशुः’, ‘वेदान्त- विज्ञानसुनिश्चितार्थाः संन्यासयोगाद् यतयः शुद्धसत्त्वाः’ इत्यादिशास्त्रप्रमाणकं च, ‘जनकादयः त्यागान्मुक्तिं गताः; याज्ञवल्क् यादयस्तु संन्यासाद्’ इति व्यवहारसिद्धं च कथं सङ्गच्छते? ‘कुरु कर्मैव तस्मात्त्वं सङ्गं त्यक्त्वा धनञ्जय’ इति च कथं भगवान् मह्यं युगपदेव कर्मानुष्ठानं त्यागं चोपदिष्टवान्? कर्मानुष्ठानकर्मसंन्यासौ हि विरुद्धौ। संन्यास एव हि त्यागः। अथ यदि संन्यासत्यागौ भिन्नाविति वेद्मि, तर्हि तद्भेदो नैवावगम्यते, अर्थभेदाभावात्। न हि शब्दभेदमात्रं प्रयोजकम् , तथा सति पटवस्त्रयोरपि भेदप्रसङ्गात्। तस्मादर्थ- भेदाभावात् कथं त्यागसंन्यासयोर्मार्गद्वयत्वम्? मम वा कथं कर्मत्यागयोरेवाधिकारो, न तु संन्यासे? इत्याशङ्क्य संन्यास- त्यागयोर्याथार्थ्यबुभुत्सया पृच्छत्यर्जुनः— संन्यासस्येति। परिज्ञाते तु त्यागसंन्यासमार्गद्वयभेदयाथार्थ्ये यथास्वाधिकारमन्यतरमार्गे प्रवृत्तःसन् संसाराद् अहं मोक्ष्ये इत्यर्जुनस्य हृदयम्।  
@@ -201,6 +207,23 @@ put the estion,-
 [^१_८४३]: तच्छब्दः प्रकृतस्य संन्यासस्य त्यागस्य च परामर्शक इति भावः। वस्तुतस्तु संन्यासस्य त्यागस्य च तत्त्वमिच्छामीत्युक्तत्वात् संन्यासत्यागपदार्थयोरन्वयार्थं तत्त्वमित्यखण्डस्यैव याथात्म्यमिति अर्थो युक्तः। ‘तत्त्वं तस्य भावः तत्त्वम्’ इति भाष्यं तु पदान्वाख्यानमात्रपरमिति परे। 
 
 [[८४३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of ‘samnyâsa’ O Mighty-armed, I desire to know the truth, O Hrishîkesa, as also of ‘tyâga’, severally, O Slayer of Kesin.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+संन्यासस्येति । संन्यासस्य संन्यासशब्दार्थस्य त्यागस्य त्यागशब्दार्थस्य च । चः समुच्चयार्थः । पृथग्विभज्य तत्त्वं याथार्थ्यं निश्चितमर्थं त्वत्तो वेदितुमिच्छामि । ऽमयि सर्वाणि कर्माणि संन्यस्यऽ इति, ऽयोगसंन्यस्तकर्माणम्ऽ इति, ऽसर्वकर्मफलत्यागम्ऽ इति, च तत्र तत्र त्वयोक्तयोः संन्यासत्यागशब्दयोः प्रत्येकमर्थविशेषं विज्ञातुमिच्छामि । हे केशिनिषूदन, केशिनामानं दैत्यं निषूदितवानिति हे केशिनिषूदनेति संबुद्धिः । गृहमेधिविषये यथा ब्रह्मचर्यशब्दस्य यथावाऽहिंसाशब्दस्य चार्थविशेषस्तथा संन्यासशब्दस्य त्यागशब्दस्य चार्थविशेषो वक्तव्य इत्यर्थः ।  
+एतादृशमर्जुनप्रश्नतात्पर्यं विज्ञाय ऽसंन्यासयोगाद्यतयःऽ इति ऽत्यागेनैके अमृतत्वम्ऽ इतिश्रवणात् मयेदं संन्यस्तं त्यक्तमिति संन्यासत्यागशब्दयोर्लोके वेदे च त्रिसर्ग एक एवार्थो नत्वर्थान्तरमस्ति तथापि गृहिविषये तयोरर्थं केचिदन्यथा वर्णयन्ति तेषां मतमिदं वक्ष्यामि शृण्विति श्रीभगवानुवाच—  
+इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीमदानन्दात्मसरस्वती भगवत्पादपूज्यशिष्यश्रीशंकरानन्दसरस्वतीकृतौ गीतातत्त्वबोधिन्यामष्टादशोऽध्यायः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+संन्यासस्येति । भक्तापन्निवारणे महान्तौ बाहू यस्य स त्वं हे महाबाहो ! हृषीकेश ! संन्यासस्य त्यागस्य च पृथक्तत्त्वं याथाऽऽत्म्यं हे केशिनिषूदन ! वेदितुमिच्छामि । कृपया वदेत्यर्थः । केशी नाम हयवेषधारी कश्चनासुरः, तं निष्पादितवान्भगवानिति ।
 </details>
 </details>
 
@@ -220,6 +243,11 @@ put the estion,-
 ॥18.1॥ अध्यायप्रतिपाद्यमाह -- **पूर्वोक्तमि**ति। साधनं ज्ञानसाधनम्।
 उक्तस्योक्तिर्व्यर्थेत्याशङ्कानिरासाय सङ्क्षिप्योपसंहरतीत्युक्तम्।
 अनुक्तं त्रैगुण्यं च वक्तीत्यपि ग्राह्यम्।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said : I wish, O Mighty-armed, to know distinctly the true nature of Sanyasa and that of Tyâga, O Hrishikesa, the slayer of Kesin.
 </details>
 </details>
 
@@ -337,6 +365,17 @@ I want to know serverally the truth about sannyasa as also about tyaga.
 
 18.1 संन्यासस्य of renunciation; महाबाहो O mightyarmed; तत्त्वम् the essence of truth; इच्छामि (I) wish; वेदितुम् to know; त्यागस्य of Tyaga or abandonment; च and; हृषीकेशः O Krishna; पृथक् severally; केशिनिषूदन्
 slayer of Kesi.Commentary The teaching of the whole of the GitaSastra is summed up beautifully in this discourse. This last discourse is a brief masterly summary of all that is told in the previous chapters. Arjuna wishes to know the distinction between Sannyasa and Tyaga.Kesi was an Asura whom Lord Krishna slew. So Lord Krishna is addressed as Kesinishudana by Arjuna.The words Sannyasa and Tyaga have been used here and there in the preceding discourses but their connotations are not lucidly distinguished. Therefore Lord Krishna clearly explains to Arjuna the right significance of the two terms in the following verse.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said : I desire to know distinctly the true nature of renunciation (Sannyāsa), O Hrishikesa, as also of relinquishment (Tyāga), O mighty-armed One, O slayer of Keshin.
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+O you of mighty arms! O Hrishîkesa! O destroyer of Kesin! I wish to know the truth about renunciation and abandonment distinctly.
 </details>
 </details>
 

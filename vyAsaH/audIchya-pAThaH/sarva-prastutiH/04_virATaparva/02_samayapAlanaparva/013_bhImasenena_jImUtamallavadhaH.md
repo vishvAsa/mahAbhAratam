@@ -36,6 +36,11 @@ title_full = "013 भीमसेनके द्वारा जीमूत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Samayapalana Parva)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते मत्स्यनगरे प्रच्छन्नाः कुरुनन्दनाः।  
@@ -61,6 +66,13 @@ _जनमेजयने पूछा—_ ब्रह्मन्! इस प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'While living thus disguised in the city of the Matsyas, what did those descendants of the Kuru race endued with great prowess, do, O regenerate one!'
+
+"Vaisampayana said, 'Hear, O king, what those descendants of Kuru did while they dwelt thus in disguise in the city of the Matsyas, worshipping the king thereof.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं मत्स्यस्य नगरे प्रच्छन्नाः कुरुनन्दनाः।  
@@ -85,6 +97,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By the grace of the sage Trinavindu and of the high-souled lord of justice, the Pandavas continued to live unrecognised by others in the city of Virata. O lord of men, Yudhishthira, as courtier made himself agreeable to Virata and his sons as also to all the Matsyas. An adept in the mysteries of dice, the son of Pandu caused them to play at dice according to his pleasure and made them sit together in the dice-hall like a row of birds bound in a string. And that tiger among men, king Yudhishthira the Just, unknown to the monarch, distributed among his brothers, in due proportion, the wealth he won from Virata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृणबिन्दुप्रसादाच्च धर्मस्य च महात्मनः।  
@@ -98,6 +115,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजर्षि तृणबिन्दु और महात्मा धर्मके प्रसादसे पाण्डवलोग इस प्रकार विराटके नगरमें अज्ञातवासके दिन पूरे करने लगे। महाराज युधिष्ठिर राजसभाके प्रमुख सदस्य और मत्स्यदेशकी प्रजाके अत्यन्त प्रिय थे। राजन्! इसी प्रकार पुत्रसहित राजा विराटका भी उनपर विशेष प्रेम था। वे पासोंका मर्म जानते थे। जैसे कोई सूतमें बाँधे हुए पक्षियोंको इच्छानुसार उड़ावे, उसी प्रकार वे द्यूतशालामें पासोंको अपने इच्छानुसार फेंकते हुए राजा आदिको जूआ खेलाया करते थे॥३—५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अथ सा छिन्नपट्टाभ्याम् इत्यत्र प्राक् अच्छिन्नपट्टवस्त्राभ्यामिव वल्कलाजिनसंवृतेत्यर्थः ।
 </details>
 </details>
 
@@ -129,6 +151,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhimasena on his part, sold to Yudhishthira for price, meat and viands of various kinds which he obtained from the king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनोऽपि मांसानि भक्ष्याणि विविधानि च।  
@@ -139,6 +166,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 भीमसेन भी नाना प्रकारके भक्ष्य-भोज्य पदार्थ, जो मत्स्यनरेशद्वारा उन्हें पुरस्काररूपमें प्राप्त होते, बेच देते और उससे मिला हुआ धन युधिष्ठिरकी सेवामें अर्पित करते थे॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अतिसृष्टानि मत्स्येन इत्यत्र अतिगृष्टानि दत्तानि विक्रीणन्निव विक्रयं कुर्वन्निव । तूष्णीं दाने अन्योन्यसम्बन्धं ज्ञास्यतीति भीत्या विक्रयव्याजेन प्रयच्छतीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -148,6 +180,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arjuna distributed among all his brothers the proceeds of worn-out cloths which he earned in the inner apartments of the palace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +206,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sahadeva, too, who was disguised as a cowherd gave milk, curds and clarified butter to his brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवोऽपि गोपानां वेषमास्थाय पाण्डवः।  
@@ -188,6 +230,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Nakula also shared with his brothers the wealth the king gave him, satisfied with his management of the horses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +256,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Draupadi, herself in a pitiable condition, looked after all those brothers and behaved in such a way as to remain unrecognized.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णा तु सर्वान् भर्तॄंस्तान् निरीक्षन्ती तपस्विनी।  
@@ -228,6 +280,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus ministering unto one another's wants, those mighty warriors lived in the capital of Virata as hidden from view, as if they were once more in their mother's womb.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +311,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those lords of men, the sons of Pandu, apprehensive of danger from the son of Dhritarashtra, continued to dwell there in concealment, watching over their wife Draupadi. And after three months had passed away, in the fourth, the grand festival in honour of the divine Brahma which was celebrated with pomp in the country of the Matsyas, came off.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साशङ्‌का धार्तराष्ट्रस्य भयात्‌ पाण्डुसुतास्तदा।  
@@ -276,6 +338,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there came athletes from all quarters by thousands, like hosts of celestials to the abode of Brahma or of Siva to witness that festival.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ मासे चतुर्थे तु ब्रह्मणः सुमहोत्सवः।  
@@ -295,6 +362,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 यथा ब्रह्मणः समाजे ब्रह्मलोके कैलासे वा पशुपतेः समाजे इव मत्स्येषु समापेतुरिति सम्बन्धः ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ह्रीनिषेधान्विता बाला इत्यत्र ह्रिया लज्जया इतस्ततो दर्शनस्य निषेधेन अन्विता ह्रीनिषेधान्विता । मृगरोहीमिवानीताम् इत्यत्र मृगरोहीं मृगबालाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -304,6 +376,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they were endued with huge bodies and great prowess, like the demons called Kalakhanjas. And elated with their prowess and proud of their strength, they were highly honoured by the king. And their shoulders and waists and necks were like those of lions, and their bodies were very clean, and their hearts were quite at ease. And they had many a time won success in the lists in the presence of kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +423,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 स्ववदाताः अत्यन्तनिर्मलाः मनस्विनः प्रीतमनसः लब्धलक्षाः प्राप्तविजयाः ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+असकृल्लब्धलज्जा इत्यत्र अन्योन्यकलहे पराभवेन लब्धलज्जाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -355,6 +437,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And amongst them there was one who towered above the rest and challenged them all to a combat. And there was none that dared to approach him as he proudly stalked in the arena.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +462,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when all the athletes stood sad and dispirited, the king of the Matsyas made him fight with his cook.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +539,13 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And urged by the king, Bhima made up his mind reluctantly, for he could not openly disobey the royal behest.
+
+And that tiger among men then having worshipped the king, entered the spacious arena, pacing with the careless steps of a tiger. And the son of Kunti then girded up his loins to the great delight of the spectators. And Bhima then summoned to the combat that athlete known by the name of Jimuta who was like unto the Asura Vritra whose prowess was widely known. And both of them were possessed of great courage, and both were endued with terrible prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बबन्ध कक्षां कौन्तेयस्ततः संहर्षयन् जनम्।  
@@ -479,6 +578,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they were like a couple of infuriate and huge-bodied elephants, each sixty years old.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुभौ सुमहोत्साहावुभौ भीमपराक्रमौ ॥ २३ ॥  
@@ -495,6 +599,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 जीमूतं नाम तं तत्र मल्लं प्रख्यातविक्रमम्।  
 तावुभौ सुमहोत्साहावुभौ भीमपराक्रमौ ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अणुत्वमपर इत्यत्र अणुत्वं बालकत्वम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -505,6 +614,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those brave tigers among men then cheerfully engaged in a wrestling combat, desirous of vanquishing each other. And terrible was the encounter that took place between them, like the clash of the thunderbolt against the stony mountain-breast. And both of them were exceedingly powerful and extremely delighted at each other's strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +649,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And desirous of vanquishing each other, each stood eager to take advantage of his adversary's lapse. And both were greatly delighted and both looked like infuriate elephants of prodigious size.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ परमसंहृष्टौ बलेनातिबलावुभौ ।  
@@ -557,6 +676,11 @@ _संनिपातावधूतैश्च प्रमाथोन्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And various were the modes of attack and defence that they exhibited with their clenched fists.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +717,13 @@ _तलैर्वज्रनिपातैश्च_ [४]_ प्रसृ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And each dashed against the other and flung his adversary to a distance. And each cast the other down and pressed him close to the ground. And each got up again and squeezed the other in his arms. And each threw the other violently off his place by boxing him on the breast.
+
+And each caught the other by the legs and whirling him round threw him down on the ground. And they slapped each other with their palms that struck as hard as the thunderbolt. And they also struck each other with their outstretched fingers, and stretching them out like spears thrust the nails into each other's body. And they gave each other violent kicks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +771,11 @@ _प्रकर्षणाकर्षणयोरभ्याकर्षव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they struck knee and head against head, producing the crash of one stone against another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् युद्धमभवद् घोरमशस्त्रं बाहुतेजसा।  
@@ -671,6 +807,13 @@ _प्रकर्षणाकर्षणयोरभ्याकर्षव�
 
 सोत्कृष्टनिनदः हीहीशब्दोच्चारणेन यज्जितस्य समुत्थापनं तत्सहितः ॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रिगम्भीरा इत्यादेरयमर्थः - त्रिगम्भीरा नाभौ श्रोत्रयोश्चेति त्रिषु गम्भीरा । षडुन्नता कपोलयोः कुचयोः श्रोण्यां च अङ्गुल्यग्रे चेति षट्सु स्थानेषु उन्नता । पञ्चसु अधरे हस्ततलयोः पादतलयोश्चेति रक्तेषु रागयोग्येषु स्थानेषु रक्ता ।
+
+अरालपक्ष्मनयना इत्यत्र ऽअरालं वृजिनं जिह्मम्ऽ इत्यभिधानात् अराले जिह्मे पक्ष्मणी नयने च यस्याः सा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -685,6 +828,13 @@ _प्रकर्षणाकर्षणयोरभ्याकर्षव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in this manner that furious combat between those warriors raged on without weapons, sustained mainly by the power of their arms and their physical and mental energy, to the infinite delight of the concourse of spectators. And all people, O king, took deep interest in that encounter of those powerful wrestlers who fought like Indra and the Asura Vritra. And they cheered both of them with loud acclamations of applause. And the broad-chested and long-armed experts in wrestling then pulled and pressed and whirled and hurled down each other and struck each other with their knees, expressing all the while their scorn for each other in loud voices. And they began to fight with their bare arms in this way, which were like spiked maces of iron.
+
+And at last the powerful and mighty-armed Bhima, the slayer of his foes, shouting aloud seized the vociferous athlete by the arms even as the lion seizes the elephant, and taking him up from the ground and holding him aloft, began to whirl him round, to the great astonishment of the assembled athletes and the people of Matsya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +862,17 @@ _प्रकर्षणाकर्षणयोरभ्याकर्षव�
 समुद्यम्य महाबाहुर्भ्रामयामास वीर्यवान्।  
 ततो मल्लाश्च मत्स्याश्च विस्मयं चक्रिरे परम् ॥३५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शार्दूलशिथिलं चरन् इत्यत्र शार्दूलवत् शिथिलं यथा भवति तथा चरन् शनैः शनैश्चरन्नित्यर्थः ।
+
+बद्धकक्ष्योऽथ कौन्तेय इत्यत्र ऽदूष्या कक्ष्या वरत्रा स्यात्ऽ इत्यभिधानात् बद्धकक्ष्यः बद्धोदरबन्धनः ।
+
+अस्मद्गुरुरमर्षण इत्यत्र अमर्षणः मारको न भवतीत्यमर्षणः शान्त इत्यर्थः ।
+
+भर्तुश्च ब्रह्मचारिणी इत्यत्र भर्तुर्निमित्तात् ब्रह्मचारिणी । भर्तुः सह स्थित्यभावादिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -721,6 +882,11 @@ _प्रकर्षणाकर्षणयोरभ्याकर्षव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having whirled him round and round a hundred times till he was insensible, the strong-armed Vrikodara dashed him to death on the ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +909,11 @@ _प्रकर्षणाकर्षणयोरभ्याकर्षव�
 
 गतसत्त्वं नष्टबुद्धिमत एवाचेतनं शवभूतम् ॥३६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रत्यपिङ्न्महाबाहुः इत्यत्र प्रत्यपिङ्क्तू पिष्टं कृतवान् । ऽपिषि पिष्टौऽ इति धातोः लुङि रूपम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -752,6 +923,11 @@ _प्रकर्षणाकर्षणयोरभ्याकर्षव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the brave and renowned Jimuta was thus killed, Virata and his friends were filled with great delight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +948,11 @@ _प्रकर्षणाकर्षणयोरभ्याकर्षव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in the exuberance of his joy, the noble-minded king rewarded Vallava then and there with the liberality of Kuvera. And killing numerous athletes and many other men possessed of great bodily strength, he pleased the king very much. And when no one could be found there to encounter him in the lists, the king made him fight with tigers and lions and elephants. And the king also made him battle with furious and powerful lions in the harem for the pleasure of the ladies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -853,6 +1034,11 @@ _प्रकर्षणाकर्षणयोरभ्याकर्षव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Arjuna, too, pleased the king and all the ladies of the inner apartments by singing and dancing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीभत्सुरपि गीतेन स्वनृत्येन च पाण्डवः।  
@@ -876,6 +1062,13 @@ _प्रकर्षणाकर्षणयोरभ्याकर्षव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Nakula pleased Virata, that best of kings, by showing him fleet and well-trained steeds that followed him wherever he went. And the king, gratified with him, rewarded him with ample presents. And beholding around Sahadeva a herd of well-trained bullocks, Virata that bull among men, bestowed upon him also wealth of diverse kinds.
+
+And, O king, Draupadi distressed to see all those warriors suffer pain, sighed incessantly. And it was in this way that those eminent persons lived there in disguise, rendering services unto king Virata.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वैर्विनीतैर्जवनैस्तत्र तत्र समागतैः ।  
@@ -897,6 +1090,15 @@ _प्रकर्षणाकर्षणयोरभ्याकर्षव�
 तस्मै प्रदेयं प्रायच्छत् प्रीतो राजा धनं बहु।  
 विनीतान् वृषभान् दृष्ट्वा सहदेवस्य चाभितः।  
 धनं ददौ वहुविधं विराटः पुरुषर्षभः ॥४४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वृक्षांश्चोपस्थितान् इत्यत्र उप प्रासादसमीपस्थोपवने स्थितान् वृक्षान् ।
+
+सुस्नाताऽलङ्कृता च त्वम् इत्यत्र यं भर्तृभूतं मानवम् ।
+
+यदि त्वं पुरुषं स्वजेः इत्यत्र स्वजेः आलिङ्ग्यसि ।
 </details>
 </details>
 

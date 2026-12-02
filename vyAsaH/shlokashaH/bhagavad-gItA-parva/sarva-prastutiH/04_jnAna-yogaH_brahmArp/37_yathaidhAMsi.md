@@ -40,6 +40,11 @@ title = "37 यथैधांसि"
 
 4.37 The fire of knowledge concerning the real nature of the self reduces to ashes the collection of endless Karmas accumulated from beginningless times, just as a well-kindled fire reduces to ashes a bundle of firewood.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Like the kindled fire, Arjuna!, consuming a heap of sticks, the fire of wisdom reduces all action to ashes’, In the manner that fire, well-kindled, burns up a faggot of sticks, the fire of wisdom relating to true ātma-nature reduces all the long-accumulated mass of sin, attaching itself to jīvātma, into ashes.
+</details>
 </details>
 
 </div>
@@ -198,6 +203,7 @@ is so, therefore,
 विशेषः। विस्तरस्त्वाकरे द्रष्टव्यः।
 </details>
 
+
 <details><summary>रामरायः - ३७</summary>
 
 यथेति। भस्मसाद् भस्मसाधीनम्[^१_२५३]\[भस्माधीनम्\]। फलितमाह—भस्मीभूतमिति। निर्बीजमिति। बीजसत्त्वे पुनः कर्माङ्कुरो- दयादिति भावः। कर्मणां बीजं चाज्ञानमेव। ननु अग्निरिन्धनानीव ज्ञानाग्निः कर्माणि भस्मीकरोत्येवेति कृत्वा कथमुक्तं निर्बीजं करोतीत्यर्थ इति? तत्राह— न हीति। कर्मणामिन्धनवद् भस्मीभवनार्हस्वरूपाभावादिति भावः। ननु सर्वाणि कर्माणीत्यनेन किं प्रारब्धानि विवक्षितानि? यद्वा सञ्चितानि? अथवोभयात्मकानीत्यत आह— सामर्थ्यादिति। शास्त्रसामर्थ्यादित्यर्थः। तदिति। प्रारब्धं कर्मेत्यर्थः। प्रकर्षेणारब्धं फलदानायेति प्रारब्धम्। उपभोगेनैवेति। ‘प्रारब्धं भोगतो नश्ये’दिति स्मरणादिति भावः। तत्र श्रुतिं प्रमाणयति— तस्येति। तस्य कृतात्मसाक्षात्कारस्य तावदेव चिरं विलम्बः, यावन्न विमोक्ष्ये शरीरपातो न स्यात्। अथ शरीरपातानन्तरं सम्पत्स्ये ब्रह्म भवति। अतः शरीरनाशादेव प्रारब्धकर्मनाशः, न त्वन्यथेति सिद्धम्। एवं शास्त्रसामर्थ्यात् प्रारब्धस्य ज्ञानाग्न्यदाह्यत्वे सिद्धे तद्दाह्यानि कर्माण्याह— अत इति। अतः प्रारब्धकर्मणां भोगं विना नाशायोगादित्यर्थः। अप्रवृत्तफलानि अप्रारब्धानीत्यर्थः। अतीतानेकजन्मकृतानि इह जन्मनि च ज्ञानोत्पत्तेः प्राक्कृतानि ज्ञानेन सह भवन्तीति ज्ञानसहभावीनि ज्ञानाभ्यासकाले कृतानि गुरुसेवादिरूपाणि चेत्यर्थः। तान्येवेति। सञ्चितान्येवेत्यर्थः। आगामिनामप्यत्रैवान्तर्भावः। एवकारान्न तु प्रारब्धानीत्यर्थः। 
@@ -207,6 +213,11 @@ is so, therefore,
 [[२५३]]
 
 यथा चापाल्लक्ष्यं प्रति निर्गतः शरः न मध्ये निवर्तते, किन्तु लक्ष्यं प्राप्यैव निर्व्यापारो भवति, तद्वत् प्रारब्धं कर्म यावद्देहपातं न नश्यति। यथा च तूणस्थाः शराः, धनुषि संयोजिता वा, अप्रयुक्ताः लक्ष्यप्राप्तिं विना निवारयितुं शक्यन्ते, तद्वत् सञ्चितानि भोगप्रदानं विना ज्ञानेन नाश्यन्त इति बोध्यम्॥३७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+As kindled fire reduces fuel to ashes, O Arjuna, so does wisdom-fire reduce all actions to ashes.
 </details>
 </details>
 
@@ -224,6 +235,11 @@ is so, therefore,
 
 ॥4.37॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Just as fire flaming forth reduces all fuel to ashes, O Arjuna, so does the fire of wisdom reduce all actions to ashes (to nothing).
+</details>
 </details>
 
 </div>
@@ -239,6 +255,19 @@ is so, therefore,
 <details><summary>शङ्करनारायणः</summary>
 
 4.36-37 Api cet etc. Yatha etc. The idea is this : One should exert is such a way so that the fire of knowledge remains well fuelled with the knot of firmness of conviction born of practice.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यथैधांसि समिद्धोऽग्निर्भस्मसात्कुरुतेऽर्जुन ।  
+ज्ञानाग्निः सर्वकर्माणि भस्मसात् कुरुते तथा ॥ ३७ ॥
+
+यथा काष्ठानि दीप्ततरोऽनलो भूतिमात्रशेषाणि करोति, तथा  
+तेनैव प्रकारेण सर्वाणि निःशेषाणि कर्माणि पुनः  
+फलदानसामर्थ्यक्षपणात् ज्ञानं निर्दहति । अनेन स्वधर्मत्वेन  
+अवस्थितानां परमघोराणामपि सर्वेषां कर्मणां  
+नैष्पल्यापादनसमर्थं ज्ञानमेतदिति उक्तम्, नतु शास्त्रविहितानाम् ।  
+यथोक्तं प्राक्
 </details>
 </details>
 
@@ -322,6 +351,16 @@ reduces to ashes; अर्जुन O Arjuna; ज्ञानाग्निः
 so.Commentary Just as the sees that are roasted cannot germinate; so also the actions that are burnt by the fire of knowledge cannot bear fruits; i.e.; cannot bring man to this world again for the enjoyment of the fruits of his actions. This is reducing actions to ashes. The actions lose their potency as they are burnt by the fire of knowledge.
 When the knowledge of the Self dawns; all actions with their results are burnt by the fire of that knowledge just as fuel is burnt by the fire.
 When there is no agencymentality (the idea I do this); when there is no desire for the fruits; action is no action at all. It has lost its potency. The fire of knowledge can burn all actions except the Prarabdha Karma; or the result of the past action which has brought this body into existence and which has thus already begun to bear fruits or produce effects.According to some philosophers even the Prarabdha Karma is destroyed by the fire of knowledge. Sri Sankara says in his AparokshanubhutiIn the passage his actions are destroyed when the Supreme is realised the Veda expressly speaks of actions (Karmas) in the plural; in order to signify the destruction of even the Prarabdha.There are three kinds of Karmas or reaction to or fructification of past actions (1) Prarabdha; so much of the past actions as has given rise to the present birth; (2) Sanchita; the balance of the past actions that will give rise to future births -- the storehouse of accumulated actions; and (3) Agami or Kriyamana; acts being done in the present life. If by the knowledge of the Self only the Sanchita and Agami were destroyed and not Prarabdha; the dual number would have been used and not the plural. (Sanskrit grammar has singular; dual and plural numbers). (Cf.IV.1019)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even as a blazing fire burns the fuel to ashes, O Arjuna, even so the fire of knowledge burns to ashes all actions.
+</details>
+
+<details><summary>Telang</summary>
+
+As a fire well kindled, O Arguna! reduces fuel to ashes, so the fire of knowledge reduces all actions to ashes.
 </details>
 </details>
 

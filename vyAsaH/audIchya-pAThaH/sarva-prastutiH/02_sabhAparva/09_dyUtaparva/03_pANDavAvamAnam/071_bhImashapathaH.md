@@ -41,6 +41,11 @@ title_full = "071 कर्ण और दुर्योधनके वचन, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Karna said,--'Of all the persons in the assembly, three, viz., Bhishma, Vidura, and the preceptor of the Kurus (Drona) appear to be independent; for they always speak of their master as wicked, always censure him, and never wish for his prosperity. O excellent one, the slave, the son, and the wife are always dependent. They cannot earn wealth, for whatever they earn belongeth to their master. Thou art the wife of a slave incapable of possessing anything on his own account.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयः किलेमे ह्यधना भवन्ति  
@@ -58,6 +63,12 @@ _कर्ण बोला—_ भद्रे द्रौपदी! दास,
 
 क्वचित् 'त्रयः किलेमे सधनाः सभायां भीष्मः क्षत्ता कौरवाणां गुरुश्च । ये स्वामिनं दुष्टतमं वदन्ति वाञ्छन्ति वृद्धिं न च विक्षिपन्ति' इति श्लोकः प्रथमः । ‘त्रयः किलेमे अधना’ इति द्वितीयः । सधनाः समर्थाः धर्मोल्लङ्घने इत्यर्थः । वृद्धिं स्वामिनो मूलच्छेदनम् । न च विक्षिपन्ति पापकरणे व्याकुलाश्च न भवन्ति । दासस्य पत्नी हीनेश्वरा दासधनं च सर्वं हीनेश्वरं सत् भद्रे कल्याणभाजि तयोरीश्वरे द्वयमपि तत् न्यसनीयमित्यर्थः । तथा च स्मृतिः 'त्रय एवाधना लोके भार्या दासस्तथा सुतः । यत्ते समधिगच्छन्ति यस्यैते तस्य तद्धनम्' इति । तथा च राजजयेनैव तत्पत्न्यपि जितैव न तु तत्र अजितेन जितेन वा पराजितेति विमर्शः सम्भवतीति भावः ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रयः किलेम इत्यत्र न विद्यते धनं येषां ते अधनाः । गृहस्थितसर्वधनेषु स्वातन्त्र्यरहिता इत्यर्थः । त्वं दासपत्नी दासस्य धर्मराजस्य पत्नी । अस्य धर्मराजस्य धनं च एतद्गृहस्थितधनानां मध्ये त्वमप्येकं धनम् । अस्यैव जीवद्धनमित्यर्थः । अत एव होनेश्वरा त्वं दुर्योधनस्य दासी दासधनं च अभूः । सेवाकर्मण्यौचित्यादासीत्वम् । साक्षादेव उपभोगानर्हित्वाद्धनत्वं दासद्वारैवेति सूचनाय दासधनमित्युक्तम् ।  
+प्रविश्य चान्तः परिचारै इत्यत्र अन्तर्वेश्मेति सम्बन्धः । परिचारैः सहेति योग्यपदाध्याहारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -69,6 +80,11 @@ _कर्ण बोला—_ भद्रे द्रौपदी! दास,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Repair now to the inner apartments of king Dhritarashtra and serve the king's relatives. We direct that that is now thy proper business. And, O princess, all the sons of Dhritarashtra and not the sons of Pritha are now thy masters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +115,11 @@ _कर्ण बोला—_ भद्रे द्रौपदी! दास,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O handsome one, select thou another husband now,--one who will not make thee a slave by gambling. It is well-known that women, especially that are slaves, are not censurable if they proceed with freedom in electing husbands. Therefore let it be done by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यं वृणीष्व पतिमाशु भाविनि  
@@ -116,6 +137,12 @@ _कर्ण बोला—_ भद्रे द्रौपदी! दास,
 
 अन्यमिति । पतिजयेनात्मजयं न मन्यसे चेदपतिका त्वं रत्यर्थमन्यं पतिं वृणीष्व । पतिषु कामवृत्तिर्यथेष्टं वर्तनं लोके स्त्रीणामवाच्यं दास्ये तु तत् विदितं प्रसिद्धम् । अतः परिमितपतिकाद्दारभावादनन्तपत्निकं दास्यमेव तवास्त्विति भावः ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नित्यं दास्य इत्यत्र विहिता वृत्तिः ।  
+दासीभूता इत्यत्र भवतीति योग्यपदाध्याहारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -127,6 +154,11 @@ _कर्ण बोला—_ भद्रे द्रौपदी! दास,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nakula hath been won, as also Bhimasena, and Yudhishthira also, and Sahadeva, and Arjuna. And, O Yajnaseni, thou art now a slave. Thy husbands that are slaves cannot continue to be thy lords any longer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +194,11 @@ _कर्ण बोला—_ भद्रे द्रौपदी! दास,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, doth not the son of Pritha regards life, prowess and manhood as of no use that he offereth this daughter of Drupada, the king of Panchala, in the presence of all this assembly, as a stake at dice?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +269,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Hearing these words, the wrathful Bhima breathed hard, a very picture of woe. Obedient to the king and bound by the tie of virtue and duty, burning everything with his eyes inflamed by anger, he said,--'O king, I cannot be angry at these words of this son of a Suta, for we have truly entered the state of servitude. But O king, could our enemies have said so unto me, it thou hadst not played staking this princess?'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं कुप्ये सूतपुत्रस्य राज-  
@@ -271,6 +313,11 @@ _भीमसेनने कहा—_ राजन्! मुझे सूत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Hearing these words of Bhimasena king Duryodhana addressed Yudhishthira who was silent and deprived of his senses, saying,--'O king, both Bhima and Arjuna, and the twins also, are under thy sway. Answer thou the question (that hath been asked by Draupadi). Say, whether thou regardest Krishna as unwon.' And having spoken thus unto the son of Kunti, Duryodhana. desirous of encouraging the son of Radha and insulting Bhima, quickly uncovered his left thigh that was like unto the stem of a plantain tree or the trunk of an elephant and which was graced with every auspicious sign and endued with the strength of thunder, and showed it to Draupadi in her very sight. And beholding this, Bhimasena expanding his red eyes, said unto Duryodhana in the midst of all those kings and as if piercing them (with his dart-like words),--'Let not Vrikodara attain to the regions, obtained by his ancestors, if he doth not break that thigh of thine in the great conflict.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनवचः श्रुत्वा राजा दुर्योधनस्तदा।  
@@ -280,6 +327,18 @@ _भीमसेनने कहा—_ राजन्! मुझे सूत�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ भीमसेनका यह कथन सुनकर उस समय राजा दुर्योधनने मौन एवं अचेतकी-सी दशामें बैठे हुए युधिष्ठिरसे इस प्रकार कहा—॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एष वै दासपुत्रेति इत्यत्र एषः दुर्योधनः ते कुमारकाश्च दासपुत्रेति मा ब्रयुरिति सम्बन्धः ।
+
+परं भयं पश्यति इत्यत्र पश्यति दुर्योधनः ।
+
+पापीयांस इमे भूत्वा इत्यत्र पापो दुर्योधनः तस्य इमे पापिनः अतिशयेन पापिनः पापीयांंसः, सम्यग्दुर्योधनदासतां प्राप्ता इत्यर्थः ।  
+॥ इति पञ्चाधिकशततमोऽध्यायः ॥
+
+इदं धर्मम् इत्यत्र अजानंतति लङात्मनेपदे प्रथमपुरुषबहुवचनम् । ज्ञातवन्त इत्यर्थः । दुर्दृष्टे दुःखेन दृष्टे अन्यबलात्कारेणापि दृष्ट इत्यर्थः । इमां च पूर्वम् इत्यत्र इमां द्यूतलीलां कितवः दुर्योधनः यस्मादग्रहीष्यत् तस्माद्दोषोऽप्यभविष्यत् । अत एव अपराजितात्मा न पराजित आत्मा मनो येन स तथोक्तः, जितमनस्को नेत्यर्थः ।
 </details>
 </details>
 
@@ -314,6 +373,11 @@ _वैशम्पायनजी कहते हैं—_ भीमसेन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And sparkles of fire began to be emitted from every organ of sense of Bhima filled with wrath, like those that come out of every crack and orifice in the body of a blazing tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +491,11 @@ _वैशम्पायनजी कहते हैं—_ भीमसेन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vidura then, addressing everybody, said,--'Ye kings of Pratipa's race, behold the great danger that ariseth from Bhimasena. Know ye for certain that this great calamity that threatens to overtake the Bharatas hath been sent by Destiny itself. The sons of Dhritarashtra have, indeed, gambled disregarding every proper consideration. They are even now disputing in this assembly about a lady (of the royal household). The prosperity of our kingdom is at an end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परं भयं पश्यत भीमसेनात्  
@@ -463,6 +532,11 @@ _विदुरजीने कहा—_ धृतराष्ट्रके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, the Kauravas are even now engaged in sinful consultations. Ye Kauravas, take to your heart this high precept that I declare. If virtue is persecuted, the whole assembly becometh polluted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिद्यूतं कृतमिदं धार्तराष्ट्रा  
@@ -480,6 +554,17 @@ _विदुरजीने कहा—_ धृतराष्ट्रके 
 
 अतिद्यूतं पणितद्रव्यमर्यादामतिक्रान्तम् । योगक्षेमौ योगो लब्धेन राज्यादिना सम्बन्धस्तस्य क्षेमः कल्याणं 'कुशलं क्षेममस्त्रियाम्' इत्यमरः ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गान्धारपुत्रस्य इत्यत्र हे कुरव इति सम्बोधनम् ।
+
+युधिष्ठिरश्चेत् इत्यत्र विवदति विशेषेण वदति ।
+
+यदुच्यते पापमतिः कृतघ्न इत्यत्र धिकृतः सद्भिरिधकृतः सूनुर्यस्य तेन राज्ञा धृतराष्ट्रेण सहैव पापमतिः सुयोधनः त्वया उच्यमानं महत् वाक्यं आक्रन्दनरूपवचनं यदि न श्रोष्यते, तर्हि तेन यदुच्यते तदेव वाक्यं प्रियार्थं दुर्योधनप्रियार्थं कुर्विति योजना ।
+
+मा क्लिश्यताम् इत्यत्र तथा सतीति योग्यपदाध्याहारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -491,6 +576,11 @@ _विदुरजीने कहा—_ धृतराष्ट्रके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If Yudhishthira had staked her before he was himself won, he would certainly have been regarded as her master. If, however a person staketh anything at a time when he himself is incapable of holding any wealth, to win it is very like obtaining wealth in a dream.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +599,11 @@ _विदुरजीने कहा—_ धृतराष्ट्रके 
 
 परिषत् सभा सम्प्रदुष्येत् धर्मातिक्रमादिति शेषः । कितवो युधिष्ठिरः अपराजितात्मा सन् पूर्वं चेत् अग्लहिष्यत् पणीकृतवानभविष्यत् तर्हि सा भवद्दासी स्यादेवेति भावः ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्मात्तद्द्वाऽप्यधर्मिष्ठ इत्यत्र ऽवा विकल्पोपमानयोःऽ इत्यभिधानात्, तद्द्वा तत् ऊरुदर्शनमिव मृत्युर्मविष्यति । मृत्योर्दर्शनमपि तव भविष्यतीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -520,6 +615,11 @@ _विदुरजीने कहा—_ धृतराष्ट्रके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listening to the words of the king of Gandhara, fall ye not off from this undoubted truth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -555,6 +655,13 @@ _विदुरजीने कहा—_ धृतराष्ट्रके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana, hearing Vidura thus speak, said,--'I am willing to abide by the words of Bhima, of Arjuna and of the twins. Let them say that Yudhishthira is not their master. Yajnaseni will then be freed from her state of bondage."
+
+"Arjuna at this, said,--"This illustrious son of Kunti, king Yudhishthira the just, was certainly our master before he began to play.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमस्य वाक्ये तद्वदेवार्जुनस्य  
@@ -584,6 +691,11 @@ _दुर्योधन बोला—_ द्रौपदी! मैं भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But having lost himself, let all the Kauravas judge whose master he could be after that."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईशो राजा पूर्वमासीद् ग्लहे नः  
@@ -612,6 +724,11 @@ _अर्जुनने कहा—_ कुन्तीनन्दन मह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Just then, a jackal began to cry loudly in the homa-chamber of king Dhritarashtra's palace. And, O king, unto the jackal that howled so, the asses began to bray responsively.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -648,6 +765,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And terrible birds also, from all sides, began to answer with their cries. And Vidura conversant with everything and the daughter of Suvala, both understood the meaning of those terrible sounds. And Bhishma and Drona and the learned Gautama loudly cried,--Swashti! Swashti!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वै शब्दं विदुरस्तत्त्ववेदी  
@@ -682,6 +804,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Gandhari and the learned Vidura beholding that frightful omen, represented everything, in great affliction, unto the king. And the king (Dhritarashtra) thereupon said,-- [^g2_2_70_7_n1]
+
+[^g2_2_70_7_n1]: A word of benediction, similar to 'Amen.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -718,6 +847,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Thou wicked-minded Duryodhana, thou wretch, destruction hath all ready overtaken thee when thou insultest in language such as this the wife of these bulls among the Kurus, especially their wedded wife Draupadi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतोऽसि दुर्योधन मन्दबुद्धे  
@@ -730,6 +864,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 _धृतराष्ट्र बोले—_ रे मन्दबुद्धि दुर्योधन! तू तो जीता ही मारा गया। दुर्विनीत! तू श्रेष्ठ कुरुवंशियोंकी सभामें अपने ही कुलकी महिला एवं विशेषतः पाण्डवोंकी धर्मपत्नीको ले आकर उससे पापपूर्ण बातें कर रहा है॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्षुद्रकर्मन् दुर्योधन ! ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -741,6 +880,11 @@ _धृतराष्ट्र बोले—_ रे मन्दबुद्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having spoken those words, the wise Dhritarashtra endued with knowledge, reflecting with the aid of his wisdom and desirous of saving his relatives and friends from destruction, began to console Krishna, the princess of Panchala, and addressing her, the monarch said,--'Ask of me any boon, O princess of Panchala, that thou desirest, Chaste and devoted to virtue, thou art the first of all my daughters-in-law.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -803,6 +947,11 @@ _धृतराष्ट्रने कहा—_ बहू द्रौपद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Draupadi said,--'O bull of the Bharata race, if thou will grant me a boon, I ask the handsome Yudhishthira, obedient to every duty, be freed from slavery. Let not unthinking children call my child Prativindhya endued with great energy of mind as the son of a slave.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददासि चेद् वरं मह्यं वृणोमि भरतर्षभ।  
@@ -830,6 +979,11 @@ _द्रौपदी बोली—_ भरतवंशशिरोमणे!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having been a prince, so superior to all men, and nurtured by kings it is not proper that he should be called the child of a slave.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजपुत्रः पुरा भूत्वा यथा नान्यः पुमान् क्वचित्।  
@@ -855,6 +1009,11 @@ _द्रौपदी बोली—_ भरतवंशशिरोमणे!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said unto her,--'O auspicious one, let it be as thou sayest. O excellent one, ask thou another boon, for I will give it. My heart inclineth to give thee a second boon. Thou dost not deserve only one boon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -889,6 +1048,11 @@ _धृतराष्ट्रने कहा—_ कल्याणि! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Draupadi said,--'I ask, O king, that Bhimasena and Dhananjaya and the twins also, with their cars and bows, freed from bondage, regain their liberty.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -979,6 +1143,21 @@ _द्रौपदी बोली—_ भगवन्! लोभ धर्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Dhritarashtra said,--'O blessed daughter, let it be as thou desirest. Ask thou a third boon, for thou hast not been sufficiently honoured with two boons. Virtuous in thy behaviour, thou art the foremost of all my daughters-in-law.
+
+Draupadi said,--'O best of kings, O illustrious one, covetousness always bringeth about loss of virtue. I do not deserve a third boon. Therefore I dare not ask any. O king of kings, it hath been said that a Vaisya may ask one boon; a Kshatriya lady, two boons; a Kshatriya male, three, and a Brahmana, a hundred. O king, these my husbands freed from the wretched state of bondage, will be able to achieve prosperity by their own virtuous acts!'"
+
+"Karna said,--'We have never heard of such an act (as this one of Draupadi), performed by any of the women noted in this world for their beauty. When the sons of both Pandu and Dhritarashtra were excited with wrath, this Draupadi became unto the sons of Pandu as their salvation. Indeed the princess of Panchala, becoming as a boat unto the sons of Pandu who were sinking in a boatless ocean of distress, hath brought them in safety to the shore.'"
+
+Vaisampayana continued,--"Hearing these words of Karna in the midst of the Kurus,--viz., that the sons of Pandu were saved by their wife,--the angry Bhimasena in great affliction said (unto Arjuna),--'O Dhananjaya, it hath been said by Devala three lights reside in every person, viz., offspring, acts and learning, for from these three hath sprung creation. When life becometh extinct and the body becometh impure and is cast off by relatives, these three become of service to every person. But the light that is in us hath been dimmed by this act of insult to our wife. How, O Arjuna, can a son born from this insulted wife of ours prove serviceable to us?
+
+"Arjuna replied,--'Superior persons, O Bharata, never prate about the harsh words that may or may not be uttered by inferior men. Persons that have earned respect for themselves, even if they are able to retaliate, remember not the acts of hostility done by their enemies, but, on the other hand, treasure up only their good deeds.'
+
+'Bhima said,--'Shall I, O king, slay, without loss of time all these foes assembled together, even here, or shall I destroy them, O Bharata, by the roots, outside this palace? Or, what need is there of words or of command? I shall slay all these even now, and rule thou the whole earth, O king, without a rival. And saying this, Bhima with his younger brothers, like a lion in the midst of a herd of inferior animals, repeatedly cast his angry glances around. But Arjuna, however, of white deeds, with appealing looks began to pacify his elder brother. And the mighty-armed hero endued with great prowess began to burn with the fire of his wrath. And, O king, this fire began to issue out of Vrikodara's ears and other senses with smoke and sparks and flames. And his face became terrible to behold in consequence of his furrowed brows like those of Yama himself at the time of the universal destruction. Then Yudhishthira forbade the mighty hero, embracing him with his arms and telling him 'Be not so. Stay in silence and peace.' And having pacified the mighty-armed one with eyes red in wrath, the king approached his uncle Dhritarashtra, with hands joined in entreaty."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

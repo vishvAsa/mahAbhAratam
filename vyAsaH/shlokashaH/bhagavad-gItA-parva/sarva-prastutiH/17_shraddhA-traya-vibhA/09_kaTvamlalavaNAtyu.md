@@ -41,6 +41,11 @@ title = "09 कट्वम्ललवणात्युष्णतीक्�
 
 17.9 The foods that are bitter, sour, very salty, over-hot, very pungent, dry and burning, are those that they the taste (Rasa) of bitterness and sourness, that are inordinately salty, hot, pungent, and that are dry and burning. Pungent foods are those which are unsuitable and difficult to be taken by others because of their being ver cold, ver hot etc. Dry things are those which cause the feeling of dryness in the eater. Burning foods are those which cause burning sensation. Foods of this kind are relished by men of Rajasik nature. They promote pain, sorrow and disease.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Dear to Rājasa-men is food, bitter, sour, saltish, over-hot, pungent, dry and burning; productive of pain, grief and illness.'
+</details>
 </details>
 
 </div>
@@ -114,9 +119,26 @@ dear to one having rajas.
 राजसा ज्ञेयाः सात्त्विकैश्चैत उपेक्षणीया इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ९</summary>
 
 कट्विति। कट्वादिरसानां सर्वात्मना अभावस्यारुच्यादिहेतुत्वात् सात्त्विकस्यापि कट्वादिरससेवा आवश्यक् येवेत्यत आह— अतिशब्द इति। कटुस्तिक्तः कटुरसस्य तीक्ष्णशब्देनोक्तत्वात्। अतिकटुर्निम्बादिः। अत्याम्लातिलवणौ प्रसिद्धौ। अत्युष्णः पाकोत्तरक्षणकालिकान्नादिः। अतितीक्ष्णः श्लेष्मप्रकोपकः मरिचादिः। अतिरूक्षः शोषकरो वातप्रकोपकः कोद्रवादिः। अतिविदाही तापकरः पित्तप्रकोपकः सर्षपादिः। आमयं रोगम्। ‘पाघ्राध्मा’ इति दाणो यच्छादेशादाह— प्रयच्छन्तीति॥९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The foods that are bitter, sour, saline, excessively hot, pungent, dry and burning, are liked by the Râjasic, causing pain, grief and disease.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कट्विति । अतिशब्दः कट्वादिभिः प्रत्येकं संबध्यते । अतिकटुरतितिक्तो निम्बादिः कटुकस्तिक्तशब्देनोच्यते । अत्यम्लोऽतिलवणोऽत्युष्णः अतितीक्ष्णो वृहन्मरीचादिः । रूक्षो निःस्नेहः प्रियङ्ग्वादिः विदाही सर्षपादिः । सद्योदुःखप्रदाः पश्चाच्छोकरोगप्रदा आहारा राजसस्येष्टाः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कट्विति । अतिशब्दः कट्वादिषु सप्तस्वपि संबध्यते । निम्बादिरतिकटुश्च । अत्यम्लश्च अतिलवणश्च अत्युष्णश्च प्रसिद्धः । मरीच्यादिरतितीक्ष्णश्च हिङ्ग्वादिरतिरूक्षश्च सर्षपादिरतिविदाही च कट्वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः । एते आहारा राजसप्रकृतिविशिष्टपुरुषस्येष्टाः । तदाहारफलमाह—दुःखेत । तात्कालिकहृदयसंतापादि दुःखम्, पश्चाद्भावि दौर्मनस्यं शोकः, व्याधिरामयः, तान्प्रयच्छन्तीति दुःखशोकामयप्रदाः सात्त्विकप्रकृतिमिच्छता परित्याज्या इत्यर्थः ।  
+तामसप्रकृतिभोज्यमाहारविशेषं दर्शयति—
 </details>
 </details>
 
@@ -133,6 +155,11 @@ dear to one having rajas.
 <details><summary>जयतीर्थः</summary>
 
 ॥17.9॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The foods that are very pungent, very sour, over-saline, over-hot, caustic, rough and burning, producing pain, grief (uneasiness of mind) and diseases are favourite with the Rajasas.
 </details>
 </details>
 
@@ -232,6 +259,16 @@ till the tongue is burnt with chillies. Ladysfinger; Puri; Kachori;
 pungent condiments; meat; fish; eggs; sweets; potato; fried bread; curd;
 brinjal; carrots; blackgram; onions; garlic; lemon; Masur; tea; coffee;
 betels; tobacco are Rajasic artciles of food.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The foods that are very bitter, sour, saltish, hot, pungent, dry and burning are liked by the Rājasika and are productive of pain, grief and disease.
+</details>
+
+<details><summary>Telang</summary>
+
+The kinds of food which are bitter, acid, saltish, too hot, sharp, rough, and. burning, and which cause pain. grief, and disease, are desired by the passionate.
 </details>
 </details>
 

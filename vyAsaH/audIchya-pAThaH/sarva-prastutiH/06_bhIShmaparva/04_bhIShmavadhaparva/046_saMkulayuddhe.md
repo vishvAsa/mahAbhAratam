@@ -29,6 +29,11 @@ title_full = "046 कौरव-पाण्डव-सेनाका घमा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said,--"O king, I will now describe to thee the combats of hundreds and thousands of foot-soldiers. O Bharata, in utter forgetfulness of all consideration due to others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् शतसहस्राणि तत्र तत्र पदातिनाम्।  
@@ -60,6 +65,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There the son recognised not the sire, the sire (recognised not) the son of his loins, the brother (recognised not) the brother, the sister's son (recognised not) the maternal uncle. The maternal uncle (recognised not) the sister's son, the friend not the friend.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पुत्रः पितरं जज्ञे पिता वा पुत्रमौरसम्।  
@@ -85,6 +95,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandavas and the Kurus fought as if they were possessed by demons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मातुलं च स्वस्रीयो न सखायं सखा तथा।  
@@ -109,6 +124,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some tigers among men, fell with cars into pieces.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +188,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the shafts of cars broke clashing against shafts, and the spikes of car-yokes against spikes of car-yokes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभिन्नास्तु महाकायाः संनिपत्य गजा गजैः ॥ ६ ॥  
@@ -199,6 +224,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some (warriors) united together encountered others that were united together, all desirous of taking one another's life-And some cars, obstructed by cars, were unable to move. And huge-bodied elephants with rent temples, falling upon huge elephants, angrily tore one another in many places with their tusks. Others, O king, encountering impetuous and huge ones of their species with arched edifices and standards (on their backs) and trained to the fight struck with their tusks, shrieked in great agony. Disciplined by training and urged on by pikes and hooks, elephants not in rut rushed straight against those that were in rut. And some huge elephants, encountering compeers in rut, ran, uttering cries like those of cranes, in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +289,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And many huge elephants, well-trained, and with juice trickling down from rent temples and mouth, mangle with swords, lances, and arrows, and pierced in their vital parts, shrieked aloud and falling down expired.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभिन्नैरपि संसक्ताः केचित् तत्र महागजाः।  
@@ -280,6 +315,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some, uttering frightful cries, ran in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +351,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The foot-soldiers that protected the elephants, endued with broad chests, and capable of smiting effectually, with wrath excited, and armed with pikes and bows, and bright battle-axes, and with maces and clubs, and short arrows, and lances, and with shafts, and stout bludgeons mounted with iron spikes and swords, well-grasped of the brightest polish, ran hither and thither, O king, and seemed resolved to take one another's life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +390,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the sabres of brave combatants rushing against one another steeped in human blood, seemed to shine brightly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजमानाश्च निस्त्रिंशाः संसिक्ता नरशोणितैः।  
@@ -370,6 +420,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the whiz of swords whirled and made to descend by heroic arms and falling upon the vital parts (of the bodies) of foes, became very loud.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +452,13 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the heart-ending wails of combatants in multitudinous hosts, crushed with maces and clubs, and cut off with well-tempered swords, and pierced with the tusks of elephants, and grained by tuskers, calling upon one another, were heard, O Bharata, to resemble the wails of those that are doomed to hell. And horsemen, on chargers of exceeding speed and furnished with outstretched tails resembling (the Plumes of) swans, rushed against one another.
+
+And hurled by them, long-bearded darts adorned with pure gold, fleet, and polished, and sharp-pointed, fell like snakes. And some heroic horsemen, on coursers of speed, leaping high, cut off the heads of car-warriors from their cars. And (here and there) a car-warrior, getting bodies of cavalry within shooting distance, slew many with straight shafts furnished with heads.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +522,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And many infuriate elephants adorned with trapping of gold, and looking like newly-risen clouds, throwing down steed, crushed them with their own legs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैर्विमुक्ता महाप्रासा जाम्बूनदविभूषणाः ।  
@@ -516,6 +583,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And some elephants struck on their frontal globes and flanks, and mangled by means of lances, shrieked aloud in great agony. And many huge elephants, in the bewildering of the melee, crushing steeds with their riders, threw them down. And some elephants, overthrowing with the points of their tusks, steeds with their riders, wandered, crushing cars with their standards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहूनपि हयारोहान् भल्लैः संनतपर्वभिः।  
@@ -540,6 +612,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some huge male elephants, from excess of energy and with the temporal juice gushing down in large quantities, slew steeds along with their riders by means of their trunks and legs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -612,6 +689,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fleet arrows polished and sharp-pointed and resembling snakes fell upon the heads, the temples, the flanks, and the limbs of elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साश्वारोहान् विषाणाग्रैरुत्क्षिप्य तुरगान् गजाः।  
@@ -662,6 +744,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And polished javelins of terrible mien, and looking like large meteoric flashes, hurled by heroic arms, felt hither and thither, O king, piercing through the bodies of men and horses, and cutting through coats of mail.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -784,6 +871,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And many taking out their polished sabres from sheaths made of the skins of leopards and tigers, slew the combatants opposed to them in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिदाक्षिप्य करिणः साश्वानपि रथान् करैः ॥ ३३ ॥  
@@ -815,6 +907,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many warriors, though themselves attacked and had the flanks of their bodies cut open, yet angrily fell upon (their foes) with swords, shields and battle-axes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -850,6 +947,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some elephants dragging down and overthrowing cars with their steeds by means of their trunks, began to wander in all directions, guided by the cries of those behind them. And hither and thither some pierced by javelins, and some cut asunder by battle-axes, and some crushed by elephants and others trod down by horses, and some cut by car-wheels, and some by axes, loudly called upon their kinsmen, O king. And some called upon their sons, and some upon their sires, and some upon brother and kinsmen. And some called upon their maternal uncles, and some upon their sister's sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -918,6 +1020,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And some called upon others, on the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृषा परिगताः केचिदल्पसत्त्वा विशाम्पते।  
@@ -943,6 +1050,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And a very large number of combatants, O Bharata, lost their weapons, or had their thighs broken. And other with arms torn off or sides pierced or cut open, were seen to wail aloud, from desire of life. And some, endued with little strength, tortured by thirst, O king, and lying on the field of battle on the bare ground, asked for water. And some, weltering in pools of blood and excessively weakened, O Bharata, greatly censured themselves and thy sons assembled together for battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुधिरौघपरिक्लिन्नाः क्लिश्यमानाश्च भारत ।  
@@ -962,6 +1074,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there were brave Kshatriyas, who having injured one another, did not abandon their weapons or set up any wails, O sire, On the other hand, lying in those places where they lay, roared with joyful hearts, and biting from wrath with their teeth their own lips, looked at one another with faces rendered fierce in consequence of the contraction of their eyebrows. And others endued with great strength and tenacity in great pain, afflicted by arrows and smarting under their wounds, remained perfectly silent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1016,6 +1133,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And other heroic car-warriors, deprived, in the encounter, of their own cars and thrown down and wounded by huge elephants, asked to be taken up on the cars of others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे क्लिश्यमानास्तु शरार्ता व्रणपीडिताः ॥ ४३ ॥  
@@ -1042,6 +1164,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many, O king, looked beautiful in their wounds like blossoming Kinsukas. And in all the divisions were heard terrific cries, countless in number. And in that awful combat destructive of heroes, the sire slew the son, the son slew the sire, the sister's son slew the maternal uncle, the maternal uncle slew the sister's son, friend slew friend, and relatives slew kinsmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1079,6 +1206,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even thus the slaughter took place in that encounter of the Kurus with the Pandavas. And in that frightful and terrible battle in which no consideration was shown (by anybody for anybody), the divisions of the Pandavas, approaching Bhishma, began to waver.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1141,6 +1273,11 @@ _संजय कहते हैं—_ भरतवंशी नरेश! उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of Bharata's race, the mighty-armed Bhishma, O king, with his standard which was made of silver and graced with the device of the palmyra with five stars, setting upon his great car, shone like the lunar orb under the peak of Meru."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

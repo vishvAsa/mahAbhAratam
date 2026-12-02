@@ -47,6 +47,11 @@ title = "51 बुद्ध्या विशुद्धया"
 (tendencies) which nourish (egoism), and the resulting pride, desire,
 wrath and possessiveness. 'With no feeling of mine' means free from the notion that what does not belong to oneself belongs to oneself; 'Who is tranil' means, who finds sole happiness in experiencing the self. One who has become like this and performs the Yoga of meditation becomes worthy for the state of Brahman. The meaning is that, freed from all bonds, he experiences the self as It really is.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'With Buddhi made holy, with Manas firmly reined in; with (sense) objects such as sound, resigned; and with loves and hates rejected.;
+</details>
 </details>
 
 </div>
@@ -144,11 +149,29 @@ things which come to hand for the maintenance of the body-. Therefore,
 स्यादित्यध्याहृतेन ब्रह्मभूयाय कल्पत इत्यन्तेनान्वयः।
 </details>
 
+
 <details><summary>रामरायः - ५१</summary>
 
 बुद्ध्येति श्लोकमवतारयति—सेयमिति। सेयं ज्ञानस्य परा निष्ठा कथं कार्येत्यत्रेदमुच्यत इत्यन्वयः। कथं कार्येति। केनोपायेन सम्पाद्येत्यर्थः। मुमुक्षुभिरिति शेषः। विशुद्धया बुद्ध्या युक्तःसन् धृत्या आत्मानं नियम्य च, शब्दादीन् विषयान् त्यक्त्वा, रागद्वेषौ चोदस्य, विविक्तसेवी लघ्वाशी यतवाक्कायमानसः नित्यं ध्यानयोगपरश्च भूत्वा नित्यं वैराग्यं समुपाश्रितःसन् , अहङ्कारं बलं दर्पं कामं क्रोधं परिग्रहं च विमुच्य निर्ममः शान्तश्च सन् ब्रह्मभूयाय कल्पत इति श्लोकत्रयान्वयः। विशुद्धया निष्कपटया बुद्ध्या सात्त्विक् या ‘प्रवृत्तिं च निवृत्तिं चे’ति श्लोकोक्तलक्षणया निश्चयात्मिकया युक्तःसन् धृत्या सात्त्विक् या पूर्वोक्तलक्षणयाऽऽत्मानमात्मत्वेनाभिमतं कार्य- करणसंघातं देहेन्द्रियसंघातं नियम्य उत्पथान्निवर्त्य मनःप्राणेन्द्रियक्रियाणामुच्छास्त्रमार्गविषयान्निवर्तनस्य सात्त्विकधृतिकार्यत्वादिति भावः। यद्वा नियम्य स्वाधीनीकृत्य यथा स्वयमिन्द्रियादिपरतन्त्रो न स्यात् तथा कृत्वेत्यर्थः। अत एव शब्दस्पर्शादीन् विषयान् त्यक्त्वा, न हि चपलेन्द्रियस्य चपलचित्तस्य च विषयत्यागः सम्भवति। तस्मान्मनइन्द्रियनिग्रहपूर्वकं शब्दादिविषयत्यागः कर्तव्य इति भावः। 
 
 ननु यदि सर्वात्मना विषयत्यागस्तर्हि शरीरमेव पतेदन्नपानाद्यभावात् , ततश्च ज्ञानोदयो न स्यादारम्भदशायामेव मरणात् , अत आह—सामर्थ्यादिति। ज्ञाननिष्ठाविधानसामर्थ्यादित्यर्थः। शरीरस्थितिमात्रानिति(?)। तन्मात्रफलकानित्यर्थः। केवलानिति। २न कामक्रोधादिहेतूनित्यर्थः। शरीरस्थितिमात्रफलकविषयातिरिक्तशब्दादिविषयांस्त्यक्त्वेत्यर्थः। ननु यदि शरीरस्थित्यर्थं विषयसेवा स्यात् , तर्हि अन्नपानादिविषयेषु रागः, अन्यत्र द्वेषश्च स्याद् , अत आह—रागद्वेषौ व्युदस्य चेति। अनुप्राप्तेष्विति, विषयेष्विति च शेषः ॥५१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Endued with a pure reason, controlling the self with firmness, abandoning sound and other objects, and laying aside love and hatred ;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+बुद्ध्येति त्रिभिः । बुद्धिरध्यवसायात्मिका । अध्यवसायस्तुऽसत्यं ज्ञानमनन्तं ब्रह्मऽ ऽअयमात्मा ब्रह्मऽ इति न्यायेन ब्रह्मणः सत्यज्ञानानन्दरूपत्वनिश्चयः आत्मनो ब्रह्माभिन्नत्वनिश्चयः ऽविकल्पो नहि वस्तुऽ इति न्यायेन प्रत्यगभिन्ने परे ब्रह्मणि मरौ जलवद्व्योम्नि नैल्यावद्देहादिसर्वदृश्यप्रपञ्चस्य कल्पितत्वनिश्चयः । एवंलक्षणाध्यवसायवती बुद्धिरत्र विवक्षिता । स्वात्मनि ब्रह्मण्यारोपितानात्मप्रत्ययनिरसने प्रवृत्तत्वाद्विदुषः । सा च विशुद्धा श्रुतियुक्तिभिनिश्चिताथर्तया संशयविपर्ययनिर्मुक्ता,तया विशुद्धया बुद्ध्या युक्तः सम्यगविनाभूतः सन् ब्रह्मनिष्ठायां प्रवृत्तो ब्रह्मविद्यतिर्धृत्या सात्त्विक्योक्तयात्मानं चित्तं बहिःप्रवृत्तेर्नियम्य चित्तस्य बहिःप्रावण्यं निरुध्य, चकारात्प्राणेन्द्रियक्रियाः सर्वाः सम्यङ्नियम्य शब्दादीन् शब्दस्पर्शरूपादीन् विषयान् त्यक्त्वा । विषयानुसंधानमकृत्वेत्यर्थः । यद्यपि बहिरन्तःकरणनिरोधे कृते सति विदुषः स्वतो विषयसंबन्धो न संभवति तथाप्यवशात्प्राप्तानामप्यनुसंधानं न करोतीत्यर्थः । रागद्वेषौ व्युदस्य च भिक्षाकालेऽपि प्राप्तेष्वर्थेष्विष्टेषु रागमनिष्टेषु द्वेषं च व्युदस्य परित्यज्येत्यर्थः । यद्वा व्युत्थानदशायां दृष्टेषु श्रोत्रियेषु हितकारिषु साधुषु वा रागस्तद्विपरीतेषु द्वेषस्तावभौ व्युदस्य । चकारात्समाधिविघ्नकारणं मोहमालस्यं जाड्यं प्रमादं च परित्यज्येत्यर्थः ।  
+किंच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+बुद्धयेति । विद्वान् विशुद्धया ऽध्यवसायलक्षणया बुद्धया युक्तः सन् धृत्या सत्त्वगुणविशिष्टया कार्यकारणलक्षणमात्मानं नियम्य च देहधारणेतरशब्दादिविषयांस्त्यक्त्वा तत्रापि रागद्वेषौ व्युदस्य च परित्यज्य ब्रह्मभूयाय कल्पत इत्युत्तरेणान्वयः ।  
+ततः किमित्यत आह—
 </details>
 </details>
 
@@ -165,6 +188,11 @@ things which come to hand for the maintenance of the body-. Therefore,
 <details><summary>जयतीर्थः</summary>
 
 ॥18.51॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Possessed of entirely pure mind (Buddhi), restraining the mind through fortitude, having eschewed Sabda and other objects of sense and cast off affection and disaffection.
 </details>
 </details>
 
@@ -270,6 +298,11 @@ attraction and hatred; व्युदस्य abandoning; च and.Commentary T
 The turbulent senses and the mind should be subdued with the help of the pure intellect or reason. Pure reason is a great power. Whenever the senses raise their heads and hiss; they should be hammered by the powerful rod of pure intellect or reason. Reason is the faculty of determination.Pure intellect The intellect that is free from lust;
 anger; greed; pride; doubt; misconception; etc. It is like a clear mirror. A pure intellect is Brahman Itself. It can be easily merged in Brahman. When the pure intellect is merged in Brahman; the reflected intelligence; Chidabhasa or Jiva; is also absorbed in Brahman. The Jiva becomes identical with Brahman; just as the ether in the pot becomes one with the universal ether when the pot is broken.The self The aggregate of the body and the senses.The aspirant withdraws the senses from their respective objects again and again through the repeated practice of Pratyahara (abstraction) and Dama (selfrestraint). Gradually the senses are fixed in the Self. Their outgoing tendencies are totally curbed. The aspirant attains supreme control of the senses by constant meditation;
 by the practice of dispassion he coners Raga (attachment); and through the practice of pure love or cosmic love or divine Preme he coners hatred.He abandons all luxuries. He keeps only those objects which are necessary for the bare maintenance of the body. He has neither attachment nor hatred even for those objects which are necessary for that purpose.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Endued with a pure understanding, controlling the mind with tenacity, relinquishing sense-objects such as sound, and laying aside likes and dislikes,
 </details>
 </details>
 

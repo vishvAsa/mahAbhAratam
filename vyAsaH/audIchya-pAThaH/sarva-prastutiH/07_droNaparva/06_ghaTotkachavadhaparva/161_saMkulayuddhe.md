@@ -29,6 +29,11 @@ title_full = "161 भीमसेन और अर्जुनका आक्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Then king Yudhishthira, and Bhimasena, the son of Pandu, O monarch, encompassed Drona's son on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरश्चैव भीमसेनश्च पाण्डवः।  
@@ -62,6 +67,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing this, king Duryodhana, aided by Bharadwaja's son, rushed against the Pandavas in that encounter. Then commenced a battle that was fierce and terrific, enhancing the fears of the timid.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजा भारद्वाजेन संवृतः।  
@@ -89,6 +99,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira, in wrath began to despatch vast numbers of Amvashthas, Malavas, Vangas, Sivis, and Trigartas, to the domain of the dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अम्बष्ठान् मालवान् वङ्गान् शिबींस्त्रैगर्तकानपि ॥ ३ ॥  
@@ -115,6 +130,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhima also, mangling the Abhishahas, the Surasenas, and other Kshatriyas difficult to defeat in battle, made the earth miry with blood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीषाहान् शूरसेनान् क्षत्रियान् युद्धदुर्मदान् ॥ ४ ॥  
@@ -140,6 +160,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The diademdecked (Arjuna) of white steeds despatched, O king, the Yaudheyas, the Mountaineers, the Madrakas, and the Malavas also, to the regions of the dead. Forcibly struck with swiftly-coursing shafts, elephants began to fall down on the earth like double-crested hills.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +218,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Strewn with the lopped-off trunks elephants that still moved in convulsions, the earth seemed as if covered with moving snakes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृत्तैर्हस्तिहस्तैश्च चेष्टमानैरितस्ततः ॥ ७ ॥  
@@ -218,6 +248,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Covered with the fallen umbrellas of kings that were adorned with gold, the field of battle looked resplendent like the firmament at the end of the Yuga bespangled with suns, moons and stars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +280,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+About this time a fierce uproar arose near Drona's car, in the midst of which could be heard the words, 'Slay', 'Strike fearlessly', 'Pierce', 'cut in pieces'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हत प्रहरताभीता विध्यत व्यवकृन्तत ॥ ९ ॥  
@@ -271,6 +311,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drona, however, filled with rage, began to destroy by means of the Vayavya weapon the foes about him, like a mighty tempest destroying gathering masses of clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणस्तु परमक्रुद्धो वायव्यास्त्रेण संयुगे ॥ १० ॥  
@@ -296,6 +341,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus treated by Drona, the Panchalas fled away, from fear, in the very sight to Bhimasena and the high-souled Partha. Then the diadem-decked (Arjuna) and Bhimasena soon checked the flight of their troops and accompanied by a large car-force attacked the vast force of Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +401,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vibhatsu attacking the right and Vrikodara the left, they both poured on Bharadwaja's son two dense showers of arrows. The mighty car-warriors among the Srinjayas and the Panchalas, with the Matsyas and the Somakas, O king, followed the two brothers thus engaged (in that encounter with Drona). Similarly, many foremost of car-warriors, skilled in smiting, belonging to thy son, accompanied by a large force, proceeded towards Drona's car (for supporting the latter).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीभत्सुर्दक्षिणं पार्श्वमुत्तरं तु वृकोदरः ॥ १३ ॥  
@@ -380,6 +435,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the Bharata host, slaughtered by the diadem-decked (Arjuna) and overcome with and afflicted by the darkness, began to break.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +493,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy son himself, and Drona, both endevoured to rally them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणेन वार्यमाणास्ते स्वयं तव सुतेन च ॥ १७ ॥  
@@ -459,6 +524,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy troops, however, O king, could not be checked in their flight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा पाण्डुपुत्रस्य शरैर्दीर्यमाणा महाचमूः ॥ १८ ॥  
@@ -484,6 +554,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, that vast host, slaughtered by the shafts of Pandu's son, began to fly away in all directions in that hour when the world was enveloped with gloom. Many kings, abandoning the animals and vehicles they rode, fled away on all sides, O monarch, overwhelmed with fear'."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

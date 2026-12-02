@@ -27,6 +27,7 @@ title = "23 यदि ह्यहम्"
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः - मूलम्</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.23॥
@@ -36,6 +37,7 @@ title = "23 यदि ह्यहम्"
 इति शङ्कायाम् उच्यते —  
 "यदि ह्य् अहम्" इति।  
 </details>
+
 
 ॥3.23॥ अहं सर्वेश्वरः सत्यसङ्कल्पः स्व-सङ्कल्प-कृत-- जगद्-उदय-विभव-लय-लीलः  
 
@@ -60,6 +62,7 @@ title = "23 यदि ह्यहम्"
 तत्-तद्-अनुष्ठानाधीनं फलं न स्यात्।  
 </details>
 
+
 स्व-च्छन्दतो जगद्-उपकृतये मर्त्यो जातो ऽपि  
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -82,6 +85,7 @@ title = "23 यदि ह्यहम्"
 
 इत्य्-आदिकम् अत्रानुसंहितम्।
 </details>
+
 
 मनुष्येषु शिष्ट-जनाग्रेसर--वसु-देव-गृहे अवतीर्णस्  
 
@@ -112,6 +116,7 @@ title = "23 यदि ह्यहम्"
 तत्र तत्-तज्-जातीयत्व-बुद्ध्या पुरुषाणाम् अनुविधेयानुष्ठानत्वं स्याद् इति।
 </details>
 
+
 अतन्द्रितः सर्वदा **यदि न वर्तेयम्**  
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -119,6 +124,7 @@ title = "23 यदि ह्यहम्"
 "अतन्द्रितः" — अनुदासीनः।  
 "सर्वदा" इति जातुशब्दार्थः; "जातु अपि" इति हि तद्-अभिप्रायः।
 </details>
+
 
 **मम** शिष्ट-जनाग्रेसर--वसु-देव-सूनोर् **वर्त्म**  
 
@@ -139,6 +145,7 @@ title = "23 यदि ह्यहम्"
 "अनुवर्तन्ते" — अनुवर्तेरन् इत्य्-अर्थः;  
 प्रसङ्ग-रूपस्यापि सिद्धवत्-काराभिप्रायेण वर्तमान-व्यपदेशः। 
 </details>
+
 
 ते च स्व-कर्तव्याननुष्ठानेन,  
 अकरणे प्रत्यवायेन च  
@@ -161,6 +168,11 @@ title = "23 यदि ह्यहम्"
 <details><summary>आदिदेवानन्दः</summary>
 
 3.23 If I, the Lord of all, whose will is always true, whose sport consists in creation, sustentation and dissolution of universe at My will, even though I am born at My pleasure as a man to help the world - if, I thus incarnating in the family of Vasudeva who is the foremost among virtuous men, did not contine to work unwearied at all times suitable to that family, then, these men with incomplete knowledge would follow My path, thinking that the way adopted by the son of virtuous Vasudeva alone is the real way. And in place of winning the self, they would go to Naraka because of their failure to do what ought to be done and also because of the sin arising from non-performance of duty.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Did I not, for once, out of indolence, engage in work, all mankind, Pārtha!^1 will copy My ways in everyway.'
 </details>
 </details>
 
@@ -218,11 +230,29 @@ completely.-Tr.\]
 कर्माधिकारिणः सन्तोऽनुवर्तन्तेऽनुवर्तेरन्। सर्वशः सर्वप्रकारैः।
 </details>
 
+
 <details><summary>रामरायः - २३</summary>
 
 यदीति। ननु तव किं लोकसङ्ग्रहेण फलम्? अतो मा कुरुष्व त्वमपि कर्मेत्यत आह भगवान्— यदीति। यदि ह्यहमतन्द्रितः सन् जातु कर्मणि न वर्तेय इत्यन्वयः। अतन्द्रितः इत्यनेन कर्मत्यागे हेतुरलसत्वं सूचितम्। यद्यप्यात्मनिष्ठः पुरुष आत्मानन्दानुभव- पारवश्यादेव कर्म जहाति, न त्वालस्यात् , तथापि आलस्यप्रयुक्तः कर्मत्यागोऽनुचित इति बोधनायातन्द्रित इत्युक्तम्। ममेति। ज्ञान- बलादिभिरुत्कृष्टस्येत्यर्थः॥२३॥
 
 [[१८०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+For, should I not ever engage in action, unwearied, men would in all matters follow My path, O son of Prithâ.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यदीति द्वाभ्याम् । अहं कृतार्थोऽस्मीति वा न कर्मणा मम साध्यमस्तीति वाप्यहमतन्द्रितः मन्त्रतन्त्रप्रयोगादावप्रमत्तो भूत्वा जातु कचित्कदाचिदपि कर्मणि विहिते न वर्तेयं यदि विहितकर्मकर्ता न स्यां चेत् मामकर्मार्णं दृष्ट्वा सर्वे मनुष्या अप्यकर्माणो भवेयुः । हि यस्मात्कारणान्मनुष्याः सर्वे भगवानयं सर्वज्ञ इति मयि सर्वज्ञत्वबुद्ध्या मम वर्त्म मदीयमेव मार्गमनुवर्तन्ते अश्रेष्ठस्य श्रेष्ठानुसारित्वनियमात् । मया कर्मणि त्यक्ते स्वयमपि कर्म त्यजेयुरित्यर्थः ।  
+ननु तैरपि कर्म त्यज्यतां ततः कोऽनर्थ इत्यत आह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदि हीति । हे पार्थ ! सम्यग्ज्ञानप्राप्य ईश्वरो ऽप्यहमतन्द्रितः अप्रमत्तः सन् जातु कदाचित् श्रौतस्मार्तकर्मणि न वर्तेय यदि, तदा मदनुष्ठानानुकारिणः त्रैवर्णिका भविष्यन्तीति मनुष्याः सर्वेश्वरस्य मम वर्त्म मार्गं सर्वशः सर्वप्रकारैरनुवर्तन्ते अनुकरिष्यन्तीति निश्चयद्योतको हिशब्दः ।  
+सर्वेश्वरस्य तव वर्त्मानुवर्तनं मनुष्याणामुचितमेव ; तत्र तेषां का हानिरिति तत्राह —
 </details>
 </details>
 
@@ -240,6 +270,11 @@ completely.-Tr.\]
 
 ॥3.23॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+For, if I should not continue ever unwearied to work, all men, O Partha, would follow my path.
+</details>
 </details>
 
 </div>
@@ -249,12 +284,25 @@ completely.-Tr.\]
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥3.23 3.25॥ यदीत्यादि लोकसंग्रहमित्यन्तम्। किं च विदितवेद्यः कर्म चेत् त्यजेत् तत् लोकानां दुर्भेद एव एकप्रसिद्धपक्षशिथिलितास्थाबन्धत्वेनाप्ररूढिलक्षणो जायेत +++(S K जायते)+++। यतः +++(S omits यतः)+++ कर्मवासनां च न मोक्तुं शक्नुवन्ति ज्ञानधारां च नाश्रयितुम् अथ च शिथिलीभवन्ति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 3.23 See Comment under 3.25
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यदि ह्यहं न वर्तेयं जातु कर्मण्यतन्द्रितः ।  
+मम वर्त्मानुवर्तेरन्मनुष्याः पार्थ सर्वशः ॥ २३ ॥
+
+यदि अहं वर्णाश्रमोचिते कर्मणि अतन्द्रितः असंजातालस्यः सन्  
+कदाचिदपि न वर्तेयं न तिष्ठेयम् । तत् सर्व एव मनुष्याः कर्मणि  
+अधिकृताः मानवाः प्रमाणभूतचरितस्य मम वर्त्म  
+मार्गमाचारम् अनुवर्तेरन् अनुसरेयुः ॥ २३ ॥
+
+प्. ७६) किंच अत इत्याह
 </details>
 </details>
 
@@ -325,6 +373,16 @@ read varteya instead of varteyam.-Tr.\] vigilantly in action, men will follow My
 3.23 यदि if; हि surely; अहम् I; न not; वर्तेयम् engage Myself in action;
 जातु ever; कर्मणि in action; अतन्द्रितः unwearied; मम My; वर्त्म path;
 अनुवर्तन्ते follow; मनुष्याः men; पार्थ O Partha; सर्वशः in every way.Commentary If I remain inactive; people also will imitate Me and keep iet. They will all become Tamasic and pass into a state of inertia.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If ever I cease to be vigilantly engaged in action, O Pārtha, (then) people (would) follow My footsteps in everyway.
+</details>
+
+<details><summary>Telang</summary>
+
+For should I at any time not engage without sloth in action, men would follow in my path from all sides, O son of Prithâ!
 </details>
 </details>
 

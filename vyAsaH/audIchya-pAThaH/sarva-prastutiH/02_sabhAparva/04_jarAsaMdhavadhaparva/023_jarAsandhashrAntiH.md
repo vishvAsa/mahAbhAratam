@@ -92,6 +92,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am Hrishesha otherwise called Sauri, and these two heroes among men are the sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स नृपतिर्युद्धं वव्रे महाद्युतिः।  
@@ -112,6 +117,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 4–13)</summary>
+
+O king of Magadha, we challenge thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +203,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय भयानक पराक्रम करनेवाले बुद्धिमान् राजा जरासंधने भीमसेनसे कहा—‘भीम! आओ, मैं तुमसे युद्ध करूँगा; क्योंकि श्रेष्ठ पुरुषसे लड़कर हारना भी अच्छा है’॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भीम योत्स्य इत्यत्र श्रेयसा श्रेष्ठेन, ऽभावे क्तःऽ इति वचनात् निर्जितं निर्गतो जयः पराजयः वरं श्रेष्ठम् ।
 </details>
 </details>
 
@@ -346,6 +361,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fight standing before us. Either set free all the monarchs, or go thou to the abode of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहुपाशादिकं कृत्वा पादाहतशिरावुभौ ।  
@@ -370,6 +390,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 15–16)</summary>
+
+"Jarasandha said,--'I never make a captive of a king without first vanquishing him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +446,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 17–20)</summary>
+
+Who hath been kept here that hath not been defeated in war?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +554,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 21–23)</summary>
+
+This, O Krishna, it hath been said, is the duty that should be followed by the Kshatriyas, viz., to bring others under sway by the exhibition of prowess and then to treat them as slaves. Having gathered these monarchs with the intention of offering them as sacrifices unto the god, how shall I, O Krishna, from fear liberate them to-day, when I recollect also the duty I have recited of a Kshatriya?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्युद्धं ततो द्रष्टुं समेताः पुरवासिनः।  
@@ -573,6 +608,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 24–26)</summary>
+
+With troops against troops arrayed in order of battle, or alone against one, or against two, or against three, at the same time or separately, I am ready to fight.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ परमसंहृष्टौ बलेन बलिनां वरौ।  
@@ -608,6 +648,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 
 उत्सार्यजनं हस्तबाहुबन्धेन परस्परापसारणाद्दूरीकृतप्रेक्षकजनम्‌ । उपप्लवे युद्धभूमौ उपह्वरे इति पाठे निकटदेशे ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तयुद्धमुत्सार्य जनम् इत्यत्र उप समीपे ह्वये द्रष्टृजनानामन्योन्यमाह्वाने सति तं जनं उत्सार्येत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -633,6 +678,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 
 प्रकर्षणे पश्चादपसारणे इतरोऽनुकर्षति अवाङ्मुखं पातयितुम्‌ । आकर्षणे अर्वाक्कर्षणे इतरो विकर्षति तिर्यक्‌ नयतीत्यर्थः । आचकर्षतुः देहौ विलिलिखतुः प्रहारैरिति शेषः ॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विकर्षतां आकर्षतां इति लङि लुङि वा द्विवचनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -642,6 +692,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 27–28)</summary>
+
+Vaisampayana said,--"Having spoken thus, and desiring to fight with those heroes of terrible achievements, king Jarasandha ordered (his son) Sahadeva to be installed on the throne.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +749,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O bull of the Bharata race, the king, on the eve of battle, thought of his two generals Kausika and Chitrasena.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्तिकस्य तु मासस्य प्रवृत्तं प्रथमेऽहनि।  
@@ -718,6 +778,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 30–34)</summary>
+
+These two, O king, were formerly called by everybody in the world of men by the respectful appellations of Hansa and Dimvaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -838,6 +903,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, that tiger among men, the lord Sauri ever devoted to truth, the slayer of Madhu, the younger brother of Haladhara, the foremost of all persons having their senses under complete control, keeping in view the command of Brahma and remembering that the ruler of Magadha was destined to be slain in battle by Bhima and not by the descendant of Madhu (Yadavas), desired not to slay himself king Jarasandha, that foremost of all men endued with strength, that hero possessed of the prowess of a tiger, that warrior of terrible valour."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

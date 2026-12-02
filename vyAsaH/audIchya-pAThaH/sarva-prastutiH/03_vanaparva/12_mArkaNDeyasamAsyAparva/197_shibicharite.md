@@ -28,6 +28,11 @@ title_full = "197 इन्द्र और अग्निद्वारा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'One day it was resolved by the gods that they should descend on the earth and try the goodness and virtue of king Sivi, the son of Usinara. And addressing each other,--'Well'--Agni and Indra came to the earth. And Agni took the form of a pigeon flying away from Indra who pursued him in the form of a hawk, and that pigeon fell upon the lap of king Sivi who was seated on an excellent seat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानां कथा संजाता महीतलं गत्वा महीपतिं शिबिमौशीनरं साध्वेनं शिबिं जिज्ञास्याम इति। एवं भो इत्युक्त्वा अग्नीन्द्रावुपतिष्ठेताम्॥१॥
@@ -68,6 +73,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the priest thereupon addressing the king said, 'Afraid of the hawk and desirous of saving its life, this pigeon hath come to thee for safety.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +143,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The learned have said that the falling of a pigeon upon one's body forebodeth a great danger. Let the king that understands omens give away wealth for saving himself from the danger indicated.' And the pigeon also addressed the king and said, 'Afraid of the hawk and desirous of saving my life I have come to thee for protection. I am a Muni. Having assumed the form of a pigeon, I come to thee as a seeker of thy protection. Indeed, I seek thee as my life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कपोतो राजानमब्रवीत्। प्राणरक्षार्थं श्येनाद् भीतो भवन्तं प्राणार्थी प्रपद्ये अङ्गैरङ्गानि प्राप्यार्थी मुनिर्भूत्वा प्राणांस्त्वां प्रपद्ये॥६॥
@@ -156,6 +171,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know me as one possessed of Vedic lore, as one leading the Brahmacharya mode of life, as one possessed also of self-control and ascetic virtues. And know me further as one that has never spoken disagreeably unto his preceptor, as one possessed of every virtue indeed, as one that is sinless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वाध्यायेन कर्शितं ब्रह्मचारिणं मां विद्धि । तपसा दमेन युक्तमाचार्यस्याप्रतिकूलभाषिणम् । एवं युक्तमपापं मां विद्धि ॥ ७ ॥
@@ -176,6 +196,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I repeat the Vedas, I know their prosody; indeed, I have studied all the Vedas letter by letter. I am not a pigeon. Oh, do not yield me up to the hawk.
+
+The giving up of a learned and pure Brahmana can never be a good gift.' And after the pigeon said so, the hawk addressed the king, and said, 'Creatures do not come into the world in the same particular order. In the order of creation, thou mayst, in a former birth, have been begotten by this pigeon. It is not proper for thee, O king, to interfere with my food by protecting this pigeon (even though he might have been thy father).' And thus addressed, the king said, 'Hath any one, before this, seen birds thus speak the pure speech of man? Knowing what this pigeon sayeth, and this hawk also, how can we act to-day according to virtue? He that giveth up an affrighted creature seeking protection, unto its foe, doth not obtain protection when he is in need of it himself. Indeed, the very clouds do not shower rain seasonably for him, and the seeds though scattered do not grow for him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +305,11 @@ _राजा बोले—_ अहो! आजसे पहले किसन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that giveth up an afflicted creature seeking protection unto its foe, hath to see his offspring die in childhood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्य वर्षं वर्षति वर्षकाले  
@@ -301,6 +333,11 @@ _राजा बोले—_ अहो! आजसे पहले किसन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ancestor of such a person can never dwell in heaven; indeed, the very gods decline to accept the libations of clarified butter poured by him into the fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +368,11 @@ _राजा बोले—_ अहो! आजसे पहले किसन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that giveth up an affrighted creature seeking protection, unto its foe, is struck with the thunder-bolt by the gods with Indra at their head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोघमन्नं विन्दति चाप्रचेताः  
@@ -359,6 +401,13 @@ _राजा बोले—_ अहो! आजसे पहले किसन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The food that he eateth is unsanctified, and he, of a narrow soul, falleth from heaven very soon.
+
+O hawk, let the people of the Sivi tribe place before thee a bull cooked with rice instead of this pigeon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +442,11 @@ _राजा बोले—_ अहो! आजसे पहले किसन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And let them also carry to the place where thou livest in joy, meat in abundance.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +489,11 @@ _बाज बोला—_ राजन्! मैं आपसे ऋषभक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing this, the hawk said, 'O king, I do not ask for a bull, nor, indeed, any other meat, nor meat more in quantity than that of this pigeon. It hath been given to me by the gods. The creature, therefore, is my food today in consequence of its death that hath been ordained. Therefore, O monarch, give it up to me.' Thus addressed by the hawk, the king said, 'Let my men see and carefully carry the bull to thee with every limb entire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्षाणं वेहतमनूनं नयन्तु  
@@ -463,6 +522,11 @@ _राजाने कहा—_ बाज! उक्षा (ऋषभकन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let that bull be the ransom of this creature afflicted with fright and let it be carried to thee before my eyes. Oh, slay not this pigeon! I will yield up my very life, yet I would not give up this pigeon. Dost thou not know, O hawk, that this creature looketh like a sacrifice with the Soma juice? O blessed one, cease to take so much trouble for it. I cannot, by any means, yield up the pigeon to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,6 +583,11 @@ _राजाने कहा—_ बाज! उक्षा (ऋषभकन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, O hawk, if it pleases thee, command me to do some such thing which I may do for thee, which may be agreeable to thee, and upon doing which the men of the Sivi tribe may yet in joy bless me in terms of applause. I promise thee that I will do what thou mayst did me do.' And at this appeal of the king, the hawk said, 'O king, if thou givest me as much flesh as would be equal to the weight of the pigeon, cutting it off thy right thigh;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊरोर्दक्षिणादुत्कृत्य स्वपिशितं तावद् राजन् यावन्मांसं कपोतेन समम्। तथा तस्मात् साधु त्रातः कपोतः प्रशंसेयुश्च शिबयः कृतं च प्रियं स्यान्ममेति॥२०॥
@@ -536,6 +605,11 @@ _बाज बोला—_ राजन्! अपनी दायीं जा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+then can the pigeon be properly saved by thee; then wouldst thou do what would be agreeable to me and what the men of the Sivi tribe would speak of in terms of praise.' And the king agreed to this and he cut off a piece of flesh from his right thigh and weighed it against the pigeon. But the pigeon weighed heavier. And thereupon the king cut off another piece of his flesh, but the pigeon still weighed heavier, and then the king cut off pieces of flesh from all parts of his body and placed them on the scale. But the pigeon still weighed heavier, and then the king himself ascended the scale and he felt no grief at this and beholding this, the hawk disappeared there saying--(The pigeon hath been) Saved,--And the king asked the pigeon saying, 'O pigeon, let the Sivis know who the hawk is.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +659,11 @@ _बाज बोला—_ राजन्! अपनी दायीं जा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+None but the lord of the universe could do as he did.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ राजा स्वयमेव तुलामारुरोह। न च व्यलीकमासीद् राज्ञ एतद् वृत्तान्तं दृष्ट्वा त्रात इत्युक्त्वा प्रालीयत श्येनोऽथ राजा अब्रवीत्॥२३॥
@@ -610,6 +689,11 @@ _बाज बोला—_ राजन्! अपनी दायीं जा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Holy One, answer thou this question of mine!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +723,11 @@ _बाज बोला—_ राजन्! अपनी दायीं जा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the pigeon then said, 'I am the smoke-bannered Agni called also Vaiswanara. The hawk is none other than Sachi's lord armed with the thunder-bolt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -724,6 +813,13 @@ _कबूतर बोला—_ राजन्! मैं धूममयी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Suratha, thou art a bull among men. We came to try thee. These pieces of flesh, O king, that thou hast cut off with thy sword from thy body for saving me have caused gashes in thy body.
+
+I will make these marks auspicious and handsome and they will be of the colour of gold and emit a sweet perfume, and earning great fame and respected by the gods and the Rishis thou shall long rule these subjects of thine, and a son will spring from thy flank who shall be called Kapataroman. O king, thou shalt obtain this son of the name of Kapataroman from out of thy own body and thou wilt behold him become the foremost of the Saurathas, blazing with renown, possessed of bravery and great personal beauty!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

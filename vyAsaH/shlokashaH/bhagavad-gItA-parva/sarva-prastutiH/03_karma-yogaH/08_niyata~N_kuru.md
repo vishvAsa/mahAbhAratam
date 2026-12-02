@@ -27,6 +27,7 @@ title = "08 नियतङ् कुरु"
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः - मूलम्</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.8॥  
@@ -37,6 +38,7 @@ title = "08 नियतङ् कुरु"
 
 इत्य् आदेः साक्षाद् उत्तरम् आह - "नियतम्" इत्य् आदिना।
 </details>
+
 
 ॥3.8॥ **नियतं** व्याप्तम्।  
 प्रकृति-संसृष्टेन हि व्याप्तं **कर्म**।  
@@ -76,6 +78,7 @@ title = "08 नियतङ् कुरु"
 ज्ञान-निष्ठाया अपीति। 
 </details>
 
+
 > नैष्कर्म्यं पुरुषो ऽश्नुते (गीता 3।4)
 
 इति प्रक्रमाद्  
@@ -103,6 +106,7 @@ title = "08 नियतङ् कुरु"
 इत्य् अर्थः। 
 </details>
 
+
 ज्ञान-निष्ठाधिकारिणो ऽप्य्  
 अनभ्यस्त-पूर्वतया ह्य् अनियतत्वेन दुःशकत्वात् सप्रमादत्वाच् च  
 ज्ञान-निष्ठायाः कर्मनिष्ठैव ज्यायसी। 
@@ -124,6 +128,7 @@ title = "08 नियतङ् कुरु"
 तस्येहाभिप्रेतत्वं दर्शितम्। 
 </details>
 
+
 अत आत्म-ज्ञानस्यापि कर्म-योगान्तर्गतत्वात्  
 स एव ज्यायान्  
 इत्य् अर्थः।  
@@ -139,6 +144,7 @@ title = "08 नियतङ् कुरु"
 इति भावः।  
 </details>
 
+
 <details><summary>वेङ्कटनाथः</summary>
 
 उत्तरार्धस्यावतारम् आह यदीति।  
@@ -153,6 +159,7 @@ title = "08 नियतङ् कुरु"
 अत्र त्व् अकर्मणः इति बहुव्रीहिः,  
 ते इत्य् अनेन सामानाधिकरण्याद् इति व्यञ्जनायाकर्मणस् ते ज्ञाननिष्ठस्येत्य् उक्तम्। 
 </details>
+
 
 ज्ञान-निष्ठोपकारिणी शरीर-यात्रापि न सेत्स्यति।
 
@@ -217,6 +224,8 @@ title = "08 नियतङ् कुरु"
 इति भावः। 
 </details>
 
+
+
 महा-यज्ञादिकं कृत्वा  
 तच्-छिष्टाशनेनैव शरीर-धारणं कार्यम्। +++(5)+++ 
 
@@ -226,6 +235,7 @@ title = "08 नियतङ् कुरु"
 स्वारसिकं विशरारुत्वं द्योतयति शरीर-शब्दः +++(→कथम्??)+++।  
 एवकारेण न्यायार्जन--यज्ञ-शिष्टाशनादेर् नियम-विधित्वं द्योतितम्।
 </details>
+
 
 > आहार-शुद्धौ सत्त्व-शुद्धिः  
 > सत्त्व-शुद्धौ ध्रुवा स्मृतिः।  
@@ -240,6 +250,7 @@ title = "08 नियतङ् कुरु"
 इत्य् अभिप्रायेण आहाराशुद्धि-श्रुत्य्-उपादानम्।  
 </details>
 
+
 > "भुञ्जते ते त्व् अघं पापाः" (गीता 3।13) 
 
 इति च वक्ष्यते।  
@@ -248,6 +259,8 @@ title = "08 नियतङ् कुरु"
 श्रौतस्यार्थस्यात्रापि विवक्षितत्व-ज्ञापनाय  
 वक्ष्यमाणताम् आह "ते त्व् अघम्" इति।  
 </details>
+
+
 
 अतो ज्ञान-निष्ठस्यापि कर्माकुर्वतो  
 देह-यात्रा न सेत्स्यति। 
@@ -261,6 +274,7 @@ title = "08 नियतङ् कुरु"
 अभिप्रायिकं शाब्दं चाखिलम् अर्थं  
 सुख-ग्रहणाय सङ्कलय्य दर्शयति यत इति। 
 </details>
+
 
 यतश् च कर्म-योगे ऽप्य्  
 आत्मनो ऽकर्तृत्व-भावनया  
@@ -300,6 +314,11 @@ Action is superior to non-action, i.e., even to the devotee of Jnana. Because of
 Performing 'great sacrifices' with the help of honestly earned wealth, the body should be sustained by consuming the remainders left after such sacrifices. This is made clear from scriptural texts like, 'When the food is pure, the Sattva (mind or inner organ) becomes pure; when the Sattva is pure, then the remembrance (meditation) will be steady' (Cha. U., 7.26.2). Sri Krsna himself will declare: 'The sinful ones who cook food for their own sake eat sin (3.13). Conseently,even the sustenance of the body will not be possible in the case of one who practises Jnana-nistha, and does not act. In other ways also Karma Yoga is superior to Jnana Yoga even in respect of one who is alified for Jnana-nistha; for, obligatory and occasional rites like the 'great sacrifices' must be carried out by one who follows Jnana Yoga too, as he has to sustain the body until he attains perfection. Besides, the understanding of the true nature of the self is incorporated in Karma Yoga, as it involves the contemplation of the self as being a non-agent. It is also in line with the nature of life (Prakrti). Karma Yoga, is for these reasons easier and it is free from danger of downfall. Therefore, you must perform Karma Yoga only. This is the purport of the verse. If it is contended that any action such as earning money implies 'I-ness',
 'My-ness' etc., and will therefore be disturbing to the senses, and that
 such a person devoted often to works will be in bondage through subtle impressions of his acts, Sri Krsna says:
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Action is inherent. Do it (then). Action verily is superior to non-action (a-karma). Without action, thou shalt not be able even to sustain bodily existence.'
 </details>
 </details>
 
@@ -391,6 +410,7 @@ bondage-that too is wrong.' How;
 अपिचेत्यन्तःकरणशुद्धिसमुच्चयार्थः।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 नियतमिति। त्वं नियतं कर्म कुरु, हि अकर्मणः कर्म ज्यायः। अकर्मणः ते शरीरयात्राऽपि न च प्रसिध्येत्। किं तन्नित्यम्? अत आह— य इति। यो यस्मिन् कर्मण्यधिकृतस्तस्य तन्नित्यमित्यन्वयः। स्वर्गादिफले दर्शपूर्णमासादावधिकृतस्य तदपि नित्यं स्यादित्याशङ्क्य विशिनष्टि— फलायेति। फलायाश्रुतं फलार्थमश्रुतं, स्वर्गादिफलप्रदत्वेन यन्न श्रुतं तदित्यर्थः। काम्यकर्मभिन्नमिति यावत्। यदकरणे प्रत्यवायः श्रूयते तत् कर्म नित्यमिति भावः। तत् कुरु त्वमिति। क्षत्रियस्त्वं तु युद्धे कर्मण्यधिकृतः; अतस्तव युद्धकर्म नियतं, तदेव त्वं कुर्वित्यर्थः। ज्ञानादल्पमपि कर्म, अकरणादधिकमेवेत्याह— कर्म ज्यायो ह्यकर्मण इति। हिः प्रसिद्धिमपि गमयति। लोके खलु अकृतसन्ध्यात् कृतसन्ध्यः, अकृतवैश्वदेवात् कृतवैश्वदेवः, अकृतयज्ञात् कृतयज्ञश्चोत्कृष्ट इति प्रतीतिः। इदमेवाह— अतो दृष्टः कर्माकर्मणोर्विशेषो लोके इति। इदं चाज्ञविषयमेव, प्राज्ञस्य कर्मासम्भवात्। तथाच अकृतविहितकर्मणो जनादज्ञात् कृतविहितकर्मा भवत्यज्ञ उत्कृष्टः, ज्ञानी तु अज्ञात् कर्मिण उत्कृष्ट इति सिद्धम्। शरीरयात्रा शरीरस्थितिः, जीवनमित्यर्थः। प्राणधारणमिति यावत्। अन्नमूलत्वाच्छरीरस्थितेरन्नस्य च कर्ममूलत्वादिति भावः। वक्ष्यत्येतमर्थम् ‘अन्नाद्भवन्ति भूतानी’ति श्लोकेन। 
@@ -409,6 +429,23 @@ bondage-that too is wrong.' How;
 
 [[१६७]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Do thou perform (thy) bounden duty; for, action is superior to inaction. And even the maintenance of the body would not be possible for thee by inaction.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नियतमिति । हि यस्मात्कारणादकर्मणः येन न संभाव्यते कर्मबन्धः पुरुषस्य स कर्मसंन्यासस्तस्मादकर्मणो मूढकर्तृकाद्विवेकवता मोक्षसाधनत्वेन क्रियमाणं कर्म ज्यायः श्रेष्ठम् । यद्यपि ऽसंन्यास एवात्यरेचयदिति संन्यासस्यैव सर्वोत्कृष्टतमत्वं श्रूयते तथापि ऽयोग्यप्रयुक्तं साधनं कार्यसाधकम्ऽ इति न्यायेन नाहं कर्म करोमीत्यभिमानवन्मूढतमकृतत्त्वात्संन्यासस्य तदपेक्षया परमेश्वरमाराध्याहं तरिष्यामीतीश्वरार्पणबुद्ध्या निरभिमानिना मुमुक्षुणा क्रियमाणत्वात्कर्म ज्याय इत्युपचर्यते नतु संन्यासो दूष्यते । किंतु विद्वत्संन्यासाद्विविदिषासंन्यासाद्विलक्षणः संन्यासः स्वस्थेन न कर्तव्य इत्युच्यते । तत्र विध्यभावाद्यत आत्मतत्त्वमज्ञात्वैव केवलमूढेनाविविदिषुणा कर्मसंन्यासः कृतश्चेत्तेन प्रत्यवाय एकोऽनर्थः । नरकपातो द्वितीयः । दुर्योनिस्तृतीयः । मोक्षाभावश्चतुर्थः । कृते तु कर्मणि प्रत्यवायाभावः ईश्वरप्रसादश्चित्तशुद्धिर्ज्ञानं मोक्षश्च सिध्यति । अतः फलभूयस्त्वात्कर्मणस्त्वं नियतं विध्युक्तं कर्म नित्यं वा नैमित्तिकं वेश्वरप्रीत्यर्थं चित्तशुद्ध्यर्थं च कुर्वित्यर्थः । न केवलमामुष्मिकार्थमेव कर्म कर्तव्यं भवति किंत्वैहिकार्थमपि कर्तव्यमित्याह-शरीरेति । निश्चलात्मना स्थाणुवत्तूष्णीमवस्थानं खल्वकर्म कर्मसंन्यासस्तस्मादकर्मणो निःशेषकर्मपरित्यागात्ते शरीरयात्रापि न प्रसिद्धयेत् । सुखेन न सिध्यतीत्यर्थः । नहि वृक्षच्छिलावद्गुहायां कंदरे वा तूष्णीं तिष्ठतः शरीरयात्रा सिध्यति यत्किंचित्तदनुकूलव्यापारं विना । ततस्तदर्थमपि कर्म कर्तव्यमेव । ननु यावता कर्मणा शरीरपरित्राणं सिध्येत्तावत्कर्म कुर्यां न ततोऽतिरिक्तमिति चेत्तत एव भवानतिमूढः संन्यासानर्हश्च भवति । यतः स्वेतरस्यैवानात्मनो देहस्य रक्षणं कर्तुमिच्छति न त्वात्मनः । तवायमात्मा जननमरणप्रवाहे पतित्वा मुहुर्मुहुर्निमज्जन्नुमज्जन्निरन्तरदुःखेन क्लिश्यति । त्वमात्मनस्त्राणमकृत्वा अनात्मनः शत्रोरेव त्राणाय यतस इतोपि वा दुरभिमानं त्यक्त्वा कर्मणा शरीरत्राणमत्यन्तास्थया यथा करोषि तथा विहितानि कर्माण्यनुष्ठाय तेन प्राप्तचित्तशुद्ध्यात्मज्ञानमपरोक्षलक्षणं संपाद्यात्मानं दुःखसागरादुद्धर । ऽउद्धरेदात्मनात्मानम्ऽ इति वचनादात्मनो मोक्षार्थमेव कर्म कुरु न क्वचिदप्यन्यार्थमित्यर्थः ।  
+ननु ऽकर्मणा बध्यते जन्तुर्विद्यया च विमुच्यतेऽ इति कर्मणां बन्धहेतुत्वस्मरणात्कथं बन्धकं कर्म कर्तुं शक्यत इत्याशङ्कायां न । काम्यस्यैव कर्मणो बन्धकत्वं नत्वीश्वरार्पणबुद्ध्या क्रियमाणस्येत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नियमिति । हि यस्मात् ज्ञानतद्धेतुचित्तशुद्धिविकलादकर्मणः कर्माकरणात्केवलकर्मसंन्यासात्फलोद्देशेन वा कर्मकरणं ज्यायः प्रशस्यतरं तस्मात् त्वं यो यत्कर्मण्यधिकृतः तस्य तत्फलसिद्धिर्भवतीति धिया नियतमवश्यं नित्यनैमित्तिकादि कर्म कुरु । कर्माकरणे तत्फलासम्भवे ऽपि शरीरयात्रा सिध्यतीति तत्राह—नेति । अकर्मणः कर्माकर्तुस्तव आधिव्याधिभिः शीर्यत इति शरीरं तस्य यात्रा तद्धारणरूपा स्थितिरपि न प्रसिद्ध्येत् कर्मायत्तत्वाच्छरीरस्येत्यर्थः ।  
+कर्मफलाकाङ्क्षया शरीरस्थित्यर्थं वा कर्म कुर्विति यदुक्तं तन्न रमणीयम्, कर्मणः फलपर्यवसायित्वेन तत्फलस्य च पुनर्जन्मादिहेतुत्वेन चारमणीयत्वात् कर्मकरणात् कर्माकरणं ज्याय इति तत्राह-
+</details>
 </details>
 
 </div>
@@ -426,6 +463,11 @@ bondage-that too is wrong.' How;
 ॥3.8॥ उत्तरश्लोकपर्यालोचनया चैवमेवेति भावेन सङ्गतिं सूचयन् व्याचष्टे
 **अत** इति। अतश्शब्दपरामर्श्यं कर्म ज्याय इत्यादिनैवोच्यते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Do thou the appointed duty; for to do is better than not to do; and, even to keep body and soul together may not be possible for the not-working.
+</details>
 </details>
 
 </div>
@@ -441,6 +483,27 @@ bondage-that too is wrong.' How;
 <details><summary>शङ्करनारायणः</summary>
 
 3.8 Niyatam etc. you must perform action which has been enjoined i.e., prescribed in the scriptures. For, even the just subsistence of body depends on action. Because -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः ।  
+शरीरयात्रापि च ते न प्रसिध्येदकर्मणः ॥ ८ ॥
+
+नियतं वर्णविभागेन आश्रमविभागेन च शास्त्रेण  
+नियन्त्रितं कर्म तां तां क्रियां कुरु अनुतिष्ठ मा कदाचन  
+त्याक्षीः । यतः अकर्मणः कर्माभावात् क्रियात्यागात् कर्म  
+विहितक्रियानुष्ठानं ज्यायः श्रेष्ठं यतः केषांचिदेव  
+कर्मणामनारम्भे कर्माभावभ्रमो न सिद्धिहेतुः  
+क्लेशानामनुच्छेदात् । यथोक्तेन समाधिना तु अनुष्ठीयमानं कर्म  
+व्युत्थानहेतुषु विषयेषु सत्सु अपि क्लेशोन्मेषाभावाय पर्यवस्यत्  
+प्रशस्यतरम् । नच शरीरित्वे सति सर्वकर्माभाव उपपद्यते यतस्तव  
+अकर्मणः सर्वात्मना कर्मरहितस्य स्थाणुकल्पस्य शरीरयात्रापि  
+देहवृत्तिरपि न प्रसिध्येत् न घटेत । नच  
+पानाशनशयनासनागमनाकुञ्चनकण्डूयनादिक्रियाकलापमन्त  
+रेण केनचित् वर्तितुं शक्यम् ॥ ८ ॥  
+इत्थं च कर्मणः सर्वथा अभावानुपपत्तौ स्थितायां न  
+सर्वं नाम कर्म अनुष्ठीयमानं सिद्धये कल्पते इत्याह
 </details>
 </details>
 
@@ -520,6 +583,16 @@ action; त्वम् thou; कर्म action; ज्यायः superior; 
 not; प्रसिद्ध्येत् would be possible; अकर्मणः by inaction.Commentary Niyatam Karma is an obligatory duty which one is bound to perform. The  
   
 nonperformance of the bounden duties causes demerit. The performance of the obligatory duties is not a means for the attainment of a specific result. The performance does not cause any merit.Living itself involves several natural and unavoidable actions which have to be performed by all. It is ignorance to say; I can live doing nothing.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Perform the prescribed duties; for action is superior to inaction; moreover, if you are inactive, even the maintenance of your body will be impossible.
+</details>
+
+<details><summary>Telang</summary>
+
+Do you perform prescribed action, for action is better than inaction, and the support of your body, too, cannot be accomplished with inaction.
 </details>
 </details>
 

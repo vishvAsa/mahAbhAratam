@@ -29,6 +29,11 @@ title_full = "041 अर्जुनके पास दिक्पालों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "The wielder of the Pinaka, having the bull for his sign, thus disappeared in the very sight of the gazing son of Pandu, like the sun setting in the sight of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य सम्पश्यतस्त्वेव पिनाकी वृषभध्वजः।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arjuna, that slayer of hostile heroes, wondered much at this, saying, 'O, I have seen the great god of gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनः परं चक्रे विस्मयं परवीरहा।  
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Fortunate, indeed I am, and much favoured, for I have both beheld and touched with my hand the three-eyed Hara the wielder of the Pinaka, in his boon-giving form. I shall win success. I am already great. My enemies have already been vanquished by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +135,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My purposes have been already achieved.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं चिन्तयानस्य पार्थस्यामिततेजसः ।  
@@ -146,6 +166,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while the son of Pritha, endued with immeasurable energy, was thinking thus, there came to that place Varuna the god of waters, handsome and of the splendour of the lapis lazuli accompanied by all kinds of aquatic creatures, and filling all the points of the horizon with a blazing effulgence. And accompanied by Rivers both male and female, and Nagas, and Daityas and Sadhyas and inferior deities, Varuna, the controller and lord of all aquatic creatures, arrived at that spot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागैर्नदैर्नदीभिश्च दैत्यैः साध्यैश्च दैवतैः।  
@@ -170,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There came also the lord Kuvera of body resembling pure gold, seated on his car of great splendour, and accompanied by numerous Yakshas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +227,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the lord of treasures, possessed of great beauty, came there to see Arjuna, illuminating the firmament with his effulgence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्योतयन्निवाकाशमद्भुतोपमदर्शनः ।  
@@ -216,6 +251,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there came also Yama himself, of great beauty, the powerful destroyer of all the worlds, accompanied by those lords of the creation--the Pitris--both embodied and disembodied.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +278,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the god of justice, of inconceivable soul, the son of Surya, the destroyer of all creatures, with the mace in hand, came there on his car, illuminating the three worlds with regions of the Guhyakas, the Gandharvas and the Nagas, like a second Surya as he riseth at the end of the Yuga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +314,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having arrived there, they beheld, from the effulgent and variegated summits of the great mountain, Arjuna engaged in ascetic austerities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते भानुमन्ति चित्राणि शिखराणि महागिरेः।  
@@ -294,6 +344,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there came in a moment the illustrious Sakra also, accompanied by his queen, seated on the back of (the celestial elephant) Airavata, and surrounded also by all the deities. And in consequence of the white umbrella being held over his head, he looked like the moon amid fleecy clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुहूर्ताद् भगवानैरावतशिरोगतः ।  
@@ -315,6 +370,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And eulogised by Gandharvas, and Rishis endued with wealth of asceticism, the chief of the celestials alighted on a particular summit of the mountain, like a second sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +428,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Yama possessed of great intelligence, and fully conversant with virtue, who had occupied a summit on the south, in a voice deep as that of the clouds, said these auspicious words, 'Arjuna, behold us, the protectors of the worlds, arrive here! We will grant thee (spiritual) vision, for thou deservest to behold us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनार्जुन पश्यास्माल्ँलोकपालान् समागतान् ।  
@@ -408,6 +473,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wert in thy former life a Rishi of immeasurable soul, known as Nara of great might At the command, O child, of Brahma, thou hast been born among men! O sinless one, by thee shall be vanquished in battle the highly virtuous grandsire of the Kurus--Bhishma of great energy--who is born of the Vasus. Thou shalt also defeat all the Kshatriyas of fiery energy commanded by the son of Bharadwaja in battle. Thou shalt also defeat those Danavas of fierce prowess that have been born amongst men, and those Danavas also that are called Nivatakavachas. And, O son of the Kuru race, O Dhananjaya, thou shalt also slay Karna of fierce prowess, who is even a portion of my father Surya, of energy celebrated throughout the worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया च वसुसम्भूतो महावीर्यः पितामहः।  
@@ -440,6 +510,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 मम पितुः सूर्यस्य ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्षात्रं चाग्निसमस्पर्शम् इत्यत्र क्षात्रं क्षत्रसम्बन्धि तेजश्च सुसम्भूतम् ।
+
+मन्दरं शैलराजम् इत्यत्र मन्देन पुण्यजलेन रमयति ऋष्यादीनिति मन्दरः, मन्देन वायुना राति वृक्षादीनिति मन्दरः, मन्दान् पशुपक्ष्यादीनपि रमयतीति वा मन्दर इन्द्रकीलः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -450,6 +527,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O son of Kunti, smiter of all foes, thou shalt also slay all the portions of celestials and Danavas and the Rakshasas that have been incarnate on earth. And slain by thee, these shall attain to the regions earned by them according to their acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +561,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Phalguna, the fame of thy achievements will last for ever in the world: thou hast gratified Mahadeva himself in conflict.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +609,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 लघ्वी भारशून्या ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लघ्वी वसुमती इत्यत्र वसुमती भूमिः लघ्वी गतभारा ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +628,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shalt, with Vishnu himself, lighten the burden of the earth. O accept this weapon of mine--the mace I wield incapable of being baffled by any body. With this weapon thou wilt achieve great deeds.'"
+
+Vaisampayana continued, "O Janamejaya, the son of Pritha then received from Yama that weapon duly, along with the Mantras and rite, and the mysteries of hurling and withdrawing it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +681,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Varuna, the lord of all aquatic creatures, blue as the clouds, from a summit he had occupied on the west, uttered these words, 'O son of Pritha, thou art the foremost of Kshatriyas, and engaged in Kshatriya practices. O thou of large coppery eyes, behold me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थ क्षत्रियमुख्यस्त्वं क्षत्रधर्मे व्यवस्थितः।  
@@ -608,6 +712,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am Varuna, the lord of waters. Hurled by me, my nooses are incapable of being resisted. O son of Kunti, accept of me these Varuna weapons along with the mysteries of hurling and withdrawing them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया समुद्यतान् पाशान् वारुणाननिवारितान्।  
@@ -618,6 +727,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘कुन्तीकुमार! मेरे दिये हुए इन वरुण-पाशोंको रहस्य और उपसंहारसहित ग्रहण करो। इनके वेगको कोई भी रोक नहीं सकता॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ललितं नगसत्तमम् इत्यत्र ललितं यथा भवति तथा । ॥ इति द्विचत्वारिंशोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -627,6 +741,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With these, O hero, in the battle that ensued of your on account of Taraka (the wife of Vrihaspati), thousands of mighty Daityas were seized and tied.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -643,6 +762,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 संयतानि बद्धानि ॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तारकामये द्रष्टृचक्षुस्तारकाणामामयो यस्मात्तस्मिन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -652,6 +776,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accept them of me. Even if Yama himself by thy foe, with these in thy hands, he will not be able to escape from thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +801,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When thou wilt armed with these, range over the field of battle, the land, beyond doubt, will be destitute of Kshatriyas.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +833,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "After both Varuna and Yama had given away their celestial weapons, the lord of treasures having his home on the heights of Kailasa, then spake, 'O son of Pandu, O thou of great might and wisdom, I too have been pleased with thee. And this meeting with thee giveth me as much pleasure as a meeting with Krishna. O wielder of the bow with the left hand, O thou of mighty arms, thou wert a god before, eternal (as other gods).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -728,6 +867,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In ancient Kalpas, thou hadst every day gone through ascetic austerities along with us. O best of men, I grant thee celestial vision. O thou of mighty arms, thou wilt defeat even invincible Daityas and Danavas. Accept of me also without loss of time, an excellent weapon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -764,6 +908,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With this thou wilt be able to consume the ranks of Dhritarashtra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्तश्चैव भवानाशु गृह्णात्वस्त्रमनुत्तमम् ।  
@@ -783,6 +932,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Take then this favourite weapon of mine called Antarddhana. Endued with energy and prowess and splendour, it is capable of sending the foe to sleep.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -804,6 +958,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the illustrious Sankara slew Tripura, even this was the weapon which he shot and by which many mighty Asuras were consumed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महात्मना शङ्करेण त्रिपुरं निहतं यदा।  
@@ -823,6 +982,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of invincible prowess I take it up for giving it to thee. Endued with the dignity of the Meru, thou art competent to hold this weapon.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -848,6 +1012,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"After these words had been spoken, the Kuru prince Arjuna endued with great strength, duly received from Kuvera that celestial weapon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -895,6 +1064,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the chief of the celestials addressing Pritha's son of ceaseless deeds in sweet words, said, in a voice deep as that the clouds or the kettle-drum, 'O thou mighty-armed son of Kunti, thou art an ancient god.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीमातर्महाबाहो त्वमीशानः पुरातनः ।  
@@ -909,6 +1083,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 देवगतिं देवानां परायणत्वम् ॥४३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुन्तीमातः इत्यत्र कुन्ती माता यस्य स तथोक्तः । ॥ इति एकचत्वारिंशोऽध्यायः ॥  
+॥ अथ द्विचत्वारिंशोऽध्यायः ॥  
+१. एतद्ब्रह्मशिरोनाम रौद्रं भीमपराक्रमम् इत्यत्र पाशुपतास्त्रस्य ब्रह्मशिरोनामेति कथनात् पशुपतिना साधितं गायत्र्यर्थभूतनारायणास्त्रमेव पाशुपतास्त्रम् ।
 </details>
 </details>
 
@@ -940,6 +1121,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast already achieved the highest success, and acquired the statue of a god. But, O represser of foes, thou hast yet to accomplish the purposes of the gods. Thou must ascend to heaven. Therefore prepare thou O hero of great splendour! My own car with Matali as charioteer, will soon descend on the earth. Taking thee, O Kaurava, to heaven, I will grant thee there all my celestial weapons.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथो मातलिसंयुक्त आगन्ता त्वत्कृते महीम्।  
@@ -964,6 +1150,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Beholding those protectors of the worlds assembled together on the heights of Himavat, Dhananjaya, the son of Kunti, wondered much, Endued with great energy, he then duly worshipped the assembled Lokapalas, with words, water, and fruits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1005,6 +1196,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The celestials then returning that worship, went away. And the gods capable of going everywhere at will, and endued with the speed of the mind, returned to the places whence they had come."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रतिययुर्देवाः प्रतिमान्य धनंजयम्।  
@@ -1024,6 +1220,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"That bull among men--Arjuna--having obtained weapons thus, was filled with pleasure. And he regarded himself as one whose desires had been fulfilled and who was crowned with success."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

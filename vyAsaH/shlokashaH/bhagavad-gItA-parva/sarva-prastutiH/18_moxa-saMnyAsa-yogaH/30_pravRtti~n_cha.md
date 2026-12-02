@@ -40,6 +40,11 @@ title = "30 प्रवृत्तिञ् च"
 
 18.30 'Activity' is that Dharma which is the means for wordly prosperity. 'Renunciation' is that Dharma which is the means for release. The Buddhi which knows both these as they are, is Sattviki-buddhi. Further, such a Buddhi is capable of distinguishing between what ought to be done and what ought not to be done by persons of different stations in life, having as their duty activity or renunciation at particular places or times. Such a Buddhi helps them to know 'This ought to be done and this ought not to be done.' Such a Buddhi discerns transgression of the Sastras as the cause of fear and observance of the Sastras as the cause of fearlessness. It enables one to distinguish between bondage and release, the true nature of Samsara and deliverance from it. The Buddhi that functions in these ways is Sattvika.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is Sātvika-Reason, Pārtha! which discerns action and inaction, duty and non-duty, fear and non-fear, bondage and release.'
+</details>
 </details>
 
 </div>
@@ -152,6 +157,7 @@ also is only a particular function of the intellect.
 बन्धमोक्षयोरन्ते कीर्तनात्तद्विषयमेव प्रवृत्त्यादि व्याख्यातम्।
 </details>
 
+
 <details><summary>रामरायः - ३०</summary>
 
 प्रवृत्तिमिति। हे पार्थ ! या बुद्धिः प्रवृत्तिं च निवृत्तिं च कार्याकार्ये भयाभये बन्धं मोक्षं च वेत्ति सा सात्त्विकी भवति। बन्धहेतु- रिति। देवत्वादिजन्मादिहेतुत्वादिति भावः। ननु प्रवृत्तिः प्रवर्तनं, निवृत्तिर्निवर्तनमिति कुतो न व्याख्यायते? अत आह—बन्धेति। ‘बन्धं मोक्षं च या वेत्ती’ति वाक् येन समानवाक् यत्वात् ‘प्रवृत्तिं च निवृत्तिं च वेत्ती’ति वाक् यस्य बन्धमोक्षहेतुकर्मसंन्यासमार्गपरत्वमिति भावः। करणं क्रिया। अकरणं तूष्णीम्भावः। कस्येमे करणाकरणे इति पृच्छति—कस्येति। समाधत्ते—कर्मणामिति। यस्मिन् देशे यस्मिन् काले येषां कर्मणां शास्त्रतः करणमकरणं च युक्तं तत् सर्वं यथावद् वेत्तीत्यर्थः। भयाभयशब्दावत्र न धर्मपरौ, किन्तु तद्धेतुपरा- वित्याह—बिभेत्यस्मादिति भयमिति। यस्माद् बिभेति तद्भयम् , यस्मान्न बिभेति तदभयम्। किं तद् भयम्? अत आह—चोरेति। आदिपदान्नरकादिग्रहणम्। अभयं पत्नीपुत्रसुकृतादि। दृष्टादृष्टयोरेवेति। दृष्टयोरदृष्टयोश्चेत्यर्थः। चोरव्याघ्रादिजन्यं भयं दृष्टम् , नरकादि- जन्यं त्वदृष्टम् , तथा पत्न्यादिजन्यमभयं (भयराहित्यं) दृष्टम् , सुकृतादिजन्यं त्वभयमदृष्टमिति विवेकः। तयोः कारणे। ते अपि कारणे दृष्टादृष्टे एव। दृष्टभयहेतोश्चोरव्याघ्रादेर्दृष्टकारणत्वाद् अदृष्टभयहेतोर्नरकादेरदृष्टभयकारणत्वाच्च। एवं दृष्टाभयहेतोः पुत्रमित्रादेर्दृष्ट- कारणत्वाद् अदृष्टाभयहेतोः सुकृतादेरदृष्टाभयकारणत्वाच्च। तदेवं भयाभये या वेत्तीत्यस्य दृष्टादृष्टभयाभयकारणे या वेत्तीत्यर्थः फलितः। यथाश्रुतार्थे तु इदं भयम् , इदमभयमिति भयाभयरूपधर्मज्ञानस्य सर्वसाधारणत्वेन न तस्य सात्त्विकबुद्धिधर्मत्वं स्यादिति बोध्यम्। 
@@ -165,6 +171,22 @@ also is only a particular function of the intellect.
 न च बुद्धेरन्तःकरणस्य कर्तृत्वमयुक्तमिति वाच्यम् ; परिणामक्रियां प्रति कर्तृत्वस्य युक्तत्वात्। करणमपि चक्षुः परिणाम- क्रियायां भवति हि कर्तृ। २चक्षुर्घटरूपेण परिणमत इति प्रयोगात्। एतेन बुद्धेः क्षेत्रस्य वेत्तृत्वं कथं, तस्य क्षेत्रज्ञधर्मत्वादिति शङ्का प्रत्युक्ता। विषयाकारपरिणाममात्रमेव वेत्तृत्वं बुद्धेरिहोक्तम् , न तु ज्ञातृत्वमिति। यथा चक्षुर्घटाकारपरिणतमपि घटं न वेद, तथा बुद्धिः प्रवृत्त्यादिविषयाकारपरिणताऽपि प्रवृत्त्यादीन् न वेदैव, किन्त्वात्मैव परिणतां तां वेद, परिणतं चक्षुरिवेत्यात्मैव प्रवृत्त्यादीन् वेत्ति। बुद्धिस्तु करणमेव। बुद्धिवृत्त्यैवात्मना प्रवृत्त्यादीनां विदितत्वात्। न च बुद्धिवृत्तेरेव करणत्वं न बुद्धेरिति वाच्यम् ; वृत्तिवृत्तिमतोरैक् यात्। न हि शस्त्रधारया भिनत्तीत्युक्तौ शस्त्रधाराया एव करणत्वं, न तु शस्त्रस्येति वक्तुं शक् यते। तस्माद् यया प्रवृत्त्यादीन् यथावद् वेत्ति पुरुषः सा बुद्धिः सात्त्विकीति श्लोकसारार्थः। या वेत्तीति बुद्धेर्वेत्तृत्वकथनं त्वौपचारिकम् , करणे कर्तृत्वस्योपचरितत्वात्। ननु भगवता यया वेत्तीति साक्षादेव कुतो नोक्तमिति चेद् , उच्यते—बुद्ध्युपाधिकृतमेव वेत्तृत्वधर्म आत्मनि निर्धर्मके इति ज्ञापनार्थमिति। ननु ज्ञानं बुद्धिवृत्तिरस्तु, धृतिः पुनः केत्यत आह—धृतिरपीति॥३०॥
 
 [[८८९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That which knows action and inaction, what ought to be done and what ought not to be done, fear and absence of fear, bondage and liberation, that intellect is Sâttvic, O Pàrtha.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+प्रवृत्तिमिति । प्रवृत्तिं च श्रुतिस्मृतिभ्यां विहितं धर्मं निवृत्तिं ताभ्यां निषिद्धमधर्मं च कार्याकार्ये कार्यं देशकालादेरानुकूल्ये कर्तव्यं प्रातिकूल्ये त्यक्तव्यमकार्यं भयाभये भयं भयकारणमनर्थं अभयं भयाभावकारणमनर्थाभावं बन्धं बन्धहेतुं मोक्षं मोक्षहेतुं च । बुद्धेर्ज्ञानकर्तृत्वासंभवात्करणार्थता । यया बुद्ध्या पदार्थतत्त्वनिश्चयकारिण्या धर्माधर्मादिकं पुरुषोऽधिकारी विजानाति सा बुद्धिः सात्त्विकी । यद्वा बन्धं मोक्षं चेत्यत्र बन्धमोक्षयोरेव प्रतिपाद्यत्वेन प्रवृत्त्यादिपदानां तद्विशेषणत्वेनान्वयो युक्तः । प्रवृत्तिं प्रवृत्तिः सत्त्वबुद्धेः कारणभूतः कर्ममार्गः यत्र प्रवृत्तः शुद्धात्मा सन्मोक्षाय कल्पते तां प्रवृत्तिं च, निवृत्तिं च निवृत्तिर्निष्कर्मत्वमार्गः संन्यासो यत्र प्रवृत्तः संसारबन्धान्मुक्तो भवति तां निवृत्तिं च । चत्रयं समुच्चयार्थम् । कार्याकार्ये कार्यमारुरुक्षोः कर्मणि विषये काले काले यत्कर्तव्यं तत्कार्यं तथाऽकार्यमारूढस्य यदकर्तव्यं त्यक्तव्यं तदकार्यं ते चोभे कार्याकार्ये । भयाभये यस्माद्विभेति तद्भयमज्ञानं संसारकारणं यस्मादभयं भयाभावः सिध्यति तदभयं ज्ञानं मोक्षकारणं ते चोभे भयाभये बन्धमध्यासलक्षणमज्ञानकार्यं मोक्षमध्यासाभावलक्षणं ज्ञानकार्यं च यया बुद्ध्या बुद्धात्मा विचक्षण एतत्सर्वं क्षीरनीरवद्विभज्य विजानाति अज्ञस्येदं साधनं तज्ज्ञस्येदं साधनमारुरुक्षोरिदं कर्तव्यमारूढस्येदं त्यक्तव्यमिदमज्ञानमिदं ज्ञानमयं बन्धोऽयं मोक्ष इति स्वाधिकारानुरूपेण साध्यसाधनभेदं बन्धं मोक्षं च सम्यग्द्यया वेत्ति पुरुषः सा बुद्धिः सात्त्विकी बहुजन्मसुकृतपरिपाक समुत्पन्नशुद्धसत्त्वकार्यत्वात्सात्त्विकीति बुधैरुच्यत इत्यर्थः । एतेन सात्त्विक्येव बुद्धिर्मुमुक्षोः प्रयत्नेन संपादनीयेति सूचितं भवति ।  
+राजसीं बुद्धिमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+प्रवृत्तिमिति । धर्मे प्रवृत्तिमधर्मे निवृत्तिं च, यस्मिन् देशे काले च कर्तव्याकर्तव्ये कार्याकार्ये तत्प्रभवार्थानर्थरूपे भयाभये, देहादावहंभावो बन्धः, तदभावो मोक्षः, तं बन्धं मोक्षं च या बुद्धिः अन्तःकरणं वेत्ति, हे पार्थ ! सा बुद्धिः सात्त्विकी । यः पुमान्वेत्तीति वक्तव्ये काष्ठानि पचन्तीतिवत् करणे कर्तृत्वोपचारो द्रष्टव्यः ।
 </details>
 </details>
 
@@ -181,6 +203,11 @@ also is only a particular function of the intellect.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.30॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+That Buddhi or mind is Sâtvika, O Partha, which perceives what leads to Samsara and what the way out of Samsara is, what ought to be done, what ought not to be done, what is fear, what is fearlessness, what bondage is, and (what) release is.
 </details>
 </details>
 
@@ -277,6 +304,16 @@ bondage and liberation that intellect is Sattvic (pure), O Arjuna.
 18.30 प्रवृत्तिम् action; the path of work; च and; निवृत्तिम् the path of renunciation; च and; कार्याकार्ये what ought to be done and what ought not to be done; भयाभये fear and fearlessness; बन्धम् bondage;
 मोक्षम् liberation; च and; या which; वेत्ति knows; बुद्धिः intellect; सा
 that; पार्थ O Arjuna; सात्त्विकी Sattvic.Commentary The threefold nature of knowledge has been described already (verse 22 above). Now the threefold nature of the intellect is described. Knowledge is different from the intellect.Pravritti Action The cause of bondage the path of action. Nivritti Inaction The cause of liberation the path of renunciation the path of Sannyasa.Karyakarye The pure intellect knows what ought to be done and what ought not to be done at,particular places and times it knows the actions that produce visible or invisible results; that are enjoined or prohibited by the scriptures. It guides a man who relies on the scriptural ordinances for his daily conduct of life.Bhayabhaye Fear and fearlessness The cause of fear and fearlessness either visible or invisible.Bandham moksham Bondage and liberation together with their causes.Knowledge is a Vritti (function or state) of the intellect whereas intellect is what functions or undergoes the change of state. Even firmness is only a particular Vritti (modification or state) of the intellect. (Cf.XVIII.20)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That understanding which knows inclination and abstention, what ought to be done and what ought not to be done, fear and absence of fear, and bondage and Liberation, is Sāttvika, O Pārtha.
+</details>
+
+<details><summary>Telang</summary>
+
+is good which understands action and inaction, what ought to be done and what ought not to be done, danger and the absence of danger, emancipation and bondage.
 </details>
 </details>
 

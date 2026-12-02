@@ -41,6 +41,11 @@ title = "25 अनुबन्धङ् क्षयम्"
 
 18.25 'Anubandha' or conseence is here the pain which follows when a work is performed. 'Loss' means loss of wealth involved in doing that act. 'Injury' is the pain caused to living beings when the work is carried out. 'Capacity' is the ability of completing the act. Whenever an act is begun without consideration of these and from delusion, viz., due to ignoring the agency of the Supreme Person - that act is said to be Tamasika.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That Act is called Tāmasa which, in daring, is undertaken from delusion, heedless of issues, loss and hurt.
+</details>
 </details>
 
 </div>
@@ -105,6 +110,7 @@ born of tamas.
 युद्धं तत्तामसमुच्यते।
 </details>
 
+
 <details><summary>रामरायः - २५</summary>
 
 अनुबन्धमिति। अनुबन्धं क्षयं हिंसा पौरुषं चानवेक्ष्य कर्त्रा यत् कर्म मोहादारभ्यते तत् तामसमुच्यते। यद् वस्तु दुःखमित्यर्थः। दुःखहेतुरनर्थ इति वा। अनवेक्ष्य निरवेक्ष्य, अनालोच्येत्यर्थः। कर्मणस्तामसत्वेऽनुबन्धानवेक्षिकर्तृकत्वं क्षयानवेक्षि- कर्तृकत्वं हिंसानवेक्षिकर्तृकत्वं पौरुषानवेक्षिकर्तृकत्वं मोहप्रयुक्तत्वं चेति हेतुपञ्चकं समुच्चित्य वा प्रत्येकं वेति बोध्यम्। अनुबन्धादि- चतुष्टयानवेक्षित्वम् इत्येको हेतुरिति वा। ततश्च हेतुद्वयं समुच्चित्य प्रत्येकं वा भवतीति। 
@@ -116,6 +122,23 @@ born of tamas.
 ननु तर्हि राजसलक्षणे तामसकर्मलक्षणे च पक्षद्वयमाश्रयणीयम् , कुतः पुनःसात्त्विके कर्मणीति चेद् , उच्यते—नियतत्वा- दिकं प्रत्येकमपि कर्मणः सात्त्विकत्वे प्रयोजकमेवेति। न च नियतं कर्म सात्त्विकमित्युक्तौ कामेप्सुना कृतं नियतकर्म सात्त्विकं स्यादिति वाच्यम् ; कर्मणः कामेप्सुकृतत्वस्य राजसत्वसम्पादकत्वात् , राजसत्वस्य सात्त्विकत्वदूषकत्वादिति। वस्तुतस्तु नियतमिति श्लोके समुच्चयपक्षः, अन्यत्र पक्षद्वयं चेत्येतदेव साधीयः। 
 
 अयं श्लोकत्रयनिष्कर्षः—मुमुक्षुः पुरुषः कर्माधिकारी रागद्वेषौ सङ्गं फलकामनां चाकृत्वा निरहङ्कारःसन् निरायासं स्वशक्त्यनु- गुणम् अदुःखोदर्कम् अहिंसात्मकमनाशकं नित्यं कर्म निर्मोहःसन् कुर्यात्। एतद्विपरीतं तु परित्यजेदिति॥२५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The action which is undertaken from delusion, without regarding the consequence, loss, injury, and ability, that is declared to be Tâmasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अनुबन्धमिति । अनुबन्धः उत्तरभाव्यनर्थस्तत्कर्मणः फलभूतस्तमनुबन्धं पश्चाद्भाव्यनर्थं । क्षयं यस्मिन्कर्मणि क्रियमाणे धनक्षयो वा बलक्षयो वा पुण्यक्षयो वा आयुःक्षयो वान्यस्य वा क्षयस्तं क्षयम् । हिंसां प्राणिपीडां कर्मनिर्वाहे स्वसामर्थ्यं च पौरुषमेव तत्सर्वमप्यनवेक्ष्य बुद्धिबलेनाविचार्य । बालवन्मोहादविवेकाद्यत्कर्मारभ्यते तत्कर्म संमोहो विवेकाभावस्तमोगुणस्तेन कार्यत इति तामसमित्युच्यत इत्यर्थः ।  
+गुणभेदेन कर्तृभेदं वदन्सात्विककर्तारमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अनुबन्धमिति । पश्चाद्भावि शुभाशुभमनुबन्धः, तमनुबन्धं यस्मिन् कर्मणि क्रियमाणे बलार्थयोः क्षयः स्यात् तं क्षयं प्राणिजातहिंसां शक्नोमीदं कर्म समापयितुमिति स्वशक्तिं पुरुषकारं पौरुषं चानपेक्ष्य मोहादविवेकात् यत्कर्मारभते तत्तामसं तमोगुणप्रधानैः निर्वृत्तमुच्यते ।  
+कर्मत्रैविध्यमुक्त्वा कर्तृत्रैविध्यमाह—मुक्त इति त्रिभिः ।
 </details>
 </details>
 
@@ -132,6 +155,11 @@ born of tamas.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.25॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+That is called Tâmasa action which is begun through delusion without considering the consequence, the consequent loss, trouble to others, and ability on the part of self.
 </details>
 </details>
 
@@ -221,6 +249,16 @@ born of tamas.
 without regard; च and; पौरुषम् (ones own) ability; मोहात् from delusion;
 आरभ्यते is undertaken; कर्म action; यत् which; तत् that; तामसम् Tamasic
 (dark); उच्यते is said.Commentary Tamasic acts cause harm to others. A Tamasic man reflects not at all whether he has the capacity to perform these useless actions; but continues to act blindly. With utter thoughtlessness he sets aside any reflection as to the difficulty of performing the action and what the result of it would be. He carries it on in his own egoistical manner. He does not discriminate between the good and the bad; or what is ones own and what belongs to another.Kshayam Loss of power and of wealth; resulting from the performance of an action.Himsa Injury to living beings.Paurusham Ones own ability or capacity to complete the work.Now listen to the characteristics that pertain to the pure agent. The Lord proceeds to deal with the distinction among the agents.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That action which is undertaken through delusion, without regard to consequence, loss, hurtfulness and capacity, is declared to be Tāmasika.
+</details>
+
+<details><summary>Telang</summary>
+
+The action is called dark, which is commenced through delusion, without regard to consequences, loss, injury, or strength.
 </details>
 </details>
 

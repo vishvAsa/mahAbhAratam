@@ -56,6 +56,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'After this, he of hundred sacrifices beheld the goddess of Prosperity, in her own embodied form that blazed splendour, issue out of the form of the high-souled Vali.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्वा प्रभया दीप्तां भगवान् पाकशासनः।  
@@ -80,6 +85,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The illustrious chastiser of Paka, beholding the goddess blazing with radiance, addressed Vali in these words, with eyes expanded in wonder.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +150,11 @@ _बलिने कहा—_ इन्द्र! मेरी समझमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sakra said, 'O Vali, who is this one, thus shining with splendour, thus decked with head plumes, thus adorned with golden bracelets on her upper arms, and thus emitting a halo of glory on all sides in consequence of her energy that is issuing out of thy body.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 का त्वं बलेरपक्रान्ता रोचमाना शिखण्डिनी।  
@@ -167,6 +182,15 @@ _तब इन्द्रने पूछा—_ पवित्र मुस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vali said, 'I do not know whether she is an Asura damsel or a celestial one or a human one. Thou mayst not ask her thyself. Do what pleases thee.'
+
+"Sakra said, 'O thou of sweet smiles, who art thou that art possessed of such radiance and adorned with plumes that thus issuest from the body of Vali. I do not know thee. Kindly tell me thy name. Who, indeed, art thou that thus standest here as Maya herself, blazing with thy own splendour, after having deserted the lord of the Daityas? O, tell me this as I question thee.'
+
+"Sree said, 'Virochana did not know me. This Vali also that is the son of Virochana knows me not. The learned called me by the name of Duhshaha. Some knew me by the name of Vidhitsa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मां विरोचनो वेद नायं वैरोचनो बलिः।  
@@ -186,6 +210,19 @@ _लक्ष्मी बोली—_ मुझे न तो विरोच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have other names also, O Vasava! They are Bhuti, Lakshmi, and Sree. Thou knowest me not, O Sakra, nor doth any one among the deities know me.' [^g12_12_225_5_n1] [^g12_12_225_5_n2] [^g12_12_225_5_n3]
+
+[^g12_12_225_5_n1]: One that is borne with great difficulty.
+
+[^g12_12_225_5_n2]: Literally, the desire for action; hence abundance or plenty that is the result of action or labour.
+
+[^g12_12_225_5_n3]: All these names imply plenty and prosperity.
+
+"Sakra said, 'O lady that is difficult of being borne, why do you desert Vali now after having lived in him for a long time?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +249,13 @@ _लक्ष्मी बोली—_ मुझे न तो विरोच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Is it due to any act of mine or is it due to any act that Vali has done?'
+
+"Sree said, 'Neither the Creator nor the Ordainer rules me. It is Time that moves me from one place to another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिदं त्वं मम कृते उताहो बलिनः कृते।  
@@ -236,6 +280,15 @@ _इन्द्रने पूछा—_ दुःसहे! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not, O Sakra, disregard Vali.'
+
+"Sakra said, 'For what reason, O goddess adorned with plumes, do you desert Vali? Why also do you approach me (for living in me)? Tell me this, O thou of sweet smiles!'
+
+'Sree said, 'I live in truth, in gifts, in good vows, in penances, in prowess, and in virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +315,11 @@ _लक्ष्मीने कहा—_ इन्द्र! धाता य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vali hath fallen off from all these. Formerly, he was devoted to the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं त्वया बलिस्त्यक्तः किमर्थं वा शिखण्डिनि।  
@@ -286,6 +344,11 @@ _इन्द्रने पूछा—_ वेणी धारण करन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He was truthful and had controlled his passions. Latterly, however, he began to cherish feelings of animosity towards the Brahmanas and touched clarified butter with soiled hands. Formerly, he was always engaged in the performance of sacrifices. At last, blinded by ignorance and afflicted by Time he began to boast before all persons, saying that his adorations towards me were ceaseless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +410,15 @@ _लक्ष्मीने कहा—_ मैं सत्य, दान, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deserting him (for these faults) I shall henceforth, O Sakra, dwell in thee. Thou shouldst bear me without heedlessness, and with penances and prowess.' [^g12_12_225_9_n1]
+
+[^g12_12_225_9_n1]: i.e., with hands not washed after rising from his meals or while going on with his meals.
+
+"Sakra said, 'O thou that dwellest amid lotuses, there is not a single person among gods, men, and all creatures, that can bear thee for ever.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपाकृता ततः शक्र त्वयि वत्स्यामि वासव।  
@@ -397,6 +469,11 @@ _इन्द्रने कहा—_ कमलालये! देवता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sree said, 'Truly, O Purandara, there is none among gods, Gandharvas, Asuras, or Rakshasas, that can bear me for ever.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव देवो न गन्धर्वो नासुरो न च राक्षसः।  
@@ -421,6 +498,13 @@ _लक्ष्मीने कहा—_ पुरंदर! देवता, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sakra said, 'O auspicious lady, tell me how I should conduct myself so that thou mayst dwell in me always. I shall certainly obey thy behests. It behoveth thee to answer me truly.'
+
+"Sree said, 'O chief of the deities, I shall tell thee as to how I may be enabled to dwell in thee always.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +537,11 @@ _इन्द्रने कहा—_ शुभे! तुम जिस प्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Divide me into four parts according to the ordinance laid down in the Vedas.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -531,6 +620,13 @@ _इन्द्रने कहा—_ लक्ष्मी! मैं शा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sakra said, 'I shall assign the habitations according to their strength and power in bearing thee. As regards myself, I shall always take care, O Lakshmi, that I may not offend thee in any way. Amongst men, the earth, that progenitrix of all things, bear them all. She shall bear a fourth part of thyself. I think she hath the strength to do it.'
+
+"Sree said, 'Here, I yield up a quarter of myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष मे निहितः पादो योऽयं भूमौ प्रतिष्ठितः।  
@@ -555,6 +651,11 @@ _लक्ष्मीने कहा—_ इन्द्र! यह जो म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let it be established on the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +682,17 @@ _इन्द्रने कहा—_ लक्ष्मी! मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, after this, make a proper disposition, O Sakra, for my second quarter.'
+
+"Sakra said, 'The waters, among men, in their liquid form, do various services to human beings. Let the waters bear a fourth part of thy person. They have the strength to bear a portion of thine.'
+
+"Sree said, 'I yield up another quarter of mine that is to be established in the waters. Do thou, after this, O Sakra, assign a proper place for my third quarter.'
+
+"Sakra said, 'The Vedas, the sacrifices, and the deities are all established in Fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष मे निहितः पादो योऽयमप्सु प्रतिष्ठितः।  
@@ -605,6 +717,13 @@ _लक्ष्मीने कहा—_ इन्द्र! लो, मैं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fire will bear thy third quarter, when it is placed therein.'
+
+"Sree said, 'Here I yield up my third quarter which is to be placed in Fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +750,17 @@ _इन्द्रने कहा—_ देवि! जिसमें वे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, O Sakra, after this, assign a proper place for my last quarter.'
+
+"Sakra said, 'They that are good among men, devoted to Brahmanas, and truthful in speech, may bear thy fourth quarter. The good have the power to bear it.'
+
+"Sree said, 'Here I yield up my fourth quarter that is to be placed among the good. My portions thus assigned to different creatures, do thou continue to protect me, O Sakra.'
+
+"Sakra said, 'Listen to these words of mine. I have thus distributed thee among different creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष मे निहितः पादो योऽयमग्नौ प्रतिष्ठितः।  
@@ -655,6 +785,11 @@ _लक्ष्मीने कहा—_ इन्द्र! यह तीस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those among creatures that will offend against thee shall be chastised by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -734,6 +869,13 @@ _इन्द्रने कहा—_ देवि! मेरेद्वा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The chief of the Daityas, viz., Vali, thus deserted by Sree, then said these words.'
+
+"Vali said, 'At present the Sun shines as much in the east as in the west, and as much in the north as in the south.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्यक्तः श्रिया राजा दैत्यानां बलिरब्रवीत्।  
@@ -763,6 +905,11 @@ _इन्द्रने कहा—_ देवि! मेरेद्वा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When, however, the Sun, withdrawing himself from all sides, will shine only upon the region of Brahman situated in the middle of Sumeru, then will again occur a great battle between the gods and the Asuras, and in that fight I shall certainly vanquish all of you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा मध्यंदिने सूर्यो नास्तमेति यदा तदा।  
@@ -782,6 +929,15 @@ _इन्द्रने कहा—_ देवि! मेरेद्वा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the Sun, withdrawing himself from all sides, will shine fixedly upon only the region of Brahman, then will again occur a great battle between the gods and the Asuras, and in that fight I shall surely conquer all of you.' [^g12_12_225_23_n1]
+
+[^g12_12_225_23_n1]: The commentator explains that according to the Pauranic theory, the world stands all around the mountains of Meru. The region of Brahman stands on its top. The Sun travels round Meru and shines over all the directions or points of the compass. This happens in the age called the Vaivaswata Manwantara (the age or epoch of Manu the son of Vivaswat). But after the lapse of this age, when the Savarnika Manwantara comes, the sun will shine upon only the region on the top of Meru, and all around there will be darkness.
+
+"Sakra said, 'Brahman hath commanded me saying that I should never kill thee. It is for this reason, O Vali, that I do not hurl my thunderbolt upon thy head. Go whithersoever thou wishest, O chief of the Daityas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -837,6 +993,11 @@ _इन्द्रने कहा—_ बले! ब्रह्माजी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O great Asura, peace to thee! No time will come when the Sun will shine from only the meridian.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथेष्टं गच्छ दैत्येन्द्र स्वस्ति तेऽस्तु महासुर।  
@@ -883,6 +1044,11 @@ _इन्द्रने कहा—_ बले! ब्रह्माजी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Self-born (Brahman) hath before this ordained the laws that regulate the Sun's motions. Giving light and heat to all creatures, he goes on ceaselessly. For six months he travels in a northward course and then for the other six in a southward course. The sun travels by these courses (one after another), creating winter and summer for all creatures.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयनं तस्य षण्मासानुत्तरं दक्षिणं तथा।  
@@ -907,6 +1073,11 @@ _इन्द्रने कहा—_ बले! ब्रह्माजी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Thus addressed by Indra, O Bharata, Vali, the chief of the Daityas, proceeded towards the south. Purandara proceeded towards the north. The thousand-eyed Indra, after having listened to this speech of Vali which was characterised by an entire absence of pride, then ascended the skies.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

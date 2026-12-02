@@ -31,6 +31,11 @@ title_full = "052 पितामह भीष्मकी सम्मति"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'The wheel of time revolves with its divisions, viz., with Kalas and Kasthas and Muhurtas and days and fortnights and months and constellations and planets and seasons and years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कलाः काष्ठाश्च युज्यन्ते मुहूर्ताश्च दिनानि च।  
@@ -73,6 +78,11 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 
 अत्र चतुर्विंशत्या पक्षैश्चान्द्रः संवत्सरः चतुष्पञ्चाशदधिकशतत्रयदिनात्मकः षष्ट्यधिकशतत्रयदिनात्मा सावनः स एव द्वादशवार्षिकादिप्रतिज्ञासु गवामयनादिसत्रादिषु च उपयुज्यते । त्रीणि शतानि पञ्चषष्टिश्च दिनानि पञ्चदशघटिका एकत्रिंशत् पलानि त्रिंशदक्षराणि सौरस्य संवत्सरस्य मानम् । तत्र प्रायेण ज्योतिर्विदः सौरसंवत्सरानुरोधेनैव वर्षप्रवेशादिकं कुर्वन्ति । स्मार्ते वर्धापनादौ तु चान्द्रेणेति विशेषे सत्यपि यदा एतयोरान्तरालिकः सावनाब्दो गण्यते तदा सौरगता वृद्धिस्तत्र गण्यते एवं गणनायां क्रियमाणायां त्रयोदशस्वब्देषु पञ्च चान्द्रा मासाः द्वे दिने सप्तत्रिंशन्नाड्यः पञ्चचत्वारिंशत् पलानि पञ्चदशाक्षराणि च तथा च किञ्चिदधिकानि नवदिनान्यवधिपूर्तेरधिकानि जातानि ज्योतिषां नक्षत्राणां व्यतिक्रमात् सूर्येण चन्द्रेण च लङ्घनात् उपजायतः अधिकौ भवतः ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तेषां कालातिरेकेण इत्यत्र तेषां ज्योतिषां सूर्यादिज्योतिषां व्यतिक्रमात् त्रिंशद्दिनैः राशितो राश्यन्तरगमनमिति सामान्यन्यायमतिक्रम्य पुनर्दिनद्वयानन्तरं राश्यन्तरे यत्सङ्क्रमणं सोऽयं व्यतिक्रमः, तस्मात् कालातिरेकेण कालस्याभिवृद्ध्या पञ्चमे पञ्चमे वर्षे द्वौ मासौ । सार्धवर्षद्वये एकोऽधिमासः, पुनः सार्धवर्षद्वये अपरोऽधिमास इति द्वौ मासावधिमासकौ । तेषां लोकरीत्या अधिकमासैः सह त्रयोदशानां वर्षाणां पञ्च अधिमासाः, दशवर्षाणां चत्वारः, पुनः सार्धवर्षद्वयस्य एको मासः, एवं सार्धद्वादशवर्षाणां पञ्च अधिकमासाः । पुनरुर्वरितषण्मासानां द्वादश क्षपाः । क्षपापदेन त्रिंशद्धटिकात्मकमर्धदिनमुच्यते । सम्पूर्णाः षड् दिवसा इति यावत् । तस्मात् आपातदर्शिनः त्रयोदशवर्षाणां षड्दिनाधिकपञ्चमासैर्र्न्यूनतामाशङ्कन्ते । विवेकिनस्तु त्रयोदशवर्षान्तर्गतषड्दिनाधिकपञ्चमासान् बहिष्कृत्य त्रिंशत्त्रिंशद्दिनात्मकद्वादशद्वादशमासानां एकैकः संवत्सर इति षड्दिनाधिकपञ्चमासन्यूनत्रयोदशवर्षाण्यपि सम्पूर्णत्रयोदशवर्षाणि वर्णयन्ति । देवपितृकार्यार्थं साधिकमाससमवत्सरसानुसरणेऽपि स्वोक्तनियमरक्षणाय पौर्णमासीतः पौर्णमासीपर्यन्तमेको मास इति चान्द्रमासानुसरणेनैव कृतकृत्यत्वादिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -110,6 +120,11 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of their fractional excesses and the deviations of also of the heavenly bodies, there is an increase of two months in every five years. It seems to me that calculating this wise, there would be an excess of five months and twelve nights in thirteen years. Everything, therefore, that the sons of Pandu had promised, hath been exactly fulfilled by them. Knowing this to be certain, Vibhatsu hath made his appearance. All of them are high-souled and fully conversant with the meanings of the scriptures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं यथावच्चरितं यद् यदेभिः प्रतिश्रुतम्।  
@@ -130,6 +145,11 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How would they deviate from virtue that have Yudhishthira for their guide?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे चैव महात्मानः सर्वे धर्मार्थकोविदाः।  
@@ -140,6 +160,11 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 
 सभी पाण्डव महात्मा हैं और सभी धर्म तथा अर्थके ज्ञाता हैं। जिनके नेता राजा युधिष्ठिर हैं, वे धर्मके विषयमें कैसे कोई अपराध कर सकते हैं?॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कस्माद्धर्मे पराययुः इत्यत्र पराययुः पराजयं प्राप्नुयुः । जयिधातोर्भूधातोश्च पराभवार्थकपरेत्युपसर्गयोगवत् व्यासानुशासनात् यातेरपि तस्योपसर्गस्य योगो द्रष्टव्यः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +174,11 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sons of Kunti do not yield to temptation. They have achieved a difficult feat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +202,11 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If they had coveted the possession of their kingdom by unfair means, then those descendants of the Kuru race would have sought to display their prowess at the time of the match at dice. Bound in bonds of virtue, they did not deviate from the duties of the Kshatriya order. He that will regard them to have behaved falsely will surely meet with defeat. The sons of Pritha would prefer death to falsehood. When the time, however, comes, those bulls among men--the Pandava's--endued with energy like that of Sikra, would not give up what is theirs even if it is defended by the wielder himself of the thunderbolt. We shall have to oppose in battle the foremost of all wielders of weapons. Therefore, let such advantageous arrangements as have the sanction of the good and the honest be now made without loss of time so that our possessions may not be appropriated by the foe. O king of kings, O Kaurava, I have never seen a battle in which one of the parties could say,--we are sure to win. When a battle occurs, there must be victory or defeat, prosperity or adversity. Without doubt, a party to a battle must have either of the two.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदैव ते हि विक्रान्तुमीषुः कौरवनन्दनाः।  
@@ -188,6 +223,14 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 यच्च यदि च पाण्डवमनृतोऽयमर्जुन इति ख्यायात् कथयेत् स पराभवं गच्छेत् ॥९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यश्चानृत इति ख्यायेत् इत्यत्र तावुभौ लोके स्त इति योग्यपदाध्याहारेणान्वयः ।  
+प्रकाशं त्रिदिवः सर्वदर्शनीयम् इत्यत्र त्रिदिवः स्वर्गस्य ।
+
+प्रासादं गामगामिनम् इत्यत्र यत्र देवानां गामः गमनं तत्र गच्छतीति गामगामी तम् ।
 </details>
 </details>
 
@@ -243,6 +286,13 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O king of kings, whether a battle be now proper or not consistent with virtue or not, make thy arrangements soon, for Dhananjaya is at hand.'
+
+"Duryodhana said, 'I will not, O grandsire, give back the Pandavas their kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि पश्यामि संग्रामे कदाचिदपि कौरव।  
@@ -252,6 +302,11 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुनन्दन! राजेन्द्र! मैं युद्धमें कभी ऐसा नहीं देखता कि किसी एक पक्षकी ही सफलता अनिवार्य हो। लो, अर्जुन आ पहुँचे हैं॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एकान्तसिद्धिं नियमेन कार्यसिद्धिम् ।
 </details>
 </details>
 
@@ -309,6 +364,13 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let every preparation, therefore, for battle be made without delay.'
+
+"Bhishma said, 'Listen to what I regard as proper, if it pleases thee. I should always say what is for thy good, O Kaurava. Proceed thou towards the capital, without loss of time, taking with thee a fourth part of the army.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (एकोऽपि समरे पार्थः पृथिवीं निर्दहेच्छरैः।  
@@ -335,6 +397,11 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And let another fourth march, escorting the kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं राज्यं प्रदास्यामि पाण्डवानां पितामह।  
@@ -344,6 +411,11 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _दुर्योधनने कहा—_ किन्तु पितामह! मैं पाण्डवोंको राज्य तो दूँगा नहीं, (अतः उनसे सन्धि हो नहीं सकती तब फिर) युद्धमें उपयोगी जो भी कार्य हो, उसे ही शीघ्र पूरा किया जाय॥१५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्माद्यदानचरितम् इत्यत्र दानचरितं पाण्डवानामर्धराज्यप्रदानस्य चरितं आचरणं वा । धर्मसंहितं क्षत्रधर्मेण सहितं कर्म युद्धकर्म वा ।
 </details>
 </details>
 
@@ -359,6 +431,11 @@ _दुर्योधनने कहा—_ किन्तु पिताम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With half the troops we will fight the Pandava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +478,13 @@ _भीष्मने कहा—_ कुरुनन्दन! यदि त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Myself and Drona, and Karna and Aswatthaman and Kripa will resolutely withstand Vibhatsu, or the king of the Matsyas, or Indra himself, if he approaches. Indeed, we will withstand any of these like the bank withstanding the surging sea.'
+
+"Vaisampayana continued, 'These words spoken by the high-souled Bhishma were acceptable to them, and the king of the Kauravas acted accordingly without delay.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं चार्धेन सैन्यस्य प्रतियोत्स्याम पाण्डवम्।  
@@ -421,6 +505,11 @@ _भीष्मने कहा—_ कुरुनन्दन! यदि त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having sent away the king and then the kine, Bhishma began to array the soldiers in order of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,6 +564,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अनन्तरम् अविलम्बितम् ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तद्वाक्यं न कृतं तेन इत्यत्र तद्वाक्यं राज्यं देहीति पूर्वोक्तं वाक्यम् । कौरवाणामनन्तरम् इत्यत्र कौरवाणां राजा यत् युद्धकर्म कुरुष्वेत्यनन्तरं वाक्यं तथा कृतवान् हीति योजना ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -489,6 +583,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And addressing the preceptor, he said, 'O preceptor, stand thou in the centre, and let Aswatthaman stand on the left, and let the wise Kripa, son of Saradwata, defend the right wing, and let Karna of the Suta caste, clad in mail, stand in the van.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +628,11 @@ _भीष्मजी बोले—_ आचार्य! आप बीचम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will stand in the rear of the whole army, protecting it from that point.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

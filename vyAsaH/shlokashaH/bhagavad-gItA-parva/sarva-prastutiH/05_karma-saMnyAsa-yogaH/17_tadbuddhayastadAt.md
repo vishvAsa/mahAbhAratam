@@ -40,6 +40,11 @@ title = "17 तद्बुद्धयस्तदात्मानस्त�
 
 5.17 'Those whose intellects pursue It,' i.e., those who have determined to have the vision of the self in this way; 'those whose minds think about It,' i.e., those whose minds have the self for their aim, those who undergo discipline for It, i.e., those who are devoted to the practices for Its attainment; 'those who hold It as their highest object,' i.e., those who consider It as their highest goal - such persons, having their previous impurities cleansed by the knowledge which is practised in this way, attain the self as taught. 'From that state there is no return' - the state from which there is no return means the state of the self. The meaning is that they attain the self which rests in Its own nature.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Meditating on that (ātma), engrossed in that, pursuing that, aiming that, they go, wisdom-effaced of taint, to the non-reverting (that).' footnote{Another rendering of 17: 'Those who, set the whole intellect on that, the whole heart on that, strive for that, view that as the only goal, go, wisdom-wiped of stain, to whence there is no return.'}
+</details>
 </details>
 
 </div>
@@ -168,6 +173,7 @@ destroyed by Knowledge, look upon Reality; That is being stated:
 पुनर्देहग्रहणं कथं भवेदिति भावः।
 </details>
 
+
 <details><summary>रामरायः - १७</summary>
 
 तद्बुद्धय इति। तच्छब्दार्थमाह— यदिति। ज्ञानप्रकाशितं परमार्थतत्त्वं ब्रह्म तच्छब्दार्थः। प्रकृतत्वादिति भावः। तस्मिन् बुद्धिर्येषां ते तद्बुद्धय इति समासः। गतेति तु फलितार्थकथनम् , स्थितेत्यर्थः। 
@@ -175,6 +181,17 @@ destroyed by Knowledge, look upon Reality; That is being stated:
 ननु तदात्मान इति व्यर्थम् , अज्ञस्यापि तदात्मत्वाव्यभिचारादिति चेत्? मैवम् ; यद्यप्यज्ञोऽपि तदात्मैव, तथापि स तथा न जानाति, प्राज्ञस्तु जानाति, अत उच्यते तदात्मेति प्राज्ञः। ‘अहं ब्रह्मे’त्यात्मज्ञानवन्त इत्यर्थः। ब्रह्मण्येवेति। न कर्मादावित्येव- कारार्थः। परा गतिः परमं प्राप्यं। अपुनरावृत्तिं पुनरावृत्त्यभावं, मोक्षमिति यावत्। पुनरावृत्तिशब्दार्थमाह— पुनर्देहसम्बन्धमिति। यतीनां संन्यासिनामेव ब्रह्मनिष्ठादिसद्भावादाह— यतय इति। 
 
 ननु तद्बुद्धय इत्यादीनि चत्वारि विशेषणानि एकार्थबोधकत्वात् पुनरुक्तानीति चेत्? मैवम् ; सूक्ष्मदृष्ट्या अर्थभेदसत्त्वात्। तथाहि— तद्बुद्धय इत्यनेन पारोक्ष्येण ब्रह्मज्ञानम् , तदात्मान इत्यनेन ब्रह्मात्मापरोक्षज्ञानम् , तन्निष्ठा इत्यनेन नैरन्तर्येण तत्स्वरूपानुसन्धानम् , तत्परायणा इत्यनेन तद्रतिश्चाभिहितमिति॥१७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+With their consciousness in That, their Self being That, intent on That, with That for their supreme goal, they go never again to return, their sins shaken off by means of wisdom.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तद्बुद्धय इति । तद्बुद्धय आदित्येन रूपमिव श्रवणादिजन्यज्ञानेन प्रकाशितं सर्ववेदान्तप्रसिद्धं सच्चिदानन्दैकरसं सर्वात्मकं यत्परं ब्रह्म तस्मिन्नेव बुद्धियेषां ते तद्बुद्धयः सर्वत्र ब्रह्मदर्शिनः मुमुक्षुभिः कल्पितभेदमगृहीत्वा चक्षुषा रूपमिव प्रत्यग्दृष्ट्या सदा सर्वत्र ब्रह्मैव द्रष्टव्यमित्यर्थः । सर्वं ब्रह्मैवेति सर्वत्र ब्रह्मण्येव गृह्यमाणेऽपि ग्रहीता ग्राह्यमिति भेदः स्यात्तदा ‘एतस्मिन्नुदरमन्तरं कुरुते अथ तस्य भयं भवतिऽ इति भेदद्रष्टुर्भयश्रवणादतोऽभेदेन द्रष्टव्यमित्याह-तदात्मान इति । तदेव परं ब्रह्मात्माऽहंप्रत्ययार्थो येषां ते तदात्मानः ब्रह्मैवाहमिति ब्रह्मण्येव स्वात्मना साक्षात्कृते अहंप्रत्ययवन्तो नतु देह इत्यर्थः । समाधिदशायां ब्रह्मण्येवाहंप्रत्यये सत्यपि विदुष आहारादौ देहेऽहंप्रत्ययश्च तेन प्रबलेन चिरकालिकेन स्थूलेन देहात्मप्रत्ययेन ब्रह्मात्मप्रत्ययो बाह्यध्वनिना नादध्वनिवद्विनश्यति । ततो बाह्यं कर्म सर्वं संन्यस्याहाराद्यवस्थासु सर्वास्वपि ब्रह्मण्येवात्मत्वबुद्ध्या दृश्यानवगाहिन्या स्थातव्यमित्याह-तन्निष्ठा इति । तस्मिन् ब्रह्मण्यात्माकारप्रत्ययकरणमेव निष्ठा अहंबुद्धैर्नैश्चल्यं येषां ते तन्निष्ठाः स्वस्य ब्रह्मात्मनावस्थितत्वदर्शिन एव स्थिरीभूतवृत्तय इत्यर्थः । ब्रह्मात्मत्वदर्शने स्थिरीभूतचित्तवृत्तीनामपि क्वचित्प्रयोजनान्तरापेक्षास्ति चेत्तया सा निष्ठा प्रतिबध्यते बाह्यात्मत्वं च स्यात्ततः कार्यान्तरं बाह्यं किंचिदप्यनपेक्ष्य मुमुक्षोः सदा तदेकपरत्वेन भवितव्यमित्याह-तत्परायणा इति । तत्सच्चिदानन्दैकरसमद्वितीयं स्वात्मनाधिगतं परं ब्रह्मैव बहिरन्तः सदा बुद्धिवृत्तेश्चक्षुषो रूपवत्परं निंयतमयनं गतिर्येषां ते तत्परायणा आहारविहारादौ सदा सर्वत्र ब्रह्मदर्शनं ब्रह्मण्येवात्मदर्शनं च चिदेकवृत्त्या ये न मुञ्चन्ति ते तत्परायणाः । सदात्माराम्रा इत्यर्थः । एवं सर्वत्र ब्रह्मदर्शनं ब्रह्मण्वात्मत्वदर्शनं तन्निष्ठत्वं तत्परायणत्वं च विदेहमुक्तेरसाधारणकारणमेतच्चतुष्टयमनुतिष्ठन्ति ये ब्रह्मविदस्त एवं ज्ञाननिर्धूतकल्मषाः ज्ञानेनोक्तान्तरङ्गसाधनचतुष्टयानुष्ठित्याऽप्रतिबद्धतां गतेन निर्धूतं निःशेषं प्रक्षालितं कल्मषं बौद्धं जगद्ब्रह्मणोर्ब्रह्मात्मनोश्च भेदग्रहणलक्षणं येषां ते ज्ञाननिर्धूतकल्मषाः सन्तः स्वयमपुनरावृत्तिं भूयो देहसंबन्धि त्वापत्तिः पुनरावृत्तिस्तदभावोऽपुनरावृत्तिस्तां देहसंबन्धरहितां मुक्तिं गच्छन्ति । ब्रह्मात्मना स्थितिदशायां गलितेऽस्मिन् देहे ब्रह्मणि वृत्तौ लीनायां सत्यां स्वयं ब्रह्माकारेणैव तिष्ठन्तीत्यर्थः ।  
+तद्बुद्धय इत्यनेन ब्रह्मविद्यतीनां सर्वदा कर्तव्यत्वेन यद्विहितं कल्पितनामरूपाद्यग्रहणेन सर्वत्र ब्रह्मदर्शनं तद्विशदयति-
 </details>
 </details>
 
@@ -197,6 +214,11 @@ destroyed by Knowledge, look upon Reality; That is being stated:
 सत्यम् परोक्षज्ञानमपरोक्षज्ञानसाधनम् किन्तु व्यवहितम्। न हि
 श्रवणमननानन्तरमेवापरोक्षज्ञानमुत्पद्यते। इदं त्वव्यवहितसाधनमाहेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those whose thought is on Him, to whom He is the Lord, who stand firm in Him, and for whom He is the highest goal—those absolved of all sins by force of wisdom attain to the state of Non-return.
+</details>
 </details>
 
 </div>
@@ -214,6 +236,12 @@ destroyed by Knowledge, look upon Reality; That is being stated:
 <details><summary>शङ्करनारायणः</summary>
 
 5.17 Because it is only the inherent nature that exerts thus, therefore \[the Lord\] says that the men, who have destroyed their illusion would remain as follows -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तद्बुद्धयस्तदात्मानस्तन्निष्ठास्तत्परायणाः ।  
+गच्छन्त्यपुनरावृत्तिं ज्ञाननिर्धौतकल्मषाः ॥ १७ ॥
 </details>
 </details>
 
@@ -287,6 +315,16 @@ established in That, with That for their supreme goal, they go whence there is n
 
 5.17 तद्बुद्धयः intellect absorbed in That; तदात्मानः their self being That; तन्निष्ठाः established in That; तत्परायणाः with That for their supreme goal; गच्छन्ति go; अपुनरावृत्तिम् not again returning;
 ज्ञाननिर्धूतकल्मषाः,those whose sins have been dispelled by knowledge.Commentary They fix their intellects on Brahman or the Supreme Self. They feel and realise that Brahman is their self. By constant and protracted meditation; they get established in Brahman. The whole world of names and forms vanishes for them. They live in Brahman alone. They have Brahman alone as their supreme goal or sole refuge. They rejoice in the Self alone. They are satisfied in the Self alone. They are contented in the Self alone. Such men never come back to this Samsara; as their sins are dispelled by knowledge (BrahmaJnana). (Cf.IX.34)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those who are decided on That, whose mind is set in That, who are devoted to That, and whose last resort is That, attain to non-return, with their sins winnowed off by knowledge.
+</details>
+
+<details><summary>Telang</summary>
+
+And those whose mind is (centred) on it, whose (very) self it is, who are thoroughly devoted to it, and whose final goal it is, go never to return, having their sins destroyed by knowledge.
 </details>
 </details>
 

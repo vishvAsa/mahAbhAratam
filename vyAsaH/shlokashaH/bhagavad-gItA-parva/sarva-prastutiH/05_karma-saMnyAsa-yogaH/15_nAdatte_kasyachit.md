@@ -68,6 +68,11 @@ title = "15 नादत्ते कस्यचित्पापम्"
 
 5.15 Because, It, the Atman is 'all-pervading', i.e., is not limited to particular area or space included in the bodies of gods, men etc.; It is not the relative or the enemy of any one. For this reason It does not take away or remove the evil or suffering of anyone such as a son who is related and therefore dear to one; nor does It take away, i.e., remove the happiness of anyone whom It deems with aversion. All this is the effect of Vasanas or subtle impressions of Prakrti. How does do these contrary Vasanas originte in the case of one whose intrinsic nature is a described above; In answer it is said that knowledge is enveloped by the darkness of ignorance. The Atman's knowledge is enveloped, i.e., contracted by preceding Karmas which are opposed to knowledge, so that a person may be alified to experience the fruits of his own Karma. It is by this Karma, which contracts knowledge, and can join the Jiva with the bodies of gods etc., that the misconception that the bodies are the selves is produced. Conseently there will originate the Vasanas or the unconscious subtle impressions born of such misapprehension of the self and the inclination to undertake actions corresponding to them. Sri Krsna now brings into proper seence what has been taught before in the following verses: 'You will completely cross over the sea of all your sins with the boat of knowledge' (4.36), and 'The fire of knowledge reduces all Karmas to ashes in the same way' (4.37), and 'For there is no purifier here eal to knowledge' (4.38).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘The vibhufootnote{So called, by the all-pervasive, or all-diffusive nature of consciousness.} (ātma) taketh not away one’s sin or merit. It is by ignorance that wisdom is wrapped, creatures being thereby deluded.’
+</details>
 </details>
 
 </div>
@@ -198,6 +203,7 @@ deluded thus-'I do; I make others do; I eat; I make others eat.'
 न दोषः।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 नादत्त इति। ‘स्वभावस्तु प्रवर्तते’ इति मायिकस्य कार्यस्योक्तत्वादाह— परमार्थतस्त्विति। तुशब्दो वैलक्षण्यार्थः। न पुनः स्वभावत इति तदर्थः। विभुः कस्यचित् पापं नादत्ते, कस्यचित् सुकृतं च नैवादत्ते। अज्ञानेन ज्ञानमावृतं तेन जन्तवो मुह्यन्ति।  
@@ -232,6 +238,25 @@ deluded thus-'I do; I make others do; I eat; I make others eat.'
 
 [[२८७]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Lord takes neither the evil nor even the good deed of any; wisdom is enveloped by unwisdom; thereby mortals are deluded.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नादत्त इति । निरवयत्वान्निष्क्रियत्वाच्च विभुर्व्यापकः स्वयमात्मा भक्तस्य वाप्यन्यस्य वा यस्य कस्यचित्पापं नादत्ते ब्राह्मणो हिरण्यगर्भमिव न गृह्णाति । ननु ‘हरिर्हरति पापानि दुष्टचित्तैरपि स्मृतः’, ‘अनेकजन्मार्जितपापसंचयं हरत्यशेषं स्मृतमात्र एव’ इत्यादिवाक्यैर्भक्तकृतं पापं भगवानादत्त इति प्रतिपाद्यत इति चेत्सत्यम् । प्रतिपाद्यते तत्प्रतिपादनं नाम कीर्तनप्रायश्चित्त्याऽनात्मज्ञं तत्पापान्मोचयितुमेव भवति नतु परमात्मनो विकारित्वं संपाद्य तत्पापादानप्रतिपादनाय । एतत् ‘तस्मात्संकीर्तनं विष्णोर्जगन्मङ्गलमंहसाम् । महतामपि कौरव्य विद्ध्यैकान्तिकनिष्कृतिम् । एका विनिष्कृतिः शंभोः सकृदेव हि कीर्तनम्’ इत्यादिवचनेभ्योऽवगम्यते । अन्यथा निर्विकारत्वप्रतिपादकबहुश्रुतिविरोधप्रसङ्गात् । किंच यस्य कस्यापि भक्तस्य वान्यस्य वा भक्त्या समर्पितं श्रौतस्मार्तकर्मानुष्ठानजन्यं सुकृतं च नैवादत्ते वह्निराहुतिमिव न किंचिद्गृह्णाति । ननु तर्हि ‘धर्मावहं पापनुदं वरदं देवमीड्यं’ ‘प्रभुं प्रीणाति’ ‘पत्रं पुष्पं फलं तोयम्’ इत्यादिश्रुतिस्मृतिवाक्यानामप्रामाण्यापात इति  
+चेन्न । मुमुक्षोः सत्त्वशुद्धिकामस्य परमेश्वरोपास्तौ तन्महत्त्वप्रतिपादनेन रुच्युत्पादनपरत्वात्तेषां वाक्यानां ऽवाय़ुर्वे क्षेपिष्ठा दैवताऽ इत्यादिवाक्यवत्प्रामाण्योपपत्तेः । ननु पण्डिताश्चाप्यपण्डिताश्च सर्वे ज्ञानसंध्यानुष्ठानयज्ञदानादिजं फलमीश्वरायैव समर्पयन्ति गृह्णातीश्वर इति तत्कथमित्याकाङ्क्षायां ते वेदान्तविचारजन्यज्ञानाभावादेव तथा कुर्वन्तीत्याशयेनाह-अज्ञानेनेति । आत्मनो देहेन्द्रियादिभ्यो भिन्नत्वाविक्रियत्वचिद्रूपत्वपरिपूर्णत्वाखण्डानन्दैकरसत्ववेदनं ज्ञानं तद्विलक्षणमज्ञानं तेनोक्तलक्षणं ज्ञानमावृतं राहुणा रविबिम्बवत्तिरोहितं तेनैव परमात्मतत्त्वाऽविवेकेन जन्तवः प्राणिनः सर्वेऽप्यहं ममेत्यनेन कर्मणेश्वरः प्रीयते मह्यमीप्सितं दास्यति भोक्ष्ये भोजयिष्यामीति मुह्यन्ति । परतत्त्वमजानन्तः सन्तः संसरन्तीत्यर्थः ।  
+ननु सर्वेषामज्ञानावृतज्ञानत्वे कथं मुमुक्षूणामात्मज्ञानाविर्भावः कथं वा तेषां मुक्तिरित्याकांक्षायामीश्वरप्रीत्यै कृतनित्यनैमित्तिककर्मानुष्ठानेन यदा चित्तपरिपाकस्तदा सम्यक् ज्ञानमुदेत्यज्ञानं नाशयित्वा परं तत्त्वं प्रकाशयति तदा ते मुक्तिं गच्छन्तीत्याशयेनाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नेति । सर्वव्यापकत्वाद्विभुः परमेश्वरः सर्वत्र प्रयोजको ऽपि सन् कस्यचिद्भक्तस्य पापं सुकृतं वा नादत्ते न चैव स्वीकरोति, आप्तकामत्वे सत्यनादिमायया तत्तत्प्राणिपूर्वकर्मानुसारेण प्रवर्तकत्वात् । ननु भक्ताननुगृह्णात्यभक्तान्निगृह्णातीति सर्वत्र प्रसिद्ध्या ऽस्य विषमबुद्धित्वेन कथमाप्तकामते᳙ति तत्राह—अज्ञानेनेति । सर्वत्र भेदविषयास्पदेन स्वाज्ञानेनावृतमाच्छादितं कबलितमित्यर्थः । किमित्यपेक्षायामाह—ज्ञानमिति । ऽस यश्चायं पुरुषे, यश्चासावादित्ये, स एकः १ । ऽ ऽसत्यमात्मा ब्रह्मैव ब्रह्मात्मैव, अत्र ह्येव न विचिकित्स्यम् । ऽ ऽसमः प्लुषिणा समो मशकेन समो नागेन सम एभिस्त्रिभिर्लोकैः समो ऽनेन सर्वेण २ऽ इत्यादिश्रुतिप्रसिद्धप्रत्यगभिन्नब्रह्मज्ञानं निरावृतमप्यज्ञानेनावृतवद्भातीत्यर्थः । तेन मिथ्याभूतेन स्वज्ञानावरणेन गाढं समावृताः सन्तो जन्तवः परमेश्वरः स्वभक्ताननुगृह्णात्यभक्तान्निगृह्णातीत्येवमादि सर्वसाम्यपरमाद्वैतत्वेन प्रसिद्धे वासुदेवे मयि वैषम्यादि परिकल्प्य  
+तदनुरोधेनात्मनि करोमि कारयामि इत्यादि च कल्पयित्वा मुह्यन्ति महामोहनिद्रामनुभवन्तीत्यर्थः ।  
+सर्वेषां जन्तूनामज्ञानावृतत्वेन संसारानिवृत्त्या तन्निवर्तकशास्त्रवैय्यर्थ्यं स्यादिति तत्राह—
+</details>
 </details>
 
 </div>
@@ -248,6 +273,11 @@ deluded thus-'I do; I make others do; I eat; I make others eat.'
 
 ॥5.15॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The powerful One comes by neither the evil nor the good of another (any body); wisdom is enveloped by Nescience; and hereby the beings have lost their understanding.
+</details>
 </details>
 
 </div>
@@ -263,6 +293,12 @@ deluded thus-'I do; I make others do; I eat; I make others eat.'
 <details><summary>शङ्करनारायणः</summary>
 
 5.15 Nadatte etc. The sinful acts and the like have been effected not by the Soul; but they have been effected by the Illusion belonging to It, just as a poison is effected in the nectar by a doubt. Therefore-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नादत्ते कस्यचित्पापं न चैव सुकृतं विभुः ।  
+अज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः ॥ १५ ॥
 </details>
 </details>
 
@@ -366,6 +402,16 @@ and; एव even; सुकृतम् merit; विभुः the Lord; अज�
 आवृतम् enveloped; ज्ञानम् knowledge; तेन by that; मुह्यन्ति are deluded;
 जन्तवः beings.Commentary Knowledge is enveloped by ignorance. Conseently man is deluded. He thinks; I act. I enjoy. I have done such and such a meritourious act. I will get such and such a fruit. I will enjoy in heaven. I will get a birth in a rich family.Of anyone even of His devotees.Man is bound when he is identifies himself with Nature and its effects -- body; mind; Prana or the lifeforce; and senses. He attains freedom or Moksha when he identifies himself with the immortal;
 actionless Self that dwells within his heart.When I does not act how can God accept good or evil deeds (Cf.V.29)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The omnipresent Lord does not accept the sin or virtue of anybody. Knowledge is enveloped by ignorance; because of this beings get deluded.
+</details>
+
+<details><summary>Telang</summary>
+
+The Lord receives no one's sin, nor merit either. Knowledge is enveloped by ignorance, hence all creatures are deluded.
 </details>
 </details>
 

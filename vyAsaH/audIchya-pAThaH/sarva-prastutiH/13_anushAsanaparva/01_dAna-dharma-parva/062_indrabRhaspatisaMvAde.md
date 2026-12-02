@@ -29,6 +29,11 @@ title_full = "062 सब दानोंसे बढ़कर भूमिद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'People accept with affection the declarations of the Srutis which say, 'This is to be given.' 'This other thing is to be given!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं देयमिदं देयमितीयं श्रुतिरादरात्।  
@@ -60,6 +65,13 @@ _युधिष्ठिरने पूछा—_ पितामह! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards kings, again, they make gifts of various things unto various men. What, however, O grandsire, is the best or foremost of all gifts.'
+
+"Bhishma said, 'Of all kinds of gifts, the gift of earth has been said to be the first (in point of merit).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिदानानि सर्वाणि पृथिवीदानमुच्यते ।  
@@ -80,6 +92,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Earth is immovable and indestructible. It is capable of yielding unto him who owns it all the best things upon which his heart may be set. It yields robes and vestments, jewels and gems, animals, paddy and barley. Amongst all creatures, the giver of earth grows in prosperity for ever and ever. As long as the earth lasts, so long does the giver thereof grow in prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दोग्ध्री वासांसि रत्नानि पशून् व्रीहियवांस्तथा।  
@@ -99,6 +116,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is no gift that is higher, O Yudhishthira, than the gift of earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +162,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been heard by us that all men have given a little quantity of earth. All men have made gifts of earth, hence all men enjoy a little of earth. Whether in this or in the next world all creatures live under conditions dependent upon their own acts. Earth is Prosperity's self. She is a mighty goddess. She makes him her lord (in next life) who makes gifts of her in this life to other people.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वकर्मैवोपजीवन्ति नरा इह परत्र च।  
@@ -166,6 +193,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That person, O best of kings, who gives away earth, which is indestructible, as Dakshina, becomes born in next life as a man and becomes also a lord of earth. The measure of one's enjoyment in this life is commensurate with the measure of one's gifts in a previous life. Even this is the conclusion to which the scriptures point.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एतां दक्षिणां दद्यादक्षयां राजसत्तम।  
@@ -186,6 +218,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For a Kshatriya should either give away the earth in gift or cast off his life in battle. Even this constitutes the highest source of prosperity with regard to Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +251,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It has been heard by us that earth, when given away, cleanses and sanctifies the giver. The man that is of sinful behaviour, that is guilty of even the slaughter of a Brahamana and of falsehood, is cleansed by a gift of earth. Indeed, such a gift rescues even such a sinner from all his sins. The righteous accept gifts of earth only and no other thing from kings that are sinful. Like one's mother, earth, when given away, cleanses the giver and the taker.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +305,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is an eternal and secret name of earth, viz., Priyadatta. Given away or accepted in gift, the name that is dear to her is Priyadatta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +363,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gift of earth is desirable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनश्चासौ जनिं प्राप्य राजवत् स्यान्न संशयः।  
@@ -368,6 +420,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who makes a gift of earth unto a learned Brahmana, obtains from that gift a kingdom. Upon re-birth in this world, such a man without doubt attains to a position that is equal to that of a king. Hence a king as soon as he gets earth, should make gifts of earth unto the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चान्ये भूमिमिच्छेयुः कुर्युरेवं न संशयः।  
@@ -413,6 +470,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+None but a lord of earth; is competent to make gifts of earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +522,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nor should one that is not a deserving person accept a gift of earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् किंचित् पुरुषः पापं कुरुते वृत्तिकर्शितः।  
@@ -500,6 +567,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They who desire earth should, without doubt, conduct themselves in this way (i.e., make gifts of earth).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पान्तरमिदं शश्वत् पुराणा मेनिरे जनाः।  
@@ -519,6 +591,13 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That person who takes away earth belonging to a righteous person never gets any earth. By making gifts of earth unto the righteous, one gets good earth. Of virtuous soul, such a giver acquires great fame both here and hereafter.
+
+That righteous king respecting whom the Brahmanas say, 'We live on earth given to us by him,' is such that his very enemies cannot utter the least reproach respecting his kingdom. Whatever sins a man commits from want of the means of support, are all washed off by gift of only so much earth as is covered by a cow-hide. Those kings that are mean in their acts or are of fierce deeds, should be taught that gift of earth is exceedingly cleansing and is at the same time the highest gift (in respect of merit). The ancients thought that there was always very little difference between the man who performs a Horse-sacrifice and him that makes a gift of earth unto one that is righteous. The learned doubt the acquisition of merit by doing all other acts of righteousness. The only act with respect to which they do not entertain doubt is the gift of earth which, indeed, is the foremost of all gifts. The man of wisdom who makes gifts of earth, gives away all these, viz., gold, silver, cloth, gems and pearls and precious stones. Penances, sacrifice, Vedic lore, good behaviour, absence of cupidity, firmness in truth, worship of seniors, preceptors, and the deities--all these dwell in him who makes a gift of earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +624,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who ascend to the region of Brahman by leaving off their lives in battle, after having fought without any regard for themselves to secure the benefit to their masters--even they are unable to transcend the merit of those that make gilts of earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -586,6 +670,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the mother always nourishes her own child with milk from her breast, even so doth the earth gratify with all the tastes the person that makes a gift of earth. Mrityu, Vaikinkara, Danda, Yama, Fire who is possessed of great fierceness, and all heinous and terrible sins are incapable of touching the person that makes a gift of earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्तृनिःश्रेयसे युक्तास्त्यक्तात्मानो रणे हताः।  
@@ -605,6 +694,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man of tranquil soul who makes a gift of earth gratifies (by that act) the Pitris dwelling in their own region and the deities also hailing from the region that is theirs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +806,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man who makes a gift of earth unto one that is emaciated and cheerless and destitute of the means of life and languishing with weakness, and who thereby supplies one with the means of subsistence, becomes entitled to the honour and merit of performing a sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फालकृष्टां महीं दत्त्वा सबीजां सफलामपि।  
@@ -758,6 +857,13 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even as an affectionate cow runs towards her calf, with full udders dropping milk, the highly-blessed earth after the same manner, runs towards the person who makes a gift of earth. That man who makes unto a Brahmana a gift of earth which has been tilled, or sown with seeds or which contains standing crops, or a mansion well-equipped with every necessary, succeeds in becoming (in next life) the accomplisher of the wishes of everybody. The man who causes a Brahmana possessed of the means of life, owning a domestic fire and of pure vows and practices, to accept a gift of earth, never falls into any danger or distress.
+
+As the moon waxes day by day, even so the merit of a gift of earth becomes enhanced every time such earth produces crops. Those conversant with ancient history sing this verse in connection with the gift of earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चन्द्रमसो वृद्धिरहन्यहनि जायते।  
@@ -778,6 +884,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing that verse Jamadagni's son (Rama) gave away the whole earth unto Kasyapa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र गाथा भूमिगीताः कीर्तयन्ति पुराविदः।  
@@ -797,6 +908,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The verse to which I refer is this, 'Receive me in gift.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -895,6 +1011,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Give me away. By giving me away, thou (O giver) shall obtain me again!' That which is given away in this life is re-acquired in the next.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषिच्यैव नृपतिं श्रावयेदिममागमम् ।  
@@ -914,6 +1035,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Brahmana who recites this high declaration of the Vedas at the time of a Sraddha attains to the highest reward.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -936,6 +1062,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A gift of earth is a high expiation for the sin of those puissant men who betake themselves to Atharvan rites for doing injuries to others. Indeed, by making a gift of earth one rescues ten generations of one's paternal and maternal race. That person who is even conversant with this Vedic declaration respecting the merits of a gift of earth, succeeds in rescuing ten generations of both his paternal and maternal families. The earth is the original source of all creatures (for it is from earth that all creatures derive their sustenance). It has been said that the deity of fire is the presiding genius of the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -979,6 +1110,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the coronation ceremony has been performed of a king, this Vedic declaration should be re-cited to him, so that he may make gifts of earth and may never take away earth from a righteous person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य राज्ञः शुभै राज्यैः कर्मभिर्निर्वृता नराः।  
@@ -1019,6 +1155,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, the entire wealth owned by the king belongs to the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्या इव दीप्यन्ते तेजसा भुवि मानवाः।  
@@ -1038,6 +1179,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A king well-conversant with the science of duty and morality is the first requisite of the kingdom's prosperity. Those people whose king is unrighteous and atheistic in conduct and belief can never be happy. Such people can never sleep or wake in peace. In consequence of his acts of wickedness his subjects become always filled with anxiety. Protection of what the subjects already have and new acquisitions according to lawful means are incidents that are not noticeable in the kingdom of such a ruler. Those people, again, who have a wise and righteous king, sleep happily and wake up in happiness. Through the blessed and righteous acts of such a king, his subjects become freed from anxiety. The subjects, restrained from wicked acts, grow in prosperity through their own conduct. Capable of retaining what they have, they go on making new acquisitions. That king who makes gifts of earth is regarded as well-born. He is regarded as a man. He is a friend. He is righteous in his acts. He is a giver. He is regarded as possessing prowess. Those men who make gifts of ample and fertile earth unto Brahmanas conversant with the Vedas, always shine in the world, in consequence of their energy, like so many suns. As seeds scattered on the soil grow and return a goodly crop, even so all one's wishes become crowned with fruition in consequence of one's making gifts of earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1059,6 +1205,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Aditya and Varuna and Vishnu and Brahman and Soma and Hutasana, and the illustrious and trident-bearing Mahadeva, all applaud the man that makes a gift of earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यो वरुणो विष्णुर्ब्रह्मा सोमो हुताशनः।  
@@ -1078,6 +1229,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Living creatures spring into life from the earth and it is into the earth that they become merged when they disappear. Living creatures which are distributed into four classes (i.e., viviparous, oviparous, filthborn, and vegetables) have earth for their constituent essence. The earth is both the mother and father of the universe of creatures, O monarch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1099,6 +1255,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no element, O ruler of men, that can compare with earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा माता पिता चैव जगतः पृथिवीपते।  
@@ -1119,6 +1280,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this connection is cited the old narrative of a discourse between the celestial preceptor Vrihaspati and Indra the ruler of Heaven, O Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -1138,6 +1304,13 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having adored Vishnu in a hundred sacrifices each of which was distinguished by plentiful gifts as Dakshina, Maghavat put this question to Vrihaspati, that foremost of all eloquent persons.'
+
+"Maghavat said, 'O illustrious one, by what gift does one succeed in coming to Heaven and attaining to beatitude?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1164,6 +1337,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O foremost of speakers, do thou tell me of that gift which is productive of high and inexhaustible merit.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् केन दानेन स्वर्गतः सुखमेधते।  
@@ -1188,6 +1366,11 @@ _इन्द्र बोले—_ वक्ताओंमें श्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Thus addressed by the chief of the celestials the preceptor of the deities, viz., Vrihaspati of great energy, said these words in reply unto him of a hundred sacrifices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1269,6 +1452,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued as he is with the merits that attach to the gift of earth, the region of felicity reserved for the person who makes gift of such earth as is auspicious and rich with every taste, never become exhausted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (ब्राह्मणार्थे गवार्थे वा राष्ट्रघातेऽथ स्वामिनः।  
@@ -1349,6 +1537,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king, O Sakra, who desires to have prosperity and who wishes to win happiness for himself, should always make gifts of earth, with due rites, unto deserving persons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रत्नोपकीर्णां वसुधां यो ददाति पुरंदर।  
@@ -1369,6 +1562,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If after committing numerous sins a person makes gifts of earth unto members of the regenerate class, he casts off all those sins like a snake casting off its slough. The person that makes a gift of earth is said to make gifts of everything, that is, of seas and rivers and mountains and forests.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महीं स्फीतां ददद् राजन्‌ सर्वकामगुणान्विताम्।  
@@ -1388,6 +1586,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By making a gift of earth, the person is said to give away lakes and tanks and wells and streams.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1429,6 +1632,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of the moisture of earth, one is said to give away articles of diverse tastes by making a gift of earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुसर्पिःप्रवाहिण्यः पयोदधिवहास्तथा ।  
@@ -1468,6 +1676,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man who makes a gift of earth is regarded as giving away herbs and plants possessed of high and efficacious virtues, trees adorned with flowers and fruit, delightful woods, and hillocks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1627,6 +1840,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The merit that a person acquires by making a gift of earth is incapable of being acquired by the performance of even such great sacrifices as the Agnishtoma and others with plentiful gifts in the shape of Dakshina.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निष्टोमप्रभृतिभिरिष्ट्‌वा च स्वाप्तदक्षिणैः ।  
@@ -1648,6 +1866,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The giver of earth, it has been already said, rescues ten generations of both his paternal and maternal races. Similarly, by taking away earth that was given away, one hurls oneself into hell and casts ten generations of both one's paternal and maternal lines into the same place of misery. That man who having promised to make a gift of earth does not actually make it, or who having made a gift takes it back, has to pass a long time, in great misery in consequence of being tied with the noose of Varuna at the command of Death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1710,6 +1933,13 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those men have never to go to Yama who honour and worship those foremost of Brahmanas that pour libations every day on their domestic fire, that are always engaged in the performance of sacrifices, that have scanty means of livelihood, and that receive with hospitality every guest seeking shelter in their abodes The king, O Purandara, should free himself from the debt he owes to the Brahmanas and protect the helpless and the weak belonging to the other orders. The king should never resume, O chief of the deities, earth that has been given away by another unto a Brahmana, O ruler of the celestials, that is destitute of the means of life. The tears that would fall from the eyes of such cheerless and destitute Brahmanas in consequence of their lands being taken back are capable of destroying the ancestors and descendants to the third generation of the resumer.
+
+That man who succeeds by his endeavours in re-establishing a king driven away from his kingdom, obtains residence in heaven and is much honoured by the denizens thereof.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेष्वनृणीभूतः पार्थिवः स्यात् पुरंदर।  
@@ -1729,6 +1959,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king who succeeds in making gifts of earth with such crops standing thereon as sugar-cane or barley or wheat, or with kine and horses and other draft cattle,--earth that has been won with the might of the giver's arms,--that has mineral wealth in its bowels and that is covered with every kind of wealth of the surface, wins inexhaustible regions of felicity in the next world, and such a king it is that is said to perform the earth-sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1775,6 +2010,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who makes a gift of earth becomes washed of every sin and is, therefore, pure and approved of the righteous. In this world he is highly honoured and applauded by all righteous men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमिपालं च्युतं राष्ट्राद् यस्तु संस्थापयेन्नरः।  
@@ -1796,6 +2036,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The merit that attaches to a gift of earth increases every time the earth given away bears crops for the benefit of the owner, even as a drop of oil, falling upon water, is seen to extend on every side, and cover the watery surface.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1847,6 +2092,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those heroic kings and ornaments of assemblies who cast off their lives in battle with faces towards the foe, attain, O Sakra, to the region of Brahman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाप्सु पतितः शक्र तैलबिन्दुर्विसर्पति।  
@@ -1887,6 +2137,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beautiful damsels skilled in music and dancing and adorned with garlands of celestial flowers, approach, O chief of the deities, the giver of earth as he comes to heaven departing from the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृत्यगीतपरा नार्यो दिव्यमाल्यविभूषिताः ।  
@@ -1907,6 +2162,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who makes gifts of earth with due rites unto persons of the regenerate order, sports in bliss in the celestial regions, adorned all the while by the deities and Gandharvas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोदते च सुखं स्वर्गे देवगन्धर्वपूजितः।  
@@ -1926,6 +2186,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A century of Apsaras, adorned with celestial garlands, approach, O chief of the deities, the giver of earth as he ascends to the region of Brahman. Flowers of excellent perfumes, an excellent conch and excellent seat, an umbrella and excellent steeds with excellent vehicles, are always ready for the person how makes gifts of earth. By making gifts of earth a king can always command flowers of excellent perfumes and heaps of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1967,6 +2232,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of all kinds of wealth the commands of such a king can never be disobeyed anywhere, and cries of victory hail him wheresoever he may approach.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमिप्रदानात् पुष्पाणि हिरण्यनिचयास्तथा ।  
@@ -1986,6 +2256,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The rewards that attach to gifts of earth consist of residence in heaven, O Purandara, and gold, and flowers, and plants and herbs of medicinal virtue, and Kusa and mineral wealth and verdant grass. A person by making a gift of earth acquires in his next life nectar yielding earth. There is no gift that is equal to a gift of earth. There is no senior worthy of greater respect than the mother. There is no duty higher than truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2007,6 +2282,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is no wealth more precious than that which is given away.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2040,6 +2320,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Hearing these words from the son of Angiras, Vasava made a gift unto him of the whole earth with all her jewels and gems and all her wealth of diverse kinds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदांगिरसाच्छ्रुत्वा वासवो वसुधामिमाम् ।  
@@ -2067,6 +2352,11 @@ _भीष्मजी कहते हैं—_ राजन्! बृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If these verses declaring the merit attaching to gifts of earth be recited on the occasion of a Sraddha, neither Rakshasas nor Asuras can succeed in appropriating any share of the offerings made in it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इदं श्रावयेच्छ्राद्धे भूमिदानस्य सम्भवम्।  
@@ -2086,6 +2376,11 @@ _भीष्मजी कहते हैं—_ राजन्! बृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, the offerings one makes unto the Pitris at such a Sraddha become inexhaustible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2112,6 +2407,11 @@ _भीष्मजी कहते हैं—_ राजन्! बृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hence, on occasions of Sraddhas, the man of learning should recite these verses on the subject of the merits that attach to gifts of earth, in the presence and hearing of the invited Brahmanas when engaged in eating. I have thus, O chief of the Bharatas, discoursed unto thee of that gift which is the foremost of all gifts. What else dost thou wish to hear?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

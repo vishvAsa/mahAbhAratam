@@ -43,6 +43,11 @@ title = "52 श्री भगवानुवाच"
 
 11.52 The Lord said This form of Mine which you have seen, and which has the whole universe under control, which is the foundation of all and which forms the origin of all - this cannot be beheld by any one. Even the gods ever long to see this form; but they have not seen it. Why; Sri Krsna says:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That, My Form, that thou hast seen, is most hard to see. Even Devas do ever long to see this Form.'
+</details>
 </details>
 
 </div>
@@ -107,11 +112,32 @@ so;
 द्रक्ष्यन्तीत्यभिप्रायः। दर्शनाकाङ्क्षया नित्यत्वोक्तिः।
 </details>
 
+
 <details><summary>रामरायः - ५२</summary>
 
 सुदुर्दर्शमिति। त्वं यन्मम रूपं \[दृष्टवानसि,\] तदिदं रूपम् , नृणामिति शेषः, सुदुर्दर्शम्। यतो देवा अपि नित्यमस्य रूपस्य दर्शनकाङ्क्षिणः[^१_५५०] ॥५२॥
 
 [^१_५५०]: तथा च मनुष्याणां सुदुर्दर्शत्वं कैमुतिकन्यायसिद्धमिति भावः।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Blessed Lord said: Very hard to see is this Form of Mine which thou hast seen; even the Devas ever long to behold this form.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सुदुर्दर्शमिति । अपरिमिततेजोमयत्वाद्दुःखेन दर्शनं यस्य तद्दुर्दर्शं सुतरां दुर्दर्शं सुदुर्दर्शं यदिदं दर्शितलक्षणं मम विश्वाख्यं रूपं तत्त्वं दृष्टवानसि खलु । एतद्दर्शनमलभ्यं भाग्यात्तव लब्धमित्यर्थः । अलभ्यत्वमेव विशदयति—देवा इति । तेजोबलपौरुषैरुत्कृष्टा देवा इन्द्रादयोऽपि ममाऽस्य रूपस्य नित्यं दर्शनकाङ्क्षिणः सर्वदैवंरूपं द्रष्टुमपेक्षन्ते नतु त्वं यथा दृष्टवानसि तथा दृष्टवन्तो भवन्ति । देवानार्मापि दुर्लभं मदर्शनमित्यर्थः ।  
+जन्मान्तरेषु भोगेच्छया यथोक्तविधिना वेदाध्ययनादिपुण्यकर्मातिशयानुष्ठानाद्देवभावं गतानां मद्भक्तिशून्यानां तेषामिन्द्रादीनां मदर्शनमलब्धमिति सूचयितुं वेदादीनां स्वस्वरूपसाक्षात्कारे साधनत्वं निषेधति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सुदुर्दर्शमिति । यन्मम विश्वरूपं त्वं दृष्टवानसि तदिदं सुष्ठु दुःखेन दर्शनमस्येति सुदुर्दर्शम् । द्रष्टुमशक्यमित्यर्थः । तत्र हेतुः, यतो देवा अप्यस्य विश्वरूपस्य नित्यं सर्वदा दर्शनकाङ्क्षिणो भवन्ति । तथा ऽपि न पश्यन्तीत्यर्थः ।  
+देवानां त्वद्दर्शनोपायाभावात् कथं ते द्रक्ष्यन्तीत्यपेक्षायामुपायेषु सत्स्वपि यथा त्वया दृष्टः तथा तैर्द्रष्टुं न शक्यो ऽस्मीत्याह—
+
+नाहमिति । यथा येन प्रकारेणैवंविधं विश्वरूपधरं मां दृष्टवानसि, तथा केवलवेदपारायणैः सर्वस्वदानेनेज्यया यज्ञेन वा ऽपि द्रष्टुं न शक्यः ।  
+तर्हि केनोपायेन द्रष्टुं शक्यो ऽसीति तत्राह—
 </details>
 </details>
 
@@ -129,6 +155,11 @@ so;
 
 ॥11.52॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: This form which thou hast beheld, which even the gods are always eager to see (and have also seen), is very hard to see.
+</details>
 </details>
 
 </div>
@@ -144,6 +175,14 @@ so;
 <details><summary>शङ्करनारायणः</summary>
 
 11.52 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अर्जुनाश्वासनाय भगवानुवाच -
+
+सुदुर्दर्शमिदं रूपं दृष्ट्वानसि यन्मम ।  
+देवा अप्यस्य रूपस्य नित्यं दर्शनकाङ्क्षिणः ॥ ५७ ॥
 </details>
 </details>
 
@@ -225,6 +264,17 @@ so;
 11.52 सुदुर्दर्शम् very hard to see; इदम् this; रूपम् form; दृष्टवानसि
 thou hast seen; यत् which; मम My; देवाः gods; अपि also; अस्य (of) this;
 रूपस्य of form; नित्यम् ever; दर्शनकाङ्क्षिणः (are) desrious to behold.Commentary Lord Krishna says to Arjuna Though the gods long to behold the Cosmic Form yet they have not seen it as you have done. THey can never behold it.Just as the Chataka (a bird) longs for a drop of rain; eagerly turning its eyes towards the clouds; so also do gods yearn to behold the Cosmic Form but their wishes have not been gratified even in their dreams. Such is that marvellous vision which thou hast easily seen.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Exceedingly difficult is it to see this form of Mine that you have seen; even the gods are ever eager to see this form.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+Even the gods are always desiring to see this form of mine, which it is difficult to get a sight of, and which you have seen.
 </details>
 </details>
 

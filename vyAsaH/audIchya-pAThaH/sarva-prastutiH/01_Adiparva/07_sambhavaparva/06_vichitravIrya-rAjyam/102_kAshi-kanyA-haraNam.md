@@ -35,6 +35,13 @@ title_full = "102 भीष्मके द्वारा स्वयंवर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'O thou of Kuru's race, after Chitrangada was slain, his successor Vichitravirya being a minor, Bhishma ruled the kingdom, placing himself under the command of Satyavati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हते चित्राङ्गदे भीष्मो बाले भ्रातरि कौरव।  
@@ -60,6 +67,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When he saw that his brother, who was the foremost of intelligent men, attained to majority, Bhishma set his heart upon marrying Vichitravirya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्राप्तयौवनं दृष्ट्‌वा भ्रातरं धीमतां वरः।  
@@ -79,6 +91,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this time he heard that the three daughters of the king of Kasi, all equal in beauty to the Apsaras themselves, would be married on the same occasion, selecting their husbands at a self-choice ceremony. Then that foremost of car-warriors, that vanquisher of all foes, at the command of his mother, went to the city of Varanasi in a single chariot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +137,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There Bhishma, the son of Santanu, saw that innumerable monarchs had come from all directions; and there he also saw those three maidens that would select their own husbands. And when the (assembled) kings were each being mentioned by name, Bhishma chose those maidens (on behalf of his brother).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र राज्ञः समुदितान् सर्वतः समुपागतान्।  
@@ -147,6 +169,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And taking them upon his chariot, Bhishma, that first of smiters in battle, addressed the kings, O monarch, and said in a voice deep as the roar of the clouds, 'The wise have directed that when an accomplished person has been invited, a maiden may be bestowed on him, decked with ornaments and along with many valuable presents. Others again may bestow their daughters by accepting a couple of kine. Some again bestow their daughters by taking a fixed sum, and some take away maidens by force.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +264,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some wed with the consent of the maidens, some by drugging them into consent, and some by going unto the maidens' parents and obtaining their sanction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +386,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some again obtain wives as presents for assisting at sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ता इमाः पृथिवीपाला जिहीर्षामि बलादितः।  
@@ -398,6 +435,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of these, the learned always applaud the eighth form of marriage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पार्थिवाः सर्वे समुत्पेतुरमर्षिताः।  
@@ -417,6 +459,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kings, however, speak highly of the Swyamvara (the fifth form as above) and themselves wed according to it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +491,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the sages have said that, that wife is dearly to be prized who is taken away by force, after the slaughter of opponents, from amidst the concourse of princes and kings invited to a self-choice ceremony. Therefore, ye monarchs, I bear away these maidens hence by force.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +547,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Strive ye, to the best of your might, to vanquish me or to be vanquished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +611,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye monarchs, I stand here resolved to fight!' Kuru prince, endued with great energy, thus addressing the assembled monarchs and the king of Kasi, took upon his car those maidens. And having taken them up, he sped his chariot away, challenging the invited kings to a fight.
+
+"The challenged monarchs then all stood up, slapping their arms and biting their nether lips in wrath. And loud was the din produced, as, in a great hurry, they began to cast off their ornaments and put on their armour. And the motion of their ornaments and armour, O Janamejaya, brilliant as these were, resembled meteoric flashes in the sky. And with brows contracted and eyes red with rage, the monarchs moved in impatience, their armour and ornaments dazzling or waving with their agitated steps. The charioteers soon brought handsome cars with fine horses harnessed thereto. Those splendid warriors then, equipped with all kinds of weapons, rode on those cars, and with uplifted weapons pursued the retreating chief of the Kurus. Then, O Bharata, occurred the terrible encounter between those innumerable monarchs on one side and the Kuru warrior alone on the other. And the assembled monarchs threw at their foe ten thousand arrows at the same time. Bhishma, however speedily checked those numberless arrows before they could come at him by means of a shower of his own arrows as innumerable as the down on the body. Then those kings surrounded him from all sides and rained arrows on him like masses of clouds showering on the mountain-breast. But Bhishma, arresting with his shafts the course of that arrowy downpour, pierced each of the monarchs with three shafts. The latter, in their turn pierced Bhishma, each with five shafts. But, O king, Bhishma checked those by his prowess and pierced each of the contending kings with two shafts. The combat became so fierce with that dense shower of arrows and other missiles that it looked very much like the encounter between the celestials and the Asuras of old, and men of courage who took no part in it were struck with fear even to look at the scene. Bhishma cut off, with his arrows, on the field of battle, bows, and flagstaffs, and coats of mail, and human heads by hundreds and thousands. And such was his terrible prowess and extraordinary lightness of hand, and such the skill with which he protected himself, that the contending car-warriors, though his enemies, began to applaud him loudly. Then that foremost of all wielders of weapons having vanquished in battle all those monarchs, pursued his way towards the capital of the Bharatas, taking those maidens with him.
+
+"It was then, O king, that mighty car-warrior, king Salya of immeasurable prowess, from behind summoned Bhishma, the son of Santanu, to an encounter. And desirous of obtaining the maidens, he came upon Bhishma like a mighty leader of a herd of elephants rushing upon another of his kind, and tearing with his tusks the latter's hips at the sight of a female elephant in heat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +685,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Salya of mighty arms, moved by wrath addressed Bhishma and said, 'Stay, Stay.' Then Bhishma, that tiger among men, that grinder of hostile armies, provoked by these words, flamed up in wrath like a blazing fire. Bow in hand, and brow furrowed into wrinkles, he stayed on his car, in obedience to Kshatriya usage having checked its course in expectation of the enemy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -703,6 +774,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the monarchs seeing him stop, stood there to become spectators of the coming encounter between him and Salya. The two then began to exhibit their prowess (upon each other) like roaring bulls of great strength at the sight of a cow in rut. Then that foremost of men, king Salya covered Bhishma, the son of Santanu with hundreds and thousands of swift-winged shafts. And those monarchs seeing Salya thus covering Bhishma at the outset with innumerable shafts, wondered much and uttered shouts of applause. Beholding his lightness of hand in combat, the crowd of regal spectators became very glad and applauded Salya greatly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीष्मं शान्तनवं शरैः शतसहस्रशः।  
@@ -781,6 +857,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That subjugator of hostile towns, Bhishma, then, on hearing those shouts of the Kshatriyas, became very angry and said, 'Stay, Stay'. In wrath, he commanded his charioteer, saying, 'Lead thou my car to where Salya is, so that I may slay him instantly as Garuda slays a serpent.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियाणां ततो वाचः ध्रुत्वा परपुरंजयः।  
@@ -827,6 +908,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the Kuru chief fixed the Varuna weapon on his bow-string, and with it afflicted the four steeds of king Salya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्त्रं वारुणं सम्यग् योजयामास कौरवः।  
@@ -852,6 +938,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O tiger among kings, the Kuru chief, then, warding off with his weapons those of his foe, slew Salya's charioteer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -886,6 +977,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that first of men, Bhishma, the son of Santanu, fighting for the sake of those damsels, slew with the Aindra weapon the noble steeds of his adversary. He then vanquished that best of monarchs but left him with his life. O bull of Bharata's race, Salya, after his defeat, returned to his kingdom and continued to rule it virtuously. And O conqueror of hostile towns, the other kings also, who had come to witness, the self-choice ceremony returned to their own kingdoms.
+
+"That foremost of smiters, viz., Bhishma, after defeating those monarchs, set out with those damsels, for Hastinapura whence the virtuous Kuru prince Vichitravirya ruled the earth like that best of monarchs, viz., his father Santanu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -936,6 +1034,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, passing through many forests, rivers, hills, and woods abounding with trees, he arrived (at the capital) in no time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा पितास्य कौरव्यः शान्तनुर्नृपसत्तमः।  
@@ -959,6 +1062,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of immeasurable prowess in battle, the son of the ocean-going Ganga, having slain numberless foes in battle without a scratch on his own person, brought the daughters of the king of Kasi unto the Kurus as tenderly if they were his daughters-in-law, or younger sisters, or daughters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -995,6 +1103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhishma of mighty arms, impelled by the desire of benefiting his brother, having by his prowess brought them thus, then offered those maidens possessing every accomplishment unto Vichitravirya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताः सर्वगुणसम्पन्ना भ्राता भ्रात्रे यवीयसे।  
@@ -1017,6 +1130,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Conversant with the dictates of virtue, the son of Santanu, having achieved such an extraordinary feat according to (kingly) custom, then began to make preparations for his brother's wedding. And when everything about the wedding had been settled by Bhishma in consultation with Satyavati, the eldest daughter of the king of Kasi, with a soft smile, told him these words, 'At heart I had chosen the king of Saubha for my husband. He had, in his heart, accepted me for his wife. This was also approved by my father. At the self-choice ceremony also I would have chosen him as my lord. Thou art conversant with all the dictates of virtue, knowing all this, do as thou likest.' Thus addressed by that maiden in the presence of the Brahmanas, the heroic Bhishma began to reflect as to what should be done. As he was conversant with the rules of virtue, he consulted with the Brahmanas who had mastered the Vedas, and permitted Amba, the eldest daughter of the ruler of Kasi to do as she liked. But he bestowed with due rites the two other daughters, Ambika and Ambalika on his younger brother Vichitravirya. And though Vichitravirya was virtuous and abstemious, yet, proud of youth and beauty, he soon became lustful after his marriage. And both Ambika and Ambalika were of tall stature, and of the complexion of molten gold. And their heads were covered with black curly hair, and their finger-nails were high and red; their hips were fat and round, and their breasts full and deep. And endued with every auspicious mark, the amiable young ladies considered themselves to be wedded to a husband who was every way worthy of themselves, and extremely loved and respected Vichitravirya. And Vichitravirya also, endued with the prowess of the celestials and the beauty of the twin Aswins, could steal the heart of any beautiful woman. And the prince passed seven years uninterruptedly in the company of his wives. He was attacked while yet in the prime of youth, with phthisis. Friends and relatives in consultation with one another tried to effect a cure. But in spite of all efforts, the Kuru prince died, setting like the evening sun. The virtuous Bhishma then became plunged into anxiety and grief, and in consultation with Satyavati caused the obsequial rites of the deceased to be performed by learned priests and the several of the Kuru race.'"
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'The unfortunate Satyavati then became plunged in grief on account of her son. And after performing with her daughters-in-law the funeral rites of the deceased, consoled, as best she could, her weeping daughters-in-law and Bhishma, that foremost of all wielders of weapons. And turning her eyes to religion, and to the paternal and maternal lines (of the Kurus), she addressed Bhishma and said 'The funeral cake, the achievements, and the perpetuation of the line of the virtuous and celebrated Santanu of Kuru's race, all now depend on thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1118,6 +1240,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the attainment of heaven is inseparable from good deeds, as long life is inseparable from truth and faith, so is virtue inseparable from thee. O virtuous one, thou art well-acquainted, in detail and in the abstract, with the dictates of virtue, with various Srutis, and with all the branches of the Vedas; know very well that thou art equal unto Sukra and Angiras as regards firmness in virtue, knowledge of the particular customs of families, and readiness of inventions under difficulties. Therefore, O foremost of virtuous men, relying on thee greatly, I shall appoint thee in a certain matter. Hearing me, it behoveth thee to do my bidding. O bull among men, my son and thy brother, endued with energy and dear unto thee, hath gone childless to heaven while still a boy. These wives of thy brother, the amiable daughters of the ruler of Kasi, possessing beauty and youth, have become desirous of children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनिश्चित्य स धर्मज्ञो ब्राह्मणैर्वेदपारगैः।  
@@ -1143,6 +1270,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O thou of mighty arms, at my command, raise offspring on them for the perpetuation of our line. It behoveth thee to guard virtue against loss. Install thyself on the throne and rule the kingdom of the Bharatas. Wed thou duly a wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1184,6 +1316,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Plunge not thy ancestors into hell.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चापि बृहती श्यामे नीलकुञ्चितमूर्धजे।  
@@ -1208,6 +1345,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed by his mother and friends and relatives, that oppressor of foes, the virtuous Bhishma, gave this reply conformable to the dictates of virtue, 'O mother, what thou sayest is certainly sanctioned by virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1239,6 +1381,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But thou knowest what my vow is in the matter of begetting children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1286,6 +1433,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou knowest also all that transpired in connection with thy dower.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृदां यतमानानामाप्तैः सह चिकित्सकैः।  
@@ -1307,6 +1459,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Satyavati, I repeat the pledge I once gave, viz., I would renounce three worlds, the empire of heaven, anything that may be greater than that, but truth I would never renounce. The earth may renounce its scent, water may renounce its moisture, light may renounce its attribute of exhibiting forms, air may renounce its attribute of touch, the sun may renounce his glory, fire, its heat, the moon, his cooling rays, space, its capacity of generating sound, the slayer of Vritra, his prowess, the god of justice, his impartiality; but I cannot renounce truth.' Thus addressed by her son endued with wealth of energy, Satyavati said unto Bhishma, 'O thou whose prowess is truth, I know of thy firmness in truth. Thou canst, if so minded, create, by the help of thy energy, three worlds other than those that exist. I know what thy vow was on my account. But considering this emergency, bear thou the burden of the duty that one oweth to his ancestors. O punisher of foes, act in such a way that the lineal link may not be broken and our friends and relatives may not grieve.' Thus urged by the miserable and weeping Satyavati speaking such words inconsistent with virtue from grief at the loss of her son, Bhishma addressed her again and said, 'O Queen, turn not thy eyes away from virtue. O, destroy us not. Breach of truth by a Kshatriya is never applauded in our treatises on religion. I shall soon tell thee, O Queen, what the established Kshatriya usage is to which recourse may be had to prevent Santanu's line becoming extinct on earth. Hearing me, reflect on what should be done in consultation with learned priests and those that are acquainted with practices allowable in times of emergency and distress, forgetting not at the same time what the ordinary course of social conduct is.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

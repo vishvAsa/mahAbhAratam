@@ -97,6 +97,17 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of warriors, the gods were like grass to him. O strong-limbed hero, thou hast removed a thorn of the celestials. Thou hast killed in battle hundreds of Danavas equal in valour to Mahisha who were all hostile to us, and who used to harass us before. And thy followers too have devoured them by hundreds. Thou art, O mighty being, invincible in battle like Uma's lord; and this victory shall be celebrated as thy first achievement, and thy fame shall be undying in the three worlds. And, O strong-armed god, all the gods will yield their allegiance to thee.' Having spoken thus to Mahasena, the husband of Sachi left the place accompanied by the gods and with the permission of the adorable three-eyed god (Siva). And Rudra returned to Bhadravata, and the celestials too returned to their respective abodes. And Rudra spoke, addressing the gods, 'Ye must render allegiance to Skanda just as ye do unto me.' And that son of the Fire-god, having killed the Danavas hath conquered the three worlds, in one day, and he hath been worshipped by the great Rishis. The Brahmana who with due attention readeth this story of the birth of Skanda, attaineth to great prosperity in this world and the companionship of Skanda hereafter."
+
+Yudhishthira said, "O good and adorable Brahmana, I wish to know the different names of that high-souled being, by which he is celebrated throughout the three worlds."
+
+Vaisampayana continued, "Thus addressed by the Pandava in that assembly of Rishis, the worshipful Markandeya of high ascetic merit replied, 'Agneya (Son of Agni), Skanda (Cast-off), Diptakirti (Of blazing fame), Anamaya (Always hale), Mayuraketu (Peacock-bannered), Dharmatman (The virtuous-souled), Bhutesa (The lord of all creatures), Mahishardana (The slayer of Mahisha), Kamajit (The subjugator of desires), Kamada (The fulfiller of desires), Kanta (The handsome), Satyavak (The truthful in speech), Bhuvaneswara (The lord of the universe), Sisu (The child), Sighra (The quick), Suchi (The pure), Chanda (The fiery), Diptavarna (The bright-complexioned), Subhanana (Of beautiful face), Amogha (Incapable of being baffled), Anagha (The sinless), Rudra (The terrible), Priya (The favourite), Chandranana (Of face like the moon), Dipta-sasti (The wielder of the blazing lance), Prasantatman (Of tranquil soul), Bhadrakrit (The doer of good), Kutamahana (The chamber of even the wicked), Shashthipriya (True favourite of Shashthi), Pavitra (The holy), Matrivatsala (The reverencer of his mother), Kanya-bhartri (The protector of virgins), Vibhakta (Diffused over the universe), Swaheya (The son of Swaha), Revatisuta (The child of Revati), Prabhu (The Lord), Neta (The leader), Visakha (Reared up by Visakha), Naigameya (Sprang from the Veda), Suduschara (Difficult of propitiation), Suvrata (Of excellent vows), Lalita (The beautiful), Valakridanaka-priya (Fond of toys), Khacharin (The ranger of skies), Brahmacharin (The chaste), Sura (The brave), Saravanodbhava (Born in a forest of heath), Viswamitra priya (The favourite of Viswamitra), Devasena-priya (The lover of Devasena), Vasudeva-priya (The beloved of Vasudeva), and Priya-krit (The doer of agreeable things)--these are the divine names of Kartikeya. Whoever repeateth them, undoubtedly secureth fame, wealth, and salvation."
+
+'Markandeya continued, "O valiant scion of Kuru's race, I shall now with due devotion pray to that unrivalled, mighty, six-faced, and valiant Guha who is worshipped by gods and Rishis, enumerating his other titles of distinction: do thou listen to them: Thou art devoted to Brahma, begotten of Brahma, and versed in the mysteries of Brahma. Thou art called Brahmasaya, and thou art the foremost of those who are possessed of Brahma. Thou art fond of Brahma, thou art austere like the Brahmanas and art versed in the great mystery of Brahma and the leader of the Brahmanas. Thou art Swaha, thou art Swadha, and thou art the holiest of the holy, and art invoked in hymns and celebrated as the six-flamed fire. Thou art the year, thou art the six seasons, thou art the months, the (lunar) half months, the (solar) declinations, and the cardinal points of space. Thou art lotus-eyed. Thou art possessed of a lily-like face.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आग्नेयश्चैव स्कन्दश्च दीप्तकीर्तिरनामयः ।  
@@ -140,6 +151,11 @@ _मार्कण्डेयजी बोले—_ राजन्! आग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast a thousand faces and a thousand arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +251,11 @@ _मार्कण्डेयजी बोले—_ राजन्! आग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the ruler of the universe, thou art the great Oblation, and thou art the animating spirit of all the gods and the Asuras. Thou art the great leader of armies. Thou art Prachanda (furious), thou art the Lord, and thou art the great master and the conqueror of thine enemies. Thou art, Sahasrabhu (multiform), Sahasratusti (a thousand times content), Sahasrabhuk (devourer of everything), and Sahasrapad (of a thousand legs), and thou art the earth itself. Thou art possessed of infinite forms and thousand heads and great strength. According to thine own inclinations thou hast appeared as the son of Ganga, Swaha, Mahi, or Krittika. O six-faced god, thou dost play with the cock and assume different forms according to thy will. Thou art Daksha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं पुष्कराक्षस्त्वरविन्दवक्त्रः  
@@ -313,6 +334,11 @@ _मार्कण्डेयजी बोले—_ राजन्! आग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soma, the Maruta, Dharma, Vayu, the prince of mountains, and Indra, for all time. Thou art mighty, the most eternal of all eternal things, and the lord of all lords.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं क्रीडसे षण्मुख कुक्कुटेन  
@@ -336,6 +362,11 @@ _मार्कण्डेयजी बोले—_ राजन्! आग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art the progenitor of Truth, the destroyer of Diti's progeny (Asuras), and the great conqueror of the enemies of the celestials. Thou art the personation of virtue and being thyself vast and minute, thou art acquainted with the highest and lowest points of virtuous acts, and the mysteries of Brahma. O foremost of all gods and high-souled lord of the Universe, this whole creation is over-spread with thy energy!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +416,11 @@ _मार्कण्डेयजी बोले—_ राजन्! आग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have thus prayed to thee according to the best of my power. I salute thee who art possessed of twelve eyes and many hands. Thy remaining attributes transcend my powers of comprehension!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याप्तं जगत् सर्वसुरप्रवीर  
@@ -408,6 +444,11 @@ _मार्कण्डेयजी बोले—_ राजन्! आग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmana who with due attention readeth this story of the birth of Skanda, or relateth it unto Brahmanas, or hears it narrated by regenerate men, attaineth to wealth, long life, fame, children, as also victory, prosperity and contentment, and the companionship of Skanda."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

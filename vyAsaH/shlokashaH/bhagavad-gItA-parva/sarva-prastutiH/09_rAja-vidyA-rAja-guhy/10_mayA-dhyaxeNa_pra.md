@@ -40,6 +40,11 @@ title = "10 मयाऽध्यक्षेण प्रकृतिः"
 
 9.10 Therefore, My Prakrti, looked at by Me, through My will and under My supervision creates the world with its mobile and immobile beings in accordance with the Karma of individual selves. Because of this, namely, My look at Prakrti in conformity with the Karma of individual selves, the world revolves. Behold in this wonderful phenomena the lordly power inherent to Me, the son of Vasudeva, such as My sovereignty, true resolve and being devoid of cruelty and similar blemishes! So declare the Srutis: 'The possessor of Maya projects this universe out of this. The other (i.e., individual self) is confined by Maya in the world. One should know the Maya to be the Prakrti. And the possessor of Maya to be the Mighty Lord' (Sve. U., 4.9.10).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'By Me, the Superintendent, doth Nature beget all mutables and immutables. Indeed is this the reason, Kaunteya! that the Universe doth revolve.'
+</details>
 </details>
 
 </div>
@@ -279,6 +284,7 @@ Thery the creatures become deluded' (5.15).
 कारणमुच्यते इति श्रुतिस्मृतिवादाश्चात्रार्थे सहस्रश उदाहार्याः।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 मयेति। ननु भूतग्रामस्य विषमोऽपि सर्गः आत्मनोऽविक्रियत्वज्ञमीश्वरं न निबध्नातीत्युक्तं न युक्तम् , आत्मनः सति अविक्रियत्वे ईश्वरो भवतु आत्मनोऽविक्रियत्वज्ञः। तदेव न सम्भवति, ‘भूतग्राममिमं कृत्स्नं विसृजामी’ति भूतसर्जनरूपविकारस्या- त्मनि प्रोक्तत्वात्। न हि क्रियावान् आत्मा विकाररहितः स्यात्। उदासीनेऽपि विवादादिक्रियाराहित्यं हि विकाराभावे हेतुः। तस्माद् अविक्रियत्वं भूतसर्गादिकर्तृत्वं चेति विरुद्धधर्मद्वयस्यात्मनि सामानाधिकरण्यं न सङ्गच्छत इत्याक्षिपति— तत्रेति। तत्र पूर्वोक्तार्थे। 
@@ -333,6 +339,23 @@ Thery the creatures become deluded' (5.15).
 
 [[४७३]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+By Me presiding, Prakṛiti produces the moving and the unmoving; because of this, O son of Kuntî, the world revolves.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मयेति । राजवद्यस्य सन्निधिमात्रेण प्रधानादिप्रवृत्तिः सोऽध्यक्षस्तेनाध्यक्षेण साक्षिणा कूटस्थासङ्गचिद्रूपेण मया स्वप्रवृत्तिहेतुनोपहिता सती प्रकृतिरेव सचराचरं चरं जंगममचरं स्थावरं चरं च अचरं च चराचरं तेन सह वर्तत इति सचराचरं जगत्सर्वं सूयते जनयति स्थापयति संहरते च । अहं तु तत्तत्प्रवृत्तेः साक्षिमात्रः । अनेन साक्षिणो मम सान्निध्यमात्रेणैव हेतुना स्वप्रवृत्तिकारणेनाव्यक्तादिस्थूलान्तं समष्टिव्यष्ट्यात्मकं जगत्सर्वं विपरिवर्तते सर्वतश्चेष्टते । यथा सर्वसाक्षिणः सूर्यस्य सान्निध्यमात्रेण तत्प्रकाशबलेन सर्वेषां प्राणिनां प्रवृत्तिर्निवृत्तिश्च सिध्यति । तथा सर्वसाक्षिणो मम सान्निध्यमात्रेण मत्प्रकाशबलेन देहेन्द्रियप्राणमनोबुद्ध्यादीनां स्वस्वविषये प्रवृत्तिर्निवृत्तिश्च इष्टानिष्टसुखादिज्ञानं च सिध्यति । एतावन्मात्रमेव मम कार्यं नतु कर्तृत्वं कारयितृत्वं भोक्तृत्वं भोजयितृत्वं दातृत्वं दापयितृत्वं वास्ति कूटस्थासङ्गचिन्मूर्तेरिति भावः ।  
+एवं सर्वप्रकाशकं सर्वद्रष्टारं सर्वसाक्षिणं मामात्मानं पापिष्ठतमाः पशुकल्पा अवमन्यन्त इत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मयेति । हे कौन्तेय ! ‘कर्माध्यक्षः सर्वभूताधिवासः’ ‘यो अस्याध्यक्षः परमे व्योमन्’ इत्यादिश्रुतिषु सर्वेषां सर्वकर्मफलदातृत्वेन चेतनाचेतनात्मकविश्वाधिष्ठानत्वेन च प्रसिद्धेन मया अध्यक्षेण निर्विकारतया निमित्तभूतेन स्वाङ्गदृष्ट्या ऽनाद्यनिर्वचनीया प्रकृतिः सचराचरं जगत् सूयते उत्पादयतीत्यनेन मदधिष्ठानहेतुना सचराचरमिदं जगत्पश्यामि श्रृणोमि सुखासुखमनुभवामि किंचिज्जानामि न जानामीत्येवंरूपेण विपरिवर्तते, पौनःपुन्येन भूत्वा भूत्वा संसारचक्रे परिभ्रमति । लोहव्यापारहेत्वयस्कान्तवन्ममेश्वरस्य संनिधिमात्राधिष्ठातृत्वात् जगत्कर्तृत्वं तत्रोदासीनत्वं चाविरुद्धम् , वस्तुत उभयाभावादिति भावः ।  
+ननु ‘एको देवः सर्वभूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा’ इत्यादिश्रुत्या अद्वैतपरमानन्दस्वरूपेण सर्वात्मभूतमपि त्वां ज्ञात्वा कुतो न भजन्तीत्याकाङ्क्षायामाह—अवजानन्तीति द्वाभ्याम् ।
+</details>
 </details>
 
 </div>
@@ -363,6 +386,11 @@ Thery the creatures become deluded' (5.15).
 प्रसूता सृष्टावभिमुखीभूता प्रसूती प्रसूतिः तोयेन कर्मणा व्यससर्ज
 विससर्ज। बहुलग्रहणात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+By Me directly supervising, Prakriti is made to produce (produces) the moving and unmoving; because of this, O Kaunteya, the world variously comes round and round.
+</details>
 </details>
 
 </div>
@@ -378,6 +406,19 @@ Thery the creatures become deluded' (5.15).
 <details><summary>शङ्करनारायणः</summary>
 
 9.9-10 Na ca etc. Maya etc. There is for Me no bondage of actions, because I remain unconcerned. That is why, not resorting to any activity, I am the pirme cause in the process of world-creation.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मयाध्यक्षेण प्रकृतिः सूयते सचराचरम् ।  
+हेतुनानेन कौन्तेय जगद्विपरिवर्तते ॥ ११ ॥
+
+मया परमेश्वरेण नित्यं स्वभावमात्रावस्थितेनैव  
+अध्यक्षेण अधिष्ठात्रा हेतुभूतेन प्रकृतिः सप्तमेऽध्याये  
+चेतनाचेतनविभागेन प्रतिपादितपरापरस्वरूपा स्वभाववृत्तिरेव  
+अपर्यन्तस्थावरजङ्गमभेदयुक्तं जगत् सूयते जनयति । अनेन हेतुना  
+निमित्तेन इदं जगद् विपरिवर्तते सर्गस्थितिसंहारप्रबन्धचक्रे  
+परिभ्रमति ॥ ११ ॥
 </details>
 </details>
 
@@ -467,6 +508,16 @@ produces; सचराचरम् the moving and the unmoving; हेतुन�
 revolves.Commentary The Lord presides only as a witness. Nature does everything. By reason of His proximity or presence; Nature sends forth the moving and the unmoving. The prime cause of this creation is Nature.
 For the movable and the immovable; and for the whole universe; the root cause is Nature itself.Although all actions are done with the help of the light of the sun; yet; the sun cannot become the doer of actions.
 Even so the Lord cannot become the doer of actions even though Nature does all actions with the help of the light of the Lord.As Brahman illumines Avidya (ignorance); the material cause of this world; It is regarded as the cause of this world. The magnet is ite indifferent although it makes the iron pieces move on account of its proximity. Even so the Lord remains indifferent although He makes Nature create the world.As the Lord and the Witness; He presides over this world which consists of moving and unmoving objects the manifested and the unmanifested wheel round and round.What is the purpose of creation Why has God created this world when He has really no concern with any enjoyment whatsoever This is a transcendental estion or Atiprasna. It is therefore irrelevant to ask or to answer this estion. You cannot say that God created this world for His own enjoyment because He really does not enjoy anything. He is a mere witness only. (Cf.X.8)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Presided over by Me, Prakriti brings forth the world of moving and unmoving things; for this reason, O son of Kunti (Arjuna), the world revolves.
+</details>
+
+<details><summary>Telang</summary>
+
+Nature gives birth to movables and immovables through me, the supervisor, and by reason of that, O son of Kuntî! the universe revolves.
 </details>
 </details>
 

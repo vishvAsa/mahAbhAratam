@@ -29,6 +29,11 @@ title_full = "062 धृष्टद्युम्न और शल्य आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said,--"I regard destiny to be superior to exertion, O Sanjaya, inasmuch as the army of my son is continually slaughtered by the army of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवमेव परं मन्ये पौरुषादपि संजय।  
@@ -54,6 +59,11 @@ title_full = "062 धृष्टद्युम्न और शल्य आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou always speakest, O suta, of my troops as being slaughtered, and thou always speakest of the Pandavas as both unslain and cheerful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं हि मामकांस्तात हतानेव हि शंससि।  
@@ -74,6 +84,11 @@ title_full = "062 धृष्टद्युम्न और शल्य आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O Sanjaya, thou speakest of mine as deprived of manliness, felled and falling, and slaughtered, although they are battling to the best of their powers and striving hard for victory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हीनान् पुरुषकारेण मामकानद्य संजय।  
@@ -93,6 +108,11 @@ title_full = "062 धृष्टद्युम्न और शल्य आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou always speakest to me of the Pandavas as obtaining victory and mine as becoming weaker and weaker.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +140,11 @@ title_full = "062 धृष्टद्युम्न और शल्य आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O child, I am incessantly hearing of countless cause of unbearable and poignant grief on account of Duryodhana's doing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं तीव्राणि दुःखानि दुर्योधनकृतानि च।  
@@ -139,6 +164,13 @@ title_full = "062 धृष्टद्युम्न और शल्य आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not see, O Sanjaya, the means by which the Pandavas, may be weakened and sons of mine may obtain the victory in battle.
+
+Sanjaya said, "This mighty evil hath proceeded from thee, O king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +223,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen now with patience to the great slaughter of men, elephants, steeds and car-warriors. Dhrishtadyumna, afflicted by Salya with nine shafts, afflicted in return the ruler of Madras with many shafts made of steel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नस्तु शल्येन पीडितो नवभिः शरैः।  
@@ -211,6 +248,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then we beheld the prowess of Prishata's son to be highly wonderful inasmuch as he speedily checked Salya that ornament of assemblies. The battle between them lasted for only a short space of time. While angrily engaged in combat, none beheld even a moment's rest taken by any of them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राद्भुतमपश्याम पार्षतस्य पराक्रमम् ।  
@@ -230,6 +272,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O king, Salya in that battle cut off Dhrishtadyumna's bow with a broad-headed shaft of sharp edge and excellent temper. And he also covered him, O Bharata, with a shower of arrows like rain charged clouds pouring their drops on the mountain breast during the season of rains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +338,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while Dhrishtadyumna was being thus afflicted, Abhimanyu, excited with wrath, rushed impetuously towards the car of the ruler of the Madras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युस्ततः क्रुद्धो धृष्टद्युम्ने च पीडिते।  
@@ -311,6 +363,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the wrathful son of Krishna, of immeasurable soul, obtaining the car of the ruler of the Madras (within shooting distance), pierced Artayani with three sharp shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मद्राधिपरथं कार्ष्णिः प्राप्यातिकोपनः।  
@@ -330,6 +387,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the warriors of thy army, O king, desirous of opposing the son of Arjuna in battle, speedily surrounded the car of the ruler of Madras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +414,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Duryodhana, and Vikarna, and Dussasana, and Vivinsati and Durmarshana, and Dussala, and Chitrasena, and Durmukha, and Satyabrata, blessed be thou, and Purumitra, O Bharata,--these, protecting the car of the ruler of the Madras, stationed themselves there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +444,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhimasena, excited with wrath, and Dhrishtadyumna. of Prishata's race, and the five sons of Draupadi, and Abhimanyu, and the twin sons of Madri and Pandu,--these ten opposed those ten warriors of the Dhritarashtra army shooting, O king, diverse kinds of weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् भीमसेनः संक्रुद्धो धृष्टद्युम्नश्च पार्षतः।  
@@ -398,6 +470,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they approached and encountered one another in battle desirous of slaying one another, in consequence, O king, of thy wicked policy. And when those ten car-warriors, excited with wrath, engaged with the ten others in that awful battle, the other car-warriors of both thy army and of the foe all stood as spectators. And those mighty car-warriors, shooting diverse kinds of weapons and roaring at one another, smote one another fiercely. With wrath engendered in their breasts, desirous of slaying one another, they uttered fierce shouts, challenging one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +562,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And jealous of one another, O king, those kinsfolk united together, encountered one another wrathfully, shooting mighty weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यस्पर्धया राजन् ज्ञातयः सङ्गता मिथः।  
@@ -504,6 +586,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And wonderful to say, Duryodhana, excited with rage, pierced Dhrishtadyumna in that battle with four sharp shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +614,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Durmarshana pierced him with twenty, and Chitrasena with five, and Durmukha with nine, and Dussaha with seven, and Vivinsati with five, and Dussasana with three shafts. Then, O great king, that scorcher of foes, viz., Prishata's son, pierced each of them in return with five and twenty shafts, displaying his lightness of hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +651,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Abhimanyu, O Bharata, pierced Satyavrata and Purumitra each with ten shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यव्रतं च समरे पुरुमित्रं च भारत ॥ २८ ॥  
@@ -584,6 +681,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the son of Madri, those delighters of their mother, covered their uncle with showers of sharp arrows. And all this seemed wonderful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,6 +713,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O monarch, Salya covered his nephews, those two foremost of car-warriors desirous of counteracting their uncle's feats, with arrows, but the sons of Madri wavered not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +748,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the mighty Bhimasena, the son of Pandu, beholding Duryodhana and desirous of ending the strife, took up his mace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दुर्योधनं दृष्ट्‌वा भीमसेनो महाबलः।  
@@ -661,6 +773,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding the mighty-armed Bhimasena with upraised mace and looking like the crested Kailasa mount, thy sons fled away in terror.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुद्यतगदं दृष्ट्‌वा कैलासमिव शृङ्गिणम्।  
@@ -680,6 +797,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana, however, excited with wrath, urged the Magadha division consisting of ten thousand elephants of great activity. Accompanied by that elephant division and placing the ruler of Magadha before him, king Duryodhana advanced towards Bhimasena.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +843,13 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that elephant division advancing towards him, Vrikodara, mace in hand, jumped down from his car, uttering a loud roar like that of a lion.
+
+And armed with that mighty mace which was endued with great weight and strength of adamant, he rushed towards that elephant division, like the Destroyer himself with wide open mouth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपतन्तं च तं दृष्ट्‌वा गजानीकं वृकोदरः।  
@@ -740,6 +869,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the mighty-armed Bhimasena endued with great strength, slaying elephants with his mace, wandered over the field, like the slayer of Vritra among the Danava host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -781,6 +915,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with the loud shouts of the roaring Bhima, shouts that made the mind and the heart to tremble with fear, the elephants, crouching close, lost all power of motion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य नादेन महता मनोहृदयकम्पिना।  
@@ -803,6 +942,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the sons of Draupadi, and that mighty car-warrior, the son of Subhadra, and Nakula and Sahadeva, and Dhrishtadyumna of Prishata's race, protecting Bhima's rear, rushed behind him, checking all by scattering their arrowy showers like the very clouds pouring rain on the mountain breast. And those Pandava warriors struck off the heads of their foes battling from the backs of elephants, with well-tempered and keen-edged shafts of diverse forms. And the heads (of elephant-riders), and arms decked with ornaments, and hands with iron-hooks in grasp, falling fast, resembled a stony shower.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु द्रौपदीपुत्राः सौभद्रश्च महारथः।  
@@ -824,6 +968,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the headless trunk of elephant-riders on the necks of the beasts they rode, looked like headless trees on mountain summits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -891,6 +1040,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And we beheld mighty elephants felled and falling, slain by Dhrishtadyumna, the high-souled son of Prishata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नहतानन्यानपश्याम महागजान् ।  
@@ -911,6 +1065,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the ruler of the Magadhas, in that battle, urged his elephant resembling Airavata himself, towards the car of Subhadra's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मागधोऽथ महीपालो गजमैरावणोपमम् ।  
@@ -930,6 +1089,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that mighty elephant advancing towards him, that slayer of hostile heroes, the brave son of Subhadra, slew it with a single shaft. And when the ruler of the Magadhas was thus deprived of his elephant, that conqueror of hostile cities viz., the son of Krishna, then struck off that king's head with a broad-headed shaft with silver wings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -970,6 +1134,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhimasena, the son of Pandu, having penetrated that elephant division, began to wander over the field, crushing those beasts around him like Indra himself crushing the mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1043,6 +1212,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And we beheld elephants slain in that battle by Bhimasena, each with only one stroke (of his mace), like hills riven by thunder. And many elephants, huge as hills, were slain there, having their tusks broken or temples, or bones, or backs, or frontal globes. And others, O king, deprived of life, lay there with foaming mouths. And many mighty elephants, with frontal globes completely smashed, vomited large quantities of blood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्य मार्गेषु पतितान् पर्वतोपमान्।  
@@ -1083,6 +1257,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And some, from fear, laid themselves down on the ground like (so many) hillocks. And smeared with the fat and blood (of elephants) and almost bathed in their marrow, Bhima wandered over the field like the Destroyer himself, club in hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेदोरुधिरदिग्धाङ्गो वसामज्जासमुक्षितः ।  
@@ -1102,6 +1281,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vrikodara, whirling that mace of his which was wet with the blood of elephants, became terrible and awful to behold, like the wielder of Pinaka armed with Pinaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1123,6 +1307,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those huge tuskers, while (thus) crushed by the angry Bhima, suddenly fled away, afflicted, crushing thy own ranks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्मथ्यमानाः क्रुद्धेन भीमसेनेन दन्तिनः।  
@@ -1142,6 +1331,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And these mighty bowmen and car-warriors, headed by Subhadra's son (all the while) protected that battling hero whirling his gory mace wet with the blood of elephants, like the celestials protecting the wielder of the thunder-bolt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1163,6 +1357,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of terrible soul, Bhimasena then looked like the Destroyer. himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोणिताक्तां गदां बिभ्रदुक्षितां गजशोणितैः।  
@@ -1182,6 +1381,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O Bharata, putting forth his strength on all sides, mace in arms, we beheld Bhimasena then to resemble Sankara himself dancing (at the end of the Yuga), and his fierce, heavy, and sounding mace to resemble the club of Yama and possessed of the sound of Indra's bolt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1223,6 +1427,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that gory mace of his, smeared with marrow and hair, resembled (also) the angry Rudra's Pinaka while he is engaged in destroying all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमिश्रां केशमज्जाभिः प्रदिग्धां रुधिरेण च।  
@@ -1242,6 +1451,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As a herdsman chastises his herd of cattle with a goad, so did Bhima smite that elephant division with that mace of his. And while thus slaughtered by Bhima with his mace and with shafts (by those that protected his rear), the elephants ran on all sides, crushing the cars of thy own army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1288,6 +1502,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then driving away those elephants from the field like a mighty wind driving away masses of clouds, Bhima stood there like wielder of the trident on a crematorium."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -54,6 +54,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Understanding that that weapon was thrown (into the wombs of the Pandava women) by Drona's son of sinful deeds, Hrishikesha, with a cheerful heart, said these words unto him: ‘A certain brahmana of pious vows, beholding Virata's daughter who is now daughter-in-law to Arjuna, while she was at Upaplavya, said, "While the Kuru line will become extinct, a son will be born to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटस्य सुतां पूर्वं स्नुषां गाण्डीवधन्वनः।  
@@ -73,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This thy son for that reason, will be called by the name of Parikshit." The words of that pious man shall become true: the Pandavas shall have a son called Parikshit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +130,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto Govinda, that foremost one of the Satvata race, while he was saying these words, Drona's son, filled with wrath, replied, saying, ‘This, O Keshava, that thou sayest from thy partiality for the Pandavas, shall not happen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवाणं गोविन्दं सात्वतां प्रवरं तदा।  
@@ -140,6 +155,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of eyes like lotus-petals, my words cannot but be fulfilled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतदेवं यथाऽऽत्थ त्वं पक्षपातेन केशव।  
@@ -159,6 +179,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Uplifted by me, this weapon of mine shall fall on the foetus that is in the womb of Virata's daughter, upon that foetus which thou, O Krishna, art desirous of protecting.'
+
+The holy one said, "The fall of this mighty weapon will not be fruitless. The foetus will die. But being dead, it will live again and have a long life! As regards thyself, all wise men know thee for a coward and a sinful wretch! Always engaged in sinful acts, thou art the slayer of children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +218,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this reason, thou must have to bear the fruit of these thy sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमोघः परमास्त्रस्य पातस्तस्य भविष्यति।  
@@ -214,6 +246,11 @@ _श्रीभगवान् बोले—_ द्रोणकुमार!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For 3,000 years thou shalt wander over this earth, without a companion and without being able to talk with anyone. Alone and without anybody by thy side, thou shalt wander through diverse countries, O wretch, thou shalt have no place in the midst of men. The stench of pus and blood shall emanate from thee, and inaccessible forests and dreary moors shall be thy abode! Thou shalt wander over the Earth, O thou of sinful soul, with the weight of all diseases on thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +319,11 @@ _श्रीभगवान् बोले—_ द्रोणकुमार!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The heroic Parikshit, attaining to age and a knowledge of the Vedas and the practice of pious vows, shall obtain all weapons from the son of Sharadvata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयः प्राप्य परिक्षित् तु वेदव्रतमवाप्य च ॥ १३ ॥  
@@ -307,6 +349,11 @@ _श्रीभगवान् बोले—_ द्रोणकुमार!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having obtained a knowledge of all high weapons, and observant of all kshatriya duties, that righteous-souled king shall rule the earth for sixty years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +381,11 @@ _श्रीभगवान् बोले—_ द्रोणकुमार!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+More than this, that boy shall become the mighty-armed king of the Kurus, known by the name of Parikshit, before thy very eyes, O thou of wicked soul! Though burnt by the energy of thy weapon's fire, I shall revive him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतश्चोर्ध्वं महाबाहुः कुरुराजो भविष्यति ॥ १५ ॥  
@@ -359,6 +411,11 @@ _श्रीभगवान् बोले—_ द्रोणकुमार!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lowest of men, behold the energy of my austerities and my truth."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +451,11 @@ _श्रीभगवान् बोले—_ द्रोणकुमार!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vyasa said, "Since, disregarding us, thou hast perpetrated this exceedingly cruel act, and since thy behaviour is such although thou art a good brahmana (by birth), therefore, those excellent words that Devaki's son has said, will, without doubt, be realised in thy case, an adopter as thou hast been of kshatriya usages!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मादनादृत्य कृतं त्वयास्मान् कर्म दारुणम्।  
@@ -421,6 +483,11 @@ _व्यासजीने कहा—_ द्रोणकुमार! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ashvatthama said, "With thyself among all men, O holy one, I shall live!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहैव भवता ब्रह्मन् स्थास्यामि पुरुषेष्विह।  
@@ -446,6 +513,11 @@ _अश्वत्थामा बोला—_ ब्रह्मन्! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the words of this illustrious and foremost of men become true!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदायाथ मणिं द्रौणिः पाण्डवानां महात्मनाम्।  
@@ -467,6 +539,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaishampayana continued, "Drona's son, then, having made over his gem to the high-souled Pandavas, cheerlessly proceeded, before their eyes, to the forest. The Pandavas who had killed and chastised all their foes, placed Govinda and the island-born Krishna and the great ascetic Narada at their head, and taking the gem that was born with Ashvatthama, quickly came back to the intelligent Draupadi who was sitting in observance of the praya vow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +585,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those tigers among men, borne by their excellent steeds resembling the wing in fleetness, came back with him of Dasharha's race to their encampment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पुरुषव्याघ्राः सदश्वैरनिलोपमैः ।  
@@ -527,6 +609,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Speedily alighting from their cars, those great car-warriors, themselves much more afflicted, beheld, Drupada's daughter Krishna afflicted with woe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +646,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Approaching the cheerless princess stricken with sorrow and grief, the Pandavas with Keshava, sat round her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामुपेत्य निरानन्दां दुःखशोकसमन्विताम् ।  
@@ -578,6 +670,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mighty Bhimasena, desired by the king, gave that celestial gem unto her and said these words: "This gem, O amiable lady, is thine. The slayer of thy sons hath been vanquished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -599,6 +696,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rise, casting off thy sorrow, and recollect the duties of a kshatriya lady.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं भद्रे तव मणिः पुत्रहन्तुर्जितः स ते।  
@@ -618,6 +720,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of black eyes, when Vasudeva was about to set out (from Upaplavya) on his mission of peace, thou hadst, O timid lady, said even these words unto the slayer of Madhu, "I have no husbands! I have no sons, nor brothers!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +753,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nor art thou alive, O Govinda, since the king desires for peace!" Those bitter words were addressed by thee to Krishna, that foremost of persons! It behoveth thee to recollect those words of thine that were so consistent with kshatriya usages.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव मे पतयः सन्ति न पुत्रा भ्रातरो न च।  
@@ -669,6 +781,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wretched Duryodhana, that obstacle on the way of our sovereignty, has been slain. I have quaffed the blood of the living Duhshasana. We have paid off the debt we owed to our enemy. People, while talking, will not be able to censure us any longer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -697,6 +814,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having vanquished Drona's son, we have set him free for the sake of his being a brahmana and of the respect that should be shown to our deceased preceptor. His fame hath been destroyed, O goddess, only his body remains! He has been divested of his gem and on earth he has been reft of his weapons!"
+
+Draupadi said, "I desired to only pay off our debt for the injury we have sustained. The preceptor's son is worthy of my reverence as the preceptor himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यशोऽस्य पतितं देवि शरीरं त्ववशेषितम्।  
@@ -721,6 +845,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the king bind this gem on his head, O Bharata!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -762,6 +891,11 @@ _द्रौपदी बोली—_ भरतनन्दन! गुरु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king then, taking that gem, placed it on his head, at the desire of Draupadi and regarding it as a gift from the preceptor. Holding on his head that excellent and celestial gem, the puissant king looked beautiful like a mountain with the moon above it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दिव्यं मणिवरं शिरसा धारयन् प्रभुः।  
@@ -781,6 +915,11 @@ _द्रौपदी बोली—_ भरतनन्दन! गुरु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though stricken with grief on account of the death of her sons, the princess Draupadi, possessed of great mental strength, gave up her vow. Then king Yudhishthira enquired of the mighty-armed Krishna, saying the following words."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

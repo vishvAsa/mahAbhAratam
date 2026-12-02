@@ -52,6 +52,11 @@ title_full = "001 ग्रन्थका उपक्रम, ग्रन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Om! Having bowed down to Narayana and Nara, the most exalted male being, and also to the goddess Saraswati, must the word Jaya be uttered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणं नमस्कृत्य नरं चैव नरोत्तमम्।  
@@ -97,6 +102,11 @@ title_full = "001 ग्रन्थका उपक्रम, ग्रन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ugrasrava, the son of Lomaharshana, surnamed Sauti, well-versed in the Puranas, bending with humility, one day approached the great sages of rigid vows, sitting at their ease, who had attended the twelve years' sacrifice of Saunaka, surnamed Kulapati, in the forest of Naimisha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोमहर्षणपुत्र उग्रश्रवाः सौतिः पौराणिको  
@@ -129,6 +139,15 @@ title_full = "001 ग्रन्थका उपक्रम, ग्रन्�
 
 सुखासीनानिति कर्मच्छिद्रेषु सुखं स्वरूपानन्दं विचारयितुमासीनान् अभ्यगच्छत आभिमुख्येन स्वयमेव तेषां पुरः कथां वक्तुं कौतूहलितयागतवान् । नानाहूतोध्वरं गच्छेदन्यत्र तु कुतूहलादित्युक्तेः संशितव्रतान्सम्यक् शितं तीक्ष्णं खड्गधारा वदनास्कन्दनीयं व्रतं ब्रह्मचर्यादिकं येषां तान् ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अत्र हि रोमहर्षणपुत्रपदेनानन्दजनककथाकथकसूत्तपुत्रत्वोक्त्या सूतकथारूपस्यास्य ग्रन्थस्य सर्वेष्टदायकत्वं सूचितम् । उग्रश्रवा इत्युक्तेश्च......... रक्षसां कलेः पापानां चोग्रं, श्रवः गुरुमुखाद् हरिकथाश्रवणं यस्य स इत्यर्थलाभेन समस्तानिष्टपरिहारकत्वं च सूच्यते"
+
+रोमहर्षणपुत्र उग्रश्रवा इत्यत्र रोमहर्षणपुत्रपदेनानन्दजनककथाकथकसूतपुत्रत्वोक्त्या सूतकथारूपस्यास्य ग्रन्थस्य सर्वेष्टदायकत्वं सूचितम् । उग्रश्रवा इत्युक्तेश्च ‘न यत्र श्रवणादीनि रक्षोघ्नानि’२, ‘कृष्णचरितं कलिकल्मषघ्नम्’३ इत्यादिस्मृत्या रक्षसां कलेः पापानां च उग्रं, श्रवः गुरुमुखाद् हरिकथाश्रवणं यस्य स इत्यर्थलाभेन समस्तानिष्टपरिहारकत्वं च सूच्यते । अथवा उ क्लेशं गमयति प्रापयति यः संसारः ‘रीङ् क्षये’ इति धातोस्तन्नाशकत्वात्, उ उच्चं, गं ज्ञानं, रं रमणं च यस्मादिति चोग्रपदेनैवोभयलाभात् उग्रं श्रवो यस्येति वाक्यादेव सूतश्रुतभारतकथाया अप्यनिष्टनिवर्तकत्वमिष्टप्रापकत्वं च गम्यते ।
+
+विनयावनतो भूत्वा कदाचित् सूतनन्दन इति श्लोके नैमिशारण्यवासिनस्तान् ऋषीन् ददर्शेत्युचितक्रियाध्याहारेण सम्बन्धः । ‘अथातो ब्रह्मजिज्ञासा’ १ इत्यादिस्वसूत्र इव स्वग्रन्थेऽप्यस्मिन् उचितक्रियादिपदानामध्याहारोऽपि तत्र तत्र कर्तव्य इति सूचनाय प्रथमवाक्य एव क्रियानुक्तिः । अत एवाऽदौ श्रवणतो माङ्गलिकरोमहर्षणपदोपादानान्न पृथङ् मङ्गलाचरणं च । महिम्ना गुरूणामपि गभीरपुरुषाणां वचनरचनायां लघुतैव २ भूषणमिति भावः । यद्वा, सूतः कदाचित् ब्रह्मर्षीन् अभि३ आभिमुख्येन, अगच्छत् आगच्छत् । आगच्छन्तं च तं सूतं नैमिशारण्यवासिनस्ते मुनयः परिवव्रुः । सूतनन्दनः ताननु तमाश्रमं प्राप्य विनयावनतो भूत्वा तानपृच्छदित्यर्थक्रमेणैकैव योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -140,6 +159,11 @@ title_full = "001 ग्रन्थका उपक्रम, ग्रन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those ascetics, wishing to hear his wonderful narrations, presently began to address him who had thus arrived at that recluse abode of the inhabitants of the forest of Naimisha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -167,6 +191,11 @@ title_full = "001 ग्रन्थका उपक्रम, ग्रन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having been entertained with due respect by those holy men, he saluted those Munis (sages) with joined palms, even all of them, and inquired about the progress of their asceticism.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +230,11 @@ title_full = "001 ग्रन्थका उपक्रम, ग्रन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then all the ascetics being again seated, the son of Lomaharshana humbly occupied the seat that was assigned to him. Seeing that he was comfortably seated, and recovered from fatigue, one of the Rishis beginning the conversation, asked him, 'Whence comest thou, O lotus-eyed Sauti, and where hast thou spent the time?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तेषूपविष्टेषु सर्वेष्वेव तपस्विषु।  
@@ -228,6 +262,11 @@ title_full = "001 ग्रन्थका उपक्रम, ग्रन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me, who ask thee, in detail.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखासीनं ततस्तं तु विश्रान्तमुपलक्ष्य च।  
@@ -254,6 +293,11 @@ title_full = "001 ग्रन्थका उपक्रम, ग्रन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accomplished in speech, Sauti, thus questioned, gave in the midst of that big assemblage of contemplative Munis a full and proper answer in words consonant with their mode of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +379,11 @@ title_full = "001 ग्रन्थका उपक्रम, ग्रन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'Having heard the diverse sacred and wonderful stories which were composed in his Mahabharata by Krishna-Dwaipayana, and which were recited in full by Vaisampayana at the Snake-sacrifice of the high-souled royal sage Janamejaya and in the presence also of that chief of Princes, the son of Parikshit, and having wandered about, visiting many sacred waters and holy shrines, I journeyed to the country venerated by the Dwijas (twice-born) and called Samantapanchaka where formerly was fought the battle between the children of Kuru and Pandu, and all the chiefs of the land ranged on either side.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनमेजयस्य राजर्षेः सर्पसत्रे महात्मनः ॥ ९ ॥  
@@ -410,6 +459,11 @@ _उग्रश्रवाजीने कहा—_ महर्षियो!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thence, anxious to see you, I am come into your presence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिदृक्षुरागतस्तस्मात् समीपं भवतामिह ।  
@@ -425,6 +479,11 @@ _उग्रश्रवाजीने कहा—_ महर्षियो!
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तीर्थानि जलप्राधान्यात्पुष्करादीनि आयतनानि स्थलप्राधान्यान्नैमिषादीनि ॥१२॥१३॥१४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्रह्मभूता हि मे मता इत्यत्र ब्रह्मणि परमात्मनि, भूताः स्थिताः, आश्रिता इत्यर्थः ।
 </details>
 </details>
 
@@ -442,6 +501,11 @@ _उग्रश्रवाजीने कहा—_ महर्षियो!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye reverend sages, all of whom are to me as Brahma; ye greatly blessed who shine in this place of sacrifice with the splendour of the solar fire: ye who have concluded the silent meditations and have fed the holy fire; and yet who are sitting--without care, what, O ye Dwijas (twice-born), shall I repeat, shall I recount the sacred stories collected in the Puranas containing precepts of religious duty and of worldly profit, or the acts of illustrious saints and sovereigns of mankind?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +561,11 @@ _उग्रश्रवाजीने कहा—_ महर्षियो!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Rishi replied, 'The Purana, first promulgated by the great Rishi Dwaipayana, and which after having been heard both by the gods and the Brahmarshis was highly esteemed, being the most eminent narrative that exists, diversified both in diction and division, possessing subtile meanings logically combined, and gleaned from the Vedas, is a sacred work. Composed in elegant language, it includeth the subjects of other books. It is elucidated by other Shastras, and comprehendeth the sense of the four Vedas. We are desirous of hearing that history also called Bharata, the holy composition of the wonderful Vyasa, which dispelleth the fear of evil, just as it was cheerfully recited by the Rishi Vaisampayana, under the direction of Dwaipayana himself, at the snake-sacrifice of Raja Janamejaya?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वैपायनेन यत् प्रोक्तं पुराणं परमर्षिणा।  
@@ -543,6 +612,11 @@ _ऋषियोंने कहा—_ उग्रश्रवाजी! प�
 
 वेदैश्चतुर्भिः संयुक्तां चतुर्वेदार्थवतीं समितामिति पाठे तुल्यामित्यर्थः । पुण्यां श्रेयो वर्धिनीं पापभयापहां चितशोधिकाम् ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जनमेजयस्य यां राज्ञ इति श्लोके, सत्रे पृष्टः वैशम्पायनो मुनिः द्वैपायनाज्ञया यां संहितां यथावदुक्तवान् तां श्रोतुमिच्छाम इत्युत्तरश्लोकेन सम्बन्धः । अवाप्तसकलकामत्वात् केवलं शिष्यशिक्षायै सूचितमङ्गलो व्यासः । सम्भावितबहुतरविघ्नभरितत्वात् सूतस्तु सविस्तरं स्तुतिनतिरूपमङ्गलमाचरतीत्याह - सूत इति ॥
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -571,6 +645,11 @@ _ऋषियोंने कहा—_ उग्रश्रवाजी! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti then said, 'Having bowed down to the primordial being Isana, to whom multitudes make offerings, and who is adored by the multitude; who is the true incorruptible one, Brahma, perceptible, imperceptible, eternal; who is both a non-existing and an existing-non-existing being; who is the universe and also distinct from the existing and non-existing universe; who is the creator of high and low; the ancient, exalted, inexhaustible one; who is Vishnu, beneficent and the beneficence itself, worthy of all preference, pure and immaculate; who is Hari, the ruler of the faculties, the guide of all things moveable and immoveable; I will declare the sacred thoughts of the illustrious sage Vyasa, of marvellous deeds and worshipped here by all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -667,6 +746,13 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 ईदृशं हरिं नमस्कृत्य व्यासस्य मतम् अथातो ब्रह्मजिज्ञासेत्यादिसूत्रैर्निर्णीतं यद्ब्रह्माद्वैतं तत्प्रकर्षेण नानोपाख्यानोपबृंहणेन वक्ष्यामि । तत्र श्रद्धोत्पादनार्थं महर्षेरित्यादिव्यासविशेषणम् । ऋषीणां मन्त्रद्रष्टृणां महत इति तन्मतस्य श्रौतत्वमुक्तम् । अद्भुतकर्मण इति ब्रह्माद्वैतप्रतिपत्त्युपायभूतेन नानाव्याख्यानदृष्टान्तप्रणयेन न विचित्रग्रन्थकारित्वमुक्तम् ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+व्यक्ताव्यक्तं कस्यचिद्व्यक्तं कस्यचिदव्यक्तं, कदाचिद्व्यक्तं कदाचिदव्यक्तं वा ।
+
+असच्च सच्च कार्यात्मकं कारणात्मकं च, दुर्जनात्मकं सज्जनात्मकं च वा; यद्विश्वं तस्मात् सदसतः, परं विलक्षणं, उत्तमं च । यद्वा यद्ब्रह्म असत् कारणात्मकप्रपञ्चनियामकं, सत् कार्यरूपजगन्नियामकमित्यर्थः । ‘सर्वस्य तदधीनत्वात् तत्तच्छब्दाभिधेयता’ इति वचनात् । विश्वं पूर्णं, सदसतः परं मूर्तामूर्तविलक्षणमित्यर्थः । परावराणां स्रष्टारं पुराणम् इत्यत्र पुराणशब्दः १‘तत्सृष्ट्वा तदेवानुप्राविशत्’ इति श्रुतिसमारख्यया पुरं देहाख्यपुरमणति व्याप्नोतीति तत्तदन्तर्यामित्ववाची । प्रागुक्तपुराणशब्दस्तु पुरातनवाचीति विवेकः । ‘पुरुषम्’ इति पाठे स्पष्टोऽर्थः । मङ्गल्यं भजतां नमस्कारादिमङ्गलयोग्यम् । मङ्गलं स्वत एव परमशोभनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -706,6 +792,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some bards have already published this history, some are now teaching it, and others, in like manner, will hereafter promulgate it upon the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु त्रिषु लोकेषु महज्ज्ञानं प्रतिष्ठितम्।  
@@ -721,6 +812,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 त्रैकालिकानामपि कवीनामेतदाख्याने गुणमाह । इदमिति । ज्ञानं ज्ञानसाधनं त्रयीरूपं द्विजातिभिस्त्रैवर्णिकैर्यद्धार्यते तदिदम् इतिहासरूपेण त्रिषु लोकेषु जातित उत्तममध्यमाधमजनेषु प्रतिष्ठितं ज्ञानकरत्वेनेत्यर्थः॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इदं तु त्रिषु लोकेषु इत्यत्र ज्ञानं ज्ञायतेऽनेनेति व्युत्पत्त्या ज्ञानसाधनम् । इदं भारताख्यमाख्यानम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -732,6 +828,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is a great source of knowledge, established throughout the three regions of the world. It is possessed by the twice-born both in detailed and compendious forms. It is the delight of the learned for being embellished with elegant expressions, conversations human and divine, and a variety of poetical measures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -765,6 +866,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this world, when it was destitute of brightness and light, and enveloped all around in total darkness, there came into being, as the primal cause of creation, a mighty egg, the one inexhaustible seed of all created beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -820,6 +926,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is called Mahadivya, and was formed at the beginning of the Yuga, in which we are told, was the true light Brahma, the eternal one, the wonderful and inconceivable being present alike in all places; the invisible and subtile cause, whose nature partaketh of entity and non-entity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगस्यादौ निमित्तं तन्महद्‌दिव्यं प्रचक्षते।  
@@ -836,6 +947,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 युगस्य ब्रह्मकल्पस्यादौ जातं तत् निमित्तं चतुर्विधभूतग्रामोपादानम् । यस्मिन् अण्डेब्रह्म प्रविष्टमितिशेषः तत्सृष्ट्वातदेवानुप्राविशदितिश्रुतेः किं तत् सत्यंविकारत्वहीनम् । वाचारम्भणं विकार इति विकारस्यानृतत्वश्रुतः । किं जडप्रकृतिरूपं न ज्योतिः चिद्रूपं सनातनं सततैकरूपम् ॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+युगस्यादिनिमित्तं तत् इत्यत्र युगस्य कृतादियुगस्य, आदिनिमित्तम् आदिभूतं निमित्तं, तत् ब्रह्माण्डं, महादिव्यं अतिशयेन दिव्यं प्रचक्षते । सौति ब्रह्मसनातनम् इत्यत्र सौति सूतिसम्बन्धि, जगत्सृष्टिकारणमित्यर्थः ।
 </details>
 </details>
 
@@ -870,6 +986,12 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 अद्भुतं प्रत्यगात्मत्वेपिदुर्ज्ञेयत्वात् । अचिन्त्यं वाङ्मनसातीतत्वात् । सर्वत्रदेशे काले वस्तुनि च समतां साम्यम् ऐक्यमिति यावत् । गतम्प्राप्तम् । अव्यक्तम् अव्याकृतम् । कारणं हेतुः सूक्ष्मम्बाह्येन्द्रियाविषयत्वात् । सदसदात्मकं तुच्छातुच्छव्यावृत्तस्वरूपम् अनिर्वचनीयमित्यर्थः ॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+असच्चाप्यनुजातं च इत्यत्र असत् न विद्यते सदेव जगत्प्रलयकाले यस्मात् तदसत् । अनु अनन्तरं सृष्टिकाले जातं जगद्यस्मात् तदनुजातम् ।  
+न तु ब्रह्मैवासत्, अनन्तरं जातं च । ऽसदेव सोम्येदमग्र आसीत्ऽ, ऽअजमनिद्रमस्वप्नम्ऽ इत्यादिश्रुतिविरोधात् । सदसदात्मकं कार्यकारणरूपजगदन्तर्यामि । ऽअत सातत्यगमनेऽ इति धातुः । सन्तः शुभाः, असन्तः अशुभाश्च जीवाः आत्मनि स्वोदरे यस्य तद्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -885,6 +1007,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From this egg came out the lord Pitamaha Brahma, the one only Prajapati; with Suraguru and Sthanu. Then appeared the twenty-one Prajapatis, viz., Manu, Vasishtha and Parameshthi; ten Prachetas, Daksha, and the seven sons of Daksha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +1033,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 यस्मादण्डात् पितामहः स वै शरीरी प्रथमः । हिरण्यगर्भः समवर्तताग्र इत्यादिश्रुतिप्रसिद्धः । अस्य रजःसत्त्वतमोगुणप्रघानानि त्रीणि रूपाण्याह ब्रह्मा सुरगुरुर्विष्णुः स्थाणू रुद्रः ब्रह्मणोविभूतीः सृष्टिकर्मप्रधाना आह मनुरित्यादिना ॥३२॥
 
 दक्षपुत्राः सप्त ।'क्रोधस्तमोदमश्चैव विक्रीतोथाङ्गिरास्तथा । कर्दमोश्वश्च सप्तैते दक्षपुत्राः प्रकीर्तिता' इत्यन्यत्रोक्ताः। एकविंशतिर्मरीच्यादयः सप्तमनवश्चतुर्दशेति । यथोक्तं ब्रह्माण्डपुराणे'ऋषयः सप्तपूर्वे ये मनवश्च चतुर्दश । एते प्रजानां पतय एभिः कल्पः समाप्यते' इति ॥३३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्राचेतसस्तथा इत्यत्र प्राचेतसः दशप्रचेतसां पुत्रो दक्षः । ततः प्रजानां प्रथमः प्राभवन्नेकविंशतिः इत्यत्र ततः ब्रह्मस्थाण्वाद्येकादशदेवोत्पत्त्यनन्तरं, एकविंशतिः स्वायम्भुवमनोरुक्तत्वादेकमनोर्विष्णुत्वात् द्वादशमनवः, इन्द्रादिवायुपर्यन्ताः षड्लोकपालाः, उत्तरदिगधिपती सोमकुबेरौ, अधोलोकाधिपतिः शेषः, ईशानदिगधिपते रुद्रस्य, ऊर्ध्वलोकाधिपतेर्ब्रह्मणश्च पूर्वमेवोक्तत्वान्नवैते लोकपालाश्चेत्येकविंशतिः । पुरुषश्चाप्रमेयात्मा इत्यत्र ऋषयः, ऋष्युपदेशात् सर्वं जगच्च यं विदुः तैरपि प्रकर्षेण आन्तं मेयो न भवतीत्यप्रमेय आत्मा यस्य सः । पुरुषश्च पुरुषनामको हरिश्च प्राभवत् अवतारादिरूपेण प्रादुर्भूत् । सर्वस्वरूपत्वे अप्रमेयत्वविरोधादुक्त एवार्थः ।
 </details>
 </details>
 
@@ -946,6 +1078,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then appeared the man of inconceivable nature whom all the Rishis know and so the Viswe-devas, the Adityas, the Vasus, and the twin Aswins; the Yakshas, the Sadhyas, the Pisachas, the Guhyakas, and the Pitris.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यक्षाः साध्याः पिशाचाश्च गुह्यकाः पितरस्तथा।  
@@ -972,6 +1109,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After these were produced the wise and most holy Brahmarshis, and the numerous Rajarshis distinguished by every noble quality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1006,6 +1148,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+So the water, the heavens, the earth, the air, the sky, the points of the heavens, the years, the seasons, the months, the fortnights, called Pakshas, with day and night in due succession.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवत्सरर्तवो मासाः पक्षाहोरात्रयः क्रमात्।  
@@ -1035,6 +1182,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thus were produced all things which are known to mankind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं दृश्यते किंचिद् भूतं स्थावरजङ्गमम्।  
@@ -1061,6 +1213,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And what is seen in the universe, whether animate or inanimate, of created things, will at the end of the world, and after the expiration of the Yuga, be again confounded. And, at the commencement of other Yugas, all things will be renovated, and, like the various fruits of the earth, succeed each other in the due order of their seasons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1089,6 +1246,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus continueth perpetually to revolve in the world, without beginning and without end, this wheel which causeth the destruction of all things.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतदनाद्यन्तं भूतसंहारकारकम् ।  
@@ -1104,6 +1266,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 कल्पानामानन्त्यमाह । एवमिति । अनाद्यन्तं परमात्मावगत्यवसानम् ॥४०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एवमेतदनाद्यन्तम् इत्यत्र अनाद्यन्तं प्रवाहतो नित्यत्वादाद्यन्तशून्यम् । नित्यत्वे तात्पर्यद्योतनायाभ्यासः । किञ्चित् प्रवाहत आद्यन्तशून्यं, किञ्चित् स्वरूपत आद्यन्तशून्यमिति विभागसूचनार्थं वा । भूतसङ्घातः पञ्चमहाभूतसमुदाय एव कारकं कारणं यस्य । भूतसङ्घे अतो व्याप्तो नारायण एव कारणं यस्येति वा । चक्रं जगच्चक्रम् । एवं ऋतुपर्यायवदेव सम्परिवर्तत इति योजना ।
+</details>
 </details>
 
 ### मानवराजसृष्टिः
@@ -1117,6 +1284,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The generation of Devas, in brief, was thirty-three thousand, thirty-three hundred and thirty-three.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1139,6 +1311,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 एवं पिण्डब्रह्माण्डात्मिकां जडसृष्टिमुक्त्वा तदभिमानिचेतनसृष्टिमाह । त्रयस्त्रिंशदिति । शाकल्यब्राह्मणे त्रयश्च त्री च शतात्रयश्च त्री च सहस्रेत्याद्युपक्रम्य महिमान एवैषामते त्रयस्त्रिंशदेव देवा । इत्युक्तेस्त्रयस्त्रिंशदेवदेवाः तावन्ति शतानि सहस्राणि वा तेषामेव विभूतिरित्यर्थः । ते चाष्टौ वसव एकादशरुद्रा द्वादशादित्याः । इन्द्रः प्रजापतिश्च तत्र वसवः पृथिव्यग्नी अन्तरिक्षवायू आदित्यादिवौ चन्द्रो नक्षत्राणि च रुद्रा एकादशेन्द्रियाणि आदित्याद्वादशमासाः इन्द्रः पर्जन्यः प्रजापतिर्यज्ञः एतेषामभिमानिनश्चेतना अत्र विवक्षिताः शरीरसृष्टेः प्रागुक्तत्वात्। सोयं सृष्टिसङ्क्षेपः । विस्तरस्त्वन्यत्रोक्तः । 'तिस्रः कोट्यस्तुरुद्राणामादित्यानां दश स्मृताः । अग्नीनां पुत्रपौत्रं तु सङ्ख्यातुं नैव शक्यते' इति ॥४१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रयस्त्रिंशत्सहस्राणि इत्यत्र ब्रह्मवीन्द्रेन्द्रा इति त्रयः, एकादशरुद्राः, एकादशादित्याः, अष्टौ वसवश्चेति त्रयस्त्रिंशत्प्रधानदेवा इत्यतिसङ्क्षेपतः सृष्टिः । कयाचित्सङ्ख्यया त्रयस्त्रिंशच्छतानि देवा इति मध्यमदेवानामीषद्विस्तृतसङ्क्षेपतः सृष्टिः । ततोऽप्यवरदेवानां कयाचित् सङ्ख्यया मेलने सति त्रयस्त्रिंशत्सहस्राणि देवा भवन्ति । अस्य सर्वस्य सङ्क्षेपत्वकथनाद्विस्तारतस्त्रयस्त्रिंशत्कोटय इत्यपि ध्वनितम् । एवञ्च चतुर्धा व्यूहीकृत्य देवानां सृष्टिरिति भावः । सृष्टावेवं विभागः – यत्र तु त्रयस्त्रिंशद्देवा इत्यादिश्रुतौ देवानां गणना क्रियते तत्र त्रयो ब्रह्मविष्णुमहेश्वराः, दश रुद्राः, एको गरुडः, एकादशादित्याः, अष्टौ वसवश्चेति त्रिंशत् । मिलित्वा त्रयस्त्रिंशद्देवा इति गणना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1154,6 +1331,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sons of Div were Brihadbhanu, Chakshus, Atma Vibhavasu, Savita, Richika, Arka, Bhanu, Asavaha, and Ravi. Of these Vivaswans of old, Mahya was the youngest whose son was Deva-vrata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1193,6 +1375,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 पुत्राः प्रतिविम्बाः विवस्वतः सूर्यवत्सर्वावभासकस्य चैतन्यस्य । यद्वा विशेषेण वस्ते आच्छादयति सर्वं ज्ञेयं व्याप्नोतीति विवोज्ञानं तद्वान् । आजानसिद्धज्ञानवान् ब्रह्मा । ’ज्ञानमप्रतिमं यस्य वैराग्यं च जगत्पतेः । ऐश्वर्यं चैव धर्मश्च सहसिद्धं चतुष्टयम्' । इति स्मृतेः । तस्य पुत्र्यपि भार्याभूता द्यौः । प्रजापतिर्वै स्वां दुहितरमभ्यध्यायद्दिवामत्यन्य आहुरिति श्रुतेस्तस्यामुत्पन्नाबृहाद्भान्वादयम् इति ज्ञेयम् । पुरा विवस्वत इति पाठे विवस्वतः सम्बन्धी दिवः पुत्र इति योज्यम् महानेव मह्यः मनुः स्वार्थैड्यत् । तेषां मध्ये वरः श्रेष्ठः बुद्धितत्त्वाभिमानीत्यर्थः तस्य तनयो देवभ्राट् देवैरिन्द्रियैर्भ्राज्यते दीप्यते इति अहङ्कारो देवभ्राट् । अहमिदं पश्यामि अहमिदं शृणोमीत्याद्यनुभवात् । तस्य पुत्रः सुभ्राट् भौतिकं मनः तद्धि सङ्कल्पविकल्पात्मकं सत्सर्वविषयप्रकल्पकं तत्तद्विषयरूपेण सुतरां स्पष्टं भ्राजते इति सुभ्राट्पदवाच्यं यथोक्तमक्षपादैः रूपादयोविषयाः सङ्कल्पकृता इति । रत्नगर्भस्तु तत्र सृज्यं संहार्ययोरतिबाहुल्यं वक्तुं तन्मध्ये सङ्क्षेपतो देवानां सृष्टिमाह । त्रयस्त्रिंशदिति । त्रयस्त्रिंशद्यानितान्येवशतानि विन्दुत्रययुक्तानि पुनस्तान्येव त्रयस्त्रिंशत्सहस्त्राणि च बिन्दुचतुष्टययुतानि तदा त्रयस्त्रिंशत्कोटय इत्यर्थः । देवानां सृष्टिः सृज्यमाना देवाः कृदभिहितो भावो द्रव्यवत्प्रकाशत इति न्यायात् । यद्वा त्रयस्त्रिंशधिकशतत्रययुक्तषट्त्रिंशत्सहस्राणि देवानां सङ्क्षेपतः तत्र तावद्ब्रह्मणो जन्मसमनन्तरमेव प्रथमकल्पे सृष्टिक्रममाह । दिवः पुत्र इत्यादिना । अत एव एतत्कल्पीय सूर्यवंशसृष्टिक्रमविरोधो नाशङ्कनीयः । दिवः पुत्र इत्येकं नाम दिवः पुत्रादयो द्वादशविवस्ववन्तः सूर्या जाताः । नकारलोपच्छान्दसः । तेषां सह्योऽवरः कनिष्ठः । मह्य इति च पाठः । तस्य पृथक् निर्देशो वंशकरत्वात् । तेभ्यः सह्यवंश्येभ्य एवायमेतत्कल्पीय कुरुवंशादिसदृशस्तस्मिन्कल्पेप्येषां वंशानां सम्भवात् । अत एव यदुभरतययातिवंशानां पृथगुपादानम् । यद्वा तेभ्य एवेदानीभिहोत्पन्नेभ्यः कुरुवंशादय इत्यर्थः । विमलबोधव्याख्यात्रदिवः पुत्र इत्यारभ्य सम्भूता बहवो वंशा इत्यन्तेन । ननु द्वौ वंशौराज्ञामिहोक्तौ सूर्यवंशश्चन्द्रवंशश्च । तत्रादित्यवंशस्तावद्ब्रह्मणो मरीचिर्मरीचेः कश्यपः कश्यपाद्विवस्वान्विवस्वतो मनुर्मनोरिक्ष्वाकुरिक्ष्वाकोर्विकुक्षिः स एव शशादस्ततः काकुत्स्थस्तस्मादनेनास्ततः पृथुः पृथोरार्द्रस्ततो बृहदश्वस्तस्माद्धुन्धुमारादयो यावन्मरुत्त इति तावदादित्यवंशः । सोमवंशस्तावत् । ब्रह्मणोत्रिरत्रेः सोमः सोमाद्बुधस्ततः पुरूरवाः पुरूरवस आयुरायोर्नहुषस्ततोययातिर्ययातेः पुरुप्रभृतयो यावदेव वज्रपुत्र इति । एतौ द्वौ राजवंशौ ततः केऽमीदिवः पुत्रादयो राजानः । तथा पुराविवस्वतश्चेति न सङ्गतम् । विवस्वतः पूर्वं कश्यपस्ततः पूर्वं ब्रह्मा ततश्च कथमुच्यते पुराविवस्वतश्चेति । तथा सुभ्राजश्चत्रायः पुत्रा दशज्योतिरादय इत्यपि न सङ्गतं ते हि दशज्योतिरादयः पार्थिवा उभयोरपि वंशयोः पुराणेतिहासादिषु न श्रूयन्ते । अत्रोच्यते । काचिदसङ्गतिर्नात्र । तत्र दिवः पुत्रस्तावदादित्य एव स्वरश्मिभिर्दिवः पूरणात् बृहद्भानुरपि स एव बृहन्तो विश्वव्यापकाः भानवोऽस्येति । चक्षुर्विश्वप्रकाशकत्वात् आत्मा च स एव सहिब्रह्मज्योतिरित्यागमप्रामाण्यात् विभावसुश्च स एव ऋतुषु विविधप्रकारा रश्मयो यस्य । सविता च स एव ऋतुक्रमेण लोकोपकारार्थं सलिलगर्भप्रसवात् । मरीचिकः स एव । लोकोपकारार्थं मरीचीन् कायति कीर्तयति प्रकाशयतीति यावत् । मरीचिभिः सहस्ररश्मिभिः कीर्त्यत इति वा । अर्कः ऋसृगतौ स्मृतो धातुरस्य कप्रत्यये गुणः। आह च 'ऋसृगतौ स्मृतो धातुस्तस्मात्कप्रत्ययः स्मृतः । गतौ यस्मात्परो नास्ति तस्मादर्कः स उच्यते' । भानुः स एव लोकोपकारार्थं भाः नौति प्रस्तौति । आशावह इति लोकानामाशामावहत्याराध्यमानः सफलीकरोति । रविरिति । अवेति रक्षणे धातुः प्रत्ययेस्य रुडागमः । अवति त्रीनिमाँल्लोकांस्ते नासौरविरुच्यत इति । पुरेति पुराकल्पे एते दिवः पुत्रादयः पुंशब्दा विवस्वतो वाचकाः पठ्यन्ते पुराकल्पविद्भिः तेषां शब्दानां मध्येऽवरो जघन्यो मह्यशब्दः । मह्यशब्दोपि गर्भधारकवाचकतया पावनाद्वा अनघतया पठ्यते । मह्यो मही गर्भाधायकत्वात् । उक्तं च । ‘पौषस्य कृष्णसप्तम्यां मह्या सह भवेद्रविः । देवभ्राट्तनयस्तस्य' इति तस्यमह्यानन्तरं देवान् भ्राजयति रश्मिभिः । तनयो विस्तारकः । तस्मादनन्तरं सुसूडिति सुष्टुशीलाः पुत्राः । सुभ्राजसोनन्तरं त्रयः पुत्रा दशज्योतिरादयो ग्रहनक्षत्रतारकाप्रकाशका रश्मयः प्रादुरासन् । ते च पूरणाज्जगतस्त्राणाद्वा पावनाद्वाऽनघयोनित्वात्पुत्रा उच्यन्ते । बहुशश्चास्य वामीये सूक्ते पुत्रशब्दो रश्मिषु दृष्टो विस्तारातिशयान्न पठ्यते । अत्र दशशतसहस्रशब्दा रश्मिबहुत्ववाचकास्तेभ्योयं कुरुवंशश्चेत्याद्यच्चावचोभयवंशप्रभवराजाभिधानमस्तु सूर्यस्यैवोभयवंशहेतुत्वकथनपरम् । तथाहि । आदित्यान्मनुर्मनोरिक्ष्वाकुरित्यादिपौत्रः सूर्यवंशः । तथादित्यान्मनुर्मनोरिडाइडातः पुरूरवा इत्यादिना दौहित्रः सोमवंश इति । अत एभिः श्लोकैरादित्यस्तुतिभिस्तन्मूलकत्वं कथितम् । उक्तं च । ‘आदित्यमूलमखिलं त्रैलोक्यं यदुनन्दन । भवत्यस्माज्जगत्सर्वं सदेवासुरमानुषम्' इत्यादि सर्वमवदातम् ॥४३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुत्रा विवस्वतः सर्व इत्यत्र २पितृसनामानः पुत्रा इति ज्ञेयम् । मनुः वैवस्वतमन्वः । ऽपुरा विवस्वतः सर्वे मह्यस्तेषां तथाऽवरःऽ इति पाठे दिवस्पुत्रादयः सर्वे विवस्वत एकादशविग्रहाः पुरा पूर्वे जातास्तथा तेषां अवरः अनुजो विष्णुनामा सूर्यः मह्यः गुणतो ज्येष्ठत्वात् पूजायोग्यः । ऽमह पूजायाम्ऽ इति धातुः । तस्य विवस्वतः पुत्रो देवभ्राडित्यादियोजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1204,6 +1391,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The latter had for his son, Su-vrata who, we learn, had three sons,--Dasa-jyoti, Sata-jyoti, and Sahasra-jyoti, each of them producing numerous offspring. The illustrious Dasa-jyoti had ten thousand, Sata-jyoti ten times that number, and Sahasra-jyoti ten times the number of Sata-jyoti's offspring.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1264,6 +1456,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From these are descended the family of the Kurus, of the Yadus, and of Bharata; the family of Yayati and of Ikshwaku; also of all the Rajarshis. Numerous also were the generations produced, and very abundant were the creatures and their places of abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयस्ततो दशगुणाः सहस्रज्योतिषः सुताः।  
@@ -1283,6 +1480,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 राजर्षीणां राज्ञामृषीणाञ्चेतिद्वन्द्वः । भूतसर्गाः जरायुजाण्डजस्वेदजोद्भिज्जसृष्टयः ॥४७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सम्भूता बहवो वंशा इत्यत्र ऽसम्भूताऽ इत्युपलक्षणम् । सम्भविष्यन्तीत्यपि ग्राह्यम् । रहसि वेदव्यासेन विचारे क्रियमाणे कुरुपाण्डववंशस्याजातत्वाद्देवानां वंशाः सम्भूताः, केचन सम्भविष्यन्तीत्यपि दृष्टवानित्युत्तरेण सम्बन्धः ।
+</details>
 </details>
 
 ## शास्त्रोत्पत्तिः
@@ -1300,6 +1502,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mystery which is threefold--the Vedas, Yoga, and Vijnana Dharma, Artha, and Kama--also various books upon the subject of Dharma, Artha, and Kama; also rules for the conduct of mankind; also histories and discourses with various srutis; all of which having been seen by the Rishi Vyasa are here in due order mentioned as a specimen of the book.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1319,6 +1526,12 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 भूतस्थानानीति । नृणां वासस्थानानि राजकृतानि दुर्गनगरादीनि । ब्राह्मणकृतानि तीर्थक्षेत्रादीनि । त्रिविधं रहस्यं धर्मरहस्यम् । कृष्णद्रोहिणोपि शिशुपालस्य कृष्णैकत्वप्राप्तिस्तत्र रहस्यं यथा कथञ्चित्तीव्राभिनिवेशेन ध्यानमेव श्रेय इति सोऽधर्माभासोऽपि धर्म एव । तथा हिंसाफलो धर्मोप्यधर्म एव यथा सत्यवादिनाश्चोरेभ्यः कार्पटिकमार्गं तत्वेनोपदिशत इति । एवम् अर्थकामयोरपि रहस्यमूह्यम् । वेदाः कर्मकाण्डः योगउपासना काण्डः सविज्ञानो ज्ञानकाण्डसहितः धर्मः स्मार्तः अर्थकामौ लोकप्रसिद्धौ ॥४८॥
 
 धर्मेति एतत्त्रयप्रतिपादकानि शास्त्राणि मीमांसाकोककामन्दकानि । लोकयात्राविधानं च लोकयात्रा येन निर्वहति तस्य आयुर्वेदधनुर्वेदगान्धर्ववेदादेविधानं ज्ञापनं च एतत्सर्वं तेभ्यः सम्भूतमिति पूर्वेण सम्बन्धः । सर्वं तद्दृष्टवान् योगवलेन । ऋषिर्व्यासः ॥४९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वेदंरहस्यादेस्सम्भूतत्वात्रहस्यं त्रिविधं च यत् इत्यादेर्दृष्टवानित्यनेनैव सम्बन्धः । वायोरेव ब्रह्मत्वं, रुद्रस्यैव शेषत्वं, देवानां तारतम्यं, देवत्वयोग्यजीवानामेव देवपदवीत्यादि देवरहस्यम् । ऽयो देवानां नामधा एक एवऽ, ऽमां विधत्तेऽभिधत्ते मांऽ, ऽवेदैश्च सर्वैरहमेव वेद्यऽ इत्यादिश्रुतिस्मृतिभ्यो वेदस्थहिरण्यगर्भरुद्रेन्द्रादिपदानां परममुख्यया वृत्त्या विष्ण्वेकवाचित्वं वेदरहस्यम् । ऽयत्सतां हितमत्यन्तं तत्सत्यमिति गीयतेऽ इत्यादिवचनात् सतां हिताय क्वचिदनृतमेव सत्यमित्यादि धर्मरहस्यमिति त्रिविधं रहस्यम् । यद्वा ऽपञ्चानां सहिता कृष्णानूपा पार्वत्यनिन्दिताऽ इति वचनादेकस्य द्रौपदीदेहस्य पञ्चदेव्यधिष्ठितत्वमित्यादि देवरहस्यम् । कुन्त्यै दुर्वाससोक्ताथर्वणमन्त्रादयो वेदरहस्यम् । सन्तानार्थं पतिनियोगाद्देवर्ष्यादिपुरुषान्तरसमागमो धर्मरहस्यम् । अथवा ऽवेदान्तं च रहस्यं च बुधैरुपनिषन्मतम्ऽ इति वचनाद् ब्रह्मदेवकर्ममीमांसानां मूलीभूताः परब्रह्मदेवकर्मोपनिषद एव त्रिविधं रहस्यम् ।  
+नीतिर्भरतवंशस्य इत्यत्र नीतिः राजनीतिः, भरतवंशस्य विस्तारश्चेति सम्बन्धः । पुराणादावुक्तो नीतिः । पुराणादावुक्तो भरतवंशस्य विस्तारः । सहव्याख्या य इतिहासाः पञ्चरात्रादावुक्ताः । विविधाः श्रुतयश्चेति यत् ग्रन्थस्य कारणं नूतनतया क्रियमाणग्रन्थस्य कारणमुक्तं पूर्वाचार्यैस्तत्सर्वं व्यासः इह स्वविचारसमये अनुक्रान्तमकरोदिति योग्यपदाध्याहारेण योजना ।
 </details>
 </details>
 
@@ -1359,6 +1572,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishi Vyasa published this mass of knowledge in both a detailed and an abridged form. It is the wish of the learned in the world to possess the details and the abridgement.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्तीर्यैतन्महज्ज्ञानमृषिः संक्षिप्य चाब्रवीत् ।  
@@ -1374,6 +1592,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 समासः सङ्क्षेपः । न्यासो विस्तरः ॥५१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऋषिः सङ्क्षेपमब्रवीत् इत्यत्र सङ्क्षिप्यते सकलोऽपि शास्त्रार्थोऽत्रेति सर्वशास्त्रसङ्ग्रहरूपं भारतं सङ्क्षेप इत्युच्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1386,6 +1609,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some read the Bharata beginning with the initial mantra (invocation), others with the story of Astika, others with Uparichara, while some Brahmanas study the whole.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1401,6 +1629,12 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 वर्णानुपूर्वीभेदेऽपि प्रतिकल्पमर्थानां समाननामरूपक्रमत्वाद्भारतारम्भे मतभेदमाह । मन्वादीति । मनुर्मन्त्रः नारायणन्नमस्कृत्येति । ॐ नमो भगवते वासुदेवायेति वा तदादि इति प्राञ्चः । दिवः पुत्रो वैवस्वतमह्यसञ्ज्ञोमनुस्तदादीति तत्वम् आस्तीकम् आस्तीकचरितं तदादि । उपरिचरो वसुस्तच्चारितादि वा ॥५२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मन्वादि भारतम् इत्यत्र मनवो मन्त्राः सहस्रनामाद्याः ये विष्णुमन्त्राः, अस्त्रशस्त्रादीनां च गायत्र्यादयो ये मन्त्रास्तेषामभिमानी भीमो मनुरित्युच्यते । तदादि तन्महिमप्रतिपादनमेवादैर्यस्य तन्मन्वादि । असाधारंण्येन भीममहिमप्रतिपादकमेव भारतमिति केचिद्विप्रा अधीयिरे । आस्तिकादि अस्ति परदेवतेति ये विदुस्ते आस्तिकाः पञ्चपाण्डवद्रौपद्याद्यास्तेषां सर्वेषां महिमप्रतिपादकमिति केचिद्विप्रा अधीयिरे । तथा उपरिचरादि एतेषां सर्वेषामुपरि, एतदुत्तमतेत्यर्थः । चरतीति सर्वान्तर्यामी नारायणः । तदादि तन्महिमप्रतिपादकमेवेति केचिद्विप्रा अधीयिरे । द्रौपद्या अर्जुनादीनां च चरित्रस्य तत्र तत्र कथ्यमानत्वात् ते  
+सर्वे भारतप्रतिपाद्या इति यथाश्रुतार्थवेदिनो वदन्ति । तेष्वपि प्राणरूपेण भीमस्यैव प्रविष्टत्वाद्भीमस्यैव चरित्रप्रतिपादकं भारतमिति रहस्यविद ऋष्यादयो वदन्ति । भीमस्य तेषां चान्तर्यामी हरिरैवेति सकलभारतं हरिचरित्रप्रतिपादकमित्येकान्तिनो ब्रह्माद्या वदन्ति । अतः पक्षत्रयमप्युचितमेवेति भावः ।
 </details>
 </details>
 
@@ -1429,6 +1663,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 बह्वर्थत्वाद्विविधं ज्ञानं दीपयन्ति प्रकाशयन्ति ॥५३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विविधं संहिताज्ञानम् इत्यत्र विविधं, उक्तविधया त्रिविधं, दर्शनभाषादिना बहुविधं च । संहिताज्ञानं भारतसंहिताज्ञानम् । व्याख्याने यतते केचित् इत्यत्र यतते यतन्ते । बहुव्याख्यानान्यप्येकसम्प्रदायमूलत्वादेकस्य व्याख्यानमिव भवन्तीति सूचनाय यतत इत्येकवचनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1456,6 +1695,13 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 व्यस्य वेदम् आध्वर्यवादिकाण्डशो विभज्य तेन वेदार्थोत्र सङ्गृहीत इति दर्शितम् ॥५४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततोऽध्यर्धशतं भूयः इत्यत्र ततः भारतस्य समस्तश्लोकेभ्यः भूयः अधिकफलदायकत्वेन श्रेष्ठं सर्वपर्वणां वृत्तान्तं, सङ्क्षेपं सङ्क्षिप्यते सर्वाऽपि भारतकथाऽत्रेति सङ्क्षेपरूपं, अनुक्रामणं क्रमेण सकलभारतकथाकथनादनुक्रामणसञ्ज्ञं अध्यायं प्रथमाध्यायमध्य एव एतावन्तः श्लोका इति पुनः परिच्छेदकरणादध्यायसञ्ज्ञं, अध्यर्धशतं अधिकमर्धं यस्य शतस्य तदध्यर्धशतं, सार्धशतमिति यावत् । श्लोकसन्दर्भं कृतवानिति योजना । अयं चानुक्रमणिकाध्यायः ‘दुर्योधनो मन्युमयो महाद्रुमः’ इति श्लोकमारभ्य ‘अत्रोपनिषदं पुण्यां कृष्णद्वैपायनोऽब्रवीत्’ इति श्लोकपर्यन्ताः श्लोका इति व्यासः स्वयमेव प्रदर्शितवान् । उपरितनश्लोकास्तु फलश्लोका एव; न तु पर्ववृत्तान्तश्लोकाः । तैः सह पाठेऽपि सार्धश्लोकद्वयस्य न्यूनत्वेन अध्यर्धशतसङ्ख्यापूर्त्यभावाच्च न तेषां फलश्लोकानामध्याये प्रवेशः । ‘अत्रोपनिषदं पुण्याम्’ इति फलश्लोकान्विना ततः पूर्वमेवास्याध्यायस्य पुण्योपनिषत्त्वेन प्रथमग्रन्थ एव परिच्छेदाच्च । इमे च श्लोकाः यथास्थितगणनायां शतादुपरि सप्तविंशच्छ्लोका एव जायन्ते । अतः कथमस्याध्यायस्य प्राक्प्रतिज्ञातसार्धशतश्लोकत्वमिति  
+चेदित्थम् – एकादशाक्षरपादचतुष्टयोपेतेष्वेकषष्टितमस्थूलश्लोकेषु द्वात्रिंशदक्षरानुटुप्श्लोकसङ्ख्यया तावदेकषष्टितमश्लोका भवन्ति । तेष्वेव श्लोकेषूवरितद्वादशद्वादशाक्षराणां मध्ये त्रित्रिद्वादशकस्यैकश्लोकादुपरि चत्वारश्चत्वारो वर्णा उर्वरिता जायन्ते । एवं च षष्टिद्वादशाकानां विंशतिश्लोका जायन्ते । एकैकश्लोककरणसमये उर्वरितचतुश्चतुर्वर्णाश्च विंशतिवारं चत्वार इति हेतोरशीतिवर्णा भवन्ति । षष्टिश्लोकानामियं सङ्ख्या । उर्वरितैकश्लोकस्थद्वादशवर्णानां प्रागुर्वरितैरशीतिवर्णैः सह योगे द्विनवतितमा वर्णा भवन्ति । ते च– ‘न वा एकेनाक्षरेण च्छन्दांसि वियन्ति’ इति वचनात् त्रयः श्लोका जाताः । तथा मिलित्वा युक्तिलब्धा एते त्रयोविंशतिश्लोकाः सम्पन्नाः । क्वचित्क्वचित्पादे एकैकाक्षराधिक्यं तु– ‘न वा एकेनाक्षरेण च्छन्दांसि वियन्ति’ इति वचनादेव एकादशाक्षरात्मकत्रिष्टुप्छन्दस्येवान्तर्भूतत्वान्न पृथग्गणनायोग्यम् । एतैश्च त्रयोविंशतिश्लोकैः प्राक् सम्पादितैकषष्टितमश्लोकानां योगे सति एकषष्टितमस्थूलवृत्तश्लोका एव चतुरशीतिश्लोका जाताः । प्राक् च ‘पाण्डुर्जित्वा बहून् देशान्’ इत्यादयः सप्तत्रिंशदनुष्टुप्श्लोकाः गणनायां सन्ति । उपरि च ‘तमसा त्वस्य विस्तीर्णम्’ इत्यारभ्य ‘अत्रोपनिषदं पुण्याम्’ इति श्लोकपर्यनतं गणनायां एकोनविंशच्छ्लोका भवन्ति । इमे प्राक्तनसप्तत्रिंशच्छ्लोकाश्च मिलित्वा षट्षष्टितमसङ्ख्याकश्लोका जाताः । एवञ्च इमे षट्षष्टितमश्लोकाः प्रागुक्तचतुरशीतिश्लोकाश्च मिलित्वा सार्धशतश्लोकाः सुखेन सम्पन्नाः । एवञ्च ‘अनुक्रामणमध्यायं वृत्तान्तं  
+सर्वपर्वणाम्ऽ इति वचनात् ऽअत्रोपनिषदं पुण्याम्ऽ इत्यारभ्योक्तफलश्लोकान्विना केवलं पर्वकथाकथनाय प्रवृत्तानामेतेषामेव श्लोकानां सार्धशतश्लोकात्मकानुक्रमणाध्यायत्वं सर्वज्ञचूडामणेर्व्यासस्य हृद्यभिप्रेतमिति रहस्यमपि प्रेक्षावद्भिरनुसन्धेयम् । तस्माद्यथास्थितसङ्ख्यया शतादुपरि सप्तविंशच्छ्लोकानेव स्वरचनाचातुर्येण शतादुपरि पञ्चाशच्छ्लोकानपि घटयन् व्यासः साक्षादघटितघटकस्य हरेरेवावतारः । ऽनारदोऽध्यापयद्देवान्ऽ इत्यतः पूर्वं ऽषष्टिं शतसहस्राणाम्ऽ इत्यादिश्लोकद्वयमौत्तराः स्वसम्पुटिकायां पठन्ति । तत्र च लक्षादुपरि षष्टिसहस्रश्लोकाः भारतस्येत्युच्यते । तच्च ऽइदं शतसहस्राणां श्लोकानां पुण्यकर्मणाम्ऽ इति प्रागुक्तवचनविरोधात् शतसहस्रिकायां संहितायामित्यभियुक्तवचनविरोधाच्च स्वकपोलकल्पनारूपमित्युपेक्षणीयम् ।
+</details>
 </details>
 
 ## ब्रह्मागमनम्
@@ -1478,6 +1724,13 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men of learning display their various knowledge of the institutes in commenting on the composition. Some are skilful in explaining it, while others, in remembering its contents.
+
+The son of Satyavati having, by penance and meditation, analysed the eternal Veda, afterwards composed this holy history, when that learned Brahmarshi of strict vows, the noble Dwaipayana Vyasa, offspring of Parasara, had finished this greatest of narrations, he began to consider how he might teach it to his disciples.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पराशरात्मजो विद्वान् ब्रह्मर्षिः संशितव्रतः।  
@@ -1497,6 +1750,17 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 तदाख्यानवरिष्ठं स इत्यादि अच्छेद्यममरैरपीत्यन्तो ग्रन्थः स्पष्टार्थः ॥५५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कथमध्यापयामीदं शिष्यं नित्यमचिन्तयत् इत्यत्र नित्यं कथं शिष्यं अध्यापयामीत्यचिन्तयदिति योजना ।
+
+तस्य चिन्तयतश्चापि इत्यत्र अपिपदेन व्यासस्य चिन्तां गर्हयति । स्मृत्याऽऽजगाम इत्यत्र स्मृत्या कारणेनाजगामेति योजना ।
+
+महर्षेः प्रीत्यर्थं, लोकानां हितकाम्यया चेति सम्बन्धः । व्यासावतारे वसिष्ठनप्तृव्यासं प्रति वसिष्ठपितुर्ब्रह्मणो वृद्धप्रपितामहत्वाल्लोकरीत्या प्रणामादिकमिति ज्ञेयम् ।
+
+व्यासः स्वयमुपाविशत् इत्यत्र स्वयमनुज्ञां विनैवोपाविशदिति भ्रान्तिवारणायानुज्ञात इत्याद्युक्तम् । स्वयमेवोपाविशत्, न तु शिष्यैः सहेति सूचनाय स्वयमित्युक्तमिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1508,6 +1772,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the possessor of the six attributes, Brahma, the world's preceptor, knowing of the anxiety of the Rishi Dwaipayana, came in person to the place where the latter was, for gratifying the saint, and benefiting the people.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1530,6 +1799,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when Vyasa, surrounded by all the tribes of Munis, saw him, he was surprised; and, standing with joined palms, he bowed and ordered a seat to be brought. And Vyasa having gone round him who is called Hiranyagarbha seated on that distinguished seat stood near it; and being commanded by Brahma Parameshthi, he sat down near the seat, full of affection and smiling in joy. Then the greatly glorious Vyasa, addressing Brahma Parameshthi, said, "O divine Brahma, by me a poem hath been composed which is greatly respected.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1603,6 +1877,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 उवाच स महातेजा ब्रह्माणं परमेष्ठिनम्।  
 कृतं मयेदं भगवान्काव्यं परमपूजितम्॥६१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+काव्यं परमपूजनम् इत्यत्र परमं पूजनं सर्वजनैः पूजनं यस्येति विग्रहः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1614,6 +1893,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mystery of the Veda, and what other subjects have been explained by me; the various rituals of the Upanishads with the Angas; the compilation of the Puranas and history formed by me and named after the three divisions of time, past, present, and future; the determination of the nature of decay, fear, disease, existence, and non-existence, a description of creeds and of the various modes of life; rule for the four castes, and the import of all the Puranas; an account of asceticism and of the duties of a religious student; the dimensions of the sun and moon, the planets, constellations, and stars, together with the duration of the four ages; the Rik, Sama and Yajur Vedas; also the Adhyatma; the sciences called Nyaya, Orthœphy and Treatment of diseases; charity and Pasupatadharma; birth celestial and human, for particular purposes; also a description of places of pilgrimage and other holy places of rivers, mountains, forests, the ocean, of heavenly cities and the kalpas; the art of war; the different kinds of nations and languages: the nature of the manners of the people; and the all-pervading spirit;--all these have been represented.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1658,6 +1942,12 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 उन्मेषम् उपबृंहणम् ॥६३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इतिहासपुराणानामुन्मिषन्निमिषच्च यत् इत्यत्र इतिहासपुराणानां विस्तरक्रिया ख्यापितेति पूर्वेणान्वयः । उन्मिषन्निमिषदित्यादेरुत्तरेणा-  
+न्वयः । उन्मिषन्निमिषत् रात्रौ चक्षुर्निमेषणं दिवा चक्षुरुन्मेषणं कुर्वत् दिवाचरात्मकं; दिवा निमेषणं कुर्वत् रात्रौ चक्षुरुन्मेषणं च कुर्वत् नक्तञ्चरात्मकं च यज्जगत् (तत्) अस्मिन् भारताख्याने, कीर्तितं विविच्य कथितं, उपरि ऽयच्च सर्वगतं वस्तु’ इत्येतत्पर्यन्तं वक्ष्यमाणं यच्च सकलं प्रमेयमस्मिन्नाख्याने कीर्तितं, तत्सर्वं क्षन्तुमर्हसि । त्वत्सृष्टिकौशलकथनसमये न्यूनातिरिक्तमस्ति चेत् क्षन्तव्यमिति भावः । त्रिविधं कालसङ्गितम् इत्यत्र कालात् सञ्ज्ञा अस्य सञ्जातेति कालसङ्गितम् । त्रिविधं भूतभव्यभविष्यादात्मकं जगत् कीर्तितम् । एवमुत्तरत्रापि मध्ये मध्ये कीर्तितमितिपदं योजनीयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1670,6 +1960,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, after all, no writer of this work is to be found on earth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरामृत्युभयव्याधिभावाभावविनिश्चयः ।  
@@ -1679,6 +1974,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस ग्रन्थमें बुढ़ापा, मृत्यु, भय, रोग और पदार्थोंके सत्यत्व और मिथ्यात्वका विशेषरूपसे निश्चय किया गया है तथा अधिकारी-भेदसे भिन्न-भिन्न प्रकारके धर्मों एवं आश्रमोंका भी लक्षण बताया गया है॥६४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भावाभावविनिश्चयम् इत्यत्र जरामृत्युभयव्याधीनां भावाभावयोर्विनिश्चयो यस्मिंस्तत्, नित्यानित्यात्मकं जगदित्यर्थः ॥
 </details>
 </details>
 
@@ -1708,6 +2008,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 ब्राह्मण, क्षत्रिय, वैश्य और शूद्र—इन चारों वर्णोंके कर्तव्यका विधान, पुराणोंका सम्पूर्ण मूलतत्त्व भी प्रकट हुआ है। तपस्या एवं ब्रह्मचर्यके स्वरूप, अनुष्ठान एवं फलोंका विवरण, पृथ्वी, चन्द्रमा, सूर्य, ग्रह, नक्षत्र, तारा, सत्ययुग, त्रेता, द्वापर, कलियुग—इन सबके परिमाण और प्रमाण, ऋग्वेद, यजुर्वेद, सामवेद और इनके आध्यात्मिक अभिप्राय और अध्यात्मशास्त्रका इस ग्रन्थमें विस्तारसे वर्णन किया गया है॥६५-६६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वेदाध्यात्मं तथैव च इत्यत्र आत्मानं परमात्मानमधिकृत्य वर्तमानमध्यात्मं, वेदोक्तमध्यात्मं वेदाध्यात्मम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1720,6 +2025,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Brahma said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यायशिक्षाचिकित्सा च दानं पाशुपतं तथा।  
@@ -1729,6 +2039,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 न्याय, शिक्षा, चिकित्सा, दान तथा पाशुपत (अन्तर्यामीकी महिमा)-का भी इसमें विशद निरूपण है। साथ ही यह भी बतलाया गया है कि देवता, मनुष्य आदि भिन्न-भिन्न योनियोंमें जन्मका कारण क्या है?॥६७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ज्ञानं पाशुपतं तथा इत्यत्र पाशुपतं पाशुपतमतोक्तं, यज्ज्ञानं तच्च मया क्वचित्प्रसङ्गात् कीर्तितमित्यनेनोपरिक्रियमाणपशुपतिस्तोत्रादिकं न स्वमतमिति सूचितम्‌ । इति नैकाश्रयं जन्म इत्यत्र दिव्यमानुषसञ्जितमित्यनेन प्रकारेण नैकाश्रयं एक आश्रयो यस्य तदेकाश्रयं, एकाश्रयं न भवतीति नैकाश्रयं जन्मेति सम्बन्धः । दिव्यं देवसम्बन्धि, मानुषं मनुष्यसम्बन्धि एवं सञ्जाता सञ्ज्ञा यस्य तद्दिव्यमानुषसञ्जितम्‌ । इदं च पशुपक्ष्यादिजन्मनः जडजन्मनश्चोपलक्षकम्‌ । अत एव नैकाश्रयमित्युक्तम्‌ । अन्यथा द्व्याश्रयमित्यवक्ष्यत्‌ । अस्यैव प्रपञ्चनं ऽतीर्थानां चैवऽ इत्यादि । जन्मेति पदं ऽकल्पानाम्‌ऽ इति वक्ष्यमाणषष्ठ्यन्तपदपर्यन्तमावर्तनीयम्‌ ।
 </details>
 </details>
 
@@ -1741,6 +2056,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'I esteem thee for thy knowledge of divine mysteries, before the whole body of celebrated Munis distinguished for the sanctity of their lives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1772,6 +2092,11 @@ _उग्रश्रवाजीने कहा—_ जो सबका आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I know thou hast revealed the divine word, even from its first utterance, in the language of truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1829,6 +2154,11 @@ _ब्रह्माजीने कहा—_ व्यासजी! सं�
 
 मुनिसञ्चयात् मुनिसमूहात् विशिष्टात् कुलेन ॥७१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+‘मन्ये श्रेष्ठतमम्’ इति वदता वसिष्ठपितुः स्वस्मादपि श्रेष्ठमिति सूचितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1840,6 +2170,11 @@ _ब्रह्माजीने कहा—_ व्यासजी! सं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast called thy present work a poem, wherefore it shall be a poem.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1856,6 +2191,11 @@ _ब्रह्माजीने कहा—_ व्यासजी! सं�
 
 गां वाचं ब्रह्मवादिनीं वेदवादिनीम् ॥७२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जन्मप्रभृति इत्यत्र सत्यां निर्दुष्टायां सत्यवत्यां, जन्मप्रभृति जन्मारभ्येत्यर्थः । ‘तस्मात् काव्यं भविष्यति’ इति वदता ब्रह्मणा आदिकवेर्ममैव योग्यमिति सूचितम् ।
+</details>
 </details>
 
 ## गणेशनियोगः
@@ -1871,6 +2211,11 @@ _ब्रह्माजीने कहा—_ व्यासजी! सं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There shall be no poets whose works may equal the descriptions of this poem, even, as the three other modes called Asrama are ever unequal in merit to the domestic Asrama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1893,6 +2238,12 @@ _ब्रह्माजीने कहा—_ व्यासजी! सं�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 विशेषणे अतिशायने ॥७३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न समर्था विशेषण इत्यत्र अस्य काव्यस्य सकाशाद् विशेषणे अतिशयितग्रन्थकरणे, न समर्था इत्यन्वयः । विशेषेण गृहस्थस्य इत्यत्र विशेषाः गृहस्थेभ्योऽपि विशिष्यन्त इति विशेषाः उत्कृष्टाः गृहस्थस्य  
+सकाशादन्ये ये त्रय आश्रमाः ब्रह्मचारिवानप्रस्थयत्याख्या आश्रमाः । एतदात्मकं जगद्विशेषेणातिशयेन, जडान्धबधिरोन्मत्ततमोभूतं जडान्धबधिरोन्मत्तवत्तमसाऽज्ञानेन भूतमभिभूतं भवेदित्यन्वयः । ‘तमसाऽन्धस्य’ इति वक्ष्यमाणत्वाद्भूतपदमभिभूतपरम् । कुटुम्बभरणोद्यतगृहस्थस्य भारताभावेऽपि (कर्मणि) प्रवृत्तिसम्भवात् ज्ञानाधिकारिभूतमाश्रमत्रयमेव गृहीतम् ।
 </details>
 </details>
 
@@ -2156,6 +2507,21 @@ _उग्रश्रवाजी कहते हैं—_ महात्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let Ganesa be thought of, O Muni, for the purpose of writing the poem.'
+
+"Sauti said, 'Brahma having thus spoken to Vyasa, retired to his own abode. Then Vyasa began to call to mind Ganesa. And Ganesa, obviator of obstacles, ready to fulfil the desires of his votaries, was no sooner thought of, than he repaired to the place where Vyasa was seated. And when he had been saluted, and was seated, Vyasa addressed him thus, 'O guide of the Ganas! be thou the writer of the Bharata which I have formed in my imagination, and which I am about to repeat."
+
+"Ganesa, upon hearing this address, thus answered, 'I will become the writer of thy work, provided my pen do not for a moment cease writing." And Vyasa said unto that divinity, 'Wherever there be anything thou dost not comprehend, cease to continue writing.' Ganesa having signified his assent, by repeating the word Om! proceeded to write; and Vyasa began; and by way of diversion, he knit the knots of composition exceeding close;
+
+by doing which, he dictated this work according to his engagement.
+
+I am (continued Sauti) acquainted with eight thousand and eight hundred verses, and so is Suka, and perhaps Sanjaya. From the mysteriousness of their meaning, O Muni, no one is able, to this day, to penetrate those closely knit difficult slokas. Even the omniscient Ganesa took a moment to consider; while Vyasa, however, continued to compose other verses in great abundance.
+
+The wisdom of this work, like unto an instrument of applying collyrium, hath opened the eyes of the inquisitive world blinded by the darkness of ignorance. As the sun dispelleth the darkness, so doth the Bharata by its discourses on religion, profit, pleasure and final release, dispel the ignorance of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अज्ञानतिमिरान्धस्य लोकस्य तु विचेष्टतः।  
@@ -2181,6 +2547,11 @@ _उग्रश्रवाजी कहते हैं—_ महात्म
 
 कारकमिति 'तुमुण्वुलौ क्रियायां क्रियार्थायाम्' इतिण्डुला नेत्रोन्मीलनं कर्तुमित्यर्थः । एतत्प्रकाशनं कृतमिति तृतीयेनान्वयः॥८४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्मार्थकाममोक्षार्थैः इत्यत्र धर्मार्थकाममोक्षाख्यैरर्थैः पुरुषार्थैरित्यर्थः । त्वया भारतसूर्येण कीर्तितैर्निमित्तैर्नृणां तमो विनिहितमित्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2192,6 +2563,11 @@ _उग्रश्रवाजी कहते हैं—_ महात्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As the full-moon by its mild light expandeth the buds of the water-lily, so this Purana, by exposing the light of the Sruti hath expanded the human intellect. By the lamp of history, which destroyeth the darkness of ignorance, the whole mansion of nature is properly and completely illuminated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2235,6 +2611,11 @@ _उग्रश्रवाजी कहते हैं—_ महात्म
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह भारत-इतिहास एक जाज्वल्यमान दीपक है। यह मोहका अन्धकार मिटाकर लोगोंके अन्तःकरण-रूप सम्पूर्ण अन्तरंग गृहको भलीभाँति ज्ञानालोकसे प्रकाशित कर देता है॥८७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लोकगर्भगृहम् इत्यत्र लोकस्य गर्भगृहम् अन्तर्हृदयम् ।
 </details>
 </details>
 
@@ -2308,6 +2689,11 @@ _उग्रश्रवाजी कहते हैं—_ महात्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This work is a tree, of which the chapter of contents is the seed; the divisions called Pauloma and Astika are the root; the part called Sambhava is the trunk; the books called Sabha and Aranya are the roosting perches; the books called Arani is the knitting knots; the books called Virata and Udyoga the pith; the book named Bhishma, the main branch; the book called Drona, the leaves; the book called Karna, the fair flowers; the book named Salya, their sweet smell; the books entitled Stri and Aishika, the refreshing shade; the book called Santi, the mighty fruit; the book called Aswamedha, the immortal sap; the denominated Asramavasika, the spot where it groweth; and the book called Mausala, is an epitome of the Vedas and held in great respect by the virtuous Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णपर्वसितैः पुष्पैः शल्यपर्वसुगन्धिभिः ।  
@@ -2328,6 +2714,11 @@ _उग्रश्रवाजी कहते हैं—_ महात्म
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 विश्रामत्यस्यामिति विश्रामच्छायाम् ॥९०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कर्णपर्वचितैः पुष्पैः इत्यत्र युक्त इति योग्यपदाध्याहारः ।
 </details>
 </details>
 
@@ -2362,6 +2753,12 @@ _उग्रश्रवाजी कहते हैं—_ महात्म
 
 आश्रमेति आश्रमवासिकस्थण्डिलः मौसलादिग्रन्थः श्रुतिस्थानीयदीर्घशाखान्तः ॥९१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मौसलश्रुतिसङ्क्षेपः इत्यत्र मौसलपर्वणः श्रुतिः श्रवणमेव सङ्क्षेपः वृक्षावसानं यस्य स तथोक्तः ।  
+प्राक् ब्रह्मणोऽग्रे प्रस्तावितभारतस्यैव करणप्रकारं सूतः पुनः सविस्तरं वक्तुमारभते— तस्य वृक्षस्य इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2373,6 +2770,11 @@ _उग्रश्रवाजी कहते हैं—_ महात्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The tree of the Bharata, inexhaustible to mankind as the clouds, shall be as a source of livelihood to all distinguished poets."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2400,6 +2802,11 @@ _उग्रश्रवाजी कहते हैं—_ महात्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'I will now speak of the undying flowery and fruitful productions of this tree, possessed of pure and pleasant taste, and not to be destroyed even by the immortals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2433,6 +2840,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Formerly, the spirited and virtuous Krishna-Dwaipayana, by the injunctions of Bhishma, the wise son of Ganga and of his own mother, became the father of three boys who were like the three fires by the two wives of Vichitra-virya; and having thus raised up Dhritarashtra, Pandu and Vidura, he returned to his recluse abode to prosecute his religious exercise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2473,6 +2885,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was not till after these were born, grown up, and departed on the supreme journey, that the great Rishi Vyasa published the Bharata in this region of mankind; when being solicited by Janamejaya and thousands of Brahmanas, he instructed his disciple Vaisampayana, who was seated near him; and he, sitting together with the Sadasyas, recited the Bharata, during the intervals of the ceremonies of the sacrifice, being repeatedly urged to proceed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2533,6 +2950,13 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vyasa hath fully represented the greatness of the house of Kuru, the virtuous principles of Gandhari, the wisdom of Vidura, and the constancy of Kunti. The noble Rishi hath also described the divinity of Vasudeva, the rectitude of the sons of Pandu, and the evil practices of the sons and partisans of Dhritarashtra.
+
+Vyasa executed the compilation of the Bharata, exclusive of the episodes originally in twenty-four thousand verses; and so much only is called by the learned as the Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्तरं कुरुवंशस्य गान्धार्या धर्मशीलताम् ॥ ९९ ॥  
@@ -2584,6 +3008,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afterwards, he composed an epitome in one hundred and fifty verses, consisting of the introduction with the chapter of contents. This he first taught to his son Suka; and afterwards he gave it to others of his disciples who were possessed of the same qualifications.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्विंशतिसाहस्रीं चक्रे भारतसंहिताम् ॥ १०२ ॥  
@@ -2626,6 +3055,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After that he executed another compilation, consisting of six hundred thousand verses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्येभ्योऽनुरूपेभ्यः शिष्येभ्यः प्रददौ विभुः।  
@@ -2652,6 +3086,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of those, thirty hundred thousand are known in the world of the Devas; fifteen hundred thousand in the world of the Pitris: fourteen hundred thousand among the Gandharvas, and one hundred thousand in the regions of mankind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2701,6 +3140,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Narada recited them to the Devas, Devala to the Pitris, and Suka published them to the Gandharvas, Yakshas, and Rakshasas: and in this world they were recited by Vaisampayana, one of the disciples of Vyasa, a man of just principles and the first among all those acquainted with the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वयक्षरक्षांसि श्रावयामास वै शुकः।  
@@ -2740,6 +3184,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know that I, Sauti, have also repeated one hundred thousand verses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनो मन्युमयो महाद्रुमः  
@@ -2776,6 +3225,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira is a vast tree, formed of religion and virtue; Arjuna is its trunk; Bhimasena, its branches; the two sons of Madri are its full-grown fruit and flowers; and its roots are Krishna, Brahma, and the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2837,6 +3291,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pandu, after having subdued many countries by his wisdom and prowess, took up his abode with the Munis in a certain forest as a sportsman, where he brought upon himself a very severe misfortune for having killed a stag coupling with its mate, which served as a warning for the conduct of the princes of his house as long as they lived.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगव्यवायनिधनात् कृच्छ्रां प्राप स आपदम्।  
@@ -2852,6 +3311,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 मृगव्यवायनिधनात् मृगरूपिणो ऋषेर्व्यवायनिधनं मैथुनकाले मरणं तस्माद्धेतोः । कृच्छ्राम् अतिकष्टाम् आपदं प्रजोत्पत्तिप्रतिबन्धकत्वमपि ब्यवायकाले मरिष्यसीति शापं प्राप । तत्र आपदि एवं सत्यामपि पार्थानां पाण्डवानां जन्मप्रभृति जातकर्मादिसंस्कारः प्रभृतिशब्दार्थः । तच्च आचारविधेः क्रमश्चशीलरक्षाख्योभूदितिशेषः ॥११३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जन्मप्रभृति पार्थानाम् इत्यत्र तत्र वने पार्थानां जन्मप्रभृति आचारविधिक्रमोऽस्ति स्वभावादेवास्ति । मातुः सकाशात् धर्मस्य वायोः शक्रस्य अश्विनोश्च सकाशाद्धर्मोपनिषदं प्रति अभ्युपपत्तिः शिक्षा चास्ति । पितृत्वाद्वर्मादयोऽप्युपदिशन्तीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2863,6 +3327,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Their mothers, in order that the ordinances of the law might be fulfilled, admitted as substitutes to their embraces the gods Dharma, Vayu, Sakra, and the divinities the twin Aswins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2936,6 +3405,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when their offspring grew up, under the care of their two mothers, in the society of ascetics, in the midst of sacred groves and holy recluse-abodes of religious men, they were conducted by Rishis into the presence of Dhritarashtra and his sons, following as students in the habit of Brahmacharis, having their hair tied in knots on their heads.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिभिर्यत्तदाऽऽनीता धार्तराष्ट्रान् प्रति स्वयम्।  
@@ -2950,6 +3424,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ऋषिभिरिति । यत् यदा संवृद्धा इति पूर्वेणान्वयः । तदा घार्तराष्ट्रान् धृतराष्ट्रसबन्धिगृहान्प्रति आनीता इत्यर्थः ॥११६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऋषिभिश्च सहासीनान् इत्यत्र ऋषिभिः सहासीनान् सुखमासीनान् पार्थान् स्वयं त एव मुनय आगत्य धार्तराष्ट्रान् धृतराष्ट्रसम्बन्धिनः सर्वान् प्रति ‘शिशवः अभिरूपाः जटिलाः ब्रह्मचारिणश्च इमे इदानीमत्रागताः कुमाराः वः युष्माकं केषाञ्चित् धृतराष्ट्रविदुरादीनां पुत्राः, दुर्योधनादीनां भ्रातरः, भीष्मद्रोणादीनां शिष्याः, अन्येषां सुहृदश्च पाण्डवाः पाण्डुपुत्राःऽ इत्युक्त्वा ततस्तत्रैवान्तर्हिता इति श्लोकद्वयस्य योजना ।
 </details>
 </details>
 
@@ -2990,6 +3469,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'These our pupils', said they, 'are as your sons, your brothers, and your friends; they are Pandavas.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तैर्निवेदितान्‌ दृष्ट्वा पाण्डवान् कौरवास्तदा।  
@@ -3004,6 +3488,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तानिति शिष्टाः साधवः ॥११८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हर्षाच्चुक्रुशुः इत्यत्र ‘क्रुश आह्वाने रोदने च’ इति धातोः अट्टहासादिना उच्चस्वरं कृतवन्तः ।
 </details>
 </details>
 
@@ -3031,6 +3520,12 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 न तस्यैत इति पित्रपेक्षया अत्युदारमूर्तित्वात् । तस्यैत इति मात्रोः सतीत्वात् । अतिदुष्टानामुक्तिर्यदेति । चिरमृतः चिरे शापदग्धः अल्पकालाश्च शिशव इति सन्देहबीजं यद्वा चिरम् ऋतोदीप्तः कामेनेति शेषः विप्रशापात् । ऋतमुञ्छशिले जले सत्ये दीप्ते पूजितस्यादिति मेदिनी । यद्वा ऋतात्सत्यमुपैमीति व्रतोपायनीयं मन्त्रलिङ्गादृतं ब्रह्मचर्याख्यं सत्यं तद्वान् ॥११९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आहुः केचिन् न कस्यैते कस्यैत इति चापरे । यदा चिरं मृतः पाण्डुः  
+कथं तस्येति चापर इत्यत्र केचित् सञ्जीवाः, एते आगताः पाण्डवाः कस्य न, सर्वस्यापि मनःप्रिया इत्यब्रुवन् । यतो निरपेक्षा मुनयोऽपि तत्प्रेम्णा इहागत्य तद्गुणानूचुरिति तेषां भावः । केचित् मध्यमजीवाः, एते पाण्डवाः कस्य पुत्राः, पाण्डोर्वा अन्यस्य वेत्यब्रुवन् । अपरे अधमजीवाः, यदा यस्मात्पाण्डुः चिरं मृतः तस्मात्ते तस्य कथं पुत्रा इत्यब्रुवन्निति योजना । ऽन तस्यैतेऽ इति पाठे स्पष्टोऽर्थः ।
 </details>
 </details>
 
@@ -3070,6 +3565,13 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying this, the Munis disappeared.
+
+When the Kauravas saw them introduced as the sons of Pandu, the distinguished class of citizens shouted exceedingly for joy. Some, however, said, they were not the sons of Pandu; others said, they were; while a few asked how they could be his offspring, seeing he had been so long dead. Still on all sides voices were heard crying, 'They are on all accounts welcome! Through divine Providence we behold the family of Pandu! Let their welcome be proclaimed!' As these acclamations ceased, the plaudits of invisible spirits, causing every point of the heavens to resound, were tremendous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3131,6 +3633,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There were showers of sweet-scented flowers, and the sound of shells and kettle-drums.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्प्रीत्या चैव सर्वेषां पौराणां हर्षसम्भवः।  
@@ -3163,6 +3670,13 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such were the wonders that happened on the arrival of the young princes. The joyful noise of all the citizens, in expression of their satisfaction on the occasion, was so great that it reached the very heavens in magnifying plaudits.
+
+Having studied the whole of the Vedas and sundry other shastras, the Pandavas resided there, respected by all and without apprehension from any one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3200,6 +3714,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The principal men were pleased with the purity of Yudhishthira, the courage of Arjuna, the submissive attention of Kunti to her superiors, and the humility of the twins, Nakula and Sahadeva; and all the people rejoiced in their heroic virtues.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3252,6 +3771,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After a while, Arjuna obtained the virgin Krishna at the swayamvara, in the midst of a concourse of Rajas, by performing a very difficult feat of archery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समवाये ततो राज्ञां कन्यां भर्तृस्वयंवराम्।  
@@ -3281,6 +3805,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from this time he became very much respected in this world among all bowmen; and in fields of battle also, like the sun, he was hard to behold by foe-men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रभृति लोकेऽस्मिन् पूज्यः सर्वधनुष्मताम्।  
@@ -3307,6 +3836,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having vanquished all the neighbouring princes and every considerable tribe, he accomplished all that was necessary for the Raja (his eldest brother) to perform the great sacrifice called Rajasuya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3338,6 +3872,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira, after having, through the wise counsels of Vasudeva and by the valour of Bhimasena and Arjuna, slain Jarasandha (the king of Magadha) and the proud Chaidya, acquired the right to perform the grand sacrifice of Rajasuya abounding in provisions and offering and fraught with transcendent merits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3375,6 +3914,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Duryodhana came to this sacrifice; and when he beheld the vast wealth of the Pandavas scattered all around, the offerings, the precious stones, gold and jewels; the wealth in cows, elephants, and horses; the curious textures, garments, and mantles; the precious shawls and furs and carpets made of the skin of the Ranku; he was filled with envy and became exceedingly displeased.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3434,6 +3978,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when he beheld the hall of assembly elegantly constructed by Maya (the Asura architect) after the fashion of a celestial court, he was inflamed with rage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमानप्रतिमां तत्र मयेन सुकृतां सभाम्।  
@@ -3460,6 +4009,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having started in confusion at certain architectural deceptions within this building, he was derided by Bhimasena in the presence of Vasudeva, like one of mean descent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3490,6 +4044,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was represented to Dhritarashtra that his son, while partaking of various objects of enjoyment and diverse precious things, was becoming meagre, wan, and pale. And Dhritarashtra, some time after, out of affection for his son, gave his consent to their playing (with the Pandavas) at dice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भोगान् विविधान् भुञ्जन् रत्नानि विविधानि च।  
@@ -3516,6 +4075,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vasudeva coming to know of this, became exceedingly wroth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3559,6 +4123,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 नातीति यत् विवादानन्वमोदत यच्चानयानुपैक्षत । तत्रहेतुः दहन् क्षत्रं परस्परमित्युत्तरेण सम्बन्धः । हेतौ शतृप्रत्ययः । क्षत्रस्य दाहायेत्यर्थः । दुष्टसहारार्थत्वात्तदवतारस्य ॥१३९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्यूतादीननयान् घोरान् इत्यत्र सुतप्रियो धृतराष्ट्रः उपैक्षतेति पूर्वपदावृत्त्या योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3570,6 +4139,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And being dissatisfied, he did nothing to prevent the disputes, but overlooked the gaming and sundry other horried unjustifiable transactions arising therefrom: and in spite of Vidura, Bhishma, Drona, and Kripa, the son of Saradwan, he made the Kshatriyas kill each other in the terrific war that ensued.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3608,6 +4182,13 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And Dhritarashtra hearing the ill news of the success of the Pandavas and recollecting the resolutions of Duryodhana, Kama, and Sakuni, pondered for a while and addressed to Sanjaya the following speech:--
+
+'Attend, O Sanjaya, to all I am about to say, and it will not become thee to treat me with contempt. Thou art well-versed in the shastras, intelligent and endowed with wisdom. My inclination was never to war, not did I delight in the destruction of my race. I made no distinction between my own children and the children of Pandu. My own sons were prone to wilfulness and despised me because I am old. Blind as I am, because of my miserable plight and through paternal affection, I bore it all. I was foolish alter the thoughtless Duryodhana ever growing in folly. Having been a spectator of the riches of the mighty sons of Pandu, my son was derided for his awkwardness while ascending the hall.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3701,6 +4282,13 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unable to bear it all and unable himself to overcome the sons of Pandu in the field, and though a soldier, unwilling yet to obtain good fortune by his own exertion, with the help of the king of Gandhara he concerted an unfair game at dice.
+
+'Hear, O Sanjaya, all that happened thereupon and came to my knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजसूये श्रियं दृष्ट्वा पाण्डवस्य महौजसः।  
@@ -3769,6 +4357,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when thou hast heard all I say, recollecting everything as it fell out, thou shall then know me for one with a prophetic eye.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं धनुरायम्य चित्रं  
@@ -3797,6 +4390,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that Arjuna, having bent the bow, had pierced the curious mark and brought it down to the ground, and bore away in triumph the maiden Krishna, in the sight of the assembled princes, then, O Sanjaya I had no hope of success. When I heard that Subhadra of the race of Madhu had, after forcible seizure been married by Arjuna in the city of Dwaraka, and that the two heroes of the race of Vrishni (Krishna and Balarama the brothers of Subhadra) without resenting it had entered Indraprastha as friends, then, O Sanjaya, I had no hope of success. When I heard that Arjuna, by his celestial arrow preventing the downpour by Indra the king of the gods, had gratified Agni by making over to him the forest of Khandava, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3862,6 +4460,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that the five Pandavas with their mother Kunti had escaped from the house of lac, and that Vidura was engaged in the accomplishment of their designs, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं जातुषाद् वेश्मनस्तान्  
@@ -3890,6 +4493,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that Arjuna, after having pierced the mark in the arena had won Draupadi, and that the brave Panchalas had joined the Pandavas, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3920,6 +4528,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that Jarasandha, the foremost of the royal line of Magadha, and blazing in the midst of the Kshatriyas, had been slain by Bhima with his bare arms alone, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं मागधानां वरिष्ठं  
@@ -3948,6 +4561,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that in their general campaign the sons of Pandu had conquered the chiefs of the land and performed the grand sacrifice of the Rajasuya, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3984,6 +4602,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that Draupadi, her voice choked with tears and heart full of agony, in the season of impurity and with but one raiment on, had been dragged into court and though she had protectors, she had been treated as if she had none, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं द्रौपदीमश्रुकण्ठीं  
@@ -4013,6 +4636,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that the wicked wretch Duhsasana, was striving to strip her of that single garment, had only drawn from her person a large heap of cloth without being able to arrive at its end, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं वाससां तत्र राशिं  
@@ -4041,6 +4669,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that Yudhishthira, beaten by Saubala at the game of dice and deprived of his kingdom as a consequence thereof, had still been attended upon by his brothers of incomparable prowess, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4100,6 +4733,13 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that the virtuous Pandavas weeping with affliction had followed their elder brother to the wilderness and exerted themselves variously for the mitigation of his discomforts, then, O Sanjaya, I had no hope of success.
+
+'When I heard that Yudhishthira had been followed into the wilderness by Snatakas and noble-minded Brahmanas who live upon alms, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं स्नातकानां सहस्रै-  
@@ -4128,6 +4768,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that Arjuna, having, in combat, pleased the god of gods, Tryambaka (the three-eyed) in the disguise of a hunter, obtained the great weapon Pasupata, then O Sanjaya, I had no hope of success. When I heard that the just and renowned Arjuna after having been to the celestial regions, had there obtained celestial weapons from Indra himself then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4204,6 +4849,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that afterwards Arjuna had vanquished the Kalakeyas and the Paulomas proud with the boon they had obtained and which had rendered them invulnerable even to the celestials, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं कालकेयास्ततस्ते  
@@ -4263,6 +4913,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that Arjuna, the chastiser of enemies, having gone to the regions of Indra for the destruction of the Asuras, had returned thence successful, then, O Sanjaya, I had no hope of success. When I heard that Bhima and the other sons of Pritha (Kunti) accompanied by Vaisravana had arrived at that country which is inaccessible to man then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (यदाश्रौषं तीर्थयात्राप्रवृत्तं  
@@ -4285,6 +4940,12 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 यदाऽश्रौषं वैश्रवणेन सार्धं समागतं भीममन्यांश्च पार्थान्।  
 तस्मिन्देशे मानुषाणामगम्ये तदा नाशंसि विजयाय सञ्जया॥१६६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पाण्डोः सुतं अर्जुनं लोमशेन सहितं मध्येमार्गं सङ्गतम् ।  
+तस्मिन् देशे सौगन्धिकपुष्पप्रदेशे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4296,6 +4957,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that my sons, guided by the counsels of Karna, while on their journey of Ghoshayatra, had been taken prisoners by the Gandharvas and were set free by Arjuna, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4326,6 +4992,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that Dharma (the god of justice) having come under the form of a Yaksha had proposed certain questions to Yudhishthira then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं यक्षरूपेण धर्मं  
@@ -4342,6 +5013,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 धर्मानुग्रहादपि तेषामेव जय इत्याह । यदाश्रौषं यक्षेति ॥१६८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रश्नानुक्त्वा धर्मसूनुं प्रति प्रश्नान् पृष्ट्वेति यावत् । तेन प्रत्युत्तरे दत्ते सति सम्यगिति विब्रुवन्तं विशेषेण ब्रुवन्तं च ।
 </details>
 </details>
 
@@ -4389,6 +5065,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that my sons had failed to discover the Pandavas under their disguise while residing with Draupadi in the dominions of Virata, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (यदाश्रौषं कीचकानां वरिष्ठं  
@@ -4428,6 +5109,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that the principal men of my side had all been vanquished by the noble Arjuna with a single chariot while residing in the dominions of Virata, then, O Sanjaya, I had no hope of success. When I heard that Vasudeva of the race of Madhu, who covered this whole earth by one foot, was heartily interested in the welfare of the Pandavas, then, O Sanjaya, I had no hope of success. When I heard that the king of Matsya, had offered his virtuous daughter Uttara to Arjuna and that Arjuna had accepted her for his son, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं सत्कृतां मत्स्यराज्ञा  
@@ -4462,6 +5148,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that Yudhishthira, beaten at dice, deprived of wealth, exiled and separated from his connections, had assembled yet an army of seven Akshauhinis, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4521,6 +5212,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard Narada, declare that Krishna and Arjuna were Nara and Narayana and he (Narada) had seen them together in the regions of Brahma, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं नरनारायणौ तौ  
@@ -4550,6 +5246,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that Krishna, anxious to bring about peace, for the welfare of mankind had repaired to the Kurus, and went away without having been able to effect his purpose, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं लोकहिताय कृष्णं  
@@ -4573,6 +5274,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that Kama and Duryodhana resolved upon imprisoning Krishna displayed in himself the whole universe, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4632,6 +5338,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then I heard that at the time of his departure, Pritha (Kunti) standing, full of sorrow, near his chariot received consolation from Krishna, then, O Sanjaya, I had no hope of success. When I heard that Vasudeva and Bhishma the son of Santanu were the counsellors of the Pandavas and Drona the son of Bharadwaja pronounced blessings on them, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं मन्त्रिणं वासुदेवं  
@@ -4660,6 +5371,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Kama said unto Bhishma--I will not fight when thou art fighting--and, quitting the army, went away, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4696,6 +5412,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that Vasudeva and Arjuna and the bow Gandiva of immeasurable prowess, these three of dreadful energy had come together, then, O Sanjaya, I had no hope of success. When I heard that upon Arjuna having been seized with compunction on his chariot and ready to sink, Krishna showed him all the worlds within his body, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं वासुदेवार्जुनौ तौ  
@@ -4730,6 +5451,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that Bhishma, the desolator of foes, killing ten thousand charioteers every day in the field of battle, had not slain any amongst the Pandavas then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4794,6 +5520,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that Bhishma, the righteous son of Ganga, had himself indicated the means of his defeat in the field of battle and that the same were accomplished by the Pandavas with joyfulness, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4882,6 +5613,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that Arjuna, having placed Sikhandin before himself in his chariot, had wounded Bhishma of infinite courage and invincible in battle, then, O Sanjaya, I had no hope of success. When I heard that the aged hero Bhishma, having reduced the numbers of the race of shomaka to a few, overcome with various wounds was lying on a bed of arrows, then, O Sanjaya, I had no hope of success. When I heard that upon Bhishma's lying on the ground with thirst for water, Arjuna, being requested, had pierced the ground and allayed his thirst, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं शान्तनवे शयाने  
@@ -4910,6 +5646,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Bayu together with Indra and Suryya united as allies for the success of the sons of Kunti, and the beasts of prey (by their inauspicious presence) were putting us in fear, then, O Sanjaya, I had no hope of success. When the wonderful warrior Drona, displaying various modes of fight in the field, did not slay any of the superior Pandavas, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4970,6 +5711,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that the Maharatha Sansaptakas of our army appointed for the overthrow of Arjuna were all slain by Arjuna himself, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं चास्मदीयान् महारथान्  
@@ -4994,6 +5740,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that our disposition of forces, impenetrable by others, and defended by Bharadwaja himself well-armed, had been singly forced and entered by the brave son of Subhadra, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं व्यूहमभेद्यमन्यै-  
@@ -5017,6 +5768,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that our Maharathas, unable to overcome Arjuna, with jubilant faces after having jointly surrounded and slain the boy Abhimanyu, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5053,6 +5809,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that the blind Kauravas were shouting for joy after having slain Abhimanyu and that thereupon Arjuna in anger made his celebrated speech referring to Saindhava, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषमभिमन्युं निहत्य  
@@ -5082,6 +5843,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that Arjuna had vowed the death of Saindhava and fulfilled his vow in the presence of his enemies, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं सैन्धवार्थे प्रतिज्ञां  
@@ -5105,6 +5871,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that upon the horses of Arjuna being fatigued, Vasudeva releasing them made them drink water and bringing them back and reharnessing them continued to guide them as before, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5130,6 +5901,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that while his horses were fatigued, Arjuna staying in his chariot checked all his assailants, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं वाहनेष्वक्षमेषु  
@@ -5153,6 +5929,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that Yuyudhana of the race of Vrishni, after having thrown into confusion the army of Drona rendered unbearable in prowess owing to the presence of elephants, retired to where Krishna and Arjuna were, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5212,6 +5993,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that Karna even though he had got Bhima within his power allowed him to escape after only addressing him in contemptuous terms and dragging him with the end of his bow, then, O Sanjaya, I had no hope of success. When I heard that Drona, Kritavarma, Kripa, Karna, the son of Drona, and the valiant king of Madra (Salya) suffered Saindhava to be slain, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा द्रोणः कृतवर्मा कृपश्च  
@@ -5240,6 +6026,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that the celestial Sakti given by Indra (to Karna) was by Madhava's machinations caused to be hurled upon Rakshasa Ghatotkacha of frightful countenance, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5270,6 +6061,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that in the encounter between Karna and Ghatotkacha, that Sakti was hurled against Ghatotkacha by Karna, the same which was certainly to have slain Arjuna in battle, then, O Sanjaya. I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं कर्णघटोत्कचाभ्यां  
@@ -5298,6 +6094,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that Dhristadyumna, transgressing the laws of battle, slew Drona while alone in his chariot and resolved on death, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5328,6 +6129,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that Nakula. the son of Madri, having in the presence of the whole army engaged in single combat with the son of Drona and showing himself equal to him drove his chariot in circles around, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं द्रौणिना द्वैरथस्थं  
@@ -5357,6 +6163,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When upon the death of Drona, his son misused the weapon called Narayana but failed to achieve the destruction of the Pandavas, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा द्रोणे निहते द्रोणपुत्रो  
@@ -5380,6 +6191,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that Bhimasena drank the blood of his brother Duhsasana in the field of battle without anybody being able to prevent him, then, O Sanjaya, I had no hope of success. When I heard that the infinitely brave Karna, invincible in battle, was slain by Arjuna in that war of brothers mysterious even to the gods, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5439,6 +6255,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that Yudhishthira, the Just, overcame the heroic son of Drona, Duhsasana, and the fierce Kritavarman, then, O Sanjaya, I had no hope of success. When I heard that the brave king of Madra who ever dared Krishna in battle was slain by Yudhishthira, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5504,6 +6325,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I heard that the wicked Suvala of magic power, the root of the gaming and the feud, was slain in battle by Sahadeva, the son of Pandu, then, O Sanjaya, I had no hope of success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाश्रौषं कलहद्यूतमूलं  
@@ -5532,6 +6358,13 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I heard that Duryodhana, spent with fatigue, having gone to a lake and made a refuge for himself within its waters, was lying there alone, his strength gone and without a chariot, then, O Sanjaya, I had no hope of success. When I heard that the Pandavas having gone to that lake accompanied by Vasudeva and standing on its beach began to address contemptuously my son who was incapable of putting up with affronts, then, O Sanjaya, I had no hope of success.
+
+When I heard that while, displaying in circles a variety of curious modes (of attack and defence) in an encounter with clubs, he was unfairly slain according to the counsels of Krishna, then, O Sanjaya, I had no hope of success. When I heard the son of Drona and others by slaying the Panchalas and the sons of Draupadi in their sleep, perpetrated a horrible and infamous deed, then, O Sanjaya, I had no hope of success. When I heard that Aswatthaman while being pursued by Bhimasena had discharged the first of weapons called Aishika, by which the embryo in the womb (of Uttara) was wounded, then, O Sanjaya, I had no hope of success. When I heard that the weapon Brahmashira (discharged by Aswatthaman) was repelled by Arjuna with another weapon over which he had pronounced the word "Sasti" and that Aswatthaman had to give up the jewel-like excrescence on his head, then, O Sanjaya, I had no hope of success. When I heard that upon the embryo in the womb of Virata's daughter being wounded by Aswatthaman with a mighty weapon, Dwaipayana and Krishna pronounced curses on him, then, O Sanjaya, I had no hope of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5590,6 +6423,13 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Alas! Gandhari, destitute of children, grand-children, parents, brothers, and kindred, is to be pitied. Difficult is the task that hath been performed by the Pandavas: by them hath a kingdom been recovered without a rival.
+
+'Alas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5748,6 +6588,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have heard that the war hath left only ten alive: three of our side, and the Pandavas, seven, in that dreadful conflict eighteen Akshauhinis of Kshatriyas have been slain!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कष्टं युद्धे दश शेषाः श्रुता मे  
@@ -5776,6 +6621,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All around me is utter darkness, and a fit of swoon assaileth me: consciousness leaves me, O Suta, and my mind is distracted."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5808,6 +6658,11 @@ _उग्रश्रवाजी कहते हैं—_ यह भार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'Dhritarashtra, bewailing his fate in these words, was overcome with extreme anguish and for a time deprived of sense; but being revived, he addressed Sanjaya in the following words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5967,6 +6822,15 @@ _संजयने कहा—_ महाराज! आपने परम ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"After what hath come to pass, O Sanjaya, I wish to put an end to my life without delay; I do not find the least advantage in cherishing it any longer."
+
+"Sauti said, 'The wise son of Gavalgana (Sanjaya) then addressed the distressed lord of Earth while thus talking and bewailing, sighing like a serpent and repeatedly tainting, in words of deep import.
+
+"Thou hast heard, O Raja, of the greatly powerful men of vast exertions, spoken of by Vyasa and the wise Narada; men born of great royal families, resplendent with worthy qualities, versed in the science of celestial arms, and in glory emblems of Indra; men who having conquered the world by justice and performed sacrifices with fit offerings (to the Brahmanas), obtained renown in this world and at last succumbed to the sway of time. Such were Saivya; the valiant Maharatha; Srinjaya, great amongst conquerors. Suhotra; Rantideva, and Kakshivanta, great in glory; Valhika, Damana, Saryati, Ajita, and Nala; Viswamitra the destroyer of foes; Amvarisha, great in strength; Marutta, Manu, Ikshaku, Gaya, and Bharata; Rama the son of Dasaratha; Sasavindu, and Bhagiratha; Kritavirya, the greatly fortunate, and Janamejaya too; and Yayati of good deeds who performed sacrifices, being assisted therein by the celestials themselves, and by whose sacrificial altars and stakes this earth with her habited and uninhabited regions hath been marked all over. These twenty-four Rajas were formerly spoken of by the celestial Rishi Narada unto Saivya when much afflicted for the loss of his children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महत्सु राजवंशेषु गुणैः समुदितेषु च ॥ २२३ ॥  
@@ -6065,6 +6929,11 @@ _संजयने कहा—_ महाराज! आपने परम ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besides these, other Rajas had gone before, still more powerful than they, mighty charioteers noble in mind, and resplendent with every worthy quality. These were Puru, Kuru, Yadu, Sura and Viswasrawa of great glory; Anuha, Yuvanaswu, Kakutstha, Vikrami, and Raghu; Vijava, Virihorta, Anga, Bhava, Sweta, and Vripadguru; Usinara, Sata-ratha, Kanka, Duliduha, and Druma; Dambhodbhava, Para, Vena, Sagara, Sankriti, and Nimi; Ajeya, Parasu, Pundra, Sambhu, and holy Deva-Vridha; Devahuya, Supratika, and Vrihad-ratha; Mahatsaha, Vinitatma, Sukratu, and Nala, the king of the Nishadas; Satyavrata, Santabhaya, Sumitra, and the chief Subala; Janujangha, Anaranya, Arka, Priyabhritya, Chuchi-vrata, Balabandhu, Nirmardda, Ketusringa, and Brhidbala; Dhrishtaketu, Brihatketu, Driptaketu, and Niramaya; Abikshit, Chapala, Dhurta, Kritbandhu, and Dridhe-shudhi; Mahapurana-sambhavya, Pratyanga, Paraha and Sruti. These, O chief, and other Rajas, we hear enumerated by hundreds and by thousands, and still others by millions, princes of great power and wisdom, quitting very abundant enjoyments met death as thy sons have done! Their heavenly deeds, valour, and generosity, their magnanimity, faith, truth, purity, simplicity and mercy, are published to the world in the records of former times by sacred bards of great learning. Though endued with every noble virtue, these have yielded up their lives. Thy sons were malevolent, inflamed with passion, avaricious, and of very evil-disposition. Thou art versed in the Sastras, O Bharata, and art intelligent and wise; they never sink under misfortunes whose understandings are guided by the Sastras. Thou art acquainted, O prince, with the lenity and severity of fate; this anxiety therefore for the safety of thy children is unbecoming. Moreover, it behoveth thee not to grieve for that which must happen: for who can avert, by his wisdom, the decrees of fate? No one can leave the way marked out for him by Providence. Existence and non-existence, pleasure and pain all have Time for their root. Time createth all things and Time destroyeth all creatures. It is Time that burneth creatures and it is Time that extinguisheth the fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेभ्यश्चान्ये गताः पूर्वं राजानो बलवत्तराः।  
@@ -6121,6 +6990,15 @@ _संजयने कहा—_ महाराज! आपने परम ज
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तव पुत्रा इवेति निधने दृष्टान्तः । अत एव ‘तव पुत्रा दुरात्मान' इत्युच्यते ॥२४०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उच्चतां स्वागतमिति इत्यत्र स्वागतमुच्यतामिति वाचः अश्रूयन्तेति सम्बन्धः ।
+
+दुर्योधनमुपागच्छन्नर्हणानि ततस्ततः इत्यत्र राजसूये दुर्योधनस्यागतधनं प्रति अध्यक्षीकृतत्वादिति भावः ।  
+स भोगान्विविधान् भुञ्जन् रत्नानि विविधानि च । कथिते धृत-  
+राष्ट्रस्य विषण्णो मलिनः कृशः इति श्लोके सभायां पाण्डवैर्योऽपहसितः स दुर्योधनो विविधान् भोगान् भुञ्जन्नपि विविधानि रत्नानि धारयन्नपि विषण्णः दुःखितः, मलिनः कृशश्च तिष्ठतीति धृतराष्ट्रस्य अन्तःपुरस्थैः कथिते सति ततोऽनन्तरं सुतप्रियो धृतराष्ट्रो द्यूतमन्वजानादित्यत्तरेणान्वयः ।
 </details>
 </details>
 
@@ -6204,6 +7082,11 @@ _संजयने कहा—_ महाराज! आपने परम ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All states, the good and the evil, in the three worlds, are caused by Time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतवानसि मेधावी बुद्धिमान् प्राज्ञसम्मतः।  
@@ -6230,6 +7113,11 @@ _संजयने कहा—_ महाराज! आपने परम ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Time cutteth short all things and createth them anew.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6287,6 +7175,11 @@ _संजयने कहा—_ महाराज! आपने परम ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Time alone is awake when all things are asleep: indeed, Time is incapable of being overcome.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधातृविहितं मार्गं न कश्चिदतिवर्तते।  
@@ -6341,6 +7234,11 @@ _संजयने कहा—_ महाराज! आपने परम ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Time passeth over all things without being retarded.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालो हि कुरुते भावान् सर्वलोके शुभाशुभान्।  
@@ -6378,6 +7276,11 @@ _संजयने कहा—_ महाराज! आपने परम ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowing, as thou dost, that all things past and future and all that exist at the present moment, are the offspring of Time, it behoveth thee not to throw away thy reason.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालः सुप्तेषु जागर्ति कालो हि दुरतिक्रमः।  
@@ -6413,6 +7316,11 @@ _संजयने कहा—_ महाराज! आपने परम ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'The son of Gavalgana having in this manner administered comfort to the royal Dhritarashtra overwhelmed with grief for his sons, then restored his mind to peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6450,6 +7358,11 @@ _उग्रश्रवाजी कहते हैं—_ सूतवंश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Taking these facts for his subject, Dwaipayana composed a holy Upanishad that has been published to the world by learned and sacred bards in the Puranas composed by them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रोपनिषदं पुण्यां कृष्णद्वैपायनोऽब्रवीत् ।  
@@ -6478,6 +7391,11 @@ _उग्रश्रवाजी कहते हैं—_ सूतवंश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The study of the Bharata is an act of piety. He that readeth even one foot, with belief, hath his sins entirely purged away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भारताध्ययनं पुण्यमपि पादमधीयतः ।  
@@ -6504,6 +7422,11 @@ _उग्रश्रवाजी कहते हैं—_ सूतवंश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Herein Devas, Devarshis, and immaculate Brahmarshis of good deeds, have been spoken of; and likewise Yakshas and great Uragas (Nagas).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6537,6 +7460,11 @@ _उग्रश्रवाजी कहते हैं—_ सूतवंश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Herein also hath been described the eternal Vasudeva possessing the six attributes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6592,6 +7520,11 @@ _उग्रश्रवाजी कहते हैं—_ सूतवंश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is the true and just, the pure and holy, the eternal Brahma, the supreme soul, the true constant light, whose divine deeds wise and learned recount; from whom hath proceeded the non-existent and existent-non-existent universe with principles of generation and progression, and birth, death and re-birth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असच्च सदसच्चैव यस्माद् विश्वं प्रवर्तते।  
@@ -6619,6 +7552,11 @@ _उग्रश्रवाजी कहते हैं—_ सूतवंश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That also hath been treated of which is called Adhyatma (the superintending spirit of nature) that partaketh of the attributes of the five elements.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्यात्मं श्रूयते यच्च पञ्चभूतगुणात्मकम्।  
@@ -6645,6 +7583,11 @@ _उग्रश्रवाजी कहते हैं—_ सूतवंश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That also hath been described who is purusha being above such epithets as 'undisplayed' and the like; also that which the foremost yatis exempt from the common destiny and endued with the power of meditation and Tapas behold dwelling in their hearts as a reflected image in the mirror.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6766,6 +7709,11 @@ _उग्रश्रवाजी कहते हैं—_ सूतवंश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The man of faith, devoted to piety, and constant in the exercise of virtue, on reading this section is freed from sin. The believer that constantly heareth recited this section of the Bharata, called the Introduction, from the beginning, falleth not into difficulties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भारतस्य वपुर्ह्येतत् सत्यं चामृतमेव च।  
@@ -6814,6 +7762,11 @@ _उग्रश्रवाजी कहते हैं—_ सूतवंश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man repeating any part of the introduction in the two twilights is during such act freed from the sins contracted during the day or the night.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6870,6 +7823,19 @@ _उग्रश्रवाजी कहते हैं—_ सूतवंश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This section, the body of the Bharata, is truth and nectar. As butter is in curd, Brahmana among bipeds, the Aranyaka among the Vedas, and nectar among medicines; as the sea is eminent among receptacles of water, and the cow among quadrupeds; as are these (among the things mentioned) so is the Bharata said to be among histories.
+
+"He that causeth it, even a single foot thereof, to be recited to Brahmanas during a Sradha, his offerings of food and drink to the manes of his ancestors become inexhaustible.
+
+"By the aid of history and the Puranas, the Veda may be expounded; but the Veda is afraid of one of little information lest he should it. The learned man who recites to other this Veda of Vyasa reapeth advantage. It may without doubt destroy even the sin of killing the embryo and the like. He that readeth this holy chapter of the moon, readeth the whole of the Bharata, I ween. The man who with reverence daily listeneth to this sacred work acquireth long life and renown and ascendeth to heaven.
+
+"In former days, having placed the four Vedas on one side and the Bharata on the other, these were weighed in the balance by the celestials assembled for that purpose. And as the latter weighed heavier than the four Vedas with their mysteries, from that period it hath been called in the world Mahabharata (the great Bharata). Being esteemed superior both in substance and gravity of import it is denominated Mahabharata on account of such substance and gravity of import. He that knoweth its meaning is saved from all his sins.
+
+'Tapa is innocent, study is harmless, the ordinance of the Vedas prescribed for all the tribes are harmless, the acquisition of wealth by exertion is harmless; but when they are abused in their practices it is then that they become sources of evil.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

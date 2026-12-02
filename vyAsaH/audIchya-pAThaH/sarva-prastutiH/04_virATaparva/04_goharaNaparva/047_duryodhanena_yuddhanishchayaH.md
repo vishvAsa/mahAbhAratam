@@ -29,6 +29,11 @@ title_full = "047 दुर्योधनके द्वारा युद्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'King Duryodhana then, on the field of battle said unto Bhishma, and unto Drona--that tiger among warriors, and unto Kripa--that mighty car-warrior, these words, 'Both myself and Kama had said this unto the preceptors I refer to the subject again, for I am not satisfied with having said it once.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दुर्योधनो राजा समरे भीष्ममब्रवीत्।  
@@ -79,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this was the pledge of the sons of Pandu that if defeated (at dice) they would reside to our knowledge in countries and woods for twelve years, and one more year unknown to us. That thirteenth year, instead of being over, is yet running.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पराभूतैर्हि वस्तव्यं तैश्च द्वादश वत्सरान्।  
@@ -99,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vibhatsu, therefore, who is still to live undiscovered hath appeared before us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां न तावन्निर्वृत्तं वर्तते तु त्रयोदशम्।  
@@ -118,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And if Vibhatsu hath come before the term of exile is at end, the Pandavas shall have to pass another twelve years in the woods. Whether it is due to forgetfulness (on their part) induced by desire of dominion, or whether it is a mistake of ours, it behoveth Bhishma to calculate the shortness or excess (of the promised period). When an object of desire may or may not be attained, a doubt necessarily attaches to one of the alternatives, and what is decided in one way often ends differently. Even moralists are puzzled in judging of their own acts. As regards ourselves, we have come hither to fight with the Matsyas and to seize their kine stationed towards the north.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +183,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, meanwhile, it is Arjuna that hath come, what fault can attach to us?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +239,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We have come hither to fight against the Matsyas on behalf of the Trigartas;
+
+and as numerous were the acts represented unto us of the oppressions committed by the Matsyas. it was for this that we promised aid to the Trigartas who were overcome with fear. And it was agreed between us that they should first seize, on the afternoon of the seventh lunar day, the enormous wealth of kine that the Matsyas have, and that we should, at sunrise of the eighteen day of the moon, seize these kine when the king of the Matsyas would be pursuing those first seized. It may be that the Trigartas are now bringing a way the kine, or being defeated, are coming towards us for negotiating with the king of the Matsyas. Or, it may be, that having driven the Trigartas off, the king of the Matsyas, at the head of this people and his whole army of fierce warriors, appeareth on the scene and advanceth to make night-attacks upon us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिगर्तानां वयं हेतोर्मत्स्यान् योद्‌धुमिहागताः।  
@@ -239,6 +271,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It may be that some one leader among them, endued with mighty energy, is advancing for vanquishing us, or, it may be that the king himself of the Matsyas is come.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +412,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But be it the king of the Matsyas or Vibhatsu, we must all fight him. Even this hath been our pledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येष राजा मत्स्यानां यदि बीभत्सुरागतः।  
@@ -401,6 +443,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why are all these of foremost car-warriors,--Bhishma and Drona and Kripa and Vikarna and Drona's son,--now sitting on their cars, panic-stricken? At present there is nothing better than fighting. Therefore, make up your minds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +476,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, for the cattle we have seized, an encounter takes place with the divine wielder himself of the thunderbolt or even with Yama, who is there that will be liable to reach Hastinapura?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आच्छिन्ने गोधनेऽस्माकमपि देवेन वज्रिणा।  
@@ -453,6 +505,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Pierced by the shafts (of the foe), how will the foot-soldiers, in flying through the deep forest with their backs on the field, escape with life, when escape for the cavalry is doubtful?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +536,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of Duryodhana, Karna said, 'Disregarding the preceptor, make all arrangements. He knoweth well the intentions of the Pandavas and striketh terror in our hearts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनवचः श्रुत्वा राधेयस्त्वब्रवीद् वचः।  
@@ -503,6 +565,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I see that his affection for Arjuna is very great. Seeing him only coming, he chanteth his praises. Make ye such arrangements that our troops may not break. Everything is in confusion for Drona's having only heard the neigh of (Arjuna's) steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +616,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Make ye such arrangements that these troops, come to a distant land in this hot season and in the midst of this mighty forest, may not fall into confusion and be subjugated by the foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +680,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandavas are always the special favourites of the preceptor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वानां ह्रेषितं श्रुत्वा कः प्रशंसापरो भवेत्।  
@@ -635,6 +712,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The selfish Pandavas have stationed Drona amongst us. Indeed, he betrayeth himself by his speech. Who would ever extol a person upon hearing the neigh only of his steeds? Horses always neigh, whether walking or standing, the winds blow at all times; and Indra also always showereth rain. The roar of the clouds may frequently be heard. What hath Partha to do with these, and why is he to be praised for these?
+
+All this (on Drona's part), therefore, is due only to either the desire of doing good to Arjuna or to his wrath and hatred towards us. Preceptors are wise, and sinless, and very kind to all creatures. They, however, should never be consulted at times of peril.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदा च वायवो वान्ति नित्यं वर्षति वासवः।  
@@ -661,6 +745,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is in luxurious palaces, and assemblies and pleasure-gardens, that learned men, capable of making speeches, seem to be in their place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +795,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Performing many wonderful things, in the assembly, it is there that learned men find their place, or even there where sacrificial utensils and their proper placing and washing are needed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -761,6 +855,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In a knowledge of the lapses of others, in studying the characters of men, in the science of horses and elephants and cars, in treating the diseases of asses and camels and goats and sheeps and kine, in planning buildings and gateways, and in pointing out the defects of food and drink, the learned are truly in their own sphere.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पण्डितान् पृष्ठतः कृत्वा परेषां गुणवादिनः।  
@@ -780,6 +879,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Disregarding learned men that extol the heroism of the foe, make ye such arrangements that the foe may be destroyed. Placing the kine securely, array the troops in order of battle. Place guards in proper places so that we may fight the foe.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

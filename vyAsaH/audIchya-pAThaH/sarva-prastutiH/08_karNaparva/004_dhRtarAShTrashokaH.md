@@ -30,6 +30,11 @@ title_full = "004 धृतराष्ट्रका शोक और सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Hearing this intelligence, O monarch, Dhritarashtra the son of Ambika, feeling the acme of grief, regarded Suyodhana to be already dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा महाराज धृतराष्ट्रोऽम्बिकासुतः ।  
@@ -62,6 +67,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Exceedingly agitated, the king fell down on the Earth like an elephant deprived of its senses. When that foremost of the monarchs, greatly agitated, fell down on the Earth, loud wails were uttered, O best of the Bharatas, by the ladies (of the royal household). That noise was so loud that it seemed to fill the entire Earth. Immersed in a deep ocean of woe, the Bharata ladies, with hearts exceedingly agitated and scorched by grief, wept aloud.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Approaching the king, Gandhari, O bull of Bharata's race, and the other ladies of the household, all fell down on the earth, deprived of their senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानं च समासाद्य गान्धारी भरतर्षभ।  
@@ -148,6 +163,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Sanjaya, O king, began to comfort those ladies stricken with grief, bathed in tears, and reft of consciousness. Comforted (by Sanjaya), those ladies began to tremble repeatedly like a plantain grove shaken by the wind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +220,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vidura also, sprinkling that descendant of Kuru with water, began to comfort the puissant monarch who had knowledge only for his eye. Slowly restored to consciousness, and understanding that the ladies of the household were there, the king, O monarch, remained perfectly silent for some time like one reft of reason.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानं विदुरश्चापि प्रज्ञाचक्षुषमीश्वरम् ।  
@@ -245,6 +270,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having reflected then for some time, and repeatedly drawn long breaths, the king censured his own sons and applauded the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ध्यात्वा चिरं कालं निःश्वस्य च पुनः पुनः।  
@@ -265,6 +295,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Censuring also his own intelligence and that of Shakuni the son of Subala, the king, having reflected for a long time, began to tremble repeatedly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गर्हयंश्चात्मनो बुद्धिं शकुनेः सौबलस्य च।  
@@ -284,6 +319,13 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Controlling his mind once more, the king, with sufficient fortitude, questioned his charioteer Sanjaya the son of Gavalgana.
+
+"Dhritarashtra said, 'I have heard, O Sanjaya, all that thou hast said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +348,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hath my son Duryodhana, O Suta, who is ever desirous of victory, already gone to Yama's abode, despairing of success? Tell me truly, O Sanjaya, all this even if thou wilt have to repeat it!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +382,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana continued, "Thus addressed by the king, O Janamejaya, the Suta said unto him, 'The mighty car-warrior Vaikartana, O monarch, hath been slain with his sons and brothers, and other Suta warriors, all of whom were mighty bowmen ready to lay down their lives in battle!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तोऽब्रवीत् सूतो राजानं जनमेजय।  
@@ -361,6 +413,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duhshasana also hath been slain by the renowned son of Pandu. Indeed, his blood also hath been, from wrath, drunk by Bhimasena in battle!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

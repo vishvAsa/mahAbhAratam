@@ -53,6 +53,11 @@ title_full = "031 सहदेवके द्वारा दक्षिण �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"thus also Sahadeva, dismissed with affection by king Yudhisthira the just, marched towards the southern direction accompanied by a mighty host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव सहदेवोऽपि धर्मराजेन पूजितः।  
@@ -85,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Strong in strength, that mighty prince of the Kuru race, vanquishing completely at the outset the Surasenas, brought the king of Matsya under his sway.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शूरसेनान् कार्त्स्न्येन पूर्वमेवाजयत् प्रभुः।  
@@ -104,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the hero then, defeating Dantavakra, the mighty king of the Adhirajas and making him pay tribute, re-established him on his throne.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +148,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The prince then brought under his sway Sukumara and then king Sumitra, and he next vanquished the other Matsyas and then the Patacharas. Endued with great intelligence, the Kuru warrior then conquered soon enough the country of the Nishadas and also the high hill called Gosringa, and that lord of earth called Srenimat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुकुमारं वशे चक्रे सुमित्रं च नराधिपम्।  
@@ -150,6 +170,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 पटच्चरान् चोरदेशान् ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कारण्डमेयम् इत्यत्र चक्रपुरः चक्रवर्तिनां पट्टणानि । स्वयमेव शरणं न प्राप्तांश्चेन्नगराण्यपि बलात्प्रविश्य वशीचकारेत्यर्थः । चक्रवत्परितः सञ्चरतां चोराणां पुराणि च । मध्यमपदलोपी समासः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -159,6 +184,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And subjugating next the country called Navarashtra, the hero marched against Kuntibhoja, who with great willingness accepted the sway of the conquering hero.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +210,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And marching thence to the banks of the Charmanwati, the Kuru warrior met the son of king Jamvaka, who had, on account of old hostilities, been defeated before by Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्चर्मण्वतीकूले जम्भकस्यात्मजं नृपम् ।  
@@ -199,6 +234,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, the son of Jamvaka gave battle to Sahadeva. And Sahadeva defeating the prince marched towards the south.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +260,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty warrior then vanquished the Sekas and others, and exacted tributes from them and also various kinds of gems and wealth. Allying himself with the vanquished tribes the prince then marched towards the countries that lay on the banks of the Narmada.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +291,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And defeating there in battle the two heroic kings of Avanti, called Vinda and Anuvinda, supported by a mighty host, the mighty son of the twin gods exacted much wealth from them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +324,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After this the hero marched towards the town of Bhojakata, and there, O king of unfading glory, a fierce encounter took place between him and the king of that city for two whole days.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रत्नान्युपादाय पुरं भोजकटं ययौ।  
@@ -295,6 +350,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the son of Madri, vanquishing the invincible Bhismaka, then defeated in battle the king of Kosala and the ruler of the territories lying on the banks of the Venwa, as also the Kantarakas and the kings of the eastern Kosalas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +388,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The hero then defeating both the Natakeyas and the Heramvaks in battle, and subjugating the country of Marudha, reduced Munjagrama by sheer strength. And the son of Pandu then vanquished the mighty monarchs of the Nachinas and the Arvukas and the various forest king of that part of the country. Endued with great strength the hero then reduced to subjection king Vatadhipa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मारुधं च विनिर्जित्य रम्यग्राममथो बलात्।  
@@ -340,6 +405,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 महाबली पाण्डुनन्दन सहदेवने मारुध तथा रम्यग्रामको बलपूर्वक परास्त करके नाचीन, अर्बुक तथा समस्त वनेचर राजाओंको जीत लिया। तदनन्तर महाबली माद्रीकुमारने राजा वाताधिपको वशमें किया॥१४-१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महासेनोपमम् इत्यत्र ‘कार्तिकेयो महासेनः शरजन्मा षडाननः’ इत्यभिधानात् । षण्मुखोपमम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -349,6 +419,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And defeating in battle the Pulindas, the hero then marched southward. And the younger brother of Nakula then fought for one whole day with the king of Pandrya. The long-armed hero having vanquished that monarch marched further to the south.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +444,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 17–18)</summary>
+
+And then he beheld the celebrated caves of Kishkindhya and in that region fought for seven days with the monkey-kings Mainda and Dwivida.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +489,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 19–20)</summary>
+
+Those illustrious kings however, without being tired an the encounter, were gratified with Sahadeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +541,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And joyfully addressing the Kuru prince, they said,--'O tiger among the sons of Pandu, go hence, taking with the tribute from us all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रत्नान्युपादाय पुरीं माहिष्मतीं ययौ।  
@@ -480,6 +570,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the mission of the king Yudhishthira the just possessed of great intelligence, be accomplished without hindrance. And taking jewels and gems from them all, the hero marched towards the city of Mahishmati, and there that bull of men did battle with king Nila. The battle that took place between king Nila and the mighty Sahadeva the son of Pandu, that slayer of hostile heroes, was fierce and terrible. And the encounter was an exceedingly bloody one, and the life of the hero himself was exposed to great risk, for the god Agni himself assisted king Nila in that fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवः परवीरघ्नः सहदेवः प्रतापवान्।  
@@ -502,6 +597,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the cars, heroes, elephants, and the soldiers in their coats of mail of Sahadeva's army all appeared to be on fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथा हया नागाः पुरुषाः कवचानि च।  
@@ -521,6 +621,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 25–27)</summary>
+
+And beholding this the prince of the Kuru race became exceedingly anxious. And, O Janamejaya, at sight of this the hero could not resolve upon what he should do.
+
+Janamejaya said,--O regenerate one, why was it that the god Agni become hostile in battle unto Sahadeva, who was fighting simply for the accomplishment of a sacrifice (and therefore, for the gratification of Agni himself)?
+
+Vaisampayana said,--'It is said, O Janamejaya, that the god Agni while residing in Mahishmati, earned the reputation of a lover.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +701,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 पारदारिकः स्वेनानूढया अपि परकीयत्वात् परदारासक्तः गृहीतः विवशः ॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्र माहिष्मतीवास इत्यत्र पाणिग्रहणे साक्षिभूतेन तेन हव्यवाहेन पारदारिकः परदाराभिमर्शी तद्देशप्रभुः निगृहीतः निग्रहं प्रापितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -601,6 +715,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Nila had a daughter who was exceedingly beautiful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +741,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She used always to stay near the sacred fire of her father, causing it to blaze up with vigour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यजनैर्धूयमानोऽपि तावत् प्रज्वलते न सः।  
@@ -642,6 +766,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 30–31)</summary>
+
+And it so happened that king Nila's fire, even if fanned, would not blaze up till agitated by the gentle breath of that girl's fair lips. And it was said in King Nila's palace and in the house of all his subjects that the god Agni desired that beautiful girl for his bride.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भगवानग्निश्चकमे तां सुदर्शनाम्।  
@@ -656,6 +785,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 चकमे मानुषस्वरूपेण शब्दतः कामयामास । एवं सर्वेषामपि गृहे इत्युक्तं सर्वेषामिति तया च सः उपनीतः स्वीकृतः । नीलस्य राज्ञः अविदित इति शेषः ॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उपनीतः प्रसादितः ।
 </details>
 </details>
 
@@ -686,6 +820,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 चकमे तां वरारोहां कन्यामुत्पललोचनाम्।  
 तं तु राजा यथाशास्त्रमशासद्धार्मिकस्तदा॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तदा ब्राह्मणरूपेण इत्यत्र यदृच्छया आगतं योग्यायोग्यं च सर्वं स्वस्य सर्वभक्षकत्वात् ब्राह्मणरूपेण चरमाणः ‘चर गतिभक्षणयोः’ इति धातोः भक्षमाणः अग्निरासीत् । अशासत् शिक्षितवान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -695,6 +834,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 32–34)</summary>
+
+And it so happened that he was accepted by the girl herself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -748,6 +892,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 35–36)</summary>
+
+One day the deity assuming the form of a Brahmana, was happily enjoying the society of the fair one, when he was discovered by the king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरेणच्छन्दयामास तं नृपं स्विष्टकृत्तमः।  
@@ -768,6 +917,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 शोभनः सुतरां वा इष्टकृत् प्रियकृत् अतिशयेन स्विष्टकृत्तमः छन्दयामास प्रीणितवान् ॥३५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्विष्टकृत् सुष्ठु इष्टकृत् ।
 </details>
 </details>
 
@@ -799,6 +953,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the virtuous king thereupon ordered the Brahmana to be punished according to law.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां पुर्यां तदा चैव माहिष्मत्यां कुरूद्वह।  
@@ -824,6 +983,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this the illustrious deity flamed up in wrath. And beholding this, the king wondered much and bent his head low on the ground. And after some time the king bowing low bestowed the daughter of his upon the god Agni, disguised as a Brahmana. And the god Vibhabasu (Agni) accepting that fair-browed daughter of king Nila, became gracious unto that monarch. And Agni, the illustrious gratifier of all desires also asked the monarch to beg a boon of him. And the king begged that his troops might never be struck with panic while engaged in battle. And from that time, O king, those monarchs who from ignorance of this, desire to subjugate king Nila's city, are consumed by Hutasana (Agni). And from that time, O perpetuator of the Kuru race, the girls of the city of Mahishmati became rather unacceptable to others (as wives). And Agni by his boon granted them sexual liberty, so that the women of that town always roam about at will, each unbound to a particular husband.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमग्निर्वरं प्रादात् स्त्रीणामप्रतिवारणे ।  
@@ -845,6 +1009,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 अप्रतिवारणे प्रातिकूल्येन स्त्रीणां वारणं कर्तुं न शक्तः कश्चिद्भविष्यतीति वरः तदेवाह स्वैरिण्य इति भर्तुरन्यस्य वा शरीरे प्रविश्याग्निरेवास्माकं भोगं करोतीति निश्चयादित्यर्थः ॥३८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वैरिण्य इत्यत्र स्वैः स्वभर्तृभिरेव ईरणं प्रेरणं यासां ताः स्वैरिण्यः तथाविधा नार्यः प्रचरन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -854,6 +1023,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, from that time the monarchs (of other countries) forsake this city for fear of Agni.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -882,6 +1056,13 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the virtuous Sahadeva, beholding his troops afflicted with fear and surrounded by flames of fire, himself stood there immovable as a mountain. And purifying himself and touching water, the hero (Sahadeva) then addressed Agni, the god that sanctifieth everything, in these words,--
+
+'I bow unto thee, O thou whose track is always marked with smoke. These my exertions are all for thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्तु धर्मात्मा सैन्यं दृष्ट्वा भयार्दितम्।  
@@ -908,6 +1089,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou sanctifier of all, thou art the mouth of the gods and thou art Sacrifice personified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वदर्थोऽयं समारम्भः कृष्णवर्त्मन् नमोऽस्तु ते।  
@@ -927,6 +1113,11 @@ _सहदेव बोले—_ कृष्णवर्त्मन्! ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 42–43)</summary>
+
+Thou art called Pavaka because thou sanctifiest everything, and thou art Havyavahana, because thou carriest the clarified butter that is poured on thee. The Veda have sprung for ministering unto thee, and, therefore, thou art called Jataveda.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -968,6 +1159,11 @@ _सहदेव बोले—_ कृष्णवर्त्मन्! ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Chief of the gods as thou art, thou art called Chitrabhanu, Anala, Vibhavasu, Hutasana, Jvalana, Sikhi, Vaiswanara, Pingesa, Plavanga, Bhuritejah. Thou art he from whom Kumara (Kartikeya) had his origin; thou art holy; thou art called Rudragarva and Hiranyakrit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्वानरस्त्वं पिङ्गेशः प्लवङ्गो भूरितेजसः।  
@@ -987,6 +1183,11 @@ _सहदेव बोले—_ कृष्णवर्त्मन्! ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 45–46)</summary>
+
+Let thee, O Agni, grant me energy, let Vayu grant me life, let Earth grant me nourishment and strength, and let Water grant me prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1033,6 +1234,11 @@ _सहदेव बोले—_ कृष्णवर्त्मन्! ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 47–49)</summary>
+
+O Agni, thou who art the first cause of the waters, thou who art of great purity, thou for ministering unto whom the Vedas have sprung, thou who art the foremost of the deities, thou who art their mouth, O purify me by thy truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1116,6 +1322,11 @@ _सहदेव बोले—_ कृष्णवर्त्मन्! ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 50–52)</summary>
+
+Rishis and Brahmanas, Deities and Asuras pour clarified butter every day, according to the ordinance into thee during sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं मन्त्रमाग्नेयं पठन् यो जुहुयाद् विभुम्।  
@@ -1198,6 +1409,15 @@ _सहदेव बोले—_ हव्यवाहन! आपको यज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the rays of truth emanating from thee, while thou exhibitest thyself in those sacrifices, purify me. Smoke-bannered as thou art and possessed of flames, thou great purifier from all sins born of Vayu and ever present as thou art in all creatures, O purify me by the rays of thy truth. Having cleansed myself thus cheerfully, O exalted one, do I pray unto thee. O Agni, grant me now contentment and prosperity, and knowledge and gladness.
+
+Vaisampayana continued.--'He that will pour clarified butter into Agni reciting these mantras, will ever be blessed with prosperity, and having his soul under complete control will also be cleansed from all his sins.
+
+"Sahadeva, addressing Agni again, said,--'O carrier of the sacrificial libations, it behoveth thee not to obstruct a sacrifice!' Having said this, that tiger among men--the son of Madri--spreading some kusa grass on earth sat down in expectation of the (approaching) fire and in front of those terrified and anxious troops of his. And Agni, too, like the ocean that never transgresseth its continents, did not pass over his head. On the other hand approaching Sahadeva quietly and addressing that prince of the Kuru race, Agni that god of men gave him every assurance and said,--'O thou of the Kuru race, rise up from this posture. O rise up, I was only trying thee. I know all thy purpose, as also those of the son of Dharma (Yudhisthira).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैनमत्यगाद् वह्निर्वेलामिव महोदधिः।  
@@ -1235,6 +1455,11 @@ _सहदेव बोले—_ हव्यवाहन! आपको यज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O best of the Bharata race, as long as there is a descendant of king Nila's line, so long should this town be protected by me. I will, however O son of Pandu, gratify the desires of thy heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया तु रक्षितव्येयं पुरी भरतसत्तम।  
@@ -1269,6 +1494,11 @@ _सहदेव बोले—_ हव्यवाहन! आपको यज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at these words of Agni, O bull of the Bharata race, the son of Madri rose up with a cheerful heart, and joining his hands and bending his head worshipped that god of fire, sanctifier of all beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्थाय हृष्टात्मा प्राञ्जलिः शिरसा नतः।  
@@ -1289,6 +1519,11 @@ _सहदेव बोले—_ हव्यवाहन! आपको यज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at last, after Agni had disappeared, king Nila came there, and at the command of that deity, worshipped with due rites Sahadeva, that tiger among men--that master of battle. And Sahadeva accepted that worship and made him pay tribute.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1317,6 +1552,11 @@ _सहदेव बोले—_ हव्यवाहन! आपको यज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having brought king Nila under his sway thus, the victorious son of Madri then went further towards the south.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य च तां पूजां करे च विनिवेश्य च॥५९॥  
@@ -1344,6 +1584,11 @@ _सहदेव बोले—_ हव्यवाहन! आपको यज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The long-armed hero then brought the king of Tripura of immeasurable energy under his sway. And next turning his forces against the Paurava kingdom, he vanquished and reduced to subjection the monarch thereof. And the prince, after this, with great efforts brought Akriti, the king of Saurashtra and preceptor of the Kausikas under his sway.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1378,6 +1623,11 @@ _सहदेव बोले—_ हव्यवाहन! आपको यज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The virtuous prince, while staying in the kingdom of Saurashtra sent an ambassador unto king Rukmin of Bhishmaka within the territories of Bhojakata, who, rich in possessions and intelligence, was the friend of Indra himself. And the monarch along with his son, remembering their relationship with Krishna, cheerfully accepted, O king, the sway of the son of Pandu. And the master of battle then, having exacted jewels and wealth from king Rukmin, marched further to the south.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1414,6 +1664,11 @@ _सहदेव बोले—_ हव्यवाहन! आपको यज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 65–67)</summary>
+
+And, endued with great energy and great strength, the hero then, reduced to subjection, Surparaka and Talakata, and the Dandakas also. The Kuru warrior then vanquished and brought under his subjection numberless kings of the Mlechchha tribe living on the sea coast, and the Nishadas and the cannibals and even the Karnapravarnas, and those tribes also called the Kalamukhas who were a cross between human beings and Rakshasas, and the whole of the Cole mountains, and also Surabhipatna, and the island called the Copper island, and the mountain called Ramaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1475,6 +1730,11 @@ _सहदेव बोले—_ हव्यवाहन! आपको यज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The high-souled warrior, having brought under subjection king Timingila, conquered a wild tribe known by the name of the Kerakas who were men with one leg. The son of Pandu also conquered the town of Sanjayanti and the country of the Pashandas and the Karahatakas by means of his messengers alone, and made all of them pay tributes to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्स्नं कोलगिरिं चैव सुरभीपत्तनं तथा।  
@@ -1510,6 +1770,11 @@ _सहदेव बोले—_ हव्यवाहन! आपको यज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The hero brought under his subjection and exacted tributes from the Paundrayas and the Dravidas along with the Udrakeralas and the Andhras and the Talavanas, the Kalingas and the Ushtrakarnikas, and also the delightful city of Atavi and that of the Yavanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1683,6 +1948,11 @@ _सहदेव बोले—_ हव्यवाहन! आपको यज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 66–88)</summary>
+
+And, O king of kings, that slayer of all foes, the virtuous and intelligent son of Madri having arrived at the sea-shore, then despatched with great assurance messengers unto the illustrious Vibhishana, the grandson of Pulastya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1889,6 +2159,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजेन्द्र! तत्पश्चात् दक्षिणतटपर पहुँचकर घटोत्कचने लंकापुरी देखी, जो स्वर्गके समान सुन्दर थी।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भृगुकच्छान्तत इत्यत्र ‘प्रपातस्त्वतटो भृगुः’ इत्यभिधानात् भृगोः सह्याचलदाक्षिणात्यशृङ्गस्य समीपस्थं कच्छं दक्षिणसमुद्रतीरं तस्य अन्ततः अवसाने ।
 </details>
 </details>
 
@@ -2189,6 +2464,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 89–107)</summary>
+
+And the monarch willingly accepted the sway of the son of Pandu, for that intelligent and exalted king regarded it all as the act of Time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2604,6 +2884,11 @@ _घटोत्कच बोला—_ महाराज! चन्द्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 108–133)</summary>
+
+And he sent unto the son of Pandu diverse kinds of jewels and gems, and sandal and also wood, and many celestial ornaments, and much costly apparel, and many valuable pearls.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3036,6 +3321,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 स चास्य प्रतिजग्राह शासनं प्रीतिपूर्वकम्।  
 तच्च कृष्णकृतं धीमानभ्यमन्यत स प्रभुः॥७४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तच्च कालधृतम् इत्यत्र कालं बहुकालमारभ्य धृतं करिष्यामीति मनसोऽवधृतं तत् धर्मराजस्य शासनम् ।  
+तच्च कालकृतम् इत्यत्र कालकृतमङ्गीकृतम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3153,6 +3444,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the intelligent Sahadeva, accepting them all, returned to his own kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3374,6 +3670,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 144–146)</summary>
+
+"Thus it was, O king, that slayer of all foes, having vanquished by conciliation and war numerous kings and having also made them pay tribute, came back to his own city.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (रत्नभारमुपादाय ययौ सह निशाचरैः।  
@@ -3435,6 +3736,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The bull of the Bharata race, having presented the whole of that wealth unto king Yudhisthira the just regarded himself, O Janamejaya, as crowned with success and continued to live happily."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

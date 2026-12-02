@@ -40,6 +40,11 @@ title = "05 यत्साङ्ख्यैः प्राप्यते"
 
 5.5 The fruit in the form of the vision of the self which is attained by the Sankhyans (i.e.) Jnana Yogins, the same is attained alone by those who are Karma Yogins. He alone is wise who sees that Sankhya and the Yoga are one and the same because of their having the same result. Sri Krsna points out, if the aforesaid is the case, wherein the difference between them lies.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The place that is gained by the Sāṅkhyas, is gained by the Yogīs as well. 'He sees, who sees that Sāṅkhya and Yoga are but one.'
+</details>
 </details>
 
 </div>
@@ -167,6 +172,7 @@ it lead to that; The answer is:
 भविष्यतीति।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 यदिति। सांख्यम् आत्मतत्त्वज्ञानम् , तद् येषामस्ति ते सांख्याः ज्ञानिनः। ज्ञानस्य च वेदान्तश्रवणाद्यधीनत्वात् , तत्र च संन्यासिनामेवाधिकारादाह—संन्यासिन\[सिभिः\] इति। योगः समत्वादिलक्षणः एषामस्तीति योगिनः। अर्शआद्यजन्तौ द्वावपि शब्दौ। 
@@ -178,6 +184,24 @@ it lead to that; The answer is:
 अत्रायं विवेकः— संन्यासयोगौ पारमार्थिकापारमार्थिकत्वभेदेन प्रत्येकं द्विविधौ। आत्मवित्कर्तृकः पारमार्थिकसंन्यासः, अनात्मवित्कर्तृकस्त्वन्यः। आत्मवित्कर्तृको लोकसंग्रहार्थः पारमार्थिको योगः, अनात्मवित्कर्तृकश्चित्तशुद्ध्यर्थस्त्वन्यः। तत्र यः पारमार्थिकः संन्यासः स पारमार्थिकयोगान्न भिद्यते, संन्यासिन इव योगिनोऽपि कर्तृत्वाद्यभिमानराहित्येन तत्कर्मणोऽकर्म- त्वस्योक्तत्वात्। अनात्मवित्कर्तृकृतौ संन्यासयोगौ च न भिद्येते, उभयोरनुष्ठात्रोः कर्तृत्वाद्यभिमानस्य सत्त्वाद्, यज्ञादीनामिव यमादीनामपि कर्मत्वाच्च। अत एव कर्मयोगेऽस्यान्तर्भावः समाधियोगस्य केवलसंन्यासिविषयस्येति। यद्वा पारमार्थिको ज्ञानहीनश्चेति संन्यासो द्विविधः। समत्वादिबुद्धियुक्तः केवलश्चेति कर्मयोगो द्विविधः। तत्र पारमार्थिकसंन्यासः सांख्यम् , समत्वादिबुद्धियुक्तः कर्मयोगः परमार्थयोग इति॥५॥
 
 [[२७५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That state which is reached by Sânkhyas is reached by Yogins also. He sees, who sees Sânkhya and Yoga as one.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यदिति । सांख्यं परं ब्रह्म तदात्मत्वेन ये विदुस्ते सांख्यास्तैः सांख्यैर्ब्रह्मनिष्ठैर्यतिभिर्यत्स्थानं सदैकरूपेणैव तिष्ठति न क्वचित्किंचिदपि विकरोतीति स्थानं स्वरूपं केवलभावात्मकं प्राप्यते स्वात्मनावगम्यते । योगैः फलाभिसंधिवर्जितमीश्वरप्रीत्यै क्रियमाणं वैदिकं कर्म मोक्षोपायत्वाद्योग इत्युच्यते, स योगो येषामस्ति ते योगाः । मतुबर्थेऽच्प्रत्ययोऽत्र द्रष्टव्यः । तैर्योगैः कर्मनिष्ठैरपि तदेव स्थानं मोक्षाख्यं गम्यते । निरन्तरं श्रद्धया समनुष्ठीयमानकर्मसंभावितचित्तशुद्धिजन्यज्ञानतद्योगप्राप्त्या तैरपि स्वात्मत्वेनावगन्तुं शक्यत इत्यर्थः । ऽएष पन्था एतत्कर्मैतद्ब्रह्मऽ इति श्रवणाद्यतः सांख्ययोगयोः फलैकत्वं प्रमाणसिद्धं ततः सांख्यं ज्ञानयोगं योगं कर्मयोगं चैकं यः पश्यति द्वयोरप्येकस्यैव मोक्षस्य फलत्वान्मोक्षसाधनयोस्तयोरप्येकत्वमेकार्थकत्वं यः पश्यति स पश्यति । स एव सम्यग्दर्शी न त्वन्य इत्यर्थः ।  
+यस्मात् संन्यासकर्मयोगयोर्मोक्षैकफलकत्वं प्रदर्शितन्यायेन सिद्धं तस्मादपक्वान्तःकरणेन मोक्षार्थिना कर्मैव कर्तव्यं नतु संन्यासः, अपक्वान्तरात्मनः संन्यासो दुर्घट इत्युपदिशन् कर्मणा मृदितकषायस्य तु कर्तव्यत्वेन संन्यासमुपदिशति-  
+पूर्वे पञ्चमाध्यायान्ते ऽस्पर्शाकृत्वा वहिर्वाह्यान्ऽ इत्यादिश्लोकत्रयेण यतेरात्मविदः श्रवणादिजन्यज्ञानस्याप्रतिबद्धत्वसिद्धयेऽवश्यकरणीयं ध्यानयोगं सूचयित्वेदानीं तस्यैव ध्यानयोगस्य बहिरङ्गान्तरङ्गसाधनान्यधिकारिणं तल्लक्षणं तत्फलं च निरूपयितुं षष्ठोऽध्याय आरभ्यते । तत्रादौ श्रवणादिभिः संभाव्यमानज्ञानोत्पत्तेः परमकारणं चित्तशुद्धिस्तस्यां सत्यामेव श्रवणं मननं निदिध्यासनं तज्जन्यज्ञानं च सिध्यति । सत्त्वशुद्धेः कारणं तु कर्मयोग एव । श्रवणादेस्तज्जन्यज्ञानस्य च यमादिवद्वहिरङ्गं बलवत्तरं । तस्मिन्सत्येव सत्त्वशुद्धिस्तस्याः श्रवणादि सकार्यं सिंध्यति । अतो मुमुक्षोरवश्यं वैदिकं कर्म नियमेन श्रद्धया चेश्वरभक्त्या च कर्तव्यमिति सूचयितुं कर्मयोगिनं तदीयकर्मयोगं च स्तोतुं श्रीभगवानुवाच —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदति । सर्वकर्मसंन्यास लक्षणज्ञाननिष्ठैः सांख्यैः यन्मोक्षाख्यं स्थानं प्रकर्षेणावाप्यते तदेव स्थानं मोक्षाख्यमीश्वराराधनलक्षण निष्कामकर्मानुष्ठातारो ये ते योगिनः, तैः योगिभिः सर्वकर्मसंन्यास लक्षणज्ञानद्वारा गम्यते ज्ञानपूर्वकसंन्याससमत्वबुद्धिविशिष्टयोगयोरेवं फलैकत्वादेकमैक्यं यः पश्यति स एव पश्यति । न च संन्यासकर्मयोगावजुनेन पृष्टौ, तस्योत्तरं सांख्ययोगावित्यप्रकृतं कथमुक्तमिति वाच्यम् । तावेव सांख्ययोगाविति शब्दान्तरेण प्रतिपादिताविति तत्रैव व्याख्यातत्वात् नाप्रकृतप्रक्रियाऽवकाशैत्यर्थः । सर्वकर्मसंन्यास लक्षणब्रह्मात्मनिष्ठाऽऽत्मकः सांख्ययोगः साक्षान्मोक्षसाधनं निष्कामकर्मानुष्ठानलक्षणः कर्मयोगस्तु चित्तशुद्ध्यनन्तरभाविज्ञानद्वारा मोक्षसाधनमिति सर्ववेदान्तसंमतत्वाद्यथोक्तकर्मयोगात् यथोक्तकर्मसंन्यास एव श्रेयानित्यर्थः ।  
+अन्वयव्यतिरेकाभ्यामीश्वराराधनलक्षण निष्कामकर्मयोगस्य पारमार्थिकसर्वकर्मसंन्यास लक्षणसांख्यबुद्ध्युपायत्वं स्फुटयति--
 </details>
 </details>
 
@@ -211,6 +235,13 @@ it lead to that; The answer is:
 च योगस्य ज्ञानसाधनत्वं सिद्धमित्यर्थः। अत्रयोगिभिः इति वदता योगशब्दो
 धर्मिणामुपलक्षकोऽयं आद्यजन्तो वेति सूचितम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+What goal is reached by those that have obtained wisdom is attained to even by those that follow Yoga. He (indeed) sees (the truth) who sees the courses of Sankhya and Yoga to be one.
+
+Because the place to be reached by the Sankhyas is gained by those that follow Yoga; therefore Sankhya and Yoga are (to be united in) one; he who perceives (this) perceives (the truth).
+</details>
 </details>
 
 </div>
@@ -226,6 +257,23 @@ it lead to that; The answer is:
 <details><summary>शङ्करनारायणः</summary>
 
 5.4-5 Samkhya-Yogau etc. Yat samkhyaih etc. There is nothing to differentiate as 'This is path of knowledge' \[and\] 'This is Yoga'. Indeed both these are ever inter-connected. Knowledge is not without Yoga; and Yoga also is not without knowledge. Hence the identity of these two.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यत्साङ्ख्यैः प्राप्यते स्थानं तद्योगैरनुगम्यते ।  
+एकं साङ्ख्यं च योगं च यः पश्यति स पश्यति ॥ ५ ॥
+
+साङ्ख्येन ज्ञानेन संबद्धाः पुरुषा लक्षणया साङ्ख्या  
+इति उक्ताः; तद्वत् योगसंबन्धात् योगाः । तैरेवंविधैः  
+साङ्ख्यैर्यथोक्तज्ञानवद्भिः यत् स्थानं विश्रान्तिपदं प्राप्यते  
+निरुत्तरोपेयतया समाश्रियेत्, तत् एव योगैरनुगम्यते पश्चात्कालतया  
+स्वीक्रियते । ज्ञानपूर्वत्वादनुष्ठानस्य यत् सांखैः प्राप्यते,  
+तद्योगैरनुगम्यते इत्युक्तं; न पुनः कैवल्यलक्षणिकफलसंपादने  
+तुल्यहेतुत्वात् तयोर्भेदोऽस्ति । ततः साङ्ख्यं योगं चैकमेव यः  
+पश्यति जानाति स एव पश्यति तस्यैव सज्ज्ञानात्मिका दर्शनशक्तिः, नतु  
+यो ज्ञानेन केवलेनैव मोक्षः, कर्मयोगेन सर्वेण अपि बन्ध इति पश्यति  
+॥ ५ ॥
 </details>
 </details>
 
@@ -305,6 +353,16 @@ place; तत् that; योगैः by the Yogis (Karma Yogis); अपि als
 sees.Commentary Those who have renounced the world and are treading the path of Jnana Yoga or Vedanta are the Sankhyas. Through Sravana (hearing of the Srutis or Vedantic texts); Manana (reflection on what is heard)
 and Nididhyasana (constant and profound meditation) they attain to Moksha or Kaivalya directly. Karma Yogis who do selfless service; who perform their duties without expectation of the fruits and who dedicate their actions as offerings unto the Lord also reach the same state as is attained by Sankhyas indirectly through the purification of their heart and renunciation and the conseent dawn of the knowledge of the Self.
 That man who sees that Sankhya and Yoga are one; as leading to the same result; sees rightly. (Cf.XIII.24;25V.2)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That status which is attained by men of knowledge is also attained by men of (selfless) action; he sees (truly) who sees the way of knowledge and that of (selfless) action as one.
+</details>
+
+<details><summary>Telang</summary>
+
+The seat which the sânkhyas obtain is reached by the yogas also. He sees (truly), who sees the sânkhya and yoga as one.
 </details>
 </details>
 

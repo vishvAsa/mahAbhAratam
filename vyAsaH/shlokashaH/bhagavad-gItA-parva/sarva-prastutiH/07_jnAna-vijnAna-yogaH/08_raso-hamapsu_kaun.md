@@ -42,6 +42,11 @@ title = "08 रसोऽहमप्सु कौन्तेय"
 
 7.8 - 7.11 All these entities with their peculiar characteristic are born from Me alone. They depend on Me; inasmuch as they constitute My body, they exist in Me alone. Thus I alone exist while all of them are only My modes.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The sapidity in water, Kaunteya! footnote{Matronymic for Arjuna.} I am; I am the light of the moon and the sun; (I), the Praṇavafootnote{The mystic symbol of Divinity and the technical name of AUM, consisting of three and a half instants; tymologically, pra= excessively, and ṇau= to laud; that by which God is belauded and meditated on.} in all the Vedas, (I); the sound in space; (I), the masculinity in men.'
+</details>
 </details>
 
 </div>
@@ -144,6 +149,7 @@ such.
 श्रौतैर्दुन्दुभ्यादिदृष्टान्तैरिति सर्वत्र द्रष्टव्यम्।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 रस इति। ननु सर्वं जगत् त्वय्येव कुतः प्रोतम्? किन्तु तत्कारणे\[तत्तत्कारणे\] तत्तत्कार्यं प्रोतम् , यथा मृदि घटः, तन्तुषु पटश्चेति शङ्कायां तत्तद्धर्मविशिष्टे मय्येव तत्तत्कार्यं प्रोतमित्याह`—`रस इति। शब्दादिपञ्चतन्मात्रेभ्यः खादिपञ्चभूतोत्पत्तिश्रवणात् स्वकारणेषु शब्दादिषु खादिभूतानि प्रोतानि। तानि च कारणभूतानि शब्दादिवस्तून्यहमेव, मज्जन्यत्वेन तेषां मदात्मकत्वात् , यथा घटः पृथिवीजन्यत्वात् पृथिव्यात्मकः। 
@@ -151,6 +157,22 @@ such.
 हे कौन्तेय! अहमप्सु रसोऽस्मि, खे शब्दोऽस्मि, पृथिव्यां पुण्यो गन्धोऽस्मि, विभावसौ तेजोऽस्मि। अनुक्तमपि वायौ स्पर्शोऽस्मीतीह ज्ञातव्यम्। कोऽसौ रसः? अत आह`—`अपां यः सार इति। सारः स्थिरांशः, कार्यस्य कारणं स्थिरांशः। यथा घटस्य मृत्तिका, कुण्डलस्य कनकम् , तथाऽपां रसः सारः। एवं खादीनामपि शब्दादयः सारा इत्यूह्यम्। रसभूत इति। मायया रसाकारेण परिणते इत्यर्थः। मयि आत्मनीत्यर्थः। प्रभा चन्द्रिका, आतपश्च। चन्द्रिकारूपमातपरूपं च यत्तेजोऽस्ति शशिसूर्ययोस्तदहमेवेत्यर्थः। ‘यदादित्यगतं तेजो जगद्भासयतेऽखिलम्। यच्चन्द्रमसि यच्चाग्नौ तत्तेजो विद्धि मामकम्॥’ इति वक्ष्यमाणत्वात्। तेजोऽतिरेकेण चन्द्रसूर्यरूपकार्याभावाच्चन्द्रसूर्यस्थिरांशस्तेज एवेत्यर्थः। एवमग्नेरपि। ओङ्कारस्य सर्ववेदादित्वात् स ओङ्कारोऽहमेव। पुरुषस्य भाव इति। वीर्यमिति यावत्। निर्वीर्यस्य क्लीबत्वात् पुंस्त्वहेतुर्वीर्यमेव। कारणभूते च वीर्ये कार्यभूताः पुरुषाः देहशब्दवाच्याः प्रोताः वीर्यमयत्वाद् देहानाम्। यद्यप्यत्र पुरुषशब्दः पुरुषदेहपरः, तथापि स्त्र्यादिदेहानामपि वीर्यकार्यत्वाविशेषाद् देहमात्रपरः। मूले तु — नृषु मनुष्येषु , पुरुषेष्विति यावत् , स्त्रीनपुंसकयोर्वीर्याभावात् , यत् पौरुषं वीर्यमस्ति स्थिरांशभूतं, तदहमस्मीत्यर्थः॥८॥
 
 [[३७४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I am the sapidity in water, O son of Kuntî. I am the light in the moon and the sun. I am the syllable Om in all the Vedas, sound in ether, humanity in men.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+रसोऽहमिति । अहमप्सु रसोऽस्मि रसरूपेण तिष्ठाम्यतो रसात्मके मयि स्वकारणे आपः प्रोता मदात्मना मदेकसत्ताः सन्त्यो मयि तिष्ठन्ति । मृत्कार्यस्य घटस्य मृदात्मना मृद्यवस्थानं प्रत्यक्षसिद्धं तद्वन्नतु पृथग्विद्यन्त इत्यर्थः । तथा शशिसूर्ययोरहं प्रभास्मि तत्कारणप्रभारूपेण तयोस्तिष्ठामि । ततस्तदात्मके स्वकारणे मयि तौ प्रोतौ मदेकसत्ताकौ भूत्वा तौ मदात्मना मय्येव विद्येते नतु मत्तः पृथगित्यर्थः । सर्ववेदेषु ऋगादिष्वहं प्रणवोऽस्मि ओंकाररूपेण तिष्ठामि । प्रणवात्मके मयि स्वकारणे सर्वे वेदाः प्रोता मदेकसत्ताका भूत्वा मयि प्रणवे तिष्ठन्तीत्यर्थः । खे व्योम्न्यहं शब्दोऽस्मि तत्कारणशब्दरूपेण तिष्ठामि । तदात्मके मयि स्वकारणे खं प्रोतं ततो मदेकसत्ताकं सत् मदात्मना मयि तिष्ठति । नृषु पुरुषेष्वहं पौरुषमस्मि अहं पौरुषं पुरुषभावः पुंलक्षणं येनायं पुमानिति ज्ञायते तदात्मके मयि पुरुषाः प्रोताः मदेकसत्तया मदभिन्नाः सन्तो मयि तिष्ठन्तीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+रस इति । हे कौन्तेय ! अप्सु रसो ऽहम्; रसरूपे मय्यापः प्रोताः, रसरूपया विभूत्या ऽप्सु स्थितो ऽस्मीत्यर्थः ; रसाश्रयत्वादपाम् । एवं सर्वत्र द्रष्टव्यम् । शशिसूर्ययोः प्रभा ऽस्मि ; सर्वप्रकाशकत्वेन प्रभारूपेण मयि शशिसूर्ययोः प्रोतत्त्वात् । तथा सर्ववेदेषु सारभूतः प्रणवो ऽस्मि ; प्रणवार्थरूपे मयि सर्ववेदानां प्रोतत्वात् । तथा खे आकाशे सारभूतः शब्दो ऽस्मि ; शब्दतन्मात्रे मयि खस्य प्रोतत्वात् । तथा नृषु पुरुषेषु पौरुषं पुंभावो ऽस्मि ; पौरुषे सर्वोद्यमरूपे मयि पुरुषाणां प्रोतत्वात् ।  
+गन्धतेजोजनतपांस्यहमेवेत्याह-
 </details>
 </details>
 
@@ -281,6 +303,11 @@ such.
 तदुपजीवनेन स्थित्यभावः। कुत एतत् इत्यत आह **उक्तं चे**ति। न केवलं
 मुक्तविरोधादिति चार्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In water I am the essence, O Kunti's son; in the sun and moon I am the lustre; in all the Vedas I am the sacred syllable; in Ether I am the sound and in men I am manliness.
+</details>
 </details>
 
 </div>
@@ -296,6 +323,12 @@ such.
 <details><summary>शङ्करनारायणः</summary>
 
 7.8 Raso 'ham apsu etc. I am that \[basic\] taste which has not yet devolped as to have the classification of sweetness and so on, and which is being tasted in all waters. Similarly, the light : That \[light\] which is devoid of gentleness and fierceness etc. (The sound that exist\] in the ether in the sky. The sound that etc. Here the emphasis is on all sounds, as they are attributes of the ether. Or, the passage denotes that empty basic sound which, being exclusively an attribute of th ether; which does not depend on any other external cuases like union and partition \[of some objects\]; which exists in the ether within the cave of the Brahman; which is ite intelligible to the groups of Yogins with attentive heart (mind); which bears the name Anahata; and which pervades the entire groups of the Vedas - that sound represents the Absolute. Manly vigour ; that lusture by means of which one is identified as a man throughout the earth.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+रसोऽहमप्सु कौन्तेय प्रकाशः शशिसूर्ययोः ।  
+प्रणवः सर्ववेदेषु शब्दः खे पौरुषं नृषु ॥ ८ ॥
 </details>
 </details>
 
@@ -390,6 +423,16 @@ and manhood in men.
 7.8 रसः sapidity; अहम् I; अप्सु in water; कौन्तेय O Kaunteya (son of Kunti); प्रभा light; अस्मि am (I); शशिसूर्ययोः in the moon and the sun;
 प्रणवः the syllable Om; सर्ववेदेषु in all the Vedas; शब्दः sound; खे in ether; पौरुषम् virility; नृषु in men.Commentary In Me all beings and the whole world are woven as a cloth in the warp. In Me as sapidity the water is woven in Me as light; the sun and the moon are woven in Me as the sacred syllable Om all the Vedas are woven in Me as virility all men are woven.The manifestations of the Lord are described in the verses 8;
 9; 10 and 11. (Cf.XV.12)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am, O son of Kuntī, sapidity in water, lustre in the moon and the sun, the syllable Om in all the Vedas, sound in ether and enterprise in man.
+</details>
+
+<details><summary>Telang</summary>
+
+I am the taste in water, O son of Kuntî! I am the light of the sun and moon.
 </details>
 </details>
 

@@ -129,6 +129,13 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+
+"The Brahmana continued, 'King Drupada (after this), distressed at heart, wandered among many asylums of Brahmanas in search of superior Brahmanas well-skilled in sacrificial rites. Overwhelmed with grief and eagerly yearning for children, the king always said, 'Oh, I have no offspring surpassing all in accomplishments.' And the monarch, from great despondency, always said 'Oh, fie on those children that I have and on my relatives!' And ever thinking of revenging himself on Drona, the monarch sighed incessantly. And that best of kings, O Bharata, even after much deliberation, saw no way of overcoming, by his Kshatriya might, the prowess and discipline and training and accomplishment of Drona. Wandering along the banks of the Yamuna and the Ganga, the monarch once came upon a sacred asylum of Brahmanas. There was in that asylum no Brahmana who was not a Snataka, no one who was not of rigid vows, and none who was not virtuous to a high degree.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभावं विनयं शिक्षां द्रोणस्य चरितानि च।  
@@ -158,6 +165,11 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king saw there two Brahmana sages named Yaja and Upayaja, both of rigid vows and souls under complete control and belonging to the most superior order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव च महाभागः सोऽपश्यत् संशितव्रतौ।  
@@ -182,6 +194,11 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They were both devoted to the study of the ancient institutes and sprung from the race of Kasyapa. And those best of Brahmanas were well-able to help the king in the attainment of his object. The king then, with great assiduity and singleness of purpose, began to court this pair of excellent Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +231,11 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ascertaining the superior accomplishments of the younger of the two the king courted in private Upayaja of rigid vows, by the offer of every desirable acquisition.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +307,13 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Employed in paying homage to the feet of Upayaja, always addressing in sweet words and offering him every object of human desire, Drupada, after worshipping that Brahmana, addressed him (one day), saying, 'O Upayaja, O Brahmana, if thou, performest those sacrificial rites by (virtue of) which I may obtain a son who may slay Drona, I promise thee ten thousand kine, or whatever else may be agreeable to thee, O first of Brahmanas, truly am I ready to make gifts to thee.' Thus addressed by the king, the Rishi replied, saying, 'I cannot (perform such rites).' But Drupada without accepting this reply as final, once more began to serve and pay homage unto that Brahmana. Then, after the expiration of a year, Upayaja, that first of Brahmanas, O monarch, addressing Drupada in sweet tone, said, 'My elder brother (Yaja), one day, while wandering through the deep woods, took up a fruit that had fallen upon a spot the purity of which he cared not to enquire about. I was following him (at the time) and observed this unworthy act of his. Indeed, he entertains no scruples in accepting things impure. In accepting that (particular) fruit he saw not any impropriety of sinful nature: Indeed, he who observeth not purity (in one instance) is not very likely to observe it in the other instances.
+
+When he lived in the house of his preceptor, employed in studying the institutes, he always used to eat (impure) remnants of other people's feasts. He always speaks approvingly of food and entertains no dislike for anything. Arguing from these, I believe that my brother covets earthy acquisitions. Therefore, O king, go unto him; he will perform spiritual offices for thee.' Hearing these words of Upayaja, king Drupada, though entertaining a low opinion of Yaja, nevertheless went to his abode. Worshipping Yaja who was (still) worthy of homage, Drupada said unto him, 'O master, perform thou spiritual offices for me and I will give thee eighty thousand kine!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +423,11 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Enmity with Drona burneth my heart; it behoveth thee therefore to cool that heart of mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वै गच्छस्व नृपते स त्वां संयाजयिष्यति।  
@@ -428,6 +462,11 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Foremost of those conversant with the Vedas, Drona is also skilled in the Brahma weapon and for this, Drona hath overcome me in a contest arising from (impaired) friendship.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +517,13 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Gifted with great intelligence, the son of Bharadwaja is (now) the chief preceptor of the Kurus. There is no Kshatriya in this world superior to him. His bow is full six cubits long and looks formidable, and his shafts are capable of slaying every living being. That great bowman, the high-souled son of Bharadwaja, habited as a Brahmana, is destroying the Kshatriya power all over the earth. Indeed, he is like a second Jamadagnya intended for the extermination of the Kshatriya race. There is no man on earth who can overcome the terrible force of his weapons.
+
+Like a blazing fire fed with clarified butter, Drona, possessed of Brahma might and uniting it with Kshatriya might, consumeth every antagonist in battle. But (thy) Brahma force is greater in itself than (Drona's) Brahma force united with Kshatriya might. Therefore, as I am inferior (to Drona) in consequence of my possession of Kshatriya might alone, I solicit the aid of thy Brahma force, having obtained thee so superior to Drona in knowledge of Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +719,11 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Yaja, perform that sacrifice by means of which I may obtain a son invincible in battle and capable of slaying Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुर्वर्थ इति चाकाममुपयाजमचोदयत् ।  
@@ -727,6 +778,11 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ready am I to give thee ten thousand kine.' Hearing these words of Drupada, Yaja said, 'So be it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भारद्वाजस्य हन्तारं सोऽभिसंधाय भूपतिः।  
@@ -752,6 +808,11 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yaja then began to recollect the various ceremonies appertaining to the particular sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -826,6 +887,13 @@ _रानी बोली—_ ब्रह्मन्! अभी मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And knowing the affair to be a very grave one, he asked the assistance of Upayaja who coveted nothing. Then Yaja promised to perform the sacrifice for the destruction of Drona. Then the great ascetic Upayaja spoke unto king Drupada of everything required for the grand sacrifice (by aid of fire) from which the king was to obtain offspring. And he said, 'O king, a child shall be born unto thee, endued, as thou desirest, with great prowess, great energy, and great strength.'
+
+"The Brahmana continued, 'Then king Drupada, impelled by the desire of obtaining a son who was to slay Drona, began, for the success of his wish, to make the necessary preparations. (And when everything was complete) Yaja, after having poured libations of clarified butter on the sacrificial fire, commanded Drupada's queen, saying, 'Come hither, O queen, O daughter-in-law of Prishata! A son and a daughter have arrived for thee!' Hearing this, the queen said, 'O Brahmana, my mouth is yet filled with saffron and other perfumed things. My body also beareth many sweet scents; I am hardly fit for accepting (the sanctified butter which is to give me offspring). Wait for me a little, O Yaja! Wait for that happy consummation.' Yaja, however, replied, 'O lady, whether thou comest or waitest, why should not the object of this sacrifice be accomplished when the oblation hath already been prepared by me and sanctified by Upayaja's invocations?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -910,6 +978,11 @@ _ब्राह्मण कहता है—_ यों कहकर या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana continued, 'Having said this, Yaja poured the sanctified libation on the fire, whereupon arose from those flames a child resembling a celestial who possessing the effulgence of fire, was terrible to behold. With a crown on this head and his body encased in excellent armour, sword in hand, and bearing a bow and arrows, he frequently sent forth loud roars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽध्यारोहद् रथवरं तेन च प्रययौ तदा।  
@@ -937,6 +1010,11 @@ _ब्राह्मण कहता है—_ यों कहकर या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And immediately after his birth, he ascended an excellent chariot and went about in it for some time. Then the Panchalas in great joy shouted, 'Excellent, Excellent.' The very earth seemed at that time unable to bear the weight of the Panchalas mad with joy. Then, marvellous to say, the voice of some invisible spirit in the skies said, 'This prince hath been born for the destruction of Drona. He shall dispel all the fears of the Panchalas and spread their fame. He shall also remove the sorrow of the king.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -972,6 +1050,11 @@ _ब्राह्मण कहता है—_ यों कहकर या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there arose, after this from the centre of the sacrificial platform, a daughter also, called Panchali, who, blest with great good fortune, was exceedingly handsome.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1019,6 +1102,11 @@ _ब्राह्मण कहता है—_ यों कहकर या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Her eyes were black, and large as lotus-petals, her complexion was dark, and her locks were blue and curly. Her nails were beautifully convex, and bright as burnished copper; her eye-brows were fair, and bosom was deep. Indeed, she resembled the veritable daughter of a celestial born among men. Her body gave out fragrance like that of a blue lotus, perceivable from a distance of full two miles. Her beauty was such that she had no equal on earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानुषं विग्रहं कृत्वा साक्षादमरवर्णिनी।  
@@ -1044,6 +1132,11 @@ _ब्राह्मण कहता है—_ यों कहकर या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a celestial herself, she could be desired (in marriage) by a celestial, a Danava, or a: Yaksha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या बिभर्ति परं रूपं यस्या नास्त्युपमा भुवि।  
@@ -1063,6 +1156,11 @@ _ब्राह्मण कहता है—_ यों कहकर या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When this girl of fair hips was born an incorporeal voice said, 'This dark-complexioned girl will be the first of all women, and she will be the cause of the destruction of many Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1084,6 +1182,11 @@ _ब्राह्मण कहता है—_ यों कहकर या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This slender-waisted one will, in time, accomplish the purpose of the gods, and along with her many a danger will overtake the Kauravas.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरकार्यमियं काले करिष्यति सुमध्यमा।  
@@ -1103,6 +1206,11 @@ _ब्राह्मण कहता है—_ यों कहकर या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On hearing these words, the Panchalas uttered a loud leonine roar, and the earth was unable to bear the weight of that joyous concourse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1276,6 +1384,13 @@ _ब्राह्मण कहता है—_ यों कहकर या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then beholding the boy and the girl, the daughter-in-law of Prishata, desiring to have them, approached Yaja and said, 'Let not these know any one else except myself as their mother.' Yaja, desiring to do good unto the king said, 'So be it!' Then the Brahmanas (present there), their expectations fully gratified, bestowed names upon the new-born pair, 'Let this son of king Drupada, they said, be called Dhrishtadyumna, because of his excessive audacity and because of his being born like Dyumna with a natural mail and weapon.' And they also said, 'Because this daughter is so dark in complexion, she should be called Krishna (the dark).'
+
+"The Brahmana continued, 'Thus were born those twins of the great sacrifice of Drupada. And the great Drona, bringing the Panchala prince into his own abode, taught him all weapons in requital of half the kingdom he had formerly taken from Drupada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा जतुगृहे वृत्तं ब्राह्मणाः सपुरोहिताः।  
@@ -1312,6 +1427,16 @@ _ब्राह्मण कहता है—_ यों कहकर या�
 _आगन्तुक ब्राह्मण कहता है—_ लाक्षागृहमें पाण्डवोंके साथ जो घटना घटित हुई थी, उसे सुनकर ब्राह्मणों तथा पुरोहितोंने पांचालराज द्रुपदसे इस प्रकार कहा—‘राजन्! धृतराष्ट्रके पुत्रोंने अपने मन्त्रियोंके साथ परस्पर सलाह करके पाण्डवोंके विनाशका विचार कर लिया था। ऐसा क्रूरतापूर्ण विचार दूसरोंके लिये अत्यन्त कठिन है। दुर्योधनके भेजे हुए उसके पुरोचन नामक सेवकने वारणावत नगरमें जाकर एक विशाल लाक्षागृहका निर्माण कराया था। उस भवनमें पाण्डव अपनी माता कुन्तीके साथ पूर्ण विश्वस्त होकर रहते थे। महाराज! एक दिन आधी रातके समय पुरोचनने लाक्षागृहमें आग लगा दी। वह नीच और नृशंस पुरोचन स्वयं भी उसी आगमें जलकर भस्म हो गया। यह समाचार सुनकर कि ‘पाण्डव जल गये’ अम्बिकानन्दन धृतराष्ट्रको अपने भाई-बन्धुओंके साथ बड़ा हर्ष हुआ। धृतराष्ट्रकी आत्मा हर्षसे खिल उठी थी, तो भी ऊपरसे कुछ शोकका प्रदर्शन करते हुए उन्होंने विदुरजीसे बड़ी करुण भाषामें यह वृत्तान्त बताया और उन्हें आज्ञा दी कि ‘महामते! पाण्डवोंका श्राद्ध और तर्पण करो। विदुर! पाण्डवोंके मरनेसे मुझे ऐसा दुःख हुआ है मानो मेरे भाई पाण्डु आज ही स्वर्गवासी हुए हों। अतः गंगाजीके तटपर चलकर उनके लिये श्राद्ध और तर्पणकी व्यवस्था करो। अहो! भाग्यवश ही बेचारे पाण्डव यमलोकको चले गये।’ यों कहकर धृतराष्ट्र और शकुनि फूट-फूटकर रोने लगे। भीष्मजीने यह समाचार सुनकर उनका विधिपूर्वक और्ध्वदैहिक संस्कार सम्पन्न किया है। इस प्रकार दुरात्मा दुर्योधनने पाण्डवोंके विनाशके लिये यह भयंकर षड्‌यन्त्र किया था। आजसे पहले हमने किसीको ऐसा नहीं देखा या सुना था जो इस तरहका जघन्य कार्य कर सके। महाराज! पाण्डवोंके सम्बन्धमें यह वृत्तान्त हमारे सुननेमें आया है।’  
 ब्राह्मण और पुरोहितका यह वचन सुनकर परम बुद्धिमान् राजा द्रुपद शोकमें डूब गये। जैसे अपने सगे पुत्रकी मृत्यु होनेपर उसके पिताको शोक होता है उसी प्रकार पाण्डवोंके नष्ट होनेका समाचार सुनकर पांचालराजको पीड़ा हुई। उन्होंने अपने भाई-बन्धुओंके साथ समस्त प्रजाको बुलवाया और बड़ी करुणासे यह बात कही।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तथा याजेन मे श्रुतम् इत्यत्र श्रुतं प्रतिश्रुतम् ।  
+गच्छेद्वान्यातमं पतिम् इत्यत्र अन्यतमं तव पुत्रेष्वन्यतमम् ।
+
+तत्राप्युत्सवसङ्काश इत्यत्र उत्सवः अस्मन्मनसामुत्सवः तस्य सङ्काशः सदृश. उत्सवो विवाहोत्सवः ।
+
+ते तत्र विविधादाना विजयर्थं नरर्षभा इत्यत्र विजयर्थं विविधानि आ समन्तात् दानानि येषां त इति विग्रहः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1336,6 +1461,15 @@ _आगन्तुक ब्राह्मण कहता है—_ ला�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The high-souled son of Bharadwaja, regarding destiny to be inevitable, did what would perpetuate his own great deeds.'"
+
+(Chaitraratha Parva continued)
+
+"Vaisampayana said, 'Hearing these words of the Brahmana, the sons of Kunti seemed to be, as it were, pierced with darts. Indeed, all those mighty heroes lost their peace of mind. Then the truthful Kunti, beholding all her sons listless and inattentive, addressed Yudhishthira and said, 'We have now lived many nights in the abode of this Brahmana. We have passed our time pleasantly in this town, living on the alms obtained from many honest and illustrious persons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1405,6 +1539,11 @@ _आगन्तुक ब्राह्मण कहता है—_ ऐस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O oppressor of foes, as we have now seen often and often all the agreeable woods and gardens that are in this part of the country, seeing them again would no longer give any pleasure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृद्धानुशासने सक्ताः पाण्डवा धर्मचारिणः।  
@@ -1421,6 +1560,12 @@ _आगन्तुक ब्राह्मण कहता है—_ ऐस�
 
 _गुरु बोले—_ महाराज! पाण्डवलोग बड़े-बूढ़ोंके आज्ञापालनमें तत्पर रहनेवाले तथा धर्मात्मा हैं। ऐसे लोग न तो नष्ट होते हैं और न पराजित ही होते हैं। नरेश्वर! मैंने जिस सत्यका साक्षात्कार किया है, वह सुनिये। ब्राह्मणोंने तो इस सत्यका प्रतिपादन किया ही है, वेदके मन्त्रोंमें भी मैंने इसका श्रवण किया है। पूर्वकालमें इन्द्राणीने बृहस्पतिजीके मुखसे उपश्रुतिकी महिमा सुनी थी। उत्तरायणकी अधिष्ठात्री देवी उपश्रुतिने ही अदृष्ट हुए इन्द्रका कमलनालकी ग्रन्थिमें दर्शन कराया था। महाराज! इसी प्रकार मैंने भी पाण्डवोंके विषयमें उपश्रुति सुन रखी है। वे पाण्डव कहीं-न-कहीं अवश्य जीवित हैं, इसमें संशय नहीं है।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+बृहस्पतिमतेनाथ पौलोम्या च पुरा श्रुतम् । नष्ट इन्द्रो बिसग्रन्ध्यां उपश्रुत्या ह दर्शितः ॥ उपश्रुतिर्महाराज पाण्डवार्थे मया  
+श्रुता इत्यत्र वृत्रवधानन्तरं ब्रह्महत्याभयात् बिसग्रन्ध्यां कमलनाले नष्टः ऽणश् अदर्शनेऽ इति धातोः अदर्शनं प्राप्तः, अत एवेन्द्रो नास्तीति लोके अपवादे च जाते उपश्रुत्या इन्द्रः क्वचिदस्तीत्यशरीरवाण्या दर्शितो ह । इदमुपश्रुतिवचनं बृहस्पतिमतेन पौलोम्या च पुरा श्रुतम् । एवं हे महाराज पाण्डवार्थे जतुगृहे नष्टपाण्डवार्थे उपश्रुतिः मया श्रुतेति सार्धश्लोकस्य योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1436,6 +1581,11 @@ _गुरु बोले—_ महाराज! पाण्डवलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O heroic scion of Kuru's race, alms also are not now obtainable here as easily as before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1481,6 +1631,13 @@ _गुरु बोले—_ महाराज! पाण्डवलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou wishest it would be well for us now to go to Panchala; we have not seen that country, it will, no doubt, O hero, prove delightful to us. O crusher of foes, it hath been heard by us that alms are obtainable in the country of the Panchala, and that Yajnasena, the king thereof, is devoted to Brahmanas. I am of opinion that it is not good to live long in one place. Therefore, O son, if thou likest, it is good for us to go there.'
+
+"Hearing these words, Yudhishthira said, 'It is our duty to obey thy command, which, besides, must be for our good, I do not, however, know whether my younger brothers are willing to go.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -33,6 +33,13 @@ title_full = "087 इन्द्रके पूछनेपर ययाति
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'While that king of kings dwelt in heaven--the home of the celestials, he was reverenced by the gods, the Sadhyas, the Maruts, and the Vasus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गतः स तु राजेन्द्रो निवसन् देववेश्मनि।  
@@ -58,6 +65,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of sacred deeds, and mind under complete control, the monarch used to repair now and then from the abode of the celestials unto the region of Brahman. And it hath been heard by me that he dwelt for a long time in heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवलोकं ब्रह्मलोकं संचरन् पुण्यकृद् वशी।  
@@ -77,6 +89,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"One day that best of kings, Yayati, went to Indra and there in course of conversation the lord of Earth was asked by Indra as follows:
+
+'What didst thou say, O king, when thy son Puru took thy decrepitude on Earth and when thou gavest him thy kingdom?'
+
+"Yayati answered, 'I told him that the whole country between the rivers Ganga and Yamuna was his. That is, indeed, the central region of the Earth, while the out-lying regions are to be the dominions of thy brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +126,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I also told him that those without anger were ever superior to those under its sway, those disposed to forgive were ever superior to the unforgiving. Man is superior to the lower animals. Among men again the learned are superior to the un-learned. If wronged, thou shouldst not wrong in return.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा स पूरुस्तव रूपेण राजन्  
@@ -131,6 +157,11 @@ _इन्द्रने पूछा—_ राजन्! जब पूरु 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One's wrath, if disregarded, burneth one's own self; but he that regardeth it not taketh away all the virtues of him that exhibiteh it. Never shouldst thou pain others by cruel speeches.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +195,11 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Never subdue thy foes by despicable means; and never utter such scorching and sinful words as may torture others. He that pricketh as if with thorns men by means of hard and cruel words, thou must know, ever carrieth in his mouth the Rakshasas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (न च कुर्यान्नरो दैन्यं शाठ्यं क्रोधं तथैव च।  
@@ -180,6 +216,13 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 देवेन्द्र! (इसके बाद मैंने यह आदेश दिया कि) मनुष्य दीनता, शठता और क्रोध न करे। कुटिलता, मात्सर्य और वैर कहीं न करे। माता-पिता, विद्वान्, तपस्वी तथा क्षमाशील पुरुषका बुद्धिमान् मनुष्य कभी अपमान न करे। शक्तिशाली पुरुष सदा क्षमा करता है। शक्तिहीन मनुष्य सदा क्रोध करता है। दुष्ट मानव साधु पुरुषसे और दुर्बल अधिक बलवान्‌से द्वेष करता है। कुरूप मनुष्य रूपवान्‌से, निर्धन धनवान्‌से, अकर्मण्य कर्मनिष्ठसे और अधार्मिक धर्मात्मासे द्वेष करता है। इसी प्रकार गुणहीन मनुष्य गुणवान्‌से डाह रखता है। इन्द्र! यह कलिका लक्षण है।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यदाऽवमंस्था इत्यत्र यत् यस्मात् आ समन्तात् अवमंस्थाः देवगन्धर्वादीनामवज्ञामकरोः । पापीयसश्च किमु । यद्वा पापीयसः अवमंस्था इत्येव योजना । अतिपापिन्यपि महता दयैव कर्तव्या; न त्ववमान इति भावः । उदितप्रभावः उदितः कथितः प्रभावः स्वमहिमा येन सः । ॥ इति सम्भवे त्रयोविंशोऽध्यायः ॥
+
+त्वं हि धर्मविद इत्यत्र धर्मविदः पुरुषस्य धर्मं कत्थस इति सम्बन्धः ।
 </details>
 </details>
 
@@ -210,6 +253,11 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 
 विद्वत्त्वाभिमानात् किं मया सर्वज्ञस्येन्द्रस्य पुरो वक्तव्यमित्यविमृशन् ययातिराह । अक्रोधन इति । वैशिष्ट्यं पूजातारतम्यार्थमुच्यते । समासमाभ्यां विषमसमे पूजात् इति समयोर्विषमां विषमयोः समां च पूजा प्रयुञ्जानस्यापाङ्क्तेयत्वस्मरणात् ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अमानुषेभ्यो मानुषा इत्यत्र अमानुषाः पशुपक्ष्यादयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -235,6 +283,11 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 
 अक्रुश्यमान इति । अस्य आक्रोष्टुः सुकृतं तितिक्षुर्विन्दति न त्वाक्रोशी । प्रत्याक्रोशी तु स्वीयमपि सुकृतं नाशयतीति भावः ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आक्रुश्यमानो नाक्रोशेत् इत्यत्र आक्रुश्यमानः परुषवचनैस्तुद्यमानः नाक्रोशेत् परं प्रति परुषवचनं न वदेत् । तितिक्षतः मन्युः क्षमावतः पुरुषस्योपरि कृतः मन्युः परुषवक्तरि स्थितः कोप एव, आक्रोष्टारं स्वात्मानमेव निर्दहति । अस्य आक्रोष्टुः सुकृतं विन्दति क्षमावान् प्राप्नोति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -246,6 +299,11 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Prosperity and luck fly away at his very sight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +321,11 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 नारुन्तुद इति । कोपेन न नृशंसवादीति वाचा परपीडां न कुर्यादित्युक्तम् । न हीनतः परमभ्याददीतेति हीनेनाभिचारादिकर्मणा परं शत्रुं न वशे कर्तुमिच्छेदिति न मनसापि परपीडां कुर्यादित्युक्तम् । अरुः क्षतं तद्वदत्यन्तं तुदति व्यथयतीति कण्टकवन्नस्यादिति पदार्थः । न नृशंसवादी स्यादित्येतत्सार्धेन प्रपञ्चयति । यथास्येति । उषतीं दहन्तीम् । रुषतीमितिपाठे हिंस्राम् ॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नारुन्तुदः स्यात् इत्यत्र अरुन्तुदो मर्मभेदी । ऽअरुन्तुदः स्याद्व्यथकःऽ इति हलः । नृशंसवादी तूष्णीं गालीदानेन निष्ठुरवादि । न हीनतः परमभ्याददीत इत्यत्र परं पुरुषं प्रति हीनतः हीनात् दोषात्, नाभ्याददीत न वदेदिति यावत् । तस्मिन् हीनान् दोषानिति वा । यया वाचा पर उद्विजेत उद्वेगं दुःखं प्राप्नोति तां पापलोक्यां नरकादिपापलोकसम्बन्धिनीं, नरकदायिनीमित्यर्थः । रुशतीं क्रूरां ऽरुशती वागकल्याणीऽ इत्यमरः । न वदेदिति सम्बन्धः ।
 </details>
 </details>
 
@@ -299,6 +362,11 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 
 विद्यादलक्ष्मीकतममित्यनेन परुषवचसां दर्शनमप्यलक्ष्मीकरत्वात् परिहार्यमित्युक्तम् ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मुखे निबद्धां निकृतिम् इत्यत्र निकृतिं कैतवम् । २‘कपटोऽस्त्री व्याजदम्भोपधयश्छद्मकैतवे । कुसृतिर्निकृतिः शाठ्यम्’ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -310,6 +378,11 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shouldst ever keep the virtuous before thee as thy models; thou shouldst ever with retrospective eye compare thy acts with those of the virtuous; thou shouldst ever disregard the hard words of the wicked. Thou shouldst ever make the conduct of the wise the model upon which thou art to act thyself. The man hurt by the arrows of cruel speech hurled from one's lips, weepeth day and night. Indeed, these strike at the core of the body. Therefore the wise never fling these arrows at others. There is nothing in the three worlds by which thou canst worship and adore the deities better than by kindness, friendship, charity and sweet speeches unto all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +401,11 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 
 के तर्ह्यनुसर्तव्या इत्यत आह । सद्भिरिति । असतामतिवादानां दुष्टानामतिक्रमवचनानि तितिक्षेत् ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सद्भिः पुरस्तात् इत्यत्र अभिपूजितः श्लाघितः, श्लाघायोग्यगुणयुक्तः स्यादिति भावः । पृष्ठतः आशीर्वादादिना रक्षितः स्यात् । तथा सत्सु प्रवणः स्यादिति भावः । असतां अतिवादान् दोषोदीपकवचनानि तितिक्षेत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -339,6 +417,11 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, shouldst thou always utter words that soothe, and not those that scorch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +440,11 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 
 वाक्सायका वदनान्निष्पतन्ति यैराहतः शोचति रात्र्यहानि।  
 परस्य ये मर्मसु ते पतन्ति तान्पण्डितो नावसृजेत्परेषु॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परस्य चामर्मसु ये पतन्ति इत्यत्र अमर्मसु च ये पतन्ति साधारणापवादा इत्यर्थः । तेऽपि न वक्तव्याः । मर्मस्पर्शिनो न वक्तव्या इति किं वक्तव्यमिति भावः ।
 </details>
 </details>
 
@@ -383,6 +471,11 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 
 न हीदृशमिति । दयादिचतुष्कं संवननं सम्भञ्जनं परमेश्वरस्याराधनम् ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सम्यक् वननं भजनं यस्मात्तत्संवननम् । ‘वन सम्भक्तौ’ इति धातुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -392,6 +485,11 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thou shouldst regard those that deserve, thy regards, and shouldst always give but never beg!"'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +515,11 @@ _ययातिने कहा—_ (देवराज! मैंने अप
 <details><summary>सूचना (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 (दाक्षिणात्य अधिक पाठके ४ श्लोक मिलाकर कुल १७ श्लोक हैं)
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सान्त्वं सामवचनम् ।
 </details>
 </details>
 

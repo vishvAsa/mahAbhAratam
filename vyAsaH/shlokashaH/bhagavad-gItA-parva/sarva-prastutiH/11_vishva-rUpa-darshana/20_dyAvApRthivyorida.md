@@ -42,6 +42,11 @@ title = "20 द्यावापृथिव्योरिदमन्तर�
 
 11.20 The terms, 'heaven and earth,' imply all the upper and lower worlds. The 'Antara', or that between heaven and earth, denotes the space between them in which are located all the worlds. You alone pervade all the space and all the arters. 'Beholding Your marvellous and teriible form,' beholding Your form of infinite length and extent, marvellous and terrible, the three worlds are trembling. Gods headed by Brahma, the Asuras, the manes, the Siddhas, the Gandharvas, the Yaksas, and Raksasas have come with a desire to see the battle. All the 'three worlds' consisting of these friendly, antagonistic and neutral beings are extremely frightened. 'Mahatman' means one, the dimension of whose mind has no limits. It has to be understood that like Arjuna, other beings also were granted by the Lord the divine eye capable of directly perceiving the Form which supports the universe. If it be asked why, the reply is that it was for demonstrating to Arjuna His sovereignty. Hence it is stated here: 'Beholding Your marvellous and terrible form, O Mahatman, the three worlds are greatly overwhelmed with fear.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Indeed, is the interval betwixt the heavens (above) and earth (below), and every direction, filled by Thyself alone. At sight of this,—Thy Marvellous Awful Form—all the Worlds Three, O Great Soul! are panic-struck'.
+</details>
 </details>
 
 </div>
@@ -114,6 +119,7 @@ the Pandavas.' Visualizing that, Arjuna said: 'Moreover-'.
 महात्मन्साधूनामभयदायक; इतः परमिदमुपसंहरेत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 द्यावापृथिव्योरिति। एकेन त्वया इदं द्यावापृथिव्योरन्तरं व्याप्तम् , सर्वा दिशश्च व्याप्ताः, हे महात्मन् ! उग्रं तवेदं रूपं दृष्ट्वा लोकत्रयं लक्षणया तद्वर्तिनो जनाः। ४न च प्रतिकूलानुकूलमध्यस्थरूपजनत्रयमित्यभिधासिद्ध एवार्थो ग्राह्य इति वाच्यम् ; लोकशब्दस्य लक्षणयैव जनार्थे ५प्रवृत्तिः, न त्वभिधयेति तदर्थस्यापि लाक्षणिकत्वात्। प्रतिकूलत्वादिविशेषणकल्पने प्रमाणाद्यभावाच्च। प्रव्यथितं भवतीति शेषः॥२०॥
@@ -121,6 +127,23 @@ the Pandavas.' Visualizing that, Arjuna said: 'Moreover-'.
 [^१_५३२]: लोकत्रयमित्यस्य रामानुजोक्तमर्थं प्रतिक्षिपति— न चेति। 
 
 [^२_५३२]: ‘लोकस्तु भुवने जने’ इत्यमरः लक्षणाभिप्रायेण नेयः। द्र.अग्रे पृ.५३३।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+This space betwixt heaven and earth and all the quarters are filled by Thee alone. Having seen this, Thy marvellous and awful form, the three worlds are trembling, O High-souled Being.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+द्यावेति । हि यस्मात्कारणात् द्यावापृथिव्योः भूम्यन्तरिक्षयोरन्तरमन्तरालं सर्वं त्वयैकेन विश्वात्मना स्थितेन व्याप्तं पूर्णं । यथा प्राच्याद्याः सर्वा दिशश्च व्याप्ताः पूर्णाः । उपलक्षणमेतत् । चराचरात्मकं विश्वं सर्वं त्वया व्याप्तं । ऽयेन यद्व्याप्तं तत्तन्मात्रमेवऽ इति न्यायेन त्वद्व्याप्तं विश्वं त्वन्मात्रमेवातः सर्वं विश्वं त्वमेवेत्यर्थः ‘ब्रह्मैवेदं सर्वम्’ इति श्रुतेः । एवं सर्वात्म्यं प्रतिपाद्य प्रकृतं विश्वरूपं स्तौति—दृष्ट्वेत्यादिना । महात्मन् महान्महत्तरो विश्वमय आत्मा देहो यस्य स महात्मा तस्य संबुद्धिर्हे महात्मन् । अद्भुतमाश्चर्यकरमुग्रमतिभयंकरं च तवेदं रूपं दृष्ट्वा लोकत्रयं त्रिलोकस्थं प्राणिजातं सर्वं प्रव्यथितं क्षुब्धं व्याकुलं च भवतीत्यर्थः ।  
+किंच अमी हीति । हि यस्मात्त्वं शाश्वतधर्मगोप्ता तस्मादुग्रमप्यत्यद्भुतस्वरूपं त्वां दृष्टुं केचिद्वलाधिकाः सुरसङ्घाः सुराणां देवानां सङ्घाः सुरसङ्घास्तव समीपं विशन्ति । केचिदबला भीताः सन्तो दूरादेव प्राञ्जलयो भूत्वा गृणन्ति स्तुवन्ति । तत्र महर्षिसिद्धसङ्घाः महर्षयो भृग्वादयः सिद्धाः कपिलादयस्तेषां सङ्घाः स्वस्तीत्युक्त्वा पुष्कलाभिः शब्दार्थपुष्टियुक्ताभिः स्तुतिभिस्त्वां स्तुवन्ति ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+द्यावापृथिव्योरिति । हे महाऽऽत्मन् अपरिच्छिन्नस्वरूप ! द्यावापृथिव्योः द्युभूलोकयोः इदमन्तरमन्तरिक्षलोक एकेन त्वया विराड्रूपेण व्याप्तम् । सर्वा दिशो विदिशश्च व्याप्ताः । लोकानां त्रयं तवेदमत्यद्भुतमुग्रं रूपं दृष्ट्वा प्रकर्षेण व्यथितं विशेषतो भीतं चलितं वा पश्यामीति पूर्वेणान्वयः ।  
+‘यद्वा जयेम’ इत्यादिखसंशयमुन्मूलयन्तं भगवन्तं प्रत्याह—
 </details>
 </details>
 
@@ -170,6 +193,17 @@ the Pandavas.' Visualizing that, Arjuna said: 'Moreover-'.
 तन्निरूप्यैतद्भयाद्बिभ्यतो भयचिह्नवतस्तस्मिन्नेव विश्वरूपे मनसो
 गतत्वात्तन्न्यस्तचक्षुर्मुखांश्च दृष्टवत् दृष्टवन्त इवेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This space between heaven and earth is filled by Thee with one form; and all these directions (are filled with other forms of Thine), seeing this wonderful, awful form of Thine, O Mahâtman, the three worlds are deeply troubled (cast in fear).
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+द्यावापृथिव्योरन्तरमेकेनैव रूपेण व्याप्तम् . " नान्तं न मध्यम् " इत्युक्तत्वात् पुनः " इति गुणानन्त्यापेक्षया . " त्वया  
+ततं विश्वमन्तरूप " इति कालपेक्षया . स्वयमन्तं विद्यमानमपि न पश्यतीत्याशंक्य " त्वया ततं विश्वमनन्तम् " इत्याह . अन्यत् तात्पर्यज्ञापनायाभ्यासरूपम् . " सर्वं समाप्नोषि ततोऽसि सर्वः " इति सर्वं खल्वदं ब्रह्म इत्यादिषु सर्वशब्दव्याख्यानरूपम् .. १९ ..
+</details>
 </details>
 
 </div>
@@ -185,6 +219,20 @@ the Pandavas.' Visualizing that, Arjuna said: 'Moreover-'.
 <details><summary>शङ्करनारायणः</summary>
 
 11.20 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+द्यावापृथिव्योरिदमन्तरं हि  
+व्याप्तं त्वयैकेन दिशश्च सर्वाः ।  
+दृष्ट्वाद्भुतं रूपमुग्रं तवेदृग्  
+लोकत्रयं प्रव्यथितं महात्मन् ॥ २० ॥
+
+यस्मात् महता रूपेण गगनभूम्यन्तरालं सर्वाश्च  
+ककुभः त्वयैकेन व्याप्ताः पूरिताः, तदिदमीदृग्विधं तव घोरं  
+रूपं दृष्ट्वा लोकत्रयं त्रैलोक्यनिवासितद्दर्शनायोग्यदेवादिरूपं  
+प्रव्यथितं प्रकर्षेण भीतम् । एवं महात्मन् इति  
+रूपमहत्तापेक्षमामन्त्रणमिति ॥ २० ॥
 </details>
 </details>
 
@@ -261,6 +309,16 @@ the three worlds are trembling with fear, O great-souled Being.
 interspace; हि indeed; व्याप्तम् is filled; त्वया by Thee; एकेन alone;
 दिशः arters; च and; सर्वाः all; दृष्ट्वा having seen; अद्भुतम्
 wonderful; रूपम् form; उग्रम् terrible; तव Thy; इदम् this; लोकत्रयम् the three worlds; प्रव्यथितम् are trembling with fear; महात्मन् O greatsouled Being.Commentary Thee In Thy Cosmic Form.The space and the arters This denotes that the Lord has filled the whole universe of animate and inanimate objects.In order to remove the doubt entertained by Arjuna as to his success (Cf.II.6) Lord Krishna makes him feel now that victoyr for the Pandavas is certain.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This space betwixt heaven and earth is pervaded by You only, as also all the quarters; seeing this wonderful terrible form of Yours, the three worlds are extremely afflicted, O great Soul.
+</details>
+
+<details><summary>Telang</summary>
+
+For this space between heaven and earth and all the quarters are pervaded by you alone. Looking at this wonderful and terrible form of yours, O high-souled one! the three worlds are affrighted.
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "253 भीष्मका कर्णकी निन्दा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "When the high-souled sons of Pritha were living in the forest, what did those foremost of men and mighty archers--the sons of Dhritarashtra--do?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसमानेषु पार्थेषु वने तस्मिन् महात्मसु।  
@@ -53,6 +58,11 @@ _जनमेजय बोले—_ मुने! जब महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And what did the offspring of the Sun, Karna, and the mighty Sakuni, and Bhishma, and Drona, and Kripa do? It behoveth thee to relate this unto me."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _जनमेजय बोले—_ मुने! जब महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "When, O mighty king, in this manner the Pandavas had gone, leaving Suyodhana, and when, having been liberated by Pandu's sons, he had come to Hastinapura, Bhishma said these words to the son of Dhritarashtra, 'O child, I had told thee before, when thou wert intent upon going to the hermitage that thy journey did not please me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +149,11 @@ _वैशम्पायनजीने कहा—_ महाराज! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But thou didst do so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्राप्तं त्वया वीर ग्रहणं शत्रुभिर्बलात् ॥ ५ ॥  
@@ -164,6 +184,11 @@ _वैशम्पायनजीने कहा—_ महाराज! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as a consequence, O hero, wert thou forcibly taken captive by the enemy, and wert delivered by the Pandavas versed in morality. Yet art thou not ashamed. Even in the presence of thee, O son of Gandhari, together with thy army, did the Suta's son, struck with panic, fly from the battle of the Gandharvas, O king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +247,11 @@ _वैशम्पायनजीने कहा—_ महाराज! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O foremost of kings, O son of the monarch! while thou with thy army wert crying distressfully, thou didst witness the prowess of the high-souled Pandavas, and also, O mighty-armed one, of the wicked son of the Suta, Karna. O best of kings, whether in the science of arms, or heroism, or morality, Karna, O thou devoted to virtue, is not a fourth part of the Pandavas. Therefore, for the welfare of this race, the conclusion of peace is, I think, desirable with the high-souled Pandavas."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +327,11 @@ _वैशम्पायनजीने कहा—_ महाराज! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Having been thus addressed by Bhishma, Dhritarashtra's son the king, laughed a good deal, and then suddenly sailed out with the son of Suvala. thereupon, knowing that he was gone, those mighty bowmen with Karna, and Dussasana at their head, followed the highly powerful son of Dhritarashtra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु प्रस्थितमाज्ञाय कर्णदुःशासनादयः।  
@@ -322,6 +357,11 @@ _वैशम्पायनजीने कहा—_ महाराज! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing them gone, Bhishma, the grandfather of the Kurus, hung down his head from shame, and then, O king, went to his own quarters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +389,11 @@ _वैशम्पायनजीने कहा—_ महाराज! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O mighty monarch, when Bhishma had left, that lord of men, Dhritarashtra's son came there again, and began to consult with his counsellors, 'What is it that is good for me? What remaineth to be done?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते भीष्मे महाराज धार्तराष्ट्रो जनेश्वरः।  
@@ -368,6 +413,11 @@ _वैशम्पायनजीने कहा—_ महाराज! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And how we can most effectively bring about the good we shall discuss to-day.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +444,11 @@ _वैशम्पायनजीने कहा—_ महाराज! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Karna said, 'O Kuru's son, Duryodhana, do thou lay to heart tie words that I say. Bhishma always blameth us, and praiseth the Pandavas. And from the ill-will he beareth towards thee, he hateth me also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन निबोधेदं यत् त्वां वक्ष्यामि कौरव।  
@@ -413,6 +468,11 @@ _कर्ण बोला—_ कुरुकुलरत्न दुर्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O lord of men, in thy presence he ever crieth me down.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +507,11 @@ _कर्ण बोला—_ कुरुकुलरत्न दुर्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall never, O Bharata, bear these words that Bhishma had said in thy presence in relation to this matter, extolling the Pandavas, and censuring thee, O represser of foes! Do thou, O king, enjoin on me, together with servants, forces, and cars. I shall, O monarch, conquer the earth furnished with mountains and woods and forests. The earth had been conquered by the four powerful Pandavas. I shall, without doubt, conquer it for thee single-handed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं भीष्मवचस्तद् वै न मृष्यामीह भारत।  
@@ -478,6 +543,11 @@ _कर्ण बोला—_ कुरुकुलरत्न दुर्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let that wretch of the Kuru race, the exceedingly wicked-minded Bhishma, see it,--he who vilifies those that do not deserve censure, and praises those that should not be praised.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -521,6 +591,11 @@ _कर्ण बोला—_ कुरुकुलरत्न दुर्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let him this day witness my might, and blame himself. Do thou, O king, command me. Victory shall surely be thine. By my weapon, O monarch, I swear this before thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुजानीहि मां राजन् ध्रुवो हि विजयस्तव।  
@@ -540,6 +615,11 @@ _कर्ण बोला—_ कुरुकुलरत्न दुर्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"O king, O bull of the Bharata race, hearing those words of Karna, that lord of men, experiencing the highest delight, spoke unto Karna, saying, 'I am blessed. I have been favoured by thee,--since thou, endued with great strength, art ever intent on my welfare. My life hath borne fruit, to-day. As thou, O hero, intendest to subdue all our enemies, repair thou.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +661,11 @@ _कर्ण बोला—_ कुरुकुलरत्न दुर्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+May good betide thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा च मन्यसे वीर सर्वशत्रुनिबर्हणम्।  
@@ -600,6 +685,11 @@ _कर्ण बोला—_ कुरुकुलरत्न दुर्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou command me (what I am to do),' O subduer of foes, having been thus addressed by Dhritarashtra's intelligent son, Karna ordered all the necessaries for the excursion. And on an auspicious lunar day, at an auspicious moment, and under the influence of a star presided over by an auspicious deity, that mighty bowman, having been honoured by twice-born ones, and been bathed with auspicious and holy substances and also worshipped by speech set out, filling with the rattle of his car the three worlds, with their mobile and immobile objects."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

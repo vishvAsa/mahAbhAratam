@@ -29,6 +29,11 @@ title_full = "148 कबूतरीका विलाप और अग्न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'After the fowler had left that spot, the she-pigeon, remembering her husband and afflicted with grief on his account, wept copiously and indulged in these lamentations, 'I cannot, O dear lord, recollect a single instance of thy having done me an injury!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गते शाकुनिके कपोती प्राह दुःखिता।  
@@ -60,6 +65,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Widows, even if mothers of many children, are still miserable! Bereft of her husband, a woman becomes helpless and an object of pity with her friends.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +113,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I was always cherished by thee, and in consequence of the great respect thou hadst for me I was always honoured by thee with sweet, agreeable, charming, and delightful words. I sported with thee in valleys, in springs of rivers, and on delightful tops of trees. I was also made happy by thee while roving with thee through the skies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वचनैर्मधुरैः स्निग्धैरसंक्लिष्टमनोहरैः ।  
@@ -134,6 +149,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I used to sport with thee before, O dear lord, but where are those joys now? Limited are the gifts of the father, of the brother, and of the son to a woman. The gifts that her husband alone makes to her are unlimited.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमामि स्म पुरा कान्त तन्मे नास्त्यद्य किञ्चन।  
@@ -161,6 +181,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What woman is there that would not, therefore, adore her lord? A woman has no protector like her lord, and no happiness like her lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति भर्तृसमो नाथो नास्ति भर्तृसमं सुखम् ॥ ७ ॥  
@@ -186,6 +211,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Abandoning all her wealth and possessions, a woman should take to her lord as her only refuge. Life here is of no use to me, O lord, now that I am separated from thee. What chaste woman is there that would, when deprived of her lord, venture to bear the burden of life?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +243,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Filled with sorrow and indulging in such piteous lamentations, the she-pigeon, devoted to her lord, cast herself on the blazing fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विलप्य बहुधा करुणं सा सुदुःखिता ॥ ९ ॥  
@@ -238,6 +273,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+She then beheld her (deceased) husband adorned with bracelets, seated on a (celestial) car, and adored by many high-souled and meritorious beings standing around him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +305,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, there he was in the firmament, decked with fine garlands and attired in excellent robes, and adorned with every ornament. Around him were innumerable celestial cars ridden by beings who had acted meritoriously while in this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रमाल्याम्बरधरं सर्वाभरणभूषितम् ॥ ११ ॥  
@@ -290,6 +335,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seated on his own celestial car, the bird ascended to heaven, and obtaining proper honours for his deeds in this world, continued to sport in joy, accompanied by his wife.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

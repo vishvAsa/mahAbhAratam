@@ -29,6 +29,11 @@ title_full = "084 युधिष्ठिरसे राजा श्रुत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Then when the sun attained the meridian, king Yudhishthira, beholding Srutayush, urged on his steeds. And the king rushed at Srutayush, that chastiser of foes, striking him with nine straight shafts of keen points. That great bowman, viz., king Srutayush then, checking in that battle those arrows shot by the son of Pandu, struck Yudhishthira with seven shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा मध्यं प्राप्ते दिवाकरे।  
@@ -73,6 +78,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These penetrating through his armour, drank his blood in that battle, as if sucking the very vital energies dwelling in the body of that high-souled one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +170,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Pandu then, though deeply pierced by that high-souled king, pierced king Srutayush (in return), at the latter's heart, with an arrow shaped as the boar's ear. And that foremost of car-warriors, viz., the son of Pritha, with another broad-headed arrow, quickly felled on the earth the standard of the high-souled Srutayush from his car. Beholding his standard overthrown, king Srutayush then, O monarch, pierced the son of Pandu with seven sharp shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केतुं विपतितं दृष्ट्‌वा श्रुतायुः स तु पार्थिवः।  
@@ -186,6 +201,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon Yudhishthira, the son of Dharma, blazed up with wrath, like the fire that blazeth forth at the end of the Yuga for consuming creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्रोधात् प्रजज्वाल धर्मपुत्रो युधिष्ठिरः।  
@@ -205,6 +225,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the son of Pandu excited with rage, the gods, the Gandharvas, and the Rakshasas, trembled, O king, and the universe became agitated. And even this was the thought that arose in the minds of all creatures, viz., that that king, excited with rage, would that day consume the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +277,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, when the son of Pandu was thus excited with wrath, the Rishis and the celestials prayed for the peace of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयश्चैव देवाश्च चक्रुः स्वस्त्ययनं महत्।  
@@ -271,6 +301,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with wrath and frequently licking the corners of his mouth, Yudhishthira assumed a terrible expression looking like the sun that riseth at the end of the Yuga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +327,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then all thy warriors, O king, became hopeless of their lives, O Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सैन्यानि सर्वाणि तावकानि विशाम्पते।  
@@ -311,6 +351,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Checking, however, that wrath with patience, that great bowman endued with high renown then cut off Srutayush's bow at the grasp. And then, in the very sight of all the troops, the king in that battle pierced Srutayush whose bow had been cut off, with a long arrow in the centre of the chest. And the mighty Yudhishthira then, O king, speedily slew with his arrows the steeds of Srutayush and then, without losing a moment, his charioteer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +409,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the prowess of the king, Srutayush leaving that car whose steeds had been slain, quickly fled away from battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हताश्वं तु रथं त्यक्त्वा दृष्ट्‌वा राज्ञोऽस्य पौरुषम्।  
@@ -383,6 +433,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After that great bowman had been vanquished in combat by the son of Dharma, all the troops of Duryodhana, O king, turned their faces.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +459,13 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having, O monarch, achieved this feat, Yudhishthira, the son of Dharma, began to slay thy troops like Death himself with wide-open mouth. [^g6_6_85_1_n1]
+
+[^g6_6_85_1_n1]: The original is Vichnvantas (a practical) meaning 'plucking as flowers'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् कृत्वा महाराज धर्मपुत्रो युधिष्ठिरः।  
@@ -424,6 +486,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Chekitana of the Vrishni race, in the very sight of all the troops, covered with his shafts Gautama, that foremost of car-warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेकितानस्तु वार्ष्णेयो गौतमं रथिनां वरम्।  
@@ -443,6 +510,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Baffling all those arrows, Kripa the son of Saradwat, pierced Chekitana in return who was fighting with great care, O king, with arrows in that battle. Then, O Bharata, with another broad-headed arrow he cut off Chekitana's bow, and endued with great lightness of hand, he also felled with another broad-headed arrow the former's charioteer. Kripa then, O monarch, slew Chekitana's steeds, as also both the warriors that protected the latter's wings. Then Chekitana of the Satwata race, quickly jumped down from his car, and took up a mace. The foremost of all wielders of the mace, Chekitana, with that hero-slaying mace of his, slew the steeds of Gautama and then felled his charioteer. Then Gautama, standing on the ground, shot sixteen arrows at Chekitana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +596,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those arrows, piercing through that hero of the Satwata race, entered the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमिष्ठो गौतमस्तस्य शरांश्चिक्षेप षोडश।  
@@ -544,6 +621,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereat, Chekitana excited with rage, once more hurled his mace, desirous of slaying Gautama, like Purandara desirous of slaying Vritra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेकितानस्ततः क्रुद्धः पुनश्चिक्षेप तां गदाम्।  
@@ -563,6 +645,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Gautama with many thousands of arrows checked that huge mace, endued with the strength of adamant, that was coursing towards him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +677,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Chekitana, O Bharata, drawing his sabre from the sheath, rushed with great speed towards Gautama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेकितानस्ततः खड्‌गं क्रोधादुद्‌धृत्य भारत।  
@@ -609,6 +701,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon Gautama also, throwing away his bow, and taking up a polished sabre, rushed with great speed towards Chekitana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +727,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both of them possessed of great strength, and both armed with excellent sabres, began to strike each other with those sharp-edged weapons of theirs. Then those bulls among men, struck with the force of each other's sabres, fell down on the earth, that (common) element of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुभौ बलसम्पन्नौ निस्त्रिंशवरधारिणौ ।  
@@ -649,6 +751,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Exhausted by the efforts they had made, the limbs of both were motionless in a swoon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -671,6 +778,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Karakarsha impelled by friendship, quickly rushed to that spot. And that invincible warrior, beholding Chekitana in that plight, took him up on his car in the very sight of all troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +811,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And so also the brave Sakuni, thy brother-in-law, O monarch, speedily caused Gautama, that foremost of car-warriors, to mount on his car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव शकुनिः शूरः श्यालस्तव विशाम्पते।  
@@ -725,6 +842,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The mighty Dhrishtaketu, excited with wrath, speedily pierced the son of Somadatta, O king, with ninety shafts in the chest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौमदत्तिं तथा क्रुद्धो धृष्टकेतुर्महाबलः।  
@@ -744,6 +866,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Somadatta looked highly resplendent with those shafts on his chest, like the sun, O king, with his rays at mid-day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -770,6 +897,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhurisravas, however, in that battle, with his excellent shafts, deprived Dhrishtaketu, that mighty car-warrior, of his car, slaying his charioteer and steeds. And beholding him deprived of his car, and his steeds and charioteer slain, Bhurisravas covered Dhrishtaketu in that combat with a thick shower of arrows. The high-souled Dhrishtaketu then.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +943,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sire, abandoning that car of his, mounted upon the vehicle of Satanika.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु तं रथमुत्सृज्य धृष्टकेतुर्महामनाः।  
@@ -831,6 +968,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Chitrasena, and Vikarna, O king, and also Durmarshana,--these car-warriors cased in golden mail,--all rushed against the son of Subhadra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रसेनो विकर्णश्च राजन् दुर्मर्षणस्तथा।  
@@ -850,6 +992,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then a fierce battle took place between Abhimanyu and those warriors, like the battle of the body, O king, with wind, bile, and phlegm.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -894,6 +1041,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That tiger among men, however, (viz., Abhimanyu), having, O king, deprived thy sons of their cars, slew them not, remembering Bhima's words. Then during the progress of the fight, Kunti's son (Arjuna), of white steeds, beholding Bhishma, who was incapable of being vanquished by very gods, proceeding to rescue thy sons in view of Abhimanyu--a boy and alone though a mighty car-warrior, addressed Vasudeva and said these words, 'Urge the steeds, O Hrishikesa, to that spot where are those numerous car-warriors. They are many in number, brave, accomplished in arms, invincible in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राज्ञां बहुशतैर्गजाश्वरथयायिभिः ।  
@@ -925,6 +1077,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Guide the horses so, O Madhava, that the foe may not be able to slay our troops.' Thus urged by Kunti's son of immeasurable energy, he of Vrishni's race then drove that car, unto which were yoked white steeds, to battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -975,6 +1132,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Arjuna, excited with rage, thus proceeded towards thy army, a loud uproar, O sire, arose among thy troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्ठानको महानासीत् तव सैन्यस्य मारिष।  
@@ -1001,6 +1163,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Kunti then, having come up to those kings that were protecting Bhishma, (first) addressed Susarman, O king, and said these words, 'I know thee to be foremost in battle, and a dire enemy (of ours) of old. Behold to-day the terrible fruit of that evil behaviour (of thine).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समासाद्य तु कौन्तेयो राज्ञस्तान् भीष्मरक्षिणः।  
@@ -1021,6 +1188,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will today cause thee to visit the manes of thy ancestors.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1049,6 +1221,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That leader of car-divisions, Susarman, however, hearing these harsh words uttered by that slayer of foes viz., Vibhatsu, told him nothing (in reply), well or ill.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1081,6 +1258,11 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(But) approaching the heroic Arjuna, with a large number of kings in his train, and surrounding him in that battle, he covered him aided by thy sons, O sinless one, with arrows from all sides, viz., front, rear, and flanks, like the clouds covering the maker of day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिगम्यार्जुनं वीरं राजभिर्बहुभिर्वृतः ।  
@@ -1102,6 +1284,19 @@ _संजय कहते हैं—_ महाराज! जब सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O Bharata, a dreadful battle took place between thy army and the Pandavas, in which blood ran like water." [^g6_6_85_3_n1] [^g6_6_85_3_n2] [^g6_6_85_3_n3] [^g6_6_85_3_n4]
+
+[^g6_6_85_3_n1]: These, in Hindu physiology, are the three humours of the body always contending for mastery over the vital forces.
+
+[^g6_6_85_3_n2]: Bhima had vowed to slay the sons of Dhritarashtra; therefore, Abhimanyu liked not to falsify his uncle's vow by himself slaying any of them.
+
+[^g6_6_85_3_n3]: Instead of yat in the beginning of the second line, yada would be better. None of the printed text, however, have yada.
+
+[^g6_6_85_3_n4]: In the first line of 50, the Bengal reading is Satam. I prefer the Bombay reading which is atyantam. For, again, paryayasya in the beginning of the second line, the Bombay text reads anayassa which is better.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

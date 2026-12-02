@@ -37,6 +37,11 @@ title_full = "004 विदुरजीका धृतराष्ट्रक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said,--"After the Pandavas had gone to the forest, Dhritarashtra the son of Amvika, whose knowledge was his eye, became exceedingly sorrowful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनं प्रविष्टेष्वथ पाण्डवेषु  
@@ -71,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seated at his ease the king addressed these words to the virtuous Vidura of profound intelligence, 'Thy understanding is as clear as that of Bhargava. Thou knowest also all the subtleties or morality, and thou lookest on all the Kauravas with an equal eye. O, tell me what is proper for me and them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञा च ते भार्गवस्येव शुद्धा  
@@ -99,6 +109,17 @@ _धृतराष्ट्र बोले—_ विदुर! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Vidura, things having thus taken their course, what should we do now? How may I secure the goodwill of the citizens so that they may not destroy us to the roots? O, tell us all, since thou art conversant with every excellent expedient.' [^g3_3_4_1_n1] [^g3_3_4_1_n2]
+
+[^g3_3_4_1_n1]: Dhritarashtra being blind is described as Pragnachakshu, i.e. having knowledge for his eye. It may also mean. "Of the prophetic eye."
+
+[^g3_3_4_1_n2]: The great preceptor of the Asuras, viz., Sukra, possessing the highest intelligence as evidenced by his various works on all manner of subjects particularly, the Sukra-niti.
+
+"Vidura said, 'The three-fold purposes, O king (viz., profit, pleasure, and salvation), have their foundations in virtue, and the sages say that a kingdom also standeth on virtue as its basis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +154,11 @@ _धृतराष्ट्र बोले—_ विदुर! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O monarch, according to the best of thy power, cherish thou virtuously thy own sons and those of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +201,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 
 स इति । य उक्तविधः स एव धर्मो युधिष्ठिररूपो विप्रलब्धः वञ्चितः अक्षवत्यां द्यूतक्रीडायां सत्या सन्धा प्रतिज्ञा यस्य तम् ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आहवाय द्यूतयुद्धाय । गाण्डीवे संशयित इत्यत्र गाण्डीवे कथञ्चित् संशयिते सं सम्यक् शयिते ग्लहार्थं तेषां गृहे शयनं प्रापिते सति नः राज्यप्राप्तिः संशयिता सन्दिग्धा भवेत् । तस्मादायुधानां ग्लहं सर्वथा न करोमीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -186,6 +217,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That virtue had been beguiled by wicked souls with Suvala's son at their head, when thy sons invited the righteous Yudhishthira and defeated him in the match at dice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +258,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, of this deed of utter iniquity I behold this expiation whereby, O chief of the Kurus, thy son, freed from sin, may win back his position among good men. Let the sons of Pandu, obtain that which was given unto them by thee. For, verily, even this is the highest morality that a king should remain content with his own, and never covet another's possessions. Thy good name then would not suffer nor would family dissensions ensue, nor unrighteousness be thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् वै सर्वं पाण्डुपुत्रा लभन्तां  
@@ -251,6 +292,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This then is thy prime duty now,--to gratify the Pandavas and disgrace Sakuni.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यशो न नश्येज्ज्ञातिभेदश्च न स्याद्  
@@ -268,6 +314,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 
 एवं कृते सति त्वां धर्मो न स्यादिति नैव किं तु स्यादेव । स्यादित्यव्ययं सज्जेदित्यर्थे ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यस्याविभक्तम् इत्यत्र आ समन्तात् विभक्तमिति पदच्छेदः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -279,6 +330,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou wishest to restore to thy sons the good fortune they have lost, then, O king, do thou speedily adopt this line of conduct.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +374,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou dost not act so, the Kurus will surely meet with destruction, for neither Bhimasena nor Arjuna, if angry, will leave any of their foes unslain. What is there in the world which is unattainable to those who cannot among their warriors Savyasachin skilled in arms; who have the Gandiva, the most powerful of all weapons in the world, for their bow; and who have amongst them the mighty Bhima also as a warrior?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +445,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Formerly, as soon as thy son was born, I told thee,--Forsake thou this inauspicious child of thine. Herein lieth the good of thy race.--But thou didst not then act accordingly. Nor also, O king, have I pointed out to thee the way of thy welfare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येतदेवमनुमन्ता सुतस्ते  
@@ -412,6 +478,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou doest as I have counselled, thou shalt not have to repent afterwards. If thy son consent to reign in peace jointly with the sons of Pandu, passing thy days in joy thou shalt not have to repent. Should it be otherwise, abandon thou thy child for thy own happiness. Putting Duryodhana aside, do thou install the son of Pandu in the sovereignty, and let, O king, Ajatasatru, free from passion, rule the earth virtuously. All the kings of the earth, then, like Vaisyas, will, without delay, pay homage unto us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +519,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, let Duryodhana and Sakuni and Karna with alacrity wait upon the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजन् पार्थिवाः सर्व एव  
@@ -478,6 +554,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And let Dussasana, in open court, ask forgiveness of Bhimasena and of the daughter of Drupada also. And do thou pacify Yudhishthira by placing him on the throne with every mark of respect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनो याचतु भीमसेनं  
@@ -504,6 +585,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Asked by thee, what else can I counsel thee to do? By doing this, O monarch, thou wouldst do what was proper.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +618,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Dhritarashtra said, 'These words, O Vidura, then thou hast spoken in this assembly, with reference to the Pandavas and myself, are for their good but not for ours. My mind doth not approve them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वाक्यं विदुर यत् ते सभाया-  
@@ -549,6 +640,13 @@ _धृतराष्ट्रने कहा—_ विदुर! तुम�
 
 नावैति नाङ्गीकरोति ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+निष्प्रलापाः ‘प्रलापोऽनर्थकं वच’ २ इत्यभिधानात् व्यर्थवाक्यरहिताः हे पाण्डवाः तस्मिन् सत्ये सत्यपि एवं प्रवृत्तिर्यस्य स राजा ।
+
+एतद्वाक्यं विदुरोक्तम् इत्यत्र हे विदुर एतद्वाक्यं सभायां द्यूतसभायां उक्तं, मां प्राप्य पाण्डवानुद्दिश्य इह रहसि प्रोक्तं तदेव वाक्यं प्रोक्तं मम चेतः नावैति न प्राप्नोति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -560,6 +658,11 @@ _धृतराष्ट्रने कहा—_ विदुर! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How hast thou settled all this in thy mind now? When thou hast spoken all this on behalf of the Pandavas, I perceive that thou art not friendly to me. How can I abandon my son for the sake of the sons of Pandu?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +681,12 @@ _धृतराष्ट्रने कहा—_ विदुर! तुम�
 
 तत्र हेतुमाह इदमिति । तथा दुर्योधनबन्धनं युधिष्ठिराय राज्यप्रदानमित्येवं प्रकारकं सुखोपायं यत् आत्थ तत् इदं कुत एव निश्चितं न कुतश्चित् । गत इति पाठे पाण्डवानामर्थे गतः प्राप्त इत्यर्थः लब्धपदाः पाण्डवा मदीयान् न हिंस्युरित्यत्र नियामकं नास्तीति भावः ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इदं त्विदानीं कृतम् इत्यत्र येन कारणेन तेषां पाण्डवानामर्थे यथार्थम् अर्थं पाण्डवप्रयोजनं यथा अनतिक्रम्य इदं  
+पाण्डवानामर्धराज्यदानं त्वया इदानीं निश्चितमेव कृतम् । तेन कारणेन त्वं मम अहित इति मन्ये । पाण्डवार्थे पुत्रं त्यजेयमित्येतत् कथं हि, न कथञ्चिदिति पदयोजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -589,6 +698,11 @@ _धृतराष्ट्रने कहा—_ विदुर! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Doubtless they are my sons, but Duryodhana is sprung from my body. Who then, speaking with impartiality, will ever counsel me to renounce my own body for the sake of others?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +733,11 @@ _धृतराष्ट्रने कहा—_ विदुर! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Vidura, all that thou sayest is crooked, although I hold thee in high esteem. Stay or go as thou likest. However much may she be humoured, an unchaste will forsaketh her husband.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +773,11 @@ _धृतराष्ट्रने कहा—_ विदुर! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, O king, saying this Dhritarashtra rose suddenly and went into the inner apartments. And Vidura, saying 'This race is doomed' went away to where the sons of Pritha were.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा धृतराष्ट्रोऽन्वपद्य-  
@@ -680,6 +804,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 नेदमस्ति इदं कुलम् ॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चकर्थ, इदानीम् इत्यत्र प्रश्नं चकर्थेति योग्यपदाध्याहारः ।
+
+नेदमस्ति इत्यत्र इदं सन्धिकार्यं नास्तीति भाषमाण इत्यर्थः ।
 </details>
 </details>
 

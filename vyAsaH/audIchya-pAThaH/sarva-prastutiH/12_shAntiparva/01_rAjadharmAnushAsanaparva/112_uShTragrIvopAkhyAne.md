@@ -79,6 +79,13 @@ _भीष्मजीने कहा—_ नरेश्वर! राजा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'What acts should be done by a king, and what are those acts by doing which a king may become happy? Tell me this in detail, O thou that art the foremost of all persons acquainted with duties.'
+
+"Bhishma said, 'I shall tell thee what thou wishest to know. Listen to the settled truth about what should be done in this world by a king and what those acts are by doing which a king may become happy. A king should not behave after the manner disclosed in the high history of a camel of which we have heard. Listen to that history then, O Yudhishthira!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैवं वर्तितव्यं स्म यथेदमनुशुश्रुम।  
@@ -104,6 +111,11 @@ _भीष्मजीने कहा—_ नरेश्वर! राजा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There was, in the Krita age, a huge camel who had recollection of all the acts of his former life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +143,11 @@ _भीष्मजीने कहा—_ नरेश्वर! राजा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Observing the most rigid vows, that camel practised very severe austerities in the forest. Towards the conclusion of his penances, the puissant Brahman became gratified with him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसस्तस्य चान्तेऽथ प्रीतिमानभवद् विभुः।  
@@ -156,6 +173,13 @@ _भीष्मजीने कहा—_ नरेश्वर! राजा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Grandsire, therefore, desired to grant him boons.'
+
+"The camel said, 'Let my neck, O holy one, become long through thy grace, so that, O puissant lord, I may be able to seize any food that may lie even at the end of even a hundred Yojanas.' The high-souled giver of boons said, 'Let it be so.' The camel then, having obtained the boon, returned to his own forest. The foolish animal, from the day of obtaining the boon, became idle. Indeed, the wretch, stupefied by fate, did not from that day go out for grazing. One day, while extending his long neck of a hundred Yojanas, the animal was engaged in picking his food without any labour, a great storm arose.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवंस्त्वत्प्रसादान्मे दीर्घा ग्रीवा भवेदियम्।  
@@ -175,6 +199,11 @@ _ऊँट बोला—_ भगवन्! आपकी कृपासे म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The camel, placing his head and a portion of the neck within the cave of a mountain, resolved to wait till the storm would be over.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +245,11 @@ _ऊँट बोला—_ भगवन्! आपकी कृपासे म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile it began to pour in torrents, deluging the whole earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कदाचित् प्रसार्यैव तां ग्रीवां शतयोजनाम्।  
@@ -256,6 +290,11 @@ _ऊँट बोला—_ भगवन्! आपकी कृपासे म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A jackal, with his wife, drenched by the rain and shivering with cold, dragged himself with difficulty towards that very cave and entered it quickly for shelter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शीतपरीताङ्गो जम्बुकः क्षुच्छ्रमान्वितः।  
@@ -275,6 +314,11 @@ _ऊँट बोला—_ भगवन्! आपकी कृपासे म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Living as he did upon meat, and exceedingly hungry and tired as he was, O bull of Bharata's race, the jackal, seeing the camel's neck, began to eat as much of it as he could.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +360,11 @@ _ऊँट बोला—_ भगवन्! आपकी कृपासे म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The camel, when he perceived that his neck was being eaten, strove in sorrow to shorten it. But as he moved it up and down, the jackal and his wife, without losing their hold of it, continued to eat it away. Within a short time the camel was deprived of life. The jackal then, having (thus) slain and eaten the camel, came out of the cave after the storm and shower had ceased. Thus did that foolish camel meet with his death. Behold, what a great evil followed in the train of idleness. As regards thyself, avoiding idleness and restraining thy senses, do everything in the world with proper means.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावदूर्ध्वमधश्चैव ग्रीवां संक्षिपते पशुः।  
@@ -355,6 +404,11 @@ _ऊँट बोला—_ भगवन्! आपकी कृपासे म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Manu himself has said that victory depends upon intelligence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +454,11 @@ _ऊँट बोला—_ भगवन्! आपकी कृपासे म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All acts that are accomplished with the aid of intelligence are regarded as the foremost, those achieved with the aid of arms are middling, those achieved with the aid of feet are inferior, while those done by carrying loads are the lowest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +506,11 @@ _ऊँट बोला—_ भगवन्! आपकी कृपासे म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the king is clever in the transaction of business and restrains his senses, his kingdom endures. Manu himself has said that it is with the aid of the intelligence that an ambitious person succeeds in achieving victories. In this world, O Yudhishthira, they who listen to wise counsels that are not generally known, that are, O sinless one, possessed of allies, and that act after proper scrutiny, succeed in achieving all their objects. A person possessed of such aids succeeds in ruling the entire earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुह्यं मन्त्रं श्रुतवतः सुसहायस्य चानघ।  
@@ -475,6 +539,11 @@ _ऊँट बोला—_ भगवन्! आपकी कृपासे म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou that art possessed of prowess like that of Indra himself, this has been said by wise men of ancient times conversant with the ordinances laid down in the scriptures. I, also, with sight directed to the scriptures, have said the same to thee. Exercising thy intelligence, do thou act in this world, O king!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

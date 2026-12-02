@@ -29,6 +29,11 @@ title_full = "101 श्रीकृष्ण और अर्जुनको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'Behold, O Dhananjaya, this Suyodhana who hath transgressed us! I regard this as highly wonderful. There is no car-warrior equal to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्रंसन्त इव मज्जानस्तावकानां भयान्नृप।  
@@ -73,6 +78,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His arrows are far-reaching.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +129,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is a great bowman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावतीत्य रथानीकं विमुक्तौ पुरुषर्षभौ।  
@@ -164,6 +179,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Accomplished as he is in weapons, it is exceedingly difficult to vanquish him in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुक्तौ शस्त्रसम्बाधाद् द्रोणानीकात्‌ सुदुर्भिदात्।  
@@ -184,6 +204,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty son of Dhritarashtra strikes hard, and is conversant with all modes of warfare.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +367,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Brought up in great luxury, he is much regarded by even the foremost of car-warriors. He is well-accomplished, and, O Partha, he always hates the Pandavas. For these reasons, O sinless one, I think, thou shouldst now fight with him. Upon him resteth, as upon a stake at dice, victory or the reverse. Upon him, O Partha, vomit that poison of thy wrath which thou hast cherished so long. This mighty car-warrior is the root of all the wrongs on the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असौ मध्ये कृतः षड्भिर्धार्तराष्ट्रैर्महारथैः।  
@@ -461,6 +491,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is now within reach of thy shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा हि मुखवर्णोऽयमनयोरिति मेनिरे।  
@@ -502,6 +537,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Look after thy success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -764,6 +804,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why hath king Duryodhana, desirous as he is of kingdom, come to battle with thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणेनाबद्धकवचो राजा दुर्योधनस्ततः ।  
@@ -783,6 +828,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By good luck, it is that he is now arrived within reach of thy arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +859,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do that, O Dhananjaya, by which he may be deprived on his very life. Reft of his senses through pride of affluence, he hath never felt any distress. O bull among men, he doth not know also thy prowess in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वेषु सैन्येषु वादित्राणि प्रहृष्टवत्।  
@@ -828,6 +883,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the three worlds with the celestials, the Asuras, and human beings, cannot venture to vanquish thee in battle. What need be said, therefore, of single Duryodhana? By good luck it is, O Partha, that he hath approached the vicinity of thy car. O mighty-armed one, slay him as Purandara slew Vritra. O sinless one, this Duryodhana hath endeavoured to bring evil on you. By deceit he cheated king Yudhishthira at dice. O giver of honours, sinless though you all are, this prince of sinful soul has always done various evil acts towards him. Nobly resolved upon battle, O Partha, slay without any scruple this wicked wight, who is ever wrathful and ever cruel, and who is the very embodiment of avarice. Remembering the deprivation of your kingdom by deceit, your exile into the woods, and the wrongs of Krishna, put forth thy prowess, O son of Pandu! By good luck, it is that he stayeth within the range of the shafts. By good luck, it is that staying before thee he endeavours to resist thy purpose. By good luck, it is that he knows today that he will have to fight with thee in the battle. By good luck, it is that all your purposes, even those that are not presently entertained by you, will be crowned with fruition. Therefore, Partha, slay this wretch of his race, viz., the son of Dhritarashtra, in battle, as Indra had in days of yore, slain the Asura Jambha in the battle between the celestials and the Asuras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -849,6 +909,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If he is slain by thee, thou canst then pierce through this masterless host. Cut the very root of these wicked-souled wretches.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च ते सिन्धुराजस्य गोप्तारः पावकोपमाः।  
@@ -868,6 +933,13 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the avabhritha of this hostility be now accomplished.' [^g7_7_101_1_n1]
+
+[^g7_7_101_1_n1]: Avabhritha is the final bath undergone, on completion of as sacrifice by the person performing the sacrifice. The slaughter of Duryodhana would according to Krishna, be the avabhritha of the sacrifice of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

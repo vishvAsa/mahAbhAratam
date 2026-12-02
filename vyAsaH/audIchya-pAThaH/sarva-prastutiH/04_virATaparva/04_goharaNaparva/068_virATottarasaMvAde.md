@@ -127,6 +127,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 5–7)</summary>
+
+"Vaisampayana said, 'Then Bhuminjaya, the eldest son of the king, entered, and having worshipped the feet of his father approached Kanka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसर्जयामास तदा द्विजांश्च प्रकृतीस्तथा।  
@@ -170,6 +175,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 8–10)</summary>
+
+And he beheld Kanka covered with blood, and seated on the ground at one end of the court, and waited upon by the Sairindhri.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +256,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing this, Uttara asked his father in a hurry, saying, 'By whom, O king, hath this one been struck? By whom hath this sinful act been perpetrated?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् गच्छन्तु मे योधा बलेन महता वृताः।  
@@ -267,6 +282,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 12–14)</summary>
+
+"Virata said, 'This crooked Brahmana hath been struck by me. He deserveth even more than this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +344,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 15–17)</summary>
+
+When I was praising thee, he praised that person of the third sex.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +419,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 18–20)</summary>
+
+"Uttara said, 'Thou hast, O king, committed an improper act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञस्तत् सर्वमाचख्यौ मन्त्री विजयमुत्तमम्।  
@@ -459,6 +489,11 @@ _युधिष्ठिरने कहा—_ महाराज! सौभ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 21–26)</summary>
+
+Do thou speedily propitiate him so that the virulent poison of a Brahmana's curse may not consume thee to thy roots!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -560,6 +595,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 27–33)</summary>
+
+"Vaisampayana continued, 'Having heard the words of his son, Virata, that enhancer of the limits of his kingdom, began to soothe Kunti's son, who was like unto a fire hid in ashes, for obtaining his forgiveness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,6 +784,11 @@ _कंक बोले—_ सबको मान देनेवाले म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 34–54)</summary>
+
+And unto the king desirous of obtaining his pardon the Pandava replied, 'O king, I have long ago forgiven it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1154,6 +1199,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 55–56)</summary>
+
+Anger I have none.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्य हि महाबाहो व्रतमेतत् समाहितम्।  
@@ -1206,6 +1256,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 57–58)</summary>
+
+Had this blood from my nostrils fallen on the ground, then, without doubt, thou, O monarch, wouldst have been destroyed with thy kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राज्ञः सुतो ज्येष्ठः प्राविशत्‌ पृथिवीञ्जयः।  
@@ -1250,6 +1305,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 59–60)</summary>
+
+I do not, however, blame thee, O king, for having struck an innocent person.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1308,6 +1368,11 @@ _विराटने कहा—_ बेटा! मैंने ही इस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For, O king, they that are powerful generally act with unreasoning severity.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकार्यं ते कृतं राजन् क्षिप्रमेव प्रसाद्यताम्।  
@@ -1332,6 +1397,11 @@ _उत्तर बोले—_ राजन्! आपने इन्हे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 62–66)</summary>
+
+"Vaisampayana continued, 'When the bleeding had stopped, Vrihannala entered (the council-room) and having saluted both Virata and Kanka, stood silent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1443,6 +1513,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king, having appeased the chief of the Kurus, began to praise, in Savyasachin's hearing, Uttara who had returned from the battle. And the king said, 'O enhancer of the joys of Kekaya's princess, in thee have I truly a son! I never had nor shall have, a son that is equal to thee! How, indeed, couldst thou, O Child, encounter that Karna who leaveth not a single mark unhit amongst even a thousand that he may aim at all at once? How couldst thou, O child, encounter that Bhishma who hath no equal in the whole world of men? How also couldst thou, O child, encounter Drona, that foremost of all wielders of weapons, that preceptor of the Vrishnis and Kauravas, twice-born one who may be regarded as the preceptor of all the Kshatriyas? How couldst thou meet in battle the celebrated Aswatthaman?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षामयित्वा तु कौरव्यं रणादुत्तरमागतम्।  
@@ -1462,6 +1537,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 68–70)</summary>
+
+How couldst thou, O child, encounter that Duryodhana, the prince who is capable of piercing even a mountain with his mighty arrows?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1526,6 +1606,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 71–72)</summary>
+
+My foes have all been thrashed. A delicious breeze seems to blow around me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्यो वृष्णिवीराणां कौरवाणां च यो द्विजः।  
@@ -1566,6 +1651,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 73–74)</summary>
+
+And since thou hast recovered in battle the whole of my wealth that had been seized by the Kurus, it seems that all those mighty warriors were struck with panic.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1611,6 +1701,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 75–76)</summary>
+
+Without doubt, thou, O bull amongst men, has routed the foe and snatched away from them my wealth of kine, like his prey from a tiger.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

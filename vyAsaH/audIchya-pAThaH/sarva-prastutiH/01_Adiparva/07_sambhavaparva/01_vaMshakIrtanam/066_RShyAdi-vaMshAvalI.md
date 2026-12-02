@@ -47,6 +47,13 @@ title_full = "066 महर्षियों तथा कश्यप-पत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'It is known that the spiritual sons of Brahman were the six great Rishis (already mentioned). There was another of the name of Sthanu. And the sons of Sthanu, gifted with great energy, were, it is known, eleven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः।  
@@ -62,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 षट्षष्टितमः अध्यायः ब्रह्मण इति षण्महर्षयः स्थाणुश्च सप्तम इति बोध्यम् । तत्रादौ स्थाणु सन्ततिमेवाह एकादशेति ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्थाणोश्चैव हि मानसा इत्यत्र स्थिरत्वात् स्थाणुः ब्रह्मा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -73,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They were Mrigavayadha, Sarpa, Niriti of great fame: Ajaikapat, Ahivradhna, and Pinaki, the oppressor of foes; Dahana and Iswara, and Kapali of great splendour; and Sthanu, and the illustrious Bharga. These are called the eleven Rudras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +121,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been already said, that Marichi, Angiras. Atri, Pulastya, Pulaha, and Kratu--these six great Rishis of great energy--are the sons of Brahman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरीचिरङ्गिरा अत्रिः पुलस्त्यः पुलहः क्रतुः।  
@@ -125,6 +147,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is well-known in the world that Angiras's sons are three,--Vrihaspati, Utathya, and Samvarta, all of rigid vows. And, O king, it is said that the sons of Atri are numerous. And, being great Rishis, they are all conversant with the Vedas, crowned with ascetic success, and of souls in perfect peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +175,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O tiger among kings, the sons of Pulastya of great wisdom are Rakshasas, Monkeys, Kinnaras (half-men and half-horses), and Yakshas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसाश्च पुलस्त्यस्य वानराः किन्नरास्तथा।  
@@ -167,6 +199,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, the son of Pulaha were, it is said, the Salabhas (the winged insects), the lions, the Kimpurushas (half-lions and half-men), the tigers, bears, and wolves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +236,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the sons of Kratu, sacred as sacrifices, are the companions of Surya, (the Valikhilyas), known in three worlds and devoted to truth and vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रतोः क्रतुसमाः पुत्राः पतङ्गसहचारिणः।  
@@ -214,6 +256,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 पतङ्गसहचारिणः सूर्यसहचरा वालखिल्याः ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पतङ्गसहचारिण इत्यत्र पतङ्गः सूर्यः । ऽपतङ्गौ पक्षिसूर्यौ चऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -223,6 +270,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O protector of the Earth, the illustrious Rishi Daksha, of soul in complete peace, and of great asceticism, sprung from the right toe of Brahman. And from the left toe of Brahman sprang the wife of the high-souled Daksha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +296,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Muni begat upon her fifty daughters; and all those daughters were of faultless features and limbs and of eyes like lotus-petals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वामादजायताङ्‌गुष्ठाद् भार्या तस्य महात्मनः।  
@@ -263,6 +320,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the lord Daksha, not having any sons, made those daughters his Putrikas (so that their sons might belong both to himself and to their husbands).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +348,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Daksha bestowed, according to the sacred ordinance, ten of his daughters on Dharma, twenty-seven on Chandra (the Moon), and thirteen on Kasyapa. Listen as I recount the wives of Dharma according to their names.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददौ स दश धर्माय सप्तविंशतिमिन्दवे।  
@@ -307,6 +374,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are ten in all--Kirti, Lakshmi, Dhriti, Medha, Pushti, Sraddha, Kria, Buddhi, Lajja, and Mali. These are the wives of Dharma as appointed by the Self-create.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +406,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is known also throughout the world that the wives of Soma (Moon) are twenty-seven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +446,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the wives of Soma, all of sacred vows, are employed in indicating time; and they are the Nakshatras and the Yoginis and they became so for assisting the courses of the worlds.
+
+"And Brahman had another son named Manu. And Manu had a son of the name of Prajapati. And the sons of Prajapati were eight and were called Vasus whom I shall name in detail. They were Dhara, Dhruva, Soma, Aha, Anila, Anala, Pratyusha, and Prabhasa. These eight are known as the Vasus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वा नक्षत्रयोगिन्यो लोकयात्राविधानतः ।  
@@ -387,6 +471,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 नक्षत्रयोगिन्यो नक्षत्रनामयुक्ताः विधानतः विधानार्थम् अभवन् । पैतामहो देवो धर्मः पितामहस्तनाज्जातत्वात् । तस्य पितामहस्य पुत्रो दक्षः । तदङ्गुष्ठाज्जातत्वात् । तस्य सम्बन्धिनी वसुनाम्नी कन्या तस्यां धर्माद्वसवोऽष्टौ जाता इत्यर्थः । 'वसोस्तु वसवः पुत्रा' इत्यन्यत्रोक्तेः ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पितामहो मुनिर्देव इत्यत्र देवः पितामहः मुनिः आदिमुनिः, तस्य पुत्रः परम्परया पुत्रः प्रजापतिः कश्यपः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -398,6 +487,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of these, Dhara and the truth-knowing Dhruva were born of Dhumra; Chandramas (Soma) and Swasana (Anila) were born of the intelligent Swasa; Aha was the son of Rata: and Hutasana (Anala) of Sandilya; and Pratyusha and Prabhasa were the sons of Prabhata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +520,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Dhara had two sons, Dravina and Huta-havya-vaha. And the son of Dhruva is the illustrious Kala (Time), the destroyer of the worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धरस्य पुत्रो द्रविणो हुतहव्यवहस्तथा।  
@@ -445,6 +544,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Soma's son is the resplendent Varchas. And Varchas begot upon his wife Manohara three sons--Sisira, and Ramana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +570,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son of Aha were Jyotih, Sama, Santa, and also Muni. And the son of Agni is the handsome Kumara born in a forest of reeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अह्नः सुतस्तथा ज्योतिः शमः शान्तस्तथा मुनिः।  
@@ -485,6 +594,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, he is also called Kartikeya because he was reared by Krittika and others. And, after Kartikeya, there were born his three brothers Sakha, Visakha, Naigameya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +627,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the wife of Anila is Siva, and Siva's son were Manojava and Avijnataagati. These two were the sons of Anila.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिलस्य शिवा भार्या तस्याः पुत्रो मनोजवः।  
@@ -535,6 +654,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Pratyusha, you must know, is the Rishi named Devala; and Devala had two sons who were both exceedingly forgiving and of great mental power. And the sister of Vrihaspati, the first of women, uttering the sacred truth, engaged in ascetic penances, roamed over the whole earth; and she became the wife of Prabhasa, the eighth Vasu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +683,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she brought forth the illustrious Viswakarman, the founder of all arts. And he was the originator of a thousand arts, the engineer of the immortals, the maker of all kinds of ornaments, and the first of artists. And he it was who constructed the celestial cars of the gods, and mankind are enabled to live in consequence of the inventions of that illustrious one. And he is worshipped, for that reason, by men. And he is eternal and immutable, this Viswakarman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वकर्मा महाभागो जज्ञे शिल्पप्रजापतिः।  
@@ -578,6 +707,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And the illustrious Dharma, the dispenser of all happiness, assuming a human countenance, came out through the right breast of Brahman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -629,6 +763,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 ब्रह्माजीके दाहिने स्तनको विदीर्ण करके मनुष्यरूपमें भगवान् धर्म प्रकट हुए, जो सम्पूर्ण लोकोंको सुख देनेवाले हैं॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्रह्मणः पुरुषोत्तम इत्यत्र पुरुषः उत्तमो भवति यस्माद्धर्मात् स पुरुषोत्तमः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -638,6 +777,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Ahasta (Dharma) hath three excellent sons capable of charming every creature. And they are Sama, Kama, Harsha (Peace, Desire, and Joy). And by their energy they are supporting the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -664,6 +808,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the wife of Kama is Rati, of Sama is Prapti; and the wife of Harsha is Nanda. And upon them, indeed, are the worlds made to depend.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामस्य तु रतिर्भार्या शमस्य प्राप्तिरङ्गना।  
@@ -674,6 +823,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 कामकी पत्नीका नाम रति है। शमकी भार्या प्राप्ति है। हर्षकी पत्नी नन्दा है। इन्हींमें सम्पूर्ण लोक प्रतिष्ठित हैं॥३३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नन्दी तु भार्या हर्षस्य इत्यत्र नन्दयतीति नन्दी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -683,6 +837,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And the son of Marichi is Kasyapa. And Kasyapa's offspring are the gods and the Asuras. And, therefore, is Kasyapa, the Father of the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -705,6 +864,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Tvashtri, of the form of Vadava (a mare), became the wife of Savitri. And she gave birth, in the skies, to two greatly fortunate twins, the Aswins. And, O king, the sons of Aditi are twelve with Indra heading them all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -731,6 +895,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 वडवा अश्वा । अन्तरिक्षे अश्विनावसूत नासिकया शुक्रप्रक्षेपात् ॥३५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वडवारूपधारिणी इत्यत्र वडवा अश्वा । ऽवाम्यश्वा वडवाऽ इत्यमरः । असूयत असूत । स्वार्थिको णिच् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -740,6 +909,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the youngest of them all was Vishnu upon whom the worlds depend.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +940,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"These are the thirty-three gods (the eight Vasus, the eleven Rudras, the twelve Adityas, Prajapati, and Vashatkara). I shall now recount their progeny according to their Pakshas, Kulas, and Ganas. The Rudras, the Saddhyas, the Maruts, the Vasus, the Bhargavas, and the Viswedevas are each reckoned as a Paksha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्राणामपरः पक्षः साध्यानां मरुतां तथा।  
@@ -776,6 +955,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 रुद्रोंका एक अलग पक्ष या गण है, साध्य, मरुत् तथा वसुओंका भी पृथक्-पृथक् गण है। इसी प्रकार भार्गव तथा विश्वेदेवगणको भी जानना चाहिये॥३८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रुद्राणामपरं पक्षम् इत्यत्र रुद्राणामपरं पक्षं अपरपक्षाभिमानिदेवतागणं रुद्राणां पक्षं विद्यादित्यावृत्त्या योजना । साध्यानां मरुतां तथा वसूनां च भार्गवं पक्षं विद्यात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -785,6 +969,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Garuda the son of Vinata and the mighty Aruna also, and the illustrious Vrihaspati are reckoned among the Adityas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +995,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The twin Aswins, all annual plants, and all inferior animals, are reckoned among the Guhyakas.
+
+"These are the Ganas of the gods recited to thee, O king! This recitation washes men of all sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्विनौ गुह्यकान् विद्धि सर्वौषध्यस्तथा पशून्।  
@@ -816,6 +1012,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 अश्विनीकुमार, सर्वौषधि तथा पशु—इन सबको गुह्यकसमुदायके भीतर समझो। राजन्! ये देवगण तुम्हें क्रमशः बताये गये हैं॥४०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अश्विभ्यां गुह्यकान्विद्धि इत्यत्र सर्वौषध्यः सर्वौषधीः पशून् गुह्यकांश्च अश्विभ्यां विद्यादिति पक्षैरित्यत्रोक्तपक्षभूतदेवा नां निर्णयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -825,6 +1026,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The illustrious Bhrigu came out, ripping open the breast of Brahman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -847,6 +1053,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The learned Sukra is Bhrigu's son. And the learned Sukra becoming a planet and engaged according to the command of the Self-existent in pouring and withholding rain, and in dispensing and remitting calamities, traverses, for sustaining the lives of all the creatures in the three worlds, through the skies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृगोः पुत्रः कविर्विद्वाञ्छुक्रः कविसुतो ग्रहः।  
@@ -863,6 +1074,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 शुक्रो ग्रहत्वादेव लोकानां प्राणयात्रायां वर्षाऽवर्षादिकार्ये नियुक्तः ॥४२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वर्षावर्षे नयानये । स्वयम्भुवा नियुक्त इत्यत्र वर्षं च अवर्षं च वर्षावर्षं, नयश्च अनयश्च नयानयमिति द्वन्द्वैकवद्भावेन सप्तमी । तत्र शुक्रः स्वयम्भुवा नियुक्तः सन् परिधावति ज्योतिश्चक्रे स्थित्वा भुवनं परितो धावति । स्वानुकूलगत्या वर्षं स्वानुकूलस्थित्या नयं विपरीते विपर्ययं च दर्शयतीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -872,6 +1088,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the learned Sukra, of great intelligence and wisdom, of rigid vows, leading the life of a Brahmacharin, divided himself in twain by power of asceticism, and became the spiritual guide of both the Daityas and the gods. And after Sukra was thus employed by Brahman in seeking the welfare (of the gods and the Asuras), Bhrigu begot another excellent son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -908,6 +1129,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 ब्रह्माजीने जब भृगुपुत्र शुक्रको जगत्‌के योगक्षेमके कार्यमें नियुक्त कर दिया, तब महर्षि भृगुने एक दूसरे निर्दोष पुत्रको जन्म दिया॥४४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्मिन्नियुक्ते गुरुणा इत्यत्र गुरुणा ब्रह्मणा । ‘विधिना’ इति पाठे स्पष्टोऽर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -917,6 +1143,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This was Chyavana who was like the blazing sun, of virtuous soul, and of great fame. And he came out of his mother's womb in anger and became the cause of his mother's release, O king (from the hands of the Rakshasas). And Arushi, the daughter of Manu, became the wife of the wise Chyavana. And, on her was begotten Aurva of great reputation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -928,6 +1159,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 जिसका नाम था च्यवन। महर्षि च्यवनकी तपस्या सदा उद्दीप्त रहती है। वे धर्मात्मा और यशस्वी हैं। भारत! वे अपनी माताको संकटसे बचानेके लिये रोषपूर्वक गर्भसे च्युत हो गये थे (इसीलिये च्यवन कहलाये)॥४५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्मात्मानमतीन्द्रियम् इत्यत्र इन्द्रियाण्यतिक्रम्य वर्तमानः अतीन्द्रियः जितेन्द्रिय इत्यर्थः । तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -937,6 +1173,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he came out, ripping open the thigh of Arushi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -948,6 +1189,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 मनुकी पुत्री आरुषी मनीषी च्यवन मुनिकी पत्नी थी। उससे महायशस्वी और्व मुनिका जन्म हुआ। वे अपनी माताकी ऊरु (जाँघ) फाड़कर प्रकट हुए थे; इसलिये और्व कहलाये॥४६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऊरुं भित्त्वा विनिर्गत इत्यत्र ऊरुं मातुरूतुम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -957,6 +1203,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Aurva begot Richika. And Richika even in his boyhood became possessed of great power and energy, and of every virtue. And Richika begot Jamadagni. And the high-souled Jamadagni had four sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -979,6 +1230,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the youngest of them all was Rama (Parasurama). And Rama was superior to all his brothers in the possession of good qualities. And he was skilful in all weapons, and became the slayer of the Kshatriyas. And he had his passions under complete control.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जमदग्नेस्तु चत्वार आसन् पुत्रा महात्मनः।  
@@ -1000,6 +1256,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Aurva had a hundred sons with Jamadagni the eldest. And these hundred sons had offspring by thousands spread over this earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 और्वस्यासीत् पुत्रशतं जमदग्निपुरोगमम् ।  
@@ -1019,6 +1280,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And Brahman had two other sons, viz., Dhatri and Vidhatri who stayed with Manu. Their sister is the auspicious Lakshmi having her abode amid lotuses. And the spiritual sons of Lakshmi are the sky-ranging horses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1053,6 +1319,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the daughter born of Sukra, named Divi, became the eldest wife of Varuna. Of her were born a son named Vala and a daughter named Sura (wine), to the joy of the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोरेव स्वसा देवी लक्ष्मीः पद्मगृहा शुभा।  
@@ -1072,6 +1343,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 एवमुपपादितारम्भं सृष्ट्यन्तरं वक्तुमुपक्रमते । वरुणस्येत्यादिना । वरुणस्य शुक्रात् ज्येष्ठाबलं पुत्रं सुरां च पुत्रीं व्यजायतेति सम्बन्धः ॥५२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तयोस्तु भगिनी ज्येष्ठा लक्ष्मीः पद्मगृहा इत्यत्र तयोः धातृविधात्रोः ।
+
+सुरां च सुरनन्दिनीम् इत्यत्र सुरां वारुणीम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1081,6 +1359,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Adharma (Sin) was born when creatures (from want of food) began to devour one another. And Adharma always destroys every creature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1092,6 +1375,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 तदनन्तर एक समय ऐसा आया, जब प्रजा भूखसे पीड़ित हो भोजनकी इच्छासे एक-दूसरेको मारकर खाने लगी, उस समय वहाँ अधर्म प्रकट हुआ, जो समस्त प्राणियोंका नाश करनेवाला है॥५३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अधर्मस्तत्र सञ्जात इत्यत्र तत्र सुरायाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1101,6 +1389,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Adharma hath Niriti for his wife, whence the Rakshasas who are called Nairitas (offspring of Niriti). And she hath also three other cruel sons always engaged in sinful deeds. They are Bhaya (fear), Mahabhaya (terror), and Mrityu (Death) who is always engaged in slaying every created thing. And, as he is all-destroying, he hath no wife, and no son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1122,6 +1415,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Tamra brought forth five daughters known throughout the worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भयो महाभयश्चैव मृत्युर्भूतान्तकस्तथा ।  
@@ -1141,6 +1439,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are Kaki (crow), Syeni (hawk), Phasi (hen), Dhritarashtri (goose), and Suki (parrot).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1184,6 +1487,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Kaki brought forth the crows; Syeni, the hawks, the cocks and vultures, Dhritarashtri, all ducks and swans; and she also brought forth all Chakravakas; and the fair Suki, of amiable qualities, and possessing all auspicious signs brought forth all the parrots.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्री तु हंसांश्च कलहंसांश्च सर्वशः।  
@@ -1196,6 +1504,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 कल्याणमयी धृतराष्ट्रीने सब प्रकारके हंसों, कल-हंसों तथा चक्रवाकोंको जन्म दिया। कल्याणमय गुणोंसे सम्पन्न तथा समस्त शुभ लक्षणोंसे युक्त यशस्विनी शुकीने शुकों (तोतों)-को ही उत्पन्न किया॥५८-५९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चक्रवाकांश्च भद्रं त इत्यत्र ‘भद्रं ते’ इति मध्ये मध्ये राज्ञ आशीर्दानाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1207,6 +1520,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Krodha gave birth to nine daughters, all of wrathful disposition. And their names were Mrigi, Mrigamanda, Hari, Bhadramana, Matangi, Sarduli, Sweta, Surabhi, and the agreeable Surasa blessed with every virtue. And, O foremost of men, the offspring of Mrigi are all animals of the deer species. And the offspring of Mrigamanda are all animals of the bear species and those called Srimara (sweet-footed).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1220,6 +1538,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 क्रोधवशाने नौ प्रकारकी क्रोधजनित कन्याओंको जन्म दिया। उनके नाम ये हैं—मृगी, मृगमन्दा, हरी, भद्रमना, मातंगी, शार्दूली, श्वेता, सुरभि तथा सम्पूर्ण शुभ लक्षणोंसे सम्पन्न सुन्दरी सुरसा॥६०-६१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततः क्रोधवशाः इत्यादिना पुनर्दक्षपुत्रीसन्तानमाह । विजज्ञे ह्यात्मसम्भवान् इत्यत्र आत्मसम्भवान् पुत्रान् विजज्ञे जनयामास ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1231,6 +1554,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhadramana begot the celestial elephants, Airavata. And the offspring of Hari are all animals of the simian species endued with great activity, so also all the horses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1252,6 +1580,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 ततस्त्वैरावतं नागं जज्ञे भद्रमनाः सुतम्।  
 ऐरावतः सुतस्तस्या देवनागो महागजः॥६३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सृमराश्चमरा अपि इत्यत्र सृमराः गवयाः । ‘सृमरो गवयः शशः’ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1263,6 +1596,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those animals also, that are called Go-langula (the cow-tailed), are said to be the offspring of Hari. And Sarduli begot lions and tigers in numbers, and also leopards and all other strong animals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1284,6 +1622,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 प्रजज्ञे त्वथ शार्दूली सिंहान्व्याघ्राननेकशः।  
 द्वीपिनश्च महासत्वान्सर्वानेव न सशंयः॥६५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सिंहान् व्याघ्रांश्च भारत इत्यत्र देहे तिर्यक्श्यामरेखाशतोपेताः स्थूलशार्दूला व्याघ्राः । वर्तुलनानावर्णरोमाङ्काः सूक्ष्मशार्दूला द्वीपिनः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1295,6 +1638,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, the offspring of Matangi are all the elephants. And Sweta begat the large elephant known by the name of Sweta, endued with great speed. And, O king, Surabhi gave birth to two daughters, the amiable Rohini and the far-famed Gandharvi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1318,6 +1666,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, she had also two other daughters named Vimala and Anala. From Rohini have sprung all kine, and from Gandharvi all animals of the horse species. And Anala begat the seven kinds of trees yielding pulpy fruits. (They are the date, the palm, the hintala, the tali, the little date, the nut, and the cocoanut.)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1349,6 +1702,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she had also another daughter called Suki (the mother of the parrot species). And Surasa bore a son called Kanka (a species of long-feathered birds). And Syeni, the wife of Aruna, gave birth to two sons of great energy and strength, named Sampati and the mighty Jatayu. Surasa also bore the Nagas, and Kadru, the Punnagas (snakes). And Vinata had two sons Garuda and Aruna, known far and wide.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1405,6 +1763,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 सुरसाने एक सौ एक सिरवाले सर्पोंको जन्म दिया था। सुरसासे तीन कमलनयनी कन्याएँ उत्पन्न हुईं, जो वनस्पतियों, वृक्षों और लता-गुल्मोंकी जननी हुईं। उनके नाम इस प्रकार हैं—अनला, रुहा और वीरुधा। जो वृक्ष बिना फूलके ही फल ग्रहण करते हैं उन सबको अनलाका पुत्र जानना चाहिये; वे ही वनस्पति कहलाते हैं। प्रभो! जो फूलसे फल ग्रहण करते हैं उन वृक्षोंको रुहाकी संतान समझो। लता, गुल्म, वल्ली, बाँस और तिनकोंकी जितनी जातियाँ हैं उन सबकी उत्पत्ति वीरुधासे हुई है। यहाँ वंशवर्णन समाप्त होता है।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वनस्पतीनां वृक्षाणाम् इत्यत्र विना पुष्पं फलन्ति ये पनसाद्याः ते वनस्पतयः; अनीदृशास्तरवो वृक्षा इति विभागः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1416,6 +1779,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king of men, O foremost of intelligent persons, thus hath the genealogy of all the principal creatures been fully described by me. By listening to this, a man is fully cleansed of all his sins, and acquireth great knowledge, and finally attaineth to the first of states in after-life!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

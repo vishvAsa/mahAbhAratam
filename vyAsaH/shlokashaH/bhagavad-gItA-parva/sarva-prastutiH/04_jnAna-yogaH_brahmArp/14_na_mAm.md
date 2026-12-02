@@ -46,6 +46,13 @@ title = "14 न माम्"
 
 4.14 These actions of varied nature like creation etc., do not contaminate Me i.e., do not bind Me. For the distinctions of gods, men etc., are not brought about by Me, but by the particular Karmas, good and evil, of created beings. Therefore by the process of discriminating between the acired and the inherent, it will be found that I am not the author of this varied creations etc. The created or embodied selves, who are endowed with bodies and organs at the time of creation in accordance with their own Karmas springing from attachment to fruits etc., experience all enjoyments available in creation. Thus for them (embodied selves) alone there is desire for the results of creation etc., and for the results of their Karmas. There is no desire in Me for it. The Sutrakara says to the same effect: 'No partiality or cruelty on account of there being dependence (on the Karma of souls for inealities' (Br. S., 2.1.34). Bhagavan Parasara also says so: 'He (the Lord) is only the operative cause in the creation of beings. That from which the creative forces spring constitutes the material cause. Leaving aside the material cause, the being that becomes embodied does not reire the help of any other thing whatever. A thing is led into the condition in which it is, O best of ascetics, only by its own potentiality' (V. P., 1.4.51-2). The Supreme Person is only the operative cause with regard to the creation of those to be created, i.e., the selves in the bodies of gods etc. The material cause for the differences into gods etc., is the potentiality in the form of previous Karmas of the selves to be created. Therefore, leaving aside the operative cause, i.e., the Supreme Person, the creator, the embodied beings do not reire anything else for causing difference into conditions of gods etc. For these selves are led to take the forms of gods etc., by the potentiality of their own old Karma with which they are connected. Such is the meaning. He who knows Me thus to be the agent of creation etc., and still a non-agent, i.e., as one who has no desire for the results of the acts of creation etc., - such a person is not tied by previous actions, i.e., he is freed from the old Karmas which obstruct the undertaking of Karma Yoga by causing attachment to results. Such is the purport.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+13½. 'Works soil Me not. No interest have I in works' fruit.'
+
+'Whoso, full well, knoweth Me thus, will not be bound by works (karmas).'
+</details>
 </details>
 
 </div>
@@ -143,9 +150,27 @@ originators of body etc. This is the import.
 कर्मभिर्न स बध्यते। अकर्त्रात्मज्ञानेन मुच्यत इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 नेति। लिम्पन्ति बध्नन्तीत्यर्थः। केन प्रकारेणेत्यत आह—देहाद्यारम्भकत्वेनेति। आदिपदादिन्द्रियादिग्रहणम् , विषयादिग्रहणं वा। न कर्मभिर्मम जन्मवृद्ध्यादिरूपसंसारात्मको लेपोऽस्तीत्यर्थः। तत्र हेतुमाह— अहङ्काराभावादिति। कर्ताऽहमिति विपरीत- ज्ञानाभावादित्यर्थः। ननु भगवतः कृष्णस्य नास्ति कर्मलेपः, नास्ति कर्मफलस्पृहेति ज्ञानमात्रात् कथमन्येषामस्मदादीनां मुक्तिः? अत आह— मामात्मत्वेनेति। ‘यः कर्मलेपरहितः कर्मफलतृष्णारहितश्चेश्वरः स एवाहम् , अहमेव स ईश्वरः’ इति मदभिन्नमात्मानम् आत्माभिन्नं च मां यो वेत्ति `-`एवमीश्वरात्मदर्शिनः कीदृशी बुद्धिर्भवतीत्यत आह— नाहं कर्ता न मे कर्मफले स्पृहेति। ममैवेश्वरत्वादीश्वरस्यैवात्मत्वाच्च ‘नाहं कर्ता न मे कर्मफले स्पृहा’ इति यो जानातीत्यर्थः। स पुरुषः कर्मभिर्न बध्यते। तस्यापि कर्माणि नित्यानि नैमित्तिकानि काम्यानि निषिद्धानि वा तदाचरितकर्माणि देहाद्यारम्भकाणि न भवन्ति। फलाभिसन्ध्यहङ्काराभावस्य तुल्यत्वादिति भावः। एतेन फलाभिसन्ध्यहङ्कारयोः सत्त्व एव कर्मणां बन्धकत्वम् , न तु तदभावे इति सिद्धान्तितम्॥१४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Actions pollute Me not, nor have I a desire for the fruit of actions. He who knows Me thus is not bound by actions.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+न मामिति । कूटस्थासङ्गचिद्रूपत्वेन बुद्ध्यादिसंबन्धशून्यस्य मे प्रत्यगात्मनः कर्मफले कर्मसु तजन्यफलेषु च न स्पृहास्ति स्पृहाया बुद्धिधर्मत्वाद्बुद्ध्यादिसाक्षिणोऽविकारिणो मम तद्धर्मयोगान्न कर्मफलेच्छा संभवति । अतएव ऽन मां कर्माणि लिम्पन्तिऽ, ऽस यथाकामो भवति तत्क्रतुर्भवति यत्क्रतुर्भवति तत्कर्म कुरुतेऽ इति कामिन एव कर्मसंकल्पतदारम्भश्रवणात्कर्मफलेच्छुनैव विज्ञात्मना कर्माणि क्रियन्ते नत्वकामिना अक्रियेण मया । अतो न बुद्ध्यादिभिः कृतानि कर्माणि मामकर्त्तारं कर्मतत्कर्तृसाक्षिणं लिम्पन्ति स्पृशन्ति । येन यत्कर्म क्रियते फलेच्छुना स तेन कर्मणा लिप्यते तैलबवन्नान्यस्ततो बुद्ध्यादेः कर्मकर्तुरन्यस्य बुद्ध्यादिकृतकर्माणि लेपाय न भवन्ति इत्येवं कर्मफलेच्छारहितं कर्मणामकर्त्तारमभोक्तारं चाकाशवत्सर्वगतमसङ्गमविक्रिये बुद्धितद्धर्मतत्कर्मतदवस्थासाक्षिणं मां परमात्मानं स्वसत्त्वं योऽभिजानाति सम्यगाभिमुख्येन अयमेवाहमस्मीति साक्षात्स्वात्मना यो वेत्ति स विद्वानाधिकारिको᳙ लोकसंग्रहार्थं कृतैः कर्मभिर्न बध्यते । कृतानि कर्माण्यमुष्य देहारम्भकाणि न भवन्तीत्यर्थः ।  
+विदुष उपाधिकृतानां कर्मणामबन्धकत्वज्ञानमेव परार्थप्रवृत्तौ बलवत्साधनमिति सूचयित्वा प्राञ्चोऽप्यबन्धकत्वज्ञानेनैव परार्थे प्रवृत्ता इति शिष्टाचारं प्रमाणय्य त्वयाप्येवमेव प्रवर्तितव्यमित्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न मामिति । सर्वान्तर्यामित्वेन सर्वाधिष्ठानत्वेन सर्वविलक्षणत्वेन च वर्तमानं वासुदेवं मां जगज्जन्मस्थितिभङ्गकर्माणि न लिम्पन्ति देहाद्यारम्भकत्वेन न स्पृशन्ति सर्वत्राहंकारममकाराभावात् । कर्मलेपाभावे ऽपि तत्फलस्पृहा स्यादित्यत आह—नेति । मे मम परमेश्वरस्य न जगज्जन्मादिकर्मफलस्पृहा ऽस्ति, अवाप्तसमस्तकामत्वात् । तवेश्वरस्यैवमस्तु जीवस्य किमायातमित्यत आह—इतीति । उक्तरीत्या यो मामकर्तृभोक्तृब्रह्मरूपं स्वस्वरूपत्वेन जानाति, सो ऽप्युच्चावचकर्मकोटिभिस्तत्फलाभिलाषपाशैः न बध्यते । तस्य चेष्टारूपाणि कर्माणि पुनर्देहारम्भकाणि न भवन्तीत्यर्थः । यद्वा तूलाविद्याऽध्यारोपापवाददोषास्पृष्टं तद्भावाभावसाक्षिणं मां तूलाविद्यातत्कार्यागामिसंचितप्रारब्धकर्माणि न लिम्पन्ति, ‘तद्यथा हि पुष्करपर्ण आपो न श्लिष्यन्त एवमेवंविदि पापं कर्म न श्लिष्यते’ इति श्रुत्यनुरोधेन निर्लेपत्वात् । सर्वप्रत्यक्त्वेन कर्मत्रयलेपाभावे ऽपि तत्फलस्पृहा स्यादिति तत्राह— नेति । तूलाविद्यातत्कार्यकर्मत्रयफलानां स्वव्यतिरेकेण मिथ्यात्वात् प्रत्यग्रूपिणो मम न तत्फलस्पृहा ऽस्ति । एवं जानतः कर्मबन्धाभावमाह— इतीति । एवमस्मत्प्रत्ययालम्बनमात्मानं सर्वसाक्षिणं मां तूलाविद्याध्यारोपापवाददोषास्पृष्टब्रह्माभेदेन प्रत्यगभिन्नं ब्रह्मास्मीति यो जानाति सो ऽयं विद्वान् अविद्याद्वयतत्कार्यविजृम्भितकर्मकोटिफलाभिलाषपाशैर्न बध्यते, स्वभिन्नाविद्याद्वयतत्कार्याभावादित्यर्थः ।  
+नित्यमुक्तेश्वरस्य तवेव प्रत्यक्परचिदैक्यज्ञजीवस्यापि कर्मफललेपाभावे ममापि तज्ज्ञानमेवास्तु, बन्धहेतुकर्मणा किमित्याशङ्कमानमालक्ष्य शुद्धान्तःकरणस्य मुमुक्षोरेव ज्ञानाधिकारः ; यतः तद्विपरीतो ऽसि स्वबन्धुवधप्रयुक्तशोकमोहबाहुल्यात् , अतः चित्तशुद्धिपर्यन्तं कर्मकर्तृत्वाभिमानं फलेच्छां च विहाय ‘नाहं कर्ता, न मे कर्मफले स्पृहा’ इति प्राचां रीत्या स्वाश्रमोचितकर्माणि कुर्वित्याह—
 </details>
 </details>
 
@@ -188,6 +213,11 @@ originators of body etc. This is the import.
 कालक्षणेभ्योऽप्यतिशयेनानन्तस्तथाऽनन्ताः कुत इति होवाच इति
 श्रुत्यन्तरमिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Actions do not cling to Me. I have no longing for the fruits of actions; he who thoroughly thus understands Me is not bound by actions.
+</details>
 </details>
 
 </div>
@@ -197,12 +227,31 @@ originators of body etc. This is the import.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥4.13 4.14॥ चातुर्वर्ण्यमिति। न मामिति। मम किल कथमाकाशकल्पस्य कर्मभिः लेपः आकाशप्रतिमत्वं कामनाभावात्। इति +++(S इत्यनेन)+++ ज्ञानप्रकारेण यो भगवन्तमेवाश्रयते सर्वत्र सर्वदाआनन्दघनं परमेश्वरमेव न वासुदेवात्परमस्ति किंचित् इति रीत्या +++(N K नीत्या)+++ विमृशति तस्य किं कर्मभिः बन्धः।
+॥4.13 4.14॥ चातुर्वर्ण्यमिति। न मामिति। मम किल कथम् आकाशकल्पस्य कर्मभिर् लेपः। आकाशप्रतिमत्वं कामनाभावात्। इति +++(S इत्यनेन)+++ ज्ञानप्रकारेण यो भगवन्तम् एवाश्रयते सर्वत्र सर्वदा  
+आनन्दघनं परमेश्वरमेव न वासुदेवात्परमस्ति किंचित् इति रीत्या +++(N K नीत्या)+++ विमृशति  
+तस्य किं कर्मभिः बन्धः।
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 4.13-14 Catur-varnyam etc. Na mam etc. How can there be taint of actions in Me Who remain like the ether ; The comparison with ether is due to the absence of desire \[in both\]. As such etc. : whosoever, with this sort of thought, takes refuge in the Bhagavat i.e. contemplates everywhere at all times on the Bliss-dense Supreme Lord as 'There exits nothing othe than Vasudeva \[the Absolute\]' - for him can there be any bondage by actions ;
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+न मां कर्माणि लिम्पन्ति न मे कामः फलेष्वपि ।  
+इति मां योऽभिजानाति कर्मभिर्न स बध्यते ॥ १४ ॥
+
+कर्माणि पुण्यापुण्यलक्षणाः क्रियाः न मां लिम्पन्ति  
+सुखदुःखादिलक्षणस्वफलरूपेण कलंकेन न मलिनयन्ति यतो  
+नित्यनिजानन्दतृप्तस्य मम कर्मणां फलेषु  
+तत्तदुत्तरोत्तरप्रकृष्टस्वरूपेषु अपि न कामः न अभिलाषो  
+यथाप्रतिपादितस्वरूपैकमयत्वेन
+
+प्. ९९) सर्वमिदमनुपश्यतः । यश्च यथोक्तेन ज्ञानामृतनिर्झरेण  
+निर्धौतसकलविकल्पकलंकत्वात् निर्मलप्रज्ञो योगी ऽइतिऽ एवं  
+यथोक्तस्वरूपं ऽमामभिजानातिऽ प्रतिपद्यते शऽ मद्वत् क्रियमाणैः  
+ऽकर्मभिर्न बध्यतेऽ न रागादिक्लेशपाशनियन्त्रितः क्रियते ॥ १४ ॥
 </details>
 </details>
 
@@ -277,6 +326,16 @@ originators of body etc. This is the import.
 कर्मफले in the fruit of actions; स्पृहा desire; इति thus; माम् Me; यः
 who; अभिजानाति knows; कर्मभिः by actions; न not; सः he; बध्यते is bound.Commentary As I have neither egoism nor desire for fruits; I am not bound by actions. Wordly people think they are the agents and they perfrom actions. They also expect fruits for their actions. So they take birth again and again. If one works without attachment; without egoism;
 without expectation of fruits; he too will not be bound by actions. He will be freed from birth and death. (Cf.IX.9).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Actions do not touch Me, nor have I any desire for their fruit—he who knows Me thus, is not bound by actions.
+</details>
+
+<details><summary>Telang</summary>
+
+Actions defile me not. I have no attachment to the fruit of actions. He who knows me thus is not tied down by actions.
 </details>
 </details>
 

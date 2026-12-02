@@ -29,6 +29,11 @@ title_full = "206 कौशिक ब्राह्मण और पतिव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–6)</summary>
+
+Vaisampayana said, "O thou foremost of the Bharata race, king Yudhisthira then asked the illustrious Markandeya a difficult question about morality, saying, 'I desire to hear, O holy one, about the high and excellent virtue of women.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्चिद् द्विजातिप्रवरो वेदाध्यायी तपोधनः।  
@@ -165,6 +170,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 7–9)</summary>
+
+I desire to hear from thee, O Brahmana, discourse about the subtle truths of morality. O regenerate Rishi, O best of men, the Sun, the Moon, the Wind, the Earth, the Fire, the father, the mother, the preceptor--these and other objects ordained by the gods, appear to us as Deities embodied! All these that are reverend ones are worthy of our best regard. So also is the woman who adoreth one lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा बहुशो विद्वान् ग्रामं भैक्ष्याय संश्रितः।  
@@ -216,6 +226,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतश्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The worship that chaste wives offer unto their husbands appeareth to me to be fraught with great difficulty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु दृष्ट्वा पतिं साध्वी ब्राह्मणं व्यवहाय तम्॥१०॥  
@@ -245,6 +260,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतश्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O adorable one, it behoveth thee to discourse to us of the high and excellent virtue of chaste wives--of wives who restraining all their senses and keeping their hearts under complete control regard their husbands as veritable gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहारेणाथ भक्ष्यैश्च भोज्यैः सुमधुरैस्तथा।  
@@ -265,6 +285,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतश्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O holy and adorable one, all this appears to me to be exceedingly difficult of accomplishment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवतं च पतिं मेने भर्तुश्चित्तानुसारिणी।  
@@ -284,6 +309,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतश्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–16)</summary>
+
+O regenerate one, the worship that sons offer to their mothers and fathers and that wives offer to their husbands, both seem to me to be highly difficult.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +395,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतश्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 17–18)</summary>
+
+I do not behold anything that is more difficult than the severe virtue of chaste women.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रीडिता साभवत् साध्वी तदा भरतसत्तम।  
@@ -422,6 +457,11 @@ _उसे देखकर ब्राह्मणने कहा—_ सु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 19–20)</summary>
+
+O Brahmana, the duties that women of good behaviour discharge with care and the conduct that is pursued by good sons towards their fathers and mothers appear to me to be most difficult of performance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणं क्रोधसंतप्तं ज्वलन्तमिव तेजसा।  
@@ -478,6 +518,11 @@ _स्त्री बोली—_ विद्वत्! क्षमा क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 21–22)</summary>
+
+Those women that are each devoted to but one lord, they that always speak the truth, they that undergo a period of gestation for full ten months--there is nothing, O Brahmana, that is more difficult than that is done by these.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणा न गरीयांसो गरीयांस्ते पतिः कृतः।  
@@ -532,6 +577,11 @@ _तब ब्राह्मण बोला—_ क्या ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 23–25)</summary>
+
+O worshipful one, women bring forth their offspring with great hazard to themselves and great pain and rear their children, O bull among Brahmanas, with great affection!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं बलाका विप्रर्षे त्यज क्रोधं तपोधन ॥ २३ ॥  
@@ -582,6 +632,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 26–30)</summary>
+
+Those persons also who being always engaged in acts of cruelty and there by incurring general hatred, succeed yet in doing their duties accomplish what, in my opinion, is exceedingly difficult.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -691,6 +746,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O regenerate one, tell me the truths of the duties of the Kshatriya order. It is difficult, O twice-born one, for those high-souled ones to acquire virtue who by the duties of their order are obliged to do what is cruel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविशेषेण तस्याहं कुर्यां धर्मं द्विजोत्तम।  
@@ -715,6 +775,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 32–33)</summary>
+
+O holy one, thou art capable of answering all questions; I desire to hear thee discourse on all this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +839,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou foremost of Bhrigu's race, I desire to listen to all this, waiting respectfully on thee, O thou of excellent vows!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जितेन्द्रियो धर्मपरः स्वाध्यायनिरतः शुचिः ॥ ३४ ॥  
@@ -799,6 +869,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 35–36)</summary>
+
+"Markandeya said, 'O thou foremost of the Bharata race, I will discourse to thee on all this truly, however difficult of answer thy question may be. Listen to me, therefore, as I speak unto thee. Some regard the mother as superior and some the father. The mother, however, that bringeth forth and some the father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -852,6 +927,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mother, however, that bringeth forth and reareth up offspring what is more difficult.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचारी वदान्यो योऽधीयीत द्विजपुङ्गवः ॥ ३७ ॥  
@@ -877,6 +957,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fathers also, by ascetic penances by worship of the gods, by adorations addressed to them, by bearing cold and heat, by incantations and other means desire to have children. And having by these painful expedients obtained children that are so difficult of acquisition, they then, O hero, are always anxious about the future of their sons and, O Bharata, both the father and the mother desire to see in their sons fame and achievements and prosperity and offspring and virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -904,6 +989,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That son is virtuous who realises these hopes of his parents.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मं तु ब्राह्मणस्याहुः स्वाध्यायं दममार्जवम् ॥ ३९ ॥  
@@ -930,6 +1020,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 40–42)</summary>
+
+And, O great king, that son with whom the father and the mother are gratified, achieveth eternal fame and eternal virtue both here and thereafter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -992,6 +1087,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 43–45)</summary>
+
+As regards women again, neither sacrifice nor sraddhas, nor fasts are of any efficacy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु तत्त्वेन भगवन् धर्म वेत्सीति मे मतिः।  
@@ -1049,6 +1149,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By serving their husbands only they can win heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्युक्तमपि मे सर्वं क्षन्तुमर्हस्यनिन्दित।  
@@ -1081,6 +1186,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 47–48)</summary>
+
+O king, O Yudhishthira, remembering this alone, listen thou with attention to the duties of chaste women."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

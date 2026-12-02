@@ -29,6 +29,11 @@ title_full = "098 धन प्राप्त करनेके लिये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa continued, 'Agastya then, O son of the Kuru race, went to king Srutarvan who was regarded as richer than other kings, to beg for wealth. And that monarch, learning of the arrival of the pot-born Rishi on the frontiers of his kingdoms, went out with his ministers and received the holy man with respect. And the king duly offering the Arghya in the first instance, submissively and with joined hands enquired then after the reason of the Rishi's arrival. And Agastya answered saying, O lord of the earth, know that I have come to thee, desirous of wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जगाम कौरव्य सोऽगस्त्यो भिक्षितुं वसु।  
@@ -78,6 +83,11 @@ _लोमशजी कहते हैं—_ कुरुनन्दन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Give me a portion according to thy ability and without doing injury to others.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +144,11 @@ _तब अगस्त्यजीने कहा—_ पृथ्वीपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa continued, 'The king, then, representing unto the Rishi the equality of his expenditure and income, said, 'O learned one, take thou from my possessions the wealth thou pleasest.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आयव्ययौ पूर्णौ तस्मै राजा न्यवेदयत्।  
@@ -161,6 +176,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding, however, the equality of that monarch's expenditure with income, the Rishi who always saw both sides with equal eyes, thought that if he took anything under the circumstances, his act would result in injury to creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आयव्ययौ दृष्ट्वा समौ सममतिर्द्विजः।  
@@ -186,6 +206,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Taking, therefore, Srutarvan with him, the Rishi went to Vradhnaswa. The latter, hearing of their arrival on his frontiers, received them duly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स श्रुतर्वाणमादाय ब्रध्नश्वमगमत् ततः।  
@@ -205,6 +230,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vradhnaswa also offered them the Arghyas and water to wash their feet.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +296,11 @@ _अगस्त्यजीने कहा—_ पृथ्वीपते! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the monarch, with their permission, then enquired after the reason of their coming.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आयव्ययौ पूर्णौ ताभ्यां राजा न्यवेदयत्।  
@@ -305,6 +340,13 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Agastya said, 'O lord of earth, know that we have come to thee desirous of wealth. Give us what thou canst, without doing injury to others.'"
+
+"Lomasa continued, 'That monarch then represented unto them the equality of his expenditure and income, and said, 'Knowing this, take ye what ye desire.' The Rishi, however, who saw both sides with equal eyes, beholding the equality of that monarch's income with expenditure, thought that if he took anything under the circumstances, his act would result in injury to all creatures. Agastya and Srutarvan, with king Vradhnaswa then went to Purokutsa's son, Trasadasyu, of enormous wealth. The high-souled Trasadasyu, learning of their arrival on the confines of his kingdom went out, O king, and received them well. And that best of monarchs in Ikshvaku's line, having worshipped all of them duly, enquired after the reason of their arrival. And Agastya answered, 'O lord of earth, know that we have all come to thee, desirous of wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +405,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Give us what you can, without injuring others.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वित्तकामानिह प्राप्तान् विद्धि नः पृथिवीपते।  
@@ -390,6 +437,11 @@ _अगस्त्यने कहा—_ पृथ्वीपते! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa continued, 'That monarch then, represented unto them the equality of his income with expenditure, and said, 'Knowing this, take ye what ye desire.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आयव्ययौ पूर्णौ तेषां राजा न्यवेदयत्।  
@@ -412,6 +464,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding, however, the equality of that monarch's expenditure with income, the Rishi who saw both sides with equal eyes, thought that if he took anything under the circumstances, his act would result in injury to all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वे समेत्याथ ते नृपास्तं महामुनिम्।  
@@ -431,6 +488,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O monarch, all those kings looking at one another, together spoke unto the Rishis saying, 'O Brahmana, there is a Danava of the name Ilwala who of all persons on earth, is possessed of enormous wealth. Let us all approach him to-day and beg wealth of him.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +523,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Lomasa continued, 'This suggestion, O king, of begging wealth of Ilwala appeared to them to be proper. And, O monarch, all of them went together to Ilwala after this!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

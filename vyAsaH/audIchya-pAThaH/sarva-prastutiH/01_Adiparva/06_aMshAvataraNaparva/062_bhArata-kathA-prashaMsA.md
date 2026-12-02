@@ -114,6 +114,13 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Adivansavatarana Parva continued)
+
+"Janamejaya said, 'O excellent Brahmana, thou hast, indeed, told me, in brief, the history, called Mahabharata, of the great acts of the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत् कारणमल्पं वै धर्मज्ञा यत्र पाण्डवाः।  
@@ -129,6 +136,11 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 
 अवध्यान् भीष्मद्रोणादीन् ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रशस्यन्तश्च मानवैः इत्यत्र ऽव्यत्ययो बहुलम्ऽ इति वचनात् प्रशस्यन्तः प्रशस्यमानाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -138,6 +150,11 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O thou of ascetic wealth, recite now that wonderful narration fully. I feel a great curiosity to hear it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +175,11 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee to recite it, therefore, in full.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +205,11 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am not satisfied with hearing in a nutshell the great history. That could never have been a trifling cause for which the virtuous ones could slay those whom they should not have slain, and for which they are yet applauded by men. Why also did those tigers among men, innocent and capable of avenging themselves upon their enemies, calmly suffer the persecution of the wicked Kurus? Why also, O best of Brahmanas, did Bhima of mighty arms and of the strength of ten thousand elephants, control his anger, though wronged? Why also did the chaste Krishna, the daughter of Drupada, wronged by those wretches and able to burn them, not burn the sons of Dhritarashtra with her wrathful eyes?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +262,11 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why also did the two other sons of Pritha (Bhima and Arjuna) and the two sons of Madri (Nakula and Sahadeva), themselves injured by the wretched Kurus, follow Yudhishthira who was greatly addicted to the evil habit of gambling? Why also did Yudhishthira, that foremost of all virtuous men, the son of Dharma himself, fully acquainted with all duties, suffer that excess of affliction?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं धर्मभृतां श्रेष्ठः सुतो धर्मस्य धर्मवित्।  
@@ -254,6 +286,11 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why also did the Pandava Dhananjaya, having Krishna for his charioteer, who by his arrows sent to the other world that dauntless host of fighting men (suffer such persecution)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +317,11 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of ascetic wealth, speak to me of all these as they took place, and everything that those mighty charioteers achieved.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदाचक्ष्व मे सर्वं यथावृत्तं तपोधन।  
@@ -305,6 +347,11 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'O monarch, appoint thou a time for hearing it. This history told by Krishna-Dwaipayana is very extensive. This is but the beginning. I shall recite it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षणं कुरु महाराज विपुलोऽयमनुक्रमः।  
@@ -324,6 +371,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall repeat the whole of the composition in full, of the illustrious and great Rishi Vyasa of immeasurable mental power, and worshipped in all the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +397,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This Bharata consists of a hundred thousand sacred slokas composed by the son of Satyavati, of immeasurable mental power.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं शतसहस्रं हि श्लोकानां पुण्यकर्मणाम्।  
@@ -365,6 +422,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that reads it to others, and they that hear it read, attain to the world of Brahman and become equal to the very gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इदं श्रावयेद् विद्वान् ये चेदं शृणुयुर्नराः।  
@@ -384,6 +446,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This Bharata is equal unto the Vedas, is holy and excellent; is the worthiest of all to be listened to, and is a Purana worshipped by the Rishis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +479,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It contains much useful instruction on Artha and Kama (profit and pleasure). This sacred history maketh the heart desire for salvation. Learned persons by reciting this Veda of Krishna-Dwaipayana to those that are liberal, truthful and believing, earn much wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्नर्थश्च धर्मश्च निखिलेनोपदिश्यते ।  
@@ -437,6 +509,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 परिनैष्ठिकी परिनिष्ठा मोक्षस्तदुचिता ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कार्ष्णं वेदमिमम् इत्यत्र कार्ष्णं कृष्णस्य वेदव्यासस्य सम्बन्धी कार्ष्णः तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -448,6 +525,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sins, such as killing the embryo in the womb, are destroyed assuredly by this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +553,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A person, however cruel and sinful, by hearing this history, escapes from all his sins like the Sun from Rahu (after the eclipse is over). This history is called Jaya. It should be heard by those desirous of victory. A king by hearing it may bring the whole world under subjection and conquer all his foes. This history in itself is a mighty act of propitiation, a mighty sacrifice productive of blessed fruit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महीं विजयते राजा शत्रूंश्चापि पराजयेत्।  
@@ -486,6 +573,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 पुंसवनं पुमांसः सूयन्तेऽस्मिन्निति श्रुतेः ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इदं पुंसवनं चैव इत्यत्र पुंसां पुंमपत्यानां सवनं प्रसूतिर्यस्य श्रवणात् तत्पुंसवनमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -495,6 +587,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It should always be heard by a young monarch with his queen, for then they beget a heroic son or a daughter to occupy a throne.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -511,6 +608,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 महिषी पट्टराज्ञी ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महर्षिद्युवराजाभ्याम् इत्यत्र युवा चासौ राजा च युवराजः । अनेन यौवनवयस्येव भारतश्रवणं कर्तव्यं; न तु वार्धके बधिरान्धतादशायामिति सूचयति । ज्ञानिनां मोक्षाय राज्यार्थिनां राज्याय च श्राव्यमिति सूचयति । राज्यस्थेन जनमेजयेन श्रुतत्वात् ऽयस्तु राजा शृणोतीदम्ऽ इति वक्ष्यमाणवचनविरोधाच्च, श्वस्तनो राजा युवराज इति नात्र ग्राह्यम् । तदा यौवनवयस्येव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -520,6 +622,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This history is the high and sacred science of Dharma, Artha, and also of Moksha; it hath been so said by Vyasa himself of mind that is immeasurable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +648,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This history is recited in the present age and will be recited in the future.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रत्याचक्षते चेदं तथा श्रोष्यन्ति चापरे।  
@@ -560,6 +672,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that hear it, read, have sons and servants always obedient to them and doing their behests. All sins that are committed by body, word, or mind, immediately leave them that hear this history.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +698,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They who hear, without the spirit of fault finding, the story of the birth of the Bharata princes, can have no fear of maladies, let alone the fear of the other world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरतानां महज्जन्म शृण्वतामनसूयताम् ।  
@@ -595,6 +717,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अनसूयतां गुणेषु दोषारोपमकुर्वताम् ॥२६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुत्राः शुश्रूषव इत्यत्र भारतांनां महज्जन्म अनसूयया शृण्वतः पुरुषस्य पुत्राश्च सन्ति शिष्याश्च सन्तीत्यर्थः ।
 </details>
 </details>
 
@@ -611,6 +738,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"For extending the fame of the high-souled Pandavas and of other Kshatriyas versed in all branches of knowledge, high spirited, and already known in the world for their achievements, Krishna-Dwaipayana, guided also by the desire of doing good to the world, hath composed this work. It is excellent, productive of fame, grants length of life, is sacred and heavenly. He who, from desire of acquiring religious merit, causeth this history to be heard by sacred Brahmanas, acquireth great merit and virtue that is inexhaustible. He that reciteth the famous generation of the Kurus becometh immediately purified and acquireth a large family himself, and becometh respected in the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +772,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Brahmana who regularly studies this sacred Bharata for the four months of the rainy season, is cleansed from all his sins. He that has read the Bharata may be regarded as one acquainted with the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वंशमाप्नोति विपुलं लोके पूज्यतमो भवेत्।  
@@ -651,6 +788,12 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसके सिवा, उसे विपुल वंशकी प्राप्ति होती है और वह लोकमें अत्यन्त पूजनीय होता है। जो ब्राह्मण नियमपूर्वक ब्रह्मचर्यव्रतका पालन करते हुए वर्षाके चार महीनेतक निरन्तर इस पुण्यप्रद महाभारतका पाठ करता है, वह सब पापोंसे मुक्त हो जाता है। जो महाभारतका पाठ करता है, उसे सम्पूर्ण वेदोंका पारंगत विद्वान् जानना चाहिये॥३१-३२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विज्ञेयः सर्व वेदानाम् इत्यत्र सर्ववेदानां पारणे पारायणे क्रियमाणे सति भारतं च वदन् विशिष्टज्ञेय इति सम्बन्धः ।  
+इह तत्तत्समासाद्य इत्यत्र गत्यर्थानां ज्ञानार्थकत्वात् समासाद्य ज्ञात्वा । दर्शनं चैव कीर्तितम् इत्यत्र दर्शनं कर्तव्यमिति कीर्तितमिति योग्यपदाध्याहारः ।
 </details>
 </details>
 
@@ -682,6 +825,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"This work presents an account of the gods and royal sages and sacred regenerate Rishis, the sinless Kesava; the god of gods, Mahadeva and the goddess Parvati; the birth of Kartikeya who sprang from union of Parvati with Mahadeva and was reared by many mothers; the greatness of Brahmanas and of kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवांश्चापि देवेशो यत्र देवी च कीर्त्यते।  
@@ -696,6 +844,13 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अनेकजननः अनेकेभ्यः षड्भ्यः कृत्तिकाभ्यः जननम् उत्पत्तिरस्मिन्निति तथा ॥३४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनेकजन्मन इत्यत्र गौरीवह्निगङ्गाशरादिषु जन्म यस्य सोऽनेकजन्मा तस्य ।  
+ब्रह्मणो भार्गवानाम् इत्यत्र ब्रह्मणः ब्राह्मणकुलस्य वेदस्य वा ।  
+इह नैकाश्रयं जन्म इत्यत्र नैकाश्रयं अनेकप्रकाराश्रयं नानाविधं जन्मेत्यर्थः ।
 </details>
 </details>
 
@@ -783,6 +938,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This Bharata is a collection of all the Srutis, and is fit to be heard by every virtuous person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (एष धर्मः पुरा दृष्टः सर्वधर्मेषु भारत।  
@@ -810,6 +970,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That learned man who reciteth it to Brahmanas during the sacred lunations, becometh cleansed of all sins, and, not caring for heaven as it were, attaineth to a union with Brahma. He that causeth even a single foot of this poem to be heard by Brahmanas during the performance of a Sraddha, maketh that Sraddha inexhaustible, the Pitris becoming ever gratified with the articles once presented to them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -839,6 +1004,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sins that are committed daily by our senses or the mind, those that are committed knowingly or unknowingly by any man, are all destroyed by hearing the Mahabharata. The history of the exalted birth of the Bharata princes is called the Mahabharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (देशानां चैव पुण्यानां पुराणां चैव कीर्तनम्।  
@@ -861,6 +1031,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who knoweth this etymology of the name is cleansed of all his sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -889,6 +1064,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as this history of the Bharata race is so wonderful, that, when recited, it assuredly purifieth mortals from all sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1099,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sage Krishna-Dwaipayana completed his work in three years. Rising daily and purifying himself and performing his ascetic devotions, he composed this Mahabharata. Therefore, this should be heard by Brahmanas with the formality of a vow. He who reciteth this holy narration composed by Krishna (Vyasa) for the hearing of others, and they who hear it, in whatever state he or they may be, can never be affected by the fruit of deeds, good or bad. The man desirous of acquiring virtue should hear it all. This is equivalent to all histories, and he that heareth it always attaineth to purity of heart. The gratification that one deriveth from attaining to heaven is scarcely equal to that which one deriveth from hearing this holy history.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -956,6 +1141,15 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सर्वथा साधुनाऽसाधुना वा वर्त्मना वर्तमाना अपि कृताकृतैः क्रमेण पापपुण्यैस्तेन शोच्याः । एतच्छ्रवणादेव सर्वप्रत्यवायपरिहारो भवतीति भावः ॥४४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अक्षय्यं स्वर्गगामीयम् इत्यत्र स्वर्गगामिनामपेक्षितं स्वर्गगामीयं अक्षय्यं स्थानं सुखं वा तस्य पितॄनुपतिष्ठति । ऽअन्नपानं तत्ऽ इति पाठे स्पष्टोऽर्थः ।
+
+प्रातर्येनः कुरुत इत्यत्र महाभारतमाख्याय पश्चात्सन्ध्यां पश्चिमसन्ध्यां चरन् प्रातः यदेनः कुरुते तस्मादेनसः प्रमुच्यत इति योजना । एवमुत्तरश्लोकेऽपि ।
+
+महाभारतमुच्यत इत्यत्र महाभारतमपि सूक्तिरत्नाकर इत्युच्यत इत्यर्थः । भरतानां महज्जन्म इत्यत्र यत्रोच्यते तन्महाभारतमुच्यत इत्युत्तरपदाकर्षणेन योजना ।
 </details>
 </details>
 
@@ -1023,6 +1217,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The virtuous man who with reverence heareth it or causeth it to be heard, obtaineth the fruit of the Rajasuya and the horse-sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृण्वञ्छ्राद्धः पुण्यशीलः श्रावयंश्चेदमद्भुतम् ।  
@@ -1054,6 +1253,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Bharata is said to be as much a mine of gems as the vast Ocean or the great mountain Meru.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा समुद्रो भगवान् यथा मेरुर्महागिरिः।  
@@ -1073,6 +1277,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This history is sacred and excellent, and is equivalent to the Vedas, worthy of being heard, pleasing to the ear, sin-cleansing, and virtue-increasing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1099,6 +1308,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O monarch, he that giveth a copy of the Bharata to one that asketh for it doth indeed make a present of the whole earth with her belt of seas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इदं भारतं राजन् वाचकाय प्रयच्छति।  
@@ -1118,6 +1332,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Parikshit, this pleasant narration that giveth virtue and victory I am about to recite in its entirety: listen to it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1139,6 +1358,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sage Krishna-Dwaipayana regularly rising for three years, composed this wonderful history called Mahabharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिभिर्वर्षैः सदोत्थायी कृष्णद्वैपायनो मुनिः।  
@@ -1154,6 +1378,13 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 
 सदोत्थायी सदोद्युक्तः ॥५२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रिभिर्वर्षैर्महाराज इत्यत्र अब्रवीत् स्वावतारानन्तरं त्रिभिर्वर्षैरतीतैः सद्भिः उत्पत्त्यनन्तरं वर्षत्रये जाते सतीत्यर्थः । अब्रवीत् कृतवान् । ऽजातमात्रः सः ववृधे सप्तवर्षोऽभवत्तदाऽ इति वक्ष्यमाणत्वादुत्पत्तिदिन एवोपनीतो भूत्वा वर्षत्रयात्प्रागेव वेदादिकं कृत्वा वर्षत्रये जाते सत्येव भारतं कृतवानिति भावः । अनेन पाण्डवानां वनवासादिनानाचरित्रस्य विचित्रयुद्धकौशलस्य च पाण्डवोत्पत्तेः प्रागेव वर्णनात् व्यासस्य महासार्वज्ञं सूच्यते । अत एव ऽको ह्यन्यः पुण्डरीकाक्षात् महाभारतकृद्भवेत्ऽ इत्युक्तम् ।  
+॥ इति तृतीयोऽध्यायः ॥  
+॥ अथ चतुर्थोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1163,6 +1394,11 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull amongst the Bharata monarchs, whatever is spoken about virtue, wealth, pleasure, and salvation may be seen elsewhere; but whatever is not contained in this is not to be found anywhere.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

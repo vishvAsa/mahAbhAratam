@@ -41,6 +41,11 @@ title_full = "044 भीष्मकी बातोंसे चिढ़े �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said,--The will under which the ruler of Chedi summoneth thee to fight though thou art of strength that knoweth no deterioration, is scarcely his own intention. Assuredly, this is the purpose of Krishna himself, the lord of the universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैषा चेदिपतेर्बुद्धिर्यया त्वाऽऽह्वयतेऽच्युतम् ।  
@@ -98,6 +103,11 @@ _भीष्मजी कहते हैं—_ भीमसेन यह च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bhima, what king is there on earth that would dare abuse me thus, as this wretch of his race, already possessed by Death, hath done to-day? This mighty-armed one is, without doubt, a portion of Hari's energy. And surely, the Lord desireth to take back unto himself that energy of his own.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ह्यस्य महाबाहुस्तेजोंऽशश्च हरेर्ध्रुवम्।  
@@ -119,6 +129,11 @@ _भीष्मजी कहते हैं—_ भीमसेन यह च�
 
 हरेस्तेजोंशस्यास्य शिशुपालस्य । एष हरिस्तं स्वांशम् आदातुं सहर्तुम् ऐच्छत् । पुनः शब्दो हिरण्यकशिप्वाद्यपेक्षया ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एषो ह्यस्य इत्यत्र ‘यद्यद्विभूतिमत्सत्त्वं श्रीमदूर्जितमेव वा । तत्तदेवावगच्छ त्वं मम तेजोंशसम्भवम्’ इति वचनात् एषः ईशैश्वर्यदायी हरस्तेजोंशः अस्य शिशुपालस्य वर्त्तते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -128,6 +143,11 @@ _भीष्मजी कहते हैं—_ भीमसेन यह च�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence of this, O tiger of the Kuru race, this tiger-like king of Chedi, so wicked of heart, roareth in such a way caring little for us all."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +211,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued,--"Hearing these words of Bhishma, the king of Chedi could bear no more, He then replied in rage unto Bhishma in these words.-- 'Let our foes, O Bhishma, be endued with that prowess which this Kesava hath, whom thou like a professional chanter of hymns praisest, rising repeatedly from thy seat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विषतां नोऽस्तु भीष्मैष प्रभावः केशवस्य यः।  
@@ -223,6 +248,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thy mind, O Bhishma, delighteth so in praising others, then praise thou these kings, leaving off Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्तवे च मनो भीष्म परेषां रमते यदि।  
@@ -238,6 +268,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 एवम् ईश्वरप्रभावं प्रार्थ्य तन्मूलहेतुं द्वेषमाहेतरस्तवेन संस्तवे चेत्यादिना । हित्वेति दधातेः रूपम् । जनार्दनं हृदि निधाय तद्रूपत्वेन इतरान् राज्ञस्तुहीत्यर्थः । निन्दापक्षे त्वृजुरेवार्थः ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+संस्तवाय मन इत्यत्र तर्हि त्वत्कृतसंस्तवाय मम मनः रमते इति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -247,6 +282,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Praise thou this excellent of kings, Darada, the ruler of Valhika, who rent this earth as soon as he was born.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +302,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 जायमानेनेति पाठे दारिता भीमेन मातुरङ्कात्पतता शिलेव येन मही विदारिता । यजमानेनेति पाठे ऋत्विग्भ्यो दित्सता भयं प्रापिता । ब्राह्मणानामाधिपत्ये खलनिग्रहायोगादिति भावः ॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृष्णाग्रपूजाधिकाराराय प्राक् प्रस्तावितानेव राज्नः प्रशंसाधिकाराराय पुनः प्रस्तावयति – वरदं स्तुहि बाह्लीकम् इत्यादिना । तेन न पौनरुक्त्यम् । अत एव तत्र कथं कृष्णोऽर्चितस्त्वयेत्युक्तम् । अत्र तु किं प्रशंससि माधवमित्येवोच्यते ।
 </details>
 </details>
 
@@ -283,6 +328,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 भीष्म! ये जो वंग और अंग दोनों देशोंके राजा हैं, इन्द्रके समान बल-पराक्रमसे सम्पन्न हैं तथा महान् धनुषकी प्रत्यंचा खींचनेवाले हैं, इन वीरवर कर्णकी कीर्तिका गान करो॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वाङ्गविषय इत्यत्र समस्ताङ्गराज्याधिपतिम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -303,6 +353,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 महाबाहो! इन कर्णके ये दोनों दिव्य कुण्डल जन्मके साथ ही प्रकट हुए हैं। किसी देवताने ही इन कुण्डलोंका निर्माण किया है। कुण्डलोंके साथ-साथ इनके शरीरपर यह दिव्य कवच भी जन्मसे ही पैदा हुआ है, जो प्रातःकालके सूर्यके समान प्रकाशित हो रहा है॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यस्य ते कुण्डले इत्यत्र यस्य कर्णस्य ये कुण्डले स्त: यत्कवचं चास्ति स कर्ण: ते कुण्डले तत्कवचं च तदा दानकाले प्राप्ते ददौ । शारदं शुभम् इत्यत्र शारदं विशारदम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -312,6 +367,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Praise thou, O Bhishma, this Karna, the ruler of the territories of Anga and Vanga, who is equal in strength unto him of a thousand eyes, who draweth a large bow, who endued with mighty arms owneth celestial ear-rings of heavenly make with which he was born and this coat of mail possessing the splendour of the rising sun, who vanquished in a wrestling encounter the invincible Jarasandha equal unto Vasava himself, and who tore and mangled that monarch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +393,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bhishma, praise Drona and Aswatthaman, who both father and son, are mighty warriors, worthy of praise, and the best of Brahmanas, and either of whom, O Bhishma, if enraged could annihilate this earth with its mobile and immobile creatures, as I believe. I do not behold, O Bhishma, the king that is equal in battle unto Drona or Aswatthaman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणं द्रौणिं च साधु त्वं पितापुत्रौ महारथौ।  
@@ -352,6 +417,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why wishest thou not to praise them?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +466,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Passing over Duryyodhana, that mighty-armed king of kings, who is unequalled in whole earth girt with her seas and king Jayadratha accomplished in weapons and endued with great prowess, and Druma the preceptor of the Kimpurushas and celebrated over the world for prowess, and Saradwata's son, old Kripa, the preceptor of the Bharata princes and endued with great energy, why dost thou praise Kesava?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिव्यां सागरान्तायां यो वै प्रतिसमो भवेत्।  
@@ -425,6 +500,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Passing over that foremost of bowmen--that excellent of kings, Rukmin of great energy, why praisest thou Kesava?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +557,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Passing over Bhishmaka of abundant energy, and king Dantavakra, and Bhagadatta known for his innumerable sacrificial stakes, and Jayatsena the king of the Magadha, and Virata and Drupada, and Sakuni and Vrihadvala, and Vinda and Anuvinda of Avant Pandya, Sweta Uttama Sankhya of great prosperity, the proud Vrishasena, the powerful Ekalavya, and the great charioteer Kalinga of abundant energy, why dost thou praise Kesava?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मकं च महावीर्यं दन्तवक्रं च भूमिपम्।  
@@ -511,6 +596,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bhishma, if thy mind is always inclined to sing the praises of others, why dost thou not praise Salya and other rulers of the earth?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +649,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 किं हीति । पितामात्रेतिवत्सहार्थयोगाभावेऽपि तृतीया । वृद्धतमेन त्वया सह कथयताम् उपदिशतां वृद्धानां वचनं यतो मया न श्रुतम् अतः किं कर्तुं शक्यम् अज्ञत्वादकिञ्चित्करोमित्यर्थः ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यद्दृद्धानां मया इत्यत्र कृतमिति शेष: ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -568,6 +663,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, what can be done by me when (it seemeth) thou hast not heard anything before from virtuous old men giving lessons in morality? Hast thou never heard, O Bhishma, that reproach and glorification, both of self and others, are not practices of those that are respectable?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +694,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no one that approveth thy conduct, O Bhishma, in unceasingly praising with devotion, from ignorance alone, Kesava so unworthy of praise. How dost thou, from thy wish alone, establish the whole universe in the servitor and cowherd of Bhoja (Kansa)?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदस्तव्यमिमं शश्वन्मोहात् संस्तौषि भक्तितः।  
@@ -608,6 +713,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अस्तव्यं वाचामगोचरत्वात् । मोहात् मोहम् अज्ञानम् आश्रित्येति ल्यब्लोपे पञ्चमी । मायिकैर्गुणैः सर्वैश्वर्यादिभिः । निर्विशेषचिन्मात्रस्य केशवस्य स्तवं कश्चित्तदभिज्ञो नानुमन्यते ॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+केशवं तच्च ते इत्यत्र हे भीष्म तत् तस्मात् ते स्तुतिनिन्दे किञ्चिदपि न मन्यसे स्तुतिनिन्दादोषं न जानासीति भावः ।
 </details>
 </details>
 
@@ -640,6 +750,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 एतदेवाह कथमिति । भो भीष्म अजस्याविद्योपाधेर्जीवस्य पुरुषे पुरि शये अन्तरात्मनि सच्चिदानन्दरूपे वर्गः देहेन्द्रियादिसङ्घातः तस्य पालयितरि को ह्येवान्यात्कः प्राण्यात् यदेष आकाश आनन्दो न स्यात् इति श्रुतेः । अदुरात्मनि उपाधिधर्मकालुष्याद्दुःस्थित आत्मा दुरात्मा विराट्सूत्रेश्वराख्यः तद्भिन्ने जगत्कथं समावेशयसे । न हि मृद्घटन्यायेनात्र जगत्समावेशः अपरिणामित्वादस्य । किं तर्हि रज्जुसर्पन्यायेन तथा चाज्ञानमेव जगदुपादानम् अयं तु तदधिष्ठानमात्रम् । यथोक्तम् 'अस्य द्वैतेन्द्रजालस्य यदुपादानकारणम् । अज्ञानं तदुपाश्रित्य ब्रह्म कारणमुच्यते' इति । केवलस्य निर्गुणस्य काम्यया इच्छया । सगुणोपासकानां निर्गुणप्राप्तिः सद्यो न सम्भवतीत्यर्थः । पक्षे भोजस्य कंसस्य । वर्गपाले गोसङ्घपाले ॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कथं भोजस्य इत्यत्र कथनकाम्यया कृष्णकीर्तिकथनेच्छया भवान् सर्वं जगत् ईदृशे कृष्णे कथं समावेशयते सर्वं जगदेतदाश्रयमिति कथं स्तौषीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -649,6 +764,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Perhaps, O Bharata, this thy inclination is not conformable to thy true nature, like to what may be in the bird Bhulinga, as hath already been said by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +785,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 अथ चेति । ते त्वत्सम्बन्धिनाम् एषां पुंसां बुद्धिः प्रकृतिं न याति स्वकारणे न लीयते तर्हि भूलिङ्गशकुनिर्यथान्यद्वदत्यन्यत्करोति तद्वत्ते शुद्धं कामयन्ते शबलं वदन्तीत्यर्थः । भुवं लिङ्गतीति भूलिङ्गो बिलशायी पक्षिविशेषः । एषेति पाठे एषा अस्मदीया बुद्धिः ते त्वदीया त्वद्दत्तेति योज्यम् । तदा स्वस्यैव शकुन्युपमत्वम् ॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न चैषां न च ते भक्तिः प्रकृतिं याति भारत इत्यत्र एषां पाण्डवानां भक्तिः कृष्णे क्रियमाणा भक्तिः प्रकृतिं वस्तुस्वभावं न याति गत्यर्थानां ज्ञानाआर्थकत्वात् न जानाति । ते भक्तिश्च प्रकृतिं न याति । श्रुतं भवदीयं५ । श्रुतं अन्येन भवद्भ्योऽन्येन न श्रुतं कृष्णं वन्दिवत् स्तौषीति योजना । कलिङ्गशकुनिः कलिङ्गाख्यः पक्षी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -674,6 +799,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is a bird called Bhulinga living on the other side of the Himavat. O Bhishma, that bird ever uttereth words of adverse import.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -725,6 +855,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Never do anything rash,--this is what she always sayeth, but never understandeth that she herself always acteth very rashly. Possessed of little intelligence that bird picketh from the lion's mouth the pieces of flesh sticking between the teeth, and at a time when the lion is employed in eating. Assuredly, O Bhishma, that bird liveth at the pleasure of the lion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा हि मांसार्गलं भीष्म मुखात् सिंहस्य खादतः।  
@@ -739,6 +874,13 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 मांसार्गलं दंष्ट्रान्तरलग्नस्य मांसस्य बहिर्निर्गतभागम् उल्लोलम् ॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सा हि मांसार्गलम् इत्यत्र मांसार्गलं मांसाख्यस्वबाधकवस्तु ।
+
+इच्छतः क्षुद्रतया तदहिंसनमिच्छतः ।
 </details>
 </details>
 
@@ -775,6 +917,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sinful wretch, thou always speakest like that bird. And assuredly, O Bhishma, thou art alive at the pleasure only of these kings. Employed in acts contrary to the opinions of all, there is none else like thee!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इच्छतां भूमिपालानां भीष्म जीवस्यसंशयम्।  
@@ -805,6 +952,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued,--Hearing these harsh words of the ruler of Chedi, Bhishma, O king, said in the hearing of the king of Chedi,--'Truly am I alive at the pleasure of these rulers of earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्चेदिपतेः श्रुत्वा भीष्मः स कटुकं वचः।  
@@ -824,6 +976,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But I do regard these kings as not equal to even a straw.' As soon as these words were spoken by Bhishma, the kings became inflamed with wrath. And the down of some amongst them stood erect and some began to reprove Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -870,6 +1027,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing those words of Bhishma, some amongst them, that were wielders of large bows exclaimed, 'This wretched Bhishma, though old, is exceedingly boastful. He deserveth not our pardon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिदूचुर्महेष्वासाः श्रुत्वा भीष्मस्य तद् वचः।  
@@ -896,6 +1058,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, ye kings, incensed with rage as this Bhishma is, it is well that this wretch were slain like an animal, or, mustering together, let us burn him in a fire of grass or straw.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्यतां दुर्मतिर्भीष्मः पशुवत् साध्वयं नृपाः।  
@@ -911,6 +1078,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 कटाग्निना कक्षाग्निना ॥३७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पशुवत्साध्वसं नृपैः इत्यत्र साध्वसं भीतिर्यथा भवति तथा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -920,6 +1092,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of the monarchs, Bhishma the grand-sire of the Kurus, endued with great intelligence, addressing those lords of earth, said,--'I do not see the end of our speeches, for words may be answered with words. Therefore, ye lords of earth, listen ye all unto what I say.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -951,6 +1128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘राजाओ! यदि मैं सबकी बातका अलग-अलग उत्तर दूँ तो यहाँ उसकी समाप्ति होती नहीं दिखायी देती। अतः मैं जो कुछ कह रहा हूँ, वह सब ध्यान देकर सुनो॥३९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आन्तम् अन्ते विद्यमानं कार्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -960,6 +1142,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whether I be slain like an animal or burnt in a fire of grass and straw, thus do I distinctly place my foot on the heads of ye all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -982,6 +1169,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here is Govinda, that knoweth no deterioration. Him have we worshipped. Let him who wisheth for speedy death, summon to battle Madhava of dark hue and the wielder of the discus and the mace; and falling enter into and mingle with the body of this god!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1009,6 +1201,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कृष्णमिति देहं विशत्वित्यनेन स्वस्य शिशुपालीयं वैकुण्ठात्पतनादिकं पूर्ववृत्तं विदितमस्तीति दर्शितम् ॥४२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यादवस्यैव इत्यत्र यादवस्य देवस्य कृष्णस्य, निपातितः भवद्भिः निपातितः शर एव देहं भवद्देहं विशति ।
 </details>
 </details>
 

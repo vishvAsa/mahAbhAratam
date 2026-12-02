@@ -29,6 +29,11 @@ title_full = "313 यक्ष और युधिष्ठिरका प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Yudhishthira saw his brothers, each possessed of the glory of Indra himself, lying dead like the Regents of the world dropped from their spheres at the end of the Yuga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ददर्श हतान् भ्रातॄल्ँलोकपालानिव च्युतान्।  
@@ -51,6 +56,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 स ददर्शेति ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स ददर्श हतान् भ्रातॄन् इत्यत्र हतान् मृतप्रायान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -63,6 +73,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding Arjuna lying dead, with his bow and arrows dropped on the ground, and also Bhimasena and the twins motionless and deprived of life, the king breathed a hot and long sigh, and was bathed in tears of grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +119,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding his brothers lying dead, the mighty armed son of Dharma with heart racked in anxiety, began to lament profusely, saying, 'Thou hadst, O mighty-armed Vrikodara, vowed, saying,--I shall with mace smash the thighs of Duryodhana in battle! O enhancer of the glory of the Kurus, in thy death, O mighty-armed and high-souled one, all that hath become fruitless now!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ननु त्वया महाबाहो प्रतिज्ञातं वृकोदर ॥ ४ ॥  
@@ -139,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The promises of men may be ineffectual; but why have the words of the gods uttered in respect of thee been thus fruitless?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनुष्यसम्भवा वाचो विधर्मिण्यः प्रतिश्रुताः ॥ ६ ॥  
@@ -172,6 +197,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Dhananjaya, while thou wert in thy mother's lying-in-room, the gods had said,--O Kunti, this thy son shall not be inferior to him of a thousand eyes!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +246,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in the northern Paripatra mountains, all beings had sung, saying,--The prosperity (of this race), robbed by foes will be recovered by this one without delay. No one will be able to vanquish him in battle, while there will be none whom he will not be able to vanquish. Why then hath that Jishnu endued with great strength been subject to death?
+
+Oh, why doth that Dhananjaya, relying on whom we had hitherto endured all this misery, lie on the ground blighting all my hopes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽयं मृत्युवशं यातः कथं जिष्णुर्महाबलः।  
@@ -248,6 +285,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why have those heroes, those mighty sons of Kunti, Bhimasena and Dhananjaya, came under the power of the enemy,--those who themselves always slew their foes, and whom no weapons could resist!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +421,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surely, this vile heart of mine must be made of adamant, since, beholding these twins lying today on the ground it doth not split!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेवेदमित्युक्त्वा धर्मात्मा स नरेश्वरः।  
@@ -403,6 +450,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye bulls among men, versed in holy writ and acquainted with the properties of time and place, and endued with ascetic merit, ye who duly performed all sacred rites, why lie ye down, without performing acts deserving of you? Alas, why lie ye insensible on the earth, with your bodies unwounded, ye unvanquished ones, and with your vows untouched?' And beholding his brothers sweetly sleeping there as (they usually did) on mountain slopes, the high souled king, overwhelmed with grief and bathed in sweat, came to a distressful condition.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +483,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And saying,--It is even so--that virtuous lord of men, immersed in an ocean of grief anxiously proceeded to ascertain the cause (of that catastrophe). And that mighty-armed and high-souled one, acquainted with the divisions of time and place, could not settle his course of action. Having thus bewailed much in this strain, the virtuous Yudhishthira, the son of Dharma or Tapu, restrained his soul and began to reflect in his mind as to who had slain those heroes.
+
+'There are no strokes of weapons upon these, nor is any one's foot-print here. The being must be mighty I ween, by whom my brothers have been slain. Earnestly shall I ponder over this, or, let me first drink of the water, and then know all. It may be that the habitually crooked-minded Duryodhana hath caused this water to be secretly placed here by the king of the Gandharvas. What man of sense can trust wicked wight of evil passions with whom good and evil are alike? Or, perhaps, this may be an act of that wicked-souled one through secret messengers of his.' And it was thus that that highly intelligent one gave way to diverse reflections. He did not believe that water to have been tainted with poison, for though dead no corpse-like pallor was on them. 'The colour on the faces of these my brothers hath not faded!' And it was thus that Yudhishthira thought.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +547,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 उपांशुविहितम् अस्माभिरज्ञानं सद्विहितम् ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उपांशु विहितं कृतम् इत्यत्र विरुद्धं हितं विहितम् अहितमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,6 +563,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king continued, 'Each of these foremost of men was like unto a mighty cataract.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +585,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 दुष्कृतेः पापकर्मणः ॥२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रयोगोऽयं दुरात्मन इत्यत्र प्रयोगः जले विषादिप्रयोगः ।
 </details>
 </details>
 
@@ -537,6 +611,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 इस प्रकार परम बुद्धिमान् युधिष्ठिर भाँति-भाँतिकी चिन्ता करने लगे। (परीक्षा करनेपर) उन्हें इस बातका निश्चय हो गया था कि इस सरोवरके जलमें जहर नहीं मिलाया गया है॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्यासीन्न विषेण इत्यत्र तस्य दुर्योधनस्य विषेण दूषितं नेति चिन्तये । यतः मे भ्रातृणां मुखवर्णाः यथा पूर्वं यथा तथा प्रसन्नाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -546,6 +625,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who, therefore, save Yama himself who in due time bringeth about the end of all things, could have baffled them thus.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +677,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ओघबलान् महाप्रवाहवेगान् प्रतिसमासेत प्रतियुध्येत् कालेऽन्तं करोति यस्तादृशो यमः कालान्तकयमस्तस्मात् ॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कोऽन्यः प्रति समासेन इत्यत्र समासेन सङ्कोचेन प्रति प्रतिगच्छेत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -602,6 +691,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having concluded this for certain, he began to perform his ablutions in that lake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -669,6 +763,13 @@ _यक्ष बोला—_ राजकुमार! मैं सेवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while he descended into it, he heard these words from the sky, uttered by the Yaksha,--'I am a crane, living on tiny fish. It is by me that thy younger brothers have been brought under the sway of the lord of departed spirits. If, thou, O prince, answer not the questions put by me, even thou shalt number the fifth corpse.
+
+Do not, O child, act rashly! This lake hath already been in my possession. Having answered my questions first, do thou, O Kunti's son, drink and carry away (as much as thou requirest)!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा तात साहसं कार्षीर्मम पूर्वपरिग्रहः।  
@@ -694,6 +795,11 @@ _यक्ष बोला—_ राजकुमार! मैं सेवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, Yudhishthira said, 'Art thou the foremost of the Rudras, or of the Vasus, or of the Marutas? I ask, what god art thou? This could not have been done by a bird!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्राणां वा वसूनां वा मरुतां वा प्रधानभाक्।  
@@ -709,6 +815,11 @@ _युधिष्ठिर बोले—_ मैं पूछता हू�
 
 प्रधानभाक् प्राधान्यभाक् ॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मारुतानां प्रधानधृक् इत्यत्र प्रधानं रूपं धारयतीति स तथोक्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -718,6 +829,11 @@ _युधिष्ठिर बोले—_ मैं पूछता हू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who is it that hath overthrown the four mighty mountains, viz., the Himavat, the Paripatra, the Vindhya, and the Malaya? Great is the feat done by thee, thou foremost of strong persons!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +856,11 @@ _युधिष्ठिर बोले—_ मैं पूछता हू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those whom neither gods, nor Gandharvas nor Asuras, nor Rakshasas could endure in mighty conflict, have been slain by thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -803,6 +924,11 @@ _युधिष्ठिर बोले—_ मैं पूछता हू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, exceedingly wonderful is the deed done by thee! I do not know what thy business may be, nor do I know thy purpose. Therefore, great is the curiosity and fear also that have taken possession of me? My mind is greatly agitated, and as my head also is aching, I ask thee, therefore, O worshipful one, who art thou that stayest here?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यक्षोऽहमस्मि भद्रं ते नास्मि पक्षी जलेचरः ॥ ३६ ॥  
@@ -838,6 +964,13 @@ _यक्षने कहा—_ तुम्हारा कल्याण �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words the Yaksha said, 'I am, good betide thee, a Yaksha, and not an amphibious bird. It is by me that all these brothers of thine, endued with mighty prowess, have been slain!'
+
+Vaisampayana continued, 'Hearing these accursed words couched in harsh syllabus, Yudhishthira, O king, approaching the Yaksha who had spoken then, stood there. And that bull among the Bharatas then beheld that Yaksha of unusual eyes and huge body tall like a palmyra-palm and looking like fire or the Sun, and irresistible and gigantic like a mountain, staying on a tree, and uttering a loud roar deep as that of the clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -923,6 +1056,13 @@ _यक्षने कहा—_ राजन्! तुम्हारे इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Yaksha said, 'These thy brothers, O king, repeatedly forbidden by me, would forcibly take away water. It is for this that they have been slain by me! He that wisheth to live, should not, O king, drink this water! O son of Pritha, act not rashly! This lake hath already been in my possession. Do thou, O son of Kunti, first answer my questions, and then take away as much as thou likest!' Yudhishthira said, 'I do not, O Yaksha, covet, what is already in thy possession! O bull among male beings, virtuous persons never approve that one should applaud his own self (without boasting, I shall, therefore, answer thy questions, according to my intelligence). Do thou ask me!' The Yaksha then said, 'What is it that maketh the Sun rise? Who keeps him company? Who causeth him to set? And in whom is he established?' Yudhishthira answered, 'Brahma maketh the Sun rise: the gods keep him company: Dharma causeth him to set: and he is established in truth.' The Yaksha asked, 'By what doth one become learned? By what doth he attain what is very great?
+
+How can one have a second? And, O king, how can one acquire intelligence?' Yudhishthira answered, 'It is by the (study of the) Srutis that a person becometh learned; it is by ascetic austerities that one acquireth what is very great: it is by intelligence that a person acquireth a second and it is by serving the old that one becometh wise.' The Yaksha asked, 'What constituteth the divinity of the Brahmanas?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाहं कामये यक्ष तव पूर्वपरिग्रहम्।  
@@ -939,6 +1079,11 @@ _युधिष्ठिरने कहा—_ यक्ष! मैं तु�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 यत् यतः आत्मनैवात्मस्वरूपं वक्तव्यमतस्ते प्रश्नान् प्रतिवक्ष्यामि ॥४४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कामं नैतत् इत्यत्र एतत् स्वेनैव स्वस्य प्रशंसनम् ।
 </details>
 </details>
 
@@ -999,6 +1144,13 @@ _युधिष्ठिर बोले—_ ब्रह्म सूर्य
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 आदित्यम् आदत्ते शब्दादीन् श्रोत्रादिभिरित्यादित्यो जीवस्तं गौरोऽहमन्धोऽहमदुःख्यहं कर्ताहमित्याद्यनुभवाद्देहाद्यात्मतया भासमानं वादिभिश्चानेकधा विकल्प्यमानं ब्रह्म वेद उन्नयति देहादिभ्यः पृथक्करोति श्रुतिरेवात्मतत्त्वनिर्णये मानमित्यर्थः । तथाच श्रुतिः 'नावेदविन्मनुते तं बृहन्तम्’ इति । ननु सर्वेऽपि वेदादात्मानं जानन्ति नेत्याह । देवा इति । देवाः शमादयस्तस्याभितश्चराः सहायाः । अस्तं स्वस्थानम् अपहृतपाप्मादिगुणाष्टक विशिष्टं तत्कारणभूतं हार्दाकाशं प्रति एनं धर्मः साक्षात् परम्परया वा कर्मोपासनारूपो नयति प्रापयति । स एवमुक्तविधं स्वरूपं सगुणब्रह्मभावं प्राप्य तद्बाधेन सत्ये सर्वबाधावधिभूते शुद्धचिन्मात्रे प्रतिष्ठितो भवति । तथा च श्रुतिः 'स एवं विद्वानस्माच्छरीरभेदादूर्ध्वमुत्क्रम्यामुष्मिन्स्वर्गे लोके सर्वान्कामानाप्त्वाऽमृतः समभवत्' इति । प्रथमं शास्त्रजं ज्ञानं ततः शमादिसम्पन्नस्य योगबलाद्देहाद्यध्यासनिवृत्तिस्ततः स्वर्गाख्यसगुणब्रह्मदर्शनं ततः केवलीभाव इति श्रुतेरर्थः ॥४६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+के चेतश्चाभितश्चरा इत्यत्र सार्वविभक्तिकस्तसिरिति वचनात् इतः अस्य आदित्यस्य ।
+
+बह्मा ह्यादित्यमुन्नयति इत्यत्र ब्रह्मा सूर्योदयात्प्राक् प्रतिबन्धकरक्षोवधाय गायत्र्यर्थ्यदातृब्राह्मणकुलम् । धर्मः अस्तमयात् प्राक् प्रतिबन्धकरक्षोवधाय गायत्र्यर्थ्यरूपधर्मः ।
 </details>
 </details>
 
@@ -1087,6 +1239,13 @@ _युधिष्ठिर बोले—_ वेदाध्ययनके 
 
 _यक्षने पूछा—_ ब्राह्मणोंमें देवत्व क्या है? उनमें सत्पुरुषोंका-सा धर्म क्या है? उनका मनुष्यभाव क्या है? और उनमें असत्पुरुषोंका-सा आचरण क्या है?॥४९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कश्च धर्मः सतामिव इत्यत्र सतां ऋष्यादीनामिव ब्राह्मणानां को धर्म इति प्रश्नार्थः ।
+
+किमेषामसतामिव इत्यत्र असतामिव एषां किं दूषणमिति प्रश्नार्थः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1101,6 +1260,11 @@ _यक्षने पूछा—_ ब्राह्मणोंमें द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What even is their practice that is like that of the pious?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1131,6 +1295,11 @@ _युधिष्ठिर बोले—_ वेदोंका स्वा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What also is the human attribute of the Brahmanas? And what practice of theirs is like that of the impious?' Yudhishthira answered, 'The study of the Vedas constitutes their divinity: their asceticism constitutes behaviour that is like that of the pious; their liability to death is their human attribute and slander is their impiety.' The Yaksha asked, 'What institutes the divinity of the Kshatriyas? What even is their practice that is like that of the pious? What is their human attribute?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1172,6 +1341,12 @@ _युधिष्ठिर बोले—_ बाणविद्या क्
 
 परित्यागः आर्तानामिति शेषः ॥५२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परित्यागोऽसतामिव इत्यत्र असतां परित्याग इव ब्राह्मणानामपि कश्चित्परित्यागोऽस्ति । सः क इति योजना । परित्यागोऽसतामिवेत्युत्तरवाक्ये असतां दुर्जनानां परित्यागवत् परित्यागः स्वपुत्रमित्रकलत्रादीनां परित्यजनम् । परित्यागः परितः श्लाघ्यस्त्याग इति त्रिरावृत्त्या योजना । अन्ते सन्न्यासाश्रम एव महांस्त्याग इति भावः ।  
+इज्यस्त्वमेषाम् इत्यत्र इज्यस्त्वं सर्वजनपूज्यत्वम् । ज्यायानितिवत् इज्यानित्यपि वैदिकं पदम् । यज्ञः एषां धर्म इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1186,6 +1361,11 @@ _युधिष्ठिर बोले—_ बाणविद्या क्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And what practice of theirs is like that of the impious?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1212,6 +1392,13 @@ _यक्षने पूछा—_ कौन एक वस्तु यज्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira answered, 'Arrows and weapons are their divinity: celebration of sacrifices is that act which is like that of the pious: liability to fear is their human attribute; and refusal of protection is that act of theirs which is like that of the impious.' The Yaksha asked, 'What is that which constitutes the Sama of the sacrifice? What the Yajus of the sacrifice? What is that which is the refuge of a sacrifice?
+
+And what is that which sacrifice cannot do without?' Yudhishthira answered, 'Life is the Sama of the sacrifice; the mind is the Yajus of the sacrifice: the Rik is that which is the refuge of the sacrifice; and it is Rik alone which sacrifice cannot do without.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणो वै यज्ञियं साम मनो वै यज्ञियं यजुः।  
@@ -1226,6 +1413,11 @@ _युधिष्ठिर बोले—_ प्राण ही यज्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 इतोऽप्यन्तरङ्गं हेतुमाह प्राणमनसि निरुध्यमाने यज्ञे सामयजुषी इव ज्ञानयज्ञोपकारके ऋक् एका मुख्या यज्ञं ज्ञानं वृणुते स्वीकरोति । ज्ञानोत्पादिकेत्यर्थः। तथा च श्रुतिः 'मनो वाचं प्राणं तान्यात्मने कुरुतः' इति आत्महितार्थमेतत् त्रयं प्रजापतिना सृष्टमित्याह तथा तं त्वौपनिषदं पुरुषमित्यौपनिषदत्वविशेषणं वाचो मुख्यत्वमाह ॥५४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वागेषा वृश्चतेऽयज्ञम् इत्यत्र एषा वाक् सामादिरूपा वाक् अयज्ञं यज्ञविरोधिं वृश्चते छिनत्ति । तां सामयजुषोर्वाचम् । यस्य साम्नो गाने यस्य यजुषः पाठे च यज्ञविरोधिनः नश्यन्ति तत्साम यजुश्च यज्ञियमिति भावः ।
 </details>
 </details>
 
@@ -1251,6 +1443,11 @@ _युधिष्ठिर बोले—_ प्राण ही यज्�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _यक्षने पूछा—_ खेती करनेवालोंके लिये कौन-सी वस्तु श्रेष्ठ है? बिखेरने (बोने) वालोंके लिये क्या श्रेष्ठ है? प्रतिष्ठाप्राप्त धनियोंके लिये कौन-सी वस्तु श्रेष्ठ है? तथा संतानोत्पादन करनेवालोंके लिये क्या श्रेष्ठ है?॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किंस्विदावपताम् इत्यत्र आवपतां बीजावापं कुर्वतां कृषीवलानां वस्तु किम् । निवपतां बीजावापं कुर्वतां तेषामेव वरं स्वप्रयत्नेन व्रियमाणं वरं श्रेष्ठं वस्तु ।
 </details>
 </details>
 
@@ -1334,6 +1531,11 @@ _यक्षने पूछा—_ ऐसा कौन पुरुष है,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Yaksha asked, 'What is of the foremost value to those that cultivate?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतातिथिभृत्यानां पितॄणामात्मनश्च यः ।  
@@ -1394,6 +1596,11 @@ _यक्षने पूछा—_ पृथ्वीसे भी भार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What is of the foremost value to those that sow?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माता गुरुतरा भूमेः खात् पितोच्चतरस्तथा।  
@@ -1429,6 +1636,11 @@ _युधिष्ठिर बोले—_ माताका गौरव �
 
 _यक्षने पूछा—_ कौन सोनेपर भी आँखें नहीं मूँदता? उत्पन्न होकर भी कौन चेष्टा नहीं करता? किसमें हृदय नहीं है? और कौन वेगसे बढ़ता है॥६१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किंस्विज्जातं न चोपति इत्यत्र उपति उकारवाच्यात् पिपासादिक्लेशात् पाति स्तन्यपानादिना आत्मानं रक्षतीति; उपो मानुषशिशुः, तद्वदाचरति उपति ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1443,6 +1655,11 @@ _यक्षने पूछा—_ कौन सोनेपर भी आँ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What is of the foremost value to those that wish for prosperity in this world?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1506,6 +1723,11 @@ _यक्षने पूछा—_ प्रवासी (परदेशक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And what is of the foremost value to those that bring forth?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सार्थः प्रवसतो मित्रं भार्या मित्रं गृहे सतः।  
@@ -1535,6 +1757,11 @@ _युधिष्ठिर बोले—_ सहयात्रियों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira answered, 'That which is of the foremost value to those that cultivate is rain: that of the foremost value to those that sow is seed: that of the foremost value to those that bring forth is offspring. ' The Yaksha asked, 'What person, enjoying all the objects of the senses, endued with intelligence, regarded by the world and liked by all beings, though breathing, doth not offer anything to these five, viz., gods, guests, servants, Pitris, and himself, though endued with breath, is not yet alive.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1600,6 +1827,11 @@ _युधिष्ठिर बोले—_ अग्नि समस्त �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _यक्षने पूछा—_ अकेला कौन विचरता है? एक बार उत्पन्न होकर पुनः कौन उत्पन्न होता है? शीतकी ओषधि क्या है? और महान् आवपन (क्षेत्र) क्या है?॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किंस्विदावपनं महत् इत्यत्र आवपनं बीजावापस्थानम् ।
 </details>
 </details>
 
@@ -1667,6 +1899,11 @@ _यक्षने पूछा—_ धर्मका मुख्य स्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अत्र द्वाभ्यां प्रश्नाभ्यां ब्रह्मविद्यासूत्रं ससाधनमुपक्षिप्तं ततः सप्तभिस्त्वम्पदार्थशोधस्ततस्त्रिभिस्तत्पदार्थशोधः ससाधनः कृतः । इदानीं पुनः प्रकारान्तरेण साधनान्येव विदधक्त्त्वं पदार्थयोरभेदं तत्त्वमस्यहम्ब्रह्मास्मीत्यादिमहावाक्यप्रतिपाद्यं दर्शयति नवभिः । किंस्विदेकपद‌मित्यादिना ॥६९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किंस्विदेकपदमू इत्यत्र पद्यते कीर्त्यत इति एकपदं मुख्यम् ।
 </details>
 </details>
 
@@ -1808,6 +2045,13 @@ _युधिष्ठिर बोले—_ धन्य पुरुषों
 
 धन्यं धनाय हितं धनमपि श्रुतमेव न स्वर्णादीत्याह उत्तमं श्रुतमिति लाभ आरोग्यं धर्मसाधनत्वात् । तुष्टिः सन्तोषः उद्योगोऽध्ययनमारोग्यं सन्तोषश्च दृष्टद्वारेण ज्ञाने उपकुर्वन्तीत्यर्थः॥७४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दाक्ष्यं दाक्षिण्यं दयेत्यर्थः ॥
+
+सुखानां तुष्टिरुत्तमा इत्यत्र तुष्टिः अलम्बूद्धिः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1839,6 +2083,11 @@ _यक्षने पूछा—_ लोकमें श्रेष्ठ �
 यक्ष उवाच।  
 कश्च धर्मः परो लोके कश्च धर्मः सदाफलः।  
 किं नियम्य न शोचन्ति कैश्च सन्धिर्न जीर्यते॥७५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कश्च धर्मः सदाफल इत्यत्र सदा फलं यस्य सः सदाफलः, कीर्तनादिना फलच्छेदरहित इत्यर्थः । त्रेताधर्मः त्रेतायुगे क्रियमाणो धर्मः सदाफलः । तस्मिन्युगे वर्तमानानां पुण्यश्लोकानां चक्रवर्तिनां श्लाघारहितत्वेन कृतधर्मक्षये कारणाभावादिति भावः । कृतयुगे धर्मफलस्य निर्णीतत्वेन सन्देहमूलप्रश्नायोगात्, द्वापरकलियुगयोः संशयविपरीतज्ञानाभ्यां प्रायशः धर्मवैफल्यस्य निश्चितत्वेन सन्देहमूलप्रश्नायोगाच्च त्रेतायुगधर्मस्यायं प्रश्न इति धर्मराजस्य हृदयम् ।
 </details>
 </details>
 
@@ -2138,6 +2387,19 @@ _यक्षने पूछा—_ दिशा क्या है? जल �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Yaksha asked, 'What is weightier than the earth itself? What is higher than the heavens?' What is fleeter than the wind? And what is more numerous than grass?' Yudhishthira answered, 'The mother is weightier than the earth; the father is higher than the heaven; the mind is fleeter than the wind; and our thoughts are more numerous than grass.' The Yaksha asked, 'What is that which doth not close its eyes while asleep;
+
+What is that which doth not move after birth? What is that which is without heart? And what is that which swells with its own impetus?' Yudhishthira answered, 'A fish doth not close its eyes while asleep: an egg doth not move after birth: a stone is without heart: and a river swelleth with its own impetus.' The Yaksha asked, 'Who is the friend of the exile? Who is the friend of the householder? Who is the friend of him that ails? And who is the friend of one about to die?' Yudhishthira answered, 'The friend of the exile in a distant land is his companion, the friend of the householder is the wife; the friend of him that ails is the physician: and the friend of him about to die is charity. The Yaksha asked,--'Who is the guest of all creatures? What is the eternal duty? What, O foremost of kings, is Amrita? And what is this entire Universe?' Yudhishthira answered,--Agni is the guest of all creatures: the milk of kine is amrita: Homa (therewith) is the eternal duty: and this Universe consists of air alone.' The Yaksha asked,--'What is that which sojourneth alone? What is that which is re-born after its birth? What is the remedy against cold? And what is the largest field?' Yudhishthira answered,--'The sun sojourneth alone; the moon takes birth anew: fire is the remedy against cold: and the Earth is the largest field.' The Yaksha asked,--'What is the highest refuge of virtue? What of fame? What of heaven?
+
+And what, of happiness?' Yudhishthira answered,--'Liberality is the highest refuge of virtue: gift, of fame: truth, of heaven: and good behaviour, of happiness.' The Yaksha asked,--'What is the soul of man? Who is that friend bestowed on man by the gods? What is man's chief support? And what also is his chief refuge?' Yudhishthira answered,--'The son is a man's soul: the wife is the friend bestowed on man by the gods; the clouds are his chief support; and gift is his chief refuge.' The Yaksha asked,--'What is the best of all laudable things? What is the most valuable of all his possessions? What is the best of all gains? And what is the best of all kinds of happiness?' Yudhishthira answered,--"The best of all laudable things is skill; the best of all possessions is knowledge: the best of all gains is health: and contentment is the best of all kinds of happiness.' The Yaksha asked,--'What is the highest duty in the world? What is that virtue which always beareth fruit? What is that which if controlled, leadeth not to regret? And who are they with whom an alliance cannot break?' Yudhishthira answered,--'The highest of duties is to refrain from injury: the rites ordained in the Three (Vedas) always bear fruit: the mind, if controlled, leadeth to no regret: and an alliance with the good never breaketh.' The Yaksha asked,--'What is that which, if renounced, maketh one agreeable? What is that which, if renounced, leadeth to no regret?
+
+What is that which, if renounced, maketh one wealthy? And what is that which if renounced, maketh one happy?' Yudhishthira answered,--'Pride, if renounced, maketh one agreeable; wrath, if renounced leadeth to no regret: desire, if renounced, maketh one wealthy: and avarice, if renounced, maketh one happy.' The Yaksha asked,--'For what doth one give away to Brahmanas? For what to mimes and dancers? For what to servants? And for what to king?' Yudhishthira answered,--'It is for religious merit that one giveth away to Brahmanas: it is for fame that one giveth away to mimes and dancers: it is for supporting them that one giveth away to servants: and it is for obtaining relief from fear that one giveth to kings.' The Yaksha asked,--'With what is the world enveloped? What is that owing to which a thing cannot discover itself? For what are friends forsaken? And for what doth one fail to go to heaven?' Yudhishthira answered,--'The world is enveloped with darkness. Darkness doth not permit a thing to show itself. It is from avarice that friends are forsaken. And it is connection with the world for which one faileth to go to heaven.' The Yaksha asked,--'For what may one be considered as dead? For what may a kingdom be considered as dead? For what may a Sraddha be considered as dead? And for what, a sacrifice?' Yudhishthira answered,--'For want of wealth may a man be regarded as dead. A kingdom for want of a king may be regarded as dead.
+
+A Sraddha that is performed with the aid of a priest that hath no learning may be regarded as dead. And a sacrifice in which there are no gifts to Brahmanas is dead.' The Yaksha asked,--'What constitutes the way? What, hath been spoken of as water? What, as food? And what, as poison? Tell us also what is the proper time of a Sraddha, and then drink and take away as much as thou likest!' Yudhishthira answered,--'They that are good constitute the way. Space hath been spoken of as water. The cow is food. A request is poison. And a Brahmana is regarded as the proper time of a Sraddha. I do not know what thou mayst think of all this, O Yaksha?' The Yaksha asked,--'What hath been said to be the sign of asceticism? And what is true restraint? What constitutes forgiveness. And what is shame?' Yudhishthira answered,--'Staying in one's own religion is asceticism: the restraint of the mind is of all restraints the true one: forgiveness consists in enduring enmity; and shame, in withdrawing from all unworthy acts.' The Yaksha asked,--'What, O king is said to be knowledge?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्तो दिग् जलमाकाशं गौरन्नं प्रार्थना विषम्।  
@@ -2280,6 +2542,11 @@ _युधिष्ठिर बोले—_ परमात्मतत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What, tranquillity?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कः शत्रुर्दुर्जयः पुंसां कश्च व्याधिरनन्तकः।  
@@ -2334,6 +2601,11 @@ _युधिष्ठिर बोले—_ क्रोध दुर्जय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What constitutes mercy?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2390,6 +2662,11 @@ _युधिष्ठिर बोले—_ धर्ममूढ़ता ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And what hath been called simplicity?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं स्थैर्यमृषिभिः प्रोक्तं किं च धैर्यमुदाहृतम्।  
@@ -2414,6 +2691,15 @@ _यक्षने पूछा—_ ऋषियोंने स्थिरत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira answered,--'True knowledge is that of Divinity. True tranquillity is that of the heart. Mercy consists in wishing happiness to all. And simplicity is equanimity of heart.' The Yaksha asked,--'What enemy is invincible? What constitutes an incurable disease for man?
+
+What sort of a man is called honest and what dishonest?' Yudhishthira answered,--'Anger is an invincible enemy. Covetousness constitutes an incurable disease. He is honest that desires the weal of all creatures, and he is dishonest who is unmerciful.' The Yaksha asked,--'What, O king, is ignorance? And what is pride? What also is to be understood by idleness? And what hath been spoken of as grief?' Yudhishthira answered,--'True ignorance consists in not knowing one's duties. Pride is a consciousness of one's being himself an actor or sufferer in life. Idleness consists in not discharging one's duties, and ignorance in grief.' The Yaksha asked,--'What hath steadiness been said by the Rishis to be? And what, patience? What also is a real ablution? And what is charity?' Yudhishthira answered,--'Steadiness consists in one's staying in one's own religion, and true patience consists in the subjugation of the senses. A true bath consists in washing the mind clean of all impurities, and charity consists in protecting all creatures.' The Yaksha asked,--'What man should be regarded as learned, and who should be called an atheist? Who also is to be called ignorant? What is called desire and what are the sources of desire? And what is envy?' Yudhishthira answered,--'He is to be called learned who knoweth his duties. An atheist is he who is ignorant and so also he is ignorant who is an atheist.
+
+Desire is due to objects of possession, and envy is nothing else than grief of heart.' The Yaksha asked,--'What is pride, and what is hypocrisy? What is the grace of the gods, and what is wickedness?' Yudhishthira answered,--'Stolid ignorance is pride.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2520,6 +2806,11 @@ _यक्षने पूछा—_ अहंकार किसे कहत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The setting up of a religious standard is hypocrisy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाज्ञानमहङ्कारो दम्भो धर्मो ध्वजोच्छ्रयः।  
@@ -2575,6 +2866,11 @@ _यक्षने पूछा—_ धर्म, अर्थ और काम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The grace of the gods is the fruit of our gifts, and wickedness consists in speaking ill of others.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा धर्मश्च भार्या च परस्परवशानुगौ।  
@@ -2601,6 +2897,11 @@ _युधिष्ठिर बोले—_ जब धर्म और भा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Yaksha asked,--'Virtue, profit, and desire are opposed to one another. How could things thus antagonistic to one another exist together?' Yudhishthira answered,--'When a wife and virtue agree with each other, then all the three thou hast mentioned may exist together.' The Yaksha asked,--'O bull of the Bharata race, who is he that is condemned to everlasting hell?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2633,6 +2934,11 @@ _यक्षने पूछा—_ भरतश्रेष्ठ! अक्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee to soon answer the question that I ask!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2674,6 +2980,11 @@ _युधिष्ठिर बोले—_ जो पुरुष भिक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira answered,--'He that summoneth a poor Brahmana promising to make him a gift and then tells him that he hath nothing to give, goeth to everlasting hell.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्यमाने धने लोभाद् दानभोगविवर्जितः।  
@@ -2698,6 +3009,11 @@ _युधिष्ठिर बोले—_ जो पुरुष भिक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He also must go to everlasting hell, who imputes falsehood to the Vedas, the scriptures, the Brahmanas, the gods, and the ceremonies in honour of the Pitris, He also goeth to everlasting hell who though in possession of wealth, never giveth away nor enjoyeth himself from avarice, saying, he hath none.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2724,6 +3040,11 @@ _यक्षने पूछा—_ राजन्! कुल, आचार, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Yaksha asked,--'By what, O king, birth, behaviour, study, or learning doth a person become a Brahmana? Tell us with certitude!' Yudhishthira answered,-'Listen, O Yaksha!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु यक्ष कुलं तात न स्वाध्यायो न च श्रुतम्।  
@@ -2743,6 +3064,11 @@ _युधिष्ठिर बोले—_ तात यक्ष! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is neither birth, nor study, nor learning, that is the cause of Brahmanahood, without doubt, it is behaviour that constitutes it. One's behaviour should always be well-guarded, especially by a Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2764,6 +3090,11 @@ _युधिष्ठिर बोले—_ तात यक्ष! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who maintaineth his conduct unimpaired, is never impaired himself. Professors and pupils, in fact, all who study the scriptures, if addicted to wicked habits, are to be regarded as illiterate wretches. He only is learned who performeth his religious duties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पठकाः पाठकाश्चैव ये चान्ये शास्त्रचिन्तकाः।  
@@ -2783,6 +3114,11 @@ _युधिष्ठिर बोले—_ तात यक्ष! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He even that hath studied the four Vedas is to be regarded as a wicked wretch scarcely distinguishable from a Sudra (if his conduct be not correct). He only who performeth the Agnihotra and hath his senses under control, is called a Brahmana!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2847,6 +3183,11 @@ _यक्षने पूछा—_ बताओ; मधुर वचन बो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Yaksha asked,--'What doth one gain that speaketh agreeable words?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियवचनवादी प्रियो भवति  
@@ -2906,6 +3247,11 @@ _यक्षने पूछा—_ सुखी कौन है? आश्च
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What doth he gain that always acteth with judgment?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चमेऽहनि षष्ठे वा शाकं पचति स्वे गृहे।  
@@ -2947,6 +3293,11 @@ _युधिष्ठिर बोले—_ जलचर यक्ष! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What doth he gain that hath many friends?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2999,6 +3350,11 @@ _युधिष्ठिर बोले—_ जलचर यक्ष! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And what he, that is devoted to virtue?'--Yudhishthira answered,--'He that speaketh agreeable words becometh agreeable to all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याख्याता मे त्वया प्रश्ना याथातथ्यं परंतप।  
@@ -3044,6 +3400,11 @@ _युधिष्ठिर बोले—_ जिस व्यक्तिक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that acteth with judgment obtaineth whatever he seeketh. He that hath many friends liveth happily. And he that is devoted to virtue obtaineth a happy state (in the next world).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्ये प्रियाप्रिये यस्य सुखदुःखे तथैव च।  
@@ -3053,6 +3414,11 @@ _युधिष्ठिर बोले—_ जिस व्यक्तिक
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो मनुष्य प्रिय-अप्रिय, सुख-दुःख और भूत-भविष्यत्—इन द्वन्द्वोंमें सम है, वही सबसे बड़ा धनी है॥१२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अतीतानागते चोभ इत्यत्र अतीतं नष्टम्, अनागतम् अनागमनमलाभः इत्युभे ।
 </details>
 </details>
 
@@ -3114,6 +3480,15 @@ _यक्षने कहा—_ राजन्! जो सबसे बढ़
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Yaksha asked,--'Who is truly happy? What is most wonderful? What is the path? And what is the news?
+
+Answer these four questions of mine and let thy dead brothers revive.' Yudhishthira answered,--'O amphibious creature, a man who cooketh in his own house, on the fifth or the sixth part of the day, with scanty vegetables, but who is not in debt and who stirreth not from home, is truly happy. Day after day countless creatures are going to the abode of Yama, yet those that remain behind believe themselves to be immortal. What can be more wonderful than this? Argument leads to no certain conclusion, the Srutis are different from one another; there is not even one Rishi whose opinion can be accepted by all; the truth about religion and duty is hid in caves: therefore, that alone is the path along which the great have trod. This world full of ignorance is like a pan. The sun is fire, the days and nights are fuel. The months and the seasons constitute the wooden ladle. Time is the cook that is cooking all creatures in that pan (with such aids); this is the news.' The Yaksha asked,--'Thou hast, O represser of foes, truly answered all my questions! Tell us now who is truly a man, and what man truly possesseth every kind of wealth.' Yudhishthira answered,--'The report of one's good action reacheth heaven and spreadeth over the earth.
+
+As long as that report lasteth, so long is a person to whom the agreeable and the disagreeable, weal and woe, the past and the future, are the same, is said to possess every kind of wealth.' The Yaksha said,--'Thou hast, O king truly answered who is a man, and what man possesseth every kind of wealth. Therefore, let one only amongst thy brothers, whom thou mayst wish, get up with life!' Yudhishthira answered,--'Let this one that is of darkish hue, whose eyes are red, who is tall like a large Sala tree, whose chest is broad and arms long, let this Nakula, O Yaksha, get up with life!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्यामो य एष रक्ताक्षो बृहच्छाल इवोत्थितः।  
@@ -3138,6 +3513,11 @@ _युधिष्ठिर बोले—_ यक्ष! यह जो श्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Yaksha rejoined,-'This Bhimasena is dear unto thee, and this Arjuna also is one upon whom all of you depend! Why, then, O king dost thou, wish a step-brother to get up with his life!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3166,6 +3546,11 @@ _यक्षने कहा—_ राजन्! यह तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How canst thou, forsaking Bhima whose strength is equal to that of ten thousand elephants, wish Nakula to live?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य नागसहस्रेण दशसंख्येन वै बलम्।  
@@ -3192,6 +3577,11 @@ _यक्षने कहा—_ राजन्! यह तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+People said that this Bhima was dear to thee. From what motive then dost thou wish a step-brother to revive?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैनं मनुजाः प्राहुर्भीमसेनं प्रियं तव।  
@@ -3202,6 +3592,11 @@ _यक्षने कहा—_ राजन्! यह तुम्हार�
 
 सभी मनुष्य भीमसेनको तुम्हारा प्रिय बतलाते हैं; उसे छोड़कर भला सौतेले भाई नकुलमें तुम कौन-सा सामर्थ्य देखकर उसे जिलाना चाहते हो?॥१२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सापत्त्रं जीवमिच्छसि इत्यत्र सापत्त्रं स्वमातृसपल्याः पुत्रं जीवं जीवतीति व्युत्पत्त्या जीवन्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3211,6 +3606,13 @@ _यक्षने कहा—_ राजन्! यह तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Forsaking Arjuna the might of whose arm is worshipped by all the sons of Pandu, why dost thou wish Nakula to revive?' Yudhishthira said,--'If virtue is sacrificed, he that sacrificeth it, is himself lost. So virtue also cherisheth the cherisher. Therefore taking care that virtue by being sacrificed may not sacrifice us, I never forsake virtue. Abstention from injury is the highest virtue, and is, I ween, even higher than the highest object of attainment. I endeavour to practise that virtue.
+
+Therefore, let Nakula, O Yaksha, revive! Let men know that the king is always virtuous! I will never depart from my duty. Let Nakula, therefore, revive!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3267,6 +3669,11 @@ _युधिष्ठिर बोले—_ यदि धर्मका न�
 
 यक्ष! मेरा ऐसा विचार है कि वस्तुतः अनृशंसता (दया तथा समता) ही परम धर्म है। यही सोचकर मैं सबके प्रति दया और समानभाव रखना चाहता हूँ; इसलिये नकुल ही जीवित हो जाय॥१२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनुशंस्यं पर इत्यत्र आनृशंस्यं दया ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3297,6 +3704,11 @@ _युधिष्ठिर बोले—_ यदि धर्मका न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My father had two wives, Kunti and Madri. Let both of them have children. This is what I wish.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्ती चैव तु माद्री च द्वे भार्ये तु पितुर्मम।  
@@ -3323,6 +3735,11 @@ _युधिष्ठिर बोले—_ यदि धर्मका न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As Kunti is to me, so also is Madri. There is no difference between them in my eye. I desire to act equally towards my mothers. Therefore, let Nakula live?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा कुन्ती तथा माद्री विशेषो नास्ति मे तयोः।  
@@ -3332,6 +3749,11 @@ _युधिष्ठिर बोले—_ यदि धर्मका न�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यक्ष! मेरे लिये जैसी कुन्ती है, वैसी ही माद्री। उन दोनोंमें कोई अन्तर नहीं है। मैं दोनों माताओंके प्रति समानभाव ही रखना चाहता हूँ। इसलिये नकुल ही जीवित हो॥१३२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मातृस्वं सममिच्छामि इत्यत्र मातृस्वं मातुः पुत्ररूपद्रव्यम् । ॥ इति एकाधिकत्रिशततमोऽध्यायः ॥
 </details>
 </details>
 
@@ -3347,6 +3769,11 @@ _युधिष्ठिर बोले—_ यदि धर्मका न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Yaksha said,--'Since abstention from injury is regarded by thee as higher than both profit and pleasure, therefore, let all thy brothers live, O bull of Bharata race!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

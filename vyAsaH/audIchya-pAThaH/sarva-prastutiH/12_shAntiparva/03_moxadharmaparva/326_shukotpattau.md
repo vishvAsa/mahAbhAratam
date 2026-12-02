@@ -31,6 +31,11 @@ title_full = "326 राजा जनकके द्वारा शुकद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Thinking of Emancipation, Suka approached his sire and possessed as he was of humility and desirous of achieving his highest good, he saluted his great preceptor and said,--Thou art well versed in the religion of Emancipation. Do thou O illustrious one, discourse to me upon it, so that supreme tranquillity of mind, O puissant one, may be mine!--Hearing these words of his son, the great Rishi said unto him,--Do thou study, O son, the religion of Emancipation and all the diverse duties of life!--At the command of his sire, Suka, that foremost of all righteous men, mastered all the treatises on Yoga, O Bharata. as also the science promulgated by Kapila. When Vyasa behind his son to be possessed of the resplendence of the Vedas, endued with the energy of Brahma, and fully conversant with the religion of Emancipation, he addressed him, saying,--Go thou to Janaka the ruler of Mithila.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजा जनको मन्त्रिभिः सह भारत।  
@@ -63,6 +68,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king of Mithila will tell thee everything for thy Emancipation.--Bearing the command of his sire, O king, Suka proceeded to Mithila for enquiring of its king about the truth of duties and the Refuge of Emancipation. Before he set out, his sire further told him,--Do thou go thither by that path which ordinary human beings take.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +151,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not have recourse to thy Yoga-puissance for proceeding through the skies--At this Suka was not at all surprised (for he was humble by nature).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनामयं च राजेन्द्र शुकः सानुचरस्य ह।  
@@ -202,6 +217,11 @@ _शुकदेवजीने कहा—_ राजन्! आपका क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He was further told that he should proceed thither with simplicity and not from desire of pleasure.--Along your way do not seek for friends and spouses, since friends and spouses are causes of attachment to the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं पितुर्नियोगात् त्वामुपप्रष्टुमिहागतः ।  
@@ -253,6 +273,11 @@ _शुकदेवजीने कहा—_ राजन्! आपका क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Although the ruler of Mithila is one in whose sacrifices we officiate, still thou shouldst not indulge in any feeling of superiority while living with him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् कार्यं ब्राह्मणेनेह जन्मप्रभृति तच्छृणु।  
@@ -274,6 +299,11 @@ _जनकने कहा—_ तात! ब्राह्मणको जन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shouldst live under his direction and in obedience to him. Even he will dispel all thy doubts. That king is well versed in all duties and well acquainted with the scriptures on Emancipation. He is one for whom I officiate in sacrifices. Thou shouldst, without any scruple, do what he bids.--Thus instructed, the righteous-souled Suka proceeded to Mithila on foot although he was able to traverse through the skies over the whole Earth with her seas. Crossing many hills and mountains, many rivers, many waters and lakes, and many woods and forests abounding with beasts of prey and other animals, crossing, the two Varshas of Meru and Hari successively and next the Varsha of Himavat, he came at last to the Varsha known by the name of Bharata. Having seen many countries inhabited by Chins and Huns, the great ascetic at last reached Aryavarta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +347,11 @@ _जनकने कहा—_ तात! ब्राह्मणको जन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In obedience to the commands of his sire and bearing them constantly in his mind, he gradually passed along his way on the Earth like a bird passing through the air.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पाद्य पुत्रपौत्रं तु वन्याश्रमपदे वसेत्।  
@@ -336,6 +371,11 @@ _जनकने कहा—_ तात! ब्राह्मणको जन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Passing through many delightful towns and populous cities, he saw diverse kinds of wealth without waiting to observe them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +402,11 @@ _जनकने कहा—_ तात! ब्राह्मणको जन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On his way he passed through many delightful gardens and planes and many sacred waters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पन्ने ज्ञानविज्ञाने निर्द्वन्द्वे हृदि शाश्वते।  
@@ -381,6 +426,11 @@ _शुकदेवजीने पूछा—_ राजन्! यदि क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Before much time had passed he reached the country of the Videhas that was protected by the virtuous and high-souled Janaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +476,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There he beheld many populous villages, and many kinds of food and drink and viands and habitations of cowherds swelling with men and many herds of cattle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +542,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He beheld many fields abounding with paddy and barley and other grain, and many lakes and waters inhabited by swans and cranes and adorned with beautiful lotuses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भावितैः करणैश्चायं बहुसंसारयोनिषु ।  
@@ -506,6 +566,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Passing through the Videha country teeming with well-to-do people, he arrived at the delightful gardens of Mithila rich with many species of trees. Abounding with elephants and horses and cars, and peopled by men and women, he passed through them without waiting to observe any of the things that were presented to his eye.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +612,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bearing that burthen in his mind and ceaselessly dwelling upon it (viz., the desire of mastering the religion of Emancipation), Suka of cheerful soul and taking delight in internal survey only, reached Mithila at last. Arrived at the gate, he sent word through the keepers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतेषु चात्मानं सर्वभूतानि चात्मनि।  
@@ -566,6 +636,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with tranquillity of mind, devoted to contemplation and Yoga, he entered the city, having obtained permission.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +682,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proceeding along the principal street abounding with well-to-do men, he reached the king's palace and entered it without any scruples.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्योतिरात्मनि नान्यत्र सर्वजन्तुषु तत् समम्।  
@@ -646,6 +726,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The porters forbade him with rough words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -709,6 +794,13 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereat, Suka, without any anger, stopped and waited. Neither the sun nor the long distance he had walked had fatigued him in the least. Neither hunger, nor thirst, nor the exertion he had made, had weakened him. The heat of the Sun had not scorched or pained or distressed him in any degree. Among those porters there was one who felt compassion for him, beholding him staying there like the midday Sun in his effulgence. Worshipping him in due form and saluting him properly, with joined hands he led him to the first chamber of the palace. Seated there, Suka, O son, began to think of Emancipation only. Possessed of equable splendour he looked with an equal eye upon a shaded spot and one exposed to the Sun's rays. Very soon after, the king's minister, coming to that place with joined hands, led him to the second chamber of the palace. That chamber led to a spacious garden which formed a portion of the inner apartments of the palace. It looked like a second Chaitraratha. Beautiful pieces of water occurred here and there at regular intervals. Delightful trees, all of which were in their flowering season, stood in that garden. Bevies of damsels, of transcendent beauty, were in attendance. The minister led Suka from the second chamber to that delightful spot.
+
+Ordering those damsels to give the ascetic a seat, the minister left him there. Those well-dressed damsels were of beautiful features, possessed of excellent hips, young in years, clad in red robes of fine texture, and decked with many ornaments of burnished gold. They were well-skilled in agreeable conversation and maddening revelry, and thorough mistresses of the arts of dance and singing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा स्तुतिं च निन्दां च समत्वेनैव पश्यति।  
@@ -730,6 +822,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Always opening their lips with smiles, they were equal to the very Apsaras in beauty. Well-skilled in all the acts of dalliance, competent to read the thoughts of men upon whom they wait, possessed of every accomplishment, fifty damsels, of a very superior order and of easy virtue, surrounded the ascetic. Presenting him with water for washing his feet, and worshipping him respectfully with the offer of the usual articles, they gratified him with excellent viands agreeable to the season. After he had eaten, those damsels then, one after another, singly led him through the grounds, showing him every object of interest, O Bharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +908,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sporting and laughing and singing, those damsels, conversant with the thoughts of all men, entertained that auspicious ascetic of noble soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैव च प्रसादेन प्रादुर्भूतं महामुने।  
@@ -850,6 +952,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The pure-souled ascetic born in the fire-sticks, observant without scruples of any kind of his duties, having all his senses under complete control, and a thorough master of his wrath, was neither pleased nor angered at all this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -891,6 +998,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those foremost of beautiful women gave him an excellent seat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवांश्चोत्पन्नविज्ञानः स्थिरबुद्धिरलोलुपः ।  
@@ -910,6 +1022,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Washing his feet and other limbs, Suka said his evening prayers, sat on that excellent seat, and began to think of the object for which he had come there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -931,6 +1048,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the first part of the night, he devoted himself to Yoga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न बन्धुष्वनुबन्धस्ते न भयेष्वस्ति ते भयम्।  
@@ -951,6 +1073,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The puissant ascetic, passed the middle portion of the night in sleep. Very soon waking up from his slumber, he went through the necessary rites of cleansing his body, and though surrounded by those beautiful women, he once again devoted himself to Yoga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं त्वामनुपश्यामि ये चाप्यन्ये मनीषिणः।  
@@ -970,6 +1097,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was in this way, O Bharata, that the son of the Island-born Krishna passed the latter part of that day and the whole of that night in the palace of king Janaka.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

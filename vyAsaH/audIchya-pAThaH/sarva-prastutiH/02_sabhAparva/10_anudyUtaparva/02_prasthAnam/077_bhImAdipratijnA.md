@@ -73,6 +73,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"Then the vanquished sons of Pritha prepared for their exile into the woods. And they, one after another, in due order, casting off their royal robes, attired themselves in deer-skins. And Dussasana, beholding those chastisers of foes, dressed in deer-skins and deprived of their kingdom and ready to go into exile, exclaimed 'The absolute sovereignty of the illustrious king Duryodhana hath commenced.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजिनैः संवृतान् दृष्ट्वा हृतराज्यानरिंदमान्।  
@@ -118,6 +123,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sons of Pandu have been vanquished, and plunged into great affliction. Now have we attained the goal either by broad or narrow paths. For today becoming superior to our foes in point of prosperity as also of duration of rule have we become praiseworthy of men. The sons of Pritha have all been plunged by us into everlasting hell. They have been deprived of happiness and kingdom for ever and ever.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यैव ते सम्प्रयाताः समैर्वर्त्मभिरस्थलैः।  
@@ -151,6 +161,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They who, proud of their wealth, laughed in derision at the son of Dhritarashtra, will now have to go into the woods, defeated and deprived by us of all their wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरकं पातिताः पार्था दीर्घकालमनन्तकम्।  
@@ -176,6 +191,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 प्रहासिषुः सभायां दुर्योधनं जले पतितं दृष्ट्वा हासं कृतवन्तः ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धार्तराष्ट्रान् प्रहासिषुः इत्यत्र ऽहꣳसे हसनेऽ इति धातौः प्रकर्षेण हासिषुः प्रहासिषुः अहसन्नित्यर्थः । ऽबहुलं छन्दस्यमाङ्यो गेऽपिऽ इति सूत्रात् अडागमाभावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -187,6 +207,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let them now put off their variegated coats of mail, their resplendent robes of celestial make, and let them all attire themselves in deer-skins according to the stake they had accepted of the son of Suvala. They who always used to boast that they had no equals in all the world, will now know and regard themselves in this their calamity as grains of sesame without the kernel.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +243,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Although in this dress of theirs the Pandavas seem like unto wise and powerful persons installed in a sacrifice, yet they look like persons not entitled to perform sacrifices, wearing such a guise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न सन्ति लोकेषु पुमांस ईदृशा  
@@ -234,6 +264,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सन्नाहान् उष्णीषकवचकटिबन्धादीन् । भानुमन्ति सुवर्णतन्तुमयत्वाद्दीप्तिमन्ति । विवास्यन्तां परिधाप्यन्ताम् । रुरुः कृष्णमृगः ईदृशा अस्मत्सदृशाः । अफलाः निर्वीर्याः ॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+षण्डतिलाः स्नेहरहिततिलाः ।
 </details>
 </details>
 
@@ -305,6 +340,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 यज्ञसेनो द्रुपदः ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स चाकार्षीद्दुष्कृतम् इत्यत्र दुष्कृतं कर्तुमयोग्यं अकार्यमित्यर्थः । याज्ञसेन्याः पतयः क्लीबा इति ते येषां द्रौपदी दत्ता त इमे जना हसन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -316,6 +356,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wise Yajnasena of the Somake race, having bestowed his daughter--the princess of Panchala--on the sons of Pandu, acted most unfortunately for the husbands of Yajnaseni--these sons of Pritha are as eunuchs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +439,12 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 काकयवा निस्तन्दुलं तृणधान्यम् ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यथा काक्यवा इत्यत्र काक्यवाः काकभाजनीभूतयवाः, यवाकारतृणविशेषा वा ।  
+सन्तुष्टाः सम्भवत वर्तध्वम् । इह भवत्सु को वा अन्योन्यं, न स्पृहयेत् स्पृहामिच्छां न कुर्यात् । सर्वेऽप्यन्योन्यमनोनुकूला इति भावः । इह भवत्सु न स्पृहयेत् इच्छां न कुर्यादिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -431,6 +482,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O Yajnaseni, what joy will be thine upon beholding in the woods these thy husbands dressed in skins and thread-bare rags, deprived of their wealth and possessions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् वै श्रुत्वा भीमसेनोऽत्यमर्षी  
@@ -442,6 +498,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह सब सुनकर भीमसेनको बड़ा क्रोध हुआ। जैसे हिमालयकी गुफामें रहनेवाला सिंह गीदड़के पास जाय, उसी प्रकार वे सहसा दुःशासनके पास जा पहुँचे और रोषपूर्वक उसे रोककर जोर-जोरसे फटकारते हुए बोले॥१५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हिमवति इत्यत्र हिमवति शतशृङ्गे पुरा बाल्ये मेरुसावर्णिना मेरुसावर्ण्याख्यमनुना । असितस्य असिताख्यमहर्षेः सकाशादपि ।
 </details>
 </details>
 
@@ -489,6 +550,11 @@ _भीमसेनने कहा—_ क्रूर एवं नीच द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Elect thou a husband, whomsoever thou likest, from among all these present here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +619,15 @@ _भीमसेनने कहा—_ क्रूर एवं नीच द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These Kurus assembled here, are all forbearing and self-controlled, and possessed of great wealth. Elect thou one amongst these as thy lord, so that these great calamity may not drag thee to wretchedness. 'The sons of Pandu now are even like grains of sesame without the kernel, or like show-animals encased in skins, or like grains of rice without the kernel. Why shouldst thou then longer wait upon the fallen sons of Pandu? Vain is the labour used upon pressing the sesame grain devoid of the kernel!'
+
+"Thus did Dussasana, the son of Dhritarashtra, utter in the hearing of the Pandavas, harsh words of the most cruel import. And hearing them, the unforbearing Bhima, in wrath suddenly approaching that prince like a Himalayan lion upon a jackal, loudly and chastisingly rebuked him in these words,--Wicked-minded villain, ravest thou so in words that are uttered alone by the sinful? Boastest thou thus in the midst of the kings, advanced as thou art by the skill of the king of Gandhara. As thou piercest our hearts hear with these thy arrowy words, so shall I pierce thy heart in battle, recalling all this to thy mind. And they also who from anger or covetousness are walking behind thee as thy protectors,--them also shall I send to the abode of Yama with their descendants and relatives."
+
+Vaisampayana continued,--Unto Bhima dressed in deer-skins and uttering these words of wrath without doing any thing, for he could not deviate from the path of virtue, Dussasana abandoning all sense of shame, dancing around the Kurus, loudly said, 'O cow! O cow!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवाणमजिनैर्विवासितं  
@@ -570,6 +645,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अजिनैर्विवासितम् आच्छादितं तावन्मात्रया सम्पत्त्या सह राज्यात् बहिष्कृतमित्यर्थः । धर्मेण निबद्धो निरुद्धो मार्गो रिपुमर्दनारम्भो यस्य तम् । मधुपर्के गौर्गौरित त्रिर्निवेदिताया गोर्वध उत्सर्गश्च दृष्टः । तत्सामान्यात् अन्तकरूपायातिथये निवेदिताः । पाण्डवपशव उत्सृष्टाः । ते पुनर्वयं मृत्युमुखात् प्रमुक्ता इति उत्सृष्टमात्रा एव वेगेन पलायन्ते पुनरस्मानयं मावधिष्टेति । तेषां परिहासेन व्याकुलीकरणाय पुनराह्वानं क्रियते गौर्गौरिति । मृत्युभयात् पशुवत् प्राणभयात् पलायन्त इति पाण्डवानां कातरत्वसूचकोऽयमुपहासः । अस्योत्तरं द्रोणपर्वणि भीमसेनो वक्ष्यति । 'येऽस्मान्पूर्वं प्रनृत्यन्ति मुहुर्गौरिति गौरिति । तान्वयं प्रतिनृत्यामः पुनर्गौरेति गौरिति’ इति । उत्सृष्टान्पशूनिव भीषयितुमाह्वयन्तो येऽस्मान् पूर्वं प्रनृत्यन्ति तानेव युद्धे विदारितान् दृष्ट्वा नृत्याम इति तदर्थः ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गौर्गौरिति समाह्वयन् इत्यत्र गौः गोरूपपशुः । गोपालैः क्रियमाणशब्दविशेषो वा गौः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -584,6 +664,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhima at this once more said,--Wretch darest thou, O Dussasana, use harsh words as these? Whom doth it behove to boast, thus having won wealth by foul means?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +690,11 @@ _भीमसेन बोले—_ ओ नृशंस दुःशासन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I tell thee that if Vrikodara, the son of Pritha, drinketh not thy life-blood, piercing open thy breast in battle, let him not attain to regions of blessedness, I tell thee truly that by slaying the sons of Dhritarashtra in battle, before the very eyes of all the warriors, I shall pacify this wrath of mine soon enough.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मैव स्म सुकृताल्ँलोकान् गच्छेत् पार्थो वृकोदरः।  
@@ -620,6 +710,11 @@ _भीमसेन बोले—_ ओ नृशंस दुःशासन! 
 
 मैव स्म सुकृताঁल्लोकान्गच्छेत्पार्थो वृकोदरः।  
 यदि वक्षो हि ते भित्त्वा न पिबेच्छोणितं रणे॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मा ह स्म सुकृतां लोकान् इत्यत्र सुष्ठु कुर्वन्तीति सुकृतः पुण्यकृतः तेषाम् ।
 </details>
 </details>
 
@@ -669,6 +764,11 @@ _भीमसेन बोले—_ ओ नृशंस दुःशासन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"And as the Pandavas were going away from the assembly, the wicked king Duryodhana from excess of joy mimiced by his own steps the playful leonine trade of Bhima.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य राजा सिंहगतेः सखेलं  
@@ -681,6 +781,13 @@ _भीमसेन बोले—_ ओ नृशंस दुःशासन! 
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! जब पाण्डवलोग सभाभवनसे निकले, उस समय मन्दबुद्धि राजा दुर्योधन हर्षमें भरकर सिंहके समान मस्तानी चालसे चलनेवाले भीमसेनकी खिल्ली उड़ाते हुए उनकी चालकी नकल करने लगा॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततः स राजा इत्यत्र भीमसेनस्य रोषात् रोषं दृष्टान्तीकृत्य सरोषात् तद्रोषसमानरोषं स्वयमप्यनुकृत्य पाण्डवानां निर्गच्छतां सताम् ।  
+आत्मप्रदान इत्यत्र सौम्ये सोमसम्बन्धिनि, आत्मप्रदाने स्वकलादानवत् स्वस्यैव दाने । आत्मजीवने प्राणिनां जीवने । सामग्र्यं,  
+समग्रस्य पूर्णस्य भावः सामग्र्यं, सदा एकप्रकारेण स्थितिः । भूतेभ्यः पृथिव्यादिपञ्चमहाभूतेभ्यः । अगदं आरोग्यम् । आपृष्टः आ समन्तात् पृष्टं प्रश्नो यस्य स तथोक्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -692,6 +799,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vrikodara, half turning towards the king said, Think not ye fool that by this thou gainest any ascendency over me slay thee shall I soon with all thy followers, and answer thee, recalling all this to thy mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -760,6 +872,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding this insult offered to him, the mighty and proud Bhima, suppressing his rising rage and following the steps of Yudhishthira, also spake these words while going out of the Kaurava court, 'I will slay Duryodhana, and Dhananjaya will slay Karna, and Sahadeva will slay Sakuni that gambler with dice. I also repeat in this assembly these proud words which the gods will assuredly make good, if ever we engage in battle with the Kurus, I will slay this wretched Duryodhana in battle with my mace, and prostrating him on the ground I will place my foot on his head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं दुर्योधनं हन्ता कर्णं हन्ता धनंजयः।  
@@ -794,6 +911,13 @@ _भीमसेनने कहा—_ मैं दुर्योधनका
 
 साथ ही इस भरी सभामें मैं पुनः एक बहुत बड़ी बात कह रहा हूँ। मेरा यह विश्वास है कि देवतालोग मेरी यह बात सत्य कर दिखायेंगे। जब हम कौरव और पाण्डवोंमें युद्ध होगा, उस समय इस पापी दुर्योधनको मैं गदासे मार गिराऊँगा तथा रणभूमिमें पड़े हुए इस पापीके मस्तकको पैरसे ठुकराऊँगा॥२७-२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यन्नो बुद्धम् इत्यत्र बुद्धं बुद्धिस्थम् ।
+
+अस्य निरस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -803,6 +927,11 @@ _भीमसेनने कहा—_ मैं दुर्योधनका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as regards this (other) wicked person--Dussasana who is audacious in speech, I will drink his blood like a lion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -834,6 +963,11 @@ _भीमसेनने कहा—_ मैं दुर्योधनका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And Arjuna said,--O Bhima, the resolutions of superior men are not known in words only. On the fourteenth year from this day, they shall see what happeneth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवं वाचा व्यवसितं भीम विज्ञायते सताम्।  
@@ -849,6 +983,11 @@ _अर्जुनने कहा—_ आर्य भीमसेन! सा�
 
 व्यवसितं चिकीर्षितं द्रष्टारः द्रक्ष्यामः ॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न वै वाच्यम् इत्यत्र सतां सज्जनानां व्यवसायं स्वमनसि निर्णीतं प्रमेयं वाच्यं न वै । किन्तु स्वयमेव विज्ञायतां फलकाले दृश्यताम् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -863,6 +1002,11 @@ _अर्जुनने कहा—_ आर्य भीमसेन! सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And Bhima again said,--'The earth shall drink the blood of Duryodhana, and Karna, and the wicked Sakuni, and Dussasana that maketh the fourth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -904,6 +1048,11 @@ _अर्जुनने कहा—_ भैया भीमसेन! जो 
 
 द्रष्टारम् उत्तेजकं प्रवक्तारं कुबुद्धेः ॥३२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+असूनृतानां वक्तारम् इत्यत्र ५ऽअश्लीलं सूनृतं प्रियेऽ इत्यभिधानात् असूनृतानां न विद्यते सूनृतं येषां ते तथोक्ताः । संहृष्टानां दुरात्मनां वक्तारं कुमार्गवक्तारम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -913,6 +1062,11 @@ _अर्जुनने कहा—_ भैया भीमसेन! जो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And Arjuna said,--'O Bhima, I will, as thou directest, slay in battle this Karna so malicious and jealous and harsh-speeched and vain. For doing what is agreeable to Bhima, Arjuna voweth that he will slay in battle with his arrows this Karna with all his followers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -954,6 +1108,11 @@ _अर्जुनने कहा—_ भैया भीमसेन! जो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And I will send unto the regions of Yama also all those other kings that will from foolishness fight against me. The mountains of Himavat might be removed from where they are, the maker of the day lose his brightness, the moon his coldness, but this vow of mine will ever be cherished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चलेद्धि हिमवान् स्थानान्निष्प्रभः स्याद् दिवाकरः।  
@@ -979,6 +1138,11 @@ _अर्जुनने कहा—_ भैया भीमसेन! जो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all this shall assuredly happen if on the fourteenth year from this, Duryodhana doth not, with proper respect, return us our kingdom.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1040,6 +1204,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"After Arjuna had said this, Sahadeva the handsome son of Madri, endued with great energy, desirous of slaying Sakuni, waving his mighty arms and sighing like snake, exclaimed, with eyes red with anger--'Thou disgrace of the Gandhara kings, those whom thou thinkest as defeated are not really so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षान् यान् मन्यसे मूढ गान्धाराणां यशोहर।  
@@ -1050,6 +1219,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 _सहदेवने कहा—_ ओ गान्धारनिवासी क्षत्रियकुलके कलंक मूर्ख शकुने! जिन्हें तू पासे समझ रहा है, वे पासे नहीं हैं, उनके रूपमें तूने युद्धमें तीखे बाणोंका वरण किया है॥३९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अक्षाणि मूढ इत्यत्र ते तव एतान्यक्षाणि अक्षाणि न । किन्तु समरे त्वया वृताः एते मया प्रयुक्ता बाणा एव अक्षाणीति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1059,6 +1233,11 @@ _सहदेवने कहा—_ ओ गान्धारनिवासी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those are even sharp-pointed arrows from whose wounds thou hast run the risk in battle. I shall certainly accomplish all which Bhima hath said adverting to thee with all thy followers. If therefore thou hast anything to do, do it before that day cometh.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1079,6 +1258,11 @@ _सहदेवने कहा—_ ओ गान्धारनिवासी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall assuredly slay thee in battle with all thy followers soon enough, it thou, O son of Suvala, stayest in the light pursuant to the Kshatriya usage.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1133,6 +1317,13 @@ _सहदेवने कहा—_ ओ गान्धारनिवासी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Then, O monarch hearing these words of Sahadeva, Nakula the handsomest of men spake these words,--'I shall certainly send unto the abode of Yama all those wicked sons of Dhritarashtra, who desirous of death and impelled by Fate, and moved also by the wish of doing what is agreeable to Duryodhana, have used harsh and insulting speeches towards this daughter o Yajnasena at the gambling match. Soon enough shall I, at the command of Yudhishthira and remembering the wrongs to Draupadi, make the earth destitute of the sons of Dhritarashtra.'
+
+Vaisampayana continued,--"And those tigers among men, all endued with long arms, having thus pledged themselves to virtuous promises approached king Dhritarashtra."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुतेयं यज्ञसेनस्य द्यूतेऽस्मिन् धृतराष्ट्रजैः।  
@@ -1164,6 +1355,11 @@ _नकुल बोले—_ दुर्योधनके प्रियस
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजकी आज्ञासे द्रौपदीका प्रिय करते हुए मैं सारी पृथिवीको धृतराष्ट्रपुत्रोंसे सूनी कर दूँगा; इसमें अधिक देर नहीं है॥४५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्रौपद्याः पदवीं चरन् इत्यत्र द्रौपद्याः पदवीं केशाभिमर्शकिरस्पर्शकर्षणादिपदवीं चरन् उलूकेऽप्याचरन् ।
 </details>
 </details>
 

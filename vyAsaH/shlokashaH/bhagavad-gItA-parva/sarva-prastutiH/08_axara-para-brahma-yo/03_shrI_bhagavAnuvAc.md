@@ -48,6 +48,11 @@ title = "03 श्री भगवानुवाच"
 8.3 The Lord said That which is the Supreme Imperishable (Aksara) has been named 'that brahman' The Aksara is that which cannot be destroyed and forms the totality of all individual selves. The Srutis say to this effect: 'The Avyakta is dissolved into the Aksara, the Aksara is dissolved into Tamas' (Su. U., 2). The supreme Aksara is the essential form of the self, separated from Prakrti. One's own material nature (the body) is spoken of as Adhyatma or that which dwells with the self. This material nature (Svabhava) is Prakrti. It does not form the self but attaches itself to the self in the form of subtle elements, impressions etc. This has been taught in the Vidya of Five Fires (Cha. U., 5). Both these (the Aksara and the Adhyatma) should be known by the aspirants for liberation (Kaivalya) - the former as what should be attained and the latter as what should be relinished. Karma is that force which produces the origination of mundane beings. 'Beings' here means beings such as the human beings. The creative force which produces their origination is contact with woman. It has been described in the Sruti passage thus:
 'The waters sacrificed in the fifth oblations become those who are named Purusas' (Cha. U., 5.3.3). That creative force is called Karma. All the acts associated with that should be considered by aspirants after release as calling for abstention. This abstention will also be inculcated immediately in the text, 'Desiring which they practise the vow of continence' (8.11).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The superior, imperishable (akshara=ātmā), is Brahma; nature (svabhāva), is called Adhyātma; and that act of emission by which beings are brought forth is signified as Karma.
+</details>
 </details>
 
 </div>
@@ -262,6 +267,7 @@ thorugh the successive processes of railfall etc. (see 3.14-15).
 ततः प्रजाः इति स्मृतेः। ते वा एते आहुती हुते उत्क्रामतः इत्यादिश्रुतेश्च।
 </details>
 
+
 <details><summary>रामरायः - ३</summary>
 
 अक्षरमिति। परममक्षरं ब्रह्मेत्युच्यते। क्षरति नश्यति। अक्षरशब्दस्य परमात्मवाचित्वे श्रुतिं प्रमाणयति—एतस्येति। यद्वा अक्षरस्य ब्रह्मत्वे श्रुतिं प्रमाणयति—एतस्येति। ईश्वरस्यैव सर्वनियन्तृत्वेन सर्वप्रशासकत्वादीश्वरस्य प्रशासने सूर्याचन्द्रमसौ विधृतौ तिष्ठतः। हे गार्गि ! इति सम्बोधनम्। विधृतौ अन्तर्यामिणा तेनैव विशेषेण धृतौ सन्तौ तस्यैव शासने तिष्ठतः। ईश्वराज्ञापरतन्त्रौ सूर्याचन्द्रमसौ दिवारात्री कुरुतः इत्यर्थः। ‘भीषाऽस्माद् वातः पवते, भीषोदेति सूर्यः’ इति श्रुतेः। 
@@ -291,6 +297,23 @@ thorugh the successive processes of railfall etc. (see 3.14-15).
 एवं च कर्मरूपाद् यज्ञाद् अपूर्वयज्ञं\[अपूर्वरूपयज्ञः\], तस्माद् वृष्टिः, तस्मादन्नं, तस्मात् प्रजाः इत्यपि क्रमः सिद्धः। भाष्ये तु वृष्टेरेवादित्वमुक्तम्। तत्तु कर्मापूर्वयोरेकयज्ञशब्दवाच्यत्वलक्षणैक्यव्यवहारादिति बोध्यम्। एतस्मादिति वाक्यं विसर्गस्य भूतभावोद्भव- करत्वं स्फुटयितुं निबद्धमिति बोध्यम्॥३॥
 
 [^१_४१४]: यज्ञशब्दप्रतिपाद्यस्येत्यर्थः।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Brahman is the Imperishable (Akshara), the Supreme. The Ego is said to be the Individual Self (Adhyâtma, He who dwells in the body). The offering which causes the origin of physical beings is called action (Karma).
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अक्षरमिति । अक्षरं‘अजो नित्यः शाश्वतः’इति श्रवणाज्ज्ञानाज्ञानाभ्यां कालेनान्येन वा न क्षरति न नश्यतीत्यक्षरन् । यद्वा अव्याकृतं तत्कार्यं च सर्वं बहिरन्तश्चाग्निरयःपिण्डमिवाक्ष्णोति व्याप्नोतीत्यक्षरं सत्यज्ञानादिलक्षणं परं ब्रह्म ‘एतद्वै तदक्षरं गार्गि’इति श्रुतेः । ननुओंमित्येकाक्षरमिति संयुक्तमेतत् क्षरमक्षरं चेति प्रणवस्याव्यक्तस्य चाप्यक्षरत्वं श्रूयते कथं ब्रह्मण एवाक्षरत्वमिति चेन्न । अक्षरस्य ब्रह्मणो वाचकत्वात् प्रणवस्याक्षरत्वं नतु नित्यत्वेनाक्षरत्वम् । तस्य प्रकृतिलीनस्येति प्रलयश्रवणात् क्षरापेक्षयाऽव्यक्तस्याक्षरत्वं नतु नित्यत्वेन ‘क्षरं प्रधानममृताक्षरं हरः’ इति प्रकृतेः क्षरत्वं परस्य ब्रह्मण एवाक्षरत्वं च श्रूयते । ततो ब्रह्मैकमेवाक्षरं न ततोऽन्यदक्षरमस्ति । तर्हि विशेषणवैयर्थ्यं स्यादिति चेन्न । ब्रह्मणः सर्ववैलक्षण्यनिर्वाहार्थकत्वाद्विशेषणस्य सार्थकोपोपत्तेः क्षरमक्षरमिति पदार्थत्वेनोभयोः समत्वे प्राप्ते परममिति विशेषणं ब्रह्मणो निरवयवत्वनिष्क्रियत्वनित्यत्वनिःसङ्गत्वनित्यशुद्धत्वनिरतिशयत्वातिसूक्ष्मत्वसद्धनत्वचिद्धनत्वानन्दघनत्वसर्वव्यापकत्वसर्वप्रकाशकत्वसर्वाधारत्वादिवर्मैः सर्वोत्तमत्वापादकं भवति । श्रूयते च ‘महतोऽव्यक्तमुत्तमं’ ‘अव्यक्तात्तु परः पुरुषः’ इति एवं विशेषणविशिष्टमक्षरं ब्रह्म पूर्वोक्तब्रह्मपदस्यार्थ इत्यर्थः । एवं ब्रह्मशब्दार्थमुक्त्वाध्यात्मपदस्यार्थमाह-स्वभाव इति । आत्मानं देहं बुद्धयन्तं ब्रह्माण्डं रविरिव प्रकाशयितुमधिष्ठाय तिष्ठतीत्यध्यात्मं यत्तत्परस्य ब्रह्मणः स्वभावः स्वरूपमेव । स्वभावो नामाध्यात्मं प्रत्यक्त्वं स्वयमेव भवतीति स्वभावः परं ब्रह्म स्वयमेव प्रतिशरीरं प्रत्यग्रूपेणाहमर्थोऽप्यात्मा ज्ञाता भवतीत्यर्थः । यथा घटादिषु विद्यमान आकाशो महाकाशस्वभावस्तथा ब्रह्मादिस्तम्बान्तेषु शरीरेष्वहमर्थत्वेन विद्यमानं चैतन्यं ब्रह्मचैतन्यमेव । तत एव तत्त्वमस्यादिवाक्यानां तयोरेकत्वप्रतिपादने प्रवृत्तिः । यत एवं ततः परस्य ब्रह्मणः स्वभाव एवाध्यात्ममित्युच्यते नतु प्राणेन्द्रियादिः । भूतभावोद्भवकरः भूतान्येव भावा भूतभावाः स्थावरजंगमरूपपदार्थास्तेषामुद्भव उत्पत्तिः । उद्भव इति जरामरणादेरुपलक्षणं तं करोतीति भूतभावोद्भवकरः विसर्गः देवतोद्देशेन द्रव्यत्यागो यज्ञः श्रौतस्मार्तादिलक्षणो वृष्ट्यादिद्वारा सर्वप्राणिजन्मकारणं यस्तदेव कर्मसंज्ञितं कर्मेत्यर्थः । नतु चलनमात्रम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अक्षरमिति । किं तद्ब्रह्मेत्याद्यप्रश्नस्योत्तरमाह—अक्षरमिति । ऽओमित्येतदक्षरमिदं सर्वम्ऽ इत्यादिश्रुत्यनुरोधेन कालत्रये ऽपि स्वरूपाद्यन्न क्षरति तदक्षरम् । तस्यैवाविद्याद्वयतत्कार्यजातात्परत्वेन बृंहणात् निरतिशयानन्दस्वरूपत्वेन यत्प्रसिद्धं तदेव निष्कलं परमं ब्रह्मोच्यते सकलस्यापि निष्कलपायत्वात् उपायोपेययोरेकत्वाच्च ब्रह्मैकमेव, ऽएकमेवाद्वयं ब्रह्मऽ  
+इत्यादिश्रुतेः । किमध्यात्ममिति द्वितीयप्रश्नस्योत्तरं विशदयति—स्वभाव इति । पूर्वोक्तपरमाक्षरब्रह्मणः ऽतत्सृष्ट्वा तदेवानुप्राविशत्ऽ꣡, ऽस एतमेव सीमानं विदार्यैतया द्वारा प्रापद्यतऽ꣢, ऽअनेन जीवेनात्मना ऽनुप्रविश्य नामरूपे व्याकरवाणि꣣ऽ इत्यादिश्रुत्यनुरोधेन प्रतिदेहमात्मानमधिकृत्य प्रत्यगात्मतया प्रवृत्तस्य स्वस्य भावः स्वभावो ऽध्यात्ममुच्यते । परमात्मस्वभावप्रत्यगतिरेकेण करणग्रामासंभवात् प्रत्यगात्मैवाध्यात्ममित्यर्थः । किं कर्मेति तृतीयप्रश्नस्योत्तरमाचष्टे--भूतानीति । भूतानां जरायुजादीनां भाव उत्पत्तिः, ऽअग्नौ प्रास्ता ऽऽहुतिः सम्यगादित्यमुपतिष्ठते । आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाः ॥ ऽ इत्युद्भवश्च, तौ भावोद्भवौ करोतीति भूतभावोद्भवकरो भूतवस्तूत्पत्तिकरो यो विसर्गो देवतोद्देशेन चरुपुरोडाशादिस्वद्रव्यपरित्यागः स एव यज्ञः कर्मसंज्ञितः निष्कामबुद्ध्या ऽनुष्ठितयज्ञादिकर्मणः चित्तशुद्धिगम्यज्ञानद्वारा परमपुरुषार्थहेतुत्वात् तदपेक्षया तद्विपरीतकृष्यादिकाम्यकर्मणां कुत्सितफलप्रदत्वादत एव बीजभूतयज्ञकर्मतृप्तदेवताप्रसादोत्थवृष्ट्यादिक्रमेण स्थावरजङ्गमात्मकभूतानि जायन्ते । ततः संसरन्तीत्यर्थः ।  
+अधिभूतं किमिति प्रश्नोत्तरमुपादत्ते--
 </details>
 </details>
 
@@ -357,6 +380,11 @@ thorugh the successive processes of railfall etc. (see 3.14-15).
 न तु कुलालादिसम्बन्धीत्यर्थः। ननु,विसर्गशब्दस्त्यागार्थस्तत्कथमेवं
 व्याख्यानं इत्यत आह -- **विशेषेणे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: Brahman is the Supreme Akshara; Svabhava is called Adhyatma; what is called Karma is the grand work of creation which brings forth the souls and the material things.
+</details>
 </details>
 
 </div>
@@ -372,6 +400,20 @@ thorugh the successive processes of railfall etc. (see 3.14-15).
 <details><summary>शङ्करनारायणः</summary>
 
 8.3 Aksaram etc. the Supreme is \[called\] Brahman because It is big and causes everything to grow \[in It\]. On the same ground, what is termed 'as the Lord-of-self' is that thing which bears the name Consciousness which never ceases to be in It (Brahman) and which is nothing but the Brahman (svah bhavah). This Brahman, which is nothing but Consciousness, embraces the Power of \[creating\] the universe because of Its unlimited aspect of being external; and on account of Its freedom in the form of supremacy there arises the emitting (i.e. creative) activity \[in it\] in the form of manifesting Itself as the external inanimate beings and also as various external animate ones. \[These two aspects of\] this activity cause respectively the birth of the inanimate beings - i.e. the insentient beings, and the animate ones i.e. the sentient beings like Brahman etc. \[In other words\], It manifests as varigated insentient and sentient beings. Again this activity bestows on what is real, its intrinsic nature i.e. creates a reality for the one from which all that is false is excluded. this emitting activity is what is known as 'action'.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्रश्नवाक्यानि एतानि गतार्थानि, किंतु किं तदिति तच्छब्दस्य  
+अयमभिप्रायः - यत् भगवता उक्तप्रायेषु तेषु प्रकारेषु किं तद्  
+ब्रह्म कः प्रकारो ब्रह्मस्वरूपः, किमध्यात्मं कश्च  
+अध्यात्मस्वरूप इति विभागजिज्ञासारूपः । प्रयाणकाले कथं  
+ज्ञेयोऽसि इति पूर्वमनुक्तार्थविषयः पृथक् प्रश्नः ॥ १-२ ॥
+
+यथोक्तप्रश्नव्याकरणार्थं भगवानुत्तरमाह -
+
+अक्षरं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते ।  
+भूतभावोद्भवकरो विसर्गः कर्मसंज्ञितः ॥ ३ ॥
 </details>
 </details>
 
@@ -468,6 +510,16 @@ It is Paramam; the Supreme and Akshara.Its essential nature or Svabhava is Adhya
 etc.; to the gods and which causes the genesis and support of beings is called Karma. The oblations in the sacrifice assume a subtle form and reach the sphere of the sun. Through the sun there is rain; and various sorts of grains; vegetables and fruits crop up. The living beings
 (Bhutas) live and develop on account of rice and other foodstuffs.
 Therefore Yajnas are the cause of the genesis and support of all beings.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The highest imperishable principle is Brahman, Its existence as the embodied soul is called Adhyātma, and the offering (into the sacrificial fire) which causes the origin and development of beings is called action.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said: The Brahman is the supreme, the indestructible. Its manifestation (as an individual self) is called the Adhyâtma. The offering (of an oblation to any divinity), which is the cause of the production and development of all things, is named action. The Adhibhûta is all perishable things.
 </details>
 </details>
 

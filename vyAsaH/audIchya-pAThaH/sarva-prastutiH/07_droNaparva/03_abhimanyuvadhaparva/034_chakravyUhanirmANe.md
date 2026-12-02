@@ -29,6 +29,11 @@ title_full = "034 संजयके द्वारा अभिमन्यु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Of fierce deeds in battle and above all fatigue, as proved by their feats, five sons of Pandu, with Krishna, are incapable of being resisted by the very gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समरेऽत्युग्रकर्माणः कर्मभिर्व्यञ्जितश्रमाः ।  
@@ -79,6 +84,11 @@ _संजय कहते हैं—_ राजन्! श्रीकृष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In righteousness, in deeds, in lineage, in intelligence, in achievements, in fame, in prosperity, there never was, and there never will be, another man so endued as Yudhishthira. Devoted to truth and righteousness, and with passions under control, king Yudhishthira, in consequence of his worship of the Brahmans and, diverse other virtues of similar nature, is always in the enjoyment of Heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यधर्मरतो दान्तो विप्रपूजादिभिर्गुणैः ।  
@@ -98,6 +108,11 @@ _संजय कहते हैं—_ राजन्! श्रीकृष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Destroyer himself at the end of the Yuga, Jamadagni's valiant son (Rama), and Bhimasena on his car,--these three, O king, are spoken of as equal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +134,11 @@ _संजय कहते हैं—_ राजन्! श्रीकृष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of Partha, the wielder of Gandiva, who always achieveth his vows in battle, I do not see a proper parallel on earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिज्ञाकर्मदक्षस्य रणे गाण्डीवधन्वनः ।  
@@ -138,6 +158,11 @@ _संजय कहते हैं—_ राजन्! श्रीकृष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reverence for superiors, keeping counsels, humility, self-restraint, beauty of person, and bravery--these six--are ever present in Nakula.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +188,11 @@ _संजय कहते हैं—_ राजन्! श्रीकृष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In knowledge of scriptures, gravity, sweetness of temper, righteousness and prowess, the heroic Sahadeva is equal to the Aswins themselves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +234,11 @@ _संजय कहते हैं—_ राजन्! श्रीकृष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All those noble qualities that are in Krishna, all those that are in the Pandavas, all that assemblage of qualities was to be found in Abhimanyu alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्य वीर्येण कृष्णस्य चरितेन च।  
@@ -223,6 +258,15 @@ _संजय कहते हैं—_ राजन्! श्रीकृष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In firmness, he was equal to Yudhishthira, and in conduct to Krishna; in feats, he was the equal to Bhimasena of terrible deeds, in beauty of person, in prowess, and in knowledge of scriptures he was the equal to Dhananjaya. In humility, he was equal to Sahadeva and Nakula.'
+
+"Dhritarashtra said, 'I desire, O Suta, to hear in detail, how the invincible Abhimanyu, the son of Subhadra, hath been slain on the field of battle.'
+
+"Sanjaya continued, 'Be still, O king!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +318,13 @@ _धृतराष्ट्र बोले—_ सूत! मैं किस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bear thy grief that is so unbearable. I shall speak to thee of the great slaughter of thy kinsmen.
+
+"The preceptor, O king, had formed the great circular array.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थिरो भव महाराज शोकं धारय दुर्धरम्।  
@@ -294,6 +345,11 @@ _संजयने कहा—_ महाराज! स्थिर हो ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In it were placed all the kings (of our side) that are each equal to Sakra himself. At the entrance were stationed all the princes possessed of solar effulgence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रव्यूहो महाराज आचार्येणाभिकल्पितः ।  
@@ -313,6 +369,11 @@ _संजयने कहा—_ महाराज! स्थिर हो ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of them had taken oaths (about standing by one another). All of them had standards decked with gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +415,11 @@ _संजयने कहा—_ महाराज! स्थिर हो ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them were attired in red robes, and all had red ornaments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे रक्तपताकाश्च सर्वे वै हेममालिनः।  
@@ -379,6 +445,11 @@ _संजयने कहा—_ महाराज! स्थिर हो ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of them had red banners and all were adorned with garlands of gold, smeared with sandal-paste and other perfumed unguents; they were decked with floral wreaths. In a body they rushed towards Arjuna's son, desirous of battle. Firm bowmen, all they numbered ten thousand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +477,11 @@ _संजयने कहा—_ महाराज! स्थिर हो ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Placing thy handsome grandson, Lakshmana, at their head, all of them, sympathising with one another in joy and grief, and emulating one another in feats of courage, desiring to excel one another, and devoted to one another's good, they advanced to battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौत्रं तव पुरस्कृत्य लक्ष्मणं प्रियदर्शनम्।  
@@ -425,6 +501,11 @@ _संजयने कहा—_ महाराज! स्थिर हो ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana, O monarch, was stationed in the midst of his forces.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +527,11 @@ _संजयने कहा—_ महाराज! स्थिर हो ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king was surrounded by the mighty car-warriors, Karna, Duhsasana, and Kripa, and had a white umbrella held over his head. And fanned with yak tails, he looked resplendent like the chief of the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णदुःशासनकृपैर्वृतो राजा महारथैः ।  
@@ -465,6 +551,11 @@ _संजयने कहा—_ महाराज! स्थिर हो ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at the head of that army was the commander Drona looking like the rising sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +582,11 @@ _संजयने कहा—_ महाराज! स्थिर हो ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there stood the ruler of the Sindhus, of great beauty of person, and immovable like the cliff of Meru. Standing by the side of the ruler of the Sindhus and headed by Aswatthaman, were, O king, thy thirty sons, resembling the very gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिन्धुराजस्तथातिष्ठच्छ्रीमान् मेरुरिवाचलः ।  
@@ -511,6 +607,11 @@ _संजयने कहा—_ महाराज! स्थिर हो ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There also on Jayadratha's flank, were those mighty car-warriors, viz., the ruler of Gandhara, i.e., the gamester (Sakuni), and Salya, and Bhurisrava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +639,13 @@ _संजयने कहा—_ महाराज! स्थिर हो ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then commenced, the battle, fierce, and making the hairs stand on their ends, between thy warriors and those of the foe. And both sides fought, making death itself the goal.'" [^g7_7_32_4_n1]
+
+[^g7_7_32_4_n1]: The first half of the first line of 21 seems to be grammatically connected with 20.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -31,6 +31,13 @@ title_full = "044 ब्रह्मचर्य तथा ब्रह्मक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Excellent, O Sanat-sujata, as this thy discourse is, treating of the attainment of Brahman and the origin of the universe. I pray thee, O celebrated Rishi, to go on telling me words such as these, that are unconnected with objects of worldly desire and are, therefore, rare among men.'
+
+"Sanat-sujata said, 'That Brahman about which thou askest me with such joy is not to be attained soon. After (the senses have been restrained and) the will hath been merged in the pure intellect, the state that succeeds in one of utter absence of worldly thought. Even that is knowledge (leading to the attainment of Brahman).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सनत्सुजात यामिमां परां त्वं  
@@ -72,6 +79,11 @@ _धृतराष्ट्रने कहा—_ सनत्सुजात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is attainable only by practising Brahmacharya.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतद् ब्रह्म त्वरमाणेन लभ्यं  
@@ -112,6 +124,13 @@ _सनत्सुजातने कहा—_ राजन्! तुम ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Thou sayest that the knowledge of Brahman dwelleth of itself in the mind, being only discovered by Brahmacharya; that is dwelling in the mind, it requires for its manifestation no efforts (such as are necessary for work) being manifested (of itself) during the seeking (by means of Brahmacharya). How then is the immortality associated with the attainment of Brahman?'
+
+"Sanat-sujata said, 'Though residing in and inherent to the mind, the knowledge of Brahman is still unmanifest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +205,11 @@ _सनत्सुजातजी बोले—_ अब मैं (सच्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is by the aid of the pure intellect and Brahmacharya that, that knowledge is made manifest. Indeed, having attained to that knowledge, Yogins forsake this world. It is always to be found among eminent preceptors. I shall now discourse to thee on that knowledge.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचर्येण या विद्या शक्या वेदितुमञ्जसा।  
@@ -225,6 +249,13 @@ _धृतराष्ट्रने कहा—_ ब्रह्मन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'What should be the nature of that Brahmacharya by which the knowledge of Brahman might be attained without much difficulty? O regenerate one, tell me this.'
+
+"Sanat-sujata said, 'They, who, residing in the abodes of their preceptors and winning their good will and friendship, practise Brahmacharya austerities, become even in this world the embodiments of Brahman and casting off their bodies are united with the Supreme Soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्ययोनिमिह ये प्रविश्य  
@@ -253,6 +284,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that in this world desirous of obtaining the state of Brahman, subdue all desires, and endued as they are with righteousness, they succeed in dissociating the Soul from the body like a blade projected from a clump of heath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +323,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The body, O Bharata, is created by these, viz., the father and the mother; the (new) birth, however, that is due to the preceptor's instructions is sacred, free from decrepitude, and immortal. Discoursing upon Brahman and granting immortality, he who wraps all persons with (the mantle of) truth, should be regarded as father and mother; and bearing in mind the good he does, one should never do him any injury.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरमेतौ कुरुतः पिता माता च भारत।  
@@ -319,6 +360,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A disciple must habitually salute his preceptor with respect, and with purity (of body and mind) and well-directed attention, he must betake to study.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +417,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He must not consider any service as mean, and must not harbour anger.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्यवृत्तिक्रमेणैव विद्यामाप्नोति यः शुचिः।  
@@ -396,6 +447,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this is the first step of Brahmacharya. The practices of that disciple who acquires knowledge by observing the duties ordained for one of his class are regarded also as the first step of Brahmacharya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्यस्य प्रियं कुर्यात् प्राणैरपि धनैरपि।  
@@ -415,6 +471,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A disciple should, with his very life and all his possessions, in thought, word and deed, do all that is agreeable to the preceptor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +510,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is regarded as the second step of Brahmacharya. He should behave towards his preceptor's wife and son also in the same way as towards his preceptor himself. This also is regarded as the second step of Brahmacharya. Bearing well in mind what has been done to him by the preceptor, and understanding also its object, the disciple should, with a delighted heart think,--I have been taught and made great by him. This is the third step of Brahmacharya. Without requiring the preceptor by payment of the final gift, a wise disciple must not betake to another mode of life; nor should he say or even think of in his mind,--I make this gift.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्येणात्मकृतं विजानन्  
@@ -477,6 +543,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the fourth step of Brahmacharya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +607,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He attaineth the first step of (knowledge of Brahman which is) the object of Brahmacharya by aid of time; the second step, through the preceptor's prelections; the third, by the power of his own understanding; and finally, the fourth, by discussion. The learned have said that Brahmacharya is constituted by the twelve virtues, the Yoga-practices are called its Angas, and perseverance in Yoga-meditation called is its Valam and one is crowned with success in this in consequence of the preceptor's aid and the understanding of the sense of the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मादयो द्वादश यस्य रूप-  
@@ -565,6 +641,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever wealth a disciple, thus engaged, may earn, should all be given to the preceptor. It is thus that the preceptor obtaineth his highly praise-worthy livelihood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रवृत्तो यदुपालभेत वै  
@@ -593,6 +674,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus also should the disciple behave towards the preceptor's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +713,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus stationed (in Brahmacharya), the disciple thriveth by all means in this world and obtaineth numerous progeny and fame. Men also from all directions shower wealth upon him; and many people come to his abode for practising Brahmacharya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेन ब्रह्मचर्येण देवा देवत्वमाप्नुवन्।  
@@ -647,6 +738,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is through Brahmacharya of this kind that the celestials attained to their divinity, and sages, highly blessed and of great wisdom, have obtained the region of Brahman. It is by this that the Gandharvas and the Apsaras acquired such personal beauty, and it is through Brahmacharya that Surya riseth to make the day. As the seekers of the philosopher's stone derive great happiness when they obtain the object of their search those mentioned above (the celestials and others), on completing their Brahmacharya, derive great happiness in consequence of being able to have whatever they desire. He, O king, who devoted to the practice of ascetic austerities, betaketh himself to Brahmacharya in its entirety and thereby purifieth his body, is truly wise, for by this he becometh like a child (free from all evil passions) and triumpheth over death at last.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वाणामनेनैव रूपमप्सरसामभूत् ।  
@@ -666,6 +762,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Men, O Kshatriya, by work, however, pure, obtain only worlds that are perishable; he, however, that is blessed with Knowledge, attaineth, by the aid of that Knowledge, to Brahman which is everlasting. There is no other path (than Knowledge or the attainment of Brahman) leading to emancipation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -728,6 +829,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'The existence of Brahman, thou sayest, a wise man perceiveth in his own soul. Now, is Brahman white, or red, or black or blue, or purple? Tell me what is the true form and colour of the Omnipresent and Eternal Brahman?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -803,6 +909,11 @@ _धृतराष्ट्र बोले—_ विद्वान् पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanat-sujata said, 'Indeed, Brahman as (perceived) may appear as white, red, black, brown, or bright.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आभाति शुक्लमिव लोहितमिवाथो  
@@ -832,6 +943,11 @@ _सनत्सुजातने कहा—_ यद्यपि श्वे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But neither on the earth, nor in the sky, nor in the water of the ocean, is there anything like it, Neither in the stars, nor in lightning, nor in the clouds, is its form to be seen, nor is it visible in the atmosphere, nor in the deities, nor in the moon, nor in the sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तारकासु न च विद्युदाश्रितं  
@@ -860,6 +976,11 @@ _सनत्सुजातने कहा—_ यद्यपि श्वे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Neither in the Riks, nor among the Yajus, nor among the Atharvans, nor in the pure Samans, it is to be found. Verily, O king, it is not to be found in Rathantara or Varhadratha, nor in great sacrifices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -895,6 +1016,11 @@ _सनत्सुजातने कहा—_ यद्यपि श्वे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Incapable of being compassed and lying beyond the reach of the limited intellect, even the universal Destroyer, after the Dissolution, is himself lost in it. Incapable of being gazed at, it is subtle as the edge of the razor, and grosser than mountains. It is the basis upon which everything is founded; it is unchangeable; it is this visible universe (omnipresent); it is vast; it is delightful; creatures have all sprung from it and are to return to it. Free from all kinds of duality, it is manifest as the universe and all-pervading. Men of learning say that it is without any change, except in the language used to describe it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -949,6 +1075,11 @@ _सनत्सुजातने कहा—_ यद्यपि श्वे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are emancipated that are acquainted with That in which this universe is established.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "22 यावदेतान्निरीक्षेऽहं"
 
 1.20 - 1.25 Arjuna said - Sanjaya said Thus, directed by him, Sri Krsna did immediately as He had been directed, while Bhisma, Drona and others and all the kings were looking on. Such is the prospect of victory for your men.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+That I may see who those are that stand prepared to fight; between whom and me is the contest to be when battle begins?,
+</details>
 </details>
 
 </div>
@@ -103,11 +108,18 @@ starts from 2.10.
 रथस्थापनप्रयोजनमित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २२</summary>
 
 यावदिति। यावदहं योद्धुकामान् योद्धुं कामो येषां तान् , ‘तुम् काममनसोरपि’ इति मकारलोपः, अवस्थितानेतान् निरीक्षे, तावत् स्थापयेत्यर्थः। अस्मिन् रणसमुद्यमे युद्धव्यापारे कैः सह मया योद्धव्यम् ?॥२२॥
 
 [[२१]]
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यावदिति । युद्धारम्भे प्रवृत्ते सति कैः सह राजभिः मया योद्धव्यम् । यावद्भूतैतान् योद्धुकामान् अवस्थितान् परपक्षस्थान्भीष्मादीनहं निरीक्षे तावति प्रदेशे रथं स्थापयेत्यर्थः ।  
+युद्धोन्मुखता न फलवतीत्याह—
 </details>
 </details>
 
@@ -127,6 +139,11 @@ starts from 2.11.
 ॥1.22॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"So that I may see who have stood up eager for battle and with whom I should fight in this outbreaking war;
+</details>
 </details>
 
 </div>
@@ -142,6 +159,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कैर्मया सह योद्धव्यमस्मिन् रणसमुद्यमे ।  
+योत्स्यमानानवेक्षेऽहं य एतेऽत्र समागताः ॥ २३ ॥
 </details>
 </details>
 

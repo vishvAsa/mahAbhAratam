@@ -33,6 +33,11 @@ title_full = "153 दुर्योधनका सेनाको सुसज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'Hearing that Yudhishthira had, with his troops marched from the desire of battle and encamped on Kurukshetra, protected by Vasudeva, and aided by Virata and Drupada with their sons, and surrounded by the Kekayas, the Vrishnis, and other kings by hundreds, and watched over by numerous mighty car-warriors, like the great Indra himself by the Adityas, what measures were concerted by king Duryodhana?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरं सहानीकमुपायान्तं युयुत्सया ।  
@@ -62,6 +67,11 @@ _जनमेजयने पूछा—_ मुने! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O high-souled one, I desire to hear in detail all that happened in Kurujangala on that frightful occasion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदिच्छाम्यहं श्रोतुं विस्तरेण महामते।  
@@ -85,6 +95,11 @@ _जनमेजयने पूछा—_ मुने! दुर्योध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Pandu, with Vasudeva and Virata and Drupada and Dhrishtadyumna, the Panchala prince and that mighty car-warrior Sikhandin and powerful Yudhamanyu, incapable of being resisted by the very gods, might trouble the deities themselves in battle with Indra at their head. I, therefore, desire to hear in detail, O thou that art possessed of wealth of asceticism, all the acts of the Kurus and the Pandavas as they had happened.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +130,11 @@ _जनमेजयने पूछा—_ मुने! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'When he of Dasarha's race had departed (from the Kuru court), king Duryodhana, addressing Karna and Dussasana and Sakuni, said these words, 'Kesava hath gone to the sons of Pritha, without having been able to achieve his object.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतियाते तु दाशार्हे राजा दुर्योधनस्तदा।  
@@ -134,6 +154,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with wrath as he is, he will surely stimulate the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -155,6 +180,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A battle between myself and Pandavas is much desired by Vasudeva. Bhimasena and Arjuna are ever of the same mind with him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टो हि वासुदेवस्य पाण्डवैर्मम विग्रहः।  
@@ -174,6 +204,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira, again, is very much under the influence of Bhimasena. Before this, Yudhishthira with all his brothers was persecuted by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Virata and Drupada whom I had waged hostilities with, obedient to Vasudeva, both of them have become the leaders of Yudhishthira's host. The battle, therefore, that will take place, will be a fierce and terrific one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटद्रुपदौ चैव कृतवैरौ मया सह।  
@@ -214,6 +254,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Casting off all sloth, cause every preparation to be made for the encounter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +281,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the kings (my allies) pitch their tents by hundreds and thousands on Kurukshetra, all of which must be spacious, incapable of being approached by enemies, near enough to places abounding with water and fuel, in such positions that the communications thereto for sending supplies may not be stopped at any time by the foe,--full of weapons of diverse kinds, and decked with streamers and flags.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +322,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the road from our city to the camp be made level for their march. Let it be proclaimed this very day, without loss of time, that our march will commence tomorrow.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विविधायुधपूर्णानि पताकाध्वजवन्ति च ।  
@@ -292,6 +347,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Hearing these words of the king), they said, 'So be it,'--and when the morrow came, those high-souled persons did everything they had been commanded to do for the accommodation of the monarchs. And all those monarchs (meanwhile), hearing the king's command, rose up from their costly seats, with wrath having the foe for its objects.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +382,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they began to slowly rub their mace-like arms, blazing with bracelets of gold, and decked with the paste of sandal and other fragrant substances. And they also commenced, with those lotus-like hands of theirs, to wear their head-gears and lower and upper garments and diverse kinds of ornaments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पार्थिवाः सर्वे तच्छ्रुत्वा राजशासनम् ॥ १८ ॥  
@@ -351,6 +416,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many foremost of car-warriors began to superintend the furnishing of their cars, and persons conversant with horse-lore began to harness their steeds, while those versed in matters relating to elephants began to equip those huge animals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +473,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all those warriors began to wear diverse kinds of beautiful armour made of gold, and arm themselves with diverse weapons. And the foot-soldiers began to take up various kinds of arms and case their bodies in various kinds of armour decorated with gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +547,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata. the city of Duryodhana then, filled as it was with rejoicing millions, wore the bright aspect of a festive occasion. And, O king, the Kuru capital at the prospect of battle looked like the ocean on the appearance of the moon, with the vast crowds of humanity representing its waters with their eddies; the cars, elephants, and horses representing its fishes; the tumult of conchs and drums, its roar; the treasure-chests, its jewels and gems; the diverse kinds of ornaments and armour its waves; the bright weapons its white foam; the rows of houses the mountains on its beach; and the roads and shops, like lakes!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

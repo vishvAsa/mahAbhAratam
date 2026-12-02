@@ -29,6 +29,11 @@ title_full = "062 राजा मान्धाताकी महत्ता
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Mandhatri' the son of Yuvanaswa, O Srinjaya, we hear, fell a prey to death. That king vanquished the gods, the Asuras and men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मान्धाता चेद्यौवनाश्वो मृतः सृञ्जय शुश्रुम।  
@@ -54,6 +59,11 @@ _नारदजी कहते हैं—_ सृंजय! युवना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those celestials, viz., the twin Aswins, brought him out of his father's womb by a surgical operations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं देवावश्विनौ गर्भात् पितुः पूर्वं चकर्षतुः।  
@@ -74,6 +84,11 @@ _नारदजी कहते हैं—_ सृंजय! युवना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once on a time, king Yuvanaswa while chasing the deer in the forest, became very thirsty and his steeds also became exceedingly fatigued. Beholding a wreath of smoke, the king (directed by it) went to a sacrifice and drank the sacred sacrificial butter that lay scattered there. (The king, thereupon, conceived). Beholding that Yuvanaswa was quick with child, those best of physicians, viz., the twin Aswins among the celestials, extracted the child from the king's womb. Seeing that child of celestial splendour lying on the lap on his father, the gods said unto one another, 'What shall support this child?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +117,11 @@ _नारदजी कहते हैं—_ सृंजय! युवना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vasava said, 'Let the child suck my fingers,' Thereupon from the fingers of Indra issued milk sweet as nectar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +153,11 @@ _नारदजी कहते हैं—_ सृंजय! युवना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And since Indra from compassion, said, 'He will draw his sustenance from me,' and showed him that kindness, therefore, the gods named that child Mandhatri.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽङ्‌गुलिभ्यो हीन्द्रस्य प्रादुरासीत्‌ पयोऽमृतम्।  
@@ -160,6 +185,11 @@ _नारदजी कहते हैं—_ सृंजय! युवना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then jets of milk and clarified butter dropped into the mouth of Yuvanaswa's son from the hand of the high-souled Indra. The boy continued to suck the hand of Indra and by that means to grow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +220,11 @@ _नारदजी कहते हैं—_ सृंजय! युवना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In twelve days he became twelve cubits in stature and endued with great prowess. And he conquered the whole of this earth in the course of a single day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभवद् द्वादशसमो द्वादशाहेन वीर्यवान्।  
@@ -215,6 +250,11 @@ _नारदजी कहते हैं—_ सृंजय! युवना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of virtuous soul, possessed of great intelligence, heroic, devoted to truth and a master of his passions, Mandhatri vanquished, by his bow Janamejaya and Sudhanwan and Jaya and Suna and Vrihadratha and Nriga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +283,11 @@ _नारदजी कहते हैं—_ सृंजय! युवना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the lands lying between the hill where the sun rises and the hill where he sets, are known to this day as the dominion of Mandhatri.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदेति च यतः सूर्यो यत्र च प्रतितिष्ठति ॥ ११ ॥  
@@ -269,6 +314,11 @@ _नारदजी कहते हैं—_ सृंजय! युवना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having performed a hundred Horse-sacrifices and a hundred Rajasuya sacrifices also, he gave away, O monarch, unto the Brahmanas, some Rohita fish made of gold, that were ten Yojanas in length and one Yojana in breadth. Mountains of savoury food and comestibles of diverse kinds, after the Brahmanas had been entertained, were eaten by others, (who came at his sacrifices) and contributed to their gratification. Vast quantities of food and eatables and drink, and mountains of rice, looked beautiful as they stood. Many rivers, having lakes of clarified butter, with diverse kinds of soup for their mire, curds for their froth and liquid honey for their water, looking beautiful, and wafting honey and milk, encircled mountains of solid viands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +408,11 @@ _नारदजी कहते हैं—_ सृंजय! युवना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gods and Asuras and Men and Yakshas and Gandharvas and Snakes and Birds, and many Brahmanas, accomplished in the Vedas and their branches, and many Rishis came to his sacrifices. Amongst those present there, none was illiterate. King Mandhatri, having bestowed the earth bounded by the seas and full of wealth upon the Brahmanas, at last disappeared like the sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवासुरा नरा यक्षा गन्धर्वोरगपक्षिणः ॥ १६ ॥  
@@ -387,6 +442,11 @@ _नारदजी कहते हैं—_ सृंजय! युवना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Filling all the points of the compass with his fame, he repaired to the regions of the righteous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्रान्तां वसुमतीं वसुपूर्णां तु सर्वतः।  
@@ -408,6 +468,15 @@ _नारदजी कहते हैं—_ सृंजय! युवना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he died, O Srinjaya, who excelled thee in the four cardinal virtues and who, superior to thee, was much superior to thy son, thou shouldst not grieve, saying, 'Oh, Swaitya, Oh, Swaitya' for the latter who performed no sacrifice and made no sacrificial gift.'" [^g7_7_62_1_n1] [^g7_7_62_1_n2]
+
+[^g7_7_62_1_n1]: Literally "Having me for his sustainer."
+
+[^g7_7_62_1_n2]: Instead of Suna, the Bombay text gives Puru.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

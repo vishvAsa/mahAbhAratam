@@ -74,6 +74,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "The Pandavas were incapable of even looking at Bhishma excited with rage in battle and scorching every side like the Sun himself shedding scorching heat. Then all the (Pandava) troops, at the command of Dharma's son, rushed at the son of Ganga who was grinding (everything) with his whetted arrows, Bhishma, however, who delighted in battle felled the mightiest of bowmen amongst the Srinjayas and the Panchalas, with his shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु भीष्मो रणश्लाघी सोमकान् सहसृञ्जयान्।  
@@ -100,6 +105,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though thus slaughtered by Bhishma, the Panchalas along with the Somakas still rushed impetuously at him, forsaking the fear of death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वध्यमाना भीष्मेण पञ्चालाः सोमकैः सह।  
@@ -120,6 +130,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The heroic Bhishma, the son of Santanu, however, in that battle, cut off, O king, the arms and heads of their car-warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेषां रथिनां वीरो भीष्मः शान्तनवो युधि।  
@@ -139,6 +154,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy sire, Devavrata deprived their car-warriors of cars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +200,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the heads of cavalry soldiers on their chargers fell fast. And we beheld, O king, huge elephants looking like hills, deprived of their riders, and paralysed with Bhishma's weapons, lying all around. Amongst the Pandavas, O king, there was no other man save that foremost of car-warriors, the mighty Bhimasena, (who could resist Bhishma). Indeed, Bhima alone, approaching Bhishma, encountered him in battle. Then in that encounter between Bhima and Bhishma, a fierce and terrible uproar arose among all the troops (of the Kauravas).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत्रासीत्‌ पुमान् कश्चित्‌ पाण्डवानां विशाम्पते।  
@@ -201,6 +226,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Pandavas then, filled with joy, uttered leonine shouts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +254,13 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+During that destructive carnage, king Duryodhana, surrounded by his uterine brothers, protected Bhishma in that battle.
+
+Then that foremost of car-warriors, viz., Bhima, slew Bhishma's charioteer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजा सोदर्यैः परिवारितः।  
@@ -243,6 +280,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon the steeds no longer controlled, ran away from the field with car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +309,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that slayer of foes, viz., Bhima with a sharp arrow having a horse-shoe head, cut off the head of Sunabha. (Thus) slain, the latter fell down on the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +345,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When that son of thine, that mighty car-warrior and great bowman was slain, seven of his heroic brothers, O sire, could not (quietly) bear (that act).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हते तस्मिन् महाराज तव पुत्रे महारथे।  
@@ -325,6 +377,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These, viz., Adityaketu and Vahvasin, and Kundadhara and Mahodara, and Aparajita, and Panditaka and the invincible Visalaksha, clad in variegated armour and with their beautiful coats of mail and weapons,--these grinders of foes desirous of battle,--rushed against the son of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +427,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Mahodara, in that battle, pierced Bhimasena with nine winged arrows, each resembling the thunder-bolt in force, like the slayer of Vritra striking (the great Asura) Namuchi. And Adityaketu struck him with seventy shafts, and Vishnu with five. And Kundadhara struck him with ninety shafts, and Visalaksha with seven. And that conqueror of foes, the mighty car-warrior Aparajita, O king, struck Bhimasena of great strength with many arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यकेतुः सप्तत्या बह्वाशी चापि पञ्चभिः।  
@@ -392,6 +454,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Panditaka also, in battle, pierced him with three arrows. Bhima, however, did not (quietly) bear these attacks of his foes in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रणे पण्डितकश्चैनं त्रिभिर्बाणैः समार्पयत्।  
@@ -412,6 +479,13 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Forcibly grasping the bow with his left hand, that grinder of foes cut off, in that battle, the head, with a straight shaft, of thy son Aparajita, graced with a fine nose.
+
+Thus vanquished by Bhima, his head then dropped on the ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +514,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, in the very sight of all the troops, Bhima despatched, with another broad-headed arrow, the mighty car-warrior Kundadhara to the domain of Death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,6 +549,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that hero of immeasurable soul, once more aiming an arrow, sped it, O Bharata, at Panditaka in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुनरमेयात्मा प्रसंधाय शिलीमुखम्।  
@@ -490,6 +574,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the arrow killing Panditaka, entered the earth, like a snake impelled by Death quickly entering the earth after despatching the person (whose hour had come).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शरः पण्डितं हत्वा विवेश धरणीतलम्।  
@@ -509,6 +598,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of undepressed soul, that hero then, O king, recollecting his former woes, felled Visalaksha's head, cutting it off with three arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +630,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhima, in that battle, struck the mighty bowman Mahodara in the centre of the chest with a long shaft. Slain (therewith), O king, the latter fell down on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महोदरं महेष्वासं नाराचेन स्तनान्तरे।  
@@ -555,6 +654,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O Bharata, cutting off with an arrow the umbrella of Adityaketu in that battle, he severed his head with another broad-headed shaft of exceeding sharpness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +686,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O monarch, excited with rage, Bhima, with another straight shaft, despatched Vahvasin towards the abode of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बह्वाशिनं ततो भीमः शरेणानतपर्वणा।  
@@ -602,6 +711,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then thy other sons, O king, all fled away regarding the words to be true which Bhima had uttered in the (midst of the Kaurava) assembly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदुद्रुवुस्ततस्तेऽन्ये पुत्रास्तव विशाम्पते ।  
@@ -621,6 +735,13 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Duryodhana afflicted with sorrow on account of his brothers, addressed all his troops, saying, 'There is Bhima.
+
+Let him be slain.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +793,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus, O king, thy sons, those mighty bowmen, beholding their brothers slain, recollected those words beneficial and peaceful, that Vidura of great wisdom had spoken. Indeed, those words of the truthful Vidura are now being realised,--those beneficial words, O king, which, influenced by covetousness and folly as also by affection for thy sons, thou couldst not then understand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोभमोहसमाविष्टः पुत्रप्रीत्या जनाधिप ।  
@@ -692,6 +818,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From the way in which that mighty armed hero is slaying the Kauravas, it seemeth that that mighty son of Pandu hath assuredly taken his birth for the destruction of thy sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव च वधार्थाय पुत्राणां पाण्डवो बली।  
@@ -711,6 +842,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, king Duryodhana, O sire, overwhelmed with great grief, went to Bhishma, and there, overcome with sorrow, he began to lament, saying, 'My heroic brothers have been slain in battle by Bhimasena. Although, again, all our troops are fighting bravely, yet they also are failing. Thou seemest to disregard us, behaving (as thou dost) like an indifferent spectator, Alas, what course have I taken.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -752,6 +888,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold my evil destiny.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवांश्च मध्यस्थतया नित्यमस्मानुपेक्षते ।  
@@ -771,6 +912,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sanjaya continued. "Hearing these cruel words of Duryodhana, thy sire Devavrata with eyes filled with tears, said this unto him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -792,6 +938,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Even this was said by me before, as also by Drona, and Vidura, and the renowned Gandhari.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तमेतन्मया पूर्वं द्रोणेन विदुरेण च।  
@@ -811,6 +962,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son, thou didst not then comprehend it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -858,6 +1014,11 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O grinder of foes, it hath also been before settled by me that neither myself, nor Drona, will ever escape with life from this battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं राजन् स्थिरो भूत्वा रणे कृत्वा दृढां मतिम्।  
@@ -877,6 +1038,13 @@ _संजय कहते हैं—_ राजन्! जैसे तपत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I tell thee truly that those upon whom Bhima will cast his eyes in battle, he will surely slay. Therefore, O king, summoning all thy patience, and firmly resolved on battle, fight with the sons of Pritha, making heaven thy goal. As regards the Pandavas, they are incapable of being vanquished by the very gods with Vasava (at their head). Therefore, setting thy heart firmly on battle, fight, O Bharata.--'" [^g6_6_89_2_n1]
+
+[^g6_6_89_2_n1]: The Bengal reading is tatas kruddhar. The Bombay reading is vachas kruram. I adopt the latter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

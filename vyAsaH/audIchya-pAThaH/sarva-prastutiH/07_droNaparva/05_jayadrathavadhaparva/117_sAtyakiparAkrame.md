@@ -54,6 +54,11 @@ _संजय कहते हैं—_ महाराज! जब सात्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 2–3)</summary>
+
+"Sanjaya said, 'Having vanquished Drona and other warriors of thy army, headed by the son of Haridika, that foremost of men, viz., that bull amongst the Sinis, O foremost one of the Kurus, laughing said unto his charioteer, 'Our foes, O Suta, had already been consumed by Kesava and Phalguna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सम्प्रहारस्तुमुलो द्रोणसात्वतयोरभूत् ।  
@@ -93,6 +98,11 @@ _संजय कहते हैं—_ महाराज! जब सात्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 4–5)</summary>
+
+In vanquishing them (again), we have only been the (ostensible) means.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +150,11 @@ _संजय कहते हैं—_ महाराज! जब सात्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Already slain by that bull among men, viz., the son of the celestial chief, we have but slain the dead.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् द्रोणचापनिर्मुक्तान् दाशार्हः पततः शरान्।  
@@ -159,6 +174,11 @@ _संजय कहते हैं—_ महाराज! जब सात्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 7–8)</summary>
+
+Saying these words unto his charioteer, that bull amongst the Sinis, that foremost of bowmen, that slayer of hostile heroes, that mighty warrior, scattering with great force his arrows all around in that dreadful battle, proceeded like a hawk in search of prey.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +220,11 @@ _संजय कहते हैं—_ महाराज! जब सात्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kuru warriors, although they attacked him from all sides, succeeded not in resisting that foremost of car-warriors, resembling the sun himself of a thousand rays, that foremost of men, who, having pierced the Kaurava ranks, was proceeding, borne by those excellent steeds of his that were white as the moon or a conch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुत्पतन्ति वल्मीकाद् यथा क्रुद्धा महोरगाः।  
@@ -220,6 +245,13 @@ _संजय कहते हैं—_ महाराज! जब सात्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O Bharata, none amongst those that fought on thy side could resist Yuyudhana of irresistible prowess, of might incapable of impairment, of valour equal to that Of him of a thousand eyes, and looking like the autumnal sun in the firmament.
+
+Then that foremost of kings, viz., Sudarsana, conversant with all modes of warfare, clad in golden coat of mail, armed with bow and arrows and filled with rage, advanced against the rushing Satyaki and endeavoured to check his course. Then the encounter that took place between them was fierce in the extreme. And both thy warriors and the Somakas, O king highly applauded the encounter as between Vritra and Vasava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव युयुधानेन सृष्टाः शतसहस्रशः।  
@@ -239,6 +271,11 @@ _संजय कहते हैं—_ महाराज! जब सात्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 11–15)</summary>
+
+Sudarsana endeavoured to pierce that foremost one of the Satwata's in that battle with hundreds of keen shafts before they could reach him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +366,11 @@ _संजय कहते हैं—_ महाराज! जब सात्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 16–21)</summary>
+
+Similarly, Sudarsana, stationed on his foremost of cars, cut off, by means of his own excellent shafts in two or three fragments all the shafts that Satyaki, resembling Indra himself, sped at him. Beholding his shafts baffled by the force of Satyaki's shafts, Sudarsana of fierce energy, as if to consume (his foe), wrathfully shot beautiful arrows winged with gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -450,6 +492,11 @@ _संजय कहते हैं—_ महाराज! जब सात्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 22–24)</summary>
+
+And once more he pierced his enemy with three beautiful arrows resembling fire itself and equipped with wings of gold, shot from his bow-string drawn to the ear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणं शिनेः पौत्रो राजन् विव्याध पत्रिणा।  
@@ -515,6 +562,13 @@ _संजय कहते हैं—_ महाराज! जब सात्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those piercing through Satyaki's armour, penetrated into the latter's body. Similarly, that (prince, viz., Sudarsana), aiming four other blazing arrows, smote therewith the four steeds of Satyaki that were white as silver in hue.
+
+Thus afflicted by him the grandson of Sini, endued with great activity and possessed of prowess equal to that of Indra himself speedily slew with his keen shafts the steeds of Sudarsana and uttered a loud roar. Then cutting off with a broad-headed arrow endued with the force of Sakra's thunder, the head of Sudarsana's driver, the foremost one amongst the Sinis. with a razor-faced arrow resembling the Yuga-fire, cut off from Sudarsana's trunk his head graced with ear-rings, resembling the moon at full, and decked with an exceedingly radiant face, like the wielder of the thunder, O king, in days of old, forcibly cutting off the head of the mighty Vala in battle. That high-souled bull among the Yadus then, endued with great activity thus slaying that grandson of a prince, became filled with delight and shone resplendent, O monarch, like the chief of the celestials himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चकार सात्यकी राजन् सूतकर्मातिमानुषम्।  
@@ -534,6 +588,11 @@ _संजय कहते हैं—_ महाराज! जब सात्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 26–34)</summary>
+
+Yuyudhana, then, that hero among men, proceeded along the track by which Arjuna had passed before him, checking (as he went) by means of clouds of shafts, all thy troops, and riding on that same car of his, O king, unto which were yoked those excellent steeds and filling everybody with amazement.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -722,6 +781,11 @@ _संजय कहते हैं—_ महाराज! जब सात्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 35–36)</summary>
+
+All the foremost of warriors there, assembled together, applauded that foremost of amazing feats achieved by him, for he consumed all foes that came within reach of his arrows, like a conflagration consuming everything in its way.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

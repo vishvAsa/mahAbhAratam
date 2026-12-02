@@ -40,6 +40,11 @@ title = "14 सर्वमेतदृतम् मन्ये"
 
 10.14 Therefore, I deem all this to be a statement of facts as they are in reality, and not merely an exaggeration - all this which You tell me of Your sovereign glory and infinite auspicious attributes which are unie, unbounded, unsurpassed and natural. Therefore, O Lord, O Treasure of unsurpassed knowledge, power, strength, sovereignty, valour and radiance! - neither the gods nor the demons who possess limited knowledge know 'Your manifestation', the way in which You manifest Yourself.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘All that thou tellest Me, Keṣava! I take to be true, for neither the Devas nor the Dānavas, Lord! understand Thy manifestations.’
+</details>
 </details>
 
 </div>
@@ -106,11 +111,29 @@ the gods and others, therefore,
 ज्ञानातिशयशालिनोऽपि देवा न विदुर्नापि दानवा न महर्षय इत्यपि द्रष्टव्यम्।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 सर्वमिति। हे केशव! त्वं मां प्रति यद् वदसि, तदेतत् सर्वमृतं मन्ये। हे भगवन् ! देवाः दानवाश्च ते व्यक्तिं न विदुर्हि। हिः प्रसिद्धौ। प्रभवम् आदिं न विदुः। तवानादित्वेन आदेरभावादिति भावः॥१४॥
 
 [[५०३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I believe to be true all this which Thou sayest to me; for neither the Gods nor the Dânavas, O Lord, know Thy manifestation.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सर्वमिति । हे केशव, ऽबहूनि मे व्यतीतानिऽ इति, ऽमत्तः परतरं नान्यत्ऽ इति, ऽन मे विदुः सुरगणाःऽ इति, ऽमहर्षयः सप्त पूर्वेऽ इति च मां प्रति यद्वदसि तदेतत्सर्वमहमृतं सत्यमेव मन्ये । परमात्मत्वात्परमेश्वरत्ववेदनकारणत्वाच्च तव वचनं यथार्थमित्येव वा धारय इत्यर्थः । हि यस्मात्कारणाद्देवा दानवाश्चार्वाचीनास्तस्मात्ते व्यक्तिं व्यज्यते सर्वमस्या इति व्यञ्जयतीति वा व्यक्तिस्तां तव स्वरूपमैश्वरमचिन्त्यमनन्तवैभवमप्रमेयप्रभावमनाद्यन्तं देवाः सर्वज्ञा अपीन्द्रादयो न विदुः दानवा मध्वादयोऽपि न विदुस्ततोऽर्वाचीनाः किंचिज्ज्ञा मनुष्या न विदुरिति किमु वक्तव्यमित्यर्थः ।  
+यस्मात्त्वं देवऋष्यादीनामादिस्तस्मात्स्वयमेवात्मानं जानासीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सर्वमिति । हे केशव ! पुरुषं शाश्वतमित्यादिमहर्षिपूगवाक्यतः परं ब्रह्मेत्यादि मदुक्तममृतं सत्यं मन्ये ; ऽ न मे विदुः सुरगणाः प्रभवं न महर्षयःऽ इति यन्मां प्रति कृपया त्वं वदसि तत्सर्वमप्यृतं मन्य इत्याह— न हीति । हे भगवन् ! देवा ब्रह्मादयो ऽपि ते तव व्यक्तिमस्मदनुग्रहार्थमियमभिव्यक्तिरिति न विदुः । तथा दानवा अपि अस्मद्दौरात्म्योत्पाटनेन सन्मार्गे नियोजयितुमिति न विदुरेव । हिशब्दो ऽवधारणार्थः ।  
+यतस्त्वद्रूपं देवादीनामपि दुर्विज्ञेयमतः त्वमेव जानासीत्याह—
 </details>
 </details>
 
@@ -140,6 +163,11 @@ the gods and others, therefore,
 विभुः। सोऽकामयत इति विविधभवने श्रुत्यन्तरम्। विप्रसम्भ्यो ड्वसंज्ञायाम्
 \[अष्टा.3।2।180\] इति च स्मृतिः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+O. Kesava, all this I believe to be true that Thou tellest me; indeed, neither the gods nor the Danavas know They glorious power, O blessed Lord.
+</details>
 </details>
 
 </div>
@@ -155,6 +183,12 @@ the gods and others, therefore,
 <details><summary>शङ्करनारायणः</summary>
 
 10.14 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सर्वमेतदृतं मन्ये यन्मे वदसि केशव ।  
+नहि ते भगवन् व्यक्तिं विदुर्देवा महर्षयः ॥ १४ ॥
 </details>
 </details>
 
@@ -249,6 +283,16 @@ to me; वदसि (Thou) sayest; केशव O Krishna; न not; हि veril
 not; दानवाः demons.Commentary Bhagavan is He; in whom ever exist the six attributes in their fullness; viz.; Jnana (wisdom); Vairagya
 (dispassion); Aisvarya (lordship); Dharma (virtue); Sri (wealth) and Bala (omnipotence). Also; He Who knows the origin; dissolution and the future of all beings and Who is omniscient; is called Bhagavan.Vyakti Origin.Danavah Demons or the Titans.Arjuna addresses the Lord as Keshava
 (Lord of all) because the Lord knows what is going on in his mind; as He is omniscient. As the Lord is the source of the gods; the demons and others; they cannot comprehend His manifestation or origin. (Cf.IV.6)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All this and what (else) You say unto me, O Keshava, I regard as true; O Lord, verily, neither the gods nor the demons know Your manifestations.
+</details>
+
+<details><summary>Telang</summary>
+
+And so, too, you tell me yourself, O Kesava! I believe all this that you tell me (to be) true; for, O lord! neither the gods nor demons understand your manifestation.
 </details>
 </details>
 

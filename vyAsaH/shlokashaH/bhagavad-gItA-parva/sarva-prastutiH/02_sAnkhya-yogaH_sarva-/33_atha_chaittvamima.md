@@ -41,6 +41,11 @@ title = "33 अथ चेत् त्वमिमम्"
 
 2.33 If in delusion, you do not wage this war, which has started and which is the duty of a Ksatriya, then, owing to the non-performance of your immediate and incumbent duty, you will lose the immeasurable bliss which is the fruit of discharging your duty and the immeasurable fame which is the fruit of victory. In addition, you will incur extreme sin.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'If thou wouldst not engage in this righteous war, thou shouldst then be sacrificing thy duty and fame, incurring also sin.'
+</details>
 </details>
 
 </div>
@@ -135,11 +140,29 @@ avapsyasi, you will incur; only papam, sin.
 मधुसूदन इति तन्निराकृतं भवति।
 </details>
 
+
 <details><summary>रामरायः - ३३</summary>
 
 अथेति। महादेवः शिवः। आदिशब्देनेन्द्रादिग्रहणम्। तत्समागमजन्यामित्यर्थः। वन्यवराहवधखाण्डवदहनादिष्विति भावः ॥३३॥
 
 [[९८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Now if thou wouldst not fight this lawful battle, then, having abandoned thine own duty and fame, thou shalt incur sin.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अथ चेदिति । अथ युद्धसन्नाहसमनन्तरं त्वमिमं धर्म्यं धर्मत्वेन दृष्टं विध्युक्तं संग्रामं न करिष्यसि चेत्ततस्तदकरणेन कीर्तिमीश्वरादिभिः सह युद्धं कृतवानिति अर्जुनः स्वधर्मनिष्ठ इति वा कीर्तिं लोकप्रसिद्धां, स्वधर्मं स्वस्य धर्मं च धर्मावबोधकं शास्त्रं वेदादिलक्षणं वा स्वधर्मं त्यक्तवानसि वेदोक्तकर्मत्यागेन वेदोपि त्यक्त एव भवति । एवं स्वधर्मं कीर्तिं च हित्वा वेदवेदोक्तकर्मत्यागलक्षणं पापमवाप्स्यसि नतु संन्यासफलमित्यर्थः ।  
+एतावन्मात्रमेव न भवति किंतु—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अथेति । अथ युद्धाकरणपक्षे, धर्मादनपेतं धर्म्यम् इमं संग्रामं न करिष्यसि चेत् ततः स्वधर्माकरणात् महादेवमहेन्द्रादिसमागमनिमित्तां कीर्त्तिं च हित्वा पापमवाप्स्यसि । ऽस्वधर्मत्यागमात्रेण पातकी स्यात्ऽ इति स्मृतेः ।  
+न केवलं स्वधर्मकीर्त्त्योः परित्यागः, किं तु शिष्टगर्हणमपि स्यादित्याह-
 </details>
 </details>
 
@@ -157,6 +180,11 @@ avapsyasi, you will incur; only papam, sin.
 
 ॥2.33॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Further, if, thou wilt not wage this righteous war, thou wilt be abandoning (losing) thine own duty (character) and honour, an thereby thou shalt incur sin.
+</details>
 </details>
 
 </div>
@@ -166,13 +194,18 @@ avapsyasi, you will incur; only papam, sin.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.34 2.38॥ यद्भयाच्च भवान् युद्धात् निवर्तते +++(K निवर्तेत)+++ तदेव शतशाखमुपनिपतिष्यति भवत इत्याह  
-अथ चेत्यादि। श्लोकपञ्चकमिदम् अभ्युपगम्यवादरूपमुच्यते +++(N उपगम्य)+++ यदि लौकिकेन व्यवहारेणास्ते भवान् तथाप्यवश्यानुष्ठेयमेतत्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.33 See Comment under 2.37
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ चेत्त्वमिमं धर्म्यं संग्रामं न करिष्यसि ।  
+तथा स्वधर्मं कीर्तिं च हित्वा पापमवाप्स्यसि ॥ ३४ ॥
 </details>
 </details>
 
@@ -244,6 +277,16 @@ then, forsaking your own duty and fame, you will incur sin.
 संग्रामम् warfare; न not; करिष्यसि will do; ततः,then; स्वधर्मम् own duty; कीर्तिम् fame; च and; हित्वा having abandoned; पापम् sin;
 अवाप्स्यसि shall incur.Commentary The Lord reminds Arjuna of the fame he had already earned and which he would now lose if he refused to fight.
 Arjuna had acired great fame by fighting with Lord Siva. Arjuna proceeded on a pilgrimage to the Himalayas. He fought with Siva Who appeared in the guise of a mountaineer (Kirata) and got from Him the Pasupatastra; a celestial weapon.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If, however, you do not fight this righteous battle, then failing in your duty and losing your reputation, you will incur sin.
+</details>
+
+<details><summary>Telang</summary>
+
+But if you will not fight this righteous battle, then you will have abandoned your own duty and your fame, and you will incur sin.
 </details>
 </details>
 

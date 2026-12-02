@@ -74,6 +74,11 @@ _धृतराष्ट्रने कहा—_ संजय! भृगु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'What, indeed, O Sanjaya, did Duryodhana say when he saw that Karna turning away from the field upon whom my sons had reposed all their hopes of victory? How, indeed, did the mighty Bhima, proud of his energy, fight?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् जयाशा महती पुत्राणां मम संजय।  
@@ -101,6 +106,11 @@ _धृतराष्ट्रने कहा—_ संजय! भृगु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What also, O son, did Karna do after this, beholding Bhimasena in that battle resemble a blazing fire?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं च युयुधे भीमो वीर्यश्लाघी महाबलः।  
@@ -127,6 +137,11 @@ _धृतराष्ट्रने कहा—_ संजय! भृगु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Mounting upon another car that was duly equipped Karna once more proceeded against the son of Pandu, with the fury of the Ocean tossed by the tempest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथमन्यं समास्थाय विधिवत् कल्पितं पुनः।  
@@ -146,6 +161,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Adhiratha's son excited with rage, thy sons, O king, regarded Bhimasena to be already poured as a libation on the (Karna) fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -167,6 +187,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With furious twang of bowstring and terrible sounds Of his palms, the son of Radha shot dense showers of shafts towards Bhimasena's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चापशब्दं ततः कृत्वा तलशब्दं च भैरवम्।  
@@ -186,6 +211,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And once more, O monarch, a terrible encounter took Place between the heroic Karna and the high-souled Bhima.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +242,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both excited with wrath, both endued with mighty arms, each desirous of slaying the other, those two warriors looked at each other, as if resolved to burn each O her with their (wrathful) glances. The eyes of both were red in rage, and both breathed fiercely, like a couple of snakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +288,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great heroism, those two chastisers of foes approached and mangled each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याघ्राविव सुसंरब्धौ श्येनाविव च शीघ्रगौ।  
@@ -288,6 +328,15 @@ _संजय कहते हैं—_ राजन्! वायुके व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, they fought with each other like two hawks endued with great activity, or like two Sarabhas excited with wrath.
+
+Then that chastiser of foes, viz., Bhima recollecting all the woes suffered by him on the occasion of the match at dice, and during his exile in the woods and residence in Virata's city, and bearing in mind the robbing of their kingdom swelling with prosperity and gems, by thy sons, and the numerous other wrongs inflicted on the Pandavas by thee and the Suta's son and remembering also the fact that thou hadst conspired to burn innocent Kunti with her sons, and calling to his memory the sufferings of Krishna in the midst of the assembly at the hands of those wretches, as also the seizure of her tresses by Duhsasana, and the harsh speeches uttered, O Bharata, by Karna, to the effect, 'Take thou another husband, for all thy husbands are dead: the sons of Pritha have sunk into hell and are like sesamum seeds without kernel,'--remembering also those other words, O son of Kuru, that the Kauravas uttered in thy presence, add the fact also that thy sons had been desirous of enjoying Krishnâ as a slave, and those harsh words that Karna spoke to the sons of Pandu when the latter, attired in deer-skins were about to be banished to the woods, and the joy in which thy wrathful and foolish son, himself in prosperity, indulged, thinking the distressed sons of Pritha as veritable straw, the virtuous Bhima that slayer of foes, remembering these and all the woes he had suffered since his childhood, became reckless of his very life.
+
+Stretching his invincible and formidable bow, the back of whose staff was decked with gold, Vrikodara, that tiger of Bharata's race, utterly reckless of his life, rushed against Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +416,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Shooting dense showers of bright arrows whetted on stone, Bhima shrouded the very light of the sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सायकमयैर्जालैर्भीमः कर्णरथं प्रति।  
@@ -393,6 +447,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Adhiratha's son, however, smiling the while, quickly baffled, by means of his own winged arrows whetted on stone, that arrowy downpour of Bhimasena.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रहस्याधिरथिस्तूर्णमस्य शिलाशितैः ।  
@@ -413,6 +472,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great strength and mighty arms, that mighty car-warrior, the son of Adhiratha, then pierced Bhima with nine keen arrows. Struck with those arrows, like an elephant struck with the hook.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महारथो महाबाहुर्महाबाणैर्महाबलः ।  
@@ -432,6 +496,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vrikodara fearlessly rushed against the Suta's son. Karna, however, rushed against that bull among the Pandavas who was thus rushing towards him with great impetuosity and might, like an infuriated elephant against an infuriated compeer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +542,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Blowing his conch then, whose blast resembled the sound of a hundred trumpets, Karna cheerfully agitated the force that supported Bhima, like the raging sea.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रध्माप्य जलजं भेरीशतसमस्वनम्।  
@@ -492,6 +566,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that force of his consisting of elephants and steeds and cars and foot-soldiers, thus agitated by Karna, Bhima, approaching the former, covered him with arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +597,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Karna caused his own steeds of the hue of swans to be mingled with those of Bhimasena's of the hue of bears, and shrouded the son of Pandu with his shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +654,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding those steeds of the hue of bears and fleet as the wind, mingled with those of the hue of swans, cries of oh and alas arose from among the troops of thy sons. Those steeds, fleet as the wind, thus mingled together, looked exceedingly beautiful like white and black clouds, O monarch, mingled together in the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हया बह्वशोभन्त मिश्रिता वातरंहसः।  
@@ -589,6 +678,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Karna and Vrikodara to be both excited with wrath, great car-warriors of thy army began to tremble with fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +704,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The field of battle where they fought soon became awful like the domain of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमराष्ट्रोपमं घोरमासीदायोधनं तयोः ।  
@@ -629,6 +728,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O best of Bharatas, it became as frightful to behold as the city of the dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +819,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great car, warriors of thy army, looking upon that scene, as if they were spectators of a sport in an arena, beheld not any of the two to gain any advantage over the other in that dreadful encounter. They only beheld, O king, that mingling and clash of the mighty weapons of those two warriors, as a result, O monarch, of the evil policy of thyself and thy son. Those two slayers of foes-continued to cover each other with their keen shafts. Both endued with wonderful prowess, they filled the welkin with their arrowy downpours.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णविकृतान् बाणान् विमुञ्चन्तावरिंदमौ ।  
@@ -741,6 +850,13 @@ _संजय कहते हैं—_ राजन्! वायुके व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those two mighty car-warriors shooting at each other keen shafts from desire of taking each other's life, became exceedingly beautiful to behold like two clouds pouring torrents of rain. Those two chastisers of foes, shooting gold-decked arrows, made the welkin look bright, O king, as if with blazing meteors.
+
+Shafts equipped with vulturine feathers, shot by those two heroes, looked like rows of excited cranes in the autumn sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताभ्यां मुक्ताः शरा राजन् गार्ध्रपत्राश्चकाशिरे।  
@@ -760,6 +876,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, Krishna and Dhananjaya, those chastisers of foes, engaged in battle with the Suta's son, thought the burthen too great for Bhima to bear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -807,6 +928,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As Karna and Bhima for baffling each other's shafts, shot these arrows at each other, many elephants and steeds and men deeply struck therewith, fell down deprived of life. And in consequence of those falling and fallen creatures deprived of life counting by thousands, a great carnage, O king, took place in the army of thy sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतद्भिः पतितैश्चान्यैर्गतासुभिरनेकशः ।  
@@ -827,6 +953,11 @@ _संजय कहते हैं—_ राजन्! वायुके व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And soon, O bull of Bharata's race, the field of battle became covered with the bodies of men and steeds and elephants deprived of life.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

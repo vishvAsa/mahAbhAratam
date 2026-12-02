@@ -29,6 +29,11 @@ title_full = "064 पाण्डवोंका हिमालयपर पह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'They then set out, with cheerful hearts, and accompanied by men and animals all of whom and which were equally cheerful. They filled the whole Earth with the loud clatter of their wheels.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते प्रययुर्हृष्टाः प्रहृष्टनरवाहनाः ।  
@@ -61,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their praises hymned by eulogists and Sutas and Magadhas and bards, and supported by their own army, they looked like so many Adityas adorned with their own rays.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्तूयमानाः स्तुतिभिः सूतमागधवन्दिभिः ।  
@@ -80,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With the white umbrella held over his head, king Yudhishthira shone with beauty like the lord of the stars on the night when he is at full. That foremost of men, the eldest son of Pandu, accepted, with due forms, the blessings and cheers of his gladdened subjects as he proceeded on his way. As regards the soldiers that followed the king, their confused murmurs seemed to fill the entire welkin. That host crossed many lakes and rivers and forests and pleasure gardens. They at last came upon the mountains. Arrived at that region where that wealth was buried, O king, the royal Yudhishthira fixed his camp with all his brothers and troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The region selected for the purpose, O chief of Bharata's race, was perfectly level and auspicious There the king pitched his camp, placing in his van such Brahmanas as were endued with penances and learning and self-restraint, as also his priest Agnivesya, O thou of Kuru's race, who was well-conversant with the Vedas and all their branches. Then the royal sons of Pandu, and the other kings (who accompanied that expedition), and the Brahmanas and priests well-skilled in sacrificial rites, having duly performed same propitiatory ceremonies, spread themselves all over that spot. Having duly placed the king and his ministers in the middle, the Brahmanas caused the camp to be pitched by laying out six roads and nine divisions. King Yudhishthira caused a separate encampment to be duly made for the infuriate elephants that accompanied his force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रे निवेशनं राजा पाण्डवः सह सैनिकैः।  
@@ -257,6 +277,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When everything was complete, he addressed the Brahmanas, saying, 'Ye foremost of Brahmanas, let that be done which you think should be done in view of the matter at hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् कार्ये द्विजश्रेष्ठा नक्षत्रे दिवसे शुभे ॥ ११ ॥  
@@ -316,6 +341,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, let an auspicious day and constellation be fixed for it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यैव नक्षत्रमहश्च पुण्यं  
@@ -339,6 +369,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let not a long time pass away over our heads as we wait in suspense here. Ye foremost of learned Brahmanas, having formed this resolution, let that be done which should be done after this.' Hearing these words of the king, the Brahmanas with those amongst them that were well-skilled in the performance of religious rites, became filled with gladness and desirous of doing what was agreeable to king Yudhishthira the just, said these words in reply, 'This very day is, an auspicious one with an auspicious constellation. We shall, therefore, strive to accomplish those high rites we propose.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +404,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We shall today, O king, live upon water alone. Do you all fast also today' Hearing those words of those foremost Brahmanas, the royal sons of Pandu passed that night, abstaining from all food, and lying confidently on beds of Kusa grass, like blazing fires in a sacrifice. And the night wore away as they listened to the discourses of the learned Brahmanas (on diverse subjects). When the cloudless morning came, those foremost of Brahmanas addressed the royal son of Dharma (saying as follows).' [^g14_14_64_1_n1] [^g14_14_64_1_n2]
+
+[^g14_14_64_1_n1]: Agnivesya was another name of Dhaumya.
+
+[^g14_14_64_1_n2]: Three roads running north to south, and three running cast to west and intersecting the former, are the six roads that are directed to be laid out in pitching encampments. Those give nine squares with two boundary lines at right angles with each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

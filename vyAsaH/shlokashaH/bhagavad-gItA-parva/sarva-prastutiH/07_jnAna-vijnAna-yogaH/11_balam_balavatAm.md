@@ -40,6 +40,11 @@ title = "11 बलम् बलवताम्"
 
 7.8 - 7.11 All these entities with their peculiar characteristic are born from Me alone. They depend on Me; inasmuch as they constitute My body, they exist in Me alone. Thus I alone exist while all of them are only My modes.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+And, of the strong, I am the strength, divorced from lust and love. And desire, unconflicting with virtue (dharma), I am, O Chief of Bhāratas!'
+</details>
 </details>
 
 </div>
@@ -126,6 +131,7 @@ bharatarsabha, O scion of the Bharata dynasty. Moreover,
 शास्त्राविरुद्धकामभूते मयितथाविधकामयुक्तानां भूतानां प्रोतत्वमित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 बलमिति। ओज इति। शरीरपाटवमित्यर्थः, इन्द्रियपाटवं वा, तदुभयं वा। असन्निकृष्टाः दूरस्थाः। रञ्जना आसक्तिः; सति बले स्त्र्यादिविषयेषु कामरागौ भवत इति तृष्णारागयोर्बलं कारणमित्युक्तम्। परमकारणं तु तयोरज्ञानमेव। 
@@ -137,6 +143,23 @@ bharatarsabha, O scion of the Bharata dynasty. Moreover,
 [^२_३७७]: विरुद्धास्ते वर्जनीयाः इति तात्पर्यम्। योगिन इति। ध्यानयोगिनः कर्मयोगिनश्चेत्यर्थः। 
 
 [[३७७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And of the energetic am I the energy devoid of passion and attachment; and in (all) beings I am the desire unopposed to dharma, O lord of the Bharatas.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+बलमिति । कामरागविवर्जितं कामः संनिकृष्टविषयापेक्षाप्रकृष्टप्रवृत्तिहेतुः, रागस्त्वप्राप्तविषयाशाप्रवृत्तिहेतुस्ताभ्यां विवर्जितम् । कामक्रोधादिवेगसमुत्पन्नं मानसमैन्द्रियकं च बलं यत्ततो भिन्नं शरीरमात्राश्रयं देहयात्रामात्रोपयोगि बलं तदहमस्मि । बलवतां देहशक्तिमताम् । बलात्मके मयि स्वकारणे ते प्रोताः सन्तो मदात्मना मयि तिष्ठन्ति । ननु ऽकाममय एवायं पुरुषःऽ इत्यादिना पुरुषव्यापारस्य सर्वस्यापि काममूलकत्वमेव श्रूयते दृश्यते च, कामरागाभावे पुंसो देहयात्रा वा स्वधर्मो वा कथं सेत्स्यतीत्याकाङ्क्षायामाह-धर्मेति । भूतेषु वर्णाश्रमिषु धर्माविरुद्धः । धर्मस्य शास्त्रीयस्याविरुद्धस्त्वविरोधी स्वस्याश्रमधर्मस्य साधको नतु बाधकः उत्पथहेतुश्च यः कामः सोऽहमस्मि । तेषु कामात्मनाहं तिष्ठामि । मयि कामात्मके स्वकारणे ते प्रोताः सन्तो मयि मदात्मना मृदि घटवत्तिष्ठन्ति नतु स्वरूपेण मत्तो भिद्यन्त इत्यर्थः । प्राणिनिष्ठबलस्य चेष्टाहेतोः कामस्य च चेतनधर्मत्वेनात्मप्रकाश्यत्वं द्रष्टव्यम् ।  
+मत्तः परतरमित्युपक्रम्य योऽर्थः संग्रहेण प्रतिपादितस्तमेवार्थं ऽरसोऽहमऽ इत्यादिना ऽकामोऽस्मि भरतर्षभऽ इत्यन्तेन ग्रन्थेन रसप्रभाद्यात्मना स्वस्य कारणत्वमपि चन्द्रादीनां कार्यत्वं कारणे रसादिरूपे स्वस्मिन् तेषां प्रोतत्वं कारणमात्रत्वं च प्रतिपाद्य तमेवोपक्रान्तमर्थमुपसंहर्तुमिदानीं सामान्येन सर्वेषां पदार्थानां स्वस्मादेव जगदेकबीजादुत्पत्तिमुत्पन्नानां स्वस्मिन्नेव स्वात्मनावस्थितिं च प्रतिपादयति--
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+बलमिति । हे भरतर्षभ ! बलवतां बलिष्ठानां बलं सत्त्वमहमस्मि । बलं कीदृशमिति तत्राह—कामेति अप्राप्तविषयकस्पृहा रजःकार्यं कामश्च कामितार्थे प्राप्ते ऽपि पुनरधिकस्पृहा तमःकार्यं रागश्च, ताभ्यां विवर्जितं शरीरस्थितिमात्रहेतुसामर्थ्यं सत्त्वकार्यं बलमहमस्मीत्यर्थः । बलस्वरूपे मयि बलवतां प्रोतत्त्वात् । तथाभूतेषु दारेषु यथोक्तकाले धर्मशास्त्राविरुद्धः पुत्रोत्पत्तिमात्रहेतुकः कामो ऽस्मि । यद्वा सर्वभूतेषु तत्तदाश्रमोक्तधर्मशास्त्राविरुद्धः शरीरस्थितिमात्रप्रयोजकाभिलाषः कामो ऽस्मि ।  
+स्वाधिष्ठेयप्रकृतेस्त्रिगुणात्मकत्वेन प्राणिनामपि त्रैविध्यात्तेषां कारणमहमेवेत्याह—
 </details>
 </details>
 
@@ -267,6 +290,27 @@ bharatarsabha, O scion of the Bharata dynasty. Moreover,
 तदुपजीवनेन स्थित्यभावः। कुत एतत् इत्यत आह **उक्तं चे**ति। न केवलं
 मुक्तविरोधादिति चार्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And I am the strength of the strong,—the strength which is destitute of Kâma and Râga; in beings I am the Kâma which is not opposed to Dharma, O the foremost of the Bharata race.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+नित्यपूर्णबलत्वात्तु १बलं कामविवर्जितम् ..  
+अराजसबलश्चैव स्थानेभ्योऽन्येष्वुयोजनात् .  
+एतादृशबलात्माऽसौ बलिनां बलदः स्वयम् ..  
+वेति पूर्णत्ववाजि स्यात्तद्रतेर्बलमुच्यते .  
+प्रायो हि कामिता अर्था धर्मं हन्युर्हरिः पुनः ..  
+न धर्महानिकृत् किन्तु कामितो धर्मवृद्धिकृत् .  
+धर्माविरुद्धकामोऽतो विष्णुर्भूतेषु संस्थितः ..  
+एवं स सर्वतश्चान्यः स्वतन्त्रश्चैव सर्वगः .  
+व्यवस्थयैव सर्वेषां सर्वदा सर्वदः प्रभुः .  
+ये चैव सात्त्विका भावा राजसास्तामसाश्च ये .  
+तत एव न चान्यस्मात्तदायत्तमिदं न सः ..  
+अन्यायत्तो .. १२ ..
+</details>
 </details>
 
 </div>
@@ -282,6 +326,12 @@ bharatarsabha, O scion of the Bharata dynasty. Moreover,
 <details><summary>शङ्करनारायणः</summary>
 
 7.10-11 Bijam etc. Balam etc. The seed : the subtle prime cause. The strength, free from desire and attachment : It is of the nature of vigour and is capable of supporting all that exist. Deire : the Will, which is nothing but Pure Consciousness and which is not opposed to any of the attributes (its objects) like pot, cloth etc. For, the Will, because it is the \[conscious\] energy of the Bhagavat, is immanent in all and nowhere is it opposed, eventhough it is being differentiated (i.e. the wills or desires are classified) on account of its attributes like pot, cloth etc., which are \[only\] accidental. Thus the wise, because they are devoted to this Will, are of the nature of Pure Consciousness. That has been said also in the Sivopanisad as - '\[A man of wisdom\] would concentrate his mind on the Will or \[Self\] Consciousness that arises'. (VB, 98) \[Here in this otation\] that arises means 'that has just risen but has not yet spread outside.' Ignoring this way of interpretation \[of the Gita passage\] some interpret it so as to bring out the idea 'He would enjoy the group of the three, not hindering mutually'. These (commentators) are ignorant of the customs (karma) sanctioned by the traditions; yet they interpret the secret about the Absolute ! No doubt they deserve \[our\] salutation.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+बलं बलवतां चाहं कामरागविवर्जितम् ।  
+धर्माविरुद्धो भूतेषु कामोऽस्मि भरतर्षभ ॥ ११ ॥
 </details>
 </details>
 
@@ -360,6 +410,18 @@ and in (all) beings, I am the desire unopposed to Dharma, O Arjuna.
 कामरागविवर्जितम् devoid of desire and attachment; धर्माविरुद्धः
 unopposed to Dharma; भूतेषु in beings; कामः desire; अस्मि am (I);
 भरतर्षभ O Lord of the Bharatas.Commentary Kama Desire for those objects that come in contact with the senses.Raga attachment for those objects that come in contact with the senses.I am that strength which is necessary for the bare sustenance of the body. I am not the strength which generates desire and attachment for sensual objects as in the case of worldlyminded persons. I am the desire which is in accordance with the teachings of the scriptures or the code prescribing the duties of life. I am the desire for moderate eating and drinking; etc.; which are,necessary for the sustenance of the body and which help one in the practice of Yoga.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am the strength of the strong, free from passion and attachment, and, O best of the Bharatas (Arjuna), I am that passion in people which is unopposed to one's duty (Dharma).
+</details>
+
+<details><summary>Telang</summary>
+
+I am also the strength, unaccompanied by fondness or desire, of the strong.
+
+And, O chief of the descendants of Bharata! I am love unopposed to piety among all beings. And all entities which are of the quality of goodness, and those which are of the quality of passion and of darkness, know that they are, indeed, all from me; I am not in them, but they are in me.
 </details>
 </details>
 

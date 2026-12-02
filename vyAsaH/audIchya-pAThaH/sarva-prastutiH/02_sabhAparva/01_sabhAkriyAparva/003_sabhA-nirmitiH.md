@@ -37,6 +37,11 @@ title_full = "003 मयासुरका भीमसेन और अर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said,--"Then Maya Danava addressed Arjuna, that foremost of successful warriors, saying,--'I now go with thy leave, but shall come back soon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीन्मयः पार्थमर्जुनं जयतां वरम्।  
@@ -86,6 +91,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the north of the Kailasa peak near the mountains of Mainaka, while the Danavas were engaged in a sacrifice on the banks of Vindu lake, I gathered a huge quantity of delightful and variegated vanda (a kind of rough materials) composed of jewels and gems. This was placed in the mansion of Vrishaparva ever devoted to truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरेण तु कैलासं मैनाकं पर्वतं प्रति।  
@@ -103,6 +113,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 भाण्डमिव भाण्डं मूलधनं विचित्ररङ्गोपादानद्रव्यं कृतं हिङ्‌गुलादिवन्निर्मितं मणिमयं मणिप्रचुरं येन। कृत्रिममयूरादीनां चन्द्रकलोचनादीनि क्रियन्ते ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उत्तरेण तु कैलासम् इत्यत्र कैलासमुत्तरेण मैनाकपर्वतं प्रति कैलासपर्वतमारभ्य मैनाकपर्वतपर्यन्तं आयतायां बिन्दुसरोवराख्यतीर्थस्याभिमुख्ये विद्यमानायां सभायां यद्भाण्डमासीत्, तद्गृह्येति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -112,6 +127,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If it be yet existing, I shall come back, O Bharata, with it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +152,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall then commence the construction of the delightful palace of the Pandavas, which is to be adorned with every kind of gems and celebrated all over the world. There is also, I think, O thou of the Kuru race, a fierce club placed in the lake Vindu by the King (of the Danavas) after slaughtering therewith all his foes in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +209,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besides being heavy and strong and variegated with golden knobs, it is capable of bearing great weight, and of slaying all foes, and is equal in strength unto an hundred thousand clubs. It is a fit weapon for Bhima, even as the Gandiva is for thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा वै शतसहस्रस्य सम्मिता शत्रुघातिनी।  
@@ -209,6 +239,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is also (in that lake) a large conch-shell called Devadatta of loud sound, that came from Varuna. I shall no doubt give all these to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वारुणश्च महाशङ्खो देवदत्तः सुघोषवान्।  
@@ -228,6 +263,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having spoken thus unto Partha, the Asura went away in a north-easterly direction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +294,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the north of Kailasa in the mountains of Mainaka, there is a huge peak of gems and jewels called Hiranya-sringa.
+
+Near that peak is a delightful lake of the name of Vindu. There, on its banks, previously dwelt king Bhagiratha for many years, desiring to behold the goddess Ganga, since called Bhagirathee after that king's name.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +334,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there, on its banks, O thou best of the Bharatas, Indra the illustrious lord of every created thing, performed one hundred great sacrifices. There, for the sake of beauty, though not according to the dictates of the ordinance, were placed sacrificial stakes made of gems and altars of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +374,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There, after performing those sacrifices, the thousand-eyed lord of Sachi became crowned with success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोभार्थं विहितास्तत्र न तु दृष्टान्ततः कृताः।  
@@ -353,6 +410,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There the fierce Mahadeva, the eternal lord of every creature, has taken up his abode after having created all the worlds and there he dwelleth, worshipped with reverence by thousands of spirits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र भूतपतिः सृष्ट्वा सर्वान् लोकान् सनातनः।  
@@ -378,6 +440,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There Nara and Narayana, Brahma and Yama and Sthanu the fifth, perform their sacrifices at the expiration of a thousand yugas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरनारायणौ ब्रह्मा यमः स्थाणुश्च पञ्चमः।  
@@ -397,6 +464,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, for the establishment of virtue and religion, Vasudeva, with pious devotion, performed his sacrifices extending for many, many long years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +494,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There were placed by Keshava thousands and tens of thousands of sacrificial stakes adorned with golden garlands and altars of great splendour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +526,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Going thither, O Bharata, Maya brought back the club and the conch-shell and the various crystalline articles that had belonged to king Vrishaparva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गत्वा स जग्राह गदां शङ्खं च भारत।  
@@ -473,6 +555,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the great Asura, Maya, having gone thither, possessed himself of the whole of the great wealth which was guarded by Yakshas and Rakshasas. Bringing them, the Asura constructed therewith a peerless palace, which was of great beauty and of celestial make, composed entirely of gems and precious stones, and celebrated throughout the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,6 +606,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He gave unto Bhimasena that best of clubs, and unto Arjuna the most excellent conch-shell at whose sound all creatures trembled in awe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदां च भीमसेनाय प्रवरां प्रददौ तदा।  
@@ -549,6 +641,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 उस शंखकी आवाज सुनकर समस्त प्राणी काँप उठते थे। महाराज! उस सभामें सुवर्णमय वृक्ष शोभा पाते थे॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यौवनाश्वेन मुचुकुन्देन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -559,6 +656,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the palace that Maya built consisted of columns of gold, and occupied, O monarch, an area of five thousand cubits. The palace, possessing an exceedingly beautiful form, like unto that of Agni or Suryya, or Soma, shone in great splendour, and by its brilliance seemed to darken even the bright rays of the sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +687,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with the effulgence it exhibited, which was a mixture of both celestial and terrestrial light, it looked as if it was on fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -645,6 +752,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like unto a mass of new clouds conspicuous in the sky, the palace rose up coming into view of all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तमद्रव्यसम्पन्ना रत्नप्राकारतोरणा ।  
@@ -660,6 +772,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 प्राकारः परिधिभित्तिः तोरणानि बहिर्द्वाराणि । प्राकारमालिनीत्यपि पाठः ॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अहं हि विश्वकर्मा वा इत्यत्र वै इति पदच्छेदः । विश्वानि समस्तानी कर्माणि दारुभिः क्रियमाणकर्माणि यस्य स इति योगेन मयोऽपि विश्वकर्मा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -669,6 +786,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the palace that the dexterous Maya built was so wide, delightful, and refreshing, and composed of such excellent materials, and furnished with such golden walls and archways, and adorned with so many varied pictures, and was withal so rich and well-built, that in beauty it far surpassed Sudharma of the Dasarha race, or the mansion of Brahma himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +816,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And eight thousand Rakshasas called Kinkaras, fierce, huge-bodied and endued with great strength, of red coppery eyes and arrowy ears, well-armed and capable of ranging through the air, used to guard and protect that palace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +867,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Within that palace Maya placed a peerless tank, and in that tank were lotuses with leaves of dark-coloured gems and stalks of bright jewels, and other flowers also of golden leaves. And aquatic fowls of various species sported on its bosom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां सभायां नलिनीं चकाराप्रतिमां मयः।  
@@ -755,6 +887,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 नलिनीं कमलवतीं सरसीं वैर्द्र्यैः इन्द्रनीलमणिमयैः पत्रैर्व्याप्तां मणिनालमयाम्बुजां मणिमयनालां कनकाम्बुजां च मयः शिल्पिनि दैत्यानां करमेऽश्वतरेऽपि च' इति विश्वः 'करभः कलमो वाष्टापदे' इति च विश्वः। मणिनालोज्ज्वलाम्बुजामिति पाठे तु मणिमयानि नालेषु विकस्वराणि अम्बुजानि यस्यां सा तथा । मणिमयनालेषु स्वच्छाम्बुजां वा ॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अभीषून् प्रति जग्राह इत्यत्र अभीषून् रथरज्जूः ।  
+यत्रेष्टं वासुदेवेन इत्यत्र वासुदेवेन नारायणेन । प्रतिपत्तये विश्वासाय ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -765,6 +903,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Itself variegated with full-blown lotuses and stocked with fishes and tortoises of golden hue, its bottom was without mud and its water transparent. There was a flight of crystal stairs leading from the banks to the edge of the water. The gentle breezes that swept along its bosom softly shook the flowers that studded it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -807,6 +950,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 मध्द्वानिलेन समुद्धूतां समुच्छलितबिन्दुम् । अत एव सर्वतः प्रसृतनलिनीपत्रेषु मुक्तातुल्यैर्जलबिन्दुभिः आचितां व्याप्ताम् । महामणिमयाः शिलापट्टाः दीर्घचतुरस्त्रपाषाणाः तैर्बद्धाः पर्यन्ते समीपे चतुर्दिक्षु वेदिकाः यस्यास्ताम् ॥३२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यथावेद्य इत्यत्र आवेद्येति पदच्छेदः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -816,6 +964,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The banks of that tank were overlaid with slabs of costly marble set with pearls. And beholding that tank thus adorned all around with jewels and precious stones, many kings that came there mistook it for land and fell into it with eyes open. Many tall trees of various kinds were planted all around the palace. Of green foliage and cool shade, and ever blossoming, they were all very charming to behold. Artificial woods were laid around, always emitting a delicious fragrance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -857,6 +1010,14 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 तां सभाम् अभित इति कर्मप्रवचनीययोगात् द्वितीया । तस्याः सभायाः समन्तत इत्यर्थः ॥३४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दशाकिष्कुसहस्राणि मापयामास सर्वत इत्यत्र ऽकिष्कुर्हस्ते वितस्तौ चऽ इत्युक्तत्वात् हस्तपरिमितो देशः किष्कुरित्युच्यते । दशसहस्रकिष्कुपर्यन्तं सभाकरणाय भूमिं मापयामास ऽमाङ् मानेऽ इति धातोः मानदण्डेन मानं कारयामासेत्यर्थः ।
+
+सह भ्रातृभिरच्युत इत्यत्र अच्युतः भक्त्यादिगुणैश्च्युतिरहितः । ॥ इति द्वितीयोऽध्यायः ॥  
+॥ अथ तृतीयोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -866,6 +1027,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there were many tanks also that were adorned with swans and Karandavas and Chakravakas (Brahminy ducks) in the grounds lying about the mansion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -891,6 +1057,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the breeze bearing the fragrance of lotuses growing in water and (of those growing on land) ministered unto the pleasure and happiness of the Pandavas. And Maya having constructed such a palatial hall within fourteen months, reported its completion unto Yudhishthira."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

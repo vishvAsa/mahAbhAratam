@@ -40,6 +40,11 @@ title = "08 आयुःसत्त्वबलारोग्यसुखप�
 
 17.8 To a man endowed with Sattva, foods preponderating in Sattva become dear. The foods preponderating in Sattva promote longevity. Again they promote intellectual alertness. 'Sattva', means internal organ, viz., knowledge which is the effect of the internal organ is here meant by the term Sattva. For the Sattva is the cause of growth of knowledge, as declared in: 'From Sattva arises knowledge' (14.17). Even as the food preponderant in Sattva is the cause of the growth of knowledge, likewise, they promote strength and health; they also promote pleasure and happiness. As the time of assimilation they, by themselves, promote happiness, viz, by the performance of actions which cause happiness. They are sweet, viz., abundant in sweet juices. They are mixed with oil, viz., wholly oily. They are substantial, viz., they originate substantial effects. They are agreeable viz., they appear to the eye in beautiful forms. Food of this kind, full of Sattva-guna, is dear to the person characterised by Sattva.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Dear to Sātvika-men is food promoting life, mind, strength, health, comfort and relish; tasteful, oleaginous, substantial and cordial.'
+</details>
 </details>
 
 </div>
@@ -118,6 +123,7 @@ liking; are sattvika-priyah, dear to one endowed with sattva.
 सात्त्विका ज्ञेयाः सात्त्विकत्वमभिलषद्भिश्चैत आदेया इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 आयुरिति। आयुः शरीरे प्राणवायुसञ्चारः। सत्त्वं गुणविशेषः। बलं शरीरेन्द्रियपाटवम्। आरोग्यमरोगता। विशेषेण वर्धयन्तीति विवर्धनाः। रसोपेता इति। न तु नीरसा इत्यर्थः। 
@@ -127,6 +133,22 @@ liking; are sattvika-priyah, dear to one endowed with sattva.
 ‘मधुररसोपेताः’ इति रामानुजः। तदयुक्तम् , केवलमधुररसाहारस्यापि रोगादिहेतुत्वात्। 
 
 स्नेहो द्रवः। चिरकालं स्थातुं शीलं येषां ते चिरकालस्थायिनः। क्वेत्यत आह— देह इति। रक्तमांसादिरूपेणेति भावः। ‘स्थिरपरिणामाः’ इति रामानुजार्थस्तु लाक्षणिकत्वादुपेक्ष्यः॥८॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The foods which increase life, energy, strength, health, joy and cheerfulness, which are savoury and oleaginous, substantial and agreeable, are dear to the Sâttvic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+आयुरिति । आयुषो ज्योर्ग्जीवनस्य सत्त्वस्यान्तःकरणस्य तत्स्फूर्तेर्बलस्य देहेन्द्रियशक्तेरारोग्यस्य रोगानुदयस्य सुखस्य संतोषस्य प्रीतेश्चक्षुःप्रीतेर्विवर्धनाः वर्धकाः रस्याः रसोपेता मधुराः स्निग्धाः स्नेहयुक्ताः स्थिराः सारवत्तराः हृद्या मनोरमा आहाराः सात्त्विकप्रियाः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+आयुरिति । आयुर्जीवनम् , सत्त्वमुत्साहः, बलं सामर्थ्यम् , आरोग्यं रोगराहित्यम् , सुखं चित्तस्वास्थ्यम् , प्रीतिः परमो हर्षः, आयुश्च सत्त्वं च बलं चारोग्यं च सुखं च प्रीतिश्च तासामायुःसत्त्वबलारोग्यसुखप्रीतीनां विवर्धनाः, ते च रसोपेता रस्रयाः, स्नेहवन्तः स्निग्धाः, देहे चिरकालस्थायिनः स्थिराः, आस्वादनमात्रेण हृदयप्रिया हृद्याः, एवंभूता आहाराः सात्त्विकप्रकृतिविशिष्टपुरुषप्रियाः सात्त्विकैरेव भोज्या इत्यर्थः ।  
+राजसाद्यमाहारविशेषं दर्शयति—
 </details>
 </details>
 
@@ -151,6 +173,19 @@ liking; are sattvika-priyah, dear to one endowed with sattva.
 चस्त्वर्थः। प्रसिद्धं स्थैर्यं व्यावर्तयति। तदैवाचिरकाल एव पक्वा
 निर्वृत्तपाकाश्चिरकालं देहे गुणप्रदा इत्यर्थः। असम्भवपरिहाराय तानुदाहरति
 **तथा ही**ति।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The foods which promote vitality, good-nature (purity of mind), strength, health, happiness, and pleasure,—foods which are delicious, soft, substantial, and agreeable, are dear to Sâtvikâs.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+स्थराः स्थिरगुणाः घृतादयः . कट्वादीनामप्यारोग्यरसाद्यर्थत्वेन सात्त्विकत्वमेव . रस्यादीनामपि राजसत्त्वमनारोग्यादिहेतुत्वे . "दुःख शोकामयप्रदाः" इत्युक्तेः . सत्त्वं साधुभावः . भवति हि सोऽपि शुच्यन्नात् .  
+"हृद्यं पश्चान्मनोहारि प्रियं तत्कालसौख्यदम् .  
+सुखं तु दीर्घसुखदं रस्यमभ्याससौख्यदम् .."  
+इति शब्दनिर्णये .. ८ ..
 </details>
 </details>
 
@@ -262,6 +297,16 @@ oleaginous; स्थिराः substantial; हृद्याः agreeable; 
 सात्त्विकप्रियाः are dear to Sattvic (pure).Commentary Pure food increases the vitality and strength of those who eat it. It augments the energy of the mind also.Sattva Cheerfulness purity inner; moral and spiritual strength and courage that keep the mind steady even in great distress.Bala Strength absence of fatigue even in doing difficult work.Priti Absence of retching good appetite.Rasyah Sweet and juicy.Sthirah Substantial which can last long in the body vitalising but not difficult to digest.Hridyah The mere sight of the food is very pleasing to the mind and it is free from odour of smoke or burnt condition.Sattvic food produces cheerfulness; serenity and mental clarity and helps the aspirants to enter into deep meditation and maintain mental poise and nervous eilibrium. It supplies the maximum energy to the body and the mind. It is very easily assimilated and absorbed.A Sattvic man relishes juicy food and other foods which are attractive in form; soft to touch and pleasant to taste; which are small in bulk but great in nourishment like the words from the lips of a spiritual preceptor. Sattvic food is highly conducive to health.Eat that food which will develop Sattva in you. Milk; butter; fresh; ripe fruits;
 almonds; green Dal; barley; Parwal; Torai; Karela; plantains; etc.; are Sattvic. Abandon fish; meat; liors; eggs; etc.; ruthlessly if you want to increase Sattva and attain Selfrealisation. The mind is formed of the subtle portion of the food. जैसा अन्न वैसा मन As is the food so is the mind says a Hindi proverb. If you take Sattvic food; the mind also will be Sattvic. The seven elements (Dhatus) of the body (Chyle; blood;
 flesh; fat; bone; marrow and semen) are formed out of food.Ideas or concepts are generated in the mind corresponding to these seven elements. As is the constitution of these elements; so is the constitution of the mind. Just as water is rendered hot when the pot that contains it is placed over the fire; so also the nature and constitution of the mind is according to the nature and constitution of the food or the seven elements.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The foods that augment life, energy, strength, health, happiness and joy, and which are savoury, oleaginous, nourishing and agreeable, are liked by the Sāttvika.
+</details>
+
+<details><summary>Telang</summary>
+
+The kinds of food which increase life, energy, strength, health, comfort, and relish, which are savoury, oleaginous, full of nutrition, and agreeable, are liked by the good.
 </details>
 </details>
 

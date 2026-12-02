@@ -29,6 +29,11 @@ title_full = "172 कृतघ्न गौतमद्वारा मित्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'There, under that banian, for the protection of his guest, the prince of birds had kindled and kept up a fire with high and blazing flames. On one side of the fire, the bird slept trustfully.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तत्र महार्चिष्माननलो वातसारथिः।  
@@ -55,6 +60,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ungrateful and wicked-souled wretch prepared to slay his sleeping host. With the aid of that blazing fire he killed the trustful bird, and having despatched him, became filled with delight, never thinking there was sin in what he did.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +127,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Peeling off the feathers and the down, he roasted the flesh on that fire. Then taking it up with the gold he had brought, the Brahmana Red quickly from that spot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (ततो दाक्षायणीपुत्रं नागतं तं तु भारत।  
@@ -136,6 +151,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The next day, the Rakshasa king, Virupaksha, addressing his son, said, 'Alas, O son, I do not behold Rajadharman, that best of birds, today. Every morning he repairs to the regions of Brahman for adoring the Grandsire. While returning, he never goes home without paying me a visit. These two mornings and two nights have passed away without his having come to my abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +182,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My mind, therefore, is not in peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +228,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let my friend be enquired after.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वाध्यायेन वियुक्तो हि ब्रह्मवर्चसवर्जितः।  
@@ -227,6 +257,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Gautama, who came here, is without Vedic studies and destitute of Brahmanic splendour. He has found his way to the abode of my friend.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +290,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I greatly fear, that worst of Brahmanas has slain Rajadharman. Of evil practices and wicked understanding, I read him through by the signs he showed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गौतमः स गतस्तत्र तेनोद्विग्नं मनो मम।  
@@ -282,6 +322,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without compassion, of cruel and grim visage, and wicked, that vilest of men is like a robber. That Gautama has gone to the abode of my friend. For this reason, my heart has become extremely anxious. O son, proceeding hence with great speed to the abode of Rajadharman, ascertain whether that pure-souled bird is still alive.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तस्त्वरितो रक्षोभिः सहितो ययौ ॥ ११ ॥  
@@ -307,6 +352,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not tarry.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +389,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by his sire, the prince, accompanied by other Rakshasas, proceeded with great speed. Arrived at the foot of that banian, he saw the remains of Rajadharman. Weeping with grief, the son of the intelligent king of the Rakshasas, ran with great speed and to the utmost of his power, for seizing Gautama. The Rakshasas had not to go far when they succeeded in catching the Brahmana and discovering the body of Rajadharman destitute of wings, bones, and feet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽविदूरे जगृहुर्गौतमं राक्षसास्तदा ॥ १३ ॥  
@@ -365,6 +420,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking the captive with them, the Rakshasas returned with great speed to Meruvraja, and showed the king the mutilated body of Rajadharman, and that ungrateful and singing wretch, viz., Gautama. Beholding the remains of his friend the king, with his counsellors and priest, began to weep aloud.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +483,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, loud was the voice of lamentation that was heard in his abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीन्नृपः पुत्रं पापोऽयं वध्यतामिति ॥ १७ ॥  
@@ -449,6 +514,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The entire city of the Rakshasa king, men, women, and children, became plunged in woe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापाचारः पापकर्मा पापात्मा पापसाधनः ॥ १८ ॥  
@@ -474,6 +544,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king then addressed his son saying, 'Let this sinful wretch be slain. Let these Rakshasas here feast merrily on his flesh. Of sinful deeds, of sinful habits, of sinful soul, and inured to sin, this wretch, I think, should be slain by you.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +577,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the Rakshasa king, many Rakshasas of terrible prowess expressed their unwillingness to eat the flesh of that sinner. Indeed, those wanderers of the night, addressing their king, said, 'Let this vilest of men be given away to the robbers.' Bending their heads to their king, they told him so, adding, 'It behoveth thee not to give us this sinful wretch for our food.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +613,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king said unto them, 'Let it be so! Let this ungrateful wight be given to the robbers then without delay.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति तानाह राक्षसेन्द्रो निशाचरान् ॥ २२ ॥  
@@ -559,6 +644,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by him, the Rakshasas armed with lances and battle-axes, hacked that vile wretch into pieces and gave them away to the robbers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ता राक्षसास्तेन शूलपट्टिशपाणयः ॥ २३ ॥  
@@ -584,6 +674,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It so happened, however, that the very robbers refused to eat the flesh of that vile man.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -612,6 +707,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though cannibals, O monarch, they would not eat an ungrateful person. For one that slays a Brahmana, for one that drinks alcohol, for one that steals, for one that has fallen away from a vow, there is expiation, O king. But there is no expiation for an ungrateful person. That cruel and vile man who injures a friend and becomes ungrateful, is not eaten by the very cannibals nor by the worms that feed on carrion.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मघ्ने च सुरापे च चौरे भग्नव्रते तथा।  
@@ -631,6 +731,13 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+[^g12_12_172_1_n1]
+
+[^g12_12_172_1_n1]: Agni or fire is a deity that is said to have Vayu (the wind-god) for his charioteer. The custom, to this day, with all travellers in India is to kindle a large fire when they have to pass the night in woods and forests or uninhabited places. Such fires always succeed in scaring off wild beasts. In fact, even tigers, raging with hunger, do not approach the place where a blazing fire is kept up.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

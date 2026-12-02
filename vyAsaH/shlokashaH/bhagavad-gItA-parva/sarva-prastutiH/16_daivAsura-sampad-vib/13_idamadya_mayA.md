@@ -40,6 +40,11 @@ title = "13 इदमद्य मया"
 
 16.13 This land, sons etc., have I gained solely by my ability and not by the help of any higher force. I shall attain this desire also myself and not by good fortune or any other means. This wealth, gained solely by my ability, is with me. And this also shall be mine through my own ability.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+(Say they): "By me has this to-day been gained; I shall gain this heart-desire; this money I have, and again it, will I earn."
+</details>
 </details>
 
 </div>
@@ -98,9 +103,26 @@ famous.
 नरकेऽशुचावित्यग्रिमेणान्वयः।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 इदमिति। आसुरा जनाः - अद्य मयेदं लब्धम् , इमं मनोरथं प्राप्स्ये, इदं धनमस्ति, पुनरिदं धनं मे भविष्यति, असौ शत्रुर्मया हतः, अपरानपि शत्रून् हनिष्ये च, अहमीश्वरः, अहं भोगी, अहं सिद्धः, बलवान् सुखी च भवामीति शेषः। अहमाड्योऽभिजनवां- श्चास्मि। मया सदृशोऽन्यः कोऽस्ति? अहं यक्ष्ये, दास्यामि, मोदिष्य इत्यज्ञानविमोहिताः अनेकचित्तविभ्रान्ताः मोहजालसमावृताः कामभोगेषु प्रसक्ताश्च सन्तः, अशुचौ नरके पतन्तीति श्लोकचतुष्टयान्वयः। प्राप्स्ये प्राप्स्यामि। भविष्यतीति भविष्यदर्थनिर्देशादाह— आगामिनि संवत्सर इति। तदन्तर्गतं भावमाह— तेनेति। विख्यातः प्रसिद्धो, लोक इति शेषः॥१३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+This to-day has been gained by me; this desire I shall attain; this is mine, and this wealth also shall be mine in future.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इदमिति त्रिभिः । स्पष्टार्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इदमिति । अद्येदं द्रव्यं मया लब्धं मनस्तुष्टिकरं मनोरथमिदं प्राप्स्ये । मद्रिपूणां यदिदं धनमस्ति तदिदमपि मे मम पुनरागामिवर्षे भविष्यति । अत ऊर्ध्वमहं धनी स्यामित्यर्थः ।  
+निःसपत्नं मनोरज्यं करोतीत्याह—
 </details>
 </details>
 
@@ -117,6 +139,11 @@ famous.
 <details><summary>जयतीर्थः</summary>
 
 ॥16.13॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+"To-day I have gained this and this wish I shall achieve (to-morrow); this I have got and this too shall be my wealth (my possession);
 </details>
 </details>
 
@@ -207,6 +234,11 @@ this; प्राप्स्ये (I) shall obtain; मनोरथम् des
 इदम् this; अपि also; मे to me; भविष्यति shall be; पुनः again; धनम्
 wealth.Commentary I will be able to acire all that the world possesses.
 Then I will be the lord of all wealth. No one will be eal to me on the surface of this earth.In future Next year this wealth also shall be mine. I will be known to the world as a man of immense wealth. People will address me as my lord.These demons (who think like this) become selfconceited on account of their wealth. Their heads are swollen with pride. They regard everyone else as worthless as straw. Pride of wealth destroyes their power of discrimination. They strive for happiness but they never obtain it. They are entangled in the meshes of Maya. They are wedded to sin and misry here and hereafter.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"This has been gained to-day by me; this desire I shall obtain; this wealth is mine, and this other too will be mine.
 </details>
 </details>
 

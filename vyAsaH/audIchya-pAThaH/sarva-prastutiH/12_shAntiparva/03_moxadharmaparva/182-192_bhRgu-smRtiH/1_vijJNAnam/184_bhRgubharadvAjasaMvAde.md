@@ -36,6 +36,11 @@ Bharadvāja asked:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bharadwaja said, 'When the high-souled Brahman has created thousands of creatures, why is it that only these five elements which he created first, which pervade all the universe and which are great creatures, have come to have the name of creatures applied to them exclusively?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त एते धातवः पञ्च ब्रह्मा यानसृजत् पुरा।  
@@ -69,6 +74,15 @@ and are known as the Mahābhūtas.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+[^g12_12_184_1_n1]
+
+[^g12_12_184_1_n1]: All created things are called Bhutas, but the five principal elements, viz., fire, air, earth, water, and space, are especially called Bhutas or Mahabhutas.
+
+"Bhrigu said, 'All things that belong to the category of the Infinite or the Vast receive the appellation of Great.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +132,11 @@ Bhṛgu said:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this reason that these five elements have come to be called Great creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमितानां महाशब्दो यान्ति भूतानि सम्भवम्।  
@@ -149,6 +168,11 @@ Those elements which are further undefinable are known as “Mahā”, hence the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Activity is wind. The sound that is heard is space. The heat that is within it is fire. The liquid juices occurring in it are water. The solidified matter, viz., flesh and bones, are earth. The bodies (of living creatures) are thus made of the five (primeval) elements. All mobile and immobile objects are made of these five elements. The five senses also of living creatures partake of the five elements.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +248,13 @@ Bharadvāja asked:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The ear partakes of the properties of space, the nose of earth; the tongue of water; touch of wind; and the eyes of light (of fire).'
+
+"Bharadwaja said, 'If all mobile and immobile objects be composed of these five elements, why is it that in all immobile objects those elements are not visible? Trees do not appear to have any heat. They do not seem to have any motion. They are again made up of dense particles. The five elements are not noticeable in them. Trees do not hear: they do not see; they are not capable of the perceptions of scent or taste.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चभिर्यदि भूतैस्तु युक्ताः स्थावरजङ्गमाः।  
@@ -288,6 +319,11 @@ The trees have no heat and they do not seem to have [their own] motion or solid 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They have not also the perception of touch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शृण्वन्ति न पश्यन्ति न गन्धरसवेदिनः।  
@@ -317,6 +353,11 @@ So how can they sense the 5 Bhūtas.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How then can they be regarded as composed of the five (primeval) elements?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +428,11 @@ Without doubt the plants have space and solidity contained within them. It is du
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seems to me that in consequence of the absence of any liquid material in them, of any heat, of any earth, of any wind, and of any empty space, trees cannot be regarded as compounds of the five (primeval) elements.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊष्मतो म्लायते पर्णं त्वक् फलं पुष्पमेव च।  
@@ -425,6 +471,11 @@ They heat within them hence the leaf, bark, fruit and flowers ripen. They sicken
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhrigu said, 'Without doubt, though possessed of density, trees have space within them. The putting forth of flowers and fruits is always taking place in them. They have heat within them in consequence of which leaf, bark, fruit, and flower, are seen to droop. They sicken and dry up.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाय्वग्न्यशनिनिर्घोषैः फलं पुष्पं विशीर्यते।  
@@ -451,6 +502,11 @@ Under the sounds of wind, fire and thunder, fruits fall off and flowers close. T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That shows they have perception of touch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +535,11 @@ The creepers winds on trees moving all around. One cannot sense path without see
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through sound of wind and fire and thunder, their fruits and flowers drop down. Sound is perceived through the ear. Trees have, therefore, ears and do hear. A creeper winds round a tree and goes about all its sides. A blind thing cannot find its way. For this reason it is evident that trees have vision. Then again trees recover vigour and put forth flowers in consequence of odours, good and bad, of the sacred perfume of diverse kinds of dhupas. It is plain that trees have scent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यापुण्यैस्तथा गन्धैर्धूपैश्च विविधैरपि ।  
@@ -506,6 +567,11 @@ They have diverse smells, good and bad, and perfumes. They sense these scents to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They drink water by their roots. They catch diseases of diverse kinds. Those diseases again are cured by different operations. From this it is evident that trees have perceptions of taste. As one can suck up water through a bent lotus-stalk, trees also, with the aid of the wind, drink through their roots. They are susceptible of pleasure and pain, and grow when cut or lopped off. From these circumstances I see that trees have life. They are not inanimate. Fire and wind cause the water thus sucked up to be digested.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पादैः सलिलपानाच्च व्याधीनां चापि दर्शनात्।  
@@ -532,6 +598,11 @@ With their roots [plants] drink water and they are also seen to acquire diseases
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+According, again, to the quantity of the water taken up, the tree advances in growth and becomes humid.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -591,6 +662,13 @@ They are affected by pleasures and pains and regenerate when cut up. Hence, I co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the bodies of all mobile things the five elements occur.
+
+In each the proportions are different.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -653,6 +731,11 @@ and are responsible for the activities of their bodies.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is in consequence of these five elements that mobile objects can move their bodies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वक् च मांसं तथास्थीनि मज्जा स्नायुश्च पञ्चमम्।  
@@ -662,6 +745,11 @@ and are responsible for the activities of their bodies.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 शरीरमें त्वचा, मांस, हड्डी, मज्जा और स्नायु—इन पाँच वस्तुओंका समुदाय पृथ्वीमय है॥२०॥
+</details>
+
+<details><summary>Ganguli</summary>
+
+Skin, flesh, bones, marrow, and arteries and veins, that exist together in the body are made of earth. Energy, wrath, eyes, internal heat, and that other heat which digest the food that is taken, these five, constitute the fire that occurs in all embodied creatures. The ears, nostrils, mouth, heart, and stomach, these five, constitute the element of space that occurs in the bodies of living creatures.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -685,6 +773,11 @@ Integument, muscles, skeleton, marrow, sinews, these five combine together in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Phlegm, bile, sweat, fat, blood, are the five kinds of water that occur in mobile bodies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -756,6 +849,11 @@ Hearing and smelling organs, mouth, heart and the gut comprise the 5 representat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through the breath called Prana a living creature is enabled to move.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्लेष्मा पित्तमथ स्वेदो वसा शोणितमेव च।  
@@ -786,6 +884,11 @@ Lymph, digestive secretions, excretory secretions, fats and blood are the five d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through that called Vyana, they put forth strength for action. That called Apana moves downwards. That called Samana resides within the heart. Through that called Udana one eructates and is enabled to speak in consequence of its piercing through (the lungs, the throat, and the mouth). These are the five kinds of wind that cause an embodied creature to live and move.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -833,6 +936,11 @@ Udāna erupts upwards and causes speech. These are the 5 winds that drive metabo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The properties of scent an embodied creature knows through the earth-element in him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमेर्गन्धगुणान् वेत्ति रसं चाद्भ्यः शरीरवान्।  
@@ -870,6 +978,13 @@ An animal sense scents with solid element, tastes with the liquid element, light
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From the water-element he perceives taste. From the fire-element represented by the eyes, he perceives forms, and from the wind-element he obtains the perception of touch. Scent, touch, taste, vision, and sound, are regarded as the (general) properties of every mobile and immobile object. I shall first speak of the several kinds of scent.
+
+They are agreeable, disagreeable, sweet, pungent, far-going, varied, dry, indifferent. All these nine kinds of scent are founded upon the earth-element. Light is seen by the eyes and touch through the wind-element. Sound, touch, vision and taste are the properties of water. I shall speak (in detail) now of the perception of taste. Listen to me. High-souled Rishis have spoken of diverse kinds of taste. They are sweet, saltish, bitter, astringent, sour, and pungent. These are the six kinds of taste appertaining to the water-element. Light contributes to the vision of form. Form is of diverse kinds. Short, tall, thick, four-cornered, round, white, black, red, blue, yellow, reddish, hard, bright, smooth, oily, soft, and terrible. These are the sixteen different kinds of form which constitute the property of light or vision.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -953,6 +1068,11 @@ There are also [smells] like “far-reaching”, “complex”, “moist”, “
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The property of the wind-element is touch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्योतिः पश्यति चक्षुर्भ्यां स्पर्शं वेत्ति च वायुना ॥ २९ ॥  
@@ -997,6 +1117,11 @@ There are also [smells] like “far-reaching”, “complex”, “moist”, “
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Touch is of various kinds: warm, cold, agreeable.. disagreeable, indifferent, burning, mild, soft, light, and heavy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1074,6 +1199,11 @@ Form is sensed via light and forms are known to be of many types.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both sound and touch are the two properties of the wind-element. These are the eleven properties that appertain to the wind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1173,6 +1303,11 @@ Both sound and touch are the known to be two properties of the gaseous element.T
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Space has only one property. It is called sound. I shall now tell thee the different kinds of sound.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उष्णः शीतः सुखो दुःखः स्निग्धो विशद एव च॥३६॥  
@@ -1221,6 +1356,13 @@ Hard, soft, agreeable, disagreeable, smooth, rough, hot, cool, pleasurable, pain
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are the seven original notes called Shadja, Rishabha, Gandhara, Mahdhyama, Panchama, Dhaivata and Nishada. These are the seven kinds of the property that appertains to space.
+
+Sound inheres like the Supreme Being in all space though attached especially to drums and other instruments. Whatever sound is heard from drums small and large, and conchs, and clouds, and cars, and animate and inanimate creatures, are all included in these seven kinds of sound already enumerated. Thus sound, which is the property of space, is of various kinds. The learned have said sound to be born of space. When raised by the different kinds of touch, which is the property of the wind, it may be heard. It cannot however, be heard, when the different kinds of touch are inceptive. The elements, mingling with their counterparts in the body, increase and grow. Water, fire, wind are always awake in the bodies of living creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1317,6 +1459,11 @@ Whatever sound is heard from a mṛdaṅga (drum), bherī (pipe), conch, thunder
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are the roots of the body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधाकारः शब्द आकाशसम्भवः।  
@@ -1376,6 +1523,11 @@ The element combining with the other elements [in the body] constantly grow the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Pervading the five life-breaths (already mentioned) they reside in the body.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

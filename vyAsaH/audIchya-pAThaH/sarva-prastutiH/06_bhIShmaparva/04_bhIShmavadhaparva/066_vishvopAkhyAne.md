@@ -54,6 +54,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Then that illustrious Deity, the Lord of the worlds, replied unto Brahma in a soft deep voice, saying,--'Through Yoga, O sire, all that is wished by thee is known to me. It will be even as thou wishest,--And saying this, he disappeared then and there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितं तात योगासे सर्वमेतत् तवेप्सितम्।  
@@ -79,6 +84,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the gods, Rishis, and Gandharvas, filled with great wonder and curiosity all asked the Grandsire, saying,--'Who is that one, O Lord, that was worshipped by thy illustrious self with such humility and praised in such high words?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +130,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We desire to hear,--Thus addressed, the illustrious Grandsire replied unto all the Gods, the regenerate Rishis, and the Gandharvas, in sweet words saying,--He who is called TAT, He who is Supreme, He who is existent at present and who will be for all time, He who is the highest Self, He who is the Soul of beings, and who is the great Lord, I was talking even with His ever-cheerful self, ye bulls among gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु भगवान् प्रत्युवाच पितामहः।  
@@ -143,6 +158,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Lord of the Universe was solicited by me, for the good of the Universe, to take his birth among mankind in the family of Vasudeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +197,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I said unto him,--For the slaughter of the Asuras take thy birth in the world of men!--Those Daityas and Rakshasas, of fierce form and great strength, that were slain in battle, have been born among men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +249,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the illustrious and mighty Lord, taking birth in the human womb, will live on the Earth, accompanied by Nara. Those ancient and best of Rishis, viz., Nara and Narayana, are incapable of defeat in battle by even all the celestials united together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरनारायणौ यौ तौ पुराणावृषिसत्तमौ।  
@@ -244,6 +274,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of immeasurable effulgence, those Rishis viz., Nara and Narayana, when born together in the world of men, will not be known (as such) by fools.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजेयौ समरे यत्तौ सहितैरमरैरपि।  
@@ -263,6 +298,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, from whose Self, I, Brahman, the Lord of the whole Universe, have sprung that Vasudeva, that Supreme God of all the worlds, is worthy of your adoration. Endued with great energy, and bearing the conch, the discus, and the mace, he should never be disregarded as a man, ye best of deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +345,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is the Supreme Mystery, the Supreme refuge, the Supreme Brahma, and the Supreme glory. He is without decay, Unmanifest, and Eternal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् परमकं गुह्यमेतत् परमकं पदम्।  
@@ -332,6 +377,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He it is who hath been sung as Purusha, though none can comprehend him. The divine Artificer hath sung of him as the Supreme Energy, the Supreme Felicity, and the Supreme Truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +412,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, the Lord Vasudeva of immeasurable prowess should never be disregarded as a man by all the Asuras and the gods with Indra at their head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सेन्द्रैः सुरैः सर्वैर्लोकैश्चामितविक्रमः।  
@@ -381,6 +436,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That person of foolish understanding is called a wretch, who, from disregard, speaketh of Hrishikesa as only a man.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +462,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+People speak of him as one labouring under darkness who disregardeth Vasudeva, that Yogin of illustrious soul, for his entering into a human form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगिनं तं महात्मानं प्रविष्टं मानुषीं तनुम्।  
@@ -421,6 +486,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+People speak of him as one labouring under darkness who knoweth not that Divine personage, that Soul of the mobile and the immobile creation, that one bearing the auspicious wheel (on his breast), that one of dazzling effulgence, that one from whose navel hath sprung the (primeval) lotus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +518,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who disregardeth that wearer of the diadem and the Kaustuva gem, that dispeller of fears of his friends, that high-souled one, sinketh in thick darkness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किरीटकौस्तुभधरं मित्राणामभयंकरम् ।  
@@ -467,6 +542,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having known all these truths duly, that Lord of the worlds, viz., Vasudeva, should be adored by every one, ye best of gods.'--
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +579,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued,--Having said these words unto those gods and Rishis in days of yore, the illustrious Grandsire, dismissing them all, repaired to his own abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा स भगवान् देवान् सर्षिगणान् पुरा।  
@@ -518,6 +603,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the gods and the Gandharvas, and the Munis and the Apsaras also, having listened to those words spoken by Brahman, were filled with delight and repaired to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +629,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this was heard by me, O sire, from Rishis of cultured soul talking in their assembly, of Vasudeva, that ancient one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुतं मया तात ऋषीणां भावितात्मनाम्।  
@@ -558,6 +653,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And O thou that art well-versed in scriptures, I heard this from Rama, the son of Jamadagni, and Markandeya of great wisdom, and Vyasa and Narada also.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +685,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having learnt all this and heard of the illustrious Vasudeva as the Eternal Lord, the Supreme God of all the worlds, and the great Master, from whom hath sprung Brahman himself, the Father of the Universe, why should not that Vasudeva be adored and worshipped by men? Forbidden wert thou before, O sire, by sages of cultured souls, (who said unto thee)--Never go to war with that Vasudeva armed with bow as also with the Pandavas,--This, from folly, thou couldst not apprehend.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +740,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I regard thee therefore, as a wicked Rakshsa. Thou art, besides, enveloped in darkness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वारितोऽसि मया तात मुनिभिर्वेदपारगैः।  
@@ -664,6 +774,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for this that thou hatest Govinda and Dhananjaya the son of Pandu, for who else among men would hate the divine Nara and Narayana? It is for this, O king, that I say unto thee that this one is Eternal and Unfading, pervading the whole Universe, Unchanging, the Ruler, Creator and Upholder of all, and the truly Existent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -705,6 +820,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He it is who upholdeth the three worlds. He is the Supreme Lord of all mobile and immobile creatures, and He is the great Master, He is warrior, He is Victory, He is Victor, and He is the Lord of all nature. O king, He is full of goodness and divested of all the qualities of Darkness and Passion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो धारयति लोकांस्त्रींश्चराचरगुरुः प्रभुः।  
@@ -745,6 +865,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There, where Krishna is, there righteousness is; and there is victory where righteousness is. It is by the Yoga of his Supreme Excellence, and the Yoga of his Self, that the sons of Pandu, O king, are supported. Victory, therefore, will surely be theirs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य माहात्म्ययोगेन योगेनात्ममयेन च।  
@@ -764,6 +889,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He it is that always imparteth to the Pandavas and understanding endued with righteousness, and strength in battle; and He it is that always protecteth them from danger. He is the Eternal God, pervading all beings, and ever blessed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -785,6 +915,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, of whom thou hadst asked me, is known by the name of Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एष शाश्वतो देवः सर्वगुह्यमयः शिवः।  
@@ -804,6 +939,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He it is whom Brahmanas and Kshatriyas and Vaisyas and Sudras, having distinctive features of their own, humbly serve and worship with restrained hearts and performing their own duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -830,6 +970,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He it is who, towards the close of the Dwapara Yuga and the beginning of the Kali Yuga, is sung of with Sankarshana, by believers with devotion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -864,6 +1009,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is that Vasudeva that createth, Yuga after Yuga, the worlds of the gods and the mortals, all cities girt by the sea, and the region of human habitation.--"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

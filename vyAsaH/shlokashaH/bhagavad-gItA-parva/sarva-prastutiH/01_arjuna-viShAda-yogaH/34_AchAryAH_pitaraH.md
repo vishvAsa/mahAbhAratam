@@ -40,6 +40,11 @@ title = "34 आचार्याः पितरः"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Preceptors and sires, sires' sons and sires' sires, maternal uncles and fathers-in-law, grandsons and brothers-in-law, and others likewise, (our) cognati.
+</details>
 </details>
 
 </div>
@@ -97,9 +102,16 @@ starts from 2.10.
 संबोधयन्वैदिकमार्गप्रवर्तकत्वं भगवतः सूचयति।
 </details>
 
+
 <details><summary>रामरायः - ३४</summary>
 
 आचार्या इति। आचार्यादिशब्दानां ते इति पूर्वश्लोकस्थतच्छब्देनान्वयः॥३४॥
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+आचार्या इति । अत्रास्माकं केचिदाचार्याः केचित्पितरः केचित्पुत्रास्तथैव केचित्पितामहाः । चकारात्केचित् मातामहाः केचिन्मातुलाः केचिच्छ्वशुराः केचित्पौत्राः केचित् श्यालाः केचित् संबन्धिनः । एवं सर्वे स्वजना एव नान्य इत्यर्थः ।  
+स्वजना एव सर्वे ते भवन्तु । त्वमिदानीं किं कर्तुमिच्छसीयत आह—
 </details>
 </details>
 
@@ -134,6 +146,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.30 1.34 Na ca sreyah, etc., upto mahikrte. Those who are wrongly conceived as object of slaying, with the individualizing idea that 'these are my teachers etc.'8 would necessarily generate sin. Similarly, the act of slaying even of those deserving to be slain in the battle-if undertaken with the idea that 'This battle is to be fought for the apparent results like pleasures, happiness etc.'- then it generates sin necessarily. This idea lurks in the objection \[of Arjuna\]. That is why a reply is going to be given \[by Bhagavat\] as 'You must undertake actions simply as your own duty, and not with an individualizing idea'.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मातुलाः श्वशुराः पौत्राः स्यालाः संबन्धिनस्तथा ।  
+एतान्न हन्तुमिच्छामि घ्नतोऽपि मधुसूदन ॥ ३५ ॥
 </details>
 </details>
 
@@ -212,6 +230,16 @@ fathers-in-law, grandsons, brothers-in-law and other relatives,-
 च and; पितामहाः grandfathers; मातुलाः maternal uncles; श्वशुराः
 fathersinlaw; पौत्राः grandsons; श्यालाः brothersinlaw; सम्बन्धिनः
 relatives; तथा as well as.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Preceptors, fathers, sons, as also grandsires; maternal uncles, fathers-in-law, grandsons, brothers-in-law, and other kinsmen as well.
+</details>
+
+<details><summary>Telang</summary>
+
+Even those, for whose sake we desire sovereignty, enjoyments, and pleasures, are standing here for battle, abandoning life and wealth-preceptors, fathers, sons as well as grandfathers, maternal uncles, fathers-in-law, grandsons, brothers-in-law, as also (other) relatives.
 </details>
 </details>
 

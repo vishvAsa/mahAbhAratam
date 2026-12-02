@@ -29,6 +29,11 @@ title_full = "047 मुक्तिके साधनोंका, देह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Brahmana said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संन्यासं तप इत्याहुर्वृद्धा निश्चितवादिनः।  
@@ -82,6 +87,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'The ancients who were utterers of certain truth, say that Renunciation is penance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +147,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Brahmanas, dwelling in that which has Brahman for its origin, understand Knowledge to be high Brahman. Brahman is very far off, and its attainments depends upon a knowledge of the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +219,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is free from all pairs of opposites, it is divested of all qualities; it is eternal; it is endued with unthinkable qualities: it is supreme.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रधानगुणतत्त्वज्ञः सर्वभूतप्रधानवित् ।  
@@ -270,6 +290,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is by knowledge and penance that those endued with wisdom behold that which is the highest. Verily, they that are of untainted minds, that are cleansed of every sin, and that have transcended all passion and darkness (succeed in beholding it). They who are always devoted to renunciation, and who are conversant with the Vedas, succeed in attaining to the supreme Lord who is identical with the path of happiness and peace, by the aid of penance. Penance, it has been said, is light. Conduct leads to piety. Knowledge is said to be the highest. Renunciation is the best penance. He who understands self through accurate determination of all topics, which is unperturbed, which is identical with Knowledge, and which resides in all entities, succeeds in going everywhere. The learned man who beholds association, and dissociation, and unity in diversity, is released from misery. He who never desires for anything, who despises nothing, becomes eligible, even when dwelling in this world, for assimilation with Brahman. He who is conversant with the truths about qualities of Pradhana, and understands the Pradhana as existing in all entities who is free from mineness and egoism, without doubt becomes emancipated. He who is freed from all pairs of opposites, who does not bend his head to any body, who has transcended the rites of Swadha, succeeds by the aid of tranquillity alone in attaining to that which is free from pairs of opposites, which is eternal, and which is divested of qualities. Abandoning all action, good or bad, developed from qualities, and casting off both truth and falsehood, a creature, without doubt, becomes emancipated. Having the unmanifest for the seed of its origin, with the understanding for its trunk, with the great principle of egoism for its assemblage of boughs, with the senses for the cavities of its little sprouts, with the (five) great elements for its large branches, the objects of the senses for its smaller branches, with leaves that are ever present, with flowers that always adorn it and with fruits both agreeable and disagreeable always produced, is the eternal tree of Brahman which forms the support of all creatures. Cutting and piercing that tree with knowledge of truth as the sword, the man of wisdom, abandoning the bonds which are made of attachment and which cause birth, decrepitude and death, and freeing himself from mineness and egoism, without doubt, becomes emancipated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तयोनिप्रभवो बुद्धिस्कन्धमयो महान् ।  
@@ -308,6 +333,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These are the two birds, which are immutable, which are friends, and which should be known as unintelligent. That other who is different from these two is called the Intelligent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वाविमौ पक्षिणौ नित्यौ संक्षेपौ चाप्यचेतनौ।  
@@ -340,6 +370,13 @@ _ब्रह्माजीने कहा—_ महर्षियो! न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the inner self, which is destitute of knowledge of nature, which is (as it were) unintelligent, becomes conversant with that which is above nature, then, understanding the Kshetra, and endued with an intelligence that transcends all qualities and apprehends everything, one becomes released from all sins.'" [^g14_14_47_1_n1]
+
+[^g14_14_47_1_n1]: 'That which has Brahman for its origin' implies the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

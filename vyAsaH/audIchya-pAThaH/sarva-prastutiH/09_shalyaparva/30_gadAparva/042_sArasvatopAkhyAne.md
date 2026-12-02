@@ -31,6 +31,11 @@ title_full = "042 वसिष्ठापवाहतीर्थकी उत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "Why is the current of (the tirtha known by the name of) Vasishthapavaha so rapid? For what reason did the foremost of rivers bear away Vasishtha?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसिष्ठस्यापवाहोऽसौ भीमवेगः कथं नु सः।  
@@ -73,6 +78,13 @@ _जनमेजयने पूछा—_ प्रभो! वसिष्ठ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What, O lord, was the cause of the dispute between Vasishtha and Vishvamitra? Questioned by me, O thou of great wisdom, tell me all this! I am never satiated with hearing thee!"
+
+Vaishampayana said, "A great enmity arose between Vishvamitra and Vasishtha, O Bharata, due to their rivalry in respect of ascetic austerities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +146,11 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The high abode of Vasishtha was in the tirtha called Sthanu on the eastern bank of the Sarasvati. On the opposite bank was the asylum of the intelligent Vishvamitra. There, in that tirtha, O monarch, Sthanu (Mahadeva) had practised the austerest penances. Sages still speak of those fierce feats. Having performed a sacrifice there and worshipped the river Sarasvati, Sthanu established that tirtha there. Hence it is known by the name Sthanu-tirtha, O lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्रेष्ट्वा भगवान् स्थाणुः पूजयित्वा सरस्वतीम्।  
@@ -153,6 +170,11 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that tirtha, the celestials had, in days of yore, O king, installed Skanda, that slayer of the enemies of the gods, in the supreme command of their army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +332,11 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto that tirtha of the Sarasvati, the great Rishi Vishvamitra, by the aid of his austere penances, brought Vasishtha. Listen to that history. The two ascetics Vishvamitra and Vasishtha, O Bharata, every day challenged each other very earnestly in respect of the superiority of their penances. The great Muni Vishvamitra, burning (with jealousy) at sight of the energy of Vasishtha, began to reflect on the matter. Though devoted to the performance of his duties, this, however, is the resolution, O Bharata, that he formed: 'This Sarasvati shall quickly bring, by force of her current, that foremost of ascetics, Vasishtha, to my presence. After he shall have been brought hither, I shall, without doubt, slay that foremost of regenerate ones.' Having settled this, the illustrious and great Rishi Vishvamitra with eyes red in wrath, thought of that foremost of rivers. Thus remembered by the ascetic, she became exceedingly agitated. The fair lady, however, repaired to that Rishi of great energy and great wrath. Pale and trembling, Sarasvati, with joined hands appeared before that foremost of sages.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत एनं वेपमाना विवर्णा प्राञ्जलिस्तदा।  
@@ -336,6 +363,11 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the lady was much afflicted with grief, even like a woman who has lost her mighty lord. And she said unto that best of sages, 'Tell me what is there that I shall do for thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतवीरा यथा नारी साभवद् दुःखिता भृशम्।  
@@ -355,6 +387,11 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with rage, the ascetic said unto her, 'Bring hither Vasishtha without delay, so that I may slay him.' Hearing these words the river became agitated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +413,11 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With joined hands the lotus-eyed lady began to tremble exceedingly in fear like a creeper shaken by the wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राञ्जलिं तु ततः कृत्वा पुण्डरीकनिभेक्षणा।  
@@ -395,6 +437,11 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the great river in that plight, the ascetic said unto her, 'Without any scruple, bring Vasishtha unto my presence!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +464,11 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of his, and knowing the evil he intended to do, and acquainted also with the prowess of Vasishtha that was unrivalled on earth, she repaired to Vasishtha and informed him of what the intelligent Vishvamitra had said unto her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +500,11 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fearing the curse of both, she trembled repeatedly. Indeed, her heart was on the grievous curse (that either of them might pronounce on her). She stood in terror of both.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभयोः शापयोर्भीता वेपमाना पुनः पुनः।  
@@ -467,6 +524,13 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing her pale and plunged in anxiety, the righteous-souled Vasishtha, that foremost of men, O king, said these words unto her.
+
+"Vasishtha said, 'O foremost of rivers, save thyself!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +557,11 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of rapid current, bear me away, otherwise Vishvamitra will curse thee. Do not feel any scruple.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाह्यात्मानं सरिच्छ्रेष्ठे वह मां शीघ्रगामिनी।  
@@ -513,6 +582,11 @@ _वसिष्ठ बोले—_ सरिताओंमें श्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of that compassionate Rishi, the river began to think, O Kauravya, as to what course would be best for her to follow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा कृपाशीलस्य सा सरित्।  
@@ -532,6 +606,11 @@ _वसिष्ठ बोले—_ सरिताओंमें श्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even these were the thoughts that arose in her mind: 'Vasishtha showeth great compassion for me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +656,11 @@ _वसिष्ठ बोले—_ सरिताओंमें श्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is proper for me that I should serve him.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन कूलापहारेण मैत्रावरुणिरौह्यत ।  
@@ -596,6 +680,11 @@ _वसिष्ठ बोले—_ सरिताओंमें श्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding then that best of Rishis, (Vasishtha) engaged in silent recitation (of mantras) on her bank, and seeing Kusika's son (Vishvamitra) also engaged in homa, Sarasvati thought, 'Even this is my opportunity.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -643,6 +732,11 @@ _वसिष्ठ बोले—_ सरिताओंमें श्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that foremost of rivers, by her current, washed away one of her banks. In washing away that bank, she bore Vasishtha away. While being borne away, O king, Vasishtha praised the river in these words: 'From the Grandsire's (manasa) lake thou hast taken thy rise, O Sarasvati! This whole universe is filled with thy excellent waters! Wending through the firmament, O goddess, thou impartest thy waters to the clouds! All the waters are thee! Through thee we exercise our thinking faculties! Thou art Pushti and Dyuti, Kirti, and Siddhi and Uma! Thou art Speech, and thou art Svaha! This whole universe is dependent on thee! It is thou that dwellest in all creatures, in four forms!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्टिर्द्युतिस्तथा कीर्तिः सिद्धिर्बुद्धिरुमा तथा।  
@@ -672,6 +766,11 @@ _वसिष्ठ बोले—_ सरिताओंमें श्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus praised by that great Rishi, Sarasvati, O king, speedily bore that Brahmana towards the asylum of Vishvamitra and repeatedly represented unto the latter the arrival of the former. Beholding Vasishtha thus brought before him by Sarasvati, Vishvamitra, filled with rage, began to look for a weapon wherewith to slay that brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -722,6 +821,11 @@ _वसिष्ठ बोले—_ सरिताओंमें श्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing him filled with wrath, the river from fear of (witnessing and aiding in) a brahmana's slaughter, quickly bore Vasishtha away to her eastern bank once more. She thus obeyed the words of both, although she deceived the son of Gadhi by her act.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -782,6 +886,11 @@ _वसिष्ठ बोले—_ सरिताओंमें श्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing that best of Rishis, Vasishtha, borne away, the vindictive Vishvamitra, filled with wrath, addressed Sarasvati. saying, 'Since, O foremost of rivers, thou hast gone away, having deceived me, let thy current be changed into blood that is acceptable to Rakshasas.' Then, cursed by the intelligent Vishvamitra, Sarasvati flowed for a whole year, bearing blood mixed with water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सरस्वती शप्ता विश्वामित्रेण धीमता ॥ ३९ ॥  
@@ -813,6 +922,11 @@ _वसिष्ठ बोले—_ सरिताओंमें श्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods, the Gandharvas, and the Apsaras, beholding the Sarasvati reduced to that plight, became filled with great sorrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथर्षयश्च देवाश्च गन्धर्वाप्सरसस्तदा ॥ ४० ॥  
@@ -838,6 +952,11 @@ _वसिष्ठ बोले—_ सरिताओंमें श्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this reason, O king, the tirtha came to be called Vasishthapravaha on earth. The foremost of rivers, however, once more got back her own proper condition."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "042 उत्तरका बृहन्नलासे पाण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Uttara said, 'To what warrior of fame doth this excellent bow belong, on which are a hundred golden bosses and which hath such radiant ends?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिन्दवो जातरूपस्य शतं यस्मिन् निपातिताः।  
@@ -54,6 +59,11 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whose is this excellent bow of good sides and easy hold, on the staff of which shine golden elephants of such brightness?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वारणा यत्र सौवर्णाः पृष्ठे भासन्ति दंशिताः।  
@@ -69,6 +79,11 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 
 दंशिताः भासमानाः सुग्रहं गृह्यतेऽस्मिन्निति ग्रहो मध्यम् ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नैभिः कामम् इत्यत्र एभिः त्वदीयैरायुधैः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -78,6 +93,11 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whose is this excellent bow, adorned with three scores of Indragoapkas of pure gold, placed on the back of the staff at proper intervals? Whose is this excellent bow, furnished with three golden suns of great effulgence, blazing forth with such brilliancy?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +130,11 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whose is this beautiful bow which is variegated with gold and gems, and on which are golden insects set with beautiful stones? Whose are these arrows furnished with wing around, numbering a thousand, having golden heads, and cased in golden quivers?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्या यत्र च सौवर्णास्त्रयो भासन्ति दंशिताः।  
@@ -125,6 +150,11 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 
 सूर्या यत्र च सौवर्णास्त्रयो भासन्ति दंशिताः।  
 तेजसा प्रज्वलन्तो हि कस्यैतद्धनुरुत्तमम् ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रजापतिरधारयत् इत्यत्र प्रजापतिः स्वायम्भुवमनुः ।
 </details>
 </details>
 
@@ -163,6 +193,11 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who owneth these large shafts, so thick, furnished with vulturine wings whetted on stone, yellowish in hue, sharp-pointed, well-tempered, and entirely made of iron? Whose is this sable quiver, bearing five images of tigers, which holdeth shafts intermixed with boar-eared arrows altogether numbering ten?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमे च कस्य नाराचाः साहस्रा लोमवाहिनः।  
@@ -190,6 +225,13 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 
 विपाठाः स्थूलदण्डा बाणविशेषाः । ‘विपाठः स्थूलदण्डः स्यात्’ इति कल्पद्रुः । गार्ध्रपत्राः गृध्रपत्रवाहिनः शिलाशिताः शिलायां तीक्ष्णीकृताः पीताः कर्मारेण तेजनजलं पायिताः सर्वायसाः केवलं लोहमयाः । काष्ठद‌ण्डरहिता इत्यर्थः ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कस्येम इत्यत्र लोमवाहिनः पुङ्खे पत्ररूपपक्षिरोमधराः प्रत्यक्ताः प्रत्येकं तैलाद्रीः, उपासङ्गे ऽतूणोपासङ्गतूणीरनिषङ्गाऽ ^१इत्यमरः, तूणीरे ।
+
+विपत्रा भीमसेनस्य इत्यत्र विपदस्त्राप्रोपेर्त्य्यन्तीति विपत्राः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -199,6 +241,11 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whose are these seven hundred arrows, long and thick, capable of drinking (the enemy's) blood, and looking like the crescent-shaped moon?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +271,11 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whose are these gold-crested arrows whetted on stones, the lower halves of which are well-furnished with wings of the hue of parrots' feather and the upper halves, of well-tempered steels? Whose is this excellent sword irresistible, and terrible to adversaries, with the mark of a toad on it, and pointed like a toad's head?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +327,11 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cased in variegated sheath of tiger-skin, whose is this large sword of excellent blade and variegated with gold and furnished with tinkling bells? Whose is this handsome scimitar of polished blade and golden hilt?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुभारसहो दिव्यः शात्रवाणां भयंकरः।  
@@ -301,6 +358,11 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Manufactured in the country of the Nishadas, irresistible, incapable of being broken, whose is this sword of polished blade in a scabbard of cow-skin?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैयाघ्रकोशे निहितो हेमचित्रो दुरासदः।  
@@ -323,6 +385,13 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 
 वैयाघ्रकोशे व्याघ्रचर्मकोशे । ‘त्सरुः खड्गादिमुष्टौ स्यात्’ इत्यमरः । सुफलः शोभनभल्लिकः । ‘फलं शस्त्राग्रे व्युष्टिलाभयोः’ इति विश्वः । किङ्किणीयुक्तः सायकः ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दिव्यशाखो महाप्रभ इत्यत्र दिव्यशाखः दिव्यशाखारूपः इति दण्डस्य विशेषणम् । कस्यायमसिरावास इत्यत्र आवासः आ समन्तात् कोशे अच्छादनं यस्य सोऽयमावासः ।
+
+जीवेत् कश्च न कुञ्जर इत्यत्र कश्च कोऽपि । ॥ इति अष्टत्रिंशोऽध्यायः ॥ ॥ अथ एकोनचत्वारिंशोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -332,6 +401,11 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whose is this beautiful and long sword, sable in hue as the sky, mounted with gold, well-tempered, and cased in a sheath of goat-skin? Who owneth this heavy, well-tempered, and broad sword, just longer than the breadth of thirty fingers, polished by constant clash with other's weapons and kept in a case of gold, bright as fire?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +428,13 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 
 गव्ये गोचर्मजे ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रुचिरत्सरुः इत्यत्र ऽत्सरुः खड्गादिमुष्टौ स्यात्ऽ इत्यभिधानात् त्सरुः खड्गस्य आदौ मुष्टिग्रहणप्रदेशो यस्य ।
+
+आयुधानि कलापानि इत्यत्र ऽकलापो भूषणे बर्हे तूणीरे संहतेऽपि चऽ इत्यमरः, कलापानि तूणीरान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -363,6 +444,11 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whose is this beautiful scimitar of sable blade covered with golden bosses, capable of cutting through the bodies of adversaries, whose touch is as fatal as that of a venomous snake which is irresistible and exciteth the terror of foes?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +519,13 @@ _गुरुभारसहो दिव्यः सपत्नानां �
 
 निस्त्रिंशः त्रिंशतोऽङ्गुलिभ्यो निर्गतः त्रिंशदङ्गुलाधिकः सायकः खड्गः । परेषां शस्त्रेण निर्गतो व्रणो यस्य परानभिभूतः । शिक्य इति पाठे पुरुषद्वयेनोह्यमाना साङ्गीति प्रसिद्धा तद्योग्यः ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दृश्यन्त इति व्युत्पत्त्या दर्शनानि दर्शनीयानि ।  
+॥ इति सप्तत्रिंशोऽध्यायः ॥  
+॥ अथ अष्टत्रिंशोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -442,6 +535,21 @@ _गुरुभारसहो दिव्यः सपत्नानां �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Asked by me, O Vrihannala, do thou answer me truly. Great is my wonder at the sight of all these excellent objects.'" [^g4_4_42_1_n1] [^g4_4_42_1_n2] [^g4_4_42_1_n3] [^g4_4_42_1_n4] [^g4_4_42_1_n5]
+
+[^g4_4_42_1_n1]: Indian insects of a particular kind.
+
+[^g4_4_42_1_n2]: Most editions read chapas which is evidently wrong. The correct reading is avapas, meaning quiver. The Burdwan Pandits give this latter reading.
+
+[^g4_4_42_1_n3]: Some read chandrargha-darsanas. The correct reading is chandrardha-darsanas.
+
+[^g4_4_42_1_n4]: Most editions read hema-punkha and silasita in the instrumental plural; the correct reading is their nominative plural forms.
+
+[^g4_4_42_1_n5]: Sayaka means here, as explained by Nilakantha, a sword, and not a shaft.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

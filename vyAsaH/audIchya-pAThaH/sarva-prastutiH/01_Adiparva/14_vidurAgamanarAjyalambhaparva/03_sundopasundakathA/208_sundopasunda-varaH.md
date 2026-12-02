@@ -35,6 +35,13 @@ title_full = "208 सुन्द-उपसुन्दकी तपस्या
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Rajya-labha Parva continued)
+
+"Vaisampayana said, 'Hearing these words of Yudhishthira, Narada replied, 'O son of Pritha, listen with thy brothers to me as I recite this old story, O Yudhishthira, exactly as everything happened.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु मे विस्तरेणेममितिहासं पुरातनम्।  
@@ -67,6 +74,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In olden days, a mighty Daitya named Nikumbha, endued with great energy and strength was born in the race of the great Asura, Hiranyakasipu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महासुरस्यान्ववाये हिरण्यकशिपोः पुरा ।  
@@ -87,6 +99,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto this Nikumbha, were born two sons called Sunda and Upasunda. Both of them were mighty Asuras endued with great energy and terrible prowess. The brothers were both fierce and possessed of wicked hearts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पुत्रौ महावीर्यौ जातौ भीमपराक्रमौ।  
@@ -106,6 +123,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those Daityas were both of the same resolution, and ever engaged in achieving the same tasks and ends. They were ever sharers with each other in happiness as well as in woe. Each speaking and doing what was agreeable to the other, the brothers never were unless they were together, and never went anywhere unless together.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +180,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of exactly the same disposition and habits, they seemed to be one individual divided into two parts. Endued with great energy and ever of the same resolution in everything they undertook, the brothers gradually grew up.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकशीलसमाचारौ द्विधैवैकोऽभवत् कृतः ।  
@@ -177,6 +204,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Always entertaining the same purpose, desirous of subjugating the three worlds, the brothers, after due initiation, went to the mountains of Vindhya. And severe were the ascetic penances they performed there. Exhausted with hunger and thirst, with matted locks on their heads and attired in barks of trees, they acquired sufficient ascetic merit at length.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +251,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besmearing themselves with dirt from head to foot, living upon air alone, standing on their toes, they threw pieces of the flesh of their bodies into the fire. Their arms upraised, and eye fixed, long was the period for which they observed their vows. And during the course of their ascetic penances, a wonderful incident occurred there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मलोपचितसर्वाङ्गौ वायुभक्षौ बभूवतुः ।  
@@ -247,6 +284,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For the mountains of Vindhya, heated for a long course of years by the power of their ascetic austerities, began to emit vapour from every part of their bodies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोस्तपःप्रभावेण दीर्घकालं प्रतापितः ।  
@@ -273,6 +315,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding the severity of their austerities, the celestials became alarmed. The gods began to cause numerous obstructions to impede the progress of their asceticism. The celestials repeatedly tempted the brothers by means of every precious possession and the most beautiful girls. The brothers broke not their vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवा भयं जग्मुरुग्रं दृष्ट्‌वा तयोस्तपः।  
@@ -283,6 +330,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 
 उनकी उग्र तपस्या देखकर देवताओंको बड़ा भय हुआ। वे देवतागण उनके तपको भंग करनेके लिये अनेक प्रकारके विघ्न डालने लगे॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+देवा भवन् अभवन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -292,6 +344,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the celestials once more manifested, before the illustrious brothers, their powers of illusion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +373,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For it seemed their sisters, mothers, wives, and other relatives, with disordered hair and ornaments and robes, were running towards them in terror, pursued and struck by a Rakshasa with a lance in hand. And it seemed that the women implored the help of the brothers crying, 'O save us!' But all this went for nothing, for firmly wedded thereto, the brothers did not still break their vows. And when it was found that all this produced not the slightest impression on any of the two, both the women and the Rakshasa vanished from sight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +423,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At last the Grandsire himself, the Supreme Lord ever seeking the welfare of all, came unto those great Asuras and asked them to solicit the boon they desired.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पितामहः साक्षादभिगम्य महासुरौ।  
@@ -390,6 +457,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the brothers Sunda and Upasunda, both of great prowess, beholding the Grandsire, rose from their seats and waited with joined palms. And the brothers both said unto the God, 'O Grandsire, if thou hast been pleased with these our ascetic austerities, and art, O lord, propitious unto us, then let us have knowledge of all weapons and of all powers of illusion. Let us be endued with great strength, and let us be able to assume any form at will. And last of all, let us also be immortal.' Hearing these words of theirs, Brahman said, 'Except the immortality you ask for, you shall be given all that you desire. Solicit you some form of death by which you may still be equal unto the immortals. And since you have undergone these severe ascetic austerities from desire of sovereignty alone I cannot confer on you the boon of immortality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +507,11 @@ _ब्रह्माजीने कहा—_ अमरत्वके सि
 
 येनामतुल्यत्वं भवेत्तादृशं विधानं वृणीतं ज्ञापयतन् ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अन्यद्वृणीताम् इत्यत्र भवन्तौ अमरत्वादन्यत् अमरैः सह मृत्योर्विधानं वृणीतां वृणुताम् । यद्यस्मात्कारणात् महत्तपः अभ्युदितं युवाभ्यां कृतं तस्मात्कारणादिदं अमरत्वादन्यद्भवतामभीष्टं इति भवदुक्तप्रकारेण करिष्यामीति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -444,6 +521,11 @@ _ब्रह्माजीने कहा—_ अमरत्वके सि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+You have performed your ascetic penances even for the subjugation of the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +594,11 @@ _सुन्द और उपसुन्द बोले—_ पिताम�
 त्रिषु लोकेषु यद्भूतं किञ्चित्स्थावरजङ्गमम्।  
 सर्वस्मान्नौ भयं न स्यादृतेऽन्योऽन्यं पितामह॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वस्मान्नौ भयं न स्यात् इत्यत्र नौ आवयोरित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -541,6 +628,11 @@ _ब्रह्माजीने कहा—_ तुमने जैसी �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 यथावद्वा यथावदेव ॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मृत्योर्विधानामेतच्च अमरैः सह मृत्युविधानं यथावत् उक्तप्रकारेण वां युवयोः भविष्यतीति योजना ।
 </details>
 </details>
 
@@ -632,6 +724,13 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this, O mighty Daityas, that I cannot grant you what you desire.'
+
+"Narada continued, 'Hearing these words of Brahman, Sunda and Upasunda said, 'O Grandsire, let us have no fear then from any created thing, mobile or immobile, in the three worlds, except only from each other!' The Grandsire then said, 'I grant you what you have asked for, even this your desire'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ तु जटा भित्त्वा मौलिनौ सम्बभूवतुः।  
@@ -657,6 +756,13 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 मौलिनौ किरीटवन्तौ । ’मौलिः किरीटे धम्मिल्ले’ इति मेदिनी । व्रीह्यादित्वादिनिः ॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मौलिनी ‘व्रीह्यादिभ्यश्च’ इति वचनात् मौलिमन्तावित्यर्थः ।
+
+अकालकौमुदीं स्वमुखकान्त्याऽकालचन्द्रिकाम् । सुहृज्जने पौरजने, ‘सुहृत्क्षय’ इति पाठे सुहृत्क्षये सुहृद्गृहे कामिनीः कामिनीः प्रति चक्रतुः । २‘चन्द्रिका कौमुदी ज्योत्स्ना’ इत्यमरः । ॥ इति अष्टषष्ठ्यधिकशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -666,6 +772,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And granting them this boon, the Grandsire made them desist from their asceticism, and returned to his own region. Then the brothers, those mighty Daityas, having received those several boons became incapable of being slain by anybody in the universe. They then returned to their own abode. All their friends and relatives, beholding those Daityas of great intelligence, crowned with success in the matter of the boons they had obtained, became exceedingly glad. And Sunda and Upasunda then cut off their matted locks and wore coronets on their heads. Attired in costly robes and ornaments, they looked exceedingly handsome. They caused the moon to rise over their city every night even out of his season. And friends and relatives gave themselves up to joy and merriment with happy hearts. Eat, feed, give, make merry, sing, drink--these were the sounds heard everyday in every house. And here and there arose loud uproars of hilarity mixed with clappings of hands which filled the whole city of the Daityas, who being capable of assuming any form at will, were engaged in every kind of amusement and sport and scarcely noticed the flight of time, even regarding a whole year as a single day.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -31,6 +31,11 @@ title_full = "010 अनधिकारीको उपदेश देनेस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhisthira said, 'I wish to know, O royal sage, whether any fault is incurred by one who from interested or disinterested friendship imparts instructions unto a person belonging to a low order of birth! O grandsire, I desire to hear this, expounded to me in detail. The course of duty is exceedingly subtile.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रसौहार्दयोगेन उपदेशं करोति यः।  
@@ -91,6 +96,13 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men are often seen to be stupefied in respect of that course.'
+
+"Bhishma said, 'In this connection, O king, I shall recite to thee, in due order, what I heard certain Rishis say in days of yore. Instruction should not be imparted unto one that belongs to a low or mean caste. It is said that the preceptor who imparts instruction to such a person incurs great fault.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपदेशो न कर्तव्यो जातिहीनस्य कस्यचित्।  
@@ -115,6 +127,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen to me, O chief of Bharata's race, as I recite to thee, O Yudhishthira, this instance that occurred in days of old, O monarch, of the evil consequences of the imparting of instruction unto a low-born person fallen into distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +164,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The incident which I shall relate occurred in the asylum of certain regenerate sages that stood on the auspicious breast of Himavat. There, on the breast of that prince of mountains, was a sacred asylum adorned with trees of diverse kinds. Overgrown also with diverse species of creepers and plants, it was the resort of many animals and birds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्माश्रमपदे वृत्तं पार्श्वे हिमवतः शुभे।  
@@ -167,6 +189,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Inhabited by Siddhas and Charanas also, it was exceedingly delightful in consequence of the woods that flowered these at every season. Many were the Brahmacharins that dwelt there, and many belonging to the forest mode of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानागुल्मलताकीर्णं मृगद्विजनिषेवितम् ।  
@@ -186,6 +213,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many also were the Brahmanas that took up their residence there, that were highly blessed and that resembled the sun or the fire in energy and effulgence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +244,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ascetics of diverse kinds, observant of various restraints and vows, as also others, O chief of the Bharatas, that had undergone Diksha and were frugal in fare and possessed of cleansed souls, took up their residence there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नियमव्रतसम्पन्नैः समाकीर्णं तपस्विभिः ।  
@@ -231,6 +268,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Large numbers of Valakhilyas and many that were observant of the vow of Sanyasa also, used to dwell there. The asylum, in consequence of all this, resounded with the chanting of the Vedas and the sacred Mantras uttered by its inhabitants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +298,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once upon a time a Sudra endued with compassion for all creatures, ventured to come into that asylum. Arrived at that retreat, he was duly honoured by all the ascetics.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +335,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding those ascetics of diverse classes that were endued with great energy, that resembled the deities (in purity and power), and that were observing diverse kinds of Diksha, O Bharata, the Sudra became highly pleased at heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तु दृष्ट्वा मुनिगणान् देवकल्पान् महौजसः।  
@@ -312,6 +364,15 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding everything, O chief of Bharata's race, the Sudra felt inclined to devote himself to the practice of penances. Touching the feet of the Kulapati (the head man of the group), O Bharata, he addressed him saying, 'Through thy grace, O foremost of regenerate persons, I desire, to learn (and practise) the duties of religion. It behoveth thee, O illustrious one, to discourse to me on those duties and introduce me (by performing the rites of initiation) into a life of Renunciation. I am certainly inferior in colour, O illustrious one, for I am by caste a Sudra, O best of men. I desire to wait upon and serve you here. Be gratified with me that humbly seek thy shelter.'" [^g13_13_10_2_n1]
+
+[^g13_13_10_2_n1]: Tapasye is Tapah karishye. There being no indirect narration in Sanskrit, such forms cannot be helped. A Kulapati is an ascetic that owns ten thousand ascetics for his disciples, Kanwa, the foster-father of Sakuntala, was a Kulapati.
+
+"The Kulapati said, 'It is impossible that a Sudra should live here adopting the marks specially intended for those practising lives of Renunciation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +489,11 @@ _कुलपतिने कहा—_ इस आश्रममें को�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If it pleases thee, thou mayest stay here, engaged in waiting upon and serving us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु मुनिना स शूद्रोऽचिन्तयन्नृप।  
@@ -467,6 +533,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, by such service thou shalt attain to many regions of high felicity.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -564,6 +635,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Thus addressed by the ascetic, the Sudra began to reflect in his mind, O king, saying, How should I now act? Great is my reverence for those religious duties that lead to merit. Let this, however, be settled, that I shall do what would be for my benefit.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुकूलाः कथाः कृत्वा यथागतमपृच्छत।  
@@ -585,6 +661,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Proceeding to a spot that was distant from that asylum, he made a hut of the twigs and leaves of trees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +713,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Erecting also a sacrificial platform, and making a little space for his sleep, and some platforms for the use of the deities, he began, O chief of the Bharatas, to lead a life regulated by rigid observances and vows and to practise penances, abstaining entirely from speech all the while. He began to perform ablutions thrice a day, observe other vows (in respect of food and sleep), make sacrifices to the deities, pour libations on the sacrificial fire, and adore the worship and deities in this way. Restraining all carnal desires, living abstemiously upon fruits and roots, controlling all his senses, he daily welcomed and entertained all that came to his retreat as guests, offering them herbs and fruits that grew plentifully around. In this way he passed a very long time in that hermitage of his.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दर्भांश्च वन्यांश्च ओषधीर्भरतर्षभ।  
@@ -651,6 +737,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One day an ascetic came to that Sudra's retreat for the purpose of making his acquaintance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +767,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Sudra welcomed and worshipped the Rishi with due rites, and gratified him highly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +819,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great energy, and possessed of a righteous soul, that Rishi of rigid vows conversed with his host on many agreeable subjects and informed him of the place whence he had come.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिणा पितृकार्ये च स च धर्मपथे स्थितः।  
@@ -767,6 +868,13 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this way, O chief of the Bharatas, that Rishi, O best of men, came into the asylum of the Sudra times out of a number for the object of seeing him. On one of these occasions, the Sudra, O king, addressing the Rishi said,--I desire to perform the rites that are ordained for the Pitris. Do thou instruct me kindly in this matter.--Very well,--the Brahmana said in reply unto him, O monarch. The Sudra then, purifying himself by a bath, brought water for the Rishi to wash his feet, and he also brought some Kusa grass, and wild herbs and fruits, and a sacred seat, and the seat called Vrishi. The Vrishi, however, was placed by the Sudra towards the south, with his head turned to the west. Beholding, this and knowing that it was against the ordinance, the Rishi addressed the Sudra, saying,--Place the Vrishi with its head turned towards the East, and having purified thyself, do thou sit with thy face turned towards the north--The Sudra did everything as the Rishi directed.
+
+Possessed of great intelligence, and observant of righteousness, the Sudra received every direction, about the Sraddha, as laid down in the ordinance, from that Rishi endued with penances regarding the manner of spreading the Kusa grass, and placing the Arghyas, and as regards the rites to be observed in the matter of the libations to be poured and the food to be offered. After the rites in honour of the Pitris had been accomplished, the Rishi, was dismissed by the Sudra, whereupon he returned to his own abode. After a long time, the whole of which he passed in the practice of such penances and vows, the Sudra ascetic met with his death in those woods. In consequence of the merit he acquired by those practices, the Sudra in the next life, took birth in the family of a great king, and in course of time became possessed of great splendour. The regenerate Rishi also, when the time came, paid his debt in Nature. In his next life, O chief of Bharata's race, he took birth in the family of a priest. It was in this way that those two, viz., that Sudra who had passed a life of penances and that regenerate Rishi who had in kindness given the former some instructions in the matter of the rites performed in honour of the Pitris, became reborn, the one as scion of a royal race and the other as the member of a priestly family. Both of them began to grow and both acquired great knowledge in the usual branches of study.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव स ऋषिस्तात कालधर्ममवाप ह ॥ ३५ ॥  
@@ -796,6 +904,13 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmana became well versed in the Vedas as also in the Atharvans.
+
+In the matter, again of all sacrifices ordained in the Sutras, of that Vedanga which deals with religious rites and observances, astrology and astronomy the reborn Rishi attained great excellence. In the Sankhya philosophy too he began to take great delight. Meanwhile, the reborn Sudra who had become a prince, when his father, the king died, performed his last rites; and after he had purified himself by accomplishing all the obsequial ceremonies, he was installed by the subjects of his father as their king on his paternal throne. But soon after his own installation as king, he installed the reborn Rishi as his priest. Indeed, having made the Brahmana his priest, the king began to pass his days in great happiness. He ruled his kingdom righteously and protected and cherished all his subjects.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -830,6 +945,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Everyday, however, the king on the occasion of receiving benedictions from his priest as also of the performance of religious and other sacred rites, smiled or laughed at him loudly. In this way, O monarch, the reborn Sudra who had become a king, laughed at sight of his priest on numberless occasions. The priest, marking that the king always smiled or laughed whenever he happened to cast his eyes on him, became angry. On one occasion he met the king in a place where there was nobody else.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितर्युपरते चापि कृतशौचस्तु पार्थिव ॥ ३९ ॥  
@@ -855,6 +975,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He pleased the king by agreeable discourse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषिक्तेन स ऋषिरभिषिक्तः पुरोहितः ॥ ४० ॥
@@ -879,6 +1004,13 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking advantage of that moment, O chief of Bharata's race, the priest addressed the king, saying,--'O thou of great splendour, I pray thee to grant me a single boon.'
+
+"The king said, 'O best of regenerate persons, I am ready to grant thee a hundred of boons, what dost thou say then of one only?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -920,6 +1052,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From the affection I bear thee and the reverence in which I hold thee, there is nothing that I cannot give thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -973,6 +1110,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The priest said, 'I desire to have only one boon, O king, thou hast been pleased with me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1031,6 +1173,11 @@ _राजाने कहा—_ द्विजश्रेष्ठ! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Swear that thou wouldst tell me the truth instead of any untruth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकं वै वरमिच्छामि यदि तुष्टोऽसि पार्थिव।  
@@ -1055,6 +1202,11 @@ _पुरोहितने कहा—_ पृथ्वीनाथ! यद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Thus addressed by the priest, O Yudhishthira, the king said unto him--So be it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1101,6 +1253,11 @@ _पुरोहितजीने कहा—_ महाराज! प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If what thou wouldst ask me be known to me, I shall certainly tell thee truly. If on the other hand, the matter be unknown to me, I shall not say anything.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सव्रीडं वै भवति हि मनो मे हसता त्वया।  
@@ -1145,6 +1302,11 @@ _पुरोहितजीने कहा—_ महाराज! प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The priest said, 'Every day, on occasions of obtaining my benedictions, when, again, I am engaged in the performance of religious rites on thy behalf, on occasions also of the Homa and other rites of propitiation, why is it that thou laughest upon beholding me? Seeing thee laugh at me on all occasions, my mind shrinks with shame. I have caused thee to swear, O king, that thou wouldst answer me truly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1192,6 +1354,11 @@ _राजाने कहा—_ विप्रवर! आपके इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It does not behove thee to say what is untrue. There must be some grave reason for thy behaviour. Thy laughter cannot be causeless. Great is my curiosity to know the reason. Do thou speak truly unto me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रोऽहमभवं पूर्वं तापसो भृशसंयुतः।  
@@ -1238,6 +1405,11 @@ _राजाने कहा—_ विप्रवर! आपके इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The king said, 'When thou hast addressed me in this strain, O regenerate one, I am bound to enlighten thee, even if the matter be one that should not be divulged in thy hearing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृस्यां दर्भेषु हव्ये च कव्ये च मुनिसत्तम।  
@@ -1283,6 +1455,11 @@ _राजाने कहा—_ विप्रवर! आपके इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I must tell thee the truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मात्‌ कारणाद् ब्रह्मन् प्रहसे त्वां द्विजोत्तम।  
@@ -1302,6 +1479,11 @@ _राजाने कहा—_ विप्रवर! आपके इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou listen to me with close attention, O regenerate one. Listen to me, O foremost of twice-born persons, as I disclose to thee what happened (to us) in our former births. I remember that birth. Do thou listen to me with concentrated mind. In my former life I was a Sudra employed in the practice of severe penances. Thou, O best of regenerate persons, wert a Rishi of austere penances. O sinless one, gratified with me, and impelled by the desire of doing me good, thou, O Brahmana, wert pleased to give me certain instructions in the rites I performed (on one occasion) in honour of my Pitris. The instructions thou gayest me were in respect of the manner of spreading the Vrishi and the Kusa blades and of offering libations and meat and other food to the manes, O foremost of ascetics. In consequence of this transgression of thine thou hast taken birth as a priest, and I have taken birth as a king, O foremost of Brahmanas. Behold the vicissitudes that Time brings about. Thou hast reaped this fruit in consequence of thy having instructed me (in my former birth). It is for this reason, O Brahmana, that I smile at sight of thee, O foremost of regenerate persons. I do not certainly laugh at thee from desire of disregarding thee. Thou art my preceptor. At this change of condition I am really very sorry. My heart burns at the thought. I remember our former births, hence do I laugh at sight of thee. Thy austere penances were all destroyed by the instructions thou gayest me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1327,6 +1509,11 @@ _राजाने कहा—_ विप्रवर! आपके इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Relinquishing thy present office of priest, do thou endeavour to regain a superior birth. Do thou exert so that thou mayst not obtain in thy next life a birth meaner than thy present one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1378,6 +1565,13 @@ _राजाने कहा—_ विप्रवर! आपके इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Take as much wealth as thou wishest. O learned Brahmana, and cleanse thy soul, O best of men.' [^g13_13_10_9_n1]
+
+[^g13_13_10_9_n1]: Or rather, superior. Guru is used to denote any senior as well as preceptor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विसृष्टो राज्ञा तु विप्रो दानान्यनेकशः।  
@@ -1418,6 +1612,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Dismissed by the king (from the office of priest), the Brahmana made many gifts, unto persons of his own order, of wealth and land and villages. He observed many rigid and severe vows as laid down by the foremost of Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्वा गाश्चैव विप्रेभ्यः पूतात्माभवदात्मवान्।  
@@ -1443,6 +1642,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He sojourned to many sacred waters and made many gifts unto Brahmanas in those places.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1504,6 +1708,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Making gifts of kine unto persons of the regenerate order, his soul became cleansed and he succeeded in acquiring a knowledge of it. Repairing to that very asylum whither he had lived in his former birth, he practised very severe penances. As the consequence of all this, O foremost of kings, that Brahmana succeeded in attaining to the highest success. He became an object of veneration with all the ascetics that dwelt in that asylum. In this way, O best of monarchs, that regenerate Rishi fell into great distress. Unto Sudras, therefore, the Brahmanas should never give instructions. Hence, O king, the Brahmana should avoid imparting instructions (to such as are low-born), for it was by imparting instruction to a low-born person a Brahmana came to grief. O best of kings, the Brahmana should never desire to obtain instruction from, or impart instruction to, a person that belongs to the lowest order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेषितव्यं सदा वाचा द्विजेन नृपसत्तम।  
@@ -1523,6 +1732,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Brahmanas and Kshatriyas and Vaisyas, the three orders, are regarded as twice-born. By imparting instruction unto these, a Brahmana does not incur any fault.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1544,6 +1758,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They, therefore, that are good, should never discourse on any subject, for imparting any instruction, before persons of the inferior order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सद्भिर्न वक्तव्यं कस्यचित् किंचिदग्रतः।  
@@ -1563,6 +1782,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The course of morality is exceedingly subtile and incapable of being comprehended by persons of uncleansed souls. It is for this reason that ascetics adopt the vow of silence, and being respected by all, pass through Diksha (initiation) without indulging in speech.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1624,6 +1848,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For fear of saying what is incorrect or what may offend, ascetics often forego speech itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमृश्य तस्मात् प्राज्ञेन वक्तव्यं धर्ममिच्छता।  
@@ -1655,6 +1884,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even men that are righteous and possessed of every accomplishment, and endued with truth and simplicity of behaviour, have been known to incur great fault in consequence of words spoken improperly. Instruction should never be imparted on anything unto any person. If in consequence of the instructions imparted, the instructed commit any sin, that sin, attaches to the Brahmana who imparted the instruction. The man of wisdom, therefore, that desires to earn merit, should always act with wisdom. That instruction which is imparted in barter for money always pollutes the instructor. Solicited by others, one should say only what is correct after settling it with the aid of reflection. One should impart instruction in such a way that one may, by imparting it, earn merit. I have thus told thee everything respecting the subject of instructions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वक्तव्यमिह पृष्टेन विनिश्चित्य विनिश्चयम्।  
@@ -1679,6 +1913,15 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Very often persons become plunged into great afflictions in consequence of imparting instructions. Hence it is meet that one should abstain from giving instruction unto others.'" [^g13_13_10_10_n1] [^g13_13_10_10_n2]
+
+[^g13_13_10_10_n1]: The Diksha is that rite which one passes through by way of preparation for those sacrifices and vows that one seeks to perform.
+
+[^g13_13_10_10_n2]: Satyanrite is equivalent to trade or barter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

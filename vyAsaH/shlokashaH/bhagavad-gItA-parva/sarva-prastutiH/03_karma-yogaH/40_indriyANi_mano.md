@@ -40,6 +40,11 @@ title = "40 इन्द्रियाणि मनो"
 
 3.40 The senses, the mind and the intellect are the instruments of desire in so far as it overpowers the self through them. By means of these, viz., the senses, the mind and the intellect, which have been reduced to the position of servants through attachment to sense objects, desire deludes the embodied soul caught up in Prakrti by covering up Its knowledge. Here 'deluding' means making the self a victim of manifold illusions, by turning It away from the knowledge of Its true nature, and making It indulge in sensuous experiences.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The senses, the manas', and the buddhifootnote{Buddhi is generally translated as understanding, will and so on. Indian philosophy understands by it, the judging, discerning, ascertaining or deciding faculty of the mind. Vide note 4, below, on 'Manas.'} are its footnote{Manas is generally translated as mind, but mind in English Psychology is a general term denoting Intellect (or Thought), Will (or Volition) & Feelings (or Emotions); but in Indian Psychology, manas is substance, the 11th organ, the internal organ of perception and action. / Manas, the mind that functions in the world is the instrument of it occurs, variously means, knowledge, wisdom, reason, understanding, sense, intelligence, intellect, consciousness and sentiency. In Vedānta works, all these terms are used with reference to spiritual matters. Sir William Hamilton in his Metaphysics (i-193) says: 'consciousness and knowledge each involves the other,' and yet each term finds its appropriate use according to the tenor of particular passages which have to be elucidated.} seats. By beclouding the understanding, it bewitches the embodied (soul).'
+</details>
 </details>
 
 </div>
@@ -112,11 +117,29 @@ covers the Knoweldge of the Self by stimulating these.\]
 कामो ज्ञानं विवेकज्ञानमावृत्याच्छाद्य देहिनं देहाभिमानिनम्।
 </details>
 
+
 <details><summary>रामरायः - ४०</summary>
 
 इन्द्रियाणीति। एष एतैर्ज्ञानमावृत्य देहिनं विमोहयति। इन्द्रियमनोबुद्धीराश्रित्य वर्तमानः कामः पुरुषस्यात्मानात्म- कृत्याकृत्यादिज्ञानमाच्छाद्य तं पुरुषं शब्दादिषु सुखादिषु च प्रवर्त्य तेषु बहुलं मोहं जनयति तस्येत्यर्थः॥४०॥
 
 [[१९२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The senses, mind, and reason are said to be its seat; veiling wisdom through these, it deludes the embodied.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इन्द्रियाणीति । ऽयदा पञ्चावतिष्ठन्ते ज्ञानानि मनसा सह । बुद्धिश्च न विचेष्टेत तामाहुः परमां गतिम् ॥ ऽ इत्येतच्छ्रुतितत्पर्यङ्गैर्रिन्द्रियादीनां कामाश्नयत्वमुच्यते । कामस्यैव तच्चेष्टाहेतुत्वात् । तत इन्द्रियाणि चक्षुरादीनि मनो बुद्धिश्चास्य कामस्याधिष्ठानमाश्रय इति बोद्धव्यम् । स्वप्रवृत्तेर्द्वारभूतैर्यैरिन्द्रियव्यापारैरेष कामः ज्ञानं प्रत्यग्दृष्टिमावृत्य वृत्तेर्बहिःप्रवणतां कृत्वा देहिनं देहात्मबुद्धिं पुरुषं ज्ञानिनमज्ञानिनं च विमोहयति अहं भोक्ता इदं भोग्यं रम्यमरम्यं इदं सुखमिदं दुःखमित्यादिना विविधं भावयति । कामदोषेणैव बुद्धेश्चलनं देहेन्द्रियादितादात्म्यापत्तिरहंममेति संसारः पुंस इत्यर्थः ।  
+निःशेषकामनिबर्हणाभावे बुद्धैर्नैश्चल्यं न संभवति, तदसम्भवे ज्ञानं विशुद्धं न भवति, तदभावे मोक्षाभावस्ततो मुमुक्षुणा तज्जयोऽवश्यं कर्तव्य इति सूचयितुमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इन्द्रियाणीति । अस्य पूर्वोक्तस्य कामस्य वाक्श्रोत्रादिज्ञानकर्मेन्द्रियाणि कामसंकल्पादिवृत्तिमन्मनश्च विषयाध्यवसायात्मिका बुद्धिश्चाधिष्ठानं मूलमित्युच्यते, इन्द्रियादीनामस्याश्रयत्वात् । तदाश्रित्य खलु कामो विजृम्भते । स्वार्थतः तन्निरोधे कामो ऽकामो भवतीत्यर्थः । स्वाधिष्ठानमाश्रित्य कामः किं करोतीति, उच्यते—आवृत्येति । किमावृणोति ? ज्ञानमिति । यो ऽयं विवेकावरणत्वेन प्रसिद्धः स एष कामः सदसद्विवेककुशलं ज्ञानमावृत्य तिष्ठति । तिष्ठतु नाम, किं तेनेति तत्राह—विमोहयतीति । कम् ? देहिनं देहाभिमानिनम् । कैर्विमोहयति ? तत्राह—एतैरिति । स्वाधिष्ठानैरेतैः इन्द्रियादिभिः देहिनं संसाराटवीं प्रापय्य तत्रैव विविधं मोहयति तद्गतं स्नेहं न मुञ्चतीत्यर्थः ।  
+काममूलं प्रदर्श्य तत्समूलोत्पाटनोपायमाह—
 </details>
 </details>
 
@@ -142,6 +165,11 @@ covers the Knoweldge of the Self by stimulating these.\]
 प्राधान्यज्ञापनार्थम्। तस्मात्त्वमितीन्द्रियाणां निग्रहः
 कामहननायोपदिश्यते। तदुपपादयति **हृते**ति। नश्यति नाशयितुं शक्यो भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The senses, the mind and Thought are said to be his abode; by means of these, obstructing knowledge, he deludes the dweller in the body.
+</details>
 </details>
 
 </div>
@@ -157,6 +185,20 @@ covers the Knoweldge of the Self by stimulating these.\]
 <details><summary>शङ्करनारायणः</summary>
 
 3.40 Indriyani etc. In the beginning, it stands on the sense organs at work. For example, when an enemy is sighted with eyes, he generates wrath about himself at the very place of the perceiver's sense-organ, then in the mind i.e., fancy, then in the intellect, i.e., resolve; and producing delusion in this way, it destroys knowledge. \[The Lord\] speaks of the means for avoiding this foe as :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ किमधिष्ठाय अयं ज्ञानमस्य आवृणोतीत्याह
+
+इन्द्रियाणि मनो बुद्धिरस्याधिष्ठानमुच्यते ।  
+एतैर्विमोहयत्येष ज्ञानमावृत्य देहिनम् ॥ ४५ ॥
+
+अस्य अहंकारस्य  
+प्रतिपादितस्वरूपस्थितिविवृद्धिविचेष्टितलक्षणचतुष्टयस्य इन्द्रियाणि  
+चक्षुरादिवागादीनि तथा मनः संकल्पात्मकं बुद्धिः  
+अध्यवसायात्मिका अधिष्ठानम् । एतेषु हि कृतस्थितिरयं यथोक्तं  
+ज्ञानमावृत्य देहिनं क्षेत्रज्ञं मोहयति
 </details>
 </details>
 
@@ -231,6 +273,16 @@ through these it deludes the embodied by veiling his wisdom.
 3.40 इन्द्रियाणि the senses; मनः the mind; बुद्धिः the intellect; अस्य
 its; अधिष्ठानम् seat; उच्यते is called; एतैः by these; विमोहयति deludes;
 एषः this; ज्ञानम् wisdom; आवृत्य having enveloped; देहिनम् the embodied.Commentary If the abode of the enemy is known it is ite easy to kill him. So Lord Krishna like a wise army general points out to Arjuna the abode of desire so that he may be able to attack it and kill it ite readily.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The senses, the mind, and the intellect are said to be its seat; covering knowledge by these, it deludes the embodied being.
+</details>
+
+<details><summary>Telang</summary>
+
+The senses, the mind, and the understanding are said to be its seat; with these it deludes the embodied (self) after enveloping knowledge.
 </details>
 </details>
 

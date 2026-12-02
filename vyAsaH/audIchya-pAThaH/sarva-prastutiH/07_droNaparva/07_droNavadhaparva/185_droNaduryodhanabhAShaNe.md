@@ -29,6 +29,13 @@ title_full = "185 दुर्योधनका उपालम्भ और �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'At this time Duryodhana, under the influence of wrath, approached Drona and addressing him said these words, for inspiring him with joy and provoking his anger.'
+
+"Duryodhana said, 'No mercy should have been shown to our foes while they were heartless and worn out with toil and taking rest, especially when they are all of sure aim.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो द्रोणमभिगम्याब्रवीदिदम् ।  
@@ -85,6 +92,11 @@ _दुर्योधन बोला—_ आचार्य! युद्ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of doing what is agreeable to thee, we showed them kindness by then letting them alone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +204,11 @@ _दुर्योधन बोला—_ आचार्य! युद्ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The tired Pandavas, however (having taken rest), have become stronger. As regards ourselves, we are, in every respect, losing in energy and strength. The Pandavas, protected by thee, are constantly gaining prosperity. All weapons that are celestial and all those that appertain to Brahma exist in thee. I tell thee truly, that neither the Pandavas, nor ourselves, nor any other bowmen in the world, can be a match for thee while thou art engaged in battle. O foremost of regenerate ones, thou art acquainted with all weapons. Without doubt, by means of thy celestial weapons thou art capable of destroying the (three) worlds with the gods, the Asuras, and the Gandharvas. The Pandavas are all afraid of thee. Thou, however, forgivest them, remembering that they were thy pupils, or, perhaps, owing to my ill luck.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् मर्षयत्येतांस्त्वत्तो भीतान् विशेषतः।  
@@ -216,6 +233,11 @@ _दुर्योधन बोला—_ आचार्य! युद्ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Thus rebuked and angered by thy son, Drona, O king, wrathfully addressed Duryodhana and said these words: 'Although I am so old, O Duryodhana, I am still exerting myself in battle to the utmost extent of might. All these men are unacquainted with weapons. I am, however, well-versed in them. If, from desire of victory, I slay these men, there can be no more ignoble act for me to do. That, however, which is in thy mind, be it good or bad, I will accomplish, O Kaurava, at thy command.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +280,11 @@ _संजय कहते हैं—_ राजन्! जब इस प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It will not be otherwise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनस्त्रविदयं सर्वो हन्तव्योऽस्त्रविदा जनः।  
@@ -285,6 +312,11 @@ _संजय कहते हैं—_ राजन्! जब इस प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Putting forth my prowess in battle and slaying all the Panchalas, I will doff my armour, O king! I swear this to thee truly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्य सर्वपञ्चालान् युद्धे कृत्वा पराक्रमम् ॥ १२ ॥  
@@ -310,6 +342,11 @@ _संजय कहते हैं—_ राजन्! जब इस प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou thinkest that Arjuna, the son of Kunti, was worn out in battle. O mighty-armed Kaurava! Listen to what I truly say regarding his prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +374,11 @@ _संजय कहते हैं—_ राजन्! जब इस प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If Savyasachin's wrath is excited, neither Gandharvas, nor Yakshas nor Rakshasas can venture to bear him. At Khandavas, he encountered the divine chief of the celestials himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं न देवा न गन्धर्वा न यक्षा न च राक्षसाः॥१४॥  
@@ -362,6 +404,11 @@ _संजय कहते हैं—_ राजन्! जब इस प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The illustrious Arjuna, with his shafts baffled the pouring Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +436,11 @@ _संजय कहते हैं—_ राजन्! जब इस प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yakshas, and Nagas, and Daityas, and all others proud of their might, were slain by that foremost of men. That also is known to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यक्षा नागास्तथा दैत्या ये चान्ये बलगर्विताः ॥ १६ ॥  
@@ -414,6 +466,11 @@ _संजय कहते हैं—_ राजन्! जब इस प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the occasion of the tale of cattle, the Gandharvas headed by Chitrasena and others were vanquished by him. That firm bowman rescued you, while you were being carried away by those Gandharvas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +498,11 @@ _संजय कहते हैं—_ राजन्! जब इस प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nivatakavachas also, those enemies of the celestials, that were unslayable in battle by the celestials, themselves, were vanquished by that hero.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवातकवचाश्चापि देवानां शत्रवस्तथा ॥ १८ ॥  
@@ -466,6 +528,11 @@ _संजय कहते हैं—_ राजन्! जब इस प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thousands of Danavas dwelling in Hiranyapura, that tiger among men vanquished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +591,11 @@ _संजय कहते हैं—_ राजन्! जब इस प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How can human beings then withstand him?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तदाभिप्रशंसन्तमर्जुनं कुपितस्तदा ॥ २१ ॥  
@@ -552,6 +624,13 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O monarch, thou hast seen with thy own eyes how this host of thine, although exerting themselves so heroically, hath been destroyed by the son of Pandu.'
+
+"Sanjaya continued, 'Unto Drona who was thus applauding Arjuna, thy son, O king, angered thereat, once more said these words: 'Myself and Duhsasana, and Karna, and my maternal uncle, Sakuni, dividing this Bharata host into two divisions (and taking one with us), shall to-day slay Arjuna in battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं दुःशासनः कर्णः शकुनिर्मातुलश्च मे ॥ २२ ॥  
@@ -579,6 +658,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Hearing these words of his, Bharadwaja's son, laughing, sanctioned that speech of the king and said, 'Blessings to thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा भारद्वाजो हसन्निव ॥ २३ ॥  
@@ -604,6 +688,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What Kshatriya is there that would slay that bull amongst Kshatriyas, that unslayable one, viz., the bearer of Gandiva, that hero blazing forth with energy?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +720,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither the Lord of treasures, nor Indra, nor Yama, nor the Asuras, the Uragas, and the Rakshasas can stay Arjuna armed with weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं न वित्तपतिर्नेन्द्रो न यमो न जलेश्वरः ॥ २५ ॥  
@@ -656,6 +750,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Only they that are fools say such words as those thou hast said, O Bharata! Who is there that would return home in safety, having encountered Arjuna in battle? As regards thyself, thou art sinful and cruel and suspicious of everybody. Even them that are employed in thy welfare, thou art ready to rebuke in this way.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +782,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go thou against the son of Kunti, for withstanding him for thy own sake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं तु सर्वाभिशङ्कित्वान्निष्ठुरः पापनिश्चयः ॥ २७ ॥  
@@ -709,6 +813,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art a well-born Kshatriya. Thou seekest battle. Why dost thou cause all these unoffending Kshatriyas to be slain? Thou art the root of this hostility.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -739,6 +848,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, go thou against Arjuna. This thy maternal uncle is possessed of wisdom and observant of Kshatriya duties. O son of Gandhari, let this one addicted to gambling proceed against Arjuna in battle. This one, skilled in dice, wedded to deception, addicted to gambling, versed in cunning and imposture, this gambler conversant with the ways of deceiving, will vanquish the Pandavas in battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -796,6 +910,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With Karna in thy company, thou hadst often joyfully boasted, from folly and emptiness of understanding, in the hearing of Dhritarashtra, saying, 'O sire, myself, and Karna, and my brother Duhsasana, these three, uniting together, will slay the sons of Pandu in battle.' This thy boast was heard in every meeting of the court. Accomplish thy vow, be truthful in speech, with them. There thy mortal foe, the son of Pandu, is staying before thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया कथितमत्यर्थं कर्णेन सह हृष्टवत् ॥ ३२ ॥  
@@ -830,6 +949,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Observe the duties of a Kshatriya. Thy slaughter at the hands of Jaya would be worthy of every praise. Thou hast practised charity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुतिष्ठ प्रतिज्ञां तां सत्यवाग् भव तैः सह।  
@@ -857,6 +981,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast eaten (everything ever desired by thee). Thou hast obtained wealth to the measure of thy wish.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्तं भुक्तमधीतं च प्राप्तमैश्वर्यमीप्सितम् ॥ ३६ ॥  
@@ -882,6 +1011,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast no debts. Thou hast done all that one should do. Do not fear. Fight now with the son of Pandu.' These words said, the battle commenced.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

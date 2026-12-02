@@ -47,6 +47,11 @@ title_full = "028 किम्पुरुष, हाटक तथा उत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–3)</summary>
+
+Vaisampayana said,--"that heroic and foremost of the Pandavas endued with great energy, crossing the White mountains, subjugated the country of the Limpurushas ruled by Durmaputra, after a collision involving a great slaughter of Kshatriyas, and brought the region under his complete sway. Having reduced that country, the son of Indra (Arjuna) with a collected mind marched at the head of his troops to the country called Harataka, ruled by the Guhakas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स श्वेतपर्वतं वीरः समतिक्रम्य वीर्यवान्।  
@@ -94,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 4–5)</summary>
+
+Subjugating them by a policy of conciliation, the Kuru prince beheld (in that region) that excellent of lakes called Manasa and various other lakes and tanks sacred to the Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तु सान्त्वेन निर्जित्य मानसं सर उत्तमम्।  
@@ -134,6 +144,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the exalted prince having arrived at the lake Manasa conquered the regions ruled by the Gandharvas that lay around the Harataka territories. Here the conqueror took, as tribute from the country, numerous excellent horses called Tittiri, Kalmasha, Manduka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तित्तिरिकल्माषान् मण्डूकाख्यान् हयोत्तमान्।  
@@ -143,6 +158,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वहाँ गन्धर्वनगरसे उन्होंने उस समय करके रूपमें तित्तिरि, कल्माष और मण्डूक नामवाले बहुत-से उत्तम घोड़े प्राप्त किये॥६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्र तित्तिरिल्कल्माषान् इत्यत्र तित्तिरिल्कल्माषान् तित्तिरिपक्षिवत् कल्माषान् कृष्णापा(ण्डु)ण्डरान् । ऽकल्माषः कृष्णपाण्डुरःऽ इति हलः । ऽतित्तिरः कुकुभो लावो जीवञ्जीवश्चकोरकःऽ इत्यमरः ।
 </details>
 </details>
 
@@ -156,6 +176,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 6–15)</summary>
+
+At last the son of the slayer of Paka, arriving in the country of North Harivarsha desired to conquer it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +417,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 16–17)</summary>
+
+Thereupon certain frontier-guards of huge bodies and endued with great strength and energy, coming to him with gallant hearts, said, 'O son of Pritha, this country can be never conquered by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां च जम्बूं ददर्शाथ सव्यसाची परंतपः।  
@@ -407,6 +437,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 शत्रुओंको संताप देनेवाले सव्यसाची अर्जुनने उस जम्बूवृक्षको देखा। जम्बू और मेरुगिरि दोनों ही इस जगत्‌में अनुपम हैं। उन्हें देखकर अर्जुनको बड़ी प्रसन्नता हुई। राजन्! वहाँ सब ओर दृष्टिपात करते हुए अर्जुनने सिद्धों और दिव्य चारणोंसे कई सहस्र रत्न, वस्त्र, आभूषण तथा अन्य बहुत-सी बहुमूल्य वस्तुएँ प्राप्त कीं। तदनन्तर उन सबसे विदा ले बड़े भाईके यज्ञके उद्देश्यसे बहुत-से रत्नोंका संग्रह करके वे वहाँसे जानेको उद्यत हुए।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वस्ति वाच्य इत्यत्र मह्यं स्वस्ति देहीति वाच्य अर्थयित्वा ।
+
+नामः नमनं नम्रता अस्यास्तीति नामी स न भवतीति अनामी तं उद्धतं राजानमित्यर्थः ।
 </details>
 </details>
 
@@ -439,6 +476,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 18–19)</summary>
+
+If thou seekest thy good, return hence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +523,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 20–22)</summary>
+
+He that entereth this region, if human, is sure to perish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +594,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We have been gratified with thee; O hero, thy conquests have been enough.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेभ्यो बहूनि रत्नानि तदा लेभे धनंजयः।  
@@ -571,6 +623,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 24–34)</summary>
+
+Nor is anything to be seen here, O Arjuna, that may be conquered by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +696,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर शत्रुदमन सव्यसाची अर्जुनने पूर्व दिशामें प्रस्थान किया। मेरु और मन्दराचलके बीच शैलोदा नदीके दोनों तटोंपर जो लोग कीचक और वेणु नामक बाँसोंकी रमणीय छायाका आश्रय लेकर रहते हैं, उन खश, झष, नद्योत, प्रघस, दीर्घवेणिक, पशुप, कुलिन्द, तंगण तथा परतंगण आदि जातियोंको हराकर उन सबसे रत्नोंकी भेंट ले अर्जुन माल्यवान् पर्वतपर गये। तत्पश्चात् गिरिराज माल्यवान्‌को भी लाँघकर उन पाण्डुकुमारने भद्राश्ववर्षमें प्रवेश किया, जो स्वर्गके समान सुन्दर है।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्य पार्थिवताम् इत्यत्र तस्य पार्थिवतां तत्सम्बन्धिपार्थिवतां ईप्सोर्मम तुष्टोऽसि चेत् तस्मै क(रं)रः प्रदीयताम् ।
 </details>
 </details>
 
@@ -772,6 +834,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 राजेन्द्र! जब अर्जुन उत्तम बल और शोभासे सम्पन्न हो हिरण्यकवर्षकी विशाल सड़कोंपर चलते थे, उस समय प्रासादशिखरोंपर खड़ी हुई वहाँकी सुन्दरी स्त्रियाँ उनका दर्शन करती थीं। कुन्तीनन्दन अर्जुन अपने यशको बढ़ानेवाले थे। उन्होंने आभूषण धारण कर रखा था। वे शूरवीर, रथयुक्त, सेवकोंसे सम्पन्न और शक्तिशाली थे। उनके अंगोंमें कवच और मस्तकपर सुन्दर किरीट शोभा दे रहा था। वे कमर कसकर युद्धके लिये तैयार थे और सब प्रकारकी आवश्यक सामग्री उनके साथ थी। वे सुकुमार, अत्यन्त धैर्यवान्, तेजके पुंज, परम उत्तम, इन्द्र-तुल्य पराक्रमी, शत्रुहन्ता तथा शत्रुओंके गजराजोंकी गतिको रोक देनेवाले थे। उन्हें देखकर वहाँकी स्त्रियोंने यही अनुमान लगाया कि इस वीर पुरुषके रूपमें साक्षात् शक्तिधारी कार्तिकेय पधारे हैं।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तं कलापधरम् इत्यत्र ऽकलापो भूषणे बर्हेऽ इत्यभिधानात् कलापधरं भूषणधरम् ।
+
+परवारणवारणम् इत्यत्र परवारणान् पराख्यगजान् निवारयतीति स तथोक्तः तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -846,6 +915,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Northern Kurus live here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ जित्वा समस्तांस्तान् करे च विनिवेश्य च॥  
@@ -875,6 +949,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 8–10)</summary>
+
+There cannot be war here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -935,6 +1014,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even if thou enterest it, thou will not be able to behold anything, for with human eyes nothing can be seen here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चात्र किंचिज्जेतव्यमर्जुनात्र प्रदृश्यते।  
@@ -965,6 +1049,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, however thou seekest anything else, O Bharata tell us, O tiger among men, so that we may do thy bidding.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथेह पुरुषव्याघ्र किंचिदन्यच्चिकीर्षसि ।  
@@ -984,6 +1073,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by them, Arjuna smilingly addressing them, said,--'I desire the acquisition of the imperial dignity by Yudhishthira the just, of great intelligence. If your land is shut against human beings, I shall not enter it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1010,6 +1104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 15–16)</summary>
+
+Let something be paid unto Yudhishthira by ye as tribute. Hearing these words of Arjuna, they gave him as tribute many cloths and ornaments of celestial make, silks of celestial texture and skins of celestial origin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1062,6 +1161,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"It was thus that tiger among men subjugated the countries that lay to the North, having fought numberless battles with both Kshatriya and robber tribes. And having vanquished the chiefs and brought them under his sway he exacted from them much wealth, various gems and jewels, the horses of the species called Tittiri and Kalmasha, as also those of the colour of the parrot's wings and those that were like the peacocks in hue and all endued with the speed of the wind. And surrounded, O king, by a large army consisting of the four kinds of forces, the hero came back to the excellent city of Sakraprastha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स पुरुषव्याघ्रो विजित्य दिशमुत्तराम्।  
@@ -1101,6 +1205,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Partha offered the whole of that wealth, together with the animals he had brought, unto Yudhishthira the just. And commanded by the monarch, the hero retired to a chamber of the palace for rest."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "36 अपि चेदसि"
 
 4.36 Even though you be the most sinful of all sinners, you will completely cross over the sea of sins previoulsy accumulated, with the boat of knowledge concerning the self.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Wert thou an evil-doer, even greater than the greatest sinners, thou shouldst yet, with this wisdom-bark, swim across (the sea of) evil.
+</details>
 </details>
 
 </div>
@@ -114,6 +119,7 @@ Knowledge destroys sin is being told with the help of an illustration:
 संसारफलममिभिप्रेतं मुमुक्षोः पापवत्पुण्यस्याप्यनिष्टवात्।
 </details>
 
+
 <details><summary>रामरायः - ३६</summary>
 
 अपीति। ‘शस्तं चाथ त्रिषु द्रव्ये पापपुण्यसुखानि चे’त्यमरादाह— पापेभ्यः पापकृद्भ्य इति। पापवद्भ्य इत्यर्थः। पापाद् गुणभूतात् पापकृतो द्रव्यस्यातिशयस्य वक्तुमशक्यत्वात् पापशब्दोऽत्र द्रव्यवाची गृहीतः, सर्वपापिष्ठपुरुषोत्तमः इत्यर्थः। ज्ञाने प्लवत्वारोपादाह— वृजिनार्णवमिति। प्लवेनार्णवमिव ज्ञानेन वृजिनं सन्तरिष्यसीत्यर्थः। 
@@ -121,6 +127,23 @@ Knowledge destroys sin is being told with the help of an illustration:
 ननु ज्ञानेन पापस्य नाशे पुण्यमवशिष्यते, ततश्च देवादिजन्मरूपसंसार इत्यत आह—धर्मोऽपीति। वृजिनशब्देन पुण्यम- प्युच्यते, कुतः? मुमुक्षोः पुण्यस्यापि पापत्वादित्यर्थः। एतेन पापपुण्यात्मकं संसारसमुद्रं ज्ञानप्लवेनैव सन्तरिष्यसीत्युक्तं भवति॥३६॥
 
 [[२५२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Even shouldst thou be the most sinful of all the sinful, thou shalt verily cross all sin by the bark of wisdom.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अपिचेदिति । महापातकोपपातकतत्समपापसंकीरणमलिनीकरणानि पापान्युक्तान्यनुक्तानि च सर्वाणि समस्तानि व्यस्तानि च ये कुर्वन्ति ते पापाः पापकारिणस्त्रिलोकस्था भूतभविष्यद्वर्तमानकालीना एतेभ्यः सर्वेभ्यः पापेभ्यः पापकारिभ्योऽपि यदि त्वं पापकृत्तमः, तैः सर्वैः कृतं पापं त्वयैकेनैव यदा कृतं भवति तदा त्वं पापकृत्तमो भवितासि । एवं पापकृत्तमोऽप्यसि चेत्सर्वं वृजिनार्णवं ज्ञानप्लवेन स्वस्य कूटस्थासङ्गचिद्रूपत्वेन विक्रियासंभवान्नाहं कर्मणां कर्ता सदा निष्क्रिय एवास्मीति यदविक्रियत्वज्ञानं तदेव प्लवस्तरणिस्तेनैव संतरिष्यसि किमु वक्तव्यं भीष्मादिवधजं पापं तरिष्यसीति ।  
+महामेरुं लङ्घयतो वालुकाकणलङ्घनवदपारपापार्णवं तरतस्तव भीष्मादिवधजपापपल्वलतरणमविचार्यामेव, अतो धर्माधर्मतत्कार्यमहार्णवं तर्तुमिच्छतो ज्ञानमेव संपादनीयं, तेनैव विद्वाञ्छतकोटिकल्पार्जितं सर्वं पापं तरति । तथाच श्रुतिः—ऽनैनं पाप्मा तरति सर्वं पाप्मानं तरतिऽ इति समुद्रतरणे नौकावज्ज्ञानं पापनिवर्हणे बहुकालं नापेक्षते किंतु क्षणेनैव सर्वं पापं विध्वंसयतीति सदृष्टान्तमुपपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अपीति । सर्वेभ्यः पापेभ्यः पापकृद्भ्यः त्वमतीव पापकृत्तमो ऽसि चेदपि गुरूपदिष्टप्रत्यगभिन्नब्रह्मज्ञानमेव प्लवः, तेन ज्ञानप्लवेनैव । एवकारादनायासेन तूलाविद्याविजृम्भितं सर्वमपारं वृजिनार्णवं पापसमुद्रं तरिष्यसि । मुमुक्षोः पुण्यस्यापि बन्धहेतुत्वेन पुण्यपापतन्मिश्रसमुद्रं तीर्त्वा तत्पारं ब्रह्म साक्षादनुभवसीत्यर्थः । न चार्जुनस्य पापकृत्तमत्वमस्तीति वाच्यम् । तस्य सद्वृत्तत्वात् पुण्यकर्मणा सह किंचित्पापकारी पापकृत् । पुण्यकर्म विना केवलपापाचारः पापकृत्तरः । तन्निष्ठावान् पापकृत्तमः । एकस्मिन् जन्मनि कस्यापि पापकृत्तमत्वासंभवात् ज्ञानमाहात्म्यमेतादृशमिति स्तुत्यर्थे भगवद्वचनमुपपद्यते । अन्यथा पापकृतो ऽपि भगवद्दर्शनं तदुपदेशयोग्यता वा कथमुपपद्यते ? भगवद्दर्शनस्यानन्तकोटिजन्मसुकृतपरिपाकलभ्यत्वादित्यर्थः ।  
+ज्ञानेन वृजिनार्णवलङ्घनमात्रं न तन्मूलकर्मनाशो भवेदिति भ्रान्तिमुन्मूलयन् तन्मूलनाशं लौकिकदृष्टान्तेन स्पष्टयति—
 </details>
 </details>
 
@@ -140,6 +163,11 @@ Knowledge destroys sin is being told with the help of an illustration:
 प्रतिपाद्यमाह **करणे**ति। येनेति करणतया निर्दिष्टमित्यर्थः। श्रेयान्।
 4।33 इत्याद्यपेक्षया पुनरिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Even if thou be the worst sinner of all sinners thou shalt cross over all sin by the raft of wisdom alone.
+</details>
 </details>
 
 </div>
@@ -149,12 +177,25 @@ Knowledge destroys sin is being told with the help of an illustration:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥4.36 4.37॥ सर्वं कर्माखिलम् (श्लो. 433) इति यदुक्तं तत्स्फुटयितुं प्रथमश्लोकेन अधर्मोऽपि नश्यति इति वदन् सर्वं कर्म इति द्वितीयेन संस्कारलेशोऽपि नावतिष्ठतीति सूचयन् अखिलम् इति व्याचष्टे अपि चेदिति। यथेति। सुसमिद्धोऽभ्यासजातप्रतिपत्तिदार्ढ्यबन्धेन +++(K omits सु)+++ ज्ञानाग्निर्भवति यथा तथा प्रयतनीयमिति भावः ।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 4.36 See Comment under 4.37
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अपि चेदसि पापेभ्यः सर्वेभ्यः पापकृत्तमः ।  
+सर्वं ज्ञानप्लवेनैव वृजिनं संतरिष्यसि ॥ ३६ ॥
+
+अपि चेदसि यद्यपि सर्वेभ्यः पापेभ्यः समस्तेभ्यः पातकिभ्यो  
+ज्ञातिगुर्वादिवधादिदुष्कृतकारित्वात् पापकृत्तमः तदपेक्षया  
+अतिशयेन दुष्टकर्मकारी तथापि अस्य ज्ञात्रादिवधलक्षणस्य  
+कर्मणः स्वधर्मत्वे सति वृजिनं तज्जं पापं समस्तं सागरमिव  
+दुर्लंघ्यं यथोक्तज्ञानलक्षणेन प्लवेन यानपात्रेण  
+लंघयिष्यसि ॥ ३६ ॥
 </details>
 </details>
 
@@ -227,6 +268,16 @@ Knowledge destroys sin is being told with the help of an illustration:
 
 4.36 अपि even; चेत् if; असि (thou) art; पापेभ्यः than sinners; सर्वेभ्यः
 (than) all; पापकृत्तमः most sinful; सर्वम् all; ज्ञानप्लवेन by the raft of knowledge; एव alone; वृजिनम् sin; सन्तरिष्यसि (thou) shalt cross.Commentary You can cross the ocean of sin with the boat of the knowledge of the Self. (Cf.IX.30)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even if you be the worst sinner amongst all sinners, (yet) you will cross all sin by the boat of knowledge alone.
+</details>
+
+<details><summary>Telang</summary>
+
+Even if you are the most sinful of all sinful men, you will cross over all trespasses by means of the boat of knowledge alone.
 </details>
 </details>
 

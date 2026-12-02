@@ -49,6 +49,11 @@ title = "27 ब्रह्मणो हि"
 14.27 The term 'hi' (for) denotes cause. I, who am to be served by unswerving Bhakti Yoga, am 'the ground of the individual self, immortal and immutable, and also of eternal Dharma,' namely, surpassing eternal prosperity and also perfect felicity, i.e., of the felicity attained by the Jnanin stated in texts such as 'Realising that Vasudeva is all'
 (7.19). I, being of such nature, devotion to Me helps the Jiva to transcend the Gunas. Although the expression 'eternal Dharma' is indicative of the conduct to be observed, in the given context, it means the goal to be attained; for, what follows and what precedes it, denote the goal and not conduct. The purport is this: It has been stated that seeking refuge with the Lord is the only means for transcending the Gunas and the attainment of self-realisation, prosperity and the Supreme Being in the earlier text beginning with, 'For this divine Maya of Mine consisting of the three Gunas is hard to break through, except for those who take refuge in Me alone ৷৷.' (7.14). Thus, seeking surrender to the Lord with one-pointed mind is the only means for transcending the Gunas and for the attainment of the state of brahman through that. \[Here Prapatti, surrender to the Lord, is mentioned as a limb of unswerving Bhakti Yoga according to some interpreters. This is however a disputable point, as some maintain that Prapatti is in itself an independent path\].
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'I indeed am the Support of brahma (= soul), the eternal and infinite, and of the eternal Dharma; and of the absolute Bliss.'
+</details>
 </details>
 
 </div>
@@ -269,6 +274,7 @@ understood.
 ब्रह्म नराकृति। सौन्दर्यसारसर्वस्वं वन्दे नन्दात्मजं महः॥
 </details>
 
+
 <details><summary>रामरायः - २७</summary>
 
 ब्रह्मण इति। ननु ‘गुणातीतः स उच्यते’ इति, ‘ब्रह्मभूयाय कल्पते’ इति च साध्यमेकमेव निर्दिष्टम् , गुणातीतं ब्रह्मेति गुणा- तीतत्वस्य ब्रह्मभावत्वात्। अतस्तत्साधनतारतम्यमयुक्तम् , फलभेदस्यैव साधनतारतम्यप्रयोजकत्वात्। त्वया त्वौदासीन्यगुणकर्तृ- त्वानुसन्धानाद्यपेक्षया भगवद्भजनमेव विशिष्टमित्युच्यते, तदेतत् कुतो हेतोरिति पृच्छति— कुत एतदिति। उत्तरं वच्मीति प्रतिजानाति — उच्यत इति। एतत् कुत इति शङ्कायामिदं पद्यमुच्यत इत्यर्थः। यद्वा यो मां भजते स ब्रह्मभूयाय कल्पत इति यदुक्तं तदेतत् कुत इत्यत्रोच्यत इत्यर्थः। हि अहममृतस्याव्ययस्य च शाश्वतस्य धर्मस्य सुखस्य ऐकान्तिकस्य च ब्रह्मणः प्रतिष्ठा। यस्मादहमीदृशस्य ब्रह्मणः प्रतिष्ठा तस्मान्मद्भक्तो ब्रह्मभूयाय कल्पत इत्येतदुक्तमित्यर्थः। यस्मादहं ब्रह्मणः प्रतिष्ठा, तस्मान्मद्भजनं गुणातीतत्वप्राप्तौ विशिष्टं साधनमिति वाऽर्थः। प्रतिष्ठा आधारः, स्वरूपमिति यावत्। स्वरूपे हि स्वयं तिष्ठति, यथा स्वरूपभूतमृदि घटः। तस्मात् स्वस्य स्वरूपमेवाधारः। ‘स्वे महिम्नि प्रतिष्ठितः’ इति श्रुतेश्च। महिम्नि स्वरूप इत्यर्थः। अनेन च स्वस्य स्वरूपमेवाधार इति प्रतिपादनेन स्वरूपातिरिक्तः कोऽपि नास्याधार इति, स्वरूपस्य स्वस्मादनतिरिक्तत्वेन स्वस्य स्वयमेवाधार इति च ज्ञायते। ततश्च स्वरूपत्वमाधारस्य सिद्धं भवति। अत एवोक्तम्— आधारः, स्वरूपमिति यावदिति। वक्ष्यति च ‘सम्यग्ज्ञानेन परमात्मतया निश्चीयते प्रत्यगात्मे’ति भाष्यकारः इहैव। 
@@ -313,6 +319,17 @@ understood.
 
 [[७६९]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+For I am the abode of Brahman, the Immortal and the Immutable, the Eternal Dharma, and the unfailing Bliss.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ब्रह्मण इति । अमृतस्य ऽएतदमृतमभयमेतद्ब्रह्मऽ इति श्रवणादमृतस्यामरणधर्मस्य अविनाशिनः जन्मरहितस्यैवाविनाशित्वं युक्तम् । ततोऽमृतस्येत्यनेनाद्यन्तविकाराभावः सूचितः । अव्ययस्य व्ययरहितस्याऽविकारिण इत्यनेन वृद्धिविपरिणामाभावः सूचितः । शाश्वतस्य नित्यस्येत्यनेन आगन्तुकास्तित्वापक्षयाभावः सूचितः । चद्वयं समुच्चयार्थम् । धर्मस्याविद्यया जन्ममरणादिदुःखप्रवाहे पाल्यमानः पुरुषो ध्रियतेऽनेनेति धर्मो ज्ञानं तस्य धर्मस्य । धर्मावगम्यस्येत्यर्थः । सुखस्यानन्दरूपस्यैकान्तिकस्यात्यन्तं इदमेवमेवेति निश्चीयतेऽनेनेत्यन्त एकश्वासावन्तश्चेत्येकान्त एकप्रत्ययस्तेनावगम्यत इत्यैकान्तिकं तस्यैकान्तिकस्य सर्वत्राव्यभिचरितसत्ताकस्य परिपूर्णस्य ब्रह्मणो निर्विशेषस्य हि यस्मादहमर्थः प्रत्यगात्मा सर्वदृश्यज्ञाता प्रतिष्ठा प्रतितिष्ठत्यनेन ज्ञातृस्वरूपेण नामरूपव्याकरणाय प्रवर्तते इति प्रतिष्ठा । ऽतदेवानुप्राविशत्ऽ इति श्रुतेः । प्रत्यगात्मस्वरूपेणोपाधौ स्थित्वा परं ब्रह्मैव बुद्ध्यादिसर्वदृश्यजातं जानाति प्रकाशयति च तेनात्मनो ब्रह्मत्वं न व्यभिचरति । यथा दीपरूपेणार्थं प्रकाशयतोऽग्नेर्दीपरूपस्याग्नित्वं न व्यभिचरति तद्वत्ततो ज्ञातुरात्मन उपाध्यभावे ब्रह्मत्वं युक्तम् । ज्ञातैवात्मा विद्वान् तस्माज्ज्ञाता विद्वान् ब्रह्मैव भवतीत्यर्थः । यद्वा निरुक्तलक्षणस्य निर्विशेषस्य परस्य ब्रह्मणोऽहमात्मा प्रतिष्ठा स्वभावस्थितिहेतुत्वात्प्रत्यगात्मना खलु परं ब्रह्म स्वभावस्थितिं प्राप्नोति । ब्रह्मणः सत्त्वचित्त्वानन्दरूपत्वपरिपूर्णत्वाद्वितीयत्वादिकं बुद्ध्युपाधिकेन प्रत्यगात्मनैव हि चेतनेन सिद्ध्यति नतु स्वतो निर्विशेषत्वात्ततोऽहमर्थोऽस्य प्रतिष्ठा भवति ब्रह्मव्यतिरिक्तचेतनाभावात् । अयमात्मा ब्रह्मेति श्रवणाच्च प्रत्यगात्मन उपाध्यभावे ब्रह्मत्वं युक्तम् । तस्माद्विदुषो ब्रह्मत्वं सिद्धम् ।  
+पञ्चदशोऽध्यायः । ‘सत्वं रजस्तमः’ इत्यादिना सत्त्वादिगुणानां ज्ञानतत्फलप्रतिबन्धकत्वेन ज्ञानिनो व्यपोह्वानां स्वरूपं कार्यं च तद्गतां फलं च गुणातिक्रमणं कृतवतो लक्षणं फलं च सम्यक् प्रतिपाद्याध्यायान्ते गुणातिक्रमणोपायविवक्षया ‘मां च योऽव्यभिचारेण भक्तियोगेन सेवते’ इति ब्रह्मानुसंधानं गुणात्ययसाधनत्वेनोक्तं । ते च गुणाः कतिचित् पुंसो मुमुक्षोः कीदृशं ब्रह्म कथं तदनुसंधानमित्याकाङ्क्षायां क्षराक्षरविलक्षणं पुरुषोत्तमाख्यं परं ब्रह्म तदनुसंधानं तत्र महतां प्रवृत्तिं तत्प्रवृत्तिफलं च प्रतिपादयितुं पञ्चदशाध्याय आरभ्यते । तत्रादौ मुमुक्षोः संसारे जुगुप्सावैराग्यसंन्यासादिमोक्षसाधनसिद्धये संसारं वृक्षत्वेन वर्णयति । श्रीभगवानुवाच—
+</details>
 </details>
 
 </div>
@@ -332,6 +349,11 @@ understood.
 तदुपादानायोगादिति भावेनाह -- **ब्रह्मण** इति। मायेति प्रकृता
 महालक्ष्मीः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I am indeed the support of Brahman (Maha-Lakshmi), the intelligent Prakriti and the undecaying immortalised souls after release, of the eternal Dharma and of the most exalted state of bliss.
+</details>
 </details>
 
 </div>
@@ -347,6 +369,23 @@ understood.
 <details><summary>शङ्करनारायणः</summary>
 
 14.27 Brahmanah etc. It is 'I' who is the support of the Brhaman. \[For\], one becomes the \[very\] Brahman, if 'I' is served \[by him\]. Otherwise if the Brahman is contemplated on - because Its nature is like that of the insentient (i.e., simply a being)-then it leads him (the seeker) to an emancipation which would simply be undistinguished from the deep sleep stage.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ब्रह्मणो हि प्रतिष्ठाहममृतस्याव्ययस्य च ।  
+शाश्वतस्य च धर्मस्य सुखस्यैकान्तिकस्य च ॥ २७ ॥
+
+यस्मात् ब्रह्मणो यथोक्तस्य च परस्य तत्त्वस्य अहं  
+प्रतिष्ठामयि तदव्यभिचारितया तत्त्वस्वरूपानुविधायि प्रतिष्ठितम् ।  
+यतः क्षेत्रज्ञक्षेत्रादिभावेन अवस्थितं ब्रह्मैव यद्यपि उक्तं,  
+तथापि तदवच्छिन्नवस्तुनिष्ठतया तत्स्वरूपानुविधायि सर्वत्र  
+प्रतिष्ठितम् । कीदृशस्य ब्रह्मणोऽहं प्रतिष्ठा । अमृतस्याव्ययस्य च  
+न व्ययोऽपक्षयलक्षणओ विकारः, तेन रहितस्य; अत एव अमृतस्य  
+नित्यसद्भावस्य । न केवलं ब्रह्मणोऽहं प्रतिष्ठा, यावत्  
+तद्धर्मस्य शाश्वतिकस्य चित्प्रकाशात्मनोऽपि अहं प्रतिष्ठा,  
+अनपेक्षितव्यतिरिक्तकारणः सहज आनन्द ऐकान्तिकं सुखं, तस्यापि  
+अहं प्रतिष्ठा । किमुक्तं
 </details>
 </details>
 
@@ -441,6 +480,30 @@ Which is unending bliss; abides in Me; the Supreme Being.,I; the innermost Self;
 with the eye of intuition; that the innermost Self is the very Supreme Self; through Selfrealisation.The Lord bestows grace and mercy on His devotees through His Sakti; energy or power; or Maya. Sakti and the Lord are one. Just as heat is inseparable from fire; so also Maya or Sakti is inseparable from the Lord. Sakti cannot be distinct from the Lord in Whom She inheres.There is another interpretation. By Brahman here is meant the Brahman with attributes or alities; the conditioned Brahman.
 I; the Absolute Brahman; transcending the attributes or alities; the unconditioned Absolute; am the abode of the Saguna (conditioned) Brahman Who is immortal and imperishable. I am also the abode of the eternal Dharma of Jnananishtha (establishment in the highest wisdom) and the abode of the unending bliss born of that unswerving devotion.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal;
 the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the fourteenth discourse entitledThe Yoga of the Division of the Three Gunas.,
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For I am the embodiment of Brahman, of immutable immortality, of the eternal religion and of absolute bliss.
+</details>
+
+<details><summary>Telang</summary>
+
+For I am the embodiment of the Brahman, of indefeasible immortality, of eternal piety, and of unbroken happiness. [^telang_14_p3_n1] [^telang_14_p3_n2] [^telang_14_p3_n3] [^telang_14_p3_n4] [^telang_14_p3_n5] [^telang_14_p3_n6] [^telang_14_p3_n7]
+
+[^telang_14_p3_n1]: I. e. who does not feel troubled, for instance, thinking now I am actuated by a motive of passion or darkness, and so forth.
+
+[^telang_14_p3_n2]: So as to lose all discrimination.
+
+[^telang_14_p3_n3]: I. e. from his determination to pursue truth, by worldly pleasures or pains.
+
+[^telang_14_p3_n4]: Cf. p. 55 supra.
+
+[^telang_14_p3_n5]: Intent on the self only.
+
+[^telang_14_p3_n6]: For the whole passage, cf. p. 101 supra.
+
+[^telang_14_p3_n7]: Nîlakantha interprets this to mean 'the ultimate object of the Vedas.' I here Krishna. Srîdhara suggests this parallel, as light embodied is the sun, so is the Brahman embodied identical with Vâsudeva.
 </details>
 </details>
 

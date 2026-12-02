@@ -64,6 +64,11 @@ title = "12 इष्टान्भोगान्हि वो"
 
 3.12 'Pleased by the sacrifice,' i.e., propitiated by the sacrifice, the gods, who have Me as their Self, will bestow on you the enjoyments you desire. Whatever objects are desired by persons keen on attaining release, the supreme end of human endeavour, all those will be granted by gods previously worshipped through many sacrifices. That is, whatever is solicited with more and more propitiation, all those enjoyments they will bestow on you. Whoever enjoys the objects of enjoyment granted by them for the purpose of worshipping them, without giving them their due share in return - he is verily a thief. What is called 'theft' is indeed taking what belongs to another as one's own and using it for oneself, when it is really designed for the purpose of another. The purport is that such a person becomes unfit not only for the supreme end of human endeavour, but also will go down towards purgatory (Naraka). Sri Krsna expands the same:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The devas, propitiated by sacrifice (yajña) will surely grant you all wished-for enjoyments. He is verily the thief who eats what is given by them without offering it to them.'
+</details>
 </details>
 
 </div>
@@ -142,6 +147,7 @@ Unless one repays these ds, he incurs sin.\] to them.'
 देवर्णानपाकरणात्।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 इष्टानिति। देवाः यज्ञभाविताःसन्तः वः इष्टान् भोगान् दास्यन्ति। यः तैर्दत्तान् भोगानेभ्यः अप्रदाय भुङ्क्ते, सः स्तेन एव। ननु देवदत्तभोगान् स्त्रीपशुपुत्रादीन् कथं देवेभ्यो दातुं शक्यम्? अत आह—आनृण्यमकृत्वेति। स्त्रिया सहाग्नौ घृताहुतिप्रक्षेपणेन, स्वस्याशक्तौ पुत्रेण तत्प्रक्षेपणेन च स्त्रीपशुपुत्रभोगप्रत्यर्पणरूपमानृण्यं जायते पुंसः। पुरोडाशप्रदानेन च व्रीहिभोगप्रत्यर्पणरूपमित्येवं ज्ञेयम्। अस्त्रीकस्यापुत्रस्य च यज्ञेऽधिकाराभावादुक्तम्— स्त्रीपुत्रेति। क्षीराज्याभावे होमाद्यसम्भवादाह— पश्विति। पशुश्चात्र गौरेव, न महिष्यादिः, अपवित्रत्वादिति बोध्यम्। ‘इमां स्त्रियम् इमं पुत्रम् इमां गाम् इदं व्रीह्यादिकं च गृहीत्वा, भो द्विजाः! देवानस्मान् यज्ञादिभिर्भावयते’ति देवाः द्विजेभ्यः स्त्रीपशुपुत्रधान्यादिकान् भोगान् ददुः। यस्तु तथा देवांस्तैस्तर्पयति स यथोक्तकारी बुद्धिमानेव; यस्तु तान् स्वयं केवलं भुङ्क्ते स स्तेन एव। ननु कथं स्त्रीपश्वादीनां भोजनं घटेत? इत्यत आह— स्वदेहेन्द्रियाण्येव तर्पयतीति। मैथुनक्षीराज्यपानादिभिरिति भावः। कथमस्य स्तेनत्वम्? अत आह—देवादिस्वापहारीति। देवादिधनापहारित्वाद् युक्तमस्य चोरत्वमित्यर्थः। देवैः स्त्र्यादीनां स्वयज्ञार्थं दत्तत्वेन द्विजसम्बन्धितया प्रतीयमानाः स्त्र्यादयो भोगाः देवसम्बन्धिन एवेति कृत्वा देवसम्बन्धिभोगानां स्वसम्बन्धीकरणाद् द्विजस्य चोरत्वम्। यथा देवदत्तसम्बन्धिवस्त्रस्य स्वसम्बन्धीकरणाद् यज्ञदत्तस्य चोरत्वं तद्वदिति भावः। 
@@ -151,6 +157,23 @@ Unless one repays these ds, he incurs sin.\] to them.'
 ननु यदा देवैर्भोगा दत्तास्तदैव देवानां तेषु भोगेषु स्वामित्वं नष्टम् , स्वत्वनिवृत्तिपूर्वकपरकीयत्वानुकूलव्यापारो हि दानम्। तस्मात् कथं स्त्र्यादीनां देवसम्बन्धित्वमिति चेत्? मैवम् , यथा अपुत्रः कन्यादानसमये ‘अस्यां यो जायते पुत्रः स मे पुत्रो भविष्यती’ति सङ्कल्पपूर्वकं कन्यां कस्मैचिद् दत्त्वाऽपि तत्पुत्रे स्वाम्यं प्रतिपद्यते, तद्वद् देवा अपि यज्ञार्थं स्त्र्यादीन् तुभ्यं ददाम[^१_१७०] इति सङ्कल्पपूर्वकं द्विजाय स्त्र्यादीन् दत्तवन्तः कथं तत्र स्वाम्यं न प्राप्नुयुः? अपितु प्राप्नुयुरेव, सङ्कल्पा(न)धीनत्वाद् दानवैचित्र्यस्येति॥१२॥
 
 [^१_१७०]: ददामेति दाधातोः लोडुत्तमपुरुषबहुवचनम्। अथवा दद्मः इति पाठः स्यात्।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"Nourished by the sacrifice, the Gods shall indeed bestow on you the enjoyments ye desire." Whoso enjoys—without offering to Them—Their gifts, he is verily a thief.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इष्टानिति । यज्ञैः श्रौतैः स्मार्तैश्च भाविताः संभाविता देवा वो युष्मभ्यमिष्टानिच्छाविषयभूतान्भोगान्पशुपुत्रकलत्रधनधान्यादीन्दास्यन्ते वितरिष्यन्ते । एवं तैर्देवैर्दत्तान् पदार्थान्पुनश्चरुपुरोडाशादिरूपेणैभ्यो देवेभ्योऽप्रदायाऽदत्त्वा देवानादृषीणां पितॄणां च यज्ञेन ब्रह्मचर्येण प्रजया चानृण्यमकृत्वा यः स्वशरीरमेव पोष्टुं भुङ्क्ते सः स्तेनो देवादीनां चोर एव भवति शिष्टानां निन्द्यश्च । देवब्रह्मस्वहारिणस्तस्करस्य या गतिस्तां च गच्छतीत्यर्थः ।  
+ये तु पञ्चमहायज्ञान्कृत्वावशिष्टान्नाशिनो भवन्ति ते सर्वपापैर्मुक्ता भवन्ति । येतु देवतातिथ्यादीननुद्दिश्य स्वार्थमेव पचन्ति ते पापाशिन एवेति पञ्चमहायज्ञानुष्ठानाननुष्ठानयोः फलं प्रतिपादयति पञ्चमहायज्ञानां दैनंदिनत्वेनावश्यकर्तव्यत्वदाढर्याय-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इष्टानिति । इन्द्रादयो देवाः युष्मत्कृतज्योतिष्टोमादियज्ञविहितहविर्भागैर्भाविताः तोषिताः सन्तो वो युष्मभ्यमिष्टानभिप्रेतान् दारपुत्रमित्रपशुवित्तस्वर्गादिसंभवान् भोगान् दास्यन्ते वितरिष्यन्तीत्यर्थः । देवानां सत्त्वप्रधानत्वेन स्वानृण्यपोषणार्थं ते ऽस्मानेवं भावयन्तु ; तद्विपरीतो ऽयं लोको न तथा भावयितुमर्हतीति तत्राह—स्तेन इति । तैर्देवर्षिपतृभिः दत्तान् वृष्ट्याद्युत्पन्नान्नपानादिभोगानेभ्यो देवर्षिपितृभ्यो यज्ञब्रह्मचर्यशास्त्रीयप्रजोत्पत्तिद्वारतः पुनरप्रदायानृण्यमकृत्वा केवलं कार्यकारणसंघातलक्षणस्वकलेवरपोषणाय यो भुङ्क्ते देवर्षिपितृस्वापहारित्वेन, स स्तेनः तस्कर एव भवतीत्यर्थः ।  
+देवर्षिपितृभ्यो विभागशः स्वस्वभागप्रदानान्तरं भुञ्जानस्य पापाभावं प्रकटयति-
 </details>
 </details>
 
@@ -168,6 +191,11 @@ Unless one repays these ds, he incurs sin.\] to them.'
 
 ॥3.12॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+“For, propitiated by sacrifices the gods will confer on you the desired blessings; (but) he is verily a thief who eats without offering to them what they have given.”
+</details>
 </details>
 
 </div>
@@ -183,6 +211,31 @@ Unless one repays these ds, he incurs sin.\] to them.'
 <details><summary>शङ्करनारायणः</summary>
 
 3.12 Istan etc. \[The deities of\] the senses, gratified by the necessry actions, bind \[the aspirant's mind\] to the state of remaining firm on some object of meditation. Therefore when they are at work, the things, i.e., the objects are granted \[to him\] by none but the \[deities of the\] senses, through recollection, resolution, meditation etc., of their objects. If these objects are not offered for the enjoyment of the deities, then it would amount to the status of a theif i.e., to an act of thief, because he is acting deceitfully. Indeed it has already been declared by the Bhagavat that 'He is called a man of deluded action'. Therefore the idea in the passage \[under study\] is this : Whosoever is desirous of attaining by easy means, the supernatural power \[like anima etc.\], or of attaining emancipation, he should enjoy the objects as and when they are brought, \[and enjoy\] just with the aim of simply alliviating the impatience of the \[deities of the\] senses.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इष्टान्भोगान् हि वो देवा दास्यन्ते यज्ञभाविताः ।  
+तैर्दत्तानप्रदायैभ्यो यो भुंक्ते स्तेन एव सः ॥ १२ ॥
+
+अनेन सहजन्मना यज्ञेन क्रियमाणेन यूयं प्रसविष्यध्वं  
+सवं सन्तानमवाप्स्यथ वृद्धिं गमिष्यथेत्यर्थः ।  
+प्रसविष्यध्वतिप्रयोगश्छान्दसः, अन्यत्रापि एवं द्रष्टव्यः । एष च  
+युष्माकनुष्ठीयमानः सन् इष्टकामधुक् भवतु क्रियाफलत्वेन  
+अभिमतान् पुमान् स्वर्गादिभोगान् दुग्धां पूरयतु । किमनेन कुर्म  
+इत्याह मनेन देवान् इन्द्रप्रभृतीन् भावयत  
+शास्त्रोपदिष्टेतिकर्तव्यताविष्टेन यज्ञेन तर्पितान् सतस्तृप्तिलक्षणां  
+सत्तां लम्बयतेत्यर्थः । ? च एवं भवद्भिरिष्टत्वात् तृप्ताः सन्तो  
+युष्मान् भावयन्तु वर्धन्तु  
+नरकतिर्यक्त्वादिपतनलक्षणादभावादुत्तारयन्तु वा ।  
+एवम्योन्यभावनपराः सन्तः परं श्रेयः यथाभिमतमभ्युदयम्  
+अवाप्स्यथ लप्स्यध्वे । यस्मात् यज्ञेन यागेन भाविताः सन्तो  
+देवाष्टान्? अभिप्रेतान् कामान् भोगान् युष्मभ्यं दास्यन्ते
+
+प्. ७०) प्रतिपादयिष्यन्ति । एवं तैः देवैः दत्तान् भोगान् एभ्यः देवेभ्यो  
+यज्ञविधिना अनुपहृत्य यः तान् कामानश्नाति, स स्तेनः चौर एव  
+देवद्रव्यापहारिप्रत्यवायेन युज्यते इत्यर्थः । एतदन्तं  
+प्रजापतिवचनम्, अतः परं भगवद्वाक्यम् ॥ १२ ॥
 </details>
 </details>
 
@@ -263,6 +316,16 @@ indeed, a robber.'
 दास्यन्ते will give; यज्ञभाविताः nourished by sacrifice; तैः by them;
 दत्तान् give; अप्रदाय without offering; एभ्यः to them; यः who; भुङ्क्ते
 enjoys; स्तेनः thief; एव verily; सः he.Commentary When the gods are pleased with you sacrifices; they will bestow on you all the desired objects such as children; cattle; property; etc. He who enjoys what has been given to him by the gods; i.e.; he who gratifies the cravings of his own body and the senses without offering anything to the gods in return is a veritable thief. He is really a dacoit of the property of the gods.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"Being entertained by sacrifices the gods will surely bestow on you the desired enjoyments. He who enjoys what is given by them without offering it to them, is indeed a thief.
+</details>
+
+<details><summary>Telang</summary>
+
+For pleased with the sacrifices, the gods will give you the enjoyments you desire. And he who enjoys himself without giving them what they have given, is, indeed, a thief.'
 </details>
 </details>
 

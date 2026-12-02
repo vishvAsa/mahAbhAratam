@@ -43,6 +43,11 @@ title = "32 यदृच्छया चोपपन्नम्"
 
 2.32 Only the fortunate Ksatriyas, i.e., the meritorious ones, gian such a war as this, which has come unsought, which is the means for the attainment of immeasurable bliss, and which gives an unobstructed pathway to heaven.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Fortunate Kshatriyas, Pārtha! meet with such an unsolicited war, leading unhindered to the door of Svarga.’
+</details>
 </details>
 
 </div>
@@ -164,9 +169,27 @@ remaind fully engaged in their immediate duty.\]
 इत्यर्जुनोक्तमपाकृतम्।
 </details>
 
+
 <details><summary>रामरायः - ३२</summary>
 
 यदृच्छयेति। ‘हे पार्थ ! सुखिनः क्षत्रियाः यदृच्छया चोपपन्नमपावृतं स्वर्गद्वारमीदृशं युद्धं लभन्ते’ इत्यन्वयः। ये लभन्ते ते सुखिनो न किमिति भाष्यं त्वर्थात् सिद्धार्थकथनम्॥३२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Happy Kshatriyas, O son of Prithâ, find such a battle as this, come of itself, an open door to heaven.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यदृच्छयेति । हे पार्थ पृथापुत्र, यदृच्छयैवोपपन्नं अयत्नप्राप्तमपावृतं चोद्घाटितकपाटं स्वर्गद्वारं स्वर्गप्राप्तिद्वारभूतं युद्धमीदृशं सुखिनः स्वर्गसुखार्थिनः धन्याः क्षत्रियाः पुण्येन लभन्ते । भाग्यवतामेवेदृशं युद्धमभ्यागच्छतीत्यर्थः । युद्धे मृतस्याप्यस्ति स्वर्गसुखमित्यत उभयथापि फलहेतुत्वादवश्यं युद्धं कर्तव्यमित्यर्थः ।  
+मुमुक्षोर्मोक्षसाधने विध्युक्ते स्वधर्मे प्रमादो मास्त्विति ज्ञापयितुं स्वधर्मतया कर्तव्यत्वेन प्राप्तस्य युद्धस्याकरणे प्रत्यवायाऽकीर्त्याद्यनर्थपरम्परा आयास्यतीति नयभयाभ्यामर्जुनं स्वधर्मे प्रवर्तयति पञ्चभिः । तत्रायेन हिंसारूपत्वादोषाय भवतीति वा तेषु स्वीयत्वभ्रमेण वा स्वधर्मे युद्धं त्यक्ष्यसि चेत्प्रत्यवायः कीर्तिनाशश्चोभाभ्यामिहपरलोकभ्रंशः स्यादित्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदृच्छयेति । हे पार्थ ! यदृच्छया अप्रयत्नतश्चोपपन्नमपावृतमुद्घाटितकवाटं स्वर्गद्वारमीदृशं युद्धं ये लभन्ते क्षत्रियाः त एव सुखिनः सुखभोगिन इत्यर्थः ।  
+ऽस्वजनं हि कथं हत्वाऽ इति यदुक्तं तदसाधु, स्वधर्मानुष्ठातुः स्वर्गदर्शनात् तदकरणे प्रत्यवायस्यावश्यंभावित्वात् स्वधर्मानुष्ठानं कर्तव्यमेवेत्याह—
 </details>
 </details>
 
@@ -184,6 +207,11 @@ remaind fully engaged in their immediate duty.\]
 
 ॥2.32॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And by chance (Fortune) has sought (thee); the gates of Heaven are thrown open. Only the happy Kshatriyas, O Partha, come upon such a war,
+</details>
 </details>
 
 </div>
@@ -199,6 +227,12 @@ remaind fully engaged in their immediate duty.\]
 <details><summary>शङ्करनारायणः</summary>
 
 2.32 Yadrcchaya etc. A war of this nature, because it is conducive to the heaven, should not be avoided even by other such Ksatriyas who are full of desires How much less \[it is to be avoided\] in the case of one to whom the science of knowledge of this nature has been taught ; This is what is intended to be conveyed \[here\] And the verse does not at all end with \[determining how to attain\] the heaven. The very thing (i.e. sin), fearing which you withdraw from the battle, will befall you branching off hundredfold. This \[the Lord\] says-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यदृच्छया चोपपन्नं स्वर्गद्वारमपावृतम् ।  
+सुकृतात्क्षत्रियाः पार्थ लभन्ते युद्धमीदृशम् ॥ ३३ ॥
 </details>
 </details>
 
@@ -270,6 +304,16 @@ remaind fully engaged in their immediate duty.\]
 <details><summary>शिवानन्दः - टीका</summary>
 
 2.32 यदृच्छया of itself; च and; उपपन्नम् come; स्वर्गद्वारम् the gate of heaven; अपावृतम् opened; सुखिनः happy; क्षत्रियाः Kshatriyas; पार्थ O Partha; लभन्ते obtain; युद्धम् battle; ईदृशम् such.Commentary The scriptures declare that if a Kshatriya dies for a righteous cause on the battlefield; he at once goes to heaven.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And happy, O Pārtha, are the Kshatriyas who get such a battle, which has come of its own accord, and is an open gateway to heaven.
+</details>
+
+<details><summary>Telang</summary>
+
+Happy those Kshatriyas, O son of Prithâ! who can find such a battle (to fight)--come of itself --an open door to heaven!
 </details>
 </details>
 

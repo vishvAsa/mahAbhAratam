@@ -32,6 +32,11 @@ title_full = "092 महर्षि लोमशके मुखसे इन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa continued, 'Listen now, O Yudhishthira, to what Dhananjaya hath said: 'Cause my brother Yudhishthira to attend to the practice of virtue which leadeth to prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयेन चाप्युक्तं यत् तच्छृणु युधिष्ठिर।  
@@ -68,6 +73,11 @@ _लोमश मुनि कहते हैं—_ युधिष्ठि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with wealth of asceticism, thou art conversant with the highest morality, with ascetic austerities of every kind, with the eternal duties of kings blessed with prosperity, and the high and sanctifying merit that men obtain from tirthas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् परमं वेद पावनं पुरुषं प्रति।  
@@ -93,6 +103,11 @@ _लोमश मुनि कहते हैं—_ युधिष्ठि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Persuade thou the sons of Pandu to acquire the merit attaching to tirthas. Do thou with thy whole soul persuade the king to visit the tirthas and give away kine.' This is what Arjuna said unto me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा तीर्थानि गच्छेत गाश्च दद्यात् स पार्थिवः।  
@@ -112,6 +127,11 @@ _लोमश मुनि कहते हैं—_ युधिष्ठि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed he also said, 'Let him visit all the tirthas protected by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +153,11 @@ _लोमश मुनि कहते हैं—_ युधिष्ठि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wilt also protect him from Rakshasas, and watch over him in inaccessible regions and rugged mountain breasts. And as Dadhichi had protected Indra, and Angiras had protected the Sun, so do thou, O best of regenerate ones, protect the sons of Kunti from Rakshasas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दधीच इव देवेन्द्रं यथा चाप्यङ्गिरा रविम्।  
@@ -153,6 +178,11 @@ _लोमश मुनि कहते हैं—_ युधिष्ठि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Along the way are many Rakshasas, huge as mountain-cliffs. But protected by thee these will not be able to approach the sons of Kunti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यातुधाना हि बहवो राक्षसाः पर्वतोपमाः।  
@@ -172,6 +202,11 @@ _लोमश मुनि कहते हैं—_ युधिष्ठि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Obedient to the words of Indra and at the request of Arjuna also protecting thee from dangers, I shall wander with thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +234,11 @@ _लोमश मुनि कहते हैं—_ युधिष्ठि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Before this, O son of the Kuru race, I have twice visited the tirthas. With thee I shall repair to them for the third time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विस्तीर्थानि मया पूर्वं दृष्टानि कुरुनन्दन।  
@@ -224,6 +264,11 @@ _लोमश मुनि कहते हैं—_ युधिष्ठि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Yudhishthira, Manu and other royal Rishis of meritorious deeds had undertaken journeys to tirthas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं राजर्षिभिर्याता पुण्यकृद्भिर्युधिष्ठिर ।  
@@ -244,6 +289,11 @@ _लोमश मुनि कहते हैं—_ युधिष्ठि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, a trip to them is capable of dispelling all fear, O king! They that are crooked-minded, they that have not their souls under control, they that are illiterate and perverse, do not, O Kauravya, bathe in tirthas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानृजुर्नाकृतात्मा च नाविद्यो न च पापकृत्।  
@@ -263,6 +313,11 @@ _लोमश मुनि कहते हैं—_ युधिष्ठि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But thou art ever of a virtuous disposition and conversant with morality and firm in thy promises. Thou wilt surely be able to free thyself from the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +350,11 @@ _लोमश मुनि कहते हैं—_ युधिष्ठि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For, O son of Pandu, thou art even as king Bhagiratha, or Gaya, or Yayati, or any one, O son of Kunti, that is like them.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा भगीरथो राजा राजानश्च गयादयः।  
@@ -319,6 +379,11 @@ _लोमश मुनि कहते हैं—_ युधिष्ठि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira answered, 'I am so overwhelmed with delight, O Brahmana, that I cannot find words to answer thee. Who can be more fortunate than he who is remembered even by the lord of the celestials?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +412,11 @@ _युधिष्ठिर बोले—_ महर्षे! आपके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who can be more fortunate than he who hath been favoured with thy company, who hath Dhananjaya for a brother, and who is thought of by Vasava himself?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवता संगमो यस्य भ्राता चैव धनंजयः।  
@@ -367,6 +437,11 @@ _युधिष्ठिर बोले—_ महर्षे! आपके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As to thy words, O illustrious one, in respect of a trip to the tirthas, my mind had already been made up at the words of Dhaumya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च मां भगवानाह तीर्थानां दर्शनं प्रति।  
@@ -386,6 +461,11 @@ _युधिष्ठिर बोले—_ महर्षे! आपके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Brahmana, I shall start, at whatever hour thou mayst be pleased to appoint, on the proposed journey to tirthas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +498,11 @@ _युधिष्ठिर बोले—_ महर्षे! आपके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this is my firm resolve!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गमने कृतबुद्धिं तु पाण्डवं लोमशोऽब्रवीत्।  
@@ -447,6 +532,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Lomasa then said unto Yudhishthira, who had made up his mind to start on the proposed journey, 'O mighty king, be thou light as regards thy retinue, for by this thou wilt be able to go more easily!'
+
+"Yudhishthira then said, 'Let those mendicants and Brahmanas and Yogis that are incapable of bearing hunger and thirst, the fatigues of travel and toil, and the severity of winter, desist.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +585,11 @@ _युधिष्ठिर बोले—_ जो भिक्षाभोज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let those Brahmanas also desist that live on sweetmeats, and they also that desire cooked viands and food that is sucked or drunk as well as meat. And let those also remain behind that are dependent on cooks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽपि सर्वे निवर्तन्तां ये च सूदानुयायिनः।  
@@ -520,6 +617,13 @@ _युधिष्ठिर बोले—_ जो भिक्षाभोज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let those citizens that have followed me from motives of loyalty, and whom I have hitherto kept on proper stipends, repair to king Dhritarashtra. He will give them their allowances in due time. If, however, that king refuses to grant them proper allowances, the king of the Panchalas will, for our satisfaction and welfare, give them these.'"
+
+Vaisampayana continued, "And thereupon oppressed with grief, the citizens and the principal Brahmanas and Yatis set out for Hastinapura.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +687,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And out of affection for Yudhishthira the just, the royal son of Amvika received them properly, and gratified them with proper allowances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् सर्वान् धर्मराजस्य प्रेम्णा राजाम्बिकासुतः।  
@@ -602,6 +711,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the royal son of Kunti, with only a small number of Brahmanas, abode for three nights at Kamyaka, cheered by Lomasa."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

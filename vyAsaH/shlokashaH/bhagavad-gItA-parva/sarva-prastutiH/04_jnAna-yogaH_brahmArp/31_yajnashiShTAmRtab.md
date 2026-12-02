@@ -42,6 +42,13 @@ title = "31 यज्ञशिष्टामृतभुजो यान्त�
 'great sacrifices' etc., will not be able to achieve human ends which are associated with the material world and are called by the names of virtue, wealth and worldly satisfactions. How then can the man's supreme end called release (Moksa), which is other than these, be attained; As Moksa, man's supreme end, has been mentioned, other objectives different from it, are named 'this world.' That is, indeed, the material world.
 \[Perhaps the idea is that all types of sacrificers should perform the Panca-Maha-Yajnas, and take the remnants of it as their daily food. Only in this way can we give some meaning to 'ambrosial food' connected with the performance of all the various kinds of sacrifice mentioned in the above verses.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+30½. 'The eaters of the nectar-like remnants of yajña-offered food repair to the eternal Brahm.'
+
+'To the non-sacrificer, this world is not; whence the other (world), O Kuru-best!?'
+</details>
 </details>
 
 </div>
@@ -140,11 +147,23 @@ among the Kurus!
 कुरुसत्तम।
 </details>
 
+
 <details><summary>रामरायः - ३१</summary>
 
 यज्ञेति। ननु दैवयज्ञस्यान्नमयत्वादाज्यमयत्वान्मांसमयत्वाद्वा तत्र हुतावशिष्टममृतशब्दवाच्यमन्नाज्यमांसान्यतमं लभ्यते भोक्तुं तत्कर्तुः; कथं पुनर्योगयज्ञादिषु भोक्तव्यलाभ इत्यत आह— तच्छिष्टेन कालेनेति। यज्ञशिष्टममृतं भुञ्जत इत्येकोऽर्थः। यज्ञशिष्ट- कालेन अमृतं भुञ्जत इत्यन्योऽर्थः। अतो नानुपपत्तिरित्यर्थः। यथोक्तयज्ञकारिणामपि सकामत्वे न ब्रह्मप्राप्तिरित्याह— मुमुक्षवश्चेदिति। ननु किं सहसा यान्ति, उत चिरकालेनेत्यत आह— कालेति। ज्ञानयज्ञनिष्ठानामचिरेणैव ब्रह्मप्राप्तिरन्येषां तु चित्तशुद्धिज्ञानप्राप्तिद्वारा चिरकालादेवेति भावः। ननु कथमिदं ज्ञायते? अत आह— सामर्थ्यादिति। ‘ब्रह्मविद् ब्रह्मैव भवति’ ‘तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेने’ति च श्रुतिसामर्थ्यादित्यर्थः। यद्वा ‘तेऽर्चिषमभिसम्भवन्ती’त्यादिगतिश्रुतिसामर्थ्यादि- त्यर्थः। अयं लोको मनुष्यलोको मनुष्यलोकाभावो नाम मनुष्यलोकभोग्यपशुकलत्रान्नाद्यभावः। अन्यः स्वर्गादिः। विशिष्टसाधनानि तत्तन्नियतयज्ञादिसाधनानि। कुरुश्रेष्ठस्यार्जुनस्य दर्शितयज्ञसम्पादनं सुलभमेवेति सूचयितुमाह— कुरुसत्तमेति॥३१॥
 
 [[२४६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Eating of ambrosia, the remnant of the sacrifice, they go to Eternal Brahman. This world is not for the non-sacrificer; whence the other?—O best of Kurus.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यज्ञेति । यज्ञानां शिष्टं च तदमृतं चेति यज्ञशिष्टामृतम् , तद् भुञ्जत इति यज्ञशिष्टामृतभुजः यथोक्तयज्ञान् कृत्वा तच्छिष्टेन कालेन विधिचोदितान्नाख्यामृतभोक्तारः मुमुक्षवश्चेत् चित्तशुद्धिद्वारेण क्रमात् सनातनं ब्रह्म यान्ति । पूर्वोक्तयज्ञेष्वेको ऽपि यज्ञो येन नानुष्ठीयते तस्याधःपतनं प्रकटीकरोति — नायं लोको ऽस्तीति । क्षत्रियेषु कुरवः सन्तः भीष्मादयः, तेषु पाण्डवाः सत्तमाः, तेष्वर्जुनस्य भगवद्विभूतित्वेन सत्तमत्वात् हे कुरुसत्तम ! उक्तयज्ञानामेको ऽपि यज्ञो येन नानुष्ठीयते सो ऽयज्ञः । तस्य सर्वप्राणिसाधारणो ऽयं मनुष्यलोको ऽपि नास्ति । तद्विपरीतत्वेनान्यस्वभावकवलिताविद्याद्वयतत्कार्यत्वेन प्रसिद्धो ब्रह्मात्मलोकः क्रमादक्रमाद्वा कुतः कथं स्यादित्यर्थः ।  
+पूर्वोक्तयज्ञानां स्वकपोलकल्पितत्वात् न ते प्रमाणभूतवेदानुग्राह्या भवन्तीति तत्राह—
 </details>
 </details>
 
@@ -173,6 +192,11 @@ among the Kurus!
 इति पृथक् यज्ञो ज्ञातव्यः। इदमेवास्तु व्याख्यानं श्रौतत्वात्किं
 पूर्वेणेत्यत आह **अन्यदपी**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those who eat of the Amrita remains of what has been offered (to the gods) in sacrifice, reach the eternal Brahman. But, for the non-sacrificer this world does not exist, Oh the best of the Kurus, much less the other.
+</details>
 </details>
 
 </div>
@@ -188,6 +212,14 @@ among the Kurus!
 <details><summary>शङ्करनारायणः</summary>
 
 4.31 Yajna-etc. They enjoy the nectar of the Parananda and the Nirananda, which is of the nature of relaxing in their own Self and which has been ordained-i.e., brought about - by the sacrifice and which is the remnant of the sacrifice in the form of satisfying \[the deities of\] their own sense-organs. Yet, remaining as Brahman Itself, they get themselves mixed \[in this mundane life\] to their heart-content. Here we refrain \[ourselves\] from the free talk of clearly disclosing what is highly secret. Further, here a good amount of tasty secret has been kept well hidden. Yet, this becomes an object of \[actual\] chewing and \[thus\] becomes the cause for enjoying (realising) what is Real, in the case of those persons whose \[bodily and internal\] elements have been ealised by the powerful medicines of the tradition learnt from the revered teachers, pleased with service, laden with very assiduous devotion. In this context other explanations have been offered by \[other\] commentators. However, let the intellectuals weigh and decide for themselves, those explanations and the etymological interpretations offered by our revered preceptors. So, look ! What is the use of the sport of criticising the statements of those commentators ; Hence let us stick to only what we have begun with.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नायं लोकोऽस्त्ययज्ञस्य कुतोऽन्यः कुरुसत्तम ॥ ३१ ॥
+
+अयज्ञस्य उभयरूपतया अपि यज्ञरहितस्य अयं लोकः दृष्ट एव  
+नास्तिकत्वात् सर्वजनद्वेष्यस्य सतो नास्ति । यदुक्तं
 </details>
 </details>
 
@@ -278,6 +310,16 @@ go to the eternal Brahman. This world is not for the man who does not perform sa
 4.31 यज्ञशिष्टामृतभुजः eaters of the nectar -- the remnants of the sacrifice; यान्ति go; ब्रह्म Brahman; सनातनम् eternal; न not; अयम् this;
 लोकः world; अस्ति is; अयज्ञस्य of the nonsacrificer; कुतः how; अन्यः
 other; कुरुसत्तम O best of the Kurus.Commentary They go to the eternal Brahman in course of time after attaining the knowledge of the Self through purification of the mind by performing the above sacrifices. He who does not perform any of these is not fit even for this miserable world. How then can he hope to get a better world than this (Cf.III.13)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Eating of the ambrosial food after the sacrifice, they attain the eternal Brahman. (Even) this world is not for the non-sacrificing, much less the other, O best of the Kurus (Arjuna).
+</details>
+
+<details><summary>Telang</summary>
+
+Those who eat the nectar-like leavings of the sacrifice repair to the eternal Brahman. This world is not for those who perform no sacrifice, whence (then) the other, O best of the Kauravas!
 </details>
 </details>
 

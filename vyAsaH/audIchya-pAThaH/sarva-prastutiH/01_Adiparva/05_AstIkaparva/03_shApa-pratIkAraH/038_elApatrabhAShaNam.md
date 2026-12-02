@@ -33,6 +33,13 @@ title_full = "038 वासुकिकी बहिन जरत्कारु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'Hearing the respective speeches of all the snakes, and hearing also the words of Vasuki, Elapatra began to address them, saying, 'That sacrifice is not one that can be prevented.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्पाणां तु वचः श्रुत्वा सर्वेषामिति चेति च।  
@@ -58,6 +65,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nor is king Janamejaya of the Pandava race from whom this fear proceedeth, such that he can be hindered. The person, O king, who is afflicted by fate hath recourse to fate alone; nothing else can be his refuge. Ye best of snakes, this fear of ours hath fate for its root. Fate alone must be our refuge in this. Listen to what I say. When that curse was uttered, ye best of snakes, in fear I lay crouching on the lap of our mother. Ye best of snakes, and O lord (Vasuki) of great splendour, from that place I heard the words the sorrowing gods spake unto the Grandsire. The gods said, 'O Grandsire, thou god of gods who else than the cruel Kadru could thus, after getting such dear children, curse them so, even in thy presence? And, O Grandsire, by thee also hath been spoken, with reference to those words of hers, 'Be it so.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स यज्ञो न भविता न स राजा तथाविधः।  
@@ -73,6 +85,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 नेति भवितैवेत्यर्थः न तथाविधः यस्य राष्ट्रमृत्विजः स्वरुपं वा द्रष्टुं शक्यं तादृशं न भवति। मन्त्रवीर्यसम्पन्नत्वात्॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न स यज्ञो न भविता इत्यत्र स यज्ञः भवदुक्तविधया न भवितेति न, स राजाऽपि न भवितेति न इति नञावृत्त्या योजनीयम् । भवद्भिर्यज्ञविघ्नोऽपि कर्तुं न शक्यते, राजवधोऽपि कर्तुं न शक्यत इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -82,6 +99,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We wish to know the reason why thou didst not prevent her.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +140,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Brahman replied, 'The snakes have multiplied. They are cruel, terrible in form and highly poisonous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिदं चैवमस्माकं भयं पन्नगसत्तमाः।  
@@ -147,6 +174,14 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 अहमिति युग्मं वक्तुर्व्याकुलत्वात्समानार्थे सम्बोधनद्वयम्। देवानां वचः समश्रौषमिति सम्बन्धः। वच एवाऽऽह। तीक्ष्णास्तीक्ष्णा इति स्त्रिय इति शेषः। पुत्रमपि शपन्तीनां स्त्रीणां दौष्ट्यमालक्ष्य हा कष्टं कथं स्त्रीसङ्गिनां सुखं स्यादिति चिन्तया दुःखार्तानाम्॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तदिदं दैवमस्माकं भयम् इत्यत्र दैवं देवाज्जातम् ।
+
+देवानां पन्नगश्रेष्ठा इत्यत्र पितामहं मम मातुरग्रे आगत्य स्थितं  
+पितामहम् उपागम्य सहायेनोपागम्य ‘इयं कद्रू तीक्ष्णा’ इति वदतां दुःखार्तानां महात्मनां देवानाम वचः भयात् अदृष्टपूर्वब्रह्मादिभयङ्करपुरुषदर्शनोत्थभयात् मातुरुत्सङ्गमारूढः स(मा)मश्रौषमिति पूर्वेण सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +196,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From desire of the good of my creatures, I did not prevent Kadru then.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +244,11 @@ _देवता बोले—_ पितामह! देवदेव! ती
 
 तथेति त्वयाप्येतन्नोपेक्षणीयमिति भावः॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कारणं यन्न वारिता इत्यत्र यत् यस्मात्कारणात् समीपस्थोऽपि त्वं वारिता शापस्य निवारयिता न, यद्वा शापकर्त्री सा त्वया न वारिता न निवारिता एतत्कारणं विज्ञातुमिच्छाम इति सम्बन्धः । ‘यन्न वारितम्’ इति पाठे स्पष्टोऽर्थः । ‘मातुरुत्सङ्गमारूढः देवानां वचः स(मा)मश्रौषम्’ इति वचनात् ‘तवाग्रतः’ इति वचनात् ‘यन्न वारिता’ इति वचनात् ‘सत्यस्य च तथाग्रतः’ इति प्रागुक्तवासुकिवचनाच्च देवैः सह ब्रह्मा शापदानसमये अधार्मिकसर्पनाशाय शापमनुमन्तुं धार्मिकसर्परक्षणाय शापपरिहारं च सूचयितुं कद्रूगृहं प्रत्यागत इति कथा कथितप्रायेति ज्ञेयम् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +263,11 @@ _देवता बोले—_ पितामह! देवदेव! ती
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those poisonous serpents and others who are sinful, biting others for no faults, shall, indeed, be destroyed, but not they who are harmless and virtuous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +293,11 @@ _ब्रह्माजीने कहा—_ इन दिनों भय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hear also, how, when the hour comes, the snakes may escape this dreadful calamity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +344,11 @@ _ब्रह्माजीने कहा—_ इन दिनों भय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There shall be born in the race of the Yayavaras a great Rishi known by the name of Jaratkaru, intelligent, with passions under complete control.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यायावरकुले धीमान् भविष्यति महानृषिः।  
@@ -310,6 +370,11 @@ _ब्रह्माजीने कहा—_ इन दिनों भय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Jaratkaru shall have a son of the name of Astika. He shall put a stop to that sacrifice. And those snakes who shall be virtuous shall escape therefrom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पुत्रो जरत्कारोर्भविष्यति तपोधनः।  
@@ -320,6 +385,11 @@ _ब्रह्माजीने कहा—_ इन दिनों भय�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन्हींके आस्तीक नामका एक महातपस्वी पुत्र उत्पन्न होगा जो उस यज्ञको बंद करा देगा। अतः जो सर्प धार्मिक होंगे, वे उसमें जलनेसे बच जायँगे॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रतिषेत्स्यति तं तदा इत्यत्र प्रतिषेत्स्यति प्रतिषेधं करिष्यति ।
 </details>
 </details>
 
@@ -335,6 +405,11 @@ _ब्रह्माजीने कहा—_ इन दिनों भय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods said, 'O thou truth-knowing one, on whom will Jaratkaru, that foremost Muni, gifted with great energy and asceticism, beget that illustrious son?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +435,11 @@ _देवताओंने पूछा—_ ब्रह्मन्! वे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Brahma answered, 'Gifted with great energy, that best Brahmana shall beget a son possessed of great energy on a wife of the same name as his.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +467,13 @@ _ब्रह्माजीने कहा—_ वे शक्तिशाल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vasuki, the king of the snakes, hath a sister of the name of Jaratkaru; the son, of whom I speak, shall be born of her, and he shall liberate the snakes.'
+
+"Elapatra continued, 'The gods then said unto the Grandsire, 'Be it so.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +505,11 @@ _ब्रह्माजीने कहा—_ वे शक्तिशाल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the lord Brahman, having said so unto the gods, went to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति तं देवाः पितामहमथाब्रुवन्।  
@@ -446,6 +538,11 @@ _एलापत्र कहते हैं—_ यह सुनकर दे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Vasuki, I see before me that sister of thine known by the name of Jaratkaru. For relieving us from fear, give her as alms unto him (i.e., the Rishi), Jaratkaru, of excellent vows, who shall roam abegging for a bride. This means of release hath been heard of by me!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

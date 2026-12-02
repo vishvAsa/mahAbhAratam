@@ -40,6 +40,11 @@ title = "08 भवान्भीष्मश्च कर्णश्च"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Thyself, Bhīshma and Karṇa, Kṛipa and Samitiñjaya, Aṣvatthāma and Vikarṇa, and Saumadatti with them.
+</details>
 </details>
 
 </div>
@@ -112,11 +117,28 @@ starts from 2.10.
 इत्यादिविशेषणैः।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 **भवान् इति**। द्रोणाचार्येत्य् अर्थः। **समितिं** सङ्ग्रामं जयतीति समितिञ्-जय इति कृप-विशेषणम्[^५_१८]। **सौमदत्तिर्** भूरिश्रवाः॥८॥
 
 [^५_१८]: ५. “सर्व-विशेषणं वा” इत्य्-अपि पाठः।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"Thyself and Bhîshma, and Karṇa, and also Kripa, the victor in war, Asvatthâman and Vikarṇa, and also Jayadratha, the son of Somadatta;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+भवानिति । भवान्, भीष्मः, कर्णः, कृपः कृपाचार्यः, समितिं वीराणामपि युद्धक्रियां जयतीति समितिंजयो युद्धे दुर्जयोऽश्वत्थामा, विकर्णश्च, सौमदत्तिः सोमदत्तस्यापत्यं भूरिश्रवाः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+भवान्द्रोण इत्यारभ्य सौमदत्त्यन्ताः प्रख्यातपराक्रमा इत्यर्थः ।  
+स्वसेनायाः परिशिष्टसंख्यानं निरस्यति- अन्ये चेति ।
 </details>
 </details>
 
@@ -140,6 +162,46 @@ starts from 2.11.
 ॥1.8॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"Thyself and Bhishma, and Karna, and Kripa the victorious in battle, Aswathama, and Vikarna; so also (Bhurisravas) the son of Somadatta;
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+युष्मत्पदैः प्रातियोग्यात्तद्युतैश्च क्रियापदैः ..  
+अस्मत्पदैरान्तरत्वात् क्रियार्थैश्च तदन्वयैः .  
+परोक्षत्वात्तत्पदैश्च मुख्यवाच्यः स एव तु ..  
+सर्वान् वेदानधित्यैव प्रज्ञाधिक्येन हेतुना .  
+श्वेतकेतुरहङ्कारात्प्रायशो नास्मि मानुषः ..  
+देवो वा केशवांशो वा नैषा प्रज्ञाऽन्यथा भवेत् .  
+एवं महत्त्वबुद्ध्यैव दर्पपूर्णोऽभ्यगात्पितुः ..  
+सकाशमाकृताचारं तं दृष्ट्वा स्तब्धमज्ञवत् .  
+पितोवाच कुतः वपुत्र स्तब्धता त्वामुपागता ..  
+प्रायो नारायणं देवं नैव त्वं पृष्टवानसि .  
+यस्मिन् ज्ञाते त्वविज्ञातज्ञानादीकां फलं भवेत् ..  
+प्राधान्यात्सदृशत्वाच्च तदधीनमिति स्फुटम् .  
+तत्सृष्टं चेति विज्ञातं फलवद्धि भवेज्जगत् ..  
+स्वातन्त्र्येणास्य विज्ञानं मिथ्याज्ञानमनर्थकृत् .  
+यथा चैवैकमृत्पिण्डज्ञानादेः सदृश्त्वतः .  
+मृण्मयं तदकार्यं च ज्ञातं मृदिति वै भवेत् ..  
+यथैव मृत्तिकेत्यादिनित्यनामप्रवेदनात् .  
+वाचारब्धमनित्यं तु ज्ञातं तन्मूलमित्यपि ..  
+एवं कारणभूतोऽसौ भगवान् पुरुषोत्तमः .  
+प्रधानश्च स्वतन्त्रश्च तन्मूलमखिलं जगत् ..  
+तदाधारं विमुक्तौ च तदधीनं सदै स्थितम् .  
+स सूक्ष्मो व्यापकः पूर्णस्तदीयमखिलं जगत् .  
+तस्मात्तदीयस्त्वमसि नैव सोऽसि कथञ्चन ..  
+यथा पक्षी च सूत्रं च नानावृक्षरसा अपि .  
+यथा नद्यः समुद्रश्च यथा वृक्षपरावपि ..  
+यथा धानाः परश्चैव यथैव लवणोदके .  
+यथा पुरुषदेशौ च यथाऽज्ञज्ञानदावपि ..  
+यथा स्तेनापहार्यो च तथा त्वं च परस्तथा .  
+भिन्नौ स्वभावतो नित्यं नानयोरेकता क्वचित् ..  
+एवं भेदोऽखिलस्यापि स्वतन्त्रात्परमेश्वरात् .  
+परतन्त्रं स्वतन्त्रेण कथमैक्यमवाप्नुयात् ..
+</details>
 </details>
 
 </div>
@@ -149,7 +211,16 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.2 1.9॥ किं वा अनेन बहुपरिगणनेन +++(K omits बहु )+++। इदं तावद्वस्तुतत्त्वम् इत्याह ।
+[[अग्रे व्याख्यातम्]]
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. १२) सैन्ये महति ये सर्वे नेतारः शूरसंमताः ।  
+भवान्भीष्मश्च कर्णश्च कृपः शल्यो जयद्रथः ॥ ८ ॥
+
+अश्वत्थामा विकर्णश्च सौमदत्तिश्च वीर्यवान् ।  
+अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः ॥ ९ ॥
 </details>
 </details>
 
@@ -229,6 +300,16 @@ Asvatthaman, and Vikarna, and Somadatta's son, the valourous;
 
 1.8 भवान् yourself; भीष्मः Bhishma; च and; कर्णः Karna; च and; कृपः
 Kripa; च and; समितिञ्जयः victorious in war; अश्वत्थामा Asvatthama; the son of Dronacharya; विकर्णः Vikarna; च and; सौमदत्तिः the son of Somadatta; तथा thus; एव even; च and.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"Yourself, Bhishma, Karna and Kripa, the winner of battles; Asvatthāma, Vikarna and also the son of Somadatta.
+</details>
+
+<details><summary>Telang</summary>
+
+Yourself, and Bhîshma, and Karna, and Kripa the victor of (many) battles; Asvatthâman, and Vikarna, and also the son of Somadatta, and many other brave men, who have given up their lives for me, who fight with various weapons, (and are) all dexterous in battle.
 </details>
 </details>
 

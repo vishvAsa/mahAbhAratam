@@ -29,6 +29,11 @@ title_full = "103 नागलोकके नागोंका वर्णन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'This foremost of cities that thou beholdest and which resembles the Amaravati of the chief of the celestials himself, is known by the name of Bhogavati. It is ruled over by Vasuki, the king of the Nagas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं भोगवती नाम पुरी वासुकिपालिता।  
@@ -54,6 +59,11 @@ _नारदजी बोले—_ मातले! यह नागराज 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Shesha dwelleth here, who, in consequence of his ascetic austerities of the foremost order, is able to support this earth with all her vastness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष शेषः स्थितो नागो येनेयं धार्यते सदा।  
@@ -73,6 +83,11 @@ _नारदजी बोले—_ मातले! यह नागराज 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His body is like that of a white mountain. He is decked in celestial ornaments. He hath a thousand heads.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +115,11 @@ _नारदजी बोले—_ मातले! यह नागराज 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His tongues are blazing like flames of fire, and he is endued with great strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह नानाविधाकारा नानाविधविभूषणाः ।  
@@ -119,6 +139,11 @@ _नारदजी बोले—_ मातले! यह नागराज 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There dwell in happiness innumerable Nagas--sons of Surasa--possessed of diverse forms, and decked on ornaments of diverse kinds, bearing the signs of gems, Swastika, circles and drinking vessels. All of them endued with great strength are by nature fierce. Some have a thousand heads, some five hundred, and some three. And some have two heads, and some five, and some have seven faces.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +169,11 @@ _नारदजी बोले—_ मातले! यह नागराज 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all of them are possessed of huge bodies that resemble the mountains stretching over the earth. Millions and tens of millions are they, in fact, uncountable, even as regards those of' them that belong to a single race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +215,11 @@ _नारदजी बोले—_ मातले! यह नागराज 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen, however, to me as I name a few of the more famous ones amongst them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहूनीह सहस्राणि प्रयुतान्यर्बुदानि च।  
@@ -220,6 +255,11 @@ _नारदजी बोले—_ मातले! यह नागराज 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are Vasuki, Takshaka, Karkotaka, Dhanjaya, Kaliya, Nahusha, Aswatara, Vakyakunda, Mani, Apurana, Khaga, Vamana, Elapatra, Kukura, Kukuna, Aryaka, Nandaka, Kalasa, Potaka, Kalilasaka, Pinjaraka, Airavata, Sumanmukha, Dadhimukha, Sankha, Nanda, Upanandaka, Apta, Kotaraka, Sikhi, Nishthuraka, Tittiri, Hastibhadra, Kumuda, Maylapindaka, the two Padmas, Pundarika, Pushpa, Mudgaraparnaka, Karavira, Pitharaka, Samvritta, Vritta, Pindara, Vilwapatra, Mushikada, Sirishaka, Dilipa, Sankha-sirsha, Jyotishka, Aparajita, Kauravya, Dhritarashtra, Kuhara, Krisaka, Virajas, Dharana, Savahu, Mukhara, Jaya, Vidhira, Andha, Visundi, Virasa, and Sarasa. These and many others there are amongst the sons of Kasyapa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +324,13 @@ _नारदजी बोले—_ मातले! यह नागराज 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+See O Matali, if there is anybody here whom thou canst elect.'
+
+"Kanwa continued, 'Matali, meanwhile, had been looking attentively at a person that stood by.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातलिस्त्वेकमव्यग्रः सततं संनिरीक्ष्य वै।  
@@ -308,6 +355,11 @@ _कण्व मुनि कहते हैं—_ राजन्! तब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after Narada had ceased speaking, the celestial charioteer with gratified mind asked the Rishi, saying, 'Of what race is he the delighter--that comely youth of great radiance--who standeth before Aryaka of Kauravya's line?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +400,11 @@ _मातलिने कहा—_ देवर्षे! यह जो कौ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who is his father, and who is his mother?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +456,13 @@ _कण्व मुनि कहते हैं—_ राजन्! मात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of what Naga's race is he? Indeed, of what line doth he stand as a high flag-staff? In consequence of his intelligence, his patience, his beauty, and his youth, my heart, O celestial Rishi, hath been attracted towards him. That youth will make the best of husbands for my Gunakesi.'
+
+"Kanwa continued, 'Beholding Matali's gratification at seeing the Naga called Sumukha, Narada informed him of the nobility of his parentage and of his feats. And he said, 'Born in the race of Airavata this prince of Nagas is named Sumukha. He is the favourite grandson of Aryaka, and the daughter's son of Vamana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐरावतकुले जातः सुमुखो नाम नागराट्।  
@@ -419,6 +483,11 @@ _नारदजी बोले—_ मातले! यह नागराज 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The father of this youth was, O Matali, the Naga called Chikura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्य हि पिता नागश्चिकुरो नाम मातले।  
@@ -438,6 +507,11 @@ _नारदजी बोले—_ मातले! यह नागराज 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Not long before was he slain by Vinata's Son.' Hearing this Matali became highly pleased, and addressing Narada, the charioteer said, 'This best of Nagas is, O sire, very acceptable to me for a son-in-law.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +538,11 @@ _नारदजी बोले—_ मातले! यह नागराज 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Make an endeavour to secure him, for I am highly pleased at the thought of bestowing on this Naga, O Muni, my dear daughter.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

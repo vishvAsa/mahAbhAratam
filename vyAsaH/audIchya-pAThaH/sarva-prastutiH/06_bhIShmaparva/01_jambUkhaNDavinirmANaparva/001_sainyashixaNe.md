@@ -41,6 +41,13 @@ title_full = "001 कुरुक्षेत्रमें उभय पक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Jamvu-khanda Nirmana Parva)
+
+OM! HAVING BOWED down to Narayana, and Nara, the most exalted of male beings, and also to the goddess Saraswati, must the word 'Jaya' be uttered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणं नमस्कृत्य नरं चैव नरोत्तमम्।  
@@ -65,6 +72,11 @@ title_full = "001 कुरुक्षेत्रमें उभय पक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Janamejaya said,--"How did those heroes, the Kurus, the Pandavas, and the Somakas, and the high-souled kings assembled together from various countries, fight?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +133,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"Listen thou, O lord of the earth, how those heroes,--the Kurus, the Pandavas, and the Somakas,--fought on the sacred plain of the Kurukshetra. Entering Kurukshetra, the Pandavas endued with great might, along with the Somakas, advanced, desirous of victory, against the Kauravas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽवतीर्य कुरुक्षेत्रं पाण्डवाः सहसोमकाः।  
@@ -145,6 +162,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accomplished in the study of the Vedas, all (of them) took great delight in battle. Expectant of success in battle, with their troops (they) faced the fight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +193,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Approaching the army of Dhritarashtra's son, those (warriors) invincible in battle stationed themselves with their troops on the western part (of the plain), their faces turned towards the east.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +230,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira, the son of Kunti, caused tents by thousands to be set up according to rule, beyond the region called Samantapanchaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समन्तपञ्चकाद् बाह्यं शिबिराणि सहस्रशः।  
@@ -228,6 +260,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole earth seemed then to be empty, divested of horses and men, destitute of cars and elephants, and with only the children and the old left (at home).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शून्या च पृथिवी सर्वा बालवृद्धावशेषिता।  
@@ -247,6 +284,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From the whole area of Jamvudwipa over which the sun sheds his rays, was collected that force, O best of kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +321,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men of all races, assembled together, occupied an area extending for many Yojanas over districts, rivers, hills, and woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकस्थाः सर्ववर्णास्ते मण्डलं बहुयोजनम्।  
@@ -298,6 +345,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That bull among men, king Yudhishthira, ordered excellent food and other articles of enjoyment for all of them along with their animals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +384,19 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Yudhishthira fixed diverse watch-words for them; so that one saying this should be known as belonging to the Pandavas. And that descendant of Kuru's race also settled names and badges for all of them for recognition during time of battle. [^g6_6_1_4_n1] [^g6_6_1_4_n2] [^g6_6_1_4_n3] [^g6_6_1_4_n4]
+
+[^g6_6_1_4_n1]: Tapas-kshetra because Kuru, the common ancestor of the rival houses, performed his ascetic austerities there. Since Kuru's time, many ascetics took up their abode there.
+
+[^g6_6_1_4_n2]: Some texts have Duddharsham for Durddharshas.
+
+[^g6_6_1_4_n3]: Literally, "gives heat".
+
+[^g6_6_1_4_n4]: 'Varna' is used here in the sense of races and not castes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शय्याश्च विविधास्तात तेषां रात्रौ युधिष्ठिरः।  
@@ -360,6 +425,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Beholding the standard-top of Pritha's son, the high-souled son of Dhritarashtra, with a white umbrella held over his head, in the midst of a thousand elephants, and surrounded by his century of brothers, began with all the kings (on his side) to array his troops against the son of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +471,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing Duryodhana, the Panchalas who took delight in battle, were filled with joy and blew their loud-sounding conches and cymbals of sweet sounds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा दुर्योधनं हृष्टाः पञ्चाला युद्धनन्दिनः।  
@@ -420,6 +495,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding those troops so delighted, Pandu's son and Vasudeva of great energy had their hearts filled with joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +521,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those tigers among men, Vasudeva and Dhananjaya, seated on one car, having felt great joy, both blew their celestial conches. And hearing the blare of Gigantea and the loud blast of Theodotes belonging unto the two, the combatants ejected urine and excreta. As other animals are filled with fear on hearing the voice of the roaring lion, even so became that force upon hearing those blasts. A frightful dust arose and nothing could be seen, for the sun himself, suddenly enveloped by it, seemed to have set.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हर्षं समागम्य वासुदेवधनंजयौ।  
@@ -460,6 +545,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A black cloud poured a shower of flesh and blood over the troops all around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +575,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All this seemed extraordinary.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +632,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A wind rose there, bearing along the earth myriads of stony nodules, and afflicting therewith the combatants by hundreds and thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ववर्ष तत्र पर्जन्यो मांसशोणितवृष्टिमान्।  
@@ -588,6 +688,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(For all that), O monarch, both armies, filled with joy, stood addrest for battle, on Kurukshetra like two agitated oceans.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभे सैन्ये च राजेन्द्र युद्धाय मुदिते भृशम्।  
@@ -613,6 +718,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, that encounter of the two armies was highly wonderful, like that of two oceans when the end of the Yuga is arrived.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोस्तु सेनयोरासीदद्भुतः स तु संगमः।  
@@ -633,6 +743,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The whole earth was empty, having only the children and the old left (at home), in consequence of that large army mustered by the Kauravas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +776,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the Kurus, the Pandavas, and the Somakas made certain covenants, and settled the rules, O bull of Bharata's race, regarding the different kinds of combat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते समयं चक्रुः कुरुपाण्डवसोमकाः ॥ २६ ॥  
@@ -686,6 +806,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Persons equally circumstanced must encounter each other, fighting fairly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +844,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And if having fought fairly the combatants withdraw (without fear of molestation), even that would be gratifying to us. Those who engaged in contests of words should be fought against with words. Those that left the ranks should never be slain. A car-warrior should have a car-warrior for his antagonist; he on the neck of an elephant should have a similar combatant for his foe; a horse should be met by a horse, and a foot-soldier, O Bharata; should be met by a foot-soldier. Guided by considerations of fitness, willingness, daring and might, one should strike another, giving notice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +887,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No one should strike another that is unprepared or panic-struck. One engaged with another, one seeking quarter, one retreating, one whose weapon is rendered unfit, uncased in mail, should never be struck.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -798,6 +933,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Car-drivers, animals (yoked to cars or carrying weapons) men engaged in the transport of weapons, players on drums and blowers of conches should never be struck.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न सूतेषु न धुर्येषु न च शस्त्रोपनायिषु।  
@@ -818,6 +958,11 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having made these covenants, the Kurus, and the Pandavas, and the Somakas wondered much, gazing at each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते समयं कृत्वा कुरुपाण्डवसोमकाः।  
@@ -837,6 +982,21 @@ _वैशम्पायनजीने कहा—_ पृथ्वीपत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having stationed (their forces thus), those bulls among men, those high-souled ones, with their troops, became glad at heart, their joy being reflected on their countenances." [^g6_6_1_5_n1] [^g6_6_1_5_n2] [^g6_6_1_5_n3] [^g6_6_1_5_n4] [^g6_6_1_5_n5]
+
+[^g6_6_1_5_n1]: This sloka is variously read. For bhauman in the first line some texts read bhimam which I have adopted. For sahasa in the second line some texts have rajasa, and then aditye (locative) for 'adityas'.
+
+[^g6_6_1_5_n2]: The Bombay text is evidently faulty here; it repeats the second half of the 7th sloka, making the second half of the 25th the first half of the 24th.
+
+[^g6_6_1_5_n3]: i.e., stragglers should not be slain.
+
+[^g6_6_1_5_n4]: Literally, "confiding."
+
+[^g6_6_1_5_n5]: The Bombay text has Castropanayishu; the Bengal texts have Castropojibishu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

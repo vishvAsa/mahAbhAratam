@@ -49,6 +49,11 @@ title = "11 श्री भगवानुवाच"
 
 2.11 The Lord said You are grieving for those who do not deserve to be grieved for. You also speak words of wisdom about the nature of the body and the self as follows: 'The ancestors fall degraded, deprived of the ritual oblations of food and water' (I. 42). There is no reason for such grief for those who possess the knowledge of the nature of the body and the self. Those who know the exact truth will not grieve for those bodies from which life has departed and for those from whome the principle of life has not departed. They do not grieve for bodies or souls. Hence, in you this contradiction is visible - your grief at the thought 'I shall slay them;' and at the same time your talk about righteousness and unrighteousness, as if it were the result of knowledge of the self as distinct from the body. Therefore you do not know the nature of the body nor of the self which is distinct from the body and is eternal. Nor do you know of duties like war etc., which (as duty) constitute the means for the attainment of the self, nor of the fact that this war (which forms a duty in the present context), if fought without any selfish desire for results, is a means for the attainment of the knowledge of the true nature of the self. The implied meaning is this: This self, verily, is not dependent on the body for Its existence, nor is It subjected to destruction on the death of the body, as there is no birth or death for It. Therefore there is no cause for grief. But the body is insentient by nature, is subject to change, and its birth and death are natural; thus it (body) too is not to be grieved for. First listen about the nature of the self.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Thou dost mourn for those thou shouldst not mourn for. Yet dost thou speak words of wisdom. The wise grieve not either as respects bodies (gatāsūn)footnote{Gatāsu: asu=life, gata=entered; hence that which life enters into is gatāsu, or matter (body) which life-energy vivifies. All matter can only form, cohere, separate, organize, transform &c., only by means of the life-force.} or as respects souls (agātāsūnfootnote{Ātma, is lit: self, it means soul, spirit, mind, God &c., according to context. I would prefer to keep the original term where it is likely to mean either individual soul or God, or that which is 'spirit,' as differentiated from 'matter.' Where it means 'individual spirit,' I translate ātmā as 'soul' instead of 'self.'} = ātmā).
+</details>
 </details>
 
 </div>
@@ -502,6 +507,7 @@ sense, and who are not to be grieved for. Hence your are a fool!.'
 पण्डितो भूत्वा शोकं माकार्षीरित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 अत्र च गीतास्वित्यर्थः। ‘एतदन्तो ग्रन्थो व्याख्येयः’ इत्यन्वयः। शोकमोहादयो ये संसारबीजभूता दोषाः, तेषामुद्भवस्य यत् कारणं, तस्य प्रदर्शनमेवार्थो यस्य, तत्त्वेन। प्राणिनां संसारबीजभूतशोकमोहादिदोषोद्भवं प्रतीदं कारणमिति दर्शयति दृष्ट्वेत्यादिः तूष्णीं बभूवेत्येतदन्तो ग्रन्थ इत्यर्थः। तथाहीति। तत्प्रदर्शनप्रकारमेव दर्शयामीति प्रतिज्ञायामव्ययमिदम्। अर्जुनेनात्मनः शोकमोहौ ‘कथं भीष्ममहं संख्ये’ इत्यादिना दर्शितौ इत्यन्वयः। अहमेतेषां ममैत इति। ‘अहमेतदीयः’ ‘एते मदीयाः’ इति प्रत्ययौ ज्ञाने निमित्ते हेतू यस्य, तस्य स्नेहस्य विच्छेदः नाशः आदिर्येषां तानि स्नेहविच्छेदादीनि निमित्तानि ययोस्तौ तथोक्तौ। अनात्मीयेष्वात्मीयत्वभ्रमः, अनन्यदीये आत्मनि अन्यदीयत्वभ्रमश्च आत्मनः अनात्मीयेषु पुत्रादिषु स्नेहं जनयित्वा तद्विच्छेदादिना शोकमोहौ जनयतीति तावेव भ्रमौ शोकमोहयोः कारणभूतावित्यर्थः। 
@@ -562,6 +568,29 @@ sense, and who are not to be grieved for. Hence your are a fool!.'
 
 [[४६]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Lord said: For those who deserve no grief thou hast grieved, and words of wisdom thou speakest. For the living and for the dead the wise grieve not. footnote{He who knows not the Self is subject to illusion. He who is subject to illusion will obtain right knowledge by devoutly listening to the words of the Scripture and the spiritual teacher, and by investigating into the nature of things as they are with a view to clearly understand such teachings. This shews to what class of persons this teaching is addressed.—(A.)}
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अशोच्यानिति । न शोच्या अशोच्याः शोचितुमनर्हा भीष्मद्रोणादयस्तानेतानशोच्यानेव त्वमन्वशोचः एतानुद्दिश्य शोकं कृतवानसि । ननु स्वजनमरणे सर्वेषां शोको जायत एव कथमुच्यत एतानन्वशोचस्त्वमिति, कुतो वा म्रियमाणानामेतेषामशोच्यत्वमिति चेत्त्वमत्र प्रष्टव्यः, किं भीष्मद्रोणादिशब्दवाच्यार्थमुद्दिश्य शोच्यते उत लक्ष्यार्थमिति । आद्ये भीष्मादिशब्दवाच्यार्थस्यासद्वृत्तत्वमवेक्ष्य शोच्यते किंवा तन्नाशमुद्दिश्य शोच्यते इति । नाद्यः । महानुभावा इति त्वयैव तन्महत्त्वप्रतिपादनात् । न द्वितीयः । तदसंभवात् । ऽमघवन् मर्त्यं वा इदं शरीरमात्तं मृत्युनाऽ इति शरीरस्य मृत्युग्रस्तत्वश्रवणात् ऽदुर्लभो मानुषो देहो देहिनां क्षणभङ्गुरःऽ इति देहस्य नश्वरत्वश्रवणात् सर्वदा म्रियमाणप्राणिसंदर्शनाच्च प्रत्यक्षादिप्रमाणैरेव ध्रुवमृत्युक्स्य देहादेः शोच्यत्वं न संभवति । न प्रथमे द्वितीयः । आत्माऽजत्वान्न जायते जननाभावान्न म्रियते मरणाभावान्नित्यः ऽअजो नित्यः शाश्वतःऽ इति ऽनित्यो नित्यानाम्ऽ इति लक्ष्यार्थस्यात्मनो नित्यत्वश्रवणान्नित्यस्य सदाप्तस्यात्मनः शोच्यत्वानुपपत्तेः । नहि बुद्धिमतां नित्यः पदार्थः शोच्यो भवति नाप्यनित्यश्च । यत एवं वाच्यार्थस्य लक्ष्यार्थस्य चोभयोरशोच्यत्वे सिद्धे त्वमशोच्यानेव शोच्यत्वबुद्ध्या मूढवदनुशोचसि । नैतावन्मात्रमेव करोषि, अपितु प्रज्ञावादांश्च भाषसे सदसत्पदार्थस्वरूपं विविच्य ये प्रकर्षेण जानन्ति ते प्रज्ञाः पण्डितास्तेषां शास्त्रमभिव्याप्ताः वादा आवादास्तान् प्रज्ञावादान् ऽकुलक्षये प्रणश्यन्ति कुलधर्माःऽ इति, ऽउत्सन्नकुलधर्माणांऽ इति, ऽकथं भीष्ममहं संख्येऽ इत्यादीनि प्रौढवचनान्यपि भाषसे । यदशोच्यशोचनं, यच्च शास्त्रार्थप्रकटनपाण्डित्यं तदेतद्वयं तेजस्तिमिरवत्परस्परविरुद्धं नैकत्र स्थातुमर्हति । अतो भवान् मूढ एव भवति नतु पण्डितः । तर्ह्येवंसमये पण्डिताः कथं वर्तन्त इत्याह— गतासूनिति । केवलं मूढाः ममैते पुत्रादयो मृता इति गतासूनेवानुशोचन्ति नत्वगतासूनू । शास्त्रज्ञास्तु ममैते पुत्रादयो मूढा दुर्भगा दुर्वृत्ता जाता इत्यगतासूनेवानुशोचन्ति नतु गतासून् । पण्डितास्तु गतासूनगतासूंश्च पुत्रादीन्नानुशोचन्ति । गतासूनामगतासूनार्मप्युभयेषामविद्याकार्यत्वेन स्वप्नार्थवदसत्त्वादुभयत्र ब्रह्मैव पश्यन्ति त एव हि पण्डिताः ये त्वसत्त्यक्त्वा सदेव गृह्णन्ति सदा । सर्वत्र ब्रह्मदर्शनं हि पाण्डित्यम् । ऽब्राह्मणः पाण्डित्यं निर्विद्यऽ इति श्रुतेः । अत उक्तलक्षणाभावान्त्वं मूढ एव नतु पण्डित इत्यर्थः ।  
+अशोच्यानन्वशोचस्त्वमिति भीष्मादीनामशोच्यत्वे प्रतिपादिते भीष्मादिपदलक्ष्यार्थस्यात्मनो देहेन्द्रियादिभ्यो भिन्नत्वं नित्यत्वं च सूचितं भवति । तमिममर्थमजानन्तमर्जुनमालक्ष्य श्रीभगवान् लक्ष्यार्थस्यात्मनो नित्यत्वे त्वजत्वं हेतुरित्यजत्वहेतुना शशविषाणस्यापि नित्यत्वे प्राप्ते भावत्वे सत्यजत्वं नित्यत्वप्रयोजकं । यस्य कालत्रये सत्ता न व्यभिचरति स भावो नित्यश्च । यस्य व्यभिचरति नासौ भावोऽनित्यश्चेत्यात्मनः कालत्रयेऽपि सत्ताप्रतिपादनद्वारा देहेन्द्रियादिभ्यो भिन्नत्वं नित्यत्वं च सूचयितुं पुनस्तत्त्वंपदार्थयोः शोधनं शोधितयोरेकत्वं च प्रतिपादयति । त्वंपदार्थस्य निःशेषसंसारदुःखानवृत्त्या नित्यनिरतिशयाखण्डानन्दावाप्तये, तत्पदार्थस्यापि परोक्षत्वपरिच्छिन्नत्वानर्थनिवृत्त्याऽद्वितीयत्वाखण्डैकरसत्वसिद्धये च—
+
+नत्वेवाहसमिति । अहं तत्पदार्थः परमात्मा सर्वज्ञः सर्वशक्तिःसर्वतन्त्रस्वतन्त्रः परमेश्वरः । जातु कदाचिन्नासमिति न, किंतु सर्वदा आसमेव । मदसम्भवे जगत्सृष्ट्याद्यसंभवात् । तथाहि ऽजन्माद्यस्य यतःऽ, ऽयतो वा इमानि भूतानि जायन्तेऽ, ऽयतो जातानि भुवनानि विश्वाऽ, ऽस ऐक्षत लोकान्नु सृजा इतिऽ, ऽस इमाꣳल्लोकानसृजतऽ इत्यादिश्रुतिभिर्मत्त एव जगदुत्पत्तिः श्राव्यते, मत्त एव जगतः स्थितिश्च । ऽयेन जातानि जीवन्तिऽ ऽव्यक्ताव्यक्तं भरते विश्वमीशःऽ, ऽस दाधार पृथिवीं द्यामुतेमांऽ, ऽभीषास्माद्वातः पवतेऽ, ऽइतरेण तु जीवन्ति यस्मिन्नेतावुपाश्रितौ । तस्मिंल्लोकाः श्रिताः सर्वेऽ इत्यादिश्रुतिभिः प्रतिपाद्यते । ऽयत्प्रयन्त्यभिसंविशन्तिऽ, ऽतथाक्षराद्विविधाः सोम्य भावाः प्रजायन्ते तत्र चैवापियन्तिऽ, ऽयस्मिन्क्षेत्रे संहरत्येष देवःऽ इत्यादिश्रुतिभिर्मत्त एव जगल्लयोऽपि श्राव्यते । यतो मदेककर्तृकत्वं जगत्सृष्ट्यादिक्रियायास्ततो जगदुत्पत्तिस्थितिलयादिष्वागच्छत्सु सत्सु तदधिष्ठातृतया सदाहमासमेवेति निरुक्तश्रुतिबलात्त्रिष्वपि कालेषु मत्सद्भावो निश्चेतव्य इत्यर्थः । एतेन मेघतडागमस्थित्यादीनामाधारतया स्थितस्याकाशस्येव प्रपञ्चतदुत्पत्त्यादीनामधिष्ठानतया स्थितस्य तत्पदार्थस्य स्वस्वरूपतो निष्कलत्वेन निष्क्रियत्वेन च प्रपञ्चतद्धर्मतत्कर्मलेशसंबन्धरहितत्वं तद्भिन्नत्वं नित्यत्वं च सूचितं भवति । ननु परमेश्वरस्य स्वतन्त्रस्य कालत्रयेऽपि तव सद्भावोऽस्तु, मम कथं मर्त्यस्य नित्यत्वं सिध्यतीत्यत आह—न त्वमिति । त्वं त्वंपदलक्ष्यार्थश्च जातु कदाचिन्नासीरिति न, किंत्वासीरेव ।
+
+अतीतानागतदेहोत्पत्त्यादिषु जाग्रदादिष्विव त्वमस्येव । यथा जाग्रति तिष्ठत एव तव स्वप्नसंबन्धः स्वप्ने तिष्ठत एव सुषुप्तिसंबन्धः, सुषुप्तौ तिष्ठत एव जाग्रत्संबन्धस्तथा गतदेहे तिष्ठत एवैतद्देहसंबन्ध एतद्देहे तिष्ठत एव भाविदेहसंबन्धोऽङ्गीकर्तव्यस्त्वन्यथा सुखदुःखादिवैचित्र्यासंभवात्कर्मवैचित्र्यादेव तव सुखादिवैचित्र्यं, तत्तस्तादृग्विधकर्मकर्तृस्तवास्त्येव देहान्तरेषु सद्भावस्त्वन्यथाकृतहानाऽकृताभ्यागमप्रसङ्गात् । ऽजन्मान्तरकृतं कर्म भुञ्जते जन्तवोऽधुनाऽ इति, ऽयत्कर्म कुरुते तदभिसंपद्यतेऽ इत्यादिश्रुतिस्मृतिविरोधप्रसङ्गाच्च पूर्वकृतस्याधुना अधुना कृतस्य कर्मणः फलं भाविजन्मन्सनुभुन्येत । तथैव श्रूयते ऽप्राप्यान्तं कर्मणस्तस्य यत्किंचेह करोत्ययम् । तस्माल्लोकात्पुनेरेत्यस्मै लोकाय कर्मणे ॥ ऽ इति यतस्ततो जाग्रदाद्यवस्थास्विव गतदेहेषु भाविदेहेष्वपि इदानीमिव तव त्रिष्वपि कालेषु सद्भावोऽस्त्येवेत्यर्थः । एतेन त्वंपदार्थस्यात्मनो देहेन्द्रियादिभ्यो भिन्नत्वं नित्यत्वं च सूचितं भवति । इमे जनाधिपाश्च नासन्निति न, किंतु त्वंपदार्थत्वाविशेषात्त्रिषु कालेष्वासन्नेव । यथाहं तथैवैतेऽपि नित्यसिद्धसत्त्वभावा इत्यर्थः । जनाधिपा इत्यविद्यावृत्तिभेदेन बहुवचनं नत्वात्मभेदेन । तद्भेदे प्रमाणाभावात् । नन्वात्मभेदे प्रमाणाभाव इति यदुक्तं तदतिसाहसं, आत्मतत्त्वे विचार्यमाणे त्वात्मैकत्वं न घटते । प्रत्यक्षादिप्रमाणविरोधात् । तथाहि ।
+
+यत्र यत्र अहंप्रत्ययभेदस्तत्रतत्रात्मभेद इति प्रतिदेहमहंप्रत्ययभेदस्य प्रत्यक्षेणोपलभ्यमानत्वादेकत्वे तु त्वमहमयमित्यादिव्यवहारलोपप्रसङ्गात्तत्त आत्मभेदे प्रत्यक्षं प्रमाणम् । आत्मभेदाभावे व्यवहारो न सिध्यतीति व्यवहारसिद्धेरन्यथानुपपत्त्यार्थापत्तिश्च प्रमाणम् । आत्मा प्रतिव्यक्ति भिन्नो भवति व्यक्तीनां भिन्नत्वाद्वद्वादिवत्, आत्मा भिन्न एव भवति प्रतिव्यत्त्यहंप्रत्ययभेदात् व्यक्तिप्रत्ययभेदात् घटादिवदित्याद्यनुमानं च प्रमाणम् । ऽअदितिर्देवा गन्धर्वा मनुष्याः पितरोऽसुराःऽ इति देवादभेदप्रतिपादकश्रुतिश्च प्रमाणम् । ऽदेवदानवगन्धर्वा यक्षराक्षसकिन्नराःऽ इत्यादिपुराणवचनं च प्रमाणम् । यद्यात्मैकत्वमेवाभ्युपगम्यते तर्हि तत्र सुखदुःखादिव्यवस्था च न सिद्ध्येत् । एकस्मिन् दुःखिनि सुखिनि च सर्वेऽपि दुःखिनः सुखिनश्च स्युः । देवादिसर्वदेहेष्वात्मैकत्वे सर्वे सर्वज्ञाश्च भवेयुः । तेन विधिनिषेधशास्त्राणामानर्थक्यं च स्यात् । एकस्मिन् बद्धे बन्धो मुक्ते मोक्षश्च सर्वेषां प्रसज्येत । तस्मात् प्रमाणसिद्धमात्मानेकत्वं त्वयाप्यङ्गीकर्तव्यमिति चेन्न । व्याप्तिव्यभिचारात् प्रत्यक्षासिद्धेः । यत्र यत्राहंप्रत्ययभेदस्तत्र तत्रात्मभेद इति व्याप्तिर्व्यभिचरति । शिशुः कुमारो युवा वृद्धोऽहमिति शैशवादिदशाभेदेनाहंप्रत्ययो भिद्यते तत्तदवस्थानां भेदात् । नहि कौमारे शिशुरहमिति प्रत्ययोऽस्ति तदुत्पादकशैशवाभावात्, एवं युवत्वे वृद्धत्वे च अहंप्रत्ययो भिद्यते । तथापि शैशवाद्यवस्थावतोऽहंप्रत्ययार्थस्यात्मनो भेदादर्शनान्न प्रत्यक्षं प्रमाणम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अशोच्यानिति । शोकविषयाः शोच्या न भवन्तीत्यशोच्याः भीष्मद्रोणादयः । ऽदृष्ट्वैमं स्वजनम्ऽ इत्यादिना यान्प्रत्येवं त्वमन्वशोचः अनुशोचितवानसि, ते किं भीष्मादिशब्दवाच्याः उत तद्भिन्ना वा ? नाद्यः, भीष्मादिशब्दवाच्यानां शिरःपाण्यादिमतां तूलाविद्याविकल्पितत्वेन मिथ्यात्वात् मिथ्याभूतस्य शोकानास्पदत्वात् । न द्वितीयः, भीष्मादिशब्दवाच्यतत्कार्यभावाभावप्रकाशकप्रत्यग्रूपाणां नित्यशुद्धबुद्धपरमानन्दाभिन्नत्वेन परमार्थसत्यत्वात् पक्षद्वये ऽपि न ते शोच्यतापदमनुवीबोर्देर्रन् । यस्मादुभयथा ऽपि अशोच्यान् भीष्मादीनुद्दिश्य त्वमन्वशोचः, तस्मात् असर्पभूते रज्जुखण्डे सर्पबुद्धिः पुरुष इव भ्रान्तो ऽसि । किं च—‘ कुतस्त्वा कश्मलम् ’ इत्यादिना मया बोधितो ऽपि मन्निमित्तं भीष्मादयो म्रियन्ते, तैर्विनाभूतो ऽहं राज्यसुखादिना किं करिष्यामीति प्रज्ञावादान् बुद्धिमतां वचनानि भाषसे उत्तम इव ; पाण्डित्यच्छलेन मौढ्यमेव प्रकटीकरोषीत्यर्थः । देहादावात्मात्मीयाभिमानेनाहमिव सर्वे ऽपि शोचन्तीति तत्राह—नेति । यतः पण्डिता गतासून गंतप्राणान् अगतासूंन् जीवतश्च वा बन्धूनुद्दिश्य नानुशोचन्ति । सूक्ष्मबुद्धिमत्त्वं पण्डितत्वम्, न त्वात्मज्ञत्वम्, हेत्वभावादिति तत्राह—पण्डिता इति । पण्डा प्रत्यगभिन्नब्रह्मज्ञानतो ऽखण्डाकारा वृत्तिर्येषामस्ति ते पण्डिताः । तदेतत्खलु पाण्डित्यम् , न लौकिकविषय सूक्ष्मबुद्धिमत्त्वम् । तथा च श्रुतिस्मृती—‘ पाण्डित्यं निर्विद्य बाल्येन तिष्ठासेत् ’, ‘ पण्डा परात्मविज्ञानं तदस्यास्तीति पण्डितः ’ इति । अतः त्वमशोच्यशोचनादपण्डितो ऽसीत्यर्थः ।  
+अशोच्यान् शोचतो ममास्त्वपण्डितत्वम् , पण्डितानामपि संभवप्रलयदर्शनादिति देहात्मबुद्ध्या शङ्कमानमालक्ष्य आत्मा न जायते प्रागभावाप्रतियोगित्वात् , तथा न म्रियते भावत्वे सत्यजडत्वात् , यन्नैवं तन्नैवं यथा घटः इति व्यतिरेकानुमानात् तदनुरोधेन ‘ न जायते म्रियते वा विपश्चित् ’꣡ इत्यादिश्रुतेश्च मम तव भीष्मादीनामपि प्रत्यगभिन्नब्रह्मरूपेण जात्वपि संभवप्रलयाभावादशोच्यत्वं सिद्धमेवेत्याह—
+</details>
 </details>
 
 </div>
@@ -612,6 +641,11 @@ sense, and who are not to be grieved for. Hence your are a fool!.'
 ते प्रज्ञावादाः अतो न भाषणीया इति। तथा चाशोच्याः कुतोऽवगन्तव्याः इति
 प्रश्नो वा आक्षेपो वा युज्यत एव।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said:—Thou hast grieved for those that should not be grieved for and yet speakest words of wisdom; the wise grieve not for the dead and (as) for the living.
+</details>
 </details>
 
 </div>
@@ -622,11 +656,31 @@ sense, and who are not to be grieved for. Hence your are a fool!.'
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 ॥2.12॥ अशोच्यानिति। शोचितुम् अशक्यं कलेबरं सदा नश्वरत्वात्। अशोचनार्हं च आत्मानं शोचसि। न कश्चित् गतासुः मृतः अगतासुः जीवन् वा शोच्योऽस्ति। तथाहि +++(S omits हि)+++ आत्मा तावद् अविनाशी। नानाशरीरेषु संचरतः का अस्य शोच्यता न च देहान्तरसंचारे एव शोच्यता। एवं हि +++(S omits हि)+++ यौवनादावपि शोच्यता भवेत्।
+
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.11 Asocyan etc. You lament for the body that cannot be lamented over, because it is of incessantly perishing nature; and also for the Soul that does not reire to be lamented. No one, either of departed life, i.e., the dead, or of non-departed life, i.e., the living, is to be mourned for. As for instance, the Soul is ever non-perishing. What sort of lamentability can be for It, as It is plessantly travelling in different bodies ; Nor is it right to say that Its lamentability is due only to Its travel in another body. For, in that case, It should be lamented for, even when the stage of youth etc., is attained. In this manner, the two ideas \[the Lord\] relates :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+भगवानुवाच
+
+त्वं मानुष्येणोपहतान्तरात्मा  
+विषादमोहाभिभवाद्विसंज्ञः ।  
+कृपागृहीतः समवेक्ष्य बन्धू-  
+नभिप्रपन्नान्मुखमन्तकस्य ॥ ११ ॥
+
+उपदेशाभावात् संप्रति अनुदितदैवसर्गोचितप्रज्ञः त्वं  
+मानुष्येण मनुष्यभावेन संशयविपर्यज्ञानबहुलेन  
+उपहतान्तरात्मा प्रत्यभिज्ञानाभावात् तिरस्कृतसत्यात्मस्वरूपो  
+वर्तसे इति शेषः । यस्मात् विषादेन शोकजेन अनध्यवसायेन मोहेन च  
+विपर्ययप्रत्ययहेतुना वैचित्त्येन यस्ते अभिभवः सामर्थ्यभंगः  
+कृतः, तस्मात् हेतोः विसंज्ञः विगतवक्ष्यमाणसम्यग्ज्ञानोऽसि । कुत  
+एतदवगतमित्याह यतस्त्वं दुर्निवारप्रसरस्य कृतान्तस्य वदने  
+प्रविष्टान्
 </details>
 </details>
 
@@ -748,6 +802,18 @@ speakest; गतासून् the dead; अगतासून् the living; �
 grieve not; पण्डिताः the wise.Commentary -- The philosophy of the Gita begins from this verse.Bhishma and Drona deserve no grief because they are eternal in their real nature and they are virtuous men who possess very good conduct. Though you speak words of wisdom; you are unwise because you grieve for those who are really eternal and who deserve no grief. They who are endowed with the knowledge of the Self are wise men.
 They will not grieve for the living or for the dead because they know well that the Self is immortal and that It is unborn. They also know that there is no such a thing as death; that it is a separation of the astral body from the physical; that death is nothing more than a disintegration of matter and that the five elements of which the body is composed return to their source. Arjuna had forgotten the eternal nature of the Soul and the changing nature of the body. Because of his ignorance; he began to act as if the temporary relations with kinsmen;
 teachers; etc.; were permanent. He forgot that his relations with this world in his present life were the results of past actions. These; when exhausted; end all relationship and new ones ones crop up when one takes on another body.The result of past actions is known as karm and that portion of the karma which gave rise to the present incarnation is known as prarabdha karma.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said:
+
+You have been sorrowing for those who should not be grieved for, and (yet) you are talking learned words. The learned grieve neither for the dead nor for the living.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said: You have grieved for those who deserve no grief, and you talk words of wisdom. Learned men grieve not for the living nor the dead.
 </details>
 </details>
 

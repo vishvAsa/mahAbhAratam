@@ -61,6 +61,11 @@ title = "15 कर्म ब्रह्मोद्भवम्"
 'Brahman' teaches that activity is produced by the physical body which is of the nature of the modification of Prakrti. The 'Brahman' arises from the imperishable self. Here the term, 'imperishable', indicates the individual self. The physical body, which is inhabited by the self who is satisfied by food and drink, is fit for action; hence the physical body which constitutes the instrument of activity is said to be from the imperishable. Therefore the 'all-pervading Brahman' means here the bodies of all persons of diverse kinds which are the products of Prakrti which comprises all material entities, and is hence all-pervading. They,
 the bodies, are established in sacrifice. The meanig is that the bodies have roots in sacrifice.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Know that body (brahma) gives forth action ; from akshara (the Imperishable=ātmā) comes body. Hence the all-obtaining body is necessary for Yajña.'
+</details>
 </details>
 
 </div>
@@ -161,6 +166,7 @@ injunctions about sacrifices predominate in it.
 पाखण्डप्रतिपादितोपधर्मपरित्यागेन वेदबोधित एव धर्मोऽनुष्ठेय इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 कर्मेति। ‘ब्रह्म वेदस्तपस्तत्त्व’मिति कोशादाह— ब्रह्म वेद इति। मृद्घटयोरिव ब्रह्मजगतोरिव वा वेदकर्मणोः कार्यकारणभावा- भावादाह— प्रकाशक इति। प्रतिपादक इत्यर्थः। इदमित्थं कर्तव्यमिति बोधयतीत्यर्थः। समुद्भव इति। सम्यगुद्भवत्यस्मादिति समुद्भवः प्रकृतिः, उपादानमिति यावत्। निश्वासवदिति। ‘तस्य महतो भूतस्य निश्वसितमेतद् यदृग्वेदः’ इति श्रुतेः ब्रह्मणः सकाशात् वेदा अप्रयत्नेन जाता इत्यर्थः। श्वासवेदयोरप्रयत्नजन्यत्वरूपं साधर्म्यमस्तीति भावः। तस्माच्छब्दार्थमाह— सर्वार्थप्रकाशकत्वादिति। सर्वार्थप्रकाशकत्वं च वेदस्य सर्वावभासकचैतन्यजन्यत्वप्रयुक्तमिति बोध्यम्। यद्वा तस्मादित्यस्य परमात्मनः समुद्भूतत्वादित्येवार्थः। कथं वेदस्य सर्वगतत्वम्? इत्यत आह— सर्वार्थप्रकाशकत्वादिति। सर्वार्थप्रकाशकत्वरूपं सर्वगतत्वं वेदस्यास्तीत्यर्थः। ननु ब्रह्मान्यस्य सर्वस्यानित्यत्वात् कथं नित्यत्वं वेदस्य? इत्यत आह— नित्यं सदेति। यावद्व्यवहारमित्यर्थः। यज्ञे कथं वेदस्य प्रतिष्ठितत्वम्? अत 
@@ -176,6 +182,17 @@ injunctions about sacrifices predominate in it.
 [^२_१७३]: ब्रह्म शरीरम् जीवाज्जातमित्यर्थः, अक्षरशब्देन जीवस्य विवक्षितत्वात् । 
 
 [[१७३]]
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कर्मेति । यज्ञकारणभूतं यत्कर्म तत्तु ब्रह्मोद्भवं ब्रह्म वेद ऋगादिस्तस्मादुत्पन्नं विद्धि । तच्च ब्रह्माक्षरसमुद्भवं विद्धि । ऽअस्य महतो भूतस्य निश्श्वसितमेतद्यदृग्वेदो यजुर्वेदःऽ इति श्रवणात्सर्वजगतकारणभूतादक्षरात्परमात्मनः सकाशान्निःश्वासरूपेण स्वयमेवाविर्भूतमत एव नित्यमपौरुषेयं ब्रह्म वेदं विजानीहीत्यर्थः । यस्माद्यज्ञैकमूलाजगदुत्पत्तिः स्थितिश्च तस्मात्स्वयं सर्वगतं सर्वार्थप्रकाशकत्वेन सर्वलोकस्थानां तत्तद्धर्मनियतिस्थापकत्वेन च सर्वत्र स्थितमपि ब्रह्म वेदो यज्ञे ब्राह्मणादिभिरनुष्ठेये औपासनाद्यश्वमेधान्ते कर्मण्येव तद्विधानैकप्रयोजनत्वात्प्रतिष्ठितं नित्यं नियमेन स्थितं भवति । वर्णाश्रमिणां कर्तव्यत्वेन कर्माणि वेद एव विदधातीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कर्मेति । अपूर्वहेतुः कर्म ब्रह्मोद्भवं सर्वस्य ब्रह्मोद्भवाविशेषादिति तत्राह—ब्रह्मेति । सर्वार्थानामुपबृंहणात् ब्रह्मशब्देन वेद एवोच्यत इत्यर्थः । तस्मात् ब्रह्मणो वेदादुद्भवः संभूतिः यस्य कर्मणः तत्कर्म ब्रह्मोद्भवं विद्धि विजानीहि । अक्षरात्मनो वेदस्याक्षरात् संभूतिरनुपपन्नेति तत्राह—अक्षरसमुद्भवमिति । न क्षरतीति व्युत्पत्त्या ऽक्षरशब्देन परं ब्रह्मोच्यते । तस्मादुद्भवः संभूतिः यस्य वेदस्य ब्रह्मणः तद् ब्रह्मसमुद्भवं विद्धि ‘अस्य महतो भूतस्य निःश्वसितमेतद्यदृग्वेदःऽ इत्यादिश्रुतेः । वेदस्य पौरुषेयत्वेन तदुक्तकर्मणामप्यप्रामाणिकत्वादक्षराख्यं ब्रह्म कासनमर्हतीति तत्राह-यज्ञ इति । वेदो यस्मादक्षरात् आविर्भूतो नोत्पन्नः तस्मादपौरुषेयत्वेन नित्यत्वात् तत्प्रकाशितयज्ञादेरपि तथात्वात् वेदाविर्भावहेतोरक्षरस्यापि सर्वगतत्वात् यज्ञस्यापि स्वाराधनबुद्ध्या ऽनुष्ठातृणां चित्तशुद्धिद्वारा स्वप्रापकज्ञानहेतुत्वात् तस्मादाकाशवत् सर्वगतमपि परमार्थसत्यत्वात्तदेतन्नित्यमक्षराख्यं ब्रह्म यज्ञे प्रतिष्ठितम् । यतो यज्ञोपायगम्यमक्षरमतो यज्ञादिकं कर्म मुमुक्षुभिरप्रमादेनानुष्ठेयमित्यर्थः ।  
+एवंभूतस्य जगच्चक्रस्य परमेश्वरेणैव प्रवर्तितत्वात् कर्मण्यधिकृतेन वेदाध्ययनपूर्वकं जगच्चक्रमनुवर्तयितव्यं तद्विपर्ययकृदीश्वराज्ञाल्लङ्घनदोषतः प्रत्यवैति, तज्जीवनमपि व्यर्थमित्याह-
 </details>
 </details>
 
@@ -336,6 +353,11 @@ injunctions about sacrifices predominate in it.
 परामर्शविषयाप्रतीतेस्तं दर्शयन्वाक्यं व्याख्याति। यत इति।
 प्रतिष्ठितमित्युच्यत इति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Know thou that Karma has its source in Brahman; Brahman has its source in Letters (Akshara); [and letters issue from beings]; the all-pervading Brahman is ever established in Yagna (sacrifice).
+</details>
 </details>
 
 </div>
@@ -351,6 +373,39 @@ injunctions about sacrifices predominate in it.
 <details><summary>शङ्करनारायणः</summary>
 
 3.14-15 Annat etc. Karma etc. The things, that are born and are of diversified nature, arise from the food viz , the one which is of the nature of being undifferentiated objct of enjoyment, and which is somehow called by different synonyms like maya, vidya, kala etc. The said food also \[arises\] from the 'rain-cloud' i.e., the Self, which is of the nature of uninterrupted Consciousness. For, the state of being an object of enjoyment gains its existence depending on the enjoyer. That 'rain-cloud' too viz., the enjoyer, \[arises\] from the sacrifice (yajna) i.e., the act of enjoying. For, the state of being an enjoyer depends on the act of enjoying. And the act of enjoying \[arises\] from action, i.e., from the strength of freedom of action-energy (freedom in assuming any and every from). The said freedom also, though it is uninterrupted, \[arises\] due to the good touch of the Brahman Which is full of freedom and of forms that are conditioned and are many, (or which is full of freedom and of many forms and is not conditioned); and which is the Supreme Soul, Brahman assuming the beings (tattvas), viz., the mighty Isvara (or Mahesvara) \[and the Sadasiva\] skipping high on It (Brahman). That Brahman, having the rising Lord-ship (or might) that is pure and unvieled, arises from what does not stream forth viz., the pure Supreme Consciousness in which the entire waves of might and Lordship have totally calmed down. Thus, the sacrifice well established \[as an exil\] in this manner, causing a six spoked wheel to rotate , spins the \[two-fold\] yarns - the yarn of emancipation by employing that part fitted with three spokes, and the yarn of \[birth-and-death\] activity by looming with the part of the \[other\] three spokes. Thus, the Brahman Which is charming with rolling waves of wisdom and ignorance, is established on nothing but the sacrifice. But certain other commentators \[interpret the passage as \] : The food is indeed the cause of beings through its graded chages into semen verile and blood; the food arises from the rain-cloud through the rains; that rains too arises from the \[Vedic\] sacrifice according to the principle : 'The oblation offered into the \[sacrificial\] fire, pro- perly reaches the sun etc. (Manu. III, 76). The sacrifice \[arises\] from the action; the action follows the knowledge, and the knowledge is from the Imperishable. Still others \[explain\] differently : The food that is being enjoyed is the pentad of sense-objects; depending on it, the bhutas (elements) i.e., the sense-organs, act; the objects are of the nature of the sparkles of the Self. Therefore, it is only the Self that is being nourished by enjoying sense-objects. Hence the all-pervading Brahman is established in action. For It is identical with that.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कर्म ब्रह्मोद्भवं विद्धि ब्रह्माक्षरसमुद्भवम् ।  
+तस्मात्सर्वगतं ब्रह्म नित्यं यज्ञे प्रतिष्ठितम् ॥ १५ ॥
+
+अन्नात् प्राणसन्धारणहेतोरोदनादेरभ्यवहार्यात् भूतानि  
+सर्वप्राणभृतो भवन्ति सत्तां लभन्ते । प्राणवृत्तिनिबन्धनं हि  
+भूतानां जीवितम्, अन्ननिबन्धना च प्राणवृत्तिः । तदेवंविधस्य  
+अन्नस्य पर्जन्यात् मेघात् सम्भवः । स च एवंविधः पर्जन्यो यज्ञात्  
+सोमार्काग्नीन्द्रादिदेवतायजनात्मकात् विधिविशेषात् भवति । यज्ञे हि  
+तर्पिता देवता व्रीह्यादिसम्पत्तये पर्जन्यं नियुञ्जते । स च काले  
+वर्षादिना ब्रीहीन् सम्पादयति । यथोक्तम्
+
+प्. ७१) अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते ।  
+आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाः ॥ (म० स्मृ० ३/७६)
+
+इति । ईदृशश्च यज्ञः कर्मसमुद्भवः कर्मणो  
+विशिष्टेतिकर्तव्यतारूपात् विधानात् सम्भवो यस्य तथाविधः । तच्च  
+ईदृशं कर्म ब्रह्मोद्भवं ब्रह्मणः शास्त्ररूपादुद्भवो यस्य तत्  
+तथाविधम् । अपरेण शब्दात्मकेन वेदादिशास्त्ररूपेण ब्रह्मणा  
+यज्ञसम्पादनसाधकं कर्म उपदिश्यते । तच्च इत्थंभूतं  
+शब्दात्मकं ब्रह्म अक्षरसमुद्भवम् न क्षरति संचलति, न  
+स्वरूपात् च्यवते इति अक्षरं परं ब्रह्म परमकारणं,  
+तस्मादुद्भवो यस्य, तत् तादृशम् । परस्माद्धि ब्रह्मणः  
+परमकारणात् स्वरूपमजहत एव शास्त्रं वस्तुस्थित्या  
+चित्स्वरूपतामव्यभिचरत् सूर्यादिव प्रकाशो  
+व्यपदेशमात्रभिन्नस्वरूपं प्रसरति, अत एव तदपि ब्रह्मशब्देन  
+उक्तम् । यत एवंविधा इयं प्रक्रिया प्रवृत्ता, ततः परं ब्रह्म  
+सर्वगतत्वेन समस्तवस्तुव्यापकत्वेन व्यवस्थितं सत् नित्यं सदैव  
+यथोक्तस्वरूपे यज्ञे प्रतिष्ठितम् यदर्थमेव प्रसृतम्, तस्य अर्थस्य  
+यज्ञे किल प्रतिष्ठा स्थितिः ॥ १५ ॥
 </details>
 </details>
 
@@ -444,6 +499,16 @@ Brahma; अक्षरसमुद्भवम् arisen from the Imperishable;
 सर्वगतम् allpervading; ब्रह्म Brahma; नित्यम् ever; यज्ञे in sacrifice;
 प्रतिष्ठितम् (is) established.Commentary Brahma may mean Veda. Just as the breath comes out of a man; so also the Veda is the breath of the Imperishable or the Omniscient. The Veda ever rests in the sacrifice;
 i.e.; it deals chiefly with sacrifices and the ways of their performance. (Cf.IV.24 to 32).Karma Action; Brahmodbhavam arisen from the injunctions of the Vedas.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+footnote{This translation of the verse is according to the alternative meaning given by the commentary. This is adopted here as this is more consistent in that the word 'Brahman' throughout the verse is translated as 'Veda', while in the first meaning the word 'Brahman' occuring in the first half of the verse is rendered as 'Veda', and as 'Imperishable Brahman' in the second half of the verse.} Know that action originates from Brahman (the Veda), and Brahman originates from the Imperishable. Therefore the all-pervading Brahman (Veda) eternally rests in the sacrifice.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore the all-comprehending Vedas are always concerned with sacrifices.
 </details>
 </details>
 

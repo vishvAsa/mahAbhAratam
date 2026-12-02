@@ -42,6 +42,11 @@ title = "18 अहङ्कारम् बलम्"
 'Because I am so, everything is fulfilled by my mere desire.' 'Wrath consits in conceiving, 'I shall slay those who cause evil to me.' Thus,
 depending on themselves, they evince malice towards Me, the Supreme Person abiding in their own bodies as well as in the bodies of others; and they hate Me. They endeavour to invent fallacious arguments against My existence, and being unable to tolerate Me, they perform all acts like sacrifices etc., depending only on their egoism.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Espoused to self-hood, strength, consequence, lust and wrath, do they in malice antagonize Me in their own and others' bodies'
+</details>
 </details>
 
 </div>
@@ -165,6 +170,7 @@ right path.
 इति चान्यत्र। तथाच भजनीयद्वेषान्न भक्त्या पूतता तेषां संभवतीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १८</summary>
 
 अहङ्कारमिति। त अहङ्कारं बलं दर्पं कामं क्रोधं च संश्रिताः अत एव आत्मपरदेहेषु सन्तं मां द्विषन्तोऽभ्यसूयकाश्च भवन्ति। आत्मनि स्वस्मिन्। मन्यत इति। येन मन्यते सोऽहङ्कार इत्यन्वयः। मन्यत इति यत् सोऽहङ्कार इति वा। अहं सर्वोत्कृष्ट इत्यभि- मानोऽहङ्कार इत्यर्थः। अविद्याप्रयुक्तत्वादस्याहङ्कारस्याप्यविद्येति व्यवहार इत्याह— अविद्याख्य इति। अतिदुःखहेतुत्वादयं कष्टतमः। सर्वेषां कामक्रोधादिदोषाणां सर्वासामप्यनर्थहेतूनां हिंसादिप्रवृत्तीनां च मूलं कारणभूतः। पराभिभवनस्य निमित्तं कारणम्। न हि दुर्बलः परानभिभवेत्। 
@@ -172,6 +178,22 @@ right path.
 कामरागविवर्जितबलस्येश्वरविभूतित्वादाह— कामरागान्वितमिति। काम इच्छा। स्त्र्यादीत्यादिपदात् स्रक् चन्दनादिविषयग्रह- णम्। उक्तानुक्तसमुच्चयार्थकस्य क्रोधं चेति चकारस्यार्थमाह— अन्यांश्चेति। महतः प्रबलान्। सर्वात्मभूतस्य तव प्रद्वेषणं कथमत आह— मच्छासनातिवर्तित्वमिति। ईश्वराज्ञारूपवेदशास्त्रोक्तविधिमतिक्रम्य प्रागुक्तरीत्या वर्तनमेवेश्वरप्रद्वेषः। ईश्वर एव जीवभावेन सर्वत्र सममवस्थित इतीममर्थमविदित्वा शत्रुरयं मम देवदत्तो हन्तव्यः, धिक् शत्रुभिः पराजितं मां जीवन्तमित्येवं मत्वा स्वपरदेहहिंसादिकं यः करोति सोऽपीश्वरप्रद्वेषकार्येव। एवंविधप्रवर्तनस्यापीश्वरशासनातिक्रमरूपत्वादिति बोध्यम्॥१८॥
 
 [[८१९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Given over to egotism, power, haughtiness, lust, and anger, these malicious people hate Me in their own and other's bodies.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच—अहंकारमिति । अहमेव कुलशीलसंपन्नः सर्वशास्त्रपारगः सर्वज्ञो धर्मिष्ठः सर्वोत्तम इति येन स्वमुत्कृष्टं मन्यते सोऽसावहंकारस्तम बलं कामरागजं दर्पं दृप्ततां कामं क्रोधं चकारान्मोहलोभपारुष्यदिबुद्धिदोषान् संश्रिता आत्मपरदेहेषु आत्मदेहे परदेहेषु च मामात्मानं प्रत्यग्लक्षणं द्विषन्तः ममान्तर्यामित्वमनङ्गीकृत्य मां द्विषन्तः । यद्वा आत्मनो मम देहादिव्यतिरिक्तत्वं नित्यत्वं चैतन्यमात्रत्वमकर्तृत्वमभोक्तृत्वं चानङ्गीकृत्य प्रकर्षेण द्विषन्तः तत एवाभ्यसूयका आत्मनो देहव्यतिरिक्तत्वनित्यत्वैकत्वपूर्णत्वाविक्रियत्ववादिनां सत्पुरुषाणां गुणेषु दोषारोपकाः लोके य आसुरा बौद्धाचाराः प्रभवन्ति ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अहंकारमिति । आसुरवैदिकाः स्वप्ने ऽप्यप्राप्तान्सद्गुणानात्मन्यारोप्यानेकसुगुणविशिष्टो ऽहमिति यो ऽभिमानः सो ऽहंकारः तम्, कामरागान्वितं पराभवनिमिंत्तं सर्वानर्थमूलं बलम् , यस्योद्भवमात्रेण स्वधर्मपराङ्मुखो भवति स दर्पः तम् , स्रगादिविषयाभिलाषः कामः तम् , तदभिलाषकुण्ठनभवः क्रोधः तं च संश्रिताः सन्तः सर्वप्रत्यग्रूपं मामात्मपरदेहेषु प्रद्विषन्तः सन्तो नामयज्ञैर्यजन्ते । स्वपरदेहेषु भगवद्द्वेषः कथमिति तत्रोच्यते । नामयज्ञेषु श्रद्धावैकल्यात् स्वायासमात्रमतिरिच्यते । तथैव पश्वादीनामविधिहिंसया चैतन्यद्रोह एवाविशिष्यत इति प्रद्विषन्त इत्युक्तम् । किं चाभ्यसूयकाः परश्रेयोऽसहिष्णुत्वेन दुर्गुणविकलेषु सत्स्वपि दोषारोपका इत्यर्थः ।  
+आसुरवैदिकानामासुरस्वभावप्रच्युतिर्जात्वपि न भवतीत्याह— तानिति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -192,6 +214,11 @@ right path.
 ॥16.18॥ भगवद्द्वेषस्यात्मपरदेहाधिकरणत्वं कथं इत्यत आह **मामि**ति। कुतो
 न कारयिता यदि स्यात्तर्हीदानीमकुर्वाणं मामपि कारयतु; कुर्वाणं च
 निवारयतु; इत्यर्थः। सदाधो नित्यनरकम्।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Allied to pride, strength (power), insolence, lust and wrath, these evil-minded beings hate Me (seated) in the bodies of others as well as in their own.
 </details>
 </details>
 
@@ -292,6 +319,11 @@ it can be annihilated.These Asuras who are very egoistic on account of their dee
 They think that they are very great persons on account of the good alities which they have superimposed upon themselves and their egoism is increased thery. They try to humiliate others by using their financial supremacy. They will bribe people to give false evidence and do anything to attain their selfish ends.Balam Power accompanied by lust and attachment. The Asuras use their strength of body to humiliate and destroy others. If a man is not established in Yama (the fivefold canon of ethical perfection; consisting of noninjury; truthfulness;
 nonstealing; celibacy and noncovetousness); if he has no purity of heart; if his mind is surcharged or saturated with evil tendencies; and if he gets power of any sort; he will misuse or abuse it and try to humiliate or abuse others. Powers or Siddhis are bound to come if one practises concentration of mind. If he is endowed with Yama; he will never misuse them and so he will never have a downfall. That is the reason why Patanjali Maharshi says Powers are obstacles on the path of Yoga. Shun them ruthlessly. March onwards to the goal. Climb the ladder of Yoga till you attain the highest state of superconsciousness or Godconsciousness. Do not look back. Have no memories of the past.Yama is the very foundation of Yoga. Get yourself established in Yama before you take to concentration and meditation. Many aspirants get a downfall because they do not practise Yama to begin with. They jump at once to the practice of concentration and meditation. This is sad mistake.Darpa Haughtiness. A man whose heart is filled with haughtiness becomes very insolent and unjust and assumes an overbearing and domineering attitude towards others he never respects the elders; Gurus and others. This is a peculiar vice that has its seat in the mind. When this evil ality manifests itself; one swerves from the path of virtue.Krodha Anger manifests itself when one gets something unplesant and when he comes across something disagreeable.These Asuras hate Me; the Lord Who dwells in their own bodies as the silent witness of their thoughts and actions.
 They think that I am also a human being and hate Me. They do not understand My allpervading and imperishable nature. They do not care at all to know and follow. My ;nds or the injunctions given in the Vedas and the Smritis. If anyone violates My ;nds given in the scriptures; it is surely tantamount to an act of hatred towards Me. These people are very malicious. They have evil intentions or impure motives. They are jealous of those persons who are virtuous and who tread the path of righteousness. Their hearts burn when they notice good alities in others. This is Matsarya; a form of jealousy. If a man superimposes evil alities on a virtuous man who is endowed with good alities; this is Asuya. If his heart burns when he sees a wealthy or prosperous man; this is Irshya.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Possessed of self-conceit, power, insolence, lust and anger, these cavilling people perform sacrifices, hating Me (residing) in their own bodies and in those of others.
 </details>
 </details>
 

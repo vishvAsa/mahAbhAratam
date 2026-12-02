@@ -27,12 +27,14 @@ title = "06 कर्मेन्द्रियाणि संयम्य"
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः - मूलम्</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.6॥  
 अकरणे बाधं वदतीत्य् आह `अन्यथेति`।  
 कर्म-योगम् अकृत्वेत्य् अर्थः।  
 </details>
+
 
 अन्यथा ज्ञान-योगाय प्रवृत्तो ऽपि  
 मिथ्याऽऽचारो भवति  
@@ -61,6 +63,7 @@ title = "06 कर्मेन्द्रियाणि संयम्य"
 येभ्य एवेन्द्रियाणि निरोद्धुम् इष्टानि  
 तान् एवेत्य् **एव**-कारार्थः।  
 </details>
+
 
 > अन्यथा सङ्कल्प्य, अन्यथा चरति  
 
@@ -100,6 +103,11 @@ title = "06 कर्मेन्द्रियाणि संयम्य"
 <details><summary>आदिदेवानन्दः</summary>
 
 3.6 He whose inner and outer organs of senses are not conered because of his sins not being annulled but is none the less struggling for winning knowledge of the self, whose mind is forced to turn away from the self by reason of it being attached to sense objects, and who conseently lets his minds dwell on them - he is called a hypocrite, because his actions are at variance with his professions. The meaning is that by practising the knowledge of the self in this way, he becomes perverted and lost.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+‘Pretender is that ātma-ignorant man, who in inhibiting the functions of the senses, yet, in mind, broods over sense-objects.’
 </details>
 </details>
 
@@ -174,6 +182,7 @@ mithya-acarah, a hypocrite, a sinful person.
 संन्यसनादेवाशुद्धान्तःकरणः सिद्धिं समधिगच्छतीति।
 </details>
 
+
 <details><summary>रामरायः - ६</summary>
 
 कर्मेन्द्रियाणीति। यो विमूढात्मा कर्मेन्द्रियाणि संयम्य इन्द्रियार्थान् मनसा स्मरन्नास्ते स मिथ्याचार इत्युच्यते। यस्त्विति तुशब्दादात्मज्ञस्य नास्ति कर्मचोदनेति वैलक्षण्यं द्योत्यते। कर्मेन्द्रियाणीति। भाषणग्रहणगमनविसर्जनमैथुनाख्यानि पञ्च कर्माणि, तत्साधनानीन्द्रियाणि वाक्पाणिपादपायूपस्थानि पञ्च कर्मेन्द्रियाणि। इन्द्रियार्थान् इन्द्रियविषयान् शब्दादीन्। मनसा स्मरन्नित्यनेन चक्षुर्निमीलनं श्रोत्रपिधानं च कृतमिति व्यज्यते। अन्यथा चक्षुःश्रोत्राभ्यां रूपशब्दविषयग्रहणे सति मनसा तत्स्मरणानुपपत्तेः। अनुभवजन्यसंस्कारजन्या हि स्मृतिः। यद्वा क्वापि विजने स्थित्वा देवालयादौ पत्तनस्थितवेश्यारूपगानात्मकौ चक्षुःश्रोत्राविषयौ विषयौ मनसा स्मरतीति न चक्षुःश्रोत्रपिधानावसरः। 
@@ -181,6 +190,23 @@ mithya-acarah, a hypocrite, a sinful person.
 विमूढात्मेति। अज्ञ इत्यर्थः। ननु यथा प्राज्ञः कर्मेन्द्रियाणि संयम्य विषयानस्मरन् वर्तते, तथा विषयान् स्मरन्नज्ञः कर्मेन्द्रियाणि संयम्य वर्तत इति प्राज्ञाचारवदज्ञाचारोऽपि यावद्व्यवहारं सत्य एवेति कथं मिथ्यात्वमज्ञव्यवहारस्य? इति शङ्कायामाह— हेयाचार इति। हेयस्त्याज्य आचारो यस्य स तथोक्तः। विदुषामाचारवन्नैषामविदुषामाचारो ग्राह्य इत्यर्थः। 
 
 यत्तु रामानुजः— अन्यथा सङ्कल्प्यान्यथा आचरतीति मिथ्याचार इति , तत्तुच्छम् ; ‘नाहं कर्म कुर्वे’ इति सङ्कल्प्य नैव कर्म कृतवानयमज्ञ इति कथमस्य तादृशमिथ्याचारत्वप्रसङ्गः? न हि मनसा विषयस्मरणं कर्म, येनास्य सङ्कल्पविपरीतः स्यादाचारः। न च ज्ञानयोगं कुर्वे इति सङ्कल्प्य मनसा विषयस्मरणादस्ति मिथ्याचारत्वमस्येति वाच्यम् ; अज्ञस्य ज्ञानयोगसङ्कल्पस्यैवासम्भवात्। ज्ञान- पूर्वको हि ज्ञानयोगः। किञ्च ‘न हि कश्चिदि’त्यारभ्य कर्मयोगस्यैव प्रकृतत्वेन ज्ञानयोगसङ्कल्पस्यात्रासङ्गतत्वात् , ‘यस्त्विन्द्रियाणी’ति वक्ष्यमाणश्लोके कर्मयोगस्यैवेन्द्रियनियमनपूर्वकं प्रपञ्चितत्वात्॥६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who, restraining the organs of action, sits thinking in his mind of the objects of the senses, self-deluded, he is said to be one of false conduct.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कर्मेन्द्रियाणीति । विमूढात्मा विमूढः कार्याकार्यविवेकसहित आत्मा मनो यस्य स विमूढात्मा सन् स्वस्य कर्तव्यं वैदिकं कर्म मुक्तिसाधनं परित्यज्य बहिः कर्मेन्द्रियाणि संयम्य निरुध्य चक्षुषी निमील्यन्तरिन्द्रियार्थाञ्छब्दादीन्स्मरंश्चिन्तयन् य आस्ते ब्रह्मविदहमेव कर्मसंन्यासेन कृतार्थोऽस्मीति स मिथ्याचारोऽसदाचारः कपटचारित्र आत्मवञ्चक इति सद्भिरुच्यत इत्यर्थः । एतेन श्रवणार्थं वान्यथा वा संन्यस्य श्रवणादिकमकृत्वा वेषेण जीवनं कुर्वन् संन्यासेनेव कृतार्थोऽहमिति यो यतिर्मन्यते सोऽपि मिथ्याचार एवेति सूचितं भवति ।  
+अनात्मज्ञस्य मुमुक्षोः कर्मसंन्यासापेक्षया कर्मयोग एव श्रेष्ठ इत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कर्मेति । यः पुमान् वागादिकर्मेन्द्रियाणि संयम्य मनसेश्वरं ध्यायामीति व्याजेनेन्द्रियार्थान् शब्दादीन् स्मरन्नास्ते तस्याशुद्धान्तःकरणत्वेन स्वाज्ञानतो विमूढ आत्मा ऽन्तःकरणं यस्य सो ऽयं विमूढात्मा मिथ्याऽऽचारो दम्भाचारः पापाचार इत्युच्यते ।  
+तद्विपरीतस्य फलाभिलाषवैकल्येन विहितं कर्माचरतः सदाचारत्वेन मिथ्याऽऽचाराद्वैशिष्ट्यमाह-
 </details>
 </details>
 
@@ -218,6 +244,11 @@ mithya-acarah, a hypocrite, a sinful person.
 पृथगुक्तत्वात् सामान्यशब्दोऽपि विशेषो व्यवस्थापितः। न चात्र तथाविधं
 किञ्चिदस्तीति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who controlling the organs of action remains thinking in the mind of the objects of sense,—he is entirely in a delusion and is called a hypocrite.
+</details>
 </details>
 
 </div>
@@ -233,6 +264,31 @@ mithya-acarah, a hypocrite, a sinful person.
 <details><summary>शङ्करनारायणः</summary>
 
 3.6 Karmendriyani etc. If he does not act with his organs of action, then he necessarily acts with his mind. At the same time he is the man of deluded action; For, the mental actions can never be avoided totally.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कर्मेन्द्रियाणि संयम्य य आस्ते मनसा स्मरन् ।  
+इन्द्रियार्थान्विमूढात्मा मिथ्याचारः स उच्यते ॥ ६ ॥
+
+उक्तया उपपत्त्या मानसस्य कर्मणः उपरमाभावात् यो योगी  
+मनसा अन्तःकरणेन इन्द्रियार्थान् शब्दादीन् स्मरन् चिन्तयन् आस्ते  
+नैष्कर्म्यबुद्धिमालम्ब्य अवतिष्ठते स मिथ्याचार उच्यते तादृशं  
+योगाचरणं फलविसंवादात् वृथैवेत्यर्थः । यतः कर्मेन्द्रियाणि  
+कर्मेन्द्रियशब्देन इह बहिष्करणानि श्रोत्रादीनि वागादीनि च गृह्यन्ते,  
+तेन शब्दादिग्रहणव्यापाराधिकृतानि श्रोत्रादीनि अक्षाणि नियम्य  
+प्रयत्नविशेषेण स्वव्यापारात् प्रतिषिध्य असौ कंचित् कालं तथा आस्ते,  
+नतु तावता सर्वात्मना सर्वक्लेशोच्छेदलक्षणकैवल्यफलप्राप्तिः ।  
+यतस्तथाविधायां समाध्यवस्थायां यदि परं क्लेशाः प्रसुप्ता  
+भवेयुः, तथापि तेषां व्युत्थाने पुनः प्रबोधादनुच्छेदो गम्यते ॥  
+६ ॥  
+यस्मिंस्तु समाधौ दग्धबीजकल्पतामापाद्यमानास्ते  
+क्लेशाः सति अपि आलम्बने प्ररोहसामर्थ्यं न भजन्ते, तदधिकृतस्य  
+इह विवक्षितस्य योगिनः पूर्वस्मात् विशेषं
+
+रागद्वेषविमुक्तैस्तु विषयानिन्द्रियैश्चरन् । (२/६६)
+
+इत्यादिना पूर्वोक्तमपि स्मारयन् पुनराह
 </details>
 </details>
 
@@ -316,6 +372,16 @@ senseobjects; विमूढात्मा of deluded understanding; मिथ
 (genitals) and Guda (anus). They are born of the Rajasic portion of the five Tanmatras or subtle elements Vak from the Akasa Tanmatra (ether);
 Pani from the Vayu Tanmatra (air); Padam from the Agni Tanmatra (fire);
 Upastha from the Apas Tanmatra (water); and Guda from the Prithivi Tanmatra (earth). That man who; restraining the organs of action; sits revolving in his mind thoughts regarding the objects of the senses is a man of sinful conduct. He is selfdeluded. He is a veritable hypocrite.The organs of action must be controlled. The thoughts should also be controlled. The mind should be firmly fixed on the Lord. Only then will you become a true Yogi. Only then will you attain to Selfrealisation.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That fool, who (outwardly) controlling the organs of action keeps dwelling on sense-objects with the mind, is called a hypocrite.
+</details>
+
+<details><summary>Telang</summary>
+
+The deluded man who, restraining the organs of action, continues to think in his mind about objects of sense, is called a hypocrite.
 </details>
 </details>
 

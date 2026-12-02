@@ -66,6 +66,13 @@ _जनमेजयने पूछा—_ मुने! इस प्रका�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Ghosha-yatra Parva)
+
+Janamejaya said, "While those foremost of men--the sons of Pritha--were passing their days in the forest exposed to the inclemencies of the winter, the summer, the wind and the sun, what did they do, O Brahmana, after they had reached the lake and woods going by the name of Dwaita?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्तदासाद्य तु पाण्डुपुत्रा  
@@ -94,6 +101,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "After the sons of Pandu had arrived at that lake, they chose a residence that was removed from the habitations of men. And they began to roam through delightful woods and ever charming mountains and picturesque river-valleys. And after they had taken up their residence there, many venerable ascetics endued with Vedic lore often came to see them. And those foremost of men always received those Veda-knowing Rishis with great respect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +171,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And one day there came unto the Kaurava princes a certain Brahmana who was well known on earth for his powers of speech.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपविष्टः प्रतिसत्कृतश्च  
@@ -210,6 +227,13 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having conversed with the Pandavas for a while, he went away as pleased him to the court of the royal son of Vichitravirya. Received with respect by that chief of the Kurus, the old king, the Brahmana took his seat; and asked by the monarch he began to talk of the sons of Dharma, Pavana, Indra and of the twins, all of whom having fallen into severe misery, had become emaciated and reduced owing to exposure to wind and sun. And that Brahmana also talked of Krishna who was overwhelmed with suffering and who then had become perfectly helpless, although she had heroes for her lords. And hearing the words of that Brahmana, the royal son of Vichitravirya became afflicted with grief, at the thought of those princes of royal lineage then swimming in a river of sorrow.
+
+His inmost soul afflicted with sorrow and trembling all over with sighs, he quieted himself with a great effort, remembering that everything had arisen from his own fault. And the monarch said, 'Alas, how is it that Yudhishthira who is the eldest of my sons, who is truthful and pious and virtuous in his behaviour, who hath not a foe, who had formerly slept on beds made of soft Ranku skins, sleepeth now on the bare ground!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +292,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, wakened formerly by Sutas and Magadhas and other singers with his praises, melodiously recited every morning, that prince of the Kuru race, equal unto Indra himself, is now waked from the bare ground towards the small hours of the night by a multitude of birds!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रबोध्यते मागधसूतपूगै-  
@@ -303,6 +332,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How doth Vrikodara, reduced by exposure to wind and sun and filled with wrath, sleep, in the presence of the princess of Panchala, on the bare ground, unfit as he is to suffer such lot!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं नु वातातपकर्शिताङ्गो  
@@ -326,6 +360,13 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Perhaps also, the intelligent Arjuna, who is incapable of bearing pain, and who, though obedient to the will of Yudhishthira, yet feeleth himself to be pierced over all by the remembrance of his wrongs, sleepeth not in the night! Beholding the twins and Krishna and Yudhisthira and Bhima plunged in misery, Arjuna without doubt, sigheth like a serpent of fierce energy and sleepeth not from wrath in the night!
+
+The twins also, who are even like a couple of blessed celestials in heaven sunk in woe though deserving of bliss, without doubt pass their nights in restless wakefulness restrained (from avenging their wrongs) by virtue and truth!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +420,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty son of the Wind-god, who is equal to the Wind-god himself in strength, without doubt, sigheth and restraineth his wrath, being tied through his elder brother in the bonds of truth!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +485,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Superior in battle to all warriors, he now lieth quiet on the ground, restrained by virtue and truth, and burning to slay my children, he bideth his time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चापि भूमौ परिवर्तमानो  
@@ -468,6 +519,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The cruel words that Dussasana spoke after Yudhishthira had been deceitfully defeated at dice, have sunk deep into Vrikodara's heart, and are consuming him, like a burning bundle of straw consuming a fagot of dry wood!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजातशत्रौ तु जिते निकृत्या  
@@ -491,6 +547,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Dharma never acteth sinfully; Dhananjaya also always obeyeth him; but Bhima's wrath, in consequence of a life of exile, is increasing like a conflagration assisted by the wind!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +577,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That hero, burning with rage such as that, squeezeth his hands and breatheth hot and fierce sighs, as if consuming therewith my sons and grandsons!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन कोपेन विदह्यमानः  
@@ -539,6 +605,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wielder of the Gandiva and Vrikodara, when angry, are like Yama and Kala themselves; scattering their shafts, which are like unto thunder-bolts, they exterminate in battle the ranks of the enemy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -564,6 +635,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas Duryodhana, and Sakuni, and the Suta's son, and Dussasana also of wicked soul, in robbing the Pandavas of their kingdom by means of dice, seem to behold the honey alone without marking the terrible ruin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनः शकुनिः सूतपुत्रो  
@@ -576,6 +652,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 
 ‘दुर्योधन, शकुनि, सूतपुत्र कर्ण तथा दुःशासन—ये बड़े ही मूढ़बुद्धि हैं, क्योंकि जूएके सहारे दूसरेके राज्यका अपहरण कर रहे हैं। (ये अपने ऊपर आनेवाले संकटको नहीं देखते हैं) इन्हें वृक्षकी शाखासे टपकता हुआ केवल मधु ही दिखायी देता है, वहाँसे गिरनेका जो भारी भय है, उधर इनकी दृष्टि नहीं है॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मधु प्रपास्यन्ति न तु प्रपातम् इत्यत्र मधु मद्यं प्रपास्यन्ति । तन्निमित्तं प्रपातं न पश्यन्ति । वृकोदरः धनञ्जयश्च मधु न पास्यति । तन्निमित्तप्रपातं न यास्यति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -587,6 +668,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A man having acted rightly or wrongly, expecteth the fruit of those acts. The fruit, however, confounding him, paralyses him fully. How can man, thereof, have salvation?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +691,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 
 शुभेति । फलं स्वर्गनरकरूपम् । तेन मूढस्य तस्मान्न मोक्षोऽस्तीत्यर्थः ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मोक्षः कथं स्यात्पुरुषस्य तस्मात् इत्यत्र तस्मात् कर्मणः मोक्षः मोचनं तत्परित्याग इत्यर्थः । तस्मात् शुभाशुभरूपकर्मसमुदायात् कैवल्यं वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -616,6 +707,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the soil is properly tilled, and the seed sown therein, and if the god (of rain) showereth in season, still the crop may not grow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +747,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is what we often hear. Indeed, how could this saying be true unless, as I think, it be that everything here is dependent on Destiny? The gambler Sakuni hath behaved deceitfully towards the son of Pandu, who ever acteth honestly. From affection for my wicked sons I also have acted similarly. Alas, it is owing to this that the hour of destruction hath come for the Kurus!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -710,6 +811,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 
 प्रवास्यति वात इति शेषः । प्रजास्यति अपत्यं जनयिष्यति । क्षपादौ रात्र्यादौ । एतस्य पापस्य फलम् अपरिहार्यमिति भावः ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऽध्रुवं प्रशास्यतिऽ इति पाठे शिक्षां करिष्यति । ऽप्रहास्यतिऽ इति पाठे स्वराज्यं त्यजति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -721,6 +827,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh, perhaps, what is inevitable must happen! The wind, impelled or not, will move. The woman that conceives will bring forth. Darkness will be dispelled at dawn, and day disappear at evening! Whatever may be earned by us or others, whether people spend it or not, when the time cometh, those possessions of ours do bring on misery. Why then do people become so anxious about earning wealth?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -745,6 +856,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 
 कथं तर्हि प्रागेवैतन्न चिन्तितमित्याशङ्क्याह क्रियेतेति । यद्येवं विवेको नृणां भवेत् तर्हि वित्तं कस्माद्धेतोरस्मदादिरन्यायेनापि क्रियेत साधयेत् । त्वं मूर्खोऽसीति चेत् अपरेऽपि पूर्वे राजानः कस्मात् वित्तं कुर्युरर्जयेयुः । अर्जितं वा वित्तं पुरुषाः साधवोऽपि कथञ्चित् धर्मकामाद्यर्थे वा कस्मान्न दद्युः न परित्यजेयुः । तस्मात् प्राणिनां वित्तस्यार्जने अर्जितस्य पालने च स्वाभाविकी बुद्धिरपरिहार्येति भावः। वित्तेनेति गौडपाठे तु वित्तेन हेतुना वित्तार्थं कस्मात् क्रियेत यत्न इति यत्नं कुर्युरिति च अध्याहृत्य योज्यम् । कथञ्चिद्दद्युरिति दुस्त्यजत्वं च तस्यैवोक्तम् । नन्वर्जनाभावे एव को दोष इत्यत आह प्राप्येति । अर्थकालम् अर्थसाध्यदारक्रियादिकालं यौवनादिकं प्राप्य अनर्थः व्याकुलत्वं भवेत् तदेवाह तत् धनसाध्यं कार्यं कथं नु केन प्रकारेण वा मम निर्धनस्य स्यात् । कुतो वा उपायात् तत् धनं मम निर्दैवस्य स्यात् सम्पद्येतेतिचिन्तारूपोऽनर्थः स्यादेवेत्यर्थः ॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्रियेत तस्मात् इत्यत्र स्वयं न क्रियेत । कथं च तत्स्यादिति तत्कृतः स्यात् इत्यत्र तत् अनर्थागमनं कथं स्यात् न कथञ्चिदिति यत्, तत्कृतः स्यात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -756,6 +872,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, indeed, what is acquired is the result of fate, then should it be protected so that it may not be divided, nor lost little by little, nor permitted to flow out at once, for if unprotected, it may break into a hundred fragments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +900,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 नन्वेवमर्थस्य इदानीमप्यनर्थकरत्वं जानता त्वया पाण्डवानामंशः सुत्यजस्ततश्च न नाशशङ्काऽस्ति इत्याशङ्क्याह कथं नु इति । पुत्रवत् पशुवच्च पिण्डीभूतः प्रियतमश्चार्थः कथं नु भिद्येत द्विधा भवेत् वेणुरिव करपत्रेण न कथं चिद्भेत्तुं शक्य इति भावः । न च स्रवेत आमपात्राज्जलमिव स्तोकं स्तोकमपि न बहिर्गच्छेत् प्रार्थनायां लिङ् । एवमहं प्रार्थयामि । तेन परैर्ग्रामपञ्चकमपि याचितं चेन्न दास्यामीति दर्शितम् । न च प्रसिच्येत् पात्रधारया वा न बहिर्गच्छेत्तेनार्धराज्यदानं सुतरां न देयमित्युक्तम् । इति हेतोर्धनं रक्षितव्यमेव न स्तोकमर्धं वा तेभ्यः प्रदेयमिति भावः । तत्र हेतुः अरक्ष्यमाणं शतधा प्रकीर्येदिति । अर्थनाश एव महाननर्थ इत्यर्थः । नन्वर्थेनापि पुत्रनाशः सम्भाव्यत इत्याशङ्क्याह ध्रुवमिति । तेषां मरणं दुर्गतिर्वा दैवकृता दुर्निवार्या किमर्थदानेन प्रत्यक्षदुःखेनेति भावः ॥२७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कथं न भिद्येत इत्यत्र न प्रसिद्ध्येत् यथा प्रसिद्धं न भवति तथा रक्षितव्यम् ।
 </details>
 </details>
 
@@ -821,6 +947,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But whatever the character of our possessions, our acts in the world are never lost.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गं हि गत्वा सशरीर एव  
@@ -850,6 +981,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold what the energy of Arjuna is, who went into the abode of Indra from the woods! Having mastered the four kinds of celestial weapons he hath come back into this world! What man is there who, having gone to heaven in his human form, wisheth to come back? This would never have been but because he seeth innumerable Kurus to be at the point of death, afflicted by Time! The bowman is Arjuna, capable of wielding the bow with his left hand as well! The bow he wieldeth is the Gandiva of fierce impetus. He hath, besides, those celestial weapons of his! Who is there that would bear the energy of these three!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुर्ग्राहश्चार्जुनः सव्यसाची  
@@ -873,6 +1009,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Hearing these words of the monarch, the son of Suvala, going unto Duryodhana, who was then sitting with Kama, told them everything in private. And Duryodhana, though possessed of little sense, was filled with grief at what he heard."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

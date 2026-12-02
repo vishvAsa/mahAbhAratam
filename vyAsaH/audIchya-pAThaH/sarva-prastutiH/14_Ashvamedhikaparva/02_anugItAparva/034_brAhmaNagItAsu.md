@@ -29,6 +29,11 @@ title_full = "034 भगवान् श्रीकृष्णके द्व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana's wife said, 'This is incapable of being understood by a person of little intelligence as also by one whose soul has not been cleansed. My intelligence is very little, and contracted, and confused.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेदमल्पात्मना शक्यं वेदितुं नाकृतात्मना।  
@@ -53,6 +58,13 @@ _ब्राह्मणी बोली—_ नाथ! मेरी बुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou tell me the means by which the knowledge (of which thou speakest) may be acquired. I wish to learn from thee the source from which this knowledge flows.'
+
+"The Brahmana said, 'Know that intelligence devoted to Brahman, is the lower Arani; the preceptor is the upper Arani; penances and conversance wit tithe scriptures are to cause the attrition.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -83,6 +95,11 @@ _ब्राह्मणी बोली—_ नाथ! मेरी बुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From this is produced the fire of knowledge.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +138,13 @@ _ब्राह्मणने कहा—_ देवि! तुम बुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana's wife said, 'As regards this symbol of Brahman, which is designated Kshetrajna, where, indeed, occurs a description of it by which it is capable of being seized?'
+
+"The Brahmana said, 'He is without symbols, and without qualities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं ब्राह्मणो लिङ्गं क्षेत्रज्ञ इति संज्ञितम्।  
@@ -151,6 +175,11 @@ _ब्राह्मणीने पूछा—_ नाथ! क्षेत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nothing exists that may be regarded as his cause. I shall, however, tell thee the means by which he can be seized or not. A good means may be found; viz., perception of hearing, etc. as flowers are perceived by bees.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलिङ्गो निर्गुणश्चैव कारणं नास्य लक्ष्यते।  
@@ -175,6 +204,11 @@ _ब्राह्मणने कहा—_ देवि! क्षेत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That means consists of an understanding cleansed by action. Those whose understandings have not been so cleansed, regard that entity, through their own ignorance, as invested with the properties of knowledge and others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +260,11 @@ _ब्राह्मणने कहा—_ देवि! क्षेत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is not laid down that this should be done, of that this should not be done, in the rules for achieving Emancipation,--those, that is, in which a knowledge of the soul arises only in him who sees and hears. One should comprehend as many parts, unmanifest and manifest by hundreds and thousands, as one is capable of comprehending here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावन्त इह शक्येरंस्तावन्तोंऽशान् प्रकल्पयेत्।  
@@ -250,6 +289,17 @@ _ब्राह्मणने कहा—_ देवि! क्षेत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, one should comprehend diverse objects of diverse import, and all objects of direct perception. Then will come, from practice (of contemplation and self-restraint, etc.), that above which nothing exists.' [^g14_14_34_4_n1] [^g14_14_34_4_n2] [^g14_14_34_4_n3]
+
+[^g14_14_34_4_n1]: I expand this verse a little for making it intelligible. A literal version would run as follows: Good means may be seen, perceived as by bees. Action is (cleansed) understanding; through folly it is invested with the symbols of knowledge. Karmabudhhi never means 'action and knowledge' as rendered by Telang. Abudhitwatt means 'through ignorance.' This ignorance is of those persons whose understandings have not been cleansed by action.
+
+[^g14_14_34_4_n2]: What is stated here is this. In the matter of achieving Emancipation, no ordinances have been laid down, positive or negative, like those in respect of other things. If one wishes to attain to Heaven, he should do this and abstain from the other. For achieving Emancipation, however, only seeing and hearing are prescribed. Seeing implies contemplation, and hearing, the receiving of instructions from the preceptor. Nilakantha explains hearing as Vedantadisravanam (vide his comment on the word 'srutam' in verse 3 above).
+
+[^g14_14_34_4_n3]: The speaker wishes to inculcate that one should first contemplate an object of direct perception, such as earth, etc. Then on such 'unperceived' objects as operations of the mind. Such contemplation will gradually lead to that which is Supreme. The abhyasa or practice referred to in the second line is the practice of sama, dama, etc. I do not think that Telang's version of 8 and 9 brings out the meaning clearly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +337,13 @@ _ब्राह्मणने कहा—_ देवि! क्षेत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The holy one continued, 'Then the mind of that Brahmana's wife, upon the destruction of the Kshetrajna, became that which is beyond Kshetrajna, in consequence of the knowledge of Kshetra.' [^g14_14_34_5_n1]
+
+[^g14_14_34_5_n1]: The sense is that when her individual soul became merged into the Supreme soul, she became identified with Brahman. This, was, of course, due to the knowledge of Kshetra as something separate from Kshetrajna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु तस्या ब्राह्मण्या मतिः क्षेत्रज्ञसंक्षये।  
@@ -317,6 +374,13 @@ _भगवान् श्रीकृष्णने कहा—_ पार्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'Where, indeed, is that Brahmana's wife, O Krishna, and where is that foremost of Brahmanas, by both of whom was such success attained. Do thou, tell me about them, O thou of unfading glory.'
+
+"The blessed and holy one said, 'Know that my mind is the Brahmana, and that my understanding is the Brahmana's wife.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व नु सा ब्राह्मणी कृष्ण क्व चासौ ब्राह्मणर्षभः।  
@@ -341,6 +405,11 @@ _अर्जुनने पूछा—_ श्रीकृष्ण! वह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who has been spoken of as Kshetrajna is I myself, O Dhananjaya!"'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

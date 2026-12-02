@@ -49,6 +49,8 @@ title = "23 नैनञ् छिन्दन्ति"
 
 </details>
 
+
+
 शस्त्राग्न्य्-अम्बु-वायवश् छेदन-दहन-क्लेदन-शोषणान्य् आत्मानं प्रति कर्तुं न शक्नुवन्ति।  
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -57,6 +59,7 @@ title = "23 नैनञ् छिन्दन्ति"
 तेन **एनं छिन्दन्ति** इत्यादिष्व् अपि  
 तद्-अर्हत्वं शस्त्रादेः प्रतिषिध्यत इति दर्शयति—**न शक्नुवन्ति** इति।
 </details>
+
 
 **सर्वगतत्वाद्**  
 आत्मनः सर्व-तत्त्व-व्यापक-स्वभावतया  
@@ -89,6 +92,7 @@ title = "23 नैनञ् छिन्दन्ति"
 
 <details><summary>वेङ्कटनाथः</summary>
 
+
 **अत आत्मा नित्य** इति।  
 सूक्ष्मत्वेन छेदनाद्य्-अयोग्यत्वाद् आत्मा नाश-रहित इत्य् अर्थः।
 
@@ -109,6 +113,11 @@ title = "23 नैनञ् छिन्दन्ति"
 <details><summary>आदिदेवानन्दः</summary>
 
 2.23 - 2.24 Weapons, fire, water and air are incapable of cleaving, burning, wetting and drying the self; for, the nature of the self is to pervade all elements; It is present everywhere; for, It is subtler than all the elements; It is not capable of being pervaded by them; and cleaving, burning, wetting and drying are actions which can take place only by pervading a substance. Therefore the self is eternal. It is stable, immovable and primeval. The meaning is that It is unchanging, unshakable and ancient.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'This ātmā the weapons cleave not; this, fire burns not; this, water wets not; and wind withers not this.
 </details>
 </details>
 
@@ -202,11 +211,29 @@ svatmanam.-Tr.\]
 नाशकत्वप्रसिद्धेस्तेषामेवोपन्यासो नाकाशस्य।
 </details>
 
+
 <details><summary>रामरायः - २३</summary>
 
 नैनमिति। एनं शस्त्राणि न छिन्दन्ति, एनं पावको न दहति, एनमापो न च क्लेदयन्ति, एनं मारुतो न शोषयतीत्यन्वयः। विश्लेषो वियोगः॥२३॥
 
 [[८९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Him, weapons cut not; Him, fire burns not, and Him, water wets not; Him, wind dries not.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नैनमिति । शस्यन्ते पदार्था एभिरिति शस्त्राण्यसिगदादयः पृथिवीविकारा देहवदेनं प्रकृतमात्मानं न छिन्दन्त्यवयवविश्लेषं न कुर्वन्ति । निरवयवत्वादाकाशवत्तेषां विशसनक्रियाविषयो न भवत्यात्मेत्यर्थः । आपोऽपि नैनमात्मानं देहवत् क्लेदयन्ति आर्द्रतामापाद्य सावयवस्येव निरवयवस्यात्मनः शैथिल्यं संपादयितुं न शक्नुवन्ति । पावकोऽग्निरपि देहवन्नैनं दहति दहनक्रियाया अविषयत्वात् भस्मीकर्तुं न शक्नोति स्नेहशोषणेन देहं यथा शोषयति तथा । मारुतोऽप्येनं न शोषयति । शोषणक्रियाया अगोचरत्वादेनं शुष्कीकर्तुं न शक्नोति यथा घटं जलं क्लेदयति शस्त्राणि ताडनीयानि ताडयन्ति वायुः शोषयति वह्निर्दहति, तथा तत्रस्थमाकाशं निरवयवं न क्लेदयति न ताडयति न शोषयति न दहति, तद्वदात्मानं देहस्थमिति भावस्ततोऽविक्रियत्वमात्मनः सिद्धम् । एतेन जरारोगादयो भौतिका दैविकाश्चोपद्रवाः सर्वे शरीरस्यैव नात्मनोऽहमर्थस्येति देहादिभिन्नत्वेनात्मनो देहं विषयीकृत्य प्राप्तानर्थागोचरत्वमुक्तम् । ततस्तेषु प्राप्तेष्वपि स्थिरप्रज्ञतया ब्रह्मविद्भिः स्थातव्यमिति सूचितं भवति ।  
+वासांसि जीर्णानीति यतो देहव्यतिरिक्तत्वमात्मनः प्रतिपादितं ततो देहस्यैव छेदादयो दृश्यविषयकाः नत्वात्मनो निरवयवस्येति छेदक्लेददहनशोषगानि भूतचतुष्टयकार्याणि न प्रसरन्त्यात्मनीति स्फुटमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नैनमिति । अस्यादीनां द्वैधीकरणसामर्थ्यात्तान्यात्मानं तथा कुर्वन्तीति तत्राह--नेति । एनं प्रकृतमात्मानं पार्थिवविकाराः अस्यादीनि शस्त्राणि न च्छिन्दन्ति नावयवविभागं कुर्वन्ति, निरवयवत्वात् । अग्नेः सर्वदग्धृत्वसामर्थ्यादात्मानमपि स दहेदिति तत्राह--नेति । तथा एनं प्रकृतमात्मानं पावको ऽग्निः न दहति, अमूर्तत्वात् । अपां क्लेदनसामर्थ्यादात्मानं ताः क्लेदयेयुरिति तत्राह--नेति । आपश्चैनं न क्लेदयन्ति संधिबन्धविश्लेषणं न कुर्वन्ति, भूतभौतिकजातिशून्यत्वात् । मारुतस्य सर्वशोषणसामर्थ्यादात्मानमपि स शोषयेदिति तत्राह--नेति । मारुतो ऽप्येनं न शोषयति, स्नेहगुणरहितत्वात् ।  
+आत्मनो ऽविक्रियत्वे हेतूनुपन्यस्यति—
 </details>
 </details>
 
@@ -260,6 +287,16 @@ svatmanam.-Tr.\]
 तथेत्यर्थः। इत्यत एवं शङ्कितत्वात्। विशिष्यन्त इति विशेषाः।
 विशिष्टनिमित्तानि विनाशस्य।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Weapons do not cut him, fire does not burn him, waters do not wet him, wind does not dry him (—him who is the dweller in the body).
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+कारणतोऽपि नेश्वरस्यान्यथात्वमित्याह .. नैनं छिन्दन्तीति .. २३ ..
+</details>
 </details>
 
 </div>
@@ -269,14 +306,24 @@ svatmanam.-Tr.\]
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.24 2.26॥ नैनमित्यादि। नास्य नाशकारणं शस्त्रादि किंचित्करम्। चिदेकस्वभावस्य अनाश्रितस्य +++(N K add निरपेक्षस्य after अनाश्रितस्य)+++ निरंशस्य +++(N omits निरंशस्य S adds निरवयवस्य after निरंशस्य)+++ स्वतन्त्रस्य स्वभावान्तरापत्त्याश्रयविनाशावयवविभाग विरोधिप्रादुर्भावादिक्रमेण +++(S प्रक्रमेण)+++ नाशयितुमशक्यत्वात्। न च देहान्तरगमनमस्य अपूर्वम् देहान्वितोऽपि +++(N अपूर्वदेहान्नित्योऽपि)+++ सततं देहान्तरं गच्छति तेन संबध्यते इत्यर्थः। देहस्य क्षणमात्रमप्यनवस्थायित्वात्। एवंभूतं विदित्वा एनमात्मानं  
-  
-शोचितुं नार्हसि।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.23 See Comment under 2.25
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः ।  
+न चैनं क्लेदयन्त्यापो न शोषयति मारुतः ॥ २४ ॥
+
+एनम् आत्मानं शस्त्राणि खड्गादीनि शरीरमिव न च्छिन्दन्ति  
+द्विधा कुर्वन्ति, तथैव अग्निर्नैनं दहति न आपः क्लेदयन्ति नच  
+मारुतः शोषमुपनयति ॥ २४ ॥  
+छेदादिभिर्विक्रियमाणे शरीरे न तस्य निसर्गनिर्विकारस्य  
+विकारसंस्पर्शः । तथाहि
 </details>
 </details>
 
@@ -354,6 +401,16 @@ and wind dries It not.
 एनम् this; दहति burns; पावकः fire; न not;,च and; एनम् this; क्लेदयन्ति
 wet; आपः waters; न not; शोषयति dries; मारुतः wind.Commentary The Self is indivisible. It has no parts. It is extremely subtle. It is infinite.
 Therefore; sword cannot cut It fire cannot burn It water cannot wet It wind cannot dry It.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Weapons do not cut it, fire does not burn it, water also does not moisten it, and wind does not dry it.
+</details>
+
+<details><summary>Telang</summary>
+
+Weapons do not divide it (into pieces); fire does not burn it, waters do not moisten it; the wind does not dry it up.
 </details>
 </details>
 

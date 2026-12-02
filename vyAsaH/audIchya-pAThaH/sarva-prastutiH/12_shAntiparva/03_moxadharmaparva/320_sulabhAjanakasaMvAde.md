@@ -29,6 +29,11 @@ title_full = "320 राजा जनककी परीक्षा करन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–5)</summary>
+
+"Yudhishthira said, 'Having acquired great power and great wealth, and having obtained a long period of life, how may one succeed in avoiding death?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरित्यज्य गार्हस्थ्यं कुरुराजर्षिसत्तम ।  
@@ -134,6 +139,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 6–8)</summary>
+
+By which of these means, viz., penances, or the accomplishment of the diverse acts (laid down in the Vedas), or by knowledge of the Srutis, or the application of medicines, can one succeed in avoiding decrepitude and death?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य वेदविदः प्राज्ञाः श्रुत्वा तां साधुवृत्तताम्।  
@@ -194,6 +204,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old narrative of Panchasikha who was a Bhikshu in his practices and Janaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सातिसूक्ष्मां कथां श्रुत्वा तथ्यं नेति ससंशया।  
@@ -215,6 +230,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 10–43)</summary>
+
+Once on a time Janaka, the ruler of the Videhas, questioned the great Rishi Panchasikha, who was the foremost of all persons conversant with the Vedas and who had all his doubts removed in respect of the purpose and import of all duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -879,6 +899,11 @@ _जनकने पूछा—_ भगवति! आपको यह संन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 44–60)</summary>
+
+The King said,--By what conduct, O holy one may one transcend decrepitude and death?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दोषदर्शी तु गार्हस्थ्ये यो व्रजत्याश्रमान्तरे।  
@@ -1243,6 +1268,11 @@ _जनकने पूछा—_ भगवति! आपको यह संन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 61–68)</summary>
+
+It is by penances, or by the understanding, or by religious acts (like sacrifices, and vows), or by study and knowledge of the scriptures?--Thus addressed by the ruler of the Vedas the learned Panchasikha, conversant with all invisible things, answered, saying,--There is no prevention of these two (viz., decrepitude and death); nor is it true that cannot be prevented under any circumstances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सगोत्रां वासगोत्रां वा न वेद त्वां न वेत्थ माम्।  
@@ -1415,6 +1445,11 @@ _जनकने पूछा—_ भगवति! आपको यह संन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither days, nor nights, nor months, cease to go on.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इच्छतोरत्र यो लाभः स्त्रीपुंसोरमृतोपमः।  
@@ -1435,6 +1470,11 @@ _जनकने पूछा—_ भगवति! आपको यह संन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 70–105)</summary>
+
+Only that man, who, though transitory, betakes himself to the eternal path (of the religion of Nivritti or abstention from all acts) succeeds in avoiding birth and death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2212,6 +2252,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 106–109)</summary>
+
+Destruction overtakes, all creatures. All creatures seem to be ceaselessly borne along the infinite current of time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं कर्तेति चाप्यन्यो गुणस्तत्र चतुर्दशः।  
@@ -2303,6 +2348,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 110–118)</summary>
+
+Those that are borne along the infinite current of time which is without a raft (to rescue) and which is infested by those two mighty alligators, viz., decrepitude and death, sink down without anybody coming to their assistance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2506,6 +2556,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 119–120)</summary>
+
+As one is swept along that current, one fails to find any friend for help and one fails to be inspired with interest for any one else.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्पूर्णे नवमे मासि जन्तोर्जातस्य मैथिल।  
@@ -2545,6 +2600,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 121–122)</summary>
+
+One meets with spouses and other friends only on one's road.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2592,6 +2652,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One had never before enjoyed this kind of companionship with any one for any length of time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैषामत्ययो राजन् लक्ष्यते प्रभवो न च।  
@@ -2613,6 +2678,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 124–134)</summary>
+
+Creatures, as they are borne along the current of time, become repeatedly attracted towards one another like masses of clouds moved by the wind meeting one another with loud sound.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2822,6 +2892,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 135–136)</summary>
+
+Decrepitude and death are devourers of all creatures, like wolves. Indeed, they devour the strong and the weak, the short and the tall. Among creatures, therefore, which are all so transitory, only the Soul exists eternally. Why should he, then, rejoice when creatures are born and why should he grieve when they die?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमान्यन्यानि सूक्ष्माणि मोक्षमाश्रित्य कानिचित्।  
@@ -2861,6 +2936,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 137–138)</summary>
+
+Whence have I come. Who am I?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2904,6 +2984,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whither shall I go?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेवोपभोगेषु भोजनाच्छादनेषु च ।  
@@ -2926,6 +3011,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whose am I?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीषु क्रीडाविहारेषु नित्यमस्यास्वतन्त्रता ।  
@@ -2945,6 +3035,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 142–143)</summary>
+
+Before what do I rest?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2985,6 +3080,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 144–145)</summary>
+
+What shall I be?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3032,6 +3132,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 146–147)</summary>
+
+For what reason then dost thou grieve for what?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दाने कोषक्षयोऽप्यस्य वैरं चास्याप्रयच्छतः।  
@@ -3072,6 +3177,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 148–149)</summary>
+
+Who else then thou wilt behold heaven or hell (for what thou doest)?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा चैते प्रदुष्यन्ति राजन् ये कीर्तिता मया।  
@@ -3111,6 +3221,11 @@ _सुलभा बोली—_ राजन्! वाणी और बुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 150–193)</summary>
+
+Hence, without throwing aside the scriptures, one should make gifts and perform sacrifices!--"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

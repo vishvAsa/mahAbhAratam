@@ -222,6 +222,11 @@ title = "65 मन्मना भव"
 'For I am inexpressibly dear to the man of knowledge and dear is he to
 Me' (7.17). He in whom there is surpassing love for Me, I hold him also as surpassingly dear to Me. Conseently, not being able to bear separation from him, I myself will enable him to attain Me. It is this truth alone that has been solemnly declared to you in the expression that 'you shall come to Me alone.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Be thou of My thought, be My lover, My worshipper; do thou prostrate to Me. To Myself thou wilt come. In troth I promise (this) unto thee; (for) thou art sweet unto Me.'footnote{Cp: Kṛishṇa giving this assurance to Draupadi: 'Dyauḥ patet, pṛithivi siryet, himavan ṣakati bhavet ṣushyet toyanidhiḥ Krishne! na me mogham vacho Chavet.'}
+</details>
 </details>
 
 </div>
@@ -331,11 +336,32 @@ spoken about, the Lord says:
 मच्छब्देनेश्वरत्वप्रकटनात्।
 </details>
 
+
 <details><summary>रामरायः - ६५</summary>
 
 मन्मना इति। किं तदिति। तद् वचनमित्यर्थः। त्वं मन्मना भव; मद्भक्तो भव; मद्याजी भव; मां नमस्कुरु; मामेवैष्यसि। ते सत्यं प्रतिजाने। यतो मे प्रियोऽसि। मच्छब्दानामत्र प्रत्यगभिन्नः परमात्माऽर्थः। मयि मनो यस्य स मन्मना भव। मामेव चिन्त- येत्यर्थः। मद्भक्तो भव। मामेव भजस्व। मद्याजी भव। मामेव यजस्व। मां नमस्कुरु। नमस्कारः प्रह्वीभावः। आत्मन्यान्तरे हस्तादि- करणकबाह्यनमस्कारायोगेऽपि मानसिकनमस्कारो युज्यत एवेति बोध्यम्। ममैवेत्येवकारान्न तु बाह्यप्रतिमादीनामिति गम्यते। तत्रेत्यस्यार्थमाह—एवं वर्तमान इति। कथं वर्तमान इत्यत आह—वासुदेव इति। वासुदेवे मय्येव समर्पितानि साध्या भजनयजनादि- क्रियाः, साधनानि वाङ्मनआदीनि करणानि, प्रयोजनानि फलानि स्वर्गादीनि। एतानि साध्यसाधनप्रयोजनानि येन स वासुदेव एव समर्पितसाध्यसाधनप्रयोजनः। त्वं मामेवागमिष्यसि प्राप्स्यसि, मत्सायुज्यं प्राप्स्यसीत्यर्थः। सम्यग्ज्ञानोदयद्वारेति भावः। सत्यमिति। मदुक्तमिदं सर्वं सत्यमिति ते प्रतिजाने। सत्यं यथा तथा प्रतिजान इति वा। फलितमाह—सत्यां प्रतिज्ञां करोमीति। क्व प्रतिज्ञां करोषी- त्यत आह—एतस्मिन् वस्तुनीति। यथोक्तार्थ इत्यर्थः। मन्मनस्कत्वादिभिः साधनैस्त्वं मामेवैष्यसीत्ययमर्थः सत्य इति प्रतिज्ञां करोम्यहमिति नात्र त्वया अविश्वासः कार्य इति भावः। कुत एवं प्रतिजानासीत्यत आह—यतो मे प्रियोऽसीति। तव मत्प्रियत्वेन त्वद्धिताकाङ्क्षिणा मया तव श्रेयोऽर्थं सत्यप्रतिज्ञा क्रियत इत्यर्थः। योऽर्थो यथा मया प्रतिज्ञायते, सोऽर्थस्तथैव भवितुमर्हति, न त्वन्यथा। यस्मादहं सत्यप्रतिज्ञः, ‘सत्यकामः सत्यसङ्कल्पः’ इति श्रुतेरिति भावः। इदमेवाह—एवमिति। भगवद्भक्तेरिति। भगवदा- राधनबुद्ध्या स्वकर्मानुष्ठानस्येत्यर्थः। अवश्यम्भावीति। ज्ञानप्राप्त्यादिक्रमेणेति भावः। भगवच्छरणैकपरायण इति। भगवानेव शरणमा- श्रयो भगवच्छरणं, तदेवैकं मुख्यं परमयनं प्राप्यं यस्य स तथोक्तः। भगवानेव शरणमेकपरायणं च यस्येति वा। भगवदाश्रयो भगवत्परायणश्च भवेत्यर्थः। साध्यसाधनप्रयोजनानीश्वरे समर्प्य, ईश्वराराधनबुद्ध्या कर्तव्यं कर्म केवलमिति मत्वा युद्धाख्यं स्वधर्ममनु- तिष्ठ। ततः क्रमेण तव परमपदप्राप्तिर्भविष्यतीति परमार्थः। 
 
 अस्मिन् शास्त्रे कर्मयोगो ज्ञानयोगश्चेति मार्गद्वयं परिनिष्ठितं ‘ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिना’मित्युपक्रम्य तत्रतत्रा- भ्यस्तमुपसंहर्तव्यं चेह तदेव। भक्तिध्यानयोगादयस्तु मार्गद्वयान्तर्भूता एव। तत्र कर्मयोगोपसंहारोऽयं श्लोकः। वक्ष्यमाणस्तु ज्ञान- योगोपसंहारपर इति बोध्यम्॥६५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Fix thy thought on Me, be devoted to Me, worship Me, do homage to Me. Thou shalt reach Myself. The truth do I declare to thee; (for) thou art dear to Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ननु ऽसर्वधर्मान्परित्यज्यऽ इत्यत्र लक्षणया सर्वकर्मफलत्याग एवोच्यते नतु कर्मपरित्यागस्ततः कर्मप्रकरणाङ्गत्वमेवास्य वचनस्येतिचेन्न ऽसंबन्धानुपपत्तिभ्यां लक्षणाऽ इति न्यायेनाऽत्रार्थानुपपत्त्यभावालक्षणाऽप्रसक्तेः । मुख्यस्य गत्यन्तराभावे खलु लक्षणा गत्यन्तराभावाभावान्न लक्षणा नात्र प्रसज्यते । कथं गत्यन्तरमिति चेदुच्यते । ऽलोकेऽस्मिन्द्विविधा निष्ठा पुरा प्रोक्ता मयानघ । ज्ञानयोगेन सांख्यानां कर्मयोगेन योगिनाम् ॥ ऽ इति योगिनामारुरुक्षूणां कर्मिणां कर्मयोगेन निष्ठा सांख्यानामारूढानां संन्यासिनां ब्रह्मविदां ज्ञानयोगेन निष्ठेति निष्ठाद्वयमुपक्रम्य ऽनियतं कुरु कर्म त्वम्ऽ इति कर्मयोगमारभ्य ऽप्रतिजाने प्रियोसि मेऽ इत्यन्तेन ग्रन्थेनारुरुक्षोर्नियमेन कर्तव्यतया कर्मयोगं साङ्गं सफलं च निर्धार्य, अथ सांख्यानां ब्रह्मविदां सर्वकर्मसंन्यासिनामारूढानां ऽयस्त्वात्मरतिरेव स्यात्ऽ इत्यारभ्य ऽसर्वकर्माणि मनसाऽ इति, ऽयोगारूढस्य तस्यैवऽ इति, ऽयोगी युञ्जीत सततमात्मानं रहसि स्थितःऽ इति, ऽध्यानयोगपरो नित्यम्ऽ इति, ऽब्रह्मभूयाय कल्पतेऽ इति, ऽततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम्ऽ इत्यन्तेन ग्रन्थेन सर्वकर्मसंन्यासपूर्वकं नियमेन कर्तव्यतया ज्ञाननिष्ठां सफलां निर्धार्यान्ते, तामेव निष्ठामुक्तलक्षणां साङ्गां सफलामुपसंहरति—सर्वधर्मानिति । यतस्ततो नास्य वचनस्य कर्मप्रकरणान्तःपातित्वं कर्मिपरत्वं च सिध्यति । नन्वारूढस्यापि यतेः सर्वकर्मसंन्यासो न युक्तः किंतु यत्किंचित् स्मार्तेन कर्मणा भवितव्यमेवेति न शङ्कनीयम् ।
+
+तृतीयाध्याये श्रीभाष्यकृद्भिरिवैषा शङ्का परिहृता तत्र द्रष्टव्या ग्रन्थविस्तरभयान्नात्र मीमांस्यते । जन्मान्तरानेकशतेषु श्रद्धाभक्तिभ्यां समनुष्ठितैरीश्वरप्रसादैकप्रयोजनैः श्रौतस्मार्तकर्मभिर्निःशेषनिर्धूताशेषपापौघतया विशुद्धान्तःकरणस्त्वं सम्यग्विज्ञातात्मरूपो भूत्वोत्पन्नज्ञानस्याप्रतिबद्धत्वसिद्धये ज्ञाननिष्ठां कर्तुकामः सन्नादौ प्रयोजनरहितानसद्विषयान्निष्ठाप्रतिबन्धकत्वेन दुष्टांश्च सर्वधर्मान् सर्वे च ते धर्माश्च तान् श्रौतानि स्मार्तानि च सर्वाण्यपि कर्माणि ससाधनानि परित्यज्य । ननु कर्मणां शास्त्रोक्तानामसद्विषयत्वमप्रयोजनवत्त्वं चानुपपन्नं ऽब्राह्मणा विविदिषन्ति यज्ञेन दानेनऽ इति यज्ञदानादीनां फलवत्ताश्रवणात्ऽस्वकर्मणा तमभ्यर्च्यऽइति कर्मणामीश्वराराधनात्मकत्वादस्त्येव सद्विषयत्वं फलवत्त्वं चेति चेत्सत्यम्, अस्त्येव कर्म णामीश्वराराधनात्मकत्वं चित्तशुद्ध्येकप्रयोजनत्वं च । तथापि तदङ्गविषयं कर्तृत्वादिकारकभेदबुद्धिनिबन्धनत्वात् । नात्मैकत्वदर्शिनो विदुषः कर्मोपयुज्यते । ज्ञानकर्मणोः परस्परविरोधिनोः सहभावायोगाच्चित्तशुद्धिं तत्फलं ज्ञानं च प्राप्तवतस्तैः प्रयोजनमपश्यतो ब्रह्मविदस्तत्परित्यागो युक्त एव भवति ऽसत्यानृते सुखदुःखे वेदानिमं लोकममुं च परित्यज्यात्मानमन्विच्छेत्ऽ इति स्वाध्यायं च ऽसर्वकर्माणि संन्यस्यऽ इति विदुषः सर्वकर्मपरित्यागश्रवणात् । ननु कर्मणेश्वरः प्रीयते तत्प्रीत्यै कर्म कर्तव्यमेवेतिचेन्न ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मन्मना इति । मय्येव मनश्चित्तं यस्य स त्वं मन्मना भव । वासुदेवः सर्वमिति मदीयं भजनं मद्भक्तिः । तद्वान् मद्भक्तो भव । मद्यजनं मदर्पणबुद्ध्या निष्कामकर्मानुष्ठानं करोषीति मद्याजी भव । सर्वत्र सर्वभावेन मामेव नमस्कुरु ।  
+‘ ब्रह्मादिस्तम्बभूतेषु प्रविष्टो भगवानिति । प्रणमेद्दण्डवद्भूमावाश्वचण्डालगोखरम् ॥ ’  
+इति स्मृतेः । एवं करोषि चेत् मत्प्रसादलब्धज्ञानतो मामेवैष्यसि ; संशयमंत्र मा कार्षीः । यतस्त्वं मे प्रियभक्तो ऽसि, अतस्तुभ्यमहं सत्यं यथा भवति तथा प्रतिजाने, मामेवैष्यसीति प्रतिज्ञां करोमीत्यर्थः ।  
+एवं मत्सत्यप्रतिज्ञां बुद्ध्वा मद्भक्तेरपि कैवल्यहेतुत्वमवधार्य मदेकशरणानां सर्ववेदान्तसिद्धान्तार्थो वक्तव्य इत्याह—
 </details>
 </details>
 
@@ -352,6 +378,11 @@ spoken about, the Lord says:
 <details><summary>जयतीर्थः</summary>
 
 ॥18.65॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Let thy mind be in Me; be My votary; be sacrificer to Me; bow down to Me; Me alone thou shalt reach; this is true, I promise thee, (for) thou art beloved of Me.
 </details>
 </details>
 
@@ -450,6 +481,16 @@ even; एष्यसि (thou) shalt come; सत्यम् truth; ते to 
 promise; प्रियः dear; असि (thou) art; मे of Me.Commentary Develop onepointedness of mind. Fix thy thought on Me. If the mind wanders bring it again and again to the centre or point or object of meditation;
 through constant practice. Offer all thy actions to Me. Let thy tongue utter My name. Let thy hands work for Me. Let thy feet move for Me. Let all thy actions be for Me. Give up hatred towards any living creature.
 Bow down to Me. Then thou wilt attain Me.The Lord gives Arjuna His definite word of promise or solemn declaration. Having received My grace thou wilt gain complete knowledge of Me and that in itself will indeed lead to thy absorption into My Being.O Arjuna; looking up to Me alone as thy aim and the sole refuge; thou shalt assuredly come to,Me.Have faith in the words of the Lord and make a solemn promise. Take the Lord as your sole refuge. You will attain final emancipation.The secret of devotion is to take the Lord as your sole refuge. In the next verse the Lord proceeds to speak of the gist of selfsurrender. (Cf.IX.34XII.8)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Fix your mind on Me, be devoted to Me, worship Me, and bow down to Me; then you shall come to Me. Truly do I promise to you, for you are dear to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+On me (place) your mind, become my devotee, sacrifice to me, reverence me, you will certainly come to me. I declare to you truly, you are dear to me.
 </details>
 </details>
 

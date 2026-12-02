@@ -93,6 +93,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 5–6)</summary>
+
+Verily, the citizens, including those of even nonage meeting together, asked one another these questions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्तयंश्च जननीं ततस्ते पाण्डुनन्दनाः।  
@@ -132,6 +137,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 7–16)</summary>
+
+The Pandavas also, exceedingly afflicted with grief, sorrowed for their old mother, and could not live in their city long, Thinking also of their old sire, the king, who had lost all his children, and the highly blessed Gandhari, and Vidura of great intelligence, they failed to enjoy peace of mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +347,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 17–20)</summary>
+
+They had no pleasure in sovereignty, nor in women, nor in the study of the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्रपादस्थितं चेमं विद्धि राजन् वधूजनम्।  
@@ -417,6 +432,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Despair penetrated their souls as they thought of the old king and as they repeatedly reflected on that terrible slaughter of kinsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकटापणवेशाश्च कोशः शिल्पिन एव च।  
@@ -436,6 +456,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 22–25)</summary>
+
+Indeed, thinking of the slaughter of the youthful Abhimanyu on the field of battle, of the mighty-armed Karna who never retreated from the fray, of the sons of Draupadi, and of other friends of theirs, those heroes became exceedingly cheerless. They failed to obtain peace or mind upon repeatedly reflecting that the Earth had become divested of both her heroes and her wealth. Draupadi had lost all her children, and the beautiful Subhadra also had become childless. They too were of cheerless hearts and grieved exceedingly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +541,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding, however, the son of Virata's daughter, viz., thy sire Parikshit, thy grandsires somehow held their life-breaths.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "136 यवक्रीतका रैभ्यमुनिकी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'One day in the month of Chaitra, while fearlessly wandering at large, Yavakri approached the hermitage of Raivya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चङ्क्रम्यमाणः स तदा यवक्रीरकुतोभयः।  
@@ -54,6 +59,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O son of Bharata, in that beautiful hermitage, adorned with trees bearing blossoms, he happened to behold the daughter-in-law of Raivya, sauntering about like a Kinnara woman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ददर्शाश्रमे रम्ये पुष्पितद्रुमभूषिते।  
@@ -73,6 +83,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having lost his senses through passion, Yavakri shamelessly spake unto the bashful maiden, saying, 'Be thou attached unto me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, knowing his nature, and afraid of a curse, as well as thinking of Raivya's power, she went unto him saying, 'I agree.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तस्य शीलमाज्ञाय तस्माच्छापाच्च बिभ्यती।  
@@ -118,6 +138,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O son of Bharata, taking him in private, she kept him chained.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +170,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O conqueror of foes, returning to his hermitage, Raivya found his daughter-in-law, Paravasu's wife, in tears. O Yudhishthira, thereat consoling her with soft words, he enquired of her as to the cause of her grief. Thereupon, the beautiful damsel told him all that Yavakri had said unto her, and what she also had cleverly said unto him. Hearing of this gross misbehaviour of Yavakri, the mind of the sage flamed up, and he waxed exceedingly wroth. And being thus seized with passion, the great sage of a highly irascible temper, tore off a matted lock of his hair, and with holy mantras, offered it as a sacrifice on the sacred fire. At this, there sprang out of it a female exactly resembling his daughter-in-law.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +260,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then he plucked another matted lock of his hair, and again offered it as a sacrifice into the fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समभवन्नारी तस्या रूपेण सम्मिता।  
@@ -287,6 +322,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon sprang out of it a demon, terrible to behold, and having fierce eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावब्रवीदृषिः क्रुद्धो यवक्रीर्वध्यतामिति ।  
@@ -306,6 +346,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those, two spake unto Raivya, saying, 'What shall we do?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -327,6 +372,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereat, the angry sage said unto them, 'Go and kill Yavakri.' Then saying, 'We shall do (as thou biddest)'--they two went away with the intention of slaying Yavakri. And with her charms, the female whom the large-hearted sage had created, robbed Yavakri of his sacred water-pot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्छिष्टं तु यवक्रीतमपकृष्टकमण्डलुम् ।  
@@ -346,6 +396,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then with his uplifted spear the demon flew at Yavakri, when he had been deprived of his water-pot and rendered unclean.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +427,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing the demon approach with uplifted spear for the purpose of slaying him, Yavakri rose up all on a sudden and fled towards a tank.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +484,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But finding it devoid of water, he hurried towards all the rivers. But they too were all dried up.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वै प्रविशमानस्तु शूद्रेणान्धेन रक्षिणा।  
@@ -455,6 +520,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And being obstructed again and again by the fierce demon, holding the spear, Yavakri in fright attempted to enter into the Agnihotra room of his father. But there, O king, he was repulsed by a blind Sudra warder, and he remained at the door, grasped by the man. And, finding Yavakri thus grasped by the Sudra, the demon hurled his spear at him, and thereupon he fell down dead, pierced in the heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निगृहीतं तु शूद्रेण यवक्रीतं स राक्षसः।  
@@ -474,6 +544,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After slaying Yavakri, the demon went back to Raivya, and with the permission of that sage, began to live with the female."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

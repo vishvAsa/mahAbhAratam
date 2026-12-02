@@ -29,6 +29,13 @@ title_full = "166 खड्गकी उत्पत्ति और प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Upon the completion of this discourse, Nakula who was an accomplished swordsman thus questioned the Kuru grandsire lying on his bed of arrows.'
+
+"Nakula said, 'The bow, O grandsire, is regarded as the foremost of weapons in this world. My mind, however, inclines towards the sword, since when the bow, O king, is cut off or broken, when steeds are dead or weakened, a good warrior, well trained in the sword, can protect himself by means of his sword. A hero armed with the sword can, single handed, withstand many bowmen, and many antagonists armed with maces and darts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथान्तरमथासाद्य खड्‌गयुद्धविशारदः ।  
@@ -84,6 +91,11 @@ _नकुल बोले—_ धर्मज्ञ पितामह! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have this doubt, and I feel curious to know the truth. Which, O king, is really the foremost of weapons in all battles? How was the sword first created and for what purpose? Who also was the first preceptor in the weapon? Tell me all this, O grandsire.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशीर्णे कार्मुके राजन् प्रक्षीणेषु च वाजिषु।  
@@ -123,6 +135,13 @@ _नकुल बोले—_ धर्मज्ञ पितामह! यद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+[^g12_12_166_2_n1]
+
+[^g12_12_166_2_n1]: Nilakantha correctly explains the connection of Susamsitah.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +198,13 @@ _नकुल बोले—_ धर्मज्ञ पितामह! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words of the intelligent son of Madri, the virtuous Bhishma, the complete master of the science of the bow, stretched upon his bed of arrows, made this answer fraught with many refined words of delightful import, melodious with vowels properly placed, and displaying considerable skill, unto the high-souled Nakula, that disciple of Drona, endued with skilful training.'
+
+"Bhishma said, 'Hear the truth, O son of Madri, about what thou hast asked me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा माद्रीपुत्रस्य धीमतः।  
@@ -233,6 +259,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am excited by this question of thine, like a hill of red-chalk.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सलिलैकार्णवं तात पुरा सर्वमभूदिदम्।  
@@ -272,6 +303,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In ancient times the universe was one vast expanse of water, motionless and skyless, and without this earth occupying any space in it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +351,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Enveloped in darkness, and intangible, its aspect was exceedingly awful. Utter silence reigning all over, it was immeasurable in extent. In his own proper time the Grandsire (of the universe) took his birth. He then created the wind and fire, and the sun also of great energy. He also created the sky, the heavens, the nether regions, earth, the directions, the firmament with the moon and the stars, the constellations, the planets, the year, the seasons, the months, the two fortnights (lighted and dark) and the smaller divisions of time. The divine Grandsire then, assuming a visible form, begot (by power of his will) some sons possessed of great energy. They are the sages Marichi, Atri, Pulastya, Pulaha, Kratu, Vasishtha, Angiras, and the mighty and puissant lord Rudra, and Prachetas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शरीरं लोकस्थं स्थापयित्वा पितामहः।  
@@ -345,6 +386,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The last begat Daksha, who in his turn, begat sixty daughters. All those daughters were taken by regenerate sages for the object of begetting children upon them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राचेतसस्तथा दक्षः कन्याषष्टिमजीजनत् ।  
@@ -369,6 +415,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From them sprang all the creatures of the universe, including the gods, Pitris, Gandharvas, Apsaras, diverse kinds of Rakshasas, birds and animals and fishes, monkeys, great snakes, and diverse species of fowl that range the air or sport on the water, and vegetables, and all beings that are oviparous or viviparous or born of filth. In this way the whole universe consisting of mobile and immobile creatures sprang into existence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताभ्यो विश्वानि भूतानि देवाः पितृगणास्तथा।  
@@ -392,6 +443,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The universal Grandsire, having thus evoked into existence all mobile and immobile creatures, then promulgated the eternal religion laid down in the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +499,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That religion was accepted by the gods, with their preceptors, priests, the Adityas, the Vasus, the Rudras, the Sadhyas, the Maruts, the Aswins, Bhrigu, Atri, Angiras, the Siddhas, Kasyapa rich in penances, Vasishtha, Gautama, Agastya, Narada, Parvata, the Valikhilya Rishis, those other Rishis known under the names of Prabhasas, the Sikatas, the Ghritapas, the Somavayavyas, the Vaiswanaras, Marichipas, the Akrishtas, the Hansas, those born of Fire, the Vanaprasthas, and the Prasnis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृग्वत्र्यङ्गिरसः सिद्धाः काश्यपाश्च तपोधनाः।  
@@ -467,6 +528,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them lived in obedience to Brahman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानवेन्द्रास्त्वतिक्रम्य तत् पितामहशासनम् ।  
@@ -488,6 +554,13 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The foremost of the Danavas, however, setting at night the commands of the Grandsire, and yielding to wrath and covetousness, began to cause the destruction of righteousness. They were Hiranyakasipu, and Hiranyaksha, and Virochana, and Samvara, and Viprachitti, and Prahlada, and Namuchi, and Vali.
+
+These and many other Daityas and Danavas, transcending all restraints of duty and religion, sported and took delight in all kinds of wicked acts. Regarding themselves equal in point of birth with the gods, they began to challenge them and the sages of pure behaviour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -531,6 +604,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They never did any good to the other creatures of the universe or showed compassion for any of them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न प्रियं नाप्यनुक्रोशं चक्रुर्भूतेषु भारत।  
@@ -559,6 +637,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Disregarding the three well-known means, they began to persecute and afflict all creatures by wielding only the rod of chastisement. Indeed, those foremost of Asuras, filled with pride, forsook every friendly intercourse with other creatures. Then the divine Brahman, accompanied by the regenerate sages, proceeded to a delightful summit of Himavat, extending for a hundred Yojanas in area, adorned with diverse kinds of jewels and gems, and upon whose surface the stars seemed to rest like so many lotuses on a lake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जग्मुः संविदं तैश्च दर्पादसुरसत्तमाः।  
@@ -586,6 +669,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On that prince of mountains, O sire, overgrown with forests of flowering trees, that foremost of the gods, viz., Brahman, stayed for some time for accomplishing the business of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् गिरिवरे पुत्र पुष्पितद्रुमकानने।  
@@ -610,6 +698,13 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the lapse of a thousand years, the puissant lord made arrangements for a grand sacrifice according to the ordinances laid down in the scriptures. The sacrificial altar became adorned with Rishis skilled in sacrifice and competent to perform all acts appertaining thereto, with faggots of sacrificial fuel, and with blazing fires.
+
+And it looked exceedingly beautiful in consequence of the sacrificial plates and vessels all made of gold. All the foremost ones among the gods took their seats on it. The platform was further adorned with Sadasyas all of whom were high regenerate Rishis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -647,6 +742,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have heard from the Rishis that soon something very awful occurred in that sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र घोरतमं वृत्तमृषीणां मे परिश्रुतम् ॥ ३७ ॥  
@@ -675,6 +775,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is heard that a creature sprang (from the sacrificial fire) scattering the flames around him, and whose splendour equalled that of the Moon himself when he rises in the firmament spangled with stars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -728,6 +833,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His complexion was dark like that of the petals of the blue lotus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पेतुरुल्का महोत्पाताः शाखाश्च मुमुचुर्द्रुमाः।  
@@ -775,6 +885,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His teeth were keen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -828,6 +943,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His stomach was lean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स शितिकण्ठाय रुद्रायार्षभकेतवे ॥ ४५ ॥  
@@ -854,6 +974,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His stature was tall.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -884,6 +1009,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He seemed to be irresistible and possessed of exceeding energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वदृष्टिर्महालिङ्गो मुखाज्ज्वालाः समुत्सृजन् ।  
@@ -910,6 +1040,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon the appearance of that being, the earth trembled. The Ocean became agitated with high billows and awful eddies. Meteors foreboding great disasters shot through the sky. The branches of trees began to fall down. All the points of the compass became unquiet. Inauspicious winds began to blow. All creatures began to quake with fear every moment. Beholding that awful agitation of the universe and that Being sprung from the sacrificial fire, the Grandsire said these words unto the great Rishis, the gods, and the Gandharvas. This Being was thought of by me. Possessed of great energy, his name is Asi (sword or scimitar). For the protection of the world and the destruction of the enemies of the gods, I have created him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -940,6 +1075,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That being then, abandoning the form he had first assumed, took the shape of a sword of great splendour, highly polished, sharp-edged, risen like the all-destructive Being at the end of the Yuga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -978,6 +1118,13 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Brahman made over that sharp weapon to the blue-throated Rudra who has for the device on his banner the foremost of bulls, for enabling him to put down irreligion and sin. At this, the divine Rudra of immeasurable soul, praised by the great Rishis, took up that sword and assumed a different shape. Putting forth four arms, he became so tall that though standing on the earth he touched the very sun with his head. With eyes turned upwards and with every limb extended wide, he began to vomit flames of fire from his mouth. Assuming diverse complexions such as blue and white and red, wearing a black deer-skin studded with stars of gold, he bore on his forehead a third eye that resembled the sun in splendour. His two other eyes, one of which was black and the other tawny, shone very brightly. The divine Mahadeva, the bearer of the Sula, the tearer of Bhaga's eyes, taking up the sword whose splendour resembled that of the all-destructive Yuga fire, and wielding a large shield with three high bosses which looked like a mass of dark clouds adorned with flashes of lightning, began to perform diverse kinds of evolutions. Possessed of great prowess, he began to whirl the sword in the sky, desirous of an encounter. Loud were the roars he uttered, and awful the sound of his laughter.
+
+Indeed, O Bharata, the form then assumed by Rudra was exceedingly terrible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य नादं विनदतो महाहासं च मुञ्चतः ॥ ५२ ॥  
@@ -1004,6 +1151,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing that Rudra had assumed that form for achieving fierce deeds, the Danavas, filled with joy, began to come towards him with great speed, showering huge rocks upon him as they come, and blazing brands of wood, and diverse kinds of terrible weapons made of iron and each endued with the sharpness of a razor. The Danava host, however, beholding that foremost of all beings, the indestructible Rudra, swelling with might, became stupefied and began to tremble. Although Rudra was alone and single-handed, yet so quickly did he move on the field of battle with the sword in his arm that the Asuras thought there were a thousand similar Rudras battling with them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्रूपधारिणं रुद्रं रौद्रकर्मचिकीर्षया ॥ ५३ ॥  
@@ -1029,6 +1181,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tearing and piercing and afflicting and cutting and lopping off and grinding down, the great god moved with celerity among the thick masses of his foes like forest conflagration amid heaps of dry grass spread around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1081,6 +1238,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty Asuras, broken by the god with the whirls of his sword, with arms and thighs and chests cut off and pierced, and with heads severed from their trunks, began to fall down on the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1160,6 +1322,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others among the Danavas, afflicted with strokes of the sword, broke and fled in all directions, cheering one another as they fled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे दानवा भग्नाः खड्‌गपातावपीडिताः ॥ ५९ ॥  
@@ -1212,6 +1379,13 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some penetrated into the bowels of the earth; others got under the cover of mountains, Some went upwards; others entered the depths of the sea.
+
+During the progress of that dreadful and fierce battle, the earth became miry with flesh and blood and horrible sights presented themselves on every side.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् महति संवृत्ते समरे भृशदारुणे ॥ ६१ ॥  
@@ -1237,6 +1411,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Strewn with the fallen bodies of Danavas covered with blood, the earth looked as if overspread with mountain summits overgrown with Kinsukas. Drenched with gore, the earth looked exceedingly beautiful, like a fair-complexioned lady intoxicated with alcohol and attired in crimson robes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1264,6 +1443,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having slain the Danavas and re-established Righteousness on earth, the auspicious Rudra cast off his awful form and assumed his own beneficent shape.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रुद्रो दानवान् हत्वा कृत्वा धर्मोत्तरं जगत् ॥ ६३ ॥  
@@ -1289,6 +1473,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all the Rishis and all the celestials adored that god of gods with loud acclamations wishing him victory.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1316,6 +1505,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The divine Rudra, after this, gave the sword, that protector of religion, dyed with the blood of Danavas, unto Vishnu with due adorations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भगवान् रुद्रो दानवक्षतजोक्षितम् ॥ ६५ ॥  
@@ -1342,6 +1536,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vishnu gave it unto Marichi. The divine Marichi gave it unto all the great Rishis. The latter gave it to Vasava. Vasava gave it to the Regents of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुर्मरीचये प्रादान्मरीचिर्भगवानपि ॥ ६६ ॥  
@@ -1367,6 +1566,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Regents, O son, gave that large sword to Manu the son of Surya. At the time, of giving it unto Manu, they said, 'Thou art the lord of all men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1423,6 +1627,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Protect all creatures with this sword containing religion within its womb.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मसेतुमतिक्रान्ताः स्थूलसूक्ष्मात्मकारणात् ॥ ६९ ॥  
@@ -1465,6 +1674,13 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duly meting out chastisement unto those that have transgressed the barriers of virtue for the sake of the body or the mind, they should be protected conformably to the ordinances but never according to caprice.
+
+Some should be punished with wordy rebukes, and with fines and forfeitures. Loss of limb or death should never be inflicted for slight reasons. These punishments, consisting of wordy rebukes as their first, are regarded as so many forms of the sword. These are the shapes that the sword assumes in consequence of the transgressions of persons under the protection (of the king). In time Manu installed his own son Kshupa in the sovereignty of all creatures, and gave him the sword for their protection. From Kshupa it was taken by Ikshvaku, and from Ikshvaku by Pururavas. From Pururavas it was taken by Ayus, and from Ayus by Nahusha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असेरेवं प्रमाणानि परिपाल्य व्यतिक्रमात्।  
@@ -1487,6 +1703,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From Nahusha it was taken by Yayati, and from Yayati by Puru.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयुश्च तस्माल्लेभे तं नहुषश्च ततो भुवि।  
@@ -1507,6 +1728,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From Puru it was taken by Amurtarya, From Amurtarya it descended to the royal Bhumisaya. From Bhumisaya it was taken by Dushmanta's son Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमूर्तरयसस्तस्मात्ततो भूमिशयो नृपः ।  
@@ -1526,6 +1752,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From Bharata, O monarch, it was taken by the righteous Ailavila. From Ailavila it was taken by king Dhundumara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1553,6 +1784,13 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From Dhundumara it was taken by Kamvoja, and from Kamvoja it was taken by Muchukunda, From Muchukunda it was taken by Marutta, and from Marutta by Raivata. From Raivata it was taken by Yuvanaswa, and from Yuvanaswa by Raghu. From Raghu it was taken by the valiant Harinaswa. From Harinaswa the sword was taken by Sunaka and from Sunaka by the righteous-souled Usinara. From the last it was taken by the Bhojas and the Yadavas. From the Yadus it was taken by Sivi. From Sivi it descended to Pratardana.
+
+From Pratardana it was received by Ashtaka, and from Ashtaka by Prishadaswa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धुन्धुमाराच्च काम्बोजो मुचुकुन्दस्ततोऽलभत् ।  
@@ -1579,6 +1817,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From Prishadaswa it was received by Bharadwaja, and from the last by Drona. After Drona it was taken by Kripa. From Kripa that best of swords has been obtained by thee with thy brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृषदश्वाद् भरद्वाजो द्रोणस्तस्मात् कृपस्ततः।  
@@ -1598,6 +1841,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The constellation under which the sword was born is Krittika. Agni is its deity, and Rohini is its Gotra. Rudra is its high preceptor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1625,6 +1873,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sword has eight names which are not generally known. Listen to me as I mention them to you. If one mentions these, O son of Pandu, one may always win victory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असेरष्टौ हि नामानि रहस्यानि निबोध मे।  
@@ -1644,6 +1897,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those names then are Asi, Vaisasana, Khadga, sharp-edged, difficult of acquisition, Sirgarbha, victory, and protector of righteousness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1665,6 +1923,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of all weapons, O son of Madravati, the sword is the foremost. The Puranas truly declare that it was first wielded by Mahadeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1722,6 +1985,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards the bow, again, O chastiser of foes, it was Prithu who first created it. It was with the aid of this weapon that that son of Vena, while he governed the earth virtuously for many years, milked her of crops and grain in profusion. It behoveth thee, O son of Madri, to regard what the Rishis have said, as conclusive proof. All persons skilled in battle should worship the sword.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेतदार्षं माद्रेय प्रमाणं कर्तुमर्हसि।  
@@ -1741,6 +2009,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have now told thee truly the first portion of thy query, in detail, about the origin and creation of the sword, O bull of Bharata's race! By listening to this excellent story of the origin of the sword, a man succeeds in winning fame in this world and eternal felicity in the next.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

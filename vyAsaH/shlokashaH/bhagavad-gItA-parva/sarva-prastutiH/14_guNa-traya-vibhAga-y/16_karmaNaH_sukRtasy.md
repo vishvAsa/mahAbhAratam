@@ -53,6 +53,11 @@ title = "16 कर्मणः सुकृतस्याहुः"
 
 14.16 Thus, the 'fruit of a good deed,' namely, disinterested work in the form of My worship, performed by one who dies when Sattva prevails - is birth in the family of those who know the self. There he acires more Sattva than before and the self becomes more pure, namely, devoid of the slightest vestige of suffering. So say those who know about the development of Sattva. But the 'fruit of Rajas,' dominating at the time of death, is 'suffering in Samsara.' In consists in successive births in families attached to actions for the sake of fruits. Rirth of this type increases Rajas further, resulting in actions for gaining their fruits. So say those who know about the developments of this Guna. 'Ignorance' is the result of Tamas. The fruit of Tamas dominating at the time of death, is successive conditions of ignorance. What are the results derived from Sattva etc.; To this, He answers:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The fruit of good works, they (the wise) say, is Sātvika-purity; but pain is the fruit of Rajas, and unwisdom the fruit of Tamas.'
+</details>
 </details>
 
 </div>
@@ -136,9 +141,27 @@ results from the alities;
 प्रकृतत्वात्।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 कर्मण इति। सुकृतस्य कर्मणः सात्त्विकं निर्मलं फलमाहुः। रजसस्तु दुःखं फलमाहुः। तमसस्त्वज्ञानं फलमाहुः। सात्त्विकस्य सत्त्वगुणप्रयुक्तस्य। सात्त्विकं सत्त्वप्रधानम् , अत एव निर्मलं फलं देवत्वादिलक्षणं सुखहेतुभूतम्। रजस इति। कर्मप्रकरणादत्र न गुणग्रहणं युक्तमित्याह— राजसस्येति। कर्माधिकारादिति। ‘रजः कर्मणि भारत’ इत्युक्तत्वादिति भावः। फलमपीति। यथा कर्मोपकरणादिसम्पादनादिना दुःखम् , तद्वत् तत्फलमपीत्यपेरर्थः। दुःखं दुःखकरमेवेत्यर्थः। तच्च फलं राजसमेव। कुतः? कारणानुरूप्यात्। कारणस्य कर्मणो राजसत्वात् तत्फलस्यापि राजसत्वमिति भावः। अधर्मस्येति। हिंसादिलक्षणस्येत्यर्थः। एतेन राजसं कर्म धर्मरूपमिति सूचितम्। पूर्ववदिति। तामसमेवेत्यर्थः। सात्त्विकं कर्म कृत्वा देवत्वादिलक्षणं सुखादिलक्षणं ज्ञानलक्षणं वा फलं लभन्ते। राजसं कर्म कृत्वा मनुष्यत्वलक्षणं विहितानुष्ठानरूपं दुःखात्मकं वा फलं लभन्ते। तामसं कर्म कृत्वा पशुत्वादिलक्षणं मोहाद्यात्मकं फलं लभन्ते। तत्र फलाभिसन्धिरहितं कर्म सात्त्विकम् , तद्युक्तं विहितं कर्म राजसम् , हिंसादिरूपं तु तामसमिति विवेकः॥१६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The fruit of good action, they say, is Sâttvic footnote{i. e., brought about by Sattva; devoid of impurities, such as may arise from Rajas and Tamas.—A.} and pure; while the fruit of Rajas is pain, and ignorance is the fruit of Tamas.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कर्मण इति । सुकृतस्य शमदमश्रद्धादिसत्त्वगुणसंपत्त्या चेश्वरार्पणबुद्ध्या च सम्यगनुष्ठितस्य सात्त्विकस्य कर्मणः सात्त्विकं सत्त्वोपबृंहितं निर्मलं मलं दुःखं गुणवैषम्यकृतं ततो निर्गतं निर्मलं ब्राह्मं वैष्णवं वा सुखं फलमाहुर्मुउनयो वदन्ति । रजसो राजसस्य , रजोगुणप्रधानस्य कामसंकल्पादिपूर्वकं समनुष्ठितस्य कर्मणो दुःखं गमागमसंतापादिवुःखभूयिष्ठं स्वर्गसुखं फलं प्राहुः । तमसः तमोगुणनिष्पन्नस्य विधिनियमश्रद्धाशून्यस्य तामसस्य कर्मणस्त्वज्ञानं भोक्तृभोग्यगुणरसज्ञानशून्यं निद्रामयं सुखं फलं प्राहुरित्यर्थः ।  
+सत्त्वादिगुणानां कार्यान्तरमाह कार्येण कारणज्ञानाय-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कर्मण इति । सुष्ठु कृतस्य निष्कामबुद्ध्या ऽनुष्ठितस्य कर्मणः सात्त्विकं चित्तनैर्मल्यं फलमिति विशुद्धचित्ता आहुः । रजसो राजसस्य कर्मणः प्रकृतत्वात् तत्फलं दुःखमाहुः । तमसस्तामसस्य कर्मणः अज्ञानं मूढत्वं फलमाहुः ।  
+सत्त्वादिकार्यं व्यनक्ति—
 </details>
 </details>
 
@@ -165,6 +188,20 @@ results from the alities;
 तिष्ठन्ति राजसाः ৷৷. अधो गच्छिन्ति तामसाः। \[14।18\] इत्याद्ययुक्तं
 स्यादिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+They declare that the fruit of the good deed is of the Satva nature and spotless; but the fruit of Rajas is misery and the fruit of Tamas is the absence of knowledge.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+रजसस्तु फलं दुःखमित्यत्र दुःखमिति दुःखमिश्रं सुखम् .  
+"दुःखं दुरिति संप्रोक्तं खं नाम सुखमुच्यते", इति शब्दनिर्णये .  
+"कर्मणो राजसस्योक्तं दुःखमिश्रं सुखं फलम् .  
+अज्ञानजं तामसस्य नित्यदुःखं फलं विदुः .."  
+इति स्कान्दे .. २०-२१ ..
+</details>
 </details>
 
 </div>
@@ -174,12 +211,30 @@ results from the alities;
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥14.16 -- 14.20॥ कर्मण इत्यादि अश्नुते इत्यन्तम्। अत्र केचिदसंबद्धाः श्लोकाः कल्पिताः; पुनरुक्तत्वात् ( पुनरुक्तार्थत्वात्) ते त्याज्या एव। एतद्गुणातीतवृत्तिस्तु +++(N गुणातीतश्रुतिस्तु)+++ मोक्षायैव कल्पते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 14.16 See Comment under 14.20
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. ३११) प्रयाणसमये सत्त्वादिगुणवृद्धौ फलनिर्देशार्थमाह -
+
+कर्मणः सुकृतस्याहुः सात्त्विकं निर्मलं फलम् ।  
+रजसस्तु फलं दुःखमज्ञानं तमसः फलम् ॥ १६ ॥
+
+सुकृतस्य सत्त्वविवृद्धौ सत्यां यथाशास्त्रं सम्यगनुष्ठितस्य  
+कर्मणः यज्ञादेः क्रियाविशेषस्य सात्त्विकं सत्त्वगुणादागतं  
+निर्मलं विशुद्धं विशिष्टज्ञानसुखस्वरूपं फलं भवतीति  
+शेषः । रजसस्तु रजोविवृद्धौ सत्यां दुःखं फलं  
+संशयादिदुष्टचित्तत्त्वात्, श्रद्धादिगुणविशुद्ध्यभावे यत् कर्म  
+क्रियते तत् प्रवृत्तिलक्षणं दुःखमेव फलतीत्यर्थः । एवमेव तमसो  
+विवृद्धौ सत्यां कृतस्य कर्मणो मोहादिदुष्टचित्तत्वात्  
+शास्त्रविधिवैपरीत्येन प्रयुक्तस्य कर्मणः अज्ञानं मोह एव फलम्  
+॥ १६ ॥
 </details>
 </details>
 
@@ -261,6 +316,16 @@ results from the alities;
 Sattvic; निर्मलम् pure; फलम् the fruit; रजसः of Rajas; तु verily; फलम्
 the fruit; दुःखम् pain; अज्ञानम् ignorance; तमसः of inertia; फलम् the fruit.Commentary Good action Sattvic action. The fruit of good action is both happiness and,knowledge.They The wise.Rajas means Rajasic action as this verse deals with action. The fruit of Rajasic action is bitter.
 Rajasic action brings pain; disappointment and dissatisfaction. Rajasic activity leads to greed. When the Rajasic man tries to gratify his original desires; new desires crop up. This opens the door to greed.Tamas Tamasic action; unrighteous deeds or sin (Adharma). There is no knowledge within and no foresight.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The result of virtuous actions is said to be Sāttvika and pure, the result of Rajas is pain, while ignorance is the result of Tamas.
+</details>
+
+<details><summary>Telang</summary>
+
+The fruit of meritorious action is said to be good, untainted; while the fruit of passion is misery; and the fruit of darkness ignorance.
 </details>
 </details>
 

@@ -40,6 +40,11 @@ title = "38 यद्यप्येते न"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Hearts overrun with greed, it is thus they fail to perceive the danger entailed by extinction of their race, nor do they realize the treachery involved in the betrayal of friends.
+</details>
 </details>
 
 </div>
@@ -109,9 +114,26 @@ starts from 2.10.
 प्रवृत्तिरुचितेति।
 </details>
 
+
 <details><summary>रामरायः - ३८</summary>
 
 यद्यपीति। यद्यपि विचार्यमाणे लोभोपहतचेतसः एते कुलक्षयकृतं दोषं, मित्रद्रोहे पातकं च न पश्यन्ति॥३८॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Though these, whose intelligence is stricken by greed, perceive no evil in the extinction of families and no sin in treachery to friends, yet, O Janârdana, should not we, who clearly see evil in the extinction of a family, learn to refrain from this sinful deed ?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यद्यपीति । एते दुर्योधनादयो लोभोपहतचेतसः स्थितद्रव्यत्यागासहिष्णुत्वं लोभस्तेन हतं ग्रस्तं चेतो येषां ते लोभोपहतचेतसः सन्तः कुलक्षयकरणेन प्राप्तं कुलक्षयकृतं दोषं, मित्रद्रोहे विश्वासघातं तज्जन्यं पातकं च यद्यपि न पश्यन्ति न विचारयन्ति ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यद्यपीति । हे जनार्दन ! राज्यलोभेन उपहतं कबलितं चेतो येषां ते लोभोपहतचेतसः एते धार्तराष्ट्राः कुलक्षयकृतं कुलक्षयकरणेन कृतं दोषं मित्रद्रोहे संभवत्पातकं च यद्यपि न पश्यन्ति तथा ऽपि कुलक्षयकृतं दोषं प्रपश्यद्भिरस्माभिः अस्मात्पापान्निवर्तितुं कथं न ज्ञेयम् । अतस्तत्प्रवृत्तिनिरसनाय तत्कृतं दोषशब्दितं पापं ज्ञातव्यमेवेत्यर्थः ॥ ३८, ३९ ॥  
+तं दोषमेव व्यक्तीकरोति—
 </details>
 </details>
 
@@ -140,12 +162,18 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.35 1.44॥ निहत्येत्यादि। आततायिनां हनने पापमेव कर्तृ। अतोऽयमर्थः पापेन तावदेतेऽस्मच्छत्रवो हताः परतन्त्रीकृताः। तांश्च निहत्यास्मानपि पापमाश्रयेत् +++(S omits पापम्)+++। पापमत्र लोभादिवशात् +++(S लोभवशात्)+++ कुलक्षयादिदोषादर्शनम् +++(S दोषदर्शनम्)+++। अत एव कुलादिधर्माणामुपक्षेपं +++(K कुलक्षयादि N क्षेपकम्)+++ करोति स्वजनं हि कथमित्यादिना।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 1.35 1.44 Nihatya etc. upto anususruma. Sin alone is the agent in the act of slaying these desperadoes. Therefore here the idea is this : These ememies of ours have been slain, i.e., have been take possession of, by sin. Sin would come to us also after slaying them. Sin in this context is the disregard, on account of greed etc., to the injurious conseences like the ruination of the family and the like. That is why Arjuna makes a specific mention of the \[ruin of the\] family etc., and of its duties in the passage 'How by slaying my own kinsmen etc'. The act of slaying, undertaken with an individualizing idea about its result, and with a particularizing idea about the person to be slain, is a great sin. To say this very thing precisely and to indicate the intensity of his own agony, Arjuna says only to himself \[see next sloka\]:
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कुलक्षयकृतं दोषं मित्रद्रोहे च पातकम् ।  
+कथं न ज्ञेयमस्माभिः पापादस्मान्निवर्तितुम् ॥ ३९ ॥
 </details>
 </details>
 
@@ -204,6 +232,11 @@ starts from 2.11.
 
 1.38 यद्यपि though; एते these; न not; पश्यन्ति see; लोभोपहतचेतसः with intelligence overpowered by greed; कुलक्षयकृतम् in the destruction of families; दोषम् evil; मित्रद्रोहे in hostility to friends; च and; पातकम्
 sin.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Although these, with their minds overcome by greed, see no evil in destroying the family or sin in hostility to friends, why should we, O Janārdana, who see the evil resulting from destruction of the family, not learn to desist from this sin ?
 </details>
 </details>
 

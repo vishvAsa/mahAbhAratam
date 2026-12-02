@@ -59,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Entering her abode and worshipping her feet, Kesava represented to her briefly all that had transpired in the assembly of the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तं बहुविधं वाक्यं ग्रहणीयं सहेतुकम्।  
@@ -78,6 +83,11 @@ _भगवान् श्रीकृष्ण बोले—_ बूआजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vasudeva said, 'Diverse words, worthy of being accepted and fraught with reasons, were said both by myself and the Rishis, but Duryodhana accepted them not. As regards Suyodhana and his followers, their hour is come.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +140,13 @@ _भगवान् श्रीकृष्ण बोले—_ बूआजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With thy leave now, I shall speedily repair unto the Pandavas. What should I say unto the Pandavas as thy instructions to them? Tell me that, O thou endued with great wisdom. I desire to hear thy words.'
+
+"Kunti said, 'O Kesava, say unto king Yudhishthira of virtuous soul these words, 'Thy virtue, O son, is decreasing greatly. Do not act vainly. O king, like a reader of the Vedas incapable of catching their real meaning, and, therefore, truly unlearned.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूयाः केशव राजानं धर्मात्मानं युधिष्ठिरम्।  
@@ -154,6 +171,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy understanding, affected by only the words of the Vedas, vieweth virtue alone. Cast thy eyes on the duties of thy own order, as ordained by the Self-create.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +202,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For all ruthless deeds and for the protection of the people, from his (Brahmana's) arms was created the Kshatriya, who is to depend upon the prowess of his own arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गावेक्षस्व धर्मं त्वं यथा सृष्टः स्वयम्भुवा।  
@@ -200,6 +227,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen, an instance is cited in this connection, that hath been heard by me from the aged.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रूराय कर्मणे नित्यं प्रजानां परिपालने।  
@@ -219,6 +251,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In days of yore, Vaisravana, having been gratified, made a gift of this Earth to the royal sage Muchukunda. The latter without accepting the gift, said, 'I desire to enjoy that sovereignty which is won by prowess of arms.' At this, Vaisravana was highly delighted and filled with wonder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +303,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Muchukunda then, fully observing the duties of the Kshatriya order ruled this earth, having conquered it by the prowess of his arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुचुकुन्दस्ततो राजा सोऽन्वशासद् वसुन्धराम्।  
@@ -285,6 +327,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then again, a sixth part of the virtue, practised by subjects well-protected by the king, is obtained, 'O Bharata, by the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +410,13 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The virtue again that the king himself practiseth conferreth godhead on him, while if he perpetrateth sin, he goeth to hell.
+
+The penal code properly applied by the ruler, maketh the four orders adhere to their respective duties, and leadeth to an acquisition (by the ruler himself) of virtue (profit, and salvation). When the king properly abideth by the penal code, without making any portion of it a dead letter, then that best of periods called the Krita Yuga setteth in.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डनीत्यां यदा राजा सम्यक् कार्त्स्न्येन वर्तते।  
@@ -382,6 +436,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let not this doubt be thine, viz., whether the era is the cause of the king, or the king the cause of the era, for (know this to be certain that) the king is the cause of the era.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +467,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is the king that createth the Krita, the Treta, or the Dwapara age. Indeed, it is the king that is the cause of also the fourth Yuga (viz., the Kali). That king who causeth the Krita age to set in, enjoyeth heaven exceedingly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा कृतयुगस्रष्टा त्रेताया द्वापरस्य च।  
@@ -427,6 +491,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king who causeth the Treta age to set in, doth enjoy heaven but not exceedingly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +517,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For thus causing the Dwapara age to set in, a king enjoyeth heaven according to his due. The king, however, who causeth the Kali age to set in, earneth sin exceedingly. Thereupon, that king of wicked deeds resideth in hell for countless years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवर्तनाद् द्वापरस्य यथाभागमुपाश्नुते ।  
@@ -467,6 +541,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the king's sins affect the world, and the world's sins affect him. Observe thou those kingly duties of thine that befit thy ancestry. That is not the conduct of a royal sage in which thou wishest to abide.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +592,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, he that is stained by weakness of heart and adhereth to compassion, and is unsteady, never obtaineth the merit born of cherishing his subjects with love.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि वैक्लव्यसंसृष्ट आनृशंस्ये व्यवस्थितः।  
@@ -543,6 +627,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That understanding according to which thou art now acting was never wished (to thee) by Pandu, or myself, or thy grandsire, while we uttered blessings on thee before; sacrifice, gift, merit, and bravery, subjects and children, greatness of soul, and might, and energy, these were always prayed by me for thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +672,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Well-wishing Brahmanas duly worshipped and gratified the gods and the Pitris for your long life, wealth, and children, by adding Swaha and Swadha. The mother and the father, as also the gods always desire for their children liberality and gift and study and sacrifice and sway over subjects. Whether all this be righteous or unrighteous, you are to practise it, in consequence of your very birth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +729,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Behold, O Krishna, so far from doing all this), though born in a high race, they are yet destitute of the very means of support, and are afflicted with misery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् धर्म्यमधर्म्यं वा जन्मनैवाभ्यजायथाः।  
@@ -666,6 +765,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hungry men, approaching a brave and bountiful monarch, are gratified, and live by his side. What virtue can be superior to this?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र दानपतिं शूरं क्षुधिताः पृथिवीचराः।  
@@ -691,6 +795,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A virtuous person, upon acquiring a kingdom, should in this world make all persons his own, attaching some by gift, some by force, and some by sweet words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानेनान्यं बलेनान्यं तथा सूनृतया परम्।  
@@ -710,6 +819,13 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A Brahmana should adopt mendicancy; a Kshatriya should protect (subjects); a Vaisya should earn wealth; and a Sudra should serve the other three. Mendicancy, therefore, is forbidden to thee. Nor is agriculture suited to thee. Thou art a Kshatriya and therefore, the protector of all in distress. Thou art to live by the prowess of thy arms.
+
+O thou of mighty arms, recover thy paternal share of the kingdom which thou hast lost, by conciliation, or by working disunion among thy foes, or by gift of money or violence, or well-directed policy. What can be a matter of greater grief than that I, deprived of friends, should live upon food supplied by others, after having brought thee forth, thou enhancer of the joys of friends? Fight, according to the practices of kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +866,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not sink thy ancestors (in infamy).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -796,6 +917,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With thy merit worn out, do not, with thy younger brothers, obtain a sinful end.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

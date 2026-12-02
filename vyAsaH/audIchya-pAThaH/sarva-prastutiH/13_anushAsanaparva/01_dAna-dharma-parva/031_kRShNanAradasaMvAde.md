@@ -29,6 +29,11 @@ title_full = "031 नारदजीके द्वारा पूजनीय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'What men, O chief of Bharata's race, are worthy of reverent homage in the three worlds? Tell me this in detail verily. I am never satiated with hearing thee discourse on these topics.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के पूज्या वै त्रिलोकेऽस्मिन् मानवा भरतर्षभ।  
@@ -65,6 +70,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old narrative of the discourse between Narada and Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -85,6 +95,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Narada on one occasion worshipping many foremost of Brahmanas with joined hands, Kesava addressed him saying, Whom dost thou worship? Whom amongst these Brahmanas, O holy one dost thou worship with so great reverence? If it is a matter that I can heard of, I then wish to hear it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदं प्राञ्जलिं दृष्ट्वा पूजयानं द्विजर्षभान्।  
@@ -104,6 +119,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do, O foremost of righteous men, tell me this!' [^g13_13_31_2_n1]
+
+[^g13_13_31_2_n1]: Teshu (Brahmaneshu) Vahumanaprah (san) kan namsvasi--this is the Grammar, as explained by the commentator.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +157,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Hear, O Govinda, as to who those are whom I am worshipping, O grinder of foes. Who else is there in this world that so much deserves to hear this?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु गोविन्द यानेतान् पूजयाम्यरिमर्दन।  
@@ -163,6 +190,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I worship the Brahmanas, O puissant one, who constantly worship Varuna and Vayu and Aditya and Parjanya and the deity of Fire, and Sthanu and Skanda and Lakshmi and Vishnu and the Brahmanas, and the lord of speech, and Chandramas, and the Waters and Earth and the goddess Saraswati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरुणं वायुमादित्यं पर्जन्यं जातवेदसम्।  
@@ -184,6 +216,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O tiger of Vrishni's race, I always worship those Brahmanas that are endued with penances, that are conversant with the Vedas, that are always devoted to Vedic study, and that are possessed of high worth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +247,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O puissant one, I bow down my head unto those persons who are freed from boastfulness, who discharge, with an empty stomach, the rites in honour of the deities, who are always contented with what they have and who are endued with forgiveness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभुक्त्वा देवकार्याणि कुर्वते येऽविकत्थनाः।  
@@ -235,6 +277,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I worship them, O Yadava, that are performers of sacrifices, that are of a forgiving disposition, and self restrained, that are masters of their own senses, that worship truth and righteousness, and that give away land and kine unto good Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्यग् यजन्ति ये चेष्टीः क्षान्ता दान्ता जितेन्द्रियाः।  
@@ -259,6 +306,13 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I bow unto them, O Yadava, that are devoted to the observance of penances, that dwell in forests, that subsist upon fruits and roots, that never store anything for the morrow, and that are observant of all the acts and rites laid down in the scriptures.
+
+I bow unto them, O Yadava, that feed and cherish their servants, that are always hospitable to guests, and that eat only the remnants of what is offered to the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +353,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I worship them that have become irresistible by studying the Vedas, that are eloquent in discoursing on the scriptures, that are observant of the vow of Brahmacharyya, and that are always devoted to the duties of officiating at the sacrifices of others and of teaching disciples. I worship them that are endued with compassion towards all creatures, and that study the Vedas till noon (i.e. till their backs are heated by the sun).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +404,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I bow unto them, O Yadava, that strive to obtain the grace of their preceptors, that labour in the acquisition of their Vedas, that are firm in the observance of vows, that wait, with dutiful obedience, upon their preceptors and seniors, and that are free from malice and envy. I bow unto them, O Yadava, that are observant of excellent vows, that practice taciturnity, that have knowledge of Brahman, that are firm in truth, that are givers of libations of clarified butter and oblations of meat. I bow to them, O Yadava, that subsist upon eleemosynary alms, that are emaciated for want of adequate food and drink, that have lived in the abodes of their preceptors, that are averse to and destitute of all enjoyments, and that are poor in the goods of this Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुप्रसादे स्वाध्याये यतन्तो ये स्थिरव्रताः।  
@@ -370,6 +434,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I bow unto them, O Yadava, that have no affection for things of this Earth, that have no quarrels to wage with others, that do not clothe themselves, that have no wants, that have become irresistible through the acquisition of the Vedas, that are eloquent in the exposition of righteousness, and that are utterers of Brahma, I bow unto them that are devoted to the practice of the duty of compassion towards all creatures, that are firm in the observance of truth, that are self-restrained, and that are peaceful in their behaviour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुव्रता मुनयो ये च ब्राह्मणाः सत्यसंगराः।  
@@ -389,6 +458,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I bow unto them, O Yadava, that are devoted to the worship of deities and guests, that are observant of the domestic mode of life, and that follow the practice of pigeons in the matter of their subsistence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +491,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I always bow unto those persons whose aggregate of three exists, without being weakened, in all their acts, and who are observant of truth and righteous behaviour, I bow unto them, O Kesava, that are conversant with Brahma, that are endued with knowledge of the Vedas, that are attentive to the aggregate of three, that are free from cupidity, and that are righteous in their behaviour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +532,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I bow unto them, O Madhava, that subsist upon water only, or upon air alone, or upon the remnants of the food that is offered to deities and guests, and that are observant of diverse kinds of excellent vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतातिथिपूजायां युक्ता ये गृहमेधिनः।  
@@ -477,6 +561,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I always worship them that have no spouses (in consequence of the vow of celibacy they observe), that have spouses and the domestic fire (in consequence of the domestic mode of life they lead), that are the refuge of the Vedas, and that are the refuge of all creatures in the universe (in consequence of the compassion they feel towards them).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -503,6 +592,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I always bow unto those Rishis, O Krishna, that are the creators of the universe, that are the elders of the universe, that are the eldest members of the race or the family, that are dispellers of the darkness of ignorance, and that are the best of all persons in the universe (for righteousness of behaviour and knowledge of the scriptures).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाः श्रुतसम्पन्ना ये त्रिवर्गमनुष्ठिताः।  
@@ -527,6 +621,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For these reasons, do thou also, O scion of Vrishni's race, worship every day those regenerate persons of whom I speak.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +677,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deserving as they are of reverent worship, they will when worshipped, confer happiness on thee, O sinless one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यमेतान् नमस्यामि कृष्ण लोककरानृषीन्।  
@@ -624,6 +728,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those persons of whom I speak are always givers of happiness in this world as well as in the next.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिल्लोँके सदा ह्येते परत्र च सुखप्रदाः।  
@@ -650,6 +759,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Reverenced by all, they move about in this world, and if worshipped by thee are sure to grant thee happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये सर्वातिथयो नित्यं गोषु च ब्राह्मणेषु च।  
@@ -670,6 +784,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They who are hospitable to all persons that come unto them as guests, and who are always devoted to Brahmanas and kine, as also to truth (in speech and behaviour), succeed in crossing all calamities and obstacles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं शमपरा ये च तथा ये चानसूयकाः।  
@@ -689,6 +808,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who are always devoted to peacefulness of behaviour, as also they who are freed from malice and envy, and they who are always attentive to the study of the Vedas, succeed in crossing all calamities and obstacles. They who bow unto all the deities (without showing a preference for any and thereby proving their tolerance), they who betake themselves to one Veda as their refuge, they who are possessed of faith and are self-restrained, succeed in crossing all calamities and obstacles. They who worship the foremost of Brahmanas with reverence and are firm in the observance of excellent vows and practise the virtue of charity, succeed in crossing all calamities and obstacles.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -720,6 +844,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who are engaged in the practice of penances, they who are always observant of the vow of celibacy, and they whose souls have been cleansed by penances, succeed in crossing all calamities and obstacles.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +935,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They who are devoted to the worship of the deities and guests and dependants, as also of the Pitris, and they who eat the remnant of the food that is offered to deities, Pitris, guests and dependants, succeed in crossing all calamities and obstacles. They who, having ignited the domestic fire, duly keep it burning and worship it with reverence and they who have duly poured libations (to the deities) in Soma-sacrifices, succeed in crossing all calamities and obstacles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातापित्रोर्गुरुषु च सम्यग् वर्तन्ति ये सदा।  
@@ -825,6 +959,13 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who behave as they should towards their mothers and fathers and preceptors and other seniors even as thou, O tiger among the Vrishnis, dost behave, succeed in crossing all calamities and obstacles--Having said these words, the celestial Rishi ceased speaking.'
+
+"Bhishma continued. 'For these reasons, do thou also, O son of Kunti, always worship with reverence the deities, the Pitris, the Brahmanas, and guests arrived at thy mansion and as the consequence of such conduct thou art sure to attain to a desirable end!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

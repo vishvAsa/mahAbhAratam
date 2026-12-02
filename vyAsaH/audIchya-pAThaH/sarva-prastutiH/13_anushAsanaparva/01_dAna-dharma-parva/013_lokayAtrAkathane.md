@@ -29,6 +29,11 @@ title_full = "013 शरीर, वाणी और मनसे होनेव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–19)</summary>
+
+"Yudhishthira said, 'What should a man do in order to pass pleasantly through this and the other world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं कर्तव्यं मनुष्येण लोकयात्राहितार्थिना।  
@@ -457,6 +462,11 @@ _भीष्मजी कहते हैं—_ राजन्! इस प्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 20–34)</summary>
+
+How, indeed, should one conduct oneself?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्तरिक्षे वागासीन्मेघगम्भीरनिःस्वना ।  
@@ -772,6 +782,11 @@ _ब्रह्माजी बोले—_ देवताओ! ये भग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 35–44)</summary>
+
+What practices should one adopt with this end in view?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमासीनं महात्मानं वैनतेयं महाद्युतिम्।  
@@ -999,6 +1014,11 @@ _ऋषि बोले—_ विनतानन्दन! जिस रोग-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'One should avoid the three acts that are done with the body, the four that are done with speech, the three that are done with the mind, and the ten paths of action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जायन्ते तात तस्माद्धि तिष्ठते तेष्वसौ विभुः।  
@@ -1024,6 +1044,11 @@ _ऋषि बोले—_ विनतानन्दन! जिस रोग-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 46–47)</summary>
+
+The three acts that are done with the body and should be wholly avoided are the destruction of the lives of other creatures, theft or appropriation of what belongs to other persons, and the enjoyment of other people's wives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1064,6 +1089,11 @@ _गरुडजीने कहा—_ महात्माओ! जो स्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 48–53)</summary>
+
+The four acts that are done with speech, O king, and that should never be indulged in or even thought of, are evil conversation, harsh words, publishing other people's faults, and falsehood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1203,6 +1233,11 @@ _गरुड कहते हैं—_ ऋषिगण! आकाशवाण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 54–55)</summary>
+
+Coveting the possessions of others, doing injury to others, and disbelief in the ordinances of the Vedas, are the three acts done with the mind which should always be avoided.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवं देवदेवं मामेवं वादिनं परम्।  
@@ -1244,6 +1279,11 @@ _गरुड कहते हैं—_ ऋषिगण! आकाशवाण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 56–57)</summary>
+
+Hence, one should never do any evil act in word, body, or mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथास्त्विति स मामुक्त्वा यथाभिप्रायतो गतः॥
@@ -1282,6 +1322,11 @@ _गरुड कहते हैं—_ ऋषिगण! आकाशवाण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 58–59)</summary>
+
+By doing good and evil acts, one is sure to enjoy or endure the just consequences thereof.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1322,6 +1367,13 @@ _गरुड कहते हैं—_ ऋषिगण! आकाशवाण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 60–187)</summary>
+
+Nothing can be more certain than this.'" [^g13_13_13_2_n1]
+
+[^g13_13_13_2_n1]: I give, in the affirmative form of speech, the three mental acts that are directed to be avoided. In the original, these are given in the negative form. Absence of coveting the possessions of others is the act that is directed to be followed. So compassion for all creatures is prescribed; and, lastly, the belief is directed to be entertained that acts have fruits, for the Vedas declare as such. He that does not believe that acts have fruits disbelieve the very Vedas which of course, is a sinful act.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -49,6 +49,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'The ruler of Manipura, Vabhruvahana, hearing that his sire Arjuna had arrived within his dominions, went out with humility, with a number of Brahmanas and some treasure in his van. Remembering, however, the duties of Kshatriyas, Dhananjaya of great intelligence, seeing the ruler of Manipura arrive in that guise, did not approve of it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मणिपूरेश्वरं त्वेवमुपयातं धनंजयः ।  
@@ -74,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The righteous-souled Phalguna angrily said, 'This conduct of thine is not becoming. Thou hast certainly fallen away from Kshatriya duties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच च स धर्मात्मा समन्युः फाल्गुनस्तदा।  
@@ -94,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have come here as the protector of Yudhishthira's sacrificial horse. Why, O son, wilt thou not fight me, seeing that I have come within thy dominions?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संरक्ष्यमाणं तुरगं यौधिष्ठिरमुपागतम् ।  
@@ -113,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fie on thee, O thou of foolish understanding, fie on thee that hast fallen away from Kshatriya duties! Fie on thee that would receive me peacefully, even though I have come here for battling with thee. In thus receiving me peacefully thou actest like a woman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +180,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of wretched understanding, if I had come to thee, leaving aside my arms, then would this behaviour of thine have been fit, O worst of men.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यहं न्यस्तशस्त्रस्त्वामागच्छेयं सुदुर्मते ।  
@@ -179,6 +204,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Learning that these words were addressed by her husband, the daughter of the Snake-king, viz., Ulupi unable to tolerate it, pierced through the Earth and came up to that spot. She beheld her son standing there perfectly cheerless and with face hanging down. Indeed, the prince was repeatedly rebuked by his sire who was desirous of battle with him, O monarch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +238,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The daughter of the snake, with every limb possessed of beauty, viz., Ulupi, said these words consistent with righteousness and duty unto the prince who was conversant with righteousness and duty,--'Know that I am thy mother Ulupi that am the daughter of a snake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा ददर्श ततः पुत्रं विमृशन्तमधोमुखम्।  
@@ -230,6 +265,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou accomplish my behest, O son, for thou wouldst then attain to great merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूपीं मां निबोध त्वं मातरं पन्नगात्मजाम्।  
@@ -249,6 +289,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fight thy father, this foremost one of Kuru's race, this hero that is irresistible in battle. Without doubt, he will then be gratified with thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +321,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this way was king Vabhruvahana incited against his sire by his (step) mother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दुर्मर्षितो राजा स मात्रा बभ्रुवाहनः।  
@@ -295,6 +345,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At last, endued as he was with great energy, he made up his mind, O chief of the Bharata's, to fight Dhananjaya. Putting on his armour of bright gold and his effulgent head-gear, he ascended an excellent car which had hundreds of quivers ready on it. That car was equipt with necessaries for battle and had steeds yoked to it that were endued with the speed of the mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +373,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It had excellent wheels and a strong Upashkara, and was adorned with golden ornaments of every kind. Raising his standard which was decorated most beautifully and which bore the device of a lion in gold, the handsome prince Vabhruvahana proceeded against his sire for battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वोपकरणोपेतं युक्तमश्वैर्मनोजवैः ।  
@@ -340,6 +400,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Coining upon the sacrificial steed which was protected by Partha, the heroic prince caused it to be seized by persons well-versed in horse-lore.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभ्येत्य हयं वीरो यज्ञियं पार्थरक्षितम्।  
@@ -360,6 +425,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the steed seized, Dhananjaya became filled with joy.
+
+Standing on the Earth, that hero began to resist the advance of his son who was on his car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीतं वाजिनं दृष्ट्वा प्रीतात्मा स धनंजयः।  
@@ -379,6 +451,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king afflicted the hero with repeated showers of shafts endued with whetted points and resembling snakes of virulent poison. The battle that took, place between sire and son was incomparable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +483,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It resembled the encounter between the deities and the Asuras of old. Each was gratified with obtaining the other for an antagonist.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः समभवद् युद्धं पितुः पुत्रस्य चातुलम्।  
@@ -425,6 +507,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vabhruvahana, laughing, pierced the diadem-decked Arjuna, that foremost of men, in the shoulder with a straight shaft.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +553,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Equipt with feathers, that shaft penetrated Arjuna's body like a snake penetrating on an anthill. Piercing the son of Kunti through, the shaft went deep into the Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गाढवेदनो धीमानालम्ब्य धनुरुत्तमम्।  
@@ -497,6 +589,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Feeling acute pain, the intelligent Dhananjaya rested awhile, supporting himself on his excellent bow. He stood, having recourse to his celestial energy and seemed to outward appearance like one deprived of life. That foremost of men, then regaining consciousness, praised his son highly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स संज्ञामुपलभ्याथ प्रशस्य पुरुषर्षभः।  
@@ -521,6 +618,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of great splendour, the son of Sakra said, 'Excellent, Excellent, O mighty-armed one, O son of Chitrangada!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +691,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son, beholding this feat, so worthy of thee, I am highly gratified with thee. I shall now shoot these arrows at thee, O son. Stand for fight (without running away).' Having said these words, that slayer of foes shot a shower of arrows on the prince.
+
+King Vabhruvahana, however, with his own broad-headed shafts, cut all those arrows which were shot from Gandiva and which resembled the thunder-bolt of Indra in splendour, some in twain and some into three parts. Then the standard, decked with gold and resembling a golden palmyra, on the king's car was cut off by Partha with some excellent shafts of his. The son of Pandu, laughing, next slew the king's steeds endued with large size and great speed. Descending from his car, the king inflamed with rage, fought his sire on foot. Gratified with the prowess of his son, that foremost one of the sons of Pritha, viz., the son of the wielder of the thunder-bolt, began to afflict him greatly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पार्थः शरैर्दिव्यैर्ध्वजं हेमपरिष्कृतम्।  
@@ -656,6 +765,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty Vabhruvahana, thinking that his father was no longer able to face him, again afflicted him with many shafts resembling snakes of virulent poison.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मन्यमानो विमुखं पितरं बभ्रुवाहनः।  
@@ -675,6 +789,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From a spirit of boyishness he then vigorously pierced his father in the breast with a whetted shaft equipt with excellent wings. That shaft, O king, penetrated the body of Pandu's son and reaching his very vital caused him great pain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -696,6 +815,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The delighter of the Kurus, Dhananjaya, deeply pierced therewith by his son, then fell down in a swoon on the Earth, O king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -724,6 +848,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When that hero, that bearer of the burthens of the Kuru's fell down, the son of Chitrangada also became deprived of his senses. The latter's swoon was due to his exertions in battle as also to his grief at seeing his sire slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् निपतिते वीरे कौरवाणां धुरंधरे ॥ ३५ ॥  
@@ -750,6 +879,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He had been pierced deeply by Arjuna with clouds of arrows.
+
+He, therefore, fell down at the van of battle embracing the Earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -780,6 +916,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rearing that her husband had been slain and that her son had fallen down on the Earth, Chitrangada, in great agitation of mind, repaired to the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्तारं निहतं दृष्ट्वा पुत्रं च पतितं भुवि।  
@@ -805,6 +946,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Her heart burning with sorrow, weeping piteously the while, and trembling all over, the mother of the ruler of Manipura saw her slain husband."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

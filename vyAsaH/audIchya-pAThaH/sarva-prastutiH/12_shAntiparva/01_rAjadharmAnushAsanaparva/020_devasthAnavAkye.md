@@ -29,6 +29,13 @@ title_full = "020 मुनिवर देवस्थानका राजा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "After Yudhishthira had stopped, the great ascetic Devasthana, possessed of eloquence, said these words, fraught with reason, unto the king."
+
+"Devasthana said, 'Phalguna has told thee that there is nothing superior to wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् वाक्यान्तरे वक्ता देवस्थानो महातपाः।  
@@ -59,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall discourse to thee on that subject.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् वचः फाल्गुनेनोक्तं न ज्यायोऽस्ति धनादिति।  
@@ -79,6 +91,11 @@ _देवस्थान बोले—_ राजन्! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen to me with undivided attention, O Ajatasatru, thou hast righteously won the earth. Having won her, it behoves thee not, O king, to abandon her without cause. Four modes of life are indicated in the Vedas. Do thou, O king, duly pass through them, one after another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजातशत्रो धर्मेण कृत्स्ना ते वसुधा जिता।  
@@ -98,6 +115,11 @@ _देवस्थान बोले—_ राजन्! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At present thou shouldst, therefore, perform great sacrifices with profuse presents. Amongst the very Rishis, some are engaged in the sacrifice represented by Vedic study, and some in that presented by knowledge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +146,11 @@ _देवस्थान बोले—_ राजन्! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O Bharata, thou must know that the very ascetics also are addicted to action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् पार्थ महायज्ञैर्यजस्व बहुदक्षिणैः।  
@@ -149,6 +176,11 @@ _देवस्थान बोले—_ राजन्! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Vaikhanasas, however, are said to preach that he who does not seek for wealth is superior to him that seeks for it. I think that he who would follow that precept would incur many faults. Men collect together diverse things (for the performance of sacrifices) simply because of the (Vedic) ordinance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मनिष्ठांश्च बुद्ध्येथास्तपोनिष्ठांश्च पार्थिव ।  
@@ -173,6 +205,11 @@ _देवस्थान बोले—_ राजन्! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who, tainted by his own understanding, giveth away wealth to an undeserving person without giving it to the deserving, doth not know that he incurs the sin of killing a foetus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +241,11 @@ _देवस्थान बोले—_ राजन्! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The exercise of the duty of charity after discriminating the deserving from the undeserving is not easy. The Supreme Ordainer created wealth for sacrifice, and He created man also for taking care of that wealth and for performing sacrifice. For this reason the whole of one's wealth should be applied to sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +305,11 @@ _देवस्थान बोले—_ राजन्! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pleasure would follow from it as a natural consequence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञाय सृष्टानि धनानि धात्रा  
@@ -298,6 +345,11 @@ _देवस्थान बोले—_ राजन्! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of abundant energy, Indra, by the performance of diverse sacrifices with profuse gifts of valuables, surpassed all the gods. Having got their chiefship by that means, he shineth in heaven. Therefore, everything should be applied to sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञैरिन्द्रो विविधै रत्नवद्भि-  
@@ -321,6 +373,11 @@ _देवस्थान बोले—_ राजन्! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Clad in deer-skins, the high-souled Mahadeva, having poured his own self as a libation in the sacrifice called Sarva, became the first of gods, and surpassing all creatures in the universe and prevailing over them by means of that achievement, shines in resplendence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +408,11 @@ _देवस्थान बोले—_ राजन्! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Marutta, the son of Avikshit, by the profusion of his wealth, vanquished Sakra himself, the chief of the gods. In the great sacrifice he performed, all the vessels were of gold, and Sree herself came in person.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +448,15 @@ _देवस्थान बोले—_ राजन्! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast heard that the great king Harischandra, having performed sacrifices, earned great merit and great happiness. Though a man, he nevertheless vanquished Sakra by his wealth. For this reason everything should be applied to sacrifice.'" [^g12_12_20_2_n1] [^g12_12_20_2_n2]
+
+[^g12_12_20_2_n1]: The sense is that instead of performing sacrifices after acquisition of wealth, it is better not to perform sacrifices if they cannot be performed without wealth. Nilakantha, by interpreting Dhanahetu as sacrifices which have wealth for the means of their accomplishment, would come to this meaning directly.
+
+[^g12_12_20_2_n2]: Atmanam is explained by Nilakantha as meaning something that is regarded as dear as self, i.e., wealth. Such a person incurs the sin of killing a foetus, because that sin proceeds from killing one's own self. Improper use of wealth is, of course, regarded as killing one's ownself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

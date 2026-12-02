@@ -40,6 +40,11 @@ title = "31 यया धर्ममधर्मम्"
 
 18.31 That Buddhi by which one does not know exactly the twofold Dharma previously mentioned and its opposite, and what ought to be done and what ought not to be done by those intent on them in accordance with place, time and conditions - that Buddhi is Rajasika.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is Rājasa-reason, Pārtha! which erroneously conceives Dharma and Adharma, duty and non-duty.'
+</details>
 </details>
 
 </div>
@@ -104,9 +109,27 @@ ought to be done; and akaryam, what ought not to be done-those very
 तृतीयानिर्देशादन्यत्रापि करणत्वं व्याख्येयम्।
 </details>
 
+
 <details><summary>रामरायः - ३१</summary>
 
 ययेति। प्रजानातीति, पुरुष इति कर्तुः शेषः। अत्र बुद्धेर्वेदनक्रियायां करणत्वमेवोक्तम्—ययेति। धर्माधर्मादिनिर्णयरहिता बुद्धी राजसीत्यर्थः॥३१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That by which one wrongly understands dharma and a-dharma, and also what ought to be done and what ought not to be done, that intellect, O Pârtha, is Ràjasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ययेति । धर्मं विहितमधर्मं प्रतिषिद्धं च कार्यं चाकार्यं च देशकालादेरानुकूल्ये प्रातिकूल्ये च कर्तव्याकर्तव्ये कर्मणि चकारादर्थानर्थानेतान्सर्वांनयथावदयथार्थवद्यावदर्थार्थनिर्णयेनासाकल्येन संदेहेन यया बुद्ध्या प्रजानाति पुरुषः सा बुद्धिः राजसी रजोगुणसंपन्नत्वाद्वाजसीत्युच्यते ।  
+तामसीं बुद्धिमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ययेति । हे पार्थ ! पुमान्यया बुद्ध्या शास्त्रचोदितं धर्मं शास्त्रप्रतिषिद्धमधर्मं च कर्तव्यं कार्यं चाकर्तव्यमकार्यमेव च अयथावत् संदेहास्पदत्वेन प्रजानाति सा बुद्धिः राजसी ।  
+तामसबुद्धिमाह—
 </details>
 </details>
 
@@ -128,6 +151,11 @@ ought to be done; and akaryam, what ought not to be done-those very
 तात्पर्यमित्यर्थः। प्रतीत एवार्थः किं न स्यात् इत्यत आह --
 **अन्यथे**ति। राजस्याः इति षष्ठ्यन्तमनुवर्तते। तामस्याः इति पञ्चमी;
 भेदाभावाद्भेदाभावप्रसङ्गात्।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+That Buddhi is Rajasa by which he does not necessarily perceive as they are, what is righteous and what is unrighteous, what is fit to be done and what is not fit to be done.
 </details>
 </details>
 
@@ -214,6 +242,16 @@ and; अयथावत् wrongly; प्रजानाति understands; ब
 पार्थ O Partha; राजसी Rajasic (passionate).Commentary There is no proper eivalent in the English language for the word Dharma. Duty;
 righteousness; virtue; law are very poor translations of the word. That which elevates you and takes you to the goal; i.e.; Brahman or the Self;
 is Dharma. That which hurls you down into the dark abyss of ignorance is Adharma. What is ordained in the scriptures is Dharma what is prohibited by them is Adharma. A Rajasic intellect is not able to distinguish between right and wrong or to understand the difference between righteous and unrighteous actions.Ayathavat Wrongly Contrary to what is determined by all authorities or men of wisdom or to the highest knowledge.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That understanding by which one knows incorrectly righteousness and unrighteousness, and what ought to be done and what ought not to be done, is Rājasika, O Pārtha.
+</details>
+
+<details><summary>Telang</summary>
+
+That intelligence, O son of Prithâ! is passionate, by which one imperfectly understands piety and impiety, what ought to be done and also what ought not to be done.
 </details>
 </details>
 

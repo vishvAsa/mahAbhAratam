@@ -31,6 +31,11 @@ title_full = "071 विराटको अन्य पाण्डवोंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Virata said, 'If this one, indeed, be the Kuru king Yudhisthira the son of Kunti, which amongst these is his brother Arjuna, and which, the mighty Bhima. Which of these is Nakula, and which Sahadeva and where is the celebrated Draupadi? After their defeat at dice, the sons of Pritha have not been heard of by any one.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येष राजा कौरव्यः कुन्तीपुत्रो युधिष्ठिरः।  
@@ -63,6 +68,11 @@ _विराटने पूछा—_ यदि ये कुरुकुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'Even this one, O king, who is called Vallava and is thy cook, is that Bhima of mighty arms and terrible prowess and furious impetus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एष बल्लवो ब्रूते सूदस्तव नराधिप।  
@@ -91,6 +101,11 @@ _अर्जुन बोले—_ महाराज! ये जो बल्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was he who slew the furious Rakshasas on the mountains of Gandhamadana, and procured for Krishna celestial flowers of great fragrance. Even he is that Gandharva, who slew the Kichaka of wicked soul and it was he who killed tigers and bears and boars in the inner apartment of thy palace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +151,11 @@ _अर्जुन बोले—_ महाराज! ये जो बल्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who had been the keeper of thy horse is that slayer of foes called Nakula, and this one is Sahadeva, the keeper of thy kine. Both these sons of Madri are great car-warriors, possessed of great fame and beauty of person. These two bulls of the Bharata race, attired in handsome robes and decked in excellent ornaments, are a match for a thousand great car-warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चासीदश्वबन्धस्ते नकुलोऽयं परंतपः ।  
@@ -165,6 +185,11 @@ _अर्जुन बोले—_ महाराज! ये जो बल्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And even this lady of eyes like lotus-petals and slender-waist and sweet smiles is Drupada's daughter, thy wife's Sairindhri, for whose sake, O king, the Kichakas were slain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +262,13 @@ _अर्जुन बोले—_ महाराज! ये जो बल्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am, O king, Arjuna who, it is evident, thou hast heard, is that son of Pritha, who is Bhima's junior and the senior of the twins! We have, O king, happily passed in thy abode the period of non-discovery, like infants in the womb!'
+
+"Vaisampayana continued, 'After Arjuna had pointed out those heroes--the five Pandavas, the son of Virata then spoke of Arjuna's prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदार्जुनेन ते वीराः कथिताः पञ्च पाण्डवाः।  
@@ -255,6 +287,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Uttara once again identified the sons of Pritha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +318,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the prince said, 'That one whose complexion is bright like that of pure gold, who is stout like a full-grown lion, whose nose is so prominent, whose eyes are large and expansive, and whose face is broad and of coppery hue, is the king of the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +353,11 @@ _उत्तर बोले—_ पिताजी! विशुद्ध ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And behold, that one whose tread is like that of an infuriate elephant, whose complexion is like that of heated gold, whose shoulders are broad and expanded, and whose arms are long and thick, is Vrikodara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं पुनर्मत्तगजेन्द्रगामी  
@@ -334,6 +381,11 @@ _उत्तर बोले—_ पिताजी! विशुद्ध ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he who stands by his side, that youth of darkish hue, who is like unto a leader of a herd of elephants, whose shoulders are broad like those of a lion, whose tread is like that of a mighty elephant, and whose eyes are large and expansive like lotus-leaves, is Arjuna that foremost of bowmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +411,11 @@ _उत्तर बोले—_ पिताजी! विशुद्ध ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All lo, close to the king, are those foremost of men, the twins, like unto Vishnu and Indra, and who have no equals, in the world of men, in beauty, might, and behaviour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञः समीपे पुरुषोत्तमौ तु  
@@ -382,6 +439,11 @@ _उत्तर बोले—_ पिताजी! विशुद्ध ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And close by them, behold, standeth Krishna, beautiful as gold, like unto the very embodiment of light, possessing the complexion of the blue lotus, like unto a celestial damsel, and resembling the living embodiment of Lakshmi herself.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +471,11 @@ _उत्तर बोले—_ पिताजी! विशुद्ध ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then Virata's son began to describe the prowess of Arjuna, saying, 'Even this one is he that slew the foe, like unto a lion devastating a flock of deer. Even he ranged through, crowds of hostile cars, slaying their best of car-warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +522,11 @@ _उत्तरने कहा—_ पिताजी! ये ही वे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By him was slain a huge, infuriate elephant by means of a single arrow. Pierced by him, that huge beast having its flanks adorned with an armour of gold, fell down piercing the earth with his tusks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन विद्धो मातङ्गो महानेकेषुणा हतः।  
@@ -474,6 +546,11 @@ _उत्तरने कहा—_ पिताजी! ये ही वे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By him have the kine been recovered and the Kauravas vanquished in battle. My ears have been deafened by the blare of his conch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +578,15 @@ _उत्तरने कहा—_ पिताजी! ये ही वे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was by this hero of fierce deeds that Bhishma and Drona, along with Duryodhana, were vanquished. That achievement is his and not mine.'
+
+"Vaisampayana continued, 'Hearing these words of his, the mighty king of the Matsyas, considering himself guilty of having offended Yudhishthira, said unto Uttara in reply, 'I think the time hath come for me to propitiate the sons of Pandu. And, if thou likest, I shall bestow my daughter Uttara upon Arjuna.'
+
+"Uttara said, 'Worthy of our adorations and worship and respect, the time hath come for worshipping the illustrious sons of Pandu who deserve to be worshipped by us.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +645,11 @@ _उत्तरने कहा—_ पिताजी! पाण्डवल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Virata said, 'When brought under the foe's subjection in battle, it was Bhimasena that rescued me. My kine also have been recovered by Arjuna. It is through the might of their arms that we have obtained victory in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं खल्वपि संग्रामे शत्रूणां वशमागतः।  
@@ -579,6 +670,11 @@ _विराट बोले—_ बेटा! मैं भी त्रिग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such being the case, all of us, with our counsellors, shall propitiate Yudhishthira the son of Kunti.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +703,11 @@ _विराट बोले—_ बेटा! मैं भी त्रिग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blessed be thou, with all thy brothers, O bull among the sons of Pandu. If, O king, we have ever said or done anything in ignorance to offend thee, it behoveth thee to forgive us. The son of Pandu is virtuous.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -637,6 +738,11 @@ _विराट बोले—_ बेटा! मैं भी त्रिग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then the high-souled Virata, delighted greatly, approached king Yudhishthira and made an alliance with him, and offered him his whole kingdom together with the sceptre and treasury and metropolis. And addressing all the Pandavas, and especially Dhananjaya, the mighty king of the Matsyas repeatedly said, 'By good luck it is that I see you.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विराटः परमाभितुष्टः  
@@ -666,6 +772,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having again and again embraced Yudhishthira and Bhima and the sons of Madri, and smelt their heads, Virata, that owner of a large army, was not satiated with gazing at them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुपाघ्राय मूर्धानं संश्लिष्य च पुनः पुनः।  
@@ -685,6 +796,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And being highly pleased, he said unto king Yudhishthira, 'By good luck it is that I see you safe from woods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -726,6 +842,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By good luck it is that ye have accomplished with difficulty the period of exile, undiscovered by those wicked wights. I make over my entire kingdom to the sons of Pritha, and what else I have. Let the sons of Pandu accept these without the slightest hesitation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं च राज्यं पार्थाय यच्चान्यदपि किञ्चन।  
@@ -745,6 +866,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And let Dhananjaya, called also Savyasachin, accept the hand of Uttara: for that best of men is fit to be her lord.' Thus addressed, king Yudhishthira the just cast a look upon Dhananjaya, the son of Pritha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +898,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And looked at by his brother, Arjuna said unto the Matsya king, 'O monarch, I accept thy daughter as my daughter-in-law. And alliance of this kind between the Matsya and the Bharatas is, indeed, desirable.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "062 पाण्डवोंका कौरव शिबिरम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "All those kings, possessed of arms that resembled spiked bludgeons, then proceeded towards their tents, filled with joy and blowing their conchs on their way. The Pandavas also, O monarch, proceeded towards our encampment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते प्रययुः सर्वे निवासाय महीक्षितः।  
@@ -56,6 +61,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great bowman Yuyutsu followed them, as also Satyaki, and Dhrishtadyumna, and Shikhandi, and the five sons of Draupadi. The other great bowmen also proceeded towards our tents.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवान् गच्छतश्चापि शिबिरं नो विशाम्पते।  
@@ -79,6 +89,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Parthas then entered the tent of Duryodhana, shorn of its splendours and reft of its lord and looking like an arena of amusement after it has been deserted by spectators. Indeed, that pavilion looked like a city reft of festivities, or a lake without its elephant. It then swarmed with women and eunuchs and certain aged counsellors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +122,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duryodhana and other heroes, attired in robes dyed in yellow, formerly used, O king, to wait reverentially, with joined hands, on those old counsellors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैतान् पर्युपातिष्ठन् दुर्योधनपुरःसराः ।  
@@ -126,6 +146,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arrived at the pavilion of the Kuru king, the Pandavas, those foremost of car-warriors, O monarch, dismounted from their cars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +174,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At that time, always engaged, O bull of Bharata's race, in the good of his friend, Keshava, addressed the wielder of gandiva, saying, "Take down thy gandiva as also the two inexhaustible quivers. I shall dismount after thee, O best of the Bharatas! Get thee down, for this is for thy good, O sinless one!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +211,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Pandu's brave son Dhananjaya did as he was directed. The intelligent Krishna, abandoning the reins of the steeds, then dismounted from the car of Dhananjaya. After the high-souled Lord of all creatures had dismounted from that car, the celestial Ape that topped the mantle of Arjuna's vehicle, disappeared there and then. The top of the vehicle, which had before been burnt by Drona and Karna with their celestial weapons, quickly blazed forth to ashes, O king, without any visible fire having been in sight. Indeed, the car of Dhananjaya, with its quick pairs of steeds, yoke, and shaft, fell down, reduced to ashes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +316,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the vehicle thus reduced to ashes, O lord, the sons of Pandu became filled with wonder, and Arjuna, O king, having saluted Krishna and bowed unto him, said these words, with joined hands and in an affectionate voice, 'O Govinda, O divine one, for what reason hath this car been consumed by fire? What is this highly wonderful incident that has happened before our eyes! O thou of mighty arms, if thou thinkest that I can listen to it without harm, then tell me everything.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा भस्मभूतं तु दृष्ट्वा पाण्डुसुताः प्रभो।  
@@ -310,6 +350,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vasudeva said, 'That car, O Arjuna, had before been consumed by diverse kinds of weapons. It was because I had sat upon it during battle that it did not fall into pieces, O scorcher of foes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रैर्बहुविधैर्दग्धः पूर्वमेवायमर्जुन ।  
@@ -337,6 +382,11 @@ _श्रीकृष्णने कहा—_ शत्रुओंको स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Previously consumed by the energy of brahmastra, it has been reduced to ashes upon my abandoning it after attainment by thee of thy objects!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदानीं तु विशीर्णोऽयं दग्धो ब्रह्मास्त्रतेजसा।  
@@ -362,6 +412,11 @@ _श्रीकृष्णने कहा—_ शत्रुओंको स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, with a little pride, that slayer of foes, the divine Keshava, embracing king Yudhishthira, said unto him, 'By good luck, thou hast won the victory, O son of Kunti! By good luck, thy foes have been vanquished!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +445,11 @@ _श्रीकृष्णने कहा—_ शत्रुओंको स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By good luck, the wielder of gandiva, Bhimasena the son of Pandu, thyself, O king, and the two sons of Madri have escaped with life from this battle so destructive of heroes, and have escaped after having slain all your foes!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +484,13 @@ _श्रीकृष्णने कहा—_ शत्रुओंको स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Quickly do that, O Bharata, which should now be done by thee!
+
+After I had arrived at Upaplavya, thyself, approaching me, with the wielder of gandiva in thy company, gavest me honey and the customary ingredients, and saidst these words, O Lord: 'This Dhananjaya, O Krishna, is thy brother and friend! He should, therefore, be protected by thee in all dangers!' After thou didst say these words, I answered thee, saying, 'So be it!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षिप्रमुत्तरकालानि कुरु कार्याणि भारत।  
@@ -457,6 +524,11 @@ _श्रीकृष्णने कहा—_ शत्रुओंको स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Savyasaci hath been protected by me. Victory also hath been thine, O king! With his brothers, O king of kings, that hero of true prowess hath come out of this dreadful battle, so destructive of heroes, with life!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव चैव ब्रुवाणस्य तथेत्येवाहमब्रुवम् ॥ २५ ॥  
@@ -486,6 +558,11 @@ _श्रीकृष्णने कहा—_ शत्रुओंको स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Krishna, King Yudhishthira the just, with hair standing on end, O monarch, said these words unto Janardana:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +595,11 @@ _श्रीकृष्णने कहा—_ शत्रुओंको स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said, "Who else save thee, O grinder of foes, not excepting the thunder-wielding Purandara himself, could have withstood the brahmastras hurled by Drona and Karna!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमुक्तं द्रोणकर्णाभ्यां ब्रह्मास्त्रमरिमर्दन ॥ २८ ॥  
@@ -545,6 +627,11 @@ _युधिष्ठिरने कहा—_ शत्रुमर्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was through thy grace that the samsaptakas were vanquished! It was through thy grace that Partha had never to turn back from even the fiercest of encounters!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवतस्तु प्रसादेन संशप्तकगणा जिताः ॥ २९ ॥  
@@ -571,6 +658,11 @@ _युधिष्ठिरने कहा—_ शत्रुमर्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, it was through thy grace, O mighty-armed one, that I myself, with my posterity, have, by accomplishing diverse acts one after another, obtained the auspicious end of prowess and energy!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव च महाबाहो पर्यायैर्बहुभिर्मया ॥ ३० ॥  
@@ -596,6 +688,11 @@ _युधिष्ठिरने कहा—_ शत्रुमर्दन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At Upaplavya, the great rishi Krishna-Dvaipayana told me that thither is Krishna where righteousness is, and thither is victory where Krishna is!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +747,11 @@ _युधिष्ठिरने कहा—_ शत्रुमर्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya continued, "After this conversation, those heroes entered thy encampment and obtained the military chest, many jewels, and much wealth. And they also obtained silver and gold and gems and pearls and many costly ornaments and blankets and skins, and innumerable slaves male and female, and many other things necessary for sovereignty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रजतं जातरूपं च मणीनथ च मौक्तिकान् ॥ ३३ ॥  
@@ -679,6 +781,11 @@ _युधिष्ठिरने कहा—_ शत्रुमर्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having obtained that inexhaustible wealth belonging to thee, O bull of Bharata's race, those highly blessed ones, whose foe had been slain, uttered loud cries of exultation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते प्राप्य धनमक्षय्यं त्वदीयं भरतर्षभ।  
@@ -698,6 +805,11 @@ _युधिष्ठिरने कहा—_ शत्रुमर्दन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having unyoked their animals, the Pandavas and Satyaki remained there awhile for resting themselves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +831,11 @@ _युधिष्ठिरने कहा—_ शत्रुमर्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Vasudeva of great renown said, 'We should, as an initiatory act of blessedness, remain out of the camp for this night.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीन्महाराज वासुदेवो महायशाः ।  
@@ -739,6 +856,11 @@ _युधिष्ठिरने कहा—_ शत्रुमर्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Answering, 'So be it!' the Pandavas and Satyaki, accompanied by Vasudeva, went out of the camp for the sake of doing that which was regarded as an auspicious act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा हि ते सर्वे पाण्डवाः सात्यकिस्तथा।  
@@ -758,6 +880,11 @@ _युधिष्ठिरने कहा—_ शत्रुमर्दन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arrived on the banks of the sacred stream Oghavati, O king, the Pandavas, reft of foes, took up their quarters there for that night!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -808,6 +935,11 @@ _युधिष्ठिरने कहा—_ शत्रुमर्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They despatched Keshava of Yadu's race to Hastinapura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेतुकारणयुक्तैश्च वाक्यैः कालसमीरितैः ॥ ४१ ॥  
@@ -843,6 +975,11 @@ _युधिष्ठिरने कहा—_ शत्रुमर्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vasudeva of great prowess, causing Daruka to get upon his car, proceeded very quickly to that place where the royal son of Ambika was.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्प्रेषयामासुर्यादवं नागसाह्वयम् ।  
@@ -870,6 +1007,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While about to start on his car having Shaibya and Sugriva (and the others) yoked unto it, (the Pandavas) said unto him, 'Comfort the helpless Gandhari who hath lost all her sons!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमूचुः सम्प्रयास्यन्तं शैब्यसुग्रीववाहनम् ॥ ४४ ॥  
@@ -895,6 +1037,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the Pandavas, that chief of the Satvatas then proceeded towards Hastinapura and arrived at the presence of Gandhari who had lost all her sons in the war.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

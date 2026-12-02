@@ -31,6 +31,11 @@ title_full = "157 सोमदत्तकी मूर्च्छा, भी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Beholding the sons of Drupada, as also those of Kuntibhoja, and Rakshasas too in thousands, slain by the son of Drona, Yudhishthira and Bhimasena, and Dhrishtadyumna, the son of Prishata, and Yuyudhana, uniting together, set their hearts firmly on battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदस्यात्मजान् दृष्ट्वा कुन्तिभोजसुतांस्तथा ।  
@@ -66,6 +71,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Somadatta, once more filled with rage upon beholding Satyaki in that battle, covered the latter, O Bharata, with a dense shower of arrows. Then took place a battle, fierce and exceedingly wonderful to behold, between thy warriors and those of the foe, both parties being solicitous of victory. Fighting on behalf of Satyaki, Bhima pierced the Katirava. hero with ten shafts. Somadatta, however, in return, pierced that hero with a hundred arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +145,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Satwata, filled with rage, pierced with ten keen shafts, endued with the force of the thunder, that old warrior afflicted with grief on account of the death of his son, and who was, besides, endued with every estimable virtue like Yayati, the son of Nahusha. Having pierced him with great force, he struck him once more with seven arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोमदत्तोऽपि तं वीरं शतेन प्रत्यविध्यत।  
@@ -157,6 +172,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, fighting for the sake of Satyaki, Bhimasena hurled at the head of Somadatta a new, hard and terrible Parigha. Satyaki also filled with rage, shot at Somadatta's chest, in that battle, an excellent shaft, keen and equipped with goodly wings and resembling fire itself in splendour. The Parigha and the shaft, both terrible, fell simultaneously upon the body of the heroic Somadatta. That mighty car-warrior, thereupon, fell down. Beholding his son (Somadatta) thus fallen into a swoon, Valhika rushed at Satyaki scattering showers of arrows like a cloud in season. Then Bhima, for Satyaki's sake, afflicted the illustrious Valhika with nine shafts and pierced him therewith at the van of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +309,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the mighty-armed son of Pratipa, Valhika, filled with great fury, hurled a dart at the chest of Bhima, like Purandara himself hurling the thunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रातिपेयस्तु संक्रुद्धः शक्तिं भीमस्य वक्षसि ॥ १३ ॥  
@@ -341,6 +366,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Struck therewith, Bhima trembled (on his car) and swooned away. The mighty warrior then, recovering his senses, hurled a mace at his opponent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा पाण्डवेन प्रहिता बाह्लीकस्य शिरोऽहरत् ॥ १५ ॥  
@@ -367,6 +397,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hurled by the son of Pandu, that mace snatched away the head of Valhika, who, thereupon, fell down lifeless on the earth, like a tree struck down by lightning. Upon the slaughter of that bull among men, viz., the heroic Valhika, ten of thy sons, each of whom was equal unto Rama, the son of Dasaratha, in prowess, began to afflict Bhima.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् विनिहते वीरे बाह्लीके पुरुषर्षभ ॥ १६ ॥  
@@ -392,6 +427,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They were Nagadatta, and Dridharatha, and Viravahu, and Ayobhuja, and Dridha, and Suhasta, and Viragas and Pramatha, and Ugrayayin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,6 +510,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding them Bhimasena became filled with rage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +596,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then took up a number of arrows, each capable of bearing a great strain. Aiming at each of them one after another, he sped those arrows at them, striking each in his vital part. Pierced therewith, they fell down from their cars, deprived of energy and life, like tall trees from mountain cliffs broken by a tempest. Having with those ten shafts slain those ten sons of thine, Bhima shrouded the favourite son of Karna with showers of arrows. Then the celebrated Vrikaratha, brother of Karna, pierced Bhima with many arrows. The mighty Pandava, however, soon disposed of him effectually. Slaying next, O Bharata, seven car-warriors among thy brother-in-law, with his shafts, the heroic Bhima pressed Satachandra down into the earth. Unable to bear the slaughter of the mighty car-warrior Satachandra, Sakuni's brothers, viz., the heroic Gavaksha and Sarabha and Bibhu, and Subhaga, and Bhanudatta, those five mighty car-warriors, rushing towards Bhimasena, attacked him with their keen shafts. Thus attacked with those shafts, like a mountain with torrents of rain.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षयन्तो निहतं शतचन्द्रं महारथम् ॥ २३ ॥  
@@ -608,6 +658,13 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhima slew those five mighty kings with five shafts of his. Beholding those heroes slain many great kings began to waver. [^g7_7_156_1_n1]
+
+[^g7_7_156_1_n1]: This is a triplet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् दृष्ट्वा निहतान्‌ वीरान्‌ विचेलुर्नृपसत्तमाः ॥ २६ ॥  
@@ -637,6 +694,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then Yudhishthira, filled with wrath, began to destroy thy ranks, in the sight, O sinless one, of the Pot-born (Drona) and of thy sons. Indeed, with his shafts, Yudhishthira began to despatch to the regions of Yama the Amvashthas, the Malavas, the brave Trigartas and the Sivis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अम्बष्ठान् मालवाञ्छूरांस्त्रिगर्तान् स शिबीनपि।  
@@ -657,6 +719,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And cutting off the Abhishahas, the Surasenas, the Valhikas, and the Vasatis, he caused the earth to be miry with flesh and blood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीषाहाञ्छूरसेनान् बाह्लीकान् सवसातिकान् ।  
@@ -676,6 +743,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he also despatched within a trice, by means of many shafts, to Yama's domains, the Yaudheyas, the Malavas, and large numbers, O king, of the Madrakas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -703,6 +775,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then a loud uproar arose in the vicinity of Yudhishthira's car, amid which was heard, 'Slay', Seize', 'Capture', Pierce', Cut into pieces'!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हताहरत गृह्णीत विध्यत व्यवकृन्तत।  
@@ -722,6 +799,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him thus slaying and routing thy troops, Drona, urged on by thy son, shrouded Yudhishthira with showers of shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +825,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drona filled with great wrath, struck Yudhishthira with the Vayavya weapon. The son of Pandu, however, baffled that celestial weapon with a similar weapon of his own.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणस्तु परमक्रुद्धो वायव्यास्त्रेण पार्थिवम्।  
@@ -763,6 +850,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing his weapon baffled, the son of Bharadwaja, filled with great wrath and desirous of slaying the son of Pandu, sped at Yudhishthira diverse celestial weapons such as the Varuna, the Yamya, the Agneya, the Tvashtra, and the Savitra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -818,6 +910,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty-armed Pandava, however, conversant with morality, fearlessly baffled all those weapons of the Pot-born that were hurled or in course of being hurled at him. Then the Pot-born, striving to accomplish his vow and desirous also for thy son's good, to slay the son of Dharma, invoked into existence, O Bharata, the Aindra and the Prajapatya weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यां चिकीर्षमाणस्तु प्रतिज्ञां कुम्भसम्भवः ॥ ३६ ॥  
@@ -848,6 +945,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that foremost one of Kuru's race, Yudhishthira, of the gait of the elephant or the lion, of broad chest and large and red eyes, and endued with energy scarcely inferior (to that of Drona) invoked into existence the Mahendra weapon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -896,6 +998,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With that he baffled the weapon of Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नाज्ञासिषं किंचिद् घोरेण तमसाऽऽवृते।  
@@ -915,6 +1022,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing all his weapons baffled, Drona, filled with wrath and desirous of accomplishing the destruction of Yudhishthira, invoked into existence the Brahma weapon. Enveloped as we then were by a thick gloom, we could not observe what passed. All creatures also, O monarch, were filled with great fright. Beholding the Brahma weapon uplifted, Kunti's son, Yudhishthira, O king, baffled it with a Brahma weapon of his own. Then, all the foremost warriors applauded those two bulls among men, viz., Drona and Yudhishthira, those great bowmen acquainted with every mode of warfare.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -956,6 +1068,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Abandoning Yudhishthira, Drona then, with eyes red as copper in rage, began to consume the division of Drupada with the Vayavya weapon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रमुच्य कौन्तेयं द्रोणो द्रुपदवाहिनीम्।  
@@ -975,6 +1092,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oppressed by Drona, the Panchalas fled away from fear, in the very sight of Bhimasena and of the illustrious Partha. Then the diadem-decked (Arjuna) and Bhimasena, checking that flight of their troops, suddenly encountered that hostile force with two large throngs of cars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1022,6 +1144,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vibhatsu, attacking the right and Vrikodara the left, Bharadwaja's son was encountered, with two mighty showers of shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीभत्सुर्दक्षिणं पार्श्वमुत्तरं च वृकोदरः।  
@@ -1048,6 +1175,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the Kaikeyas, the Srinjayas, and the Panchalas of great energy followed the two brothers, O king, accompanied by the Matsyas and the Satwatas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केकयाः सृञ्जयाश्चैव पञ्चालाश्च महौजसः।  
@@ -1073,6 +1205,11 @@ _संजय कहते हैं—_ राजन्! द्रोणपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the Bharata host, slaughtered by the diadem-decked (Arjuna) and overcome with sleep and darkness, began to break. Drona, and thy son himself, endeavoured to rally them. The combatants, however, O king, were incapable of being then checked in their flight.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

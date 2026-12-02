@@ -31,6 +31,11 @@ title_full = "035 बलदेवजीकी तीर्थयात्रा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "On the eve of the great battle (between the Kurus and the Pandus), the lord Rama, with Keshava's leave, had gone away (from Dwaraka) accompanied by many of the Vrishnis. He had said unto Keshava, 'I will render aid neither unto the son of Dhritarashtra nor unto the sons of Pandu, but will go whithersoever I like!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वमेव यदा रामस्तस्मिन् युद्ध उपस्थिते।  
@@ -110,6 +115,13 @@ _जनमेजयने कहा—_ ब्रह्मन्! जब मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words, Rama, that resister of foes, had gone away. It behoveth thee, O Brahmana, to tell me everything about his return! Tell me in detail how Rama came to that spot, how he witnessed the battle. In my opinion thou art well-skilled in narration!"
+
+Vaishampayana said, "After the high-souled Pandavas had taken up their post at Upaplavya, they despatched the slayer of Madhu to Dhritarashtra's presence, for the object of peace, O mighty-armed one, and for the good of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपप्लव्ये निविष्टेषु पाण्डवेषु महात्मसु।  
@@ -138,6 +150,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having gone to Hastinapura and met Dhritarashtra, Keshava spoke words of true and especially beneficial import. The king, however, as I have told thee before, listened not to those counsels.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा हास्तिनपुरं धृतराष्ट्रं समेत्य च ॥ ६ ॥  
@@ -164,6 +181,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unable to obtain peace, the mighty-armed Krishna, that foremost of men, came back, O monarch, to Upaplavya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +216,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dismissed by Dhritarashtra's son, Krishna returned (to the Pandava camp), and upon the failure of his mission, O tiger among kings, said these words unto the Pandavas, 'Urged by Fate, the Kauravas are for disregarding my words!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रत्यागतः कृष्णो धार्तराष्ट्रविसर्जितः।  
@@ -218,6 +245,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Come, ye sons of Pandu, with me (to the field of battle), setting out under the constellation Pushya!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +291,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After this, while the troops (of both sides) were being mustered and arrayed, the high-souled son of Rohini, that foremost of all persons endued with might, addressed his brother Krishna, saying, 'O mighty-armed one, O slayer of Madhu, let us render assistance to the Kurus!' Krishna, however, did not listen to those words of his.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामपि महाबाहो साहाय्यं मधुसूदन।  
@@ -279,6 +316,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With heart filled with rage (at this), that illustrious son of Yadu's race, the wielder of the plough then set out on a pilgrimage to the Sarasvati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मन्युपरीतात्मा जगाम यदुनन्दनः।  
@@ -298,6 +340,13 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accompanied by all the Yadavas, he set out under the conjunction of the asterism called Maitra.
+
+The Bhoja chief (Kritavarma), however, adopted the side of Duryodhana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +373,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accompanied by Yuyudhana, Vasudeva adopted that of the Pandavas. After the heroic son of Rohini had set out under the constellation Pushya, the slayer of Madhu, placing the Pandavas in his van, proceeded against the Kurus. While proceeding, Rama ordered his servants on the way, saying, 'Bring all things that are necessary for a pilgrimage, that is, every article of use!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +411,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bring the (sacred) fire that is at Dwaraka, and our priests.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +474,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bring gold, silver, kine, robes, steeds, elephants, cars, mules, camels, and other draft cattle!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिस्रोतः सरस्वत्या गच्छध्वं शीघ्रगामिनः ॥ १९ ॥  
@@ -444,6 +508,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bring all these necessaries for a trip to the sacred waters, and proceed with great speed towards the Sarasvati! Bring also some priests to be especially employed, and hundreds of foremost of Brahmanas!' Having given these orders to the servants, the mighty Valadeva set out on a pilgrimage at that time of great calamity to the Kurus. Setting out towards the Sarasvati, he visited all the sacred places along her course, accompanied by priests, friends, and many foremost of Brahmanas, as also with cars and elephants and steeds and servants, O bull of Bharata's race, and with many vehicles drawn by kine and mules and camels.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -480,6 +549,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Diverse kinds of necessaries of life were given away in large measure and in diverse countries unto the weary and worn, children and the old, in response, O king, to solicitations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रान्तानां क्लान्तवपुषां शिशूनां विपुलायुषाम् ॥ २३ ॥  
@@ -508,6 +582,13 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Everywhere, O king, Brahmanas were promptly gratified with whatever viands they desired.
+
+At the command of Rohini's son, men at different stages of the journey stored food and drink in large quantities. Costly garments and bedsteads and coverlets were given for the gratification of Brahmanas, desirous of ease and comfort.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +676,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever Brahmana or Kshatriya solicited whatever thing, that O Bharata, it was seen to be ungrudgingly given to him. All who formed the party proceeded with great happiness and lived happily.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र यः स्वपते विप्रो यो वा जागर्ति भारत।  
@@ -622,6 +708,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The people (of Valarama's train) gave away vehicles to persons desirous of making journeys, drinks to them that were thirsty, and savoury viands to them that were hungry, as also robes and ornaments, O bull of Bharata's race, to many! The road, O king, along which the party proceeded, looked resplendent, O hero, and was highly comfortable for all, and resembled heaven itself. There were rejoicings everywhere upon it, and savoury viands were procurable everywhere. There were shops and stalls and diverse objects exposed for sale.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +764,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole way was, besides, crowded with human beings. And it was adorned with various kinds of trees and creatures, and various kinds of gems. The high-souled Valadeva, observant of rigid vows, gave away unto the Brahmanas much wealth and plentiful sacrificial presents, O king, in diverse sacred spots.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपण्यापणपण्यानां नानाजनशतैर्वृतः ।  
@@ -706,6 +802,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That chief of Yadu's race also gave away thousands of milch kine covered with excellent cloths and having their horns cased in gold, many steeds belonging to different countries, many vehicles, and many beautiful slaves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -769,6 +870,13 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even thus did the high-souled Rama give away wealth in diverse excellent tirthas on the Sarasvati. In course of his wanderings, that hero of unrivalled power and magnanimous conduct at last came to Kurukshetra."
+
+Janamejaya said, "Tell me, O foremost of men, the features, the origin, and the merits of the several tirthas on the Sarasvati and the ordinances to be observed while sojourning there! Tell me these, in their order, O illustrious one! My curiosity is irrepressible, O foremost of all persons acquainted with Brahma!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स वित्तं प्रददौ महात्मा  
@@ -797,6 +905,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "The subject of the features and origin of all these tirthas, O king, is very large. I shall, however, describe them to thee. Listen to that sacred account in its entirety, O king!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -839,6 +952,11 @@ _जनमेजय बोले—_ ब्रह्मवेत्ताओं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Accompanied by his priests and friends, Valadeva first proceeded to the tirtha called Prabhasa. There, the Lord of the constellations (Soma), who had been affected with phthisis, became freed from his curse. Regaining energy there, O king, he now illuminates the universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीर्थानां च फलं राजन् गुणोत्पत्तिं च सर्वशः।  
@@ -864,6 +982,13 @@ _वैशम्पायनजीने कहा—_ राजेन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And because that foremost of tirthas on earth had formerly contributed to invest Soma with splendour (after he had lost it), it is, therefore, called Prabhasa."
+
+Janamejaya said, "For what reason was the adorable Soma afflicted with phthisis?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -908,6 +1033,11 @@ _वैशम्पायनजीने कहा—_ राजेन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How also did he bathe in that tirtha?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -961,6 +1091,11 @@ _जनमेजयने पूछा—_ भगवन्! चन्द्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How did he, having bathed in that sacred water, regain his energy? Tell me all this in detail, O great Muni!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षस्य तनयास्तात प्रादुरासन् विशाम्पते।  
@@ -981,6 +1116,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Daksha had seven and twenty daughters, O king! These he bestowed (in marriage) upon Soma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नक्षत्रयोगनिरताः संख्यानार्थं च ताभवन्।  
@@ -1000,6 +1140,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Connected with the several constellations, those wives, O king, of Soma of auspicious deeds, served to help men in calculating time. Possessed of large eyes, all of them were unrivalled in beauty in the world. In wealth of beauty, however, Rohini was the foremost of them all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1047,6 +1192,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The adorable Soma took great delight in her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा हि सोमो राजेन्द्र रोहिण्यामवसत् परम्।  
@@ -1067,6 +1217,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She became very agreeable to him, and therefore, he enjoyed the pleasures of her company (exclusively). In those days of yore, O monarch, Soma lived long with Rohini (exclusively).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ता गत्वा पितरं प्राहुः प्रजापतिमतन्द्रिताः।  
@@ -1086,6 +1241,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this, those other wives of his, they that were called the constellations, became displeased with that high-souled one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1113,6 +1273,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Repairing speedily to their sire (Daksha), that Lord of creation, they said unto him, 'Soma doth not live with us! He always payeth court to Rohini only! All of us, therefore, O Lord of creatures, shall dwell by thy side, on regulated diet and observant of austere penances!' Hearing these words of theirs, Daksha (saw Soma and) said unto him, 'Behave equally towards all thy wives! Let not a great sin stain thee!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तासां तु वचनं दक्षः सोममथाब्रवीत्।  
@@ -1137,6 +1302,13 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Daksha then said unto those daughters of his, 'Go, all of you, to the presence of Sasin. At my command, he, (otherwise called) Candramas, will behave equally towards all of you!' Dismissed by him, they then proceeded to the abode of him having cool rays.
+
+Still the adorable Soma, O lord of earth, continued to act as before, for pleased with Rohini alone, he continued to live with her exclusively.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1187,6 +1359,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His other wives then once more came together to their sire and said unto him, 'Employed in serving thee, we will dwell in thy asylum! Soma does not live with us and is unmindful of thy commands!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ताः सहिताः सर्वा भूयः पितरमब्रुवन् ॥ ५५ ॥  
@@ -1221,6 +1398,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of theirs, Daksha once more said unto Soma, 'Behave equally towards all thy wives! Let me not, O Virochana, curse thee!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तासां तद् वचनं श्रुत्वा दक्षः सोममथाब्रवीत्।  
@@ -1242,6 +1424,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Disregarding, however, these words of Daksha, the adorable Soma continued to live with Rohini alone. At this, his other wives became once more angry. Repairing to their sire, they bowed unto him by lowering their heads, and said, 'Soma doth not live with us! Give us thy protection!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1265,6 +1452,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The adorable Candramas always lives with Rohini exclusively!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1319,6 +1511,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He sets no importance to thy words, and does not wish to show us any affection!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स यक्ष्मणाभिभूतात्माक्षीयताहरहः शशी ॥ ६२ ॥  
@@ -1370,6 +1567,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, save us so that Soma may accept us all!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1481,6 +1683,13 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, the adorable Daksha, O king, became angry and in consequence thereof hurled the curse of phthisis upon Soma. Thus did that disease overtake the Lord of the stars. Afflicted with phthisis, Sasin began to waste away day by day. He made many endeavours for freeing himself from that disease by performing diverse sacrifices, O monarch! The maker of night, however, could not free himself from that curse. On the other hand, he continued to endure waste and emaciation.
+
+In consequence, however, of the wasting of Soma, the deciduous herbs failed to grow. Their juices dried up and they became tasteless, and all of them became deprived of their virtues. And, in consequence of this decadence of the deciduous herbs, living creatures also began to decay. Indeed, owing to the wasting of Soma, all creatures began to be emaciated. Then all the celestials, coming to Soma, O king, asked him, saying, 'Why is it that thy form is not so beautiful and resplendent (as before)? Tell us the reason whence hath proceeded this great calamity! Hearing thy answer, we shall do what is needed for dispelling thy fear!' Thus addressed, the god having the hare for his mark, replied unto them and informed them of the cause of the curse and the phthisis with which he was afflicted. The gods then, having heard those words, repaired to Daksha and said, 'Be gratified, O adorable one, with Soma! Let this curse of thine be withdrawn!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवास्तथा वचः श्रुत्वा गत्वा दक्षमथाब्रुवन् ॥ ६९ ॥  
@@ -1512,6 +1721,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Candramas is very emaciated!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1569,6 +1783,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Only a small portion of him may be seen!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततो देवान् प्राह वाक्यं प्रजापतिः।  
@@ -1596,6 +1815,13 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence of his wasting, O Lord of the celestials, all creatures also are wasting! Creepers and herbs of diverse kinds are also wasting! In their waste we ourselves also are suffering emaciation! Without us, what will this universe be? Knowing this, O master of the universe, it behoveth thee to be gratified (with Soma)!' Thus addressed (Daksha), that Lord of creatures, said these words unto the celestials, 'It is impossible to make my words become otherwise!
+
+By some contrivance, however, ye blessed ones, my words may be withdrawn! Let Sasin always behave equally towards all his wives!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1666,6 +1892,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having bathed also in that foremost of tirthas on the Sarasvati, the god having the hare for his mark shall, ye gods, grow once more! These words of mine are true! For half the month Soma shall wane every day, and for half the month (following) he will wax every day! These words of mine are true! Proceeding to the western Ocean at the spot where the Sarasvati mingles with the Ocean, that vast receptacle of waters, let him adore that God of gods (Mahadeva) there! He will then regain his form and beauty!' At this command of the (celestial) Rishi (Daksha), Soma then proceeded to the Sarasvati. He arrived at that foremost of tirthas called Prabhasa belonging to the Sarasvati. Bathing there on the day of the new moon, that god of great energy and great effulgence got back his cool rays and continued once more to illumine the worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्वतीं ततः सोमः स जगामर्षिशासनात्।  
@@ -1705,6 +1936,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the creatures also, O monarch, having repaired to Prabhasa, returned with Soma amongst them to the place where Daksha was. (Receiving them duly) that Lord of creatures then dismissed them. Pleased with Soma, the adorable Daksha once more addressed him, saying, 'Do not, O son, disregard women, and never disregard Brahmanas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1746,6 +1982,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go and attentively obey my commands!' Dismissed by him, Soma came back to his own abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मावमंस्थाः स्त्रियः पुत्र मा च विप्रान् कदाचन।  
@@ -1765,6 +2006,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All creatures, filled with joy, continued to live as before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1786,6 +2032,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have thus told thee everything about how the maker of the night had been cursed, and, how also Prabhasa became the foremost of all tirthas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते सर्वमाख्यातं यथा शप्तो निशाकरः।  
@@ -1805,6 +2056,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On every recurring day of the new moon, O monarch, the god having the hare for his mark bathes in the excellent tirtha of Prabhasa and regains his form and beauty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1826,6 +2082,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this reason, O lord of earth, that that tirtha is known by the name of Prabhasa, since bathing there, Candramas regained his great (Prabha) effulgence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतश्चैतत् प्रजानन्ति प्रभासमिति भूमिप।  
@@ -1845,6 +2106,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After this, the mighty Baladeva of undecaying glory proceeded to Chamasodbheda, that is, to that tirtha which is called by that name. Giving away many costly gifts at that place, the hero having the plough for his weapon passed one night there and performed his ablutions duly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1869,6 +2135,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The elder brother of Keshava then proceeded quickly to Udapana. Although the Sarasvati seems to be lost there, yet persons crowned with ascetic success, in consequence of their obtaining great merits and great blessedness at that spot, and owing also to the coolness of the herbs and of the land there, know that the river has an invisible current, O monarch, through the bowels of the earth there."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

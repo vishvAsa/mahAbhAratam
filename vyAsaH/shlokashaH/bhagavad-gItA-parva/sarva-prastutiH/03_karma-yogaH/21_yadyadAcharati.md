@@ -49,6 +49,7 @@ title = "21 यद्यदाचरति"
 तद्-व्यवच्छेदाय पदत्रयम्।
 </details>
 
+
 **यद् यद् आचरति  
 तत् तद् एव** अकृत्स्नविद् **जनः** अप्य् आचरति।  
 
@@ -70,6 +71,7 @@ title = "21 यद्यदाचरति"
 "श्रुति-स्मृत्यादिकम् अपि प्रमाणीकर्तुम् अर्हसी"त्य् अनुपन्यस्तं येन  
 तद्-अर्थम् इदम् उच्येत।  
 </details>
+
 
 अनुष्ठीयमानम् अपि कर्म  
 श्रेष्ठो **यत्-प्रमाणं** यद्-अङ्गयुक्तम् अनुतिष्ठति  
@@ -93,6 +95,7 @@ title = "21 यद्यदाचरति"
 अन्यथा अर्थान्तरे लक्षणा स्याद् इति भावः।
 </details>
 
+
 तद्-अङ्गयुक्तम् एव अकृत्स्नविद् **लोको** ऽप्य् अनुतिष्ठति।  
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -110,6 +113,7 @@ title = "21 यद्यदाचरति"
 अङ्गस्य च अङ्गि-पृथग्-भावायोगाद्  
 अर्थतस् तद्-अङ्ग-विशिष्टम् इति सिद्धम्।
 </details>
+
 
 अतो लोकरक्षार्थं  
 शिष्टतया प्रथितेन श्रेष्ठेन  
@@ -146,6 +150,11 @@ title = "21 यद्यदाचरति"
 <details><summary>आदिदेवानन्दः</summary>
 
 3.21 Whatever 'an eminent man,' i.e., he, who is famous for his knowledge of all the scriptures and for his observance of the scriptural dictates, performs, others who have incomplete knowledge of the scriptures will also perform, following his example. With regard to any duty which is being performed with all its ancillaries by an eminent personage, the people with incomplete knowledge will do it with the same ancillaries. Therefore for the protection of the world, all acts that are appropriate to one's station and stage in life must always be performed by an eminent man who is distinguished for his wisdom. Otherwise, the evil generated from the ruin of the large masses of the world (who neglect their duties by following his example), will bring him down, even if he were a follower of pure Jnana Yoga.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'What the wise man doth, another doth likewise; what law he may make, the world follows it.'
 </details>
 </details>
 
@@ -233,9 +242,27 @@ not observe Me;'
 न्यायादित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २१</summary>
 
 यद्यदिति। श्रेष्ठो यद्यदाचरति इतरो जनस्तत्तदेवाचरति। प्रधान इति। विद्यादिभिरुत्कृष्टः। यत् प्रमाणमिति व्यस्ते पदे। यत् शास्त्रादिकं स श्रेष्ठः प्रमाणं कुरुते प्रमाणत्वेन स्वीकरोति, इतरो लोकः तदेव शास्त्रादिकं प्रमाणमनुवर्तते अनुसृत्य प्रवर्तते। फलितार्थ- माह— तदेव प्रमाणीकरोतीति॥२१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whatsoever a great man does, that alone the other men do; whatever he sets up as the standard, that the world follows.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यद्यदाचरतीति । वेदशास्त्राध्ययनाध्यापनयोस्तदर्थज्ञानज्ञापनयोस्तदुक्तकर्मानुष्ठानानुष्ठापनयोश्च दक्षिणः कुलशीलादिमहत्त्वसंपन्नश्च यो द्विजश्रेष्ठः, यद्यच्छ्रौतं स्मार्तं वा अन्यद्वाचरति नियमेनानुतिष्ठति मुमुक्षुः इतरः पामरोऽपि तत्तदेव कर्माचरति नतु स्वयमप्यन्यत्करोति शास्त्रतज्ज्ञानतदुक्तकर्मपरिज्ञानाभावात् । किंच उक्तलक्षणः श्रेष्ठः यद्यच्छास्त्रं स्वयं प्रमाणं कुरुते इदमेव प्रमाणमिति व्यवहरति, लोको मूढजनस्तदेव तेन प्रमाणीकृतमेव शास्त्रमनुवर्तते तदेव शास्त्रं स्वयं प्रमाणं करोति । श्रेष्ठानुसारी भवति पामर इत्यर्थः । एतेन श्रेष्ठस्य कृतार्थस्यापि लोकहितार्थं कर्म कर्तव्यमेवेति सिद्धम् ।  
+ननु महात्मनः कृतार्थस्य कर्मणा साध्यमपश्यतः कर्मकरणं कुत्रापि न दृष्टमित्याशङ्कायां अस्मिन्नर्थे त्वहमेव प्रमाणमित्याह श्रीभगवान्—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदति । श्रुताध्ययनतदर्थानुष्ठातृत्वेनं दिगन्तविश्रान्तकीर्त्तिः श्रेष्ठः विद्वान् यद्यच्छुतिस्मृतिविहितं तत्प्रतिषिद्धं वा कर्माचरति, तत्तदेव विहितं प्रतिषिद्धं वा सामान्यजनो ऽपीतरः कर्माचरति । अज्ञस्य विवेक्यनुकरणं कथमिति तत्राह—अनुवर्तत इति । स प्रसिद्धो विद्वान् यत्कर्मकाण्डमुपासनाकाण्डं ज्ञानकाण्डं वा प्रमाणं कुरुते, अज्ञजनो ऽपि तदेवानुवर्तते; स्वतो विवेकाभावात्तदाचरणावलोकनतस्तत्राभिनिवेशपूर्वकं प्रवर्तत इत्यर्थः ।  
+लोकमर्यादास्थापनहेतुकर्माचरणे यदि ते विचिकित्सा स्यात्, तदा तत्र कर्तव्याकर्तव्यसंबन्धास्पृष्टमपि सदाचारे प्रवृत्तं सर्वात्मभूतं परमेश्वरं मां दृष्टान्तत्वेन किं न पश्यसीत्याह—न म इति त्रिभिः ।
 </details>
 </details>
 
@@ -258,6 +285,11 @@ not observe Me;'
 यद्वैकमेवेदं पदं यत्प्रमाणकं लौकिकं वैदिकं वा कर्म कुरुत
 इत्यनेनाभिप्रायेण तात्पर्यमाह **यदुक्ते**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whatsoever a great man does, that other men also do; whatsoever he respects as authority, that the world follows, (whatsoever he makes the authority for his conduct, that the world also follows).
+</details>
 </details>
 
 </div>
@@ -267,12 +299,31 @@ not observe Me;'
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥3.21 3.22॥ यद्यदाचरतीति। न मे इति। प्राप्तप्रापणीयस्य परिपूर्णमनसोऽपि कर्मप्रवृत्तौ लोकानुग्रहः प्रयोजनमित्यत्र श्रीभगवान् आत्मानमेव दृष्टान्तीकरोति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 3.21 See Comment under 3.22
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः ।  
+स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते ॥ २१ ॥
+
+लोकशब्देन त्रिवर्गमात्रोपदेशविषयभूतो जनोऽत्र विवक्षितः,  
+तस्य संग्रहः शास्त्रार्थानुष्ठातृलक्षणस्वपक्षस्वीकारः । तं  
+वक्ष्यमाणहेतुना अवश्यकरणीयतया संपश्यन् सम्यक्  
+बुध्यमानस्त्वं कर्तुं शास्त्रविहितानि कर्माणि आचरितुम् अर्हसि । अतः  
+श्रेष्ठः कुलविद्यावृत्तादिभिर्ज्यायान् जनो यद्यत् किञ्चित् कर्म आचरति  
+अनुतिष्ठति तत्तदेव नान्यत् इतरो जनः स्वयं  
+कार्याकार्यविवेकशून्यमतिर्लोकोऽनुतिष्ठति । यतः स श्रेष्ठो जनो यत्  
+वस्तु प्रमाणं कुरुते स्वयमनुष्ठानादुपपन्नत्वेन व्यवस्थापयति  
+तत् लोकः अनुवर्तते अनुसरति । तस्मात् परमार्थज्ञेन अपि  
+लोकसंग्रहार्थं शास्त्रचोदितं कर्म सर्वथा अनुष्ठेयमिति ॥ २१ ॥
+
+प्. ७५) अत्र आत्मानमेव उदाहरणं कुर्वन्नाह
 </details>
 </details>
 
@@ -347,6 +398,16 @@ not observe Me;'
 only; इतरः the other; जनः people; सः he (that great man); यत् what;
 प्रमाणम् standard (authority; demonstration); कुरुते does; लोकः the world (people); तत् that; अनुवर्तते follows.Commentary Man is a social animal. He is an imitating animal too. He takes his ideas of right and wrong from those whom he regards as his moral superior. Whatever a great man follows; the same is considered as an authority by his followers.
 They try to follow him. They endeavour to walk in his footsteps.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever a great man does others also copy; that which he accepts as authority, people only follow.
+</details>
+
+<details><summary>Telang</summary>
+
+Whatever a great man does, that other men also do. And people follow whatever he receives as authority.
 </details>
 </details>
 

@@ -31,6 +31,11 @@ title_full = "203 शरीर, इन्द्रिय और मन-बुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Manu said, 'The mind united with the senses, recollects after a long time the impressions of the objects received in the past.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिन्द्रियैस्तूपहितं पुरस्तात्  
@@ -62,6 +67,11 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the senses are all suspended (in respect of their functions), the Supreme (the Soul), in the form of the Understanding, exists in its own true nature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथेन्द्रियार्थान् युगपत् समस्ता-  
@@ -91,6 +101,11 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the Soul (at such a time) does not in the least regard all those objects of the senses in respect of their simultaneity or the reverse in point of time but mustering them from all directions holds them before it together, it necessarily happens that he wanders among all things that are incongruous. He is, therefore, the (silent) Witness. Hence the Soul encased in body is something having a distinct and independent existence. There is Rajas, there is Tamas, and there is Sattwa, the third. There are again three states of the understanding, viz., waking, dreaming, and sound sleep.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +152,11 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Soul has knowledge of the pleasures and pains, which are all contradictory, of those states, and which partake of the nature of the threefold attributes first mentioned.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +216,13 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Soul enters the senses like the wind entering the fire in a piece of wood. One cannot behold the form of the Soul by one's eye, nor can the sense of touch, amongst the senses, apprehend it. The Soul is not, again, an object of apprehension by the ear. It may, however, be seen by the aid of the Srutis and the instructions of the wise.
+
+As regards the senses, that particular sense which apprehends it loses upon such apprehension its existence as a sense. The senses cannot themselves apprehend their respective forms by themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यन्नपि यथा लक्ष्म जगत् सोमे न विन्दति।  
@@ -242,6 +269,11 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Soul is omniscient (inasmuch as it apprehends both the knower and the known). It beholds all things. Being omniscient, it is the Soul that beholds the senses (without, as already said, the senses being able to apprehend it). Nobody has seen the other side of the Himavat mountains, nor the reverse of the moon's disc. Yet it cannot be said that these do not exist. Similarly, though never apprehended by the senses, yet nobody can say that the Soul, which dwells in all creatures, which is subtile, and which has knowledge for its essence, does not exist. People see the world reflected on the moon's disc in the form of spots. Though seeing, they do not know that it is the world that is so reflected there. Even such is the knowledge of the Soul. That knowledge must come of itself. The Soul depends upon the Soul itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि खल्वनुपायेन कश्चिदर्थोऽभिसिद्ध्यति।  
@@ -271,6 +303,13 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Men of wisdom, reflecting on the formlessness of visible objects before birth and after destruction, behold by the aid of intelligence, the formlessness of objects that have apparent forms, So also although the Sun's motion cannot be seen, yet persons, by watching its rising and setting, conclude that the sun has motion.
+
+Similarly, those who are endued with wisdom and learning behold the Soul by the aid of the lamp of intelligence, though it is at a great distance from them, and seek to merge the fivefold elements, which are near, into Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +351,11 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily, an object cannot be accomplished without the application of means. Fishermen catch fish by means of nets made of strings. Animals are captured by employing animals as are the means. Birds are caught by employing birds as the means. Elephants are taken by employing elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चन्द्रो ह्यमावास्यामलिङ्गत्वान्न दृश्यते।  
@@ -332,6 +376,11 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this way, the Soul may be apprehended by the principle of knowledge. We have heard that only a snake can see a snake's legs. After the same manner one beholds, through Knowledge, the Soul encased in subtile form and dwelling within the gross body. People cannot, through their senses, know the senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीणकोशो ह्यमावास्यां चन्द्रमा न प्रकाशते।  
@@ -351,6 +400,13 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, mere Intelligence at its highest cannot behold the Soul which is supreme. The moon, on the fifteenth day of the dark fortnight, cannot be seen in consequence of its form being hid. It cannot be said, however, that destruction overtakes it, Even such is the case with the Soul dwelling in the body. On the fifteenth day of the dark fortnight, the gross body of the moon becomes invisible. After the same manner, the Soul, when liberated from the body, cannot be apprehended. As the moon, gaining another point in the firmament begins to shine once more, similarly, the Soul obtaining a new body, begins to manifest itself once more.
+
+The birth, growth and disappearance of the moon can all be directly apprehended by the eye.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +448,11 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These phenomena, however, appertain to the gross form of that luminary. The like are not the attributes of the Soul. The moon, when it shows itself after its disappearance on the fifteenth day of the dark fortnight, is regarded as the same luminary that had become invisible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पत्तिवृद्धिवयसा यथा स इति गृह्यते।  
@@ -432,6 +493,11 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the same manner, notwithstanding the changes represented by birth, growth and age, a person is regarded as the same individual without any doubt of his identity. It cannot be distinctly seen how Rahu approaches and leaves the moon. After the same manner, the Soul cannot be seen how it leaves one body and enters another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चन्द्रार्कसंयुक्तं तमस्तदुपलभ्यते ।  
@@ -452,6 +518,11 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rahu becomes visible only when it exists with the sun or the moon. Similarly, the Soul becomes an object of apprehension only when it exists with the body. When liberated from the sun or the moon, Rahu can no longer be seen. Similarly, the Soul, liberated from the body, can no longer be seen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चन्द्रार्कनिर्मुक्तः स राहुर्नोपलभ्यते।  
@@ -471,6 +542,11 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then again, as the moon, even when it disappears on the fifteenth day of the dark fortnight, is not deserted by the constellations and the stars, the Soul also, even though separated from the body, is not deserted by the fruits of the acts it has achieved in that body.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

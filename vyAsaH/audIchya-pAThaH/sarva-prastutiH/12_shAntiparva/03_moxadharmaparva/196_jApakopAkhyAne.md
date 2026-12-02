@@ -31,6 +31,11 @@ title_full = "196 जपयज्ञके विषयमें युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Thou hast discoursed on the four modes of life and their duties. Thou hast also spoken of the duties of kings. Thou hast recited many histories of diverse kinds and connected with diverse topics.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुराश्रम्यमुक्तं ते राजधर्मास्तथैव च।  
@@ -57,6 +62,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have also heard from thee, O thou of great intelligence, many discourses connected with morality. I have, however, one doubt. It behoveth thee to resolve it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +95,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I wish, O Bharata, to hear of the fruits that silent Reciters of sacred mantras acquire (by their practice). What are the fruits that have been indicated for such men? What is that region to which they go after death? It behoveth thee also, O sinless one, to tell me all the rules that have been laid down in respect of such silent recitation? When the word Reciter is uttered, what shall I understand by it?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जापकानां फलावाप्तिं श्रोतुमिच्छामि भारत।  
@@ -112,6 +127,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Is such a man to be regarded as following the ordinances of Sankhya or yoga or work?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +192,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, is such a man to be regarded as observing the ordinances about (mental) sacrifices? How is the path of the Reciters to be called?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -198,6 +223,15 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art, as I think, of universal knowledge. Tell me all this.' [^g12_12_196_1_n1]
+
+[^g12_12_196_1_n1]: Sankhya is understood by the commentator as implying Vedanta-vichara.
+
+"Bhishma said, 'In this connection is cited the old history of what transpired between Yama, Time, and a certain Brahmana. Sages conversant with the means of attaining to Emancipation have spoken of two methods, viz., the Sankhya and the yoga. Amongst these, in the former, which is otherwise called the Vedanta, Renunciation has been preached with respect to silent recitation. The declarations of the Vedas preach Abstention (from rites), are fraught with tranquillity, and are concerned with Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +261,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the two paths spoken of by sages bent on achieving what is for their good, viz., Sankhya and yoga, are such that they are both concerned and again unconcerned (with silent recitations). The manner in which silent recitation is connected (with each of the two paths) and the cause I shall now explain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +300,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In both as in the case of silent recitation, are needed the subduing of the senses and the fixing of the mind (after withdrawal from external objects); as also truth keeping up of the (sacred) fire, residence in solitude, meditation, penance, self-restraint, forgiveness, benevolence, abstemiousness in respect of food, withdrawal from worldly attachments, the absence of talkativeness, and tranquillity. These constitute a sacrifice in acts (leading to the fruition of desire about heaven or felicity in next life). Listen now to the course that consists of abstention (from acts).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +345,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The manner in which the acts of the Reciter observing the vow of Brahmacharya may cease, I will presently declare.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +395,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such a person should conduct himself in every way according to what has been (already) said by me. Betaking himself to the path of abstention, he should seek to extinguish his dependence on both the External and the Internal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सर्वमशेषेण यथोक्तं परिवर्तयेत्।  
@@ -377,6 +431,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sitting on kusa grass, with kusa in hand, and binding his coronal locks with kusa, he should surround himself with kusa and have kusa for robes. Bowing unto all earthly concerns, he should take leave of them and never think of them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +496,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Assuming equability by the aid of his mind, he should fix his mind on the mind itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्‌ धिया ध्यायति ब्रह्म जपन्‌ वै संहिताम्‌ हिताम्।  
@@ -467,6 +531,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reciting the highly beneficial composition (viz., the Gayatri), he meditates with the aid of his intellect on Brahma alone. Afterwards he leaves off even that, being then absorbed in concentrated contemplation. In consequence of his dependence on the strength of the Gayatri which he recites, this concentrated contemplation will come of itself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +568,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By penances he attains to purity of soul, and self-restraint, and cessation of aversion and desire. Freed from attachment and delusion, above the influence of all pairs of opposites (such as heat and cold, joy and sorrow, etc.), he never grieves and never suffers himself to be drawn towards worldly objects. He does not regard himself as the actor nor as the enjoyer or sufferer of the consequences of his acts. He never, through selfishness, fixes his mind on anything.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाहङ्कारयोगेन मनः प्रस्थापयेत् क्वचित्।  
@@ -526,6 +600,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without being employed in the acquisition of wealth, he abstains also from disregarding or insulting others, but not from work. The work in which he is employed is that of meditation; he is devoted to meditation, and seeks meditation unalterably. By meditation he succeeds in bringing about concentrated contemplation, and then gradually leaves off meditation itself. In that state he enjoys the felicity which attaches to the abandonment of all things.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्यानक्रियापरो युक्तो ध्यानवान् ध्याननिश्चयः।  
@@ -552,6 +631,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having thoroughly mastered the principle of desire he casts off his life-breaths and then enters into the Brahmic body. Or, if he does not desire to enter into the Brahmic body, he at once goes upwards into the region of Brahma and has never to undergo rebirth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -612,6 +696,21 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having become tranquillity's self, and being freed from all kinds of calamity, such a person, by depending upon his own intelligence, succeeds in attaining to that Soul which is pure and immortal and which is without a stain.'" [^g12_12_196_2_n1] [^g12_12_196_2_n2] [^g12_12_196_2_n3] [^g12_12_196_2_n4] [^g12_12_196_2_n5]
+
+[^g12_12_196_2_n1]: This verse is a triplet. The commentator explains that Vedanta in the second line means Sankhya. I think, this is said because of the agreement between the Vedanta and the Sankhya in this respect notwithstanding their difference in other respects. The object of the verse is to say that according to the Sankhya, there is no necessity for silent recitation of mantras. Mental meditation, without the utterance of particular words, may lead to Brahma.
+
+[^g12_12_196_2_n2]: Both declare, as the commentator explains, that as long as one does not succeed in beholding one's Soul, one may silently recite the Pranava or the original word Om. When, however, one succeeds in beholding one's Soul, then may one give up such recitation.
+
+[^g12_12_196_2_n3]: There are two paths which one in this world may follow. One is called Pravritti dharma and the other Nrivritti dharma. The first is a course of actions; the second of abstention from actions. The attributes indicated in 10 and 11 belong to the first course or path. They are, therefore, called Pravartaka yajna or Sacrifice having its origin in Pravritti or action.
+
+[^g12_12_196_2_n4]: i.e., he should first cleanse his heart by observing the virtues above enumerated.
+
+[^g12_12_196_2_n5]: Samadhi is that meditation in which the senses having been all withdrawn into the mind, the mind, as explained previously, is made to dwell on Brahma alone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

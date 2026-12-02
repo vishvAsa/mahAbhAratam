@@ -40,6 +40,11 @@ title = "24 अव्यक्तं व्यक्ितमापन्नम�
 
 7.24 Ignorant people do not know My higher nature, immutable and unsurpassed. They do not know that it is I, who is worshipped through all rites, who is the Lord of all, and whose nature is beyond speech and mind, that has incarnated as the son of Vasudeva, without abandoning My divine nature, out of My supreme compassion and parental love for those who resort to Me and in order that I may be the refuge of all. They consider Me as only a worldly prince who was not manifest before and who has now become manifest by Karma and has secured a special form. Therefore, they do not resort to Me, nor do they worship Me. Why is He not manifest (to them); Sri Krsna says:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The unwise, ignorant of My superior, infinite and exalted nature, take Me as though one, unmanifest, became manifest.
+</details>
 </details>
 
 </div>
@@ -124,6 +129,7 @@ reason for their ignorance; This is being stated:
 तनुमाश्रितम् इति।
 </details>
 
+
 <details><summary>रामरायः - २४</summary>
 
 अव्यक्तमिति। नन्वनन्तफलाय किमिति सर्वे परमात्मानमेव न प्रतिपद्यन्त इत्याक्षेपसङ्गतिं पूर्वोत्तरश्लोकयोर्दर्शयति— किन्निमित्तमिति। केन निमित्तेनेत्यर्थः। अबुद्धयः ममाव्ययमनुत्तमं परं भावमजानन्तः सन्तः मामव्यक्तं व्यक्तिमापन्नं मन्यन्ते। व्यक्तमिति भावे क्तः। व्यक्तिः प्रकाश इति यावत्। तन्न विद्यते यस्य तमव्यक्तम् ; प्रकाशोऽत्र ज्ञानम् ; तथा चाव्यक्तमज्ञातमिति फलितार्थः। व्यक्तिमापन्नं व्यक्तं, ज्ञातमिति यावत्। मन्यन्ते सम्भावयन्ति, उत्प्रेक्षन्त इति यावत्। [^१_३९६]नित्यप्रसिद्धं सदाऽप्यपरोक्ष- मात्मत्वादिति भावः। परम् उत्कृष्टं भावं स्वरूपम् , सच्चिदानन्दात्मकं रूपमित्यर्थः। व्ययो नाशो, विकार इति वा। न विद्यते उत्तमो यस्मात् तम् अनुत्तमम्। मदीयं ममेदम् , [^२_३९६]‘वृद्धाच्छः’। राहोः शिर इतिवद् भेदनिर्देश औपचारिकः, ईश्वरस्यैव सच्चिदानन्दरूपत्वेन सच्चिदानन्दानामीश्वरीयत्वायोगात्। अत एव हि— ‘आनन्दो विषयानुभवो नित्यत्वं चेति सन्ति तद्धर्माः अपृथक्त्वेऽपि चैतन्यात् पृथगिवावभासन्ते’ इति प्रोक्तमार्यैः[^३_३९६]। विषयानुभवः चैतन्यम् , नित्यत्वं सत्तेति विवेकः। 
@@ -198,6 +204,24 @@ reason for their ignorance; This is being stated:
 
 तदेवम् अज्ञानसिद्धो द्वैतव्यवहारो मुमुक्षुभिर्नादरणीयः, द्वैतस्य भयहेतुत्वात् ‘द्वितीयाद्वै भयं भवती’ति श्रुतेः। अतश्चाभय- कामेनाद्वैतभाष्यमेव श्रोतव्यम् , तदर्थश्च मन्तव्यः, निदिध्यासितव्यः, ब्रह्मभूतत्वात् तदर्थस्य॥२४॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The foolish regard Me as the unmanifested coming into manifestation, knowing not My higher, immutable, unsurpassed nature.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अव्यक्कमिति । अबुद्धय आत्मानात्मस्वरूपविवेचनतत्त्वत्त्वाध्यवसाया-  
+क्ष्मा बुद्धिम̍त्प्रसादजा येषां नास्ति ते स्वल्पबुद्धयो मूढाः पण्डिता अपि सद्सद्विवेकशून्याः सन्तो ममात्मनोऽव्ययमव्यक्तादिस्थूलपर्यन्तस्य सर्वस्यापि दृश्यस्य नाशे सत्यपि स्वयं नाशरहितमतएवानुत्तमं ऽसा काष्ठा सा परा गतिःऽ इति श्रवणादुत्तमोत्तमं सर्वतः परिपूर्ण परं चेतनत्वेन सर्वप्रकाशकत्वेन सर्वाधारत्वेन सर्वद्रष्टृत्वेन च बुद्ध्यादेर्विलक्षणं भिन्नं च भावं परमं तत्त्वमजानन्तो भूत्वा, अव्यक्तं न व्यज्यते केनापि प्रमाणेनेत्यव्यक्तः । यद्वा व्यज्यत इति व्यक्तो विकारो देहेन्द्रियादिंस्तद्गन्धरहितत्वादव्यक्तस्तं मामात्मानमहमर्थं व्यक्तिमापन्नं व्यक्तिर्देहस्तदात्मना स्थितं मन्यन्ते । ऽत्वामात्मानं परं मत्वा परमात्मानमेव च । आत्मा पुनर्बहिर्मृग्य अहोऽज्ञजनताज्ञता ॥ ऽ इत्युक्तरीत्या मयि च देहं देहे च मामध्यस्यैकीकृत्य देह एवाहमिति देहमेवात्मानं पश्यन्तीत्यर्थः । एवमनात्मानमेवात्मानं पश्यतां कुतो ज्ञानं कुतो मुक्तिरिति सिद्धम् ।  
+सर्वास्ववस्थासु सर्वप्रकाशकतया प्रतीयमानं परिपूर्णं प्रत्यक्षमात्मतत्त्वं कथं न विजानात्ययं जन इत्याकाङ्क्षायामाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अव्यक्तमिति । येषां ब्रह्मात्मसंस्था बुद्धिर्न विद्यते ते अबुद्धयो मन्दप्रज्ञाः श्रुत्याचार्यप्रसादलेशशून्यत्वात् ; अव्ययं षड्भावविकारास्पृष्टत्वात् ; अनुत्तमं सर्वोत्कृष्टनिरतिशयानन्दरूपत्वात् ; परमविद्याद्वयतत्कार्यपरत्वेन विभानात् ; अव्यक्तं तूलाविद्याविलसितमनोवाचामगोचरत्वात् । सर्वविकारासहसत्तासामान्यब्रह्मरूपस्य ममेदृशं नित्यशुद्धबुद्धपरमानन्दस्वरूपत्वेन प्रसिद्धं निष्कलं भावं भक्तबृन्दस्वपदप्राप्त्युपायभूताप्राकृतदिव्यमङ्गलविग्रहं सकलं भावमप्यजानन्तः सन्तो ऽविद्याद्वयतत्कार्यजातपाञ्चभौतिकीं व्यक्तिं मूर्तिं मां मन्यन्ते । तद्दोषेणैव मामनादृत्य क्षुद्रदेवतौपासनमेव कुर्वन्तीत्यर्थः ।  
+एवंभावारूढानां स्वाज्ञाने हेतुमाह—
+</details>
 </details>
 
 </div>
@@ -231,6 +255,13 @@ reason for their ignorance; This is being stated:
 एव परम्। कुतोऽयमर्थः समाख्यानादित्याह **तथे**ति। यद्यप्ययमर्थःत्रिभिः
 7।13 इत्यत्रोक्तस्तथापि प्रसङ्गात् पुनरुक्त इत्यदोषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Me, the unmanifest, the senseless regard as one that has become manifest, not perceiving My entirely different nature, unchanged and unsurpassed.
+
+Those who think Me, the unmanifest Lord, to be one with the manifest and finite soul, those are the people who being of poor understanding are incapable of perceiving My supreme nature; they are fit to fall into the hell of darkness.
+</details>
 </details>
 
 </div>
@@ -246,6 +277,51 @@ reason for their ignorance; This is being stated:
 <details><summary>शङ्करनारायणः</summary>
 
 7.24 Avyaktam etc. Becuase of their poor intellect, these \[worshippers of other deities\] do not at all recognise the unmanifest and ultimately true nature of Mine. On the contrary, they conceive Me merely as one, possessing only a manifest form with a particular knowledge and a particular innage nature, all suitable to their own desires. \[They think\] not otherwise. That is why, no name or form \[of a deity\] is insisted upon \[by the Lord\]. However, this is the established view \[of the teachers of the school\] in this regard : If a person holds fast to a specific form of a deity in order to get rid of desires, that \[itself\] results in his becoming pure and emancipated. If the case is reversed, \[the result\] would be a contrary one.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इह यथाप्रतिपादितप्रकारेण  
+नानाजीवभूतमत्प्रकृत्यात्मकाः पुरुषा  
+मदिच्छोद्भावितकार्यकारणभावया गुणात्मिकया प्रकृत्या स्वया  
+तत्तत्पुरुषभेदेन प्रतिनियतकार्यकारणात्मना प्रत्येकं  
+स्वत्वमापन्नया नियताः प्रविभक्तशरीरेन्द्रियविषयाद्यात्मकतया  
+परस्परभेदेन नियन्त्रिताः सन्तः सुखाद्यात्मकं प्राकृतं  
+रूपमेव आत्मत्वेन प्रतिपन्नाः, अत एव स्वत्वापन्नतत्तत्प्रकृत्युचितैः  
+तैस्तैः क्रियाफलतया प्राप्यत्वेन काम्यमानैः कामैः  
+भोगैस्तत्तल्लोकान्तरभोग्यैः हृतज्ञानाः  
+मुषितपरमार्थलक्षणैकतत्त्वविषयबोधाः सन्तः अन्यदेवताः अन्या  
+आत्मलक्षणपरमदैवतव्यतिरिक्तहरिहरहिरण्यगर्भादित्यप्रभृतीस्तत्-  
+तत्स्वाभिमतनानाफलदायित्वश्रुतप्रभावाः परस्परभिन्नात्मतया  
+अवगम्यमानाः प्रपद्यन्ते भजन्ते । कथम् । तं तं  
+तत्तद्दर्शनप्रसिद्धं नियमम् इतिकर्तव्यताविशेषरूपां व्यवस्थां  
+आस्थाय आश्रित्य अवलम्ब्य । इत्थंस्थिते यो यः क्ष्त्रज्ञः  
+फलाभिलाषानु(गु)ण्येन यां यां
+
+प्. १७१) चतुर्भुजत्रिनेत्रत्वादिविभक्तविशेषां तनुंमूर्तिं भक्तः  
+समाश्रितः सन् श्रद्धया तावन्मात्रफलदायिभिन्नदेवताविषयया  
+तत्तत्फलप्राप्तये अर्चितुं पूजयितुं वाञ्छति, तस्य तस्य तामेव  
+तावन्मात्रफलदायिभिन्नदेवताविषयां, न अन्यां  
+परामेकतत्त्वविषयां अचलां तद्विषयत्वेन स्थितां अहं ददामि ।  
+मत्त एव सात्त्विकादिसर्वभावोद्भवस्य प्राक्प्रतिपादितत्वात् स तया  
+मद्दत्तया श्रद्धया युक्तस्तस्य तत्तदाकृतेर्देवताविशेषस्य  
+आराधनं प्रसाधनं ईहते मनोवाक्कायैश्चेष्टते । ततश्च  
+देवताविशेषादाराधितात् सतः पूर्वोक्तोपपत्त्या मयैव एकेन  
+पारमार्थिकेन कर्त्रा विहितान् विसृष्टान् हितान् अनुकूलान् कामान्  
+भोगान् लभते । किन्तु मामेकमीश्वरं सर्वमनोरथप्रदं  
+सम्यग्ज्ञानाभावादजानतामत एव अल्पप्रज्ञानां तेषां  
+परिमितं भोगलक्षणं फलमन्तवत् अनित्यं भवति । ते हि  
+अज्ञानमोहिताः सन्तः आत्मानं देवतां फलं च नानात्वेन  
+प्रतिपद्यन्ते । ततश्च ये देवान् नानात्वेन प्रतिपन्नान्  
+यज्ञादिभिरन्तवद्भिः क्रियाविशेपैर्यजन्ते प्रीणयन्ति, ते देवान् यान्ति  
+तत्तद्देवताधिकरणभूतं तं तं देवलोकं गच्छन्ति । ये तु मां  
+यथोक्तस्वरूपमेकं तत्त्वं यथाप्रतिपादितेन क्रमेण मदिच्छयैव  
+प्रेर्यमाणाः सन्तः क्रमेण ज्ञानित्वदशाधिरोहपर्यन्तेन भक्ताः  
+समाश्रिताः, ते माम् एव परमं कारणं यान्ति अहमित्यभेदेन  
+समापद्यन्ते ॥ २३ ॥
+
+(अव्यक्तं व्यक्तिमापन्नं मन्यन्ते मामबुद्धयः ।  
+परं भावमजानन्तो ममाव्ययमनुत्तमम् ॥ २४ ॥ )
 </details>
 </details>
 
@@ -334,6 +410,16 @@ knowing not My higher, immutable and most excellent nature.
 come to; मन्यन्ते think; माम् Me; अबुद्धयः the foolish; परम् the highest; भावम् nature; अजानन्तः not knowing; मम My; अव्ययम् immutable;
 अनुत्तमम् most excellent.Commentary The ignorant take Lord Krishna as a common mortal. They think that He has taken a body like ordinary human beings from the unmanifested state on account of the force of Karma of the previous birth. They have no knowledge of His higher; imperishable and selfluminous nature as the Highest Self. They think that He has just now come into manifestation; though He is selfexistent; eternal;
 beginningless; endless; birthless; deathless; changeless; infinite and unmanifest.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Not knowing My immutable, unsurpassed, supreme nature, the ignorant regard Me, the unmanifest, as coming into being.
+</details>
+
+<details><summary>Telang</summary>
+
+The undiscerning ones, not knowing my transcendent and inexhaustible essence, than which there is nothing higher, think me, who am unperceived, to have become perceptible.
 </details>
 </details>
 

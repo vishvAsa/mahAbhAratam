@@ -30,6 +30,11 @@ title_full = "045 गुण-दोषोंके लक्षणोंका �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanat-sujata said, 'Sorrow, anger, covetousness, lust, ignorance, laziness, malice, self-importance, continuous desire of gain, affection, jealousy and evil speech,--these twelve, O monarch, are grave faults that are destructive of men's lives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोकः क्रोधश्च लोभश्च कामो मानः परासुता।  
@@ -62,6 +67,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Each of these, O monarch, wait for opportunities to seize mankind. Afflicted by them, men lose their senses and commit sinful acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -96,6 +106,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that is covetous, he that is fierce, he that is harsh of speech, he that is garrulous, he that is given to nursing anger, he that is boastful,--these six of wicked disposition, on obtaining wealth, cannot treat others with courtesy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +147,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that regardeth sensual gratification as the end of life, he that is self-conceited, he that boasteth having made a gift, he that never spendeth, he that is weak in mind, he that is given to self-admiration, and he that hateth his own wife,--these seven are counted as wicked men of sinful habits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्भोगसंविद् विषमोऽतिमानी  
@@ -167,6 +187,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Righteousness, truth, asceticism, self-restraint, contentment, modesty, renunciation, love of others, gift, acquaintance with the scriptures, patience, and forgiveness,--these twelve are the practices of a Brahmana. He that doth not fall off from these twelve, may sway the entire earth. He that is endued with three, or two, or even one, of these, doth never regard anything as his own to the exclusion of others. Self-restraint, renunciation, and knowledge,--in these reside emancipation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मश्च सत्यं च तपो दमश्च  
@@ -195,6 +220,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These are the attributes of Brahmanas endued with wisdom and regarding Brahman as the highest of all objects of attainment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +259,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+True or false, it is not laudable for a Brahmana to speak ill of others; they that do this have hell for their abode. Mada hath eighteen faults which have not yet been enumerated by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमस्त्यागोऽथाप्रमाद इत्येतेष्वमृतं स्थितम् ।  
@@ -253,6 +288,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are ill-will towards others, throwing obstacles in the way of virtuous acts, detraction, falsehood in speech, lust, anger, dependence, speaking ill of others, finding out the faults of others for report, waste of wealth, quarrel, insolence, cruelty to living creatures, malice, ignorance, disregard of those that are worthy of regard, loss of the senses of right and wrong, and always seeking to injure others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +356,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A wise man, therefore, should not give way to mada, for the accompaniments of mada are censurable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामक्रोधौ पारतन्त्र्यं परिवादोऽथ पैशुनम्।  
@@ -340,6 +385,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Friendship is said to possess six indications; firstly, friends delight in the prosperity of friends, and secondly, are distressed at their adversity. If any one asketh for anything which is dear to his heart, but which should not be asked for, a true friend surely giveth away even that. Fourthly, a true friend who is of a righteous disposition, when asked, can give away his very prosperity, his beloved sons, and even his own wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +456,13 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fifthly, a friend should not dwell in the house of a friend, on whom he may have bestowed everything, but should enjoy what he earneth himself. Sixthly, a friend stoppeth not to sacrifice his own good (for his friend).
+
+The man of wealth who seeketh to acquire those good qualities, and who becometh charitable and righteous restraineth his five senses from their respective objects. Such restraint of the senses is asceticism.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यक्तद्रव्यः संवसेन्नेह कामाद्  
@@ -461,6 +518,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When it groweth in degree, it is capable of winning regions of bliss hereafter (unlike Knowledge which leadeth to success even here). They that have fallen off from patience (and are incapable, therefore, of attaining to Knowledge) acquire such asceticism in consequence of the purpose they entertain, viz., the attainment of bliss in the high regions hereafter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +586,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of his ability to grasp that Truth (Brahman) from which sacrifices flow, the Yogin is capable of performing sacrifices by the mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संकल्पसिद्धं पुरुषमसंकल्पोऽधितिष्ठति ।  
@@ -556,6 +623,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Another performeth sacrifices by Words (Yapa) and another by Work. Truth (Brahman) resides in him who knoweth Brahman as vested with attributes. It dwelleth more completely in him who knoweth Brahman as divested of attributes. Listen now to something else from me. This high and celebrated philosophy should be taught (to disciples). All other systems are only a farrago of words. The whole of this (universe) is established in this Yoga-philosophy. They that are acquainted with it are not subjected to death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +664,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, one cannot, by Work, however well-accomplished, attain to Truth (Brahman). The man that is destitute of knowledge even if he poureth homa libations or performeth sacrifices, can never, by Work, O king, attain to immortality (emancipation).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कर्मणा सुकृतेनैव राजन्  
@@ -618,6 +695,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nor doth he enjoy great happiness at the end. Restraining all the external senses and alone, one should seek Brahman. Giving up Work, one should not exert mentally. One should also (while thus engaged) avoid experiencing joy at praise or anger at blame.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -649,6 +731,11 @@ _सनत्सुजातजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Kshatriya, by conducting himself in this way according to the successive steps indicated in the Vedas, one may, even here, attain to Brahman. This, O learned one, is all that I tell thee.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

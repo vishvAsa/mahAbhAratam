@@ -166,6 +166,11 @@ _संजय कहते हैं—_ प्रभो! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Hearing these words of Arjuna, the mighty car-warriors present there said not a single word, O monarch, agreeable or disagreeable, unto Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवर्तितेषु सैन्येषु द्रोणपुत्रेण संयुगे।  
@@ -197,6 +202,11 @@ _धृतराष्ट्रने पूछा—_ संजय! अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mighty-armed Bhimasena, filled with wrath, O bull of Bharata's race, reproaching Kunti's son, Arjuna, said these words, 'Thou preachest truths of morality like an anchorite living in the woods or a Brahmana of rigid vows and senses under complete control.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +259,11 @@ _युधिष्ठिर बोले—_ धनंजय! पूर्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A person is called a Kshatriya because he rescues others from wounds and injuries. Being such, he must save himself from wounds and injuries. Showing forgiveness towards the three that are good (viz., the gods, the Brahmanas, and preceptor), a Kshatriya, by doing his duties, soon wins the earth as also piety and fame and prosperity. Thou, O perpetuator of thy race, art endued with every attribute of a Kshatriya. It does not, therefore, look well for thee to speak like an ignorant wight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिद् भ्रान्तै रथैस्तूर्णं निहतैः पार्ष्णियन्तृभिः।  
@@ -276,6 +291,11 @@ _युधिष्ठिर बोले—_ धनंजय! पूर्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Kunti, thy prowess is like that of Sakra himself, the lord of Sachi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +330,11 @@ _युधिष्ठिर बोले—_ धनंजय! पूर्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou dost not transgress the bounds of morality like the ocean that never transgresses its continents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +415,11 @@ _युधिष्ठिर बोले—_ धनंजय! पूर्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is there that would not worship thee, seeing that thou seekest virtue, having abandoned the wrath cherished by thee for thirteen years? By good luck, O sire, thy heart today followeth in the wake of virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रान् पितॄन् सखीन् भ्रातॄन् समारोप्य दृढक्षतान् ॥ १८ ॥  
@@ -415,6 +445,11 @@ _युधिष्ठिर बोले—_ धनंजय! पूर्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of unfading glory, by good luck, thy understanding inclineth towards compassion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +503,11 @@ _युधिष्ठिर बोले—_ धनंजय! पूर्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though, however, thou art inclined to adopt the path of virtue, thy kingdom was snatched from thee most unrighteously.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते शब्दा भृशं तीव्राः प्रवृत्ताः कुरुसागरे ॥ २१ ॥  
@@ -519,6 +559,11 @@ _युधिष्ठिर बोले—_ धनंजय! पूर्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dragging the wife Draupadi to the assembly, thy foes insulted her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -786,6 +831,11 @@ _अर्जुनने कहा—_ राजन्! जिसके वि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Clad in barks of trees and skins of animals, all of us were exiled to the woods, and though we were undeserving of that plight, our foes nevertheless compelled us to endure it for thirteen years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1150,6 +1200,11 @@ _अर्जुनने कहा—_ राजन्! जिसके वि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sinless one, thou hast forgiven all these circumstances, every one of which demands the exhibition of wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

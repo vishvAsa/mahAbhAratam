@@ -40,6 +40,11 @@ title = "15 अनुद्वेगकरं वाक्यम्"
 
 17.15 Verbal austerity consists in using words that do not hurt others, are true, are pleasing and are beneficial. It also involves studying scriptural texts.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is called Oral Austerity, which consists in inoffensive truthful speech sweet and soft, and the reading of the Sacred Writ.'
+</details>
 </details>
 
 </div>
@@ -147,6 +152,7 @@ tapah, austerity; vanmayam, of speech.
 एवकारः प्राक् विशेषणसमुच्चयावधारणे व्याख्यातः।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 अनुद्वेगेति। अनुद्वेगकरं सत्यं प्रियहितं च यद्वाक् यं तत् , स्वाध्यायाभ्यसनं चैव वाङ्मयं तप इत्युच्यते। प्रियं च तद्धितं च प्रियहितम्। दृष्टार्थं प्रियम् , अदृष्टार्थं हितम्। यद्धीहैव सुखं जनयति तत् प्रियमिष्टम् , यत्तु नरकादिदुःखं निवारयति तद्धितम् अमुत्रोपकारकम्। प्रियहितं चेति चकारस्यार्थमाह— अविशेषेणेति। अनुद्वेगकरत्वसत्यत्वप्रियत्वहितत्वाख्यधर्मचतुष्टयस्याविशेषेण समुच्चयार्थश्चकारः। नामीषामन्यतमस्य न्यूनाधिकभावः। किन्तु चतुरोऽप्यमी धर्माः साम्येन वर्तितव्या वाक् य इति\[चत्वारोऽप्यमी धर्माः साम्येन वर्तेरन् वाक् य इति \] बोधनार्थश्चकार इत्यर्थः। तेन च यत्र वाक् ये चत्वारस्ते धर्माः सन्ति, तदेव वाचिकं तपः। यत्र तु तेषां मध्ये त्रयो द्वौ वा एको वा धर्मोऽस्ति, तद्वाक् यं नैव तप इति सिध्यति। इदमेवाह— परेति। परप्रत्ययार्थं परविश्वासार्थं परेषां ज्ञानार्थमिति वा। अनुद्वेगकरस्य वाक् यस्य विहीनस्य सतो वाङ्मयतपस्त्वं नेत्यन्वयः। इतरेषामिति। अनुद्वेगकरप्रियहितानामिति, अन्यत्र अनुद्वेगकरसत्यहितानामिति, अपरत्र अनुद्वेगकरसत्यप्रियाणामिति चार्थः।  
@@ -154,6 +160,22 @@ tapah, austerity; vanmayam, of speech.
 [[८३२]]
 
 वाङ्मयमित्यस्याकाङ्क्षामाह— किंपुनस्तत्तप इति। वाङ्मयं वाग्विकारः, वाक्साध्यमिति यावत्। अस्मिन् तपसि वागेव प्रधाना, अन्तःकरणादयस्त्वप्रधानाः। अत उक्तम्— वाङ्मयमिति। न ह्यत्र देवपूजादाविव शरीरव्यापारः कश्चिदस्ति, किन्तु वाग्व्यापार एव। जिह्वादयस्तु वाचोऽधिष्ठानभूता एवेति बोध्यम्। अनुद्वेगकरत्वादिधर्मचतुष्टययुक्तं वाक् यमेव किञ्चिदुदाहरति— यथा शान्त इति। हे वत्स! शान्तो भव, कामादिविकारशून्यचित्तो भव। सति चित्तविक्षेपे स्वाध्याययोगाभ्यसना\[योगा\]दिति भावः। स्वाध्यायं, योगं कर्मयोगं चानुतिष्ठ। यथैतदुभयं करोषि तथा तव श्रेयो भविष्यति इति स्वाध्यायाभ्यसनस्यापि श्रेयोहेतुत्वप्रतिपादनात् स्वाध्यायाभ्य- सनमपि वाङ्मयं तप इत्युच्यते। कीदृशम्? अत आह—यथाविधीति। विधिमनतिक्रम्येत्यर्थः। स्नानसन्ध्यागुरुध्यानादयः स्वाध्यायस्य विधयः। स्वाध्यायो वेदः। स च यस्य शाखिनो यो विहितः स एव। तेन स्वशाखां परित्यज्यान्यशाखां योऽभ्यस्यति स शाखारण्डः सर्वकर्मबहिष्कृत एवेति न परशाखाध्ययनं वाङ्मयं तप इत्युच्यते। इदमेव सूचयितुं स्वाध्याय इत्युक्तम्। अधीयत इत्यध्यायो वेदः। स्वः स्वीयश्चासावध्यायः, स्वस्याध्याय इति वा स्वाध्याय इति व्युत्पत्तेः। एवं स्वाध्यायस्य वाङ्मयतपस्त्वादेव ‘स्वाध्यायोऽध्येतव्यः’ इति विधिर्दृश्यते। न हि निष्फलः कोऽपि विधिः सर्वज्ञेनेश्वरेण विधीयते। तथा सत्यनर्थकत्वेनेश्वरस्याप्रमाणत्वप्रसङ्गात्॥१५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The speech which causes no excitement and is true, as also pleasant and beneficial, and also the practice of sacred recitation, are said to form the austerity of speech.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अनुद्वेगेति । अनुद्वेगकरं अपरुषं सत्यं यथार्थभाषणं प्रियं मनःश्रवणानन्दकरं हितं पुरुषार्थकारि वाक्यम् । अनुद्वेगकरं च सत्यं हितं प्रियं चेति वाक्यचतुर्विधविशेषणसमुच्चयार्थश्चकारः । अनुद्वेगकरत्वसत्यत्वप्रियत्वहितत्वविशेषणचतुष्टयविशिष्टस्यैव वाक्यस्योच्चारितत्वे वाङ्मयतपस्त्वं सिध्यति । यथा उदात्तादिस्वरचतुष्टयानुवृत्तस्यैव वेदस्य वेदत्वं नान्यथा तद्वत्तन्नैवैकेन द्वाभ्यां वा त्रिभिर्वा विशेषणैर्वियुक्तस्योच्चारणेन तपस्त्वं संभवति । अतो मुमुक्षुर्विशेषणचतुष्टयविशिष्टमेव वचनं वदेदिति सिद्धम् । ब्रह्मयज्ञस्यापि वाङ्मये तपस्यन्तर्भाव इत्याहस्वाध्यायाभ्यसनं चेति । प्राङ्मुखत्वपवित्रपाणित्वादिनियमविशिष्टं स्वाध्यायस्याभ्यसनमावृत्तिरपि तप एवेत्यर्थः । वाङ्मयं तदपि वाचा निर्वर्त्यमानत्वाद्वाङ्मयं तप उच्यते । चकारात् स्तोत्रपाठादिरपि वाङ्मयं तप एव भवतीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अनुद्वेगेति । प्राणिमात्रस्याप्युद्वेगं भयं न करोतीत्यनुद्वेगकरं वाक्यं यत् तत् ; किंविशेषणविशिष्टम् ? सत्यं यथाभूतार्थभाषणं प्रियं दृष्टार्थाविरोधि हितं चादृष्टार्थाविरोधि । अनुद्वेगादिभिश्चतुर्भिर्विशेषणैर्वाक्यं विशिष्यते । चकारः चतुर्विशेषणसमुच्चयार्थः । परप्रत्ययार्थप्रयुक्तानुद्वेगकरवाक्यस्यानृतोक्तित्ववारणार्थं सत्यपदम्, दृष्टदोषनिवारणाय प्रियपदम्, अदृष्टदोषनिवारणाय हितपदम्, एतद्विशेषणविशिष्टं वाक्यं प्राङ्मुखत्वपवित्रपाणित्वादिविधिमनतिक्रम्य स्वाध्याय ऋगादिः, तस्यावर्तनमभ्यसनं चैव वागिन्द्रियनिर्वर्त्यत्वात् वाङ्मयं तप उच्यते ।  
+मानसं तपो विशिनष्टि--
 </details>
 </details>
 
@@ -170,6 +192,11 @@ tapah, austerity; vanmayam, of speech.
 <details><summary>जयतीर्थः</summary>
 
 ॥17.15॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Words that give no cause for agitation to another, harmless, truthful, pleasant and beneficial, the constant study of the Vedas, constitute what is called the Tapas in speech.
 </details>
 </details>
 
@@ -264,6 +291,16 @@ patience and perseverance.It is said in Manu Smritiसत्यं ब्रू�
   
 प्रियं च नानृतं ब्रूयात् एष धर्मः सनातनः।। One should speak what is true one should speak what is pleasant. One should not speak what is true if it is not pleasant nor what is pleasant if it is false. This is the ancient Dharma.Excitement Pain to living beings.Speech; to be an austerity; must form an invariable combination of all the four attributes mentioned in this verse; viz.; nonexciting or nonpainful;
 truthful; pleasant and beneficial if it is wanting in one or the other of these attributes; it cannot form the austerity of speech. Speech may be pleasant but it it is lacking in the other three attributes; it will no longer be an austerity of speech.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Speech that causes no worry and is also truthful, agreeable and beneficial, as also study of the Vedas, are said to be verbal austerity.
+</details>
+
+<details><summary>Telang</summary>
+
+The speech which causes no sorrow, which is true, agreeable, and beneficial, and the study of the Vedas, (this) is called the penance vocal.
 </details>
 </details>
 

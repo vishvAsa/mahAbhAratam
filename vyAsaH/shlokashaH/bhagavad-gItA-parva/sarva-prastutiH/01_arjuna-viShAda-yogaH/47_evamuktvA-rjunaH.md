@@ -44,6 +44,11 @@ title = "47 एवमुक्त्वाऽर्जुनः"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+So saying, did Arjuna, agitated with grief, let go his arrowed-bow, and sat down in his car between the two armies."
+</details>
 </details>
 
 </div>
@@ -80,6 +85,7 @@ starts from 2.10.
 विरचितायां गीताभाष्योत्कर्षदीपिकायां प्रथमोऽध्यायः॥1॥
 </details>
 
+
 <details><summary>रामरायः - ४७</summary>
 
 एवमिति। अर्जुनः संख्ये युद्धे एवमुक्त्वा सशरं चापं विसृज्य शोकसंविग्नमानसः शोकव्याकुलचित्तः सन् रथोपस्थे रथमध्ये उपाविशत् तस्थौ॥४७॥
@@ -87,6 +93,7 @@ starts from 2.10.
 \[इतीति।\] इतिशब्दः समाप्तौ। श्रीयुक्तो भगवान् श्रीभगवान्। यद्यपि भगान्तःपातिनी श्रीः, तथापि तस्याः पुनरुक्तिः श्रियः प्राधान्यद्योतनाय। [^१_२७]श्रीभगवता गीता उक्ताः श्रीभगवद्गीताः। [^२_२७]श्रीयुक्ता भगवद्गीता इति वा । तासूपनिषत्सु इति ‘सिंहो माणवकः’ इतिवद् गौणप्रयोगः। [^३_२७]संसारशिथिलीकरणादिगुणसादृश्याद् गीतानामुपनिषत्त्वमौपचारिकम्। [^४_२७]यद्वा उपनिषच्छब्दो ब्रह्मात्मैक् य- विद्यापरः। तद्योगाद् यथोपनिषदामुपनिषत्त्वव्यवहारः, एवं गीतानामपीति। अत्र च पक्षे उपनिषच्छब्दो योगरूड्या वेदान्तपरः[^५_२७] , योगेन तु गीतापर इति बोध्यम्। एतावता अत्र ‘उपनिषत्सु’ इत्यस्य उपनिषद्विद्याप्रतिपादिकासु इति निष्कृष्टार्थः सिद्धः। [^६_२७]अथवा ‘उपनिषत्सु’ इत्यस्य लक्षणया उपनिषदपरपर्यायवेदान्तार्थप्रतिपादिकासु इत्यर्थो वाच्यः। उपनिषत्त्वमेव स्फुटयितुमाह— ब्रह्मविद्यायामिति । ब्रह्मज्ञानप्रदास्वित्यर्थः। योगशास्त्र इति । कर्मज्ञानयोगद्वयं यस्मादिदं शास्ति तस्मादुच्यते योगशास्त्रमिति। श्रीकृष्णार्जुनयोः संवाद उक्तिप्रत्युक्तिरूपो यस्मिन् तस्मिन् । षष्ठीतत्पुरुषो वा। अर्जुनविषादयोगः अर्जुनविषादसङ्गतिः, ‘योगः सन्नहनोपायध्यानसङ्गतियुक्तिषु’ इति कोशात्। अस्मिन्नध्यायेऽर्जुनविषादस्य सङ्गतत्वादस्येदं नाम। यद्यप्यशोच्यानित्यारब्धस्यैव ग्रन्थस्य योगशास्त्रमिति व्यवहारस्तथापि योगशास्त्रोपोद्घातत्वादस्याध्यायस्य योगशास्त्रान्तःपातित्वमिति बोध्यम्। अनेन च विषाद- योगाध्यायेन संसारे दृष्टदोषस्य जातविषादस्य योगशास्त्रे प्रवृत्तिः स्यादिति विषयेषु दोषदृष्टिस्तावत् कार्या मुमुक्षुणेति शास्यते। अत एवास्याप्यध्यायस्य योगशास्त्रत्वम्। 
 
 ॥इति श्रीबेल्लङ्कोण्डोपनामकरामकविकृते श्रीभगवद्गीताभाष्यार्कप्रकाशे प्रथमोऽध्यायः॥१॥
+
 
 [^१_२७]: श्रीभगवद्गीतासु इति पाठमवलम्ब्य व्याचष्टे— श्रीभगवता इत्यादि। श्रीमद्भगवद्गीतासु इति पाठोऽपि अनयैव रीत्या व्याख्येयः। 
 
@@ -101,6 +108,25 @@ starts from 2.10.
 [^६_२७]: रूढिपूर्वक- लक्षणाया योगापेक्षया प्राबल्यमभिप्रेत्याह— अथवेति। 
 
 [[२७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having said thus, Arjuna, sorrow-stricken in mind, cast aside his bow and arrows in the midst of the battle and sat down in the chariot.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एवमिति । अर्जुनः संख्ये सत्येवं ऽधार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत्ऽइत्येवंप्रकारकं वचनमुक्त्वा शोकसंविग्नमानसः स्वजनविनाशं निमित्तीकृत्य समुत्पन्नेन शोकेन संविग्नं मानसं यस्य स तथोक्तः सन्सशरं चापं विसृज्य । नाहं योद्धुं शक्ष्यामीति रथोपस्थे रथस्योपर्य्युपाविशत् । उपविष्टवानित्यर्थः । एतेन सदसद्विवेकवतः परमार्थोपेक्षिणो मुमुक्षोरनित्यात्स्वर्गादिसुखादसतः सकाशाद्विरज्य तत्साधनं सर्वं संन्यस्तव्यमिति सूचितं भवति । तथाच श्रुतिः—ऽपरीक्ष्य लोकान्कर्मचितान्ब्राह्मणो निर्वेदमायात्ऽ इति, ऽयदहरेव विरजेत्तदहरेव प्रव्रजेत्ऽ इति ।  
+इति श्रीपरमहंसपरिव्राजकाचार्य श्रीमदानन्दात्मसरस्वतीशिष्यश्रीशंकरानन्दसरस्वतीकृतौ गीतातत्पर्यबोधिन्यां प्रथमोऽध्यायः ।  
+सदसद्विवेकेन तज्जनिततीव्रवैराग्येण मुमुक्षया च संन्यस्तसर्वकर्मणो मोक्षैककामस्य ब्राह्मणस्य सदसद्विवेकवैराग्यादिसाधनसंपत्सिद्धेर्ब्राह्मणत्वसिद्धेश्च साकल्याय ऽअथातो ब्रह्मजिज्ञासाऽ इति, ऽआत्मा वा अरे द्रष्टव्यः श्रोतव्यःऽ इति, ऽतद्विज्ञानार्थं स गुरुमेवाभिगच्छेत्ऽ इत्यादिश्रुत्युक्तप्रकारेण सद्गुरुं श्रोत्रियं ब्रह्मनिष्ठमुपसद्य ब्रह्मविचारः कर्तव्य इतीममर्थं सूचयितुं सदसद्विवेकिनोऽर्जुनस्य परमार्थोपेक्षिणः ऽशिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम्ऽ इतीश्वरप्रतिपत्तिं तस्मै ईश्वरेण कृतमात्मानात्मज्ञानोपदेशप्रकारं च प्रतिपादयितुं द्वितीयोऽध्याय आरभ्यते । तत्रादौ ऽसोऽहं भगवः शोचामि तं मा भगवाञ्शोकस्य पारं तारयतुऽ इति श्रवणात्संसारदुःखेन शोचन्तं स्वशरणं गतं मुमुक्षुमभयवचनपूर्वकमभिमुखीकृत्य गुरुस्तत्त्वं बोधयेदिति सूचयितुं, तथा शोचन्तमर्जुनं विवेकवचनैर्भगवान्बोधयामासेति वक्तुं धृतराष्ट्रं प्रति संजय उवाच— संजय उवाच ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एवमिति । अशुद्धान्तःकरणत्वादर्जुनो बन्धुवधप्रयुक्तशोकसंविग्नमानसः सन्नेवमुक्तरीत्योक्त्वा संख्ये युद्धभूमौ सशरं गाण्डीवनामकं चापं विसृज्य न योत्स्ये ऽहम् इति ब्रुवन् रथोपस्थे रथमध्ये शस्त्रपरिग्रहाच्छस्त्रसंन्यासमेव श्रेयःसाधनं मत्वा उपाविशत् उपविष्टवान् । इतिशब्दः अध्यायपरिसमाप्त्यर्थः ।  
+इति श्रीमद्भगवद्गीतार्थप्रकाशिकायां प्रथमो ऽध्यायः ।  
+ॐ । अहिंसाशास्त्रमवष्टभ्यार्जुनयुद्धवैमुख्यश्रवणतः स्वपुत्राणां राज्यं ध्रुवं मन्वानं धृतराष्ट्रमालक्ष्य तद्दुराशामुन्मूलयितुं संजय उवाच—
 </details>
 </details>
 
@@ -120,6 +146,11 @@ starts from 2.11.
 ॥1.47॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Sanjaya said:—“Having thus spoken on the battlefield Arjuna sank down on the seat of the chariot, casting away his bow and arrow, his mind perplexed with grief.”
+</details>
 </details>
 
 </div>
@@ -130,6 +161,15 @@ starts from 2.11.
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 ॥1.47॥ No commentary.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+संजय उवाच
+
+एवमुक्त्वार्जुनः संख्ये रथोपस्थ उपाविशत् ॥ ४७ ॥
+
+विसृज्य सशरं चापं शोकसंविग्नमानसः ।
 </details>
 </details>
 
@@ -201,6 +241,17 @@ Arjuna, casting away his bow and arrow, sat down on the seat of the chariot with
 
 1.47 एवम् thus; उक्त्वा having said; अर्जुनः Arjuna; संख्ये in the battle; रथोपस्थे on the seat of the chariot; उपाविशत् sat down; विसृज्य
 having cast away; सशरम् with arrow; चापम् bow; शोकसंविग्नमानसः with a mind distressed with sorrow.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the first discourse entitledThe Yoga of the Despondency of Arjuna.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sanjaya said: Thus speaking, Arjuna sat down on the chariot in (that) battle, casting away (his) bow and arrows, being grief-stricken at heart.
+</details>
+
+<details><summary>Telang</summary>
+
+Sañgaya said:
+Having spoken thus, Arguna cast aside his bow together with the arrows, on the battle-field, and sat down in (his) chariot, with a mind agitated by grief.
 </details>
 </details>
 

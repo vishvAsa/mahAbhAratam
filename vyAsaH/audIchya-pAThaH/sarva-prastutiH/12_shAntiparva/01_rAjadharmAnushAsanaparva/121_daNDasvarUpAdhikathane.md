@@ -29,6 +29,11 @@ title_full = "121 दण्डके स्वरूप, नाम, लक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O grandsire, thou hast now finished thy discourse upon the duties of kings. From what thou hast said it seems that Chastisement occupies a high position and is the lord of everything for everything depends upon Chastisement.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं पितामहेनोक्तो राजधर्मः सनातनः।  
@@ -50,6 +55,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It seems, O puissant one, that Chastisement, which is possessed of great energy and which is present everywhere, is the foremost of all beings among either gods and Rishis and high-souled Pitris and Yakshas and Rakshasas and Pisachas and Sadhyas, or living beings in this world including beasts and birds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -73,6 +83,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast said that the entire universe, mobile and immobile, including gods, Asuras, and men, may be seen to depend upon Chastisement. I now desire, O bull of Bharata's race, to know truly who Chastisement is. Of what kind is he?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +143,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What is his form?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जागर्ति च कथं दण्डः प्रजास्ववहितात्मकः।  
@@ -172,6 +192,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What is his disposition?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +253,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of what is he made?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +334,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whence is his origin?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डे त्रिवर्गः सततं सुप्रणीते प्रवर्तते।  
@@ -328,6 +363,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What are his features? What is his splendour? How does he remain wakeful among living creatures so heedfully?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +402,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who is he that remains eternally wakeful, protecting this universe?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +465,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is he that is known to be the foremost of all things?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भिन्दंश्छिन्दन् रुजन् कृन्तन्‌ दारयन् पाटयंस्तथा।  
@@ -443,6 +493,15 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who, indeed, is that high personage called Chastisement? What is that upon which Chastisement depends? And what is his course?'
+
+"Bhishma said, 'Listen, O descendent of Kuru, who Chastisement is and why he is called also Vyavahara! That upon whom all things depend is called Chastisement. Chastisement is that by which righteousness is kept up. He is sometimes called Vyavahara. In order that the righteousness of a king that is heedfully awake may not suffer extinction (Chastisement has come to be called by that name). It is for this reason that the name Vyavahara becomes applicable to it. In olden days Manu, O king, declared first of all this truth, viz.,--'He who protects all creatures, the loved and the odious equally, by impartially wielding the lord of Chastisement, is said to be the embodiment of righteousness.'--These words that I have said were, O king first, uttered in days of old by Manu. They represent the high words of Brahman. And because these words were spoken first, therefore, they are known as the first words. And since it is by Chastisement that the misappropriation of other people's possessions is stopped, therefore Chastisement has come to be called by the name of Vyavahara. The aggregate of three always rests on well applied Chastisement. Chastisement is a great god. In form he looks like a blazing fire. His complexion is dark like that of the petals of the blue lotus. He is equipt with four teeth, has four arms and eight legs and many eyes. His cars are pointed like shafts and his hair stands upright. He has matted locks and two tongues.
+
+His face has the hue of copper, and he is clad in a lion's skin. That irresistible deity assumes such a fierce shape. Assuming again the form of the sword, the bow, the mace, the dart, the trident, the mallet, the arrow, the thick and short club, the battle-axe, the discus, the noose, the heavy bludgeon, the rapier, the lance, and in fact of every kind of weapon that exists on earth. Chastisement moves in the world. Indeed, Chastisement moves on earth, piercing and cutting and afflicting and lopping off and dividing and striking and slaying and rushing against its victims. These, O Yudhishthira, are some of the names which Chastisement bears, viz., Sword, Sabre, Righteousness, Fury, the Irresistible, the Parent of prosperity, Victory, Punisher, Checker, the Eternal, the Scriptures, Brahmana, Mantra, Avenger, the Foremost of first Legislators, Judge, the Undecaying, God, the individual whose course is irresistible, the Ever-agoing, the First. born, the individual without affections, the Soul of Rudra, the eldest Manu and the great Benefactor Chastisement is the holy Vishnu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +527,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is the puissant Narayana. And because he always assumes a terrible form, therefore he is called Mahapurusha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डो हि भगवान्‌ विष्णुर्दण्डो नारायणः प्रभुः।  
@@ -492,6 +556,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His wife Morality is also known by the names of Brahmana's Daughter, Lakshmi, Vriti, Saraswati, and Mother of the universe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -637,6 +706,15 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Chastisement thus has many forms.
+
+Blessings and curse, pleasure and pain, righteousness and unrighteousness, strength and weakness, fortune and misfortune, merit and demerit, virtue and vice, desire and aversion, season and month, night and day, and hour, heedfulness and heedlessness, joy and anger, peace and self-restraint, destiny and exertion, salvation and condemnation, fear and fearlessness, injury and abstention from injury, penances and sacrifice and rigid abstinence, poison and healthy food, the beginning, the middle, and the end, the result of all murderous acts, insolence, insanity, arrogance, pride, patience, policy, impolicy, powerlessness and power, respect, disrespect, decay and stability, humility, charity, fitness of time and unfitness of time, falsehood, wisdom, truth, belief, disbelief, impotence, trade, profit, loss, success, defeat, fierceness, mildness, death, acquisition and non-acquisition, agreement and disagreement, that which should be done and that which should not be done, strength and weakness, malice and goodwill, righteousness and unrighteousness, shame and shamelessness, modesty, prosperity and adversity, energy, acts, learning, eloquence, keenness of Understanding,--all these, O Yudhishthira, are forms of Chastisement in this world. Hence, Chastisement is exceedingly multiform. If Chastisement had not existed, all creatures would have ground one another. Through fear of Chastisement. O Yudhisthira, living creatures do not slay one another.
+
+The subjects, O king, always protected by Chastisement, enhance the might of their ruler. It is for this that Chastisement is regarded as the foremost refuge of all. Chastisement, O king, quickly sets the world on the path of righteousness. Dependent upon truth, righteousness exists in the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यवस्थापयति क्षिप्रमिमं लोकं नरेश्वर।  
@@ -665,6 +743,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with righteousness, foremost of Brahmanas became attached to the Vedas. From the Vedas the sacrifices flow. Sacrifices gratify the deities. The deities, being gratified, commend the denizens of the earth to Indra. For benefiting the denizens of the earth, Indra gives them food (in the form of rain without which crops and vegetation would fail). The life of all creatures depends upon food. From food creatures derive their support and growth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -700,6 +783,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Chastisement (in the form of the Kshatriya ruler) remains wakeful amongst them. For serving this object, Chastisement assumes the form of a Kshatriya among men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -764,6 +852,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Protecting men, he remains awake, always heedful and never decaying.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलं बहुधनामात्याः प्रज्ञा प्रोक्ता बलानि तु।  
@@ -783,6 +876,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Chastisement has again these other eight names, viz., God, Man, Life, Power, Heart, the Lord of all creatures, the Soul of all things, and the Living creature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -808,6 +906,13 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+God gave both affluence and the rod of chastisement to the king who is possessed of strength (in the form of military forces) and who is a combination of five ingredients.
+
+Nobility of blood, ministers of great wealth, knowledge, the different kinds of forces (such as strength of body, energy of mind, etc.), with the eight objects mentioned below, and the other force (viz., that which depends upon a well-filled treasury), should be sought for the king, O Yudhishthira. Those eight objects are elephants, horses, cars, foot soldiers, boats, impressed labourers (for following the camp and doing other work), increase of population, and cattle (such as sheep, etc.). Of the army equipped in mail and with other accoutrements, car-warriors, elephant-warriors, cavalry, Infantry, officers, and surgeons constitute the limbs. Beggars, principal judges, astrologers, performers of propitiatory and Atharvan rites, treasury, allies, grain, and all other requisites, constitute the body, composed of seven attributes and eight limbs, of a kingdom. Chastisement is another powerful limb of a kingdom. Chastisement (in the form of an army) is the author of a kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवाङ्गस्य युक्तस्य रथिनो हस्तियायिनः।  
@@ -831,6 +936,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+God himself has, with great care, sent Chastisement for the use of the Kshatriya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,6 +982,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This eternal universe is impartial Chastisement's self. There is nothing more worthy of respect by kings than Chastisement by which the ways of Righteousness are pointed out.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्तृप्रत्यय उत्पन्नो व्यवहारस्तथापरः ।  
@@ -912,6 +1027,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Brahman himself, for the protection of the world and for establishing the duties of different individuals, sent down (or created) Chastisement.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तो यश्चापि दण्डोऽसौ भर्तृप्रत्ययलक्षणः।  
@@ -931,6 +1051,13 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is another kind of Vyavahara arising out of the dispute of litigants which also has sprung from Brahman.
+
+Principally characterised by a belief in either of the two parties, that Vyavahara is seen to be productive of good. There is another kind of Vyavahara which has the Veda for its soul. It is also said to have the Veda for its cause. There is, O tiger, among kings, a (third) kind of Vyavahara which is connected with family customs but which is consistent with the scriptures. That Vyavahara which has, as above, been said to be characterised by a belief in either of two litigant parties, should be known by us as inhering in the king. It should be also known by the name of Chastisement, as also by the name of Evidence. Although Chastisement is seen to be regulated by Evidence, yet it has been said to have its soul in Vyavahara. That which has been called Vyavahara is really based upon Vedic precepts. That Vyavahara which has been indicated to have the Vedas for its soul is Morality or duty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -972,6 +1099,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is also productive of good unto persons believing in duty and morality, men of cleansed souls have spoken of that Vyavahara as they have done of ordinary law. The third kind of Vyavahara is also a preceptor of men, and it has also its roots in the Veda, O Yudhishthira! It upholds the three worlds. It has Truth for its soul and it is productive of prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यवहारः प्रजागोप्ता ब्रह्मदिष्टो युधिष्ठिर।  
@@ -991,6 +1123,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That which is Chastisement has been seen by us to be eternal Vyavahara. That which has been said to be Vyavahara is verily the Veda.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1012,6 +1149,13 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That which is the Veda is morality, duty. That which is morality and duty is the path of Righteousness.
+
+This last it was which in the beginning had been Grandsire Brahman, that Lord of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्च वेदः स वै धर्मो यश्च धर्मः स सत्पथः।  
@@ -1032,6 +1176,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Brahman is the Creator of the entire universe with the gods and Asura and Rakshasas and human beings and snakes, and of every other thing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकानां स हि सर्वेषां ससुरासुररक्षसाम्।  
@@ -1051,6 +1200,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hence that Vyavahara which is characterised by a belief in either of two litigant parties has also flowed from him. For this reason He has laid down the following in respect of Vyavahara: Neither mother, nor father, nor brother, nor wife, nor priest, is unpunishable with that king who rules agreeably to his duty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -37,6 +37,11 @@ title_full = "040 युधिष्ठिरकी चिन्ता और �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Sisupala said,--'Old and infamous wretch of thy race, art thou not ashamed of affrighting all these monarchs with these numerous false terrors!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सागरसंकाशं दृष्ट्वा नृपतिमण्डलम्।  
@@ -105,6 +110,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the foremost of the Kurus, and living as thou dost in the third state (celibacy) it is but fit for thee that thou shouldst give such counsel that is so wide of morality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवति धर्मज्ञे धर्मराजे युधिष्ठिरे।  
@@ -124,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like a boat tied to another boat or the blind following the blind, are the Kurus who have thee for their guide.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast once more simply pained our hearts by reciting particularly the deeds of this one (Krishna), such as the slaying of Putana and others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +259,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arrogant and ignorant as thou art, and desirous of praising Kesava, why doth not this tongue of thine split up into a hundred parts?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विप्लुता चास्य भद्रं ते बुद्धिर्बुद्धमतां वर।  
@@ -290,6 +315,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How dost thou, superior as thou art in knowledge, desire to praise that cow-boy in respect of whom even men of little intelligence may address invectives?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्विधानां भूतानां त्रिषु लोकेषु माधवः।  
@@ -325,6 +355,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If Krishna in his infancy slew a vulture, what is there remarkable in that, or in that other feat of his, O Bhishma, viz., in his slaughter of Aswa and Vrishava, both of whom were unskilled in battle? If this one threw drown by a kick an inanimate piece of wood, viz., a car, what is there, O Bhishma, wonderful in that? O Bhishma, what is there remarkable in this one's having supported for a week the Govardhan mount which is like an anthill? 'While sporting on the top of a mountain this one ate a large quantity of food,'--hearing these words of thine many have wondered exceedingly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

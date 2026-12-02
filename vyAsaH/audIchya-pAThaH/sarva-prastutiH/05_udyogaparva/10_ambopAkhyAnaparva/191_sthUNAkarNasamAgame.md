@@ -118,6 +118,11 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Thus addressed, O king, by that messenger, king Drupada, like a thief caught (in the act), could not speak. He exerted himself greatly, by sending sweet-speeched emissaries with his own instruction to them, saying,--This is not so,--in order to pacify his brother. King Hiranyavarman, however, ascertaining once again, that the child of the king of the Panchalas was really a daughter, issued out of his city without losing any time. He then sent messages unto all his powerful friends about that deception practised on his daughter, of which he had heard from her nurses. Then, that best of kings, having mustered a large army, resolved, O Bharata, to march against Drupada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा द्रुपदो यज्ञसेनः  
@@ -141,6 +146,11 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O monarch, king Hiranyavarman held a consultation with his ministers about the ruler of the Panchalas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +225,11 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was settled among those high-souled kings that if, O monarch, Sikhandin was really a daughter, they should bind the ruler of the Panchalas and drag him from his city, and installing another king over the Panchalas they should slay Drupada with Sikhandin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं सम्बन्धिना सार्धं न मे स्वाद् विग्रहो महान्।  
@@ -267,6 +282,11 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking that to be the fixed resolution (of all whom he had summoned) king Hiranyavarman once more sent an envoy to the descendant of Prishata, saying 'I will slay thee, be calm.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +505,11 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'King Drupada was not naturally courageous. In consequence, again, of that offence of his, he became filled with fear. Sending his envoys again to the ruler of the Dasarnakas, king Drupada, afflicted with grief, approached his wife and took counsel with her. And possessed with great fright and with heart afflicted with grief, the king of the Panchalas said unto his favourite wife, the mother of Sikhandin, these words, 'My powerful brother, king Hiranyavarman, having mustered a large force, is coming towards me in anger. Fools that we both are, what are we now to do in respect of this our daughter? Thy son, Sikhandin, hath been suspected to be a daughter. Under this suspicion, Hiranyavarman with his allies and followed by his army wisheth to slay me thinking that he hath been received by me! O thou of beautiful hips, tell us now what is true or false in this, O beautiful lady! O blessed lady, hearing from thee first, I will settle how to act. I am very much endangered and this child, Sikhandin, also is equally so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रविश्य शिखण्डी सा द्रुपदस्यात्मजा नृप।  
@@ -525,6 +550,11 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O queen, O lady of the fairest complexion, thou too art threatened with danger! For the relief of all, tell me who asketh thee what the truth is! O thou of beautiful hips and sweet smiles, hearing what thou hast to say I shall act suitably.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशक्यमिति सा यक्षं पुनः पुनरुवाच ह।  
@@ -545,6 +575,11 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Although I have been deceived by thee as to the duties I owe towards a son, yet, O beautiful lady, from kindness I will act towards you both in a suitable manner.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनेश्वरस्यानुचरो वरदोऽस्मि नृपात्मजे ।  
@@ -564,6 +599,11 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, do not fear, nor let this daughter of thine fear anything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +629,11 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, I have deceived the king of the Dasarnakas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -617,6 +662,11 @@ _शिखण्डिनी बोली—_ यक्ष! मेरे पु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me, O highly blessed lady, how may I act towards him so that all may yet turn up well!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाबलो महोत्साहः सहेमकवचो नृपः।  
@@ -638,6 +688,11 @@ _शिखण्डिनी बोली—_ यक्ष! मेरे पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, although the king knew everything, yet he addressed his wife in the presence of others in this way, to proclaim his own innocence before others. His queen then answered him in the following words.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

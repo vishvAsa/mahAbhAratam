@@ -30,6 +30,11 @@ title_full = "059 अश्वत्थामाके साथ अर्जु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Then, O mighty king, Drona's son rushed to an encounter with Arjuna in battle. And beholding his rush to the conflict like a hurricane, showering shafts like a rain charged cloud Pritha's son received him with a cloud of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रौणिर्महाराज प्रययावर्जुनं रणे।  
@@ -55,6 +60,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And terrible was the encounter between them, like that between the gods and the Danavas. And they shot arrows at each other like Virata and Vasava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -96,6 +106,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the welkin being enveloped on all sides with arrows, the sun was completely hidden, and the air itself was hushed. And, O conqueror of hostile cities, as they assailed and struck each other, loud sounds arose as of bamboos on fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महांश्चटचटाशब्दो योधयोर्हन्यमानयोः ।  
@@ -115,6 +130,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, Aswatthaman's horses being sorely afflicted by Arjuna, they became bewildered and could not ascertain which way to go.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +161,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as Pritha's son ranged on the field, the powerful son of Drona finding an opportunity, cut off the string of the Gandiva with an arrow furnished with a horse-shoe head And beholding that extraordinary feat of his, the celestials applauded him highly. And exclaiming--'Well done'!---'Well done'!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +200,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drona and Bhishma, and Karna, and the mighty warrior Kripa, all applauded that feat of his greatly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणो भीष्मश्च कर्णश्च कृपश्चैव महारथाः।  
@@ -194,6 +224,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Drona, drawing his excellent bow, pierced with his shafts, furnished with the feathers of the Kanka bird, the breast of Partha, that bull among warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +255,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, with a loud laughter, the mighty-armed son of Pritha attached a strong and fresh string to Gandiva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्थो महाबाहुः प्रहस्य स्वनवत् तदा।  
@@ -239,6 +279,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And moistening his bow-string with the sweat that stood on his forehead resembling the crescent moon, Pritha's son advanced towards his adversary, even as an infuriated leader of a herd of elephants rusheth at another elephant. And the encounter that took place between those two matchless heroes on the field of battle was exceedingly fierce and made the bristles of the spectators stand on their ends.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as those heroes endued with mighty energy fought on, the two mighty elephants, the Kurus beheld them with wonder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ वीरौ ददृशुः सर्वे कुरवो विस्मयान्विताः।  
@@ -325,6 +375,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those brave bulls among men assailed each other with arrows of snaky forms and resembling blazing fires. And as the couple of quivers belonging to the Pandava was inexhaustible, that hero was able to remain on the field immovable as a mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षय्याविषुधी दिव्यौ पाण्डवस्य महात्मनः।  
@@ -344,6 +399,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as Aswatthaman's arrows, in consequence of his ceaseless discharge in that conflict, were quickly exhausted, it was for this that Arjuna prevailed over his adversary.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +451,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Karna, drawing his large bow with great force twanged the bow-string.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्चक्षुर्दधे पार्थो यत्र विस्फार्यते धनुः।  
@@ -416,6 +481,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thereupon arose loud exclamation of 'Oh'! and 'Alas'!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रोषवशमापन्नः कर्णमेव जिघांसया।  
@@ -435,6 +505,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Pritha's son, casting his eyes towards the spot where that bow was twanged, beheld before him the son of Radha. And at that sight his wrath was greatly excited. And inflamed with ire and desirous of slaying Karna, that bull of the Kuru race stared at him with rolling eyes. And, O king, beholding Partha turn away from Aswatthaman's side, the Kuru warriors discharged thousands of arrows on Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +537,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty-armed Dhananjaya, that conqueror of foes, leaving Drona's son, all on a sudden rushed towards Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृज्य च महाबाहुर्द्रोणपुत्रं धनंजयः।  
@@ -487,6 +567,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And rushing towards Karna, with eyes reddened in anger the son of Kunti, desirous of a single combat with him, said these words."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

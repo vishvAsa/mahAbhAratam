@@ -29,6 +29,11 @@ title_full = "049 संजयके द्वारा धृतराष्ट
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'That which hath been uttered by thee, O king, with respect to Duryodhana is all true. Nothing that thou hast said, O lord of the earth, is untrue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेतत् कथितं राजंस्त्वया दुर्योधनं प्रति।  
@@ -56,6 +61,11 @@ _संजय बोला—_ राजन्! आपने दुर्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandavas of immeasurable energy have been filled with rage at the sight of Krishna their wedded wife of pure fame--brought in the midst of the assembly. Hearing also those cruel words of Dussasana and Karna, they have been so incensed, O king, that they will not, I ween, forgive (the Kurus) on my account.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्युना हि समाविष्टाः पाण्डवास्ते महौजसः।  
@@ -78,6 +88,11 @@ _संजय बोला—_ राजन्! आपने दुर्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have heard, O king, how Arjuna hath gratified in battle by means of his bow the god of gods--Sthanu of eleven forms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं हि मे महाराज यथा पार्थेन संयुगे।  
@@ -98,6 +113,11 @@ _संजय बोला—_ राजन्! आपने दुर्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious lord of all the gods--Kapardin himself--desirous of testing Phalguna, fought with him, having assumed the guise of a Kirata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैरातं वेषमास्थाय योधयामास फाल्गुनम्।  
@@ -117,6 +137,11 @@ _संजय बोला—_ राजन्! आपने दुर्यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there it was that the Lokapala, in order to give away their weapons unto that bull of the Kuru race, showed themselves unto him of undeteriorating prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +169,11 @@ _संजय बोला—_ राजन्! आपने दुर्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What other man on earth, except Phalguna, would strive to have a sight of these gods in their own forms?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतदुत्सहते चान्यो लब्धुमन्यत्र फाल्गुनात्।  
@@ -163,6 +193,11 @@ _संजय बोला—_ राजन्! आपने दुर्यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, who is there that will weaken in battle Arjuna, who could not be weakened by Maheswara himself possessed of eight forms?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +226,11 @@ _संजय बोला—_ राजन्! आपने दुर्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy sons, having dragged Draupadi, and thereby incensed the sons of Pandu, have brought this frightful and horrifying calamity upon themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसादितमिदं घोरं तुमुलं लोमहर्षणम्।  
@@ -210,6 +250,11 @@ _संजय बोला—_ राजन्! आपने दुर्यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Duryodhana showing both his thighs unto Draupadi, Bhima said with quivering lips, 'wretch! those thighs of thine will I smash with my fierce descending mace, on the expiration of thirteen years.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +306,11 @@ _संजय बोला—_ राजन्! आपने दुर्यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the sons of Pandu are the foremost of smiters; all of them are of immeasurable energy; all of them are well-versed in every kind of weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +368,11 @@ _संजय बोला—_ राजन्! आपने दुर्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For these, they are incapable of being vanquished even by the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं कृतं सूत कर्णेन वदता परुषं वचः।  
@@ -344,6 +399,11 @@ _धृतराष्ट्रने कहा—_ सूत! कर्णन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Incensed at the insult offered to their wedded wife, Pritha's sons, urged by wrath, will, I ween, slay all thy sons in battle.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -416,6 +476,11 @@ _धृतराष्ट्रने कहा—_ सूत! कर्णन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'O charioteer, what mischief hath been done by Karna uttering those cruel words, to the sons of Pandu! Was not the enmity sufficient that was provoked by bringing Krishna into the assembly? How can my wicked sons live, whose eldest brother and preceptor walketh not in the path of righteousness?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वैरमुक्ता ह्यपि शराः पार्थेनामिततेजसा।  
@@ -435,6 +500,11 @@ _धृतराष्ट्रने कहा—_ सूत! कर्णन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing me void of eye-sight, and incapable of exerting myself actively, my wretched son, O charioteer, believeth me to be a fool, and listeneth not to my words. Those wretches also that are his counsellors, viz., Karna and Suvala, and others, always pander to his vices, as he is incapable of understanding things rightly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +546,11 @@ _धृतराष्ट्रने कहा—_ सूत! कर्णन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The shafts that Arjuna of immeasurable prowess may lightly shoot, are capable of consuming all my sons, leave alone those shafts that he will shoot, impelled by anger. The arrows urged by the might of Arjuna's arms and shot from his large bow, and inspired with mantras capable of converting them into celestial weapons can chastise the celestials themselves. He who hath for his counsellor and protector and friend that smiter of sinful men--the lord of the three worlds--Hari himself--encountereth nothing that he cannot conquer. This, O Sanjaya, is most marvellous in Arjuna that, as we have heard, he hath been clasped by Mahadeva in his arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं हि सुमहच्चित्रमर्जुनस्येह संजय।  
@@ -496,6 +571,11 @@ _धृतराष्ट्रने कहा—_ सूत! कर्णन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That also which Phalguna, assisted by Damodara did of old towards helping Agni in the conflagration of Khandava, hath been witnessed by all the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षं सर्वलोकस्य खाण्डवे यत् कृतं पुरा।  
@@ -515,6 +595,11 @@ _धृतराष्ट्रने कहा—_ सूत! कर्णन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When, therefore, Bhima and Partha and Vasudeva of the Satwata race become enraged, surely my sons along with their friends and the Suvalas are all unequal to fight with them.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

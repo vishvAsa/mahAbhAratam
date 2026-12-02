@@ -42,6 +42,11 @@ title = "02 इदञ् ज्ञानमुपाश्रित्य"
 
 14.2 They, 'resorting to this knowledge' which will be expounded later, come to partake of My nature, and they attain My status. 'They are not born at the time of creation,' they are not subjected to the process of creation, and they 'suffer not at the time of dissolution,' i.e. they are not subjected to the distress involved in dissolution of the universe. In order to show how the Gunas of Prakrti constitute the cause of bondage, Sri Krsna now declares that, the aggregation of beings, born from the conjunction of Purusa and Prakrti as stated already in the passages, 'Whatever being is born' (13.26), is brought about by the Lord Himself:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Those, embracing this wisdom, have attained to My state, are neither born at evolution nor suffer at dissolution.'
+</details>
 </details>
 
 </div>
@@ -143,6 +148,7 @@ beings:
 न व्यथन्ति च न व्यथन्ते। नच लीयन्त इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 इदमिति। तेषां मोक्षं गतानां किं फलम् , को लाभः इति शङ्कायामिदमिति पद्यमुच्यते। तस्याश्च मोक्षाख्यायाः सिद्धेर्गतेः ऐकान्तिकत्वं ध्रुवत्वं चोच्यते इदमिति पद्येन। इदं वक्ष्यमाणं परवस्तुविषयं ज्ञानमुपाश्रित्य प्राप्य मम साधर्म्यमागताः, मुक्ताः इति यावत्। मुनयः इति शेषः। सर्गेऽपि नोपजायन्ते, प्रलये च न व्यथन्ति। मुक्तानामपुनरावृत्तिः फलमिति भावः। एतेन मोक्षस्य ध्रुवत्वं सिद्धम्। यदेव वक्ष्यमाणं, तदेव पूर्वोक्तं चेत्यभिप्रेत्याह— यथोक्तमिति। ज्ञानमिति। अहं ब्रह्मास्मीत्याकारकमिति भावः। तत्प्राप्तौ साधनं दर्शयति— ज्ञानसाधनमनुष्ठायेति। ज्ञानसाधनामानित्वाद्यनुष्ठानद्वारा ज्ञानं प्राप्येति यावत्। यद्वा इदं पूर्वोक्तं ज्ञानं ज्ञानसाधनम् अमानित्वादिकम् उपाश्रित्य अनुष्ठाय, ततः सम्यग्दर्शनप्राप्तिद्वारा मम साधर्म्यं [^१_७३८]समानोऽभिन्नो धर्मः सच्चिदानन्दलक्षणं स्वरूपं यस्य, तस्य भावः साधर्म्यम् , मत्स्वरूपतां मदभिन्नस्वरूपत्वम् , मद्भावमिति यावत् ; आगताः ब्रह्मभूताः इत्यर्थः। तुल्यधर्मत्वमित्यर्थः। ननु स्वत एव ब्रह्मभूतस्य कथं पुनः ब्रह्मभावप्राप्तिरुच्यते? अत आह— स्तुत्यर्थ इति। न तु वस्तुतो मोक्षाख्यं स्वरूपातिरिक्तं ज्ञानप्राप्यं किञ्चित् फलमस्तीति भावः। ब्रह्मण इति। हिरण्यगर्भस्य विनाशकाले द्विपरार्धावसाने। बहुवचनप्रयोगस्तु लोकव्यवहारसिद्धोपाधिभेदाभिप्रायेण, न त्वात्मभेदाभिप्रायेण। लोके हि शुको मुक्तः, वामदेवो मुक्तः, जनको मुक्तः इत्येवं व्यवहारो दृश्यते। स च शुकत्ववामदेवत्वजनकत्वादिः शरीरगत एव, न त्वात्मगतः, नामरूपाद्यभावादात्मनि। 
@@ -152,6 +158,23 @@ beings:
 [^१_७३८]: समान- शब्दः सामानाधिकरण्यमित्यादाविवाभिन्नपरः, न तु तुल्यपरः, भगवत्तुल्यस्यान्यस्यासंभवात्। 
 
 [[७३८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+They who, having resorted to this knowledge, have attained to unity with Me, are neither born in the creation, nor disturbed in the dissolution.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इदमिति । इदं वक्तुमुपक्रान्तं ज्ञानं गुणतत्कार्यविषयं मुक्तेः परमकारणमुपाश्रित्य गुणतत्कार्यज्ञानेन यदनुष्ठेयं तदुपाश्रित्य गुणत्रयतत्कार्यज्ञानेन निरन्तरब्रह्मनिष्ठया गुणत्रयातिक्रमणं कृत्वेत्यर्थः । ऽसत्यं ज्ञानमनन्तं ब्रह्मऽ ऽअस्थूलमनण्वह्रस्वम्ऽ इत्यादिश्रुतिप्रसिद्धस्य निर्विशेषस्य मम परस्य ब्रह्मणः साधर्म्यं पूर्णत्वं नतु समानजातिरूपादिमत्त्वं निरवयवस्य निर्गुणस्य निर्विशेषस्य ब्रह्मणो जात्यादिधर्मासंभवात् । सजातीयरूपे चतुर्भुजत्वादिवर्मवत्त्वे विदुषोपि ब्रह्मणा समानधर्मत्वं वक्तुं शक्यते । अजातमभूतमप्रतिष्ठितमशब्दमस्पर्शमरूपमरसमगन्धमव्ययमिति । अप्राणममुखमश्रोत्रमवागमनोऽतेजस्कमचक्षुष्कमगोत्रमशिरस्कमपाणिपादमिति च सर्वधर्मनिषेधश्रवणाद्ब्रह्मणो दृश्यधर्मानुपपत्तेः तद्वत्त्वे परिच्छिन्नत्वसावयवत्वानित्यत्वादिवोषप्रसङ्गात् । ऽआकाशवत्सर्वगतश्च नित्यःऽ ऽसाक्षी चेता केवलो निर्गुणश्चऽ इत्यादिश्रुतिविरोधप्रसङ्गाच्च । तस्माद्ब्रह्मसाधर्म्यं पूर्णत्वमेव । ऽपूर्णमदः पूर्णमिदम्ऽ इति श्रुतेः । मम साधर्म्यं पूर्णत्वमागताः मद्भावं प्राप्ता मुनयो ब्रह्मविद्यतयः सर्गेऽपि महदादिप्राकृतसृष्टावपि नोपजायन्ते जनिबीजं प्रकृतिमतीत्य चिदेकरसतां प्राप्तत्वात्तेषां प्रकृतिसंबन्धाभावान्महासृष्टावपि नोत्पत्तिरित्यर्थः । तथा प्रलये महाप्रलये हिरण्यगर्भनाशेऽपि न व्यथन्ति न नश्यन्ति । परमसूक्ष्मब्रह्मभावं गतानां तेषां प्रलयक्रियाऽविषयत्वान्न किंचिच्चलनमस्तीत्यर्थः । ननु ब्रह्मभावं प्राप्तानां मुक्तानां ब्रह्मविदामयमप्राप्तप्रतिषेधः क्रियते सर्गेपि नोपजायन्ते प्रलये न व्यथन्ति चेति न शङ्कनीयम् । शिवविष्ण्वादिलोकेषु सारूप्यादिमुक्तिं गतानां महासृष्टौ सृष्टिर्महाप्रलये प्रलयश्च संभवति । तद्वद्ब्रह्मभावं गतानामपि जन्मादि स्यादिति पण्डितानामपि संशयस्तन्निवृत्त्यर्थं मुमुक्षूणां निर्विचिकित्सतया विदेहमुक्तौ प्रवृत्त्यर्थं चेदमुच्यते सर्गेपि नोपजायन्ते प्रलये न व्यथन्ति चेति । ब्रह्मविद्व्यतिरिक्तानां मुक्तानामपि जन्मादिसंभवे इदमेव वचनं प्रमाणं वीतहव्यजयविजयादयश्च प्रमाणम् ।  
+एवं गुणतत्कार्यज्ञानस्य समुत्पन्नज्ञानस्य रक्षाहेतुत्वेन गुणातिक्रमणोपायत्वेन विदेहमुक्तेः कारणत्वं प्रतिपाद्य प्रकृतेस्तद्गुणानां च मच्छक्तिसामर्थ्यादेव स्वकार्यनिर्वाहक्षमत्वं नतु स्वत इति सूचयितुं प्रकृतेः स्वशक्तिसंबन्धवत्त्वं सर्वभूतोत्पादकत्वं च प्रतिपादयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इदमिति । वक्ष्यमाणमिदं ज्ञानं तत्साधनश्रवणादिकमुपाश्रित्यानुष्ठाय मद्व्यतिरिक्तमणुमात्रमपि न विद्यत इति ममेश्वरस्य यो धर्मः, सत्तासामान्यस्वाभावो हि स धर्मः, तस्य भावः साधर्म्यं सत्तासामान्यस्वरूपावस्थानलक्षणं कैवल्यमागताः सन्तः ब्रह्मादीनां सर्गे नोपजायन्ते । चतुर्विधप्रलये ऽपि न व्यथन्ति च । संभूतिप्रलयहेतुस्वाज्ञानाभावादित्यर्थः ।  
+एवं ज्ञानप्रशंसया श्रोतारमभिमुखीकृत्य क्षेत्रक्षेत्रज्ञसंयोगो निखिलकारणमिति प्रकाशयति—
 </details>
 </details>
 
@@ -169,6 +192,11 @@ beings:
 
 ॥14.2॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having embraced this knowledge they have become like unto Me. These are not born even during creation, nor do they suffer pains during Pralaya (dissolution of the world).
+</details>
 </details>
 
 </div>
@@ -184,6 +212,20 @@ beings:
 <details><summary>शङ्करनारायणः</summary>
 
 14.2 Idam etc. Vyathanti : The suffix tip (Personal Termination, Third person, Singular) is due to Vedism. The same may be stated in other \[similar\] instances of the suffixes of Case Terminations and Personal Terminations. Now to begin with, \[the Bhagavat\] speaks of the seence in the cycle of birth and death. For, if what is to be abandoned is understood along with its cause then it is easy to abandon that -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः ।  
+सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च ॥ २ ॥
+
+इदं वक्ष्यमाणं ज्ञानम् उपाश्रित्य सुगृहीतं कृत्वा अन्येऽपि  
+योगिनो मम साधर्म्यं मद्भावाभेदं प्राप्ताः सन्तः  
+एतज्ज्ञानशून्यक्षेत्रज्ञान्तरवत् सर्गप्रलययोरपि न  
+उत्पादविनाशव्यपदेशभाजो भवन्ति पारमार्थिकनित्यत्वाभिव्यक्तेरिति  
+॥ २ ॥
+
+प्.३०५) अथ एतज्ज्ञानं वक्तुमाह -
 </details>
 </details>
 
@@ -259,6 +301,16 @@ nor are they affected when it is dissolved.
 14.2 इदम् this; ज्ञानम् knowledge; उपाश्रित्य having taken refuge in; मम
 My; साधर्म्यम् unity; आगताः have attained to; सर्गे at the time of creation; अपि also; न not; उपजायन्ते are born; प्रलये at the time of dissolution; न not; व्यथन्ति are (they) disturbed; च and.Commentary Having resorted to this knowledge they (the sages) are assimilated into My own nature. They have attained to My Being. They have become identical with Me. They live in Me with no thought of thou or I. They go beyond birth and death. There is no birth for them when creation begins and there is no death for them at the time of dissolution. Having reached Me they attain eternity; immortality and perfection. Having become identical with Me through the attainment of the knowledge of the Self by practising the necessary means; they are neither born at the time of creation nor are they disited at the time of dissolution.
 Knowledge of the Self is eulogised by the Lord in this verse.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+By resorting to this knowledge they, having attained to My nature, are not reborn even at the time of creation nor are they distressed at the time of dissolution.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who, resorting to this knowledge, reach assimilation with my essence, are not born at the creation, and are not afflicted at the destruction (of the universe).
 </details>
 </details>
 

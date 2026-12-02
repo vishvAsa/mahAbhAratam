@@ -69,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 2–4)</summary>
+
+And having conquered all the mountains and the kings that reigned there, and bringing them under his sway, he exacted tributes from all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विजित्य महाबाहुः कुन्तीपुत्रो धनंजयः।  
@@ -135,6 +140,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 5–6)</summary>
+
+And winning the affections of those kings and uniting himself with them, he next marched, O king, against Vrihanta, the king of Uluka, making this earth tremble with the sound of his drums, the clatter of his chariot-wheels, and the roar of the elephants in his train.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैरेव सहितः सर्वैरनुरज्य च तान् नृपान्।  
@@ -175,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vrihanta, however, quickly coming out of his city followed by his army consisting of four kinds of troops, gave battle to Falguna (Arjuna).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बृहन्तस्त्वरितो बलेन चतुरङ्गिणा।  
@@ -194,6 +209,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 8–9)</summary>
+
+And the fight that took place between Vrihanta and Dhananjaya was terrible. It so happened that Vrihanta was unable to bear the prowess of the son of Pandu. Then that invincible king of the mountainous region regarding the son of Kunti irresistible, approached him with all his wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +260,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arjuna snatched out the kingdom from Vrihanta, but having made peace with him marched, accompanied by that king, against Senavindu whom he soon expelled from his kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद्राज्यमवस्थाप्य उलूकसहितो ययौ।  
@@ -259,6 +284,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 11–12)</summary>
+
+After this he subjugated Modapura, Vamadeva, Sudaman, Susankula, the Northern Ulukas, and the kings of those countries and peoples.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +336,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hereafter at the command of Yudhishthira, O monarch, Arjuna, did not move from the city of Senavindu but sent his troops only and brought under his sway those five countries and peoples. For Arjuna, having arrived at Devaprastha, the city of Senavindu, took up his quarters there with his army consisting of four kinds of forces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स देवप्रस्थमासाद्य सेनाबिन्दोः पुरं प्रति।  
@@ -325,6 +360,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–15)</summary>
+
+Thence, surrounded by the kings and the peoples he had subjugated, the hero marched against king Viswagaswa--that bull of Puru's race. Having vanquished in battle the brave mountaineers, who were all great warriors, the son of Pandu, O king, then occupied with the help of his troops, the town protected by the Puru king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +412,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having vanquished in battle the Puru king, as also the robber tribes, of the mountains, the son of Pandu brought under his sway the seven tribes called Utsava-sanketa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरवं युधि निर्जित्य दस्यून् पर्वतवासिनः।  
@@ -396,6 +441,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That bull of the Kshatriya race then defeated the brave Kshatriyas of Kashmira and also king Lohita along with ten minor chiefs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +472,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the Trigartas, the Daravas, the Kokonadas, and various other Kshatriyas, O king, advanced against the son of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्रिगर्ताः कौन्तेयं दार्वाः कोकनदास्तथा।  
@@ -441,6 +496,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Prince of the Kuru race then took the delightful town of Avisari, and then brought under his sway Rochamana ruling in Uraga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +526,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 20–21)</summary>
+
+Then the son of Indra (Arjuna), putting forth his might, pressed the delightful town of Singhapura that was well-protected with various weapons.
+
+Then Arjuna, that bull amongst the son of Pandu, at the head of all his troops, fiercely attacked the regions called Suhma and Sumala.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,6 +586,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the son of Indra, endued with great prowess, after pressing them with great force, brought the Valhikas always difficult of being vanquished, under his sway.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परमविक्रान्तो बाह्लीकान् पाकशासनिः।  
@@ -538,6 +610,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 23–24)</summary>
+
+Then Falguna, the son of Pandu, taking with him a select force, defeated the Daradas along with the Kambojas. Then the exalted son of Indra vanquished the robber tribes that dwelt in the north-eastern frontier and those also that dwelt in the woods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +673,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O great king, the son of Indra also subjugated the allied tribes of the Lohas, the eastern Kambojas, and northern Rishikas. And the battle with the Rishikas was fierce in the extreme.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोहान् परमकाम्बोजानृषिकानुत्तरानपि ।  
@@ -622,6 +704,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the fight that took place between them and the son of Pritha was equal to that between the gods and the Asuras in which Taraka (the wife of Vrihaspati) had become the cause of so much slaughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिकेष्वपि संग्रामो बभूवातिभयंकरः ।  
@@ -647,6 +734,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 27–28)</summary>
+
+And defeating, O king, the Rishikas in the field of battle, Arjuna took from them as tribute eight horses that were of the colour of the parrot's breast, as also other horses of the hues of the peacock, born in northern and other climes and endued with high speed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -692,6 +784,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At last having conquered all the Himalayas and the Nishkuta mountains, that bull among men, arriving at the White mountains, encamped on its breast."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -65,6 +65,11 @@ _धृतराष्ट्र बोले—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritrashtra said,--Thou art my eldest son and born also of my eldest wife. Therefore, O son, be not jealous of the Pandavas. He that is jealous is always unhappy and suffereth the pangs of death. O bull of the Bharata race, Yudhishthira knoweth not deception, possesseth wealth equal unto thine, hath thy friends for his, and is not jealous of thee. Why shouldst thou, therefore, be jealous of him? O king, in respect of friends and allies thou art equal unto Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्युत्पन्नं समानार्थं तुल्यमित्रं युधिष्ठिरम्।  
@@ -110,6 +115,11 @@ _धृतराष्ट्र बोले—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why shouldst thou, therefore, covet, from folly, the property of thy brother? Be not so. Cease to be jealous. Do not grieve. O bull of the Bharata race, it thou covetest the dignity attaching to the performance of a sacrifice, let the priests arrange for thee the great sacrifice, called the Saptatantu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ यज्ञविभूतिं तां काङ्क्षसे भरतर्षभ।  
@@ -135,6 +145,11 @@ _धृतराष्ट्र बोले—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The kings of the earth will then, cheerfully and with great respect, bring for thee also much wealth and gems and ornaments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहरिष्यन्ति राजानस्तवापि विपुलं धनम्।  
@@ -155,6 +170,11 @@ _धृतराष्ट्र बोले—_ दुर्योधन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O child, coveting other's possessions is exceedingly mean. He, on the other hand, enjoyeth happiness, who is content with his own being engaged in the practices of his own order.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +221,11 @@ _धृतराष्ट्र बोले—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Never striving to obtain the wealth of others, persevering in one's own affairs, and protecting what hath been earned,--these are the indications of true greatness. He that is unmoved in calamity, skilled in his own business, ever exerting vigilant and humble, always beholdeth prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपत्तिष्वव्यथो दक्षो नित्यमुत्थानवान् नरः।  
@@ -220,6 +245,11 @@ _धृतराष्ट्र बोले—_ दुर्योधन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sons of Pandu are as thy arms. Do not lop off those arms of thine. Plunge not into internal dissensions for the sake of that wealth of thy brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +272,11 @@ _धृतराष्ट्र बोले—_ दुर्योधन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, be not jealous of the sons of Pandu. Thy wealth is equal unto that of thy brothers in his entirety. There is great sin in quarrelling with friends. They that are thy grandsires are theirs also.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +305,11 @@ _धृतराष्ट्र बोले—_ दुर्योधन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Give away in charity on occasions of sacrifices, gratify every dear object of thy desire, disport in the company of women freely, and enjoy thou peace.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

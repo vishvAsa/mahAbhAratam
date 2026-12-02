@@ -40,6 +40,11 @@ title = "03 क्लैब्यम् मा"
 
 2.1 - 2.3 Sanjaya said - Lord said When Arjuna thus sat, the Lord, opposing his action, said: 'What is the reason for your misplaced grief; Arise for battle, abandoning this grief, which has arisen in a critical situation, which can come only in men of wrong understanding, which is an obstacle for reaching heaven, which does not confer fame on you, which is very mean, and which is caused by faint-heartedness.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Get thou not unnerved, Pārthafootnote{i.e., Arjuna (See note 1, p-15).}!; it doth not become thee. Weakness of heart is undignified. Hence, Parantapa!footnote{Epithetic for Arjuna, signifying 'the foe-harasser.'}, shake it off and rouse thyself up.
+</details>
 </details>
 
 </div>
@@ -109,6 +114,7 @@ starts from 2.10.
 परं शत्रुं तापयतीति तथा संबोध्यते। हेतुगर्भम्।
 </details>
 
+
 <details><summary>रामरायः - ३</summary>
 
 क्लैब्यमिति। हे पार्थ ! तत्तादृग्वीरमातृत्वेन प्रसिद्धायाः पृथायाः पुत्र! क्लैब्यं पौरुषराहित्यं मा गमः स्म \[मा स्म गमः\] मा गच्छ। [^१_२९]माङ्योगाल्लुङि अडागमप्रतिषेधः। त्वयि खाण्डवदहनादिना प्रख्यातपौरुषे त्वयि एतत् क्लैब्यं नैवोपपद्यते न युज्यत एव। हे परन्तप ! शत्रुसंतापक! क्षुद्रं नीचं हृदयदौर्बल्यं त्यक्त्वा उत्तिष्ठ युद्धाय संनद्धो भवेत्यर्थः॥३॥
@@ -116,6 +122,17 @@ starts from 2.10.
 [^१_२९]: ‘स्मोत्तरे लङ् च’ इति सूत्रेण लुङ्, अडागमप्रतिषेधस्तु ‘न माङ्योगे’(पा.सू.६.४.७४) इति सूत्रेणेति भावः। 
 
 [[२९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Yield not to unmanliness, O son of Pṛithā. It does not become thee. Cast off this base weakness of heart and arise, O tormentor of foes.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+क्लैव्यमिति । पृथा नाम कुन्ती, तस्या अपत्यम्, हे पार्थ ! क्लैव्यम् अधैर्यं मा स्म गमः मा गाः न प्राप्नुहि । कस्मात् ? ईश्वरेणापि कृताहवे दिगन्तविश्रान्तपराक्रमे त्वय्येतन्नोपपद्यते । परान् प्रतिपक्षनीहारान् स्वपौरुषगभस्तिभिः तापयति शोषयति इति हे परंतप ! क्षुद्रं तुच्छं हृदयदौर्बल्यम् अधीरतां त्यक्त्वा युद्धायोत्तिष्ठ झटितीत्यर्थः ।  
+भगवतैवं बोध्यमानो ऽपि नाहमधैर्येण युद्धादुपरतो ऽस्मि, किं तु परहिंसाया अन्याय्यत्वादिति भगवन्तं प्रत्यर्जुन उवाच—
 </details>
 </details>
 
@@ -135,6 +152,11 @@ starts from 2.11.
 ॥2.3॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+To despondency do not give thyself up, O Partha; it does not become in thee. Shake off the paltry faint-heartedness; and stand up, O slayer of enemies.
+</details>
 </details>
 
 </div>
@@ -150,6 +172,21 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 2.3 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मा क्लैव्यं गच्छ कौन्तेय नैतत्त्वय्युपपद्यते ।  
+क्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप ॥ ३ ॥
+
+हे परन्तप ! शत्रुजनज्वरजनक क्लैव्यं कापुरुषत्वं मा  
+गाः, यतः त्वयि जगद्विख्यातविक्रमादिगुणमहिम्नि न एतत्  
+एवंविधमल्पसत्त्वजनोचितम् उपपद्यते । तस्मात् क्षुद्रम् असारं  
+हृदयदौर्बल्यम् आशयकार्श्यं विहाय उत्तिष्ठ स्वप्रस्तुते श्लाघ्ये  
+संग्रामकर्मणि उद्यमं गृह्णीष्व । अत्रापि त्वच्छब्दस्य  
+पूर्वोक्तार्थगर्भीकारेण प्रयोगो मन्तव्यः, क्लैव्यशब्दस्य च  
+विवेकशून्यत्वगर्भीकारेण, इति । अन्यदपि विशेषणमेवं योजनीयमिति  
+॥ ३ ॥
 </details>
 </details>
 
@@ -223,6 +260,16 @@ Shirking off the petty weakness of heart, arise, O scorcher of the foes
 एतत् this; त्वयि in thee; उपपद्यते is fitting; क्षुद्रम् mean;
 हृदयदौर्बल्यम् weakness of the heart; त्यक्त्वा having abandoned;
 उत्तिष्ठ stand up; परन्तप O scorcher of the foes.No commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Yield not to unmanliness, O Pārtha, it is not worthy of you; shaking off this mean faint-heartedness, arise, O scorcher of foes.
+</details>
+
+<details><summary>Telang</summary>
+
+Cast off this base weakness of heart, and arise, O terror of (your) foes!
 </details>
 </details>
 

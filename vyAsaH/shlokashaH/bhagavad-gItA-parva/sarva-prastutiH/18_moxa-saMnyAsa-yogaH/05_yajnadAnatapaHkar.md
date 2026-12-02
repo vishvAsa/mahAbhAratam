@@ -42,6 +42,11 @@ title = "05 यज्ञदानतपःकर्म न"
 
 18.5 Acts such as sacrifices, gifts, austerities etc., enjoined in the Vedas should not be relinished by the aspirant for release, but should be performed day after day until his death. Why; Acts like sacrifices, gifts and austerities associated with the different stations of life, are the means of purification for the wise., i.e., for those given to contemplation. Contemplation is worship. For the aspirants who perform such worship (Upasana) throughout their lives, they (sacrifices etc.) are a help to erase the previous Karmas which stand in the way of the fulfilment of such worship.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Work,—Yajña, Dāna and Tapas, should never be abandoned; it must of necessity be done; for Yajña, Dāna and Tapas sanctify the wise.'
+</details>
 </details>
 
 </div>
@@ -118,11 +123,28 @@ wise, i.e. of those who do not seek results for themselves.
 त्याज्यमेवेति वा।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 यज्ञेति। मनीषिणां यज्ञदानतपःकर्म न त्याज्यम् , प्रत्युत तत् कार्यमेव। मनीषिणां यज्ञो दानं तपश्चेत्येतानि पावनान्येव। ननु अज्ञविषयमिदं प्रकरणमिति प्रागुक्तं कथं सङ्गच्छेत, मनीषिणामिति पदस्य सत्त्वात् , मनीषिणो हि विद्वांसः? अत आह—फलानभि- सन्धीनामिति। कर्मण्यधिकृतेष्वज्ञेषु मध्ये फलानभिसन्धयो विद्वांसः, फलाभिसन्धयस्तु तदपेक्षया मूढाः। यथा वैदिकेषु वेदार्थविदः प्राज्ञाः, केवलवेदपाठरता मूढाः। यथा वा द्विजेषु वेदपाठरताः प्राज्ञाः, सन्ध्यावन्दनमात्रविदो मूढाः। यथा वा विद्यार्थिषु शास्त्राध्या- यिनः प्राज्ञाः, काव्याध्यायिनो मूढाः। यथा वा बालेषु पदवाक् यपाठकाः प्राज्ञाः, अकाराद्यक्षराभ्यासिनो मूढाः, तद्वदिति भावः। तस्मा- दनात्मविदः कर्मण्यधिकृतास्तत्फलाभिसन्धिराहित्येन मनीषिणः इतीहोच्यन्ते स्तुत्यर्थमिति बोध्यम्। विशुद्धिः चित्तशुद्धिः। अनेन च पावनानीति वचनेन चित्तशुद्धिपर्यन्तमेव कर्मण्यधिकृतैरपि कर्म कार्यम् , पश्चात्तु संन्यासः स्वीकर्तव्य एवाश्रमविशेषः तत्त्वज्ञानार्थक- श्रवणाद्यर्थः ‘अथातो ब्रह्मजिज्ञासा’ इति सूत्रात्। न हि ज्ञानं विना मुक्तिः। कर्माणि चित्तशुद्धिफलकान्येव ह्यनभिसंहितफलानि। कर्मभिश्चित्ते शुद्धे सति विविदिषा जायते। ‘तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेने’ति श्रुतेः। जातायां च विविदिषायां तद्वेदनार्थं गृहादिकं परित्यज्य तत्त्ववित्सकाशं यात्येवेति सिद्धः संन्यासो मुमुक्षोः। विविदिषाजनकानां तु कर्मणां विविदिषाजननान्तरं नोपयोगः, जलदर्शनानन्तरं खनित्रस्येव। 
 
 एवं सति – आ प्रायणादहरहः कर्म कार्यं मुमुक्षुभिरिति वर्णयतो रामानुजस्याहो पाण्डित्यम् ! आ प्रायणादिति मूलाद् बहिः पदकल्पनात्। ‘यदहरेव विरजेत् तदहरेव प्रव्रजेत्’ ‘व्युत्थायाथ भिक्षाचर्यं चरन्ति’ ‘ब्राह्मणो निर्वेदमायात्’ ‘शान्तो दान्त उपरतः’ इत्यादिश्रुतिसिद्धस्य, ‘सर्वारम्भपरित्यागी’त्यादिप्रकृतगीतासिद्धस्य च सर्वकर्मसंन्यासस्य विद्वद्विषयस्य प्रत्याख्यानाच्च॥५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Practice of worship, gift, and austerity should not be given up; it is quite necessary; worship, gift and austerity are the purifiers of the wise.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+‘तस्य कार्यं न विद्यते’ इति ‘नैवास्ति किंचित्कर्तव्यम्’ इति विदुषः सर्वकर्माभावश्रवणात् । ‘ज्ञानयोगेन सांख्यानाम्’ इति ब्रह्मविदां यतीनां ज्ञाननिष्ठापरत्वविधानाच्च नास्ति विकल्पावकाशः । ननु ‘यावज्जीवमग्निहोत्रं जुहोति’ इत्यादिविधिबलाद्विदुषोपि कर्म कर्तव्यमेवेति चेन्न । विधेर्मिध्यात्वोपपत्तेः । ‘मायामात्रमिदं द्वैतम्’ इति द्वैतस्य सर्वस्य मायामात्रत्वेन मिथ्यात्वे सिद्धे तदन्तःपातिनः कर्मविधेरपि शुक्तिरजतवन्मिथ्यात्वेन बलासंभवात् स्वमिथ्यात्वदर्शिनं प्रति नियोक्तृत्वायोगात्, न हि मिथ्याभूतं रजतं स्वतत्त्ववेदिनं पुरुषमादानादौ प्रवर्तयितुं शक्नोति । तद्वन्मिथ्याभूतः कर्मविधिरपि विद्वांसं न प्रवर्तयितुं शक्नोतीत्यर्थः । न द्वितीयः । सर्वतो विरक्तस्य विदुषः कर्मणा साध्यमपश्यतः काम्यकर्मपरित्यागेन वा कर्मफलत्यागेन वा कर्मानुष्ठानानुपपत्तेः । चित्तशुद्ध्यै कर्म कर्तव्यमेवेतिचेन्न । सर्वतो विरक्तस्यतिरिक्तश्चित्तशुद्ध्यन्तराभावाद्धिधिवलादीश्वरप्रीत्यै कर्म कर्तव्यमेवेति चेन्न । ‘यदहरेव विरजेत्तदहरेव प्रव्रजेत्’ इतित्यागविधेस्ततोऽपि प्रवलत्वात् । ‘तावत्कर्माणि कुर्वीत न निर्विद्येत यावता । मत्कथाश्रवणादौ वा श्रद्धा यावन्न जायते । जिज्ञासायां संप्रवृत्तो नाद्रियेत्कर्मचोदनाम्’ इतीश्वरेणैव जिज्ञासोर्विध्युपेक्षाविधानात् । ‘दूरेण ह्यवरं कर्म’ इति मुमुक्षोर्विरक्तस्य कर्मनिन्दापूर्वकं श्रवणपरत्वविधानाच्च । आत्मन्यग्नीन् समारोप्य ब्राह्मणः प्रव्रजेद्गृहात्ऽ इति विविदिषोः सर्वकर्मसंन्यासस्मरणात्ततो विविदिषोरपि कर्मसंबन्धासंभवेन निरुक्तविकल्पानामवकाशः संभवति ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यज्ञेति । यज्ञो दानं तप इत्येतत्त्रिविधं कर्मानुत्पन्नचित्तशुद्धिभिः न त्याज्यम् । यज्ञादिकर्मत्यागे चित्तशुद्ध्यनुदयेन ज्ञानानुत्पत्त्या पुरुषार्थासंभवात् तदर्थं मुमुक्षुभिः यज्ञादि कर्म कार्यमेव । किमर्थमेतत्करणीयमिति तत्राह—पावनानीति । कर्मफलाभिलाषविधुराणां मनीषिणां परमेश्वराराधनार्थमनुष्ठितानि यज्ञो दानं तपश्चैव पावनानि चित्तशुद्धिकराणीत्यर्थः ।  
+प्रतिज्ञातार्थमुपसंहरति—
 </details>
 </details>
 
@@ -139,6 +161,11 @@ wise, i.e. of those who do not seek results for themselves.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.5॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Sacrifice, charitable gift, austerity and (other duties) are not to be omitted, but ought to be practised indeed; for, sacrifice, charitable gifts and austerity are purifying duties for the wise.
 </details>
 </details>
 
@@ -237,6 +264,16 @@ wise, i.e. of those who do not seek results for themselves.
 तत् that; यज्ञः sacrifice; दानम् gift; तपः austerity; च and; एव indeed;
 पावनानि purifiers; मनीषिणाम् of the wise.Commentary Acts of sacrifice;
 gift and austerity purify the hearts of those who have no desire for rewards. These actions are considered obligatory and ought to be performed. Actions that are skilfully performed lose their power to bind the soul and free it from earthly bondage.Now; O Arjuna; I will explain to thee that skilful way by which actions can destroye their own effect.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Work in the form of sacrifice, gift and austerity should not be relinquished, but should indeed be performed; (for) sacrifice, gift and austerity are sanctifying to the wise.
+</details>
+
+<details><summary>Telang</summary>
+
+The actions of sacrifice, gift, and penance should not be abandoned; they must needs be performed; for sacrifices, gifts, and penances are means of sanctification to the wise.
 </details>
 </details>
 

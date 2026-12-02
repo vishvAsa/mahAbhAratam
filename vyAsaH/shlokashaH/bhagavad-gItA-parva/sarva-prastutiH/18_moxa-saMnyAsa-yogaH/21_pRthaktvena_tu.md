@@ -40,6 +40,11 @@ title = "21 पृथक्त्वेन तु"
 
 18.21 Whatever knowledge perceives in Brahmana etc., at the time of work, the entity known as the Atman as of diverse nature because the bodies of those beings are tall or fair and are fit to attain the fruits of work - know that knowledge to be Rajasika. The point is this: It is not a condemnation of the plurality of Atman. The Atman, though distinct, is uniform everywhere. The bodily attributes do not affect it. The knowledge lacking this understanding is stigmatised as Rajasa.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But that Knowledge, know, is Rājasa, which apprehends among all beings, plurality in substance, and variety in quality, as distinct.'
+</details>
 </details>
 
 </div>
@@ -121,6 +126,7 @@ body.
 कुतार्किकाणां राजसमेवेत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २१</summary>
 
 पृथक्त्वेनेति। यज्ज्ञानं सर्वेषु भूतेषु पृथक्त्वेन पृथग्विधान् नानाभावान् वेत्ति, तज्ज्ञानं राजसं विद्धि। प्रतिशरीरं भिन्ना आत्मानो भिन्नलक्षणा इति यद् द्वैतज्ञानं तद् राजसमित्यर्थः। नन्वौपाधिको भेदस्तवाप्यद्वैतिन इष्ट इत्यत आह—प्रतिशरीरमिति। शरीरे शरीरे प्रतिशरीरम्। ततश्चैकैकस्मिन् शरीरे एकैको जीवः परस्परं भिन्नो वर्तत इत्यर्थः। अद्वैतिनस्तु प्रतिशरीरमेक एव जीवो वर्तत इति वदन्तीति भावः। तच्चोक्तं पूर्वश्लोकेन। एतेनाद्वैतिन एव सात्त्विकज्ञानवन्त इति सम्यग्दर्शित्वमद्वैतिनां सिद्धम्। 
@@ -134,6 +140,23 @@ body.
 यत्तु रामानुजः—सितदीर्घादिपृथक्त्वेनात्मनो वेत्तीति, तत्तुच्छम् ; न हि कोऽप्यास्तिकः कर्मठो देहभिन्नकर्तृभोक्त्रात्मवादी सन् आत्मानं सितं दीर्घं कृष्णं ह्रस्वं वा मन्यते। यस्तु देहात्मवादी बौद्धः स भोक्त्रभावात् कर्म नैव करोति, मन्यते चात्मानं सितं दीर्घं कृष्णं ह्रस्वं स्थूलं कृशं चेत्येवम्। तस्माद् भिन्नात्मज्ञानमेव राजसम्। तच्च निन्द्यं त्याज्यं चेति स्थितम्॥२१॥
 
 [[८८२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But that knowledge which, by differentiation, sees in all the creatures various entities of distinct kinds, that knowledge know thou as Râjasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+पृथक्त्वेनेति । तुशब्दः पूर्वस्मादस्य वैलक्षण्यबोधनार्थः । नानाविधमलिनवासनया विशिष्टः पुरुषः सर्वेषु भूतेषु देवर्षिमनुष्यादिशरीरेषु पृथक्त्वेन प्रतिशरीरं भिन्नत्वेन स्वभावत एव नानाभावाननेकान् क्षेत्रज्ञान् पृथग्विधान् सुखदुःखादिभेदेन परस्परविलक्षणान् । अत्र ज्ञानस्य करणत्वमेव नतु कर्तृत्वं संभवति । ततः यद्येन ज्ञानेन वेत्ति पश्यति घटमठादिषु स्थितानामाकाशानामनेकत्वं तदीयवक्रत्वादिवर्मेंर्वक्रत्वादिमत्त्वं यथा पश्यति तथा देवमनुष्यादिशरीरेषु स्वत एव जीवात्मनामनेकत्वं जन्ममरणादिविकारविशिष्टत्वं सुखादिभाक्त्वं च येन विजानाति तज्ज्ञानमयथाग्राहऋत्वाद्वाजसम् । यज्ञदानादिकर्मसंभावितरजोदोषविशिष्टान्तःकरणवृत्तित्वाच्च राजसं बन्धस्यैव कारणं नतु मुक्तेरित्यर्थः ।  
+तामसज्ञानस्यलक्षणमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पृथगिति । प्रतिशरीरं पृथक्त्वेन यज्ज्ञानं नानाभावान् चिदाभासान् पृथग्विधान् सर्वेषु भूतेषु शरीरेषु वेत्ति विजानाति ज्ञानस्य कर्तृत्वासंभवात् येन ज्ञानेन वेत्ति तज्ज्ञानं राजसं रजोगुणनिर्वृत्तं विद्धि ।  
+तामसज्ञानमाह—
 </details>
 </details>
 
@@ -150,6 +173,11 @@ body.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.21॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The knowledge, which merely apprehends separateness in all beings, i.e., the various things to be of different nature, that knowledge know thou to be Ràjasa.
 </details>
 </details>
 
@@ -239,6 +267,16 @@ different-that is regarded to be of the Rajas (Strand).
 ज्ञानम् knowledge; नानाभावान् various entities; पृथग्विधान् of distinct kinds; वेत्ति knows; सर्वेषु (in) all; भूतेषु in beings; तत् that;
 ज्ञानम् knowledge; विद्धि know; राजसम् Rajasic.Commentary Knowledge which sees As knowledge cannot be an agent; this should be interpreted to mean knowledge by which one sees.Entities Selves or souls.Different from one another Regarding them as different in different bodies.The knowledge that is led by the idea of separateness is passionate.
 Enveloping as it does the manifold creation with the veil of separateness; it deludes even the wise man. Owing to passionate knowledge; beings appear to be separate and the perception of unity is also lost sight of. That knowledge which beholds multiplicity in created objects and differentiates them as being small or great; according to their form and size; is of passionate nature and tainted. A man with passionate knowledge sees diversity everywhere. He beholds the many only.Now I will explain to thee; O Arjuna; knowledge that is of the ality of darkness; in order that thou mayest avoid it.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But the knowledge by which one sees as distinct, in all beings, different entities of various kinds, should be known to be Rājasika.
+</details>
+
+<details><summary>Telang</summary>
+
+Know that knowledge to be passionate, which is (based) on distinctions (between different entities), which sees in all things various entities of different kinds.
 </details>
 </details>
 

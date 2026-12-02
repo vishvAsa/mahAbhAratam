@@ -29,6 +29,11 @@ title_full = "240 दुर्योधनका सेनासहित वन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "King Duryodhana then moving from forest to forest, at last approached the cattle-stations, and encamped his troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दुर्योधनो राजा तत्र तत्र वने वसन्।  
@@ -44,6 +49,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अथेति । चक्रे कृतवान् ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समङ्गो नाम वल्लभ इत्यत्र वल्लभः गोपालः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -53,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And his attendants, selecting a well-known and delightful spot that abounded in water and trees and that possessed every convenience constructed an abode for him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +94,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And near enough to the royal residence they also erected separate abodes for Kama and Sakuni and the brothers of the king. And the king beheld his cattle by hundreds and thousands and examining their limbs and marks supervised their tale. And he caused the calves to be marked and took note of those that required to be tamed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +145,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he also counted those kine whose calves had not yet been weaned.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्कयामास वत्सांश्च जज्ञे चोपसृतांस्त्वपि।  
@@ -149,6 +174,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And completing the task of tale by marking and counting every calf that was three years old, the Kuru prince, surrounded by the cowherds, began to sport and wander cheerfully.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +211,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the citizens also and the soldiers by thousands began to sport, as best pleased them, in those woods, like the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च पौरजनः सर्वः सैनिकाश्च सहस्रशः।  
@@ -206,6 +241,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the herdsmen, well skilled in singing and dancing and instrumental music, and virgins decked in ornaments, began to minister to the pleasures of Dhritarashtra's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गोपाः प्रगातारः कुशला नृत्यवादने।  
@@ -225,6 +265,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king surrounded by the ladies of the royal household began cheerfully to distribute wealth and food and drinks of various kinds amongst those that sought to please him, according to their desires.
+
+"And the king, attended by all his followers, began also to slay hyenas and buffaloes and deer and gayals and bears and boars all around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +313,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king, piercing by his shafts those animals by thousands in deep forest, caused the deer to be caught in the more delightful parts of the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ताञ्छरैर्विनिर्भिद्य गजांश्च सुबहून् वने।  
@@ -288,6 +340,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drinking milk and enjoying, O Bharata, various other delicious articles and beholding, as he proceeded, many delightful forests and woods swarming with bees inebriate with floral honey and resounding with the notes of the peacock, the king at last reached the sacred lake of Dwaitavana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोरसानुपयुञ्जान उपभोगांश्च भारत ।  
@@ -309,6 +366,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the spot which the king reached swarmed with bees inebriate with floral honey, and echoed with the mellifluous notes of the blue-throated jay and was shaded by Saptacchadas and punnagas and Vakulas. And the king graced with high prosperity proceeded thither like the thunder-wielding chief of the celestials himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +396,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O thou best of the Kuru race, King Yudhishthira the just, endued with high intelligence, was then, O monarch, residing in the vicinity of that lake at will and celebrating with his wedded wife, the daughter of Drupada, the diurnal sacrifice called Rajarshi, according to the ordinance sanctioned for the celestials and persons living in the wilderness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +432,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 साद्यस्केन एकाहसाध्येन ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्मारणं समयम् इत्यत्र स्मारणं स्मरणयोग्यम् ।
+
+उद्विग्नवासोऽविस्रम्भात् इत्यत्र तत्र पाण्डवानां वासः आश्रमः अविस्रम्भात् भवतामविश्वासात् उद्विग्नवासः उद्वेगः फलमूलापहारादिना भयं तेन युक्तो भविष्यति । भवदीयाः (क) किञ्चिदुपद्रवं करिष्यन्तीति भावः ।
+
+ईजे राजर्षियज्ञेन इत्यत्र राजर्षीणां योग्ययज्ञेन सद्यस्केन तस्मिन् दिन एव क्रियमाणेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -374,6 +450,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, having reached that spot, Duryodhana commanded his men by thousands, saying, 'Let pleasure-houses be constructed soon.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +476,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus commanded, those doers of the king's behests replying to the Kruru chief with the words, 'So be it,' went towards the banks of the lake for constructing pleasure-houses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तथेत्येव कौरव्यमुक्त्वा वचनकारिणः।  
@@ -414,6 +500,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as the picked soldiers of Dhritarashtra's son, having reached the region of the lake, were about to enter the gates of the wood, a number of Gandharvas appeared and forbade them to enter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +531,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For, O monarch, the king of the Gandharvas accompanied by his followers, had come thither beforehand, from the abode of Kuvera. And the king of the Gandharvas had also been accompanied by the several tribes of Apsaras, as also by the sons of the celestials And intent upon sport, he had come to that place for merriment, and occupying it, had closed it against all comers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +606,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the attendants of the (Kuru) king, finding the lake closed by the king of the Gandharvas, went back, O monarch, to where the royal Duryodhana was. And Duryodhana having heard these words, despatched a number of his warriors difficult of being subjugated in battle, commanding them to drive away the Gandharvas. And those warriors who formed the vanguard of the Kuru army, hearing these words of the king, went back to the lake of Dwaitavana and addressing the Gandharvas, said, 'The mighty king Duryodhana--the son of Dhritarashtra--is coming, hither for sport.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा राज्ञः सेनाग्रयायिनः।  
@@ -551,6 +652,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 विजिहीर्षुर्विहर्तुमिच्छुः । उपसर्पत तत्समीपं गच्छत ॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विजिहीर्षुरिह इत्यत्र विजिहीर्षुः विहारं कर्तुमिच्छुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -560,6 +666,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Stand ye aside, therefore!' Thus addressed by them, O king, the Gandharvas laughed and replied unto those men in these harsh words: 'Your wicked king Duryodhana must be destitute of sense.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +732,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How else could he have thus commanded us that are dwellers of heaven, as if indeed, we were his servants? Without forethought, ye also are doubtless on the point of death; for senseless idiots as ye are, ye have dared to bring us his message! Return ye soon to where that king of the Kurus is, or else go this very day to the abode of Yama.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छध्वं त्वरिताः सर्वे यत्र राजा स कौरवः।  
@@ -637,6 +753,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 गच्छध्वं त्वरिताः सर्वे यत्र राजा स कौरवः।  
 न चेदचैव गच्छध्वं धर्मराजनिवेशनम्॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्मराजनिवेशनं यमपुरम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -646,6 +767,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the Gandharvas, the advanced guard of the king's army ran back to the place where the royal son of Dhritarashtra was."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

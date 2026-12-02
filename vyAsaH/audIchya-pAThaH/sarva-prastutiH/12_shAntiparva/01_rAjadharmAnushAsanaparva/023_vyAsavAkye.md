@@ -29,6 +29,11 @@ title_full = "023 व्यासजीका शंख और लिखित�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Thus addressed by Arjuna of curly hair, the Kuru king born of Kunti remained speechless. Then the island-born (Vyasa) said these words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु कौन्तेयो गुडाकेशेन पाण्डवः।  
@@ -59,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'The words of Arjuna, O amiable Yudhishthira, are true. The highest religion, as declared by the scriptures, depends on the duties of domesticity. Thou art acquainted with all duties. Do thou then duly practise the duties prescribed for thee (viz., the duties of domesticity). A life of retirement in the woods, casting off the duties of domesticity, has not been laid down for thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीभत्सोर्वचनं सौम्य सत्यमेतद् युधिष्ठिर।  
@@ -83,6 +93,11 @@ _व्यासजी बोले—_ सौम्य युधिष्ठि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods, Pitris, guests, and servants, all depend (for their sustenance) upon the person leading a life of domesticity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +144,11 @@ _व्यासजी बोले—_ सौम्य युधिष्ठि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou then support all these, O lord of the earth!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयांसि पशवश्चैव भूतानि च जनाधिप।  
@@ -148,6 +168,11 @@ _व्यासजी बोले—_ सौम्य युधिष्ठि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Birds and animals and various other creatures, O ruler of men, are supported by men leading domestic lives. He, therefore, that belongs to that mode of life is superior (to all others). A life of domesticity is the most difficult of all the four modes of life. Do thou practise that mode of life then, O Partha, which is difficult of being practised by persons of unrestrained sense.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +199,11 @@ _व्यासजी बोले—_ सौम्य युधिष्ठि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast a good knowledge of all the Vedas. Thou hast earned great ascetic merit. It behoveth thee, therefore, to bear like an ox the burthen of thy ancestral kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदज्ञानं च ते कृत्स्नं तपश्चाचरितं महत्।  
@@ -194,6 +224,11 @@ _व्यासजी बोले—_ सौम्य युधिष्ठि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Penances, sacrifices, forgiveness, learning, mendicancy, keeping the senses under control, contemplation, living in solitude, contentment, and knowledge (of Brahma), should, O king, be striven after by Brahmanas to the best of their ability for the attainment of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +266,11 @@ _व्यासजी बोले—_ सौम्य युधिष्ठि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall now tell thee the duties of Kshatriyas. They are not unknown to thee. Sacrifice, learning, exertion, ambition, wielding 'the rod of punishment,' fierceness, protection of subjects., knowledge of the Vedas, practise of all kinds of penances, goodness of conduct, acquisition of wealth, and gifts to deserving persons,--these, O king, well performed and acquired by persons of the royal order, secure for them both this world and the next, as heard by us. Amongst these, O son of Kunti, wielding the rod of chastisement has been said to be the foremost. Strength must always reside in a Kshatriya, and upon strength depends chastisement. Those duties that I have mentioned are, O king, the principal ones for Kshatriyas and contribute greatly to their success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +329,11 @@ _व्यासजी बोले—_ सौम्य युधिष्ठि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vrihaspati, in this connection, sang this verse: 'Like a snake devouring a mouse, the Earth devours a king that is inclined to peace and a Brahmana that is exceedingly attached to a life of domesticity.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एता विद्याः क्षत्रियाणां राजन्‌ संसिद्धिकारिकाः।  
@@ -340,6 +385,13 @@ _व्यासजी बोले—_ सौम्य युधिष्ठि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is heard again that the royal sage Sudyumna, only by wielding the rod of chastisement, obtained the highest success, like Daksha himself, the son of Prachetas.' [^g12_12_23_2_n1]
+
+[^g12_12_23_2_n1]: Literally, the absence of contentment with present prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुद्युम्नश्चापि राजर्षिः श्रूयते दण्डधारणात्।  
@@ -364,6 +416,11 @@ _व्यासजी बोले—_ सौम्य युधिष्ठि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira said, 'O holy one, by what acts did Sudyumna, that lord of the earth, obtain the highest success?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +467,13 @@ _व्यासजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to hear the history of that king!'
+
+"Vyasa said, 'In this connection is cited this old history.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोरावसथावास्तां रमणीयौ पृथक् पृथक्।  
@@ -441,6 +505,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There were two brothers, viz., Sankha and Likhita, of rigid vows. The two brothers had two separate dwellings both of which were beautiful. Situate by the bank of the stream called Vahuda, both of those residences were adorned with trees that were always burthened with flowers and fruits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिल्लिखितः शंखस्याश्रममागतः ।  
@@ -461,6 +530,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once on a time Likhita came to the residence of his brother Sankha. At that time, however, Sankha had gone out of his asylum on no fixed purpose. Arrived at the asylum of his brother, Likhita plucked many ripe fruits. Obtaining them the regenerate Likhita began to eat them without any qualms of conscience. While still employed in the act of eating, Sankha came back to his retreat. Beholding him eating, Sankha addressed his brother, saying, 'Whence have these fruits been obtained and for what reason art thou eating them?' Approaching his elder brother and saluting him, Likhita smilingly replied, saying, 'I have taken them even from this retreat.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +618,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Filled with great rage, Sankha said unto him, 'Thou hast committed theft by thyself taking these fruits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीत् तथा शंखस्तीव्ररोषसमन्वितः ।  
@@ -598,6 +677,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go and approaching the king confess to him what thou hast done. Tell him, O best of kings, I have committed the offence of approaching what was not given to me. Knowing me for a thief and observing the duty of thy order, do thou soon inflict upon me, O ruler of men, the punishment of a thief.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तस्तस्य वचनात् सुद्युम्नं स नराधिपम्।  
@@ -617,6 +701,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, the highly blessed Likhita of rigid vows, at the command of his brother, proceeded to king Sudyumna. Hearing from his gate-keepers that Likhita had come, king Sudyumna, with his counsellors, advanced (for receiving the sage).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -643,6 +732,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meeting him, the king addressed that foremost of all persons conversant with duties, saying, 'Tell me, O revered one, the reason of thy coming. Regard it as already accomplished.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीत् समागम्य स राजा धर्मवित्तमम्।  
@@ -662,6 +756,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus questioned, that regenerate sage said unto Sudyumna, 'Do thou promise first that thou wilt achieve it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -718,6 +817,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It will then behove thee, after hearing me, to accomplish that promise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमाणं चेन्मतो राजा भवतो दण्डधारणे।  
@@ -773,6 +877,11 @@ _सुद्युम्नने कहा—_ ब्राह्मणशि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull among men, I ate some fruits that had not been given me by my elder brother. Do thou, O monarch, punish me for it without delay.' Sudyumna answered, 'If the king be regarded as competent to wield the rod of chastisement, he should be regarded, O bull among Brahmanas, as equally competent to pardon. Purified in respect of thy act, O thou of high vows, consider thyself as pardoned. Tell me now what other wishes thou hast. I shall certainly accomplish those commands of thine!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संछन्द्यमानो ब्रह्मर्षिः पार्थिवेन महात्मना।  
@@ -800,6 +909,11 @@ _व्यासजीने कहा—_ महामना राजा स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa continued, 'Thus honoured by the high-souled king, the regenerate sage Likhita, however, did not solicit him for any other favour. Then that ruler of the earth caused the two hands of the high-souled Likhita to be cut off, whereupon the latter, bearing the punishment, went away. Returning to his brother Sankha, Likhita, in great affection, said, 'It behoveth thee now to pardon this wretch that hath been duly punished (for what he did).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पृथिवीपालो लिखितस्य महात्मनः।  
@@ -825,6 +939,11 @@ _व्यासजीने कहा—_ महामना राजा स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sankha said, I am not angry with thee, nor hast thou injured me, O foremost of all persons conversant with duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -891,6 +1010,11 @@ _शंख बोले—_ धर्मज्ञ! मैं तुमपर क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy virtue, however, had suffered a shock. I have rescued thee from that plight. Proceed without delay to the river Vahuda and gratify duly, with oblations of water, the gods, Rishis and the Pitris, and never again set thy heart on sin.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं गत्वा बाहुदां शीघ्रं तर्पयस्व यथाविधि।  
@@ -917,6 +1041,11 @@ _शंख बोले—_ धर्मज्ञ! मैं तुमपर क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of Sankha, Likhita performed his ablutions in the sacred stream and set about for commencing the water-rite. Upon this, two hands, resembling two lotuses, appeared at the extremities of his stumps. Filled with wonder he came back to his brother and showed him the two hands. Sankha said unto him, 'All this has been accomplished by me through my penances. Do not be surprised at it. Providence hath been the instrument here.' Likhita answered, 'O thou of great splendour, why didst thou not purify me at first, when, O best of regenerate ones, such was the energy of thy penances?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -950,6 +1079,11 @@ _शंख बोले—_ धर्मज्ञ! मैं तुमपर क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sankha, said, 'I should not have acted otherwise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1010,6 +1144,11 @@ _तब लिखितने पूछा—_ महातेजस्वी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am not thy chastiser. The ruler (who has punished thee) has been himself purified, as also thyself, along with the Pitris!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्मया कार्यं नाहं दण्डधरस्तव।  
@@ -1035,6 +1174,11 @@ _शंख बोले—_ भाई! यह ठीक है, मैं ऐस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa continued, 'That king, O eldest son of Pandu, became eminent by this act and obtained the highest success like the lord Daksha himself!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा पाण्डवश्रेष्ठ श्रेयान् वै तेन कर्मणा।  
@@ -1054,6 +1198,11 @@ _व्यासजी कहते हैं—_ पाण्डवश्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this is the duty of Kshatriyas, viz., the ruling of subjects. Any other, O monarch, would be regarded as a wrong path for them. Do not give way to grief. O best of all persons conversant with duty, listen to the beneficial words of this thy brother. Wielding the rod of chastisement, O king, is the duty of kings and not the shaving of the head.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

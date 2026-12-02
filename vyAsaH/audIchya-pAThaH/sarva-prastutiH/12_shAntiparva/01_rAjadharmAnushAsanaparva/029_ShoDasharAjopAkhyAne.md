@@ -29,6 +29,11 @@ title_full = "029 श्रीकृष्णके द्वारा नार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "The foremost of kings, viz., Yudhishthira the son of Dharma, still remaining speechless, Pandu's son Arjuna addressed Krishna and spoke as follows:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्याहरति राजेन्द्रे धर्मपुत्रे युधिष्ठिरे।  
@@ -59,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'This scorcher of foes, viz., Dharma's son, is burning with grief on account of his (slaughtered) kinsfolk.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातिशोकाभिसंतप्तो धर्मपुत्रः परंतपः ।  
@@ -78,6 +88,11 @@ _अर्जुन बोले—_ माधव! शत्रुओंको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Comfort him, O Madhava I Once more, O Janardana, all of us have fallen into great danger. It behoveth thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +124,11 @@ _अर्जुन बोले—_ माधव! शत्रुओंको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O mighty-armed one, to dispel his grief.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु गोविन्दो विजयेन महात्मना।  
@@ -134,6 +154,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Thus addressed by the high-souled Arjuna, the lotus-eyed Govinda of unfading glory turned his face towards the king. Kesava could not by any means be disregarded by Yudhishthira. From the earliest years Govinda was dearer to Yudhishthira than Arjuna himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनतिक्रमणीयो हि धर्मराजस्य केशवः।  
@@ -153,6 +178,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking up the king's hand adorned with sandal-paste and looking like a column of marble, the mighty-armed Saurin began to speak, gladdening (the hearts of all who listened to him). His face, adorned with teeth and eyes that were very beautiful, shone brightly like a full-blown lotus at sunrise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +208,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, "Do not, O tiger among men, indulge in such grief that emaciates thy body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +244,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They who have been slain in this battle will on no account be got back.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा कृथाः पुरुषव्याघ्र शोकं त्वं गात्रशोषणम्।  
@@ -233,6 +273,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those Kshatriyas, O king, that have fallen in this great battle, are even, like objects that one acquires in one's dreams and that vanish when one awakes. All of them were heroes and ornaments of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +304,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They were vanquished while rushing with faces towards their foes. No one amongst them was slain with wounds on the back or while flying away. All of them, having contended with heroes in great battle and having cast off their life-breaths then, have, sanctified by weapons, proceeded to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेऽप्यभिमुखाः शूरा विजिता रणशोभिनः।  
@@ -284,6 +334,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee not to grieve for them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +367,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Devoted to the duties of Kshatriyas, possessed of courage, perfectly conversant with the Vedas and their branches, all of them have attained to that blissful end which is obtainable by heroes. It behoveth thee not to grieve for them after hearing of those high-souled lords of the earth, of ancient days, that departed from this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रधर्मरताः शूरा वेदवेदाङ्‌गपारगाः ।  
@@ -338,6 +398,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this connection is cited the old discourse of Narada before Srinjaya when the latter was deeply afflicted with grief on account of the death of his son. (Narada said),--Subject to happiness and misery, myself, thyself and all creatures, O Srinjaya, shall have to die. What cause then is there for sorrow. Listen to me as I recite the great blessedness of (some) ancient king. Hear me with concentrated attention. Thou shalt then, O king, cast off thy grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +466,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listening to the story of those high-souled lords of the earth, abate thy sorrow. O, hear me as I recite their stories to thee in detail.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभाग्यं पुरा राज्ञां कीर्त्यमानं मया शृणु ॥ १५ ॥  
@@ -431,6 +501,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By listening to the charming and delightful history of those kings of ancient times, malignant stars may be propitiated and the period of one's life be increased.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +560,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We hear, O Srinjaya, that there was a king of the name of Marutta who was the son of Avikshit. Even he fell a prey to death. The gods with Indra and Varuna and Vrihaspati at their head came to sacrifice, called Viswasrij, performed by that high-souled monarch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आविक्षितं मरुत्तं च मृतं सृञ्जय शुश्रुम ॥ १८ ॥  
@@ -521,6 +601,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Challenging Sakra, the chief of the gods, that king vanquished him in battle. The learned Vrihaspati, from desire of doing good unto Indra, had refused to officiate at Marutta's sacrifice. Thereupon Samvarta, the younger brother of Vrihaspati, acceded to the king's request.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स्पर्धयायजच्छक्रं देवराजं पुरंदरम्।  
@@ -553,6 +638,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+During the rule of that king, O best of monarchs, the earth yielded crops without being tilled and was adorned with diverse kinds of ornaments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् प्रशासति महीं नृपतौ राजसत्तम।  
@@ -579,6 +669,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the sacrifice of that king, the Viswedevas sat as courtiers, the Maruts acted as distributors (of food and presents) and the high-souled Sadhyas were also present. In that sacrifice of Marutta, the Maruts drank Soma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +702,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sacrificial presents the king made surpassed (in value) those ever made by the gods, the Gandharvas, and men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरुद्‌गणा मरुत्तस्य यत् सोममपिबंस्ततः।  
@@ -631,6 +731,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When even that king, O Srinjaya, who transcended thee in religious merit, knowledge, renunciation, and affluence, and who was purer than thy son, felt a prey to death, do not grieve for thy son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -663,6 +768,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was another king of the name of Suhotra the son of Atithi. We hear, O Srinjaya, that even he fell a prey to death. During his rule, Maghavat showered gold for one whole year upon his kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहोत्रं चैवातिथिनं मृतं सृंजय शुश्रुम।  
@@ -689,6 +799,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Obtaining that king for her lord, the earth became in reality (and not in name only as before) Vasumati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यनामा वसुमती यं प्राप्यासीज्जनाधिपम्।  
@@ -708,6 +823,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The rivers, during the sway of that king, bore golden tortoises, crabs, alligators, sharks, and porpoises, for the adorable Indra, O king, had showered these upon them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -735,6 +855,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding those golden fishes and sharks and tortoises in hundreds and thousands, Atithi's son became filled with wonder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यान् पातितान्‌ दृष्ट्वा मत्स्यान् मकरकच्छपान्।  
@@ -754,6 +879,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Collecting that vast wealth of gold that covered the earth, Suhotra performed a sacrifice at Kurujangala and gave it away unto the Brahmanas, When that king, O Srinjaya, who transcended thee in the four attributes of religious merit, knowledge, renunciation, and affluence, and who was purer than thy son, felt a prey to death, do not grieve for thy son (that is dead). Thy son never performed a sacrifice and never made gifts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -775,6 +905,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowing this, pacify thy mind and do not give away to grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -804,6 +939,13 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We hear also, O Srinjaya, that Vrihadratha the king of the Angas, fell a prey to death. He gave away I hundred thousand steeds.
+
+A hundred thousand maidens also, adorned with golden ornaments, he gave away as presents in a sacrifice he performed. A hundred thousand elephants also of the best breed, he gave away as presents in another sacrifice performed by him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,6 +1014,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A hundred millions also of bulls, adorned with golden chains, with thousands of kine accompanying them, he gave away as sacrificial presents.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं शतसहस्राणि वृषाणां हेममालिनाम् ॥ ३४ ॥  
@@ -897,6 +1044,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While the king of Anga performed his sacrifice by the hill called Vishnupada, Indra became intoxicated with the Soma he drank, and the Brahmanas with the presents they received.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -924,6 +1076,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the sacrifices, O monarch, numbering by hundreds, that this king performed of old, the presents he made far surpassed those ever made by the gods, the Gandharvas, and men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य यज्ञेषु राजेन्द्र शतसंख्येषु वै पुरा ॥ ३६ ॥  
@@ -949,6 +1106,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No other man was born, or will ever be born, that gave or will give away so much wealth as was given away by the king of the Angas in the seven sacrifices he performed, each of which was characterised by the consecration of the Soma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -977,6 +1139,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When, O Srinjaya, this Vrihadratha even, who was thy superior in the four attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1008,6 +1175,13 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We hear also, O Srinjaya, that Sivi, the son of Usinara, fell a prey to death. That king swayed the whole earth as one sways the leathern shield in his hand. Riding on a single car that proved victorious in every battle, king Sivi caused the whole earth to resound with the rattle of his wheels and subjugated all monarchs.
+
+Usinara's son Sivi gave away, in a sacrifice, all the kine and horses he had, both domestic and wild.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1087,6 +1261,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Creator himself thought that no one amongst the kings of the past or the future had or would have the ability to bear the burthen, O Srinjaya, that Usinara's son Sivi, that foremost of kings, that hero who was possessed of prowess equal to that of Indra himself, bore. Do not, therefore, grieve or thy son who never performed any sacrifice nor made any gift.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वोढारं धुरं तस्य कश्चिन्मेने प्रजापतिः ॥ ४२ ॥  
@@ -1117,6 +1296,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O Srinjaya, when Sivi, who was far superior to thee in the four attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदक्षिणमयज्वानं मा पुत्रमनुतप्यथाः ।  
@@ -1144,6 +1328,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We hear, O Srinjaya, that the high-souled Bharata also, the son of Dushmanta and Sakuntala, who had a vast and well-filled treasury, fell a prey to death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1173,6 +1362,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Devoting three hundred horses unto the gods on the banks of the Yamuna, twenty on the banks of the Saraswati, and fourteen on the banks of Ganga, that king of great energy, in days of old, performed (in this order) a thousand Horse-sacrifices and a hundred Rajasuyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो बद्‌ध्वा त्रिशतं चाश्वान् देवेभ्यो यमुनामनु।  
@@ -1198,6 +1392,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No one amongst the kings of the earth can imitate the great deeds of Bharata, even as no man can, by the might of his arms, soar into the welkin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1225,6 +1424,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Erecting numerous sacrificial altars, he gave away innumerable horses and untold wealth unto the sage Kanwa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1257,6 +1461,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When even he, O Srinjaya, who was far superior to thee in the four attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
@@ -1283,6 +1492,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We hear, O Srinjaya, that Rama also, the son of Dasaratha, fell a prey to death. He always cherished his subjects as if they were the sons of his own loins. In his dominions there were no widows and none that was helpless. Indeed, Rama in governing his kingdom always acted like his father Dasaratha. The clouds, yielding showers season ably, caused the crops to grow abundantly. During the period of his rule, food was always abundant in his kingdom. No death occurred by drowning or by fire. As long as Rama governed it, there was no fear in his kingdom of any disease. Every man lived for a thousand years, and every man was blessed with a thousand children. During the period of Rama's sway, all men were whole and all men attained the fruition of their wishes. The very women did not quarrel with one another, what need then be said of the men? During his rule his subjects were always devoted to virtue. Contented, crowned with fruition in respect of all the objects of their desire, fearless, free, and wedded to the vow of truth, were all the people when Rama governed the kingdom. The trees always bore flowers and fruit and were subject to no accidents. Every cow yielded milk filling a drona to the brim.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामं दाशरथिं चैव मृतं सृंजय शुश्रुम।  
@@ -1308,6 +1522,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having dwelt, in the observance of severe penances, for four and ten years in the woods, Rama performed ten Horse-sacrifices of great splendour and to them the freest access was given to all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1348,6 +1567,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of youth, of a dark complexion, with red eyes, he looked like the leader of an elephantine herd.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1419,6 +1643,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With aims stretching down to his knees and of handsome face, his shoulders were like those of a lion and the might of his arms great.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1510,6 +1739,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ascending upon the throne of Ayodhya, he ruled for ten thousand and ten hundred years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशवर्षसहस्राणि दशवर्षशतानि च ।  
@@ -1535,6 +1769,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When, he O Srinjaya, who transcended thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1563,6 +1802,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We hear, O Srinjaya, that king Bhagiratha also died. In one of the sacrifices of that king, intoxicated with the Soma he had drunk, Indra, the adorable chastiser of Paka and the chief of the gods, vanquished, by putting forth the might of his arms, many thousands of Asuras. King Bhagiratha, in one of the sacrifices he performed, gave away a million of maidens adorned with ornaments of gold. Each of those maidens sat upon a car and unto each car were attached four steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1593,6 +1837,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With each car were a hundred elephants, all of the foremost breed and decked with chains of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1639,6 +1888,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behind each elephant were a thousand steeds, and behind each steed a thousand kine, and behind each cow a thousand goats and sheep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रमश्वा एकैकं हस्तिनं पृष्ठतोऽन्वयुः।  
@@ -1665,6 +1919,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(The river-goddess) Ganga, named (from before) Bhagirathi, sat upon the lap of this king dwelling near (her stream), and from this incident she came to be called Urvasi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपह्वरे निवसतो यस्याङ्के निषसाद ह।  
@@ -1690,6 +1949,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The triple-coursed Ganga had agreed to be the daughter of Bhagiratha of Ikshvaku's race, that monarch ever engaged in the performance of sacrifices with presents in profusion unto the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिदक्षिणमिक्ष्वाकुं यजमानं भगीरथम् ।  
@@ -1709,6 +1973,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he, O Srinjaya, who transcended thee in respect of the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1736,6 +2005,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We hear, O Srinjaya, that the high-souled Dilipa also fell a prey to death. The Brahmanas love to recite his innumerable deeds. In one of his great sacrifices that king, with heart fully assenting, gave away the entire earth, abounding with wealth, unto the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिलीपं च महात्मानं मृतं सृंजय शुश्रुम।  
@@ -1762,6 +2036,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In each sacrifice performed by him, the chief priest received as sacrificial fee a thousand elephants made of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इमां वसुसम्पूर्णां वसुधां वसुधाधिपः।  
@@ -1782,6 +2061,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In one of his sacrifices, the stake (set up for slaughtering the victims) was made of gold and looked exceedingly beautiful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्येह यजमानस्य यज्ञे यज्ञे पुरोहितः।  
@@ -1801,6 +2085,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Discharging the duties assigned to them, the gods having Sakra for their chief, used to seek the protection of that king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1823,6 +2112,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon that golden stake possessed of great effulgence and decked with a ring, six thousand Gods and Gandharvas danced in joy, and Viswavasu himself, in their midst played on his Vina the seven notes according to the rules that regulate their combinations. Such was the character of Viswavasu's music that every creature (whatever he might be) thought that the great Gandharva was playing to him alone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1855,6 +2149,13 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No other monarch could imitate this achievement of king Dilipa.
+
+The elephants of that king, intoxicated and adorned with housings of gold, used to lie down on the roads. Those men proceeded to heaven that succeeded in obtaining a sight even of the high-souled king Dilipa who was ever truthful in speech and whose bow could bear a hundred foes equal in energy to a hundred Anantas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् राज्ञो दिलीपस्य राजानो नानुचक्रिरे।  
@@ -1882,6 +2183,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These three sounds never ceased in Dilipa's abode, viz., the voice of Vedic recitations, the twang of bows, and cries of Let it be given.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयः शब्दा न जीर्यन्ते दिलीपस्य निवेशने।  
@@ -1901,6 +2207,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he, O Srinjaya, who transcended thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1928,6 +2239,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yuvanaswa's son Mandhatri also, O Sanjaya, we have heard, fell a prey to death. The deities named Maruts extracted that child from his sire's stomach through one of its sides. Sprung from a quantity of clarified butter that had been sanctified by mantras (and that had by mistake been quaffed by his sire instead of his sire's spouse) Mandhatri was born in the stomach of the high-souled Yuvanaswa. Possessed of great prosperity, king Mandhatri conquered the three worlds. Beholding that child of celestial beauty lying on the lap of his sire, the God asked one another, 'From whom shall this child obtain suck?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मान्धातारं यौवनाश्वं मृतं सृंजय शुश्रुम।  
@@ -1953,6 +2269,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Indra approached him, saying, 'He shall obtain stick even from me!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2005,6 +2326,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From this circumstance, the chief of the deities came to call the child by the name of Mandhatri.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मामेव धास्यतीत्येवमिन्द्रोऽथाभ्युपपद्यत ।  
@@ -2031,6 +2357,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From the nourishment of that high-souled child of Yuvanaswa, the finger of Indra, placed in his mouth, began to yield a jet of milk.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु पयसो धारां पुष्टिहेतोर्महात्मनः।  
@@ -2050,6 +2381,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sucking Indra's finger, he grew up into a stout youth in a hundred days, In twelve days he looked like one of twelve years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2076,6 +2412,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole earth in one day came under the sway of that high-souled and virtuous and brave king who resembled Indra himself for prowess in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमिमं पृथिवी सर्वा एकाह्ना समपद्यत।  
@@ -2096,6 +2437,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He vanquished king Angada, Marutta, Asita, Gaya, and Vrihadratha the king of the Angas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चाङ्गारं तु नृपतिं मरुत्तमसितं गयम्।  
@@ -2115,6 +2461,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Yuvanaswa's son fought in battle with Angada, the Gods thought that the firmament was breaking with the twang of his how.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2141,6 +2492,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole earth from where the Sun rises to where he sets is said to be the field of Mandhatri.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र सूर्य उदेति स्म यत्र च प्रतितिष्ठति।  
@@ -2162,6 +2518,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having performed Horse-sacrifices and a hundred Rajasuyas, he gave unto the Brahmanas many Rohita fishes. Those fishes were each ten Yojanas in length and one in breadth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2218,6 +2579,13 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those that remained after gratifying the Brahmanas were divided amongst themselves by the other classes. When he, O Srinjaya, who transcended thee in respect of the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead. We hear, O Sanjaya, that Yayati, the son of Nahusha, also fell a prey to death. Having subjugated the whole world with its seas, he journeyed through it, decking it with successive sacrificial altars the intervals between which were measured by throws of a heavy piece of wood.
+
+Indeed, he reached the very shores of the sea as he proceeded performing great sacrifices (on those altars along his way).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिं नाहुषं चैव मृतं सृंजय शुश्रुम।  
@@ -2255,6 +2623,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having performed a thousand sacrifices and a hundred Vajapeyas, he gratified the foremost of Brahmanas with three mountains of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्ट्वा क्रतुसहस्रेण वाजपेयशतेन च।  
@@ -2281,6 +2654,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having slain many Daityas and Danavas duly arrayed in battle, Nahusha's son, Yayati, divided the whole earth (among his children).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढेनासुरयुद्धेन हत्वा दैतेयदानवान् ।  
@@ -2305,6 +2683,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At last discarding his other sons headed by Yadu and Drahyu, he installed (his youngest son) Puru on his throne and then entered the woods accompanied by his wife, When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2363,6 +2746,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We hear, O Srinjaya, that Amvarisha also, the son of Nabhaga, fell a prey to death. That protector (of the world) and foremost of kings was regarded by his subjects as the embodiment of virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अम्बरीषं च नाभागं मृतं सृंजय शुश्रुम।  
@@ -2389,6 +2777,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That monarch, in one of his sacrifices, assigned to the Brahmanas, for waiting upon them, a million of kings who had themselves performed thousands of sacrifices each.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः सहस्रं सहस्राणां राज्ञामयुतयाजिनाम्।  
@@ -2413,6 +2806,13 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Men of piety praised Amvarisha, the son of Nabhaga, saying that such feats had never been achieved before nor would their like be achieved in the future.
+
+Those hundreds upon hundreds and thousands upon thousands of kings (that had at the command of Amvarisha waited at his sacrifices upon the Brahmanas that came there) became (through Amvarisha's merits) crowned with the fruits of the Horse-sacrifice, and followed their lord by the Southern-path (to regions or brightness and bliss).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2464,6 +2864,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy child that is dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
@@ -2490,6 +2895,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We hear, O Srinjaya, that Sasavindu also, the son of Chitrasena, felt a prey to death. That high-souled king had a hundred thousand wives, and million of sorts. All of them used to wear golden armour and all of them were excellent bowmen. Each of those princes married a hundred princesses, and each princess brought a hundred elephants. With each of those elephants were a hundred cars. With each car were a hundred steeds, all of good breed and all decked with trappings of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2553,6 +2963,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With each steed were a hundred kine, and with each cow were a hundred sheep and goats.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथे रथे शतं चाश्वा देशजा हेममालिनः।  
@@ -2573,6 +2988,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This countless wealth, O monarch, Sasavindu gave away, in a Horse-sacrifice, unto the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् धनमपर्यन्तमश्वमेधे महामखे ।  
@@ -2592,6 +3012,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy child that is dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2619,6 +3044,13 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We hear, O Srinjaya, that Gaya also, the son of Amurtarayas, fell a prey to death.
+
+For a hundred years, that king subsisted upon the remains of sacrificial food. (Pleased with such devotion) Agni desired to give him boons. The boons solicited by Gaya were, 'Let my wealth be inexhaustible even if I give ceaselessly. Let my regard for virtue exist for ever. Let my heart ever take pleasure in Truth, through thy grace, O cater of sacrificial libations.' It hath been heard by us that king Gaya obtained all those wishes from Agni.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गयं चामूर्तरयसं मृतं शुश्रुम सृंजय।  
@@ -2645,6 +3077,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On days of the new moon, on those of the full moon, and on every fourth month, for a thousand years, Gaya repeatedly performed the Horse-sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2708,6 +3145,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rising (at the completion of every sacrifice) he gave away a hundred thousand kine and hundreds of mules (unto the Brahmanas) during this period.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं गवां सहस्राणि शतमश्वतराणि च।  
@@ -2727,6 +3169,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That bull among men gratified the gods with Soma, the Brahmanas with wealth, the Pitris with Swadha, and the women with the accomplishment of all their wishes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2773,6 +3220,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In his great Horse-sacrifice, king Gaya caused a golden ground to be made, measuring a hundred cubits in length and fifty in breadth, and gave it away as the sacrificial fee. That foremost of men, viz., Gaya, the son of Amurtarayas, gave away as many kine as there are sand grains, O king, in the river Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत्यः सिकता राजन् गङ्गायां पुरुषर्षभ।  
@@ -2792,6 +3244,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2820,6 +3277,13 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We hear, O Srinjaya, that Sankriti's son Rantideva also fell a prey to death.
+
+Having undergone the austerest of penances and adored him with great reverence, he obtained these boons from Sakra, having solicited them, saying 'Let us have abundant food and numerous guests. Let not my faith sustain any diminution, and let us not have to ask anything of any person.' The animals, both domestic and wild, slaughtered in his sacrifice, used to come to him, viz., the high-souled Rantideva of rigid vows and great fame, of their own accord. The secretions that flowed from the skins of the animals (slaughtered in his sacrifices), produced a mighty and celebrated river which to this day is known by the name of Charmanwati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2850,6 +3314,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Rantideva used to make gifts unto the Brahmanas in an extensive enclosure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2902,6 +3371,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the king said, 'Unto thee I give a hundred nishkas! Unto thee I give a hundred,' the Brahmanas (without accepting what was offered) made a noise (expressive of refusal). When, however, the king would say, 'I give a thousand nishkas,' the gifts were all accepted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेभ्यो ददौ निष्कान् सदसि प्रतते नृपः।  
@@ -2934,6 +3408,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the vessels and plates, in Rantideva's palace, for holding food and other articles, all the jugs and pots, the pans and plates and cups, were of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2971,6 +3450,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On those nights during which the guests used to live in Rantideva's abode, twenty thousand and one hundred kine had to be slaughtered. Yet even on such occasions, the cooks, decked in ear-rings, used to proclaim (amongst those that sat down to supper): 'There is abundant soup, take as much as ye wish;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांकृते रन्तिदेवस्य यां रात्रिमवसन् गृहे।  
@@ -2990,6 +3474,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+but of flesh we have not as much today as on former occasions.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3022,6 +3511,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
@@ -3047,6 +3541,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We hear, O Srinjaya, that the high-souled Sagara also fell a prey to death. He was of Ikshvaku's race, a tiger among men, and of superhuman prowess. Sixty thousand sons used to walk behind him, like myriads upon myriads of stars waiting upon the Moon in the cloudless firmament of autumn. His sway extended over the whole of this earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3099,6 +3598,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He gratified the gods by performing a thousand Horse-sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकच्छत्रा मही यस्य प्रतापादभवत् पुरा।  
@@ -3120,6 +3624,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He gave away unto deserving Brahmanas palatial mansions with columns of gold and (other parts) made entirely of that precious metal, containing costly beds and bevies of beautiful ladies with eyes resembling petals of the lotus, and diverse other kinds of valuable objects. At his command, the Brahmanas divided those gifts among themselves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3148,6 +3657,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through anger that king caused the earth to be excavated whereupon she came to have the ocean on her bosom, and for this, the ocean has come to be called Sagara after his name.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खानयामास यः कोपात् पृथिवीं सागराङ्किताम्।  
@@ -3167,6 +3681,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3193,6 +3712,13 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We hear, O Srinjaya, that king Prithu also, the son of Vena, fell a prey to death.
+
+The great Rishis, assembling together in the great forest, installed him in the sovereignty of the earth. And because it was thought that he would advance all mankind, he was, for that reason, called Prithu (the advancer).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3225,6 +3751,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And because also he protected people from injuries (Kshata), he was, for that reason, called a Kshatriya (protector from injuries). Beholding Prithu the son of Vena, all the creatures of the earth exclaimed, 'We have been lovingly attached to him.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रथयिष्यति वै लोकान् पृथुरित्येव शब्दितः।  
@@ -3244,6 +3775,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From this circumstance of the loving attachment (to him of all creatures), he came to be called a Raja (one that can inspire attachment). The earth, during his sway, yielded crops without being tilled, every leaf that the trees had bore honey; and every cow yielded a jugful of milk. All men were hale and all their wishes used to be crowned with fruition. They had no fear of any kind. They used to live, as they pleased, in fields or in (sheltered) houses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3296,6 +3832,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Prithu desired to go over the sea, the waters became solidified. The rivers also never swelled up when he had to cross them but remained perfectly calm.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरोगाः सर्वसिद्धार्था मनुष्या अकुतोभयाः।  
@@ -3315,6 +3856,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The standard on his car moved freely everywhere (without being obstructed by any impediment).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3361,6 +3907,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Prithu, in one of his grand Horse-sacrifices, gave away unto the Brahman as one and twenty mountains of gold, each measuring three nalwas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
@@ -3388,6 +3939,13 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+
+Upon what, O Srinjaya, dost thou reflect in silence? It seems, O king, that thou hearest not these words of mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3429,6 +3987,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou hast not heard them, then this discourse of mine has been a fruitless rhapsody, like medicine or diet, to a person on the point of death.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणोमि ते नारद वाचमेनां  
@@ -3460,6 +4023,11 @@ _सृंजयने कहा—_ नारद! पवित्र गन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Srinjaya said, 'I am attending, O Narada, to this discourse of thine, of excellent import and perfumed like a garland of flowers,--this discourse upon the conduct of high-souled royal sages of meritorious deeds and great fame, that can certainly dispel grief. Thy discourse, O great sage, has not been a fruitless rhapsody. I have been freed from grief at thy very sight. Like one never satiated with drinking nectar, I am not satiated with thy words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते मोघं विप्रलप्तं महर्षे  
@@ -3489,6 +4057,11 @@ _सृंजयने कहा—_ नारद! पवित्र गन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of true sight, if thou, O lord, be inclined to show thy grace towards this person burning on account of the death of his son, then that son, through that grace of thine, is sure to be revived and to mingle once more with me (in this life).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमोघदर्शिन् मम चेत् प्रसादं  
@@ -3517,6 +4090,11 @@ _सृंजयने कहा—_ नारद! पवित्र गन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Narada said, 'I will give back to thee that son of thine, named Suvarnashthivin, whom Parvata gave thee and who has been bereft of life. Of the splendour of gold, that child shall have a thousand years.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

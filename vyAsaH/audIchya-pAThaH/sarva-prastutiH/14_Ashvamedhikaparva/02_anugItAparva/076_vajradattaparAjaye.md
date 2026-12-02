@@ -29,6 +29,11 @@ title_full = "076 अर्जुनके द्वारा वज्रदत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Thus waged that battle, O chief of the Bharatas, for three days between Arjuna and that prince like the encounter between him of a hundred sacrifices and Vritra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं त्रिरात्रमभवत् तद् युद्धं भरतर्षभ।  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the fourth day, Vajradatta of great might laughed loudly and, addressing Arjuna, said these words: 'Wait, wait, O Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shalt not escape me with life. Slaying thee I shall duly discharge the water-rite of my sire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनार्जुन तिष्ठस्व न मे जीवन् विमोक्ष्यसे।  
@@ -99,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My aged sire, Bhagadatta, who was the friend of thy sire, was slain by thee in consequence of his weight of years. Do thou, however, fight me that am but a boy!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +140,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words, O thou of Kuru's race, king Vajradatta, filled with rage, urged his elephant towards the son of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा संक्रुद्धो वज्रदत्तो नराधिपः।  
@@ -140,6 +165,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Urged on by Vajradatta of great intelligence, that prince of elephants, as if desirous of cutting through the welkin, rushed towards Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रेष्यमाणो नागेन्द्रो वज्रदत्तेन धीमता।  
@@ -159,6 +189,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That prince of elephants drenched Arjuna with a shower of juice emitted from the end of his trunk, like a mass of blue clouds drenching a hill with its downpour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +221,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, urged on by the king, elephant, repeatedly roaring like a cloud, rushed towards Phalguna, with that deep noise emitted from its mouth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन प्रेषितो राज्ञा मेघवद् विनदन् मुहुः।  
@@ -205,6 +245,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, urged on by Vajradatta, that prince of elephants quickly moved towards the mighty car-warrior of the Kurus, with the tread of one that seemed to dance in excitement.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +271,13 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that beast of Vajradatta advance towards him, that slayer of foes, viz., the mighty Dhananjaya, relying on Gandiva, stood his ground without shaking with fear.
+
+Recollecting what an obstacle Vajradatta was proving to the accomplishment of his task, and remembering the old enmity of the house (of Pragjyotisha towards the Pandavas), the son of Pandu became exceedingly inflamed with wrath against the king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमायान्तमथालक्ष्य वज्रदत्तस्य वारणम् ।  
@@ -245,6 +297,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with rage, Dhananjaya impeded the course of that beast with a shower of arrows like the shore resisting the surging sea.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +374,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That prince of elephants possessed of beauty (of form), thus impeded by Arjuna, stopped in its course, with body pierced with many an arrow, like a porcupine with its quills erect. Seeing his elephant impeded in its course, the royal son of Bhagadatta, deprived of sense by rage, shot many whetted arrows at Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवारितं गजं दृष्ट्वा भगदत्तसुतो नृपः।  
@@ -343,6 +405,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty-armed Arjuna baffled all those arrows with many foe-slaying shafts of his. The feat seemed to be exceedingly wonderful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्तु महाबाहुः शरैररिनिघातिभिः ।  
@@ -362,6 +429,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once more the king of the Pragjyotishas, inflamed with ire, forcibly urged his elephant, which resembled a mountain, at Arjuna. Beholding the beast once more advancing towards him, Arjuna shot with great strength a shaft at it that resembled a veritable flame of fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +475,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Struck deeply in the very vitals, O king, by the son of Pandu, the beast suddenly fell down on the Earth like a mountain summit loosened by a thunder-bolt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन वारणो राजन् मर्मस्वभिहतो भृशम्।  
@@ -422,6 +499,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Struck with Dhartanjaya's shaft, the elephant, as it lay on the Earth, looked like a huge mountain cliff lying on the ground, loosened by the bolt of Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +525,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the elephant of Vajradatta was prostrated on the ground, the son of Pandu, addressing the king who had fallen down with his beast, said,--'Do not fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् निपतिते नागे वज्रदत्तस्य पाण्डवः।  
@@ -462,6 +549,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Yudhishthira of mighty energy said unto me while commissioning me for this task even these words,--'Thou shouldst not, O Dhananjaya, slay those kings (who may encounter thee in battle). O tiger among men, thou shouldst regard thy task as accomplished if only thou disablest those hostile kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +575,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shouldst not also, O Dhananjaya, slay the warriors of those kings who may come forth to fight thee, with all their kinsmen and friends.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमेतन्नरव्याघ्र भवत्येतावता कृतम् ।  
@@ -502,6 +599,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They should be requested to come to the horse-sacrifice of Yudhishthira.'--Having heard these commands of my brother, I shall not slay thee, O king. Rise up; let no fear be thine; return to thy city safe and sound, O lord of Earth. When the day of full moon in the month of Chaitra comes, thou shalt, O great king, repair to that sacrifice of king Yudhishthira the just, for it takes place on that day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,6 +664,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Arjuna, the royal son of Bhagadatta, defeated by the son of Pandu, said,--'So be it.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "056 नलका दमयन्तीसे वार्ताल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa continued, 'O Bharata, Nala pledged his word to the celestials saying, 'I will do it.' And then approaching these, he asked with folded hands. 'Who are ye? And who also is he that desireth me to be his messenger? And what, further, shall I have to do for you?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा नमस्कृत्य देवेभ्यः प्रहस्य नलमब्रवीत्।  
@@ -53,6 +58,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O tell me truly!'--When the king of the Nishadhas spoke thus, Maghavat replied, saying, 'Know us as the immortals come hither for Damayanti's sake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +120,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am Indra, this one is Agni, this the lord of waters, and this, O king, is even Yama the destroyer of the bodies of men. Do thou inform Damayanti of our arrival, saying, 'The guardians of the world, (consisting of) the great Indra and the others, are coming to the assembly, desirous of beholding (the Swayamvara). The gods, Sakra and Agni and Varuna and Yama, desire to obtain thee. Do thou, therefore, choose one of them for thy lord.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वं भजमानां मां प्रत्याख्यास्यसि मानद।  
@@ -129,6 +144,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Sakra, Nala said with joined hands, 'I have come here with the self same object.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +196,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee not to send me (on this errand).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विप्रियं ह्याचरन् मर्त्यो देवानां मृत्युमृच्छति।  
@@ -195,6 +220,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How can a person who is himself under the influence of love bring himself to speak thus unto a lady on behalf of others?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +252,13 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, spare me, ye gods' The gods, however, said, 'O ruler of the Nishadhas, having promised first, saying, 'I will! why wilt thou not act accordingly now? O ruler of the Nishadhas, tell us this without delay.'
+
+"Vrihadaswa continued, 'Thus addressed by those celestials, the ruler of Nishadhas spake again, saying, 'Those mansions are well-guarded.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इमां पृथिवीं कृत्स्नां संक्षिप्य ग्रसते पुनः।  
@@ -242,6 +279,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How can I hope to enter them?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य दण्डभयात् सर्वे भूतग्रामाः समागताः।  
@@ -261,6 +303,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indra replied, 'Thou shalt be able to enter.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +368,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, saying, So be it.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +462,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nala thereupon went to the palace of Damayanti. And having arrived there, he beheld the daughter of the king of Vidarbha surrounded by her hand-maids, blazing in beauty and excelling in symmetry of form, of limbs exceedingly delicate, of slender waist and fair eyes. And she seemed to rebuke the light of the moon by her own splendour. And as he gazed on that lady of sweet smiles. Nala's love increased, but desirous of keeping his truth, he suppressed his passion. And at the sight of Naishadha, overpowered by his effulgence, those first of women sprang up from their seats in amazement. And filled with wonder (at his sight), they praised Nala in gladness of heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बाष्पाकुलां वाचं दमयन्ती शुचिस्मिता।  
@@ -460,6 +517,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And without saying anything, they mentally paid him homage, 'Oh, what comeliness!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं लोकपालानां संनिधौ त्वां नरेश्वर।  
@@ -499,6 +561,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh, what gentleness belongeth to this high-souled one! Who is he?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +612,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Is he some god or Yaksha or Gandharva?' And those foremost of women, confounded by Nala's splendour and bashfulness would not accost him at all in speech. And Damayanti although herself struck with amazement, smilingly addressed the warlike Nala who also gently smiled at her, saying, 'What art thou, O thou of faultless features, that hast come here awakening my love? O sinless one, O hero of celestial form, I am anxious to know who thou art that hast come hither. And why hast thou come hither?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवद्भिरहमादिष्टो दमयन्त्या निवेशनम् ।  
@@ -576,6 +648,11 @@ _नलने कहा—_ देवताओ! आपकी आज्ञा प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And how is it that thou hast not been discovered by any one, considering that my apartments are well-guarded and the king's mandates are stern.' Thus addressed by the daughter of the king of the Vidarbhas, Nala replied, 'O beauteous lady, know that my name is Nala. I come here as the messenger of the gods. The celestials, Sakra, Agni, Varuna and Yama, desire to have thee. O beautiful lady, do thou choose one of them for thy lord. It is through their power that I have entered here unperceived, and it is for this reason that none saw me on my way or obstructed my entrance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +734,11 @@ _नलने कहा—_ देवताओ! आपकी आज्ञा प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O gentle one, I have been sent by the foremost of the celestials even for this object.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामहं संनिधौ त्वां वरयिष्यामि नैषध।  
@@ -676,6 +758,11 @@ _नलने कहा—_ देवताओ! आपकी आज्ञा प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing this, O fortunate one, do what thou pleasest.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

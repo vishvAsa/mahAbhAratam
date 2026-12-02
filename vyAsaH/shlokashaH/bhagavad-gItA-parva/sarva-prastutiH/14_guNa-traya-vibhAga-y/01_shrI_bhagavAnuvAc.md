@@ -45,6 +45,11 @@ title = "01 श्री भगवानुवाच"
 
 14.1 The Lord said I shall declare again another kind of knowledge which is distinct from what was taught earlier concerning Gunas such as Sattva, falling within the sphere of Prakrti and Purusa. This knowledge going to be revealed is the best of all forms of knowledge concerning the Prakrti and the self. Having gained this knowledge, all sages, namely, those given to meditation, have attained perfection, beyond this world, the sphere of Samsara, having attained the essential and pure form of the self. He further extols this knowledge, distinguishing it by its fruits:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Yet more, I shall declare, of the best wisdom of wisdoms, having which the Munis all have, from hence, passed to perfection.'
+</details>
 </details>
 
 </div>
@@ -184,6 +189,7 @@ Liberation. And the Lord shows the infallibility of this Perfection:
 प्राप्ताः।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 [^१_७३५]उत्पद्यमानं सर्वं क्षेत्रक्षेत्रज्ञसंयोगादुत्पद्यत इत्युक्तम्। ‘यावत् सञ्जायते किञ्चित् सत्त्वं स्थावरजङ्गमम्। क्षेत्रक्षेत्रज्ञसंयोगात् तद्विद्धि भरतर्षभ!॥’ इति श्लोकेनेति भावः। तत् क्षेत्रक्षेत्रज्ञसंयोगाद् भूतानां जननमित्यर्थः। कथमिति शङ्कायां तत्प्रकारं प्रदर्शयितुं चतुर्दशाध्याय आरभ्यते भगवतेति शेषः। सङ्गत्यन्तरं दर्शयति— अथवेति। 
@@ -210,6 +216,23 @@ Liberation. And the Lord shows the infallibility of this Perfection:
 
 [[७३७]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I shall again declare that sublime knowledge, the best of all knowledges; which having learnt, all the sages have passed to high perfection from here.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+परमिति । ऽत्रिभिर्गुणमयैर्भावैःऽ इति ऽइच्छाद्वेषसमुत्थेनऽ इति ऽराक्षसीमासुरीं चैवऽ इति असकृत्पूर्वमुक्तमपि तद्विशेषप्रतिपत्तये भूयः पुनरपि ज्ञानं गुणतत्कार्यज्ञानं ज्ञानानां सांख्ययोगकर्मादिविषयकाणां मध्ये परं श्रेष्ठम् । परत्वे हेतुमाह-उत्तममिति । उत्तमस्य परमपुरुषार्थस्य मोक्षस्य कारणत्वादुत्तममिदं ज्ञानं प्रवक्ष्यामि । मद्भक्ताय मुमुक्षवे ते सम्यगुपदेक्ष्यामीत्यर्थः । यद्वा क्षेत्रमनात्मा क्षेत्रज्ञस्त्वात्मा सत्यादिलक्षणं ब्रह्म ब्रह्मैव क्षेत्रज्ञ इत्येवंरूपाणि मोक्षविषयाणि यानि ज्ञानानि तेषां ज्ञानानां मध्ये इदं गुणतत्कार्यज्ञानं परं श्रेष्ठमुत्तमं च भवति । यद्यप्यात्मानात्मनो पृथक्त्वज्ञानमात्मनो ब्रह्माभिन्नत्वज्ञानं प्रकृतिप्रविलापनज्ञानं च मुक्तेर्नियतमसाधारणमेव कारणं तथाप्यविद्याकामादिदोषवतस्तज्ज्ञानमविद्यादिभिः प्रतिबध्यते स्वफलं च न प्रयच्छति तत्प्रसिद्धं भरतादिषु इदं गुणतत्कार्यज्ञानं तु ब्रह्मविदं गुणवासनाकृतबहिःप्रवृत्तेर्विमुखीकृय । येन ज्ञानं तत्फलं च न प्रतिबध्यते तत्रैव सम्यग्दर्शननिष्ठायां प्रतिष्ठाप्य गुणेभ्यो मोचयित्वा विदेहमुक्तिं गमयति । तत इदं ज्ञानमात्मानात्मविवेकादिज्ञानेभ्य उत्तमं भवति यथारोगज्ञानादौषधज्ञानादनुपानज्ञानात्पथ्यज्ञानाच्चायमपथ्यपदार्थः एतद्भक्षणमौषधस्याप्यारोग्यस्य च प्रतिबन्धकं भवतीति विज्ञानमपध्याचरणनिवृत्तेरारोग्यसिद्धेश्च कारणमुत्तमं भवति । अपध्याभावैकवलवत्त्वादौषधस्याप्यारोग्यसिद्धेश्च । तद्वत् ज्ञानतत्फलप्रतिबन्धकानां गुणानां तत्कार्याणां च ज्ञानं पूर्वोक्तज्ञानानामुत्तमं भवति । गुणतत्कार्यसंबन्धाभावैकबलवत्त्वात् ज्ञानस्य च तत्फलसिद्धेश्च । ततो युक्तं गुणतत्कार्यज्ञानस्य ज्ञानानामुत्तमत्वम् । तदेव विस्पष्टयति-यज्ज्ञात्वेति । श्रवणादिजन्यज्ञानसंरक्षाहैतुत्वेन गुणातिक्रमणहेतुत्वेन च मुक्तेः परमकारणं यद्गुणतत्कार्यज्ञानं ज्ञात्वा प्राप्य तज्ज्ञानेन यत्कर्तव्यं तत्कृत्वेत्यर्थः । मुनयो ब्रह्मविदः शुकादयो यतयः इतोऽस्मात्प्रकृताद्गुणत्रितयान्मुक्ताः सन्तः परां पुनरावृत्तिरहितत्वेन नित्यनिरतिशयानन्दरूपत्वेन च सर्वसिद्धिभ्य उत्तमां सिद्धिं विदेहमुक्तिं गताः पूर्णत्वं प्राप्ता इत्यर्थः ।  
+यदुक्तं पुनरावृत्तिरहितत्वादिविशेषणैर्विदेहमुक्तेः परत्वं तदैव विस्पष्टयति, मुमुक्षुभिस्तत्सिद्धय एव यत्नः कर्तव्य इति सूचयितुं—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+परमिति । यद्वक्ष्यमाणं ज्ञानं ज्ञात्वा ऽपरोक्षीकृत्य ब्रह्मात्मैक्यमननशीला मुनयः संन्यासिनः इतः क्षेत्राभिमानात् परां प्रकृष्टां सिद्धिं मुक्तिं गताः प्राप्ताः, तदिदं ज्ञानं पूर्वेष्वध्यायेषु असकृदुक्तमपि तस्य परमसूक्ष्मवस्तुगोचरत्वेन दुर्विज्ञेयत्वात् भूयः पुनरपि प्रकर्षेण वक्ष्यामि । तुभ्यमिति शेषः । श्रोतारमभिमुखीकर्तुं परोत्तमशब्दाभ्यां ज्ञानं स्तौति—परमित्यादि । परब्रह्मविषयकत्वात्परम् । सर्वेषां यज्ञतपोदानतत्फलज्ञेयविषयाणां ज्ञानानामिदमेव ज्ञानमुत्तमम् , सर्वोत्कृष्टकैवल्यफलत्वात् ।  
+ज्ञानफलस्य कर्मफलवैलक्षण्यमुपलम्भयति—
+</details>
 </details>
 
 </div>
@@ -234,6 +257,11 @@ Liberation. And the Lord shows the infallibility of this Perfection:
 किञ्चित् \[13।27\] इत्युक्तविवरणपूर्वकंकारणं गुणसङ्गोऽस्य \[13।22\]
 इत्युक्तं गुणसम्बन्धं प्रपञ्च्य तदत्ययसाधनमनेनाध्यायेनोच्यते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: Once more I shall tell thee of the foremost knowledge of all kinds of knowledge; having known which all the contemplatists (wise men) have attained the highest good from hence (Samsara).
+</details>
 </details>
 
 </div>
@@ -249,6 +277,22 @@ Liberation. And the Lord shows the infallibility of this Perfection:
 <details><summary>शङ्करनारायणः</summary>
 
 14.1 Param etc. Knowledge has been described earlier; the same I shall again explain thoroughly, i.e., in detail in order to examine individually the nature of the Strands. By knowing which etc.: By this \[the Bhagavat\] proclaims the tested trustworthiness and the popularity of this knowledge.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+परं भूयः प्रवक्ष्यामि ज्ञानानां ज्ञानमुत्तमम् ।  
+यज्ज्ञात्वा मुनयः सर्वे परां सिद्धिमितो गताः ॥ १ ॥
+
+उक्तेन रूपेण परं प्रकृष्टं भूयः पुनर्बहुतरं वा  
+ज्ञानानां क्षेत्रज्ञादिविषयाणां मध्ये उत्तमं प्रधानं  
+ज्ञानं प्रकर्षेण कथयिष्यामि । वक्ष्यमाणेन ज्ञानेन  
+पूर्वोक्तानां ज्ञानानां सम्यक्प्रतिपत्तिर्भविष्यतीति तेषां मध्ये  
+तस्य उत्तमत्वम् । अत एव आह यत् विदित्वा पूर्वे मुनयः संयमिनः सर्वे  
+एव परां सिद्धिं परसमापत्तिलक्षणां प्रकृष्टां फलनिष्पत्तिं  
+इतः संसारात् प्राप्ताः ॥ १ ॥
+
+यतोऽस्य ज्ञानस्य अयं प्रभावः -
 </details>
 </details>
 
@@ -353,6 +397,17 @@ of all knowledge; ज्ञानम् knowledge; उत्तमम् the bes
 ज्ञात्वा having known; मुनयः the sages; सर्वे all; पराम् supreme;
 सिद्धिम् to perfection; इतः after this life; गताः gone.Commentary Further analysis of the field is made in this chapter.In chapter XIII;
 verse 21; it has been stated that attachment to the alities is the cause of Samsara or births in good and evil wombs. In this chapter the Lord gives answers to the estions What are the alities of Nature (Gunas) How do they bind a man What are the characteristics of these alities How do they operate How can one obtain freedom from them What are the characteristics of a liberated soulAll knowledge has no reference to the knowledge described in chapter XIII; verse 7 to 10; but it refers to that kind of knowledge which concerns sacrifices. That kind of knowledge which relates to sacrifices cannot give liberation. But the knowledge which is going to be imparted in this discourse will certainly lead to emancipation. The Lord eulogises this knowledge by the epithets supreme and the best in order to create great interest in Arjuna and other spiritual aspirants.Having learnt this supreme knowledge; all the sages who practised Manana or reflection (Munis) have attained perfection after being freed from bondage to the body.Itah After this life after being freed from this bondage to the body.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said : I shall tell you again the supreme knowledge—the best of all knowledges, knowing which all the sages have attained supreme felicity from hence.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+Again I will declare (to you) the highest knowledge, the best of (all sorts of) knowledge, having learnt which, all sages have reached perfection beyond (the bonds of) this (body).
 </details>
 </details>
 

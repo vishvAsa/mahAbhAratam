@@ -29,6 +29,11 @@ title_full = "067 धृतराष्ट्रके पास व्यास
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'When Duryodhana, the son of Dhritarashtra, showed little regard for the words spoken by Sanjaya, and when the rest remained silent, the assembled kings rose up and retired.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधने धार्तराष्ट्रे तद् वचो नाभिनन्दति।  
@@ -55,6 +60,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after all the kings of the earth had retired, king Dhritarashtra, who always followed the counsels of his son from affection, wishing success to the assembled kings, began to enquire in secret of Sanjaya about the resolve of his own party, and of the Pandavas who were hostile to him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Dhritarashtra said, 'Tell me truly, O son of Gavalgana, in what consists the strength and weakness of our own host, Minutely acquainted as thou art with the affairs of the Pandavas, tell me in what lies their superiority and in what, their inferiority.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावल्गणे ब्रूहि नः सारफल्गु  
@@ -113,6 +128,13 @@ _धृतराष्ट्र बोले—_ गवल्गणपुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou are fully conversant with the strength of both parties, Thou knowest all things, and art well-versed in all matters of virtue and profit. Asked by me, O Sanjaya, say which of the parties, when engaged in battle, will perish?'
+
+"Sanjaya said, 'I will not say anything to thee in secret, O king, for then thou mayst entertain ill-feelings towards me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +169,11 @@ _धृतराष्ट्र बोले—_ गवल्गणपुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bring thou hither, O Ajamida, thy father Vyasa of high vows and thy queen Gandhari. Conversant with morality, of keen perception, and capable of arriving at the truth, they will remove any ill-feelings thou mayst cherish against me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +211,11 @@ _संजयने कहा—_ राजन्! एकान्तमें �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In their presence, O king, I will tell thee everything about the intensions of Kesava and Partha.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तेऽसूयां विनयेतां नरेन्द्र  
@@ -211,6 +243,11 @@ _संजयने कहा—_ राजन्! एकान्तमें �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed, Dhritarashtra caused both Gandhari and Vyasa to be brought there. And introduced by Vidura they entered the court without delay.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तेन च गान्धारी व्यासश्चात्राजगाम ह।  
@@ -230,6 +267,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And understanding the intentions of both Sanjaya and his son, Krishna-Dwaipayana endued with great wisdom said, 'Say, O Sanjaya, unto the enquiring Dhritarashtra everything that he desireth to know.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +299,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell him truly all that thou knowest about Vasudeva and Arjuna.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "031 कौरव-पाण्डव-सेनाओंका घ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Vrikodara, however, could not brook that slaughter of his army.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेष्वनीकेषु भग्नेषु पाण्डुपुत्रेण संजय।  
@@ -101,6 +106,11 @@ _संजयने कहा—_ प्रजानाथ! यद्यपि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He struck Valhika with sixty and Karna with ten arrows. Drona then, desirous of slaying Bhima, quickly struck the latter, in his very vitals, many straight and whetted shafts of keen edge. Desirous again of allowing no time, he once more struck him with, six and twenty shafts whose touch resembled that of fire and which were all like snakes of virulent poison. Then Karna pierced him with a dozen shafts, and Aswatthaman with seven, and king Duryodhana also with six. The mighty Bhimasena, in return, pierced them all. He struck Drona with fifty shafts, and Karna with ten.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्यतेषु चास्त्रेषु सम्प्राप्ते च युधिष्ठिरे।  
@@ -155,6 +165,11 @@ _संजयने कहा—_ प्रजानाथ! यद्यपि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And piercing Duryodhana with a dozen shafts, and Drona with eight, he engaged in that battle uttering a loud shout.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +341,11 @@ _संजयने कहा—_ प्रजानाथ! यद्यपि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In that encounter in which the warriors fought reckless of their lives and in which death was easy of attainment, Ajatasattru despatched many warriors, urging them to rescue Bhima.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घूर्णतोऽपि बलौघस्य दिवं स्तब्ध्वेव निःस्वनः।  
@@ -386,6 +406,11 @@ _संजयने कहा—_ प्रजानाथ! यद्यपि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those heroes of immeasurable energy, viz., the two son of Madri and Pandu, and others headed by Yuyudhana, quickly proceeded to Bhimasena's side. And those bulls among men, filled with rage and uniting together, advanced to battle, desirous of breaking the army of Drona that was protected by many foremost of bowmen. Indeed, those great car-warriors of mighty energy, viz., Bhima and others, fell furiously upon Drona's host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदद्भुतमभूद् युद्धं द्रोणपाञ्चालयोस्तथा ।  
@@ -406,6 +431,11 @@ _संजयने कहा—_ प्रजानाथ! यद्यपि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drona, however, that foremost of car-warriors, received without any anxiety, all those mighty car-warriors, of great strength,--those heroes accomplished in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नीलोऽनलप्रख्यो ददाह कुरुवाहिनीम्।  
@@ -425,6 +455,11 @@ _संजयने कहा—_ प्रजानाथ! यद्यपि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Disregarding their kingdoms and casting off all fear of death, the warriors of thy army proceeded against the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +500,11 @@ _संजयने कहा—_ प्रजानाथ! यद्यपि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Horsemen encountered horsemen, and car-warriors encountered car-warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +552,11 @@ _संजयने कहा—_ प्रजानाथ! यद्यपि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The battle proceeded, darts against darts, swords against swords, axes against axes. A fierce encounter with swords took place, producing a terrible carnage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स प्लुतः स्यन्दनात्तस्मान्नीलश्चर्मवरासिभृत् ।  
@@ -551,6 +596,11 @@ _संजयने कहा—_ प्रजानाथ! यद्यपि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in consequence of the collision of elephants against elephants the battle became furious.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +642,11 @@ _संजयने कहा—_ प्रजानाथ! यद्यपि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some fell down from the backs of elephants, and some from the backs of steeds, with heads downwards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्तयंश्च ते सर्वे पाण्डवानां महारथाः।  
@@ -611,6 +666,13 @@ _संजयने कहा—_ प्रजानाथ! यद्यपि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And others, O sire, fell down from cars, pierced with arrows. In that fierce press, as some one fell down deprived of armour, an elephant might be seen attacking him in the chest and crushing his head. Elsewhere might be seen elephants crushing numbers of men fallen down on the field. And many elephants, piercing the earth with their tusks (as they fell down), were seen to tear therewith large bodies of men. Many elephants, again, with arrows sticking to their trunks, wandered over the field, tearing and crushing men by hundreds. And some elephants were seen pressing down into the earth fallen warriors and steeds and elephants cased in armour of black iron, as if these were only thick reeds.
+
+Many kings, graced with modesty, their hour having come, laid themselves down (for the last sleep) on painful beds, overlaid with vultures' feathers. Advancing to battle on his car, sire slew son; and son also, through madness all losing regard, approached-sire in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

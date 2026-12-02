@@ -48,6 +48,11 @@ is other than this Imperishable' (15.16 - 17). But in the teaching in Aksara-vid
 (Mun. U., 1.5) the entity that is designated by the term Aksara is
 Supreme Brahman Himself; for He is the source of all beings, etc. Greater is the difficulty of those whose minds are attached to the unmanifest. The path of the unmanifest is a psychosis of the mind with the unmanifest as its object. It is accomplished with difficulty by embodied beings, who have misconceived the body as the self. For, embodied beings mistake the body for the self. The superiority of those who adore the Supreme Being is now stated clearly:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'(But) to these, whose hearts are inclined to (this) indiscernible (ātmā), great are the difficulties. Indeed is this vyakta-path, with struggle, attained by the embodied.'
+</details>
 </details>
 
 </div>
@@ -169,6 +174,7 @@ the Unmanifest.
 इत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 क्लेश इति। अव्यक्तासक्तचेतसां तेषामधिकतरः क्लेशो भवतीति शेषः। हि अव्यक्ता गतिर्देहवद्भिर्दुःखमवाप्यते। दुःखं कृच्छ्रे- णेति क्रियाविशेषणम्। अधिकतरः इति द्वयोर्निर्धारणे डतरच्। कस्मात्पुनः अधिकादयमधिकतरः इत्यत आह— मत्कर्मादिपराणा- मिति। भक्तानां क्लेशोऽधिकः, ज्ञानिनां तु तस्मादधिकतरः इत्यर्थः। ‘अक्षरात्मना’मिति अव्यक्तासक्तचेतसामित्यस्य प्रतिपदम्। तस्यार्थमाह— परमात्मदर्शिनामिति। परमात्मानं प्रत्यगभिन्नं द्रष्टुं शीलं येषां तेषां तथोक्तानाम्। कस्मान्निमित्तादेषामधिकतरः क्लेशः? अत आह— देहेति। देहाभिमानपरित्याग एव ज्ञानिक्लेशस्य भक्तक्लेशादधिकतरत्वे निमित्तम्। 
@@ -184,6 +190,23 @@ the Unmanifest.
 [^२_५६३]: द्र. पञ्चदशी ध्यानदीपप्रकरणम्। 
 
 [[५६३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Greater is their trouble whose thoughts are set on the Unmanifest; for, the Goal, the Unmanifest, is very hard for the embodied to reach.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+क्लेश इति । यद्यपि व्यक्तस्य ममेश्वरस्योपासकानामपि मत्कर्मकृत्त्वादिधर्मसिद्धावस्त्येवाधिकक्लेशस्तथाप्येतदपेक्षया अव्यक्तासक्तचेतसां अव्यक्ते सर्वेन्द्रियागोचरे अदृश्यादिगुणकेऽतर्क्येऽचिन्त्येऽप्रमेये परे ब्रह्मण्यासक्तं तद्भावापत्तौ यतमानं चेतो येषां तेषामव्यक्तासक्तचेतसां निराकारं परं ब्रह्म निदिध्यासयतां यतीनां विषयत्यागकृत आश्रमधर्मकृतो यमनियमाद्यभ्यासकृतोऽसत्प्रत्ययनिरासकृतो निराकारे ब्रह्मणि मनःस्थापनकृतश्च क्लेशोऽधिकतरो भवति । एकैकस्य साधनस्य सिद्धेर्दुष्करत्वात्तत्राप्यनात्मन्यहंभावपरित्यागो ब्रह्मणापि कर्तुं न शक्यते । तथा ब्रह्मणि जगत्प्रत्ययपरित्यागोऽपि तत्त्यागस्य निरन्तरक्लेशसाध्यत्वाद्व्रह्मविदामधिकतर एव क्लेश इत्यर्थः । इममर्थं स्वयमेव विस्पष्टयति श्रीभगवान् । अव्यक्तेति । हि यस्मात्कारणादव्यक्ताऽव्यक्तात्मिका गतिस्तद्भावापत्तिर्देहवद्भिर्देहतादात्म्यवद्भिः पुंभिर्दुःखं यथा तथाऽवाप्यते । दुःखेनार्त्यन्तक्लेशेन प्राप्यत इत्यर्थः । नहि सामान्यप्रयत्नेन देहाद्यहंकारः पुंसो निवर्तते चिरकालनित्यनिरन्तरनियतनिर्विकल्पसमाधिनिष्ठाविशेषाधिक्येन विना सति यस्मिन्निःशेषविनष्टे ब्रह्मण्येवात्मत्वं सिध्यति, अतो युक्तमव्यक्तासक्तचेतसां क्लेशाधिकतरत्वम् । तेषां या देहाद्यहंकारविच्छित्तिः साधनसंपत्तिः साऽग्रे कथ्यते ।  
+यस्मादेवं तस्मादनायासेनाक्षरोपास्तिसिद्धेः कारणं सगुणोपास्तिः सावश्यं मुमुक्षुभिः कर्तव्या । ये तु तन्निष्ठास्ते सुखेनार्क्षरोपास्तिं तत्प्राप्तिं च गच्छन्तीत्युभयसाध्यसाधनभावमङ्गीकृत्य साधनस्यैवावश्यकर्तव्यतां सूचयितुमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+क्लेश इति । हि यस्मात् अव्यक्ता निष्कलब्रह्मभक्तिनिष्ठाऽऽख्या गतिः देहवद्भिः देहाभिमानिभिरवाप्यत इति यत्तद् दुःखं दुःखेनाप्यनवाप्यम्, दुःशकमित्यर्थः । यद्यपि मत्कर्मादिपरायणानां सकलब्रह्मशरणानां स्वेच्छाऽऽचारविहारिभ्यः कामिभ्यः स्वदेहाद्यभिमानपरित्यागनिमित्तः क्लेशो ऽधिकः, यदिन्द्रियद्वयागोचरस्तदव्यक्तम्, तस्मिन्नासक्तं चेतो येषां निष्कलभक्तिनिष्ठानामव्यक्तासक्तचेतसां स्वेतरबुद्धिपरित्यागनिमित्तः क्लेशो ऽधिकतरः, तथा ऽपि परदृष्ट्यपेक्षया क्लेशस्याधिकतरत्वोक्तिः न स्वदृष्ट्या, स्वानन्दकवलितसर्वक्लेशत्वादित्यर्थः ।  
+निष्कलभक्तिनिष्ठा ये ऽते प्राप्नुवन्ति मामेवऽ इत्यवधारणापूर्वकमव्यवधानेन त्वत्प्राप्तेरुक्तत्वात् सकलब्रह्मभक्तिनिष्ठानां त्वत्प्राप्तिर्विरलेत्यपेक्षायां तेषां ज्ञानाभावे ऽपि मच्छरणत्वात्तानहमुद्धरामीत्याह—ये त्विति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -298,6 +321,11 @@ the Unmanifest.
 सप्रमाणकमाह -- **सुव्रतानामि**ति। बुद्ध्येत्युक्तप्रकारेणोपासीना य इति
 शेषः। एतत्प्रयोजनं गीतायां न सूचितमिति न तत्रैवोक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Very, very great are the pains to be undergone by those whose mind is devoted to Avyakta, for the way through (the worship of) Avyakta is hard (to travel) for the embodied.
+</details>
 </details>
 
 </div>
@@ -313,6 +341,28 @@ the Unmanifest.
 <details><summary>शङ्करनारायणः</summary>
 
 12.3-5 Ye tu etc. upto avapyate. On the other hand, those, who contemplate on the Self as the motionless Brahman - by them also all the attributes of Absolute Lord are superimposed on the Self - the attributes that are indicated by the adjectives 'omni-present' etc. Therefore even the contemplators of the \[attributeless\] Brahman reach nothing but Me, of course. However, the trouble they undergo, is much more. For, they \[first\] superimposed on the Self the actonary of attributes like absence-of-sin etc., and then comtemplate on It. Thus, while without any effort \[on the part of the contemplator\] the Lord is readily available with the greatness due to the host of self-accomplished attributes, these persons undergo two-fold trouble.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+क्लेशोऽधिकतरस्तेषामव्यक्तासक्तचेतसाम् ।  
+अव्यक्ता हि गतिर्दुःखं देहभृद्द्भिरवाप्यते ॥ ५ ॥
+
+तेषां सर्वभावनिषेधसमाधिनिष्ठानां योगिनां  
+सर्वभावनिष्ठत्वेन मदुपासनपरेभ्यो युक्ततमत्वेन  
+प्राक्प्रतिपादितेभ्यो योगिभ्यः अधिकतरः सातिशयः क्लेशः ।  
+कीदृशानां सताम् । अव्यक्तासक्तचेतसां अव्यक्ते  
+वाङ्मनसगोचरातिक्रान्तस्वभावे मयि आसक्तमालम्बनीयत्वेन  
+तत्रैव निषण्णं चेतोऽन्तः करणं येषां, तथाविधानाम् ।  
+कथमव्यक्तासक्तचित्तत्वमधिकतरक्लेशकारणमिति
+
+प्. २६८) उपपादयितुमाह यस्मात् देहभृद्भिः देहं  
+नियतजात्यभिमानावच्छिन्नं शरीरं अहमितिप्रतिपत्त्या  
+धारयद्भिस्तैस्तादृशैर्योगिभिः अव्यक्ता सर्वात्मना निराभासा गतिः  
+समाधिप्राप्तिः दुःखम् अतिक्लेशेन अवाप्यते अधिगम्यते ।  
+अयमभिप्रायः शरीरेऽहन्तया प्रतिपाद्यमाने  
+सर्वभावव्यतिरिक्तमत्स्वरूपसमापत्तिरनुपपन्नैव, तदभिनिवेशश्च  
+सुमहान् क्लेश एवेति ॥ ५ ॥
 </details>
 </details>
 
@@ -408,6 +458,16 @@ Identification with the body is Dehabhimana. The imperishable Brahman is very ha
 it is extremely difficult to fix the resltess mind on the formless and attributeless Brahman. Contemplation on the imperishable; attributeless Brahman demands a very sharp; onepointed and subtle intellect. The Upanishad says Drisyate tu agraya buddhya sukshmaya sukshmadarsibhih --
 It is seen by subtle seers through their subtle intellect.He who meditates on the unmanifested should possess the four means. Then he will have to approach a Guru who is well versed in the scriptures and who is also established in Brahman. He will have to hear the Truth from him; then reflect and meditate on It.He who realises the Nirguna
 (attributeless) Brahman attains eternal bliss or Selfrealisation or Kaivalya (Moksha) which is preceded by the destruction of ignorance with its effects. He who realises the Saguna Brahman (Brahman with attributes) goes to Brahmaloka and enjoys all the wealth and powers of the Lord. He then gets initiation into the mysteries of the Absolute from Hiranyagarbha and without any effort and without the practice of hearing; reflection and meditation attains; through the grace of the Lord alone; the same state as attained by those who have realised the Nirguna Brahman. Through the knowledge of the Self; ignorance and its effects,are destroyed in the case of the worshippers of the Saguna Brahman also.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The trouble of those whose minds are attached to the unmanifest is greater; for the way of the Unmanifest is attained with difficulty by the embodied soul.
+</details>
+
+<details><summary>Telang</summary>
+
+For those whose minds are attached to the unperceived, the trouble is much greater. Because the unperceived goal is obtained by embodied (beings) with difficulty.
 </details>
 </details>
 

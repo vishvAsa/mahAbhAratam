@@ -43,6 +43,11 @@ title = "28 अव्यक्तादीनि भूतानि"
 
 2.28 Human beings etc., (i.e., bodies) exist as entities; their previous stages are unknown, their middle stages in the form of man etc., are known, and their (final) and future stages are unknown. As they thus exist in their own natural stages, there is no cause for grief. After thus saying that there is no cause for grief even according to the view which identifies the body with the self, Sri Krsna proceeds to say that it is hard to find one who can be said to have truly perceived the Atman or spoken about It or heard about It or gained a true conception of It by hearing. For the Atman, which is actually different from the body, is of a wonderful nature.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+(All) creatures, O Bhārata!footnote{Arjuna (see note 2 p. 43).} have an unmanifest origin, a manifest middle, and again an unmanifest end. Such being the case, where is cause for sorrow?'
+</details>
 </details>
 
 </div>
@@ -196,6 +201,7 @@ then) get destroyed!
 शास्त्रीयमर्थं प्रतिपत्तुमर्होऽसि किमिति न प्रतिपद्यस इति सूचयति।
 </details>
 
+
 <details><summary>रामरायः - २८</summary>
 
 अव्यक्तादीनीति श्लोकमवतारयति— कार्यकरणेति। कार्यं देहः, करणानि मनआदीन्द्रियाणि, तेषां संघातः कार्यकरणसंघातः, स आत्मा स्वरूपं येषां तानि कार्यकरणसंघातात्मकानि, आत्मातिरिक्तचतुर्विंशतितत्त्वात्मकानीत्यर्थः। भूतानि अव्यक्तादीनि व्यक्तमध्यानि अव्यक्तनिधनान्येव भवन्तीति शेषः। हे भारत! तत्र का परिवेदना। अव्यक्तशब्दार्थमाह— अदर्शनमिति। अभाव इति यावत्। पुत्रमित्रादीनि भूतानि उत्पत्तेः प्रागनुपलभ्यमानत्वादव्यक्तादीनि। इदमेवाव्यक्तं नैयायिकाः प्रागभावं वदन्ति। व्यक्तमुपलब्धिः मध्ये येषां तानि व्यक्तमध्यानि; जन्मनाशयोर्मध्ये प्रतीयमानानीत्यर्थः। अव्यक्तनिधनानीति। निधनम् अन्त इति यावत्। इदमेवाव्यक्तं नैयायिकाः प्रध्वंसाभावमाहुः। अव्यक्तमरणयोरेकार्थतामाशङ्क्याह— मरणादूर्ध्वमिति। प्राणत्यागादनन्तरमित्यर्थः। 
@@ -216,6 +222,24 @@ then) get destroyed!
 
 [[९६]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Beings have their beginning unseen, their middle seen, and their end unseen again. Why any lamentation regarding them?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अव्यक्तादीनीति । नामरूपगुणादिभिर्न व्यज्यत इत्यव्यक्तं माया तस्याः सकाशादादिर्जन्म येषां तान्यव्यक्तादीनि । भूतानि भवन्तीति भूतानि शरीराणि । भावे क्तः । व्यक्तं व्यक्तता मध्ये येषां तानि व्यक्तमध्यानि देवस्तिर्यङ्मनुष्यो ब्राह्मण इत्याभासतो मध्ये लब्धस्वरूपानि । पुनरव्यक्तनिधनानि अव्यक्ते मायायामेव निधनं लयो येषां तान्यव्यक्तनिधनानि ऐन्द्रजालिकवद्दृष्टनष्टस्वरूपाणि । अतएव शरीराणि मायाकार्याणि ऽयथा स्वप्नप्रपञ्चोऽयं मयि मायाविजृम्भितः । तथा जाग्रत्प्रपञ्चोऽयं मयि मायाविजृम्भितः ॥ ऽ इति वचनादिदं सर्वं स्वप्नार्थवन्मायिकमेवेति सर्वस्य मायाकार्यत्वमेव विदितवतः पुरुषस्य तत्र मायाकार्ये ममायं हन्यते म्रियते नश्यतीति का परिदेवना मिथ्याभूतार्थे कः परिताप इति विदां परितापमाक्षिपति श्रीभगवान् । यद्वा प्रमाणैः सर्वैर्न व्यज्यते व्यक्तीकर्तुं न शक्यत इत्यव्यक्तं परं ब्रह्म तदग्रहणादादिर्जन्म येषां तान्यव्यक्तादीनि भूतानि शुक्त्यग्रहणाद्रजतवदात्माग्रहणाल्लब्धजन्मानि । तथा व्यक्तमध्यानि सर्वं व्यञ्जयतीति व्यक्तमन्तःकरणं मध्ये स्थितिकाले येषां तानि व्यक्तमध्यानि देवतिर्यङ्मनुष्यादिभेदं स्त्रीपुंसादिभेदं पितृपुत्रादिभेदं अहं ममायमित्यादिसंबंधं च कल्पयित्वान्तःकरणमेव प्रपञ्चनिर्वाहं करोति तेन व्यक्तमध्यानि यावदधिष्ठानादर्शनं तावत्तेषां सत्तास्फूर्त्यादीनि सवासनान्तःकरणबलादेव तस्माद्व्यक्तमध्यानीत्युच्यन्ते । भूतानि ऽमनोवृत्तिमयं द्वैतमद्वैतं परमार्थतःऽ इति वचनात्सत्यधिष्ठाने दृष्टे तदा पुनरव्यक्तनिधनानि अव्यक्ते स्वाधिष्ठाने ब्रह्मणि निधनमेषां तथोक्तानि अधिष्ठानाग्रहणादुत्पन्नानि यावदधिष्ठानं न ज्ञायते तावत्स्वतः स्वरूपवन्तीव भूतानि मरीचिकाजलवद्भान्ति । अधिष्ठाने दृष्टे सत्यधिष्ठानमात्राण्येव भवन्ति न ततो व्यतिरिच्यन्ते । तत्र मरीचिजलवत्प्रतिभासमात्रे अधिष्ठानाज्ञानविजृम्भिते देहादिप्रपञ्चे अधिष्ठानसंदर्शनेन सर्वं ब्रह्मैवेति पश्यतो विदुषः का परिदेवना । परिदेवनाया अवकाशः कुत इत्यर्थः ।  
+ननु बहुभिः पण्डितैरात्मतत्त्वं श्राव्यते श्रूयते मन्यते च तथाप्येतादृशं ज्ञानं न कुत्रचिद्दृश्यत इत्याशङ्कायां म्मेश्वरस्य श्रुत्याचार्यात्मनां च प्रसादेन विना लब्धुमशक्यमिति सूचयितुं जिज्ञासुश्रोतृवक्तॄणां चातिदुर्लभत्वं वदन्नात्मनो दुर्बोधत्वं प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अव्यक्तादीनीति । हे भारत ! अव्यक्तमदर्शनं प्रधानमेव आदिः कारणं येषां तानि भूतानि शरीराणि भवन्ति, कारणात्मना स्थितानामेवोत्पत्तिदर्शनात् । करणग्राह्यत्वाद् व्यक्तम्, जनिमृत्योरन्तरालस्थितिः मध्यम्, व्यक्तमेव मध्यं येषां तानि व्यक्तमध्यानि । पुनरव्यक्तमेव निधनं निलयो येषां तानि । तत्रैव पर्यवसन्तानि भूतानि भवन्तीत्यव्यक्तनिधनान्येव । मरणादूर्ध्वमदर्शनतां प्रतिपद्यन्त इत्यर्थः,  
+‘अदर्शनादिहायातो मध्ये दर्शनतां गतः । पुनश्चादर्शनं प्राप्तः सर्वो लोको न संशयः ॥ ’ इति स्मृतिदर्शनात् । एवमदृष्टदृष्टनष्टदेहेन्द्रियादिसंघातेषु भूतेषु का परिदेवना ? कुतः प्रविलाप इत्यर्थः ।  
+तर्हि शास्त्रज्ञा अपि कथं शोचन्तीत्याकाङ्क्षायां निर्विकल्पकप्रत्यगभिन्नब्रह्मप्रबोधाभावादिति मनसि निधायात्मनो दुर्विज्ञेयत्वमाह—
+</details>
 </details>
 
 </div>
@@ -231,6 +255,11 @@ then) get destroyed!
 <details><summary>जयतीर्थः</summary>
 
 ॥2.28॥ स्पष्टनं न जन्ममरणस्वरूपनिरूपणेन।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Bodies (of beings) have their origin in the Unmanifest, have a manifest middle (state) and indeed have their end, O Bharata; in the Unmanifest; What is there to be grieved at?
 </details>
 </details>
 
@@ -248,6 +277,33 @@ then) get destroyed!
 <details><summary>शङ्करनारायणः</summary>
 
 2.28 Avyaktadini etc. Whether beings are permanent or impermanent, this much is certain : The person, who laments over a given object - as far as that person is concerned, that object is at the beginning unmanifest and at the end also it is unmanifest. Its manifestation in between is therefore a deviation from its natural state, Rather, there may be need to lament over the deviation from natural state and nor over the natural state \[itself\]. Further, whatever has been approved as its root cause, that itself permanently exhibits, within itself, a variety of different and endless creation, sustenance and absorption as its own manifold nature, in a set pattern. Hence what is the necessity for lamenting over the same nature of this (its effect) ; And enowed with the above mentioned nature-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अन्यमपि प्रकारं शोकपरिहाराय आह
+
+अव्यक्तादीनि भूतानि व्यक्तमध्यानि भारत ।  
+अव्यक्तनिधनान्येव तत्र का परिदेवना ॥ २९ ॥
+
+प्. ३४) पृथिव्यादिभूतसंनिवेशविषयशरीरात्मकत्वात्  
+सर्वप्राणभृतो भूतशब्देन अत्र उच्यन्ते । तानि एतानि भूतानि  
+अव्यक्तादीनि अप्रत्यक्षपूर्वरूपाणि, तथैव अव्यक्तनिधनानि  
+परोक्षपर्यन्तानि । नहि एतानि पूर्वमेवंविधानि आसन्, पुनश्च  
+एवंविधानि भविष्यन्ति, इति ज्ञायते । ततो द्वयोरपि एतयोः काष्टयोस्तानि  
+अशोच्यानि । यद्यपि व्यक्तमध्यानि व्यक्ता तेन तेन रूपेण वेद्यमाना  
+मध्यावस्था जन्मविनाशान्तरालवर्तिनी दशा येषां,  
+तथाविधान्यपि अशोच्यानि एव । व्यक्तावस्थायामेषां हि  
+भ्रममात्रमेव स्थैर्यप्रतिपत्तिः । एतानि हि येन येन प्रकारेण  
+कल्प्यन्ते, तेन तेन विनश्वराणि एव । क्षणिकानि वा भवन्तु,  
+परिणामित्वादाविर्भवत्तिरोभवद्धर्माक्रान्तानि वा भवन्तु, सर्वथा  
+विकल्प्यमानानि एकस्य स्थिरस्य रूपस्य असंभवादशोच्यानि एव, इति  
+देहात्मकभूतसन्निवेशमात्रत्वेन प्रतिपन्नेषु शरीरेषु कः  
+परिदेवनावसरः इति ॥ २९ ॥  
+इदानीं बहुप्रकारं प्रतिपाद्यमानोऽपि  
+अयमर्थोऽतिगम्भीरत्वात् मनसि धारयितुमनुष्ठातुं च अशक्य इति  
+अर्जुनस्य एतदर्थविषयमनध्यवसायं परिहर्तुं  
+प्रकृष्टप्रयत्नप्रतिपत्तव्यतामस्य अर्थस्य दर्शयितुमाह
 </details>
 </details>
 
@@ -341,6 +397,16 @@ manifest middle and certainly the unmanifest end. On that account why mourning;
 what; परिदेवना grief.Commentary The physical body is a combination of the five elements. It is seen by the physical eyes only after the five elements have entered into such combination. After death; the body disintegrates and the five elements go back to their source it cannot be seen. Therefore; the body can be seen only in the middle state. The relationship as son; friend; teacher; father; mother; wife; brother and sister is formed through the body on account of attachment and Moha
 (delusion). Just as planks unite and separate in a river; just as pilgrims unite and separate in a public inn; so also fathers; mothers;
 sons and brothers unite and separate in this world. This world is a very big public inn. People unite and separate.There is no pot in the beginning and in the end. Even if you see the pot in the middle; you should think and feel that it is illusory and does not really exist. So also there is no body in the beginning and in the end. That which does not exist in the beginning and in the end must be illusory in the middle also. You must think and feel that the body does not really exist in the middle as well.He who thus understands the nature of the body and all human relationships based on it; will not grieve.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Beings, O descendant of Bharata, have the Unmanifest as their beginning, are manifest in the middle, and have their dissolution in the Unmanifest itself; so why lament for them?
+</details>
+
+<details><summary>Telang</summary>
+
+The source of things, O descendant of Bharata! is unperceived; their middle state is perceived; and their end again is unperceived. What (occasion is there for any) lamentation regarding them?
 </details>
 </details>
 

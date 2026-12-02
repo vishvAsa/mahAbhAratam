@@ -44,6 +44,11 @@ title = "29 समम् पश्यन्हि"
 'himself', namely, by his mind. Therefore, as a result of seeing the sameness of the nature of the self in every place as a knower, he attains the 'highest goal.' What is to be reached is called 'goal'. He attains the supreme, namely, the self in its pure form. On the contrary,
 if he should view the self as dissimilar in every place, i.e., identifies It with the bodies, then he 'injure the self, namely, hurls It into the middle of the ocean of Samsara.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'He seeth, who so seeth that by matter alone are all acts enactedfootnote{Cp. Bh: Gī. III-27-28; Cp: with Tyndall's Fragments of Science, p: 495 (Longmans, 1896). "The principle of every change resides in matter........, in nature the agent works within, being the most active and mobile part of the material itself."}; seeth that likewise ātma is not actor.'
+</details>
 </details>
 
 </div>
@@ -195,6 +200,7 @@ and actions, the Lord says:
 आत्महननाभावादविद्यातत्कार्यनिवृत्तिलक्षणां मुक्तिमधिगच्छतीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २९</summary>
 
 सममिति। हि सर्वत्र समं यथा तथा अवस्थितमीश्वरं पश्यन् हि पुरुषः, आत्मना आत्मानं न हिनस्ति। ततः परां गतिं याति। स्तुतिरिति। त्वमिन्द्रः इत्यादिवन्मिथ्यार्थप्रवचनरूपा स्तुतिर्नेह ग्राह्या, किन्तु यथार्थकथनरूपैव। पश्यन्नित्यनेन चक्षुर्व्यापारो न विवक्षितः, अतीन्द्रियत्वादात्मनः, किन्तु बुद्धिव्यापार एवेत्याह— उपलभमान इति। विदन्नित्यर्थः। ‘दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभि’रिति श्रुतेरिति भावः। हिशब्दार्थमाह— यस्मादिति। अस्य ततस्तस्मादित्युत्तरेणान्वयः। तुल्यतयेति। एकरूपेणेत्यर्थः। अवस्थानक्रियायाः विशेषणमिदम्। पक्षान्तरमाह— समं पश्यन्निति। दर्शनक्रियायाः विशेषणमिति भावः। तस्माद्धेतोरित्यर्थः। हेतुमेव दर्शयति— अहिंसनादिति। यद्यपि यो हेतुरहिंसने स एवेह तच्छब्देन ग्राह्यः, तथापि तत्कार्यभूतमहिंसनमिह गृहीतं कार्ये कारणभावोपचारादिति। अहिंसने हेतुस्तु ईश्वरसमदर्शनम्। यस्मादीश्वरं समं पश्यति, तस्मादात्मानं न हिनस्ति। तस्माच्चाहिंसनात् परां गतिं यातीति परमार्थः। 
@@ -221,6 +227,23 @@ and actions, the Lord says:
 
 [[७२३]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He sees, who sees all actions performed by Prakriti alone and the Self not acting.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सममिति । श्रवणमननादिभिः समुत्पन्नविज्ञानेन इदमेवाहमस्मीत्यपरोक्षीकृतात्मतत्त्वो यतिः सर्वत्र ब्रह्मादिस्तम्बान्तेषु भूतेषु बहिरन्तश्च सर्वतः समवस्थितं सम्यगुत्कर्षापकर्षराहित्येनैकरीत्या घटमठादिष्वाकाशवन्नैरन्तर्येण व्याप्यावस्थितमत एव सममेकरसं निर्विशेषमीश्वरं रविवत्सर्वप्राणिप्रवृत्तिकारणमात्मानं परीपूर्णं पश्यन् हि यस्मात्कारणादात्मानं स्वात्मना स्वेनैव न हिनस्ति न निहन्ति । स्वयमेव स्वस्य हननं न करोतीत्यर्थः । आत्मनात्मनो हननं नाम निष्क्रियस्य निःसङ्गस्य निराकारस्य निर्लेपस्य चात्मनः स्वस्य पुनर्देहेन्द्रियादितादात्म्याध्यासेन कर्ताहं भोक्ता सुखी दुःखी शिष्टो भ्रष्टः सुकृती दुष्कृतीत्याद्यत्तद्धर्मतत्कर्त्मारोपणं कृत्वा यदप्रतीत्यापादनं तदेव हननं, येनात्महननदोषेण स्वयं कूटस्थासङ्गचिद्रूपोऽपि सदानन्दोऽपि देहीभूय कर्तृत्वभोक्तृत्वादिधर्मवान्सन् जन्ममृत्युदुःखसागरे मज्जति । तदेतदात्महननं विदेहकैनल्यार्थी सम्यग्विदितात्मतत्त्वो यतिर्न करोति किंतु बाह्यवासनाकृतामसत्प्रवृत्तिमुत्सृज्य सदात्मनिष्ठयैव तिष्ठति । ततः सदात्मज्ञाननिष्ठयैव निरस्तज्ञानतत्कार्यः सन् परां नित्यनिरतिशयानन्दलक्षणां गतिं विदेहमुक्तिं याति प्राप्नोति ब्रह्मसंस्थोऽमृतत्वमेतीति ब्रह्मनिष्ठस्यैव स्वस्वरूपादप्रमाद्यतो यतेरमृतत्वसिद्धिश्रवणात् । सर्वदा स्वरूपनिष्ठायामेव तिष्ठतो यतेर्मुक्तिरिति सिद्धम् । यद्वा सर्वेषु भूतेषु तिष्ठन्तमिति न्यायेन सर्वभूतेषु समवस्थितं सम्यगुत्कर्षापकर्षरहितत्वेन बहिरन्तः सर्वतो व्याप्य स्थितमीश्वरमुक्तलक्षणमात्मानं स्वस्मिन् सर्वत्र सममेकरसं परिपूर्णमेव पश्यन् हि यस्माद्ब्रह्मविद्यतिरात्मानं परिपूर्णं न हिनस्ति ब्राह्मणोऽयं शूद्रः शिष्टोऽयं भ्रष्ट इति इदं शुद्धमिदमशुद्धमिति भेददर्शनेन पूर्णस्यात्मनस्तिरोभावनमेव हिंसनं सम्यग्दर्शी विद्वान् मोक्षेच्छया सदा सर्वत्र समदर्शनममुञ्चानः सन् तदेतन्न करोति, किंतु सर्वमिदमहमेवेति सदा पूर्णमेवात्मानं पश्यति । ततस्तेनैव सर्वत्र ब्रह्मदर्शनेन निर्दग्धभेदगन्धो भूत्वा परां गतिं याति । यस्मात्सर्वत्र परिपूर्णमेवात्मानं सर्वदा पश्यन्नेव विद्वान्मुक्तो भवति । तस्मात् क्वचित्प्रमादेनाप्यनात्मनि तद्धर्मतत्कर्मस्वप्यहंममेत्यध्यासो जन्मादिदुःखहेतुर्विज्ञातात्मतत्त्वैर्यतिभिर्विदेहकैवल्यसुखार्थिभिर्न कर्तव्य इति सूचितं भवति ।  
+ननु सुखदुःखविवेकाविवेकशूरत्वभीरुत्वादिगुणैः स्वकृतकर्मविशेषैरहमहमिति प्रत्ययभेदैश्च प्रतिशरीरमात्मसु भिन्नेषु सत्सु कथं सर्वेषु भूतेष्वात्मानं समं पश्यति यतिरित्याशङ्कायां । न ‘विज्ञानं यज्ञं तनुते कर्माणि तनुतेपि च’ इति ‘एष द्रष्टा स्प्रष्टा श्रोता कर्ता विज्ञानात्मा पुरुषःऽ इति च श्रवणाद्विज्ञानात्मन एव कर्मकरणं तत्फलानुभवः विवेकादिगुणाश्च प्रतिशरीरमह महमिस्यभिमानकृतो भेदश्च न त्वात्मनस्तस्यामनस्कत्वान्निंरिन्द्रियत्वान्नरवयवत्वाच्च गुणानुपपत्तेः कर्मानुपपत्तेर्भेदानुपपत्तेश्च । ततः सर्वं कर्म प्रकृतिरेव करोति नत्वात्मा तेनास्य सर्वभूतसमत्वं सिध्यतीति बोधयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सममिति । सर्वत्र चेतनाचे हिसानात्मके जगति सत्तास्फूर्तिसुखरूपेण समं विषमभाववैकल्येन समवस्थितमीश्वरं कूटस्थरूपं परमात्मानं प्रत्यग्भावापन्नेनात्मना ऽन्तःकरणेन पश्यन्न हिनस्ति । ततः स्वात्माहिंसनात् परां गतिं मुक्तिं याति । न च स्वात्मानं स्वयमज्ञो ऽपि न हिनस्तीति वाच्यम् , अज्ञस्यात्महननोपपत्तेः । हन्तेस्तिरस्करणार्थत्वात् स्वाविद्याद्वयतत्कार्यविलक्षणं प्रत्यगभिन्नं परमात्मानं तिरस्कृत्य स्वाविद्यातत्कार्यदेहादिकमात्मत्वेन परिगृह्य स्वात्मतिरस्करणदोषेण संसारचक्रे परिभ्रमति सर्वो ऽज्ञो लोकः । हिशब्दो ज्ञजनवैलक्षण्यद्योतकः । हिशब्दद्योतितः अज्ञजनविलक्षणो मुमुक्षुः ब्रह्मात्मातिरस्करणतः ब्रह्मात्मभावलक्षणां परां गतिं यातीति भावः ।  
+आत्मनो देहं प्रति धर्माधर्मादिवैचित्र्यतो विषमत्वात् कथं समत्वमित्याशङ्क्य घटं प्रत्यनुस्यूताकाशवत् सर्वदेहानुस्यूतप्रतीचस्त्वेकत्वात् सर्वभूतसमत्वं निरङ्कुशमित्याह —
+</details>
 </details>
 
 </div>
@@ -237,6 +260,11 @@ and actions, the Lord says:
 
 ॥13.29॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And he sees who sees that all actions performed are begun and done by the Lord Himself and also that Paramâtma (the Lord) is without a maker.
+</details>
 </details>
 
 </div>
@@ -252,6 +280,26 @@ and actions, the Lord says:
 <details><summary>शङ्करनारायणः</summary>
 
 13.29 Samam etc. A man of Yoga, who's thought is on what is eal in one and all, does not harm the Self i.e, does not fell the Self down in the ocean of the cycle \[of birth and death\], difficult to cross over.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तत्र हेतुत्वमाह -
+
+समं पश्यन् हि सर्वत्र समवस्थितमीश्वरम् ।  
+न हिनस्त्यात्मनात्मानं ततो याति परां गतिम् ॥ २८ ॥
+
+प्. २९७) यस्मात् यथोक्तेन प्रकारेण सर्वत्र प्राकृतभावमयवेद्यवर्गे  
+समं सामान्यसंविद्रूपतया तुल्यं कृत्वा समवस्थितं  
+स्वभावत एव सम्यक् कृतप्रतिष्ठम् ईश्वरं प्रभुं परमात्मानं  
+पश्यन् प्रत्यभिजानन् कश्चिदेव आत्मना स्वयमेव आत्मानं  
+सत्यस्वभावं न हिनस्ति अप्रत्यभिज्ञानेन सन्तमेव अभावं न  
+प्रापयति । किमुक्तं भवति । य एवंप्रतिपादितेन ज्ञानचक्षुषा  
+क्षेत्रक्षेत्रज्ञविविक्तं परमात्मानं न पश्यति, स आत्मघातयुक्तो  
+मुख्यया वृत्त्या । यथोक्तं
+
+योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते ।  
+किं तेन न कृतं पापं चौरेणात्मापहारिणा ॥
 </details>
 </details>
 
@@ -337,6 +385,16 @@ he does not injure the self by the self (mind) and therefore reaches the highest
 आत्मना by the self; आत्मानम् the Self; ततः then; याति goes; पराम् the highest; गतिम् the goal.Commentary This is the vision of a liberated sage. The Supreme Self abides in all forms. There is nothing apart from It.An ignorant man destroyes the Self by identifying himself with the body and the modifications of the mind and by not seeing the one Self in all beings. He has a blurred vision. His mind is very gross. He cannot think of the subtle Self. He is swayed by the force of ignorance. He mistakes the impure body for the pure Self. He has false knowledge. But the sage has knowledge of the Self or true knowledge and so he beholds the one Self in all beings. An ignorant man is the slayer of his Self.
 He destroys this body and takes another body and so on. But he who beholds the one Self in all beings does not destroy the Self by the self. Therefore he attains the Supreme Goal; i.e.; he attains release from the round of birth and death. Knowledge of the Self leads to liberation or salvation. Knowledge of the Absolute annihilates the ignorance in toto. If the ignorance is destroyed and false knowledge is also destroyed; all evils are simultaneously destroyed.Those who have realised that unity of the Self in all these diverse forms are never caught in the meshes of birth and death. They attain the state of Turiya
 (the fourth state beyond waking; dreaming and deep sleep) where form and sound do not exist.The self is everybodys friend and also his enemy as well. The idea first expressed in chapter VI; verses 5 and 6 is repeated here. (Cf.XVIII.20)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who sees that actions are in every way performed only by Prakriti, and likewise (sees) the Self as the non-doer, (alone) sees (in truth).
+</details>
+
+<details><summary>Telang</summary>
+
+For he who sees the lord abiding everywhere alike, does not destroy himself by himself, and then reaches the highest goal.
 </details>
 </details>
 

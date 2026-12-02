@@ -47,6 +47,11 @@ title = "01 ये शास्त्रविधिमुत्सृज्य"
 
 17.1 Arjuna said Those who, 'filled with faith but laying aside the injunctions of the Sastras,' engage themselves in sacrifices etc., what is their 'position or basis'; It is Sattva, Rajas or Tamas; Nistha means Sthiti. What is called Sthiti is that state in which one abides, has one's position or basis. Do they abide in Sattva, in Rajas or in Tamas; Such is the meaning of the estion. Thus estioned, the Lord, for affirming the futility of faith and of sacrifices not enjoined in the Sastras, and in order to show that the triple division in accordance with the Gunas refers only to sacrifices etc., enjoined in the Sastras - expounds here the threefold nature of faith enjoined in the Sastras:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'How is that Sacrifice characterized, Kṛishṇa! which by men, is done in faith (śraddhā), but incompatible with Śāstra's canons?'
+</details>
 </details>
 
 </div>
@@ -201,6 +206,7 @@ topic cannot be given without splitting it up. Hence,-
 कोटिरिति विभागज्ञापनायाहोशब्दः।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 लब्धप्रश्नबीज इति। ‘तव शास्त्रं प्रमाण’मित्युक्तत्वेन केषाञ्चिच्छास्त्रं प्रमाणं न भवत्येवेति सिद्धत्वात् तदीयगतिं प्रष्टुम् अर्जुनस्यावकाश आसीदिति भावः। ये शास्त्रविधिमुत्सृज्य श्रद्धयाऽन्विताः सन्तो यजन्ते, हे कृष्ण ! तेषां तु निष्ठा का? किं सत्त्वं निष्ठा? आहो रजः? यद्वा तमः? अवशेषिताः पूर्वमनुक्ता इत्यर्थः। ‘यज देवपूजे’ति धातुपाठादाह— देवादीनिति। वृद्धेति। यथा वृद्धाः प्राचीना येषु येषु कर्मसु प्रवृत्ताः, तान् दृष्ट्वा श्रुत्वा वा स्वयमपि तथा तेषु तेषु प्रवृत्ताः श्रद्धायुक्ताः सन्त इत्यर्थः। ननु शास्त्रविधिमुत्सृज्य देवादीन् यजमाना इमे किं शास्त्रविदोऽप्यासुरसम्पत्प्रयुक्ततया शास्त्रविधिं त्यक्तवन्तः? किं वा अशास्त्रविदोऽज्ञाः विध्यपरिज्ञानाच्छास्त्रविधिं त्यक्तवन्तः? इति शङ्कायां द्वितीयविकल्पं परिगृह्य समाधत्ते— श्रुतीति। इति गृह्यन्त इति। इति वाक् येन प्रतिपाद्यन्त इत्यर्थः। प्रथमं विकल्पं निराचष्टे— ये पुनरिति। तत्र हेतुं पृच्छति— कस्मादिति। उत्तरयति— श्रद्धयेति। तदेव संग्रहभूतं हेतुवाक् यं विवृणोति— देवादीति। शास्त्रविधिं विद्वांसोऽपि ये परित्यजन्ति, तेषां तत्परित्यागे कारणं शास्त्रविधौ श्रद्धाऽभाव एव। शास्त्रविधिमविदुषां तत्परित्यागे तु शास्त्रविधिज्ञानाभाव एव कारणम् , न तु श्रद्धाऽभावः। न च शास्त्रविधिमविदुषां कुतस्तस्मिन् श्रद्धाऽवकाश इति वाच्यम् ; वृद्धव्यवहारदर्शनानुमिते यत्किञ्चिद्विधौ तेषां श्रद्धायाः सत्त्वादिति। [^१_८२४]अश्रद्धधानतया तदुत्सृज्येत्यन्वयः। तदित्यस्य शास्त्रमि- त्यर्थः। तद्विहीनायां शास्त्रविधिरहितायां देवादिपूजायां श्रद्धयाऽन्विताः प्रवर्तन्त इति कल्पयितुं यस्मान्न शक् यमित्यन्वयः। तस्माद् एवं कल्पयितुं नशक् यत्वादित्यर्थः। पूर्वोक्ता एवेति। अशास्त्रविद एवेत्यर्थः। शास्त्रविधिमविद्वांसोऽप्यज्ञाः श्रद्धया देवादिपूजायां प्रवर्तमाना दृश्यन्ते। तेषां सा प्रवृत्तिः किं सत्त्वकृता? उत रजःकृता? अथवा तमःकृता? इति प्रश्ननिष्कर्षः। सत्त्वं निष्ठेति। नितिष्ठति प्रति- तिष्ठत्यस्यामिति निष्ठा प्रतिष्ठा, आश्रय इति यावत्। [^२_८२४]अवतिष्ठत्यस्मिन्नित्यवस्थानम्। यद्वा भावार्थवाची निष्ठाशब्दः। निष्ठा अवस्थानं स्थितिरिति यावत्। औपचारिकोऽयं प्रयोगः निष्ठेति निष्ठाश्रये वस्तुनि। किं ते सत्त्वे तिष्ठन्ति? उत रजसि? यद्वा तमसि? इति फलितार्थः। एवं श्लोकार्थस्य दुर्बोधत्वादाह— एतदुक्तं भवतीति। तेषामिति। अविदुषामित्यर्थः। अविद्वत्तयोत्सृष्टशास्त्रविधीनामिति वा। ॥१॥
@@ -210,6 +216,23 @@ topic cannot be given without splitting it up. Hence,-
 [^२_८२४]: ‘अवतिष्ठते’ इति युक्तम्।
 
 [[८२४]] [[८२५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whoso worship, setting aside the ordinance of the scripture, endued with faith,—what faith is theirs? Is it Sattva, or Rajas, or Tamas?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ये इति । ये सामान्याः पुरुषाः शास्त्रविधिं श्रुतिस्मृतिलक्षणं शास्त्रं तद्विधिं विधानं श्रौतस्मार्तसूत्राध्ययनतदर्थपरिज्ञानाभावादनुष्ठानविधिमुत्सृज्याविज्ञाय श्रद्धया वृद्धव्यवहारसंदर्शनसमुत्पन्नयास्तिक्यबुद्ध्या विनैव कामकारं वैदिकेषु नियतेषु कर्मस्वत्यन्तविश्वासेनान्विताः सन्तो वैदिकेन कर्मणा देवान् यजन्ते शास्त्रार्थमज्ञात्वापि श्रद्धया भक्त्या च श्रौतं स्मार्तं च कर्म ये कुर्वन्तीत्यर्थः । तेषां श्रद्धया कर्मणि वैदिके प्रवृत्तानां पुरुषाणां निष्ठा स्थितिः का किंलक्षणा । सत्त्वमाहो रजस्तम इति कारणेन कार्यं गृह्यते । तुशब्दः पूर्वव्यावृत्त्यर्थः । तेषां तु निष्ठावृत्तिः सात्त्विकी वा उत राजसी किं तामसी वा कथ्यतामिति । अत्र सत्त्वशब्देन दैवसंपत्तिः रजस्तमःशब्देनासुरसंपत्तिर्विवक्षिता । दैवासुरसंपत्तेरधिकारविचारे प्रक्रान्तत्वात्तेषां संपद्दैवी वाप्युत आसुरी वेति प्रश्नार्थः । ननु यः शास्त्रविधिमुत्सृज्येत्यनेनैव वचनेन शास्त्रविधिमुत्सृज्य यः प्रवर्तते स आसुर इत्येतेषामप्या सुरत्वमुक्तमेव पुनस्तेषां निष्ठा तु का कृष्णेत्यर्जुनस्य प्रश्नोऽनुपपन्न एवेति चेत्सत्यम् । यद्यपि शास्त्रविध्युत्सर्जनमुभयत्र सममेव तेषामेतेषां च, तथापि श्रद्धान्वितत्वविशेषणविशिष्टत्वात्तेषामेतेषां च विशेषो विद्यते । कामकारत इति तत्र कामकारत्वविशेषणविशेषोपपत्तेश्च शास्त्रविधिमुत्सृज्येति ज्ञात्वा शास्त्रोल्लङ्घनदोषविशेषाच्च तेषामेतेषां च भेदो विद्यत एव । ननु शास्त्रविध्युत्सर्जनमत्रापि च विद्यत एवेतिचेन्न । शास्त्रविध्युत्सर्जनपदेनात्र शास्त्रार्थापरिज्ञानं विवक्षितं नतु ज्ञात्वा विध्युल्लङ्घनम् । ननु तर्हि शास्त्रार्थानभिज्ञानां मूढानां कथं वैदिके कर्मणि प्रवृत्तिरिति चेदुच्यते । ऽयद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनःऽ इति न्यायेन ज्ञानकर्मप्रवृद्धप्रवृत्तिसंदर्शनेन मूढानामपि श्रद्धावतां सद्बुद्धीनां वैदिककर्मप्रवृत्तिरुपपद्यते यतिभ्यो वृद्धेषु नमत्सु सत्सु बालानां नमनक्रिया यथा ततस्तेषामेतेषां च विशेषणभेदाद्भेदः सिध्यति, तत एवार्जुनेन पृष्टं तेषां निष्ठा तु का कृष्णेत्यतो न काचिदप्यत्रानुपपत्तिः ।  
+कारणे ज्ञाते कार्ये बोधयितुं शक्यं नत्वज्ञाते सत्यतः कारणश्रद्धाभेदज्ञापनेन निष्ठाभेदं बोधयितुं श्रीभगवानुवाच —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+य इति । हे कृष्ण ! ये स्वाज्ञोल्लङ्घिनः पुरुषाः केचित् एवं कर्तव्यमेवं न कर्तव्यमिति श्रुतिस्मृतिचोदनालक्षणं शास्त्रविधिमुत्सृज्यान्धपरंपरया श्रद्धया ऽऽस्तिक्यबुद्ध्या ऽन्विताः सन्तो देवादीन्यजन्ति तेषां शास्त्रानभिज्ञानां देवादियजनलक्षणा निष्ठा तु का कीदृशी ? किं सत्त्वं सात्त्विकी, आहोस्विद्रजः राजसी, उत तमः तामसीति प्रश्नः । न च शास्त्रविधिमुत्सृज्य यजन्त इत्यादिना बुद्ध्वा ऽपि शास्त्रार्थं तमुल्लङ्घ्य कामकारतो वर्तन्त इति वाच्यम्, तेषां श्रद्धापूर्वकयजनानुपपत्तेः । न हि शास्त्रविरुद्धे ऽर्थे शास्त्रज्ञानां श्रद्धोदेति । केवलदुःखबुद्ध्या ऽऽलस्याद्वा शास्त्रार्थपरिचयपराङ्मुखाः सन्तः अन्धपरंपरया श्रद्धया क्वचिद्देवताऽऽराधनादौ प्रवर्तन्त इति भावः ।  
+अर्जुनकृतप्रश्नस्य सामान्यविषयत्वेन प्रतिवचनानर्हत्वमभिप्रेत्य प्रकारान्तरेण प्रतिवचनं श्रीभगवानुवाच—
 </details>
 </details>
 
@@ -258,6 +281,11 @@ topic cannot be given without splitting it up. Hence,-
 च वेदविरोधिनो धर्मिणश्चेत्युक्तं भवति। एवं च वेदविरोधी धर्म
 इत्याद्यापद्येत तच्चानुपपन्नमित्याह -- **न ही**ति। कुतो न इत्यात आह --
 **वेद** इति।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: But what is the position or course, O Krishna, for those who without attending to the Sastraic rules, worship with faith alone, is it Satva, Rajas, or Tamas?
 </details>
 </details>
 
@@ -384,6 +412,17 @@ subtle; sharp and onepointed intellect. The span of life is short. The scripture
 Facilities for learning are not always available.There are conflicting statements in the scriptures which have to be reconciled. Thou hast said that liberation is not possible without a knowledge of the scriptures.
 An ordinary man; though ignorant of or unable to follow this teaching;
 does charity; performs rituals; worships the Lord with faith; tries to follow the footsteps of sages and saints just as a child copies letters that have been written out for him as a model; or as a blind man makes hiw way by the aid of another who possesses sight. What faith is his How should the state of such a man be described -- Sattvic; Rajasic or Tamasic What is the fate of the believers who have no knowledge of the scriptures
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: Those who setting aside the ordinances of the Scriptures perform sacrifices with faith (Shraddhā)—what is their status, O Krishna? Is it Sattva, or Rajas, or Tamas?
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+What is the state of those, O Krishna! who worship with faith, (but) abandoning scripture ordinances--goodness, passion, or darkness?
 </details>
 </details>
 

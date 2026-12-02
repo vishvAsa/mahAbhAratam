@@ -41,6 +41,11 @@ title = "26 मुक्तसङ्गोऽनहंवादी"
 18.26 'Muktasangah' is one who is free from attachment to fruits.
 'Anahamvadi' is one who is devoid of the feeling of being the agent. He is endued with 'steadiness and zeal.' 'Steadiness' is perseverance in regard to an act that has been begun in spite of the pain that is inevitable till the completion of the work. 'Zeal' is the possession of an active mind. One who is enduded with these, and whose mind remains firm, untouched by success and failure in war etc., and also in gathering the material reisities for the work on hand - such an agent is, of Sattvika nature.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'He is called Sātvika-Actor who is attachment-free, boasts not of 'I-ness,' full of courage and zeal, unmoved by success or failure.'
+</details>
 </details>
 
 </div>
@@ -120,11 +125,29 @@ sattva.
 शास्त्रप्रमाणप्रयुक्तो न फलरागेण; अत एवंभूतः कर्ता सात्त्विक उच्यते।
 </details>
 
+
 <details><summary>रामरायः - २६</summary>
 
 मुक्तेति। अनहंवदनशीलः ‘अहमाड्यः, उत्कृष्टमिदं कर्माहं करोमी’त्येवमहङ्कारगर्भवाक् यप्रयोगस्वभावरहित इत्यर्थः। धारणं शरीरेन्द्रियाद्यनवसादनम्। उद्यमो व्यापारः। निर्विकारो हर्षखेदरूपविकाररहितः। कथं निर्विकारत्वसिद्धिः? अत आह—केवलमिति। यो हि फलरागादिना कर्मणि प्रवर्तते, तस्य कर्मफलसिद्धौ हर्षः, तदसिद्धौ खेदश्च भवति। यः पुनःशास्त्रप्रमाणेन कर्तव्यमित्येव कर्मणि प्रवर्तते, न तु फलमभिसन्धत्ते कथं तस्य फलसिद्ध्यसिद्धिप्रयुक्तहर्षखेदप्राप्तिः? न कथमपीति भावः॥२६॥
 
 [[८८६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Free from attachment, not given to egotism, endued with firmness and vigour, unaffected in success and failure, an agent is said to be Sâttvic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मुक्तसङ्ग इति । मुक्तसङ्गः मुक्तो मनसा संत्यक्तः सङ्गः फलाभिकसंधिलक्षणः कामो येन स मुक्तसङ्गः निष्काम इत्यर्थः । अनहंवादी संकल्पेऽप्यहमिदं करोमीति वदनशीलो न भवतीत्यनहंवादी । अनहंमानित्वेऽपीदमुपलक्षणम् । धृत्युत्साहसमन्वितः धृतिः अर्थव्ययदेहायासादौ धैर्यमुत्साहश्चिकीर्षावेगस्ताभ्यां सम्यगन्वितः सिद्ध्यसिद्ध्योरारब्धस्य कर्मणः सिद्धावसिद्धौ च निर्विकारः सम्यगीश्वरार्पितनियन्तृत्वादीश्वरेच्छेति हर्षविषादशून्य इत्यर्थः । एवं सत्वगुणसंपन्नो यः कर्ता कर्मणां स सात्विक इति ऋषिभिरुच्यत इत्यर्थः । एवंगुणविशिष्टत्वं सात्विकस्य लक्षणमिति सूचितं भवति ।  
+राजसकर्तारमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मुक्तसङ्ग इति । कर्मफलेषु मुक्तः परित्यक्तः सङ्गो येन स मुक्तसङ्गः, अनहंवादी अहं करोमीति गर्वाभिनिवेशवैकल्यात्, धैर्यं धृतिरुद्यम उत्साहः ताभ्यां समन्वितः, केवलस्वाश्रमोचितकर्मफलसिद्धयसिद्धयोः लाभालाभयोः निर्विकारः कर्तृत्वाभिमानविकलो यः कर्ता स सात्त्विक उच्यते ।  
+राजसकर्मकर्तारमाह—
 </details>
 </details>
 
@@ -141,6 +164,11 @@ sattva.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.26॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Freed from attachment and from egotism, full of fortitude and enterprise, unperturbed in success or failure, the actor is called Sâtvika.
 </details>
 </details>
 
@@ -232,6 +260,16 @@ sattva.
 धृत्युत्साहसमन्वितः endowed with firmness and enthusiasm;
 सिद्ध्यसिद्ध्योः in success or failure; निर्विकारः unaffected; कर्ता an agent; सात्त्विकः Sattvic (pure); उच्यते is called.Commentary A pure agent does his actions with his whole heart without feeling proud at the performance. He looks for the proper time and place and in accordance with the behests of the scriptures determines whether such actions are worth doing or not. He develops courage and a powerful will. He never seeks physical comforts. He is ite prepared to sacrifice his life for a noble cause. He is neither elated by success nor grieved by failure. He always keeps a balanced mind when he does any action. O Arjuna; that man is a pure agent who; while working; exhibits such alities.Siddhi Success attainment of the fruit of action performed.Nirvikarah Unaffected as having been urged to act merely by the authority of the scriptures; not by a desire for the sake of the reward.Now I will tell thee; O Arjuna;
 of the characteristics of a passionate agent.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+An agent who is free from attachment, non-egoistic, endued with fortitude and enthusiasm, and unaffected by success or failure, is called Sāttvika.
+</details>
+
+<details><summary>Telang</summary>
+
+That agent is called good, who has cast off attachment, who is free from egotistic talk, who is possessed of courage and energy, and unaffected by success or ill-success.
 </details>
 </details>
 

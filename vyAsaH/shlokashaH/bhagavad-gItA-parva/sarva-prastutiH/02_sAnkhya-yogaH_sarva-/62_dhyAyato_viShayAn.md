@@ -42,6 +42,11 @@ title = "62 ध्यायतो विषयान्पुंसः"
 
 2.62 Indeed, in respect of a person, whose attachment to sense-objects is expelled but whose mind is not focussed on Me, even though he controls the senses, contemplation on sense-objects is unavoidable on account of the impressions of sins from time immemorial. Again attachment increases fully in 'a man who thinks about sense-objects'. From attachment arises desire.' What is called 'desire' is the further stage of attachment. After reaching that stage, it is not possible for a man to stay without experiencing the sense-objects. 'From such desire arises anger.' When a desire exists without its object being nearby, anger arises against persons nearby under the following. 'Our desire is thwarted by these persons.' 'From anger there comes delusion'. Delusion is want of discrimination between what ought to be done and what ought not to be done. Not possessing that discrimination one does anything and everything. Then there follows the failure of memory, i.e., of the impressions of the earlier efforts of sense control, when one strives again to control the senses.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+To the person who dotes on sense-objects, union therewith is generated. From union springs lust, and from lust springs hate (or wrath.)'
+</details>
 </details>
 
 </div>
@@ -167,6 +172,7 @@ apprehension.\]
 युक्तमुक्तंतानि सर्वाणि संयम्य युक्त आसीत इति।
 </details>
 
+
 <details><summary>रामरायः - ६२</summary>
 
 ध्यायत इति। पराभविष्यत इति। तिरस्करिष्यत इत्यर्थः[^१_१२९]। यतमानस्य विपश्चितः पराभवं जनयिष्यत इति यावत्। [^२_१२९]पुरेति पाठस्तु सुगमः। तावदित्यर्थः। भविष्यतः उत्पत्स्यमानस्य सर्वविधस्याप्यनर्थस्य मूलं कारणमिदं विषयध्यानरूपमुच्यते। सर्वानर्थमूलमिति पाठे पराभविष्यतः पराभवं गमिष्यतो विवेकविज्ञानहीनस्य पुरुषस्येत्यर्थः। कुतश्चिद्धेतोः कामे प्रतिहते सति क्रोधो जायत इत्यर्थः। यथा स्त्रीकामस्य स्त्रियामपहृतायामपहर्तरि क्रोधः। ‘विषयान् ध्यायतः पुंसस्तेषु सङ्ग उपजायते, सङ्गात् कामः सञ्जायते, कामात् क्रोधोऽभिजायते’ इत्यन्वयः॥६२॥
@@ -174,6 +180,22 @@ apprehension.\]
 [^१_१२९]: ‘पराभविष्यतः सर्वानर्थस्य मूल’मिति पा.। तत्र - पराभविष्यतः इति अनर्थ- विशेषणम् , अतो व्याचष्टे— तिरस्करिष्यत इति। 
 
 [^२_१२९]: ‘पुरा भविष्यतः’ इति पाठे इत्यर्थः। तत्र पुरा इत्यस्यार्थमाह— तावदिति।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When a man thinks of objects, attachment for them arises. From attachment arises desire; from desire arises wrath.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ध्यायतः इति द्वाभ्याम् । विषयान् शब्दादीन् ध्यायतस्तेषु रम्यत्वमरम्यत्वं च, इदं भोग्यमिति वा चिन्तयतः पुंसः । सङ्गस्तेषु रम्यत्वाकारेण, भोग्यत्वाकारेण वा भावितेषु भोगेषु प्रीतिः प्राक्तनसंस्कारादासक्तिरुपजायते सद्य उत्पद्यते । सङ्गात्प्रीत्या तत्र ममामुना भवितव्यमिति कामो भोगेच्छावेगः सम्यक् जायते । ग्रस्तो येनाऽभोग्यमपि कलञ्जादि, स्त्रैणो भगिन्यादि वा, भोग्यत्वबुद्ध्या भोक्तुं त्वरयते पुरुषः । कामाद्येन केनापि प्रतिबन्धेन हतात् क्रोधोऽभिजायते । परवशीकृतात्मनः परापकारकरणहेतुबुद्धिविशेषः क्रोधः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ध्यायतः इति । विषयान् सुखदुःखसाधनत्वेन ध्यायतः संकल्पयतः पुंसः तेषु विषयेषु सङ्ग आसक्तिः उपजायते । तेन किं जायत इति तत्राह—काम इति । विषयसंकल्पसङ्गतः तद्विषयकः कामो ऽभिलाषः संजायते । कामतः किं स्यादिति तत्राह—क्रोध इति । येन केनचित् कुण्ठितात् कामात् क्रोधो ऽभिजायते ।  
+ततः किमित्यत आह--
 </details>
 </details>
 
@@ -213,6 +235,11 @@ apprehension.\]
 तत्परिजिहीर्षायां विषयध्यानपरम्परया तत्कारणमिति ज्ञानेन
 तदकारणात्तयोरनुत्पादो भवतीति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In him who muses on the objects of sense an attachment to them is formed; from the attachment arises desire; from desire arises anger;
+</details>
 </details>
 
 </div>
@@ -222,12 +249,18 @@ apprehension.\]
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.64 2.65॥ ध्यायत इति। क्रोधादिति। तपस्विनो विषयत्याग एव विषयग्रहणे पर्यवस्यति। ध्यात्वा हि ते त्यजन्ते। ध्यानकाले एव च +++(S omits च)+++ संगादयः उपजायन्ते इति अनपायो +++(K अनुपायो)+++ विषयत्यागः स्थिरप्रज्ञस्य एव ।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.62 See Comment under 2.63
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ध्यायतो विषयान्पुंसः संगस्तेषूपजायते ।  
+संगात्संजायते कामः कामात्क्रोधोऽभिजायते ॥ ६४ ॥
 </details>
 </details>
 
@@ -305,6 +338,16 @@ apprehension.\]
 anger; अभिजायते arises.Commentary When a man thinks of the beauty and the pleasant and alluring features of the senseobjects he becomes attached to them. He then regards them as something worthy of acisition and possession and hankers after them. He develops a strong desire to possess them. Then he endeavours his level best to obtain them. When his desire is frustrated by some cause or other; anger arises in his mind.
 If anybody puts any obstruction in his way of obtaining the objects he hates him; fights with him and develops hostility towards hi.
 (Cf.II.64).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For a person thinking of the sense-objects there grows an attachment for them; from attachment arises desire, from desire results anger, from anger results delusion, from delusion results confusion of memory, from confusion of memory results destruction of intelligence and from destruction of intelligence he perishes.
+</details>
+
+<details><summary>Telang</summary>
+
+The man who ponders over objects of sense forms an attachment to them; from (that) attachment is produced desire; and from desire anger is produced; from anger results want of discrimination; from want of discrimination, confusion of the memory; from confusion of the memory, loss of reason; and in consequence of loss of reason. he is utterly ruined.
 </details>
 </details>
 

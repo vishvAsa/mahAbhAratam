@@ -35,6 +35,11 @@ title_full = "014 द्यूतके समय न पहुँचनेम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O Krishna, why wert thou absent (from the Anartta country)? And, O descendant of the Vrishni race, while thou wert away, where didst thou dwell? And what didst thou do while out of thy kingdom?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असांनिध्यं कथं कृष्ण तवासीद् वृष्णिनन्दन।  
@@ -78,6 +83,11 @@ _युधिष्ठिरने कहा—_ वृष्णिकुलक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Krishna said, 'O bull of the Bharata race, I had gone for the purpose of destroying the (arranging) city Salwa. And, O foremost of the Kauravas, listen to the reasons I had for so doing! The heroic son of Damaghosha, the well-known king Sisupala of mighty arms and great energy, was slain by me, O best of Bharatas, at thy Rajasuya sacrifice, because that wicked one could not from anger bear to see the first worship offered to me! Hearing that he had been slain, Salwa, burning with fierce anger, came to Dwaraka, while, O Bharata, it was empty, myself being away, residing with you here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाल्वस्य नगरं सौभं गतोऽहं भरतर्षभ।  
@@ -113,6 +123,13 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 सरोषवशं रोषेण सहितं सामर्थ्यम्। 'वशमिच्छाप्रभुत्वयोः' इति विश्वः। दुरात्मवान् दुष्टचित्तः यद्वा दुःस्थितः रोषवत्त्वात् आत्मवान् युद्धादौ धृतिमान्सामर्थ्यवत्त्वात् दुःस्थितश्चासावात्मवांश्चेति समासः॥४॥
 
 इहस्थे त्वत्समीपस्थे ॥५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+श्रौतश्रवः श्रुतश्रवा नाम दमघोषपत्नी, तस्याः सुतः श्रौतश्रवः शिशुपालः ।
+
+अभिसारेण अभितः सरतीत्यभिसारेण सौभेन करणेन ।
 </details>
 </details>
 
@@ -155,6 +172,11 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having arrived there on a car made of precious metals and hence called the Souva, he had an encounter with the youthful princes of the Vrishni race--those bulls of that line--and fought With them mercilessly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वृष्णिप्रवीरांस्तान् बालान् हत्वा बहूंस्तदा।  
@@ -174,6 +196,11 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And slaughtering many youthful Vrishnis of heroic valour, the wicked one devastated all the gardens of the city. And, O thou of mighty arms, he said, 'Where is that wretch of the Vrishni race, Vasudeva, the evil-souled son of Vasudeva? I will humble in battle the pride of that person so eager for fight!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +223,11 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me truly, O Anarttas! I will go there where he is. And after killing that slayer of Kansa and Kesi, will I return!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +278,11 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By my weapon I swear that I will not return with out slaying him!' And exclaiming repeatedly--Where is he? Where is he? the lord of Saubha rusheth to this place and that, desirous of encountering me in battle? And Salwa also said, 'Impelled by wrath for the destruction of Sisupala I shall today send to the mansion of Yama that treacherous miscreant of mean mind?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य तं पापकर्माणं क्षुद्रं विश्वासघातिनम्।  
@@ -268,6 +305,11 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, he further said, 'That Janardana shall I slay, who, wretch that he is, hath killed my brother who was but a boy of tender years, and who was slain not on the field of battle, unprepared as he was!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्राता बालश्च राजा च न च संग्राममूर्धनि।  
@@ -287,6 +329,11 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having, O great king, wailed thus, and having, O son of the Kuru race, abused me thus, he rose into the sky on his car of precious metals capable of going anywhere at will! On returning (to my kingdom) I heard what, O Kaurava, the evil-minded and wicked king of Maticka had said regarding myself! And, O descendant of the Kuru race, I was agitated with wrath, and, O king, having reflected upon everything, I set my heart upon slaying him!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +366,11 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, learning, O Kauravya, of his oppression of the Anarttas, of his abuse of myself, and of his excessive arrogance, I resolved upon the destruction of that wretch!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमश्रौषमहं गत्वा यथावृत्तः स दुर्मतिः।  
@@ -349,6 +401,11 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O lord of earth, I accordingly set out (from my city), for slaying the (lord of) the Saubha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +458,11 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And searching him here and there, I found him in an island in the midst of the ocean! Then, O king, blowing my conch called the Panchajanya obtained from the sea, and challenging Salwa to combat, I stood for the fight!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रध्माप्य जलजं पाञ्चजन्यमहं नृप।  
@@ -426,6 +488,11 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At that instant, I had an encounter with numerous Danavas, all of whom, however, I subdued and prostrated on the ground. O mighty-armed one, it was owing to this affair that I could not then come (unto thee)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्मुहूर्तमभूद् युद्धं तत्र मे दानवैः सह।  
@@ -446,6 +513,11 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As soon as I heard of the unfair game of dice at Hastinapur, I have come here desirous of seeing ye who have been plunged in distress.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

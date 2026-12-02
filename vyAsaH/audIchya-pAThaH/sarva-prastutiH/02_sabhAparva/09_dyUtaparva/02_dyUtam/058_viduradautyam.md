@@ -101,6 +101,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And coming to the palace which was even like unto the mansion of Kuvera himself, the virtuous Vidura approached Yudhishthira, the son of Dharma. Then the illustrious Ajamida devoted to truth and having no enemy on earth, reverentially saluted Vidura, and asked him about Dhritarashtra and his sons. And Yudhishthira said, "O Kshatta, thy mind seemeth to be cheerless. Dost thou come here in happiness and peace? The sons of Dhritarashtra, I hope, are obedient to their old father. The people also, I hope, are obedient to Dhritarashtra's rule.'
+
+"Vidura said,--'The illustrious king, with his sons, is well and happy, and surrounded by his relatives he reigneth even like Indra himself. The king is happy with his sons who are all obedient to him and hath no grief. The illustrious monarch is bent on his own aggrandisement. The king of the Kurus hath commanded me to enquire after thy peace and prosperity, and to ask thee to repair to Hastinapore with thy brothers and to say, after beholding king Dhritarashtra's newly erected palace, whether that one is equal to thy own.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजगृहमासाद्य कुबेरभवनोपमम् ।  
@@ -179,6 +186,11 @@ _युधिष्ठिर बोले—_ विदुरजी! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Repairing thither, O son of Pritha, with thy brothers, enjoy ye in that mansion and sit to a friendly match at dice. We shall be glad if thou goest, as the Kurus have already arrived there. And thou wilt see there those gamblers and cheats that the illustrious king Dhritarashtra hath already brought thither. It is for this, O king, that I have come hither.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा महात्मा कुशली सपुत्र  
@@ -254,6 +266,11 @@ _विदुरने कहा—_ राजन्! इन्द्रके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the king's command be approved by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुरोदरा विहिता ये तु तत्र  
@@ -287,6 +304,11 @@ _विदुरने कहा—_ राजन्! इन्द्रके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said,--'O Kshatta, if we sit to a match at dice, we may quarrel.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +392,15 @@ _विदुरजीने कहा—_ विद्वन्! मैं ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What man is there, who knowing all this, will consent to gamble? What dost thou think fit for us? We all are obedient to thy counsels.'
+
+"Vidura said,--'I know that gambling is the root of misery, and I strove to dissuade the king from it. The king, however, hath sent me to thee. Having known all this, O learned one, do what is beneficial.
+
+"Yudhishthira said,--'Besides the sons of Dhritarashtra what other dishonest gamblers are there ready for play? Tell us, O Vidura, who they are and with whom we shall have to play, staking hundreds upon hundreds of our possessions.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के तत्रान्ये कितवा दीव्यमाना  
@@ -403,6 +434,11 @@ _युधिष्ठिरने पूछा—_ विदुरजी! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vidura said,--'O monarch, Sakuni, the king of Gandhara, an adept at dice, having great skill of hand and desperate in stakes, Vivingati, king Chitrasena, Satyavrata, Purumitra and Jaya, these, O king, are there.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +474,11 @@ _विदुरने कहा—_ राजन्! वहाँ गान्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said,--'It would seem then that some of the most desperate and terrible gamblers always depending upon deceit are there. This whole universe, however, is at the will of its Maker, under the control of fate. It is not free.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभयाः कितवाः संनिविष्टा  
@@ -455,6 +496,11 @@ _युधिष्ठिर बोले—_ तब तो वहाँ बड�
 
 महाभयाः महत् भयं येभ्यस्ते । मायोपधाः कपटुपुरस्कारशीलाः ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+राजा तु देवि इत्यत्र देवो देवनम् । ३ऽधूर्तोऽक्षदेवी कितवःऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -466,6 +512,11 @@ _युधिष्ठिर बोले—_ तब तो वहाँ बड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O learned one, I do not desire, at the command of king Dhritarashtra to engage myself in gambling. The father always wisheth to benefit his son. Thou art our master, O Vidura. Tell me what is proper for us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +546,11 @@ _युधिष्ठिर बोले—_ तब तो वहाँ बड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unwilling as I am to gamble, I will not do so, if the wicked Sakuni doth not summon me to it in the Sabha?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +602,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रायात्रिकं प्रकृष्टा धनदारादिसहिता यात्रा प्रयात्रा तस्यामुपयुक्तं सर्वं प्रायात्रिकं शकटवाम्यादि । सगणो भ्रात्रादिगणयुक्तः । सानुयात्रः सर्वसेवकयुक्तः । आदि अत्तुं शीलमस्य तत् आदिकृतान्तमुखम् । कृत्वा विधाय ॥१७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्रौपदीमादि कृत्वा इत्यत्र आदिर्यथा भवति तथा आदि ।
 </details>
 </details>
 
@@ -656,6 +717,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, however, he challengeth me, I will never refuse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (संदिदेश ततः प्रेष्यान् नागाह्वयगतिं प्रति।  
@@ -705,6 +771,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यात्राकी सफलताके लिये उन्होंने ब्राह्मणोंको विधिपूर्वक धन देकर और दूसरोंको भी मनोवांछित वस्तुएँ अर्पित करके यात्रा प्रारम्भ की।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्राह्मणेभ्यो धनम् इत्यत्र गम्यर्थं, गमिनः गन्तुः स्वस्य अर्थं प्रयोजनार्थम् ।
 </details>
 </details>
 
@@ -810,6 +881,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For that, as settled, is my eternal vow."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे कुरुराजानं पथि यान्तं समाहिताः॥  
@@ -896,6 +972,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"King Yudhishthira the just having said this unto Vidura, commanded that preparations for his journey might be made without loss of time. And the next day, the king accompanied by his relatives and attendants and taking with him also the women of the household with Draupadi in their midst, set out for the capital of the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्यमध्ये ययौ राजन् कुरुराजो युधिष्ठिरः॥  
@@ -959,6 +1040,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Like some brilliant body falling before the eyes, Fate depriveth us of reason, and man, tied as it were with a cord, submitteth to the sway of Providence,' saying this, king Yudhishthira, that chastiser of the foe, set out with Kshatta, without deliberating upon that summons from Dhritarashtra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सरांसि नदीश्चैव वनान्युपवनानि च॥  
@@ -1001,6 +1087,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that slayer of hostile heroes, the son of Pandu and Pritha, riding upon the car that had been given him by the king of Valhika, and attired also in royal robes, set out with his brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजन् समाहूय शोकविह्वलया गिरा।  
@@ -1022,6 +1113,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king, blazing as it were with royal splendour, with Brahmanas walking before him, set out from his city, summoned by Dhritarashtra and impelled by what hath been ordained by Kala (Time). And arriving at Hastinapore he went to the palace of Dhritarashtra. And going there, the son of Pandu approached the king. And the exalted one then approached Bhishma and Drona and Karna, and Kripa, and the son of Drona, and embraced and was embraced by them all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1048,6 +1144,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 ब्रह्मपुरःसरो ब्राह्मणपुरःसरः कालस्य सयमेन सङ्केतेन अमुकस्मिन्दिने आगन्तव्यमित्येवंरूपेण ॥२१॥
 
 समियाय धृतराष्ट्रेण सह सङ्गतः तेन प्ररिष्वक्त इत्यर्थः ॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कालस्य समयेन इत्यत्र कालनामकपरमात्मनः समयेन सङ्कल्पेन ।
+
+समियाय च धर्मात्मा इत्यत्र सं सङ्गमं इयाय ।
 </details>
 </details>
 
@@ -1086,6 +1189,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the mighty-armed one, endued with great prowess, then approached Somadatta, and then Duryodhana and Salya, and the son of Suvala, and those other kings also that had arrived there before him. The king then went to the brave Dusshasana and then to all his (other) brothers and then to Jayadratha and next to all the Kurus one after another. And the mighty-armed one, then surrounded by all his brothers, entered the apartment of the wise king Dhritarashtra. And then Yudhishthira beheld the reverend Gandhari, ever obedient to her lord, and surrounded by her daughters-in-law like Rohini by the stars. And saluting Gandhari and blessed by her in return, the king then beheld his old uncle, that illustrious monarch whose wisdom was his eye. King Dhritarashtra then, O monarch, smelt his head as also the heads of those four other princes of the Kuru race, viz., the sons of Pandu with Bhimasena as their eldest. And, O king, beholding--the handsome Pandava those tigers among men, all the Kurus became exceedingly glad.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1152,6 +1260,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And commanded by the king, the Pandavas then retired to the chambers allotted to them and which were all furnished with jewels and gems.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञा मूर्धन्युपाघ्रातास्ते च कौरवनन्दनाः।  
@@ -1205,6 +1318,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when they had retired into the chambers, the women of Dhritarashtra's household with Dussala taking the lead visited them. And the daughters-in-law of Dhritarashtra beholding the blazing and splendid beauty and prosperity of Yajnaseni, became cheerless and filled with jealousy. And those tigers among men, having conversed with the ladies went through their daily physical exercises and then performed the religious rites of the day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विविशुस्तेऽभ्यनुज्ञाता रत्नवन्ति गृहाणि च।  
@@ -1243,6 +1361,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having finished their daily devotions, they decked their persons with sandal paste of the most fragrant kind. And desiring to secure good luck and prosperity they caused (by gifts) the Brahmanas to utter benedictions. And then eating food that was of the best taste they retired to their chambers for the night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पुरुषव्याघ्रा गत्वा स्त्रीभिस्तु संविदम्।  
@@ -1269,6 +1392,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those bulls among the Kurus then were put to sleep with music by handsome females. And obtaining from them what came in due succession, those subjugators of hostile towns passed with cheerful hearts that delightful night in pleasure and sport.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1319,6 +1447,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And waked by the bards with sweet music, they rose from their beds, and having passed the night thus in happiness, they rose at dawn and having gone through the usual rites, they entered into the assembly house and were saluted by those that were ready there for gambling."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -31,6 +31,11 @@ title_full = "095 द्रोण और धृष्टद्युम्नक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'After that bull among men, viz., Duryodhana, had set out from behind, following Partha and him of Vrishni's race, O king, both of whom had penetrated into the Kaurava army, the Pandavas accompanied by the Somakas, quickly rushed against Drona with loud shouts. And then commenced the battle (between them and Drona's troops). And the battle that took place between the Kurus and the Pandavas at the gate of the array, was fierce and awful, making the hair stand on end. The sight filled the spectators with wonder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविष्टयोर्महाराज पार्थवार्ष्णेययो रणे ।  
@@ -87,6 +92,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, the sun was then in the meridian. That encounter, O monarch, was truly such that we had never seen or heard of its like before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् कदाचिन्नास्माभिर्दृष्टं तादृङ् न च श्रुतम्।  
@@ -106,6 +116,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Parthas headed by Dhrishtadyumna, all accomplished in smiting and arrayed properly covered the troops of Drona with showers of arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +142,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ourselves also, placing Drona, that foremost of all wielders of weapons, at our head, covered the Parthas, gathered by Prishata's son, with our shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं द्रोणं पुरस्कृत्य सर्वशस्त्रभृतां वरम्।  
@@ -146,6 +166,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The two hosts, adorned with cars and looking beautiful, then appeared like two mighty masses of clouds in the summer sky, driven towards each other by opposite winds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +219,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Encountering each other, the two hosts increased their impetuosity, like the rivers the Ganga and the Yamuna, swollen with water during the season of the rains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाशस्त्रपुरोवातो द्विपाश्वरथसंवृतः ।  
@@ -215,6 +245,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having diverse kinds of weapons for the winds that ran before them, teeming with elephants and steeds and cars charged with lightning, constituted by the maces wielded by the warriors, the fierce and mighty cloud formed by the Kuru host, urged on by the Drona-tempest, and pouring incessant shafts that constituted its torrents of rain, sought to quench the scorching Pandava-fire. Like an awful hurricane in summer agitating the ocean, that best of Brahmanas, viz., Drona, agitating the Pandava host. Exerting themselves with great vigour, the Pandavas rushed towards Drona alone for piercing his host, like a mighty torrent of water towards a strong embankment, for sweeping it away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +291,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like an immovable hill resisting the fiercest current of water, Drona, however, resisted in that battle the enraged Pandavas and Panchalas and Kekayas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वारयामास तान् द्रोणो जलौघमचलो यथा।  
@@ -282,6 +322,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many other kings also, endued with great strength and courage, attacking them from all sides, began to resist the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापरे च राजानः परिवृत्य समन्ततः।  
@@ -301,6 +346,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that tiger among men, viz., the son of Prishata, uniting with the Pandayas, began repeatedly to strike Drona, for piercing the hostile host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +378,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, as Drona showered his arrows on Prishata's son, even so did the latter shower his on Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव शरवर्षाणि द्रोणो वर्षति पार्षते।  
@@ -349,6 +404,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having scimitars and swords for the winds that blew before it, well-equipped with darts and lances and sabres, with the bow-string constituting its lightning, and the (twang of the) bow for its roars, the Dhrishtadyumna-cloud poured on all sides torrents of weapons, as its showers of stones.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +437,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slaying the foremost of car-warriors and a large number of steeds, the son of Prishata seemed to deluge the hostile divisions (with his arrowy downpours). And the son of Prishata, by his arrows, turned Drona away from all those tracks amid the car-divisions of the Pandavas, through which that hero attempted to pass, striking the warriors there with his shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं यमार्च्छच्छरैर्द्रोणः पाण्डवानां रथव्रजम्।  
@@ -402,6 +467,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And although Drona struggled vigorously in that battle, yet his host, encountering Dhrishtadyumna, became divided into three columns.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु यतमानस्य द्रोणस्य युधि भारत।  
@@ -422,6 +492,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One of these retreated towards Kritavarman, the chief of the Bhojas; another towards Jalasandha; and fiercely slaughtered the while by the Pandavas, proceeded towards Drona himself. Drona, that foremost of car-warriors, repeatedly united his troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भोजमेकेऽभ्यवर्तन्त जलसंधं तथापरे ।  
@@ -441,6 +516,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty warrior Dhrishtadyumna as often smote and separated them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -467,6 +547,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the Dhartarashtra force, divided into three bodies, was slaughtered by the Pandavas and the Srinjayas fiercely, like a herd of cattle in the woods by many beasts of prey, when unprotected by herdsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्तराष्ट्रास्तथाभूता वध्यन्ते पाण्डुसृञ्जयैः ।  
@@ -486,6 +571,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And people thought that in that dreadful battle, it was Death himself who was swallowing the warriors first stupefied by Dhrishtadyumna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +663,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As a kingdom of a bad king is destroyed by famine and pestilence and robbers, even so was thy host afflicted by the Pandavas. And in consequence of the rays of the sun failing upon the weapons and the warriors, and of the dust raised by the soldiers, the eyes of all were painfully afflicted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृद्नतस्तान्यनीकानि निघ्नतश्चापि सायकैः ।  
@@ -593,6 +688,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the Kaurava host being divided into three bodies during that dreadful carnage by the Pandavas, Drona, filled with wrath, began to consume the Panchalas with his shafts. And while engaged in crushing those divisions and exterminating them with his shafts, the form of Drona became like that of the blazing Yuga-fire. That mighty car-warrior pierced cars, elephants, and steeds, and foot-soldiers, in that battle, each with only a single arrow, (and never employing more than one in any case).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथं नागं हयं चापि पत्तिनश्च विशाम्पते।  
@@ -612,6 +712,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There then was no warrior in the Pandava army who was capable of bearing, O lord, the arrows shot from the bow of Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -659,6 +764,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Scorched by the rays of the sun and blasted by the shafts of Drona, the Pandava divisions there began to reel about on the field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पार्षतेनापि काल्यमानं बलं तव।  
@@ -678,6 +788,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thy host also, similarly slaughtered by Prishata's son, seemed to blaze up at every point like a dry forest on fire. And while both Drona and Dhrishtadyumna were slaughtering the two hosts, the warriors of both armies, in utter disregard of their lives, fought everywhere to the utmost extent of their prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +814,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither in thy host, nor in that of the enemy, O bull of Bharata's race, was there a single warrior who fled away from the battle through fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावकानां परेषां च युध्यतां भरतर्षभ।  
@@ -718,6 +838,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those uterine brothers, viz., Vivingsati and Chitrasena and the mighty car-warrior Vikarna, surrounded Kunti's son Bhimasena on all sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -739,6 +864,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vinda and Anuvinda of Avanti, and Kshemadhurti of great prowess supported thy three sons (who contended against Bhimasena).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विन्दानुविन्दावावन्त्यौ क्षेमधूर्तिश्च वीर्यवान् ।  
@@ -758,6 +888,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Valhika of great energy and noble parentage, with his own troops and counsellors, resisted the sons of Draupadi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -785,6 +920,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saivya, the chief of the Govasanas, with a thousand foremost warriors, faced the son, of great prowess, of the king of the Kasis and resisted him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैब्यो गोवासनो राजा योधैर्दशशतावरैः।  
@@ -810,6 +950,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Salya, the ruler of the Madras, surrounded royal Yudhishthira, the son of Kunti, who resembled a blazing fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजातशत्रुं कौन्तेयं ज्वलन्तमिव पावकम्।  
@@ -829,6 +974,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The brave and wrathful Duhsasana, properly supported by his own divisions, angrily proceeded, in that battle, against Satyaki, that foremost of car-warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -856,6 +1006,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I myself, with my own troops, cased in mail and equipped with weapons, and supported by four hundred foremost of bowmen, resisted Chekitana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वकेनाहमनीकेन संनद्धः कवचावृतः ।  
@@ -875,6 +1030,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sakuni with seven hundred Gandhara warriors armed with bows, darts and swords, resisted the son of Madri (viz., Sahadeva).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -896,6 +1056,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vinda and Anuvinda of Avanti, those two great bowmen, who had, for the sake of their friend (Duryodhana), uplifted their weapons, disregarding their lives, encountered Virata, the king of the Matsyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विन्दानुविन्दावावन्त्यौ विराटं मत्स्यमार्च्छताम् ।  
@@ -915,6 +1080,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Valhika, exerting himself vigorously, resisted the mighty and unvanquished Sikhandin, the son of Yajnasena, that hero capable of resisting all foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -942,6 +1112,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The chief of Avanti, with the Sauviras and the cruel Prabhadrakas, resisted wrathful Dhrishtadyumna, the prince of the Panchalas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नं तु पाञ्चाल्यं क्रूरैः सार्धं प्रभद्रकैः।  
@@ -967,6 +1142,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alamvusha quickly rushed against the brave Rakshasa Ghatotkacha. of cruel deeds, who was wrathfully advancing to battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कचं तथा शूरं राक्षसं क्रूरकर्मिणम्।  
@@ -986,6 +1166,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty car-warrior Kuntibhoja, accompanied by a large force, resisted Alamvusha, that prince of Rakshasas, of fierce mien.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1007,6 +1192,13 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus, O Bharata, hundreds of separate encounters between the warriors of thy army and theirs, took place.
+
+"As regards the ruler of the Sindhus, he remained in the rear of the whole army protected by many foremost of bowmen and car-warriors numbering Kripa amongst them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्धवः पृष्ठतस्त्वासीत् सर्वसैन्यस्य भारत।  
@@ -1026,6 +1218,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the ruler of the Sindhus had for the protectors of his wheels two of the foremost warriors, viz., the son of Drona on his right, O king, and the Suta's son (Karna) on the left.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1054,6 +1251,11 @@ _संजय कहते हैं—_ महाराज! उस रणक्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And for protecting his rear he had a number of warriors headed by Somadatta's son, viz., Kripa, and Vrishasena, and Sala, and the invincible Salya, who were conversant with policy and were mighty bowmen accomplished in battle. And the Kuru warriors, having made these arrangements for the protection of the ruler of the Sindhus, fought (with the Pandavas).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

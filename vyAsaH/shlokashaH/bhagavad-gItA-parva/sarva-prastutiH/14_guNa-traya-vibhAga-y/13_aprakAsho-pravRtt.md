@@ -41,6 +41,11 @@ title = "13 अप्रकाशोऽप्रवृत्तिश्च"
 
 14.13 'Non-illumination' is the absence of knowledge. 'Inactivity' is immovableness. 'Negligence' is inadvertence resulting in works that should not be done. 'Delusion' is wrong knowledge. These arise when Tamas waxes strong. By these, one should know that the Tamas has increased very much.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'When Tamas, Kuru's Son! is regnant, then are bred obscurity, inertness, listlessness and error.
+</details>
 </details>
 
 </div>
@@ -110,9 +115,26 @@ certainly caused by the alities. By way of showing this the Lord says:
 एतैर्लिङ्गैरव्यभिचारिभिर्विवृद्धं तमो जानीयादित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 अप्रकाश इति। हे कुरुनन्दन! तमसि विवृद्धे सत्यप्रकाशोऽप्रवृत्तिः प्रमादो मोह एव चेत्यादीनि जायन्ते। अत्यन्तमविवेकः स्वपरज्ञानाभावः। तत्कार्यमिति। तमःकार्यमित्यर्थः। एवं तत्कार्य इत्यत्रापि। मोहशब्दार्थमाह— अविवेक इति। फलितमाह— मूढतेति। अप्रकाशमोहयोः सुतरां ज्ञानाभावाल्पज्ञानसत्त्वाभ्यां भेदः। अप्रकाशो ज्ञानाभावः, मोहस्तु विपरीतज्ञानमिति रामानुजः। तदयुक्तम्— विपरीतज्ञानस्य रजआद्युद्रेकदशायामपि सत्त्वात्॥१३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Darkness, heedlessness, inertness, and error,—these arise when Tamas is predominant, O descendant of Kuru.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अप्रकाश इति । अप्रकाशो बुद्धेः स्फूर्त्यभावः, अप्रवृत्तिरालस्यं, प्रमादः कर्तव्यानवधानता, मोहो मूढता, चकारान्निद्रापारवश्यं चैतान्येव तमःप्रवृद्धेर्लिङ्गानि । एतैस्तमोवृद्धिं तदन्यह्रासं च विजानीयादित्यर्थः १३ गुणानुषङ्गानुरूपेणैव मृतानां पारलौकिकी गतिर्नतु वर्णाश्रमाद्यनुरूपेणेति गुणानामेव मृत्यनन्तरं गतिकारणत्वं बोधयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अप्रकाश इति । हे कुरुनन्दन ! अप्रकाशः मतिभ्रंशः, अप्रवृत्तिश्च शुभाशुभप्रवृत्त्यभावः, प्रमादः कर्तव्यार्थाद् भ्रंशः, मोहो मिथ्याऽभिनिवेश एव च तमसि प्रवृद्धे सत्येतानि लिङ्गानि जायन्ते । एतैर्लिङ्गैः तमसो वृद्धिं जानीयादित्यर्थः ।  
+मरणकाले विवृद्धानां सत्त्वादीनामपि फलविशेषं विवृणोति — यदेति द्वाभ्याम्—
 </details>
 </details>
 
@@ -130,6 +152,11 @@ certainly caused by the alities. By way of showing this the Lord says:
 
 ॥14.13॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Absence of light, absence of activity, inattention and even misapprehension,—these are born, O Delight of Kurus, when Tamas is increased.
+</details>
 </details>
 
 </div>
@@ -145,6 +172,12 @@ certainly caused by the alities. By way of showing this the Lord says:
 <details><summary>शङ्करनारायणः</summary>
 
 14.11-13 Sarva-etc. upto kurunandana. In all the gates : in all the sense-organs. Greed etc., are born in succession when the Rajas dominates. Similarly, absence of mental illumination and so on arise in succession only at the time of the increase of the Tamas.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अप्रकाशोऽप्रवृत्तिश्च प्रमादो मोह एव च ।  
+तमस्येतानि जायन्ते विवृद्धे कुरुनन्दन ॥ १३ ॥
 </details>
 </details>
 
@@ -221,6 +254,16 @@ non-discrimination and inactivity, inadvertence and delusion.
 14.13 अप्रकाशः darkness; अप्रवृत्तिः inertness; च and; प्रमादः
 heedlessness; मोहः delusion; एव even; च and; तमसि in inertia; एतानि
 these; जायन्ते arise; विवृद्धे have become prdominant; कुरुनन्दन O descendant of Kuru (Arjuna).Commentary When Tamas increases; darkness; a desire to do nothing; forgetfulness of ones duties and confusion ome into existence.Darkness Absence of discrimination.Apravritti Inertness extreme inactivity.Pramada (heedlessness) and Moha (delusion) are the effects of darkness. These are the characteristics or marks which indicate that Tamas is predominant. Tamas is a great stumbling block to spiritual progress and success in any walk of life. It must be destroyed at all costs. People mistake Tamas for Sattva or Santi (peace). They take the Tamasic man for a silent Yogi All is Prarabdha Everything is Maya There is no world Why should I work Work will bind me. I am Brahman. This is not spirituality but pure and thick Tamas.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Darkness, inactivity, inadvertence, as also delusion—these prevail, O descendant of Kuru (Arjuna), when Tamas predominates.
+</details>
+
+<details><summary>Telang</summary>
+
+Want of light, want of activity, heedlessness, and delusion, these are produced, O descendant of Kuru! when darkness is developed.
 </details>
 </details>
 

@@ -61,6 +61,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Then that best of Rishis, viz., the regenerate Rishabha, sitting in the midst of all those Rishis, smiled a little and said these words: 'Formerly, O tiger among kings, while travelling among sacred places, I arrived, O lord, at the beautiful asylum of Nara and Narayana. There lies the delightful spot called Vadri, and there also is that lake in the firmament (whence the sacred Ganga takes her rise).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुराहं राजशार्दूल तीर्थान्यनुचरन् प्रभो।  
@@ -80,6 +85,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There the sage Aswasiras, O king, (always) reads the eternal Vedas. Having performed my ablutions in that lake and offered with due rites oblations of water unto the Pitris and the dogs, I entered the asylum.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +118,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Within that retreat the Rishis Nara and Narayana always pass their time in true pleasure. Not far from that spot I repaired to another retreat for taking up my abode. While seated there I beheld a very tall and emaciated Rishi, clad in rags and skins, approaching towards me. Possessed of the wealth of penances, he was named Tanu. Compared, O mighty-armed one, with other men, his height seemed to be eight times greater. As regards his leanness, O royal sage, I can say that I have never beheld its like. His body, O king, was as thin as one's little finger. His neck and arms and legs and hair were all of extra-ordinary aspect. His head was proportionate to his body, and his cars and eyes also were the same.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +186,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His speech, O best of kings, and his movements were exceedingly feeble.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यैर्नरैर्महाबाहो वपुषाष्टगुणान्वितम् ।  
@@ -216,6 +236,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that exceedingly emaciated Brahmana I became very cheerless and frightened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +299,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saluting his feet, I stood before him with joined hands. Having informed him of my name and family, and having told him also the name of my father, O bull among men, I slowly sat myself down on a seat that was indicated by him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवेद्य नामगोत्रे च पितरं च नरर्षभ।  
@@ -293,6 +323,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O monarch, that foremost of virtuous men, viz., Tanu, began to discourse in the midst of the Rishis dwelling in that asylum upon topics connected with Righteousness and Profit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +349,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While engaged in discourse, a king, possessed of eyes like lotus petals and accompanied by his forces and the ladies of his household, came to that spot on a car drawn by fleet steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तु कथयत्येव राजा राजीवलोचनः।  
@@ -333,6 +373,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The name of that king was Viradyumna. Of handsome features, he was possessed of great fame. His son's name was Bhuridyumna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +439,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The child had been missing, and the sire, exceedingly cheerless, came there in course of his wanderings amid the forest in pursuit of the missing one. 'I shall find my son here!' 'I shall find my son here!' Dragged on by hope in this way, the king wandered through that forest in those days. Addressing the emaciated Rishi he said, 'Without doubt that highly virtuous son of mine is exceedingly difficult to be traced by me. Alas he was my only child. He is lost and can nowhere be found! Though incapable of being found out, my hope, however, of finding him is very great.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्लभः स मया द्रष्टुमाशा च महती मम।  
@@ -413,6 +463,17 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with that hope (which is being constantly disappointed), I am verily on the point of death.' Hearing these words of the king, that foremost of Munis, viz., the holy Tanu, remained for a short while with head hanging down and himself buried in contemplation. Beholding him buried in contemplation, the king became exceedingly cheerless. In great grief he began to say slowly and softly, 'What, O celestial Rishi, is unconquerable and what is greater than hope? O holy one, tell me this if I may hear it without impropriety.' [^g12_12_127_1_n1] [^g12_12_127_1_n2]
+
+[^g12_12_127_1_n1]: This lake is at a great height on the Himalayas.
+
+[^g12_12_127_1_n2]: The spirits of those two immortal sages are supposed to dwell for ever, in that retreat in the enjoyment of true happiness.
+
+"The Muni said, 'A holy and great Rishi had been insulted by thy son. He had done it through ill-luck, moved by his foolish understanding.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +495,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishi had asked thy son for a golden jar and vegetable barks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमनुध्यान्तमालक्ष्य राजा परमदुर्मनाः ।  
@@ -453,6 +519,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy son contemptuously refused to gratify the ascetic. Thus treated by thy son, the great sage became disappointed. Thus addressed, the king worshipped that ascetic who was worshipped by all the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +581,11 @@ _तब मुनिने कहा—_ राजन्! आपके उस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of virtuous soul, Viradyumna sat there, spent with fatigue even as thou, O best of men, now art.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +646,11 @@ _तब मुनिने कहा—_ राजन्! आपके उस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great Rishi, in return, offered the king according to the rites observed by the dwellers of the forests water to wash his feet and the usual ingredients that make up the Arghya. Then all the Rishis, O tiger among kings, sat there, surrounding that bull among men like the stars of the constellation of Ursa Major surrounding the Pole star.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्घ्यं ततः समानीय पाद्यं चैव महानृषिः।  
@@ -595,6 +676,11 @@ _तब मुनिने कहा—_ राजन्! आपके उस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they asked the unvanquished king as to the cause of his arrival at that asylum.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "30 देही नित्यमवध्योऽयम्"
 
 2.30 The self within the body of everyone such as gods etc., must be considered to be eternally imperishable, though the body can be killed. Therefore, all beings from gods to immovable beings, even though they possess different forms, are all uniform and eternal in their nature as described above. The ineality and the perishableness pertain only to the bodies. Therefore, it is not fit for you to feel grief for any of the beings beginning from gods etc., and not merely for Bhisma and such others.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The embodied (ātmā), Bhārata!—in whichever body dwelling,—is invulnerable. Therefore hast thou no cause to grieve for any creature.
+</details>
 </details>
 
 </div>
@@ -122,11 +127,29 @@ standpoint of the supreme Reality, but
 न स्थूलदेहस्य लिङ्गदेहस्यात्मनो वा शोच्यत्वं युक्तिमिति भावः।
 </details>
 
+
 <details><summary>रामरायः - ३०</summary>
 
 देहीति। नित्यं ध्रुवम्। देहिनि अवध्यत्वं न व्यभिचरतीत्यर्थः। यस्मात् कार्यकरणसंघातस्यानित्यत्वेऽपि तदन्तर्गत आत्मा नित्यः, तस्मात् त्वं सर्वाणि भूतान्युद्दिश्य न शोचितुमर्हसि। भीष्मादिसंघातगतानित्यत्वस्यावर्जनीयत्वाद् भीष्माद्यात्मगतनित्यत्वस्य शोकविरोधित्वाच्चेति भावः॥३०॥
 
 [[९७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He, the embodied (Self) in every one's body, can never be killed, O descendant of Bharata. Wherefore thou oughtst not to grieve about any creature.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+देहीति । हे भारत आत्मज्ञानसंपन्न, सर्वे देहा उपलब्धिरथानत्वेनास्य सन्तीति देही सर्वदेहोपाधिमानयमात्मा सर्वस्य ब्रह्मादिस्तम्बान्तस्य प्राणिजातस्य देहे वध्यमानेऽपि नित्यं स्वयमवध्य एव भवति । अविक्रियत्वादात्मा घटेषु नष्टेषु तत्स्थाकाशवत्स्वयं तु न नश्यति यस्मात्तस्मादात्मनोऽनश्वरत्वविज्ञानात् ‘त इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च’ इत्युक्तरीत्या भीष्मादिसर्वभूतानि शरीराण्येते म्रियन्ते मदीया इति न त्वं शोचितुमर्हसि । एतेषु हन्यमानेष्वात्मा न नश्यतीत्यात्मनो नित्यत्वविज्ञाता त्वमात्मानमुद्दिश्य शोकं मोहं च कर्तुं नार्हसीत्यर्थः । अत्र देहो नश्यतीति ममायमिति च यस्य देहविषयौ शोकमोहौ न स्तस्तस्याप्रतिबद्धापरोक्षविज्ञानवतो विदुषः ‘दैवाधीने शरीरेऽस्मिन्गुणभाव्येन कर्मणा!’ इति न्यायेन शरीरस्य प्रारब्धाधीनत्वाच्छरीरयात्रार्थमपि न किंचित्कर्म कर्तव्यं किमुतापरमिति । सिद्धस्य ब्रह्मविदः सर्वकर्मसंन्यास एवाधिकार इति भूतानि न त्वं शोचितुमर्हसीति पदेन सूचितं भवति ।  
+वेदाविनाशिनमित्यत्रायमर्थः स्फुटं निरूपितः ‘सर्वमिदमहं च ब्रह्मैव’ इति सर्वस्य ब्रह्ममात्रत्वविज्ञानमात्मप्रसादजं यस्य तस्य न किंचित्कर्तव्यमस्ति, तदन्यस्याहंममेत्याद्यभिमानवतो मुमुक्षोः ‘ब्राह्मणा विविदिषन्ति यज्ञेन दानेन’ इत्यादिश्रुतिबलाच्चित्तशुद्ध्यर्थं विविदिषोः स्वधर्मः पूर्वोक्तज्ञानसिद्ध्यर्थं कर्तव्य एवेति बोधयितुमिदं प्रकरणमारभ्यत । तत्रादावर्जुनस्यात्मज्ञानाभावमालक्ष्य तं स्वभक्तं मुमुक्षुं कर्तव्ये स्वधर्मे प्रवर्तयितुमिदमाह श्रीभगवान्—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+देहीति । हे भारत ! सर्वस्य प्राणिजातस्य प्रारब्धसद्भावासद्भावाभ्यां देहे जायमाने वध्यमाने ऽपि देही कूटस्थो ऽयमात्मा अवध्यो भवति । तस्मादवध्यत्वहेतोः सर्वाणि भूतानि भीष्मादीन्युद्दिश्य न त्वं शोचितुमर्हसि ।  
+आत्मनो नित्यत्वाभिप्रायेण शोकमोहयोरनवकाशतां प्रतिपाद्य ‘वेपथुश्च शरीरे मे रोमहर्षश्च जायते’ इति यदुक्तं तदयुक्तम्, युद्धस्य क्षत्रियधर्मत्वेन शोकमोहौ न कार्यावित्याह—
 </details>
 </details>
 
@@ -144,6 +167,11 @@ standpoint of the supreme Reality, but
 
 ॥2.30॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The dweller in the body is ever indestructible; (for) He is, O Bhārata, in the body of every one; therefore thou shouldst not grieve for any creature.
+</details>
 </details>
 
 </div>
@@ -159,6 +187,33 @@ standpoint of the supreme Reality, but
 <details><summary>शङ्करनारायणः</summary>
 
 2.30 Dehi etc. On these grounds, the permanent destruction-lessness of the Self \[is established\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+देही नित्यमवध्योऽयं देहे सर्वस्य भारत ।  
+तस्मात्सर्वाणि भूतानि न त्वं शोचितुमर्हसि ॥ ३१ ॥
+
+अयं  
+समनन्तरप्रतिपादितदेहादिसमस्तवेद्यपदार्थात्यन्तव्यतिरिक्तवेदकत्व्  
+अमात्रैकलक्षणो देही देहस्य वेद्यत्वमात्रेण स्वस्य वेदकत्वमात्रेण  
+स्वामी परः प्रमाता सर्वस्य देहमात्रमेव आत्मत्वेन  
+अभिमन्यमानस्य मायीयस्य प्रमातुर्जन्तुजातस्य तत्र तत्र नानारूपे  
+देहे शरीरे एक एव व्यापकतया तिष्ठन् नित्यं सततमेव
+
+प्. ३६) अवध्यो हन्तुं विनाशयितुमशक्यः । न हि  
+आगमापायिधर्मकाणां नानाविधानां सर्वदा  
+वेद्यत्वमात्रस्वभावानां शरीराणां विनाशे तद्व्यापकस्य एकस्य  
+अनवच्छिन्नमहिम्नो वेदकत्वमात्राव्यभिचार्येकलक्षणस्य सत्यस्य  
+आत्मनो विनाशः सम्भवति । यत एवमतस्तस्य अविनाशित्वेन नित्यस्य  
+अनुशोच्यत्वं तावत् न अस्त्येव । तस्मात् विनाशैकस्वभावानि भूतानि  
+पृथिव्यादिभूतसंनिवेशविशेषात्मकानि शरीराणि एव शरीरित्वेन  
+प्रतिपन्नानि विनश्यन्ति पश्यन् अनुशोचितुं परिदेवितुं न अर्हसि नष्टस्य  
+नाशे विवेकिनः कः शोकस्य अवसर इत्यर्थः ॥ ३१ ॥  
+अथ प्रतिपादितोपपत्त्या तात्त्विकमात्मस्वरूपं  
+संप्रतिपत्तुमशक्तमर्जुनं मन्यमानो भगवान्  
+क्षत्रियजात्युचिताभिमानोद्दीपनेन अवश्यानुष्ठेये स्वकर्मणि  
+प्रवर्तयितुमाह
 </details>
 </details>
 
@@ -229,6 +284,18 @@ standpoint of the supreme Reality, but
 2.30 देही indweller; नित्यम् always; अवध्यः indestructible; अयम् this;
 देहे in the body; सर्वस्य of all; भारत O Bharata; तस्मात् therefore;
 सर्वाणि (for) all; भूतानि creatures; न not; त्वम् thou; शोचितुम् to grieve; अर्हसि (thou) shouldst.Commentary The body of any creature may be destroyed but the Self cannot be killed. Therefore you should not grieve regarding any creature whatever; Bhishma or anybody else.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This embodied self in everyone's body is eternally indestructible, O descendant of Bharata (Arjuna); therefore, you ought not to grieve for any creature.
+</details>
+
+<details><summary>Telang</summary>
+
+This embodied (self), O descendant of Bharata!
+
+within every one's body is ever indestructible. Therefore you ought not to grieve for any being.
 </details>
 </details>
 

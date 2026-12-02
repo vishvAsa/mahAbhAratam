@@ -35,6 +35,13 @@ title_full = "033 दुर्योधनका उपालम्भ, द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Abhimanyu-badha Parva)
+
+"Sanjaya said, 'Having been first broken by Arjuna of immeasurable prowess, and owing also to the failure of Drona's vow, in consequence of Yudhishthira having been well-protected, thy warriors were regarded as defeated. All of them with coats of mail torn and covered with dust, cast anxious glances around.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वमस्मासु भग्नेषु फाल्गुनेनामितौजसा ।  
@@ -77,6 +84,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Retiring from the field with Drona's consent, after having been vanquished by their enemies of sure aim and humiliated by them in battle, they heard, as they proceeded, the countless merits of Phalguni praised by all creatures, and the friendship of Kesava for Arjuna spoken of by all. They passed the night like men under a curse, reflecting upon the course of events and observing perfect silence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्लाघमानेषु भूतेषु फाल्गुनस्यामितान् गुणान्।  
@@ -96,6 +108,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Next morning, Duryodhana said unto Drona, these words, from petulance and wrath, and in great cheerlessness of heart at the sight of the prosperity of their foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +134,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Skilled in speech, and filled with rage at the success of the foe, the king said these words in the hearing of all the troops, 'O foremost of regenerate ones, without doubt thou hast set us down for men who should be destroyed by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणयादभिमानाच्च द्विषद्‌वृद्ध्या च दुर्मनाः।  
@@ -136,6 +158,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou didst not seize Yudhishthira today even though thou hadst got him within thy reach. That foe whom thou wouldst seize in battle is incapable of escaping thee if once thou gettest him within sight, even if he be protected by the Pandavas, aided by the very gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +184,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gratified, thou gavest me a boon; now, however, thou dost not act according to it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इच्छतस्ते न मुच्येत चक्षुःप्राप्तो रणे रिपुः।  
@@ -176,6 +208,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that are noble (like thee), never falsify the hopes of one devoted to them.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +238,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Duryodhana, Bharadwaja's son felt greatly ashamed. Addressing the king, he said, 'It behoveth thee not to take me to be such. I always endeavour to achieve what is agreeable to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +270,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The three worlds with the gods, the Asuras, the Gandharvas, the Yakshas, the Nagas and the Rakshasas, cannot defeat the force that is protected by the diadem-decked (Arjuna).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ससुरासुरगन्धर्वाः सयक्षोरगराक्षसाः ।  
@@ -247,6 +294,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There where Govinda, the Creator of the universe is, and there where Arjuna is the commander, whose might can avail, save three-eyed Mahadeva's, O lord?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +340,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sire, I tell the truly today and it will not be otherwise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं च व्यूहं विधास्यामि योऽभेद्यस्त्रिदशैरपि।  
@@ -307,6 +364,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Today, I will slay a mighty car-warrior, one of the foremost heroes of the Pandavas. Today I will also form an array that impenetrable by the very gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +394,13 @@ _संजय कहते हैं—_ महाराज! जब अमित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do, however, O king, by some means take Arjuna away from the field. There is nothing that he doth not know or cannot achieve in battle. From various places hath he acquired all that is to be known about battle.'
+
+"Sanjaya continued, 'After Drona had said these words, the Samsaptakas once more challenged Arjuna to battle and took him away to the southern side of the field. Then an encounter took place between Arjuna and his enemies, the like of which had never been seen or heard of.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +442,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the other hand, the array formed by Drona, O king, looked resplendent. Indeed, that array was incapable of being looked at like the sun himself when in his course he reaches the meridian and scorches (everything underneath).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र द्रोणेन विहितो व्यूहो राजन् व्यरोचत।  
@@ -393,6 +467,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Abhimanyu, at the command, O Bharata, of his sire's eldest brother, pierced in battle that impenetrable circular array in many places.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चाभिमन्युर्वचनात् पितुर्ज्येष्ठस्य भारत।  
@@ -412,6 +491,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having achieved the most difficult feats and slain heroes by thousands, he was (at last) encountered by six heroes together.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +523,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the end, succumbing to Duhsasana's son, O lord of earth, Subhadra's son, O chastiser of foes, gave up his life. At this we were filled with great joy and the Pandavas with great grief. And after Subhadra's son had been slain, our troops were withdrawn for nightly rest.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौभद्रः पृथिवीपाल जहौ प्राणान् परंतपः।  
@@ -464,6 +553,11 @@ _संजय कहते हैं—_ महाराज! जब अमित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Hearing, O Sanjaya, of the slaughter of the son (Abhimanyu), yet in his minority, of that lion among men, (viz., Arjuna), my heart seems to break into pieces.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +586,11 @@ _धृतराष्ट्र बोले—_ संजय! पुरुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cruel, indeed, are the duties of Kshatriyas as laid down by the legislators, in as much as brave men, desirous of sovereignty scrupled not to shoot their weapons at even a child.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारुणः क्षत्रधर्मोऽयं विहितो धर्मकर्तृभिः।  
@@ -517,6 +616,11 @@ _धृतराष्ट्र बोले—_ संजय! पुरुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Gavalgana, tell me how so many warriors, accomplished in arms, slew that child who, though brought up in luxury, yet careered over the field so fearlessly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालमत्यन्तसुखिनं विचरन्तमभीतवत् ।  
@@ -536,6 +640,13 @@ _धृतराष्ट्र बोले—_ संजय! पुरुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me, O Sanjaya, how our warriors behaved in battle with Subhadra's son immeasurable energy who had penetrated into our car-array.'
+
+"Sanjaya said, 'That which thou askest me, O king, viz., the slaughter of Subhadra's son, I will describe to thee in detail.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +693,11 @@ _संजयने कहा—_ राजेन्द्र! आप जो म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen, O monarch, with attention. I shall relate to thee how that youth, having penetrated into our ranks, played with his weapons, and how the irresistible heroes of thy army, all inspired by hope of victory, were afflicted by him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विक्रीडितं कुमारेण यथानीकं बिभित्सता।  
@@ -601,6 +717,11 @@ _संजयने कहा—_ राजेन्द्र! आप जो म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the denizens of a forest abounding with plants and herbs and trees, when surrounded on all sides by a forest conflagration, the warriors of thy army were all filled with fear.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

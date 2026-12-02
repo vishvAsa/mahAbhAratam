@@ -34,6 +34,13 @@ title_full = "059 महाभारतका उपक्रम"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Adivansavatarana Parva)
+
+"Saunaka said, 'O son, thou hast narrated to me this extensive and great history commencing from the progeny of Bhrigu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृगुवंशात् प्रभृत्येव त्वया मे कीर्तितं महत्।  
@@ -58,6 +65,11 @@ _शौनकजी बोले—_ तात सूतनन्दन! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Suta, I have been much gratified with thee. I ask thee again, to recite to me, O son of a Suta, the history composed by Vyasa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -86,6 +98,11 @@ _शौनकजी बोले—_ तात सूतनन्दन! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The varied and wonderful narrations that were recited amongst those illustrious Sadasyas assembled at the sacrifice, in the intervals of their duties of that long-extending ceremony, and the objects also of those narrations, I desire to hear from thee, O son of a Suta! Recite therefore, all those to me fully.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् परमदुष्पारे सर्पसत्रे महात्मनाम्।  
@@ -112,6 +129,11 @@ _शौनकजी बोले—_ तात सूतनन्दन! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Sauti said, 'The Brahmanas, in the intervals of the duties, spoke of many things founded upon the Vedas. But Vyasa recited the wonderful and great history called the Bharata.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +167,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! यज्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Saunaka said, 'That sacred history called the Mahabharata, spreading the fame of the Pandavas, which Krishna-Dwaipayana, asked by Janamejaya, caused to be duly recited after the completion of the sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभारतमाख्यानं पाण्डवानां यशस्करम् ।  
@@ -166,6 +193,11 @@ _शौनकजी बोले—_ सूतनन्दन! महाभा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire to hear duly. That history hath been born of the ocean-like mind of the great Rishi of soul purified by yoga. Thou foremost of good men, recite it unto me, for, O son of a Suta, my thirst hath not been appeased by all thou hast said.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +229,11 @@ _शौनकजी बोले—_ सूतनन्दन! महाभा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Sauti said, 'I shall recite to thee from the beginning of that great and excellent history called the Mahabharata composed by Vyasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते कथयिष्यामि महदाख्यानमुत्तमम्।  
@@ -216,6 +253,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Brahmana, listen to it in full, as I recite it. I myself feel a great pleasure in reciting it.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "186 तार्क्ष्यमुनि और सरस्व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–2)</summary>
+
+"Markandeya continued, 'O thou conqueror of hostile cities, in this connection Saraswati too, when interrogated by that intelligent Muni Tarkshya, had said (this).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रैव च सरस्वत्या गीतं परपुरंजय।  
@@ -97,6 +102,11 @@ _तार्क्ष्यने पूछा—_ भद्रे! इस स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou listen to her words!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं वाग्निं जुहुयां पूजये वा  
@@ -130,6 +140,15 @@ _तार्क्ष्यने पूछा—_ भद्रे! इस स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 4–5)</summary>
+
+Tarkshya had asked, saying, 'Excellent lady, what is the best thing for a man to do here below, and how must he act so that he may not deviate from (the path of) virtue. Tell me all this, O beautiful lady, so that instructed by thee, I may not fall away from the path of virtue! When and how must one offer oblations to the (sacred) fire and when must he worship so that virtue may not be compromised? Tell me all this, O excellent lady, so that I may live without any passions, craving, or desire, in this world.'
+
+"Markandeya continued, 'Thus questioned by that cheerful Muni and seeing him eager to learn and endued with high intelligence, Saraswati addressed these pious and beneficial words to the Brahmana, Tarkshya.'
+
+"Saraswati said, 'He who is engaged in the study of the Vedas, and with sanctity and equanimity perceives the supreme Godhead in his proper sphere, ascends the celestial regions and attains supreme beatitude with the Immortals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +208,11 @@ _सरस्वती बोली—_ मुने! जो प्रमाद 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many large, beautiful, pellucid and sacred lakes are there, abounding with fish, flowers, and golden lilies. They are like shrines and their very sight is calculated to assuage grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्म रम्या विपुला विशोकाः  
@@ -223,6 +247,11 @@ _सरस्वती बोली—_ मुने! जो प्रमाद 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 7–8)</summary>
+
+Pious men, distinctively worshipped by virtuous well-adorned golden-complexioned Apsaras, dwell in contentment on the shores of those lakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +312,11 @@ _सरस्वती बोली—_ मुने! जो प्रमाद 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who giveth cows (to Brahmanas) attaineth the highest regions; by giving bullocks he reacheth the solar regions, by giving clothes he getteth to the lunar world, and by giving gold he attaineth to the state of the Immortals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धेनुं दत्त्वा सुप्रभां सुप्रदोहां  
@@ -318,6 +352,11 @@ _सरस्वती बोली—_ मुने! जो प्रमाद 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who giveth a beautiful cow with a fine calf, and which is easily milked and which doth not run away, is (destined) to live for as many years in the celestial regions as there are hairs on the body of that animal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनड्वाहं सुव्रतं यो ददाति  
@@ -341,6 +380,11 @@ _सरस्वती बोली—_ मुने! जो प्रमाद 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who giveth a fine, strong, powerful, young bullock, capable of drawing the plough and bearing burdens, reacheth the regions attained by men who give ten cows. When a man bestoweth a well-caparisoned kapila cow with a brazen milk-pail and with money given afterwards, that cow becoming, by its own distinguished qualities, a giver of everything reacheth the side of the man who gave her away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +415,11 @@ _सरस्वती बोली—_ मुने! जो प्रमाद 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who giveth away cows, reapeth innumerable fruits of his action, measured by the hairs on the body of that animal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावन्ति रोमाणि भवन्ति धेन्वा-  
@@ -398,6 +447,11 @@ _सरस्वती बोली—_ मुने! जो प्रमाद 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He also saveth (from perdition) in the next world his sons and grandsons and ancestors to the seventh generation. He who presenteth to a Brahmana, sesamum made up in the form of a cow, having horns made of gold, with money besides, and a brazen milk-pail, subsequently attaineth easily to the regions of the Vasus. By his own acts man descends into the darksome lower regions, infested by evil spirits (of his own passions) like a ship tossed by the storm in the high seas; but the gift of kine to Brahmanas saves him in the next world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +488,11 @@ _सरस्वती बोली—_ मुने! जो प्रमाद 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who giveth his daughter in marriage, in the Brahma form, who bestoweth gifts of land on Brahmanas and who duly maketh other presents, attaineth to the regions of Purandara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो ब्राह्मदेयां तु ददाति कन्यां  
@@ -462,6 +521,13 @@ _सरस्वती बोली—_ मुने! जो प्रमाद 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 16–17)</summary>
+
+O Tarkshya, the virtuous man who is constant in presenting oblations to the sacred fire for seven years, sanctifieth by his own action seven generations up and down.'
+
+"Tarkshya said, 'O beautiful lady, explain to me who ask thee, the rules for the maintenance of the sacred fire as inculcated in the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +603,11 @@ _तार्क्ष्यने पूछा—_ मनोहर रूपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 18–30)</summary>
+
+I shall now learn from thee the time-honoured rules for perpetually keeping up the sacred fire.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +877,11 @@ _सरस्वती बोली—_ नरश्रेष्ठ! विद�
 
 वानस्पत्यं समिज्जुह्वादि । आयसं सौवर्णादि । पार्थिवं व्रीह्यादि । दिव्येन दिवे स्वार्गाय हितेन रूपेण । प्रज्ञया 'अहं क्रतुः-' इत्यादिना उक्तविधप्रज्ञात्मकेन तवैव प्रत्यगात्मनः सिद्धिः प्राप्तिर्मुक्तिर्वा न त्वनात्मभूतस्थानान्तरसिद्धिरिति विद्धि ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यच्चापि वाक्यम् इत्यत्र वाक्यं यज्ञे विनियुक्तमन्तररूपम्, वानस्पत्यं समिदादिरूपम्, पायसं पयस्सम्बन्धि दधिघृतादिरूपम्, पार्थिवं व्रीहियवादिरूपम् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -852,6 +928,11 @@ _तार्क्ष्यने पूछा—_ देवि! जिसे �
 
 इदं तवैव सिद्धिरित्यनेनोपक्षिप्तं प्रत्यग्रूपं व्यायच्छन्ते निगृह्णन्ति । इन्द्रियादीनीति शेषः। सम्प्रतीताः साम्यग्विश्वासयुक्ताः ॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रत्ययात् (न्) श्रद्धारूपविश्वासाच्च व्यायच्छन्ते उपदिशन्ति ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -885,6 +966,11 @@ _सरस्वती बोली—_ स्वाध्यायरूप य
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 वेदविद एव प्रपन्ना न त्ववैदिकाः । 'नावेदविन्मनुते तं बृहन्तम्' इति श्रुतेः । परं ब्रह्म परेभ्यो विराट्सूत्रान्तर्यामिभ्यः सोपाधिकेभ्यः परं निरुपाधिकत्वात् श्रेष्ठं प्रथितं सच्चिदानन्दरूपेण सर्वत्र प्रथां गतम्। यथोक्तम् - 'अस्ति भाति प्रियं रूपं नाम चेत्यर्थपञ्चकम् । आद्यं त्रयं ब्रह्मरूपं जगद्रूपं ततोऽद्वयम्' इति । पुराणं पुराऽपि नवम् । तेन सोपाधिकानामुत्पत्तिः सूचिता । व्रतमहिंसादि । पुण्यं जपादि । योगश्चित्तवृत्तिनिरोधस्तैः । तपः स्वधर्माचरणमेव धनं येषां ते प्राप्नुवन्तीति शेषः ॥२७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तं वै परम् इत्यत्र स्वाध्यायदानव्रतपुण्ययोगैः तं मोक्षं प्रपन्ना भवन्ति ।
 </details>
 </details>
 
@@ -920,6 +1006,13 @@ _सरस्वती बोली—_ स्वाध्यायरूप य
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अस्य प्रत्यग्वस्तुनोऽद्वयत्वसिद्ध्यर्थमित एवान्तर्याम्यादिना समुत्थानमाह तस्येति । तस्य चिदात्मनः । मध्ये वेतसो वञ्जुलतरुरिव सबीजाङ्कुरो ब्रह्माण्डवृक्षश्चिता परिच्छेद्यत्वात् तन्मध्यस्थः । पुण्यो रमणीयो गन्ध इव गन्धादिर्विषयो धर्मज्ञानवैराग्यैश्वर्यवति यस्मिन्नस्तीति पुण्यगन्धः । सहस्त्रमनन्तं शाखा इव भोगस्थानानि यस्मिन् 'विपुलोऽपरिच्छिन्नो विभाति । तस्य मूलादविद्यारूपात् सरित इव सन्ततप्रवाहवत्यो भोगवासनाः प्रस्रवन्ति उत्तिष्ठन्ति । मधुवन्मृष्टमुदकवदाप्यायनकरं भोगजं सुखं प्रस्त्रवन्ति ताः मधूदकप्रस्रवणाः । 'भोगवासना हि उत्तरकालीनं भोगसुखं प्रवृत्तिजननादिद्वारा प्रस्त्रवति' इति प्रसिद्धम् ॥२८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्य मोक्षस्य, वेतसः ज्ञानानन्दमयः नदीकर्दमसम्भूतः तृणगुल्म-  
+विशेषः । ‘नादेयी चाम्बुवेतसा’ इत्यमरः । सरितः सूक्ष्मप्रकृत्यंशमया अनाद्यनन्तकालेऽपि विद्यमाना मुक्तोपभोग्यनद्यः मधूदकप्रस्रवणाः मध्वेव उदकं तस्य प्रस्रवणं यासु ताः ।  
+॥ इति अष्टाशीत्यधिकशततमोऽध्यायः ॥
 </details>
 </details>
 

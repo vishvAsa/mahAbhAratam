@@ -44,6 +44,11 @@ title_full = "199 पाण्डवोंके विवाहसे दुर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–2)</summary>
+
+(Viduragamana Parva)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राज्ञां चरैराप्तैः प्रवृत्तिरुपनीयत।  
@@ -58,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 द्विशततमोऽध्यायः तत इति । चरैः चारैः ॥१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चारः समुपनीयत इत्यत्र चारः द्रुपदनगरे जातो विचारः उपनीयत उपानीयत ।
 </details>
 </details>
 
@@ -91,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'The news was carried unto all the monarchs (who had come to the Self-choice of Draupadi) by their trusted spies that the handsome Draupadi had been united in marriage with the sons of Pandu. And they were also informed that the illustrious hero who had bent the bow and shot the mark was none else than Arjuna, that foremost of victorious warriors and first of all wielders of the bow and arrows. And it became known that the mighty warrior who had dashed Salya, the king of Madra, on the ground, and who in wrath had terrified the assembled monarchs by means of the tree (he had uprooted), and who had taken his stand before all foes in perfect fearlessness, was none else than Bhima, that feller of hostile ranks, whose touch alone was sufficient to take the lives out of all foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः शल्यं मद्रराजं वै प्रोत्क्षिप्यापातयद् बली।  
@@ -118,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The monarchs, upon being informed that the Pandavas had assumed the guise of peaceful Brahmanas, wondered much.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मरूपधराञ्छ्रुत्वा प्रशान्तान् पाण्डुनन्दनान् ।  
@@ -144,6 +164,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They even heard that Kunti with all her sons had been burnt to death in the conflagration of the house of lac. They, therefore, now regarded the Pandavas in the light of persons who had come back from the region of the dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सपुत्रा हि पुरा कुन्ती दग्धा जतुगृहे श्रुता।  
@@ -168,6 +193,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 7–11)</summary>
+
+And recollecting the cruel scheme contrived by Purochana, they began to say, 'O, fie on Bhishma, fie on Dhritarashtra of the Kuru race!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +294,11 @@ _शकुनि बोला—_ संसारमें कोई शत्�
 
 यदि इस प्रकार पराजित होकर आप सब लोग इन (पाण्डवोंके विनाशकी) युक्ति निश्चित किये बिना ही चले जायँगे, तो अवश्य ही यह भूल आपलोगोंको सदा संतप्त करती रहेगी।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स कृत्वा संविदं काश्चिदत्रायास्यत्यसंशयम् इत्यत्र सः धर्मराजः । अत्र हस्तिनापट्टणे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -284,6 +319,11 @@ _शकुनि बोला—_ संसारमें कोई शत्�
 
 पाण्डवोंको जड़मूलसहित विनष्ट करनेके लिये हमारे सामने यही उपयुक्त देश और काल उपस्थित है। यदि आपलोग ऐसा नहीं करेंगे तो संसारमें उपहासके पात्र होंगे।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पाण्डवोद्धरणाय न इत्यत्र पाण्डवानां उत् उत्कर्षेण हरणं संहारः तस्मै ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -293,6 +333,11 @@ _शकुनि बोला—_ संसारमें कोई शत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 12–13)</summary>
+
+"After the Self-choice was over, all the monarchs (who had come thither), hearing that Draupadi had been united with the Pandavas, set out for their own dominions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +378,11 @@ _शकुनि बोला—_ संसारमें कोई शत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–18)</summary>
+
+And Duryodhana, hearing that Draupadi had selected the owner of white steeds (Arjuna) as her lord, became greatly depressed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +478,11 @@ _शकुनि बोला—_ संसारमें कोई शत्�
 
 जबतक हल धारण करनेवाले बलरामजीके द्वारा संचालित बलवान् योद्धाओंकी सेनाएँ स्वयं ही आकर कौरवसेनारूपी खेतीपर टिड्डियोंकी भाँति न टूट पड़ें, तबतक हम सब लोग एक साथ आक्रमण करके इस नगरको नष्ट कर दें। नरश्रेष्ठ वीरो! मैं इस अवसरपर यही सर्वोत्तम कर्तव्य मानता हूँ!
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हन्त धृ(क्)त् प्रगृहीतानि इत्यत्र पाण्डवान् धारयतीति धृ(क्)त् द्रुपदः तेन प्रगृहीतानि बलानि, बलिनः स्वयं पाण्डवाश्च सर्वाभिहारेण सर्वेषामस्मदीयानां अभिहारेण द्रुपदपुरं प्रत्यभितः । प्रहारेण एतत् यत्र पाण्डवाः सन्ति एतत्पुरं विनाशयतामिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -442,6 +497,11 @@ _शकुनि बोला—_ संसारमें कोई शत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 19–21)</summary>
+
+Accompanied by his brothers, Aswatthaman, his uncle (Sakuni), Karna and Kripa the prince set out with a heavy heart for his capital.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +542,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 
 [२]:संधि, विग्रह, यान, आसन, द्वैधीभाव और समाश्रय—ये छः गुण हैं। इनमें शत्रुसे मेल रखना संधि, उससे लड़ाई छेड़ना विग्रह, आक्रमण करना यान, अवसरकी प्रतीक्षामें बैठे रहना आसन, दुरंगी नीति बर्तना द्वैधीभाव और अपनेसे बलवान् राजाकी शरण लेना समाश्रय कहलाता।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गुणान् सन्धिविग्रहादीन् । परं शत्रूम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -512,6 +577,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Duhsasana, blushing with shame, addressed his brother softly and said, 'If Arjuna had not disguised himself as a Brahmana, he could never have succeeded in obtaining Draupadi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं पाण्डवान् मन्ये मित्रकोशसमन्वितान्।  
@@ -522,6 +592,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 
 इस दृष्टिसे देखनेपर मैं पाण्डवोंको मित्र और खजाना दोनोंसे सम्पन्न समझता हूँ। वे बलवान् तो हैं ही, पराक्रमी भी हैं और अपने सत्कर्मोंद्वारा समस्त प्रजाके प्रिय हो रहे हैं।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रकृतिप्रियाम् इत्यत्र स्वकृतैः स्वकर्मभिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -531,6 +606,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 23–29)</summary>
+
+It was for this disguise, O king, that no one could recognise him as Dhananjaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,6 +642,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 
 केवल प्रारब्धसे ही प्रजा उनकी सेवा नहीं करती। प्रजाके मनको जो प्रिय लगता है, उसकी पूर्ति अर्जुन अपने प्रयत्नोंद्वारा करते रहते हैं।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यद्द्बभूव मंनः कान्तम् इत्यत्र यत् मनःकान्तं सर्वेषां मनःप्रियं तस्य, सः कर्मणा तच्चकारेति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -581,6 +666,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मनोहर वचन बोलनेवाले अर्जुनकी वाणी कभी ऐसा वचन नहीं बोलती, जो अयुक्त, आसक्तिपूर्ण, मिथ्या तथा अप्रिय हो।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+असत्यं सत्यरहितम् । अनृतं कपटोपेतम् ।
 </details>
 </details>
 
@@ -674,6 +764,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 30–36)</summary>
+
+Fate, I ween, is ever supreme.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशक्यान् पाण्डवान् मन्ये देवैरपि सवासवैः।  
@@ -728,6 +823,13 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 
 यह श्रेष्ठ नगर गोपुरों, ऊँची-ऊँची अट्टालिकाओं तथा सैकड़ों उपतल्पोंसे सुरक्षित है। इसके चारों ओर जलसे भरी खाई है। घास-चारा, अनाज, ईंधन, रस, यन्त्र, आयुध तथा औषध आदिकी यहाँ बहुतायत है। बहुत-से कपाट, द्रव्यागार और भूसा आदिसे भी यह नगर भरपूर है।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उपकल्पशतैरपि इत्यत्र उप उपपन्नतया कल्पः कल्पना येषां ते उपकल्पाः तेषां शतैः गुप्तमिति सम्बन्धः ।
+
+गलकर्षकवाटैश्च इत्यत्र कर्षः रिपुभटानां कण्ठाकर्षणाय कृतो रज्जुविशेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -767,6 +869,13 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसकी रक्षाके लिये तीन प्रकारका घेरा बना है—एक तो ईंटोंका, दूसरा काठका और तीसरा मानव-सैनिकोंका। चहारदीवारी बनानेवाले वीरोंने यहाँ नरगर्भकी पूजा की है।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऐष्टकः इष्टकाकारी । दारुकः दारुकर्मकर्ता कारुः । वप्रमानुषः भित्तिकर्ता ।
+
+नृगर्भस्तत्र पूजित इत्यत्र धीरैः प्राकारकर्वृभिः सहितः नृगर्भः नॄन् गर्भीकरोतीति नृगर्भः सेनानायक इत्यर्थः । सोऽपि पूजितः धनकनकादिना सत्कृतः तत्रास्ते ।
 </details>
 </details>
 
@@ -824,6 +933,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Exertion is fruitless; fie on our exertions, O brother!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् संधिं वयं कृत्वा धार्तराष्ट्रस्य पापडवैः।  
@@ -868,6 +982,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 9–12)</summary>
+
+The Pandavas are still alive!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दुर्योधनो राजा विमना भ्रातृभिः सह।  
@@ -892,6 +1011,15 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अव्रीड इति छेदः । व्रीडन्नित्येव पाठः । अन्यथा मन्दं मन्दमित्यस्यानुपपत्तिः ॥१०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दुशशासनसरिन्मध्ये अन्यैः शास्तुमशक्यसेनासरिन्मध्ये ।  
+उवाच कुरव इत्यत्र कुरव इति सामान्यवचनात् स्वपुत्रविवाह इति धृतराष्ट्रस्य भ्रम इति भावः ।
+
+ऽक्रोश आह्वानऽ इति सम्बन्धः । धन्विनः बहुधनुस्सङ्ग्रहवन्तः । ग्मान् वा ।  
+दर्पं वावदताम् इत्यत्र तेषां पाण्डवानां दर्पं स्वदर्पं वावदतां अतिशयेन वदतां सताम् अत्र केचिन्मनस्विनः ते द्रुपदात्मजाश्च ततः दर्पकथनान्निमित्तात् परैः शत्रुभिः पाण्डवैः भिद्यन्ते भेदं प्राप्नुवन्तीति योजना ।
 </details>
 </details>
 
@@ -933,6 +1061,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 
 ‘मैं तो भाग्यको ही प्रबल मानता हूँ, पुरुषका प्रयत्न निरर्थक है। तात! हमारे पुरुषार्थको धिक्कार है, जब कि पाण्डव अभीतक जी रहे हैं’॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुरा कालोऽतिवर्तत इत्यत्र पुरा कार्यान्तरारम्भात्पूर्वम् । यदा एकस्यां पत्न्यां न भिद्यन्ते तदेति सम्बन्धः । ॥ इत्येकोनषष्ट्यधिकशततमोऽध्यायः ॥ ॥ अथ षष्ट्यधिकशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -942,6 +1075,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Speaking unto one another thus and blaming Purochana (for his carelessness), they then entered the city of Hastinapura, with cheerless and sorrowful hearts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -964,6 +1102,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the mighty sons of Pritha, escaped from the burning house of lac and allied with Drupada, and thinking of Dhrishtadyumna and Sikhandin and the other sons of Drupada all accomplished in fight, they were struck with fear and overcome with despair.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -989,6 +1132,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then Vidura, having learnt that Draupadi had been won by the Pandavas and that the sons of Dhritarashtra had come back (to Hastinapura) in shame, their pride humiliated, became filled with joy. And, O king, approaching Dhritarashtra, Kshattri said, 'The Kurus are prospering by good luck!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरस्त्वथ तां श्रुत्वा द्रौपदीं पाण्डवैर्वृतान्।  
@@ -1001,6 +1149,13 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 
 विदुरजीने जब यह सुना कि पाण्डवोंने द्रौपदीको प्राप्त किया है और धृतराष्ट्रके पुत्र अपना अभिमान चूर्ण हो जानेसे लज्जित होकर लौट आये हैं, तब वे मन-ही-मन बड़े प्रसन्न हुए। राजन्! तब वे धृतराष्ट्रके पास जाकर विस्मयसूचक वाणीमें बोले—‘महाराज! हमारा अहोभाग्य है, जो कौरववंशकी वृद्धि हो रही है॥१६-१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वृत्तिर्विदुर मे मता इत्यत्र वृत्तिः द्रौपद्याः वरणम् ।
+
+प्रमोदश्च बलं प्रति इत्यत्र बलं परबलं प्रति गन्तुं प्रमोदः । व्यतिकरः मिश्रणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1010,6 +1165,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing those words of Vidura, the son of Vichitravirya, wondering, said in great glee, 'What good luck, O Vidura! What good luck!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1037,6 +1197,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 19–50)</summary>
+
+From ignorance, the blind monarch understood that his eldest son Duryodhana had been chosen by Drupada's daughter as her lord. And the king immediately ordered various ornaments to be made for Draupadi. And he commanded that both Draupadi and his son Duryodhana should be brought with pomp to Hastinapura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्यते स वृतं पुत्रं ज्येष्ठं द्रुपदकन्यया।  
@@ -1046,6 +1211,11 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस अंधे नरेशने अज्ञानवश यह समझ लिया कि ‘द्रुपदकन्याने मेरे ज्येष्ठ पुत्र दुर्योधनका वरण किया है’॥१९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+को हि द्रुपदमासाद्य इत्यत्र हे क्षत्तः सबान्धवं मित्रं द्रुपदमासाद्य कः न बुभूषेत् । कथं तत्कथमिव । गतश्रीः पूर्वं गतश्रीः अर्थी पुनर्लब्धबह्वर्थवान् पार्थिव इति उक्तेऽर्थे दृष्टान्तः ।
 </details>
 </details>
 
@@ -1157,6 +1327,13 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was then that Vidura told the monarch that Draupadi had chosen the Pandavas for her lords, and that those heroes were all alive and at peace, and that they had been received with great respect by king Drupada. And he also informed Dhritarashtra that the Pandavas had been united with the many relatives and friends of Drupada, each owning large armies, and with many others who had come to that self-choice.
+
+"Hearing these words of Vidura, Dhritarashtra said, 'Those children are to me as dear as they were to Pandu. Nay, more. O listen to me why my affection for them now is even greater! The heroic sons of Pandu are well and at ease. They have obtained many friends.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विदुर भद्रं ते यदि जीवन्ति पाण्डवाः।  
@@ -1170,6 +1347,17 @@ _भूरिश्रवा बोले—_ अपने पक्षकी �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _धृतराष्ट्र (फिर) बोले—_ विदुर! यदि ऐसी बात है, यदि (वास्तवमें) पाण्डव जीवित हैं, तो बड़े आनन्दकी बात है, तुम्हारा कल्याण हो। अवश्य ही कुन्ती बड़ी साध्वी हैं। द्रुपदके साथ जो सम्बन्ध हुआ है, वह हमारे लिये अत्यन्त स्पृहणीय है। विदुर! राजा द्रुपद वसुके श्रेष्ठ और सम्माननीय कुलमें उत्पन्न हुए हैं। व्रत, विद्या और तप—तीनोंमें वे बढ़े-चढ़े हैं। राजाओंमें तो वे अग्रगण्य हैं ही। उनके सभी पुत्र और पौत्र भी उत्तम व्रतका पालन करनेवाले हैं। द्रुपदके अन्य बहुत-से सम्बन्धी भी अत्यन्त बलवान् हैं।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्मिन् दाशरथे युद्धे प्रवृत्ते इत्यत्र पाण्डवचतुष्टयं द्रुपदपुत्रो धृष्टद्युम्नश्चेति पञ्च द्रुपदसेनायां, कर्णजयद्रथसोमदत्तशकुनिदुर्योधनाश्चेति पञ्च कौरवसेनायां, एवं दश महारथानां रथा यस्मिन् तत्तथोक्तम् ।
+
+वधात् कर्णस्य पाण्डव इत्यत्र वधात् इति ल्यब्लोपनिमित्ता पञ्चमी । वधमुद्दिश्येत्यर्थः ।
+
+सुवृत्तं चक्रिरे सर्व इत्यत्र सम्यग्युद्धकरणेन शोभनं वृत्तं चरित्रं यस्य तत् सुवृत्तं भीमार्जुनादिरिपुघटकं चक्रिरे ।
+
+प्रेषिता गच्छतारिष्टान् अस्मानाख्यात शौरय इत्यत्र अरिष्टान् अनष्टान् आख्यात ब्रूत ।
 </details>
 </details>
 
@@ -1208,6 +1396,11 @@ _धृतराष्ट्र (फिर) बोले—_ विदुर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their relatives, and others whom they have gained as allies, are all endued with great strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् ते कुशलिनो वीरा मित्रवन्तश्च पाण्डवाः।  
@@ -1224,6 +1417,11 @@ _धृतराष्ट्र (फिर) बोले—_ विदुर! �
 यत्ते कुशलिनो वीरा मित्रवन्तश्च पाण्डवाः।  
 तेषां सम्बन्धिनश्चान्ये महवश्च महाबलाः॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हे अन्धकवृष्णयः पाण्डवाः सर्वान् वः कुशलमाहुः । आत्मनः स्वान् । अत्र सभायामिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1233,6 +1431,11 @@ _धृतराष्ट्र (फिर) बोले—_ विदुर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who amongst monarchs in prosperity or adversity would not like to have Drupada with his relatives as an ally?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1265,6 +1468,11 @@ _धृतराष्ट्र (फिर) बोले—_ विदुर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having heard these words of the monarch, Vidura said, 'O king, let thy understanding remain so without change for a hundred years!' Having said this Vidura returned to his own abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा भाषमाणं तु विदुरः प्रत्यभाषत।  
@@ -1294,6 +1502,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O monarch, there came unto Dhritarashtra, Duryodhana and the son of Radha, Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनश्चापि राधेयश्च विशाम्पते।  
@@ -1315,6 +1528,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Addressing the monarch, they said, 'We cannot, O king, speak of any transgression in the presence of Vidura! We have now found thee alone, and will, therefore, say all we like! What is this that thou hast, O monarch, desired to do? Dost thou regard the prosperity of thy foes as if it were thy own, that thou hast been applauding the Pandavas, O foremost of men, in the presence of Vidura?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1343,6 +1561,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sinless one, thou actest not, O king, in the way thou shouldst!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यस्मिन् नृप कर्तव्ये त्वमन्यत् कुरुषेऽनघ।  
@@ -1367,6 +1590,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O father, we should now act every day in such a way as to weaken (the strength of) the Pandavas. The time hath come, O father, for us to take counsel together, so that the Pandavas may not swallow us all with our children and friends and relatives.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

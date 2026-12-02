@@ -43,6 +43,11 @@ title = "36 अथ केन"
 
 3.36 Arjuna said Impelled by what does a man practising Jnana Yoga commit sin in the form of experiencing the objects of the senses, as if constrained by force, even against his own will not to experience the objects of the senses.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'What is it then, Vārshṇeyafootnote{A patronymic of Kṛishṇa (vide Genealog: Tree at end of Lec: I.).}! prompted by which one wallows in sin? as if forced into it against his will?'.
+</details>
 </details>
 
 </div>
@@ -68,6 +73,7 @@ and repulsion) are his adversaries' (34), that was presented desultorily
 and vaguely. Wishing to know it briefly and definitely as, 'This is
 thus, to be sure', Arjuna, with the idea, 'When this indeed becomes
 known, I shall make effort for its eradication', said:
+
 
 3.36 Atha, now then; varsneya, O scion of the Vrsni dynasty; being
 prayuktah, impelled; kena, by what acting as the cause; as a servant is
@@ -161,11 +167,29 @@ of all beings' (ibid. 78).
 कृपयावतीर्णेतिसंबोधनेन वार्ष्णेयीसुतोऽहं त्वया नोपेक्षणीय इति सूचयति।
 </details>
 
+
 <details><summary>रामरायः - ३६</summary>
 
 अथेति। ननु अर्जुनः ‘अथ केन प्रयुक्तः’ इत्यनर्थस्य मूलं पृच्छति। नेदं प्रष्टुमुचितम् , प्रागेव ‘ध्यायतो विषयान्पुंसः सङ्गस्तेषू- पजायते’ इति विषयध्यानं सर्वानर्थमूलमित्युक्तत्वात्। इहापि ‘तौ ह्यस्य परिपन्थिना’विति विषयध्यानकृतसङ्गजन्यकामक्रोधयोरनर्थ- मूलत्वमभिहितमित्याक्षिपति— यद्यपीत्यादिना उक्तमित्यन्तेन। तथापीति शेषः। विक्षिप्तं विस्तृतम् अनवधारितम् अनिश्चितं च यदुक्तं कृष्णेनानर्थमूलं तदिदमेव सङ्क्षिप्तं निश्चितं चेति ज्ञातुमिच्छन्नर्जुन उवाच। किं तज्जिज्ञासया फलम्? अत आह— ज्ञाते हीति। तस्मिन् सर्वानर्थमूले वस्तुनि ज्ञाते सति। अथेति प्रश्नार्थे। हे वार्ष्णेय! अनिच्छन्नप्ययं पूरुषः केन प्रयुक्तःसन् राज्ञा बलान्नियोजितो भृत्य इव पापं चरति? पूरुष इति। पूः शरीरम्। पुरि शेत इति पुरिशयः। स एव पुरुषः पूरुषश्च पृषोदरादित्वादित्यभिप्रेत्याह—पुरुष इति॥३६॥
 
 [[१९०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But by what dragged on, O Vârshneya, does a man, though reluctant, commit sin, as if constrained by force?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अथेति । अथशब्दः पृथक्प्रश्नारम्भार्थः । ब्रह्मविदां ब्रह्मानन्दामृतं वर्षतीति वृष्णिः सम्यग्बोधस्तेनावगम्यत इति वार्ष्णेयः परमात्मा श्रीभगवान् तस्य संबोधनं वार्ष्णेय, बलवता राज्ञा चान्येन वा बलात्कारेण नियोजितः प्रेष्य इव कार्याकार्यज्ञोऽप्ययं पुरुषः स्वयं फलं पापसाध्यमनिच्छन्नपि पापमाचरति, केन प्रयुक्तोऽस्मिन् कार्यकारणसंघाते बलवता केन प्रेरितो भूत्वाऽयुक्तमपि करोति तं ब्रूहीत्यर्थः ।  
+ऽअकामस्य क्रिया काचिद्दृश्यते नेह कर्हिचित् । यद्यद्धि कुरुते जन्तुस्तत्तत्कामस्य चेष्टितम् ॥ ऽ इति न्यायेन पुंसः सकलकर्माचरणकारणं सर्वानर्थबीजं काम एवेति बोधयितुं श्रीभगवानुवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अथेति । अथशब्दः प्रश्नारम्भार्थः । हे वार्ष्णेय ! पूरुषः पुरुषः स्वानर्थहेतुभूतं पापं कर्तुमनिच्छन्नपि राजप्रेरितभृत्यवत् बलान्नियोजित इव केन हेतुना ऽयं प्रयुक्तः प्रेरितः सन् पापमधर्मं चरति ? तत्प्रवृत्तिरिष्टानिष्टविषयोत्थरागद्वेषप्रयुक्तेति चेन्न ; श्रुत्याचार्यप्रसादात्तात्मानात्मविवेक्तो विषयविमुखतया निगृहीतरागद्वेषस्यापि पुनः पापाचारदर्शनात् तयोर्मूलभूतः कश्चिदन्यः प्रवर्तकः स्यादिति प्रश्नः । न चानर्थमूलस्य परिहर्तव्यत्वेन तद्भेदनेस्याकिंचित्करत्वात् न तत्प्रश्नार्हमिति वाच्यम् , तद्याथाऽऽत्म्यज्ञानाभावे परिहर्तुमशक्यत्वात् तदर्थः प्रश्नः उपपद्यत इत्यर्थः ।  
+अर्जुनप्रश्नानुरूपं प्रतिवचनं श्रीभगवानुवाच—
 </details>
 </details>
 
@@ -199,6 +223,11 @@ of all beings' (ibid. 78).
 **तयोरि**ति। अत्रापि यो बलवांस्तं प्रति महान्तं प्रयत्नं करिष्यामीति
 भावेन प्रश्नो युक्त एवेति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: Then (by the by), impelled by whom does the person commit sin, unwilling though he be, O Varshneya, as if he were constrained by force (without)?
+</details>
 </details>
 
 </div>
@@ -214,6 +243,18 @@ of all beings' (ibid. 78).
 <details><summary>शङ्करनारायणः</summary>
 
 3.36 Atha etc. The estion is this : Eventhough a man knows a sin to be a sin, why does he proceed on it ; The idea in raising this estion is this : If one's own duty cannot be (or should not be) given up, because it does not vanish from one's own heart, then how to account for the sinful acts of these men \[of the world\] ; This amounts to say : What is one's own duty by which the creature is never deserted ; Eventhough one's own duty rests in one's heart, the confusion (or evil) is created by the interruption (or covering) of an intruder, and it is not created by the absence of that duty-with this purport in mind, an answer to the above estion-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ केन प्रयोक्तोऽयं पापं चरति पूरुषः ।  
+अनिच्छमानोऽपि बलादाक्रम्येव नियोजितः ॥ ३६ ॥
+
+अथ एवं भगवता प्रतिपादितलक्षणः अयम् आत्मा केन  
+स्वामिना इव भृत्यः प्रयुक्तः प्रेरितः सन् कुकर्मरूपं पापं  
+दुर्गतिफलं किल्विषमनिच्छन्ननभिलष्यन्नपि बलादाक्रम्य  
+हठादिष्टविषयप्रवृत्तिं निवार्य नियोजितः व्यापारित इव आचरति  
+अनुतिष्ठति ॥ ३६ ॥
 </details>
 </details>
 
@@ -291,6 +332,19 @@ impelled by what does this man commit sin even against his wish, being constrain
 3.36 अथ now; केन by which; प्रयुक्तः impelled; अयम् this; पापम् sin;
 चरति does; पूरुषः man; अनिच्छन् not wishing; अपि even; वार्ष्णेय O Varshneya; बलात् by force; इव as it were; नियोजितः
 constrained.Commentary Varshneya is one born in the family of the Vrishnis; a name of Krishna.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: Prompted by what, does a man commit sin, even though unwilling, O Vārshneya (Sri Krishna), being constrained, as it were, by force?
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+But by whom, O descendant of Vrishni! is man impelled, even though unwilling, and, as it were, constrained by force, to commit sin?
+
+The Deity said:
 </details>
 </details>
 

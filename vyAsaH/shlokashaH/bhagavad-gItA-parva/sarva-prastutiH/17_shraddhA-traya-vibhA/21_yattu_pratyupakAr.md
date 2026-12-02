@@ -40,6 +40,11 @@ title = "21 यत्तु प्रत्युपकारार्थम्"
 
 17.21 That gift which is given grudgingly, viz., gift of useless things with a sly expectation of something in return that is said to be gift of Rajasa nature.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is considered Rājasa-gift given with hope of return, or for fruit, and unwillinglyfootnote{Lit 'given with a pang.'} given'.
+</details>
 </details>
 
 </div>
@@ -98,9 +103,21 @@ considered to be; rajasam, born of rajas.
 यद्दीयते तद्दानं राजसं स्मृतम्।
 </details>
 
+
 <details><summary>रामरायः - २१</summary>
 
 यत्त्विति। यत्तु प्रत्युपकारार्थं दीयते, यत्पुनः फलमुद्दिश्य वा दीयते, यच्च परिक्लिष्टं यथा तथा दीयते, तद्दानं राजसमुदाहृतम्। अदृष्टं स्वर्गादिरूपम्॥२१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And that gift which is given with a view to a return of the good, or looking for the fruit, or reluctantly, that gift is held to be Râjasic.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यत्त्विति । अयं तु समये मां प्रत्युपकरिष्यतीति प्रत्युपकारार्थं पुनरस्य दानस्येदमहामुत्रसुखप्रापकं भवेदिति फलमुद्दिश्य वा परिक्लिष्टं दुःखान्वितं यद्दीयते तद्दानं राजसमुदाहृतम् ।  
+तामसं दानं व्यनक्ति—
 </details>
 </details>
 
@@ -117,6 +134,11 @@ considered to be; rajasam, born of rajas.
 <details><summary>जयतीर्थः</summary>
 
 ॥17.21॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+But what is given out of ill-gotten wealth with the hope of getting a return, or for some other reward,—that gift is known to be Râjasa.
 </details>
 </details>
 
@@ -205,6 +227,16 @@ or with the hope of recompense,or grudgingly - that may truly be said to be the 
 17.21 यत् which; तु indeed; प्रत्युपकारार्थम् with a view to receive in return; फलम् fruit; उद्दिश्य looking for; वा or; पुनः again; दीयते is given; च and; परिक्लिष्टम् reluctantly; तत् that; दानम् gift; राजसम्
 Rajasic; स्मृतम् is held to be.Commentary Charity or gift that is given in the hope that it will be returned in the future and praised in public or that the gift will bring some unseen reward or heavenly pleasure is passionate. If a man makes a gift to a Brahmana or a Sannyasin with the hope that all his sins will be washed away; this is also a Rajasic gift.
 If a man is grieved at heart after making the gift this is also a gift of passionate nature.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That gift, however, which is given with a view to receiving in return, or loooking for its fruit, or grudgingly, is said to be Rājasika.
+</details>
+
+<details><summary>Telang</summary>
+
+But that gift which is given with much difficulty, for a return of services, or even with an expectation of fruit, is said to be passionate.
 </details>
 </details>
 

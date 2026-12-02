@@ -33,6 +33,13 @@ title_full = "026 इन्द्रद्वारा की हुई वर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'And then Indra, the king of gods, having the best of horses for his bearer, thus adored by Kadru, covered the entire firmament with masses of blue clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्तुतस्तदा कद्र्वा भगवान् हरिवाहनः।  
@@ -58,6 +65,11 @@ _उग्रश्रवाजी कहते हैं—_ नागमात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he commanded the clouds, saying, Pour ye, your vivifying and blessed drops!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेघानाज्ञापयामास वर्षध्वममृतं शुभम् ।  
@@ -79,6 +91,11 @@ _उग्रश्रवाजी कहते हैं—_ नागमात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those clouds, luminous with lightning, and incessantly roaring against each other in the welkin, poured abundant water. And the sky, in consequence of those wonderful and terribly-roaring clouds that were incessantly begetting vast quantities of water, looked as if the end of Yuga had come. And in consequence of the myriads of waves caused in the falling torrents, the deep roar of the clouds, the flashes of lightning, the violence of the wind, and the general agitation, the sky looked as if dancing in madness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +125,13 @@ _उग्रश्रवाजी कहते हैं—_ नागमात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sky became overcast, and the rays of the Sun and the Moon totally disappeared in consequence of that incessant downpour.
+
+"And upon Indra's causing that downpour, the Nagas became exceedingly delighted.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +168,11 @@ _उग्रश्रवाजी कहते हैं—_ नागमात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Earth was filled with water all around. And the cool, clear water reached even the nether regions. And there were countless waves of water all over the Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपूर्यत मही चापि सलिलेन समन्ततः।  
@@ -163,6 +192,13 @@ _उग्रश्रवाजी कहते हैं—_ नागमात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the snakes with their mother reached (in safety) the island called Ramaniyaka."
+
+And so ends the twenty-sixth section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

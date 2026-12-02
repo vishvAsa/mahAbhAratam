@@ -29,6 +29,11 @@ title_full = "160 श्रीकृष्णद्वारा भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'It behoveth thee, O slayer of Madhu, to expound to me that knowledge which thou hast acquired through the grace of Durvasa!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्वाससः प्रसादात् ते यत् तदा मधुसूदन।  
@@ -54,6 +59,15 @@ _युधिष्ठिरने पूछा—_ मधुसूदन! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O foremost of all persons endued with intelligence, I desire to know everything about the high blessedness and all the names of that high-souled one truly and in detail! [^g13_13_160_1_n1]
+
+[^g13_13_160_1_n1]: Durvasa is regarded as a portion of Mahadeva. The question of Yudhishthira, therefore, really relates to Mahadeva although the name that occurs is of Durvasa.
+
+"Vasudeva said, 'I shall recite to thee the good that I have acquired and the fame that I have won through the grace of that high-souled one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभाग्यं च यत् तस्य नामानि च महात्मनः।  
@@ -78,6 +92,11 @@ _युधिष्ठिरने पूछा—_ मधुसूदन! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, I shall discourse to thee on the topic, after having bowed unto Kapardin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +124,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, listen to me as I recite to thee that Sata-rudriya which I repeat; with restrained senses, every morning after rising from bed. The great lord of all creatures, viz., the Grandsire Brahman himself, endued with wealth of penances, composed those Mantras, after having observed especial penances for some time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयतः प्रातरुत्थाय यदधीये विशाम्पते।  
@@ -124,6 +148,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sire it is Sankara who created all the creatures in the universe, mobile and immobile.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +174,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no being that is higher, O monarch, than Mahadeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति किंचित् परं भूतं महादेवाद् विशाम्पते।  
@@ -164,6 +198,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, he is the highest of all beings in the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +224,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no one who is capable of standing before that high-souled Being. Indeed, there is no Being in the three worlds that can be regarded as his equal. When he stands, filled with rage, on the field of battle, the very odour of his body deprives all foes of consciousness and they that are not slain tremble and fall down. His roars are terrible, resembling those of the clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धेनापि हि संग्रामे तस्य क्रुद्धस्य शत्रवः।  
@@ -204,6 +248,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing those roars in battle, the very hearts of the deities break in twain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +281,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the wielder of Pinaka becomes angry and assuming a terrible form merely casts his eye upon deity, Asura, Gandharva, or snake, that individual fails to obtain peace of mind by taking shelter in the recesses of even a mountain-cave.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यांश्च घोरेण रूपेण पश्येत्‌ क्रुद्धः पिनाकधृत्।  
@@ -259,6 +313,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When that lord of all creatures, viz., Daksha, desirous of performing a sacrifice, spread his sacrifice out, the dauntless Bhava, giving way to wrath (at Daksha's slight of him), pierced (the embodied) sacrifice, shooting his shaft from his terrible bow, he roared aloud. Indeed, when Maheswara became angry and suddenly pierced with his shaft the embodied form of sacrifice, the deities become filled with grief, losing happiness and tranquillity of heart. In consequence of the twang of his bow-string the whole universe became agitated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +368,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The deities and the Asuras, O son of Pritha, all became cheerless and stupefied. The ocean rolled in agitation and the earth trembled to her centre. The hills and mountains began to move from their bases and ran on every side. The vault of the welkin became cracked. All the worlds became enveloped in gloom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन ज्यातलघोषेण सर्वे लोकाः समाकुलाः।  
@@ -335,6 +399,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nothing could be seen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपश्चुक्षुभिरे चैव चकम्पे च वसुन्धरा।  
@@ -354,6 +423,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The light of all the luminaries became darkened, along with that of the sun himself, O Bharata!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +449,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great Rishis, penetrated with fear and desirous of doing good to themselves and the universe, performed the usual rites of propitiation and peace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृशं भीतास्ततः शान्तिं चक्रुः स्वस्त्ययनानि च।  
@@ -394,6 +473,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, Rudra of terrible prowess rushed against the deities. Filled with rage, he tore out the eyes of Bhaga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +499,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Incensed with wrath, he assailed Pushan with his foot. He tore out the teeth of that god as he sat employed in eating the large sacrificial ball (called Purodasa).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूषणं चाभिदुद्राव पादेन च रुषान्वितः।  
@@ -434,6 +523,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Trembling with fear, the deities bent their heads to Sankara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +549,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without being appeased, Rudra once more placed on his bow-string a sharp and blazing arrow. Beholding his prowess, the deities and the Rishis became all alarmed. Those foremost of gods began to pacify him!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्रस्य विक्रमं दृष्ट्वा भीता देवाः सहर्षिभिः।  
@@ -474,6 +573,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Joining their hands in reverence, they began to recite the Sata-rudriya Mantras. At last Maheswara, thus praised by the deities, became gratified. The deities than assigned a large share (of the sacrificial offerings) to him. Trembling with fear, O king, they sought his protection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +605,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Rudra became gratified, the embodiment of sacrifice, which had been pierced in twain, became once more united.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्रस्य भागं यज्ञे च विशिष्टं ते त्वकल्पयन्।  
@@ -527,6 +636,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever limbs of his had been destroyed by the shafts of Mahadeva, became once more whole and sound.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन चैव हि तुष्टेन स यज्ञः संधितोऽभवत्।  
@@ -546,6 +660,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Asuras possessed of great energy had in days of yore three cities in the firmament. One of these had been made of iron, one of silver, and the third of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -567,6 +686,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With all his weapons, Maghavat, the chief of the deities, was unable to pierce those cities. Afflicted by the Asuras, all the deities then sought the protection of the great Rudra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाशकत् तानि मघवा जेतुं सर्वायुधैरपि।  
@@ -587,6 +711,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Assembled together the high-souled deities addressed him, saying, 'O Rudra, the Asuras threaten to exert their destructive influence in all acts! Do thou slay the Daityas and destroy their city for the protection of the three worlds, O giver of honours!' Thus addressed by them, he replied, saying, 'So be it!' and then made Vishnu his excellent shaft-head. He made the deity of fire his shaft-reed, and Surya's son Yama the wings of that shaft.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -617,6 +746,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He made the Vedas his bow and the goddess Savitri his excellent bow-string. And he made the Grandsire Brahma his charioteer. Applying all these, he pierced the triple city of the Asuras with that shaft of his, consisting of three Parvans and three Salyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +785,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O Bharata, the Asuras with their cities, were all burnt by Rudra with that shaft of his whose complexion was like that of the sun and whose energy resembled that of the fire which appears at the end of the Yuga for consuming all things.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरेणादित्यवर्णेन कालाग्निसमतेजसा ।  
@@ -670,6 +809,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that Mahadeva changed into a child with five locks of hair lying on the lap of Parvati, the latter asked the deities as to who he was.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -696,6 +840,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing the child, Sakra became suddenly filled with jealousy and wrath and resolved to kill him with his thunder. The child, however, paralysed the arm, looking like a mace of iron, of Indra with the thunderbolt in it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असूयतश्च शक्रस्य वज्रेण प्रहरिष्यतः।  
@@ -715,6 +864,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The deities all became stupefied, and they could not understand that the child was the Lord of universe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +890,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily, all of them along with the very Regents of the world, found their intellects stupefied in the matter of that child who was none else than the Supreme Being.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ध्यात्वा च भगवान् ब्रह्मा तममितौजसम्।  
@@ -755,6 +914,13 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the illustrious Grandsire Brahma, reflecting with the aid of his penances, found out that that child was the foremost of all Beings, the lord of Uma, Mahadeva of immeasurable prowess. He then praised the Lord. The deities also began to hymn the praises of both Uma and Rudra.
+
+The arm (which had been paralysed) of the slayer of Vala then became restored to its former state.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -782,6 +948,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Mahadeva, taking birth as the Brahmana Durvasa of great energy, resided for a long time at Dwaravati in my house. While residing in my abode he did diverse acts of mischief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चापि ब्राह्मणो भूत्वा दुर्वासा नाम वीर्यवान्।  
@@ -808,6 +979,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though difficult of being borne, I bore them yet from magnanimity of heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विप्रकारान् प्रयुङ्‌क्ते स्म सुबहून्‌ मम वेश्मनि।  
@@ -827,6 +1003,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is Rudra; he is Shiva; he is Agni; he is Sarva; he is the vanquisher of all; he is Indra, and Vayu, and the Aswins and the god of lightning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -848,6 +1029,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is Chandramas; he is Isana; he is Surya; he is Varuna; he is Time; he is the Destroyer; he is Death; he is the Day and the Night; he is the fortnight; he is the seasons; he is the two twilights; he is the year.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चन्द्रमाः स चेशानः स सूर्यो वरुणश्च सः।  
@@ -867,6 +1053,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is Dhatri and he is Vidhatri; and he is Viswakarma; and he is conversant with all things. He is the cardinal points of the compass and the subsidiary points also. Of universal form, he is of immeasurable soul. The holy and illustrious Durvasa is of the complexion of the celestials. He sometimes manifests himself singly; sometimes divides himself into two portions; and sometimes exhibits himself in many, a hundred thousand forms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -932,6 +1123,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even such is Mahadeva. He is, again, that god who is unborn. In even a hundred years one cannot exhaust his merits by reciting them.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

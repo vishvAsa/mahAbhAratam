@@ -58,6 +58,11 @@ _नारदजी कहते हैं—_ मातले! यह सर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'This region belongeth to the birds, all of whom possess excellent feathers. They all subsist on snakes. They never feel any fatigue in putting forth their prowess, or in making journeys, or in bearing burthens. This race, O charioteer, hath multiplied from the six sons of Garuda. They are Sumukha, Sunaman, Sunetra, Suvarchas, Suanch and that prince of birds called Suvala. Born of Kasyapa's line and enhancing the glory of Vinata's race, many winged creatures, the foremost of their species, have by begetting children founded and increased a thousand dynasties of birds, all endued with nobility of blood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैनतेयसुतैः सूत षड्भिस्ततमिदं कुलम्।  
@@ -97,6 +102,11 @@ _नारदजी कहते हैं—_ मातले! यह सर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All these creatures are endued with great prosperity, have the auspicious whirl called Sreevatsa, possess great wealth, and are inspired with great might.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे ह्येते श्रिया युक्ताः सर्वे श्रीवत्सलक्षणाः।  
@@ -116,6 +126,11 @@ _नारदजी कहते हैं—_ मातले! यह सर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By their acts they may be said to belong to the Kshatriya order, but they are all without any compassion, subsisting as they do on snakes. They never attain to spiritual enlightenment in consequence of their preying on their kinsmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +162,11 @@ _नारदजी कहते हैं—_ मातले! यह सर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will now enumerate the chiefs by their names, listen to me, O Matali. This race is much regarded in consequence of the favour that, is shown to it by Vishnu. They all worship Vishnu, and Vishnu is their protector. Vishnu always dwelleth in their hearts, and Vishnu is their great refuge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +226,11 @@ _नारदजी कहते हैं—_ मातले! यह सर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These then are their names--Suvarnachuda, Nagasin Daruna, Chandatundaka, Anala, Vaisalaksha, Kundalin, Pankajit, Vajraviskambha, Vainateya, Vamana, Vatavega, Disachakshu, Nimisha, Animisha, Trirava, Saptarava, Valmiki, Dipaka, Daityadwipa, Saridwipa, Sarasa, Padmaketana, Sumukha, Chitraketu, Chitravara, Anagha, Meshahrit, Kumuda, Daksha, Sarpanta, Somabhojana, Gurubhara, Kapota, Suryanetra, Chirantaka, Vishnudharman, Kumara, Parivarha, Hari, Suswara, Madhuparka, Hemavarna, Malaya, Matariswan, Nisakara and Divakara. These sons of Garuda that I name dwell in only a single province of this region. I have mentioned those only that have won distinction by might, fame and achievements.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णचूडो नागाशी दारुणश्चण्डतुण्डकः ।  
@@ -237,6 +262,11 @@ _नारदजी कहते हैं—_ मातले! यह सर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou likest none here, come, we will go hence, O Matali. I will take thee to another region where thou mayest find an eligible husband for thy daughter.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -50,6 +50,13 @@ title_full = "067 देवता और दैत्य आदिके अं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Janamejaya said, 'O worshipful one, I wish to hear from thee in detail about the birth, among men, of the gods, the Danavas, the Gandharvas, the Rakshasas, the lions, the tigers, and the other animals, the snakes, the birds, and in fact, of all creatures. I wish also to hear about the acts and achievements of those, in due order, after they became incarnate in human forms.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानां दानवानां च गन्धर्वोरगरक्षसाम्।  
@@ -92,6 +99,11 @@ _जनमेजयने कहा—_ भगवन्! मैं मनुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'O king of men, I shall first tell thee all about those celestials and Danavas that were born among men--The first of Danavas, who was known by the name of Viprachitti, became that bull among men, noted as Jarasandha. And, O king, that son of Diti, who was known as Hiranyakasipu, was known in this world among men as the powerful Sisupala.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानुषेषु मनुष्येन्द्र सम्भूता ये दिवौकसः।  
@@ -129,6 +141,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who had been known as Samhlada, the younger brother of Prahlada, became among men the famous Salya, that bull amongst Valhikas. The spirited Anuhlada who had been the youngest became noted in the world as Dhrishtaketu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संह्राद इति विख्यातः प्रह्रादस्यानुजस्तु यः।  
@@ -159,6 +176,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, that son of Diti who had been known as Sivi became on earth the famous monarch Druma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु राजञ्छिबिर्नाम दैतेयः परिकीर्तितः।  
@@ -184,6 +206,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he who was known as the great Asura Vashkala became on earth the great Bhagadatta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +299,17 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The five great Asuras gifted with great energy, Ayahsira, Aswasira, the spirited Aysanku, Gaganamurdhan, and Vegavat, were all born in the royal line of Kekaya and all became great monarchs. That other Asura of mighty energy who was known by the name of Ketumat became on earth the monarch Amitaujas of terrible deeds. That great Asura who was known as Swarbhanu became on earth the monarch Ugrasena of fierce deeds. That great Asura who was known as Aswa became on earth the monarch Asoka of exceeding energy and invincible in battle. And, O king, the younger brother of Aswa who was known as Aswapati, a son of Diti, became on earth the mighty monarch Hardikya.
+
+The great and fortunate Asura who was known as Vrishaparvan became noted on earth as king Dirghaprajna. And, O king, the younger brother of Vrishaparvan who was known by the name of Ajaka became noted on earth as king Salwa. The powerful and mighty Asura who was known as Aswagriva became noted on earth as king Rochamana. And, O king, the Asura who was known as Sukshma, endued with great intelligence and whose achievements also were great, became on earth the famous king Vrihadratha. And that first of Asuras who was known by the name of Tuhunda, became noted on earth as the monarch, Senavindu. That Asura of great strength who was known as Ishupa became the monarch Nagnajita of famous prowess. The great Asura who was known as Ekachakra became noted on earth as Pritivindhya. The great Asura Virupaksha capable of displaying various modes of fight became noted on earth as king Chitravarman. The first of Danavas, the heroic Hara, who humbled the pride of all foes became on earth the famous and fortunate Suvahu. The Asura Suhtra of great energy and the destroyer of foemen, became noted on earth as the fortunate monarch, Munjakesa. That Asura of great intelligence called Nikumbha, who was never vanquished in battle was born on earth as king Devadhipa, the first among monarchs. That great Asura known amongst the sons of Diti by the name of Sarabha became on earth the royal sage called Paurava.
+
+And, O king, the great Asura of exceeding energy, the fortunate Kupatha, was born on earth as the famous monarch Suparswa. The great Asura, O king, who was called Kratha, was born on earth as the royal sage Parvateya of form resplendent like a golden mountain. He amongst the Asura who was known as Salabha the second, became on earth the monarch Prahlada in the country of the Valhikas. The foremost, among the sons of Diti known by the name of Chandra and handsome as the lord of the stars himself, became on earth noted as Chandravarman, the king of the Kamvojas. That bull amongst the Danavas who was known by the name of Arka became on earth, O king, the royal sage Rishika. That best of Asuras who was known as Mritapa became on earth, O best of kings, the monarch, Pascimanupaka. That great Asura of surpassing energy known as Garishtha became noted on earth as king Drumasena. The great Asura who was known as Mayura became noted on earth as the monarch Viswa. He who was the younger brother of Mayura and called Suparna became noted on earth as the monarch, Kalakirti. The mighty Asura who was known as Chandrahantri became on earth the royal sage Sunaka. The great Asura who was called Chandravinasana became noted on earth as the monarch, Janaki. That bull amongst the Danavas, O prince of the Kuru race, who was called Dhirghajihva, became noted on earth as Kasiraja.
+
+The Graha who was brought forth by Sinhika and who persecuted the Sun and the Moon became noted on earth as the monarch Kratha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +451,13 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 ग्रहं तु सुषुवे यं तु सिंहिकार्केन्दुमर्दनम्।  
 स क्राथ इति विख्यातो बभूव मनुजाधिपः॥४०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हार्दिक्यो मनुजर्षभ इत्यत्र हार्दिक्यः कृतवर्मानुजः कश्चित् हृदिकतनयः ।
+
+प्रह्लादो नाम बाह्लीक इत्यत्र बाह्लीकः बाह्लीकविषयाधिपतिः प्रह्लादः प्रह्लादो नाम कश्चिद्राजा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -422,6 +467,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The eldest of the four sons of Danayu, who was known by the name of Vikshara, became known on earth the spirited monarch, Vasumitra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +493,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The second brother of Vikshara, the great Asura, was born on earth as the king of the country, called Pandya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वितीयो विक्षराद् यस्तु नराधिप महासुरः।  
@@ -462,6 +517,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That best of Asuras who was known by the name of Valina became on earth the monarch Paundramatsyaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +543,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, that great Asura who was known as Vritra became on earth the royal sage known by the name of Manimat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्र इत्यभिविख्यातो यस्तु राजन् महासुरः।  
@@ -502,6 +567,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Asura who was the younger brother of Vritra and known as Krodhahantri became noted on earth as king Danda.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +593,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That other Asura who was known by the name Krodhavardhana became noted on earth as the monarch, Dandadhara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधवर्धन इत्येवं यस्त्वन्यः परिकीर्तितः।  
@@ -543,6 +618,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The eight sons of the Kaleyas that were born on earth all became great kings endued with the prowess of tigers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालेयानां तु ये पुत्रास्तेषामष्टौ नराधिपाः।  
@@ -562,6 +642,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The eldest of them all became king Jayatsena in Magadha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +674,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The second of them, in prowess, like Indra, became noted on earth as Aparajita.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वितीयस्तु ततस्तेषां श्रीमान् हरिहयोपमः।  
@@ -608,6 +698,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The third of them, endued with great energy and power of producing deception, was born on earth as the king of the Nishadas gifted with great prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -629,6 +724,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That other amongst them who was known as the fourth was noted on earth as Srenimat, that best of royal sages.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामन्यतमो यस्तु चतुर्थः परिकीर्तितः।  
@@ -648,6 +748,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That great Asura amongst them who was the fifth, became noted on earth as king Mahanjas, the oppressor of enemies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -669,6 +774,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That great Asura possessing great intelligence who was the sixth of them became noted on earth as Abhiru, that best of royal sages.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्ठस्तु मतिमान् यो वै तेषामासीन्महासुरः।  
@@ -688,6 +798,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The seventh of them became known throughout earth, from the centre to the sea, as king Samudrasena well acquainted with the truths of the scriptures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -709,6 +824,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The eighth of the Kaleyas known as Vrihat became on earth a virtuous king ever engaged in the good of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहन्नामाष्टमस्तेषां कालेयानां नराधिप ।  
@@ -728,6 +848,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty Danava known by the name of Kukshi became on earth as Parvatiya from his brightness as of a golden mountain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -749,6 +874,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty Asura Krathana gifted with great energy became noted on earth as the monarch Suryaksha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रथनश्च महावीर्यः श्रीमान् राजा महासुरः।  
@@ -769,6 +899,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great Asura of handsome features known by the name of Surya, became on earth the monarch of the Valhikas by name Darada, that foremost of all kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुराणां तु यः सूर्यः श्रीमांश्चैव महासुरः।  
@@ -788,6 +923,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, from the tribe of Asuras called Krodhavasa, of whom I have already spoken to thee, were born many heroic kings on earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -819,6 +959,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Madraka, and Karnaveshta, Siddhartha, and also Kitaka; Suvira, and Suvahu, and Mahavira, and also Valhika, Kratha, Vichitra, Suratha, and the handsome king Nila; and Chiravasa, and Bhumipala; and Dantavakra, and he who was called Durjaya; that tiger amongst kings named Rukmi; and king Janamejaya, Ashada, and Vayuvega, and also Bhuritejas; Ekalavya, and Sumitra, Vatadhana, and also Gomukha; the tribe of kings called the Karushakas, and also Khemadhurti; Srutayu, and Udvaha, and also Vrihatsena; Kshema, Ugratirtha, the king of the Kalingas; and Matimat, and he was known as king Iswara;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्रकः कर्णवेष्टश्च सिद्धार्थः कीटकस्तथा।  
@@ -849,6 +994,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+these first of kings were all born of the Asura class called Krodhavasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गणात् क्रोधवशादेष राजपूगोऽभवत् क्षितौ।  
@@ -868,6 +1018,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"There was also born on earth a mighty Asura known amongst the Danavas by the name of Kalanemi, endued with great strength, of grand achievements, and blessed with a large share of prosperity. He became the mighty son of Ugrasena and was known on earth by the name of Kansa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -889,6 +1044,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he who was known among the Asuras by the name of Devaka and was besides in splendour like unto Indra himself, was born on earth as the foremost king of the Gandharvas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वासीद् देवको नाम देवराजसमद्युतिः।  
@@ -908,6 +1068,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, know thou that Drona, the son of Bharadwaja, not born of any woman, sprung from a portion of the celestial Rishi Vrihaspati of grand achievements.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -929,6 +1094,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he was the prince of all bowmen, conversant with all weapons, of mighty achievements, of great energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्विनां नृपशार्दूल यः सर्वास्त्रविदुत्तमः।  
@@ -948,6 +1118,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shouldst know he was also well-acquainted with the Vedas and the science of arms. And he was of wonderful deeds and the pride of his race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -971,6 +1146,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, his son the heroic Aswatthaman, of eyes like the lotus-petals, gifted with surpassing energy, and the terror of all foes, the great oppressor of all enemies, was born on earth, of the united portions of Mahadeva, Yama, Kama, and Krodha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महादेवान्तकाभ्यां च कामात् क्रोधाच्च भारत।  
@@ -991,6 +1171,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 अश्वत्थामा महावीर्यः शत्रुपक्षभयावहः।  
 वीरः कमलपत्राक्षः क्षितावासीन्नराधिपः॥७३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महादेवान्तकाभ्यां च कामात्क्रोधाच्च भारत इत्यत्र कामान्निमित्तात् योऽर्धनारीश्वरः स महादेवः, दिव् धातोः क्रीडायां प्रयोगात्; क्रोधान्निमित्तात् जगत्संहारकर्ता यः कालाग्निरुद्रः सोऽन्तकः अश्वत्थाम्नि कलौ रागाय योग्येषु पाण्डवेषु द्वेषाय च ताभ्यामंशाभ्यामेकत्वमुपसम्पद्य अश्वत्थामा जज्ञ इति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1000,6 +1185,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And from the curse of Vasishtha and the command also of Indra, the eight Vasus were born of Ganga by her husband Santanu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1027,6 +1217,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The youngest of them was Bhishma, the dispeller of the fears of the Kurus, gifted with great intelligence, conversant with the Vedas, the first speakers, and the thinner of the enemy's ranks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामवरजो भीष्मः कुरूणामभयंकरः ।  
@@ -1046,6 +1241,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And possessed of mighty energy and the first of all persons acquainted with weapons, he encountered the illustrious Rama himself, the son of Jamadagni of the Bhrigu race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1073,6 +1273,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, that Brahman sage who, on earth, was known by the name of Kripa and was the embodiment of all manliness was born of the tribe of the Rudras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु राजन् कृपो नाम ब्रह्मर्षिरभवत् क्षितौ।  
@@ -1092,6 +1297,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the mighty chariot-fighter and king who on earth was known by the name of Sakuni, that crusher of foes, thou shouldst know, O king, was Dwapara himself (the third yuga).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1113,6 +1323,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he who was Satyaki of sure aim, that upholder of the pride of Vrishni race, that oppressor of foes, begotten of the portion of gods called the Maruts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिः सत्यसन्धश्च योऽसौ वृष्णिकुलोद्वहः।  
@@ -1132,6 +1347,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that royal sage Drupada who on earth was a monarch, the first among all persons bearing arms, was also born of the same tribe of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1153,6 +1373,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, thou shouldst also know that Kritavarman, that prince among men, of deeds unsurpassed by any one, and the foremost of all bulls amongst Kshatriyas, was born of the portion of the same celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्च कृतवर्माणं विद्धि राजञ्जनाधिपम्।  
@@ -1172,6 +1397,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that royal sage also, Virata by name, the scorcher of the kingdoms of others, and the great oppressor of all foes, was born of the portion of the same gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1195,6 +1425,13 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That son of Arishta who was known by the name of Hansa, was born in the Kuru race and became the monarch of the Gandharvas.
+
+He who was known as Dhritarashtra born of the seed of Krishna-Dwaipayana, and gifted with long arms and great energy, also a monarch, of the prophetic eye, became blind in consequence of the fault of his mother and the wrath of the Rishi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1227,6 +1464,11 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His younger brother who was possessed of great strength and was really a great being known as Pandu, devoted to truth and virtue, was Purity's self.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैवावरजो भ्राता महासत्त्वो महाबलः ॥ ८५ ॥  
@@ -1253,6 +1495,11 @@ _अत्रेस्तु_ [*]_ सुमहाभागं पुत्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, thou shouldst know that he who was known on earth as Vidura, who was the first of all virtuous men, who was the god of Justice himself, was the excellent and greatly fortunate son of the Rishi Atri.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1335,6 +1582,11 @@ _अत्रेस्तु_ [*]_ सुमहाभागं पुत्र�
 
 उसके द्वारा प्रज्वलित की हुई वैरकी भारी आग असंख्य प्राणियोंके विनाशका कारण बन गयी। पुलस्त्य-कुलके राक्षस भी मनुष्योंमें दुर्योधनके भाइयोंके रूपमें उत्पन्न हुए थे॥८९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पौलस्त्या भ्रातरः सर्व इत्यत्र पौलस्त्याः पुलस्त्यकुलोत्पन्नाः रावणपुत्राः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1346,6 +1598,11 @@ _अत्रेस्तु_ [*]_ सुमहाभागं पुत्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The evil-minded and wicked king Duryodhana, the destroyer of the fair fame of the Kurus, was born of a portion of Kali on earth. He it was who caused all creatures to be slain and the earth to be wasted; and he it was who fanned the flame of hostility that ultimately consumed all. They who had been the sons of Pulastya (the Rakshasas) were born on earth among men of Duryodhana's brothers, that century of wicked individuals commencing with Duhasasana as their first. And, O bull among the Bharata princes, Durmukha, Duhsaha, and others whose names I do not mention, who always supported Duryodhana (in all his schemes), were, indeed, the sons of Pulastya. And over and above these hundred, Dhritarashtra had one son named Yuyutsu born of a Vaisya wife.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1373,6 +1630,11 @@ _अत्रेस्तु_ [*]_ सुमहाभागं पुत्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'O illustrious one, tell me the names of Dhritarashtra's sons according to the order of their birth beginning from the eldest.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1421,6 +1683,11 @@ _जनमेजयने कहा—_ प्रभो! धृतराष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'O king, they are as follows: Duryodhana, and Yuyutsu, and also Duhsasana; Duhsaha and Duhshala, and then Durmukha; Vivinsati, and Vikarna, Jalasandha, Sulochna, Vinda and Anuvinda, Durdharsha, Suvahu, Dushpradharshana; Durmarshana, and Dushkarna, and Karna; Chitra and Vipachitra, Chitraksha, Charuchitra, and Angada, Durmada, and Dushpradharsha, Vivitsu, Vikata, Sama; Urananabha, and Padmanabha, Nanda and Upanandaka; Sanapati, Sushena, Kundodara; Mahodara; Chitravahu, and Chitravarman, Suvarman, Durvirochana; Ayovahu, Mahavahu, Chitrachapa and Sukundala, Bhimavega, Bhimavala, Valaki, Bhimavikrama, Ugrayudha, Bhimaeara, Kanakayu, Dridhayudha, Dridhavarman, Dridhakshatra Somakirti, Anadara; Jarasandha, Dridhasandha, Satyasandha, Sahasravaeh; Ugrasravas, Ugrasena, and Kshemamurti; Aprajita, Panditaka, Visalaksha, Duradhara, Dridhahasta, and Suhasta, Vatavega, and Suvarchasa; Adityaketu, Vahvasin, Nagadatta and Anuyaina; Nishangi, Kuvachi, Dandi, Dandadhara, Dhanugraha; Ugra, Bhimaratha, Vira, Viravahu, Alolupa; Abhaya, and Raudrakarman, also he who was Dridharatha; Anadhrishya, Kundaveda, Viravi, Dhirghalochana; Dirghavahu; Mahavahu; Vyudhoru, Kanakangana; Kundaja and Chitraka. There was also a daughter named Duhsala who was over and above the hundred.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1495,6 +1762,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Yuyutsu who was Dhritarashtra's son by a Vaisya wife, was also over and above the hundred. Thus, O king, have I recited the names of the hundred sons and also that of the daughter (of Dhritarashtra).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्यापुत्रो युयुत्सुश्च धार्तराष्ट्रः शताधिकः।  
@@ -1514,6 +1786,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast now known their names according to the order of their births. All of them were heroes and great car-warriors, and skilled in the art of warfare.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1540,6 +1817,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Besides, all of them were versed in the Vedas, and, O king, all of them had got through the scriptures. All of them were mighty in attack and defence, and all were graced with learning. And, O monarch, all of them had wives suitable to them in grace and accomplishments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1568,6 +1850,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, when the time came, the Kaurava monarch bestowed his daughter Duhsala on Jayadratha, the king of the Sindhus, agreeably to the counsels of Sakuni.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1603,6 +1890,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And, O monarch, learn that king Yudhishthira was a portion of Dharma; that Bhimasena was of the deity of wind; that Arjuna was of Indra, the chief of the celestials; and that Nakula and Sahadeva, the handsomest beings among all creatures, and unrivalled for beauty on earth, were similarly portions of the twin Aswins. And he who was known as the mighty Varchas, the son of Soma, became Abhimanyu of wonderful deeds, the son of Arjuna. And before his incarnation, O king, the god Soma had said these words to the celestials, 'I cannot give (part with) my son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनं तु वातस्य देवराजस्य चार्जुनम्।  
@@ -1627,6 +1919,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is dearer to me than life itself. Let this be the compact and let it be not transgressed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं दद्यां प्रियं पुत्रं मम प्राणैर्गरीयसम्।  
@@ -1647,6 +1944,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The destruction of the Asuras on earth is the work of the celestials, and, therefore, it is our work as well. Let this Varchas, therefore, go thither, but let him not stay there long.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरकार्यं हि नः कार्यमसुराणां क्षितौ वधः।  
@@ -1666,6 +1968,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nara, whose companion is Narayana, will be born as Indra's son and indeed, will be known as Arjuna, the mighty son of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1707,6 +2014,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This boy of mine shall be his son and become a mighty car-warrior in his boyhood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्य षोडशवर्षस्य स संग्रामो भविष्यति।  
@@ -1728,6 +2040,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And let him, ye best of immortals, stay on earth for sixteen years. And when he attaineth to his sixteenth year, the battle shall take place in which all who are born of your portions shall achieve the destruction of mighty warriors. But a certain encounter shall take place without both Nara and Narayana (taking any part in it). And, indeed, your portions, ye celestials, shall fight, having made that disposition of the forces which is known by the name of the Chakra-vyuha. And my son shall compel all foes to retreat before him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1759,6 +2076,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The boy of mighty arms having penetrated the impenetrable array, shall range within it fearlessly and send a fourth part of the hostile force, in course of half a day, unto the regions of the king of the dead. Then when numberless heroes and mighty car-warriors will return to the charge towards the close of the day, my boy of mighty arms, shall reappear before me. And he shall beget one heroic son in his line, who shall continue the almost extinct Bharata race.' Hearing these words of Soma, the dwellers in heaven replied, 'So be it.' And then all together applauded and worshipped (Soma) the king of stars. Thus, O king, have I recited to thee the (particulars of the) birth of thy father's father.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महारथानां वीराणां कदनं च करिष्यति।  
@@ -1787,6 +2109,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Know also, O monarch, that the mighty car-warrior Dhrishtadyumna was a portion of Agni. And know also that Sikhandin, who was at first a female, was (the incarnation of) a Rakshasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नेर्भागं तु विद्धि त्वं धृष्टद्युम्नं महारथम्।  
@@ -1806,6 +2133,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull in Bharata's race, they who became the five sons of Draupadi, those bulls amongst the Bharata princes, were the celestials known as the Viswas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1827,6 +2159,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their names were Pritivindhya, Sutasoma, Srutakirti, Satanika, Nakula, and Srutasena, endued with mighty energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिविन्ध्यः सुतसोमः श्रुतकीर्तिस्तथापरः ।  
@@ -1846,6 +2183,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sura, the foremost of the Yadus, was the father of Vasudeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1867,6 +2209,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He had a daughter called Pritha, who for her beauty, was unrivalled on earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितुः स्वस्रीयपुत्राय सोऽनपत्याय वीर्यवान्।  
@@ -1886,6 +2233,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sura, having promised in the presence of fire that he would give his firstborn child to Kuntibhoja, the son of his paternal aunt, who was without offspring, gave his daughter unto the monarch in expectation of his favours. Kuntibhoja thereupon made her his daughter. And she became, thenceforth, in the house of her (adoptive) father, engaged in attending upon Brahmanas and guests.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1914,6 +2266,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One day she had to wait upon the wrathful ascetic of rigid vows, Durvasa by name, acquainted with truth and fully conversant with the mysteries of religion. And Pritha with all possible care gratified the wrathful Rishi with soul under complete control. The holy one, gratified with the attentions bestowed on him by the maiden, told her, 'I am satisfied, O fortunate one, with thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1965,6 +2322,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By this mantra (that I am about to give thee), thou shall be able to summon (to thy side) whatever celestials thou likest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं यं देवं त्वमेतेन मन्त्रेणावाहयिष्यसि।  
@@ -2004,6 +2366,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, by their grace, shall thou also obtain children.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2051,6 +2418,13 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, the girl (a little while after), seized with curiosity, summoned, during the period of her maiden-hood, the god Surya. And the lord of light thereupon made her conceive and begot on her a son who became the first of all wielders of weapons. From fear of relatives she brought forth in secrecy that child who had come out with ear-rings and coat of mail.
+
+And he was gifted with the beauty of a celestial infant, and in splendour was like unto the maker of day himself. And every part of his body was symmetrical and well-adorned. And Kunti cast the handsome child into the water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निगूहमाना जातं वै बन्धुपक्षभयात् तदा।  
@@ -2070,6 +2444,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the child thus thrown into the water was taken up by the excellent husband of Radha and given by him to his wife to be adopted by her as their son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2091,6 +2470,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the couple gave him the name of Vasusena, by which appellation the child soon became known all over the land. And, as he grew up, he became very strong and excelled in all weapons. The first of all successful persons, he soon mastered the sciences.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रतुर्नामधेयं च तस्य बालस्य तावुभौ।  
@@ -2110,6 +2494,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the intelligent one having truth for his strength recited the Vedas, there was nothing he would not then give to the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2151,6 +2540,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At that time Indra, the originator of all things, moved by the desire of benefiting his own son Arjuna, assumed the guise of a Brahmana, came to him, and begged of the hero his ear-rings and natural armour. And the hero taking off his ear-rings and armour gave them unto the Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमिन्द्रो ब्राह्मणो भूत्वा पुत्रार्थे भूतभावनः।  
@@ -2172,6 +2566,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sakra (accepting the gift) presented to the giver a dart, surprised (at his open handedness), and addressed him in these words, 'O invincible one, amongst the celestials, Asuras, men, Gandharvas, Nagas, and Rakshasas, he at whom thou hurlest (this weapon), that one shall certainly be slain.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2203,6 +2602,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son of Surya was at first known in the world by the name of Vasusena. But, for his deeds, he subsequently came to be called Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा नाम च तस्यासीद् वसुषेण इति क्षितौ।  
@@ -2230,6 +2634,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And because that hero of great fame had taken off his natural armour, therefore was he--the first son of Pritha--called Kama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आमुक्तकवचो वीरो यस्तु जज्ञे महायशाः।  
@@ -2249,6 +2658,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O best of kings, the hero began to grow up in the Suta caste.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2270,6 +2684,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, know thou that Kama--the first of all exalted men--the foremost of all wielders of weapons--the slayer of foes--and the best portion of the maker of day--was the friend and counsellor of Duryodhana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्य सचिवं मित्रं शत्रुविनाशनम्।  
@@ -2289,6 +2708,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he, called Vasudeva, endued with great valour, was among men a portion of him called Narayana--the god of gods--eternal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2310,6 +2734,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Valadeva of exceeding strength was a portion of the Naga, Sesha. And, O monarch, know that Pradyumna of great energy was Sanatkumara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषस्यांशश्च नागस्य बलदेवो महाबलः।  
@@ -2329,6 +2758,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in this way the portion of various other dwellers in heaven became exalted men in the race of Vasudeva, increasing the glory thereof. And, O king, the portions of the tribe of Apsaras which I have mentioned already, also became incarnate on earth according to Indra's commands--And sixteen thousand portions of those goddesses became, O king, in this world of men, the wives of Vasudeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2370,6 +2804,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And a portion of Sri herself became incarnate on earth, for the gratification of Narayana, in the line of Bhishmaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानि षोडश देवीनां सहस्राणि नराधिप।  
@@ -2380,6 +2819,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 नरेश्वर! वे अप्सराएँ मनुष्यलोकमें सोलह हजार देवियोंके रूपमें उत्पन्न हुई थीं, जो सब-की-सब भगवान् श्रीकृष्णकी पत्नियाँ हुईं॥१५५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तानि षोडश देवीनाम् इत्यत्र देवीनां गोपस्त्रीरूपदेवाङ्गनानां तानि षोडश सहस्राणि बभूवुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2389,6 +2833,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she was by name the chaste Rukmini.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2400,6 +2849,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 नारायणस्वरूप भगवान् श्रीकृष्णको आनन्द प्रदान करनेके लिये भूतलपर विदर्भराज भीष्मकके कुलमें सती-साध्वी रुक्मिणीदेवीके नामसे लक्ष्मीजीका ही अंश प्रकट हुआ था॥१५६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+श्रियस्तु भागः सञ्जज्ञ इत्यत्र शंरूपे वायौ रतत्वात् श्रीर्भारती ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2409,6 +2863,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the faultless Draupadi, slender-waisted like the wasp, was born of a portion of Sachi (the queen of the celestials), in the line of Drupada.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2436,6 +2895,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she was neither low nor tall in stature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातिह्रस्वा न महती नीलोत्पलसुगन्धिनी।  
@@ -2456,6 +2920,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she was of the fragrance of the blue lotus, of eyes large as lotus-petals, of thighs fair and round, of dense masses of black curly hair. And endued with every auspicious feature and of complexion like that of the emerald, she became the charmer of the hearts of five foremost of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वलक्षणसम्पूर्णा वैदूर्यमणिसंनिभा ।  
@@ -2475,6 +2944,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the two goddesses Siddhi and Dhriti became the mothers of those five, and were called Kunti and Madri. And she who was Mati became the daughter (Gandhari) of Suvala.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2506,6 +2980,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Thus, O king, have I recited to thee all about the incarnation, according to their respective portions, of the gods, the Asuras, the Gandharvas, the Apsaras, and of the Rakshasas. They who were born on earth as monarchs invincible in battle, those high-souled ones who were born in the wide extended line of the Yadus, they who were born as mighty monarchs in other lines, they who were born as Brahmanas and Kshatriyas and Vaisyas, have all been recited by me duly. And this account of the incarnation (of superior beings according to their respective portions) capable of bestowing wealth, fame, offspring, long life, and success, should always be listened to in a proper frame of mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति देवासुराणां ते गन्धर्वाप्सरसां तथा।  
@@ -2535,6 +3014,11 @@ _वैशम्पायनजी बोले—_ राजन्! सुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having listened to this account of incarnation, according to their portions, of gods, Gandharvas, and Rakshasas, the hearer becoming acquainted with the creation, preservation, and destruction of the universe and acquiring wisdom, is never cast down even under the most engrossing sorrows.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

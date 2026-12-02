@@ -40,6 +40,11 @@ title = "09 जन्म कर्म"
 
 4.9 He who knows truly My life and actions, super-natural and special to Me, which are intended solely for the protection of the good and to enable them to take refuge in Me, - Me who am devoid of birth, unlike ordinary beings whose birth is caused by Karma associated with Prakrti and its three Gunas producing the evil of bondage, and who is endowed with auspicious attributes such as Lordship over all, omniscience, infallible will etc., - such a person after abandoning the present body will never be born, but will reach Me only. By true knowledge of My divine birth and acts, all his sins that stand in his way of taking refuge in Me are destroyed. In this birth itself, resorting to Me in the manner already described, and loving Me and concentrating on Me alone, he reaches Me. Sri Krsna speaks of the same thing:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso understandeth in their true nature, My Divine Incarnations and Doings, he, Arjuna! doth not come to re-birth after quitting the body, but goeth to Me.'
+</details>
 </details>
 
 </div>
@@ -111,6 +116,7 @@ earlier days-
 वासुदेवमेव सच्चिदानन्दघनमेति। संसारान्मुच्यत इत्यर्थः। हे अर्जुन।
 </details>
 
+
 <details><summary>रामरायः - ९</summary>
 
 जन्मेति। एवं यः मे जन्म दिव्यं कर्म च तत्त्वतो वेत्ति, हे अर्जुन! सः देहं त्यक्त्वा पुनः जन्म नैति; मामेति। मायारूपं मिथ्याभूतमित्यर्थः। ईश्वरस्येदं ऐश्वरम्। पुनर्जन्म नैति, मामेतीत्यस्य फलितमाह— स मुच्यत इति। अजो नित्यः शुद्धो बुद्धो मुक्त आत्मा स्वतो न जायते, किन्तु माययैव, तस्य चेष्टितं च न प्राकृतम् , किं त्वप्राकृतं लोकातीतमेवेति यो वेद स मुच्यत इत्यर्थः।  
@@ -120,6 +126,23 @@ earlier days-
 यत्तु रामानुजः— मज्जन्मकर्मणी ज्ञात्वा निष्पापो भूत्वा मामाश्रित्य मदेकप्रियो मच्चित्तो मामेव प्राप्नोतीत्याह; तदप्रमाणम् , मूलाद् बहिर्बहूनां पदार्थानां कल्पितत्वान्मदाश्रयणादीनाम्॥९॥
 
 [[२०४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whoso knows thus My divine birth and action in truth is not born again on leaving this body; he comes to Me, O Arjuna.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+जन्म कर्मेति । इतरानपेक्षया स्वात्मनि स्वयमेव स्वप्रकाशेन दीप्यते प्रकाशत इति दिव्यं निर्विशेषचिदेकरसं परं ब्रह्म । दिविति दिवुधातोः क्विबन्तं रूपं तस्मिन् दिवि परे ब्रह्मणि पूर्णानन्दैकघनेऽद्वितीये सर्वाधिष्ठाने प्रतीता या प्रकृतिर्यच्च प्राकृतं मे जन्म शरीरं यच्च तत्कृतं कर्म तदेतत्सर्वं तत्त्वतोऽध्यात्मदृष्ट्या परिशील्य दिव्यं दिवो ब्रह्मणः स्वरूपं दिव्यं चैतन्यं तन्मात्रमेवेत्येवं यो वेत्ति साक्षाद्विजानाति स सर्वस्य ब्रह्ममात्रत्वदर्शी विद्वानि मं विद्धदेहं त्यक्त्वा पुनर्जन्म नैति न तु पुनर्जायते, किंतु मामेति सच्चिदानन्दैकरसं मां ब्रह्मैव प्राप्नोति । विदेहमुक्तिं गच्छतीत्यर्थः ।  
+सर्वं ब्रह्मैवेति सर्वस्य ब्रह्ममात्रत्वदर्शनयोगेन प्राञ्चो बहवो मुक्ता इति ऽयोगः प्रोक्तः पुरातनःऽ इति यदुक्तं योगस्य प्राक्तनत्वं तत्प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+जन्मेति । हे अर्जुन ! एवमुक्तप्रकारेण यः पुमान् प्रत्यगभिन्नब्रह्मणो मे मम वासुदेवस्य जन्म कर्म च, तयोर्जन्मकर्मणोः भक्तवृन्दस्वपदप्राप्तिहेतुत्वेन पारमेश्वरत्वेन चाप्राकृतत्वात् दिव्यं स्वभजत्प्राणिहृत्सौधालंकारानर्घमहारत्नदीपरूपेण देदीप्यमानत्वात् । तथा ऽपि मायामात्रं वास्तवमेव जन्म कर्म वा किं न स्यादित्यत्र किंचिदपि प्रत्यक्परविभागादिभिदाऽसहसत्तासामान्यत्रिपान्नारायणस्य तत्त्वतो ऽतत्त्वतो वा जन्मकर्मादि कथं भवेत्तराम् ? स्वभावकबलितजीवेशादिविभागहेत्वविद्याद्वैतत्कार्यत्वात् ‘यत्र नान्यत्पश्यति नान्यच्छृणोति नान्यद्विजानाति स भूमा꣡’, ‘तदेतद्ब्रह्मापूर्वमनपरमनन्तरमबाह्यमयमात्मा ब्रह्म꣢’ इत्यादिश्रुतिसहस्रेभ्यः तत्त्वतो यो वेत्ति सो ऽयं मद्भावापन्नो योगी देहोपलक्षितानृतजडदुःखात्मकस्थूलसूक्ष्मदेहादावात्मत्वात्मीयत्वाभिमानं त्यक्त्वा न पुनस्तादृशाभिमानास्पदं जन्मैति, प्रत्यग्रूपेण मां परमात्मानमेति । सम्यग्ज्ञानोत्कृष्टफलविदेहमुक्तिभाग् भवतीत्यर्थः । ‘स यो ह वै तत्परमं ब्रह्म वेद ब्रह्मैव भवति’ इति श्रुतेः ।  
+एषा विदेहकैवल्यसृतिः नेदानीं प्रवृत्ता किं तु पूर्वसिद्धेति प्रतिपादयति—
 </details>
 </details>
 
@@ -158,6 +181,11 @@ earlier days-
 अन्यत्रापिएको भावस्तत्त्वतो येन दृष्टः सर्वे भावास्तत्त्वतस्तेन दृष्टाः
 इति। सर्वत्र सार्वज्ञं यथाशक्ति विवक्षितमित्यवधेयम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who thus truly understands the divine birth and action of Mine, does not on casting away this body again come into birth; he comes to Me, Arjuna.
+</details>
 </details>
 
 </div>
@@ -173,6 +201,20 @@ earlier days-
 <details><summary>शङ्करनारायणः</summary>
 
 4.5-9 Bahuni etc. upto Arjuna. Indeed the Bhagavat is Himself devoid of all bodily connections on account of His having the group of the 'six attributes' in toto. Yet, out of His nature of stabilising \[the universe\], and out of compassion, He sends forth (or creates) that is which the Self is secondary. The meaning is this : He takes hold of a body, in which the Self, with the group of 'six alities' in full, remains secondary because of Its role as a helper of the body. On account of this, His birth is divine. For, it has been created not by the results of actions, but by His own Trick-of-Illusion, by the highest knowledge of Yoga, and by the energy of Freedom of His own. His action too is divine, as it is incabable of yielding fruits \[for Him\]. Whosoever knows this truth in this manner i.e., realises in his own Self also in this manner, he necessarily understands the Bhagavat Vasudeva beng.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+जन्म कर्म च मे दिव्यमेवं यो वेत्ति तत्त्वतः ।  
+त्यक्त्वा देहं पुनर्जन्म नैति मामेति सोऽर्जुन ॥ ९ ॥
+
+एवम् उक्तेन प्रकारेण जन्म कर्म च यः प्रबुद्धो मे तत्त्वतः  
+परमार्थतो जानाति यत्र शरीरित्वेऽपि सति यथोक्तात् परतः  
+स्वभावादप्रच्युतिः, यत्र तत्तत्क्रियाफलासंस्पर्शश्च अत एव दिव्यम्  
+अलोकसामान्यं, स तादृशो यथोक्तविज्ञाननिष्णातमतिः देहं  
+त्यक्त्वा देहेऽहंप्रतिपत्तिमृत्सृज्य जन्म नैति नित्यस्वभावाभिव्यक्ते  
+जन्मविनाशवत्त्वव्यामोहं जहाति, अतो मामेति मत्स्वभावमापद्यते  
+॥ ९ ॥
 </details>
 </details>
 
@@ -281,6 +323,16 @@ having abandoned the body, is not born again, he comes to Me, O Arjuna.
 who; वेत्ति knows; तत्त्वतः in true light; त्यक्त्वा having abandoned;
 देहम् the body; पुनः again; जन्म birth; नः not; एति gets; माम् to Me;
 एति comes; सः he; अर्जुन O Arjuna.Commentary The Lord; though apparently born; is always beyond birth and death though apparently active for firmly establishing righteousness; He is ever beyond all actions. He who knows this is never born again. He attains knowledge of the Self and becomes liberated while living.The birth of the Lord is an illusion. It is Aprakrita (beyond the pale of Nature). It is divine. It is peculiar to the Lord. Though He appears in human form; His body is Chinmaya (full of consciousness; not inert matter as are human bodies composed of the five elements).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who thus knows truly My divine birth and work, is no more born after death; he attains Me, O Arjuna.
+</details>
+
+<details><summary>Telang</summary>
+
+Whoever truly knows thus my divine birth and work, casts off (this) body and is not born again. He comes to me, O Arguna!
 </details>
 </details>
 

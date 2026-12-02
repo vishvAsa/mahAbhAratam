@@ -29,6 +29,11 @@ title_full = "105 कालकवृक्षीय मुनिके द्व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The sage said, 'If, on the other hand, O Kshatriya, thou thinkest that thou hast any prowess still, I shall discourse to thee about that line of policy which thou mayst adopt for recovering thy kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ चेत् पौरुषं किंचित् क्षत्रियात्मनि पश्यसि।  
@@ -54,6 +59,11 @@ _मुनिने कहा—_ राजकुमार! यदि तुम 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou canst follow that line of policy and seek to exert thyself, thou canst still recover thy prosperity. Listen attentively to all that I say unto thee in detail. If thou canst act according to those counsels, thou mayst yet obtain vast wealth, indeed, thy kingdom and kingly power and great prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां चेच्छक्नोषि निर्मातुं कर्म चैव करिष्यसि।  
@@ -74,6 +84,13 @@ _मुनिने कहा—_ राजकुमार! यदि तुम 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou likest it, O king, tell me, for then I shall speak to thee of that policy.'
+
+"The king said, 'Tell me, O holy one, what thou wishest to say. I am willing to hear and act according to thy counsels.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +123,11 @@ _मुनिने कहा—_ राजकुमार! यदि तुम 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let this my meeting with thee today be fruitful of consequences (to myself).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +166,11 @@ _राजाने कहा—_ प्रभो! आप अवश्य उस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The sage said, 'Renouncing pride and desire and ire and joy and fear, wait upon thy very foes, humbling thyself and joining thy hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हित्वा दम्भं च कामं च क्रोधं हर्षं भयं तथा॥५॥  
@@ -171,6 +198,11 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou serve Janaka the ruler of Mithila, always performing good and pure deeds. Firmly devoted to truth, the king of Videha will certainly give thee great wealth. Thou shalt then become the right arm of that king and obtain the trust of all persons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +239,11 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As a consequence of this, thou shalt then succeed in obtaining many allies possessed of courage and perseverance, pure in behaviour, and free from the seven principal faults. A person of restrained soul and having his senses under control, by adhering to his duties, succeeds in raising himself and gladdening others. Honoured by Janaka possessed of intelligence and prosperity, thou shalt certainly become the right arm of that ruler and enjoy the confidence of all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सहायान् सोत्साहाल्ँलप्स्यसेऽव्यसनान् शुचीन्।  
@@ -240,6 +277,11 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having then mustered a large force and held consultations with good ministers, do thou cause disunion among thy foes and, setting them against one another, break them all like a person breaking a vilwa with a vilwa. Or, making peace with the foes of thy foe, destroy the latter's power. Thou shalt then cause thy foe to be attached to such good things as are not easily attainable, to beautiful women and cloths, beds and seats and vehicles, all of very costly kinds, and houses, and birds and animals of diverse species, and juices and perfumes and fruits, so that thy foe may be ruined of himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +320,11 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If one's foe be thus managed, or if indifference is to be shown towards him, one that is desirous of acting according to good policy, should never suffer that foe to know it at all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +389,11 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Following the behaviour that is approved by the wise, do thou enjoy every kind of pleasure in the dominions of thy foe, and imitating the conduct of the dog, the deer, and the crow, behave, with apparent friendship, towards thy enemies. Cause them to undertake achievements that are mighty and difficult to accomplish.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमस्व परमामित्रे विषये प्राज्ञसम्मतः।  
@@ -369,6 +421,11 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+See also that they engage in hostilities with powerful enemies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरम्भांश्चास्य महतो दुश्चरांश्च प्रयोजय।  
@@ -394,6 +451,11 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drawing their attention to pleasant gardens and costly beds and seats, do thou, by offering such objects of enjoyment, drain thy enemy's treasury.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्यानानि महार्हाणि शयनान्यासनानि च।  
@@ -413,6 +475,11 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Advising thy enemy to perform sacrifices and make gifts, do thou gratify the Brahmanas. The latter, (having received those presents through thy hands), will do good to thee in return (by performing penances and Vedic rites), and devour thy enemy like wolves. Without doubt, a person of righteous deeds obtains a high end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +506,11 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By such deeds men succeed in earning regions of the most felicity in heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं पुण्यशीलः प्राप्नोति परमां गतिम्।  
@@ -458,6 +530,13 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the treasury of thy foes be exhausted (by either righteous or unrighteous deeds), every one of them, O prince of Kosala, may be reduced to subjection. The treasury is the root of felicity in heaven and victory on earth. It is in consequence of their treasuries that the foes enjoy such happiness. The treasury, therefore, should by every means be drained.
+
+Do not applaud Exertion in the presence of thy foe but speak highly of Destiny.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +563,11 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, the man who relies too much on acts appertaining to the worship of the gods soon meets with destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फलार्थमूलं व्युच्छिद्येत् तेन नन्दन्ति शत्रवः।  
@@ -509,6 +593,11 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cause thy enemy to perform the great sacrifice called Viswajit and divest him by that means of all his possessions. Through this thy object will be fulfilled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं दैवपरः क्षिप्रमेव विनश्यति।  
@@ -531,6 +620,11 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou mayst then inform thy enemy of the fact that the best men in his kingdom are being oppressed (with exactions for refilling the exhausted treasury), and indicate some eminent ascetic conversant with the duties of Yoga (who will wean thy foe from all earthly possessions). The enemy will then desire to adopt renunciation and retire into the woods, solicitous of salvation. Thou shall then, with the aid of drugs prepared by boiling highly efficacious herbs and plants, and of artificial salts, destroy the elephants and steeds and men (of thy enemy's dominions).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +664,11 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These and many other well-devised schemes are available, all connected with fraud. An intelligent person can thus destroy the population of a hostile kingdom with poison.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

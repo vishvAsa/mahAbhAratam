@@ -49,6 +49,11 @@ title = "16 चतुर्विधा भजन्ते"
 (subsidiary or liege) of the Lord, as taught in the text beginning with,
 'But know that which is other than this (lower nature) to be the higher Prakrti' (7.5). Without stopping with the knowledge of the self as different from the Prakrti, he desires to attain the Lord. He thinks that the Lord alone is the highest aim to reach.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Four classes of men, of good deeds, O Arjuna, Lion of the Bharata-race!, worship Me: (1) the fortune-wrecked, (3) the soul-seeker, (2) the fortune-seeker, and (4) the God-seeker.'footnote{Vide, Ṣāṇḍilya-Sūtra 72: 'Gauṇaṁ traividhyam.' Also Read Vish: Pur:, III-8-6: "Bhaumaṁ manorathaṁ svargaṁ, svargi-vandyañcha yat padam, prāpnotyārādhite Vishṇau Nirvāṇaṁ api ch-ottamaṁ."}
+</details>
 </details>
 
 </div>
@@ -152,6 +157,7 @@ aspires for Liberation.\] who knows the reality of Visnu.
 इतीहोपरम्यते।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 चतुर्विधा इति। चतस्रो विधाः प्रकारा रीतयो तेषां ते चतुर्विधाः, सुकृतं जन्मान्तरार्जितं पुण्यकर्म येषामस्ति ते सुकृतिनः ‘अत इनिठनौ’ इति इनिप्रत्ययः। सुकृतिनां चातुर्विध्यमेव दर्शयति— आर्त इत्यादिना। आर्तिः पीडा दुःखमिति यावत्। आपन्नः आपदं प्राप्तः। अत एव`—`‘विपदः सन्तु नः शश्वद् यासु सङ्कीर्त्यते हरिः’ इति भागवते कुन्ती प्राह। धनकाम इत्युपलक्षणं पुत्रादिकामानाम्। अमीषां चतुर्णां मध्ये ज्ञानी साक्षादात्मानं मत्वा वासुदेवं भजते, अन्ये त्रयस्त्वीश्वरं परोक्षं मत्वेति विवेकः। 
@@ -171,6 +177,24 @@ aspires for Liberation.\] who knows the reality of Visnu.
 भरतवंश्या राजानो भरताः, तेषामृषभः श्रेष्ठो भरतर्षभः, तत्सम्बुद्धिः। कृष्णार्जुनयोर्नरनारायणावतारत्वान्नरावतारस्यार्जुनस्य भरतर्षभत्वमिति भावः। शौर्यधैर्यादिसम्पन्नत्वादिति वा। 
 
 अनेन च श्लोकेन शात्रवाभिभूतिरूपविपदं प्राप्तस्य तत्त्वजिज्ञासोः राज्यकामस्य च तव सुकृतिनो मद्भजनमवश्यं कर्तव्यम् । तच्च मद्भजनं तवानभिसंहितफलस्वधर्मयुद्धानुष्ठानरूपमेवेत्यर्जुनस्य उपदेशः सूच्यते॥१६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Four kinds of virtuous men worship Me, O Arjuna,—the distressed, the seeker of knowledge, the seeker of wealth, and the wise man, O lord of the Bharatas.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+चतुर्विधा इति । इह जन्मनि जन्मान्तरेष्वनेकेषु च ‘स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः’ इत्यादिशास्त्रेण तदर्थज्ञेन च गुरुणा शिक्षिताः सन्तः ईश्वरार्पणबुद्ध्या सुष्ठु मन्त्रतन्त्राद्यलोपं यथा तथाऽनुष्ठितानि कृतानि श्रौतस्मार्त्तादीनि कर्माणि येषां सन्ति ते सुकृतिनः सत्कर्मानुष्ठानपरा विवेकिनो ये ते आर्त्तादिभेदेन चतुर्विधाश्चतुःप्रकारा भूत्वा मां भजन्ते । तत्प्रकारमेवाह—आर्त इत्यादिना । आर्त आध्यात्मिकाद्युपद्रवेण निष्पीडितस्तदुपद्रवनिवृत्त्यै, नित्यानित्यपदार्थविवेकेनात्मतत्त्वं ज्ञातुमिच्छुर्जिज्ञासुर्मत्प्रसादसिद्ध्यै, ऐहिकामुष्मिकसुखतत्साधनकाम्यर्थार्थी कामसिद्ध्यै, ज्ञानी ब्रह्मविदुत्पन्नज्ञानस्याप्रतिबद्धत्वसिद्धये । एवं चतुर्विधा जना भजन्ते मां सगुणमीश्वराख्यमार्तादयस्त्रयोपि । ज्ञानी तु निर्गुणं परं ब्रह्माख्यं मां भजति । इदमेवाहमिति स्वात्मनानुसंधत्त इति ज्ञातव्यम् । ज्ञानीति विशेषणसामर्थ्यात् ।  
+नन्वत्र परोक्षज्ञानी विवक्षित इतिचेन्न । परोक्षज्ञानिन ‘एकभक्तिर्विशिष्यते’ इति ‘ज्ञानी त्वात्मैव मे मतम्’ इत्येकभक्तित्वपरमात्माभिन्नत्वप्रतिपादनायोगात् । तर्हि ब्रह्मविदपि तत्प्रसादातिशयसिद्धये सगुणमीश्वरमेवोपास्त इतिचेन्न । अयथार्थस्वरूपं भजतो भक्तगणस्यापेक्षया स्वस्य यथाभूतस्वरूपानुसंधानपरे ब्रह्मविद्येव परमेश्वरस्य समग़्रानुग्रहकरणसंभवात् । पितुः पुत्रेभ्यः सर्वेभ्योऽप्रयोजकेभ्यो विद्याविनयशीलवित्त्वार्जनकीर्तिप्रतिष्ठावति सत्पुत्र एव प्रीत्यतिशयकरणदर्शनात्तद्वत् ‘ओंमित्येवं ध्यायथ आत्मानं स्वस्ति वः पाराय तमसः परस्तात्’ इति ब्रह्मविदां ध्येयवस्तुनो मायातत्कार्यलेशसंबन्धशून्यत्वश्रवणाच्च । ‘अथ योऽन्यां देवतामुपास्ते’ इति स्वभिन्नत्वेन देवतान्तरोपासिनः पशुतुल्यत्वश्रवणाच्च । जीवेशावाभासेन करोतीतीश्वरस्यापि मायाभासत्वश्रवणात्तत्रासत्त्वबुद्ध्या तद्विलक्षण एव सच्चिदानन्दैकरसे परे ब्रह्मण्येव सदा तदात्मना तिष्ठतस्तदानन्दामृतरसपायिनो ब्रह्मविदः सगुणे रुच्यसंभवात् सविशेषोपासनानुपपत्तेः । ब्रह्मविद उपासनमेवानुपपन्नमिति चेन्न । ‘तमेव धीरो विज्ञाय’ इति ब्रह्मविद एव ज्ञानस्यंप्रतिबद्धत्वसिद्धये प्रज्ञाकरणश्रवणात् । प्रज्ञाकरणं नाम सर्वत्र ब्रह्मदर्शनमेव । यत एवं ततो निर्विशेषमेव परं ब्रह्म ब्रह्मविद् उपास्यमिति सिद्धौ निर्विशेषपरत्वादेव महात्मानं ब्रह्मविदमार्तादिभ्यः सविशेषपरेभ्यो विशेषयति बहुभिर्विशेषणैः-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+चतुर्विधा इति । हे अर्जुन ! अनेककोटिजन्मसुकृतपरिपाकवशादीश्वराराधनलक्षणनिष्कामकर्मानुष्ठानात्मिका शोभना कृतिः येषां ते सुकृतिनः  
+परमेश्वरं मां भजन्ते । के त इति तत्राह—जना इति । भगवद्भजनतो ऽस्माकं जन्मादि नास्तीति दृढनिश्चयवन्तो ये ते जना उच्यन्ते । ते कतिविधा इति तत्राह—चतुर्विधा इति । चतुर्णां नाम निर्दिशति— आर्त इत्यादिना । यो राजचोरव्याघ्ररोगकृत्याग्रहादिना ऽभिभवमापन्नस्तन्निवृत्तये मां भजति सो ऽयमर्त इत्युच्यते । तत्र कश्चिद्राजादिकृतार्तिमोचने मामनादृत्य क्षुद्रदेवतां भजति, न मद्भक्तः स भवति । यो मत्तत्त्वं श्रुत्याचार्यमुखेण ज्ञातुमिच्छति स जिज्ञासुरुच्यते । य इहामुत्र च स्वभोगसाधनीभूतस्रक्चन्दनादिस्वर्गादिवाञ्छया मां भजति सो ऽर्थार्थीत्युच्यते । यः सर्वप्रत्यगभेदेन ब्रह्मरूपं मां जानाति स च ज्ञानीत्युच्यते । हे भरतर्षभ ! एवं स्वकृतसुकृततारतम्यभेदेन चतुर्विधा मद्भक्ता मां भजन्तीत्यर्थः ।  
+एवंप्रकारेण त्वां भजतां मध्ये कः श्रेष्ठ इति तत्राह—
 </details>
 </details>
 
@@ -214,6 +238,11 @@ aspires for Liberation.\] who knows the reality of Visnu.
 गौणविग्रहत्वज्ञानस्य कारणमुक्तम्। अत्र तु स्वदोषादेव न मां प्रपद्यन्ते।
 न तु मत्प्रपत्तेर्मायातरणोपायत्वाभावादित्यतो महान्भेदः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of four classes are the righteous people that worship Me, O Arjuna ; the afflicted, the seeker after knowledge, the seeker after wealth and the wise man, O the foremost of the Bharata race.
+</details>
 </details>
 
 </div>
@@ -223,12 +252,29 @@ aspires for Liberation.\] who knows the reality of Visnu.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥7.16 7.19॥ चतुर्विधा इत्यादि सुदुर्लभ इत्यन्तम्। ये तु मां भजन्ते ते सुकृतिनः। ते च चत्वारः। सर्वे चैते उदाराः। यतः अन्ये कृपणबुद्धयः आर्त्तिनिवारणम् अर्थादि च तुल्यपाणिपादोदरशरीरसत्त्वेभ्योऽधिकतरं वा आत्मन्यूनेभ्यो मार्गयन्ते। ज्ञान्यपेक्षया तु ते न्यूनसत्त्वाः यतः तेषां तावत्यपि भेदोऽस्ति भगवतः इदमहमभिलष्यामि इति भेदस्य स्फुटप्रतिभासात्। ज्ञानी तु मामेवाभेदतया अवलम्बते इति +++(S omits इति)+++ ततोऽहमभिन्न एव। तस्य च अहमेव प्रियः न तु फलम्। अत एव स वासुदेव एव सर्वम् इत्येव +++(S वासुदेवः सर्वमेवम्)+++ दृढप्रतिपत्तिपवित्रीकृतहृदयः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 7.16 See Comment under 7.19
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+चतुर्विधा भजन्ते मां जनाः सुकृतिनः सदा ।  
+आर्तो जिज्ञासुरर्थार्थी ज्ञानी च भरतर्षभ ॥ १६ ॥
+
+अनुग्रहीतृतत्त्वसाम्येऽपि अनुग्रहेच्छातीव्रतादितारतम्यात्  
+चतुर्विधाः प्रस्तुतविभागेन चतुष्प्रकाराः जना मां भजन्ते  
+मद्भक्ता भवन्ति, अत एव ते सुकृतिनः । तेषां चातुर्विध्यं कथयति  
+आर्तः इत्यादिना । तत्र आर्तो मां भजते, यो मृदुतरमदनुग्रहौषधेन  
+विशीर्यमाणसंसारमोहसंनिपाततया चिरात्  
+संवेद्यतापन्नदुःखत्रयवेदनाकदर्थ्यमानमानसः,  
+तन्निवृत्तिमिच्छन्  
+सकललोकप्रसिद्धतत्तत्संज्ञाकारादिस्थूलोपायसमाश्रयणेन  
+मद्भक्तो भवति । ततः क्रमेण वर्धमानसमावेशलेशवशात्  
+जिज्ञासुः यः
 </details>
 </details>
 
@@ -330,6 +376,16 @@ first, they who suffer, next they who desire knowledge, then they who thirst aft
 and; भरतर्षभ O lord of the Bharatas.Commentary The distressed is he who is suffering from a chronic and incurable disease; he whose life is in jeopardy on account of earthake; volcanic eruption; thunder; attack by a dacoit or enemy or tiger; etc. When Draupadi and Gajendra were in great distress they worshipped the Lord. These are the instances of Aarta Bhakti.Jijnasu is the enirer. He is dissatisfied with this world. There is a void in his life. He always feels that sensual pleasure is not the highest form of happiness and there is yet pure eternal bliss unmixed with grief and pain; which is to be found within. Janaka and Uddhava were devotees of this type.Seeker of wealth is he who craves for money;
 wife; children; position; name and fame. Sugriva; Vibhishana; Upamanyu and Dhruva were all devotees of this type.The wise are the men of knowledge who have attained to Selfillumination. Sukadeva was a JnaniBhakta.Kamsa; Sishupala and Ravana thought of the Lord constantly on account of fear and hatred (VairaBhakti). Hence they are also regarded as devotees.Be devoted to God; whatever be your motive.
 Devotion will purify the motive in due course.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Four kinds of people who have done virtuous deeds worship Me, O Arjuna—the distressed person, the aspirant after knowledge, the seeker of wealth and the man of knowledge, O best of Bharatas.
+</details>
+
+<details><summary>Telang</summary>
+
+But, O Arguna! doers of good (acts) of four classes worship me: one who is distressed, one who is seeking after knowledge, one who wants wealth, and one, O chief of the descendants of Bharata! who is possessed of knowledge.
 </details>
 </details>
 

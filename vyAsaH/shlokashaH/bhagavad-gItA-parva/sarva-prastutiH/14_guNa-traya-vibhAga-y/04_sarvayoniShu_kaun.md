@@ -41,6 +41,11 @@ title = "04 सर्वयोनिषु कौन्तेय"
 
 14.4 In all wombs such as those of gods, Gandharvas, Yaksas, Raksasas, men, animals, beasts, birds, serpents etc., whatever forms are generated, the brahman (Prakrti) is the 'great womb' or cause. Beginning from Mahat and ending with the five elements, Prakrti, with the mass of conscient selves imbedded by Me in it, is the cause. I am the sowing father. The meaning is that I am the imbedder of the multiplex of conscient selves according to each one's Karma. Now, He teaches the cause of continuing births as divinities etc., of those born in this manner at the beginning of a cycle of creation. It is due to the conjunction of these beings with Prakrti, in keeping with their old Karmas:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of every form, Kaunteya! that is born of every womb, the great womb of all is matter, and I am the seed-giver, the father.'
+</details>
 </details>
 
 </div>
@@ -120,11 +125,29 @@ father; bija-pradah, who desposits the seed, the agent of impregnation.
 कारणान्तराणीति युक्तमुक्तं संभवः सर्वभूतानां ततो भवतीति।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 सर्वेति। हे कौन्तेय! सर्वयोनिषु या मूर्तयः सम्भवन्ति तासां महद् ब्रह्म योनिर्भवति। अहं बीजप्रदः पिता भवामि। सर्वयोनिष्वित्यत्रत्यसर्वशब्दार्थमाह—देवेति। आदिशब्दात् पक्षिसर्पादिग्रहणम्। योनयो जातयः। मूर्छिताः प्रवृद्धा अङ्गानि करचरणादीन्येवावयवा यासां ता मूर्छिताङ्गावयवाः। स्थावरजङ्गमात्मका देहा मूर्तय इति यावत्। सर्वावस्थं सर्वकार्यावस्थम् , अत एव महद् ब्रह्म प्रकृतिः। बीजं गर्भं क्षेत्रज्ञलक्षणं प्रदत्त इति बीजप्रदः, गर्भाधातेत्यर्थः। पितेति। यः प्राकृतः पिता स्त्रीयोनौ गर्भाधातृत्वेन प्रसिद्धः, स न गर्भाधाता, किन्तु रेतोनिधातैव। स्त्रीयोन्याकारेणावस्थितायां प्रकृतौ बीजलक्षणगर्भाधाता तु परमेश्वर एव। यद्वा नार्याः गर्भाधाता पुरुषः, पुरुषस्य गर्भाधाता तु परमेश्वरः। न हि केवलरेतोनिधानमात्रेण नार्याः गर्भो जायते। तस्मात् परमेश्वरः रेतोरूपेणावस्थितायां प्रकृतौ क्षेत्रज्ञलक्षणं बीजं निदधाति, तेन पुरुषस्तावद् गर्भवान् भवति, पश्चात् स्वेन धृतं सजीवरेतोरूपं गर्भं पुरुषः स्त्रीयोनौ निक्षिपति। सा च तेन गर्भवती भवति। एवं स्थिते गर्भाधाता परमेश्वर एव जायमानस्य पिता। अन्यः पिता त्वौपचारिक एवेति कृत्वा अहं बीजप्रदः पितेत्युक्तं भगवता। एतेन पुत्रोत्पत्तिं प्रति प्रकृतपितरौ नैव प्रधानकारणमिति सिद्धम्। अयं चेश्वरः कर्मसापेक्षः सन्नेव गर्भं दधातीति न वैषम्यादिदोषप्रसक्तिरीश्वरस्य।  
 
 ननु यद्येवं परमेश्वर एव सर्वत्र गर्भाधाता, तर्हि हिरण्यगर्भस्य स्रष्टृत्वाभ्युपगमो व्यर्थ इति चेन्न। हिरण्यगर्भाख्यजीव- स्वरूपावस्थितपरमेश्वरसङ्कल्पायत्तः क्षेत्रक्षेत्रज्ञसंयोग इत्यभ्युपगमात्। यद्वा राजचोदितभटकृतशत्रुविजये यथा राजकृतत्वव्यपदेशः, तथा परमेश्वरचोदितहिरण्यगर्भकृतभूतसृष्टौ परमेश्वरकृतत्वव्यपदेशः। अथवा भूतसृष्टौ परमेश्वर एव मुख्यं कारणम् , हिरण्यगर्भस्तु द्वारकारणमिति॥४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whatever forms are produced, O son of Kuntî, in any wombs whatsoever, the Great Brahman is their womb, I the seed-giving Father.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सर्वयोनिष्विति । सर्वयोनिषु देवमनुष्यतिर्यगादियोनिषु या मूर्तयः प्राणिदेहाः संभवन्ति समुत्पद्यन्ते तासां मूर्तीनां प्राणिनामित्येतत् महदुक्तलक्षणं ब्रह्म प्रकृतिर्योनिर्जननी भवति । बीजप्रदो गर्भप्रदाताहमीश्वरः पिता भवामीत्यर्थः । एतेन मातुः प्रकृतेः पितुरीश्वरस्य च मम प्रसादादेव मोक्ष इति सूचितम् । ऽज्ञानप्रसादेन विशुद्धसत्त्वःऽ इति, ऽतं ह देवमात्मबुद्धिप्रकाशम्ऽ इति च श्रुतेः । ऽबुद्धिप्रसादाच्च शिवप्रसादाद्गुरुप्रसादात्पुरुषस्य मुक्तिःऽ इति स्मृतेश्च ।  
+प्रकृतेस्तद्गुणानां च स्वानुग्रहबलेनैव कार्यक्षमत्वं प्रतिपाद्य गुणविभागपूर्वकं गुणानां बन्धकत्वमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सर्वेति । हे कौन्तेय ! देवमनुष्यपश्वादिषु सर्वयोनिषु देहविशेषा या मूर्तयः संभवन्ति तासां मूर्तीनां सर्वावस्थत्वेन महत् ब्रह्म प्रकृतिर्योनिः कारणं सर्वमूर्तगर्भधारणात् अहमीश्वरो बीजप्रदः पिता गर्भाधानकर्तृत्वात् , परमेश्वरादेव क्षेत्रक्षेत्रज्ञसंयोगतः सर्वोत्पत्तिदर्शनात् । स एव स्वाविद्यया संसरतीत्यर्थादुक्तं भवतीति भावः ।  
+एवमीश्वराधीनक्षेत्रक्षेत्रज्ञसंयोगतो भूतोत्पत्तिं निरूप्येदानीं प्रकृतिगुणसंयोगेन पुरुषस्य संसारित्वं साधयति—सत्त्वमित्यादिभिश्चतुर्दशभिः —
 </details>
 </details>
 
@@ -142,6 +165,11 @@ father; bija-pradah, who desposits the seed, the agent of impregnation.
 
 ॥14.4॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+To (all) those bodies which, O Kaunteya, are born of all classes of beings, Mahat-Brahma is the womb, and I am the father that lays the germ.
+</details>
 </details>
 
 </div>
@@ -157,6 +185,31 @@ father; bija-pradah, who desposits the seed, the agent of impregnation.
 <details><summary>शङ्करनारायणः</summary>
 
 14.4 Sarvayonisu etc. In all the wombs (whatever gives birth to anything), the expansive Energy of the Bhagavat exists as the prime cause; and hence It is the Mother having the innate nature of giving birth to the entire world process. But I am the Father, the Energetic, the Inexplicable.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सर्वयोनिषु कौन्तेय मूर्तयः संभवन्ति याः ।  
+तासां ब्रह्म महद्योनिरहं बीजप्रदः पिता ॥ ४ ॥
+
+सर्वयोनिषु समस्तेषु भावाभिव्यक्त्यधिकरणभूतेषु क्षेत्रेषु  
+स्त्र्याद्याश्रितेषु या मूर्तयो  
+जरायुजत्वादिचतुरुत्पत्तिप्रकारैश्चतुर्विधसंस्थानभेदेन आकृतयो  
+भूतानां संभवन्ति उत्पद्यन्ते, तासां सर्वासां  
+यथाप्रतिपादितस्वरूपं महद्ब्रह्म इदन्तासामान्यलक्षणं  
+प्रकृत्यात्मकं योनिः मुख्यमभिव्यक्त्यधिकरणं, तस्यां च योनौ  
+संविल्लक्षणस्य बीजस्य स्ववीर्यस्य प्रदानात् अहं पिता । यथा  
+कश्चिद्ब्राह्मणादिः पुरुषो भार्यात्वेन परिगृहीते वनिताक्षेत्रे  
+सन्तानोत्पादनाय वीर्यमवसृजन् गर्भमाधत्ते, नच  
+रूपान्तरमासादयति, एवमहं स्वरूपादप्रच्युत एव यथोक्ते महति  
+ब्रह्मणि जगद्भावहेतुं संविल्लक्षणं बीजमवसृजामि, इति ।  
+स्वरूपाप्रच्युतिमात्रे पितृत्वेन आत्मनोऽधिकरणमात्रत्वेन योनित्वेन  
+स्थूलस्य ब्रह्मणो रूपणं नानाभावहेतुत्वे बीजत्वेन चिदंशस्य  
+निरूपणमिति । यथाहि अधिकरणभूतां योनिमन्तरेण  
+सन्तानाभिव्यक्त्यभावः पुरुषवीर्यस्य,  
+एवमिदन्तापरामर्शमात्रस्वरूपस्थूलब्रह्मात्मकप्रकृतिमन्तरेण  
+सिसृक्षोः परमेश्वरस्य  
+जगद्भावक्रीडनकोद्भवाभावश्चिल्लक्षणस्य वीर्यस्येत्यर्थः ॥ ४ ॥
 </details>
 </details>
 
@@ -237,6 +290,16 @@ Brahma; महत् great; योनिः womb; अहम् I; बीजप�
 father.Commentary I am the father The Primordial Nature is the mother.
 The whole manifested world is the child Nature has produced in its association with me. Therefore I am called the father of this world.Wombs Such as the gods; the manes; men; cattle; beasts; birds;
 etc.Forms Bodies consisting of parts; limbs; organs; etc.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever forms, O son of Kunti, are born in different wombs, of them the great Nature is the womb, and I am the seed-giving father.
+</details>
+
+<details><summary>Telang</summary>
+
+Of the bodies, O son of Kuntî! which are born from all wombs, the (main) womb is the great Brahman, and I (am) the father, the giver of the seed.
 </details>
 </details>
 

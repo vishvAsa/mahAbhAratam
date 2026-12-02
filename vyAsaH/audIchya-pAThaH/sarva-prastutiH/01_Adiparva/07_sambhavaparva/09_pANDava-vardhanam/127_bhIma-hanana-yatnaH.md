@@ -45,6 +45,13 @@ title_full = "127 पाण्डवों तथा धृतराष्ट्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'Meanwhile the Kauravas and the Pandavas, after having thus sported there, set out, without Bhima, for Hastinapura, some on horses, some on elephants, while others preferred cars and other conveyances. And on their way they said to one another, 'Perhaps, Bhima hath gone before us.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुन्ती च राजा च भीष्मश्च सह बन्धुभिः।  
@@ -69,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the wicked Duryodhana was glad at heart to miss Bhima, and entered the city with his brothers in joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +162,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The virtuous Yudhishthira, himself unacquainted with vice and wickedness, regarded others to be as honest as himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिक्रान्तसुखाः कालाः पर्युपस्थितदारुणाः ।  
@@ -220,6 +237,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The eldest son of Pritha, filled with fraternal love, going unto his mother, said, after making obeisance to her, 'O mother, hath Bhima come? O good mother, I don't find him here. Where may he have gone? We long sought for him everywhere in the gardens and the beautiful woods; but found him nowhere. At length, we thought that the heroic Bhima preceded us all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा द्राक्षीस्त्वं कुलस्यास्य घोरं संक्षयमात्मनः।  
@@ -239,6 +261,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O illustrious dame, we came hither in great anxiety. Arrived here, where hath he gone?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +313,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Have you sent him anywhere? O tell me, I am full of doubts respecting the mighty Bhima. He had been asleep and hath not come. I conclude he is no more.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्ता त्वम्बिकया भीष्ममामन्त्र्य सुव्रता।  
@@ -331,6 +363,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing these words of the highly intelligent Yudhishthira, Kunti shrieked, in alarm, and said, 'Dear son, I have not seen Bhima. He did not come to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाप्तवन्तो वेदोक्तान् संस्कारान् पाण्डवास्तदा।  
@@ -351,6 +388,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O, return in haste, and with your brothers search for him.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्तराष्ट्रैश्च सहिताः क्रीडन्तो मुदिताः सुखम्।  
@@ -370,6 +412,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Having said this in affliction to her eldest son, she summoned Vidura, and said, 'O illustrious Kshattri, Bhimasena is missing!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +471,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 कचेषु च निगृह्यैनान्विनिहत्य बलाद्बली।  
 चकर्ष क्रोशतो भूमौ घृष्टजानुशिरोंसकान्॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हर्षाद्धृद्येतान् क्रीडमानान् गृह्य काकनिलीयने । शिरस्सु च निगृह्यैतान् योधयामास पाण्डव इत्यत्र पाण्डवो भीमः काकनिलीयने शिखायां, ‘शिखा काकनिलीयनम्’ इति निघण्टुः । गृह्य निगृह्य, तत्पाते सति शिरस्सु च निगृह्य क्रीडमानान् एतान् दुर्योधनादीन् योधयामासेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -433,6 +485,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Where has he gone?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -480,6 +537,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The other brothers have all come back from the gardens, only Bhima of mighty arms does not come home!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहारवेगाभिहता द्रुमा व्याघूर्णितास्ततः ।  
@@ -514,6 +576,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 योग्यासु शिक्षाभ्यासेषु उत्तरम् उत्कर्षम् ॥२३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुमारा उत्तरं चक्रुः स्पर्धमाना वृकोदरम् इत्यत्र उत्तरं प्रत्युत्तरमात्रं चक्रुः; न तु प्रतिक्रियामित्यर्थः ।
 </details>
 </details>
 
@@ -644,6 +711,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duryodhana likes him not. The Kaurava is crooked and malicious and low-minded and imprudent. He coveteth the throne openly. I am afraid he may have in a fit of anger slain my darling. This afflicts me sorely, indeed, it burns my heart.'
+
+"Vidura replied, 'Blessed dame, say not so! Protect thy other sons with care. If the wicked Duryodhana be accused, he may slay thy remaining sons. The great sage hath said that all thy sons will be long-lived.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु सुप्तं पुरोद्याने गङ्गायां प्रक्षिपामहे।  
@@ -693,6 +767,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, Bhima will surely return and gladden thy heart.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वकामैः सुपूर्णानि पताकोच्छ्रायवन्ति च।  
@@ -712,6 +791,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The wise Vidura, having said this unto Kunti, returned to his abode, while Kunti, in great anxiety, continued to stay at home with her children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +863,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Meanwhile, Bhimasena awoke from that slumber on the eighth day, and felt strong beyond measure in consequence of the nectar he had taken having been all digested.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यवेदयंस्तत् पुरुषा धार्तराष्ट्राय वै तदा।  
@@ -822,6 +911,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing him awake, the Nagas began to console and cheer him, saying, 'O thou of mighty arms, the strength-giving liquor thou hast drunk will give thee the might of ten thousand elephants! No one now will be able to vanquish thee in fight. O bull of Kuru's race, do thou bath in this holy and auspicious water and return home. Thy brothers are disconsolate because of thee.'
+
+"Then Bhima purified himself with a bath in those waters, and decked in white robes and flowery garlands of the same hue, ate of the paramanna (rice and sugar pudding) offered to him by the Nagas. Then that oppressor of all foes, decked in celestial ornaments, received the adorations and blessings of the snakes, and saluting them in return, rose from the nether region. Bearing up the lotus-eyed Pandava from under the waters, the Nagas placed him in the selfsame gardens wherein he had been sporting, and vanished in his very sight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1033,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The mighty Bhimasena, arrived on the surface of the earth, ran with speed to his mother. And bowing down unto her and his eldest brother, and smelling the heads of his younger brothers, that oppressor of all foes was himself embraced by his mother and every one of those bulls among men. Affectionate unto one another, they all repeatedly exclaimed, 'What is our joy today, O what joy!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोद्यानवरे तस्मिंस्तथा क्रीडागताश्च ते।  
@@ -975,6 +1076,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Then Bhima, endued with great strength and prowess, related to his brothers everything about the villainy of Duryodhana, and the lucky and unlucky incidents that had befallen him in the world of the Serpents. Thereupon Yudhishthira said, 'Do thou observe silence on this. Do not speak of this to any one. From this day, protect ye all one another with care.' Thus cautioned by the righteous Yudhishthira, they all, with Yudhishthira himself, became very vigilant from that day. And lest negligence might occur on the part of the sons of Kunti, Vidura continually offered them sage advice.
+
+"Some time after, Duryodhana again mixed in the food of Bhima a poison that was fresh, virulent, and very deadly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1015,6 +1123,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But Yuyutsu (Dhritarashtra's son by a Vaisya wife), moved by his friendship for the Pandavas, informed them of this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते सहिताः सर्वे जलक्रीडामकुर्वत।  
@@ -1036,6 +1149,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vrikodara, however, swallowed it without any hesitation, and digested it completely.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1090,6 +1208,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, though virulent the poison produced no effects on Bhima.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीतं वातं समासाद्य श्रान्तो मदविमोहितः।  
@@ -1115,6 +1238,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"When that terrible poison intended for the destruction of Bhima failed of its effect, Duryodhana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1299,6 +1427,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Karna and Sakuni, without giving up their wicked design had recourse to numerous other contrivances for accomplishing the death of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निश्चेष्टोऽस्माननुप्राप्तः स च दष्टोऽन्वबुध्यत।  
@@ -1330,6 +1463,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And though every one of these contrivances was fully known to the Pandavas, yet in accordance with the advice of Vidura they suppressed their indignation.
+
+"Meanwhile, the king (Dhritarashtra), beholding the Kuru princes passing their time in idleness and growing naughty, appointed Gautama as their preceptor and sent them unto him for instruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1394,6 +1534,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Born among a clump of heath, Gautama was well-skilled in the Vedas and it was under him (also called Kripa) that the Kuru princes began to learn the use of arms.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

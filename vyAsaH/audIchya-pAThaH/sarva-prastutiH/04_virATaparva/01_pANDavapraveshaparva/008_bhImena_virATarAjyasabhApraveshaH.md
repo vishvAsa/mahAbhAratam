@@ -37,6 +37,11 @@ title_full = "008 भीमसेनका राजा विराटकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Then another endued with the dreadful strength and blazing in beauty, approached king Virata, with the playful gait of the lion. And holding in hand a cooking ladle and a spoon, as also an unsheathed sword of sable hue and without a spot on the blade, he came in the guise of a cook illumining all around him by his splendour like the sun discovering the whole world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापरो भीमबलः श्रियाज्वल-  
@@ -61,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 खजां मन्थनदण्डमङ्गारावक्षेपणं वा हस्ताकारं पिष्टविकारप्रमथनार्थं वा दण्डम् ‘खजा मन्थप्रहस्तयोः’ इति विश्वः। दर्वीं शाकादिपरिवेषणार्थामसिं मांसाद्यवकर्तनार्थं खड्गं कालाङ्गं कृष्णायसमयं तीक्ष्णमित्यर्थः । अकोशं पिधानहीनम् ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+खजं च दर्वी च करेण धारयन् इत्यत्र खजं अन्नरसनिष्क्रमगाय खमवकाशं दातुं जातमिति व्युत्पत्त्या खजपदेन शमी कथ्यते । ऽयसमुचलुऽ इत्यपभ्रंशभाषा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -72,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And attired in black and possessed of the strength of the king of mountains, he approached the king of the Matsyas and stood before him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +104,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 गिरिराजसारः महामेरुवत् कठिनदेहः । यद्वा गिरिराजसारो लोहं तेन तद्विकाररूपं पात्रजातं लक्ष्यते भक्ष्यद्रव्यपाकार्थं स्नेहपाकार्थं वा तद्वान् ॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गिरिराजसारवान् इत्यत्र गिरिराजसारवान् पर्वतराजवत्सत्त्ववान् ।
+
+तमिस्रया रात्रिमिवावभासयन् इत्यत्र तमिस्रया अन्धकारेण । भीमदर्शने सति भयेन सभास्थितानां निमीलितचक्षुस्त्वात् तमिस्रया रात्रिमिवेत्युक्तम् । यद्वा तमि अन्धकारं स्रावयति गमयतीति तमिस्रा चन्द्रज्योत्स्ना । सहस्रनेत्रावरजान्तकोपमः सहस्रनेत्रस्य इन्द्रस्य अवरजः अनन्तरदिक्पालः अन्तकः यमः ।
 </details>
 </details>
 
@@ -132,6 +154,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding that king-like person before him, Virata addressed his assembled subjects saying, 'Who is that youth, that bull among men, with shoulders broad like those of a lion, and so exceedingly beautiful? That person, never seen before, is like the sun. Revolving the matter in my mind, I cannot ascertain who he is, nor can I with even serious thoughts guess the intention of that bull among men (in coming here).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदृष्टपूर्वः पुरुषो रविर्यथा  
@@ -149,6 +176,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 तत्त्वतः तत्त्वं न यामि न प्राप्नोमि ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भृशातुरोष्णं परिनिश्वसन् इत्यत्र भृशातुरं च उष्णं च यथा भवति तथा भृशातुरोष्णम् ।
+
+त्वां जीवितुं शत्रुदमेत्यत्र त्वामाश्रित्य जीवितुम् ।
+
+रागप्रकारांश्च बहून् फलाश्रयान् इत्यत्र रागं स्नेहं प्रकर्षेण कुर्वन्तीति रागप्रकाराः तान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -160,6 +196,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him, it seems to me that he is either the king of the Gandharvas, or Purandara himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +214,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘इसे देखकर ही मैं सोचने लगा हूँ कि यह गन्धर्वराज हैं या देवराज इन्द्र? मेरी दृष्टिके सामने खड़ा हुआ यह युवक कौन है, इसका पता लगाओ और यह जो कुछ पाना चाहता हो, वह सब इसे मिल जाना चाहिये; इसमें विलम्ब नहीं होना चाहिये’॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनीककर्णाग्रधर इत्यत्र अनीकस्य कर्णाग्रधरः कर्णधारः सेनानायक इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -184,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do ye ascertain who it is that standeth before my eyes. Let him have quickly what he seeks.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +264,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus commanded by king Virata, his swift-footed messengers went up to the son of Kunti and informed that younger brother of Yudhishthira of everything the king had said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +303,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the high-souled son of Pandu, approaching Virata, addressed him in words that were not unsuited to his object, saying, 'O foremost of kings, I am a cook, Vallava by name. I am skilled in dressing dishes. Do thou employ me in the kitchen!'"
+
+Virata said, "I do not believe, O Vallava, that cooking is thy office.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +347,15 @@ _विराट बोले—_ बल्लव! तुम रसोइये 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou resemblest the deity of a thousand eyes; and in grace and beauty and prowess, thou shinest among these all as a king!"
+
+Bhima replied, "O king of kings, I am thy cook and servant in the first place. It is not curries only of which I have knowledge, O monarch, although king Yudhishthira always used in days gone by to taste my dishes. O lord of earth, I am also a wrestler. Nor is there one that is equal to me in strength. And engaging in fight with lions and elephants, I shall, O sinless one, always contribute to thy entertainment."
+
+Virata said, "I will even grant thee boons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरेन्द्र सूदः परिचारकोऽस्मि ते  
@@ -320,6 +392,11 @@ _भीमसेनने कहा—_ महाराज! मैं रसो�
 
 इसके सिवा शारीरिक बलमें भी मेरी समता करनेवाला दूसरा कोई नहीं है। भूपाल! मैं सदा कुश्ती लड़नेवाला पहलवान हूँ; हाथियों और सिंहोंसे भी भिड़ जाता हूँ। अनघ! मैं सदा आपको प्रिय लगनेवाला कार्य करूँगा॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+राज्ञा नियुक्त इत्यत्र राज्ञा धर्मराजेन ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +411,11 @@ _भीमसेनने कहा—_ महाराज! मैं रसो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou wilt do what thou wishest, as thou describest thyself skilled in it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +454,11 @@ _विराट बोले—_ बल्लव! मैं प्रसन्�
 
 तव कर्म न चैव समं मन्ये । इतरकर्मणेति शेषः । अतिमानुषं कर्म वदसीत्यर्थः ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एवं हि मन्ये तव कर्म तत् इत्यत्र तव कर्म तत् उपरि वक्ष्यमाणम् । ॥ इति अष्टमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -383,6 +470,11 @@ _विराट बोले—_ बल्लव! मैं प्रसन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not, however, think, that this office is worthy of thee, for thou deservest this (entire) earth girt round by the sea. But do as thou likest. Be thou the superintendent of my kitchen, and thou art placed at the head of those who have been appointed there before by me."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +510,11 @@ _विराट बोले—_ बल्लव! मैं प्रसन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Thus appointed in the kitchen, Bhima soon became the favourite of king Virata. And, O king, he continued to live there unrecognised by the other servants of Virata as also by other people!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

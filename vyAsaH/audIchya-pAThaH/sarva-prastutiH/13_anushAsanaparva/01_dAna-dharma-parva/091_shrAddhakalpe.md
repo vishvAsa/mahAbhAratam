@@ -31,6 +31,11 @@ title_full = "091 शोकातुर निमिका पुत्रके
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'By whom was the Sraddha first conceived and at what time? What also is its essence? During the time when the world was peopled by only the descendants of Bhrigu and Angiras; who was the muni that established the Sraddha?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन संकल्पितं श्राद्धं कस्मिन्‌ काले किमात्मकम्।  
@@ -65,6 +70,13 @@ _युधिष्ठिरने पूछा—_ पितामह! श्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What acts should not be done at Sraddha? What are those Sraddhas in which fruits and roots are to be offered? What species' also of paddy should be avoided in Sraddhas? Do thou tell me all this, O grandsire!'
+
+"Bhishma said, 'Listen to me, O ruler of men, as I tell thee how the Sraddha was introduced, the time of such introduction, the essences of the rite, and the Muni who conceived it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा श्राद्धं सम्प्रवृत्तं यस्मिन् काले यदात्मकम्।  
@@ -91,6 +103,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From the Self-born Brahman sprang Atri, O thou of Kuru's race. In Atri's race was born a Muni of the name of Dattatreya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वायम्भुवोऽत्रिः कौरव्य परमर्षिः प्रतापवान्।  
@@ -110,6 +127,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dattatreya got a son of the name of Nimi possessed of wealth of asceticism. Nimi got a son named Srimat who was endued with great beauty of person. Upon the expiration of a full thousand years, Srimat, having undergone the severest austerities, succumbed to the influence of Time and departed from this world. His sire Nimi, having performed the Purificatory rites according to the ritual laid down in the ordinance, became filled with great grief, thinking continually of the loss of his son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +173,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thinking of that cause of sorrow the high-souled Nimi collected together various agreeable objects (of food and drink) on the fourteenth day of the moon. The next morning he rose from bed. Pained his heart was with grief, as he rose from sleep that day--he succeeded in withdrawing it from the one object upon which it had been working.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमिस्तु कृत्वा शौचानि विधिदृष्टेन कर्मणा।  
@@ -170,6 +197,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His understanding succeeded in busying itself with other matters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +223,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With concentrated attention he then conceived the idea of a Sraddha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +286,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All those articles of his own food, consisting of fruits and roots, and all those kinds of staple grains that were agreeable to him, were carefully thought of by that sage possessed of wealth of penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमावास्यां महाप्राज्ञो विप्रानानाय्य पूजितान्।  
@@ -275,6 +317,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the day of the New moon he invited a number of adorable Brahmanas (to his asylum).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्त विप्रांस्ततो भोज्ये युगपत् समुपानयत्।  
@@ -296,6 +343,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of great wisdom, Nimi caused them to be seated on seats (of Kusa grass) and honoured them by going around their persons. Approaching seven such Brahmanas whom he had brought to his abode together, the puissant Nimi gave unto them food consisting of Syamaka rice, unmixed with salt. Towards the feet of those Brahmanas engaged in eating the food that was served unto them a number of Kusa blades was spread out on the seats they occupied, with the top ends of the blades directed towards the south. With a pure body and mind and with concentrated attention, Nimi, having placed those blades of sacred grass in the way indicated, offered cakes of rice unto his dead son, uttering his name and family. Having done this, that foremost of Munis became filled with regret at the idea of having achieved an act that had not (to his knowledge) been laid down in any of the scriptures. Indeed, filled with regret he began to think of what he had done. 'Never done before by the Munis, alas, what have I done! How shall I (for having done an act that has not been ordained) avoid being cursed by the Brahmanas (as an introducer of strange rites)?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +371,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then thought of the original progenitor of his race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् कृत्वा स मुनिश्रेष्ठो धर्मसंकरमात्मनः।  
@@ -338,6 +395,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As soon as he was thought of, Atri endued with wealth of penances came there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +426,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him exceedingly afflicted with grief on account of the death of his son, the immortal Atri comforted him with agreeable counsels.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +471,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He said unto him, 'O Mini, this rite that thou hast conceived, is a sacrifice in honour of the Pitris.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +561,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let no fear be thine, O thou that art possessed of the wealth of asceticism! The Grandsire Brahman himself, in days of old, laid it down!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तोतव्या चेह पृथिवी निवापस्येह धारिणी।  
@@ -529,6 +606,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This rite that thou hast conceived has been ordained by the Self-born himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवास्तु पितरो नाम निर्मिता ये स्वयम्भुवा।  
@@ -548,6 +630,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who else than the Self-born could ordain this ritual in Sraddhas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +695,13 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall presently tell thee, O son, the excellent ordinance laid down in respect of Sraddhas. Ordained by the Self-born himself, O son, do thou follow it. Listen to me first! Having first performed the Karana on the sacred fire with the aid of Mantras, O thou that art possessed of wealth of penances, one should always pour libations next unto the deity of fire, and Soma, and Varuna. Unto the Viswedevas also, who are always the companions of the Pitris, the Self-born then ordained a portion of the offerings. The Earth also, as the goddess that sustains the offerings made at Sraddhas, should then be praised under the names of Vaishnavi, Kasyapi, and the inexhaustible. When water is being fetched for the Sraddha, the deity Varuna of great puissance should be praised. After this, both Agni and Soma should be invoked with reverence and gratified (with libations), O sinless one. Those deities that are called by the name of Pitris were created by the Self-born.
+
+Others also, highly blessed, viz., the Ushnapsa, were created by him. For all these shares have been ordained of the offerings made at Sraddhas. By adoring all these deities at Sraddhas, the ancestors of the persons performing them become freed from all sins. The Pitris referred to above as those created by the Self-born number seven. The Viswedevas having Agni for their mouth (for it is through Agni that they feed), have been mentioned before. I shall now mention the names of those high-souled deities who deserve shares of the offerings made at Sraddhas. Those names at Vala, Dhriti, Vipapa, Punyakrit, Pavana, Parshni, Kshemak, Divysanu, Vivaswat, Viryavat, Hrimat, Kirtimat, Krita, Jitatman, Munivirya, Diptaroman, Bhayankara, Anukarman, Pratia, Pradatri, Ansumat, Sailabha, Parama krodhi, Dhiroshni, Bhupati, Sraja, Vajrin, and Vari,--these are the eternal Viswedevas. There are others also whose names are Vidyutvarchas, Somavarchas, and Suryasri. Others also are numbered amongst them, viz., Somapa, Suryasavitra, Dattatman, Pundariyaka, Ushninabha, Nabhoda, Viswayu, Dipti, Chamuhara, Suresa, Vyomari, Sankara Bhava, Isa, Kartri, Kriti, Daksha, Bhuvana, Divya, Karmakrit, Ganita Panchavirya, Aditya, Rasmimat, Saptakrit, Somavachas, Viswakrit, Kavi, Anugoptri, Sugoptri, Naptri, and Iswara:--these highly blessed ones are numbered as the Viswedevas. They are eternal and conversant with all that occurs in Time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलं धृतिर्विपाप्मा च पुण्यकृत् पावनस्तथा।  
@@ -667,6 +761,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The species of paddy which should not be offered at Sraddhas are those called Kodrava, and Pulka. Assafoetida also, among articles used in cooking, should not be offered, as also onions and garlic, the produce of the Moringa pterygosperma, Bauhinia Variegata, the meat of animals slain with envenomed shafts all varieties of Sucuribita Pepo, Sucuribita lagenaria, and black salt. The other articles that should not be offered at Sraddhas are the flesh of the domesticated hog, the meat of all animals not slaughtered at sacrifices, Nigella sativa, salt of the variety called Vid, the potherb that is called Sitapaki, all sprouts (like those of the bamboo), and also the Trapa bispinosa. All kinds of salt should be excluded from the offerings made at Sraddhas, and also the fruits of the Eugenia Jamblana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्राद्धेयानि धान्यानि कोद्रवाः पुलकास्तथा।  
@@ -708,6 +807,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All articles, again, upon which any one has spat or upon which tears have fallen should not be offered at Sraddhas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्जयेल्लवणं सर्वं तथा जम्बूफलानि च।  
@@ -727,6 +831,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Among offerings made to the Pitris or with the Havya and Kavya offered to the deities, the potherb called Sudarsana (Menispermum tomentosum, Rox) should not be included. Havi mixed with this is not acceptable to Pitris.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -755,6 +864,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From the place where the Sraddha is being performed, the Chandala and the Swapacha should be excluded, as also all who wear clothes steeped in yellow, and persons affected with leprosy, or one who has been excasted (for transgressions), or one who is guilty of Brahmanicide, or a Brahmana of mixed descent or one who is the relative of an excasted man.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -785,6 +899,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These all should be excluded by persons possessed of wisdom from the place where a Sraddha is being performed,' Having said these words in days of old unto the Rishi Nimi of his own race, the illustrious Atri possessed of wealth of penances then went back to the Grandsire's assembly in Heaven.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -31,6 +31,11 @@ title_full = "332 शुकदेवजीकी ऊर्ध्वगतिक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Narada said, When the vicissitudes of happiness and sorrow appear or disappear, the transitions are incapable of being prevented by either wisdom or policy or exertion. Without allowing oneself to fall away from one's true nature, one should strive one's best for protecting one's own Self. He who betakes himself to such care and exertion, has never to languish. Regarding Self as something dear, one should always seek to rescue oneself from decrepitude, death, and disease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गिरिशृङ्गं समारुह्य सुतो व्यासस्य भारत।  
@@ -54,6 +59,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Mental and physical diseases afflict the body, like keen-pointed shafts shot from the bow by a strong bowman. The body of a person that is tortured by thirst, that is agitated by agony, that is perfectly helpless, and that is desirous of prolonging his life, is dragged towards destruction. Days and nights are ceaselessly running bearing away in their current the periods of life of all human beings. Like currents of rivers, these flow ceaselessly without ever turning back. The ceaseless succession of the lighted and the dark fortnights is wasting all mortal creatures without stopping for even a moment in this work.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +95,13 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rising and setting day after day, the Sun, who is himself undecaying, is continually cooking the joys and sorrows of all men. The nights are ceaselessly going away, taking with them the good and bad incidents that befall man, that depend on destiny, and that are unexpected by him.
+
+If the fruits of man's acts were not dependent on other circumstances, then one would obtain whatever object one would desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ददर्श तदाऽऽत्मानं सर्वसंगविनिःसृतम्।  
@@ -104,6 +121,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even men of restrained senses, of cleverness, and of intelligence, if destitute of acts, never succeed in earning any fruits. Others, though destitute of intelligence and unendued with accomplishments of any kind, and who are really the lowest of men, are seen, even when they do not long after success, to be crowned with the fruition of all their desires. Some one else, who is always ready to do acts of injury to all creatures, and who is engaged in deceiving all the world, is seen to wallow in happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +152,13 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some one that sits idly, obtains great prosperity; while another, by exerting earnestly, is seen to miss desirable fruits almost within his reach. Do thou ascribe it as one of the faults of man! The vital seed, originating in one's nature from sight of one person, goes to another person. When imparted to the womb, it sometimes produces an embryo and sometimes fails. When sexual congress fails, it resembles a mango tree that puts forth a great many flowers without, however, producing a single fruit. As regards some men who are desirous of having offspring and who, for the fruition of their object, strive heartily (by worshipping diverse deities), they fail to procreate an embryo in the womb.
+
+Some person again, who fears the birth of an embryo as one fears a snake of virulent poison, finds a long-lived son born unto him and who seems to be his own self come back to the stages through which he has passed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +207,11 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many persons with ardent longing for offspring and cheerless on that account, after sacrificing to many deities and undergoing severe austerities, at last beget children, duly borne for ten long months (in the wombs of their spouses), that prove to be veritable wretches of their race. Others, who have been obtained through virtue of such blessed rites and observances, at once obtain wealth and grain and diverse other sources of enjoyment earned and stored by their sires. In an act of congress, when two persons of opposite sexes come into contact with one another, the embryo takes birth in the womb, like a calamity afflicting the mother. Very soon after the suspension of the vital breaths, other physical forms possess that embodied creature whose gross body has been destroyed but whose acts have all been performed with that gross body made of flesh and phlegm.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदेनाभ्यनुज्ञातः शुको द्वैपायनात्मजः ।  
@@ -208,6 +242,11 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the dissolution of the body, another body, which is as much destructible as the one that is destroyed, is kept ready for the burnt and destroyed creature (to migrate into) even as one boat goes to another for transferring to itself the passengers of the other. In consequence of an act of congress, a drop of the vital seed, that is inanimate, is cast into the womb.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुद्यन्तं द्विजश्रेष्ठं वैनतेयसमद्युतिम् ।  
@@ -227,6 +266,13 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I ask thee, through whose or what care is the embryo kept alive? That part of the body into which the food that is eaten goes and where it is digested, is the place where the embryo resides, but it is not digested there. In the womb, amid urine and faeces, one's sojourn is regulated by Nature. In the matter of residence therein or escape therefrom, the born creature is not a free agent. In fact, in these respects, he is perfectly helpless. Some embryos fall from the womb (in an undeveloped state). Some come out alive (and continue to live). While as regards some, they meet with destruction in the womb, after being quickened with life, in consequence of some other bodies being ready for them (through the nature of their acts). That man who, in an act of sexual congress, injects the vital fluid, obtains from it a son or daughter. The offspring thus obtained, when the time comes, takes part in a similar act of congress. When the allotted period of a person's life is at its close, the five primal elements of his body attain to the seventh and the ninth stages and then cease to be. The person, however, undergoes no change. Without doubt, when persons are afflicted by diseases as little animals assailed by hunters, they then lose the powers of rising up and moving about. If when men are afflicted by diseases, they wish to spend even vast wealth, physicians with their best efforts fail to alleviate their pain.
+
+Even physicians, that are well-skilled and well-up in their scriptures and well-equipt with excellent medicines, are themselves afflicted by disease like animals assailed by hunters. Even if men drink many astringents and diverse kinds of medicated ghee, they are seen to be broken by decrepitude like trees by strong elephants. When animals and birds and beasts of prey and poor men are afflicted by ailments, who treats them with medicines?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +326,11 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, these are not seen to be ill.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा विस्मिताः सर्वे गन्धर्वाप्सरसां गणाः।  
@@ -325,6 +376,11 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like larger animals assailing smaller ones, ailments are seen to afflict even terrible kings of fierce energy and invincible prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +430,11 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All men, reft of the power of even uttering cries indicate of pain, and overwhelmed by error and grief, are seen to be borne away along the fierce current into which they have been thrown.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +487,13 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Embodied creatures, even when seeking to conquer nature, are unable to conquer it with the aid of wealth, of sovereign power, or of the austerest penances. If all attempts men make were crowned with success, then men would never be subject to decrepitude, would never come upon anything disagreeable, and lastly would be crowned with fruition in respect of all their wishes. All men wish to attain to gradual superiority of position. To gratify this wish they strive to the best of their power. The result, however, does not agree with wish.
+
+Even men that are perfectly heedful, that are honest, and brave and endued with prowess, are seen to pay their adorations to men intoxicated with the pride of affluence and with even alcoholic stimulants. Some men are seen whose calamities disappear before even these are marked or noticed by them. Others there are who are seen to possess no wealth but who are free from misery of every kind. A great disparity is observable in respect of the fruits that wait upon conjunctions of acts. Some are seen to bear vehicles on their shoulders, while some are seen to ride on those vehicles. All men are desirous of affluence and prosperity. A few only have cars (and elephants and steeds) dragged (or walking) in their processions. Some there are that fail to have a single spouse when their first-wedded ones are dead; while others have hundreds of spouses to call their own. Misery and happiness are the two things that exist side by side. Men have either misery or happiness. Behold, this is a subject of wonder! Do not, however, suffer thyself to be stupefied by error at such a sight! Cast off both righteousness and sin! Cast off also truth and falsehood! Having cast off truth and falsehood, do thou then cast off that with whose aid thou shalt cast off the former! O best of Rishis, I have now told thee that which is a great misery!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य ब्रह्मर्षिपुत्रस्य विस्मयं ययतुः परम्।  
@@ -447,6 +515,11 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With the aid of such instructions, the deities (who were all human beings) succeeded in leaving the Earth for becoming the denizens of heaven!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +547,11 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Hearing these words of Narada Suka, endued with great intelligence and possessed of tranquillity of mind, reflected upon the drift of the instructions he received, but could not arrive at any certainty of conclusion. He understood that one suffers great misery in consequence of the accession of children and spouses; that one has to undergo great labour for the acquisition of science and Vedic lore. He, therefore, asked himself, saying,--What is that situation which is eternal and which is free from misery of every kind but in which there is great prosperity?--Reflecting for a moment upon the course ordained for him to run through, Suka, who was well acquainted with the beginning and the end of all duties, resolved to attain to the highest end that is fraught with the greatest felicity. He questioned himself, saying,--How shall I, tearing all attachments and becoming perfectly free, attain to that excellent end? How, indeed, shall I attain to that excellent situation whence there is no return into the ocean of diverse kinds of birth! I desire to obtain that condition of existence whence there is no return! Casting off all kinds of attachments, arrived at certainty by reflection with the aid of the mind, I shall attain to that end! I shall attain to that situation in which thy Soul will nave tranquillity, and when I shall be able to dwell for eternity without being subject to decrepitude or change. It is, however, certain that that high end cannot be attained without the aid of Yoga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उर्वश्या वचनं श्रुत्वा शुकः परमधर्मवित्।  
@@ -494,6 +572,11 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One that has attained to the state of perfect knowledge and enlightenment never receives an accession of low attachments through acts. I shall, therefore, have recourse to Yoga, and casting off this body which is my present residence, I shall transform myself into wind and enter that mass of effulgence which is represented by the sin. When Jiva enters that mass of effulgence, he no longer suffers like Shoma who, with the gods, upon the exhaustion of merit, falls down on the Earth and having once more acquired sufficient merit returns to heavens. The moon is always seen to wane and once more wax.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽन्तरिक्षं महीं चैव सशैलवनकाननाम्।  
@@ -513,6 +596,11 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing this waning and waxing that go on repeatedly, I do not wish to have a form of existence in which there are such changes. The Sun warms all the worlds by means of his fierce rays. His disc never undergoes any diminution. Remaining unchanged, he drinks energy from all things.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +624,11 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence, I desire to go into the Sun of blazing effulgence. There I shall live, invincible by all, and in my inner soul freed from all fear, having cast off this body of mine in the solar region. With the great Rishis I shall enter the unbearable energy of the Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रवीत् तास्तदा वाक्यं शुकः परमधर्मवित्।  
@@ -558,6 +651,11 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I declare unto all creatures, unto these trees, these elephants, these mountains, the Earth herself, the several points of the compass, the welkin, the deities, the Danavas, the Gandharvas, the Pisachas, the Uragas, and the Rakshasas, that I shall, verily, enter all creatures in the world. Let all the gods with the Rishis behold the prowess of my Yoga today!--Having said these words, Suka, informed Narada of world wide celebrity of his intention. Obtaining Narada's permission, Suka then proceeded to where his sire was. Arrived at his presence, the great Muni, viz., the high-souled and Island-born Krishna, Suka walked round him and addressed him the usual enquiries. Hearing of Suka's intention, the highsouled Rishi became highly pleased.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुकस्य वचनं श्रुत्वा दिशः सर्वाः सकाननाः।  
@@ -577,6 +675,21 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Addressing him, the great Rishi said,--O son, O dear son, do thou stay here to-day so that I may behold thee for some time for gratifying my eyes,--Suka, however, was indifferent to that request. Freed from affection and all doubt, he began to think only of Emancipation, and set his heart on the journey. Leaving his sire, that foremost of Rishis then proceeded to the spacious breast of Kailasa which was inhabited by crowds of ascetics crowned with success.'" [^g12_12_332_2_n1] [^g12_12_332_2_n2] [^g12_12_332_2_n3] [^g12_12_332_2_n4] [^g12_12_332_2_n5]
+
+[^g12_12_332_2_n1]: Avavandhah is low attachments, implying those that appertain to the body. In fact, the acquisition of the body itself is such an attachment. What is said here is that Jiva who has become enlightened becomes freed from the obligation of rebirth or contact with body once more.
+
+[^g12_12_332_2_n2]: The mass of effulgence constituting the Sun is nothing else than Brahma. Brahma is pure effulgence. Savitri-mandala-madhyavartir-Narayanah does not mean a deity with a physical form in the midst of the solar effulgence but incorporeal and universal Brahma. That effulgence is adored in the Gayatri.
+
+[^g12_12_332_2_n3]: The commentator takes Shomah to mean Shomagath Jivah. He does not explain the rest of the verse. The grammatical construction presents no difficulty. If, Shomah be taken in the sense in which the Commentator explains it, the meaning would be this. He who enters the solar effulgence has not to undergo any change, unlike Shomah and the deities who have to undergo changes, for they fall down upon the exhaustion of their merit and re-ascend when they once more acquire merit. Both the vernacular translators have made a mess of the verse. The fact is, there are two paths, archiradi-margah and dhumadi-margah. They who go by the former, reach Brahma and have never to return. While they who go by the latter way, enjoy felicity for some time and then come back.
+
+[^g12_12_332_2_n4]: Here, the words Sun and Moon are indicative of the two different paths mentioned in the note immediately before.
+
+[^g12_12_332_2_n5]: What Suka says here is that he would attain to universal Brahma and thus identify himself with all things.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

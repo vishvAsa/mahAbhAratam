@@ -48,6 +48,11 @@ title = "08 शरीरं यदवाप्नोति"
 
 15.8 Whatever body It acires, and from whatever body It departs, the lord of the senses, i.e., the self, goes on Its way taking with It the senses with the subtle elements, just like the wind carrying scents from place to place. Just as the wind takes away scents with subtle parts from flower-garlands, sandal, musk and the rest from their places and moves elsewhere - so does the self. What are these senses; Sri Krsna explains:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whichever body the lord (soul) enters or it quits, it takes them (the senses) and goes, like the wind the odour from its seat.'footnote{Consult Br: Sū: II-4, 4 to 6 (Aṇavaṣcha etc.,); also III-1-1: 'Tadantara etc.' Also read Lucifer: p: 128, April 1896.}
+</details>
 </details>
 
 </div>
@@ -132,11 +137,23 @@ asayat, from their receptacles-flowers etc. Which, again, are those
 स्थानाद्गन्धान्गन्धात्मकान्सूक्ष्मानंशान्गृहीत्वा यथा वायुर्याति तद्वत्।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 शरीरमिति। ईश्वरो यच्चाप्युत्क्रामति तदा प्रकृतिस्थानि मनःषष्ठानीन्द्रियाणि कर्षति। ईश्वरो यच्छरीरमवाप्नोति तदा वायु- राशयाद् गन्धानिवैतानि गृहीत्वा संयाति। ननु लिङ्गशरीरोपाधिपरिच्छिन्नस्य स्थूलशरीरादुत्क्रममाणजीवस्य कथमीश्वरत्वम्? अपरिच्छिन्नो हीश्वरः, अत आह— देहादीति। वस्तुतो निरुपाधिकत्वेनापरिच्छिन्नेश्वरोऽपि जीवोऽविद्यया सोपाधिकत्वेन परिच्छिन्नः सन् देहादिसङ्घातस्वामित्वरूपमीश्वरत्वं भजत इत्यर्थः। यद्वा कस्यायमीश्वरः क्षेत्रज्ञः? अत आह— देहादीति। क्षेत्रस्येश्वरः इत्यर्थः। न हि क्षेत्रक्षेत्रज्ञातिरिक्तं किञ्चिदपि वस्त्वस्ति, यस्यायं क्षेत्रज्ञो भवेदनीश्वरः। तस्मात् सर्वस्यापीश्वर एव जीव इति न जीवेश्वरभेदावकाशः, नापि जीवगतेश्वरत्वसङ्कोचः। कर्षतीति पूर्वेणान्वय इति शेषः। तृतीयः पादो गृहीत्वैतानि संयातीत्ययमित्यर्थः। प्राथम्येन शरीरं यदवाप्नोतीत्यनेनेत्यर्थः। प्रथम एव प्राथम्यमिति चतुर्वेदादित्वात् स्वार्थे ष्यञ्। सम्बध्यतेऽन्वितो भवति। तमेवान्वयं दर्शयति— यदा चेति। यदित्यस्य यदेत्यर्थः। लिङ्गशरीरावयवभूतानि मनःषष्ठानीन्द्रियाणि इति बोध्यम्। वस्तुतोऽपरिच्छिन्नेश्वरस्यापि जीवस्य सूक्ष्मशरीरोपाधिवशात् प्रकृतशरीरादुत्क्रमणं शरीरान्तरप्राप्तिश्च भवतीति परमार्थः। 
 
 यच्छरीरमवाप्नोति यस्माच्छरीरादुत्क्रामतीति रामानुजः। तन्मन्दम् ; यच्छरीरमवाप्नोति तच्छरीरं संयातीति वचनस्य पुन- रुक्तिदोषग्रस्तत्वात्। यच्चेत्यस्य यस्माच्चेत्यर्थकल्पनस्याप्ययुक्तत्वाच्च। न हि प्रथमान्ताद् द्वितीयान्ताद्वा पञ्चम्यन्तार्थलाभः। श्रीशङ्करमते तु यदित्यव्ययमिति न दोषः॥८॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When the Lord acquires a body, and when He leaves it, He takes these and goes, as the wind takes scents from their seats.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+शरीरमिति । देहेन्द्रियसंधातस्वामीश्वरो जीवो यद्यदा शरीरं कर्मवशादाप्नोति, यच्च यतश्च स्वाधिष्ठेयशरीरादुत्क्रामति, तदा वायुः पुष्पाशयात् तद्गतगन्धानिव मनःषष्ठान्येतानि सर्वेन्द्रियाणि गृहीत्वा आदाय संयाति लोकान्तरं शरीरान्तरं स्वीकृत्य गच्छतीत्यर्थः ।  
+कानि तानीन्द्रियाणि यदर्थं गृहीत्वा गच्छतीति तत्राह—
 </details>
 </details>
 
@@ -191,6 +208,17 @@ asayat, from their receptacles-flowers etc. Which, again, are those
 गन्धवतः पुष्पाद्यवयवानित्यर्थः। ननु श्रोत्रमित्यादिना
 विषयभोगोऽस्योच्यते; न चेश्वरस्यासावस्ति; किन्तु जीवस्यैव
 तत्कथमिदमीश्वरविषयं इत्यत आह -- **भोग** इति। पुरस्तात् सप्तमे।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+When the Lord comes into the body (of the Jiva) Jiva then impelled by Him carries the organs with (himself), and when He departs from it (taking Jiva with Him), He goes then taking these, even as the wind does, carrying the fragrant particles from their abode.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+शब्दादीन् प्रत्यथ यदा जीवमादाय यात्यतः .  
+गृहीत्वैतानि संयाति वायुर्गन्धानिवाऽशयात् .. ८ ..
 </details>
 </details>
 
@@ -294,6 +322,16 @@ also; उत्क्रामति leaves; ईश्वरः the Lord; गृ
 संयाति goes; वायुः the wind; गन्धान् the scents; इव as; आशयात् from
 (their) seats (the flowers).Commentary Here is a description of how the subtle body leaves the gross body.When the Jiva; the Lord of the aggregate of the body and the rest takes up this body he brings in with him the mind and the senses when he leavs the body at its dissolution he takes with him the senses and the mind; just as the wind carries with it the fragrance from the flowers. Wherever he goes and whatever form he assumes he again operates through these senses and the mind.Lord Jiva;
 the Lord of the aggregate of the body and the rest.The Self appears to be an agent or an enjoyer only when he possesses or assumes a body.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When the master (soul) acquires a body, he takes these (the six referred to above) from the one he leaves, even as the breeze carries odours from their seats, and attains (the new body).
+</details>
+
+<details><summary>Telang</summary>
+
+Whenever the ruler (of the bodily frame) obtains or quits a body, he goes taking these (with him) as the wind (takes) perfumes from (their) seats.
 </details>
 </details>
 

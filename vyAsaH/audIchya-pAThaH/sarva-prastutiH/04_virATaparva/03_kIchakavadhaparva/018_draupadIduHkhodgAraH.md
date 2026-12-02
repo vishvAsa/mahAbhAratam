@@ -81,6 +81,11 @@ _प्रियं प्रिये वारणखेलगामिनि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Draupadi said, 'What grief hath she not who hath Yudhishthira for her husband? Knowing all my griefs, why dost thou ask me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोच्यत्वं कुतस्तस्य यस्या भर्ता युधिष्ठिरः।  
@@ -107,6 +112,11 @@ _द्रौपदी बोली_ —जिस स्त्रीके प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 2–6)</summary>
+
+The Pratikamin dragged me to the court in the midst of an assembly of courtiers, calling me a slave. That grief, O Bharata, consumeth me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +155,11 @@ _द्रौपदी बोली_ —जिस स्त्रीके प�
 
 शत्रुओंको संताप देनेवाले महाबाहु भीम! उस समय वहाँ बैठे हुए कर्ण आदि क्षत्रियोंने, दुर्योधनने, मेरे दोनों ससुर भीष्म और बुद्धिमान् विदुरने तथा द्रोणाचार्य और कृपाचार्यने भी मुझे उस दुरवस्थामें देखा था।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रादुर्भूतक्षण इत्यत्र रात्रौ प्रादुर्भूतक्षणा लब्धावस्ररा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,6 +193,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What other princess, save Draupadi, would live having suffered such intense misery?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवस्य सुता नाम का नु जीवति मादृशी।  
@@ -188,6 +208,14 @@ _केशे गृहीत्वैव सभां नीता जीवत
 
 स्वामिन्! मुझ द्रुपदकन्याको छोड़कर दूसरी मेरी-जैसी कौन राजकुमारी होगी, जो ऐसा दुःख भोगकर जी रही हो॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दिशाङ्गजसमाकारम् इत्यत्र दिशाङ्गजो दिग्गजः तस्य समः आकारो यस्य तं भीमम् ।  
+मुनेर्धौम्यस्य शासतः इत्यत्र धौम्यस्य मुनेः शासतः सत इति योजना ।
+
+अनुनीतेषु दारेषु इत्यत्र भर्तृनुकूलतया नीतिमत्सु दारेषु अरुन्धत्यादिषु त्वमपि अनुनीता भर्तृनुकूलनीतिमती असि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -197,6 +225,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 4–11)</summary>
+
+Who else, save myself, could bear such second insult as the wicked Saindhava offered me while residing in the forest?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +251,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सैन्धवेन जयद्रथेन ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्कर्म कृतवति इत्यत्र तत् मम पादघाताख्यं कर्म कृतवति तस्मिन् कीचके ।
 </details>
 </details>
 
@@ -287,6 +325,18 @@ _केशे गृहीत्वैव सभां नीता जीवत
 
 ‘पाण्डुपुत्र! तुम्हारे जीते-जी मैं प्रतिदिन राजा विराटके लिये गोशीर्ष, पद्मकाष्ठ और हरिश्याम आदि चन्दन पीसती हूँ। फिर भी तुम्हारे संतोषके लिये मैं ऐसे बहुत-से दुःखोंको कुछ भी नहीं गिनती। मैं द्रुपदकी पुत्री और धृष्टद्युम्नकी बहिन हूँ। अग्निकुण्डसे मेरी उत्पत्ति हुई है। मैं कभी धरतीपर पैदल नहीं चलती थी (परंतु अब यहाँ यह दुर्दशा भोग रही हूँ)।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गुरुभर्तृकृतम् इत्यत्र गुरुभिः भर्तृभिः कृतं कार्यं ज्ञात्वा तदनुसारेण चरित्वा चेति योग्यपदाध्याहारः ।
+
+गोशीर्षकं पद्मकं च इत्यत्र ऽतैलपर्णिकगोशीर्षे हरिचन्दनमस्त्रियाम्ऽ इत्यभिधानात् गोशीर्षकं चन्दनं पद्मकं पद्मवद्रागोपेतं हरिं हरिद्वर्णं पिङ्गे पेषणं कुर्वे ।  
+आवृतदर्शनः आवृतं दर्शनं ज्ञानं यस्य सः मिथ्याज्ञानीत्यर्थः ।
+
+गणयामि कृते न त इत्यत्र ते कृते बहूनि दुःखानि न गणयामि तानि श्रुत्वा तव क्लेशो भविष्यतीति न गणयामीति भावः ।
+
+कुरु मे क्षणम् इत्यत्र क्षणम् अवसरम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -296,6 +346,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 5–6)</summary>
+
+Who else of my position, save myself, could live, having been kicked by Kichaka in the very sight of the wicked king of the Matsyas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +388,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 
 भरतकुलभूषण कुन्तीनन्दन! ऐसे बहुत-से क्लेशोंद्वारा मैं निरन्तर पीड़ित रहती हूँ; क्या तुम यह नहीं जानते? फिर मेरे जीनेका ही क्या प्रयोजन है?॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वरूपं तव कौन्तेय इत्यत्र सु सुष्ठु अरूपं अननुरूपं गच्छ अनुगच्छ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -344,6 +404,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 7–9)</summary>
+
+Of what value is life, O Bharata, when thou, O son of Kunti, dost not think me miserable, although I am afflicted with such woes? That vile and wicked wretch, O Bharata, known by the name of Kichaka, who is the brother-in-law of king Virata and the commander of his forces, every day, O tiger among men, addresses me who am residing in the palace as a Sairindhri, saying, 'Do thou become my wife.'--Thus solicited, O slayer of foes, by that wretch deserving to be slain, my heart is bursting like a fruit ripened in season. Censure thou that elder brother of thine addicted to execrable dice, through whose act alone I have been afflicted with such woe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +458,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 16–17)</summary>
+
+Who else, save him that is a desperate gambler, would play, giving up kingdom and everything including even myself, in order to lead a life in the woods?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (विजानामि तवामर्षं बलं वीर्यं च पाण्डव।  
@@ -427,6 +497,13 @@ _केशे गृहीत्वैव सभां नीता जीवत
 
 पुरुषसिंह पाण्डुपुत्र! जैसे साठ वर्षका मतवाला यूथपति गजराज धरतीपर गिरे हुए बेलके फलको पैरोंसे दबाकर कुचल डाले, उसी प्रकार कीचकके मस्तकको पृथ्वीपर गिराकर बाँयें पैरसे मसल डालो।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गमने पुरुषव्याघ्र इत्यत्र गम्यते सर्वैर्जनैरत्रेति गमने धरणीतले राजमार्ग इत्यर्थः ।
+
+शापितोऽसि मम प्राणैः इत्यत्र शापः शपथः तं प्राप्तोऽसि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -436,6 +513,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If he had gambled morning and evening for many years together, staking nishkas by thousand and other kinds of substantial wealth, still his silver, and gold, and robes, and vehicles, and teams, and goats, and sheep, and multitudes of steeds and mares and mules would not have sustained any diminution.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +559,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 11–13)</summary>
+
+But now deprived of prosperity by the rivalry of dice, he sits dumb like a fool, reflecting on his own misdeeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को हि राज्यं परित्यज्य सर्वस्वं चात्मना सह।  
@@ -491,6 +578,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रव्रज्यं प्रव्रजनम् ‘व्रजयजोर्भावे क्यप्’ तस्मै प्रव्रज्याय ॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अजनैःपरिवारितम् इत्यत्र जनैः परिवारितं न भवतीत्यजनैःपरिवारितमित्यलुक्समासः । अरण्यमिति सम्बन्धः ।
 </details>
 </details>
 
@@ -523,6 +615,13 @@ _केशे गृहीत्वैव सभां नीता जीवत
 
 रुक्मं स्वर्णरूपं हिरण्यं ‘तस्माद्रजतँ हिरण्यमश्रुजम्’ इति श्रुतौ हिरण्यशब्दस्य रजतेऽपि दर्शनात् । यानं गजादि । युग्यं युगोपेतं रथशकटादि । अश्वा वडवा ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सारवद्धनम् इत्यत्र दिने दिने पणाय अभविष्यदिति योग्यक्रियाध्याहारः ।
+
+न जातु क्षयमाव्रजेत् इत्यस्य तर्ह्यदेविष्यदिति पूर्वेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -532,6 +631,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–15)</summary>
+
+Alas, he who, while sojourning, was followed by ten thousand elephants adorned with golden garlands now supports himself by casting dice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +687,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 16–19)</summary>
+
+That Yudhishthira who at Indraprastha was adored by kings of incomparable prowess by hundreds of thousands, that mighty monarch in whose kitchen a hundred thousand maid-servants, plate in hand, used every day to feed numerous guests day and night, that best of liberal men, who gave (every day) a thousand nishkas, alas, even he overwhelmed with woe in consequence of gambling which is the root of all evil, now supporteth himself by casting dice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथाः शतसहस्राणि नृपाणाममितौजसाम् ।  
@@ -606,6 +715,15 @@ _केशे गृहीत्वैव सभां नीता जीवत
 पात्रीहस्तं दिवारात्रमतिथीन् भोजयत्युत ॥१७॥  
 एष निष्कसहस्त्राणि प्रदाय ददतां वरः।  
 द्यूतजेन ह्यनर्थेन महता समुपाश्रितः ॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सहस्रमग्निकुण्डानाम् इत्यत्र अग्नेः कुण्डानि परितो येषां ते अग्निकुण्डाः पञ्चाग्निमध्ये तपस्तपन्तः ।
+
+जीवितार्थेन संवृतम् इत्यत्र जीवितार्थेन जीवनाख्यप्रयोजनेन संवृतं यतिवेषेण च्छन्नम् ।
+
+तत उत्थाय इत्यत्र ततः युद्धदर्शनार्थम् उपविष्टमञ्चात् सर्वास्ताः युद्धदर्शनार्थमागताः सर्वा नारीः ।
 </details>
 </details>
 
@@ -633,6 +751,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 एनं हि स्वरसम्पन्ना बहवः सूतमागधाः।  
 सायम्प्रातरुपातिष्ठन्सुमृष्टमणिकुण्डलाः ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स धारयति कुण्डले इत्यत्र कुण्डले ताटङ्कौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -642,6 +765,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bards and encomiasts by thousands decked with ear-rings set with brilliant gems, and gifted with melodious voice, used to pay him homage morning and evening.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -668,6 +796,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 21–23)</summary>
+
+Alas, that Yudhishthira, who was daily waited upon by a thousand sages of ascetic merit, versed in the Vedas and having every desire gratified, as his courtiers,--that Yudhishthira who maintained eighty-eight thousands of domestic Snatakas with thirty maid-servants assigned unto each, as also ten thousand yatis not accepting anything in gift and with vital seed drawn up,--alas, even that mighty king now liveth in such guise. That Yudhishthira who is without malice, who is full of kindness, and who giveth every creature his due, who hath all these excellent attributes, alas--even he now liveth in such guise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +879,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of firmness and unbaffled prowess, with heart disposed to give every creature his due, king Yudhishthira, moved by compassion, constantly maintained in his kingdom the blind, the old, the helpless, the parentless and all others in his dominions in such distress.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्धान्‌ वृद्धांस्तथानाथान् बालान् राष्ट्रेषु दुर्गतान्।  
@@ -766,6 +904,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, that Yudhishthira becoming a dependant and a servant of Matsya, a caster of dice in his court, now calls himself Kanka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -788,6 +931,13 @@ _केशे गृहीत्वैव सभां नीता जीवत
 
 निरयं पारतन्त्र्यं, कङ्कोऽहमिति युधिष्ठिरो ब्रूते । कङ्कव्रतयुधिष्ठिर इति पाठे कङ्कव्रतश्चासौ युधिष्ठिरश्चेति समासः ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मात्स्यं पार्थं च इत्यत्र मात्स्यं विराटं गायन्तं पार्थम् ।
+
+कृच्छ्रं प्राप्तं धनञ्जयम् इत्यत्र कृच्छ्रं शिखण्डिनीरूपादिसङ्कटम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -797,6 +947,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He unto whom while residing at Indraprastha, all the rulers of earth used to pay timely tribute,--alas, even he now begs for subsistence at another's hands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -824,6 +979,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He to whom the kings of the earth were in subjection,--alas, even that king having lost his liberty, liveth in subjection to others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवाः पृथिवीपाला यस्यासन् वशवर्तिनः।  
@@ -843,6 +1003,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having dazzled the entire earth like the sun by his energy, that Yudhishthira, alas, is now a courtier of king Virata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -864,6 +1029,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Pandu's son, that Pandava who was respectfully waited upon in court by kings and sages, behold him now waiting upon another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमुपासन्त राजानः सभायामृषिभिः सह।  
@@ -883,6 +1053,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 30–31)</summary>
+
+Alas, beholding Yudhishthira a courtier sitting beside another and breathing adulatory speeches to the other, who can help being afflicted with grief? And beholding the highly wise and virtuous Yudhishthira, undeserving as he is of serving others, actually serving another for sustenance, who can help being afflicted with grief?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -934,6 +1109,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 32–33)</summary>
+
+And, O hero, that Bharata who was worshipped in court by the entire earth, do thou now behold him worshipping another. Why then, O Bharata, dost thou not regard me as one afflicted with diverse miseries, like one forlorn and immersed in a sea of sorrow?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

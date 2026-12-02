@@ -42,6 +42,11 @@ title = "17 कथं विद्यामहम्"
 'constantly meditating on You' with devotion, namely, embarked on meditation on You, - how am I to know You, the object of meditation, as possessing a multitude of auspicious attributes like sovereignty etc.;
 And in what varied modes of mental dispositions, which are as yet untold and which are different from the intelligence, knowledge etc., described earlier, are You the Controller of all, to be meditated upon by me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'How can I, Thy votary, know Thee, by constantly meditating on Thee? In what ways, O Lord! art Thou, by me, to be meditated?'
+</details>
 </details>
 
 </div>
@@ -106,11 +111,29 @@ to be meditated on; maya, by me;
 चेतनाचेतनात्मकेषु वस्तुषु त्वद्विभूतिभूतेषु मया चिन्त्योऽसि हे भगवन्।
 </details>
 
+
 <details><summary>रामरायः - १७</summary>
 
 कथमिति। हे योगिन् ! त्वां सदा कथं परिचिन्तयन्नहं विद्याम्? हे भगवन् ! त्वं मया केषु केषु च भावेषु चिन्त्योऽसि? योगः सम्यग्दर्शनम् अणिमाद्यैश्वर्ययोगो वा अस्यास्तीति योगी, तत्सम्बुद्धिः॥१७॥
 
 [[५०४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Howfootnote{In what manner should I, who am of dull understanding, meditate constantly on Thee, in order that my reason may thereby be purified so as to be able to know Thy unconditioned being: — (A.)} shall I, ever meditating, know Thee, O Yogin; in what several things, O Lord, art Thou to be thought of by Me?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच कथमिति । योगिन्मायायोगजमैश्वर्यं योग इत्युच्यते सोऽस्यास्तीति योगी हे योगिंस्त्वां सविशेषं परिचिन्तयन् सदा सर्वत्र ध्यायन्स्तुवन्नमस्कुर्वन्नहं शुद्धात्मा सन् त्वामवाङ्मनसगोचरं निर्विशेषं परं ब्रह्म कथं विद्यां केन प्रकारेण जानीयाम् । तादृशमहत्त्वविशिष्टं तव विभूतिविशेषं मे वक्तुमर्हसीति पूर्वेणान्वयः । त्वां कथं विद्यामिति प्रश्नो वा हे भगवन्, जडाजडभेदेन देवदानवमर्त्यादिभेदेन वा बहुविधेषु भावेषु पदार्थेषु केषु केषु त्वं मया मुमुक्षुणा चिन्त्योऽसि ध्यातव्योसि । सर्वं विष्णुमयं जगदितिन्यायेन त्वदात्मके जगति कुत्रकुत्र तव विशेषस्फूर्तिः कुत्रकुत्र तव ध्यानं विशिष्य मया कर्तव्यमित्यर्थः ।  
+प्रकृतं प्रश्नमुपसंहरति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कथमिति । योगो नाम षड्गुणाऐश्वर्यसंपत्तिः, तदस्यास्तीति हे योगिन्! बहिर्मुखो ऽहं कथं केन प्रकारेण त्वद्विभूतीः परिचिन्तयन्सन् अथ त्वां निरुपाधिकस्वरूपं विद्यां जानीयाम् ? प्रश्नान्तरं पृच्छतिकेष्विति । हे भगवन्! केषु केषु च भावेषु पदार्थेषु चिन्त्यो ऽसि ? चेतनाचेतनभेदेनोपाधीनां बहुत्वाद् बहुवचनम् ।  
+स्वकृतप्रश्नार्थमुपसंहरति-
 </details>
 </details>
 
@@ -128,6 +151,11 @@ to be meditated on; maya, by me;
 
 ॥10.17॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+How could I understand Thee, O Yogin, though I may contemplate all the time; in what things and in what aspects art Thou to be contemplated by me, O Lord?
+</details>
 </details>
 
 </div>
@@ -143,6 +171,12 @@ to be meditated on; maya, by me;
 <details><summary>शङ्करनारायणः</summary>
 
 10.17 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कथं विद्यां महायोगिंस्त्वामहं परिचिन्तयन् ।  
+केषु केषु च भावेषु चिन्त्योऽसि भगवन् मया ॥ १७ ॥
 </details>
 </details>
 
@@ -226,6 +260,16 @@ What are Thy various manifestations through which I am to mediate on Thee;
 10.17 कथम् how; विद्याम् shall know; अहम् I; योगिन् O Yogin; त्वाम्
 Thee; सदा always; परिचिन्तयन् meditating; केषु केषु in what and what; च
 and; भावेषु aspects; चिन्त्यः to be thought of; असि (Thou) art; भगवन् O blessed Lord; मया by me.Commentary Arjuna says O Lord; how may I know Thee by constant meditation In what aspects art Thou to be thought of by me Even when I think of external objects I can meditate on Thee in Thy particular manifestations in them if I have a detailed knowledge of Thy glories. Therefore deign to tell me; without reserve; of Thy own glories. Then only can I behold oneness everywhere.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+In what ways always thinking of You, O Yogin, can I know You? In which particular objects are You to be meditated upon by me?
+</details>
+
+<details><summary>Telang</summary>
+
+How shall I know you, O you of mystic power! always meditating on you? And in what various entities, O lord! should I meditate on you?
 </details>
 </details>
 

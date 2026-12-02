@@ -29,6 +29,11 @@ title_full = "230 कृत्तिकाओंको नक्षत्रम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Those six ladies, the wives of the seven Rishis when they learned that good fortune had smiled on Mahasena and that he had been made leader of the celestial forces, repaired to his camp.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रिया जुष्टं महासेनं देवसेनापतिं कृतम्।  
@@ -74,6 +79,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those virtuous ladies of high religious merit had been disowned by the Rishis. They lost no time in visiting that leader of the celestial forces and then addressed him thus, 'We, O son, have been cast out by our god-like husbands, without any cause.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं पुत्र परित्यक्ता भर्तृभिर्देवसम्मितैः।  
@@ -114,6 +124,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some people spread the rumour that we gave birth to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षयश्च भेवत् स्वर्गस्त्वत्प्रसादाद्धि नः प्रभो।  
@@ -144,6 +159,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Believing in the truth of this story, they became greatly indignant, and banished us from our sacred places. It behooves thee now to save us from this infamy. We desire to adopt thee as our son, so that, O mighty being, eternal bliss may be secured to us by that favour. Do thou thus repay the obligation thou owest to us.' [^g3_3_229_1_n1]
+
+[^g3_3_229_1_n1]: Devasenapati is the original. It may mean either the pati (leader) of the sena (forces) of devas or the pati (husband) of Devasena.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +198,13 @@ _स्कन्द बोले—_ वन्दनीय सतियो! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Skanda replied, 'O ladies of faultless character, do you accordingly become my mothers. I am your son and ye shall attain all the objects of your desire.'
+
+Markandeya continued, 'Then Sakra having expressed a wish to say something to Skanda, the latter enquired, 'What is it?' Being told by Skanda to speak it out, Vasava said, The lady Abhijit, the younger sister of Rohini, being jealous of her seniority, has repaired to the woods to perform austerities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +252,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 कन्यसी कनिष्ठा वनं गता अधिकारं त्यक्त्वेति शेषः ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऋषिपत्नीरूपषण्मातृभिः स्वासां प्राचीनमातृणां स्थानं दातव्यमित्याशया समागतम् । तच्चायोग्यरूपत्वात् असम्भावितं त्वयाऽपि न देयमिति सूचयितुं काञ्चित्कथामाह अभिजित् स्पर्धमाना इत्यादिना । कन्यसी कनीयसी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -232,6 +266,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And I am at a loss to find out a substitute for the fallen star. May good luck attend on thee, do thou consult with Brahma (for the purpose of filling up the room) of this great asterism.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +293,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 सा च ज्येष्ठता स्पर्धया गगनात् च्युता अतोऽहं मूढोऽस्मि नक्षत्रसङ्ख्यापूरणप्रकारस्याज्ञानादिति भावः ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्र अभिजिद्देवताया अभीष्टं भवति न वा इत्यत्र मूढोऽसि । अभिजिद्देवतायाः स्वायोग्यरोहिणीज्यैष्ठ्यप्राप्त्यर्थं तपःकरणदोषात् नक्षत्रं कृत्तिकानक्षत्रम् उत्पातरूपेण च्युतम् । पूर्वं रोहिणी आदिः श्रेष्ठा यस्य स तथोक्तः । ब्रह्मणः आज्ञानन्तरं धनिष्ठादित्वं च । एवं द्वयीमतिरेकः अभिजितः रोहिणीतः श्रैष्ठ्यं न भवत्येवेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -263,6 +307,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhanishtha and other asterisms were created by Brahma, and Rohini used to serve the purpose of one such; and consequently their number was full.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +338,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in accordance with Sakra's advice, Krittika was assigned a place in the heavens, and that star presided over by Agni shines as if with seven heads.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते तु शक्रेण त्रिदिवं कृत्तिका गताः।  
@@ -304,6 +358,12 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 तथा च कृत्तिकाभिरेव नक्षत्रसङ्ख्यापूर्तिं कुर्विति शक्राशयं ज्ञात्वा तास्त्रिदिवं गताः ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एवमुक्ते तु शक्रेण इत्यत्र एवं शक्रेण धर्मे उक्ते सति कृत्तिका पुन-  
+स्त्रिदिवं गता । अतस्त्वयाऽपि एतासां ऋषिपत्नीनां षण्मातृणां अयोग्यं वक्ष्यमाणदेवमातृकास्थानं न देयमिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -313,6 +373,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vinata also said to Skanda, 'Thou art as a son to me, and entitled to offer me the funeral cakes (at my funeral obsequies). I desire, my son, to live with thee always.'
+
+"Skanda replied, 'Be it so, all honour to thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +410,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou guide me with a mother's affection, and honoured by thy daughter-in-law, thou shalt always live with me.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +454,13 @@ _स्कन्दने कहा—_ एवमस्तु (ऐसा ही 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Then the great mothers spoke as follows to Skanda, 'We have been described by the learned as the mothers of all creatures. But we desire to be thy mothers, do thou honour us.'"
+
+"Skanda replied, 'Ye are all as mothers to me, and I am your son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ मातृगणः सर्वः स्कन्दं वचनमब्रवीत्।  
@@ -397,6 +476,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 मातृगणः विनतादिसमूहः ॥१४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अथ मातृगण इत्यत्र मातृगणः ऋषिपत्नीरूपमातृगणः ।
 </details>
 </details>
 
@@ -437,6 +521,11 @@ _स्कन्दने कहा—_ आप मेरी माताएँ �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me what I can do to please you."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +597,11 @@ _स्कन्द बोले—_ माताओ! जिन प्रजा�
 
 वृत्ताः मया दत्ता अपि मया प्रार्थिता अपि मुनयो युष्मान् नाङ्गीकरिष्यन्तीति भावः ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अन्यां वः कां प्रयच्छामि इत्यत्र कां काश्चित् । विनतादित्यदित्यादिनामानः स्कन्दपरिवाराः भूतग्रहा एव, न तु देवमातरः । साक्षाद्देवमातरस्तु सर्वलोकसुखप्रदा एव, न तु मारिका इति ज्ञेयम् । ॥ इति द्वाविंशत्यधिकद्विशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -522,6 +616,11 @@ _स्कन्द बोले—_ माताओ! जिन प्रजा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The mothers replied, 'The ladies (Brahmi, Maheswari, &c.) were appointed as mothers of the world in bygone ages. We desire, O great god, that they be dispossessed of that dignity, and ourselves installed in their place, and that we, instead of them, be worshipped by the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +652,11 @@ _माताओंने कहा—_ यदि ऐसी बात है, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou now restore to us those of our progeny, of whom we have been deprived, by them on thy account.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजा वो दद्मि कष्टं तु भवतीभिरुदाहृतम्।  
@@ -582,6 +686,15 @@ _स्कन्द बोले—_ देवियो! आपलोगों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Skanda replied, 'Ye shall not recover those that have been once given away, but I can give you other offspring if ye like.'" The mothers replied, 'We desire that living with thee and assuming different shapes we be able to eat up the progeny of those mothers and their guardians. Do thou grant us this favour.'"
+
+"Skanda said, 'I can grant you progeny, but this topic on which ye have just now dilated is a very painful one. May ye be prosperous! All honour to you, ladies, do ye vouchsafe to them your protecting care.'"
+
+"The mothers replied, 'We shall protect them, O Skanda, as thou desirest. Mayst thou be prosperous!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +748,11 @@ _स्कन्द बोले—_ संसारके मनुष्य �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O mighty being, we desire to live with thee always.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं च वः प्रदास्यामि रौद्रमात्मानमव्ययम्।  
@@ -666,6 +784,11 @@ _स्कन्द बोले—_ संसारके मनुष्य �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Skanda replied, 'So long as children of the human kind do not attain the youthful state in the sixteenth year of their age, ye shall afflict them with your various forms, and I too shall confer on you a fierce inexhaustible spirit. And with that ye shall live happily, worshipped by all.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शरीरात् स्कन्दस्य पुरुषः पावकप्रभः।  
@@ -685,6 +808,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'And then a fiery powerful being came out of the body of Skanda for the purpose of devouring the progeny of mortal beings. He fell down upon the ground, senseless and hungry.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +834,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And bidden by Skanda, that genius of evil assumed a terrific form. Skandapasmara is the name by which it is known among good Brahmanas. Vinata is called the terrific Sakuni graha (spirit of evil).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्कन्दापस्मारमित्याहुर्ग्रहं तं द्विजसत्तमाः ।  
@@ -725,6 +858,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+She who is known as Putana Rakshasi by the learned is the graha called Putana; that fierce and terrible looking Rakshasa of a hideous appearance is also called the pisacha, Sita Putana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +884,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That fierce-looking spirit is the cause of abortion in women.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिशाची दारुणाकारा कथ्यते शीतपूतना।  
@@ -765,6 +908,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Aditi is also known by the name of Revati; her evil spirit is called Raivata, and that terrible graha also afflicts children. Diti, the mother of the Daityas (Asuras), is also called Muhkamandika, and that terrible creature is very fond of the flesh of little children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -796,6 +944,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 दैत्योंकी माता जो दिति है, उसे ‘मुखमण्डिका’ कहते हैं। वह छोटे बच्चोंके मांससे अधिक प्रसन्न होती है। उसे पराजित करना अत्यन्त कठिन है॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तामाहुर्मुखमण्डिकाम् इत्यत्र तां तन्नाम्नीम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -805,6 +958,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those male and female children, O Kaurava, who are said to have been begotten by Skanda, are spirit of evil and they destroy the foetus in the womb.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -826,6 +984,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They (the Kumaras) are known as the husbands of those very ladies, and children are seized unawares by these cruel spirits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तासामेव तु पत्नीनां पतयस्ते प्रकीर्तिताः।  
@@ -846,6 +1009,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, Surabhi who is called the mother of bovine kind by the wise is best ridden by the evil spirit Sakuni, who in company with her, devours children on this earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गवां माता तु या प्राज्ञैः कथ्यते सुरभिर्नृप।  
@@ -862,6 +1030,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 गवां माता तु या प्राज्ञैः कथ्यते सुरभिर्नुप।  
 शकुनिस्तामथारुह्य सह भुङ्क्ते शिशून् भुवि॥३३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शकुनिस्ताम् इत्यत्र तां तन्नाम्नीं पिशाचीम् । साऽपि तन्नाम्नी पिशाची ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -871,6 +1044,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sarama, the mother of dogs, also habitually kills human beings while still in the womb. She who is the mother of all trees has her abode in a karanja tree. She grants boons and has a placid countenance and is always favourably disposed towards all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -892,6 +1070,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those persons who desire to have children, bow down to her, who is seated in a karanja tree. These eighteen evil spirits fond of meat and wine, and others of the same kind, invariably take up their abode in the lying-in-room for ten days.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पादपानां च या माता करञ्जनिलया हि सा।  
@@ -901,6 +1084,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो वृक्षोंकी माता है, वह करंजवृक्षपर निवास किया करती है। वह वर देनेवाली तथा सौम्य है और सदा समस्त प्राणियोंपर कृपा करती है॥३५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+करञ्जनिलया हि सा इत्यत्र ‘नक्तमालः करञ्जः स्यात्’^१ इत्यभिधानात् करञ्जः वृक्षविशेषः । सा दनुसन्नाम्नी ।
 </details>
 </details>
 
@@ -914,6 +1102,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kadru introduces herself in a subtle form into the body of a pregnant woman and there she causes the destruction of the foetus, and the mother is made to give birth to a Naga (serpent).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -936,6 +1129,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 द्विपञ्चरात्रं तिष्ठन्ति सततं सूतिकागृहे।  
 कद्रूः सूक्ष्मवपुर्भूत्वा गर्भिणीं प्रविशत्यथ॥३७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इमे त्वष्टादशान्ये वै इत्यत्र षण्मातृकाः, शकुन्याख्यः पुद्ग्रहः एकः, ऐरावताख्यः पुद्ग्रहः एकः, एवमष्ट । अन्ये स्कन्दस्य कुमारीकुमाराणां पञ्च गणाः, कङ्गाद्याः पञ्च चेति दश, एवमष्टादश ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -945,6 +1143,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that mother of the Gandharvas takes away the foetus, and for this reason, conception in woman turns out to be abortive.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -972,6 +1175,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mother of the Apsaras removes the foetus from the womb, and for this reason such conceptions are said to be stationary by the learned.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या जनित्री त्वप्सरसां गर्भमास्ते प्रगृह्य सा ॥ ३९ ॥  
@@ -997,6 +1205,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The daughter of the Divinity of the Red Sea is said to have nursed Skanda,--she is worshipped under the name of Lohitayani on Kadamva trees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1025,6 +1238,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arya acts the same part among female beings, as Rudra does among male ones. She is the mother of all children and is distinctly worshipped for their welfare. These that I have described are the evil spirits presiding over the destinies of young children, and until children attain their sixteenth year, these spirits exercise their influence for evil, and after that, for good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1056,6 +1274,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole body of male and female spirits that I have now described are always denominated by men as the spirits of Skanda.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च मातृगणाः प्रोक्ताः पुरुषाश्चैव ये ग्रहाः ॥ ४३ ॥  
@@ -1084,6 +1307,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are propitiated with burnt offerings, ablutions, unguents, sacrifices and other offerings, and particularly by the worship of Skanda.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां प्रशमनं कार्यं स्नानं धूपमथाञ्जनम्।  
@@ -1111,6 +1339,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, when they are honoured and worshipped with due reverence, they bestow on men whatever is good for them, as also valour and long life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमभ्यर्चिताः सर्वे प्रयच्छन्ति शुभं नृणाम्।  
@@ -1130,6 +1363,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And now having bowed down to Maheswara, I shall describe the nature of those spirits who influence the destinies of men after they have attained their sixteenth year.
+
+"The man who beholds gods while sleeping, or in a wakeful state soon turns mad, and the spirit under whose influence these hallucinations take place is called the celestial spirit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1177,6 +1417,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When a person beholds his dead ancestors while he is seated at ease, or lying in his bed, he soon loses his reason, and the spirit which causes this illusion of sensible perception, is called the ancestral spirit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीनश्च शयानश्च यः पश्यति नरः पितॄन्।  
@@ -1196,6 +1441,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man who shows disrespect to the Siddhas and who is cursed by them in return, soon runs mad and the evil influence by which this is brought about, is called the Siddha spirit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1217,6 +1467,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the spirit by whose influence a man smells sweet odour, and becomes cognisant of various tastes (when there are no odoriferous or tasteful substances about him) and soon becomes tormented, is called the Rakshasa spirit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपाघ्राति च यो गन्धान् रसांश्चापि पृथग्विधान्।  
@@ -1236,6 +1491,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the spirit by whose action celestial musicians (Gandharvas) blend their existence into the constitution of a human being, and make him run mad in no time, is called the Gandharva spirit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1257,6 +1517,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that evil spirit by whose influence men are always tormented by Pisachas, is called the Paisacha spirit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिरोहन्ति यं नित्यं पिशाचाः पुरुषं प्रति।  
@@ -1277,6 +1542,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the spirit of Yakshas enters into the system of a human being by some accident, he loses his reason immediately, and such a spirit is called the Yaksha spirit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आविशन्ति च यं यक्षाः पुरुषं कालपर्यये।  
@@ -1296,6 +1566,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man who loses his reason on account of his mind being demoralised with vices, runs mad in no time, and his illness must be remedied according to methods prescribed in the Sastras. Men also run mad from perplexity, from fear, as also on beholding hideous sights. The remedy lies in quieting their minds. There are three classes of spirits, some are frolicsome, some are gluttonous, and some sensual. Until men attain the age of three score and ten, these evil influences continue to torment them, and then fever becomes the only evil spirit that afflicts sentient beings. These evil spirits always avoid those who have subdued their senses, who are self-restrained, of cleanly habits, god-fearing and free from laziness and contamination.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1326,6 +1601,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो घबराहट, भय तथा घोर वस्तुओंके दर्शनसे ही तत्काल पागल हो जाता है, उनके अच्छे होनेका उपाय केवल उसे सान्त्वना देना है॥५५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सत्वं तस्य तु साधनम् इत्यत्र सत्वं दुष्टः पिशाचादिप्राणी । ॥ इति चतुर्विंशत्यधिकद्विशततमोऽध्यायः ॥
 </details>
 </details>
 
@@ -1377,6 +1657,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have thus described to thee, O king, the evil spirits that mould the destinies of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रकीर्णेन्द्रियं दान्तं शुचिं नित्यमतन्द्रितम्।  
@@ -1401,6 +1686,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou who art devoted to Maheswara art never troubled by them."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

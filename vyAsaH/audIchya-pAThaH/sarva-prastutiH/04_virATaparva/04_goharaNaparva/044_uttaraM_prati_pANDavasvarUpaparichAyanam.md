@@ -31,6 +31,13 @@ title_full = "044 अर्जुनका उत्तरकुमारसे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Uttara said, 'Indeed, these weapons adorned with gold, belonging to the light-handed and high-souled Partha, look exceedingly beautiful. But where are that Arjuna, the son of Pritha, and Yudhishthira of the Kuru race, and Nakula, and Sahadeva, and Bhimasena, the sons of Pandu? Having lost their kingdom at dice, the high-souled Pandavas, capable of destroying all foes, are no longer heard of. Where also is Draupadi, the princess of Panchala, famed as the gem among women, who followed the sons of Pandu after their defeat at dice to the forest?'
+
+"Arjuna said, 'I am Arjuna, called also Partha. Thy father's courtier is Yudhishthira and thy father's cook Vallava is Bhimasena, the groom of horses is Nakula, and Sahadeva is in the cow-pen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णविकृतानीमान्यायुधानि महात्मनाम् ।  
@@ -137,6 +144,11 @@ _अर्जुनने कहा—_ राजकुमार! मैं ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And know thou that the Sairindhri is Draupadi, for whose sake the Kichakas have been slain.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वबन्धोऽथ नकुलः सहदेवस्तु गोकुले।  
@@ -161,6 +173,11 @@ _अर्जुनने कहा—_ राजकुमार! मैं ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Uttara said, 'I would believe all this if thou canst enumerate the ten names of Partha, previously heard by me!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +232,13 @@ _अर्जुनने कहा—_ विराटपुत्र! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'I will, O son of Virata, tell thee my ten names. Listen thou and compare them with what thou hadst heard before. Listen to them with close attention and concentrated mind. They are Arjuna, Falguna, Jishnu, Kiritin, Swetavahana, Vibhatsu, Vijaya, Krishna, Savyasachin and Dhananjaya."
+
+"Uttara said, 'Tell me truly why art thou called Vijaya, and why Swetavahana. Why art thou named Krishna and why Arjuna and Falguna and Jishnu and Kiritin and Vibhatsu, and for what art thou Dhananjaya and Savyasachin?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकाग्रमानसो भूत्वा शृणु सर्वं समाहितः।  
@@ -246,6 +270,11 @@ _अर्जुनने कहा—_ विराटपुत्र! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have heard before about the origin of the several names of that hero, and can put faith in thy words if thou canst tell me all about them.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केनासि विजयो नाम केनासि श्वेतवाहनः।  
@@ -265,6 +294,11 @@ _उत्तरने पूछा—_ किस कारणसे आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'They called me Dhananjaya because I lived in the midst of wealth, having subjugated all the countries and taking away their treasures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +371,11 @@ _अर्जुनने कहा—_ मैं सम्पूर्ण द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They called me Vijaya because when I go out to battle with invincible kings, I never return (from the field) without vanquishing them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिप्रयामि संग्रामे यदहं युद्धदुर्मदान्।  
@@ -359,6 +398,11 @@ _अर्जुनने कहा—_ मैं सम्पूर्ण द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am called Swetavahana because when battling with the foe, white horses decked in golden armour are always yoked unto my car. They call me Falguna because I was born on the breast of the Himavat on a day when the constellation Uttara Falguna was on the ascendent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेताः काञ्चनसंनाहा रथे युज्यन्ति मे हयाः।  
@@ -376,6 +420,11 @@ _अर्जुनने कहा—_ मैं सम्पूर्ण द�
 
 नक्षत्राभ्यां ताराभ्यां तत्र स्थिते चन्द्रे इत्यर्थः । उत्तराभ्यां च पूर्वाभ्यामिति पाठे नक्षत्रसन्धौ इत्यर्थः ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रिदिवस्येश्वरो दिव इत्यत्र ऽद्योदिवौ द्वे स्त्रियामभ्रम्ऽ इत्यभिधानात् दिवः अन्तरिक्षलोकस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -385,6 +434,11 @@ _अर्जुनने कहा—_ मैं सम्पूर्ण द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am named Kiritin from a diadem, resplendent like the sun, having been placed of old on my head by Indra during my encounter with the powerful Danavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +466,11 @@ _अर्जुनने कहा—_ मैं सम्पूर्ण द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am known as Vibhatsu among gods and men, for my never having committed a detestable deed on the battle-field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कुर्यां कर्म बीभत्सं युध्यमानः कथंचन।  
@@ -427,6 +486,11 @@ _अर्जुनने कहा—_ मैं सम्पूर्ण द�
 
 बीभत्सुरिति । भदि कल्याणे सुखे चेत्यस्य सनि रूपम् ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न कुर्यां कर्म बीभत्सम् इत्यत्र बीभत्सामेव बीभत्सयतीति कृत्वा बीभत्सुरिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -436,6 +500,11 @@ _अर्जुनने कहा—_ मैं सम्पूर्ण द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And since both of my hands are capable of drawing the Gandiva, I am known as Savyasachin among gods and men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +530,11 @@ _अर्जुनने कहा—_ मैं सम्पूर्ण द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They call me Arjuna because my complexion is very rare within the four boundaries of the earth and because also my acts are always stainless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +562,11 @@ _अर्जुनने कहा—_ मैं सम्पूर्ण द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am known among human beings and celestials by the name of Jishnu, because I am unapproachable and incapable of being kept down, and a tamer of adversaries and son of the slayer of Paka. And Krishna, my tenth appellation, was given to me by my father out of affection towards his black-skinned boy of great purity.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +602,11 @@ _अर्जुनने कहा—_ मैं सम्पूर्ण द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, "The son of Virata then, approaching nearer saluted Partha and said, 'My name is Bhuminjaya, and I am also called Uttara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पार्थं वैराटिरभ्यवादयदन्तिकात्।  
@@ -540,6 +624,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 ततः स पर्थं वैराटिरभ्यवादयदन्तिकात्।  
 अहं भूमिजयो नाम नाम्नाऽहमपि चोत्तरः ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यो ममाङ्गे व्रणं कुर्यात् इत्यत्र मम अङ्गे, मम पश्यतः सतः ज्येष्ठस्याङ्गे च यः व्रणं कुर्यादिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -549,6 +638,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is by good luck, O Partha, that I behold thee. Thou art welcome, O Dhananjaya. O thou with red eyes, and arms that are mighty and each like unto the trunk of an elephant, it behoveth thee to pardon what I said unto thee from ignorance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -564,6 +658,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 नागराज ऐरावतः तस्येव करोपमा हस्तयोः सादृश्यं यस्य हस्तिहस्तोपमकरेत्यर्थः ॥२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यास्यामि तैः इत्यत्र यास्यामि युद्धार्थं यास्यामि ।
+
+सागरोपमसत्तमौ इत्यत्र सागरोपमौ च तौ सत्तमौ च सागरोपमसत्तमौ । ॥ इति चत्वारिंशोऽध्यायः ॥
 </details>
 </details>
 
@@ -602,6 +703,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as wonderful and difficult have been the feats achieved by thee before, my fears have been dispelled, and indeed the love I bear to thee is great.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

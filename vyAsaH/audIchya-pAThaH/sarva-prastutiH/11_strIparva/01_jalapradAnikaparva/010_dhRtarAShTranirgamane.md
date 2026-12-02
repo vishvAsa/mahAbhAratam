@@ -29,6 +29,11 @@ title_full = "010 स्त्रियों और प्रजाके ल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Hearing these words of Vidura, that bull of Bharata’s race (Dhritarashtra) ordered his car to be yoked.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरस्य तु तद् वाक्यं श्रुत्वा तु पुरुषर्षभः।  
@@ -65,6 +70,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king once more said, ‘Bring Gandhari hither without delay, and all the Bharata ladies. Bring hither Kunti also, as well as all the other ladies with her.’ Having said these words unto Vidura, conversant with every duty, Dhritarashtra of righteous soul, deprived of his senses by sorrow, ascended on his car. Then Gandhari, afflicted with grief on account of the death of her sons, accompanied by Kunti and the other ladies of the royal household, came at the command of her lord to that spot where the latter was waiting for her. Afflicted with grief, they came together to the king. As they met, they accosted each other and uttered loud wails of woe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीघ्रमानय गान्धारीं सर्वाश्च भरतस्त्रियः।  
@@ -84,6 +94,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vidura, who had become more afflicted than those ladies, began to comfort them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +166,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Placing those weeping fair ones on the cars that stood ready for them, he set out (with them) from the city.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताः समाश्वासयत् क्षत्ता ताभ्यश्चार्ततरः स्वयम्।  
@@ -181,6 +201,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At that time a loud wail of woe arose from every Kuru house.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +253,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole city, including the very children, became exceedingly afflicted with grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकीर्य केशान् सुशुभान् भूषणान्यवमुच्य च।  
@@ -247,6 +277,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thoseladies that had not before this been seen by the very gods were now helpless, as they were, for the loss of their lords, seen by the common people. With their beautiful tresses all dishevelled and their ornaments cast off, those ladies, each attired in a single piece of raiment, proceeded most woefully. Indeed, they issued from their houses resembling white mountains, like a dappled herd of deer from their mountain caves after the fall of their leader.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +308,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These fair ladies, in successive bevies, O king, came out, filled with sorrow, and ran hither and thither like a herd of fillies on a circus yard. Seizing each other by the hand, they uttered loud wails after their sons and brothers and sires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान्युदीर्णानि नारीणां तदा वृन्दान्यनेकशः।  
@@ -297,6 +337,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They seemed to exhibit the scene that takes place on the occasion of the universal destruction at the end of the Yuga. Weeping and crying and running hither and thither, and deprived of their senses by grief, they knew not what to do. Those ladies who formerly felt the blush of modesty in the presence of even companions of their own sex, now felt no blush of shame, though scantily clad, in appearing before their mothers-in-law.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +395,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Formerly they used to comfort each other while afflicted with even slight causes of woe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रीडां जग्मुः पुरा याः स्म सखीनामपि योषितः।  
@@ -390,6 +440,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Stupefied by grief, they now, O king, refrained from even casting their eyes upon each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताभिः परिवृतो राजा रुदतीभिः सहस्रशः।  
@@ -416,6 +471,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surrounded by those thousands of wailing ladies, the king cheerlessly issued out of the city and proceeded with speed towards the field of battle. Artisans and traders and Vaishyas and all kinds of mechanics, issuing out of the city, followed in the wake of the king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिल्पिनो वणिजो वैश्याः सर्वकर्मोपजीविनः।  
@@ -435,6 +495,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As those ladies, afflicted by the wholesale destruction that had overtaken the Kurus, cried in sorrow, a loud wail arose from among them that seemed to pierce all the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +521,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All creatures that heard that wail thought that the hour of universal destruction had come when all things would be consumed by the fire that arises at the end of the Yuga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगान्तकाले सम्प्राप्ते भूतानां दह्यतामिव।  
@@ -475,6 +545,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The citizens also (of Hastinapura), devoted to the house of Kuru, with hearts filled with anxiety at the destruction that had overtaken their rules, set up, O king, a wail that was as loud as that uttered by those ladies."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title_full = "009 द्रौपदीका सैरन्ध्रीके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Binding her black, soft, fine, long and faultless tresses with crisped ends into a knotted braid, Draupadi of black eyes and sweet smiles, throwing it upon her right shoulders, concealed it by her cloth. And she wore a single piece of a black and dirty though costly cloth. And dressing herself as a Sairindhri, she began to wander hither and thither in seeming affliction. And beholding her wandering, men and women came to her hastily and addressed her, saying, 'Who are you? And what do you seek?' And she replied, 'I am a king's Sairindhri. I desire to serve any one that will maintain me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः केशान् समुत्क्षिप्य वेल्लिताग्राननिन्दितान्।  
@@ -69,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 जुगूहे गोपितवती ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जुगूह दक्षिणे पार्श्व इत्यत्र दक्षिणे पार्श्वे वेणीकेशान् जुगूह कबरीभारान्तः प्रवेश्य आच्छादितवती ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -78,6 +88,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But beholding her beauty and dress, and hearing also her speech that was so sweet, the people could not take her for a maid-servant in search of subsistence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +150,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 युयुक्षति योजयितुमिच्छति । पुपूषतीति पाठे पोषयितुमिच्छति ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न च श्रद्दधतां दासीम् इत्यत्र श्रद्दधतामिति लोटि आत्मनेपदे बहुवचनम् । न श्रद्दधिर इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -144,6 +164,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it came to pass that while looking this way and that from the terrace, Virata's beloved queen, daughter of the king of Kekaya, saw Draupadi. And beholding her forlorn and clad in a single piece of cloth, the queen addressed her saying, 'O beautiful one, who are you, and what do you seek?' Thereupon, Draupadi answered her, saying, 'O foremost of queen, I am Sairindhri.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 विराटस्य तु कैकेयी भार्या परमसम्मता।  
 आलोकयन्ती ददृशे प्रासादाद्द्द्रुपदात्मजाम् ॥६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कैकेयी केकयविषयजाता सुदेष्णा ।
 </details>
 </details>
 
@@ -197,6 +227,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will serve anybody that will maintain me.' Then Sudeshna said, 'What you say (regarding your profession) can never be compatible with so much beauty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तामुवाच राजेन्द्र सैरन्ध्र्यहमुपागता।  
@@ -221,6 +256,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(On the contrary) you might well be the mistress of servants both, male and female. Your heels are not prominent, and your thighs touch each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +331,11 @@ _सुदेष्णाने कहा—_ भामिनि! तुम ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And your intelligence is great, and your navel deep, and your words solemn. And your great toes, and bust and hips, and back and sides, and toe-nails, and palms are all well-developed. And your palms, soles, and face are ruddy. And your speech is sweet even as the voice of the swan. And your hair is beautiful, and your bust shapely, and you are possessed of the highest grace. And your hips and bust are plump. And like a Kashmerean mare you are furnished with every auspicious mark. And your eye-lashes are (beautiful) bent, and your nether-lip is like the ruddy ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शारदोत्पलपत्राक्ष्या शारदोत्पलगन्धया ।  
@@ -312,6 +357,11 @@ _सुदेष्णाने कहा—_ भामिनि! तुम ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And your waist is slender, and your neck bears lines that resemble those of the conch. And your veins are scarcely visible. Indeed, your countenance is like the full moon, and your eyes resemble the leaves of the autumnal lotus, and your body is fragrant as the lotus itself. Verily, in beauty you resemble Sri herself, whose seat is the autumnal lotus. Tell me, O beautiful damsel, who thou art. Thou canst never be a maidservant. Art thou a Yakshi, a Goddess, a Gandharvi, or an Apsara? Art thou the daughter of a celestial, or art thou a female Naga? Art thou the guardian goddess of some city, a Vidyadhari, or a Kinnari,--or art thou Rohini herself?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +385,11 @@ _सुदेष्णाने कहा—_ भामिनि! तुम ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or art thou Alamvusha, or Misrakesi, Pundarika, or Malini, or the queen of Indra, or of Varuna? Or, art thou the spouse of Viswakarma, or of the creative Lord himself? Of these goddesses who art renowned in the celestial regions, who art thou, O graceful one?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +417,11 @@ _सुदेष्णाने कहा—_ भामिनि! तुम ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Draupadi replied, 'O auspicious lady, I am neither a goddess nor a Gandharvi, nor a Yakshi, nor a Rakshasi. I am a maid-servant of the Sairindhri class. I tell thee this truly. I know to dress the hair to pound (fragrant substances) for preparing unguents, and also to make beautiful and variegated garlands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्मि देवी न गन्धर्वी नासुरी न च राक्षसी।  
@@ -387,6 +447,11 @@ _द्रौपदी बोली—_ रानीजी! मैं न तो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O beauteous lady, of jasmines and lotuses and blue lilies and Champakas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +485,11 @@ _द्रौपदी बोली—_ रानीजी! मैं न तो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Formerly I served Krishna's favourite queen Satyabhama, and also Draupadi, the wife of the Pandavas and the foremost beauty of the Kuru race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आराधयं सत्यभामां कृष्णस्य महिषीं प्रियाम् ॥ १९ ॥  
@@ -447,6 +517,13 @@ _द्रौपदी बोली—_ रानीजी! मैं न तो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I wander about alone, earning good food and dress; and as long as I get these, I continue to live in the place where they are obtainable. Draupadi herself called me Malini (maker of garlands).'
+
+"Hearing this, Sudeshna said, 'I would keep thee upon my head itself, if the doubt did not cross my mind that the king himself would be attracted towards thee with his whole heart. Attracted by thy beauty, the females of the royal household and my maids are looking at thee. What male person then is there that can resist thy attraction? Surely, O thou of well-rounded hips, O damsel of exquisite charms, beholding thy form of superhuman beauty, king Virata is sure to forsake me, and will turn to thee with his whole heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +590,11 @@ _सुदेष्णाने कहा—_ सुन्दरी! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of faultless limbs, O thou that art endued with large eyes casting quick glances, he upon whom thou wilt look with desire is sure to be stricken.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +722,11 @@ _सुदेष्णाने कहा—_ सुन्दरी! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of sweet smiles, O thou that possessest a faultless form, he that will behold thee constantly, will surely catch the flame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्यारोहेद् यथा वृक्षान् वधायैवात्मनो नरः।  
@@ -690,6 +777,11 @@ _सुदेष्णाने कहा—_ सुन्दरी! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even as a person that climbs up a tree for compassing his own destruction, even as the crab conceives for her own ruin, I may, O thou of sweet smiles, bring destruction upon myself by harbouring thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्मि लभ्या विराटेन न चान्येन कदाचन।  
@@ -714,6 +806,11 @@ _द्रौपदी बोली—_ भामिनि! मुझे रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Draupadi replied, 'O fair lady, neither Virata nor any other person will be able to have me, for my five youthful husbands, who are Gandharvas and sons of a Gandharva king of exceeding power, always protect me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -762,6 +859,11 @@ _द्रौपदी बोली—_ भामिनि! मुझे रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+None can do me a wrong.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि मां पुरुषो गृद्ध्येद् यथान्याः प्राकृताः स्त्रियः।  
@@ -787,6 +889,13 @@ _द्रौपदी बोली—_ भामिनि! मुझे रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is the wish of my Gandharva husbands that I should serve only such persons as will not give me to touch food already partaken of by another, or tell me to wash their feet. Any man that attempts to have me like any common woman, meeteth with death that very night. No one can succeed in having me, for, O beautiful lady, O thou of sweet smiles, those beloved Gandharvas, possessed of great energy and mighty strength always protect me secretly.'
+
+"Sudeshna said, 'O thou that bringest delight to the heart, if it is as thou sayest, I will take thee into my household. Thou shalt not have to touch food that hath been partaken of by another, or to wash another's feet.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +971,11 @@ _सुदेष्णाने कहा—_ आनन्ददायिनी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed by Virata's wife, O Janamejaya, Krishna (Draupadi) ever devoted to her lords, began to live in that city. Nor could anyone ascertain who in reality she was!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

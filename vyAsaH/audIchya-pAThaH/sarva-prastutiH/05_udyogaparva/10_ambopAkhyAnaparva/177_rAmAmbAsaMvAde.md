@@ -54,6 +54,11 @@ _अकृतव्रणने कहा—_ भद्रे! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Akritavrana said, 'Of these two afflictions of thine, for which, O blessed lady, dost thou seek a remedy? Tell me this. Is it thy wish that the lord of Saubha should be urged to wed thee, the high-souled Rama will certainly urge him from desire of doing thee good?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि सौभपतिर्भद्रे नियोक्तव्यो मतस्तव।  
@@ -78,6 +83,11 @@ _अकृतव्रणने कहा—_ भद्रे! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, if thou wishest to behold Ganga's son, Bhishma, defeated in battle by intelligent Rama Bhargava will gratify even that wish of thine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +114,11 @@ _अकृतव्रणने कहा—_ भद्रे! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing what Srinjaya has to say, and what thou also, O thou of sweet smiles, may have to say, let that be settled this very day what should be done for thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सृञ्जयस्य वचः श्रुत्वा तव चैव शुचिस्मिते।  
@@ -129,6 +144,11 @@ _अकृतव्रणने कहा—_ भद्रे! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, Amva said, 'O holy one, abducted I was by Bhishma acting from ignorance, for, O regenerate one, Bhishma knew not that my heart had been given away to Salwa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपनीतास्मि भीष्मेण भगवन्नविजानता ।  
@@ -148,6 +168,11 @@ _अम्बा बोली—_ भगवन्! भीष्म बिना 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thinking of this in thy mind, let that be resolved upon by thee which is consistent with justice, and let steps be taken for accomplishing that resolution.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +198,13 @@ _अम्बा बोली—_ भगवन्! भीष्म बिना 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do that, O Brahmana, which is proper to be done towards either that tiger among the Kurus, viz., Bhishma, singly, or towards the ruler of the Salwas, or towards both of them! I have told thee truly about the root of my grief. It behoveth thee, O holy one, to do that which is consistent with reason.'
+
+"Akritavrana said, 'This, O blessed lady, O thou of the fairest complexion, that thou sayest with eyes fixed upon virtue, is, indeed, worthy of thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +251,11 @@ _अम्बा बोली—_ भगवन्! भीष्म बिना 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen, however, to what I say!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपन्नमिदं भद्रे यदेवं वरवर्णिनि।  
@@ -238,6 +275,11 @@ _अकृतव्रण बोले—_ भद्रे! तुम जो इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If Ganga's son had never taken thee to the city called after the elephant, then, O timid girl, Salwa would have, at Rama's behest, taken thee on his head!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +301,11 @@ _अकृतव्रण बोले—_ भद्रे! तुम जो इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is because Bhishma bore thee away by force that king Salwa's suspicions have been awakened in respect of thee, O thou of slender-waist! Bhishma is proud of his manliness and is crowned with success. Therefore, thou shouldst cause thy vengeance to fall upon Bhishma (and no other)!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन त्वं निर्जिता भद्रे यस्मान्नीतासि भाविनि।  
@@ -278,6 +325,11 @@ _अकृतव्रण बोले—_ भद्रे! तुम जो इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of the sage, Amva said, 'O regenerate one, this desire hath been cherished by me also in my heart, viz., that, if possible. Bhishma should be caused by me to be slain in battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +358,11 @@ _अकृतव्रण बोले—_ भद्रे! तुम जो इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, be it Bhishma or be it king Salwa, punish that man whom thou thinkest to be guilty and through whose act I have been so miserable!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममाप्येष सदा ब्रह्मन् हृदि कामोऽभिवर्तते।  
@@ -333,6 +390,11 @@ _अम्बा बोली—_ ब्रह्मन्! मेरे मन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'In conversation such as this, that day passed and the night also, O best of Bharata's race, with its delicious breeze which was neither cold nor hot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कथयतामेव तेषां स दिवसो गतः।  
@@ -352,6 +414,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Rama appeared there, beaming with energy. And that sage wearing matted-locks on his bead and attired in deer-skins was surrounded by his disciples.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +466,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And endued with magnanimous soul, he had his bow in hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं तापसा दृष्ट्वा स च राजा महातपाः।  
@@ -419,6 +491,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And bearing also a sword and a battle-axe, that sinless one, O tiger among kings, approached the Srinjaya king (Hotravahana) in that forest. And the ascetics dwelling there and that king also who was endued with great ascetic merit, beholding him, all stood up and waited, O king, with joined hands. And that helpless maiden too did the same. And they all cheerfully worshipped Bhargava with the offer of honey and curds. Being worshipped duly by them, Rama sat with them seated round him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजयामासुरव्यग्रा मधुपर्केण भार्गवम् ।  
@@ -438,6 +515,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O Bharata, Jamadagni's son and Hotravahana, seated thus together, began to discourse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +566,13 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after their discourse was over, the sage Hotravahana opportunately said in a sweet voice these words of grave import unto that foremost one of Bhrigu's race, viz., Rama of mighty strength, 'O Rama, this is my daughter's daughter, O lord, being the daughter of the king of Kasi.
+
+She hath something to be done for her! Oh, listen to it duly, O thou that art skilled in all tasks!' Hearing these words of his friend, Rama addressed that maiden saying. 'Tell me what thou hast to say.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामेयं मम दौहित्री काशिराजसुता प्रभो।  
@@ -505,6 +594,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At these words, Amva approached Rama who resembled a blazing fire, and worshipping both his feet with her bent head, touched them with her two hands that resembled, in radiance, a couple of lotuses and stood silently before him. And filled with grief, she wept aloud, her eyes bathed in tears.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +636,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she then sought the protection of that descendant of Bhrigu, who was the refuge of all distressed persons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +691,11 @@ _परशुरामजी बोले—_ राजकुमारी! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Rama said, 'Tell me what grief is in thy heart. I will act according to thy words!' Thus encouraged, Amva said, 'O thou of great vows, O holy one, today I seek thy protection!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -647,6 +751,13 @@ _भीष्मजी कहते हैं—_ राजन्! उसके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O lord, raise me from this unfathomable ocean of sorrow.'
+
+"Bhishma continued, 'Beholding her beauty and her youthful body and its great delicacy, Rama began to think,--What will she say?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथ्यतामिति सा भूयो रामेणोक्ता शुचिस्मिता।  
@@ -666,6 +777,11 @@ _भीष्मजी कहते हैं—_ राजन्! उसके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that perpetuator of Bhrigu's line, thinking inwardly of this, sat long in silence, filled with pity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -692,6 +808,11 @@ _भीष्मजी कहते हैं—_ राजन्! उसके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then addressed that maiden of sweet smiles again, saying, 'Tell us what thou hast to say!' Thus encouraged, she represented everything truly unto Bhargava. And Jamadagni's son, hearing these words of the princess, and having first settled what he should do, addressed that damsel of the fairest complexion, saying, 'O beautiful lady, I will send word unto Bhishma, that foremost one of Kuru's race. Having beard what my behest is, that king will certainly obey it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेषयिष्यामि भीष्माय कुरुश्रेष्ठाय भाविनि।  
@@ -711,6 +832,11 @@ _परशुरामजी बोले—_ भाविनि! मैं त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, however, the son of Jahnavi do not act according to my words, I will then consume him in battle, O blessed girl, with all his counsellors!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +883,11 @@ _परशुरामजी बोले—_ भाविनि! मैं त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, O princess, if thou desirest it, I may even address the heroic ruler of the Salwas to the matter in hand.' Hearing these words of Rama, Amva said, 'Dismissed I was by Bhishma, O son of Bhrigu's race, as soon as he heard that my heart had previously been freely given away to the ruler of the Salwas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसर्जिताहं भीष्मेण श्रुत्वैव भृगुनन्दन।  
@@ -796,6 +927,11 @@ _अम्बा बोली—_ भृगुनन्दन! शाल्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Approaching then the lord of Saubha, I addressed him in language that was unbecoming. Doubtful of the purity of my conduct, he refused to accept me. Reflecting on all this, with the aid of thy own understanding, it behoveth thee, O son of Bhrigu's race, to do that which should be done in view of these circumstances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -837,6 +973,11 @@ _अम्बा बोली—_ भृगुनन्दन! शाल्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhishma, however, of great vows is the root of my calamity, for he brought me under his power taking me up (on his car) by violence! Slay that Bhishma, O thou of mighty arms, for whose sake, O tiger of Bhrigu's race, overwhelmed with such distress, I suffer such poignant misery! Bhishma, O thou of Bhrigu's race, is covetous, and mean, and proud of his victory. Therefore, O sinless one, thou shouldst give him his deserts. While, of lord, I was being abducted by him, even this was the desire that I cherished in my heart, viz., that I should cause that hero of great vows to be slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मं जहि महाबाहो यत्कृते दृःखमीदृशम्।  
@@ -862,6 +1003,11 @@ _अम्बा बोली—_ भृगुनन्दन! शाल्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O sinless Rama, gratify this desire of mine!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -912,6 +1058,11 @@ _अम्बा बोली—_ भृगुनन्दन! शाल्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, slay Bhishma, even as Purandara slew Vritra.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

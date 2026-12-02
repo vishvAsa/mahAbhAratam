@@ -29,6 +29,11 @@ title_full = "153 मृतककी पुनर्जीवन-प्राप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Hast thou, O grandsire, ever seen or heard of any mortal restored to life after having succumbed to death?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् पितामहेनासीच्छ्रुतं वा दृष्टमेव च।  
@@ -58,6 +63,11 @@ _युधिष्ठिरने पूछा—_ ‘पितामह! क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Listen, O king, to this story of the discourse between a vulture and a jackal as happened of old.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +114,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the occurrence took place in the forest of Naimisha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखिताः केचिदादाय बालमप्राप्तयौवनम् ।  
@@ -144,6 +159,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Once upon a time a Brahmana had, after great difficulties, obtained a son of large expansive eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोचन्तस्तस्य पूर्वोक्तान् भाषितांश्चासकृत्‌ पुनः।  
@@ -165,6 +185,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The child died of infantile convulsions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +233,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some (amongst his kinsmen), exceedingly agitated by grief and indulging in loud lamentations, took up the boy of tender years, that sole wealth of his family.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीत्वा ये च गच्छन्ति ये न यान्ति च तान् मृतान्।  
@@ -227,6 +257,13 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking the deceased child they proceeded in the direction of the crematorium, Arrived there, they began to take the child from one another's breast and cry more bitterly in grief. Recollecting with heavy hearts the former speeches of their darling again and again, they were unable to return home casting the body on the bare ground. Summoned by their cries, a vulture came there and said these words: 'Go ye away and do not tarry, ye that have to cast off but one child. Kinsmen always go away leaving on this spot thousands of men and thousands of women brought here in course of time. Behold, the whole universe is subject to weal and woe. Union and disunion may be seen in turns. They that have come to the crematorium bringing with them the dead bodies of kinsmen, and they that sit by those bodies (from affection), themselves disappear from the world in consequence of their own acts when the allotted periods of their own lives run out.
+
+There is no need of your lingering in the crematorium, this horrible place, that is full of vultures and jackals and that abounds with skeletons and inspires every creature with dread. Whether friend or foe, no one ever comes back to life having once succumbed to the power of Time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +305,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such, indeed, is the fate of all creatures, In this world of mortals, every one that is born is sure to die.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेण खलु मर्तव्यं मर्त्यलोके प्रसूयता।  
@@ -308,6 +350,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who shalt restore to life one that is dead and gone on the way ordained by the Destroyer?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गृध्रवचः श्रुत्वा प्राक्रोशन्तस्तदा नृप।  
@@ -327,6 +374,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this hour when men are about to close their daily toil, the Sun is retiring to the Asta hills.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +420,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go ye to your homes, casting off this affection for the child.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्वांक्षपक्षसवर्णस्तु बिलान्निःसृत्य जम्बुकः ।  
@@ -393,6 +450,13 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of the vulture, the grief of the kinsmen seemed to abate, and placing the child on the bare ground they prepared to go away. Assuring themselves of the fact that the child had died and despairing of seeing him again, they began to retrace their steps, indulging in loud lamentations. Assured beyond doubt, and despairing of restoring the dead to life, they cast off that offspring of their race, and prepared to turn back from that spot. At this time a jackal, black as a raven, issued out of his hole and addressed those departing kinsmen, saying, 'Surely, ye that are kinsmen of that deceased child have no affection. There the sun still shineth in the sky, ye fools! Indulge your feelings, without fear. Multifarious are the virtue of the hour. This one may come back to life!
+
+Spreading a few blades of Kusa grass on the ground and abandoning that dear child on the crematorium, why do ye go away with hearts of steel and casting off every affection for the darling? Surely, ye have no affection for that sweet-speeched child of tender years, whose words, as soon as they left his lips, used to gladden you greatly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +503,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold the affection that even birds and beasts bear towards their offspring. Theirs is no return for bringing up their young ones. Like the sacrifices of the Rishis (that are never undertaken from desire of fruit or rewards) the affection of quadrupeds of birds and insects, bears no reward in heaven. Though delighting in their children, they are never seen to derive any benefit from the latter either here or hereafter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +561,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Yet they cherish their young ones with affection. Their children, growing up, never cherish them in age. Yet are not they grieved when they do not behold their little ones?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां पुत्राभिरामाणामिहलोके परत्र च।  
@@ -511,6 +585,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Where, indeed, is affection to be seen in human beings that they would own the influence of grief? Where would you go leaving here this child who is the perpetuator of his race? Do you shed tears for him for some time, and do you look at him a little longer with affection? Objects so dear are, indeed, difficult to abandon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -564,6 +643,13 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is friends and not others that wait by the side of him that is weak, of him that is prosecuted in a court of law, of him that is borne towards the crematorium. Life-breaths are dear unto all, and all feel the influence of affection.
+
+Behold the affection that is cherished by even those that belong to the intermediate species!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिरं मुञ्चत बाष्पं च चिरं स्नेहेन पश्यत।  
@@ -589,6 +675,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How, indeed, can you go away, casting off this boy of eyes large as the petals of the lotus, and handsome as a newly-married youth washed clean and adorned with floral garlands?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +707,13 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of the jackal that had been indulging in such expressions of touching grief, the men turned back for the sake of the corpse.'
+
+"The vulture said, 'Alas, ye men destitute of strength of mind, why do ye turn back at the bidding of a cruel and mean jackal of little intelligence?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वस्य दयिताः प्राणाः सर्वः स्नेहं च विन्दति।  
@@ -635,6 +733,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why do you mourn for that compound of five elements deserted by their presiding deities, no longer tenanted (by the soul), motionless, and stiff as a piece of wood?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -680,6 +783,11 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why do you not grieve for your own selves?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -834,6 +942,13 @@ _तब गीधने कहा—_ अहो! उस मन्दबुद्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do you practise austere penances by which you will succeed in cleansing yourselves from sin? Everything may be had by means of penances. What will lamentations do?
+
+ill-luck is born with the body. It is in consequence of that ill-luck that this boy has departed, plunging you into infinite grief. Wealth, kine, gold, precious gems, children, all have their root in penances. Penances again are the results of yoga (union of the soul with Godhead). Amongst creatures, the measure of weal or woe is dependent on the acts of a previous life. Indeed, every creature comes into the world taking with him his own measure of weal and woe. The son is not bound by the acts of the sire, or the sire by those of the son. Bound by their own acts, good and bad, all have to travel by this common road. Duly practise all the duties, and abstain from acts of unrighteousness. Reverentially wait, according to the directions of the scriptures, upon the gods and the Brahmanas. Cast off sorrow and cheerlessness, and abstain from parental affection. Leave the child on this exposed ground, and go ye away without delay. The actor alone enjoys the fruit of acts, good or bad, that he does. What concern have kinsmen with them? Casting off a (deceased) kinsman, however dear, kinsmen leave this spot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मं चरत यत्नेन न चाधर्मे मनः कृथाः।  
@@ -859,6 +974,11 @@ _तब गीधने कहा—_ अहो! उस मन्दबुद्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With eyes bathed in tears, they go away, ceasing to display affection for the dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोकं त्यजत दैन्यं च सुतस्नेहान्निवर्तत।  
@@ -878,6 +998,15 @@ _तब गीधने कहा—_ अहो! उस मन्दबुद्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wise or ignorant, rich or poor, every one succumbs to Time, endued with acts, good and bad. What will you do by mourning? Why do you grieve for one that is dead? Time is the lord of all, and in obedience to his very nature he casts an equal eye on all things. In pride of youth or in helpless infancy bearing the weight of years or lying in the mother's womb, every one is subject to be assailed by Death. Such indeed, is the course of the world.' [^g12_12_153_4_n1]
+
+[^g12_12_153_4_n1]: The correct reading is Murtina (as in the Bombay text) and not Mrityuna. The Burdwan version adopts the incorrect reading.
+
+"The jackal said, 'Alas, the affection cherished by your weeping selves that are overwhelmed with grief for your deceased child has been lessened by that light-brained vulture. Even this must be the case, since in consequence of his well-applied words fraught with tranquillity and capable of producing conviction, there that one goes back to the town, casting off affection that is so difficult to abandon. Alas, I had supposed that great is the grief felt by men indulging in loud lamentations for the death of a child and for the corpse on a crematorium, like that of kine bereft of calves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -959,6 +1088,11 @@ _तब गीधने कहा—_ अहो! उस मन्दबुद्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Today, however, I understand what the measure of grief is of human beings on earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यौवनस्थांश्च बालांश्च वृद्धान् गर्भगतानपि।  
@@ -1004,6 +1138,11 @@ _इसपर गीदड़ने कहा—_ अहो! क्या इस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Witnessing their great affection I had shed tears myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समैः सम्यक्प्रयुक्तैश्च वचनैः प्रत्ययोत्तरैः।  
@@ -1047,6 +1186,11 @@ _इसपर गीदड़ने कहा—_ अहो! क्या इस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(It seems however, that their affection is not strong)!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1108,6 +1252,13 @@ _इसपर गीदड़ने कहा—_ अहो! क्या इस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should always exert oneself. Thence does one succeed through destiny. Exertion and destiny, joining together, produce fruit. One should always exert oneself with hopefulness. How can happiness be had from despondency? Objects of desire may be won by resolution. Why then do you go back so heartlessly? Where do you go, abandoning in the wilderness this son of your own loins, this perpetuator of the race of his sires? Stay here till the sun sets and the evening twilight comes. You may then take away this boy with yourselves or stay with him.'
+
+"The vulture said, 'I am, ye men, a full thousand years of age today, but I have never seen a dead creature, male or female or of ambiguous sex, revive after death. Some die in the womb; some die soon after birth; some die (in infancy) while crawling (on all fours); some die in youth; and some in old age. The fortunes of all creatures, including even beasts and birds, are unstable. The periods of life of all mobile and immobile creatures are fixed beforehand. Bereaved of spouses and dear ones and filled with sorrow for (the death of) children, men leave this spot every day with agonised hearts for returning home. Leaving on this spot both friends and foes numbering by thousands, kinsmen afflicted with grief go back to their homes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवास्तंगते सूर्ये संध्याकाल उपस्थिते।  
@@ -1132,6 +1283,11 @@ _इसपर गीदड़ने कहा—_ अहो! क्या इस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cast off this lifeless body with no longer any animal heat in it and which is as stiff as a piece of wood! Why then do you not go away, leaving the body of this child which has become like a piece of wood and whose life has entered a new body? This affection (which ye are displaying) is unmeaning and this hugging of the child is fruitless. He does not see with his eyes or hear with his ears. Leaving him here, go ye away without delay.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1159,6 +1315,11 @@ _गीधने कहा—_ मनुष्यो! मुझे जन्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by me in words which are apparently cruel but which in reality are fraught with reason and have a direct bearing with the high religion of emancipation, go ye back to your respective homes.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1242,6 +1403,11 @@ _गीधने कहा—_ मनुष्यो! मुझे जन्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Addressed thus by the vulture endued with wisdom and knowledge and capable of imparting intelligence and awakening the understanding, those men prepared themselves to turn their backs upon the crematorium. Grief, indeed, increaseth to twice its measure at sight of its object and at the remembrance of the acts of that object (in life).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यज्यतामेष निस्तेजाः शून्यः काष्ठत्वमागतः।  
@@ -1264,6 +1430,11 @@ _गीधने कहा—_ मनुष्यो! मुझे जन्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having heard these words of the vulture, the men resolved to leave the spot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्षुर्भ्यां न च कर्णाभ्यां संशृणोति समीक्षते।  
@@ -1283,6 +1454,13 @@ _गीधने कहा—_ मनुष्यो! मुझे जन्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Just at that time the jackal, coming thither with quick steps, cast his eyes on the child lying in the sleep of death.'
+
+"The jackal said, 'Why, indeed, do you leave, at the vulture's bidding, this child of golden complexion, adorned with ornaments, and capable of giving the obsequial cake to his ancestors?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1333,6 +1511,11 @@ _गीधने कहा—_ मनुष्यो! मुझे जन्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If you abandon him, your affection will not come to an end, nor these piteous lamentations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतद् वचनं श्रुत्वा संनिवृत्तास्तु मानुषाः।  
@@ -1378,6 +1561,11 @@ _सियार बोला—_ बन्धुओ! देखो तो सह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the other hand, your grief will certainly be greater.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स्नेहस्य च विच्छेदो विलापरुदितस्य च।  
@@ -1397,6 +1585,11 @@ _सियार बोला—_ बन्धुओ! देखो तो सह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is heard that a Sudra named Samvuka having been slain and righteousness having been upheld by Rama of true prowess, a (dead) Brahmana child was restored to life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1418,6 +1611,11 @@ _सियार बोला—_ बन्धुओ! देखो तो सह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, the son of the royal sage Sweta died (prematurely).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा श्वेतस्य राजर्षेर्बालो दृष्टान्तमागतः।  
@@ -1437,6 +1635,11 @@ _सियार बोला—_ बन्धुओ! देखो तो सह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the monarch, devoted to virtue, succeeded in reviving his dead child.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1458,6 +1661,15 @@ _सियार बोला—_ बन्धुओ! देखो तो सह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the same manner, in your case also, some sage or deity may be willing to grant your desire and show compassion to you that are crying so piteously.' Thus addressed by the jackal, the men, afflicted with grief and full of affection for the child, retraced their steps, and placing the child's head on their laps one after another, began to indulge in copious lamentations. Summoned by their cries, the vulture, coming to that spot, spoke unto them as follows.' [^g12_12_153_7_n1]
+
+[^g12_12_153_7_n1]: The allusion is to the story of Rama having restored a dead Brahmana boy. During Rama's righteous reign there were no premature deaths in his kingdom. It happened, however, one day that a Brahmana father came to Rama's court and complained of the premature death of his son. Rama instantly began to enquire after the cause. Some sinful act in some corner of the kingdom, it was suspected, had caused the deed. Soon enough Rama discovered a Sudra of the name of Samvuka engaged in the heart of a deep forest in ascetic penances. The king instantly cut off the man's head inasmuch as a Sudra by birth had no right to do what that man was doing. As soon as righteousness was upheld, the deceased Brahmana boy revived. (Ramayana, Uttarakandam).
+
+"The vulture said, 'Why are you bathing this child with your tears? Why are you pressing him in this fashion with the touch of your palms? At the command of the grim king of justice the child has been sent to that sleep which knows no waking. Those that are endued with the merit of penances, those that are possessed of wealth, those that have great intelligence, in fact, all succumb to death. Even this is the place intended for the dead. It is always to be seen that kinsmen casting off thousands of kinsmen young and old, pass their nights and days in grief, rolling on the bare ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1484,6 +1696,11 @@ _सियार बोला—_ बन्धुओ! देखो तो सह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cease this ardour in putting on the trappings of woe. That this child would come back to life is what passes belief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1524,6 +1741,11 @@ _गीधने कहा—_ तुमलोगोंके आँसू ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He will not get back his life at the bidding of the jackal. If a person once dies and takes leave of his body, his body never regains animation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1566,6 +1788,11 @@ _गीधने कहा—_ तुमलोगोंके आँसू ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hundreds of jackals, by laying down their own lives, will not succeed in reviving this child in hundreds of years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृतस्योत्सृष्टदेहस्य पुनर्देहो न विद्यते।  
@@ -1592,6 +1819,11 @@ _गीधने कहा—_ तुमलोगोंके आँसू ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, however, Rudra, or Kumara, or Brahman, or Vishnu, grant him a boon, then only may this child come back to life. Neither the shedding of tears, nor the drawing of long sighs, nor copious lamentations, will bring back this one to life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1645,6 +1877,11 @@ _गीधने कहा—_ तुमलोगोंके आँसू ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Myself, the jackal, you all, and all the kinsmen of this one, with all our merits and sins, are on the same road (that this one has taken).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं च क्रोष्टुकश्चैव यूयं ये चास्य बान्धवाः ॥ ७८ ॥  
@@ -1670,6 +1907,15 @@ _गीधने कहा—_ तुमलोगोंके आँसू ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this reason one possessed of wisdom should, from a distance, avoid behaviour that displeases others, harsh speeches, the infliction of injury on others, the enjoyment of other people's wives, and sin and falsehood. Carefully seek righteousness, truth, the good of others, justice, compassion for all creatures, sincerity, and honesty. They, incur sin who, while living, do not cast their eyes upon their mothers and fathers and kinsmen and friends. What will you do, by crying, for him after death, that sees not with his eyes and that stirs not in the least?' Thus addressed, the men, overwhelmed with sorrow and burning with grief on account of their affection for the child, departed for their homes, leaving the body (on the crematorium). [^g12_12_153_8_n1]
+
+[^g12_12_153_8_n1]: Literally, 'by giving up their own bodies'.
+
+"The jackal said, 'Alas, terrible is the world of mortals! Here no creature can escape. Every creature's period of life, again, is short. Beloved friends are always departing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1697,6 +1943,11 @@ _गीधने कहा—_ तुमलोगोंके आँसू ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It abounds with vanities and falsehoods, with accusations and evil reports.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मं सत्यं श्रुतं न्याय्यं महतीं प्राणिनां दयाम् ॥ ८० ॥  
@@ -1723,6 +1974,11 @@ _गीधने कहा—_ तुमलोगोंके आँसू ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding again this incident that enhances pain and grief, I do not for a moment like this world of men. Alas, fie on you, ye men, that thus turn back, like foolish persons, at the vulture's bidding, though you are burning with grief on account of the death of this child. Ye cruel wights, how can you go away, casting off parental affection upon hearing the words of a sinful vulture of uncleansed soul? Happiness is followed by misery, and misery by happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातरं पितरं वापि बान्धवान् सुहृदस्तथा ॥ ८१ ॥  
@@ -1748,6 +2004,11 @@ _गीधने कहा—_ तुमलोगोंके आँसू ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this world which is enveloped by both happiness and misery, none of these two exists uninterruptedly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1807,6 +2068,11 @@ _गीधने कहा—_ तुमलोगोंके आँसू ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye men of little understanding, whither would ye go, casting off on the bare ground this child of so much beauty, this son that is an ornament of your race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारुणो मर्त्यलोकोऽयं सर्वप्राणिविनाशनः ।  
@@ -1855,6 +2121,11 @@ _तब सियारने कहा—_ यह मर्त्यलोक �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily, I cannot dispel the idea from my mind that this child endued with comeliness and youth and blazing with beauty is alive. It is not meet that he should die. It seems that ye are sure to obtain happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो धिग् गृध्रवाक्येन यथैवाबुद्धयस्तथा ॥ ८६ ॥  
@@ -1880,6 +2151,11 @@ _तब सियारने कहा—_ यह मर्त्यलोक �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye that are afflicted with grief on account of the death of this child will surely have good luck today.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1934,6 +2210,11 @@ _तब सियारने कहा—_ यह मर्त्यलोक �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Anticipating the probability of inconvenience and pain (if you remain here for the night) and fixing your hearts on your own comfort, whither would you, like persons of little intelligence, go, leaving this darling?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं क्षितितले त्यक्त्वा बालं रूपसमन्वितम् ॥ ८९ ॥  
@@ -1984,6 +2265,13 @@ _तब सियारने कहा—_ यह मर्त्यलोक �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g12_12_153_9_n1]
+
+[^g12_12_153_9_n1]: i.e., he is sure to come back to life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रशोकाभितप्तानां मृतानामद्य वः क्षमम्।  
@@ -2012,6 +2300,11 @@ _तब सियारने कहा—_ यह मर्त्यलोक �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Even thus, O king, the kinsmen of the deceased child, unable to decide upon what they should do, were, for accomplishment of his own purpose, induced by that sinful jackal who uttered agreeable falsehoods, that denizens of the crematorium who wandered every night in quest of food, to stay in that place.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा धर्मविरोधेन प्रियमिथ्याभिधायिना ।  
@@ -2038,6 +2331,11 @@ _भीष्मजीने कहा—_ राजन्! वह सिया�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The vulture said, 'Dreadful is this spot, this wilderness, that resounds with the screech of owls and teems with spirits and Yakshas and Rakshasas. Terrible and awful, its aspect is like that of a mass of blue clouds. Casting off the dead body, finish the funeral rites. Indeed, throwing away the body, accomplish those rites before the sun sets and before the points of the horizon become enveloped in gloom. The hawks are uttering their harsh cries. Jackals are howling fiercely. Lions are roaring. The sun is setting.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2085,6 +2383,11 @@ _तब गीधने कहा—_ मनुष्यो! यह वन्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The trees on the crematorium are assuming a dark hue in consequence of the blue smoke of the funeral pyres.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भानुर्यावत् प्रयात्यस्तं यावच्च विमला दिशः।  
@@ -2131,6 +2434,11 @@ _तब गीधने कहा—_ मनुष्यो! यह वन्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The carnivorous denizens of this place, afflicted with hunger, are yelling in rage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिताधूमेन नीलेन संरज्यन्ते च पादपाः।  
@@ -2156,6 +2464,13 @@ _तब गीधने कहा—_ मनुष्यो! यह वन्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All those creatures of horrible forms that live in this frightful place, all those carnivorous animals of grim features that haunt this desert, will soon assail you. This wilderness is certainly frightful. Danger will overtake you. Indeed, if you listen to these false and fruitless words of the jackal against your own good sense, verily, all of you are sure to be destroyed.'
+
+"The jackal said, 'Stay where you are! There is no fear even in this desert as long as the sun shines. Till the god of day sets, do ye remain here hopefully, induced by parental affection. Without any fear, indulging in lamentations as ye please, continue to look at this child with eyes of affection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2197,6 +2512,11 @@ _तब गीधने कहा—_ मनुष्यो! यह वन्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Frightful though this wilderness be, no danger will overtake you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि जम्बुकवाक्यानि निष्फलान्यनृतानि च।  
@@ -2225,6 +2545,11 @@ _तब गीधने कहा—_ मनुष्यो! यह वन्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In reality this wilderness presents an aspect of quiet and peace. It is here that the Pitris by thousands took leave of the world. Wait as long as the sun shines.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2259,6 +2584,11 @@ _सियार बोला—_ ठहरो, ठहरो। जबतक य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What are this vulture's words to you?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि गृध्रस्य वाक्यानि तीव्राणि रभसानि च।  
@@ -2284,6 +2614,13 @@ _सियार बोला—_ ठहरो, ठहरो। जबतक य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If with stupefied understandings ye accept the cruel and harsh speeches of the vulture, then your child will never come back to life!'
+
+"Bhishma continued, 'The vulture then addressed those men, saying that the sun had set. The jackal said that it was not so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृध्रोऽस्तमित्याह गतो गतो नेति च जम्बुकः।  
@@ -2303,6 +2640,11 @@ _भीष्मजी कहते हैं—_ राजन्! वे गी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both the vulture and the jackal felt the pangs of hunger and thus addressed the kinsmen of the dead child.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2350,6 +2692,11 @@ _भीष्मजी कहते हैं—_ राजन्! वे गी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both of them had girded up their loins for accomplishing their respective purposes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोकदैन्यसमाविष्टा रुदन्तस्तस्थिरे तदा ।  
@@ -2371,6 +2718,11 @@ _भीष्मजी कहते हैं—_ राजन्! वे गी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Exhausted with hunger and thirst, they thus disputed, having recourse to the scriptures. Moved (alternately) by these words, sweet as nectar, of those two creatures, viz., the bird and the beast, both of whom were endued with the wisdom of knowledge, the kinsmen at one time wished to go away and at another to stay there. At last, moved by grief and cheerlessness, they waited there, indulging in bitter lamentations. They did not know that the boast and the bird, skilled in accomplishing their own purposes, had only stupefied them (by their addresses). While the bird and the beast, both possessed of wisdom.. were thus disputing and while the kinsmen of the deceased child sat listening to them, the great god Sankara, urged by his divine spouse (Uma), came there with eyes bathed in tears of compassion. Addressing the kinsmen of the deceased child, the god said, 'I am Sankara the giver of boons.' With hearts heavy with grief, those men prostrated themselves before the great deity and said unto him in reply, 'Bereft of this one who was our only child, all of us are at the point of death. It behoveth thee to grant us life by granting life to this our son.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2422,6 +2774,11 @@ _भीष्मजी कहते हैं—_ राजन्! वे गी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus solicited, the illustrious deity, taking up a quantity of water in his hands granted unto that dead child life extending for a hundred years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स भगवान् वारिपूर्णेन चक्षुषा ॥ ११३ ॥  
@@ -2447,6 +2804,11 @@ _भीष्मजी कहते हैं—_ राजन्! वे गी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ever employed in the good of all creatures, the illustrious wielder of Pinaka granted a boon unto both the jackal and the vulture in consequence of which their hunger was appeased. Filled with delight and having achieved great prosperity, the men bowed unto the god. Crowned with success, they then, O king, left that spot in great joy. Through persistent hopefulness and firm resolution and the grace of the great god, the fruits of one's acts are obtained without delay. Behold, the combination of circumstances and the resolution of those kinsmen. While they were crying with agonised hearts, their tears were wiped and dried up.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2556,6 +2918,11 @@ _भीष्मजी कहते हैं—_ राजन्! वे गी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, how within only a short time, through their steadiness of resolution, they obtained the grace of Sankara, and their afflictions dispelled, they were made happy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसादं शङ्करात् प्राप्य दुःखिताः सुखमाप्नुवन्।  
@@ -2576,6 +2943,11 @@ _भीष्मजी कहते हैं—_ राजन्! वे गी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, through Sankara's grace, O chief of the Bharatas, those sorrowing kinsmen were filled with amazement and delight at the restoration of their child to life. Then, O king, casting off that grief of which their child had been the cause, those Brahmanas, filled with delight, quickly went back to their town taking the restored child with them. Behaviour like this has been laid down for all the four orders. By frequently listening to this auspicious story fraught with virtue, profit, and salvation, a man obtains happiness both here and hereafter.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

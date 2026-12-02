@@ -59,6 +59,15 @@ _राजा युधिष्ठिरने पूछा—_ पिताम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Time, which is destructive of every created thing, is passing on. Tell me, O grandsire, what is that good thing which should be sought.' [^g12_12_175_1_n1]
+
+[^g12_12_175_1_n1]: i.e., coursing on, without waiting for any one.
+
+"Bhishma said, 'In this connection, O king, is cited the old narrative of a discourse between sire and son, O Yudhishthira! A certain Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -78,6 +87,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Partha, who was devoted to the study of the Vedas, got a very intelligent son who (for this) was called Medhavin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +186,17 @@ _पुत्र बोला—_ पिताजी! मनुष्यों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One day, the son, well conversant with the truths of the religion of Emancipation, and acquainted also with the affairs of the world, addressed his sire devoted to the study of the Vedas.' [^g12_12_175_2_n1]
+
+[^g12_12_175_2_n1]: Literally, intelligent.
+
+"The son said, 'What should a wise man do, O father, seeing that the period of human life is passing away so very quickly? O father, tell me the course of duties that one should perform, without omitting to mention the fruits. Having listened to thee, I desire to observe those duties.'
+
+"The sire said, 'O son, observing the Brahmacharya mode of life, one should first study the Vedas. He should then wish for children for rescuing his ancestors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदानधीत्य ब्रह्मचर्येण पुत्र  
@@ -210,6 +235,13 @@ _पिताने कहा—_ बेटा! द्विजको चाह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Setting up his fire next, he should seek to perform the (prescribed) sacrifices according to due rites. At last, he should enter the forest for devoting himself to contemplation.'
+
+"The son said, 'When the world is thus surrounded on all sides and is thus assailed, and when such irresistible things of fatal consequences fall upon it, how can you say these words so calmly?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +298,13 @@ _पिताने पूछा—_ बेटा! तुम मुझे भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The sire said, How is the world assailed? What is that by which it is surrounded? What, again, are those irresistible things of fatal consequences that fall upon it? Why dost thou frighten me thus?'
+
+"The son said, 'Death is that by which the world is assailed. Decrepitude encompasses it. Those irresistible things that come and go away are the nights (that are continually lessening the period of human life). When I know that Death tarries for none (but approaches steadily towards every creature), how can I pass my time without covering myself with the garb of knowledge?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृत्युनाभ्याहतो लोको जरया परिवारितः।  
@@ -286,6 +325,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When each succeeding night, passing away lessens the allotted period of one's existence, the man of wisdom should regard the day to be fruitless. (When death is approaching steadily) who is there that would, like a fish in a shallow water, feel happy? Death comes to a man before his desires have been gratified.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +396,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Death snatches away a person when he is engaged in plucking flowers and when his heart is otherwise set, like a tigress bearing away a ram.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (यस्यां रात्र्यां व्यतीतायां न किंचिच्छुभमाचरेत्।)  
@@ -415,6 +464,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, this very day, accomplish that which is for thy good. Let not this Death come to thee. Death drags its victims before their acts are accomplished. The acts of tomorrow should be done today, those of the afternoon in the forenoon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यैव कुरु यच्छ्रेयो मा त्वां कालोऽत्यगादयम्।  
@@ -455,6 +509,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Death does not wait to see whether the acts of its victim have all been accomplished or not. Who knows that Death will not come to him even today?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +568,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In prime of age one should betake oneself to the practice of virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोहेन हि समाविष्टः पुत्रदारार्थमुद्यतः।  
@@ -534,6 +598,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Life is transitory. If virtue be practised, fame here and felicity hereafter will be the consequences. Overwhelmed by ignorance, one is ready to exert oneself for sons and wives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पुत्रपशुसम्पन्नं व्यासक्तमनसं नरम्।  
@@ -558,6 +627,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Achieving virtuous or vicious acts, one brings them up and aggrandises them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -680,6 +754,13 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a tiger bearing away a sleeping deer, Death snatches away the man addicted to the gratification of desire and engaged in the enjoyment of sons and animals. Before he has been able to pluck the flowers upon which he has set his heart, before he has been gratified by the acquisition of the objects of his desire, Death bears him away like a tiger bearing away its prey. Death overpowers a man while the latter is stilt in the midst of the happiness that accrues from the gratification of desire, and while, still thinking, 'This has been done; this is to be done; this has been half-done.' Death bears away the man, however designated according to his profession, attached to his field, his shop, or his home, before he has obtained the fruit of his acts. Death bears away the weak, the strong, the brave, the timid, the idiotic, and the learned, before any of these obtains the fruits of his acts. When death, decrepitude, disease, and sorrow arising from diverse causes, are all residing in thy body, how is it that thou livest as if thou art perfectly hale? As soon as a creature is born, Decrepitude and Death pursue him for (effecting) his destruction. All existent things, mobile and immobile, are affected by these two. The attachment which one feels for dwelling in villages and towns (in the midst of fellowmen) is said to be the very mouth of Death.
+
+The forest, on the other hand, is regarded as the fold within which the senses may be penned.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातमेवान्तकोऽन्ताय जरा चान्वेति देहिनम्।  
@@ -705,6 +786,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is declared by the Srutis. The attachment a person feels for dwelling in a village or town (in the midst of men) is like a cord that binds him effectually.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृत्योर्वा मुखमेतद् वै या ग्रामे वसतो रतिः।  
@@ -729,6 +815,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that are good break that cord and attain to emancipation, while they that are wicked do not succeed in breaking them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -783,6 +874,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who never injures living creatures by thought, word, or deed, is never injured by such agencies as are destructive of life and property.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मृत्युसेनामायान्तीं जातु कश्चित् प्रबाधते।  
@@ -833,6 +929,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nothing can resist the messengers (Disease and Decrepitude) of Death when they advance except Truth which devours Untruth. In Truth is immortality. For these reasons one should practise the vow of Truth; one should devote oneself to a union with Truth; one should accept Truth for one's Veda; and restraining one's senses, one should vanquish the Destroyer by Truth. Both Immortality and Death are planted in the body. One comes to Death through ignorance and loss of judgment; while Immortality is achieved through Truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमृतं चैव मृत्युश्च द्वयं देहे प्रतिष्ठितम्।  
@@ -861,6 +962,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, therefore, abstain from injury and seek to achieve Truth, and transgressing the sway of desire and wrath, regard pleasure and pain with an equal eye, and attaining tranquillity, avoid Death like an immortal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं ह्यहिंस्रः सत्यार्थी कामक्रोधबहिष्कृतः।  
@@ -886,6 +992,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the advent of that season when the sun will progress towards the north, I shall restraining my senses, set to the performance of the Santi-sacrifice, the Brahma-sacrifice, the Mind-sacrifice, and the Work-sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शान्तियज्ञरतो दान्तो ब्रह्मयज्ञे स्थितो मुनिः।  
@@ -910,6 +1021,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How can one like me worship his Maker in animal-sacrifices involving cruelty, or sacrifices of the body, such as Pisachas only can perform and such as produce fruits that are transitory?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -960,6 +1076,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That person whose words, thoughts, penances, renunciation, and yoga meditation, all rest on Brahma, succeeds in earning the highest good. There is no eye which is equal to (the eye of) Knowledge. There is no penance like (that involved in) Truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1013,6 +1134,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no sorrow equal to (that involved in) attachment. There is no happiness (that which is obtainable from) renunciation. I have sprung from Brahma through Brahma. I shall devote myself to Brahma, though I am childless. I shall return to Brahma. I do not require a son for rescuing me. A Brahmana can have no wealth like to the state of being alone, the state in consequence of which he is capable of regarding everything with an equal eye, the practice of truthfulness, good behaviour, patience, abstention from injury, simplicity, and avoidance of all rites and visible sacrifices. What use hast thou, O Brahmana, of wealth or kinsmen and relatives, of wives, when thou shalt have to die? Seek thy Self which is concealed in a cave. Where are thy grandsires and where thy sire?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतादृशं ब्राह्मणस्यास्ति वित्तं  
@@ -1041,6 +1167,11 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Do thou also, O monarch, conduct thyself in that way in which the sire (in this story), conducts himself, devoted to the religion of Truth, after having listened to the speech of his son.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

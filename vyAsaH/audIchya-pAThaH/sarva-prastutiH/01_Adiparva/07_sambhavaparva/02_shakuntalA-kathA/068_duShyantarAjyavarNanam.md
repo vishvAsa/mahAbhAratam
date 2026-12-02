@@ -33,6 +33,13 @@ title_full = "068 राजा दुष्यन्तकी अद्भुत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Janamejaya said, 'O Brahmana, I have, indeed, heard from thee this account of the incarnation, according to their portions, of the gods, the Danavas, the Rakshasas, and also of the Gandharvas and the Apsaras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्तः श्रुतमिदं ब्रह्मन् देवदानवरक्षसाम्।  
@@ -65,6 +72,11 @@ _जनमेजय बोले—_ ब्रह्मन्! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I however, again desire to hear of the dynasty of the Kurus from the very beginning. Therefore, O Brahmana, speak of this in the presence of all these regenerate Rishis.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं तु भूय इच्छामि कुरूणां वंशमादितः।  
@@ -89,6 +101,13 @@ _जनमेजय बोले—_ ब्रह्मन्! मैंने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'O exalted one of Bharata's race, the founder of the Paurava line was Dushmanta gifted with great energy. And he was the protector of the earth bounded by the four seas. And that king had full sway over four quarters of this world. And he was the lord also of various regions in the midst of the sea. And that great oppressor of all foes had sway over the countries even of the Mlechchhas.
+
+"And during his rule there were no men of mixed castes, no tillers of the soil (for the land, of itself, yielded produce), no workers of mines (for the surface of the earth yielded in abundance), and no sinful men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +170,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All were virtuous, and did everything from virtuous motives, O tiger among men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वर्णसंकरकरो न कृष्याकरकृज्जनः।  
@@ -177,6 +201,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There was no fear of thieves, O dear one, no fear of famine, no fear off disease. And all four orders took pleasure in doing their respective duties and never performed religious acts for obtaining fruition of desires.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +237,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And his subjects, depending upon him, never entertained any fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वधर्मे रेमिरे वर्णा दैवे कर्मणि निःस्पृहाः।  
@@ -232,6 +266,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Parjanya (Indra) poured showers at the proper time, and the produce of the fields was always pulpy and juicy. And the earth was full of all kinds of wealth and all kinds of animals. And the Brahmanas were always engaged in their duties and they were always truthful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +330,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the youthful monarch was endued with wonderful prowess and a physical frame hard as the thunderbolt, so that he could, taking up the mountain Mandara with its forests and bushes, support it on his arms. And he was well-skilled in four kinds of encounters with the mace (hurling it at foes at a distance, striking at those that are near, whirling it in the midst of many, and driving the foe before). And he was skilled also in the use of all kinds of weapons and in riding elephants and horses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्यम्य मन्दरं दोर्भ्यां वहेत् सवनकाननम्।  
@@ -334,6 +378,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in strength he was like unto Vishnu, in splendour like unto the maker of day, in gravity like unto the ocean, and in patience, like unto the earth. And the monarch was loved by all his subjects, and he ruled his contented people virtuously.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

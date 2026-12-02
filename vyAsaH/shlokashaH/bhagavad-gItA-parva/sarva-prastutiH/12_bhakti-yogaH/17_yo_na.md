@@ -45,6 +45,11 @@ title = "17 यो न"
 'grieved' by common sorrows which cause grief among men, as the loss of wife, son, fortune etc.; who 'does not desire' anything like wife, son,
 fortune etc.; not already acired by him; who 'renounces good and evil,' i.e., who renounces both merit and demerit because, like demert, merit also causes bondage, there being no difference between them in this respect - he who is like this and devoted to Me is dear to Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Who exults not, hates not, grieves not, craves not, the renouncer of good and evil, that Bhakta is dear to Me.'
+</details>
 </details>
 
 </div>
@@ -117,11 +122,30 @@ who is full of devotion-he is dear to Me.
 शुभाशुभपरित्यागी भक्तिमान्यः स मे प्रियः।
 </details>
 
+
 <details><summary>रामरायः - १७</summary>
 
 य इति। न हृष्यति, कर्मी तु कर्मपरिकरादिप्राप्तौ हृष्यत्येव, प्रायश्चित्तानिष्टप्राप्तौ द्वेष्ट्येव, कर्मभ्रंशे शोचत्येव, कर्मपरिसमाप्त्या- दिकं काङ्क्षत्येव, अशुभं कर्म त्यजन्नपि शुभं कर्म न त्यजत्येव, कर्मत्यागे कर्मित्वासिद्धेः। य एवंविधो भक्तिमान् ज्ञानवान् , स मे प्रियः ॥१७॥
 
 [[५८४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who neither rejoices, nor hates, nor grieves, nor desires, renouncing good and evil, he who is full of devotion is dear to Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+य इति । यो ब्रह्मविद्यतिः स्वयं परेच्छया अनिच्छया वा प्राप्तेपीष्टे वस्तुनि न हृष्यति । परप्रयत्नेनापि तत्र हर्षं न करोतीत्यर्थः । तथैवानिष्टं प्राप्य न द्वेष्टि । स्वानिष्टप्रापकेष्वनिष्टेर्थे अप्रीतिं न करोतीत्यर्थः । महत्यनर्थे संप्राप्ते सति न शोचति स्वनिष्ठया धैर्येण च तद्विषयात्मज्ञानबलेनापि च स्वयमश्रुमोक्षं विलापं च न करोतीत्यर्थः । तथा प्राप्तस्यानर्थस्य निवृत्तिं न काङ्क्षति । प्रारब्धभोगक्षयमन्तरा वाञ्छामात्रेण तन्निवृत्तेरसंभवात्तितिक्षया तत्प्रतीकाराय न किंचिद्यतत इत्यर्थः । किंच शुभाशुभपरित्यागी शुभानि पुण्यान्यशुभानि पापान्यज्ञानसहभावीनि इच्छयाऽनिच्छया वा चिदाभासेन क्रियमाणानि कर्माण्यकर्मत्वज्ञानेन नाहं कर्तास्मीति परित्यक्तुं स्वस्माद्विश्लेषयितुं शीलमस्यास्तीति शुभाशुभपरित्यागी । देहेन्द्रियादिभिरेव कृतैः कर्मभिः प्रत्यग्दृष्ट्या स्वयं न श्लिष्यत इत्यर्थः । ऽतद्यथा पुष्करपलाशऽ इत्यादिश्रुतेः । य एवंलक्षणो भक्तिमान् ज्ञानवान्यतिः स मे प्रिय इत्युक्त एवार्थः ।  
+इयं ब्रह्मविद्येतेर्लक्षणं विशिष्टतरं विकारहेतुष्वप्यविकारात्मनावस्थानरूपं सर्वप्रत्यक्षमित्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+य इति । इष्टप्राप्तितो न हृष्यति अनिष्टप्राप्तितो न द्वेष्टि । प्रियवस्तुवियोगे न शोचति । न चाप्राप्तं वस्तु किंचिदपि काङ्क्षति ।  
+शुभं कर्म स्वर्गादिप्रापकत्वात्, अशुभं कर्म निरयप्रापकत्वात्, शुभाशुभे कर्मणी परित्यक्तुं संन्यसितुं शीलमस्येति शुभाशुभपरित्यागी यो ऽयमुक्तलक्षणविशिष्टो भक्तिमान् स मे प्रियः ।  
+सर्वत्र समत्वमपि ज्ञानिलक्षणमित्याह—
 </details>
 </details>
 
@@ -139,6 +163,11 @@ who is full of devotion-he is dear to Me.
 
 ॥12.17॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who neither loves nor hates, nor grieves nor desires, who renounces both the auspicious and the inauspicious, and is full of devotion to Me, he is beloved of Me.
+</details>
 </details>
 
 </div>
@@ -148,14 +177,18 @@ who is full of devotion-he is dear to Me.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥12.15 -- 12.20॥ यस्मादित्यादि मे प्रिया इत्यन्तम्। अनिकेतः -- इदमेव मया कर्तव्यम् इति यस्य नास्ति प्रतिज्ञा। यथाप्राप्तहेवाकितया सुखदुःखादिकमुपभुञ्ज्ञानः परमेश्वरविषयसमावेशितहृदयः सुखेनैव प्राप्नोति परमकैवल्यम् इति।  
-  
-॥ शिवम्॥
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 12.17 See Comment under 12.20
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यो न हृष्यति न द्वेष्टि न शोचति न काङ्क्षति ।  
+शुभाशुभफलत्यागी भक्तिमान् यः स मे प्रियः ॥ १७ ॥
 </details>
 </details>
 
@@ -232,6 +265,16 @@ renouncing good and evil, and who is full of devotion, is dear to Me.
 शोचति grieves; न not; काङ्क्षति desires; शुभाशुभपरित्यागी renouncing good and evil; भक्तिमान् full of devotion; यः who; सः he; मे to Me;
 प्रियः dear.Commentary What is described in verse 13 is dealt with at length in this.He does not rejoice when he attains the desirable objects. He does not hate when he gets the undesirable objects. He does not grieve when he parts with his beloved objects. He does not desire the unattained.Subhasubhaparityagi Here is a further description of Sarvarambhaparityagi of verse 16. He who has renounced good and evil actions which produce pleasure and pain is a devotee of the Lord.Such a devotee or knower of Brahman; who is My own Self; is dear to Me.
 (Cf.VII.17IX.29)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who neither rejoices nor dislikes nor grieves nor desires, who renounces good and evil, and who is devoted, is dear to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+He who is full of devotion to me, who feels no joy and no aversion, who does not grieve and does not desire, who abandons (both what is) agreeable and (what is) disagreeable, he is dear to me.
 </details>
 </details>
 

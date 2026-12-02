@@ -42,6 +42,11 @@ title = "04 दम्भो दर्पोऽभिमानश्च"
 'Self-conceit' is the estimation of oneself in a measure not warranted by one's education and birth. 'Wrath' is the sense of antagonism causing injury to others. 'Rudeness' is the nature of causing grief to Sadhus.
 'Ignorance' is incapacity to discriminate between hight and low forms of conduct and principles, and also between what ought to be done and what ought not to be. These are the alities that are found in one born for a demoniac destiny. Asuras are those who rel against the ;ndments of the Lord.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Ostentation, pride, and conceit, ire as also hauteur; and ignorance,—(these), Pārtha! become his who is born of the Non-divine kind.'
+</details>
 </details>
 
 </div>
@@ -133,11 +138,29 @@ sampadam, nature. The conseences of these natures are being stated:
 संबोधयन्विशुद्धमातृकत्वेन तदयोग्यत्वं सूचयति।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 दम्भ इति। धर्मध्वजित्वं धर्म एव ध्वजो धर्मध्वजः, सोऽस्यास्तीति धर्मध्वजी, तत्त्वम्। यथा पार्थादीनां कप्यादयो ध्वजास्तथा ऽस्य धर्म एव ध्वज इत्यर्थः। यथा राजानो ध्वजैः स्वप्रतिष्ठां प्रख्यापयन्ति, तथा अयं धर्मेण स्वप्रतिष्ठां प्रख्यापयतीति भावः। धार्मिकत्वप्रख्यापनाय धर्मानुष्ठानं दम्भ इति यावत्। स्वभिजनः सत्कुलोत्पत्तिः। आदिपदाद् रूपादिग्रहणम्। उत्सेको गर्वः। पूर्वोक्त इति। आत्मनः पूज्यतातिशयभावनेत्यर्थः। क्रोधः इष्टवस्तुविघातादिजन्यो मनोविकारः प्रसिद्धः। येन कर्तव्याकर्तव्यविमूढःसन् मातरं, पितरं, भ्रातरं, सुतं वा हन्ति। परुषवचनं कटुवाक्प्रयोगः। तदेव दर्शयति— यथेति। चक्षुष्मान् काण इति, रूपवान् विरूप इति, उत्तमाभिजनो हीनाभिजन इति च यदुच्यते, तद्वचनं परुषमित्यर्थः। गुणवत्यपि पुरुषे दोषमारोप्य दूषणं पारुष्यमिति यावत्। मिथ्या- प्रत्ययो भ्रमः; कर्तव्ये विषये अकर्तव्यबुद्धिः; अकर्तव्ये च कर्तव्यबुद्धिरित्यर्थः। आसुरीमित्युपलक्षणं राक्षस्याश्च। असुराणामियम् आसुरी॥४॥
 
 [[८१०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Ostentation, arrogance and self-conceit, anger as also insolence, and ignorance, belong to one who is born, O Pârtha, for a demoniac lot.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दम्भ इति । वेषभाषाचारादिभिः स्वस्य महत्त्वसिद्धये स्वेनैव कुलशीलविद्याचारमहत्त्वप्रकटनं दम्भः । विद्यारूपकुलधनकर्मादिनिमित्तश्चित्तोद्रेकः सतामवमानहेतुर्दर्पः । स्वस्मिन्नेवोत्कृष्टत्वबुद्धिरभिमानः । परापकारनिमित्तो महानर्थसंपादने हेतुश्चित्तक्षोभः क्रोधः । परुषो निष्ठुरभाषा तस्य भावः पारुष्यम् । चकारः समुच्चयार्थः । एवकारः स्वप्नेऽप्यस्य न मृदूक्तिरितीतरव्यवच्छेदार्थः । अज्ञानं सदसद्विवेकाभावः चकारात्तत्कार्यं च । दम्भादयोऽज्ञानान्ताः षडेते रजस्तमोधर्माः । आसुरीं संपदं ऽरजो रागात्मकं विद्धि तृष्णासङ्गसमुद्भवम्ऽ इति ऽतमस्त्वज्ञानजं विद्धि मोहनं सर्वदेहिनाम्ऽ इति चोक्तत्वाद्धोरं कर्म कारयितुं पुरुषस्यासून प्राणानिन्द्रियाणि च रात्याकर्षतीत्यसुरः रजोगुणस्तमोगुणश्च तस्य संबन्धिन्यासुरोसंपत्समृद्धिरुत्कर्षस्तामासुरीं संपदमभिजातस्य प्राग्भवीयपापाधिक्याद्रजस्तमोगुणोत्कर्षाधिक्यमभ्यनुसृत्य जातस्य । यद्वा असुराणां संपदासुरो संपत्तां संपदमासुरीमभिजातस्य दुरात्मनो भाव्यनर्थपात्रस्य पुरुषस्य भवन्ति संभवन्तीत्यर्थः ।  
+द्वयोरपि संपदोः कार्यमाह---
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दम्भ इति । धर्मध्वजित्वं दम्भः । विद्याधनस्वजनादिप्रयुक्तो गर्वो दर्पः । स्वस्मिन् सर्वोत्कृष्टत्वाध्यारोपश्च अतिमानः । स्वावरापकारिषु नेत्राद्युत्कटक्षोभहेतुः अन्तःकरणवृत्तिविशेषः क्रोधः । साधून् प्रति परुषवचनमेव च पारुष्यम् । कर्तव्याकर्तव्यविवेकराहित्यमज्ञानम् , एषा संपद्ध्यासुररी । कस्यैतानि विशेषणानि भवन्तीत्यत आह—अभि जातस्येति । हे पार्थ ! असुराणामियमासुरी संपद्राजसी, तामभि जातस्य पुरुषस्य दम्भादीन्यज्ञानान्तानि ज्ञानानधिकारितासूचकानि षड् लिङ्गानि भवन्ति ।  
+अनयोः संपदोः फलमाह—
 </details>
 </details>
 
@@ -154,6 +177,11 @@ sampadam, nature. The conseences of these natures are being stated:
 <details><summary>जयतीर्थः</summary>
 
 ॥16.4॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Hypocrisy, foolhardiness (arrogance), violation of law, wrath, and also harshness, and unwisdom are the qualities of him who is born, O Partha, with the Asura nature.
 </details>
 </details>
 
@@ -258,6 +286,16 @@ and; अभिजातस्य to the one born for; पार्थ O Partha; 
 state;,आसुरीम् demoniacal.Commentary Dambha Hypocrisy. To pretend to be what one is not; to pretend to be religious and pious. It consists of bragging of ones own greatness. Religious hypocrisy is the worst form of hypocrisy. Hypocrisy is a mixture of deceit and falsehood. Those who boast about their own merits will get demerit only.Darpa Arrogance.
 Pride of learning; wealth; high connection; etc. An arrogant man cannot endure to see his fellowmen happy. He is more and more enraged at the fortune of his fellowmen in the matter of learning; happiness and prosperity.Parushyam (in speech) To speak of the blind as having lotuslike eyes; of the ugly as beautiful; of a man of low birth as one of high birth and so on; usually with an ulterior; selfish or evil motive.Ajnanam Ignorance; misconception of ones duties. An ignorant man is blind as to what should be done and what should not be done. There is absence of discrimination. Just as a child will put anything it gets in its hands into its mouth; whether it is clean or dirty; so also is the condition of the ignorant man who is not able to discriminate between the Real and the unreal; the good and the evil; virtue and vice. He is on the path of destruction. He does not know the road that leads to Moskha or liberation. He is drowned in the ocean of this worldly existence.These are the six demonical alities. These evil alities constitute the satanic or demonical wealth. They are obstacles on the path of liberation.By addressing Arjuna as Partha; Lord Krishna implies that Arjuna has no demonical alities in him as he is born in a noble family and is the son of Pritha.People of Asuric nature have no faith.
 They dispute every doctrine. They deny the existence of God. They deny the cycle of the worldprocess; the Vedas and the laws of ethics. Sensual indulgence is their goal. They rob people and take away their neighbours wives. They kill people ruthlessly. They do not believe in reincarnation and in the other world. They have no idea of right conduct; purity and selfrestraint.Asuras are those persons who have waged war and who still wage war with the gods in heaven. Those who are endowed with Asuric tendencies or evil alities are Asuras or demons. They exist in abundance in this iron age. Kamsa was an Asura. Hiranyakasipu was an Asura.Even a man of university alitifactions and titles is a veritable Asura if he is endowed with evil tendencies or Asubha Vasanas.Esoterically; the war between the Asuras and the gods is the internal fight that is ever going on between the pure and the impure tendencies in man; between Sattva and RajasTamas.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Ostentation, arrogance, self-conceit, anger, rudeness, and ignorance belong, O Pārtha, to one who is born for demoniac wealth.
+</details>
+
+<details><summary>Telang</summary>
+
+Ostentatiousness, pride, vanity, anger, and also harshness and ignorance (are) his, O son of Prithâ! who is born to demoniac endowments.
 </details>
 </details>
 

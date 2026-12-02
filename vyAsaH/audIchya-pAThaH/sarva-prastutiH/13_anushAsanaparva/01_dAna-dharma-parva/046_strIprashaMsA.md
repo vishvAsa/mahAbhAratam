@@ -31,6 +31,11 @@ title_full = "046 स्त्रियोंके वस्त्राभू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, They that are conversant with ancient history recite the following verse of Daksha, the son of Prachetas: That maiden, in respect of whom nothing is taken by her kinsmen in the form of dowry cannot be said to be sold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राचेतसस्य वचनं कीर्तयन्ति पुराविदः।  
@@ -65,6 +70,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Respect, kind treatment, and everything else that is agreeable, should all be given unto the maiden whose hand is taken in marriage. Her sire and brothers and father-in-law and husband's brothers should show her every respect and adorn her with ornaments, if they be desirous of reaping benefits, for such conduct on their part always leads to considerable happiness and advantage. If the wife does not like her husband or fails to gladden him, from such dislike and absence of joy, the husband can never have issue for increasing his race. Women, O king, should always be worshipped and treated with affection. There where women are treated with respect, the very deities are said to be filled with joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +128,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There where women are not worshipped, all acts become fruitless. If the women of a family, in consequence of the treatment they receive, grieve and shed tears, that family soon becomes extinct. Those houses that are cursed by women meet with destruction and ruin as if scorched by some Atharvan rite.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +194,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such houses lose their splendour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियः पुंसां परिददे मनुर्जिगमिषुर्दिवम्।  
@@ -211,6 +231,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their growth and prosperity cease. O king, Mann, on the eve of his departure for Heaven, made over women to the care and protection of men, saying that they are weak, that they fall an easy prey to the seductive wiles of men, disposed to accept the love that is offered them, and devoted to truth. There are others among them that are full of malice, covetous of honours, fierce in disposition, unlovable, and impervious to reason. Women, however, deserve to be honoured. Do ye men show them honour. The righteousness of men depends upon women. All pleasures and enjoyments also completely depend upon them. Do ye serve them and worship them. Do ye bend your wills before them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पादनमपत्यस्य जातस्य परिपालनम् ।  
@@ -241,6 +266,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The begetting of offspring, the nursing of children already born, and the accomplishment of all acts necessary for the needs of society, behold, all these have women for their cause. By honouring women, ye are sure to attain to the fruition of all objects. In this connection a princess of the house of Janaka the ruler of the Videhas, sang a verse. It is this: Women have no sacrifices ordained for them. There are no Sraddhas which they are called upon to perform. They are not required to observe any facts. To serve their husbands with reverence and willing obedience is their only duty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदेहराजदुहिता चात्र श्लोकमगायत ॥ १२ ॥  
@@ -268,6 +298,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through the discharge of that duty they succeed in conquering heaven. In childhood, the sire protects her. The husband protects her in youth. When she becomes old, her sons, protect her. At no period of her life does woman deserve to be free. Deities of prosperity are women. The person that desire affluence and prosperity should honour them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता रक्षति कौमारे भर्ता रक्षति यौवने।  
@@ -287,6 +322,15 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By cherishing women, O Bharata, one cherishes the goddess of prosperity herself, and by afflicting her, one is said to afflict the goddess of prosperity.'" [^g13_13_46_1_n1] [^g13_13_46_1_n2]
+
+[^g13_13_46_1_n1]: The maiden may herself accept ornaments. That would not convert the transaction into a sale.
+
+[^g13_13_46_1_n2]: Swalpa-kaupinah literally is covered with a small piece of cloth, hence, capable of being easily seduced.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

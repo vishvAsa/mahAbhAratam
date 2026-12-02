@@ -35,6 +35,13 @@ title_full = "136 भीमसेनके द्वारा कर्णका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'After this, with his sheet loosely hanging down, Adhiratha entered the lists, perspiring and trembling, and supporting himself on a staff.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्रस्तोत्तरपटः सप्रस्वेदः सवेपथुः।  
@@ -156,6 +163,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘अरे ओ सूतपुत्र! तू तो अर्जुनके हाथसे मरने-योग्य भी नहीं है। तुझे तो शीघ्र ही चाबुक हाथमें लेना चाहिये; क्योंकि यही तेरे कुलके अनुरूप है॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रतोदोऽयं प्रगृह्यताम् इत्यत्र प्रतोदः रथवाजिताडनाय कृततोत्रविशेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -226,6 +238,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Seeing him, Karna left his bow and impelled by filial regard bowed down his head still wet with the water of inauguration. And them the charioteer, hurriedly covering his feet with the end of his sheet, addressed Karna crowned with success as his son. And the charioteer embraced Karna and from excess of affection bedewed his head with tears, that head still wet with the water sprinkled over it on account of the coronation as king of Anga. Seeing the charioteer, the Pandava Bhimasena took Karna for a charioteer's son, and said by way of ridicule, 'O son of a charioteer, thou dost not deserve death in fight at the hands of Partha. As befits thy race take thou anon the whip. And, O worst of mortals, surely thou art not worthy to sway the kingdom of Anga, even as a dog doth not deserve the butter placed before the sacrificial fire.' Karna, thus addressed, with slightly quivering lips fetched a deep sigh, looked at the God of the day in the skies. And even as a mad elephant riseth from an assemblage of lotuses, the mighty Duryodhana rose in wrath from among his brothers, and addressed that performer of dreadful deeds, Bhimasena, present there, 'O Vrikodara, it behoveth thee not to speak such words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽब्रवीद् भीमकर्माणं भीमसेनमवस्थितम् ।  
@@ -246,6 +263,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Might is the cardinal virtue of a Kshatriya, and even a Kshatriya of inferior birth deserveth to be fought with. The lineage of heroes, like the sources of a lordly river, is ever unknown. The fire that covereth the whole world riseth from the waters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियाणां बलं ज्येष्ठं योद्धव्यं क्षत्रबन्धुना।  
@@ -262,6 +284,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 क्षत्रियाणां बलं ज्यष्ठं योक्तव्यं क्षत्रबन्धुना।  
 शूराणां च नदीनां च दुर्विदाः प्रभवः किल॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समुत्पिञ्जलिकोऽभवत् इत्यत्र समुत्पिञ्जलिको जनकोलाहलः । ‘जनकोलाहलः प्रोक्तः समुत्पिञ्जलिको बुधैः’ इति निघण्टुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -271,6 +298,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The thunder that slayeth the Danavas was made of a bone of (a mortal named) Dadhichi. The illustrious deity Guha, who combines in his composition the portions of all the other deities is of a lineage unknown.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +324,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some call him the offspring of Agni; some, of Krittika, some, of Rudra, and some of Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आग्नेयः कृत्तिकापुत्रो रौद्रो गाङ्गेय इत्यपि।  
@@ -312,6 +349,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been heard by us that persons born in the Kashatriya order have become Brahmanas. Viswamitra and others (born Kshatriyas) have obtained the eternal Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियेभ्यश्च ये जाता ब्राह्मणास्ते च ते श्रुताः।  
@@ -322,6 +364,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘कितने ही ब्राह्मण क्षत्रियोंसे उत्पन्न हुए हैं, उनका नाम तुमने भी सुना ही होगा तथा विश्वामित्र आदि क्षत्रिय भी अक्षय ब्राह्मणत्वको प्राप्त हो चुके हैं॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्षत्रियासु च ये जाता ब्राह्मणा इत्यत्र क्षत्रियासु जाताः विश्वमित्रसुकन्यापुत्राद्या ऋषयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -331,6 +378,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The foremost of all wielders of weapons, the preceptor Drona hath been born in a waterpot and Kripa of the race of Gotama hath sprung from a clump of heath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +405,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Your own births, ye Pandava princes, are known to me. Can a she-deer bring forth a tiger (like Karna), of the splendour of the Sun, and endued with every auspicious mark, and born also with a natural mail and ear-rings?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवतां च यथा जन्म तदप्यागमितं मया।  
@@ -363,6 +420,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘तुम सब भाइयोंका जन्म जिस प्रकार हुआ है, वह भी मुझे अच्छी तरह मालूम है। समस्त शुभ लक्षणोंसे सुशोभित तथा कुण्डल और कवचके साथ उत्पन्न हुआ सूर्यके समान तेजस्वी कर्ण किसी सूत जातिकी स्त्रीका पुत्र कैसे हो सकता है। क्या कोई हरिणी अपने पेटसे बाघ पैदा कर सकती है?॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मृगी व्याघ्रं प्रसूत इत्यत्र व्याघ्रं व्याघ्र्येव प्रसूयते, न तु मृगी । एवमेतादृशलक्षणभरितकर्णस्य माता क्षत्रियैव भवेदिति भावः ।
 </details>
 </details>
 
@@ -375,6 +437,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This prince among men deserveth the sovereignty of the world, not of Anga only, in consequence of the might of his arm and my swearing to obey him in everything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +471,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If there be anybody here to whom all that I have done unto Karna hath become intolerable, let him ascend his chariot and bend his bow with the help of his feet.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य वा मनुजस्येदं न क्षान्तं मद्विचेष्टितम्।  
@@ -418,6 +490,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 यस्य येन न क्षान्तं न सोढं सोस्मत्समक्षं कार्मुकं पादेन स्पृष्ट्वा अस्मद्वध्यतां वा यातु अस्मान्वा हन्तु इति क्षत्रप्रसिद्धां प्रतिज्ञां करोत्वित्यर्थः ॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यस्य वा मनुजस्येदं न क्षान्तम् इत्यत्र यच्छब्दः किंशब्दार्थे । इदं मद्विचेष्टितं पट्टाभिषेककरणादिकं क्षान्तं कर्णे क्षमां कर्तुं योग्यं न । मदङ्गीकारेण कर्णः सर्वैरपि सोढव्य इति भावः । ॥ इति अशीतितमोऽध्यायः ॥
 </details>
 </details>
 
@@ -448,6 +525,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then there arose a confused murmur amongst the spectators approving of Duryodhana's speech. The sun, however, went down, but prince Duryodhana taking Karna's hand led him out of the arena lighted with countless lamps.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +571,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, the Pandavas also, accompanied by Drona and Kripa and Bhishma, returned to their abodes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेति जनः कश्चित् कश्चित् कर्णेति भारत।  
@@ -528,6 +615,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the people, too, came away, some naming Arjuna, some Karna, and some Duryodhana (as the victor of the day). And Kunti, recognising her son in Karna by the various auspicious marks on his person and beholding him installed in the sovereignty of Anga, was from motherly affection, very pleased. And Duryodhana, O monarch, having obtained Karna (in this way), banished his fears arising out of Arjuna's proficiency in arms. And the heroic Karna, accomplished in arms, began to gratify Duryodhana by sweet speeches, while Yudhishthira was impressed with the belief that there was no warrior on earth like unto Karna.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +674,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 स चापि कर्णोऽपि निश्रमः नितरां श्रमः ॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सावित्रेणेव चन्द्रमा इत्यत्र पञ्चतारेण संयुक्तः सावित्रेण सवितृदत्तकलाप्रकाशेन सहितः चन्द्रमाः द्वितीयचन्द्रमा इव बभौ । ॥ इति अष्टसप्ततितमोऽध्यायः ॥  
+॥ अथ एकोनाशीतितमोऽध्यायः ॥
+
+अद्भ्योऽग्निर्ब्रह्मतः क्षत्रमश्मनो लोहमुत्थितम् । तेषां सर्वत्रगं तेजः स्वासु योनिषु शाम्यति इत्यत्र अद्भ्यः ब्रह्माण्डोदरे गर्भोदकरूपादद्भ्यः अग्निरुत्थितः । २‘तस्मिन्वाग्वम्बुसङ्घर्षे दीप्ततेजा महाबलः । प्रादुर्भूतोर्ध्वशिखः कृत्वा वितिमिरं नभ’ इति मोक्षधर्मे नव(मा)मेऽध्याये उक्तवायुना इतस्ततः सङ्घृष्यमाणगर्भोदकादग्निसृष्टेर्वक्ष्यमाणत्वादद्भ्योऽग्निरित्युक्तम् । अण्डाद्वहिश्चतुर्विंशतितत्वसृष्टौ तु अग्नेराप इति श्रुत्युक्तक्रमेण सृष्टिरिति विवेकः । तेषामग्न्यादीनां सर्वत्रगं तेजः  
+स्वासु योनिषु जलादिषु शाम्यति अकिञ्चित्करं भवति । एवं क्षत्राग्रे क्षत्रा न्यूनसूतादिजातेः सामर्थ्यं नास्तीति कृपोक्तं वाक्यं सत्यम् । मयाऽपि कर्णस्याङ्गराज्यं दीयते । तदा क्षत्रियसाम्यं भविष्यतीति भावेनाह- यद्ययम् इति ।
 </details>
 </details>
 

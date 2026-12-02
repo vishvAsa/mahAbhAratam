@@ -29,6 +29,11 @@ title_full = "019 अष्टावक्र मुनिका वदान्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'I ask, O chief of Bharata's race, what is the origin of the saying, about discharging all duties jointly at the time of a person's taking the hand of his spouse in marriage?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं सहधर्मेति प्रोच्यते भरतर्षभ।  
@@ -53,6 +58,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Is that saying in respect of discharging all duties together, due only to what is laid down by the great Rishis in days of yore, or does it refer to the duty of begetting offspring from religious motives, or has it reference to only the carnal pleasure that is expected from such union? I he doubt that fills my mind in this respect is very great. What is spoken of as joint duties by the sages is in my consideration incorrect. That which is called in this world the union for practising all duties together ceases with death and is not to be seen to subsist hereafter. This union for practising all duties together leads to heaven. But heaven, O grandsire, is attained to by persons that are dead. Of a married couple it is seen that only one dies at a time. Where does the other then remain? Do tell me this. Men attain to diverse kinds of fruits by practising diverse kinds of duties. The occupations again, to which men betake themselves are of diverse kinds. Diverse, again, are the hells to which they go in consequence of such diversity of duties and acts. Women, in particular, the Rishis have said, are false in behaviour. When human beings are such, and when women in particular have been declared in the ordinances to be false, how, O sire, can there be a union between the sexes for purposes of practising all duties together? In the very Vedas one may read that women are false. The word 'Duty', as used in the Vedas, seems to have been coined in the first instance for general application (so that it is applied to practices that have no merit in them).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +190,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence the application of that word to the rites of marriage is, instead of being correct, only a form of speech forcibly applied where application it has none.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनृताः स्त्रिय इत्येवं वेदेष्वपि हि पठ्‌यते।  
@@ -204,6 +219,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The subject seems to me to be inexplicable although I reflect upon it incessantly. O grandsire, O thou of great wisdom, it behoveth thee to expound this to me in detail, clearly and according to what has been laid down in the Sruti.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +250,15 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In fact, do thou explain to me what its characteristics are, and the way in which it has come to pass!' [^g13_13_19_1_n1] [^g13_13_19_1_n2]
+
+[^g13_13_19_1_n1]: I expand this verse a little for bringing out the sense clearly.
+
+[^g13_13_19_1_n2]: The subject propounded by Yudhishthira is this: marriage is always spoken of as a union of the sexes for practising all religious duties together. The king asks, how can this be. Marriage, as seems to him, is a union sought for pleasure. If it be said that the two individuals married together are married for practising religious duties jointly, such practice is suspended by death. Persons act differently and attain to different ends. There is, therefore, no prospect of a reunion after death. When, again, one of them dies, the joint practice of duties can no longer take place. The other objections, urged by Yudhishthira, to the theory of marriage being a union of the sexes for only practising religious duties jointly, are plain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदैतद् यादृशं चैतद् यथा चैतत् प्रवर्तितम्।  
@@ -254,6 +283,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old narrative of the discourse between Ashtavakra and the lady known by the name of Disa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +314,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In days of yore Ashtavakra of severe penances, desirous of marriage, begged the high-souled Rishi Vadanya of his daughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्वेष्टुकामस्तु पुरा अष्टावक्रो महातपाः।  
@@ -304,6 +343,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The name by which the damsel was known was Suprabha. In beauty she was unrivalled on Earth. In virtues, dignity, conduct, and manners, she was superior to all the girls.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +393,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By a glance alone that girl of beautiful eyes had robbed him of his heart even as a delightful grove in spring, adorned with flowers, robs the spectator of his heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिस्तमाह देया मे सुता तुभ्यं हि तच्छृणु।  
@@ -389,6 +438,15 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishi addressed Ashtavakra and said,--Yes, I shall bestow my daughter on thee. Listen, however, to me. Make a journey to the sacred North. Thou wilt see many things there!' [^g13_13_19_2_n1]
+
+[^g13_13_19_2_n1]: The sense is that if after returning from thy journey to that region thou claimest thy bride, thou mayst obtain her from me. Thy journey will be a sort of trial or test to which I mean to put thee.
+
+"Ashtavakra said, 'It behoveth thee to tell me what I shall see in that region. Indeed, I am ready to execute whatever command may be laid upon me by thee.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं द्रष्टव्यं मया तत्र वक्तुमर्हति मे भवान्।  
@@ -413,6 +471,11 @@ _अष्टावक्रने पूछा—_ महर्षे! उत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vadanya said, 'Passing over the dominions of the lord of Treasures thou will cross the Himavat mountains. Thou wilt then behold the plateau on which Rudra resides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +562,11 @@ _वदान्यने कहा—_ वत्स! तुम कुबेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is inhabited by Siddhas and Charanas. It abounds with the associates of Mahadeva, frolicsome and fond of dance and possessed of diverse forms. It is peopled with also many Pisachas, O master, of diverse forms and all daubed with fragrant powders of diverse hues, and dancing with joyous hearts in accompaniment with instruments of different kinds made of brass. Surrounded by these who move with electric rapidity in the mazes of the dance or refrain at times altogether from forward or backward or transverse motion of every kind, Mahadeva dwells there. That delightful spot on the mountains, we have heard, is the favourite abode of the great Deity. It is said that that great god as also his associates are always present there. It was there that the goddess Uma practised the severest austerities for the sake of (obtaining for her lord) the three-eyed Deity. Hence, it is said, that spot is much liked by both Mahadeva and Uma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र देव्या तपस्तप्तं शङ्करार्थं सुदुश्चरम्।  
@@ -520,6 +588,17 @@ _वदान्यने कहा—_ वत्स! तुम कुबेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In days of yore there, on the heights of the Mahaparswa, which are situate to the north of the mountains sacred to Mahadeva, the sessions, and the last Night, and many deities, and many human beings also (of the foremost order), in their embodied forms, had adored Mahadeva. Thou shalt cross that region also in thy northward journey. Thou will then see a beautiful and charming forest blue of hue and resembling a mass of clouds. There, in that forest, thou wilt behold a beautiful female ascetic looking like Sree herself. Venerable in age and highly blessed, she is in the observance of the Diksha. Beholding her there thou shouldst duly worship her with reverence. Returning to this place after having beheld her, thou wilt take the hand of my daughter in marriage. If thou wanteth to make this agreement, proceed then on thy journey and do what I command thee.'" [^g13_13_19_4_n1]
+
+[^g13_13_19_4_n1]: Kala-ratri is the Night that precedes the universal dissolution.
+
+"Ashtavakra said, 'So be it. I shall do thy bidding. Verily, I shall proceed to that region which thou speakest of, O thou of righteous soul. On thy side, let thy words, accord with truth.'"
+
+"Bhishma continued, "The illustrious Ashtavakra set out on his journey.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +703,11 @@ _अष्टावक्र बोले—_ ऐसा ही होगा, म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He proceeded more and more towards the north and at last reached the Himavat mountains peopled by Siddhas and Charanas. Arrived at the Himavat mountains, that foremost of Brahamanas then came upon the sacred river Vahuda whose waters produce great merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽगच्छत् स भगवानुत्तरामुत्तरां दिशम्।  
@@ -651,6 +735,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He bathed in one of the delightful Tirthas of that river, which was free from mud, and gratified the deities with oblations of water. His ablutions being over, he spread a quantity of Kusa grass and laid himself down upon it for resting awhile at his ease. Passing the night in this way, the Brahmana rose with the day. He once more performed his ablutions in the sacred waters of the Vahuda and then ignited his homa fire and worshipped it with the aid of many foremost of Vedic mantras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोके विमले तीर्थे स्नात्वा वै तर्प्य देवताः।  
@@ -672,6 +761,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then worshipped with due rites both Rudra and his spouse Uma, and rested for some more time by the side of that lake in the course of the Vahuda whose shores he had reached. Refreshed by such rest, he set out from that region and then proceeded towards Kailasa. He then beheld a gate of gold that seemed to blaze with beauty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -700,6 +794,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He saw also the Mandakini and the Nalini of the high-souled Kuvera, the Lord of Treasures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽपश्यत् काञ्चनद्वारं दीप्यमानमिव श्रिया।  
@@ -719,6 +818,13 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the Rishi arrived there, all the Rakshasas having Manibhadra for their head, who were engaged in protecting that lake abounding with beautiful lotuses, came out in a body for welcoming and honouring the illustrious traveller.
+
+The Rishi worshipped in return those Rakshasas of terrible prowess and asked them to report, without delay, his arrival unto the Lord of Treasures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +872,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Requested by him to do this, those Rakshasas, O king, said unto him,--King Vaisravana, without waiting for the news from us, is coming of his own accord to thy presence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते राक्षसास्तथा राजन् भगवन्तमथाब्रुवन्।  
@@ -786,6 +897,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious Lord of Treasures is well acquainted with the object of this thy journey. Behold him,--that blessed Master,--who blazes with his own energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितो भगवानस्य कार्यमागमनस्य यत्।  
@@ -805,6 +921,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Vaisravana, approaching the faultless Ashtavakra, duly enquired about his welfare.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -846,6 +967,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The usual enquiries of politeness being over, the Lord of Treasures then addressed the regenerate Rishi, saying,--Welcome art thou here. Do tell me what it is thou seekest at my hands. Inform me of it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवनं प्रविश त्वं मे यथाकामं द्विजोत्तम।  
@@ -866,6 +992,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, O regenerate one, accomplish whatever thou mayst bid me to accomplish. Do thou enter my abode as pleases thee, O foremost of Brahamanas. Duly entertained by me, and after thy business is accomplished, thou mayst go without any obstacles being placed in thy way.--Having said these words, Kuvera took the hand of that foremost of Brahmanas and led him into his palace. He offered him his own seat as also water to wash his feet and the Arghya made of the usual ingredients.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राविशद् भवनं स्वं वै गृहीत्वा तं द्विजोत्तमम्।  
@@ -885,6 +1016,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the two had taken their seats, the Yakshas of Kuvera headed by Manibhadra, and many Gandharvas and Kinnaras, also sat down before them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -907,6 +1043,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After all of them had taken their seats, the Lord of Treasures said these words,--Understanding what thy pleasure is, the diverse tribes of Apsaras will commence their dance. It is meet that I should entertain thee with hospitality and that thou shouldst be served with proper ministrations. Thus addressed, the ascetic Ashtavakra said, in a sweet voice, Let the dance proceed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -938,6 +1079,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Urvara and Misrakesi, and Rambha and Urvasi, and Alumvusha and Ghritachi, and Chitra and Chitrangada and Ruchi, and Manohara and Sukesi and Sumukhi and Hasini and Prabha, and Vidyuta, and Prasami and Danta and Vidyota and Rati,--these and many other beautiful Apsaras began to dance. The Gandharvas played on diverse kinds of musical instruments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -998,6 +1144,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After such excellent music and dance had commenced, the Rishi Ashtavakra of severe penances unconsciously passed a full celestial year there in the abode of king Vaisravana. Then king Vaisravana said unto the Rishi,--O learned Brahmana, behold, a little more than a year has passed away since thy arrival here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वैश्रवणो राजा भगवन्तमुवाच ह।  
@@ -1017,6 +1168,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This music and dance, especially known by the name of Gandharva, is a stealer of the heart (and of time).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1043,6 +1199,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou act as thou wishes or let this go on if that be thy pleasure. Thou art my guest and, therefore, worthy of adoration. This is my house. Givest thou thy commands. We are all bound to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिथिः पूजनीयस्त्वमिदं च भवतो गृहम्।  
@@ -1062,6 +1223,13 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The illustrious Ashtavakra, thus addressed by king Vaisravana, replied unto him, with a pleased heart, saying,--I have been duly honoured by thee.
+
+I desire now, O Lord of Treasures, to go hence. Indeed, I am highly pleased. All this befits thee, O Lord of Treasures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1090,6 +1258,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through thy grace, O illustrious one, and agreeably to the command of the high-souled Rishi Vadanya, I shall now proceed to my journey's end. Let growth and prosperity be thine.--Having said these words, the illustrious Rishi set out of Kuvera's abode and proceeded northwards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतोऽस्मि सदृशं चैव तव सर्वं धनाधिप।  
@@ -1115,6 +1288,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He crossed the Kailasa and the Mandara as also the golden mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1172,6 +1350,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beyond those high and great mountains is situated that excellent region where Mahadeva, dressed as an humble ascetic, has taken up his residence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तं प्रदक्षिणं कृत्वा त्रिः शैलं चोत्तरामुखः।  
@@ -1192,6 +1375,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He circumambulated the spot, with concentrated mind, bending his head in reverence the while. Descending then on the Earth, he considered himself sanctified for having obtained a sight of that holy spot which is the abode of Mahadeva. Having circumambulated that mountain thrice, the Rishi, with face turned towards the north, proceeded with a joyous heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1250,6 +1438,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then beheld another forest that was very delightful in aspect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यान्यपि सुरम्याणि पश्यतः सुबहून्यथ।  
@@ -1269,6 +1462,13 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was adorned with the fruits and roots of every season, and it resounded with the music of winged warblers numbering by thousands. There were many delightful groves throughout the forest. The illustrious Rishi then beheld a charming hermitage. The Rishi saw also many golden hills decked with gems and possessed of diverse forms. In the begemmed soil he saw many lakes and tanks also. And he saw diverse other objects that were exceedingly delightful.
+
+Beholding these things, the mind of that Rishi of cleansed soul became filled with joy. He then saw a beautiful mansion made of gold and adorned with gems of many kinds. Of wonderful structure, that mansion surpassed the place of Kuvera himself in every respect. Around it there were many hills and mounts of jewels and gems.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1290,6 +1490,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many beautiful cars and many heaps of diverse kinds of jewels also were visible in that place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महान्तो यत्र विविधा मणिकाञ्चनपर्वताः।  
@@ -1309,6 +1514,13 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Rishi beheld there the river Mandakini whose waters were strewn with many Mandara flowers. Many gems also were seen there that were self-luminous, and the soil all around was decked with diamonds of diverse species. The palatial mansion which the Rishi saw contained many chambers whose arches were embellished with various kinds of stones. Those chambers were adorned also with nets of pearls interspersed with jewels and gems of different species. Diverse kinds of beautiful objects capable of stealing the heart and the eye, surrounded that palace. That delightful retreat was inhabited by numerous Rishis. Beholding these beautiful sights all around, the Rishi began to think where he would take shelter. Proceeding then to the gate of the mansion, he uttered these words:--Let those that live here know that a guest has come (desirous of shelter). Hearing the voice of the Rishi, a number of maidens came out together from that palace. They were seven in number, O King, of different styles of beauty, all of them were exceedingly charming.
+
+Every one of those maidens upon whom the Rishi cast his eyes, stole his heart. The sage could not, with even his best efforts, control his mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1331,6 +1543,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, at the sight of those maidens of very superior beauty, his heart lost all its tranquillity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1424,6 +1641,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing himself yielding to such influences, the Rishi made a vigorous effort and possessed as he was of great wisdom he at last succeeded in controlling himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तं प्रमदाः प्राहुर्भगवान् प्रविशत्विति।  
@@ -1482,6 +1704,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those damsels then addressed the Rishi, saying,--Let the illustrious one enter. Filled with curiosity in respect of those exceedingly beautiful damsels as also of that palatial mansion, the regenerate Rishi entered as he was bidden. Entering the mansion he beheld an old lady, with indications of decrepitude, attired in white robes and adorned with every kind of ornament. The Rishi blessed her, saying,--Good be to you.--The old lady returned his good wishes in proper form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्तीति तेन चैवोक्ता सा स्त्री प्रत्यवदत् तदा ॥ ७२ ॥  
@@ -1513,6 +1740,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rising up, she offered a seat to the Rishi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाः स्वानालयान् यान्तु एका मामुपतिष्ठतु ॥ ७३ ॥  
@@ -1539,6 +1771,11 @@ _अष्टावक्रने कहा—_ ‘सारी स्त्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having taken his seat, Ashtavakra said,--Let all the damsels go to their respective quarters. Only let one stay here. Let that one remain here who is possessed of wisdom and who has tranquillity of heart. Indeed, let all the others go away at their will.--Thus addressed, all those damsels circumambulated the Rishi and then left the chamber. Only that aged lady remained there. The day quickly passed and night came. The Rishi seated on a splendid bed, addressed the old lady, saying,--O blessed lady, the night is deepening.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1571,6 +1808,13 @@ _अष्टावक्रने कहा—_ ‘सारी स्त्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou address thyself to sleep.
+
+Their conversation being thus put a stop to by the Rishi, the old lady laid herself down on an excellent bed of great splendour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तां संविशन् प्राह शयने भास्वरे तदा ॥ ७५ ॥  
@@ -1596,6 +1840,11 @@ _अष्टावक्रने कहा—_ ‘सारी स्त्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Soon after, she rose from her bed and pretending to tremble with cold, she left it for going to the bed of the Rishi. The illustrious Ashtavakra welcomed her with courtesy. The lady however, stretching her arms, tenderly embraced the Rishi, O foremost of men. Beholding the Rishi quite unmoved and as inanimate as a piece of wood, she became very sorry and began to converse with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1623,6 +1872,11 @@ _अष्टावक्रने कहा—_ ‘सारी स्त्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is no pleasure, save that which waits upon Kama (desire), which women can derive from a person of the other sex.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1658,6 +1912,11 @@ _अष्टावक्रने कहा—_ ‘सारी स्त्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am now under the influence of desire. I seek thee for that reason. Do thou seek me in return. Be cheerful, O learned Rishi, and unite thyself with me. Do thou embrace me, O learned one, for I desire thee greatly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोपागूहद् भुजाभ्यां तु ऋषिं प्रीत्या नरर्षभ।  
@@ -1684,6 +1943,11 @@ _अष्टावक्रने कहा—_ ‘सारी स्त्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of righteous soul, even this union with me is the excellent and desirable reward of those severe penances which thou hast undergone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1721,6 +1985,11 @@ _अष्टावक्रने कहा—_ ‘सारी स्त्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the first sight I have become disposed to seek thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1771,6 +2040,11 @@ _अष्टावक्रने कहा—_ ‘सारी स्त्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou also seek me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमणीये वने विप्र सर्वकामफलप्रदे।  
@@ -1818,6 +2092,11 @@ _अष्टावक्रने कहा—_ ‘सारी स्त्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All this wealth, and everything else of value that thou seest here are mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1879,6 +2158,11 @@ _अष्टावक्र बोले—_ भद्रे! मैं पर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou verily become the lord of all this along with my person and heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भद्रे निर्वेष्टुकामं मां विद्धि सत्येन वै शपे ॥ ८९ ॥  
@@ -1921,6 +2205,15 @@ _अष्टावक्र बोले—_ भद्रे! मैं पर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall gratify every wish of thine. Do thou sport with me, therefore, in these delightful forest, O Brahmana, that are capable of granting every wish. I shall yield thee complete obedience in everything, and thou shall sport with me according to thy pleasure.
+
+All objects of desire that are human or that appertain to heaven shall be enjoyed by us. There is no pleasure more agreeable to women (than that which is derivable from the companionship of a person of the other sex). Verily, congress with a person of the opposite sex is the most delicious fruit of joy that we can reap. When urged by the god of desire, women become very capricious. At such times they do not feel any pain, even if they walk over a desert of burning sand.'"
+
+"Ashtavakra said, 'O blessed lady, I never approach one that is another's spouse. One's congress with another man's wife is condemned by persons conversant with the scriptures on morality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानिलोऽग्निर्न वरुणो न चान्ये त्रिदशा द्विज ॥ ९१ ॥  
@@ -1958,6 +2251,11 @@ _स्त्री बोली—_ ब्रह्मन्! वायु, अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am an utter stranger to enjoyments of every kind. O blessed lady, know that I have become desirous of wedlock for obtaining offspring. I swear by truth itself. Through the aid of offspring righteously obtained, I shall proceed to those regions of felicity which cannot be attained without such aid. O good lady, know what is consistent with morality, and knowing it, desist from thy efforts.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2000,6 +2298,15 @@ _स्त्री बोली—_ ब्रह्मन्! वायु, अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The lady said, 'The very deities of wind and fire and water, or the other celestials, O regenerate one, are not so agreeable to women as the deity of desire. Verily, women are exceedingly fond of sexual congress. Among a thousand women, or, perhaps, among hundreds of thousands, sometimes only one may be found that is devoted to her husband. When under the influence of desire, they care not for family or father or mother or brother or husband or sons or husband's brother (but pursue the way that desire points out). Verily, in pursuit of what they consider happiness, they destroy the family (to which they belong by birth or marriage) even as many queenly rivers eat away the banks that contain them. The Creator himself had said this, quickly marking the faults of women.'" [^g13_13_19_8_n1]
+
+[^g13_13_19_8_n1]: A woman is said to destroy a family by staining it with her unchastity.
+
+"Bhishma continued, 'The Rishi, bent upon finding out the faults of women, then addressed that lady, saying,--Cease to speak to me in this strain. Yearning springs from liking.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स ऋषिरेकाग्रस्तां स्त्रियं प्रत्यभाषत।  
@@ -2024,6 +2331,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब ऋष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me what (else) I am to do. --That lady then said in return,--O illustrious one, thou shalt see according to time and place (as do whether I have anything agreeable in me). Do thou only live here (for some time).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2050,6 +2362,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब ऋष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O highly blessed one, and I shall regard myself amply rewarded.--Thus addressed by her, the regenerate Rishi, O Yudhishthira, expressed his resolution to comply with her request, saying,--Verily, I shall dwell with thee in this place as long as I can venture to do so.--The Rishi then, beholding that lady afflicted with decrepitude, began to reflect earnestly on the matter. He seemed to be even tortured by his thoughts. The eyes of that foremost of Brahmanas failed to derive any delight from those parts of that lady's person whereupon they were cast. On the other hand, his glances seemed to be dispelled by the ugliness of those particular limbs.--This lady is certainly the goddess of this palace. Has she been made ugly through some curse. It is not proper that I should hastily ascertain the cause of this.--Reflecting upon this in the secrecy of his heart, and curious to know the reason, the Rishi passed the rest of that day in an anxious state.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मर्षिस्तामथोवाच स तथेति युधिष्ठिर।  
@@ -2069,6 +2386,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब ऋष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The lady then addressed him, saying,--O illustrious one, behold the aspect of the Sun reddened by the evening clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2115,6 +2437,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब ऋष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What service shall I do unto thee.--The Rishi addressed her, saying,--.'Fetch water for my ablutions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतेयं गृहस्यास्य शापात् किं नु विरूपिता।  
@@ -2154,6 +2481,13 @@ _भीष्मजी कहते हैं—_ राजन्! तब ऋष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having bathed, I shall say my evening prayers, restraining my tongue and the senses.'" [^g13_13_19_9_n1]
+
+[^g13_13_19_9_n1]: Both the vernacular translators have totally misunderstood the second line. Asyatam is explained by the commentator as tushnim sthiyatam. Ruchitahchcchandah means chcchandah or yearning arises from ruchi or like. What the Rishi says is Asyet I do not yearn after thy company, for I do not like thee. Of course, if, after staying with thee for some time, I begin to like thee, I may then feel a yearning for thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -139,6 +139,15 @@ _शमीकने कहा—_ बेटा! मैं जानता हू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'And Sringin then replied to his father, saying, 'Whether this be an act of rashness, O father, or an improper act that I have done, whether thou likest it or dislikest it, the words spoken by me shall never be in vain. O father, I tell thee (a curse) can never be otherwise. I have never spoken a lie even in jest.'
+
+"And Samika said, 'Dear child, I know that thou art of great prowess, and truthful in speech. Thou hast never spoken falsehood before, so that thy curse shall never be falsified. The son, even when he attaineth to age, should yet be always counselled by the father, so that crowned with good qualities he may acquire great renown.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं पुनर्बाल एव त्वं तपसा भावितः सदा।  
@@ -188,6 +197,11 @@ _शमीकने कहा—_ बेटा! मैं जानता हू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A child as thou art, how much more dost thou stand in need of counsel?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +259,11 @@ _शमीकने कहा—_ बेटा! मैं जानता हू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art ever engaged in ascetic penances. The wrath of even the illustrious ones possessing the six attributes increaseth greatly. O thou foremost of ordinance-observing persons, seeing that thou art my son and a minor too, and beholding also thy rashness, I see that I must counsel thee. Live thou, O son, inclined to peace and eating fruits and roots of the forest. Kill this thy anger and destroy not the fruit of thy ascetic acts in this way. Wrath surely decreaseth the virtue that ascetics acquire with great pains. And then for those deprived of virtue, the blessed state existeth not. Peacefulness ever giveth success to forgiving ascetics. Therefore, becoming forgiving in thy temper and conquering thy passions, shouldst thou always live. By forgiveness shalt thou obtain worlds that are beyond the reach of Brahman himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शम एव यतीनां हि क्षमिणां सिद्धिकारकः।  
@@ -264,6 +283,11 @@ _शमीकने कहा—_ बेटा! मैं जानता हू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having adopted peacefulness myself, and with a desire also for doing good as much as lies in my power, I must do something; even must I send to that king, telling him, 'O monarch, thou hast been cursed by my son of tender years and undeveloped intellect, in wrath, at seeing thy act of disrespect towards myself.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +358,11 @@ _शमीकने कहा—_ बेटा! मैं जानता हू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'And that great ascetic, observer of vows, moved by kindness, sent with proper instructions a disciple of his to king Parikshit. And he sent his disciple Gaurmukha of good manners and engaged also in ascetic penances, instructing him to first enquire about the welfare of the king and then to communicate the real message.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमादिश्य शिष्यं स प्रेषयामास सुव्रतः।  
@@ -355,6 +384,13 @@ _उग्रश्रवाजी कहते हैं—_ उत्तम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that disciple soon approached that monarch, the head of the Kuru race. And he entered the king's palace having first sent notice of his arrival through the servant in attendance at the gate.
+
+"And the twice-born Gaurmukha was duly worshipped by the monarch. And after resting for a while, he detailed fully to the king, in the presence of his ministers, the words of Samika, of cruel import, exactly as he had been instructed.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +459,11 @@ _उग्रश्रवाजी कहते हैं—_ उत्तम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And Gaurmukha said, 'O king of kings, there is a Rishi, Samika, by name, of virtuous soul, his passions under control, peaceful, and given up to hard ascetic devotions, living in thy dominions! By thee, O tiger among men, was placed on the shoulders of that Rishi observing at present the vow of silence, a dead snake, with the end of thy bow! He himself forgave thee that act. But his son could not.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शमीको नाम राजेन्द्र वर्तते विषये तव ॥ १७ ॥  
@@ -462,6 +503,11 @@ _गौरमुख बोला—_ महाराज! आपके राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And by the latter hast thou today been cursed, O king of kings, without the knowledge of his father, to the effect that within seven nights hence, shall (the snake) Takshaka cause thy death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन शप्तोऽसि राजेन्द्र पितुरज्ञातमद्य वै।  
@@ -476,6 +522,11 @@ _गौरमुख बोला—_ महाराज! आपके राज�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तेन च पितुरज्ञातं यथा स्यात्तथा शप्तोऽसि ॥२०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पितुरज्ञातमद्य वै इत्यत्र अज्ञातं यथा भवति तथा ।
 </details>
 </details>
 
@@ -538,6 +589,11 @@ _गौरमुख बोला—_ महाराज! आपके राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Samika repeatedly asked his son to save thee, but there is none to falsify his son's curse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति श्रुत्वा वचो घोरं स राजा कुरुनन्दनः।  
@@ -595,6 +651,11 @@ _उग्रश्रवाजी कहते हैं—_ यह घोर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And because he hath been unable to pacify his son possessed by anger, therefore have I been sent to thee, O king, for thy good!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुक्रोशात्मतां तस्य शमीकस्यावधार्य च।  
@@ -619,6 +680,11 @@ _उग्रश्रवाजी कहते हैं—_ यह घोर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And that king of the Kuru race, himself engaged in ascetic practices, having heard these cruel words and recollecting his own sinful act, became exceedingly sorry. And the king, learning that foremost of Rishis in the forest had been observing the vow of silence, was doubly afflicted with sorrow and seeing the kindness of the Rishi Samika, and considering his own sinful act towards him, the king became very repentant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +726,13 @@ _उग्रश्रवाजी कहते हैं—_ यह घोर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king looking like a very god, did not grieve so much for hearing of his death as for having done that act to the Rishi.'
+
+"And then the king sent away Gaurmukha, saying, 'Let the worshipful one (Samika) be gracious to me!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंश्च गतमात्रेऽथ राजा गौरमुखे तदा।  
@@ -679,6 +752,11 @@ _उग्रश्रवाजी कहते हैं—_ यह घोर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when Gaurmukha had gone away, the king, in great anxiety, without loss of time, consulted his ministers. And having consulted them, the king, himself wise in counsels, caused a mansion to be erected upon one solitary column. It was well-guarded day and night.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -704,6 +782,11 @@ _उग्रश्रवाजी कहते हैं—_ यह घोर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And for its protection were placed there physicians and medicines, and Brahmanas skilled in mantras all around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -745,6 +828,11 @@ _उग्रश्रवाजी कहते हैं—_ यह घोर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the monarch, protected on all sides, discharged his kingly duties from that place surrounded by his virtuous ministers. And no one could approach that best of kings there. The air even could not go there, being prevented from entering.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैनं कश्चिदारूढं लभते राजसत्तमम्।  
@@ -769,6 +857,11 @@ _उग्रश्रवाजी कहते हैं—_ यह घोर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And when the seventh day had arrived, that best of Brahmanas, the learned Kasyapa was coming (towards the king's residence), desirous of treating the king (after the snake-bite).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -795,6 +888,11 @@ _उग्रश्रवाजी कहते हैं—_ यह घोर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He had heard all that had taken place, viz., that Takshaka, that first of snakes, would send that best of monarchs to the presence of Yama (Death). And he thought, I would cure the monarch after he is bit by that first of snakes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं हि तेन तदभूद् यथा तं राजसत्तमम्।  
@@ -814,6 +912,11 @@ _उग्रश्रवाजी कहते हैं—_ यह घोर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By that I may have wealth and may acquire virtue also.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -841,6 +944,13 @@ _उग्रश्रवाजी कहते हैं—_ यह घोर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But that prince of snakes, Takshaka, in the form of an old Brahmana, saw Kasyapa approaching on his way, his heart set upon curing the king. And the prince of snakes then spake unto that bull among Munis, Kasyapa, saying, 'Whither dost thou go with such speed? What, besides, is the business upon which thou art intent?'
+
+"And Kasyapa, thus addressed, replied, 'Takshaka, by his poison, will today burn king Parikshit of the Kuru race, that oppressor of all enemies. I go with speed, O amiable one, to cure, without loss of time, the king of immeasurable prowess, the sole representative of the Pandava race, after he is bit by the same Takshaka like to Agni himself in energy.' And Takshaka answered, 'I am that Takshaka, O Brahmana, who shall burn that lord of the earth. Stop, for thou art unable to cure one bit by me.' And Kasyapa rejoined, 'I am sure that, possessed (that I am) of the power of learning, going thither I shall cure that monarch bit by thee.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

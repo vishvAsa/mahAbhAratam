@@ -29,6 +29,11 @@ title_full = "025 कौरव-पाण्डव-सैनिकोंके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Each resembling Yama or Vaisravana, they proceeded to battle, striking fear into the hearts of the hostile soldiers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महद् भैरवमासीन्नः संनिवृत्तेषु पाण्डुषु।  
@@ -126,6 +131,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Prabhadrakas of the Kamvoja country, numbering six thousand, with upraised weapons, with excellent steeds of diverse hues on their gold-decked cars, with stretched bows and making their foes tremble with their showers of arrows and resolved to die together, followed Dhristadyumna. Excellent steeds of the hue of tawny silk, decked with beautiful chains of gold, cheerfully bore Chekitana. Arjuna's maternal uncle Purujit, otherwise called Kuntibhoja, came borne by excellent steeds of the colour of the rainbow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्मर्षणो भीममभ्यगच्छत् सुतस्तव।  
@@ -151,6 +161,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Steeds of the colour of star-bespangled firmament bore to battle king Rochamana. Steeds of the hue of the red deer, with white streaks over their bodies, bore the Panchala prince Singhasena, the son of Gopati. That tiger among the Panchalas who is known by the name of Janamejaya, had excellent steeds of the hue of mustard flowers. Fleet, gigantic and dark blue steeds decked with chains of gold, with backs of the hue of curd and faces of the hue of the moon, bore with great speed the ruler of the Panchalas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +233,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Brave steeds with beautiful heads, (white) as the stalks of reeds, and a splendour resembling that of the firmament or the lotus, bore Dandadhara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं शैनेयः शरव्रातैः क्रुद्धः क्रुद्धमवारयत्।  
@@ -244,6 +264,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Light brown steeds with backs of the hue of the mouse, and with necks proudly drawn up, bore Vyaghradatta to battle. Dark-spotted steeds bore that tiger among men, viz., Sudhanwan, the prince of Panchala.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्धवः क्षत्रवर्माणमायान्तं निशितैः शरैः।  
@@ -263,6 +288,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of fierce impetuosity resembling that of Indra's thunder, beautiful steeds of the hue of Indragopakas, with variegated patches, bore Chitrayudha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +319,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Decked with golden chains, steeds whose bellies were of the hue of the Chakravaka bore Sukshatra, the son of the ruler of the Kosalas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +364,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beautiful and tall steeds of variegated hue and gigantic bodies, exceedingly docile, and decked with chains of gold, bore Satyadhriti accomplished in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +416,17 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sukla advanced to battle with his standard and armour and bow and steeds all of the same white hue. Steeds born on the sea-coast and white as the moon, bore Chandrasena of fierce energy, the son of Samudrasena. Steeds of the hue of the blue lotus and decked with ornaments of gold and adorned with beautiful floral wreaths, bore Saiva owning a beautiful car to battle. Superior steeds of the hue of Kalaya flowers, with white and red streaks, bore Rathasena difficult of being resisted in battle. White steeds bore that king who slew the Patachcharas and who is regarded as the bravest of men. Superior steeds of the hue of Kinsuka flowers bore Chitrayudha decked with beautiful garlands and owning beautiful armour and weapons and standard. King Nila advanced to battle, with standard and armour and bow and banner and steeds all of the same blue colour. Chitra advanced to battle with car-fence and standard and bow all decked with diverse kinds of gems, and beautiful steeds and banner.
+
+Excellent steeds of the hue of the lotus bore Hemavarna, the son of Rochamana. Chargers, capable of bearing all kinds of weapons, of brave achievements in battle, possessed of vertebral columns of the hue of reeds, having white testicles, and endued with the colour of the hen's egg, bore Dandaketu. The mighty Sarangadhwaja, endued with wealth of energy, the king of the Pandyas, on steeds of the hue of the moon's rays and decked with armour set with stones of lapis lazuli, advanced upon Drona, stretching his excellent bow. His country having been invaded and his kinsmen having fled, his father had been slain by Krishna in battle. Obtaining weapons then from Bhishma and Drona, Rama and Kripa, prince Sarangadhwaja became, in weapons, the equal of Rukmi and Karna and Arjuna and Achyuta. He then desired to destroy the city of Dwaraka and subjugate the whole world. Wise friends, however, from desire of doing him good, counselled him against that course. Giving up all thoughts of revenge, he is now ruling his own dominions. Steeds that were all of the hue of the Atrusa flower bore a hundred and forty thousand principle car-warriors that followed that Sarangadhwaja, the king of the Pandyas. Steeds of diverse hues and diverse kinds of forces, bore the heroic Ghatotkacha.
+
+Mighty steeds of gigantic size, of the Aratta breed, bore the mighty-armed Vrihanta of red eyes mounted on his golden car, that prince, viz., who, rejecting the opinions of all the Bharatas, hath singly, from his reverence for Yudhishthira. gone over to him, abandoning all his cherished desire. Superior steeds of the hue of gold, followed that foremost of kings viz., the virtuous Yudhishthira at his back. Large number of Prabhadrakas, of celestial shapes, advanced to battle, with steeds of diverse excellent colours. All of them owning standards of gold and prepared to struggle vigorously, proceeded with Bhimasena, and wore the aspect, O monarch, of the denizens of heaven with Indra at their head. That assembled host of Prabhadrakas was much liked by Dhristadyumna.'
+
+"Bharadwaja's son, however, O monarch, surpassed all the warriors in splendour. His standard, with a black deer-skin waving on its top and the beautiful water-pot, O monarch, that it bore, looked exceedingly beautiful. And Bhimasena's standard, bearing the device of a gigantic lion in silver with its eyes made of lapis lazuli, looked exceedingly resplendent. The standard of Yudhishthira of great energy, bearing the device of a golden moon with planets around it, looked very beautiful. Two large and beautiful kettle-drums, called Nanda and Upananda, were tied to it. Played upon by machinery, these produced excellent music that enhanced the delight of all who heard it. For terrifying the foe, we beheld that tall and fierce standard of Nakula, placed on his car bearing the device of a Sarabha with its back made of gold. A beautiful silver swan with bells and banner terrible to look at and enhancing the grief of the foe, was seen on Sahadeva's standard. The standards of the five sons of Draupadi bore on them the excellent images of Dharma, Marut, Sakra, and the twin Aswins. On the car, O king, of the youthful Abhimanyu was an excellent standard that bore a golden peacock, which was bright as heated gold. On Ghatotkacha's standard, O king, a vulture shone brightly, and his steeds also were capable of going everywhere at will, like those of Ravana in days of yore. In Yudhishthira's hands was the celestial bow called Mahendra; and in the hands of Bhimasena, O king, was the celestial bow called Vayavya. For the protection of the three worlds Brahman created a bow. That celestial and indestructible bow was held by Phalguni. The Vaishnava bow was held by Nakula, and the bow called Aswina was held by Sahadeva. That celestial and terrible bow called the Paulastya, was held by Ghatotkacha. The five jewels of bows born by the five sons of Draupadi were the Raudra, the Agneya, the Kauverya, the Yamya, and the Girisa. That excellent and best of bows, called the Raudra, which Rohini's son (Valadeva) had obtained, the latter gave unto the high-souled son of Subhadra, having been gratified with him. These and many other standards decked with gold, were seen there, belonging to brave warriors, all of which enhanced the fear of their foes. The host commanded by Drona, which numbered not a single coward, and in which countless standards rising together seemed to obstruct the welkin, then looked, O monarch, like images on a canvas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं धर्मराजो बहुभिर्मर्मभिद्भिरवाकिरत् ।  
@@ -395,6 +446,13 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We heard the names and lineage, O king, of brave warriors rushing towards Drona in that battle like to what is heard, O monarch, at a self-choice. [^g7_7_23_3_n1]
+
+[^g7_7_23_3_n1]: The custom, when one warrior attacked another, was invariably to give his name and lineage before striking.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +480,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then royal Drupada advanced against him at the head of a mighty division.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव राजा बाह्लीको राजानं द्रुपदं शरैः।  
@@ -447,6 +510,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The encounter between those two old men at the heads of their respective forces became terrible like that between two mighty leaders, with rent temples, of two elephantine herds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +542,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vinda and Anuvinda of Avanti, with their troops encountered Virata, the ruler of Matsyas at the head of his forces, like Indra and Agni in days of old encountering the (Asura) Vali.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विन्दानुविन्दावावन्त्यौ विराटं मत्स्यमार्च्छताम् ।  
@@ -493,6 +566,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That awful encounter between the Matsyas and the Kekayas, in which steeds and car-warriors and elephants fought most fearlessly, resembled that between the gods and the Asuras in days of old.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +603,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhutakarman, otherwise called Sabhapati, kept away from Drona. Nakula's son Satanika, as the latter advanced, scattering showers of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाकुलिं तु शतानीकं भूतकर्मा सभापतिः।  
@@ -556,6 +639,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the heir of Nakula, with three broad-headed shafts of great sharpness, deprived Bhutakarman of both his arms and head in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नकुलदायादस्त्रिभिर्भल्लैः सुसंशितैः ।  
@@ -582,6 +670,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vivinsati resisted the heroic Sutasoma of great prowess, as the latter advanced towards Drona, scattering showers of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुतसोमं तु विक्रान्तमायान्तं तं शरौघिणम्।  
@@ -601,6 +694,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sutasoma, however, excited with wrath, pierced his uncle Vivinsati with straight arrows, and cased in mail, stood ready for the combat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +725,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhimaratha, (brother of Duryodhana), with six sharp shafts of great swiftness and made wholly of iron, despatched Salwa along with his steeds and charioteer to Yama's abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -659,6 +762,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Chitrasena's son, O king, opposed thy (grand) son Srutakarman as the latter came, borne by steeds, looking like peacocks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतकर्माणमायान्तं मयूरसदृशैर्हयैः ।  
@@ -685,6 +793,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those two grandsons of thine, both difficult of being vanquished in battle, and each desirous of slaying the other, fought vigorously for the success of the objects of their respective sires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ पौत्रौ तव दुर्धर्षौ परस्परवधैषिणौ।  
@@ -710,6 +823,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Prativindhya staying at the van of that dreadful battle, Drona's son (Aswatthaman), desirous of protecting the honour of his sire, resisted the former with his shafts. Prativindhya, then, excited with rage pierced Aswatthaman, bearing on his standard the device of a lion's tail and staying in battle for the sake of his father, with many sharp shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +875,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The (eldest) son of Draupadi then scattered over Drona's son showers of arrows, like a sower, O bull among men, scattering seeds on the soil at the sowing season.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवपन्निव बीजानि बीजकाले नरर्षभ।  
@@ -782,6 +905,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Duhsasana resisted the mighty car-warrior Srutakirti, the son of Arjuna by Draupadi, as the latter was rushing towards Drona. That son of Arjuna, however, who was equal to Arjuna himself, cutting off the former's bow and standard and charioteer with three broad-headed arrows of great sharpness, proceeded against Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -835,6 +963,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duryodhana's son, Lakshmana, resisted the slayer of the Patachcharas,--him, that is, O king, who is regarded by both the armies as the bravest of the brave. The latter, however, cutting off both the bow and the standard of Lakshmana, and showering upon him many arrows, flared up with splendour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु शूरतमो राजन्नुभयोः सेनयोर्मतः।  
@@ -874,6 +1007,13 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The youthful Vikarna of great wisdom resisted Sikhandin, the youthful son of Yajnasena, as the latter advanced in that battle.
+
+Yajnasena's son then covered the former with showers of arrows. The mighty son Vikarna, baffling those arrowy showers, looked resplendent on the field of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -921,6 +1061,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Angada resisted with showers of arrows the heroic Uttamaujas in that battle as the latter rushed towards Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गदोऽभिमुखं वीरमुत्तमौजसमाहवे ।  
@@ -961,6 +1106,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That encounter between those two lions among men became frightful, and it filled both them and the troops with great zeal. The great bowman Durmukha, endued with great might, resisted with his shafts the heroic Purujit as the latter proceeded towards Drona. Furujit struck Durmukha between his eye-brows with a long shaft.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्मुखस्तु महेष्वासो वीरं पुरुजितं बली।  
@@ -981,6 +1131,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, Durmukha's face looked beautiful like a lotus with its stalk.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दुर्मुखं भ्रुवोर्मध्ये नाराचेनाभ्यताडयत्।  
@@ -1000,6 +1155,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Karna resisted with showers of arrows the five Kekaya brothers, owning red standards, as they proceeded towards Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1047,6 +1207,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Scorched with the arrowy showers of Karna, those five brothers covered Karna with their arrows. Karna, in return, repeatedly covered them with showers of arrows. Covered with arrows, neither Karna nor the five brother could be seen with their steeds, charioteers, standards, and cars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव कर्णो न ते पञ्च ददृशुर्बाणसंवृताः।  
@@ -1066,6 +1231,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy sons, Durjaya, Jaya, and Vijaya, resisted Nila, and the ruler of the Kasis, and Jayatsena, three against.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1087,6 +1257,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the combat between those warriors deepened and gladdened the hearts of the spectators like those between a lion, a tiger, and a wolf on the one side and a bear, a buffalo, and a bull on the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् युद्धमभवद् घोरमीक्षितृप्रीतिवर्धनम् ।  
@@ -1106,6 +1281,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The brothers Kshemadhurti and Vrihanta mangled Satyaki of the Satwata race with their keen arrows, as the latter proceeded against Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1133,6 +1313,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The battle between those two on one side and Satyaki on the other became exceedingly wonderful to behold, like that between a lion and two mighty elephants with rent temples in the forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोस्तस्य च तद् युद्धमत्यद्भुतमिवाभवत्।  
@@ -1152,6 +1337,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king of the Chedis, excited with wrath, and shooting many warriors, kept away from Drona, king Amvashtha, that hero who always delighted, in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1178,6 +1368,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Amvashtha pierced his antagonist with a long arrow capable of penetrating into the very bones. Thereupon, the latter, with bow and arrow loosened from his grasp, fell down from his car on the ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1209,6 +1404,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The noble Kripa, son of Saradwata, with many small arrows resisted Vardhakshemi of the Vrishni race who was the embodiment of wrath (in battle). They that looked at Kripa, son of Saradwata, with many small arrows, resisted Vardhakshemi of the Vrishni race who was the embodiment of wrath (in battle). They that looked at Kripa and Vardhakshemi, those heroes conversant with every mode of warfare, thus engaged in encountering each other, became so absorbed in it that, they could not attend to anything else.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1261,6 +1461,13 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Somadatta's son, for enhancing the glory of Drona, resisted king Manimat of great activity as the latter came to fight. Then Manimat quickly cut off the bowstring, the standard, the banner, the charioteer and the umbrella of Somadatta's son and caused them to fall down from the latter's car.
+
+The son of Somadatta then, bearing the device of the sacrificial stake on his standard, that slayer of foes, quickly jumping down from his car, cut off with his large swords, his antagonist with his steeds, charioteer, standard, and car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1328,6 +1535,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Re-ascending then upon his own car, and taking up another bow, and guiding his steeds himself, he began, O monarch, to consume the Pandava host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथं च स्वं समास्थाय धनुरादाय चापरम्।  
@@ -1347,6 +1559,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vrishasena (the son of Karna), competent for the feat, resisted with showers of arrows king Pandava who was rushing to battle like Indra himself following the Asuras for smiting them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1377,6 +1594,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With maces and spiked bludgeons, and swords and axes and stones, short clubs and mallets, and discs, short arrows and battle-axes with dust and wind, and fire and water, and ashes and brick-bats, and straw and trees, afflicting and smitting, and breaking, and slaying and routing the foe, and hurling them on the hostile ranks, and terrifying them therewith, came Ghatotkacha, desirous of getting at Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1418,6 +1640,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Rakshasa Alambusha, however, excited with rage, encountered him with diverse weapons and diverse accoutrements of war. And the battle that took place between those two foremost of Rakshasas resembled that which took place in days of old between Samvara and the chief of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1467,6 +1694,13 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus blessed be thou, took place hundreds of single combats between car-warriors and elephants, and steeds and foot-soldiers of thy army and theirs in the midst of the dreadful general engagement.
+
+Indeed, such a battle was never seen or heard of before as that which then took place between those warriors that were bent upon Drona's destruction and protection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (भारद्वाजस्तु सेनान्यं धृष्टद्युम्नं महारथम्।  
@@ -1488,6 +1722,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, many were the encounters that were then seen on all parts of field, some of which were terrible, some beautiful, and some exceedingly fierce, O lord.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

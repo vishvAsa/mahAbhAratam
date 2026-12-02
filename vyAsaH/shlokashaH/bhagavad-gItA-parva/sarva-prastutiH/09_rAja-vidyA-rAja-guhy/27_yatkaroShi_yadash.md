@@ -40,6 +40,11 @@ title = "27 यत्करोषि यदश्नासि"
 
 9.27 Whatsoever worldly work you do for the sustenance of the body, whatsoever you set aside for the sustenance of the body, whatsoever Vedic acts, obligatory and occasional, like offerings, charity and austerity you practise - do all that as an offering to Me. 'Arpana' is offering. Do all acts, secular and Vedic, as if the doer, the enjoyer and the worshipped were all offerings to Me. The import is this: The divinities etc., who are the objects of sacrificial worship, charities etc., and you, the agent and experiencer - all belong to Me and have their essence, existence and actions dependent on Me. Thus only to Me, the supreme Principal (Sesi) and supreme agent, offer everything - yourself as the agent, experiencer and worshipper, all the host of divinities who are the object of worship and the sum of actions constituting the worship. Actuated by overwhelming love, contemplate yourself and other factors such as the objects of worship, as dependent on Me as My Sesas, and hence as of a nature that finds delight only in subservience to Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Whatsoever thou dost do, dost eat, dost oblate, dost give, dost do of tapas, Kaunteya!, do thou that, as dedication (to Me).’footnote{Cp. XII-6; and XVIII-65. Bh: Gī and Śāṇḍ: Sū: 64. And Vide Bhāg: III-9-13: Pumṣām ato etc.’}
+</details>
 </details>
 
 </div>
@@ -120,9 +125,27 @@ when you act thus.'
 पृथग्व्यापारः कश्चित्कर्तव्य इत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २७</summary>
 
 यदिति।\[अत इति।\] यत एवं भक्तकर्तृकपत्राद्युपहरणेनापीश्वरस्तुष्टस्तस्मै भक्ताय महाफलं प्रदत्ते, तस्मादित्यर्थः। यद् युद्धादिकं गमनादिकं वा कर्म करोषि, स्वतो यदृच्छया प्राप्तं यदन्नं व्रीह्यादिकमश्नासि, यदाज्यादिकं जुहोषि अग्नौ प्रक्षिपसि। इदमेवाह— श्रौतं स्मार्तं वा हवनं निर्वर्तयसीति। श्रुतिस्मृतिसिद्धां होमक्रियां निष्पादयसीत्यर्थः। मदर्पणमिति। ईश्वरार्पणमस्त्विति मनःशुद्धिपूर्वकं मह्यं समर्पयेत्यर्थः। एवं सति फलसङ्गत्यागो भवतीति भावः॥२७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whatever thou doest, whatever thou eatest, whatever thou sacrificest, whatever thou givest, in whatever austerity thou engagest, do it as an offering to Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यदिति । विहितमलोकविद्विष्टं यल्लौकिकं कर्म करोषि, यच्च शास्त्रीयमनायासलब्धमन्नमश्नासि, यच्च चरुपुरोडाशादिहोम्यमग्न्यादिदेवताभ्यो जुहोषि, यच्च पात्रेभ्य ओदनोदकधनधान्यकन्यागवादिविशिष्टं द्रव्यं ददासि, यच्च तपस्यसि संध्यावन्दनादिवेदाध्ययनादि वा व्रतोपवासादिकं वा तपः करोषि, लौकिकं वैदिकं च यद्यत्कर्म करोषि तत्सर्वं मदर्पणं कुरुष्व । ब्रह्मार्पणबुद्ध्यैव सर्वं कर्म कुरुष्वेत्यर्थः ।  
+श्रौतं स्मार्तं वाऽन्यद्वापीश्वरार्पणबुद्ध्या कर्म कुर्वतस्तदनुष्ठितेः फलमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदि । हे कौन्तेय ! विहितमविहितं वा देहेन्द्रियादिचेष्टारूपात्मकं कर्म यत्करोषि, प्राप्तं प्राप्तं यदश्नासि, श्रौतं स्मार्तं वा यज्जुहोषि, ब्राह्मणादिभ्यो हिरण्यान्नादि यद्ददासि, कृच्छ्रचान्द्रायणादि यत्तपस्यसि, तत्सर्वं मदर्पणं कुरुष्व समर्पयेत्यर्थः ।  
+त्वदर्पणबुद्ध्या सर्वं कुर्वतो मम किं स्यादित्याकाङ्क्षायां कर्मणां मयि समर्पितत्वात् निर्मुक्तकर्मबन्धनो भूत्वा विदेहमुक्तो भवसीत्याह—
 </details>
 </details>
 
@@ -142,6 +165,11 @@ when you act thus.'
 पूर्वमेवोक्तत्वाद्व्यर्थमुत्तरमित्यत आह -- **अत** इति। सामान्यमुक्त्वा
 विशेषे निगमनमेतदिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whatsoever thou dost, whatsoever thou eatest, whatsoever thou offerest into the fire, whatsoever thou givest, whatsoever thou practisest as austerity, O Kunti's son, that do thou resign to Me.
+</details>
 </details>
 
 </div>
@@ -151,12 +179,30 @@ when you act thus.'
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥9.27 -- 9.28॥ यदपि अन्यत् कर्म; तदपि महेश्वरस्वात्मार्चनरूपं; तस्यैव सर्वत्रोद्देशात् इत्याह -- यत् करोषीति। शुभाशुभेति। देवतान्तरयाजिनो यतो मितमनोरथाः फलं लघयन्ति; अतस्त्वं सर्वं प्रागुक्तोपदेशक्रमेण मदर्पणं मन्मयत्वेन भावन +++(S omits मन्मयत्वेन भावनम्)+++ कुरु। एष एव च संन्यासयोग इति विस्तीर्णं विस्पष्टप्रायं पुरस्तादेव।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 9.27 See Comment under 9.28
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यत् करोषि यदश्नासि यज्जुहोषि ददासि यत् ।  
+यत् तपस्यसि कौन्तेय तत् कुरुष्व मदर्पणम् ॥ २८ ॥
+
+यत् करोषि तत्तत्फलार्थितया यत् कर्म अनुतिष्ठसि, यच्च अश्नासि  
+तत्तत्कर्मफलभूतमुपभुञ्जे, तत् सर्वं मदर्पणं कुरु मयि  
+ब्रह्मस्वरूपेऽर्पणं मदात्मकप्रतिपत्त्या निवेदनं यस्य, तत्
+
+प्. २१४) तादृशं कुरु संपादय । तच्च कार्यं ज्ञानरहितानां  
+नानाफलहेतुत्वेन व्यवस्थितं विवृणोति यत् जुहोषि तेषु तेषु यज्ञेषु  
+तत्तद्देवतातर्पणार्थं यदग्नौ हवनक्रियया क्षिपसि, यच्च  
+अनतर्वेद्यादौ तदासि पात्रेभ्यः प्रयच्छसि यत् तपोनियमविशेषं  
+चरसि; तत् सर्वं मदर्पणं कुरु । यज्ञदानतपोलक्षणासु क्रियासु  
+अवश्यकर्तव्यासु तत्तत्फलाभिकाङ्क्षाकार्पण्यपरिहारेण  
+मत्स्वरूपानुभवमेव एकं फलमवलम्बस्वेत्यर्थः ॥ २८ ॥
 </details>
 </details>
 
@@ -250,6 +296,16 @@ whatever gift you make and what-ever austerity you perform, O son of Kunti, do t
 whatever; यत् whatever; तपस्यसि thou practisest as austerity; कौन्तेय O Kaunteya; तत् that; कुरुष्व do; मदर्पणम् offering unto Me.Commentary Consecrate all acts to the Lord. Then you will be freed from the bondage of Karma. You will have freedom in action. He who tries to live in the spirit of this verse will be able to do selfsurrender unto the Lord.
 Gradually he ascends the spiritual path step by step. His greedy nature is slowly dissolved now. He always gives. He is not eager to take. His whole life with all its actions; thoughts and feelings; is dedicated to the service of the Lord eventually. He lives for the Lord only. He works for the Lord only. There is not a bit of egoism now. His whole nature is transformed into divinity. When actions are dedicated to the Lord; there is no rirth for you. This is the simplest method of Yoga. Do not waste your time any longer. Take it up from today.All actions; all results and all rewards will go to the Lord. There is no separte living for the individual. Just as the river joins the sea abandoning its own name and form so also the individual soul joins the Supreme Soul giving up his own name and form; his own egoistic desires and egoism. The individual will has become one with the cosmic will.Whatever thou doest of thy own sweet will; whatever thou offerest in sacrifice as enjoined in the scriptures; whatever thou givest -- such things as gold; rice; ghee;
 clothes; etc.; to the Brahmins and others -- whatever austerity such as the ChandrayanaVrata (to destroy sin); control of the senses; etc.; thou doest; do thou all these as an offering unto Me. (Cf.V.32XII.6and8)Now listen to what you will gain by doing thus.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever you do, or eat, or sacrifice, or give, whatever austerity you perform, that, O son of Kuntī, offer unto Me.
+</details>
+
+<details><summary>Telang</summary>
+
+Whatever you do, O son of Kuntî! whatever you eat, whatever sacrifice you make, whatever you give, whatever penance you perform, do that as offered to me.
 </details>
 </details>
 

@@ -40,6 +40,11 @@ title = "38 विषयेन्द्रियसंयोगाद्यत�
 
 18.38 That which at the 'beginning,' i.e., at the time of experience looks like elixir because of the contact of senses with their objects agreable to them, but 'at the end,' i.e., when satiation or further incapacity to enjoy due to over-indulgence in them occurs, looks life poison - that pleasure is said to be Rajasika. In this latter state these so-called enjoyments cause the misery of Naraka.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is declared Rājasa-Happiness, which by contact of sense with object, is at first as nectar, but venom in the end.'
+</details>
 </details>
 
 </div>
@@ -108,6 +113,7 @@ its conseent hell etc.
 परिणामे त्वैहिकपारत्रिकदुःखावहत्वाद्विषमिव तत्सुखं राजसं स्मृतम्।
 </details>
 
+
 <details><summary>रामरायः - ३८</summary>
 
 विषयेति। यद् विषयेन्द्रियसंयोगाज्जायत इति शेषः, तत् सुखमग्रेऽमृतोपमं परिणामे विषमिव भवति, तत् सुखं राजसं स्मृतम्। अग्रेऽमृतोपमं परिणामे विषायितं च विषयेन्द्रियसंयोगजं सुखं राजसमित्यर्थः। विषयानुभवसुखं राजसमिति यावत्। विषया- णामिन्द्रियैः सह संयोगः, विषयैः सहेन्द्रियाणां संयोगः, विषयाणामिन्द्रियाणां च परस्परं संयोग इति वा विषयेन्द्रियसंयोगः। श्रोत्रा- दिभिरिन्द्रियैः शब्दादिषु विषयेष्विष्टेषु गृह्यमाणेषु सत्सु यत् सुखं बुद्धौ जायते तदित्यर्थः। प्रथमक्षण इति। उत्पत्तिक्षण इत्यर्थः। अमृतोपमम् अमृततुल्यम्। बलेति। विषयसुखविशेषस्य स्त्रीसम्भोगजसुखस्य बलादिनाशहेतुत्वं प्रसिद्धमेवेति भावः। बलं देहशक्तिः, वीर्यमिन्द्रियशक्तिः, रूपं सौन्दर्यं, प्रज्ञा सदसद्विवेचनचातुर्यं ग्रहणशक्तिर्वा, मेधा धारणशक्तिः, धनं प्रसिद्धम् , उत्साह उद्यमः, एतेषां हानिं प्रति हेतुत्वात्। दृश्यन्ते हि स्त्रीलम्पटा बलवीर्यादिरहिताः। एवं बलवीर्यादिनाशकत्वेन विषतौल्यमुक्त्वा प्रकारान्तरेण विषतौल्य- माह— अधर्मेति। दुःखहेतुत्वरूपमपि विषतौल्यमस्तीत्यर्थः। परस्त्रीसम्भोगादिजन्यसुखस्य, दिवाग्रहणामावास्यादिसामयिकस्वस्त्री- सम्भोगजन्यसुखस्य चाधर्मत्वेन नरकादिहेतुत्वमस्तीति भावः। नरकं यमलोकयातना। आदिपदात् स्थावरादिजन्मप्राप्तिः। तदुप- भोगेति। विषयोपभोगेत्यर्थः। परिणामः परिपाकः, तद्रूपोऽन्तो नाशः, तस्मिन् परिणामान्ते। न च— एवं स्त्रीसुखमेव राजसम् , न तु विषयसुखसामान्यमिति— वाच्यम् ; सर्वस्मिन्नपि विषयसुखे अग्रेऽमृतोपमत्वस्य परिणामे विषोपमत्वस्य विषयेन्द्रियसंयोगजन्यत्वस्य च सत्त्वात्। कथमिति चेद्? उच्यते—चक्षुषा रम्यं वस्तु पश्यन् पुरुष आदौ सुखमनुभवन् क्षणान्तर एव तद्वस्त्वलाभात् तद्वस्तु- पारोक्ष्याच्च खिद्यते। एवं श्रोत्रेण गानं शृण्वन्नपि, तथा जिह्वया चूतफलादिरसमनुभवन् पुरुषोऽनुभवकाले सुखमनुभवन्नपि पश्चात् प्रकृतरसनाशाद् रसान्तरालाभाल्लाभे वा तदुपभोगशक्त्यभावात् , बलादत्यशनेऽजीर्णादिरोगसम्भवाच्च खिद्यते। एवं स्पर्शादिष्वप्यूह्यम्। तस्मात् सर्वमपि वैषयिकं सुखं राजसम्॥३८॥
@@ -115,6 +121,23 @@ its conseent hell etc.
 [^१_८९३]: ‘आत्मविषयाकारा वा आत्मविषयालम्बना वा’ इति रा.पा. भाति। 
 
 [[८९३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That pleasure which arises from the contact of the sense-organ with the object, at first like nectar, in the end like poison, that is declared to be Râjasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+विषयेति । विषयेन्द्रियसंयोगाद्विषयाणामिन्द्रियाणां च संसर्गाज्जायमानं यद्वैषयिकं सुखमग्रे पूर्वं स्वानुभूतिकाले स्वानुसेविनः पुरुषस्यामृतोपमं सुधाकल्पं सत् ‘भूयोभूयो विवर्धतेऽ इति न्यायेन स्वविषयकाण्येवाविद्याकामकर्मणि प्रवर्धयति । परिणामे स्वकार्यफलकाले स्वानुषक्तं पुरुषं विषमिव हन्ति स्वकार्येण योजयित्वा ‘सकामभिर्जायते तत्र तत्रऽ इति न्यायेन नानायोनिषु पातयित्वा मुहुर्मुहुर्मृत्युं गमयतीत्यर्थः । यदेवंलक्षणं वैषयिकं सुखं तद्राजसं रजोगुणेन कामेन संभावितत्वाद्वाजसमिति मुनिभिः स्मृतमुक्तमित्यर्थः ।  
+तामसं सुखमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+विषयेति । यत्तत्सुखमग्रे प्रथमक्षणे शब्दादिविषयैः श्रोत्रादीन्द्रियसंयोगात् अमृतमुपमा यस्य तादृशं भवति । तादृशविषयेन्द्रियसंयोगजसुखस्य प्रज्ञामेधाबलवीर्यधनोत्साहहानिहेतुत्वाद्युत्रापि रौरवादिनरकहेतुत्वाच्च तत्परिणामे विषमिवानर्थहेतुः यदस्ति तत्सुखं राजसं स्मृतम् ।  
+तामसं सुखमाह-
 </details>
 </details>
 
@@ -131,6 +154,11 @@ its conseent hell etc.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.38॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+That which from the contact of the senses with their objects is as nectar, but in the end (in its ultimate effect) is like poison, that pleasure is known to be Râjasa.
 </details>
 </details>
 
@@ -221,6 +249,16 @@ its conseent hell etc.
 परिणामे in the end; विषम् poison; इव like; तत् that; सुखम् pleasure;
 राजसम् Rajasic; स्मृतम् is declared.Commentary Sensual pleasure is mixed with pain; fear and sin. A small grain of sensual pleasure is mixed with a mountain of pain. He who indulges in sensual pleasures will have to experience pain also; side by side. He is afraid of losing the objects that give him pleasure. He is attached to them. Attachment is death. It brings him again and again to this world of death. Fear and attachment coexist with sensual pleasure. He has to exert a lot to get money. He can obtain the objects through money. During exertion he commits many sinful acts and he will have to suffer in hell. The next birth will be of a very low nature. He tells lies and cheats people to obtain money.
 The senses also lose their vigour through indulgence in sensual pleasure. He loses his strength; vigour; wealth and energy. His intellect becomes dull; weak; impure; turbid and perverted. He loses his money and proper understanding. (Cf.V.22)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The happiness that arises from a contact between the objects and the senses, which is like nectar at the beginning, but like poison at the end, is said to be Rājasika.
+</details>
+
+<details><summary>Telang</summary>
+
+That happiness is called passionate, which (flows) from contact between the senses and their objects, and which is at first comparable to nectar and in the long run like poison.
 </details>
 </details>
 

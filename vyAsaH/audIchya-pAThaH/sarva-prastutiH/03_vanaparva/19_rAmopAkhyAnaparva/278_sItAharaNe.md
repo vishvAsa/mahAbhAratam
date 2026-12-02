@@ -29,6 +29,11 @@ title_full = "278 मृगरूपधारी मारीचका वध �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'Beholding Ravana come, Maricha received him with a respectful welcome, and offered him fruits and roots.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मारीचस्त्वथ सम्भ्रान्तो दृष्ट्‌वा रावणमागतम्।  
@@ -54,6 +59,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after Ravana had taken his seat, and rested himself a while, Maricha skilled in speech, sat beside Ravana and addressed him who was himself as eloquent in speech, saying, 'Thy complexion hath assumed an unnatural hue; is it all right with thy kingdom, O king of the Rakshasas? What hath brought thee here? Do thy subjects continue to pay thee the same allegiance that they used to pay thee before?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्रान्तं चैनमासीनमन्वासीनः स राक्षसः।  
@@ -74,6 +84,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रसृतं पुष्कलार्थवत् ॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रस्थानशमने ब्रह्मन् इत्यत्र प्रस्थानं यात्रा तस्याः शमनं च प्रस्थानशमने । रामलक्ष्मणयोः प्रस्थानं भरतशत्रुघ्नयोस्तदभावं चेत्यर्थः ।
 </details>
 </details>
 
@@ -105,6 +120,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What business hath brought thee here? Know that it is already fulfilled, even if it be very difficult of fulfilment!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिहागमने चापि कार्यं ते राक्षसेश्वर।  
@@ -125,6 +145,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ravana, whose heart was agitated with wrath and humiliation informed him briefly of the acts of Rama and the measures that were to be taken.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शशंस रावणस्तस्मै तत् सर्वं रामचेष्टितम्।  
@@ -144,6 +169,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on hearing his story, Maricha briefly replied to him, saying, 'Thou must not provoke Rama, for I know his strength!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +200,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Is there a person who is capable of withstanding the impetus of his arrows? That great man hath been the cause of my assuming my present ascetic life. What evil-minded creature hath put thee up to this course calculated to bring ruin and destruction on thee?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +233,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To this Ravana indignantly replied, reproaching him thus, 'If thou dost not obey my orders, thou shall surely die at my hands.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाचाथ सक्रोधो रावणः परिभर्त्सयन् ॥ ८ ॥  
@@ -223,6 +263,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Maricha then thought within himself, 'When death is inevitable, I shall do his biddings; for it is better to die at the hands of one that is superior.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +295,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then he replied to the lord of the Rakshasas saying, 'I shall surely render thee whatever help I can!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं प्रत्युवाचाथ मारीचो रक्षसां वरम् ॥ १० ॥  
@@ -276,6 +326,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the Ten-headed Ravana said unto him, 'Go and tempt Sita, assuming the shape of a deer with golden horns and a golden skin! When Sita will observe thee thus, she will surely send away Rama to hunt thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +362,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then Sita will surely come within my power, and I shall forcibly carry her away. And then that wicked Rama will surely die of grief at the loss of his wife. Do thou help me in this way!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपक्रान्ते च काकुत्स्थे सीता वश्या भविष्यति।  
@@ -324,6 +384,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 अपक्रान्ते च काकुत्स्थे सीता वश्या भविष्यति।  
 तामादायापनेष्यामि ततः स न भविष्यति॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततः स न भविष्यति इत्यत्र न भविष्यति मरिष्यतीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -333,6 +398,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus addressed, Maricha performed his obsequies (in anticipation) and with a sorrowful heart, followed Ravana who was in advance of him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +435,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having reached the hermitage of Rama of difficult achievements, they both did as arranged beforehand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्याश्रमं गत्वा रामस्याक्लिष्टकर्मणः ॥ १५ ॥  
@@ -392,6 +467,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Ravana appeared in the guise of an ascetic with head shaven, and adorned with a Kamandala, and a treble staff. And Maricha appeared in the shape of a deer. And Maricha appeared before the princess of Videha in that guise. And impelled by Fate, she sent away Rama after that deer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रावणस्तु यतिर्भूत्वा मुण्डः कुण्डी त्रिदण्डधृक् ॥ १६ ॥  
@@ -411,6 +491,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 मृगश्च भूत्वा मारीचस्तं देशमुपजग्मतुः।  
 दर्शयामास मारीचो वैदेहीं मृगरूपधृक्॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मुण्डः कुण्डी इत्यत्र कुण्डी ‘कुण्डिका च कमण्डलुः’ इत्यभिधानात् कुण्डिकावान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -421,6 +506,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Rama, with the object of pleasing her, quickly took up his bow, and leaving Lakshmana behind to protect her, went in pursuit of that deer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +539,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And armed with his bow and quiver and scimitar, and his fingers encased in gloves of Guana skin, Rama went in pursuit of that deer, after the manner of Rudra following the stellar deer in days of yore.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स धन्वी बद्धतुणीरः खड्‌गगोधाङ्‌गुलित्रवान् ॥ १९ ॥  
@@ -470,6 +565,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 गोधाज्याघातवारणम् अङ्गुलित्रयं च तद्वान्॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रुद्रस्तारामृगं यथा इत्यत्र संहारकाले मृगशीर्षाख्यतारामृगम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -481,6 +581,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that Rakshasa enticed away Rama to a great distance by appearing before him at one time and disappearing from his view at another. And when Rama at last knew who and what that deer was, viz., that he was a Rakshasa, that illustrious descendant of Raghu's race took out an infallible arrow and slew that Rakshasa, in the disguise of a deer. And struck with Rama's arrow, the Rakshasa, imitating Rama's voice, cried out in great distress, calling upon Sita and Lakshmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,6 +622,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the princess of Videha heard that cry of distress, she urged Lakshmana to run towards the quarter from whence the cry came. Then Lakshmana said to her, "Timid lady, thou hast no cause of fear! Who is so powerful as to be able to smite Rama? O thou of sweet smiles, in a moment thou wilt behold thy husband Rama!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रामबाणाभिहतः कृत्वा रामस्वरं तदा ॥ २२ ॥  
@@ -544,6 +654,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, the chaste Sita, from that timidity which is natural to women, became suspicious of even the pure Lakshmana, and began to weep aloud.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -575,6 +690,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that chaste lady, devoted to her husband, harshly reproved Lakshmana, saying, 'The object which thou, O fool, cherishest in thy heart, shall never be fulfilled!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -613,6 +733,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I would rather kill myself with a weapon or throw myself from the top of a hill or enter into a blazing fire than live with a sorry wretch like thee, forsaking my husband Rama, like a tigress under the protection of a jackal!-- [^g3_3_276_2_n1]
+
+[^g3_3_276_2_n1]: Tard-mrigam. Formerly Prajapati, assuming the Form of a deer, followed his daughter from lust, and Rudra, armed with a trident, pursued Prajapati and struck off his head. That deer-head of Prajapati severed from the trunk, became the star, or rather constellation, called Mrigasiras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैष कामो भवेन्मूढ यं त्वं प्रार्थयसे हृदा।  
@@ -646,6 +773,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the good natured Lakshmana, who was very fond of his brother, heard these words, he shut his ears (with his hands) and set out on the track that Rama had taken. And Lakshmana set out without casting a single glance on that lady with lips soft and red like the Bimba fruit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतादृशं वचः श्रुत्वा लक्ष्मणः प्रियराघवः ॥ २९ ॥  
@@ -666,6 +798,14 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 पिधाय कर्णौ सद्वृत्तः प्रस्थितो येन राघवः।  
 स रामस्य पदं गृह्य प्रससार धनुर्धरः॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तुल्यारिमित्रतां प्राप्त इत्यत्र सुग्रीवस्य अरिः रामस्याप्यरः, सुग्रीवस्य मित्रं रामस्यापि मित्रम्, एवं तुल्यारिमित्रतां प्राप्त इत्यर्थः ।
+
+लोभं सौवीरके कुर्यात् इत्यत्र ऽआरनालकसौवीरकुल्माषाभिषुतानि तुऽ इत्यभिधानात् सौवीरमारनालकम् । ऽअम्बलीऽत्यपभ्रंशभाषा । ॥ इति सप्तषष्ट्यधिकद्विशततमोऽध्यायः ॥  
+॥ अथ अष्टषष्ट्यधिकद्विशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -676,6 +816,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, the Rakshasa Ravana, wearing a genteel guise though wicked at heart, and like unto fire enveloped in a heap of ashes, showed himself there. And he appeared there in the disguise of a hermit, for forcibly carrying away that lady of blameless character.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +851,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The virtuous daughter of Janaka, seeing him come, welcomed him with fruits and root and a seat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तमालक्ष्य सम्प्राप्तं धर्मज्ञा जनकात्मजा।  
@@ -716,6 +866,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 उस समय यतिको अपने आश्रमपर आया हुआ देख धर्मको जाननेवाली जनकनन्दिनी सीता फल-मूलके भोजन आदिके अतिथिसत्कारके लिये उसे निमन्त्रित किया॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+करभोत्करमूर्धजा इत्यत्र करभोत्करवत् करमूलसमूहवत् ह्रस्वाः पृथुलाश्च मूर्धजा यासां ताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -725,6 +880,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Disregarding these and assuming his own proper shape, that bull among Rakshasas began to re-assure the princess of Videha in these words, 'I am, O Sita, the king of the Rakshasas, known by the name of Ravana!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +906,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My delightful city, known by the name of Lanka is on the other side of the great ocean! There among beautiful women, thou wilt shine with me! O lady of beautiful lips, forsaking the ascetic Rama do thou become my wife!' Janaka's daughter of beautiful lips, hearing these and other words in the same strain, shut her ears and replied unto him, saying, 'Do not say so! The vault of heaven with all its stars may fall down, the Earth itself may be broken into fragments, fire itself may change its nature by becoming cool, yet I cannot forsake the descendant of Raghu! How can a she-elephant, who hath lived with the mighty leader of a herd with rent temples forsake him and live with a hog? Having once tasted the sweet wine prepared from honey or flowers, how can a woman, I fancy, relish the wretched arrak from rice?' Having uttered those words, she entered the cottage, her lips trembling in wrath and her arms moving to and fro in emotion. Ravana, however, followed her thither and intercepted her further progress. And rudely scolded by the Rakshasa, she swooned away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सीते राक्षसराजोऽहं रावणो नाम विश्रुतः।  
@@ -765,6 +930,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Ravana seized her by the hair of her head, and rose up into the air.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -808,6 +978,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 प्रपतेद्द्यौ सनक्षत्रा पृथिवी शकली भवेत्।  
 शैत्यमग्निरियान्नाहं त्यजेयं रघुनन्दनम्॥३८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इत्येवं परिभर्त्सन्ती इत्यत्र परिभर्त्सन्तीः परिभर्त्सयन्तीः ।
+
+स्रोतोभ्यस्तेजसोऽर्चिष इत्यत्र स्रवन्ति येभ्यो जलमलादीनीति स्रोतांसि नवद्वाराणि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -817,6 +994,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then a huge vulture of the name of Jatayu living on a mountain peak, beheld that helpless lady thus weeping and calling upon Rama in great distress while being carried away by Ravana."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

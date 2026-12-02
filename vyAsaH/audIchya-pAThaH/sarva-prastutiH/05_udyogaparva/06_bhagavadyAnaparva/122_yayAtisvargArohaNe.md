@@ -32,6 +32,11 @@ title_full = "122 सत्संग एवं दौहित्रोंके
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'As soon as that bull among men, king Yayati was recognised by those virtuous persons, he rose again to heaven, without having had to touch the surface of the earth. And he regained his celestial form and had all his anxieties entirely dispelled. And he rose again, decked with celestial garlands and robes, adorned with celestial ornaments, sprinkled with celestial scents, and furnished with heavenly attributes, and without having been compelled to touch the earth with his feet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यभिज्ञातमात्रोऽथ सद्भिस्तैर्नरपुङ्गवः ।  
@@ -59,6 +64,11 @@ _नारदजी कहते हैं—_ उन सत्पुरुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, Vasumanas who was celebrated in the world for his liberality, first addressing the king, uttered these words in a loud voice, 'The merit that I have won on earth by my unblamable conduct towards men of all orders, I give unto thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +110,11 @@ _नारदजी कहते हैं—_ उन सत्पुरुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Be it all thine, O king. The merit that one winneth by liberality and forgiveness, the merit that is mine in consequence of the sacrifices I have performed, let all that also be thine.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् फलं दानशीलस्य क्षमाशीलस्य यत् फलम्।  
@@ -126,6 +141,11 @@ _नारदजी कहते हैं—_ उन सत्पुरुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After this, Pratardana, that bull among Kshatriyas, said, 'Ever devoted to virtue as also to war, the fame that hath here been mine as a Kshatriya, in consequence of the appellation of hero (by which I am known),--be that merit thine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +174,11 @@ _नारदजी कहते हैं—_ उन सत्पुरुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After this, Sivi, the intelligent son of Usinara, said these sweet words, 'Unto children and women in jest, danger, or calamity, in distress, or at dice, I have never spoken a falsehood. By that truth which I never sacrificed ascend thou to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +211,11 @@ _नारदजी कहते हैं—_ उन सत्पुरुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I can, O king, give up all objects of desire and enjoyment, my kingdom, yea, life itself, but truth I cannot give up. By that truth, ascend thou to heaven; that truth for which Dharma, that truth for which agni, that truth for which he of a hundred sacrifices, have each been gratified with me, by that truth ascend thou to heaven.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टकस्त्वथ राजर्षिः कौशिको माधवीसुतः।  
@@ -207,6 +237,11 @@ _नारदजी कहते हैं—_ उन सत्पुरुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And lastly, the royal sage Ashtaka, the offspring of Kusika's son and Madhavi, addressing Nahusha's son Yayati who had performed many hundreds of sacrifices, said, 'I have, O lord, performed hundreds of Pundarika, Gosava and Vajapeya sacrifices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +265,11 @@ _नारदजी कहते हैं—_ उन सत्पुरुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Take thou the merit of these. Wealth, gems, robes, I have spared nothing for the performance of sacrifices. By that truth ascend thou to heaven.' And that king thereupon leaving the earth, began to ascend towards heaven, higher and higher, as those daughter's sons of his, one after another, said those words unto him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथा हि जल्पन्ति दौहित्रास्तं नराधिपम्।  
@@ -249,6 +289,11 @@ _नारदजी कहते हैं—_ उन सत्पुरुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was thus that those kings by their good acts, speedily saved Yayati, who had been hurled from heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +341,11 @@ _नारदजी कहते हैं—_ उन सत्पुरुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was thus that those daughter's sons born in four royal lines, those multipliers of their races, by means of their virtues, sacrifices, and gifts, caused their wise maternal grandfather to ascend again to heaven. And those monarchs jointly said, 'Endued with the attributes of royalty and possessed of every virtue, we are, O king, thy daughter's sons! (By virtue of our good deeds) ascend thou to heaven.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

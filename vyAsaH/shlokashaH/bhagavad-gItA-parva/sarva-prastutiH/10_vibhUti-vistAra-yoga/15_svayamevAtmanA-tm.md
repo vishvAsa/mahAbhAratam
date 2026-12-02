@@ -40,6 +40,11 @@ title = "15 स्वयमेवात्मनाऽत्मानं"
 
 10.15 O Supreme Person, You Yourself know Yourself by Yourself; namely, by virtue of Your knowledge! O Creator of beings, namely, O Originator of all beings! O Lord of all beings, namely, O Controller of all beings! O God of gods, namely, O the Supreme Deity even of all divinities! Just as the gods surpass men, animals, birds, reptiles etc., in beauty, condescension and the host of auspicious alities, You, O Lord, in the same manner, transcend all these gods in all these attributes! O Ruler of the universe, O Master of the universe!
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'O Purushottama! Source of beings! Lord of beings! God of gods! King of the Universe! by Thyself (alone) knowest Thou Thee Thyself.'
+</details>
 </details>
 
 </div>
@@ -122,9 +127,27 @@ etc.; atmana, by Yourself.
 तवेति भावः।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 स्वयमिति। हे पुरुषोत्तम! हे भूतभावन! हे भूतेश! हे देवदेव! हे जगत्पते! त्वं स्वयमेवात्मनाऽऽत्मानं वेत्थ। आत्मस्वरूपज्ञानेनैवेत्यर्थः। पुरुषोत्तमशब्दं भगवान् स्वयमेव व्याख्यास्यति `–` ‘यस्मात् क्षरमतीतोऽहमक्षरादपि चोत्तमः। अतोऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः’ इति। अतो नात्र व्याख्यातः आचार्यैः। सर्वाणि भूतानि प्रकृतिश्च पुरुषशब्दवाच्याः, तेभ्यः पुरुषेभ्यः उत्तमः पुरुषोत्तमः। यद्वा पुरुषश्चासावुत्तमश्च पुरुषोत्तमः, क्षराक्षराभ्यामुत्तमः पुरुषोऽयमित्यर्थः। पूर्णत्वात् पुरि शयनाद्वा पुरुष इति निरुक्तिः पुरुषशब्दस्य पुरैव दर्शिता। पुरुषेभ्यो जीवेभ्यः संसारिभ्यश्चिदाभासेभ्यः उत्तमः, असंसारित्वादात्मनः, पुरुषोत्तम इति वा। भावयति उत्पादयति। ईशितः नियामक, प्रभो इति यावत्। देवानामपि देवः प्रभुर्देवदेवः, तत्सम्बुद्धिः। जगतः पतिः प्रभुः पालकः जगत्पतिः, तत्सम्बुद्धिः। यस्मात् त्वमुत्तमः पुरुषः, यस्माच्च जगत्सृष्ट्यादिहेतुः, यस्माच्च जगन्नियामकः, यस्माच्च देवानामधिपतिः, तस्मात् त्वमेव त्वां वेत्सि, न त्वन्यः कोऽपि प्राणी त्वां वेद। त्वज्जन्यत्वात् त्वत्परतन्त्रत्वाच्च सर्वस्येति भावः॥१५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thou Thyself knowest Thyself as the Self,footnote{Thou Thyself, i. e., without being taught; knowest Thyself, i. e. the unconditioned nature of Thyself. As the Self: not as something external. — (A.)} O Purusha Supreme, O Source of beings, O Lord of beings, O God of Gods, O Ruler of the world.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+स्वयमिति । भूतान्याकाशादीनि स्तम्बान्तानि भावयति स्वस्मादेव संभावयतीति भूतभावन भूतेश तान्येव भूतानीष्टे स्वयमन्तर्यामिरूपेण प्रवर्तयतीति भूतेश । अग्न्यादयः खलु वागादीन्यधिष्ठाय जगत्प्रवर्तयन्तीत्यत आह—देवदेवेति । देवानपि वह्वादीन्देव्यति चेष्टयतीति देवदेव । ऽय आदित्ये तिष्ठन्ऽ इत्यादिश्रुतेः देवानार्मापि देव पूज्येति वा देवदेव, स्वेन सृष्टं जगत्सर्वमन्नोदकादिरूपेण नियन्तरूपेण च पातीति जगत्पते, पूर्णत्वात्पुरुषः सर्वमहत्त्वादुत्तमः पुरुषश्चासावुत्तमश्च हे पुरुषोत्तम, स्वयमेव त्वमात्मना स्वेनैव स्वमात्मानं वेत्थ पुरुषः स्वाङ्गसंपत्तिं बलपुष्टिजवारोग्यानारोग्याङ्गगुणवैकल्यावैकल्यधैर्यादिलक्षणां यथा तथात्मीयवैभवं मायायोगविशेषविशेषितं त्वमेव जानासि नत्वन्यः परिच्छिन्नः किंचिज्ज्ञ इति भावः ।  
+यतः स्वेनैकेन वेद्यमहिमा त्वमतः स्वत्तत्त्वमेवेदं मह्यमुपदिशेत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+स्वयमिति । पुरुषाणां विराडादीनामुत्तमत्वात् पुरुषोत्तमः, सर्वभूतैरहमहमित्यात्मत्वेन भावितत्वात् भूतभावनः, सर्वभूतनियन्तृत्वात् भूतेशः, ब्रह्मादीनामप्युपास्यत्वात् देवदेवः, जगतां पालकत्वात् जगत्पतिः, इत्यादिविशेषणैः स्वात्मानं भगवन्तं संबोध्य स्वयं त्वमेव सर्वप्रत्यगात्मना ऽभिन्नं परमात्मानं तावकं सकलं निष्कलं वा गुरूपदेशमन्तरेण वेत्थ जानासि, स्वस्यैव गुरूणामपि गुरुत्वात् ।  
+यस्मात्तव सकलं निष्कलं वा भावमस्मदाद्यगोचरं ब्रह्मादिभिरपि जिज्ञासितं च तस्मान्मह्यं त्वयैव वक्तव्यमित्याह—
 </details>
 </details>
 
@@ -154,6 +177,11 @@ etc.; atmana, by Yourself.
 विभुः। सोऽकामयत इति विविधभवने श्रुत्यन्तरम्। विप्रसम्भ्यो ड्वसंज्ञायाम्
 \[अष्टा.3।2।180\] इति च स्मृतिः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thou Thyself knowest Thyself by Thine own power, O Purushottama, maker of all beings, the ruler of all beings, God of gods, Lord of the world!
+</details>
 </details>
 
 </div>
@@ -169,6 +197,25 @@ etc.; atmana, by Yourself.
 <details><summary>शङ्करनारायणः</summary>
 
 10.15 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. २२८) स्वयमेवात्मनात्मानं वेत्थ त्वं पुरुषोत्तम ।  
+भूतभावन भूतेश देवदेव जगत्पते ॥ १५ ॥
+
+एतत्सर्वं यथाप्रतिपादितस्वविभूतियोगादिरूपं वस्तु यत्  
+साक्षात् वदसि, तदहं ऋतं सत्यं मन्ये । यत् देवाः अपि तव व्यक्तिं  
+पारमार्थिकीं मूर्तिं न विदुः महर्षयोऽपि तथैव न विदुः । ततो  
+महर्षिभ्यः श्रुते मम प्रत्ययो नासीत्, इदानीं तु भगवद्वचनादत्र  
+अर्थे निःसंशया प्रतीतिः । कुतस्त्वां देवा ऋषयश्च न विदुरित्यत्र  
+हेतुमाह स्वयमेवेत्यादि । जगत्पते विश्वेश्वर तथा भूतभावन  
+भूतानां चराचराणां सत्त्वानां भावन  
+वेद्यत्वापादनमात्रेण उत्पादक, तथा तेषामेव  
+यथेष्टविनियोगैकस्वतन्त्रतया ईश स्वामिन् स्वयमेव आत्मना  
+आत्मानं स्वरूपं त्वं वेत्थ वेदकैकस्वभावत्वात् कथं  
+वेद्यपदवीमन्यस्य देवादेरवतरसि । सर्वं हि तव एकस्य सर्वज्ञस्य  
+वेद्यं, नतु त्वं कस्यचित् वेद्यः ॥ १४-१५ ॥
 </details>
 </details>
 
@@ -255,6 +302,16 @@ O source and Lord of beings, O God of gods, O ruler of the world!
 वेत्थ (Thou) knowest; त्वम् Thou; पुरुषोत्तम O Purusha Supreme; भूतभावन
 O source of beings; भूतेश O Lord of beings; देवदेव O God of,gods;
 जगत्पते O ruler of the world.Commentary Purushottama means the best among all Purushas. He assumes the four forms; viz.; the source of beings; the Lord of beings; God of gods and ruler of the world. Hence He is called Purushottama.Devadeva is He who is worshipped even by Indra and other gods.Jagatpati The Lord protects the world and guides the people through the instructions given in the Vedas. Hence the name ruler of the world.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+You alone know Yourself by Yourself, O best of persons, O creator of beings, O Lord of beings, O God of gods, O Lord of the universe.
+</details>
+
+<details><summary>Telang</summary>
+
+You only know your self by your self. O best of beings! creator of all things! lord of all things! god of gods! lord of the universe! be pleased to declare without, exception your divine emanations, by which emanations you stand pervading all these worlds.
 </details>
 </details>
 

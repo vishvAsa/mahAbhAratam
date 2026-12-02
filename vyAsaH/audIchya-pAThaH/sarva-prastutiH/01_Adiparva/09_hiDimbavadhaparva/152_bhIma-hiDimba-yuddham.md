@@ -151,6 +151,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Hidimva-vadha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रबोधयैतान् संसुप्तान् मातरं च परंतप।  
@@ -209,6 +214,11 @@ _भीमसेन बोले—_ सुन्दरी! तुम डरो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Hidimva, the chief of the Rakshasas, seeing that his sister returned not soon enough, alighted from the tree, proceeded quickly to the spot where the Pandavas were. Of red eyes and strong arms and the arms and the hair of his head standing erect, of large open mouth and body like unto a mass of dark clouds, teeth long and sharp-pointed, he was terrible to behold. And Hidimva, beholding her brother of frightful visage alight from the tree, became very much alarmed, and addressing Bhima said, 'The wicked cannibal is coming hither in wrath. I entreat thee, do with thy brothers, as I bid thee. O thou of great courage, as I am endued with the powers of a Rakshasa, I am capable of going whithersoever I like. Mount ye on my hips, I will carry you all through the skies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायं प्रतिबलो भीरु राक्षसापसदो मम।  
@@ -229,6 +239,11 @@ _भीमसेन बोले—_ सुन्दरी! तुम डरो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O chastiser of foes, awaken these and thy mother sleeping in comfort. Taking them all on my body, I will convey you through the skies.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य बाहू सुवृत्तौ मे हस्तिहस्तनिभाविमौ।  
@@ -248,6 +263,11 @@ _भीमसेन बोले—_ सुन्दरी! तुम डरो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhima then said, 'O thou of fair hips, fear not anything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +294,13 @@ _भीमसेन बोले—_ सुन्दरी! तुम डरो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am sure that as long as I am here, there is no Rakshasa capable of injuring any of these, O thou of slender waist. I will slay this (cannibal) before thy very eyes. This worst of Rakshasas, O timid one, is no worthy antagonist of mine, nor can all the Rakshasas together bear the strength of my arms. Behold these strong arms of mine, each like unto the trunk of an elephant. Behold also these thighs of mine like unto iron maces, and this broad and adamantine chest. O beautiful one, thou shall today behold my prowess like unto that of Indra. O thou of fair hips, hate me not, thinking that I am a man.'
+
+"Hidimva replied saying, 'O tiger among men, O thou of the beauty of a celestial, I do not certainly hold thee in contempt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नावमन्ये नरव्याघ्र त्वामहं देवरूपिणम्।  
@@ -283,6 +310,12 @@ _भीमसेन बोले—_ सुन्दरी! तुम डरो 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _हिडिम्बाने कहा—_ नरश्रेष्ठ! आपका स्वरूप तो देवताओंके समान है ही। मैं आपका तिरस्कार नहीं करती। मैं तो इसलिये कहती थी कि मनुष्योंपर ही इस राक्षसका प्रभाव मैं (कई बार) देख चुकी हूँ॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दृष्टप्रदानास्तु मया इत्यत्र इह लोके राक्षसाः मानुषेषु मया दृष्टप्रदानाः दृष्टमप्रदानं येषां ते तथोक्ताः । राक्षसानां मानुषेषु प्रदानं कुत्रापि न दृष्टम् । किन्त्वप्रदानमेव दृष्टमित्यर्थः । राक्षसो हिडिम्बः मानुषे त्वयि मां न दास्यतीति शङ्कया भीताऽस्मीति भावः । ॥ इति एकोनशततमोऽध्यायः ॥  
+॥ अथ शततमोऽध्यायः ॥
 </details>
 </details>
 
@@ -298,6 +331,13 @@ _हिडिम्बाने कहा—_ नरश्रेष्ठ! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But I have seen the prowess that Rakshasas exert upon men.'
+
+"Vaisampayana continued, 'Then, O Bharata, the wrathful Rakshasa eating human flesh heard these words of Bhima who had been talking in that way. And Hidimva beheld his sister disguised in human form, her head decked with garlands of flowers and her face like the full moon and her eyebrows and nose and eyes and ringlets all of the handsomest description, and her nails and complexion of the most delicate hue, and herself wearing every kind of ornament and attired in fine transparent robes. The cannibal, beholding her in that charming human form, suspected that she was desirous of carnal intercourse and became indignant. And, O best of the Kurus, becoming angry with his sister, the Rakshasa dilated his eyes and addressing her said, 'What senseless creature wishes to throw obstacles in my path now that I am so hungry?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +395,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hast thou become so senseless, O Hidimva, that thou fearest not my wrath?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +481,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fie on thee, thou unchaste woman!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानिमानाश्रिताकार्षीर्विप्रियं सुमहन्मम ।  
@@ -461,6 +511,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art even now desirous of carnal intercourse and solicitous of doing me an injury.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +562,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art ready to sacrifice the good name and honour of all the Rakshasas, thy ancestors! Those with whose aid thou wouldst do me this great injury, I will, even now, slay along with thee.' Addressing his sister thus, Hidimva, with eyes red with anger and teeth pressing against teeth, ran at her to kill her then and there. But beholding him rush at his sister, Bhima, that foremost of smiter, endued with great energy, rebuked him and said, Stop--Stop!"
+
+"Vaisampayana continued, 'And Bhima, beholding the Rakshasa angry with his sister, smiled (in derision), and said, addressing him, 'O Hidimva, what need is there for thee to awaken these persons sleeping so comfortably? O wicked cannibal, approach me first without loss of time. Smite me first,--it behoveth thee not to kill a woman, especially when she hath been sinned against instead of sinning.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तु तं दृष्ट्‌वा राक्षसं प्रहसन्निव।  
@@ -526,6 +588,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This girl is scarcely responsible for her act in desiring intercourse with me. She hath, in this, been moved by the deity of desire that pervadeth every living form.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +630,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 मय्येव प्रहरैहि त्वं न स्त्रियं हन्तुमर्हसि।  
 विशेषतोऽनपकृते परेणापकृते सति॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विशेषतो नापकृत इत्यत्र परेण कामेन अपकृते अपकारे कृते सति इयं विशेषतः तव अपकृते अपकारे न कर्त्री न । एतदेव विशदयति- न हीयं स्ववशा इत्यादिना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -595,6 +667,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wicked wretch and the most infamous of Rakshasas, thy sister came here at thy command.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगिनी तव दुर्वृत्त रक्षसां वै यशोहर।  
@@ -616,6 +693,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding my person, she desireth me. In that the timid girl doth no injury to thee. It is the deity of desire that hath offended. It behoveth thee not to injure her for this offence. O wicked wretch, thou shalt not slay a woman when I am here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -671,6 +753,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Come with me, O cannibal, and fight with myself singly. Singly shall I send thee today to the abode of Yama (Pluto).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य गात्राणि ते कङ्काः श्येना गोमायवस्तथा।  
@@ -690,6 +777,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Rakshasa, let thy head today, pressed by my might, be pounded to pieces, as though pressed by the tread of a mighty elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +803,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When thou art slain by me on the field of battle, let herons and hawks and jackals tear in glee thy limbs today on the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य त्वां भगिनी रक्षः कृष्यमाणं मयासकृत्।  
@@ -730,6 +827,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In a moment I shall today make this forest destitute of Rakshasas,--this forest that had so long been ruled by thee, devourer of human beings! Thy sister, O Rakshasa, shall today behold thyself, huge though thou art like a mountain, like a huge elephant repeatedly dragged by a lion, O worst of Rakshasas, thyself slain by me, men ranging these woods will henceforth do so safely and without fear.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -780,6 +882,11 @@ _हिडिम्ब बोला—_ अरे ओ मनुष्य! व्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing these words, Hidimva said, 'What need is there, O man, for this thy vaunt and this thy boast? Accomplish all this first, and then mayst thou vaunt indeed. Therefore, delay thou not.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलिनं मन्यसे यच्चाप्यात्मानं सपराक्रमम्।  
@@ -793,6 +900,11 @@ _हिडिम्ब बोला—_ अरे ओ मनुष्य! व्
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तू अपने-आपको जो बड़ा बलवान् और पराक्रमी समझ रहा है, उसकी सच्चाईका पता तो तब लगेगा, जब आज मेरे साथ भिड़ेगा। तभी तू जान सकेगा कि मुझसे तुझमें कितना अधिक बल है। दुर्बुद्धे! मैं पहले इन सबकी हिंसा नहीं करूँगा। ये थोड़ी देरतक सुखपूर्वक सो लें। तू मुझे बड़ी कड़वी बातें सुना रहा है, अतः सबसे पहले तुझे ही अभी मारे देता हूँ। पहले तेरे अंगोंका ताजा खून पीकर उसके बाद तेरे इन भाइयोंका भी वध करूँगा। तदनन्तर अपना अप्रिय करनेवाली इस हिडिम्बाको भी मार डालूँगा॥३५—३७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मयाऽऽत्मानं बलाधिकम् इत्यत्र आत्मानं माम् । ‘बलहीनं तथा भुवि’ इति पाठे स्पष्टोऽर्थः । ॥ इति शततमोऽध्यायः ॥
 </details>
 </details>
 
@@ -808,6 +920,11 @@ _हिडिम्ब बोला—_ अरे ओ मनुष्य! व्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou knowest thyself to be strong and endued with prowess, so thou shalt rightly estimate thy strength today in thy encounter with me. Until that, I will not slay these (thy brothers). Let them sleep comfortably. But I will, as thou art a fool and the utterer of evil speeches, slay thee first.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -856,6 +973,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After drinking thy blood, I will slay these also, and then last of all, this (sister of mine) that hath done me an injury.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निगृह्य तं बलाद् भीमो विस्फुरन्तं चकर्ष ह।  
@@ -875,6 +997,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Saying this, the cannibal, extending his arms ran in wrath towards Bhimasena, that chastiser of foes. Then Bhima of terrible prowess quickly seized, as though in sport, with great force, the extended arms of the Rakshasa who had rushed at him. Then seizing the struggling Rakshasa with violence, Bhima dragged him from that spot full thirty-two cubits like a lion dragging a little animal. Then the Rakshasa, thus made to feel the weight of Bhima's strength, became very angry and clasping the Pandava, sent forth a terrible yell. The mighty Bhima then dragged with force the Rakshasa to a greater distance, lest his yells should awaken his brothers sleeping in comfort.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -916,6 +1043,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Clasping and dragging each other with great force, both Hidimva and Bhimasena put forth their prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यं तौ समासाद्य विचकर्षतुरोजसा।  
@@ -941,6 +1073,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fighting like two full-grown elephants mad with rage, they then began to break down the trees and tear the creepers that grew around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -979,6 +1116,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at those sounds, those tigers among men (the sleeping Pandavas) woke up with their mother, and saw Hidimva sitting before them.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

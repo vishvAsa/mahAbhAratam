@@ -42,6 +42,11 @@ title = "19 इति क्षेत्रम्"
 'Reflection for attainment of knowledge of truth' (13.11). The nature of Ksetrajna (the self) which is the object of knowledge has also been concisely taught by the text beginning with 'The beginningless brahman having Me for the Highest' (13.12) and ending with 'present in the heart of all' (13.17). My devotee, on knowing this, i.e., the truth about the Ksetra, the truth about the means for attaining the nature of the self as distinct from the Ksetra, and the truth about the Ksetrajna, becomes worthy to attain My state of being. What is called My state of being is My own nature (Svabhava), namely, the transcendence of transmigratory existence. The meaning is that he becomes worthy to attain the state of freedom for transmigratory existence. Next (1) the beginninglessness of the conjunction between the Prakrti and the self which are completely distinct, (2) the difference in the workings of these two when they are associated with each other, and (3) the cause of this conjunction -
 these are treated:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Matter and Spirit, know, are both beginningless. Know that passions as well as virtues are matter-born.'
+</details>
 </details>
 
 </div>
@@ -152,6 +157,7 @@ being stated:
 हित्वेत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 इतीति। यथोक्तार्थस्य पूर्वोक्तार्थस्य उपसंहार एवार्थः फलं यस्य स यथोक्तार्थोपसंहारार्थः। उपसंहृत्य सङ्क्षिप्य क्रोडीकृत्येति वा। गुरूणामपि गुरुः परमगुरुः। वासुदेवे प्रत्यगभिन्ने परमात्मनि। सर्वमात्मेति भावो बुद्धिः सर्वात्मभावः। सर्वात्मभावस्य वासुदेवे समर्पणप्रकारमेव दर्शयति— यत्पश्यतीत्यादिना। वाशब्दाद् यज्जिघ्रति यदास्वादयति यत् सङ्कल्पयति यन्निश्चिनोति यदनुभवतीत्यादि- ग्रहणम्। तत् सर्वं शब्दस्पर्शरूपरसगन्धसुखदुःखादिकं विषयजातम्। उपलक्षणमिदं येन पश्यति येन जिघ्रतीत्यादेश्चक्षुरादि- करणजातस्य, अहङ्कारस्य च कर्तुः। अनात्मजातं सर्वमपीति भावः। भगवान् वासुदेव एव, ‘सर्वं ब्रह्मे’ति श्रुतेः, ‘वासुदेवः सर्वम्’ इति गीतायाश्च। सर्वस्य वासुदेवे कल्पितत्वात् कल्पितस्य चाधिष्ठानात्मकत्वादिति भावः। ग्रहो ज्ञानम् , बुद्धिरन्तःकरणम्। यः सर्वं वासुदेव इति प्रत्येति स ज्ञानी मद्भक्त इत्यर्थः। मद्भावायेति। मम परमात्मनः सच्चिदानन्दलक्षणो यो भावः, स मद्भावः, तस्मै। ब्रह्मभूयायेत्यर्थः। उपपद्यते युज्यते। कल्पत इति यावत्। मद्भावं प्रतिपद्यत इत्यर्थः। फलितमाह— मोक्षं गच्छतीति। 
@@ -165,6 +171,23 @@ being stated:
 यत्तु रामानुजः - मद्भावायोपपद्यतेऽहमिवासंसारी भवतीति, तन्मन्दम् - सति जीवेश्वरभेदे तत्प्रयुक्तसंसारानिवृत्तेः। औपाधिको हि संसारः। जीवेश्वरभेदश्चोपाधिकृत एवेति। जीवस्यान्तःकरणमुपाधिः, ईश्वरस्याज्ञानमिति सत्यज्ञानादौ कथं तत्प्रयुक्तसंसाराभावः? निरुपाधिकत्वे च शुद्धचैतन्यस्य भेदकाभावाद् भेदाभाव एवेति॥१८॥
 
 [[६८६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Know thou that Prakriti as well as Purusha are both beginningless; and know thou also that all forms and qualities are born of Prakriti.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इतीति । इत्येवं समासतः संक्षेपेणैव क्षेत्रं क्षेत्रज्ञस्यात्मनः क्षेत्रतद्विकारतद्धर्मतत्कर्मतदवस्थासंबन्धापवादेन विशुद्धत्वसिद्धयेकप्रयोजनं महाभूतादिधृत्यन्तं हेयवस्तुस्वरूपं, तथा ज्ञानं श्रवणमननादिद्वारात्मज्ञानसिद्धयेकसाधनममानित्वादिलक्षणं, ज्ञेयं चानादिमत्परं ब्रह्मेत्यादिना ज्ञानमित्यन्तेन ग्रन्थेन तटस्थस्वरूपलक्षणाभ्यां प्रत्यगभिन्नस्य ब्रह्मणः स्वरूपमप्युक्तं । जिज्ञासोर्मुमुक्षावतः स्वस्वरूपाधिगमाय सम्यक् प्रतिपादितमित्युक्त्वा, एवं विशेषणविशिष्ट एवात्राधिकारीत्यधिकारिलक्षणं वदन्नुक्तलक्षणं ब्रह्म स्वात्मना विदितवतो विदुषस्तद्वेदनस्य फलमाह— मद्भक्त इत्यादिना । ऽमत्कर्मकृन्मत्परमःऽ इति ऽये तु सर्वाणि कर्माणिऽ इत्याद्युक्तलक्षगलक्षितो यः स मद्भक्तः मद्द्भाजनेनैव शुद्धान्तःकरणः सन् सदसद्विवेकसंन्यासशमदमाद्यमानित्वादिसाधनसंपन्नो भूत्वा, ब्रह्मविदनुग्रहात् क्षेत्रक्षेत्रज्ञयोः स्वरूपं सम्यग्विविच्य क्षेत्रतद्धर्मादीन् परित्यज्य विशुद्ध केवलं चिन्मात्रं क्षेत्रज्ञलक्षणमेतन्निर्विशेषं परं ब्रह्म इदमेवाहमिति स्वात्मना विज्ञाय, तत्तादात्म्यापत्त्या तत्रैवाहंबुद्धिं प्रतिष्ठाप्य ब्रह्मविद्यतिर्मद्भावाय मम ब्रह्मणो भावो मद्भावः कैवल्यं निर्विशेषब्रह्मात्मनावस्थानलक्षणं तस्मै उपपद्यते । पतितेस्मिन्नुपाधौ पूर्णात्मना तिष्ठतीत्यर्थः ।  
+सर्वेषां वेदान्तानां गीतायाश्चार्थोऽत्र पर्यवसितस्तथापि सप्तमे ऽएतद्योनीनि भूतानिऽ इति यत्परावरप्रकृत्योः संसारकारणत्वं जन्मादि तत्कारणत्वं च सूचितं तदिदानीं ऽकार्यकारणकर्तृत्वेऽ इति ऽयावत्संजायते किंचित्सत्वं स्थावरजंगमम्ऽ इति विस्पष्टयितुं क्षेत्रक्षेत्रज्ञयोर्विवेके कृते सत्यप्यविदितं प्रकृतिपुरुषयोरनादित्वं, विकाराणां गुणानां च प्रकृतिकार्यत्वं क्षेत्रस्य क्षेत्रज्ञे प्रतीयमानसंसारस्य गुणाध्यासमूलकत्वं, संसृतेः प्रकृतिधर्मत्वमात्मनो निर्विकारत्वमसङ्गत्वमकतृत्वमभोक्तृत्वमसंसारित्वं च विस्पष्टीकर्तुमुत्तरग्रन्थ आरभ्यते—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इतीति । इत्येवमुक्तप्रकारेण महाभूतादि धृत्यन्तं क्षेत्रममानित्वादि तत्त्वज्ञानार्थदर्शनपर्यन्तं ज्ञानमनादिमदित्यादि तममः परमित्यन्तं ज्ञेयं समासतो मयोक्तम् । एतावान् हि सर्ववेदान्तार्थो गीतार्थश्च । तत्र को ऽधिक्रियत इति तत्राह—मद्भक्त इति । ब्रह्मादिस्तम्बान्तदेशिके मयि समर्पितसर्वात्मभावो मद्भक्तः सन्नेतद्यथोक्तं क्षेत्रक्षेत्रज्ञयाथात्म्यं विज्ञाय प्रत्यगभिन्नतया मद्रूपेणावस्थानं मद्भावो मोक्षः, तस्मै मद्भावायोपपद्यते मुक्तो भवतीत्यर्थः ।  
+सप्तमाध्याये परमेश्वरसंबन्धिन्यपरा परेति क्षेत्रक्षेत्रज्ञस्वरूपिणी द्वे प्रकृती उपन्यस्ते, ताभ्यामेव हीश्वरस्येश्वरत्वम् ‘एतद्योनीनि भूतानि’ इति प्रकृतिद्वययोनित्वमुक्तम् । तत्प्रकृतिद्वयस्य स्वाज्ञानकालमारभ्य स्वज्ञानावधिस्थायित्वेनानादित्वमाचष्टे—प्रकृतिमिति पञ्चभिः—
 </details>
 </details>
 
@@ -191,6 +214,11 @@ being stated:
 साधनानामत्युपयोगः; न तु तावान् लौकिकस्य प्रेरकत्वस्यानुभवारोह इति
 ज्ञापयितुं ज्ञानसाधनानन्तरमेव प्रभाव उक्तः। तत्प्रसङ्गेन चेति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Prakriti and Purusha, know both these to be destitute of beginning. Know thou the modifications and qualities to be born of Prakriti.
+</details>
 </details>
 
 </div>
@@ -206,6 +234,14 @@ being stated:
 <details><summary>शङ्करनारायणः</summary>
 
 13.19 Etat etc. He, who understands this traid of the Field, the knowledge and what is to be known-he alone is a devotee of Mine; and he atains My state. After making this definition, the same is now examined as -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तं समासतः ।  
+मद्भक्त एतद्विज्ञाय मद्भावायोपपद्यते ॥ १८ ॥
+
+इति एतावता ग्रन्थेन क्षेत्रं
 </details>
 </details>
 
@@ -289,6 +325,16 @@ being stated:
 मद्भक्तः My devotee; एतत् this; विज्ञाय knowing; मद्भावाय to My being;
 उपपद्यते enters.Commentary He whohas controlled his mind and organs; who has the knowledge of the field and the knowable; and who fixes his mind on Me becomes one with Me.Thus the field described above (beginning with the great elements and ending with firmness; verses 5 and 6); knowledge described above (beginning with humility and ending with perception of the end of true knowledge in verses 7 to 11) and the knowable described in verses 12 to 17 -- these have briefly been stated.He who has singleminded devotion unto Me; who takes Me (Vaasudeva; the Supreme Lord; the omniscient; and the supreme Guru) as the Self of everything;
 he who thinks and feels that all that he sees; hears and touches is nothing but the Lord and he who has the right knowledge described above enters into My Being or attains release from birth and death.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Know both Prakriti and Purusha to be beginningless and know the evolutes and the Gunas as born of Prakriti (Nature).
+</details>
+
+<details><summary>Telang</summary>
+
+Thus in brief have Kshetra, knowledge, and the object of knowledge been declared. My devotee, knowing this, becomes fit for assimilation with me.
 </details>
 </details>
 

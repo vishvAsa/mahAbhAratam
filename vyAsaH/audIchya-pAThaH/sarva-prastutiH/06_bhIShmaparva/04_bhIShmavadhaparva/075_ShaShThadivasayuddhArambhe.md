@@ -29,6 +29,11 @@ title_full = "075 छठे दिनके युद्धका आरम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Having rested for a while, O king, both the Kurus and the Pandavas, after the night had passed away, once more went out for battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते विश्रम्य ततो राजन् सहिताः कुरुपाण्डवाः।  
@@ -56,6 +61,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then loud was the uproar, O king, that arose of mighty car-warriors as they prepared for battle, and of tuskers as these were being equipped for the conflict, and of infantry as they put on their armour, and of steeds also, O Bharata. And the blare of conches and the beat of drums became deafening in all parts of the field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र शब्दो महानासीत् तव तेषां च भारत।  
@@ -77,6 +87,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Yudhishthira addressed Dhrishtadyumna and said, 'O mighty-armed one, dispose the troops in the array called Makara that scorcheth the foe.' Thus addressed by Pritha's son, that mighty car-warrior Dhrishtadyumna, that foremost of combatants on cars, issued the order, O great king, to the car-warriors, (for forming the Makara array).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +139,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drupada, and Dhananjaya the son of Pandu, formed the head of that array, and Sahadeva and that mighty car-warrior Nakula formed its two eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिरोऽभूद् द्रुपदस्तस्य पाण्डवश्च धनंजयः।  
@@ -144,6 +164,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the mighty Bhimasena formed its beak. And Subhadra's son, and the sons of Draupadi and the Rakshasa Ghatotkacha, and Satyaki, and king Yudhishthira the just, were stationed in its neck.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +197,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And king Virata that commander of a large division, formed its back, supported by Dhrishtadyumna and a large force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृष्ठमासीन्महाराज विराटो वाहिनीपतिः ॥ ८ ॥  
@@ -198,6 +228,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the five Kekaya brothers consisted its left wing, and that tiger among men, viz., Dhrishtaketu, and Chekitana of great prowess, stationed in the right wing, stood for protecting that array.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +263,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And its two feet, O monarch, were constituted by that mighty car-warrior the blessed Kuntibhoja, and Satanika, supported by a large force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पादयोस्तु महाराज स्थितः श्रीमान् महारथः।  
@@ -247,6 +287,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that great bowman, the mighty Sikhandin, surrounded by the Somakas, and Iravat, were stationed in the tail of that Makara array.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +313,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having, O Bharata, formed their great array, the Pandavas, O monarch, equipped in mail at dawn, again stood for battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतं महाव्यूहं व्यूह्य भारत पाण्डवाः।  
@@ -287,6 +337,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with elephants and steeds and cars and infantry, and with standards upraised and umbrellas set up, and armed with bright, whetted weapons, they quickly proceeded against the Kauravas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +363,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then thy sire Devavrata, beholding the (Pandava) army thus arrayed, disposed his army, O king, in counter-array after the form of a huge crane.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढं दृष्ट्‌वा तु तत् सैन्यं पिता देवव्रतस्तव।  
@@ -327,6 +387,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in its beak was Bharadwaja's son (Drona). And Aswatthaman and Kripa, O monarch, formed its two eyes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +419,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that foremost, of all bowmen, viz., Kritavarman, united with the ruler of the Kamvojas and with the Valhikas was stationed, O king, in its head. And in its neck.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतवर्मा तु सहितः काम्बोजवरबाह्लिकैः।  
@@ -373,6 +443,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, were Surasena, and thy son Duryodhana, O king, surrounded by many kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +469,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the ruler of the Pragjyotishas, united with the Madras, the Sauviras, and the Kekayas, and surrounded by a large force, was stationed, O king, in its breasts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राग्ज्योतिषस्तु सहितो मद्रसौवीरकेकयैः ।  
@@ -413,6 +493,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Susarman the king of Prasthala, accompanied by his own troops, stood, accoutred in mail, in the left wing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +519,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Tusharas, the Yavanas and the Sakas, along with the Chulikas, stood in the right wing, O Bharata, of that array.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुषारा यवनाश्चैव शकाश्च सह चूचुपैः।  
@@ -453,6 +543,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Srutayush and Sataytish and Somadatta's son, O sire, were stationed in the rear of that array protecting one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +629,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then the Pandavas, O king, rushed against the Kauravas for battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथिनः पत्तिभिः सार्धं सादिनश्चापि पत्तिभिः।  
@@ -553,6 +653,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sun, O Bharata, had risen when the battle commenced. And elephants proceeded against elephants. And horsemen rushed against horsemen, car-warriors against car-warriors, O king, and against elephants also, in that dreadful conflict. And car-men rushed against riders of elephants, and riders of elephants against horsemen. And car-warriors engaged with foot-soldiers, and cavalry with infantry. And all the warriors, O king, excited with wrath, rushed against one another in battle. And the Pandava army, protected by Bhimasena and Arjuna and the twins, looked beautiful like the night decorated with stars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -574,6 +679,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thy army also, with Bhishma and Kripa and Drona and Salya and Duryodhana, and others, shone like the firmament spangled with the planets.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा भीष्मकृपद्रोणशल्यदुर्योधनादिभिः ।  
@@ -594,6 +704,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhimasena the son of Kunti, endued with great prowess, beholding Drona rushed against the division of Bharadwaja's son, borne by his steeds of great fleetness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तु कौन्तेयो द्रोणं दृष्ट्वा पराक्रमी।  
@@ -613,6 +728,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Drona, excited with wrath in that conflict and endued with great energy, pierced Bhima with nine shafts made wholly of iron, aiming his vital limbs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +760,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deeply pierced by Bharadwaja's son in that conflict, Bhima despatched Drona's charioteer to the region of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृढाहतस्ततो भीमो भारद्वाजस्य संयुगे।  
@@ -659,6 +784,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon the son of Bharadwaja, endued with great prowess, himself restraining his steeds, began to consume the Pandava army like fire consuming a heap of cotton.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -680,6 +810,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while thus slaughtered, O king, by Drona and Bhishma, the Srinjayas along with the Kekayas took to flight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वध्यमाना द्रोणेन भीष्मेण च नरोत्तमाः।  
@@ -699,6 +834,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so thy troops also, mangled by Bhima and Arjuna, became deprived of their senses as they stood, like a beautiful female in her pride.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -720,6 +860,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in that conflict destructive of heroes great was the distress, O Bharata, that befell both thy army and theirs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिद्येतां ततो व्यूहौ तस्मिन् वीरवरक्षये।  
@@ -740,6 +885,11 @@ _संजय कहते हैं—_ राजन्! रातको वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And we beheld the wonderful sight, O Bharata, of the troops fighting with one another regardless of their lives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदद्भुतमपश्याम तावकानां परैः सह।  
@@ -759,6 +909,13 @@ _संजय कहते हैं—_ राजन्! रातको वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Pandavas and the Kauravas, O king, in that conflict, fought with one another counteracting one another's weapons." [^g6_6_75_3_n1]
+
+[^g6_6_75_3_n1]: Ekayangatas is lit. "intently."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

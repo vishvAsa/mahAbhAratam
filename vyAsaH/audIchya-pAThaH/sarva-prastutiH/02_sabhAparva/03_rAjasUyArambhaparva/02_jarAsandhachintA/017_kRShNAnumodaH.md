@@ -47,6 +47,11 @@ title_full = "017 श्रीकृष्णके द्वारा अर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said,--'Arjuna hath indicated what the inclination should be of one that is born in the Bharata race, especially of one who is the son of Kunti. We know not when death will overtake us, in the night or in the day. Nor have we ever heard that immortality hath been achieved by desisting from fight. This, therefore, is the duty of men, viz., to attack all enemies in accordance with the principles laid down in the ordinance. This always gives satisfaction to the heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातस्य भारते वंशे तथा कुन्त्याः सुतस्य च।  
@@ -82,6 +87,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 महाराज! हमलोग यह नहीं जानते कि मौत कब आयेगी? रातमें आयेगी या दिनमें? (क्योंकि उसके नियत समयका ज्ञान किसीको नहीं है।) हमने यह भी नहीं सुना है कि युद्ध न करनेके कारण कोई अमर हो गया हो॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न चापि इत्यत्र अमरं मरणरहितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -101,6 +111,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः वीर पुरुषोंका इतना ही कर्तव्य है कि वे अपने हृदयके संतोषके लिये नीतिशास्त्रमें बतायी हुई नीतिके अनुसार शत्रुओंपर आक्रमण करें॥३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नयेनाबाधदृष्टेन इत्यत्र आबाधं स्वबाधपर्यन्तं दृष्टेन । लोके दृष्टेन नयेन परानुपक्रमत इति यत् अनपायस्य तस्य सुनयस्य संयोगे सति अपराक्रमः पराक्रमाभावः । न स्वपीडापर्यन्तं विनयमेव कुर्वन् अपराक्रमी न भवतीति भावः ।
 </details>
 </details>
 
@@ -152,6 +167,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 विपक्षे दोषमाह । अनयस्यानुपायस्य संयुगे परमक्षय इति । ननु परस्यापि नयादिमत्त्वे कथं स्वस्य जयः स्यादित्याशङ्क्याह । संशयो जायते साम्याज्जयश्च न भवेद्द्वयोरिति । द्वयोरुपायादिसाम्ये तु द्वयोरपि परस्परभयाज्जये संशय एव भवति न तु जयः चात् पराजयो वा किं तु ताटस्थ्येन द्वावपि तिष्ठत इत्यर्थः ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+संशयो जायत इत्यत्र ‘शक्तानां भूषणं क्षमा’ इति न्यायेन शक्तैर्विनये कृते सति साम्ये शत्रोः स्वस्य च समत्वे संशयो जायते । द्वयोः शक्ताशक्तयोः साम्यं तु न भवेत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -162,6 +182,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Aided by good policy, if not frustrated by Destiny, an undertaking becomes crowned with success. If both parties aided by such means encounter each other, one must obtain ascendency over the other, for both cannot win or lose. A battle however, if directed by bad policy which again is destitute of the well-known arts, ends in defeat or destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +221,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, again, both parties are equally circumstanced, the result becomes doubtful. Both, however, cannot win.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढानीकैरतिबलैर्न युद्ध्येदरिभिः सह ।  
@@ -227,6 +257,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When such is the case, why should we not, aided by good policy, directly approach the foe; and destroy him, like the current of the river uprooting a tree?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनवद्या ह्यसम्बुद्धाः प्रविष्टाः शत्रुसद्म तत्।  
@@ -243,6 +278,15 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 अनवद्या ह्यसम्बुद्धाः प्रविष्टाः शत्रुसद्म तत्।  
 शत्रुदेशमुपाक्रम्य तं कामं प्राप्नुयामहे॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कथमन्तम् इत्यत्र नदीरयाः नदीवेगाः वृक्षस्य अन्तम् उन्मूलनेनावसानमिव अन्तं जरासन्धसेनाया अन्तम् अवसानं कथं न गच्छेम । गच्छेमैवेति योजना ।  
+अनभिव्यक्तसम्बन्धाः प्रविष्टाः शत्रुसङ्ग तत् । शत्रुदेशमुपाक्रम्य तं कामं प्राप्नुयामहे ॥  
+अनभिव्यक्तसम्बन्धा इत्यत्र अनभिव्यक्तः सम्बन्धः क्षत्रियत्वाख्यजातिसम्बन्धो यैस्ते तथोक्ताः । तं जरासन्धं कामं प्राप्नुयामहे ।
+
+अनवद्यान् इत्यत्र असम्बन्धान् विप्रवेषत्वादस्मासु वध्यघातकभावसम्बन्धरहितान् अत एव अनवद्यान् अस्मासु अवद्यमकुर्वतः शत्रून् दृष्ट्वा शनैः शत्रुदेशमुपाक्रम्य तं जरासन्धं कामं प्राप्नुयामहे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -252,6 +296,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, disguising our own faults, we attack the enemy taking advantage of his loopholes, why should we not succeed?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +317,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 उत्कर्षे कामप्राप्तिः सिद्धा साम्यं तु नैव भवोदित्याह एक इति । श्रियं साम्राज्यलक्ष्मीं तत्तस्मादन्यतरजयनिश्चयाद्धेतोः अहं क्षयं स्वीयं नैवोपलक्षये किं तु परस्यैव क्षयो भविष्यतीत्यर्थः। तत्क्षयं चैवेति पाठे तस्य जरासन्धस्य क्षयं लक्षये सम्भावये ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एको ह्येव इत्यत्र भूतानामन्तरात्मा परमात्मैव एकः जरासन्ध एव श्रियं सेनादिश्रियम् । तत्क्षये जरासन्धस्य क्षये बलक्षयः सेनानाशः स्वयमेव स्यादिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -277,6 +331,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the policy of intelligent men, is that one should not fight openly with foes that are exceedingly powerful and are at the head of their well-arrayed forces. This too is my opinion. If, however, we accomplish our purpose secretly entering the abode of our foe and attacking his person, we shall never earn obloquy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +352,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 निहत्य सम्प्राप्य शेषेण वधेन वधहेतुना शत्रुणा 'शेषः सङ्कर्षणेनन्ते उपयुक्तेतरे वधे' इति विश्वः । ज्ञातयः जरासन्धबद्धा राजानः ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शेषेण इत्यत्र शेषेण तत्सेनाशेषेण ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +372,15 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That bull among men--Jarasandha--alone enjoyeth unfaded glory, like unto him who is the self in the heart of every created being. But I see his destruction before me. Desirous of protecting our relatives we will either slay him in battle or shall ascend to heaven being ourselves slain in the end by him.'
+
+Yudhishthira said--"O Krishna, who is this Jarasandha? What is his energy and what is his prowess, that having touched thee he hath not been burnt like an insect at the touch of fire?"
+
+Krishna said,--'Hear, O monarch, who Jarasandha is; what his energy; and what is his prowess; and why also he hath been spared by us, Even though he hath repeatedly offended us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्ण कोऽयं जरासंधः किंवीर्यः किम्पराक्रमः।  
@@ -317,6 +390,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _युधिष्ठिरने पूछा—_ श्रीकृष्ण! यह जरासंध कौन है? उसका बल और पराक्रम कैसा है जो प्रज्वलित अग्निके समान आपका स्पर्श करके भी पतंगके समान जलकर भस्म नहीं हो गया?॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शलभो यथा इत्यत्र शलभो यथा अग्निस्पर्शो दग्धो भवति तथा अयं कुतो न दग्ध इति व्यतिरेके दृष्टान्तः ।
 </details>
 </details>
 
@@ -353,6 +431,11 @@ _श्रीकृष्णने कहा—_ राजन्! जरास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was a mighty king of the name of Vrihadratha, the lord of the Magadhas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिणीनां तिसृणां पतिः समरदर्पितः।  
@@ -368,6 +451,11 @@ _श्रीकृष्णने कहा—_ राजन्! जरास�
 
 पतिः पालकः ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अक्षौहिणीनाम् इत्यत्र तिसृणामक्षौहिणीनां बलादिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -377,6 +465,11 @@ _श्रीकृष्णने कहा—_ राजन्! जरास�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Proud in battle, he had three Akshauhinis of troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +490,11 @@ _श्रीकृष्णने कहा—_ राजन्! जरास�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Handsome and endued with energy, possessed of affluence and prowess beyond measure, and always bearing on his person marks indicating installation at sacrifices. He was like a second Indra. In glory he was like unto Suryya, in forgiveness like unto the Earth, in wrath like unto the destroyer Yama and in wealth like unto Vaisravana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +527,11 @@ _श्रीकृष्णने कहा—_ राजन्! जरास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O thou foremost of the Bharata race, the whole earth was covered by his qualities that descended upon him from a long line of ancestors, like the rays emerging from the sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याभिजनसंयुक्तैर्गुणैर्भरतसत्तम ।  
@@ -459,6 +562,11 @@ _श्रीकृष्णने कहा—_ राजन्! जरास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, endued with great energy that monarch married two twin daughters of the king of Kasi, both endued with the wealth of beauty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स काशिराजस्य सुते यमजे भरतर्षभ।  
@@ -487,6 +595,11 @@ _श्रीकृष्णने कहा—_ राजन्! जरास�
 
 नातिवर्तिष्ये वैषम्यं न करिष्ये ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नीतिहेतोरुपेक्षित इत्यत्र बलवता विरोधे सति स्थानान्तरे गन्तव्यमिति नीतिहेतोः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -496,6 +609,11 @@ _श्रीकृष्णने कहा—_ राजन्! जरास�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that bull among men made an engagement in secret with his wives that he would love them equally and would never show a preference for either.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +642,11 @@ _श्रीकृष्णने कहा—_ राजन्! जरास�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the lord of the earth in the company of his two dearly loved wives, both of whom suited him well, passed his days in joy like a mighty elephant in the company of two cow-elephants, or like the ocean in his personified form between Ganga and Yamuna (also in their personified forms). The monarch's youth however, passed away in the enjoyment of his possessions, without any son being born unto him to perpetuate his line. The best of monarch failed to obtain a son to perpetuate his race, even by means of various auspicious rites, and homas, and sacrifices performed with the desire for having an offspring.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -557,6 +680,11 @@ _श्रीकृष्णने कहा—_ राजन्! जरास�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One day the king heard that the high-souled Chanda-kausika, the son of Kakshivat of the illustrious Gautama race, having desisted from ascetic penances had come in course of his wanderings to his capital and had taken his seat under the shade of a mango tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -724,6 +852,11 @@ _श्रीकृष्णने कहा—_ राजन्! जरास�
 
 _राजाने कहा—_ भगवन्! मैं तो अब राज्य छोड़कर तपोवनकी ओर चल पड़ा हूँ। मुझ अभागे और संतानहीनको वर अथवा राज्यकी क्या आवश्यकता?॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नाप्रजस्य इत्यत्र अप्रजस्य कीर्तिर्न । स्वर्गश्च क्षयः गृहं न भवेत् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -797,6 +930,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king went unto that Muni accompanied by his two wives, and worshipping him with jewels and valuable presents gratified him highly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रगृह्य मुनिश्रेष्ठो हृदयेनाभिमन्त्र्य च।  
@@ -837,6 +975,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That best of Rishis truthful in speech and firmly attached to truth, then told the king,--O king of kings, I have been pleased with thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (एष ते तनयो राजन् मा तप्सीस्त्वं तपो वने।  
@@ -867,6 +1010,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 
 ‘नाना प्रकारके यज्ञोंद्वारा भगवान्‌का यजन करो और देवराज इन्द्रको सोमरससे तृप्त करो। फिर पुत्रको राज्यसिंहासनपर बिठाकर वानप्रस्थाश्रममें आ जाना।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इन्द्रं तर्पय चेन्दुना इत्यत्र इन्दुना सोमरसेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -876,6 +1024,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of excellent vows, solicit thou a boon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -898,6 +1051,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Vrihadratha then, with his wives, bending low unto that Rishi, spoke these words choked with tears in consequence of his despair of obtaining a child.--'O holy one forsaking my kingdom I am about to go into the woods to practise ascetic penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियातिथेयतां चैव दीनानामन्ववेक्षणम् ।  
@@ -918,6 +1076,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am very unfortunate for I have no son. What shall I do, therefore, with my kingdom or with a boon?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -966,6 +1129,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Krishna continued,--"Hearing these words (of the king), the Muni controlling his outer senses entered into meditation, sitting in the shade of that very mango tree where he was.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तदाम्रं द्विधा कृत्वा भक्षयामासतुः शुभे।  
@@ -1009,6 +1177,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 
 प्रजायेतां सुषुवतुः ॥३५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रजायेतामुभ इत्यत्र उभे नार्यौ प्रजायेतां प्रजनयेताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1018,6 +1191,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there fell upon the lap of the seated Muni a mango that was juicy and untouched by the beak of a parrot or any other bird.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1044,6 +1222,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That best of Munis, taking up the fruit and mentally pronouncing certain mantras over it, gave it unto the king as the means of his obtaining an incomparable offspring.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्विग्ने सह सम्मन्त्र्य ते भगिन्यौ तदाबले।  
@@ -1064,6 +1247,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ते शकले ॥३७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सजीव इत्यत्र अबले रोदनस्तनपानादिकं कर्तुं बलरहिते सजीवे प्राणिशकले उत्पन्ने सति तत् तदा ते भगिन्यौ सुदुःखिते प्रजाते ।
 </details>
 </details>
 
@@ -1145,6 +1333,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the great Muni, possessed also of extraordinary wisdom, addressing the monarch, said,--"Return, O king, thy wish is fulfilled. Desist, O king, from going (into the woods)".--Hearing these words of the Muni and worshipping his feet, the monarch possessed of great wisdom, returned to his own abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समानीतमात्रे तु शकले पुरुषर्षभ।  
@@ -1190,6 +1383,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And recollecting his former promise (unto them) the king gave, O bull of the Bharata race, unto his two wives that one fruit. His beautiful queens, dividing that single fruit into two parts, ate it up. In consequence of the certainty of the realisation of the Muni's words and his truthfulness, both of them conceived, as an effect of their having eaten that fruit. And the king beholding them in that state became filled with great joy. Then, O wise monarch, some time after, when the time came, each of the queens brought forth a fragmentary body. And each fragment had one eye, one arm, one leg, half a stomach, half a face, and half an anus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालस्ताम्रतलं मुष्टिं कृत्वा चास्ये निधाय सः।  
@@ -1210,6 +1408,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the fragmentary bodies, both the mothers trembled much. The helpless sisters then anxiously consulted each other, and sorrowfully abandoned those fragments endued with life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन शब्देन सम्भ्रान्तः सहसान्तःपुरे जनः।  
@@ -1229,6 +1432,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The two midwives (that waited upon the queens) then carefully wrapping up the still-born (?) fragments went out of the inner apartments (of the palace) by the back door and throwing away the bodies, returned in haste.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1251,6 +1459,11 @@ _श्रीकृष्ण कहते हैं—_ राजाका य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A little while after, O tiger among men, a Rakshasa woman of the name of Jara living upon flesh and blood, took up the fragments that lay on a crossing. And impelled by force of fate, the female cannibal united the fragments for facility of carrying them away. And, O bull among men, as soon as the fragments were united they formed a sturdy child of one body (endued with life). Then, O king, the female cannibal, with eyes expanded in wonder, found herself unable to carry away that child having a body as hard and strong as the thunder-bolt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1340,6 +1553,11 @@ _राक्षसीने कहा—_ बृहद्रथ! यह तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That infant then closing his fists red as copper and inserting them into its mouth, began to roar terribly as rain-charged clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते भरतश्रेष्ठ काशिराजसुते शुभे।  
@@ -1366,6 +1584,11 @@ _श्रीकृष्ण कहते हैं—_ भरतकुलभू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alarmed at the sound, the inmates of the palace, O tiger among men, suddenly came out with the king, O slayer of all foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

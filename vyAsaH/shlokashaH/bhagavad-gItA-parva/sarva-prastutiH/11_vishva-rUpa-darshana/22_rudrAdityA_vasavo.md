@@ -42,6 +42,11 @@ title = "22 रुद्रादित्या वसवो"
 
 11.22 Usmapa means manes, because the Sruti declares: 'Verily the manes receive the hot portions of the offerings' (Tai. Br., 1.3.10). All these, struck with amazement, behold You.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘In astonishment, look on Thee all the Rudras, the Ādityas, Vasus, and those Sādhyas, the Viṣvas, and the Aṣvins, Maruts and Ushmapas, the hosts of Gandharvas, Yakshas, Asuras and Siddhas.’
+</details>
 </details>
 
 </div>
@@ -113,9 +118,27 @@ struck with wonder. For,
 विस्मयलौकिकचमत्कारविशेषमापद्यन्ते च।
 </details>
 
+
 <details><summary>रामरायः - २२</summary>
 
 रुद्रेति। ये च रुद्रादित्याः, ये च वसवः, ये च साध्याः, ये च विश्वेदेवाः, यौ चाश्विनौ, ये च मरुतः, ये चोष्मपाः, ये च गन्धर्वयक्षासुरसिद्धसङ्घाः, ते ते सर्वे लोका विस्मिताः सन्तः त्वां वीक्षन्त एव। रुद्राश्चादित्याश्च रुद्रादित्याः॥२२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Rudras, Âdityas, Vasus, and Sâdhyas, Visvas and Asvins, Maruts and Ûshmapâs, hosts of Gandharvas, Yakshas, Asuras, and Siddhas,—they are all looking at Thee, all quite astonished.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+रुद्रेति । रुद्रादित्या वसवस्तथान्ये ये च साध्या देवताभेदा विश्वे विश्वेदेवा अश्विनौ मरुतो देवविशेषाश्चोष्मपाः पितरस्ते च ‘ऊष्मभागा हि पितरःऽ इति श्रवणात् । गन्धर्वा यक्षा असुराः सिद्धास्तेषां सङ्घाश्च सर्वे विस्मिता आश्चर्यवन्तो भूत्वा त्वां वीक्षन्ते ।  
+एवं देवादीनां प्रवेशानं स्तवनं विस्मयदर्शनं चोक्त्वाऽधुना भयंक्राकारदर्शनेन लोकानां स्वस्य च भयकार्यं प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+रुद्रेति । एकादश रुद्रा द्वादशादित्या अष्टौ वसवश्च साध्या नाम देवा ये च विश्वेदेवाः अश्विनौ च मरुतः सप्त ऊष्माणं पिबन्तीति ऊष्मपाः पितरः, ऽऊष्मभागा हि पितरःऽ इति श्रुतेः । गन्धर्वाः हाहाहूहूप्रभृतयः यक्षाः कुबेरप्रभृतयः, असुरा विरोचनप्रभृतयः, भूभारभूता दुर्योधनादयश्च सिद्धाः कपिलादयश्च, तेषां संघाः सर्व एव विस्मिताः सन्तः त्वां वीक्षन्ते पश्यन्ति ।  
+भगवद्रूपदर्शनेतो लोकत्रयं व्यथितमित्युपसंहरति—
 </details>
 </details>
 
@@ -133,6 +156,11 @@ struck with wonder. For,
 
 ॥11.22॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Rudras, Adityas, Vasus, and those who are called Sadhyas, Visvedevas, the two Aswins and the Maruts and the Pitris; the thronging Gandharvas Yakshas, Asuras, Siddhas, behold Thee all immersed in wonder and in wonder only.
+</details>
 </details>
 
 </div>
@@ -148,6 +176,19 @@ struck with wonder. For,
 <details><summary>शङ्करनारायणः</summary>
 
 11.22 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+रुद्रादित्या वसवो ये च साध्या  
+विश्वेऽश्विनौ मरुतश्चोष्मपाश्च ।  
+गन्धर्वयक्षासुरसिद्धसंघा  
+वीक्षन्ते त्वां विस्मिताश्चैव सर्वे ॥ २२ ॥
+
+रुद्रादयो देवविशेषा व्याख्याताः । ऊष्मपाख्याः पितरः ।  
+गन्धर्वादयः प्रसिद्धाः । एते सर्वे देवयोनित्वात्  
+ज्ञानविशेषसंभवे सति त्वां वीक्षन्ते पश्यन्ति घोरत्वादपूर्वस्य  
+रूपस्य विस्मयाविष्टाः इति ॥ २२ ॥
 </details>
 </details>
 
@@ -226,6 +267,16 @@ Maruts, the manes and the hosts of celestial singers, Yakshas, demons and the pe
 Maruts; च and; उष्मपाः Pitris; च and; गन्धर्वयक्षासुरसिद्धसङ्घाः hosts of Gandharvas; Yakshas; Asuras and Siddhas; वीक्षन्ते are looking at;
 त्वाम् Thee; विस्मिताः astonished; च and; एव even; सर्वे all.Commentary Sadhyas are a class of gods of whom Brahma is the chief.Visvedevas are ten gods who in Vedic times were considered as protectors of human beings. They were called guardians of the world. They were givers of plenty to the human beings. Their names are Krata; Daksha; Vasu; Satya;
 Kama; Kala; Dhvani; Rochaka; Adrava and Pururava.The two Asvins; born of Prabha (light); daughter of Tushta and the Sun; are the physicians of the gods.Rudras; Adityas; Vasus and Maruts -- see tenth chapter; verses 21 and 23.Ushmapa A class of manes. They accept the food offered in the Sraaddha (anniversary) ceremony or the obseies; while it is hot. Hence they are called Ushmapas. There are seven groups of manes.Gandharvas are celestial singers such as Haha and Huhu.Yakshas such as Kubera (the god of wealth) Asuras such as Virochana perfected ones such as Kapila.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Rudras, the Ādityas, the Vasus and the Sādhyas, the Vishvadevas, the two Asvins, the Maruts, the manes, the Gandharvas, the Yakshas, the Asuras, and bands of Siddhas—all these are verily looking at You aghast.
+</details>
+
+<details><summary>Telang</summary>
+
+The Rudras, and Âdityas, the Vasus, the Sâdhyas, the Visvas, the two Asvins, the Maruts, and the Ushmapas, and the groups of Gandharvas, Yakshas, demons, and Siddhas are all looking at you amazed.
 </details>
 </details>
 

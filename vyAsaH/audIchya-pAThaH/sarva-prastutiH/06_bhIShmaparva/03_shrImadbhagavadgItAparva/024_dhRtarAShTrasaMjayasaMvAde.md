@@ -29,6 +29,13 @@ title_full = "024 सैनिकोंके हर्ष और उत्स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said,--"There (on the field of battle) O Sanjaya, the warriors of which side first advanced to battle cheerfully? Whose hearts were filled with confidence, and who were spiritless from melancholy? In that battle which maketh the hearts of men tremble with fear, who were they that struck the first blow, mine or they belonging to the Pandavas? Tell me all this, O Sanjaya. Among whose troops did the flowery garlands and unguents emit fragrant odours? And whose troops, roaring fiercely, uttered merciful words?"
+
+Sanjaya said,--"The combatants of both armies were cheerful then and the flowery garlands and perfumes of both troops emitted equal fragrance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केषां प्रहृष्टास्तत्राग्रे योधा युध्यन्ति संजय।  
@@ -125,6 +132,11 @@ _संजयने कहा—_ राजन्! दोनों ही से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of Bharata's race, fierce was the collision that took place when the serried ranks arrayed for battle encountered each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहतानामनीकानां व्यूढानां भरतर्षभ ।  
@@ -145,6 +157,11 @@ _संजयने कहा—_ राजन्! दोनों ही से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the sound of musical instruments, mingled with the blare of conches and the noise of drums, and the shouts of brave warriors roaring fiercely at one another, became very loud.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +189,11 @@ _संजयने कहा—_ राजन्! दोनों ही से
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull of Bharata's race, dreadful was the collision caused by the encounter of the combatants of both armies, filled with joy and staring at one another, and the elephants uttering obstreperous grunts."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

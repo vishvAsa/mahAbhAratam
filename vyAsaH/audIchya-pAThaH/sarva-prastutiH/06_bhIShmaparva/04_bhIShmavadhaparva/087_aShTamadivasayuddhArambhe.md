@@ -29,6 +29,11 @@ title_full = "087 आठवें दिन व्यूहबद्ध कौ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Having passed the night in sound steep, those rulers of men, the Kauravas and the Pandavas, once more proceeded to battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिणाम्य निशां तां तु सुखं प्राप्ता जनेश्वराः।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the troops of both armies were about to proceed to the field, great was the uproar heard there, resembling the loud uproar of the ocean itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शब्दो महानासीत् सैन्ययोरुभयोर्नृप।  
@@ -75,6 +85,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Duryodhana, and Chitrasena, and Vivinsati, and that foremost of car-warriors, viz., Bhishma and Bharadwaja's son possessed of great prowess,--those mighty car-warriors, clad in mail and uniting together, O King, formed with great care the array of the Kauravas against the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +133,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having formed that mighty array fierce as the ocean and having for its billows and current its steeds and elephants, thy sire Bhishma, the son of Santanu, then, O king, proceeded in the van of the whole army, supported by the Malavas, and the inhabitants of the southern countries, and the Avantis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्रतः सर्वसैन्यानां भीष्मः शान्तनवो ययौ।  
@@ -137,6 +157,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Next to him was the valiant son of Bharadwaja, accompanied by the Pulindas, the Paradas, and the Kshudraka-Malavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +183,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Next to Drona was the valiant Bhagadatta. O king, firmly resolved on fight, accompanied by the Magadhas, the Kalingas, and the Pisachas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणादनन्तरं यत्तो भगदत्तः प्रतापवान्।  
@@ -178,6 +208,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behind Bhagadatta was Vrihadvala the king of the Kosalas accompanied by the Melakas, the Tripuras, and the Chichilas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राग्ज्योतिषादनु नृपः कौसल्योऽथ बृहद्‌बलः।  
@@ -197,6 +232,13 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Next to Vrihadvala was the brave Trigarta, the ruler of the Prasthala, accompanied by a large number of the Kamvojas, and by Yavanas in thousands.
+
+Next to the ruler of the Trigartas, O Bharata, proceeded that mighty hero, viz., the son of Drona, uttering leonine roars and filling the earth with those shouts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +286,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Next to Drona's son proceeded king Duryodhana with the whole army, surrounded by his uterine brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा सर्वेण सैन्येन राजा दुर्योधनस्तदा।  
@@ -270,6 +317,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behind Duryodhana proceeded Kripa the son of Saradwat. It was thus that that mighty array, resembling the very ocean, advanced (to battle).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनादनु ततः कृपः शारद्वतो ययौ।  
@@ -289,6 +341,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And standards and white umbrellas, O lord, and beautiful bracelets and costly bows shed their effulgence there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +367,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding that mighty array of thy forces, that great car-warrior Yudhishthira, speedily addressed the generalissimo (of his forces), viz., Prishata's son saying, 'Behold, O great bowman, that array, already formed, resembling the ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु दृष्ट्‌वा महाव्यूहं तावकानां महारथः।  
@@ -330,6 +392,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou also, O son of Prishata, form without delay thy counter-array.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य व्यूहं महेष्वास निर्मितं सागरोपमम्।  
@@ -349,6 +416,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Thus addressed), the heroic son of Prishata, O great king, formed that terrible array called Sringataka that is destructive of all hostile arrays.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +447,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At the horns were Bhimasena and that mighty car-warrior, viz., Satyaki, with many thousands of cars as also of horse and infantry.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृङ्गाभ्यां भीमसेनश्च सात्यकिश्च महारथः।  
@@ -400,6 +477,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Next to them was that foremost of men, (viz., Arjuna) of white steeds and having Krishna for his charioteer. In the centre were king Yudhishthira and the twin sons of Pandu by Madri.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताभ्यां बभौ नरश्रेष्ठः श्वेताश्वः कृष्णसारथिः।  
@@ -419,6 +501,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Other royal bowmen, conversant with the science of arrays, with their troops, filled up that array.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +533,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the rear were ordered Abhimanyu, and that mighty car-warrior, Virata, and the sons of Draupadi and the Rakshasa Ghatotkacha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युस्ततः पश्चाद् विराटश्च महारथः।  
@@ -465,6 +557,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus, O Bharata, having formed their mighty array, the heroic Pandavas waited on the field, longing for battle and desirous of victory.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +669,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the loud noise of drums mingling with the blare of conches and leonine roars and shouts (of the combatants) and the slapping of their armpits, became terrible and filled all the points of the compass.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाराचा निशिताः संख्ये सम्पतन्ति स्म भारत।  
@@ -639,6 +741,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those brave warriors, approaching one another for battle, looked at one another, O king, with winkless eyes. Then O ruler of men, the warriors, first challenging each other by name, engaged with each other. Then commenced a fierce and terrible battle between thy troops and those of the foe striking one another. And in that battle, O Bharata, whetted shafts fell in showers like terrible snakes with mouths wide open. And polished darts of impetuous force, washed with oil, O king, shone like the effulgent flashes of lightning from the clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निस्त्रिंशाश्च व्यदृश्यन्त विमलाम्बरसंनिभाः ।  
@@ -665,6 +772,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And maces decked with gold and attached to bright slings were seen to fall all over the field, resembling beautiful crests of hills.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +848,13 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And sabres of the colour of the clear (blue) sky, O Bharata, and shields of bull's hides and decked with a hundred moons, as they fell everywhere over the field, O king, looked beautiful.
+
+And as the two armies, O king, were engaged in battle with each other, they looked resplendent like the celestial and the demoniac hosts battling with each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दन्तिनां युध्यमानानां संघर्षात् पावकोऽभवत्।  
@@ -755,6 +874,13 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All around they rushed against one another in battle. Foremost of royal car-warriors, impetuously dashing against car-warriors in that dreadful battle, fought on, with the yokes of their cars entangled with those of their adversaries. And, O bull of Bharata's race, all over the field flashes of fire mixed with smoke were generated, in consequence of friction, in the tusks of battling elephants. And combatants on the backs of elephants, struck with lances, were seen all around to fall down like blocks (loosened)
+
+from crests of hills.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -796,6 +922,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And brave foot-soldiers, battling with their bare arms or with lances, and striking one another, looked exceedingly beautiful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यं ते समासाद्य कुरुपाण्डवसैनिकाः।  
@@ -815,6 +946,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the warriors of the Kaurava and the Pandava hosts, coming upon one another in that conflict, despatched one another with diverse kinds of shafts to the abode of Yama. Then Bhishma, the son of Santanu, filling (the air) with the rattle of his car, and depriving the foe of his senses by the twang of his bow, rushed against the Pandavas in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -836,6 +972,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The car-warriors of the Pandavas, too, headed by Dhrishtadyumna, uttering fierce shouts, rushed at him, firmly resolved on fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवानां रथाश्चापि नदन्तो भैरवं स्वनम्।  
@@ -855,6 +996,11 @@ _संजय कहते हैं—_ राजन्! नरेश्वर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then commenced, O Bharata, a battle between the infantry, car-warriors, and elephants, of theirs and thine, in which the combatants became all entangled with one another."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

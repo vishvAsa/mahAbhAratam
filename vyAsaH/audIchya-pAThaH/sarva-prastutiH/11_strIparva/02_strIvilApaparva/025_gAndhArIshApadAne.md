@@ -29,6 +29,11 @@ title_full = "025 अन्यान्य वीरोंको मरा ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Gandhari said, ‘Behold that irresistible ruler of the Kambojas, that bull-necked hero, lying amid the dust, O Madhava, though deserving of being stretched at his ease on Kamboja blankets.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काम्बोजं पश्य दुर्धर्षं काम्बोजास्तरणोचितम्।  
@@ -59,6 +64,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Stricken with great grief, his wife is weeping bitterly at sight of his blood-stained arms, which, however, formerly used to be smeared with sandal-paste.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +125,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the beauteous one exclaims, "Even now adorned with beautiful palms and graceful fingers, these two arms of thine resemble a couple of spiked maces, getting within whose clasp, joy never left me for a moment! What will be my end, O ruler of men, when I am deprived of thee?" Endued with a melodious voice, the Kamboja queen is weeping helplessly and quivering with emotion. Behold that bevy of fair ladies there. Although tired with exertion and worn out with heat, yet beauty leaves not their forms, like the sightliness of the wreaths worn by the celestials although exposed to the Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतबन्धुरनाथा च वेपन्ती मधुरस्वरा ॥ ४ ॥  
@@ -144,6 +159,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, O slayer of Madhu, the heroic ruler of the Kalingas lying there on the ground with his mighty arms adorned with a couple of angadas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शयानमभितः शूरं कालिङ्गं मधुसूदन।  
@@ -169,6 +189,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, O Janardana, those Magadha ladies crying and standing around Jayatsena, the ruler of the Magadhas. The charming and melodious wails of those long-eyed and sweet-voiced girls, O Krishna, are stupefying my heart exceedingly. With all their ornaments displaced, crying, and afflicted with grief, alas, those ladies of Magadha, worthy of resting on costly beds, are now lying down on the bare ground!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +261,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There, again, those other ladies, surrounding their lord, the ruler of the Kosalas, prince Brihadbala, are indulging in loud wails.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोसलानामधिपतिं राजपुत्रं बृहद‌्बलम् ।  
@@ -255,6 +285,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Engaged in plucking from his body the shafts with which it was pierced by Abhimanyu with the full might of his arms, those ladies are repeatedly losing their senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +317,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The faces of those beautiful ladies, O Madhava, through toil and the rays of the Sun, are looking like faded lotuses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसां सर्वानवद्यानामातपेन परिश्रमात् ।  
@@ -301,6 +341,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, the brave sons of Dhrishtadyumna, of tender years and all adorned with garlands of gold and beautiful angadas, are lying, slain by Drona. Like insects on a blazing fire, they have all been burnt by falling upon Drona, whose car was the chamber of fire, having the bow for its flame and shafts and darts and maces for its fuel.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +393,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, the five Kekaya brothers, possessed of great courage, and adorned with beautiful angadas, are lying on the ground, slain by Drona and with their faces turned towards that hero.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव निहताः शूराः शेरते रुचिराङ्गदाः।  
@@ -367,6 +417,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Their coats of mail, of the splendour of heated gold, and their tall standards and cars and garlands, all made of the same metal, are shedding a bright light on the earth like so many blazing fires.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +449,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, O Madhava, king Drupada overthrown in battle by Drona, like a mighty elephant in the forest slain by a huge lion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणेन द्रुपदं संख्ये पश्य माधव पातितम्।  
@@ -413,6 +473,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The bright umbrella, white in hue of the king of the Pancalas, shines, O lotus-eyed one, like the moon in the autumnal firmament.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +499,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The daughters-in-law and the wives of the old king, afflicted with grief, having burnt his body on the funeral pyre, are proceeding, keeping the pyre to their right.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतास्तु द्रुपदं वृद्धं स्नुषा भार्याश्च दुःखिताः।  
@@ -453,6 +523,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There those ladies, deprived of their senses, are removing the brave and great bowman Dhrishtaketu, that bull among the Cedis, slain by Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +549,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This crusher of foes, O slayer of Madhu, this great bowman, having baffled many weapons of Drona, lieth there, deprived of life, like a tree uprooted by the wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणास्त्रमभिहत्यैष विमर्दे मधुसूदन ।  
@@ -494,6 +574,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, that brave ruler of the Cedis, that mighty car-warrior Dhrishtaketu, after having slain thousands of foes, lies himself deprived of life!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष चेदिपतिः शूरो धृष्टकेतुर्महारथः।  
@@ -513,6 +598,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, O Hrishikesha, the wives of the ruler of the Cedis are sitting around his body still decked with fair locks and beautiful earrings, though torn by carnivorous birds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +629,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those foremost of ladies placing upon their laps the prostrate form of the heroic Dhrishtaketu born of the Dasharha race, are crying in sorrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +666,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, O Hrishikesha, the son, possessed of fair locks and excellent earrings, of that Dhrishtaketu, hacked in battle by Drona with his shafts. He never deserted his sire while the latter battled with his foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्य पुत्रं हृषीकेश सुवक्त्रं चारुकुण्डलम्।  
@@ -590,6 +690,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Mark, O slayer of Madhu, he does not, even in death, desert that heroic parent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +727,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even thus, my son’s son, that slayer of hostile heroes, the mighty-armed Lakshmana, hath followed his sire Duryodhana!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ममापि पुत्रस्य पुत्रः पितरमन्वगात्।  
@@ -641,6 +751,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, O Keshava, the two brothers of Avanti, Vinda and Anuvinda, lying there on the field, like two blossoming shala trees in the spring overthrown by the tempest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -667,6 +782,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Clad in golden armour and adorned with Angadas of gold, they are still armed with swords and bows. Possessed of eyes like those of a bull, and decked with bright garlands, both of them are stretched on the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -696,6 +816,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandavas, O Krishna, with thyself, are surely unslayable, since they and thou have escaped from Drona, from Bhishma, from Karna the son of Vikartana, from Kripa, from Duryodhana, from the son of Drona, from the mighty car-warrior Jayadratha, from Somadatta, from Vikarna, and from the brave Kritavarma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवध्याः पाण्डवाः कृष्ण सर्व एव त्वया सह।  
@@ -718,6 +843,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold the reverses brought about by Time! Those bulls among men that were capable of slaying the very celestials by force of their weapons have themselves been slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये हन्युः शस्त्रवेगेन देवानपि नरर्षभाः।  
@@ -738,6 +868,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, O Madhava, there is nothing difficult for destiny to bring about, since even these bulls among men, these heroes, have been slain by Kshatriya warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातिभारोऽस्ति दैवस्य ध्रुवं माधव कश्चन।  
@@ -757,6 +892,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My sons endued with great activity were (regarded by me as) slain even then, O Krishna, when thou returnedst unsuccessfully to Upaplavya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -784,6 +924,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Shantanu’s son and the wise Vidura told me then, "Cease to bear affection for thy children!" The interviews of those persons could not go for nothing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शान्तनोश्चैव पुत्रेण प्राज्ञेन विदुरेण च।  
@@ -809,6 +954,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Soon, O Janardana, have my sons been consumed into ashes!’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -840,6 +990,11 @@ _गान्धारी बोलीं—_ माधव! जो काबु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana continued, "Having said these words, Gandhari, deprived of her senses by grief, fell down on the earth! Casting off her fortitude, she suffered her senses to be stupefied by grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा न्यपतद् भूमौ गान्धारी शोकमूर्च्छिता।  
@@ -859,6 +1014,11 @@ _वैशम्पायनजी कहते हैं—_  भारत! ऐ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with wrath and with sorrow at the death of her sons, Gandhari, with agitated heart, ascribed every fault to Keshava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +1050,11 @@ _वैशम्पायनजी कहते हैं—_  भारत! ऐ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Gandhari said, ‘The Pandavas and the Dhartarashtras, O Krishna, have both been burnt. Whilst they were thus being exterminated, O Janardana, why wert thou indifferent to them? Thou wert competent to prevent the slaughter, for thou hast a large number of followers and a vast force. Thou hadst eloquence, and thou hadst the power (for bringing about peace).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1102,11 @@ _गान्धारीने कहा—_ श्रीकृष्ण! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Since deliberately, O slayer of Madhu, thou wert indifferent to this universal carnage, therefore, O mighty-armed one, thou shouldst reap the fruit of this act. By the little merit I have acquired through waiting dutifully on my husband, by that merit so difficult to attain, I shall curse thee, O wielder of the discus and the mace!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिशुश्रूषया यन्मे तपः किंचिदुपार्जितम्।  
@@ -965,6 +1135,11 @@ _गान्धारीने कहा—_ श्रीकृष्ण! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Since thou wert indifferent to the Kurus and the Pandavas whilst they slew each other, therefore, O Govinda, thou shalt be the slayer of thy own kinsmen!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मात् परस्परं घ्नन्तो ज्ञातयः कुरुपाण्डवाः।  
@@ -991,6 +1166,11 @@ _गान्धारीने कहा—_ श्रीकृष्ण! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the thirty-sixth year from this, O slayer of Madhu, thou shalt, after causing the slaughter of thy kinsmen and friends and sons, perish by disgusting means in the wilderness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमप्युपस्थिते वर्षे षट्त्रिंशे मधुसूदन।  
@@ -1014,6 +1194,11 @@ _गान्धारीने कहा—_ श्रीकृष्ण! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ladies of thy race, deprived of sons, kinsmen, and friends, shall weep and cry even as these ladies of the Bharata race!’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1046,6 +1231,11 @@ _गान्धारीने कहा—_ श्रीकृष्ण! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaishampayana continued, "Hearing these words, the high-souled Vasudeva, addressing the venerable Gandhari, said unto her these words, with a faint smile, ‘There is none in the world, save myself, that is capable of exterminating the Vrishnis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1080,6 +1270,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know this well. I am endeavouring to bring it about. In uttering this curse, O thou of excellent vows, thou hast aided me in the accomplishment of that task.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानेऽहमेतदप्येवं चीर्णं चरसि क्षत्रिये।  
@@ -1109,6 +1304,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Vrishnis are incapable of being slain by others, be they human beings or gods or Danavas. The Yadavas, therefore shall fall by one another’s hand.’
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहर्ता वृष्णिचक्रस्य नान्यो मद् विद्यते शुभे।  
@@ -1137,6 +1337,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After he of Dasharha’s race had said these words, the Pandavas became stupefied. Filled with anxiety all of them became hopeless of life!’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

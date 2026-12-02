@@ -40,6 +40,11 @@ title = "34 चञ्चलं हि"
 
 6.34 For the mind, which is found to be fickle even in matters incessantly practised, cannot be firmly fixed by a person in one place. It agitates that person violently and flies away stubbornly elsewhere. Regarding such a mind, which by nature is fickle even in matters practised, I regard that its restraint and fixing in the self, which is of ite opposite nature, is as difficult as restraining a strong contrary gale with such things as a fragile fan etc. The meaning is that the means for the restraint of the mind should be explained.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Kṛishṇa!footnote{Note 2, p. 18.}, verily is the mind wavering, tumultuous, virulent and wayward. Restraining it, I deem, is as extremely hard as (catching) the wind.’
+</details>
 </details>
 
 </div>
@@ -152,6 +157,7 @@ just as you say.'
 इत्यर्जुनस्याक्षेपः।
 </details>
 
+
 <details><summary>रामरायः - ३४</summary>
 
 चञ्चलमिति। हिः प्रसिद्धौ। विलेखनं छेदनम्। कर्षति भिनत्ति भक्तपापादिदोषमिति कृष्णः आत्मा, आत्मचिन्तनाद्धि सर्वपापक्षयः। ‘कृषिर्भूवाचकः शब्दो णश्च निर्वृतिवाचकः। तयोरैक्यं परं ब्रह्म कृष्ण इत्यभिधीयते॥’ इति निरुक्त्यन्तरम्। भवतीति भूः। भू सत्तायाम्। परमानन्दसद्रूप इत्यर्थः। सच्चिदानन्दरूपत्वादात्मन इति भावः।  
@@ -167,6 +173,23 @@ just as you say.'
 [^२_३४८]: ‘ईषद्दुःसुषु कृच्छ्राकृच्छ्रार्थेषु खल्’ (पा.सू.३-३-१२६) इति सूत्रेण खल् प्रत्ययः। अ. ६. श्लो. ३३-३५ \] आक 
 
 [[३४८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The mind verily, is, O Krishna, restless, turbulent, strong and obstinate. Thereof the restraint I deem quite as difficult as that of the wind.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+चञ्चलमिति । ‘कृषिर्भूवाचकः शब्दो णश्च निर्वृतिवाचकः । तयोरैक्यं परं ब्रह्म कृष्ण इत्यभिधीयते’ इति सदानन्दस्वरूपत्वात्परमात्मा कृष्ण इत्युच्यते तस्य संबोधनं हे कृष्ण, मनश्चञ्चलं चपलम् । यद्यपि पक्ष्मणां चञ्चलत्वमस्ति तथापि तत्कृतोऽनर्थः कश्चिदपि नास्ति । न तथेएदम् । किंतु प्रमाथि च तत्तद्विषयवासनाभिस्तत्कार्यै रागद्वेषलोभादिदोषैश्च धीरमपि पुरुषं प्रमथ्नाति विक्षोभयतीति प्रमाथि प्रमथनशीलं । पण्डितमपि परवशं करोतीत्यर्थः । यद्यपि विषादेः प्रमथनशीलत्वमस्ति तथापि मन्त्रादिना तन्निग्रहीतुं शक्यते न तथेएदं, किंतु बलवत्सारत्वन्महाजववत्त्वशक्त्या वेगवत्त्वान्न मन्त्रादिसाधनैर्निरोद्धुं शक्यत इत्यर्थः । यथा महावेगवतां वाणानां साधनान्तरेण छेदः सिध्यति न तथैतस्य छेदः संभवति, तत्कथमितिचेत् । दृढं वज्रसारं सूक्ष्मं च छेदस्य विषयो न भवति । यत एवंलक्षणं मनस्तत एतस्य मनसो वायोरिव निग्रहं सुदुष्करं मन्ये । उपायकोटिभिः सुतरां निरोद्धुमशक्यं मन्य इत्यर्थः । ऽअप्यब्धिपानान्महतः सुमेरून्मूलनादपि । अपि वह्न्यशनात्साधो विषमश्चित्तनिग्रहः ॥ ऽ इत्यादिशास्त्रप्रसिद्ध्योतनार्थो हिशब्दः ।  
+मनसो दुर्निग्रहत्वं यत्तल्लोकशास्त्रप्रसिद्धमेवेत्यङ्गीकृत्य तदेवानुवदन् मुमुक्षोस्तन्निग्रहसाधनं च प्रतिपादयति श्रीभगवान्—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+चञ्चलमिति । हे कृष्ण ! स्वभावेन मनः शोधितपारदवत् चञ्चलं हि । चलतु मनः किं तवेति तत्राह—प्रमाथीति । साम्यब्रह्मज्ञानस्पर्शान्नाशमुपैमीति भिया तत्पदानारोहाय देहेन्द्रियादीन् प्रमथ्नाति क्षोभं करोतीति प्रमाथीत्युच्यते । मनसो दुर्बलत्वात् येन केनाप्युपायेन जेतुं शक्यमिति तत्राह—बलवदिति । ब्रह्मातिरेकेण मनो नास्तीति प्रबोधेतरसाधनैर्जेतुमशक्यत्वान्मनसो बलवत्त्वमित्यर्थः । मनसश्चलत्वेनादृढत्वात् ज्ञानेतरसाधनेनापि जेतुं शक्यमिति तत्राह—दृढमिति । ज्ञानेतरसाधनानां स्वकल्पितत्वेन तैर्विरोधाभावात् कामसंकल्पादिवृत्तिबलोपेतत्वेन दुर्भेदत्वात् दृढत्वम् । तथा ऽपि कुण्डे बदरवत्तन्निग्रहीतुं सुशकमिति तत्राह—सुदुष्करमिति । यथा खेचरस्य वायोः घटादिषु निरोधनमशक्यं तथैकत्र तस्य मनसो निग्रहं कर्तुं सुदुष्करं मन्ये ।  
+अर् फ़ोल्क्स्नोक्तमनश्चाञ्चल्यादिकमङ्गीकृत्यैव तन्निग्रहोपायं श्रीभगवानुवाच—असंशयमिति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -186,6 +209,11 @@ just as you say.'
 ॥6.34॥ अत्रागमं चाह **उक्तं चे**ति। एतेनअसंशयं 6।35 इति परिहारवाक्यमपि
 व्याख्यातम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Restless indeed is the mind, O Krishna; it is rebellious, strong, and unshaken (incorrigible); I think its control is very difficult as of the wind.
+</details>
 </details>
 
 </div>
@@ -201,6 +229,27 @@ just as you say.'
 <details><summary>शङ्करनारायणः</summary>
 
 6.33-34 Yo' Yam etc. Cancalam etc. By this and which, the two words denoting \[respectively\] what is actually perceived and what is not perceived, the following is indicated : Thanks to the series of methods spoken just before by the Bhagavat, the Brahman is of course clear and has been no doubt shown as if by perception. Yet, It remains at agreat distance due to the unsteadiness and wickedness of the mind, and It behaves as if It is beyond perception. \[Destructive\] : The mind destroys both the visible and invisible \[ends of man's action\]. Strong : Powerful. Obstinate : impossible to ward off from evil acts. Now the answer -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+चञ्चलं हि मनः कृष्ण प्रमाथि बलवद् दृढम् ।  
+तस्याहं निग्रहं मन्ये वायोरिव सुदुष्करम् ॥ ३५ ॥
+
+हे कृष्न योऽयं समनन्तरं  
+कर्मयोगलक्षणोऽन्ययोगविलक्षणो योगस्त्वया प्रोक्तः एतस्य परां  
+स्थितिं प्रकृष्टां प्रतिष्ठां न पश्यामि न तर्कयामि चञ्चलत्वात्  
+अनवस्थितत्वात् । यस्मात् तत्साधनं मनश्चञ्चलं प्रकृतिचपलमतः  
+प्रमाथि प्रमथनशीलं, यतः कृच्छ्रलब्धामपि  
+भूमिकामुन्मार्गप्रवणत्वादाशु विनाशयति । न च तद्व्यावर्तयितुं  
+शक्यं यतो बलवत् अस्य विषयान् प्रत्यभिधावतः  
+शैलेन्द्रशिखरविशीर्यमाणसलिलौघवत् दुर्धरं बलं, यतो  
+जन्मसहस्राभ्यस्तेषु विषयरसेषु दृढासक्तत्वात् दृढं । तस्य  
+एवंविधस्यास्य मनसो निग्रहम् उत्पथात् प्रतिषेधनं सुतरां
+
+प्. १५२) दुष्करं दुस्साधं सम्भावयामि, कस्येव वायोरिव यथा  
+वायुः स्वाच्छन्द्येन दिक्षु प्रसरन् निग्रहीतुमशक्य एवमेतन्मनः ॥  
+३४-३५ ॥
 </details>
 </details>
 
@@ -281,6 +330,21 @@ I think that restraint of it is as difficult as that of the wind.
 turbulent; बलवत् strong; दृढम् unyielding; तस्य of it; अहम् I; निग्रहम्
 control; मन्ये think; वायोः of the wind; इव as; सुदुष्करम् difficult to do.Commentary The mind constantly changes its objects and so it is ever restless.Krishna is derived from Krish which means to scrape. He scrapes all the sins; evils; and the causes of evil from the hearts of His devotees. Therefore He is called Krishna.The mind is not only restless but also turbulent or impetuous; strong and obstinate. It produces violent agitation in the body and the senses. The mind is drawn by the objects in all directions. It works always in conjunction with the five senses. It is drawn by them to the five kinds of objects. Therefore it is ever restless. It enjoys the five kinds of sensobjects with the help of these senses and the body. Therefore it makes them subject to external influences. It is even more difficult to control it than to control the wind. The mind is born of Vayutanmatra (wind rootelement).
 That is the reason why it is as restless as the wind.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For the mind, O Krishna, is restless, turbulent, strong and obstinate; I think it is extremely difficult to control like the wind.
+</details>
+
+<details><summary>Telang</summary>
+
+For, O Krishna! the mind is fickle, boisterous strong, and obstinate; and I think that to restrain it is as difficult as (to restrain) the wind. [^telang_6_p2_n1]
+
+[^telang_6_p2_n1]: Troublesome to the body, senses, &c.
+
+The Deity said:
+Doubtless, O you of mighty arms! the mind is difficult to restrain, and fickle.
 </details>
 </details>
 

@@ -35,6 +35,13 @@ title_full = "021 समुद्रका विस्तारसे वर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said. 'Then when the night had passed away and the sun had risen in the morning, O thou whose wealth is asceticism, the two sisters Kadru and Vinata, having laid a wager about slavery, went with haste and impatience to view the steed Uchchaishravas from a near point.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रजन्यां व्युष्टायां प्रभातेऽभ्युदिते रवौ।  
@@ -135,6 +142,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On their way they saw the Ocean, that receptacle of waters, vast and deep, rolling and tremendously roaring, full of fishes large enough to swallow the whale, and abounding with huge makaras and creatures of various forms by thousands, and rendered inaccessible by the presence of other terrible, monster-shaped, dark, and fierce aquatic animals, abounding with tortoises and crocodiles, the mine of all kinds of gems, the home of Varuna (the water-God), the excellent and beautiful residence of the Nagas, the lord of all rivers, the abode of the subterranean fire, the friend (or asylum) of the Asuras, the terror of all creatures, the grand reservoir of water, and ever immutable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकरं सर्वरत्नानामालयं वरुणस्य च।  
@@ -180,6 +192,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is holy, beneficial to the gods, and is the great source of nectar; without limits, inconceivable, sacred, and highly wonderful. It is dark, terrible with the sound of aquatic creatures, tremendously roaring, and full of deep whirl-pools.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभं दिव्यममर्त्यानाममृतस्याकरं परम् ।  
@@ -219,6 +236,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is an object of terror to all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +293,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Moved by the winds blowing from its shores and heaving high, agitated and disturbed, it seems to dance everywhere with uplifted hands represented by its surges. Full of swelling billows caused by the waxing and waning of the moon the parent of Vasudeva's great conch called Panchajanya, the great mine of gems, its waters were formerly disturbed in consequence of the agitation caused within them by the Lord Govinda of immeasurable prowess when he had assumed the form of a wild boar for raising the (submerged) Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गां विन्दता भगवता गोविन्देनामितौजसा।  
@@ -286,6 +313,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 
 गां पृथ्वीं विन्दता लम्भमानेन हेतौ शतृप्रत्ययः । तेन हेतुना विक्षोभितेन जलेनाविलं ब्याप्तम् ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गां विन्दता भगवता इत्यत्र गां भूमिं विन्दता आनेत्रा वराहरूपेणेति गोविन्दनाम्नो व्युत्पत्त्यन्तरमिदम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -295,6 +327,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Its bottom, lower than the nether regions, the vow observing regenerate Rishi Atri could not fathom after (toiling for) a hundred years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +348,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 
 अत्रिणा तलान्वेषिणिति शेषः । गाधं तलम् । पातालस्यापि तलम् अधःस्थम् । अव्ययं पातालादि व्ययेऽप्यविनाशम् ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनासादितपर्यन्तम् इत्यत्र अनासादितः अप्राप्तः पर्यन्तः अधःप्रदेशावसानं अपरपारावसानं वा यस्य स तथोक्तः । घनोदकसमुद्रस्यापि समुद्रान्तःपातित्वादेवमुक्तम् । पातालतलं पाताले तलमधोभागो यस्य सः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -320,6 +362,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It becomes the bed of the lotus-naveled Vishnu when at the termination of every Yuga that deity of immeasurable power enjoys yoga-nidra, the deep sleep under the spell of spiritual meditation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +383,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 
 सेवतः सेवमानस्य युगादिकालशयनम् । युगं कृतादिकं तस्य आदिभूतो युगादिकालस्तस्मिन् । शयनं तल्पभूतम् ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अध्यात्मयोगनिद्राञ्च इत्यत्र अध्यात्मं आत्मानमधिकृत्य योगेन उपयेन पक्ष्मद्वययोगेन वा कृतां निद्रां सेवतः अङ्गीकुर्वतः पद्मनाभस्य युगान्तकालशयनं युगान्तकाले प्रलयकाले शेते अस्मिन्निति शयनमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -345,6 +397,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is the refuge of Mainaka fearful of falling thunder, and the retreat of the Asuras overcome in fierce encounters. It offers water as sacrificial butter to the blazing fire issuing from the mouth of Varava (the Ocean-mare). It is fathomless and without limits, vast and immeasurable, and the lord of rivers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +460,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And they saw that unto it rushed mighty rivers by thousands with proud gait, like amorous competitors, each eager for meeting it, forestalling the others. And they saw that it was always full, and always dancing in its waves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानदीभिर्बह्वीभिः स्पर्धयेव सहस्रशः ।  
@@ -430,6 +492,13 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they saw that it was deep and abounding with fierce whales and makaras. And it resounded constantly with the terrible sounds of aquatic creatures. And they saw that it was vast, and wide as the expanse of space, unfathomable, and limitless, and the grand reservoir of water.'"
+
+And so ends the twenty-first section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

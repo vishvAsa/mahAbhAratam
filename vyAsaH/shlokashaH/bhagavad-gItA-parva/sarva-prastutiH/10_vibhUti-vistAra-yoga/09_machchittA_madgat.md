@@ -41,6 +41,11 @@ title = "09 मच्चित्ता मद्गतप्राणा"
 10.9 They live with their minds 'focussed' on Me, namely, with their minds fixed on Me; with their 'Pranas', i.e., life, centred on Me - the meaning is that they are unable to sustain themselves without Me. They
 'inspire one another' by speaking about My attributes which have been experienced by them and narrating My divine and adorable deeds. They live in contentment and bliss at all times. The speakers are delighted by their own speech, because it is spontaneous, without any ulterior motive; the listeners too feel the speech to be unsurpassingly and incomparably dear to them. They thus live in bliss.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Thoughts rivetted on Me, and life nestled in Me, do they (bhaktas) ever enlighten and entertain each other about Me. They are content and they are exultant.
+</details>
 </details>
 
 </div>
@@ -129,11 +134,31 @@ get happiness, as by coming in contact with a dear one.
 तृष्णाक्षयः संतोषः।
 </details>
 
+
 <details><summary>रामरायः - ९</summary>
 
 मच्चित्ता इति। देहगतानां प्राणानां चित्प्रतिबिम्बग्रहणासमर्थानामात्मगतत्वासम्भवादाह— चक्षुरादय इति। प्राणिति चेष्टते देह एभिरिति प्राणाः इति व्युत्पत्त्या प्राणशब्दश्चक्षुरादिकरणपर इति भावः। चक्षुरादिविषयव्यापाराविषयत्वादात्मनः कथं तेषामात्म- गतत्वम्? अत आह— मय्युपसंहृतेति। आत्मनि चक्षुरादीनामुपसंहारो नाम निर्व्यापारत्वमेवेति बोध्यम्। मद्गतजीवना इति। आत्मस्वरूपानन्दानुभवसुधयैव जीवन्तः इत्यर्थः। आत्मस्वरूपानुसन्धानं विना क्षणमपि प्राणधारणामलभमानाः इति यावत्। बोधयन्तो ज्ञापयन्तः। किं तद्? अत आह— तत्त्वमिति। आत्मानमिति यावत्। रमन्ति रमन्ते, परस्मैपदमार्षम्। दृष्टान्तमाह— प्रियसङ्गत्येवेति। इष्टवस्तुसङ्गमादविद्वांसो यथा रमन्ते, तद्वदिति। यद्वा प्रियस्य सङ्गत्या कामिन्यो यथा रमन्ते, तद्वदिति। अनेन श्लोकेन ब्रह्माभ्यासः उक्तः `–` ‘तच्चिन्तनं तत्कथनमन्योन्यं तत्प्रबोधनम्। एतदेकपरत्वं च ब्रह्माभ्यासं विदुर्बुधाः॥’ इति तल्लक्षणात्। तुष्यन्तीति कृतकृत्यतोच्यते, अकृतकृत्यस्य कर्तव्यशेषवत्त्वेन तुष्ट्ययोगात्। इयं च कृतकृत्यता गृहस्थस्य दुर्लभा, तस्य कृत्यशेषसद्भावात्। अतः संन्यासिविषयमेवैतत्। तत्रापि परमहंसविषयमेव, अन्येषां संन्यासिनां दण्डतर्पणादिकृत्यसद्भावात्। एवं कृतकृत्यत्वादेव एते आत्मारामाः भवन्ति, तेषां विषयैः प्रयोजनाभावात्। विषयसुखस्य क्षुद्रत्वाद् , आत्मानन्दस्य शाश्वतत्वाच्चेति॥९॥
 
 [[४९९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+With their thought on Me, with their life absorbed in Me, instructing each other, and ever speaking of Me, they are content and delighted. footnote{He who knows Me as infinite.—(A.)}
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मच्चित्ता इति । मच्चित्ता मयि सर्वभूतात्मके सविशेषे ब्रह्मणि चित्तं सर्वं ब्रह्मैवेति वासनापन्नं येषां ते मच्चित्ताः मद्गतप्राणाः मद्गता मत्तत्त्वप्रतिपादकवाक्योच्चारणे तदर्थश्रवणे तन्निश्चितार्थदर्शने च तत्पराः प्राणा वागादीन्द्रियाणि येषां ते मद्गतप्राणा भूत्वा बुधाः परस्परं स्वस्वप्रज्ञानुसारेण वाक्यार्थं बोधयन्तस्तथा परस्परं स्वानुभवं कथयन्तश्च सन्तः स्वानुभवानुरूपेण तुष्यन्ति चानन्दन्ति च सदैव वेदान्तेषु रमन्ते सर्वं मामेव पश्यन्तः शृण्वन्तो भावयन्तश्च कालं नयन्तीत्यर्थः ।  
+एवं मुमुक्षूणां श्रवणश्रावणादिभेदेन भजनप्रकारमुक्त्वाऽधुना स्वानुग्रहप्रकारमाह-  
+शास्त्रार्थं शिष्यान्बोधयन्तः परस्परं स्खखानुभवं कथयन्तस्ते बुधा मच्चित्ता मय्येव प्रत्यगभिन्ने परे ब्रह्मणि चित्तं मदाकाराकारितं येषां ते मच्चित्ता मद्गतप्राणा मद्गता मद्भावं गमिताः प्रत्यग्वृत्त्या मदात्मना प्रविलापिताः प्राणा इन्द्रियादयो येषां ते मद्गतप्राणाः सन्तः वृत्त्यारूढं मामानन्दैकरसमनुभूय तुष्यन्ति संतोषं वहन्ति नित्यमेवं रमन्ति मय्येव सर्वदा रमन्ते च मामेव नित्यं बोधयन्तं कथयन्तो ध्यायन्तश्च बुधाः कालं नयन्तीत्यर्थः ।  
+एवं ब्रह्मविदां यतीनां स्वभक्तानां स्वभजनप्रकारमुक्त्वाऽधुना स्वानुग्रहप्रकारमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मच्चित्ता इति । मयि वासुदेवे चित्तं येषां ते मच्चित्ताः । चक्षुरादिप्राणानां त्वच्चित्तपरिपन्थित्वात् त्वच्चित्तत्वं कुत इति तत्राह—मद्गतेति । स्वस्वविषयविमुखीकरणतो मद्गता मय्युपसंहृताः प्राणाः चक्षुरादयो येषां ते मद्गतप्राणाः । तेषां मच्चित्तत्वमुपपद्यत इत्यर्थः । त्वच्चित्तत्वमेव त्वदुपासनं नान्यदिति तत्राह—बोधयन्त इति । ब्रह्मचारिणो मद्भावारूढगुरुमुखादत्याश्चर्यं मद्भवं श्रुत्वा परस्परमन्योन्यं बोधयन्तो भवन्ति । तदपि मदुपासनमित्यर्थः । उपासनान्तरमाह—कथयन्तश्चेति । मच्चित्तादिविशेषणविशिष्टा गुरवः स्वशिष्येभ्यः प्रत्यगभिन्नं मां कथयन्त उपदिशन्तीत्यर्थः । तदपि मदुपासनमेव । तेषां त्वद्भावारूढत्वेन बाह्यविषयविमुखत्वात्तुष्टिः कथमिति तत्राह—तुष्यन्तीति । ब्रह्मात्मानन्दतुष्टा भवन्ति । ब्रह्मानन्दे क्षुद्रानन्दानामन्तर्भावान्न बाह्यतृप्तिरपेक्षितेत्यर्थः । तेषां मनोरथाभावेन कथं रतिः स्यादिति तत्राह—रमन्ति चेति । कामिनीगणसंगताः कामुका इव ब्रह्मात्मन्येव रमन्ति रमन्ते, ‘आत्मक्रीड आत्मरतिः क्रियावान्’ इति श्रुतेः ।  
+एवं भजतां किं ददासीत्यपेक्षायामविकम्पयोगात्मकोपायबुद्धियोगं ददामीत्याह—
 </details>
 </details>
 
@@ -153,6 +178,16 @@ get happiness, as by coming in contact with a dear one.
 तत्किमर्थं पुनरुच्यते इत्यतस्तात्पर्यान्तरमाह -- **सन्ति** **चे**ति।
 उक्तफले विश्वासजननार्थमिति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With their mind fixed on Me, with their activity directed to Me, imparting (My knowledge to pupils), mutually talking about Me, they are ever contented and.delighted.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+मद्गतप्राणाः मद्विषयचेष्टाः .. ९-२० ..
+</details>
 </details>
 
 </div>
@@ -162,12 +197,24 @@ get happiness, as by coming in contact with a dear one.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.6 -- 10.11॥ महर्षय इत्यादि भास्वता इत्यन्तम्। परस्परबोधनया अन्योन्यबोधस्फारसंक्रमणात् सर्व एव हि प्रमातारः एक ईश्वर इति विततव्याप्त्या +++(S;;N वितत्य व्याप्त्या)+++ सुखेनैव सर्वशक्तिकसर्वगतस्वात्मरूपताधिगमेन +++(S -- ताधिशयनेन अधिगमेन)+++ माहेश्वर्यमेषामिति भावः +++(After इति भावः ;N add तेषां सततयुक्तानाम् इत्यतः प्रभृति अध्यायान्ता टीका उट्टङ्किता युगपद्धि वेद्या। तेषामेव अनु च अर्जुनप्रश्नपद्यानि षट् उल्लिखति। श्रीभगवान् अथवा बहुना इति पर्यन्तानि पद्यानि 23,वक्ति॥ These sentences are obviously of some copyist. It is to be noted however that the Mss. generally contain seven (not six)+++ verses of Arjuna and then 24 +++(not 23)+++ verses of the hagavan) ।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.9 See Comment under 10.11
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मच्चित्ता मद्गतप्राणा बोधयन्तः परस्परम् ।  
+कथयन्तश्च मां नित्यं तुष्यन्ति च रमन्ति च ॥ ९ ॥
+
+मच्चित्ताः मयि चित्तमन्तःकरणं येषां ते तथाविधा  
+मदेकनिष्ठज्ञानक्रियाप्रसरा सन्तोऽन्योन्यं बोधयन्तः  
+स्वानुभवसंवादेन ज्ञापयन्तः, तथा कथयन्तः  
+यथाबोधमागमवचनैः कीर्तयन्तः तुष्यन्ति संवादात् स्वयं  
+प्रीयन्ते परस्परं रमन्ति रतिमनुभवन्ति ॥ ९ ॥
 </details>
 </details>
 
@@ -268,6 +315,16 @@ speaking of; च and; माम् Me; नित्यम् always; तुष�
 and; रमन्ति (they) are delighted; च and.Commentary The characteristics of a devotee who has attained the realisation of oneness are described in this verse. The devotee constantly thinks of the Lord. His very life is absorbed in Him. He has consecrated his whole life to the Lord.
 According to another interpretation; all his senses (which function because of the Prana); such as the eye are absorbed in Him. He takes immense delight in talking about Him; about His supreme wisdom; power;
 might and other attributes. He has completely dedicated himself to the Lord.He feels intense satisfaction and is delighted as if he is in the company of his Beloved (God). The Purana says; The sum total of the sensual pleasures of this world and also all the great pleasures of the divine regions (heavens) are not worth a sixteenth part of that bliss which proceeds from the eradication of desires and cravings. (Cf.XII.8)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+With their mind and senses directed to Me, explaining Me to each other, and talking of Me—they are always pleased and happy.
+</details>
+
+<details><summary>Telang</summary>
+
+(Placing their) minds on me, offering (their) lives to me, instructing each other, and speaking about me, they are always contented and happy.
 </details>
 </details>
 

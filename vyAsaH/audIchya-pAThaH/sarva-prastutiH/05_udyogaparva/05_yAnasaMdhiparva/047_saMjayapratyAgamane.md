@@ -30,6 +30,11 @@ title_full = "047 पाण्डवोंके यहाँसे लौटे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Thus conversing with Sanat-sujata and the learned Vidura, the king passed that night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सनत्सुजातेन विदुरेण च धीमता।  
@@ -62,6 +67,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after the night had passed away, all the princes and chiefs, entered the court-hall with joyous hearts and desirous of seeing that Suta (who had returned).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां रजन्यां व्युष्टायां राजानः सर्व एव ते।  
@@ -88,6 +98,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And anxious to hear the message of Partha's, fraught with virtue and profit, all the kings with Dhritarashtra at their head, went to that beautiful hall. Spotlessly white and spacious, it was adorned with a golden floor. And effulgent as the moon and exceedingly beautiful, it was sprinkled over with sandal-water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +139,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was spread over with excellent seats made of gold and wood, and marble and ivory. And all the seats were wrapped with excellent covers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुचिरैरासनैस्तीर्णां काञ्चनैर्दारवैरपि ।  
@@ -151,6 +171,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhishma and Drona and Kripa and Salya, and Kritavarman and Jayadratha, and Aswatthaman and Vikarna, and Somadatta and Vahlika and Vidura of great wisdom and Yuyutsu, the great car-warrior,--all these heroic kings in a body, O bull among the Bharatas, having Dhritarashtra at their head, entered that hall of great beauty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +209,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Dussasana and Chitrasena, and Sakuni, the son of Suvala, and Durmukha and Dussaha, Karna and Uluka and Vivingsati,--these also, with Duryodhana, the wrathful king of the Kurus, at their head, entered that hall, O monarch, like the celestials forming the train of Sakra himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +271,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And filled with these heroes possessed of arms like maces of iron, that hall looked, O king, like a mountain-cave filled with lions. And all these mighty bowmen, endued with great energy and blazing, with solar effulgence, entering the hall, seated themselves on those beautiful seats.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते प्रविश्य महेष्वासाः सभां सर्वे महौजसः ॥ ११ ॥  
@@ -268,6 +303,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after all those kings, O Bharata, had taken their seats, the orderly-in-waiting announced the arrival of the Suta's son, saying, 'Yonder cometh the car that was despatched to the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +338,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Our envoy hath returned quickly, by the aid of well-trained steeds of the, Sindhu breed.' And having approached the place with speed and alighted from the car, Sanjaya adorned with ear-rings entered that hall full of high-souled kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +380,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Suta said, 'Ye Kauravas, know that having gone to the Pandavas I am just returning from them. The sons of Pandu offer their congratulations to all the Kurus according to the age of each.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तोऽस्मि पाण्डवान् गत्वा तं विजानीत कौरवाः।  
@@ -360,6 +410,11 @@ _संजयने कहा—_ कौरवो! आपको विदित 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having offered their respects in return, the sons of Pritha have saluted the aged ones, and those that are equal to them in years, and those also that are younger, just as each should, according to his years, be saluted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवादयन्ति वृद्धांश्च वयस्यांश्च वयस्यवत्।  
@@ -380,6 +435,11 @@ _संजयने कहा—_ कौरवो! आपको विदित 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen, ye kings, to what I, instructed before by Dhritarashtra, said to the Pandavas, having gone to them from this place.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

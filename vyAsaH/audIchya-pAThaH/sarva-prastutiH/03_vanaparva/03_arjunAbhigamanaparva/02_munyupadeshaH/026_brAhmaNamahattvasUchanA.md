@@ -82,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "While the illustrious son of Pandu continued to dwell in the Dwaita woods, that great forest became filled with Brahmanas. And the lake within that forest, ever resounding with Vedic recitations, became sacred like a second region of Brahma. And the sounds of the Yajus, the Riks, the Samas, and other words uttered by the Brahmanas, were exceedingly delightful to hear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजुषामृचां साम्नां च गद्यानां चैव सर्वशः।  
@@ -107,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Vedic recitations of the Brahmanas mingling with the twang of bows of the sons of Pritha, produced a union of the Brahmana and Kshatriya customs that was highly beautiful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्याघोषश्चैव पार्थानां ब्रह्मघोषश्च धीमताम्।  
@@ -126,6 +136,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And one evening the Rishi Vaka of the Dalvya family addressed Yudhishthira, the son of Kunti seated in the midst of the Rishis, saying, 'Behold, O chief of the Kurus, O son of Pritha, the homa time is come of these Brahmanas devoted to ascetic austerities, the time when the (sacred) fires have all been lit up!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +167,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These all, of rigid vows, protected by thee, are performing the rites of religion in this sacred region!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य द्वैतवने पार्थ ब्राह्मणानां तपस्विनाम्।  
@@ -173,6 +193,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The descendants of Bhrigu and Angiras, along with those of Vasishta and Kasyapa, the illustrious sons of Agastya, the offspring of Atri all of excellent vows, in fact, all the foremost Brahmanas of the whole, are now united with thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +221,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen, O son of the Kuru race born of Kunti, thyself with thy brothers, to the words I speak to thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु वचनं पार्थ शृणुष्व गदतो मम।  
@@ -206,6 +236,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘कुन्तीनन्दन! कुरुश्रेष्ठ! भाइयोंसहित तुमसे मैं जो एक बात कह रहा हूँ, इसे ध्यान देकर सुनो॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+बको नाम कश्चिदृषिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -215,6 +250,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As are aided by the wind consumeth the forest, so Brahma energy mingling with Kshatriya energy, and Kshatriya might mingling with Brahma power, might, when they gathered force, consume all enemies! O child, he should never desire to be without Brahmanas who wisheth to subdue this and the other world for length of days!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +277,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, a king slayeth his enemies having obtained a Brahmana conversant, with religion and worldly affairs and freed from passion and folly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +310,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Vali cherishing his subjects practised those duties that lead to salvation, and knew not of any other means in this world than Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरन् नैःश्रेयसं धर्मं प्रजापालनकारितम्।  
@@ -280,6 +330,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 तीर्थम् उपायम् ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इदं च शयनं इत्यत्र यदिदं शयनं, एतद्दृष्ट्वा पुरातनं दान्तं दन्तमयं रत्नभूषितं सभामध्ये यदासनं, तच्च दृष्ट्वा स्मृत्वा भूतलशायितं त्वां शोचामीति योजना । कदाचित् कुशप्रस्तरे दर्भासने त्वां दृष्ट्वा मां शोकः भृशं दारयते ।
+
+नाभ्यगच्छद्वलिलौंक इत्यत्र बलिः महाबलिः तीर्थं तीर्थवत्पवित्रीकरणशक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -291,6 +348,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was for this that all the desires of Virochana's son, the Asura (Vali), were ever gratified, and his wealth was ever inexhaustible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +373,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 वैरोचनेः बलेः ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नानूनमासीत् इत्यत्र या श्रीरभिकाङ्क्षिता आसीत्, तत्सर्वं च ब्राह्मणसम्प्रयोगात् अनु अनन्तरं महीं लब्ध्वा ऊनं नासीत् । तेषां ब्राह्मणानां दुःखं चरन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -322,6 +389,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having obtained the whole earth through the aid of the Brahmanas, he met with destruction when he began to practise wrong on them!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +407,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘जिसे ब्राह्मणका सहयोग नहीं प्राप्त है, ऐसे क्षत्रियके पास यह ऐश्वर्यपूर्ण भूमि दीर्घ कालतक नहीं रहती। जिस नीतिज्ञ राजाको श्रेष्ठ ब्राह्मणका उपदेश प्राप्त है, उसके सामने समुद्रपर्यन्त पृथिवी नतमस्तक होती है॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वर्णद्वितीयं क्षत्रियम् ।  
+चीरिणं वल्कलिनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -344,6 +422,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This earth with her wealth never adoreth long as her lord a Kshatriya living without a Brahmana! The earth, however, girt by the sea, boweth unto him who is ruled by a Brahmana and taught his duties by him! Like an elephant in battle without his driver, a Kshatriya destitute of Brahmanas decreaseth in strength!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +443,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अङ्कुशग्रहम् अङ्कुशेन निगृह्णाति तम्। परिगृह्य वर्जयित्वा परिर्वर्जने ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अङ्कुशग्रहं यन्तारं परिगृह्य स्वशुण्डया बलात्कारेण गृहीत्वा समरे कुञ्जरस्य बलमिव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -370,6 +458,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmana's sight is without compare, and the Kshatriya's might also is unparalleled. When these combine, the whole earth itself cheerfully yieldeth to such a combination. As fire becoming mightier with the wind consumeth straw and wood, so kings with Brahmanas consume all foes! An intelligent Kshatriya, in order to gain what he hath not, and increase what he hath, should take counsel of Brahmanas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मण्यनुपमा दृष्टिः क्षात्रमप्रतिमं बलम्।  
@@ -379,6 +472,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘ब्राह्मणोंके पास अनुपम दृष्टि (विचारशक्ति) होती है और क्षत्रियके पास अनुपम बल होता है। ये दोनों जब साथ-साथ कार्य करते हैं, तब सारा जगत् सुखी होता है॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्राह्मण्यनुपमा दृष्टिः इत्यत्र दृष्टिर्ज्ञानम् ।
 </details>
 </details>
 
@@ -431,6 +529,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 बुद्धिपर्येषणं बुद्धेः साकल्येन सङ्ग्रहणम् ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+बुद्धिपर्येषणं बुद्ध्या पर्येषणम् अन्वेषणं विचारमित्यर्थः । अलब्धलाभाय च लब्धवृद्धये यथार्हतीर्थप्रतिपादनाय ।  
+निष्ठान्नैः ‘निष्ठोत्कर्षे व्यवस्थायाम्’ इति वचनात् उत्कृष्टान्नैः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -442,6 +546,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O son of Kunti, for obtaining what thou hast not and increasing what thou hast, and spending what thou hast on proper objects and persons, keep thou with thee a Brahmana of reputation, of a knowledge of the Vedas, of wisdom and experience!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +569,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 यथार्हतीर्थे यथायोग्यपात्रे प्रतिपादनाय दानाय ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यथार्हतीर्थप्रतिपादनाय इत्यत्र तीर्थं धर्मशास्त्रम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -469,6 +583,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Yudhishthira. Thou hast ever highly regarded the Brahmanas. It is for this that thy fame is great and blazeth in the three worlds!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +619,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Then all those Brahmanas who were with Yudhishthira worshipped Vaka of the Dalvya race, and having heard him praise Yudhishthira became highly pleased.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते ब्राह्मणाः सर्वे बकं दाल्भ्यमपूजयन्।  
@@ -509,6 +633,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! तदनन्तर युधिष्ठिरकी बड़ाई करनेपर उन सब ब्राह्मणोंने बकका आदर-सत्कार किया और उन सब ब्राह्मणोंका चित्त प्रसन्न हो गया॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दाल्भ्यं दाल्भ्यपुत्रं बकं ऋषिम् ।  
+शरुत्वैवानाशितं तदा इत्यत्र नाशितं न भवतीति अनाशितं क्षममित्यर्थः ।
 </details>
 </details>
 
@@ -525,6 +655,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Dwaipayana and Narada and Jamadagnya and Prithusravas; and Indradyumna and Bhalaki and Kritachetas and Sahasrapat; and Karnasravas and Munja and Lavanaswa and Kasyapa; and Harita and Sthulakarana and Agnivesya and Saunaka; and Kritavak and Suvakana Vrihadaswa and Vibhavasu; and Urdharetas and Vrishamitra and Suhotra and Hotravahana; these and many other Brahmanas of rigid vows then adored Yudhishthira like Rishis adoring Purandara in heaven!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +686,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी - समाप्ति) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार श्रीमहाभारत वनपर्वमें अर्जुनाभिगमनपर्वमें द्वैतवनप्रवेशविषयक छब्बीसवाँ अध्याय पूरा हुआ॥२६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रणीताः प्रकर्षेण वशं नीताः ।
+
+यो नागैरद्भुताकारैः इत्यत्र यातीति यः दिग्विजयार्थं गच्छन् यः अर्जुनः हयनागैः संवृतं पार्थिवानां वित्तं प्रसह्य अद्भुताकारैर्नागैः अगृह्णात्, गजानां स्कन्धानारोप्य आनयदित्यर्थः ।
 </details>
 </details>
 

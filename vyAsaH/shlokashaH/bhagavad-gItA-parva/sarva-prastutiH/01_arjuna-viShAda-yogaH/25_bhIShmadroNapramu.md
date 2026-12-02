@@ -40,6 +40,11 @@ title = "25 भीष्मद्रोणप्रमुखतः"
 
 1.20 - 1.25 Arjuna said - Sanjaya said Thus, directed by him, Sri Krsna did immediately as He had been directed, while Bhisma, Drona and others and all the kings were looking on. Such is the prospect of victory for your men.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+So that it may be within sight of Bhīshma, Drōṇa and other leaders and rulers of countries, and said: 'See thou, Pārtha! these Kurus, assembled here.'"
+</details>
 </details>
 
 </div>
@@ -137,9 +142,27 @@ starts from 2.10.
 वाक्यम् अन्यथा रथं सेनयोर्मध्ये स्थापयामासेत्येतावन्मात्रं ब्रूयात्।
 </details>
 
+
 <details><summary>रामरायः - २५</summary>
 
 (पूर्वतने व्याख्यातम्।)
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+भीष्मेति । भीष्मद्रोणप्रमुखतः । षष्ठीबहुवचनान्तस्तसिः भीष्मद्रोणौ प्रमुखमादिर्येषां ते भीष्मद्रोणप्रमुखाः महीक्षितः । छत्रिन्यायेनात्र भीष्मस्यैव महीक्षित्त्वम् । तेषां भीष्मद्रोणप्रमुखानां महीक्षितां भूभुजां सर्वेषां शृण्वतामिति शेषः । हे पार्थ, समवेतान्समवायं प्राप्तानेतान्रूकून्पश्येत्युवाच ।  
+मुमुक्षोर्विदुषो यष्टव्यदेवतापरिशीलनमेव कर्तव्यमिति सूचयितुमर्जुनस्य सैनिकपरिशीलनप्रकारमाह द्वाभ्याम्-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एवमिति । हे भारत धृतराष्ट्र । गुडाका निद्रा, तस्या ईशः गुडाकेशः जितनिद्रः अर्जुनः, तेनैवमुक्तो हृषीकेशः श्रीकृष्णः उभयोः सेनयोः मध्ये अधोमुखं रेतः ऊर्ध्वमुखं कृत्वा भीष्मीकरणात् स्तम्भनाद् भीष्मश्च शस्त्राकर्षणतः द्रोणीकृतकरयुगत्वाद् द्रोणश्च भीष्मद्रोणौ, तयोः प्रमुखतः सर्वेषां महीक्षितामन्तिके च रथोत्तमं स्थापयित्वा हे पार्थेति संबोधयन् एतान्समवेतान्कुरून्पश्येत्युक्तवान् । इतिशब्दः संजयोक्तिद्योतनार्थः ॥ २४, २५ ॥  
+ततः किमासीदित्यत आह--  
+तत्रेति । तत्र युद्धार्थं भगवदनुज्ञायां जातायाम् । उभयोः सेनयोः स्थितान् । पितॄन् पितृव्यान् । अथ तथेत्यर्थः । उक्ताननुक्तांश्च सर्वान्पार्थो ददर्शत्यर्थः ॥ २६, २६- ॥  
+ततः किमिति तत्राह—
+
+तानिति । स कौन्तेयो ऽर्जुनः उभयोः सेनयोः व्यवस्थितान् सर्वान्बन्धून्समीक्ष्य परया कृपया दयया आविष्टो भूत्वा विषीदन् उभयोः सेनयोः हिंसाप्रयुक्तं विषादं कुर्वन्सन् इदं वक्ष्यमाणं वाक्यं श्रीकृष्णं प्रत्यब्रवीत् उक्तवानित्यर्थः ॥ -२७, २७- ॥  
+किं तद्वाक्यमित्याकाङ्क्षायां यावदध्यायपरिसमाप्ति अर्जुन उवाचेत्याह—
 </details>
 </details>
 
@@ -159,6 +182,11 @@ starts from 2.11.
 ॥1.25॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And having stayed it in front of. Bhishma, Drona and all the princes of earth, said, "Partha, behold all these Kurus.
+</details>
 </details>
 
 </div>
@@ -174,6 +202,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+उवाच पार्थ पश्यैतान्समवेतान्कुरूनिति ।  
+तत्रापश्यत्स्थितान्पार्थः पितृनथ पितामहान् ॥ २६ ॥
 </details>
 </details>
 

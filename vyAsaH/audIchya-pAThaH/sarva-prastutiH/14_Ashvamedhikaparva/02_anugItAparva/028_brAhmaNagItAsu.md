@@ -31,6 +31,11 @@ title_full = "028 ज्ञानी पुरुषकी स्थिति �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'I do not smell scents. I do not perceive tastes. I do not see colours. I do not touch. I do not likewise hear the diverse sounds (that arise). Nor do I entertain purposes of any kind. It is Nature that desires such objects as are liked; it is Nature that hates such objects as are disliked. Desire and aversion spring from Nature, after the manner of the upward and the downward life-winds when souls have entered animate bodies. Separated from them are others; in them are eternal dispositions; (these as also) the soul of all creatures, Yogins would behold in the body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धान् न जिघ्रामि रसान् न वेद्मि  
@@ -66,6 +71,11 @@ _ब्राह्मण कहते हैं—_ मैं न तो गन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dwelling in that, I am never attached to anything through desire and wrath, and decrepitude and death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +147,11 @@ _ब्राह्मण कहते हैं—_ मैं न तो गन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Not having any desire for any object of desire, and not having any aversion for any evil, there is no taint on my natures, as there is no taint of a drop of water on (the leaves of) the lotus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकामयानस्य च सर्वकामा-  
@@ -166,6 +181,11 @@ _ब्राह्मण कहते हैं—_ मैं न तो गन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of this constant (principle) which looks upon diverse natures, they are inconstant possessions. Though actions are performed, yet the assemblage of enjoyments does not attach itself to them, even as the assemblage of rays of the sun does not attach to the sky.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +220,11 @@ _ब्राह्मण कहते हैं—_ मैं न तो गन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this connection is recited an ancient story of a discourse between an Adhwaryu and a Yati. Do thou hear it, O glorious lady.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -225,6 +250,11 @@ _ब्राह्मण कहते हैं—_ मैं न तो गन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding an animal sprinkled with water at a sacrificial ceremony, a Yati said unto the Adhwaryu seated there these words in censure,--This is destruction of life! unto him the Adhwaryu said in reply,--This goat will not be destroyed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रोक्ष्यमाणं पशुं दृष्ट्‌वा यज्ञकर्मण्यथाब्रवीत्।  
@@ -244,6 +274,11 @@ _ब्राह्मण कहते हैं—_ मैं न तो गन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The animal (sacrificed) meets with great good, if the Vedic declaration on this subject be true.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +304,15 @@ _ब्राह्मण कहते हैं—_ मैं न तो गन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That part of this animal which is of earth will go to earth. That part of this one which is born of water, will enter into water. His eye will enter the sun; his ear will enter the different points of the horizon; his life-winds will enter the sky. I who adhere to the scriptures incur no fault (by assisting at the killing of this animal).' [^g14_14_28_1_n1]
+
+[^g14_14_28_1_n1]: The correct reading is bhavantyanityah and vahuswabhavan.
+
+"The Yati said, 'If thou beholdest such good to the goat in this dissociation with (his) life-winds, then this sacrifice is for the goat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +381,11 @@ _ब्राह्मण कहते हैं—_ मैं न तो गन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What need hast thou for it? Let the brother, father, mother, and friend (of this goat) give thee their approval in this. Taking him (to them) do thou consult them. This goat is especially dependent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणैर्वियोगे च्छागस्य यदि श्रेयः प्रपश्यसि।  
@@ -356,6 +405,11 @@ _यतिने कहा—_ यदि तुम बकरेके प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee to see them who can give their consent in this. After hearing their consent; the matter will become fit for consideration.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +462,11 @@ _यतिने कहा—_ यदि तुम बकरेके प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The life-winds of this goat have been made to return to their respective sources.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणा अप्यस्य छागस्य प्रापितास्ते स्वयोनिषु।  
@@ -439,6 +498,11 @@ _यतिने कहा—_ यदि तुम बकरेके प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Only the inanimate body remains behind. This is what I think. Of those who wish to enjoy felicity by means of the inanimate body (of an animal) which is comparable with fuel, the fuel (of sacrifice) is after all the animal himself. Abstention from cruelty is the foremost of all deities. Even this is the teaching of the elders. We know this is the proposition, viz.,--No slaughter (of living creatures).--If I say anything further, (it will then appear that) diverse kinds of faulty actions are capable of being done by thee. Always abstaining from cruelty to all creatures is what meets with our approbation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्धनस्य तु तुल्येन शरीरेण विचेतसा।  
@@ -458,6 +522,11 @@ _यतिने कहा—_ यदि तुम बकरेके प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We establish this from what is directly perceptible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +579,11 @@ _यतिने कहा—_ यदि तुम बकरेके प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We do not rely on what is beyond direct perception.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंसा सर्वभूतानां नित्यमस्मासु रोचते।  
@@ -536,6 +610,11 @@ _यतिने कहा—_ यदि तुम बकरेके प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Adhwaryu said, 'Thou enjoyest the properties of smell which belong to the earth. Thou drinkest the tastes which appertain to water. Thou seest colours which belong to lighted bodies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +673,11 @@ _अध्वर्युने कहा—_ यते! यह तो तुम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou touchest the properties which, have their origin in wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षरं च क्षरं चैव द्वैधीभावोऽयमात्मनः।  
@@ -620,6 +704,11 @@ _यतिने कहा—_ आत्माके दो रूप हैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hearest the sounds which have their origin in space (or ether).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +746,11 @@ _यतिने कहा—_ आत्माके दो रूप हैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou thinkest thoughts with the mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सद्भिरेवेह संवासः कार्यो मतिमतां वर।  
@@ -689,6 +783,23 @@ _अध्वर्युने कहा—_ बुद्धिमानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All these entities, thou art of opinion, have life. Thou dost not then abstain from taking life. Really, thou art engaged in slaughter. There can be no movement without slaughter. Or, what dost thou think, O regenerate one.'
+
+"The Yati said, 'The Indestructible and the Destructible constitute the double manifestation of the soul. Of these the Indestructible is existed. The Destructible is said to be exceedingly non-existent. The life-wind, the tongue, the mind, the quality of goodness, along with the quality of passion, are all existent. The Atman is above these forms and hence is without duality and hope. As regards one that is freed from these existent objects, that transcends all pairs of opposites, that does not cherish any expectation, that is alike to all creatures, that is liberated from the idea of meum, that has subjugated his self, and that is released from all his surroundings,--for him no fear exists from any source!' [^g14_14_28_4_n1] [^g14_14_28_4_n2]
+
+[^g14_14_28_4_n1]: Swabhava is explained by Nilakantha as sutaram abhava.
+
+[^g14_14_28_4_n2]: The sense seems to be this; the life-winds indicate the operations of the several organs of action: the tongue, which stands here for all the organs of perception, of the sensual perceptions; the mind, of all the internal operations; the quality of goodness, of all pleasure; and the quality of passion, of all kinds of pain. These, therefore include the whole external and the internal worlds. He that is free from these, transcends sin, for sin is destroyed by freedom from these, knowledge being the means of attaining to that freedom.
+
+"The Adhwaryu said, 'O foremost of intelligent men, one should reside with those that are good. Hearing thy opinion my understanding shines with light. O illustrious one, I come to thee, believing thee to be a god; and I say I have no fault, O regenerate one, by performing these rites with the aid of Mantras!' [^g14_14_28_5_n1]
+
+[^g14_14_28_5_n1]: 'I have no fault etc.'--The sense seems to be that by doing these rites with the aid of Mantras I have done that which has been approved from ages past by those who have always been regarded wise. My eyes, however, have now been opened by thee. I should not be held responsible for what I did while I was ignorant.
+
+"The Brahmana continued, 'With this conclusion, the Yati remained silent after this. The Adhwaryu also proceeded with the great sacrifice, freed from delusion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपत्त्या यतिस्तूष्णीं वर्तमानस्ततः परम्।  
@@ -708,6 +819,11 @@ _ब्राह्मण कहते हैं—_ प्रिये! अध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmanas understand Emancipation, which is exceedingly subtle, to be of this kind and having understood it, they live accordingly directed by the Kshetrajna, that beholder of all topics.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

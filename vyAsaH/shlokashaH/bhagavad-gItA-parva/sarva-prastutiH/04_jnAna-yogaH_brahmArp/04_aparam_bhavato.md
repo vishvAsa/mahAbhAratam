@@ -48,6 +48,11 @@ title = "04 अपरम् भवतो"
 'For the sake of Krnsa'. This apparent contradiction may be explained as follows: Arjuna surely knows the son of Vasudeva as the Bhagavan. Though knowing Him as such, he estions as if he did not know Him. This is his intention. Can the birth of the Lord of all, who is antagonistic to all that is evil and wholly auspicious, omniscient, whose will is always true and whose desires are fulfilled - can the birth of such a Person be of the same nature as that of the gods, men etc., who are subject to Karma; Or can it be false like the illusions of a magical show; Or could it be real; In other words, is the birth of the Supreme Being as the incarnate a real fact or a mere illusory phenomenon produced by a magician's art; If His birth is real, what is the mode of His birth;
 What is the nature of His body; What is the manner of His birth; What is the nature of this body of His; What is the casue of His birth; To what end is He born; The way in which Sri Krsna answers Arjuna's estion, justifies the construing of his estion in this way.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Thy birth is recent; but the birth of Vivasvān is prior; (then) how Thou wert the Teacher in the beginning, is what I desire to know.'
+</details>
 </details>
 
 </div>
@@ -131,11 +136,29 @@ God-hood and omniscience-to which very purpose was Arjuna's estion-
 द्वावर्जुनस्य पूर्वपक्षौ।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 अपरमिति। चोद्यमिवेति। इवशब्दादर्जुनः कृष्णं परमेश्वरं वेदैवेति सूच्यते। अथवा ‘अजो नित्यः शाश्वतोऽयं पुराणः’ इति भगवदुपदेशादनादिमात्मानं वेदैवार्जुन इति सूच्यते। अर्वागिति। नूतनमित्यर्थः। जन्मनोऽधिकरणाकाङ्क्षां पूरयति— वसुदेवस्य गृह इति। अथवा अर्वाक्छब्दार्थमाह—वसुदेवस्य गृह इति। विजानीयामिति। ननु मयोक्तं त्वया श्रुतमेवेत्यत आह— अविरुद्धार्थतयेति। अविरुद्धार्थं त्वदुक्तमिति कथं प्रत्ययं भजेयमित्यर्थः। अर्वाक्तनस्य तव सर्गादावभावादिति भावः॥४॥
 
 [[१९९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Later is Thy birth, and prior the birth of Vivasvat; how am I to understand that Thou taughtest this Yoga in the beginning?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अपरमिति । कृष्णाभिधानस्य भवतो जन्म अपरमर्वाचीनं, वसुदेवगृहे त्वदुत्पत्तेर्दृष्टत्वात् । विवस्वतः सर्वजगत्प्रकाशकं तेजोऽस्यास्तीति विवस्वान् सूर्यस्तस्य तु जन्म परं प्राचीनं, सृष्ट्यादौ ऽचक्षोः सूर्यो अजायतऽ इति श्रवणात् । एवमुभयोर्जन्मव्यत्यासे सति त्वमादौ विवस्वत इमं योगं प्रोक्तवानित्येतद्वचनं सत्यमित्यहं कथं विजानीयामन्यो वा विजानीयात्, ऽएष वन्ध्यासुतो यातिऽ इतिवाक्य इवास्मिन्वाक्ये त्वदुक्तशास्त्रे च सर्वेषामविश्वास एवोदेतीत्यर्थः ।  
+इदं मम मायाविलासवैभवमेव सत्यमिति जानतां केवलमूढानामेवं प्रत्ययो नतु मत्तत्त्वं विदितवतां पण्डितानाम् । तेषामस्त्येव मयीश्वरत्वभावना श्रद्धा भक्तिश्च । मदुक्तौ च प्रमाणताबुद्धिः । अहं तु स्वयमजोऽव्ययो भूतानामीश्वरो नित्यशुद्धबुद्धमुक्तस्वभावस्तथापि तस्यैतस्य स्वमहिम्ना सिद्धनित्यज्ञानैश्वर्यशक्तिबलवीर्यतेजःसंपन्नस्य लोकनिग्रहानुग्रहचिकीर्षोर्ममैवमेव बहूनि जन्मानि सन्तीत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अपरमिति । वसुदेवगृहे भवतो जन्मापरम्, तवेदानींतनत्वात् । सर्गादौ विवस्वतो जन्म परम्, तस्य प्राचीनत्वात् । इदानींतनस्त्वं प्राचीनाय विवस्वते यमगादौ ज्ञानयोगं प्रोक्तवान्, तमेव योगं मह्यं प्रोक्तवानिति च कथमेतद्विजानीयां ज्ञातुं शक्नुयामित्यर्थः ।  
+‘ उत्पत्तिं च विनाशं च भूतानामागतिं गतिम् । यो वेत्त्यविद्यां विद्यां च स वाच्यो भगवानिति ॥ ’ इति स्मृतिप्रकटितमहिमा सर्वेश्वरः श्रीभगवान् स्वस्मिन्ननीश्वरत्वासर्वज्ञत्वशङ्कामुन्मूलयन् तदेतन्निष्ठाद्वयं विवस्वते रूपान्तरेणोपदिश्टवानित्युवाच--
 </details>
 </details>
 
@@ -160,6 +183,11 @@ God-hood and omniscience-to which very purpose was Arjuna's estion-
 पूज्यपूजकत्वादिना भगवताऽङ्गीकृतं भेदं प्रमाणेन ज्ञातुमेवं
 पृच्छतीत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: Later was Thy birth; earlier the birth of Vivasvân; how should I then understand this that Thou didst teach (it) to him in the beginning (in times past.).
+</details>
 </details>
 
 </div>
@@ -175,6 +203,17 @@ God-hood and omniscience-to which very purpose was Arjuna's estion-
 <details><summary>शङ्करनारायणः</summary>
 
 4.4 Even though he knows the nature of the Lord, Arjuna asks this estion in order to publisize it to the world.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अपरं भवतो जन्म परं जन्म विवस्वतः ।  
+कथमेतद्विजानीयां त्वमादौ प्रोक्तवानिति ॥ ४ ॥
+
+भवतः तव अस्मिन् कलिद्वापरसन्धौ सम्भूतत्वात् अपरम्  
+अपकृष्टं जन्म उत्पत्तिः विवस्वतः आसर्गात् व्यवस्थितस्य परं  
+प्रकृष्टमित्थं कथमेतत् बुध्येय त्वमैदंयुगीनजन्मा  
+सुचिरातीतकालजन्मनेऽपि अस्मै सूर्याय एनं योगं प्रोक्तवानिति ॥ ४ ॥
 </details>
 </details>
 
@@ -249,6 +288,17 @@ How then am I to understand that you taught it in the beginning;
 4.4 अपरम् later; भवतः Thy; जन्म birth; परम् prior; जन्म birth; विवस्वतः
 of Vivasvan; कथम् how; एतत् this; विजानीयाम् am I to understand; त्वम्
 Thou; आदौ in the beginning; प्रोक्तवान् taughtest; इत thus.Commentary Thy birth took place later in the hourse of Vasudeva Vivasvan or Vivasvat (the Sun) was born earlier in the beginning of evolution. How am I to believe that Thou taughtest this Yoga in the beginning to Vivasvan; and that Thou; the selfsame person; hast now taught it to me I am not able to reconcile this. Be kind enought to enlighten me; O my Lord.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: Later is Your birth and Vivaswat's birth earlier; how am I to understand this, that You taught this (to him) at the beginning?
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+Later is your birth the birth of the sun is prior. How then shall I understand that you declared (this) first?
 </details>
 </details>
 

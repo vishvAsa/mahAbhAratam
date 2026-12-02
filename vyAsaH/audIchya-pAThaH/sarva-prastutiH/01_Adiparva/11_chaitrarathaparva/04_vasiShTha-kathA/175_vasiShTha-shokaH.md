@@ -41,6 +41,13 @@ title_full = "175 शक्तिके शापसे कल्माषपा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+
+"The Gandharva continued, 'There was, O Partha, a king in this world, named Kalmashapada, who was of the race of Ikshvaku and was unequalled on earth for prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कल्माषपाद इत्येवं लोके राजा बभूव ह।  
@@ -86,6 +93,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One day the king went from his capital into the woods for purposes of hunting, and this grinder of foes pierced (with his arrows) many deer and wild boars. And in those deep woods the king also slew many rhinoceroses. Engaged in sport for some length of time, the monarch became very much fatigued and at last he gave up the chase, desiring to rest awhile.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् वने महाघोरे खड्‌गांश्च बहुशोऽहनत्।  
@@ -113,6 +125,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The great Viswamitra, endued with energy, had, a little while ago, desired to make that monarch his disciple.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +159,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As the monarch, afflicted with hunger and thirst, was proceeding through the woods, he came across that best of Rishis, the illustrious son of Vasishtha, coming along the same path. The king ever victorious in battle saw that Muni bearing the name of Saktri, that illustrious propagator of Vasishtha's race, the eldest of the high-souled Vasishtha's hundred sons, coming along from opposite direction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +298,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king, beholding him said, 'Stand out of our way.' The Rishi, addressing the monarch in a conciliatory manner, said unto him sweetly, 'O king, this is my way. This is the eternal rule of morality indicated in every treatise on duty and religion, viz., that a king should ever make way for Brahmanas.' Thus did they address each other respecting their right of way. 'Stand aside, stand aside', were the words they said unto each other. The Rishi, who was in the right, did not yield, nor did the king yield to him from pride and anger.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कशाप्रहाराभिहतस्ततः स मुनिसत्तमः ।  
@@ -297,6 +324,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That best of monarchs, enraged at the Rishi, refusing to yield him the way, acted like a Rakshasa, striking him with his whip. Thus whipped by the monarch, that best of Rishis, the son of Vasishtha, was deprived of his senses by anger, and speedily cursed that first of monarchs, saying, 'O worst of kings, since thou persecutest like a Rakshasa an ascetic, thou shalt from this day, became a Rakshasa subsisting on human flesh! Hence, thou worst of kings! thou shalt wander over the earth, affecting human form!' Thus did the Rishi Sakti, endued with great prowess, speak unto king Kalmashapada.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +360,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this time Viswamitra, between whom and Vasishtha there was a dispute about the discipleship of Kalmashapada, approached the place where that monarch and Vasishtha's son were.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो याज्यनिमित्ते तु विश्वामित्रवसिष्ठयोः।  
@@ -349,6 +386,12 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 
 तत इति । एवं विश्वामित्रः स्वविद्याबलात् शक्तिनृपयोर्वैरमुत्पाद्य तं नृपं याज्यं यदा विश्वामित्रोन्वपद्यत तदा तयोर्वैरमासीदित्यर्थः ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततो याज्यनिमित्तं तु इत्यत्र याजयितुं योग्यो याज्यो यजमानः त्रिशङ्कुः ।  
+तं तु विश्वामित्रोऽन्वविन्दत इत्यत्र तं शक्तिना शप्तं कल्माषपादम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -358,6 +401,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Partha, that Rishi of severe ascetic penances, viz., Viswamitra of great energy, approached the pair (knowing by his spiritual insight that they had been thus quarrelling with each other).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +432,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the curse had been pronounced, that best of monarchs knew that Rishi to be Vasishtha's son and equal unto Vasishtha himself in energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स बुबुधे पश्चात् तमृषिं नृपसत्तमः।  
@@ -408,6 +461,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, Viswamitra, desirous of benefiting himself, remained on that spot, concealed from the sight of both by making himself invisible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +497,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that best of monarchs, thus cursed by Saktri, desiring to propitiate the Rishi began to humbly beseech him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +547,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O chief of the Kurus, Viswamitra, ascertaining the disposition of the king (and fearing that the difference might be made up), ordered a Rakshasa to enter the body of the king. And a Rakshasa of the name of Kinkara then entered the monarch's body in obedience to Saktri's curse and Viswamitra's command. And knowing, O chastiser of foes, that the Rakshasa had possessed himself of the monarch, that best of Rishis, Viswamitra, then left the spot and went away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +602,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Shortly after, O Partha, the monarch, possessed by the Rakshasa and terribly afflicted by him, lost all his senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स नृपतिस्तेन रक्षसान्तर्गतेन वै।  
@@ -575,6 +648,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 
 एक दिन किसी ब्राह्मणने (राक्षससे आविष्ट) राजाको वनकी ओर जाते देखा और भूखसे अत्यन्त पीड़ित होनेके कारण उनसे मांससहित भोजन माँगा॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ददर्श स द्विजः कश्चिद्राजानं पुनरागतम् । अयाचत् क्षुधितश्चैनं समांसं भोजनं तदा इत्यत्र आगतं तमेव राजानं सः तेनैव मार्गेणागतः पुनः कश्चिद्विजः ददर्श । समांसं मांसेन सहितं भोजनं अयाचत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -584,6 +662,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this time a Brahmana beheld the king in the woods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +708,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afflicted with hunger, that Brahmana begged of the king some food with meat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजा परिक्रम्य यथाकामं यथासुखम्।  
@@ -646,6 +734,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The royal sage, Kalmashapada, that cherisher of friends, answered the Brahmana, saying, 'Stay thou here, O Brahmana for a moment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +787,11 @@ _गन्धर्व कहता है—_ उनके यों कहन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On my return, I will give thee whatever food thou desirest.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा तु रक्षसाऽऽविष्टः सूदमाह गतव्यथः।  
@@ -703,6 +801,11 @@ _गन्धर्व कहता है—_ उनके यों कहन�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजापर राक्षसका आवेश था, अतः उन्होंने रसोइयेसे निश्चिन्त होकर कहा—‘उस ब्राह्मणको मनुष्यका मांस ही खिला दो’ यह बात उन्होंने बार-बार दुहरायी॥३१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भविष्यत्यत्र लोलुप इत्यत्र अत्र नरमांसे लोलुपः स्वभावो भविष्यतीति योजना ।
 </details>
 </details>
 
@@ -714,6 +817,11 @@ _गन्धर्व कहता है—_ उनके यों कहन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said this, the monarch went away, but the Brahmana stayed on there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा ततः सूदः संस्थानं वध्यघातिनाम्।  
@@ -723,6 +831,11 @@ _गन्धर्व कहता है—_ उनके यों कहन�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब रसोइया ‘तथास्तु’ कहकर वध्यभूमिमें जल्लादोंके घर गया और (उनसे) निर्भय होकर तुरंत ही मनुष्यका मांस ले आया॥३२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तथेत्युक्त्वा ततः सूदः संस्थानं वध्यघातिनः । गत्वाऽऽजहार त्वरितो नरमांसमपेतभीः इत्यत्र वध्ययोग्यानां चोरादीनां घातिनः पुरुषस्य यत् संस्थानं चोरशिक्षाभूमिः, तद्गृत्वेति योजना ।
 </details>
 </details>
 
@@ -753,6 +866,11 @@ _गन्धर्व कहता है—_ उनके यों कहन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The high-minded king having roved for some time at pleasure and according to his will, at last entered his inner apartment. Thus waking at midnight and remembering his promise, he summoned his cook and told him of his promise unto the Brahmana staying in the forest. And he commanded him, saying, 'Hie thee to that forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -803,6 +921,11 @@ _ब्राह्मणने कहा—_ वह नीच राजा म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A Brahmana waiteth for me in the hope of food.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -857,6 +980,11 @@ _ब्राह्मणने कहा—_ वह नीच राजा म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go and entertain him with food and meat.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स नृपतिश्रेष्ठो रक्षसापहृतेन्द्रियः।  
@@ -897,6 +1025,11 @@ _ब्राह्मणने कहा—_ वह नीच राजा म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Gandharva continued, 'Thus commanded, the cook went out in search of meat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततः सद्यस्तं प्राणैर्विप्रयुज्य च।  
@@ -916,6 +1049,13 @@ _ब्राह्मणने कहा—_ वह नीच राजा म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Distressed at not having found any, he informed the king of his failure. The monarch, however, possessed as he was by the Rakshasa, repeatedly said, without scruple of any kind, 'Feed him with human flesh.' The cook, saying, 'So be it,' went to the place where the (king's) executioners were, and thence taking human flesh and washing and cooking it duly and covering it with boiled rice offered it unto that hungry Brahmana devoted to ascetic penances. But that best of Brahmanas, seeing with his spiritual sight that the food was unholy and, therefore, unworthy of being eaten, said these words with eyes red with anger, 'Because that worst of kings offereth me food that is unholy and unworthy of being taken, therefore that wretch shall have himself a fondness for such food. And becoming fond of human flesh as cursed by Saktri of old, the wretch shall wander over the earth, alarming and otherwise troubling all creatures.' The curse, therefore, on that king, thus repeated a second time, became very strong, and the king, possessed by a Rakshasa disposition, soon lost all his senses.
+
+"A little while after, O Bharata, that best of monarchs, deprived of all his senses by the Rakshasa within him, beholding Saktri who had cursed him, said, 'Because thou hast pronounced on me this extraordinary curse, therefore, I shall begin my life of cannibalism by devouring thee.' Having said this, the king immediately slew Saktri and ate him up, like a tiger eating the animal it was fond of. Beholding Saktri thus slain and devoured, Viswamitra repeatedly urged that Rakshasa (who was within the monarch) against the other sons of Vasishtha. Like a wrathful lion devouring small animals, that Rakshasa soon devoured the other sons of the illustrious Vasishtha that were junior to Saktri in age. But Vasishtha, learning that all his sons had been caused to be slain by Viswamitra, patiently bore his grief like the great mountain that bears the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -989,6 +1129,11 @@ _ब्राह्मणने कहा—_ वह नीच राजा म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That best of Munis, that foremost of intelligent men, was resolved rather to sacrifice his own life than exterminate (in anger) the race of Kusikas. The illustrious Rishi threw himself down from the summit of Meru, but he descended on the stony ground as though on a heap of cotton.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रे चात्मविनाशाय बुद्धिं स मुनिसत्तमः।  
@@ -1008,6 +1153,11 @@ _ब्राह्मणने कहा—_ वह नीच राजा म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O son of Pandu, when the illustrious one found that death did not result from that fall, he kindled a huge fire in the forest and entered it with alacrity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1054,6 +1204,11 @@ _ब्राह्मणने कहा—_ वह नीच राजा म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But that fire, though burning brightly, consumed him not.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तदा सुसमिद्धोऽपि न ददाह हुताशनः।  
@@ -1073,6 +1228,11 @@ _ब्राह्मणने कहा—_ वह नीच राजा म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of foes, that blazing fire seemed to him cool.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1094,6 +1254,11 @@ _ब्राह्मणने कहा—_ वह नीच राजा म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the great Muni under the influence of grief, beholding the sea, tied a stony weight to his neck and threw himself into its waters. But the waves soon cast him ashore. At last when that Brahmana of rigid vows succeeded not in killing himself by any means, he returned, in distress of heart, to his asylum.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

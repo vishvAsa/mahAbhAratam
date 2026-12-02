@@ -30,6 +30,13 @@ title_full = "004 कथा-प्रवेश"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Pauloma Parva)
+
+'UGRASRAVA SAUTI, the son of Lomaharshana, versed in the Puranas, while present in the forest of Naimisha, at the twelve years' sacrifice of Saunaka, surnamed Kulapati, stood before the Rishis in attendance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोमहर्षणपुत्र उग्रश्रवाः सौतिः पौराणिको नैमिषारण्ये शौनकस्य कुलपतेर्द्वादशवार्षिके सत्रे ऋषीनभ्यागतानुपतस्थे॥१॥
@@ -81,6 +88,11 @@ title_full = "004 कथा-प्रवेश"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having studied Puranas with meticulous devotion and thus being thoroughly acquainted with them, he addressed them with joined hands thus, 'I have graphically described to you the history of Utanka which is one of the causes of King Janamejaya's Snake-sacrifice. What, revered Sirs, do ye wish to hear now?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमृषय ऊचुः परमं लौमहर्षणे वक्ष्यामस्त्वां नः प्रतिवक्ष्यसि वचः शुश्रूषतां कथायोगं नः कथायोगे॥३॥
@@ -103,6 +115,11 @@ title_full = "004 कथा-प्रवेश"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What shall I relate to you?' The holy men replied, 'O son of Lomaharshana, we shall ask thee about what we are anxious to hear and thou wilt recount the tales one by one. Saunaka, our revered master, is at present attending the apartment of the holy fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +144,11 @@ title_full = "004 कथा-प्रवेश"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is acquainted with those divine stories which relate to the gods and asuras. He adequately knoweth the histories of men, serpents, and Gandharvas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +181,11 @@ title_full = "004 कथा-प्रवेश"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Further, O Sauti, in this sacrifice that learned Brahmana is the chief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चाप्यस्मिन् मखे सौते विद्वान् कुलपतिर्द्विजः।  
@@ -190,6 +217,11 @@ title_full = "004 कथा-प्रवेश"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is able, faithful to his vows, wise, a master of the Sastras and the Aranyaka, a speaker of truth, a lover of peace, a mortifier of the flesh, and an observer of the penances according to the authoritative decrees. He is respected by us all. It behoveth us therefore to wait for him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यवादी शमपरस्तपस्वी नियतव्रतः ।  
@@ -214,6 +246,13 @@ title_full = "004 कथा-प्रवेश"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when he is seated on his highly respected seat, thou wilt answer what that best of Dwijas shall ask of thee.'
+
+"Sauti said, 'Be it so. And when the high-souled master hath been seated I shall narrate, questioned by him, sacred stories on a variety of subjects."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +306,11 @@ _उग्रश्रवाजीने कहा—_ एवमस्तु (�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After a while that excellent Brahmana (Saunaka) having duly finished all his duties, and having propitiated the gods with prayers and the manes with oblations of water, came back to the place of sacrifice, where with Sauti seated before was the assembly of saints of rigid vows sitting at ease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽथ विप्रर्षभः सर्वं कृत्वा कार्यं यथाविधि।  
@@ -301,6 +345,11 @@ _उग्रश्रवाजीने कहा—_ एवमस्तु (�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when Saunaka was seated in the midst of the Ritwiks and Sadhyas, who were also in their seats, he spake as followeth."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -43,6 +43,11 @@ title = "02 यं सन्न्यासमिति"
 
 6.2 Know Karma Yoga only to be that which they call as Sannyasa i.e., as Jnana Yoga or knowledge of the real nature of the self. Sri Krsna substantiates this by the words, 'For no one whose delusive identification of the body with the self is not abandoned, becomes a true Karma Yogin.' 'One whose delusion is abandoned is one by whom the delusion of identifying the self with Prakrti (body), which is in reality distinct from the self, is not rejected by the contemplation of the real nature of the self. One who is not of this kind is one whose delusion is not abandoned. One who is not of this kind cannot become a Karma Yogin of the type described here. It has already been said: 'He whose every undertaking is free from desire for fruits and delusive identification of the body with the self ৷৷.' (4.19). Sri Krsna now teaches that by Karma Yoga alone one succeeds in Yoga without the risk of fall.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘What they call sannyāsa, Pāṇḍava!footnote{Patronymic of Arjuna, vide, Geneal: Table, at end, Lec : II.} know, it is yoga. For no one becometh a yogī who is not exempt from delusion.’
+</details>
 </details>
 
 </div>
@@ -215,6 +220,7 @@ Dhyana-yoga:
 वृत्त्या योग इति संन्यास इति चोच्यत इति न विरोधः।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 [^१_३१५]के प्राहुः? अत आह— श्रुतिस्मृतिवादा इति। श्रुतिस्मृतिवाक्यानीत्यर्थः। श्रुतीः स्मृतीश्च वदन्ति ये ते इति वा। श्रुतिस्मृतिविज्ञा इत्यर्थः। 
@@ -255,6 +261,23 @@ Dhyana-yoga:
 
 [[३१७]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Do thou, O Pâṇḍava, know Yoga to be that which they call renunciation ; no one, verily, becomes a Yogin who has not renounced thoughts.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यमिति । पण्डिताः यं कर्मि लोओक् अत् थे एxअच्त् wओर्द्: कर्मित्वादर्शनलक्षणं धर्मं संन्यासमिति प्राहुर्वदन्ति, त्वं तमेव संन्यासं योगं कर्मयोगं विद्धि जानीहि । सर्वकर्माणि मनसेतिवचनात्स्वस्य कूटस्थासङ्गचिद्रूपत्वविज्ञानेनाऽनात्मकर्तृककर्माभावदर्शनं संन्यासस्तस्य फलं तु मोक्षः । कर्मसंभावितचित्तशुद्धिजन्यज्ञानकार्यत्वात्संन्यासस्य कर्माङ्गं भवत्यङ्गाङ्गिनोरुभयोरप्येककार्यान्वयित्वेनैकफलत्वेन चैकत्वमुपपद्यते ततस्तयोरभेदमेव पश्येदर्थः । अथवा उभयोरपि परमार्थसिद्धिसाधनत्वाऽविशेषादेकत्वमेव भवति, यथा श्रवणादिजन्यविज्ञानेन विना कर्मित्वादर्शनाभावे त्वविक्रियात्मस्वरूपेणावस्थानलक्षणो मोक्षो न सिध्यति । तथा विहितकर्मानुष्ठानाभावे चित्तशुद्ध्यभावात्तज्ज्ञानानुत्पत्तौ स्वस्वरूपावस्थानलक्षणो मोक्षो न सिद्ध्येव । ततो मोक्षं प्रत्युभयोरप्यसाधारणकारणत्वे विशेषाभावादुभयोरेकशक्तिकत्वेनैकार्थफलकत्वेन च भेदाभावादेकत्वमुपपद्यते । यद्वा सर्वसंकल्पसंन्यासीतिवचनात्सर्वसंकल्पपरित्यागः संन्यासः सर्वत्र ब्रह्मदृष्ट्या बाह्यपदार्थभावनापरिवर्जनं यतेर्धर्मः । यद्यप्येतल्लक्षणं मुख्यवृत्त्या कर्मयोगस्य न संभवति तथापि कर्मफलसंकल्पसंन्यास लक्षणलक्षितत्वात्फलसंकल्पपरित्यागगुणेन वृत्त्या संन्यासकर्मयोगयोरेकत्वं संभवत्यतः । संन्यास एव कर्मयोग इति तयोरभेदमव विजानीहीत्यर्थः । यं संन्यासमिति प्राहुर्योगं तं विद्धीत्युक्त्या कर्मफलसंकल्पसंन्यासोपलक्षित एव कर्मयोगो मोक्षाय भवतीति सूचितं भवति । यतः कर्मफलसंकल्पसंन्यासैकप्रधानत्वं कर्मयोगस्य ततो मुमुक्षोर्गृहिणस्तद्वत्तयाऽवश्यंभवितव्यमिति बोधयितुमाहनहीति । असंन्यस्तसंकल्पः संन्यस्तः मोक्षककामनया सम्यक्परित्यक्तः संकल्पः कर्मफलविषयकं मननं येन मुमुक्षुणा स संन्यस्तसंकल्पस्तद्विलक्षणोऽसंन्यस्तसंकल्पः । कर्मणः पूर्वं पश्चात्तत्काले च कर्मफलमेव मन्यानः सन् यः कर्म करोति सोऽसंन्यस्तसंकल्पो ब्राह्मणो वाऽन्यो वा कश्चिदपि योगी न भवति । योगो नाम कर्मफलापेक्षाराहित्येन लब्धं चित्तनैश्चल्यं तद्वानेव योगी, यः कर्मफलाशासंभावितचित्तविक्षेपवान् स योगी न भवतीत्यर्थः । यद्वा योऽसंन्यस्तसंकल्पः स योगी मोक्षयोगार्हो न भवति, किंतु जन्मादिदुःखयोग्यैव भवतीत्यर्थः । ऽकामान्यः कामयते मन्यमानः स कामभिर्जायते तत्रतत्रऽ इति, ऽउपासते पुरुषं ये ह्यकामास्ते शुक्रमंतदतिवर्तन्ति धीराःऽ इत्यादिश्रुतिप्रसिद्धियोतनार्थो हिशब्दः ।  
+एवं मुमुक्षूणां कर्मणोऽवश्यकर्तव्यत्वसिद्धये कर्मयोगं कर्मयोगिनं च संन्याससंन्यासिभ्यां समत्वेन स्तुत्वाऽधुना कर्मयोगस्य ज्ञानसाधनत्वं वदन् तत्कर्तव्यताया अवधिं च सूचयन्नारूढस्य विदेहमुक्तेः कारणमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यमिति । हे पाण्डव ! वेदशास्त्रपुराणानि भगवति वासुदेवे मयि यं सर्वकर्मफलसमर्पणं संन्यासमिति प्राहुः तं निष्कामकर्मानुष्ठानलक्षणं योगं विद्धि । संन्यासयोगयोः साम्यस्य दुर्लभत्वादिति तत्राह— न हीति । हि यस्मात् असंन्यस्तकर्मफलविषयसंकल्पः कश्चन कश्चिदपि कर्मठो न योगी चित्तसमाधानवान् न भवति, तद्विषयकसंकल्पस्य चित्तविक्षेपहेतुत्वात् । तस्मात् सर्वकर्मफलसंकल्पस्य संन्यस्तत्वसाम्येन काम्यकर्मानुष्ठातृभ्यो वैशिष्ट्यात् गौण्या वृत्त्या निष्कामकर्मयोगी संन्यासी च योगी च भवतीत्युच्यत इत्यर्थः ।  
+एवं निष्कामकर्मयोगं स्तुत्वा तस्यावधिमाह—
+</details>
 </details>
 
 </div>
@@ -281,6 +304,11 @@ Dhyana-yoga:
 कामाद्युपलक्षणत्वाद्योगशब्दस्य
 ज्ञानोपायरूपमुख्ययोगार्थत्वान्नानुपपत्तिरिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+What they call Sanyasa, know that, O Pandava, to be Yoga; for no one that has not eschewed wish becomes a Yogin
+</details>
 </details>
 
 </div>
@@ -296,6 +324,32 @@ Dhyana-yoga:
 <details><summary>शङ्करनारायणः</summary>
 
 6.1-2 The subject matter that has been thus established in the series of the preceding chapters is summarised by a couple of verses. Anasritah etc. Yam etc. Bounden : Ordained \[in the law books\] according to one's caste etc. \[Thus\] man-lf-renunciation and man-of-Yoga are synonyms. That is why \[the Lord\] says, 'what \[the learned\] call renunciation' etc. Therefore, without Yoga no renunciation is possible. Similarly Yoga is not possible without renouncing the intention \[for fruit\]. Conseently, the Yoga and renunciation are ever interlinked. The idea, suggested by 'not he who remains \[simply\] without his fires etc.' is this : He remains neither without fires, nor without actions and yet he is man of renunciation, Hence this is strange. Of course, following the principle \[involved in the statement\] 'Playing dice is the kingship, without throne', and following logic it has been asserted already that renunciation is not possible for a person who remains simply without actions. Yet-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यं संन्यासमिति प्राहुर्योगं तं विद्धि पाण्डव ।  
+न ह्यसंन्यस्तसंकल्पो योगी भवति कश्चन ॥ २ ॥
+
+एते ज्ञानमात्रवादिनः संन्याससंज्ञया नैष्कर्म्यरूपं  
+यम् अर्थं कथयन्ति तंयोगं कर्मानुष्ठानमेव त्वं जानीहि ।  
+यस्मात् संन्यासं विना योगस्तेषु नास्ति, किन्तु स संन्यासः  
+संकल्पस्य फलाभिलाषस्य एव उपपद्यते, नतु कर्मणः सर्ववर्णेषु  
+सर्वाश्रमेषु च कर्माविरहात् । यौ किल यतिब्रह्मचारिणौ परित्राजकौ  
+कर्मत्यागित्वेन अभिमतौ, तौ गृहस्थवानप्रस्थोचितं कर्म त्यजतः;  
+स्वं तु यतित्वादिसिद्धिकारणं कंचित् कर्मविशेषमनुतिष्ठत एव ।  
+यथेष्टाचरणे हि तयोर्विकर्मस्थतैव पर्यवस्यति । तस्मात्  
+संकल्पमात्रसंन्यासित्वात् संन्यासित्वं सिध्यतीति योगी यः सर्वदा  
+सर्वथा स्वानन्दामृतनित्यतृप्तपरमात्मलक्षणे
+
+प्. १३७) ब्रह्मणि प्ररूढाहंप्रत्ययतया  
+संन्यस्तकर्मफलसंकल्पः, स योगी कर्मणि समाधिमान् भवति, न  
+अन्य इति ॥
+
+यथोक्तयोः संन्यासयोगयोरेकपुरुषानुष्ठातृनिष्ठयोः सर्वे  
+वर्णाः सर्वाश्रमिणश्च अधिकृता अनेन श्लोकेन प्रतिपादिताः, किन्तु  
+अनुष्ठातुर्यथोक्तयोगविषया आरुरुक्षावस्था च संभवतीति तत्कृतं  
+तस्य भेदं प्रतिपादयितुमाह -
 </details>
 </details>
 
@@ -382,6 +436,16 @@ For, nobody who has not given up expectations can be a yogi.
 योगम् Yoga; तम् that; विद्धि know; पाण्डव O Pandava; न not; हि verily;
 असंन्यस्तसङ्कल्पः one who has not renounced thoughts; योगी Yogi; भवति
 becomes; कश्चन anyone.Commentary Sankalpa is the working of the imagining faculty of the mind that makes plans for the future and guesses the results of plans so formed. No one can become a Karma Yogi who plans and schemes and expects fruits for his actions. No devotee of action who has not renounced the thought of the fruits of his actions can become a Yogi of steady mind. The thought of the fruits will certainly make the mind unsteady.Lord Krishna eulogises Karma Yoga here because it is the means or an external aid (Bahiranga Sadhana) to Dhyana Yoga. Karma Yoga is a steppingstone to Dhyana Yoga. It leads to the Yoga of Meditation in due course. In order to encourage the practice of Karna Yoga it is stated here that Karma Yoga is Sannyasa. (Cf.V.4)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Know that which is extolled as Sannyāsa, to be Yoga, O Pāṇḍava (Arjuna). Verily, no one becomes a Yogi without renouncing desire for the fruit of action.
+</details>
+
+<details><summary>Telang</summary>
+
+Know, O son of Pându! that what is called renunciation is devotion; for nobody becomes a devotee who has not renounced (all) fancies.
 </details>
 </details>
 

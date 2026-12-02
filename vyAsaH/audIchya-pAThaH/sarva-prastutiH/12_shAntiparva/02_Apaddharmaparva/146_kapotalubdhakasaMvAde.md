@@ -29,6 +29,11 @@ title_full = "146 कबूतरके द्वारा अतिथि-स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Hearing these words fraught with morality and reason that were spoken by his wife, the pigeon became filled with great delight and his eyes were bathed in tears of joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पत्न्या वचनं श्रुत्वा धर्मयुक्तिसमन्वितम्।  
@@ -60,6 +65,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that fowler whose avocation was the slaughter of birds, the pigeon honoured him scrupulously according to the rites laid down in the ordinance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +111,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Addressing him, he said, 'Thou art welcome today. Tell me, what I shall do for thee. Thou shouldst not repine. This is thy home. Tell me quickly what I am to do and what is thy pleasure. I ask thee this in affection, for thou hast solicited shelter at our hands. Hospitality should be shown to even one's foe when he comes to one's house. The tree withdraws not its shade from even the person that approaches it for cutting it down. One should, with scrupulous care, do the duties of hospitality towards a person that craves for shelter. Indeed, one is especially bound to do so if one happens to lead a life of domesticity that consists of the five sacrifices. If one, while leading a life of domesticity, does not, from want of judgment, perform the five sacrifices, one loses, according to the scriptures, both this and the next world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् ब्रवीतु भवान् क्षिप्रं किं करोमि किमिच्छसि।  
@@ -140,6 +155,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me then trustfully and in intelligible words what thy, wishes are.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +201,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will accomplish them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् ब्रूहि मां सुविश्रब्धो यत् त्वं वाचा वदिष्यसि।  
@@ -220,6 +245,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not set thy heart on grief.' Hearing these words of the bird, the fowler replied unto him, saying, 'I am stiff with cold. Let provision be made for warming me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +296,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, the bird gathered together a number of dry leaves on the ground, and taking a single leaf in his beak speedily went away for fetching fire. Proceeding to a spot where fire is kept, he obtained a little fire and came back to the spot. He then set fire to those dry leaves, and when they blazed forth into vigorous flames, he addressed his guest, saying, 'Do thou trustfully and without fear warm thy limbs.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स संदीप्तं महत् कृत्वा तमाह शरणागतम्।  
@@ -306,6 +341,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, the fowler said, 'So be it.' And he set himself to warm his stiffened limbs. Recovering (as it were) his life-breathes the fowler said unto his winged host, 'Hunger is afflicting me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हर्षेण महताऽऽविष्टो वाक्यं व्याकुललोचनः।  
@@ -328,6 +368,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I wish thee to give me some food.' Hearing his words the bird said, 'I have no stores by which to appease thy hunger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +435,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We, denizens of the woods, always live upon what we get every day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्ताल्लब्धसंज्ञस्तु स पक्षी पक्षिघातिनम्।  
@@ -409,6 +459,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the ascetics of the forest we never hoard for the morrow.' Having said these words, the bird's face became pale (from shame). He began to reflect silently as to what he should do and mentally deprecated his own method of living.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +485,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon, however, his mind became clear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषीणां देवतानां च पितॄणां च महात्मनाम्।  
@@ -449,6 +509,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Addressing the slaughterer of his species, the bird said, 'I shall gratify thee. Wait for a moment.' Saying these words, he ignited a fire with the help of some dry leaves, and filled with joy, said, 'I heard in former days from high-souled Rishis and gods and Pitris that there is great merit in honouring a guest. O amiable one, be kind to me. I tell thee truly that my heart is set upon honouring thee that art my guest.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +554,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having formed this resolution, the high-souled bird with a smiling face, thrice circumambulated that fire and then entered its flames. Beholding he bird enter that fire, the fowler began to think, and asked himself, 'What have I done? Alas, dark and terrible will be my sin, without doubt in consequence of my own acts!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +605,13 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am exceedingly cruel and worthy of reprobation. Indeed, observing the bird lay down his life, the fowler, deprecating his own acts, began to indulge in copious lamentations like thee.'" [^g12_12_146_1_n1]
+
+[^g12_12_146_1_n1]: Literally, 'thou art at home,' meaning I will not spare any trouble in making thee feel and enjoy all the comforts of home in this place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

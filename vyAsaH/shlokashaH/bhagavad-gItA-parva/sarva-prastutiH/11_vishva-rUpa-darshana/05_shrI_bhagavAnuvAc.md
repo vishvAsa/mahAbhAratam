@@ -43,6 +43,11 @@ title = "05 श्री भगवानुवाच"
 
 11.5 The Lord said Behold My forms which are the foundation of all, hundreds upon thousands, varied and possessing manifold modes. They are divine, i.e., supernatural. They are multi-formed and multi-coloured like white, black etc. And they are of varied configurations. Behold that form!
 </details>
+
+<details><summary>Govindacharya</summary>
+
+- ‘Behold My forms Divine, Pārtha! by the hundred, and by the thousand, in every variety, in every color, and in every contour.’
+</details>
 </details>
 
 </div>
@@ -106,6 +111,7 @@ differently arranged.
 पार्थ।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 पश्येति। भगवतो विश्वरूपत्वे विश्वगतानां सर्वेषामपि भगवद्रूपत्वस्यागतत्वात् सर्वाण्यपि तानि भगवद्रूपाण्येवेति कृत्वा प्राह भगवान्— मे रूपाणि शतशः सहस्रशः पश्येति। शतसहस्रशब्दौ सङ्ख्यावाचिनौ न, किन्त्वमितवाचिनावित्याह— अनेकश इति। असङ्ख्येयानीत्यर्थः। दिवि आत्मनि परमाकाशे भवानि। अप्राकृतानि [^२_५२५]मायामयानि॥५॥
@@ -113,6 +119,24 @@ differently arranged.
 [^२_५२५]: मायारूपप्रकृतिकार्यत्वाभावशङ्कानिरासाय व्याचष्टे—मायेति। 
 
 [[५२५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+See, O son of Pṛithâ, My heavenly forms, by hundreds and thousands, of different sorts, and of various colours and shapes.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+पश्येति । दिवो मायाया जातानि दिव्यानि नानावर्णानि नानाकाराणिच नानाप्रकाराणि शतशः सहस्रशश्च बहून्यथानन्तरमेव पश्य नतु कालान्तरे । ननु ‘द्रष्टुमिच्छामि ते रूपम्’ इति ‘दर्शयात्मानम्’ इति चार्जुनैन तवैश्वरं रूपं दर्शयेत्युक्ते त्रिविक्रमाकारवत् स्वाकारं वैष्णवं रूपमदर्शयित्वा पश्य मे पार्थ रूपाणीति बहूनामादित्यादिरूपाणां प्रदर्शनं भगवतस्त्वयुक्तमेव, औषधमानयेत्युक्ते पर्वतानयनवदिति न शङ्कनीयम् । अव्यक्तादिस्तम्बपर्यन्तं स्थूलसूक्ष्मकारणप्रपञ्चरूपेण समष्टिव्यष्टिरूपेण च सर्वात्मनास्थितं ‘अग्निर्मूर्धा चक्षुषी चन्द्रसूर्यौ दिशः श्रोत्रे वाग्विवृताश्च वेदाः । वायुः प्राणो हृदयं विश्वमस्य पद्भ्यां पृथिवी ह्येष सर्वभूतान्तरात्मा’ ‘सहस्रशीर्षे देवम्’ इत्यादिश्रुतिप्रसिद्धं प्रकृतं प्राकृतं च सर्वमीश्वरस्य कारणब्रह्मणः स्वरूपमेव वहुधा विश्वतोमुखमिति स्वेनैवोक्तत्वात् । नतु केवलशङ्खचक्रादिचिह्नितं रूपं तस्यापि प्राकृतत्वेनात्रैवान्तर्भूतत्वात्ततः सर्वात्मकं सर्वकारणं सर्वोत्तममैश्वरं रूपं यत्तदेवार्जुनस्य द्रष्टुमिष्टत्वाद्वगवता दर्शितम् । न किंचिदत्रानुपयुक्तमस्ति । किंच अदृष्टपूर्वाणि पूर्वं येन केनाप्यदृष्टानि बहून्यसंख्यान्याश्चर्याण्यद्भुतानि रूपाणि पश्येति द्वयोरर्थः ।  
+कहा द्रष्टव्यमित्याकाङ्क्षायामाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पश्येति । हे पार्थ ! मे मम परमेश्वरस्य शतशो ऽथ सहस्रशः अनेकशो रूपाणि पश्य । स्वाविद्यापदव्यापकरूपस्यैकत्वे ऽपि स्वाधिष्ठेयभिदाऽनुयोगवद्भानाद्रूपाणीति बहुवचनम् । तानि किमेकविधानि ? तत्राह— नानेति । नानाविधानि रूपाणि उपाधिवैचित्र्यादनेकप्रकाराणीत्यर्थः । उपाधियोगातः किं तानि प्राकृतानीति तत्राह—दिव्यानीति । स्वाधिष्ठे-  
+योपाधियोगस्य मिथ्यात्वादप्राकृतानीत्यर्थः । त्वद्रूपाणामप्राकृतत्वे नानावर्णाकृतित्वं कुत इति तत्राह—नानेति । स्वज्ञदृष्ट्या निरुपाधिकरूपस्य नानावर्णाद्यभावे ऽपि स्वाज्ञदृष्ट्या सोपाधिकरूपस्य विराड्भावेन विश्वरूपत्वात् नीलपीतादिनानावर्णाः, तथा नानाविधचेतनाचेतनात्मक़ा आकृतयो येषां रूपाणां तानि नानावर्णाकृतीनि चेति नानावर्णाकृतित्वमुपपद्यत इत्यर्थः ।  
+तत्र यान्यप्राकृतानि रूपाणि मे सन्ति तान्येकदेशेनानुक्रामति— पश्येत्यादिना ।
 </details>
 </details>
 
@@ -130,6 +154,11 @@ differently arranged.
 
 ॥11.5॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: Behold, O Partha, My forms by hundreds and thousands, of very many kinds, divine of various colours and shapes.
+</details>
 </details>
 
 </div>
@@ -145,6 +174,14 @@ differently arranged.
 <details><summary>शङ्करनारायणः</summary>
 
 11.5 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इत्थमभ्यर्थितः प्रसादाभिमुखो भगवानुवाच -
+
+पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः ।  
+नानाविधानि दिव्यानि नानावर्णाकृतीनि च ॥ ५ ॥
 </details>
 </details>
 
@@ -228,6 +265,17 @@ divine; नानावर्णाकृतीनि of various colours and sha
 All beings and entities are there. The fat and the lean; the short and the tall; the red and the black; the active and the passive; the rich and the poor; the intelligent and the dull; the healthy and the sick;
 the noisy and the silent; those that are awake; those that are asleep;
 the beautiful and the ugly; and all grades of beings with their distinctive marks are all there. The blueness of the sky; the yellowness of the silk; the redness of the twilight; the blackness of the coal; the whiteness of the snow; and the greenness of the leaves will be seen by you. You will also behold the objects of various shapes.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: See My various divine forms, O Pārtha, of diverse hues and shapes, by the hundreds and thousands.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+In hundreds and in thousands see my forms, O son of Prithâ! various, divine, and of various colours and shapes.
 </details>
 </details>
 

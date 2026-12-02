@@ -80,6 +80,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that dart of his drop down on the earth, Arjuna's wrathful son pierced Duryodhana with three shafts in his arms and chest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य शक्तिं रणे कार्ष्णिर्मृत्योर्घोरां स्वसामिव।  
@@ -107,6 +112,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 4–7)</summary>
+
+And once more, O Chief of the Bharatas, that mighty car-warrior of Bharata's race struck the Kuru king with ten fierce shafts in the centre of his chest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +186,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the battle, O Bharata, that took place between those two heroes, viz., Subhadra's son, and that bull of Kuru's race, the former fighting for compassing Bhishma's death and the latter for Arjuna's defeat, was fierce and interesting to behold, and gratifying to the senses, and was applauded by all the kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मस्य निधनार्थाय पार्थस्य विजयाय च।  
@@ -195,6 +210,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That bull among Brahmanas and chastiser of foes, viz., the son of Drona, excited with wrath in that battle, forcibly struck Satyaki in the chest with fierce arrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +236,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The grandson of Sini also, that hero of immeasurable soul, struck the preceptor's son in every vital limbs with nine shafts winged with the feathers of the Kanka bird.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैनेयोऽपि गुरोः पुत्रं सर्वमर्मसु भारत।  
@@ -236,6 +261,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Aswatthaman then, in that battle, struck Satyaki (in return) with nine shafts, and once more, quickly, with thirty, in his arms and chest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थामा तु समरे सात्यकिं नवभिः शरैः।  
@@ -255,6 +285,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 12–13)</summary>
+
+Then that great bowman Of the Satwata race, possessed of great fame, deeply pierced by Drona's son, pierced the latter (in return) with arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +330,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–15)</summary>
+
+The mighty car-warrior Paurava, covering Dhrishtaketu in that battle with his shafts, mangled that great bowman exceedingly. The mighty car-warrior Dhrishtaketu, endued with great strength, quickly pierced the former with thirty arrows. Then the mighty car-warrior Paurava cut off Dhrishtaketu's bow, and uttering a loud shout, pierced him with whetted shafts. Dhrishtaketu then taking up another bow, pierced Paurava, O king, with three and seventy shafts of great sharpness. Those two great bowmen and mighty car-warriors, both of gigantic stature, pierced each other with showers of arrows. Each succeeded in cutting off the other's bow, and each slew the other's steeds. And both of them, thus deprived of their cars, then encountered each other in a battle with swords. And each took up a beautiful shield made of bull's hide and docked with a hundred moons and graced with a hundred stars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +382,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And each of them also took up a polished sword of brilliant lustre.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽन्यत् कार्मुकमादाय पौरवं निशितैः शरैः।  
@@ -361,6 +406,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 17–18)</summary>
+
+And thus equipt, they rushed, O king at each other, like two lions in the deep forest, both seeking the companionship of the same lioness in her season.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +457,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 19–21)</summary>
+
+They wheeled in beautiful circles, advanced and retreated, and displayed other movements, seeking to strike each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +523,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Paurava, excited with wrath, addressed Dhrishtaketu, saying--Wait, Wait,--and struck him on the frontal bone with that large scimitar of his.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरवो धृष्टकेतुं तु शङ्खदेशे महासिना।  
@@ -487,6 +547,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king of the Chedis also, in that battle, struck Paurava, that bull among men, on his shoulder-joint, with his large scimitar of sharp edge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +573,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those two repressors of foes thus encountering each other in dreadful battle and thus striking each other, O king, both fell down on the field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावन्योन्यं महाराज समासाद्य महाहवे।  
@@ -527,6 +597,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then thy son Jayatsena, taking Paurava up on his car, removed him from the field of battle on that vehicle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -548,6 +623,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as regards Dhrishtaketu, the valiant and heroic Sahadeva, the son of Madri, possessed of great prowess, bore him away from the field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टकेतुं तु समरे माद्रीपुत्रः प्रतापवान्।  
@@ -567,6 +647,13 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 27–29)</summary>
+
+"Chitrasena, having pierced Susarman with many arrows made wholly of iron, once more pierced him with sixty arrows and once more with nine. Susarman, however, excited with wrath in battle, pierced thy son, O king, with hundreds of arrows. Chitrasena then, O monarch, excited with rage, pierced his adversary with thirty straight shafts. Susarman, however, pierced Chitrasena again in return. [^g6_6_117_2_n1]
+
+[^g6_6_117_2_n1]: This Susarman was not the king of the Trigartas but another person who was on the Pandava side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +728,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"In that battle for the destruction of Bhishma, Subhadra's son, enhancing his fame and honour, fought with prince Vrihadvala, putting forth his prowess for aiding (his sire) Partha and then proceeded towards Bhishma's front.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौभद्रो राजपुत्रं तु बृहद्बलमयोधयत् ॥ ३० ॥  
@@ -666,6 +758,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ruler of the Kosalas, having pierced the son of Arjuna with five shafts made of iron, once more pierced him with twenty straight shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -693,6 +790,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the son of Subhadra pierced the ruler of Kosalas with eight shafts made wholly of iron.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौभद्रः कोसलेन्द्रं तु विव्याधाष्टभिरायसैः ॥ ३२ ॥  
@@ -718,6 +820,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He succeeded not, however, in making the ruler of the Kosalas to tremble, and, therefore, he once more pierced him with many arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -745,6 +852,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Phalguni's son then cut off Vrihadvala's bow, and struck him again with thirty arrows winged with feathers of the Kanka bird. Prince Vrihadvala then, taking up another bow, angrily pierced the son of Phalguni in that battle with many arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽन्यत् कार्मुकमादाय राजपुत्रो बृहद्बलः ॥ ३४ ॥  
@@ -771,6 +883,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, O scorcher of foes, the battle, for Bhishma's sake, that took place between them, both excited with rage and both conversant with every mode of fight, was like the encounter of Vali and Vasava in days of old on the occasion of the battle between the gods and the Asuras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -800,6 +917,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 37–39)</summary>
+
+"Bhimasena, fighting against the elephant-division, looked highly resplendent like Sakra armed with the thunder after splitting large mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -861,6 +983,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, elephants, huge as hills, slaughtered by Bhimasena in battle, fell down in numbers on the field, filling the earth with their shrieks. Resembling massive heaps of antimony, and of mountain-like proportions, those elephants with frontal globes split open, lying prostrate on the earth, seemed like mountains strewn over the earth's surface. The mighty bowman Yudhishthira, protected by a large force, afflicted the ruler of the Madras, encountering him in that dreadful battle. The ruler of the Madras, in return, displaying his prowess for the sake of Bhishma, afflicted the son of Dharma, that mighty car-warrior, in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरो महेष्वासो मद्रराजानमाहवे ।  
@@ -881,6 +1008,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king of Sindhus, having pierced Virata with nine straight arrows of keen points, once more struck him with thirty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्रेश्वरश्च समरे धर्मपुत्रं महारथम्।  
@@ -900,6 +1032,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 42–43)</summary>
+
+Virata, however, O king, that commander of a large division, struck Jayadratha in the centre of his chest with thirty shafts of keen points.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -941,6 +1078,13 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The ruler of the Matsyas and the ruler of the Sindhus, both armed with beautiful bows and beautiful scimitars, both decked with handsome coats of mail and weapons and standards, and both of beautiful forms looked resplendent in that battle. [^g6_6_117_4_n1]
+
+[^g6_6_117_4_n1]: Both the Bengal and the Bombay texts have Rathanika. The correct reading as settled by the Burdwan Pundits, is Gajanika.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रकार्मुकनिस्त्रिंशौ चित्रवर्मायुधध्वजौ ।  
@@ -967,6 +1111,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Drona, encountering Dhrishtadyumna the prince of the Panchalas in dreadful battle, fought fiercely with his straight shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणः पाञ्चालपुत्रेण समागम्य महारणे।  
@@ -991,6 +1140,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 46–47)</summary>
+
+Then Drona, O king, having cut off the large bow of Prishata's son, pierced him deeply with fifty arrows. Then that slayer of hostile heroes, viz., the son of Prishata, taking up another bow, sped at Drona who was contending with him, many arrows. The mighty car-warrior Drona however, cut off all those arrows, striking them with his own.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1031,6 +1185,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 48–51)</summary>
+
+And then Drona sped at Drupada's son five fierce shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1112,6 +1271,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that slayer of hostile heroes, viz., the son of Prishata, excited with rage, hurled at Drona in that battle a mace resembling the rod of Death himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदां विनिहतां दृष्ट्वा पार्षतः शत्रुतापनः।  
@@ -1137,6 +1301,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 53–54)</summary>
+
+Drona however, with fifty arrows checked that mace decked with gold as it coursed impetuously towards him. Thereupon that mace, cut into fragments, O king, by those shafts shot from Drona's bow, fell down on the earth. Then that scorcher of foes, viz., the son of Prishata, beholding his mace baffled, hurled at Drona an excellent dart made wholly of iron. Drona, however, O Bharata, cut that dart with nine shafts in that battle and then afflicted that great bowman, viz., the son of Prishata. Thus took place, O king, that fierce and awful battle between Drona and the son of Prishata, for the sake of Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1177,6 +1346,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 55–57)</summary>
+
+"Arjuna, getting at the son of Ganga, afflicted him with many arrows of keen points, and rushed at him like an infuriate elephant in the forest upon another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1238,6 +1412,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 58–60)</summary>
+
+King Bhagadatta, however, of great prowess then rushed at Arjuna, and checked his course in battle with showers of arrows. Arjuna then, in that dreadful battle, pierced Bhagadatta's elephant coming towards him, with many polished arrows of iron, that were all bright as silver and furnished with keen points.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गजगतो राजा भगदत्तः प्रतापवान्।  
@@ -1297,6 +1476,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 61–63)</summary>
+
+The son of Kunti, meanwhile, O king, urged Sikhandin, saying,--Proceed, proceed, towards Bhishma, and slay him!--Then, O elder brother of Pandu, the ruler of Pragjyotishas, abandoning that son of Pandu, quickly proceeded, O king, against the car of Drupada.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1358,6 +1542,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Arjuna, O monarch, speedily proceeded towards Bhishma, placing Sikhandin ahead. And then there took place a fierce battle, for all the brave combatants of thy army rushed with great vigour against Arjuna, uttering loud shouts. And all this seemed extremely wonderful. Like the wind dispersing in the summer masses of clouds in the welkin, Arjuna dispersed, O king, all those diverse divisions of thy sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाविधान्यनीकानि पुत्राणां ते जनाधिप।  
@@ -1377,6 +1566,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sikhandin, however, without any anxiety, coming up at the grandsire of the Bharatas, quickly pierced him with great many arrows. As regards Bhishma, his car was then his fire-chamber. His bow was the flame of that fire. And swords I and darts and maces constituted the fuel of that fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1398,6 +1592,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the showers of arrows he shot were the blazing sparks of that fire with which he was then consuming Kshatriyas in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथाग्न्यगारश्चापार्चिरसिशक्तिगदेन्धनः ।  
@@ -1418,6 +1617,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As a raging conflagration with constant supply of fuel, wandereth amid masses of dry grass when aided by the wind, so did Bhishma blaze up with his flames, scattering his celestial weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाग्निः सुमहानिद्धः कक्षे चरति सानिलः।  
@@ -1437,6 +1641,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 68–70)</summary>
+
+And the Kuru hero slew the Somakas that followed Partha in that battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1504,6 +1713,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed that mighty car-warrior checked also the other forces of Arjuna, by means of his straight and whetted shafts furnished with wings of gold. Filling in that dreadful battle all the points of the compass, cardinal and subsidiary, with his leonine shouts, Bhishma felled many car-warriors, O king, (from their cars) and many steeds along with their riders. And he caused large bodies of cars to look like forests of palmyras shorn of their leafy heads. That foremost of all wielders of weapons, in that battle, deprived cars and steeds and elephants, of their riders. Hearing the twang of his bow and the slap of his palms, both resembling the roll of the thunder, the troops, O king, trembled all over the field. The shafts, O chief of men, of thy sire were never bootless as they fell.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मनुष्यान् रथान् राजन् गजानश्वांश्च संयुगे।  
@@ -1523,6 +1737,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 72–73)</summary>
+
+Indeed, shot from Bhishma's bow they never fell only touching the bodies of the foe (but pierced them through in every case).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1564,6 +1783,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We saw crowds of cars, O king, deprived of riders, but unto which were yoked fleet steeds, dragged on all sides with the speed of the wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मनुष्यान् रथान् राजन् सुयुक्ताञ्जवनैर्हयैः।  
@@ -1583,6 +1807,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Full fourteen thousand great car-warriors of noble parentage, prepared to lay down their lives, unretreating and brave, and possessed of standards decked with gold, belonging to the Chedis, the Kasis, and the Karushas, approaching Bhishma, that hero who resembled the Destroyer himself with wide-open mouth, were despatched to the other world, with their steeds, cars and elephants. There was not, O king, a single great car-warrior among the Somakas, who, having approached Bhishma in that battle, returned with life from that engagement. Beholding Bhishma's prowess, people regarded all those warriors (who approached him) as already despatched to the abode of the king of the Dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1604,6 +1833,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 76–80)</summary>
+
+Indeed, no car-warrior ventured to approach Bhishma in battle, except the heroic Arjuna having white steeds (yoked unto his car) and owning Krishna for his charioteer, and Sikhandin, the prince of Panchala, of immeasurable energy."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

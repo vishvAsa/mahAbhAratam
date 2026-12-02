@@ -42,6 +42,11 @@ title = "48 न वेदयज्ञाध्ययनैर्न"
 
 11.48 In this form, which represents My real nature, I cannot be realised by such means as study of the Vedas, sacrifices etc., by anyone who is bereft of exclusive Bhakti towards Me or by any one other than yourself who has complete devotion towards Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Not by Vedas, not by Yajñas, not by Veda-study, not by gifts, not by works, not even by hard austerities, am I, in this kind of Form, seeable by any in this world, save thyself, O Kuru-Hero!
+</details>
 </details>
 
 </div>
@@ -137,6 +142,7 @@ among the Kurus.
 चकारादनुक्तसाधनान्तरसमुच्चयः।
 </details>
 
+
 <details><summary>रामरायः - ४८</summary>
 
 नेति। हे कुरुप्रवीर! नृलोके एवंरूपोऽहं त्वदन्येन द्रष्टुं वेदयज्ञाध्ययनैर्न शक्यः, दानैर्न शक्यः, क्रियाभिश्च न शक्यः, उग्रैस्तपोभिर्न शक्यः। मनुष्याणां तपआदिभिर्मद्विश्वरूपसाक्षात्कारो न स्यात्। तवैकस्यैव मदनुग्रहाज्जातः। एवं यतस्ततस्त्वं कृतार्थ एव जात इति भावः। 
@@ -144,6 +150,23 @@ among the Kurus.
 ननु वेदाध्ययनादेव वेदगतयज्ञभागाध्ययनमपि सिद्धमिति किमर्थं पृथग् यज्ञाध्ययनमुक्तमित्याशङ्क्य , यज्ञविज्ञानोपलक्षणार्थं तदिति परिहरति— वेदाध्ययनैरेवेति। यज्ञानां विशेषेण ज्ञानं विज्ञानं तस्योपलक्षणार्थमिति। वेदाध्ययनैः, यज्ञविज्ञानैश्चेत्यर्थः। यज्ञविज्ञानं नाम यथा यथा यज्ञाः कर्तव्यास्तथा तथा तद्विशेषज्ञानम्। नृशब्दग्रहणाद् देवानां ब्रह्मादीनामेवेदं विश्वरूपं द्रष्टुं शक्यमिति ज्ञायते॥४८॥
 
 [[५४८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Not by study of the Vedas and of the sacrifices, nor by gifts, nor by rituals, nor by severe austerities, can I be seen in this Form in the world of man by any other than thyself, O hero of the Kurus.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+न वेदेति । वेद॒यज्ञाध्ययनैः । द्वन्द्वान्ते श्रूयमाणस्याऽध्ययनशब्दस्य प्रत्येकं संबन्धः । वेदाध्ययनैर्यज्ञाध्ययनैरिति नियमेन ऋगादीनां चतुर्णां वेदानामध्ययनानि वेदाध्ययनानि तैर्यज्ञियमन्त्रदेवताप्रयोगप्रतिपादकवेदार्थज्ञानाध्ययनानि यज्ञाध्ययनानि तैः । ननु वेदाध्ययनेनैव यज्ञाध्ययनस्य संभवात् पुनर्यरार्थमध्ययनं न कर्तव्यमेवेति चेन्न । वेदाध्ययनकाल एव बहूनां तदर्थविचारयोग्यत्वासंभवात् । पदप्रमाणाध्ययनपूर्वकत्वाद्विचारस्य । ऽअथातो धर्मजिज्ञासाऽ इति धर्मजिज्ञासाया वेदतदङ्गाध्ययनानन्तरभावित्वश्रवणात् प्रथममक्षरग्रहणार्थमनन्तरमर्थज्ञानार्थं चाध्ययनं कर्तव्यमेवेति सिद्धम् । दानैः कन्यागवादिभिः क्रियाभिः श्रौतस्मार्तकर्मानुष्ठानैरग्रैः कर्तुमशक्यैस्तपोभिः कृच्छ्रचान्द्रायणादिभिरपि पुण्यकर्मविशेषैरपि एवंरूपो विश्वात्मकोऽहं परमेश्वरो नृलोके भूलोके त्वदन्येन मद्भक्तवर्यान्थेन द्रष्टुमशक्योऽस्मि । मत्प्रसादविमुखानां द्रष्टुमशक्योऽहमित्यर्थः । १ ऽशक्यतेऽहं नृलोकेऽ इति सिद्धे सत्यपि संधौ कारकक्रियायामर्थगौरवं बुद्ध्वा वा शक्य इत्युक्तम् । आर्षत्वात् संध्यभावो न दोषाय ।  
+यद्रूपसंदर्शनेन तव मनसो व्यथाऽऽसीत्तद्रूपमुपसंहरिष्यामि व्यथा मास्त्वित्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न वेदेति । कुरूणां प्रवराः पाण्डवाः, तेषामर्जुनस्य वीर्योद्रेकात् हे कुरुप्रवीर ! नृणां मनुष्याणां लोके त्वदन्येन मदनुग्रहहीनेन द्रष्टुम् एवंरूपो विश्वरूपधरः परमेश्वरो ऽहं न शक्यः । मदन्येनापि साधनपौष्कल्यात् द्रष्टुं शक्यो ऽसीति तत्राह—नेति । वेदाध्ययनातिरेकेण यज्ञाध्ययनाभावात् यज्ञाध्ययनशब्देन यज्ञविद्याः कल्पसूत्रादयो लक्ष्यन्ते । वेदानां यज्ञविद्यानां चाध्ययनैः द्रष्टुं न शक्यः । न च सर्वस्वदानैः । न चाग्निहोत्रादिक्रियाभिः । नाप्युग्रैः कृच्छ्रचान्द्रायणादितपोभिः । अपि तु त्वमेव केवलं मत्प्रसादेनेदं दृष्ट्वा कृतार्थो भवसीत्यर्थः ।  
+विश्वरूपदर्शनमेवं स्तुत्वा यतो विश्वरूपं दृष्ट्वा बिभेष्यतः तदुपसंहृत्य त्वदीप्सितं रूपं दर्शयामीत्याह—
 </details>
 </details>
 
@@ -161,6 +184,11 @@ among the Kurus.
 
 ॥11.48॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Neither by the study of Vedas and sacrifices, nor by charitable gifts, nor by righteous works, nor by severe austerities, I of such form, am possible to be seen by any other than thyself, O warrior of Kuru race.
+</details>
 </details>
 
 </div>
@@ -176,6 +204,14 @@ among the Kurus.
 <details><summary>शङ्करनारायणः</summary>
 
 11.48 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+न वेदयज्ञाधिगमैर्न दानै-  
+र्नच क्रियाभिर्न तपोभिरुग्रैः ।  
+एवंरूपं शक्यमहं नृलोके  
+द्रष्टुं त्वदन्येन कुरुप्रवीर ॥ ५३ ॥
 </details>
 </details>
 
@@ -271,6 +307,16 @@ possible; अहम् I; नृलोके in the world of men; द्रष�
 त्वत् than thee; अन्येन by another; कुरुप्रवीर O great hero of the Kurus.Commentary Mere cramming of the texts of the Vedas without knowing the meaning will not do. A study of the sacrifices also is necessary.
 One should know the meaning of these; also.Dana Charity such as a Tula Purusha (gift of gold eal in weight of a man) Kanyadana (gift of ones daughther in marriage); gift of a cow; rice; etc.Kriya Rituals such as Agnihotra.Tapas Such as the Chandrayana Vrata. (This is a kind of Vrata or observance. The daily consumption of food is reduced by one mouthful every day for the dark half of the month beginning with the fullmoon.
 Then the food is increased by one mouthful every day during the bright fortnight during the increase of the moon. This Vrata (observance) is a great purifier of the mind. It destroys sins.)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Neither by a study of the Vedas and sacrifices, nor by charity, nor by ceremonies, nor by austere penances, can I be seen in this form, in the world of mortals, by any other person than you, O great hero among the Kurus.
+</details>
+
+<details><summary>Telang</summary>
+
+I cannot be seen in this form by any one but you, (even) by (the help of) the study of the Vedas, or of sacrifices, nor by gifts, nor by actions, nor by fierce penances.
 </details>
 </details>
 

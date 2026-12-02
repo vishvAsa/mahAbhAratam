@@ -29,6 +29,11 @@ title_full = "127 श्रीकृष्णको दुर्योधनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Hearing these words of Dhritarashtra, both Bhishma and Drona who sympathised with the old king, again addressed disobedient Duryodhana and said, 'As yet the two Krishnas are not accoutred in mail, as yet Gandiva resteth inactive, as yet Dhaumya doth not consume the enemy's strength by pouring libations on the war-fire, as yet that mighty bowman Yudhishthira, having modesty for his ornament, doth not cast angry glances on thy troops, so let hostility cease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा दुर्योधनो वाक्यमप्रियं कुरुसंसदि।  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As yet that mighty bowman, Bhimasena, the son of Pritha, is not seen stationed in the midst of his division, so let hostility cease. As yet Bhimasena, doth not, mace in band, stalk on the field of battle, grinding (hostile) divisions, so let peace be made with the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As yet Bhima doth not, with his hero-slaying mace, make the heads of warriors fighting from the backs of elephants roll on the field of battle, like the palmyra-fruits in the season of their ripening, so let hostility cease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवान् क्षत्ता च राजा वाप्याचार्यो वा पितामहः।  
@@ -118,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As yet Nakula, and Sahadeva, Dhrishtadyumna of Prishata's race, and Virata, and Sikhandin, and Sisupal's son, accoutred in mail and all well-versed in arms, do not penetrate thy ranks, like huge crocodiles penetrating the deep, and pour their arrowy showers, so let hostility cease. As yet fierce-winged shafts do not fall upon the delicate bodies of the assembled kings, so let hostility cease.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +184,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As yet fierce weapons made of iron and steel, shot unerringly by mighty bowmen well-skilled in arms, endued with lightness of hand and capable of hitting howsoever long distance, do not penetrate the breasts of warriors, smeared with sandal and other fragrant unguents, and adorned with golden garlands and gems, so let hostility cease. Let that elephant among kings, Yudhishthira the Just, receive thee with an embrace while thou salutest him bending thy head. O bull of Bharata's race, let that king, distinguished for the liberality of his sacrificial presents, place on thy shoulder that right arm of his, the palm of which beareth the marks of the banner and the hook.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियाभ्युपगते द्यूते पाण्डवा मधुसूदन।  
@@ -208,6 +233,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let him, with hands begemmed and red, adorned with fingers, pat thy back while thou art seated. Let the mighty-armed Vrikodara, with shoulder broad as those of the sala tree, embrace thee, O bull of Bharata's race, and gently converse with thee for peace. And, O king, saluted with reverence by those three, viz., Arjuna and the Twins, smell thou their heads and converse with them affectionately. And beholding the united with thy heroic brothers--the sons of Pandu--let all these monarchs shed tears of joy. Let the tidings of this cordial union be proclaimed in the cities of all the kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +291,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the Earth be ruled by thee with feelings of brotherly affection (in thy bosom), and let thy heart be freed from the fever (of jealousy and wrath).'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमस्माभिः कृतं तेषां कस्मिन् वा पुनरागसि।  
@@ -280,6 +315,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Hearing in that assembly of the Kurus these words that were disagreeable to him, Duryodhana replied unto the mighty-armed Kesava of great fame, saying. 'It behoveth thee, O Kesava, to speak after reflecting on all circumstances. Indeed, uttering such harsh words, thou, without any reason, findest fault with me alone, addressed regardfully as thou always art by the sons of Pritha, O slayer of Madhu. But dost thou censure me, having surveyed the strength and weakness (of both sides)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +341,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, thyself and Kshattri, the King, the Preceptor, and the Grandsire, all reproach me alone and not any other monarch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तं कृष्ण पश्यामि क्षत्रधर्ममनुष्ठितम्।  
@@ -320,6 +365,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I, however, do not find the least fault in myself. Yet all of you, including the (old) king himself, hate me. O repressor of foes, I do not, even after reflection, behold any grave fault in me, or even O Kesava, any fault however minute.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +391,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the game at dice, O slayer of Madhu, that was joyfully accepted by them, the Pandavas were vanquished and their kingdom was won by Sakuni. What blame can be mine as regards that? On the other hand, O slayer of Madhu, the wealth that was won from the Pandavas then, was ordered by me, to be returned unto them. It cannot, again, O foremost of victors, be any fault of ours that the invincible Pandavas, were defeated once again at dice and had to go to the Woods. Imputing what fault to us, do they regard us as their enemies? And, O Krishna, though (really) weak, why do the Pandavas yet so cheerfully seek a quarrel with us, as if they were strong? What have we done to them? For what injury (done to them) do the sons of Pandu, along with the Srinjayas, seek to slaughter the sons of Dhritarashtra? We shall not in consequence of any fierce deed, or (alarming) word (of theirs), bow down to them in fear, deprived of our senses. We cannot bow down to Indra himself, let alone the sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वधर्ममनुपश्यन्तो यदि माधव संयुगे।  
@@ -361,6 +416,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not, O Krishna, see the man, observant of Kshatriya virtues, who can, O slayer of foes, venture to conquer us in battle. Let alone the Pandavas, O slayer of Madhu, the very gods are not competent to vanquish Bhishma, Kripa, Drona and Karna, in battle. If, O Madhava, we are, in the observance of the practices of our order, cut off with weapons in battle, when our end comes, even that will lead us to heaven. Even this, O Janardana, is our highest duty as Kshatriyas, viz., that we should lay ourselves down on the field of battle on a bed of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुख्यश्चैवैष नो धर्मः क्षत्रियाणां जनार्दन।  
@@ -380,6 +440,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, without bowing to our enemies, ours be the bed of arrows in battle, that, O Madhava, will never grieve us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +536,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is there, born in a noble race and conforming to Kshatriya practices, that would from fear bow to an enemy, desirous only of saving his life? Those Kshatriyas that desire their own good, accept regardfully this saying of Matanga, viz., that (as regards a Kshatriya), one should always keep himself erect, and never bow down, for exertion alone is manliness; one should rather break at the knots than bend. A person like me should only bow down to the Brahmanas for the sake of piety, without regarding anybody else. (As regards persons other than Brahmanas), one should, as long as one lives, act according to Matanga's saying. Even this is the duty of Kshatriyas; even this is ever my opinion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्तयन् कंचिदन्यं यावज्जीवं तथाऽऽचरेत्।  
@@ -490,6 +560,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That share in the kingdom which was formerly given them by my father shall never again, O Kesava, be obtainable by them as long as I live.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +588,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As long, O Janardana, as king Dhritarashtra liveth, both ourselves and they, sheathing our weapons, O Madhava, should live in dependence on him. Given away formerly from ignorance or fear, when I was a child and dependent on others, the kingdom, O Janardana, incapable of being given away again, shall not, O delighter of Vrishni's race, be obtainable by the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +631,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At present, O Kesava of mighty arms, as long as I live, even that much of our land which may be covered by the point of a sharp needle shall not, O Madhava, be given by us unto the Pandavas.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

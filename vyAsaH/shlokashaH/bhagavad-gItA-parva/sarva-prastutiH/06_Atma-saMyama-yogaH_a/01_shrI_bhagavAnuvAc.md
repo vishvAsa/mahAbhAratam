@@ -43,6 +43,11 @@ title = "01 श्री भगवानुवाच"
 
 6.1 The Lord said He who, without depending on such fruits of works as heaven, etc., performs them, reflecting, 'The performance of works alone is my duty (Karya). Works themselves are my sole aim, because they are a form of worship of the Supreme Person who is our Friend in every way. There is nothing other than Him to be gained by them' - such a person is a Sannyasin, i.e., one devoted to Jnana Yoga, and also a Karma Yogin, i.e., one devoted to Karma Yoga. He is intent on both these, which is the means for attaining Yoga, which is of the nature of the vision of the self. 'And not he who maintains no sacred fires and performs no works,' i.e., not he who is disinclined to perform the enjoined works such as sacrifices, etc., nor he who is devoted to mere knowledge. The meaning is that such a person is devoted only to knowledge, whereas a person who is devoted to Karma Yoga has both knowledge and works. Now Sri Krsna teaches that there is an element of knowledge in the Karma Yoga as defined above.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘He is the sannyāsi, he is the yogi, who discharges work as duty, independent of its fruit; not he that is fire-less (na niragniḥ), not he that is act-less (na-ch-ākriyaḥ).
+</details>
 </details>
 
 </div>
@@ -288,6 +293,7 @@ the Lord says:
 द्रष्टव्यम्।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 पञ्चमाध्यायानन्तरं षष्ठाध्यायकथने का वा सङ्गतिरिति शङ्कां निराकरिष्यमाणः वृत्तानुवादपुरस्सरम् अध्यायान्तरमवता- रयति—अतीतेति। पञ्चमाध्यायान्ते आत्मज्ञानं प्रत्यन्तरङ्गसाधनस्य ध्यानयोगस्य सूत्रभूताः श्लोकाः ‘स्पर्शान् कृत्वा बहिर्बाह्यान्’ इत्यादय उपदिष्टाः। तेषां विवरणस्थानीय एष षष्ठोऽध्यायः। तत्र प्रथमं तावद् यावद् ध्यानयोगारोहणासमर्थः गृहस्थः, तेन अधिकृतेन ध्यानयोगबहिरङ्गसाधनं कर्म शास्त्रविहितमनुष्ठेयम् ; यदा तु ध्यानयोगारोहणसमर्थो भवति तदा कर्मोपरम इति भावः। एतेन पञ्चमाध्यायानन्तरं षष्ठाध्यायकथने हेतुहेतुमद्भाव एव सङ्गतिरिति सूचितम्। 
@@ -384,6 +390,25 @@ the Lord says:
 
 तस्मान्न कर्मयोगनिष्ठस्य ज्ञानयोगनिष्ठत्वमुभयनिष्ठत्वं वा स्वप्नेऽपि सम्भवति। यद्येवमसम्भावितार्थं ब्रूयाद् भगवांस्तर्हि सोऽप्यप्रमाणभूत एव स्यात्। अहो! रामानुजस्य पाण्डित्यम्। येन भगवत्यप्रमाणबुद्धिरापादिता॥१॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who, without depending on the fruits of action, performs his bounden duty, he is a Saṃnyâsin and a Yogin: not he who is without fire and without action.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अनाश्रित इति । अधीतवेदवेदाङ्गस्तदर्थज्ञो यो मुमुक्षुर्ब्राह्मणः स्वयं कर्मफलं ऽस्वर्गकामश्चिन्वीत यः पशुकामःऽ ऽपश्यति पुत्रम्ऽ इत्यादि श्रुतिवाक्यैस्तत्र तत्र प्रतिपाद्यमानं कर्मणां फलं पुत्रपशुस्वर्गप्राप्तिलक्षणमनाश्रितः मोक्षककामनया यत्किंचिदपि कर्मफलमनपेक्ष्यैव सर्वं कर्मेश्वराय समर्प्य निष्कामः सन् कार्यं नियमेन यत्कर्तव्यं नित्यं नैमित्तिकं च काम्यवर्जितं कर्म अग्निहोत्रादिलक्षणं करोति श्रद्धया भक्त्या च सम्यगनुतिष्ठति स कर्मफलकामनापरित्यागरूपसंन्यासवत्वात्संन्यासी च भवति । कर्मयोगे चित्तसमाधानवत्वाद्योगी च भवंति । न निरग्निर्न चाक्रिय इत्यत्रावधारणपदमध्याहर्तव्यं । निरग्निरैव संन्यासीति न, अक्रिय एव योगीति च न, किंतु फलकामसंकल्पत्यागेन चित्तनैश्चल्येन मदेकभक्त्या च यः कर्म करोति गृहस्थः सोऽपि च संन्यासी योगी च भवतीत्यर्थः । निरग्निरित्यत्राग्निशब्देनाग्निपूर्वकाणि कर्माणि लक्ष्यन्ते । चौलोपनयनमारभ्य ब्राह्मणस्य प्राप्तानि स्मार्तानि श्रौतानि च कर्माणि सर्वाण्यग्निपूर्वकाण्येव । तान्येतानि ससाधनानि सलक्षणानि विविदिषया येन संन्यस्तानि भवन्ति स निरग्निः स संन्यासी स एव श्रवणादिना संप्राप्तविज्ञानो भूत्वा ज्ञानयोगे प्रवृत्तः सन् देहेन्द्रियादिचेष्टारूपाः क्रियाः सर्वास्त्यजन्नक्रियो योगी भवति ।  
+ननु संन्यासित्वं योगित्वं चानात्मज्ञकर्तृकसर्वकर्मव्युत्थानलक्षणो ब्रह्मविद्धर्मः सर्वशास्त्रप्रसिद्धः कथं प्रवृत्तिकर्मवतोऽनात्मज्ञस्य गृहिणो दाराग्निहोत्रादिसाधनवत उपपद्यत इत्याशङ्कायां ! न । उक्तरीत्या धर्माणामपि धर्मिणां परस्परभेदे सत्यपि संन्यासकर्मयोगयोः साध्यैकत्वेन फलतो भेदाभावात्संन्यासिनो यत्फलं तदेव फलं कर्मयोगिनोऽप्यतः फलसाम्यमुपपद्यत इति सूचयितुं संन्यासवत् कर्मापि मोक्षस्य परमसाधनं तदवश्यं मुमुक्षोः कर्तव्यमिति कर्म स्तोतुं च संन्यासकर्मयोगयोरभेदमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पञ्चमाध्यायान्ते ‘स्पर्शान्कृत्वा बहिः’ इति श्लोकद्वयेन ध्यानयोगो यः सूत्रितः तद्वृत्त्यर्थं षष्ठाध्याय आरभ्यते । तत्र शुद्धान्तःकरणानामकामिनामेवाधिकारात् तद्विपरीतानां कामिनां तत्पदारोहाय तद्बहिरङ्गसाधनं तैः कर्तव्यमिति निष्कामकर्मानुष्ठातारं स्तुवन् श्रीभगवानुवाच — अनाश्रित इति द्वाभ्याम् ।
+
+अनाश्रित इति । यः कर्मण्यधिकृतः कामी श्रौतस्मार्तविहितकर्मफलमनाश्रितः सन् स्वेन कार्यं कर्तव्यं काम्यकर्म विपरीतं नित्यादिकर्म करोति स निष्कामकर्मानुष्ठाता न निरग्निः अग्निसाध्ययज्ञादिकर्मणामपरित्यागात्, न चाक्रियः क्रियासाध्यपूर्तादिकर्मापरित्यागात् साग्निः सक्रियः सन्नपि काम्यकर्मानुष्ठातृभ्यो वरिष्ठ इति संन्यासी च योगी च भवतीति उपचर्यत इत्यर्थः ।  
+वेदशास्त्रपुराणेषु सर्वत्र निरग्नेरक्रियस्यैव संन्यासित्वयोगित्वयोः प्रसिद्धत्वेन साग्नेः सक्रियस्य कामिनः संन्यासित्वयोगित्वे कथमित्यत्र मुख्यसंन्यासित्वाभावे ऽपि गौणसंन्यासित्वादिसंभवादिति परिहरति—
+</details>
 </details>
 
 </div>
@@ -423,6 +448,11 @@ the Lord says:
 इत्यतो वाह**चतुर्थाश्रमिणोऽपी**त्यादि। न भवत्येवेति युक्तमिति शेषः।
 अनग्नित्वादिप्रवादश्च बाह्याग्न्याद्यभावनिबन्धन इति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: He is both Yogin and Sanyasin who not resorting to the fruit of action does what should be done, but not he who is without fire and without action.
+</details>
 </details>
 
 </div>
@@ -432,12 +462,48 @@ the Lord says:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥6.1 6.2॥ एवं प्राक्तनेनाध्यायगणेन साधितोऽर्थः श्लोकद्वयेन निगद्यते अनाश्रित इति। य संन्यासमिति। कार्यं स्वजात्यादिविहितम्। संन्यासी +++(S संन्यासीति)+++ योगीति पर्यायावेतौ। अत एवाह यं संन्यासमिति। तथा च योगमन्तरेण संन्यासो नोपपद्यते। एवं संकल्पसंन्यासं विना योगो न युज्यते। तस्मात्सततसंबद्धौ योगसंन्यासौ। न निरग्निरित्यादिना अयमर्थो ध्वन्यते निरग्निश्च न भवति निष्क्रियश्च न भवति अथ च संन्यासी इत्यद्भुतम् इति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.1 See Comment under 6.2
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+श्रीभगवानुवाच
+
+अनाश्रितः कर्मफलं कार्यं कर्म करोति यः ।  
+स संन्यासी च योगी च न निरग्निर्न चाक्रियः ॥ १ ॥
+
+कर्मफलं तस्य तस्य कर्मणो यज्ञादेः क्रियमाणस्य फलं  
+स्वर्गादिभोगात्मकम् अनाश्रितः अनभिसन्धानादनालम्बितः सन् यः  
+पुमान् कार्यं शास्त्रेण कर्तव्यमिति वर्णाश्रमनियमेन चोदितं  
+कर्म करोति अनुतिष्ठति स संन्यासी त्यागवान् योगी च समाहित उच्यते ।  
+तेन सर्ववर्णाः सर्वाश्रमिणश्च अत्र  
+मोक्षफलसमुच्चयानुष्ठानेऽधिकृता इति उक्तम् ।  
+कर्मफलानभिसन्धानमात्रं च संन्यासलक्षणं, तद्वच्च  
+विहितकर्मानुष्ठानं च योग इति संग्रहेण  
+सकलप्रकरणप्रतिपाद्योऽर्थः सिद्धान्तीकृतः । ततश्च  
+यथाप्रतिपादितात्मज्ञानैकतानान्तःकरणतया  
+व्यतिरिक्तसुखात्मकफलनिरभिकाङ्क्षः सन्  
+रागादिदोषनिर्मुक्तस्वभावत्वादधिकारकालात्
+
+प्. १३६) प्रभृति प्रस्तुतं कर्म योऽनुतिष्ठति, स ब्राह्मणोऽस्तु क्षत्त्रियो  
+वैश्यः शूद्रो वा ब्रह्मचारी गृहस्थो वानप्रस्थो यतिर्वा, स एव  
+संन्यासी योगी च भवति; न पुनः निरग्निः एव अक्रियः एव वा ।  
+निरग्न्यक्रियशब्दाभ्यां ब्रह्मचारी यतिश्च लक्ष्यते । यतः केचित्  
+अनयोरेव आश्रमयोरपर्यालोचितपरमार्थत्वात् नैष्कर्म्याभिमानिनो  
+हेतुत्वं मन्यमाना ब्रह्मचारियत्योरेव संन्यासितां योगितां च  
+प्रतिजानते । यो हि ब्रह्मचर्यादेव परिव्राजकधर्ममाश्रितः, स  
+दारपरिग्रहाभावादनाहिताग्निः सन् मूलादेव परिहृतयज्ञादिक्रियो  
+ब्रह्मचारी एकः संन्यासी च योगी च तेषां मतः; यो वा  
+आश्रमत्रयानुष्ठिताः  
+स्वाध्याययागदानाध्यापनयाजनप्रतिग्रहादिकाः सकलाः क्रियाः  
+परित्यज्य निराशिषमाश्रममाश्रितः, स यतिर्द्वितीयः संन्यासी योगी  
+च तेषां मतो द्वयोरपि अनयोरेव बन्धहेतूनां क्रियाणां त्यागे सति  
+मोक्षफलभागित्वात् ॥ १ ॥
 </details>
 </details>
 
@@ -535,6 +601,16 @@ bounden; कर्म duty; करोति performs; यः who; सः he; स
 च and; अक्रियः without action.Commentary Actions such as Agnihotra;
 etc.; performed without the expectation of their fruits purify the mind and become the means to Dhyana Yoga or the Yoga of Meditation.Karyam Karma bounden duty.Niragnih without fire. He who has renounced the daily rituals like Agnihotra; which are performed with the help of fire.Akriya without action. He who has renounced austerities and other meritorious acts like building resthouses; charitable dispensaries; digging wells;
 feeding the poor; etc.Sannyasi he who has renounced the fruits of his actions.Yogi he who has a steady mind. These two terms are applied to him in a secondary sense only. They are not used to denote that he is in reality a Sannyasi and a Yogi.The Sannyasi performs neither Agnihotra nor other ceremonies. But simply to omit these without genuine renunciation will not make one a real Sannyasi. (Cf.V.3)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said : He who does the prescribed work without caring for its fruit, is a Sannyāsi as also a Yogi, and not he who is without the (sacred) fire and without action.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said: He who, regardless of the fruit of actions, performs the actions which ought to be performed, is the devotee and renouncer; not he who discards the (sacred) fires, nor he who performs no acts.
 </details>
 </details>
 

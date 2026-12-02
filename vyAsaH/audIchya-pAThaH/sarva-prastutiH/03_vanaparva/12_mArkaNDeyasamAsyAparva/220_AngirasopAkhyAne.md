@@ -29,6 +29,11 @@ title_full = "220 पांचजन्य अग्निकी उत्पत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'He (Uktha) performed a severe penance lasting for many years, with the view of having a pious son equal unto Brahma in reputation. And when the invocation was made with the vyahriti hymns and with the aid of the five sacred fires, Kasyapa, Vasistha, Prana, the son of Prana, Chyavana, the son of Angiras, and Suvarchaka--there arose a very bright energy (force) full of the animating (creative) principle, and of five different colours.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काश्यपो ह्यथ वासिष्ठः प्राणश्च प्राणपुत्रकः।  
@@ -107,6 +112,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Its head was of the colour of the blazing fire, its arms were bright like the sun and its skin and eyes were golden-coloured and its feet, O Bharata, were black. Its five colours were given to it by those five men by reason of their great penance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समिद्धोऽग्निः शिरस्तस्य बाहू सूर्यनिभौ तथा।  
@@ -157,6 +167,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This celestial being is therefore described as appertaining to five men, and he is the progenitor of five tribes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशवर्षसहस्राणि तपस्तप्त्वा महातपाः ।  
@@ -181,6 +196,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After having performed a penance for ten thousand years, that being of great ascetic merit produced the terrible fire appertaining to the Pitris (manes) in order to begin the work of creation, and from his head and mouth respectively he created Vrihat and Rathantara (day and night) who quickly steal away (life, &c.).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +227,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He also created Siva from his navel, Indra from his might and wind and fire from his soul, and from his two arms sprang the hymns Udatta and Anudatta. He also produced the mind, and the five senses, and other creatures. Having created these, he produced the five sons of the Pitris.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहुभ्यामनुदात्तौ च विश्वे भूतानि चैव ह।  
@@ -231,6 +256,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of these Pranidhi was the son of Vrihadratha. Vrihadratha was the son of Kasyapa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +288,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhanu was the godson of Chyavana, Saurabha, the son of Suvarchaka, and Anudatta, the son of Prana. These twenty-five beings are reputed (to have been created by him).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +330,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tapa also created fifteen other gods who obstruct sacrifices. They are Subhima, Bhima, Atibhima, Bhimavala, Avala, Sumitra, Mitravana, Mitasina, Mitravardhana and Mitradharaman, and Surapravira, Vira, Suveka, Suravarchas and Surahantri.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +382,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These gods are divided into three classes of five each. Located here in this world, they destroy the sacrifices of the gods in heaven; they frustrate their objects and spoil their oblations of clarified butter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिविधं संस्थिता ह्येते पञ्च पञ्च पृथक् पृथक्।  
@@ -367,6 +412,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They do this only to spite the sacred fires carrying oblations to the gods. If the officiating priests are careful, they place the oblations in their honour outside of the sacrificial altar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामिष्टं हरन्त्येते निघ्नन्ति च महद्धविः।  
@@ -386,6 +436,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To that particular place where the sacred fire may be placed, they cannot go. They carry the oblation of their votaries by means of wings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +466,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When appeased by hymns, they do not frustrate the sacrificial rites.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +503,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vrihaduktha, another son of Tapa, belongs to the Earth. He is worshipped here in this world by pious men performing Agnihotra sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहदुक्थस्तपस्यैव पुत्रो भूमिमुपाश्रितः ।  
@@ -474,6 +539,15 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of the son of Tapa who is known as Rathantara, it is said by officiating priests that the sacrificial oblation offered in his honour is offered to Mitravinda. The celebrated Tapa was thus very happy with his sons." [^g3_3_219_1_n1] [^g3_3_219_1_n2]
+
+[^g3_3_219_1_n1]: In Hindu Mythology there are no gods who destroy sacrifices. It is only the Asuras who do so. The Burdwan translator renders this passage,--"fifteen other gods belonging to western nations or Asuras." It is noticeable that the beings that were denounced as Asuras by the Hindus were worshipped as Gods (Asuras) by the followers of Zarathustra.
+
+[^g3_3_219_1_n2]: In connection with the names of these Mitra-gods, it is to be remembered that Mitra was the name of the principal god of the ancient Persians.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -42,6 +42,11 @@ title = "17 किरीटिनङ् गदिनम्"
 
 11.17 I behold you a mass of light shining everywhere, hard to look at, blazing like a burning fire and the sun. You, who are identifiable with Your divine diadem, mace and discus, are indefinable and immeasurable.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+I see Thee, crowned, with mace and discus in the hands; a pile of light, dazzling everywhere, and on all sides dazing the sight; blazing with sun-and-moon-like glow; measureless'.
+</details>
 </details>
 
 </div>
@@ -118,6 +123,7 @@ seeing Your power of Yoga, I infer' that-
 दिव्येन चक्षुषा। अतोऽधिकारिभेदाद्दुर्निरीक्ष्यं पश्यामीति न विरोधः।
 </details>
 
+
 <details><summary>रामरायः - १७</summary>
 
 किरीटिनमिति। किरीटमिति जात्येकवचनम्। अनेककिरीटयुक्तमित्यर्थः। अनेकशिरस्कत्वाद् विराट्पुरुषस्य। गदाचक्रयोस्तु प्राधान्येन निर्देशः। गदाचक्रशङ्खासिधनुराद्यनन्तायुधविशिष्टमित्यर्थः। तेजसां राशिः पुञ्जो यस्य तं तेजोराशिम(न)न्तमित्यर्थः। यद्वा तेजोराशिमति तेजोराशित्वरूपणम् , ‘स राशिरासीन्महसां महोज्ज्वलः’[^२_५३०]इतिवत्। सर्वतोदीप्तिमन्तं यस्य दीप्तिः सर्वतः सर्वत्रास्ति तम्। तेजः प्रभापिण्डः, दीप्तिस्तु प्रभेति विवेकः। अग्नितत्प्रभावत्। दुर्निरीक्ष्यं दुःखेन निरीक्षितुं शक्यम् , निरीक्षितुमशक्यमित्यर्थः। प्रमातुं परिच्छेत्तुमशक्यम् अप्रमेयम्॥१७॥
@@ -125,6 +131,17 @@ seeing Your power of Yoga, I infer' that-
 [^२_५३०]: तेजोराशिविशिष्टे राजनि नले तेजोराशित्वरूपणमिदम् ।  
 
 [[५३०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I see Thee with diadem, club, and discus; a mass of splendour shining everywhere, very hard to look at, all around blazing like burning fire and sun, and immeasurable.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+किरीटिनमिति । शिरोभूषणत्वेन प्रसिद्धं किरीटमस्यास्तीति किरीटी, तं किरीटिनम् । शत्रुघातिनी गदा ऽस्य विद्यत इति गदी तं गदिनम् । नक्रेशादिविक्रमघाति चक्रमस्यास्तीति चक्री, तं चक्रिणम् । तेजोराशि तत्पुञ्जम् । सर्वतः समन्तात् सच्चिदानन्दरूपिणी दीप्तिर्यस्यास्ति सो ऽयं सर्वतो दीप्तिमान्, तं सर्वतो दीप्तिमन्तम् । तथा दुर्निरीक्ष्यं त्वत्प्रसादं विना द्रष्टुमशक्यत्वात् । समन्तात्समन्ततो दीप्तानलार्कयोः द्युतिरिव द्युतिर्यस्य तव स त्वं दीप्तानलार्कद्युतिः, तम् । प्रत्यक्षादिप्रमाणैः प्रमातुमशक्यत्वादप्रमेयं त्वा त्वां पश्यामि उपलभ इत्यर्थः ।  
+सकले भगवद्रूपे प्रकृते सत्यप्रकृतमक्षरमित्यादिवचनमित्याशङ्क्य तदीययोगैश्वर्यदर्शनस्य निष्कलतत्वपर्यवसायित्वात् नाप्रकृतदोषावकाश इत्याह—
 </details>
 </details>
 
@@ -146,6 +163,11 @@ seeing Your power of Yoga, I infer' that-
 स्वयमेवोक्तत्वादित्याह -- **अनलेति**। इत्युक्ते जातां द्युतेर्मित
 त्वशङ्काम्। एतच्च सविशेषणविशेषत्वात् द्युत्या सम्बध्यते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With diadem, mace and discus, mass of splendour, shining everywhere, Thee I behold—Thee dazzling the sight, radiant on all sides like the blazing fire and sun, (yet) unmeasurable.
+</details>
 </details>
 
 </div>
@@ -161,6 +183,17 @@ seeing Your power of Yoga, I infer' that-
 <details><summary>शङ्करनारायणः</summary>
 
 11.17 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इदमेव च ते पुरःस्थितं रूपं त्वदनुग्रहात्  
+परमेश्वरतेजोमयं पश्यामीत्याह -
+
+किरीटिनं गदिनं चक्रिणं च  
+तेजोराशिं सर्वतो दीप्तिमन्तम् ।  
+पश्यामि त्वां दुर्निरीक्षं समन्ताद्  
+दीप्तानलार्कद्युतिमप्रमेयम् ॥ १७ ॥
 </details>
 </details>
 
@@ -237,6 +270,16 @@ mace and discus, hard to behold, blazing like a burning fire and the sun, and im
 च and; तेजोराशिम् a mass of radiance; सर्वतः everywhere; दीप्तिमन्तम्
 shining; पश्यामि (I) see; त्वाम् Thee; दुर्निरीक्ष्यम् very hard to look at; समन्तात् all round; दीप्तानलार्कद्युतिम् blazing like burning fire and sun; अप्रमेयम् immeasurable.Commentary Kiritam is a special ornament for the head; the crown.Arjuna had worshipped the Lord as having a crown; club and discus and the Lord showed him the same form now. He is in all forms and He is beyond all forms as the transcendental Reality.
 Who can comprehend His GloryTejorasim A mass of splendour that cannot be perceived without the inner divine eye of intuition.Aprameyam Immeasurable; whose limits cannot be fixed.I infer from this vision of Thy power of Yoga that Thu art the Imperishable; etc.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I see You all around with the diadem, mace and disc, a mass of light resplendent on all sides, blinding, with the effulgence of the blazing fire and sun, and immeasurable.
+</details>
+
+<details><summary>Telang</summary>
+
+I see you bearing a coronet and a mace and a discus--a mass of glory, brilliant on all sides, difficult to look at, having on all sides the effulgence of a blazing fire or sun, and indefinable.
 </details>
 </details>
 

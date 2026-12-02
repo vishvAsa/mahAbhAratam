@@ -59,6 +59,13 @@ _युधिष्ठिरने पूछा—_ पितामह! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'I have heard the discourse regarding the ordinance about the gift of food. Do thou discourse to me now about the conjunction of the planets and the stars in relation to the subject of making gifts. [^g13_13_64_1_n1]
+
+[^g13_13_64_1_n1]: What Yudhishthira wishes to know is what conjunctions should be utilized for making what particular gifts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -79,6 +86,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is recited this ancient narrative of the discourse between Devaki and Narada, that foremost of Rishis. Once on a time when Narada of godlike feature and conversant with every duty arrived at Dwaraka, Devaki asked him this question.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वारकामनुसम्प्राप्तं नारदं देवदर्शनम् ।  
@@ -98,6 +110,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto her that had asked him, the celestial Rishi Narada duly answered in the following words. Do thou hear as I recite them.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +140,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Narada said, 'By gratifying, O blessed lady, deserving Brahmanas with Payasa mixed with ghee, under the constellation Krittika one attains to regions of great happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +192,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Under the constellation Rohini, one should for freeing oneself from the debt one owes to the Brahmanas make gift unto them of many handfuls of venison along with rice and ghee and milk, and other kinds of edibles and drinks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दोग्ध्रीं दत्त्वा सवत्सां तु नक्षत्रे सोमदैवते।  
@@ -195,6 +222,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One giving away a cow with a calf under the constellation called Somadaivata (or Mrigasiras), proceeds from this region of human beings to a region in heaven of great felicity. One undergoing a fast and giving away Krisara mixed with sesame, transcends all difficulties in the next world, including those mountains with rocks sharp as razors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +254,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By making gifts, O beautiful lady, of cakes and other food under the constellation Punarvasu one becomes possessed of personal beauty and great fame and takes birth in one's next life in a family in which there is abundance of food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूपान् पुनर्वसौ दत्त्वा तथैवान्नानि शोभने।  
@@ -247,6 +284,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Making a gift of wrought or unwrought gold, under the constellation Pushya, one shines in effulgence like Soma himself in regions of surrounding gloom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +316,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who makes a gift, under the constellation Aslesha, of silver of a bull, becomes freed from every fear and attains to great affluence and prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्लेषायां तु यो रूप्यमृषभं वा प्रयच्छति।  
@@ -294,6 +341,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By making a gift, under the constellation Magha, of earthen dishes filled with sesame, one becomes possessed of children and animals in this world and attains to felicity in the next.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मघासु तिलपूर्णानि वर्धमानानि मानवः।  
@@ -313,6 +365,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For making gifts unto Brahmanas, under the constellation called Purva-Phalguni of food mixed with Phanita the giver observing a fast the while, reward is great prosperity both here and hereafter. By making a gift, under the constellation called Uttara-Phalguni, of ghee and milk with rice called Shashthika, one attains to great honours in heaven. Whatever gifts are made by men under the constellation of Uttara-Phalguni produce great merit, which, again, becomes inexhaustible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +417,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is very certain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् यत् प्रदीयते दानमुत्तराविषये नरैः।  
@@ -406,6 +468,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Observing a fast the while, the person that makes, under the constellation Hasta, a gift of a car with four elephants, attains to regions of great felicity that are capable of granting the fruition of every wish. By making a gift, under the constellation Chitra, of a bull and of good perfumes, one sports in bliss in regions of Apsaras like the deities sporting in the woods of Nandana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रायां वृषभं दत्त्वा पुण्यगन्धांश्च भारत।  
@@ -431,6 +498,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By making gifts of wealth under the constellation Swati, one attains to such excellent regions as one desires and wins besides great fame.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +531,13 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By making gifts, under constellation Visakha, of a bull, and a cow that yields a copious measure of milk, a cart full of paddy, with a Prasanga for covering the same, and also cloths for wear, a person gratifies the Pitris and the deities attains to inexhaustible merit in the other world. Such a person never meets with any calamity and gratifies the Pitris and the deities and attains to inexhaustible merit in the other world.
+
+Such a person never meets with any calamity and certainly reaches heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -490,6 +569,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By making gifts unto the Brahmanas of whatever articles they solicit, one attains to such means of subsistence as one desires, and becomes rescued from hell and every calamity that visits a sinner after death. This is the certain conclusion of the scriptures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्त्वा यथोक्तं विप्रेभ्यो वृत्तिमिष्टां स विन्दति।  
@@ -516,6 +600,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By making gifts, under the constellation Anuradha of embroidered cloth and other vestments and of food, observing a fast the while, one becomes honoured in heaven for a hundred Yugas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुराधासु प्रावारं वरान्नं समुपोषितः।  
@@ -536,6 +625,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By making a gift under the constellation Jyeshtha, of the potherb called Kalasaka with the roots, one attains to great prosperity as also to such an end as is desirable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालशाकं तु विप्रेभ्यो दत्त्वा मर्त्यः समूलकम्।  
@@ -555,6 +649,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By making unto Brahmanas a gift under the constellation Mula, of fruits and roots, with a restrained soul, one gratifies the Pitris and attains to a desirable end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +682,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By making under the constellation Purvashadha, a gift, unto a Brahmana conversant with the Vedas and of good family and conduct, of cups filled with curds, while one is in the observance of a fast, one takes birth in one's next life in a family possessed of abundant kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पूर्वास्वषाढासु दधिपात्राण्युपोषितः ।  
@@ -610,6 +714,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One obtains the fruition of every wish, by making gifts, under the constellation Uttarashadha, of jugs full of barley-water, with ghee and inspissated juice of sugarcane in abundance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदमन्थं ससर्पिष्कं प्रभूतमधिफाणितम् ।  
@@ -635,6 +744,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By making a gift under the conjunction called Abhijit, of milk with honey and ghee unto men of wisdom, a righteous person attains to heaven and becomes an object of attention and honour there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -663,6 +777,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By making under the conjunction Sravana, a gift of blankets or other cloth of thick texture, one roves freely through every region of felicity, riding on a white car of pure resplendence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रवणे कम्बलं दत्त्वा वस्त्रान्तरितमेव वा।  
@@ -688,6 +807,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By making with a restrained soul, under the constellation Dhanishtha, a gift of a vehicle with bulls yoked thereto, or heaps of cloths and wealth, one at once attains to heaven in one's next life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +839,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By making gifts, under the constellation Satabhisha, of perfumes with Aquilaria Agallocha and sandalwood, one attains in the next world to the companionship of Apsaras as also eternal perfumes of diverse kinds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धान् शतभिषायोगे दत्त्वा सागुरुचन्दनान्।  
@@ -741,6 +870,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By making gifts, under the constellation Purva-Bhadrapada, or Rajamasha, one attains to great happiness in the next life and becomes possessed of an abundant stock of every kind of edibles and fruits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वाभाद्रपदायोगे राजमाषान् प्रदाय तु।  
@@ -760,6 +894,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One who makes, under the constellation Uttara, a gift of mutton, gratifies the Paris by such an act attains to inexhaustible merit in the next world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -787,6 +926,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto one who makes a gift, under the constellation Revati, of a cow with a vessel of white copper for milking her, the cow so given away approaches in the next world, ready to grant the fruition of every wish.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कांस्योपदोहनां धेनुं रेवत्यां यः प्रयच्छति।  
@@ -806,6 +950,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By making a gift, under the constellation Aswini, of a car with steeds yoked thereto, one is born in one's next life in a family possessed of numerous elephants and steeds and cars, and becomes endued with great energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -833,6 +982,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By making, under the constellation Bharani, a gift unto the Brahmanas of kine and sesame, one acquires in one's next life great fame and an abundance of kine.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरणीषु द्विजातिभ्यस्तिलधेनुं प्रदाय वै।  
@@ -857,6 +1011,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Even thus did Narada discourse unto Devaki upon the subject of what gifts should be made under what constellations. Devaki herself, having listened to this discourse, recited it in her turn unto her daughters-in-law (viz., the spouses of Krishna).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

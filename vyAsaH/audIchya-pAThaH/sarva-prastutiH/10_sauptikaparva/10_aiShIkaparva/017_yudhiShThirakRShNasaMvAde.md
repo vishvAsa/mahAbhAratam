@@ -29,6 +29,11 @@ title_full = "017 अपने समस्त पुत्रों और स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "After all the troops had been slain during the hour of sleep by those three car-warriors, king Yudhishthira in great grief said these words unto him of Dasharha's race: ‘How, O Krishna, could my sons, all of whom were mighty car-warriors, be slaughtered by the sinful and wretched Ashvatthama of no great skill in battle?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतेषु सर्वसैन्येषु सौप्तिके तै रथैस्त्रिभिः।  
@@ -74,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How also could Drona's son slay the children of Drupada, all of whom were accomplished in weapons, possessed of great prowess, and capable of battling with hundreds of thousands of foes?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा कृतास्त्रविक्रान्ताः सहस्रशतयोधिनः ।  
@@ -94,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How could he slay that foremost of car-warriors, Dhrishtadyumna, before whom the great bowman Drona himself could not appear?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य द्रोणो महेष्वासो न प्रादादाहवे मुखम्।  
@@ -113,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What act was done by the preceptor's son, O bull among men, in consequence of which he succeeded in slaying, single-handed, all our men in battle?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The holy one said, "Verily, Drona's son had sought the aid of that highest of all the gods, the eternal Mahadeva. It was for this that he succeeded in slaying, single-handed, so large a number of warriors. If Mahadeva be gratified, he can bestow even immortality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं स देवदेवानामीश्वरेश्वरमव्ययम् ।  
@@ -159,6 +184,11 @@ _श्रीभगवान् बोले—_ राजन्! निश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Girisha can give such valour as will succeed in checking Indra himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसन्नो हि महादेवो दद्यादमरतामपि।  
@@ -178,6 +208,11 @@ _श्रीभगवान् बोले—_ राजन्! निश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I know Mahadeva truly, O bull of Bharata's race! I know also his various acts of old.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +239,11 @@ _श्रीभगवान् बोले—_ राजन्! निश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, O Bharata, is the beginning, the middle, and the end of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +295,11 @@ _श्रीभगवान् बोले—_ राजन्! निश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This entire universe acts and moves through his energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हरिकेशस्तथेत्युक्त्वा भूतानां दोषदर्शिवान् ।  
@@ -300,6 +345,11 @@ _श्रीभगवान् बोले—_ राजन्! निश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The puissant Grandsire, desirous of creating living creatures, saw Rudra; and the Grandsire asked him, saying, "Create living creatures without delay!" Thus asked, Rudra of tawny locks, saying, "So be it!" plunged into the water and practised austerities for a long time, inasmuch as he was sensible of the defects of living creatures. Having waited in expectation of Rudra for a very long time, the Grandsire, by a fiat of his will, invoked into existence another being for making him the creator of all kinds of living things. Beholding Girisha plunged into the waters, this (second) being said unto his sire, "If there be no being born before me, then I will create living creatures!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽब्रवीत् पितरं दृष्ट्वा गिरिशं सुप्तमम्भसि।  
@@ -319,6 +369,11 @@ _श्रीभगवान् बोले—_ राजन्! निश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His sire replied unto him, saying, "There is no other first-born being besides thee! This Sthanu has plunged into the water!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +399,15 @@ _श्रीभगवान् बोले—_ राजन्! निश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Go and create living creatures, without any anxiety!"
+
+That being then created many living creatures, having Daksha for their first, who created all these creatures of four kinds. As soon, however, as they were created, they ran O king, towards their sire, afflicted with hunger and desirous of devouring him. The second being whom Brahma had created, thereupon ran towards him, desirous of protection from his own offspring. And he said unto the Grandsire, "O illustrious one, protect me from these, and let these creatures have their food assigned unto them!" Then the Grandsire assigned herbs and plants and other vegetables as their food, and unto those that were strong he assigned the weaker creatures as the means of sustenance. Their sustenance having been thus assigned, the newly-created creatures all went away to regions they desired, and cheerfully multiplied by union with their respective species.
+
+After the creatures had multiplied and the Grandsire had become well pleased, the first-born rose from the water and beheld the living creation. He saw that diverse kinds of creatures had been created and that they had multiplied by their own energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +540,11 @@ _श्रीभगवान् बोले—_ राजन्! निश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this sight, Rudra became angry and caused his procreative limb to disappear in the bowels of the Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुरूपाः प्रजाः सृष्टा विवृद्धाश्च स्वतेजसा।  
@@ -520,6 +589,11 @@ _श्रीभगवान् बोले—_ राजन्! निश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The unfading Brahma, soothing him by soft words, said unto him, "O Sharva, what wert thou doing so long within the water? For what reason, also hast thou caused thy limb of generation to disappear in the bowels of the Earth?" Thus questioned, that lord of the universe wrathfully answered the lord Brahman, "Somebody else has created all these creatures!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -567,6 +641,11 @@ _श्रीभगवान् बोले—_ राजन्! निश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What purpose then would be served by this limb of mine? I have by my austerities, O Grandsire, created food for all these creatures. These herbs and plants also will multiply like those that will subsist upon them!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसाधिगतं चान्नं प्रजार्थं मे पितामह।  
@@ -591,6 +670,11 @@ _श्रीभगवान् बोले—_ राजन्! निश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words, Bhava went away, in cheerlessness and rage, to the foot of the Menjavat mountains for practising severer austerities."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -33,6 +33,11 @@ title_full = "008 व्यासजीका धृतराष्ट्रस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'O wise Dhritarashtra, hear what I say! I will tell thee that which is for the great good of all the Kauravas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्र महाप्राज्ञ निबोध वचनं मम।  
@@ -58,6 +63,11 @@ _व्यासजीने कहा—_ महाप्राज्ञ धृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, it hath not pleased me that the Pandavas have gone to the forest dishonestly defeated (at dice) by Duryodhana and others! O Bharata, on the expiration of the thirteenth year, recollecting all their woes, they may shower death-dealing weapons, even like virulent poison, upon the Kauravas! Why doth thy sinful son of wicked heart, ever inflamed with ire, seek to slay the sons of Pandu for the sake of their kingdom? Let the fool be restrained; let thy son remain quiet! In attempting to slay the Pandavas in exile, he will only lose his own life. Thou art as honest as the wise Vidura, or Bhishma, or ourselves, or Kripa, or Drona, O thou of great wisdom, dissension with one's own kin are forbidden, sinful and reprehensible! Therefore, O king, it behoveth thee to desist from such acts! And, O Bharata, Duryodhana looketh with such jealousy towards the Pandavas that great harm would be the consequence, if thou didst not interfere. Or let this wicked son of thine, O monarch, along and unaccompanied, himself go to the forest and live with the sons of Pandu. For then, if the Pandavas, from association, feel an attachment for Duryodhana, then, O king of men, good fortune may be thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे प्रियं महाबाहो यद् गताः पाण्डवा वनम्।  
@@ -82,6 +92,11 @@ _व्यासजीने कहा—_ महाप्राज्ञ धृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(This, however, may not be)!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +133,11 @@ _व्यासजीने कहा—_ महाप्राज्ञ धृ
 
 ऐसा जानते हुए भी तुम्हारा यह पापात्मा एवं मूर्ख पुत्र क्यों सदा रोषमें भरा रहकर राज्यके लिये पाण्डवोंका वध करना चाहता है॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हे पुत्र परं सम्यक् वेद्मि ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -127,6 +147,11 @@ _व्यासजीने कहा—_ महाप्राज्ञ धृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For it hath been heard that one's congenital nature leaveth him not till death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +172,11 @@ _व्यासजीने कहा—_ महाप्राज्ञ धृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But what do Bhishma and Drona and Vidura think?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +253,11 @@ _व्यासजीने कहा—_ महाप्राज्ञ धृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What also dost thou think?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवायं सुमन्दात्मा वनं गच्छतु ते सुतः।  
@@ -270,6 +305,11 @@ _व्यासजीने कहा—_ महाप्राज्ञ धृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That which is beneficial should be done while there is time, else thy purposes will be unrealised.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा जायमानस्य यच्छीलमनुजायते ।  
@@ -298,6 +338,13 @@ _व्यासजीने कहा—_ महाप्राज्ञ धृ
 एतदपि दुर्घटमित्याह अथवेति । न मृतस्यापि सर्पतीति पाठे सहजो दोषो जन्मान्तरेप्यनुवर्तत इत्यर्थः ॥११॥
 
 अत्र यत् क्षमम् उचितं तत्पुरा कार्यम् अन्यथा वः युष्माकम् अर्थः प्रयोजनम् अभिवर्धते नश्यति । निवर्तते इति पाठेऽपि स एवार्थः । अतिवर्तते इति पाठे वः युष्मान् अर्थः अतिक्रामति अतीत्य गच्छतीत्यर्थः ॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अथवा जायमानस्य इत्यत्र जायमानस्य क्षणे क्षणे उत्पद्यमानस्य त्वत्पुत्रशीलस्य अनु अनुसारेण यच्छीलं तव जायते, हे राजन् भूयः एतत् मा, एतत् त्वत्पुत्रशीलं अमृतस्य मरणरहितस्य पुरुषस्य नापसर्पति न गच्छति । तव पुत्राणामेतद्दुः शीलं मरणपर्यन्तं न गच्छतीति भावः ।
+
+पुराऽपार्थो निवर्तत इत्यत्र अपार्थः पार्थविरोधी, अपार्थः अपगतप्रयोजनश्च अयं दुर्योधनः पुरा पाण्डवद्रोहार्थं गमनात्पूर्वमेव येन कार्येण निवर्तते, तत्कार्यं भीष्मः कथं वा मन्यत इत्यादियोजना ।
 </details>
 </details>
 

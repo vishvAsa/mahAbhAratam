@@ -71,6 +71,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Tell me, O grandsire, how the high-souled Suka of austere penances took birth as the son of Vyasa, and how did he succeed in attaining to the highest success? Upon what woman did Vyasa, endued with wealth of asceticism, beget that son of his? We do not know who was Suka's mother, nor do we know anything of the birth of that high-souled ascetic. How was it that, when he was a mere boy, his mind became directed to the knowledge of the subtile (Brahma)? Indeed, in this world no second person can be seen in whom such predilections could be marked at so early an age.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिरप्सरसं दृष्ट्वा सहसा काममोहितः।  
@@ -101,6 +106,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to hear all this in detail, O thou of great intelligence. I am never satiated with hearing thy excellent and nectar-like words. Tell me, O grandsire in their proper order, of the greatness, and the knowledge of Suka and of his union with the (Supreme) Soul!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तामप्सरसं दृष्ट्वा रूपेणान्येन संवृताम्।  
@@ -120,6 +130,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'The Rishis did not make merit depend upon years or decrepitude or wealth or friends.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +163,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They said that he amongst them was great that studied the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भावित्वाच्चैव भावस्य घृताच्या वपुषा हृतः।  
@@ -175,6 +195,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All this that thou enquirest bout has penances for its root. That penance, again, O son of Pandu, rises from the subjugation of the senses. Without doubt, one incurs fault by giving one's senses the reins. It is only by restraining them that one succeeds in earning success. The merit that attaches to a thousand Horse-sacrifices or a hundred Vajapeyas cannot come up to even a sixteenth portion of the merit that arises from Yoga, I shall, on the present occasion, recite to thee the circumstances of Suka's birth, the fruits he won f his penances, and the foremost end he achieved (by his acts), topics that are incapable of being understood by persons of uncleansed soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽविशंकेन मनसा तथैव द्विजसत्तमः ॥ ८ ॥  
@@ -201,6 +226,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Once on a time on the summit of Meru adorned with karnikara flowers, Mahadeva sported, accompanied by the terrible spirits that were his associates.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्रे निर्मथ्यामाने स शुको जज्ञे महातपाः ॥ ९ ॥  
@@ -226,6 +256,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The daughter of the king of mountains, viz., the goddess Parvati, was also there. There at the close vicinity of that summit, the Island-born (Vyasa) underwent extraordinary austerities. O best of the Kurus, devoted to the practices of Yoga, the great ascetic withdrawing himself by Yoga into his own Soul, and engaged in Dharana, practised many austerities for the sake of (obtaining) a son. The prayer he addressed to the great God was,--O puissant one, let me have a son that will have he puissance of Fire and Earth and Water and Wind and Space.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +340,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Engaged in the austerest of penances, the Island-born Rishi begged of that at God who is incapable of being approached by persons of uncleansed souls, (not by words but) by his Yoga-resolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरिक्षाच्च कौरव्य दण्डः कृष्णाजिनं च ह ॥ १३ ॥  
@@ -332,6 +372,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The puissant Vyasa remained there for a hundred years, subsisting on air alone, engaged in adoring Mahadeva of multifarious form, the lord of Uma. Thither all the regenerate Rishis and royal sages and the Regents of the world and the Sadhyas along with the Vasus, and the Adityas, the Rudras, and Surya and Chandramas, and the Maruts, and the Oceans, and the Rivers and the Aswins, the Deities, the Gandharvas, and Narada and Parvata and the Gandharva Viswavasu, and the Siddhas, and the Apsaras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +407,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There Mahadeva, called also by the name of Rudra, sat, decked with an excellent garland of Karnikara flowers, and blazed with effulgence like the Moon with his rays.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +465,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In those delightful and celestial woods populous with deities and heavenly Rishis, the great Rishi remained, engaged in high Yoga-contemplation, from desire of obtaining a son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं महात्मा स्वयं प्रीत्या देव्या सह महाद्युतिः ॥ १८ ॥  
@@ -467,6 +522,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His strength suffered no diminution, nor did he feel any pain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हंसाश्च शतपत्राश्च सारसाश्च सहस्रशः ॥ २० ॥  
@@ -518,6 +578,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this the three worlds were much amazed. While the Rishi, possessed of immeasurable energy, sat in Yoga, his matted locks, in con-sequence of his energy, were seen to blaze like flames of fire. The illustrious Markandeya it was from whom I heard of this. He used always to recite to me the acts of the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +637,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this that the matted locks of the high-souled and (Island-born) Krishna, thus emblazed by his energy on that occasion, seem to this day to be endued with the complexion of fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽधीत्य निखिलान् वेदान् सरहस्यान् ससंग्रहान् ॥ २४ ॥  
@@ -602,6 +672,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gratified with such penances and such devotion, O Bharata, of the Rishi, the great God resolved (to grant him his wish). The Three-eyed deity, smiling with pleasure, addressed him and said,--O Island-born one, thou shalt get a son like to what thou wishest! Possessed of greatness, he shall be as pure as Fire, as Wind, as Earth, as Water, and as Space!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उग्रं तपः समारेभे ब्रह्मचारी समाहितः।  
@@ -622,6 +697,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He shall be possessed of the consciousness of his being Brahma's self; his understanding and soul shall be devoted to Brahma, and he shall completely depend upon Brahma so as to be identifiable with it!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

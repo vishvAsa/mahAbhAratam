@@ -42,6 +42,11 @@ title = "07 कार्पण्यदोषोपहतस्वभावः"
 
 2.6 - 2.8 If you say, 'After beginning the war, if we withdraw from the battle, the sons of Dhrtarastra will slay us all forcibly', be it so. I think that even to be killed by them, who do not know the difference between righteousness and unrighteousness, is better for us than gaining unrighteous victory by killing them. After saying so, Arjuna surrendered himself at the feet of the Lord, overcome with dejection, saying. 'Teach me, your disciple, who has taken refuge in you, what is good for me.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+My disposition troubled as to whether it is not selfishness (to kill and live), whether it is not sin (to kill), and lacking in the knowledge as to what Dharma consists in, I ask Thee. Tell me decisively as to what is best. (For), am I not Thy disciple? Command Thou me, Thy servant (prapanna).footnote{Prapanna is a term which will be found fully explained in the sequel, (Lects: viii, ix and xii).}
+</details>
 </details>
 
 </div>
@@ -156,9 +161,29 @@ starts from 2.10.
 श्रुत्यर्थो दर्शितः।
 </details>
 
+
 <details><summary>रामरायः - ७</summary>
 
 कार्पण्येति। अहं कार्पण्यदोषोपहतस्वभावः कार्पण्यं कृपणत्वं दैन्यमिति यावत् , तदेव दोषः, तेनोपहतः स्वभावो यस्य स तथोक्तः। अत एव धर्मसंमूढचेताः धर्माधर्मनिर्णयासमर्थः सन् त्वां पृच्छामि। किं पृच्छसीत्यत आह— यदिति। मे यत् श्रेयः स्यात् श्रेयस्करं स्यात् , युक्तं स्यादिति वा, निश्चितं तन्मे ब्रूहि। ‘गुरूनहत्वा’ इति श्लोकोक्तपक्षद्वये यः पक्षोऽस्माकं युक्तः श्रेयस्करश्च तं निश्चित्य वदेत्यर्थः। न हि मम त्वत्तोऽन्यः कोऽपि धर्मनिर्णायकोऽस्तीति भावः। अहं ते शिष्यः। त्वां प्रपन्नं शरणं गतं मां शाधि शिक्षय। अनेन गुरूपसत्तिप्रकारः शिक्षितः॥७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+My heart contaminated by the taint of helplessness, my mind confounded about Dharma,footnote{'Dharma' here means 'Brahman' who supports all—(A)} I ask Thee: Tell me what is absolutely good. I am Thy pupil. Instruct me, who have sought Thy grace.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नतैच्चदिति । भिक्षाशनयुद्धयोर्मध्ये नोऽस्माकं धर्मपराणां गरीयः श्रेष्ठं कतरत् किंनु वा । गुरुहिंसादुष्कीर्त्यादिदोषशून्यत्वात् किं भैक्ष्याशनमेव श्रेष्ठं उत स्वधर्मत्वाद्युद्धमेव श्रेष्ठमाहोस्विदुभयमपि समं वा । चस्त्वर्थः । तदेतद्वयं तु न विद्मो न विजानीमः । जये राज्यसुखहेतुत्वादपजये स्वर्गप्रापकत्वात्स्वधर्मत्वाच्चेति तत्र संशयो न कर्तव्य इति चेत्तथापि संप्राप्तो विजयोऽस्माकं दुःखायैव भवति नतु किंचिदपि भवति सुखायेत्याह—यानेवेति । प्राणेभ्योऽपि प्रेयसो यानेव भ्रातृपुत्रादीन् युधि हत्वा न जिजीविषामो जीवितुं न शक्नुमस्त एव धार्तराष्ट्राः प्रमुखे रणमुखे अवस्थिता म्रियामह इति तिष्ठन्ति । अतोऽनर्थहेतोर्युद्धाद्वैक्ष्याशनमेव नः श्रेयस्करमित्यर्थः ।  
+कथं भवान् पण्डितः सन्धर्मं धर्ममिव, अधर्ममिव धर्मं च मन्यते मूढवदित्याकाङ्क्षायामहमेतत् द्वयं सूक्ष्मार्थं निर्णोतुं न शक्नोमि, यत्कर्तव्यं तत्त्वमेवोप दिशेत्याह—  
+कार्पण्येति । अविद्याकृतदेहेन्द्रियाद्यनात्मनः स्वरूपमिदमेवाहमिति व्यवहरतीति कृपणस्त्वत्तत्त्वज्ञः ‘यो वा एतदक्षरं गार्ग्यविदित्वास्माल्लोकात्प्रैति स कृपणः’ इति, ‘कृपणो योऽजितेन्द्रियः’ इति श्रुतिस्मृतिप्रसिद्धेः तस्य भावः कार्पण्यमज्ञत्वमज्ञानं तमःप्रधानत्वाद्वस्तुस्वरूपं दूषयतीति तदेव दोषस्तेनोपहतस्तिरोहितः स्वस्याविक्रियस्य प्रत्यगात्मनो भावः सत्ता यस्य स कार्पण्यदोषोपहस्तस्वभावोऽविद्यातिरस्कृतात्मस्वरूपो यस्माद्धर्मसंमूढचेताः अविद्यया संसारे पाल्यमानः पुमान् धार्यतेऽनेनेति धर्मस्तस्मिन् स्वरूपप्रकाशके ज्ञानात्मके धर्मे संमूढमप्रविष्टं चेतो यस्य तथोक्त एवंलक्षणसंपन्नोऽहं त्वां परमेश्वरं पृच्छामि श्रुतिस्मृतिभिर्महर्षिभिश्च यन्निश्चितं निर्णीतं नियतफलं श्रेयःसाधनं शोकविध्वंसकं तन्मे ब्रूहि । ननु ‘नापुत्रायाशिष्याय वै पुनः’ इति श्रवणात्पुत्रशिष्यव्यतिरिक्तायाऽतिरहस्यं न वक्तव्यमित्यत आह—शिष्य इति । धर्मज्ञानार्थितयाऽहं ते शिष्यः शिष्यभावं गतोऽस्मि । त्वां जगद्गुरुं परमेश्वरं प्रपन्नं शरणं गतं मुमुक्षुं मां शाध्यनुगृहाण । शोकस्य निःशेषनिवृत्तिर्यथा भवेत् तथा मां बोधयेत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कार्पण्येति । यो ऽनात्मवित्परिच्छिन्नदृष्टिः स कृपणः, अपरिच्छिन्नप्रबोधाभावात् ऽयो वा एतदक्षरं गार्ग्यविदित्वा ऽस्माल्लोकात्प्रैति स कृपणःऽ इति श्रुतेः, तस्य भावः कार्पण्यम् अतस्मिंस्तद्भावः, तदेव दोषः, तेनोपहतः कवलितः स्वभावः स्वज्ञानं यस्य सो ऽहं कार्पण्यदोषोपहतस्वभावः,  
+प्रत्यक्परैक्यज्ञानधारणार्हो धर्मः, तस्मिन् संमूढम् अविवेकदशाऽऽपन्नं चेतो यस्य सो ऽहं धर्मसंमूढचेताः सन् त्वा त्वामहं पृच्छामि । किं पृच्छसीति तत्राह —यदिति । भैक्ष्ययुद्धयोर्मध्ये यदन्यतरन्निःश्रेयससाधनं स्यादिति विचार्य निश्चितं तदेतन्मह्यं ब्रूहि । ऽनापुत्रायाशिष्यायऽ इति निषेधात् न वक्तव्यमिति तत्राह-शिष्य इति । यतो ऽहं ते शिष्यः अतः त्वां शरणं प्रपन्नं शाधि शिक्षय, सन्मार्गे नियोजयेत्यर्थः ।  
+कुतः सर्वं परित्यज्य निःश्रेयसमेवेच्छसीति तत्राह—
 </details>
 </details>
 
@@ -178,6 +203,11 @@ starts from 2.11.
 ॥2.7॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+My very nature, natural courage, is overpowered with the vice of faint-heartedness. I am bewildered as to what is right and ask Thee Which is surely the preferable course? Please tell me decisively, I am Thy disciple, rule me who am seeking Thy refuge.
+</details>
 </details>
 
 </div>
@@ -187,12 +217,27 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.7 2.10॥ कार्पण्येत्यादि। सेनयोरुभयोर्मध्ये इत्यादिनेदं सूचयति संशयाविष्टोऽर्जुनो नैकपक्षेण ( नोऽनेक ) युद्धान्निवृत्तः यत एवमाह स्म शाधि मा त्वां +++(S omits त्वाम्)+++ प्रपन्नम् इति। अतः उभयोरपि ज्ञानाज्ञानयोर्मध्यगः श्रीभगवतानुशिष्यते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.7 See Comment under 2.10
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कार्पण्यदोषोपहतस्वभावः  
+पृच्छामि त्वां धर्मसंमूढचेताः ।  
+यच्छ्रेयः स्यान्निश्रितं ब्रूहि तन्मे  
+शिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम् ॥ ७ ॥
+
+हे भगवन्नहं कार्पण्यदोषेण बन्धुहिंसाजनितेन दैन्येन  
+उपहतस्वभावः प्रध्वंसितक्षत्रधर्मा अत एव धर्मेषु  
+शास्त्रोदितेषु आचारेषु संमूढचेताः संशयितमनस्को भवन्तं  
+पृच्छामि । अतश्च यत् मे वस्तु श्रेयः प्रशस्यतरं स्यात्, तत् निश्चितं  
+निःसन्देहमादिश । यतः शिष्यः शासनीयस्तव अहम् । एतेन प्रपन्नम्  
+उपपन्नं सन्तं गुरुर्भूत्वा मां शाधि व्युत्पादयेति ॥ ७ ॥
 </details>
 </details>
 
@@ -273,6 +318,16 @@ I am your pupil; please teach me, who am taking refuge in You.
 पृच्छामि I ask; त्वाम् Thee; धर्मसंमूढचेताः with a mind in confusion about duty; यत् which; श्रेयः good; स्यात् may be; निश्चितम् decisively;
 ब्रूहि say; तत् that; मे for me; शिष्यः disciple; ते Thy; अहम् I; शाधि
 teach; माम् me; त्वाम् to Thee; प्रपन्नम् taken refuge.No commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+With my natural traits overcome by (a sense of) helplessness and sin, and my mind perplexed regarding (my) duty, I ask You—tell me that which is definitely good for me. I am Your disciple; teach me who have taken refuge in You.
+</details>
+
+<details><summary>Telang</summary>
+
+With a heart contaminated by the taint of helplessness, with a mind confounded about my duty, I ask you. Tell me what is assuredly good for me. I am your disciple; instruct me, who have thrown myself on your (indulgence).
 </details>
 </details>
 

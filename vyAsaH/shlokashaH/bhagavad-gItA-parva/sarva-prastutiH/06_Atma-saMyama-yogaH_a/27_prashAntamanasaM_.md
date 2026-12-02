@@ -27,11 +27,13 @@ title = "27 प्रशान्तमनसं ह्येनम्"
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः - मूलम्</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥6.27॥ आत्मनि वशीकरणोपायः प्रागुक्तः,  
 अनन्तरं च तद् एवाह - **प्रशान्तमनसम्** इति श्लोकेन।  
 </details>
+
 
 ॥6.27॥**प्रशान्तमनसम्** आत्मनि निश्चल-मनसम् आत्मन्य्-अस्त-मनसं  
 
@@ -74,12 +76,14 @@ title = "27 प्रशान्तमनसं ह्येनम्"
 निरतिशय-सुखत्वाद् दुःख-सम्भेद-विरहाद् उत्तमत्वम्।  
 </details>
 
+
 हीति हेतौ।  
 
 <details><summary>वेङ्कटनाथः</summary>
 
 पूर्वश्लोकोक्त-मनो-वशी-करणे वैतच्-छ्लोकोक्त-सुखोपागमे वा हेतु-परो **हि**-शब्द इत्य् आह "हीति हेताव्" इति।
 </details>
+
 
 उत्तम-सुख-रूपम् उपैति इत्यर्थः।
 
@@ -97,6 +101,11 @@ title = "27 प्रशान्तमनसं ह्येनम्"
 <details><summary>आदिदेवानन्दः</summary>
 
 6.27 Supreme happiness, which is of the nature of experience of the self in its essential nature comes to this Yogin whose 'mind is at peace,' i.e., whose mind does not swerve from the self, whose mind abides in the self; whose impurities are thery completely burnt away; whose Rajas is thery 'wholly annulled,' i.e., in whom the ality of Rajas is destroyed; and who has thus become the Brahman, i.e., who remains steady in his essential nature as the Atman. 'Hi' (for) is added to indicate reason. The meaning is this: 'On account of the nature of the self which has the form of supreme bliss.'
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Supreme bliss verily comes to that yogī whose mind has attained peace, whose rajas-nature has been calmed, who is stainless and brahma-like.'
 </details>
 </details>
 
@@ -198,9 +207,28 @@ and akalmasam, who is taintless, free from vice etc.
 हिशब्दः। तथाच प्राग्व्याख्यातं सुखमात्यन्तिकं यत्तत्त् इत्यत्र।
 </details>
 
+
 <details><summary>रामरायः - २७</summary>
 
 प्रशान्तेति। प्रशान्तमनसं शान्तरजसं ब्रह्मभूतमकल्मषमेनं योगिनमुत्तमं सुखमुपैति हि। प्रशान्तमनसम् आत्मनि लीनहृदयम् अत एव शान्तरजसं शान्तं नष्टं रजः मोहादिक्लेशः यस्य तम्। रजो धूलिर्यथा गगनमावृत्य तदप्रकाशजनकं वर्तते तद्वन्मोहादिक्लेश आत्मानमावृत्य तदप्रकाशको वर्तत इति गौण्या वृत्त्या रजःशब्दप्रयोगो मोहादिक्लेशे। यद्वा रजो रजोगुणः, तत्कार्यमोहादौ तत्त्वेन व्यपदेश उपचारादिति। अथवा रजः मोहादिक्लेशहेतुभूतरजोगुणः। उपलक्षणमिदं सत्त्वतमसोरपि। ध्वस्तसत्त्वरजस्तमोगुणमित्यर्थः। अत एव ब्रह्मभूतं ब्रह्मणा तुल्यम् ; नित्यसमासः। तौल्यं च मुक्तत्वरूपम्। यथा ब्रह्म नित्यमुक्तं तथा अयं योगी जीवन्मुक्त इति। अत एवाह— जीवन्मुक्तमिति। ब्रह्माभिन्ने आत्मनि ब्रह्मतुल्यत्ववचनमस्वरसमित्यर्थान्तरमाह— ब्रह्मैवेति। सर्वं ब्रह्मेति निश्चयज्ञानवन्तमित्यर्थः। यस्य सर्वं ब्रह्मैवेति निश्चयः स स्वयमपि ब्रह्मैव। ततश्च ब्रह्मभूतं ब्रह्मैव भूतमित्यर्थः, ‘ब्रह्मविद् ब्रह्मैव भवती’ति श्रुतेः। अत एव अकल्मषं धर्माधर्मसंस्कारवर्जितम्। अधर्मवद् धर्मस्यापि बन्धकत्वात् कल्मषत्वम्। भाष्ये आदिपदाद् धर्मग्रहणम्। न हि ब्रह्मणि धर्माधर्मसंस्काराः सन्तीति भावः। एनं योगिनमुत्तमं सुखमात्मानन्दः स्वयमेवोपैति। हिः प्रसिद्धौ। मनोलये सुषुप्त्यादौ स्वरूपसुखाविर्भावः प्रसिद्ध इत्यर्थः॥२७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Supreme Bliss verily comes to this Yogin, whose mind is quite tranquil, whose passion is quieted, who has become Brahman, who is blemishless.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+प्रशान्तेति । शान्तरजसं नित्यनिरन्तरसमाधिनिष्ठया शान्तो विनष्टो रजो रजोगुणः । रज इति तमसोप्युपलक्षणम् । तमोगुणश्च स्वकार्यैः कामक्रोधलोभमोहाहंकारममकारादिभिः सह यस्य स शान्तरजस्तं शान्तरजसं केवलं शुद्धसत्त्वस्वभावमत एवाकल्मषं अन्तःकरणस्य कल्मषं भेदवासना एव राजस्यस्तामस्यः सत्त्वमिश्रीभूतमौतिकगोचरा यास्ताः सर्वा न विद्यन्ते यस्य चित्ते सोऽकल्मषस्तमतएव प्रशान्तमनसम् । विक्षेपविपरीतभावहेत्वो रजस्तमोगुणयोः सकार्ययोर्निःशेषविनाशाद्वृत्तिशून्यतया प्रशान्तं प्रकर्षेण शान्तं प्रशान्तं अविषयाकारतामेव समापन्नं मनो यस्य तं प्रशान्तमनसमतएव ब्रह्मभूतम् । ब्रह्मैवाहमित्युपाधिकृतपरिच्छित्तिं परित्यज्य पूर्णात्मनैव स्थितमेनं योगिनं ब्रह्मविदं यतिमनुत्तमं यस्मादुत्तमं नास्ति तदनुत्तममनुपमं नित्यं निरतिशयं साधनानपेक्षमेयत्नसिद्धमक्षय्यमात्मभूतमात्मैकवेद्यं ब्राह्मं सुखमुपैति । तदा प्राप्नोतीत्यर्थः । साधननिरपेक्षाऽपारसुखाविर्भावः सुषुप्तौ सर्वप्रत्यक्षः । ‘एषोऽस्य परमानन्दः’ इत्यादिश्रुतिप्रसिद्धश्चेति प्रसिद्धिद्योतनार्थो हिशब्दः ।  
+योगमनुष्ठायैव यतिः कृतार्थो भवति सदा सुखं ब्राह्ममक्षय्यमेव प्राप्नोति न कश्चिद्दुःखलवमित्युक्तमेव सुखलाभं योगजं योगिनः प्रशंसति मुमुक्षोरवश्यं योगः करणीयो मुक्तिसुखसिद्धय इति सूचयितुम्—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+प्रशान्तेति । एवं संप्रज्ञातसमाध्यभ्यासबलाविर्भूतासंप्रज्ञातसमाधियोगिनं ब्रह्मात्मनिष्ठं स्वयमेव उत्तमं प्रत्यगभिन्ननिरतिशयब्रह्मसुखमुपैति ।  
+‘ कामिनीकामुकं हृद्यमनिच्छन्तं बलादपि । यथा तथा ऽऽवृणोत्येषा योगिनं ब्रह्मनिर्वृतिः ॥ ’ इति नैष्कर्म्यसिद्धिकारा आहुः । योगिनो ऽपि योगमायाप्रभवसिद्धिप्रयुक्तकल्मषयुक्तस्य निष्कल्मषब्रह्मसुखावाप्तिः कुत इति तत्राह—कल्मषमिति । निष्कल्मषब्रह्मदृष्टिशुद्धोदक्षालितयोगमायातत्कार्यकल्मषत्वाद्यथेन्द्रजालिकरचिता माया स्वस्वामिनमविकुर्वती सती परानेव विमोहयति, तथा योगमायाप्रभवा सिद्धिरपि योगिनमविकुर्वती सत्ययोगिनो विकरोतीत्यर्थः । यत एवमतो योगी निष्कल्मषः तं ब्रह्मसुखमुपैति । स्वाज्ञानेन भवतीति भूतं सर्वम् । तस्य सत्त्वेनाकल्मषत्वं कुत इति तत्राह—ब्रह्मभूतमिति । ब्रह्माहमहमेव ब्रह्मेति ब्रह्मात्मत्वेन सिद्धो ब्रह्मभूतः, स निष्कल्मषतापद॒मर्हत्येवेत्यर्थः । स्वज्ञानकबलितस्वाज्ञानभूतसर्वत्वात् ऽसर्वं खल्विदं ब्रह्मऽ ऽब्रह्मैवेदं सर्वम्ऽ इत्यादिश्रुतेः । सत्त्वादिगुणत्रयसत्त्वात् तद्वतो ब्रह्मभूतता कथमिति तत्राह— शान्तरजसमिति । रजोग्रहणं तमःसत्त्वोपलक्षणार्थम् । निर्गुणब्रह्मात्मज्ञानतरणिकिरणकबलितगुणत्रयतत्कार्यध्वान्तत्वात्तस्य ब्रह्मभूततोपपद्यत इत्यर्थः । मानसे ऽशान्ते तद्धेतुगुणत्रयशान्तिः कथमिति तत्राह—प्रशान्तमनसमिति । प्रत्यगभिन्नब्रह्मज्ञानखड्गतः कामसंकल्पादिमस्तकच्छेदेन शान्तं मनः यस्य तं प्रशान्तमनसमेवमुक्तविशेषणविशिष्टं योगिनं ब्रह्मसुखमुपैति । हिशब्दात् ब्रह्मसुखाविर्भावप्रतिबन्धाभावो द्योत्यते ।  
+योगिनं ब्रह्मात्मसुखमुपैतीति यदुक्तं तदेव स्पष्टयति—
 </details>
 </details>
 
@@ -218,6 +246,11 @@ and akalmasam, who is taintless, free from vice etc.
 
 ॥6.27॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Supreme bliss verily comes to this Yogi who is of perfectly tranquil mind, in whom Rajas is calmed, who firmly stands in Brahman and is free from all evil.
+</details>
 </details>
 
 </div>
@@ -227,12 +260,21 @@ and akalmasam, who is taintless, free from vice etc.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥6.26 6.28॥ न च विषयव्युपरममात्रमेव प्राप्यमित्युच्यते यत इत्यादि अधिगच्छतीत्यन्तम्। यतो यतो मनो निवर्तते तन्निवर्तनसमनन्तरमेव आत्मनि शमयेत्। अन्यथा अप्रतिष्ठं चित्तं पुनरपि विषयानेवावलम्बते। तत्र आत्मनि शान्तचित्तं योगिनं कर्मभूतं सुखं कर्तृभूतम् उपैति। अनेनैव क्रमेण योगिनां सुखेन ब्रह्मावाप्तिः न तु कष्टयोगादिनेति तात्पर्यम्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.27 See Comment under 6.27
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्रशान्तमनसं ह्येनं योगिनं सुखमुत्तमम् ।  
+उपैति शान्तरजसं ब्रह्मभूतमकल्मषम् ॥ २८ ॥
+
+युञ्जन्नेवं सदात्मानं योगी नियतमानसः ।  
+सुखेन ब्रह्मसंयोगमत्यन्तमधिगच्छति ॥ २९ ॥
 </details>
 </details>
 
@@ -308,6 +350,16 @@ whose passion is ieted, who has become Brahman and who is free from sin.
 6.27 प्रशान्तमनसम् one of peaceful mind; हि verily; एनम् this; योगिनम्
 Yogi; सुखम् bliss; उत्तमम् supreme; उपैति comes; शान्तरजसम् one whose passion is ieted; ब्रह्मभूतम् one who has become Brahman; अकल्मषम् one who is free from sin.Commentary In this verse and in the next also the Lord describes the benefits of Yoga.Supreme (eternal; unalloyed and uninterrupted) bliss comes to the Yogi whose mind is perfectly serene;
 who has calmed his passionate nature; who has destroyed all sorts of attachments; who has attained knowledge of the Self and thus become a Jivanmukta or one who is liberated while living; who feels that all is Brahman only; and who is taintless; i.e.; who is not affected by Dharma or Adharma (good or evil).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+To this Yogin whose activity (Rajas) has subsided, who is of a tranquil mind, sinless and identified with Brahman, comes supreme bliss.
+</details>
+
+<details><summary>Telang</summary>
+
+The highest happiness comes to such a devotee, whose mind is fully tranquil, in whom the quality of passion has been suppressed, who is free from sin, and who is become (one with) the Brahman.
 </details>
 </details>
 

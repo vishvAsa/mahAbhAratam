@@ -29,6 +29,11 @@ title_full = "088 उलूपी और चित्रांगदाके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Entering the palace of the Pandavas the mighty-armed prince saluted his grand-mother in soothing and sweet accents.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स प्रविश्य महाबाहुः पाण्डवानां निवेशनम्।  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then queen Chitrangada, and (Ulupi) the daughter of (the snake) Kauravya, together approached Partha and Krishna with humility.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They then met Subhadra and the other ladies of the Kuru race with due formalities. Kunti gave them many gems and costly things.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुभद्रां च यथान्यायं याश्चान्याः कुरुयोषितः।  
@@ -99,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Draupadi and Subhadra and the other ladies of Kuru's race all made presents to them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +140,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The two ladies took up their residence there, using costly beds and seats, treated with affection and respect by Kunti herself from desire of doing what was agreeable to Partha. King Vabhruvahana of great energy, duly honoured (by Kunti), then met Dhritarashtra according to due rites.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +173,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Repairing then to king Yudhishthira and Bhima and the other Pandavas, the mighty prince of Manipura saluted them all with humility. They all embraced him with great affection and honoured him duly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरं च राजानं भीमादींश्चापि पाण्डवान् ॥ ६ ॥  
@@ -173,6 +203,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those mighty car-warriors highly gratified with him, made large gifts of wealth unto him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +235,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king of Manipura then humbly approached Krishna, that hero armed with the discus and the mace, like a second Pradyumna approaching his sire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव च महीपालः कृष्णं चक्रगदाधरम् ॥ ८ ॥  
@@ -225,6 +265,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Krishna gave unto the king a very costly and excellent car adorned with gold and unto which were yoked excellent steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +297,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then king Yudhishthira the just, and Bhima, and Phalguna, and the twins, each separately honoured him and made costly presents unto him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजश्च भीमश्च फाल्गुनश्च यमौ तथा ॥ १० ॥  
@@ -278,6 +328,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the third day, the sage Vyasa, the son of Satyavati, that foremost of eloquent men, approaching Yudhishthira said,--'From this day, O son of Kunti, do thou begin thy sacrifice. The time for it has come. The moment for commencing the rite is at hand. The priests are urging thee. Let the sacrifice be performed in such a way that no limb may become defective.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तृतीये दिवसे सत्यवत्यात्मजो मुनिः ॥ ११ ॥  
@@ -303,6 +358,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence of the very large quantity of gold that is required for this sacrifice, it has come to be called the sacrifice of profuse gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +442,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou also, O great king, make the Dakshina of this sacrifice three times of what is enjoined. Let the merit of thy sacrifice increase threefold. The Brahmanas are competent for the purpose. Attaining to the merits then of three Horse-sacrifices, each with profuse presents, thou shalt be freed, O king, from the sin of having slain thy kinsmen. The bath that one performs upon completion of the Horse-sacrifice, O monarch, is highly cleansing and productive of the highest merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रीनश्वमेधानत्र त्वं सम्प्राप्य बहुदक्षिणान्।  
@@ -408,6 +473,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That merit will be thine, O king of Kuru's race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पवित्रं परमं चैतत् पावनं चैतदुत्तमम्।  
@@ -427,6 +497,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Vyasa of immeasurable intelligence, the righteous-souled Yudhishthira of great energy underwent the Diksha for performance of the Horse-sacrifice. The mighty-armed monarch then performed the great Horse-sacrifice characterised by gifts of food and presents in profusion and capable of fructifying every wish and producing every merit. The priests, well conversant with the Vedas, did every rite duly, moving about in all directions.
+
+They were all well-trained, and possessed of omniscience. In nothing was there a swerving from the ordinances and nothing was down improperly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +545,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those foremost of regenerate persons followed the procedure as laid down (in the scriptures) and as it should be followed in those points about which no directions are given.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र वेदविदो राजंश्चक्रुः कर्माणि याजकाः।  
@@ -508,6 +590,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those best of regenerate ones, having first performed the rite called Pravargya, otherwise called Dharma, then duly went through the rite of Abhishava, O king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा प्रवर्ग्यं धर्माख्यं यथावद् द्विजसत्तमाः।  
@@ -532,6 +619,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those foremost of Soma-drinkers, O monarch, extracting the juice of the Soma, then performed the Savana rite following the injunctions of the scriptures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -558,6 +650,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Among those that came to that sacrifice none could be seen who was cheerless, none who was poor, none who was hungry, none who was plunged into grief, and none that seemed to be vulgar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत्र कृपणः कश्चिन्न दरिद्रो बभूव ह।  
@@ -577,6 +674,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhimasena of mighty energy at the command of the king, caused food to be ceaselessly distributed among those that desired to eat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -604,6 +706,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Following the injunctions of the scriptures, priests, well-versed in sacrificial rites of every kind, performed every day all the acts necessary to complete the great sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्तरे कुशलाश्चापि सर्वकार्याणि याजकाः।  
@@ -629,6 +736,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst the Sadasayas of king Yudhishthira of great intelligence there was none who was not well conversant with the six branches of (Vedic). learning. There was none among them that was not an observer of vows, none that was not an Upadhyaya; none that was not well versed in dialectical disputations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाषडङ्गविदत्रासीत् सदस्यस्तस्य धीमतः ।  
@@ -650,6 +762,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the time came for erecting the sacrificial stake, O chief of Bharata's race, six stakes were set up that were made of Vilwa, six that were made of Khadira, and six that were made of Saravarnin. Two stakes were get up by the priests that were made of Devadaru in that sacrifice of the Kuru king, and one that was made of Sleshmataka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -686,6 +803,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At the command of the king, Bhima caused some other stakes to be set up, for the sake of beauty only, that were made of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोभार्थं चापरान् यूपान् काञ्चनान् भरतर्षभ।  
@@ -705,6 +827,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Adorned with fine cloths supplied by the royal sage, those stakes shone there like Indra and the deities with the seven celestial Rishis standing around them in Heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -726,6 +853,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A number of golden bricks were made for constructing therewith a Chayana. The Chayana made resembled in beauty that which had been made for Daksha, the lord of creatures (on the occasion of his great sacrifice). The Chayana measured eight and ten cubits and four stories or lairs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टकाः काञ्चनीश्चात्र चयनार्थं कृताऽभवन्।  
@@ -745,6 +877,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A golden bird, of the shape of Garuda, was then made, having three angles. Following the injunctions of the scriptures, the priests possessed of great learning then duly tied to the stakes both animals and birds, assigning each to its particular deity. Bulls, possessed of such qualifications as are mentioned in the scriptures, and aquatic animals were properly tied to the stakes after the rites relating to the sacrificial fire had been performed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -798,6 +935,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In that sacrifice of the high-souled son of Kunti, three hundred animals were tied to the stakes setup, including that foremost of steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यूपेषु नियता चासीत् पशूनां त्रिशती तथा।  
@@ -817,6 +959,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That sacrifice looked exceedingly beautiful as if adorned with the celestial Rishis, with the Gandharvas singing in chorus and the diverse tribes of Apsaras dancing in merriment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -844,6 +991,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It teemed, besides, with Kimpurushas and was adorned with Kinnaras. All around it were abodes of Brahmanas crowned with ascetic success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स किंपुरुषसंकीर्णः किंनरैश्चोपशोभितः ।  
@@ -863,6 +1015,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There were daily seen the disciples of Vyasa, those foremost of regenerate ones, who are compilers of all branches of learning, and well conversant with sacrificial rites.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -885,6 +1042,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There was Narada, and there was Tumvuru of great splendour. There were Viswavasu and Chitrasena and others, all of whom were proficient in music. At intervals of the sacrificial rites, those Gandharvas, skilled in music and well versed in dancing, used to gladden the Brahmanas who were engaged in the sacrifice.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

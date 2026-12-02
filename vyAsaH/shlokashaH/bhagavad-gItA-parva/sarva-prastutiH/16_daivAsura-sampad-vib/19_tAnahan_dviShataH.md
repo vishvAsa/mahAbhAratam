@@ -40,6 +40,11 @@ title = "19 तानहन् द्विषतः"
 
 16.19 Those who hate Me in this manner, I hurl them, the cruel, inauspicious and the vilest of mankind into the cycle of births and deaths for ever, viz., old age, death etc., revolving again and again, and even there into demoniac wombs. I hurl them into births, antagonistic to any friendliness towards Me. The meaning is that I shall connect them to cruel minds as would impel them to actions which lead them to the attainment of cursed births.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Them, the hating, cruel, evil, vile men, I ever do place in saṁsāra, aye in wombs demoniac.'
+</details>
 </details>
 
 </div>
@@ -124,9 +129,27 @@ verb cast is to be connected with 'into the classes'.
 माहामायत्वाददोषः।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 तानिति। अहं द्विषतः क्रूरानशुभान् तान् नराधमानजस्रं संसारेष्वासुरीषु योनिष्वेव क्षिपामि। द्विषत इत्यस्य साधूनिति, मामिति वा कर्मेत्याह— साधुद्वेषिण इति, मां च द्विषत इति। संसारशब्दस्तद्धेतुवाची। उपचारात् संसारकारणभूतास्वित्यर्थः। ननु दैवयोनयोऽपि संसारहेतव एवेत्यत आह— नरकेति। अनेकनरकदुःखात्मकसंसारकारणभूतास्वित्यर्थः। मार्गशब्दः कारणवाची। यद्वा द्वारवाची। अनेकनरकदुःखानुभवद्वारभूतास्वित्यर्थः। योनिष्वित्यस्य विशेषणमिदम्। नरेष्वधमाः नीचा नराधमाः। कुत एषाम- धमत्वम्? अत आह—अधर्मदोषवत्त्वादिति। अशुभत्वमेषां स्वरूपतोऽभावादाह—अशुभकर्मकारिण इति। अविद्यमानशुभानित्यर्थ- कथने तु शुभाभाव एवेति सिध्यति, न तु \[अ\]शुभसत्त्वमिति बोध्यम्। कास्ताः आसुरयोनयः? अत आह— व्याघ्रेति। किमासामासुरत्वम्? अत आह— क्रूरप्रायास्विति। क्रूरस्वभावास्वित्यर्थः। असुराः खलु क्रूराः। क्षिपामीति उत्पादयामीत्यर्थः॥१९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+These cruel haters, worst of men, I hurl these evil-doers for ever in the worlds into the wombs of the demons only.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच—तानिति । मां द्विषतः स्वदेहपरदेहेषु मामात्मानं द्विषतस्तत एव क्रूरान् क्रूरकर्मणो दयासल्यशौचाचारशून्यानशुभानमङ्गलाचारनिरतानतएव नराधमान् तानासुरानिरुक्तासुरसंपद्विशिष्टान् जनान् तत्कृतदुष्कर्मभिः संसारेषु संसारमार्गेषु । यद्वा संस्रियन्ते भुज्यन्त इति संसारा जननमरणारदिखेदास्तेष्वनुभाव्येषु सत्सु तदनुभूत्यै आसुरीष्वेवातिक्रूरासु शूनकस्रूकर्सर्पव्याघ्रादियोनिषु क्षिपामि । तत्कर्मानुरूपामेव शुनकादियोनिमजस्रं पुनःपुनः प्रापयाम्यहमीश्वरो मदाज्ञाच्छेदिनो जनानित्यर्थः ।  
+ननु शुनकादियोनिषु प्रवेशितानामपि तेषां बहुजन्मनामन्ते मोक्षः स्यादेवेत्याशङ्कायां न । इमानि क्षुद्राण्यसकृदावर्तीनि भूतानि भवन्ति । जायस्व म्रियस्वेति श्रवणाद्वेदविरुद्धचारनिरतानां पापिष्ठानां तेषां पुनः पुनर्जननमरगे विना न कदाचिदपि मत्प्राप्तिरस्तीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तानिति । आसुरवैदिका ये तान् सन्मार्गप्रतिपक्षान् स्वात्मपरदेहेषु मामीश्वरं द्विषतो नराधमान् अत एव क्रूरानशुभाचारानासुरीषु व्याघ्रसर्पादियोनिष्वेवाजस्रं क्षिपामि । परमेश्वरो ऽहं तेषां तादृशं फलं ददामीत्यर्थः ।  
+आसुरवैदिकानामपि बहूनां जन्मनामन्ते श्रेयो भविष्यतीति तत्राह—
 </details>
 </details>
 
@@ -143,6 +166,11 @@ verb cast is to be connected with 'into the classes'.
 <details><summary>जयतीर्थः</summary>
 
 ॥16.19॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Haters of cruel purpose, the worst of human beings, the evil-natured,—I always cast them into Samsāras (cycles of birth and death) and only into Asura wombs.
 </details>
 </details>
 
@@ -234,6 +262,16 @@ the vilest of human beings, verily into the demoniacla classes.
 अजस्रम् for ever; अशुभान् evildoers; आसुरीषु of demons; एव only; योनिषु
 in wombs.Commentary Now listen to the manner in which I deal with all these demoniacal persons who injure people and who take delight in killing people and animals and who hate Me; the indweller of all bodies.
 I deprive them of their human state and reduce them to a lower condition as subhuman creatures. I hurl them into the wombs of the most cruel beings such as tigers; lions; scorpions; snakes and the like. For ever only means till they purify their hearts. There is no such thing as eternal damnation.Tan Those The enemies of those who tread the path of righteousness and the haters of virtuous persons.Naradhaman Worst among men because they are guilty of the wors evil deeds and they take delight in injuring virtuous persns and in killing persons and animals ruthlessly.Asurishu yonishu Wombs of Asuras Wombs of the most cruel beings such as tigers; lions and the like.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+These cruel haters, the most degraded of men, I hurl perpetually among demoniacal species in the transmigratory worlds.
+</details>
+
+<details><summary>Telang</summary>
+
+These enemies, ferocious, meanest of men, and unholy, I continually hurl down, to these worlds, only into demoniac wombs.
 </details>
 </details>
 

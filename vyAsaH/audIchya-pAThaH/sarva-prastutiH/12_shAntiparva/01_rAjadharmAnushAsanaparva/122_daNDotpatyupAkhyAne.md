@@ -29,6 +29,11 @@ title_full = "122 दण्डकी उत्पत्ति तथा उस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old story that follows. There was among the Angas a king of great splendour, called Vasuhoma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -61,6 +66,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king was always engaged in acts of piety, and accompanied by his spouse he always practiced the most rigid penances. He repaired to the spot called Munjaprishtha held in high esteem by the Pitris and the celestial Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा धर्मविन्नित्यं सह पत्न्या महातपाः।  
@@ -82,6 +92,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, on that peak of Himavat, near the golden mountains of Merit, (the great Brahmana here) Rama, sitting under the shade of a well-known banian, had tied his matted locks together. From that time, O monarch, the spot, which is a favourite haunt of Rudra, came to be called Munjaprishtha by Rishis of rigid vows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -113,6 +128,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Vasuhoma, residing in that spot, acquired many pious attributes and, having gained the esteem of the Brahmanas, came to be regarded as a celestial Rishi in holiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र बहुभिर्युक्तस्तदा श्रुतिमयैर्गुणैः।  
@@ -139,6 +159,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One day, that crusher of foes, that friend of Sakra, viz., king Mandhatri of great soul, came to Vasuhoma on his mountain retreat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं कदाचिददीनात्मा सखा शक्रस्य मानितः।  
@@ -158,6 +183,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arrived there, Mandhatri, beholding king Vasuhoma of austere penances stood before the latter in an attitude of humility.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +215,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vasuhoma offered unto his guest water to wash his feet, and the Arghya consisting of the usual articles, and enquired of him about the well-being or otherwise of his kingdom consisting of seven limbs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसुहोमोऽपि राज्ञो वै पाद्यमर्घ्यं न्यवेदयत्।  
@@ -211,6 +246,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After this, Vasuhoma addressed his royal guest who faithfully followed the practices of the righteous men of old, saying, 'What, O king, shall I do for thee?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सद्भिराचरितं पूर्वं यथावदनुयायिनम् ।  
@@ -230,6 +270,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, O delighter of the Kurus, Mandhatri, that best of kings, highly gratified, answered Vasuhoma of great wisdom seated at his ease, in the following words.' [^g12_12_122_1_n1]
+
+[^g12_12_122_1_n1]: Jataharamadisat may also mean 'ordered the removal of his matted locks'--in other words, 'had a shame.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +302,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Mandhatri said, 'Thou hast, O king, studied all the doctrines of Vrihaspati. O best of men, the doctrines laid down by Usanas also are known to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +354,15 @@ _मान्धाता बोले—_ राजन्! नरश्रे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire to know what is the origin of Chastisement. What was awake before Chastisement? What also is said to be its end? How came Chastisement to depend upon the Kshatriya? Tell me all this. O thou of great wisdom! I come to thee as a disciple ready to give thee the tutorial fee.' [^g12_12_122_2_n1]
+
+[^g12_12_122_2_n1]: i.e., to acknowledge thee as a tutor.
+
+"Vasuhoma said, 'Listen, O king, as to how Chastisement, that upholder of the world, arose. The soul of righteousness, it is eternal, and was created for maintaining the due government of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +420,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been heard by us that once upon a time, the Grandsire of all the worlds, viz., the divine Brahman desiring to perform a sacrifice, failed to find a priest possessed of qualifications like himself. For this reason he conceived in his brain and held the foetus there for many long years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मा यियक्षुर्भगवान् सर्वलोकपितामहः ।  
@@ -384,6 +450,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After a thousand years had passed away, the great god sneezed. In that act, the foetus fell from his head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गर्भं शिरसा देवो बहुवर्षाण्यधारयत्।  
@@ -408,6 +479,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The divine being, O chastiser of foes, that thus took birth from Brahman was called by the name of Kshupa. Possessed of great powers, he became a lord of creatures. That Kshupa became the priest, O king, in the sacrifice of the high-souled Grandsire. Upon the commencement of that sacrifice, of Brahman, O best of kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +530,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Chastisement disappeared in consequence of the visible form that the Grandsire was then obliged to assume. Chastisement having disappeared, a great confusion set in among all creatures. There was no longer any distinction between what should be done and what should not. All distinction, again, between clean and unclean food ceased. Men ceased to distinguish between what drink was allowable and what drink was otherwise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नन्तर्हिते चापि प्रजानां संकरोऽभवत्।  
@@ -494,6 +575,13 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All creatures began to injure one another. There were no restraints in the matter of the union of the sexes. All idea of property ceased.
+
+All creatures began to rob, and snatching meat from one another. The strong began to slay the weak.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परस्परं विलुम्पन्ति सारमेया यथामिषम्।  
@@ -515,6 +603,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nobody cherished the slightest consideration for his neighbour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +631,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Grandsire then, having worshipped the divine and eternal Vishnu, addressed that great boon-giving god, saying, 'It behoveth thee, O Kesava, to show mercy on the present occasion. Let it be so ordained by thee that the confusion that has occurred may disappear.' Thus addressed, that foremost of deities, armed with an enormous Sula, having reflected long, created his ownself into the form of Chastisement.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भगवान् ध्यात्वा चिरं शूलवरायुधः।  
@@ -557,6 +655,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From that form, having Righteousness for its legs, the goddess Saraswati created Danda-niti (Science of Chastisement) which very soon became celebrated over the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +681,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After this the great god armed with the enormous Sula, having again reflected for some time, appointed a few among the gods as the lords or rulers of their respective classes. It was then that he made the divine Indra of a thousand eyes the ruler of the deities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयः स भगवान् ध्यात्वा चिरं शूलवरायुधः।  
@@ -597,6 +705,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yama the son of Vivaswat was made the lord of the Pitris.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +731,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kuvera was made the lord of treasures and of all the Rakshasas. Meru was made the king of the mountains, and Ocean was made the lord of the rivers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनानां राक्षसानां च कुबेरमपि चेश्वरम्।  
@@ -637,6 +755,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The puissant Varuna was installed into the sovereignty of the waters and the Asuras. Death was made the lord of life and all living things, and Fire was appointed as the lord of all things possessed of energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -664,6 +787,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The puissant Isana the high-souled and eternal Mahadeva, of three eyes, was made the lord of the Rudras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्राणामपि चेशानं गोप्तारं विदधे प्रभुम्।  
@@ -689,6 +817,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vasishtha was made the lord of the Brahmanas, and Jatavedas was made the chief of the Vasus. Surya was made the lord of all luminous bodies, and Chandramas was made the king of Stars and constellations.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -716,6 +849,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ansumat was made the lord of all herbs, and the puissant and foremost of deities, viz., Kumara or Skanda, of twelve arms, was made the chief of all the spirits and ghostly beings (that wait upon Mahadeva).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीरुधामंशुमन्तं च भूतानां च प्रभुं वरम्।  
@@ -735,6 +873,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Time, possessing the seeds of both destruction and growth, was made the sovereign of all creatures as also of the four portions of Death (viz., weapons, diseases, Yama, and acts) and lastly of grief and joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -761,6 +904,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Srutis declare that the supreme god Mahadeva, that lord of lords, O king, armed with Sula, is the chief of the Rudras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईश्वरः सर्वदेवस्तु राजराजो नराधिपः।  
@@ -780,6 +928,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The rod of chastisement was given to Brahmana's son of subsequent birth, viz., Kshupa, that lord of all creatures and the foremost one of all virtuous persons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +954,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the completion of that sacrifice according to due rites, Mahadeva, after doing proper reverence made over Chastisement, that protector of Righteousness, unto Vishnu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महादेवस्ततस्तस्मिन् वृत्ते यज्ञे यथाविधि।  
@@ -820,6 +978,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vishnu gave it to Angiras; and Angiras, that foremost of ascetics, made it over to Indra and Marichi. Marichi gave it to Bhrigu. Bhrigu gave that rod intended for the protection of righteousness, unto all the Rishis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -842,6 +1005,13 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Rishis gave it unto the Regents of the world, and the Regents made it over again to Kshupa.
+
+Kshupa then made it over to Manu the son of Surya. The deity of Sraddhas (viz., Manu), gave it unto his sons for the sake of true righteousness and wealth. Chastisement should be inflicted with discrimination, guided by righteousness and not by caprice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -898,6 +1068,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is intended for restraining the wicked.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यङ्गत्वं व शरीरस्य वधो नाल्पस्य कारणात्।  
@@ -929,6 +1104,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fines and forfeitures are intended for striking alarm, and not for filling the king's treasury. The maiming of one's body or the infliction of death should not proceed from trivial causes. The infliction of physical pain by diverse means, hurling from tops of mountains, and banishment also, should not proceed from similar causes. Surya's son Manu gave the rod of chastisement (to his sons) for the protection of the world. Chastisement, in the hands of successive holders, remains awake, protecting all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं ददौ सूर्यपुत्रस्तु मनुर्वै रक्षणार्थकम्।  
@@ -948,6 +1128,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the top of the scale, the divine Indra is awake (with the rod of chastisement); after him, Agni of blazing flames; after him, Varuna; after Varuna, Prajapati; after Prajapati, Righteousness whose essence consists of restraint, after Righteousness the son of Brahman, viz., the eternal Law; after Law, Energy is awake, employed in the act of protection; after Energy, the herbs (offered in sacrifices for supporting the gods and used as food and medicines); after the herbs, the mountains; after the mountains, all kinds of juices and their attributes; after these, the goddess Niriti; after Niriti, the planets and the luminous bodies in heaven; after these, the Vedas;
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1041,6 +1226,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+after the Vedas, the puissant form of Vishnu with equine head; after him, the almighty and eternal Grandsire, viz., Brahman; after the Grandsire, the divine and blessed Mahadeva; after Mahadeva, the Viswedevas; after them, the great Rishis; after the Rishis the divine Soma; after Soma, the deities who are all eternal; after the deities, know that the Brahmanas are awake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहान्महादेवो जागर्ति भगवान् शिवः।  
@@ -1063,6 +1253,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the Brahmanas, the Kshatriyas are righteously protecting all creatures. The eternal universe, consisting of mobile and immobile creatures, is kept awake by the Kshatriyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेभ्यश्च राजन्या लोकान् रक्षन्ति धर्मतः।  
@@ -1082,6 +1277,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Creatures are kept awake in this world, and Chastisement is awake among them. Possessed of splendour resembling that of the Grandsire himself, Chastisement keeps together and upholds everything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1103,6 +1303,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Time, O Bharata, is always awake, in the beginning, the middle, and the end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जागर्ति कालः पूर्वं च मध्ये चान्ते च भारत।  
@@ -1123,6 +1328,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The master of all the worlds, the lord of all creatures, the puissant and blessed Mahadeva, the god of gods, is always awake. He is called by these names also, viz., Kapardin, Sankara, Rudra, Bhava, Sthanu and the lord of Uma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदेवः शिवः सर्वो जागर्ति सततं प्रभुः॥  
@@ -1142,6 +1352,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus Chastisement also keeps awake in the beginning, the middle, and the end. A virtuous king should rule properly, guided by Chastisement.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1167,6 +1382,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'That person who listens to this teaching of Vasuhoma, and having listened to it conducts himself according to its tenure, is sure to obtain the fruition of all his wishes. I have now, O bull among men, told thee everything as to who Chastisement is, that restrainer of the universe which is governed by righteousness.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

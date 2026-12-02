@@ -33,6 +33,11 @@ title_full = "033 गरुडका अमृत लेकर लौटना, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जाम्बूनदमयो भूत्वा मरीचिनिकरोज्ज्वलः ।  
@@ -58,6 +63,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Santi said, 'And that bird, assuming a golden body bright as the rays of the Sun, entered with great force (the region where the Soma was), like a torrent entering the ocean. And he saw, placed near the Soma, a wheel of steel keen-edged, and sharp as the razor, revolving incessantly. And that fierce instrument, of the splendour of the blazing sun and of terrible form, had been devised by the gods for cutting in pieces all robbers of the Soma. Garuda, seeing a passage through it, stopped there for a moment. Diminishing his body, in an instant he passed through the spokes of that wheel. Within the line of the wheel, he beheld, stationed there for guarding the Soma two great snakes of the effulgence of blazing fire, with tongues bright as the lightning-flash, of great energy, with mouth emitting fire, with blazing eyes, containing poison, very terrible, always in anger, and of great activity. Their eyes were ceaselessly inflamed with rage and were also winkless. He who may be seen by even one of the two would instantly be reduced to ashes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सचक्रं क्षुरपर्यन्तमपश्यदमृतान्तिके ।  
@@ -72,6 +82,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 चक्रं यन्त्रं क्षुरपर्यन्तं समन्ततः कदम्बमुकुलवत क्षुरसहस्रयुतम् । चक्रवद्वेगेन बम्भ्रम्यमाणम्। यत्र प्रविष्टो मशकोऽपि सहस्रधा छिद्यते । परिभ्रमन्तमिति पुंस्त्वमार्षम् । अयस्मयं लोहमयम् ।'अयस्मयादीनि छन्दसि' इति भत्वमार्षम् ॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स चक्रं क्षुरपर्यन्तम् इत्यत्र क्षुरवत्क्रूरः पर्यन्तोऽन्तिमधारा यस्य तत् ।
 </details>
 </details>
 
@@ -160,6 +175,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The bird of fair feathers suddenly covered their eyes with dust.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदा संरब्धनयनौ सदा चानिमिषेक्षणौ।  
@@ -179,6 +199,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And unseen by them he attacked them from all sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +226,13 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Vinata, that ranger of the skies, attacking their bodies, mangled them into pieces. He then approached the Soma without loss of time. Then the mighty son of Vinata, taking up the Amrita from the place where it was kept, rose on his wings with great speed, breaking into pieces the machine that had surrounded it. And the bird soon came out, taking the Amrita but without drinking it himself. And he then wended on his way without the least fatigue, darkening the splendour of the Sun.
+
+"And the son of Vinata then met Vishnu on his way along the sky. And Narayana was gratified at that act of self-denial on the part of Garuda. And that deity, knowing no deterioration, said unto the ranger of the skies, 'O, I am inclined to grant thee a boon.' The ranger of the skies thereupon said, 'I shall stay above thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +328,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 उपरि ध्वजे इत्यर्थः ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स वव्रे तव तिष्ठेयम् इत्यत्र विष्णुरथध्वजोपरि स्थितस्य स्वस्य विष्णोरुपर्यवस्थानस्यापि सत्त्वात्तवोपरीत्युक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -305,6 +342,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he again spake unto Narayana these words, 'I shall be immortal and free from disease without (drinking) Amrita.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +367,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vishnu said unto the son of Vinata, 'Be it so.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +415,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 भवतेऽपि वरं दद्यां वृणोतु भगवानपि।  
 तं वव्रे वाहनं विष्णुर्नरुत्मन्तं महाबलम्॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ध्रियमाणस्यैव वरत्वात् त्वया मत्तो ध्रियमाणा सेवाऽपि वर एवेति भावेनोक्तं- भवतोऽपि वरं दद्मीति । अत एव भगवान् ऽवृणीताम्ऽ इत्युक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -380,6 +432,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Garuda, receiving those two boons, told Vishnu, 'I also shall grant thee a boon; therefore, let the possessor of the six attributes ask of me.' Vishnu then asked the mighty Garuda to become his carrier. And he made the bird sit on the flagstaff of his car, saying, 'Even thus thou shalt stay above me.' And the ranger of the skies, of great speed, saying unto Narayana, 'Be it so,' swiftly wended on his way, mocking the wind with his fleetness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +464,12 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 स्पर्धावानिवाचरतीति स्पर्धन् वायुं जेतुमिच्छन्नित्यर्थः॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ध्वजं च चक्रे भगवानुपरि स्थास्यसि इत्यत्र ध्वजं उपरि उपर्युपरि  
+ध्वजसमीप इत्यर्थः । अत एव द्वितीया । स्थास्यसीत्युक्त्वा तं तवोपरि तिष्ठेयमिति प्राक् गरुडेन स्वीकृतं वरं चक्रे अङ्गीचकार ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -419,6 +482,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And while that foremost of all rangers of the skies, that first of winged creatures, Garuda, was coursing through the air after wresting the Amrita, Indra hurled at him his thunderbolt. Then Garuda, the lord of birds, struck with thunderbolt, spake laughingly unto Indra engaged in the encounter, in sweet words, saying, 'I shall respect the Rishi (Dadhichi) of whose bone the Vajra hath been made.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +528,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall also respect the Vajra, and thee also of a thousand sacrifices. I cast this feather of mine whose end thou shalt not attain. Struck with thy thunder I have not felt the slightest pain.' And having said this, the king of birds cast a feather of his.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च वज्रनिपातेन रुजा मेऽस्तीह काचन।  
@@ -491,6 +564,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all creatures became exceedingly glad, beholding that excellent feather of Garuda so cast off.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदुत्सृष्टमभिप्रेक्ष्य तस्य पर्णमनुत्तमम् ।  
@@ -512,6 +590,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing that the feather was very beautiful, they said, 'Let this bird be called Suparna (having fair feathers). And Purandara of a thousand eyes, witnessing this wonderful incident, thought that bird to be some great being and addressed him thus.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरूपं पत्रमालक्ष्य सुपर्णोऽयं भवत्विति।  
@@ -528,6 +611,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 सुपर्णशब्दं निर्वक्ति सुरूपमिति ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+खगो महदिदं भूतम् इत्यत्र अयं खगः इदम् उत्तमत्वेन प्रसिद्धं यद्विष्णुवादिकं महद्भूतं तेष्वेकं इति मत्वेति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +630,13 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And Indra said, 'O best of birds, I desire to know the limit of thy great strength. I also desire eternal friendship with thee.'"
+
+So ends the thirty-third section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

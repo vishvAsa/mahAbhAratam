@@ -29,6 +29,11 @@ title_full = "109 सत्य-असत्यका विवेचन, धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'How, O Bharata, should a person act who desires to adhere to virtue? O bull of Bharata's race, possessed as thou art of learning, tell me this, questioned by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं धर्मे स्थातुमिच्छन् नरो वर्तेत भारत।  
@@ -53,6 +58,11 @@ _युधिष्ठिरने पूछा—_ भरतनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Truth and falsehood exist, covering all the worlds. Which of these two, O king, should a person adopt that is firm in virtue? What again is truth? What is falsehood? What, again, is eternal virtue?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +95,13 @@ _युधिष्ठिरने पूछा—_ भरतनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On what occasions should a person tell the truth, and on what occasions should he tell an untruth?'
+
+"Bhishma said, 'To tell the truth is consistent with righteousness. There is nothing higher than truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंस्वित् सत्यं किमनृतं किंस्विद् धर्म्यं सनातनम्।  
@@ -109,6 +126,11 @@ _युधिष्ठिरने पूछा—_ भरतनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall now, O Bharata, say unto thee that which is not generally known to men. There where falsehood would assume the aspect of truth, truth should not be said. There, again, where truth would assume the aspect of falsehood, even falsehood should be said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +172,11 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That ignorant person incurs sin who says truth which is dissociated from righteousness. That person is said to be conversant with duties who can distinguish truth from falsehood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तादृशो बध्यते बालो यत्र सत्यमनिष्ठितम्।  
@@ -181,6 +208,11 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even a person that is disrespectable, that is of uncleansed soul, and that is very cruel, may succeed in earning great merit as the hunter Valaka by slaying the blind beast (that threatened to destroy all creatures). How extraordinary it is that a person of foolish understanding, though desirous of acquiring merit (by austere penances) still committed a sinful act!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्यनार्योऽकृतप्रज्ञः पुरुषोऽप्यतिदारुणः ।  
@@ -207,6 +239,11 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+An owl again, on the banks of the Ganges, (by doing an unrighteous deed) obtained great merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +371,13 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The question thou hast asked me is a difficult one, since it is difficult to say what righteousness is. It is not easy to indicate it. No one in discoursing upon righteousness, can indicate it accurately. Righteousness was declared (by Brahman) for the advancement and growth of all creatures. Therefore, that which leads to advancement and growth is righteousness. Righteousness was declared for restraining creatures from injuring one another.
+
+Therefore, that is Righteousness which prevents injury to creatures. Righteousness (Dharma) is so called because it upholds all creatures. In fact, all creatures are upheld by righteousness. Therefore, that is righteousness which is capable of upholding all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (अहिंसा सत्यमक्रोधस्तपो दानं दमो मतिः।  
@@ -356,6 +400,11 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some say that righteousness consists in what has been inculcated in the Srutis. Others do not agree to this. I would not censure them that say so. Everything, again, has not been laid down in the Srutis. Sometimes men (robbers), desirous of obtaining the wealth of some one, make enquiries (for facilitating the act of plunder). One should never answer such enquiries. That is a settled duty. If by maintaining silence, one succeeds in escaping, one should remain silent. If, on the other hand, one's silence at a time when one must speak rouses suspicion, it would be better on such an occasion to say what is untrue than what is true.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +456,11 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is a settled conclusion. If one can escape from sinful men by even a (false) oath, one may take it without incurring sin. One should not, even if one be able, giveaway his wealth to sinful men. Wealth given to sinful men afflicts even the giver. If a creditor desires to make his debtor pay off the loan by rendering bodily service, the witnesses would all be liars, if, summoned by the creditor for establishing the truth of the contract, they did not say what should be said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +530,13 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When life is at risk, or on occasion of marriage, one may say an untruth.
+
+One that seeks for virtue, does not commit a sin by saying an untruth, if that untruth be said to save the wealth and prosperity of others or for the religious purposes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वशरीरोपरोधेन धनमादातुमिच्छतः ।  
@@ -539,6 +600,11 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having promised to pay, one becomes bound to fulfil his promise. Upon failure, let the self-appropriator be forcibly enslaved. If a person without fulfilling a righteous engagement acts with impropriety, he should certainly be afflicted with the rod of chastisement for having adopted such behaviour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परेषां सिद्धिमाकांक्षन् नीचः स्याद् धर्मभिक्षुकः ॥ २० ॥  
@@ -569,6 +635,11 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A deceitful person, falling away from all duties and abandoning those of his own order, always wishes to betake himself to the practices of Asuras for supporting life. Such a sinful wretch living by deceit should be slain by every means.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +673,11 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such sinful men think that there is nothing in this world higher than wealth. Such men should never be tolerated. No one should eat with them. They should be regarded to have fallen down in consequence of their sins. Indeed, fallen away from the condition of humanity and shut out from the grace of the gods, they are even like evil genii.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -702,6 +778,11 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without sacrifices and without penances as they are, forbear from their companionship. If their wealth be lost, they commit even suicide which is exceedingly pitiable. Among those sinful men there is no one to whom thou canst say, 'This is thy duty. Let thy heart turn to it.' Their settled convictions are that there is nothing in this world that is equal to wealth. The person that would slay such a creature would incur no sin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कश्चिदस्ति पापानां धर्म इत्येष निश्चयः।  
@@ -721,6 +802,11 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who kills him kills one that has been already killed by his own acts. If slain, it is the dead that is slain. He who vows to destroy those persons of lost senses should keep his vows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -753,6 +839,11 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such sinners are, like the crow and the vulture, dependent on deceit for their living. After the dissolution of their (human) bodies, they take rebirth as crows and vultures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा काकाश्च गृध्राश्च तथैवोपधिजीविनः।  
@@ -780,6 +871,11 @@ _भीष्मजीने कहा—_ भारत! सत्य बोल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should, in any matter, behave towards another as that other behaves in that matter. He who practises deceit should be resisted with deceit while one that is honest should be treated with honesty.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "039 सत्त्व आदि गुणोंका और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Brahmana said, 'The qualities are incapable of being declared as completely separate from one another. Passion and Goodness and Darkness are seen existing in a state of union.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव शक्या गुणा वक्तुं पृथक्त्वेनैव सर्वशः।  
@@ -54,6 +59,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are attached to one another. They depend on one another. They have one another for their refuge. They likewise follow one another. As long as goodness exists, so long does Passion exist.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यमथ रज्यन्ते ह्यन्योन्यं चार्थजीविनः।  
@@ -73,6 +83,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is no doubt in this. As long as Darkness and Goodness exist, so long does Passion exist. They make their journey together, in union, and moving collectively. They, verily, move in body, when they act with cause or without cause.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +139,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of all these which act with one another, however, much they may differ in their development, the manner in which their increase and diminution take place will now be declared. There where Darkness exists in an increased measure, in the lower creatures (for example), Passion exists in a smaller measure and Goodness in a measure that is still less.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्रेकव्यतिरिक्तानां तेषामन्योन्यवर्तिनाम् ।  
@@ -173,6 +193,13 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There where Passion exists in a copious measure, in creatures of middle course, Darkness exists in a smaller measure and Goodness in a measure that is still less. There where Goodness exists in a copious measure, in creatures of upward courses, Darkness should be known to exist in a small measure and Passion in a measure that is still less. Goodness is the spring that causes the modifications of the senses. It is the great enlightener. No duty has been laid down that is higher than Goodness. They who abide in Goodness proceed upwards.
+
+They who abide in Passion remain in the middle. They who abide in Darkness, being characterised by qualities that are low, sink downwards.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +286,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Darkness occurs in the Sudra; Passion in the Kshatriya; and Goodness, which is the highest, in the Brahmana. The three qualities exist even thus in the three orders.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमः शूद्रे रजः क्षत्रे ब्राह्मणे सत्त्वमुत्तमम्।  
@@ -278,6 +310,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even from a distance, the three qualities of darkness and Goodness and Passion, are seen to exist in a state of union and more collectively. They are never seen in a state of separation. Beholding the sun rising, men of evil deeds become inspired with fear. Travellers on their way become afflicted with heat, and suffer distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +366,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Sun is Goodness developed, men of evil deeds represent Darkness; the heat which travellers on their way feel is said to be a quality of Passion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यः सत्त्वमुद्रिक्तं कुचरास्तु तथा तमः।  
@@ -348,6 +390,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sun representing light is Goodness; the heat is the quality of Passion; the shading (or eclipse) of the sun on Parvana days should be known to represent Darkness. Even thus, the three qualities exist in all luminous bodies. They act by turns in diverse places in diverse ways. Among immobile objects, the quality of Darkness exists in a very large measure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +426,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The qualities appertaining to Passion are those properties of theirs which undergo constant changes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +482,13 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their oleaginous attributes appertain to Goodness. The Day should be understood as threefold. The Night has been ordained to be threefold. So also are fortnight, months, years, seasons, and conjunctions. The gifts that are wide are threefold.
+
+Threefold is sacrifice that flows. Threefold are the worlds; threefold the deities; threefold is knowledge; and threefold the path or end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहस्त्रिधा तु विज्ञेयं त्रिधा रात्रिर्विधीयते।  
@@ -450,6 +509,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The past, the Present. and the Future; Religion, Wealth. and Pleasure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिधा दानानि दीयन्ते त्रिधा यज्ञः प्रवर्तते।  
@@ -469,6 +533,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Prana, Apana, and Udana; these also are fraught with the three qualities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +565,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever object exists in this world, everything in it is fraught with the three qualities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्यायेण प्रवर्तन्ते तत्र तत्र तथा तथा।  
@@ -515,6 +589,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The three qualities act by turns in all things and in all circumstances. Verily, the three qualities always act in an unmanifest form. The creation of those three, viz., Goodness, Passion, and Darkness is eternal. The unmanifest, consisting of the three qualities, is said to be darkness, unperceived, holy, Constant. unborn, womb, eternal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +617,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nature, change or modification, destruction, Pradhana, production, and absorption, undeveloped, not small (i.e., vast), unshaking, immovable, fixed, existent, and non-existent. All these names should be known by those who meditate on matters connected with the soul. That person who accurately knows all the names of the unmanifest, and the qualities, as also the pure operations (of the qualities), is well conversant with the truth about all distinctions and freed from the body, becomes liberated from all the qualities and enjoys absolute happiness.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

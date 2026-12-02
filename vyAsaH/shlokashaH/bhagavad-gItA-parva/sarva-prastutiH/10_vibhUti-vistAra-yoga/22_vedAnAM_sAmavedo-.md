@@ -42,6 +42,11 @@ title = "22 वेदानां सामवेदोऽस्मि"
 
 10.22 Of the Vedas, namely, Of Rk, Yajus, Saman, Atharva, I am that Samaveda which is the paramount one. Of the gods, I am Indra. Of eleven sense-organs, I am the sense-organ called Manas which is most paramount. Of living beings, namely, of those with consciousness, I am that consciousness. Here too the genitive is not used for specifying.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of the Vedas, I am Sāma-veda, of the Devas, I am Vāsava (Indra); of the senses, I am manas; of the beings, I am intelligence.'
+</details>
 </details>
 
 </div>
@@ -100,11 +105,28 @@ aggregate of body and organs; bhtanam, in creatures.
 बुद्धेर्वृत्तिश्चेतनाहमस्मि।
 </details>
 
+
 <details><summary>रामरायः - २२</summary>
 
 वेदानामिति। यद्यपि मन इन्द्रियं नेति वेदान्तिनः, तथापि तदेकदेशिभिर्मनस इन्द्रियत्वस्याभ्युपगतत्वाद् एकादश इन्द्रियाणीत्युक्तम्। मनस इन्द्रियत्वे च प्रमाणमिदमेव गीतावचनं भाष्यवचनं च। न्यायादिमतान्तरदृष्ट्या मनस इन्द्रियत्वमत्रोक्तमिति मनसोऽनिन्द्रियत्ववादिनः आहुः। मनःपूर्वकत्वाच्चक्षुरादिव्यापारस्य मनस उत्कृष्टत्वमिन्द्रियाणाम्। भूतानां सर्वप्राणिसम्बन्धि- परिणामानां मध्ये चेतना बुद्धेः स्पष्टा वृत्तिः अहमस्मि। भूतानां कार्यकरणानां देहादीनां मध्ये चेतना स्पष्टवृत्तिमती बुद्धिरहमस्मीति च वक्तुं शक्यम् , ‘प्रेक्षोपलब्धिश्चित् संवित् प्रतिपज्ज्ञप्तिचेतनाः’ इति बुद्धिपर्यायत्वाच्चेतनाशब्दस्य। अत एव ‘बुद्धिश्चेतना’ इति भाष्ये पाठान्तरम्। उपलब्धिचित्संविदादिशब्दानामपि ज्ञानमात्रे प्रसिद्धप्रयोगसत्त्वात् तत्साहचर्येण चेतनाशब्दस्यापि तत्रैव प्रयोग उचितः। अमरस्तु लक्षणया बुद्धेः ज्ञानवत्त्वाच्चेतनादिशब्दानां बुद्धिपर्यायत्वमूचे। तथा च चेतनाशब्दस्य स्पष्टबुद्धिवृत्तिरेवाभिधया सिद्धोऽर्थ इति श्रीशङ्कराचार्यहृदयम्। 
 
 संघात इति। तन्मध्ये इत्यर्थः। व्यक्तेति। जाग्रदादाविति भावः। सुषुप्तौ तु अस्पष्टबुद्धिवृत्तिरस्ति, तामेवाविद्यावृत्तिमाहुः। तस्यास्तु ज्ञानत्वेन व्यवहाराभावादुक्तं व्यक्तत्वविशेषणम्। ‘भूतानां चेतनावतां सम्बन्धिनी चेतनाऽहमस्मी’ति रामानुजभाष्यं प्रकरण- विरोधादुपेक्ष्यम्। निर्धारणे षष्ठी हि प्रकृता॥२२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of the Vedas I am the Sâma-Veda, I am Vâsava of the Gods, and of the senses I am the mind, I am the intelligence in living beings.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+वेदानामिति । भवन्तीति भूतानि शरीराणि जीवाधिष्ठितानि तेषां मध्ये चेतना बुद्ध्यादिस्थूलान्तं सर्वं चेतयतीति चेतना साभासा बुद्धिवृत्तिः साह्रमस्मीत्यर्थः । शिष्टं स्पष्टम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+वेदानामिति । वैदिकैर्मन्त्रब्राह्मणरूपेण वेदनीयानामृगादीनां वेदानां सामवेदो मद्विभूतिरित्याह—सामवेदो ऽस्मीति । ‘सामवेदो ब्राह्मणानां प्रसूतिः’ ‘सामानि यो वेद स वेद सर्वम्’ इत्यादिश्रुतेः । रुद्रादित्यरूपेण दीप्यमानानामिन्द्रो ऽस्मीत्याह—वासव इति । ‘इन्द्रो वै देवानामधिपतिर्बभूव’ इति श्रुतेः । विषयोपलब्धिद्वाराणामेकादशानामिन्द्रियाणां मनो मद्विभूतिरिति निगमयति—मनश्चास्मीति । मनोऽधीनत्वादिन्द्रियप्रवृत्तेः । स्वाविद्यातो भवन्तीति भूतानि तेषां प्रत्यग्भासमाना बुद्धिर्मद्विभूतिरिति व्यनक्ति—चेतनेति । मनआदिसर्वेन्द्रियाणां चेतयति प्रकाशयतीति चेतना बुद्धिरहमस्मि । भूतानां चेतनेत्यादिषु संबन्धषष्ठी ।  
+शंकरवित्तेशपावकमेरवो मद्विभूतित्वेनोपास्या इत्याह—
 </details>
 </details>
 
@@ -122,6 +144,11 @@ aggregate of body and organs; bhtanam, in creatures.
 
 ॥10.22॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of the Vedas I am the Sama Veda; of the gods I am Vâsava (Indra); and of the senses I am the Mind (Manas); of living beings I am the Consciousness.;
+</details>
 </details>
 
 </div>
@@ -131,12 +158,37 @@ aggregate of body and organs; bhtanam, in creatures.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.22 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+वेदानां सामवेदोऽहं देवानामस्मि वासवः ।  
+इन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना ॥ २२ ॥
+
+वेदानां त्रयाणां चतुर्णां वा प्रसिद्धानां मध्ये  
+सामवेदोहम् । तस्य भगवतैव प्रधान्यमाविष्कृतम्, येन प्रणष्टेषु  
+वेदेषु
+
+प्. २३२) वाजिवदनपुरुषोद्गीथमुच्चार्य स एव पूर्वं  
+प्रत्याहृतोऽतस्तस्य मद्विभूत्यंशत्वम् । देवानां  
+त्रयस्त्रिंशद्गणभेदेन पुराणपठितानां वासवः इन्द्रोऽहम्, तस्य  
+तदीश्वरत्वात् मद्विभूत्यंशत्वम् । इन्द्रियाणाम् एकादशानां  
+मनः अहं, तस्य प्रवृत्तिनिवृत्तिहेतुत्वात् प्राधान्ये सति  
+मद्विभूत्यंशत्वम् । द्विविधानि भूतानि चराणि स्थावराणि च ।  
+तेषामुभयेषामपि चेतना प्रधानम्, यतश्चेतनोपलक्षितत्वेन  
+चराणां स्थितिः प्रसिद्धैव । चेतनानिबन्धना च स्थावराणामपि  
+व्यवस्था तदनुगृहीतानां तेषां संकल्प्यत्वात् । अतः  
+सर्वभूतप्राधान्यव्यवस्थिता चेतना अभिन्नापि क्षेत्रज्ञशक्तिरहम् ।  
+तस्या मुख्यतया मद्विभूत्यंशत्वम् । केचित् तु चेतनां  
+बुद्धिमाचक्षते । तस्याश्च कार्यकारणभेदेन प्रसृतानां  
+जडानामेव भूतानां मध्ये प्राधान्यमाहुः । सा हि तानि सर्वाणि  
+पुरुषसन्निधिसमुद्भूतचेतनभावात् चेतयते इति ॥ २२ ॥
 </details>
 </details>
 
@@ -213,6 +265,16 @@ among the senses I am the mind; and I am intelligence among living beings.
 अस्मि (I) am; चेतना intelligence.Commentary Vasava is Indra.Gods Such as Rudras; Adityas.Indriyas The five JnanaIndriyas or organs of knowledge;
 viz.; ear; skin; eye; tongue and nose and the five KarmaIndriyas or organs of action; viz.; speech; hands; feet; genitals and anus. The mind is regarded as the eleventh sense. As the senses cannot function without the help of the mind; the mind is regarded as the chief among the senses.Chetana Intelligence is that state of intellect which is manifest in the aggregate of the body and the senses.That which illumines all;
 from the intellect down to the grossest object; is called Chetana.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of the Vedas I am the Sāma Veda, of the gods I am Indra, of the senses I am the mind, and in beings I am consciousness.
+</details>
+
+<details><summary>Telang</summary>
+
+Among the Vedas, I am the Sâma-veda. I am Indra among the gods. And I am mind among the senses. I am consciousness in (living) beings.
 </details>
 </details>
 

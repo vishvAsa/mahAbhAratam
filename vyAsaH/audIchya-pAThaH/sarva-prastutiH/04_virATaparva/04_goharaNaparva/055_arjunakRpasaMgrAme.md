@@ -29,6 +29,11 @@ title_full = "055 अर्जुनद्वारा कौरवसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After the son of Radha had fled from the field, other warriors headed by Duryodhana, one after another, fell upon the son of Pandu with their respective divisions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपयाते तु राधेये दुर्योधनपुरोगमाः।  
@@ -61,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And like the shore withstanding the fury of the surging sea, that warrior withstood the rage of that countless host rushing towards him, arrayed in order of battle and showering clouds of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुधा तस्य सैन्यस्य व्यूढस्यापततः शरैः।  
@@ -82,6 +92,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that foremost of car-warriors, Kunti's son Vibhatsu of white steeds, rushed towards the foe, discharging celestial weapons all the while.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Partha soon covered all the points of the horizon with countless arrows shot from the Gandiva, like the sun covering the whole earth with his rays.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्ययोगाच्च पार्थस्य हयानामुत्तरस्य च।  
@@ -170,6 +190,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And amongst those that fought on cars and horses and elephants, and amongst the mail-clad foot-soldiers, there was none that had on his body a space of even two finger's breadth unwounded with sharp arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालाग्निमिव बीभत्सुं निर्दहन्तमिव प्रजाः।  
@@ -189,6 +214,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And for his dexterity in applying celestial weapons, and for the training of the steeds and the skill of Uttara, and for the coursing of his weapons, and his prowess and light-handedness, people began to regard Arjuna as the fire that blazeth forth during the time of the universal dissolution for consuming all created things. And none amongst the foe could cast his eyes on Arjuna who shone like a blazing fire of great effulgence.
+
+And mangled by the arrows of Arjuna, the hostile ranks looked like newly-risen clouds on the breast of a hill reflecting the solar rays, or like groves of Asoka trees resplendent with clusters of flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +246,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, afflicted by the arrows of Partha, the soldiers looked like these, or like a beautiful garland whose flowers gradually wither and drop away: And the all-pervading wind bore on its wings in the sky the torn flags and umbrellas of the hostile host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +308,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And affrighted at the havoc amongst their own ranks, the steeds fled in all directions, freed from their yokes by means of Partha's arrows and dragging after them broken portions of cars and elephants, struck on their ears and ribs and tusks and nether lips and other delicate parts of the body, began to drop down on the battle-field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वबलत्रासनात्त्रस्ताः परिपेतुर्दिशो दश ।  
@@ -327,6 +369,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the earth, bestrewn in a short time with the corpses of elephants belonging to the Kauravas, looked like the sky overcast with masses of black clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौरवाग्रगजानां तु शरीरैर्गतचेतसाम् ।  
@@ -352,6 +399,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as that fire of blazing flames at the end of the yuga consumeth all perishable things of the world, both mobile and immobile, so did Partha, O king, consumeth all foes in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +433,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And by the energy of his weapons and the twang of his bow, and the preter-natural yells of the creatures stationed on his flagstaff, and the terrible roar of the monkey, and by the blast of his conch, that mighty grinder of foes, Vibhatsu, struck terror into the hearts of all the troops of Duryodhana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +501,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the strength of every hostile warrior seemed, as it were, to be levelled to the dust at the very sight of Arjuna. And unwilling to commit the daring act of sin of slaying them that were defenceless, Arjuna suddenly fell back and attacked the army from behind by means of clouds of keen-edged arrows proceeding towards their aims like hawks let off by fowlers. And he soon covered the entire welkin with clusters of blood-drinking arrows. And as the (infinite) rays of the powerful sun, entering a small vessel, are contracted within it for want of space, so the countless shafts of Arjuna could not find space for their expansion even within the vast welkin. Foes were able to behold Arjuna's car, when near, only once, for immediately after, they were with their horses, sent to the other world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरव्रातैः सुतीक्ष्णाग्रैः समादिष्टैः खगैरिव।  
@@ -493,6 +555,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as his arrows unobstructed by the bodies of foes always passed through them, so his car, unimpeded by hostile ranks, always passed through the latter. And, indeed, he began to toss about and agitate the hostile troops with great violence like the thousand-headed Vasuki sporting in the great ocean.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +667,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as Kiritin incessantly shot his shafts, the noise of the bow-string, transcending every sound, was so loud that the like of it had never been heard before by created beings. And the elephants crowding the field, their bodies pierced with (blazing) arrows with small intervals between looked like black clouds coruscated with solar rays.
+
+And ranging in all directions and shooting (arrows) right and left, Arjuna's bow was always to be seen drawn to a perfect circle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संततास्तत्र मातङ्गा बाणैरल्पान्तरान्तरे ।  
@@ -650,6 +724,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the arrows of the wielder of the Gandiva never fell upon anything except the aim, even as the eye never dwelleth on anything that is not beautiful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतन्त्यरूपेषु यथा चक्षूंषि न कदाचन।  
@@ -669,6 +748,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as the track of a herd of elephants marching through the forest is made of itself, so was the track was made of itself for the car of Kiritin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +778,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And struck and mangled by Partha, the hostile warriors thought that,--Verily, Indra himself, desirous of Partha's victory, accompanied by all the immortals is slaying us!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +810,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they also regarded Vijaya, who was making a terrible slaughter around, to be none else than Death himself who having assumed the form of Arjuna, was slaying all creatures. And the troops of the Kurus, struck by Partha, were so mangled and shattered that the scene looked like the achievement of Partha himself and could be compared with nothing else save what was observable in Partha's combats. And he severed the heads of foes, even as reapers cut off the tops of deciduous herbs. And the Kurus all lost their energy owing to the terror begot of Arjuna. And tossed and mangled by the Arjuna-gale, the forest of Arjuna's foes reddened the earth with purple secretions. And the dust mixed with blood, uplifted by the wind, made the very rays of the sun redder still. And soon the sun-decked sky became so red that it looked very much like the evening.
+
+Indeed, the sun ceaseth to shed his rays as soon as he sets, but the son of Pandu ceased not to shoot his shafts. And that hero of inconceivable energy overwhelmed, by means of all celestial weapons, all the great bowmen of the enemy, although they were possessed of great prowess. And Arjuna then shot three and seventy arrows of sharp points at Drona, and ten at Dussaha and eight at Drona's son, and twelve at Dussasana, and three at Kripa, the son of Saradwat. And that slayer of foes pierced Bhishma, the son of Santanu, with arrows, and king Duryodhana with a hundred.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घ्नन्तमत्यर्थमहितान् विजयं तत्र मेनिरे।  
@@ -745,6 +841,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, lastly, he pierced Karna in the ear with a bearded shaft. And when that great bowmen Karna, skilled in all weapons, was thus pierced, and his horses and car and car-driver were all destroyed, the troops that supported him began to break. And beholding those soldiers break and give way the son of Virata desirous of knowing Partha's purpose, addressed him on the field of battle, and said, 'O Partha, standing on this beautiful car, with myself as charioteer, towards which division shall I go?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +872,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For, commanded by thee, I would soon take thee thither.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओषधीनां शिरांसीव द्विषच्छीर्षाणि सोऽन्वयात्।  
@@ -795,6 +901,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna replied, 'O Uttara, yonder auspicious warrior whom thou seest cased in coat of tiger-skin and stationed on his car furnished with a blue-flag and drawn by red steeds, is Kripa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +1001,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is to be seen the van of Kripa's division. Take me thither. I shall show that great bowman my swift-handedness in archery. And that warrior whose flag beareth the device of an elegant water-pot worked in gold, is the preceptor Drona--that foremost of all wielders of weapons. He is always an object of regard with me, as also with all bearers of arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु द्रोणं त्रिसप्तत्या क्षुरप्राणां समार्पयत्।  
@@ -949,6 +1065,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, circumambulate that great hero cheerfully.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रभग्नं बलं दृष्ट्वा पार्थमाजिस्थितं पुनः।  
@@ -1005,6 +1126,11 @@ _अर्जुन बोले—_ उत्तर! जिनके लाल-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let us bend our heads there, for that is the eternal virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्वजे कमण्डलुर्यस्य शातकौम्भमयः शुभः।  
@@ -1046,6 +1172,11 @@ _अर्जुन बोले—_ उत्तर! जिनके लाल-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If Drona strikes my body first, then I shall strike him, for then he will not be able to resent it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रैव वावरोहैनमेष धर्मः सनातनः।  
@@ -1076,6 +1207,11 @@ _अर्जुन बोले—_ उत्तर! जिनके लाल-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There, close to Drona, that warrior whose flag beareth the device of a bow, is the preceptor's son, the great car-warrior Aswatthaman, who is always an object of regard with me as also with every bearer of arms. Do thou, therefore, stop again and again, while thou comest by his car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्याविदूरे हि धनुर्ध्वजाग्रे यस्य दृश्यते।  
@@ -1099,6 +1235,11 @@ _अर्जुन बोले—_ उत्तर! जिनके लाल-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, that warrior who stayeth on his car, cased in golden mail and surrounded by a third part of the army consisting of the most efficient troops, and whose flag beareth the device of an elephant in a ground of gold, is the illustrious king Duryodhana, the son of Dhritarashtra. O hero, take before him this thy car that is capable of grinding hostile cars. This king is difficult of being vanquished in battle and is capable of grinding all foes. He is regarded as the first of all Drona's disciples in lightness of hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1147,6 +1288,11 @@ _अर्जुन बोले—_ उत्तर! जिनके लाल-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, in battle, show him my superior swiftness in archery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष द्रोणस्य शिष्याणां शीघ्रास्त्रे प्रथमो मतः।  
@@ -1166,6 +1312,11 @@ _अर्जुन बोले—_ उत्तर! जिनके लाल-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, that warrior whose flag beareth the device of a stout chord for binding elephants, is Karna, the son of Vikartana, already known to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1191,6 +1342,11 @@ _अर्जुन बोले—_ उत्तर! जिनके लाल-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When thou comest before that wicked son of Radha, be thou very careful, for he always challengeth me to an encounter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1219,6 +1375,11 @@ _अर्जुन बोले—_ उत्तर! जिनके लाल-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that warrior whose flag is blue and beareth the device of five stars with a sun (in the centre), and who endued with great energy stayeth on his car holding a huge bow in hand and wearing excellent fences, and over whose head is an umbrella of pure white, who standeth at the head of a multitudinous array of cars with various flags and banners like the sun in advance of masses of black clouds, and whose mail of gold looks bright as the sun or the moon, and who with his helmet of gold striketh terror into my heart, is Bhishma, the son of Santanu and the grandsire of us all. Entertained with regal splendour by Duryodhana, he is very partial and well-affected towards that prince.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1269,6 +1430,11 @@ _अर्जुन बोले—_ उत्तर! जिनके लाल-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let him be approached last of all, for he may, even now, be an obstacle to me. While fighting with me, do thou carefully guide the steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्चादेष प्रयातव्यो न मे विघ्नकरो भवेत्।  
@@ -1288,6 +1454,11 @@ _अर्जुन बोले—_ उत्तर! जिनके लाल-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by him, Virata's son, O king, guided Savyasachin's car with great alacrity towards the spot where Kripa stood anxious to fight.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

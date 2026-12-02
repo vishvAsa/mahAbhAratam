@@ -31,6 +31,11 @@ title_full = "003 विश्वामित्रको ब्राह्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'If, O prince, Brahmanahood be so difficult of attainment by the three classes (Kshatriyas, Vaisyas and Sudras), how then did the high souled Viswamitra, O king, though a Kshatriya (by birth), attain to the status of a Brahmana?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मण्यं यदि दुष्प्राप्यं त्रिभिर्वर्णैर्नराधिप।  
@@ -66,6 +71,11 @@ _युधिष्ठिरने पूछा—_ महाराज! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to know this, O sire. Therefore, do thou truly relate this matter to me. That powerful man, O sire, by virtue of his austerities, destroyed in a moment the hundred sons of the high-souled Vasishtha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन ह्यमितवीर्येण वसिष्ठस्य महात्मनः।  
@@ -85,6 +95,11 @@ _युधिष्ठिरने पूछा—_ महाराज! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While under the influence of anger, he created numerous evil spirits and Rakshasas of mighty vigour and resembling the great destroyer Kala himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +121,11 @@ _युधिष्ठिरने पूछा—_ महाराज! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great and learned race of Kusika, numbering hundreds of regenerate sages and belauded by the Brahmanas, was founded in this world of men by him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महान् कुशिकवंशश्च ब्रह्मर्षिशतसंकुलः ।  
@@ -125,6 +145,11 @@ _युधिष्ठिरने पूछा—_ महाराज! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sunasepha of austere penances, the son of Richika, having been sought to be slain as an animal in the great sacrifice of Amvarisha, obtained his deliverance through Viswamitra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +175,11 @@ _युधिष्ठिरने पूछा—_ महाराज! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Harishchandra, having pleased the gods at a sacrifice, became a son of the wise Viswamitra. For not having honoured their eldest brother Devarat, whom Viswamitra got as a son from the gods, the other fifty brothers of his were cursed, and all of them became Chandalas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +231,11 @@ _युधिष्ठिरने पूछा—_ महाराज! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Trisanku, the son of Ikshwaku, through the curse of Vasistha became a Chandala, and when abandoned by his friends, and remaining suspended with his head downwards in the lower regions, was translated to heaven at the pleasure of Viswamitra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिशङ्‌कुर्बन्धुभिर्मुक्त ऐक्ष्वाकः प्रीतिपूर्वकम् ।  
@@ -225,6 +260,11 @@ _युधिष्ठिरने पूछा—_ महाराज! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Viswamitra had a large river, by name Kausika, that was frequented by celestial Rishis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +312,11 @@ _युधिष्ठिरने पूछा—_ महाराज! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This sacred and auspicious stream was frequented by the gods and regenerate Rishis. For disturbing his devotions, the famous celestial nymph Rambha of fine bracelets, was cursed and metamorphosed into a rock. Through fear of Viswamitra the glorious Vasishtha, in olden times, binding himself with creepers, threw himself down into a river and again rose released from his bonds. In consequence of this, that large and sacred river become thenceforth celebrated by the name of Vipasa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +375,11 @@ _युधिष्ठिरने पूछा—_ महाराज! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He prayed to the glorious and puissant Indra who was pleased with him and absolved him from a curse. Remaining on the northern side of the firmament, he sheds his lustre from a position in the midst of the seven regenerate Rishis, and Dhruva the son of Uttanpada. These are his achievements as well as many others. O descendant of Kuru, as they were performed by a Kshatriya, my curiosity has been roused in this matter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्रुवस्यौत्तानपादस्य ब्रह्मर्षीणां तथैव च।  
@@ -365,6 +415,11 @@ _युधिष्ठिरने पूछा—_ महाराज! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O foremost one of Bharata's race, do thou relate this matter to me truly. How without casting off his corporeal frame and taking another tenement of flesh could he become a Brahmana?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमेतदिति तत्त्वेन प्रब्रूहि भरतर्षभ।  
@@ -390,6 +445,21 @@ _युधिष्ठिरने पूछा—_ महाराज! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, O sire, truly relate this matter to me as thou hast related to me the story of Matanga. Matanga was born as a Chandala, and could not attain to Brahmanahood,(with all his austerities) but how could this man attain to the status of a Brahmana?" [^g13_13_3_1_n1] [^g13_13_3_1_n2] [^g13_13_3_1_n3] [^g13_13_3_1_n4] [^g13_13_3_1_n5]
+
+[^g13_13_3_1_n1]: Literally, the releaser from bonds.
+
+[^g13_13_3_1_n2]: Refers to the curse pronounced on Viswamitra by the son of Vasishtha, when the former acted as the priest of Trisanku. The curse was that Viswamitra would partake of canine flesh by officiating as the priest of one who himself was the partaker of such flesh. It is said that at a time of great scarcity, Viswamitra was obliged to resort to dog's flesh for food, and that as he was about to cook it, Indra pounced upon it and took it away.
+
+[^g13_13_3_1_n3]: The constellation of the Great Bear.
+
+[^g13_13_3_1_n4]: The Pole Star.
+
+[^g13_13_3_1_n5]: Matanga was begotten upon a Brahmana woman by a Sudra father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

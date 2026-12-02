@@ -112,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it so happened that while that forest was burning, Takshaka, the chief of the Nagas, was not there, having gone at that time to the field of Kurukshetra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तक्षकस्तु न तत्रासीन्नागराजो महाबलः।  
@@ -132,6 +137,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But Aswasena, the mighty son of Takshaka, was there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वसेनोऽभवत् तत्र तक्षकस्य सुतो बली।  
@@ -151,6 +161,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He made great efforts to escape from that fire; but confined by Arjuna's shafts he succeeded not in finding a way. It was then that his mother, the daughter of a snake, determined to save him by swallowing him first. His mother first swallowed his head and then was swallowing his tail. And desirous of saving her son, the sea-snake rose (up from the earth) while still employed in swallowing her son's tail. But Arjuna as soon as he beheld her escaping, severed her head from her body by means of a sharp and keen-edged arrow. Indra saw all this, and desiring to save his friend's son, the wielder of the thunderbolt, by raising a violent wind, deprived Arjuna of consciousness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +238,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+During those few moments, Aswasena succeeded in effecting his escape.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं मुमोचयिषुर्वज्री वातवर्षेण पाण्डवम्।  
@@ -242,6 +262,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that manifestation of the power of illusion, and deceived by that snake, Arjuna was much enraged.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +288,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He forthwith cut every animal seeking to escape by the skies, into two, three, or more pieces. And Vibhatsu in anger, and Agni, and Vasudeva also, cursed the snake that had escaped so deceitfully, saying, 'Never shalt thou be famous!' And Jishnu remembering the deception practised upon him, became angry, and covering the firmament with a cloud of arrows, sought to fight with him of a thousand eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शशाप तं च संक्रुद्धो बीभत्सुर्जिह्मगामिनम्।  
@@ -277,6 +307,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अप्रतिष्ठो निराश्रय असन्ततिर्वा ॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पावको वासुदेवश्च इत्यत्र हे पार्थ तव सहायभूतः पावकः, वासुदेवः, चशब्देन भवांश्च इह लोके अप्रतिष्ठः प्रतिष्ठारहितः प्रकर्षेण स्थितिरहितः भवति भवत्विति प्रत्येकं सम्बन्धः ।
 </details>
 </details>
 
@@ -308,6 +343,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The chief of the celestials also, seeing Arjuna in anger, sought to fight with him, and hurled his own fierce weapons, covering the wide expanse of the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवराजोऽपि तं दृष्ट्वा संरब्धं समरेऽर्जुनम्।  
@@ -317,6 +357,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 देवराजने भी अर्जुनको युद्धमें कुपित देख सम्पूर्ण आकाशको आच्छादित करते हुए अपने दुस्सह अस्त्र (ऐन्द्रास्त्र)-को प्रकट किया॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शिबिकां च धनेश्वर इत्यत्र शिबिकामारुह्य गतः । चशब्देन मुद्गराख्यमायुधं च समुच्चिनोति ।
 </details>
 </details>
 
@@ -328,6 +373,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the winds, making a loud roar and agitating all the oceans, brought together masses of clouds in the sky, charged with torrents of rain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वायुर्महाघोषः क्षोभयन् सर्वसागरान्।  
@@ -337,6 +387,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर तो बड़ी भारी आवाजके साथ प्रचण्ड वायु चलने लगी। उसने समस्त समुद्रोंको क्षुब्ध करते हुए आकाशमें स्थित हो मूसलाधार पानी बरसानेवाले मेघोंको उत्पन्न किया॥१४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दानवानां च सर्वश इत्यत्र देवानां दानवानां च मध्ये ।
 </details>
 </details>
 
@@ -349,6 +404,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those masses of clouds began to vomit thunder and terrible flashes of lightning charged with the thunderclap. Then Arjuna possessing a knowledge of means, hurled the excellent weapon called Vayavya with proper mantras to dispel those clouds. With that weapon the energy and force of Indra's thunderbolt and of those clouds were destroyed. And the torrents of rain with which those clouds were charged were all dried up, and the lightning that played amongst them was also destroyed. Within a moment the sky was cleared of dust and darkness, and a delicious, cool breeze began to blow and the disc of the sun resumed its normal state.
+
+Then the eater of clarified butter (Agni), glad because none could baffle him, assumed various forms, and sprinkled over with the fat exuded by the bodies of creatures, blazed forth with all his flames, filling the universe with his roar. Then numerous birds of the Garuda tribe bearing excellent feathers, beholding that the forest was protected by Krishna and Arjuna, descended filled with pride, from the upper skies, desirous of striking those heroes with their thunderlike wings, beaks and claws. Innumerable Nagas also, with faces emitting fire descending from high, approached Arjuna, vomiting the most virulent poison all the while. Beholding them approach, Arjuna cut them into pieces by means of arrows steeped in the fire of his own wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +456,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those birds and snakes, deprived of life, fell into the burning element below.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखशीतानिलवहं प्रकृतिस्थार्कमण्डलम् ।  
@@ -410,6 +477,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 निष्प्रतीकारं बलवदाश्रयात् भावि ग्लानिहीनं हृष्टं हर्षो यस्य सः ॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एकायनगताः एकमार्गेण गताः पुञ्जीभूय गताः उत्पतन्ति ऊर्ध्वं यान्ति ।
+
+दीप्तस्य वसुरेतस इत्यत्र २ऽहिरण्यरेता हुतभुग्दहनः पावकोऽनलऽ इत्यभिधानात् वसुरेतसः हिरण्यरेतसः ।
 </details>
 </details>
 
@@ -430,6 +504,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! उस खाण्डववनको श्रीकृष्ण और अर्जुनसे सुरक्षित देख अहंकारसे युक्त सुन्दर पंख आदि अंगोंवाले पक्षी आकाशमें उड़ने लगे॥२०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+३शार्ङ्गकान् शार्ङ्गकनामपक्षिणः ।
 </details>
 </details>
 
@@ -503,6 +582,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there came also, desirous of battle, innumerable Asuras with Gandharvas and Yakshas and Rakshasas and Nagas sending forth terrific yells.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽसुराः सगन्धर्वा यक्षराक्षसपन्नगाः ।  
@@ -522,6 +606,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Armed with machines vomiting from their throats (mouths?) iron balls and bullets, and catapults for propelling huge stones, and rockets, they approached to strike Krishna and Partha, their energy and strength increased by wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +643,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But though they rained a perfect shower of weapons, Vibhatsu, addressing them reproachfully, struck off their heads with his own sharp arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामतिव्याहरतां शस्त्रवर्षं प्रमुञ्चताम् ।  
@@ -578,6 +672,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That slayer of foes, Krishna, also, endued with great energy, made a great slaughter of the Daitya and the Danava with his discus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -656,6 +755,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many Asuras of immeasurable might, pierced with Krishna's arrows and smitten with the force of his discus, became motionless like waifs and strays stranded on the bank by the violence of the waves. Then Sakra the lord of the celestials, riding on his white elephant, rushed at those heroes, and taking up his thunderbolt which could never go in vain, hurled it with great force. And the slayer of Asuras said unto the gods, 'These two are slain.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेगेनाशनिमादाय वज्रमस्त्रं च सोऽसृजत्।  
@@ -676,6 +780,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the fierce thunderbolt about to be hurled by their chief, the celestials all took up their respective weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समुद्यतां दृष्ट्‌वा देवेन्द्रेण महाशनिम्।  
@@ -695,6 +804,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yama, O king, took up the death-dealing mace, and Kuvera his spiked club, and Varuna his noose and beautiful missile.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +835,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Skanda (Kartikeya) took up his long lance and stood motionless like the mountain of Meru. The Aswins stood there with resplendent plants in their hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्कन्दः शक्तिं समादाय तस्थौ मेरुरिवाचलः।  
@@ -740,6 +859,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhatri stood, bow in hand, and Jaya with a thick club. Tvashtri of great strength took up in wrath, a huge mountain and Surya stood with a bright dart, and Mrityu with a battle-axe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -792,6 +916,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Aryaman stalked about with a terrible bludgeon furnished with sharp spikes, and Mitra stood there with a discus sharp as a razor. And, O monarch, Pusha and Bhaga and Savitri, in wrath, rushed at Krishna and Partha with bows and scimitars in hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रश्च क्षुरपर्यन्तं चक्रमादाय तस्थिवान्।  
@@ -820,6 +949,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Rudras and the Vasus, the mighty Maruts and the Viswedevas and the Sadhyas, all resplendent with their own energy,--these and many other celestials, armed with various weapons rushed against those exalted of men, Krishna and Partha, for smiting them down. Then were seen in that great conflict wonderful portents all around robbing every creature of his sense, and resembling those that appeared at the time of the universal dissolution.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -852,6 +986,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Arjuna and Krishna, fearless and invincible in battle, beholding Sakra and the other celestials prepared for fight, calmly waited, bows in hands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,6 +1053,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Skilled in battle, those heroes in wrath assailed the advancing host of celestials with their own thunderlike arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असकृद् भग्नसंकल्पाः सुराश्च बहुशः कृताः ॥ ४२ ॥  
@@ -940,6 +1084,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The celestials repeatedly routed by Krishna and Arjuna, at last left the field of battle for fear and sought the protection of Indra. The Munis who were witnessing the battle from the skies, beholding the celestials defeated by Madhava and Arjuna, were filled with wonder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा निवारितान् देवान् माधवेनार्जुनेन च ॥ ४३ ॥  
@@ -965,6 +1114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sakra also repeatedly witnessing their prowess in battle, became exceedingly gratified, and once more rushed to the assault.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1019,6 +1173,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The chastiser of Paka then caused a heavy shower of stones, desiring to ascertain the prowess of Arjuna who was able to draw the bow even with his left hand. Arjuna, in great wrath, dispelled with his arrows that thick shower. Then he of a hundred sacrifices beholding that shower baffled, once more caused a thicker shower of stones.
+
+But the son of the chastiser of Paka (viz., Arjuna) gratified his father by baffling that shower also with his swift arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छरैरर्जुनो वर्षं प्रतिजघ्नेऽत्यमर्षितः ॥ ४६ ॥  
@@ -1068,6 +1229,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Sakra, desirous of smiting down the son of Pandu, tore up with his hands a large peak from Mandara, with tall trees on it, and hurled it against him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्पाट्य पाणिभ्यां मन्दराच्छिखरं महत्।  
@@ -1087,6 +1253,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Arjuna divided that mountain-peak into a thousand pieces by his swift-going and fire-mouthed arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1108,6 +1279,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fragments of that mountain, in falling through the skies, looked as if the sun and the moon and the planets, displaced from their positions fell down on earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गिरेर्विशीर्यमाणस्य तस्य रूपं तदा बभौ।  
@@ -1123,6 +1299,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 गिरेः गिरिशृङ्गस्य ॥५१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गिरेर्विकीर्यमाणस्य इत्यत्र विकीर्यमाणस्य शरैराकीर्यमाणस्य,  
+अत एव (प्र) प्राविशीर्यतः बहुधा शीर्यमाणशृङ्गस्य रूपं, सार्कचन्द्रग्रहस्य अर्कचन्द्रादिग्रहसहितस्य नभसः रूपमिव बभौ । विशीर्णशृङ्गाणां ग्रहाणां चोपमा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1132,6 +1314,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That huge peak fell down upon that forest and by its fall killed numerous living creatures that dwelt in Khandava.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

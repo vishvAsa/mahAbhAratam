@@ -40,6 +40,11 @@ title_full = "098 शान्तनु और गंगाका कुछ श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा वचो राज्ञः सस्मितं मृदु वल्गु च।  
@@ -73,6 +78,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 राज्ञः शान्तनोः ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इक्ष्वाकूणामन्यतम इत्यत्र रघूणामितिवत् कुरूणामितिवच्च इक्ष्वाकुवंशजातानामपि इक्ष्वाकुत्वम् ।
+
+अमीमांस्या कर्मयोनिः इत्यत्र कर्मयोनिः कर्मणो योनिः कारणं अमीमांस्या, आगमः कुतस्त्वमागता कस्य पुत्रीत्याद्यागमनप्रकारश्च अमीमांस्य इति स्वपितृवचः स्मरन् पुत्रकिल्बिषं पुत्रवधरूपपापं नापृच्छदिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -82,6 +94,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'The maiden then, hearing those soft and sweet words of the smiling monarch, and remembering her promise to the Vasus, addressed the king in reply. Of faultless features, the damsel sending a thrill of pleasure into the heart by every word she uttered, said, 'O king, I shall become thy wife and obey thy commands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +146,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O monarch, thou must not interfere with me in anything I do, be it agreeable or disagreeable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति सा यदा तूक्ता तदा भरतसत्तम।  
@@ -168,6 +190,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nor shall thou ever address me unkindly. As long as thou shalt behave kindly I promise to live with thee. But I shall certainly leave thee the moment thou interferest with me or speakest to me an unkind word.' The king answered, 'Be it so.' And thereupon the damsel obtaining that excellent monarch, that foremost one of the Bharata race for her husband, became highly pleased. And king Santanu also, obtaining her for his wife, enjoyed to the full the pleasure of her company. And adhering to his promise, he refrained from asking her anything. And the lord of earth, Santanu, became exceedingly gratified with her conduct, beauty, magnanimity, and attention to his comforts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +237,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the goddess Ganga also, of three courses (celestial, terrestrial, and subterranean) assuming a human form of superior complexion and endued with celestial beauty, lived happily as the wife of Santanu, having as the fruit of her virtuous acts, obtained for her husband, that tiger among kings equal unto Indra himself in splendour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +309,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she gratified the king by her attractiveness and affection, by her wiles and love, by her music and dance, and became herself gratified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा रतिसक्तत्वादुत्तमस्त्रीगुणैर्हृतः ।  
@@ -296,6 +333,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the monarch was so enraptured with his beautiful wife that months, seasons, and years rolled on without his being conscious of them. And the king, while thus enjoying himself with his wife, had eight children born unto him who in beauty were like the very celestials themselves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +363,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O Bharata, those children, one after another, as soon as they were born, were thrown into the river by Ganga who said, 'This is for thy good.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +419,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the children sank to rise no more. The king, however, could not be pleased with such conduct. But he spoke not a word about it lest his wife should leave him. But when the eighth child was born, and when his wife as before was about to throw it smilingly into the river, the king with a sorrowful countenance and desirous of saving it from destruction, addressed her and said, 'Kill it not!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +481,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who art thou and whose? Why dost thou kill thy own children?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रकाम न ते हन्मि पुत्रं पुत्रवतां वर।  
@@ -446,6 +503,13 @@ _स्त्री बोली—_ पुत्रकी इच्छा र�
 पुत्रकाम न ते हन्मि पुत्रं पुत्रवतां वर।  
 जीर्णस्तु मम वासोऽयं यथा स समयः कृतः॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जीर्णस्तु मम वासोऽयम् इत्यत्र वासः भवद्गृहे आवासः ।
+
+शप्ता वै स्मो महानदि । अस्वयङ्कृतया बुद्ध्या वसिष्ठेन महात्मना इत्यत्र महात्मना वसिष्ठेन अस्वयङ्कृतया केवलं स्वेनैव कृता न भवतीति अस्वयङ्कृता तया हृदिस्थब्रह्मावेशबलेन कृतयेत्यर्थः । शप्ताः स्म इति योजना । अत एव ऽताञ्छशाप, वसिष्ठसंस्थः कमलोद्भवः प्रभुःऽ इत्याहुः । ॥ इति एकचत्वारिंशोऽध्यायः ॥ ॥ अथ द्विचत्वारिंशोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,6 +519,11 @@ _स्त्री बोली—_ पुत्रकी इच्छा र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Murderess of thy sons, the load of thy sins is great!'" His wife, thus addressed, replied, 'O thou desirous of offspring, thou hast already become the first of those that have children. I shall not destroy this child of thine. But according to our agreement, the period of my stay with thee is at an end. I am Ganga, the daughter of Jahnu. I am ever worshipped by the great sages; I have lived with thee so long for accomplishing the purposes of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +545,11 @@ _स्त्री बोली—_ पुत्रकी इच्छा र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The eight illustrious Vasus endued with great energy had, from Vasishtha's curse, to assume human forms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमेऽष्टौ वसवो देवा महाभागा महौजसः।  
@@ -485,6 +559,12 @@ _स्त्री बोली—_ पुत्रकी इच्छा र�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ये तुम्हारे आठ पुत्र महातेजस्वी महाभाग वसु देवता हैं। वसिष्ठजीके शाप-दोषसे ये मनुष्य-योनिमें आये थे॥१९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आपवस्याभिशापेन इत्यत्र अप्सु भवः आपवः तस्य । यमुनाजलसम्भूतत्वात् आपव इति वसिष्ठस्य नाम । २ऽअद्भ्यः सम्भूतो  
+हिरण्यगर्भःऽ इति वचनात् आपवो ब्रह्मा च । उभयोः सङ्ग्रहायापवपदम् । अन्यथा वसिष्ठस्येत्यवक्ष्यत् । अत एव वसिष्ठे स्वपुत्रशतवधेऽपि कोपाभावेन शापायोगस्य भारत एव विस्तृतत्वात् ऽवसिष्ठसंस्थः कमलोद्भवः प्रभुःऽ इति तात्पर्यमाहुः । तेषां जनयिता नान्य इति वदन्ती गङ्गायां मयि पुत्रस्य जनयिता त्वं वरुण इति च ध्वनयति । तस्मात् तव वरुणत्वात् मम गङ्गात्वात् ।
 </details>
 </details>
 
@@ -521,6 +601,11 @@ _स्त्री बोली—_ पुत्रकी इच्छा र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On earth, besides thee, there was none else to deserve the honour of being their begetter. There is no woman also on earth except one like me, a celestial of human form, to become their mother. I assumed a human form to bring them forth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् तज्जननीहेतोर्मानुषत्वमुपागता ।  
@@ -546,6 +631,11 @@ _स्त्री बोली—_ पुत्रकी इच्छा र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou also, having become the father of the eight Vasus, hast acquired many regions of perennial bliss. It was also agreed between myself and the Vasus that I should free them from their human forms as soon as they would be born.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानां समयस्त्वेष वसूनां संश्रुतो मया।  
@@ -561,6 +651,11 @@ _स्त्री बोली—_ पुत्रकी इच्छा र�
 
 संश्रुतोङ्गीकृतः ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जातं जातं मोक्षयिष्य इत्यत्र मानुषेषु जातं जातं पुत्रं नियोगात् वसूनामेव नियोगात् मोक्षयिष्ये मानुषदेहान्मोक्षयिष्ये । त्वत्कृते अयमष्टमः पुत्रः मया न मुच्यते मानुषदेहान्न मोचयिष्यते । न मुच्यते जले न निक्षिप्यते वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -570,6 +665,11 @@ _स्त्री बोली—_ पुत्रकी इच्छा र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have thus freed them from the curse of the Rishi Apava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +696,11 @@ _स्त्री बोली—_ पुत्रकी इच्छा र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Blest be thou; I leave thee, O king! But rear thou this child of rigid vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (अयं तव सुतस्तेषां वीर्येण कुलनन्दनः।  
@@ -606,6 +711,11 @@ _स्त्री बोली—_ पुत्रकी इच्छा र�
 
 यह तुम्हारा पुत्र सब वसुओंके पराक्रमसे सम्पन्न होकर अपने कुलका आनन्द बढ़ानेके लिये प्रकट हुआ है। इसमें संदेह नहीं कि यह बालक बल और पराक्रममें दूसरे सब लोगोंसे बढ़कर होगा।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अयं तव सुत इत्यत्र तेषां वसूनां वीर्येण शौर्येण सम्भूतोऽयं अन्यान् जनान् अति अतिक्रान्तः भविष्यतीति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -615,6 +725,11 @@ _स्त्री बोली—_ पुत्रकी इच्छा र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That I should live with thee so long was the promise I gave to the Vasus. And let this child be called Gangadatta.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -645,6 +760,11 @@ _स्त्री बोली—_ पुत्रकी इच्छा र�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 एष पुत्रः मे मया अष्टानां वसूनां सन्निधौ कृतस्त्वदर्थं सम्प्रार्थितः । किं भूतः वसूनां पर्यायाः रूपान्तराणि एकैकस्याष्टमांशप्रदानात् । तेषां वासः स्थानं सर्वेषामंशैर्घटितोयं मया त्वदर्थं प्रार्थित इत्यर्थः ॥२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एष पर्यायवासस्थ इत्यत्र पर्यायेण क्रमेण वासः बृहस्पतिकटनेट परशुरामनिकटे च आवासः तत्र तिष्ठतीति तथोक्तः ।
 </details>
 </details>
 

@@ -29,6 +29,13 @@ title_full = "035 श्रीकृष्णके द्वारा अर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'It behoveth thee to expound Brahma to me,--that which is the highest object of knowledge. Through thy favour, my mind is delighted with these subtle disquisitions.'
+
+"Vasudeva said,--'In this connection is recited the old history of the discourse between a preceptor and his disciple on the subject of Brahman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म यत्परमं ज्ञेयं तन्मे व्याख्यातुमर्हसि।  
@@ -94,6 +101,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Once on a time, O scorcher of foes, an intelligent disciple questioned a certain Brahmana of rigid vows who was his preceptor, as he was seated (at his ease), saying,--What, indeed, is the highest good? Desirous of attaining to that which constitutes the highest good, I throw myself at thy feet, O holy one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवंवादिनं पार्थ शिष्यं गुरुरुवाच ह।  
@@ -120,6 +132,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O learned Brahmana, I solicit thee, bending my head, to explain to me what I ask.--Unto that disciple, O son of Pritha, who said so, the preceptor said,--O regenerate one, I shall explain to thee everything about which thou mayst have any doubts.--Thus addressed, O foremost one of Kuru's race, by his preceptor, that disciple who was exceedingly devoted to his preceptor, spoke as follows, with joined hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स कुरुश्रेष्ठ गुरुणा गुरुवत्सलः।  
@@ -144,6 +161,13 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou hear what he said, O thou of great intelligence.'
+
+"The Disciple said, 'Where am I? Whence art thou? Explain that which is the highest truth. From what source have sprung all creatures mobile and immobile? By what do creatures live? What is the limit of their life?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +223,11 @@ _शिष्य बोला—_ विप्रवर! मैं कहाँ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What is truth?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के पन्थानः शिवाश्च स्युः किं सुखं किं च दुष्कृतम्।  
@@ -240,6 +269,11 @@ _शिष्य बोला—_ विप्रवर! मैं कहाँ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What is penance, O learned Brahmana? What are called attributes by the good? What paths are to be called auspicious? What is happiness? What is sin? O holy one, O thou of excellent vows, it behoves thee to answer these questions of mine, O learned Rishi, correctly, truly, and accurately. Who else is there in this world than thee that is capable of answering these questions?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वसंशयरांच्छेत्ता त्वदन्यो न च विद्यते।  
@@ -274,6 +308,13 @@ _शिष्य बोला—_ विप्रवर! मैं कहाँ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou answer them, O foremost of all persons conversant with duties. My curiosity is great. Thou art celebrated in all the worlds as one well skilled in the duties relating to Emancipation. There is none else than thou that is competent to remove all kinds of doubts. Afraid of worldly life, we have become desirous of achieving Emancipation.'
+
+"Vasudeva said, 'Unto that disciple who had humbly sought his instruction and put the questions duly, who was devoted to his preceptor and possessed of tranquillity, and who always behaved in a manner that was agreeable (to his instructor), who lived so constantly by the side of his instructor as to have almost become his shadow, who was self-restrained, and who had the life of a Yati and Brahmacharin, O son of Pritha, that preceptor possessed of intelligence and observant of vows, duly explained all the questions, O foremost one of Kuru's race, O chastiser of all foes.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै सम्प्रतिपन्नाय यथावत् परिपृच्छते।  
@@ -302,6 +343,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The preceptor said, 'All this was declared (In days of old) by Brahma himself (the Grandsire of all the worlds).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मणोक्तमिदं सर्वमृषिप्रवरसेवितम् ।  
@@ -327,6 +373,11 @@ _गुरु बोले—_ बेटा! ब्रह्माजीने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Applauded and practised by the foremost of Rishis, and depending on a knowledge of the Vedas, it involves a consideration of what constitutes the real entity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +411,11 @@ _गुरु बोले—_ बेटा! ब्रह्माजीने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We regard knowledge to be the highest object, and renunciation as the best penance. He who, with certainty, knows the true object of knowledge which is incapable of being modified by circumstances, viz., the soul abiding in all creatures, succeeds in going whithersoever he wishes and comes to be regarded as the highest. That learned man who beholds the residence of all things in one place and their severance as well, and who sees unity in diversity, succeeds in freeing himself from misery.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +467,11 @@ _गुरु बोले—_ बेटा! ब्रह्माजीने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who does not covet anything and does not cherish the idea of mineness with regard to anything, comes to be regarded, although residing in this world, as identifiable with Brahman, He who is conversant with the truth about the qualities of Pradhana (or Nature), acquainted with the creation of all existent objects, divested of the idea of mineness, and without pride, succeeds, without doubt, in emancipating himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रधानगुणतत्त्वज्ञः सर्वभूतविधानवित् ।  
@@ -440,6 +501,11 @@ _गुरु बोले—_ बेटा! ब्रह्माजीने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Understanding properly that great tree which has the unmanifest for its seed sprout, and the understanding for its trunk, and high consciousness of self for its branches, and the senses for the cells whence its twigs issue, and the (five) great elements for its flower-buds, and the gross elements for its smaller boughs, which is always endued with leaves, which always puts forth flowers, and upon which all existent objects depend, whose seed is Brahman, and which is eternal,--and cutting all topics with the sharp sword of knowledge, one attains to immortality and casts off birth and death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +553,11 @@ _गुरु बोले—_ बेटा! ब्रह्माजीने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The conclusions with regard to the past, present, and future, etc, and religion, pleasure and wealth, which are all well known to conclaves of Siddhas, which appertain to remote cycles, and which are, indeed, eternal, I shall declare to thee, O thou of great wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतभव्यभविष्यादि धर्मकामार्थनिश्चयम् ।  
@@ -530,6 +601,11 @@ _गुरु बोले—_ बेटा! ब्रह्माजीने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These constitute what is called Good. Men of wisdom, understanding them in this world, attain to success. In days of old, the Rishis Vrihaspati and Bharadwaja, and Gautama and Bhargava, and Vasishtha and Kasyapa, and Viswamitra, and Atri, assembled together for the purpose of asking one another. They thus assembled together after having travelled over all paths and after they had got tired with the acts each of them had done. Those regenerate persons, placing the sage son of Angiras at their head, proceeded to the region of the Grandsire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +671,11 @@ _गुरु बोले—_ बेटा! ब्रह्माजीने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There they beheld Brahma perfectly cleansed of all sin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौ चोभौ कर्मणां मार्गौ प्राप्नुयुर्दक्षिणोत्तरौ।  
@@ -657,6 +738,11 @@ _गुरु बोले—_ बेटा! ब्रह्माजीने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bowing their heads unto that high-souled one who was seated at his ease, the great Rishis, endued with humility, asked him this grave question regarding the highest good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्याद् भूतानि जातानि स्थावराणि चराणि च।  
@@ -713,6 +799,13 @@ _ब्रह्माजीने कहा—_ उत्तम व्रतक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How should a good man act? How would one be released from sin? What paths are auspicious for us? What is truth, and what is sin? By what action are the two paths, northern and southern, obtained? What is destruction? What is Emancipation? What is birth and what is death of all existent objects? I shall tell thee, O disciple, what the Grandsire, thus addressed, said unto them, conformably to the scriptures. Do thou listen.'
+
+"Brahma said, 'It is from Truth that all creatures, mobile and immobile, have been born. They live by penance (of action). Understand this, O ye of excellent vows. In consequence of their own actions they live, transcending: their own origin. For Truth, when united with qualities, becomes always possessed of five indications. Brahman is Truth. Penance is truth. Prajapati is truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +894,11 @@ _ब्रह्माजीने कहा—_ उत्तम व्रतक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is from Truth that all creatures have sprung. Truth is the universe of being. It is for this that Brahmanas who are always devoted to Yoga, who have transcended wrath and sorrow, and who always regard Religion as the causeway (along which every one must pass for avoiding the morass below), take refuge in Truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुर्विद्यं तथा वर्णाश्चातुराश्रमिकान् पृथक्।  
@@ -852,6 +950,11 @@ _ब्रह्माजीने कहा—_ उत्तम व्रतक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall now speak of those Brahmanas who are restrained by one another and possessed of knowledge, of the orders, and of those who belong to the four modes of life. The wise say that Religion or duty is one, (though) having four quarters. Ye regenerate ones, I shall speak to ye now of that path which is auspicious and productive of good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदन्तस्तं मयाद्येह पन्थानं दुर्विदं परम्।  
@@ -878,6 +981,11 @@ _ब्रह्माजीने कहा—_ उत्तम व्रतक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That path has constantly been trod over by men possessed of wisdom in order to achieve an identity with Brahman. I shall speak now of that path which is the highest and which is exceedingly difficult of being understood. Do you understand, in all its details, ye highly blessed ones, what is the highest seat. The first step has been said to be the mode of life that appertains to Brahmacharins. The second step is domesticity. After this is the residence in the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचारिकमेवाहुराश्रमं प्रथमं पदम् ।  
@@ -903,6 +1011,11 @@ _ब्रह्माजीने कहा—_ उत्तम व्रतक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After that it should be known is the highest step, viz., that relating to Adhyatma. Light, ether (or space), sun, wind, Indra, and Prajapati,--one sees these as long as one does not attain to Adhyatma. I shall declare the means (by which that Adhyatma may be attained).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1050,11 @@ _ब्रह्माजीने कहा—_ उत्तम व्रतक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do ye first understand them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्योपायं प्रवक्ष्यामि पुरस्तात् तं निबोधत।  
@@ -959,6 +1077,11 @@ _ब्रह्माजीने कहा—_ उत्तम व्रतक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The forest mode of life that is followed by ascetics residing in the woods and subsisting upon fruits and roots and air is laid down for the three regenerate classes. The domestic mode of life is ordained for all the orders. They that are possessed of wisdom say that Religion or duty has Faith for its (chief) indication.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1011,6 +1134,11 @@ _ब्रह्माजीने कहा—_ उत्तम व्रतक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus have I declared to you the paths leading to the deities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतस्तत्त्वानि वक्ष्यामि याथातथ्येन हेतुना।  
@@ -1037,6 +1165,11 @@ _ब्रह्माजीने कहा—_ उत्तम व्रतक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are adopted by those that are good and wise by their acts. Those paths are the causeways of piety. That person of rigid vows who adopts any one of these modes separately, always succeeds in time to understand the production and destruction of all creatures. I shall now declare, accurately and with reasons, the elements which reside in parts in all objects. The great soul, the unmanifest, egoism (consciousness of identity), the ten and one organs (of knowledge and action), the five great elements, the specific characteristics of the five elements,--these constitute the eternal creation. The number of elements has been said to be four and twenty, and one (more). That person of wisdom who understands the production and destruction of all these elements, that man among all creatures, never meets with delusion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1086,6 +1219,17 @@ _ब्रह्माजीने कहा—_ उत्तम व्रतक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who understands the elements accurately, all the qualities, all the deities, succeeds in cleansing himself of all sin. Freed from all bonds, such a man succeeds in enjoying all regions of spotless purity.'" [^g14_14_35_6_n1] [^g14_14_35_6_n2] [^g14_14_35_6_n3]
+
+[^g14_14_35_6_n1]: Their origin is Brahman or Truth. They live, dissociated from their origin, in consequence of their acts. When their acts cease, they return to and become merged in Brahman.
+
+[^g14_14_35_6_n2]: i.e., that course of life which has for its object the acquisition of knowledge relating to the soul. This, of course, includes the knowledge that is needed for achieving identification with the Supreme Soul or Brahman.
+
+[^g14_14_35_6_n3]: The specific characteristics of the five elements are, as frequently referred before, smell attaching to earth, sound to ether, taste, to water, etc. The deities referred to in the last verse are probably the senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

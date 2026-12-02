@@ -36,6 +36,13 @@ title_full = "221 युधिष्ठिरके राज्यकी वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Khandava-daha Parva)
+
+"Vaisampayana said, 'The Pandavas, after they had taken up their abode at Indraprastha at the command of Dhritarashtra and Bhishma began to bring other kings under their sway.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रप्रस्थे वसन्तस्ते जघ्नुरन्यान् नराधिपान्।  
@@ -68,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the subjects (of the kingdom) lived most happily depending upon Yudhishthira the just, like a soul living happily depending upon a body blest with auspicious marks and pious deeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रित्य धर्मराजानं सर्वलोकोऽवसत् सुखम्।  
@@ -83,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 पुण्यानि लक्षणानि ऊर्ध्वरेखादीनि गाम्भीर्यादीनि च कर्माणि आरम्भकाणि क्रियमाणानि च यस्य तम् ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुण्यलक्षणधर्माणम् इत्यत्र देहिनः स्वदेहभिव स्थितं पुण्यलक्षणधर्माणं धर्मराजानमाश्रित्य लोकः सुखमवसदित्येकान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull in Bharata's race, Yudhishthira paid homage unto virtue, pleasure, and profit, in judicious proportion, as if each were a friend dear unto him as his own self.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +130,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 समं परस्परापडिया ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रीनिवात्मसमान् इत्यत्र इह लोके बन्धुमान् पुरुषः आत्मसमान् त्रीन् बन्धूनिव धर्मकामार्थान् समानयत् सिषेवे । तौ स्वराष्ट्रे देहवतामिव मूर्तिमत्तामिव विद्यमानानां समविभक्तानां तेषां धर्मकामार्थानां पार्थिवः चतुर्थः मोक्ष इव बभौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -117,6 +144,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It seemed as if the three pursuits--virtue, pleasure, and profit--became personified on earth, and amongst them the king shone as a fourth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +174,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The subjects having obtained Yudhishthira as their king, obtained in their monarch one that was devoted to the study of the Vedas, one that was performer of the great sacrifices, and one that was protector of all good people. In consequence of Yudhishthira's influence, the good fortune of all the monarchs of the earth became stationary, and their hearts became devoted to the meditation of the Supreme Spirit, and virtue itself began to grow every way all round. And in the midst of and assisted by his four brothers, the king looked more resplendent (than he would have done if he were alone), like a great sacrifice depending upon and assisted by the four Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +267,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many learned Brahmanas with Dhananjaya at their head, each like unto Vrihaspati, waited upon the monarch, like the celestials waiting upon the Lord of the creation. From excess of affection, the eyes and hearts of all the people equally took great delight in Yudhishthira who was even as the full moon without a stain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु धौम्यादयो विप्राः परिवार्योपतस्थिरे।  
@@ -275,6 +317,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The people took delight in him not only because he was their king but also from sincere affection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु केवलदैवेन प्रजा भावेन रेमिरे।  
@@ -290,6 +337,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 दैवेन देवो राजा तत्कर्मणा पालनेन न केवलं रमिरे अपि तु भावेन भक्त्या । तत्र हेतुः । यदिति । मनः कान्तं मनोरमं प्रजानाम् ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न तु केवलदैवेन इत्यत्र भावेन ऐहिकविषयभोगारख्यविलासेन । मनःकान्तं मनःप्रियम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -299,6 +351,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king always did what was agreeable to them. The sweet-speeched Yudhishthira of great intelligence never uttered anything that was improper or untrue or unbearable or disagreeable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +382,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The best of monarchs of the Bharata race, endued with great energy, passed his days happily for the welfare of all as his own.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि सर्वस्य लोकस्य हितमात्मन एव च।  
@@ -344,6 +406,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His brothers also bringing by their energy other kings under their sway, passed their days in happiness, without a foe to disturb their peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +432,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"After a few days, Vibhatsu, addressing Krishna, said, 'The summer days have set in, O Krishna! Therefore, let us go to the banks of the Yamuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कतिपयाहस्य बीभत्सुः कृष्णमब्रवीत्।  
@@ -380,6 +452,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 उष्णानि निदाघदिनानि ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृष्ण कृष्ण (वि)निवर्तन्ताम् इत्यत्र नागरविहारा इति योग्यपदाध्याहारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -389,6 +466,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of Madhu, sporting there in the company of friends, we will, O Janardana, return in the evening'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +497,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon Vasudeva said, 'O son of Kunti, this is also my wish. Let us, O Partha, sport in the waters as we please, in the company of friends.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीमातर्ममाप्येतद् रोचते यद् वयं जले।  
@@ -430,6 +517,11 @@ _वासुदेव बोले—_ कुन्तीनन्दन! म�
 
 कुन्ती माता यस्येति हे कुन्तीमातर्हेऽर्जुन ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुन्तीमातः इत्यत्र कुन्ती माता यस्येति व्युत्पत्त्या कुन्तीमातः कौन्तेयेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -444,6 +536,11 @@ _वासुदेव बोले—_ कुन्तीनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then, O Bharata, having consulted thus with each other, Partha and Govinda, with Yudhishthira's leave, set out, surrounded by friends.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +565,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reaching a fine spot (on the banks of the Yamuna) suitable for purposes of pleasure, overgrown with numerous tall trees and covered with several high mansions that made the place look like the celestial city and within which had been collected for Krishna and Partha numerous costly and well-flavoured viands and drinks and other articles of enjoyment and floral wreaths and various perfumes, the party entered without delay the inner apartments adorned with many precious gems of pure rays. Entering those apartments, everybody, O Bharata, began to sport, according to his pleasure. The women of the party, all of full rotund hips and deep bosoms and handsome eyes, and gait unsteady with wine began to sport there at the command of Krishna and Partha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +603,15 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 भक्ष्याद्यैर्युक्तं विहारस्थानम् ॥१९॥
 
 विवेशान्तःपुरं कर्तृ रत्नैर्युक्तम् ॥२०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+खाण्डवं देशं खाण्डववनप्रदेशम् ।
+
+माल्यङ्गैः मातुलङ्गैः ।  
+निरुद्देशेत्यत्र गजसंस्थितैः गजाः सम्यक् तिष्ठन्ति एभिरिति गज-  
+संस्थितानि गजपदानि तैरावृतं, अत एव निर्गताध्वदेशो यथा भवति तथा समप्रख्यं समभूमिसमानम् ।
 </details>
 </details>
 
@@ -538,6 +649,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some amongst the women sported as they liked in the woods, some in the waters, and some within the mansions, as directed by Partha and Govinda.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वने काश्चिचज्जले काश्चित् काश्चिद् वेश्मसु चाङ्गनाः।  
@@ -554,6 +670,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 वने काश्चिज्जले काश्चित्काश्चिद्वेश्मसु चाङ्गनाः।  
 यथादेशं यथाप्रीति चिक्रीडुः पार्थकृष्णयोः॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुलिङ्गाक्षैः वनेक्षुभिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -563,6 +684,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Draupadi and Subhadra, exhilarated with wine, began to give away unto the women so sporting, their costly robes and ornaments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +742,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And some amongst those women began to dance in joy, and some began to sing; and some amongst them began to laugh and jest, and some to drink excellent wines.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुरुधुश्चापरास्तत्र प्रजघ्नुश्च परस्परम् ।  
@@ -656,6 +787,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some began to obstruct one another's progress and some to fight with one another, and to discourse with one another in private.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तदा वर्तमाने कुरुदाशार्हनन्दनौ ।  
@@ -689,6 +825,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those mansions and the woods, filled with the charming music of flutes and guitars and kettledrums, became the scene of Prosperity personified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गत्वा महात्मानौ कृष्णौ परपुरंजयौ।  
@@ -710,6 +851,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"When such was the state of things there, Arjuna and Vasudeva went to a certain charming spot (in those woods) not far from the place where the others were. O monarch, the high-souled Krishna, and that subjugators of hostile cities, viz., Arjuna, going thither, sat down upon two very costly seats. Vasudeva and Partha amused themselves there with discoursing upon many past achievements of prowess and other topics. Unto Vasudeva and Dhananjaya happily sitting there like the Aswins in heaven, a certain Brahmana came. The Brahmana that came there looked like a tall Sala tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +892,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 
 हरिपिङ्गः नीलपीताखिलाङ्गः ज्वलश्मश्रुः ज्वालावत्पीतश्मश्रुः ॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तं वक्ष्यमाणविनाशम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -755,6 +906,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His complexion was like unto molten gold; his beard was bright yellow tinged with green; and the height and the thickness of the body were in just proportion. Of matted locks and dressed in rags, he resembled the morning sun in splendour. Of eyes like lotus-petals and of a tawny hue, he seemed to be blazing with effulgence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -775,6 +931,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that foremost of Brahmanas blazing with splendour approach towards them both Arjuna and Vasudeva, hastily rising from their seats, stood, waiting (for his commands).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "005 पंचमहाभूतों तथा सुदर्श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said,--'The names of rivers and mountains, O Sanjaya, as also of provinces, and all other things resting on the earth, and their dimensions, O thou that are acquainted with the measures of things of the earth in its entirety and the forests, O Sanjaya, recount to me in detail.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नदीनां पर्वतानां च नामधेयानि संजय।  
@@ -53,6 +58,11 @@ _धृतराष्ट्र बोले—_ संजय! नदियो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya said,--'O great king, all things in the universe, in consequence of the presence (in them) of the five elements, have been said to be equal by the wise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +116,11 @@ _संजय बोले—_ महाराज! इस पृथ्वीप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These elements, are space, air, fire, water, and earth. Their (respective) attributes are sound, touch, vision, taste, and scent. Every one of these elements possesses (in addition to what is especially its own) the attribute or attributes of that or those coming before it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमिरापस्तथा वायुरग्निराकाशमेव च ।  
@@ -156,6 +171,11 @@ _संजय बोले—_ महाराज! इस पृथ्वीप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The earth, therefore, is the foremost of them all, possessing as it does the attributes of all the other four, besides what is specially its own, as said by Rishis acquainted with truth. There are four attributes, O king, in water. Scent does not exist in it. Fire has three attributes viz., sound, touch, and vision. Sound and touch belong to air, while space has sound alone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +229,11 @@ _संजय बोले—_ महाराज! इस पृथ्वीप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These five attributes, O king, exist (in this way) in the five principal elements depending on which all creatures in the universe exist.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यं नाभिवर्तन्ते साम्यं भवति वै यदा ॥ ८ ॥
@@ -232,6 +257,11 @@ _संजय बोले—_ महाराज! इस पृथ्वीप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They exist separately and independently when there is homogeneity in the universe. When, however, these do not exist in their natural state but with one another, then creatures spring into life, furnished with bodies. This is never otherwise. The elements are destroyed, in the order of the one succeeding, merging into the one that proceeds; and they spring also into existence, one arising from the one before it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +313,11 @@ _संजय बोले—_ महाराज! इस पृथ्वीप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of these are immeasurable, their forms being Brahma itself. In the universe are seen creatures consisting of the five elements. Men endeavour to ascertain their proportions by exercising their reason. Those matters, however, that are inconceivable, should never be sought to be solved by reason.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तत्र हि दृश्यन्ते धातवः पाञ्चभौतिकाः।  
@@ -308,6 +343,17 @@ _संजय बोले—_ महाराज! इस पृथ्वीप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That which is above (human) nature is an indication of the inconceivable. [^g6_6_5_2_n1] [^g6_6_5_2_n2] [^g6_6_5_2_n3]
+
+[^g6_6_5_2_n1]: I have rendered 4 and 5 a little too freely. The language of the original is very terse.
+
+[^g6_6_5_2_n2]: Samyam is homogeneity. The allusion is to the state of the universe before creation, when there exists nothing but a homogeneous mass or Brahma alone. The first compound of the 2nd line is read differently. The Burdwan Pandits and the Bombay edition read anyonyam (in the accusative); many of the Bengal texts read anyonyena (in the instrumental). The meaning is scarcely affected by this difference of reading.
+
+[^g6_6_5_2_n3]: The order of destruction is that earth merges into water, water into fire, fire into air, and air into space. And so the order of birth is that from space arises air, from air arises fire, from fire arises water, and from water arises earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्त्याः खलु ये भावा न तांस्तर्केण साधयेत्।  
@@ -332,6 +378,11 @@ _संजय बोले—_ महाराज! इस पृथ्वीप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"'O son of Kuru's race, I will, however, describe to thee the island called Sudarsana. This island, O king, is circular and of the form of a wheel. It is covered with rivers and other pieces of water and with mountains looking like masses of clouds, and with cities and many delightful provinces. It is also full of trees furnished with flowers and fruits, and with crops of diverse kinds and other wealth. And it is surrounded on all sides with the salt ocean. As a person can see his own face in a mirror, even so is the island called Sudarsana seen in the lunar disc.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +410,11 @@ _संजय बोले—_ महाराज! इस पृथ्वीप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Two of its parts seem to be a peepul tree, while two others look like a large hare. It is surrounded on all sides with an assemblage of every kind of deciduous plants. Besides these portions, the rest is all water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +476,11 @@ _संजय बोले—_ महाराज! इस पृथ्वीप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What remains I will describe to thee shortly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विरंशे पिप्पलस्तत्र द्विरंशे च शशो महान्।  
@@ -450,6 +511,13 @@ _संजय बोले—_ महाराज! इस पृथ्वीप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The rest I will speak of afterwards. Listen now to this that I describe in brief. " [^g6_6_5_3_n1]
+
+[^g6_6_5_3_n1]: Nilakantha explains the last six slokas as having an esoteric meaning. By Sudarsana he understands the mind. The rest is explained consistently. Interpretations, however, are not rare among commentators seeking to put sense in non-sense.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

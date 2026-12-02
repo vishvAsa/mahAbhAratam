@@ -29,6 +29,11 @@ title_full = "059 भगवान् श्रीरामका चरित्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Rama, the son of Dasaratha, O Srinjaya, we hear, fell a prey to death. His subjects were as much delighted with him, as a sire is delighted with the children of his loins. Endued with immeasurable energy, countless virtues were there in him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामं दाशरथिं चैव मृतं सृञ्जय शुश्रुम।  
@@ -54,6 +59,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of unfading glory, Rama, the elder brother of Lakshmana, at the command of his father, lived for fourteen years in the woods, with his wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -82,6 +92,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That bull among men slew in Janasthana fourteen thousand Rakshasas for the protection of the ascetics.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जघान च जनस्थाने राक्षसान् मनुजर्षभः ॥ ३ ॥  
@@ -107,6 +122,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While dwelling there, the Rakshasa called Ravana, beguiling both him and his companion (Lakshmana) abducted his wife, the princess of Videha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +196,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like the Three-eyed (Mahadeva), in days of old, slaying (the Asura) Andhaka, Rama in wrath slew in battle that offender of Pulastya's race who had never before been vanquished by any foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र हत्वा तु पौलस्त्यान् ससुहृद्‌गणबान्धवान्।  
@@ -203,6 +228,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the mighty-armed Rama slew in battle that descendant of Pulastya's race with all his kinsmen and followers, that Rakshasa who was incapable of being slain by the gods and the Asuras together, that wretch who was a thorn unto the gods and the Brahmanas. In consequence of his affectionate treatment of his subjects, the celestials worshipped Rama. Filling the entire earth with his achievements, he was much applauded even by the celestial Rishis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +280,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Compassionate unto all creatures, that king, having acquired diverse realms and protected his subjects virtuously, performed a great sacrifice without obstruction. And the lord, Rama, also performed a hundred Horse-sacrifices and the great sacrifice called Jaruthya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्यया सह संयुक्तस्ततो वानरसेनया।  
@@ -270,6 +305,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with libations of clarified butter he contributed to Indra's delight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +334,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And by these acts of his, Rama conquered hunger and thirst, and all the diseases to which living creatures are subject.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +407,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of every accomplishment, he always blazed forth with his own energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुत्पिपासेऽजयद् रामः सर्वरोगांश्च देहिनाम्।  
@@ -382,6 +432,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Rama, the son of Dasaratha, greatly outshone all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +501,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Rama ruled his kingdom, the Rishis, the gods, and men, all lived together on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्यदीप्यन्त तेजांसि तदानर्थाश्च नाभवन् ॥ १४ ॥  
@@ -471,6 +531,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The lives of living creatures were never otherwise. The life-breaths also, called Prana, Apana, Samana, and the others, when Rama ruled his kingdom, all performed their functions. All luminous bodies shone brighter, and calamities never occurred. All his subjects were long-lived. None died in youth. The dwellers of heaven highly gratified, used to get, according to (the ordinances of) the four Vedas, libations of clarified butter and other offerings of food made by men. His realms were free from flies and gnats; and of beasts of prey and poisonous reptiles, there were none.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +594,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And none was of unrighteous tendencies, none was covetous, and none was ignorant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मरुचयो लुब्धा मूर्खा वा नाभवंस्तदा ॥ १७ ॥  
@@ -555,6 +625,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The subjects, of all the (four) orders, were engaged in righteous and desirable acts, When the Rakshasas, about this time obstructed the offerings to the Pitris and the worship of the gods in Janasthana, Lord Rama, slaying them, caused those offerings and that worship to be once more given to the Pitris and the gods. Men were each blessed with a thousand children, and the period of their lives was a thousand years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वधां पूजां च रक्षोभिर्जनस्थाने प्रणाशिताम् ॥ १८ ॥  
@@ -580,6 +655,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seniors had never to perform Sraddhas of their juniors. Youthful in shape, of a dark-blue hue, of red eyes, possessed of the tread of an infuriated elephant, with arms reaching down to the knees, and beautiful and massive, of leonine shoulders, of great strength, and beloved by all creatures, Rama ruled his kingdom for eleven thousand years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +712,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His subjects always uttered his name. While Rama ruled his kingdom, the world became extremely beautiful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -689,6 +774,11 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Taking at last his four kinds of subjects with him Rama went to heaven, having established his own line consisting of eight houses on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्विधाः प्रजा रामः स्वर्गं नीत्वा दिवं गतः ॥ २३ ॥  
@@ -720,6 +810,17 @@ _नारदजी कहते हैं—_ सृंजय! दशरथन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When even he died, O Srinjaya, who was superior to thee in respect of the four cardinal virtues and superior to thy son, thou shouldst not lament, saying 'Oh, Swaitya, Oh, Swaitya,' for thy son who performed no sacrifice and made no sacrificial present.'" [^g7_7_59_1_n1] [^g7_7_59_1_n2] [^g7_7_59_1_n3]
+
+[^g7_7_59_1_n1]: Havisha mudamavahat; or havisham udam avahat, which would mean, he poured libations unto Indra as copious as water.
+
+[^g7_7_59_1_n2]: Because juniors pre-deceased their seniors. The causative form of akarayan is a license.
+
+[^g7_7_59_1_n3]: The four kinds of creatures that owned Rama's sway were (1) those that were oviparous, (2) those that were viviparous, (3) those born of filth, and (4) the vegetables.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

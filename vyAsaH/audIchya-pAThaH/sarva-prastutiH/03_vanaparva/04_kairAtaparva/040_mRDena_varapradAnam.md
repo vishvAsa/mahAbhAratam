@@ -29,6 +29,11 @@ title_full = "040 भगवान् शंकरका अर्जुनको
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Mahadeva said, 'Thou wert in thy former life Nara, the friend of Narayana. In Vadari wert thou engaged in fierce ascetic austerities for several thousands of years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरस्त्वं पूर्वदेहे वै नारायणसहायवान्।  
@@ -54,6 +59,11 @@ _देवदेव महादेवजी बोले—_ अर्जुन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In thee as well as in Vishnu--that first of male beings--dwelleth great might.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयि वा परमं तेजो विष्णौ वा पुरुषोत्तमे।  
@@ -74,6 +84,11 @@ _देवदेव महादेवजी बोले—_ अर्जुन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye both, by your might, hold the universe; O lord, taking up that fierce bow whose twang resembled the deep roar of the clouds, thou, as well as Krishna, chastisedest the Danavas during the coronation of Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्राभिषेके सुमहद्धनुर्जलदनिःस्वनम् ।  
@@ -88,6 +103,11 @@ _देवदेव महादेवजी बोले—_ अर्जुन
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 शस्ताः मारिताः ॥३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शक्राभिषेके सुमहत् इत्यत्र खाण्डववनदाहसमये शक्रेण अभिषेके मेघजलैः सेचने कृते सतीत्यर्थः । शस्ताः हिंसिताः ।
 </details>
 </details>
 
@@ -144,6 +164,11 @@ _देवदेव महादेवजी बोले—_ अर्जुन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this Gandiva is that bow, O son of Pritha, fit for thy hands. O foremost of male beings, I snatched it from thee, helped by my powers of illusion. This couple of quivers, fit for thee, will again be inexhaustible, O son of Pritha! And, O son of the Kuru race, thy body will be free from pain and disease. Thy prowess is incapable of being baffled. I have been pleased with thee. And, O first of male beings, ask thou of me the boon that thou desirest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतिमानस्मि ते पार्थ भवान् सत्यपराक्रमः।  
@@ -164,6 +189,11 @@ _देवदेव महादेवजी बोले—_ अर्जुन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O chastiser of all foes, O giver of proper respect, (to those deserving it) not even in heaven is there any male being who is equal to thee, nor any Kshatriya who is thy superior.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वया पुरुषः कश्चित् पुमान् मर्त्येषु मानद।  
@@ -178,6 +208,11 @@ _देवदेव महादेवजी बोले—_ अर्जुन
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 त्वत्प्रधानं त्वमेव श्रेष्ठो यस्मिन् क्षत्रे ॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वत्प्रधानमरिन्दम इत्यत्र त्वत्तः प्रधानं श्रेष्ठमित्यर्थः ।
 </details>
 </details>
 
@@ -267,6 +302,11 @@ _अर्जुन बोले—_ भगवन्! वृषध्वज! य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'O illustrious god having the bull for thy sign, if thou wilt grant me my desire, I ask of thee, O lord that fierce celestial weapon wielded by thee and called Brahmasira--that weapon of terrific prowess which destroyeth, at the end of the Yuga the entire universe--that weapon by the help of which, O god of gods, I may under thy grace, obtain victory in the terrible conflict which shall take place between myself (on one side), and Karna and Bhishma and Kripa and Drona (on the other)--that weapon by which I may consume in battle Danavas and Rakshasas and evil spirits and Pisachas and Gandharvas and Nagas--that weapon which when hurled with Mantras produceth darts by thousands and fierce-looking maces and arrows like snakes of virulent poison, and by means of which I may fight with Bhishma and Drona and Kripa and Karna of ever abusive tongue, O illustrious destroyer of the eyes of Bhaga, even this is my foremost desire, viz., that I may be able to fight with them and obtain success.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दहेयं येन संग्रामे दानवान् राक्षसांस्तथा।  
@@ -332,6 +372,11 @@ _अर्जुन बोले—_ भगवन्! वृषध्वज! य
 
 विनिर्वृत्तः विषेशेण कृतकृत्यः ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वत्प्रसादाद्विनिवर्त इत्यत्र विनिवर्ते विशेषेण निर्वृ (तः) त्तः सुखी भवामि ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +391,11 @@ _अर्जुन बोले—_ भगवन्! वृषध्वज! य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhava replied, 'O powerful one. I will give to thee that favourite weapon of mine called the Pasuputa. O son of Pandu, thou art capable of holding, hurling, and withdrawing it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +428,11 @@ _महादेवजीने कहा—_ पराक्रमशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Neither the chief himself of the gods, nor Yama, nor the king of the Yakshas, nor Varuna, nor Vayu, knoweth it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +474,11 @@ _महादेवजीने कहा—_ पराक्रमशाली 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How could men know anything of it?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवध्यो नाम नास्त्यत्र त्रैलोक्ये सचराचरे।  
@@ -434,6 +494,11 @@ _महादेवजीने कहा—_ पराक्रमशाली 
 
 मनसा सङ्कल्पमात्रेण निपातयेत् शत्रुं धनुषेति बाणप्रयोगेण ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मनसा चक्षुषा वाचा इत्यत्र मन्त्रं स्मृत्वा नष्टो भवत्विति ध्याने मनसा, मन्त्री भूत्वा दर्शने चक्षुषा, नष्टो भवेति कथने वाचा ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -448,6 +513,11 @@ _महादेवजीने कहा—_ पराक्रमशाली 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O son of Pritha, this weapon should not be hurled without adequate cause; for if hurled at any foe of little might it may destroy the whole universe. In the three worlds with all their mobile and immobile creatures, there is none who is incapable of being slain by this weapon. And it may be hurled by the mind, by the eye, by words, and by the bow.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +546,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Hearing these words, the son of Pritha purified himself. And approaching the lord of the universe with rapt attention, he said, 'Instruct me!' Mahadeva then imparted unto that best of Pandu's son the knowledge of that weapon looking like the embodiment of Yama, together with all the mysteries about hurling and withdrawing it. And that weapon thence began to wait upon Arjuna as it did upon Sankara, the lord of Uma. And Arjuna also gladly accepted it. And at the moment the whole earth, with its mountains and woods and trees and seas and forests and villages and towns and mines, trembled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्वध्यापयामास सरहस्यनिवर्तनम् ।  
@@ -492,6 +567,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 उपतस्थे कर्मव्यतिहारे तङ् । पार्थः अस्त्रं प्रत्युपनत एवमस्त्रं पार्थं प्रतीत्यर्थः ॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यथा त्र्यक्षमुमापतिम् इत्यत्र यथा यथावत् ।
 </details>
 </details>
 
@@ -522,6 +602,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the sounds of conchs and drums and trumpets by thousands began to be heard. And at that moment hurricanes and whirlwinds began to blow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +639,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the gods and the Danavas beheld that terrible weapon in its embodied form stay by the side of Arjuna of immeasurable energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथास्त्रं जाज्वलद् घोरं पाण्डवस्यामितौजसः।  
@@ -574,6 +664,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And whatever of evil there had been in the body of Phalguna of immeasurable energy was all dispelled by the touch of the three-eyed deity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्पृष्टस्य त्र्यम्बकेणाथ फाल्गुनस्यामितौजसः ।  
@@ -590,6 +685,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 स्पष्टस्य त्र्यम्बकेणाथ फाल्गुनस्यामितौजसः।  
 यत्किञ्चिदशुभं देहे तत्सर्वं नाशमीयिवत्॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्पृष्टं स्पर्शनं तेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -599,6 +699,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the three eyed god then commanded Arjuna, saying, 'Go thou into heaven.' Arjuna then, O king, worshipping the god with bent head, gazed at him, with joined hands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +726,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the lord of all the dwellers of heaven, the deity of blazing splendour having his abode on mountain-breasts, the husband of Uma, the god of passions under complete control, the source of all blessings, Bhava gave unto Arjuna, that foremost of men, the great bow called Gandiva, destructive of Danavas and Pisachas. And the god of gods, then leaving that blessed mountain with snowy plateaus and vales and caves, favourite resort of sky-ranging great Rishis, went up, accompanied by Uma into the skies, in the sight of that foremost of men."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "07 तस्मात्सर्वेषु कालेषु"
 
 8.7 Therefore, at all times, until your departure, remember Me, day after day. Engage yourself in actions appropriate to your station and stage in life, which would make you remember Me. These actions are prescribed by the Srutis and Smrtis and comprise the periodical and occasional rites. Thus, by this means, with your mind and intellect set on Me, you will remember Me at the time of death and thus attain to Me in the manner desired by you. There is no doubt about this. Thus, having laid down the common principle that the attainment of one's end is dependent on one's last thought, Sri Krsna proceeds to describe different modes of contemplation (Upasana) to be practised by the three groups of devotees for aciring their objectives. Of these, he first speaks about the modes of contemplation to be adopted by the seekers of enjoyments and power and the type of the last thought consistent with their contemplation.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Then do thou at all times remember Me and fight. Dedicating heart and will to Me, thou shalt doubtless reach Me alone.'
+</details>
 </details>
 
 </div>
@@ -131,6 +136,7 @@ Therefore no combination is involved here.\] Besides,
 सिद्धत्वान्नास्त्यन्त्यभावनापेक्षेति द्रष्टव्यम्।
 </details>
 
+
 <details><summary>रामरायः - ७</summary>
 
 तस्मादिति। तस्माच्छब्दार्थमाह— यस्मादित्यादिना। अन्त्या भावना मरणकालिकं स्मरणमित्यर्थः, यं यं वाऽपि स्मरन्निति पूर्वोक्तानुगुण्यात्। अनुभवजन्यः स्मृतिहेतुः संस्कारो भावनेति न्यायशास्त्रम्। भावनाजन्यत्वाच्च स्मरणस्य भावनात्वेन व्यपदेश इह कृतः। यद्वा अन्तकाले स्थिता वासना स्मरणद्वारा देहप्राप्तौ कारणमिति बोध्यम्। तस्मादिति। अन्तकालोपलक्षितमत्स्मरणस्य मत्सायुज्यहेतुत्वादित्यर्थः। सर्वेषु कालेष्विति। अहोरात्रादिविभागापेक्षया बहुत्वम्। सर्वदाऽपीत्यर्थः। सर्वदाऽपि मयि भावे सत्येवान्ते मत्स्मरणं लभ्यते, न तु यदा कदापि वेति भावः। एवं मत्स्मरणमपरित्यजन्नेव शास्त्रविहितं स्वधर्मं युद्धं कुर्वित्याह— मय्यर्पितमनो- बुद्धिर्युध्य चेति।[^१_४२०] शास्त्रमनतिक्रम्य यथाशास्त्रं, शास्त्रसिद्धमित्यर्थः। शास्त्रं च दर्शितम् `–` ‘श्रेयान् स्वधर्मो विगुणः परधर्मा’दिति, क्षत्रियस्य युद्धं स्वधर्म इति च। 
@@ -184,6 +190,23 @@ Therefore no combination is involved here.\] Besides,
 [^२_४२३]: शास्त्रप्रथमसूत्रेऽस्मिन् शास्त्रारम्भोपयोगितयाऽथशब्देन साधनचतुष्टयसंपत्त्यानन्तर्याभिधानमुखेन नित्यानित्यविवेकवैराग्यादिसंपन्नो ऽधिकारी दर्शित इति बोध्यम्। 
 
 [[४२३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Therefore at all times do thou meditate on Me and fight: with mind and reason fixed on Me thou shalt doubtless come to Me alone.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तस्मादिति । यस्माच्चरमकालीना दृश्यभावना अविद्यामूलकत्वाच्छरीरारम्भहेतुस्तस्मात्त्वमर्जुनः सर्वेषु च कालेष्वाहारविहारशयनासनादिषु सर्वास्र्ववस्थासु सर्वात्मके मयि ब्रह्मप्येवार्पिते मनोबुद्धी येन सोऽर्पितमनोबुद्धिः । अत्र मयीति विषयसप्तमी । बुद्धिरहंवृत्तिरिदंवृत्तिर्मनस्तयोर्विषयं मामेव कृत्वा समर्पिते मदात्मना स्थापिते मनोबुद्धी येन स मय्यर्पितमनोबुद्धिः सन्नहमर्थमिदमर्थं च मामनुस्मर । यो मां स्मरति विषयीकरोति वृत्तिस्तामन्वेवानुसृत्यैव स्मरतामनुगतयैव सजातीयवृत्त्यानुसंधेहि नतु भिन्नवृत्त्यन्तरालं कुरु । तथा चेत् बाह्यवासना न नश्यति । तदभावे संसारो न निवर्तते ततः पुङ्खानुपुङ्खवदविच्छिन्नया सद्वृत्त्या सर्वमिदमहं च ब्रह्मैवेति सर्वदा मामनुसंधेहि । एवं सदानुसंधानं कुर्वन्मामेव परं ब्रह्मैष्यसि पूर्णानन्दैकरसात्मनावस्थानलक्षणं ब्रह्मभावं गमिष्यसि । नतु पुनः शरीरं मवैवं भविष्यति वा नवेति संशयोऽत्र कर्तव्यो मद्वचनं श्रद्धत्स्वेत्यर्थः । ननु विजातीयप्रत्ययराहित्येन सर्वदा सर्वं ब्रह्मैवेति पश्यतो मम कथं जीवनसिद्धिरित्यत आह—युध्य चेति । त्वं क्षत्रियः खलु स्वजीवनसाधनं युद्धं च कुरु । ननु ब्रह्मानुसंधेर्युद्धक्रियायाश्च प्रत्ययभेदेन साधनभेदेन स्थितिभेदेन च परस्परविरुद्धत्वात् द्वयोरेककालैकाधिकरणत्वासंभवात् कथं तद्वयं युगपत्कर्तुं शक्यत इति न शङ्कनीयम् ऽब्रह्मार्पणं ब्रह्महविःऽ इति पूर्वोक्तरीत्या कर्ता करणं कार्यं च भोक्ता भोज्यं भोजनं च सर्वं ब्रह्मैवेति सर्वत्र ब्रह्मदृष्ट्या यच्छारीरं केवलं कर्म तत्कर्तव्यं नत्वतिरिक्तम् । विदुषोऽप्यतिप्रवृत्त्या वासनावृत्तिस्तया पुनरपि जन्मादिसंसारस्तस्मात् सर्वदाप्यन्तकाले च ब्रह्मविदो ब्रह्मानुसंधिरेव कर्तव्य इति सिद्धम् ।  
+ननु ब्रह्मविदः स्वज्ञानदग्धाखिलकर्मणः कर्माभावात्कुतो भाविशरीरस्मृतिस्तत्प्राप्तिश्चेतिचेत् कर्मगतेर्विचित्रत्वात् तत्तत्त्वमवगन्तुं न शक्यते तर्हि तथाविधकर्मगत्या मरणकाले ब्रह्मानुसंधिरपि निरुद्धः स्यादितिचेन्न । प्राक्कालेनाभ्यासयोगबलेन योगी ब्रह्मस्वरूपानुलीनान्तःकरणतया स्वयं प्राणवेदनात्रत् कर्म तत्कार्यं च न मनुते । यथा मद्यरसंवेगेन तत्पायी प्रारब्धकृतं बाह्यं किंचिन्न मनुते किंतु मद्यरसवेगेन प्राप्तमेव कार्यं करोति तद्वदयमप्यभ्यासयोगबलेन ब्रह्मैव ध्यायति ब्रह्मैव गच्छतीत्याशयेनाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तस्मादिति । यस्मादेवं तस्मात्कारणात् त्वं वासुदेवे मय्यर्पितं संकल्पादिवृत्तिशून्यं मनो विषयाकारपरिणतिविनिर्मुक्तं ब्रह्माकारपरिणता बुद्धिश्च यस्य स त्वं मय्यर्पितमनोबुद्धिः सन् सर्वेषु कालेषु सुप्तेरुत्थाय पुनः सुप्त्यन्तं प्रत्यगभिन्नं ब्रह्मैवाहमस्मीति मामनुस्मर । यत एवं सर्वदा स्मरणं चित्तशुद्धिं विना न घटते, अतश्चित्तशुद्धयर्थं युध्य च युध्यस्वेत्यर्थः । एवं स्वधर्मानुष्ठानेन शुद्धान्तःकरणो भूत्वा मत्स्मृतिमनवरतमेत्य प्रत्यगानन्दाभिन्नपरमानन्दं मामेवैष्यसि । सकलनिगममौलिसंमतत्वेन प्रसिद्धे निःसंशये ऽर्थे संशयो न कार्य इत्यर्थः ।  
+एवं सर्वदा स्मरणस्य बहिरङ्गसाधनं युध्य चेति स्वाश्रमोचितनिष्कामकर्मानुष्ठानमुक्त्वा तदन्तरङ्गसाधनमभ्यासयोगमादिशति—
 </details>
 </details>
 
@@ -244,6 +267,11 @@ Therefore no combination is involved here.\] Besides,
 इत्येवरूपादभिधानादित्यर्थः। वासितत्वं संस्कृतत्वम्। तस्मिन्
 भावस्तद्भावस्तेन भावित इति मनोधर्मेणात्मोपचर्यते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Therefore, at all times remember Me and fight; having set thy mind and heart upon Me, thou shalt only come to Me; and there is no doubt.
+</details>
 </details>
 
 </div>
@@ -261,6 +289,21 @@ Therefore no combination is involved here.\] Besides,
 <details><summary>शङ्करनारायणः</summary>
 
 8.5-7 Antakale etc., upto asamsayam. At the time of departure also : i.e., not only as longs as \[one is\] in the healthy and unmolested condition. Me alone : Me, with all attributes undistinguished. But at the time of unhealthy state (at the time of death) of a person, how cloud the Bhagavat enter the path of his memory, when all the activities of the senses of that person have totally ended ; Hence \[to achieve this result the Lord\] teaches also the means or device by 'Therefore' etc.: The Bhagavat surely, on His own accord, becomes \[even at the time of death\] the object of memory of that person from whose heart (mind) the Bhagavat has never gone away in any cirucumstance connected with the mundane life also; who has \[thus\] renounced all his actions to the Bhagavat alone; and who is full of (fully absorbed in) the Bhagavat. For this end, the means is to remain constantly absorbed in the thought of the Bhagavat. That is why He Says : 'With whatever object the internal organ of a person is filled up always, that object alone is remembered by him at the time of death, and the state of that being alone is attained \[by him\]. Hence, let a person, by all means, have Me alone as his goal and be desirous of attaining Me'. This is the idea here. The idea \[intended here\] is certainly not 'What is remembered, without fail, at the last moment that being alone is attained by him'. Because in that case the attainment of the man of wisdom would also be just like that of an ignorant man. For, the former too \[at the time of death\] gets \[complete\] dulness of mind that is benumbed by the disorder (or defect) of he elements existing in his entire body. Certainly it is not proper to accept this here. For, it would go agains the authority of the scriptures. For, the fact is- 'He who has attained liberation simultaneously with realisation \[of the Self\], and whose sorrows \[therefore\] have been destroyed - he attains completely unity \[with the Absolute\] even though \[at the time of death\] he has lost his memory and abandons his body in a sacred place or in the house of a dog-cooker (i.e., man of a low tribe)'. (PS, 83). Therefore the matter-of-fact statement (or explanation) and injunction \[that are meant here\] are the following : If a person's internal organ is absorbed incessantly in the thought of a particular being, the same being is attained by him at end after departure. It is immaterial whether \[at the time of departure\] that being is remembered or not. This secondary importance \[of the remembrance\] is indicated by the word api 'also'. The word va 'or' makes it clear that the rememberance does not exist in each and every case. The Sage (Vyasa) himself clarifies his idea 'Let a man always remain by all means keeping Me (the Absolute Lord) as his supreme goal'. Since the Sage says : 'Therefore at all times keep Me (the Absolute) in your mind'. Therefore, the following is the combination of words \[of the verse intended here\] : If a person, remembering always, or at the last moment - the use of or denotes 'or not remembering \[at the last moment\]' - a particular being, leaves his body, he attains that particular being alone. For, he is always absorbed in the thought of that being. But others \[interpret the verses as follows\] : When one leaves his body as the end, just at the moment of leaving the body i.e., at that moment which is not cognizable to the perceivers like relatives, sons etc. \[standing nearby\]; at that moment that comes last after the limb-movements, like \[heavy\] breathing, exertion, hiccup, convulsive utterance etc., \[have endred\]; at that fraction of time when the bondage of pleasure, pain and bewilderment is weakened as a result of the weakening of the control of the bodily strength; at that time that goes by the term dehatyajana 'the moment of casting the body off'; at that moment whatsoever being a person remembers, his nature becomes entriely identical with that being, favoured (taken as an object) by the First Consiousness. the cause for remembering \[the Lord\] at that moment is to remanin ever absorbed in the thought of Him. The word tyajati \[of verse 6\] is to be construed as the seventh case \[meaning 'at the time of abandoning'\]. Hence, the purport \[of the passage\] is only what has been said above. What is the use of such a remembrance of Him at the last moment ; But, who told that \[there\] is a use \[for it\] ; But, the remembrance is certainly brought about as a natural course at the last moment. But this \[proposition\] would lead to an undersirable conseence. For, it has been observed that a person \[usually\] remberances at the last moment either the maintenance of his children, wife and relatives, or drinking of cold water and so on. So, he would become identical with those things. It is not so. The moment, you speak of, is not the last moment. For, at that moment the existence of body is being clearly felt. Really that last moment, which we would like to speak of, can't be perceived by persons like you. In what form alone the remembrance should be there at the last moment is decided by \[its cause\], a potential mental impression certainly arising at that time - even though it is far off - according to the general principle : 'The remembrance and the potential mental impression \[that causes it\] being identical in form, there should be a seential immediacy \[between them\], even though they are removed \[from one another\] by many births, by long distance and by long passage of time'. (YS, IV, 9). Thus, depending on the potential mental impression, there arises remembrance of a particular being, and becuase of its remembrance one attains the identity of that being. However in the case of certain body the same \[process\] is accidentally indicated even at the stage of healthy body-condition. See for example, the remembrance of a deer etc., \[both in the healthy conditions and in the dying moment\] and the conseential attainment of the deerhood, as described in the Puranic literature. That is why api ca 'and also' is employed in \[the statement\] like 'and also at the time of journey.' Therefore, those who constantly think of the Bhagavat with intention 'Let us become this Being'; they attain \[in the following order\] the identity with Absolute Lord, of the exclusive nature of Consciousness : \[First\] there arises the thought (smarana) of the Lord at the moment when the bodily existence is felt; then at that unperceivable last moment the potential mental impression, born of the said thought, gives rise to the remembrance of the Lord by striking down all the other potential mental impressions, according to the principle : 'The potential mental impression, born therefrom , make all other potential mental impressions powerless (YS., I, 50). Then only at the moment of the fall of the body, because at that time the mental impression created by \[the sense of\] time has come to an end and because the differences of the objects like 'this', 'that' etc., are not felt-at that moment he attains identity with the Lord. This much of discussion is enough. Without doubt (verse 7) : one should not entertain any doubt in this regard.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तस्मात् सर्वेषु कालेषु मामनुस्मर युध्य च ।  
+मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम् ॥ ७ ॥
+
+तस्मात् उक्तात् कारणादाप्तोपदेशप्राप्तिक्षणात् प्रभृति सर्वेषु  
+कालेषु कालशब्द उपलक्षणार्थस्तेन सर्वेसु देशेषु सर्वेषु आकारेषु  
+सर्वासु अवस्थासु यथाप्रतिपादितस्वरूपं मां परमात्मानं  
+परमेश्वरं अनुस्मर संचिन्तय  
+मत्स्वरूपध्यानानुपरतनिविडावधानो भव, युद्ध्य च स्वकर्म  
+अनुतिष्ठ च येन मयि यथोक्तेन प्रकारेण नित्यविनिवेशितान्तःकरणो  
+निःसंशयं मामेवैष्यसि मदभेदं प्राप्स्यसि अहमेव  
+भविष्यसीत्यर्थः ॥ ७ ॥
 </details>
 </details>
 
@@ -338,6 +381,16 @@ having your mind and intellect dedicated to Me, you will doubtlessly attain Me a
 shalt come to; असंशयम् doubtless.Commentary The whole mental machinery should be dedicated to the Lord. You must work with the mind and intellect devoted to Him.Fight Perform your own Dharma; the duty of a Kshatriya. It will purify your heart and you will attain to knowledge and come to Me. The term fight is Upalakshana (suggestive). It means Do your duties according to your caste and order of life.
 VarnashramaDharmas (the duties pertaining to the various castes and orders of life) and NityaNaimittika Karmas are the Upalakshanas (factors suggested or alluded to).The ChittaVritti which is of the form of the object meditated upon is the Bhavana. (ChittaVrittis is mental modification). The Bhavana is for those who practise Saguna Upasana.
 Bhavana at the time of separtion of the body is not necessary for a sage or a Jnani who has attained to the knowledge of the Self or Selfrealisation. (Cf.IX.34XII.8;11)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore, remember Me at all times and fight; with your mind and intellect devoted to Me, shall attain Me alone—there is no doubt about this.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore, at all times remember me, and engage in battle. Fixing your mind and understanding on me, you will come to me, there is no doubt.
 </details>
 </details>
 

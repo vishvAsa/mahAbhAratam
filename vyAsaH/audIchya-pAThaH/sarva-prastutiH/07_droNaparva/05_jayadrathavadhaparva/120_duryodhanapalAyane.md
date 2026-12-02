@@ -29,6 +29,11 @@ title_full = "120 सात्यकिद्वारा दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, Having the vanquished the Yavanas and the Kamvojas that foremost of car-warriors, viz., Yuyudhana, proceeded towards Arjuna, right through the midst of thy troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जित्वा यवन काम्बोजान् युयुधानस्ततोऽर्जुनम्।  
@@ -74,6 +79,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a hunter slaying deer, that tiger among men, (Satyaki), endued with beautiful teeth, clad in excellent armour, and owning a beautiful standard, slew the Kaurava troops and inspired them with fear. Proceeding on his car, he shook his bow with great force, that bow, the back of whose staff was decked with gold, whose toughness was great, and which was adorned with many golden moons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रथेन चरन् मार्गान् धनुरभ्रामयद् भृशम्।  
@@ -93,6 +103,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His arms decked with golden Angadas, his head-gear adorned with gold; his body clad in golden mail, his standard and bow also was so embellished with gold, that he shone like the summit of Meru.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +149,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Himself shedding such effulgence, and bearing that circular bow in his hand, he looked like a second sun in autumn, That bull among men, possessing the shoulders and the tread and eyes of a bull, looked in the midst of thy troops, like a bull in a cow-pen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृषभस्कन्धविक्रान्तो वृषभाक्षो नरर्षभः ।  
@@ -154,6 +174,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy warriors approached him from desire of slaughter like a tiger approaching the leader, with rent temples, of an elephant-herd, standing proudly in the midst of his herd, resembling as he did and possessed as he was of the tread of an infuriated elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +208,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, after he had passed through Drona's division, and the unfordable division of the Bhojas, after he had forded through the sea of Jalasandha's troops as also the host of the Kamvojas, after he had escaped the alligator constituted by Hridika's son, after he had traversed those ocean-like host, many car-warriors of thy army, excited with wrath, surrounded Satyaki.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +246,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Duryodhana and Chitrasena and Duhsasana and Vivinsati, and Sakuni and Duhsaha, and the youthful Durdharshana, and Kratha, and many other brave warriors well-conversant with weapons and difficult of defeat, wrathfully followed Satyaki from behind as he proceeded onwards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनश्चित्रसेनो दुःशासनविविंशती ॥ १० ॥  
@@ -246,6 +281,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O sire, loud was the uproar that arose among thy troops, resembling that of the ocean itself at full tide when lashed into fury by the tempest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शब्दो महानासीत् तव सैन्यस्य मारिष ॥ १२ ॥  
@@ -271,6 +311,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding all those warriors rushing at him, that bull among the Sinis smilingly addressed his charioteer, saying, 'Proceed slowly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +346,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Dhartarashtra force, swelling (with rage and pride), and teeming with elephants and steeds and cars and foot-soldiers, that is rushing with speed towards me, filling the ten points of the compass with deep roar of its cars, O charioteer, and causing the earth, the welkin, and the very seas, to tremble, therewith,--this sea of troops, O driver, I will resist in great battle, like the continent resisting the ocean swelling to its utmost height at full moon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +385,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, O charioteer, my prowess which is equal to that of Indra himself in great battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +444,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will consume this hostile force by means of my whetted arrows. Behold these foot-soldiers and horsemen and car-warriors, and elephants slain by me in thousands, their bodies pierced with my fiery arrows.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं ब्रुवतस्तस्य सात्यकेरमितौजसः ॥ १९ ॥  
@@ -418,6 +478,13 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While saying these words (unto his charioteer), those combatants from desire of battle, speedily came before Satyaki of immeasurable prowess. They made a loud noise, saying as they came, 'Slay, Rush, Wait, See, See!' Of those brave warriors that said these words, Satyaki, by means of his sharp arrows, slew three hundred horsemen and four hundred elephants. The passage at arms between those united bowmen (on the one side) and Satyaki (on the other) was exceedingly fierce, resembling that between the gods and the Asuras (in days of old). An awful carnage set in. The grandson of Sini received with his shafts resembling snakes of virulent poison that force, O sire, of thy son which looked like a mass of clouds. Shrouding every side, in that battle with his arrowy downpours, that valiant hero, O monarch, fearlessly slew a large number of thy troops. Exceedingly wonderful, O king, was the sight that I witnessed there, viz., that not an arrow even, O lord, of Satyaki failed in effect. That sea of troops, abounding in cars and elephants and steeds, and full of waves constituted by foot-soldiers, stood still as soon as it came in contact with the Satyaki continent.
+
+That host consisting of panic-stricken combatants and elephants and steeds, slaughtered on all sides by Satyaki with his shafts repeatedly turned round, and wandered hither and thither as if afflicted with the chilling blasts of winter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -567,6 +634,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We saw not foot-soldiers or car-warriors or elephants or horsemen or steeds that were not struck with Yuyudhana's arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभ्राम तत्र तत्रैव गावः शीतार्दिता इव।  
@@ -594,6 +666,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Not even Phalguna, O king, had caused such a carnage there as Satyaki, O monarch, then caused among those troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तादृक् कदनं राजन् कृतवांस्तत्र फाल्गुनः ॥ २९ ॥  
@@ -619,6 +696,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That bull among men, viz., the dauntless grandson of Sini, endued with great lightness of hand and displaying the utmost skill, fighteth, surpassing Arjuna himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +728,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Duryodhana pierced the charioteer of Satwata with three keen shafts and his four steeds with four shafts. And he pierced Satyaki himself with three arrows and once again with eight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +763,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Duhsasana pierced that bull among the Sinis with sixteen arrows. And Sakuni pierced him with five and twenty arrows and Chitrasena with five.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनः षोडशभिर्विव्याध शिनिपुङ्गवम् ।  
@@ -696,6 +788,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Duhsasana pierced Satyaki in the chest with five and ten arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -724,6 +821,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That tiger amongst the Vrishnis then, thus struck with their arrows, proudly pierced every one of them, O monarch, with three arrows. Deeply piercing all his foes with shafts endued with great energy, the grandson of Sini, possessed of great activity and prowess, careered on the field with the celerity of a hawk.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाढविद्धानरीन् कृत्वा मार्गणैः सोऽतितेजनैः ॥ ३५ ॥  
@@ -749,6 +851,13 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cutting off the bow of Suvala's son and the leathern fence that cased his hand.
+
+Yuyudhana pierced Duryodhana in the centre of the chest with three shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +885,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he pierced Chitrasena with a hundred arrows, and Duhsaha with ten. And that bull of Sini's race then pierced Duhsasana with twenty arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रसेनं शतेनैव दशभिर्दुःसहं तथा ॥ ३७ ॥  
@@ -802,6 +916,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy brother-in-law (Sakuni) then, O king, taking up another bow, pierced Satyaki with eight arrows and once more with five. And Duhsasana pierced him with three.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -833,6 +952,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Durmukha, O king, pierced Satyaki with a dozen shafts. And Duryodhana, having pierced Madhava with three and seventy arrows, then pierced his charioteer with three keen shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्मुखश्च द्वादशभी राजन्‌ विव्याध सात्यकिम्।  
@@ -859,6 +983,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Satyaki pierced each of those brave and mighty car-warriors vigorously contending in battle together with five shafts in return.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -938,6 +1067,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the foremost of car-warriors, (viz., Yuyudhana) speedily struck thy son's charioteer with a broad-headed shaft; whereupon, the latter deprived of life, fell down on the earth. Upon the fall of the charioteer, O lord, thy son's car was taken away from the battle by the steeds yoked thereto, with the speed of the wind. Then thy sons, O king, and the other warriors, O monarch, setting their eyes, on the king's car fled away in hundreds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तव सुता राजन् सैनिकाश्च विशाम्पते ॥ ४४ ॥  
@@ -964,6 +1098,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that host fly away, O Bharata, Satyaki covered it with showers of keen shafts whetted on stone and equipped with wings of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्रुतं तत्र तत् सैन्यं दृष्ट्वा भारत सात्यकिः ॥ ४५ ॥  
@@ -989,6 +1128,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Routing all thy combatants counting by thousands, Satyaki, O king, proceeded towards the car of Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1035,6 +1179,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, thy troops worshipped Yuyudhana, beholding him shooting arrows and protecting his charioteer and himself as he fought in battle.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

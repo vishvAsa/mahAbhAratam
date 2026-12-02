@@ -29,6 +29,11 @@ title_full = "081 युद्धके लिये सहदेव तथा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sahadeva said, 'What hath been said by the king is, indeed, eternal virtue, but thou, O chastiser of foes, shouldst act, in such a way that war may certainly happen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेतत् कथितं राज्ञा धर्म एष सनातनः।  
@@ -54,6 +59,11 @@ _सहदेव बोले—_ शत्रुदमन श्रीकृष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even if the Kauravas express their desire for peace with the Pandavas, still, O thou of Dasarha's race, provoke thou a war with them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि प्रशममिच्छेयुः कुरवः पाण्डवैः सह।  
@@ -73,6 +83,11 @@ _सहदेव बोले—_ शत्रुदमन श्रीकृष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having seen, O Krishna, the princess of Panchala brought in that plight into the midst of the assembly, how can my wrath be appeased without the slaughter of Suyodhana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +145,13 @@ _सहदेव बोले—_ शत्रुदमन श्रीकृष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O Krishna, Bhima and Arjuna and king Yudhishthira the just are disposed to be virtuous, abandoning virtue I desire an encounter with Duryodhana in battle.'
+
+"Satyaki said, 'The high-souled Sahadeva, O thou of mighty arms, hath spoken the truth. The rage I feel towards Duryodhana can be appeased only by his death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यमाह महाबाहो सहदेवो महामतिः।  
@@ -155,6 +177,11 @@ _सात्यकिने कहा—_ महाबाहो! परम ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dost thou not remember the rage thou too hadst felt upon beholding in the woods the distressed Pandavas clad in rags and deer-skins?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जानासि यथा दृष्ट्वा चीराजिनधरान् वने।  
@@ -174,6 +201,11 @@ _सात्यकिने कहा—_ महाबाहो! परम ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O foremost of men, all the warriors assembled here unanimously subscribe to what the heroic son of Madri, fierce in battle, hath said!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +232,11 @@ _सात्यकिने कहा—_ महाबाहो! परम ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'At these words of the high-souled Yuyudhana, a leonine roar was set up by all the warriors assembled there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं वदति वाक्यं तु युयुधाने महामतौ।  
@@ -219,6 +256,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the heroes, highly applauding those words of Satyaki, praised him, saying, 'Excellent! Excellent!' And anxious to fight, they all began to express their joy.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

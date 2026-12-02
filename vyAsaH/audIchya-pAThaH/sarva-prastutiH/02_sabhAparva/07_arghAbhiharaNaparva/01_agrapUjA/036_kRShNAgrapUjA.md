@@ -53,6 +53,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ततोऽभिषेचनीयेह्नि ब्राह्मणा राजभिः सहेत्यादिका शिशुपालवधान्ता दशाध्यायी नानाविधमतभेदोपन्यासपूर्वकं कृष्णशिशुपालरूपकेण ब्रह्मणि जीवस्य महाकाशमठाकाशन्यायेन लयं दर्शयति । तत्र कथापक्षे प्रत्यक्षवृत्यैव लभ्योऽर्थः स्पष्टः । अध्यात्मपक्षे तु परोक्षवृत्तिलभ्यतया तत्त्वं दुर्व्याख्येयमिति । तदेव प्रकाश्यते अभिषेचनीये राजसूयाङ्गभूते सोमयागविशेषे ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अन्तर्वेदिं इत्यत्र ऽवेदिः परिष्कृता भूमिःऽ इति वचनात् ब्राह्मणानामुपवेशार्थं शालान्तरालब्धता भूमिः अन्तर्वेदिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -66,6 +71,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Arghyaharana Parva)
+
+"Vaisampayana said,--On the last day of the sacrifice when the king was to be sprinkled over with the sacred water, the great Brahmana Rishis ever deserving of respectful treatment, along with the invited kings, entered together the inner enclosure of the sacrificial compound. And those illustrious Rishis with Narada as their foremost, seated at their ease with those royal sages within that enclosure, looked like the gods seated in the mansion of Brahma in the company of the celestial Rishis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +114,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 एवमेतदिति स्वपक्षस्थापनं न चाप्येवमिति परपक्षदूषणम् एवं प्रतिवादिपक्षेऽपि। बहवस्तु सामान्याः वितण्डां स्वपक्षपरपक्षस्थापनाहीनां कथाम् ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कर्मान्तरम् इत्यत्र अन्यदन्यत्कर्म कर्मान्तरम् ।
+
+वितण्डानाः परस्परम् इत्यत्र एवमेतत्, एतदेव च नेत्याद्याकारेण वितण्डावादं कुर्वन्तः जजल्पुरिति पूर्वेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -137,6 +156,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with immeasurable energy those Rishis, having obtained leisure, started various topics of conversation. 'This is so,' 'This is not so,' 'This is even so.' 'This cannot be otherwise,'--thus did many of them engage in discussions with one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र मेधाविनः केचिदर्थमन्यैरुदीरितम् ।  
@@ -162,6 +186,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some amongst the disputants, by well-chosen arguments made the weaker position appear the stronger and the stronger the weaker.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिद् धर्मार्थकुशलाः केचित् तत्र महाव्रताः।  
@@ -181,6 +210,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some disputants endued with great intelligence fell upon the position urged by others like hawks darting at meat thrown up into the air, while some amongst them versed in the interpretations of religious treatises and others of rigid vows, and well-acquainted with every commentary and gloss engaged themselves in pleasant converse. And, O king, that platform crowded with gods, Brahmanas and great Rishis looked extremely handsome like the wide expanse of the firmament studded with stars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +236,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O monarch, there was then no Sudra near that platform of Yudhisthira's mansion, nor anybody that was without vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तस्यां संनिधौ शूद्रः कश्चिदासीन्न चाव्रती।  
@@ -222,6 +261,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And Narada, beholding the fortunate Yudhisthira's prosperity that was born of that sacrifice, became highly gratified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां तु लक्ष्मीवतो लक्ष्मीं तदा यज्ञविधानजाम्।  
@@ -241,6 +285,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that vast concourse all the Kshatriyas, the Muni Narada, O king of men, became thoughtful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +316,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull amongst men, the Rishi began to recollect the words he had heard of old in the mansion of Brahma regarding the incarnation on earth of portions of every deity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सस्मार च पुरा वृत्तां कथां तां पुरुषर्षभ।  
@@ -287,6 +341,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And knowing, O son of the Kuru race, that that was a concourse (of incarnate) gods, Narada thought in his mind of Hari with eyes like lotus-petals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानां संगमं तं तु विज्ञाय कुरुनन्दन।  
@@ -306,6 +365,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He knew that that creator himself of every object one, that exalted of all gods--Narayana--who had formerly commanded the celestials, saying,--'Be ye born on earth and slay one another and come back to heaven'--that slayer of all the enemies of the gods, that subjugator of all hostile towns, in order to fulfil his own promise, had been born in the Kshatriya order.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +441,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Narada knew that the exalted and holy Narayana, also called Sambhu the lord of the universe, having commanded all the celestials thus, had taken his birth in the race of Yadus and that foremost of all perpetuator of races, having sprung from the line of the Andhaka-Vrishnis on earth was graced with great good fortune and was shining like the moon herself among stars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षितावन्धकवृष्णीनां वंशे वंशभृतां वरः।  
@@ -396,6 +465,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Narada knew that Hari the grinder of foes, whose strength of arm was ever praised by all the celestials with Indra among them, was then living in the world in human form.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +491,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh, the Self-Create will himself take away (from the earth) this vast concourse of Kshatriyas endued with so much strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो बत महद्भूतं स्वयंभूर्यदिदं स्वयम्।  
@@ -432,6 +511,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 महद्भूत महाविष्णुः स्वयम्भूः अस्मदादिवच्छरीरव्यपाश्रयत्वेनापि भवनं न सहते इत्यर्थः । आदास्यति आच्छेत्तुमिच्छति पुनरिति असकृदेतदनेन कर्म कृतमस्तीत्ति सूचितम् ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आदास्यति ‘दो अवखण्डने’ इति धातोः आ समन्तात् संहरिष्यति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -443,6 +527,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such was the vision of Narada the omniscient who knew Hari or Narayana to be that Supreme Lord whom everybody worshipped with sacrifice. And Narada, gifted with great intelligence and the foremost of all persons and conversant with morality, thinking of all this, sat at that sacrifice of the wise king Yudhisthira the just with feelings of awe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +558,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 धर्मविदां श्रेष्ठो नारदः धर्मराजस्य यज्ञैरीज्यम् ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यज्ञैरिज्यम् इत्यत्र इज्यं पूजायोग्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -478,6 +572,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then Bhishma, O king, addressing king Yudhisthira the just, said, "O Bharata, let Arghya (an article of respect) be offered unto the kings as each of them deserveth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +597,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen, O Yudhishthira, the preceptor, the sacrificial priest, the relative, the Snataka, the friend, and the king, it hath been said are the six that deserve Arghya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +628,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wise have said that when any of these dwell with one for full one year he deserveth to be worshipped with Arghya. These kings have been staying with us for some time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतानर्घ्यानभिगतानाहुः संवत्सरोषितान् ।  
@@ -543,6 +652,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O king, let Arghyas be procured to be offered unto each of them. And let an Arghya be presented first of all unto him among those present who is the foremost.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +687,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Hearing these words of Bhishma, Yudhishthira said--'O Grandsire, O thou of the Kuru race, whom thou deemest the foremost amongst these and unto whom the Arghya should be presented by us, O tell me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +724,11 @@ _युधिष्ठिरने पूछा—_ कुरुनन्दन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued,--Then, O Bharata, Bhishma the son of Santanu, judged it by his intelligence that on earth Krishna was the foremost of all. And he said--'As is the sun among all luminous objects, so is the one (meaning Krishna) (who shines like the sun) among us all, in consequence of his energy, strength and prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -645,6 +769,11 @@ _वैशम्पायनजी कहते हैं—_ तब महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And this our sacrificial mansion is illuminated and gladdened by him as a sunless region by the sun, or a region of still air by a gust of breeze.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ह्येषां समस्तानां तेजोबलपराक्रमैः।  
@@ -674,6 +803,11 @@ _भीष्मने कहा—_ कुन्तीनन्दन! ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus commanded by Bhishma, Sahadeva endued with great prowess duly presented the first Arghya of excellent ingredients unto Krishna of the Vrishni race. Krishna also accepted it according to the forms of the ordinance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै भीष्माभ्यनुज्ञातः सहदेवः प्रतापवान्।  
@@ -694,6 +828,11 @@ _भीष्मने कहा—_ कुन्तीनन्दन! ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But Sisupala could not bear to see that worship offered unto Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिजग्राह तत् कृष्णः शास्त्रदृष्टेन कर्मणा।  
@@ -713,6 +852,11 @@ _भीष्मने कहा—_ कुन्तीनन्दन! ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this mighty king of Chedi, reproving in the midst of that assembly both Bhishma and. Yudhishthira, censured Vasudeva thereafter."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

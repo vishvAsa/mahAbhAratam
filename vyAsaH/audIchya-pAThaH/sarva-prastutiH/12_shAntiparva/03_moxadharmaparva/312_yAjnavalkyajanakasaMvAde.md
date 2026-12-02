@@ -29,6 +29,11 @@ title_full = "312 संहारक्रमका वर्णन"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yajnavalkya said, Listen to me, O foremost of men, as I tell thee what the duration of time is in respect to the Unmanifest (or the Supreme Purusha). Ten thousand Kalpas are said to constitute a single day of his.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्त्वानां सर्वसंख्या च कालसंख्या तथैव च।  
@@ -69,6 +74,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The duration of his night is equal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहःक्षयमथो बुद्‌ध्वा निशि स्वप्नमनास्तथा।  
@@ -89,6 +99,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When his night expires, he awakes, O monarch, and first creates herbs and plants which constitute the sustenance of all embodied creatures. He then creates Brahman who springs from a golden egg. That Brahman is the form of all created things, as has been heard by us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शतसहस्रांशुरव्यक्तेनाभिचोदितः ।  
@@ -108,6 +123,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having dwelt for one whole year within that egg, the great ascetic Brahman, called also Prajapati (Lord of all creatures), came out of it and created the whole Earth, and the Heaven above. The Lord then, it is read in the Vedas, O king, placed the sky between Heaven and Earth separated from each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +169,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seven thousand and five hundred Kalpas measure the day of Brahman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगद् दग्ध्वामितबलः केवलां जगतीं ततः।  
@@ -168,6 +193,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Persons conversant with the science of Adhyatma say that his night also is of an equal duration. Brahmana, called Mahan, then creates Consciousness called Bhuta and endued with excellent essence. Before creating any physical bodies out of the ingredients called the Great elements, Mahan or Brahma, endued with penances, created four others called his sons. They are the sires of the original sires, O Best of kings, as heard by us. It hath been also heard by us, O monarch that the senses (of knowledge) along with the four inner faculties, have sprung from the (five Great elements called) Pitris, and that the entire universe of mobile and immobile Beings has been filled with those Great elements. The puissant Consciousness created the five Bhutas. These are Earth, Wind, Space, Water, and Light numbering the fifth. This Consciousness (who is a Great Being and) from whom springs the third creating, has five thousand Kalpas for his night, and his day is of equal duration. Sound, Touch, Form, Taste, and Scent,--these five are called Visesha. They inhere into the five great Bhutas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +221,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All creatures, O king, incessantly pervaded by these five, desire one another's companionship, become subservient to one another; and challenging one another, transcend one another; and led by those immutable and seductive principles, creatures kill one another and wander in this world entering into numerous orders of Being.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमप्रमेयोऽतिबलं ज्वलमानं विभावसुम् ।  
@@ -213,6 +248,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Three thousands of Kalpas represent the duration of their day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमप्रतिबलं भीममाकाशं ग्रसतेऽऽत्मना ।  
@@ -232,6 +272,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The measure of their night also is the same. The Mind roveth over all things, O king, led on by the Senses. The Senses do not perceive anything. It is the Mind that perceives through them. The Eye sees forms when aided by the Mind but never by itself. When the Mind is distracted, the Eye fails to perceive with even the objects fully before it. It is commonly said that the Senses perceive. This is not true, for it is the Mind that perceives through the Senses. When the cessation takes place of the activity of the Mind, the cessation of the activity of the Senses follows. That is the cessation of the activity of the Senses which is the cessation of the activity of the Mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +342,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should thus regard the Senses to be under the domination of the Mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समभवत् सर्वमक्षयाव्ययमव्रणम् ।  
@@ -316,6 +366,21 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the Mind is said to be the Lord of all the Senses. O thou of great fame, these are all the twenty Bhutas in the Universe.'" [^g12_12_312_1_n1] [^g12_12_312_1_n2] [^g12_12_312_1_n3] [^g12_12_312_1_n4] [^g12_12_312_1_n5]
+
+[^g12_12_312_1_n1]: Rishi here means Mahan or Great. Consciousness is said to have an excellent essence, and is also a Bhuta because of its capacity to produce the Great Bhutas, five in number.
+
+[^g12_12_312_1_n2]: These, the commentator explains, are Mind, Buddhi or Understanding Consciousness, and Chitwa, considered as Vyashti instead of as Samashthi. These are the sires of the primeval sires, i.e., from these sprung the Mahabhutas or Great creatures (viz., the five primal elements).
+
+[^g12_12_312_1_n3]: Devah's is explained by the commentator as meaning the Senses and the four inner faculties. Devaih he thinks, refers to the Bhutas or Great elements. Literally rendered, the verse would read as 'the Devas are the Children of the Pitris; with the Devas, all the worlds of Mobile Being have been covered.' It is not safe to reject the learned commentator.
+
+[^g12_12_312_1_n4]: These two verses refer to the power of the attributes of sound etc., over Jiva. Loves and hates, and all kinds of relationship of Jiva are due to the action of the attributes named.
+
+[^g12_12_312_1_n5]: The duration here given has reference to the day and the night of the Mahabhutas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

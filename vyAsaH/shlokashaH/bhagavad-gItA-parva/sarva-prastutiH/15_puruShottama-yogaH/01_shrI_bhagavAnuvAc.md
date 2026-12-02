@@ -51,6 +51,11 @@ title = "01 श्री भगवानुवाच"
 'branches below' ending with denizens like men, animals, beasts, worms,
 insects, birds and immovables. It is 'immutable' since it cannot be felled, being of the form of a continual flow. It can be felled only at the dawn of perfect knowledge which causes detachment. They say that the leaves of this Asvattha tree constitute the Vedas. 'The Vedas are said to be the leaves', since this tree of Samsara increases by actions prompted by worldly desires as taught in certain Srutis as, 'He who desires prosperity should sacrifice a white animal to Vayu' (Taitt. Sam., 2.1.1) and 'The desirer of offspring shall offer to Indra and Agni a sacrifice with eleven cups of rice-cakes' (Ibid., 2.2.1). Indeed the tree flourishes with the help of leaves. He who knows the Asvattha of such a nature 'knows the Vedas'. The Vedas also set forth the means of felling this tree of Samsara. He who understands this is called the knower of the Vedas, since knowledge of the nature of the tree to be cut off is helpful to the knowledge concerning the means of felling the tree. This tree spreads downward with men etc., who are the products of their Karma, as branches. It again spreads above into Gandharvas, Yaksas, gods, etc. They are nourished by the Gunas of Sattva etc. They have tender shoots augmented by sense-objects. How does this happen; Sri Krsna explains:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'With root above and branches below, they speak of an Aṣvattha Treefootnote{For yogic interpretation of this Symbol consult Uttara-Gīta : ch : II-15, 17. Also see Simon Magus, p: 78.} indestructible, of which the leaves are the Vedas. Whoso knows this knows the Vedas.'
+</details>
 </details>
 
 </div>
@@ -360,6 +365,7 @@ presented:
 समूलवृक्षज्ञानं स्तौति स वेदविदिति।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 यस्मात् प्राणिनां कर्मिणां कर्मफलं, ज्ञानिनां ज्ञानफलं च मदधीनम् ईश्वरायत्तम् , अतः तस्माद् भक्तियोगेन ये मां सेवन्ते ते मम प्रसादाज्ज्ञानप्राप्तिक्रमेण गुणातीताः जीवन्मुक्ताः सन्तो मोक्षं गच्छन्ति। यस्मादेवं मां केवलं भजन्त एव मोक्षं गच्छन्ति, तस्मादात्मनो ममैवं वक्ष्यमाणविधं तत्त्वं सम्यग् विजानन्तो मोक्षं गच्छन्तीति किमु वक्तव्यम्? इत्यतः भगवत्तत्त्वज्ञानस्य मोक्षहेतुत्वादित्यर्थः। अर्जुनेनापृष्टमप्यात्मनस्तत्त्वं विवक्षुःसन् भगवानुवाच— ऊर्ध्वमूलमित्यादिपञ्चदशाध्यायम्। तत्रेति। अध्याये। तावदिति। आदौ वैराग्यहेतोः वैराग्यार्थं वृक्षरूपकल्पनया संसाररूपं वर्णयति संसारवृक्षं कथयतीत्यर्थः। किं फलं वैराग्यादत आह— विरक्तस्येति। संसाराद् विरक्तस्यैव भगवत्तत्त्वज्ञानेऽधिकारः, अन्यस्य संसारासक्तस्य नाधिकारः। अत एव हि संसारं परित्यज्य व्रजन्ति परिव्राजकास्तत्त्वज्ञानलाभार्थम्। गृहिणां हि कुटुम्बपोषणासक्तचेतसां पुत्रादिजन्ममरणादिप्रयुक्तसुखदुःखविक्षिप्तचेतसां च कामातुराणां कथं वेदान्तश्रवणादिकं सम्भवेत्? न कथमपीति भावः। 
@@ -412,6 +418,23 @@ presented:
 
 [[७७४]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Blessed Lord said: They speak of the indestructible Asvattha having its root above and branches below, whose leaves are the metres. He who knows it knows the Vedas.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ऊर्ध्वमिति । ऊर्ध्वमूलं अव्यक्तमहदादेरपि परममहत्त्वेनातिसूक्ष्मत्वेन प्रकाशकत्वेन सर्वास्पदत्वेन सर्वव्यापकत्वेन सर्वकारणत्वेन च परं ब्रह्मोर्ध्वमित्युच्यते । सर्वोत्तमत्वाद्व्रह्मण ऊर्ध्वमिति व्यपदेशः । ऊर्ध्वमुच्छ्रितमुत्कृष्टतमं यत्परं ब्रह्म तदेव मायाशबलं मूलं बीजं यस्य स ऊर्ध्वमूलः संसारवृक्षः श्रुतिप्रसिद्धः । ‘ऊर्ध्वमूलोऽवाक्शाख एषोऽश्वत्थः सनातनः’ इति । ‘ऊर्ध्वमूलमवाक्शाखं वृक्षं यो वेद संप्रति’ इति च श्रुतेः । यथा वटस्य बीजमव्यक्तमतिसूक्ष्ममविज्ञेयमपारशक्तिसंपन्नं च तथा जगद्बीजमव्यक्तं ब्रह्माप्यतिसूक्ष्ममविज्ञेयमपारशक्तिसंपन्नं च भवति । तत एवातिविस्तरोऽतिविचित्रः संसारवृक्षस्तं अधःशाखं अव्यक्तान्महन्महतोऽहंकारोऽहंकारातपञ्चतन्मात्राणि पञ्चतन्मात्रेभ्यः पञ्चमहाभूतानीति श्रवणान्महदादिविकाराः सर्वे प्रकृतेरधस्थत्वादध इत्युच्यन्ते । अधोऽधःशब्दवाच्या महदादयः शाखा इव शाखा यस्य सोऽयमधःशाखः । महदङ्कुरोऽहंकारः स्कन्धः पञ्चतन्मात्राणि शाखाः पञ्चमहाभूतान्युपशाखा अस्य भवन्तीत्यर्थः । यस्य महदादयः शाखा भवन्ति तमधःशाखमश्वत्थं मायाकार्यत्वेन श्वो न तिष्ठतीत्यश्वत्थः क्षणभङ्गुरोऽनित्य इत्यर्थः । तमेतं क्षणप्रध्वंसिनमश्वत्थं संसारवृक्षमव्ययं व्ययो नाशतद्रहितमव्ययं नित्यमिति प्राहुः । प्ररोचनोक्तिप्रमोहिताः कामिनो मीमांसकाः न कदाचिदनीदृशं जगदिति जगन्नित्यमिति वदन्तीत्यर्थः । छन्दांसि संसारवृक्षस्यानित्यत्वदुःखरूपत्वव्यामोहकत्वानर्थकारित्वादिदोषजातं छादयन्ति ‘ध्रुवा द्यौर्ध्रुवा पृथिवी’ ‘दक्षिणावन्तो अमृतत्वं भजन्ते’ ‘स्वर्गे लोके न भयं किंचनास्ति’ ‘स्वर्गलोका अमृतत्वं भजन्ते’ ‘एष वः पुण्यः सुकृतो ब्रह्मलोकः’ इत्यादिप्ररोचनवाक्यैर्गूहयन्तीति छन्दांसि ऋग्यजुःसामादीनि यस्य संसारवृक्षस्य मायामयस्य पर्णानीव पर्णानि भवन्ति । यथा पर्णानि सर्वतो वृक्षदोषमावृत्याऽक्षतं रक्षन्ति, तथा वेदाः सपुराणेतिहासाः कर्मोपासनयोगागमतन्त्रक्रियापराः सर्वे कर्मतत्साधनतत्फलप्रकाशनेनानित्यत्वदुःखरूपत्वादिदोषं छादयन्तो यं संसारवृक्षं वर्धयन्तीत्यर्थः । तमेतं प्रतिपादितलक्षणं वेदपलाशं धर्माधर्मप्रसवं जन्ममरणादिदुःखैकफलं संसारवृक्षं समूलं यो वेद सम्यग्विजानाति स वेदविद्वेदार्थविदित्थर्थः । नन्वनृतजडदुःखात्मकस्य स्वगुणैर्व्यामोहकतया जन्माद्यनर्थहेतोः संसारवृक्षस्य वेदनेन विदुषः कथं वेदार्थवित्त्वं सिद्ध्यतीति चेदुच्यते । यस्माद्वीजादुत्पन्नो यो वृक्षः स तु तद्रस एव भवति । यथा तक्तरसान्निम्बबीजादुत्पन्नो निम्बवृक्षस्तिक्तरसात्मक एव भवति नान्यथा । सोऽयं न्यायः सर्वत्रापि प्रसिद्धः । एवं चिदेकरसाद्ब्रह्मणः सकाशादुत्पन्नः संसारवृक्षश्चिद्रस एव भवति । ततः ‘सर्वं खल्विदं ब्रह्म’ इत्यादिश्रुतिभिः ‘संसारवृक्षः स्वबीजरसात्मक एव भवति वृक्षत्वान्निम्बवृक्षवत्’ इत्यादियुक्तिभिश्च तदुदितस्वानुभवेन च इमं संसारवृक्षं चिदेकरसं कारणब्रह्ममात्रमेव यः शुद्धात्मा पण्डितो वेद स वेदार्थविदेव स्यात् । ‘सर्वे वेदा यत्पदमामनन्ति’ इति न्यायेन सर्ववेदार्थो ब्रह्म तद्विद्ब्रह्मविदेव भवति । ‘कस्मिन् भगवो विज्ञाते सर्वमिदं विज्ञातं भवति’ इति न्यायेन सर्वज्ञश्च भवति । सर्वज्ञस्य तस्य कर्तव्यं च वक्ष्यति ‘स सर्वविद्भजति माम्’ इति । अकारणज्ञानेन कार्यस्य वृक्षस्य कारणमात्रत्वविज्ञानाद्विदुषो वेदार्थवित्त्वं सिद्ध्यतीत्यर्थः ।  
+शुद्धात्मन एवेश्वरप्रसादवतः कारणज्ञानेन कार्यस्य वृक्षस्य कारणमात्रत्वविज्ञानाद्ब्रह्मवित्त्वं विदेहमुक्तिश्च सिध्यति, मलिनात्मनस्तु संसारवृक्षस्वरूपं सम्यग्विज्ञायासङ्गशस्त्र्या ततो विरक्तवत एव ज्ञानं मोक्षश्च सिद्ध्यतीति बोधयितुं पुनः संसारवृक्षं विशिनष्टि—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ऊर्ध्वमूलमिति । स्वाविद्याद्वयतत्कार्यविलक्षणत्वेन त्रिविधपरिच्छेदशून्यं पुरुषोत्तम तत्त्वमूर्ध्वमुच्यते । तदेव मूलमास्पदमधिष्ठानं यस्य संसारवृक्षस्य सो ऽयमूर्ध्वमूलः, तमूर्ध्वमूलम्,  
+ऽऊर्ध्वमूलो ऽवाक्शाख एषो ऽश्वत्थः सनातनः ऽ इति श्रुतेः । यस्याधोभागे महदहंकारतन्मात्रादयः शाखा इव विराजन्ते तमधःशाखम्, श्वः प्रभातपर्यन्तमपि स्थास्यतीति विश्वासानर्हत्वादश्वत्थस्तं प्राहुः ; तद्याथाऽऽत्म्यविद् इति शेषः । सम्यग्ज्ञानोदयानन्तरमदर्शनादश्वत्थत्वं युक्तमेवेत्यर्थः । स्वाज्ञानकालमारभ्य स्वज्ञानावधि यस्तिष्ठति सो ऽयं संसारवृक्षो ऽव्ययः, तमव्ययम्, अनाद्यनन्तदेहादिसांतत्यास्पदत्वात् । तस्यैव विशेषणान्तरमादिशति-छन्दांसीति । यथा वृक्षरक्षणार्थानि पर्णानि तथा संसारवृक्षस्य च्छादनात् गोपनात् छन्दांसि वेदाश्चत्वारः इहामुत्रफलप्रदर्शनार्थत्वात् । एवं यथाव्याख्यातो ऽस्माभिः संसारवृक्षः । तं यो वेद जानाति स वेदवित्, वेदार्थसंप्रदायविदित्यर्थः । न हि समूलसंसारवृक्षादात्मानात्मरूपादन्यज्ज्ञेयं वस्त्वस्ति । यत एवमतस्तज्ज्ञानिनः सर्ववेदार्थविदिति स्तुतिरुपपद्यतेतरामिति भावः ।
+</details>
 </details>
 
 </div>
@@ -462,6 +485,11 @@ presented:
 स्यादिदं यदि पर्णानां फलकारणत्वं स्यात् तदेव कुतः
 अन्वयव्यतिरेकाभ्यामित्याह -- **न ही**ति। किन्तु जात एवेत्यन्वयोऽपि
 वाच्यः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: That which the wise call the indestructible Aswattha, whose roots are the High and the branches are the Low, whose leaves are the Vedas,—he who knows that, understands the Vedas.
 </details>
 </details>
 
@@ -622,6 +650,17 @@ earth; water; fire; air and ether; and the five organs of knowledge.
 Then comes sound which stimulates the ears to hear sweet music. Then comes touch which stimulates the skin to enjoy soft things. Then comes form which stimultaes the eye to behold beautiful objects. Then comes taste which stimulates the tongue to enjoy palatable things. Then comes smell which stimulates the nose to enjoy fragrant and scented objects.From the roots of actions with expectation of fruits a new branch of rirth comes up. The mineral kingdom; the vegetable kingdom;
 the animal kingdom and the human kingdom are all branches of this tree of Samsara. Man does good and evil actions with the help of the body and takes births to experience the fruits thereof. The human body is the water for this tree of Samsara.The body itself is the peepul tree. The root is the cerrospinal nervous system (brain). The various nerves are the branches that ramify downwards to the various organs distributed over the body.Avyaya Eternal; because this tree rests on an unbroken seires of births without beginning and end it is thus eternal. It can be cut down by the sword of knowledge of Brahman. Just as the leaves of a tree protect it; so also the Vedas protect this tree of Samsara;
 treating of virtue and vice; with their causes and fruits.He who knows this tree of Samsara and its roots as described above is a knower of the Vedas. He is a knower of the teachings of the Vedas. Not even an iota remains to be known beyond this tree of Samsara and its root. He who knows it is omniscient. The Lord has eulogised the knowledge of the tree of Samsara and its root in order to encourage aspirants to acire this knowledge.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said : They speak of the immutable Ashvattha tree with its root above and branches below, whose leaves are the Vedas; he who knows it is a knower of the Vedas.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+They say the inexhaustible Asvattha has (its) roots above, (its) branches below; the Khandas are its leaves. He who knows it knows the Vedas.
 </details>
 </details>
 

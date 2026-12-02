@@ -35,6 +35,11 @@ title_full = "072 शत्रुओंको मारनेके लिये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said,--'O king, thou art our master. Command us as to what we shall do.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या नः श्रुता मनुष्येषु स्त्रियो रूपेण सम्मताः।  
@@ -80,6 +85,11 @@ _कर्ण बोला—_ मैंने मनुष्योंमें
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, we desire to remain always in obedience to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्लवेऽम्भसि मग्नानामप्रतिष्ठे निमज्जताम् ।  
@@ -110,6 +120,11 @@ _कर्ण बोला—_ मैंने मनुष्योंमें
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra replied.--'O Ajatasatru, blest be thou. Go thou in peace and safety. Commanded by me, go, rule thy own kingdom with thy wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् वै श्रुत्वा भीमसेनः कुरुमध्येऽत्यमर्षणः।  
@@ -134,6 +149,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O child, take to heart this command of an old man, this wholesome advice that I give, and which is even a nutritive regimen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +195,11 @@ _भीमसेनने कहा—_ महर्षि देवलका �
 
 मरणानन्तरमेतान्येव ज्योतींष्युपकुर्वन्तीत्याह अमेध्ये इति । अमेध्ये अशुचौ ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अमेध्ये वै गतप्राण इत्यत्र (द्वार्)दाराख्ये तृतीयज्योतिस्साधने अमेध्ये अपवित्रे गतप्राणे मृते शून्ये सद्धर्मशून्ये जातिभिरुज्झिते जातिरहिते च जाते सति एतत् तृतीयं ज्योतिः पुरुषस्यैव देहे उपजायते । कुण्डरहिते तज्ज्योतिः देहान्तस्समारोप्य ध्याणार्चनादिना तत्रैव सेवां कुर्यात् । न तु बहिरित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -184,6 +209,11 @@ _भीमसेनने कहा—_ महर्षि देवलका �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Yudhishthira, O child, thou knowest the subtle path of morality. Possessed of great wisdom, thou art also humble, and thou waitest also upon the old. Where there is intelligence, there is forbearance. Therefore, O Bharata, follow thou counsels of peace. The axe falleth upon wood, not upon stone. (Thou art open to advice, not Duryodhana). They are the best of men that remember not the acts of hostility of their foes; that behold only the merits, not the faults, of their enemies; and that never enter into hostilities themselves. They that are good remember only the good deeds of their foes and not the hostile acts their foes might have done unto them. The good, besides, do good unto others without expectation of any good, in return. O Yudhishthira, it is only the worst of men that utter harsh words in quarrelling; while they that are indifferent reply to such when spoken by others. But they that are good and wise never think of or recapitulate such harsh words, little caring whether these may or may not have been uttered by their foes. They that are good, having regard to the state of their own feelings, can understand the feelings of others, and therefore remember only the good deeds and not the acts of hostility of their foes. Thou hast acted even as good men of prepossessing countenance do, who transgress not the limits of virtue, wealth, pleasure and salvation. O child, remember not the harsh words of Duryodhana. Look at thy mother Gandhari and myself also, if thou desirest to remember only what is good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +260,12 @@ _अर्जुन बोले—_ भारत! (द्रौपदी सत
 
 हीनतः हीनैः प्रतिजल्पन्ति प्रत्युत्तरयन्ति ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न चैवोक्ता इत्यत्र हीनतः हीनेष्वपि जनेषु न चैवोक्ताः प्राकेनाप्यनुक्ताः, न चानुक्ताः कैश्चिदुक्ताश्च वाच्यावाच्यरूपा इत्यर्थः ।  
+परुषा गिरः निष्ठुरोक्तीः । उत्तमपूरुषा न भवन्तीति अनुत्तमपूरुषाः । भारताः भरतकुलोत्पन्ना दुर्योधनादयः सदा प्रतिजल्पन्तीति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -254,6 +290,11 @@ _अर्जुन बोले—_ भारत! (द्रौपदी सत
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रतिविजानन्तः कृतस्य प्रतीकारं जानन्तः । लब्धसम्भावनाः प्राप्तपूजाः ॥९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सन्तः प्रति इत्यत्र प्रतिविजानन्तः प्रतिकर्तुं जानन्तोऽपि सन्तः आत्मनः परमात्मनः प्रत्ययं ज्ञानम् ।
 </details>
 </details>
 
@@ -302,6 +343,11 @@ _भीमसेनने (राजा युधिष्ठिरसे) क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, look at me, who am thy father unto you and am old and blind, and still alive.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नो विवदितेनेह किमुक्तेन च भारत।  
@@ -327,6 +373,11 @@ _भीमसेनने (राजा युधिष्ठिरसे) क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was for seeing our friends and examining also the strength and weakness of my children, that I had, from motives of policy, suffered this match at dice to proceed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा भीमसेनस्तु कनिष्ठैर्भ्रातृभिः सह।  
@@ -346,6 +397,11 @@ _भीमसेनने (राजा युधिष्ठिरसे) क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king those amongst the Kurus that have thee for their ruler, and the intelligent Vidura conversant with every branch of learning for their counsellor, have, indeed, nothing to grieve for. In thee is virtue, in Arjuna is patience, in Bhimasena is prowess, and the twins, those foremost of men, is pure reverence for superiors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +448,11 @@ _भीमसेनने (राजा युधिष्ठिरसे) क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Blest be thou, O Ajatasatru.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रुकुटीकृतदुष्प्रेक्ष्यमभवत् तस्य तन्मुखम् ।  
@@ -411,6 +472,13 @@ _भीमसेनने (राजा युधिष्ठिरसे) क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Return to Khandavaprastha, and let there be brotherly love between thee and thy cousins. Let thy heart also be ever fixed on virtue.'"
+
+Vaisampayana continued,--"That foremost of the Bharatas--king Yudhishthira the just--then, thus addressed by his uncle, having gone through every ceremony of politeness, set out with his brothers for Khandavaprastha. And accompanied by Draupadi and ascending their cars which were all of the hue of the clouds, with cheerful hearts they all set out for that best of cities called Indraprastha."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +500,11 @@ _भीमसेनने (राजा युधिष्ठिरसे) क�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 जोषं तूष्णीम् आस्व उपविश ॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परिघं परितो घातयतीति परिघः स्थूलस्तम्भः ।
 </details>
 </details>
 

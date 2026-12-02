@@ -32,6 +32,13 @@ title_full = "013 संजयका युद्धभूमिसे लौट
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Bhagavat-Gita Parva)
+
+Vaisampayana said,--"Possessing a knowledge of the past, the present and the future, and seeing all things as if present before his eyes, the learned son of Gavalgana, O Bharata, coming quickly from the field of battle, and rushing with grief (into the court) represented unto Dhritarashtra who was plunged in thought that Bhishma the grandsire of the Bharatas had been slain."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ गावल्गणिर्विद्वान् संयुगादेत्य भारत।  
@@ -64,6 +71,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said,--'I am Sanjaya, O great king. I bow to thee, O bull of Bharata's race. Bhishma, the son of Santanu and the grandsire of the Bharatas, hath been slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संजयोऽहं महाराज नमस्ते भरतर्षभ।  
@@ -83,6 +95,11 @@ _संजय बोले—_ महाराज! भरतश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That foremost of all warriors, that grandsire of the Bharatas, hath been slain. That foremost of all warriors, that embodied energy of all bowmen, that grandsire of the Kurus lieth to-day on a bed of arrows. That Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +126,11 @@ _संजय बोले—_ महाराज! भरतश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, relying on whose energy thy son had been engaged in that match at dice, now lieth on the field of battle slain by Sikhandin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य वीर्यं समाश्रित्य द्यूतं पुत्रस्तवाकरोत्।  
@@ -130,6 +152,11 @@ _संजय बोले—_ महाराज! भरतश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That mighty car-warrior who on a single car had vanquished in terrific combat at the city of Kasi all the kings of the Earth mustered together, he who had fearlessly fought in battle with Rama, the son of Jamadagni, he whom Jamadagni's son could not slay, oh, even hath he been to-day slain by Sikhandin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +192,11 @@ _संजय बोले—_ महाराज! भरतश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Resembling the great Indra himself in bravery, and Himavat in firmness, like unto the ocean itself in gravity, and the Earth herself in patience, that invincible warrior having arrows for his teeth, that bow for his mouth, and the sword for his tongue, that lion among men, hath to-day been slain by the prince of Panchala.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +252,11 @@ _संजय बोले—_ महाराज! भरतश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That slayer of heroes, beholding whom when addrest for battle the mighty army of the Pandavas, unmanned by fear, used to tremble like a herd of kine when beholding a lion, alas, having protected that army (of thine) for ten nights and having achieved feats exceedingly difficult of accomplishment, hath set like the Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवानां महासैन्यं यं दृष्ट्वोद्यतमाहवे।  
@@ -251,6 +288,13 @@ _संजय बोले—_ महाराज! भरतश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who like Sakra himself, scattering arrows in thousands with the utmost composure, daily slew ten thousand warriors for ten days, even he slain (by the enemy), lieth, though he deserveth it not, on the bare ground like a (mighty) tree broken by the wind, in consequence, O king, of thy evil counsels, O Bharata.'" [^g6_6_13_3_n1]
+
+[^g6_6_13_3_n1]: The last word in the first line of the 11th sloka, in the Bengal texts, is 'Pravriha.' In the Bombay edition it is 'Anikaha.' The difference in meaning is immaterial.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

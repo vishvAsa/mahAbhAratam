@@ -29,6 +29,11 @@ title_full = "003 राजा धृतराष्ट्रका गान्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'The people who lived in the Kuru kingdom failed to notice any variance in the cordiality that subsisted between king Yudhishthira and the father of Duryodhana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्य नृपतेर्दुर्योधनपितुस्तदा ।  
@@ -48,6 +53,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the Kuru king recollected his wicked son, he then could not but feel unfriendly, in his heart, towards Bhima.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhimasena also, O king, impelled by a heart that seemed to be wicked, was unable to put up with king Dhritarashtra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव भीमसेनोऽपि धृतराष्ट्रं जनाधिपम्।  
@@ -88,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vrikodara secretly did many acts that were disagreeable to the old king. Through deceitful servitors he caused the commands of his uncle to be disobeyed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +132,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Recollecting the evil counsels of the old king and some acts of his, Bhima, one day, in the midst of his friends, slapped his armpits, in the hearing of Dhritarashtra and of Gandhari. The wrathful Vrikodara, recollecting his foes Duryodhana and Karna and Dussasana, gave way to a transport of passion, and said these harsh words: 'The sons of the blind king, capable of fighting with diverse kinds of weapons, have all been despatched by me to the other world with these arms of mine that resemble a pair of iron clubs. Verily, these are those two arms of mine, looking like maces of iron, and invincible by foes, coming within whose clasp the sons of Dhritarashtra have all met with destruction. These are those two well-developed and round arms of mine, resembling a pair of elephantine trunks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्मरन् दुर्मन्त्रितं तस्य वृत्तान्यप्यस्य कानिचित्।  
@@ -134,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Coming within their clasp, the foolish sons of Dhritarashtra have all met with destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +205,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Smeared with sandal-paste and deserving of that adornment are those two arms of mine by which Duryodhana has been despatched to the other world along with all his sons and kinsmen.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताविमौ चन्दनेनाक्तौ चन्दनार्हौ च मे भुजौ ॥ ९ ॥  
@@ -194,6 +229,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these and many other words, O king, of Vrikodara, that were veritable darts, king Dhritarashtra gave way to cheerlessness and sorrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +255,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Queen Gandhari, however, who was conversant with every duty and possessed of great intelligence, and who knew what Time brings on its course, regarded them as untrue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा च बुद्धिमती देवी कालपर्यायवेदिनी ॥ ११ ॥  
@@ -234,6 +279,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After five and ten years had passed away, O monarch, king Dhritarashtra afflicted (constantly) by the wordy darts of Bhima, became penetrated with despair and grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +305,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Yudhishthira the son of Kunti, however, knew it not; nor Arjuna of white steeds, nor Kunti; nor Draupadi possessed of great fame; nor the twin sons of Madri, conversant with every duty and who were always engaged in acting after the wishes of Dhritarashtra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्वबुध्यत तद् राजा कुन्तीपुत्रो युधिष्ठिरः ॥ १३ ॥  
@@ -275,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Employed in doing the behests of the king, the twins never said anything that was disagreeable to the old king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माद्रीपुत्रौ च धर्मज्ञौ चित्तं तस्यान्ववर्तताम् ॥ १४ ॥  
@@ -294,6 +354,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Dhritarashtra one day honoured his friends by his confidence. Addressing 'them with tearful eyes, He said these words.'
+
+"Dhritarashtra said, 'How the destruction of the Kurus has happened is well known to you.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +407,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All that was brought about by my fault though the Kauravas approved of all my counsels. Fool that I was, I installed the wicked minded Duryodhana, that enhancer of the terrors of kinsmen, to rule over the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽहं दुष्टमतिं मन्दो ज्ञातीनां भयवर्धनम् ॥ १७ ॥  
@@ -360,6 +432,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vasudeva had said unto me, 'Let this sinful wretch of wicked understanding be killed along with all his friends and counsellors.' I did not listen to those words of grave import. All wisemen gave me the same beneficial advice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +459,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vidura, and Bhishma, and Drona, and Kripa, said the same thing. The holy and high-souled Vyasa repeatedly said the same, as also Sanjaya and Gandhari. Overwhelmed, however, by filial affection, I could not follow that advice. Bitter repentance is now my lot for my neglect. I also repent for not having bestowed that blazing prosperity, derived from sires and grand sires, on the high-souled Pandavas possessed of every accomplishment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +506,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The eldest brother of Gada foresaw the destruction of all the kings; Janarddana, however, regarded that destruction as highly beneficial. So many Anikas of troops, belonging tome, have been destroyed. Alas, my heart is pierced with thousands of darts in consequence of all these results. Of wicked understanding as I am, now after the lapse of five and ten years, I am seeking to expiate my sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनाशं पश्यमानो हि सर्वराज्ञां गदाग्रजः ॥ २२ ॥  
@@ -464,6 +551,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Now at the fourth division of the day or sometimes at the eighth division, with the regularity of a vow, I eat a little food for simply conquering my thirst.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषतस्तु पश्यामि वर्षे पञ्चदशेऽद्य वै ॥ २४ ॥  
@@ -484,6 +576,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Gandhari knows this. All my attendants are under the impression that I eat as usual.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +604,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through fear of Yudhishthira alone I concealed my acts, for if the eldest son of Pandu came to know of my vow, he would feel great pain. Clad in deer-skin, I lie down on the Earth, spreading a small quantity of Kusa grass, and pass the time in silent recitations. Gandhari of great fame passes her time in the observance of similar vows. Even thus do we both behave, we that have lost a century of gong none of whom even retreated from battle. I do not, however, grieve for those children of mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरभयादेति भृशं तप्यति पाण्डवः।  
@@ -528,6 +630,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They have all died in the observance of Kshatriya duties.' Having said these words, the old king then addressed Yudhishthira in particular and said, 'Blessed be thou, O son of the princess of Yadu's race. Listen now to what I say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतं शतं तु पुत्राणां ययोर्युद्धेऽपलायिनाम् ॥ २८ ॥  
@@ -547,6 +654,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cherished by thee, O son, I have lived these years very happily.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +680,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have (with thy help) made large gifts and performed Sraddhas repeatedly. I have, O son, to the best of my power, achieved merit largely.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखमस्म्युषितः पुत्र त्वया सुपरिपालितः ॥ ३० ॥  
@@ -587,6 +704,21 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This Gandhari, though destitute of sons, has lived with great fortitude, looking all the while at me. They whom inflicted great wrongs on Draupadi and robbed thee of thy affluence,--those cruel wights--have all left the world, slain in battle agreeably to the practice of their order. [^g15_15_3_2_n1] [^g15_15_3_2_n2]
+
+[^g15_15_3_2_n1]: It will be remembered, Earth, unable to bear her load of population, prayed to the Grandsire for lightening that load. The Grandsire urged Vishnu to do the needful. Hence Vishnu incarnated himself as Krishna and brought about a lightening of Earth's load.
+
+[^g15_15_3_2_n2]: Mahadana implies such gifts as elephants, boats, cars, horses, etc. Everybody does not accept these gifts, for their acceptance causes a Brahmana to fall away from his status.
+
+I have nothing to do for them, O delighter of the Kurus. Stain with their faces towards battle, they have attained to those regions which are for wielders of weapons. I should now accomplish what is beneficial and meritorious for me as also for Gandhari. It behoveth thee, O great king, to grant me permission. Thou art the foremost of all righteous persons. Thou art always devoted to righteousness. The king is the preceptor of all creatures. It is for this that I say so. With thy permission, O hero, I shall retire into the woods, clad in rags and barks. O king, alone with this Gandhari, I shall live in the woods, always blessing thee. It is meet, O son, for the members of our race, to make over sovereignty, when old age comes, to children and lead the forest mode of life. Subsisting there on air alone, or abstaining from all food, I shall, with this wife of mine, O hero, practise severe austerities. Thou shalt be a sharer of these penances, O son, for thou art the king. Kings are sharers of both auspicious and inauspicious acts done in their kingdom.' [^g15_15_3_3_n1] [^g15_15_3_3_n2]
+
+[^g15_15_3_3_n1]: Some of the Bengal texts read avimukham hatah for abhimukam hatah. The sense is the same.
+
+[^g15_15_3_3_n2]: The king gets a sixth share of the penances performed by the Rishis living under his protection. The demerit, again, of all evil deeds done within his realm is shared by the king, for such deeds become possible through absence of supervision by the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +740,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'When thou, O king, art thus subject to grief, sovereignty does not please me at all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -652,6 +789,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fie on me that am of wicked understanding, devoted to the pleasures of rule, and utterly heedless of my true concerns. Alas, I, with all my brothers, was ignorant of thyself having so long been afflicted with grief, emaciated with fasts, abstaining from food, and lying on the bare ground. Alas, foolish that I am, I have been deceived by thee that hast deep intelligence, inasmuch as, having inspired me with confidence at first thou hast latterly undergone such grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -734,6 +876,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What need have I of kingdom or of articles of enjoyment, what need of sacrifices or of happiness, when thou, O king, hast undergone go much affliction? I regard my kingdom as a disease, and myself also as afflicted. Plunged though I am in sorrow, what, however, is the use of these words that I am addressing thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं चापि फलभाक् तात तपसः पार्थिवो ह्यसि।  
@@ -758,6 +905,11 @@ _धृतराष्ट्र बोले—_ मित्रो! आपल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art our father, thou art our mother; thou art our foremost of superiors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -798,6 +950,11 @@ _युधिष्ठिरने कहा—_ महाराज! आप य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Deprived of thy presence, how shall we live?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -881,6 +1038,11 @@ _युधिष्ठिरने कहा—_ महाराज! आप य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of king, let Yuyutsu, the son of thy loins, be made king, or, indeed, anybody else whom thou mayst wish. I shall go into the woods. Do thou rule the kingdom. It behoveth thee not to burn me that am already burned by infamy. I am not the king. Thou art the king. I am dependent on thy will.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 औरसो भवतः पुत्रो युयुत्सुर्नृपसत्तम।  
@@ -903,6 +1065,11 @@ _युधिष्ठिरने कहा—_ महाराज! आप य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How can I dare grant permission to thee that art my preceptor?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं राजा भवान् राजा भवतः परवानहम्।  
@@ -922,6 +1089,11 @@ _युधिष्ठिरने कहा—_ महाराज! आप य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sinless one, I harbour no resentment in my heart on account of the wrongs done to us by Suyodhana. It was ordained that it should be so. Both ourselves and others were stupefied (by fate).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -943,6 +1115,11 @@ _युधिष्ठिरने कहा—_ महाराज! आप य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We are thy children as Duryodhana and others were. My conviction is that Gandhari is as much my mother as Kunti. If thou, O king of kings, goest to the woods leaving me, I shall the, follow thee. I swear by my soul. This Earth, with her belt of seas, go full of wealth, will not be a source of joy to me when I am deprived of thy presence. All this belongs to thee. I gratify thee, bending my head. We are all dependent on thee, O king of kings. Let the fever of thy heart be dispelled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं पुत्रा हि भवतो यथा दुर्योधनादयः।  
@@ -962,6 +1139,11 @@ _युधिष्ठिरने कहा—_ महाराज! आप य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think, O lord of Earth, that all this that has come upon thee is due to destiny.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1003,6 +1185,11 @@ _युधिष्ठिरने कहा—_ महाराज! आप य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By good luck, I had thought, that waiting upon thee and executing thy commands obediently, I would rescue thee from the fever of thy heart.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवदीयमिदं सर्वं शिरसा त्वां प्रसादये।  
@@ -1022,6 +1209,11 @@ _युधिष्ठिरने कहा—_ महाराज! आप य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'O delighter of the Kurus, my mind is fixed, O son, on penances. O puissant one, it is meet for our race that I should retire into the woods. I have lived long under thy protection, O son, I have for many years been served by thee with reverence. I am now old.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1068,6 +1260,11 @@ _धृतराष्ट्र बोले—_ बेटा! कुरुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee, O king, to grant me permission (to take up my abode in the woods).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिरमस्म्युषितः पुत्र चिरं शुश्रूषितस्त्वया।  
@@ -1095,6 +1292,11 @@ _धृतराष्ट्र बोले—_ बेटा! कुरुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having said these words unto king Yudhishthira, the just, king Dhritarashtra, the son of Amvika, trembling the while and with hands joined together, further said unto the high-souled Sanjaya and the great car-warrior Kripa, these words, 'I wish to solicit the king through you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा धर्मराजानं वेपमानं कृताञ्जलिम्।  
@@ -1117,6 +1319,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My mind has become cheerless, my mouth has become dry, through the weakness of age and the exertion of speaking.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 म्लायते मे मनो हीदं मुखं च परिशुष्यति।  
@@ -1136,6 +1343,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said so, that perpetuator of Kuru's race, viz., the, righteous-souled old king, blessed with prosperity, leaned on Gandhari and suddenly looked like one deprived of life. Beholding him thus seated like one deprived of consciousness, that slayer of hostile heroes, viz., the royal son of Kunti, became penetrated by a poignant grief.
+
+"Yudhishthira said, 'Alas, he whose strength was equal to that of a hundred thousand elephants, alas, that king sitteth today, leaning on a woman. Alas! he by whom the iron image of Bhima on a former occasion wag reduced to fragments, leaneth today on a weak woman. Fie on me that am exceedingly unrighteous! Fie on my understanding! Fie on my knowledge of the scripture! Fie on me for whom this lord of Earth lieth today in a manner that is not becoming of him! I also shall fast even as my preceptor. Verily, I shall fast if this king and Gandhari of great fame abstain from food.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1182,6 +1396,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The Pandava king, conversant with every duty, using his own hand, then softly rubbed with cold water the breast and the face of the old monarch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य नागसहस्रेण शतसंख्येन वै बलम्।  
@@ -1201,6 +1420,15 @@ _युधिष्ठिरने कहा—_ ओह! जिसमें ए�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the touch of the king's hand which was auspicious and fragrant, and on which were jewels and medicinal herbs, Dhritarashtra regained his senses. [^g15_15_3_8_n1]
+
+[^g15_15_3_8_n1]: Formerly kings and noblemen wore jewels and medicinal herbs on their arms. The last were enclosed in drum-like capsules of gold, hermetically closed on both sides. It was believed that jewels and medicinal herbs are a great protection against many evils.
+
+"Dhritarashtra said, 'Do thou again touch me, O son of Pandu, with thy hand, and do thou embrace me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1241,6 +1469,11 @@ _युधिष्ठिरने कहा—_ ओह! जिसमें ए�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of eyes like lotus petals, I am restored to my senses through the auspicious touch of thy hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1287,6 +1520,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O ruler of men, I desire to smell thy head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन रत्नौषधिमता पुण्येन च सुगन्धिना।  
@@ -1332,6 +1570,11 @@ _धृतराष्ट्र बोले—_ कमलनयन पाण्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The clasp of thy arms is highly gratifying to me. This is the eighth division of the day and, therefore, the hour of taking my food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूर्धानं च तवाघ्रातुमिच्छामि मनुजाधिप।  
@@ -1351,6 +1594,11 @@ _धृतराष्ट्र बोले—_ कमलनयन पाण्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For not having taken my food, O child of Kuru's race, I am so weak as to be unable to move. In addressing my solicitations to thee, great hag been my exertion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1372,6 +1620,11 @@ _धृतराष्ट्र बोले—_ कमलनयन पाण्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rendered cheerless by it, O son, I had fainted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यायामश्चायमत्यर्थं कृतस्त्वामभियाचता ।  
@@ -1391,6 +1644,11 @@ _धृतराष्ट्र बोले—_ कमलनयन पाण्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O perpetuator of Kuru's race, I think that receiving the touch of thy hand, which resembles nectar in its vivifying effects I have been restored to my senses.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1417,6 +1675,11 @@ _धृतराष्ट्र बोले—_ कमलनयन पाण्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Thus addressed, O Bharata, by the eldest brother of his father, the son of Kunti, from affection, gently touched every part of his body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु कौन्तेयः पित्रा ज्येष्ठेन भारत।  
@@ -1436,6 +1699,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Regaining his life-breaths, king Dhritarashtra embraced the son of Pandu with his arms and smelled his head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1457,6 +1725,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vidura and others wept aloud in great grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरादयश्च ते सर्वे रुरुदुर्दुःखिता भृशम्।  
@@ -1476,6 +1749,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence, however, of the poignancy of their sorrow, they said nothing to either the old king or the son of Pandu. Gandhari, conversant with every duty, bore her sorrow with fortitude, and loaded as her heart was, O king, said nothing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1497,6 +1775,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The other ladies, Kunti among them, became greatly afflicted. They wept, shedding copious tears, and sat surrounding the old king. Then 'Dhritarashtra, once more addressing Yudhishthira, said these words, Do thou, O king, grant me permission to practise penances. By speaking repeatedly, O son, my mind becomes weakened. It behoveth thee not, O son, to afflict me after this.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतरास्तु स्त्रियः सर्वाः कुन्त्या सह सुदुःखिताः।  
@@ -1516,6 +1799,17 @@ _वैशम्पायनजी कहते हैं—_ भारत! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When that foremost one of Kuru's race was saying go unto Yudhishthira, a loud sound of wailing arose from all the warriors there present. Beholding his royal father of great splendour, emaciated and pale, reduced to a state unbecoming of him, worn out with fasts, and looking like a skeleton covered with skin, Dharma's son Yudhishthira shed tears of grief and once more said these words. 'O foremost of men, I do not desire life and the Earth. O scorcher of foes, I shall employ myself in doing what is agreeable to thee. If I deserve thy favour, if I am dear to thee, do thou eat something. I shall then know what to do.' Endued with great energy, Dhritarashtra then said to Yudhishthira,--'I wish, O son, to take some food, with thy permission.' When Dhritarashtra said these words to Yudhishthira, Satyavati's son Vyasa came there and said as follows.`
+
+"Vyasa said, 'O mighty-armed Yudhishthira, do without any scruple what Dhritarashtra of Kuru's race hag said. This king is old. He has, again, been made sonless. I think he will not be able to bear his grief long. The highly blessed Gandhari, possessed of great wisdom and endued with kindly speech, bears with fortitude her excessive grief owing to the logs of her song. I also tell thee (what the old king says). Do thou obey my words. Let the old king have thy permission. Let him not die an inglorious death at home. Let this king follow the path of all royal sages of old. Verily, for all royal sages, retirement into the woods comes at last.'"
+
+"Vaisampayana said, 'Thus addressed at that time by Vyasa of wonderful deeds, king Yudhishthira the just, possessed of mighty energy, said unto the great ascetic these words, 'Thy holy self is held by us in great reverence. Thou alone art our preceptor. Thou alone art the refuge of this our kingdom as also of our race. I am thy son. Thou, O holy one, art my father. Thou art our king, and thou art our preceptor. The son should, agreeably to every duty, be obedient to the commands of his sire.'
+
+"Vaisampayana continued, 'Thus addressed by the king. Vyasa, that foremost of poets, foremost of all persons conversant with the Vedas, endued with great energy once more said unto Yudhishthira these words, 'It is even so, O mighty-armed one. It is even as thou sayest, O Bharata. This king has reached old age. He is now in the last stage of life. Permitted both by me and thee, let this lord of Earth do what he proposes. Do not stand as an impediment in his way. Even this is the highest duty, O Yudhishthira, of royal sages. They should die either in battle or in the woods agreeably to the scriptures. Thy royal sire, Pandu, O king of kings, reverenced this old king as a disciple reverences his preceptor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1557,6 +1851,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(At that time) he adored the gods in many great sacrifices with profuse gifts consisting of hills of wealth and jewels, and ruled the Earth and protected his subjects wisely and well. Having obtained a large progeny and a swelling kingdom, he enjoyed great influence for thirteen years while you were in exile, and gave away much wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तु कौरवेन्द्रे तं तथा ब्रुवति पाण्डवम्।  
@@ -1579,6 +1878,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thyself also, O chief of men, with thy servants, O sinless one, hast adored this king and the famous Gandhari with that ready obedience which. a disciple pays to his preceptor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा कृशं विवर्णं च राजानमतथोचितम्।  
@@ -1600,6 +1904,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou grant permission to thy father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1641,6 +1950,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The time has come for him to attend to the practice of penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीन्महातेजा धृतराष्ट्रो युधिष्ठिरम् ।  
@@ -1660,6 +1974,13 @@ _वैशम्पायनजी कहते हैं—_ भारत! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He does not harbour, O Yudhishthira, even the slightest anger against any of you.'
+
+"Vaisampayana continued, 'Having said these words, Vyasa soothed the old king. Yudhishthira then answered him, saying, 'So be it.' The great ascetic then left the palace for proceeding to the woods. After the holy Vyasa had gone away, the royal son of Pandu softly said these words unto his old father, bending himself in humility,--What the holy Vyasa has said, what is thy own purpose, what the great bowman Kripa has said, what Vidura has expressed, and what has been asked for by Yuyutsu and Sanjaya, I shall accomplish with speed. All these are worthy of my respect, for all of them are well-wishers of our race. This, however, O king, I beg of thee by bending my head. Do thou first eat and afterwards go to thy forest retreat.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

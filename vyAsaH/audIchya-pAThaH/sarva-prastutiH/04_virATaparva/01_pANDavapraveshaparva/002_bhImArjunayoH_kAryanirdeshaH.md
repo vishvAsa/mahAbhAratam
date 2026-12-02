@@ -37,6 +37,11 @@ title_full = "002 भीमसेन और अर्जुनद्वारा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhima said, "I intend to present myself before the lord of Virata as a cook bearing the name of Vallabha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरोगवो ब्रुवाणोऽहं बल्लवो नाम भारत।  
@@ -52,6 +57,14 @@ _भीमसेनने कहा—_ भरतवंशशिरोमणे!
 
 पौरोगव इति । पुरः पुरस्तात् गावो रश्मयो यस्य स पुरोगुर्वायुः । पिण्डोत्पत्तौ हि प्रथमं रजोरेतसोः कल्के वायुरश्मिभूतः प्राण आविर्भवति । पश्चादिन्द्रियान्तराणीति शास्त्रप्रसिद्धम् । तस्य पुत्रः पौरोगवः । लोके तु पौरोगवो महानसाध्यक्षः, बल्लवः सूपकारः, एतदेव ममान्वर्थं नाम ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पौरोगवो ब्रुवाण इत्यत्र ‘पौरोगवस्तदध्यक्षः सूपकारास्तु वल्लवा’꣡ इत्यभिधानात् पौरोगवः सूपकाराणामध्यक्षः ।  
+अश्वान् परिभविष्यन्ति इत्यत्र अश्वान् वडवा वाम्यः जातु क्वचिच्च परिभविष्यन्ति, तथा वडवाः शिक्षिताः करिष्यामीति भावः ।
+
+तथा सज्ज्वलितम् इत्यत्र तद्विदो जनाः नीतिशास्त्रविदो जनाः तथा तथाविधं सहदेवं किञ्चित्सज्ज्वलितं ददृशुः, पूर्वोक्तप्रकारादपि नीत्यादिशास्त्रे किञ्चिदभ्यधिकबुद्धिप्रकाशसहितं ददृशुरिति योजना । सुनीतमायी शूरश्च इत्यत्र सुष्ठु नीताः नीतिमन्तः मायिनो यस्मात्स तथोक्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -62,6 +75,11 @@ _भीमसेनने कहा—_ भरतवंशशिरोमणे!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am skilled in culinary art, and I shall prepare curries for the king, and excelling all those skilful cooks that had hitherto dressed his food I shall gratify the monarch. And I shall carry mighty loads of wood. And witnessing that mighty feat, the monarch will be pleased.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -91,6 +109,11 @@ _भीमसेनने कहा—_ भरतवंशशिरोमणे!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, beholding such superhuman feats of mine, the servants of the royal household will honour me as a king. And I shall have entire control over all kinds of viands and drinks. And commanded to subdue powerful elephants and mighty bulls, I will do as bidden.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहरिष्यामि दारूणां निचयान् महतोऽपि च ॥ ३ ॥  
@@ -110,6 +133,11 @@ _भीमसेनने कहा—_ भरतवंशशिरोमणे!
 यत् प्रेक्ष्य विपुलं कर्म राजा संयोक्ष्यते स माम्।  
 अमानुषाणि कुर्वाणस्तानि कर्माणि भारत ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यानि यानीह कर्माणि तस्मै चकृमहे वयम् इत्यत्र तस्मै विरादाय चकृमहे । ऽएष्यत्तु निश्चितं यत्स्यादतीतत्वेन भण्यतेऽ इति वचनात् लिट्प्रयोगः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -119,6 +147,11 @@ _भीमसेनने कहा—_ भरतवंशशिरोमणे!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And if any combatants will fight with me in the lists, then will I vanquish them, and thereby entertain the monarch. But I shall not take the life of any of them. I shall only bring them down in such way that they may not be killed. And on being asked as regards my antecedent I shall say that--Formerly I was the wrestler and cook of Yudhishthira.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +197,11 @@ _भीमसेनने कहा—_ भरतवंशशिरोमणे!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus shall I, O king, maintain myself."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +249,11 @@ _भीमसेनने कहा—_ भरतवंशशिरोमणे!
 
 तदेवाह - न त्विति ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गुप्तकाराश्च मत्ताश्च इत्यत्र गुप्तकाराः गूढतया परद्रोहं कुर्वन्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -235,6 +278,11 @@ _भीमसेनने कहा—_ भरतवंशशिरोमणे!
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ‘आरालिको गोविकर्त्ता सूपकर्त्ता नियोधकः’ इति । अराला मत्तगजास्तैः सह क्रीडति तान् जयति वा आरालिकः । ‘अरालः कुटिले सर्जरसे वै मत्तदन्तिनि’ इति विश्वः । गोविकर्ता गवां महतां बलीवर्दानामपि विकर्ता दमनेन विकृतिजनकः । वृषभान्वा महाबलान्निग्रहीष्यामीत्युपक्रमात् । सूपकर्ता मुद्रा दिविकारकर्ता । पक्षे सुतगमुपकर्ता । नियोधको मारणवर्जं मल्लयुद्धकर्ता । पक्षे नितरां योधकः । विषमश्लोकीकृतस्त्वारालिकः प्रकृतीनां गुणदोषसूचको हस्तिदमको वा । तथा च विक्रमादित्यः- ‘आरालिकः सूचनको हस्तिनां दमकस्तथा’ इति । गोविकर्ता गवां वाचां विकर्ता गद्यपद्यादिभेदानां प्रयोक्तेति । केचित्तु - ‘आरालिकोऽन्नपाकी स्यात् सूपकर्ता तु शाककृत् । तैलान्नं पचते यस्तु गोविकर्ता स उच्यते’ इत्यप्युदाहरन्ति । तत्र मूलं द्रष्टव्यम् ॥९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आरालिको गोविकर्ता इत्यत्र ‘आरालिका आन्धसिकाः सूदा औदनिका गुणा’꣢ इत्यभिधानात् आरालिकः अन्नकर्ता, गोविकर्ता गवां विशेषेण क्षीरादिकर्ता, सूपकर्ता सूपादितत्साधनकर्ता ।
 </details>
 </details>
 
@@ -273,6 +321,11 @@ _भीमसेनने कहा—_ भरतवंशशिरोमणे!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said, "And what office will be performed by that mighty descendant of the Kurus, Dhananjaya, the son of Kunti, that foremost of men possessed of long arms, invincible in fight, and before whom, while he was staying with Krishna, the divine Agni himself desirous of consuming the forest of Khandava had formerly appeared in the guise of a Brahmana?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमग्निर्ब्राह्मणो भूत्वा समागच्छन्नृणां वरम्।  
@@ -296,6 +349,11 @@ _युधिष्ठिर बोले—_ जो मनुष्योंम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What office will be performed by that best of warriors, Arjuna, who proceeded to that forest and gratified Agni, vanquishing on a single car and slaying huge Nagas and Rakshasas, and who married the sister of Vasuki himself, the king of the Nagas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +390,11 @@ _युधिष्ठिर बोले—_ जो मनुष्योंम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even as the sun is the foremost of all heat-giving bodies, as the Brahmana is the best of all bipeds, as the cobra is the foremost of all serpents, as Fire is the first of all things possessed of energy, as the thunderbolt is the foremost of all weapons, as the humped bull is the foremost of all animals of the bovine breed, as the ocean is the foremost of all watery expanses, as clouds charged with rain are the foremost of all clouds, as Ananta is the first of all Nagas, as Airavata is the foremost of all elephants, as the son is the foremost of all beloved objects, and lastly, as the wife is the best of all friends, so, O Vrikodara, is the youthful Gudakesa, the foremost of all bowmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्यः प्रतपतां श्रेष्ठो द्विपदां ब्राह्मणो वरः।  
@@ -367,6 +430,19 @@ _युधिष्ठिर बोले—_ जो मनुष्योंम
 
 सर्पाणां सरीसृपाणाम् । आशीविषो दंष्ट्राविषः ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सभास्तारो भविष्यामि इत्यत्र ऽसभासदः सभास्ताराः सभ्याः सामाजिकश्च तेऽ<सुप् १</सुप् इत्यभिधानात् सभास्तारः सभ्यः सभायां पूज्य इति यावत् ।
+
+वैडूर्यकाञ्चनान् इत्यत्र वैडूर्यकाञ्चनान् वैडूर्यकाञ्चनखचितान्, अक्षान् अक्षक्रीडासाधनान्, कृष्णाक्षान् कृष्णवर्णानक्षक्रीडासाधनान्, लोहिताक्षान् लोहितवर्णानक्षक्रीडासाधनान् सुवेष्टितान् चीलान्तःस्थापितान् धारयिष्ये विराटं धारयिष्ये तस्मै दास्यामीत्यर्थः । ॥ इति द्वितीयोऽध्यायः ॥
+
+हरिणा वृत्रनिग्रह इत्यत्र हरिणा नारायणेन ।  
+॥ इति प्रथमोऽध्यायः ॥  
+॥ अथ द्वितीयोऽध्यायः ॥
+
+यथा न दुर्हृदः पापा इत्यत्र त्वां दृष्ट्वा दुर्हृदः पापाः पुनः सुखिनो यथा न भवन्ति तथा कुर्याः । भवती वर्णतः क्षत्रियवर्णतः यथा वर्तते तथा कुर्या इति पूर्वेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -376,6 +452,11 @@ _युधिष्ठिर बोले—_ जो मनुष्योंम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And O Bharata, what office will be performed by Vibhatsu, the wielder of Gandiva, whose car is drawn by white horses, and who is not inferior to Indra or Vasudeva Himself?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +547,11 @@ _युधिष्ठिर बोले—_ जो मनुष्योंम
 
 गवां वृषभाणां स्कन्धे इव वहो युगघर्षणजः किणः कृतः । एतस्यैव गोपने कठिनमिति भावः ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दक्षिणे चैव सव्ये च गवामिव हविष्कृतौ इत्यत्र दक्षिणे सव्ये च गवां शराणां हवींषि शरारुव्यहर्वीषीत्यर्थः । कृतौ कुर्वाणाविव तिष्ठतः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -477,6 +563,13 @@ _युधिष्ठिर बोले—_ जो मनुष्योंम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What office will be performed by Arjuna who, dwelling for five years in the abode of the thousand-eyed Deity (Indra) shining in celestial lustre, acquired by his own energy the science of superhuman arms with all celestial weapons, and whom I regard as the tenth Rudra, the thirteenth Aditya, the ninth Vasu, and the tenth Graha, whose arms, symmetrical and long, have the skin hardened by constant strokes of the bowstring and cicatrices which resemble those on the humps of bulls,--that foremost of warriors who is as Himavat among mountains, the ocean among expanses of water, Sakra among the celestial, Havya-vaha (fire) among the Vasus, the tiger among beasts, and Garuda among feathery tribes!"
+
+Arjuna replied, "O lord of the Earth, I will declare myself as one of the neuter sex. O monarch, it is, indeed difficult to hide the marks of the bowstring on my arms. I will, however, cover both my cicatrized arms with bangles.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +627,11 @@ _अर्जुनने कहा—_ महाराज! मैं राज�
 
 षण्ढकोऽस्मीति । षण्ढो गोपतिः श्रीगोपालः । तस्य प्रतिकृतिरवतारान्तरं षण्ढकः । कृष्णसखाऽस्मीत्यर्थः । पक्षे क्लीबः। ‘षण्ढो वर्षवरे क्लीबे गोपतौ वन्ध्यपूरुषे’ इति विश्वः । संवर्तुं पिधातुम् ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+संवर्तुं नृप दुष्करौ इत्यत्र संवरणमाच्छादनं कर्तुम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -544,6 +642,11 @@ _अर्जुनने कहा—_ महाराज! मैं राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wearing brilliant rings on my ears and conch-bangles on my wrists and causing a braid to hang down from my head, I shall, O king, appear as one of the third sex, Brihannala by name.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +684,11 @@ _अर्जुनने कहा—_ महाराज! मैं राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And living as a female I shall (always) entertain the king and the inmates of the inner apartments by reciting stories.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पठन्नाख्यायिकाश्चैव स्त्रीभावेन पुनः पुनः।  
@@ -606,6 +714,11 @@ _अर्जुनने कहा—_ महाराज! मैं राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, I shall also instruct the women of Virata's palace in singing and delightful modes of dancing and in musical instruments of diverse kinds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गीतं नृत्यं विचित्रं च वादित्रं विविधं तथा।  
@@ -625,6 +738,11 @@ _अर्जुनने कहा—_ महाराज! मैं राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And I shall also recite the various excellent acts of men and thus conceal myself, O son of Kunti, by feigning disguise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +768,11 @@ _अर्जुनने कहा—_ महाराज! मैं राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata should the king enquire, I will say that, I lived as a waiting maid of Draupadi in Yudhishthira's palace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -677,6 +800,15 @@ _अर्जुनने कहा—_ महाराज! मैं राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O foremost of kings, concealing myself by this means, as fire is concealed by ashes, I shall pass my days agreeably in the palace of Virata."
+
+Vaisampayana continued, "Having said this, Arjuna, that best of men and foremost of virtuous persons, became silent. Then the king addressed another brother of his." [^g4_4_2_4_n1]
+
+[^g4_4_2_4_n1]: This speech of Vaisampayana is not included in some texts within the second section. To include it, however, in the third, is evidently a mistake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

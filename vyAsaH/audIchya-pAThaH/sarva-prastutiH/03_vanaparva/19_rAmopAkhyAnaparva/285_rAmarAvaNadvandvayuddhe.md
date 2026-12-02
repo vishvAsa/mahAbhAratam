@@ -31,6 +31,11 @@ title_full = "285 श्रीराम और रावणकी सेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'And while those troops (thus withdrawn) were reposing themselves in their quarters, many little Rakshasas and Pisachas owning Ravana as their leader, penetrated amongst them. And among these were Parvana, Patana, Jambha, Khara, Krodha-vasa, Hari, Praruja, Aruja and Praghasa, and others. And as these wicked ones were penetrating (the monkey host) in their invisible forms, Vibhishana, who had the knowledge thereof, broke the spell of their invisibility. And once seen, O king, by the powerful and long-leaping monkeys, they were all slain and prostrated on the earth, deprived of life. And unable to endure this, Ravana marched out at the head of his troops. And surrounded by his terrible army of Rakshasas and Pisachas, Ravana who was conversant with the rules of warfare like a second Usanas invested the monkey host, having disposed his troops in that array which is named after Usanas himself. And beholding Ravana advancing with his army disposed in that array, Rama, following the mode recommended by Vrihaspati, disposed his troops in counter array for opposing that wanderer of the night. And coming up quickly, Ravana began to fight with Rama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निविशमानांस्तान् सैनिकान् रावणानुगाः।  
@@ -203,6 +208,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Lakshmana singled out Indrajit, and Sugriva singled out Virupakshya, and Nikharvata fought with Tara, and Nala with Tunda, and Patusa with Panasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरूपाक्षेण सुग्रीवस्तारेण च निखर्वटः।  
@@ -243,6 +253,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And each warrior, advancing up to him whom he regarded as his match, began to fight with him on that field of battle, relying on the strength of his own arms, and that encounter, so frightful to timid persons, soon became terrible and fierce like that between the gods and the Asuras in the days of old.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सम्प्रहारो ववृधे भीरूणां भयवर्धनः।  
@@ -264,6 +279,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Ravana covered Rama with a shower of darts and lances and swords, and Rama also afflicted Ravana with his whetted arrows of iron furnished with the sharpest points, and in the same way Lakshmana smote the contending Indrajit with arrows capable of penetrating into the most vital parts and Indrajit also smote Sumitra's son with an arrowy shower.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +319,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vibhishana showered upon Prahasta and Prahasta showered upon Vibhishana, without any regard for each other a thick downpour of winged arrows furnished with the sharpest points. And thus between those mighty warriors there came about an encounter of celestial weapons of great force, at which the three worlds with their mobile and immobile creatures were sorely distressed."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

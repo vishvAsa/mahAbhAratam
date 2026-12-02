@@ -40,6 +40,11 @@ title = "26 माञ् च"
 
 14.26 The state of transcendence of Gunas is not attained merely by reflecting on the difference between the Prakrti and the self as declared in the text such as, 'When the seer beholds no agent of action other than the Gunas, then he transcends the Gunas, for it is liable then to be sublated by contrary subtle impressions (Vasanas) which have continued from beginningless time. He who, with unswerving Bhakti Yoga, namely, one-pointed Bhakti Yoga, serves Me of true-resolve, supremely compassionate and the ocean of parental affection for supplicants - such a man crosses over the Gunas of Sattva etc., which are otherwise invincible. He becomes worthy for brahmabhuya, the state of brahman i.e., he becomes alified for the state of brahman. The meaning is that he attains the self as It really is, immortal and immutable.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'And whoso serves Me with unerring Bhaktiyoga, surmounts these qualities and is fit to become like Brahm.'footnote{This refers to kaivalya-moksha or soul-acquisition (which is found in Me the Seat).}
+</details>
 </details>
 
 </div>
@@ -123,6 +128,7 @@ for Liberation. How this is so is being stated:
 भगवच्चिन्तनमेव गुणातीतत्वोपाय इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २६</summary>
 
 मामिति। विशिष्टतरः उत्कृष्टतरः। पूर्वस्मात्पूर्वोक्तादुदासीनत्वादिधर्मजातादित्यर्थः। योऽव्यभिचारेण भक्तियोगेन मां च सेवते स एतान् गुणानतीत्य ब्रह्मभूयाय कल्पत इत्यन्वयः। चकारोऽवधारणार्थः। मां च मामेवेति। कस्त्वम्? अत आह— ईश्वरं नारायणमिति। कुतो नारायणस्त्वम्? अत आह— सर्वभूतहृदयाश्रयमिति। नराणां भूतानां समूहो नारं, तदयनं स्थानं यस्य स नारायण इति व्युत्पत्तेः। यद्वा क्वासीत्यत आह— सर्वभूतेति। सर्वात्मभूतत्वादिति भावः। एतेनेश्वरभजनस्य सौलभ्यं सूचितम्। यतिः, कर्मी वेति। औदासीन्यसमलोष्टाश्मकाञ्चनत्वाद्यात्मकं पूर्वोक्तं गुणातीतत्वसाधनं संन्यासिविषयमेव, सर्वारम्भपरित्यागस्य संन्यास- रूपत्वात्। न ह्यसंन्यस्तस्य यज्ञादिविहितकर्मपरित्यागो युक्तः, प्रत्यवायावहत्वात्। न च - सर्वारम्भपरित्यागित्वं नाम सांसारिक- सर्वकर्मपरित्यागित्वमेव, न तु चित्तशुद्धिज्ञानप्राप्तिहेतुकर्मपरित्यागित्वमिति - वाच्यम् ; सांसारिकत्वविशेषणकल्पनस्याप्रमाणत्वात् सर्वपदस्वारस्यभङ्गात्। गृहस्थेन सांसारिककृष्यादिजीवनहेतुकर्मपरित्यागस्यापि दुष्करत्वात्। न हि गृहस्थस्य भिक्षाटनेऽधिकारः, येन कृष्यादि सांसारिकं कर्म विहाय जीवेत् संन्यासिवत्। किञ्च यान्येव विहितानि कर्माणि तान्येव सांसारिकाणि चित्तशुद्ध्यादिसम्पादकानि च भवन्ति फलाभिसन्धितदभावाभ्यामिति कथं तत्कर्मपरित्यागः स्याद् गृहस्थस्य कर्मस्वधिकृतस्याज्ञस्य? 
@@ -146,6 +152,30 @@ for Liberation. How this is so is being stated:
 [^१_७६५]: भाष्ये ‘विवेकज्ञानात्मकेन भक्तियोगेन - स हि भक्तियोगो भगवदनुग्रहप्रसादजो भवति - सेवते’ इति क्वचित् पाठः। तदनुसारिणीयं व्याख्या। 
 
 [[७६५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And he who serves Me with unfailing Devotion of Love, he, crossing beyond those three guṇas, is fitted for becoming Brahman.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मामिति । चशब्दस्त्वर्थः । यस्तु ब्रह्मविद्यतिस्तीव्रमोक्षेच्छया वासनाकृतं बाह्यं सर्वं परित्यज्यात्यन्तवैराग्येण तद्बुद्धित्वादिसाधनसंपत्त्या च युक्तो भूत्वा, मां प्रत्यगभिन्नं निर्विशेषं निराभासं निराकारमखण्डचिदेकरसं परिपूर्णं परं ब्रह्म भक्तियोगेन ध्येयाकारेणाखण्डात्मना चित्तस्य विषयानुल्लेखिनः परिणामो भक्तिरखण्डाकारवृत्तिः । तदुक्तं ऽमत्कथाश्रुतिमात्रेण मयि सर्वगुहाशये । मनोगतिरविच्छिन्ना यथा गङ्गा-  
+म्भसोऽम्बुधौ । अहैतुक्यव्यवहिता या भक्तिः पुरुषोत्तमे । लक्षणं भक्तियोगस्य निर्गुणस्य ह्युदाहृतम् ॥ ऽ इत्युक्तलक्षणा या भक्तिः सैव योगः कैवल्यसिद्धौ परमोपायस्तेनाव्यभिचारेण प्रत्ययान्तरेण, व्यवच्छेदो व्यभिचारः क्वचिदपि तद्रहितेन नित्यनिरन्तरसमाधिना सेवते । विषयग्रहणविमुखया निर्मलया निश्चलया चिदाकारापन्नया तैलधारावदविच्छिन्नया वृत्त्या व्युत्थानाव्युत्थानयोर्बहिरन्तश्च परिपूर्णं सर्वोपाधिविनिर्मुक्तं निष्कल निष्क्रियं शान्तमनन्तं गगनोपममानन्दघनं मां परं ब्रह्म सर्वमिदमहं च ब्रह्मैवेति स्वं च विश्वं च मदाकारमेव पश्यन् यो वेत्ति । सर्वदानुसंधत्त इत्यर्थः । एवं चिरकालनित्यनिरन्तरब्रह्मनिष्ठायामेव प्रतिष्ठितः स यतिः सदाकाराकारितान्तःकरणतया सर्वदा सर्वं ब्रह्मैव पश्यन् स्वयमेतान्पूर्वोक्तलक्षणान् गुणान्सत्वादीन् तत्कार्येण प्रपञ्चेन सहातीत्यातिक्रम्य प्रकृतिं प्रकृतिकार्यं च विश्वं सर्वं ब्रह्मण्यधिष्ठाने सन्मात्रत्वेन प्रविलाप्यैवं गुणात्ययं कृत्वा । गुणात्ययो नामाधिष्ठानयाथात्म्यसंदर्शनेनारोपितगुणतत्कार्ययोराभासतः प्रतीयमानयोरधिष्ठानमात्रत्वेनावगाहनशीलया चिदाकारवृत्त्या पुनरहमिदमद इत्यग्रह एव तं कृत्वा ब्रह्मीभूतसर्वप्रपञ्चो ब्रह्मवित्तमो ब्रह्मभूयाय ब्रह्मभावाय जीवन्नेव ब्रह्मात्मनावस्थानाय कल्पते शक्तो भवति । ऽमामेव ये प्रपद्यन्ते मायामेतां तरन्ति तेऽ इत्युक्तन्यायेन स्वस्मिन्सर्वत्र ब्रह्ममात्रदर्शनलक्षणायां भगवत्प्रतिपत्तौ ब्रह्मनिष्ठायां यः प्रतिष्ठितो भवति स एव गुणमयीं गुणतत्कार्यतद्व्यवहाररूपां मायां चैत्तप्रत्ययसन्ततिमतीत्य विदेहकैवल्यं सुखं प्राप्नोति नान्य .इति तात्पर्यार्थः । एतेन सर्वमिदमहं च ब्रह्मैवेति पूर्णवृत्त्या सदा सर्वत्र ब्रह्मदर्शनमेव प्रत्ययान्तरानन्तरितं सत्त्वादिगुणतत्कार्यातिक्रमणोपाय इति सूचितं भवति ।  
+ननु गुणतत्कार्यव्यपोहमात्रेण ब्रह्मविद्ब्रह्म भवितुं नार्हति ब्रह्मविदोऽहमर्थत्वेन ज्ञातृत्वाद्ब्रह्मण इदमर्थत्वेन ज्ञेयत्वाच्च ज्ञातुर्ज्ञेयभावो न संभवति प्रत्यक्षविरोधादित्याशङ्कायां । न । यथा लोके अयमहमित्यत्राहंशब्देदंशब्दार्थयोः शब्दोपाधितो ज्ञातृज्ञेयरूपेण भेदे प्रतीयमानेऽपि विचार्यमाणे तयोरर्थत एकत्वमुपपद्यते नात्र प्रत्यक्षविरोधो दृश्यते तद्वदत्रापि । किंच ऽसर्वाणि रूपाणि विचित्य धीरो नामानि कृत्वाऽभिवदन्यदास्तेऽ इति । ऽअनेन जीवेनात्मनाऽनुप्रविश्य नामरूपे व्याकरवाणिऽ इति च श्रुतिर्ब्रह्मण एव नामरूपव्याकरणोपाधौ ज्ञातृरूपेणावस्थितत्वं प्रतिपादयति । अतो ज्ञातुर्विदुष उपाध्युपरमे ब्रह्मभाव उपयुज्यते । घटोपाध्यभावे घटाकाशस्य महाकाशत्वं यथा तद्वत् ऽनान्योऽतोऽस्ति विज्ञाताऽ ऽअविज्ञातं विज्ञातृऽ इति विज्ञातृब्रह्मणोरभेदश्रवणाच्च ब्रह्मणः प्रतिष्ठात्वाच्च प्रत्यग्रूपस्य विदुषो ब्रह्मभाव उपपद्यत इति बोधयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मामिति । ब्रह्मात्मनिष्ठो यः संन्यासी कदाचिदपि यन्निष्ठातो न व्यभिचरति इत्यव्यभिचारः, तेनाव्यभिचारेण ब्रह्मैवाहमहमेव ब्रह्मेति ब्रह्मात्मैक्यभजनं भक्तिः, सैव योगः, तेन भक्तियोगेन प्रत्यगभिन्नब्रह्मास्खलितसम्यग्ज्ञानेन, मां च । चशब्दो ऽवधारणार्थः । मामेव सर्वप्रत्यगभिन्नपरमात्मानं नारायणं सेवते । सो ऽयमेतान् सत्त्वादींस्त्रीन्गुणान्समतीत्य ब्रह्मणो भवनं भूयो ब्रह्मभूयः, तस्मै ब्रह्मभूयाय कल्पते । विमुक्तो भवतीत्यर्थः ।  
+एवं यो मद्भावारूढः सन्मामुपास्ते तस्यैव प्रत्यगभिन्नब्रह्मरूपत्वात् सो ऽहमेवेति वदन्नध्यायार्थमुपसंहरति—
+
+इति श्रीमद्भगवद्गीतासु० गुणत्रयविभागयोगो नाम चतुर्दशो ऽध्यायः ।  
+ब्रह्मण इति । हि यस्मात् प्रतीचि सर्वे प्रतितिष्ठति पर्यवस्यतीति प्रतिष्ठा ऽहं प्रत्यक्तत्त्वस्वरूपत्वात् । कस्य प्रतिष्ठा त्वमसीति तत्राह—ब्रह्मण इति । स्वयमेव सर्वस्वरूपेणोपबृंहणात् ब्रह्म, तस्येत्यर्थः । किंविशेषणविशिष्टस्येति तत्राह—अमृतस्येति । अविनाशिनः मर्त्यधर्मविलक्षणत्वात् अव्ययस्याविकारिणः व्ययास्पदविकाराभावात् शाश्वतस्य धर्मस्य ज्ञानयोगप्राप्यस्य सुखस्यैकान्तिकस्य भूमानन्दस्वरूपस्य ब्रह्मणः परमात्मनः प्रतिष्ठा ऽहम् । यदेतत्प्रत्यग्ज्ञानं तेन खलु परमात्मा निश्चीयते । कुत एतदिति तत्रोच्यते । यया स्वशक्त्या भक्तानुग्रहार्थं ब्रह्म प्रत्यक्त्वं गतं सा शक्तिर्ब्रह्मैव, शक्तिशक्तिमतोरभेदात् । यद्वा स्वकार्यजातेनोपबृंहणात् अविद्यापदं ब्रह्मोच्यते । तस्याविद्यापदस्य ब्रह्मणः प्रतिष्ठा ऽहं त्रिपाद्ब्रह्मस्वरूपत्वात् । तस्मादमृतस्यामरणधर्मात्मकस्याव्ययस्य निर्विकारनिष्कलब्रह्मस्वरूपावस्थानलक्षणस्य कैवल्यस्य च प्रतिष्ठा ऽहं मद्रूपावस्थानलक्षणकैवल्यस्य जीवन्मुक्तपूगगम्यत्वात् शाश्वतानन्दलक्षणकैवल्यहेतुत्वात्तद्धर्मस्यापि शाश्वतत्वमुच्यते । यतः शाश्वतस्य धर्मस्य च ज्ञाननिष्ठालक्षणस्य विदेहकैवल्यरूपेण प्रतिष्ठा ऽहमतः तदीयसुखस्यैकान्तिकस्य च भूमानन्दकबलितविषयानन्दसंततेः प्रतिष्ठा ऽहं निरतिशयानन्दसमुद्रत्वात् । इतिशब्दः अध्यायपरिसमाप्त्यर्थः ।  
+परित्यक्ताखिलारम्भास्त्यक्त्वा त्रैगुण्यवैभवम् । यन्निर्गुणं पदं यान्ति तन्मे ब्रह्म प्रसीदतु ॥  
+इति श्रीमद्भगवद्गीताऽर्थप्रकाशिकायां चतुर्दशो ऽध्यायः । वैराग्यभक्तिसंयुक्तं ज्ञानं कैवल्यसाधनम् । इति संस्थापनार्थाय भवेत्पञ्चदशोद्यमः ॥  
+पूर्वाध्याये ऽमां च यो ऽव्यभिचारेण भक्तियोगेन सेवते । स गुणान्समतीत्यैतान्ब्रह्मभूयाय कल्पते ॥ ऽ इत्युक्तम् । यत एवं कर्मज्ञानफलयोः मदायत्तता, अतो ये प्रत्यगभिन्नब्रह्मज्ञानलक्षणभक्तियोगेन मां सेवन्ते ते खलु गुणातीता भूत्वा कैवल्यं यान्ति । तादृशकैवल्यप्रापकमनन्यभक्तियोगलक्षणं सम्यग्ज्ञानं कीदृशमित्यपृष्टमपि तद्विवक्षया वैराग्याभावे सम्यग्ज्ञानानुदयात् तदर्थमध्यायादौ संसारं वर्णयन् सम्यग्ज्ञानं श्रीभगवानुवाच —
 </details>
 </details>
 
@@ -175,6 +205,11 @@ for Liberation. How this is so is being stated:
 सुबन्तमात्रस्योपपदस्यानुवृत्तेः। वत्यर्थस्य च वृत्तावन्तर्भावात्।
 मयूरव्यंसकादिवत्। वत्यर्थश्च प्रियत्वमिति तदुक्तमिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who worships Me also by means of unswerving devotion overcomes these Gunas and becomes fit to attain to the state of Brahman, (or to attain the state of being in Brahman).
+</details>
 </details>
 
 </div>
@@ -190,6 +225,42 @@ for Liberation. How this is so is being stated:
 <details><summary>शङ्करनारायणः</summary>
 
 14.26 Mam ca etc. By this \[verse the Lord\] teaches the basic means. Here the word ca has been used in the sense of affirmation in exclusion of all other things. \[So the meaning is\] : 'He, who serves Me exclusively'. Hence, craving for fruits etc. \[of action\], whosoever takes hold of that fruit as his principal aim, but Me (the Supreme) as a subsidiary one-he is excluded by this interpretation. Because the devotion of this person is not unfailing. For, he has consideration for fruit \[alone\]. On the other hand, he who does not entertain any desire for any fruit; who, even when estioned \[by somody as\] 'Why do you under-take this desagreeable (foolish) act ;' would give reply by silence alone, shedding tears that roll on his both the eyes wide open, and having shake in body and bodily hair thrilled-\[all\] due to his internal organ, agitated on account of being struck by the incessant devotion towards the Bhagavat-it should be born in mind that this person alone, not anybody else, in purified by the unfailing devotion which is (nothing but) the foremost Energy (Grace) of the Bhagavat, the Supreme Lord.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मां च योऽव्यभिचारेण भक्तियोगेन सेवते ।  
+स गुणान्समतीत्यैतान् ब्रह्मभूयाय कल्पते ॥ २६ ॥
+
+यः च यथोक्तस्वरूपं मामव्यभिचारेण  
+मद्व्यतिरिक्तविषयान्तरालम्बनव्यभिचाररहितेन भक्तियोगेन  
+प्राक्प्रतिपादितचतुष्प्रकारेण भक्तिरूपेण समाधिना सेवते  
+आर्तत्वादिज्ञानित्वपर्यन्तावस्थासमुचितविधिपूर्वमुपास्ते, स परां  
+काष्ठां प्राप्तः सन् एतान् यथोक्तान् गुणान् समतीत्य अतिक्रम्य  
+ब्रह्मभूयाय ब्रह्मभावाय कल्पते यथोक्तस्वरूपं ब्रह्मैव  
+संपद्यते इति इदानीमेव उपायान्तरदुस्तरात्  
+द्वैतमोहमहासागरादुत्तिर्णो भवतीत्यर्थः । यतो यथोक्तेन क्रमेण  
+प्रत्यभिज्ञाताद्वयचिन्मात्रस्वरूपपरब्रह्मरूपे मयि परमात्मनि  
+सुविश्रान्तसंविदो योगिनो नतु गुणरूपं किञ्चित् व्यतिरिक्तं  
+पदार्थान्तरमवशिष्यते । यस्मात् यथाप्रतिपादितं तात्त्विकं  
+मत्स्वरूपमेव अचिन्त्यमन्मायामहिम्नैव इदन्तया  
+परामृश्यमानं यथा प्रकृत्याख्यभावस्वरूपतामापत्स्यते,  
+तथैव तात्त्विका मद्धर्मा अमी अपरामृश्यमानाः  
+सत्त्वादिगुणव्यपदेशभाजो भवन्ति । तथाच प्रकाशो नाम मद्धर्मो  
+व्यतिरिक्तप्रकाश्यानपेक्षनित्योदितचिदात्मकज्योतिरूपः,
+
+प्. ३१६) स व्यतिरिक्तपरिमितप्रकाश्यनिष्ठतया तत्स्वरूपानुविधायित्वात्  
+परिमितत्वमिव आपन्नः सत्त्वगुणव्यपदेशं लभते । एवं  
+स्वरूपानुभवमात्रलक्षणक्रियात्मापि मद्धर्मः, स  
+व्यतिरिक्तपरिमितप्रकाश्यनिष्ठतया रजोगुणव्यपदेशं लभते । तथा  
+देशकालाद्यनवच्छिन्नमहिम्नि स्वाभाविकीनित्या या स्थितिः, सैव  
+भिन्नाश्रयनिष्ठतया नियमात्मकतमोगुणव्यपदेशं लभते । एवं  
+परामर्शवैचित्र्यात् भावनामात्रव्यापारो मायाशक्तिः  
+प्रकृतिगुणादिभावविकल्पात्मकमत्यद्भुतमिदं  
+त्रैलोक्यालेख्यमुल्लिखन्ती सर्वदेहिनो मोहयति । सैव यदा भक्तिरूपेण  
+विजृम्भमाणया विद्याशक्त्या तिरस्कृता भवति, तदा पारमार्थिकं  
+ब्रह्मैव एकं तत्त्वमवशिष्यते । तत उक्तं यो भक्तियोगेन मां सेवते,  
+स ब्रह्मभूयाय कल्पते इति ॥ २६ ॥
 </details>
 </details>
 
@@ -270,6 +341,16 @@ transcending these Strands, turns to be the Brahman.
 14.26 माम् Me; च and; यः who; अव्यभिचारेण unswerving; भक्तियोगेन with devotion; सेवते serves; सः he; गुणान् Gunas; समतीत्य crossing beyond;
 एतान् these; ब्रह्मभूयाय for becoming Brahman; कल्पते is fit.Commentary A Sannyasi or even a Karma Yogi who serves Him (the Isvara; Narayana Who abides in the hearts of all beings) with unswerving devotion; is endowed with the knowledge of the Self. He then goes beyond the three alities and becomes fit to become Brahman; for attaining liberation or release from birth and death.He attains to the knowledge of the Self through the grace and mercy of the Lord. To these everharmonious devotees worshipping Me in love; I give the Yoga of discrimination by which they come unto Me. Out of pure compassion for them; dwelling within their Self; I destroy the ignorancorn darkness by the shining lamp of wisdom.
 (Chapter X. 10 and 11)Avyabhicharini Bhakti The devotee constantly meditates on the Lord. He has exclusive devotion to the Lord alone. He has no other thought save that of his Lord. His mind is filled with the thoughts of the Lord. His thoughts flow towards the Lord like the continuous flow of oil from one vessel to another. There is Sajatiya Vritti Pravaha; i.e.; unbroken flow of the one thought of God. There is total abandonment of thoughts of sensual objects. Constant thinking of God is the sure means for crossing beyond the three alities of Nature.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who serves Me alone through the unswerving Yoga of devotion, transcends these Gunas and becomes fit for the state of Brahman.
+</details>
+
+<details><summary>Telang</summary>
+
+And he who worships me with an unswerving devotion, transcends these qualities, and becomes fit for (entrance into) the essence of the Brahman.
 </details>
 </details>
 

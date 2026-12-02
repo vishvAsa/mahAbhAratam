@@ -33,6 +33,13 @@ title_full = "036 शेषनागकी तपस्या, ब्रह्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Saunaka said, 'O child, thou hast named many of the serpents gifted with great energy and incapable of being easily overcome.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आख्याता भुजगास्तात वीर्यवन्तो दुरासदाः।  
@@ -63,6 +70,13 @@ _शौनकजीने पूछा—_ तात सूतनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What did they do after hearing of that curse?'
+
+"Sauti said, 'The illustrious Sesha amongst them, of great renown, leaving his mother practised hard penances, living upon air and rigidly observing his vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु भगवाञ्च्छेषः कद्रूं त्यक्त्वा महायशाः।  
@@ -84,6 +98,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! उन न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He practised these ascetic devotions, repairing to Gandhamadana, Vadri, Gokarna, the woods of Pushkara, and the foot of Himavat. And he passed his days in those sacred regions, some of which were sacred for their water and others for their soil in the rigid observance of his vows, with singleness of aim, and his passions under complete control.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +127,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! उन न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Grandsire of all, Brahma, saw that ascetic with knotted hair, clad in rags, and his flesh, skin, and sinews dried up owing to the hard penances he was practising.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +159,13 @@ _उग्रश्रवाजीने कहा—_ शौनक! उन न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Grandsire addressing him, that penance-practising one of great fortitude, said, 'What is that thorn doest, O Sesha? Let the welfare of the creatures of the worlds also engage thy thoughts. O sinless one, thou art afflicting all creatures by thy hard penances. O Sesha, tell me the desire implanted in thy breast.'
+
+"And Sesha replied, 'My uterine brothers are all of wicked hearts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +212,11 @@ _शेषनाग बोले—_ भगवन्! मेरे सब सह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not desire to live amongst them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यसूयन्ति सततं परस्परममित्रवत् ।  
@@ -207,6 +243,11 @@ _शेषनाग बोले—_ भगवन्! मेरे सब सह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let this be sanctioned by thee. Like enemies they are always jealous of one another. I am, therefore, engaged in ascetic devotions. I will not see them even. They never show any kindness for Vinata and her son. Indeed, Vinata's son capable of ranging through the skies, is another brother of ours. They always envy him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मर्षयन्ति ससुतां सततं विनतां च ते।  
@@ -227,6 +268,11 @@ _शेषनाग बोले—_ भगवन्! मेरे सब सह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he, too, is much stronger owing to the bestowal of that boon by our father, the high-souled Kasyapa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं च द्विषन्ति सततं स चापि बलवत्तरः।  
@@ -246,6 +292,11 @@ _शेषनाग बोले—_ भगवन्! मेरे सब सह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For these, I engaged in ascetic penances, and I will cast off this body of mine, so that I may avoid companionship with them, even in another state of life.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +323,11 @@ _शेषनाग बोले—_ भगवन्! मेरे सब सह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Unto Sesha who had said so, the Grandsire said, 'O Sesha, I know the behaviour of all thy brothers and their great danger owing to their offence against their mother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवंवादिनं शेषं पितामह उवाच ह।  
@@ -292,6 +348,11 @@ _शेषनाग बोले—_ भगवन्! मेरे सब सह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But O Snake, a remedy (for this) hath been provided by me even beforehand. It behoveth thee not to grieve for thy brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातुश्चाप्यपराधाद् वै भ्रातॄणां ते महद् भयम्।  
@@ -311,6 +372,11 @@ _शेषनाग बोले—_ भगवन्! मेरे सब सह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Sesha, ask of me the boon thou desirest. I have been highly gratified with thee and I will grant thee today a boon. O best of snakes, it is fortunate that thy heart hath been set on virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +424,11 @@ _शेषनाग बोले—_ भगवन्! मेरे सब सह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let thy heart be more and more firmly set on virtue.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +486,15 @@ _ब्रह्माजी बोले—_ शेष! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then Sesha replied, 'O divine Grandsire, this is the boon desired by me; viz., may my heart always delight in virtue and in blessed ascetic penances, O Lord of all!'
+
+"Brahman said, 'O Sesha, I am exceedingly gratified with this thy self-denial and love of peace. But, at my command, let this act be done by thee for the good of my creatures. Bear thou, O Sesha, properly and well this Earth so unsteady with her mountains and forests, her seas and towns and retreats, so that she may be steady.'
+
+"Sesha said, 'O divine Lord of all creatures, O bestower of boons, O lord of the Earth, lord of every created thing, lord of the universe, I will, even as thou sayest hold the Earth steady.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +571,15 @@ _शेषनागने कहा—_ प्रजापते! आप वर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O lord of all creatures, place her on my head.'
+
+"Brahman said, 'O best of snakes, go underneath the Earth. She will herself give thee a crevice to pass through. And, O Sesha, by holding the Earth, thou shalt certainly do what is prized by me very greatly.'
+
+"Sauti continued, 'Then the elder brother of the king of the snakes, entering a hole, passed to the other side of the Earth, and holding her, supported with his head that goddess with her belt of seas passing all round.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधो महीं गच्छ भुजङ्गमोत्तम  
@@ -549,6 +638,15 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Brahman said, 'O Sesha, O best of snakes, thou art the god Dharma, because alone, with thy huge body, thou supportest the Earth with everything on her, even as I myself, or Valavit (Indra), can.'
+
+"Sauti continued, 'The snake, Sesha, the lord Ananta, of great prowess, lives underneath the Earth, alone supporting the world at the command of Brahman. And the illustrious Grandsire, the best of the immortals, then gave unto Ananta the bird of fair feathers, viz., the son of Vinata, for Ananta's help.'"
+
+So ends the thirty-sixth section in the Astika Parva of the Adi Parva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषोऽसि नागोत्तम धर्मदेवो  
@@ -565,6 +663,11 @@ _तदनन्तर ब्रह्माजी बोले—_ नागो
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अनन्तभोगैः फणाभिः॥२३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनन्तभोगं परिगृह्य सर्वम् इत्यत्र हे अनन्त! यथाऽहं सर्वं भोगं सर्वैर्जनैर्भुज्यमानं भोगं परिगृह्य सर्वभोगाधिपतित्वात् सर्वैर्जनैर्भुज्य-मानभोगादेकांशं सङ्गृह्य लोकान् धारयामि; यथा वा बलभित् तथा भवान् सर्वं भोगं परिगृह्य धारयितेति पूर्वक्रियावृत्त्या योजना ।
 </details>
 </details>
 
@@ -657,6 +760,12 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! इ�
 <details><summary>सूचना (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 (दाक्षिणात्य अधिक पाठके १ श्लोक मिलाकर कुल २६ श्लोक हैं)
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अभ्यगच्छत नागैस्तु देवैरिव च वासव इत्यत्र देवैः सह वासव इव नागैः सह वासुकिः अभ्यगच्छत मन्त्रणाय ५ एकान्तस्थलं जगाम ।  
+॥ इति एकोनविंशोऽध्यायः ॥
 </details>
 </details>
 

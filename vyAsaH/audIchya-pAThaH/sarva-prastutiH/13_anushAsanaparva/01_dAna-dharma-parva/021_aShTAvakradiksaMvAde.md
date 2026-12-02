@@ -59,6 +59,13 @@ _युधिष्ठिरने पूछा—_ पितामह! वह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Tell me why had that lady no fear of Ashtavakra's curse although Ashtavakra was endued with great energy? How also did Ashtavakra succeed in coming back from that place?'"
+
+"Bhishma said, 'Ashtavakra asked her, saying,--How dost thou succeed in altering thy form so? Thou shouldst not say anything that is untrue. I wish to know this. Speakest thou truly before a Brahmana.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टावक्रोऽन्वपृच्छत् तां रूपं विकुरुषे कथम्।  
@@ -114,6 +121,11 @@ _स्त्री बोली—_ ब्राह्मणशिरोमण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The lady said, 'O best of Brahmana, wherever thou mayst reside in heaven or on Earth, this desire of union between the sexes is to be observed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जिज्ञासेयं प्रयुक्ता मे स्थिरीकर्तुं तवानघ।  
@@ -138,6 +150,11 @@ _स्त्री बोली—_ ब्राह्मणशिरोमण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of infallible prowess, listen, with concentrated attention, to this all. This trial was devised by me. O sinless one, for testing thee aright. O thou of infallible prowess, thou hast subjugated all the worlds for not foregoing your previous resolution. Know that I am the embodiment of the Northern point of the compass. Thou hast seen the lightness of the female character. Even women that are aged are tortured by the desire of sexual union. The Grandsire himself and all the deities with Indra have been pleased with thee. The object for which thy illustrious self has come here (is known to me). O foremost of regenerate persons, thou hast been despatched higher by the Rishi Vadanya--the father of thy bride--in order that I may instruct thee. Agreeably to the wishes of that Rishi I have already instructed thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +197,11 @@ _स्त्री बोली—_ ब्राह्मणशिरोमण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou wilt return home in safety. Thy journey back will not be toilsome. Thou wilt obtain for wife and girl thou hast chosen. She will bear thee a son. Through desire I had solicited thee, thou madest me the very best answer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +276,13 @@ _स्त्री बोली—_ ब्राह्मणशिरोमण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The desire for sexual union is incapable of being transcended in the three worlds. Go back to thy quarters, having achieved such merit. What else is there that thou wishest to hear from me? I shall discourse on it, O Ashtavakra, in accordance with the truth. I was gratified by the Rishi Vadanya in the first instance for thy sake, O regenerate ascetic For the sake of honouring him, I have said all this to thee.'
+
+"Bhishma continued, 'Hearing these words of hers, the regenerate Ashtavakra joined his hands in a reverential attitude.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छस्व सुकृतं कृत्वा किं चान्यच्छ्रोतुमिच्छसि।  
@@ -304,6 +333,11 @@ _स्त्री बोली—_ ब्राह्मणशिरोमण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then solicited the lady for her permission to go back. Obtaining the permission he came back to his own asylum.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु वचनं तस्याः स विप्रः प्राञ्जलिः स्थितः।  
@@ -323,6 +357,11 @@ _भीष्मजी कहते हैं—_ भारत! उस स्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Resting himself for some time at home and obtaining the permission of his kinsmen and friends, he then in a proper way, proceeded, O delighter of the Kurus, to the Brahmana Vadanya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +405,11 @@ _भीष्मजी कहते हैं—_ भारत! उस स्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Welcomed with the usual enquiries by Vadanya, the Rishi Ashtavakra, with a well-pleased heart, narrated all that he had seen (in course of his sojourn to the North). He said,--Commanded by thee I proceeded to the mountains of Gandhamadana. In the regions lying to the north of these mountains I beheld a very superior goddess. I was received by her with courtesy. She named you in my hearing and also instructed me in various matters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवता समनुज्ञातः प्रास्थितो गन्धमादनम्।  
@@ -396,6 +440,11 @@ _भीष्मजी कहते हैं—_ भारत! उस स्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having listened to her I have come back, O lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच तदा विप्रः सुतां प्रतिगृहाण मे।  
@@ -421,6 +470,13 @@ _भीष्मजी कहते हैं—_ भारत! उस स्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto him that said so, the learned Vadanya said,--Take my daughter's hand according to due rites and under the proper constellations. Thou art the fittest bridegroom I can select for the girl.'
+
+'Bhishma continued, 'Ashtavakra said,--So be it and took the hand of the girl.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टावक्रस्तथेत्युक्त्वा प्रतिगृह्य च तां प्रभो।  
@@ -440,6 +496,11 @@ _भीष्मजी कहते हैं—_ प्रभो! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the highly righteous Rishi, having espoused the girl, became filled with joy. Having taken as his wife that beautiful damsel, the Rishi continued to dwell in his own asylum, freed from (mental) fever of every kind.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

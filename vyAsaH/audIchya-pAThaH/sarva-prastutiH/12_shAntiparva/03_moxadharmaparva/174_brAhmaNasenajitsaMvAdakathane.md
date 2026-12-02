@@ -68,6 +68,15 @@ _राजा युधिष्ठिरने कहा—_ पितामह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Mokshadharma Parva)
+
+"YUDHISHTHIRA SAID, 'THOU hast, O grandsire, discoursed upon the auspicious duties (of person in distress) connected with the duties of kings. It behoveth thee now, O king, to tell me those foremost of duties which belong to those who lead the (four) modes of life.'
+
+"Bhishma said, 'Religion hath many doors. The observance of (the duties prescribed by) religion can never be futile. Duties have been laid down with respect to every mode of life. (The fruits of those duties are invisible, being attainable in the next world.) The fruits, however, of Penance directed towards the soul are obtainable in this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वत्र विहितो धर्मः स्वर्ग्यः सत्यफलं तपः।  
@@ -103,6 +112,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! वेद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever be the object to which one devotes oneself, that object, O Bharata, and nothing else, appears to one as the highest of acquisitions fraught with the greatest of blessings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् यस्मिंस्तु विषये यो यो याति विनिश्चयम्।  
@@ -128,6 +142,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! वेद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When one reflects properly (one's heart being purified by such reflection), one comes to know that the things of this world are as valueless as straw. Without doubt, one is then freed from attachment in respect of those things.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथा च पर्येति लोकतन्त्रमसारवत्।  
@@ -152,6 +171,15 @@ _भीष्मजी बोले—_ युधिष्ठिर! वेद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the world, O Yudhishthira, which is full of defects, is so constituted, every man of intelligence should strive for the attainment of the emancipation of his soul.' [^g12_12_174_3_n1]
+
+[^g12_12_174_3_n1]: It is very difficult to literally translate such verses. The word Dharma is sometimes used in the sense of Religion or the aggregate of duties. At other times it simply means a duty or the course of duties prescribed for a particular situation. Tapah is generally rendered penance. Here, however, it has a direct reference to sravana (hearing), manana (contemplation), and nididhyasana (abstraction of the soul from everything else for absolute concentration). The Grammar of the second half of the first line is Sati apretya etc., Sat being that which is real, hence, the Soul, or the Supreme Soul, of which every individual Soul is only a portion.
+
+"Yudhishthira said, 'Tell me, O grandsire, by what frame of soul should one kill one's grief when one loses one's wealth, or when one's wife, or son, or sire, dies.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +241,11 @@ _युधिष्ठिरने पूछा—_ दादाजी! धन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'When one's wealth is lost, or one's wife or son or sire is dead, one certainly says to oneself 'Alas, this is a great sorrow!' But then one should, by the aid of reflection, seek to kill that sorrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नष्टे धने वा दारे वा पुत्रे पितरि वा मृते।  
@@ -237,6 +270,13 @@ _भीष्मजीने कहा—_ वत्स! जब धन नष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this connection is cited the old story of the speech that a regenerate friend of his, coming to Senajit's court, made to that king. Beholding the monarch agitated with grief and burning with sorrow on account of the death of his son, the Brahmana addressed that ruler of very cheerless heart and said these words, 'Why art thou stupefied? Thou art without any intelligence. Thyself an object of grief, why dost thou grieve (for others)? A few days hence others will grieve for thee, and in their turn they will be grieved for by others. Thyself, myself, and others who wait upon thee, O king, shall all go to that place whence all of us have come.'
+
+"Senajit said, 'What is that intelligence, what is that penance, O learned Brahmana, what is that concentration of mind, O thou that hast wealth of asceticism, what is that knowledge, and what is that learning, by acquiring which thou dost not yield to sorrow?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +322,11 @@ _भीष्मजीने कहा—_ वत्स! जब धन नष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'Behold, all creatures,--the superior, the middling, and the inferior,--in consequence of their respective acts, are entangled in grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +383,11 @@ _भीष्मजीने कहा—_ वत्स! जब धन नष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not regard even my own self to be mine. On the other hand, I regard the whole world to be mine. I again think that all this (which I see) is as much mine as it belongs to others. Grief cannot approach me in consequence of this thought. Having acquired such an understanding, I do not yield either to joy or to grief. As two pieces of wood floating on the ocean come together at one time and are again separated, even such is the union of (living) creatures in this world. Sons, grandsons, kinsmen, relatives are all of this kind. One should never feel affection for them, for separation with them is certain. Thy son came from an invisible region. He has departed and become invisible. He did not know thee. Thou didst not know him. Who art thou and for whom dost thou grieve?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 का बुद्धिः किं तपो विप्र कः समाधिस्तपोधन।  
@@ -362,6 +412,11 @@ _सेनजित्‌ने पूछा—_ तपस्याके धन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Grieve arises from the disease constituted by desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +565,11 @@ _ब्राह्मणने कहा—_ राजन्! देखो, इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Happiness again results from the disease of desire being cured.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदर्शनादापतितः पुनश्चादर्शनं गतः ।  
@@ -534,6 +594,11 @@ _ब्राह्मणने कहा—_ राजन्! देखो, इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From joy also springs sorrow, and hence sorrow arises repeatedly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +644,11 @@ _ब्राह्मणने कहा—_ राजन्! देखो, इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sorrow comes after joy, and joy after sorrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +892,11 @@ _ब्राह्मणने कहा—_ राजन्! देखो, इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The joys and sorrows of human beings are revolving on a wheel.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1566,6 +1641,21 @@ _ब्राह्मणने कहा—_ राजन्! देखो, इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After happiness sorrow has come to thee. Thou shalt again have happiness. No one suffers sorrow for ever, and no one enjoys happiness for ever. The body is the refuge of both sorrow and happiness.
+
+Whatever acts an embodied creature does with the aid of his body, the consequence thereof he has to suffer in that body. Life springs with the springing of the body into existence. The two exist together, and the two perish together. Men of uncleansed souls, wedded to worldly things by various bonds, meet with destruction like embankments of sand in water. Woes of diverse kinds, born of ignorance, act like pressers of oil-seeds, for assailing all creatures in consequence of their attachments. These press them like oil-seeds in the oil-making machine represented by the round of rebirths (to which they are subject). Man, for the sake of his wife (and others), commits numerous evil acts, but suffers singly diverse kinds of misery both in this and the next world. All men, attached to children and wives and kinsmen and relatives, sink in the miry sea of grief like wild elephants, when destitute of strength, sinking in a miry slough. Indeed. O lord, upon loss of wealth or son or kinsmen or relatives, man suffers great distress, which resembles as regards its power of burning, a forest conflagration. All this, viz., joy and grief, existence and non-existence, is dependent upon destiny. One having friends as one destitute of friends, one having foes as one destitute of foes, one having wisdom as one destitute of wisdom, each and every one amongst these, obtains happiness through destiny. Friends are not the cause of one's happiness. Foes are not the cause of one's misery.
+
+Wisdom is not competent to bring an accession of wealth; nor is wealth competent to bring an accession of happiness. Intelligence is not the cause of wealth, nor is stupidity the cause of penury. He only that is possessed of wisdom, and none else, understands the order of the world. Amongst the intelligent, the heroic, the foolish, the cowardly, the idiotic, the learned, the weak, or the strong, happiness comes to him for whom it is ordained. Among the calf, the cowherd that owns her, and the thief, the cow indeed belongs to him who drinks her milk. They whose understanding is absolutely dormant, and they who have attained to that state of the mind which lies beyond the sphere of the intellect, succeed in enjoying happiness. Only they that are between the two classes, suffer misery. They that are possessed of wisdom delight in the two extremes but not in the states that are intermediate. The sages have said that the attainment of any of these two extremes constitutes happiness. Misery consists in the states that are intermediate between the two. They who have succeeded in attaining to real felicity (which samadhi can bring), and who have become free from the pleasures and pains of this world, and who are destitute of envy, are never agitated by either the accession of wealth or its loss.
+
+They who have not succeeded in acquiring that intelligence which leads to real felicity, but who have transcended folly and ignorance (by the help of a knowledge of the scriptures), give way to excessive joy and excessive misery. Men destitute of all notions of right or wrong, insensate with pride and with success over others, yield to transports of delight like the gods in heaven. Happiness must end in misery. Idleness is misery; while cleverness (in action) is the cause of happiness. Affluence and prosperity dwell in one possessed of cleverness, but not in one that is idle. Be it happiness or be it misery, be it agreeable or be it disagreeable, what comes to one should be enjoyed or endured with an unconquered heart. Every day a thousand occasions for sorrow, and hundred occasions for fear assail the man of ignorance and folly but not the man that is possessed of wisdom. Sorrow can never touch the man that is possessed of intelligence, that has acquired wisdom, that is mindful of listening to the instructions of his betters, that is destitute of envy, and that is self-restrained. Relying upon such an understanding, and protecting his heart (from the influences of desire and the passions), the man of wisdom should conduct himself here. Indeed, sorrow is unable to touch him who is conversant with that Supreme Self from which everything springs and unto which everything disappears.
+
+The very root of that for which grief, or heartburning, or sorrow is felt or for which one is impelled to exertion, should, even if it be a part of one's body, be cast off. That object, whatever it may be in respect of which the idea of meum is cherished, becomes a source of grief and heart-burning. Whatever objects, amongst things that are desired, are cast off become sources of happiness. The man that pursues objects of desire meets with destruction in course of the pursuit. Neither the happiness that is derived from a gratification of the senses nor that great felicity which one may enjoy in heaven, approaches to even a sixteenth part of the felicity which arises from the destruction of all desires. The acts of a former life, right or wrong, visit, in their consequences, the wise and the foolish, the brave and the timid. It is even thus that joy and sorrow, the agreeable and the disagreeable, continually revolve (as on a wheel) among living creatures. Relying upon such an understanding, the man of intelligence and wisdom lives at ease. A person should disregard all his desires, and never allow his wrath to get the better of him. This wrath springs in the heart and grows there into vigour and luxuriance. This wrath that dwells in the bodies of men and is born in their minds, is spoken of by the wise as Death.
+
+When a person succeeds in withdrawing all his desires like a tortoise withdrawing all its limbs, then his soul, which is self-luminous, succeeds in looking into itself. That object, whatever it may be, in respect of which the idea of meum is cherished, becomes a source of grief and heart-burning. When a person himself feels no fear, and is feared by no one, when he cherishes no desire and no aversion, he is then said to attain to the state of Brahma. Casting off both truth and falsehood, grief and joy, fear and courage, the agreeable and the disagreeable, thou mayst become of tranquil soul. When a person abstains from doing wrong to any creature, in thought, word, or deed, he is then said to attain to a state of Brahma. True happiness is his who can cast off that thirst which is incapable of being cast off by the misguided, which does not decay with decrepitude, and which is regarded as a fatal disease. In this connection, O king, are heard the verses sung by Pingala about the manner in which she had acquired eternal merit even at a time that had been very unfavourable. A fallen woman of the name of Pingala, having repaired to the place of assignation, was denied the company of her lover through an accident. At that time of great misery, she succeeded in acquiring tranquillity of soul.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र पिङ्गलया गीता गाथाः श्रूयन्ति पार्थिव।  
@@ -1590,6 +1680,11 @@ _ब्राह्मणने कहा—_ राजन्! देखो, इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Pingala said, 'Alas, I have for many long years lived, all the while overcome by frenzy, by the side of that Dear Self in whom there is nothing but tranquillity. Death has been at my door.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1646,6 +1741,11 @@ _पिङ्गला बोली—_ मेरे सच्चे प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Before this, I did not, however approach that Essence of Purity. I shall cover this house of one column and nine doors (by means of true Knowledge). What woman is there that regards that Supreme Soul as her dear lord, even when He comes near? I am now awake. I have been roused from the sleep of ignorance. I am no longer influenced by desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकस्थूणं नवद्वारमपिधास्याम्यगारकम् ।  
@@ -1699,6 +1799,11 @@ _पिङ्गला बोली—_ मेरे सच्चे प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Human lovers, who are really the embodied forms of hell, shall no longer deceive me by approaching me lustfully. Evil produces good through the destiny or the acts of a former life. Roused (from the sleep of ignorance), I have cast off all desire for worldly objects. I have acquired a complete mastery over my senses. One freed from desire and hope sleeps in felicity. Freedom from every hope and desire is felicity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनर्थो हि भवेदर्थो दैवात् पूर्वकृतेन वा।  
@@ -1723,6 +1828,15 @@ _पिङ्गला बोली—_ मेरे सच्चे प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having driven off desire and hope, Pingala sleeps in felicity.' [^g12_12_174_8_n1] [^g12_12_174_8_n2]
+
+[^g12_12_174_8_n1]: The house referred to is the body. The single column on which it is supported is the backbone, and the nine doors are the eyes, the ears, the nostrils, etc. etc.
+
+[^g12_12_174_8_n2]: The sense is that women always regard their human lovers as dear without regarding the Supreme Being to be so, although He is always with them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1753,6 +1867,11 @@ _पिङ्गला बोली—_ मेरे सच्चे प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Convinced with these and other words uttered by the learned Brahmana, king Senajit (casting off his grief), experienced delight and became very happy.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

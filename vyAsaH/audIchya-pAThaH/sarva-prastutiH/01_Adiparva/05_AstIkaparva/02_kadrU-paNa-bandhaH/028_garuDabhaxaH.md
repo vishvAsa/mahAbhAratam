@@ -33,6 +33,13 @@ title_full = "028 गरुडका अमृतके लिये जान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'Garuda, thus addressed by the snakes, then said unto his mother, 'I shall go to bring amrita, I desire to eat something in the way. Direct me to it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो गरुडः सर्पैस्ततो मातरमब्रवीत्।  
@@ -63,6 +70,11 @@ _उग्रश्रवाजी कहते हैं—_ सर्पों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vinata replied, 'In a remote region in the midst of the ocean, the Nishadas have their fair home. Having eaten the thousands of Nishadas that live there, bring thou amrita.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्रकुक्षावेकान्ते निषादालयमुत्तमम् ।  
@@ -82,6 +94,11 @@ _विनताने कहा—_ समुद्रके बीचमें
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But let not thy heart be ever set on taking the life of a Brahmana. Of all creatures a Brahmana must not be slain. He is, indeed, like fire. A Brahmana, when angry, becomes like fire or the Sun, like poison or an edged weapon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +120,11 @@ _विनताने कहा—_ समुद्रके बीचमें
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A Brahmana, it has been said, is the master of all creatures. For these and other reasons, a Brahmana is the adored of the virtuous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निरर्को विषं शस्त्रं विप्रो भवति कोपितः।  
@@ -122,6 +144,11 @@ _विनताने कहा—_ समुद्रके बीचमें
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O child, he is never to be slain by thee even in anger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +172,11 @@ _विनताने कहा—_ समुद्रके बीचमें
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hostility with Brahmanas, therefore, would not be proper under any circumstances. O sinless one, neither Agni nor Surya truly can consume so much as does a Brahmana of rigid vows, when angry. By these various indications must thou know a good Brahmana. Indeed, a brahmana is the first-born of all creatures, the foremost of the four orders, the father and the master of all.'" Garuda then asked, 'O mother, of what form is a Brahmana, of what behaviour, and of what prowess?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +213,11 @@ _विनताने कहा—_ समुद्रके बीचमें
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Doth he shine like fire, or is he of tranquil mien? And, O mother, it behoveth thee to tell my inquiring self, those auspicious signs by which I may recognise a Brahmana.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंरूपो ब्राह्मणो मातः किंशीलः किंपराक्रमः ॥ ८ ॥
@@ -207,6 +244,11 @@ _गरुडने पूछा—_ माँ! ब्राह्मणका �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vinata replied, saying, 'O child, him shouldst thou know as the best amongst Brahmanas who having entered thy throat would torture thee as a fish-hook or burn thee as blazing charcoal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +282,11 @@ _गरुडने पूछा—_ माँ! ब्राह्मणका �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A Brahmana must never be slain by thee even in anger.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +323,11 @@ _विनता बोली—_ बेटा! जो तुम्हारे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vinata out of affection for her son, again told him these words, 'Him shouldst thou know as a good Brahmana who would not be digested in thy stomach.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रोवाच चैनं विनता पुत्रहार्दादिदं वचः।  
@@ -308,6 +360,11 @@ _विनता बोली—_ बेटा! जो तुम्हारे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Although she knew the incomparable strength of her son, yet she blessed him heartily, for, deceived by the snakes, she was very much afflicted by woe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनः प्रोवाच विनता पुत्रहार्दादिदं वचः।  
@@ -338,6 +395,11 @@ _विनता बोली—_ बेटा! जो तुम्हारे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she said. 'Let Marut (the god of the winds) protect thy wings, and Surya and Soma thy vertebral regions; let Agni protect thy head, and the Vasus thy whole body. I also, O child (engaged in beneficial ceremonies), shall sit here for your welfare. Go then, O child, in safety to accomplish thy purpose.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +433,11 @@ _विनताने कहा—_ बेटा! वायु तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'Then Garuda, having heard the words of his mother, stretched his wings and ascended the skies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +473,11 @@ _विनताने कहा—_ बेटा! वायु तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And endued with great strength, he soon fell upon the Nishadas, hungry and like another Yama. And bent upon slaying the Nishadas, he raised a great quantity of dust that overspread the firmament, and sucking up water from amid the ocean, shook the trees growing on the adjacent mountains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स मातुर्वचनं निशम्य  
@@ -434,6 +506,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then that lord of birds obstructed the principal thoroughfares of the town of the Nishadas by his mouth, increasing its orifice at will. And the Nishadas began to fly in great haste in the direction of the open mouth of the great serpent-eater.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +546,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as birds in great affliction ascend by thousand into the skies when the trees in a forest are shaken by the winds, so those Nishadas blinded by the dust raised by the storm entered the wide-extending cleft of Garuda's mouth open to receive them. And then the hungry lord of all rangers of the skies, that oppressor of enemies, endued with great strength, and moving with greatest celerity to achieve his end, closed his mouth, killing innumerable Nishadas following the occupation of fishermen.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +616,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So ends the twenty-eighth section in the Astika Parva of Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

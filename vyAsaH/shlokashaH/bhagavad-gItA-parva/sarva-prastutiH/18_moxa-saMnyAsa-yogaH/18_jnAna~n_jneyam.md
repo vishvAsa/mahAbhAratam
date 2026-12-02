@@ -45,6 +45,11 @@ title = "18 ज्ञानञ् ज्ञेयम्"
 
 18.18 (i) 'Knowledge' means this knowledge about the acts which ought to be performed. (ii) The 'object of knowledge' is the act which ought to be performed. (iii) 'The knower' is the person who knows that act. The meaning is that the injunction to do acts, like Jyotistoma etc., is a combination of knowledge, object of knowledge, and the knower. Among these, action itself, which is the object of knowledge, is briefly described as threefold - these being the instrument, action and the agent. The instrument forms the materials etc., which are the means. The action consists of the sacrifice etc. The agent is the performer.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Knowledge, Knowable, Knower: this Triple constitutes the motive to act; 'the Means, the Act, the Actor: this Triple constitutes the factors of act.'
+</details>
 </details>
 
 </div>
@@ -422,6 +427,7 @@ rajas and tamas. Hence it is begun:
 भाट्टमिदमत्रोपपादितम्। यद्वक्तव्यमिहान्यत्तदनुसन्धेयमाकरात्।
 </details>
 
+
 <details><summary>रामरायः - १८</summary>
 
 ज्ञानमिति। कर्मचोदना ज्ञानं ज्ञेयं परिज्ञातेति त्रिविधा भवति। कर्मसंग्रहः करणं कर्म कर्तेति त्रिविधो भवति। ज्ञानमिह न चिन्मात्रमित्याह—सर्वविषयमिति। वृत्तिज्ञानमित्यर्थः। तत्तद्विषयाकारपरिणतबुद्धिवृत्त्या हि ते ते विषया घटादयः सर्वेऽवभास्यन्ते। अविशेषेणेति। न तु पुनः अमानित्वमदम्भित्वमित्यादिवद् विशेषेणेत्यर्थः। सामान्येनेति। अविशेषेणेत्यर्थः। सर्वमिति। सर्वविषयजात- मित्यर्थः। उपाधिलक्षणोऽन्तःकरणविशिष्टः, अविद्याकल्पितश्चिदाभासः। चोद्यतेऽनयेति चोदना, कर्मणां चोदना कर्मचोदना, कर्म- प्रवर्तिका। ज्ञानादित्रयं कर्मणां प्रवर्तकमित्यर्थः। कथं त्रयस्य प्रवर्तकत्वम्? अत आह—ज्ञानादीनामिति। सन्निपातः सम्बन्धः, मेलन- मिति यावत्। हानं त्यागः, उपादानं स्वीकारः, उपेक्षा तदुभयाभावेन तूष्णीम्भावः। दुष्कृतादिहानार्थं सुकृताद्युपादानार्थमीश्वरार्पणबुद्ध्या पकारकं भवति। शास्त्रेण हि विद्वान् वेद्यं विदित्वा विहितं करोति, निषिद्धं त्यजति, तूष्णीमास्ते च। तत्र विधिनिषेधबोधकं प्रवृत्तिलक्षणं शास्त्रम् , उपेक्षाबोधकं तु निवृत्तिलक्षणं शास्त्रम्। प्रवृत्तिवन्निवृत्तिरपि कर्मैवेत्युक्तत्वादिह ‘हानोपादानोपेक्षाप्रयोजनः कर्मारम्भः’ इत्युक्तं च भाष्यकृता। हानोपादानप्रयोजनः प्रवृत्तिकर्मारम्भः, उपेक्षाप्रयोजनो निवृत्तिकर्मारम्भ इति विवेकः। तथा च धर्माधर्मौ ब्रह्म च शास्त्रेण ज्ञायत इति प्रवृत्तिलक्षणं निवृत्तिलक्षणं च शास्त्रं पूर्वोत्तरमीमांसारूपेण द्विविधमिह ज्ञानशब्देनोच्यत इति चेत् , मैवम् ; शास्त्रीयकर्मारम्भे भवतु शास्त्रस्य करणत्वम् , कथं पुनर्लौकिककर्मारम्भे? न हि प्रकृतकर्मारम्भस्य[^१_८७७] शास्त्रीयकर्मारम्भपरत्वेन सङ्कोचनं न्याय्यम् , ‘सर्वविषयं ज्ञान’मिति भाष्यगतसर्वशब्दस्वारस्यभङ्गापत्तेः, तामसादिज्ञानस्याशास्त्रीयत्वाच्च। तस्मादिह ज्ञानशब्देन शास्त्रीयकर्मारम्भहेतुभूतं शास्त्रं न ग्राह्यम् , किन्तु सर्वकर्मारम्भहेतुभूता बुद्धिवृत्तिरेव ग्राह्या। 
@@ -449,6 +455,25 @@ rajas and tamas. Hence it is begun:
 यत्तु रामानुजः—कर्तव्यकर्मविषयं ज्ञानं ज्ञानमिति, तत्तुच्छम् ; इह ज्ञानशब्देन कर्तव्यकर्मविषयज्ञानस्यैव ग्रहणे ‘येनैकं भाव- मीक्षते’ इत्यत्राप्यस्यैव ग्राह्यत्वेनात्मविषयज्ञानस्य वक्ष्यमाणस्य कथं ज्ञानत्रैविध्यान्तःप्रवेशः स्यात्? न हि ‘येनैक’मिति श्लोके कर्म- विषयज्ञानमुच्यते, किन्त्वात्मविषयमेव। तस्मात् सर्वविषयं ज्ञानमेवेह ज्ञानशब्देन ग्राह्यम्। तच्च ज्ञानं बुद्धिवृत्तिरूपमेव, न तु नित्य- ज्ञानरूपम् , नापि [^१_८७८]जन्यज्ञानरूपमिति सङ्क्षेपः॥१८॥
 
 [^१_८७८]: तार्किकाद्यभिमतं समवायेनात्मनि जायमानज्ञानरूपमित्यर्थः। तदनङ्गीकारादिति भावः।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Knowledge, the object known, the knower, (form) the threefold impulse to action ; the organ, the end, the agent, form the threefold basis of action.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एवं विहितप्रतिषिद्धादीनां कर्मणां सर्वेषामधिष्ठानादिपञ्चकैकनिर्वर्त्यत्वं,. तत्कृते कर्मणि कर्तृत्वाभिमानिनो दुर्मतेः कर्मभिर्बद्धत्वं । कृतबुद्धेर्विदुषस्त्वकर्तुस्तद्रहितत्वं च प्रतिपाद्याथ निरुक्तलक्षणं निष्कर्मत्वज्ञानत्वज्ञानमेवाप्रतिबद्धं कैवल्यसिद्धेः परमकारणमित्यारुरुक्षोर्मोक्षैककामस्य तादृशज्ञानसिद्धेः कारणं सत्त्वशुद्धिस्तत्सिद्धेः कारणं तु कर्मैव सात्त्विकं तदेव कर्तव्यमिति बोधयितुं कर्मप्रवृत्तिहेतुं कर्माश्रयं च ज्ञानकर्मकर्तृबुद्ध्यादीनां सात्त्विकत्वराजसत्वादिभेदं च प्रतिपादयितुमुत्तरग्रन्थ आरभ्यते । यद्यपि सप्तदशे आहारादीनां सात्त्विकादिभेदः प्रतिपादितस्तथापि तत्र श्रद्धादीनामेव पञ्चानां सात्त्विकादिभेदः प्रतिपादितो नतु ज्ञानादीनां । तेषां सात्त्विकादिभेदे विज्ञाते हेयांशं राजसं तामसं च त्यक्त्वा सात्त्विके ज्ञानादौ प्रवृत्तस्य सत्त्वं शुध्यति । तेन ज्ञानं तत्फलं च सिध्यति । तदर्थमत्र चोदनायाः कर्माश्रयस्य च स्वरूपज्ञानादीनां गुणभेदेन भेदं च प्रतिपादयति द्वाविंशत्यां । ज्ञानकर्मणोः साध्यसाधनभावमेव सर्ववेदार्थं गीतार्थं च दृढीकर्तुं—
+
+ज्ञानमिति । ज्ञानमिष्टानिष्टादिरूपं द्रव्यगुणकर्मादिपदार्थजातं । ज्ञायतेऽनेनेति ज्ञानं साधारणः सर्वपदार्थविषयको बोधः । ज्ञातव्यं द्रव्यगुणादिपदार्थजातं सर्वं ज्ञेयमित्युच्यते । परिज्ञाता ज्ञेयस्य ज्ञानस्य च ज्ञाता प्रमाता साभासो विज्ञानात्मा । इत्येवंप्रकारेण चोदना चोद्यते प्रवर्त्यतेऽनेनेति चोदना सामान्येन सर्वपदार्थानां हानोपादानादिक्रियाहेतुस्त्रिविधा त्रिप्रकारा प्रमाणप्रमेयप्रमातृलक्षणस्य यस्य संनिधिमात्रेण हानादिक्रिया जायते सा चोदना त्रिविधेत्यर्थः । एवं प्रवृत्तेः कारणस्य त्रैविध्यमुक्त्वा कर्माश्रयस्यापि त्रैविध्यमाह-करणमिति । क्रियतेऽनेनेति करणं बाह्यमाभ्यन्तरं च श्रोत्रादिवागादिबुद्ध्यादिद्वादशविधं कर्मेप्सिततमं कर्तुराप्तिक्रियाविषयभूतं यद्वस्तु द्वितीयान्तं तत्कर्मेत्यर्थः । कर्ता करणानां प्रयोक्ता नतु स्वयं तत्प्रयोज्यः स्वतन्त्रः कर्ता विज्ञानात्मा । एवं कर्मसंग्रहः कर्म सम्यग्गृह्यतेऽस्मिन्निति कर्मसंग्रहः क्रियाश्रयः करणादिस्त्रिविधस्त्रिप्रकार इत्यर्थः । ननु संप्रदानादेः क्रियाश्रयत्वसंभवे कथं क्रियाश्रयस्य त्रैविध्यमिति चेन्न । संप्रदानादेः परम्परया विना साक्षात्क्रियाश्रयत्वासंभवाद्यथा कर्मणः साक्षात्क्रियाश्रयत्वं न तथा संप्रदानादेः संभवति ततो युक्तं क्रियाश्रयस्य त्रैविध्यमित्यर्थः ।  
+यद्विवक्षितं सत्त्वादिगुणभेदेन ज्ञानादीनां त्रैविध्यं तदेव विशदयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ज्ञानमिति । सर्वमनेन ज्ञायत इति ज्ञानम् । सामान्यविशेषतो यज्ज्ञातव्यं तज्ज्ञेयम् । अविद्यापरिकल्पितोपाधितो भोक्ता परिज्ञातेत्येतत्त्रयं चोद्यते प्रवर्त्यते ऽनयेति त्रिविधा कर्मचोदना । ज्ञानज्ञेयपरिज्ञातृसंनिपाततः पञ्चभिरधिष्ठानादिभिः आरब्धं कायवाङ्मनोनिर्वर्त्यं त्रिगुणात्मकं ज्ञानादित्रयमालम्ब्य कर्मविधिः प्रवर्त्यत इत्यर्थः । तथा चोक्तम् ‘त्रैगुण्यविषया वेदाः’ इति । क्रियते अनेनेति बाह्यान्तरिन्द्रियं करणम्, कर्तुरीप्सिततमं कर्म, करणग्रामव्यापारयिता क्रियानिर्वर्तकः कर्ता च । एवं करणादि त्रिविधं कारकं संगृह्यते ऽस्मिन्निति कर्मसंग्रहः । यतः संप्रदानादिकारकत्रयं परंपरया क्रियानिर्वर्तकं न तु साक्षात्, अतः करणादित्रितयमेव क्रियाहेतुरिति भावः ।  
+क्रियाकारकफलानां गुणात्मकत्वेन तद्भेदप्रकटनायावतारयति—
 </details>
 </details>
 
@@ -538,6 +563,13 @@ rajas and tamas. Hence it is begun:
 **सर्वं चे**ति। अनुभवेनोक्तप्रमाणैश्च विधिज्ञाने
 सतीच्छोत्पत्तिरित्यादिकं अनुभवसिद्धम्। ईश्वरप्रसादात् इत्यादिकं
 तुयथानियुक्तोऽस्मि इत्याद्युदाहृतागमसिद्धम्। पृथक् पुनः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Knowledge, what should be known, and the knower, are the threefold injunction regarding Karma; the instrument, the doing, the doer, thus threefold is Karma in brief.
+
+The latter half reduces the fivefold cause to three : The instruments, the action and the actor. Thus threefold is action in brief (i.e., three are the cause or source of action.)
 </details>
 </details>
 
@@ -653,6 +685,16 @@ He does actions with the help of the five organs of action; viz.;
 speech; hands; feet; genitals and anus.Jnanam Any knowledge knowledge in general knowledge of worldly objects; etc.Jneyam The object to be known objects in general.Parijnata The knower; the experiencer or the enjoyer;
 putting on the nature of the limiting adjuncts; a creature of ignorance.This triad forms the threefold impulse to all action; to action in general. The performance of an action in order to get a thing or to avoid an object is possible only when there is the conjunction of the three; viz.; knowledge; knowable and knower.Karanam The organ That by which something is done. The actions done by the five causes of action; viz.; the body; etc.; which are grouped under the three classes according to their respective seats; viz.; mind; speech and body; are all due to the interplay of the organ; etc.Karta The agent or the doer he who sets the organs in motion or action and puts on the nature of the limiting adjunct or vehicle in which he acts. All actions inhere in these three (the organ; the doer and the action itself) and they are;
 therefore; said to form the basis or the threefold constituents of action.As action; the various factors of action and the fruits are all made up of the Gunas; the Lord describes them in the following verses.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Knowledge, the knowable and the knower form the threefold impulse to action. The instrument, the object and the agent form the threefold basis of action.
+</details>
+
+<details><summary>Telang</summary>
+
+Knowledge, the object of knowledge, the knower--threefold is the prompting to action. The instrument, the action, the agent, thus in brief is action threefold.
 </details>
 </details>
 

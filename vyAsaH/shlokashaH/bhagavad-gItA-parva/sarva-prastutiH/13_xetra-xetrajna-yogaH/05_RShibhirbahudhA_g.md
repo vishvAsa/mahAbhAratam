@@ -52,6 +52,11 @@ title = "05 ऋषिभिर्बहुधा गीतम्"
 
 13.5 It is this truth regarding the Kestra and Ksetrajna that has been sung in various ways by Parasara and others seers. For example, 'I and you and others are composed of the elements; and the elements, following the stream of alities, assume a shape; these alities, Sattva and the rest, are dependent on Karma; and Karma, accumulated by nescience, influences the condition of all beings. The self is pure, imperishable, tranil, void of alities and is pre-eminent over Prakrti' (V. P., 2.13.69-71). Similarly: 'The body, characterised by head, hands, feet and the like is different from Purusa.' Which of these can I designate by the name I;' (Ibid., 2.13.89). And also: 'Are you the head or the belly; Are you indeed the feet and other limbs, or do they belong to you, O King; You are distinct in your nature from all your members, O King. Know, O King, and understand "Who am I" '. (Ibid., 1.13.102-3). Moreover they state that Vasudeva constitutes the Self of the distinct entities (Ksetra and Ksetrajna): 'The senses, Manas, Buddhi, vigour, splendour, strength, courage, both Ksetra and Ksetrajna have Vasudeva for their self. (Ma. Bha. Sa., 149.136). In various distinctive hymns, namely, in the Vedas, Rg, Yajus, Saman and Atharvan, the distinction of body and the self has been sung. The nature of the body is described in the following text: 'From this Self, verily, ether arose; from the ether, air; from air, fire; from fire, water; from water, the earth; from the earth, herbs; from the herbs, food; from food, the person. The same person, verily, consists of the essence of food' (Tai. U., 2.1.2). Afterwards that which is inner than this (body) and which consists of Prana (or the vital breath), and that which is inner than this and which consists of mind are described. The nature of Ksetrjna is stated in the passage: 'Verily, other than, and within, that one that consists of mind, that (the individual Self) consists of understanding' (Ibid., 2.4.2). Later, the Supreme Brahman is stated in the text; 'Verily, other than, and within, that one consisting of understanding, is the Supreme Self that consists of bliss' (Ibid., 1.5.2). This is stated to be the Surpeme Self, consisting of bliss, as forming the inner Self of the individual self. Similarly in the three Vedas, Rg, Saman and Atharvan, here and there, the distinctive existence of the Ksetra and the Ksetrajna is affirmed with Brahman for their Self. Likewise, the same purpose is taught in the words of the Brahma-sutras, namely, the aphorisms about Brahman, known also as the Sariraka-sutras, which are characterised by reasoning, decision and conclusion. In the Sutras commencing with, 'Not ether, on account of the absence of the Sruti' (B. S., 2.3.1), the nature and the mode of the Ksetra is determined. In the Sutras commencing with 'Not the self, on account of the Sruti and on account of the eternity, (which is made out) from them' (Ibid., 2.3.18), the true nature of the Ksetrajna is determined. In the Sutras 'But from the Supreme, this being declared by Sruti' (Ibid., 2.3.40), that Ksetrajna has the Lord for Its Self on account of Its being under the control of the Lord, is declared. It has been sung in various ways; the meaning of this Sloka is this: Listen about the truths of the Ksetra and the Ksetrajna which have been expounded in numerous ways and declared by Me in a lucid and brief manner.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The great elements, Ahaṇkāra, Buddhi and also the Avyakta (Unmanifest); the senses Ten and One, and the five Sensibles.'
+</details>
 </details>
 
 </div>
@@ -180,11 +185,31 @@ become interested as a result of the eulogy, the Lord says:
 पशुः इत्यादीनि तैर्गीतमिति।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 ऋषिभिरिति। पूर्वश्लोकोक्तं तत्पदमिहानुवर्तते। तत् क्षेत्रक्षेत्रज्ञयाथात्म्यं बहुधा ऋषिभिर्गीतम्। विविधैश्छन्दोभिः पृथग्गीतम् , विनिश्चितैर्हेतुमद्भिर्ब्रह्मसूत्रपदैश्चैव गीतमित्यन्वयः। यद्वा तद् ऋषिभिः विविधैश्छन्दोभिः विनिश्चितैर्हेतुमद्भिर्ब्रह्मसूत्रपदैश्चैव बहुधा पृथग्गीतमित्यन्वयः। वसिष्ठादिभिरित्यादिपदाद् विश्वामित्रयाज्ञवल्क्यादिग्रहणम्। बहुप्रकारमिति। एक एवार्थो बहुभिः प्रकारैरुक्त इत्यर्थः। ऋगादीनीत्यादिपदाद् यजुरादिग्रहणम्। विवेकत इत्यात्मानात्मविवेकादित्यर्थः। ब्रह्मसूत्राणि शारीरकसूत्राणि, तानि च तानि पदानि च ब्रह्मसूत्रपदानि ब्रह्मप्रतिपादकानि सूत्रभूतानि वाक्यानीत्यर्थः। पद्यते ब्रह्म एभिरिति पदानि। ननु कानि तानि ऋगादीनि क्षेत्र- क्षेत्रज्ञयाथात्म्यप्रतिपादकानीत्यत आह— ‘आत्मेत्येवोपासीत’ इत्येवमादिभिरिति। आदिपदात् ‘सत्यं ज्ञानमनन्तं ब्रह्म’ इत्यादि- श्रुतिग्रहणम्। वसिष्ठसंहितादिषु तु वसिष्ठाद्युक्तश्लोका ज्ञेयाः। ‘ज्ञोऽत एवे’त्यादिब्रह्मसूत्राणि तद्ग्रन्थे द्रष्टव्यानि। ननु पद्यते एभिर्ब्रह्मेति पदत्वमुक्तं ब्रह्मसूत्राणाम् , तत् कुतः? अत आह— ब्रह्मसूत्रेति। आत्मा ज्ञायत इति। अनात्मविवेकादिति भावः। हेतवो युक्तयः सन्त्यत्रेति हेतुमन्ति तैर्हेतुमद्भिः। अत एव विनिश्चितैरिति। युक्तियुक्तत्वेन निश्चयप्रत्ययोत्पादकत्वाद् ब्रह्मसूत्रैरात्मा ज्ञायत इति ब्रह्मसूत्राणां पदत्वं युक्तमिति भावः। निश्चयप्रत्यय इति। आत्मा देहादिभ्यो विलक्षणः सच्चिदानन्दब्रह्मरूप इति निश्चयज्ञानमित्यर्थः। तस्मान्मद्वक्ष्यमाणार्थस्य श्रुतिस्मृतिन्यायसिद्धत्वाच्च ग्राह्यत्वमिति भावः॥४॥
 
 [[६५१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Great Elements, Egoism, Reason, as also the Unmanifested, the ten senses and one, and the five objects of the senses;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ऋषिभिरिति । क्षेत्रक्षेत्रज्ञयोः स्वरूपं वासिष्ठविष्णुपुराणादिषु ऋषिभिर्वसिष्ठपराशरादिभिर्बहुधा बहुप्रकारं गीतं प्रतिपादितम् । विविधैः शाखाभेदेन बहुप्रकारैः छन्दोभिः ऋगादिवेदैः । ‘स ऐक्षत कथं न्विदं मदृते स्यात्’ इति ‘स वा एष पुरुषोऽन्नरसमयः, अन्योन्तर आत्मा प्राणमयः’ ‘एतस्मिन्नदृश्येऽनात्म्ये’ इत्यादिना तयोः स्वरूपं पृथग्विभज्य गीतं कथितमित्यर्थः । हेतुमद्भिः हेतवोऽर्थसाधका युक्तयस्तद्वद्भिर्विनिश्चितैस्तत्त्वनिश्चायकैर्निश्चितार्थैः । ब्रह्मसूत्रपदैः ब्रह्मणः सूचकानि ब्रह्मसूत्राणि तान्येव पदानि पद्यते वस्तुतत्त्वं ज्ञायते एभिरिति पदानि तैर्ब्रह्मसूत्रपदैर्वेदान्तसूत्रैः ‘जन्माद्यस्य यतः’ इत्यादिभिस्तयोर्याथात्म्यं गीतम् । विविच्य सम्यक् प्रकाशितमित्यर्थः ।  
+एवं क्षेत्रक्षेत्रज्ञयोः स्वरूपविवेचनस्य सर्ववेदशास्त्रतदर्थज्ञप्रसिद्धत्वं प्रतिपाद्य तत्र प्रथमोद्दिष्टं क्षेत्रं प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ऋषिभिरिति । भृग्वादिवसिष्ठान्तैः महर्षिभिः क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यज्ञानं परमपुरुषार्थहेतुत्वेन गीतं निरूपितम् । छन्दांसि ऋगादीनि, तैः छन्दोभिः अशीत्युपरिशताधिकसहस्रशाखाभेदेन विविधैर्वेदान्तैः उपनिषद्भिः  
+‘उपक्रमोपसंहारावभ्यासो ऽपूर्वता फलम् । अर्थवादोपपत्ती च लिङ्गं तात्पर्यनिर्णये ॥ ’  
+इति षड्विधलिङ्गतः क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यमेव गीतम् । किं च क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यज्ञानगोचरो ब्रह्म ‘यतो वा इमानि भूतानि जायन्ते’ इत्यादितटस्थलक्षणवाक्यैरेभिः सूच्यते सूच्यत इति ब्रह्मसूत्राणि । तथा ‘सत्यं ज्ञानमनन्तं ब्रह्म’ इत्यादिस्वरूपलक्षणवाक्यैः पद्यते साक्षाज्ज्ञायत इति पदानि तैः ब्रह्मसूत्रपदैश्च बहुधा गीतम् । किं च ‘सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम्’ ‘को ह्येवान्यात्कः प्रण्यात् , यदेष आकाश आनन्दो न स्यात् , एष ह्येवानन्दयाति’ इत्यादिभिर्हेतुमद्भिः युक्तिमद्भिः श्रुतिवाक्यैर्विनिश्चितैः असंदिग्धतया प्रतिपादकैः विस्तरेणोक्तं संक्षेपतः तुभ्यं प्रतिपादयामीत्यर्थः । यद्वा ‘अथातो ब्रह्मजिज्ञासा’ इत्यादीनि ‘अनावृत्तिः शब्दादनावृत्तिः शब्दात्’ इत्यन्तानि तुर्यतुर्यप्रतिपत्त्यर्थं षोडशपादात्मकानि ब्रह्मसूत्राणि गृह्यन्ते । तदेतत् क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यज्ञानगोचरस्तुर्यतुरीयं ब्रह्म पद्यते निश्चीयत एभिः पादैरिति पदानि, तैर्ब्रह्मसूत्रपदैः हेतवः तत्तदधिकरणविषयवाक्यपूगा हेतुमन्त्यधिकरणसूत्राणि, तैर्हेतुमद्भिः न्यायतो विनिश्चितैः ब्रह्मसूत्रपदैः विस्तृतार्थं संक्षिप्योच्यत इत्यर्थः ।  
+स्वोक्तक्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यज्ञानं सर्ववेदान्तसिद्धान्तत्वेन स्तुत्वा ऽथ किं तत्क्षेत्रं को ऽयं क्षेत्रज्ञः किं तयोस्तादाऽऽत्म्यं किं तत्साधनमिति जिज्ञासवे ऽर्जुनायादौ क्षेत्रस्वरूपं स्फुटयति—महाभूतानीति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -204,6 +229,11 @@ become interested as a result of the eulogy, the Lord says:
 ततश्च छन्दसामृषिवाक्यानां च तथात्वात् ऋषिभिरित्यादिकं वृथा स्यादित्यतो
 रूढिमाश्रित्याह -- **ब्रह्मे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The great Bhutas (elements), Ahankâra, Buddhi and also Avyakta; the organs one and ten, and the five objects of sense.
+</details>
 </details>
 
 </div>
@@ -219,6 +249,27 @@ become interested as a result of the eulogy, the Lord says:
 <details><summary>शङ्करनारायणः</summary>
 
 13.4-5 Tat Ksetram etc. Rsibhih etc. Why it modifies : due to what this \[Field\] suffers modification. Collectively : not at all separately (one by one). \[The Bhagavat\] decides all the estions in a general way. Of course, many a time in many a way this has been declared by the seers and by the scritpures. But, let Me (the Bhagavat) explain this collectively (briefly).
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ऋषिभिर्बहुधा गीतं छन्दोभिर्विविधैः पृथक् ।  
+ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितम् ॥ ४ ॥
+
+तत् क्षेत्रज्ञज्ञेयतया उपक्रान्तं क्षेत्रं यत्  
+यदभिधानमित्यर्थः, तथा यादृक् यादृशेन प्रकारभेदेन स्थितं  
+तत् संक्षेपेण अवधारय । तस्मिंश्च क्षेत्रे यत् वस्तु विकारि  
+विशिष्टकार्यकारणत्वात् विकारवत् विकारसंयुक्तं, तदपि शृणु ।  
+तथा यतश्च विकारिणो यत् विकारभूतं वस्तु उपपद्यते, तदपि शृणु ।  
+तथा स च क्षेत्रज्ञ एवमेव यो यत्पर्यायो यत्स्वभावः यादृशश्च,  
+तत्सर्वं संग्रहेण उच्यमानमवधारय । अस्य वस्तुनः  
+स्मृतिश्रुतिप्रसिद्धत्वप्रतिपादनार्थमाह ऋषिभिः स्मृतिकर्तृभिः  
+बहुधा बहुप्रकारं तत्र तत्र स्मृतिशास्त्रेषु गीतम् । तथा  
+छन्दोभिर्विविधैः वेदशाखाभेदेन नानारूपैरत एव पृथक्  
+पृथक्प्रकरणभेदेन गीतम् । ब्रह्मसूत्रपदैः ब्रह्मसूत्रशब्देन  
+रहस्यभागो वेदस्य वेदान्तसंज्ञ उच्यते, तस्य यानि पदानि  
+अवान्तरवाक्यानि; तैः हेतुमद्भिः उपपत्तिसंयुक्तैः विनिश्चितं  
+विशेषेण कृतनिश्चयमिति ॥ ३-४ ॥
 </details>
 </details>
 
@@ -318,6 +369,11 @@ words that are suggestive of the Brahman (i.e. in the Upanisads) and are full of
 13.5 ऋषिभिः by Rishis; बहुधा in many ways; गीतम् sung; छन्दोभिः in chants; विविधैः various; पृथक् distinctive; ब्रह्मसूत्रपदैः in the suggestive words indicative of Brahman; च and; एव even; हेतुमद्भिः full of reasoning; विनिश्चितैः decisive.Commentary Many sages (such as Vasishtha) have talked about it (the true nature of the field and its knower) since ancient times. The ancient hymns; such as the Rig Veda;
 have explained this in various ways.The word Brahma Sutras refers to the Vedanta Sutras written by Vyasa or Badarayanacharya in order to reconcile the mutually contradictory passages in the Upanishads. A study of the Brahma Sutras is very necessary in order to comprehend the esoteric significance of the Upanishads. The Braham Sutras are also known by the name Sariraka Sutras because fifteen Sutras in the third Pada of the second chapter deal with the Sarira or Kshetra (body).The true nature of the field and its knower has also been taught in the Brahma Sutras which deal with Brahman such as Atmanyevopasita (only as the Self; let a man meditate on It.) (Brihadaranyaka Upanishad;
 I.4.7).They are full of reasoning; convincing and decisive. There is no doubt in the words or passages that treat of Brahman.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The (five) great elements, egoism (Ahankāra), the intellect, and the unmanifest, the ten sense-organs and the one (mind) and the five objects of the senses; desire, aversion, happiness, misery, the body, intelligence and patience—thus the Kshetra has been described in brief together with its modifications.
 </details>
 </details>
 

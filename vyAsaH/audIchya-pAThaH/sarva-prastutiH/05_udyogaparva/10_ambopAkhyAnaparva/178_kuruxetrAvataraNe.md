@@ -31,6 +31,11 @@ title_full = "178 अम्बा और परशुरामजीका स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'O lord, repeatedly urged by that maiden to slay Bhishma, Rama replied unto that weeping girl, saying, 'O daughter of Kasi, O thou of the fairest complexion, I do not, on any account, take up arms now except for the sake of those that are conversant with the Vedas. Tell me, therefore, what else I can do for thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तदा रामो जहि भीष्ममिति प्रभो।  
@@ -59,6 +64,11 @@ _भीष्मजी कहते हैं—_ राजन्! अम्ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both Bhishma and Salwa are, O princess, exceedingly obedient to me. Do not grieve, I will accomplish thy object.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +115,13 @@ _भीष्मजी कहते हैं—_ राजन्! अम्ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will not, however, O beautiful lady, take up arms, except at the command of Brahmanas. This hath been my rule of conduct.'
+
+"Amva said, 'My misery, O holy one, should by any means be dispelled by thee. That misery of mine hath been caused by Bhishma. Slay him, therefore, O lord, without much delay.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम दुःखं भगवता व्यपनेयं यतस्ततः।  
@@ -129,6 +146,11 @@ _अम्बा बोली—_ भगवन्! आप जैसे हो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Rama said, 'O daughter of Kasi, say but the word and Bhishma, however, deserving of reverence from thee, will, at my word, take up thy feet on his head!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -155,6 +177,11 @@ _परशुरामजी बोले—_ काशिराजकी पु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Amva said, 'O Rama, slay in battle that Bhishma who roareth like an Asura. Indeed, summoned to the encounter (by him), slay him, O Rama, if thou wishest (to do) what is agreeable to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +236,11 @@ _भीष्मजी कहते हैं—_ राजन्! परशु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee, besides, to make thy promise true.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरणागतां महाबाहो कन्यां न त्यक्तुमर्हसि।  
@@ -237,6 +269,13 @@ _भीष्मजी कहते हैं—_ राजन्! परशु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'While, O king, Rama and Amva were talking thus with each other, the Rishi (Akritavrana) of highly virtuous soul said these words, 'It behoveth thee not, O mighty-armed one, to desert this girl that seeketh thy protection! If summoned to battle, Bhishma cometh to the encounter and sayeth--I am vanquished, or, if he obeyeth thy words, then that which this maiden seeketh will be accomplished, O son of Bhrigu's race, and the words spoken by thee, O hero, will also, O lord, be true! This also was, O great Muni, the vow then made by thee, O Rama,--the vow made by thee before Brahmanas after thou hadst conquered all the Kshatriyas, viz., that thou wouldst slay in battle the person, be he a Brahmana, a Kshatriya, a Vaisya, or a Sudra, who would be a foe to the Brahmanas. Thou hadst further promised that as long as thou wouldst live thou wouldst not abandon those that would come to thee in fright and seek thy protection, and that thou wouldst, O Bhargava, slay that proud warrior who would vanquish in battle all the assembled Kshatriyas of the earth! O Ram, even Bhishma, that perpetuator of Kuru's race, hath achieved such success (over all the Kshatriyas)! Approaching him, O son of Bhrigu's race, encounter him now in battle!'
+
+"Rama said, 'O best of Rishis, I recollect that vow of mine made before. I will, however (in the present instance) do that which conciliation may point out.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +367,11 @@ _परशुरामजी बोले—_ मुनिश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That task which the daughter of Kasi hath in her mind is a grave one, O Brahmana!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्यमेतन्महद् ब्रह्मन् काशिकन्यामनोगतम् ।  
@@ -347,6 +391,11 @@ _परशुरामजी बोले—_ मुनिश्रेष्ठ!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking this maiden with me, I will repair myself to the place where Bhishma is. If Bhishma, proud of his achievements in battle, do not obey my behest, I will then slay that arrogant wight. Even this is my fixed resolve. The arrows shot by me do not stick to the bodies of embodied creatures (but pass them through).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +417,11 @@ _परशुरामजी बोले—_ मुनिश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is known to you from what you saw in my encounters with the Kshatriyas!' Having said this, Rama then, along with all those seekers of Brahma, resolved to depart from that asylum! and the great ascetic then rose from his seat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि बाणा मयोत्सृष्टाः सज्जन्तीह शरीरिणाम्।  
@@ -387,6 +441,11 @@ _परशुरामजी बोले—_ मुनिश्रेष्ठ!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all those ascetics passing that night there, performed (on the next morning) their homa-rites and recited their prayers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +467,11 @@ _परशुरामजी बोले—_ मुनिश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then they all set out, desirous of taking my life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते तामुषित्वा तु रजनीं तत्र तापसाः।  
@@ -428,6 +492,11 @@ _परशुरामजी बोले—_ मुनिश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Rama, accompanied by all those devotees of Brahma, then came to Kurukshetra, O monarch, with that maiden, O Bharata, in their company.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यगच्छत् ततो रामः सह तैर्ब्रह्मवादिभिः।  
@@ -447,6 +516,11 @@ _परशुरामजी बोले—_ मुनिश्रेष्ठ!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those high-souled ascetics, with that foremost one of Bhrigu's race at head, having arrived on the banks of the stream of Saraswati, quartered themselves there.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +607,11 @@ _भीष्मजी कहते हैं—_ तदनन्तर ती�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'After he had quartered there, on third day, O king, Jamadagni's son of high vows, sent a message to me, saying, 'I have come here, do what is agreeable to me.' Hearing that Rama, of great might, had come to the confines of our kingdom, I speedily went with a joyous heart to that master who was an ocean of energy. And I went to him, O king, with a cow placed in the van of my train, and accompanied by many Brahmanas, and (ordinary) priests (of our family), and by others, resembling the very gods in splendour, employed by us on special occasions. And beholding me arrived at his presence, Jamadagni's son, of great prowess, accepted the worship I offered unto him and said these words unto me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मामभिगतं दृष्ट्वा जामदग्न्यः प्रतापवान्।  
@@ -558,6 +637,11 @@ _भीष्मजी कहते हैं—_ तदनन्तर ती�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Rama said, 'Thyself, divested of desire, with what mood of mind, O 'Bhishma, didst thou abduct, on the occasion of her self-choice, his daughter of the king of Kasi and again dismiss her subsequently?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्म कां बुद्धिमास्थाय काशिराजसुता तदा।  
@@ -577,6 +661,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By thee hath this famous lady been dissociated from virtue! Contaminated by the touch of thy hands before, who can marry her now?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +692,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rejected she hath been by Salwa, because thou, O Bharata, hadst abducted her. Take her therefore, to thyself, O Bharata, at my command.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -644,6 +738,13 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let this daughter of a king, O tiger among men, be charged with the duties of her sex! O king, O sinless one, it is not proper that this humiliation should be hers!
+
+'Seeing him plunged into sorrow (on account of the maiden) I said unto him,--O Brahmana, I cannot, by any means, bestow this girl on my brother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं वै विमनसमुदीक्ष्याहमथाब्रुवम् ।  
@@ -664,6 +765,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of Bhrigu's race, it was to myself that she said, I am Salwa's! And it was by me that she was permitted to go to Salwa's city.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाल्वस्याहमिति प्राह पुरा मामेव भार्गव।  
@@ -683,6 +789,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards myself, even this is my firm vow that I cannot abandon Kshatriya practices from fear or pity, or avarice of wealth, or lust!--Hearing these words of mine, Rama addressed me, with eyes rolling in anger, saying, 'If, O bull among, men, thou dost not act according to my words, I will slay thee this very day along with all thy counsellors!' Indeed, with eyes rolling in anger, Rama in great wrath told me these words repeatedly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -733,6 +844,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I, however, O chastiser of foes, then beseeched him in sweet words. But though beseeched by me, he did not cool down. Bowing down with my head unto that best of Brahmanas I then enquired of him the reason for which he sought battle with me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संरम्भादब्रवीद् रामः क्रोधपर्याकुलेक्षणः ॥ ३६ ॥  
@@ -764,6 +880,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I also said,--O thou of mighty arms, while I was a child it was thou who instructed me in the four kinds of arms. I am, therefore, O thou of Bhrigu's race, thy disciple!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणम्य तमहं मूर्ध्ना भूयो ब्राह्मणसत्तमम्।  
@@ -788,6 +909,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Rama answered me with eyes red in anger, 'Thou knowest me, O Bhishma, to be thy preceptor, and yet, O Kauravya, thou acceptest not, for pleasing me, this daughter of the ruler of Kasi! O delighter of the Kurus, I cannot be gratified unless thou actest in this way!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मामब्रवीद् रामः क्रोधसंरक्तलोचनः।  
@@ -810,6 +936,13 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O mighty-armed one, take this maiden and preserve thy race!
+
+Having been abducted by thee, she obtaineth not a husband.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहाणेमां महाबाहो रक्षस्व कुलमात्मनः।  
@@ -829,6 +962,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto Rama that subjugator of hostile cities, I replied, saying.--This cannot be, O regenerate Rishi!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -856,6 +994,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All thy labour is vain, O son of Jamadagni, remembering thy old preceptorship, I am striving, O holy one, to gratify thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुत्वं त्वयि सम्प्रेक्ष्य जामदग्न्य पुरातनम्।  
@@ -875,6 +1018,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards this maiden, she hath been refused by me before knowing what the faults, productive of great evils, of the female sex are, who is there that would admit into his abode a woman whose heart is another's and who (on that account) is even like a snake of virulent poison?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -902,6 +1050,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of high vows, I would not, even from fear of Vasava, forsake duty! Be gracious unto me, or do me without delay that which thou hast thought proper.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भयाद् वासवस्यापि धर्मं जह्यां महाव्रत।  
@@ -923,6 +1076,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This sloka also, O thou of pure soul, is heard in the Puranas, O lord, sung by the high-souled Marutta, O thou of great intelligence!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -951,6 +1109,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The renunciation is sanctioned by the ordinance of a preceptor who is filled with vanity, who is destitute of the knowledge of right and wrong, and who is treading in a devious path.--Thou art my preceptor and it is for this that I have from love reverenced thee greatly. Thou, however, knowest not the duty of a preceptor, and it is for this that I will fight with thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं गुरुरिति प्रेम्णा मया सम्मानितो भृशम्।  
@@ -970,6 +1133,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I would not slay any preceptor in battle, especially again a Brahmana, and more specially one endued with ascetic merit. It was for this that I forgive thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -992,6 +1160,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is well-known truth, gatherable from the scriptures, that he is not guilty of slaying a Brahmana who killeth in battle a person of that order that taketh up weapons like Kshatriya and fighteth wrathfully without seeking to fly. I am a Kshatriya stationed in the practice of Kshatriya duties. One doth not incur sin, nor doth one incur any harm by behaving towards a person exactly as that person deserveth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1048,6 +1221,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When a person acquainted with the proprieties of time and place and well-versed in matters affecting both profit and virtue, feels doubtful, as regards anything, he should without scruples of any kind, devote himself to the acquisition of virtue which would confer the highest benefit on him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थे वा यदि वा धर्मे समर्थो देशकालवित्।  
@@ -1100,6 +1278,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And since thou, O Rama, in a matter connected with profit of doubtful propriety, actest unrighteously, I would certainly fight with thee in a great battle. Behold the strength of my arms and my prowess that is superhuman!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य मे बाहुवीर्यं च विक्रमं चातिमानुषम्।  
@@ -1127,6 +1310,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In view of such circumstances, I shall certainly do, O son of Bhrigu, what I can.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र त्वं निहतो राम मया शरशतार्दितः।  
@@ -1152,6 +1340,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall fight with thee, O regenerate one, on the field of Kurukshetra! O Rama of great effulgence, equip thyself as thou listest for single combat! Come and station thyself on the field of Kurukshetra where, afflicted with my shafts in great battle, and sanctified by my weapons, thou mayest obtain those regions that have been won by thee (thought for thy austerities).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1198,6 +1391,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms and wealth of asceticism, there I will approach thee for battle,--thee that art so fond of battle!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र राम समागच्छ त्वरितं युद्धदुर्मद।  
@@ -1228,6 +1426,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, O Rama, where in days of yore thou hadst propitiated thy (deceased) fathers (with oblations of Kshatriya blood), slaying thee there, O son of Bhrigu, I will propitiate the Kshatriya slain by thee! Come there, O Rama, without delay! There, O thou that art difficult of being vanquished, I will curb thy old pride about which the Brahmanas speak! For many long years, O Rama, thou hast boasted, saying,--I have, single-handed, vanquished all the Kshatriyas of the Earth!--Listen now to what enabled thee to indulge in that boast! In those days no Bhishma was born, or no Kshatriyas like unto Bhishma! Kshatriyas really endued with valour have taken their births later on!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1276,6 +1479,11 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards thyself, thou hast consumed only heaps of straw! The person that would easily quell thy pride of battle hath since been born!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्ते युद्धमयं दर्पं कामं च व्यपनाशयेत्।  
@@ -1301,6 +1509,13 @@ _परशुरामजी बोले—_ भीष्म! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, O mighty-armed one, is no other than myself, even Bhishma, that subjugator of hostile cities! Without doubt, O Rama, I shall just quell thy pride of battle!'
+
+"Bhishma continued, 'Hearing these words of mine. Rama addressed me, laughingly saying, 'By good luck it is, O Bhishma, that thou desirest to fight with me in battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1331,6 +1546,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of Kuru's race, even now I go with thee to Kurukshetra! I will do what thou hast said! Come thither, O chastiser of foes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं गच्छामि कौरव्य कुरुक्षेत्रं त्वया सह।  
@@ -1358,6 +1578,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let thy mother, Jahnavi, O Bhishma, behold thee dead on that plain, pierced with my shafts, and become the food of vultures, crows, and other carnivorous birds!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृपणं त्वामभिप्रेक्ष्य सिद्धचारणसेविता ।  
@@ -1377,6 +1602,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let that goddess worshipped by Siddhas and Charanas, that blessed daughter of Bhagiratha, in the form of a river, who begat thy wicked self, weep today, O king, beholding thee slain by me and lying miserable on that plain, however undeserving she may be of seeing such a sight! Come, O Bhishma, and follow me, O proud wight, always longing for battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1398,6 +1628,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of Kuru's race, take with thee, O bull of Bharatas' line, thy cars and all other equipments of battle!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एहि गच्छ मया भीष्म युद्धकामुक दुर्मद।  
@@ -1417,6 +1652,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of Rama that subjugator of hostile towns, I worshipped him with a bend of my head and answered him, saying,--So be it!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1444,6 +1684,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said all this, Rama then went to Kurukshetra from desire of combat, and I also, entering our city, represented everything unto Satyavati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ययौ रामः कुरुक्षेत्रं युयुत्सया।  
@@ -1468,6 +1713,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then causing propitiatory ceremonies to be performed (for my victory), and being blessed also by my mother, and making the Brahmanas utter benedictions on me, I mounted on a handsome car made of silver and unto which, O thou of great glory, were yoked steeds white in hue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1536,6 +1786,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And every part of that car was well-built, and it was exceedingly commodious and covered on all sides with tiger-skin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुरेणातपत्रेण ध्रियमाणेन मूर्धनि ॥ ७७ ॥  
@@ -1565,6 +1820,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was equipped with many great weapons and furnished with all necessaries. And it was ridden by charioteer who was well-born and brave, who was versed in horse-lore, careful in battle, and well-trained in his art, and who had seen many encounters. And I was accoutred in a coat of mail, white in hue, and had my bow in hand. And the bow I took was also white in hue. And thus equipped, I set out, O best of Bharata's race! And an umbrella, white in hue, was held over my head. And, O king, I was fanned with fans that also were white in colour. And clad in white, with also a white head-gear, all my adornments were white. And eulogised (with laudatory hymns) by Brahmanas wishing me victory. I issued out of the city named after the elephant, and proceeded to Kurukshetra, which, O bull of Bharata's race, was to be the field of battle!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तूयमानो जयाशीर्भिर्निष्क्रम्य गजसाह्वयात् ।  
@@ -1591,6 +1851,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those steeds, fleet as the mind or the wind, urged by my charioteer, soon bore me, O king, to that great encounter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हयाश्चोदितास्तेन सूतेन परमाहवे।  
@@ -1610,6 +1875,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And arrived in the field of Kurukshetra, both myself and Rama, eager for battle, became desirous of showing each other our prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1631,6 +1901,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And arrived within view of the great ascetic Rama, I took up my excellent conch and blew a loud blast.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संदर्शनेऽतिष्ठं रामस्यातितपस्विनः ।  
@@ -1650,6 +1925,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many Brahmanas, O king, and many ascetics having their abodes in the forest, as also the gods with Indra at their head, were stationed there for beholding the great encounter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1691,6 +1971,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And many celestial garlands and diverse kinds of celestial music and many cloudy canopies could be noticed there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते तापसाः सर्वे भार्गवस्यानुयायिनः।  
@@ -1715,6 +2000,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all those ascetics who had come with Rama, desiring to become spectators of the fight, stood all around the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1761,6 +2051,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Just at this juncture, O king, my divine mother devoted to the good of all creatures, appeared before me in her own form and said, 'What is this that thou seekest to do?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा मैवं पुत्र निर्बन्धं कुरु विप्रेण पार्थिव।  
@@ -1787,6 +2082,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Repairing to Jamadagni's son, O son of Kuru's race, I will repeatedly solicit him saying,--Do not fight Bhishma who is thy disciple!--O son, being a Kshatriya do not obstinately set thy heart on an encounter in battle with Jamadagni's son who is a Brahmana!' Indeed, it was thus that she reproved me. And she also said, 'O son, Rama, equal in prowess unto Mahadeva himself, is the exterminator of the Kshatriya order! It is not known to thee, that thou desirest an encounter with him.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किन्न वै क्षत्रियहणो हरतुल्यपराक्रमः।  
@@ -1812,6 +2112,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by her, I saluted the goddess reverentially and replied unto her with joined hands, giving her, O chief of the Bharatas, an account of all that had transpired in that self-choice (of the daughter of Kasi). I also told her every thing, O king of kings, about how I had urged Rama (to desist from the combat).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहमब्रुवं देवीमभिवाद्य कृताञ्जलिः ।  
@@ -1831,6 +2136,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I also gave her a history of all the past acts of the (eldest) daughter of Kasi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1852,6 +2162,13 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My mother then, the great River, wending to Rama, began, for my sake, to beseech the Rishi of Bhrigu's race.
+
+And she said unto him these words, viz.,--Do not fight Bhishma who is thy disciple!--Rama, however, said unto her while she was beseeching him thus, 'Go and make Bhishma desist! He doth not execute out my wish! It is for this that I have challenged him!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा राममभ्येत्य जननी मे महानदी।  
@@ -1872,6 +2189,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed by Rama, Ganga, from affection for her son, came back to Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1918,6 +2240,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Bhishma, with eyes rolling in anger, refused to do her bidding. Just at this time, the mighty ascetic Rama, that foremost one of Bhrigu's race, appeared in Bhishma's sight. An then that best of the twice-born ones challenged him to the encounter.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

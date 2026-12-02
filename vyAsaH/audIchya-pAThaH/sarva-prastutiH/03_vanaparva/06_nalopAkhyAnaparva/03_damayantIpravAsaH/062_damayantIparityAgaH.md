@@ -29,6 +29,11 @@ title_full = "062 राजा नलकी चिन्ता और दमय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'After Varshneya had gone away, Pushkara won from the righteous Nala that latter's kingdom and what else of wealth he had.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा राज्यं तव पितुस्तथा मम न संशयः।  
@@ -53,6 +58,11 @@ _नलने कहा—_ प्रिये! इसमें संदेह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And unto Nala, O king, who had lost his kingdom, Pushkara laughingly said, 'Let the play go on. But what stake hast thou now?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -86,6 +96,11 @@ _नलने कहा—_ प्रिये! इसमें संदेह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Damayanti only remaineth; all else of thine hath been won by me. Well, if thou likest, that Damayanti be our stake now.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +174,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of Pushkara the virtuous king felt as if his heart would burst in rage, but he spake not a word. And gazing at Pushkara in anguish, king Nala of great fame took all the ornaments off every part of his body. And attired in a single piece of cloth, his body uncovered, renouncing all his wealth, and enhancing the grief of friends, the king set out. And Damayanti, clad in one piece of cloth, followed him behind as he was leaving the city. And coming to the outskirts of the city, Nala stayed there for three nights with his wife. But Pushkara, O king, proclaimed through the city that he that should show any attention to Nala, would be doomed to death. And on account of these words of Pushkara and knowing his malice towards Nala, the citizens, O Yudhishthira, no longer showed him hospitable regards. And unregarded though deserving of hospitable regards, Nala passed three nights in the outskirts of the city, living on water alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्त्यपि कल्याणी निद्रयापहृता ततः।  
@@ -178,6 +198,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And afflicted with hunger, the king went away in search of fruit and roots, Damayanti following him behind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +255,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in agony of famine, after many days, Nala saw some birds with plumage of golden hue. And thereupon the mighty lord of the Nishadhas thought within himself, 'These will be my banquet today and also my wealth.' And then he covered them with the cloth he had on--when bearing up that garment of his, the birds rose up to the sky. And beholding Nala nude and melancholy, and standing with face turned towards the ground, those rangers of the sky addressed him, saying, 'O thou of small sense, we are even those dice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु मे स्यादिदं कृत्वा किं नु मे स्यादकुर्वतः।  
@@ -254,6 +284,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We had come hither wishing to take away thy cloth, for it pleased us not that thou shouldst depart even with thy cloth on.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +335,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And finding himself deprived of his attire, and knowing also that the dice were departing (with it), the virtuous Nala, O king, thus spake unto Damayanti, 'O faultless one, they through whose anger I have been despoiled of my kingdom, they through whose influence distressed and afflicted with hunger, I am unable to procure sustenance, they for whom the Nishadhas offered me not any hospitality, they, O timid one, are carrying off my cloth, assuming the form of birds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +426,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fallen into this dire disaster, I am afflicted with grief and deprived of my senses, I am thy lord, do thou, therefore, listen to the words I speak for thy good. These many roads lead to the southern country, passing by (the city of) Avanti and the Rikshavat mountains. This is that mighty mountain called Vindhya;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं वासो विकर्तेयं न च बुध्येत मे प्रिया।  
@@ -411,6 +456,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+yon, the river Payasvini running sea-wards, and yonder are the asylums of the ascetics, furnished with various fruit and roots. This road leadeth to the country of the Vidarbhas--and that, to the country of the Kosalas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +488,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beyond these roads to the south is the southern country.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनार्धं वाससश्छित्त्वा निवस्य च परंतपः।  
@@ -463,6 +518,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Addressing Bhima's daughter, O Bharata, he distressed king Nala spake those words unto Damayanti over and over again. Thereupon afflicted with grief, in a voice choked with tears, Damayanti spake unto Naishadha these piteous words, 'O king, thinking of thy purpose, my heart trembleth, and all my limbs become faint.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निवृत्तहृदयः पुनरागम्य तां सभाम्।  
@@ -482,6 +542,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How can I go, leaving thee in the lone woods despoiled of thy kingdom and deprived of thy wealth, thyself without a garment on, and worn with hunger and toil?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +588,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When in the deep woods, fatigued and afflicted with hunger, thou thinkest of thy former bliss, I will, O great monarch, soothe thy weariness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमेका सती भैमी मया विरहिता शुभा।  
@@ -543,6 +613,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In every sorrow there is no physic equal unto the wife, say the physicians.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्या वसवो रुद्रा अश्विनौ समरुद्गणौ।  
@@ -562,6 +637,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is the truth, O Nala, that I speak unto thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +683,13 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing those words of his queen, Nala replied, 'O slender-waisted Damayanti, it is even as thou hast said. To a man in distress, there is no friend or medicine that is equal unto a wife. But I do not seek to renounce thee, wherefore, O timid one, dost thou dread this?
+
+O faultless one, I can forsake myself but thee I cannot forsake.' Damayanti then said, 'If thou dost not, O mighty king, intend to forsake me, why then dost thou point out to me the way to the country of the Vidarbhas? I know, O king, that thou wouldst not desert me. But, O lord of the earth, considering that thy mind is distracted, thou mayst desert me. O best of men, thou repeatedly pointest out to me the way and it is by this, O god-like one, that thou enhancest my grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विधेव हृदयं तस्य दुःखितस्याभवत् तदा।  
@@ -642,6 +729,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If it is thy intention that I should go to my relatives, then if it pleaseth thee, both of us will wend to the country of the Vidarbhas. O giver of honours, there the king of the Vidarbhas will receive thee with respect. And honoured by him, O king, thou shall live happily in our home.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

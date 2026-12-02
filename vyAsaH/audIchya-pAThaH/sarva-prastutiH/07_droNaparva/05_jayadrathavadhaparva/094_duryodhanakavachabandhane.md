@@ -34,6 +34,11 @@ title_full = "094 दुर्योधनका उपालम्भ सुन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'After the son of Kunti, impelled by the desire of slaying the ruler of the Sindhus, had penetrated (into the Bharata host) having pierced through the irresistible divisions of both Drona and the Bhojas, after the heir of the ruler of the Kamvojas, viz., prince Sudakshina, had been slain, after Savyasachin had killed the valiant Srutayudha also, after the (Kuru) ranks had fled away and confusion had set in on all sides, thy son, beholding his army broken, repaired to Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रविष्टे कौन्तेये सिंधुराजजिघांसया।  
@@ -78,6 +83,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Quickly coming on his car to Drona, Duryodhana said: 'That tiger among men (viz., Arjuna), having crushed this vast host hath already passed through it. Aided by thy judgment, think now what should be done next for the slaughter of Arjuna in view of awful carnage. Blessed be thou, adopt such measures that that tiger among men may not succeed in slaying Jayadratha. Thou art our sole refuge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतः स पुरुषव्याघ्रः प्रमथ्यैतां महाचमूम् ॥ ४ ॥  
@@ -111,6 +121,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a raging conflagration consuming heaps of dry grass and straw, Dhananjaya-fire, urged by the wind of his wrath, is consuming the grass and straw constituted by my troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असौ धनंजयाग्निर्हि कोपमारुतचोदितः ।  
@@ -130,6 +145,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O scorcher of foes, seeing the son of Kunti pass, having pierced through this host, those warriors that are protecting Jayadratha have become doubtful (of their ability to resist Partha).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +171,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O foremost of those acquainted with Brahma, it was the settled conviction of the kings that Dhananjaya would never, with life, succeed in transgressing Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थिरा बुद्धिर्नरेन्द्राणामासीद् ब्रह्मविदां वर।  
@@ -170,6 +195,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of great splendour, when, however, Partha has pierced through thy division in the very sight, I regard my army to be very weak.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +246,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, I think that I have no troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाशक्ति च ते ब्रह्मन् वर्तये वृत्तिमुत्तमाम्।  
@@ -241,6 +276,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou that art highly blessed, I know thou art devoted to the welfare of the Pandavas. I lose my reason, o regenerate one, in thinking what should be done. To the best of my power, I also seek to gratify thee. Thou, however, dost not bear all this in mind. O thou of immeasurable prowess, although we are devoted to thee, still thou never seekest our welfare. Thou art always well-pleased with the Pandavas and always engaged in doing us evil.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मान्न त्वं सदा भक्तानिच्छस्यमितविक्रम।  
@@ -265,6 +305,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though deriving thy livelihood from us, still thou art engaged in doing evil to us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +337,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I was not aware that thou art but a razor steeped in honey.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नादास्यच्चेद् वरं मह्यं भवान् पाण्डवनिग्रहे।  
@@ -311,6 +361,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou hadst not granted me the boon about humiliating and checking the Pandavas, I would never have prevented the ruler of the Sindhus from returning to his own country. Fool that I am, expecting protection from thee, I assured the ruler of the Sindhus, and through my folly offered him as a victim to death. A man may escape, having entered the very jaws of death, but there is no escape for Jayadratha, when once he comes within reach of Dhananjaya's arms. O thou that ownest red steeds, do that by which the ruler of the Sindhus may yet be saved. Do not give way to wrath on hearing the delirious ravings of my afflicted self, O, protect ye the ruler of the Sindhus.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +407,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Drona said, 'I do not find fault with thy words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथा कुरु शोणाश्व यथा मुच्येत सैन्धवः।  
@@ -376,6 +436,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art as dear to me as Aswatthaman himself. I tell thee truly. Act, however, now according to my words, O king! Of all drivers of cars, Krishna is the foremost. His steeds are also the foremost of their species.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +469,11 @@ _द्रोणाचार्यने कहा—_ राजन्! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Obtaining only a very small space, Dhananjaya can pass very quickly through it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सारथिः प्रवरः कृष्णः शीघ्राश्चास्य हयोत्तमाः।  
@@ -423,6 +493,11 @@ _द्रोणाचार्यने कहा—_ राजन्! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seest thou not that the shafts of the diadem-decked (Arjuna), countless in number, shot from his bow, are falling full two miles behind his car as he is proceeding?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +519,11 @@ _द्रोणाचार्यने कहा—_ राजन्! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Burdened with the weight of years, I am now incapable of going so fast. The whole army of the Parthas, again, is now close upon our van.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाहं शीघ्रयानेऽद्य समर्थो वयसान्वितः।  
@@ -464,6 +544,11 @@ _द्रोणाचार्यने कहा—_ राजन्! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira also should be seized by me. Even so, O thou of mighty arms, hath been the vow made by me in the Presence of all bowmen and in the midst of all the Kshatriyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरश्च मे ग्राह्यो मिषतां सर्वधन्विनाम्।  
@@ -483,6 +568,11 @@ _द्रोणाचार्यने कहा—_ राजन्! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king! he is now staying at the head of his troops, abandoned by Dhananjaya. I shall not, therefore, abandoning the gate of our array, fight with Phalguna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +618,13 @@ _द्रोणाचार्यने कहा—_ राजन्! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is meet that thyself, properly supported, shouldst fight With that foe of thine, who is alone and who is thy equal in lineage and feats. Do not fear. Go and fight with him. Thou art the ruler of the world. Thou art a king. Thou art a hero. Possessed of fame, thou art accomplished in vanquishing (thy foes). O brave subjugator of hostile towns, go thyself to that spot where Dhananjaya the son of Pritha is.'
+
+"Duryodhana said, 'O preceptor, how is it possible for me to resist Dhananjaya who has transgressed even thee that art the foremost of all wielders of arms?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +684,11 @@ _दुर्योधन बोला—_ आचार्य! आप सम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The very chief of celestials, armed with the thunder, is capable of being vanquished in battle, but Arjuna that subjugator of hostile towns, cannot be vanquished in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि शक्यो रणे जेतुं वज्रहस्तः पुरंदरः।  
@@ -611,6 +713,11 @@ _दुर्योधन बोला—_ आचार्य! आप सम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He by whom Hridika's son (Kritavarman), the ruler of the Bhojas, and thyself equal unto a celestial, have both been vanquished by the power of his weapons, he by whom Srutayus hath been slain, as also Sudakshina, and king Srutayus too, he by whom both Srutayus and Achyutayus and myriads of Mlecchas also have been slain, how can I contend in battle with that invincible son of Pandu, that accomplished master of weapons, who is even like an all-consuming fire?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन भोजश्च हार्दिक्यो भवांश्च त्रिदशोपमः।  
@@ -634,6 +741,11 @@ _दुर्योधन बोला—_ आचार्य! आप सम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How also dost thou think me competent to fight with him today? I am dependent on thee like a slave. Protect my fame.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +772,11 @@ _दुर्योधन बोला—_ आचार्य! आप सम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Drona said, 'Thou sayest truly, O thou of Kuru's race, that Dhananjaya is irresistible. I, however, will do that by which thou shalt be able to bear him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं वदसि कौरव्य दुराधर्षो धनंजयः।  
@@ -680,6 +797,11 @@ _द्रोणाचार्यने कहा—_ कुरुनन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let all the bowmen in the world behold today the wonderful feat of the son of Kunti being held in check by thee in the very sight of Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्भुतं चाद्य पश्यन्तु लोके सर्वधनुर्धराः।  
@@ -699,6 +821,11 @@ _द्रोणाचार्यने कहा—_ कुरुनन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This thy armour of gold, O king, I will tie on thy body in such a way that no weapon used by man will be able to strike thee in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -725,6 +852,11 @@ _द्रोणाचार्यने कहा—_ कुरुनन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If even the three worlds with the Asuras and the celestials, the Yakshas, the Uragas, and the Rakshasas, together with all human beings, fight with thee today, thou needst still entertain no fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वां सासुरसुराः सयक्षोरगराक्षसाः।  
@@ -745,6 +877,11 @@ _द्रोणाचार्यने कहा—_ कुरुनन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither Krishna, nor the son of Kunti, nor any other wielder of weapons in battle, will be able to pierce this armour of thine with arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कृष्णो न च कौन्तेयो न चान्यः शस्त्रभृद् रणे।  
@@ -764,6 +901,11 @@ _द्रोणाचार्यने कहा—_ कुरुनन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cased in that coat of mail, quickly go thou today against angry Arjuna in battle. He will not be able to bear thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -791,6 +933,11 @@ _द्रोणाचार्यने कहा—_ कुरुनन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Having said these words, Drona, that foremost of persons conversant with Brahma, touching water, and duly uttering certain Mantras, speedily tied that highly wonderful and bright armour on Duryodhana's body for the victory of thy son in that dreadful battle and causing (by that act) all persons there to be filled with amazement. And Drona said, 'Let the Vedas, and Brahman, and the Brahmanas, bless thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -828,6 +975,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let all the higher classes of reptiles be a source of blessings to thee, O Bharata!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करोतु स्वस्ति ते ब्रह्म ब्रह्मा चापि द्विजातयः।  
@@ -847,6 +999,11 @@ _द्रोणाचार्य बोले—_ भरतनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let Yayati and Nahusha, and Dhundhumara, and Bhagiratha, and the other royal sages, all do what is beneficial to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -868,6 +1025,11 @@ _द्रोणाचार्य बोले—_ भरतनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let blessings be to thee from creatures having but one leg, and from those that have many legs. Let blessings be to thee, in this great battle from creatures that have no legs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्ति तेऽस्त्वेकपादेभ्यो बहुपादेभ्य एव च।  
@@ -887,6 +1049,11 @@ _द्रोणाचार्य बोले—_ भरतनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let Swaha, and Swadha, and Sachi, also, all do what is beneficial to thee. O sinless one, let Lakshmi and Arundhati too do what is beneficial to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -908,6 +1075,11 @@ _द्रोणाचार्य बोले—_ भरतनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let Asita, and Devala and Viswamitra, and Angiras, and Vasishtha, and Kasyapa, O king, do what is beneficial to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असितो देवलश्चैव विश्वामित्रस्तथाङ्गिराः ।  
@@ -928,6 +1100,11 @@ _द्रोणाचार्य बोले—_ भरतनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let Dhatri, and the lord of the worlds and the points of the compass and the regents of those points, and the six-faced Karttikeya, all give thee what is beneficial.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धाता विधाता लोकेशो दिशश्च सदिगीश्वराः।  
@@ -947,6 +1124,11 @@ _द्रोणाचार्य बोले—_ भरतनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the divine Vivaswat benefit thee completely.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -973,6 +1155,11 @@ _द्रोणाचार्य बोले—_ भरतनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the four elephants, of the four quarters, the earth, the firmament, the planets, and he who is underneath the earth and holds her (on his head), O king, viz., Sesha, that foremost of snakes, give thee what is for thy benefit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधस्ताद् धरणीं योऽसौ सदा धारयते नृप।  
@@ -993,6 +1180,11 @@ _द्रोणाचार्य बोले—_ भरतनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Gandhari, formerly the Asura named Vritra, displaying his prowess in battle, had defeated the best of celestials in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धारे युधि विक्रम्य निर्जिताः सुरसत्तमाः।  
@@ -1012,6 +1204,11 @@ _द्रोणाचार्य बोले—_ भरतनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The latter, numbering thousands upon thousands, with mangled bodies, those denizens of heaven, with Indra at their head, deprived of energy and might, all repaired to Brahman and sought his protection, afraid of the great Asura Vritra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1058,6 +1255,11 @@ _देवता बोले—_ देवप्रवर! सुरश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the gods said, 'O best of gods, O foremost of celestials, be thou the refuge of the gods now crushed by Vritra. Indeed, rescue us from this great fear.' Then Brahmana, addressing Vishnu staying beside him as also those best of celestials headed by Sakra, said unto them that were all cheerless, these words fraught with truth: Indeed, the gods with Indra at their head, and the Brahmanas also, should ever be protected by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पार्श्वे स्थितं विष्णुं शक्रादींश्च सुरोत्तमान्।  
@@ -1078,6 +1280,11 @@ _देवता बोले—_ देवप्रवर! सुरश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The energy of Tvashtri from which Vritra hath been created is invincible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्ष्या मे सततं देवाः सहेन्द्राः सद्विजातयः।  
@@ -1097,6 +1304,11 @@ _देवता बोले—_ देवप्रवर! सुरश्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having in days of yore performed ascetic penances for a million of years, Tvashtri, then, ye gods, created Vritra, obtaining permission from Maheswara. That mighty foe of yours hath succeeded in smiting you through the grace of that god of gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1122,6 +1334,11 @@ _देवता बोले—_ देवप्रवर! सुरश्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without going to the place where Sankara stayeth, ye cannot see the divine Hara. Having seen that god, ye will be able to vanquish Vritra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1149,6 +1366,11 @@ _देवता बोले—_ देवप्रवर! सुरश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, go ye without delay to the mountains of Mandara. There stayeth that origin of ascetic penances, that destroyer of Daksha's sacrifice, that wielder of Pinaka, that lord of all creatures, that slayer of the Asura called Bhaganetra.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा जेष्यथ वृत्रं तं क्षिप्रं गच्छत मन्दरम्।  
@@ -1175,6 +1397,11 @@ _देवता बोले—_ देवप्रवर! सुरश्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Brahman, the gods proceeding to Mandara with Brahman in their company, beheld there that heap of energy, that Supreme god endued with the splendour of a million suns.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1230,6 +1457,11 @@ _देवता बोले—_ देवप्रवर! सुरश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing the gods Maheswara welcomed them and enquired what he was to do for them. 'The sight of ray person can never be fruitless. Let the fruition of your desires proceed from this.' Thus addressed by him, the dwellers of heaven replied, 'We have been deprived of our energy by Vritra. Be thou the refuge of the dwellers of heaven. Behold, O lord, our bodies beaten and bruised by his strokes. We seek thy protection. Be thou our refuge, O Maheswara!' The god of gods, called Sarva, then said, 'Ye gods, it is well-known to you how this action, fraught with great strength, terrible and incapable of being resisted by persons destitute of ascetic merit, originated, springing from the energy of Tvashtri (the divine artificer).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तास्तु ते सर्वे प्रत्यूचुस्तं दिवौकसः ॥ ५९ ॥  
@@ -1266,6 +1498,11 @@ _देवता बोले—_ देवप्रवर! सुरश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards myself, it is certainly my duty to render aid to the dwellers of heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितं वो यथा देवाः कृत्येयं सुमहाबला।  
@@ -1285,6 +1522,11 @@ _भगवान् शिव बोले—_ देवताओ! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Sakra, take this effulgent armour from off my body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1336,6 +1578,13 @@ _भगवान् शिव बोले—_ देवताओ! तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O chief of the celestials, put it on, mentally uttering these mantras.'
+
+"Drona continued, 'Having said these words, the boon-giving (Siva) gave that armour with the mantras (to be uttered by the wearer).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा वरदः प्रादाद् वर्म तन्मन्त्रमेव च।  
@@ -1355,6 +1604,11 @@ _द्रोणाचार्य कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Protected by that armour, Sakra proceeded against the host of Vritra in battle. And although diverse kinds of weapons were hurled at him in that dreadful battle, yet the joints of that armour could not be cut open.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1376,6 +1630,11 @@ _द्रोणाचार्य कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the lord of the celestials slew Vritra, and afterwards gave unto Angiras that armour, whose joints were made up of mantras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जघान समरे वृत्रं देवपतिः स्वयम्।  
@@ -1395,6 +1654,11 @@ _द्रोणाचार्य कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Angiras imparted those mantras to his son Vrihaspati, having a knowledge of all mantras. And Vrihaspati imparted that knowledge to Agnivesya of great intelligence. And Agnivesya imparted it to me, and it is with the aid of those mantras, O best of kings, that I, for protecting thy body, tie this armour on thy body.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1453,6 +1717,11 @@ _द्रोणाचार्य कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+`Sanjaya continued, Having said these words Drona, that bull among preceptors, once more addressed thy son, of great splendour, saying, 'O king, I put this armour on thy body, joining its pieces with the aid of Brahma strings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततो द्रोणस्तव पुत्रं महाद्युतिम्।  
@@ -1472,6 +1741,11 @@ _संजय कहते हैं—_ महाराज! वहाँ आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In days of yore, Brahma himself had thus put it on Vishnu in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1497,6 +1771,11 @@ _संजय कहते हैं—_ महाराज! वहाँ आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even as Brahma himself had put this celestial armour on Sakra in the battle caused by the abduction of Taraka, I put it on thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1542,6 +1821,11 @@ _संजय कहते हैं—_ महाराज! वहाँ आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having thus, with mantras, donned that armour duly on Duryodhana, the regenerate Drona sent the king to battle. And the mighty-armed king, cased in armour by the high-souled preceptor, and accomplished in smiting, and a thousand infuriated elephants endued with great prowess, and a hundred thousand horses, and many other mighty car-warriors, proceeded towards the car of Arjuna. And the mighty-armed king proceeded, with the sound of diverse kinds of musical instruments, against his foe, like Virochana's son (Vali in days of yore).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स संनद्धो महाबाहुराचार्येण महात्मना।  
@@ -1575,6 +1859,11 @@ _संजय कहते हैं—_ महाराज! वहाँ आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O Bharata, a loud uproar arose among thy troops, beholding the Kuru king proceeding like a fathomless ocean.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

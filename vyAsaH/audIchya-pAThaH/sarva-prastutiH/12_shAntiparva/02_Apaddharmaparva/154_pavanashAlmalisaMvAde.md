@@ -33,6 +33,11 @@ title_full = "154 नारदजीका सेमल-वृक्षसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, "If a person, weak, worthless, and light-hearted, O grand sire, doth from folly provoke, by means of unbecoming and boastful speeches, a powerful foe always residing in his vicinity, competent to do good (when pleased) and chastise (when displeased), and always ready for action, how should the former, relying on his own strength, act when the latter advances against him in anger and from desire of exterminating him?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलिनः प्रत्यमित्रस्य नित्यमासन्नवर्तिनः ।  
@@ -78,6 +83,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited, O chief of the Bharatas, the old story of the discourse between Salmali and Pavana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -122,6 +132,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There was a lordly (Salmali) tree on one of the heights of Himavat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +203,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having grown for many centuries, he had spread out his branches wide around. His trunk also was huge and his twigs and leaves were innumerable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य ता विपुलाः शाखा दृष्ट्‌वा स्कन्धं च सर्वशः।  
@@ -228,6 +248,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Under his shade toil-worn elephants in rut, bathed in sweat, used to rest, and many animals of other species also. The girth of his trunk was four hundred cubits, and dense was the shade of his branches and leaves. Loaded with flowers and fruits, it was the abode of innumerable parrots, male and female. In travelling along their routes, caravans of merchants and traders, and ascetics, residing in the woods, used to rest under the shade of that delightful monarch of the forest. One day, the sage Narada, O bull of Bharata's race, seeing the wide-extending and innumerable branches of that tree and the circumference of his trunk, approached and addressed him, saying, 'O thou art delightful! O thou art charming! O foremost of trees, O Salmali, I am always delighted at thy sight! O charming tree, delightful birds of diverse kinds, and elephants and other animals, cheerfully live; on thy branches and under their shade. Thy branches, O wide-branched monarch of the forest, and thy trunk are gigantic.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदैव शकुनास्तात मृगाश्चाथ तथा गजाः।  
@@ -254,6 +279,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I never see any of them broken by the god of the wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव शाखा महाशाख स्कन्धांश्च विपुलांस्तथा।  
@@ -273,6 +303,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Is it, O child, the case that Pavana is pleased with thee and is thy friend so that he protects thee always in these woods?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +329,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious Pavana possessed of great speed and force moveth from their sites the tallest and strongest trees, and even mountain summits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवान् पवनः स्थानाद् वृक्षानुच्चावचानपि।  
@@ -313,6 +353,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That sacred bearer of perfumes, blowing (when he wills) drieth up rivers and takes and seas, including the very nether region.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +384,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, Pavana protects thee through friendship. It is for this reason that, though possessed of innumerable branches, thou art still graced with leaves and flowers. O monarch of the forest, this thy verdure is delightful since these winged creatures, O child, filled with joy, sport on thy twigs and branches. During the season when thou puttest forth thy blossoms, the sweet notes of all these denizens of thy branches are heard separately when they indulge in their melodious songs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +435,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, again, O Salmali, these elephants that are the ornaments of their species, bathed in sweat and indulging in cries (of delight), approach thee and find happiness here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +493,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, diverse other species of animals inhabiting the woods, contribute to adorn thee. Indeed, O tree, thou lookest beautiful even like the mountains of Meru peopled by creatures of every kind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव मृगजातीभिरन्याभिरभिशोभसे ।  
@@ -463,6 +523,13 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Resorted to also by Brahmanas crowned with ascetic success, by others engaged in penances, and by Yatis devoted to contemplation, this thy region, I think, resembles heaven itself.'" [^g12_12_154_2_n1]
+
+[^g12_12_154_2_n1]: The word sramana is used in Brahmanical literature to signify a certain order of ascetics or yatis that have renounced work for meditation. It is also frequently employed to mean a person of low life or profession. It should be noted, however, that in Buddhistic literature the word came to be exclusively used for Buddhist monks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "166 सात्यकिके द्वारा भूरिक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Bhuri, O king, in that battle, resisted that foremost of car-warriors, viz., the grandson of Sini, who advanced like an elephant towards a lake full of water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिस्तु समरे राजन् शैनेयं रथिनां वरम्।  
@@ -53,6 +58,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Satyaki, excited with wrath, pierced his foe in chest with five keen shafts. At this, the latter's blood began to flow. The Kuru warrior in that encounter similarly pierced with great speed the grandson of Sini, that hero difficult of defeat in battle, with ten shafts in the chest. Those warriors, drawing their bows to their fullest stretch, and with eyes red in wrath, began, O king, to mangle each other in that combat. The arrowy downpours of those two warriors, both, excited with rage and resembling Death himself or the sun scattering his rays, were exceedingly terrible. Shrouding each other with shafts, each stayed before the other in that battle. For a short while that battle proceeded equally. Then, O king, the grandson of Sini, excited with rage and smiling the while, cut off the bow of the illustrious Kuru warrior in that battle. Having cut off his bow, Satyaki quickly pierced him in the chest with nine keen arrows and addressing him, said, 'Wait!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +155,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wait!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावन्योन्यं शरै राजन् संछाद्य समवस्थितौ।  
@@ -205,6 +220,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That scorcher of foes deeply pierced his mighty foe, quickly took up another bow and pierced the Satwata warrior in return.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽतिविद्धो बलवता शत्रुणा शत्रुतापनः।  
@@ -224,6 +244,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having pierced the Satwata hero with three shafts, O monarch, Bhuri, then, smiling the while, cut off his foe's bow with a sharp and broad-headed shaft.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +270,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His bow being cut off, Satyaki, O king, maddened with rage, hurled an impetuous dart at the broad chest of Bhuri. Pierced with that dart, Bhuri fell down from his excellent car, covered with blood, like the sun dropping down from the firmament. Beholding him thus slain, the mighty car-warrior Aswatthaman, O Bharata, rushed impetuously against grandson of Sini. Having addressed Satyaki, O king, saying, 'Wait, Wait,' he shrouded him with showers of shafts, like the clouds pouring torrents of rain on the crest of Merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छिन्नधन्वा महाराज सात्यकिः क्रोधमूर्च्छितः।  
@@ -264,6 +294,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him rushing towards the car of Sini's grandson, the mighty car-warrior Ghatotkacha, O king, uttering a loud roar, addressed saying, Wait, Wait, O son of Drona! Thou shalt not escape from me with life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +324,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will presently slay thee like the six-faced (Karttikeya) slaying (the Asura) Mahisha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +369,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall today, on the field, purge thy heart of all desire of battle.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +500,13 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words, that slayer of hostile heroes, viz., the Rakshasa (Ghatotkacha), with eyes red like copper in wrath, rushed furiously against the son of Drona, like a lion rushing against a prince of elephants. And Ghatotkacha sped at his foe shafts of the measure of the Aksha of a car, and covered that bull among car-warriors therewith, like clouds pouring torrents of rain. With his own shafts resembling snakes of virulent poison, Drona's son, however, in that battle, quickly dispelled that arrowy shower before it could reach him.
+
+He then pierced that chastiser of foes, viz., Ghatotkacha, that prince of the Rakshasas, with hundreds of keen and swift-coursing arrows, all capable of penetrating into the very vitals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शरशतैस्तीक्ष्णैर्मर्मभेदिभिराशुगैः ॥ २० ॥  
@@ -480,6 +532,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus pierced with those shafts by Aswatthaman, that Rakshasas, on the field of battle, looked beautiful, O monarch, like a porcupine with quills erect on its body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +565,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the valiant son of Bhimasena, filled with rage, mangled the son of Drona with many fierce arrows, whizzing through the air with the roar of thunder. And he rained on Aswatthaman a perfect shower of arrows of diverse kinds; some, equipped with heads like razors; some, shaped as the crescent; some, only pointed; some, frog-faced; some, with heads resembling the boar's ear; some, barbed; and some of other species. Like the wind dispersing mighty masses of clouds, Drona's son, O king, without his senses being agitated, destroyed with his own terrible arrows, inspired by mantras with the force of celestial weapons, that fierce, unbearable and unrivalled shower of weapons, whose sound resembled the roar of thunder, and which fell incessantly upon him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +607,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It seemed then that another encounter was taking place in the welkin between weapons (as the combatants), which was terrible, and which, O king, filled the warriors with awe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +669,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With the sparks all around, generated by the clash of the weapons, shot by those two warriors, the welkin looked beautiful as illumined by myriads of fire-flies in the evening.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्त्रसंघर्षकृतैर्विस्फुलिङ्गैः समन्ततः ॥ २७ ॥  
@@ -627,6 +699,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drona's son then, filling all the points of the compass with his shafts, shrouded the Rakshasa himself, for doing what was agreeable to thy sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +731,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then commenced a battle once more between Drona's son and the Rakshasa on that night of thick darkness, which resembled the encounter between Sakra and Prahlada. Then Ghatotkacha, filled with rage, struck Drona's son, in that battle, on the chest with ten shafts, each resembling the Yuga-fire, Deeply pierced the Rakshasa, the mighty son of Drona began to tremble in that battle like a tall tree shaken by the wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते युद्धं द्रौणिराक्षसयोर्मृधे ॥ २९ ॥  
@@ -679,6 +761,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Supporting himself by holding the flagstaff, he swooned away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +793,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all thy troops, O king, uttered cries of Oh and Alas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +828,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O monarch, all thy warriors then regarded Drona's son as slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हाहाकृतं सैन्यं तव सर्वं जनाधिप।  
@@ -755,6 +852,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Aswatthaman in that plight, the Panchalas and the Srinjayas in that battle uttered leonine roars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -778,6 +880,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that crusher of foes, viz., the mighty car-warrior Aswatthaman, recovering his senses, forcibly drawing the bow with his left hand, stretching the bowstring to his ear, quickly shot a terrible shaft resembling the rod of Yama himself, aiming at Ghatotkacha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिलभ्य ततः संज्ञामश्वत्थामा महाबलः।  
@@ -799,6 +906,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That excellent shafts, fierce and equipped with golden wings, piercing through the chest of the Rakshasa, entered the earth, O king. Deeply pierced, O monarch, by Drona's son who was proud of his prowess in battle, that prince of Rakshasas, endued with great strength, sat down on the terrace of his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -860,6 +972,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Hidimva's son deprived of his senses, his charioteer, inspired with fear, speedily removed him from the field, bearing him away from the presence of Drona's son. Having pierced that prince of Rakshasas, viz., Ghatotkacha, in that encounter thus, Drona's son, that mighty car-warrior, uttered a loud roar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु समरे विद््ध्वा राक्षसेन्द्रं घटोत्कचम्।  
@@ -879,6 +996,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Worshipped by thy sons as also by all thy warriors, O Bharata, Aswatthaman's body blazed up like the midday sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1001,6 +1123,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"As regards Bhimasena who was battling in from of Drona's cal king Duryodhana himself pierced him with many whetted shafts. Bhimasena, however, O Bharata, pierced him in return with nine arrows. Duryodhana, then, pierced Bhimasena with twenty arrows. Covered with each other's arrows on the field of battle, those two warriors looked like the sun and the moon covered with clouds in the firmament. Then king Duryodhana, O chief of Bharatas, pierced Bhima with five winged arrows and said, 'Wait! Wait!' Bhima then, cutting off his bow as also his standard with keen shafts, pierced the Kuru king himself with ninety straight arrows. Then, Duryodhana filled with rage, taking up a more formidable bow, O chief of the Bharatas, afflicted Bhimasena, at the van of battle, with many whetted shafts, in the very sight of all the bowmen. Baffling those shafts shot from Duryodhana's bow, Bhima pierced the Kuru king with five and twenty short arrows. Duryodhana then, O sire, excited with wrath, cut off Bhimasena's bow with a razor-faced arrow and pierced Bhima himself with ten shafts in return. Then the mighty Bhimasena, taking up another bow, quickly pierced the king with seven keen shafts. Displaying great lightness of hand, Duryodhana cut off even that bow of Bhima. The second, the third, the fourth, and the fifth, bow that Bhima took up were similarly cut off. Indeed, O king, thy son, proud of his prowess and desirous of victory, cut off Bhima's bow as soon as the latter took up one. Seeing his bows repeatedly cut off, Bhima then hurled, in that battle, a dart made wholly of iron and hard as the thunder. That dart blazing as a flame of fire, resembled the sister of Death. The Kuru king, however, in the very sight of all the warriors and before the eyes of Bhima himself, cut in three fragments that dart, which coursed towards him through the welkin with the splendour of fire and dividing it, as it were by a straight line such as is visible on the head of a woman parting her tresses. Then Bhima, O king, whirling his heavy and blazing mace, hurled it with great force at the car of Duryodhana. That heavy mace speedily crushed the steeds, the driver, and the car also, of thy son in that encounter. Thy son, then, O monarch, afraid of Bhima and shrinking within the narrowest compass, ascended another car, viz., that of the illustrious Nandaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनः क्रुद्धो धनुरन्यन्महत्तरम्।  
@@ -1022,6 +1149,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhima, regarding Suyodhana to have been slain amid the darkness of that night, uttered a loud leonine roar challenging the Kauravas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् निहत्य शरान् भीमो दुर्योधनधनुश्च्युतान् ॥ ४८ ॥  
@@ -1042,6 +1174,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy warriors regarded the king to be slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्तु संक्रुद्धो भीमसेनस्य मारिष ॥ ४९ ॥  
@@ -1061,6 +1198,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of them uttered loud cries of Oh and Alas. Hearing the wails of the affrighted warriors and the roars of the high souled Bhima, O king, king Yudhishthira also regarded Suyodhana to have been slain. And the eldest son of Pandu, thereupon, rushed quickly to the spot where Vrikodara, the son of Pritha, was.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1084,6 +1226,13 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Panchalas, the Srinjayas, the Matsyas, the Kaikeyas, and the Chedis, speedily advanced, with all their might against Drona from desire of slaying him. There also occurred a dreadful battle between Drona and the enemy. And the combatants of both sides were enveloped in thick gloom and struck and slew one another'."
+
+'Sanjaya said, 'Karna, the son of Vikartana, O king, resisted the mighty car-warrior Sahadeva in that battle, who advanced from desire of getting at Drona. Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warrior with nine straight arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदप्यस्य धनुः क्षिप्रं चिच्छेद लघुहस्तवत् ॥ ५१ ॥  
@@ -1106,6 +1255,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Karna then pierced Sahadeva in return with a hundred straight shafts, and displaying great lightness in hand, cut off the latter's stringed bow. Then the valiant son of Madri, taking up another bow, pierced Karna with twenty arrows. This feat of his seemed exceedingly wonderful. Then Karna, slaying Sahadeva's steeds with many straight shafts, speedily despatched the latter's driver with a broad-headed shaft, to Yama's abode. This carless Sahadeva then took up a sword and a shield. Even those weapons were cut off by Karna smiling the while. Then the mighty Sahadeva, in that encounter, sped towards the car of Vikartana's son, a heavy and terrible mace decked with gold. Karna, then with his shafts, quickly cut off that mace which hurled by Sahadeva, coursed towards him impetuously, and caused it to fall down on the earth. Beholding his mace cut off, Sahadeva quickly hurled a dart at Karna. That dart also was cut off by Karna. The son of Madri, then, quickly jumping down from his excellent car, and blazing with wrath upon beholding Karna stationed before him, took up a car-wheel and hurled it at the son of Adhiratha. The Suta's son, however, with many thousands of arrows, cut off that wheel coursing towards him like the uplifted wheel of Death. When that wheel had been cut off, Sahadeva, O sire, aiming at Karna, hurled at him the shafts of his car, the traces of his steeds, the yokes of his cars, the limbs of elephants and steeds and dead human bodies. Karna cut off all these with his shafts. Seeing himself deprived of all weapons, Madri's son, Sahadeva, struck by Karna with many shafts, left the battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1164,6 +1318,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pursuing him for a while, the son of Radha, O bull of Bharata's race, smilingly addressed Sahadeva and said these cruel words, 'Do not, O hero, fight in battle with those that are superior to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीमो महाराज गदां गुर्वीं महाप्रभाम् ॥ ५६ ॥  
@@ -1203,6 +1362,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fight with thy equals, O son of Madri!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1249,6 +1413,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not mistrust my words.' Then touching him with the horn of his bow, he once more said, 'Yonder, Arjuna is fighting resolutely with the Kurus in battle. Go there, O son of Madri, or return home if thou likest.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावकाः सैनिकाश्चापि मेनिरे निहतं नृपम्।  
@@ -1271,6 +1440,11 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said those words, Karna, that foremost of car-warriors, smilingly proceeded on his car against the troops of the king of the Panchalas. The slayer of foes, that mighty car-warrior, devoted to truth, slew not the son of Madri although he had got the opportunity, recollecting the words of Kunti. Sahadeva, then, heartless and afflicted with arrows, and pierced with the wordy darts of Karna, no longer cherished any love for life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु निनदं श्रुत्वा त्रस्तानां सर्वयोधिनाम्।  
@@ -1292,6 +1466,13 @@ _संजय कहते हैं—_ राजन्! जैसे कोई
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That mighty car-warrior then quickly ascended the car of Janamejaya, the illustrious prince of the Panchalas.'" [^g7_7_166_1_n1]
+
+[^g7_7_166_1_n1]: Vaikartana may also mean one who has peeled off his skin of natural armour. To preserve dramatic propriety, the Hindu commentators explain it in this sense when it occurs in any such passage, for the real origin of Karna, viz., his procreation by the deity of the sun, became known after his death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

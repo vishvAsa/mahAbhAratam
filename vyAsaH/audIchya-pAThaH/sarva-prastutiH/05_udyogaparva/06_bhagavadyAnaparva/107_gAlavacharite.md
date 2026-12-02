@@ -29,6 +29,11 @@ title_full = "107 गालवकी चिन्ता और गरुडक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Thus addressed by Viswamitra of great intelligence Galava was filled with such anxiety that he could not sit or lie down, or take his food. A prey to anxiety and regret, lamenting bitterly, and burning with remorse, Galava grew pale, and was reduced to a skeleton.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तदा तेन विश्वामित्रेण धीमता।  
@@ -54,6 +59,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And smitten with sorrow, O Suyodhana, he indulged in these lamentations, 'Where shall I find affluent friends?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -81,6 +91,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Where shall I find money? Have I any savings?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुतः पुष्टानि मित्राणि कुतोऽर्थाः संचयः कुतः।  
@@ -100,6 +115,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Where shall I find eight hundred steeds of lunar whiteness? What pleasure can I have in eating?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +165,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What happiness can be mine in objects of enjoyment?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +246,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The very love of life is extinct in me. What need have I of life? Repairing to the other shore of the great ocean, or to the furthest verge of the earth, I will relinquish my life. Of what use can life be to me? What happiness, without severe exertion, can be his who is poor, unsuccessful, deprived of all the good things of life, and burthened with debt? Death is preferable to life as regards him who having enjoyed the wealth of friends through their friendship for himself, is unable to return their favour. The religious acts of that man lose their efficacy who having promised to do an act fails to perform it and is thus stained with falsehood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न रूपमनृतस्यास्ति नानृतस्यास्ति संततिः।  
@@ -266,6 +296,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One that is stained by falsehood cannot have beauty, or children, or power, or influence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जीवत्यधनः पापः कुतः पापस्य तन्त्रणम्।  
@@ -290,6 +325,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How, therefore, can such a one attain to a blissful state? What ungrateful man hath ever earned fame? Where, indeed, is his place, and where his happiness? An ungrateful person can never win esteem and affection. Salvation also can never be his. He that is destitute of wealth is a wretch that can scarcely be said to live. Such a wretch cannot support his kinsmen and friends. Unable to make any return for the benefits he receiveth, he certainly meeteth with destruction. Even I am that wretch, ungrateful, destitute of resources, and stained with falsehood, for having obtained my objects from my preceptor, I am unable to do his bidding.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +356,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having first endeavoured to the utmost, I will lay down my life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +394,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Before this, I never craved for any thing from the very gods. The deities regard me for this in sacrificial place. I will go and seek the protection of Vishnu, the divine Lord of the three worlds, of Krishna the great refuge of all who are blessed with protection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं तु विबुधश्रेष्ठं देवं त्रिभुवनेश्वरम्।  
@@ -381,6 +431,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bowing down unto him, I desire to see that highest of all ascetics, the Eternal Krishna from whom flow all those possessions and enjoyments that are owned by both gods and Asuras.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भोगा यस्मात् प्रतिष्ठन्ते व्याप्य सर्वान् सुरासुरान्।  
@@ -405,6 +460,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while Galava was thus lamenting, his friend Garuda, the son of Vinata, appeared in his sight. And Garuda, from desire of doing him good, cheerfully addressed him, saying, Thou art a dear friend, of mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +491,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is the duty of a friend, when himself in prosperity, to look to the accomplishment of the wishes of his friends.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृद् भवान् मम मतः सुहृदां च मतः सुहृत्।  
@@ -456,6 +521,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The prosperity that I have, O Brahmana, is constituted by Vasava's younger brother Vishnu. Before this, I spoke to him on thy behalf and he hath been pleased to grant my wishes. Come now, we will go together. I will bear thee comfortably to the other shore of the ocean, or to the furthest extremity of the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभवश्चास्ति मे विप्र वासवावरजो द्विज।  
@@ -480,6 +550,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Come, O Galava, do not tarry.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

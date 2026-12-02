@@ -54,6 +54,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Making Uttara his charioteer, and circumambulating the Sami tree, the son of Pandu set out taking all his weapons with him. And that mighty car-warrior set out with Uttara as the driver of his car, having taken down that banner with the lion's figure and deposited it at the foot of the Sami tree.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्वजं सिंहं रथात् तस्मादपनीय महारथः।  
@@ -80,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he hoisted on that car his own golden banner bearing the figure of an ape with a lion's tail, which was a celestial illusion contrived by Viswakarman himself. For, as soon, indeed, as he had thought of that gift of Agni, than the latter, knowing his wish, ordered those superhuman creatures (that usually sat there) to take their place in that banner. And furnished with a beautiful flag of handsome make, with quivers attached to it, and adored with gold, that excellent flag-staff of celestial beauty than quickly fell from the firmament on his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding that banner arrived on his car, the hero circumambulated it (respectively).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सपताकं विचित्राङ्गं सोपासङ्गं महाबलम्।  
@@ -139,6 +154,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then the ape-bannered Vibhatsu, the son of Kunti, called also Swetavahana, with fingers cased in leathern fences of the Iguana skin, and taking up his bow and arrows set out in a northernly direction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +205,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that grinder of foes, possessed of great strength, then forcibly blew his large conch-shell, of thundering sound, capable of making the bristles of foes to stand on their ends.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (शशाङ्करूपं बीभत्सुः प्राध्यापयदरिंदमः ।  
@@ -207,6 +232,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at the sound of that conch, those steeds endued with swiftness dropped down on the ground on their knees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +262,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Uttara also, greatly affrighted, sat down on the car. And thereupon the son of Kunti took the reins himself and raising the steeds, placed them in their proper positions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +297,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And embracing Uttara, he encouraged him also, saying, 'Fear not, O foremost of princes, thou art, O chastiser of foes, a Kshatriya by birth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +349,15 @@ _अर्जुनने कहा—_ शत्रुओंको संता
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why, O tiger among men, dost thou become so dispirited in the midst of foes? Thou must have heard before the blare of many conchs and the note of many trumpets, and the roar also of many elephants in the midst of ranks arrayed for battled. Why art thou, therefore, so dispirited and agitated and terrified by the blare of this conch, as if thou wert an ordinary person?' [^g4_4_46_1_n1]
+
+[^g4_4_46_1_n1]: Some texts read Maharatham (incorrectly) for hiranmayan. Indeed, Maharatham would give no meaning in this connection. The incomplete edition of the Roy Press under the auspices of the Principal of the Calcutta Sanskrit College abounds with such incorrect readings and misprints.
+
+"Uttara said, 'Heard have I the blare of many a conch and many a trumpet and the roar of many an elephant stationed in the battle-array, but never have I heard before the blare of such conch. Nor have I ever seen a banner like this. Never before have I heard also the twang of a bow such as this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +448,11 @@ _उत्तरने कहा—_ वीरवर! इसमें संद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Truly, sir, with the blare of this conch, the twang of this bow, the superhuman cries of the creatures stationed on this banner, and the battle of this car, my mind is greatly bewildered. My perception of the directions also is confused, and my heart is painfully afflicted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याकुलाश्च दिशः सर्वा हृदयं व्यथतीव मे।  
@@ -418,6 +472,11 @@ _उत्तरने कहा—_ वीरवर! इसमें संद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The whole firmament seemeth to me to have been covered by this banner, and everything seemeth to be hidden from my view!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +503,15 @@ _उत्तरने कहा—_ वीरवर! इसमें संद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My ears also have been deafened by the twang of the Gandiva! [^g4_4_46_2_n1]
+
+[^g4_4_46_2_n1]: The Roy Press edition adds here a line which looks very much like an interpolation.
+
+"Arjuna said, 'Firmly stand thou on the car, pressing thy feet on it, and tightly catch hold of the bridles, for I will blow the conch again.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +544,11 @@ _अर्जुन बोले—_ राजकुमार! अब तुम 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Arjuna then blew his conch again, that conch which filled foes with grief and enhanced the joy of friends. And the sound was so loud that it seemed to split hills and mountains, and pierce mountain-caves and the cardinal points. And Uttara once again sat down on the car, clinging to it in fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शङ्खमुपाध्मासीद् दारयन्निव पर्वतान्।  
@@ -504,6 +577,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with the blare of the conch and the rattle of the car-wheels, and the twang of the Gandiva, the earth itself seemed to tremble.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य शङ्खस्य शब्देन रथनेमिस्वनेन च।  
@@ -528,6 +606,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding Uttara's fight, Dhananjaya began to comfort him again.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +642,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Meanwhile, Drona said, 'From the rattle of the car, and from the manner in which the clouds have enveloped the sky and the earth itself trembles, this warrior can be none else than Savyasachin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,6 +702,11 @@ _द्रोणाचार्यने कहा—_ जैसी यह र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Our weapons do not shine, our steeds are dispirited, and our fires, though fed with fuel, do not blare up. All this is ominous. All our animals are setting up a frightful howl, gazing towards the sun. The crows are perching on our banners. All this is ominous. Yon vultures and kites on our right portend a great danger. That jackal also, running through our ranks, waileth dismally.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यादित्यं च नः सर्वे मृगा घोरप्रवादिनः।  
@@ -634,6 +727,11 @@ _द्रोणाचार्यने कहा—_ जैसी यह र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Lo, it hath escaped unstruck. All this portends a heavy calamity. The bristles also of ye all are on their ends.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -668,6 +766,11 @@ _द्रोणाचार्यने कहा—_ जैसी यह र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Surely, this forebodes a great destruction of Kshatriyas in battle. Things endued with light are all pale; beasts and birds look fierce; and there are to be witnessed many terrific portents indicative of the destruction of Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +830,11 @@ _द्रोणाचार्यने कहा—_ जैसी यह र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And these omens forebode great havoc among ourselves. O king, thy ranks seem to be confounded by these blazing meteors, and thy animals look dispirited and seem to be weeping. Vultures and kites are wheeling all around thy troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषत इहास्माकं निमित्तानि विनाशने।  
@@ -755,6 +863,11 @@ _द्रोणाचार्यने कहा—_ जैसी यह र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shalt have to repent upon beholding thy army afflicted by Partha's arrows. Indeed, our ranks seem to have been already vanquished, for none is eager to go to fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपासते च सैन्यानि गृध्रास्तव समन्ततः।  
@@ -782,6 +895,11 @@ _द्रोणाचार्यने कहा—_ जैसी यह र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All our warriors are of pale face, and almost deprived of their senses. Sending the kine ahead we should stand here, ready to strike, with all our warriors arrayed in order of battle."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

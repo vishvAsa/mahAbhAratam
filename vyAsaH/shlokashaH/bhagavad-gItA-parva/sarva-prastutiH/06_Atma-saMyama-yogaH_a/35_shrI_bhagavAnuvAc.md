@@ -43,6 +43,11 @@ title = "35 श्री भगवानुवाच"
 
 6.35 The Lord said No doubt, the mind is hard to subdue on account of its fickle nature. However, it can be subdued with difficulty by cultivating favourable attitude in the direction of the self by repeated contemplation of Its being a mind of auspicious attributes (these being eternality, self-luminosity, bliss, freedom from Karma, purity etc.), and by the absence of hankering produced by seeing the host of evil alities in objects other than the self hankered for.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Doubtless, O mighty armed! the roving mind is difficult to subdue; but by industryfootnote{Abhyāsa = Exercise or effort or exertion or the Practice of Meditation as laid down in verses 10 ff.} and dispassionfootnote{Vairāgya = freedom from passions, contempt for life, dispassion, unworldliness, asceticism, non-attachment.}, Kaunteya! it is governable.'footnote{Cp. Pātanjala Yoga-Sūtra I-12. 'Abhyāsa vairāgyābhyām tan-nirodhaḥ' also Cp. Bh. Gīta. VIII-8 and XII-9. Vide also Annie Besant's 'Path of Discipleship,' pp: 50-53.}
+</details>
 </details>
 
 </div>
@@ -223,11 +228,28 @@ controlled his mind-
 कैवल्यमिति।
 </details>
 
+
 <details><summary>रामरायः - ३५</summary>
 
 असंशयमिति। असंशयमित्यर्थाभावेऽव्ययीभाव इत्यभिप्रेत्याह— नास्ति संशय इति। कुत्रासंशयम्? अत आह— मनो दुर्निग्रहं चलमित्यत्रेति। त्वदुक्तार्थे न कश्चित् संशयः; चञ्चलं हि मन इति त्वदुक्तार्थः सत्य एवेत्यर्थः। तुशब्दार्थमाह— किं त्विति। कस्यां चिच्चित्तभूमौ चित्तस्य समानप्रत्ययावृत्तिरभ्यासः; चित्तस्य भूमिः स्थलम् , विषय इति यावत्। विष्णुमूर्त्यादिरूप इति भावः। समानप्रत्ययाः एकाकारज्ञानानि, तेषामावृत्तिः; यथा प्रणवोपासकानां प्रणवश्चित्तभूमिः। ॐ ब्रह्म, प्रणवो ब्रह्मेति वा असकृच्चिन्तनं समानप्रत्ययावृत्तिः। यथा वा विष्णुमूर्त्युपासकानां विष्णुमूर्तिश्चित्तभूमिः, तद्विषयाः समानप्रत्ययाः`–` विष्णुमूर्तिर्ब्रह्म, विष्णुमूर्तिर्ब्रह्म इत्याकारकाः, तेषामावृत्तिः। यथा वा आत्मोपासकानामात्मा चित्तभूमिः। तद्विषयाश्चित्तस्य समानप्रत्ययाः अहं ब्रह्मास्मि, अहं ब्रह्मास्मीत्येवंरूपा बुद्धिवृत्तयः, तेषामावृत्तिरिति। दोषाः क्षयिष्णुत्वसातिशयत्वदुःखोदर्कत्वादयः, तेषां दर्शनाभ्यासाद् असकृद्दर्शनादि- त्यर्थः। जातमिति शेषः। वैतृष्ण्यं विगता तृष्णा विषयाभिलाषो यस्य स वितृष्णः तद्भावो वैतृष्ण्यम् , तृष्णाऽभाव इत्यर्थः। गृह्यते। किं गृह्यते? अत आह— चित्तस्य प्रचार इति। चित्तप्रचारस्याकारमाह— विक्षेपरूप इति। विक्षेपश्चलनं; विषयेषु प्रवृत्तिरित्यर्थः। विषयसङ्कल्पविकल्पादिरूपा क्रियेति यावत्। चित्तविक्षेपनिरोधे सति चित्तनिरोधो जातप्राय इत्याह— एवं तन्मनो गृह्यत इति। तन्मनः चञ्चलं मन इत्यर्थः। 
 
 हे महाबाहो! चलं मनो दुर्निग्रहमित्यसंशयम्। तु , तदिति शेषः। हे कौन्तेय! अभ्यासेन वैराग्येण च गृह्यते, पुरुषेणेति शेषः। चञ्चलमपि मनः अभ्यासवैराग्याभ्यां साधनाभ्यां चित्तविक्षेपनिरोधद्वारा पुरुषेण निरुद्धं भवतीत्यर्थः। सङ्कल्पविकल्पादिक्रियास्वभावस्य मनसः सहसा निर्व्यापारीकरणस्याशक्यत्वात् प्रणवाद्यालम्बनचिन्तनात्मकक्रियायां तन्मनः प्रवर्त्य विषयदोषदृष्ट्या विषयचिन्तनाद् निवर्त्य च शनैःशनैः स्वाधीनं कुर्यात् स्वभावदुष्टं वाजिनमिव कुशल इत्यभिप्रायः॥३५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Doubtless, O mighty-armed, the mind is hard to restrain and restless; but by practice, O son of Kuntî, and by indifference it may be restrained.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+असंशयमिति । द्वाभ्याम् । यद्यपि चञ्चलत्वात्प्रमाथित्वार्द्बलवत्त्वाद्दृढत्वाच्च मनसो दुर्निग्रहत्वे त्वसंशयं संशयो नास्ति, तथापि तन्निग्रहोपायस्त्वेवमेवोच्यते तं शृणु । वैराग्येण श्रुतिस्मृतियुक्तिभिरुक्तरीत्या सर्वस्यापि च विश्वस्य मिथ्यात्वमेव सम्यक्पश्यतो विदुषः विषयेष्वसत्त्वतुच्छत्ववन्धकत्वबुद्धिः सम्यगुदेति । तया च तीव्रमोक्षेच्छया च समुत्पन्नं यद्विषयवैरस्यं तदेव वैराग्यं तेन वैराग्येण गृह्यते मनो निगृह्यते । पदार्थमिथ्यात्वज्ञानेन रागद्वेषादिदोषास्तद्वेगहेतवो विनिवर्तन्ते । तन्निवृत्त्या मनो वशवर्ति निश्चलं च भवतीत्यर्थः । ननु रागद्वेषादिदोषशून्येषु बालादिषु मनश्चाञ्चल्यमेव दृश्यते कथं रागद्वेषादिराहित्येन वैराग्यमात्रेण च मनसो निश्चलत्वं सिध्यतीत्याशङ्कायाम् । न । तेषां पदार्थमिथ्यात्वज्ञानं रागाद्यभावश्च न संभवति मनोनैश्चल्यं च । तथाप्यङ्गभावे सत्यङ्गमात्रेण कार्यं न सिध्यत्यतोऽङ्गिना भवितव्यमित्याशयेनाह—अभ्यासेनेति । विजातीयप्रत्ययतिरस्कारपूर्विका सजातीयप्रत्ययावृत्तिरभ्यासस्तेन तीव्रमोक्षेच्छा तीव्रवैराग्यैकसाधनेन चिरकालं नित्यनिरन्तरभाविना ब्रह्मप्रत्ययाभ्यासेन विजातीयप्रत्ययानां निःशेषविनाशे सति तत्तद्वासनानां निःशेषसंक्षयात् ऽनिमित्तापाये नैमित्तिकस्याप्यपायःऽ इति न्यायेन चलननिमित्तानां बाह्यवासनानामपाये मनः स्वयमेव निश्चलं भवति । अतस्तीव्रमोधेच्छावैराग्यसंबलितसत्प्रत्ययाभ्यास एव मनोनिरोधे तन्नैश्चल्ये च परमकारणं तेनैव सम्यगनुष्ठितेन मनो निश्चलं भवतीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+असंशयमिति । हे महाबाहो ! मनसश्चञ्चलत्वेन निरोद्धुमशक्यमिति यदुक्तं तदसंशयम् । तथा चेत्तन्निग्रहोपायः कथमिति तत्राह—अभ्यासेनेति । हे कौन्तेय ! अभ्यासो नाम ब्रह्मात्मातिरेकेण मनो नास्तीति चिरानुसंधानम् । तेनाभ्यासेन मनो गृह्यते निगृह्यते निरोद्धुं शक्यते । तुशब्दो निःसंशयार्थः । वैराग्यातिरिक्तकेवलाभ्यासेनैव मनसो निग्रहीतुं शक्यत्वेन वैराग्यस्याकिंचित्करता ऽनिवार्येति तत्राह—वैराग्येणेति । वैराग्यं नाम दृष्टादृष्टविषयनिचयदोषदर्शनम् । तेन वैराग्येण च गृह्यते । वैराग्यस्याप्यभ्यासयोगोपायत्वान्नाकिंचित्करतेति भावः ।  
+अन्वयव्यतिरेकाभ्यां मनोनिय्रहायत्ता योगसिद्धिरिति विशिनष्टि—
 </details>
 </details>
 
@@ -250,6 +272,11 @@ controlled his mind-
 अनेनात्र शुभेच्छादिकमप्युलक्षितमिति सूचितम्। मुक्तिबीजत्वान्मनोनियमनस्य
 मुक्तिरित्युक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said : Doubtless, O mighty-armed, the mind is fickle and very difficult to restrain; but, O Kaunteya, it is restrained by force of habit and by eschewing passions or attachment.
+</details>
 </details>
 
 </div>
@@ -265,6 +292,27 @@ controlled his mind-
 <details><summary>शङ्करनारायणः</summary>
 
 6.35 Asamsayam etc. Through an attitude of desirelessness, the craving for sense objects is destroyed. Through practice, stage after stage, the side of emancipation is occupied \[by the mind\]. Hence both are included. Regarding this, it has been said by the revered author of the Bhasya as : The restraint of mental modifications depends on both \[the attitude of desirelessness and practice\]. Hence is this solemn declaration :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ एतदभ्युपगमपूर्वमुत्तरं भगवानाह -
+
+असंशयं महाबाहो मनो दुर्निग्रहं चलम् ।  
+अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥ ३६ ॥
+
+नास्त्यत्र संशयः, इदं चलं स्वभावचपलं मनः  
+दुःखेन निग्रहीतुं शक्यते; किन्तु अभ्यासेन वैराग्येण च  
+उपायद्वयेन गृह्यते नियम्यते । अभ्यासश्चात्र कर्मयोगे  
+पश्यञ्शृण्वन् (५ । ८) इत्यादिप्रागुक्तक्रमेण सर्वेन्द्रियवृत्तिषु  
+विहितविषयौन्मुख्येन प्रवर्तमानासु सर्वप्राणवृत्तिषु च  
+शरीराव्यभिचारित्वात् तथैव प्रवर्तमानास्वपि उपदेशानुसारिणा  
+क्रमेण यथोक्ते स्वात्मनि निवेशात्मकस्थितिलाभविषयो यत्नः,  
+वैराग्यं च अनिषिद्धविषयस्पर्शानुभूयमाने सुखे  
+सहजानन्दनिरुपमास्वादाविस्मरणादनासङ्गः, ताभ्यामेवं  
+विधाभ्यां  
+कर्मयोगाधिकृतपुरुषैकगोचराभ्यामभ्यासवैराग्याभ्यामेतत्  
+सुचञ्चलमपि चित्तं नियन्तुं शक्यमेव ॥ ३६ ॥
 </details>
 </details>
 
@@ -346,6 +394,16 @@ controlled his mind-
 ideal; goal or object of meditation) is Abhyasa or practice. The same idea or thought of the Self or God is constantly repeated. This constant repetition destroys Vikshepa or the vacillation of the mind and desires;
 and makes it steady and onepointed.Vairagya is dispassion or indifference to senseobjects in this world or in the other; here or hereafter; seen or unseen; heard or unheard; achieved through constantly looking into the evil in them (DoshaDrishti). You will have to train the mind by constant reflection on the immortal; allblissful Self. You must make the mind realise the transitory nature of the wordly enjoyments.
 You must suggest to the mind to look for its enjoyment not in the perishable and changing external objects but in the immortal; changeless Self within. Gradually the mind will be withdrawn from the external objects.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: Undoubtedly, O mighty-armed one (Arjuna), the mind is restless and hard to control; yet by practice and dispassion, O son of Kunti, it is controlled.
+</details>
+
+<details><summary>Telang</summary>
+
+Still, O son of Kuntî! it may be restrained by constant practice and by indifference (to worldly objects).
 </details>
 </details>
 

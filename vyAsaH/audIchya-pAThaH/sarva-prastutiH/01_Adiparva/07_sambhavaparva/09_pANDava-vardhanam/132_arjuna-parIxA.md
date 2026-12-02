@@ -37,6 +37,11 @@ title_full = "132 अर्जुनके द्वारा लक्ष्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो धनंजयं द्रोणः स्मयमानोऽभ्यभाषत।  
@@ -101,6 +106,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'When everyone had failed, Drona smilingly called Arjuna and said unto him, 'By thee the aim must be shot; therefore, turn thy eyes to it. Thou must let fly the arrow as soon as I give the order. Therefore, O son, stand here with bow and arrow for an instant.' Thus addressed, Arjuna stood aiming at the bird as desired by his preceptor, with his bow bent. An instant after Drona asked him as in the case of others, 'Seest thou, O Arjuna, the bird there, the tree, and myself?' Arjuna replied, 'I see the bird only, but nor the tree, or thyself.' Then the irrepressible Drona, well-pleased with Arjuna, the instant after, again said unto that mighty car-warrior amongst the Pandavas, 'If thou seest the vulture, then describe it to me.' Arjuna said, I see only the head of the vulture, not its body.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +192,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At these words of Arjuna, the hair (on Drona's body) stood on end from delight. He then said to Partha, 'Shoot.' And the latter instantly let fly (his arrow) and with his sharp shaft speedily struck off the head of the vulture on the tree and brought it down to the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेनैवमुक्तस्तु द्रोणो हृष्टतनूरुहः ।  
@@ -227,6 +242,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No sooner was the deed done than Drona clasped Phalguna to his bosom and thought Drupada with his friends had already been vanquished in fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् कर्मणि संसिद्धे पर्यष्वजत पाण्डवम्।  
@@ -252,6 +272,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Some time after, O bull of Bharata's race, Drona, accompanied by all of his pupils, went to the bank of the Ganga to bathe in that sacred stream. And when Drona had plunged into the stream, a strong alligator, sent as it were, by Death himself seized him by the thigh. And though himself quite capable, Drona in a seeming hurry asked his pupil to rescue him. And he said, 'O, kill this monster and rescue me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यचित् त्वथ कालस्य सशिष्योऽङ्गिरसां वरः।  
@@ -271,6 +296,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Contemporaneously with this speech, Vibhatsu (Arjuna) struck the monster within the water with five sharp arrows irresistible in their course, while the other pupils stood confounded, each at his place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +358,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Arjuna's readiness, Drona considered him to be the foremost of all his pupils, and became highly pleased. The monster, in the meantime cut into pieces by the arrows of Arjuna, released the thigh of illustrious Drona and gave up the ghost.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्वाक्यसमकालं तु बीभत्सुर्निशितैः शरैः।  
@@ -351,6 +386,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Bharadwaja then addressed the illustrious and mighty car-warrior Arjuna and said, 'Accept, O thou of mighty arms, this very superior and irresistible weapon called Brahmasira with the methods of hurling and recalling it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +451,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou must not, however, ever use it against any human foe, for if hurled at any foe endued with inferior energy, it might burn the whole universe. It is said, O child, that this weapon hath not a peer in the three worlds. Keep it, therefore, with great care, and listen to what I say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च ते मानुषेष्वेतत् प्रयोक्तव्यं कथंचन।  
@@ -456,6 +501,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If ever, O hero, any foe, not human, contendeth against thee thou mayst then employ it against him for compassing his death in battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाधेतामानुषः शत्रुर्यदि त्वां वीर कश्चन।  
@@ -476,6 +526,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Pledging himself to do what he was bid, Vibhatsu then, with joined hands, received that great weapon.
+
+The preceptor then, addressing him again, said, 'None else in this world will ever become a superior bowman to thee. Vanquished thou shall never be by any foe, and thy achievements will be great.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

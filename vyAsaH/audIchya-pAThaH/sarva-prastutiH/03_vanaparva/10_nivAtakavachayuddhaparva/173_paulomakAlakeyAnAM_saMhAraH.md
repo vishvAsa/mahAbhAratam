@@ -29,6 +29,11 @@ title_full = "173 अर्जुनद्वारा हिरण्यपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna continued, 'Then while returning, I happened to descry a mighty unearthly city, moving at will, and having the effulgence of fire or the sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवर्तमानेन मया महद् दृष्टं ततोऽपरम्  
@@ -54,6 +59,11 @@ _अर्जुन बोले—_ राजन्! तत्पश्चा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that city contained various trees composed of gems, and sweet-voiced feathered ones. And furnished with four gates, and gate-ways, and towers, that impregnable (city) was inhabited by the Paulamas and Kalakanjas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रत्नद्रुममयैश्चित्रैः सुस्वरैश्च पतत्त्रिभिः  
@@ -73,6 +83,11 @@ _अर्जुन बोले—_ राजन्! तत्पश्चा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was made of all sorts of jewels and was unearthly, and of wonderful appearance. And it was covered with trees of all kinds of gems, bearing fruits and flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _अर्जुन बोले—_ राजन्! तत्पश्चा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it contained exceedingly beautiful unearthly birds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुमैः पुष्पफलोपेतैः सर्वरत्नमयैर्वृतम्  
@@ -113,6 +133,11 @@ _अर्जुन बोले—_ राजन्! तत्पश्चा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it always swarmed throughout with cheerful Asuras, wearing garlands, and bearing in their hands darts, two edged swords, maces, bows, and clubs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +164,11 @@ _अर्जुन बोले—_ राजन्! तत्पश्चा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, on seeing this wonderful city of the Daityas, I asked Matali saying, 'What is this that looketh so wonderful?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +234,11 @@ _मातलिने कहा—_ पार्थ! दैत्यकुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereat, Matali replied, 'Once on a time a Daitya's daughter, named Pulama and a mighty female of the Asura order, Kalaka by name, practised severe austerities for a thousand celestial years. And at the end of their austerities, the self-create conferred on them boons. And, O king of kings, they received these boons,--that their offspring might never suffer misfortune; that they might be incapable of being destroyed even by the gods, the Rakshasas and the Pannagas; and that they might obtain a highly effulgent and surpassingly fair aerial city, furnished with all manner of gems and invincible even by the celestials, the Maharshis, the Yakshas, the Gandharvas, the Pannagas, the Asuras and the Rakshasas. O best of the Bharatas, this is that unearthly aerial city devoid of the celestials, which is moving about, having been created for the Kalakeyas, by Brahma himself. And this city is furnished with all desirable objects, and is unknown of grief or disease. And, O hero, celebrated under the name of Hiranyapura, this mighty city is inhabited by the Paulamas and the Kalakanjas; and it is also guarded by those mighty Asuras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवध्यतां च राजेन्द्र सुरराक्षसपन्नगैः  
@@ -267,6 +302,11 @@ _मातलिने कहा—_ पार्थ! दैत्यकुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, unslayed by any of the gods, there they dwell cheerfully, free from anxiety and having all their desires gratified, O foremost of kings. Formerly, Brahma had destined destruction at the hands of mortals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त एते मुदिता राजन्नवध्याः सर्वदैवतैः  
@@ -287,6 +327,11 @@ _मातलिने कहा—_ पार्थ! दैत्यकुल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, O Partha, in fight, compass with that weapon--the thunder-bolt--the destruction of the mighty and irrepressible Kalakanjas.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +358,11 @@ _मातलिने कहा—_ पार्थ! दैत्यकुल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna continued, 'O lord of men, learning that they were incapable of being destroyed by the celestials and the Asuras, I cheerfully said unto Matali, 'Do thou speedily repair into yonder city. With weapons will I compass the annihilation of the haters of the lord of the celestials. Surely, there exist no wicked haters of the gods who ought not to be slain by me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +409,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon Matali took me to the vicinity of Hiranyapura on the celestial chariot yoked with steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाह मां ततः शीघ्रं हिरण्यपुरमन्तिकात्  
@@ -399,6 +454,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing me, those sons of Diti, wearing various kinds of attire and ornament and accoutred in mail, flew at me with a mighty rush.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नालीकनाराचैर्भल्लैः शक्त्यृष्टितोमरैः  
@@ -420,6 +480,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those foremost of the Danavas, of exceeding prowess, in wrath attacked me with arrows and bhallas and clubs and two-edged swords, and tomaras. Thereat, O king, resorting to my strength of lore, I resisted that great volley of weapons by a mighty shower of shafts; and also confounded them in conflict by ranging around in my car. And being bewildered, the Danavas began to push each other down. And having been confounded, they rushed at one another. And with flaming arrows, I severed their heads by hundreds. And hard pressed by me, the offspring of Diti, taking shelter within (their) city, soared with it to the firmament, resorting to the illusion proper to the Danavas. Thereupon, O son of the Kurus, covering the way of the Daityas, with a mighty discharge of shafts I obstructed their course.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +528,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then by virtue of the bestowal of the boon, the Daityas supported themselves easily on that sky-ranging unearthly aerial city, going anywhere at will and like unto the sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वध्यमाना दैतेयाः पुरमास्थाय तत् पुनः  
@@ -503,6 +573,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And now (the city) entered unto the earth and now it rose upwards; and at one time it went in a crooked way and at another time it submerged into water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् पुरं खचरं दिव्यं कामगं सूर्यसप्रभम्  
@@ -542,6 +617,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this, O represser of foes, I assailed that mighty city, going anywhere at will, and resembling Amaravati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -588,6 +668,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O best of the Bharatas, I attacked the city containing those sons of Diti, with multitudes of shafts, displaying celestial weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विक्षतं चायसैर्बाणैर्मत्प्रयुक्तैरजिह्मगैः  
@@ -608,6 +693,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And battered and broken by the straight-coursing iron shafts, shot by me, the city of the Asuras, O king, fell to the earth. And they also, wounded by my iron arrows having the speed of the thunder, began, O monarch, to go about, being urged by destiny.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वध्यमाना मद्बाणैर्वज्रवेगैरयस्मयैः  
@@ -627,6 +717,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then ascending to the sky, Matali, as if falling in front, swiftly descended to the earth, on that chariot of solar resplendence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -653,6 +748,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O Bharata, environed me sixty thousand cars belonging to those wrathful ones eager to battle with me. And with sharpened shafts graced with feathers of the vulture, I destroyed those (cars). At this, thinking, 'These our hosts are incapable of being vanquished by mortals, they became engaged in the conflict, like unto the surges of the sea.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,6 +788,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon I gradually began to fix (on the string) unearthly weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते युद्धे सन्न्यवर्तन्त समुद्रस्य यथोर्मयः  
@@ -719,6 +824,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this, thousands of weapons (shot) by those wonderfully warring charioteers, by degrees opposed my unearthly arms and in the field I saw hundreds and thousands of mighty (demons) ranging on their cars, in various manoeuvres. And being furnished with variegated mail and standards and diverse ornaments, they delighted my mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +882,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in the conflict I could not afflict them by showers of shafts, but they did not afflict me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचित्रमुकुटापीडा विचित्रकवचध्वजाः ॥ ३७ ॥  
@@ -797,6 +912,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And being afflicted by those innumerable ones, equipped in weapons and skilled in fight, I was pained in that mighty encounter and a terrible fear seized me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -855,6 +975,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon collecting (my energies) in fight, I (bowed down) unto that god of gods, Raudra, and saying, 'May welfare attend on all beings!' I fixed that mighty weapon which, celebrated under the name of Raudra, is the destroyer of all foes. Then I beheld a male person having three heads, nine eyes, three faces, and six arms. And his hair was flaming like fire or the sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -920,6 +1045,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O slayer of foes, for his dress, he had mighty serpents, putting out their tongues.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लेलिहानैर्महानागैः कृतचीरममित्रहन्  
@@ -972,6 +1102,13 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And saying, O best of the Bharatas, the dreadful and eternal Raudra, I being free from fear, set it on the Gandiva; and, bowing unto the three-eyed Sarva of immeasurable energy, let go (the weapon), with the object of vanquishing those foremost of the Danavas, O Bharata.
+
+And, O lord of men, as soon as it had been hurled, there appeared on the scene by thousands, forms of deer, and of lions, and of tigers, and of bears and of buffaloes, and of serpents, and of kine, and of sarabhas, and of elephants, and of apes in multitudes, and of bulls, and of boars, and of cats, and of dogs, and of spectres, and of all the Bhurundas, and of vultures, and of Garudas, of chamaras, and of all the leopards, and of mountains, and of seas, and of celestials, and of sages, and of all the Gandharvas, and of ghosts with the Yakshas, and of the haters of the gods, (Asuras), and of the Guhyakas in the field, and of the Nairitas and of elephant-mouthed sharks, and of owls, and of beings having the forms of fishes and horses, and of beings bearing swords and various other weapons, and of Rakshasas wielding maces and clubs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगाणामथ सिंहानां व्याघ्राणां च विशाम्पते  
@@ -1020,6 +1157,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on that weapon being hurled all the universe became filled with these as well as many others wearing various shapes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैश्चान्यैश्च बहुभिर्नानारूपधरैस्तथा  
@@ -1057,6 +1199,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And again and again wounded by beings of various sights with (pieces of) flesh, fat, bones, and marrow on their persons,--some having three heads, and some four tusks, and some four mouths, and some four arms,--the Danavas met with destruction. And, then, O Bharata, in a moment I slew all those Danavas, with other swarms of arrows composed of the quintessence of stone, flaming like fire or the sun, and possessed of the force of the thunder-bolt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीक्ष्णं वध्यमानास्ते दानवा नाशमागताः  
@@ -1084,6 +1231,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, seeing them hewn by the Gandiva, and deprived of life, and thrown from the sky, I again bowed unto that god--the Destroyer of Tripura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाण्डीवास्त्रप्रणुन्नांस्तान् गतासून् नभसश्च्युतान्  
@@ -1103,6 +1255,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, seeing those adorned with unearthly ornaments, crushed by the weapon, the Raudra, the charioteer of the celestials, experienced the greatest delight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1129,6 +1286,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having witnessed the accomplishment of that unbearable feat incapable of being achieved even by the celestials themselves, Matali, the charioteer of Sakra, paid homage unto me; and well-pleased, with joint hands said these words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदसह्यं कृतं कर्म देवैरपि दुरासदम्  
@@ -1148,6 +1310,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'The feat that hath been achieved by thee, is incapable of being borne even by the gods, nay,--in battle, the lord of the celestials himself cannot perform this deed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1170,6 +1337,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sky-coursing mighty city incapable of being destroyed by the gods and the Asuras hast thou, O hero, crushed by thy own prowess and by the energy of asceticism.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1199,6 +1371,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when that aerial city had been destroyed, and when the Danavas also had been slain, their wives, uttering cries of distress, like unto Kurari birds, with hair dishevelled came out of the city. And bewailing for their sons and brothers and fathers, they fell on the ground and cried with distressful accents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1230,6 +1407,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on being deprived for their lords, they beat their breasts, their garlands and ornaments fallen off.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पेतुः पुत्रान् पितॄन् भ्रातॄन् शोचमाना महीतले  
@@ -1258,6 +1440,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that city of Danavas, in appearance like unto the city of the Gandharvas filled with lamentations and stricken with dole and distress, and bereft of grace even like unto a lake deprived of (its) elephants, or like unto a forest deprived of trees and (deprived of its) masters, looked no longer beautiful--but it vanished, like a cloud-constructed city.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1289,6 +1476,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when I had accomplished the task, eftsoons from the field Matali took me of delighted spirits, unto the abode of the lord of the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां तु संहृष्टमनसं क्षिप्रं मातलिरानयत् ॥ ६६ ॥  
@@ -1315,6 +1507,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having slain those mighty Asuras, and destroyed Hiranyapura, and having also killed the Nivata-Kavachas, I came unto Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यपुरमुत्सृज्य निहत्य च महासुरान् ॥ ६७ ॥  
@@ -1340,6 +1537,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O exceedingly resplendent one, as it had fallen out, Matali related in detail unto Devendra that entire achievement of mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1372,6 +1574,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with the Marutas, hearing of the destruction of Hiranyapura, of the neutralisation of the illusion, and of the slaughter of the highly powerful Nivatakavachas in fight, the prosperous thousand-eyed divine Purandara was well pleased, and exclaimed, 'Well done; Well done!' And the king of the celestials together with the celestials, cheering me again and again, said these sweet words, 'By thee hath been achieved a feat incapable of being achieved by the gods and the Asuras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1413,6 +1620,13 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Partha, by slaying my mighty enemies, thou hast paid the preceptor's fee.
+
+And, O Dhananjaya, thus in battle shalt thou always remain calm, and discharge the weapons unerringly, and there shall not stand thee in fight celestials, and Danavas, and Rakshasas, and Yakshas, and Asuras, and Gandharvas and birds and serpents.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुर्वर्थश्च कृतः पार्थ महाशत्रून् घ्नता मम  
@@ -1435,6 +1649,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Kaunteya, by conquering it even by the might of thy arms, Kunti's son Yudhishthira, will rule the earth.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

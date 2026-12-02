@@ -40,6 +40,11 @@ title = "44 उत्सन्नकुलधर्माणाम्"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+For those, from whom their clan-laws have departed, O Janārdana!footnote{See note 1 p. 19.} permanent residence in Narakafootnote{Places where sins have to be atoned for by suffering. The Infernum, or the Hades.} results. So do we hear.
+</details>
 </details>
 
 </div>
@@ -98,9 +103,21 @@ starts from 2.10.
 मयौद्धत्यस्य कृतत्वादिति भावः।
 </details>
 
+
 <details><summary>रामरायः - ४४</summary>
 
 उत्सन्नेति। हे जनार्दन ! उत्सन्नकुलधर्माणां मनुष्याणां नरके वासो नियतं निश्चयेन भवतीत्यनुशुश्रुम वृद्धेभ्यः श्रुतवन्तः ॥४४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+We have heard, O Janârdana, that necessary is the dwelling in hell of the men whose family dharmas are subverted. footnote{The duties and ceremonies practised by the family in accordance with the scriptural command.}
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+उत्सन्नेति । तत उत्सन्ना विध्वंसिताः कुलजात्यादिधर्मा यैस्ते उत्सन्नकुलधर्मास्तेषामुत्सन्नकुलधर्माणां मनुष्याणां नरके रौरवादावनिनियतं युगमन्वन्तराद्यवधिराहित्यं यथा तथा वासः स्थितिर्भवतीत्यनुशुश्रुम । महर्षीणां वचनेभ्यः श्रुतवन्तो वयमित्यर्थः ।  
+ऽपश्यति पुत्रं पश्यति पौत्रंऽ, ऽअपाम सोमममृता अभूमऽ, ऽअक्षय्यं ह वै चातुर्मास्ययाजिनः सुकृतं भवतिऽ, ऽदक्षिणावन्तो अमृतं भजन्तेऽ इत्यादि प्ररोचनश्रुतिभिर्विषयसुखाशावशो भूत्वा श्रौतादिकर्मणि प्रवृत्तो यस्तस्य जननमरणप्रवाहसंपात एव निरन्तरो भवतीति मुमुक्षुणा संतप्तव्यमिति सूचयितुमर्जुनस्य कुलक्षयकृतदोषप्राप्तोऽनर्थ एवस्च्रेएन्:लक्षणः कुलघ्नानां महत्तर इति निश्चित्य तज्जन्यसंतापेनोच्यमानमार्थवचनप्रकारमाह—
 </details>
 </details>
 
@@ -135,6 +152,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.35 1.44 Nihatya etc. upto anususruma. Sin alone is the agent in the act of slaying these desperadoes. Therefore here the idea is this : These ememies of ours have been slain, i.e., have been take possession of, by sin. Sin would come to us also after slaying them. Sin in this context is the disregard, on account of greed etc., to the injurious conseences like the ruination of the family and the like. That is why Arjuna makes a specific mention of the \[ruin of the\] family etc., and of its duties in the passage 'How by slaying my own kinsmen etc'. The act of slaying, undertaken with an individualizing idea about its result, and with a particularizing idea about the person to be slain, is a great sin. To say this very thing precisely and to indicate the intensity of his own agony, Arjuna says only to himself \[see next sloka\]:
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नरके नियतं वासो भवतीत्यनुशुश्रुम ।  
+अहो बत महत्पापं कर्तुं व्यवसिता वयम् ॥ ४५ ॥
 </details>
 </details>
 
@@ -191,6 +214,16 @@ starts from 2.11.
 
 1.44 उत्सन्नकुलधर्माणाम् whose family religious practices are destroyed;
 मनुष्याणाम् of the men; जनार्दन O Janardana; नरके in hell; अनियतं for unknown period; वासः dwelling; भवति is; इति thus; अनुशुश्रुम we have heard.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Persons whose family traditions are destroyed, O Janārdana, are doomed to live perpetually in hell; thus have we heard.
+</details>
+
+<details><summary>Telang</summary>
+
+And O Ganârdana! we have heard that men whose family-rites are subverted, must necessarily live in hell.
 </details>
 </details>
 

@@ -40,6 +40,11 @@ title = "15 पाञ्चजन्यं हृषीकेशो"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Hṛishīkeṣafootnote{The 47th name of Vishṇu, lit. the “Ruler of the senses.” Harivamṣa has, “Hṛishīkāṇy-indriyāṇy-āhuḥ teshām īṣo yato bhavān, Hrishīkeṣas-tato Vishṇuḥ,” &c.} (blew) his Pāñchajanya,footnote{The “nom de guerre” of Kṛishṇa’s conch, made from the bones of giant Pañchajana of the ocean.} and Dhanañjayafootnote{Lit, “The Conqueror of Wealth,”—an epithet of Arjuna.} his Devadatta,footnote{The “nom de guerre” of Arjuna’s conch (a Divine gift.)} and Vṛikodara (Bhīma) footnote{Lit, “He who has fire in his stomach.”} of terrific deeds sounded his Pauṇḍra, the huge conch.
+</details>
 </details>
 
 </div>
@@ -109,6 +114,7 @@ starts from 2.10.
 धृतराष्ट्र स्थिरो भूत्वा शृण्वित्यभिप्रायः। सुगममन्यत्।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 **पाञ्चजन्यम् इति। हृषीकेशः** कृष्णः पाञ्चजन्यं शङ्खं दध्मौ। धनञ्जयो देवदत्तं दध्मौ। **भीम-कर्मा** शत्रु-भयङ्कर-व्यापारो [^१_२०]वृकस्योदरम् इवोदरं यस्य स **वृकोदरो** भीमः **पौण्ड्रं** तन्-नामकं महाशङ्खं दध्मौ ॥१५॥
@@ -117,6 +123,21 @@ starts from 2.10.
     > यस्य तीक्ष्णो वृको नाम जठरे हव्य-वाहनः।  
     > मया दत्तः स धर्मात्मा तेन चासौ वृकोदरः॥  
     इति मात्स्य-वचनात् वृको नामाग्निर् उदरे यस्य स वृकोदरो भीमः। तेन बह्व्-अन्न-पचन-सामर्थ्याद् अति-बलिष्ठत्वं सूचितम् इति परे। वृकस्येव कृशम् उदरं यस्येत्य् अन्ये।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Hrishîkesa blew the Pâñchajanya, and Arjuna blew the Devadatta. Bhîma, (the doer) of terrible deeds, blew his great conch Paundra.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+पाञ्चजन्यमिति । पञ्चजनादुत्पन्नं पाञ्चजन्यं हृषीकेशो दध्मौ । देवैर्दत्तं देवदत्तं शङ्खं धनंजयो दध्मौ । लोकभयंकराणि कर्माण्यस्येति भीमकर्मा वृकवदुदरं यस्य स वृकोदरो भीमः पौण्ड्रं नाम महाशङ्खं दध्मौ १५
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पौण्ड्रमिति ॥ भीमं घोरं कर्म यस्य स भीमकर्मा । वृकवद्रिक्तोदरत्वाद् वृकोदरो भीम इत्यर्थः । एवं भीमयुधिष्ठिरनकुलसहदेवा यथाबलं शङ्खान्दध्मुरित्यर्थः ॥ -१५, १६ ॥ धृतराष्ट्रदुराशोन्मूलनाय पाण्डवानुगानां राज्ञामैकमत्यमाह—
 </details>
 </details>
 
@@ -136,6 +157,11 @@ starts from 2.11.
 ॥1.15॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Hrishikesa (the ruler of the senses) blew his Panchajanya and Dhananjaya his Devadatta; Vrikodara of terrible deeds blew his mighty conch Poundra.
+</details>
 </details>
 
 </div>
@@ -151,6 +177,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+पौण्ड्रं दध्मौ महाशंखं भीमकर्मा वृकोदरः ।  
+अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः ॥ १६ ॥
 </details>
 </details>
 
@@ -234,6 +266,16 @@ brave Bheema his renowned shell, Poundra.
 1.15 पाञ्चजन्यम् (the conch named) Panchajanya; हृषीकेशः (the Lord of the senses) Krishna; देवदत्तम् (the conch named) Devadatta; धनञ्जयः (the victor of wealth) Arjuna; पौण्ड्रम् (the conch named) Poundra; दध्मौ
 blew; महाशङ्खम् great conch; भीमकर्मा doer of terrible dees; वृकोदरः
 (having the belly of a wolf) Bhima.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Hrishikesha (Krishna) blew the (conch) Pānchajanya, Dhananjaya (Arjuna) the Devadatta, and Vrikodara (Bhima) of terrible deeds blew the great conch Paundra.
+</details>
+
+<details><summary>Telang</summary>
+
+Hrishîkesa blew the Pâñkaganya, and Dhanañgaya the Devadatta, and Bhîma, (the doer) of fearful deeds, blew the great conch Paundra.
 </details>
 </details>
 

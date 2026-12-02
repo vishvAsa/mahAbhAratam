@@ -62,6 +62,11 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Rajasuyika Parva)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्भिर्भीमसेनाद्यैर्भ्रातृभिः सहितो नृपः ।  
@@ -83,6 +88,11 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"in consequence of the protection afforded by Yudhisthira the just, and of the truth which he ever cherished in his behaviour, as also of the check under which he kept all foes, the subjects of that virtuous monarch were all engaged in their respective avocations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविरोधेन सर्वेषां हितं चक्रे युधिष्ठिरः।  
@@ -103,6 +113,11 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And by reason of the equitable taxation and the virtuous rule of the monarch, clouds in his kingdom poured as much rain as the people desired, and the cities and the town became highly prosperous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +171,11 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed as a consequence of the monarch's acts; every affair of the kingdom, especially cattle bleeding, agriculture and trade prospered highly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलीनां सम्यगादानाद् धर्मतश्चानुशासनात् ।  
@@ -180,6 +200,11 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, during those days even robbers and cheats never spoke lies amongst themselves, nor they that were the favourites of the monarch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +256,11 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There were no droughts and floods and plagues and fires and premature deaths in those days of Yudhishthira devoted to virtue. And it was only for doing agreeable services, or for worshipping, or for offering tributes that would not impoverish, that other kings used to approach Yudhisthira (and not for hostility or battle.) The large treasure room of the king became so much filled with hoards of wealth virtuously obtained that it could not be emptied even in a hundred years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवर्षं चातिवर्षं च व्याधिपावकमूर्च्छनम्।  
@@ -261,6 +291,11 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Kunti, ascertaining the state of his treasury and the extent of his possessions, fixed his heart upon the celebration of a sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +328,11 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His friends and officers, each separately and all together, approaching him said,--'The time hath come, O exalted one, for thy sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्म्यैर्धनागमैस्तस्य ववृधे निचयो महान्।  
@@ -323,6 +363,11 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let arrangements, therefore, be made without loss of time.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +445,11 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While they were thus talking, Hari (Krishna), that omniscient and ancient one, that soul of the Vedas, that invincible one as described by those that have knowledge, that foremost of all lasting existences in the universe, that origin of all things, as also that in which all things come to be dissolved, that lord of the past, the future, and the present Kesava--the slayer of Kesi, and the bulwark of all Vrishnis and the dispeller of all fear in times of distress and the smiter of all foes, having appointed Vasudeva to the command of the (Yadava) army, and bringing with him for the king Yudhishthira just a large mass of treasure; entered that excellent city of cities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगतस्तस्थुषां श्रेष्ठः प्रभवश्चाप्ययश्च ह।  
@@ -426,6 +476,11 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Khandava, himself surrounded by a mighty host and filling the atmosphere with the rattle of his chariot-wheels. And Madhava, that tiger among men enhancing that limitless mass of wealth the Pandavas had by that inexhaustible ocean of gems he had brought, enhanced the sorrows of the enemies of the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +536,11 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The capital of the Bharata was gladdened by Krishna's presence just as a dark region is rendered joyful by the sun or a region of still air by a gentle breeze.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णमापूरयंस्तेषां द्विषच्छोकावहोऽभवत् ।  
@@ -509,6 +569,13 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Approaching him joyfully and receiving him with due respect, Yudhishthira enquired of his welfare. And after Krishna had been seated at ease, that bull among men, the son of Pandu, with Dhaumya and Dwaipayana and the other sacrificial priests and with Bhima and Arjuna and the twins, addressed Krishna thus,--
+
+'O Krishna it is for thee that the whole earth is under my sway.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं मुदाभिसमागम्य सत्कृत्य च यथाविधि।  
@@ -536,6 +603,11 @@ _वैशम्पायनजी कहते हैं—_ कुशनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O thou of the Vrishni race, it is through thy grace that vast wealth had been got by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्कृते पृथिवी सर्वा मद्वशे कृष्ण वर्तते।  
@@ -556,6 +628,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O son of Devaki, O Madhava, I desire to devote that wealth according to the ordinance, unto superior Brahmanas and the carrier of sacrificial libations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहमिच्छामि तत् सर्वं विधिवद् देवकीसुत।  
@@ -575,6 +652,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O thou of the Dasarha race, it behoveth thee, O thou of mighty arms, to grant me permission to celebrate a sacrifice along with thee and my younger brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +682,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Govinda, O thou of long arms, install thyself at that sacrifice; for, O thou of the Dasarha race, if thou performed the sacrifice, I shall be cleansed of sin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -658,6 +745,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, O exalted one, grant permission for myself being installed at the sacrifice along with these my younger brothers, for permitted by thee, O Krishna. I shall be able to enjoy the fruit of an excellent sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं कृष्णः प्रत्युवाचेदं बहूक्त्वा गुणविस्तरम्।  
@@ -686,6 +778,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Unto Yudhisthira after he had said this, Krishna, extolling his virtues, said.--'Thou, O tiger among kings, deservest imperial dignity. Let, therefore, the great sacrifice be performed by thee. And if thou performest that sacrifice an obtainest its fruit we all shall regard ourselves as crowned with success. I am always engaged in seeking good. Perform thou then the sacrifice thou desirest. Employ me also in some office for that purpose, for I should obey all thy commands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +820,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhisthira replied--O Krishna, my resolve is already crowned with fruit, and success also is surely mine, when thou, O Harishikesa, hast arrived here agreeably to my wish!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सफलः कृष्ण संकल्पः सिद्धिश्च नियता मम।  
@@ -748,6 +850,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण मे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Commanded by Krishna, the son of Pandu along with his brothers set himself upon collecting the materials for the performance of the Rajasuya sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातस्तु कृष्णेन पाण्डवो भ्रातृभिः सह।  
@@ -767,6 +874,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that chastiser of all foes, the son of Pandu, then commanded Sahadeva that foremost of all warriors and all ministers also, saying,--Let persons be appointed to collect without loss of time, all those articles which the Brahmanas have directed as necessary for the performance of this sacrifice, and all materials and auspicious necessaries that Dhaumya may order as required for it, each of the kind needed and one after another in due order.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +937,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let Indrasena and Visoka and Puru with Arjuna for his charioteer be engaged to collect food if they are to please me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रसेनो विशोकश्च पूरुश्चार्जुनसारथिः ।  
@@ -844,6 +961,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let these foremost of the Kurus also gather every article of agreeable taste and smell that may delight and attract the hearts of the Brahmanas.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -869,6 +991,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Simultaneously with these words of king Yudhisthira the just, Sahadeva that foremost of warriors, having accomplished everything, represented the matter to the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -896,6 +1023,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Dwaipayana, O king, then appointed as sacrificial priests exalted Brahmanas that were like the Vedas themselves in embodied forms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्वैपायनो राजन्नृत्विजः समुपानयत्।  
@@ -915,6 +1047,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Satyavati became himself the Brahma of that sacrifice. And that bull of the Dhananjaya race, Susaman, became the chanter of the Vedic (Sama) hymns.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -941,6 +1078,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yajnavalkya devoted to Brahma became the Adhyaryu, and Paila--the son of Vasu and Dhaumya became the Hotris.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याज्ञवल्क्यो बभूवाथ ब्रह्मिष्ठोऽध्वर्युसत्तमः ।  
@@ -960,6 +1102,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And O bull of the Bharata race, the disciples and the sons of these men, all well-acquainted with the Vedas and the branches of the Vedas, became Hotragts. And all of them, having uttered benedictions and recited the object of the sacrifice, worshipped, according to the ordinance the large sacrificial compound. Commanded by the Brahmanas, builders and artificers erected numerous edifices there that were spacious and well-perfumed like unto the temples of the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -985,6 +1132,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After these were finished, that best of kings and that bull among men Yudhishthira. commanded his chief adviser Sahadeva, saying,--'Despatch thou, without loss of time, messengers endued with speed to invite all to the sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1037,6 +1189,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sahadeva, hearing these words of the king, despatched messengers telling them,--'Invite ye all the Brahmanas in the kingdom and all the owners of land (Kshatriyas) and all the Vaisyas and also all the respectable Sudras, and bring them hither!'
+
+Vaisampayana continued,--"Endued with speed, these messengers then, thus commanded, invited everybody according to the orders of the Pandava, without losing any time, and brought with them many persons, both friends and strangers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1107,6 +1266,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O Bharata, the Brahmanas at the proper time installed Yudhishthira the son of Kunti at the Rajasuya sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते तु यथाकालं कुन्तीपुत्रं युधिष्ठिरम्।  
@@ -1148,6 +1312,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after the ceremony of installation was over, that foremost of men, the virtuous king Yudhishthira the just like the god Dharma himself in human frame, entered the sacrificial compound, surrounded by thousands of Brahmanas and his brothers and the relatives and friends and counsellors, and by a large number of Kshatriya kings who had come from various countries, and by the officers of State.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातृभिर्ज्ञातिभिश्चैव सुहृद्भिः सचिवैः सह।  
@@ -1174,6 +1343,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Numerous Brahmanas, well-skilled in all branches of knowledge and versed in the Vedas and their several branches, began to pour in from various countries. Thousands of craftsmen, at the command of king Yudhishthira the just, erected for those Brahmanas with their attendants separate habitations well-provided with food and clothes and the fruits and flowers of every season.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1251,6 +1425,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, duly worshipped by the monarch the Brahmanas continued to reside there passing their time in conversation on diverse topics and beholding the performances of actors and dancers. And the clamour of high-souled Brahmanas, cheerfully eating and talking, was heard there without intermission.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भुञ्जतां चैव विप्राणां वदतां च महास्वनः।  
@@ -1271,6 +1450,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Give,' and 'Eat' were the words that were heard there incessantly and every day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीयतां दीयतामेषां भुज्यतां भुज्यतामिति।  
@@ -1290,6 +1474,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, king Yudhishthira the just gave unto each of those Brahmanas thousands of kine and beds and gold coins and damsels.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1316,6 +1505,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus commenced on earth the sacrifice of that unrivalled hero, the illustrious son of Pandu, like the sacrifice in heaven of Sakra himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रावर्ततैवं यज्ञः स पाण्डवस्य महात्मनः।  
@@ -1337,6 +1531,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that bull among men, king Yudhishthira despatched Nakula the son of Pandu unto Hastinapura to bring Bhishma and Drona, Dhritarashtra and Vidura and Kripa and those amongst his cousins that were well-disposed towards him."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

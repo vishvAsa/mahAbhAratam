@@ -29,6 +29,11 @@ title_full = "074 भीमसेनका शान्तिविषयक प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhima said, 'Speak thou, O slayer of Madhu, in such a strain that there may be peace with the Kurus. Do not threaten them with war.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथैव शान्तिः स्यात् कुरूणां मधुसूदन।  
@@ -53,6 +58,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Resenting everything, his wrath always excited, hostile to his own good and arrogant, Duryodhana should not be roughly addressed. Do thou behave towards him with mildness. Duryodhana is by nature sinful of heart like that of a robber, intoxicated with the pride of prosperity, hostile to the Pandavas, without foresight, cruel in speech, always disposed to censure others, of wicked prowess, of wrath not easily to be appeased, not susceptible of being taught, of wicked soul, deceitful in behaviour, capable of giving up his very life rather than break or give up his own opinion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +108,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Peace with such a one, O Krishna, is, I suppose, most difficult.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +184,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Regardless of the words of even his well-wishers, destitute of virtue, loving falsehood, he always acts against the words of his counsellors and wounds their hearts. Like a serpent hid within reeds, he naturally commits sinful acts, depending on his own wicked disposition, and obedient to the impulse of wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मन्युवशमापन्नः स्वभावं दुष्टमास्थितः।  
@@ -188,6 +208,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What army Duryodhana hath, what his conduct is, what his nature, what his might, and what his prowess, are all well-known to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +234,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Before this, the Kauravas with their son passed their days in cheerfulness, and we also with our friends rejoiced like the younger brother of Indra, with Indra himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा प्रसन्नाः कुरवः सहपुत्रास्तथा वयम्।  
@@ -228,6 +258,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, by Duryodhana's wrath, O slayer of Madhu, the Bharatas will all be consumed, even like forests by fire at the end of the dewy seasons, and, O slayer of Madhu, well-known are those eighteen kings that annihilated their kinsmen, friends, and relatives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +319,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even as, when Dharma became extinct, Kali was born in the race of Asuras flourishing with prosperity and blazing with energy, so was born Udavarta among the Haihayas. Janamejaya among the Nepas, Vahula among the Talajanghas, proud Vasu among the Krimis, Ajavindu among the Suviras, Rushardhik among the Surashtras, Arkaja among the Valihas, Dhautamulaka among the Chinas, Hayagriva among the Videhas, Varayu among the Mahaujasas, Vahu among the Sundaras, Pururavas among the Diptakshas, Sahaja among the Chedis and Matsyas, Vrishaddhaja among the Praviras, Dharana among the Chandra-batsyas, Bigahana among the Mukutas and Sama among the Nandivegas. These vile individuals, O Krishna, spring up, at the end of each Yuga, in their respective races, for the destruction of their kinsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुराणां समृद्धानां ज्वलतामिव तेजसा।  
@@ -319,6 +359,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+So hath Duryodhana, the very embodiment of sin and the disgrace of his race, been born, at the end of the Yuga, amongst us the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्ययं नः कुरूणां स्याद् युगान्ते कालसम्भृतः।  
@@ -338,6 +383,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O thou of fierce prowess, thou shouldst address him slowly and mildly, not in bitter but sweet words fraught with virtue and profit, and discourse fully on the subject so as to attract his heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +420,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of us, O Krishna, would rather in humiliation follow Duryodhana submissively, but, oh, let not the Bharatas be annihilated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि दुर्योधनं कृष्ण सर्वे वयमधश्चराः।  
@@ -396,6 +451,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Vasudeva, act in such a way that we may rather live as strangers to the Kurus than incurring the sin of bringing about the destruction of the whole race should touch them, O Krishna, let the aged Grandsire and the other counsellors of the Kurus be asked to bring about brotherly feelings between brothers and to pacify the son of Dhritarashtra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्युदासीनवृत्तिः स्याद् यथा नः कुरुभिः सह।  
@@ -421,6 +481,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this is what I say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाच्यः पितामहो वृद्धो ये च कृष्ण सभासदः।  
@@ -440,6 +505,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Yudhishthira also approveth of this, and Arjuna too is averse to war, for there is great compassion in him.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

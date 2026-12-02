@@ -29,6 +29,11 @@ title_full = "141 युधिष्ठिरका भीमसेनसे अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O Bhimasena, O Panchali, and ye twins, hearken unto my words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेन यमौ चोभौ पाञ्चालि च निबोधत।  
@@ -74,6 +79,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The acts done (by a person) in a former birth do not perish, (without producing their effects). Behold! Even we have become rangers of the wilderness. Even to see Dhananjaya, exhausted and distressed as we are, we have to bear each other, and pass through impassable places. This burneth me even as fire doth a heap of cotton. O hero, I do not see Dhananjaya at my side. I reside in the wood with my younger brothers, anxious for beholding him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्मे दहति गात्राणि तूलराशिमिवानलः।  
@@ -93,6 +103,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This thought, as also the memory of that grave insult offered to Yajanaseni, consumes me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +133,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Vrikodara, I do not see the invincible Partha of strong bow and incomparable energy, and who is the immediate elder to Nakula.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +179,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this, O Vrikodara, I am miserable. In order to see that hero, Dhananjaya, firm in promise, for these five years have I been wandering in various tirthas, and beautiful forests and lakes and yet I do meet with him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चवर्षाण्यहं वीरं सत्यसंधं धनंजयम्।  
@@ -179,6 +204,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this, O Vrikodara, I am miserable. I do not see the long-armed Gudakesa, of dark blue hue, and leonine gait.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वै श्यामं गुडाकेशं सिंहविक्रान्तगामिनम्।  
@@ -198,6 +228,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this, O Vrikodara, I am miserable. I do not see that foremost of Kurus, accomplished in arms, skilful in fight, and matchless among bowmen. For this, O Vrikodara, I am miserable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +265,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Distressed for I am I do not see that son of Pritha, Dhananjaya, born under the influence of the star Phalguni; ranging amidst foes even like Yama at the time of the universal dissolution;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरन्तमरिसंघेषु काले क्रुद्धमिवान्तकम् ।  
@@ -256,6 +296,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+possessed of the prowess of an elephant with the temporal juice trickling down; endued with leonine shoulders; not inferior to Sakra himself in prowess and energy; elder in years to the twins; of white steeds; unrivalled in heroism; invincible; and wielding a strong bow. For this, O Vrikodara, I am miserable. And he is always of a forgiving temper,--even when insulted by the meanest individual. And he conferreth benefit and protection to the righteous; but to that tortuous person who by craft attempts to do him mischief, Dhananjaya is like unto virulent poison, albeit that one were Sakra himself. And the mighty Vibhatsu of immeasurable soul and possessing great strength, showeth mercy and extendeth protection even to a foe when fallen. And he is the refuge of us all and he crusheth his foes in fight. And he hath the power to collect any treasure whatever, and he ministereth unto our happiness. It was through his prowess that I had owned formerly measureless precious jewels of various kinds which at present Syodhana hath usurped. It was by his might, O hero, that I had possessed before that palatial amphitheatre embellished with all manner of jewels, and celebrated throughout the three worlds. O Pandu's son, in prowess, Phalguni is like unto Vasudeva, and in fight he is invincible and unrivalled, even like unto Kartavirya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +354,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +427,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I see him not, O Bhima.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवसमं वीर्ये कार्तवीर्यसमं युधि।  
@@ -401,6 +456,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In might, that conqueror of foes goeth in the wake of the invincible and most powerful Sankarshana (Valarama) and Vasudeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +488,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In strength of arms, and spirit, he is like unto Purandara himself. And in swiftness, he is even as the wind, and in grace, as the moon, and in ire, he is the eternal Death himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +523,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O mighty-armed one, with the object of beholding that war-like tiger among men, shall we repair to the Gandhamadana mountain, where lies the hermitage of Nara and Narayana at the site of the celebrated jujube tree, and which is inhabited by the Yakshas. We shall see that best of mountains. And, practising severe austerities only on foot we shall go to Kuvera's beautiful lake guarded by Rakshasas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशाला बदरी यत्र नरनारायणाश्रमः।  
@@ -485,6 +555,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That place cannot be reached by vehicles, O Vrikodara. Neither can cruel or avaricious, or irascible people attain to that spot, O Bharata's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च यानवता शक्यो गन्तुं देशो वृकोदर।  
@@ -505,6 +580,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bhima, in order to see Arjuna, thither shall we repair, in company, with Brahmanas of strict vows, girding on our swords, and wielding our bows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र सर्वे गमिष्यामो भीमार्जुनगवेषिणः।  
@@ -524,6 +604,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those only that are impure, meet with flies gad-flies, mosquitoes, tigers, lions, and reptiles, but the pure never come across them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +634,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, regulating our fare, and restraining our senses, we shall go to the Gandhamadana, desirous of seeing Dhananjaya.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

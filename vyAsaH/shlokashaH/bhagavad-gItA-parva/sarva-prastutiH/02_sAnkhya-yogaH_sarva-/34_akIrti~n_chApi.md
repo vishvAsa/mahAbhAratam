@@ -41,6 +41,11 @@ title = "34 अकीर्तिञ् चापि"
 
 2.34 You will then incur not merely the loss of all happiness and honour but will be the object of disrespect by all people, the alifies and even the unalified, for all time. They will ridicule you saying, 'When the battle began, Arjuna ran away.' It it be asked, 'What if it be so;", the reply is: 'To one who is honoured by all for courage, prowess, valour, etc., this kind of dishonour arising from the reverse of these attributes, is worse than death; The meaning is that itself would be better for you than this kind of dishonour. If it is said, 'How could dishonour accrue to me, who am a hero, but have withdrawn from the battle only out of love and compassion for my relatives;' the reply is as follows:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Besides, people (the world) will be narrating of thy eternal disgrace; but disgrace to a man of honor is worse than death.'
+</details>
 </details>
 
 </div>
@@ -129,9 +134,27 @@ perferable to infamy.
 इत्यादिधर्मशास्त्राद्दुर्बलमिति भावः।
 </details>
 
+
 <details><summary>रामरायः - ३४</summary>
 
 अकीर्तिमिति। अकीर्तिम् अपकीर्तिम् ‘अर्जुनो युद्धाद्भीतः’ इत्याकारिकाम्। भूतानि प्राणिनः, जनाः इति यावत्। कथयन्तु नाम, किं तेन मे? इत्यत आह— सम्भावितस्येति। धर्मात्मत्वशौर्यधैर्यादिगुणैरुत्कृष्टस्येत्यर्थः॥३४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+People, too, will recount thy everlasting infamy ; and, to one who has been esteemed, infamy is more than death.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अकीर्तिमिति । भूतानि अत्र चान्यत्र च विद्यमाना जनाः सर्वे स्वधर्मत्यागजनितामव्ययां चिरकालस्थायिनीमकीर्तिं च ते तव कथयिष्यन्ति सभासु पापिष्ठः स्वधर्मं त्यक्तवानिति । ननु स्वजनवधादागतनिन्दापेक्षया युद्धोपरतिकृतनिन्दा सोढुं शक्यत इति चेदुच्यते । ऽब्रह्मणे ब्राह्मणमालभेतऽ इति ब्राह्मणालम्भो विहितत्वादोषाय न भवति यथा, तथा युद्धस्य शास्त्रीयत्वायुद्धे स्वजनवधो दोषाय न भवति युद्धादुपरतेस्त्वशास्त्रीयत्वात्तदुपरत्या आगतैयमकीर्तिर्दुष्कीर्तिः संभावितस्य तु । चस्त्वर्थः धर्मात्मा सत्यसंधः शूरतमोध्यार्जुन इति सर्वत्र सर्वैरीडितस्य सत्कीर्तेस्तव पुण्यपुरुषस्य मरणादतिरिच्यते अधिका भवति । लोके मरणदुःखं क्षणकालिकं दुष्कीर्तिदुःखं तु सतामापातभावित्वान्मरणदुःखान्महत्तरमतो दुष्कीर्तेर्वरं मरणमित्यर्थः ।  
+अंकीर्तिमात्रमेव न भवति शूरास्त्वां लघूकरिष्यन्तीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अकीर्त्तिमिति । भूतानि सर्वे प्राणिनः अव्ययां शाश्वतीमकीर्त्तिं ते तव कथयिष्यन्ति । स्वरक्षणस्य श्रेयोहेतुत्वेन स्वमरणसंदेहाद्युद्धाकरणागता ऽपकीर्त्तिः सोढव्येति तत्राह-संभावितस्येति । शूराग्रगण्यो ऽयमर्जुन इति संभावितस्य शूरजनैः श्लाघितस्य तवाकीर्त्तिः मरणात् अतिरिच्यते । मरणादपि अकीर्त्तिः अधिकेत्यर्थः ।  
+उक्ते ऽर्थे हेत्वन्तरमाह-
 </details>
 </details>
 
@@ -149,6 +172,11 @@ perferable to infamy.
 
 ॥2.34॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Besides, all beings (men) will recount they everlasting dishonour; and to one who is highly esteemed, dishonour exceedeth death.
+</details>
 </details>
 
 </div>
@@ -158,13 +186,18 @@ perferable to infamy.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.34 2.38॥ यद्भयाच्च भवान् युद्धात् निवर्तते +++(K निवर्तेत)+++ तदेव शतशाखमुपनिपतिष्यति भवत इत्याह  
-अथ चेत्यादि। श्लोकपञ्चकमिदम् अभ्युपगम्यवादरूपमुच्यते +++(N उपगम्य)+++ यदि लौकिकेन व्यवहारेणास्ते भवान् तथाप्यवश्यानुष्ठेयमेतत्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.34 See Comment under 2.37
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अकीर्तिं चापि भूतानि कथयिष्यन्ति तेऽव्ययाम् ।  
+संभावितस्य चाकीर्तिर्मरणदतिरिच्यते ॥ ३५ ॥
 </details>
 </details>
 
@@ -236,6 +269,16 @@ perferable to infamy.
 will tell; ते thy; अव्ययाम् everlasting; संभावितस्य of the honoured; च
 and; अकीर्तिः dishonour; मरणात् than death; अतिरिच्यते
 exceeds.Commentary The world also will ever recount thy infamy which will survive thee for a long time. Death is really preferable to disgrace to one who has been honoured as a great hero and mighty warrior with noble alities.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Besides, people will talk of your eternal infamy; and for one held in esteem infamy is worse than death.
+</details>
+
+<details><summary>Telang</summary>
+
+All beings, too, will tell of your everlasting infamy; and to one who has been honoured, infamy is (a) greater (evil) than death.
 </details>
 </details>
 

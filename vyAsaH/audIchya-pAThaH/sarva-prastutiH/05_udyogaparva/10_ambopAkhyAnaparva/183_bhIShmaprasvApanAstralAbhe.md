@@ -60,6 +60,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Then, O great king, during the night, having bowed unto the Brahmanas, the Rishis, the gods, and all those creatures that wander during the dark, and also all the kings of the earth, I laid myself down on my bed, and in the solitude of my room, I began to reflect in the following way.--For many days hath this fierce combat of terrible consequence lasted between myself and Jamadagni.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जामदग्न्येन मे युद्धमिदं परमदारुणम्।  
@@ -79,6 +84,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am unable, however, to vanquish on the field of battle that Rama of mighty energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +115,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If indeed, I am competent to vanquish in battle that Brahmana of mighty strength, viz., Jamadagni's son of great prowess, then let the gods kindly show themselves to me this night!--Mangled with arrows as I lay asleep, O great king, that night on my right side, towards the morning, those foremost of Brahmanas who had raised me when I had fallen down from my car and held me up and said unto me--Do not fear--and who had comforted me, showed themselves to me, O king, in a dream! And they stood surrounding me and said these words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +149,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen to them as I repeat them to thee, O perpetuator of Kuru's race!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +189,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rise, O Ganga's son, thou needst have no fear! We will protect thee, for thou art our own body!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठ मा भैर्गाङ्गेय न भयं तेऽस्ति किंचन।  
@@ -188,6 +213,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rama, the son of Jamadagni, will never be able to vanquish thee in battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +240,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou, O bull of Bharata's race, wilt be the conqueror of Rama in combat! This beloved weapon, O Bharata, called Praswapa, appertaining to the lord of all creatures, and forged by the divine artificer, will come to thy knowledge, for it was known to thee in thy former life!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +281,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither Rama, nor any person on earth is acquainted with it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् स्मरस्व महाबाहो भृशं संयोजयस्व च।  
@@ -265,6 +305,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Recollect it, therefore, O thou of mighty arms, and apply it with strength! O king of kings, O sinless one, it will come to thee of itself!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +331,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With it, O Kaurava, thou wilt be able to check all persons endued with mighty energy! O king, Rama will not be slain outright by it, thou shalt not, therefore, O giver of honours, incur any sin by using it! Afflicted by the force of this thy weapon, the son of Jamadagni, will fall asleep!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एनसा न तु संयोगं प्राप्स्यसे जातु मानद।  
@@ -305,6 +355,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vanquishing him thus, thou wilt again awaken him in battle, O Bhishma, with that dear weapon called Samvodhana!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +381,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do what we have told thee, O Kauravya, in the morning, stationed on thy car. Asleep or dead we reckon it as the same, O king, Rama will not surely die!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कुरुष्व कौरव्य प्रभाते रथमास्थितः।  
@@ -345,6 +405,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Apply, therefore, this Praswapa weapon so happily thought of!--Having said this, O king, those foremost of Brahmanas, eight in number and resembling one another in form, and possessed of effulgent bodies, all vanished from my sight!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

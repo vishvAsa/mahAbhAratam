@@ -41,6 +41,13 @@ title_full = "224 अग्निदेवका अर्जुन और श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Khandava-daha Parva continued)
+
+"Vaisampayana, said, 'Thus addressed by Arjuna, the smoke-bannered Hutasana, desirous of an interview with Varuna, recollected that son of Aditi,--that deity protecting one of the points of the heavens and having his home in the water and ruling that element.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स भगवान् धूमकेतुर्हुताशनः।  
@@ -65,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Varuna, knowing that he was thought of by Pavaka, immediately appeared before that deity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -91,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The smoke-bannered celestial welcoming with reverence the ruler of the waters, that fourth of the Lokapalas, said unto that eternal god of gods, 'Give me without loss of time that bow and quiver, and that ape-bannered car also, which were obtained from king Soma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीद् धूमकेतुः प्रतिगृह्य जलेश्वरम्।  
@@ -105,6 +122,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रतिगृह्य पूजादिना स्वायत्तीकृत्य ॥३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चतुर्थं लोकपालानाम् इत्यत्र चतुर्थं स्वापेक्षया चतुर्थम् ।
 </details>
 </details>
 
@@ -136,6 +158,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Partha will achieve a great task with Gandiva, and Vasudeva also with the discus! Give both, therefore, unto me today.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्यं च सुमहत् पार्थो गाण्डीवेन करिष्यति।  
@@ -161,6 +188,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words, Varuna replied unto Pavaka, saying, 'Well, I am giving them.' He then gave that wonderful jewel of a bow that was endued with great energy. That bow was the enhancer of fame and achievements, and was incapable of being injured by any weapon. It was the chief of all weapons, and the grinder of them all. And it was the smiter of hostile armies and was alone equal to a hundred thousand bows. It was the multiplier of kingdoms, and was variegated with excellent colours. It was well-adorned, and beautiful to behold, and without a mark of weakness or injury anywhere. And it was always worshipped both by the celestials and the Gandharvas.
+
+Varuna also gave two inexhaustible quivers, and he also gave a car furnished with celestial weapons and whose banner bore a large ape. Yoked unto that car were steeds white as silver of the fleecy clouds, and born in the region of the Gandharvas, and decked with golden harness, and resembling in fleetness the wind or the mind. And it was equipped with implement of war, and was incapable of being vanquished by the celestials or the Asuras. Its splendour was great and the sounds of its wheels was tremendous. It delighted the heart of every creature that looked at it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +239,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It had been made by Viswakarman, the architect of the universe and one of the lords of creation, after severe ascetic meditation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथं च दिव्याश्वयुजं कपिप्रवरकेतनम्।  
@@ -230,6 +269,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Its splendour, like that of the sun, was so great that no one could gaze at it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुराभ्रप्रतीकाशैर्मनोवायुसमैर्जवे ।  
@@ -251,6 +295,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was the very car from which the lord Soma had vanquished the Danavas. Resplendent with beauty, it looked like an evening cloud reflecting the effulgence of the setting sun. It was furnished with an excellent flag-staff of golden colour and great beauty. And there sat upon that flag-staff a celestial ape of form fierce like that of a lion or a tiger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +367,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Stationed on high, the ape seemed bent upon burning everything it beheld.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तापनीया सुरुचिरा ध्वजयष्टिरनुत्तमा ।  
@@ -373,6 +427,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And upon the (other) flags were various creatures of large size, whose roars and yells caused the enemy's soldiers to faint.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तं नानापताकाभिः शोभितं रथसत्तमम् ॥ १७ ॥  
@@ -411,6 +470,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna, accoutred in mail and armed with the sword, and his fingers cased in leathern gloves, walking round that excellent car adorned with numerous flags and bowing unto the gods, ascended it like a virtuous man riding in the celestial car that bears him to heaven. And taking up that celestial and first of bows created by Brahman of old and called Gandiva, Arjuna was filled with joy. And bowing unto Hutasana, Partha endued with great energy, took up the bow and strung it forcibly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +516,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those who heard the noise that was made while the mighty Pandava strung that bow, quaked with fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्ध्वा रथं धनुश्चैव तथाक्षय्ये महेषुधी ॥ २२ ॥  
@@ -490,6 +559,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having obtained that car and that bow, and the two inexhaustible quivers, the son of Kunti became glad and thought himself competent to assist at the task. And Pavaka then gave unto Krishna a discus with an iron pole attached to a hole in the centre. And it was a fiery weapon and became his favourite. Having obtained that weapon, Krishna also became equal to the task. Pavaka then, addressing Krishna, said, 'With this, O slayer of Madhu, thou shalt be able without doubt to vanquish in battle even foes that are not human. With this weapon, without doubt, thou shalt be superior in battle to men and gods, and Rakshasas and Pisachas, and Daityas and Nagas. And thou shalt certainly be able with this to smite all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आग्नेयमस्त्रं दयितं स च कल्योऽभवत् तदा।  
@@ -519,6 +593,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Madhava, hurled by thee in battle at thy foes, this weapon will irresistibly slay the enemy and again come back into thy hands.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षिप्तं क्षिप्तं रणे चैतत् त्वया माधव शत्रुषु।  
@@ -544,6 +623,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the lord Varuna, after this, gave unto Krishna a mace, of name Kaumodaki, capable of slaying every Daitya and producing, when hurled, a roar like that of the thunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरुणश्च ददौ तस्मै गदामशनिनिःस्वनाम्।  
@@ -565,6 +649,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna and Achyuta, filled with joy said unto Pavaka, 'O exalted one, furnished with weapons and knowing their use, possessed of cars with flags and flagstaffs, we are now able to fight with even all the celestials and the Asuras (together), let alone the wielder of the thunderbolt desirous of fighting for the sake of the Naga (his friend Takshaka).' Arjuna also said, 'O Pavaka, while Hrishikesa, endued with abundant energy, moves on the field of battle with this discus in hand, there is nothing in the three worlds that he will not be able to consume by hurling this weapon. Having obtained the bow Gandiva and this couple of inexhaustible quivers I also am ready to conquer in battle the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +696,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O lord, blaze thou forth as thou likest, surrounding this large forest on every side. We are quite able to help thee.'
+
+"Vaisampayana continued, 'Thus addressed both by Dasarha and Arjuna, the illustrious god then put forth his most energetic form, and prepared to consume the forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रपाणिर्हृषीकेशो विचरन् युधि वीर्यवान्।  
@@ -648,6 +744,15 @@ _अर्जुन बोले—_ अग्निदेव! सबकी इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surrounding it on all sides with his seven flames, he began to consume the forest of Khandava, exhibiting his all-consuming form like that at the end of the Yuga (cycle). And, O bull of Bharata's race, surrounding that forest and catching it from all sides with a roar like that of the clouds, Agni made every creature within it tremble. And, O Bharata, that burning forest then looked resplendent like the king of mountains, Meru, blazing with the rays of the sun fallen thereupon.'"
+
+(Khandava-daha Parva continued)
+
+"Vaisampayana said, 'Then those foremost of car-warriors (Krishna and Arjuna), riding in their cars and placing themselves on opposite sides of that forest, began a great slaughter, on all sides, of the creatures dwelling in Khandava. At whatever point any of the creatures residing in Khandava could be seen attempting to escape, thither rushed those mighty heroes (to prevent its flight). Indeed those two excellent cars seemed to be but one, and the two warriors also therein but one individual. And while the forest was burning, hundreds and thousands of living creatures, uttering frightful yells, began to run about in all directions. Some had particular limbs burnt, some were scorched with excessive heat, and some came out, and some ran about from fear. And some clasping their children and some their parents and brothers, died calmly without, from excess of affection, being able to abandon these that were dear to them. And many there were who biting their nether lips rose upwards and soon fell whirling into the blazing element below. And some were seen to roll on the ground with wings, eyes, and feet scorched and burnt. These creatures were all seen to perish there almost soon enough. The tanks and ponds within that forest, heated by the fire around, began to boil; the fishes and the tortoises in them were all seen to perish. During that great slaughter of living creatures in that forest, the burning bodies of various animals looked as if fire itself had assumed many forms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतः परिवार्यैवं दावमेतं महाप्रभो।  
@@ -672,6 +777,11 @@ _अर्जुन बोले—_ अग्निदेव! सबकी इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The birds that took wings to escape from that conflagration were pierced by Arjuna with his shafts, and cut into pieces, they fell down into the burning element below. Pierced all over with Arjuna's shafts, the birds dropped down into the burning forest, uttering loud cries. The denizens of the forest, struck with those shafts, began to roar and yell. The clamour they raised was like unto the frightful uproar heard during the churning of the ocean (in days of yore). The mighty flames of the blazing fire reaching the firmament, caused great anxiety to the celestials themselves. Then all the illustrious dwellers in heaven went in a body unto him of a hundred sacrifices and thousand eyes, viz., their chief, that grinder of Asuras. Approaching Indra, the celestial said, 'Why, O lord of immortals, doth Agni burn these creatures below? Hath the time come for the destruction of the world?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -700,6 +810,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words of the gods, and himself beholding what Agni was doing, the slayer of Vritra set out for the protection of the forest of Khandava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतः परिवार्याथ सप्तार्चिर्ज्वलनस्तथा ।  
@@ -725,6 +840,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vasava, the chief of the celestials soon covering the sky with masses of clouds of every kind began to shower upon the burning forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य समाविश्य तद् वनं भरतर्षभ।  
@@ -735,6 +855,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 भरतश्रेष्ठ! उस वनको चारों ओरसे अपनी लपटोंमें लपेटकर और उसके भीतरी भागमें भी व्याप्त होकर अग्निदेव मेघकी गर्जनाके समान गम्भीर घोष करते हुए समस्त प्राणियोंको कँपाने लगे॥३६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दावं वनम् । ऽदवो दावः कान्तारोऽस्त्री महावनम्ऽ इत्यमरः ।
+
+सर्वायुधमहामात्रम् इत्यत्र १ऽमहामात्रः प्रधानः स्यात्ऽ इति वचनात् सर्वायुधप्रधानम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -744,6 +871,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those masses of clouds by hundreds and thousands, commanded by Indra began to pour rain upon Khandava in showers thick as the flag-staffs of battle-cars. But the showers were all dried up in the sky itself by the heat of the fire and could not, therefore, reach the fire at all! Then the slayer of Namuchi, getting angry with Agni, collected huge masses of clouds and caused them to yield a heavy downpour. Then with the flames contending with those heavy showers, and with masses of clouds overhead, that forest, filled with smoke and flashes of lightning, became terrible to behold.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

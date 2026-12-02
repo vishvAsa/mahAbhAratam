@@ -37,6 +37,11 @@ title_full = "097 राजा प्रतीपका गंगाको प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रतीपो राजाऽऽसीत् सर्वभूतहितः सदा।  
@@ -198,6 +203,13 @@ _स्त्री बोली—_ राजन्! मैं अशुभ य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said. 'There was a king of the name of Pratipa, who was kind to all creatures. He spent many years in ascetic penances at the source of the river Ganga. The accomplished and lovely Ganga, one day, assuming the form of a beautiful female, and rising from the waters, made up to the monarch. The celestial maiden, endued with ravishing beauty, approached the royal sage engaged in ascetic austerities, and sat upon his right thigh that was, for manly strength, a veritable Sala tree. When the maiden of handsome face had so sat upon his lap, the monarch said unto her, 'O amiable one, what dost thou desire? What shall I do?' The damsel answered, 'I desire thee, O king, for my husband! O foremost one of the Kurus, be mine! To refuse a woman coming of her own accord is never applauded by the wise.' Pratipa answered, 'O thou of the fairest complexion, moved by lust, I never go in unto others' wives or women that are not of my order. This, indeed, is my virtuous vow.' The maiden rejoined, 'I am not inauspicious or ugly. I am every way worthy of being enjoyed. I am a celestial maiden of rare beauty; I desire thee for my husband. Refuse me not, O king.' To this Pratipa answered, 'I am, 'O damsel, abstaining from that course to which thou wouldst incite me. If I break my vow, sin will overwhelm and kill me. O thou of the fairest complexion, thou hast embraced me, sitting on my right thigh. But, O timid one, know that this is the seat for daughters and daughters-in-law. The left lap is for the wife, but thou hast not accepted that. Therefore, O best of women, I cannot enjoy thee as an object of desire. Be my daughter-in-law. I accept thee for my son!'
+
+"The damsel then said, 'O virtuous one, let it be as thou sayest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया निवृत्तमेतत् तु यन्मां चोदयसि प्रियम्।  
@@ -268,6 +280,11 @@ _प्रतीपने कहा—_ सुन्दरी! तुम जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let me be united with thy son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नुषा मे भव सुश्रोणि पुत्रार्थं त्वां वृणोम्यहम्।  
@@ -292,6 +309,11 @@ _प्रतीपने कहा—_ सुन्दरी! तुम जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From my respect for thee, I shall be a wife of the celebrated Bharata race. Ye (of the Bharata race) are the refuge of all the monarchs on earth! I am incapable of numbering the virtues of this race even within a hundred years. The greatness and goodness of many celebrated monarchs of this race are limitless. O lord of all, let it be understood now that when I become thy daughter-in-law, thy son shall not be able to judge of the propriety of my acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +357,11 @@ _स्त्री बोली—_ धर्मज्ञ नरेश! आप 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Living thus with thy son, I shall do good to him and increase his happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +432,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he shall finally attain to heaven in consequence of the sons I shall bear him, and of his virtues and good conduct.'
+
+"Vaisampayana continued, 'O king, having said so, the celestial damsel disappeared then and there. And the king, too, waited for the birth of his son in order to fulfil his promise.'
+
+"About this time Pratipa, that light of the Kuru race, that bull amongst Kshatriyas, was engaged, along with his wife, in austerities from desire of offspring.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रजन्म प्रतीक्षन् वै स राजा तदधारयत्।  
@@ -463,6 +499,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when they had grown old, a son was born unto them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शान्तस्य जज्ञे संतानस्तस्मादासीत् स शान्तनुः।
@@ -502,6 +543,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This was no other than Mahabhisha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नामकर्म च विप्रास्तु चक्रुः परमसत्कृतम्।  
@@ -523,6 +569,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the child was called Santanu because he was born when his father had controlled his passions by ascetic penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +597,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the best of Kurus, Santanu, knowing that region of indestructible bliss can be acquired by one's deeds alone, became devoted to virtue. When Santanu grew up into a youth, Pratipa addressed him and said, 'Some time ago, O Santanu, a celestial damsel came to me for thy good. If thou meetest that fair-complexioned one in secret and if she solicit thee for children, accept her as thy wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +674,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O sinless one, judge not of the propriety or impropriety of her action and ask not who she is, or whose or whence, but accept her as thy wife at my command!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च कुर्यान्न तत् कर्म सा प्रष्टव्या त्वयानघ।  
@@ -643,6 +704,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, 'Pratipa, having thus commanded his son Santanu and installed him on his throne, retired into the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संदिश्य तनयं प्रतीपः शान्तनुं तदा।  
@@ -662,6 +728,11 @@ _वैशम्पायनजी कहते हैं—_ अपने प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And king Santanu endued with great intelligence and equal unto Indra himself in splendour, became addicted to hunting and passed much of his time in the woods. And the best of monarchs always slew deer and buffaloes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,6 +759,11 @@ _वैशम्पायनजी कहते हैं—_ अपने प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And one day, as he was wandering along the bank of the Ganges, he came upon a region frequented by Siddhas and Charanas. And there he saw a lovely maiden of blazing beauty and like unto another Sri herself; of faultless and pearly teeth and decked with celestial ornaments, and attired in garments of fine texture that resembled in splendour the filaments of the lotus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -728,6 +804,11 @@ _वैशम्पायनजी कहते हैं—_ अपने प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the monarch, on beholding that damsel, became surprised, and his raptures produced instant horripilation. With steadfast gaze he seemed to be drinking her charms, but repeated draughts failed to quench his thirst. The damsel also beholding the monarch of blazing splendour moving about in great agitation, was moved herself and experienced an affection for him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +855,11 @@ _वैशम्पायनजी कहते हैं—_ अपने प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She gazed and gazed and longed to gaze on him evermore.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा च दृष्ट्वैव राजानं विचरन्तं महाद्युतिम्।  
@@ -795,6 +881,11 @@ _वैशम्पायनजी कहते हैं—_ अपने प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The monarch then in soft words addressed her and said, 'O slender-waisted one, be thou a goddess or the daughter of a Danava, be thou of the race of the Gandharvas, or Apsaras, be thou of the Yakshas or the Nagas, or be thou of human origin, O thou of celestial beauty, I solicit thee to be my wife!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

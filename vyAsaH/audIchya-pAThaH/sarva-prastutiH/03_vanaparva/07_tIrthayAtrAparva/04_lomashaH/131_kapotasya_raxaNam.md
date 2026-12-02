@@ -31,6 +31,11 @@ title_full = "131 राजा उशीनरद्वारा बाजको
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The hawk said, 'All the kings of the earth represent thee as a pious ruler. Wherefore, O prince, has thou then stopped to perpetrate a deed not sanctioned by the ordinance? I have been sore afflicted with hunger. Do thou not withhold from me that which hath been appointed by the Deity for my food,--under the impression that thereby thou servest the interests of virtue, whereas in reality, thou wilt forsake it, (by committing thyself to this act). Thereupon, the king said, 'O best of the feathered race, afflicted with fear of thee, and desirous of escaping from thy hands, this bird, all in a hurry, hath come up to me asking for life. When this pigeon hath in such a manner sought my protection, why dost thou not see that the highest merit is even in my not surrendering it unto thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मात्मानं त्वाहुरेकं सर्वे राजन् महीक्षितः।  
@@ -107,6 +112,11 @@ _राजा बोले—_ पक्षिराज! यह कबूतर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it is trembling with fear, and is agitated, and is seeking its life from me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रस्पन्दमानः सम्भ्रान्तः कपोतः श्येन लक्ष्यते।  
@@ -161,6 +171,11 @@ _बाजने कहा—_ महाराज! सब प्राणी आ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is therefore certainly blameworthy to forsake it. He that slayeth a Brahmana, he that slaughtered a cow--the common mother of all the worlds--and he that forsaketh one seeking for protection are equally sinful.' Thereat the hawk replied, 'O lord of earth, it is from food that all beings derive their life, and it is food also that nourisheth and sustaineth them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्यते दुस्त्यजेऽप्यर्थे चिररात्राय जीवितुम्।  
@@ -205,6 +220,11 @@ _बाजने कहा—_ महाराज! सब प्राणी आ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A man can live long even after forsaking what is dearest to him, but he cannot do so, after abstaining from food. Being deprived of food, my life, O ruler of men, will surely leave this body, and will attain to regions unknown to such troubles. But at my death, O pious king, my wife and children will surely perish, and by protecting this single pigeon. O prince, thou dost not protect many lives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मं यो बाधते धर्मो न स धर्मः कुधर्म तत्।  
@@ -230,6 +250,11 @@ _बाजने कहा—_ महाराज! सब प्राणी आ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The virtue that standeth in the way of another virtue, is certainly no virtue at all, but in reality is unrighteousness. But O king, whose prowess consisteth in truth, that virtue is worthy of the name, which is not conflicting. After instituting a comparison between opposing virtues, and weighing their comparative merits, one, O great prince, ought to espouse that which is not opposing. Do thou, therefore, O king, striking a balance between virtues, adopt that which preponderates.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +301,11 @@ _बाजने कहा—_ महाराज! सब प्राणी आ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this the king said, 'O best of birds, as thou speakest words fraught with much good, I suspect thee to be Suparna, the monarch of birds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुकल्याणसंयुक्तं भाषसे विहगोत्तम ।  
@@ -295,6 +325,11 @@ _राजाने कहा—_ पक्षिश्रेष्ठ! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have not the least hesitation to declare that thou art fully conversant with the ways of virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +372,11 @@ _राजाने कहा—_ पक्षिश्रेष्ठ! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As thou speakest wonders about virtue, I think that there is nothing connected with it, that is unknown to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्यश्चाप्यन्यथा कर्तुमाहारोऽप्यधिकस्त्वया ।  
@@ -363,6 +403,11 @@ _राजाने कहा—_ पक्षिश्रेष्ठ! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How canst thou then consider the forsaking of one, seeking for help, as virtuous? Thy efforts in this matter, O ranger of the skies, have been in quest of food. Thou canst, however, appease thy hunger with some other sort of food, even more copious. I am perfectly willing to procure for thee any sort of food that to thee may seem most tasteful, even if it be an ox, or a boar, or a deer, or a buffalo.' Thereupon the hawk said, 'O great king, I am not desirous of eating (the flesh of) a boar or an ox or the various species of beasts. What have I to do with any other sort of food?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वराहं न चोक्षाणं न मृगान् विविधांस्तथा।  
@@ -382,6 +427,11 @@ _बाज बोला—_ महाराज! मैं न सूअर ख�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O bull among the Kshatriyas, leave to me this pigeon, whom Heaven hath today ordained for my food, O ruler of earth, that hawks eat pigeons is the eternal provision.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +489,11 @@ _बाज बोला—_ महाराज! मैं न सूअर ख�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O prince, do not for support embrace a plantain tree, not knowing its want of strength.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राष्ट्रं शिबीनामृद्धं वै ददानि तव खेचर।  
@@ -459,6 +514,13 @@ _राजाने कहा—_ विहंगम! मैं शिबिद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king said, 'Ranger of the skies, I am willing to bestow on thee this rich province of my race, or any other thing that to thee may seem desirable. With the sole exception of this pigeon, which hath approached me craving my protection, I shall be glad to give unto thee anything that thou mayst like. Let me know what I shall have to do for the deliverance of this bird. But this I shall not return to thee on any condition whatever.'"
+
+"The hawk said, 'O great ruler of men, if thou hast conceived an affection for this pigeon, then cut off a portion of thine own flesh, and weigh it in a balance, against this pigeon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +582,13 @@ _बाज बोला—_ महाराज उशीनर! यदि आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when thou hast found it equal (in weight) to the pigeon, then do thou give it unto me, and that will be to my satisfaction.' Then the king replied, This request of thine, O hawk, I consider as a favour unto me, and, therefore, I will give unto thee even my own flesh, after weighing it in a balance.'
+
+"Lomasa said, 'Saying this, O mighty son of Kunti, the highly virtuous king cut off a portion of his own flesh, and placed it in a balance, against the pigeon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुग्रहमिमं मन्ये श्येन यन्माभियाचसे।  
@@ -574,6 +643,11 @@ _लोमशजी कहते हैं—_ कुन्तीनन्दन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But when he found that pigeon exceeded his flesh in weight, he once more cut off another portion of his flesh, and added it to the former. When portion after portion had been repeatedly added to weigh against the pigeon, and no more flesh was left on his body, he mounted the scale himself, utterly devoid of flesh.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्रियमाणः कपोतस्तु मांसेनात्यतिरिच्यते ।  
@@ -600,6 +674,11 @@ _लोमशजी कहते हैं—_ कुन्तीनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The hawk then said, 'I am Indra, O virtuous king, and this pigeon is Agni, the carrier of the sacrificial clarified butter. We had come unto thy sacrificial ground, desirous of testing thy merit. Since thou hast cut off thy own flesh from thy body, thy glory shall be resplendent, and shall surpass that of all others in the world. As long as men, O king, shall speak of thee, so long shall thy glory endure, and thou shalt inhabit the holy regions.' Saying this to the king, Indra ascended to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +744,11 @@ _बाज बोला—_ धर्मज्ञ नरेश! मैं इन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the virtuous king Usinara, after having filled heaven and earth with the merit of his pious deeds, ascended to heaven in a radiant shape. Behold, O king, the residence of that noble-hearted monarch. Here, O king, are seen holy sages and gods, together with virtuous and highsouled Brahmanas."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

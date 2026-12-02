@@ -47,6 +47,11 @@ title = "01 श्री भगवानुवाच"
 
 9.1 The Lord said I will declare to you, who does not cavil, this most mysterious knowledge called Upasana, which is of the nature of Bhakti, together with special knowledge, namely, the distinguishing knowledge of how it differs from other meditations. The import is this: You have heard of My eminence, which is distinct in kind from all other forms of greatness and is unlimited in its modes. You must have been convinced that it can be so only and not otherwise. To you whose mind is thus prepared, I shall declare that knowledge by aciring which, and making which your way of life, you will be emancipated from all evil that hinders you from attaining Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'This, the highest mystery of jñāna coupled with vijñāna, I shall declare to thee,—the artless,—knowing which thou shalt, from all that is impure, be delivered.
+</details>
 </details>
 
 </div>
@@ -219,6 +224,7 @@ bondage.
 संसारबन्धनादशुभात्सर्वदुःखहेतोः।**
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 वृत्तं कीर्तयन् पूर्वाध्यायस्यास्य च सङ्गतिं दर्शयति— अष्टमे इति। नाडी सुषुम्ना। धारणा प्राणानां नियमनम्। अनेनैव सगुणोपासनेनैव। नान्यथा सम्यग्दर्शनेन न। व्याविवृत्सया व्यावर्तयितुमिच्छया। सन्निहिते वस्तुनीदंशब्दप्रयोगादाह— बुद्धौ सन्निधी- कृत्येति। पूर्वेष्वध्यायेषूक्तम् उत्तरत्र वक्ष्यमाणं च तत् सर्वं ब्रह्मज्ञानं बुद्धौ सन्निहितं कृत्वा इदमित्याह। ५विशेषार्थः पूर्वोक्ताद् योगादस्य ज्ञानस्य वैलक्षण्यं द्योतयितुं तुशब्द इत्यर्थः। तमेव विशेषं दर्शयति— इदमेवेत्यादिना। साक्षादिति। योगस्तु क्रमेणेति भावः। किं तत् सम्यग्ज्ञानम्? अत आह— वासुदेवः सर्वमित्यादि। ‘वासुदेवः सर्वमिति स महात्मा सुदुर्लभः’ इति गीतावाक्यं स्मृतिः। ‘आत्मैवेदं सर्वम् , एकमेवाद्वितीयं ब्रह्म, तदिदं सर्वं यदयमात्मा’ इत्यादेरादिपदाद् ग्रहणम्। दर्शितश्रुतिस्मृतिसिद्धं ‘सर्वं ब्रह्म, अहं ब्रह्मास्मी’- त्येवंरूपं ज्ञानं सम्यग्ज्ञानमित्यर्थः। अन्यत् ज्ञानान्तरं तु सम्यग्ज्ञानं न भवति। मोक्षप्राप्तिसाधनं न भवतीति वा। उक्तार्थे श्रुतिं प्रमाणयति— अथ य इति। अथशब्दः अविद्याप्रकरणोपक्रमार्थः। ये अतोऽस्मादुक्तात् ‘सर्वं ब्रह्मे’त्येवम्प्रकाराद् अन्यथा प्रकारान्तरेण ‘जीवोऽहम् , ईश्वरोऽन्यः’ इत्यादिरूपेण विदुः तत्त्वमिति शेषः। अन्यराजानः अन्यः इन्द्ररुद्रादिः, राजा प्रभुः, उपास्य इति यावत् ; येषां तेऽन्यराजानः। भिन्नदेवतोपासका इत्यर्थः। तेऽविद्वांसः क्षय्यलोकाः क्षय्याः क्षयवन्तः स्वर्गादयो लोकाः प्राप्या येषां ते तथोक्ता भवन्ति। ज्ञानाभावाद् यज्ञादिकर्मसु प्रवर्त्य तत्फलं क्षयिष्णु स्वर्गादिलोकं गच्छन्तीत्यर्थः। यज्ज्ञात्वेति वाक्यस्याकाङ्क्षामाह— किं तत्? ज्ञानमिति। विज्ञानसहितमित्यस्याकाङ्क्षामाह— किंविशिष्टमिति। केन विशिष्टं किंविशिष्टम्। मोक्ष्यसे मुक्तो भविष्यसि। किं तदशुभम्? अत आह— संसारबन्धनादिति। \[मुमुक्षोः पुण्यमपि\] पापम् , पापवत् पुण्यस्यापि बन्धकत्वादिति भावः॥१॥
@@ -226,6 +232,27 @@ bondage.
 [^१_४५५]: भाष्ये ‘विशेषार्थः’ इति रा.पाठः इति भाति। 
 
 [[४५५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Blessed Lord said: To thee who dost not cavil, I shall now declare this, the greatest secret, knowledge combined with experience, footnote{Sâkshâtkâra, intuitive or direct perception.} which having known thou shalt be liberated from evil.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इदमिति । ऽपरस्तस्मात्तु भावोऽन्यःऽ इति, ऽपुरुषः स परः पार्थऽ इत्युपान्त्याऽध्याये निरूपितनिर्विशेषब्रह्मणः सन्निहितत्वात्तद्विषयत्वेन भक्तानुग्रहेच्छावेगात् बुद्ध्यारूढत्वेन च इदमितीदमा प्रत्यक्षेण ज्ञानं निर्दिष्टम् । तुशब्दो ब्रह्मज्ञानस्य यमनियमादिक्लेशरहितत्वात्साक्षान्मोक्षैकसाधनत्वाच्च सगुणज्ञानाद्विशिष्टत्वद्योतनार्थः । यतः सगुणं ज्ञानं ज्ञातृज्ञेयादिभेदमेव संपाद्यानर्थायैव भवन्ति नतु पुरुषार्थाय ऽयेऽन्यथातो विदुरन्यराजानस्तेऽक्षय्यलोका भवन्तिऽ इति ब्रह्मणस्तेषां च भेदं पश्यतामविदुषामीश्वराधीनत्वं जन्मादिबन्धं च ब्रवीति श्रुतिः । इदं तु ऽब्रह्म वेद ब्रह्मैव भवतिऽ इति श्रवणाद्ब्रह्मप्राप्तये एव भवत्यतः सगुणज्ञानात् बन्धकाद्ब्रह्मज्ञानस्योत्पत्त्युत्तरक्षण एव मोक्षहेतोरुत्कृष्टत्वं तूच्यत इत्यर्थः । तुशब्देनोक्तमुत्कृष्टत्वमेव विस्पष्टयति-विज्ञानसहितमिति । विज्ञानं नामाऽपरोक्षानुभवः ऽब्रह्मैवेदं सर्वंऽ, ऽअहं ब्रह्मास्मिऽ इत्यादिश्रुत्युक्तरीत्या सर्वस्य स्वस्य च प्रत्यक्षेण ब्रह्ममात्रत्ववेदनं नतु पाताले सूर्यग्रहणमितिवत्तटस्थार्थविबोधनम् । निरुक्तलक्षणविज्ञानसहितं ज्ञानं साक्षान्मोक्षकरणम् । तत एव ब्रह्मज्ञानं विशेषयति--गुह्यतममिति । कायसिद्धयष्टैश्वर्यसिद्ध्यादियोगचर्याणां यानि रहस्यानि मन्त्रयन्त्रौषधानि तेभ्यः सर्वेभ्यो गुह्येभ्य उत्कृष्टं गुह्यतमम् । परमरहस्यमित्यर्थः । तत एव यस्मै कस्मै चायोग्याय दुर्गुणिने न देयं किंतु शुद्धात्मन एवैति सूचयितुमाह-अनसूयव इति । परगुणेषु दोषाविष्करणमसूया । सेयं कामक्रोधलोभमोहेर्ष्यादीनामुपलक्षणं असूयादिदुर्गुणा यस्य न सन्ति सोऽनसूयुस्तस्मै अनसूयवे सद्गुणाय शिष्याय ते तुभ्यमिदं ज्ञानं प्रवक्ष्यामि । सम्यगुपदेक्ष्यामीत्यर्थः । नन्विदं ज्ञानं प्राप्तवतो मम किं स्यादित्यत आह-यदिति । तीव्रमोक्षेच्छावैराग्यशमदमाद्युत्तमसाधनसंपन्नः सन् त्वं मयोच्यमानमुक्तविशेषणविशिष्टं यज्ज्ञानं ब्रह्मात्मकत्वविषयं ज्ञात्वा प्राप्यानेनाधिगतात्मस्वरूपः सन् । अशुभादनाद्यविद्यासंभावितसंसारदुःखप्रवाहान्मोक्ष्यसे मुक्तो भूत्वाऽखण्डानन्दैकरसब्रह्मात्मना सुखं स्थास्यसीत्यर्थः ।  
+उक्तस्यैव ज्ञानस्य जिग्राहयिषया माहात्म्यं प्रतिपादयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इति श्रीमद्भगवद्गीताऽर्थप्रकाशिकायामष्टमो ऽध्यायः ॥
+
+अष्टमाध्यायान्ते ऽइदं विदित्वा योगी परं स्थानमुपैति चाद्यम्ऽ इति यत्स्वरूपमुक्तमिदानीं तत्पारमेश्वरं रूपं तत्प्राप्तिहेतुज्ञानविज्ञानं स्वानन्यभक्तेः प्रभावं च प्रकटयितुं नवमोध्यायं श्रीभगवानुवाच—
+
+इदमिति । पूर्वाध्यायादौ यज्ज्ञानं मयोक्तं तदिदं तु ज्ञानं तुभ्यं वक्ष्यामीति योजना । तुशब्दः पूर्वोक्तज्ञानाद्वैशिष्ट्यद्योतकः । कस्मै वक्ष्यसीति तत्राह—तुभ्यमिति । किंवाणविशिष्टायेति तत्राह--अनसूयव इति । भूयो भूयः स्वमाहात्म्यमेव प्रकटयति भगवान्—परमकारुणिके भगवति वासुदेवे मय्यनसूयवे मद्धरणार्थं केवलकृपयोपदिशति भगवानिति श्रद्धालवे तुभ्यमर्जुनाय प्रत्यगभिन्नब्रह्मज्ञानं वक्ष्यामि । तज्ज्ञानं किंविविशिष्टमिति तत्राह—विज्ञानसहितमिति । यन्मया प्रकटितस्वरूपं ज्ञात्वा अपरोक्षीकृत्य त्वमिदानीमेव स्वाज्ञानविजृम्भितसंसाररूपादशुभान्मोक्ष्यसे तज्ज्ञानं विशेषानुभूत्या ज्ञायत इति विज्ञानं तत्सहितं तद्विशिष्टमित्यर्थः । किं तद्गुह्यं तत्राह-गुह्यतममिति । कर्मकाण्डविषयकज्ञानमुत श्रुत्याचार्यप्रसादलभ्यं ज्ञानं देहातिरिक्तप्रत्यग्ज्ञानं वा गुह्यम्, उपासनाकाण्डविषयकज्ञानं परमात्मपरोक्षज्ञानं वा गुह्यतरम्, स्वानुभूतिपरामृष्टप्रत्यक्परैक्यसम्यग्ज्ञानं गुह्यतमम्, अनेककोटिजन्मशोभनकर्मपरिपाकत्वचरमजन्मलभ्यत्वात् गुह्यतमत्वमुपपद्यत इत्यर्थः ।  
+श्रोतारमर्जुनं वक्ष्यमाणगुह्यतमज्ञानाभिमुखीकरणाय तज्ज्ञानं प्रस्तौति-
 </details>
 </details>
 
@@ -245,6 +272,11 @@ bondage.
 शेषः। पदार्थज्ञानपूर्वकं वाक्यार्थज्ञानमिति सप्तमोक्तपदार्थानष्टमे
 व्याख्याय नवमे तद्वाक्यार्थं स्पष्टीकरोतीत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: This, verily the profoundest secret, Gnana with Vignana, I shall declare to thee, the uncarping; which, having known, thou shalt be freed from evil.
+</details>
 </details>
 
 </div>
@@ -260,6 +292,34 @@ bondage.
 <details><summary>शङ्करनारायणः</summary>
 
 9.1 Idam etc. Not to entertain displeasure is an important reisite for communicating knowledge. The words Jnana and Vijnana \[mean respectively 'knowledge' and 'action'\] as above.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ नवमोऽध्यायः ।
+
+अष्टमाध्यायपरिसमाप्तौ सप्तमप्रश्ननिर्णयेऽन्तकाले  
+शुक्लकृष्णगतिद्वयज्ञानं ब्रह्मप्राप्त्युपायत्वेन उपदिष्टम्,  
+अतस्तावन्मात्र एव ब्रह्मप्राप्त्युपायस्त्वया मा वेदि, इति  
+अर्जुनमष्टमाध्याये प्रतिपादितमेव उपदेशं स्मारयन् संग्रहेण  
+भगवानुवाच -
+
+इदं तु ते गुह्यतमं प्रवक्ष्याम्यनसूयवे ।  
+ज्ञानं विज्ञानसहितं यज्ज्ञात्वा मोक्ष्यसेऽशुभात् ॥ १ ॥
+
+तुशब्दो व्यतिरेके । अष्टमाध्यायोक्तलक्षणोपायव्यतिरेकेण इदं  
+स्वबुद्धिनित्यसंनिहितं ज्ञानं ब्रह्मप्राप्त्युपायभूतं  
+विज्ञानेन स्वसंवित्साक्षात्कारपर्यन्तेन विशिष्टेन ज्ञानेन बोधेन  
+संयुक्तं तुभ्यमहं प्रकर्षेण संक्षेपतः  
+सारप्रतिपादनरूपेण अतिशयेन वक्ष्यामि कथयिष्यामि । कीदृशाय ।  
+अनसूयवे शुद्धातिशुद्धबुद्धित्वात् यतोऽस्मै ज्ञानाय अनसूयसि  
+यथोक्तस्य फलस्य असंभावनावशादज्ञवत् न गर्हणमारभसे ।  
+कीदृशं ज्ञानं वक्ष्यामि । गुह्यतमं गुह्यं गुह्यतरं च  
+पूर्वेषु अध्यायेषु ज्ञानमुक्तम्, इदं तु तदपेक्षया अतिगुह्यं,  
+अनाविर्भूतविवेकजज्ञानानां गुहायां दूरतरेऽध्वनि स्थितं,  
+रहस्यतया वा गुह्यम् । अत एव त्वं यत् विदित्वा  
+जन्मजरामरणचक्रपरिवर्तनलक्षणात् अशुभात् अश्रेयसः मोक्ष्यसे  
+स्वयमेव मोक्षं प्राप्स्यसि ॥ १ ॥
 </details>
 </details>
 
@@ -361,6 +421,16 @@ also known as Paroksha Brahma Jnana.Vijnana Direct intuitive perception of Brahm
 It can be realised only through direct experience or spiritual intuition. Atman or Brahman or the selfluminous; eternal; Supreme Purusha is ever shining in the chambers of the hearts of men. Throughout the ages there have always been a few who have trodden the spiritual path and found out this secret or the spiritual treasure of the precious pearl of the Self. Knowledge of the Self is the only direct means for attaining liberation; Karma Yoga purifies the heart and leads to the dawn of the knowledge of the Self.Lord Krishna says; O Arjuna; I shall teach you this profoundest secret knowledge combined with realisation as you are free from jealousy. From this we can clearly understand that freedom from jealousy is an important alification for an aspirant.
 Knowledge can only dawn in a mind which is free from all forms of jealousy which causes great distraction of the mind and produces intense heartburning. Matsarya (malicious envy); Irshya (jealous of others prosperity or happiness) and Asuya (envious or indignant over the merits of another) are all varieties of jealousy. If you superimpose evil alities on a virtuous man who really does not possess these alities on a virtuous man who really does not possess these alities and speak ill of him; this is jealousy (Asuya). To behold evil or to look at a person with the faultfinding evil eye; and to see evil in him who is free from any kind of fault and who is virtuous is Asyua. Jealousy is only pettymindedness. This is a modification of ignorance. It can be eradicated by eniry of the nature of the Self and cultivating its opposite alities; viz.; nobility; broad and universal tolerance;
 magnanimity and largeheartedness.To thee who does not carp or cavil This implies that Arjuna was endowed with all the virtues of a disciple such as straightforwardness; selfcontrol; restraint of the senses; serenity of mind; discrmination; dispassion; etc. This is the Upalakshana (the truth alluded to where only a part is stated) and Asuya is the Upalakshaka (the hint which alludes to the Upalakshana).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said : To you who are not cavilling, I shall teach this most secret knowledge in particular, coupled with realization, knowing which you will be freed from evil.
+</details>
+
+<details><summary>Telang</summary>
+
+Now I will speak to you, who are not given to carping, of that most mysterious knowledge, accompanied by experience, by knowing which you will be released from evil. It is the chief among the sciences, the chief among the mysteries.
 </details>
 </details>
 

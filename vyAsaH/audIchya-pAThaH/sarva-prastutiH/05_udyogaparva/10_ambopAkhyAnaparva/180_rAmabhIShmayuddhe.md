@@ -29,6 +29,11 @@ title_full = "180 भीष्म और परशुरामका घोर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'After the battle had ceased, my charioteer, well-skilled in such operations, drew out from his own body, from the bodies of my steeds, and from my body as well, the arrows that struck there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनस्तु ततः सूतो हयानां च विशाम्पते।  
@@ -53,6 +58,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Next morning, when the sun rose, the battle commenced again, my horses having (a little while before) been bathed and allowed to roll on the ground and having had their thirst slaked and thereby re-invigorated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +109,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding me coming quickly to the encounter attired in a coat of mail and stationed on my car, the mighty Rama equipped his car with great care. And I myself also, beholding Rama coming towards me from desire of battle, placed aside my bow and quickly descended from my car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं राममायान्तं दृष्ट्वा समरकाङ्क्षिणम्।  
@@ -119,6 +134,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saluting Rama I re-ascended it, O Bharata, and desirous of giving battle, stood fearlessly before that son of Jamadagni.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्य तथैवाहं रथमारुह्य भारत।  
@@ -138,6 +158,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I then overwhelmed him with a thick shower of arrows, and he too covered me with an arrowy shower in return. And filled with wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +189,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Jamadagni's son once more shot at me a number of fierce shafts of great force and blazing mouths looking like veritable snakes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संक्रुद्धो जामदग्न्यस्तु पुनरेव सुतेजितान्।  
@@ -183,6 +213,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And I too, O king, shooting sharp shafts by hundreds and thousands, repeatedly cut: off Rama's arrows in mid-air before they could come at me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +239,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mighty son of Jamadagni began to hurl celestial weapons at me, all of which I repelled, desirous of achieving mightier feats, O thou of strong arms, with-my weapons. And loud was the din that then arose in the welkin all around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +272,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At that time, I hurled at Rama the weapon named Vayavya which Rama neutralised, O Bharata, by the weapon called Guhyaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +307,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then I applied, with proper mantras, the weapon called Agneya but the lord Rama neutralised that weapon of mine by one (of his) called Varuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहमस्त्रमाग्नेयमनुमन्त्र्य प्रयुक्तवान् ।  
@@ -281,6 +331,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was in this way that I neutralised the celestial weapons of Rama, and that chastiser of foes, Rama also, endued with great energy and acquainted with celestial weapons, neutralised the weapons shot by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +357,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O monarch, that best of Brahmanas, the mighty son of Jamadagni, filled with wrath, suddenly wheeling to my right, pierced me in the breast.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मां सव्यतो राजन् रामः कुर्वन् द्विजोत्तमः।  
@@ -321,6 +381,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this, O best of the Bharatas, I swooned on my best of cars. And beholding me, reft of consciousness, my charioteer quickly bore me away from the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +408,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing me afflicted and pierced with Rama's weapons and borne away drooping and in a swoon, all the followers of Rama, including Akritavrana and others and the princess of Kasi, filled with joy, O Bharata, began to shout aloud!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +456,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Regaining consciousness then, I addressed my charioteer, saying,--Go where Rama stayeth!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मामवहत् सूतो हयैः परमशोभितैः।  
@@ -405,6 +480,13 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My pains have left me, and I am ready for battle!--Thus instructed, my charioteer soon took me where Rama was, with the aid of those exceedingly handsome steeds of mine that seemed to dance as they coursed (through the plain) and that were endued with the speed of the wind.
+
+And approaching Rama then, O thou of Kuru's race, and filled with wrath, from desire of vanquishing his angry self, I overwhelmed him with an arrowy shower!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +508,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But Rama, shooting three for every single of mine, cut into fragments every one of my straight-going arrows in mid air before any of them could reach him!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानापतत एवासौ रामो बाणानजिह्मगान्।  
@@ -445,6 +532,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding those well-furnished arrows of mine by hundreds and thousands, each cut off in twain by Rama's arrows, all the followers of Rama were filled with joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +558,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Impelled then by the desire of slaying him, I shot at Rama, the son of Jamadagni, a good-looking arrow of blazing effulgence with Death's self sitting at its head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुनः शरं दीप्तं सुप्रभं कालसम्मितम्।  
@@ -486,6 +583,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Struck very forcibly therewith and succumbing to its impetus, Rama fell into a swoon and dropped down on the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन त्वभिहतो गाढं बाणवेगवशं गतः।  
@@ -505,6 +607,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when Rama thus dropped on the ground, exclamations of Oh and Alas arose on all sides, and the whole universe, O Bharata, was filled with confusion and alarm, such as may be witnessed if the sun himself were ever to fall down from the firmament!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +634,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all those ascetics together with the princess of Kasi, quietly proceeded, O son of Kuru's race, with great anxiety towards Rama. And embracing him, O Kaurava, they began to comfort him softly with the touch of their hands, rendered cold by contact with water, and with assurances of victory.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +682,13 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus comforted, Rama rose up and fixing an arrow to his bow he addressed me in an agitated voice, saying, 'Stay, O Bhishma! Thou art already slain!
+
+And let off by him, that arrow quickly pierced my left side in that fierce encounter. And struck therewith, I began to tremble like a tree shaken by the tempest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मुक्तो न्यपतत् तूर्णं सव्ये पार्श्वे महाहवे।  
@@ -589,6 +708,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slaying my horses then in terrific combat, Rama, fighting with great coolness, covered me with swarms of winged arrows, shot with remarkable lightness of hand. At this, O mighty-armed one, I also began to shoot arrows with great lightness of hand for obstructing Rama's arrowy shower.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -637,6 +761,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those arrows shot by myself and Rama covering the welkin all around, stayed even there (without failing down). And, thereupon, enveloped by clouds of arrows the very sun could not shed its rays through them. And the very wind, obstructed by those clouds, seemed to be unable to pass through them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +819,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, in consequence of the obstructed motion of the wind, the rays of the sun, and the clash of the arrows against one another, a conflagration was caused in the welkin. And then those arrows blazed forth in consequence of the fire generated by themselves, and fell on the earth, consumed into ashes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते शराः स्वसमुत्थेन प्रदीप्ताश्चित्रभानुना ॥ ३४ ॥  
@@ -716,6 +850,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Rama, O Kaurava, filled with rage, covered me with hundreds and thousands and hundreds of thousands and hundreds of millions arrows!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +885,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And I also, O king, with my arrows resembling snakes of virulent poison, cut into fragments all those arrows of Rama and caused them to fall down on the earth like snakes cut into pieces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं तानपि रणे शरैराशीविषोपमैः।  
@@ -765,6 +909,13 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was thus, O best of the Bharatas, that combat took place.
+
+When, however, the shades of evening approached, my preceptor withdrew from the fight.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

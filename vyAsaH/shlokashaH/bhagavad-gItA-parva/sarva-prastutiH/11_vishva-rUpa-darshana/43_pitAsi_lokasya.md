@@ -42,6 +42,11 @@ title = "43 पितासि लोकस्य"
 
 11.43 O Being of matchless greatness! You are the father of this world, of all that moves and does not move. You are the teacher of this world. Therefore You are the one most worthy of reverence in this world of mobile and immobile entities. There is none eal to You. How then could there be in the three worlds another greater than You; No other being is eal to You in point of any attribute like compassion etc. How could there be any one greater; Inasmuch as You are the father of all, the most worthy of reverence, teacher and exalted over all by virtue of attributes like compassion etc.,
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'O matchless Glory! Father art Thou of the world,—mobile and immobile; its Adorable art Thou; and Teacher Venerable; none is there equal to Thee, nor superior, in all the three worlds.'footnote{Cp. Bh: Gī IX-17, and Śvet: Up: 'Na tat-samaśch-ābhyadhikaścha dṛiśyate,'}
+</details>
 </details>
 
 </div>
@@ -135,6 +140,7 @@ of limitless power!' Since this is so,
 संभाव्यत एवेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ४३</summary>
 
 पितेति। ननु त्वादृश एवाहमपीति किं मत्क्षमाप्रार्थनया तवेत्यत आह— पितेति। त्वं चराचरस्यास्य लोकस्य पिताऽसि, पूज्यश्चासि, गरीयान् गुरुश्चासि। हे अप्रतिमप्रभाव! लोकत्रयेऽपि त्वत्समो न ह्यस्ति। अभ्यधिकोऽन्यः कुतः?। अतिशयेन गुरुः गरीयान् गुरूणामपि गुरुरित्यर्थः। गुरुर्गरीयानित्यस्य गुरूणामपि ये गुरवो ब्रह्मादयस्तेषामपि गुरुः परमगुरुः, यस्येतरो गुरुर्नास्ति स इत्यर्थः। चतुर्मुखस्यापि वेदोपदेष्टृत्वादिति भावः। यद्वा अतिशयेन महत्तरः, ‘महतो महीयान्’ इति श्रुतेः। 
@@ -146,6 +152,11 @@ of limitless power!' Since this is so,
 न\[ननु\] चैवमेकेश्वरत्वे कथं चतुर्मुखादीनां बहूनामीश्वरत्वव्यवहार इति चेत्? उच्यते। तत्तच्चतुर्मुखादिशरीरावच्छिन्नसर्वज्ञ- चैतन्यदृष्ट्येति। ये तु चतुर्मुखादिसङ्घातेऽहमभिमानिनस्ते जीवा एव, यस्तेषामान्तरः कूटस्थः स त्वीश्वरः। स चैक एवेति चतुर्मुखादीनां कूटस्थदृष्ट्या ईश्वरत्वं, सङ्घाताभिमानिप्रमातृदृष्ट्या तु जीवत्वमिति भावः। न चैवं सर्वेऽपि चैतन्यदृष्ट्या ईश्वरा एवेति वाच्यम् ; इष्टापत्तेः। चैतन्यमेव हि सर्वत्रापीश्वर इति, साक्षीति, कूटस्थ इति, आत्मेति चोच्यते। अत एव हि सर्वात्मत्वमीश्वरस्य। 
 
 प्रतिमीयत इति। सदृशीक्रियत इत्यर्थः। प्रतिमा उपमेत्यर्थः। उपमानमिति यावत्। एवमप्रतिमप्रभावत्वादेव ईश्वरस्य निरतिशयत्वं, सर्वातिशयत्वं च॥४३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thou art the Father of this world, moving and unmoving. Thou art to be adored by this (world), Thou the Greatest Guru; (for) Thy equal exists not; whence another, superior to Thee, in the three worlds, O Being of unequalled greatness?
 </details>
 </details>
 
@@ -163,6 +174,11 @@ of limitless power!' Since this is so,
 
 ॥11.43॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Father Thou art of the world that moves and stands; Thou art the worshipful and supreme Preceptor of this world, there is none equal to Thee. Whence could there be another that surpasseth Thee? O Thou of matchless glory in all the three worlds.
+</details>
 </details>
 
 </div>
@@ -178,6 +194,14 @@ of limitless power!' Since this is so,
 <details><summary>शङ्करनारायणः</summary>
 
 11.43 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+पितासि लोकस्य चराचरस्य  
+त्वमस्य पूज्यश्च गुरुर्गरीयान् ।  
+न त्वत्समोऽस्त्यभ्यधिकः कुतोऽन्यो  
+लोकत्रयेऽप्यप्रतिमप्रभावः ॥ ४५ ॥
 </details>
 </details>
 
@@ -255,6 +279,16 @@ There is none eal to You. How then could there be in the three worlds another gr
 and; गुरुः the Guru; गरीयान् weightier; न not; त्वत्समः eal to Thee;
 अस्ति is; अभ्यधिकः surpassing; कुतः whence; अन्यः other; लोकत्रये in the three worlds; अपि also; अप्रतिमप्रभाव O Being of unealled power.Commentary There exists none who is eal to Thee There cannot be two or more Isvaras. If there were; the world will not get on as it does now. All the Isvaras may not be of one mind; as they would all be independent of one another. What one wishes to create; another may wish to destroyWhen there does not exist one who is eal to Thee; how could there be one superior to TheeFather Creator. As the Lord is the creator of this world He is fit to be adored. He is the greatest Guru also.
 Therefore there is no one who is eal to the Lord.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+You are the father of this world of moving and unmoving things, adorable and the teacher, greater than any superior, there is none indeed equal to You in all the three worlds, how then could there be one greater than Kou, O You of unrivalled power?
+</details>
+
+<details><summary>Telang</summary>
+
+You are the father of the world-movable and immovable,--you its great and venerable master; there is none equal to you, whence can there be one greater, O you whose power is unparalleled in all the three worlds?
 </details>
 </details>
 

@@ -44,6 +44,11 @@ title = "09 सुहृन्मित्रार्युदासीनम�
 'The good' are those devoted to virtue. 'The sinful' are those given to sin. Because of the self being the only end of Yoga, and because of there being no gain and no opposition from well-wishers, friends, etc.,
 he who could regard them all with an eal eye as selves, excels in respect of fitness for the practice of Yoga.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'He is specially distinguished, who looks with equal eye on friends or comrades, foes or strangers, neutrals, born-enemies or kinsmen, on the virtuous or the vile.'footnote{Bhāgavata, IV-20-13: 'Samas samānottama-madhyamādhamaḥ.'}
+</details>
 </details>
 
 </div>
@@ -129,11 +134,30 @@ regard to all of them. Therefore, to acire this excellent result-
 रागद्वेषशून्यो विशिष्यते सर्वत उत्कृष्टो भवति। विमुच्यते इति वा पाठः।
 </details>
 
+
 <details><summary>मूलम् - ९</summary>
 
 समबुद्धिरिति। समा अविकृता बुद्धिर्यस्य स समबुद्धिः, समः आत्मा तस्मिन् बुद्धिर्यस्य स समबुद्धिरिति वा, समदर्शीत्यर्थः। इदमेवाह—अव्याकृतबुद्धिरिति। अव्याकृतो निर्विकारः आत्मा, \[तस्मिन् बुद्धिर्यस्य स इति,\] अव्याकृता विकृतिरहिता बुद्धिर्यस्य स इति वा। बुद्धिमेवाभिनीय दर्शयति— कः कर्ता किं कर्मेति। आत्मनोऽविकारित्वादनात्मनोऽचेतनत्वान्नास्ति कर्ता। तथा आत्मान्यस्य सर्वस्यापि मृषात्वात् कर्मापि नास्ति। यद्वा ममाकर्तृत्वाद् देहादेरनात्मत्वान्नास्ति कर्मेत्यर्थः। विशिष्यत इति। न ज्ञानयोगिभ्यः, सर्वोत्तमत्वात् तेषाम्। न च कर्मयोगिभ्यः, कर्मयोग्यपेक्षया ध्यानयोगिन उत्कर्षस्य स्वतःसिद्धत्वेन वचनानर्हत्वात्। किन्तु स्वेतरध्यानयोगिभ्य एवेत्यभिप्रेत्याह— योगारूढानामिति। सर्वेषां मध्ये इत्यर्थः। सर्वत्र समबुद्धिमत्त्वात् समबुद्धेश्च ज्ञानयोग- प्रधानांशत्वाच्चेति भावः॥८,९॥
 
 [[३२६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He is esteemed, who is of the same mind to the good-hearted, friends, foes, the indifferent, the neutral, the hateful, relatives, the righteous, and the unrighteous.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सुहृदिति । सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु प्रत्युपकारमनपेक्ष्यैवोपकर्ता सुहृत् । ऽददाति प्रतिगृह्णातिऽ इत्याद्युक्तलक्षणलक्षितं मित्रम् । परोक्षाऽपरोक्षयोरपकर्ताऽरिः शत्रुः । अप्रियवादित्वात् द्वेष्टुं योग्यो द्वेष्यः । वादिप्रतिवादिनोः समो मध्यस्थः । सर्वत्रोपेक्षावानुदासीनः । बन्धवो बान्धवास्तेषु प्राणान्तयेपि ये स्वधर्मं न त्यजन्ति शास्त्रानुवर्तिनस्ते साधवस्तेष्वपि निषिद्धकारिणो दुराचाररताः पापास्तेषु च संन्यासात्पूर्वमुक्तगुणविशिष्टेष्वपि सुहृदादिपापिष्ठान्तेषु जनेषु योगारूढस्य ब्रह्मविदो यतेस्तत्तन्नामरूपजातिगुणक्रियाग्रहणेन विनैव समबुद्धिः सर्वत्र ब्रह्मबुद्धिर्विशिष्यते । क्वचिदापाततो मृदि घटबुद्धिवत्पदार्थबुद्धौ जातायामप्युत्तरक्षणे तां बाधित्वा घटे मृद्बुद्धिवत्सर्वत्र ब्रह्मबुद्धिरेव विशेषायते । ब्रह्मप्रत्यय एवाबाध्यमानः स्थिरीभवतीत्यर्थः । समबुद्धिविमुच्यत इति पाठे तु समबुद्धिरिति प्रथमान्तं पदं विशेषणम् । समा समाकारतामापन्ना सदा सर्वत्र ब्रह्ममात्रग्राहिणी बुद्धिर्यस्य स समबुद्धिर्विमुच्यते । सुहृदादिषु सर्वत्र सदा ब्रह्मैव यः पश्यति स मुक्तो भवतीत्यर्थः ।  
+यतो योगारूढस्यैवाप्रतिबद्धज्ञानं सर्वत्र ब्रह्मदर्शनं मुक्तिश्च नान्यस्यातो मुमुक्षुणा श्रवणमननाभ्यां विज्ञातात्मतत्त्वेन यतिनैतावन्मात्रेणैव कृतार्थोऽस्मीत्युऽस्मितां त्यक्त्वा ज्ञानस्याप्रतिबद्धत्वाय समाधिरवश्यं कर्तव्य इति तत्कर्तुः समाव्यङ्गानि सूचयन्समाधिं विदधाति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सुहृदिति । पूर्वार्धमेकं पदम् । प्रत्युपकारनैरपेक्ष्येणोपकर्ता सुहृत् । स्नेहपाशत उपकर्ता मित्रम् । सदा रन्ध्रान्वेषणपूर्वकमपकार्यरिरः । स्वकार्याभा  
+वतः सर्वत्रोपेक्षावानुदासीनः । परस्परक्रौर्येण मिथो विवदमानयोः अपक्षपाती मध्यस्थः । स्वापकारित्वेन निग्रहीतव्यो द्वेष्यः । स्वापत्काले यथाबलं स्वापन्मोचको बन्धुः । तेषु सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु शास्त्रार्थानुकारिषु साधुष्वपि शास्त्रार्थप्रतिषिद्धकारिषु पापेषु च स्वात्तौपाधिकगुणवैचित्र्यादुच्चनीचभावं गतेष्वपि तदधिष्ठानचैतन्यस्य निरूपाधिकत्वेन निर्गुणत्वादिति भावनया समरागद्वेषमूलविषमभावविरला बुद्धिः यस्य सो ऽयं समबुद्धिः योगी योगारूढः साधकेभ्यो विशिष्यते । तत्साधनेभ्यो ऽन्तरङ्गसाधनानुष्ठातृत्वादित्यर्थः ।  
+एवंभूतसमत्वबुद्ध्युपैययोगलक्षणमाह—योगीति त्रयोविंशत्या श्लोकैः ।
 </details>
 </details>
 
@@ -217,6 +241,11 @@ regard to all of them. Therefore, to acire this excellent result-
 प्रतीयते अत आह **प्रत्युपकारे**ति। निरपेक्षयाऽनपेक्षया अवासितमप्रियं तत
 उपक्रियमाणात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He excels whose judgment is even-handed with regard to the good-hearted, the friend, the foe, the indifferent, the middling, the hated and the related; even to the righteous and the wicked.
+</details>
 </details>
 
 </div>
@@ -232,6 +261,34 @@ regard to all of them. Therefore, to acire this excellent result-
 <details><summary>शङ्करनारायणः</summary>
 
 6.9 Suhrt etc. Friend is one whose heart remains good and auspicious without cause (on its own accord). Companionship is \[that which is felt\] mutually. Enmity is \[also that which is felt\] between one another. The indifferent one : the one, who is free from both these. One who remains in the middle : he who is partly a friend and partly an enemy. Foe : he who deserves to be hated, \[but\] cannot be hated. Relative : the one \[connected\] by marital bondage. Whosoever is with his mind eal to all these as well as to the righteous and the sinful; he excells \[all\] i.e., stage after stage he goes out of the cycle of birth-and-death. By the worshipful-footed persons of this sort -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु ।  
+साधुष्वपि च पापेषु समबुद्धिर्विशिष्यते ॥ ९ ॥
+
+यस्य सुहृदरिप्रभृतिषु प्रीतिद्वेषहेतुषु नानाविधेषु  
+अन्योन्यभिन्नरूपेषु जन्तुषु समा  
+ब्रह्मलक्षणनिर्विशेषैकतत्त्वदर्शित्वादेकरूपा बुद्धिः, स विशिष्यते  
+नैष्कर्म्ययोगिनः सकाशात् प्रकर्षं लभते । स हि यत् वस्तु  
+समाधिप्रतिपक्षत्वात् परिहरति, यच्च तदानुगुण्यात् स्वीकुरुते,  
+ताभ्यां द्वेषप्रियाभ्यां द्वेषरागदोषै प्रकाश्येते । यस्तु  
+सर्वसाम्यं प्राप्तः, स क्रियासु वर्तमानोऽपि समबुद्धित्वात्  
+ब्रह्मभूत एवेति विशिष्यत इति उक्तम् । सुहृदादीनां भेदो व्याख्यायते-  
+सुहृत् यः स्वभावतः शोभनहृदयः, मित्रं  
+मैत्रीकरणनिर्वृत्तसौहृदम्, अरिः शत्रुः कारणवशात् द्वेष्टा,  
+द्वेष्यस्तु विनापि कारणमप्रियः, उदासीनः न मित्रं न शत्रुः,  
+मध्यस्थो यः केनापि प्रकारेण मित्रत्वममित्रत्वं च आश्रयितुमर्हति,  
+बन्धवो ज्ञातयः, साधवः शास्त्रोदितसदाचारनियताः,  
+पापास्तद्विपरीता दुष्टाचारसंकल्पाः । तेषु सर्वेषु  
+समबुद्धित्वमस्य कर्मयोगिन एव बोद्धव्यम् - यत् शत्रुभावं  
+प्रतिपन्नेषु शास्त्रचोदितत्वात् न्याय्यवधादिकर्मप्रवृत्तावपि  
+निर्विकारैकात्मनिष्ठत्वम्, नतु शत्रौ शास्त्राविहितत्वादन्याय्या  
+मित्रप्रवृत्तिः । यद्येवमभविष्यत्, तत् तत्र आत्मज्ञानमर्जुनस्य  
+उपदिश्य तस्माद्युध्यस्व इति उपसंहारे न अभ्यधास्यत । तस्मात्  
+कर्मयोगिनस्तत्र तद्वर्णाश्रमक्रमागतां तां तां शास्त्रचोदितां  
+क्रियामनतिक्रमत एव सर्वभावसाम्यभावना अत्र विवक्षिता ॥ ९ ॥
 </details>
 </details>
 
@@ -315,6 +372,16 @@ the indifferent, the neutral, the hateful, the relatives, the righteous and the 
 <details><summary>शिवानन्दः - टीका</summary>
 
 6.9 सुह्यन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु in the goodhearted; in friends; in enemies; in the indifferent; in neutrals; in haters and in relatives; साधुषु in the righteous; अपि also; च and; पापेषु in the unrighteous;,समबुद्धिः one who has eal mind; विशिष्यते excels.Commentary He excels He is the best among the Yogarudhas.Samabudhhi is eanimity or evenness of mind. A Yogi of Samabuddhi has eal vision. He is ite impartial. He is the same to all. He makes no difference with reference to caste; creed or colour. He loves all as his own self; as rooted in the Self.A goodhearted man does good to others without expecting any servie from them in return.Udasina is one who is ite indifferent.A neutral is one who does not join any of the two contending parties. He stands as a silent spectator or witness.The righteous are those who do righteous actions and follow the injunctions of the scriptures.The unrighteous are those who do wrong and forbidden actions; who inure others and who do not follow the scriptures.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He excels, who looks equally on a well-wisher, a friend, an enemy, a neutral, an arbiter, a hateful person, a relative and also on the good and the sinful.
+</details>
+
+<details><summary>Telang</summary>
+
+And he is esteemed highest, who thinks alike about well-wishers, friends, and enemies, and those who are indifferent, and those who take part with both sides, and those who are objects of hatred, and relatives, as well as about the good and the sinful.
 </details>
 </details>
 

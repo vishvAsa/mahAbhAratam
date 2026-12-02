@@ -159,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said,--"Beholding Dhananjaya then to take up once again (his) arrows and Gandiva, the mighty car-warriors (of the Pandava party) uttered a tremendous shout.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो धनंजयं दृष्ट्‌वा बाणगाण्डीवधारिणम्।  
@@ -213,6 +218,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those heroes, viz., the Pandavas and the Somakas, and those who followed them, filled with joy, blew their sea-born conches. And drums, and Pesis, and Karkachas, and cow-horns were beaten and blown together, and the uproar made was very loud. And then, O ruler of men, there came the gods, with Gandharvas and the Pitris, and the hosts of Siddhas and Charanas, from desire of witnessing (the sight). And Rishis highly blessed came there in a body with him (Indra) of a hundred sacrifices at their head, for beholding that great slaughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा देवाः सगन्धर्वाः पितरश्च जनाधिप।  
@@ -238,6 +248,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O king, beholding the two armies, that looked like two oceans, ready for the encounter and continuously moving, the heroic king Yudhishthira, the Just, putting off his coat of mail and casting aside his excellent weapon and quickly descending from his car, with joined hands, proceeded on foot, eyeing the grandsire, with restrained speech, facing the east, towards the direction where the hostile host was (standing).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +287,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing him proceed (thus), Dhananjaya, the son of Kunti, speedily alighting from his car, followed him, accompanied by his (other) brothers. And the Lord Vasudeva also followed him behind. And the principal kings too (of his army), filled with anxiety, followed in the same path. [^g6_6_43_1_n1]
+
+[^g6_6_43_1_n1]: Varayudham is according to Nilakantha, the excellent bow. Yena in verse 8 is equivalent to Yatra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रयान्तमभिप्रेक्ष्य कुन्तीपुत्रो धनंजयः।  
@@ -299,6 +321,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'What is this act of thine, O king, that abandoning thy brothers, thou proceedest on foot, face eastwards, to the hostile host?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं ते व्यवसितं राजन् यदस्मानपहाय वै।  
@@ -323,6 +350,11 @@ _अर्जुनने पूछा—_ राजन्! आपने क्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhimasena said, 'Where wilt thou go, O king of kings, having cast off thy coat of mail and weapons, towards the warriors of the foe cased in mail, and leaving thy brothers, O ruler of earth?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +381,11 @@ _भीमसेनने पूछा—_ महाराज! पृथ्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Nakula said, 'Thou art my eldest brother, O Bharata, (beholding) thee proceeding in this way, fear troubleth my bosom. Tell (us), whither wilt thou go?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गते त्वयि ज्येष्ठे मम भ्रातरि भारत।  
@@ -373,6 +410,11 @@ _नकुलने पूछा—_ भारत! आप मेरे बड़
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sahadeva said, 'When these hostile divisions, terrible and numerous, are here with whom we are to fight, whither dost thou go, O king, in the direction of our foes?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +441,11 @@ _सहदेवने पूछा—_ नरेश्वर! इस रणक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya continued, "Though thus addressed by his brothers, O son of Kuru's race, Yudhishthira of restrained speech said nothing but continued to proceed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाभाष्यमाणोऽपि भ्रातृभिः कुरुनन्दनः ।  
@@ -419,6 +466,11 @@ _संजय कहते हैं—_ राजन्! भाइयोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto them (then), the high-souled Vasudeva of great wisdom smilingly said,--His object is known to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानुवाच महाप्राज्ञो वासुदेवो महामनाः।  
@@ -438,6 +490,11 @@ _संजय कहते हैं—_ राजन्! भाइयोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having paid his respects to all his superiors (such as) Bhishma, Drona, and Kripa, and Salya also, he will fight the foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +546,11 @@ _संजय कहते हैं—_ राजन्! भाइयोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is heard in histories of olden times that he who, having paid his respects according to the ordinance unto his preceptors, revered in years and his kinsmen, fighteth with those that are his superiors, is sure to obtain victory in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुमान्य यथाशास्त्रं यस्तु युध्येन्महत्तरैः।  
@@ -509,6 +571,11 @@ _संजय कहते हैं—_ राजन्! भाइयोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even that is my opinion.--When Krishna was saying this, among the ranks of Dhritarashtra's son, a loud uproar of Alas, and Oh arose, but the other (army) remained perfectly still. Beholding Yudhishthira, the heroic warriors of Dhritarashtra's Son conversed with one another saying,--'This one is an infamous wretch of his race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +604,11 @@ _संजय कहते हैं—_ राजन्! भाइयोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is plain that this king is coming in terror towards Bhishma's side.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा युधिष्ठिरं दूराद् धार्तराष्ट्रस्य सैनिकाः।  
@@ -561,6 +633,11 @@ _संजय कहते हैं—_ राजन्! भाइयोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira, with his brothers, hath become a seeker after (Bhishma's) shelter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +664,11 @@ _संजय कहते हैं—_ राजन्! भाइयोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Dhananjaya, however, is (his) protector, and Pandu's son Vrikodara, and Nakula, and Sahadeva also, why doth the (eldest) son of Pandu come (hither) in fear?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजये कथं नाथे पाण्डवे च वृकोदरे।  
@@ -606,6 +688,11 @@ _संजय कहते हैं—_ राजन्! भाइयोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though celebrated in the world, this one, however, could never have been born in the Kshatriya order, since he is weak and his bosom is filled with fear (at the prospect) of battle.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +714,11 @@ _संजय कहते हैं—_ राजन्! भाइयोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those warriors all praised the Kauravas. And all of them, becoming rejoiced, with cheerful hearts waved their garments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते सैनिकाः सर्वे प्रशंसन्ति स्म कौरवान्।  
@@ -646,6 +738,11 @@ _संजय कहते हैं—_ राजन्! भाइयोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, all the warriors there (then) censured Yudhishthira with all his brothers and along with Kesava too.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +770,11 @@ _संजय कहते हैं—_ राजन्! भाइयोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the Kaurava army, having said Fie to Yudhishthira, soon again, O monarch, became perfectly still,--What will this king say? What will Bhishma say in reply?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत्‌ कौरवं सैन्यं धिक्‌कृत्वा तु युधिष्ठिरम्।  
@@ -697,6 +799,15 @@ _संजय कहते हैं—_ राजन्! भाइयोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What will Bhima boastful of his powers in battle, (say), and what Krishna and Arjuna? What, indeed, hath (Yudhishthira) to say?--Great was the curiosity then, O king, of both the armies in respect of Yudhishthira. The king (meanwhile), penetrating the hostile array bristling with arrows and darts, proceeded quickly towards Bhishma, surrounded by his brothers. Seizing his feet with his two hands, the royal son of Pandu then said unto Santanu's son Bhishma who was there ready for battle, (these words).
+
+"Yudhishthira said, 'I salute thee, O invincible one. With thee we will do battle. Grant (us) thy permission in that matter. Give (us) also (thy) blessing."
+
+"Bhishma said, 'If, O lord of the earth, thou hadst not, in this battle come to me thus, I would have, O great king, cursed thee, O Bharata, for bringing about thy defeat. I am gratified (with thee), O son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -788,6 +899,11 @@ _संजय कहते हैं—_ राजन्! भाइयोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do battle, and obtain victory, O son of Pandu, What else may be desired by thee, obtain thou in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आमन्त्रये त्वां दुर्धर्ष त्वया योत्स्यामहे सह।  
@@ -838,6 +954,11 @@ _भीष्मजी बोले—_ पृथ्वीपते! भरत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Solicit also the boon, O son of Pritha, which thou desirest to have from us. If it happens so, O great king, then defeat will not be thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतोऽहं पुत्र युध्यस्व जयमाप्नुहि पाण्डव।  
@@ -857,6 +978,11 @@ _भीष्मजी बोले—_ पृथ्वीपते! भरत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A man is the slave of wealth, but wealth is no one's slave.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -909,6 +1035,11 @@ _भीष्मजी बोले—_ पृथ्वीपते! भरत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is very true, O king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतस्त्वां क्लीबवद्‌ वाक्यं ब्रवीमि कुरुनन्दन।  
@@ -938,6 +1069,15 @@ _भीष्मजी बोले—_ पृथ्वीपते! भरत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have been bound by the Kauravas with (their) wealth. It is for this, O son of Kuru's race, that like a eunuch I am uttering these words, viz.,--Bound I am by the Kauravas with wealth. Battle excepted, what dost thou desire? ' [^g6_6_43_8_n1]
+
+[^g6_6_43_8_n1]: What Bhishma says is this: I am bound by the Kauravas and, therefore, I am not a free agent. Obliged I am to battle against you. Yet I am saying, "What do you ask of me?" as if I could really give you what you might ask. My words, therefore, are without meaning, or vain, like those of a eunuch. Klivavat is explained by Nilakantha as Kataravat. Even in that case, the sense would be the same.
+
+"Yudhishthira said, 'O thou of great wisdom, do thou, desirous of my welfare, from day to day, consult my interests. Do battle, however for the sake of the Kauravas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1108,6 +1248,31 @@ _भीष्म बोले—_ बेटा! जो समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this is always my prayer (to thee).'
+
+"Bhishma said, 'O king, O son of Kuru's race, what aid can I render thee in this? I shall, of course, fight for (thy) foes. Tell me what thou hast to say.'
+
+"Yudhishthira said, 'Therefore, O Sire, I ask thee, I bow to thee, O grandsire, how shall we, in battle, vanquish thee that art invincible? Tell me this that is for my benefit, if indeed, thou seest any good in it."
+
+"Bhishma said, 'I do not, O son of Kunti, see the person who, even if he were the chief of the celestials himself, can defeat me in battle when I fight.'
+
+"Yudhishthira said, 'My salutations to thee, O grandsire. Therefore, do I ask thee (this). Tell us how thy own death may be compassed by foes in battle.'
+
+"Bhishma said, 'I do not see the person, O sire, who can vanquish me in battle. The time also of my death is not yet come to me once again."
+
+Sanjaya continued,--"Then, O son of Kuru's race, Yudhishthira, once more saluting him, accepted Bhishma's words with a bend of his head. And that mighty-armed one then proceeded towards the car of the preceptor ( Drona) through the midst of all the soldiers who were eyeing him, accompanied by his brothers. Then saluting Drona and walking round him, the king spoke to that invincible warrior words that were for his own benefit. [^g6_6_43_15_n1]
+
+[^g6_6_43_15_n1]: The Bengal reading is evidently incorrect. The Bombay text reads Raja for Vacoa.
+
+"Yudhishthira said, 'I ask thee, O invincible one, how I may fight without incurring sin, and how, with thy permission, O regenerate one, I may vanquish all my foes? [^g6_6_43_16_n1]
+
+[^g6_6_43_16_n1]: Nilakantha thinks that vigatakalmashas refers to Drona; the meaning he suggests is "Tell me with pure heart etc., etc.," I think Nilakantha is not right.
+
+"Drona said, 'If, having resolved to fight, thou hadst not come to me (thus), I would have cursed thee. O king, for thy complete overthrow. I am, however, gratified, O Yudhishthira, and honoured by thee, O sinless one. I permit thee, fight and obtain victory. I will also fulfil thy wish. Say what thou hast to say. Under these circumstances, battle excepted, what dost thou wish?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो वाक्यं भीष्मस्य कुरुनन्दन।  
@@ -1136,6 +1301,11 @@ _संजय बोले—_ कुरुनन्दन! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A man is the slave of wealth, but wealth is not one's slave. This is quite true, O king!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1167,6 +1337,13 @@ _संजय बोले—_ कुरुनन्दन! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bound I have been with (their) wealth by the Kauravas! It is for this that like a eunuch I shall fight for the sake of the Kauravas. It is for this that like a eunuch I am uttering these words--Battle excepted, what dost thou wish? I shall fight for the sake of the Kauravas, but will pray for thy victory.' [^g6_6_43_17_n1]
+
+[^g6_6_43_17_n1]: The sense of the first line is that because I am bound by the Kauravas with their wealth, therefore, I am obliged to make this reservation in the matter of granting thee thy wishes. That reservation really nullifies my promise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि मां नाभिगच्छेथा युद्धाय कृतनिश्चयः।  
@@ -1186,6 +1363,11 @@ _द्रोणाचार्य बोले—_ महाराज! यद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Pray for my victory, O regenerate one, and counsel what is for my good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1212,6 +1394,11 @@ _द्रोणाचार्य बोले—_ महाराज! यद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fight, however, for the Kauravas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1284,6 +1471,11 @@ _द्रोणाचार्य बोले—_ महाराज! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is the boon solicited by me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयमाशास्व मे ब्रह्मन् मन्त्रयस्व च मद्धितम्।  
@@ -1334,6 +1526,11 @@ _द्रोणाचार्यने कहा—_ राजन्! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Drona said, 'Victory, O king, is certain for thee that hast Hari for thy counsellor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतो धर्मस्ततः कृष्णो यतः कृष्णस्ततो जयः।  
@@ -1365,6 +1562,11 @@ _द्रोणाचार्यने कहा—_ राजन्! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I (also) grant thee that thou wilt vanquish thy foes in battle. Thither where righteousness is, thither is Krishna, and thither where Krishna is, thither is victory. Go, fight, O son of Kunti! Ask me, what shall I say unto thee?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृच्छामि त्वां द्विजश्रेष्ठ शृणु यन्मेऽभिकाङ्‌क्षितम्।  
@@ -1389,6 +1591,13 @@ _युधिष्ठिर बोले—_ द्विजश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'I ask thee, O foremost of regenerate ones, listen to what I have to say. How shall we in battle vanquish thee that art invincible?'
+
+"Drona said, 'As long as I will fight, so long victory can never be thine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1451,6 +1660,11 @@ _युधिष्ठिर बोले—_ महाबाहु आचार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Therefore) O king, seek with thy brothers, for my speedy slaughter.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शत्रुं तात पश्यामि यो मां हन्याद् रथे स्थितम्।  
@@ -1470,6 +1684,11 @@ _द्रोणाचार्य बोले—_ तात! जब मैं 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Alas, for this, O thou of mighty arms, tell (us) the means of thy death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1495,6 +1714,13 @@ _द्रोणाचार्य बोले—_ तात! जब मैं 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O preceptor, prostrating myself I ask thee this. (My) salutations to thee."
+
+"Drona said, 'The foe, O sire, I see not who may slay me while standing in battle I am engaged in fight, with wrath excited, and scattering (my) arrowy showers continually. Except when addrest for death O king, having abandoned my arms and withdrawn (in Yoga meditation) from surrounding sights, none will be able to slay me. This that I tell thee is true. I also tell thee truly that I will cast off my arms in battle, having heard something very disagreeable from some one of credible speech.--'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1525,6 +1751,11 @@ _द्रोणाचार्य बोले—_ तात! जब मैं 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sanjaya continued, "Hearing these words, O king, of the wise son of Bharadwaja, and honouring the preceptor, (Yudhishthira then) proceeded towards the son of Saradwat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1566,6 +1797,15 @@ _संजय कहते हैं—_ महाराज! परम बुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And saluting Kripa and walking round him, O king, Yudhishthira, accomplished in speech, said these words unto that warrior of great valour.
+
+"Yudhishthira said, 'Obtaining thy permission, O preceptor, I will fight without incurring sin, and permitted by thee, O sinless one, I will vanquish all (my) foes."
+
+"Kripa said, 'If having resolved on fight, thou hadst not come to me (thus), I would have cursed thee, O king, for thy complete overthrow. A man is the slave of wealth, but wealth is no one's slave.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुमानये त्वां योत्स्येऽहं गुरो विगतकल्मषः।  
@@ -1590,6 +1830,11 @@ _संजय कहते हैं—_ महाराज! परम बुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is very true, O king, and bound I have been with wealth by the Kauravas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1630,6 +1875,11 @@ _कृपाचार्य बोले—_ महाराज! यदि य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I must, O king, fight for their sake. This is my opinion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1681,6 +1931,13 @@ _युधिष्ठिर बोले—_ आचार्य! इसलि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I therefore, speak like a eunuch in asking thee,--Battle excepted, what dost thou desire?'
+
+"Yudhishthira said, 'Alas, I ask thee, therefore., O preceptor, listen to my words.--Saying this, the king, greatly agitated and deprived of his sense, stood silent."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं गौतमः प्रत्युवाच विज्ञायास्य विवक्षितम्।  
@@ -1700,6 +1957,11 @@ _संजय कहते हैं—_ पृथ्वीपते! कृप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sanjaya continued.--"Understanding, however, what he intended to say, Gautama (Kripa) replied to him, saying,--I am incapable of being slain, O king. Fight, and obtain victory. I am gratified with thy coming.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1727,6 +1989,11 @@ _संजय कहते हैं—_ पृथ्वीपते! कृप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rising every day [from bed] I will pray for thy victory, O monarch. I say this to thee truly.--Hearing, O king, these words of Gautama, and paying him due honours, the king proceeded thither where the ruler of the Madra was.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा महाराज गौतमस्य विशाम्पते।  
@@ -1746,6 +2013,17 @@ _संजय कहते हैं—_ पृथ्वीपते! कृप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saluting Salya and walking round him the king said unto that invincible warrior those words that were for his own benefit.
+
+'Yudhishthira said,--'Obtaining thy permission, O invincible one, I will fight without incurring sin, and permitted by thee, O king, I will vanquish (my) valourous foes.' -- [^g6_6_43_29_n1]
+
+[^g6_6_43_29_n1]: Paran is explained by Nilakantha as "superior" qualifying Ripun.
+
+"Salya said, 'If, having resolved on fight, thou hadst not come to me (thus), I would have, O king, cursed thee for thy overthrow in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1797,6 +2075,11 @@ _संजय कहते हैं—_ पृथ्वीपते! कृप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am gratified (with thee) and honoured (by thee). Let it be as thou wishest. I grant thee permission, fight and obtain victory. Speak, O hero, for what hast thou any need? What shalt I give thee? Under these circumstances, O king, battle excepted, what dost thou desire? A man is the slave of wealth but wealth is no one's slave. This is true, O king. Bound I have been with wealth by the Kauravas, O nephew, it is for this that I am speaking to thee like a eunuch,--I will accomplish the desire thou mayst cherish.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि मां नाभिगच्छेथा युद्धाय कृतनिश्चयः।  
@@ -1843,6 +2126,11 @@ _शल्य बोले—_ महाराज! यदि युद्धक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Battle excepted, what dost thou wish.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूहि चैव परं वीर केनार्थः किं ददामि ते।  
@@ -1882,6 +2170,11 @@ _शल्य बोले—_ महाराज! यदि युद्धक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Think, O king, daily of what is for my great good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1933,6 +2226,11 @@ _युधिष्ठिर बोले—_ महाराज! मैं आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fight, according to thy pleasure, for the sake of the foe. This is the boon that I solicit.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमत्र ब्रूहि साह्यं ते करोमि नृपसत्तम।  
@@ -1959,6 +2257,15 @@ _शल्य बोले—_ नृपश्रेष्ठ! बताओ, इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Salya said, 'Under these circumstances, say, O best of kings what aid shall I render thee? I shall, of course, fight for the sake of (thy) enemy, for I have been made one of their party by the Kauravas with their wealth. [^g6_6_43_32_n1]
+
+[^g6_6_43_32_n1]: Vritosmi is the reading of the Bengal texts, better than Vaddhosmi of the Bombay edition, and bhristomi of the Burdwan text. Salya was not bound to the Kauravas like Bhishma or Drona or Kripa by pensions, but gratified by the reception granted to him by Duryodhana in secret, he, generously agreed to aid the latter even against his own sister's sons and their step-brothers.
+
+"Yudhishthira said, 'Even that is my boon, O Salya, which was solicited by me during the preparations (for the fight). The energy of the Suta's son (Karna) should be weakened by thee in battle.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1992,6 +2299,13 @@ _युधिष्ठिर बोले—_ मामाजी! जब यु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Salya said, 'This thy wish, O Yudhishthira, shall be accomplished, O son of Kunti. Go, fight according to thy pleasure. I shall look after thy victory."
+
+'Sanjaya continued, "Having obtained the permission of his maternal uncle, the ruler of the Madra, the son of Kunti, surrounded by his brothers, came out of that vast army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2038,6 +2352,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vasudeva then went to Radha's son on the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवस्तु राधेयमाहवेऽभिजगाम वै ।  
@@ -2078,6 +2397,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the elder brother of Gada, for the sake of the Pandavas, then said to Karna,--It hath been heard by me, O Karna, that from hatred of Bhishma thou wilt not fight. Come to our side, O son of Radha, and (stay with us) as long as Bhishma is not slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हते तु भीष्मे राधेय पुनरेष्यसि संयुगम्।  
@@ -2102,6 +2426,13 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After Bhishma is slain, O son of Radha, thou mayst then again engage in battle on Duryodhana's side, if thou hast no preference for any of the parties.--'
+
+"Karna said, 'I will not do anything that is disagreeable to Dhritarashtra's son, O Kesava. Devoted to Duryodhana's good, know that I have cast off my life (for him).--Hearing these words (of Karna), Krishna ceased, O Bharata, and reunited himself with the sons of Pandu headed by Yudhishthira.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2168,6 +2499,13 @@ _संजय कहते हैं—_ भारत! कर्णकी यह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then amid all the warriors the eldest son of Pandu, loudly exclaimed,--He who will choose us, him we shall choose for our ally!--Casting his eyes then upon them, Yuyutsu said these words, with a cheerful heart, unto Kunti's son king Yudhishthira the Just,--I will fight under thee in battle, for the sake of you all, with the sons of Dhritarashtra, if, O king, thou wilt accept me, sinless one.'
+
+"Yudhishthira said, 'Come, come, all of us will fight with thy foolish brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तान् समभिप्रेक्ष्य युयुत्सुरिदमब्रवीत्।  
@@ -2223,6 +2561,11 @@ _संजय कहते हैं—_ भारत! कर्णकी यह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Yuyutsu, both Vasudeva and we all say to thee--I accept thee, O thou of mighty arms, fight for my cause.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एह्येहि सर्वे योत्स्यामस्तव भ्रातॄनपण्डितान्।  
@@ -2242,6 +2585,11 @@ _युधिष्ठिर बोले—_ युयुत्सो! आओ, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On thee rests, it seems, the thread of Dhritarashtra's line as also his funeral cake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2267,6 +2615,11 @@ _युधिष्ठिर बोले—_ युयुत्सो! आओ, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O prince, O thou of great splendour, accept us that accept thee. The wrathful Duryodhana of wicked understanding will cease to live.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2298,6 +2651,11 @@ _युधिष्ठिर बोले—_ युयुत्सो! आओ, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sanjaya continued, 'Yuvutsu then, abandoning the Kurus thy sons, went over to the army of the Pandavas, with beat of drums and cymbals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2347,6 +2705,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then king Yudhishthira of mighty arms, filled with joy, again put on his shining coat of mail of golden effulgence. And those bulls among men then mounted their respective cars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा सम्प्रहृष्टः सहानुजः।  
@@ -2373,6 +2736,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they counter-arrayed their troops in battle-array as before. And they caused drums and cymbals in many hundreds to be sounded. And those bulls among men also set up diverse leonine roars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यपद्यन्त ते सर्वे स्वरथान् पुरुषर्षभाः।  
@@ -2392,6 +2760,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding those tigers among men, viz., the sons of Pandu, on their cars, the kings (on their side) with Dhrishtadyumna and others, once more set up shouts of joy. And beholding the nobility of the sons of Pandu who had paid due honour to those that were deserving of honour, all the kings there present applauded them highly. And the monarchs, talked with one another about the friendship, the compassion, and the kindness to kinsmen, displayed at the proper season by those high-souled personages. Excellent,--Excellent,--were the delightful words everywhere bruited about, coupled with eulogistic hymns about those famous men. And in consequence of this the minds and hearts of every one there were attracted towards them. And the Mlechchhas and the Aryas there who witnessed or heard of that behaviour of the sons of Pandu, all wept with choked voices. And those warriors then, endued with great energy, caused large drums and Pushkaras by hundreds upon hundreds to be sounded and also blew their conches all white as the milk of cows.'" [^g6_6_43_38_n1]
+
+[^g6_6_43_38_n1]: For Puskalan the Bombay text reads Pushkaran which means a kind of drum.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

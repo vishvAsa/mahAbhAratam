@@ -40,6 +40,11 @@ title = "10 ब्रह्मण्याधाय कर्माणि"
 
 5.10 Here the term, Brahman denotes Prakrti. Later on Sri Krsna will say: 'The great Brahman is My womb' (14.3). Since Prakrti abides in the form of senses which are particular off-shoots of Prakrti, he who, as said in the passage beginning with 'Even though he is seeing, hearing ৷৷.' (5.8), understands that all actions proceed from Brahman (Prakrti); renounces all attachment while engaging himself in all actions, reflecting, 'I am doing nothing.' Such a person, though existing in contact with Prakrti, is not contaminated by sin which is the result of the wrong identification of the Atman with Prakrti and is the cause of bondage. Just as a lotus leaf is not wetted by water, actions do not affect or defile a person with sin, if he is free from such identification with the body.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Whoso performeth acts, ascribing them to matter (brahma), and abandoning all attachment, is not touched by sin, like unto the lotus-leaf unwetted by water.
+</details>
 </details>
 
 </div>
@@ -126,11 +131,29 @@ certainly accrue from such action will be the purification of the heart.
 बुद्धिशुद्धिफलमेव स्यात्।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 ब्रह्मणीति। यः ब्रह्मणि आधाय सङ्गं त्यक्त्वा कर्माणि करोति, सः अम्भसा पद्मपत्रमिव पापेन न लिप्यते। ‘नैव किञ्चित् करोमीति युक्तो मन्येत तत्त्वविदि’त्यस्य ‘कर्माणि करोती’त्यस्य च एकपुरुषविषयत्वासम्भवादाह— यस्तु पुनरतत्त्वविदिति। आधाय न्यस्य, समर्प्येति यावत्। पापेन न लिप्यत इत्येवोक्तम् , न तु ब्रह्म प्राप्नोतीति। अत आह— केवलमिति। तस्येति। ईश्वरार्पणबुद्ध्या निःसङ्गं कृतस्येत्यर्थः। 
 
 यत्तु रामानुजः— ब्रह्मणि इन्द्रियाकारेणावस्थितायां प्रकृतौ कर्माण्याधायेति, तत्तुच्छम् ; इन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन्नित्यनेन पौनरुक्त्यात्॥१०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who does actions, offering them to Brahman, abandoning attachment, is not tainted by sin, as a lotus leaf by water.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ब्रह्मणीति । यस्तु मुमुक्षुरनात्मज्ञः सङ्गं सङ्गः फलकामस्तं त्यक्त्वा कर्मफले यत्र कुत्रापि काममकृत्वा संप्राप्तदुःखस्यापि निवृत्तिमकामयमानः सन् ब्रह्मणि सगुणे मयि परमेश्वरे सर्वाणि कर्माण्याधाय कर्तृत्वं कारयितृत्वं भोक्तृत्वं भोजयितृत्वं च स्थापयित्वा मदर्पणबुद्ध्या श्रद्धया भक्त्या च नित्यं नैमित्तिकं च कर्म करोति सोपि मद्भक्तः पापेन बन्धकेन यथा पापं जन्मादिबन्धकारणं तथा पुण्यमपि जन्मादिबन्धकारणमेव भवत्यतो वैदिकं कर्म जन्मादिबन्धहेतुत्वात्पापमित्युच्यते । तेन न लिप्यते पद्मपत्रमम्भसा यथा तथा मद्भक्तः कर्मणा न लिप्यत इत्यर्थः ।  
+नन्वकामनया कर्माणि कुर्वतां किं फलमित्याकाङ्क्षायामात्यन्तिकसंसारदुःखविध्वंसकविज्ञानजनयित्री चित्तशुद्धिरेव फलमिति ज्ञापयितुं मुमुक्षवश्चित्तशुद्ध्यर्थमेव कर्म कुर्वन्तीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ब्रह्मणीति । स्वाम्यर्थं भृत्यवत् यः कर्मठः परमेश्वराराधनार्थमेव सर्वं कर्म करोमीति ब्रह्मणि मनः समाधाय मोक्षफले ऽपि सङ्गं त्यक्त्वा सर्वाणि कर्माणि करोति, सो ऽयमम्भसा पद्मपत्रमिव पुण्यपापतन्मिश्रकर्मणा ज्ञानीव न लिप्यते । मत्प्रसादलब्धज्ञानतो निर्लेपो भवतीत्यर्थः ।  
+निष्कामकर्मानुष्ठातुः कर्मबन्धनाभावे शिष्टाचारं प्रमाणयति-
 </details>
 </details>
 
@@ -157,6 +180,11 @@ certainly accrue from such action will be the purification of the heart.
 तदुक्तेरित्यर्थः। सन्न्यासयोगौ मिलितावेव फलसाधनमिति
 नियमोक्तेरुपचारत्वमपि सम्भवति लोकवत्। तन्निवृत्त्यर्थमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who having renounced attachment and placed his actions in Brahman does them—he is not affected (touched) by evil, just as the lotus-leaf by water.
+</details>
 </details>
 
 </div>
@@ -166,12 +194,26 @@ certainly accrue from such action will be the purification of the heart.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥5.7 5.11॥ योगयुक्त इत्यादि आत्मसिद्धये इत्यन्तम्। सर्वभूतानामात्मभूतः आत्मा यस्य स सर्वमपि कुर्वाणो न लिप्यते अकरणप्रतिषेधारूढत्वात्। अत एव दर्शनादीनि कुर्वन्नपि असौ एवं धारयति प्रतिपत्तिदार्ढ्येन निश्चिनुते चक्षुरादीनामिन्द्रियाणां यदि स्वविषयेषु प्रवृत्तिः मम किमायातम् न हि अन्यस्यकृतेनापरस्य +++(S अन्यस्य कृतेनान्यस्य अन्यकृतेन परस्य)+++ लेपः इति। तदेव ब्रह्मणि कर्मणां समर्पणम्। अत्र चिह्नम् अस्य गतसङ्गता। अतो न लिप्यते। योगिनश्च केवलैः सङ्गरहितैः परस्परानपेक्षिभिश्च कायादिभिः कुर्वन्ति कर्माणि सङ्गाभावात्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 5.10 See Comment under 5.11
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः ।  
+लिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥ १० ॥
+
+ब्रह्मणि परमात्मनि सर्वाणि क्रियमाणानि कर्माणि आधाय  
+तच्छक्तित्वेन विनिवेश्य अत एव सङ्गं स्वरूपव्यतिरिक्तत्वेन  
+अवभासमानेषु विषयेषु निमग्नचित्तत्वं लौकिकं त्यक्त्वा यथोक्तया  
+ज्ञानदृशा परमेश्वरभावानुप्रविष्टो यः करोति सर्वाः क्रियाः  
+समाचरति स लौकिकवत् पापेन कर्मफलरूपेण सुखाद्यात्मना न  
+लिप्यते न कलुषीक्रियते अम्भसा सलिलेन निर्व्यवधानतया  
+सुसंश्लिष्टमपि कमलदलमिव ॥ १० ॥
 </details>
 </details>
 
@@ -252,6 +294,16 @@ certainly accrue from such action will be the purification of the heart.
 5.10 ब्रह्मणि in Brahman; आधाय having placed; कर्माणि actions; सङ्गम्
 attachment; त्यक्त्वा having abandoned; करोति acts; यः who; लिप्यते is tainted; न not; सः he; पापेन by sin; पद्मपत्रम् lotusleaf; इव like;
 अम्भसा by water.Commentary Chapter IV verses 18; 20; 21; 22; 23; 37; 41 Chapter V verses 10; 11 and 12 all convey the one idea that the Yogi who does actions without egoism and attachment to results or fruits of the actions; which he regards as offerings unto the Lord; is not tainted by the actions (Karma). He has no attachment even for Moksha. He sees inaction in action. All his actions are burnt in the fire of wisdom. He escapes from the wheel of Samsara. He is freed from the round of births and deaths. He gets purity of heart and through purity of heart attains to the knowledge of the Self. Through the knowledge of the Self he is liberated. This is the gist of the above ten verses. (Cf.III.30)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who performs actions dedicating them to the Lord and giving up attachment, is not touched by sin, as a lotus leaf by water.
+</details>
+
+<details><summary>Telang</summary>
+
+He who, casting off (all) attachment, performs actions dedicating them to Brahman, is not tainted by sin, as the lotus-leaf (is not tainted) by water.
 </details>
 </details>
 

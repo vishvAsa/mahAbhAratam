@@ -43,6 +43,11 @@ title = "61 तानि सर्वाणि"
 
 2.61 With a desire to overcome this mutual dependence between the subduing of the senses and vision of the self, one has to coner the senses which are difficult to subdue on account of their attachment to sense-objects. So, focussing the mind on Me who am the only auspicious object for meditation, let him remain steadfast. When the mind is focussed on Me as its object, then such a mind, purified by the burning away of all impurities and devoid of attachment to the senses, is able to control the senses. Then the mind with the senses under control will be able to experience the self. As said in Visnu Purana, 'As the leaping fire fanned by the wind burns away a forest of dry trees, so Visnu, who is in the hearts of all the Yogins, destroys all the sins.' Sri Krsna teaches the same here: 'He whose senses are under control, his knowledge is firmly set.' Sri Krsna says: 'One who endeavours to subdue the senses, depending on one's own exertions, and does not focus the mind on Me in this way, becomes lost.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Restraining them all, and (mind)-collected, let him remain absorbed in Me. His wisdom (or will) is confirmed indeed whose senses are under control.'
+</details>
 </details>
 
 </div>
@@ -138,6 +143,7 @@ the evils that beset one who is the verge of being overwhelmed:
 प्रश्नस्योत्तरमुक्तं भवति।
 </details>
 
+
 <details><summary>रामरायः - ६१</summary>
 
 तर्हि किं कर्तव्यम्? अत आह— तानीति। यतस्तस्मादिति। यस्मादेवमिन्द्रियाणि विपश्चितोऽपि मनः प्रक्षोभ्य प्रसभं हरन्ति, तस्मादित्यर्थः। सर्वाणीन्द्रियाणीति शेषः। समाहित इति। चित्तसमाधानशालीत्यर्थः। अहंशब्दार्थमाह— वासुदेव इति। किमयं वसुदेवपुत्रः? नेत्याह— सर्वप्रत्यगात्मेति। सर्वेषां भूतानां हृदि प्रत्यग्रूपेण स्थित आत्मा वासुदेव इत्यर्थः। परः प्राप्य इत्यर्थः। प्रत्यगभिन्नब्रह्मात्मानुसन्धानपर इति यावत्। तदेवाह— नान्योऽहं तस्मादिति। ‘अहं वासुदेवाद्भिन्नो न, किन्तु वासुदेव एवाहम्’ इति ज्ञानवानिति शेषः। आसीत वर्तेत, किञ्चिदप्यकुर्वन् तूष्णीं वर्तेतेत्यर्थः। एवमासीनस्य सतो यस्य यतेर्वशे इन्द्रियाणि वर्तन्ते, तस्य प्रज्ञा प्रतिष्ठिता। कुतो वर्तन्ते वशे इन्द्रियाणि? इत्यत आह— अभ्यासबलादिति। इन्द्रियाणां विषयप्रावण्यं वारयित्वा मन आत्मनि समाधाय ‘ब्रह्माहमस्मि’ इति यो नित्यमनुसन्धत्ते, तस्य क्रमेण भवतीन्द्रियजयः। तथा सतीन्द्रियजये स स्थितप्रज्ञ इत्युच्यत इत्यर्थः। अत्राधिकारिविशेषणानि शमदमोपरतिसमाधानान्युक्तानीति बोध्यम्। 
@@ -145,6 +151,24 @@ the evils that beset one who is the verge of being overwhelmed:
 यत्तु - मत्परः चेतसः शुभाश्रयभूते मयि मनोऽवस्थाप्येति रामानुजः; तन्मन्दम् ; स्थितप्रज्ञस्य सांख्यस्य योगिवद् ध्यानधारणासम्भवात् ; न हि सच्चिदानन्दब्रह्मात्मतत्त्ववित् स्थितप्रज्ञः कञ्चिदाकारमात्मनि प्रकल्प्य ध्यायति, कल्पितस्य मिथ्यात्वात् कल्पनस्य क्लेशावहत्वात् , चिरकालावस्थानाभावेन कल्पितस्य क्षणिकत्वात् ततो दुःखहेतुत्वाच्च; नाप्यात्मनोऽन्यं परमात्मानं मनुते, तन्मननस्य भयहेतुत्वात्। ‘द्वितीयाद्वै भयं भवति’ इति श्रुतेः, तत्त्वमस्यादिश्रुतिभिर्ब्रह्मात्मैक् यप्रतिपादनात् , समाहिते मनसि सच्चिदानन्दलक्षणात्मस्वरूपाद्भिन्नस्य परमात्मस्वरूपस्य स्फुरणाभावाच्च, परमात्मनोऽपि सच्चिदानन्दरूपत्वेन आत्मस्वरूपात् पृथक्त्वायोगाच्च॥६१॥
 
 [[१२९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Restraining them all, a man should remain steadfast, intent on Me. His knowledge is steady whose senses are under control.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तानीति । विषयेषु पुनःपुनर्दोषदर्शनेन बन्धकत्वभयेन च रागद्वेषाभ्यां वियोजितानि तानीन्द्रियाणि सर्वाणि संयम्य तेषु प्रवृत्तिं निरुध्य तत्तद्गोलकेषु स्थापयित्वा ब्रह्मविद्यतिर्युक्तो योगेन युक्तः समाहितचित्तः । वृत्तेर्ब्रह्माकारतामापादयेत्यर्थः । मत्परः अहमेव परः परमात्मेति परस्मिन्नेव ब्रह्मण्यहंधीर्यस्य स मत्परः सर्वमिदमहं च ब्रह्मैवेति सर्वं स्वं च ब्रह्मैव पश्यन्नासीत । प्रत्यग्दृष्ट्या सर्वदा तिष्ठेदित्यर्थः । एवं नित्यं निरन्तरं पश्यतो यस्य यतेरिन्द्रियाणि विषयग्रहणानवकाशतया नीरागाणि भूत्वा वशे वश्यानि भवन्ति । तस्य खलु प्रज्ञा प्रतिष्ठिता निश्चला भवति मोक्षश्च सिध्यति नैवेतरस्येत्यर्थः ।  
+नन्विन्द्रियैरन्तःकरणं विषयेषु पातितं चेदनेनास्य विदुषः को वानर्थ इति चेद्विषयाभिध्यानमेव सर्वानर्थबीजम् । तेनानर्थहेतुपरम्पराऽऽपतति, तया परावरैकत्वविज्ञानं विनश्यति, तन्नाशाज्जननमरणतरङ्गमालिनी संसाराब्धौ पतित्वा स्वयं च विद्वान् विनश्यतीति विदुषोऽपि बहिर्मुखत्वस्य जन्मादिदुःखप्रवाहपातानपायित्वमेव फलं नतु मुक्तिः । कारणाभावात् । रागद्वेषाभ्यां विषयेषु प्रविष्टस्य विदुषोऽपि विषयाभिध्यानमेव प्रसज्यते नतु ब्रह्मध्यानमिति सर्वानर्थमूलं विषयाभिध्यानं तत्कार्यं च प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तानीति । यानि प्रमथनशीलानि तानि सर्वाणि चक्षुरादीनीन्द्रियाणि तद्विषयदोषदर्शनतः शनैः शनैः संयम्य स्ववशीकृत्य गृहीतकरणग्रामत्वेन युक्तो योगी प्रत्यगभिन्नवासुदेवो ऽहमेव परः परायणं यस्य सो ऽयं मत्परोमद्भावारूढः सन्नासीत,  
+ऽनैव धर्मी न चाधर्मी न चैव हि शुभाशुभी । यः स्यादेकासने लीनस्तूष्णीं किंचिदचिन्तयन् ॥ ऽ इति स्मृतेः । एवमासीनस्य यस्य योगिनः अभ्यासपाटवेन चक्षुरादीनीन्द्रियाणि वशे वर्तन्ते तस्य प्रज्ञा ब्रह्मणि प्रतिष्ठितेत्यर्थः ।  
+बाहेन्द्रियनिग्रहस्यान्तरिन्द्रियनिग्रहपूर्वकत्वात्तदकुर्वाणाः पराभविष्यन्त इति निगमयति—ध्यायतः इति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -185,6 +209,11 @@ the evils that beset one who is the verge of being overwhelmed:
 महायाससाध्येन्द्रियजयफलं अतएवायासभीरुर्जनो न तत्साधयति न तु
 ज्ञानस्योक्तलक्षणत्वाभावादिति श्लोकत्रयतात्पर्यार्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having restrained them all, he should sit in contemplation that I only am his Supreme Lord; wisdom becomes firmly established of him who has surely the senses under his control.
+</details>
 </details>
 
 </div>
@@ -200,6 +229,38 @@ the evils that beset one who is the verge of being overwhelmed:
 <details><summary>शङ्करनारायणः</summary>
 
 2.61 Tani etc. He, who restrains his sense-organs in this manner by means of his mind, but not by inactivity-he alone is a man-of-stabilized-intellect. He would remain viewing Me alone as his goal i.e., he would concentrate his attention on nothing but Me, the Supreme Lord, the Consciousness-Self.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तानि संयम्य मनसा युक्त आसीत तत्परः ।  
+वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता ॥ ६३ ॥
+
+यत् यस्मात् तस्यापि विषयानाहरणसमाहितस्य  
+परतत्त्वदर्शनयोग्यतामपि प्राप्तस्य विदुषो विपश्चितः  
+ज्ञानविघातजागरूकत्वात् छिद्रान्वेषणपराणि प्रमथनशीलानि  
+इन्द्रियाणि प्रसभं प्रसह्यैव कंचिदवकाशलेशं लब्ध्वा मनः  
+चित्तं हरन्ति लब्धादपि समाधिफलात् व्यपकर्षन्ति  
+विषयाभिमुखतां नयन्ति । श्रूयन्ते हि तथाविधा  
+विषयप्रतिषेधयोगनिष्ठा योगिनश्चिरादपि इन्द्रियैः कामान् प्रति  
+प्रवर्तनेन प्रमथितचित्ताः । यत एवमयं यथोक्तज्ञाननिष्ठेन  
+चेतसा संयम्य आत्मवशानि कृत्वा युक्तो यथोक्तलक्षणे स्वात्मतत्त्वे  
+समाहितः सर्वासु अवस्थासु तदेकनिष्ठः सन् तत्परः  
+शास्त्रानिषिद्धशब्दादिग्रहणप्रवृत्तेन्द्रियनिष्ठ एव आसीत । यस्मात्  
+यथोक्तेन क्रमेण यस्य योगिन इन्द्रियाणि वशे विधेयत्वे वर्तन्ते, तस्य  
+प्रतिष्ठितालब्धनिश्चलस्थितिः प्रज्ञा उच्यते । अत्र अयं
+
+प्. ५५) दृष्टान्तः कश्चित् गारुडिकस्तादृशः संभवति यो  
+मन्त्रप्रभावेण भुजगान् प्रतिषेद्धुमलम् । स यदा  
+तादृङ्मन्त्रोपासनशैथिल्यलक्षणं प्रमादमातिष्ठति, तदा ते  
+च्छिद्रान्वेषिणो भुजगास्तं व्यापादयन्ति एव । कश्चित्तु  
+गारुडशास्त्ररहस्यवेदित्वात् तादृशातिशययुक्तो भवति येन तैरेव  
+भुजगैः सार्धं स्रग्दामभिरिव क्रीडति, तं च ते न कदाचिदपि  
+अभिभवितुं प्रभवन्ति । एवं यो योगी कयाचित् युक्त्या कंचित्कालं  
+विषयान् परिहृत्य समाधिमभ्यस्यति, तस्य मनागपि अवधानविच्छेदात्  
+ते लब्धावकाशा विषयाश्चित्तं प्रमथ्नन्ति एव । यस्तु यथोक्ते  
+पारमार्थिके स्वात्मनि एव सदा सुव्यवस्थिताः, स विषयैः क्रीडन्नपि  
+न कथंचित् बाधितुं शक्यः । यथोक्तं
 </details>
 </details>
 
@@ -275,6 +336,16 @@ his wisdom is steady whose senses are under control.
 2.61 तानि them; सर्वाणि all; संयम्य having restrained; युक्तः joined;
 आसीत should sit; मत्परः intent on Me; वशे under control; हि indeed; यस्य
 whose; इन्द्रियाणि senses; तस्य his; प्रज्ञा wisdom; प्रतिष्ठिता is settled.Commentary He should control the senses and sit focussed on Me as the Supreme; with a calm mind. The wisdom of the Yogi who thus seated has brought all his senses under subjugation is doubtless ite steady. He is established in the Self. Sri Sankaracharya explains Asita Matparah as He should sit contemplating I am no other than He. (Cf.II.64).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Controlling all these (senses), the self-controlled one should sit meditating on Me. Verily, his wisdom is steady, whose senses are under control.
+</details>
+
+<details><summary>Telang</summary>
+
+Restraining them all, a man should remain engaged in devotion, making me his only resort. For his mind is steady whose senses are under his control.
 </details>
 </details>
 

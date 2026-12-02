@@ -29,6 +29,11 @@ title_full = "045 स्कन्दका अभिषेक और उनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Collecting all articles as laid down in the scriptures for the ceremony of investiture, Brihaspati duly poured libations on the blazing fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभिषेकसम्भारान् सर्वान् सम्भृत्य शास्त्रतः।  
@@ -55,6 +60,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Himavat gave a seat which was adorned with many costly gems. Kartikeya was made to sit on that auspicious and best of seats decked with excellent gems. The gods brought thither all kinds of auspicious articles, with due rites and mantras, that were necessary for a ceremony of the kind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The diverse gods--Indra and Vishnu, both of great energy, and Surya and Candramas, and Dhatri, and Vidhatri, and Vayu, and Agni, and Pushan, and Bhaga, and Aryaman, and Ansa, and Vivaswat, and Rudra of great intelligence, and Mitra, and the (eleven) Rudras, the (eight) Vasus, the (twelve) Adityas, the (twin) Ashvinis, the Viswedevas, the Maruts, the Saddhyas, the Pitris, the Gandharvas, the Apsaras, the Yakshas, the Rakshasas, the Pannagas, innumerable celestial Rishis, the Vaikhanasas, the Valakhilyas, those others (among Rishis) that subsist only on air and those that subsist on the rays of the Sun, the descendants of Bhrigu and Angiras, many high-souled Yatis, all the Vidyadharas, all those that were crowned with ascetic success, the Grandsire, Pulastya, Pulaha of great ascetic merits, Angiras, Kasyapa, Atri, Marichi, Bhrigu, Kratu, Hara, Prachetas, Manu, Daksha, the Seasons, the Planets, and all the luminaries;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वेदेवैर्मरुद्भिश्च साध्यैश्च पितृभिः सह ॥ ६ ॥  
@@ -172,6 +187,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O monarch, all the rivers in their embodied forms, the eternal Vedas, the Seas, the diverse tirthas, the Earth, the Sky, the Cardinal and Subsidiary points of the compass, and all the Trees, O king, Aditi the mother of the gods, Hri, Sri, Swaha, Sarasvati, Uma, Sachi, Sinivali, Anumati, Kuhu, the Day of the new moon, the Day of the full Moon, the wives of the denizens of heaven, Himavat, Vindhya, Meru of many summits, Airavat with all his followers, the Divisions of time called Kala, Kashtha, Fortnight, the Seasons, Night, and Day, O king, the prince of steeds, Ucchaisravas, Vasuki the king of the Snakes, Aruna, Garuda, the Trees, the deciduous herbs, and the adorable god Dharma--all came there together. And there came also Kala, Yama, Mrityu, and the followers of Yama. From fear of swelling the list I do not mention the diverse other gods that came there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +250,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them came to that ceremony for investing Kartikeya with the status of generalissimo.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुलत्वाच्च नोक्ता ये विविधा देवतागणाः।  
@@ -249,6 +274,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the denizens of heaven, O king, brought there everything necessary for the ceremony and every auspicious article.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +306,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with joy, the denizens of heaven made that high-souled youth, that terror of the Asuras, the generalissimo of the celestial forces, after pouring upon his head the sacred and excellent water of the Sarasvati from golden jars that contained other sacred articles needed for the purpose.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +340,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Grandsire of the worlds, Brahman, and Kasyapa of great energy, and the others (mentioned and) not mentioned, all poured water upon Skanda even as, O monarch, the gods had poured water on the head of Varuna, the lord of waters, for investing him with dominion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा यथा महाराज वरुणं वै जलेश्वरम्।  
@@ -333,6 +373,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The lord Brahman then, with a gratified heart, gave unto Skanda four companions, possessed of great might, endued with speed like that of the wind, crowned with ascetic success, and gifted with energy which they could increase at will. They were named Nandisena and Lohitaksha and Ghantakarna and Kumudamalin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +409,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The lord Sthanu, O monarch, gave unto Skanda a companion possessed of great impetuosity, capable of producing a hundred illusions, and endued with might and energy that he could enhance at will. And he was the great destroyer of Asuras. In the great battle between the gods and the Asuras, this companion that Sthanu gave, filled with wrath, slew, with his hands alone, fourteen millions of Daityas of fierce deeds. The gods then made over to Skanda the celestial host, invincible, abounding with celestial troops, capable of destroying the enemies of the gods, and of forms like that of Vishnu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +492,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods then, with Vasava at their head, and the Gandharvas, the Yakshas, the Rakshasas, the Munis, and the Pitris, all shouted, 'Victory (to Skanda)!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयशब्दं तथा चक्रुर्देवाः सर्वे सवासवाः।  
@@ -467,6 +522,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Yama gave him two companions, both of whom resembled Death, Unmatha and Pramatha, possessed of great energy and great splendour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +554,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great prowess, Surya, with a gratified heart, gave unto Kartikeya two of his followers named Subhraja and Bhaswara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुभ्राजो भास्वरश्चैव यौ तौ सूर्यानुयायिनौ।  
@@ -514,6 +579,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soma also gave him two companions, Mani and Sumani, both of whom looked like summits of the Kailasa mountain and always used white garlands and white unguents.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैलासशृङ्गसंकाशौ श्वेतमाल्यानुलेपनौ ।  
@@ -533,6 +603,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Agni gave unto him two heroic companions, grinders of hostile armies, who were named Jwalajihbha and Jyoti.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +636,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ansa gave unto Skanda of great intelligence five companions, Parigha, and Vata, and Bhima of terrible strength, and Dahati and Dahana, both of whom were exceedingly fierce and possessed of great energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिघं च वटं चैव भीमं च सुमहाबलम्।  
@@ -588,6 +668,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vasava that slayer of hostile heroes, gave unto Agni's son two companions, Utkrosa and Panchaka, who were armed respectively with thunder-bolt and club.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +703,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These had in battle slain innumerable enemies of Shakra. The illustrious Vishnu gave unto Skanda three companions, Chakra and Vikrama and Sankrama of great might.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रं विक्रमकं चैव संक्रमं च महाबलम्।  
@@ -637,6 +727,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Ashvinis, O bull of Bharata's race, with gratified hearts, gave unto Skanda two companions Vardhana and Nandana, who had mastered all the sciences.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -658,6 +753,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious Dhatri gave unto that high-souled one five companions, Kunda, Kusuma, Kumuda, Damvara and Adamvara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्दं च कुसुमं चैव कुमुदं च महायशाः।  
@@ -677,6 +777,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tvashtri gave unto Skanda two companions named Chakra and Anuchakra, both of whom were endued with great strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -705,6 +810,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The lord Mitra gave unto the high-souled Kumara two illustrious companions named Suvrata and Satyasandha, both of whom were endued with great learning and ascetic merit, possessed of agreeable features, capable of granting boons and celebrated over the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुव्रतं सत्यसंधं च ददौ मित्रो महात्मने।  
@@ -732,6 +842,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vidhatri gave unto Kartikeya two companions of great celebrity, the high-souled Suprabha and Subhakarman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुव्रतं च महात्मानं शुभकर्माणमेव च ॥ ४२ ॥  
@@ -757,6 +872,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Pushan gave him, O Bharata, two companions, Panitraka and Kalika, both endued with great powers of illusion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -784,6 +904,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vayu gave him, O best of the Bharatas, two companions, Vala and Ativala, endued with great might and very large mouths.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलं चातिबलं चैव महावक्त्रौ महाबलौ ॥ ४४ ॥  
@@ -809,6 +934,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Varuna, firmly adhering to truth, gave him Ghasa and Atighasa of great might and possessed of mouths like those of whales.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -836,6 +966,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Himavat gave unto Agni's son two companions, O King, Suvarchas and Ativarchas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्चसं महात्मानं तथैवाप्यतिवर्चसम् ॥ ४६ ॥  
@@ -861,6 +996,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meru, O Bharata, gave him two companions named Kanchana and Meghamalin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -888,6 +1028,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Manu also gave unto Agni's son two others endued with great strength and prowess, Sthira and Atisthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थिरं चातिस्थिरं चैव मेरुरेवापरौ ददौ ॥ ४८ ॥  
@@ -913,6 +1058,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vindhya gave unto Agni's son two companions named Uschrita and Agnisringa both of whom fought with large stones.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -940,6 +1090,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ocean gave him two mighty companions named Sangraha and Vigraha, both armed with maces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संग्रहं विग्रहं चैव समुद्रोऽपि गदाधरौ ॥ ५० ॥  
@@ -966,6 +1121,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Parvati of beautiful features gave unto Agni's son Unmada and Pushpadanta and Sankukarna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उन्मादं शङ्कुकर्णं च पुष्पदन्तं तथैव च ॥ ५१ ॥  
@@ -991,6 +1151,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vasuki, the king of the snakes, O tiger among men, gave unto the son of Agni two snakes named Jaya and Mahajaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1019,6 +1184,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly the Saddhyas, the Rudras, the Vasus, the Pitris, the Seas, the Rivers, and the Mountains, all endued with great might, gave commanders of forces, armed with lances and battle-axes and decked with diverse kinds of ornaments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1114,6 +1284,15 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen now to the names of those other combatants armed with diverse weapons and clad in diverse kinds of robes and ornaments, that Skanda procured.
+
+They were Sankukarna, Nilkumbha, Padmai, Kumud, Ananta, Dwadasabhuja, Krishna, Upakrishnaka, Ghranasravas, Kapiskandha, Kanchanaksha, Jalandhama, Akshasantarjana, Kunadika, Tamobhrakrit, Ekaksha, Dwadasaksha, Ekajata, Sahasravahu, Vikata, Vyaghraksha, Kshitikampana, Punyanaman, Sunaman, Suvaktra, Priyadarsana, Parisruta, Kokonada, Priyamalyanulepana, Ajodara, Gajasiras, Skandhaksha, Satalochana, Jwalajibha, Karala, Sitakesa, Jati, Hari, Krishnakesa, Jatadhara, Chaturdanshtra, Ashtajihva, Meghananda, Prithusravas, Vidyutaksha, Dhanurvaktra, Jathara, Marutasana, Udaraksha, Rathaksha, Vajranabha, Vasurprabha, Samudravega, Sailakampin, Vrisha, Meshapravaha, Nanda, Upadanka, Dhumra, Sweta, Kalinga, Siddhartha, Varada, Priyaka, Nanda, Gonanda, Ananda, Pramoda, Swastika, Dhruvaka, Kshemavaha, Subala, Siddhapatra, Govraja, Kanakapida, Gayana, Hasana, Vana, Khadga, Vaitali, Atitali, Kathaka, Vatika, Hansaja, Pakshadigdhanga, Samudronmadana, Ranotkata, Prashasa, Swetasiddha, Nandaka, Kalakantha, Prabhasa, Kumbhandaka, Kalakaksha, Sita, Bhutalonmathana, Yajnavaha, Pravaha, Devajali, Somapa, Majjala, Kratha Tuhara Chitradeva, Madhura, Suprasada, Kiritin, Vatsala, Madhuvarna, Kalasodara, Dharmada, Manma, Thakara, Suchivaktra, Swetavaktra, Suvaktra, Charuvaktra, Pandura, Dandavahu, Suvahu, Rajas, Kokilaka, Achala, Kanakaksha, Valakarakshaka, Sancharaka, Kokanada, Gridhrapatra, Jamvuka, Lohajvaktra, Javana, Kumbhavaktra, Kumbhaka, Mundagriva, Krishnaujas, Hansavaktra, Candrabha, Panikurchas, Samvuka, Panchavaktra, Sikshaka, Chasavaktra, Jamvuka, Kharvaktra, and Kunchaka.
+
+Besides these, many other high-souled and mighty companions, devoted to ascetic austerities and regardful of Brahmanas, were given unto him by the Grandsire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1222,6 +1401,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some of them were in youth; some were old and some, O Janamejaya, were very young in years. Thousands upon thousands of such came to Kartikeya. They were possessed of diverse kinds of faces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगयुक्ता महात्मानः सततं ब्राह्मणप्रियाः।  
@@ -1244,6 +1428,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen to me, O Janamejaya, as I describe them! Some had faces like those of tortoises, and some like those of cocks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1272,6 +1461,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The faces of some were very long, O Bharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1322,6 +1516,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some, again, had faces like those of dogs, and wolves, and hares, and owls, and asses, and camels, and hogs. Some had human faces and some had faces like those of sheep, and jackals. Some were terrible and had faces like those of makaras and porpoises. Some had faces like those of cats and some like those of biting flies; and the faces of some were very long. Some had faces like those of the mongoose, the owl, and the crow. Some had faces like those of mice and peacocks and fishes and goats and sheep and buffaloes. The faces of some resembled those of bears and tigers and leopards and lions. Some had faces like those of elephants and crocodiles. The faces of some resembled those of Garuda and the rhinoceros and the wolf. Some had faces like those of cows and mules and camels and cats.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमा गजाननाश्चैव तथा नक्रमुखाश्च ये।  
@@ -1342,6 +1541,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of large stomachs and large legs and limbs, some had eyes like stars. The faces of some resembled those of pigeons and bulls.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोखरोष्ट्रमुखाश्चान्ये वृषदंशमुखास्तथा ।  
@@ -1361,6 +1565,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Other had faces like those of kokilas and hawks and tittiras and lizards.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1402,6 +1611,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some were clad in white robes. Some had faces like those of snakes. The faces of some resembled those of porcupines.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीविषाश्चीरधरा गोनासावदनास्तथा ।  
@@ -1421,6 +1635,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, some had frightful and some very agreeable faces; some had snakes for their clothes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1462,6 +1681,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The faces as also the noses of some resembled those of cows. Some had large limbs protruding stomachs but other limbs very lean; some had large limbs but lean stomachs. The necks of some were very short and the ears of some were very large. Some had diverse kinds of snakes for their ornaments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्श्वाननाश्च बहवो नानादेशमुखास्तथा ।  
@@ -1501,6 +1725,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some were clad in skins of large elephants, and some in black deer-skins. The mouths of some were on their shoulders. Some had mouths on their stomachs, some on their backs, some on their cheeks, some on their calves, and some on their flanks, and the mouths of many were placed on other parts of their bodies. The faces of many amongst those leaders of troops were like those of insects and worms. The mouths of many amongst them were like those of diverse beasts of prey.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1542,6 +1771,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some had many arms and some many heads.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उष्णीषिणो मुकुटिनः सुग्रीवाश्च सुवर्चसः।  
@@ -1561,6 +1795,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The arms of some resembled trees, and the heads of some were on their loins. The faces of some were tapering like the bodies of snakes. Many amongst them had their abodes on diverse kinds of plants and herbs. Some were clad in rags, some in diverse kinds of bones, some were diversely clad, and some were adorned in diverse kinds of garlands and diverse kinds of unguents.
+
+Dressed diversely, some had skins for their robes. Some had head-gears; the brows of some were furrowed into lines; the necks of some bore marks like those on conchshells, some were possessed of great effulgence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1602,6 +1843,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some had diadems, some had five tufts of hair on their heads, and the hair of some was very hard. Some had two tufts, some three, and some seven. Some had feathers on their heads, some had crowns, some had heads that were perfectly bald, and some had matted locks. Some were adorned with beautiful garlands, and the faces of some were very hairy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णा निर्मांसवक्त्राश्च दीर्घपृष्ठास्तनूदराः ।  
@@ -1641,6 +1887,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Battle was the one thing in which they took great delight, and all of them were invincible by even the foremost ones amongst the gods. Many amongst them were clad in diverse kinds of celestial robes. All were fond of battle. Some were of dark complexion, and the faces of some had no flesh on them. Some had very long backs, and some had no stomachs. The backs of some were very large while those of some were very short. Some had long stomachs and the limbs of some were long. The arms of some were long while those of some were short. Some were dwarfs of short limbs. Some were hunch-backed. Some had short hips. The cars and heads of some were like those of elephants. Some had noses like those of tortoises, some like those of wolves. Some had long lips, some had long hips, and some were frightful, having their faces downwards. Some had very large teeth, some had very short teeth, and some had only four teeth.
+
+Thousands among them, O king, were exceedingly terrible, looking like infuriated elephants of gigantic size. Some were of symmetrical limbs, possessed of great splendour, and adorned with ornaments. Some had yellow eyes, some had ears like arrows, some had noses like gavials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1688,6 +1941,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुविभक्तशरीराश्च दीप्तिमन्तः स्वलंकृताः ।  
@@ -1707,6 +1965,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some had broad teeth, some had broad lips, and some had green hair. Possessed of diverse kinds of feet and lips and teeth, they had diverse kinds of arms and heads.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1728,6 +1991,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Clad in diverse kinds of skins, they spoke diverse kinds of languages, O Bharata! Skilled in all provincial dialects, those puissant ones conversed with one another. Those mighty companions, filled with joy, gambolled there, cutting capers (around Kartikeya). Some were long-necked, some longnailed, some long-legged. Some amongst them were large-headed and some large-armed. The eyes of some were yellow. The throats of some were blue, and the ears of some were long, O Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाचर्मभिराच्छन्ना नानाभाषाश्च भारत ।  
@@ -1747,6 +2015,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The stomachs of some were like masses of antimony.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1768,6 +2041,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The eyes of some were white, the necks of some were red, and some had eyes of a tawny hue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिङ्गाक्षा नीलकण्ठाश्च लम्बकर्णाश्च भारत।  
@@ -1787,6 +2065,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many were dark in colour and many, O king, were of diverse colours, O Bharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1827,6 +2110,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many had ornaments on their persons that looked like yak-tails.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1874,6 +2162,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some bore white streaks on their bodies, and some bore red streaks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतघ्नीचक्रहस्ताश्च तथा मुसलपाणयः ।  
@@ -1920,6 +2213,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some were of diversified colours and some had golden complexions, and some were endued with splendours like those of the peacock.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाबला महावेगा महापारिषदास्तथा ।  
@@ -1940,6 +2238,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall describe to thee the weapons that were taken by those that came last to Kartikeya. Listen to me. Some had noses on their uplifted arms. Their faces were like those of tigers and asses. Their eyes were on their backs, their throats were blue, and their arms resembled spiked clubs. Some were armed with Sataghnis and discs, and some had heavy and short clubs. Some had swords and mallets and some were armed with bludgeons, O Bharata. Some, possessed of gigantic sizes and great strength, were armed with lances and scimitars. Some were armed with maces and Bhusundis and some had spears on their hands. Possessed of high souls and great strength and endued with great speed and great impetuosity, those mighty companions had diverse kinds of terrible weapons in their arms. Beholding the installation of Kartikeya, those beings of mighty energy, delighting in battle and wearing on their persons rows of tinkling bells, danced around him in joy. These and many other mighty companions, O king, came to the high-souled and illustrious Kartikeya. Some belonged to the celestial regions, some to the aerial, and some to the regions of the Earth. All of them were endued with speed like that of the wind. Commanded by the gods, those brave and mighty ones became the companions of Kartikeya. Thousands upon thousands, millions upon millions, of such beings came there at the installation of the high-souled Kartikeya and stood surrounding him."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

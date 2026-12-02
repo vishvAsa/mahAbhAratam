@@ -29,6 +29,11 @@ title_full = "097 गृहस्थधर्म, पंचयज्ञ-कर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O foremost one of Bharata's race, do thou relate to me all the duties of the household mode and tell me all that a man should do in order to attain to prosperity in this world.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गार्हस्थ्यं धर्ममखिलं प्रब्रूहि भरतर्षभ।  
@@ -54,6 +59,11 @@ _युधिष्ठिरने कहा—_ भरतश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'O Bharata, I shall, in this connection, recite to thee the old story of Vasudeva and the goddess Earth, The puissant Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि पुरावृत्तं जनाधिप।  
@@ -73,6 +83,13 @@ _भीष्मजीने कहा—_ नरेश्वर! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O excellent prince of Bharata's race, after hymning the praises of the goddess Earth, questioned her about this very topic that thou hast enquired about.'
+
+"Vasudeva said, 'Having adopted the state of a householder, what acts should I, or one like me, perform and how are such acts to fructify in good?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +140,11 @@ _भगवान् श्रीकृष्णने पूछा—_ वसु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The goddess Earth said, 'O Madhava, the Rishis, the deities, the Pitris, and men should be worshipped, and sacrifices should be performed, by a householder. Do thou also learn this from me that the deities are always pleased with sacrifices, and men are gratified with hospitality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +277,11 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, the householder should gratify them with such objects as they desire. By such acts, O slayer of Madhu, the Rishis also are gratified. The householder, abstaining from food, should daily attend to his sacred fire and to his sacrificial offerings. The deities, O slayer of Madhu, are gratified with such acts. The householder should daily offer oblations of food and water, or of fruits, roots and water, for the gratification of the Pitris, and the Vaiswadeva offering should be performed with rice boiled, and oblations of clarified butter unto Agni, Soma, and Dhanwantari. He should offer separate and distinct oblations unto Prajapati. He should make sacrificial offerings in due order; to Yama in the Southern region, to Varuna in Western region, to Soma in the Northern region, to Prajapati within the homestead, to Dhanwantari in the North-eastern region, and to Indra in the Eastern region. He should offer food to men at the entrance of his house. These, O Madhava, are known as the Vali offerings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव चानुपूर्व्येण बलिकर्म प्रयोजयेत्।  
@@ -276,6 +303,11 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Vali should be offered to the Maruts and the deities in the interior of one's house.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +334,11 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To the Viswedevas it should be offered in open air, and to the Rakshasas and spirits the offerings should be made at night. After making these offerings, the householder should make offerings unto Brahmanas, and if no Brahmana be present, the first portion of the food should be thrown into the fire. When a man desires to offer Sraddha to his ancestors, he should, when the Sraddha ceremony is concluded, gratify his ancestors and then make the Vali offerings in due order. He should then make offerings unto the Viswedevas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +382,11 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should next invite Brahmanas and then properly regale guests arrived at his house, with food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा श्राद्धं पितृभ्योऽपि दातुमिच्छेत मानवः।  
@@ -367,6 +409,11 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By this act, O prince, are guests gratified. He who does not stay in the house long, or, having come, goes away after a short time, is called a guest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्नेन विशेषेण भोजयेदतिथीनपि ।  
@@ -388,6 +435,11 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To his preceptor, to his father, to his friend and to a guest, a householder should say, 'I have got this in my house to offer thee today!' And he should offer it accordingly every day. The householder should do whatever they would ask him to do. This is the established usage. The householder, O Krishna, should take his food last of all after having offered food to all of them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +472,11 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The householder should worship, with offerings of Madhuparka his king, his priest, his preceptor, and his father-in-law as also Snataka Brahmanas even if they were to stay in his house for a whole year.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहस्थः पुरुषः कृष्ण शिष्टाशी च सदा भवेत्।  
@@ -447,6 +504,11 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the morning as well as in the evening, food should be offered on the ground to dogs, Swapachas, and birds. This is called the Vaiswadeva offering.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वभ्यश्च श्वपचेभ्यश्च वयोभ्यश्चावपेद् भुवि।  
@@ -472,6 +534,13 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The householder, who performs these ceremonies with a mind unclouded by passion, obtains the blessings of the Rishis in this world, and after death attains to the heavenly regions.'" [^g13_13_97_4_n1]
+
+[^g13_13_97_4_n1]: Literally, they who cook for dogs, i.e., keep dogs a, companions; meaning members of the lowest caste.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +574,11 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, "The puissant Vasudeva, having listened to all this from the goddess Earth, acted accordingly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति भूमेर्वचः श्रुत्वा वासुदेवः प्रतापवान्।  
@@ -524,6 +598,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou also act in the same way. By performing these duties of a householder, O king, thou shalt acquire fame in this world and attain to heaven after death!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

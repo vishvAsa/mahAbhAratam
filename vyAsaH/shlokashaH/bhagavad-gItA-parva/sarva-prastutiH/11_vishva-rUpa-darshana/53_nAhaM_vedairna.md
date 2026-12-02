@@ -44,6 +44,11 @@ title = "53 नाहं वेदैर्न"
 'This Self cannot be obtained by instruction, nor by intellect nor by much hearing. Whomsoever He chooses, by him alone is He obtained. To such a one He reveals His own form' (Ka. U., 2.2.23) and (Mun. U.,
 3.2.3).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Not by Vedas, not by austere penances, not by gifts, not by sacrifices, am I to be so easily seen as Thou hast seen.'
+</details>
 </details>
 
 </div>
@@ -104,9 +109,21 @@ Me. 'How again, can You be seen; This is being answered:
 श्लोकः परमदुर्लभत्वख्यापनायाभ्यस्तः।
 </details>
 
+
 <details><summary>रामरायः - ५३</summary>
 
 नेति। त्वं मां यथा दृष्टवानसि तथा द्रष्टुमेवंविधोऽहं देवैर्न \[वेदैर्न\] शक्यः। तथा एवंविधोऽहं वेदैर्द्रष्टुं न शक्य इति वा। तपसा न शक्यः, दानेन न शक्यः, इज्यया च न शक्यः॥ ५३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Not by Vedas, nor by austerity, nor by gifts, nor by sacrifice, can I be seen in this Form as thou hast seen Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नाहमिति । न वेदैः सकलवेदाध्ययनैर्न तपसा कृच्छ्रादिना न दानेन कन्यादिना न चेज्यया श्रौतस्मार्तकर्मभिरप्येवंविधो विश्वरूपोऽहं द्रष्टुं शक्योऽस्मि यथा मां त्वं दृष्टवानसि तथा वेदाध्ययनादिपुण्यकर्माणो मां सविशेषमेवं द्रष्टुं न शक्नुवन्ति कुतो निर्विशेषं साक्षात्कुर्युरित्यर्थः । एतेन ‘न वेदयज्ञाध्ययनैः’ इति प्रतिपादितस्यैवार्थस्य ‘नाहं वेदैः’ इति पुनः प्रतिपादनेन कर्मणां मोक्षं प्रति साक्षात्साधनत्वं कथंचिदपि न सिध्यतीति सम्यक्सूचितं भवति ।  
+ननु वेदादीनामसाधनत्वे तर्हि केन तव साक्षात्कार इत्याकाङ्क्षायामाह-
 </details>
 </details>
 
@@ -124,6 +141,11 @@ Me. 'How again, can You be seen; This is being answered:
 
 ॥11.53॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Neither by the Vedas nor by austerity, nor by gift, nor by sacrificial eminence, I can be seen such as thou hast seen Me to be.
+</details>
 </details>
 
 </div>
@@ -139,6 +161,22 @@ Me. 'How again, can You be seen; This is being answered:
 <details><summary>शङ्करनारायणः</summary>
 
 11.53 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नाहं वैदैर्न तपसा न दानेन न चेज्यया ।  
+शक्य एवंविधो द्रष्टुं दृष्ट्वानसि मां यथा ॥ ५८ ॥
+
+निगदव्याख्यातप्रायमेतत् । यतः  
+सर्गादितत्तत्स्वाधिकारव्यग्रचित्तत्वादपरामृष्टस्वभावा ब्रह्मादयो  
+देवा अप्यस्य रूपस्य सदा साक्षात्कारमभिकाङ्क्षन्ति, नतु लभन्ते  
+ततः सुतरां सर्वेण केनचित् दुष्करदर्शनमेतत् यत् त्वया  
+मत्प्रसादाविर्भूतपरज्ञानचक्षुषा दृष्टम् । अतो यथा मां त्वं  
+तत्त्वतः साक्षात्कृतवान्, तथा दानादिक्रियासक्तैः द्रष्टुम्  
+अशक्योऽहमिति ॥ ५७-५८ ॥
+
+केन तर्हि उपायेन शक्योऽस्मीत्याह -
 </details>
 </details>
 
@@ -217,6 +255,16 @@ possible; एवंविधः like this; द्रष्टुम् to be see
 hast seen; माम् Me; यथा as.Commentary This Cosmic Form which thou hast seen so easily cannot be obtained either by the study of the Vedas and the six modes of philosophy; nor by the practice of manifold austerities
 (penances); nor by charity; nor by sacrifices of various kinds.Arjuna was indeed very fortunate in seeing the Cosmic Form.How can the Lord be seen Listen The heart must be overflowing with true devotion to Him.
 (Cf.XI.48)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Neither by the Vedas, nor by austerities, nor by gifts, nor by sacrifices, am I visible in this form, as you have seen Me.
+</details>
+
+<details><summary>Telang</summary>
+
+I cannot be seen, as you have seen me, by (means of) the Vedas, not by penance, not by gift, nor yet by sacrifice.
 </details>
 </details>
 

@@ -40,6 +40,11 @@ title = "22 ये हि"
 
 5.22 Those pleasures which result from the contact of sense objects with the senses, are the wombs of pain, i.e., have pain as their ultimate fruit 'They have a beginning and an end,' i.e., they are seen to remain only for a brief period and the reaction that follows their cessation is painful. He who knows what they themselves are, i.e., know themselves as Atman, will not find pleasure in them.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘As verily the contact-derived delights are wombs of grief, with beginnings and endings, no sage, Kaunteya !footnote{Cognomen of Arjuna (See note 1, p. 42).} delights in them.’
+</details>
 </details>
 
 </div>
@@ -275,6 +280,7 @@ says:;
 गन्धमात्रमप्यस्तीति बुद्ध्वा ततः सर्वाणीन्द्रियाणि निवर्तयेदित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २२</summary>
 
 ये हीति। हि ये भोगाः संस्पर्शजाः ते दुःखयोनय एव, आद्यन्तवन्तश्च भवन्ति। तस्मात् , हे कौन्तेय! तेषु बुधो न रमते। संस्पर्शः सम्बन्धः। कयोरित्यत आह— विषयेन्द्रियेति। विषयस्य शब्दादेरिन्द्रियस्य श्रोत्रादेश्च संस्पर्शाः सम्बन्धाः, भोगा भुक्तयोऽनुभवा इति यावत्। दुःखानां योनयः कारणानि दुःखयोनयः। अविद्याकृतत्वादिति। भोगानामिति शेषः। अनात्मन्यात्माभि- मानः, अनात्मीये आत्मीयाभिमानश्चात्र अविद्येत्युच्यते। अविद्याकार्यत्वात् [^१_२९७]तत्र तदुपचारः। अहं शब्दं शृणोमि, ममायं शब्दः, ममेदं श्रोत्रमित्यादिभ्रमप्रयुक्तत्वाद् भोगा अविद्याकृता इत्युच्यन्ते। एतद्भोगवशादेवाध्यात्मिकादिदुःखप्राप्तिः पुरुषाणाम् , प्रतिकूलभोगस्य अनुकूलभोगाभावस्य च तापहेतुत्वात्। तन्निमित्तानीति बहुव्रीहिः। भोगनिमित्तानीत्यर्थः। ऐहिकलौकिकभोगस्य दुःखहेतुत्वानुभवेन पारलौकिकभोगस्यापि दुःखहेतुत्वमनुमीयत इत्याह— यथेति। पारलौकिको भोगो दुःखप्रदः, विषयेन्द्रियसंस्पर्शजन्यभोगत्वात् , ऐहिकलौकिकभोगवदित्यनुमानम्। न च कथमनुमानमात्रेण रम्भासम्भोगादिस्वर्गसुखस्य दुःखहेतुत्वमिति वाच्यम् ; ‘क्षीणे पुण्ये मर्त्यलोकं विशन्ती’ति शास्त्रात् , क्षयिष्णुत्वदोषेण सातिशयत्वादिना च स्वर्गभोगोऽपि भयदुःखादिहेतुरेवेति। दुःखयोनय एवेत्यत्र एवकारस्यार्थमाह— एवशब्दादिति। न तु सुखयोनय इत्यर्थः। यद्वा गम्यत एव शब्दादित्येकं वाक्यम् , शब्दाद् आगमात् प्रमाणादित्यर्थः। किमेतज्ज्ञानस्य भोगाः दुःखयोनय एवेत्याकारकस्य फलम्? अत आह— इति बुद्ध्वेति। विषया एव मृगतृष्णिका, तस्याः सकाशात्। यथा मृगतृष्णिकायामुदकं नास्ति, तथा विषयेषु सुखं नास्तीति विषयेषु मृगतृष्णिकात्वरूपणम्। ‘न केवलम् दुःखयोनय एवे’त्यनन्तरं ‘किन्तु’ इति पूरणीयम्। आद्यन्तौ एषां स्त इति आद्यन्तवन्तः। विषयेन्द्रियसंयोगजन्यत्वाद् भोगानां विषयेन्द्रियसंयोग एव आदिः। विषयेन्द्रियवियोगनाश्यत्वाद् भोगानां तद्वियोग एव अन्तः। यथा चक्षुरिन्द्रियस्य कामिनीरूपसम्बन्धे पुरुषस्य भोगः, तत्सम्बन्धनाशे भोगनाश इति। अतः विषयेन्द्रियसंयोगवियोगप्रयुक्तजन्मनाशवत्त्वादित्यर्थः। सिद्धार्थमाह— अनित्या इति। तत्र हेतुमाह— मध्यमेति। विषयेन्द्रियसंयोगात्पूर्वक्षणे विषयेन्द्रियवियोगक्षणे च भोगाः न सन्ति, किन्तु विषयेन्द्रियसंयोगक्षण एवेत्यर्थः। एतेन विषयसुखस्य क्षणिकत्वं विवृतम्। बुध इति। न तर्कादिशास्त्रवेत्तेत्याह— विवेकेति। आत्मानात्मविवेकवानित्यर्थः। सति विवेके किं भवतीत्यत आह— अवगतेति। आत्मैव परमार्थतत्त्वम् अन्यत् सर्वं मृषैवेति जानातीत्यर्थः। य एवं वेत्ति स कथं नित्यसुखमात्मानं विहाय विषये सुखे क्षणिके रज्ज्येत? न कथमपीत्यर्थः। ये तु विषयेषु रतास्ते अतीव मूढा एव, न त्वल्पज्ञा अपीत्याह— अत्यन्तेति। आत्मानात्मविवेकशून्यत्वमत्यन्तमूढत्वम् , देहात्मभ्रमवत्त्वं वा। ननु ये विषयरतास्ते मूढा एवेत्यत्र को दृष्टान्त इत्यत आह— यथा पश्विति। प्रभृतिशब्दात् पक्षिसर्पादिग्रहणम्। 
@@ -284,6 +290,23 @@ says:;
 [^१_२९७]: उक्ताभिमाने । 
 
 [[२९७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+For, those delights which are born of contacts are only generators of pain, having a beginning and an end, O son of Kuntî ; a wise man rejoices not in them.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ये हीति । हि यस्मात्कारणात्संस्पर्शजा इन्द्रियाणां विषयाणां च संस्पर्शः परस्परसंयोगस्तस्मादेव जायन्त इति संस्पर्शजा इन्द्रियार्थसंपर्कसंभाविता ये भोगाः विषयसुखानि ते आद्यन्तवन्त उत्पत्तिविनाशवन्तः । अत एवानित्याः क्षणिका इत्यर्थः । संस्पर्शजा इति जन्यत्वहेतुनैवानित्यत्वे सिद्धे पुनराद्यन्तवन्त इति वचनं निरर्थकमिति न मन्तव्यम् । तार्किकैः प्रध्वंसाभावस्य जन्यत्वं नित्यत्वं चाङ्गीकृतम् । मीमांसकैरपि ऽअक्षय्यं ह वै चातुर्मास्ययाजिनः सुकृतम्ऽ इति तज्जन्यसुखस्याप्यक्षयत्वमुररीकृतम् तन्निरसितुमाद्यन्तवन्त इत्युक्तम् । तेन विषयसुखस्य क्षणिकत्वमल्पत्वं च प्रत्यक्षादिप्रमाणसिद्धं विषयेन्द्रिसंयोगात्पूर्वं तद्वियोगात्पश्चाच्च सुखादर्शनात् । ये आद्यन्तवन्तो भोगास्ते दुःखयोनयो दुःखहेतव एव भवन्ति । स्वकारणनाशे स्वनाशे स्वकारणासिद्धौ स्वासिद्धौ च यस्माद्दुःखमेव प्रयच्छन्ति तदिदं सर्वलोकप्रसिद्धं तस्माद्विषयसुखस्य सापेक्षत्वं क्षणिकत्वमल्पत्वं दुःखदत्वं च विज्ञाय बुधो ब्रह्मवित्तेषु विषयसुखेषु न रमते रतिं न करोति । भुक्तिदशायामपि स्वयं स्वदृष्ट्या ब्रह्मानन्दामृतरसमेव पिबति न बाह्यमनुसंधत्त इत्यर्थः ।  
+ननु सर्वं ब्रह्मैव पश्यतो ब्रह्मनिष्ठानिर्धूतकषायस्यात्मारामस्य विषयसुखेच्छया विषयेषु प्रवृत्तिर्मास्तु, अभ्यासिनस्त्वेष्टेष्वनिष्टेष्वपि कामः क्रोधस्ताभ्यां प्रवृत्तिर्निवृत्तिश्च स्यातामेवेत्याशङ्कायां न । तस्यापि मुमुक्षोः प्रयत्नेन तौ परिहर्तव्यावेव कामक्रोधजयेनैव शमादयः, श्रवणं ज्ञानं मोक्षस्तत्सुखं च सिध्यति नान्यथेत्याशयेनाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ये हीति । हे कौन्तेय ! हि यस्मात्कारणात् इन्द्रियेन्द्रियार्थसंस्पर्शतो᳙ जाता ये शब्दस्पर्शादिभोगाः विषयाः तेषां भोगकाले ऽपि परस्परस्पर्धाऽसूयादिव्याप्तत्वादपारदुःखत्वमेव योनिः कारणं येषां ते दुःखयोनयः ते भवन्ति, तदासक्तचेतसामिहामुत्र च दुःखपरंपराया अनिवार्यत्वेन दुःखयोनय एव । एवकारतः स्वान्तर्बाह्यविजृम्भितेन्द्रियद्वयेन विषययुग्मपरायणलक्षणसंसारदशायामपि न सुखगन्धो ऽस्तीति द्योत्यते । न केवलं दुःखयोनयो विषयभोगाः किं त्वाद्यन्तवन्तश्च इन्द्रियेन्द्रियार्थसंयोगो भोगानामादिः तद्वियोगो ऽन्तश्च तद्वन्तः । मध्यमक्षणभावित्वेन क्षणभङ्गुरत्वात् बुद्धिपूर्वकारिणा सदोपेक्षणीया भोगा इत्याह—नेति । ब्रह्मात्मरत्यावरणभोगेष्ववगतपरमार्थतत्त्वो बुधो न रमते । शवालिङ्गनादपि जुगुप्सत इत्यर्थः ।  
+बुधत्वप्रापकज्ञानप्रतिबन्धककामक्रोधाद्विएगस्य सोढुमशक्यत्वेन बुधत्वानुपपत्त्या तत्प्राप्यकैवल्यस्य दुष्प्राप्तत्वाद्यत एवमतः कैवल्यहेतुबुधत्वप्रतियोगिकामक्रोधवेगः कुण्ठनीय इत्याह---
 </details>
 </details>
 
@@ -302,6 +325,11 @@ says:;
 ॥5.22॥ ननूत्तरश्लोके सन्न्यासादित्रितयान्तर्गतं न किञ्चिदुच्यत इत्यत आह
 **सन्न्यासार्थ**मिति। निन्दयतीति स्वार्थे णिच्। सन्न्यासार्थिनेति वा।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+For, whatever enjoyments or pleasures result from the contact of objects, they are all simply the source of misery; (for) these have a beginning and an end; Oh Kunti's son, the wise man does not take delight in them.
+</details>
 </details>
 
 </div>
@@ -317,6 +345,25 @@ says:;
 <details><summary>शङ्करनारायणः</summary>
 
 5.22 Ye hi etc. He considers indeed as follows : 'All enjoyments born of the external objects are in the form of causes of misery; and even otherwise , they are impermanent'.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ये हि संस्पर्शजा भोगा दुःखयोनय एव ते ।  
+आद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः ॥ २१ ॥
+
+हिशब्दो हेतौ । यस्मात् ये संस्पर्शजाः  
+शब्दादिविषयसंपर्कजन्मानो भोगाः कामाः ते  
+जन्मविनाशयक्तत्वादनित्याः सन्तः प्राप्तेषु सत्सु वियोगजस्य  
+दुःखस्य अव्यभिचारादप्राप्तेषु च प्रार्थनात्मकस्य दुःखस्य  
+अव्यभिचारात् दुःखयोनय एव दुःखमेव ते जनयन्ति । ततः तेषु  
+भोगेषु बुधः ज्ञानवान् न रमते न प्रीतिमनुभवति । किमनेन उक्तं  
+भवति । कर्मयोगी सत्यं संसारिपुरुषवदिन्द्रियैर्विषयान् भजते नतु  
+तज्जनितेन सुखेन असौ सुखितो भवति । स हि स्वाभाविकमात्मवर्ति  
+सुखमनुभवतीति ॥ २१ ॥
+
+बुधस्य एवंविधस्य एव योगित्वं च सुखित्वं च  
+प्रतिपादयितुमाह -
 </details>
 </details>
 
@@ -397,6 +444,16 @@ They have a beginning and an end, O Arjuna. The wise do not rejoice in them.
 5.22 ये which; हि verily; संस्पर्शजाः contactborn; भोगाः enjoyments;
 दुःखयोनयः generators of pain; एव only; ते they; आद्यन्तवन्तः having beginning and end; कौन्तेय O Kaunteya; न not; तेषु in those; रमते
 rejoices; बुधः the wise.Commentary Man goes in est of joy and searches in the external perishable objects for his happiness. He fails to get it but instead he carries a load of sorrow on his head.You should withdraw the senses from the senseobjects as there is no trace of happiness in them and fix the min on the immortal; blissful Self within. The senseobjects have a beginning and an end. Separation from the senseobjects gives you a lot of pain. During the interval between the origin and the end you experience a hollow; momentary; illusory pleasure. This fleeting pleasure is due to Avidya or ignorance. Even in the other world you will have the same experience. He who is endowed with discrimination or the knowledge of the Self will never rejoice in these sensual objects. Only ignorant persons who are passionate will rejoice in the senseobjects. (Cf.II.14;XVIII.38)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Enjoyments born of sense-objects are indeed the sources of misery; they have, O son of Kuntī, a beginning and an end; the wise man does not rejoice in them.
+</details>
+
+<details><summary>Telang</summary>
+
+For the enjoyments born of contact (between senses and their objects) are, indeed, sources of misery; they have a beginning as well as an end. O son of Kuntî! a wise man feels no pleasure in them.
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "114 धृतराष्ट्रका विषादयुक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, Our army is equally possessed of many excellences. It is equally regarded as superior. It is equally arrayed according to the rules of science, and it is equally numerous, O Sanjaya!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुगुणं सैन्यमेवं प्रविचितं बलम्।  
@@ -79,6 +84,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is always well-treated by us, and is always devoted to us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातिवृद्धमबालं च नाकृशं नातिपीवरम्।  
@@ -104,6 +114,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is vast in numerical strength, and presents a wonderful aspect. Its prowess had before been tested. The soldiers are neither very old nor very young. They are neither lean nor corpulent. Of active habits, of well-developed and strong frames, they are free from disease. They are cased in mail and well-equipped with arms. They are devoted to all kinds of armed exercises.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्तसंनाहसंछन्नं बहुशस्त्रपरिच्छदम् ।  
@@ -123,6 +138,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are adepts in mounting upon and descending from the backs of elephants, in moving forward and stepping back, in smiting effectually, and in marching and retreating.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +168,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oftentimes have they been tested in the management of elephants and steeds and cars. Having been examined duly, they have been entertained on pay and not for the sake of lineage, nor from favour, nor from relationship. They are not a rabble come of their own accord, nor have they been admitted into my army without pay.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +230,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My army consists of well-born and respectable men, who are, again, contented, well-fed, and submissive. They are sufficiently rewarded. They are all famous and endued with great intelligence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलीनार्यजनोपेतं तुष्टपुष्टमनुद्धतम् ।  
@@ -225,6 +255,13 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are, again, O son, protected by many of our foremost counsellors and others of righteous deeds, all of whom are best of men, resembling the very Regents of the world.
+
+Innumerable rulers of earth, seeking to do what is agreeable to us, and who have of their own well sided with us with their forces and followers, also protect them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सचिवैश्चापरैर्मुख्यैर्बहुभिः पुण्यकर्मभिः ।  
@@ -244,6 +281,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, our army is like the vast ocean filled with the waters of innumerable rivers running from all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +313,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It abounds in steeds and cars which, though destitute of wings, still resemble the winged tenants of the air. It seems also with elephants adorned whose cheeks flow with juicy secretions. What can it, therefore, be but Destiny that even such an army should be slain?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महोदधिमिवापूर्णमापगाभिः समन्ततः ।  
@@ -297,6 +344,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Ocean-like it is) vast number of combatants constitute its interminable waters, and the steeds and other animals constitute its terrible waves. Innumerable swords and maces and darts and arrows and lances constitute the oars (plied on that ocean).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभिन्नकरटैश्चैव द्विरदैरावृतं महत् ।  
@@ -320,6 +372,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Abounding in standards and ornaments, the pearls and gems (of the warriors) constitute the lotuses that deck it. The rushing steeds and elephants constitute the winds that agitate it into fury. Drona constitutes the fathomless cave of that ocean, Kritavarman its vast vortex. Jalasandha its mighty alligator, and Karna the rise of the moon that makes it swell with energy and pride.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +410,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When that bull amongst the Pandavas, on his single car, hath speedily gone, piercing through that army of mine vast (though it be) like the ocean, and when Yuyudhana also hath followed him, I do not, O Sanjaya, see the prospect of even a remnant of my troops being left alive by Savyasachin, and that foremost of car-warriors belonging to the Satwata race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +453,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding those two exceedingly active heroes pierce through (the divisions placed in the van), and seeing the ruler of the Sindhus also within reach of the shafts from Gandiva, what, indeed, was the measure adopted by the Kaurava impelled by fate?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तत्र समतिक्रान्तौ दृष्ट्वातीव तरस्विनौ।  
@@ -418,6 +485,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At that time, when all were fighting intently, what became of them? O sire, I regard the assembled Kurus to be overtaken by Death himself. Indeed, their prowess also in battle is no longer seen to be what it once was. Krishna and the son of Pandu have both entered the (Kuru) host unwounded.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रस्तान्‌ हि कौरवान् मन्ये मृत्युना तात संगतान्।  
@@ -437,6 +509,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is none in that host, O Sanjaya, capable of resisting them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +555,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many combatants that are great car-warriors were admitted by us after examination. They are all honoured (by us) with pay as each deserves, and others with agreeable speeches. There is none, O son, amongst my troops who is not honoured with good offices (done to him). Each receives his assigned pay and rations according to the character of his services.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असत्कारभृतस्तात मम सैन्ये न विद्यते।  
@@ -509,6 +591,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In my army, O Sanjaya, there is none who is unskilled in battle, none who receives pay less than what he deserves, or none who does not receive any pay.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चायोधोऽभवत् कश्चिन्मम सैन्ये तु संजय।  
@@ -529,6 +616,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The soldiers are adored by me, according to the best of my powers, with gifts and honours and seats. The same conduct is followed towards them by my sons, my kinsmen, and my friends.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजितो हि यथाशक्त्या दानमानासनैर्मया।  
@@ -548,6 +640,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yet on the very approach of Savyasachin, have they been vanquished by him and by the grandson of Sini.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -575,6 +672,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What can it be but Destiny? They who are protecting them, all follow the same road, the protected with the protectors!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्ष्यते यश्च संग्रामे ये च संजय रक्षिणः।  
@@ -594,6 +696,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Arjuna arrived at the front of Jayadratha, what measure was adopted by my foolish son?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -615,6 +722,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Satyaki also entering the host, what step did Duryodhana think suitable to that occasion?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिं च रणे दृष्ट्वा प्रविशन्तमभीतवत्।  
@@ -634,6 +746,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, beholding those two foremost of car-warriors who are beyond the touch of all weapons, enter my host, what resolution was formed by my warriors in battle?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +777,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think, beholding Krishna of Dasarha's race and that bull of Sini's race also both engaged for Arjuna's sake my sons are filled with grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा कृष्णं तु दाशार्हमर्जुनार्थे व्यवस्थितम्।  
@@ -685,6 +807,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think, seeing both Satwata and Arjuna pass through my army and the Kurus flying away, my sons are filled with grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +873,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think, seeing their car-warriors retreat in despair of subjugating the foe and set their hearts upon flying away from the field, my sons are filled with grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यश्वनागरथान् दृष्ट्वा तत्र वीरान् सहस्रशः।  
@@ -771,6 +903,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their steeds and elephants and cars and heroic combatants by thousands flying away from the field in anxiety, my sons are filled with grief I think, seeing many huge elephants fly away, afflicted with the shafts of Arjuna, and others fallen and falling, my sons are filled with grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानागान् विद्रवतो दृष्ट्वार्जुनशराहतान् ।  
@@ -790,6 +927,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think, seeing steeds deprived of riders and warriors deprived of cars by Satyaki and Partha, my sons are filled with grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -817,6 +959,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think, large bodies of steeds slain or routed by Madhava and Partha, my sons are filled with grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हयौघान् निहतान् दृष्ट्वा द्रवमाणांस्ततस्ततः।  
@@ -836,6 +983,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think, seeing large bodies of foot-soldiers flying away in all directions, my sons, despairing of success, are filled with grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -857,6 +1009,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think, seeing those two heroes pass through Drona's division unvanquished within a moment, my sons are filled with grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणस्य समतिक्रान्तावनीकमपराजितौ ।  
@@ -876,6 +1033,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Stupefied am I, O son, upon hearing that Krishna and Dhananjaya, those two heroes of unfading glory, have both, with Satwata, penetrated into my host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -897,6 +1059,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After that foremost of car-warriors among the Sinis, had entered my host, and after he had passed through the division of the Bhojas, what did the Kauravas do?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् प्रविष्टे पृतनां शिनीनां प्रवरे रथे।  
@@ -916,6 +1083,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me also, O Sanjaya, how did the battle take place there where Drona afflicted the Pandavas on the field. Drona is endued with great might, is the foremost of all persons, is accomplished in weapons, and is incapable of being defeated in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1109,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How could the Panchalas pierce that great bowman in the fight? Desirous of Dhananjaya's victory, the Panchalas are inveterate foes of Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -965,6 +1142,13 @@ _धृतराष्ट्रने कहा—_ संजय! मेरी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty car-warrior Drona also is an inveterate foe of theirs. Thou art skilled in a narration, O Sanjaya! Tell me, therefore, everything about what Arjuna did for compassing the slaughter of the ruler of the Sindhus.'
+
+"Sanjaya said, 'O bull of Bharata's race, overtaken by a calamity that is the direct result of thy own fault, thou shouldst not, O hero, indulge in such lamentations like an ordinary person.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1020,6 +1204,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Formerly, many of thy wise well-wishers, numbering Vidura amongst them, had told thee, 'Do not, O king, abandon the sons of Pandu.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा यदुच्यसे प्राज्ञैः सुहृद्भिर्विदुरादिभिः।  
@@ -1046,6 +1235,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou didst not then heed those words. The man that heedeth not the counsels of well-wishing friends, weepeth, falling into great distress, like thyself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृदां हितकामानां वाक्यं यो न शृणोति ह।  
@@ -1065,6 +1259,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He of Dasarha's race, O king, had formerly begged thee for peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1089,6 +1288,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For all that, Krishna of world-wide fame, obtained not his prayer. Ascertaining thy worthlessness, and thy jealousy towards the Pandavas, and understanding also thy crooked intentions towards the sons of Pandu, and hearing thy delirious lamentations, O best of kings, that puissant Lord of all the worlds, that Being, acquainted with the truth of everything in all the worlds, viz., Vasudeva, then caused the flame of war to blaze forth among the Kurus. This great and wholesale destruction hath come upon thee, brought about by thy own fault.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1119,6 +1323,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O giver of honours, it behoveth thee not to impute the fault to Duryodhana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मापराधात् सुमहान् प्राप्तस्ते विपुलः क्षयः।  
@@ -1144,6 +1353,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the development of these incidents no merit of thine is to be seen in the beginning, in the middle, or at the end. This defeat is entirely owing to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि ते सुकृतं किंचिदादौ मध्ये च भारत।  
@@ -1163,6 +1377,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, knowing as thou dost the truth about this world, be quiet and hear how this fierce battle, resembling that between the gods and the Asuras, took place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1195,6 +1414,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the grandson of Sini, that warrior of prowess incapable of being baffled, had entered into thy host, the Parthas headed by Bhimasena also rushed against thy troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविष्टे तव सैन्यं तु शैनेये सत्यविक्रमे।  
@@ -1214,6 +1438,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty car-warrior Kritavarman, however, alone, resisted, in that battle the Pandavas thus rushing in fury and wrath with their followers against thy host. As the continent resists the surgings, even so did the son of Hridika resist the troops of the Pandavas in that battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1261,6 +1490,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The prowess that we then beheld of the son of Hridika was wonderful, inasmuch as the united Parthas succeeded not in transgressing his single self.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राद्भुतमपश्याम हार्दिक्यस्य पराक्रमम् ।  
@@ -1280,6 +1514,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mighty-armed Bhima, piercing Kritavarman with three shafts, blew his conch, gladdening all the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1301,6 +1540,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Sahadeva pierced the son of Hridika with twenty shafts, and Yudhishthira the just pierced him with five and Nakula pierced him with a hundred.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्तु विंशत्या धर्मराजश्च पञ्चभिः।  
@@ -1320,6 +1564,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the sons of Draupadi pierced him with three and seventy shafts, Ghatotkacha pierced him with seven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1341,6 +1590,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Virata and Drupada and Drupada's son (Dhrishtadyumna) each Pierced him with five shafts, and Sikhandin, having once pierced him with five, again pierced him smilingly with five and twenty shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1369,6 +1623,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Kritavarman, O king, pierced every one of those great car-warriors with five shafts, and Bhima again with seven. And the son of Hridika felled both the bow and the standard of Bhima from the latter's car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1424,6 +1683,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that mighty car-warrior, with great speed, wrathfully struck Bhima, whose bow had been cut off with seventy keen shafts in the chest. Then mighty Bhima, deeply pierced with those excellent shafts of Hridika's son, trembled on his car like a mountain during an earthquake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गाढविद्धो बलवान् हार्दिक्यस्य शरोत्तमैः।  
@@ -1443,6 +1707,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Bhimasena in that condition, the Parthas headed by king Yudhishthira the just afflicted Kritavarman, O king, shooting at him many shafts. Encompassing that warrior there with throngs of cars, O sire, they cheerfully began to pierce him with their shafts, desiring to protect the Wind-god's son in that battle. Then mighty Bhimasena recovering consciousness, took up in that battle a dart made of steel and equipped with a golden staff, and hurled it with great speed from his own car at the car of Kritavarman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1505,6 +1774,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That dart resembling a snake freed from its slough, hurled from Bhima's hands, fierce-looking, blazed forth as it proceeded towards Kritavarman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिक्षेप च रथात् तूर्णं कृतवर्मरथं प्रति।  
@@ -1532,6 +1806,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that dart endued with the splendour of the Yuga-fire coursing towards him, the son of Hridika cut it in twain with two shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामापतन्तीं सहसा युगान्ताग्निसमप्रभाम् ॥ ७३ ॥  
@@ -1557,6 +1836,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, that dart decked with gold, thus cut off, fell down on the earth, illumining the ten points of the compass, O king, like a large meteor falling from the firmament. Seeing his dart baffled, Bhima blazed forth in wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1590,6 +1874,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then taking tip another bow which was tougher and whose twang was louder, Bhimasena, filled with wrath, attacked the son of Hridika in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तिं विनिहतां दृष्ट्वा भीमश्चुक्रोध वै भृशम् ॥ ७५ ॥  
@@ -1619,6 +1908,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then O king, Bhima, of terrible might, struck Kritavarman, in the centre of the chest with five shafts, in consequence of thy evil policy, O monarch!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनं पञ्चभिर्बाणैराजघान स्तनान्तरे ।  
@@ -1638,6 +1932,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ruler of the Bhoja then, mangled in every limb, O sire, by Bhimasena, shone resplendent in the field like a red Asoka covered with flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1659,6 +1958,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that mighty bowman, viz., Kritavarman, filled with rage, smilingly struck Bhimasena with three shafts, and having struck him forcibly, pierced in return every one of those great car-warriors struggling vigorously in battle, with three shafts. Each of the latter then pierced him in return with seven shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1687,6 +1991,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that mighty car-warrior of the Satwata race, filled with rage, cut off, smiling in that battle, with a razor-faced shaft the bow of Sikhandin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1717,6 +2026,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sikhandin then, seeing his bow cut off, quickly took up a sword and a bright shield decked with a hundred moons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डी तु ततः क्रुद्धश्छिन्ने धनुषि सत्वरः।  
@@ -1736,6 +2050,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whirling his large shield, decked with gold, Sikhandin sent that sword towards the car of Kritavarman. That large sword, cutting off, O king, Kritavarman's bow with arrow fixed thereon, fell down on the earth, like.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1763,6 +2082,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O monarch, a bright luminary loosened from the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्य सशरं चापं छित्त्वा राजन् महानसिः।  
@@ -1782,6 +2106,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, those mighty car-warriors quickly and deeply pierced Kritavarman with their shafts in that battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1835,6 +2164,13 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that slayer of hostile heroes, viz., the son of Hridika, casting off, that broken bow, and taking up another, pierced each of the Pandavas with three straight shafts. And he pierced Sikhandin at first with three, and then with five shafts.
+
+Then the illustrious Sikhandin, taking up another bow, checked the son of Hridika with many swift-flying shafts, furnished with heads like tortoise nails.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुरन्यत् समादाय शिखण्डी तु महायशाः।  
@@ -1868,6 +2204,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O king, the son of Hridika, inflamed with rage in that battle, rushed impetuously at that mighty car-warrior, viz., the son of Yajnasena, that warrior, O monarch, who was the cause of the illustrious Bhishma's fall in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्रुद्धो रणे राजन् हृदिकस्यात्मसम्भवः।  
@@ -1890,6 +2231,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the heroic Kritavarman rushed at Sikhandin, displaying his might, like a tiger at an elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ दिशां गजसंकाशौ ज्वलिताविव पावकौ।  
@@ -1909,6 +2255,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those two chastisers of foes, who resembled a couple of huge elephants or two blazing fires, encountered each other with clouds of shafts. And they took their best of bows and aimed their arrows, and shot them in hundreds like a couple of suns shedding their rays.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1936,6 +2287,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those two mighty car-warriors scorched each other with their keen shafts, and shone resplendent like two Suns appearing at the end of the Yuga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तापयन्तौ शरैस्तीक्ष्णैरन्योन्यं तौ महारथौ।  
@@ -1955,6 +2311,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Kritavarman in that battle pierced that mighty car-warrior viz., Yajnasena's son, with three and seventy shafts and once more with seven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2016,6 +2377,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deeply pierced therewith, Sikhandin sat down in pain on the terrace of his car, throwing aside his bow and arrows, and was overtaken by a swoon. Beholding that hero in a swoon, thy troops, O bull among men, worshipped the son of Hridika, and waved their garments in the air.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डिनं तथा ज्ञात्वा हार्दिक्यशरपीडितम्।  
@@ -2035,6 +2401,13 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing Sikhandin thus afflicted with the shafts of Hridika's son his charioteer quickly bore that mighty car-warrior away from the battle.
+
+The Parthas, beholding Sikhandin lying senseless on the terrace of his car, soon encompassed Kritavarman in that battle with crowds of cars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2056,6 +2429,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty car-warrior, Kritavarman, then achieved a most wonderful feat there, inasmuch as, alone, he held in check all the Parthas with their followers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राद्भुतं परं चक्रे कृतवर्मा महारथः।  
@@ -2075,6 +2453,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having thus vanquished the Parthas, that mighty car-warrior then vanquished the Chedis, the Panchalas, the Srinjayas, and the Kekayas, all of whom are endued with great prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2096,6 +2479,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The forces of the Pandavas then, thus slaughtered by the son of Hridika began to run in all directions, unable to stay coolly in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वध्यमानाः समरे हार्दिक्येन स्म पाण्डवाः।  
@@ -2115,6 +2503,11 @@ _संजयने कहा—_ भरतश्रेष्ठ! यह सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having vanquished the sons of Pandu headed by Bhimasena himself, the son of Hridika stayed in battle like a blazing fire. Those mighty car-warriors, afflicted with torrents of shafts and routed by Hridika's son in battle, ventured not to face him.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

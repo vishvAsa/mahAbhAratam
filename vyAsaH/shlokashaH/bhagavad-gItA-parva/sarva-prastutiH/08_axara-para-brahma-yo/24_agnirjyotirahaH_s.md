@@ -45,6 +45,11 @@ title = "24 अग्निर्ज्योतिरहः शुक्लः"
 
 8.23 - 8.24 Here, the term 'time' denotes a path, having many deities beginning with day and ending with year. The deities preside over divisions of time. The meaning is - I declare to you the path departing in which Yogins do not return and also the path departing in which the doers of good actions return. By the clause, 'Light in the form of fire, the day, bright fortnight, six months of the northern course,' year also is denoted.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Fire, light, day-time, the bright fortnight, the six months of the north (solstitial) declination,— then, going forth, the Brahma-knowing men go to Brahm.'footnote{This is called the Archir-ādi Mārga or Deva-yāna.}
+</details>
 </details>
 
 </div>
@@ -202,6 +207,7 @@ suffused with Brahman, they are verily identified with Brahman.
 अतएवात्र भगवतोदासितं श्रौतमार्गकथनेनैव व्याख्यानात्।
 </details>
 
+
 <details><summary>रामरायः - २४</summary>
 
 अग्निरिति। तत्रेत्यनेन यत्रेत्यस्याक्षेपः। यत्र अग्निः ज्योतिः अहः शुक्लः षण्मासा उत्तरायणं चास्तीति शेषः। तत्र प्रयाता ब्रह्मविदो जनाः ब्रह्म गच्छन्तीत्यन्वयः। यथाश्रुते अग्निदेवता ज्योतिर्देवता चेत्यर्थः। 
@@ -244,6 +250,25 @@ suffused with Brahman, they are verily identified with Brahman.
 
 [[४५१]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Fire, light, day-time, the bright fortnight, the six months of the northern solstice,—then departing, men who know Brahman reach Brahman.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अग्निरिति । तेऽर्चिषमभिसंभवन्त्यर्चिषोहरित्यनन्तरमहरेव श्रूयते नतु ज्योतिः कथमत्राग्निर्ज्योतिरिरिति श्रुतिविरुद्धमुच्यत इति न शङ्कनीयम् । अर्चिःशब्दस्याग्निज्योतिषोरुभयोरपि साधारण्यत् श्रुत्यार्चिरित्युक्तं तदेवात्र विभज्य दर्शितं ततो न कोपि विरोधः । अग्निरुत्तरायणकालाभिमानिनी देवता । ज्योतिश्च कालाभिमानिनी देवता । अहिरत्यहरभिमानिनी देवता । शुक्लः शुक्लपक्षाभिमानिनी देवता । षण्मासाः षण्मासाभिमानिनी देवता । संवत्सरादीनामुपलक्षणमेतत् । यत्रोत्तरायणकाले अग्न्यादयः कालाभिमानिनो भूत्वा तिष्ठन्ति तत्र तस्मिन्नुत्तरायणे प्रयाता मृताः सन्तो ब्रह्मविदः ब्रह्मोपास्यत्वेन ये विदुस्ते ब्रह्मविदो ब्रह्मोपासका योगिन उक्तक्रमेण ब्रह्म गच्छन्ति प्राप्नुवन्ति न साक्षात् । स तेजसि सूर्ये संपन्न इत्युक्त्वाऽनन्तरं ‘परस्परं पुरुषमीक्षते’ इति ब्रह्मप्राप्तेरन्तरालं श्रावयति श्रुतिः । सूर्य इत्यग्न्यादीनामुपलक्षणं तत उक्तक्रमेणैव योगिनो ब्रह्म प्राप्नुवन्तीत्यर्थः । ननु ब्रह्मविद इत्यविशेषश्रवणाद्योगिनामपि क्रममुक्तिरेवेति चेन्न । ‘न तस्य प्राणा उत्क्रामन्ति’ इति ज्ञानिनामुत्क्रमणाभावश्रवणात् । ‘ब्रह्मैव सन् ब्रह्माप्येति’ इत्यन्तरालाभावश्च श्रूयते । ‘अत्र ब्रह्म समश्नुते’ इत्यादिश्रुतिविरोधप्रसङ्गाच्च नाशङ्का कर्तव्या । अत्रोत्तरायणे कालाभिमानित्वेनाग्न्यादिदेवतानामुपन्यासः दक्षिणायने रात्र्यादौ मृतानामप्युपासकानामर्चिरादिमार्गेणैव ब्रह्मप्रापकत्वनियमार्थं ब्रह्मगन्तॄणां तत्तल्लोकेषु विश्रमार्थं तत्रत्यसुखानुभूत्यर्थं च । एवमन्यत्रापि द्रष्टव्यम् ।  
+कामिणः स्वकृतकर्मफलमारोहणावरोहणाद्दुःखं श्रुत्वा विवेकवैराग्याभ्यां ब्रह्मवेदनसंपादनपरा भवन्विति बोधयितुं दक्षिणायनमृतानां फलमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अग्निरिति । अग्निः कालाभिमानिन्यातिवाहिकी देवता । तथा ज्योतिरर्चिरभिमानिन्यातिवाहिकी देवता । आतिवाहिकीशब्दः सर्वत्रानुषज्यते । तथा अहरहरभिमानिनी देवता । शुक्लः शुक्लपक्षाभिमानिनी देवता । षण्मासा उत्तरायणमित्यत्राप्युत्तरायणाभिमानिन्यातिवाहिकी देवतोच्यते । तत्र पूर्वोक्तदेवतोपलक्षिते सुषुम्णामार्गगम्यार्चिरादिमार्गे प्रणवयोगकर्मोपासनाभिः सगुणब्रह्मविदः सकलब्रह्मशरणाः संन्यासिनो योगिनः कर्मिणश्च प्रयाताः सन्तः निष्कलं ब्रह्म क्रमेण गच्छन्ति,  
+‘शतं चैका च हृदयस्य नाड्यस्तासां मूर्धानमभि निःसृतैका । तयोर्ध्वमायन्नमृतत्वमेति विष्वङ्‍ङन्या उत्क्रमणे भवन्ति꣡ ॥ ’  
+इति श्रुतेः । तत्रोक्तामृतत्वमापेक्षिकमित्यर्थः ।  
+धूमादिमार्गस्य पुनरावृत्तिहेतुत्वेन तन्निरूपणमकिंचित्करमित्यत्र धूमादिमार्गस्य गतागतत्वादर्चिरादिमार्गस्य पुनर्निर्गमनाभावात् धूमादिमार्गापेक्षया ऽर्चिरादिमार्गो महीयानिति स्तोतुं धूमादिमार्गस्यापि वक्तव्यत्वान्नाकिंचित्करतेत्याह—
+</details>
 </details>
 
 </div>
@@ -280,6 +305,11 @@ suffused with Brahman, they are verily identified with Brahman.
 प्राधान्यादेरविवक्षितत्वात् साह्नेत्युक्तम्। सपूर्णिमासपूर्णिमेनसुपां
 सुलुक् \[अष्टा.7।1।39\] इत्यादेः। विषुशब्दस्योवङ्यणादेशविकल्पछान्दसः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Agni (fire), Jyotis (light), daytime, the bright fortnight, the six months, the northern path—on this (path) going forth the men who know Brahman attain to Brahman.
+</details>
 </details>
 
 </div>
@@ -289,12 +319,22 @@ suffused with Brahman, they are verily identified with Brahman.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥8.24 -- 8.25॥ अग्निरिति। धूमेति। उत्तरेण ऊर्ध्वेन अयनं षाण्मासिकम्। तच्च प्रकाशादिधर्मकत्वात् दहनादिकैः शब्दैरुपचर्यते। अतो विपरीतं विपर्ययेण। तत्र चन्द्रमसो भोग्यांशानुप्रवेशात् भोगायावृत्तिः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 8.24 See Comment under 8.25
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तमाह -
+
+अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम् ॥ २४ ॥
+
+तत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः ।  
+धूमः कृष्णस्तथा रात्रिः षण्मासा दक्षिणायनम् ॥ २५ ॥
 </details>
 </details>
 
@@ -384,6 +424,16 @@ knowers of Brahman; जनाः people.Commentary This is the UttaraMarga or De
 from the waxing half of the moon to the six months when the sun goes to the north; from those months to the year; from the year to the sun.When the person goes away from this world he comes to Vayu (air). Then Vayu room for him like the hole of a wheel and through it he mounts higher.
 He comes to the sun.From the moon to the lightning there a person that is not human leads him to Brahman.Time is here used in the sense of the path or the stage on the path. Fire and light are the deities who preside over time. Daytime is the deity who presides over the day. The bright fortnight is the deity presiding over it. The six months of the northern solstice are the deity who presides over the northern path.This is the path of illumination that leads to liberation.The lifreaths of the liberated sages who have attained knowledge of the Self do not depart. They are absorbed in Brahman. The Jivanmuktas who attain KaivalyaMoksha or immediate,salvation or liberation have no place to go to or return from. They become one with the allpervading Brahman.Each step may mean a plane or a state of consciousness or the degree of purity or illumination. The more the purity the more the divine light.
 There are bright objects throughout the course of the path. There is illumination or knowledge when one passes along this path. Hence it is called the path of light.After Bhishma was mortally wounded; he lay on the bed of arrows till the onset of the northern solstice and then departed from here to the Abode of the Lord.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Fire, the flame, the day, the bright half of the month and the six months of the sun's northern course—departing by this path the knowers of Brahman attain Brahman.
+</details>
+
+<details><summary>Telang</summary>
+
+The fire, the flame, the day, the bright fortnight, the six months of the northern solstice, departing (from the world) in these, those who know the Brahman go to the Brahman.
 </details>
 </details>
 

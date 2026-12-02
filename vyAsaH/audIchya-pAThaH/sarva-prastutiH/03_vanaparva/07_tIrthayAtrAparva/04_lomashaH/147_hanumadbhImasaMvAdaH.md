@@ -29,6 +29,11 @@ title_full = "147 श्रीहनुमान् और भीमसेनक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "O represser of foes, hearing these words of the intelligent monkey-chief, the heroic Bhima answered, 'Who art thou? And why also hast thou assumed the shape of a monkey?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा वचस्तस्य वानरेन्द्रस्य धीमतः।  
@@ -59,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is a Kshatriya--one of a race next to the Brahmanas--that asketh thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को भवान् किं निमित्तं वा वानरं वपुरास्थितः।  
@@ -78,6 +88,11 @@ _भीमसेनने पूछा—_ आप कौन हैं? और �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he belongeth to the Kuru race and the lunar stock, and was borne by Kunti in her womb, and is one of the sons of Pandu, and is the off spring of the wind-god, and is known by the name of Bhimasena.' Hearing these words of the Kuru hero, Hanuman smiled, and that son of the wind-god (Hanuman) spake unto that offspring of the wind-god (Bhimasena), saying, 'I am a monkey, I will not allow thee the passage thou desirest. Better desist and go back. Do thou not meet with destruction.' At this Bhimasena replied. 'Destruction at anything else do I not ask thee about, O monkey.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +251,11 @@ _भीमसेनने कहा—_ निर्गुण परमात्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou give me passage. Arise! Do not come by grief at my hands.' Hanuman said, 'I have no strength to rise; I am suffering from illness. If go thou must, do thou go by overleaping me.' Bhima said, 'The Supreme Soul void of the properties pervadeth a body all over. Him knowable alone by knowledge, I cannot disregard. And therefore, will I not overleap thee. If I had not known Him from Whom become manifest all creatures, I would have leapt over thee and also the mountain, even as Hanuman had bounded over the ocean.' Thereupon Hanuman said, 'Who is that Hanuman, who had bounded over the ocean? I ask thee, O best of men. Relate if thou canst.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यागमैर्न विद्यां च तमहं भूतभावनम्।  
@@ -298,6 +318,11 @@ _हनुमान्‌जी बोले—_ नरश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhima replied, "He is even my brother, excellent with every perfection, and endued with intelligence and strength both of mind and body. And he is the illustrious chief of monkeys, renowned in the Ramayana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्राता मम गुणश्लाघ्यो बुद्धिसत्त्वबलान्वितः।  
@@ -317,6 +342,11 @@ _भीमसेनने कहा—_ वानरप्रवर श्री
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And for Rama's queen, that king of the monkeys even with one leap crossed the ocean extending over a hundred yojanas. That mighty one is my brother. I am equal unto him in energy, strength and prowess and also in fight. And able am I to punish thee. So arise. Either give me passage or witness my prowess to-day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +392,11 @@ _भीमसेनने कहा—_ वानरप्रवर श्री
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou do not listen to my bidding, I shall send thee to the abode of Yama."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +448,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued. "Then knowing him (Bhima) to be intoxicated with strength, and proud of the might of his arms, Hanuman, slighting him at heart, said the following words, 'Relent thou, O sinless one. In consequence of age, I have no strength to get up. From pity for me, do thou go, moving aside my tail.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसीद नास्ति मे शक्तिरुत्थातुं जरयानघ।  
@@ -437,6 +477,11 @@ _हनुमान्‌जी बोले—_ अनघ! मुझपर क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Being thus addressed by Hanuman, Bhima proud of the strength of his arms, took him for one wanting in energy and prowess, and thought within himself, 'Taking fast hold of the tail, will I send this monkey destitute of energy and prowess, to the region of Yama.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +528,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereat, with a smile he slightingly took hold of the tail with his left hand; but could not move that tail of the mighty monkey.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सावज्ञमथ वामेन स्मयञ्जग्राह पाणिना।  
@@ -502,6 +552,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then with both arms he pulled it, resembling the pole reared in honour of Indra. Still the mighty Bhima could not raise the tail with both his arms. And his eye-brows were contracted up, and his eyes rolled, and his face was contracted into wrinkles and his body was covered with sweat; and yet he could not raise it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +583,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when after having striven, the illustrious Bhima failed in raising the tail, he approached the side of the monkey, and stood with a bashful countenance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +616,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And bowing down, Kunti's son, with joined hands, spake these words, 'Relent thou, O foremost of monkeys; and forgive me for my harsh words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -586,6 +651,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Art thou a Siddha, or a god, or a Gandharva, or a Guhyaka? I ask thee out of curiosity. Tell me who thou art that hast assumed the shape of monkey, if it be not a secret, O long-armed one, and if I can well hear it. I ask thee as a disciple, and I, O sinless one, seek thy refuge.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +708,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon Hanuman said, 'O represser of foes, even to the extent of thy curiosity to know me, shall I relate all at length. Listen, O son of Pandu!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् ते मम परिज्ञाने कौतूहलमरिंदम।  
@@ -657,6 +732,11 @@ _हनुमान्‌जी बोले—_ शत्रुदमन पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lotus-eyed one, I was begotten by the wind-god that life of the world--upon the wife of Kesari. I am a monkey, by name Hanuman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -685,6 +765,11 @@ _हनुमान्‌जी बोले—_ शत्रुदमन पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the mighty monkey-kings, and monkey-chiefs used to wait upon that son of the sun, Sugriva, and that son of Sakra, Vali. And, O represser of foes, a friendship subsisted between me and Sugriva, even as between the wind and fire. And for some cause, Sugriva, driven out by his brother, for a long time dwelt with me at the Hrisyamukh.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -752,6 +837,11 @@ _हनुमान्‌जी बोले—_ शत्रुदमन पा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it came to pass that the mighty son of Dasaratha the heroic Rama, who is Vishnu's self in the shape of a human being, took his birth in this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दाशरथिर्वीरो रामो नाम महाबलः।  
@@ -771,6 +861,11 @@ _हनुमान्‌जी बोले—_ शत्रुदमन पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in company with his queen and brother, taking his bow, that foremost of bowmen with the view of compassing his father's welfare, began to reside in the Dandaka forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -799,6 +894,11 @@ _हनुमान्‌जी बोले—_ शत्रुदमन पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And from Janasthana, that mighty Rakshasa monarch, the wicked Ravana, carried away his (Rama's) queen by stratagem and force, deceiving, O sinless one, that foremost of men, through the agency of a Rakshasa, Maricha, who assumed the form of a deer marked with gem-like and golden spots."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "137 भीमसेन और कर्णका युद्ध �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Hearing the twang of Bhimasena's bow and the sound of his palms, the son of Radha could not brook it, like an infuriated elephant incapable of brooking the roars of an infuriated rival.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्य राधेयः श्रुत्वा ज्यातलनिःस्वनम्।  
@@ -53,6 +58,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Returning for a moment from before Bhimasena, Karna cast his eyes upon those sons of thine that had been slain by Bhimasena, Beholding them, O best of men, Karna became cheerless and plunged in grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Breathing hot and long sighs, he, once more, proceeded against the son of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ताम्रनयनः क्रोधाच्छ्‌वसन्निव महोरगः।  
@@ -113,6 +128,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With eyes red as copper, and sighing in wrath like a mighty snake, Karna then, as he shot his arrows, looked resplendent like the sun scattering his rays. Indeed, O bull of Bharata's race, Vrikodara was then covered with the arrows, resembling the spreading rays of the sun that were shot from Karna's bow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +154,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The beautiful shafts, equipped with peacock-feathers, shot from Karna's bow, penetrated into every part of Bhima's body, like birds into a tree for roosting there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते कर्णचापप्रभवाः शरा बर्हिणवाससः।  
@@ -154,6 +179,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the arrows, equipped with wings of gold, shot from Karna's bow falling incessantly, resembled continuous rows of cranes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णचापच्युता बाणाः सम्पतन्तस्ततस्ततः ।  
@@ -173,6 +203,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So numerous were the shafts shot by Adhiratha's son that, these seemed to issue not from his bow alone but from his standard, his umbrella, and the shaft and yoke and bottom of his car also.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +235,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, Adhiratha's son shot his sky-ranging shafts of impetuous energy, decked with gold and equipped with vulturine feathers, in such a way as to fill the entire welkin with them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खं पूरयन् महावेगान् खगमान् गृध्रवाससः।  
@@ -225,6 +265,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him (thus) excited with fury and rushing towards him like the Destroyer himself, Vrikodara, becoming utterly reckless of his life and prevailing over his foe, pierced him with nine shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +297,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the irresistible impetuosity of Karna as also that dense shower of arrows, Bhima, endued as he was with great prowess, quailed not in fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य वेगमसह्यं स दृष्ट्वा कर्णस्य पाण्डवः।  
@@ -271,6 +321,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Pandu then counteracting that arrowy downpour of Adhiratha's son, pierced Karna himself with twenty other sharp shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +347,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, as Pritha's son himself had before been shrouded by the Suta's son, even so was the latter now shrouded by the former in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव हि स कर्णेन पार्थः प्रच्छादितः शरैः।  
@@ -311,6 +371,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the prowess of Bhimasena in battle, thy warriors, as also the Gharanas, filled with joy; applauded him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +405,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhurisravas, and Kripa, and Drona's son, and the ruler of the Madras, and Uttamaujas and Yudhamanyu, and Kesava, and Arjuna,--these great car-warriors: O king, among both the Kurus and the Pandavas,--loudly cheered Bhima, saying, 'Excellent, Excellent,' and uttered leonine roars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिश्रवाः कृपो द्रौणिर्मद्रराजो जयद्रथः।  
@@ -363,6 +433,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When that fierce uproar, making the hair stand on end rose, thy son Duryodhana, O king, quickly said unto all the kings and princes and particularly his uterine brothers, these words, 'Blessed be ye, proceed towards Karna for rescuing him from Vrikodara, else the shafts shot from Bhima's bow will slay the son of Radha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +469,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye mighty bowmen, strive ye to protect the Suta's son.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा निघ्नन्ति राधेयं भीमचापच्युताः शराः।  
@@ -413,6 +493,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus commanded by Duryodhana, seven of his uterine brothers, O sire, rushing in wrath towards Bhimasena, encompassed him on all sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +519,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Approaching the son of Kunti they covered him with showers of arrows, like clouds pouring torrents of rain on the mountain-breast in the season of rains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समासाद्य कौन्तेयमावृण्वन् शरवृष्टिभिः।  
@@ -453,6 +543,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Excited with wrath, those seven great car-warriors began to afflict Bhimasena, O king, like the seven planets afflicting the moon at the hour of the universal dissolution. The son of Kunti, then, O monarch, drawing his beautiful bow with great force and firm grasp, and knowing that his foes were but men, aimed seven shafts. And lord Bhima in great rage sped at them those shafts, effulgent as solar rays. Indeed, Bhimasena recollecting his former wrongs, shot those shafts as if for extracting the life from out of the bodies of those sons of thine. Those arrows, O Bharata, whetted on stone and equipped with wings of gold, shot by Bhimasena, piercing through the bodies of those Bharata princes, flew into the sky.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +593,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, those arrows winged with gold, piercing through the hearts of thy sons, looked beautiful, O monarch, as they passed into the sky, like birds of excellent plumage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निरस्यन्निव देहेभ्यस्तनयानामसूंस्तव ।  
@@ -537,6 +637,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Decked with gold and covered all over with blood, those arrows, O king, drinking the blood of thy sons passed out of their body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +683,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pierced in their vital limbs by means of those arrows, they fell down on the earth from their cars, like tall trees growing on mountain precipices, broken by an elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते शरैर्भिन्नमर्माणो रथेभ्यः प्रापतन् क्षितौ।  
@@ -597,6 +707,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The seven sons of thine that were thus slain were Satrunjaya, and Satrusaha, and Chitra, and Chitrayudha, and Dridha, and Chitrasena and Vikarna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +734,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Amongst all thy sons thus slain, Vrikodara, the son of Pandu, grieved bitterly from sorrow for Vikarna who was dear to him. And Bhima said, 'Even thus was the vow made by me, viz., that all of you should be slain by me in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +766,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for that, O Vikarna, that thou hast been slain. My vow hath been accomplished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिज्ञेयं मया वृत्ता निहन्तव्यास्तु संयुगे।  
@@ -665,6 +790,11 @@ _संजय कहते हैं—_ राजन्! भीमसेनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O hero, thou camest to battle, bearing in mind the duties of a Kshatriya. Thou wert ever engaged in our good, and especially in that of the king (our eldest brother). It is scarcely proper, therefore, for me to grieve for thy illustrious self.' Having slain those princes, O king, in the very sight of Radha's son, the son of Pandu uttered a terrible leonine roar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -735,6 +865,11 @@ _संजय कहते हैं—_ राजन्! राधानन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That loud shout of the heroic Bhima, O Bharata, informed king Yudhishthira the Just that the victory in that battle was his. Indeed, hearing that tremendous shout of Bhima armed with the bow, king Yudhishthira felt great joy in the midst of that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रवस्तस्य शूरस्य धर्मराजस्य भारत।  
@@ -775,6 +910,11 @@ _संजय कहते हैं—_ राजन्! राधानन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gladdened son of Pandu, then, O king, received that leonine shout of his brother with sounds and other musical instruments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हृष्टमना राजन् वादित्राणां महास्वनैः।  
@@ -794,6 +934,11 @@ _संजय कहते हैं—_ राजन्! राधानन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after Vrikodara, had sent him that message by the sign agreed upon, Yudhishthira, that foremost of persons acquainted with weapons, filled with joy, rushed against Drona in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -819,6 +964,11 @@ _संजय कहते हैं—_ राजन्! राधानन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the other hand, O king, beholding one and thirty of thy sons slain, Duryodhana recollected the words of Vidura.-Those beneficial words spoken by Vidura are now realised! Thinking even so, king Duryodhana was unable to do what he should. All that, during the match at dice, thy foolish and wicked son, with Karna (on his side), said unto the princes of Panchala causing her to be brought into the assembly, all the harsh words, again, that Karna said unto Krishnâ, in the same place, before thyself, O king, and the sons of Pandu, in thy hearing and that of all the Kurus, viz., O Krishna, the Pandavas are lost and have sunk into eternal hell, therefore, choose thou other husbands,--alas, the fruit of all that is now manifesting itself. Then, again, O thou of Kuru's race, diverse harsh speeches, such as sesamum seeds without kernel, etc., were applied by the wrathful sons to those high-souled ones, viz., the sons of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -908,6 +1058,11 @@ _संजय कहते हैं—_ राजन्! राधानन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhimasena, vomiting forth the fire of wrath (which these enraged) and which he had restrained for thirteen years, is now compassing the destruction of thy sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च षण्ढतिलादीनि परुषाणि तवात्मजैः।  
@@ -929,6 +1084,11 @@ _संजय कहते हैं—_ राजन्! राधानन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indulging in copious lamentations, Viduara failed to persuade thee towards peace. O chief of the Bharatas, suffer the fruit of all that with thy sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -970,6 +1130,11 @@ _संजय कहते हैं—_ राजन्! राधानन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art old, patient, and capable of foreseeing the consequences of all acts. Being so, when thou didst yet refuse to follow the counsels of thy well-wishers, it seems that all this is the result of destiny. Do not grieve, O tiger among men! All this is thy great fault. In my opinion, thou art thyself the cause of the destruction of thy sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्मा शुचो नरव्याघ्र तवैवापनयो महान्।  
@@ -990,6 +1155,11 @@ _संजय कहते हैं—_ राजन्! राधानन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O monarch, Vikarna hath fallen, and Chitrasena also of great prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतो विकर्णो राजेन्द्र चित्रसेनश्च वीर्यवान्।  
@@ -1009,6 +1179,11 @@ _संजय कहते हैं—_ राजन्! राधानन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many other mighty car-warriors and foremost ones among thy sons have also fallen. Others, again, among thy sons whom Bhima saw come within the range of his vision, O mighty-armed one, he slew in a trice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1035,6 +1210,11 @@ _संजय कहते हैं—_ राजन्! राधानन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for thee only that I had to see our array scorched in thousands by means of the arrows shot by Pandu's son, Bhima and Vrisha (Karna)!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

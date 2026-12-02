@@ -29,6 +29,11 @@ title_full = "004 कर्णकी सहायतासे समागत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Having thus obtained weapons from him of Bhrigu's race, Karna began to pass his days in great joy, in the company of Duryodhana, O bull of Bharata's race!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णस्तु समवाप्यैवमस्त्रं भार्गवनन्दनात् ।  
@@ -53,6 +58,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once on a time, O monarch, many kings repaired to a self-choice at the capital of Chitrangada, the ruler of the country of the Kalingas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The city, O Bharata, full of opulence, was known by the name of Rajapura. Hundreds of rulers repaired thither for obtaining the hand of the maiden.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रीमद्राजपुरं नाम नगरं तत्र भारत।  
@@ -99,6 +114,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing that diverse kings had assembled there, Duryodhana. also, on his golden car, proceeded thither, accompanied by Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा दुर्योधनस्तत्र समेतान् सर्वपार्थिवान्।  
@@ -118,6 +138,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the festivities commenced in that self-choice, diverse rulers, O best of kings, came thither for the hand of the maiden.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +171,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There were amongst them Sisupala and Jarasandha and Bhishmaka and Vakra, and Kapotaroman and Nila and Rukmi of steady prowess, and Sringa who was ruler of the kingdom females, and Asoka and Satadhanwan and the heroic ruler of the Bhojas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +207,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besides these, many others who dwelt in the countries of the South, and many preceptors (in arms) of the mlechcha tribes, and many rulers from the East and the North, O Bharata, came there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च बहवो दक्षिणां दिशमाश्रिताः।  
@@ -203,6 +238,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them were adorned with golden Angadas, and possessed of the splendour of pure gold. Of effulgent bodies, they were like tigers of fierce might.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चनाङ्गदिनः सर्वे शुद्धजाम्बूनदप्रभाः ।  
@@ -222,6 +262,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After all those kings had taken their seats, O Bharata, the maiden entered the arena, accompanied by her nurse and a guard of eunuchs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +293,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whilst being informed of the names of the kings (as she made her round), that maiden of the fairest complexion passed by the son of Dhritarashtra (as she had passed others before him).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संश्राव्यमाणेषु राज्ञां नामसु भारत।  
@@ -273,6 +323,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana, however, of Kuru's race, could not tolerate that rejection of himself. Disregarding all the kings, he commanded the maiden to stop. Intoxicated with the pride of energy, and relying upon Bhishma and Drona, king Duryodhana, taking up that maiden on his car, abducted her with force. Armed with sword, clad in mail, and his fingers cased in leathern fences, Karna, that foremost of all wielders of weapons riding on his car, proceeded along Duryodhana's rear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +369,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A great uproar then took place among the kings, all of whom were actuated by the desire for fight, 'Put on your coats of mail!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमन्वगाद् रथी खड्‌गी बद्धगोधाङ्गुलित्रवान्।  
@@ -334,6 +394,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the cars be made ready!' (These were the sounds that were heard).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विमर्दः सुमहान् राज्ञामासीद् युयुत्सताम्।  
@@ -353,6 +418,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with wrath, they pursued Karna and Duryodhana, showering their arrows upon them like masses of clouds pouring rain upon a couple of hills.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +466,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As they thus pursued them, Karna felled their bows and arrows on the ground, each with a single arrow. Amongst them some became bowless, some rushed bow in hand, some were on the point of shooting their shafts, and some pursued them, armed with darts and maces. Possessed of great lightness of hands, Karna, that foremost of all smiters, afflicted them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विधनुषः कांश्चित्‌ कांश्चिदुद्यतकार्मुकान्।  
@@ -425,6 +500,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He deprived many kings of their drivers and thus vanquished all those lords of earth. They then themselves took up the reins of their steeds, and saying, 'Go away, go away', turned away from the battle with cheerless hearts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +536,11 @@ _नारदजी कहते हैं—_ भरतश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Protected by Karna, Duryodhana also came away, with a joyous heart, bringing with him the maiden to the city called after the elephant.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

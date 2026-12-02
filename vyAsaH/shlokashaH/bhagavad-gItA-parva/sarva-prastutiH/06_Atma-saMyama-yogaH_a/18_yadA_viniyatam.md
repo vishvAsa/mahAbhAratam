@@ -40,6 +40,11 @@ title = "18 यदा विनियतम्"
 
 6.18 When the mind which usually goes after sense enjoyments, abandons such desires and 'rests on the self alone,' i.e., becomes well-settled on account of discerning unsurpassable good in the self alone and rests there alone steadily, without movement - then, being 'free of yearning for all desires,' one is said to be integrated. He is said to be fit for Yoga.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Then is he called yoga-fit (yukta), untouched by any desire, when the fickle mind (chitta) is firmly planted in ātma.'
+</details>
 </details>
 
 </div>
@@ -118,6 +123,7 @@ yogi which has become Self-absorbed:
 साधनमुक्तम्। तथाच व्याख्यातं प्राक्।
 </details>
 
+
 <details><summary>रामरायः - १८</summary>
 
 यदेति। मनसः केवलात्मस्थितिलाभे सति तदात्मानन्दानुभवव्यग्रतया तन्मनो न बाह्यविषयानुभवसुखमपेक्षते, तुच्छत्वादस्य। अतः सर्वकामेषु निःस्पृहत्वं जायते। य एवंविधो योगी स युक्तः इत्युच्यते विद्वद्भिः, शास्त्रेण वा॥१८॥
@@ -125,6 +131,29 @@ yogi which has become Self-absorbed:
 [^१_३३२]: अत्यन्तमाहाररहितः, सर्वथा गमनरहितश्च न स्यादित्यर्थः। 
 
 [[३३२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When the well-restrained thought is established in the Self only, without longing for any of the objects of desire, then he is said to be a Saint.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यदेति । निरुक्तबहिरङ्गान्तरङ्गसाधनसंपत्त्या तीव्रमोक्षेच्छावैराग्याभ्यां च नित्यं योगमभ्यस्यतो योगिनो यतेर्यदा यस्मिन्काले विनियतं विषयसंबन्धो यथा न स्यात्तथा निरन्तराभ्यासवलेनौकाग्र्यमधिगमितं चित्तमात्मनि नित्यानन्दैकरसे प्रत्यगभिन्ने ब्रह्मण्येवावतिष्ठते सर्ववासनाक्षत्या सर्वकामविध्वस्त्या च स्वयं सदासनावासितं सत्सर्वदा स्वरूप एव तिष्ठति । प्रयत्नेनापि न बाह्यमवलम्बत इत्यर्थः । तदेव विस्पष्टयति—निःस्पृह इति । काम्यन्त इति कामाः शब्दादयस्तेभ्यो यद्वादयस्तद्वा कचिद्विषयीभूतेभ्यः सर्वेभ्यश्च यदाऽयं निःस्पृह इच्छाशून्यो भवति तेषु मिथ्यात्वबुद्ध्या इन्द्रियाणि मनश्च न प्रवर्तयति तदा युक्तो योगारूढ इत्युच्यते पण्डितैरिति शेषः ।  
+योगमारुह्य तिष्ठतो यतेश्चित्तं कथं तिष्ठतीत्याकाङ्क्षायां तच्चित्तस्थितेरुपमानमाह तदनुष्ठितयोगस्यासंप्रज्ञातसमाधित्वं सूचयितुं—
+
+यथेति । आत्मन इति कर्मणि षष्ठी । आत्मन आत्मानं विषयीकृत्य प्रवर्तितं योगं, यद्वा आत्मनः सर्वोपलब्धिसिद्धिसाधनं योगं समाधिं युञ्जतः सादरं नित्यनिरन्तरं समनुतिष्ठतो योगिनो यतेः परमहंसस्य यतचित्तस्य यतं ब्रह्मण्येव ब्रह्माकारेण निश्चलतया सदा स्थापितं चित्तं येन तस्य यतचित्तस्य ब्रह्मण्येव स्थिरीभूतमनसः सैवोपमा उपमीयते अनयेत्युपमा स एव दृष्टान्तः निवातस्थोऽन्तर्गृहस्थो दीपो यथा नेङ्गते न चलति तथा ब्रह्मणि स्थापितं ब्रह्मविच्चित्तं न चलति, ब्रह्मण्येव ब्रह्मात्मना निश्चलीभूय तिष्ठत्ययमेवासंप्रज्ञातः समाधिः । तदुक्तम्—ऽमनसो वृत्तिशून्यस्य निर्विकारात्मना स्थितिः । असंप्रज्ञातनामासौ समाधिर्योगिनां प्रियः ॥ ऽ इति ।  
+एवंलक्षणसंपन्नो यश्चित्तपरिप्राकविशेषः स एव योगो ज्ञातव्य इति वक्तुं तल्लक्षणान्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदेति । यदा यस्मिन्काले स्वचित्तं बाह्यान्तर्व्यापारात् विनियतं निगृहीतं सत् तद्विपरीतब्रह्मात्मन्येवावतिष्ठते तदा दृष्टादृष्टसर्वकामेभ्यो निःस्पृहो भवति स एव युक्तो ब्रह्मनिष्ठ इत्युच्यते ।  
+ब्रह्मात्मनिष्ठचित्तोपमामाह—
+
+यथेति । यतचित्तस्य संयतान्तःकरणस्यात्मनः स्वस्य योगिनः प्रत्यग्रूपस्य परमात्मना योगमैक्यं युञ्जतो भावयतः चित्तं प्रत्यगभिन्नब्रह्मभावापन्नमन्तःकरणं यथा निवातस्थो दीपो नेङ्गते न चलति तथैव कदाचिदपि न चलतीत्यर्थः । स्वव्यतिरेकेण मनःसंकल्पकामकर्मवातप्रचाराभावादेवं चित्तवृत्तिप्रचारदर्शनचतुरैः चित्तदीपयोः योपमीयते सोपमा स्मृता चिन्तितेत्यर्थः ।  
+‘यं संन्यासमिति प्राहुर्योगं तं विद्धि’ इत्यादौ निष्कामकर्मैव योगशब्देनोक्तम् । इदानीं तु ‘युक्ताहारविहारस्य योगो भवति दुःखहा’ इत्यादौ तु प्रत्यगभेदेन ब्रह्मानुसंधानसमाधिरेव योगशब्देनोक्तः । तत्र मुख्ययोगः क इत्यपेक्षायां यथोक्तकर्मयोगस्य चित्तशुद्धिद्वारा ज्ञानप्राप्तावुपायत्वादुपेयभूतसमाधियोगस्य मत्प्राप्तावन्तरङ्गत्वात् अयमेव मुख्ययोग इत्याह—यत्रेति त्रिभिः ।
 </details>
 </details>
 
@@ -143,6 +172,11 @@ yogi which has become Self-absorbed:
 ॥6.18॥ आत्मान्येवावतिष्ठते इत्यत्र स्वस्मिन्नेवेति प्रतीतिनिरासायाह
 **आत्मनी**ति। अन्यथा ज्ञात्वा मामित्यादिविरोधः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+When the mind completely restrained (from other objects) stands in Atman alone and when he ceases to thirst after all the desires, he is then said to be accomplished of Yoga.
+</details>
 </details>
 
 </div>
@@ -158,6 +192,23 @@ yogi which has become Self-absorbed:
 <details><summary>शङ्करनारायणः</summary>
 
 6.18 Yada etc. The distinguishing mark of this man of Yoga is : Havnig his mind controlled in nothing but the Self, he does not crave at all \[for anything\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यदा विनियतं चित्तमात्मन्येवावतिष्ठते ।  
+निःस्पृहः सर्वकामेभ्यो युक्त इत्युच्यते तदा ॥ १९ ॥
+
+यदा, अस्य योगिनः समाध्यभ्यासकाष्ठां प्राप्तस्य चित्तं  
+विनियतं
+
+प्. १४५) निगृहीतं सत् सम्प्रज्ञातसमाधिभूमिका  
+वितर्कविचारानन्दास्मितानुगता अतिक्रान्तं सत् स्थूलसूक्ष्मेषु  
+ध्येयेषु लब्धसंयमत्वात् तानि त्यक्त्वा एकस्मिन् ध्येये आत्मन्येव  
+स्वभाव एव अवतिष्ठते, अवस्थितिं प्रतिष्ठां संयमं लभते, तदा  
+तस्यां दशायामात्मैकारामत्वात् सर्वेभ्यो व्यतिरिक्तेभ्यो भोगेभ्यः  
+स्पृहारहितो निरभिकाङ्क्षः सन्नसौ युक्तः सम्पन्ननिर्बीजसमाधिः इति  
+उच्यते ॥ १९ ॥
 </details>
 </details>
 
@@ -234,6 +285,16 @@ yogi which has become Self-absorbed:
 सर्वकामेभ्यः from all (objects of) desires; युक्तः united; इति thus;
 उच्यते is said; तदा then.Commentary Perfectly controlled mind The mind with onepointedness.When all desires for the objects of pleasure seen or unseen die; the mind becomes very peaceful and rests steadily in the Supreme Self within. As the Yogi is perfectly harmonised; as he has attained to oneness with the Self and as he has become identical with Brahman; sense phenomena and bodily affections do not disturb him. He is conscious of his immortal; imperishable and invincible nature.Yukta means united (with the Self) or harmonised or balanced. Without union with the Self neither harmony nor balance nor Samadhi is possible.
 (Cf.V.23VI.8)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When the mind, well-controlled, remains fixed in the Self alone, and one is free from craving for all enjoyments, then one is said to have attained Yoga.
+</details>
+
+<details><summary>Telang</summary>
+
+When (a man's) mind well restrained becomes steady upon the self alone, then he being indifferent to all objects of desire, is said to be devoted.
 </details>
 </details>
 

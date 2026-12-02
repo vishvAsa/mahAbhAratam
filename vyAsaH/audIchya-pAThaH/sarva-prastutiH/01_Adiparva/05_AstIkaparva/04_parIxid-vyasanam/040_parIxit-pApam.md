@@ -35,6 +35,13 @@ title_full = "040 जरत्कारुकी तपस्या, राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Saunaka said, 'O son of Suta, I desire to know the reason why the illustrious Rishi whom thou hast named Jaratkaru came to be so called on earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरत्कारुरिति ख्यातो यस्त्वया सूतनन्दन।  
@@ -69,6 +76,13 @@ _शौनकजीने पूछा—_ सूतनन्दन! आपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee to tell us the etymology of the name Jaratkaru.'
+
+"Sauti said, 'Jara is said to mean waste, and Karu implies huge. This Rishi's body had been huge, and he gradually reduced it by severe ascetic penances. For the same reason, O Brahmanas, the sister of Vasuki was called Jaratkaru.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरेति क्षयमाहुर्वै दारुणं कारुसंज्ञितम्।  
@@ -97,6 +111,11 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! ज�
 
 वासुकेर्भगिनी तथेति तादृश्येव। अभर्तृकाया युवत्याः शरीरक्षेपणमेव श्रेयस्करमिति भावः॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शरीरं कारु तस्यासीत् इत्यत्र तस्य ऋषेः क्षुत्पिपासाद्यायासदातृत्वात् शरीरमेव कारागृहवत् कारु दारुणमासीदिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -106,6 +125,13 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The virtuous Saunaka, when he heard this, smiled and addressing Ugrasravas said, 'It is even so.'
+
+Saunaka then said, 'I have heard all that thou hast before recited.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +154,11 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! ज�
 
 प्राहसत् अतिजीर्णयोरपि ब्रह्मचर्यविनाशः प्रसक्त इत्याश्चर्ये मत्वेति भावः। आमन्त्र्य हे उग्रश्रव इति सम्बोध्य। उपपन्नं युक्तम्। यत्तुल्यवयोरुपयोर्विवाह इति भावः॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उग्रश्रवसमामन्त्र्य इत्यत्र उग्रश्रवसं सूतम् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -143,6 +174,13 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire to know how Astika was born.'
+
+Sauti, on hearing these words, began to relate according to what was written in the Sastras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +216,11 @@ _शौनकजी बोले—_ सूतपुत्र! आपने प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'Vasuki, desirous of bestowing his sister upon the Rishi Jaratkaru, gave the snakes (necessary) orders.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संदिश्य पन्नगान् सर्वान् वासुकिः सुसमाहितः।  
@@ -197,6 +240,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But days went on, yet that wise Muni of rigid vows, deeply engaged in ascetic devotions, did not seek for a wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +267,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That high-souled Rishi, engaged in studies and deeply devoted to asceticism, his vital seed under full control, fearlessly wandered over the whole earth and had no wish for a wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +300,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Afterwards, once upon a time, there was a king, O Brahmana, of the name of Parikshit, born in the race of the Kauravas. And, like his great-grandfather Pandu of old, he was of mighty arms, the first of all bearers of bows in battle, and fond of hunting.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +351,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the monarch wandered about, hunting deer, and wild boars, and wolves, and buffaloes and various other kinds of wild animals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगान् विध्यन् वराहांश्च तरक्षून् महिषांस्तथा।  
@@ -333,6 +396,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One day, having pierced a deer with a sharp arrow and slung his bow on his back, he penetrated into the deep forest, searching for the animal here and there, like the illustrious Rudra himself of old pursuing in the heavens, bow in hand, the deer which was Sacrifice, itself turned into that shape, after the piercing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव भगवान् रुद्रो विद्‌ध्वा यज्ञमृगं दिवि।  
@@ -354,6 +422,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No deer that was pierced by Parikshit had ever escaped in the wood with life. This deer, however wounded as before, fled with speed, as the (proximate) cause of the king's attainment to heaven. And the deer that Parikshit--that king of men--had pierced was lost to his gaze and drew the monarch far away into the forest. And fatigued and thirsty, he came across a Muni, in the forest, seated in a cow-pen and drinking to his fill the froth oozing out of the mouths of calves sucking the milk of their dams. And approaching him hastily, the monarch, hungry and fatigued, and raising his bow, asked that Muni of rigid vows, saying, 'O Brahmana, I am king Parikshit, the son of Abhimanyu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +469,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A deer pierced by me hath been lost. Hast thou seen it?' But that Muni observing then the vow of silence, spoke not unto him a word. And the king in anger thereupon placed upon his shoulder a dead snake, taking it up with the end of his bow. The Muni suffered him to do it without protest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिश्रान्तः पिपासार्त आससाद मुनिं वने।  
@@ -429,6 +507,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he spoke not a word, good or bad.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य स्कन्धे मृतं सर्पं क्रुद्धो राजा समासजत्।  
@@ -454,6 +537,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king seeing him in that state, cast off his anger and became sorry. And he returned to his capital but the Rishi continued in the same state.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +569,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The forgiving Muni, knowing that the monarch who was a tiger amongst kings was true to the duties of his order, cursed him not, though insulted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि तं राजशार्दूलं क्षमाशीलो महामुनिः।  
@@ -506,6 +599,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That tiger amongst monarchs, that foremost one of Bharata's race, also did not know that the person whom he had so insulted was a virtuous Rishi. It was for this that he had so insulted him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि तं राजशार्दूलस्तथा धर्मपरायणम्।  
@@ -525,6 +623,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"That Rishi had a son by name Sringin, of tender years, gifted with great energy, deep in ascetic penances, severe in his vows, very wrathful, and difficult to be appeased.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +684,13 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At times, he worshipped with great attention and respect his preceptor seated with ease on his seat and ever engaged in the good of creatures.
+
+"And commanded by his preceptor, he was coming home when, O best of Brahmanas, a companion of his, a Rishi's son named Krisa in a playful mood laughingly spoke unto him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन समनुज्ञातो ब्रह्मणा गृहमेयिवान्।  
@@ -599,6 +709,12 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 
 संरम्भात् क्रोधावेशात् कोपनस्तीक्ष्णः॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सख्योक्तः क्रीडमानेन इत्यत्र क्रीडमानेन सख्या कृशेन कृशनामकेन ऋषिपुत्रेण सह चर्मार्थं कृष्णाजिनार्थं संरब्धः कुपितः चर्म देहीत्युक्ते न दिशतीति कुपित इति यावत् । अतीव कोपनः शृङ्गी हसता तेन उक्तः वक्ष्यमाणप्रकारेणोक्तः इति योजना ।  
+विद्धोऽयान्नष्टवान् मृग इत्यत्र विद्धः मृगः नष्टवान् ‘नश दर्शने’ इति धातोंः नष्टम् अदर्शनं तद्वान् सन्; अयात् गतवानिति योजना ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -613,6 +729,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sringin, wrathful and like unto poison itself, hearing these words in reference to his father, blazed up in rage.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -633,6 +754,11 @@ _कृशने कहा—_ शृंगिन्! तुम बड़े त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And Krisa said, 'Be not proud, O Sringin, for ascetic as thou art and possessed of energy, thy father bears on his shoulders a dead snake. Henceforth speak not a word to sons of Rishis like ourselves who have knowledge of the truth, are deep in ascetic penances, and have attained success. Where is that manliness of thine, those high words of thine begotten of pride, when thou must have to behold thy father bearing a dead snake?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +799,11 @@ _कृशने कहा—_ शृंगिन्! तुम बड़े त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of all the Munis, thy father too had done nothing to deserve this treatment, and it is for this that I am particularly sorry as if the punishment were mine.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

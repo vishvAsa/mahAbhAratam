@@ -40,6 +40,11 @@ title = "33 सदृशञ् चेष्टते"
 
 3.33 Such and such is the nature of the self, which is different from the Prakrti - this has to be always contemplated upon: thus declare the Sastras. Even a person who knows this, acts in relation to material objects only according to his own nature, i.e., guided by his old subtle impressions. How is this; 'All beings follow their nature.' Beings in conjunction with non-conscient matter, all follow only subtle impressions which have continued to come from time immemorial. What can the control enjoined by Sastras, do to these beings who follow their subtle impressions; Sri Krsna expounds the way by which individuals are overpowered to follow their respective natures:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Even the jñāni follows the bent of his naturefootnote{Nature here means the sum of tendencies, dispositions, tastes, inclinations &c., which are seen to evoke in each individual,—the man thus apparently unaccountably differing from another,—the varieties so exhibited being accounted for by the habits formed in previous births, which eventuate in the present birth. (Read my Articles on ‘Predestination and Free-will.’ In the Theosophist, 1896-97).}; all creatures follow naturefootnote{Nature here means the sum of tendencies, dispositions, tastes, inclinations &c., which are seen to evoke in each individual,—the man thus apparently unaccountably differing from another,—the varieties so exhibited being accounted for by the habits formed in previous births, which eventuate in the present birth. (Read my Articles on ‘Predestination and Free-will.’ In the Theosophist, 1896-97).}; what can (Ṣāstra)-restriction avail?’.
+</details>
 </details>
 
 </div>
@@ -143,6 +148,7 @@ effort, therefore the following is being stated:
 भावः।
 </details>
 
+
 <details><summary>रामरायः - ३३</summary>
 
 सदृशमिति। परमतमिति। नास्तिकादिमतं शैवादिमतं वेत्यर्थः। ज्ञानवानपि स्वस्याः प्रकृतेः सदृशं चेष्टते। सदृशमनुरूपं कर्म चेष्टते करोति। सदृशं यथा तथा चेष्टते व्याप्रियते इति वा। भूतानि प्रकृतिं यान्ति, प्रकृतिपरतन्त्राणीत्यर्थः। ननु धीरो निगृह्णीयात् प्रकृतिम्? अत आह— निग्रहः किं करिष्यतीति। प्रकृतिविषयो निग्रहो व्यर्थ इत्यर्थः। मम वेति। ईश्वरस्यापीत्यर्थः। 
@@ -150,6 +156,24 @@ effort, therefore the following is being stated:
 [[१८६]]
 
 अयमाशयः— प्राग्जन्मनि येन पुरुषेण यो धर्मोऽधर्मो वा सम्पादितः, स हि संस्काररूपेण तदात्मनि वर्तते। जन्मान्तरपरि- ग्रहे तु स उद्बुद्धःसन् तं पुरुषं स्वानुगुणं सत्कर्मणि दुष्कर्मणि वा प्रवर्तयति; न तु तन्निरोधे सामर्थ्यमस्तीश्वरस्य जीवस्य वा, ईश्वरेणैव तस्य तादृशसामर्थ्यस्य दत्तत्वात् , जीवस्य च स्वत एवाशक्तत्वादिति॥३३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Even the man of knowledge acts in conformity with his own nature; (all) beings follow (their) nature; what shall coercion avail?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सदृशमिति । नित्यनिरन्तरब्रह्मनिष्ठानिर्मूलितसर्ववासनाग्रन्थिरपि ब्रह्मवित्प्राणत्राणहेतुतयाऽविशिष्टायाः स्वस्याः प्रकृतेर्वासनायाः सदृशमनुरूपमेवाहारादौ चेष्टते । तानि ग्रहीतुं न शक्नोति शरीरस्थितिहेतोः प्रकृतेर्दुर्নিবারत्वात् । एवं ब्रह्मनिष्ठया प्रकृतिमतीत्य तिष्ठतो जितेन्द्रियस्य ब्रह्मविदोपि प्रकृत्यनुवर्तित्वे सत्यवशिष्टानां मूढानां किमु वक्तव्यमित्याशयेनाह—प्रकृतिमिति । सुखदुःखयोरनुभूत्यै स्वस्वकर्मणा भवन्तीति भूतानि सर्वे प्राणिनः स्वस्वजात्यनुरूपेण नानाक्रियानिर्वृत्तिहेतुभूता प्रकृतिं रागद्वेषादिगुणवतीं वासनात्मिकां यान्ति स्वस्वप्रकृत्यनुरूपेण रागद्वेषाभ्यां नानारूपं चेष्टन्त एव न प्रकृत्यधीनास्तूष्णीं स्थातुं क्षणमपि शक्नुवन्त्यतो वयं न किंचित्कुर्म इति निग्रहस्तात्कालिकेन्द्रियनिरोधः किं करिष्यति । रागादिदोषवत्स्वकीयप्रकृतिवेगेन सर्वस्यापि चेष्टितव्ये सति नाहं किंचित्करोमीति नियमो व्यर्थ इत्यर्थः ।  
+ननु सर्वस्यापि प्राणिजातस्य रागद्वेषात्मिकया प्रकृत्या ग्रस्तत्वे त्वन्मतानुसारिणामप्युक्तलक्षणप्रकृतिग्रस्तत्वात्त्वदुक्ते कर्मयोगे कथं तेषां प्रवृत्तिर्घटेतेत्याकाङ्क्षायां रागद्वेषयोः समीचीनत्वासमीचीनत्वबुद्धिमूलकत्वात् ‘न द्वेष्ट्यकुशलं कर्म कुशले नानुषज्जते’ इति न्यायेन ईश्वराराधनात्मके कर्तव्ये विध्युक्ते कर्मणि कुशलत्वाऽकुशलत्वबुद्धिपरित्यागे रागद्वेषयोरनवकाश इति सूचयितुं रागद्वेषयोः स्थितिं तन्निवृत्तिप्रकारं तयोर्बन्धकत्वं चाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सदृशमिति । पूर्वजनिकृतशुभाशुभकर्मसंस्कारतो वर्तमानजन्मनि तद्वासनाऽभिव्यक्तेः प्रकृतत्वात् प्रकृतिरित्युच्यते । तस्या वासणारूपायाः स्वप्रकृतेः सदृशमनुरूपं चेष्टते । एवं प्रकृतिगुणदोषानभिज्ञः चेष्टतां नाम, न तज्ज्ञ इति तत्राह-ज्ञानवानपीति । मिथ्याभूता प्रकृतिरिति ज्ञानं यस्य सो ऽपि चेष्टते । अपिशब्दस्वारस्यात् प्रकृतिगुणदोषविचारवैकल्येन  
+सदसत्पदार्थविवेकाकुशलो ऽज्ञो लोकः चेष्टत इति किमु वक्तव्यमिति द्योत्यते । भूतानां स्वतन्त्रत्वेन स्वप्रकृतिवशता नोचितेति तत्राह—यान्तीति । इन्द्रियद्वयानिग्रहाविर्भूतानन्तकोटिजन्मनिदानवासना रूपप्रकृतिवशमनिच्छ - न्त्यपि तद्द्दशं प्राप्य तया मोमुह्यमानानि सन्ति प्रकृतितो भवन्ति प्रकृतौ तिष्ठन्ति प्रकृतावेव निधनं यान्तीति भूतानीत्युच्यन्ते । तानि भूतानि स्वां स्वां प्रकृतिं यान्ति तेषां स्वाज्ञानकवलितस्वज्ञानत्वेनासमर्थत्वात् । तथा ऽपि तैः प्रकृतिर्निग्राह्येति तत्राह—निग्रह इति । तैः कृतप्रकृतिनिग्रहोपायभूतेन्द्रियनिग्रहः किं करिष्यति ? प्रकृत्युन्मूलनाय मदुक्तनिष्ठाद्वयबहिर्मुखेण त्वया ऽन्येन वा स्वव्यतिरेकेण मिथ्याभूता ऽपि प्रकृतिर्दुर्निग्रहेत्यर्थः । प्रकृत्युन्मूलनाय त्वया किमुक्तमिति चेदुच्यते । स्वातिरिक्तसत्ताशून्यानन्तकोटिजन्मवासनाऽऽत्मकप्रकृतिनिग्रहाय खलु सर्वज्ञेन मया सर्वेन्द्रियनिग्रहसहकृतमदाराधनलक्षणनिष्कफ़िएल्द्सामकर्मनिष्ठा नैष्कर्म्यलक्षणप्रत्यगभिन्नब्रह्मनिष्ठा चेत्युपायोपेयभेदेन निष्ठाद्वयं प्रकटितम् । तत्रोपायभूतनिष्कामकर्मनिष्ठानां स्वाधिष्ठेयप्रकृतेरर्धशो निगृह्यते । सरूपविलयमश्नुत इत्यर्थः । प्रकृतेः सरूपविलयाविर्भूतचित्तशुद्धिगम्यसर्वकर्मसंन्यास लक्षणब्रह्मात्मज्ञाननिष्ठानां स्वाधिष्ठेयप्रकृतिः निःशेषं निगृह्यते । विरूपविलयमश्नुत इत्यर्थः । मदुक्तनिष्ठाद्वयानुवर्तिषु प्रकृतिनिग्रहोपायः फलवान् । मच्छासनपराङ्मुखत्वेनोपेक्षणीयेषु निग्रहः प्रकृतिनिग्रहोपायः किं करिष्यति ? तेषां दुर्लभत्वान्न किमपीत्यर्थः ।  
+सर्वस्य प्रकृतिसदृशं प्रवृत्तत्वेन प्रकृतिशून्यपुरुषस्य दुर्लभत्वात् पुरुषप्रयत्नस्याकिंचित्करत्वेन विधिनिषेधबोधकशास्त्रानर्थक्यं स्यादिति तत्राह—
 </details>
 </details>
 
@@ -171,6 +195,11 @@ effort, therefore the following is being stated:
 स्वस्या इति प्रातिस्विकत्वमुच्यते इत्यत आह **प्रकृति**रिति तत्कार्यौ
 रागद्वेषौ उपलक्ष्येते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Even the man of knowledge behaves in conformity with his own nature; beings go (back) to their own nature; and what shall the restraint (of mind) avail?
+</details>
 </details>
 
 </div>
@@ -186,6 +215,32 @@ effort, therefore the following is being stated:
 <details><summary>शङ्करनारायणः</summary>
 
 3.33 Sadrsam etc. There is hardly any difference in the wordly activities like eating etc., of him who is a man of wisdom. But he too acts only in conformity to the Sattva, etc., just knowing in this manner : 'Because the elements like the Earth etc. get absorbed into the prakrti; and the Self is also a non-doer and ever-freed; therefore the erradication of birth etc., are for whose sake ;' Then how can there be bondage at all \[for a man of worldly life\] ; That is as follows, it is said :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. ८३) सदृशं चेष्टते स्वस्याः प्रकृतेर्ज्ञानवानपि ।  
+प्रकृतिं यान्ति भूतानि निग्रहः किं करिष्यति ॥ ३३ ॥
+
+इह सर्वः कश्चित् देहवाननादिप्रबन्धप्रवृत्तया प्रकृत्या  
+सम्बद्धः । यतः सर्वस्य शरीरेन्द्रियविषयादिकं सर्वमेव त्रिगुणम्,  
+अतो ज्ञानवानपि आविर्भूतदेहदेहिविवेकप्रज्ञोऽपि पुरुषः स्वस्याः  
+तेन तेन प्रकारेण शरीराद्यारम्भकतया  
+परिणतत्वादात्मीयत्वमापन्नायाः प्रकृतेः ईश्वरेच्छया  
+जगत्कारणभावेन उद्भाविताया गुणत्रयात्मिकाया अविद्यायाः  
+सदृशम् अनुरूपं चेष्टते व्यवहरति । किमनेन उक्तं भवति ।  
+दृष्टतत्त्वोऽपि प्रकृत्यारब्धशरीरादित्वात् मनोवाक्कायैर्यत् किंचित्  
+कर्म आचरति, तत् त्रिगुणमेव उपपद्यते । तथाविधं च तत्कर्म  
+ज्ञानवता अपि अशक्यपरिहारमिति प्रागपि प्रतिपादितम् । इत्थं  
+सर्वभूतानि प्रकृतिं स्वस्वभावं यान्ति सर्वथा तामेव आश्रयन्ते,  
+नतु तद्व्यतिरिक्तत्वेन श्वसितुं, स्पन्दितुं वापि उत्सहन्ते । ततो निग्रहः  
+नेदं स्वजातिविहितं कर्म अहं करिष्यामीति नियमः किं करिष्यति इति  
+प्राक्प्रतिपादितप्रकारेण सर्वकर्मप्रतिषेधस्य अशक्यत्वादकिंचित्कर  
+एव भविष्यति, यदिवा निग्रहोऽपि कर्मैव, अतश्च  
+हानोपादाननिबन्धनत्वात् रागद्वेषानुविद्धं सत् गुणात्मकत्वात्  
+प्राकृतमेव सम्पद्यते, इत्येवमपि अकिञ्चित्करो निग्रहः ॥ ३३ ॥
+
+इत्थमपरिहार्ये कर्मणि ज्ञानवान् मुमुक्षुः किं कुर्यादित्याह
 </details>
 </details>
 
@@ -269,6 +324,16 @@ effort, therefore the following is being stated:
 3.33 सदृशम् in accordance; चेष्टते acts; स्वस्याः of his own; प्रकृतेः
 of nature; ज्ञानवान् a wise man; अपि even; प्रकृतिम् to nature; यान्ति
 follow; भूतानि beings; निग्रहः restraint; किम् what; करिष्यति will do.Commentary He who reads this verse will come to the conclusion that there is no scope for mans personal exertion. It is not so. Read the following verse. It clearly indicates that man can coner Nature if he rises above the sway of RagaDvesha (love and hatred).The passionate and ignorant man only comes under the sway of his natural propensities; and his lower nature. He cannot have any restraint over the senses and the two currents of likes and dislikes. The seeker after Truth who is endowed with the four means; and who is constantly practising meditation can easily control Nature. (Cf.II.60V.14XVIII.59).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even a wise man acts according to his own disposition; beings follow (their) nature; what can restraint do?
+</details>
+
+<details><summary>Telang</summary>
+
+Even a man of knowledge acts consonantly to his own nature. All beings follow nature. What will restraint effect?
 </details>
 </details>
 

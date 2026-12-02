@@ -44,6 +44,11 @@ title = "06 कर्षयन्तः शरीरस्थम्"
 
 17.5 - 17.6 'Those men who perform terrible pernances not enjoined by the Sastras' - this is illustrative of sacrifices etc., of a similar nature. Those who perform sacrifices, etc., sacrifices which are not enjoined by the Sastras and demand much exertion, those who are possessed of 'ostentation and conceit and are goaded by sensual desire, attachment and passion' - they torture the group of elements such as earth etc., in their bodies. They also torture the individual self which is a part of Myself and is within their bodies. Those who perform such sacrifices etc., know them to be demoniacal in their resolves. The resolve of demons is demoniac resolve. The demons are those who act contrary to My ;ndments. Since they act contrary to My ;ndments, they do not have even a iota of joy, but as stated earlier, they fall a prey to a multitude of calamities. 'They fall into a foul Naraka' (16.16). Now, Sri Krsna, resuming the subject, details the differences according to the Gunas with reference to sacrifice, etc., enjoined by the Sastras. To begin with, he describes three kinds of food, since the growth of Sattva etc., has its source in food, as Srutis declare thus: 'For my dear, the mind consists of food' (Cha. U., 6.5.4) and 'when the food is pure, the man becomes pure' (Cha. U., 7.26.2).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Those fools molest the group of elements imbedded in the body, and Me too planted therein. Know them to be of demon-nature.'
+</details>
 </details>
 
 </div>
@@ -147,6 +152,7 @@ only those born of sattva.
 कर्मणैवासुरत्वात्तानसुरान्विद्धीति साक्षान्नोक्तमिति च द्रष्टव्यम्।
 </details>
 
+
 <details><summary>रामरायः - ६</summary>
 
 कर्शयन्त इति। कृशीकुर्वन्तः पीडयन्तः, स्वस्वव्यापारनिर्वर्तनाक्षमं कुर्वन्त इत्यर्थः। न हीन्द्रियाणां शरीरस्येव स्वरूपतः कार्श्यं सम्भवति। [^१_८२८]शरीरस्थत्वविशेषणादाह— भूतग्रामं करणसमुदायमिति। करणानि समनस्कानीन्द्रियाणि। अचेतस इति। चेतनानां चेतोराहित्यासम्भवादाह— अविवेकिन इति। साक्षिभूतमिति। साक्षितया प्रत्यग्रूपेण स्थितमित्यर्थः। नारायणमिति। परमात्मानम्। असुरनिश्चयानिति। दम्भाहङ्कारपरपीडनादीनामसुरधर्मत्वादिति भावः।‘आसुरनिश्चयान्’ [^२_८२८]इति रामानुजीयपाठस्तु अणो वैयर्थ्यादुपेक्ष्यः ॥६॥
@@ -154,6 +160,17 @@ only those born of sattva.
 [^१_८२८]: भूतसमुदायस्य शरीरस्थत्वविशेषणात् इन्द्रियरूपेण परिणतः स विवक्षित इति करणसमुदायः फलितार्थ इति भावः। 
 
 [^२_८२८]: मूले ‘असुरनिश्चयान्’ इति रा. पाठः भाति। अद्यत्वे तु ‘आसुर- निश्चयान्’ इत्येव पाठः सर्वत्र उपलभ्यते।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Weakening all the elements in the body—fools they are—and Me who dwell in the body within; know thou these to be of demoniac resolves.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कर्शयन्त इति । श्रुतिस्मृती हि भगवच्छासनरूपे, तयोश्चेतो येषां न विद्यते ते खल्वचेतसो मन्दप्रज्ञा अविवेकिनः अत्यन्ततामसाः पुरुषाः ; शीर्यत इति शरीरम्, तस्मिन् शरीरे तिष्ठतीति शरीरस्थो भूतग्रामो भूतसमुदयः, तं करणग्रामं तद्भावाभावप्रकाशकत्वेन शरीरस्यान्तः हृदये तिष्ठामीत्यन्तःशरीरस्थः, तं मां चान्तःशरीरस्थं मिथ्याकामाभिनिवेशतो मुधोपवासादिभिः कर्शयन्तो ये तपश्चरन्ति तानसुराणां निश्चयो येषां तानासुरनिश्चयान् परिहरणार्थं विद्धि । मच्छातसनरूपश्रुतिस्मृत्युक्तस्वाश्रमाचारवैरल्यातो मद्भावविकलतया देहादावात्मत्वात्मीयत्वाभिमानो मत्कर्शनमित्यर्थः ।  
+आहारयज्ञतपोदानानां सात्त्विकादिभेदं दर्शयति—आहार इत्यादिभिस्त्रयोदशभिः—
 </details>
 </details>
 
@@ -185,6 +202,11 @@ only those born of sattva.
 प्रकरणात्तामसनिश्चयानिति वक्तव्यम्; आसुरनिश्चयानिति कथमुक्तं इत्यत आह --
 **देवास्त्वि**ति। सात्त्विका देवाः देवपर्यायवाच्याः प्रोक्ताः।
 राजसास्तामसाश्च दैत्याः दैत्यपर्यायवाच्याः प्रोक्ता इत्यर्थः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The indiscriminate souls belittling all the divine beings in the body as well as Myself seated (as the Ruler) within the body,—such people, do thou know to be of Asura persuasion.
 </details>
 </details>
 
@@ -277,6 +299,11 @@ only those born of sattva.
 
 17.6 कर्षयन्तः torturing; शरीरस्थम् dwelling in the body; भूतग्रामम् all the elements; अचेतसः senseless; माम् Me; च and; एव even; अन्तःशरीरस्थम्
 who dwells in the body within; तान् them; विद्धि know; आसुरनिश्चयान् to be of demoniac resolves.Commentary Bhutagramam The aggregate of all the elements composing the body.Elements Organs.Mam Me Vaasudeva; the witness of their thoughts and deeds.He who thus tortures Me disregards My teachings entirely.Achetasah Senseless; unintelligent; having no discrimination.
+</details>
+
+<details><summary>Telang</summary>
+
+Know those to be of demoniac convictions, who practise fierce penance not ordained by scripture; who are full of ostentatiousness and egoism, and of desire, attachment, and stubbornness; who are without discernment; and who torment the groups of organs in (their) bodies, and me also seated within (those) bodies.
 </details>
 </details>
 

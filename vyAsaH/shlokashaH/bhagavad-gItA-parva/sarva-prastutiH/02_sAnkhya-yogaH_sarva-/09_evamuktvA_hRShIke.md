@@ -51,6 +51,11 @@ title = "09 एवमुक्त्वा हृषीकेशम्"
 2.9 - 2.10 Sanjaya said Thus, the Lord, the Supreme Person, introduced the Sastra regarding the self for the sake of Arjuna - whose natural courage was lost due to love and compassion in a misplaced situation, who thought war to be unrighteous even though it was the highest duty for warriors (Ksatriyas), and who took refuge in Sri Krsna to know what his right duty was -, thinking that Arjuna's delusion would not come to an end except by the knowledge of the real nature of the self, and that war was an ordained duty here which, when freed from attachment to fruits, is a means for self-knowledge. Thus, has it been said by Sri Yamunacarya: 'The introduction to the Sastra was begun for the sake of Arjuna, whose mind was agitated by misplaced love and compassion and by the delusion that righteousness was unrighteousness, and who took refuge in Sri Krsna.' The Supreme Person spoke these words as if smiling, and looking at Arjuna, who was thus overcome by grief resulting from ignorance about the real nature of the body and the self, but was nevertheless speaking about duty as if he had an understanding that the self is distinct from the body, and while he (Arjuna), torn between contradictory ideas, had suddenly become inactive standing between the two armies that were getting ready to fight. Sri Krsna said, as if in ridicule, to Arjuna the words beginning with, 'There never was a time when I did not exist' (II. 12), and ending with 'I will release you from all sins; grieve not!' (XVIII. 66) - which have for their contents the real nature of the self, of the Supreme Self, and of the paths of work
 (Karma), knowledge (Jnana) and devotion (Bhakti) which constitute the means for attaining the highest spiritual fulfilment.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+So speaking to Hṛishīkeṣa,footnote{See note 2, p: 13 (a name of God).} Guḍākeṣafootnote{Epithetic for Arjuna meaning "the Sleepless."} the Harasser of foes, saying to Govindafootnote{Govinda: vide note 3, p. 18.} : 'I will not fight', kept silent. Strange indeed!
+</details>
 </details>
 
 </div>
@@ -124,9 +129,27 @@ starts from 2.10.
 सूचितम्।
 </details>
 
+
 <details><summary>रामरायः - ९</summary>
 
 एवमिति। परन्तपो गुडाकेशः एवं हृषीकेशं प्रति उक्त्वा, ततः अहं न योत्स्ये युद्धं नैव करिष्ये इति च गोविन्दं प्रति उक्त्वा तूष्णीं बभूव जोषमाप। हेति विस्मये। एतेन - ‘अहिंसा परमो धर्मः’ इति शास्त्राद्, आचार्यादिद्विजोत्तममारणस्य ब्रह्महत्याहेतुत्वाच्च, क्षणिकराज्यसुखापेक्षया युद्धकरणं मम सुतराम् अधर्म एवेति, परिव्राजकब्राह्मणवद् भिक्षाटनमेव धर्म इति च पार्थस्याशयः स्फुटं गम्यते॥९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having spoken thus to Hrishîkesa, Gudâkesa, the tormenter of foes, said to Govinda, ‘I will not fight,’ and verily remained silent.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+संजय उवाच एवमिति । परंतपः शत्रुतापनोऽपि गुडाकेशः । नामैकदेशे नामग्रहणम् । गुडो लगुडो दण्डस्तद्वद्दीर्घा आसमन्तात्समाश्च केशाः शिरोजा यस्य स गुडाकेशोऽर्जुनः गोविन्दं गोभिर्वेदान्तवाक्यैरेव विन्द्यते लभ्यत इति गोविन्दस्तं हृषीकेशं स्वजनहिंसाया अत्यन्तशोकहेतुत्वान्नाहं योत्स्ये इत्येवमुक्त्वा तूष्णीं बभूव ह । पुनर्न किंचिद्वभाष इत्यर्थः ।  
+ऽयच्छ्रेयः स्यान्निश्चितं ब्रूहि तन्मेऽ इति पृष्टः श्रीभगवान् शोचन्तं तं दृष्ट्वा किमुक्तवानित्याकाङ्क्षायामाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एवमिति । दृष्ट्वेमं स्वजनम् इत्याद्येवमुक्तप्रकारेण गुडाकेशो ऽर्जुनः स्वयं परंतपो ऽपि हृषीकेशमुक्त्वा पुनर्गोविन्दं परपक्षैः कदाचिदपि न योत्स्य इत्युक्त्वा च समाध्याविष्ट इव तूष्णीं बभूव ह किल ।  
+ततः किमित्यत आह—
 </details>
 </details>
 
@@ -146,6 +169,11 @@ starts from 2.11.
 ॥2.9॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Sanjaya said:—Having thus spoken to Hrishikesa, Gudakesa, the terror of foes, said to Govinda "I will not fight," and became silent. O Bharata, Hrishikesa in a laughing mood spoke these words to him that (stood) despondent in the midst of the two armies.
+</details>
 </details>
 
 </div>
@@ -155,12 +183,20 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.7 2.10॥ कार्पण्येत्यादि। सेनयोरुभयोर्मध्ये इत्यादिनेदं सूचयति संशयाविष्टोऽर्जुनो नैकपक्षेण ( नोऽनेक ) युद्धान्निवृत्तः यत एवमाह स्म शाधि मा त्वां +++(S omits त्वाम्)+++ प्रपन्नम् इति। अतः उभयोरपि ज्ञानाज्ञानयोर्मध्यगः श्रीभगवतानुशिष्यते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.9 See Comment under 2.10
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+संजय उवाच
+
+एवमुक्त्वा हृषीकेशं गुडाकेशः परन्तप ।  
+न योत्स्यामीति गोविन्दमुक्त्वा तूष्णीं बभूव ह ॥ ९ ॥
 </details>
 </details>
 
@@ -239,6 +275,12 @@ and having declared 'I will not fight', Gudakesa (Arjuna), became silent
 2.9 एवम् thus; उक्त्वा having spoken; हृषीकेशम् to Hrishikesha; गुडाकेशः
 Arjuna (the coneror of sleep); परन्तप destroyer of foes; न योत्स्ये I will not fight; इति thus; गोविन्दम् to Govinda; उक्त्वा having said;
 तूष्णीम् silent; बभूव ह became.No commentary.
+</details>
+
+<details><summary>Telang</summary>
+
+Sañgaya said:
+Having spoken thus to Hrishîkesa, O terror of (your) foes! Gudâkesa said to Govinda, 'I shall not engage in battle;' and verily remained silent.
 </details>
 </details>
 

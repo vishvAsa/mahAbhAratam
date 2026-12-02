@@ -29,6 +29,11 @@ title_full = "013 सहदेवका युधिष्ठिरको मम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sahadeva said, 'By casting off all external objects only, O Bharata, one does not attain to success. By casting off even mental attachments, the attainment of success is doubtful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न बाह्यं द्रव्यमुत्सृज्य सिद्धिर्भवति भारत।  
@@ -61,6 +66,11 @@ _सहदेव बोले—_ भरतनन्दन! केवल बा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let that religious merit and that happiness which are his who has cast off external objects but whose mind still internally covets them, be the portion of our foes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्यद्रव्यविमुक्तस्य शारीरेष्वनुगृध्यतः ।  
@@ -80,6 +90,11 @@ _सहदेव बोले—_ भरतनन्दन! केवल बा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the other hand, let that religious merit and that happiness which are his who governs the earth, having cast off all internal attachments also, be the portion of our friends.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +147,11 @@ _सहदेव बोले—_ भरतनन्दन! केवल बा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The word mama (mine), consisting of two letters, is Death's self; white the opposite word na-mama (not mine), consisting of three letters, is eternal Brahma. Brahma and death, O king, entering invisibly into every soul, without doubt, cause all creatures to act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्ममृत्यू ततो राजन्नात्मन्येव समाश्रितौ।  
@@ -156,6 +176,11 @@ _सहदेव बोले—_ भरतनन्दन! केवल बा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If this being, O Bharata, that is called Soul, be not ever subject to destruction, then by destroying the bodies of creatures one cannot be guilty of slaughter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +232,11 @@ _सहदेव बोले—_ भरतनन्दन! केवल बा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, on the other hand, the soul and the body of a being are born or destroyed together, so that when the body is destroyed the soul also is destroyed, then the way (prescribed in the scriptures) of rites and acts would be futile.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादेकान्तमुत्सृज्य पूर्वैः पूर्वतरैश्च यः।  
@@ -232,6 +262,11 @@ _सहदेव बोले—_ भरतनन्दन! केवल बा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, driving away all doubts about the immortality of the soul, the man of intelligence should adopt that path which has been trodden by the righteous of old and older times. The life of that king is certainly fruitless who having acquired the entire earth with her mobile and immobile creatures, does not enjoy her. As regards the man again who lives in the forest upon wild fruits and roots, but whose attachment to things of the earth has not ceased, such a one, O king, lives within the jaws of Death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (स्वायम्भुवेन मनुना तथान्यैश्चक्रवर्तिभिः ।  
@@ -251,6 +286,11 @@ _सहदेव बोले—_ भरतनन्दन! केवल बा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, O Bharata, the hearts and the outward forms of all creatures to be but manifestations of thy own. They that look upon all creatures as their own selves escape from the great fear (of destruction).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +343,11 @@ _सहदेव बोले—_ भरतनन्दन! केवल बा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art my sire, thou art my protector, thou art my brother, and thou art my senior and preceptor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा वसतो राजन् वने वन्येन जीवतः।  
@@ -322,6 +367,11 @@ _सहदेव बोले—_ भरतनन्दन! केवल बा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee, therefore, to forgive these incoherent utterances in sorrow of a woe-stricken person.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +417,17 @@ _सहदेव बोले—_ भरतनन्दन! केवल बा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+True or false, this that has been uttered by are, O lord of earth, has been uttered from a due regard for thee, O best of Bharatas, that I entertain!" [^g12_12_13_1_n1] [^g12_12_13_1_n2] [^g12_12_13_1_n3]
+
+[^g12_12_13_1_n1]: Sariram is contra-distinguished from Vahyam. The first is explained as appertaining to or encased in Sarira, i.e., the mind.
+
+[^g12_12_13_1_n2]: What Sahadeva wishes to say is that everything proceeds from selfishness is productive of death, while everything proceeding from an opposite frame of mind leads to Brahma or immortality.
+
+[^g12_12_13_1_n3]: The meaning entirely depends upon the word Swabhavam, manifestation of self. In the second line, if Vrittam be read for Bhutam the sense would remain unaltered.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

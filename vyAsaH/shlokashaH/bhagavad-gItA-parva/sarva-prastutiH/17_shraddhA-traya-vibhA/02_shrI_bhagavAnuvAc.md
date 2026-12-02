@@ -44,6 +44,11 @@ title = "02 श्री भगवानुवाच"
 17.2 The Lord said 'Threefold is the faith among all' embodied beings. And it arises from their 'inborn nature.' What is called Svabhava is the state unie to one's own nature. It is the special taste or predilection caused by previous subtle impressions, 'Vasanas.' To whatever one's predilection is directed, there faith is born in respect of it. For
 'faith' is zeal or eagerness about any means in the belief that it is the way of action to achieve one's own desired object. Vasana (subtle impression), Ruci (taste) and Sraddha (faith) are the alities of the self born from its association with the Gunas. The Sattva and the other Gunas are the alities of the body, the senses, the internal organs and sense-objects. They bring about their alities in the self associated with them. These are the Vasanas. These Gunas can be described only by their effects. These (i.e., Vasanas etc.) originate from experiences with the body etc., having origination in Sattva and other Gunas. Thus faith is threefold as marked by Sattva, Rajas and Tamas. Listen about this faith.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Threefold is the faith of the embodied, according as it is begotton of Satva, of Rajas or of Tamas disposition. Do thou hear it.'
+</details>
 </details>
 
 </div>
@@ -143,11 +148,29 @@ stated. That (faith) is threefold as follows:
 स्वयमेवावधारयेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 त्रिविधेति। सामान्यविषयोऽपि प्रश्नः प्रविभज्य विशिष्य प्रतिवचनमर्हतीति न्यायाच्छ्रद्धयाऽन्विता इति सामान्येनोक्ते ऽप्यर्जुनेन भगवान् तां प्रविभज्य उत्तरयति— त्रिविधेत्यादिना। यस्यामिति। श्रद्धायामित्यर्थः। यद्यपि सत्त्वादिनिष्ठैवार्जुनेन पृष्टा, तथापि तत्प्रश्नस्य श्रद्धानिष्ठायामेव पर्यवसानमिति बोध्यम्। स्वभावशब्दार्थमाह— जन्मान्तरेति। अतीतानेकजन्मकृतानां बहूनां धर्माधर्माणां संस्काराः अविद्यायामन्तःकरणे वा वर्तमानाः सन्तः कर्मशब्देनोच्यते। तत्र यत् कर्म मरणकालेऽभिव्यज्यते, तदेवोत्तरजन्मारम्भकत्वात् प्रारब्धमित्युच्यते, तदेवेह स्वभावशब्देनोच्यत इति। देहिनां श्रद्धा सात्त्विकी राजसी तामसी चेति त्रिविधा भवति, सा स्वभावजा भवति। तां शृणु इत्यन्वयः। देहिनां स्वभावजा सा श्रद्धा सात्त्विकी राजसी तामसी चेति त्रिविधा भवति, तां शृणु इति वा। प्रारब्धवशात् केषाञ्चिद् देहिनां सात्त्विकी श्रद्धा भवति, केषाञ्चिद् राजसी, केषाञ्चित् पुनस्तामसी। इयं श्रद्धा सात्त्विकी, पुनरियं राजसी, पुनरियं तामसीति ज्ञानोपायं सूचयति देवपूजादिविषयेत्यादिविशेषणदानेन। प्रारब्धवशात् केचित् सात्त्विकश्रद्धया देवादीन् यजन्ते, केचिद् राजसश्रद्धया यक्षरक्षःप्रमुखान् , केचित् तामसश्रद्धया प्रेतपिशाचादीनिति परमार्थः। सैवमिति। सा श्रद्धा। एवम् उक्तरीत्या। 
 
 अत्र - शास्त्रीयश्रद्धात्रैविध्यं तावदाहेति रामानुजः। तदयुक्तम् , देहिनामित्यविशेषेण निर्देशात् , अशास्त्रीयश्रद्धाया अपि सात्त्विकादित्रैविध्यसम्भवाच्च॥२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Threefold is that faith born of the individual nature of the embodied,—Sâttvic, Râjasic, and Tâmasic. Do thou hear of it.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+त्रिविधेति । देहिनां प्राणिनां श्रद्धा सात्त्विकी राजसी तामसी चेति त्रिविधैव त्रिप्रकारा त्रिधैव भिन्ना भवतीत्यर्थः । श्रद्धायास्त्रैविध्यसिद्धौ कारणमाह-स्वभावजेति । ऽआयुः कर्म च वित्तं च विद्या निधनमेव च । पञ्चैतानि विलिख्यन्ते गर्भस्थस्यैव देहिनःऽ इत्यनेन प्राग्भवीयपुण्यापुण्यादिसंस्कारः स्वभावः स्वेन सह भवतीति स्वभावस्तस्माज्जाता स्वभावजा । यद्वा स्वभावः सत्त्वरजस्तमोगुणात्मिका प्रकृतिस्तस्माज्जाता स्वभावजा । ततएव सत्त्वादिगुणभेदाच्छ्रद्धाया अपि सात्त्विकी राजसी तामसी चेति भेद उपपद्यत इत्यर्थः । यत्प्रधानक्रियायां वर्तमानानां देहिनां निष्ठां त्वं पृच्छसि तां श्रद्धां मयोच्यमानां शृणु । श्रद्धासंभूतिप्रकारं शृण्वित्यर्थः ।  
+तदाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+त्रिविधेति । शास्त्रार्थज्ञानां प्रत्यगभिन्नब्रह्मैक्यविषया सात्त्विकी श्रद्धैकैव । देहिनामन्धपरंपरया प्रवर्तमानानां स्वभावजा श्रद्धा सात्त्विकी राजसी तामसी चेति त्रिविधा भवति । स्वभावो नाम जन्मान्तरकृतधर्माधर्मादिसंस्कारो यो मरणकाले ऽभिव्यज्यते सो ऽयमित्यर्थः । स्वभावमन्यथाकर्तुं हि शास्त्रं प्रवृत्तं यतस्तज्ज्ञानं तेषां नास्ति अतः केवलस्वभावजश्रद्धा त्रिविधेति यस्या निष्ठां त्वं पृच्छसि तामिमां त्रिविधां श्रद्धां शृणु । श्रुत्वा अवधारयेत्यर्थः ।  
+देवादिपूजाविषया सात्त्विकी श्रद्धा, यक्षराक्षसादिपूजाविषया राजसी, भूतप्रेतपिशाचादिपूजाविषया तामसीति श्रद्धायास्त्रैविध्यं कथमित्यपेक्षायां रजस्तमोमिश्रसत्त्वत्रैविध्यं पुरस्कृत्य श्रद्धाया अपि त्रैविध्यं संभवतीत्याह—
 </details>
 </details>
 
@@ -169,6 +192,11 @@ stated. That (faith) is threefold as follows:
 सम्भवात्। न चाज्ञानस्य प्रभेदाः सन्ति; अतः श्रद्धयाऽन्विता इति
 तद्विशेषणत्वेनोक्तां श्रद्धां सात्त्विकत्वादिना विभज्य तदाश्रयेण तेषां
 स्वरूपमाहेत्यर्थः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: Of three kinds is Sraddha; it arises from the nature of the dwellers of body and is divided into Sâtviki, Râjasi and Tâmasi; do thou listen to it.
 </details>
 </details>
 
@@ -281,6 +309,16 @@ so also a virtuous person is spoiled by bad company or constant association with
 This process or cycle continues eternally. Even so man takes a body;
 does actions; develops tendencies; dies and puts,on a new body in accordance with the nature or tendencies. This continues till he gets knowledge of the Self by transcending the three Gunas; when ignorance;
 the root cause of birth and death; is destroyed.Faith is born of the individual nature; i.e.; the Samskaras or the latent impressions of virtuous and vicious actions which were performed in the past births and which manifested themselves at the time of death. In the subconscious mind or the Chitta there is a reservoir of past impressions which are revived through the operation of memory.Sattvic Faith in the worship of gods; which is an effect of Sattva.Rajasic Faith in the worship of the Yakshas and Rakshasas; which is an effect of Rajas.Tamasic Faith in the worship of the disembodied spirits and ghosts; which is an effect of Tamas.Faith is the main support of life. It is not mere intellectual belief or blind acceptance of pet dogmas or doctrines. You must understand clearly its characteristics; just as you recognise a tree from the fruits; the mind of a man from his speech; and the actions of previous birth from worldly pleasures and pains.Svabhavaja Inherent in their nature born of past Samskaras.Tam Of it; referring to the threefold faith.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: Threefold is that natural faith of embodied beings—Sātvika, Rājasika or Tāmasika. Hear about it.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said: Faith is of three kinds in embodied (beings), it is produced from dispositions. It is of the quality of goodness, of the quality of passion, and of the quality of darkness. Hear about it.
 </details>
 </details>
 

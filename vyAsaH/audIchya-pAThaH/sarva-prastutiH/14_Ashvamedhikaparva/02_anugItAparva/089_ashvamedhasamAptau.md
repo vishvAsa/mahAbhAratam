@@ -55,6 +55,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Having cooked, according to due rites, the other excellent animals that were sacrificed, the priests then sacrificed, agreeably to the injunctions of the scriptures, that steed (which had wandered over the whole world). After cutting that horse into pieces, conformably to scriptural directions, they caused Draupadi of great intelligence, who was possessed of the three requisites of mantras, things, and devotion, to sit near the divided animal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संश्रप्य तुरगं विधिवद् याजकास्तदा।  
@@ -86,6 +91,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmanas then with cool minds, taking up the marrow of that steed, cooked it duly, O chief of Bharata's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +149,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Yudhishthira the just, with all his younger brothers, then smelled, agreeably to the scriptures, the smoke, capable of cleansing one from every sin, of the marrow that was thus cooked. The remaining limbs, O king, of that horse, were poured into the fire by the sixteen sacrificial priests possessed of great wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्टान्यङ्गानि यान्यासंस्तस्याश्वस्य नराधिप ॥ ५ ॥  
@@ -169,6 +184,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having thus completed the sacrifice of that monarch, who was endued with the energy of Sakra himself, the illustrious Vyasa with his disciples eulogised the king greatly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +221,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Yudhishthira gave away unto the Brahmanas a thousand crores of golden nishkas, and unto Vyasa he gave away the whole Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरः प्रादाद् ब्राह्मणेभ्ये यथाविधि ॥ ७ ॥  
@@ -226,6 +251,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Satyavati's son Vyasa, having accepted the Earth, addressed that foremost one of Bharata's race, viz., king Yudhishthira the just, and said, 'O best of kings, the Earth which thou hast given me I return unto thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +288,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou give me the purchasing value, for Brahmanas are desirous of wealth (and have no use with the Earth).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसुधा भवतस्त्वेषा संन्यस्ता राजसत्तम ॥ ९ ॥  
@@ -283,6 +318,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The high-souled Yudhishthira of great intelligence staying with his brothers in the midst of the kings invited to his sacrifice, said unto those Brahmanas, The 'Dakshina ordained in the scriptures for the great Horse-sacrifice is the Earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +353,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hence, I have given away unto the sacrificial priests the Earth conquered by Arjuna. Ye foremost of Brahmanas, I shall enter the woods. Do ye divide the Earth among yourselves. Indeed, do you divide the Earth into four parts according to what is done in the Chaturhotra sacrifice. Ye best of regenerate ones I do not desire to appropriate what now belongs to the Brahmanas. Even this, ye learned Brahmanas, has been the intention always cherished by myself and my brothers.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +393,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the king said these words, his brothers and Draupadi also said, 'Yes, it is even so.' Great was the sensation created by this announcement.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवति तस्मिंस्तु भ्रातरो द्रौपदी च सा ॥ १४ ॥  
@@ -373,6 +423,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O Bharata, an invisible voice was heard in the welkin, saying,--'Excellent, Excellent!' The murmurs also of crowds of Brahmanas as they spoke arose.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +455,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Island-born Krishna, highly applauding him, once more addressed Yudhishthira, in the presence of the Brahmanas, saying, 'The Earth has been given by thee to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वैपायनस्तथा कृष्णः पुनरेव युधिष्ठिरम् ॥ १६ ॥  
@@ -425,6 +485,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I, however, give her back to thee. Do thou give unto these Brahmanas gold.
+
+Let the Earth be thine.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +519,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Vasudeva, addressing king Yudhishthira the just, said, 'It behoveth thee to do as thou art bid by the illustrious Vyasa.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीद् वासुदेवो धर्मराजं युधिष्ठिरम् ॥ १८ ॥  
@@ -477,6 +549,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, the foremost one of Kuru's race, along with all his brothers, became glad of soul, and gave away millions of golden coins, in fact, trebling the Dakshina ordained for the Horse-sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +581,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No other king will be able to accomplish what the Kuru king accomplished on that occasion after the manner of Marutta.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न करिष्यति तल्लोके कश्चिदन्यो नराधिपः ॥ २० ॥  
@@ -529,6 +611,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accepting that wealth, the Island-born sage, Krishna, of great learning, gave it unto the sacrificial priests, dividing it into four parts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +643,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having paid that wealth as the price of the Earth, Yudhishthira, cleansed of his sins and assured of Heaven rejoiced with his brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धरण्या निष्क्रयं दत्त्वा तद्धिरण्यं युधिष्ठिरः ॥ २२ ॥  
@@ -581,6 +673,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sacrificial priests, having got that unlimited quantity of wealth, distributed it among the Brahmanas gladly and according to the desire of each recipient.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +705,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmanas also divided amongst themselves, agreeably to Yudhishthira's permission, the diverse ornaments of gold that were in the sacrificial compound, including the triumphal arches, the stakes, the jars, and diverse kinds of vessels.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +740,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the Brahmanas had taken as much as they desired, the wealth that remained was taken away by Kshatriyas and Vaisyas and Sudras and diverse tribes of Mlechechas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्तरं द्विजातिभ्यः क्षत्रिया जह्रिरे वसु।  
@@ -663,6 +770,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus gratified with presents by king Yudhishthira of great intelligence, the Brahmanas, filled with joy, returned to their respective abodes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते ब्राह्मणाः सर्वे मुदिता जग्मुरालयान्।  
@@ -682,6 +794,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The holy and illustrious Vyasa respectfully presented his own share, which was very large, of that gold unto Kunti.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -703,6 +820,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Receiving that gift of affection from her father-in-law, Pritha became glad of heart and devoted it to the accomplishment of diverge acts of merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वशुरात् प्रीतिदायं तं प्राप्य सा प्रीतमानसा।  
@@ -722,6 +844,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Yudhishthira, having bathed at the conclusion of his sacrifice and become cleansed of all his sins, shone in the midst of his brothers, honoured by all, like the chief of the celestials in the midst of the denizens of Heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +870,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sons of Pandu, surrounded by the assembled kings, looked as beautiful, O king, as the planets in the midst of the stars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवाश्च महीपालैः समेतैरभिसंवृताः ।  
@@ -762,6 +894,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto those kings they made presents of various jewels and gems, and elephants and horses and ornaments of gold, and female slaves and cloths and large measures of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -783,6 +920,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, Pritha's son by distributing that untold wealth among the invited monarchs, shone, O king, like Vaisravana, the lord of treasures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् धनौघमपर्यन्तं पार्थः पार्थिवमण्डले।  
@@ -802,6 +944,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Summoning next the heroic king Vabhruvahana, Yudhishthira gave unto him diverse kinds of wealth in profusion and gave him permission to return home.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -823,6 +970,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Pandu, for gratifying his sister Dussala, established her infant grandson in his paternal kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशलायाश्च तं पौत्रं बालकं भरतर्षभ।  
@@ -842,6 +994,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Kuru king Yudhishthira, having a full control over his senses, then dismissed the assembled kings all of whom had been properly classed and honoured by him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -864,6 +1021,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The illustrious son of Pandu, that chastiser of foes, then duly worshipped the high-souled Govinda and Valadeva of great might, and the thousands of other Vrishni heroes having Pradyumna for their first.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -888,6 +1050,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Assisted by his brothers, he then dismissed them for returning to Dwaraka. Even thus was celebrated that sacrifice of king Yudhishthira the just, which was distinguished by a profuse abundance of food and wealth and jewels and gems, and oceans of wines of different kinds. There were lakes whose mire consisted of ghee, and mountains of food. There were also, O chief of Bharata's race, miry rivers made of drinks having the six kinds of taste.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -915,6 +1082,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of men employed in making and eating the sweetmeats called Khandavaragas, and of animals slain for food, there was no end. The vast space abounded with men inebriated with wine, and with young ladies filled with joy. The extensive grounds constantly echoed with the sounds of drums and the blare of conches. With all these, the sacrifice became exceedingly delightful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -962,6 +1134,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Let agreeable things be given away,'--'Let agreeable food be eaten,'--these were the sounds that were repeatedly heard day and night in that sacrifice. It was like a great festival, full of rejoicing and contented men. People of diverse realms speak of that sacrifice to this day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीयतां भुज्यतां चेष्टं दिवारात्रमवारितम्।  
@@ -988,6 +1165,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having showered wealth in torrents, and diverse objects of desire, and jewels and gems, and drinks of various kinds, the foremost one of Bharata's race, cleansed of all his sins, and his purpose fulfilled, entered his capital. '"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

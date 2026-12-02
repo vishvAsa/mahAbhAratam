@@ -53,6 +53,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"Vidura then, thus commanded against his will by king Dhritarashtra, set out, with the help of horses of high mettle and endued with great speed and strength, and quiet and patient, for the abode of the wise sons of Pandu. Possessed of great intelligence, Vidura proceeded by the way leading to the capital of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यायेन तथोक्तस्तु विदुरो विदुषां वरः।  
@@ -147,6 +152,11 @@ _धृतराष्ट्रने कहा—_ विदुर! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having arrived at the city of king Yudhishthira, he entered it and proceeded towards the palace, worshipped by numberless Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

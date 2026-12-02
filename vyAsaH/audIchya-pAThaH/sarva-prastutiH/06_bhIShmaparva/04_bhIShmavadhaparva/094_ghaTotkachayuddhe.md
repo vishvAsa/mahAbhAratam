@@ -29,6 +29,11 @@ title_full = "094 दुर्योधन और भीमसेनका ए�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Beholding his own troops slain, king Duryodhana then excited with wrath, rushed towards Bhimasena, that chastiser of foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वसैन्यं निहतं दृष्ट्‌वा राजा दुर्योधनः स्वयम्।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Taking up a large bow whose effulgence resembled that of Indra's bolt, he covered the son of Pandu with a thick shower of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रगृह्य सुमहच्चापमिन्द्राशनिसमस्वनम् ।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And filled with rage, and aiming a sharp crescent-shaped shaft winged with feathers, he cut off Bhimasena's bow. And that mighty car-warrior, noticing an opportunity, quickly aimed at his adversary a whetted shaft capable of riving the very hills. With that (shaft), that mighty-armed (warrior) struck Bhimasena in the chest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +130,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deeply pierced with that arrow, and exceedingly pained, and licking the corners of his mouth, Bhimasena of great energy caught hold of his flag-staff decked with gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनोरसि महाराज भीमसेनमताडयत् ।  
@@ -142,6 +162,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Bhimasena in that cheerless state, Ghatotkacha blazed up with wrath like an all-consuming conflagration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा विमनसं दृष्ट्‌वा भीमसेनं घटोत्कचः ॥ ६ ॥  
@@ -167,6 +192,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then many mighty car-warriors of the Pandava army, headed by Abhimanyu and with wrath generated (in their bosoms), rushed at the king shouting loudly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +225,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding them (thus) advancing (to the fight) filled with wrath and in great fury, Bharadwaja's son addressing the mighty car-warriors (of thy side), said these words,--'Go quickly, blessed be ye, and protect the king. Sinking in an ocean of distress, he is placed in a situation of great danger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +263,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These mighty car-warriors of the Pandava army, these great bowmen, placing Bhimasena at their head, are rushing towards Duryodhana, shooting and hurling diverse kinds of weapons, resolved upon winning success, uttering terrible shouts, and frightening the kings (on your side)'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते क्रुद्धा महेष्वासाः पाण्डवानां महारथाः ॥ १० ॥  
@@ -258,6 +298,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of the preceptor, many warriors of thy side headed by Somadatta rushed upon the Pandava ranks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदाचार्यवचः श्रुत्वा सौमदत्तिपुरोगमाः ॥ १२ ॥  
@@ -284,6 +329,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kripa and Bhurisravas and Salya, and Drona's son and Vivingsati, and Chitrasena and Vikarna, and the ruler of the Sindhus, and Vrihadvala, and those two mighty bowmen, viz., the two princes of Avanti, surrounded the Kuru king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +364,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Advancing only twenty steps, the Pandavas and the Dhartarashtras began to strike, desirous of slaughtering each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते विंशतिपदं गत्वा सम्प्रहारं प्रचक्रिरे।  
@@ -333,6 +388,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty-armed son of Bharadwaja also, having said those words (unto the Dhartarashtra warriors), stretched his own large bow and pierced Bhima with six and twenty arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +434,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And once again that mighty car-warrior speedily covered Bhimasena with a shower of arrows like a mass of clouds dropping torrents of rain on the mountain-breasts in the rainy season. That mighty bowman Bhimasena, however, of great strength, speedily pierced him in return with ten shafts on the left side.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रत्यविध्यद् दशभिर्थीमसेनः शिलीमुखैः।  
@@ -400,6 +465,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deeply pierced with those arrows and exceedingly pained, O Bharata, the preceptor, enfeebled as he is with age, suddenly sat down on the terrace of his car, deprived of consciousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गाढविद्धो व्यथितो वयोवृद्धश्च भारत।  
@@ -419,6 +489,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him thus pained, king Duryodhana himself, and Aswatthaman also, excited with wrath, both rushed towards Bhimasena. Beholding those two warriors advance, each like Yama as he shows himself at the end of the Yuga, the mighty-armed Bhimasena, quickly taking up a mace, and jumping down from his car without loss of time, stood immovable like a hill, with that heavy mace resembling the very club of Yama, upraised in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +544,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding him with mace (thus) upraised and looking (on that account) like the crested Kailasa, both the Kuru king and Drona's son rushed towards him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्यम्य गदां गुर्वीं यमदण्डोपमां रणे ॥ २२ ॥  
@@ -498,6 +578,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the mighty Bhimasena himself rushed impetuously at those two foremost of men thus rushing together towards him with great speed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावापतन्तौ सहितौ त्वरितौ बलिनां वरौ।  
@@ -518,6 +603,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding him thus rushing in fury and with terrible expression of face, many mighty car-warriors of the Kaurava army speedily proceeded towards him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमापतन्तं सम्प्रेक्ष्य संक्रुद्धं भीमदर्शनम्।  
@@ -537,6 +627,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those car-warriors headed by Bharadwaja's son, impelled by the desire of slaughtering Bhimasena, hurled at his breast diverse kinds of weapons, and thus all of them together afflicted Bhima from all sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -560,6 +655,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that mighty car-warrior thus afflicted and placed in a situation of great peril, many mighty car-warriors of the Pandava army, headed by Abhimanyu, and prepared to lay down dear life itself, rushed to the spot, desirous of rescuing him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहिताः पाण्डवं सर्वे पीडयन्तः समन्ततः।  
@@ -581,6 +681,13 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The heroic ruler of the low country, the dear friend of Bhima, viz., Nila, looking like a mass of blue clouds, rushed at Drona's son, filled with wrath.
+
+A great bowman, Nila always desired an encounter with Drona's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +717,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drawing his large bow, he pierced the son of Drona with many winged arrows, like Sakra in days of old, O king, piercing the invincible Danava Viprachitti, that terror of the celestials, who, moved by anger frightened the three worlds by his energy. Pierced after the same way by Nila with his well-shot arrows winged with feathers, Drona's son, covered with blood and exceedingly pained, was filled with wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -668,6 +780,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drawing then his large bow, of twang loud as the roar of Indra's thunder, that foremost of intelligent persons set his heart upon the destruction of Nila. Aiming then a few bright shafts of broad heads and sharpened by the hands of their forger, he slew the four steeds of his adversary and overthrew also his standard.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विस्फार्य धनुश्चित्रमिन्द्राशनिसमस्वनम् ॥ ३३ ॥  
@@ -694,6 +811,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with the seventh shaft he pierced Nila himself in the chest. Deeply pierced and exceedingly pained, he sat down on the terrace of his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +849,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding king Nila, who looked like a mass of blue clouds, in a swoon, Ghatotkacha, filled with wrath and surrounded by his kinsmen, rushed impetuously towards Drona's son, that ornament of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गाढविद्धो व्यथितो रथोपस्थ उपाविशत्।  
@@ -758,6 +885,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly many other Rakshasas, incapable of being easily defeated in battle, rushed at Aswatthaman. Beholding then that Rakshasa of terrible mien coming towards him, the valiant son of Bharadwaja impetuously rushed towards him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमापतन्तं सम्प्रेक्ष्य राक्षसं घोरदर्शनम् ॥ ३८ ॥  
@@ -783,6 +915,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with wrath he slew many Rakshasas of formidable visage, that is, those wrathful ones amongst them who were in Ghatotkacha's van.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -810,6 +947,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding them repulsed from the encounter by means of the shafts shot from the bow of Drona's son, Bhimasena's son Ghatotkacha of gigantic size was filled with rage. He then exhibited a fierce and awful illusion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुखांश्चैव तान्‌ दृष्ट्‌वा द्रौणिचापच्युतैःशरैः ॥ ४० ॥  
@@ -835,6 +977,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therewith that prince of the Rakshasas, endued with extraordinary powers of illusion, confounded the son of Drona in that battle. Then all thy troops, in consequence of that illusion, turned their backs upon the field. They beheld one another cut down and lying prostrate on the surface of the earth, writhing convulsively, perfectly helpless, and bathed in blood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -866,6 +1013,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drona and Duryodhana and Salya and Aswatthaman, and other great bowmen that were regarded as foremost among the Kauravas, also seemed to fly away. All the car-warriors seemed to be crushed, and all the kings seemed to be slain. And horses and horse-riders seemed to be cut down in thousands. Beholding all this, thy troops fled away towards their tents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -911,6 +1063,13 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And although, O king, both myself and Devavrata cried out at the top of our voices, saying, 'Fight, do not fly away, all this is Rakshasa illusion in battle, applied by Ghatotkacha.' Yet they stopped not, their senses having been confounded. Although both of us said so, still struck with panic, they gave no credit to our words. Beholding them fly away the Pandavas regarded the victory to be theirs.
+
+With Ghatotkacha (among them) they uttered many leonine shouts. And all around they filled the air with their shouts mingled with the blare of their conches and the beat of their drums.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् दृष्ट्‌वा तावकं सैन्यं विद्रुतं शिबिरं प्रति।  
@@ -933,6 +1092,11 @@ _संजय कहते हैं—_ राजन्! अपनी अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was thus that thy whole army, routed by the wicked Ghatotkacha, towards the hour of sunset, fled away in all directions.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

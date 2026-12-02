@@ -46,6 +46,11 @@ title = "66 नास्ति बुद्धिरयुक्तस्य"
 
 2.66 In him who does not focus his mind on Me but is engaged only in the control of senses by his own exertion, the Buddhi or the right disposition that is concerned with the pure self never arises. Therefore he fails in the practice of meditation on the self. In one who cannot think of the pure self, there arises the desire for sense objects; in him serenity does not arise. How can eternal and unsurpassed bliss be generated in him who is not serene but is attached to sense-objects; \[The idea is that without the aid of devotion to God, the effort to control the senses by one's will power alone will end in failure.\] Sri Krsna speaks again of the calamity that befalls one who does not practise the control of the senses in the way prescribed above:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+To the unconcentrated (a-yukta), there is no illumination, and to the un-illuminated, there can be no contemplation. To the uncontemplating, there is no tranquillity, and to the untranquil, where is bliss?'.
+</details>
 </details>
 
 </div>
@@ -167,6 +172,7 @@ wisdom:
 अशान्तस्यात्मसाक्षात्कारशून्यस्य कुतः सुखं मोक्षानन्द इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ६६</summary>
 
 नास्तीति। बुद्धिः ज्ञानम्। सुखस्य स्वरूपमाह— इन्द्रियाणामिति। इन्द्रियाणां विषयसेवायां या तृष्णा स्पृहा, तस्या इति पञ्चम्यास्तसिः। विषयविषया शब्दादिविषया तृष्णा तु न सुखम्। सा विषयतृष्णा। गन्धमात्रं लेशमात्रमपि नोपपद्यते न जायते। 
@@ -174,6 +180,23 @@ wisdom:
 ननु विषयसिद्धौ विषयतृष्णातः सुखमेवेति चेत्? मैवम् , यदि विषयसिद्धिमात्रेण विषयतृष्णा निवर्तेत, तर्हि सुखमेव, न तु निवर्तते, प्रत्युत वर्धते। न हि लब्धधनस्य धनतृष्णा निवर्तमाना दृष्टा, श्रुता वा। नापि स्त्रिया सह मिथुनीभूय वर्तमानस्य स्त्रीतृष्णा निवर्तमाना दृष्टा श्रुता वा। तृष्णायां निवृत्तायामेव मनस्यन्तर्मुखे सति तत्रात्मसुखप्रतिबिम्बात् सुखलाभः। ततश्च सुखविरोधिनी तृष्णा दुःखहेतुत्वाद् दुःखमेवेति॥६६॥
 
 [[१३२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+There is no wisdom to the unsteady, and no meditation to the unsteady, and to the unmeditative no peace ; to the peaceless, how can there be happiness ?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नास्तीति । शतधा श्रुतवेदान्तोऽपि यस्तीव्रमुमुक्षया शान्तो दान्त उपरतस्तितिक्षुर्भूत्वाऽप्रतिबद्धज्ञानसिद्धये समाधिं न करोति तस्याऽयुक्तस्यासमाहितचेतसः पुरुषस्य बुद्धिः सर्वत्र ब्रह्मदर्शनलक्षणा चित्तप्रसादैकलभ्या प्रत्यग्दृष्टिर्नास्ति । बहुधा कृतेऽपि श्रवणे तदुत्पन्नं ज्ञानं पदवाक्यार्थगोचरमेव भवति नतु वस्तुगोचरं, सूक्ष्मबुद्ध्या क्वचिज्जातमपि न तिष्ठति स्थिरमित्यर्थः । अयुक्तस्येति पुनरुक्तिः समाधेरवश्यकर्तव्यत्वद्योतनार्था । ऽकारणाभावे कार्याभावःऽ इति न्यायेन अयुक्तस्य समाधिसमुत्पन्नब्रह्मापरोक्षज्ञानशून्यस्य भावना नच नास्ति । देह इव इदमेवाहमस्मीति स्वात्मना साक्षात्कृते ब्रह्मण्येवात्मत्वाभिनिवेशो भावना । तत्तादात्म्यापत्त्या स्वस्य ब्रह्मण्येव व्यवस्थिताऽहंबुद्धिलक्षणा या सा चायुक्तस्य न संभवतीत्यर्थः । तदसंभवे तत्कार्यं च न संभवतीत्याह-नचाभावयत इति । प्रबुद्धो यथा देहं तथा ब्रह्मैवाऽहं नेतरदित्यात्मानं ब्रह्मैवाऽभावयतोऽमन्यमानस्य ब्रह्मात्मना स्वयमतिष्ठतो यतेः शान्तिरनात्मतादात्म्यतत्कार्यसंबन्धादर्शनलक्षणा चोपशान्तिर्न सिध्यति । किंचाऽशान्तस्याऽनात्मानमेवात्मानं द्वैतं च पश्यतः सुखं नित्यं निरन्तरं ब्राह्मं कुतः सर्वमिदमहं च ब्रह्मैवेति सर्वं स्वं च ब्रह्मैव पश्यत एव यतेर्ब्रह्मानन्दरसानुभवः स्यात् । तद्विपरीतदर्शिनः कुतः सिध्यतीत्यर्थः । यद्वा न चाभावयतः शान्तिः श्रुतं दृष्टं स्पृष्टं मतं विज्ञातं स्वयं च सर्वं चिद्रूपदं ब्रह्मैवेति सर्वस्य चिन्मात्रत्वमखण्डया चिदात्मिकया वृत्त्या नित्यं निरन्तरमभावयतोऽपश्यतोऽविदुषः शान्तिर्विदेहमुक्तिश्चिदानन्दैकरसब्रह्मरूपेणावस्थानलक्षणा नास्ति । एवमशान्तस्य विदेहमुक्तिमप्राप्तस्य सुखं विदेहकैवल्यसुखं कुतः । ब्रह्मभावमप्राप्तस्य ब्रह्मसुखं न सिध्यतीत्यर्थः ।  
+ननु सूक्ष्मबुद्धेः श्रवणादिजन्यज्ञानं समाध्यभावेऽपि न नश्यति यथा मेधाविनाऽधीतमीमांसादिशास्त्रजन्यज्ञानं मेधया प्रतिष्ठितमेव भवति तथैवेति चेन्न । इष्टकाचयनादिज्ञानमतिस्थूलमपि मुहुर्मुहुरवलोडनं चरणं प्रचारणं वा विना न स्फुटं प्रतिभाति । किमु वक्तव्यमतिसूक्ष्ममतीन्द्रियमविषमयप्रचुरमनंस्कृतमनारूढमविनष्टप्रतिपक्षमात्मज्ञानं समाध्यभावे न प्रतिभातीति । तत्तत्सिद्धिश्च मुमुक्षोः समाधिः कर्तव्य इति सूचयितुं बहिः प्रवृत्तस्य ज्ञाननाशनप्रकारं सदृष्टान्तमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नास्तीति । अवशीकृतबाह्यान्तरिन्द्रियवर्गत्वेनायुक्तस्य श्रुत्याचार्यप्रसादविमुखस्य मूढस्य ब्रह्माहमहमेव ब्रह्मेति ब्रह्मात्मविषया बुद्धिर्नास्ति । तादृशबुद्ध्यभावे ऽपि तद्विषयकभावना किं न स्यादिति तत्राह—न चेति । विक्षेपयुगलकबलितचित्तत्वेन ब्रह्मात्मविषयकबुद्धावयुक्तस्य निष्कलब्रह्मभावना तदुपायभूता सकलब्रह्मभावना वा स्वात्मत्वेन स्वभिन्नत्वेन वा न चास्ति । एवं भावनाद्वयाभावे ऽपि कालान्तरे परमशान्तिर्भवतीति तत्राह— न चेति । श्रुत्याचार्यप्रसादात्तत्त्वेदवेदान्तसिद्धान्ततात्पर्यविकलत्वेन निष्कलसकलब्रह्मविषयकभावनाऽन्यतरमप्यभावयतः स्वाविद्याद्वयतत्कार्यजातनिवृत्तिरूपपरमशान्तिः स्वप्ने ऽपि प्रमादतो वा न च जात्वस्ति । एवंविधपरमशान्त्यभावे ऽपि ब्रह्मात्मैक्यसुखस्यापरिच्छिन्नत्वेन तत्सुखं स्वयमेव स्यादिति तत्राह—कुत इति । अक्षीणाविद्याद्वयतत्कार्यजातावृतापरिच्छिन्नानन्दस्वरूपावस्थानलक्षणकैवल्यसुखत्वेनाशान्तस्य तादृशं सुखं कुतः ? न च तादृशसुखाभावे ऽपि वैषयिकं सुखं निरङ्कुशमिति वाच्यम्; तात्कालिकप्रातिभासिकसुखस्यापि परिणामे दुःखमात्रपर्यवसानात्तत्सुखाभासतृष्णानिवृत्तिरेव खलु परमसुखम्; तद्विधुरस्य कुत्रापि सुखगन्धो नास्तीत्यर्थः । ब्रह्मात्मविषयकबुद्धियुक्तस्य तद्विषयकभावना जायते । तादृशभावनायुक्तस्य परमशान्तिरुदेति । एवं परमशान्तिमारूढस्यैव निरतिशयब्रह्मसुखलक्षणं कैवल्यं भवतीत्यर्थः ।  
+अवशीकृतेन्द्रियद्वयस्य ब्रह्मात्मविषयकबुद्धिभावनाशान्तिसुखाभावे हेत्वन्तरमाह—
 </details>
 </details>
 
@@ -209,6 +232,11 @@ wisdom:
 संसारिभिरलभ्यं परमं सुखं चेति ज्ञापयितुं प्रसङ्गादुक्तम्। एतदेवावेक्ष्य
 भाष्यकृता ब्रह्मादिपदादित्याद्युक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Contemplation is not possible for him who does not restrain the mind; for him who does not contemplate, direct perception does not arise, for him who has not gained the perception, release is impossible. Without release, whence is happiness?
+</details>
 </details>
 
 </div>
@@ -218,12 +246,18 @@ wisdom:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.66 2.70॥ रागद्वेषेत्यादि प्रतिष्ठितेत्यन्तम्। यस्तु मनसो नियामकः स विषयान् सेवमानोऽपि न क्रोधादिकल्लोलैरभिभूयते इति स एव स्थितप्रज्ञो योगीति तात्पर्यम्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.66 See Comment under 2.68
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नास्ति बुद्धिरयुक्तस्य नचायुक्तस्य भावना ।  
+न चाभावयतः शान्तिरशान्तस्य कुतः सुखम् ॥ ६८ ॥
 </details>
 </details>
 
@@ -307,6 +341,16 @@ and peace is not for one who does not concentrate; wherefrom could happiness com
 
 2.66 न not; अस्ति is; बुद्धिः knowledge (of the Self); अयुक्तस्य of the unsteady; न not; च and; अयुक्तस्य of the unsteady; भावना meditation; न
 not; च and; अभावयतः of the unmeditated; शान्तिः peace; अशान्तस्य of the peaceless; कुतः whence; सुखम् happiness.Commentary The man who cannot fix his mind in meditation cannot have knowledge of the Self. The unsteady man cannot practise meditation. He cannot have even intense devotion to Selfknowledge nor can he have burning longing for liberation or Moksha. He who does not practise meditation cannot possess peace of mind. How can the man who has no peace of mind enjoy happinessDesire or Trishna (thirsting for senseobjects) is the enemy of peace. There cannot be an iota or tinge of happiness for a man who is thirsting for sensual objects. The mind will be ever restless; and will be hankering for the objects. Only when this thirsting dies; does man enjoy peace. Only then can he meditate and rest in the Self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For the uncontrolled person there is no knowledge, nor is there meditation for him; and for the unmeditative person there is no peace, and for one bereft of peace how can there be happiness?
+</details>
+
+<details><summary>Telang</summary>
+
+He who is not self-restrained has no steadiness of mind; nor has he who is not self-restrained perseverance in the pursuit of self-knowledge; there is no tranquillity for him who does not persevere in the pursuit of self-knowledge; and whence can there be happiness for one who is not tranquil?
 </details>
 </details>
 

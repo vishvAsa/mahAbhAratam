@@ -29,6 +29,11 @@ title_full = "092 विदुरजीका धृतराष्ट्रप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–2)</summary>
+
+And Kunti then placed before the illustrious Kesava clean and savoury food in abundance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं भुक्तवन्तमाश्वस्तं निशायां विदुरोऽब्रवीत्।  
@@ -74,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therewith the slayer of Madhu first gratified the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मशास्त्रातिगो मूढो दुरात्मा प्रग्रहं गतः।  
@@ -98,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 4–30)</summary>
+
+Indeed, from that food he first gave a portion, along with much wealth, unto a number of Brahmanas conversant with the Vedas, and then with his attendants, like Vasava in the midst of the Marutas, he dined on what remained of the clean and savoury food supplied by Vidura.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

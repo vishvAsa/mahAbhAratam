@@ -31,6 +31,11 @@ title_full = "127 अग्नि, लक्ष्मी, अंगिरा, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vibhavasu (otherwise called Surya) said, 'There are two offerings. One of those consists of a palmful of water and the other called Akshata consists of rice-grains with ghee. One should, on the day of the full moon, stand facing that bright orb and make unto him the two offerings mentioned, viz., a palmful of water and the rice-grains with ghee called Akshata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सलिलस्याञ्जलिं पूर्णमक्षताश्च घृतोत्तराः ।  
@@ -57,6 +62,15 @@ _अग्निदेवने कहा—_ जो मनुष्य पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man who presents these offerings is said to adore his sacred fire. Verily, he is regarded as one that has poured libations on the three (principal) fires. That man of little understanding who cutteth down a large tree on the day of the new moon, becomes stained with the sin of Brahmanicide. By killing even a single leaf one incurs that sin. That foolish man who chews a tooth-brush on the day of the new moon is regarded as injuring the deity of the moon by such an act. The Pitris of such a person become annoyed with him. The deities do not accept the libations poured by such a man on days of the full moon and the new moon. His Pitris become enraged with him, and his race and the family become extinct.' [^g13_13_127_1_n1]
+
+[^g13_13_127_1_n1]: In India the tooth-brush consists of a twig or a little branch. One end of it is chewed and softened. The softened fibres serve the purpose of a brush. Such a brush is used only once. It is thrown away after the brushing of the teeth is over.
+
+"Sree said, 'That sinful house, in which eating and drinking vessels and seats and beds lie scattered, and in which women are beaten, the deities and Pitris leave in disgust.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +139,11 @@ _अग्निदेवने कहा—_ जो मनुष्य पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily, without accepting the offerings made unto them by the owners of such houses, the deities and the Pitris fly away from such a sinful habitation.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकीर्णं भाजनं यत्र भिन्नभाण्डमथासनम्।  
@@ -161,6 +180,15 @@ _लक्ष्मी बोलीं—_ जिस घरमें सब प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Angiras said, 'The offspring of that man increase who stands every night for a full year under a Karanjaka tree with a lamp for lighting it, and holds besides in his hand the roots of the Suvarchala plant.' [^g13_13_127_3_n1]
+
+[^g13_13_127_3_n1]: It is difficult to identify what plants are meant by Karanjaka and Suvarachala.
+
+"Gargya said, 'One should always do the duties of hospitality to one's guests. One should give lamps in the hall or shed where sacrifices are performed. One should avoid sleep during the day, and abstain from all kinds of flesh or food. One should never injure kine and Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु संवत्सरं पूर्णं दद्याद् दीपं करञ्जके।  
@@ -193,6 +221,11 @@ _अंगिराने कहा—_ जो पूरे एक वर्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should always recite names of the Pushkara lakes and the other sacred waters. Such a course of duty, is the foremost.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आतिथ्यं सततं कुर्याद् दीपं दद्यात् प्रतिश्रये।  
@@ -214,6 +247,11 @@ _गार्ग्यने कहा—_ सदा अतिथियोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this constitutes a high religion with its mysteries. If observed in practice, it is sure to produce great consequences. If a person performs even a hundred sacrifices, he is doomed to see the exhaustion of the merits attaching to the libations poured therein. The duties, however, which I have mentioned are such that when observed by a person endued with faith, their merit becomes inexhaustible. Listen now to another high mystery concealed from the view of many.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +275,11 @@ _गार्ग्यने कहा—_ सदा अतिथियोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The deities do not accept the libations (poured upon the fire) on the occasion of Sraddhas and rites in their honour or on the occasion of those rites that are performable on ordinary lunar days or on the especially sacred days of the full moon and the new moon, if they behold a woman in her season of impurity or one that is the daughter of a mother afflicted with leprosy. The Pitris of the man who allows such a woman to come near the place where the Sraddha is being performed by him, do not become gratified with him for thirteen years. Robed in raiment of white, and becoming pure in body and mind, one should invite Brahmanas and cause them to utter their benedictions (when one performs the Sraddha).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +317,11 @@ _गार्ग्यने कहा—_ सदा अतिथियोंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On such occasions one should also recite the Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्लवासाः शुचिर्भूत्वा ब्राह्मणान् स्वस्ति वाचयेत्।  
@@ -306,6 +354,13 @@ _गार्ग्यने कहा—_ सदा अतिथियोंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is by observing all these that the offerings made at Sraddhas become inexhaustible.'
+
+"Dhaumya said, 'Broken utensils, broken bedsteads, cocks and, dogs, as also such trees as have grown within the dwelling houses, are all inauspicious objects.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भिन्नभाण्डं च खट्वां च कुक्कुटं शुनकं तथा।  
@@ -333,6 +388,13 @@ _धौम्य बोले—_ घरमें फूटे बर्तन, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In a broken utensil is Kali himself, while in a broken bedstead is loss of wealth. When a cock or a dog is in sight, the deities do not eat the offerings made to them. Under the roots of a tree scorpions and snakes undoubtedly find shelter. Hence, one should never plant a tree within one's abode.' [^g13_13_127_5_n1]
+
+[^g13_13_127_5_n1]: Bhanda includes utensils of copper and brass such as plates and cups and jars and jugs. Broken utensils, to this day, are regarded inauspicious. They are rejected, as a rule, by every family. Kali (Evil?) has his abode in them, meaning that such utensils cause quarrels and disputes. Broken bed-steads also are regarded as capable of causing loss of wealth. Cocks and dogs should never be kept or reared in a house. The roots of trees afford shelter to scorpions and snakes and venomous insects and worms. One should not, therefore, plant trees or allow them to grow up within one's abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +429,11 @@ _धौम्य बोले—_ घरमें फूटे बर्तन, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Jamadagni said, 'That man whose heart is not pure is sure to go to Hell even if he adores the deities in a Horse-sacrifice or in a hundred Vajapeya sacrifices, or if he undergoes the severest austerities with head downmost. Purity of heart is regarded as equal to sacrifices and Truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो यजेदश्वमेधेन वाजपेयशतेन ह।  
@@ -388,6 +455,11 @@ _जमदग्नि बोले—_ कोई अश्वमेध या �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A very poor Brahmana, by giving only a Prastha of powdered barley with a pure heart unto a Brahmana, attained to the region of Brahman himself. This is a sufficient proof (of the importance of purity of heart).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

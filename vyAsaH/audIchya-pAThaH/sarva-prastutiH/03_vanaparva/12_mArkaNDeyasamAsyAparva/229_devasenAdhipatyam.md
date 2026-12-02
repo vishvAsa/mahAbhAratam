@@ -29,6 +29,11 @@ title_full = "229 स्कन्दका इन्द्रके साथ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Skanda was adorned with a golden amulet and wreath, and wore a crest and a crown of gold; his eyes were golden-coloured, and he had a set of sharp teeth; he was dressed in a red garment and looked very handsome; he had a comely appearance, and was endowed with all good characteristics and was the favourite of the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपविष्टं तु तं स्कन्दं हिरण्यकवचस्रजम्।  
@@ -74,6 +79,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He granted boons (to people who sought them) and was brave, youthful, and adorned with bright ear-rings. Whilst he was reposing himself, the goddess of fortune, looking like a lotus and assuming a personal embodiment, rendered her allegiance to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं वरदं शूरं युवानं मृष्टकुण्डलम्।  
@@ -94,6 +104,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When he became thus possessed of good fortune, that famous and delicate-looking creature appeared to all like the moon at its full.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रिया जुष्टः पृथुयशाः स कुमारवरस्तदा।  
@@ -113,6 +128,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And high-minded Brahmanas worshipped that mighty being, and the Maharshis (great rishis) then said as follows to Skanda, 'O thou born of the golden egg, mayst thou be prosperous and mayst thou become an instrument of good to the universe!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +191,11 @@ _ऋषि बोले—_ हिरण्यगर्भ! तुम्हा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of the gods, although thou wast born only six nights (days) ago, the whole world has owned allegiance to thee (within this short time), and thou hast also allayed their fears.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभयं च पुनर्दत्तं त्वयैवैषां सुरोत्तम।  
@@ -195,6 +220,11 @@ _ऋषि बोले—_ हिरण्यगर्भ! तुम्हा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore do thou become the Indra (lord) of the three worlds and remove their cause of apprehension.' Skanda replied, 'You gentlemen of great ascetic wealth (tell me) what Indra does with all three worlds and how that sovereign of the celestials protects the hosts of gods unremittingly.' The Rishis replied, 'Indra is the giver of strength, power, children and happiness to all creatures and when propitiated, that Lord of the celestials bestows on all the objects of their desire. He destroys the wicked and fulfils the desires of the righteous; and that Destroyer of Vala assigns to all creatures their various duties. He officiates for the sun and the moon in places where there is no sun or moon; he even when occasion requires it, acts for (serves the purposes of) fire, air, earth, and water. These are the duties of Indra; his capacities are immense. Thou too art mighty; therefore great hero, do thou become our Indra.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +368,17 @@ _इन्द्रने कहा—_ महाबाहो! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sakra said, 'O mighty being, do thou make us happy, by becoming our lord. Excellent being, thou art worthy of the honour; therefore shall we anoint thee this very day.'
+
+Skanda replied, 'Do thou continue to rule the three worlds with self-possession, and with thy heart bent on conquest. I shall remain thy humble servant. I covet not thy sovereignty.'
+
+Sakra replied, 'Thy prowess is unrivalled, O hero, do thou therefore vanquish the enemies of the gods. People have been struck with wonder at thy prowess. More specially as I have been bereft of my prowess, and defeated by thee, now if I were to act as Indra, I should not command the respect of all creatures, and they would be busy in bringing about dissensions between us; and then, my lord, they would become the partisans of one or other of us. And when they formed themselves into two distinct factions, war as before would be the result of that defection. And in that war, thou wouldst undoubtedly defeat me without difficulty and thyself become the lord of all worlds.'
+
+Skanda replied, 'Thou, O Sakra, art my sovereign, as also of the three worlds; mayst thou be prosperous! Tell me if I can obey any commands of thine.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाधि त्वमेव त्रैलोक्यमव्यग्रो विजये रतः।  
@@ -364,6 +405,11 @@ _स्कन्द बोले—_ इन्द्रदेव! आप ही 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indra replied, 'At thy bidding, O powerful being, I shall continue to act as Indra. And if thou hast said this deliberately and in earnest, then hear me how thou canst gratify thy desire of serving me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +506,11 @@ _स्कन्द बोले—_ देवेन्द्र! आप ही 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, O mighty being, take the leadership of the celestial forces accordingly.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमिन्द्रो भविष्यामि तव वाक्यान्महाबल ॥ २० ॥  
@@ -496,6 +547,11 @@ _इन्द्रने कहा—_ महाबलवान् स्कन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Skanda replied, 'Do thou anoint me as leader, for the destruction of the Danavas, for the good of the celestials, and for the well-being of cows and Brahmanas.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानवानां विनाशाय देवानामर्थसिद्धये ॥ २२ ॥  
@@ -530,6 +586,11 @@ _स्कन्द बोले—_ देवराज! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Markandeya continued, "Thus anointed by Indra and all other gods, and honoured by the Maharshis, he looked grand at the moment. The golden umbrella held (over his head) looked like a halo of blazing fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभिषिक्तो मघवता सर्वैर्देवगणैः सह ॥ २३ ॥  
@@ -561,6 +622,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That famous god, the Conqueror of Tripura, himself fastened the celestial wreath of gold, of Viswakarma's manufacture, round his neck.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +688,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O great man and conqueror of thine enemies, that worshipful god with the emblem of the bull, had gone there previously with Parvati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्रेण शुक्रमुत्सृष्टं तच्छ्‌वेतः पर्वतोऽभवत्।  
@@ -668,6 +739,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He honoured him with a joyous heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुप्रविश्य रुद्रेण वह्निं जातो ह्ययं शिशुः।  
@@ -692,6 +768,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Fire-god is called Rudra by Brahmanas, and from this fact Skanda is called the son of Rudra. The White Mountain was formed from discharges of Rudra's semen virile and the sensual indulgences of the Fire-god with the Krittikas took place on that same White Mountain. And as Rudra was seen by all the dwellers of heaven to heap honours on the excellent Guha (Skanda), he was for that reason reputed as the son of Rudra. This child had his being by the action of Rudra entering into the constitution of the Fire-god, and for this reason, Skanda came to be known as the son of Rudra. And, O Bharata, as Rudra, the Fire-god, Swaha, and the six wives (of the seven Rishis) were instrumental to the birth of the great god Skanda, he was for that reason reputed as the son of Rudra. [^g3_3_228_8_n1]
+
+[^g3_3_228_8_n1]: One of the ensigns of royalty in Hindustan.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -795,6 +878,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"That son of Fire-god was clad in a pair of clean red cloths, and thus he looked grand and resplendent like the Sun peeping forth from behind a mass of red clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तिर्धर्मो बलं तेजः कान्तत्वं सत्यमुन्नतिः।  
@@ -816,6 +904,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the red cock given to him by the Fire-god, formed his ensign; and when perched on the top of his chariot, it looked like the image of the all-destroying fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -839,6 +932,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the presiding deity of the power which conduces to the victory of the god, and which is the director of the exertions of all creatures, and constitutes their glory, prop and refuge, advanced before him. And a mysterious charm entered into his constitution the charm which manifests its powers on the battlefield. Beauty, strength, piety, power, might, truthfulness, rectitude, devotion to Brahmanas, freedom from illusion or perplexity, protection of followers, destruction of foes, and care of all creatures,--these, O lord of men, are the inborn virtues of Skanda. Thus anointed by all the gods, he looked pleased and complacent; and dressed in his best style, he looked beautiful like the moon at its full. The much-esteemed incantation of Vedic hymns, the music of the celestial band, and the songs of gods and Gandharvas then rang on all sides. And surrounded by all the well-dressed Apsaras, and many other gay and happy-looking Pisachas and hosts of gods, that anointed (by gods) son of Pavaka disported himself in all his grandeur.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टैः स्वाध्यायघोषैश्च देवतूर्यवरैरपि ।  
@@ -861,6 +959,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To the dwellers of heaven, the anointed Mahasena, appeared like the Sun rising after extinction of darkness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -915,6 +1018,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then the celestial forces looking upon him as their leader, surrounded him on all sides in thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताः समासाद्य भगवान् सर्वभूतगणैर्वृतः ॥ ४३ ॥  
@@ -941,6 +1049,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That adorable being followed by all creatures then assumed their commands, and praised and honoured by them, he encouraged them in return.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतक्रतुश्चाभिषिच्य स्कन्दं सेनापतिं तदा ॥ ४४ ॥  
@@ -966,6 +1079,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Performer of a thousand sacrifices then thought of Devasena, whom he has rescued before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -995,6 +1113,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And considering that this being (Skanda) was undoubtedly destined to be the husband of this lady by Brahma himself, he had her brought there, dressed her with the best apparel. And the vanquisher of Vala then said to Skanda, 'O foremost of gods, this lady was, even before thy birth, destined to be thy bride by that Self-existent Being. Therefore do thou duly accept her lotus-like beautiful right hand with invocation of the (marital) hymns.' Thus told, he duly married her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1029,6 +1152,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vrihaspati learned in hymns performed the necessary prayers and oblations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतिर्मन्त्रविद्धि जजाप च जुहाव च।  
@@ -1048,6 +1176,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+She who is called Shashthi, Lakshmi, Asa, Sukhaprada, Sinivali, Kuhu, Saivritti, and Aparajita, is known among men as Devasena, the wife of Skanda.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1069,6 +1202,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Skanda became united to Devasena in indissoluble bonds of matrimony, then the gods of prosperity in her own personal embodiment began to serve him with diligence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा स्कन्दः पतिर्लब्धः शाश्वतो देवसेनया।  
@@ -1088,6 +1226,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As Skanda attained celebrity on the fifth lunar day, that day is called Sripanchami (or the auspicious fifth day) and as he attained his object on the sixth, that lunar day is considered to be of great moment." [^g3_3_228_10_n1]
+
+[^g3_3_228_10_n1]: Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

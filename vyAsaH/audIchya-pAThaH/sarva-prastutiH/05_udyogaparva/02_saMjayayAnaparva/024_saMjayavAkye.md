@@ -31,6 +31,11 @@ title_full = "024 संजयका युधिष्ठिरको उनक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'It is even so as thou hast said, O son of Pandu! Dost thou enquire about the welfare of the Kurus and of the foremost ones among them? Free from illness of every kind and in the possession of excellent spirit are those foremost ones among the Kurus about whom, O son of Pritha, thou enquirest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाऽऽत्थ मे पाण्डव तत् तथैव  
@@ -59,6 +64,11 @@ _संजय बोला—_ कुरुश्रेष्ठ पाण्ड
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know, O son of Pandu, that there are certainly righteous and aged men, as also men that are sinful and wicked about Dhritarashtra's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +99,11 @@ _संजय बोला—_ कुरुश्रेष्ठ पाण्ड
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhritarashtra's son would make gifts even to his enemies; it is not likely, therefore, that he should withdraw the donations made to the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +140,11 @@ _संजय बोला—_ कुरुश्रेष्ठ पाण्ड
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is customary with you, Kshatriyas, to follow a rule fit for butchers, that leads you to do harm to those that bear no ill-will to you; but the practice is not good. Dhritarashtra with his sons would be guilty of the sin of intestine dissension, where he, like a bad man, to bear ill-will towards you who are righteous. He does not approve of this injury (done to you); he is exceedingly sorry for it; he grieves at his heart-the old man--O Yudhishthira,--for, having communicated with the Brahmanas, he hath learnt that provoking intestine dissensions is the greatest of all sins. O king of men, they remember thy prowess on the field, and that of Arjuna, who taketh the lead in the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चानुजानाति भृशं च तप्यते  
@@ -160,6 +180,11 @@ _संजय बोला—_ कुरुश्रेष्ठ पाण्ड
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They remember Bhima wielding his mace when the sound of the conch-shell and the drum rises to the highest pitch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्मरन्ति तुभ्यं नरदेव संयुगे  
@@ -188,6 +213,11 @@ _संजय बोला—_ कुरुश्रेष्ठ पाण्ड
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They remember those mighty car-warriors, the two sons of Madri, who on the field of battle career in all directions, shooting incessant showers of shafts on hostile hosts, and who know not what it is to tremble in fight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +249,11 @@ _संजय बोला—_ कुरुश्रेष्ठ पाण्ड
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I believe, O king, that which Futurity hath in store for a particular person cannot be known, since thou, O son of Pandu, who art endowed with all the virtues, hast had to suffer trouble of such unendurable kind. All this, no doubt, O Yudhishthira, thou wilt again make up by help of your intelligence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +295,11 @@ _संजय बोला—_ कुरुश्रेष्ठ पाण्ड
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sons of Pandu, all equal to Indra would never abandon virtue for the sake of pleasure. Thou, O Yudhishthira, wilt so make up thy intelligence that they all, viz., the sons of Dhritarashtra and Pandu and the Srinjayas, and all the kings who have been assembled here, will attain peace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कामार्थं संत्यजेयुर्हि धर्मं  
@@ -291,6 +331,11 @@ _संजय बोला—_ कुरुश्रेष्ठ पाण्ड
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Yudhishthira, bear what thy sire Dhritarashtra having consulted with his ministers and sons, hath spoken to me. Be attentive to the same.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

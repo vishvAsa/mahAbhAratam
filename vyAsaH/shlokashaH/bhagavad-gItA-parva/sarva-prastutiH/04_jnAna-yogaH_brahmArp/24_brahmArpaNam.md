@@ -54,6 +54,11 @@ title = "24 ब्रह्मार्पणम्"
 (Prakrti) as His body in inseparable union with the Whole. So the word
 'Brahman' can, according to the needs of each context, be used to indicate the Supreme Being, the Atman, or Prakrti; In verse 24 it has been used in all these senses. We have therefore put it in italics. See Introduction.) is adjectival to 'the oblation'. That by which an offering is given, such as a ladle, is an Arpana. It is called Brahman because it is an effect of Brahman, Brahman being the material cause of the universe. 'Brahmaarpanam' is the oblation, of which the instrument is Brahman. The oblation, just like the instrument with which it is offered, is also Brahman. It is offered by the agent Brahman into the fire of Brahman. He is the Brahma-karma-samadhi who contemplates thus on all acts as filled with the Supreme Brahman or as having the Supreme Brahman as the Self. He who contemplates on Brahman as the Soul of all actions, reaches Brahman alone, as his own self has the Supreme Brahman as Its Self. The meaning is that the individual self - which is Brahman because of Its having Brahman as Its Self - has to realise Its own real nature. All actions performed by an aspirant for release have the form of knowledge because of their association with the contemplation of the Supreme Brahman as their self. They are a direct means for the vision of the self without the meditation of Jnana Yoga. Thus, Sri Krsna, after explaining how Karma takes the form of knowledge, now speaks of the various kinds of Karma Yoga.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'By Brahma-apparatus, the Brahma-oblation is, by Brahma, offered in Brahma-fire. He who (so) contemplates karma (work) to be Brahma-full, goeth to Brahma Itself.'footnote{This is the highest contemplation in Spiritual Philosophy. It is the ultimate view of all work. This is tantamount to seeing God everywhere, in all acts by oneself, and acts seen by him external to himself. This is a spiritual height, that only saints of the stamp of Prahlāda and Nammāḻvār scaled.}
+</details>
 </details>
 
 </div>
@@ -459,6 +464,7 @@ gods alone,' etc., for eulogizing that Knowledge:
 संपन्मात्रस्याप्रसक्तत्वादित्यादियुक्तिभिः।
 </details>
 
+
 <details><summary>रामरायः - २४</summary>
 
 ब्रह्मार्पणमितीति। अर्पणं ब्रह्म हविर्ब्रह्म ब्रह्माग्नौ ब्रह्मणा हुतं (ब्रह्म) ब्रह्मकर्मसमाधिना तेन गन्तव्यं ब्रह्मैव इत्यन्वयः। अर्पणं ब्रह्म, हविर्ब्रह्म, अग्निर्ब्रह्म, कर्ता ब्रह्म, हुतं ब्रह्म, फलं ब्रह्म, ब्रह्मकर्मसमाधेरेवं भातीत्यर्थः। अर्प्यतेऽनेनेति अर्पणं स्रुगादि, अग्नौ हविःप्रक्षेपणसाधनम्। हविराज्यम्। कर्ता यजमानः, अध्वर्युरिति वा। हुतमग्नौ हविःप्रक्षेपणक्रिया। फलं स्वर्गादि इति। 
@@ -531,6 +537,23 @@ gods alone,' etc., for eulogizing that Knowledge:
 
 [[२४१]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Brahman is the offering, Brahman the oblation; by Brahman is the oblation poured into the fire of Brahman; Brahman verily shall be reached by him who always sees Brahman in action.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ब्रह्मार्पणमिति । ब्रह्मार्पणं हविरर्प्यतेऽनेनेत्यर्पणं चमसस्रुक्स्रुवादिकं सर्वं ब्रह्मैवेति प्रत्यग्दृष्ट्या ब्रह्मवित्पश्यति । मूढदृष्ट्या यद्रजतं तदेव विवेकिदृष्ट्या शुक्तिर्यथा तथाऽज्ञदृष्ट्या यच्चमसादि यज्ञसाधनं तदेव ब्रह्मविद्दृष्ट्या ब्रह्मैव भवतीत्यर्थः । ब्रह्म हविर्यज्ञियं यद्धविश्चरुपुरोडाशादिकं होम्यद्रव्यं तत्सर्वं ब्रह्मैव पश्यति । ब्रह्मणा होमकर्त्रा । कर्तापि ब्रह्मैवेति. यजमानं स्वं ब्रह्मविद्ब्रह्मैव पश्यति । ब्रह्माग्नौ ब्रह्मैवाग्निस्तं होमाधिकरणं ब्रह्मैवेति पश्यति । तस्मिन् ब्रह्माग्नौ यद्धुतं हवनक्रिया तदपि ब्रह्मैव पश्यति । ब्रह्मकर्मसमाधिना सर्वस्य ब्रह्ममात्रत्वदर्शनं यत्तद्ब्रह्मकर्म तस्मिन् ब्रह्मकर्मणि समाधिबोर्देर्श्चित्तस्य स्थापनं यस्य तेन ब्रह्मकर्मसमाधिना सर्वं ब्रह्मैव पश्यता ब्रह्मविदा यद्गन्तव्यमेवं दर्शनस्य फलत्वेन प्राप्तव्यमिदमेवाहमस्मीति तद्ब्रह्मैव भवति । इत्थं लोकहितार्थं प्रवृत्तस्याधिकारिकस्य ब्रह्मविदोऽपि ससाधनं सर्वं कर्म ब्रह्मवृत्त्या ब्रह्ममात्रत्वेन प्रविलापितत्वात्स्वयं निःसत्त्वेनाकर्मैव सद्बन्धाय न भवतीति सिद्धम् । एतेन चलनात्मिकायाः प्रवृत्तेर्निरोधस्य दुष्करत्वात्सर्वदा विदुषोऽपि प्रवर्तितव्यत्वे प्राप्ते विवेकिनो व्यर्थन्यावृत्त्यपेक्षया वैदिकी प्रवृत्तिर्भूषणाय मनो तुर्न्हर्षाय लोकहिताय चान्ततोऽप्यबन्धाय च भवति, अतस्तयैव दृष्ट्या सद्भिर्ब्रह्मविद्भिः प्रवर्तितव्यमिति सूचितं भवति ।  
+पूर्वं ऽब्रह्मार्पणं ब्रह्म हविःऽ इति मन्त्रेण चमसादीनां ब्रह्ममात्रत्वदर्शनलक्षणं ज्ञानं यज्ञरूपत्वेन वर्णयित्वा तस्यैव ज्ञानयज्ञस्य साक्षान्मोक्षैकसाधनत्वेन दैवादियज्ञापेक्षया सर्वोत्तमत्वं प्रतिपादयितुं मोक्षस्य व्यवहितसाधनानां दैवादियज्ञानां मुमुक्षुभिः स्वाधिकारानुरूपेण चित्तशुद्ध्यर्थमनुष्ठेयत्वं सूचयितुं च दैवादियज्ञान्निरूपयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ब्रह्मार्पणमिति । कर्मादावकर्मादिदर्शी ब्रह्मात्मनिष्ठः अर्प्यते अनेनेत्यर्पणं स्रुगादिः, तदपि ब्रह्मैव पश्यति । तथा ऽर्प्यमाणं घृतादिकं हविरपि ब्रह्मैव पश्यति । ब्रह्मैवाग्निः तस्मिन् ब्रह्माग्नौ कर्तृतावुद्धिविकलत्वेन ब्रह्माभिन्नेन कर्त्रा हुतं हवनक्रियाऽऽदिकं ब्रह्मैव पश्यति । ब्रह्मैव कर्म, तस्मिन् समाधिः चित्तैकाग्र्यं यस्य तेन ब्रह्मकर्मसमाधिना गन्तव्यमपि ब्रह्मैव पश्यति । ब्रह्मातिरिक्तं न किंचित्पश्यति । ‘सो ऽहम्’, ‘आत्मैव सर्वम्’, ‘ब्रह्मैवेदं सर्वम्’, ‘सत्तामात्रं हीदं सर्वम्’ इत्यादिश्रुत्यनुरोधेन ब्रह्मात्मभावोपमृदितार्पणादिक्रियाकारकफलभेदमुपेयुषः शरीरस्थितिमात्रप्रयोजनस्य कर्मणो ऽकर्मत्वेन समग्रं कर्म प्रविलीयते । ‘यो ऽतत्प्रपञ्चमखिलं ज्ञानाग्नौ जुहुयाद्यतिः । तस्य शारीरकं कर्माकर्मतां याति नान्यथा ॥ ’ इति स्मृतेः । एवंभूतज्ञानस्य यज्ञत्वसंपादनं स्तुत्यर्थमुपपद्यते ।  
+ब्रह्मार्पणमित्यस्मिन् श्लोके यो ऽयं ज्ञानयज्ञः प्रतिपादितः तस्यैव सर्वयज्ञेभ्यः श्रेष्ठतां प्रकटीकर्तुमधिकारिभेदेनानेकयज्ञानुपन्यस्यति—दैवमेवेत्यादिभिरष्टभिः ।
+</details>
 </details>
 
 </div>
@@ -560,6 +583,13 @@ gods alone,' etc., for eulogizing that Knowledge:
 समाधिर्यस्यासौ तथोक्त इति व्याख्यानं प्रक्रमविरुद्धमिति भावेनान्यथा
 व्याख्याति **समाधिने**ति। समाधिरपि ब्रह्मेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+(a) He who knows that Brahman is the means, Brahman is the offering, Brahman is the fire, Brahman is the act of offering, Brahman the sacrifice together with meditation, by him alone Brahman is to be reached.
+
+(b) He who knows that the act of offering is in Brahman, the material Brahman, the fire is for Brahman, the act of offering is by Brahman, Karma together with meditation is intended for Brahman—by him alone Brahman is to be reached.
+</details>
 </details>
 
 </div>
@@ -575,6 +605,49 @@ gods alone,' etc., for eulogizing that Knowledge:
 <details><summary>शङ्करनारायणः</summary>
 
 4.24 Brahmarpanam etc. That is to be offered to the Brahman (list) : that, the offering of which is in the Brahman i.e., the reentrance of which is only into That, just from which it has originated. The Brahman (2nd) : That which is the same as the entire universe what we see - this is that very oblation. Into the Brahman-fire : into the fire which is the same as the Brahman, the highly tranil Supreme Consciousness. By the Brahman : by one or the other action. Is poured : is offered for the augmentation of It's lumination. Hence, a man of Yoga, whose Brahman-action of this sort is itself a deep concentration - by him, the Brahman alone is \[a goal\] to be attained i.e., to be realised, not anything else; for there is no other thing. Alternatively \[in the verse\] the meaning 'by him' brings in, by implication, the meaning 'by whom'. So the following is the alignment \[of words\] : The action, in which the Brahman-oblation, intended to be an offering to a deity of the Brahman-nature, has been indeed poured into the Brahman-fire by the sacrificer, identical with the Brahman - that very Brahman-action of this sort is itself a deep contemplaiton, because it is the means to gain the innate nature of the Self. And what is attained by this Brahman-action-contemplation is the very Brahman Itself and not any other fruit. Indeed it has been maintained \[by the Lord\] as : 'The way in which men resort to Me, \[in the same way I favour them\]'. (IV, II) 'Those, who have cultivated the nature of performing sacrifice which is nothing but Me, but of the delimited nature - they attain, therefore, the fruit of similar \[limited\] nature. This is different matter. But, with regard to those who have realised the nature of the sacrifice identical with Me ( the Supreme Consciousness), the Unlimited and complete; how could they be entertaining a craving for a bit of limited fruit ;' This is the idea here. Thus, a top secret is furnished by this and by the succeeding verses. that has been also detailed by us (Ag.) - even though our intelligence is limited - as far as our intelligence permits, by not transgressing the instructions of our preceptors. Maybe, for a person without a regular course of the oral tradition \[of the system\], this looks like a picture painted on the sky and does not appeal to his mind. On that account we should not be blamed. It has been declared by some, in this context, that \[here in this verse\] the oblation, the fire and the instruments like sruk \[used for offering the oblation into the fire in the sacrifice\] and also the act \[of offering\] are all adjectives alifying the Brahmam. This \[explanation\] deserves to be ignored. For, these commentators have not troden on the path of the secret tradition.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ब्रह्मार्पणं ब्रह्महविर्ब्रह्माग्नौ ब्रह्मणा हुतम् ।  
+ब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना ॥ २४ ॥
+
+तेन गतसंगादिविशेषणविशिष्टेन योगिना ब्रह्मैव गन्तव्यम्  
+अतः समग्रं तस्य कर्म प्रविलीयते इति सम्बन्धः । तदेतत् व्याख्यायते ।  
+तेन योगिना बृहत्त्वादिधर्मयोगात् ब्रह्मशब्दवाच्यं
+
+प्. १०३) परमार्थतत्त्वमेव योग्यतावशात् निर्विकल्पतया  
+प्रकाशमानं गन्तव्यं सम्प्रदानत्वेन उपस्थातव्यम् । नहि  
+तथाविधस्य योगिनस्तत्तत्फलाभिसंधिना तत्तत् देवतान्तरं  
+सम्प्रदानतया गन्तव्यत्वमर्हति । कीदृशेन तेन ब्रह्मैव गन्तव्यम् ।  
+ब्रह्मकर्मसमाधिना समुन्मिषिते विज्ञानात्मके दिव्ये चक्षुषि  
+यथोक्तब्रह्माभेदेन प्रथमानं कर्म ब्रह्मकर्म, तदेव  
+समाधिर्निरुत्तरो योगो यस्य तेन तादृशेन । कीदृशं ब्रह्म गन्तव्यम् ।  
+ब्रह्मणा ब्रह्माभिन्नस्वरूपतया स्वात्मानं मन्यमानेन  
+यजमानेन हुतं तर्पितं ब्रह्मरूपतया प्रतिपन्नेऽग्नौ जातवेदसि ।  
+अन्यच्च कीदृशं ब्रह्म । ब्रह्मार्पणं ब्रह्मरूपतयैव  
+प्रतीयमानमर्पणमाज्यपयःसोमादियागद्रव्योपकरणसाधनं  
+हस्तादि यत्र, तत् तादृशम्; तथा ब्रह्महविः ब्रह्मत्वेनैव  
+प्रतिपद्यमानं हविर्हूयमानमाज्यादि द्रव्यं यत्र, तत् तथाविधम्  
+। इदमनेन प्रतिपादितम् -यद्यत् वस्तु यथा यथा प्रकाशते, तत्तत्  
+प्रकाशमानत्वादेव प्रकाशादभिन्नस्वरूपमतः  
+परमात्मव्यतिरिक्तं परमार्थतः पदार्थजातं न किञ्चित्  
+सम्भवतीति तत्त्वविद्भिः स्वसंवेदनसंवेद्यत्वात्  
+निष्प्रकम्पोपपत्त्युपलब्धिप्रदर्शनक्रमेण व्यवस्थापितोऽपि  
+अयमात्मैश्वर्याद्वयनयो न यस्य कस्यचित्  
+प्रतिपत्तिगोचरतामुपगच्छति परमेश्वरेणैव विहितनियमत्वात् ।  
+तदयमैश्वरो नियमः स्वेच्छावभासितान्योन्यभिन्नस्वरूपेषु अपि  
+अपरिसंख्येयेषु प्रमातृषु कंचिदेव स्वेच्छावशादसावनुगृह्णाति ।  
+तस्य च अनुगृहीतमात्रस्य  
+तत्त्वावलोकव्यवधायकसन्देहमहागिरीन्द्रनिर्दलनदम्भोलिधारा  
+भक्तिरुन्मिषति । तत्प्रभावाच्च यथोक्तं तत्त्वज्ञानं  
+शास्त्रात्मकमाप्तोपदेशादिना उपनमति । तस्मिंश्च  
+विशुद्धश्रद्धासिद्धसिन्धुनिर्धौतनिखिलविकल्पकलंकया परमया  
+प्रज्ञया निरन्तरमनुशील्यमाने  
+देहदेहिविवेकज्ञानलक्षणमद्वैतपुरद्वारमपावृतं भवति । तत्र  
+लब्धप्रवेशोऽस्मिन्
+
+प्. १०४) ब्रह्मार्पणविधानेऽधिकृतो योगी भवति, - इत्यत उक्तं
 </details>
 </details>
 
@@ -802,6 +875,16 @@ etc.-Tr.\], the oblations is Brahman, the offering is poured by Brahman in the f
 
 4.24 ब्रह्म Brahman; अर्पणम् the oblation; ब्रह्म Brahman; हविः the clarified butter; ब्रह्माग्नौ in the fire of Brahman; ब्रह्मणा by Brahman; हुतम् is offered; ब्रह्म Brahman; एव only; तेन by him;
 गन्तव्यम् shall be reached; ब्रह्मकर्मसमाधिना by the man who is absorbed in action which is Brahman.Commentary This is JnanaYajna or wisdomsacrifice wherein the idea of Brahman is substituted for the ideas of the instrument and other accessories of action; the idea of action itself and of its results. By entertaining such an idea the whole action melts away; as stated in the previous verse (No.23).When one attains to the knowledge of the Self or Selfrealisation his whole life becomes a wisdomsacrifice in which the oblation; the melted butter or the offering; the performer of the sacrifice; the action and the goal are all Brahman. He who meditates thus wholly upon Brahman shall verily attain to Brahman.The sage who has the knowledge of the Self knows that the oblation; the fire; the instrument by which the melted butter is poured into the fire and himself have no existence apart from that of Brahman. He who has realised through direct cognitio (Anubhava) that all is Brahman; does no action even if he performs actions. (Cf.III.15)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The ladle is Brahman, the oblation is Brahman, it is offered by Brahman in the fire, which is Brahman; Brahman alone he attains who sees Brahman in action.
+</details>
+
+<details><summary>Telang</summary>
+
+Brahman is the oblation; with Brahman (as a sacrificial instrument) it is offered up; Brahman is in the fire; and by Brahman it is thrown; and Brahman, too, is the goal to which he proceeds who meditates on Brahman in the action.
 </details>
 </details>
 

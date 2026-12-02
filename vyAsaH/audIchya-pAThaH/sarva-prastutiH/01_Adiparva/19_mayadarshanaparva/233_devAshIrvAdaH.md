@@ -35,6 +35,13 @@ title_full = "233 इन्द्रदेवका श्रीकृष्ण 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Khandava-daha Parva continued)
+
+"Vaisampayana said, 'Mandapala then addressed his children, saying, 'I had spoken unto Agni for the safety of you all. The illustrious deity had assured me that he would grant my wish. At those words of Agni, and knowing the virtuous disposition of your mother, as also the great energy that is in yourselves, I came not here earlier. Therefore, ye sons, do not harbour in your hearts any resentment towards me. Ye are all Rishis acquainted with the Vedas. Even Agni knoweth you well.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युष्माकमपवर्गार्थं विज्ञप्तो ज्वलनो मया।  
@@ -59,6 +66,13 @@ _मन्दपाल बोले—_ मैंने अग्निदेव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having given such assurances unto his sons, the Brahmana Mandapala took with him his wife and sons, and leaving that region, went away to some other country.
+
+"It was thus that the illustrious god of fierce rays, having grown in strength consumed the forest of Khandava with the help of Krishna and Arjuna, for the good of the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +104,11 @@ _मन्दपाल बोले—_ मैंने अग्निदेव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Agni having drunk several rivers of fat and marrow, became highly gratified, and showed himself to Arjuna. Then Purandara, surrounded by the Maruts, descended from the firmament and addressing Partha and Kesava said, 'Ye have achieved a feat that a celestial even could not. Ask ye each a boon that is not obtainable by any man. I have been gratified with you.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +246,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then Partha asked from Indra all his weapons. At this Sakra of great splendour, having fixed the time for giving them, said, 'When the illustrious Madhava becomes pleased with thee, then, O son of Pandu, I will give thee all my weapons!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थस्तु वरयामास शक्रादस्त्राणि सर्वशः।  
@@ -269,6 +293,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O prince of Kuru's race, I shall know when the time cometh. Even for thy austere asceticism I will give thee all my weapons of fire and all my Vayavya weapons, and thou also wilt accept them all of me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमेव च तं कालं वेत्स्यामि कुरुनन्दन।  
@@ -291,6 +320,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Vasudeva asked that his friendship with Arjuna might be eternal. The chief of the celestials granted unto the intelligent Krishna the boon he desired.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवोऽपि जग्राह प्रीतिं पार्थेन शाश्वतीम्।  
@@ -310,6 +344,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having granted these boons unto Krishna and Arjuna, the lord of the Maruts, accompanied by the celestials, ascended to heaven, having also spoken to Hutasana (one whose food is sacrificial butter).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +376,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Agni also, having burnt that forest with its animals and birds for five and ten days, became gratified and ceased to burn.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पावकश्च तदा दावं दग्ध्वा समृगपक्षिणम्।  
@@ -357,6 +401,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having eaten flesh in abundance and drunk fat and blood, he became highly gratified, and addressing Achyuta and Arjuna said, 'I have been gratified by you two tigers among men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जग्ध्वा मांसानि पीत्वा च मेदांसि रुधिराणि च।  
@@ -376,6 +425,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At my command, ye heroes, ye shall be competent to go wheresoever ye choose!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +457,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the illustrious Agni, Arjuna and Vasudeva and the Danava Maya also--these three,--having wandered a little at last sat themselves down on the delightful banks of a river.'"
+
+END OF ADI PARVA
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

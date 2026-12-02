@@ -40,6 +40,13 @@ title = "34 इन्द्रियस्येन्द्रियस्य�
 
 3.34 An unavoidable attraction has been fixed for organs of sense like ear towards the objects like sound, and for organs of action like that of tongue towards their objects like tasty food. This longing is in the form of desire to experience these objects, which is caused by old subtle impressions. When their experience is thwarted, an unavoidable aversion is experienced. Thus, these two, attachment and aversion, bring under their control one who aspires to follow Jnana Yoga, and forcibly engage him in actions appropriate to them, in spite of his having established some sort of control over the senses. Such an aspirant fails to get the experience of the self, and therefore becomes completely lost. So no one practising Jnana Yoga should come under the sway of attachment and aversion, which are ruinous. These two, attachment and aversion, are indeed his unconerable foes that deter him from the practice of Jnana Yoga.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+33½. 'Loves and hates are rooted in the objects of every sense.'
+
+'None shall get under their power; they are verily his enemies.'
+</details>
 </details>
 
 </div>
@@ -202,6 +209,7 @@ undertaken just because it is a duty! That is wrong:
 शास्त्रीयप्रवृत्तिं च देवत्वेन निरूप्य व्याख्यातमतिविस्तरेणेत्युपरम्यते।
 </details>
 
+
 <details><summary>रामरायः - ३४</summary>
 
 इन्द्रियस्येति। प्रकृतिशून्य इति। मुक्तावेव धर्माधर्मसंस्कारस्य समूलोच्छेदो, न तु व्यवहारे इति भावः। पुरुषकारस्य पुरुष- प्रयत्नस्य। प्रकृतेर्दुर्निग्रहत्वात् पुरुषस्य तत्परतन्त्रत्वात् स्वप्रकृत्यनुसारेण स्वयं पुरुषश्चेष्टते, न तु शास्त्रमधीत्य तत्प्रतिपादितविधया चेष्टितुं शक्नोतीति कृत्वा शास्त्रं व्यर्थमित्यर्थः। पुरुषकारस्य विषयं प्रतिपादयति— इन्द्रियस्येति। 
@@ -219,6 +227,23 @@ undertaken just because it is a duty! That is wrong:
 यद्वा इष्टविषयरागेणानिष्टविषयद्वेषेण च धर्माधर्मसंस्कारजन्येन पुरुषस्य स्वधर्मपरित्यागः परधर्मानुष्ठानं च भवति। तद्यथा ब्राह्मणस्य यजनयाजनादिः स्वधर्मः, राज्यं त्विष्टो विषयः, तद्रागेण च स परस्य क्षत्रियस्य धर्मे युद्धे प्रवर्तते; उपवासादयस्त्वनिष्टा विष- यास्तद्द्वेषेण स्वधर्मं जहाति। क्षत्रियस्य युद्धं स्वधर्मः; भिक्षान्नभोजनादिकमिष्टो विषयः; प्राचीनाधर्मसंस्कारबलात् तद्रागेण च स परस्य ब्राह्मणस्य धर्मे भिक्षाटने प्रवर्तते; राज्यभोगस्त्वनिष्टो विषयः, तद्द्वेषेण स्वधर्मं जहाति इत्येवमूह्यमिति। तत्प्रतिपक्षेणेति। रागद्वेषयोः प्रतिपक्षेणेत्यर्थः। वैराग्येण शान्त्येति च भावः॥३४॥
 
 [[१८८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Love and hate lie towards the object of each sense; let none become subject to these two; for, they are his enemies.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इन्द्रियस्येति । इन्द्रियस्येन्द्रियस्य सर्वेषामिन्द्रियाणां श्रोत्रादीनामर्थे शब्दादौ रागद्वेषौ व्यवस्थितौ इष्टे रागोऽनिष्टे द्वेष इत्येवं प्रतिविषयं नियमेन स्थितौ भवतः । इन्द्रियाणां विषयेषु रागो वा द्वेषो वास्तु मुमुक्षोस्तेन तु का हानिरित्यत आह—तौ हीति । हि यस्मात्कारणात्तौ रागद्वेषावस्य धर्मे चिकीर्षोर्मोक्षमार्गस्य परिपन्थिनौ पथि चोराविव प्रतिबन्धकौ मुमुक्षुं मोक्षसाधनमाश्रयन्तं स्वाश्रयबलेन विषयारण्ये पातयित्वा तदन्तरेव भ्रामयतः । ततो मुमुक्षुः पुरुषः सदसद्विवेकी विषये समीचीनत्वादिबुद्ध्या तयो रागद्वेषयोः वशमधीनतां न गच्छेत् द्रव्ये गुणे कर्मणि वा समीचीनत्वादिबुद्धिं न कुर्यात् । विषयेषु समीचीनत्वाऽसमीचीनत्वबुद्धिकरणमेव तयोर्वशवर्तित्वहेतुस्तां मुमुक्षुरकुर्वन् रागद्वेषयोरविषयो भूत्वा स्वधर्मे कुशले वाऽकुशले वाऽपीश्वरप्रीत्यै प्रवर्तेत । एवं प्रवृत्तो निष्प्रत्यूहमोक्षं प्राप्नोतीत्यर्थः ।  
+ननु ‘अभयं सर्वभूतेभ्यो दत्त्वा नैष्कर्म्यमाचरेत्’ इति स्मरणात्कर्मसंन्यासोऽपि धर्मः कर्तव्य एवेति चेत् । सत्यम् । संन्यासोऽपि शास्त्रीय एव धर्मः कर्तव्यश्च मुमुक्षोस्तथापि ‘स्वेस्वेऽधिकारे या निष्ठा स गुणः परिकीर्तितः’ इति वचनादपक्वान्तःकरणस्य स धर्मो न भवति किंतु बहुजन्मानुष्ठितपुण्यपुञ्जैः परिपक्वान्तःकरणस्य सर्वतो विरक्तस्य कर्मणां मोक्षसाधनत्वमपश्यत एव मुमुक्षोर्विविदिषया कर्तव्यो धर्मः संन्यासः कृतार्थस्य वा विदुषः नतु मूढस्य कर्मखलसस्य दुःखबुद्ध्या । ततोऽस्य संन्यासः परधर्म एव नतु स्वधर्मः नापि च श्रेयोहेतुः किंतु कर्मैव स्वधर्मः श्रेयोहेतुरनुष्ठेय इत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इन्द्रियस्येति । इन्द्रियस्येन्द्रियस्येति वीप्सातः प्रतीन्द्रियमिति द्योत्यते । तेषामिन्द्रियाणामर्थे शब्दादिविषये अनुकूले रागः प्रतिकूले द्वेषः रागश्च द्वेषश्च रागद्वेषौ प्रतीन्द्रियार्थमवश्यंभावित्वेन व्यवस्थितौ । यस्मादस्य मुमुक्षोः श्रेयोमार्गस्य पथि तस्कराविव रागद्वेषौ परिपन्थिनौ तस्मात् श्रुत्याचार्यप्रसादात्तप्रमाणदृष्टिः तयोः रागद्वेषयोः पूर्ववद्वशं नागच्छेत् रागद्वेषपुरःसरत्वात् सर्वप्रकृतेः ; तथा सति स्वप्रकृतिं विहाय पुरुषप्रयत्नसाध्यशास्त्रार्थपर्यालोचनया कथमन्यथा भवतीति उच्यते ; नद्यां नक्रस्तिष्ठतीति श्रवणादर्वाक् श्रुते ऽपि तदनादृत्य कश्चिद्यथा नदीं प्रविष्टो नक्रग्रस्तो नश्यति । तत्र नक्रो ऽस्तीति परोक्तिश्रद्धालुः कश्चित् तामस्पृष्ट्वा तत्तारणोपायभूतनौकामारुह्य तां तीर्त्वा तत्पारमासाद्य निर्भयो जीवति, तथा शास्त्रदर्शनादर्वागिष्टानिष्टविषयेषु भवरागद्वेषपाशैः सर्वो ऽपि बध्यते । एवमनेकेषु सत्सु कस्यचित्पुरुषधौरेयस्यानन्तकोटिजन्मसुकृतपरिपाकवशाच्छ्रुत्याचार्यवाक्यश्रद्धोदेति । ततः परधर्मपरित्यागपूर्वकं स्वधर्मानुष्ठाने प्रवृत्तिर्भवति । ततो विद्वानिष्टविषयभवरागद्वेषौ तद्विषयविमुखीकरणतः स्ववशीकृत्य निःसपत्नः कृतार्थश्चरति । यत एवमतः पुरुषप्रयत्नसाध्यविधिनिषेधबोधकशास्त्रार्थस्य सफलत्वात् नानर्थक्यमित्यर्थः ।  
+क्षत्रधर्मस्य पितृभ्रातृहिंसाहेतुत्वेन अननुष्ठेयत्वात् परिव्राडादिधर्मस्य तद्विपरीतत्वेन सुकरत्वात् तयोः धर्मत्वाविशेषात् स्वधर्मं परित्यज्य परधर्म एव कर्तव्य इति तत्राह—
 </details>
 </details>
 
@@ -244,6 +269,11 @@ undertaken just because it is a duty! That is wrong:
 निग्रहादित्याद्याशयवांस्तथापीत्याद्याहेति योजना। अत्रागमसम्मतिमाह
 **तथाही**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With reference to the object of every sense, Like and Dislike necessarily rise up; one should not come under the power of both these; for they are his obstructors.
+</details>
 </details>
 
 </div>
@@ -253,12 +283,35 @@ undertaken just because it is a duty! That is wrong:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥3.34 3.35॥ कथं तर्हि बन्धः इत्थमित्युच्यते +++(N omits इत्थम् K omits इति)+++। इन्द्रियस्येति। श्रेयानिति। संसारी च प्रतिविषयं रागं द्वेषं च गृह्णाति यतः कर्माणि आत्मकर्तृकाण्येव विमूढत्वादभिमन्यते इति सममपि भोजनादिव्यवहारं कुर्वतोः ज्ञानिसंसारिणोरस्त्ययं विशेषः। अयं नः सिद्धान्तः सर्वथा मुक्तसंगस्य स्वधर्मचारिणो नास्ति कश्चित् पुण्यपापात्मको बन्धः। स्वधर्मो हि हृदयादनपायी स्वरसनिरूढ +++(N K निगूढः)+++ एव न तेन कश्चिदपि रिक्तो जन्तुर्जायते इत्यत्याज्यः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 3.34 See Comment under 3.35
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ ।  
+तयोर्न वशमागच्छेत्तौ ह्यस्य परिपन्थिनौ ॥ ३४ ॥
+
+यो यस्य इन्द्रियस्य अर्थो विषयः श्रोत्रादेः शब्दादिः, तत्र तत्र  
+अर्थे रागद्वेषौ व्यवस्थितौ । यदाहि शब्दादिविषयं सुखसाधनत्वेन  
+श्रोत्रादिना इन्द्रियेण पुमानुपादत्ते, तदा तस्य तस्मिन्
+
+प्. ८४) रागो व्यवतिष्ठते; यदा तु दुःखकारणत्वेन तमेव विषयं  
+हेयत्वेन प्रतिपद्यते, तदा तस्मिन् इन्द्रियेण परिह्रियमाणे द्वेषोऽस्य  
+व्यवतिष्ठते इति सर्वस्मिन् विषये रागद्वेषौ व्यवस्थितौ ।  
+ज्ञानवानाविर्भूतविवेकज्ञानः तयोर्वशं विधेयतामज्ञवत् न  
+आगच्छेत् यतः अस्य ज्ञानवतः तौ रागद्वेषौ परिपन्थिनौ विरोधिनौ  
+शत्रू । ततस्तावेव सर्वत्यागेन परिहार्यौ, नतु विषयाः । नहि  
+तयोरपरिजितयोर्विषयपराजयः कृतो भवति । तौ हि यथोक्तज्ञानासिना  
+यावत् न क्षतविक्षतत्वमापादितौ, तावत् परिवर्जितेऽपि  
+विषयेऽन्तर्विजृम्भमाणौ पुरुषं वशीकर्तुं प्रभवत एव ॥ ३४ ॥  
+तदेवंगुणोपपत्तिवशात् सर्वस्मिन् कर्मणि प्रबुद्धस्य  
+अप्रबुद्धस्य वा सर्वस्य कस्यचिदशक्यप्रतिषेधे स्थिते  
+स्वकर्मानुष्ठानलक्षणो धर्मः प्रबुद्धेन अपि आचरणीयः इत्याह
 </details>
 </details>
 
@@ -350,6 +403,16 @@ undertaken just because it is a duty! That is wrong:
 रागद्वेषौ attachment and aversion; व्यवस्थितौ seated; तयोः of these two;
 न not; वशम् sway; आगच्छेत् should come under; तौ these two; हि verily;
 अस्य his; परिपन्थिनौ foes.Commentary Each sense has got attraction for a pleasant object and aversion for a disagreeable object. If one can control these two currents; viz.; attachment and aversion; he will not come under the sway of these two currents. Here lies the scope for personal exertion or Purushartha. Nature which contains the sum total of ones Samskaras or the latent selfproductive impressions of the past actions of merit and demerit draws a man to its course through the two currents; attachment and aversion. If one can control these two currents; if he can rise above the sway of love and hate through discrimination and Vichara or right eniry; he can coner Nature and attain immortality and eternal bliss. He willl no longer be subject to his own nature now. One should always exert to free himself from attachment and aversion to the objects of the senses.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+In respect of each of the senses, attachments and aversions to objects are fixed. One should not come under their sway, for they are impediments in one's way.
+</details>
+
+<details><summary>Telang</summary>
+
+Every sense has its affections and aversions towards its objects fixed. One should not become subject to them, for they are one's opponents.
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "035 कौरवोंद्वारा उत्तर दिश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'When the king of the Matsyas, anxious of recovering the kine, had set out in pursuit of the Trigartas, Duryodhana with his counsellors invaded the dominions of Virata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याते त्रिगर्तान् मत्स्ये तु पशूंस्तान् वै परीप्सति।  
@@ -55,6 +60,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhishma and Drona, and Karna, and Kripa acquainted with the best of weapons, Aswatthaman, and Suvala's son, and Dussasana, O lord of men, and Vivingsati and Vikarna and Chitrasena endued with great energy, and Durmukha and Dussaha,--these and many other great warriors, coming upon the Matsya dominion speedily drove off the cowherds of king Virata and forcibly took away the kine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Kauravas, surrounding all sides with a multitude of cars, seized sixty thousands of kine. And loud was the yell of woe set up by the cowherds smitten by those warriors in that terrible conflict. And the chief of the cowherds, greatly affrighted speedily mounted on a chariot and set out for the city, bewailing in affliction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिं गवां सहस्राणि कुरवः कालयन्ति च।  
@@ -122,6 +137,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And entering the city of the king, he proceeded to the place, and speedily alighting from the chariot, got in for relating (what had happened).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +210,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding the proud son of Matsya, named Bhuminjaya, he told him everything about the seizure of the royal kine. And he said, the Kauravas are taking away sixty thousand kine. Rise, therefore, O enhancer of the kingdom's glory, for brining back thy cattle. O prince, if thou art desirous of achieving (the kingdom's) good set out thyself without loss of time. Indeed, the king of the Matsyas left thee in the empty city.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा भूमिंजयं नाम पुत्रं मत्स्यस्य मानिनम्।  
@@ -250,6 +275,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king (thy father) boasteth of thee in court, saying, 'My son, equal unto me, is a hero and is the supporter of (the glory of) my race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया परिषदो मध्ये श्लाघते स नराधिपः।  
@@ -269,6 +299,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My son is a warrior skilled in arrows and weapons and is always possessed of great courage.'--Oh, let the words of that lord of men be true!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +325,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O chief of herd-owners, bring thou back the kine after vanquishing the Kurus, and consume thou their troops with the terrific energy of thy arrows. Do thou like a leader of elephants rushing at a herd, pierce the ranks of the foe with straight arrows of golden wings, discharged from thy bow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवर्तय कुरून् जित्वा पशून् पशुमतां वर।  
@@ -309,6 +349,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy bow is even like a Vina.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +379,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Its two ends represent the ivory pillows; its string, the main chord; its staff, the finger-board; and the arrows shot from it musical notes. Do thou strike in the midst of the foe that Vina of musical sound. Let thy steeds, O lord, of silvery hue, be yoked unto thy car, and let thy standard be hoisted, bearing the emblem of the golden lion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +447,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let thy keen-edged arrows endued with wings of gold, shot by thy strong arms, obstruct the path of those kings and eclipse the very sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुक्मपुङ्खाः प्रसन्नाग्रा मुक्ता हस्तवता त्वया।  
@@ -422,6 +477,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vanquishing all the Kurus in battle like unto the wielder of the thunderbolt defeating the Asuras, return thou again to the city having achieved great renown.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रणे जित्वा कुरून्‌ सर्वान् वज्रपाणिरिवासुरान्।  
@@ -443,6 +503,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Son of Matsya's king, thou art the sole refuge of this kingdom, as that foremost of virtuous warriors, Arjuna is of the sons of Pandu. Even like Arjuna of his brothers, thou art, without doubt, the refuge of those dwelling within these dominions. Indeed, we, the subject of this realm, have our protector in thee.' [^g4_4_35_1_n1]
+
+[^g4_4_35_1_n1]: To understand the comparison would require in the reader a knowledge of the mechanism of the Indian Vina. Briefly, the Vina consists of a bamboo of about cubits attached to two gourds towards its ends. Along the bamboo which serves the purpose of a finger-board, is the main chord and several thinner wires. All these pass over a number of frets, two and a half heptachords, representing the total compass of the instrument. The wires rest towards their ends on two pieces of ivory called Upadhanas in Sanskrit or Swaris in Urdu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,6 +537,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed by the cowherd in the presence of the females, in words breathing courage, the prince indulging in self-commendation within the female apartments, spoke these words.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

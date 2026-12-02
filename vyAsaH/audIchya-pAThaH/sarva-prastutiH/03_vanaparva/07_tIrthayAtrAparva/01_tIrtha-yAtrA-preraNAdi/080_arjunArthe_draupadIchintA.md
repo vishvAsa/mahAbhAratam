@@ -30,6 +30,13 @@ title_full = "080 अर्जुनके लिये द्रौपदीस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Tirtha-yatra Parva)
+
+Janamejaya said, "O holy one, after my great-grandfather Partha had gone away from the woods of Kamyaka, what did the sons of Pandu do in the absence of that hero capable of drawing the bow with his left hand?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् काम्यकात् पार्थे गते मे प्रपितामहे।  
@@ -62,6 +69,11 @@ _जनमेजयने पूछा—_ भगवन्! मेरे प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seemeth to me that mighty bowman and vanquisher of armies was their refuge, as Vishnu of the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि तेषां महेष्वासो गतिरासीदनीकजित्।  
@@ -81,6 +93,11 @@ _जनमेजयने पूछा—_ भगवन्! मेरे प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How did my heroic grandsires pass their time in the forest, deprived of the company of that hero, who resembled Indra himself in prowess and never turned his back in battle?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +124,11 @@ _जनमेजयने पूछा—_ भगवन्! मेरे प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "After Arjuna of unbaffled prowess had gone away from Kamyaka, the sons of Pandu, O son, were filled with sorrow and grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते तु पाण्डवे तात काम्यकात् सत्यविक्रमे।  
@@ -126,6 +148,11 @@ _वैशम्पायनजी कहते हैं—_ तात! सत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Pandavas with cheerless hearts very much resembled pearls unstrung from a wreath, or birds shorn of their wings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +179,11 @@ _वैशम्पायनजी कहते हैं—_ तात! सत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And without that hero of white steeds that forest looked like the Chaitraratha woods when deprived of the presence of Kuvera.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनं तु तदभूत् तेन हीनमक्लिष्टकर्मणा।  
@@ -172,6 +204,11 @@ _वैशम्पायनजी कहते हैं—_ तात! सत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Janamejaya, those tigers among men--the sons of Pandu--deprived of the company of Arjuna, continued to live in Kamyaka in perfect cheerlessness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमृते ते नरव्याघ्राः पाण्डवा जनमेजय।  
@@ -191,6 +228,11 @@ _वैशम्पायनजी कहते हैं—_ तात! सत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O chief of the Bharata race, those mighty warriors endowed with great prowess slew with pure arrows various kinds of sacrificial animals for the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +267,11 @@ _वैशम्पायनजी कहते हैं—_ तात! सत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those tigers among men and repressors of foes, daily slaying those wild animals and sanctifying them properly, offered them unto the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं हि पुरुषव्याघ्रा वन्याहारमरिंदमाः।  
@@ -249,6 +296,11 @@ _वैशम्पायनजी कहते हैं—_ तात! सत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was thus, O king, that those bulls among men afflicted with sorrow lived there with cheerless hearts after Dhananjaya's departure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +342,11 @@ _वैशम्पायनजी कहते हैं—_ तात! सत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The princess of Panchala in particular, remembering her third lord, addressed the anxious Yudhishthira and said, 'That Arjuna who with two hands rivals the thousand-armed Arjuna (of old), alas, without that foremost of the sons of Pandu, this forest doth not seem at all beautiful in my eyes. Without him, whenever I cast my eyes, this earth seems to be forlorn. Even this forest with its blossoming trees and so full of wonders, without Arjuna seems not so delightful as before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽर्जुनेनार्जुनस्तुल्यो द्विबाहुर्बहुबाहुना ।  
@@ -321,6 +378,11 @@ _वैशम्पायनजी कहते हैं—_ तात! सत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without him who is like a mass of blue clouds (in hue), who hath the prowess of an infuriated elephant, and whose eyes are like the leaves of the lotus, this Kamyaka forest doth not seem beautiful to me. Remembering that hero capable of drawing the bow with his left hand, and the twang of whose bow sounds like the roar of thunder, I cannot feel any happiness, O king!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शून्यामिव प्रपश्यामि तत्र तत्र महीमिमाम्।  
@@ -345,6 +407,11 @@ _वैशम्पायनजी कहते हैं—_ तात! सत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, hearing her lament in this strain, that slayer of hostile heroes, Bhimasena, addressed Draupadi in these words, 'O blessed lady of slender waist, the agreeable words thou utterest delight my heart like the quaffing of nectar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +467,11 @@ _भीमसेन बोले—_ भद्रे! सुमध्यमे! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without him whose arms are long and symmetrical, and stout and like unto a couple of iron maces and round and marked by the scars of the bow-strings and graced with the bow and sword and other weapons and encircled with golden bracelets and like unto a couple of five-headed snakes, without that tiger among men the sky itself seemeth to be without the sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य दीर्घौ समौ पीनौ भुजौ परिघसंनिभौ।  
@@ -433,6 +505,11 @@ _भीमसेन बोले—_ भद्रे! सुमध्यमे! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without that mighty-armed one relying upon whom the Panchalas and the Kauravas fear not the sternly-exerting ranks of the celestials themselves, without that illustrious hero relying upon whose arms we all regard our foes as already vanquished and the earth itself as already conquered, without that Phalguna I cannot obtain any peace in the woods of Kamyaka. The different directions also, wherever I cast my eyes, appear to be empty!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमाश्रित्य महाबाहुं पाञ्चालाः कुरवस्तथा।  
@@ -463,6 +540,11 @@ _भीमसेन बोले—_ भद्रे! सुमध्यमे! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"After Bhima had concluded, Nakula the son of Pandu, with voice choked with tears, said, 'Without him whose extraordinary deeds on the field of battle constitute the talk of even the gods, without that foremost of warriors, what pleasure can we have in the woods?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +623,11 @@ _नकुलने कहा—_ जिन महावीर अर्जु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without him who having gone towards the north had vanquished mighty Gandharva chiefs by hundreds, and who having obtained numberless handsome horses of the Tittiri and Kalmasha species all endowed with the speed of the wind, presented them from affection unto his brother the king, on the occasion of the great Rajasuya sacrifice, without that dear and illustrious one, without that terrible warrior born after Bhima, without that hero equal unto a god I do not desire to live in the Kamyaka woods any longer.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञे तित्तिरिकल्माषाञ्छ्रीमतोऽनिलरंहसः ।  
@@ -594,6 +681,11 @@ _नकुलने कहा—_ जिन महावीर अर्जु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"After Nakula's lamentations, Sahadeva said, 'He who having vanquished mighty warriors in battle won wealth and virgins and brought them unto the king on the occasion of the great Rajasuya sacrifice, that hero of immeasurable splendour who having vanquished single-handed the assembled Yadavas in battle, ravished Subhadra with the consent of Vasudeva, he, who having invaded the dominion of the illustrious Drupada gave, O Bharata, unto the preceptor Drona his tuition fee--beholding, O king, that Jishnu's bed of grass empty in our asylum, my heart refuses consolation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो धनानि च कन्याश्च युधि जित्वा महारथः।  
@@ -617,6 +709,11 @@ _सहदेवने कहा—_ जिन महारथी वीरन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A migration from this forest is what, O represser of foes, I would prefer for without that hero this forest cannot be delightful."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -644,6 +741,11 @@ _सहदेवने कहा—_ जिन महारथी वीरन�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 बृसीम् आसनम् ॥२९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्य जिष्णोर्बृसीम् इत्यत्र ‘व्रतिनामासनं बृसी’त्यभिधानात् दर्भमयासनं बृसि इत्युच्यते ।
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "005 इन्द्रकी प्रेरणासे बृह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O best of speakers, how that king became so powerful? And how, O twice-born one, did he obtain so much gold?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथंवीर्यः समभवत् स राजा वदतां वर।  
@@ -53,6 +58,11 @@ _युधिष्ठिरने पूछा—_ वक्ताओंमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And where now, O reverend sire, is all his wealth?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,13 @@ _युधिष्ठिरने पूछा—_ वक्ताओंमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O ascetic, how can we secure the same?'
+
+"Vyasa thereupon said,--'As the numerous offspring of the Prajapati Daksha, the Asuras and the Celestials challenged each other (to encounter), so in the same way Angira's sons, the exceedingly energetic Vrihaspati and the ascetic, Samvarta, of equal vows, challenged each other, O king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुराश्चैव देवाश्च दक्षस्यासन् प्रजापतेः।  
@@ -98,6 +115,11 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vrihaspati began to worry Samvarta again and again.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +167,11 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And constantly troubled by his elder brother, he, O Bharata, renouncing his riches, went to the woods, with nothing to coyer his body save the open sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बाध्यमानः सततं भ्रात्रा ज्येष्ठेन भारत।  
@@ -171,6 +198,11 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(At that time), Vasava having vanquished and destroyed the Asuras, and obtained the sovereignty of the celestial regions had appointed as his priest Angira's eldest son, that best of Brahmanas, Vrihaspati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +231,11 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Formerly Angira was the family-priest of king Karandhama. Matchless among men in might, prowess and character; powerful like unto Satakratu, righteous souled and of rigid vows, O king, he had vehicles, and warrior, and many adherents, and superb and costly bedsteads, produced through dint of meditation by the breath of his mouth. And by his native virtues, the monarch had brought all the princes under his sway.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +268,11 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having lived as long as he desired, he ascended to the heaven in his corporal embodiment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाहनं यस्य योधाश्च मित्राणि विविधानि च।  
@@ -254,6 +296,11 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And his son named Avikshit--conqueror of foes,--righteous like unto Yayati, brought all the Earth under his dominion. And both in merit and might the king resembled his sire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +331,11 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He had a son named Marutta, endowed with energy, and resembling Vasava himself. This earth clad in oceans; felt herself drawn towards him. He always used to defy the lord of the celestials; and O son of Pandu, Vasava also defied Marutta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +383,11 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Marutta,--master of Earth--was pure and possessed of perfections. And in spite of his striving, Sakra could not prevail over him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुचिः स गुणवानासीन्मरुत्तः पृथिवीपतिः।  
@@ -350,6 +407,11 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And incapable of controlling him, he riding on the horse, along with the celestials summoning Vrihaspati, spoke to him thus, 'O Vrihaspati, if thou wishest to do what is agreeable to me, do not perform priestly offices for Marutta on behalf of the deities or the ancestral Manes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +452,49 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have, O Vrihaspati, obtained the sovereignty of the three worlds, while Marutta is merely the lord of the Earth. How, O Brahmana, having acted as priest unto the immortal king of the celestials, wilt thou unhesitatingly perform priestly function unto Marutta subject to death? Good betide thee! Either espouse my side or that of the monarch, Marutta or forsaking Marutta, gladly come over to me.--Thus accosted by the sovereign of the celestials, Vrihaspati, reflecting for a moment, replied unto the king of the immortals. Thou art the Lord of creatures, and in thee are the worlds established, And thou hast destroyed Namuchi, Viswarupa and Vala. Thou, O hero, alone encompassest the highest prosperity of the celestials, and, O slayer of Vala, thou sustainest the earth as well as the heaven. How, O foremost of the celestials, having officiated as thy priest, shall I, O chastiser of Paka, serve a mortal prince. Do thou listen to what I say. Even if the god of fire cease to cause heat and warmth, or the earth change its nature, or the sun ceases to give light, I shall never deviate from the truth (that I have spoken). [^g14_14_5_2_n1] [^g14_14_5_2_n2]
+
+[^g14_14_5_2_n1]: Digambara, i.e., in naked state.
+
+[^g14_14_5_2_n2]: Nityada always, left out on the ground of redundancy.
+
+Vaisampayana continued,--'On hearing this speech from Vrihaspati Indra became cured of his envious feelings, and then praising him he repaired to his own mansion.'
+
+"Indra said, "Even so it is; the might of Brahmanas is great and there are none more powerful than Brahmanas, but I can never bear with equanimity the insolent pride of Avikshita's son, and so shall I smite him with my thunderbolt. Therefore, O Dhritarashtra, do thou according to my direction repair to king Marutta attended by Samvarta, and deliver this message to him--'Do thou, O prince, accept Vrihaspati as thy spiritual preceptor, as otherwise, I shall strike thee with my terrific thunderbolt.'"
+
+Vyasa said, "Then Dhritarashtra betook himself to that monarch's court and delivered this message to him from Vasava."
+
+Dhritarashtra said, "O lord of men, know that I am Dhritarashtra the Gandharva, come here with the object of delivering to thee the message of Indra. Do thou, O lion among kings, listen to the words which the high-souled lord of all the worlds meant for thee,--That one of incomprehensible achievements (Indra) only said this much, 'Do thou accept Vrihaspati as thy officiating priest for the sacrifice, or if thou do not comply with my request, I shall strike thee with my terrific thunderbolt.'"
+
+Marutta said, "Thou, O Purandara, the Viswadevas, the Vasus and the Aswins ye all know, that in this world there is no escape from the consequences of playing false to a friend; it is a great sin like unto that of murdering a Brahman. Let Vrihaspati (therefore) officiate as priest to that Mahendra the supreme Deva (god), the highest one wielding the thunderbolt, and O prince, Samvarta will act as my priest, as neither his (Indra's) words, nor thine commend themselves to me."
+
+The Gandharva said, "Do thou, O lion among princes, listen to the terrible war-cry of Vasava roaring, in the heavens. Assuredly, and openly will Mahendra hurl his thunderbolt at thee. Do thou therefore be-think thyself of thy good, for this is the time to do it."
+
+Vyasa said, "Thus accosted by Dhritarashtra, and hearing the roar of howling Vasava, the king communicated this intelligence to Samvarta steadfast in devotion and the highest of all virtuous men."
+
+Marutta said, "Verily this rain-cloud floating in the air indicates that Indra must be near at present, therefore, O prince of Brahmanas, I seek shelter from thee. Do thou, O best of Brahmanas, remove this fear of Indra from my mind. The Wielder of the thunderbolt is coming encompassing the ten directions of space with his terrible and superhuman refulgence and my assistants at this sacrificial assembly have been overcome with fright.
+
+Samvarta said, "O lion among kings, thy fear of Sakra will soon be dispelled, and I shall soon remove this terrible pain by means of my magic lore (incantation); be calm and have no fear of being overpowered by India. Thou hast nothing to fear from the god of a hundred sacrifices. I shall use my staying charms, O king, and the weapons of all the gods will avail them not. Let the lightening flash in all the directions of space, and the winds entering into the clouds pour down the showers amid the forests and the waters deluge the heavens and the flashes of lightning that are seen will avail not. Thou hast nothing to fear, let Vasava pour down the rains and plast his terrific thunderbolt where he will, floating among the watery masses (clouds) for thy destruction, for the god Vahnni (Agni) will protect thee in every way, and make thee attain all the objects of thy desire."
+
+Marutta said, "This appalling crash of the thunderbolt together with the howling of the winds, seem terrible to my ears and my heart is afflicted again and again, O Brahmana, and my peace of mind is gone at present."
+
+Samvarta said, "O king, the feat in thy mind from this terrible thunderbolt will leave thee presently. I shall dispel the thunder by the aid of the winds, and setting aside all fear from thy mind, do thou accept a boon from me according to thy heart's desire, and I shall accomplish it for thee."
+
+Marutta said, "I desire, O Brahmana, that Indra all on a sudden should come in person at this sacrifice, and accept the oblation offered to him, and that all the other gods also come and take their own shares of the offerings and accept the libations of Soma offered to them."
+
+Samvarta said, "I have by the power of my incantations attracted Indra in person to this sacrifice. Behold, O monarch, Indra coming with his horses, and worshipped by the other gods hastening to this sacrifice."
+
+Then the lord of the Devas attended by the other gods and riding in his chariot drawn by the most excellent steeds, approached the sacrificial altar of that son of Avikshit and drank the Soma libations of that unrivalled monarch. And king Marutta with his priest rose to receive Indra coming with the host of gods and well-pleased in mind, he welcomed the lord of the Devas with due and foremost honours according to the Sastras.
+
+Samvarta said, "Welcome to thee, O Indra, by thy presence here, O learned one, this sacrifice has been made grand. O slayer or Vala and Vritra. do thou again quaff this Soma juiced produced by me today.'
+
+Marutta said, "Do thou look with kindness upon me, I bow unto thee, O Indra, by thy presence, my sacrifice has been perfected, and my life too blessed with good results. O Surendra, this excellent Brahmana, the younger brother of Vrihaspati is engaged in performing my sacrifices."
+
+Indra said. "I know thy priest, this highly energetic ascetic, the younger brother of Vrihaspati, at whose invitation I have come to this sacrifice. I am, O monarch, well-pleased with thee and my resentment against thee hath been destroyed."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +596,13 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Samvarta said, "If, O prince of the Devas, thou art pleased with us, do thou thyself give all the directions for this sacrifice, and O Surendra, thyself ordain the sacrificial portions (for the gods), so that, O god, all the world may know that it hath been done by thee."
+
+Vyasa said, "Thus accosted by the son of Angira, Sakra himself gave directions to all the gods to erect the hall of assembly, and a thousand well-furnished excellent rooms looking grand as in a picture, and speedily to complete the staircase massive and durable, for the ascent of the Gandharvas and Apsaras and to furnish that portion of the sacrificial ground reserved for the dance of the Apsaras, like unto the palace of Indra in the heaven. O king, thus directed, the renowned dwellers of heaven speedily fulfilled the directions of Sakra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमाजहर्थ देवानामेको वीरश्रियं पराम्।  
@@ -510,6 +622,11 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then, O king, Indra well-pleased and adored, thus said to king Marutta,--O prince, by associating with thee at this sacrifice, thine ancestors who have gone before thee, as well as the other gods have been highly gratified and have accepted the oblations offered by thee. And now, O king, let the foremost of regenerate beings offer on the sacrificial altar a red bull appertaining to the Fire-god and a sacred and duly consecrated blue bull with a variegated skin, appertaining to the Viswedevas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +654,11 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O king, the sacrificial ceremony grew in splendour, wherein the gods themselves collected the food, and Sakra, the lord of the gods, possessed of horses, and worshipped by the Brahmanas, became an assistant at the sacrifice. And then the high-souled Samvarta ascending the altar, and looking radiant as the second embodiment of the blazing fire, loudly addressing the gods with complaisance, offered oblations of clarified butter to the fire with incantation of the sacred hymns. And then the slayer of Vala first drank the Soma juice, and then the assembly of other gods drank Soma. And then in happiness and with the king's permission they returned home and well-pleased and delighted. Then that monarch, the slayer of his enemies, with a delighted heart, placed heaps of gold on diverse spots, and distributing the immense wealth to the Brahmanas, he looked glorious like Kuvera, the god of wealth. And with a buoyant heart, the king filled his treasury with different kinds of wealth, and with the permission of his spiritual preceptor, he returned (to his kingdom) and continued to rule the entire realm extending to the borders of the sea. So virtuous in this world was that king, at whose sacrifice such an enormous quantity of gold vas collected, and now, O prince, thou must collect that gold and worshipping the gods with due rites, do thou perform this sacrifice."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाश्वसिहि देवेन्द्र नाहं मर्त्यस्य कर्हिचित्।  
@@ -556,6 +678,11 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Then the Pandava prince Yudhishthira was delighted on hearing this speech of the son of Satyavati (Vyasa), and desirous of performing his sacrifice with those riches, he held repeated consultations with his ministers."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

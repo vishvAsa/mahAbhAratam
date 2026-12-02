@@ -43,6 +43,11 @@ title = "02 श्री भगवानुवाच"
 
 2.1 - 2.3 Sanjaya said - Lord said When Arjuna thus sat, the Lord, opposing his action, said: 'What is the reason for your misplaced grief; Arise for battle, abandoning this grief, which has arisen in a critical situation, which can come only in men of wrong understanding, which is an obstacle for reaching heaven, which does not confer fame on you, which is very mean, and which is caused by faint-heartedness.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Arjuna! What causes thee this ill-timed melancholy, hateful to philosophers, a block to Svarga,footnote{Higher-world or celestial conditions of eternal unalloyed bliss = moksha.} and affecting (thy) reputation?
+</details>
 </details>
 
 </div>
@@ -125,9 +130,27 @@ starts from 2.10.
 अनुचितचेष्टितं तवेति भावः।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 कुत इति। हे अर्जुन ! विषमे अयोग्यसमये, अनार्यजुष्टम् आर्यैरसेवितम् अस्वर्ग्यम् स्वर्गप्राप्तिविरोधि, अकीर्तिकरमिदं कश्मलं व्याकुलत्वं, कुतः कस्माद्धेतोः त्वा त्वां समुपस्थितं प्राप्तम्? ॥२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whence in (this) perilous strait has come upon thee this weakness cherished by the unworthy, debarring from heaven and causing disgrace, O Arjuna?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कुत इति द्वाभ्याम् । हे अर्जुन शुद्धस्वभाव, विषमे संकटे शत्रुभिः शस्त्रैर्हन्तुं प्रवृत्तसमये इदं कश्मलं ऽएतान्न हन्तुमिच्छामिऽ, ऽयदि मामप्रतीकारम्ऽ इत्याद्युक्तलक्षणश्चित्तव्यामोहः कुतः कस्माद्धेतोस्त्वा त्वां समुपस्थितं प्राप्तम् । कालदोषात्कर्मदोषाद्वा कस्मादयं भ्रमः शुद्धस्वभावस्य विवेकिनस्तव प्राप्त इत्यर्थः । हे पार्थ, अनार्यजुष्टमनार्यैरार्यशिक्षावर्जितैः पामरैर्जुष्टं सेवितमस्वर्ग्यं स्वर्गाप्रापकं दुर्गतिकारणमिह लोकेऽप्यकीर्तिकरमिदं क्लैब्यं क्लीबभावं कातर्यं शूराणामनर्हं त्वं मास्म गमः मा भजस्व । राजधर्मज्ञे रणपण्डिते त्वयि नैतदुपपद्यते । वीरतमस्तुल्यस्य तव नैतद्युक्तमित्यर्थः । हे परंतप शत्रुकर्शन, क्षुद्रं क्षुद्रत्वकारणं निकृष्टत्वापादकं हृदयदौर्बल्यमधैर्यं मनःकालुष्यमेतत्त्यक्त्वोत्तिष्ठ । युद्धाय सन्नद्धो भवेत्यर्थः ।  
+भगवद्वचनमेतच्छ्रुत्वापि गुर्वादिस्वजनहिंसादोषदुःखमसहमानः सन् उक्तमेवार्थं विशेषयितुमर्जुन उवाच —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कुत इति । स्वशराभावैरि मण्डलाख्यं हविर्जुहोति नाशयति चेति हे अर्जुन ! अनुपमपराक्रमवानर्जुन इति प्रख्यातकीर्त्तेस्तव अनार्यजुष्टं श्रुत्याचार्यलब्धविवेकन्वितपुरुषासेव्यम् अकीर्त्तिकरम् अयशस्यम् अस्वर्ग्यं स्वर्गानर्हम् इदं कश्मलं युद्धवैमुख्यं विषमे समये क्षत्रियश्रेष्ठं त्वा त्वां कुतः कस्माद्धेतोः समुपस्थितम् ? शिष्टगर्हितत्वाद्विदं तव नोचितमित्यर्थः ।  
+यत एवमतो युद्धायोत्तिष्ठेत्याह—
 </details>
 </details>
 
@@ -147,6 +170,11 @@ starts from 2.11.
 ॥2.2॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said :—Whence has this infatuation thus inopportunely invaded thee which behoves the ignoble and stands in the way of Svarga and glory, O Arjuna?
+</details>
 </details>
 
 </div>
@@ -162,6 +190,28 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 2.2 Kutah etc. To commence with, the Bhagavat exhorts Arjuna just by following the worldly (common) practice; but, in due course, He will impart knowledge. Hence He says 'practised by men of low birth'. Uttering words of ruke such as 'unmanliness' etc., the Bhagavat causes \[Arjuna\] to know that he misconceives demerit as meritorious :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यदुवाच भगवांस्तदाह
+
+कुतस्त्वा कश्मलमिदं विषमे समुपस्थितम् ।  
+अनार्यजुष्टमस्वर्ग्यमकीर्तिकरमर्जुन ॥ २ ॥
+
+इदम् एवं  
+विधप्रस्तुतावश्यकरणीयस्वकर्मकरणावसादकारणव्यामोहात्मक्  
+अं कश्मलं पापं त्वा भवन्तं कुतः कस्मात् निमित्तात् विषमे  
+संकटे उपस्थितम् उपागतम् अर्जुन । कीदृशं कश्मलम् । अनार्यजुष्टम्  
+अशिष्टसेवितम्, अत एव अस्वर्ग्यं स्वर्गप्राप्तिप्रतिकूलम् अकीर्तिकरम्  
+अपवादसंपादकमिति पदसंगतिः स्फुटैव । अर्थविशेषं तु इमं  
+गर्भीकृत्य भगवानेतदाह अर्जुनशद्बोऽत्र न  
+संज्ञिमात्रसम्बोधनार्थः, किंतु  
+तद्गतप्रकृष्टाभिजनप्रज्ञापराक्रमादिगुणगरिमप्रत्यायनार्थः ।  
+त्वच्छब्दोऽपि परमार्थतो मोहादिमलविविक्तस्वभावस्य आत्मनः  
+प्रत्यायकत्वेन प्रयुक्तः । तेन वस्तुतो यस्त्वं, तस्य अनेन  
+व्यामोहकलङ्केन सम्बन्धः प्रकाशस्य तमसा इव  
+अत्यन्तमसम्भाव्यः, इति कुतस्त्वामिदमुपस्थितमित्यनेन
 </details>
 </details>
 
@@ -236,6 +286,17 @@ this dejection which is unworthy of you, disgraceful, and which will close the g
 2.2 कुतः whence; त्वा upon thee; कश्मलम् dejection; इदम् this; विषमे in perilous strait; समुपस्थितम् comes; अनार्यजुष्टम् unworthy
 (unaryanlike); अस्वर्ग्यम् heavenexcluding; अकीर्तिकरम् disgraceful;
 अर्जुन O Arjuna.No commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: Whence, O Arjuna, has this weakness, not entertained by honourable men (Aryans), nor conducive to (the attainment of) heaven, and leading to ill-fame, come on you at this crisis?
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+How (comes it that) this delusion, O Arguna! which is discarded by the good, which excludes from heaven, and occasions infamy, has overtaken you in this (place of) peril? Be not effeminate, O son of Prithâ! it is not worthy of you.
 </details>
 </details>
 

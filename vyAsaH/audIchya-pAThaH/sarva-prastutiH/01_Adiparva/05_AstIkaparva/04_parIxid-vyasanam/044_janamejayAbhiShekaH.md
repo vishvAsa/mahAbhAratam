@@ -33,6 +33,11 @@ title_full = "044 जनमेजयका राज्याभिषेक औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तथा मन्त्रिणो दृष्ट्वा भोगेन परिवेष्टितम्।  
@@ -59,6 +64,13 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'Then the councillors beholding the king in the coils of Takshaka, became pale with fear and wept in exceeding grief. And hearing the roar of Takshaka, the ministers all fled. And as they were flying away in great grief, they saw Takshaka, the king of snakes, that wonderful serpent, coursing through the blue sky like a streak of the hue of the lotus, and looking very much like the vermilion-coloured line on a woman's crown dividing the dark masses of her hair in the middle.
+
+"And the mansion in which the king was living blazed up with Takshaka's poison.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -88,6 +100,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king's councillors, on beholding it, fled away in all directions. And the king himself fell down, as if struck by lightning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +145,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And when the king was laid low by Takshaka's poison, his councillors with the royal priest--a holy Brahmana--performed all his last rites. All the citizens, assembling together, made the minor son of the deceased monarch their king. And the people called their new king, that slayer of all enemies, that hero of the Kuru race, by the name of Janamejaya. And that best of monarchs, Janamejaya, though a child, was wise in mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नृपे तक्षकतेजसा हते  
@@ -164,6 +186,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with his councillors and priest, the eldest son Parikshita, that bull amongst the Kurus, ruled the kingdom like his heroic great-grand-father (Yudhishthira).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बाल एवार्यमतिर्नृपोत्तमः  
@@ -192,6 +219,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the ministers of the youthful monarch, beholding that he could now keep his enemies in check, went to Suvarnavarman, the king of Kasi, and asked him his daughter Vapushtama for a bride.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +254,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king of Kasi, after due inquiries, bestowed with ordained rites, his daughter Vapushtama on that mighty hero of Kuru race. And the latter, receiving his bride, became exceedingly glad. And he gave not his heart at any time to any other woman. And gifted with great energy, he wandered in pursuit of pleasure, with a cheerful heart, on expanses of water and amid woods and flowery fields.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजा प्रददौ वपुष्टमां  
@@ -245,6 +282,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that first of monarchs passed his time in pleasure as Pururavas of old did, on receiving the celestial damsel Urvasi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +317,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Herself fairest of the fair, the damsel Vapushtama too, devoted to her lord and celebrated for her beauty having gained a desirable husband, pleased him by the excess of her affection during the period he spent in the pursuit of pleasure.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

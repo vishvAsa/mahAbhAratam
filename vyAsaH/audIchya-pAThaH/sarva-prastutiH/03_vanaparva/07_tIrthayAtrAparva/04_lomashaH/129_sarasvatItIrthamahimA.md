@@ -29,6 +29,11 @@ title_full = "129 कुरुक्षेत्रके द्वारभू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'Here, O king! The lord of born beings himself performed a sacrifice in former times,--the ceremony called Ishtikrita, which occupied one thousand years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् किल स्वयं राजन्निष्टवान् वै प्रजापतिः।  
@@ -62,6 +67,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Amvarisha, son of Nabhaga, sacrificed near the Yamuna river. And having sacrificed there, he gave away ten Padmas (of gold coins) to the attendant priests, and he obtained the highest success by his sacrifices and austerities. And, O Kunti's son!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अम्बरीषश्च नाभाग इष्टवान् यमुनामनु।  
@@ -94,6 +104,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the spot where that sovereign of the entire earth, Nahusha's son, Yayati, of unmeasured force, and who led a holy life, performed his sacrificial rites. He competed with Indra and performed his sacrifice here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +144,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold how the ground is studded with places for the sacrificial fires of various forms, and how the earth seems to be subsiding here under the pressure of Yayati's pious works. This is the Sami tree, which hath got but a single leaf, and this is a most excellent lake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य नानाविधाकारैरग्निभिर्निचितां महीम् ।  
@@ -153,6 +173,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold these lakes of Parasurama, and the hermitage of Narayana. O protector of earth!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +204,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is the path which was followed by Richika's son, of unmeasured energy, who roamed over the earth, practising the Yoga rites in the river Raupya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्चर्चीकपुत्रस्य योगैर्विचरतो महीम् ।  
@@ -204,6 +234,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O delight of the tribe of Kurus! Hear what a Pisacha woman (she-goblin), who was decked with pestles for her ornaments, said (to a Brahmana woman), as I was reciting here the table of genealogy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रानुवंशं पठतः शृणु मे कुरुनन्दन।  
@@ -219,6 +254,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 
 अनुवंशं परम्परागतमाख्यानश्लोकम् । उलूखलैरिति । उलूखलसदृशानि स्त्रीणां कर्णाभरणानि भवन्तीति स्वयमुलूखलैरेवाभरणैर्युक्ता सतीति शेषः । एतेन विकृतवेषत्वं पिशाच्याः ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अत्रानुवंश्या इत्यत्र आनुवंश्याः वंशोचिताः कथाः । उलूखलैराभरणै इत्यत्र पिशाचीत्वात् कण्ठलग्नेरुलूखलाख्यैराभरणैः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -228,6 +268,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(She said), "Having eaten curd in Yugandhara, and lived in Achutasthala, and also bathed in Bhutilaya, thou shouldst live with thy sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +332,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 
 त्वं तु अब्रह्मवित् एकरात्रमेवात्र वस्तुं योग्या । यदि द्वितीयां वस्तुमिच्छसि तर्हि ते तव एतत् मदीयं वृत्तं भविष्यति । मद्वत् पिशाची भूत्वात्र स्नानं न लप्स्यसे । एतदिति स्ववृत्तस्याभिनीय प्रदर्शनम् । द्वितीयदिनवासस्यैवैतत्फलं द्वितीयरात्रिवासे तु इतोऽन्यथा अहल्यादिवन्मोहप्राप्त्या शिलाभावो भविष्यति तेन तीर्थदर्शनमपि न लप्स्यसे इति ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एतद्धि मे दिवावृत्तम् इत्यत्र मे दिवावृत्तम् एतत् क्षमारूपम् । रात्रौ चेद्वत्स्यसि तर्हि वृत्तम् अतः क्षमातः अन्यथा क्रोधरूपं इति राज्ञो वचनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -296,6 +346,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having passed a single night here, if thou wilt spend the second, the events of the night will be different from those that have happened to thee in the day-time, O most righteous of Bharata's race! Today we shall spend the night at this very spot. O scion of Bharata's race! this is the threshold of the field of the Kurus. O king!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +377,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this very spot, the monarch Yayati, son of Nahusha, performed sacrificial rites, and made gifts of an abundance of gems. And Indra was pleased with those sacred rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रैव नाहुषो राजा राजन् क्रतुभिरिष्टवान्।  
@@ -347,6 +407,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is an excellent holy bathing-place on the river Yamuna, known as Plakshavatarana (descent of the banian tree). Men of cultured minds call it the entrance to the region of heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् प्लक्षावतरणं यमुनातीर्थमुत्तमम् ।  
@@ -367,6 +432,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O respected sir! here, after having performed sacrificial rites of the Saraswata king, and making use of the sacrificial stake for their pestle, the highest order of saints performed the holy plunge prescribed at the end of a sacred ceremony. O monarch!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र सारस्वतैर्यज्ञैरीजानाः परमर्षयः ।  
@@ -382,6 +452,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 
 सारस्वतैर्बाह्मणैः ऋत्विग्भिर्यज्ञैरीजानाः यूपोलूखलिकाः यूपान् उलूखलानि च यज्ञसाधनान्याददते यूपोलूखलिकाः । पशुभिः पुरोडाशैश्च इष्टवन्त इत्यर्थः ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यूपोलूखलिनस्तत्र इत्यत्र यज्ञसाधनयूपेन यज्ञसाधनसौवर्णोलूखलेन च सहिताः युपोलूखलिनः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -396,6 +471,13 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Bharata here performed sacrificial rites. To celebrate the horse-sacrifice, he here set free the horse who was the intended victim. That monarch had won the sovereignty of the earth by righteousness. The horse? he let go more than once were of a colour checkered with black. O tiger among men! it was here that Marutta sheltered by Samvartta, leader of saints, succeeded in performing excellent sacrifices. O sovereign of kings! Having taken his bath at this spot, one can behold all the worlds, and is purified from his evil deeds. Do thou, therefore, bathe at this spot.'"
+
+Vaisampayana said, "Then that most praiseworthy of Pandu's sons, there bathed with his brothers, while the mighty saints were uttering laudatory words to him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +534,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he addressed the following words to Lomasa, 'O thou whose strength lieth in truthfulness! By virtue of this pious act, I behold all the worlds. And from this place, I behold that most praiseworthy of Pandu's sons Arjuna, the rider of white steed."
+
+'Lomasa said, 'It is even so, O thou of powerful arms! The saints of the highest order thus behold all the regions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाल्लोँकान् प्रपश्यामि तपसा सत्यविक्रम।  
@@ -482,6 +571,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold this holy Saraswati here, thronged by persons who look upon her as their sole refuge. O most praise worthy of men! having bathed here, thou wilt be free from all thy sins. O Kunti's son! here the celestial saints performed sacrificial rites of Saraswata king: and so did the saints and the royal saints.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +631,11 @@ _लोमशजीने कहा—_ महाबाहो! तुम ठी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the altar of the lord of beings, five yojanas in extent on all sides round. And this is the field of the magnanimous Kurus, whose habit it was to perform sacrifices.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

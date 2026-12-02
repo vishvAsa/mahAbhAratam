@@ -40,6 +40,11 @@ title = "28 शुभाशुभफलैरेवम्"
 
 9.28 Thus, eipped with a mind which is firmly set in Yoga, called Sannyasa, considering yourself as one whose delight lies in being a subsidiary (Sesa) to Me and subject to My control and all acts to be My worship, and engaging yourself in secular and Vedic actions with such an attitude, you will free yourself from countless bonds, called ancient Karmas, productive of auspicious and inauspicious results which stands as a hindrance preventing you from attaining Me. Freed from them, you shall come to Me only. Listen now, to My supreme nature which transcends the world:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Thus shalt thou be rescued from the bonds of karma consisting of good and evil fruits. With mind co-ordinated to this resigned contemplation (sanyāsa yoga), the liberated thou, shalt attain to Me.'
+</details>
 </details>
 
 </div>
@@ -131,11 +136,31 @@ so:
 भविष्यसीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २८</summary>
 
 तमेव भावं स्फुटयति— शुभाशुभेति। एवं कुर्वत इति। सर्वमपीश्वरार्पणं कुर्वत इत्यर्थः। फलसङ्गे सति कर्माणि शुभाशुभ- फलैर्बध्नन्ति पुरुषम् , तत्त्यागे तु नास्त्यस्य कर्मबन्धः। तत्त्यागश्च तस्येश्वरार्पणाद् भवतीति सर्वमीश्वरायार्पयितव्यमिति भावः। मोक्ष्यसे त्यक्ष्यसे, निर्मुक्तकर्मबन्धनो भविष्यसि, मुक्तो भविष्यसीति यावत्। सोऽयं पूर्वोक्तः ईश्वरार्पणबुद्ध्या कर्मकरणात्मकः संन्यास- योगः, ईश्वरार्पणतया फलसङ्गत्यागात् संन्यासः, संन्यासशब्दस्य त्यागार्थकत्वात् , कर्मानुष्ठानरूपत्वाद् योग इत्याह— कर्मत्वादिति। जीवन्नेव बन्धनैः कर्मभिः विमुक्तः सन् जीवन्मुक्तिं प्राप्तः सन्नित्यर्थः। सति कर्मसु कर्तृत्वाभिमाने फलसङ्गे च तत्सिद्ध्यसिद्धिभ्यां हर्षशोकादिविकारः स्यात्, तदभावे तु विकाराभावाज्जीवन्मुक्तिरिति भावः। निर्विकारतयाऽवस्थानस्यैव जीवन्मुक्तिरूपत्वात्। पतिते मृते सति। मामुपैष्यसि मत्सायुज्यं प्राप्स्यसि; ब्रह्मैव भविष्यसीत्यर्थः॥२८॥
 
 [[४८७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thus shalt thou be liberated from the bonds of actions which are productive of good and evil results; equipped in mind with the Yoga of renunciation, and liberated, thou shalt come to Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+शुभाशुभफलैरिति । एवमीश्वरार्पणबुद्ध्या वैदिकमवैदिकं च युक्तं कर्म कुर्वाणस्त्वं शुभाशुभफलैः सुखदुःखप्रदैः स्वर्गनरकहेतुभिर्वा कर्मबन्धनैः कर्माण्येव बन्धनानि कर्मबन्धनानि तैर्मोक्ष्यसे मुक्तो भविष्यसि । ननु ‘कर्मण्येवाधिकारस्ते’ इति, ‘नियतं कुरु कर्म त्वम्’ इति, ‘स्वधर्मम्’ इति च विहितानामेव कर्मणां कर्तव्यत्वविधानात्कथं विहितानामशुभफलत्वमितिचेन्न । विहितानामप्यनुष्ठानवैकल्ये त्वशुभफलहेतुत्वोपपत्तेः । ‘यस्याग्निहोत्रमदर्शमपौर्णमासमचातुर्मास्यमनाग्रयणमतिथिवर्जितं च अहुतमवैश्वदेवमविधिना हुतमासप्तमांस्तस्य लोकान्हिनस्ति’ इति, ‘स वाग्वज्रो यजमानं हिनस्ति’ इत्यादिश्रुतेः स्मृतेश्च मन्त्रतन्त्रस्वरवर्णद्रव्यकालादिनियमवैपरीत्ये स्कन्ने भिन्ने च विहितानामप्यशुभफलकारित्वमुपपद्यते । ततो ‘नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते’ इति न्यायेनेश्वरार्पणबुद्ध्या श्रद्धाभक्तिभ्यां च कृतानां तु कर्मणां विपर्यासेऽपि प्रत्यवायाद्यसंभवात् । तथा संन्यासयोगयुक्तात्मा संन्यासः परमेश्वरे कर्मफलत्यागः स एव योगः कर्मबन्धमोक्षोपायस्तत्र सर्वफलसंन्यास एव, युक्तः सक्त आत्मा मनो यस्य तथोक्तः सन् कर्मबन्धनैर्विमुक्तः क्रमेण मां परमात्मानमुपैष्यसि । विदेहमुक्तिं प्राप्स्यसीत्यर्थः । यद्वा सिद्धद्यसिद्धद्योः समो भूत्वा चेश्वरार्पणबुद्ध्या चाऽनेनेश्वरो मे प्रसीदत्वित्यादिकामनाराहित्येन चैवं नित्यं नैमित्तिकं च कर्म कुर्वाणस्त्वं स्वानुष्ठितसत्कर्मसमुत्पन्नचित्तशुद्धिद्वारा संप्राप्तात्मविज्ञानः सन् संन्यासयोगयुक्तात्मा नाहं कर्तास्मीति स्वस्य सम्यक् कूटस्थत्वासङ्गत्वविज्ञानेन संचिताद्यशेषकर्मसंबन्धाभावदर्शनमेव संन्यासयोगस्तस्मिन्संचितागामिवर्तमानसर्वकर्मतत्कर्त्रादिसंबन्धाभावदर्शन एव युक्तः समाहित आत्मा मनो यस्य स संन्यासयोगयुक्तात्मा भूत्वा शुभाशुभफलैः स्वर्गनरकसुखदुःखप्रापकैः कर्मबन्धनैः कर्माणि पुण्यापुण्यमिश्ररूपाणि संचितादीनि तान्येव पुरुषो जन्मादिभिर्बध्यते यैस्तानि बन्धनानि तैः कर्मबन्धनैर्मोक्ष्यसे । एवं विमुक्तः संन्यासयोगेन कर्मबन्धनैर्विमुक्तः सन् मां निर्विशेषं परं ब्रह्मान्तरालं विनैवोवैष्यसि । विदेहकैवल्यं प्राप्स्यसीत्यर्थः ।  
+परमात्मा भक्तानां मुक्तिं प्रयच्छति नत्वभक्तानांमतो ‘निर्दोषं हि समं ब्रह्म’ इति स्मृत्युक्तं परमात्मनो यत्समत्वं तदुक्तिमात्रमेव, वैषम्यं त्वस्त्येवेत्याशङ्कायाम् । न । सर्वसमोऽपि भानुः शीतकाले स्वमनावृतदेशमासाद्य ये सेवन्ते तेषां शीतं नाशयति नत्वसेवमानानाम् । ततस्तद्वैषम्यं भानुकृतं न भवति किंतु पुरुषकृतमेव यथा तथैव प्रकृतेऽपीति सूचयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+शुभेति । एवमुक्तप्रकारेण सर्वं मदर्पणं करोषि यदि त्वं तदा शुभमिष्टं स्वर्गादि फलम् अशुभमनिष्टं नरकादि फलं च शुभाशुभफले येषां कर्मणां तैः शुभाशुभफलैः, शुभाशुभफलप्रापककर्माण्येव बन्धनानि तैः कर्मबन्धनैः मोक्ष्यसे । ततः किमित्यत आह—मामुपैष्यसीति । मयि वासुदेवे बाह्यान्तरविजृम्भितसर्वभावसमर्पणं संन्यासः, स एव योगः, तेन युक्तः आत्मा ऽन्तःकरणं यस्य तव स त्वं संन्यासयोगयुक्तात्मा सन् इदानीमेव स्वदेहे स्थिते मृते वा विदेहकैवल्यरूपं मामेवोपैष्यसि प्राप्नोषीत्यर्थः ।  
+भक्तेभ्यः स्वरूपं दास्यसि नाभक्तेभ्यः ; तस्मात् तवापि रागद्वेषतो वैषम्यमस्तीति तत्राह—  
+सम इति । वासुदेवः परमेश्वरो ऽहं सर्वेषु ब्रह्मादिस्तम्बान्तभूतेषु स्वात्तोपाधिवैचित्र्यतो विषमेष्वपि सर्वदा समः तत्तत्प्रत्यक्स्वरूपस्यैकत्वेन समत्वात् । सर्वसमे ऽपि त्वयि द्वेष्यः कश्चिदस्तीति तत्राह—नेति । मे मम वासुदेवस्य द्वेष्यो न कश्चिदस्ति । द्वेष्याभावे ऽपि प्रियः कश्चित्स्यादिति तत्राह—नेति । मदतिरिक्तद्वेष्यप्रियाभावात् । तर्हि त्वद्भजनमकिञ्चित्करम् । भक्ताभक्तसमत्वात् तद्दोषपरिहाराय यदि भक्ताननुगृह्णाम्यभक्कान्निगृह्णामीति वदसि तदा तव रागद्वेषादिमत्त्वमनिवार्यं स्यादिति तत्राह—ये भजन्तीति । ये मद्भावारूढा मामनन्यभक्त्या भजन्ति । तुशब्दो नैरन्तर्यद्योतकः । ते मयि वर्तन्ते तेष्वहमपि वर्ते । यथा स्वभावतो ऽग्निः शीतनिवारको ऽपि स्वसमीपमागतानामेव शीतनिवारको न दूरस्थानाम् । यथा कल्पवृक्षो वाञ्छितार्थप्रदो ऽपि स्वसेवकानामेव तथाविधो न सर्वेषाम् । तथैव भक्तपक्षपातिनो मम नास्ति वैषम्यम् । मद्भक्तेः प्रभाव ईदृशः । भक्तेषु पक्षपातित्वात् मद्भजनमकिञ्चित्करमन्वयव्यतिरेकाभ्यां निग्रहानुग्रहयोः मद्भक्तिनिष्ठत्वान्न मे समत्वहानिरित्यर्थः ।  
+ननु त्वद्भक्तिः सदाचारानेव पुनाति न दुराचारानित्याशङ्कचानन्यभक्तिः दुराचारानपि सदाचारान्कृत्वा स्वपदे नियोजयतीत्याह—
 </details>
 </details>
 
@@ -153,6 +178,11 @@ so:
 
 ॥9.28॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thus thou shalt be freed from the bonds of Karma yielding good and evil fruits ; having united in thyself the Sanyasa and Yoga, thou shalt, being released, come unto Me.
+</details>
 </details>
 
 </div>
@@ -168,6 +198,27 @@ so:
 <details><summary>शङ्करनारायणः</summary>
 
 9.27-28 Yat karosi etc. Subhasubha - etc. Because the performers of sacrifices intending other deities have in their mind only limited purpose, and \[hence\] belitle the \[principal\] result \[of the sacrifice etc.\]; therefore all \[actions\] you should offer, by the method advised above, to Me i.e., consider them to be absorbed in Me (or to be born of Me). This is the renunciation-Yoga. Extensively it has already been made almost ite clear.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+शुभाशुभफलैरेवं मोक्ष्यसे कर्मबन्धनैः ।  
+संन्यासयोगयुक्तात्मा विमुक्तो मामुपैष्यसि ॥ २९ ॥
+
+एवम् अनेन प्रकारेण यज्ञादिकाः स्वाः क्रिया अनुतिष्ठन्नपि  
+शुभाशुभफलैः शुभैः सुखात्मकैरशुभैर्दुःखात्मकैः  
+क्रियाणां फलैः मोक्ष्यसेत्यक्ष्यसे तानि ते बन्धनाय न  
+कल्पयिष्यन्ते इत्यर्थः । कीदृशैः । कर्मबन्धनैः कर्माणि  
+ज्ञानशुन्यानि बन्धनं नियमहेतुर्येषां, तथाविधैः ।  
+कर्मनिबन्धनानि हि फलानि ज्ञानशून्यं बध्नन्ति, न  
+यथोक्तज्ञानसंपन्नम् । अतस्त्वं संन्यासयोगेन  
+फलासंकल्पसमाधिना युक्तात्मा संबद्धस्वभावः, अत एव  
+विमुक्तः सर्वबन्धनेभ्यो विनिष्क्रान्तो माम् एकं परमकारणम्  
+उपैष्यसि अहमेव संपत्स्यसे इत्यर्थः ॥ २९ ॥
+
+ननु केषांचित् यज्ञादिक्रियाभिरपि उपसेवमानानां  
+बन्धनहेतुर्भवान्, अन्येषां तु पत्रादि उपहरतां मोक्षहेतुरिति किं  
+तवापि रागद्वेषानुषङ्ग इति । अत्र आह -
 </details>
 </details>
 
@@ -249,6 +300,16 @@ and liberated, thou shalt come unto Me.
 9.28 शुभाशुभफलैः from good and evil fruits; एवम् thus; मोक्ष्यसे (thou)
 shalt be freed; कर्मबन्धनैः from the bonds of actions;
 संन्यासयोगयुक्तात्मा with the mind steadfast in the Yoga of renunciation; विमुक्तः liberated; माम् to Me; उपैष्यसि (thou) shalt come.Commentary Evam Thus -- when you thus offer everything to Me.Renunciation of the fruits of all works is Sannyasa. He who is eipped with the mind steadfast in the Yog of renunciation is Sannyasayogayuktatma. The act of offering everything unto the Lord,constitutes the Yoga of renunciation. It is also Yoga as it is an action. With the mind endowed with renunciation and Yoga thou shalt be freed from good and evil results while yet living and thou shalt come unto Me when this body falls.An objector says; Then the Lord has love and hatred as He confers His grace on His devotees only and not on others.The answer is; Not so. The Lord is impartial and is beyond love and hatred. His grace flows towards all. But the devotee recieves it freely as he has opened his heart to the reception of His grace.This is explained in the next verse.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thus you will be rid of the bonds of action resulting in good and evil; being free and with your mind endowed with the Yoga of renunciation, you will attain Me.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus will you be released from the bonds of action, the fruits of which are agreeable or disagreeable. And with your self possessed of (this) devotion, (this) renunciation, you will be released (from the bonds of action) and will come to me.
 </details>
 </details>
 

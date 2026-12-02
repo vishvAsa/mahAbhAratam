@@ -31,6 +31,11 @@ title_full = "137 कुन्तीका पाण्डवोंके लि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Kunti said, 'Say unto Arjuna, these words, when thou wert brought forth in the lying-in room and when I was sitting in the hermitage surrounded by ladies, a celestial and delightful voice was heard in the sky, saying, 'O Kunti, this thy son will rival the deity of a thousand eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनं केशव ब्रूयास्त्वयि जाते स्म सूतके।  
@@ -67,6 +72,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This one will vanquish in battle all the assembled Kurus. Aided by Bhima, he will conquer the whole Earth and his fame will touch the very heavens.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष जेष्यति संग्रामे कुरून् सर्वान् समागतान्।  
@@ -99,6 +109,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With Vasudeva as his ally, he will slay the Kurus in battle and recover his lost paternal share in the kingdom. Endued with great prosperity, he will, with his brothers, perform three great sacrifices.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +150,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of unfading glory, thou knowest how steady, in truth, is Vibhatsu, otherwise called Savyasachin, how irresistible he is.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सत्यसंधो बीभत्सुः सव्यसाची यथाच्युत।  
@@ -155,6 +175,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of Dasarha's race, let it be as that (celestial) voice said. If, O thou of Vrishni's race, there is anything like righteousness, those words will be true, for then, Krishna, thou wilt thyself accomplish it all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तदस्तु दाशार्ह यथा वागभ्यभाषत।  
@@ -174,6 +199,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not doubt what that voice said. I bow to righteousness which is superior to all. It is righteousness that supports all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +226,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shalt say these words unto Dhananjaya. Unto Vrikodara again, who is always ready for exertion, thou shalt say these words, 'The time hath come for that in view of which Kshatriya lady bringeth forth a son! They that are foremost among men never become cheerless when they have hostilities to wage--Thou knowest what the state of Bhima's mind is. That grinder of foes is never pacified until he exterminates his foes. Thou shalt, O Madhava, next say unto the auspicious Krishna of great fame, that daughter-in-law of the high-souled Pandu, who is conversant with the details of every virtue, these words, 'O thou that art highly blessed, O thou of noble parentage, O thou that art endued with great fame, that becoming behaviour which thou always showest towards my sons is, indeed, worthy of thee.' Thou must also say unto the sons of Madri who are always devoted to Kshatriya virtues, these words, 'Covet ye more than life itself, those enjoyments that are acquired by prowess. Objects won by prowess always please the heart of a person that liveth according to Kshatriya practices. Engaged as ye are in acquiring every kind of virtue, before your eyes the princess of Panchala was addressed in cruel and abusive epithets.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +308,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is there that can forgive that insult?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माद्रीपुत्रौ च वक्तव्यौ क्षत्रधर्मरतावुभौ।  
@@ -322,6 +362,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The deprivation of their kingdom grieved me not. Their defeat at dice grieved me not. But that noble and fair Draupadi, however, while weeping in the midst of the assembly, had to hear those cruel and insulting words is what grieveth me most.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न राज्यहरणं दुःखं द्यूते चापि पराजयः।  
@@ -344,6 +389,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, exceedingly beautiful Krishna, ever devoted to Kshatriya virtues, found no protector on that occasion, though she was wedded to such powerful protectors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीधर्मिणी वरारोहा क्षत्रधर्मरता सदा।  
@@ -363,6 +413,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, say unto that tiger among men, Arjuna, that foremost of all wielders of weapons, that he should always tread in the path that may be pointed out by Draupadi. Thou knowest it very well, Kesava, that Bhima and Arjuna,--that pair of fierce and all-destroying Yamas, are capable of making the very gods go the way of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +444,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Is not this an insult to them that (their wife) Krishna was dragged into the assembly?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितं हि तवात्यन्तं क्रुद्धाविव यमान्तकौ।  
@@ -414,6 +474,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Kesava, recall to their remembrance all those cruel and harsh words that Dussasana said unto Bhima in the very presence of all the warriors of Kuru's race. Enquire (in my name) after the welfare of the Pandavas with their children and Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +507,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Say unto them, O Janardana, that I am well.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +547,11 @@ _कुन्ती बोली—_ केशव! तुम अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go thou on thy auspicious way, and protect my sons!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्याथ तां कृष्णः कृत्वा चापि प्रदक्षिणम्।  
@@ -496,6 +571,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Saluting and walking round her, the mighty-armed Krishna whose gait resembled the majestic gait of the lion, then issued out of Pritha's abode. And he then dismissed those chiefs among the Kurus with Bhishma at their head (who had followed him), and taking Karna upon his chariot, left (the Kuru city), accompanied by Satyaki.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,6 +597,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after he of Dasarha's race had departed, the Kurus assembled together and began to talk of that highly wonderful and marvellous incident connected with him. And they said, 'Overcome with ignorance, the whole earth hath been entangled in the meshes of death!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रयाते दाशार्हे कुरवः संगता मिथः।  
@@ -536,6 +621,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they also said, 'Through Duryodhana's folly, all this is doomed to destruction.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +658,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Having issued out of the (Kuru) city, that foremost of persons proceeded, deliberating with Karna for a long time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निर्याय नगरात् प्रययौ पुरुषोत्तमः।  
@@ -593,6 +688,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that delighter of all the Yadavas then dismissed Karna and urged his steeds to greater speed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसर्जयित्वा राधेयं सर्वयादवनन्दनः ।  
@@ -613,6 +713,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And driven by Daruka, those swift coursers endued with the speed of the tempest of the mind, went on as if drinking the skies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते पिबन्त इवाकाशं दारुकेण प्रचोदिताः।  
@@ -632,6 +737,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And quickly traversing a long way like fleet hawks, they reached Upaplavya very soon, bearing the wielder of Saranga.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

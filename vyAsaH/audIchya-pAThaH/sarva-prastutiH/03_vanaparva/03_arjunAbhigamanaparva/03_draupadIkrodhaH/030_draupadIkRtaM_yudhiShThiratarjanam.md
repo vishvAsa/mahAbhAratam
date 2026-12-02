@@ -39,6 +39,11 @@ title_full = "030 दुःखसे मोहित द्रौपदीका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–3)</summary>
+
+"Draupadi said, 'I bow down unto Dhatri and Vidhatri who have thus clouded thy sense!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमो थात्रे विधात्रे च यौ मोहं चक्रतुस्तव।  
@@ -110,6 +115,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Regarding the burden (thou art to bear) thou thinkest differently from the ways of thy fathers and grand-fathers! Influenced by acts men are placed in different situations of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वां च व्यसनमभ्यागादिदं भारत दुःसहम्।  
@@ -134,6 +144,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 5–6)</summary>
+
+Acts, therefore, produce consequences that are inevitable; emancipation is desired from mere folly. It seemeth that man can never attain prosperity in this world by virtue, gentleness, forgiveness, straight-forwardness and fear of censure! If this were not so, O Bharata, this insufferable calamity would never have overtaken thee who art so undeserving of it, and these thy brothers of great energy! Neither in those days of prosperity nor in these days of thy adversity, thou, O Bharata, hath ever known anything so dear to thee as virtue, which thou hast even regarded as dearer to thee than life?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +201,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 7–8)</summary>
+
+That thy kingdom is for virtue alone, that thy life also is for virtue alone, is known to Brahmanas and thy superiors and even the celestials! I think thou canst abandon Bhimasena and Arjuna and these twin sons of Madri along with myself but thou canst not abandon virtue!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनार्जुनौ चोभौ माद्रेयौ च मया सह।  
@@ -225,6 +245,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 9–10)</summary>
+
+I have heard that the king protecteth virtue; and virtue, protected by him, protecteth him (in return)!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +292,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 श्रृङ्गं प्रभुत्वाभिमानः ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न ते शृङ्गमवर्धत इत्यत्र सर्वां पृथिवीमवाप्यापि ते शिरसि शृङ्गं नावर्धतेति लौकिकमाभाणकम् । तस्मादैश्वर्येऽपि धर्ममेवाचरेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -276,6 +306,13 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I see, however, that virtue protecteth thee not! Like the shadow pursuing a man, thy heart, O tiger among men, with singleness of purpose, ever seeketh virtue. Thou hast never disregarded thy equals, and inferiors and superiors.
+
+Obtaining even the entire world, thy pride never increased! O son of Pritha, thou ever worshippest Brahmanas, and gods, and the Pitris, with Swadhas, and other forms of worship! O son of Pritha, thou hast ever gratified the Brahmanas by fulfilling every wish of theirs!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +336,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yatis and Sannyasins and mendicants of domestic lives have always been fed in thy house from off plates of gold where I have distributed (food) amongst them. Unto the Vanaprasthas thou always givest gold and food. There is nothing in thy house thou mayest not give unto the Brahmanas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +372,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the Viswadeva sacrifice, that is, for thy peace, performed in thy house, the things consecrated are first offered unto guests and all creatures while thou livest thyself with what remaineth (after distribution)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं वैश्वदेवं ते शान्तये क्रियते गृहे।  
@@ -355,6 +402,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 15–16)</summary>
+
+Ishtis Pashubandhas, sacrifices for obtaining fruition of desire, the religions rites of (ordinary) domesticity, Paka sacrifices, and sacrifices of other kinds, are ever performed in thy house.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +459,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 17–19)</summary>
+
+Even in this great forest, so solitary and haunted by robbers, living in exile, divested of thy kingdom, thy virtue hath sustained no diminution! The Aswamedha, the Rajasuya, the Pundarika, and Gosava, these grand sacrifices requiring large gifts have all been performed by thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वमेधो राजसूयः पुण्डरीकोऽथ गोसवः।  
@@ -441,6 +498,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 परीतया विपरीतया ॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+राजन् परीतया बुद्ध्या इत्यत्र परीतया विपरीतया, वसूनि च उद्दिश्य पराजितोऽसीति योजना ।
 </details>
 </details>
 
@@ -477,6 +539,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O monarch, impelled by a perverse sense during that dire hour of a losing match at dice, thou didst yet stake and loss thy kingdom, thy wealth, thy weapons, thy brothers, and myself!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीव मोहमायाति मनश्च परिभूयते।  
@@ -502,6 +569,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Simple, gentle, liberal, modest, truthful, how, O king could thy mind be attracted to the vice of gambling?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -517,6 +589,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 लोकाः भोग्यानि तिष्ठन्ते प्रकाशन्ते । प्रकाशनस्थेयाख्ययोश्चेति तङ् ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अत्राप्युदाहरन्तीमम् इत्यत्र ईश्वरस्य वशे यथा, तथा आत्मनः स्वस्य वशे न ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -526,6 +603,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 22–24)</summary>
+
+I am almost deprived of my sense, O king, and my heart is overwhelmed with grief, beholding this thy distress, and this thy calamity!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +623,12 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 धाता ईश्वरः । शुक्रं प्राक्कर्मबीजम् । उच्चरन् उत्कर्षेणानुसरन् ॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुरस्ताच्छुक्रमुच्चरन् इत्यत्र पुरस्तात् सृष्टेरादिकाले शुक्रम् शुचा.  
+रहितो यथा भवति तथा उच्चरन् उदयन् ईशानः नारायणः धातेव सूर्य इव ।
 </details>
 </details>
 
@@ -566,6 +654,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 यथेति । हे नरवीर सूत्रधारेण समाहिता सम्यक् नियुक्ता सती अङ्गम् ईरयति तथा इमाः प्रजाः अङ्गानि हस्तादीनि ईश्वरेण समाहिताः सत्य ईरयन्ति । चेष्टयन्त्यङ्गकर्माणीति पाठे हे अङ्ग कर्माणि कर्तॄणि कर्मानुरोधी ईश्वर इत्यर्थः । इमाः प्रजाश्चेष्टयन्तीति सम्बन्धः ॥२३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यथा दारुमयीम् इत्यत्र अङ्गम् एकैकमङ्गम्, अङ्गानि सर्वाङ्गानि इङ्गयति ‘इङ्ग चेष्टायाम्’ इति धातोः चेष्टयति ।
 </details>
 </details>
 
@@ -602,6 +695,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+An old history is cited as an illustration for the truth that men are subjects to the will of God and never to their own wishes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकुनिस्तन्तुबद्धो वा नियतोऽयमनीश्वरः ।  
@@ -617,6 +715,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 बद्धो वा बद्ध इव अन्येषाम् उपाध्यायादीनाम् ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शकुनिस्तन्तुबद्धो वा इत्यत्र तन्तुबद्धः शकुनिः पक्षी वा इव ‘वा विकल्पोपमानयोः’ इति वचनात् । ईश्वरस्य वशे तिष्ठन् प्रभुः गमनागमनादौ समर्थः । आत्मनः परमात्मनः । अन्येषां वशे तिष्ठन् न ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -628,6 +731,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 26–28)</summary>
+
+The Supreme Lord and Ordainer of all ordaineth everything in respect of the weal and woe, the happiness and misery, of all creatures, even prior to their births guided by the acts of each, which are even like a seed (destined to sprout forth into the tree of life).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -647,6 +755,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 नसि नासिकायां नस्यं नासासूत्रं तेन वा ओतः प्रोतः । अत्र द्वौ आकाशशकुनिसूत्रदृष्टान्तौ ईश्वरस्य व्यापकत्वप्रेरकत्वयोः त्रयो मणिवृषवृक्षदृष्टान्ता जीवस्यास्वातन्त्र्ये ॥२६॥
 
 आदेशम् आज्ञाम् अन्वेत्ति अनुसरति तत्र हेतुः तन्मयो हि तदर्पण इति । यथा मृन्मयो घटो मृद्येव लीयतेऽतो मध्येऽपि मृदधीनोऽनन्य एवं जीवोऽपीश्वरस्यैव रूपभेदस्तन्मयस्तदर्पणश्चातो मध्येऽपि तत्प्रेर्य एवेत्यर्थः यथोक्तम् । 'अजनि च यन्मयं तदविमुच्य नियन्तृ भवेत्' इति यद्यन्मयं तत्तन्नियम्यमिति तस्यार्थः। अयम् आत्माधीनो न किं तु कञ्चन अनिर्देश्यरूपं कालं कालयितारम् ईशं भजत्यनुसरति ॥२७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तन्मयः तत्प्रधानकः, तदर्पितः तदाधारः ।
 </details>
 </details>
 
@@ -678,6 +791,13 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O hero amongst men, as a wooden doll is made to move its limbs by the wire-puller, so are creatures made to work by the Lord of all. O Bharata, like space that covereth every object, God, pervading every creature, ordaineth its weal or woe. Like a bird tied with a string, every creature is dependent on God. Every one is subject to God and none else. No one can be his own ordainer. Like a pearl on its string, or a bull held fast by the cord passing through its nose, or a tree fallen from the bank into the middle of the stream, every creature followeth the command of the Creator, because imbued with His Spirit and because established in Him. And man himself, dependent on the Universal Soul, cannot pass a moment independently. Enveloped in darkness, creatures are not masters of their own weal or woe. They go to heaven or hell urged by God Himself.
+
+Like light straws dependent on strong winds, all creatures, O Bharatas, are dependent on God! And God himself, pervading all creatures and engaged in acts right and wrong, moveth in the universe, though none can say This is God! This body with its physical attributes is only the means by which God--the Supreme Lord of all maketh (every creature) to reap fruits that are good or bad. Behold the power of illusion that hath been spread by God, who confounding with his illusion, maketh creatures slay their fellows!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वायोस्तृणाग्राणि वशं यान्ति बलीयसः।  
@@ -697,6 +817,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Truth-knowing Munis behold those differently.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +848,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They appear to them in a different light, even like the rays of the Sun (which to ordinary eyes are only a pencil of light, while to eyes more penetrating seem fraught with the germs of food and drink).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेतुमात्रमिदं धातुः शरीरं क्षेत्रसंज्ञितम्।  
@@ -747,6 +877,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 32–33)</summary>
+
+Ordinary men behold the things of the earth otherwise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -804,6 +939,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is God who maketh them all, adopting different processes in their creation and destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यथैव हि मन्यन्ते पुरुषास्तानि तानि च।  
@@ -819,6 +959,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 अनित्याशुचिदुःखरूपाण्यपि तानि नित्यशुचिसुखस्वरूपाणि मन्यन्ते अन्यथा करोति गगनवदजातमपि अङ्कुरादिक्रमेण जनयति । विकरोति च जीर्णत्वादिभावं च नयति ॥३४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अन्यथैव हि वर्तन्त इत्यत्र तानि तेषां ज्ञानेन्द्रियाणि, तानि कर्मेन्द्रियाणि वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -830,6 +975,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Yudhishthira, the Self-create Grandsire, Almighty God, spreading illusion, slayeth his creatures by the instrumentality of his creatures, as one may break a piece of inert and senseless wood with wood, or stone with stone, or iron with iron.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -860,6 +1010,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Supreme Lord, according to his pleasure, sporteth with His creatures, creating and destroying them, like a child with his toy (of soft earth).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रयोज्य वियोज्यायं कामकारकरः प्रभुः।  
@@ -881,6 +1036,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 सम्प्रयोज्य संयोगं कृत्वा कामकार इच्छा तयैव करोतीति कामकारकरः । बालः प्राकृतः क्रीडनकैः सारीप्रभृतिभिः ॥३७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कर्मकारक इत्यत्र कर्मकारं कर्मकर्तारं करोतीति कर्मकारकः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -890,6 +1050,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, it doth seem to me that God behaveth towards his creatures like a father or mother unto them. Like a vicious person, He seemeth to bear himself towards them in anger!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +1071,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 न मात्रिति । ईशो न दयालुः प्रत्युत नृशंस इत्यर्थः ॥३८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अयं इतरः ‘क्षुल्लकश्चेतरश्च स’ इत्यभिधानात् इतरः पामरो जनः यथा, तथा अयं परमात्मा रोषादिव प्रवृत्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -915,6 +1085,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding superior and well-behaved and modest persons persecuted, while the sinful are happy, I am sorely troubled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -947,6 +1122,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding this thy distress and the prosperity of Suyodhana, I do not speak highly of the Great Ordainer who suffereth such inequality!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तवेमामापदं दृष्ट्वा समृद्धिं च सुयोधने।  
@@ -967,6 +1147,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 41–42)</summary>
+
+O sir, what fruits doth the Great Ordainer reap by granting prosperity to Dhritarashtra's son who transgresseth the ordinances, who is crooked and covetous, and who injureth virtue and religion!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्यशास्त्रातिगे क्रूरे लुब्धे धर्मापचायिनि।  
@@ -981,6 +1166,13 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 धर्माभिशङ्किनीति पाठे धर्मश्रद्धाशून्ये। फलं यज्ञादिना तृप्तिं किम् अश्नुते अपि तु नैवेत्यर्थः॥४१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धार्तराष्ट्रे श्रियं दत्त्वा धाता किं फलमश्नुत इत्यत्र तेन स्वदत्तश्रिया तेन दुर्योधनेन स्वपूजादेरकरणात् निष्फलमेव तस्य सम्पदानमिति भावः । अधुना अनादिकर्मपरम्परामपेक्ष्य जीवानां सुखदुःखदानान भगवतो वैषम्यादिदोषलेप इत्येतदाक्षिप्य समादधाति - कर्म चेत्कृत-मन्वेति इत्यादिना । चेत् यदि ईश्वरः कृतं तत्तज्जीवेन जन्मान्तरे कृतं कर्म अन्वेति अनुसृत्य वर्तते । अतो न वैषम्यादिः दोष इति मतम् ।  
+तथापि प्राग्भवीयकर्मण्यपि अन्यं स्वतोऽन्यं कर्तारं स्वतन्त्रकर्तारं न ऋच्छति, तदपि कर्म स्वयमेव कारयति । एवमनादिकर्मपरम्परायामपि भगवत एव स्वातन्त्र्यात् तेन जीवेन कृतकर्मणा जनितपापेन असाधारणहेतुरीश्वरः लिप्यते नूनं लिप्यते कश्चित् । एवमपि लोकमर्यादया वैषम्यादेः परिहा रो नामूदिति भावः । तर्हि कथं परिहार इत्यत आह नूनमिति । चेतनाचेतनात्मकं जगत् ईश्वरात् ऊनं नु स्वातन्त्र्यसर्वेश्वरत्वादिधर्मैरूनं नु । अतः पापपरिहारासमर्थत्वात् स्यादेव तस्य लेपः । ईश्वरस्य तु पापलेपे ईश्वरत्वमेव (न्यू) ऊनं नु । अस्मात्कारणात् चेत् यदि कर्मकृतः जीवस्य पापं कर्तारं स्वत(न्त्रं)न्त्रकर्तारं ईश्वरं न ऋच्छति, तर्हि इह ईश्वरस्य कर्मालेपे बलमेव स्वातन्त्र्याख्यसामर्थ्यमेव कारणम् । लेप्तुमुद्यतपापस्यापि स्वतन्त्रहर्यधीनत्वात् दोषरूपं जडतया स्वतोऽसमर्थ तत्पापं स्वस्पर्शाय प्रेक्षावान् स एव हरिर्न प्रेरयेत् । तथाच स्वप्रेरितजडस्वलगुडो मर्त्यमिव जडं तत्पापं भगवन्त्मीश्वरं न स्पृशेदेव । अतः स्वतन्त्रस्य पापलेपो न युक्तिसह इति भावः । दुर्बलान् स्वप्रारब्धपापलेपेन स्वातन्त्र्याभावादसमर्थान्, अत एव हृतराज्यान् जनान् भगवद्भक्तजनान् युष्मान् शोचामि । इति श्लोकद्वयस्य योजना ।  
+॥ इति त्रिंशोऽध्यायः ॥
 </details>
 </details>
 
@@ -1016,6 +1208,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the act done pursueth the doer and none else, then certainly it is God himself who is stained with the sin of every act.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

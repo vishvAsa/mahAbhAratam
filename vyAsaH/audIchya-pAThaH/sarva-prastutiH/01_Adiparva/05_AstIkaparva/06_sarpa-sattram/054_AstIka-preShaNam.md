@@ -33,6 +33,13 @@ title_full = "054 माताकी आज्ञासे मामाको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'Then the snake-dame Jaratkaru, calling her own son, told him the following words according to the directions of Vasuki, the king of the snakes. 'O son, the time is come for the accomplishment of that object for which I was bestowed on thy father by my brother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आहूय पुत्रं स्वं जरत्कारुर्भुजङ्गमा।  
@@ -96,6 +103,13 @@ _उग्रश्रवाजी कहते हैं—_ तब नाग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, do thou that which should be done.'
+
+"Astika asked, 'Why wert thou, O mother, bestowed on my father by my uncle? Tell me all truly so that on hearing it, I may do what is proper.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं निमित्तं मम पितुर्दत्ता त्वं मातुलेन मे।  
@@ -120,6 +134,11 @@ _आस्तीकने पूछा—_ माँ! मामाजीने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then Jaratkaru, the sister of the king of the snakes, herself unmoved by the general distress, and even desirous of the welfare of her relatives, said unto him, 'O son, it is said that the mother of all the snakes is Kadru.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +177,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know thou why she cursed in anger her sons.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पन्नगानामशेषाणां माता कद्रूरिति श्रुता।  
@@ -187,6 +211,11 @@ _जरत्कारुने कहा—_ वत्स! सम्पूर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Addressing the snakes she said, 'As ye have refused to falsely represent Uchchaihsravas, the prince of horses, for bringing about Vinata's bondage according to the wager, therefore, shall he whose charioteer is Vayu burn you all in Janamejaya's sacrifice. And perishing in that sacrifice, ye shall go to the region of the unredeemed spirits.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्चैःश्रवाः सोऽश्वराजो यन्मिथ्या न कृतो मम।  
@@ -207,6 +236,11 @@ _जरत्कारुने कहा—_ वत्स! सम्पूर�
 जनमेजयस्य वो यज्ञे धक्ष्यत्यनिलसारथिः।  
 तत्र पञ्चत्वमापन्नाः प्रेतलोकं गमिष्यथ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उच्चैःश्रवसोऽश्वराज्ञो यन्मिथ्या कुरुतेह मा इत्यत्र यत् यस्मात् कारणान् इह उच्चैःश्रवसः पुच्छे मिथ्या मिथ्याभूतं नीलिमानं मा कुरुत न कृतवन्त इति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -216,6 +250,11 @@ _जरत्कारुने कहा—_ वत्स! सम्पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Grandsire of all the worlds spake unto her while uttering this curse, 'Be it so,' and thus approved of her speech.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +275,11 @@ _जरत्कारुने कहा—_ वत्स! सम्पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vasuki, having heard that curse and then the words of the Grandsire, sought the protection of the gods, O child, on the occasion when the amrita was being churned for. And the gods, their object fulfilled, for they had obtained the excellent amrita, with Vasuki ahead, approached the Grandsire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +302,11 @@ _जरत्कारुने कहा—_ वत्स! सम्पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the gods, with king Vasuki, sought to incline Him who was born of the lotus to be propitious, so that the curse might be made abortive.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +334,11 @@ _जरत्कारुने कहा—_ वत्स! सम्पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And the gods said, 'O Lord, Vasuki, the king of the snakes, is sorry on account of his relatives. How may his mother's curse prove abortive?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +370,11 @@ _देवता बोले—_ भगवन्! ये नागराज व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Brahman thereupon replied, saying, 'Jaratkaru will take unto himself a wife of the name of Jaratkaru; the Brahmana born of her will relieve the snakes.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरत्कारुर्जरत्कारुं यां भार्यां समवाप्स्यति।  
@@ -341,6 +400,11 @@ _ब्रह्माजीने कहा—_ जरत्कारु मु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasuki, the best of snakes, hearing those words, bestowed me, O thou of godlike looks, on thy high-souled father some time before the commencement of the sacrifice. And from that marriage thou art born of me. That time has come. It behoveth thee to protect us from this danger. It behoveth thee to protect my brother and myself from the fire, so that the object, viz., our relief, for which I was bestowed on thy wise father, may not be unfulfilled. What dost thou think, O son?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तु वचनं वासुकिः पन्नगोत्तमः।  
@@ -356,6 +420,13 @@ _ब्रह्माजीने कहा—_ जरत्कारु मु
 
 देवताके समान तेजस्वी पुत्र! ब्रह्माजीकी वह बात सुनकर नागश्रेष्ठ वासुकिने मुझे तुम्हारे महात्मा पिताकी सेवामें समर्पित कर दिया। यह अवसर आनेसे बहुत पहले इसी निमित्तसे मेरा विवाह किया गया। तदनन्तर उन महर्षिद्वारा मेरे गर्भसे तुम्हारा जन्म हुआ। जनमेजयके सर्पयज्ञका वह पूर्वनिर्दिष्ट काल आज उपस्थित है (उस यज्ञमें निरन्तर सर्प जल रहे हैं), अतः उस भयसे तुम उन सबका उद्धार करो। मेरे भाईको भी उस भयंकर अग्निसे बचा लो। जिस उद्देश्यको लेकर तुम्हारे बुद्धिमान् पिताकी सेवामें मैं दी गयी, वह व्यर्थ नहीं जाना चाहिये। अथवा बेटा! सर्पोंको इस संकटसे बचानेके लिये तुम क्या उचित समझते हो?॥१४—१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रागेवानागते काल इत्यत्र तत्र तस्मिन् काले सर्पयागकाले अनागते सति प्रागेव त्वमजायथाः ।
+
+अमोघं नः कृतं न स्यात् इत्यत्र यदि त्वमिदं न करोषि तर्हि नः कृतं अमोघं न स्यात्, किन्तु मोघमेव स्यादित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -370,6 +441,13 @@ _ब्रह्माजीने कहा—_ जरत्कारु मु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'Thus addressed, Astika said unto his mother, 'Yes, I will.' And he then addressed the afflicted Vasuki, and as if infusing life into him, said, 'O Vasuki, thou best of snakes, thou great being, truly do I say, I shall relieve thee from that curse. Be easy, O snake! There is no fear any longer. I shall strive earnestly so that good may come! Nobody hath ever said that my speech, even in jest, hath proved false. Hence on serious occasions like this, I need not say anything more, O uncle, going thither today I shall gratify, with words mixed with blessings, the monarch Janamejaya installed at the sacrifice, so that, O excellent one, the sacrifice may stop. O highminded one, O king of the snakes, believe all that I say. Believe me, my resolve can never be unfulfilled.'
+
+"And Vasuki then said, 'O Astika, my head swims and my heart breaks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +533,11 @@ _उग्रश्रवाजी कहते हैं—_ माताके
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I cannot discern the points of the earth, as I am afflicted with a mother's curse.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सम्भावय नागेन्द्र मयि सर्वं महामते।  
@@ -469,6 +552,11 @@ _उग्रश्रवाजी कहते हैं—_ माताके
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सास्तीक इति पादपूरणार्थः सुलोपः। सोऽस्तीक इत्यपपाठः।।१७॥ मयि अयमस्मान्मोचयिष्यत्येवं रूपो मनः सङ्कल्पो जातु कदाचित् मिथ्याऽन्यथा न॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न ते मयि मनो जातु मिथ्या भवितुमर्हति इत्यत्र मयि इयं शक्तिर्मिध्येति ते मनो भवितुं नार्हतीति योजना ।
 </details>
 </details>
 
@@ -485,6 +573,11 @@ _उग्रश्रवाजी कहते हैं—_ माताके
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And Astika said, 'Thou best of snakes, it behoveth thee not to grieve any longer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्तीक परिघूर्णामि हृदयं मे विदीर्यते।  
@@ -499,6 +592,11 @@ _वासुकि बोले—_ आस्तीक! माताके श�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ब्रह्म वेदः ’मातृदेवो भव’ इति मातुराज्ञाकरत्वविधानपरस्तदन्यकरणप्रयुक्तो दण्डो मातृशापरुपि ब्रह्मदण्डः॥२३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्रह्मदण्डेन पीडित इत्यत्र ब्रह्मभिः चण्डभार्गवादिब्राह्माणैः क्रियमाणदण्डेन दण्डनेन शिक्षयेति यावत् ।
 </details>
 </details>
 
@@ -535,6 +633,11 @@ _आस्तीकने कहा—_ नागप्रवर! आपको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall dispel this fear of thine from the blazing fire. This terrible punishment, capable of burning like the fire at the end of the Yuga, I shall extinguish. Nurse not thy fear any longer.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मदण्डं महाघोरं कालाग्निसमतेजसम् ।  
@@ -544,6 +647,11 @@ _आस्तीकने कहा—_ नागप्रवर! आपको �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कालाग्निके समान दाहक और अत्यन्त भयंकर शापका यहाँ मैं अवश्य नाश कर डालूँगा। अतः आप उससे किसी तरह भय न करें॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मान्यस्त्वं भयं कार्षीः इत्यत्र त्वं मम अन्यो मा; किन्तु मातुलः । अत एव मान्यः । तस्मात्कदाचन भयं मा कार्षीरिति योजना ।
 </details>
 </details>
 
@@ -562,6 +670,11 @@ _आस्तीकने कहा—_ नागप्रवर! आपको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'Then that best of Brahmanas, Astika, quelling the terrible fear of the Vasuki's heart, and taking it, as it were, on himself, wended, for the relief of the king of the snakes, with speed to Janamejaya's sacrifice blessed with every merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स वासुकेर्घोरमपनीय मनोज्वरम्।  
@@ -579,6 +692,12 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 ततः स इति वासुकेश्चिन्ताज्वरं स्वयं गृहीत्वेत्यर्थः॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आधाय चात्मनोऽङ्गेषु इत्यत्र आत्मनः अज्वरं भाविकार्यशङ्काज्वररहितं मनः अङ्गेषु षडङ्गेषु आधाय अग्न्यादींस्तोतुं शिक्षाकल्पव्याकरणादीन् स्मरन्नेव भृशं त्वरितः जगामेति मनोऽज्वरपदस्यावृत्त्या  
+उत्तरार्धस्य योजना । यद्वा स्तोत्राङ्गभूतवाक्कौशलेषु सर्पयागस्तुत्यङ्गभूतेषु पुण्यश्लोकचक्रवर्त्तियज्ञेषु आत्मनः परमात्मनः अङ्गेषु करचरणाद्यङ्गेषु वा अज्वरं मनः आधायेति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -588,6 +707,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Astika having gone thither, beheld the excellent sacrificial compound with numerous Sadasyas on it whose splendour was like unto that of the Sun or Agni.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +732,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But that best of Brahmanas was refused admittance by the door-keepers. And the mighty ascetic gratified them, being desirous of entering the sacrificial compound.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -636,6 +765,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that best of Brahmanas, that foremost of all virtuous men, having entered the excellent sacrificial compound, began to adore the king of infinite achievements, Ritwiks, the Sadasyas, and also the sacred fire.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

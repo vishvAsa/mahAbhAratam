@@ -40,6 +40,11 @@ title = "04 अत्र शूरा"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Here are heroes, famous in archery, equal in fight to Bhīmafootnote{The brother of Arjuna, the second son of Kuntī.} and Arjuna; such as Yuyudhāna and Virāṭa and Drupada, the great-carred.
+</details>
 </details>
 
 </div>
@@ -122,11 +127,28 @@ starts from 2.10.
 इति
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 **अत्रेति। अत्र** पाण्डव-सेनायां युधि युद्धे विषये भीमार्जुन-समाः **महेष्वासा** महाशरासनाः शूराः सन्तीति शेषः। तेषां नामान्य् आह — **युयुधान इत्य्-आदिना। युयुधानः** सात्यकिः । **महारथ इति** । आत्मानं सारथिं चाश्वान् रक्षन् युध्येत यो नरः। स महारथ-संज्ञः स्याद् । इत्य्-उक्त-लक्षणः ॥४॥
 
 [[१७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"Here are heroes, mighty archers, equal in battle to Bhîma and Arjuna,—Yuyudhâna, Virâta, and Drupada, the master of a great car (mahâratha), footnote{Technically, 'mahàratha' means 'a warrior proficient in military science who single-handed can fight a thousand archers.'}
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अत्रेति । अत्र पाण्डवसेनायां ये योद्धारस्ते सर्वे शूराः विक्रान्तानपि शृणन्तीति शूराः । महेष्वासाः इषवोऽस्यन्ते क्षिप्यन्ते एभिरितीष्वासाः कोदण्डाः ते महान्तो येषां ते महेष्वासाः युधि भीमार्जुनसमाः बलेन पराक्रमेण च भीमार्जुनाभ्यां समाः । सर्वे तुल्या इत्यर्थः । के ते इत्यांकाङ्क्षायां तानेव नाम्नां निर्दिशति—युयुधान इत्यादिना । अतिशयेन युध्यतीति युयुधानः सात्यकिः । शत्रून् विशेषेण रटयतीति विराटः । दुर्धृक्षः पदं ध्वजे चिह्नं यस्य स द्रुपदो महारथः । ऽएको दशसहस्राणि योधयेद्यस्तु धन्विनाम् । शस्त्रशास्त्रप्रवीणश्च महारथ इति स्मृतः ॥ ऽ इति वचनात् द्रुपदो महारथः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+युयुधान इत्यादीनां पृथक्पृथग्दशभिः सहस्रैर्धन्विनां योद्धृत्वात्तेषूपेक्षा न कार्येत्यर्थः ॥ -४—६ ॥  
+परबलदर्शनभीतश्चेत्तः सख्यं रोचयेत्याचार्याशयमाशङ्क्याह—
 </details>
 </details>
 
@@ -146,6 +168,11 @@ starts from 2.11.
 ॥1.4॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+“Here (in the army) are heroes and great bowmen who are equal in battle to Bhima and Arjuna, (to wit), Yuyudhana, Virata, Drupada, (all) of the great car, (i.e., great warriors);
+</details>
 </details>
 
 </div>
@@ -155,7 +182,13 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.2 1.9॥ किं वा अनेन बहुपरिगणनेन +++(K omits बहु )+++। इदं तावद्वस्तुतत्त्वम् इत्याह ।
+[[अग्रे व्याख्यातम्]]
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अत्र शूरा महेष्वासा भीमार्जुनसमा युधि ।  
+युयुधानो विराटश्च द्रुपदश्च महारथः ॥ ४ ॥
 </details>
 </details>
 
@@ -235,6 +268,18 @@ Yoyudhana (Satyaki), Virata and Drupada, of the great car (mighty warriors).
 1.4 अत्र here; शूराः heroes; महेष्वासाः mighty archers; भीमार्जुनसमाः
 eal to Bhima and Arjuna; युधि in battle; युयुधानः Yuyudhana; विराटः
 Virata; च and; द्रुपदः Drupada; च and; महारथः of the great car.Commentary Technically; maharatha means a warrior who is proficient in the science of war and who is able to fight alone with ten thousand archers.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This gloss called Subodhini, a mere intelligent reading of which elucidates the meaning of the Gītā, should always be meditated upon by the wise.
+
+"Here are mighty-bowed heros, equals of Bhīma and Arjuna in battle—Yuyudhāna (Sātyaki), and Virāṭa and Drupada, the mighty warrior.
+</details>
+
+<details><summary>Telang</summary>
+
+In it are heroes (bearing) large bows, the equals of Bhîma and Arguna in battle--(namely), Yuyudhâna, Virâta, and Drupada, the master of a great car, and Dhrishtaketu, Kekitâna, and the valiant king of Kâsî, Purugit and Kuntibhoga, and that eminent man Saibya; the heroic Yudhâmanyu, the valiant Uttamaugas, the son of Subhadrâ, and the sons of Draupadî--all masters of great cars.
 </details>
 </details>
 

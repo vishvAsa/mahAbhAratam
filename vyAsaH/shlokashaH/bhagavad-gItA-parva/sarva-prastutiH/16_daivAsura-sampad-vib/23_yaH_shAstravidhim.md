@@ -73,6 +73,11 @@ title = "23 यः शास्त्रविधिमुत्सृज्य"
 
 16.23 Here Sastra means Vedas. Vidhi stands for injunction. He who abandons My injunction called Vedas and acts under the influence of desire, viz., takes the path according to his own wishes, does not attain perfection, He does not reach any Siddhi in the next world, nor does he find the slighest happiness in this world, let alone the attainment of the supreme state. It is not possible for him to do so. Such is the meaning.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso discarding Śāstra's rubric, freely roams at will, he attains not to perfection, nor happiness nor Highest Goal.'
+</details>
 </details>
 
 </div>
@@ -157,11 +162,29 @@ gatim, Goal-heaven or Liberation.
 सुखमैहिकं; नापि परां प्रकृष्टां गतिं स्वर्गं मोक्षं वा।
 </details>
 
+
 <details><summary>रामरायः - २३</summary>
 
 य इति। उभयमिति। आसुरसम्पत्परिवर्जनं श्रेयआचरणं चेत्यर्थः। यः शास्त्रविधिमुत्सृज्य कामकारतो वर्तते, स सिद्धिं नावा- प्नोति, सुखं नावाप्नोति, परां गतिं नावाप्नोति। कामकारतः कामकारेण, स्वेच्छाचारेणेत्यर्थः। फलितमाह— कामप्रयुक्त इति। पुरुषार्थ- योग्यतां पुरुषार्थप्राप्त्यर्हताम्॥२३॥
 
 [[८२२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who, neglecting the scriptural ordinance, acts under the impulse of desire, attains not perfection, nor happiness, nor the Supreme Goal.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+य इति । यः श्रुताध्ययनसंपन्नो ब्राह्मणादिरधिकारी शास्त्रविधिं । विधीयते अपूर्वोऽर्थो बोध्यतेऽनेनेति विधिः । ऽअग्नीषोमीयं पशुमालभेतऽ ऽन कलञ्जं भक्षयेत्ऽ इत्येवं कर्तव्याकर्तव्यार्थप्रकाशकं शास्त्रविधिं चोदनाविधिं निषेधं चोत्सृज्याविचार्य । शास्त्रविधिमुपेक्ष्येत्यर्थः । कामकारतः कामनया यथेच्छं वर्तते शास्त्रनियममुल्लङ्घ्य स्वेच्छानुरूपं श्रद्धाविधुरं धर्मानुष्ठानं यः करोतीत्यर्थः । स कामायत्तप्रवृत्तिः पुरुषः सिद्धिमविधिना कृतत्वातैः कर्मभिश्चित्रशुद्धिं नाप्नोति । विध्युक्तस्यैव कर्मणः फलावश्यंभावित्वनियमात्तत एव स्वर्गीयं च सुखं न प्राप्नोति । कर्मणां मुक्तिसाधनत्वाभावात्परां गतिं मोक्षं चापि नाप्नोति । यथेच्छमविधिना कर्म कुर्वाणः स्वर्गापवर्गोभयभ्रष्टो भवतीत्यर्थः ।  
+शास्त्रविधिनेव कर्मणां कर्तव्यत्वं निर्धारयन्नध्यायमुपसंहरति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+य इति । यः पुरुषः कर्तव्याकर्तव्यलक्षणशास्त्रविधिं विधिप्रतिषेधार्थमुत्सृज्य कामकारतः स्वेच्छाचरणेन वर्तते सो ऽयं स्वेच्छाचारी पुरुषार्थोपयोगिनीं सिद्धिं नाप्नोति । नापि सुखं नापि परां प्रकृष्टां गतिं स्वर्गं मनुष्यादिलोकं वा आप्नोतीत्यर्थः ।  
+यतः स्वेच्छाऽऽचारतः पुरुषार्थवैरस्यं भवत्यतः शास्त्रानुरोधेन निःश्रेयससाधनमनुष्ठेयमित्युपसंहरति-
 </details>
 </details>
 
@@ -178,6 +201,11 @@ gatim, Goal-heaven or Liberation.
 <details><summary>जयतीर्थः</summary>
 
 ॥16.23॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+He who violating the rule of Sastra proceeds as he chooses,—he attains no Siddhi; neither happiness nor the highest goal.
 </details>
 </details>
 
@@ -271,6 +299,16 @@ gatim, Goal-heaven or Liberation.
 having cast aside; वर्तते acts; कामकारतः under the impulse of desire; न
 not; सः he; सिद्धिम् perfection; अवाप्नोति attains; न not; सुखम्
 happiness; न not; पराम् Supreme; गतिम् Goal.Commentary He who does not care for the Self; who gives free rein to these three sins; is a traitor to the Self. He who has renounced the authority of the Vedas which; like a mother; is eally disposed and kind to all; and which; like a beaconlight; points out what is good and what is evil; does not attain perfection nor happiness nor the Supreme Goal. He who pays no attention to prescribed actions and follows the promptings of desire awakened by the senses; does not obtain God.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who, setting aside the ordinances of the Scriptures, acts under the impulse of desire, attains neither perfection nor happiness nor the supreme Goal.
+</details>
+
+<details><summary>Telang</summary>
+
+He who abandoning scripture ordinances, acts under the impulse of desire, does not attain perfection, nor happiness, nor the highest goal.
 </details>
 </details>
 

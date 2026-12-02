@@ -30,6 +30,11 @@ title_full = "055 भीष्मका युधिष्ठिरके गु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Endued with great energy, the delighter of the Kurus (viz., Bhishma), said, 'I shall discourse on the subject of duty. My speech and mind have become steady, through thy grace, O Govinda, since thou art the eternal soul of every being.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीन्महातेजा वाक्यं कौरवनन्दनः ।  
@@ -63,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the righteous-souled Yudhishthira question me about morality and duty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्तु धर्मात्मा मां धर्माननुपृच्छतु।  
@@ -95,6 +105,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall then be much gratified and shall speak of all duties. Let the son of Pandu, that royal sage of virtuous and great soul, upon whose birth all the Vrishnis were filled with joy, question me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् राजर्षभे जाते धर्मात्मनि महात्मनि।  
@@ -126,6 +141,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the son of Pandu, who has no equal among all the Kurus, among all persons of righteous behaviour, and among men of great celebrity, put questions to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां दीप्तयशसां कुरूणां धर्मचारिणाम्।  
@@ -152,6 +172,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the son of Pandu, in whom are intelligence, self-restraint, Brahmacharya, forgiveness, righteousness, mental vigour and energy, put questions to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतिर्दमो ब्रह्मचर्यं क्षमा धर्मश्च नित्यदा।  
@@ -177,6 +202,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the son of Pandu, who always by his good offices honours his relatives and guests and servants and others that are dependent on him, put questions to me. Let the son of Pandu, in whom are truth and charity and penances, heroism, peacefulness, cleverness, and fearlessness, put questions to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +259,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the righteous-souled son of Pandu, who would never commit a sin influenced by desire of Pleasure or Profit or from fear put questions to me. Let the son of Pandu, who is ever devoted to truth, to forgiveness, to knowledge and to guests, and who always makes gifts unto the righteous, put questions to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो न कामान्न संरम्भान्न भयान्नार्थकारणात्।  
@@ -269,6 +304,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the son of Pandu, who is ever engaged in sacrifices and study of the Vedas and the practice of morality and duty who is ever peaceful and who has heard all mysteries, put questions to me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इज्याध्ययननित्यस्य धर्मे च निरतः सदा।  
@@ -293,6 +333,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'King Yudhishthira the just, overcome with great shame and fearful of (thy) curse, does not venture to approach thee. That lord of earth, O monarch, having caused a great slaughter, ventures not to approach thee from fear of (thy) curse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +384,11 @@ _भगवान् श्रीकृष्ण बोले—_ प्रजा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having pierced with shafts those that deserved his worship, those that were devoted to him, those that were his preceptors, those that were his relatives and kinsmen and those that were worthy of his highest regard, he ventures not to approach thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूज्यान् मान्यांश्च भक्तांश्च गुरून् सम्बन्धिबान्धवान्।  
@@ -363,6 +413,11 @@ _भगवान् श्रीकृष्ण बोले—_ प्रजा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'As the duty of the Brahmanas consists of the practice of charity, study, and penances, so the duty of Kshatriyas is to cast away their bodies, O Krishna, in battle. A Kshatriya should stay sires and grandsires and brothers and preceptors and relatives and kinsmen that may engage with him in unjust battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +444,11 @@ _भीष्मजीने कहा—_ श्रीकृष्ण! जै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is their declared duty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितॄन् पितामहान् भ्रातॄन् गुरून् सम्बन्धिबान्धवान्।  
@@ -409,6 +469,11 @@ _भीष्मजीने कहा—_ श्रीकृष्ण! जै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Kshatriya, O Kesava, is said to be acquainted with his duty who slays in battle his very preceptors if they happen to be sinful and covetous and disregardful of restraints and vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समयत्यागिनो लुब्धान् गुरूनपि च केशव।  
@@ -428,6 +493,11 @@ _भीष्मजीने कहा—_ श्रीकृष्ण! जै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Kshatriya is said to be acquainted with his duty who slays in battle the person that from covetousness disregards the eternal barriers of virtue. That Kshatriya is said to be acquainted with duty who in battle makes the earth a lake of blood, having the hair of slain warriors for the grass and straw floating on it, and having elephants for its rocks, and standards for the trees on its banks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +523,11 @@ _भीष्मजीने कहा—_ श्रीकृष्ण! जै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A Kshatriya, when challenged, should always fight in battle, since Manu has said that a righteous battle (in the case of a Kshatriya) leads to both heaven and fame on earth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +574,11 @@ _भीष्मजीने कहा—_ श्रीकृष्ण! जै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'After Bhishma had spoken thus, Dharma's son Yudhishthira, with great humility, approached the Kuru hero and stood in his sight. He seized the feet of Bhishma who in return gladdened him with affectionate words. Smelling his head, Bhishma asked Yudhishthira to take his seat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु भीष्मेण धर्मपुत्रो युधिष्ठिरः।  
@@ -538,6 +618,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Ganga's son, that foremost of bowmen, addressed Yudhishthira, saying, 'Do not fear, O best of the Kurus! Ask me, O child, without any anxiety.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

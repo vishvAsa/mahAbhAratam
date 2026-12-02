@@ -54,6 +54,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said: "While the Vrishnis and the Andhakas were thus endeavouring (to avoid the impending calamity), the embodied form of Time (death) every day wandered about their houses. He looked like a man of terrible and fierce aspect. Of bald head, he was black and of tawny complexion. Sometimes he was seen by the Vrishnis as he peered into their houses. The mighty bowmen among the Vrishnis shot hundreds and thousands of shafts at him, but none of these succeeded in piercing him, for he was none else than the Destroyer of all creatures. Day by day strong winds blew, and many were the evil omens that arose, awful and foreboding the destruction of the Vrishnis and the Andhakas. The streets swarmed with rats and mice. Earthen pots showed cracks or broke from no apparent cause. At night, the rats and mice ate away the hair and nails of slumbering men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निहोत्रनिकेतेषु वास्तुमध्येषु वेश्मसु ।  
@@ -100,6 +105,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sarikas chirped, sitting within the houses of the Vrishnis. The noise made by those birds ceased not for even a short while by day or by night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्चाग्निदत्तं कृष्णस्य वज्रनाभमयोमयम् ।  
@@ -121,6 +131,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Sarashas were heard to imitate the hooting of the owl, and goats imitated the cries, O Bharata, of jackals. Many birds appeared, impelled by Death, that were pale of complexion but that had legs red of hue. Pigeons were seen to always disport in the houses of the Vrishnis. Asses were born of kine, and elephants of mules. Cats were born of bitches, and mouse of the mongoose. The Vrishnis, committing sinful acts, were not seen to feel any shame. They showed disregard for Brahmanas and the Pitris and the deities, They insulted and humiliated their preceptors and seniors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +161,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Only Rama and Janardana acted differently.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तालः सुपर्णश्च महाध्वजौ तौ  
@@ -167,6 +187,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wives deceived their husbands, and husbands deceived their wives. Fires, when ignited, cast their flames towards the left. Sometimes they threw out flames whose splendour was blue and red. The Sun, whether when rising or setting over the city, seemed to be surrounded by headless trunks of human form.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +239,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In cook rooms, upon food that was clean and well-boiled, were seen, when it was served out for eating, innumerable worms of diverse kinds. When Brahmanas, receiving gifts, blessed the day or the hour (fixed for this or that undertaking) or when high-souled men were engaged in silent recitations, the heavy tread was heard of innumerable men running about, but no one could be seen to whom the sound of such tread could be ascribed. The constellations were repeatedly seen to be struck by the planets.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सैनिकवर्गाश्च निर्ययुर्नगराद् बहिः।  
@@ -234,6 +264,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+None amongst the Yadavas could, however, obtain a sight of the constellation of his birth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रभासे न्यवसन् यथोद्दिष्टं यथागृहम्।  
@@ -253,6 +288,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the Panchajanya was blown in their houses, asses of dissonant and awful voice brayed aloud from every direction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +345,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Beholding these signs that indicated the perverse course of Time, and seeing that the day of the new moon coincided with the thirteenth (and the fourteenth) lunation, Hrishikesa, summoning the Yadavas, said unto them these words: ‘The fourteenth lunation has been made the fifteenth by Rahu once more. Such a day had happened at the time of the great battle of the Bharatas. It has once more appeared, it seems, for our destruction.’ "The slayer of Keshi, Janardana, thinking upon the omens that Time showed, understood that the thirty-sixth year had come, and that what Gandhari, burning with grief on account of the death of her sons, and deprived of all her kinsmen, had said was about to transpire. ‘The present is exactly similar to that time when Yudhishthira noted at such awful omens when the two armies had been arrayed in order of battle.’ Vasudeva, having said so, endeavoured to bring about those occurrences which would make Gandhari’s words true. That chastiser of foes commanded the Vrishnis to make a pilgrimage to some sacred water. The messengers forthwith proclaimed at the command of Keshava that the Vrishnis should make a journey to the sea-coast for bathing in the sacred waters of the ocean."
+
+Vaishampayana said: "At that time the Vrishni ladies dreamed every night that a woman of black complexion and white teeth, entering their abodes, laughed aloud and ran through Dvaraka, snatching from them the auspicious threads in their wrists. The men dreamt that terrible vultures, entering their houses and fire-chambers, gorged themselves on their bodies. Their ornaments and umbrellas and standards and armour were seen to be taken away by terrible Rakshasas. In the very sight of the Vrishnis, the discus of Krishna, given by Agni, made of iron and having its nave composed of hardest adamant, ascended into the firmament. In the very sight of Daruka, the excellent car of Vasudeva, of solar effulgence, and properly equipped, was taken away by the horses yoked unto it. Those foremost of steeds, numbering four, (Saivya, Sugriva, Meghapushpa and Valahaka), and endued with the speed of thought, fled away, dragging the car after them along the surface of the ocean. The two great standards of Krishna’s car and Valadeva’s car, that with the device of Garuda and that bearing the device of the palmyra, which were reverently worshipped by those two heroes, were taken away by Apsaras who, day and night, called upon the Vrishnis and the Andhakas to set out on a pilgrimage to some sacred water. When these omens were seen and heard, those foremost of men, the mighty car-warriors of the Vrishnis and the Andhakas, became desirous of setting out, with their whole families, on a pilgrimage to some sacred water. They prepared diverse kinds of viands and edibles and diverse kinds of wines and meat. The troops of the Vrishnis and the Andhakas, blazing with beauty and endued with fierce energy, then set out from the city on cars and steeds and elephants. The Yadavas, then, with their wives, proceeded to Prabhasa and took up their residence there, each in the (temporary) habitation that was assigned to him, and all having an abundance of provisions consisting of edibles and drink.
+
+"Hearing that they had taken up their abode on the sea-coast, Uddhava, the wisest of men, who was, besides, well-versed in Yoga, proceeded there and took his leave (for departing). Krishna, with joined hands, saluted Uddhava, and seeing him bent on departing (from the world) and knowing that the destructions of the Vrishnis was at hand, did not feel any disposition to prevent him. The mighty car-warriors among the Vrishnis and the Andhakas, whose hour had come, then saw Uddhava proceed on his great journey, filling the whole welkin with his splendour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कालपरीतास्ते वृष्ण्यन्धकमहारथाः ।  
@@ -356,6 +405,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Vrishnis, mixing with wine the food that had been cooked for high-souled Brahmanas, gave it away unto monkeys and apes. Those heroes of fierce energy then began their high revels, of which drinking formed the chief feature, at Prabhasa. The entire field echoed with the blare of hundreds of trumpets and abounded with actors and dancers plying their vocations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तूर्यशताकीर्णं नटनर्तकसंकुलम् ।  
@@ -375,6 +429,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the very sight of Krishna, Rama began to drink, with Kritavarma, Yuyudhana and Gada; and Vabhru also did the same. Then Yuyudhana, inebriated with wine, derisively laughing at and insulting Kritavarma in the midst of that assembly, said, ‘What Kshatriya is there who, armed with weapons, will slay men locked in the embraces of sleep and, therefore, already dead?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -416,6 +475,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence, O son of Hridika, the Yadavas will never tolerate what thou hast done.’
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कः क्षत्रियोऽहन्यमानः सुप्तान् हन्यान्मृतानिव।  
@@ -435,6 +499,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Yuyudhana had said these words, Pradyumna, that foremost of car-warriors, applauded them, expressing his disregard for the son of Hridika.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +551,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Highly incensed at this, Kritavarma, emphasising his disregard for Satyaki, by pointing to him with his left hand, said these words: ‘Professing thyself to be a hero, how couldst thou so cruelly slay the armless Bhurishrava who, on the field of battle, ( gave up all hostile intentions and) sat in praya?’
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिश्रवाश्छिन्नबाहुर्युद्धे प्रायगतस्त्वया ।  
@@ -508,6 +582,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing these words of his, Keshava, that slayer of hostile heroes, giving way to wrath, cast an angry glance at Kritavarma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तस्य वचः श्रुत्वा केशवः परवीरहा।  
@@ -528,6 +607,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Satyaki informed the slayer of Madhu as to how Kritavarma had behaved towards Satrajit for taking away from him the celebrated gem Syamantaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मणिः स्यमन्तकश्चैव यः स सत्राजितोऽभवत्।  
@@ -547,6 +631,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing the narrative, Satyabhama, giving way to wrath and tears, approached Keshava and sitting on his lap enhanced his anger (for Kritavarma).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +660,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then rising up in a rage, Satyaki said, ‘I swear to thee by Truth that I shall soon cause this one to follow in the wake of the five sons of Draupadi, and of Dhrishtadyumna and Shikhandi—they that were slain by this sinful wretch, while they were asleep, with the assistance of Drona’s son. O thou of slender waist, Kritavarma’s period of life and fame have come to their end.’
+
+"Having said these words, Satyaki rushed at Kritavarma and severed his head with a sword in the very sight of Keshava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +712,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yuyudhana, having achieved this feat, began to strike down others there present. Hrishikesa ran to prevent him from doing further mischief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथान्यानपि निघ्नन्तं युयुधानं समन्ततः।  
@@ -636,6 +737,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At that time, however, O monarch, the Bhojas and Andhakas, impelled by the perverseness of the hour that had come upon them, all became as one man and surrounded the son of Sini.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकीभूतास्ततः सर्वे कालपर्यायचोदिताः ।  
@@ -655,6 +761,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Janardana of mighty energy, knowing the character of the hour, stood unmoved without giving way to anger at the sight of those heroes rushing in wrath at Satyaki from every side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -682,6 +793,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Urged by fate and inebriated with drink, they began to strike Yuyudhana with the pots from which they had been eating.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु पानमदाविष्टाश्चोदिताः कालधर्मणा।  
@@ -701,6 +817,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the son of Sini was being thus assaulted, Rukmini’s son became highly enraged.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -722,6 +843,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He rushed forward for rescuing Satyaki who was engaged with the Bhojas and the Andhakas. Endued with might of arms and wealth of energy, those two heroes exerted themselves with great courage. But as the odds were overwhelming, both of them were slain in the very sight of Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भोजैः सह संयुक्तः सात्यकिश्चान्धकैः सह।  
@@ -742,6 +868,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The delighter of the Yadus, beholding his own son, and the son of Sini too, slain, took up, in wrath, a handful of the Eraka grass that grew there. That handful of grass became a terrible bolt of iron endued with the energy of the thunderbolt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -874,6 +1005,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With it Krishna slew all those that came before him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविध्यान्‌ विध्यते राजन् प्रक्षिपन्ति स्म यत् तृणम् ॥ ४० ॥  
@@ -906,6 +1042,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the Andhakas and the Bhojas, the Saineyas and the Vrishnis, urged by Time, struck one another in that fearful mêlée. Indeed, O king, whoever amongst them took up in wrath a few blades of the Eraka grass, these, in his hands, became soon converted into a thunderbolt, O puissant one. Every blade of grass there was seen to be converted into a terrible iron bolt. All this, know, O king, was due to the curse denounced by Brahmanas. He who hurled a blade of grass saw that it pierced through even such things as were utterly impenetrable. In fact, every blade was seen to become a terrible bolt having the force of thunder. Son killed sire, and sire killed son, O Bharata. Inebriated with wine, they rushed and fell upon one another. The Kukuras and the Andhakas met with destruction like insects rushing at a blazing fire. As they were thus being slaughtered, no one among them thought of escaping by fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवधीत् पितरं पुत्रः पिता पुत्रं च भारत ॥ ४१ ॥  
@@ -935,6 +1076,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowing that the hour of destruction had come, the mighty-armed Keshava stood there, eyeing everything. Indeed, the slayer of Madhu stood, raising a bolt of iron formed of a blade of grass.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -968,6 +1114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that Samva was slain, as also Charudeshna and Pradyumna and Aniruddha, Madhava became filled with rage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साम्बं च निहतं दृष्ट्वा चारुदेष्णं च माधवः ॥ ४४ ॥  
@@ -993,6 +1144,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Gada lying dead on the ground, his wrath became enhanced. The wielder of Sarnga and the discus and the mace then exterminated the Vrishnis and the Andhakas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1020,6 +1176,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hear, O king, what that conquerer of hostile towns, Vabhru of mighty energy and Daruka then said to Krishna, ‘O holy one, a very large number of men has been slain by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्निघ्नन्तं महातेजा बभ्रुः परपुरञ्जयः ॥ ४६ ॥  
@@ -1045,6 +1206,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Turn now to where Rama has gone. We wish to go there where he has proceeded.’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

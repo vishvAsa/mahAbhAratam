@@ -40,6 +40,11 @@ title = "13 महात्मानस्तु माम्"
 
 9.13 Those who, through their multitude of good acts, have taken refuge in Me and have been thery released from the bondage of evil - they understand My divine nature. They are high-souled. Knowing Me to be the immutable source of all beings, namely, as the Lord whose name, acts and nature are beyond thought and speech, and who has descended in a human form out of supreme compassion to rescue the good, - they worship Me with un unswerving mind. As I am extremely dear to them, without worshipping Me they are unable to find support for their mind, self and external organs. Thus they become devoted to Me as their sole object.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But the great-souled, Pārtha!, wedded to divine nature, ken Me the Origin of things, and the Inexhaustible, and worship Me with rapt minds.'footnote{Read Ṣāṇḍilya: Sūtras: 56, 57 and 58.}
+</details>
 </details>
 
 </div>
@@ -125,11 +130,28 @@ as well as of living beings. How;
 भूतादिं सर्वजगत्कारणमव्ययमविनाशिनं च,मामीश्वरं ज्ञात्वा भजन्ति सेवन्ते।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 महात्मान इति। हे पार्थ! महात्मानस्तु दैवीं प्रकृतिमाश्रिताः सन्तोऽनन्यमनसो भूत्वा भूतादिमव्ययं मां ज्ञात्वा भजन्ति। माम् ईश्वरम् , स्वात्मभूतमिति भावः। ‘आत्मन आकाशः सम्भूतः’ इत्यादिश्रुतिभ्यः आत्मनो भूतादित्वम्। न व्येति विक्रियत इत्यव्ययः, तम्। आत्मैवेश्वरो भूतादिरव्ययश्चेति ज्ञात्वा स्वात्मानं महात्मानो भजन्तीत्यर्थः॥१३॥
 
 [[४७६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Mahâtmans, O son of Prithâ, partaking of the nature of the Devas, worship Me with mind turned to no other,footnote{with the mind resting on Me, the Innermost Self, who am no other than their own Self.} knowing (Me) as the imperishable source of all beings.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+महात्मान इति । तुशब्दो ब्रह्मविदां मूढवैपरीत्यद्योतनार्थः । महात्मानः बहुजन्माराधितपरमेश्वरप्रसादातिशयात् सम्यङ्मृदितकषायत्वेन विषयग्रहवैमुख्यं प्राप्य सर्वदा प्रत्यक्प्रवणशीलत्वान्महानुत्कृष्ट आत्मा चित्तं येषां ते महात्मानः प्रसन्नचित्ताः केचिद्यतयो ब्रह्मविदः स्वयं दैवीं देवस्य परमात्मनः प्राप्तेरन्तरङ्गसाधनत्वादैवी तां प्रकृतिं संपत्तिं तीव्रमोक्षेच्छावैराग्यशमदमतितिक्षोपरमादिसत्त्वगुणपौष्कल्यलक्षणामाश्रिताः सन्तो मां भूतादिमव्ययं च ज्ञात्वा भूतादिर्भूतानामादिराविर्भूतिकारणं भूतादिरित्युक्तिः ऽतदनन्यत्वम्ऽ इति न्यायात् । कार्यस्य कारणमात्रत्वेन भूतानां पृथक्स्वरूपाभावाद्ब्रह्मणोऽद्वितीयत्वज्ञापनार्था कदल्यादेः कार्यनाशेन कारणस्यापि नाशदर्शनात्तद्भूद्भूतनाशाद्ब्रह्मणोऽपि नाशप्रसक्तौ तं वारयत्यव्ययमिति । ज्ञानेन वाऽज्ञानेन वा कारणनाशेन वा कार्यनाशेन वा स्वतो वाऽन्यतो वा येन केनापि न व्येतीत्यव्ययं नित्यं सर्वात्मकमद्वितीयमखण्डानन्दैकरसं मां परं ब्रह्म ज्ञात्वा श्रवणादिभिः स्वात्मना सम्यग्विज्ञायाऽनन्यमनसः । मनो नाम बुद्धिवृत्तिः न विद्यतेऽन्यो मद्व्यतिरिक्तो वृत्तेर्विषयत्वेन येषां तेऽनन्यमनसः वस्त्वन्तरदर्शनरहिताः सन्तो मां भजन्ति सर्वमिदमहं च ब्रह्मैवेत्यप्रतिबद्धवृत्त्या सदा सर्वं ब्रह्मैव पश्यन्तीत्यर्थः । तत एव महात्मान इति विशेषणमर्थवत् ।  
+एवमुत्तमानामुपास्तिप्रकारमुक्त्वाथ मध्यमानामुपास्तिप्रकारमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+महाऽऽत्मान इति । हे पार्थ ! मदाराधनलक्षणनिष्कामकर्मानुष्ठानतो महान्विशुद्धः आत्मा ऽन्तःकरणं येषां ते महाऽऽत्मानः । तुशब्दतो महदपरिच्छिन्नब्रह्मात्मभावारोहेच्छा द्योत्यते । साधनचतुष्टयसंपन्नाः पुरुषाः ‘ अभयं सत्त्वसंशुद्धिः ’ इत्यादिवक्ष्यमाणलक्षणां देवानां प्रकृतिं दैवीं प्रकृतिं शमदमद्याश्रद्धाऽऽदिस्वभावमाश्रिताः सन्तः अनन्यमनसः प्रत्यगनन्यत्वेन विद्यमाने परमपुरुषे मयि मनो येषां ते अनन्यमनसो भूत्वा परमकारणत्वेन महदादिभूतानामादिं महासत्तास्वभावत्वादव्ययं मां श्रुत्याचार्यदिनकरानुगृहीतवेदान्तज्ञानदृष्ट्या ज्ञात्वा अपरोक्षीकृत्य प्रत्यगभेदेन भजन्ति सेवन्त इत्यर्थः ।
 </details>
 </details>
 
@@ -150,6 +172,11 @@ as well as of living beings. How;
 **नेतर** इति। सत्यमेतत् तथापि देवानां स्वरूपकथनार्थमेतत्। तच्च
 द्वेषाभावोपपादनार्थमिति भावः। **देवा**नित्युत्तमजीवोपलक्षणम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But the Mahatmás, Partha, having divine nature know Me the cause of beings, and the undecaying, worship Me with the mind that is not given to other things.
+</details>
 </details>
 
 </div>
@@ -159,12 +186,36 @@ as well as of living beings. How;
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥9.13 -- 9.14॥ महात्मान इत्यादि विश्वतोमुखमित्यन्तम्। दैवीं; सात्विकीम्। यजन्तः; बाह्यद्रव्यादियागैः। अन्ये तु मा ज्ञानयज्ञेनैवोपासते। अतः केचित् एकतया ज्ञानतः; केचित् बहुधा; कर्मयोगात्। मत्परा एव सर्वे।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 9.13 See Comment under 9.15
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवमेकान्ततो मायाक्रोडीकृतानामासुरप्रकृत्याश्रितानां  
+वृत्तिं प्रतिपाद्य, विद्यानुगृहीतानां  
+प्रवृत्तिनिवृत्तिविषयशास्त्रोपदेशपात्रभूतानां  
+दैवप्रकृत्याश्रितानां प्रतिपिपादयिषुः परदैवप्रकृत्याश्रितानां  
+तावत्तां प्रतिपादयितुमाह -
+
+महात्मानस्तु मां पार्थ दैवीं प्रकृतिमाश्रिताः ।  
+भजन्त्यनन्यमनसो ज्ञात्वा भूतादिमव्ययम् ॥ १४ ॥
+
+प्रस्तावनाप्रतिपादितपरापरस्वरूपमय्याः परस्या देव्याः  
+प्रकृतिं दैवीं सम्यक् ज्ञानविवेकद्योतनशीलत्वात्  
+देवशब्दवाच्यानां संबन्धिनीं प्रकृतिं स्वभावम् आश्रितास्तु अत  
+एव महात्मानः उत्कृष्टस्वभावाः मां परमात्मानं भजन्ते  
+चतुर्विधया सेवया अनन्यमनसः  
+मद्व्यतिरिक्तवस्त्वन्तराभावप्ररूढप्रतिपत्तित्वात् मयि एवैकस्मिन् तत्त्वे  
+मनो येषां, ते तथाविधाः ज्ञात्वा च अनुष्ठानम् इति स्थितेः ।  
+कीदृशं मां विदित्वा भजन्ते । भूतादिं भूतानां  
+चेतनाचेतनानां मध्ये आदिं प्रथमं, तथा अव्ययं नित्यत्वात् न  
+मम क्षयो विद्यते इत्यर्थः । सर्वभूतानि आद्यन्तवन्ति, अहमादिरेव, न  
+अन्तवानिति अत्र तात्पर्यम् ॥ १४ ॥
 </details>
 </details>
 
@@ -253,6 +304,34 @@ divine; प्रकृतिम् nature; आश्रिताः refuged (in
 अनन्यमनसः with a mind devoted to nothing else; ज्ञात्वा having known;
 भूतादिम् the source of beings; अव्ययम् imperishable.Commentary Jnatva Bhutadimavyayam There is another interpretation -- knowing Me to be the source or the origin of beings and imperishable.Daivim Prakritim Divine or Sattvic nature. Those who are endowed with divine nature; and who possess selfrestraint; mercy; faith; purity; etc.Mahatmanah Or; the highsouled ones are those whose pure minds have been made by Me; as My special abode. I dwell in the pure minds of the highsouled ones. They have sincere devotion to Me. Those who possess divine Sattvic nature;
 who are endowed with a pure mind; and who have knowledge of the Self are Mahatmas.Bhutas All living beings; as well as the five elements.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But the great-souled ones taking to the divine nature, O Pārtha, worship Me with one-pointed devotion, knowing Me to be the cause of all beings and immutable.
+</details>
+
+<details><summary>Telang</summary>
+
+But the high-souled ones, O son of Prithâ! who are inclined to the godlike nature, knowing me as the inexhaustible source of (all) entities, worship me with minds not (turned) elsewhere. [^telang_9_p1_n1] [^telang_9_p1_n2] [^telang_9_p1_n3] [^telang_9_p1_n4] [^telang_9_p1_n5] [^telang_9_p1_n6] [^telang_9_p1_n7] [^telang_9_p1_n8] [^telang_9_p1_n9]
+
+[^telang_9_p1_n1]: I. e. by immediate consciousness, not mediately; 'not opposed to the sacred law,' i.e. like the Syena sacrifice for destroying a foe.
+
+[^telang_9_p1_n2]: Because he is untainted by anything. And therefore also the entities do not live in him, as said in the next sentence. See p. 80 supra.
+
+[^telang_9_p1_n3]: As space is untainted and unaffected by the air which remains in it, so am I by the entities.
+
+[^telang_9_p1_n4]: Supra, p. 58. Nature = the unperceived principle.
+
+[^telang_9_p1_n5]: Cf. p. 80 supra.
+
+[^telang_9_p1_n6]: I am not affected by the differences in the conditions of these entities.
+
+[^telang_9_p1_n7]: Viz. the supervision.
+
+[^telang_9_p1_n8]: Hope, viz. that some other deity will give them what they want; acts, vain as not offered to the supreme; knowledge, vain as abounding in foolish doubts, &c.
+
+[^telang_9_p1_n9]: Cf. p. 76 supra.
 </details>
 </details>
 

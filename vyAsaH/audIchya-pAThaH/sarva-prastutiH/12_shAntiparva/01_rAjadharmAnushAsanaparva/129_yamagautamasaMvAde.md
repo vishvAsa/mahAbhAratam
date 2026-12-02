@@ -29,6 +29,11 @@ title_full = "129 यम और गौतमका संवाद"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Like one that drinks nectar I am never satiated with listening to thee as thou speakest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नामृतस्येव पर्याप्तिर्ममास्ति ब्रुवति त्वयि।  
@@ -53,6 +58,11 @@ _युधिष्ठिरने कहा—_ भरतनन्दन! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As a person possessing a knowledge of self is never satiated with meditation, even so I am never satiated with hearing thee. Do thou, therefore, O grandsire, discourse once more upon morality. I am never satiated with drinking the nectar of thy discourse upon morality.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _युधिष्ठिरने कहा—_ भरतनन्दन! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old narrative of the discourse between Gotama and the illustrious Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -98,6 +113,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Gotama owned a wide retreat on the Paripatra hills. Listen to me as to how many years he dwelt in that abode. For sixty thousand years that sage underwent ascetic austerities in that asylum. One day, the Regent of the world, Yama, O tiger among men, repaired to that great sage of cleansed soul while he was engaged in the severest austerities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +140,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yama beheld the great ascetic Gotama of rigid penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +188,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The regenerate sage understanding that it was Yama who had come, speedily saluted him and sat with joined hands in an attentive attitude (waiting for his commands). The royal Dharma, beholding that bull among Brahmanas, duly saluted him (in return) and addressing him asked what he was to do for him.'
+
+"Gotama said, "By doing what acts does one liberate one's self from the debt One owes to one's mother and father?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं धर्मराजो दृष्ट्‌वैव सत्कृत्यैव द्विजर्षभम्।  
@@ -192,6 +224,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How also does one succeed in winning regions of pure bliss that are so difficult of attainment?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +262,11 @@ _तब गौतमने कहा—_ भगवन्! मनुष्य क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yama said, 'Devoting one's self to the duty of truth, and practising purity and penances one should ceaselessly worship one's mother and father.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपःशौचवता नित्यं सत्यधर्मरतेन च।  
@@ -244,6 +286,11 @@ _यमराजने कहा—_ ब्रह्मन्! मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should also perform Horse-sacrifices with presents in profusion unto the Brahmanas. By such acts one wins many regions (of felicity) of wonderful aspect.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

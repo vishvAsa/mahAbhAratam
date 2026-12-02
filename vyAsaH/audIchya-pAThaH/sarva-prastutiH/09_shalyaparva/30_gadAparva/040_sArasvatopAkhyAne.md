@@ -31,6 +31,11 @@ title_full = "040 आर्ष्टिषेण एवं विश्वाम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "Why did the adorable Arshtishena undergo the austerest of penances? How also did Sindhudwipa acquire the status of a Brahmana? How also did Devapi, O Brahmana, and how Vishvamitra, O best of men, acquire the same status? Tell me all this, O adorable one! Great is my curiosity to listen to all these."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमार्ष्टिषेणो भगवान् विपुलं तप्तवांस्तपः।  
@@ -62,6 +67,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! मुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Formerly, in the Krita age, O king, there was a foremost of regenerate persons called Arshtishena.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +122,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Residing in his preceptor's house, he attended to his lessons every day. Although, O king, he resided long in the abode of his preceptor, he could not still acquire the mastery of any branch of knowledge or of the Vedas. O monarch! In great disappointment, O king, the great ascetic performed very austere penances. By his penances he then acquired the mastery of the Vedas, to which there is nothing superior. Acquiring great learning and a mastery of the Vedas, that foremost of Rishis became crowned with success in that tirtha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स निर्विण्णस्ततो राजंस्तपस्तेपे महातपाः।  
@@ -158,6 +173,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then bestowed three boons on that place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महातेजा जगाम त्रिदिवं मुनिः।  
@@ -177,6 +197,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(He said), 'From this day, a person, by bathing in this tirtha of the great river (Sarasvati), shall obtain the great fruit of a horse sacrifice! From this day there will be no fear in this tirtha from snakes and wild beasts! By small exertions, again, one shall attain to great result here!' Having said these words, that Muni of great energy proceeded to heaven. Even thus the adorable Arshtishena of great energy became crowned with success. In that very tirtha in the Krita age, Sindhudwipa of great energy, and Devapi also, O monarch, had acquired the high status of Brahmanhood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +223,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly Kusika's son, devoted to ascetic penances and with his senses under control, acquired the status of Brahmanhood by practising well-directed austerities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा च कौशिकस्तात तपोनित्यो जितेन्द्रियः।  
@@ -217,6 +247,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There was a great Kshatriya, celebrated over the world, known by the name of Gadhi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +274,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He had a son born to him, of the name of Vishvamitra of great prowess. King Kausika became a great ascetic. Possessed of great ascetic merit, he wished to install his son Vishvamitra on his throne, himself having resolved to cast off his body. His subjects, bowing unto him, said, 'Thou shouldst not go away, O thou of great wisdom, but do thou protect us from a great fear!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +322,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, Gadhi replied unto his subjects, saying, 'My son will become the protector of the wide universe!' Having said these words, and placed Vishvamitra (on the throne), Gadhi, O king, went to heaven, and Vishvamitra became king. He could not, however, protect the earth with even his best exertions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा तु ततो गाधिर्विश्वामित्रं निवेश्य च।  
@@ -301,6 +346,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king then heard of the existence of a great fear of Rakshasas (in his kingdom).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +372,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With his four kinds of forces, he went out of his capital.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्ययौ नगराच्चापि चतुरङ्गबलान्वितः ।  
@@ -341,6 +396,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having proceeded far on his way, he reached the asylum of Vasishtha. His troops, O king, caused much mischief there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +428,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The adorable Brahmana Vasishtha, when he came to his asylum, saw the extensive woods in course of destruction. That best of Rishis, Vasishtha, O king, became angry, O monarch, with Vishvamitra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददृशेऽथ ततः सर्वं भज्यमानं महावनम्।  
@@ -394,6 +459,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He commanded his own (homa) cow, saying, 'Create a number of terrible Savaras!' Thus addressed, the cow created a swarm of men of frightful visages.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सृजस्व शबरान् घोरानिति स्वां गामुवाच ह।  
@@ -414,6 +484,13 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These encountered the army of Vishvamitra and began to cause a great carnage everywhere. Seeing this, his troops fled away.
+
+Vishvamitra, the son of Gadhi, however, regarding ascetic austerities highly efficacious, set his heart upon them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +518,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this foremost of tirthas of the Sarasvati, O king, he began to emaciate his own body by means of vows and fasts with fixed resolve. He made water and air and (the fallen) leaves of trees his food. He slept on the bare ground, and observed other vows (enjoined for ascetics).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +576,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods made repeated attempts for impeding him in the observance of his vows. His heart, however, never swerved from the vows (he had proposed to himself).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असकृत्तस्य देवास्तु व्रतविघ्नं प्रचक्रिरे ॥ २५ ॥  
@@ -520,6 +607,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, having practised diverse kinds of austerities with great devotion, the son of Gadhi became like the Sun himself in effulgence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परेण यत्नेन तप्त्वा बहुविधं तपः ॥ २६ ॥  
@@ -545,6 +637,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The boon-giving Grandsire, of great energy, resolved to grant Vishvamitra, when he had become endued with ascetic merit, the boon the latter desired. The boon that Vishvamitra solicited was that he should be permitted to become a Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +724,13 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Brahma the Grandsire of all the worlds, said unto him, 'So be it.' Having by his austere penances acquired the status of Brahmanhood, the illustrious Vishvamitra, after the attainment of his wish, wandered over the whole Earth like a celestial. Giving away diverse kinds of wealth in that foremost of tirthas, Rama also cheerfully gave away milch cows and vehicles and beds, ornaments, and food and drink of the best kinds, O king, unto many foremost of Brahmanas, after having worshipped them duly.
+
+Then, O king, Rama proceeded to the asylum of Vaka which was not very distant from where he was, that asylum in which, as heard by us, Dalvya Vaka had practised the austerest of penances."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

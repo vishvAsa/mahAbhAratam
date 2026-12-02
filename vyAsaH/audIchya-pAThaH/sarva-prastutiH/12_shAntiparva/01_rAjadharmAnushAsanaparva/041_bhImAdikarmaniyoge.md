@@ -29,6 +29,11 @@ title_full = "041 राजा युधिष्ठिरका धृतरा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'The royal son of Kunti, freed from grief and the fever of his heart, took his seat, with face eastwards, on excellent seat made of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृतीनां च तद् वाक्यं देशकालोपबृंहितम्।  
@@ -61,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On another seat, beautiful and blazing and made of gold, sat with face directed towards him, those two chastisers of foes, viz., Satyaki and Vasudeva. Placing the king in their midst, on his two sides sat Bhima and Arjuna upon two beautiful seats adorned with gems.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्याः पाण्डुसुता नूनं येषां ब्राह्मणपुङ्गवाः।  
@@ -81,6 +91,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon a white throne of ivory, decked with gold, sat Pritha with Sahadeva and Nakula.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुग्राह्या वयं नूनं भवतामिति मे मतिः।  
@@ -100,6 +115,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sudharman, and Vidura, and Dhaumya, and the Kuru king Dhritarashtra, each sat separately on separate seats that blazed with the effulgence of fire. Yuyutsu and Sanjaya and Gandhari of great fame, all sat down where king Dhritarashtra had taken his seat. The righteous-souled king, seated there, touched the beautiful white flowers, Swastikas, vessels full of diverse articles, earth, gold, silver, and gems, (that were placed before him).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +161,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then all the subjects, headed by the priest, came to see king Yudhishthira, bringing with them diverse kinds of auspicious articles. Then earth, and gold, and many kinds of gems, and all the things in profusion that were necessary for the performance of the coronation rite, were brought there. There were golden jars full to the brim (with water), and those made of copper and silver and earth, and flowers, and fried paddy, and Kusa grass, and cow's milk, and (sacrificial) fuel consisting of the wood of Sami, Pippala, and Palasa, and honey and clarified butter and (sacrificial) ladles made of Udumvara, and conches adorned with gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि चाहमनुग्राह्यो भवतां सुहृदां तथा।  
@@ -161,6 +186,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the priest Dhaumya, at the request of Krishna, constructed, according to rule, an altar gradually inclining towards the cast and the north.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +220,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Causing the high-souled Yudhishthira then, with Krishna the daughter of Drupada, to be seated upon a handsome seat, called Sarvatobhadra, with firm feet and covered with tiger-skin and blazing with effulgence, began to pour libations of clarified butter (upon the sacrificial fire) with proper mantras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञाप्याथ तान् राजा यथेष्टं गम्यतामिति ॥ ८ ॥  
@@ -218,6 +253,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then he of Dasaratha's race, rising from his seat, took up the sanctified conch, poured the water it contained upon the head of that lord of earth, viz., Yudhishthira, the son of Kunti.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +303,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The royal sage Dhritarashtra and all the subjects also did the same at the request of Krishna. The son of Pandu then, with his brothers, thus bathed with the sanctified water of the conch, looked exceedingly beautiful. Then Panavas and Anakas and drums were beaten.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलस्य परिमाणे च भक्तवेतनयोस्तथा।  
@@ -282,6 +327,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Yudhishthira the just duly accepted the gifts made unto him by the subjects. Always giving away presents in profusion in all his sacrifices, the king honoured his subjects in return. He gave a thousand nishkas unto the Brahmanas that uttered (especial) benedictions on him. All of them had studied the Vedas and were endued with wisdom and good behaviour. Gratified (with gifts), the Brahmanas, O king, wished him prosperity and victory, and with voice melodious like that of swans, uttered his praises, saying, 'O Yudhishthira of mighty arms, by good luck, O son of Pandu, victory has been thine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +379,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By good luck, O thou of great splendour, thou hast recovered thy position through prowess. By good luck, the wielder of Gandiva, and Bhimasena, and thyself, O king, and the two sons of Madri, are all well, having slain your foes and escaped with life from the battle, so destructive of heroes. Do thou, O Bharata, attend without delay to those acts that should next be done.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवं समीपस्थं नित्यमेव समादिशत्।  
@@ -348,6 +403,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus adored by those pious men, king Yudhishthira the just, with his friends, became installed on the throne of a large kingdom, O Bharata!'" [^g12_12_41_1_n1] [^g12_12_41_1_n2]
+
+[^g12_12_41_1_n1]: The priest of the Kauravas.
+
+[^g12_12_41_1_n2]: Sami is the Acacia suma; Pippala is the Piper longum; and Palasa is the Butea frondosa. Udumvara is the Ficus glomerata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

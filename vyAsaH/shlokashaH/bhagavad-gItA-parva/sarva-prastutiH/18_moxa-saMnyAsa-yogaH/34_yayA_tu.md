@@ -40,6 +40,11 @@ title = "34 यया तु"
 
 18.34 That Dhrti by which a person who, desirous of fruits, i.e., through intense attachment holds fast to duty, desires, and wealth, is of the nature of Rajas. By the terms 'Dharma-kam'artha,' the activities of the mind, vital force and senses as a means for the attainment of Dharma (duty) Kama (pleasure) and Artha (wealth) are signified. Even in the expression, 'One desirous of fruits,' that term indicates duty, desire and wealth, on account of the Rajasika nature of the aspirant. Therefore, what is said amounts to this: the Dhrti by which one maintains activities of the mind etc., with the purpose of attaining duty; desire and wealth, is of the nature of Rajas.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is Rājasa-Purpose, Pārtha! by which,—from motives of attachment and fruit—, Dharma, pleasures and wealth are maintained.'
+</details>
 </details>
 
 </div>
@@ -103,9 +108,27 @@ dhrtih, firmness; is rajasi, born of rajas.
 नित्यं कर्तव्यतयावधारयति नतु मोक्षं कदाचिदपि। धृतिः सा पार्थ; राजसी।
 </details>
 
+
 <details><summary>रामरायः - ३४</summary>
 
 ययेति। हे अर्जुन ! पुरुषो यया धृत्या तु धर्मकामार्थान् धारयते, प्रसङ्गेन फलाकाङ्क्षी च भवति, हे पार्थ ! सा धृतिः राजसी भवति। अर्थो धनम्। प्रसङ्गेन धर्मादिधारणप्रसङ्गेनेत्यर्थः। फलाकाङ्क्षी सन् धर्मकामार्थसिद्ध्यर्थं मनःप्राणेन्द्रियक्रिया यया धारयति पुरुषः सा धृती राजसीत्यर्थः। न च धर्मकामार्थान् मनसि कर्तव्यरूपानवधारयतीत्येवाचार्यैर्भाषितमिति वाच्यम् ; मनस्यवधारणस्यैव मानसिकचेष्टाधारणत्वात् , तत्पूर्वकत्वाच्च प्राणेन्द्रियचेष्टाधारणस्य, तस्माद् भाष्यार्थसिद्ध एव मदुक्तार्थः॥३४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But the firmness with which one holds fast to dharma and pleasures and wealth, desirous of the fruit of each on its occasion, that firmness, O Pârtha, is Râjasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ययेति । तुशब्दोऽन्यव्यावृत्त्यर्थः । यया तु धृत्या पुरुषो धर्मकामार्थान् धर्ममर्थं कामं च प्राधान्येन धारयते धरति न विमुञ्चति प्रसङ्गेन. धर्मादीनां प्रसक्तौ संपादनकाले फलाकाङ्क्षी भवति सा धर्मादीनां धात्री धृतिः राजसी ।  
+तामसीं धृतिमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ययेति । हे अर्जुन ! धर्मश्च कामश्चार्थश्च तान् धर्मकामार्थान् मनसि कर्तव्यरूपान्न्यया धृत्या धारयते, यः पुरुषः प्रसङ्गेन फलाकाङ्क्षी च भवति, हे पार्थ ! तस्य सा धृतिः राजसी स्मृता ।  
+तामसीं धृतिमाह—
 </details>
 </details>
 
@@ -122,6 +145,11 @@ dhrtih, firmness; is rajasi, born of rajas.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.34॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+That Dhriti by which he holds up the thoughts of Dharma, Kama and Artha, and with great attachment wishes for the fruits, that Dhriti, O Partha, is of the Râjasa character.
 </details>
 </details>
 
@@ -211,6 +239,11 @@ pleasure and wealth, and conseently desiring the fruits \[of action\]-that conte
 18.34 यया (by) which; तु but; धर्मकामार्थान् Dharma (duty); desire and wealth; धृत्या by firmness; धारयते holds; अर्जुन O Arjuna; प्रसङ्गेन on account of attachment; फलाकाङ्क्षी desirous of the fruit of action;
 धृतिः firmness; सा that; पार्थ O Arjuna; राजसी Rajasic
 (passionate).Commentary The man of Rajasic firmness imagines that he will achieve the threefold aim of life and clings to it passionately. He is desirous of getting the rewards of his actions. He endeavours to attain Dharma; wealth and pleasure. The firmness of such a person is Rajasic or passionate.Now listen; O Arjuna; to the third kind of firmness -- the Tamasic type.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But the tenacity by which one holds fast to duty, pleasure and wealth, desiring their fruit because of attachment, is Rajasika, O Pārtha.
 </details>
 </details>
 

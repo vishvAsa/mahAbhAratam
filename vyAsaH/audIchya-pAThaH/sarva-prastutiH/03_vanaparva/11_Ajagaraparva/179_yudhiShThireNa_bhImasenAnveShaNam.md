@@ -29,6 +29,11 @@ title_full = "179 भीमसेन और सर्परूपधारी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "And the powerful Bhimasena, having thus come under the power of the snake, thought of its mighty and wonderful prowess; and said unto it, 'Be thou pleased to tell me, O snake, who thou art. And, O foremost of reptiles, what wilt thou do with me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भीमसेनस्तेजस्वी तथा सर्पवशं गतः  
@@ -63,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am Bhimasena, the son of Pandu, and next by birth to Yudhishthira the just. And endued as I am with the strength of ten thousand elephants, how hast thou been able to overpower me? In fight have been encountered and slain by me innumerable lions, and tigers, and buffaloes, and elephants. And, O best of serpents, mighty Rakshasas and Pisachas, and Nagas, are unable to stand the force of my arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +162,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Art thou possessed of any magic, or hast thou received any boon, that although exerting myself, I have been overcome by thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निगृह्यैनं महाबाहुं ततः स भुजगस्तदा  
@@ -203,6 +218,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Now I have been convinced that the strength of men is false, for, O serpent, by thee hath such mighty strength of men been baffled.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा त्विदं मया प्राप्तं सर्परूपमरिंदम  
@@ -222,6 +242,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "When the heroic Bhima of noble deed had said this, the snake caught him, and coiled him all round with his body, having thus subdued that mighty-aimed one, and freed his plump arms alone, the serpent spake these words, 'By good fortune it is that, myself being hungry, after long time the gods have to-day destined thee for my food; for life is dear unto every embodied being, I should relate unto thee the way in which I have come by this snake form. Hear, O best of the pious, I have fallen into this plight on account of the wrath of the Maharhis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +274,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Now desirous of getting rid of the curse, I will narrate unto thee all about it. Thou hast, no doubt, heard of the royal sage, Nahusha. He was the son of Ayu, and the perpetuator of the line of thy ancestors. Even I am that one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषो नाम राजर्षिर्व्यक्तं ते श्रोत्रमागतः  
@@ -268,6 +298,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For having affronted the Brahmanas I, by (virtue of) Agastya's malediction, have come by this condition. Thou art my agnate, and lovely to behold,--so thou shouldst not be slain by me,--yet I shall to-day devour thee! Do thou behold the dispensation of Destiny! And be it a buffalo, or an elephant, none coming within my reach at the sixth division of the day, can, O best of men, escape. And, O best of the Kurus, thou hast not been taken by an animal of the lower order, having strength alone,--but this (hath been so) by reason only of the boon I have received.
+
+As I was falling rapidly from Sakra's throne placed on the front of his palace, I spake unto that worshipful sage (Agastya), 'Do thou free me from this curse.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +332,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereat filled with compassion, that energetic one said unto me, 'O king, thou shall be freed after the lapse of some time.' Then I fell to the earth (as a snake); but my recollection (of former life) did not renounce me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वां चेदवध्यं दायादमतीव प्रियदर्शनम्  
@@ -319,6 +361,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And although it be so ancient, I still recollect all that was said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +554,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the sage said unto me, That person who conversant with the relation subsisting between the soul and the Supreme Being, shall be able to answer the questions put by thee, shall deliver thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं परमदुष्कर्मा वसामि निरयेऽशुचौ  
@@ -546,6 +598,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, taken by thee, strong beings superior to thee, shall immediately lose their strength, I heard these words of those compassionate ones, who felt attached unto me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +649,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then the Brahmanas vanished. Thus, O highly effulgent one, having become a serpent, I, doing exceedingly sinful acts, live in unclean hell, in expectation of the (appointed) time.' The mighty-armed Bhimasena addressed the serpent, saying, 'I am not angry, O mighty snake,--nor do I blame myself. Since in regard to happiness and misery, men sometimes possess the power of bringing and dismissing them, and sometimes do not.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य दैवोपघाताद्धि भुजवीर्यव्यपाश्रयम्  
@@ -611,6 +673,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore one should not fret one's mind. Who can baffle destiny by self-exertion? I deem destiny to be supreme, and self-exertion to be of no avail.
+
+Smitten with the stroke of destiny, the prowess of my arms lost, behold me to-day fallen unto this condition without palpable cause. But to-day I do not so much grieve for my own self being slain, as I do for my brothers deprived of their kingdom, and exiled into the forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +701,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This Himalaya is inaccessible, and abounds with Yakshas and the Rakshasas, And searching about for me, they will be distracted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिमवांश्च सुदुर्गोऽयं यक्षराक्षससंकुलः  
@@ -651,6 +725,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hearing that I have been killed, (my brothers) will forego all exertion, for, firm in promise, they have hitherto been controlled by my harsh speech, I being desirous of gaining the kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +762,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or the intelligent Arjuna (alone), being versed in every lore, and incapable of being overcome by gods and Rakshasas and Gandharvas, will not be afflicted with grief. That mighty-armed and exceedingly powerful one is able single-handed to speedily pull down from his place even the celestials. What shall I say of the deceitfully gambling son of Dhritarashtra, detested of all men, and filled with haughtiness and ignorance!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा नार्जुनो धीमान् विषादमुपयास्यति  
@@ -702,6 +786,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And I also grieve for my poor mother, affectionate to her sons, who is ever solicitous for our greatness in a large measure than is attained by our enemies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -763,6 +852,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O serpent, the desire that forlorn one had in me will all be fruitless in consequence of my destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः कथं त्वनाथाया मद्विनाशाद् भुजङ्गम  
@@ -789,6 +883,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And gifted with manliness, the twins, Nakula and Sahadeva, following their elder brother (me), and always protected by the strength of my arms, will, owing to my destruction, be depressed and deprived of their prowess, and stricken with grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलः सहदेवश्च यमौ च गुरुवर्तिनौ  
@@ -809,6 +908,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is what I think.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भविष्यतो निरुत्साहौ भ्रष्टवीर्यपराक्रमौ  
@@ -828,6 +932,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this way Vrikodara lamented profusely. And being bound by the body of the snake, he could not exert himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -855,6 +964,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"On the other hand, Kunti's son, Yudhishthira, (seeing) and reflecting on dreadful ill omens, became alarmed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्तु कौन्तेयो बभूवास्वस्थचेतनः ।  
@@ -875,6 +989,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Terrified by the blaze of the points of the horizon, jackals stationing themselves on the right of that hermitage, set up frightful and inauspicious yells.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारुणं ह्यशिवं नादं शिवा दक्षिणतः स्थिता।  
@@ -894,6 +1013,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And ugly Vartikas as of dreadful sight, having one wing, one eye, and one leg, were seen to vomit blood, facing the sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1043,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the wind began to blow dryly, and violently, attracting grits. And to the right all the beasts and birds began to cry. And in the rear the black crows cried, 'Go!' 'Go!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -971,6 +1100,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And momentarily his (Yudhishthira's) right arm began to twitch, and his chest and left leg shook (of themselves). And indicating evil his left eye contracted spasmodically.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृदयं चरणश्चापि वामोऽस्य परितप्यति।  
@@ -996,6 +1130,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, O Bharata, the intelligent Yudhishthira the just, inferring some great calamity (to be imminent), asked Draupadi, saying, 'Where is Bhima?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजोऽपि मेधावी मन्यमानो महद् भयम्।  
@@ -1015,6 +1154,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereat Panchali said that Vrikodara had long gone out.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1036,6 +1180,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing this, that mighty-armed king set out with Dhaumya, after having said unto Dhananjaya, "Thou shouldst protect Draupadi.' And he also directed Nakula and Sahadeva to protect the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपद्या रक्षणं कार्यमित्युवाच धनंजयम्।  
@@ -1055,6 +1204,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And issuing from the hermitage that lord, Kunti's son, following the footprints of Bhimasena, began to search for him in that mighty forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1101,6 +1255,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on coming to the east, he found mighty leaders of elephant-herds (slain) and saw the earth marked with Bhima's (foot-prints).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मृगसहस्राणि मृगेन्द्राणां शतानि च।  
@@ -1143,6 +1302,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then seeing thousands of deer and hundreds of lions lying in the forest, the king ascertained his course. And on the way were scattered trees pulled down by the wind caused by the thighs of that hero endued with the speed of the wind as he rushed after the deer. And proceeding, guided by those marks, to a spot filled with dry winds and abounding in leafless vegetables, brackish and devoid of water, covered with thorny plants and scattered over with gravel, stumps and shrubs and difficult of access and uneven and dangerous, he saw in a mountain cavern his younger brother motionless, caught in the folds of that foremost of snakes."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

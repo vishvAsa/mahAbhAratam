@@ -61,6 +61,11 @@ the fruition, of Vedic injunctions like 'Let sacrifice be made to Indra' and 'Le
 'From that faith he gets the objects of his desire, granted in reality by Me alone' (7.21 - 22); and also 'I am the enjoyer and the only Lord of all sacrifices' (9.24). I am the knower of the Vedas; I know the Veda that speaks about Me. The sense is that he who speaks of the meaning of the Vedas as otherwise than this import, is not the knower of the Vedas.
 Therefore, listen from Me alone the meaning or the essene of the Vedas.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Verily am I enshrined in the hearts of all; from Me is memory, wisdom, and deprivation. And I, by all the Vedas, am to be known; I the Maker of the ends of the Vedas; and I too am the Veda-knower.'
+</details>
 </details>
 
 </div>
@@ -180,6 +185,7 @@ succeeding chapters, the Lord says:
 अतः साधूक्तं ब्रह्मणो हि प्रतिष्ठाहमित्यादि।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 सर्वस्येति। अहं सर्वस्य हृदि सन्निविष्टश्च। मत्तः सर्व(ज्ञ)स्य स्मृतिर्ज्ञानमपोहनं च भवति। अहमेव सर्वैर्वेदैश्च वेद्यः। अहमेव वेदान्तकृत्। अहमेव वेदविच्च भवामीति शेषः। सन्निविष्टः सम्यङ् निविष्टः प्रविष्टः, प्रविश्य स्थितः इति यावत्। ननु सर्वव्यापिनश्चैतन्य- रूपेश्वरस्य कः पुनरपरः प्रवेशः इत्यत आह— आत्मा सन्निति। आत्मरूपेणेत्यर्थः। ‘अनेन जीवेनात्मनाऽनुप्रविश्य’ इति श्रुतेरिति भावः। शुद्धचैतन्यात्मना सर्वत्रावस्थितोऽपीश्वरः अन्तःकरणावच्छिन्नचैतन्यरूपेण प्रतिबिम्बरूपेण वा प्राणिनां बुद्धौ प्रविष्ट इति प्रतिष्ठितं वेद’ इति श्रुतिमाश्रित्याह— प्रविष्ट इति। तत्त्वम्। एतेनेश्वरादर्थान्तरं जीव इति परास्तम्। न चान्तर्यामिरूपेणेश्वरो जीवस्य बुद्धौ प्रविष्ट इति जीवादर्थान्तरमेवेश्वर इति वाच्यम् ; हृदि प्रविष्टस्य जीवान्येश्वरस्यानुपलम्भात्। न च नियमनादिभिर्लिङ्गैरनुमेय इति वाच्यम् ; प्रतीच एव नियमनादिसम्भवात्। न च स्वयमेव स्वस्य कथं नियामक इति वाच्यम् ; प्रत्यगात्मनः प्रमातृनियमनसम्भव इत्यदोषात्। न च प्रत्यगात्मैव प्रमातेति वाच्यम् ; अन्तःकरणोपहितस्य प्रत्यगात्मत्वम् , तदवच्छिन्नस्य (तद्विशिष्टस्य) चैतन्यस्य प्रमातृत्वमिति कल्पितभेदसत्त्वात्। न च विशेष्य- चैतन्यांशेऽभेद एवेति वाच्यम् ; तत्र नियमनादेरप्यभावात्। न च प्रत्यगात्मैवान्तर्यामीश्वरो जीवाद्भिन्न इति वाच्यम् ; जीवस्यैव स्वस्वरूपत्वात् प्रत्यगात्मनः। न च ‘गुहां प्रविष्टौ परमे परार्ध्ये’ इति, ‘द्वा सुपर्णा’विति, ‘ज्ञाज्ञौ द्वावजा’विति च श्रुतयो जीवेश्वरयोर्द्वयोर्गुहाहितत्वं ब्रुवन्तीति वाच्यम् ; एकस्यैव चैतन्यस्यान्तःकरणे उपहितत्वरूपेण विशिष्टत्वरूपेण द्वेधा प्रवेशः; अथवा बिम्बत्वरूपेण प्रतिबिम्बत्वरूपेण द्वेधा प्रवेश इति विवक्षितत्वात्। न च केनचित् स्वस्मादन्येनेश्वरेण प्रयुक्त इव जीवोऽनुभवति संसारमिति वाच्यम् ; अविद्यावस्थायां जीवो नात्मानं प्रत्यञ्चं मन्यते। असंसारी हि प्रत्यगात्मा क्षेत्रज्ञः, किन्तु संसारिणं प्रमातारमेव मन्यते। ततश्च साक्षिणा स्वेनैव प्रत्यगात्मना नियमितोऽपि परेण नियमितोऽहमिति प्रत्येति। स्वयमपि प्रत्यगात्मा हि जीवस्याज्ञानतः परोक्षकल्पतयाऽवतिष्ठते। अत एव स्वात्मभूतमपि प्रत्यञ्चं परोक्षेश्वरं मन्यन्ते मूढाः, द्वैतिनश्च तार्किकादयः। तस्मात् प्रत्यगात्मनः क्षेत्रज्ञादर्थान्तरं न भवत्यन्तर्यामीश्वरः, यमन्तर्यामिब्राह्मणादयः प्रतिपादयन्ति। 
@@ -214,6 +220,23 @@ succeeding chapters, the Lord says:
 
 वेदान्तकृदित्यस्यापि वेदफलप्रदातेत्यर्थोऽप्ययुक्त एव, वेदोक्तकर्मफलप्रदातेत्यर्थस्य लाक्षणिकत्वात्। केवलवेदस्य फला- भावाच्च। ‘वेदाक्षराणि यावन्ति पठितानि द्विजोत्तमैः। तावन्ति हरिनामानि कीर्तितानि न संशयः॥’ इति स्मृतेश्चोच्चार्यमाणवेदस्यैव फलवत्त्वप्रतिपादनपरत्वम् , न केवलवेदस्य। किञ्च करोतीति कृदित्यस्य दातेत्यर्थवर्णनमपि व्याकरणविरुद्धम्। यच्च वेदान्तशब्दस्यो- पनिषत्परत्वे प्रकृतासङ्गतमिति वेदान्तदेशिकः, तदसत् , विभूतिकथनप्रस्तावे वेदान्तसम्प्रदायकृत्त्वविभूतिवर्णनस्यापि सङ्गतत्वात् ॥१५॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And I am seated in the hearts of all: from Me are memory, knowledge, as well as their loss; it is I who am to be known by all the Vedas, I am indeed the author of the Vedânta as well as the knower of the Vedas.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सर्वस्येति । ‘ममैवांशो जीवलोके जीवभूतः’ इति, ‘ईश्वरो जीवकलया प्रविष्टः’ इत्युक्तरीत्या सर्वस्य च ब्रह्मादिस्तम्बान्तस्य प्राणिजातस्य ! चकारः सन्निवेशस्य सर्वसमत्वसूचनार्थः ! हृदि बुद्धिगुहायामहं परमात्मा क्षेत्रज्ञरूपेण सन्निविष्टः सन्निहितो भूत्वा तिष्ठामि । अतः प्राणिवर्गः सर्वोऽहमेवेत्यर्थः । एतेन भेददृष्टेरनवकाश इति सूचितम् । एवं सर्वं परमेश्वर एवेति सर्वत्र तद्बुद्ध्या परमेश्वरोपास्तिं कुर्वतां तामकुर्वतां च फलमाह—मत्त इति । मत्तः परमेश्वरादेव मदुपास्त्या शुद्धात्मनां शास्त्राचार्यानुग्रहात्स्मृतिः, ‘स आत्मा तत्त्वमसि’इति श्रीगुरुभिर्यो निर्विशेषस्त्रिविधपरिच्छेदशून्य आत्मा त्वमिति बोधितः स एवाहमिति तस्मिन्नेवात्मनि स्वात्मत्वस्मृतिः, सर्वमिदमहं च ब्रह्मैवेति सर्वस्य स्वस्य च ब्रह्ममात्रत्वज्ञानं च भवति । मदुपास्तिविहीनानां मलिनबुद्धीनां रागादिदोषदुष्टानां मत्तएवेश्वरात्तदपोहनं तयोः स्मृतिज्ञानयोरपोहनमसंभवश्च भवति । किंच वेदान्तकृत् ‘यो ब्रह्माणं विदधाति पूर्वं यो वै वेदांश्च प्रहिणोति तस्मै’ इति श्रवणाद्ब्रह्मणे वेदान्तानुग्रहकर्ताहमेव । यद्वा लोके शिष्येभ्य आचार्यरूपेण वेदान्तार्थप्रकाशनकर्ताहमेव । वेदवित् वेदार्थं ब्रह्म निर्विशेषं मदनुग्रहाद्गुर्वनुग्रहाच्च यः स्वात्मना वेत्ति स वेदवित् ब्रह्मैवेत्याहमेव । सर्वस्य चाहं हृदि सन्निविष्ट इति सर्वस्य प्राणिमात्रस्यात्मव्याप्त्या स्वमात्रत्वे सिद्धे वेदान्तकृद्वेदविदेव चाहमिति विशेषोक्तिर्मूढानाममूढानां च वेदान्तोपदेष्टरि गुरौ च ब्रह्मविद्यापि च परमेश्वरत्वबुद्धिरवश्यं कर्तव्येति बोधनार्था । यदादित्यगतं तेज इत्यादिना मुमुक्षूपासार्थं स्वविभूतौ प्रतिपादितायां सत्यामिदमेव परमेश्वरस्य पारमार्थिकं रूपमिति प्राप्ते स्वयाथात्म्यं बोधयितुमाह—वेदैरिति । ‘सर्वे वेदा यत्पदमामनन्ति’ इति न्यायेन सर्वैरृगादिभिर्वेदैर्वेदान्तैर्वेद्यः ‘सत्यं ज्ञानमनन्तं ब्रह्म’ ‘विज्ञानमानन्दं ब्रह्म’ ‘आनन्दो ब्रह्म’ ‘तदेतद्ब्रह्मापूर्व’ ‘अस्थूलमनण्वह्रस्वमप्राणममुखमश्रोत्रमवागमनोऽतेजस्कमचक्षुष्कमनामगोत्रं’ ‘अशब्दमस्पर्शमरूपमव्ययं’ ‘निष्कलं निष्क्रियं शान्तं’ ‘नित्यं शुद्धं बुद्धं मुक्तं सत्यं सूक्ष्मं परिपूर्णमद्वयं सदानन्दचिन्मात्रं शान्तं चतुर्थं मन्यन्ते स आत्मा स विज्ञेयः’ ‘तत्त्वमसि’ इत्यादिभिर्ज्ञातव्यो यो निर्विशेषनित्यशुद्धबुद्धमुक्तस्वभावः सच्चिदानन्दैकरसोऽद्वितीयः परमात्मा स एवाहं परमार्थतो नैवैष उक्तलक्षणो मायोपाधिक इत्यर्थः ।  
+विचक्षणानां युक्तिकुशलानां सूक्ष्मबुद्धीनामेव मुमुक्षूणां शुद्धात्मनां विवेकवैराग्यसिद्धये संसारं वृक्षत्वेन वर्णयित्वा, तदारूढानामविवेकिनामविरक्तानां मूढानां पतनं विना न कदापि च मोक्षफलं सिध्यतीत्यतो विवेकोत्थितवैराग्यखड्ङ्गेनैनं वृक्षं छित्त्वा, सदसद्विचिय परं तत्त्वं ज्ञातव्यमिति तज्ज्ञाने प्रवृत्तिसिद्धये ब्रह्मविदां ब्रह्मप्राप्तिं तत्प्राप्तिसाधनं तत्फलं च निरूप्याधुना तेषां ज्ञातव्यस्य ब्रह्मणः स्वरूपमतन्निरासपूर्वकं बोधयति त्रिभिः । तत्राद्येन परस्य ब्रह्मणः पुरुषोत्तमत्वमपेक्ष्य पुरुषोत्तमत्वं तौ पुरुषौ प्रकृतितत्कार्यलक्षणावुपाधी निर्दिशति । यदपवादेन ब्रह्मणोऽसंसारित्वं निर्विशेषत्वं शुद्धत्वं नित्यमुक्तत्वमद्वितीयत्वं च सिध्यति तदाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सर्वस्येति । सर्वस्य ब्रह्मादिस्तम्बान्तप्राणिजातस्य हृदि अन्तःकरणे सद्भावाभावप्रकाशकत्वेन तद्गतगुणदोषास्पृष्टत्वेन च यतः परमेश्वरो ऽहं संनिविष्टः अतो मत्तः परमेश्वरादेव पुण्यकर्मणां पुरुषाणां स्वस्वकर्मानुरोधेन जन्मान्तरादावनुभूतपदार्थस्मृतिरात्मानात्मयाथाऽऽत्म्यज्ञानं च प्रादुर्भवति, पापकर्मणां स्वकृतकर्मानुरोधेन स्मृतिज्ञानयोरपोहनं च भवति । सर्वैर्वेदैश्च, चशब्दात् निखिलशास्त्रपुराणेतिहासैरहं परमेश्वरो वेद्यो वेदितव्यो भवामि ; किं च वेदान्तकृद्वेदान्तसंप्रदायप्रवर्तकज्ञानप्रदत्वात् ब्रह्मादिस्तम्बान्तदेशिको ऽहमेव वेदवित् निरङ्कुशसर्वज्ञत्वादित्यर्थः ।  
+‘यदादित्यगतं तेजः’ इत्यादिना विशिष्टोपाधितो विभूतिसंक्षेप उक्तः । इदानीं सर्ववेदान्तसिद्धान्तार्थं निष्कलं पुरुषोत्तमभावं क्षराक्षरातीतत्वेन प्रतिपादयति—द्वाविति त्रिभिः ।
+</details>
 </details>
 
 </div>
@@ -237,6 +260,11 @@ succeeding chapters, the Lord says:
 युक्तिसूत्रकृद्वेदार्थनिर्णयार्थयुक्तिसूचकवाक्यकृत्। स कालक इति
 द्वितीयेन कलधातोर्ज्ञानाद्यर्थतया
 प्रसिद्धत्वान्निगदव्याख्यानमेतदित्याचष्टे।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+- And I am seated in the heart of every being; from Me proceed memory, perception and misapprehension; what is by all the Vėdas made known is I alone; He who has made known the conclusions of the Vedas is Myself; I alone possess the full knowledge of what the Vedas import.
 </details>
 </details>
 
@@ -376,6 +404,16 @@ I; एव even; वेद्यः to be known; वेदान्तकृत�
 वेदवित् the knower of Vedas; एव even; च and; अहम् I.Commentary I am seated in the hearts of all sentient beings as their innermost Self.
 Therefore from Me; the Self of all beings; are memory; knowledge and their loss. Righteous persons have knowledge and memory as a result of virtuous deeds. Sinful persons have loss of memory and knowledge as a result of vicious deeds. Virtue promotes peace and hence intellectual powers.Apohanam Loss (destruction or absence) of memory and knowledge;
 as also of the reasoning faculty. The loss of memory and knowledge is due to lust; anger; grief and delusion.Smriti Memory. It is a special modification of the mind (Antahkarana Vritti) born of the Samskaras that causes the revival of the past experiences or enjoyments of sensual objects of this life in a worldy man who has not practised Yoga. A Yogi gets revival of experiences of his past lives and transcendental knowledge that is beyond time; space and causation and visible nature.I am the central topic of the Vedas. To understand the Vedas is to Know Me. I; the Supreme Being; am to be known in all the Vedas. It is I Who know the Vedic teaching or the meaning of the Vedas. I cause the teaching of the Vedanta to be handed down in regular succession. I am the author of what is beyond the Vedas; viz.; the Upanishads that constitute the Vedanta; that deal with the transcendental Supreme Being beyond all names and forms and devoid of all alities.A brief description of the glories of the Lord Narayana as manifested through special vehicles has been given in the above four verses. From the next verse a description of the form of Purushottama Who is free from any limiting adjunct is given. (Cf.X.20)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am seated in the heart of all beings; from Me are memory and knowledge as also their loss. I alone am to be known through all the Vedas, I am the originator of the Vedāntic tradition, and I am also the knower of the Vedas.
+</details>
+
+<details><summary>Telang</summary>
+
+And I am placed in the heart of all; from me (come) memory, knowledge, and their removal; I alone am to be learnt from all the Vedas; I am the author of the Vedântas; and I alone know the Vedas.
 </details>
 </details>
 

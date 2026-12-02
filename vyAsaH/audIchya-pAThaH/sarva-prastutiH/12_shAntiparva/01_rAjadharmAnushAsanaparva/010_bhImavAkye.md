@@ -29,6 +29,11 @@ title_full = "010 भीमसेनका राजाके लिये स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhimasena said, "Thy understanding, O king, has become blind to the truth, like that of a foolish and unintelligent reciter of the Veda in consequence of his repeated recitation of those scriptures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोत्रियस्येव ते राजन् मन्दकस्याविपश्चितः।  
@@ -54,6 +59,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If censuring the duties of kings thou wouldst lead a life of idleness, then, O bull of Bharata's race, this destruction of the Dhartarashtras was perfectly uncalled for.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आलस्ये कृतचित्तस्य राजधर्मानसूयतः ।  
@@ -78,6 +88,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Are forgiveness and compassion and pity and abstention from injury not to be found in anybody walking along the path of Kshatriya duties? If we Knew that this was thy intention, we would then have never taken up arms and slain a single creature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +139,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We would then have lived by mendicancy till the destruction of this body. This terrible battle between the rulers of the earth would also have never taken place. The learned have said this all that we see is food for the strong.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भैक्ष्यमेवाचरिष्याम शरीरस्याविमोक्षणात् ।  
@@ -143,6 +163,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, this mobile and immobile world is our object of enjoyment for the person that is strong.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +194,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wise men acquainted with Kshatriya duties have declared that they who stand in the way of the person taking the sovereignty of the earth, should be slain. Guilty of that fault, those that stood as enemies of our kingdom have all been slain by us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आददानस्य चेद् राज्यं ये केचित् परिपन्थिनः।  
@@ -188,6 +218,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having slain them, O Yudhishthira, righteously govern this earth. This our act (in refusing the kingdom) is like that of a person who having dug a well stops in his work before obtaining water and comes up smutted with mire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +248,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, this our act is like that of a person who having climbed up a tall tree and taken honey there from meets with death before tasting it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +299,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, it is like that of a person who having set out on a long way comes back in despair without having reached his destination.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा महान्तमध्वानमाशया पुरुषः पतन्।  
@@ -290,6 +335,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, it is like that of a person who having slain all his foes, O thou of Kuru's race, at last Falls by his own hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा शत्रून् घातयित्वा पुरुषः कुरुनन्दन।  
@@ -316,6 +366,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, it is like that of a person afflicted with hunger, who having obtained food, refuses to take it, or of a person under the influence of desire, who having obtained a woman reciprocating his passion, refuses to meet with her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथान्नं क्षुधितो लब्ध्वा न भुञ्जीयाद् यदृच्छया।  
@@ -335,6 +390,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We have become objects of censure, O Bharata, because, O king, we follow thee that art of feeble understanding, in consequence of thyself being our eldest brother. We are possessed of mighty arms; we are accomplished in knowledge and endued with great energy. Yet we are obedient to the words of a eunuch as if we were entirely helpless. We are the refuge of all helpless persons. Yet, when people see us so, why would they not say that in respect of the acquisition of our objects we are entirely powerless? Reflect on this that I say.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +447,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It has been laid down that (a life of) renunciation should be adopted, only in times of distress, by kings overcome with decrepitude or defeated by foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगतीकगतीनस्मान् नष्टार्थानर्थसिद्धये ।  
@@ -412,6 +477,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men of wisdom, therefore, do not applaud renunciation as the duty of a Kshatriya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपत्काले हि संन्यासः कर्तव्य इति शिष्यते।  
@@ -436,6 +506,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the other hand, they that are of clear sight think that the adoption of that course of life (by a Kshatriya) involves even the loss of virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +540,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How can those that have sprung from that order, that are devoted to the practices of that order, and that have refuge in them, censure those duties?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं तस्मात् समुत्पन्नास्तन्निष्ठास्तदुपाश्रयाः ।  
@@ -489,6 +569,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, if those duties be censurable, then why should not the Supreme Ordainer be censured? It is only those persons that are reft of prosperity and wealth and that are infidels in faith, that have promulgated this precept of the Vedas (about the propriety of a Kshatriya's adoption of a life of renunciation) as the truth. In reality, however, it is never proper for a Kshatriya to do so. He who is competent to support life by prowess, he who can support himself by his own exertions, does not live, but really falls away from his duty, by the hypocritical externals of a life of renunciation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +624,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man only is capable of leading a solitary life of happiness in the woods who is unable to support sons and grandsons and the deities and Rishis and guests and Pitris. As the deer and boars and birds (though they lead a forest life) cannot attain to heaven, even so those Kshatriyas that are not bereft of prowess yet not given to doing good turns cannot attain to heaven by leading only a forest life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +686,13 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They should acquire religious merit by other ways. If, O king, anybody were to obtain success from renunciation, then mountains and trees would surely obtain it!
+
+These latter are always seen to lead lives of renunciation. They do not injure any one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि संन्यासतः सिद्धिं राजा कश्चिदवाप्नुयात्।  
@@ -620,6 +717,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are, again, always aloof from a life of worldliness and are all Brahmacharins. If it be the truth that a person's success depends upon his own lot in life and not upon that of other, then (as a person born in the Kshatriya order) thou shouldst betake thyself to action.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -666,6 +768,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that is reft of action can never have success. If they that fill only their own stomachs could attain to success, then all aquatic creatures would obtain it, for these have none else to support save their own selves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 औदकाः सृष्टयश्चैव जन्तवः सिद्धिमाप्नुयुः।  
@@ -690,6 +797,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, the world moves on, with every creature on it employed in acts proper to its nature. Therefore, one should betake oneself to action. The man reft of action can never obtain success.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "065 धृतराष्ट्रका दुर्योधन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Consider, O Duryodhana, O dear son, what I tell thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन विजानीहि यत् त्वां वक्ष्यामि पुत्रक।  
@@ -54,6 +59,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like an ignorant traveller thou thinkest, the wrong path to be the right one, since thou art desirous of robbing the energy of the five sons of Pandu, who are even as the five elements of the universe in their subtle form upholding all mobile and immobile things.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चानां पाण्डुपुत्राणां यत् तेजः प्रजिहीर्षसि।  
@@ -73,6 +83,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without the certain sacrifice of thy life thou art unable to vanquish Yudhishthira, the son of Kunti, who is the foremost of all virtuous persons in this world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, like a tree defying the mighty tempest, thou chafest at Bhimasena who hath not his peer (among men) in might and who is equal unto Yama himself in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनं च कौन्तेयं यस्य नास्ति समो बले।  
@@ -119,6 +139,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What man of sense would encounter in battle the wielder of Gandiva, who is the foremost of all wielders of weapons, as the Meru among mountains?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वशस्त्रभृतां श्रेष्ठं मेरुं शिखरिणामिव।  
@@ -138,6 +163,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What man is there whom Dhrishtadyumna, the prince of Panchala, cannot overthrow, shooting his arrows among the foes, like the chief of the celestials hurling his thunderbolt?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +200,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That honoured warrior among the Andhakas and the Vrishnis, the irresistible Satyaki, ever engaged in the good of the Pandavas, will also slaughter thy host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिश्चापि दुर्धर्षः सम्मतोऽन्धकवृष्णिषु ।  
@@ -189,6 +224,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What man of sense, again, would encounter the lotus-eyed Krishna, who, as regards the measure of his energy and power, surpasseth the three worlds?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +261,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards Krishna, his wives, kinsmen, relatives, his own soul and the whole earth, put on one scale, weigheth with Dhananjaya on the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकतो ह्यस्य दाराश्च ज्ञातयश्च सबान्धवाः।  
@@ -241,6 +286,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Vasudeva, upon whom Arjuna relieth, is irresistible, and that host where Kesava is, becometh irresistible everywhere. Listen, therefore, O child, to the counsels of those well-wishers of thine whose words are always for thy good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवोऽपि दुर्धर्षो यतात्मा यत्र पाण्डवः।  
@@ -260,6 +310,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accept thou thy aged grandsire, Bhishma, the son of Santanu, as thy guide.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +343,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen thou to what I say, and what these well-wishers of the Kurus, Drona, and Kripa, and Vikarna, and king Vahlika say. These all are as I myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां च ब्रुवाणं शुश्रूष कुरूणामर्थदर्शिनम्।  
@@ -311,6 +371,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee to regard them as much as thou regardest me, since, O Bharata, all these are conversant with morality and bear affection to thee as much as I myself do. The panic and rout, before thy eyes, at the city of Virata, of all thy troops with thy brothers, after surrender of the king,--indeed, that wonderful story that is heard of an encounter at that city between one and many, are sufficient proof (of the wisdom of what I say).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +406,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Arjuna singly achieves all that, what will not the Pandavas achieve when united together? Take them by the hands as thy brothers, and cherish them with a share of the kingdom.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

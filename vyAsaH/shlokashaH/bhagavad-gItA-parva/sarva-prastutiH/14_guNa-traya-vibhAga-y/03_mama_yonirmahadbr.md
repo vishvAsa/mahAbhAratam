@@ -44,6 +44,11 @@ title = "03 मम योनिर्महद्ब्रह्म"
 (7.4-5). This Prakrti is designated here by the name 'the great brahman'
 by reason of its being the cause of modifications like the Mahat, the Ahankara etc. In the Srutis also, here and there, even the Prakrti is designated as brahman, as in: 'He who is all-knowing, all-wise, whose austerity consists of knowledge - from Him are produced this brahman as also food, i.e., the universe of name and form' (Mun. U., 1.1.9) The higher Prakrti, which is the mass of conscient selves, alluded to in the passage, 'Know My higher Prakrti to be distinct from this; it is the life-principle' (7.5). It is here expressed by the term 'Garbha', the source or womb in which all living beings originate. I lay the germ, constituting the mass of conscious beings, in that great brahman, which is non-conscient and forms the womb. From that conjunction between the two Prakrtis, brought about by My will is brought forth the origin of all entities from Brahma down to tuft to grass. He continues to say: 'I Myself bring about the conjunction of the conscient and unconscient Prakrtis in the manifested state of effect'.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘The vast brahma (matter) is My womb, into which I sow the germ (soul). Thence comes, Bhārata! the birth of all beings.’
+</details>
 </details>
 
 </div>
@@ -162,6 +167,7 @@ Hiranyagarbha.
 नत्वीश्वरकृतगर्भाधानं विनेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ३</summary>
 
 ममेति। क्षेत्रक्षेत्रज्ञसंयोगो भूतकारणमित्युक्तं पूर्वाध्याये। स कीदृशः संयोगः? इति शङ्कायामीदृशः इत्युच्यते ममेति श्लोकेनेत्याह—क्षेत्रेति। स्वभूतेति। ईश्वरस्य सच्चिदानन्दत्वं मायित्वं चेत्यस्ति रूपद्वयम्। वस्तुतः सच्चिदानन्दो, व्यवहारतस्तु मायीति। तत्र व्यवहारतः ईश्वरस्य स्वकीयत्वात् स्वभूतैव माया। ईश्वरशक्तेरेव मायात्वादिति भावः। न च स्वभूतेत्यत्र स्वशब्दः आत्मवाची, किन्त्वात्मीयवाच्येवेत्याह— मदीयेति। ननु अव्यक्तस्य कथं महत्त्वम् , व्यक्ते हि वस्तुनि महत्त्वमल्पत्वं वा निश्चेतुं शक्यम् , अत आह`—`सर्वकार्येभ्य इति। सर्वकार्यापेक्षयाऽधिकत्वात् कारणस्य महत्त्वं प्रकृतेरिति भावः। ननु मिथ्याभूतायाः प्रकृतेः कथं ब्रह्मत्वम्? सत्यं हि ब्रह्मेत्यत आह`—`स्वविकाराणामिति। महदहङ्कारभूताद्यात्मविकाराणां [^१_७३९]बृंहणत्वाद् वर्धकत्वाद् ब्रह्मत्वं प्रकृतेः। बृंहणाद् ब्रह्मेति व्युत्पत्तेरिति भावः। योनिरेवेति। प्रकृतिरेवेत्यर्थः। योनिप्रकृतिशब्दयोर्द्वयोरपि कारणवाचित्वात् प्रकृतौ योनिशब्दप्रयोगः। 
@@ -189,6 +195,23 @@ Hiranyagarbha.
 रामानुजस्तु— अचेतनेऽपरप्रकृतिभूते महति ब्रह्मणि योनिभूते परप्रकृतिभूतं चेतनपुञ्जरूपं गर्भं दधामि, भोगक्षेत्रभूतया अचेतनप्रकृत्या भोक्तृवर्गपुञ्जभूतां चेतनप्रकृतिं संयोजयामीत्यर्थः। ततः संयोगाद् ब्रह्मादिस्तम्बपर्यन्तसर्वप्राण्युत्पत्तिरिति जगाद। तन्मन्दम्। चेतनपुञ्जस्य युगपदेव प्रकृतिसंयोजने सति युगपदेव ब्रह्मादिसर्वजगदुत्पत्तिप्रसङ्गात्। पुराणादिसिद्धब्रह्मप्रजापत्यादिपुत्र- पौत्रादिक्रमविरोधाच्च। चेतनोपाधिभूतलिङ्गशरीरपुञ्जस्यापरप्रकृतित्वेन चेतनपुञ्जस्य परप्रकृतित्वमात्रासम्भवाच्च। न हि निरुपाधिक- चैतन्यस्य पुञ्जत्वं सम्भवतीति। अन्वयस्तु— मम मदीया योनिः प्रकृतिर्महद् ब्रह्म, इत्युच्यत इति शेषः। तस्मिन् महति ब्रह्मणि। अन्यत् सुगमम्। मम मदीयं योनिः कारणभूतं महद् यद् ब्रह्म प्रकृतिस्तस्मिन्निति रामानुजीयान्वयः॥३॥
 
 [[७४०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+My womb is the great Brahman; in that I place the germ; thence, O Bhârata, is the birth of all beings.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ममेति । ममेश्वरत्वोपाधिभूता मदात्मिका माया गुणत्रयसाम्यावस्थालक्षणा प्रकृतिर्योनिः सर्वभूतोत्पत्तिकारणं या सा सर्वेभ्यः स्वकार्येभ्यो महत्त्वेन महदिति स्वकार्याणां बृंहकत्वेन वा ब्रह्मण उपाधित्वेन वा ब्रह्मेत्युच्यते । तस्मिन् जगद्बीजे ब्रह्मणि अव्यक्ते साक्षात्परम्परया च कार्यकारणात्मना परिणामसिद्धये । तदवच्छिन्नचैतन्यैकलक्षणोऽहमीश्वरस्तदुपहितानन्तशक्तिसंपन्नो गर्भं स्वाभासलक्षणं प्रकृतितद्गुणविकारविजृम्भणकारणं दधामि निदधामि । निक्षिपामीत्यर्थः । ततो मदाभाससंभावितसामर्थ्यादेव मदाभासशक्तिसमन्विताद्वा महतो ब्रह्मणः प्रकृतेः सकाशात्सर्वभूतानां महदादिक्रमेणाकाशादिसकलभूतानां भूतकार्याणां चतुर्विधप्राणिशरीराणां च संभव उत्पत्तिर्भवति । सर्वाणि भूतानि संभवन्तीत्यर्थः ।  
+प्रकृतेः स्वानुग्रहबलेन सर्वजगदुत्पादकत्वं प्रतिपाद्य तस्याः सर्वभूतप्रसवित्रीत्वेन सर्वस्य जगतो जननीत्वं गर्भाधानकारणत्वेन स्वस्य जनकत्वं च सूचयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ममेति । हे भारत ! ममेश्वरस्य सत्ताऽतिरिक्तसत्ताशून्यत्वात् मदीया वैष्णवी त्रिगुणात्मिका प्रकृतिर्माया योनिः सर्वभूतकारणत्वात् स्वकार्येभ्यो महत्त्वान्महत् , स्वविकाराणामुपबृंहणात् ब्रह्मेति प्रकृतिरेव विशेष्यते । तस्मिन् योनौ महति ब्रह्मणि चतुराननादिसर्वभूतजन्मकारणं गर्भं बीजं दधामि । निक्षिपामीत्यर्थः । क्षेत्रक्षेत्रज्ञप्रकृतिद्वयशक्तिसंपन्नत्वात् ईश्वरो ऽहमविद्याकर्मोपाधिकं क्षेत्रज्ञं क्षेत्रेण संयोजयामीति भावः । ततस्तस्मात् गर्भनिधानात् चतुराननोत्पत्तिद्वारेण सर्वभूतानां संभव उत्पत्तिर्भवति ।  
+न केवलं सृष्टिकाल एव मदधिष्ठितप्रकृतिद्वयतो भूतोत्पत्तिः, किं तु सर्वदैवेत्याह—
 </details>
 </details>
 
@@ -250,6 +273,17 @@ Hiranyagarbha.
 मत्स्यपुराणे। अर्थक्रमेणमम योनिर्महद्ब्रह्म इत्यत्र व्युत्क्रमेण
 व्याख्यानम्। मत्स्यपुराणोदाहरणप्रसङ्गादत्रोपपादनमिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+My consort is Mahat-Brahma (the intelligent Prakriti). In that I place the germ. Thence comes the birth of all beings, O Bharata.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+"योगिर्भार्या तथा स्थानं योनिः कारणमेव च ."  
+इति शब्दनिर्णये . अत्र योनिर्भार्या . "तस्मिन् गर्भं दधाम्यहम्" इति वाक्यशेषात् .. ३-१५ ..
+</details>
 </details>
 
 </div>
@@ -267,6 +301,36 @@ Hiranyagarbha.
 <details><summary>शङ्करनारायणः</summary>
 
 14.3 Mama etc. For Me : \[For Me\] Who am of the nature of the inexplicable Supreme Bliss, the mighty Brahman : the Brahman that is identical with My own energy, allowing expansion \[of all in It\]. Taking hold of just My own energy of Self-consciousness, I cause the beginningless tiny \[individual\] Souls to pass through the cycle of birth and death by way of favouring them. Therefore-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मम योनिर्महद्ब्रह्म तस्मिन् गर्भं दधाम्यहम् ।  
+संभवः सर्वभूतानां ततो भवति भारत ॥ ३ ॥
+
+यदेतत् भूतप्रकृतिकारणभावेन व्यवस्थितं तत्त्वं  
+परब्रह्मणो भिन्नत्वेन आशङ्कितं, तत् तस्मात् परमार्थतो न  
+भिन्नं, ब्रह्मैव तत्; किन्तुमहत् तदपेक्षया स्थूलं यतो वेद्यतया  
+परामृश्यमानम् । मम परब्रह्मस्वरूपस्य  
+जगद्भावक्रीडनकोत्पादनाधिकरणत्वात् योनिः तत् । तस्मिन्  
+परमार्थतो हि योनिभूते महति ब्रह्मणि अहं गर्भं दधामि  
+संविल्लक्षणस्ववीर्यसंक्रान्तिं करोमीत्यर्थः । किमनेन उक्तं  
+भवति । यथोक्तलक्षणपरब्रह्मस्वरूपं परामृशन्  
+प्रकृतिलक्षणं तत्त्वमवभासयामि । तस्य इदन्तायामपि  
+चित्प्रकाशानुप्रवेशं विना प्रकाशमानत्वाभावात्  
+ब्रह्मस्वरूपत्वं, व्यवच्छिन्नवेद्यस्वरूपत्वात्तु स्थूलत्वमिति  
+सकलजगद्भावभेदैकहेतुभूतेदन्तात्मकं महद्ब्रह्म मम  
+जगत्सिसृक्षारसिकस्य योनिस्थानीयम् । अत एव आह सर्वभूतानां  
+चराचराणां समस्तानां प्राणभृतां ततः तस्मादिदन्तया  
+परामृश्यमानात् स्वभावादेव संभवः उत्पत्तिः ।  
+तदेतदत्यद्भुतरूपत्वं पारमेश्वर्या मायाशक्तेः  
+सुप्रबुद्धावसेयपरमार्थमनेन प्रतिपादितं यत् मनागपि  
+स्वरूपप्रच्युत्यभावे सति इत्थं नानाजगद्भावप्रपञ्चरूपतया  
+अवभासमानत्वम् । एतच्च एवंविधमाश्चर्यरूपत्वं गर्भीकृत्य  
+स्वरूपं प्राक् प्रतिपादितं
+
+दैवी ह्येषा गुणमयी मम माया दुरत्यया ।  
+मामेव ये प्रपद्यन्ते मायामतितरन्ति ते ॥ (७ । १४)
 </details>
 </details>
 
@@ -368,6 +432,16 @@ In the womb of Nature; the seed develops into the eightfold elements --
 earth; water; fire; air; ether; mind; intellect and egoism. The first fruit of the contact of Nature with the soul is the MahatTattva or intellect. From intellect mind is born from mind egoism from egoism; the five elements.There are four classes of beings; viz.; Jarayuja; Andaja;
 Svedaja and Udbhijja. The Jarayuja is born of the placenta (viviparous).
 Human beings; cows; elephants; horses; etc.; belong to this class. In this variety the five senses of knowledge exist. The Andaja is born of eggs (oviparous). In this variety the elements of wind and ether predominate. Lice come under the category of Svedaja they are born of sweat. In this variety fire and water predominate. Trees that are born of seeds are classified under the head Udbhijja in this variety earth and water predominate. (Cf.VII.6IX.17XV.7)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The great Nature is My womb; in that I place the germ, and from that, O descendant of Bharata, is the origin of all beings.
+</details>
+
+<details><summary>Telang</summary>
+
+The great Brahman is a womb for me, in which I cast the seed. From that, O descendant of Bharata! is the birth of all things.
 </details>
 </details>
 

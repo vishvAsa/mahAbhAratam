@@ -40,6 +40,11 @@ title = "60 स्वभावजेन कौन्तेय"
 
 18.60 For, heroism is the duty of a Ksatriya born of his nature. Impelled by your own duty of heroism born of your own nature, you will lose self-control when you get the taunts of your enemies. Unable to suffer it, you will be compelled to engage them in battle, which, now, out of delusion and ignorance, you do not desire to do. All beings have been ordained by Me to follow their Prakrti acired by their previous Karmas. Listen about it:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Bound (as thou art) Kaunteya! by thy own nature-born act, despite, in thy folly, not wishing to do the act, thou wilt yet do it even against thy will.'
+</details>
 </details>
 
 </div>
@@ -105,11 +110,29 @@ to do; mohat, owing to indiscrimination. For,
 करिष्यस्येव।
 </details>
 
+
 <details><summary>रामरायः - ६०</summary>
 
 स्वभावजेनेति। कथं प्रकृतिर्नियोक्ष्यतीत्यत आह—स्वभावजेनेति। हे कौन्तेय, स्वभावजेन स्वेन कर्मणा निबद्धस्त्वं मोहाद् यत् कर्म कर्तुं नेच्छसि, तदवशःसन्नपि त्वं करिष्यसि। स्वभावः क्षत्त्रस्वभावः। तज्जेन स्वेन स्वकीयेन कर्मणा शौर्यादिना। ‘शौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायन’मिति श्लोकोक्तेनेत्याह—यथोक्तेनेति। मोहादिति। न तु सम्यग्ज्ञानादिति भावः। तत्त्वविदः प्रकृति- परवशत्वासम्भवात्। अवशोऽस्वाधीनः। फलितमाह—परवश इति। प्रकृतिपरतन्त्र इत्यर्थः। नाहं कर्म करिष्ये इति दृढं सङ्कल्प्य स्थितोऽपि त्वं क्षत्त्रस्वभावप्रयुक्तसहजशौर्यादिगुणयुक्तत्वाच्छत्रुभिर्बाध्यमानान् स्वीयानवलोक् य, शत्रुभिः क्रियमाणामात्मनिन्दां च श्रुत्वा, प्रभूतक्रोधविक्षिप्तं मनो नियन्तुमशक्तःसन् करिष्यस्येव युद्धम्। न हि प्रकृतिस्त्वया नियन्तुं शक् यते। न ह्यग्नेरौष्ण्यस्वभाव इव क्षत्त्रस्य शौर्यादिस्वभावोऽन्यथा भवति। यस्मादेवं तस्मान्मिथ्यैव तव ‘न योत्स्येऽह’मित्येष निश्चयः। तस्मान्मदुपदेशात्प्राग् यत् त्वया निश्चितं न योत्स्ये इति, तदधुना परित्याज्यमेव। न त्वद्यापि तथैव न योत्स्य इति मन्तव्यमिति भावः॥६०॥
 
 [[९४४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Bound (as thou art), O son of Kuntî, by thy own nature-born act, that which from delusion thou likest not to do, thou shalt do, though against thy will.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+स्वभावेति । जन्मान्तरीयपुण्यापुण्यकर्मसंस्कारो वर्तमानजन्मनि प्रवृत्तिनिवृत्तिसुखदुःखादिसिद्धिहेतुः स्वभाव इत्युच्यते । प्रकृतिगुणविशेषस्तस्माज्जायत इति स्वभावजं तेन स्वाभाविकेने स्वेन स्वकीयेन क्षात्रेण ऽशौर्यं तेजो धृतिःऽ इत्युक्तेन कर्मणा निबद्धः संसृष्टस्त्वं मोहाद्युद्धादेः स्वधर्मत्वाज्ञानाद्यत्तस्वजातितः प्राप्तं कर्म कर्तुं नेच्छसि ममेदं न कर्तव्यमिति त्यक्तुमिच्छसि तदेव कर्म अवशः स्वप्रकृतेर्वशो भूत्वा करिष्यस्येवास्वतन्त्रत्वात्प्रकृत्या बलात्कारेण चोदितः सन्करोष्येव नतु त्यक्तुं शक्नोषि । ततः कर्तव्यत्वेन प्राप्तं स्वीयं शास्त्रीयं कर्म विदुषावश्यं कर्तव्यमित्यर्थः ।  
+प्रकृत्यधीनस्य स्वातन्त्र्याभावात् स्वाभाविकं कर्म त्यक्तुं न शक्यते किंतु कर्तव्यमेवेत्युक्त्वाऽधुनेश्वरस्याधीनस्य कर्म त्यक्तुं न शक्यं तत्प्रेरणया प्राप्तं कर्म कर्तव्यमेवेति कर्मणोऽवश्यं कर्तव्यत्वं बोधयितुमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+स्वभावजेनेति । हे कौन्तेय ! पूर्वकर्मसंस्कारः स्वभावः, तेन जातेन स्वभावजेन स्वेन स्वकीयेन शौर्यं तेज इत्यादिना क्षात्रकर्मणा निबद्धो नियन्त्रितः एवंभूतो ऽस्यपि मोहादविवेक्तो यद्युद्धलक्षणं कर्म कर्तुं नेच्छसि तदेव कर्मावशो ऽपि स्वभावपरवश एव करिष्यसि ।  
+केवलसांख्यमतमवलम्ब्य प्रकृतिपारतन्त्र्यमुक्त्वेदानीं स्वमतमाचष्टे— ईश्वर इति द्वाभ्याम्—
 </details>
 </details>
 
@@ -126,6 +149,11 @@ to do; mohat, owing to indiscrimination. For,
 <details><summary>जयतीर्थः</summary>
 
 ॥18.60॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+O, Kaunteya, what thou, bound by thine own inborn Karma, dost not wish to do through delusion—that thou shalt do at least from control beyond thyself.
 </details>
 </details>
 
@@ -221,6 +249,16 @@ that which from delusion thou wishest not to do, even that thou shalt do helples
 shalt do; अवशः helpless; अपि also; तत् that.Commentary Thou art endowed;
 O Arjuna; with martial alities; prowess; valour; skill; etc. Thou art;
 therefore; bound by these innate alities. Thou wilt be forced to fight by thy own nature. Nature will constrain thee to fight; much against thy will.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O son of Kunti, what you out of delusion do not wish to do, you shall do in spite of yourself, fettered by your own duty born of your nature.
+</details>
+
+<details><summary>Telang</summary>
+
+That, O son of Kuntî! which through delusion you do not wish to do, you will do involuntarily, tied down by your own duty, flowing from your nature.
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "068 श्रीकृष्णका प्रसूतिका�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Thus addressed, O king, (by his sister and others), the slayer of Kesin, exceedingly afflicted by grief, answered,--'So be it!'--These words were uttered with sufficient loudness and they gladdened all the inmates of the inner apartments of the palace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु राजेन्द्र केशिहा दुःखमूर्च्छितः।  
@@ -107,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The puissant Krishna, that foremost of men, by uttering these words, gladdened all the people assembled there, like one pouring cold water on a person afflicted with sweat. He then quickly entered the lying-in room in which thy sire was born. It was duly sanctified, O chief of men, with many garlands of white flowers, with many well-filled water pots arranged on every side; with charcoal, soaked in ghee, of Tinduka wood, and mustard seeds, O thou of mighty arms; with shining weapons properly arrayed, and several fires on every side.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपां कुम्भैः सुपूर्णैश्च विन्यस्तैः सर्वतोदिशम्।  
@@ -132,6 +142,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was peopled by many agreeable and aged dames summoned for waiting (upon thy grandmother). It was also surrounded by many well-skilled and clever physicians, O thou of great intelligence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +175,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great energy, he also saw there all articles that are destructive of Rakshasas, duly placed by persons conversant with the subject.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श च स तेजस्वी रक्षोघ्नान्यपि सर्वशः ॥ ६ ॥  
@@ -185,6 +205,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the lying-in room in which thy sire was born thus equipt, Hrishikesa became very glad and said,--'Excellent, Excellent!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +237,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When he of Vrishni's race said so and presented such a cheerful countenance, Draupadi, repairing thither with great speed, addressed the daughter of Virata, saying,--'O blessed lady, here comes to thee thy father-in-law, the slayer of Madhu, that ancient Rishi of inconceivable soul, that unvanquished one.'--Virata's daughter, checking her tears, said these words in a voice suffocated with grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा ब्रुवति वार्ष्णेये प्रहृष्टवदने तदा ॥ ८ ॥  
@@ -237,6 +267,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Covering herself properly, the princess waited for Krishna like the deities reverentially waiting for him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +300,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The helpless lady, with heart agitated by grief, beholding Govinda coming, indulged in these lamentations; O lotus-eyed one, behold us two deprived of our child.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +336,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Janarddana, both Abhimanyu and myself have been equally slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्डरीकाक्ष पश्यावां बालेन हि विनाकृतौ।  
@@ -323,6 +368,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of Vrishni's race, O slayer of Madhu, I seek to gratify thee by bending my head, O hero, unto thee. Do thou revive this child of mine that has been consumed by the weapon of Drona's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वार्ष्णेय मधुहन् वीर शिरसा त्वां प्रसादये।  
@@ -344,6 +394,13 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If king Yudhishthira the just, or Bhimasena, or thyself, O lotus-eyed one, had, on that occasion, said, 'Let the blade of grass (inspired by Aswatthaman into a Brahma-weapon) destroy the unconscious mother'--O puissant one, then I would have been destroyed and this (sad occurrence)
+
+would not have happened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +424,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, what benefit has been reaped by Drona's son by accomplishing this cruel deed, viz., the destruction of the child in the womb by his Brahma-weapon. The self-same mother now seeks to gratify thee, O slayer of foes, by bending her head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गर्भस्थस्यास्य बालस्य ब्रह्मास्त्रेण निपातनम्।  
@@ -386,6 +448,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Surely, O Govinda, I shall cast off my life-breaths if this child does not revive. In him, O righteous one, were placed many expectations by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +474,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, when these have been frustrated by Drona's son, what need have I, O Kesava, to bear, the burden of life?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्‌ हि बहवः साधो ये ममासन् मनोरथाः।  
@@ -426,6 +498,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The hope, O Krishna, was cherished by me that with my child on my lap, O Janarddana, I would salute thee with reverence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +590,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, O Kesava, that hope has been destroyed. O foremost of all beings, at the death of this heir of Abhimanyu of restless eyes, all the hopes in my breast have been destroyed. Abhimanyu of restless eyes, O slayer of Madhu, was exceedingly dear to thee. Behold this child of his slain by the Brahma-weapon. This child is very ungrateful and very heartless, like his sire, for, behold, disregarding the prosperity and affluence of the Pandavas, he has gone to Yama's abode. I had, before this, vowed, O Kesava, that if Abhimanyu fell on the field of battle, O hero, I would follow him without any loss of time. I did not, however, keep my vow, cruel that I am and fond of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया चैतत् प्रतिज्ञातं रणमूर्धनि केशव।  
@@ -532,6 +614,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If I repair to him now, what, indeed, will Phalguna's son say?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

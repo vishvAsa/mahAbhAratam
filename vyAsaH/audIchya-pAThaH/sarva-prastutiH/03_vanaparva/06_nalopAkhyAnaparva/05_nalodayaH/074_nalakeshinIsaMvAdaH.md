@@ -29,6 +29,11 @@ title_full = "074 बाहुक-केशिनी-संवाद"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Damayanti said, 'O Kesini, go thou and learn who that charioteer is that sitteth by the car, unsightly and possessed of short arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छ केशिनि जानीहि क एष रथवाहकः।  
@@ -54,6 +59,11 @@ _दमयन्ती बोली—_ केशिनी! जाओ और प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O blessed one, O faultless one, approaching him, cautiously and with suit words, make thou the usual inquiries of courtesy and learn all particulars truly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्येत्य कुशलं भद्रे मृदुपूर्वं समाहिता।  
@@ -74,6 +84,11 @@ _दमयन्ती बोली—_ केशिनी! जाओ और प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having regard to the feeling of satisfaction my mind experienceth, and the delight my heart feeleth, I am greatly afraid this one is king Nala himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र मे महती शङ्का भवेदेष नलो नृपः।  
@@ -93,6 +108,11 @@ _दमयन्ती बोली—_ केशिनी! जाओ और प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O faultless one, having inquired after his welfare, thou shalt speak unto him the words of Parnada. And, O beauteous one, understand the reply he may make thereto.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +145,11 @@ _दमयन्ती बोली—_ केशिनी! जाओ और प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus instructed, that female messenger, going cautiously, while the blessed Damayanti watched from the terrace, addressed Vahuka in these words, 'O foremost of men, thou art welcome. I wish thee happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समाहिता गत्वा दूती बाहुकमब्रवीत्।  
@@ -150,6 +175,11 @@ _दमयन्ती बोली—_ केशिनी! जाओ और प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull among men, hear now the words of Damayanti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वागतं ते मनुष्येन्द्र कुशलं ते ब्रवीम्यहम्।  
@@ -169,6 +199,11 @@ _केशिनीने कहा—_ नरेन्द्र! आपका �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When did ye all set out, and with what object have ye come hither. Tell us truly, for the princess of Vidarbha wisheth to hear it.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +229,11 @@ _केशिनीने कहा—_ नरेन्द्र! आपका �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, Vahuka answered, the illustrious king of Kosala had heard from a Brahmana that a second Swayamvara of Damayanti would take place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +262,11 @@ _बाहुक बोला—_ महात्मा कोसलराजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing it, he hath come here, by the help of excellent steeds fleet as the wind and capable of going a hundred yojanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वैतत् प्रस्थितो राजा शतयोजनयायिभिः।  
@@ -246,6 +291,11 @@ _बाहुक बोला—_ महात्मा कोसलराजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am his charioteer. Kesini then asked, 'Whence doth the third among you come, and whose (son) is he? And whose son art thou, and how hast thou come to do this work?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +322,11 @@ _केशिनीने पूछा—_ आपलोगोंमेंसे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus questioned, Vahuka replied, 'He (of whom thou inquirest) was the charioteer of the virtuous Nala, and known to all by the name of Varshneya. After Nala had, O beauteous one, left his kingdom, he came to the son of Bhangasura. I am skilled in horse-lore, and have, therefore, been appointed as charioteer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यश्लोकस्य वै सूतो वार्ष्णेय इति विश्रुतः।  
@@ -291,6 +346,11 @@ _बाहुक बोला—_ भद्रे! उस तीसरे व्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, king Rituparna hath himself chosen me as his charioteer and cook.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +377,11 @@ _बाहुक बोला—_ भद्रे! उस तीसरे व्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this Kesini rejoined, 'Perhaps Varshneya knoweth where king Nala hath gone, and O Vahuka, he may also have spoken to thee (about his master).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ जानाति वार्ष्णेयः क्व नु राजा नलो गतः।  
@@ -342,6 +407,11 @@ _केशिनीने पूछा—_ बाहुक! क्या वा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vahuka then said, 'Having brought hither the children of Nala of excellent deeds, Varshneya went away whither he listed: He doth not know where Naishadha is. Nor, O illustrious one, doth anybody else know of Nala's whereabouts; for the king (in calamity) wandereth over the world in disguise and despoiled of (his native) beauty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहैव पुत्रौ निक्षिप्य नलस्य शुभकर्मणः।  
@@ -362,6 +432,11 @@ _बाहुक बोला—_ भद्रे! पुण्यकर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nala's self only knoweth Nala.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चान्यः पुरुषः कश्चिन्नलं वेत्ति यशस्विनि।  
@@ -381,6 +456,11 @@ _बाहुक बोला—_ भद्रे! पुण्यकर्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nala never discovereth his marks of identity anywhere.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +486,11 @@ _बाहुक बोला—_ भद्रे! पुण्यकर्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, Kesini returned, 'The Brahmana that had before this gone to Ayodhya, had repeatedly said these words suitable to female lips, 'O beloved gambler, where hast thou gone cutting off half my piece of cloth, and deserting me, his dear and devoted wife asleep in the woods?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +538,11 @@ _केशिनीने कहा—_ पहली बार अयोध्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she herself, as commanded by him, waiteth expecting him clad in half a garment and burning day and night in grief. O king, O hero, do thou relent towards her that weepeth ceaselessly for that calamity and do thou give her an answer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा वै यथा समादिष्टा तथाऽऽस्ते त्वत्प्रतीक्षिणी।  
@@ -472,6 +562,11 @@ _केशिनीने कहा—_ पहली बार अयोध्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O illustrious one, do thou speak the words agreeable to her for the blameless one panteth to hear them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +608,11 @@ _केशिनीने कहा—_ पहली बार अयोध्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of the Brahmana thou didst formerly give a reply! The princess of Vidarbha again wisheth to hear the words thou didst then say.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा प्रतिवचस्तस्य दत्तं त्वया किल।  
@@ -537,6 +637,11 @@ _केशिनीने कहा—_ पहली बार अयोध्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa continued, 'O son of the Kuru race, hearing these words of Kesini, Nala's heart was pained, and his eyes filled with tears.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -629,6 +734,11 @@ _बाहुक बोला—_ उत्तम कुलकी स्त्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And repressing his sorrow, the king who was burning in grief, said again these words, in accents choked with tears: 'Chaste women, though overtaken by calamity, yet protect themselves, and thereby secure heaven. Women that are chaste, deserted by their lords, never become angry, but continue to live, cased in virtue's mail. Deserted by one fallen into calamity, bereft of sense, and despoiled of bliss, it behoveth her not to be angry. A virtuous lady should not be angry with one that was deprived by birds of his garment while striving to procure sustenance and who is burning in misery. Whether treated well or ill she would never be angry, seeing her husband in that plight, despoiled of his kingdom, bereft of prosperity, oppressed with hunger, and overwhelmed with calamity.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषमस्थेन मूढेन परिभ्रष्टसुखेन च।  
@@ -689,6 +799,11 @@ _बाहुक बोला—_ उत्तम कुलकी स्त्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, while speaking thus, Nala oppressed with grief, could not restrain his tears, but began to weep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवाणस्तद् वाक्यं नलः परमदुर्मनाः।  
@@ -714,6 +829,11 @@ _बाहुक बोला—_ उत्तम कुलकी स्त्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thereupon Kesini went back to Damayanti, and acquainted her with everything about that conversation as well as that outburst of grief."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 
 10.23 Of eleven Rudras I am Sankara. Of Yaksas and Raksasas I am Kubera, son of Visravas. Among the eight Vasus I am Agni. Of mountains, namely, of those mountains which shine with peaks, I am Meru.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of the Rudras, I am Śaṅkara; of the Yakshas and Rakshas, I am Vitteṣa; of the Vasus, I am Pāvaka; of the mountains, I am Meru.'
+</details>
 </details>
 
 </div>
@@ -97,9 +102,26 @@ among the peaked mountains, I am Meru.
 सुमेरुः शिखरिणां शिखरवतामत्युच्छ्रितानां पर्वतानां च।
 </details>
 
+
 <details><summary>रामरायः - २३</summary>
 
 रुद्राणामिति। वित्तेशस्य यक्षत्वाद् राक्षसत्वयक्षत्वयोरवान्तरभेदे सत्यपि एकजातित्वाद् यक्षरक्षसां वित्तेश इत्युक्तम्। यद्वा एकस्मादेव सन्ध्यारूपात् पितामहशरीराद् यक्षरक्षसां जातत्वादुभयोरेकत्वेन निर्देशः। सशिखरा अशिखराश्चेति द्विविधाः पर्वताः। तत्र सशिखराणां पर्वतानां मध्ये मेरुरहम्। अशिखराणां मध्ये उत्कृष्टस्तु हिमालयः। स च ‘स्थावराणां हिमालयः’ इतीश्वरत्वेन वक्ष्यते ॥२३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And of the Rudras I am Śaṅkara, of the Yakshas and Râkshasas the Lord of wealth, and of the Vasus I am Agni, of the mountains I am the Meru.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+रुद्राणामिति । रुद्राणामेकादशानां मध्ये शंकराख्यो यः कश्चिद्रुद्रः सोऽहं । वित्तेशः कुवेरः । वसूनां मध्ये पावकोऽग्निः । शिखरिणां शिखरवतामत्युन्नतानां मध्ये मेरुरहम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+रुद्राणामिति । स्वस्वगणानामाध्यात्मिकादिरुजं द्रावयन्तीति रुद्राः । तेषामेकादशानां रुद्राणां मध्ये शंकरो नाम रुद्रो ऽस्मीत्याह—शंकरश्चास्मीति । सर्वेषां स्वरूपसुखं करोतीति शंकरः । यक्षरक्षसां क्रौर्यसामान्यात्तेषां कुबेरो ऽस्मीत्याह—वित्तेश इति । अष्टानां वसूनामग्निरहमस्मीत्याह— पावकश्चास्मीति । शिखराणि कूटशृङ्गाणि एषां सन्तीति शिखरिणः तेषामधिपो ऽस्मीत्याह—मेरुरिति । लोकत्रयाधारत्वात् ।  
+बृहस्पतिस्कन्दसागरा अपि मद्धिभूतित्वेनोपास्या इत्याह—
 </details>
 </details>
 
@@ -117,6 +139,11 @@ among the peaked mountains, I am Meru.
 
 ॥10.23॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And of the Rudras I am Sankara; I am Kubera (the lord of wealth) of the Yakshas and Rakshasas; and of the Vasus I am Pâvaka; of mountains, Meru am I;
+</details>
 </details>
 
 </div>
@@ -126,12 +153,32 @@ among the peaked mountains, I am Meru.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.23 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+रुद्राणां शङ्करश्चास्मि वित्तेशो यक्षरक्षसाम् ।  
+वसूनां पावकश्चास्मि मेरुः शिखरिणामहम् ॥ २३ ॥
+
+रुद्राणाम् अङ्गारकादिसंज्ञाभिः पुराणप्रोक्तोभिः  
+प्रसिद्धानामेकादशसंख्यानां मध्ये शङ्करः अहम्, तन्मध्ये  
+तस्यैव ऐश्वर्यातिशयात् मद्विभूत्यंशत्वम् । तथा यक्षाणां  
+गुह्यकानां, तथा रक्षसां पिशिताशिनां साहचर्यात्  
+पिशाचानामपि देवयोनिषु दृष्टानां मध्ये वित्तेशः  
+धनेश्वरोऽहम्, तस्य तद्वर्गाधिकृतत्वात् मद्विभूत्यंशत्वम् । तथा  
+वसूनां धरादिसंज्ञाभिः प्रसिद्धानामष्टानां मध्ये
+
+प्. २३३) पावकाख्यो वसुरहम्, तस्य  
+नानाविधयागविध्यधिकरणभूतत्वादिना प्राधान्ये सति  
+मद्विभूत्यंशत्वम् । तथा शिखरिणां पर्वतानां मध्ये मेरुः  
+कनकाचलः अहम् तस्य देवालयत्वसूर्योदयहेतुत्वादिना प्राधान्यमिति  
+मद्विभूत्यंशत्वम्, इति उत्तरत्र सर्वत्र वेदितव्यम् ॥ २३ ॥
 </details>
 </details>
 
@@ -214,6 +261,16 @@ of the mountains, I am the Meru.
 The ten vital airs (Pranas and the UpaPranas; which are five each) and the mind are the eleven Rudras. They are so called because they produce grief when they depart from the body. They have been symbolised in the Puranas as follows Virabhadra; Sankara; Girisa; Ajaikapati;
 Bhuvanadhisvara; Aherbhujya; Pinaki; Aparajita; Kapali; Sthanu and Bhaga. Among these Rudras; Sankara is regarded as the chief.Vasus are earth; water; fire; air; ether; sun; moon and stars. They are so called because they comprehend the whole universe within them. They have been symbolised in the Puranas as follows Apah; Dhruva; Soma; Dhara; Anila;
 Anala; Pratyusa and Prabhasa. Of these Anala or Pavaka (fire) is the chief.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of the Rudras I am Sankara, of the Yakshas and Rakshasas I am the Kubera, of the Vasus I am Fire, and among mountains I am Meru.
+</details>
+
+<details><summary>Telang</summary>
+
+And I am Sankara among the Rudras, the lord of wealth among Yakshas and Rakshases. And I am fire among the Vasus, and Meru among the high-topped (mountains).
 </details>
 </details>
 

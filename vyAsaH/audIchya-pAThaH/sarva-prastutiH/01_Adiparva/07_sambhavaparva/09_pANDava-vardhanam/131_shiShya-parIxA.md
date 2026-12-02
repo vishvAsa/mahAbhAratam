@@ -37,6 +37,13 @@ title_full = "131 द्रोणाचार्यद्वारा राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'Thus worshipped by Bhishma, Drona, that first of men, endued with great energy, took up his quarters in the abode of the Kurus and continued to live there, receiving their adorations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्पूजितो द्रोणो भीष्मेण द्विपदां वरः।  
@@ -64,6 +71,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After he had rested a while, Bhishma, taking with him his grandsons, the Kaurava princes, gave them unto him as pupils, making at the same time many valuable presents. And the mighty one (Bhishma) also joyfully gave unto the son of Bharadwaja a house that was tidy and neat and well-filled with paddy and every kind of wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्रान्तेऽथ गुरौ तस्मिन् पौत्रानादाय कौरवान्।  
@@ -90,6 +102,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that first of archers, Drona, thereupon joyfully, accepted the Kauravas, viz., the sons of Pandu and Dhritarashtra, as his pupils. And having accepted them all as his pupils, one day Drona called them apart and making them touch his feet, said to them with a swelling heart, 'I have in my heart a particular purpose. Promise me truly, ye sinless ones, that when ye have become skilled in arms, ye will accomplish it.'
+
+"Vaisampayana continued, 'Hearing these words, the Kuru princes remained silent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +185,11 @@ _द्रोण बोले—_ निष्पाप राजकुमार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But Arjuna, O king, vowed to accomplish it whatever it was. Drona then cheerfully clasped Arjuna to his bosom and took the scent of his head repeatedly, shedding tears of joy all the while.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा कौरवेयास्ते तूष्णीमासन् विशाम्पते।  
@@ -206,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Drona endued with great prowess taught the sons of Pandu (the use of) many weapons both celestial and human.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणः पाण्डुपुत्रानस्त्राणि विविधानि च।  
@@ -225,6 +254,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, many other princes also flocked to that best of Brahmanas for instruction in arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +280,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Vrishnis and the Andhakas, and princes from various lands, and the (adopted) son of Radha of the Suta caste, (Karna), all became pupils of Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृष्णयश्चान्धकाश्चैव नानादेश्याश्च पार्थिवाः ।  
@@ -265,6 +304,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But of them all, the Suta child Karna, from jealousy, frequently defied Arjuna, and supported by Duryodhana, used to disregard the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +332,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arjuna, however, from devotion to the science of arms, always stayed by the side of his preceptor, and in skill, strength of arms, and perseverance, excelled all (his class-fellows). Indeed, although the instruction the preceptor gave, was the same in the case of all, yet in lightness and skill Arjuna became the foremost of all his fellow-pupils.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -327,6 +376,13 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Drona was convinced that none of his pupils would (at any time) be able to be equal to that son of Indra.
+
+"Thus Drona continued giving lessons to the princes in the science of weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐन्द्रिमप्रतिमं द्रोण उपदेशेष्वमन्यत ।  
@@ -354,6 +410,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while he gave unto every one of his pupils a narrow-mouthed vessel (for fetching water) in order that much time may be spent in filling them, he gave unto his own son Aswatthaman a broad-mouthed vessel, so that, filling it quickly, he might return soon enough. And in the intervals so gained, Drona used to instruct his own son in several superior methods (of using weapons).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +456,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Jishnu (Arjuna) came to know of this, and thereupon filling his narrow-mouthed vessel with water by means of the Varuna weapon he used to come unto his preceptor at the same time with his preceptor's son. And accordingly the intelligent son of Pritha, that foremost of all men possessing a knowledge of weapons, had no inferiority to his preceptor's son in respect of excellence. Arjuna's devotion to the service of his preceptor as also to arms was very great and he soon became the favourite of his preceptor. And Drona, beholding his pupil's devotion to arms, summoned the cook, and told him in secret, 'Never give Arjuna his food in the dark, nor tell him that I have told thee this.' A few days after, however, when Arjuna was taking his food, a wind arose, and thereupon the lamp that had been burning went out. But Arjuna, endued with energy, continued eating in the dark, his hand, from habit, going to his mouth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +591,12 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 अनुग्रहणम् अभ्यासः ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भुक्तवानेव कौन्तेयो न चास्मात्स न्यवर्तत । हस्ततेजस्विनो नित्यम् अभ्यासकृतिकारणात् इत्यत्र अभ्यासकृत्याख्यकारणात् हस्ततेजस्विनः ज्याघातेन हस्तमात्रे तेजोवतस्तस्यार्जुनस्य सः हस्तः अस्मात् भोजनात् न न्यवर्तत स्वहस्ततेजसैव तमो निरस्य पात्रादन्नं प्राश्य व्यक्षिपदित्यर्थः । अतो भुक्तवानेव कौन्तेय इति योजना । इदं च ग्रासादर्शनम् अन्धकारत्वादेव जातम्, आलोकान्तरे सति तत्तेज एवेति  
+भ्रान्त्या नात्र दृष्टिः प्रसरेदिति भावः । ईदृशाभ्यासकौशलस्य गोप्यत्वेनान्यज्ञानेयत्वात् प्रागन्धकारेऽन्नदाननिषेध इति ज्ञेयम् । ऽप्रयोगो बलवत्तरऽ इति पाठे बलवत्तरः प्रयोगः अस्त्रशस्त्रप्रयोगकौशलं मत्कृपया भविष्यति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -534,6 +606,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His attention being thus called to the force of habit, the strong-armed son of Pandu set his heart upon practising with his bow in the night.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +636,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, Drona, hearing the twang of his bowstring in the night, came to him, and clasping him, said, 'Truly do I tell thee that I shall do that unto thee by which there shall not be an archer equal to thee in this world.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -615,6 +697,11 @@ _द्रोणने कहा—_ अर्जुन! मैं ऐसा क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thereafter Drona began to teach Arjuna the art of fighting on horse-back, on the back of elephants, on car, and on the ground. And the mighty Drona also instructed Arjuna in fighting with the mace, the sword, the lance, the spear, and the dart. And he also instructed him in using many weapons and fighting with many men at the same time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणोऽर्जुनं भूयो हयेषु च गजेषु च।  
@@ -634,6 +721,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hearing reports of his skill, kings and princes, desirous of learning the science of arms, flocked to Drona by thousands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -680,6 +772,15 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst those that came there, O monarch, was a prince named Ekalavya, who was the son of Hiranyadhanus, king of the Nishadas (the lowest of the mixed orders). Drona, however, cognisant of all rules of morality, accepted not the prince as his pupil in archery, seeing that he was a Nishada who might (in time) excel all his high-born pupils. But, O oppressor of all enemies, the Nishada prince, touching Drona's feet with bent head, wended his way into the forest, and there he made a clay-image of Drona, and began to worship it respectfully, as if it was his real preceptor, and practised weapons before it with the most rigid regularity. In consequence of his exceptional reverence for his preceptor and his devotion to his purpose, all the three processes of fixing arrows on the bowstring, aiming, and letting off became very easy for him.
+
+"And one day, O grinder of foes, the Kuru and the Pandava princes, with Drona's leave, set out in their cars on a hunting excursion. A servant, O king, followed the party at leisure, with the usual implements and a dog. Having come to the woods, they wandered about, intent on the purpose they had in view. Meanwhile, the dog also, in wandering alone in the woods, came upon the Nishada prince (Ekalavya). And beholding the Nishada of dark hue, of body besmeared with filth, dressed in black and bearing matted locks on head, the dog began to bark aloud.
+
+"Thereupon the Nishada prince, desirous of exhibiting his lightness of hand, sent seven arrows into its mouth (before it could shut it).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निषादराजस्य हिरण्यधनुषः सुतः।  
@@ -699,6 +800,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The dog, thus pierced with seven arrows, came back to the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +833,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those heroes, who beheld that sight, were filled with wonder, and, ashamed of their own skill, began to praise the lightness of hand and precision of aim by auricular precision (exhibited by the unknown archer). And they thereupon began to seek in those woods for the unknown dweller therein that had shown such skill.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु द्रोणस्य शिरसा पादौ गृह्य परंतपः।  
@@ -746,6 +857,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 इष्वस्त्रे इषुप्रयोगे योगम् ऐकाग्र्यम् ॥३४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृत्वा द्रोणं महीमयम् इत्यत्र महीमयं मृण्मयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -755,6 +871,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, the Pandavas soon found out the object of their search ceaselessly discharging arrows from the bow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -852,6 +973,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding that man of grim visage, who was totally a stranger to them, they asked, 'Who art thou and whose son?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कृष्णं मलदिग्धाङ्गं कृष्णाजिनजटाधरम्।  
@@ -892,6 +1018,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अस्त्रे प्रयोगे लाघवं कौशलं येन शरा मुखे प्रविष्टा एव न तु तद्विद्धवन्तः ॥४०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शब्दवेध्यमदर्शयन् इत्यत्र शब्दो यत्र तत्र वेधनयोग्यो यथा भवति तथा अदर्शयन् स्वयं श्वानमपश्यन् ।
 </details>
 </details>
 
@@ -1000,6 +1131,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus questioned, the man replied, 'Ye heroes, I am the son of Hiranyadhanus, king of the Nishadas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निषादाधिपतेर्वीरा हिरण्यधनुषः सुतम् ।  
@@ -1032,6 +1168,11 @@ _एकलव्यने कहा—_ वीरो! आपलोग मुझ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know me also for a pupil of Drona, labouring for the mastery of the art of arms.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तमाज्ञाय तत्त्वेन पुनरागम्य पाण्डवाः।  
@@ -1051,6 +1192,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The Pandavas then, having made themselves acquainted with everything connected with him, returned (to the city), and going unto Drona, told him of that wonderful feat of archery which they had witnessed in the woods. Arjuna, in particular, thinking all the while, O king, Ekalavya, saw Drona in private and relying upon his preceptor's affection for him, said, 'Thou hadst lovingly told me, clasping me, to thy bosom, that no pupil of thine should be equal to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1104,6 +1250,13 @@ _अर्जुनने कहा—_ आचार्य! उस दिन त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why then is there a pupil of thine, the mighty son of the Nishada king, superior to me?"
+
+'Vaisampayana continued, 'On hearing these words, Drona reflected for a moment, and resolving upon the course of action he should follow, took Arjuna with him and went unto the Nishada prince.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कस्मान्मद्विशिष्टो लोकादपि च वीर्यवान्।  
@@ -1149,6 +1302,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he beheld Ekalavya with body besmeared with filth, matted locks (on head), clad in rags, bearing a bow in hand and ceaselessly shooting arrows therefrom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श मलदिग्धाङ्गं जटिलं चीरवाससम्।  
@@ -1175,6 +1333,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when Ekalavya saw Drona approaching towards him, he went a few steps forward, and touched his feet and prostrated himself on the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकलव्यस्तु तं दृष्ट्‌वा द्रोणमायान्तमन्तिकात्।  
@@ -1194,6 +1357,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of the Nishada king worshipping Drona, duly represented himself as his pupil, and clasping his hands in reverence stood before him (awaiting his commands).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1215,6 +1383,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Drona, O king, addressed Ekalavya, saying, 'If, O hero, thou art really my pupil, give me then my fees.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1313,6 +1486,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On hearing these words, Ekalavya was very much gratified, and said in reply, 'O illustrious preceptor, what shall I give? Command me; for there is nothing, O foremost of all persons conversant with the Vedas, that I may not give unto my preceptor.' Drona answered, 'O Ekalavya, if thou art really intent on making me a gift, I should like then to have the thumb of thy right hand.'
+
+"Vaisampayana continued, 'Hearing these cruel words of Drona, who had asked of him his thumb as tuition-fee, Ekalavya, ever devoted to truth and desirous also of keeping his promise, with a cheerful face and an unafflicted heart cut off without ado his thumb, and gave it unto Drona. After this, when the Nishada prince began once more to shoot with the help of his remaining fingers, he found, O king, that he had lost his former lightness of hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकलव्यस्तु तच्छ्रुत्वा वचो द्रोणस्य दारुणम्।  
@@ -1378,6 +1558,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at this Arjuna became happy, the fever (of jealousy) having left him.
+
+"Two of Drona's pupils became very much accomplished in the use of mace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनः प्रीतमना बभूव विगतज्वरः।  
@@ -1397,6 +1584,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These were Druvodhana and Bhima, who were, however, always jealous of each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1423,6 +1615,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Aswatthaman excelled everyone (in the mysteries of the science of arms).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थामा रहस्येषु सर्वेष्वभ्यधिकोऽभवत् ।  
@@ -1448,6 +1645,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The twins (Nakula and Sahadeva) excelled everybody in handling the sword.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरो रथश्रेष्ठः सर्वत्र तु धनंजयः।  
@@ -1472,6 +1674,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira surpassed everybody as a car-warrior; but Arjuna, however, outdistanced everyone in every respect--in intelligence, resourcefulness, strength and perseverance. Accomplished in all weapons, Arjuna became the foremost of even the foremost of car-warriors; and his fame spread all over the earth to the verge of the sea. And although the instruction was the same, the mighty Arjuna excelled all (the princes in lightness of hand). Indeed, in weapons as in devotion to his preceptor, he became the foremost of them all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1499,6 +1706,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And amongst all the princes, Arjuna alone became an Atiratha (a car-warrior capable of fighting at one time with sixty thousand foes).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्येष्वस्त्रोपदेशेषु सौष्ठवेन च वीर्यवान्।  
@@ -1519,6 +1731,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the wicked sons of Dhritarashtra, beholding Bhimasena endued with great strength and Arjuna accomplished in all arms, became very jealous of them.
+
+"O bull among men, one day Drona desirous of testing the comparative excellence of all his pupils in the use of arms, collected them all together after their education had been completed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणाधिकं भीमसेनं कृतविद्यं धनंजयम्।  
@@ -1538,6 +1757,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And before assembling them together, he had caused an artificial bird, as the would be aim, to be placed on the top of a neighbouring tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1564,6 +1788,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when they were all together, Drona said unto them, 'Take up your bows quickly and stand here aiming at that bird on the tree, with arrows fixed on your bowstrings; shoot and cut off the bird's head, as soon as I give the order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्रिमं भासमारोप्य वृक्षाग्रे शिल्पिभिः कृतम्।  
@@ -1578,6 +1807,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 भासं नीलपक्षं पक्षिणं शकुन्तमित्यन्ये गृध्रमित्यपरे ॥६८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृत्रिमं भासमारोप्य इत्यत्र ऽशकुन्तो भास उच्यतेऽ इत्यभिधानात् शकुनसूचकः शकुन्ताख्यः पक्षी भासः ।
 </details>
 </details>
 
@@ -1621,6 +1855,11 @@ _द्रोण बोले—_ तुम सब लोग इस गीधक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall give each of you a turn, one by one, my children.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्वाक्यसमकालं तु शिरोऽस्य विनिपात्यताम्।  
@@ -1645,6 +1884,11 @@ _द्रोण बोले—_ तुम सब लोग इस गीधक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then Drona, that foremost of all Angira's sons first addressed Yudhishthira saying, 'O irrepressible one, aim with thy arrow and shoot as soon as I give the order.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1671,6 +1915,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira took up the bow first, as desired, O king, by his preceptor, and stood aiming at the bird.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरः पूर्वं धनुर्गृह्य परंतपः।  
@@ -1691,6 +1940,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O bull of Bharata's race, Drona in an instant, addressing the Kuru prince standing with bow in hand, said, 'Behold, O prince, that bird on top of the tree.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विततधन्वानं द्रोणस्तं कुरुनन्दनम्।  
@@ -1710,6 +1964,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira replied unto his preceptor, saying, 'I do.' But the next instant Drona again asked him, 'What dost thou see now, O prince? Seest thou the tree, myself or thy brothers?' Yudhishthira answered, 'I see the tree, myself, my brothers, and the bird.' Drona repeated his question, but was answered as often in the same words. Drona then, vexed with Yudhishthira, reproachingly said, 'Stand thou apart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1816,6 +2075,11 @@ _द्रोणने कहा—_ क्या तुम इस वृक्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is not for thee to strike the aim.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाचापसर्पेति द्रोणोऽप्रीतमना इव ।  
@@ -1831,6 +2095,11 @@ _द्रोणने कहा—_ क्या तुम इस वृक्�
 
 तमिति वृक्षादिदर्शनात् व्यग्रदृष्टित्वं तेषां ज्ञात्वा सर्वानपि निराचकार ॥७७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नैतच्छक्यं त्वया वेद्धुम् इत्यत्र सर्वत्र दृष्टिपातेन लक्ष्ये एकाग्रऽप्रभावात् कुत्सनमिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1840,6 +2109,11 @@ _द्रोणने कहा—_ क्या तुम इस वृक्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Drona repeated the experiment with Duryodhana and the other sons of Dhritarashtra, one after another, as also with his other pupils, Bhima and the rest, including the princes that had come unto him from other lands. But the answer in every case was the same as Yudhishthira's viz., 'We behold the tree, thyself, our fellow-pupils, and the bird.' And reproached by their preceptor, they were all ordered, one after another, to stand apart.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

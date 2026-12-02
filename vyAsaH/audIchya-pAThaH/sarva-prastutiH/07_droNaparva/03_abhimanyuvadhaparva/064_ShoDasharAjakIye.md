@@ -29,6 +29,11 @@ title_full = "064 राजा अम्बरीषका चरित्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Nabhaga's son, Amvarisha, O Srinjaya, we hear, fell a prey to death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभागमम्बरीषं च मृतं सृञ्जय शुश्रुम।  
@@ -74,6 +79,11 @@ _नारदजी कहते हैं—_ सृंजय! मैंने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alone he battled a thousand times with a thousand kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बललाघवशिक्षाभिस्तेषां सोऽस्त्रबलेन च ।  
@@ -93,6 +103,11 @@ _नारदजी कहते हैं—_ सृंजय! मैंने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of victory, those foes, accomplished in weapons, rushed against him in battle from all sides, uttering fierce exclamations. Aided by his strength and activity and the skill he had acquired by practice, he cut off, by the force of his weapons, the umbrellas, the weapons, the standards, the cars, and the lances of those enemies, and dispelled his anxieties. Desirous of saving their lives, those men, doffing their coats of mail, implored him (for mercy). They sought his protection, saying, 'We yield ourselves to thee.' Reducing them to subjection and conquering the whole earth, he performed a hundred sacrifices of the best kind, according to the rites ordained in the scriptures, O sinless one! Food possessed of every agreeable quality was eaten (at those sacrifices) by large classes of people.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +149,11 @@ _नारदजी कहते हैं—_ सृंजय! मैंने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At those sacrifices, the Brahmanas were respectfully worshipped and greatly gratified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुभुजुः सर्वसम्पन्नमन्नमन्ये जनाः सदा।  
@@ -157,6 +177,11 @@ _नारदजी कहते हैं—_ सृंजय! मैंने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the regenerate classes ate sweet-meats, and Purikas and Puras, and Apupas and Sashkalis of good taste and large size, and Karambhas and Prithumridwikas, and diverse kinds of dainties, and various kinds of soup, and Maireyaka, and Ragakhandavas, and diverse kinds of confectionary, well-prepared, soft, and of excellent fragrance, and clarified butter, and honey, and milk, and water, and sweet curds, and many kinds of fruits and roots agreeable to the taste.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +242,11 @@ _नारदजी कहते हैं—_ सृंजय! मैंने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they that were habituated to wine drank in due time diverse kinds of intoxicating drinks for the sake of the pleasure that those produced, and sang and played upon their musical instruments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्म गाथा गायन्ति क्षीबा हृष्टाः पठन्ति च।  
@@ -242,6 +272,11 @@ _नारदजी कहते हैं—_ सृंजय! मैंने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Avid others, by thousands, intoxicated with what they drank, danced and merrily sang hymns to the praise of Amvarisha; while others, unable to keep themselves erect, fell down on the earth. In those sacrifices, king Amvarisha gave, as sacrificial presents, the kingdoms of hundreds and thousands of kings unto the ten million priests (employed by him) Having performed diverse sacrifices the king gave unto the Brahmanas, as sacrificial presents, numbers of princes and kings whose coronal locks had undergone the sacred bath, all cased in golden coats of mail, all having white umbrellas spread over their heads, all seated on golden cars, all attired in excellent robes and having large trains of followers, and all bearing their sceptres, and in possession of their treasuries.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +352,11 @@ _नारदजी कहते हैं—_ सृंजय! मैंने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great Rishis, seeing what he did, were highly gratified, and said, 'None amongst men in past times did, none in future will be able to do, what king Amvarisha of profuse liberality, is doing now.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवं पूर्वे जनाश्चक्रुर्न करिष्यन्ति चापरे ॥ १५ ॥  
@@ -346,6 +386,15 @@ _नारदजी कहते हैं—_ सृंजय! मैंने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he, O Srinjaya, died who was superior to thee in respect of the four cardinal virtues and who superior to thee, was, much more superior to thy son, thou shouldst not, therefore, saying, 'Oh, Swaitya, Oh, Swaitya', grieve for the latter who performed no sacrifice and made no sacrificial present.'" [^g7_7_64_1_n1] [^g7_7_64_1_n2]
+
+[^g7_7_64_1_n1]: The Bengal text reads this verse differently.
+
+[^g7_7_64_1_n2]: The words in italics are names of Indian confectionery, prepared with wheat or barley, milk, and sugar or honey.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

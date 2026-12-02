@@ -30,6 +30,11 @@ title_full = "022 युधिष्ठिरके विविध धर्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Whom do the eternal Brahmanas strictly observing religious rites call a proper object of gifts?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रैः कथं महाराज पुरुषस्तरितो भवेत्।  
@@ -77,6 +82,13 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Is a Brahmana that bears the symbols of the order of life he follows to be regarded as such or one who does not bear such indications is to be so regarded?' [^g13_13_22_1_n1]
+
+[^g13_13_22_1_n1]: Linga means signs or indications. A Lingin is one that bears signs and indications. Brahmanam (in both places) means one conversant with Brahman. The first, that is, Lingin implies either a Brahmacharin or a Sanyasin that always bears the marks of his order. An Alingin is one that is divested of such marks. Yudhishthira's question is, who, amongst these, should be considered worthy of gifts?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वतं नारदं चैवमसितं देवलं च तम्।  
@@ -123,6 +135,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'O monarch, it has been said that gifts should be made unto a Brahmana that adheres to the duties of his own order, whether, he bears the indications of a Brahmachari or not, for both are faultless, viz., he that bears such indications and he that is divested of them.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +231,13 @@ _भीष्मजी कहते हैं—_ राजन्! तब सब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'What fault does an uncleansed person incur, if he makes gifts of sacrificial butter or food with great devotion unto persons of the regenerate order?'
+
+"Bhishma said, 'Even one that is most destitute of self-restraint becomes, without doubt, cleansed by devotion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्घायो तपसा दीप्त वेदवेदाङ्गतत्त्ववित्।  
@@ -258,6 +282,11 @@ _नारदजी बोले—_ तपस्यासे प्रकाश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such a man, O thou of great splendour, becomes cleansed in respect of every act (and not with reference to gift alone).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +334,11 @@ _नारदजीने कहा—_ विप्रवर! पहले स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'It has been said that a Brahmana that is sought to be employed in an act having reference to the deities, should never be examined.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्रेतायुगं नाम प्रवृत्तं धर्मदूषणम्।  
@@ -346,6 +380,11 @@ _नारदजीने कहा—_ विप्रवर! पहले स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The learned, however, say that with respect to such acts as have reference to the Pitris, the Brahmana that is sought to be employed, should be examined (in the matter of both his conduct and competence).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +437,11 @@ _मार्कण्डेयजीने पूछा—_ जब इस प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'As regards acts that have reference to the deities, these fructify not in consequence of the Brahmana that is employed in doing the rites but through the grace of the deities themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रपूतं सदा हव्यं कव्यं चैव न नश्यति।  
@@ -417,6 +461,13 @@ _नारदजीने कहा—_ वेदमन्त्रसे सद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, those persons that perform sacrifice obtain the merit attached to those acts, through the grace of the deities. The Brahmanas, O chief of the Bharatas, are always devoted of Brahman. The Rishi Markandeya, one of the greatest Rishis endued with intelligence in all the worlds, said this in days of yore.' [^g13_13_22_6_n1]
+
+[^g13_13_22_6_n1]: The sense is that with respect to acts having reference to only the Pitris the conduct and competence of Brahmanas should be examined.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +494,13 @@ _नारदजीने कहा—_ वेदमन्त्रसे सद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Why, O grandsire, are there five viz., he that is a stranger, he that is endued with learning (connected with the duties of his order), he that is connected by marriage, he that is endued with penances, and he that adheres to the performance of sacrifices, regarded as proper persons?' [^g13_13_22_7_n1]
+
+[^g13_13_22_7_n1]: The commentator explains that five persons are mentioned in the question of Yudhishthira, K. P. Singha omits one. The Burdwan translator repeats the words of the original without any explanation. I take sambandhi to mean relatives by marriage. To this day, in all India, people make gifts or presents unto sons-in-law, etc.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चत्वारो ह्यथ ये वर्णा हव्यं कव्यं प्रदास्यते।  
@@ -467,6 +525,17 @@ _मार्कण्डेयजीने पूछा—_ यहाँ जो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'The first three, viz., strangers, relatives, and ascetics, when possessed of these attributes, viz., purity of birth, devotion to religious acts, learning, compassion, modesty, sincerity, and truthfulness, are regarded as proper persons. The other two, viz., men of learning and those devoted to sacrifices, when endued with five of these attributes, viz., purity of birth, compassion, modesty, sincerity, truthfulness, are also regarded as proper persons. Listen now to me, O son of Pritha, as I recite to thee the opinions of these four persons of mighty energy, viz., the goddess Earth, the Rishi Kasyapa, Agni (the deity of fire) and the ascetic Markandeya.'
+
+"The Earth said, 'As a clod of mud, when thrown into the great ocean quickly dissolves away, even so every kind of sin disappears in the three high attributes viz., officiation at sacrifices, teaching and receiving of gifts. [^g13_13_22_9_n1]
+
+[^g13_13_22_9_n1]: The sense is that no sin can touch a Brahmana who observes these three acts. These three acts are efficacious in washing away all sins. The commentator points out that by this the attributes of birth and knowledge are referred to.
+
+"Kasyapa said, 'The Vedas with their six branches, the Sankhya philosophy, the Puranas, and high birth, these fail to rescue a regenerate person if he falls away from good conduct.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -628,6 +697,13 @@ _नारदजीने कहा—_ अब मैं कन्या-वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g13_13_22_10_n1]
+
+[^g13_13_22_10_n1]: By good conduct is implied modesty and candour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातमात्रा तु दातव्या कन्यका सदृशे वरे।  
@@ -667,6 +743,11 @@ _नारदजीने कहा—_ अब मैं कन्या-वि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Agni said, 'That Brahmana who, engaged in study and regarding himself learned, seeks with the aid of his learning to destroy the reputation of others, falls away from righteousness, and comes to be regarded as dissociated from truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -718,6 +799,11 @@ _मार्कण्डेयजीने पूछा—_ महामुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily regions of felicity herein-after are never attained to by such a person of destructive genius.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं निवसते लक्ष्मीः कन्यकासु प्रतिष्ठिता।  
@@ -737,6 +823,13 @@ _नारदजीने कहा—_ कन्याओंमें सदा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'If a thousand Horse-sacrifices and Truth were weighed in the balance, I do not know whether the former would weigh even half as heavy as the latter.'
+
+"Bhishma continued, 'Having spoken these words, those four persons, each of whom is endued with immeasurable energy, viz., the goddess Earth, Kasyapa, Agni, and Bhrigu's son armed with weapons, quickly went away.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -922,6 +1015,11 @@ _मार्कण्डेयजीने पूछा—_ जो धर्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'If Brahmanas observant of the vow of Brahmacharyya in this world solicit the offerings one makes (unto one's deceased ancestors in Sraddhas) I ask, can the Sraddha be regarded well-performed, if the performer actually makes over those offerings unto such Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थाश्च नार्यश्च समानमेत-  
@@ -988,6 +1086,11 @@ _भीष्मजी कहते हैं—_ इस प्रकार ऋ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'If, having practised the vow of Brahmacharyya for the prescribed period (of twelve years) and acquired proficiency in the Vedas and their branches, a Brahmana himself solicits the offering made in Sraddhas and eats the same, he is regarded to fall away from his vow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1079,6 +1182,15 @@ _भीष्मजीने कहा—_ महाराज! जीवन-र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Sraddha, however, is not regarded as stained in any way.'
+
+"Yudhishthira said, 'The wise have said that duty of righteousness has many ends and numerous doors. Tell me, O grandsire, what however are the settled conclusions in this matter.' [^g13_13_22_16_n1]
+
+[^g13_13_22_16_n1]: Anekantam is explained by the commentator as Anekaphalakaram, i.e., of diverse kinds of fruits. The fruits attainable by a correct discharge of duties are of diverse kinds, because the objects of those duties, called Palms are of various kinds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रद्धया परया पूतो यः प्रयच्छेद् द्विजातये।  
@@ -1108,6 +1220,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhishma said, 'Abstention from injury to others, truthfulness, the absence of wrath (forgiveness), compassion, self-restraint, and sincerity or candour, O monarch, are the indications of Righteousness. There are persons who wander over the earth, praising righteousness but without practising what they preach and engaged all the while in sin. O king, He who gives unto such persons gold or gems or steeds, has to sink in hell and to subsist there for ten years, eating the while the faeces of such persons as live upon the flesh of dead kine and buffalos, of men called Pukkasas, of others that live in the outskirts of cities and villages, and of men that publish, under the influence of wrath and folly, the acts and the ommissions of others. Those foolish men who do give unto a Brahmana observant of the vow of Brahmacharyya the offerings made in Sraddhas (unto one's deceased ancestors), have to go, O monarch into regions of great misery.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1175,6 +1292,13 @@ _युधिष्ठिरने पूछा—_ पितामह! वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g13_13_22_17_n1]
+
+[^g13_13_22_17_n1]: Verse 22 contains 4 substantives in the genitive plural. All those are connected with vishtham in the previous verse. The commentator points out this clearly. Those living in the outskirts of towns and villages are tanners and other low castes. They who publish the acts and omissions of others are regarded as very vile persons, equivalent to such low caste men mentioned above. It is difficult to differ from the commentator, but it seems that genitives in the verse as are used for datives, in which case the meaning would be that they who give unto such persons shall also sink into hell. The Burdwan translator gives a ridiculous version of verse 22.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ब्राह्मणः साधयते हव्यं दैवात् प्रसिद्‌ध्यति।  
@@ -1230,6 +1354,11 @@ _भीष्मजीने कहा—_ बेटा! यज्ञ-होम 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Tell me, O grandsire, what is superior to Brahmacharyya?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपूर्वोऽप्यथवा विद्वान् सम्बन्धी वा यथा भवेत्।  
@@ -1259,6 +1388,13 @@ _युधिष्ठिरने पूछा—_ जो अपरिचित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What is the highest indication of virtue? What is the highest kind of purity?'
+
+"Bhishma said,--'I tell thee, O son, that abstention from honey and meat is even superior to Brahmacharyya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1321,6 +1457,11 @@ _भीष्मजीने कहा—_ कुलीन, कर्मठ, व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Righteousness consists in keeping within boundaries or in self-restraint, the best indication of Righteousness is Renunciation (which is also the highest kind of purity).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1388,6 +1529,13 @@ _काश्यप कहते हैं—_ नरेश्वर! जो ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g13_13_22_19_n1]
+
+[^g13_13_22_19_n1]: The Bengal reading Brahmacharyya is better than the Bombay reading of that word in the accusative. Bhishma apparently gives two answers. These however involve three. By maryyada is meant boundaries or limits. The duties of men have known bounds. To transgress those bounds would be to transgress duty. The highest indication of Righteousness is samah or absence of desire for all worldly objects; hence Renunciation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधीयानः पण्डितं मन्यमानो  
@@ -1449,6 +1597,11 @@ _मार्कण्डेयजी कहते हैं—_ यदि त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'In what time should one practise Righteousness?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1517,6 +1670,11 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In what time should wealth be sought?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदिष्टिनो ये राजेन्द्र ब्राह्मणा वेदपारगाः।  
@@ -1554,6 +1712,13 @@ _भीष्मजीने कहा—_ राजेन्द्र! (जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In what time should pleasure be enjoyed? O grandsire, do tell me this.'
+
+"Bhishma said,--'One should earn wealth in the first part of one's life. Then should one earn Righteousness, and then enjoy pleasure. One should not, however, attach oneself to any of these. One should regard the Brahmanas, worship one's preceptor and seniors, show compassion for all creatures, be of mild disposition and agreeable speech. To utter false-hood in a court of justice, to behave deceitfully towards the king, to act falsely towards preceptors and seniors, are regarded as equivalent (in heinousness) to Brahmanicide. One should never do an act of violence to the king's person. Nor should one ever strike a cow. Both these offences are equivalent to the sin of foeticide. One should never abandon one's (homa) fire. One should also never cast off one's study of the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1610,6 +1775,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should never assail a Brahmana by words or acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु धर्मं प्रशंसन्तश्चरन्ति पृथिवीमिमाम्।  
@@ -1629,6 +1799,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All these offences are equivalent to Brahmanicide.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1675,6 +1850,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said,--'What kind of Brahmanas should be regarded as good?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्वदेवं च ये मूढा विप्राय ब्रह्मचारिणे।  
@@ -1704,6 +1884,13 @@ _भीष्मजीने कहा—_ राजेन्द्र! अह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By making presents unto (what kind of) Brahmanas one may acquire great merit? What kind of Brahmanas are they whom one should feed? Tell me all this, O grandsire!'
+
+"Bhishma said, 'Those Brahmanas that are freed from wrath, that are devoted to acts of righteousness, that are firm in Truth, and that practise self-restraint are regarded as good. By making gifts unto them one acquires great merit. One wins great merit by making presents unto such Brahmanas as are free from pride, capable of bearing everything, firm in the pursuit of their objects, endued with mastery over their senses, devoted to the good of all creatures, and disposed to be friendly towards all. One earns great merit by making gifts unto such Brahmanas as are free from cupidity, as are pure of heart and conduct, possessed of learning and modesty, truthful in speech and observant of their own duties as laid down in the scriptures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1887,6 +2074,11 @@ _भीष्मजीने कहा—_ राजन्! पूर्वा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishis have declared that Brahmana to be a deserving object of gifts who studies the four Vedas with all their branches and is devoted to the six well-known duties (laid down in the scriptures).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाग्निं परित्यजेज्जातु न च वेदान् परित्यजेत्।  
@@ -1937,6 +2129,11 @@ _युधिष्ठिरने पूछा—_ पितामह! कै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One acquires great merit by making gifts unto Brahmanas possessed of such qualifications.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्रोधना धर्मपराः सत्यनित्या दमे रताः।  
@@ -1976,6 +2173,11 @@ _भीष्मजीने कहा—_ राजन्! जो क्रो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man who makes gifts unto a deserving Brahmana multiplies his merit a thousand-fold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2042,6 +2244,11 @@ _भीष्मजीने कहा—_ राजन्! जो क्रो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A single righteous Brahmana possessed of wisdom and Vedic lore, observant of the duties laid down in the scriptures, distinguished by purity of behaviour, is competent to rescue a whole race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञाश्रुताभ्यां वृत्तेन शीलेन च समन्वितः।  
@@ -2061,6 +2268,11 @@ _भीष्मजीने कहा—_ राजन्! जो क्रो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should make gifts of kine and horses and wealth and food and other kinds of articles unto a Brahmana that is possessed of such qualifications. By making such gifts unto such persons one earns great happiness in the next world. As I have already told thee even one such Brahmana is fully competent to rescue the entire race to which the giver belongs. What need I say, therefore, O dear son, of the merit of making gifts unto many Brahmanas of such qualifications? In making gifts, therefore one should always select the object to whom the gifts are to be made. Hearing of a Brahmana possessed of proper qualifications and regarded with respect by all good people, one should invite him even if he resides at a distance and welcome him when he arrives and one should worship him by all means in his power.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2119,6 +2331,13 @@ _भीष्मजीने कहा—_ राजन्! जो क्रो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+[^g13_13_22_23_n1]
+
+[^g13_13_22_23_n1]: i.e., by making gifts unto even a single such Brahmana, one rescues all the ancestors and descendants of one's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

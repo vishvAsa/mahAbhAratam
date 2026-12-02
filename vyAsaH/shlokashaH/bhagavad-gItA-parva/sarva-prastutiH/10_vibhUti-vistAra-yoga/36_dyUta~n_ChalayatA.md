@@ -40,6 +40,11 @@ title = "36 द्यूतञ् छलयतामस्मि"
 
 10.36 Of those who practise fraud with a view to defeat each other, I am gambling such a dice-play etc., I am the victory of those who achieve victory. I am the effort of those who make effort. I am the magnanimity of those who possess magnanimity of mind.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of dupes, I am the gambling; of the illuminated, I (am) the lustre; I am victory; I am effort; and the goodness of the good.'
+</details>
 </details>
 
 </div>
@@ -101,11 +106,28 @@ sattvavatam, of those possessed of sattva.
 धर्मज्ञानवैराग्यैश्वर्यलक्षणं सत्त्वकार्यमेवात्र सत्त्वमहम्।
 </details>
 
+
 <details><summary>रामरायः - ३६</summary>
 
 द्यूतमिति। छलं कुर्वन्तीति छलयन्तः तेषां छलयताम्। लक्षणया छलानां मध्ये द्यूतमस्मि। द्यूतलक्षणमाह— अक्षदेवनादि- लक्षणमिति। क्रयविक्रयऋणदायसंवित्सङ्गरादयश्छलानि, वञ्चनास्पदत्वात् तेषाम्। द्यूतस्य सर्वाधिकत्वं च क्षणादेव धर्मराजादीनां द्यूते पराजयेन निःस्वभवनाद् , दुर्योधनादीनां च राजराजीभवनाज्जयेनेति बोध्यम्। एवं धनापहरणफलकेषु वञ्चनाविषयेषु क्रयविक्रयादि- सर्वच्छलेषु द्यूतस्य प्रकृष्टत्वादेव ‘अक्षैर्मा दीव्यः’ इति श्रुतिर्द्यूतं निषेधति। तेजस्विनां यत् प्रधानं तेजः, जेतॄणां यः प्रधानो व्यवसायः, सत्त्ववतां यत् प्रधानं सत्त्वं तत् सर्वमहमस्मि। नात्र निर्धारणम् , किन्तु विभूतिमात्रकथनमेव। यद्वा तेजऔदार्यवैभवादीनां मध्ये तेजोऽहम् , जयापजययोर्मध्ये जयोऽहम् , सन्धिविग्रहयानयुद्धजयादिषु जेतृधर्मेषु जयोऽहमिति वा। व्यवसायः उद्योगः। उद्योगानुद्योगयोरुद्योगोऽहम् ; ‘उद्योगिनं पुरुषसिंहमुपैति लक्ष्मी’रित्युद्योगस्य प्रशंसितत्वात्। सङ्कल्पविकल्पनिश्चयादीनां मध्ये उद्योग उत्कृष्ट इति वा। अहमेवं करिष्यामीत्यादिसङ्कल्पादिभ्यः कर्मसु प्रवृत्तिरूपस्योद्योगस्य फलहेतुत्वेन प्रकृष्टत्वमिति बोध्यम्। सत्त्ववतां सत्त्वं सामर्थ्यम् , तच्च वाक्कायेन्द्रियमनोविषयत्वभेदेन चतुर्विधम्। ततश्च वाक्पाटव- कायपाटवेन्द्रियपाटवमनःपाटवानां मध्ये सत्त्वं मनःपाटवमहमस्मि। मनःपाटवस्यैव विद्यामोक्षादिहेतुत्वेनोत्कृष्टत्वात्। यद्वा सात्विकानां धर्मेषु सत्त्वादिषु सत्त्वमहम्। सत्त्वं शमदमादिलक्षणम्। आदिपदाद् यज्ञादिधर्मा ग्राह्याः। अथवा सत्त्वरजस्तमसां मध्ये सात्त्विकानां गुणो यः सत्त्वं सोऽहमेवेत्यर्थः। सत्त्वस्य च शमदमज्ञानादिहेतुत्वादुत्कृष्टत्वम् ॥३६॥
 
 [[५१८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I am the gambling of the fraudulent, I am the splendour of the splendid, I am victory, I am effort, I am the goodness of the good.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+द्यूतमिति । छलं कपटस्तं कुर्वतां मायया परस्वहारिणां मध्ये द्यूतमहं । सारिकाभिः क्रीडनं द्यूतं सर्वस्वहरणकारणम् । तेजः प्रागल्भ्यं तद्वतां तेजोऽहम् । जेतॄणां जयोऽहं । व्यवसायः उद्योगस्तद्वतां व्यवसायोहम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+द्यूतमिति । छलयतां मिथोवञ्चनापराणां संबन्धि द्यूतमहमस्मीत्याह-द्यूतमिति । सर्वस्वापहारहेतुत्वात् । तेजस्विनामाज्ञाधुरंधराणामप्रतिहता ऽऽज्ञा ऽहमित्याह-तेज इति । जयशालिनां संबन्धी जयोऽहमित्याह-जयो ऽस्मीति । व्यवसायिनामुद्यमो ऽस्मीत्याह-व्यवसाय इति । फलपर्यवसायित्वात् । सत्त्ववतां धर्मज्ञानवैराग्यादिसत्त्वकार्यमहमहमित्याह-सत्त्वमिति ।  
+वासुदेवधनंजयव्यासकवयो मद्भूतय इति ज्ञेया इत्याह-
 </details>
 </details>
 
@@ -123,6 +145,11 @@ sattvavatam, of those possessed of sattva.
 
 ॥10.36॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Dyuta (gambling), of cheaters am I; I am the lustre of the lustrous; victory am I; determination I am; the strength of the strong I am;
+</details>
 </details>
 
 </div>
@@ -132,12 +159,18 @@ sattvavatam, of those possessed of sattva.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.36 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+द्यूतं छलयतामस्मि तेजस्तेजस्विनामहम् ।  
+जयोऽस्मि व्यवसायोऽस्मि सत्त्वं सत्त्ववतामहम् ॥ ३६ ॥
 </details>
 </details>
 
@@ -216,6 +249,11 @@ I am Victory; I am Effort; and I am the Purity of the pure.
 तेजः splendour; तेजस्विनाम् of the splendid; अहम् I; जयः victory; अस्मि
 (I) am; व्यवसायः determination; अस्मि (I) am; सत्त्वम् the goodness;
 सत्त्ववताम् of the good; अहम् I.Commentary Of the methods of defrauding others I am gambling such as diceplay. Gambling is My manifestation. I am the power of the powerful. I am the victoyr of the victorious. I am the effort of those who make that effort.I am Sattva which assumes the forms of Dharma (virtue); Jnana (knowledge); Vairagya (dispassion); and Aisvarya (wealth or lordship) in Sattvic persons.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of those who deceive I am gambling, I am the prowess of the powerful, I am victory, I am effort, and I am the goodness of the good.
 </details>
 </details>
 

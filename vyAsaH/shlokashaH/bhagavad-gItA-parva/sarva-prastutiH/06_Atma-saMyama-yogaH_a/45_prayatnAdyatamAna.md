@@ -42,6 +42,11 @@ title = "45 प्रयत्नाद्यतमानस्तु योग�
 
 6.45 Because of such excellence of Yoga, through accumulation of merit collected in many births the Yogin striving earnestly, becomes cleansed from stains. Having become perfected, he reaches the supreme state, even though he had once gone astray. Sri Krsna now speaks of the superiority of the Yogin above all others because of his being devoted to the supreme goal of human existence.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The sedulously exerting yogī becomes assoiled of sin; and obtaining perfection after many births,footnote{Cp. Bh.-Gīta. VII-3, and VII-19.} thence passes on to the Supreme State.
+</details>
 </details>
 
 </div>
@@ -139,9 +144,27 @@ therefore.
 कश्चित्संशय इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ४५</summary>
 
 प्रयत्नादिति। ननु यतमान इत्यनेनैवालम् , कः पुनः प्रयत्नादित्यस्यार्थः, प्रत्युत पुनरुक्तिः? अत आह— अधिकमिति। तत्र योगमार्गे इत्यर्थः। पापस्य सम्यक् शुद्धिर्नामाभावः। तेन संशुद्धं निरस्तमित्यर्थः। संसिद्धः सम्यक् चित्तशुद्धिलक्षणसिद्धिं प्राप्त इत्यर्थः। उपचित्य वर्धयित्वा। यथा अनेकदिनेषु अनेकरूपिकाः सम्पाद्य धनी भवति कुशलस्तद्वदनेकजन्मसु अनेकयोगसंस्कारान् सम्पाद्य तत्समवायेन संसिद्धिं भजते योगीत्यर्थः। ततः संसिद्धिलाभानन्तरं ज्ञानप्राप्तिद्वारा मुक्तो भवतीत्याह— समुत्पन्नेति। परां गतिं मोक्षम्॥४५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Verily, a Yogin who strives with assiduity, purified from sins and perfected in the course of many births, then reaches the Supreme Goal.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+प्रयत्नादिति । प्रयत्नात्समाधौ प्रकृष्टो यत्नः प्रयत्नस्तस्मात्संसिद्ध्यै यतमानस्तत्परतया नित्यं निरन्तरं च नियमेन समाधिनिष्ठां कुर्वाणस्तु कालान्तरफलसिद्धेर्मन्दप्रयत्नाद्विक्षोरेनं व्यावर्तयितुं तुशब्दः । प्रकृष्टप्रयतस्तीव्रमोक्षेच्छुर्योंगी ब्रह्मविद्यतिः संशुद्धकिल्बिषः निरन्तरसमाधिनिष्ठया सम्यक् शोधितं निर्यापितं किल्बिषमज्ञानतत्कार्यलक्षणं यस्य सः संशुद्धकिल्बिषः । निःशेषविनष्टबाह्यवासनातत्कार्यकामकर्मफलः सन्ननेकजन्मसंसिद्धः अनेकेष्वेकव्यतिरिक्तेषु कपिञ्जलाधिकरणन्यायेन बहुवचनस्य त्रित्वे पर्यवसानादेकद्वित्रिषु जन्मसु संसिद्धः संसिद्धिः सम्यग्दर्शनं तद्वान् संसिद्धोऽप्रतिबद्धविज्ञानो निःशेषविनष्टभेदप्रत्ययो भूत्वा ततस्तेन सम्यग्दर्शनेनैव परां परमपुरुषार्थभूतां गतिं स्वात्मनाधिगम्यत इति गतिः स्वस्वरूपभूता परमावस्था तां विदेहमुक्तिं याति । निर्विशेषनित्यशुद्धबुद्धमुक्तसत्यपरमानन्दाऽद्वितीयब्रह्मात्मना स्वेन रूपेण तिष्ठतीत्यर्थः । एतेन तीव्रमोक्षेच्छोर्यतेः श्रवणमनननिदिध्याससमाधिषु क्रियान्तरानवकाशेनाधिकतरप्रयत्नेन भवितव्यमल्पप्रयत्नस्य तु चिरतरेणैव कालेन मुक्तिरिति सूचितं भवति ।  
+यतः शमदमसंन्यासाद्युत्तमसाधनसंपत्तिमत्ताधिकतरप्रयत्नसमनुष्ठितसमाधिनिष्ठासंभाविताद्वैतविज्ञानवतैव योगिना प्राप्यो भवति मोक्षस्ततस्तस्याद्वैतविज्ञानवत एव योगिनोऽन्यसाधनानुष्ठातृभ्य आधिक्यमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+प्रयत्नादिति । आदौ क्षणमात्रं शनैः शनैः क्षणोत्तराभिवृद्ध्या पुनः पुनः प्रयत्नाधिकं यतमानो ध्याननिष्ठो योगी तु स्वकृतध्यानाभ्यासबलेन संशुद्धं पुण्यपापतन्मिश्ररूपं किल्बिषं यस्य सो ऽयं संशुद्धकिल्बिषः सन् अनेकेषु जन्मसु किंचित्किंचित्संपादितवेदान्तश्रवणादिसंस्कारजनितप्रत्यगभिन्नब्रह्मज्ञानसंसिद्धो भूत्वा ततस्तादृशापरोक्षज्ञानानन्तरं परमामुत्कृष्टां गतिं मुक्तिं याति प्राप्नोतीत्यर्थः ।  
+एवंभूतयोगस्य मोक्षहेतुत्वेन योगिनः सर्वाधिकत्वमाह—
 </details>
 </details>
 
@@ -167,6 +190,11 @@ therefore.
 शेषः। यतनानन्तरमनेकजन्मसंसिद्ध इत्यन्यथाप्रतीतिनिरासायाह **एवमि**ति।
 योगे सम्पूर्णे संसिद्धेर्विलम्बे कारणाभावादिति भावः। व्याख्यातार्थे
 पुराणसम्मतिमाह **आह चे**ति।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+But endeavouring with great effort he becomes the Yogi destitute of all evil and becomes accomplished through many lives; thereupon he reaches the highest goal.
 </details>
 </details>
 
@@ -194,6 +222,61 @@ therefore.
 <details><summary>शङ्करनारायणः</summary>
 
 6.43-45 Tatra etc. upto param gatim. For a full success : for emancipation. Being not a master of himself : Indeed being exclusively under the control of other \[force\], he is forcibly driven towards the practice of Yoga by that \[mental impression of his\] former practice. This is not an ordinary thing. For, his act of passing over what strengthens the \[sacred texual\] sound is only due to his desire for knowing the Yoga. He passes over, i.e., he does not undertake, what strengthens the sound i.e., that which is of the nature of hymn-recitation etc. After that : after \[the rise of\] desire for knowing \[Yoga\]. Striving by method of practice, he attains the Vasudevahood (identity with the Surpeme) at the time of destruction of his body. It should not be regarded that he has achieved success by \[his pratice in\] that single body gone. Instead, it should be regarded that he had practised during the course of many a life-period. Therefore, it may be conclude that the fallen-from-Yoga is he who craves continously for activities of \[attaining\] the Bhagavat by abandoning all other activities. The superiority (or importance) of the Yoga, \[the Lord\] describes:
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्रयत्नाद् यतमानस्तु योगी संशुद्धकिल्विषः ।  
+अनेकजन्मसंसिद्धस्ततो याति परां गतिम् ॥ ४७ ॥
+
+योगभ्रष्टः योगाद्यथोक्तज्ञाननिष्ठतया  
+शास्त्रविहितस्वकर्मानुष्ठानलक्षणात् समाधेः भ्रष्टः  
+परमेश्वरसमापत्तिलक्षणं फलमप्राप्यैव विच्युतः सन्  
+श्रद्धाबीजे सत्यपि ईश्वरेच्छावशादेव सम्प्रति तीव्रसंवेगाभावाद्  
+यत्नादिसहकारिसामग्रीसाकल्याद्धिकार्या(ला)न्तरापेक्षिफलः सन्  
+पुण्यकृतां प्रकृष्टयज्ञदानतपःप्रभृतिशुभकर्मकारिणां  
+सम्बन्धिनो लोकान् तत्कर्मोचितभोगाधिकारणभूतानि भुवनानि  
+प्राप्य आसाद्य तत्र च तत्कर्मानुरूपाः शाश्वतीः समाः  
+सहस्रसंख्यानि वर्षाणि उषित्वा निवासम्नुभूय  
+ततस्तादृशकर्मफलोपभोगान्ते कर्मभूमौ अस्यां शुचीनां  
+श्रीमतां शुद्धाभिजनकर्मणां लक्ष्मीवतां कुले अन्वये  
+अभिजायते जन्म लभते । येन योगाभिवाञ्छालेशकलुषितचित्तत्वात्  
+असम्यगनुष्ठितात् कर्मयोगाद् भ्रंशं प्राप्तस्तस्य एषा  
+गतिर्निर्दिष्टा । यस्य तु अपवर्गप्रवणत्वेष्पि सति कुतश्चित् प्रतिबन्धात्  
+कर्मयोगः सम्यक् न निर्वृत्तः, स इमां गतिमाप्नोति इति  
+पक्षान्तरोपनासेन
+
+प्. १५६) आह - अथवा योगभ्रष्टो योगिनां  
+यथोक्तकर्मसमाधिनिष्ठानामत एव धीमतां  
+प्रकृष्टज्ञानयुक्तत्वात् प्रशस्यबुद्धिमतां कुले अन्वये जायते  
+समुत्पद्यते, ईदृशमेतत् एवंविधानां योगिनां कुले जन्म  
+दुर्लभतरं कर्मयोगभ्र्ष्टमन्तरेण न केनचित् प्राप्तुं शक्यम् ।  
+तस्मिंश्च जन्मनि तं बुद्धिसंयोगं तादृशं बुद्ध्या  
+ज्ञानसंस्कृतया धिया सम्बन्धं लभते । कं तं । पौर्वदैहिकम्  
+पूर्वस्मिन् देहे भवं, यत्र ज्ञानक्रियासमुच्चयानुष्ठानरूपो  
+योगस्तेनाश्रितः सन् न निर्वाहितः । तत्र किल  
+तथाविधयोगसमाश्रयणहेतुभूतज्ञानसंस्कृतया बुद्ध्या  
+सम्बन्धोऽस्याभूदेव, स च परमेश्वरानुग्रहं विना न भवति; सच  
+परमेश्वरानुग्रहो नादत्तफलो विरमति, अतः कुतश्चित् विघ्नलेशात्  
+कंचित् कालं विलम्ब्य पुनरभिव्यज्यत एव, ततस्तद्  
+बुद्धियोगमाहात्म्याद् भूयः पुनरपि प्रयत्नमारभते  
+संसिद्धिनिमित्तं योगफलावाप्त्यर्थं, यस्मात् तेनैव  
+पूर्वजन्मसम्बद्धेन मन्देनापि अभ्यासेन योगविषयेण  
+संस्कारात्मना अवस्थितेन अवशः अनिच्छन्नपि ह्रियते आत्मसात् क्रियते ।  
+कस्मात् तेन अभ्यासयोगेन ह्रीयते इत्याह - यस्मात्  
+कर्मसमाधिलक्षणस्य योगस्य जिज्ञासुरपि स्वरूपं ज्ञातुकामोऽपि  
+शब्दब्रह्म शास्त्रात्मकं तत्त्वं अतिवर्तते अतिक्रामति  
+निश्चयाभावाद् योगविषया प्रवृत्तिरेव न सम्भवति, संशयितस्य च  
+शास्त्रमुपकारकमतो य्गजिज्ञासुः शब्दब्रह्मातिवर्तते इति उक्तम् । स  
+पुनर्योगी प्रयत्नात् उद्योगात् यतमानः  
+योगमनुतिष्ठंस्तदनुष्ठानसंस्कारवशाच्च संशुद्धकिल्विषः  
+प्रक्षालिताज्ञानमयकिल्विषकलङ्को बहुभिर्जन्मभिः परां  
+काष्ठामधिरूढे तादृशि ज्ञाने ततः अनन्तरं संसिद्धः सम्यक्  
+प्राप्तप्रापणीयः परां गतिं परमात्मसमापत्तिलक्षणां,  
+प्रकृष्टां भूमिं प्राप्नोति, यतः परं गम्यान्तरं न विद्यते ॥ ४२-  
+४७ ॥
+
+एवंविधस्य कर्मयोगिनः प्रशंसार्थमाह -
 </details>
 </details>
 
@@ -272,6 +355,16 @@ therefore.
 6.45 प्रयत्नात् with assiduity; यतमानः striving; तु but; योगी the Yogi;
 संशुद्धकिल्बिषः purified from sins; अनेकजन्मसंसिद्धः perfected through many births; ततः then; याति reaches; पराम् the highest; गतिम्
 path.Commentary He gains experiences little by little in the course of many births and eventually attains to perfection. Then he gets the knowledge of the Self and attains to the final beatitude of life.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Verily, a Yogi who practises assiduously, being purified of all sins, is perfected through many births, (and) then attains the supreme Goal.
+</details>
+
+<details><summary>Telang</summary>
+
+But the devotee working with great efforts, and cleared of his sins, attains perfection after many births, and then reaches the supreme goal.
 </details>
 </details>
 

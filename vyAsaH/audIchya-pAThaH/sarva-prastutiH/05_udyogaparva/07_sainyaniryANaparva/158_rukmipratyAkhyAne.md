@@ -31,6 +31,11 @@ title_full = "158 रुक्मीका सहायता देनेके
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'About this time, there came into the Pandava camp Bhishmaka's son, foremost among all persons of truthful resolution, and known widely by the name of Rukmi. The high-souled Bhishmaka, who was otherwise called king Hiranyaroman, was the friend of Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु भीष्मकस्य महात्मनः।  
@@ -59,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he was most illustrious among the descendants of Bhoja and was the ruler of the whole southern country. And Rukmi was a disciple of that lion among the Kimpurushas who was known by the name of Drona, having his abode on the mountains of Gandhamadana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +110,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he had learnt from his preceptor the whole science of weapons with its four divisions. And that mighty-armed warrior had obtained also the bow named Vijaya of celestial workmanship, belonging to the great Indra, and which was equal to Gandiva in energy and to also Sarnga (held by Krishna). There were three celestial bows owned by the denizens of heaven, viz., Gandiva owned by Varuna, the bow called Vijaya owned by Indra, and that other celestial bow of great energy said to have been owned by Vishnu. This last (Sarnga), capable of striking fear into the hearts of hostile warriors, was held by Krishna. The bow called Gandiva was obtained by Indra's son (Arjuna) from Agni on the occasion of the burning of Khandava, while the bow called Vijaya was obtained from Drona by Rukmi of great energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +167,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Baffling the nooses of Mura and slaying by his might that Asura, and vanquishing Naraka, the son of the Earth, Hrishikesa, while recovering the begemmed ear-rings (of Aditi), with sixteen thousand girls and various kinds of jewels and gems, obtained that excellent bow called Sarnga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुमाद् रुक्मी महातेजा विजयं प्रत्यपद्यत।  
@@ -188,6 +208,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Rukmi having obtained the bow called Vijaya whose twang resembled the roar of the clouds came to the Pandavas, as if inspiring the whole universe with dread.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुक्मी तु विजयं लब्ध्वा धनुर्मेघनिभस्वनम् ॥ ९ ॥  
@@ -213,6 +238,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Formerly, proud of the might of his own arms, the heroic Rukmi could not tolerate the ravishment of his sister Rukmini by wise Vasudeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +270,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He had set out in pursuit, having sworn that he would not return without having slain Janardana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा प्रतिज्ञां नाहत्वा निवर्तिष्ये जनार्दनम् ॥ ११ ॥  
@@ -265,6 +300,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And accompanied by a large army consisting of four kinds of forces that occupied (as it marched) a very large portion of the earth, accoutred in handsome coats of mail and armed with diverse weapons and resembling the swollen current of the Ganga, that foremost of all wielders of weapons set out in pursuit of Vasudeva of Vrishni's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +358,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having come up to him of Vrishni's race who was lord and master of everything obtainable by ascetic austerities, Rukmi, O king, was vanquished and covered with shame. And for this he returned not to (his city) Kundina.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्रैव कृष्णेन रणे निर्जितः परवीरहा ॥ १४ ॥  
@@ -343,6 +388,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on the spot where that slayer of hostile heroes was vanquished by Krishna, he built an excellent city named Bhojakata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +446,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, that city filled with large forces and teeming with elephants, steeds., is widely known on the earth by that name.
+
+Endued with great energy, that hero, cased in mail and armed with bows, fences, swords and quivers, quickly entered the Pandava camp, surrounded by an Akshauhini of troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स कवच धन्वी तली खड्गी शरासनी ॥ १७ ॥  
@@ -421,6 +478,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Rukmi entered that vast army, under a standard effulgent as the sun, and made himself known to the Pandavas, from desire of doing what was agreeable to Vasudeva. King Yudhishthira, advancing a few steps, offered him worship.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +536,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And duly worshipped and eulogised by the Pandavas, Rukmi saluted them in return and rested for a while with his troops. And addressing Dhananjaya, the son of Kunti in the midst of the heroes there assembled, he said, 'If, O son of Pandu, thou art afraid, I am here to render thee assistance in the battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +621,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The assistance I will give thee will be unbearable by thy foes. There is no man in this world who is equal to me in prowess. I will slay those foes of thine whom thou, O son of Pandu, wilt assign to me. I will slay one of those heroes, viz., Drona and Kripa, and Bhishma, and Karna. Or, let all these kings of the earth stand aside. Slaying in battle thy foes myself, I will give thee Earth.' And he said this in the presence of king Yudhishthira the Just and of Kesava and in the hearing of the (assembled) monarchs and all others (in the camp).
+
+Then casting his eyes on Vasudeva and Pandu's son king Yudhishthira the Just, Dhananjaya the intelligent son of Kunti smilingly but in a friendly voice said these words, 'Born in the race of Kuru, being especially the son of Pandu, naming Drona as my preceptor, having Vasudeva for my ally, and bearing, besides the bow called Gandiva, how can I say that I am afraid?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो धमराजस्य केशवस्य च संनिधौ ॥ २४ ॥  
@@ -619,6 +693,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O hero, when on the occasion of the tale 'of cattle, I fought with the mighty Gandharvas, who was there to assist me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युध्यमानस्य मे वीर गन्धर्वैः सुमहाबलैः।  
@@ -638,6 +717,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that terrific encounter also with the Gods and Danavas banded together in great numbers at Khandava, who was my ally when I fought?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +749,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When, again, I fought with the Nivatakavachas and with those other Danavas called Kalakeyas, who was my ally?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवातकवचैर्युद्धे कालकेयैश्च दानवैः ।  
@@ -691,6 +780,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When, again, at Virata's city I fought with the numberless Kurus, who was my ally in that battle?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा विराटनगरे कुरुभिः सह संगरे।  
@@ -714,6 +808,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having paid my respects, for battle's sake, to Rudra, Sakra, Vaisravana, Yama, Varuna, Pavaka, Kripa, Drona, and Madhava, and wielding that tough celestial bow of great energy called Gandiva, and accoutred with inexhaustible arrows and armed with celestial weapons, how can a person like me, O tiger among men, say, even unto Indra armed with the thunderbolt, such words as I am afraid!--words that rob one of all his fame? O thou of mighty arms, I am not afraid, nor have I any need of thy assistance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,6 +843,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go therefore, or stay, as it pleaseth or suiteth thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्मिभीतो महाबाहो सहायार्थश्च नास्ति मे।  
@@ -769,6 +873,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of Arjuna, Rukmi taking away with him his army vast as the sea, repaired then, O bull of Bharata's race, to Duryodhana. And king Rukmi, repairing thither, said the same words unto Duryodhana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -817,6 +926,13 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But that king proud of his bravery, rejected him in the same way.
+
+'Thus, O king, two persons withdrew from the battle, viz., Rohini's son (Rama) of Vrishni's race and king Rukmi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वावेव तु महाराज तस्माद् युद्धादपेयतुः।  
@@ -842,6 +958,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after Rama had set out on his pilgrimage to the tirthas, and Bhishmaka's son Rukmi had departed thus, the sons of Pandu once more sat down for consulting with one another. And that conclave presided over by king Yudhishthira the Just, abounding with numerous monarchs, blazed forth like the firmament bespangled with lesser luminaries with the moon in their midst.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

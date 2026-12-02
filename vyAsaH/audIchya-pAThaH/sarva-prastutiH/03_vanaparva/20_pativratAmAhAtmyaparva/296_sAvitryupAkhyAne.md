@@ -29,6 +29,11 @@ title_full = "296 सावित्रीकी व्रतचर्या त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'At length, O king, after a long time had passed away, the hour that had been appointed for the death of Satyavan arrived.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः काले बहुतिथे व्यतिक्रान्ते कदाचन।  
@@ -54,6 +59,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as the words that had been spoken by Narada were ever present in the mind of Savitri, she had counted the days as they passed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गणयन्त्याश्च सावित्र्या दिवसे दिवसे गते।  
@@ -73,6 +83,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having ascertained that her husband would die on the fourth day following, the damsel fasted day and night, observing the Triratra vow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hearing of her vow, the king became exceedingly sorrow and rising up soothed Savitri and said these words, 'This vow that thou hast begun to observe, O daughter of a king, is exceedingly hard; for it is extremely difficult to fast for three nights together!' And hearing these words, Savitri said, 'Thou needst not be sorry, O father!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +182,11 @@ _द्युमत्सेन बोले—_ राजकुमारी! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This vow I shall be able to observe!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कार्यस्तात संतापः पारयिष्याम्यहं व्रतम्।  
@@ -191,6 +216,11 @@ _सावित्री बोली—_ पिताजी! आप चिन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have for certain undertaken this task with perseverance; and perseverance is the cause of the successful observance of vows.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +254,11 @@ _द्युमत्सेनने कहा—_ यह तो मैं त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having listened to her, Dyumatsena said, 'I can by no means say unto thee, Do thou break thy vow. One like me should, on the contrary, say,--Do thou complete thy vow!' And having said this to her, the high-minded Dyumatsena stopped. And Savitri continuing to fast began to look (lean) like a wooden doll.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा द्युमत्सेनो विरराम महामनाः।  
@@ -250,6 +285,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, thinking that her husband would die on the morrow, the woe-stricken Savitri, observing a fast, spent that night in extreme anguish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +388,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the Sun had risen about a couple of hand Savitri thinking within herself--To-day is that day, finished her morning rites, and offered oblations to the flaming fire. And bowing down unto the aged Brahmanas, and her father-in-law, and mother-in-law, she stood before them with joined hands, concentrating her senses. And for the welfare of Savitri, all the ascetics dwelling in that hermitage, uttered the auspicious benediction that she should never suffer widowhood. And Savitri immersed in contemplation accepted those words of the ascetics, mentally saying,--So be it!--And the king's daughter, reflecting on those words of Narada, remained, expecting the hour and the moment.
+
+Then, O best of the Bharatas, well-pleased, her father-in-law and mother-in-law said these words unto the princess seated in a corner, 'Thou hast completed the vow as prescribed. The time for thy meal hath now arrived; therefore, do thou what is proper!' Thereat Savitri said, 'Now that I have completed the purposed vow, I will eat when the Sun goes down.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति सावित्री ध्यानयोगपरायणा ।  
@@ -393,6 +440,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this is my heart's resolve and this my vow!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +520,13 @@ _सावित्री बोली—_ सूर्यास्त होन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'And when Savitri had spoken thus about her meal, Satyavan, taking his axe upon his shoulders, set out for the woods. And at this, Savitri said unto her husband, 'It behoveth thee not to go alone! I will accompany thee. I cannot bear to be separated from thee!' Hearing these words of hers, Satyavan said, 'Thou hast never before repaired to the forest. And, O lady, the forest-paths are hard to pass! Besides thou hast been reduced by fast on account of thy vow. How wouldst thou, therefore, be able to walk on foot?' Thus addressed, Savitri said, 'I do not feel langour because of the fast, nor do I feel exhaustion. And I have made up my mind to go. It behoveth thee not, therefore, to prevent me!' At this, Satyavan said, 'If thou desirest to go, I will gratify that desire of thine. Do thou, however, take the permission of my parents, so that I may be guilty of no fault!'
+
+"Markandeya continued, 'Thus addressed by her lord, Savitri of high vows saluted her father-in-law and mother-in-law and addressed them, saying, 'This my husband goeth to the forest for procuring fruits. Permitted by my revered lady-mother and father-in-law, I will accompany him. For to-day I cannot bear to be separated from him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +605,11 @@ _सत्यवान्‌ने कहा—_ सुन्दरि! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy son goeth out for the sake of the sacrificial fire and for his reverend superiors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपवासान्न मे ग्लानिर्नास्ति चापि परिश्रमः।  
@@ -609,6 +673,11 @@ _सत्यवान्‌ने कहा—_ यदि तुम्हें
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He ought not, therefore, to be dissuaded. Indeed, he could be dissuaded if he went into the forest on any other errand. Do ye not prevent me! I will go into the forest with him. It is a little less than a year that I have not gone out of the asylum. Indeed, I am extremely desirous of beholding the blossoming woods!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साभिवाद्याब्रवीच्छ्‌वश्रूं श्वशुरं च महाव्रता।  
@@ -652,6 +721,11 @@ _मार्कण्डेयजी कहते हैं—_ तब मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words Dyumatsena said, 'Since Savitri hath been bestowed by her father as my daughter-in-law, I do not remember that she hath ever spoken any words couching a request.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -698,6 +772,11 @@ _द्युमत्सेन बोले—_ जबसे सावित्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let my daughter-in-law, therefore, have her will in this matter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभाभ्यामभ्यनुज्ञाता सा जगाम यशस्विनी।  
@@ -737,6 +816,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, however, O daughter, act in such a way that Satyavan's work may not be neglected!'
+
+"Markandeya continued, 'Having received the permission of both, the illustrious Savitri, departed with her lord, in seeming smiles although her heart was racked with grief. And that lady of large eyes went on, beholding picturesque and delightful woods inhabited by swarms of peacocks. And Satyavan sweetly said unto Savitri, 'Behold these rivers of sacred currents and these excellent trees decked with flowers!' But the faultless Savitri continued to watch her lord in all his moods, and recollecting the words of the celestial sage, she considered her husband as already dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -783,6 +869,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with heart cleft in twain, that damsel, replying to her lord, softly followed him expecting that hour.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

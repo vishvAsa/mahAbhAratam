@@ -33,6 +33,13 @@ title_full = "105 व्यासजीके द्वारा विचित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'Soon after the monthly season of the princess of Kosala had been over, Satyavati, purifying her daughter-in-law with a bath, led her into the sleeping apartment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सत्यवती काले वधूं स्नातामृतौ तदा।  
@@ -57,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There seating her upon a luxurious bed, she addressed her, saying, 'O Princess of Kosala, thy husband hath an elder brother who shall this day enter thy womb as thy child. Wait for him tonight without dropping off to sleep.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -83,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of her mother-in-law, the amiable princess, as she lay on her bed, began to think of Bhishma and the other elders of the Kuru race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वश्र्वास्तद् वचनं श्रुत्वा शयाना शयने शुभे।  
@@ -107,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the Rishi of truthful speech, who had given his promise in respect of Amvika (the eldest of the princesses) in the first instance, entered her chamber while the lamp was burning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +165,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 व्यासजीके शरीरका रंग काला था, उनकी जटाएँ पिंगलवर्णकी और आँखें चमक रही थीं तथा दाढ़ी-मूँछ भूरे रंगकी दिखायी देती थी। उन्हें देखकर देवी कौसल्याने (भयके मारे) अपने दोनों नेत्र बंद कर लिये॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कद्रूणि चैव श्मश्रूणि इत्यत्र ‘क(द्रूः)द्रुः कनकपिङ्गला’ इत्यमरमाला । कद्रूणि कनकपिङ्गलानि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -152,6 +179,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The princess, seeing his dark visage, his matted locks of copper hue, blazing eyes, his grim beard, closed her eyes in fear. The Rishi, from desire of accomplishing his mother's wishes, however knew her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 माताका प्रिय करनेकी इच्छासे व्यासजीने उसके साथ समागम किया; परंतु काशिराजकी कन्या भयके मारे उनकी ओर अच्छी तरह देख न सकी॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सम्बभूव तया इत्यत्र सम्बभूव सङ्गतो बभूव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -172,6 +209,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the latter, struck with fear, opened not her eyes even once to look at him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +236,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when Vyasa came out, he was met by his mother, who asked him, 'Shall the princess have an accomplished son?' Hearing her, he replied, 'The son of the princess she will bring forth shall be equal in might unto ten thousand elephants. He will be an illustrious royal sage, possessed of great learning and intelligence and energy. The high-souled one shall have in his time a century of sons. But from the fault of his mother he shall be blind 'At these words of her son, Satyavati said, 'O thou of ascetic wealth, how can one that is blind become a monarch worthy of the Kurus?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +266,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How can one that is blind become the protector of his relatives and family, and the glory of his father's race? It behoveth thee to give another king unto the Kurus.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +302,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saying, 'So be it,' Vyasa went away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथेति प्रतिज्ञाय निश्चक्राम महायशाः ॥ १२ ॥
@@ -279,6 +336,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the first princess of Kosala in due time brought forth a blind son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सापि कालेन कौसल्या सुषुवेऽन्धं तमात्मजम्।  
@@ -307,6 +369,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Soon after Satyavati, O chastiser of foes, summoned Vyasa, after having secured the assent of her daughter-in-law. Vyasa came according to his promise, and approached, as before, the second wife of his brother. And Ambalika beholding the Rishi, became pale with fear And, O Bharata, beholding her so afflicted and pale with fear, Vyasa addressed her and said, 'Because thou hast been pale with fear at the sight of my grim visage, therefore, thy child shall be pale in complexion. O thou of handsome face, the name also thy child shall bear will be Pandu (the pale).' 'Saying this, the illustrious and best of Rishis came out of her chamber. And as he came out, he was met by his mother who asked him about the would-be-child. The Rishi told her that the child would be of pale complexion and known by the name of Pandu. Satyavati again begged of the Rishi another child, and the Rishi told her in reply, 'So be it.' Ambalika, then, when her time came, brought forth a son of pale complexion. Blazing with beauty the child was endued with all auspicious marks. Indeed, it was this child who afterwards became the father of those mighty archers, the Pandavas.
+
+"Some time after, when the oldest of Vichitravirya's widows again had her monthly season, she was solicited by Satyavati to approach Vyasa once again. Possessed of beauty like a daughter of a celestial, the princess refused to do her mother-in-law's bidding, remembering the grim visage and strong odour of the Rishi. She, however, sent unto him, a maid of hers, endued with the beauty of an Apsara and decked with her own ornaments. And when the Vyasa arrived, the maid rose up and saluted him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +503,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she waited upon him respectfully and took her seat near him when asked.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य पुत्रा महेष्वासा जज्ञिरे पञ्च पाण्डवाः।  
@@ -453,6 +527,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, the great Rishi of rigid vows, was well-pleased with her, and when he rose to go away, he addressed her and said, 'Amiable one, thou shalt no longer be a slave.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,6 +596,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy child also shall be greatly fortunate and virtuous, and the foremost of all intelligent men on earth!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामोपभोगेन रहस्तस्यां तुष्टिमगादृषिः ।  
@@ -535,6 +619,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अभुजिष्या अदासी ॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वं भुजिष्या भविष्यसि इत्यत्र ‘दासी भुजिष्या कथिता स्वामिनः पुत्रजन्मतः । अदासी च भवत्येषा रक्ष्या चैव विशेषतः’ इति वचनस्य व्याख्यानदासी सैव स्वामिनः सकाशात् पुत्रजन्मतः भुजिष्या कथिता, तथा पुनः अदासी दासी न भवतीत्यदासी विशेषतो रक्ष्या च भवतीति तदर्थः तस्य पात्रीभविष्यसीत्यर्थः ।  
+गन्धवत्या योजनगन्धिन्या(:) सत्यवत्या(:) ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -544,6 +634,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, the son thus begotten upon her by Krishna-Dwaipayana was afterwards known by the name of Vidura. He was thus the brother of Dhritarashtra and the illustrious Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +665,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vidura was free from desire and passion and was conversant with the rules of government, and was the god of justice born on earth under the curse of the illustrious Rishi Mandavya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मो विदुररूपेण शापात् तस्य महात्मनः।  
@@ -589,6 +689,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Krishna-Dwaipayana, when he met his mother as before, informed her as to how he had been deceived by the seniormost of the princesses and how he had begotten a son upon a Sudra woman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -615,6 +720,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having spoken thus unto his mother the Rishi disappeared from her sight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स धर्मस्यानृणो भूत्वा पुनर्मात्रा समेत्य च।  
@@ -634,6 +744,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus were born, in the field of Vichitravirya, even of Dwaipayana those sons of the splendour of celestial children, those propagators of the Kuru race.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

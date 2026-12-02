@@ -29,6 +29,11 @@ title_full = "061 अभिमन्युका पराक्रम और �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "And Drona's son, and Bhurisravas, and Chitrasena, O sire, and the son of Samyamani also, all fought with Subhadra's son. And while fighting alone with five tigers among men, people beheld him possessed of exceeding energy, like a young lion fighting with five elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौणिर्भूरिश्रवाः शल्यश्चित्रसेनश्च मारिष ।  
@@ -81,6 +86,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And no one among them equalled Krishna's son in sureness of aim, in bravery, in prowess, in lightness of hand or in knowledge of weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातिलक्ष्यतया कश्चिन्न शौर्ये न पराक्रमे।  
@@ -106,6 +116,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding his son, that chastiser of foes thus struggling and displaying his prowess in battle, Partha set up a leonine roar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +162,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing thy grandson, O king, thus afflicting thy host, thy warriors, O monarch, surrounded him on all sides. Then that smiter of foes, the son of Subhadra, depending upon his prowess and might, advanced with undepressed heart against the Dhartarashtra host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्वजिनीं धार्तराष्ट्राणां दीनशत्रुरदीनवत् ।  
@@ -167,6 +187,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while battling with the foe in that conflict, his mighty bow endued with the effulgence of the sun, was seen by all to be incessantly stretched for striking.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य लाघवमार्गस्थमादित्यसदृशप्रभम् ।  
@@ -186,6 +211,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And piercing the son of Drona with one shaft, and Salya with five, he overthrew the standard of Samyamani's son with eight shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +243,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with another sharp-edged arrow he cut off the mighty dart of golden staff, resembling a snake, that was hurled at him by Somadatta's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुक्मदण्डां महाशक्तिं प्रेषितां सौमदत्तिना।  
@@ -233,6 +268,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the heir of Arjuna, baffling in the very sight of Salya, his hundreds of terrible shafts, slew his four steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +301,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon Bhurisravas, and Salya, and Drona's son and Samyamani, and Sala struck with the fear at the strength of arms displayed by Krishna's son could not stay before him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिश्रवाश्च शल्यश्च द्रौणिः सांयमनिः शलः।  
@@ -282,6 +327,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O great king, the Trigartas and the Madras, with the Kekayas, numbering five and twenty thousand urged by thy son, all of whom were foremost of men accomplished in the science of arms and who were incapable of defeat by foes in battle, surrounded Kiritin with his son for slaying them both. Then, O king, that vanquisher of foes, the commander of the Pandava army, the prince of the Panchalas, beheld the cars of the father and the son (thus) surrounded (by the foe).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +358,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Supported by many thousands of elephants and cars, and by hundred thousands of cavalry and infantry, and stretching his bow in great wrath he advanced against that division of the Madras and the Kekayas, O chastiser of foes, leading his troops with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +418,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that division (of the Pandava army), protected by that renowned and firm bowman, and consisting of cars, elephants, and cavalry, looked resplendent as it advanced for the encounter. And while proceeding towards Arjuna, that perpetuator of Panchala's race struck Saradwat's son on his shoulder-joint with three arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽर्जुनप्रमुखे यान्तं पाञ्चालकुलवर्धनः ।  
@@ -382,6 +442,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And piercing the Madrakas then with ten sharp shafts, he speedily slew the protector of Kritavarman's rear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +473,13 @@ _संजय कहते हैं—_ माननीय राजन्! द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that chastiser of foes then, with a shaft of broad head, slew Damana, the heir of the high-souled Paurava.
+
+Then the son of Samyamani pierced the Panchala prince incapable of defeat in the battle with ten shafts, and his charioteer also with ten shafts. Then that mighty bowman, (thus) severely pierced, licked with his tongue the corners of his mouth, and cut off his enemy's bow with a broad-headed shaft of excessive sharpness. And soon the prince of Panchala afflicted his foe with five and twenty arrows, and then slew his steeds, O king, and then both the protectors of his wings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +567,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O bull of Bharata's race, Samyamani's son, standing on that car whose steeds were slain, looked at the son of the renowned king of the Panchalas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हताश्वे रथे तिष्ठन् ददर्श भरतर्षभ।  
@@ -514,6 +591,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then taking up a terrible scimitar of the best kind, made of steel, Samyamani's son walking on foot, approached Drupada's son staying on his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +618,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Pandavas, soldiers and Dhrishtadyumna also of Prishata's race beheld him coming like a wave and resembling a snake fallen from the skies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +670,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he whirled his sword and looked like the sun and advanced with the tread of an infuriate elephant. The prince of Panchala then, excited with rage, quickly taking up a mace, smashed the head of Samyamani's son thus advancing towards him, sharp-edged scimitar in grasp and shield in hand, as soon as the latter, having crossed the shooting distance, was near enough to his adversary's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य राजन् सनिस्त्रिंशं सुप्रभं च शरावरम्।  
@@ -602,6 +694,13 @@ _संजय कहते हैं—_ माननीय राजन्! द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then, O king, while falling down deprived of life, his blazing scimitar and shield, loosened from his grasp, fell down with his body on the ground.
+
+And the high-souled son of the Panchala king, of terrible prowess, having slain his foe with his mace, won great renown. And when that prince, that mighty car-warrior and great bowman, was (thus) slain, loud cries of oh and alas arose among thy troops, O sire. Then Samyamani, excited with rage upon beholding his own son slain, impetuously rushed towards the prince of Panchala who was incapable of defeat in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +722,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all the kings of both the Kuru and the Pandava armies beheld those two princes and foremost of car-warriors engaged in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् हते महेष्वासे राजपुत्रे महारथे।  
@@ -642,6 +746,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that slayer of hostile heroes Samyamani, excited with wrath, struck Prishata's son with three shafts like (the conductor of an elephant striking) a mighty elephant with hooks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -702,6 +811,11 @@ _संजय कहते हैं—_ माननीय राजन्! द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so Salya also, that ornament of assemblies, excited with wrath, struck the heroic son of Prishata on his breast. And then commenced (another) battle (there)."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

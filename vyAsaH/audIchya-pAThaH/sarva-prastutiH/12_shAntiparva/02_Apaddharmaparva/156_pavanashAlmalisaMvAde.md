@@ -29,6 +29,13 @@ title_full = "156 नारदजीकी बात सुनकर वाय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Having said these words unto the Salmali. that foremost of all persons conversant with Brahma, viz., Narada, represented unto the god of the wind all that the Salmali had said about him.'
+
+"Narada said, 'There is a certain Salmali on the breast of Himavat, adorned with branches and leaves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु राजेन्द्र शाल्मलिं ब्रह्मवित्तमः।  
@@ -79,6 +86,11 @@ _नारदजीने कहा—_ वायुदेव! हिमाल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His roots extend deep into the earth and his branches spread wide around. That tree, O god of the wind disregards thee. He spoke many words fraught with abuse of thyself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुव्याक्षेपयुक्तानि त्वामाह वचनानि सः।  
@@ -98,6 +110,11 @@ _नारदजीने कहा—_ वायुदेव! हिमाल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is not proper, O Wind, that I should repeat them in thy hearing. I know, O Wind, that thou art the foremost of all created things. I know too that thou art a very superior and very mighty being, and that in wrath thou resemblest the Destroyer himself.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +140,13 @@ _नारदजीने कहा—_ वायुदेव! हिमाल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Hearing these words of Narada, the god of wind, wending to that Salmali, addressed him in rage and said as follows.'
+
+"The Wind-god said, 'O Salmali, thou hast spoken in derogation of me before Narada.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +192,11 @@ _वायु बोले—_ सेमल! तुमने इधरसे ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know that I am the god of the wind. I shall certainly show thee my power and might. I know thee well. Thou art no stranger to me. The puissant Grandsire, while engaged in creating the world, had for a time rested under thee. It is in consequence of this incident that I have hitherto shown thee grace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +244,13 @@ _वायु बोले—_ सेमल! तुमने इधरसे ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O worst of trees, it is for this that thou standest unharmed, and not in consequence of thy own might. Thou regardest me lightly as if I were a vulgar thing. I shall show myself unto thee in such a way that thou mayst not again disregard me.'
+
+"Bhishma continued, 'Thus addressed, the Salmali laughed in derision and replied, saying, 'O god of the wind, thou art angry with me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्मां त्वमवजानीषे यथान्यं प्राकृतं तथा।  
@@ -260,6 +296,11 @@ _भीष्मजी कहते हैं—_ राजन्! पवनद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not forbear showing the extent of thy might. Do thou vomit all thy wrath upon me. By giving way to thy wrath, what wilt thou do to me? Even if thy might had, been thy own (instead of being derived), I would not still have been afraid of thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयि वै त्यज्यतां क्रोधः किं मे क्रुद्धः करिष्यसि।  
@@ -280,6 +321,11 @@ _भीष्मजी कहते हैं—_ राजन्! पवनद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am superior to thee in might. I should not be afraid of thee. They are really strong in understanding. They, on the other hand, are not to be regarded strong that are possessed of only physical strength.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +380,11 @@ _भीष्मजी कहते हैं—_ राजन्! पवनद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, the Wind-god said, 'Tomorrow I shall test thy strength.' After this, night came.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ निश्चित्य मनसा शाल्मलिर्वातकारितम् ॥ १४ ॥  
@@ -359,6 +410,11 @@ _भीष्मजी कहते हैं—_ राजन्! पवनद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Salmali, concluding mentally what the extent is of the Wind's might and beholding his own self to be inferior to the god, began to say to himself, 'All that I said to Narada is false. I am certainly inferior in might to the Wind. Verity, he is strong in his strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +442,11 @@ _भीष्मजी कहते हैं—_ राजन्! पवनद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Wind, as Narada said, is always mighty. Without doubt, I am weaker than other trees. But in intelligence no tree is my equal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +478,11 @@ _भीष्मजी कहते हैं—_ राजन्! पवनद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, relying upon my intelligence I shall look at this fear that arises from the Wind. If the other trees in the forest all rely upon the same kind of intelligence, then, verily, no injury can result to them from the god of the Wind when he becomes angry.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदहं बुद्धिमास्थाय भयं मोक्ष्ये समीरणात्।  
@@ -443,6 +509,11 @@ _भीष्मजी कहते हैं—_ राजन्! पवनद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of them. however, are destitute of understanding, and, therefore, they do not know, as I know, why or how the Wind succeeds in shaking and tearing them up.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

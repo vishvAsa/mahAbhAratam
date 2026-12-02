@@ -29,6 +29,11 @@ title_full = "243 युधिष्ठिरका भीमसेनको ग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O child, why dost thou use language such as this, towards the frightened Kurus, who are now in adversity and who have come to us, solicitous of protection!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मानभिगतांस्तात भयार्ताञ्छरणैषिणः ।  
@@ -53,6 +58,11 @@ _युधिष्ठिर बोले—_ तात! ये लोग भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Vrikodara, disunions and disputes do take place amongst those that are connected in blood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +111,11 @@ _युधिष्ठिर बोले—_ तात! ये लोग भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hostilities such as these do go on.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +171,11 @@ _युधिष्ठिर बोले—_ तात! ये लोग भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the honour of the family is never suffered to be interfered with.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरणं च प्रपन्नानां त्राणार्थं च कुलस्य च।  
@@ -206,6 +226,11 @@ _युधिष्ठिर बोले—_ तात! ये लोग भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If any stranger seeketh to insult the honour of a family, they that are good never tolerate such insult coming from the stranger. The wicked-souled king of the Gandharvas knoweth that we are living here from some time. Yet disregarding us, he hath done this deed which is so disagreeable to us! O exalted one, from this forcible seizure of Duryodhana and from this insult to the ladies of our house by a stranger, our family honour is being destroyed. Therefore, ye tigers among men, arise and arm yourselves without delay for rescuing those that have sought our protection and for guarding the honour of our family. Ye tigers among men, let Arjuna and the twins and thyself also that art brave and unvanquished, liberate Duryodhana, who is even now being taken away a captive! Ye foremost of warriors, these blazing cars, furnished with golden flagstaff's and every kind of weapons belonging to Dhritarashtra's sons, are ready here. With Indrasena and other charioteers skilled in arms, for guiding them, ride ye on these everfurnished cars of deep rattle! And riding on these, exert ye with activity for fighting with the Gandharvas to liberate Duryodhana. Even an ordinary Kashatriya (amongst those that are here), would to the height of his power, protect one that hath come hither for refuge!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते रथा नरव्याघ्राः सर्वशस्त्रसमन्विताः।  
@@ -229,6 +254,11 @@ _युधिष्ठिर बोले—_ तात! ये लोग भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What then, O Vrikodara, shall I say of thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +352,11 @@ _भीमसेन बोले—_ वीरवर भैया युधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Entreated for assistance in such words as 'O hasten to my aid!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्यूतकाले हि कौन्तेय वृजिनानि कृतानि वै।  
@@ -371,6 +406,11 @@ _भीमसेन बोले—_ वीरवर भैया युधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is there (amongst those standing around me) that is high-souled enough to assist even his foe, beholding him seeking shelter with joined hands? The bestowal of a boon, sovereignty, and the birth of a son are sources of great joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नन्तरे राजंश्चित्रसेनेन वै हृतः।  
@@ -404,6 +444,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, ye sons of Pandu, the liberation of a foe from distress is equal to all the three put together!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +527,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अभिधाव याहीति चोदित आर्यः त्राणं रक्षकः शरणागतस्य कः भवेत् । य आर्यो महान् स एव भवेत् । शरणागतरक्षणसमर्थो दुर्लभ इति भावः ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्राञ्जलिं शरणापन्नम् इत्यत्र शत्रुमपि शरणापन्नं दृष्ट्वा कः प्राणान् वहेदिति पूर्वेण सम्बन्धः । वरप्रदानम् अर्थिनामभीप्सितवरप्रदानम्, राज्यं शत्रून्विजित्य राज्यसम्पादनम्, पुत्रजन्म च पुत्रकामेष्ट्यादिना पुत्रजन्म च इति त्रितयं राज्ञामपेक्षितो धर्मः । त्रीणि पूर्वोक्तानि यानि त्रीणि, एकं शरणागतशत्रोर्मोक्षणं तत्समं तेषां त्रयाणां समम् ।  
+॥ इति सप्तत्रिंशदधिकद्विशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -518,6 +569,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What can be a source of greater joy to you than that Duryodhana sunk in distress seeketh his very life as depending on the might of your arms?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं चाप्यधिकमेतस्माद् यदापन्नः सुयोधनः।  
@@ -537,6 +593,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Vrikodara, if the vow in which I am engaged had been over, there is little doubt that I would myself have run to his aid.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -558,6 +619,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Strive thou by all means, O Bharata, to liberate Duryodhana by the arts of conciliation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साम्नैव तु यथा भीम मोक्षयेथाः सुयोधनम्।  
@@ -577,6 +643,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, however, the king of the Gandharvas cannot be managed by the arts of conciliation, then must thou try to rescue Suyodhana by lightly skirmishing with the foe. But if the chief of the Gandharvas do not let the Kurus off even then, they must be rescued by crushing the foe by all means.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +689,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Vrikodara, this is all I can tell thee now, for my vow hath been begun and is not ended yet!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावद्धि मया शक्यं संदेष्टुं वै वृकोदर।  
@@ -643,6 +719,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Hearing these words of Ajatasatru, Dhananjaya pledged himself, from respect for these commands of his superior, to liberate the Kauravas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजातशत्रोर्वचनं तच्छ्रुत्वा तु धनंजयः।  
@@ -667,6 +748,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arjuna said, 'If the Gandharvas do not set the Dhartarashtras free peacefully, the Earth shall this day drink the blood of the king of the Gandharvas!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +780,11 @@ _अर्जुन बोले—_ यदि गन्धर्वलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hearing that pledge of the truth-speaking Arjuna, the Kauravas then, O king, regained (the lost) tenor of their minds."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

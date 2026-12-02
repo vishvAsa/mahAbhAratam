@@ -31,6 +31,11 @@ title_full = "116 हर्यश्वका दो सौ श्यामक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'That best of monarchs, king Haryyaswa, after reflecting for a long while and breathing a long and hot sigh about the birth of a son, at last said, 'Those six limbs that ought to be high are high in this maiden.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हर्यश्वस्त्वब्रवीद् राजा विचिन्त्य बहुधा ततः।  
@@ -71,6 +76,11 @@ _नारदजी कहते हैं—_ तदनन्तर नृप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those seven, again, that ought to be slender are slender in her. Those three, again, which ought to be deep are deep in her. And lastly, those five that ought to be red are red in her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (श्रोण्यौ ललाटमूरू च घ्राणं चेति षडुन्नतम्।  
@@ -92,6 +102,11 @@ _नारदजी कहते हैं—_ तदनन्तर नृप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It seems that she is worth being looked at by even the gods and the Asuras, and is accomplished in all the arts and sciences.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +160,11 @@ _नारदजी कहते हैं—_ तदनन्तर नृप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of all auspicious signs, she will certainly bring forth many children. She is even capable of bringing forth a son who may become an emperor. Having regard to my wealth, tell me, O foremost of Brahmanas, what should be her dower.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकतः श्यामकर्णानां शतान्यष्टौ प्रयच्छ मे।  
@@ -172,6 +192,15 @@ _गालवने कहा—_ राजन्! आप मुझे अच्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Galava said, 'Give me eight hundred steeds, born in a good country, of lunar whiteness, and each with one ear black in hue. This auspicious and large-eyed maiden will then become the mother of thy sons, like the fire-stick becoming the genetrix of fire.'" [^g5_5_116_1_n1]
+
+[^g5_5_116_1_n1]: The limbs that should be 'prominent' or 'elevated' in order to constitute an indication of beauty or auspiciousness are variously mentioned. The general opinion seems to be that these six only, viz., the back of each palm, the two dorsa, and the two bosoms should be elevated. Another opinion would seem to indicate that the two bosoms, the two hips, and the two eyes should be so. The seven that should be delicate or slender are unanimously mentioned as the skin, the hair, the teeth, the fingers of the hands, the fingers of the feet, the waist, and the neck. The three that should be deep are the navel, the voice, and the understanding. The five that should be red are the two palms, the two outer corners of the eyes, the tongue, the nether and the upper-lips, and the palate. These five also, are variously given.
+
+"Narada continued, 'Hearing these words, that royal sage, king Haryyaswa, filled with sorrow, but blinded by lust, addressed Galava, that foremost of Rishis, saying, 'I have only two hundred steeds about me of the kind wanted by thee, although of other kinds all worthy of sacrifice, I have many thousand moving about (in my dominions), O Galava, I desire to beget only one son upon this damsel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा वचो राजा हर्यश्वः काममोहितः।  
@@ -192,6 +221,11 @@ _नारदजी कहते हैं—_ यह वचन सुनकर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kindly grant this request of mine.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वे मे शते संनिहिते हयानां यद्विधास्तव।  
@@ -211,6 +245,11 @@ _नारदजी कहते हैं—_ यह वचन सुनकर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of the king, that damsel said unto Galava, 'A reciter of Brahma granted me a boon that I would after each delivery, be a maiden again.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +303,11 @@ _नारदजी कहते हैं—_ यह वचन सुनकर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Give me away, therefore, to this king, accepting his excellent steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृपेभ्यो हि चतुर्भ्यस्ते पूर्णान्यष्टौ शतानि मे।  
@@ -303,6 +347,11 @@ _नारदजी कहते हैं—_ यह वचन सुनकर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this way, full eight hundred steeds may be obtained by thee from four kings in succession, and I also may have four sons. Collect thou the wealth intended for thy preceptor, in this way. Even this is what I think. It depends, however, oil thee, O Brahmana, as to how thou shouldst act.' Thus addressed by that maiden, the Muni Galava said these words unto king Haryyaswa, 'O Haryyaswa, O best of men, accept this damsel for a fourth part of the dower that I have settled, and beget only one son upon her.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +393,11 @@ _नारदजी कहते हैं—_ यह वचन सुनकर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Taking then that maiden and worshipping Galava, the king in due time and place had by her a son of the kind wished for.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य स तां कन्यां गालवं प्रतिनन्द्य च।  
@@ -363,6 +417,11 @@ _नारदजी कहते हैं—_ यह वचन सुनकर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son so born came to be called by the name of Vasumanas. Richer than all the wealthy kings of the earth, and resembling one of the Vasus themselves he became a king and giver of great wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +443,11 @@ _नारदजी कहते हैं—_ यह वचन सुनकर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'After some time, intelligent Galava came back and approaching the delighted Haryyaswa, said unto him, 'Thou hast, O king obtained a son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ काले पुनर्धीमान् गालवः प्रत्युपस्थितः।  
@@ -403,6 +467,11 @@ _नारदजी कहते हैं—_ यह वचन सुनकर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, this child is like the sun himself in splendour. The time hath come, O foremost of men, for me to go to some other king for alms.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +493,11 @@ _नारदजी कहते हैं—_ यह वचन सुनकर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, Haryyaswa who was even truthful in speech and steady in acts of manliness, and remembering that the balance of six hundred steeds could not be made up by him, gave Madhavi back to Galava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हर्यश्वः सत्यवचने स्थितः स्थित्वा च पौरुषे।  
@@ -443,6 +517,11 @@ _नारदजी कहते हैं—_ यह वचन सुनकर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Madhavi also, abandoning that blazing, kingly prosperity, and once more becoming a maiden, followed the footsteps of Galava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +547,11 @@ _नारदजी कहते हैं—_ यह वचन सुनकर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Galava too, saying, 'Let the steeds remain with thee' then went, accompanied by the maiden, to king Divodasa.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

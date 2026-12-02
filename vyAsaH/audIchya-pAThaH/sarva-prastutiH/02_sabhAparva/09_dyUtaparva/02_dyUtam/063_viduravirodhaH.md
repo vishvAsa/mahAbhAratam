@@ -35,6 +35,11 @@ title_full = "063 विदुरजीके द्वारा जूएका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vidura said,--"Gambling is the root of dissensions. It bringeth about disunion. Its consequences are frightful. Yet having recourse to this, Dhritarashtra's son Duryodhana createth for himself fierce enmity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्यूतं मूलं कलहस्याभ्युपैति  
@@ -68,6 +73,11 @@ _विदुरजी बोले—_ महाराज! जूआ खेल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The descendants of Pratipa and Santanu, with their fierce troops and their allies the Vahlikas, will, for the sins of Duryodhana meet with destruction. Duryodhana, in consequence of this intoxication, forcibly driveth away luck and prosperity from his kingdom, even like an infuriate bull breaking his own horns himself. That brave and learned person who disregarding his own foresight, followeth, O king, (the bent of) another man's heart, sinketh in terrible affliction even like one that goeth into the sea in a boat guided by a child. Duryodhana is gambling with the son of Pandu, and thou art in raptures that he is winning.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रातीपेयाः शान्तनवा भैमसेनाः सबाह्लिकाः।  
@@ -90,6 +100,11 @@ _विदुरजी बोले—_ महाराज! जूआ खेल�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रातिपेयाः प्रतीपान्वयजाः कृच्छ्रं सङ्कटम् ॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ज्ञाताः प्रिया इत्यत्र भैमसेनाः भयङ्करसेनासहिताः । ४ ऽकाम्बोजा बाह्लिका हयाःऽ इत्यभिधानात्, सबाह्लिकाः सहतुरगाः ।
 </details>
 </details>
 
@@ -134,6 +149,11 @@ _विदुरजी बोले—_ महाराज! जूआ खेल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it is such success that begeteth war, which endeth in the destruction of men. This fascination (of gambling) that thou has well-devised only leadeth to dire results.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चित्तमन्वेति परस्य राजन्  
@@ -157,6 +177,11 @@ _विदुरजी बोले—_ महाराज! जूआ खेल�
 
 अन्वेति अनुसरति कविः क्रान्तदर्शी । स्वां दृष्टिं क्रान्तदर्शित्वम् । बालनेत्राम् अव्युत्पन्ननेतृकाम् ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नावं समुद्र इव इत्यत्र बालः बालक एव नेता यस्याः ताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -168,6 +193,11 @@ _विदुरजी बोले—_ महाराज! जूआ खेल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus hast thou simply brought on by these counsels great affliction to thy heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +234,11 @@ _विदुरजी बोले—_ महाराज! जूआ खेल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And this thy quarrel with Yudhishthira, who is so closely related to thee, even if thou hadst not foreseen it, is still approved by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकर्षस्तेऽवाक्फलः सुप्रणीतो  
@@ -227,6 +262,11 @@ _विदुरजी बोले—_ महाराज! जूआ खेल�
 
 आकर्षस्तेऽवाक्फलः सुप्रणीतः । आकर्षो द्यूतम् अवाक् नीचगामिफलं यस्य सोवाक्फलः हानिमृत्युनरकप्रद इत्यर्थः । सुप्रणीतः सम्यक्प्रणीत उपस्थापितः शकुनिनेत्युपहासः । 'आकर्षः शारिफलके पाशके द्यूत इन्द्रिये' इति विश्वः । आकर्षस्ते स्वे धने कुप्रणीत इति पाठे स्वं धनं राज्यपुत्रादि तत्र आकर्षः धनाद्याकर्षणसाधनं काष्ठादिमयो हस्तः । कुत्सितेन शकुनिना प्रणीतः यतोऽयं द्यूतरूपः समाधिर्नियमः मन्त्रपदो मन्त्रपूर्वको भवतां हृदि प्ररूढः । किं तावतेत्यत आह युधिष्ठिरेणेति । अयमेक आकर्षः कलहः कलहरूपेण परिणंस्यत इत्यर्थः ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आकर्षते वाक्यबलप्रणीत इत्यत्र युधिष्ठिरेण वाक्यबलात् प्रणीतः कृतः हृदि प्रौढः प्रौढियुक्तः मन्त्रपदः भविष्यत्कार्याणामालोचनस्य स्थानभूतः सुधन्वा सुष्ठु तव पुत्रस्य धनवान् सकलः समाधिः तूष्णीं स्थितिः तव चित्तम् आकर्षते अङ्गीकारयति । ते सुचिरं सुखप्रदोऽस्तु । किञ्चित्कालं अनेन द्रव्येण सुखी भव । पश्चाद्भाविकार्यं त्वमेवानुभविष्यसीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -238,6 +278,11 @@ _विदुरजी बोले—_ महाराज! जूआ खेल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen, ye sons of Santanu, ye descendants of Pratipa, who are now in this assembly of the Kauravas, to these words of wisdom. Enter ye not into the terrible fire that hath blazed forth following the wretch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +319,11 @@ _विदुरजी बोले—_ महाराज! जूआ खेल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Ajatasatru, the son of Pandu, intoxicated with dice, giveth way to his wrath, and Vrikodara and Arjuna and the twins (do the same), who, in that hour of confusion, will prove your refuge? O great king, thou art thyself a mine of wealth. Thou canst earn (by other means) as much wealth as thou seekest to earn by gambling.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा मन्युं पाण्डवोऽजातशत्रु-  
@@ -303,6 +353,11 @@ _विदुरजी बोले—_ महाराज! जूआ खेल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What dost thou gain by winning from the Pandavas their vast wealth? Win the Pandavas themselves, who will be to thee more than all the wealth they have.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाराज प्रभवस्त्वं धनानां  
@@ -320,6 +375,13 @@ _विदुरजी बोले—_ महाराज! जूआ खेल�
 
 प्रभव उत्पत्तिः यावदिच्छेस्तावत्ते धनमस्तीत्यर्थः अत्यन्ततृष्णाप्यफलेत्याह बह्विति । जयः अजयः जितवान् । किं ते तत् ततः स्यान्न किमपि । अतो हेतोर्वसु विन्देह पार्थान् पार्थानेव धनरूपेण विन्द लभस्व । वसु जित्वेह पार्थानिति पाठे वसु जित्वा वसुजयशीलः । अन्येभ्योऽपि दृश्यन्त इति जयतेः क्वनिप् । तादृशस्त्वं पार्थानेव ईह ईहस्व इच्छाविषयान् कुरु । तेनैव तव महाँल्लाभ इत्यर्थः॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किञ्चिद्धः स्यात् इत्यत्र वः यद्वस्तु किञ्चित् स्यात् पाण्डवागमनकालेऽपि स्यात्, तद्वस्तु पार्थान् विन्देतेति योजना ।  
+॥ इति सप्तनवतितमोऽध्यायः ॥  
+॥ अथ अष्टनवतितमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -331,6 +393,11 @@ _विदुरजी बोले—_ महाराज! जूआ खेल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We all know the skill of Suvala in play. This hill-king knoweth many nefarious methods in gambling. Let Sakuni return whence he came. War not, O Bharata, with the sons of Pandu!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

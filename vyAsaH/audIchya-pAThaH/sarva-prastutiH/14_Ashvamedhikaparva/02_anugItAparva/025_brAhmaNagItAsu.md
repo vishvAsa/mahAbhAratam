@@ -29,6 +29,11 @@ title_full = "025 चातुर्होम यज्ञका वर्णन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'In this connection is recited the ancient story of what the institution is of the Chaturhotra (sacrifice). The ordinances are now being duly declared of that in its entirety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -53,6 +58,11 @@ _ब्राह्मणने कहा—_ प्रिये! इसी व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen to me, O amiable lady, as I declare this wonderful mystery. The agent, the instrument, the action and Emancipation,--these, O beautiful lady, are the four sacrificing priests by whom the universe is enveloped.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +114,11 @@ _ब्राह्मणने कहा—_ प्रिये! इसी व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hear in its entirety the assignment of causes (relating to this topic).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +221,11 @@ _ब्राह्मणने कहा—_ प्रिये! इसी व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The nose, the tongue, the eye, the skin, the ear numbering the fifth, the mind, and the understanding,--these seven should be understood as being caused by (the knowledge of) qualities. Smell, taste, colour, sound, touch, numbering the fifth, the objects of the mind, and the objects of the understanding, these seven are caused by action. He who smells, he who eats, he who sees, he who speaks, he who hears, numbering the fifth, he who thinks, and he who understands--these seven should be known as caused by the agent. Possessed of qualities, these enjoy their own qualities, agreeable or disagreeable. As regards the Soul, that is destitute of qualities. These seven are the causes of Emancipation. With them that are learned and possessed of sufficient understanding, the qualities, which are in the position of deities, eat the oblations, each in its proper place, and agreeably to what has been ordained. The person who is destitute of learning, eating diverse kind of food, becomes seized with the sense of mineness. Digesting food for himself, he becomes ruined through the sense of mineness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुषां बुध्यमानानां स्वं स्वं स्थानं यथाविधि।  
@@ -230,6 +250,11 @@ _ब्राह्मणने कहा—_ प्रिये! इसी व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The eating of food that should not be eaten, and the drinking of wine, ruin him. He destroys the food (he takes), and having destroyed that food, he becomes destroyed himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +281,11 @@ _ब्राह्मणने कहा—_ प्रिये! इसी व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man of learning, however, being possessed of puissance, destroys his food for reproducing it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +340,11 @@ _ब्राह्मणने कहा—_ प्रिये! इसी व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The minutest transgression does not arise in him from the food he takes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसा गम्यते यच्च यच्च वाचा निगद्यते।  
@@ -346,6 +381,11 @@ _ब्राह्मणने कहा—_ प्रिये! इसी व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever is thought of by the mind, whatever is uttered by speech, whatever is heard by the ear, whatever is seen by the eye, whatever is touched by the (sense of) touch, whatever is smelt by the nose, constitute oblations of clarified butter which should all, after restraining the senses with the mind numbering the sixth, be poured into that fire of high merits which burns within the body, viz., the Soul. The sacrifice constituted by Yoga is going on as regards myself. The spring whence that sacrifice proceeds is that which yields the fire of knowledge. The upward life-wind Prana is the Stotra of that sacrifice. The downward life-wind Apana is its Sastra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगयज्ञः प्रवृत्तो मे ज्ञानवह्निप्रदोद्भवः।  
@@ -377,6 +417,11 @@ _ब्राह्मणने कहा—_ प्रिये! इसी व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The renunciation of everything is the excellent Dakshina of that sacrifice. Consciousness, Mind, and Understanding--these becoming Brahma, are its Hotri, Adhwaryyu, and Udgatri. The Prasastri, his Sastra, is truth. Cessation of separate existence (or Emancipation) is the Dakshina.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +472,21 @@ _ब्राह्मणने कहा—_ प्रिये! इसी व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this connection, people conversant with Narayana recite some Richs. Unto the divine Narayana were animals offered in days of yore. Then are sung some Samanas. On that topic occurs an authority. O timid one, know that the divine Narayana is the soul of all.'" [^g14_14_25_1_n1] [^g14_14_25_1_n2] [^g14_14_25_1_n3] [^g14_14_25_1_n4] [^g14_14_25_1_n5]
+
+[^g14_14_25_1_n1]: 'These' refers to action, agent and instrument. The qualities of which they are possessed are goodness, passion, and darkness.
+
+[^g14_14_25_1_n2]: What is stated in these two verses is this: it is the Senses that enjoy; and not the Soul. This is well known to those that are learned. On the other hand, those that are not learned, regard this or that to be theirs, when in reality they are different from them. They are their selves, and not their senses, although they take themselves for the latter, ignorantly identifying themselves with things which they are not.
+
+[^g14_14_25_1_n3]: What is stated here is this: Restraining the senses and the mind, the objects of those senses and the mind should be poured as libations on the sacred fire of the Soul that is within the body.
+
+[^g14_14_25_1_n4]: i.e., truth is the Sastra of the Prasastri.
+
+[^g14_14_25_1_n5]: Narayana is taken by Nilakantha to stand here for either the Veda or the Soul. The animals offered up to Narayana in days of old were the senses offered up as sacrifices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "080 नकुलका निवेदन"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Nakula said, 'Much hath been said, O Madhava, by king Yudhishthira the just who is conversant with morality and endued with liberality, and thou hast heard what hath been said by Falguni also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तं बहुविधं वाक्यं धर्मराजेन माधव।  
@@ -79,6 +84,11 @@ _नकुल बोले—_ माधव! धर्मज्ञ और उद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards my own opinion, O hero, thou hast repeatedly expressed it, Hearing first what the wishes of the enemy are and disregarding all, do what thou regardest to be proper for the occasion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव फाल्गुनेनापि यदुक्तं तत् त्वया श्रुवम्।  
@@ -125,6 +135,11 @@ _नकुल बोले—_ माधव! धर्मज्ञ और उद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Kesava, diverse are the conclusions arrived at as regards diverse matters. Success, however, O chastiser of foes, is won when a man doth that which ought to be done in view of the occasion. When a thing is settled in one way on one occasion, it becometh unsuitable when the occasion becometh different. Persons, therefore, in this world, O foremost of men, cannot stick to the same opinion throughout. While we were living in the woods, our hearts were inclined towards a particular course of action. While we were passing the period of concealment, our wishes were of one kind, and now, at the present time, O Krishna, when concealment is no longer necessary, our wishes have become different.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तस्मिन् निमित्ते हि मतं भवति केशव।  
@@ -149,6 +164,11 @@ _नकुल बोले—_ माधव! धर्मज्ञ और उद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of the Vrishni race, while we wandered in the woods, attachment for the kingdom was not so great as now.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +251,11 @@ _नकुल बोले—_ माधव! धर्मज्ञ और उद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The period of our exile having ceased, hearing, O hero, that we have returned, an army numbering full seven Akshauhinis hath, through thy grace, O Janardana, been assembled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्तवनवासान् नः श्रुत्वा वीर समागताः।  
@@ -256,6 +281,11 @@ _नकुल बोले—_ माधव! धर्मज्ञ और उद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding these tigers among men, of inconceivable might and prowess, standing equipped for battle armed with weapons, what man is there that will not be struck with fear?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमान् हि पुरुषव्याघ्रानचिन्त्यबलपौरुषान् ।  
@@ -275,6 +305,11 @@ _नकुल बोले—_ माधव! धर्मज्ञ और उद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore going into the midst of the Kurus, speak thou first words fraught with mildness and then those fraught with threats, so that the wicked Suyodhana may be agitated with fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +334,11 @@ _नकुल बोले—_ माधव! धर्मज्ञ और उद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What mortal man is there, of flesh and blood, who would encounter in battle Yudhishthira and Bhimasena, the invincible Vibhatsu and Sahadeva, myself, thyself and Rama, O Kesava, and Satyaki of mighty energy. Virata with his sons, Drupada with his allies, and Dhrishtadyumna, O Madhava, and the ruler of Kasi of great prowess and Dhrishtaketu the lord of the Chedis? No sooner wilt thou go there than thou wilt, without doubt, accomplish, O thou of mighty arms, the desired object of king Yudhishthira the just.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +384,11 @@ _नकुल बोले—_ माधव! धर्मज्ञ और उद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vidura, and Bhishma and Drona and Vahlika, these talents, O sinless one, will understand thee when thou wouldst utter words of wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरश्चैव भीष्मश्च द्रोणश्च सहबाह्लिकः।  
@@ -364,6 +409,11 @@ _नकुल बोले—_ माधव! धर्मज्ञ और उद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They will solicit that ruler of men, Dhritarashtra and Suyodhana of sinful disposition, with his counsellors, to act according to the advice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चैनमनुनेष्यन्ति धृतराष्ट्रं जनाधिपम्।  
@@ -383,6 +433,11 @@ _नकुल बोले—_ माधव! धर्मज्ञ और उद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When thou, O Janardana, art the speaker and Vidura the listener, what subject is there that cannot be rendered smooth and plain?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

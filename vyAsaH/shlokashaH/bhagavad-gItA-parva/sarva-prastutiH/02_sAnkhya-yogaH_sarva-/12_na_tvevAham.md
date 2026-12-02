@@ -205,6 +205,11 @@ title = "12 न त्वेवाहम्"
 
 2.12 Indeed, I, the Lord of all, who is eternal, was never non-existent, but existed always. It is not that these selves like you, who are subject to My Lordship, did not exist; you have always existed. It is not that 'all of us', I and you, shall cease to be 'in the future', i.e., beyond the present time; we shall always exist. Even as no doubt can be entertainted that I, the Supreme Self and Lord of all, am eternal, likewise, you (Arjuna and all others) who are embodied selves, also should be considered eternal. The foregoing implies that the difference between the Lord, the sovereign over all, and the individual selves, as also the differences among the individual selves themselves, are real. This has been declared by the Lord Himself. For, different terms like 'I', 'you', 'these', 'all' and 'we' have been used by the Lord while explaining the truth of eternality in order to remove the misunderstanding of Arjuna who is deluded by ignorance. \[Now follows a refutation of the Upadhi theory of Bhaskara and the Ignorance theory of the Advaitins which deny any ultimate difference between the Lord and the Jivas.\] If we examine (Bhaskara's) theory of Upadhis (adjuncts), which states that the apparent differences among Jivas are due to adjuncts, it will have to be admitted that mention about differences is out of place when explaining the ultimate truth, because the theory holds that there are no such differences in reality. But that the differences mentioned by the Lord are natural, is taught by the Sruti also: 'Eternal among eternals, sentient among sentients, the one, who fulfils the desires of the many' (Sve. U. VI. 13, Ka. U. V. 13). The meaning of the text is: Among the eternal sentient beings who are countless, He, who is the Supreme Spirit, fulfils the desires of all.' As regards the theory of the Advaitins that the perception of difference is brought about by ignorance only and is not really real, the Supreme Being - whose vision must be true and who, therefore must have an immediate cognition of the differencelss and immutable and eternal consciousness as constituting the nature of the Atman in all authenticity, and who must thery be always free from all ignorance and its effects - cannot possibly perceive the so-called difference arising from ignornace. It is, therefore, unimaginable that He engages himself in activities such as teaching, which can proceed only from such a perception of differences arising from ignorance. The argument that the Supreme Being, though possessed of the understanding of nom-duality, can still have the awareness of such difference persisting even after sublation, just as a piece of cloth may have been burnt up and yet continues to have the appearance of cloth, and that such a continuance of the subltated does not cause bondage - such an argument is invalid in the light of another analogy of a similar kind, namely, the perception of the mirage, which, when understood to be what it is, does not make one endeavour to fetch water therefrom. In the same way even if the impression of difference negated by the non-dualistic illumination persists, it cannot impel one to activities such as teaching; for the object to whom the instruction is to be imparted is discovered to be unreal. The idea is that just as the discovery of the non-existence of water in a mirage stops all effort to get water from it, so also when all duality is sublated by illumination, no activity like teaching disciples etc., can take place. Nor can the Lord be conceived as having been previously ignorant and as attaining knowledge of unity through the scirptures, and as still being subject to the continuation of the stultified experiences. Such a position would stand in contradiction to the Sruti and the Smrti: 'He, who is all-comprehender' (Mun. U., 1. 1. 9); all knower and supreme and natural power of varied types are spoken of in Srutis, such as knowledge, strength and action' (Sve. U. 6. 8); 'I know, Arjuna, all beings of the past, present and future but no one knows Me,' etc. (Gita 7. 26). And again, if the perception of difference and distinction are said to persist even after the unitary Self has been decisively understood, the estion will arise - to whom will the Lord and the succession of teachers of the tradition impart the knowledge in accordance with their understanding; The estion needs an answer. The idea is that knowledge of non-duality and perception of differences cannot co-exist. If it be replied by Advaitins holding the Bimba-Pratibimba (the original and reflections) theory that teachers give instructions to their own reflections in the form of disciples such as Arjuna, it would amount to an absurdity. For, no one who is not out of his senses would undertake to give any instruction to his own reflections in mediums such as a precious stone, the blade of a sword or a mirror, knowing, as he does, that they are non-different from himself. The theory of the persistence of the sublated is thus impossible to maintain, as the knowledge of the unitary self destroys the beginningless ignorance in which differences falling outside the self are supposed to be rooted. 'The persistence of the sublated' does occur in cases such as the vision of the two moons, where the cause of the vision is the result of some real defect in eyesight, nor removable by the right understanding of the singleness of the moon. Even though the perception of the two moons may continue, the sublated cognition is rendered inconseential on the strength of strong contrary evidence. For, it will not lead to any activity appropriate for a real experience. But in the present context (i.e. the Advaitic), the conception of difference, whose object and cause are admittedly unreal, is cancelled by the knowledge of reality. So the 'persistence of the sublated' can in no way happen. Thus, if the Supreme Lord and the present succession of preceptors have attained the understanding of (Non-dual) reality, their perception of difference and work such as teaching proceeding from that perception, are impossible. If, on the other hand, the perception of difference persists because of the continuance of ignorance and its cause, then these teachers are themselves ignorant of the truth, and they will be incapable of teaching the truth. Further, as the preceptor has attained the knowledge of the unitary self and thery the ignorance concerning Brahman and all the effects of such ignorance are thus annihilated, there is no purpose in instructing the disciple. It it is held that the preceptor and his knowledge are just in the imagination of the disciple, the disciple and his knowledge are similarly the product of the imagination of the preceptor, and as such can not put an end to the ignorance in estion. If it is maintained that the disciple's knowledge destroys ignorance etc., because it contradicts the antecedent state of non-enlightenment, the same can be asserted of the preceptor's knowledge. The futility of such teachings is obvious. Enough of these unsound doctrines which have all been refuted.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Never at allfootnote{The particles 'tu' and 'eva' (meaning 'never at all') emphasizes God's eternality. Though souls are also eternal, this emphasis is wanting} was, that I was not, or thou or these rulers of men (were notfootnote{_i.e._, as _ātmās_, or spirits, we are all eternal _a parte ante_. in their case inasmuch as to show that souls are _subject_ to transmigration, whereas God is _not_. Cf: this verse with St John's Revelation I-8 "I am Alpha and Omega, the beginning and the ending," saith the Lord, "which is and which was, and which is to come, the Almighty."}). Never (will we all) again not going to befootnote{Eternal _a parte post_.} hereafter.
+</details>
 </details>
 
 </div>
@@ -339,6 +344,7 @@ multiplicity of the Self.
 नित्यत्वेनानित्याद्देहाद्वैलक्षण्यं सिद्धमित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 ‘न त्वेवाहम्’ इति श्लोकमवतारयति— कुत इति। कुतस्ते अशोच्याः? इति प्रश्नः। यतस्ते नित्याः, ततस्ते अशोच्याः इत्युत्तरम्। कथं ते नित्याः? इति पुनः प्रश्नः। तत्रोत्तरमाह— नेति श्लोकेन। यदि भीष्मादयः नित्यास्तर्हि अशोच्या एव, न तु नित्याः, म्रियमाणत्वात् , ततश्चानित्यान् तान् प्रत्यहं शोचामीत्याशङ्कायामाह भगवान् -‘न त्वेवाहम्’ इति श्लोकम् - इत्यवतारिकायाः आशयः। अहं जातु तु कदाचिदपि नैव नासमित्यन्वयः। सम्भाव्यनिषेधनिवर्तनार्थौ द्वौ नञौ। अहमिदानीमेव वर्ते, प्राक्तु कदाचिदपि नासमिति सम्भाव्यस्य निषेधस्य हि निवृत्तिरत्र कृता— नैव नासमिति। अस्यार्थमाह— किं त्वासमेवेति। देहानामुत्पत्तयो विनाशाश्च देहोत्पत्ति- विनाशाः, तेषु। अतीतकाले अनन्तेषु देहेषु जातेषु नष्टेषु च नाऽऽत्मा जातो नष्टः [^१_४७], किन्तु नित्य एवेत्यर्थः। नन्वात्मनः एकत्वाद् ‘वयम्’ इत्युक्तिर्न सङ्गच्छत इत्यत्राह— देहभेदेति। उपाधीनां देहानां बहुत्वाद् वयमिति बहुवचननिर्देशः, न त्वात्मबहुत्वादित्यर्थः। 
@@ -381,6 +387,28 @@ multiplicity of the Self.
 
 [^१_५०]: ‘देहवदात्मनः’‘मनु अवबोधने’ इति धातोः आत्मनेपदित्वाद् अयं प्रयोगश्चिन्त्यः। ‘मनुताम्’ इति वा पाठः कल्प्यः।
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Never did I not exist, nor thou, nor these rulers of men; and no one of us will ever hereafter cease to exist.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तथैव पुराणवचनं च ऽयथैकस्मिन्नेव देहेऽवयवभेदमुपाश्रित्य शिरः करः पाद इत्यादि व्यवहारस्तथात्मैकत्वेऽपि व्यक्तिभेदमुपाश्रित्य त्वमहमयमित्यादिव्यवहारः सिध्यति नात्मभेदस्त्वपेक्ष्यते, एवं व्यवहारसिद्धावन्यथानुपपत्त्यसंभाव्नार्थापत्तिश्च प्रमाणम् । यत्त्वसत्यात्मभेदे सुखदुःखादिव्यवस्था न सिध्यतीति । तन्न । तस्याः कर्मैकनिबन्धनत्वादेकस्मिन्नेव देहे कर्मभेदेन सुखदुःखादिवैचित्र्यदर्शनात्सुखदुःखयोपुण्यपापकार्यत्वेन तद्भेदाद्भोक्तृभेदाच्च सुखदुःखादिव्यवस्थोपपत्तेः ‘यत्कर्म कुरुते तदभिसंपद्यतेऽ इति, ऽयथाकारी यथाचारी तथा भवतिऽ इति श्रुवणात्ततो नात्मैकत्वे सुखादिसांकर्यसिद्धिः । ऽनान्योऽतोऽस्ति विज्ञाताऽ इति श्रवणात्फलभोक्तृणामनेकत्वाच्च । सत्यप्यात्मैकत्वे तदाभासानामनेकत्वोपपत्तेः । यद्यप्यात्मैव सदा सर्वत्र जानाति तथापि तत्तद्देहे तत्तद्बुद्धिमुपादाय स्वयं जानाति देहभेदाद्बुद्धिभेदस्य नियतत्वात्प्रतिदेहं ज्ञानं तु भिद्यते । ज्ञायते वस्त्वनेनेति ज्ञानं नाम बुद्धिवृत्तिः । सा च परिच्छिन्ना चक्षुरिव स्वसंपृक्तवस्तुमात्रप्रकाशिनी । वृत्तेः परिच्छिन्नत्वात्पदार्थैः सर्वैः संबन्धो न घटते । यदि सर्वपदार्थैः संबन्धः स्यात्तदा सर्वे सर्वज्ञा भवेयुस्तदभावान्न सर्वेषां सार्वज्ञं सिध्यति । यथा विभोरपि महाकाशस्य शब्दसंभूतिहेतोः सर्वत्र भेरीपणवादिभिः संयोगे सत्यपि यत्र भेर्यादिस्ताड्यते तत्रैव शब्दोत्पत्तिर्न तु सर्वत्र, तथैकस्यात्मनः परिपूर्णस्यापि यत्र बुद्धिवृत्तेरर्थसंबन्धस्तत्रैव ज्ञानोदयो नान्यत्र ।
+
+ततो बुद्धिवृत्तीनामनेकत्वादव्यापकत्वाच्च सर्वेषां सार्वज्ञं नोपपद्यत इति सिद्धम् । ततः किंचिज्ज्ञान्प्रति प्रवृत्तिनिवृत्तिहेतुत्वाद्धिनिषेधशास्त्राणां सार्थक्यमेवोपपन्नं भवति । प्राणिनां सर्वज्ञत्वाभावस्य प्रतिपादितत्वाद्धेदान्तश्रवणजन्यज्ञानेन प्रत्यगभिन्नं परब्रह्म स्वात्मना यो विजानाति तस्यैव मुक्तिर्नेतरस्य । तथाच श्रुतिः-ऽतद्यो यो देवानां प्रत्यबुध्यत स एव तदभवत्तथर्षीणां तथा मनुष्याणाम्ऽ इति । तत आत्मैकत्वेऽपि मुक्तिरात्मज्ञानादेव सिध्यति ऽज्ञानादेव तु कैवल्यम्ऽ इति नियमश्रवणात्तत आत्मैकत्वेनैवोक्तदोषाणामवकाशः । आत्मनामनेकत्वं पूर्णत्वं चाभ्युपगतयतस्तव पक्ष एवामी दोषाः संप्रसज्यन्ते । तदुच्यते । आत्मनामनेकत्वे विभुत्वे चाभ्युपगते सत्यन्योन्येषामन्योन्यमनोबुद्ध्यादिभिः संयोगः संभवति । तेनोक्तरीत्या सुखदुःखबन्धमोक्षादीनां सांकर्यं च प्रसज्यते । नैक एष एवानर्थः । अपितु विभुत्वाद्यसिद्धिश्च । तथाहि । यद्यद्वस्तु स्वेतरभेदवत्तत्तत्परिच्छिन्नमित्यात्मनामनेकत्वे सत्यन्योन्यसत्ताभिरन्योन्यभेदवत्त्वेन परिच्छिन्नत्वात्पूर्णत्वं न सिध्यति, पूर्णत्वेऽङ्गीक्रियमाणे त्वनेकत्वं च न सिध्यति । पूर्णत्वानेकत्वयोः परस्परविरोधादात्मनां पूर्णत्वमनेकत्वं च ब्रह्मणापि निर्वोढुं न शक्यते । ततो भवताप्यात्मैकत्वमेवाभ्युपगन्तव्यम् । किंच । परिच्छिन्नाश्चिद्रूपाश्चानेके चात्मान इति यः पक्षः सोऽपि न सिध्यति । बहुश्रुतिस्मृतियुक्तिविरोधात् ।
+
+‘आकाशवत्सर्वगतश्च नित्यः’, ‘एकस्तथा सर्वभूतान्तरात्मा’, ‘एको देवः सर्वभूतेषु गूढः’, ‘एकः सन् बहुधा विचचार’, ‘एक एव हि भूतात्मा’, ‘निरपेक्ष एक एव साक्षी एकस्तेनेदं पूर्णं पुरुषेण सर्वं’, ‘अशरीरं शरीरेष्वनवस्थेष्ववस्थितम् । महान्तं विभुमात्मानम्’ इत्यादिश्रुतिभिः । ‘नित्यः सर्वगतः स्थाणुः’, ‘नित्यः सर्वगतोऽप्यात्मा कूटस्थो दोषवर्जितः । एकः सन् भिद्यते भ्रान्त्या मायया न स्वरूपतः’ इत्यादितिस्मृतिभिः आत्मा सर्वशरीरेष्वेक एव भवितुमर्हति पूर्णत्वाद्धटादिष्वाकाशवत् । आत्मा एक एव भवति निष्कलत्वात्सर्वप्रकाशकत्वात्सर्वसाक्षित्वात्सर्वत्राहंप्रत्ययार्थत्वाच्चेत्येवमादियुक्तिभिश्चात्मनः पूर्णतैवावध्रियते । निरुक्तश्रुतिस्मृतियुक्तिप्रामाण्यादेक एवात्मेति सिद्धान्तः । यतोऽहं त्वं चेमे जनाधिपाश्च पूर्वोक्तरीत्या भूतभविष्यद्वर्तमानकालेषु क्वचिदपि न भविष्याम इति न, किंतु भविष्याम एव । त्रिष्वपि कालेषु सत्तावन्त एव स्मस्ततोऽहं त्वं चेमे च सर्वे वयं परं ब्रह्मैव । प्रपञ्चतदभिमान्यादिसर्वदृश्यकल्पनाधिष्ठानभूतं निष्कलं निष्क्रियं शान्तमनन्तं नित्यशुद्धबुद्धमुक्तसत्यज्ञानानन्दाद्वयं ब्रह्मैव स्मः । ‘भोक्ता भोग्यं प्रेरितारं च मत्वा सर्वं प्रोक्तं त्रिविधं ब्रह्ममेतत्’, ‘ब्रह्मैवेदं सर्वम्’ इति च श्रवणात्त्वां च मां चैतांश्च सर्वान् परं ब्रह्मैवेति जानीहीत्यर्थः ।
+
+एवं तत्त्वंपदार्थयोः श्रुतियुक्तिभिः शोधितयोर्द्वयोरेकत्वे प्रतिपादिते सत्यपि त्वंपदार्थस्यात्मनोऽविद्यातत्कार्यकोटिभिस्तिरोहितत्वादतिसूक्ष्मत्वात् दुर्विज्ञेयत्वाच्च श्रोतुर्मुमुक्षोर्मन्दप्रज्ञस्य यावदप्रतिबद्धाऽपरोक्षं तावत् ‘आवृत्तिरसकृदुपदेशात्’ इति न्यायेन पुनः पुनस्त्वंपदार्थशोधनमेव सम्यक्कर्तव्यमिति सूचयितुमुत्तरग्रन्थमारभते । तत्र पूर्वं त्वंपदार्थस्यात्मनः कालत्रयेऽपि सद्भावे प्रतिपादिते सत्यप्येतद्देहनाशानन्तरं सत्ता न दृश्यते, कथं तत्र सद्भाव इति शङ्कावन्तमर्जुनमा̍लक्ष्य आत्मनो देहान्तरेऽपि सत्तां सदृष्टान्तं प्रत्यक्षानुमानाभ्यामवगमयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न त्विति । अहं परमेश्वरो जातु कदाचिदपि भक्तेच्छोपात्तलीलाविग्रहस्याविर्भावतिरोभावसत्त्वे ऽपि नासमिति न, किं त्वासमेव । चिरंतनत्वेन तव सच्चिदानन्दरूपत्वात् त्वादृशस्य जननमकरणाभावे ऽपि त्वद्विपरीतस्य मम कथमेवं स्यादिति तत्राह- न त्वमिति । यथा ऽहं परमेश्वरः तथा त्वमपि नासीरिति न, किं त्वासीरेव मदंशत्वात् । त्वदंशत्वेन मम जननाद्यभावे ऽपि भीष्मादीनां त्वदंशत्ववैधुर्यात् तेषां जन्माद्यभावः कथमिति तत्राह-नेम इति । इमे जनाधिपाः भीष्मादयः नासन्निति न, किं त्वासन्नेव, ऽपादो ऽस्य विश्वा भूतानि꣡ऽ इति श्रुत्यनुरोधेन तेषामपि मदंशत्वाविशेषात् भीष्मादिशब्दवाच्यदेहादौ जन्मस्थितिभङ्गं गते ऽपि तद्विलक्षणचैतन्यस्य परमार्थसत्यत्वात् । अहं त्वं चेमे च सर्वे वयमतः परं देहोत्पत्तेः प्राक् प्रलयानन्तरं च न भविष्याम इति न, किं तु भविष्याम एव ; देहदेहानुवृत्त्या सर्वे वयमिति बहुवचनं नात्मभेदाभिप्रायेण । आत्मन एकत्वादशोच्यत्वं सिद्धमित्यर्थः ।  
+आत्मन एकत्वे नित्यत्वमुक्तम् , तस्यैव पूर्वदेहपरित्यागे नूतनदेहस्वीकारे च विकारस्यावश्यंभावात्तद्गतो नित्यत्वं कथमित्यत्र सदृष्टान्तमुत्तरमाह-
+</details>
 </details>
 
 </div>
@@ -421,6 +449,11 @@ multiplicity of the Self.
 जीवानां परस्परमीश्वराच्च भेदे प्रतिपादितेऽपि बहुवचनं शरीरापेक्षया न
 त्वात्मापेक्षयेति वदतो शं.चा. भविष्यत्युत्तरम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Nor at any time verily I was not, nor thou, nor these princes of men; nor verily shall we all ever cease to be hereafter.
+</details>
 </details>
 
 </div>
@@ -432,12 +465,51 @@ multiplicity of the Self.
 
 ॥2.13 2.14॥ एवमर्थद्वयमाह  
   
-न हीत्यादि। अहं हि नैव नासम् अपि तु आसम् एवं त्वम् अमी च राजानः। आकारान्तरे च सति यदि शोच्यता तर्हि कौमारात् यौवनावाप्तौ किमिति न शोच्यते यो धीरः स न शोचति। धैर्यं च +++(N धैर्ये च)+++ एतच्छरीरेऽपि यस्यास्था नास्ति तेन सुकरम्। अतस्त्वं धैर्यमन्विच्छ।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.12 See Comment under 2.13
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+त्वं ज्ञातिगुर्वादिवधपर्यवसायिनः समरव्यापारस्य  
+अधर्म्यत्वदुःखोदर्कत्वादुपन्यस्यन् लोकद्वयबाधकत्वं प्राज्ञवत्  
+बुद्धिमानिव न जल्पसि । नैषा नैष्ठिकी बुद्धिः,  
+शरीरशरीरिविवेकज्ञानाभावजनिता विमतिरेव एषा । न हि एते  
+गुर्वादयोऽवश्यं विनाशिशरीरमात्रात्मकाः, किंतु नित्याः  
+शरीरिणः एते तद्व्यतिरिक्ताः । अत एव किं कुर्वन् त्वं  
+प्राज्ञवन्नाभिभाषसे अशोच्यान् विनाशाभावात् परमार्थतश्च  
+दुःखयोगाभावादशोचनीयान् परिदेवनस्य अविषयभूतान् अनुशोचन्  
+शोकविषयत्वेन भावयन् । यतश्च एते नित्याः, अत एव तान् गतासून्  
+तेभ्यस्तेभ्यः शरीरेभ्यः उत्क्रान्तप्राणान् मृतव्यपदेशभाजः,  
+तथाच अगतासून् तेषु तेषु शरीरेषु अवस्थितप्राणत्वात्  
+जीवद्व्यपदेशभाजः पण्डिताः विज्ञातपरमार्थाः न अनुशोचन्ति ॥  
+१२ ॥  
+तथाच जीवावस्थायामेव एषां तावत् नित्यत्वं  
+प्रतिपादयितुमाह
+
+न ह्येवाहं जातु नासं न त्वं नेमे जनाधिपाः ।  
+न चैव न भविष्यामः सर्वे वयमितः परम् ॥ १३ ॥
+
+प्. २३) यं मां वर्तमानं मन्यसेसः अहं न जातु न आसं  
+नञ्द्वयेन पूर्वकालभावमेव प्रकृतं प्रतिपादयति  
+नाहमभूत्वा भवामि, किंतु प्रागपि भूत्वा इदानीमपि भवामि ।  
+यथा अहं, तथा त्वमपि संप्रति वर्तमानत्वेन प्रतिभासमानः  
+पूर्वमपि आसीरेव, नतु अभूत्वा भवसि । यथाच त्वं, एवमिमेऽपि  
+वर्तमानत्वेन प्रतिभासमानाः सर्वे राजानः पूर्वमासन्नेव, न  
+पुनरभूत्वा भाव एषाम् । न च सर्वे एव वयमितः परम् अस्मात्  
+शरीरादनन्तरं न भविष्यामः भविष्याम एवेति । अनेन  
+युष्मदस्मत्परभेदेन व्यवस्थितस्य जीवलोकस्य कालत्रयेऽपि  
+सत्तासंभवात् नित्यत्वं प्रतिजानीते । आसम् इत्यादि तु  
+भूतादिक्रियाकर्तृत्वव्यपदेशो  
+विनाशधर्मकशरीरसामानाधिअकरण्यभ्रमकृतः, नतु नित्यस्य  
+भूतादिव्यपदेश उपपद्यते इति ॥ १३ ॥  
+ननु देहनिष्ठस्य जीवस्य कर्तृत्वज्ञातृत्वाद्युपलम्भः तत्  
+कथं तद्विनाशे तस्य नित्यत्वं स्यादिति दुराशंकां  
+प्रत्यक्षोपलभ्यनिदर्शनप्रतिपादनेन परिहर्तुमाह
 </details>
 </details>
 
@@ -528,6 +600,16 @@ was; न not; त्वम् thou; न not; इमे these; जनाधिप
 च and; एव also; न not; भविष्यामः shall be; सर्वे all; वयम् we; अतः from this time; परम् after.Commentary -- Lord Krishna speaks here of the immortality of the Soul or the imperishable nature of the Self (Atman).
 The Soul exists in the three periods of time (past; present and future).
 Man continues to exist even after the death of the physical body. There is life beyond.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+It is not indeed that I did not exist at any time, nor you, nor these kings; nor that we all shall not exist hereafter.
+</details>
+
+<details><summary>Telang</summary>
+
+Never did I not exist, nor you, nor these rulers of men; nor will any one of us ever hereafter cease to be.
 </details>
 </details>
 

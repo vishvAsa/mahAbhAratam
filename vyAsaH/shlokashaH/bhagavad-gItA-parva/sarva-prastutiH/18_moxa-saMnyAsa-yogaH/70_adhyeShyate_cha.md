@@ -41,6 +41,11 @@ title = "70 अध्येष्यते च"
 
 18.70 He who will study the dialogue between us, which is consistent with the path to realisation, by him I shall be worshipped through the sacrifice of knowledge. Such is My view. The meaning is that whateve sacrifice of knowledge is taught herein, by that I shall become worshipped by the mere fact of its study.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso, furthermore, will recite this Pious Discourse between us, I shall consider Myself paid by him the wisdom-sacrifice. Such is My mind.'
+</details>
 </details>
 
 </div>
@@ -135,11 +140,28 @@ others. Now, this is the reward for the hearer:
 नार्थवादः। श्रेयान्द्रव्यमयाद्यज्ञाज्ज्ञानयज्ञः परंतप इति प्रागुक्तम्।
 </details>
 
+
 <details><summary>रामरायः - ७०</summary>
 
 अध्येष्यत इति। यो धर्म्यमावयोरिमं संवादमध्येष्यते च तेन ज्ञानयज्ञेनाहमिष्टः स्यामिति मे मतिः। यज्ञानां द्रव्ययज्ञादीनां जपयज्ञःश्रेष्ठः `–` ‘यज्ञानां जपयज्ञोऽस्मी’त्युक्तत्वात्। स च त्रिविधः—विधिजपः, उपांशुजपः, मानसजपश्चेति। तत्र विधिजपो वाचा विस्पष्टं बहिर्मन्त्रोच्चारणम् ; उपांशुजपो निःशब्दं जिह्वोष्ठचलनपूर्वकं मन्त्रोच्चारणम् ; मानसजपस्तु मनसि केवलं मन्त्रोच्चारणं जिह्वोष्ठ- चलनादिरहितम्। एषु त्रिष्वपि जपेषु मानस उत्कृष्टः चित्तैकाग्र्यपूर्वकत्वान्मानसजपस्य। स एव मानसजप इह ज्ञानयज्ञशब्देनोच्यत इत्याह—विधीति। मानसत्वादिति। मनसोऽन्तःकरणत्वेनोत्कृष्टत्वात् तदीयोऽयं जपोऽप्युत्कृष्ट एवेति भावः। स्तूयत इति। ज्ञान- यज्ञतुल्यं गीताशास्त्राध्ययनमित्युच्यत इत्यर्थः। पक्षान्तरमाह—फलविधिरिति। तदेव विवृणोति—देवतेति। देवतादिविषयज्ञानयज्ञस्य यत्फलं तत्तुल्यं फलमस्य गीताध्येतुर्भवतीत्यर्थः। यथा ज्ञानयज्ञेनाग्न्यादिमन्त्रजपरूपेणाग्न्यादिदेवता इष्टा भवन्ति, तथा गीताध्ययनेन भगवानहमिष्टो भवेयमित्यर्थः। यद्वा मानसिकनारायणाष्टाक्षरीमन्त्रजपवद् गीताध्ययनमपि मत्प्रीतकारणमिति भावः। तेनेति। ज्ञान- यज्ञतुल्येनेत्यर्थः। अध्ययनेनेति। गीताध्ययनेनेत्यर्थः। ममेति। सर्वज्ञस्येत्यर्थः। ततश्चेश्वराभिमतत्वान्नात्र संशयादिः कार्यः। भगव- द्विषयकज्ञानयज्ञतुल्यमेव गीताध्ययनमिति सिद्धान्त एव॥७०॥
 
 [[१०१३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And he who will study this sacred dialogue of ours, by him I shall have been worshipped by the sacrifice of wisdom, I deem.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अध्येष्यत इति । तव च मम चावयोः संवादं संल्लापरूपंम धर्म्यं धर्मस्य मोक्षककारणस्य ज्ञानस्य सिद्धिहेतुत्वाद्धर्मादनपेतं धर्म्यान्म ग्रन्थं गीताशास्त्रं, यश्च मुमुक्षुबर्ब्राह्मणादिः श्रद्धया भक्त्या चार्थज्ञानपूर्वकमध्येष्यते नित्यं नियमेन पठिष्यतीत्यर्थः । तेनार्थज्ञानपूर्वकं गीताप्रवृत्तिं कुर्वता मद्भक्तेनाहं परमेश्वरः संततं ज्ञानयज्ञेन ज्ञानमात्मैकत्वविषयं ज्ञानमेव यज्ञो ज्ञानयज्ञस्तेन ज्ञानयज्ञेन इष्टः आराधितः स्यां भवेयम् । गीतापठनस्यार्थज्ञानपूर्वकत्वाद्व्रह्मण एव तदर्थत्वात्तदनुसंधानेन यत्फलं कैवल्यलक्षणं तत्क्रमेण गीताध्येता प्राप्नोतीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अध्येष्यत इति । यः पुमानावयोः कृष्णार्जुनयोरिमं धर्मादनपेतं धर्म्यं संवादमध्येष्यते जपरूपेण पठिष्यति तेन पुंसा उच्चैरुपांशु मानसानां यज्ञानां ज्ञानयज्ञस्य मानसत्वात् वैशिष्ट्यमिति गीताशास्त्राध्ययनरूपज्ञानयज्ञेनाहमिष्टः प्रसादितः स्यामिति मे मम परमेश्वरस्य मतिः ।  
+अन्यस्य पठतः श्रोतुः श्रवणफलमाह —
 </details>
 </details>
 
@@ -156,6 +178,11 @@ others. Now, this is the reward for the hearer:
 <details><summary>जयतीर्थः</summary>
 
 ॥18.70॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+He who will study this holy discourse between us,—by him I shall have been worshipped by Gnana-Yagna. Such is My mind.
 </details>
 </details>
 
@@ -256,6 +283,16 @@ he shall thereby worship Me at the altar of Wisdom.
 तेन by him; अहम् I; इष्टः worshipped; स्याम् (I) shall have been; इति
 thus; मे My; मतिः conviction. Commentary There are four kinds of sacrifice -- Vidhi; Japa; Upamsu and Manasa. Vidhi is ritual. Japa is recitation of a Mantra. Upamsu is Japa done in a whisper. Of the four kinds; JnanaYajna or the wisdomsacrifice comes under Manasa and is;
 therefore; the highest. The Gita is eulogised as a JnanaYajna. He who studies this scripture with faith and devotion will attain the fruit that is eal to that of performing JnanaYajna or meditation on a deity and the like.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And he who will study this sacred dialogue between us, will be sacrificing to Me through the knowledge-sacrifice; this is My opinion.
+</details>
+
+<details><summary>Telang</summary>
+
+And he who will study this holy dialogue of ours, will, such is my opinion, have offered to me the sacrifice of knowledge.
 </details>
 </details>
 

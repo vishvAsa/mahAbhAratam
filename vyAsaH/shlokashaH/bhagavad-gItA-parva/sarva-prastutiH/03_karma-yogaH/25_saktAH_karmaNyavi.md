@@ -27,6 +27,7 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः - मूलम्</summary>
+
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
 ॥3.25॥
@@ -36,6 +37,7 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 लोक-सङ्ग्रह-प्रकारश् च उच्यते  
 सक्ता इत्यादि-श्लोक-द्वयेन।
 </details>
+
 
 ॥3.25॥ **अविद्वांसः** आत्मन्य् अ-कृत्स्न-विदः  
 
@@ -93,6 +95,7 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 इत्यभिप्रयन् वाक्यार्थम् आह — आत्मनीत्यादिना कुर्याद् इत्यन्तेन।
 </details>
 
+
 ज्ञान-योगाधिकार-योग्यो ऽपि व्यपदेश्यः शिष्टः  
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
@@ -100,6 +103,7 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 विद्वान्, असक्तः इत्य् उभाभ्यां फलितम् उक्तं  
 ज्ञान-योगाधिकार-योग्यो ऽपीति। 
 </details>
+
 
 **लोक**रक्षणार्थं स्वाचारेण शिष्ट-लोकानां धर्मनिश्चयं **चिकीर्षुः**  
 
@@ -110,6 +114,7 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 स्वानुष्ठाने समान-अभिप्रायतया स-यूथ्यताऽऽपादनम्  
 इत्यर्थः।
 </details>
+
 
 कर्म-योगम् एव **कुर्यात्।**
 </details>
@@ -122,6 +127,11 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 <details><summary>आदिदेवानन्दः</summary>
 
 3.25 'The ignorant' are those people who do not know the entire truth about the self; 'attached to their work' means they are inseparably yoked to work. Because of their incomplete knowledge of the self, they are not alified for Jnana Yoga which is of the nature of practising knowledge of the self. They are alified for Karma Yoga only. As they should practise Karma Yoga for the vision of the self in the same manner Karma Yoga should be practised by one who is recognised as virtuous, who is unattached to work by reason of the vision of the self, and who wishes that his conduct should give guidance to others in virtuous conduct. In this way he should protect the world from chaos by his example. Such a person, even though alified for Jnana Yoga, should practice Karma Yoga.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Like the unwise, attached to works, act, Bhārata! (but) let the wise, in the interests of the world, also act, but unattached.'
 </details>
 </details>
 
@@ -197,6 +207,7 @@ is being given to such a knower of the Self:'
 यथोक्तशास्त्रार्थबोधयोग्योऽसीति दर्शयति।
 </details>
 
+
 <details><summary>रामरायः - २५</summary>
 
 सक्ता इति। कृतार्थबुद्धिः कृतार्थोऽहमिति बुद्धिशाली। कृतः साक्षात्कृतोऽर्थः परमार्थ आत्मा यया सा कृतार्था बुद्धिर्यस्य स कृतार्थबुद्धिरिति वा। कृतार्था कृतकृत्या बुद्धिर्यस्येति वा। आत्मनि कृतकृत्यत्वाकृतकृत्यत्वादिविशेषासम्भवाद् बुद्धिरेव सच्चिदानन्दात्म- तादात्म्यमापद्य कृतकृत्यतामात्मनि सम्भावयतीत्यर्थः। अन्यो वेति। त्वत्त इतरो वा अहमिव कृतार्थबुद्धिरात्मविदित्यर्थः। तस्यान्यस्य आत्मनस्तवापि कर्तव्याभावेऽपीतरानुग्रहः कर्तव्य एव। यथा मया इतरानुग्रहः क्रियते तथा मादृशेन त्वयाऽन्येन वाऽऽत्मविदा कर्तव्य एवेतरानुग्रहः [^१_१८१]कर्मकरणद्वारेत्यर्थः। तस्यापि तादृशस्यापि आत्मनः स्वस्य कर्तव्याभावेऽपीत्यन्वयः। तस्यापीत्यतः प्राक् तर्हीति पूरणीयम्। 
@@ -206,6 +217,22 @@ is being given to such a knower of the Self:'
 [^१_१८१]: कर्मानुष्ठानद्वारेत्यर्थः। 
 
 [[१८१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+As ignorant men act attached to work, O Bhârata, so should the wise man act, unattached, from a wish to protect the masses.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सक्ता इति । अविद्वांसोऽनात्मज्ञाः कर्मणि कर्मजन्यफले स्वर्गपुत्रधनादौ सक्ता आसक्तिमन्तो भूत्वा नियमेन श्रद्धाभक्तिभ्यां यथा विहितं कर्म कुर्वन्ति तथैव वर्तमानः सन् लोकसंग्रहं चिकीर्षुर्विद्वान् ब्रह्मविदाधिकारिकः स्वयममक्तः कर्तृत्वाभिनिवेशराहतः फलापेक्षारहितोऽपि भूत्वा कर्म कुर्याम् । एवं कुर्वन् स्वयं तीर्णः परानपि तारयतीति भावः । कर्तृत्वाभिनिवेशराहतत्वं फलानपेक्षित्त्वं साकल्यवैकल्ययोर्हर्षविषादशून्यत्वं च तज्ज्ञाज्ञयोर्वैलक्षण्यम् । नियमेन कर्मकरणं तूभयत्र सममेव ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सक्ता इति । हे भारत ! यथा येन प्रकारेण कर्मठाः किंचिद्विकलं कर्म फलोपधायकं न भवतीति भिया नित्यादिकर्मणि सक्ताः तत्कर्मफलाभिलाषयुक्ताः सन्तः कर्म कुर्वन्ति । के ते ? कर्मब्रह्मयाथात्म्यं न विदन्तीत्यविद्वांसः । अविद्वानिव कर्मकरणे बद्धः स्यादिति तत्राह—असक्त इति । तथा कर्मब्रह्मयाथात्म्यं वेत्तीति विद्वानपि स्वकर्तव्येषु नित्यादिकर्मसु कर्तृत्वाभिमानवैकल्येन तत्फलेष्वसक्तः फलाभिसंधिविधुरो भूत्वा लोकमर्यादास्थापनमात्रप्रयोजनत्वेन लोकसंग्रहं चिकीर्षुः सन् कर्तव्यमिति कर्म कुर्यात् ।  
+स्वफलमिच्छतां बन्धकारिषु बहुलतरायाससाध्येषु कर्मसु कर्मठाः प्रवृत्ताः सन्तो मुधा क्लिश्यन्तीति कृपया तान्प्रति सर्वकर्मसंन्यासलक्षणब्रह्मात्मैक्यज्ञानमेवोपदेष्टव्यमिति तत्राह—
 </details>
 </details>
 
@@ -223,6 +250,11 @@ is being given to such a knower of the Self:'
 
 ॥3.25॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Just as the ignorant full of attachments perform duties, O Bharata, so also the man of wisdom free of attachments should perform intent upon guiding the world.
+</details>
 </details>
 
 </div>
@@ -238,6 +270,35 @@ is being given to such a knower of the Self:'
 <details><summary>शङ्करनारायणः</summary>
 
 3.23-25 Yadi etc. upto loka-sangraham. Further, if a well-in-formed person were to abandon action, that would create in the society, a split for bad in the form of being illrooted, becuase of the binding force - viz., the regard for a particular well-known theroy-being loosened. For, they are able neither to cast off their tendency of action nor to accupy the tradition (or stream) of wisdom. Conseently they become weak. Because these (common men) are not purified correct knowledge, therefore to break i.e., to shake their mind would be highly harmful for them. Hence, for their benefit, one should not disturb their mind. This \[the Lord\] says :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अतः
+
+सक्ताः कर्मण्यविद्वांसो यथा कुर्वन्ति भारत ।  
+कुर्याद्विद्वांस्तथासक्तश्चिकीर्षुर्लोकसंग्रहम् ॥ २५ ॥
+
+यथा येन प्रकारेण अविद्वांसः  
+यथोक्तात्मतत्त्वज्ञानशून्यत्वात् मुख्यया विद्वत्तया रहिताः  
+पुरुषाः कर्मणि क्षणिकसुखसाधनभूते यज्ञादिक्रियात्मके  
+व्यापारे सक्ताः तदेव परत्वेन  
+मन्यमानास्तावन्मात्रपरिसमाप्तपुरुषार्थाः सन्तः कुर्वन्ति  
+विहितानि
+
+प्. ७७) कर्माणि आचरन्ति, तथैव तेनैव प्रकारेण  
+सामान्यजनदुर्लक्ष्यस्वहृदयसंवेद्यतत्त्वज्ञाननिष्ठत्वात्  
+तादृशाभियोगरूपेण विद्वान् परमार्थपंडितः कुर्यात् कर्माणि  
+आचरेत् । कीदृशः सन् । असक्तः  
+निरुत्तरानन्दामृतास्वादसततपरितृप्तत्वात् लोकवत्  
+स्वर्गादिभोगविषयेन तत्तत्कर्मफलसंगेन रहितः । किमर्थमेवं  
+कुर्यादिति हेतुगर्भं विषेषणमाह चिकीर्षुर्लोकसंग्रहम् लोकस्य  
+अबुद्धस्य जगस्य संग्रहं पूर्वोक्तं चिदीर्षुः सम्पिपादयिषुः ।  
+विदितवेद्येन हि विदुषा तत्त्वज्ञानोपदेशयोग्यताशून्यं लोकं  
+नरकपातादिदुःखादुज्जिहीर्षुणा तथा कर्म आचरणीयं, यथा  
+लोकस्तदनुवर्तमानः स्वकर्मानुष्ठानात् स्वर्गादेरपि फलात् न  
+व्यपैति ॥ २५ ॥  
+अयोग्यस्य तत्त्वज्ञानोपदेशो विनाशाय एव पर्यवस्येदिति आह
 </details>
 </details>
 
@@ -314,6 +375,16 @@ is being given to such a knower of the Self:'
 कुर्वन्ति act; भारत O Bharata; कुर्यात् should act; विद्वान् the wise;
 तथा so; असक्तः unattached; चिकीर्षुः wishing; लोकसंग्रहम् the welfare of the world.Commentary The ignorant man works in expectation of fruits. He says; I will do such and such work and will get such and such fruit. But the wise man who knows the Self; serves not for his own end. He should so act that the world; following his example; would attain peace;
 harmony; purity of heart; divine light and knowledge. A wise man is one who knows the Self. (Cf.II.64III.19XVIII.49).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+As the ignorant perform action being attached to it, even so, O descendant of Bharata (Arjuna), should the wise perform action unattached, desiring the welfare of the world.
+</details>
+
+<details><summary>Telang</summary>
+
+As the ignorant act, O descendant of Bharata! with attachment to action, so should a wise man act without attachment, wishing to keep the people (to their duties).
 </details>
 </details>
 

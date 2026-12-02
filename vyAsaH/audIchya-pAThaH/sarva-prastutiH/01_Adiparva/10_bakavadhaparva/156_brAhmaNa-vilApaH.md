@@ -34,6 +34,17 @@ title_full = "156 ब्राह्मणपरिवारका कष्ट 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Vaka-vadha Parva)
+
+"Janamejaya asked, 'O first of Brahmanas, what did the Pandavas, those mighty car-warriors, the sons of Kunti, do after arriving at Ekachakra?'
+
+"Vaisampayana said, 'Those mighty car-warriors, the sons of Kunti, on arriving at Ekachakra, lived for a short time in the abode of a Brahmana. Leading an eleemosynary life, they behold (in course of their wanderings) various delightful forests and earthly regions, and many rivers and lakes, and they became great favourites of the inhabitants of that town in consequence of their own accomplishments. At nightfall they placed before Kunti all they gathered in their mendicant tours, and Kunti used to divide the whole amongst them, each taking what was allotted to him. And those heroic chastisers of foes, with their mother, together took one moiety of the whole, while the mighty Bhima alone took the other moiety. In this way, O bull of Bharata's race, the illustrious Pandavas lived there for some time.
+
+"One day, while those bulls of the Bharata race were out on their tour of mendicancy, it so happened that Bhima was (at home) with (his mother) Pritha. That day, O Bharata, Kunti heard a loud and heart-rending wail of sorrow coming from within the apartments of the Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकचक्रां गतास्ते तु कुन्तीपुत्रा महारथाः।  
@@ -64,6 +75,11 @@ _जनमेजयने पूछा—_ द्विजश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing the inmates of the Brahmana's house wailing and indulging in piteous lamentations, Kunti, O king, from compassion and the goodness of her heart, could not bear it with indifference.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकचक्रां गतास्ते तु कुन्तीपुत्रा महारथाः।  
@@ -92,6 +108,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Afflicted with sorrow, the amiable Pritha, addressing Bhima, said these words full of compassion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +158,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Our woes assuaged, we are, O son, living happily in the house of this Brahmana, respected by him and unknown to Dhritarashtra's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (दर्शनीया द्विजाः शुद्धा देवगर्भोपमाः शुभाः।  
@@ -153,6 +179,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन्हें देखकर नगरनिवासी आपसमें तर्क-वितर्क करते हुए इस प्रकारकी बातें करते थे—‘ये ब्राह्मणलोग तो देखने ही योग्य हैं। इनके आचार-विचार शुद्ध एवं सुन्दर हैं। इनकी आकृति देवकुमारोंके समान जान पड़ती है। ये भीख माँगनेयोग्य नहीं, राज्य करनेके योग्य हैं। सुकुमार होते हुए भी तपस्यामें लगे हैं। इनमें सब प्रकारके शुभ लक्षण शोभा पाते हैं। ये कदापि भिक्षा ग्रहण करनेयोग्य नहीं हैं। शायद किसी कार्यवश भिक्षुकोंके वेशमें विचर रहे हैं।’ वे नागरिक पाण्डवोंके आगमनको अपने बन्धुजनोंका ही आगमन मानकर उनके लिये भक्ष्य-भोज्य पदार्थोंसे भरे हुए पात्र तैयार रखते थे और मौनव्रतका पालन करनेवाले पाण्डव उनसे वह भिक्षा ग्रहण करते थे। हमें आये हुए बहुत देर हो गयी, इसलिये माताजी चिन्तामें पड़ी होंगी—यह सोचकर माताके गौरव-पाशमें बँधे हुए पाण्डव बड़ी उतावलीके साथ उनके पास लौट आते थे।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुम्भकारेण सम्बन्धं कृत्वा इत्यत्र सम्बन्धं हस्तेनोद्धृत्य दह्यमानगृहरक्षणारख्य
 </details>
 </details>
 
@@ -190,6 +221,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son, I always think of the good I should do to this Brahmana, like what they do that live happily in others' abodes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्धं ते भुञ्जते वीराः सह मात्रा परंतपाः।  
@@ -210,6 +246,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O child, he is a true man upon whom favours are never lost.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु तेषां वसतां तस्मिन् राष्ट्रे महात्मनाम्।  
@@ -219,6 +260,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतवंशशिरोमणे! इस प्रकार उस राष्ट्रमें निवास करते हुए महात्मा पाण्डवोंका बहुत समय बीत गया॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तदा तव वशं भूय आगन्तास्मि इत्यत्र आगन्तास्मीति लुटो रूपमिदम् ।
 </details>
 </details>
 
@@ -275,6 +321,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He payeth back to others more than what he receiveth at their hands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +390,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no doubt, some affliction hath overtaken this Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा चिन्तये सदा पुत्र ब्राह्मणस्यास्य किं न्वहम्।  
@@ -389,6 +445,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If we could be of any help to him, we should then be requiting his services.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिदं ब्राह्मणस्यास्य दुःखमापतितं ध्रुवम्।  
@@ -414,6 +475,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing these words of his mother, Bhima said, 'Ascertain, O mother the nature of the Brahmana's distress and whence also it hath arisen. Learning all about it, relieve it I will however difficult may the task prove.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञायतामस्य यद् दुःखं यतश्चैव समुत्थितम्।  
@@ -438,6 +504,11 @@ _भीमसेन बोले—_ माँ! पहले यह मालू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued 'While mother and son were thus talking with each other, they heard again, O king, another wail of sorrow proceeding from the Brahmana and his wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +537,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Kunti quickly entered the inner apartments of that illustrious Brahmana, like unto a cow running towards her tethered calf. She beheld the Brahmana with his wife, son and daughter, sitting with a woeful face, and she heard the Brahmana say, 'Oh, fie on this earthly life which is hollow as the reed and so fruitless after all which is based on sorrow and hath no freedom, and which hath misery for its lot!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तःपुरं ततस्तस्य ब्राह्मणस्य महात्मनः।  
@@ -490,6 +566,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Life is sorrow and disease; life is truly a record of misery! The soul is one: but it hath to pursue virtue, wealth and pleasure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +623,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And because these are pursued at one and the same time, there frequently occurs a disagreement that is the source of much misery. Some say that salvation is the highest object of our desire. But I believe it can never be attained. The acquisition of wealth is hell; the pursuit of wealth is attended with misery; there is more misery after one has acquired it, for one loves one's possessions, and if any mishap befalls them, the possessor becomes afflicted with woe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीविते परमं दुःखं जीविते परमो ज्वरः।  
@@ -568,6 +654,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not see by what means I can escape from this danger, nor how I can fly hence, with my wife to some region free from danger. Remember, O wife, that I endeavoured to migrate to some other place where we would be happy, but thou didst not then listen to me. Though frequently solicited by me, thou, O simple woman, said to me, 'I have been born here, and here have I grown old; this is my ancestral homestead.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मा ह्येको हि धर्मार्थौ कामं चैव निषेवते।  
@@ -577,6 +668,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जीवात्मा अकेला ही धर्म, अर्थ और कामका सेवन करता है। इनका वियोग होना भी उसके लिये महान् और अनन्त दुःखका कारण होता है॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एकात्मना हि धर्मार्थौ कामं चैव निषेवत इत्यत्र एकात्मना नियमन ।
 </details>
 </details>
 
@@ -607,6 +703,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy venerable father, O wife, and thy mother also, have, a long time ago, ascended to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -655,6 +756,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy relations also had all been dead. Oh why then didst thou yet like to live here? Led by affection for thy relatives thou didst not then hear what I said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतितं वै मया पूर्वं वेत्थ ब्राह्मणि तत् तथा।  
@@ -674,6 +780,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the time is now come when thou art to witness the death of a relative.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -716,6 +827,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 
 भूतपूर्वाः पूर्वं भूताः नष्टा इत्यर्यः ॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्र वासो तु कारतिः इत्यत्र तत्र तथापि वासः अन्यत्र वासः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -725,6 +841,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh, how sad is that spectacle for me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +893,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or perhaps the time is come for my own death, for I shall never be able to abandon cruelly one of my own as long as I myself am alive. Thou art my helpmate in all good deeds, self-denying and always affectionate unto me as a mother. The gods have given thee to me as a true friend and thou art ever my prime stay.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहधर्मचरीं दान्तां नित्यं मातृसमां मम।  
@@ -786,6 +912,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 मातृसमाम् आदिभूमिसमां गोसमां वा 'माता गौर्यादिजननी गोब्रह्माण्यादि भूमिषु' इति मेदिनी ॥३१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नित्यं मातृसमां मम इत्यत्र मातृसमां मातृवत्पोषणकर्त्रीम् ।
 </details>
 </details>
 
@@ -851,6 +982,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 यया दौहित्रजाँल्लोकानाशंसे पितृभिः सह।  
 स्वयमुत्पाद्य तां बालां कथमुत्स्रष्टुमुत्सहे॥३६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न्यासं धात्रा महात्मना इत्यत्र न्यासं स्वगृहे निक्षिप्तपरधनस्थानीयाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -860,6 +996,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast, by my parents, been made the participator in my domestic concerns. Thou art of pure lineage and good disposition, the mother of children, devoted to me, and so innocent; having chosen and wedded thee with due rites, I cannot abandon thee, my wife, so constant in thy vows, to save my life. How shall I myself be able to sacrifice my son a child of tender years and yet without the hirsute appendages (of manhood)? How shall I sacrifice my daughter whom I have begotten myself, who hath been placed, as a pledge, in my hands by the Creator himself for bestowal on a husband and through whom I hope to enjoy, along with my ancestors, the regions attainable by those only that have daughters' sons? Some people think that the father's affection for a son is greater; others, that his affection for a daughter is greater, mine, however, is equal. How can I be prepared to give up the innocent daughter upon whom rest the regions of bliss obtainable by me in after life and my own lineage and perpetual happiness?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -901,6 +1042,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, again, I sacrifice myself and go to the other world, I should scarcely know any peace, for, indeed, it is evident that, left by me these would not be able to support life. The sacrifice of any of these would be cruel and censurable. On the other hand, if I sacrifice myself, these, without me, will certainly perish.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानमपि चोत्सृज्य तप्स्यामि परलोकगः।  
@@ -941,6 +1087,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The distress into which I have fallen is great; nor do I know the means of escape. Alas, what course shall I take today with my near ones. It is well that I should die with all these, for I can live no longer.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

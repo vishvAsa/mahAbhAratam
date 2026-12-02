@@ -62,6 +62,11 @@ title = "16 ज्ञानेन तु"
 
 5.16 While all these selves are thus deluded, in the case of enlightened souls, their delusive ignorance - which envelops knowledge and which is of the form of accumulated, beginningless and endless Karma - is destroyed by knowledge. As already described this knowledge is produced by the teachings of the scriptures about the real nature of the self, which are enriched by daily practice. The purity of this knowledge is unexcelled. And in the case of those selves who regain the knowledge that is natural to Them, it is found that it is unlimited and uncontracted and illumining everything like the sun. Plurality of the selves in Their essence is expressly mentioned in the case of those whose ignorance is overcome, in the expression 'for those' in the text. What was stated at the commencement, 'There never was a time when I did not exist' (2.12) is expressed here with greater clarity. Moreover, this plurality is not due to limiting adjuncts imposed on a single universal self. For, as stated here, there cannot be any trace of such adjuncts for those whose ignorance is destroyed, and still They are described as a plurality. Hence knowledge is taught as an attribute inseparable from the essential nature of the self, because a difference between the self and its knowledge is made out in the statement, 'Knowledge, in their case illuminates like the sun'. By the illustration of the sun, the relation of the knower to his knowledge is brought out to be similar to the luminous object and its luminosity. Therefore, it is appropriate to understand that knowledge contracts by Karma in the stage of Samsara and expands in the stage of Moksa (release). \[In this system the Atman has two forms of Jnana or Knowledge - Dharmi-Jnana (self-awareness) and Dharma-bhuta-Jnana (awareness of objects other than itself). It is the latter that is contracted by ignorance and expands by knowledge. See Intrdocution.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘But, for the ātmas whose ignorance is destroyed by knowledge, their extraordinary intelligence illumines (all) like the Sun.’
+</details>
 </details>
 
 </div>
@@ -162,6 +167,7 @@ whatever is to be known.
 निर्विकल्पक इत्याद्यद्वैतसिद्धावनुसंधेयम्।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 ज्ञानेनेति। येषां तु तद् आत्मनोऽज्ञानं ज्ञानेन नाशितम् , यद्वा येषां तु तदज्ञानमात्मनो ज्ञानेन नाशितम् , अथवा येषां तु तदात्मनोऽज्ञानमात्मनो ज्ञानेन नाशितम् , तेषां ज्ञानमादित्यवत् तत्परं प्रकाशयति। आत्मनः स्वस्याज्ञानम् , स्वस्वरूपावरकमज्ञान- मित्यर्थः। स्वविवेकज्ञानावरकमिति वा। ज्ञानेन विद्यया, आत्मविषयज्ञानेनेत्यर्थः, नाशितम्। द्वितीययोजनायां तु , येषां तत् पूर्वोक्तम् अज्ञानम् , येन ज्ञानमावृतं तदित्यर्थः। आत्मनो ज्ञानेन ‘अहं ब्रह्मास्मी’त्याकारकस्वस्वरूपज्ञानेन, आत्मविषयज्ञानेनेति यावत् , नाशितम्। तृतीययोजनायां तु आत्मस्वरूपावरकमज्ञानमात्मस्वरूपज्ञानेन नाशितमिति, आत्मविषयज्ञानेनात्मविषयाज्ञानं नाशितमिति चार्थः। 
@@ -211,6 +217,7 @@ whatever is to be known.
 इति कैवल्योपनिषच्-छ्रुतेः।  
 तस्माद् उपाधि-भेदाद् एव तेषाम् इति बहुत्वसिद्धेः  
 आत्म-बहुत्व-कल्पनं गौरवाद् अप्रमाणत्वाच् चोपेक्ष्यम्।  
+
 
 तथा निर्धर्मकय् आत्मनि  
 ज्ञान-धर्म-कल्पनम् अप्य् अयुक्तम्।  
@@ -270,6 +277,26 @@ whatever is to be known.
 
 [[२८९]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But to those whose unwisdom is destroyed by wisdom of the Self, like the sun wisdom illuminates that Supreme.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ज्ञानेनेति द्वाभ्याम् । तुशब्दो ज्ञानव्यतिरिक्तस्याज्ञाननाशकत्वासंभवद्योतनार्थः । कर्मोपास्तिभ्यां परिपक्वचित्तानां येषां ज्ञानेन तु श्रवणादिसमुत्पन्नेनात्मविषयकेणात्मनो बुद्धेः संवन्धिबुद्धिनिष्टमित्येतत् ज्ञानाज्ञानयोर्बुद्धिधर्मत्वादावृतिरनावृत्तिश्च पटलेन चक्षुष एव नतु घटस्य । तद्वदज्ञानं ज्ञानं च बुद्धेरेवास्तु नात्मनः अन्यथाऽहमिति प्रत्ययानुत्पत्तेः, ततो बुद्धिसंवन्ध्येवाज्ञानं येन मोहिताः संसरन्ति प्राणिनो यत्सर्वानर्थबीजं तदज्ञानं नाशितं भवति सूर्योदयेन तिमिरमिव विध्वस्तं भवति तेषां शुद्धात्मनां समुत्पन्नं तज्ज्ञानमादित्यवद्यथोदित आदित्यः पदार्थजातं प्रकाशयति तथा, तत्सर्ववेदान्तप्रसिद्धं सत्यज्ञानादिलक्षणं प्रत्यगभिन्नं परं ब्रह्म प्रकाशयति सूर्यप्रकाशेन स्थाणुरेवायमिति यथा तथा ज्ञानप्रकाशेन ब्रह्मैवाहमिति स्वं ब्रह्मैव विजानन्तीत्यर्थः ।  
+ऽतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्ऽ इत्यादिश्रुत्युक्तरीत्या विदेहकैवल्यार्थिभिः समुत्पन्नज्ञानस्य संरक्षणं कर्तव्यं सदात्मनिष्ठया स्थित्वा न किंचिद्बाह्यं द्रष्टव्यमिति बोधयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ज्ञानेनेति । जन्तवः पूर्वोक्तरीत्या येनाज्ञानेनावृताः सन्तो मुह्यन्ति तदज्ञानं येषां जन्तूनां प्रत्यगभिन्नब्रह्मज्ञानेन नाशितं भवति । यद्वच्चक्षुष्मतामादित्यः स्वोदयसमकालमेव समस्तज्ञेयावरणमुद्घाट्य ज्ञेयजातं प्रकाशयति तद्वत्तेषां जन्तूनां मदाराधनलक्षणनिष्कामकर्मानुष्ठानजनितचित्तशुद्धिगम्यप्रत्यगभिन्नब्रह्मज्ञानं स्वोदयसमकालमेव स्वाज्ञानं निर्मूल्य तत्परं स्वेतरभिदाऽसहसत्तासामान्यब्रह्मस्वरूपं प्रकाशयति । तस्मात् स्वाज्ञानप्रभवसंसारनिवर्तकनिष्ठाद्वयगोचरस्य शास्त्रस्य न वैय्यर्थ्यमित्यर्थः ।  
+एवंभूतब्रह्मात्मैक्यज्ञानिनां परमफलं प्रकटयति—
+
+तदिति । येषां तज्ज्ञानेनातज्ज्ञानं नाशितं ते कीदृशा इति तत्राह—तद्बुद्धय इति । तस्मिन् प्रत्यक्त्वानिभिन्ने परतत्त्वे स्वान्तर्बाह्यविलसितविषयजातविमुखीकरणतो ऽसकृदनुष्ठितश्रवणमनननिदिध्यासनाविर्भूताखण्डाकारवृत्त्यात्मिका बुद्धिर्येषां ते तद्बुद्धयः । बोद्धृबोद्धव्यजीवपरयोर्भेदाद्खण्डाकारात्मिका तद्बुद्धिः कथमुदेतीत्यत आह—तदात्मान इति । बोद्धृबोद्धव्यरूपजीवपरकल्पनायाः स्वाज्ञानविजृम्भितत्वेन मिथ्यात्वात् तत्परत्वेन विभातपरमात्माभेदेन प्रत्यगात्मा येषां ते तदात्मानः देहादावात्मत्वात्मीयत्वाभिमानमुत्पाट्य तद्विपरीतब्रह्मात्मना ऽवस्थातुमशक्यत्वात्तदात्मत्वं कथमिति तत्राह—तन्निष्ठा इति । स्वभावकवलिताविद्याद्वैयतत्कार्यजाते तस्मिन्नेव ब्रह्मणि पर्यवसानत्वेन निष्ठा तात्पर्यं येषां ते तन्निष्ठाः । पुरुषार्थान्तरापेक्षातः प्रतिपन्नान्तरायाणां तन्निष्ठता कथं संभवतीत्यपेक्षायामाह—तत्परायणा इति । मुमुक्षुत्वदशायामेव पुरुषार्थान्तरबुद्धेः प्रहाणतः तत्कृतान्तरायाभावध्रौव्यात् तदेव परमयनं परायणं कैवल्यं येषां ते तत्परायणाः । कर्मत्रयकल्मषवतां तत्परायणत्वं कथमिति तत्राह—ज्ञानेति । सम्यग्ज्ञानोदकेन निर्धूतः क्षालितः कर्मत्रयकल्मषो येषां ते ज्ञाननिर्धूतकल्मषाः कर्मत्रयातीतब्रह्मनिष्ठाः संन्यासिन इत्यर्थः । ते किं फलं प्राप्नुवन्तीत्यत्राह—अपुनरिति । पुनरावृत्तिहेत्वज्ञानाभावादपुनरावृत्तिलक्षणां विदेहमुक्तिं गच्छन्ति । सत्तासामान्यरूपा भवन्तीत्यर्थः ।  
+कीदृग्भूताः संन्यासिनो विदेहमुक्तिं गच्छन्तीत्यत्र समदर्शिन इत्याह---
+</details>
 </details>
 
 </div>
@@ -295,6 +322,11 @@ whatever is to be known.
 प्रकाशयति इति व्याचक्षतेतदसदिति भावेनाह **प्रथमे**ति। तृतीयान्तपदोक्तम्
 द्वितीयमपरोक्षमिति शेषः। अन्यथा द्विर्ज्ञानग्रहणं व्यर्थं स्यादिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+However to them of whom that Nescience is destroyed by the knowledge of Ātman the (Lord)—to them alone wisdom like the sun shows that Supreme (Thing).
+</details>
 </details>
 
 </div>
@@ -310,6 +342,37 @@ whatever is to be known.
 <details><summary>शङ्करनारायणः</summary>
 
 5.16 Jnanena etc. When however the Illusion is destroyed by knowledge, then the natural capacity of knowledge, in illuminating itself and other things starts to work automatically just as the sun does when the darkness is lost. Indeed when the doubt \[of poison\] is completely rooted out, the nectar does the work of the nectar just automatically. But this is possible for those who have their intellect and mind gone to This \[Self\] and have abandoned \[all\] other activities. To make this idea clear \[the Lord\] says -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ज्ञानेन तु तदज्ञानं येषां नाशितमात्मनः ।  
+तेषामादित्यवज्ज्ञानं प्रकाशयति तत्परम् ॥ १६ ॥
+
+प्. १२७) विभुः यथाप्रतिपादितस्वरूप ईश्वरो न कस्यचित् जन्तोः  
+परमार्थतः पापं बन्धकारणभूतं कल्मषम् आदत्ते अपहरति  
+येन असौ जन्तुस्तदपहरणादपवर्गलक्षणम् श्रेयः प्राप्नोति । नच  
+मोक्षकारणं सुकृतं कस्यचिदादत्ते येन असौ तदादानात्  
+संसारबन्धलक्षणमश्रेयः प्राप्नोति । कस्तर्हि बन्धहेतुर्जन्तूनां  
+मोक्षहेतुर्वेत्याह अज्ञानेन  
+परमार्थिकपरमात्माभेदाप्रथनमात्रस्वरूपेण ज्ञानाभावेन  
+मिथ्याज्ञानेन संतमसेन इव पदार्थस्वरूपं ज्ञानं  
+यथाप्रतिपादिततत्त्वप्रथनात्मन्को बोध आवृत्तं संप्रति तिरस्कृतम् ।  
+तेन हेतुना सर्वप्राणिनः मुह्यन्ति  
+शरीरादावात्मप्रतिपत्तिग्रहणलक्षणविपर्ययज्ञानमयदृष्टयो  
+बन्धमनुभवन्ति ॥ येषां पुनः तत् यथाप्रतिपादितम् अज्ञानं  
+यथोक्तेन आत्मनः ज्ञेयस्य तत्त्वस्य ज्ञानेन नाशितम् अपध्वंसितं,  
+तेषां परमेश्वरानुग्रहात्  
+यथोक्तकर्मयोगसंन्यासानुष्ठानाधिकृतानां योगिनां तत्  
+ज्ञानं परं प्रकृष्टमुपेयं परमात्मस्वरूपलक्षणं वस्तु  
+प्रकाशयति प्रथयति । कथम् । आदित्यवत् यथा आदित्यो भगवान्  
+समयाभुदितः सन् दुर्निवारमपि सान्द्रमन्धकारं प्रभामात्रेण  
+पर्यस्य दृश्यं वस्तु सर्वं निःसंशयतया प्रकटीकरोति, तथैव  
+ज्ञानमीश्वरानुग्रहेच्छावसरोन्मिषितं सत्  
+स्वरूपतिरोधानकारणमज्ञानं तिरस्करोतीति उपमानार्थः ॥ १५, १६ ॥
+
+तदेवंविधं यत् परवस्तुप्रकाशकमज्ञानप्रध्वंसकं च  
+ज्ञानं, तदभ्यासफलप्रतिपादनाय आह-
 </details>
 </details>
 
@@ -390,6 +453,16 @@ like the sun.
 whose; नाशितम् is destroyed; आत्मनः of the Self; तेषाम् their; आदित्यवत्
 like the sun; ज्ञानम् knowledge; प्रकाशयति reveals; तत्परम् that Highest.Commentary When ignorance; the root cause of human sufferings;
 is annihilated by the knowledge of the Self; this knowledge illuminates the Supreme Brahman or that highest immortal Being; just as the sun illumines all the objects of this gross; physical universe.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But those whose ignorance has been destroyed by the knowledge of the Self—their knowledge, like the sun, manifests that highest Being.
+</details>
+
+<details><summary>Telang</summary>
+
+But to those who have destroyed that ignorance by knowledge of the self, (such) knowledge, like the sun, shows forth that supreme (principle).
 </details>
 </details>
 

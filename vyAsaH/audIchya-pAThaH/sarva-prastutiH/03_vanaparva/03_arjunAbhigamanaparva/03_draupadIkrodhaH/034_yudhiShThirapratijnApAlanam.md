@@ -39,6 +39,11 @@ title_full = "034 धर्म और नीतिकी बात कहते 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Thus addressed by Bhimasena, the high-souled king Ajatasatru firmly devoted to truth, mustering his patience, after a few moments said these words, 'No doubt, O Bharata, all this is true.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तस्तु महानुभावः  
@@ -73,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I cannot reproach thee for thy torturing me thus by piercing me with thy arrowy words. From my folly alone hath this calamity come against you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं भारत सत्यमेतद्  
@@ -102,6 +112,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I sought to cast the dice desiring to snatch from Dhritarashtra's son his kingdom with the sovereignty. It was therefore that, that cunning gambler--Suvala's son--played against me on behalf of Suyodhana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं ह्यक्षानन्वपद्यं जिहीर्षन्  
@@ -130,6 +145,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sakuni, a native of the hilly country, is exceedingly artful. Casting the dice in the presence of the assembly, unacquainted as I am with artifices of any kind, he vanquished me artfully. It is, therefore, O Bhimasena, that we have been overwhelmed with this calamity. Beholding the dice favourable to the wishes of Sakuni in odds and evens, I could have controlled my mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +209,13 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 
 कामानुकूलान् इच्छानुकूलान् । अयुजः विषमान् । युजः समान् । शक्यमिति । यः पुरुषस्य धैर्यं हन्यात् स मन्युर्यदि नाभविष्यत्तर्हि आत्मा मनः नियन्तुं शक्यमभविष्यदित्यध्याहृत्य योज्यम् । परस्यानुकूलानक्षान् दृष्ट्वा मन्युवशान्मम द्यूतोपरमे बुद्धिर्नासीदित्यर्थः ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्षरंस्तु दृष्ट्वा इत्यत्र यथावत् शकुनेः कामानुलोमान् कामानुकूलान् युजः क्रीडास्थाने सम्बन्धं कुर्वाणान् अयुजः ममानुकूलतया सम्बन्धमकुर्वाणांश्च अक्षान् दृष्ट्वा क्षरन् हर्षक्षयं प्राप्नुवन् ।
+
+तत् भविष्यत् द्यूतम् । नः सभामागतानां सताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -200,6 +227,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Anger, however, driveth off a person's patience.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +257,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O child, the mind cannot be kept under control when it is influenced by hauteur, vanity, or pride. I do not reproach thee, O Bhimasena, for the words thou usest. I only regard that what hath befallen us was pre-ordained. When king Duryodhana, the son of Dhritarashtra, coveting our kingdom, plunged us into misery and even slavery, then, O Bhima, it was Draupadi that rescued us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नो राजा धृतराष्ट्रस्य पुत्रो  
@@ -248,6 +285,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When summoned again to the assembly for playing once more, thou knowest as well as Arjuna what Dhritarashtra's son told me, in the presence of all the Bharatas, regarding the stake for which we were to play.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +320,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His words were, O prince Ajatsatru, (if vanquished), thou shalt have with all thy brothers, to dwell, to the knowledge of all men, for twelve years in the forest of thy choice, passing the thirteenth year in secrecy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +361,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If during the latter period, the spies of the Bharatas, hearing of thee, succeed in discovering thee, thou shalt have again to live in the forest for the same period, passing once more the last year in secrecy. Reflecting upon this, pledge thyself to it. As regards myself, I promise truly in this assembly of the Kurus, that if thou canst pass this time confounding my spies and undiscovered by them, then, O Bharata, this kingdom of the five rivers is once more thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वां चेच्छ्रुत्वा तात तथा चरन्त-  
@@ -337,6 +389,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 
 अवभोत्स्यन्ते ज्ञास्यन्ति ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आबुध्यन्ते यदि आबुध्यन्ते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -348,6 +405,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We also, O Bharata, if vanquished by thee, shall, all of us, abandoning all our wealth, pass the same period, according to the same rules.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +428,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 
 नो इति निपातः वितस्तादिपञ्चनद्युपलक्षितो देशः ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चरैश्च नोऽनाविदित इत्यत्र मदीयान् चरान् मोहयित्वा वञ्चयित्वा नः चरैः अनाविदितः अज्ञातः युक्तः भ्रातृभिर्युक्तः एतम् अज्ञातवासकालं यदि चरेथाः । पञ्चनद्यः परशुरामकृतस्यमन्तपञ्चकाख्यपञ्चनदसम्बन्धिन्यः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -377,6 +444,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the prince, I replied unto him in the midst of all the Kurus, 'So be it!' The wretched game then commenced. We were vanquished and have been exiled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +479,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this that we are wandering miserably over different woody regions abounding with discomfort.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र द्यूतमभवन्नो जघन्यं  
@@ -436,6 +513,13 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Suyodhana, however, still dissatisfied, gave himself up to anger, and urged the Kurus as also all those under his sway to express their joy at our calamity.
+
+Having entered into such an agreement in the presence of all good men, who dareth break it for the sake of a kingdom on earth? For a respectable person, I think, even death itself is lighter than the acquisition of sovereignty by an act of transgression.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुयोधनश्चापि न शान्तिमिच्छन्  
@@ -464,6 +548,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the time of the play, thou hadst desired to burn my hands. Thou wert prevented by Arjuna, and accordingly didst only squeeze thy own hands. If thou couldst do what thou hadst desired, could this calamity befall us? Conscious of thy prowess, why didst thou not, O Bhima, say so before we entered into such an agreement?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +605,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 
 समयक्रियातः प्रागेव चेदिदमब्रवीस्तर्हि किं दुष्कृतम् अभविष्यत् न किमपीत्यर्थः । आविदानः जानन् । प्राप्तं कालं कालतुल्यां विपदम् । अभिपद्य स्वीकृत्य अतिवेलम् अतिशयेन ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तदैव चेद्धीर तथा करिष्य इत्यत्र यदा त्वं द्यूते परिघं पर्यमृक्षः परामर्शमकरोः, ‘मृश परामर्शो’ इति धातोः लुङीदं रूपम् । यदा बाहू दिधक्षन् फल्गुनेन वारितः । हे वीर तदैव चेत् यथा त्वमात्थ तथा करिष्ये । तदा इदानीं क्रियमाणसत्वे तदैव द्यूतकाले कृते सति दुष्कृतं अक्षक्रीडाख्यं दुष्कर्म करिष्यन् कः । अस्मासु दुष्कृतमपराधं च करिष्यन् कः, न कोऽपि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -527,6 +621,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Overwhelmed with the consequence of our pledge, and the time itself having passed, what is the use of thy addressing me these harsh words? O Bhima, this is my great grief that we could not do anything even beholding Draupadi persecuted in that way. My heart burneth as if I have drunk some poisonous liquid.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +644,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 
 भूयोऽपि बह्वपि दूये उपतप्ये ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विपस्येव रसम् इत्यत्र विदित्वेव लब्ध्वेवेत्यर्थः । याज्ञसेनीं प्रति यत् क्षान्तं, तद्दुःखं स्मृत्वा भूयोऽपि दूये ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -556,6 +660,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having, however, given that pledge in the midst of the Kuru heroes, I am unable to violate it now. Wait, O Bhima, for the return of our better days, like the scatterer of seeds waiting for the harvest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -574,6 +683,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 
 यदुक्तं यां प्रतिज्ञां कृत्वा । बीजवापः कृषीवलः ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न त्वद्य शक्यम् इत्यत्र शक्यं त्यक्तुं शक्यम् । कृत्वा समयं कृत्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -585,6 +699,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When one that hath been first injured, succeedeth in revenging himself upon his foe at a time when the latter's enmity hath borne fruit and flowers, he is regarded to have accomplished a great thing by his prowess. Such a brave person earneth undying fame. Such a man obtaineth great prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +722,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 
 पूर्वं निकृतो वञ्चितः वैरं वैरिसमूहम् । सपुष्पं सफलं विदित्वा पुष्टतरं ज्ञात्वा । यदा यदि । निकृन्तेत् छिन्द्यात् तदा हि प्रसिद्धं महागुणं महान्तं गुणं हरति आहरति ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तथापि पूर्वं निकृतो हि क्षुद्रैः इत्यत्र सपुष्पं प्राग्वाग्विवादादिपुष्पसहितं सफलं अन्ते प्राणापहाराख्यफलसहितं वैरं पूर्वमेव विवेकेन विदित्वा यो वीरः पौरुषेण विद्यमानेनापि महागुणं क्षमाख्यमहागुंण हरति आहरति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -614,6 +738,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His enemies bow down unto him, and his friends gather round him, like the celestials clustering round Indra for protection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +767,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But know, O Bhima, my promise can never be untrue. I regard virtue as superior to life itself and a blessed state of celestial existence. Kingdom, sons, fame, wealth,--all these do not come up to even a sixteenth part of truth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +799,12 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अमृतात् देवभावात् । कलां षोडशं भागम् ॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मम प्रतिज्ञाम् इत्यत्र मुनेर्धर्मात्, अमृतात् मोक्षात्, जीविताच्च कारणत्, मुनिधर्मत्वात् मोक्षदत्वात् जीवनसाफल्यहेतुत्वाच्चेति यावत् । मम प्रतिज्ञां सत्यां निबोध ।  
+॥ इति चतुस्त्रिंशोऽध्यायः ॥
 </details>
 </details>
 

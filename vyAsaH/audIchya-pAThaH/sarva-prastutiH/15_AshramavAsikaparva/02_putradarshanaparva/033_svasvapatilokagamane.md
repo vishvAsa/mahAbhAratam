@@ -31,6 +31,11 @@ title_full = "033 परलोकसे आये हुए व्यक्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पुरुषश्रेष्ठाः समाजग्मुः परस्परम्।  
@@ -55,6 +60,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Then those foremost of men divested of wrath and jealousy, and cleansed of every sin, met with one another, agreeably to those high and auspicious ordinances that have been laid down by regenerate Rishis. All of them were happy of hearts and looked like gods moving in Heaven. Son met with sire or mother, wives with husbands, brother with brother, and friend with friend, O king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रः पित्रा च मात्रा च  
@@ -77,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandavas, full of joy, met with the mighty bowman Karna as also with the son of Subhadra, and the children of Draupadi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवास्तु महेष्वासं कर्णं सौभद्रमेव च।  
@@ -96,6 +111,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With happy hearts the sons of Pandu approached Karna, O monarch, and became reconciled with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +137,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All those warriors, O chief of Bharata's race, meeting with one another through the grace of the great ascetic, became reconciled with one another. Casting off all unfriendliness, they became established on amity and peace. It was even thus that all those foremost of men, viz., the Kauravas and other kings became united with the Kurus rid other kinsmen of theirs as also with their children. The whole of that night they passed in great happiness. Indeed, the Kshatriya warriors, in consequence of the happiness they felt, regarded that place as Heaven itself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +204,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was no grief, no fear, no suspicion, no discontent, no reproach in that region, as those warriors, O monarch, met with one another on that night. Meeting with their sires and brothers and husbands and sons, the ladies cast off all grief and felt great raptures of delight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नात्र शोको भयं त्रासो नारतिर्नायशोऽभवत् ॥ ९ ॥  
@@ -219,6 +249,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having sported with one another thus for one night, those heroes and those ladies, embracing one another and taking one another's leave returned to the places they had come from.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकां रात्रिं विहृत्यैव ते वीरास्ताश्च योषितः ॥ ११ ॥  
@@ -240,6 +275,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, that foremost of ascetics dismissed that concourse of warriors. Within the twinkling of an eye that large crowd disappeared in the very sight of all those (living) persons. Those high-souled persons, plunging into the sacred river Bhagirathi proceeded, with their cars and standards, to their respective abodes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +304,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some went to the regions of the gods, some to the region of Brahman, some to the region of Varuna, and some to the region of Kuvera. Some among those kings proceeded to the region of Surya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवलोकं ययुः केचित् केचित् ब्रह्मसदस्तथा ॥ १४ ॥  
@@ -285,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Amongst the Rakshasas and Pisachas some proceeded to the country of Uttara-Kurus. Others, moving in delightful attitudes, went in the company of the deities. Even thus did all those high-souled persons disappear with their vehicles and animals and with all their followers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +364,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After all of them had gone away, the great sage, who was standing in the waters of the sacred stream viz., Vyasa of great righteousness and energy, that benefactor of the Kurus, then addressed those Kshatriya ladies who had become widows, and said these words, 'Let those amongst these foremost of women that are desirous of attaining to the regions acquired by their husbands cast away all sloth and quickly plunge into the sacred Bhagirathi.--Hearing these words of his, those foremost ladies, placing faith in them, took the permission of their father-in-law, and then plunged into the waters of the Bhagirathi. Freed from human bodies, those chaste ladies then proceeded, O king, with their husbands to the regions acquired by the latter. Even thus, those ladies of virtuous conduct, devoted to their husbands entering, the waters of the Bhagirathi, became freed from their mortal tenements and attained to the companionship of their husbands in the regions acquired by them. Endued with celestial forms, and adorned with celestial ornaments, and wearing celestial vestments and garlands, they proceeded to those regions where their husbands had found their abodes. Possessed of excellent behaviour and many virtues, their anxieties all dispelled, they were seen to ride on excellent cars, and endued with every accomplishment they found those regions of happiness which were theirs by right.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतेषु तेषु सर्वेषु सलिलस्थो महामुनिः ॥ १७ ॥  
@@ -340,6 +395,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Devoted to the duties of piety, Vyasa, at that time, becoming a giver of boons, granted unto all the men there assembled the fruition of the wishes they respectively cherished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +441,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+People of diverse realms, hearing of this meeting between the hallowed dead and living human beings, became highly delighted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यरूपसमायुक्ता दिव्याभरणभूषिताः ।  
@@ -400,6 +465,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man who duly listens to this narrative meets with everything that is dear to him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +511,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, he obtains all agreeable objects both here and hereafter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा नरदेवानां पुनरागमनं नराः।  
@@ -460,6 +535,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man of learning and science, that foremost of righteous persons, who recites this narrative for the hearing of others acquires great fame here and an auspicious end hereafter, as also a union with kinsmen and all desirable objects. Such a man has not to undergo painful labour for his sustenance, and meets with all sorts of auspicious objects in life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +561,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even these are the rewards reaped by a person who, endued with devotion to Vedic studies and with penances, recites this narrative in the hearing of others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +590,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those persons who possessed of good conduct, devoted to self-restraint, cleansed of all sins by the gifts they make, endued with sincerity, having tranquil souls, freed from falsehood and the desire of injuring others, adorned with faith, belief in the scriptures, and intelligence, listen to this wonderful parvan, surely attain to the highest goal hereafter."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

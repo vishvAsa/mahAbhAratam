@@ -29,6 +29,11 @@ title_full = "331 नारदजीका शुकदेवको कर्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Narada said, By listening to such scriptures as are blessed, as bring about tranquillity, as dispel grief, and as are productive of happiness, one attains to (a pure) understanding, and having attained to it obtains to high 'felicity. A thousand causes of sorrow, a hundred causes of fear, from day to day, afflict one that is destitute of understanding, but not one that is possessed of wisdom and learning.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखदुःखविपर्यासो यदा समनुपद्यते ।  
@@ -48,6 +53,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, listen to some old narratives as I recite them to you, for the object of dispelling thy griefs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -88,6 +98,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If one can subjugate one's understanding, one is sure to attain to happiness. By association of what is undesirable and dissociation from what is agreeable, only men of little intelligence, become subject to mental sorrow of every kind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +408,13 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When things have become past, one should not grieve, thinking of their merits. He that thinks of such past things with affection can never emancipate himself. One should always seek to find out the faults of those things to which one begins to become attached. One should always regard such things to be fraught with much evil. By doing so, one should soon free oneself therefrom. The man who grieves for what is past fails to acquire either wealth or religious merit or fame. That which exists no longer cannot be obtained. When such things pass away, they do not return (however keen the regret one may indulge in for their sake). Creatures sometimes acquire and sometimes lose worldly object.
+
+No man in this world can be grieved by all the events that fall upon him. Dead or lost, he who grieves for what is past, only gets sorrow for sorrow. Instead of one sorrow, he gets two.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानिष्ट्वा तपस्तप्त्वा कृपणैः पुत्रगृद्धिभिः।  
@@ -412,6 +434,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those men who, beholding the course of life and death in the world with the aid of their intelligence, do not shed tears, are said to behold properly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +466,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such persons have never to shed tears, (at anything that may happen). When any such calamity comes, productive of either physical or mental grief, as is incapable of being warded off by even one's best efforts, one should cease to reflect on it with sorrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यं समभिप्रेत्य मैथुनस्य समागमे।  
@@ -464,6 +496,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the medicine for sorrow, viz., not to think of it. By thinking of it, one can never dispel it; on the other hand, by thinking upon sorrow, one only enhances it. Mental griefs should be killed by wisdom; while physical grief should be dispelled by medicines.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +528,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is the power of knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्दग्धं परदेहेऽपि परदेहं चलाचलम्।  
@@ -511,6 +553,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should not, in such matters, behave like men of little understandings. Youth, beauty, life, stored wealth, health, association with those that are loved,--these all are exceedingly transitory. One possessed of wisdom should never covet them. One should not lament individually for a sorrowful occurrence that concerns an entire community. Instead of indulgence in it when grief comes, one should seek to avert it and apply a remedy as soon as one sees the opportunity for doing it. There is no doubt that in this life the measure of misery is much greater than that of happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सङ्गत्या जठरे न्यस्तं रेतोबिन्दुमचेतनम्।  
@@ -530,6 +577,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is no doubt in this that all men show attachment for objects of the senses and that death is regarded as disagreeable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +633,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man who casts off both joy and sorrow, is said to attain to Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्माद्‌ योनिसम्बन्धाद् यो जीवन्‌ परिमुच्यते।  
@@ -627,6 +684,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When such a man departs from this world, men of wisdom never indulge in any sorrow on his account.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभ्युत्थाने मनुष्याणां योगाः स्युर्नात्र संशयः।  
@@ -647,6 +709,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In spending wealth there is pain. In protecting it there is pain. In acquiring it there is pain. Hence, when one's wealth meets with destruction, one should not indulge in any sorrow for it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याधिभिर्मथ्यमानानां त्यजतां विपुलं धनम्।  
@@ -666,6 +733,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Men of little understanding, attaining to different grades of wealth, fail to win contentment and at last perish in misery. Men of wisdom, however, are always contented.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -767,6 +839,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All combinations are destined to end in dissolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न धनेन न राज्येन नोग्रेण तपसा तथा।  
@@ -853,6 +930,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All things that are high are destined to fall down and become low.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लेशाः परिनिवर्तन्ते केषाञ्चिदसमीक्षिताः ।  
@@ -872,6 +954,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Union is sure to end in disunion anti life is certain to end in death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1006,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thirst is unquenchable. Contentment is the highest happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वन्द्वारामेषु भूतेषु गच्छन्त्येकैकशो नराः।  
@@ -958,6 +1050,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hence, persons of wisdom regard contentment to be the most precious wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -999,6 +1096,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One's allotted period of life is running continually.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रदारैर्महान् क्लेशो विद्याम्नाये महान् श्रमः।  
@@ -1024,6 +1126,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It stops not in its course for even a single moment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1071,6 +1178,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When one's body itself is not durable, what other thing is there (in this world) that one should reckon as durable?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परं भावं हि काङ्क्षामि यत्र नावर्तते पुनः।  
@@ -1110,6 +1222,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those persons who, reflecting on the nature of all creatures and concluding that it is beyond the grasp of the mind, turn their attention to the highest path, and, setting out, achieve a fair progress in it, have not to indulge in sorrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1151,6 +1268,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a tiger seizing and running away with its prey, Death seizes and runs away with the man that is employed in such (unprofitable) occupation and that is still unsatiated with objects of desire and enjoyment. One should always seek to emancipate oneself from sorrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्येष क्षयतां याति सोमः सुरगणैर्यथा।  
@@ -1170,6 +1292,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should seek to dispel sorrow by beginning one's operations with cheerfulness, that is, without indulging in sorrow the while, having freed oneself from a particular sorrow, one should act in such a way as to keep sorrow at a distance by abstaining from all faults of conduct.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1191,6 +1318,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The rich and the poor alike find nothing in sound and touch and form and scent and taste, after the immediate enjoyment thereof. Before union, creatures are never subject to sorrow. Hence, one that has not fallen off from one's original nature, never indulges in sorrow when that union comes to an end. One should restrain one's sexual appetite and the stomach with the aid of patience. One should protect one's hands and feet with the aid of the eye. One's eyes and ears and the other senses should be protected by the mind. One's mind and speech should be ruled with the aid of wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रविस्तु संतापयते लोकान् रश्मिभिरुल्बणैः।  
@@ -1210,6 +1342,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Casting off love and affection for persons that are known as well as for those that are unknown, one should conduct oneself with humility. Such a person is said to be possessed of wisdom, and such a one surely finds happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1332,6 +1469,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man who is pleased with his own Soul who is devoted to Yoga, who depends upon nothing out of self, who is without cupidity, and who conducts himself without the assistance of anything but his self, succeeds in attaining to felicity.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "50 बुद्धियुक्तो जहातीह"
 
 2.50 He, who is established in evenness of mind in the performance of actions, relinishes good and evil Karmas which have accumulated from time immemorial causing bondage endlessly. Therefore acire this aforesaid evenness of mind (Buddhi Yoga). Yoga is skill in action. That is, this evenness of mind when one is engaged in action, is possible through great skill, i.e., ability.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Even here, the wisdom-united (man) casts off both good as well as bad deeds. Hence strive for that mode (yoga). (Wisdom)-mode in works is cleverness.
+</details>
 </details>
 
 </div>
@@ -157,6 +162,7 @@ wisdom of eanimity.
 समत्वबुद्धियुक्तः कर्मयोगः कौशलं कुशलः। दुष्टकर्मनिवारणचतुर इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ५०</summary>
 
 बुद्धीति। बुद्धियुक्तः पुरुष इह उभे सुकृतदुष्कृते जहातीत्यन्वयः। कर्मणि समत्वं नाम कर्मजन्यसिद्ध्यसिद्ध्योः समत्वम् , तस्यैव प्रकृतत्वात्। अथवा फलपरित्यागान्नित्येषु नैमित्तिकेषु काम्येषु च कर्मसु समत्वबुद्धिः, सर्वेषामपि सत्त्वशुद्धिरूपैकफलकत्वेन समत्वात्। ननु ‘तद्विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैती’ति श्रुत्या आत्मविद एव पुण्यपापपरित्यागश्रवणात् कथं कर्मयोगिनः पुण्यपापविधूननम्? अत आह— सत्त्वशुद्धिज्ञानप्राप्तिद्वारेणेति। सत्त्वशुद्ध्या यज्ज्ञानं तत्प्राप्तिद्वारेण, सत्त्वशुद्धिपूर्वकज्ञान- प्राप्तिद्वारेणेत्यर्थः। कर्मयोगात् सत्त्वशुद्धिस्ततो ज्ञानप्राप्तिस्तया सुकृतदुष्कृतपरित्याग इति भावः। स्वभावादिति बन्धकत्वरूपात् स्वभावादित्यर्थः। 
@@ -164,6 +170,24 @@ wisdom of eanimity.
 यत्तु रामानुजः— बुद्धियुक्तो बुद्धियोगयुक्त इति। योगो बुद्धियोगः, कौशलम् अतिसामर्थ्यम् , अतिसामर्थ्यसाध्य इत्यर्थ इति, तत्तुच्छम् ; बुद्धिशब्दाद् बुद्धियोगरूपार्थालाभात् प्रकृतयोगस्य कर्मयोगत्वेन बुद्धियोगशब्दवाच्यत्वाभावात्। बुद्धियोगो हि ज्ञानयोगः, बुद्धेर्ज्ञानपर्यायत्वात्। न च बुद्धियोगादिति पूर्वश्लोकादत्र बुद्धेर्बुद्धियोगार्थबोधकत्वमिति वाच्यम् ; तत्रापि बुद्धियुक्तादित्येवार्थस्य सिद्धान्तितत्वात्। योगः कौशलमिति पदद्वयस्य स्वारसिकं सामानाधिकरण्यं भञ्जयित्वा कौशलसाध्य इति लाक्षणिकार्थ- स्वीकारस्याप्रमाणत्वाच्च॥५०॥
 
 [[११७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who is endued with wisdom casts off here both good deeds and bad deeds. Wherefore apply thyself to devotion. In regard to actions devotion is a power.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+बुद्धियुक्त इति । बुद्धिः सांख्यविषया निरुक्ता तया युक्तः ज्ञानयोगेन युक्तो ब्रह्मविदारूढः स्वस्य कूटस्थासङ्गचिदात्मत्वविज्ञानबलेनैव इहलोके जन्मान्तरशतशतसहस्रेष्वधुना ज्ञानोत्पत्तेः प्रागूर्ध्वं च कृते नानायोनिसहस्रप्रापके उभे सुकृतदुष्कृते जहाति । ज्ञानाग्निना निर्मूल्यात्र जीवन्नेव मुक्तो भवति यस्मात्तस्मात्त्वं योगाय ज्ञानयोगाय युज्यस्व यतस्व । ननु कृच्छ्रचान्द्रायणादिप्रायश्चित्तैस्त्रिसुपर्णादिजपैरश्वमेधादियागैर्गङ्गादिमहानदीस्नानदानैश्च सर्वपापक्षये सति किमर्थं ज्ञानयोगाभ्यासक्लेश इति चेत् न । तैर्निःशेषनिवृत्त्यसंभवादुक्ताः प्रायश्चित्तादयो यदुद्देशेन क्रियन्ते तैस्तदेव निवर्त्यते नेतरत् । अन्यथा प्रायश्चित्तभेदविधानर्थक्यप्रसङ्गात् । ‘तरति ब्रह्महत्यां योऽश्वमेधेन जयते’ इति ब्रह्महत्याव्यतिरिक्तपापतरणाश्रवणात्कृतेऽपि प्रायश्चित्त्यादौ पापस्यैव निवृत्तिर्न तु पुण्यस्य शतकोटिजन्महेतोः । नहि पुण्यस्य निवर्तकमस्ति महत्साधनं विनात्मज्ञानं । ‘तदा विद्वान्पुण्यपापे विधूय’ इति, ‘स य एवं विद्वानेते आत्मानꣳस्पृणुते’ इति स्मृतावत्रैवास्ति उभे सुकृतदुष्कृते इत्यतः पापपुण्योभयात्मकेषु कर्मसु निवर्तितव्येषु सत्सु योगो ज्ञानयोग एव कौशलं कुशलमेव कौशलं निपुणं ज्ञानकुशलैर्दृष्टं परं साधनं तस्माद्योगाय युज्यस्वेति पूर्वेणान्वयः । जहातीत्येत्रासंधिरार्षः ।  
+फलानपेक्षया समबुद्ध्या च सम्यगनुष्ठितनित्यनैमित्तिककर्मपरियाकसंजातचित्तशुद्धेः फलभूतायाः श्रवणादिजनिताऽविक्रियाऽऽत्मतत्त्वविज्ञानसिद्धेः फलमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+बुद्धीति । सिद्ध्यसिद्धयोः समत्वबुद्धियुक्तो योगी सुष्ठु कृतं कर्म सुकृतं स्वर्गादिप्रापकत्वात्, दुष्टं कृतं दुष्कृतं निरयप्रापकत्वात्; तयोरपि मुमुक्षोर्बन्धहेतुत्वेन ते उभे सुकृतदुष्कृते परमेश्वरप्रसादलब्धज्ञानादिहैव जन्मनि जहाति त्यजति । यस्मादेवंप्रभाववान् समत्वबुद्धियोगो भवति । तस्मात् स्वबन्धहेतुसुकृतदुष्कृतप्रहाणाय समत्वबुद्धियोगाय युज्यस्व । यतः सिद्ध्य-  
+सिद्ध्योः समत्वबुद्धियोगः कर्मसु धर्माधर्माख्येषु कौशलम्, स्वतो बन्धहेतूनामपि कर्मणामीश्वराराधनलक्षणनिष्कामप्रवृत्तितो मोक्षप्रापकसामर्थ्यं विपरीतबुद्धिनिवर्तकत्वात् । अतः सदा योगयुक्तो भवेत्यर्थः ।  
+पूर्वश्लोकचतुर्थपादोक्तार्थाविष्करणाय कर्मणो मोक्षसाधनत्वं विशिनष्टि—
 </details>
 </details>
 
@@ -472,6 +496,11 @@ wisdom of eanimity.
 इति योगो व्याख्यातःयोगः कर्मसु कौशलम् इति पुनर्व्याख्यायते इत्यतः
 स्तुतिरियं योगस्य क्रियत इति भावेनाह **तद्धी**ति। तद्योग इति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With knowledge (of God) he casts off here both good and evil (deeds); therefore exert thyself for the Yoga (means of knowledge); (for) the Yoga is the most efficacious in midst of duties.
+</details>
 </details>
 
 </div>
@@ -487,6 +516,36 @@ wisdom of eanimity.
 <details><summary>शङ्करनारायणः</summary>
 
 2.50 Buddhiyuktah etc. Both indicates the mutual exclusion \[of the good and bad actions\]. Therefore \[strive\] for Yoga etc. : Working in that manner alone constitutes the supreme proficiency, by \[working\] in which manner the good action and the bad action perish. This is the idea here.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+बुद्धियुक्तो जहातीह उमे सुकृतदुष्कृते ।  
+तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम् ॥ ५२ ॥
+
+इह आत्मैव परमेश्वर एकं तत्त्वम् । स एवच स्वमायामहिम्ना  
+ज्ञेयभावापादनेन सर्वस्य कार्यजातस्य एकः कर्ता पारमार्थिकः,  
+विचित्रं च इदं कार्यं निर्मिमाणः स्वेच्छामात्रव्यतिरिक्तं न तस्य  
+उपादानमपेक्षते, नापि सहकारिणम् । नच  
+इदमित्थमवभासमानमपि कार्यं चिन्मात्रस्वरूपत्वादतिरिक्तं  
+विकारलेशं कंचिदर्पयितुं प्रभवति ।  
+तदेवंविधनित्यनिरतिशयैश्वर्ययुक्तमेकं तत्त्वमात्मत्वेन  
+निष्प्रकम्पया प्रतिपत्त्या यः प्रत्यवमृशति, स बुद्ध्या परमेण  
+प्रबोधेन सम्यग्ज्ञानेन युक्तः संबद्धः इह उच्यते । सच एवंविध  
+इह उपदिश्यमाने कर्मयोगेऽधिकृतः कुर्वन्नपि कर्माणि  
+ईश्वरभावानुप्रवेशात् सर्वं समत्वेन पश्यन्, इदं  
+स्वर्गादिसुखफलहेतुत्वात् सुकृतं सत्कर्म, इदं दुःखहेतुत्वात्  
+दुष्कृतं दुष्टकर्म, इति अनुत्पन्नविवेकज्ञानैर्विषमदर्शिभिः  
+परिकल्पितभेदे सुकृतदुष्कृते द्वे अपि जहाति त्यजति न तस्य योगिनः  
+सर्वसमत्वसमाहितस्य क्रियमाणमपि कर्म सुकृतदुष्कृतलक्षणं  
+भेदं भजतीत्यर्थः । एवमनेन श्लोकार्धेन तत्त्वज्ञानवान् नियतं  
+कर्म कुर्यादेव, नच तत्र अपारमार्थिकं सदसद्विकल्पमारोपयेदिति  
+उपदिष्टं भवति । यत एवं तस्मात्त्वं  
+यथोक्ततत्त्वज्ञानाभिनिविष्टः सन् योगाय
+
+प्. ४९) समाधये युज्यस्व कर्मानुष्ठानद्वारेण युक्तो भव, यतः  
+कर्मसु क्रियमाणेषु यत् कौशलम् उक्तज्ञाननिष्ठत्वेन  
+साधुकारित्वं तदेव योगः समाधिरिह, न अन्यः ॥ ५२ ॥
 </details>
 </details>
 
@@ -573,6 +632,16 @@ Therefore devote yourself to (Karma-) yoga. Yoga is skilfulness in action.
 उभे both; सुकृतदुष्कृते good and evil deeds; तस्मात् therefore; योगाय to Yoga; युज्यस्व devote thyself; योगः Yoga; कर्मसु in actions; कौशलम्
 skill.Commentary Work performed with motive towards fruits only can bind a man. It will bring the fruits and the performer of the action will have to take birth again in this mortal world to enjoy them. If work is performed with evennes of mind (the Yoga of wisdom; i.e.; united to pure Buddhi; intelligence or reason) with the mind resting in the Lord; it will not bind him it will not bring any fruit it is no work at all.
 Actions which are of a binding nature lose that nature when performed with eanimity of mind; or poised reason. The Yogi of poised reason attributes all actions to the Divine Actor within (Isvara or God).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Endowed with this wisdom, one gets rid of both good and evil (even) here; therefore take to Yoga; Yoga is the skill in work.
+</details>
+
+<details><summary>Telang</summary>
+
+He who has obtained devotion in this world casts off both merit and sin. Therefore apply yourself to devotion; devotion in (all) actions is wisdom.
 </details>
 </details>
 

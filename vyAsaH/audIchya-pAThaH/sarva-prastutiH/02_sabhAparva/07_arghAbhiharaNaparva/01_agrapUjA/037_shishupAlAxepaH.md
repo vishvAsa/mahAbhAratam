@@ -39,6 +39,11 @@ title_full = "037 शिशुपालके आक्षेपपूर्ण 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sisupala said--'O thou of the Kuru race, this one of the Vrishni race doth not deserve royal worship as if he were a king, in the midst of all these illustrious monarchs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायमर्हति वार्ष्णेयस्तिष्ठत्स्विह महात्मसु ।  
@@ -66,6 +71,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Pandu, this conduct of thine in thus willingly worshipping him with eyes like lotus-petals is not worthy of the illustrious Pandavas. Ye sons of Pandu. Ye are children. Ye know not what morality is, for that is very subtle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायं युक्तः समाचारः पाण्डवेषु महात्मसु।  
@@ -83,6 +93,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 आपगेयो भीष्मः ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अयं त्वत्र इत्यत्र अयं सूक्ष्मो धर्मः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +107,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhishma, this son also of Ganga is of little knowledge and hath transgressed the rules of morality (by giving ye such counsel). And, O Bhishma, if one like thee, possessed of virtue and morality acteth from motives of interest, he is deserving of censure among the honest and the wise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +129,12 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 त्वादृशो धर्मयुक्तो हि कुर्वाणः प्रियकाम्यया।  
 भवत्यभ्यधिकं भीष्मो लोकेष्ववमतः सताम्॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भवत्यभ्यधि कं इत्यत्र हे भीष्म लोकेषु सतामवमतः कृष्णः कं अभि कं प्रति, अधि अधिकः भवति इति योजना ।  
+यमं चैनान् इत्यत्र अतः अवमानात्कारणात् । अन्यथा अवमाने सतीत्यर्थः । यमं यमसदृशं भीष्ममिति पूर्वेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -118,6 +144,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How doth he of the Dasarha race, who is not even a king, accept worship before these kings and how is it that he hath been worshipped by ye?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +175,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull of the Kuru race, if thou regardest Krishna as the oldest in age, here is Vasudeva, and how can his son be said so in his presence?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +214,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, if thou regardest Vasudeva as your well-wisher and supporter, here is Drupada; how then can Madhava deserve the (first) worship? Or, O son of Kuru, regardest thou Krishna as preceptor? When Drona is here, how hast thou worshipped him of the Vrishni race?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ वा वासुदेवोऽपि प्रियकामोऽनुवृत्तवान्।  
@@ -204,6 +245,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, O son of Kuru, regardest thou Krishna as the Ritwija? When old Dwaipayana is here, how hath Krishna been worshipped by thee?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +279,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Again when old Bhishma, the son of Santanu, that foremost of men who is not to die save at his own wish is here, why, O king, hath Krishna been worshipped by thee? When the brave Aswatthaman, versed in every branch of knowledge is here, why, O king, hath Krishna, O thou of the Kuru race, been worshipped by thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मे शान्तनवे राजन् स्थिते पुरुषसत्तमे।  
@@ -258,6 +309,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When that King of kings, Duryyodhana, that foremost of men, is here, as also Kripa the preceptor of the Bharata princes, why hath Krishna been worshipped by thee? How, O son of Pandu, passing over Druma, the preceptor of the Kimpurusas, hast thou worshipped Krishna? When the invincible Bhishmaka and king Pandya possessed of every auspicious mark, and that foremost of kings--Rukmi and Ekalavya and Salya, the king of the Madras, are here, how, O son of Pandu, hast thou offered the first worship unto Krishna?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +341,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here also is Karna ever boasting of his strength amongst all kings, and (really) endued with great might, the favourite disciple of the Brahmana Jamadagnya, the hero who vanquished in battle all monarchs by his own strength alone. How, O Bharata, hast thou, passing him over, offered the first worship unto Krishna? The slayer of Madhu is neither a sacrificial priest nor a preceptor, nor a king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं च सर्वराज्ञां वै बलश्लाघी महाबलः।  
@@ -297,6 +358,13 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 भारत! ये जो अपने बलके द्वारा सब राजाओंसे होड़ लेते हैं, विप्रवर परशुरामजीके प्रिय शिष्य हैं तथा जिन्होंने अपने बलका भरोसा करके युद्धमें अनेक राजाओंको परास्त किया है, उन महाबली कर्णको छोड़कर तुमने कृष्णकी आराधना कैसे की?॥१५-१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अयं तत्र इत्यत्र विशेषेणातिक्रान्तमतिक्रमणं यस्य स तथोक्तः । धर्मं कुर्वता त्वया कृष्णस्य प्रियकाम्यया कथं कृष्णः अर्चित इत्युत्तरेणान्वयः ।
+
+अर्चितस्त्वत् इत्यत्र त्वत् त्वत्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -306,6 +374,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That thou hast notwithstanding all these worshipped him, O chief of the Kurus, could only have been from motives of gain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +405,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, O Bharata, it was your wish to offer the first worship unto the slayer of Madhu, why were these monarchs brought here to be insulted thus?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +441,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 राजाओ! हम सब लोग इन महात्मा कुन्तीनन्दन युधिष्ठिरको जो कर दे रहे हैं, वह भय, लोभ अथवा कोई विशेष आश्वासन मिलनेके कारण नहीं॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रयच्छाम इत्यत्र लोभात् मातुःस्वस्रीय इति लोभात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -372,6 +455,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We have not paid tributes to the illustrious son of Kunti from fear, from desire of gain, or from having been won over by conciliation. On the other hand, we have paid him tribute simply because he hath been desirous of the imperial dignity from motives of virtue. And yet he it is that thus insulteth us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +480,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, from what else, save motives of insult, could it have been that thou hast worshipped Krishna, who possesseth not the insignia of royalty, with the Arghya in the midst of the assembled monarchs?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +517,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the reputation for virtue that the son of Dharma hath acquired, hath been acquired by him without cause, for who would offer such undue worship unto one that hath fallen off from virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकस्माद् धर्मपुत्रस्य धर्मात्मेति यशो गतम्।  
@@ -443,6 +541,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This wretch born in the race of the Vrishnis unrighteously slew of old the illustrious king Jarasandha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +572,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Righteousness hath today been abandoned by Yudhishthira and meanness only hath been displayed by him in consequence of his having offered the Arghya to Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य धर्मात्मता चैव व्यपकृष्टा युधिष्ठिरात्।  
@@ -489,6 +597,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the helpless sons of Kunti were affrighted and disposed to meanness, thou, O Madhava, ought to have enlightened them as to thy claims to the first worship?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि भीताश्च कौन्तेयाः कृपणाश्च तपस्विनः।  
@@ -499,6 +612,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 (अब शिशुपालने भगवान् श्रीकृष्णको देखकर कहा—) माधव! कुन्तीके पुत्र डरपोक, कायर और तपस्वी हैं। इन्होंने तुम्हें ठीक-ठीक न जानकर यदि तुम्हारी पूजा कर दी तो तुम्हें तो समझना चाहिये था कि तुम किस पूजाके अधिकारी हो?॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यदि भीताश्च कौन्तेया इत्यत्र हि तर्हि हि कथमिति चाव्ययद्वयस्यार्थो ज्ञेयः । राज्ञां मध्ये कथं पूजां कृतवन्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -508,6 +626,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why also, O Janarddana, didst thou accept the worship of which thou art unworthy, although it was offered unto thee by those mean-minded princes?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +652,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou thinkest much of the worship unworthily offered unto thee, like a dog that lappeth in solitude a quantity of clarified butter that it hath obtained.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयुक्तामात्मनः पूजां त्वं पुनर्बहु मन्यसे।  
@@ -544,6 +672,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 अयुक्तामिति आत्मनः अयुक्तां पूजाम् अद्वैते पूज्यपूजकभावाभावेन भेदस्यायोगात् । अथापि हविषो निष्यन्दं लेशं प्राशितुं द्रौपदीशाकशेषवत्प्राशनाय प्राप्य द्विचन्द्रादिवन्मायया भेदमारूढो भक्तोपहृतत्वात्तावदेव बहु मन्यसे । निर्जने निर्मनुष्ये अन्तरिक्षे । श्वसितीति श्वा वायुः। 'मातरि श्वा सदागतिः' इति कोशः । मातर्यन्तरिक्षे श्वसितीति यास्कः । इति सरस्वत्याशयः कथापक्षे तु स्पष्ट एवार्थः ॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हविषः प्राप्य इत्यत्र विष्यन्दं पात्रात् पतितभागम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -553,6 +686,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Janarddana, this is really no insult offered unto the monarchs;
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +723,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+on the other hand it is thou whom the Kurus have insulted. Indeed, O slayer of Madhu, as a wife is to one that is without virile power, as a fine show is to one that is blind, so is this royal worship to thee who art no king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लीबे दारक्रिया यादृगन्धे वा रूपदर्शनम्।  
@@ -605,6 +748,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What Yudhishthira is, hath been seen; what Bhishma is, hath been seen; and what this Vasudeva is hath been seen. Indeed, all these have been seen as they are!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्टो युधिष्ठिरो राजा दृष्टो भीष्मश्च यादृशः।  
@@ -624,6 +772,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Having spoken these words, Sisupala rose from his excellent seat, and accompanied by the kings, went out of that assembly."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

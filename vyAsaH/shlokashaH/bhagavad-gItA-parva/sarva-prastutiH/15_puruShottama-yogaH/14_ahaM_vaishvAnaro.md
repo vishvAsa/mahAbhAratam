@@ -40,6 +40,11 @@ title = "14 अहं वैश्वानरो"
 
 15.14 Becoming the 'digestive fire', or the fire of digestion, I function within the bodies of all living creatures. In union with various activities of 'inward and outward breaths', I digest the 'four kinds of food' eaten by individuals. These consist of foods to be chewed, sucked, licked and drunk. The Supreme Person who has the Soma, digestive fire etc., as his glory (Vibhuti) is here eated with Him by means of co-ordinate predication in the verses 'Becoming the juicy Soma' and 'Becoming the digestive fire'. He now sets forth the reason for eating these glories with Himself.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Becoming Vaiṣvānara, I do take possession of the bodies of living creatures; and joined with Prāṇa and Apāna, do digest the four-fold food.'
+</details>
 </details>
 
 </div>
@@ -145,6 +150,7 @@ and Soma, is not affected by the impurity of food. Further,
 द्रष्टव्यम्।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 अहमिति। अहं वैश्वानरो भूत्वा प्राणिनां देहमाश्रितःसन् प्राणापानसमायुक्तश्च सन् चतुर्विधमन्नं पचामि। न केवलं बाह्याग्नि- रेवाहम् , किन्तु जाठराग्निरप्यहमेवेत्याह— अहमिति। यद्वा बाह्याग्निगतसर्वावभासकत्वशक्तिरेव नास्मदीया, किन्तु जाठराग्निगतान्न- पचनशक्तिरप्यस्मदीयैवेत्याह— अहमिति। जाठराग्नेर्वैश्वानरत्वे प्रमाणमाह— अयमिति। अन्तःपुरुषे शरीरमध्ये योऽयमग्निरस्ति, सोऽयं वैश्वानर इत्युच्यते। येनान्तःस्थाग्निनेदं भुक्तमन्नं पच्यते। बाह्याग्निस्तण्डुलानामेव पचने प्रभवति, न तु भुक्तस्यान्नस्य, बाह्याग्निसंयोगाभावात् तस्य। अपक्वस्य त्वन्नस्य रक्तादिरूपेण परिणामो न सम्भवति। तस्माद् भुक्तान्नपरिणामहेतुरस्ति जठरे कश्चिदग्निर्वैश्वानर इति। मृतशरीरे जठराग्न्यभावादाह— प्राणिनामिति। अन्तःकरणादेर्जठराग्न्याश्रयत्वाभावादाह— देहमिति। स्थूल- शरीरमित्यर्थः। प्रविष्ट इति। देहान्तःस्थत्वरूपमाश्रयत्वमिहोक्तम् , न तु देहाद् बहिः [^१_७९४]पटादिवद् वर्तमानत्वरूपमिति भावः। बाह्यो ऽप्यग्निर्वातसंयुक्त एव ज्वलतीत्यत आह— प्राणापानसमायुक्त इति। यद्यपि प्राण एव जठराग्निवर्धकः, तथाप्यपानेन मलानिःसारणे 
@@ -165,6 +171,24 @@ and Soma, is not affected by the impurity of food. Further,
 
 [[७९५]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Abiding in the body of living beings as Vaisvânara, associated footnote{Kindled by Prâna.—A.} with Prâna and Apâna, I digest the four-fold food.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच अहमिति । ऽअयमग्निवैश्वानरो योऽयमन्तः पुरुषे येनेदमन्नं पच्यतेऽ इति श्रुत्युक्तो यो जाठरोऽग्निः स एव भूत्वा अहं वैश्वानररूपेण प्राणिनां सर्वेषां देहमाश्रितः ऽतस्य मध्ये महानग्निर्विश्वार्चिर्विश्वतोमुखःऽ इतिऽ नाभ्यामुपरि तिष्ठतिऽ इति च श्रवणात्प्राणिनामुदरे स्थित्वा प्राणापानसमायुक्तः प्राणापानाभ्यामुच्छ्वासनिश्वारूपाभ्यां पाकसहकारिभ्यां प्रज्वाल्यमानः सन् भक्ष्यभोज्यलेह्यचोष्यभेदेन चतुर्विधं प्राणिभिर्भुक्तमन्नं पचामि । यद्वा प्राणिनामिति सामान्योक्त्या सर्वैरपि प्राणवद्भिर्भुज्यमानमन्नं अद्यत इत्यन्नं पार्थिवमाप्यं तैजसं वायव्यं चैवंरूपेण चतुर्विधं पचामि । मनुष्यादीनां पार्थिवं, चातकादीनामाप्यं, वालखिल्यादीनां तैजसं, सर्पादीनां वायव्यं । एवंलक्षणं तत्तत्प्राणिजठरे स्थित्वा तैरशितमन्नं पक्कं करोमीत्यर्थः । एतेनाग्निरूपेण मयाऽऽपादतलमस्तकं व्याप्तानां प्राणिनां मद्यतिरेकेण पृथक्स्वरूपाभावात्तेषु मया व्यप्तेषु प्राणिषु सर्वत्र मद्बुद्धिः कर्तव्येति सूचितं भवति ।  
+एवं जाठराग्निरूपेणेश्वरेण व्याप्तानां सर्वप्राणिनामीश्वरविभूतित्वेनेश्वरमात्रत्वे सिद्धेऽपि भ्रमप्रमादाभ्यामप्ययं शिष्टोयं भ्रष्टोयं शूद्रोयं पुल्कस इति भेदबुद्धिरीश्वरोपासकैर्मुमुक्षुभिर्न कर्तव्येति तेषां सर्वत्र परमेश्वरवस्तुबुद्धिदार्थ्याय पुनरपि सर्वेषां प्राणिनां स्वव्याप्त्या स्वमात्रत्वं स्वोपास्या शुद्धात्मनां ज्ञानं तद्विपरीतानामज्ञानं च मत्त एव सिध्यतीति प्रतिपादयति--
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अहमिति । ‘अयमग्निर्वैश्वानरो यो ऽयमन्तः पुरुषे येनेदमन्नं पच्यते꣡’, इतिश्रुत्यनुरोधेनाहं परमेश्वरो जाठरवैश्वानरो भूत्वा प्राणिनां देहमाश्रितः सन् प्राणापानाभ्यामूर्ध्वाधोगतिभ्यां समायुक्तः सहितो भूत्वा भक्ष्यभोज्यलेह्यचोष्यभेदात् चतुर्विधमन्नं पचामि पक्वं करोमि । दन्तैरवखण्ड्यावखण्ड्य यद्भक्ष्यते तदपूपादि भक्ष्यम् । जिह्वया ऽऽलोड्य निगीर्यते पायसादि यत्तद्भोज्यम् । जिह्वायां निक्षिप्य यत्तु निगीर्यते द्रवीभूतं गुडादि तत्तु लेह्यम् । यत्तु दन्तैर्निष्पीड्य रसांशं स्वीकृत्य शिष्टं त्यज्यते तत्त्विक्षु-  
+खण्डादि चोष्यमित्युच्यते । वैश्वानरदृष्टिर्भोक्तरि सोमदृष्टिर्भोज्यवर्गे, एवं भोक्तृभोज्यरूपमिदं सर्वमग्नीषोमात्मकमिति भुक्तिक़ाले यो ध्यायति, तस्य भोक्तुरन्नकृतो दोषो न भवतीति भावः ।  
+इतश्च स्वस्य सर्वात्मकत्वे हेत्वन्तरं स्फुटयति—
+</details>
 </details>
 
 </div>
@@ -181,6 +205,13 @@ and Soma, is not affected by the impurity of food. Further,
 <details><summary>जयतीर्थः</summary>
 
 ॥15.13 -- 15.14॥ धेनोरावेशो न भूतधारणे कारणमित्यत आह -- **गामि**ति।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Having become Vaiswânara and remaining in the body of all beings, attended by Prana and, Apana, I digest the four kinds of food.
+
+four kinds of food: Bhakshya, to be bitten; Bhojya: to be swallowed; Lehya, to be tasted; Pèya, to be drunk
 </details>
 </details>
 
@@ -282,6 +313,16 @@ and Soma, is not affected by the impurity of food. Further,
 (Bhojyam). (3) That which has to be licked (Lehyam). (4) That which has to be devoured or swallowed (Choshyam). Another classification is as follows (1) Rice is PrithiviAnnam (solid food) for human beings. (2)
 Water is Apyannam (watery food) for birds like the Chataka. (3) Fire is Tejasannam (hot food) for certain creatures. (4) Air is Vayvannam (air as food) for serpents.अयमग्निर्वैश्वानरो योऽयमन्तः पुरुषः येनेदमन्नं
 पच्यते।। This fire which is within man and by which the food is digested is Vaisvanara. (Brihadaranyaka Upanishad 5.9.1)He who thinks or meditates and feels that the Vaisvanara fire is the eater; that the food eaten by the fire is the Soma (moon) and that the two together form AgniSoma is not contaminated by the impurities in the food. He who meditates before he takes his food that the whole world which is in the form of eater and eaten is made up of Agni and Soma; is not tainted by the evil arising from eating bad food.Repeat this verse daily before you take your food. You will be free from all taints of impurity in food.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Residing in the bodies of beings as the digestive fire (Vaishvānara), and united with Prāna and Apāna (breaths), I digest the four kinds of food.
+</details>
+
+<details><summary>Telang</summary>
+
+I becoming the fire, and dwelling in the bodies of (all) creatures, and united with the upward and downward life-breaths, cause digestion of the fourfold food.
 </details>
 </details>
 

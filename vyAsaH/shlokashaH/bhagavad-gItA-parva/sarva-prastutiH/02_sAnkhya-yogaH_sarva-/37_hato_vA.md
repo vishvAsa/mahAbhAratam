@@ -41,6 +41,11 @@ title = "37 हतो वा"
 
 2.37 If you are slain in a righteous war by enemies, you shall thery attain supreme bliss. Or, slaying the enemies, you shall enjoy this kingdom without obstacles. As the duty called war, when done without attachment to the fruits, becomes the means for winning supreme bliss, you will attain that supreme bliss. Therefore, arise, assured that engagement in war (here the duty) is the means for attaining release, which is known as man's supreme goal. This alone is suitable for you, the son of Kunti. This is the purport. Sri Krsna then explains to the aspirant for liberation how to conduct oneself in war.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Killed, thou wilt attain Svarga; conquering, thou wilt enjoy earth. Hence, arise, Kaunteya! resolving to fight.'footnote{Cf. 'Hato vā divam ārohet, hatvā vā kshitim āvaset' (131-12, Āpad-dharma, Bhīshma: Parva, Mahā-bhārata).}
+</details>
 </details>
 
 </div>
@@ -120,11 +125,29 @@ defeat the enemies or shall die.'
 परिहृतम्।
 </details>
 
+
 <details><summary>रामरायः - ३७</summary>
 
 हत इति। हतः इति हन्तेः कर्मणि क्तः। कर्त्राकाङ्क्षां पूरयति— कर्णादिभिरिति। भोक्ष्यसे अनुभविष्यसि। उत्तिष्ठेति। ‘उदोऽनूर्ध्वकर्मणि’ इति[^१_१००] न तङ्। यस्माद् हतो वा स्वर्गं प्राप्स्यसे, जित्वा वा \[महीं\] भोक्ष्यसे, तस्माद् हे कौन्तेय! युद्धाय कृतनिश्चयः सन् उत्तिष्ठेत्यन्वयः॥३७॥
 
 [^१_१००]: ऊर्ध्वदेशसंयोगानुकूलक्रियाभिन्नकर्मवृत्तेः स्थाधातोः उत्पूर्वादात्मनेपदमित्यर्थकमिदं सूत्रम्। प्रकृते तु उपविष्टमर्जुनं प्रति उत्तिष्ठेत्युक्तेः ऊर्ध्वकर्मपरत्वान्नात्मनेपदमित्यर्थः।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Killed, thou wilt reach heaven; victorious, thou wilt enjoy the earth. Wherefore, O son of Kuntî, arise, resolved to fight.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+हतोवेति । युद्धे कर्णादिभिर्हतो वा निहतश्च त्वं स्वर्गं प्राप्स्यसे । रिपून् जित्वा जितवांश्चेन्निष्कण्टकां महीं भोक्ष्यसे । यस्माद्युद्धमुभयथा फलायैव भवति नतु विफलाय, तस्माद्युद्धायैव कृतनिश्चयः सन् हे कौन्तेय, उत्तिष्ठ । सन्नद्धो भवेत्यर्थः ।  
+ननु हतो वा प्राप्स्यसि स्वर्गमिति वाक्येन युद्धस्य ऐहिकामुष्मिकसुखसाधनत्वमेव प्रतीयते नतु धर्माद्धि युद्धाच्छ्रेयोऽन्यदित्युक्तन्यायेन श्रेयःसाधनता विद्यते । तत इन्द्रियारामाणांमेव कर्तव्यं युद्धं, यतः स्वर्गादिसुखहेतुत्वं युद्धस्य दृश्यते ततो बन्धकत्वान्न परमार्थापेक्षावतामित्याशङ्कायां । न । भावनाभेदादत्र तत्फलभेदोऽप्यस्ति । यथा ज्योतिष्टोमः स्वर्गकामनया कृतः स्वर्गहेतुरकामनया चित्तशुद्धिहेतुः, तद्वद्युद्धं प्रजापरिपालनं दानं च कामाकामाभ्यां स्वर्गादिफलाय चित्तशुद्धये च भवति । श्रेयस्कामश्चेत्त्वं युद्धमकामनयैव कुर्वित्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+हत इति । युद्धे कर्णादिभिः हतो वा स्वर्गसुखं प्राप्स्यसि कर्णादीन् जित्वा वा महीं भोक्ष्यसे । यस्मात् जयाजययोरपि तव लाभः तस्मात् जेप्यामि शत्रून्मरिष्यामि वेति कृतनिश्चयः सन् हे कौन्तेय ! युद्धाय स्वधर्मानुष्ठानायोत्तिष्ठ, मा ऽऽलस्यं कुर्वित्यर्थः ।  
+ऽ पापमेवाश्रयेदस्मान्ऽ इति यदुक्तं तत्राह—
 </details>
 </details>
 
@@ -142,6 +165,11 @@ defeat the enemies or shall die.'
 
 ॥2.37॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+If slain, thou shalt obtain Svarga; or if victorious, thou shalt enjoy the earth; therefore stand up, O Kunti's son, determined upon fighting.
+</details>
 </details>
 
 </div>
@@ -158,6 +186,12 @@ defeat the enemies or shall die.'
 <details><summary>शङ्करनारायणः</summary>
 
 2.33-37 Atha ca etc., upto krta-niscavah. Accepting what the opponent has stated, this pentad of verses is narrated as an argument : 'If your goodself prefers to abide by the generally accepted practice, even then this \[fighting\] must be undertaken necessarily'.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. ३७) हतो वा प्राप्स्यसि स्वर्गं जित्वा वा भोक्ष्यसे महीम् ।  
+तस्मादुत्तिष्ठ कौन्तेय युद्धाय कृतनिश्चयः ॥ ३८ ॥
 </details>
 </details>
 
@@ -231,6 +265,16 @@ resolution made in favour of \[fighting\] the battle.
 2.37 हतः slain; वा or; प्राप्स्यसि (thou) wilt obtain; स्वर्गम् heaven;
 जित्वा having conered; वा or; भोक्ष्यसे (thou) wilt enjoy; महीम् the earth; तस्मात् therefore; उत्तिष्ठ stand up; कौन्तेय O son of Kunti;
 युद्धाय for fight; कृतनिश्चयः resolved.Commentary In either case you will be benefited. Therefore; stand up with the firm resolution I will coner the enemy or die.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Either, killed (in battle), you will attain heaven, or, being victorious, you will enjoy the earth. Therefore arise, O son of Kunti, resolved to fight.
+</details>
+
+<details><summary>Telang</summary>
+
+Killed, you will obtain heaven; victorious, you will enjoy the earth. Therefore arise, O son of Kuntî! resolved to (engage in) battle.
 </details>
 </details>
 

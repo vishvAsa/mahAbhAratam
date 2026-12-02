@@ -37,6 +37,7 @@ title = "05 न हि"
 ज्ञान-निष्ठाया दुस्-सम्पादत्वम् एवेत्य् अर्थः।
 </details>
 
+
 ॥3.5॥**न ह्य्** अस्मिन् लोके वर्तमानः पुरुषः **कश्चित्**  
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -48,6 +49,7 @@ title = "05 न हि"
 इति ज्ञापनाय  
 "अस्मिन् लोके" इत्य् उक्तम्।  
 </details>
+
 
 कदाचिद् **अपि**  
 
@@ -67,6 +69,7 @@ title = "05 न हि"
 अत एव हि तत्र देश-कालादि-नियमेनानुज्ञा-प्रतिषेधौ भवतः।  
 </details>
 
+
 कर्माकुर्वाणस् **तिष्ठति।**  
 "न किञ्चित् करोमि" इति व्यवसितो ऽपि  
 **सर्वः** पुरुषः
@@ -79,6 +82,7 @@ title = "05 न हि"
 "न किञ्चित् करोमि" इति व्यवसितोऽपीति।  
 अयं चार्थः - "कर्मेन्द्रियाणि संयम्य" इत्य् उत्तर-श्लोके व्यक्तो भविष्यति। 
 </details>
+
 
 **प्रकृति**-समुद्भवैः सत्त्व-रजस्-तमोभिः प्राक्तन-कर्मानुगुणं प्रवृद्धैः **गुणैः**  
 
@@ -96,6 +100,7 @@ title = "05 न हि"
 एतेन कर्म-योग-तनूकृत-गुणक-- ज्ञान-निष्ठ-व्यवच्छेदः।  
 </details>
 
+
 स्वोचितं **कर्म** प्रत्य् **अवशः कार्यते** प्रवर्त्यते।  
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -108,6 +113,7 @@ title = "05 न हि"
 प्रयोज्य-कर्तृ-विषयत्व-व्यक्त्य्-अर्थम्  
 `प्रवर्त्यते` इत्य् उक्तम्।
 </details>
+
 
 अत उक्तलक्षणेन कर्म-योगेन  
 प्राचीनं पाप-सञ्चयं नाशयित्वा  
@@ -142,6 +148,11 @@ title = "05 न हि"
 <details><summary>आदिदेवानन्दः</summary>
 
 3.5 In this world, no man can rest without doing work; for every person, even though he may have determined, 'I will not do anything,' is caused to act, i.e., is compelled to act according to the Gunas born of Prakrti. The Gunas are Sattva, Rajas and Tamas which increase in accordance with his old Karma. Conseently, Jnana Yoga can be attained only by means of a purified inner organ after annulling the old accumulation of sins by means of Karma Yoga of the aforesaid characteristics and bringing Sattva and other Gunas under control. Otherwise, one who engages oneself in Jnana Yoga becomes a hypocrite:
+</details>
+
+<details><summary>Govindacharya</summary>
+
+‘None indeed can ever, even for an instant, remain actionless. By the matter-born guṇas,footnote{See note 1. p. 67 (the properties of matter which rule the dispositions of mankind in their several worldly avocations).} one is forced against his will, to work.’
 </details>
 </details>
 
@@ -242,6 +253,7 @@ certainly bad. Hence the Lord says:
 संन्यासनिबन्धना ज्ञाननिष्ठा संभवतीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 न हीति। हि कश्चित् क्षणमपि जातु अकर्मकृत् सन् न तिष्ठतीत्यन्वयः। सर्व इत्यनेन ज्ञान्यज्ञानिरूपसकलजनग्रहण- शङ्कायामाह— अज्ञ इति। एवं सर्वशब्दसङ्कोचे हेतुमाह— यत इति। 
@@ -257,6 +269,23 @@ certainly bad. Hence the Lord says:
 उत्तरार्धेऽन्वयो बहुधा सम्भवति। तथाहि— हि सर्वः अवशःसन्नेव प्रकृतिजैर्गुणैः कर्म प्रति कार्यते प्रवर्त्यते, अवशः सर्व इति च, सर्वो गुणैः कर्म कार्यत इति द्विकर्मककर्मणि प्रयोग इति च ण्यन्तात् करोतेः कर्मणि तङ्। गुणाः सर्वं कर्म कारयन्तीत्यर्थः। कुर्वाणं प्रेरयति कारयतीति हेतुमण्णिच्। सर्वथाऽपि प्रकृतिजैर्गुणैः प्रेरितः सर्वोऽवश एव कर्म करोतीति फलितार्थः॥५॥
 
 [[१६४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+None, verily, even for an instant, ever remains doing no action; for every one is driven helpless to action by the energies born of Nature.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नहीति । अत्र लोके जातु कदाचिदपि कश्चिद्यो वा को वापि प्राणी क्षणं क्षणार्धमप्यकर्मकृत्किमपि कर्माकुर्वन्न तिष्ठति किंतु सुषुप्तिं विना जाग्रत्स्वप्नयोः सर्वदा कायेन वा मनसा वा वाचा वा चक्षुरादिभिर्वा यत्किंचित्कर्म कुर्वन्नेव तिष्ठति न क्वचिदपि तूष्णीमित्यर्थः । इदं सर्व प्रत्यक्षमिति । हिः प्रसिद्धिद्योतनार्थः । कस्मात्तूष्णीं स्थातुं न शक्नोतीत्याकाङ्क्षायामाह-कार्यत इति । हि यस्मात्कारणात्सर्वोपि प्राणिवर्गः प्रकृतिजैः सत्त्वरजस्तमोगुणात्मिका मूलप्रकृतिस्तस्याः सकाशाज्जाताः प्रकृतिजास्तैर्गुणैर्गुणाः द्रव्यवासना गुणवासना कर्मवासना जातिवासना रागद्वेषादयश्च तैः प्रकृतिजैर्गुणैरन्तःप्रेर्यमाणोऽवशोऽस्वतन्त्रः सन्नेव बहिऽरन्तः कर्म नानाव्यापाररूपं कार्यते । वासनात्मिकायाः प्रवृत्तेर्वशो भूत्वा न कोपि तूष्णीं स्थातुं शक्नोति विना ब्रह्मविद्वर्यम् । ब्रह्मविद्वर्यस्तु निर्विकल्पसमाध्यग्निना निर्मूलितप्रकृतिगुणतत्कार्यतूलपटलत्वाद्वायुना मेरुरिव स्वयं गुणैर्न चाल्यते किंतु निष्क्रियब्रह्मात्मना तूष्णीमेव तिष्ठति । ऽउदासीनवदासीनो गुणैर्यो न विचाल्यतेऽ इति स्मरणात्ततो ब्रह्मविद्वर्य एकएव तूष्णीं स्थातुं शक्नोति न ततोऽन्य इत्यर्थः ।  
+ननु सर्वं कर्म संन्यस्य करपादादीन्द्रियग्रामं रुद्ध्वा बहस्तूष्णीं स्थाणुवन्नैश्चल्येन स्थातुं शक्यत एवेत्याशङ्कायां न । बन्धमोक्षयोर्गतिं स्वाधिकारं चाविज्ञाय किं कर्मणा निष्फलेन क्लेशभूयिष्ठेनेति दुरहंकारेण मुक्तिसाधनं वैदिकं कर्म सर्वं संन्यस्य यस्तूष्णीं तिष्ठति स दम्भाचार इत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न हीति । हि यस्मात् अज्ञः सर्वो जनः पूर्वजन्माद्यनन्तकोटिजन्मानुगतवासनामयी प्रकृतिः, तस्याः प्रकृतेः सकाशादुत्थैः रागद्वेषादिहेतुभिः सत्त्वादिभिर्गुणैरवशः अस्वाधीनः सन् कार्यते उच्चावचकर्मणि प्रवर्त्यते ; तस्मात् क्षणमात्रमपि कश्चित् जन्तुरकर्मकृत् निर्व्यापारतया न तिष्ठति । न च सर्वशब्दस्य संकोचे मानाभावात् अज्ञेन सह ज्ञो ऽपि स्वप्रकृतिजैर्गुणैः स्वोचितकर्मसु प्रवर्त्येतेति वाच्यम् । प्रकृतिप्राकृतास्पृष्टनिर्गुणप्रत्यगभिन्नब्रह्मस्वरूपावस्थानलक्षणनैष्कर्म्यपदमारूढस्य ज्ञस्य प्रकृतिद्वयतत्कार्यत्रिगुणतत्कायोच्चावचकर्मपूगप्रवृत्तिनिवृत्त्यतीतत्वेन ऽन तस्य कार्यं करणं च विद्यते न तत्समश्चाभ्यधिकश्च दृश्यते१ऽ, ऽगुणा गुणेषु वर्तन्त इति मत्वा न सज्जतेऽ, ऽगुणैर्यो न विचाल्यतेऽ, ऽतस्य कार्यं न विद्यतेऽ इत्यादिकर्माभावप्रमाणतः सर्वातीतत्वात् न तस्य सर्वान्तःपातित्वेन प्रकृतिवशगता स्यादिति भावः ।  
+भूरितरायाससाध्यकर्मकरणापेक्षया ज्ञवदज्ञस्यापि कर्मसामान्याकरणलक्षणस्तूष्णींभाव एव वरमिति तत्राह—
 </details>
 </details>
 
@@ -284,6 +313,11 @@ certainly bad. Hence the Lord says:
 कर्मशब्दस्तावदसङ्कुचितार्थः परेणाप्यङ्गीकर्तुमशक्य इति प्रतिपादयितुं
 कर्माणि सर्वात्मना त्यक्तुं नैव शक्यानीत्यनेनाहेति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Indeed, no body can ever remain for a moment without doing some work; for by every one under the power of the Lord, by the qualities of Prakriti some work is caused to be done.
+</details>
 </details>
 
 </div>
@@ -301,6 +335,50 @@ certainly bad. Hence the Lord says:
 <details><summary>शङ्करनारायणः</summary>
 
 3.4-5 Na karmanam etc Na hi etc. Knowledge, deserted by action, does not exist; and the action, combined with dexterity does not exist, \[if it is\] deserted by knowledge. Therefore knowledge and action constitute one and the same thing. Hence it has been delclared : 'Knowledge is not deserted by action and action is not deserted by knowledge. \[Hence\] a teacher who is well accomplished in knowledge and action, is the cutter of the fetters of the fettered'. Therefore the action that is included within the knowledge cannot be avoided. For, the body, the organ of speech and the mind are, by nature, in a perpetual motion; and hence an individual, being simply under the control of other than himself, necessarily performs one action or the other. For, the body, the speech-organ and the mind are of the nature of throbing.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नहि कश्चित्क्षणमपि जातु तिष्ठत्यकर्मकृत् ।  
+कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः ॥ ५ ॥
+
+हिशब्दो हेतौ । यस्मात् कश्चित् देही जातु कदाचित्  
+तत्तदवस्थाविशिष्टे कस्मिंश्चिदपि काले न क्षणमपि सुसूक्ष्मपि  
+कालं तदवयवम् अकर्मकृत् तिष्ठति कर्म अकुर्वाणः स्थितिमनुभवति  
+वर्तते इत्यर्थः । तथाच बाल्ययौवनवार्धकरूपासु स्थूलासु  
+अवस्थासु मनोवाक्कायैः
+
+प्. ६५) सर्वः कश्चिदेही कर्म कुर्वन्नास्ते इति सुव्यक्तमेव तदन्तर्गतासु  
+च जागरस्वप्नसुषुप्तरूपासु सूक्ष्मासु अवस्थासु न कश्चिदकर्मकृत् ।  
+यतो जागरावस्थायां  
+शब्दादिविषयग्रहणव्यग्रेन्द्रियव्यापाररूपायां सर्वस्य  
+तत्कर्मनिष्ठत्वं स्फुटमेव, स्वप्नावस्थायामपि  
+विषयग्रहणाविलोपात् न कस्यचिदकर्मत्वेन स्थितिः, सुषुप्तावस्थायां  
+तु तत्कालव्यतिरिक्तविषयसंवेदनाभावेऽपि प्रतिबोधकाले  
+सुखदुःखमोहरूपानुभूतविषयप्रत्यवमर्शान्यथानुपपत्त्या  
+मानसं कर्म विद्यते एव । या अपि योगिविषया एता जागरादयोऽवस्थाः,  
+तास्वपि एषैव वार्ता । यतो  
+जागरस्वप्नयोर्ग्राह्यग्रगीत्रादिविकल्पानुपरमात्,  
+सुषुप्तावस्थायामपि तत्कालं  
+ग्राह्यग्रहणग्रहीतृभेदसंवेदनाभावे सत्यपि व्युत्थाने  
+तथाविधसमाध्यवस्थाप्रत्यवमर्शान्यथानुपपत्तिरिति तिसृष्वपि  
+योग्यवस्थासु न कश्चिदकर्मकृत् वर्तितुमर्हति, इति  
+विहितकर्मानारम्भमात्रात् न नैष्कर्म्यसिद्धिरिति पूर्वेण सम्बन्धः  
+। इत्थं सर्वकर्माभावस्य अनुपपत्तौ हेतुमाह कार्यते इति । हिशब्दो  
+हेतौ । यस्मात् सर्वः कश्चिद्देहभृत् अवशः परतन्त्र एव सन् प्रकृतिजैः  
+प्रधानभवैः गुणैः सत्त्वादिभिः कर्म शास्त्रविहितं  
+शरीरित्वाव्यभिचारि च प्राह्यतेऽनुष्ठाप्यते । इह हि  
+परमेश्वरेच्छापरिकल्पितकारणभावं प्रकृत्याख्यं  
+तत्त्वमन्योन्यगुणप्रधानभावपरिणतसत्त्वादिगुणमयं  
+तत्तच्छरीरमशेषशरीरिणामारभते, गुणाश्च  
+अन्योन्याविनाभाववृत्तित्वात् रजोगुणानुगतत्वे सति सर्वं  
+कंचिच्छरीरिणं सात्त्विकादिकर्माधिकृतं कुर्वते इति प्रकृतिजैर्गुणैः  
+सर्वः कर्म कार्यते इति उक्तम् ॥ ५ ॥  
+एवंच सर्वदेहिनां सर्वावस्थासु सर्वकर्मोच्छेदानुपपत्तौ  
+स्थितायां विहितानां कर्मणामनारम्भमात्रेण  
+नैष्कर्म्याभिमानिनो योगिनः  
+शरीरित्वाव्यभिचारिदुष्परिहरकर्मान्तरसद्भावात्  
+कैवल्यलक्षणसिद्ध्यभावः
 </details>
 </details>
 
@@ -377,6 +455,16 @@ For all are made to work under compulsion by the gunas born of Nature.
 तिष्ठति remains; अकर्मकृत् without performing action; कार्यते is made to do; हि for; अवशः helpless; कर्म action; सर्वः all; प्रकृतिजैः born of Prakriti; गुणैः by the alities.Commentary The Gunas (alities of Nature)
 are three; viz.; Sattva; Rajas and Tamas. Sattva is harmony or light or purity Rajas is passion or motion Tamas is inertia or darkness. Sattvic actions help a man to attain to Moksha. Rajasic and Tamasic actions bind a man to Samsara.These alities cannot affect a man who has knowledge of the Self. He has crossed over these alities. He has become a Gunatita
 (one who has transcended the alities of Nature). The ignorant man who has no knowledge of the Self and who is swayed by Avidya or nescience is driven helplessly to action by the Gunas. (Cf.IV.16;XVIII.11).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Verily, no one ever remains inactive even for a moment; for all are forcibly made to act by the qualities born of Prakriti.
+</details>
+
+<details><summary>Telang</summary>
+
+For nobody ever remains even for an instant without performing some action; since the qualities of nature constrain everybody, not having free-will (in the matter), to some action.
 </details>
 </details>
 

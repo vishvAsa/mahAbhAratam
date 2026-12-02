@@ -80,6 +80,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said,--'Asses are taking births in kine. Some are having sexual pleasure with mothers. The trees in the forests are exhibiting unseasonable flowers and fruits. Women quick with child, and even those that are not so, are giving birth to monsters. Carnivorous beasts, mingling with (carnivorous) birds, are feeding together. Ill-omened beasts, some having three horns, some with four eyes, some with five legs, some with two sexual organs, some with two heads, some with two tails, some having fierce teeth, are being born, and with mouths wide open are uttering unholy cries.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिविषाणाश्चतुर्नेत्राः पञ्चपादा द्विमेहनाः ।  
@@ -142,6 +147,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Horses with three legs, furnished with crests, having four teeth, and endued with horns, are also being born. O king! in thy city is also seen that the wives of many utterers of Brahma are bringing forth Garudas and peacocks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोवत्सं वडवा सूते श्वा सृगालं महीपते।  
@@ -166,6 +176,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mare is bringing forth the cow-calf and the bitch is bringing forth, O king, jackals and cocks, and antelopes and parrots are all uttering inauspicious cries. Certain women are bringing forth four or five daughters (at a time), and these as soon as they are born, dance and sing and laugh. The members of the lowest orders are laughing and dancing and singing, and thus indicating direful consequences.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +238,13 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Infants, as if urged by death, are drawing armed images, and are running against one another, armed with clubs, and desirous of battle are also breaking down the towns (they erect in sport). Lotuses of different kinds and lilies are growing on trees.
+
+Strong winds are blowing fiercely and the dust ceaseth not.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिमाश्चालिखन्त्येताः सशस्त्राः कालचोदिताः ।  
@@ -268,6 +290,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The earth is frequently trembling, and Rahu approacheth towards the sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्वग्वाताश्च वान्त्युग्रा रजो नाप्युपशाम्यति।  
@@ -299,6 +326,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The white planet (Ketu) stayeth, having passed beyond the constellation Chitra. All this particularly bodeth the destruction of the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतो ग्रहस्तथा चित्रां समतिक्रम्य तिष्ठति।  
@@ -326,6 +358,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A fierce comet riseth, afflicting the constellation Pusya. This great planet will cause frightful mischief to both the armies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धूमकेतुर्महाघोरः पुष्यं चाक्रम्य तिष्ठति।  
@@ -350,6 +387,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Mars wheeleth towards Magha and Vrihaspati (Jupiter) towards Sravana. The Sun's offspring (Sani) approaching towards the constellation Bhaga, afflicteth it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +418,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The planet Sukra, ascending towards Purva Bhadra, shineth brilliantly, and wheeling towards the Uttara Bhadra, looketh towards it, having effected a junction (with a smaller planet).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्रः प्रोष्ठपदे पूर्वे समारुह्य विरोचते।  
@@ -400,6 +447,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The white planet (Ketu), blazing up like fire mixed with smoke, stayeth, having attacked the bright constellation Jeshtha that is sacred to Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +479,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The constellation Dhruva, blazing fiercely, wheeleth towards the right. Both the Moon and the Sun are afflicting Rohini. The fierce planet (Rahu) hath taken up its position between the constellations Chitra and Swati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्रुवं प्रज्वलितो घोरमपसव्यं प्रवर्तते।  
@@ -453,6 +510,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The red-bodied (Mars) possessed of the effulgence of fire, wheeling circuitously, stayeth in a line with the constellation Sravana over-ridden by Vrihaspati. The earth that produceth particular crops at particular seasons is now covered with the crops of every season. Every barley-stalk is graced with five ears, and every paddy-stalk with a hundred.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वक्रानुवक्रं कृत्वा च श्रवणं पावकप्रभः।  
@@ -477,6 +539,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that are the best of creatures in the worlds and upon whom depends the universe, viz., kine, when milked after the calves have their suck, yield only blood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +589,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Radiant rays of light emanate from bows, and swords blaze forth brilliantly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +641,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is evident that the weapons behold (before them) the battle, as if it were already arrived.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवी शोणितावर्ता ध्वजोडुपसमाकुला ।  
@@ -593,6 +670,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The hue of weapons and the water, as also of coats of mail and standards, is like that of fire. A great slaughter will take place. In this battle, O Bharata, of the Kurus with the Pandavas, the earth, O monarch, will be a river of blood with the standards (of warriors) as its rafts. Animals and birds on all sides, with mouths blazing like fire, uttering fierce cries, and displaying these evil omens, are foreboding terrible consequences. A (fierce) bird with but one wing, one eye, and one leg, hovering over the sky in the night, screameth frightfully in wrath, as if for making the hearers vomit blood? It seemeth, O great king, that all weapons are now blazing with radiance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +733,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The effulgence of the constellation known by the name of the seven high-souled Rishis, hath been dimmed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शस्त्राणि चैव राजेन्द्र प्रज्वलन्तीव सम्प्रति।  
@@ -675,6 +762,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those two blazing planets, viz., Vrihaspati and Sani, having approached the constellation called Visakha, have become stationary there for a whole year. Three lunations twice meeting together in course of the same lunar fortnight, the duration of the latter is shortened by two days.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -726,6 +818,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the thirteenth day therefore, from the first lunation, according as it is the day of the full moon or the new moon, the moon and the sun are afflicted by Rahu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोभिता दिशः सर्वाः पांसुवर्षैः समन्ततः।  
@@ -750,6 +847,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such strange eclipses, both lunar and solar, forebode a great slaughter. All the quarters of the earth, being overwhelmed by showers of dust, look inauspicious. Fierce clouds, portentous of danger, drop bloody showers during the night. Rahu of fierce deeds is also, O monarch, afflicting the constellation Kirtika. Rough winds, portending fierce danger, are constantly blowing. All these beget a war characterised by many sad incidents. The constellations are divided into three classes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -804,6 +906,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon one or another of each class, a planet of evil omen has shed its influence, foreboding terrible dangers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्दशीं पञ्चदशीं भूतपूर्वां च षोडशीम्।  
@@ -837,6 +944,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A lunar fortnight had hitherto consisted of fourteen days, or fifteen days (as usual), or sixteen days. This, however, I never knew that the day of new-moon would be on the thirteenth day from the first lunation, or the day of full-moon on the thirteenth day from the same. And yet in course of the same month both the Moon and the Sun have undergone eclipses on the thirteenth days from the day of the first lunation. The Sun and the Moon therefore, by undergoing eclipses on unusual days, will cause a great slaughter of the creatures of the earth. Indeed, Rakshasas, though drinking blood by mouthful, will yet not be satiated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -888,6 +1000,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The great rivers are flowing in opposite directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1012,6 +1129,13 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The waters of rivers have become bloody.
+
+The wells, foaming up, are bellowing like bulls. Meteors, effulgent like Indra's thunder-bolt, fall with loud hisses. When this night passeth away, evil consequences will overtake you. People, for meeting together, coming out of their houses with lighted brands, have still to encounter a thick gloom all round. Great Rishis have said that in view of such circumstances the earth drinks the blood of thousands of kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृक्षानुन्मथ्य वान्त्युग्रा वाताः शर्करकर्षिणः।  
@@ -1044,6 +1168,13 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From the mountains of Kailasa and Mandara and Himavat thousands of explosions are heard and thousands of summits are tumbling down. In consequence of the Earth's trembling, each of the four oceans having swelled greatly, seems ready to transgress its continents for afflicting the Earth. Fierce winds charged with pointed pebbles are blowing, crushing mighty trees. In villages and towns trees, ordinary and sacred, are falling down, crushed by mighty winds and struck by lightning. The (sacrificial) fire, when Brahmanas pour libations on it, becomes blue, or red, or yellow. Its flames bend towards the left, yielding a bad scent, accompanied by loud reports. Touch, smell, and taste have, O monarch, become what they were not. The standards (of warriors), repeatedly trembling are emitting smoke. Drums and cymbals are throwing off showers of coal-dust. And from the tops of tall trees all around, crows, wheeling in circles from the left, are uttering fierce cries.
+
+All of them again are uttering frightful cries of pakka, pakka and are perching upon the tops of standards for the destruction of the kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1093,6 +1224,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vicious elephants, trembling all over, are running hither and thither, urinating and ejecting excreta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1144,6 +1280,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The horses are all melancholy, while the elephants are resorting to the water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्यायन्तः प्रकिरन्तश्च व्याला वेपथुसंयुताः।  
@@ -1168,6 +1309,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing all this, let that be done which is suitable, so that, O Bharata, the world may not be depopulated.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1194,6 +1340,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Hearing these words of his father, Dhritarashtra said,--'I think all this hath been ordained of old. A great slaughter of human beings will take place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितुर्वचो निशम्यैतद् धृतराष्ट्रोऽब्रवीदिदम् ।  
@@ -1214,6 +1365,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the kings die in battle observing the duties of the Kshatriya order, they will then, attaining to the regions reserved for heroes, obtain only happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानः क्षत्रधर्मेण यदि वध्यन्ति संयुगे।  
@@ -1233,6 +1389,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These tigers among men, casting away their lives in great battle, will win fame in this and great bliss for ever in the next world.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1258,6 +1419,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"O best of kings, thus addressed by his son Dhritarashtra, that prince of poets, the Muni (Vyasa) concentrated his mind in supreme Yoga. Having contemplated for only a short space of time, Vyasa once more said,--'Without doubt, O king of kings, it is Time that destroyeth the universe. It is Time also that createth the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1292,6 +1458,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is nothing here that is eternal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मुहूर्तं तथा ध्यात्वा पुनरेवाब्रवीद् वचः।  
@@ -1324,6 +1495,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Show the path of righteousness to the Kurus, to thy kinsmen, relatives, and friends. Thou art competent to restrain them. The slaughter of kinsmen hath been said to be sinful. Do not do that which is disagreeable to me. O king, Death himself hath been born in the shape of thy son. Slaughter is never applauded in the Vedas. It can never be beneficial. The usages of one's race are as one's own body. Those usages slay him that destroyeth them. For the destruction of this race and of those kings of the earth it is Time that maketh thee deviate into the wrong path like one in distress, although thou art competent (to walk along the path of righteousness).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1384,6 +1560,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, in the shape of thy kingdom hath calamity come to thee. Thy virtue is sustaining a very great diminution. Show what righteousness is unto thy sons. O thou that art invincible, of what value is that kingdom to thee which bringeth sin to thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्यात्‌ स एनं यो हन्यात्‌ कुलधर्मं स्विकां तनुम्।  
@@ -1409,6 +1590,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Take care of thy good name, thy virtue, and thy fame. Thou wilt then win heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलस्यास्य विनाशाय तथैव च महीक्षिताम्।  
@@ -1428,6 +1614,15 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the Pandavas have their kingdom, and let the Kauravas have peace." [^g6_6_3_3_n1]
+
+[^g6_6_3_3_n1]: Parena is explained by Nilakantha as atisayena.
+
+"While that best of Brahmanas was saying these words in a sorrowful tone, Dhritarashtra, the son of Ambika, accomplished in speech, once more addressed him, saying.---'My knowledge of life and death is similar to thine. The truth is known to me as regards these. Man, however, in what concerns his own interests, is deprived of judgment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1473,6 +1668,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sire, know me to be one who is an ordinary person. Of immeasurable power thou art. I pray thee to extend thine towards us. Of soul under complete control, thou art our refuge and instructor. My sons are not obedient to me, O great Rishi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1541,6 +1741,11 @@ _धृतराष्ट्र बोले—_ तात! जैसा आप 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My understanding too is not inclined to commit sin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसादये त्वामतुलप्रभावं  
@@ -1567,6 +1772,13 @@ _धृतराष्ट्र बोले—_ तात! जैसा आप 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art the cause of the fame, the achievements, and the inclination for virtue, of the Bharatas. Thou art the reverend grandsire of both the Kurus and the Pandavas.' [^g6_6_3_4_n1]
+
+[^g6_6_3_4_n1]: Some of the Bengal texts read anugraham (making the initial a silent after maharshe, in the vocative case). There can be no doubt however, that this is incorrect. The true reading is nadharmam which I have adopted. The Bombay text reads na cha dharmam. The introduction of the article cha needlessly makes the line incorrect as to metre.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1597,6 +1809,11 @@ _धृतराष्ट्र बोले—_ तात! जैसा आप 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vyasa said,--'O royal son of Vichitravirya, tell me freely what is in thy mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1650,6 +1867,11 @@ _धृतराष्ट्र बोले—_ भगवन्! युद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will remove thy doubts."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसन्नभाः पावक ऊर्ध्वरश्मिः  
@@ -1686,6 +1908,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said,--'O holy one, I desire to hear from thee of all those indications that happen unto those that become victorious in battle."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गम्भीरघोषाश्च महास्वनाश्च  
@@ -1716,6 +1943,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said,--'The (sacred) fire assumes a cheerful radiance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टा वाचः प्रसृता वायसानां  
@@ -1745,6 +1977,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Its light ascends upwards. Its flame bends towards the right.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कल्याणवाचः शकुना राजहंसाः  
@@ -1769,6 +2006,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It blazes up without being smoky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलङ्कारैः कवचैः केतुभिश्च  
@@ -1790,6 +2032,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The libations poured on it yield a fragrant scent. It is said that these are the indications of future success. The conches and cymbals yield sounds that are deep and loud. The Sun as well as the Moon gives pure rays. It is said that these are the indications of future success. Crows, whether stationary or on their wings, utter cries that are agreeable. They again that are behind, urge the warriors to advance; while they that are ahead, forbid all advance. Where vultures, swans, parrots, cranes, and wood-peckers utter delightful cries, and wheel towards the right, the Brahmanas say that their victory in battle is certain. They whose divisions, in consequence of ornaments, coats of mail, and standards, or the melodious neigh of their steeds, become resplendent and incapable of being gazed at, always conquer their foes. They who utter cheerful shouts, those warriors, O Bharata, whose energies are not damped and whose garlands do not fade, always cross the ocean of battle. They who utter cheerful shouts having penetrated into the divisions of the foe, who utter even kind words, to the enemy, and who, before striking, forewarn the foe, win victory. The objects of hearing, vision, taste, touch, and smell, without undergoing any change for the worse, become auspicious. This also is another indication of a victorious army, viz., there is joy among the combatants at all time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1816,6 +2063,17 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This also is another indication of success, viz. the winds that blow, the clouds, and the birds, all become favourable; while the clouds (so favourable) [^g6_6_3_7_n1] [^g6_6_3_7_n2]
+
+[^g6_6_3_7_n1]: The second line of the 67th sloka is very obscure. I have followed Nilakantha in translating it thus. The sense seems to be, that when crows hover behind an army, that is an auspicious sign; while it is an inauspicious sign if they are seen ahead. I am not sure that Nilakantha is right in taking the pronoun ye as referring to even crows.
+
+[^g6_6_3_7_n2]: Such as "don't fight, for you will be dead men soon." &c.
+
+and the rain-bows drop beneficial showers. These, O king, are the indications of armies to be crowned with victory, while O monarch, all these become otherwise in the case of those that are about to be destroyed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1847,6 +2105,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whether the army be small or large, cheerfulness, as an attribute of the combatants, is said to be a certain indication of victory.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1937,6 +2200,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One soldier, struck with panic, can cause even a large army to take fright and fly. And when an army, struck with panic, takes to flight, it causes even heroic warriors to take fright.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्निवर्त्या तदा चैव प्रभग्ना महती चमूः।  
@@ -1976,6 +2244,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If a large army is once broken and put to rout, it cannot like a herd of deer disordered in fright or a mighty current of water be easily checked.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2046,6 +2319,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If a large army is once routed, it is incapable of being rallied; on the other hand, beholding it broken, even those well-skilled in battle, O Bharata, become heartless. Beholding soldiers struck with fear and flying, the panic spreads in other directions, and soon, O king, the whole army is broken and flies in all directions. And when an army is routed, even brave leaders, O king, at the head of large divisions consisting of the four kinds of forces, are incapable of rallying them. An intelligent man, always exerting himself with activity, should strive (to win success) by the aid of means. It is said that that success which is won by negotiation and other means is the very best. That which is achieved by producing disunion (among the foe) is indifferent. While that success, O king, which is won by battle, is the worst. In battle are many evils, the initial one, as it is said, being slaughter. Even fifty brave men who know one another, who are underpressed, who are free from family ties, and who are firmly resolved, can crush a large army. Even five, six, seven men, who are unretreating, win victory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महादोषः संनिपातस्तस्याद्यः क्षय उच्यते।  
@@ -2081,6 +2359,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vinata's son Garuda, O Bharata, beholding even a large concourse of birds, asketh not the aid of many followers (to vanquish them).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वैनतेयो गरुडः प्रशंसति महाजनम्।  
@@ -2106,6 +2389,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The strength in number, therefore of an army is not always the cause of victory. Victory is uncertain. It depends on chance. Even they that become victorious have to sustain loss.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

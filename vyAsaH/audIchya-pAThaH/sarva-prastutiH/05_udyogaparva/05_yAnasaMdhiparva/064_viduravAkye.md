@@ -29,6 +29,11 @@ title_full = "064 विदुरका कौटुम्बिक कलहस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vidura said, 'We have heard, O sire, from old men, that once on a time a fowler spread his net on the ground for catching feathery denizens of the air.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकुनीनामिहार्थाय पाशं भूमावयोजयत् ।  
@@ -53,6 +58,11 @@ _विदुरजी कहते हैं—_ तात! हमने पू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in that net were ensnared at the same time two birds that lived together. And taking the net up, the two winged creatures soared together into the air.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +115,11 @@ _विदुरजी कहते हैं—_ तात! हमने पू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing them soar into the sky, the fowler, without giving way to despair, began to follow them in the direction they flew, Just then, an ascetic living in a hermitage (close by), who had finished his morning prayers, saw the fowler running in that manner hoping still to secure the feathery creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तमनुधावन्तं मृगयुं शकुनार्थिनम्।  
@@ -124,6 +139,11 @@ _विदुरजी कहते हैं—_ तात! हमने पू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing that tenant of the earth quickly pursuing those tenants of the air, the ascetic, O Kaurava, addressed him in this Sloka,--O fowler, it appears very strange and wonderful to me that thou, that art a treader of the earth, pursuest yet a couple of creatures that are tenants of the air.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +255,13 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fowler said, 'These two, united together, are taking away my snare. There, however, where they will quarrel they will come under my control.'
+
+"Vidura continued, 'The two birds, doomed to death, soon after quarrelled. And when the foolish pair quarrelled, they both fell on the earth. And when, ensnared in the meshes of death, they began to contend angrily against each other, the fowler approached unperceived and sized them both. Even thus those kinsmen who fall out with one another for the sake of wealth fall into the hands of the enemy like the birds I have cited, in consequence of their quarrel. Eating together, talking together,--these are the duties of kinsmen, and not contention under any circumstances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ये ज्ञातयोऽर्थेषु मिथो गच्छन्ति विग्रहम्।  
@@ -280,6 +307,11 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those kinsmen, that with loving hearts wait on the old, become unconquerable like a forest guarded by lions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये स्म काले सुमनसः सर्वे वृद्धानुपासते।  
@@ -299,6 +331,11 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While those, O bull of the Bharata race, that having won enormous riches nevertheless, behave like mean-minded men, always contribute to the prosperity of their foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +357,11 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kinsmen, O Dhritarashtra, O bull of the Bharata race, are like charred brands, which blaze up when united but only smoke when disunited. I will now tell thee something else that I saw on a mountain-breast.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धूमायन्ते व्यपेतानि ज्वलन्ति सहितानि च।  
@@ -340,6 +382,11 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having listened to that also, do, O Kaurava, what is for thy best.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमन्यत् प्रवक्ष्यामि यथा दृष्टं गिरौ मया।  
@@ -359,6 +406,11 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once on a time we repaired to the northern mountain, accompanied by some hunters and a number of Brahmanas, fond of discoursing on charms and medicinal plants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +436,11 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That northern mountain, Gandhamadana, looked like a grove. As its breast was overgrown on all sides with trees and diverse kinds of luminous medicinal herbs, it was inhabited by Siddhas and Gandharvas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +494,11 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there we all saw a quantity of honey, of a bright yellow colour and of the measure of a jar, placed on an inaccessible precipice of the mountain. That honey, which was Kuvera's favourite drink, was guarded by snakes of virulent poison. And it was such that a mortal, drinking of it would win immortality, a sightless man obtain sight, and an old man would become a youth. It was that those Brahmanas conversant with sorcery spoke about that honey. And the hunters' seeing that honey, desired, O king, to obtain it. And they all perished in that inaccessible mountain-cave abounding with snakes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीविषै रक्ष्यमाणं कुबेरदयितं भृशम्।  
@@ -487,6 +549,11 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the same way, this thy son desireth to enjoy the whole earth without a rival. He beholdeth the honey, but seeth not, from folly, the terrible fall.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तव पुत्रोऽयं पृथिवीमेक इच्छति।  
@@ -506,6 +573,11 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is true, Duryodhana desireth an encounter in battle with Savyasachin, but I do not see that energy or prowess in him which may carry him safe through it. On a single car Arjuna conquered the whole earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +607,11 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At the head of their hosts Bhishma and Drona and others were frightened by Arjuna and utterly routed at the city of Virata. Remember what took place on that occasion. He forgiveth still, looking up to thy face and waiting to know what thou wouldst do.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकेन रथमास्थाय पृथिवी येन निर्जिता।  
@@ -562,6 +639,11 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drupada, and the king of Matsyas, and Dhananjaya, when angry, will, like flames of fire urged by the wind, leave no remnant (of thy army).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदो मत्स्यराजश्च संक्रुद्धश्च धनंजयः।  
@@ -587,6 +669,11 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Dhritarashtra, take king Yudhishthira on thy lap since both parties can, under no circumstances, have victory when thy will be engaged in battle.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

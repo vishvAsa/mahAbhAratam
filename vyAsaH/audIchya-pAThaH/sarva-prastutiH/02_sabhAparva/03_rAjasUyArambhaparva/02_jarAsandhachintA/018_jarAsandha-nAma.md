@@ -33,6 +33,11 @@ title_full = "018 जरा राक्षसीका अपना परि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The helpless and disappointed and sad queens also, with breasts full of milk, also came out suddenly to recover their child.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरा नामास्मि भद्रं ते राक्षसी कामरूपिणी।  
@@ -57,6 +62,11 @@ _राक्षसीने कहा—_ राजेन्द्र! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The female cannibal beholding the queens in that condition and the king too so desirous of an offspring, and the child was possessed of such strength thought within herself--I live within dominions of the king who is so desirous of an offspring. It behoveth not me, therefore, to kill the infant child of such an illustrious and virtuous monarch. The Rakshasa woman then, holding the child in her arms like the clouds enveloping the sun, and assuming a human form, told the king these words,--O Vrihadratha, this is thy child.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +195,11 @@ _राक्षसीने कहा—_ राजेन्द्र! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Given to thee by me, O, take it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेरुं वा खादितुं शक्ता किं पुनस्तव बालकम्।  
@@ -209,6 +224,13 @@ _राक्षसीने कहा—_ राजेन्द्र! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It hath been born of both thy wives by virtue of the command of the great Brahmana. Cast away by the midwives, it hath been protected by me!
+
+"Krishna continued,--O thou foremost of the Bharata race, the handsome daughters of the king of Kasi, having obtained the child, soon drenched it with their lacteal streams. The king ascertaining everything, was filled with joy, and addressing that female cannibal disguised as a human being possessing the complexion of gold, asked,--O thou of the complexion of the filament of the lotus, who art thou that givest me this child?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +278,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! ऐस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O auspicious one, thou seemest to me as a goddess roaming at thy pleasure!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

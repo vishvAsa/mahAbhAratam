@@ -33,6 +33,13 @@ title_full = "016 कद्रू और विनताको कश्यप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Saunaka said, 'O Sauti, relate once more in detail this history of the learned and virtuous Astika. Our curiosity for hearing it is great.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौते त्वं कथयस्वेमां विस्तरेण कथां पुनः।  
@@ -58,6 +65,11 @@ _शौनकजी बोले—_ सूतनन्दन! आप ज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O amiable one, thou speakest sweetly, with proper accent and emphasis; and we are well-pleased with thy speech. Thou speakest even as thy father. Thy sire was ever ready to please us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुरं कथ्यते सौम्य श्लक्ष्णाक्षरपदं त्वया।  
@@ -77,6 +89,11 @@ _शौनकजी बोले—_ सूतनन्दन! आप ज्ञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell us now the story as thy father had related it.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +124,11 @@ _शौनकजी बोले—_ सूतनन्दन! आप ज्ञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'O thou that art blest with longevity, I shall narrate the history of Astika as I heard it from my father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +161,13 @@ _उग्रश्रवाजीने कहा—_ आयुष्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Brahmana, in the golden age, Prajapati had two daughters. O sinless one, the sisters were endowed with wonderful beauty. Named Kadru and Vinata, they became the wives of Kasyapa. Kasyapa derived great pleasure from his two wedded wives and being gratified he, resembling Prajapati himself, offered to give each of them a boon. Hearing that their lord was willing to confer on them their choice blessings, those excellent ladies felt transports of joy. Kadru wished to have for sons a thousand snakes all of equal splendour. And Vinata wished to bring forth two sons surpassing the thousand offsprings of Kadru in strength, energy, size of body, and prowess. Unto Kadru her lord gave that boon about a multitude of offspring. And unto Vinata also, Kasyapa said, 'Be it so!' Then Vinata, having; obtained her prayer, rejoiced greatly. Obtaining two sons of superior prowess, she regarded her boon fulfilled. Kadru also obtained her thousand sons of equal splendour. 'Bear the embryos carefully,' said Kasyapa, and then he went into the forest, leaving his two wives pleased with his blessings.'
+
+"Sauti continued, 'O best of regenerate ones, after a long time, Kadru brought forth a thousand eggs, and Vinata two. Their maid-servants deposited the eggs separately in warm vessels.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा देवयुगे ब्रह्मन् प्रजापतिसुते शुभे।  
@@ -161,6 +190,18 @@ _उग्रश्रवाजीने कहा—_ आयुष्मन्!
 देवयुगे सत्ययुगे रूपेण प्रकाशेन अद्भुते इति सम्बन्धः 'रूपं स्वभावे सौन्दर्ये आलोके'पशुवृन्दयोः' इति मेदिनी । अद्भुत इत्यादेः पूर्वरूपमार्षम् ॥५॥
 
 वरातिसर्गं वरदानम् ॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रजापतिसुते शुभे इत्यत्र प्रजापतिर्दक्षः; नवप्रजापतिषु तस्यापि गणनात् ।
+
+वरातिसर्गम् इत्यत्र वरातिसर्गं वराय अतिसर्गः आदेशः आज्ञेत्यर्थः ।
+
+अनन्तकल्पमद्वन्द्वम् इत्यत्र ऽ꣢अनन्तं सुरवर्त्म खम्ऽ इत्यनुशासनात् अनन्तकल्पं अन्तरिक्षपरिमितम् ।
+
+मथ्यतां कलशोदधिः इत्यत्र कलशोदधिः अमृतकलशोत्पादकः क्षीरसमुद्रः ।  
+॥ इति तृतीयोऽध्यायः ॥
 </details>
 </details>
 
@@ -243,6 +284,11 @@ _उग्रश्रवाजीने कहा—_ आयुष्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Five hundred years passed away, and the thousand eggs produced by Kadru burst and out came the progeny.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कद्रूश्च लब्ध्वा पुत्राणां सहस्रं तुल्यवर्चसाम्।  
@@ -309,6 +355,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the twins of Vinata did not appear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोरण्डानि निदधुः प्रहृष्टाः परिचारिकाः ॥ १४ ॥  
@@ -334,6 +385,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 सोपस्वेदेषु उष्मवत्सु । तत्र ह्यण्डान्तर्जलमूष्मणा शीघ्रं घनीभवतीति । पञ्चशते पञ्चशत्याः पूरणे काले संवत्सरे पूर्णे सतीतिशेषः ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सोपस्वेदेषु कुण्डेषु इत्यत्र अन्तस्थितघृततैलादिद्रव्येण बहिस्स्रवद्भिन्दव उपस्वेदाः तैः सहितेषु सोपस्वेदेषु कुण्डेषु घटेषु ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -344,6 +400,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vinata was jealous, and therefore she broke one of the eggs and found in it an embryo with the upper part developed but the lower one undeveloped. At this, the child in the egg became angry and cursed his mother, saying. 'Since thou hast prematurely broken this egg, thou shall serve as a slave.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +472,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Shouldst thou wait five hundred years and not destroy, or render the other egg half-developed, by breaking it through impatience, then the illustrious child within it will deliver thee from slavery! And if thou wouldst have the child strong, thou must take tender care of the egg for all this time!' Thus cursing his mother, the child rose to the sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष च त्वां सुतो मातर्दासीत्वान्मोचयिष्यति।  
@@ -459,6 +525,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 अनङ्गं मामिव वाव्यङ्गमदृढावयवम् । प्रतीपालयितव्यः प्रतीक्षणीयः॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पञ्चवर्षशतान्यद्य इत्यत्र अद्य अद्यारभ्य पञ्चवर्षशतानि पुनः पञ्चवर्षशतानि वर्धते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -469,6 +540,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Brahmana, even he is the charioteer of Surya, always seen in the hour of morning!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +577,13 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then at the expiration of the five hundred years, bursting open the other egg, out came Garuda, the serpent-eater. O tiger of Bhrigu's race, immediately on seeing the light, that son of Vinata left his mother. And the lord of birds, feeling hungry, took wing in quest of the food assigned to him by the Great Ordainer of all.".
+
+So ends the sixteenth section in the Astika Parva of the Adi Parva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गरुडोऽपि यथाकालं जज्ञे पन्नगभोजनः।  
@@ -527,6 +610,13 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 भर्तृशुश्रूषयैव नारीणां मनोरथसिद्धिः ईर्ष्यया च सिद्धमपि सुखं हीयत इत्यध्यायतात्पर्यम् । विधात्रा विहितमिति योजना ॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आदास्यन्नात्मनो भोज्यम् इत्यत्र विधात्रा ब्रह्मणा अस्य गरुडाख्यपक्षिविशेषस्य यद्विहितं भोज्यं तदन्नम् आदास्यन्निति सम्बन्धः ।  
+॥ इति द्वितीयोऽध्यायः ॥  
+॥ अथ तृतीयोऽध्यायः ॥
 </details>
 </details>
 

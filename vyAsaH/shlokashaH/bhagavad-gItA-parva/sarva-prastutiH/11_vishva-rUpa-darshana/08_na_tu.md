@@ -41,6 +41,11 @@ title = "08 न तु"
 11.8 I shall reveal to you the whole universe in one part of my body. But, with your physical eye, which can see only limited and conditioned things, you cannot behold Me, such as I am, different in kind from everything else and illimitable. So I bestow on you, a divine, namely, supernatural, eye by which you may perceive Me. Behold My Lordly Yoga'
 (sovereign endowment)! Behold My unie Yoga (special power)! The meaning is, 'Behold My Yoga such as infinite knowledge and such other attributes and endless manifestations of lordly power!'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+By thy this eye alone, thou wilt not indeed be able to see Me: I grant thee the Divine eyefootnote{In re Divine Eye, read: Mund: Up°: II-i-2; Bh: Gi: xviii-34; Chh: Up°: VIII-12-5. It is also called the spiritual, celestial or luminous eye. Read also Bhāg: XI-14.}: See My Sovereign Yoga.
+</details>
 </details>
 
 </div>
@@ -111,6 +116,7 @@ accomplishing the impossible.-M.S.\].
 योगमघटनघटनासामर्थ्यातिशयमैश्वरमीश्वरस्य ममासाधारणम्।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 नेति। प्राकृतेन ५मांसमयेनेत्यर्थः। स्वस्य तव चक्षुः स्वचक्षुः, तेन। दिव्यम् अप्राकृतम् , मन्मायया कल्पितम् , तेजोमयमित्यर्थः॥८॥
@@ -118,6 +124,22 @@ accomplishing the impossible.-M.S.\].
 [^१_५२६]: मांसमयेनेति अज्ञलोकदृष्ट्येति बोध्यम् , इन्द्रियस्य तथात्वाभावात्। 
 
 [[५२६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thou art not indeed able to see Me with this thy eye alone; I give thee a divine eye; behold My lordly Yoga.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच नत्विति । यथा पूर्वमिन्द्रादीन् दृष्टवानसि तथा मां त्वप्राकृतं दिव्यं तेजःपुञ्जं विश्वरूपधरमप्रमेयमनेन प्राकृतेन चर्ममयेन चक्षुषा त्वं द्रष्टुं न शक्यसे । न शक्नोषीत्यर्थः । तर्हि मम का वा गतिरित्याकाङ्क्षायामाह—दिव्यमिति । ते तुभ्यं मद्दर्शनयोग्यं दिव्यं तेजोमयं चक्षुर्ददामि । येन मां द्रष्टुं शक्ष्यसे तेन चक्षुषा मे ममैश्वरमीश्वरत्वकारणं योगं योगमायाविजृम्भितं स्वरूपं पश्येत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न त्विति । अनेन प्राकृतेनैव चक्षुषा विश्वरूपधरं मां द्रष्टुं न तु शक्यसे । तर्हि कथं त्वां द्रष्टुं शक्ष्यामीति तत्राह—पश्येति । येन दिव्यचक्षुषा मां द्रष्टुं प्रभवसि, तादृशं मद्दर्शनक्षमं दिव्यं ज्ञानात्मकं चक्षुः ते तुभ्यमहं ददामि । तेन दिव्येन चक्षुषा मे ममैश्वरं योगं युक्तिमघटितघटनाचातुर्यं पश्य ।  
+इमं वृत्तान्तं धृतराष्ट्राय संजय उवाच—एवमिति षड्भिः ।
 </details>
 </details>
 
@@ -135,6 +157,11 @@ accomplishing the impossible.-M.S.\].
 
 ॥11.8॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But thou art not able to see Me with this very eye of thine; (therefore) I give unto thee the divine eye. Behold My Lordly Yoga.
+</details>
 </details>
 
 </div>
@@ -150,6 +177,21 @@ accomplishing the impossible.-M.S.\].
 <details><summary>शङ्करनारायणः</summary>
 
 11.8 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+न तु मां शक्यसे द्रष्टुमनेनैव स्वचक्षुषा ।  
+दिव्यं ददानि ते चक्षुः पश्य मे योगमैश्वरम् ॥ ८ ॥
+
+अनेनैव मर्त्यभावात् परिमितदर्शिनैव चक्षुषा  
+गोलकाधिष्ठानया दृक्शक्त्या पुनः मां  
+प्रदर्शयिष्यमाणाश्चर्यरूपं द्रष्टुं आलोकयितुं न शक्यसे न  
+क्षमो भविष्यसि । ततो दिव्यं सर्वदर्शित्वशक्तियोगात्  
+परमात्मरूपपरमाकाशभवं प्रकृष्टज्ञानात्मकं चक्षुः  
+नेत्रं ते ददानि पारमैश्वर्या स्वशक्त्या निष्प्रयत्नस्यैव  
+आविर्भावयेयम् । तेन मम ऐश्वरं ईश्वरस्य संबन्धि  
+प्रदर्शयिष्यमाणं रूपं पश्य साक्षात् निरूपयेति ॥ ८ ॥
 </details>
 </details>
 
@@ -228,6 +270,16 @@ with this; एव even; स्वचक्षुषा with own eyes; दिव�
 give; ते (to) thee; चक्षुः the eye; पश्य behold; मे My; योगम् Yoga;
 ऐश्वरम् lordly.Commentary No fleshly eyes can behold Me in My Cosmic Form. One can see It through the divine eye or the eye of intuition. It should not be confused with seeing through the eye or the mind. It is an inner experience.Lord Krishna says to Arjuna I give thee the divine eye;
 by which you will be able to behold My sovereign form. By it see My marvellous power of Yoga.Anena With this the fleshly eye or the physical eye; the earthly eye. (Cf.VII.25IX.5X.7)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But you will not be able to see Me just with these eyes of yours ; I am giving unto you the celestial eye, behold My divine miracle.
+</details>
+
+<details><summary>Telang</summary>
+
+But you will not be able to see me with merely, this eye of yours. I give you an eye divine. (Now) see my divine power.
 </details>
 </details>
 

@@ -42,6 +42,11 @@ title = "44 भोगैश्वर्यप्रसक्तानान्"
 
 2.42 - 2.44 The ignorant, whose knowledge is little, and who have as their sole aim the attainment of enjoyment and power, speak the flowery language i.e., having its flowers (show) only as fruits, which look apparently beautiful at first sight. They rejoice in the letter of the Vedas i.e., they are attached to heaven and such other results (promised in the Karma-kanda of the Vedas). They say that there is nothing else, owing to their intense attachment to these results. They say that there is no fruit superior to heaven etc. They are full of worldly desires and their minds are highly attached to secular desires. They hanker for heaven, i.e. think of the enjoyment of the felicities of heaven, after which one can again have rirth which offers again the opportunity to perform varied rites devoid of true knowledge and leads towards the attainment of enjoyments and power once again. With regard to those who cling to pleasure and power and whose understanding is contaminated by that flowery speech relating to pleasure and lordly powers, the aforesaid mental disposition characterised by resolution, will not arise in their Samadhi. Samadhi here means the mind. The knowledge of the self will not arise in such minds. In the minds of these persons, there cannot arise the mental disposition that looks on all Vedic rituals as means for liberation based on the determined conviction about the real form of the self. Hence, in an aspirant for liberation, there should be no attachment to rituals out of the conviction that they are meant for the acisition of objects of desire only. It may be estioned why the Vedas, which have more of love for Jivas than thousands of parents, and which are endeavouring to save the Jivas, should prescribe in this way rites whose fruits are infinitesimal and which produce only new births. It can also be asked if it is proper to abandon what is given in the Vedas. Sri Krsna replies to these estions.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘To those, covetous of pelf and power, with hearts enslaved by them, no settled conviction can arise in their minds.’
+</details>
 </details>
 
 </div>
@@ -185,11 +190,24 @@ by that speech which is full of various special rites.
 फलवैलक्षण्यम्। विस्तरेण चैतदग्रे प्रतिपादयिष्यते।
 </details>
 
+
 <details><summary>रामरायः - ४४</summary>
 
 भोगेति। तयाऽपहृतचेतसां भोगैश्वर्यप्रसक्तानां समाधौ व्यवसायात्मिका बुद्धिर्न विधीयते। तदात्मभूतानामिति। भोगैश्वर्या- भिनिविष्टान्तःकरणतादात्म्याध्यासवतां बहिर्मुखानामित्यर्थः। समाधीयते निक्षिप्यते, ईश्वरेणेति शेषः। पुरुषस्य नास्ति स्वतो भोगः अभोक्तृत्वात् , किन्तु अन्तःकरणस्य विज्ञानबुद्ध्यपरपर्यायस्य भोक्तुस्तादात्म्याध्यासेनैव। यथाऽऽह माघः—‘समीक्ष्योक्ते बुद्धेर्भोग इवात्मनि’ इति। सांख्योक्ते आत्मनि बुद्धेर्भोग इवेत्यर्थः। तस्मात् पुरुषोपभोगाय कामादिकं सर्वमन्तःकरणे सृष्टमीश्वरेणेति कृत्वा समाधिरन्तःकरणं भवति। न च बुद्धेर्बुद्धौ कथं विधानमिति वाच्यम् , ज्ञानस्यान्तःकरणे विधानमित्यदोषात्। ‘न विधीयते’ इति कर्मकर्तरि लकार इत्याह— न भवतीति। न जायत इति यावत्। वस्तुतस्तु न विधीयते ईश्वरेणात्मनेति शेषः। तस्यैव सर्वबुद्धिप्रेरकत्वात् , ‘मत्तः स्मृतिर्ज्ञानमपोहनं च’ इति वक्ष्यमाणत्वादिति॥४४॥
 
 [[१०७]]
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+भोगेति । अर्थवादबहुलया तया कर्मकाण्डलक्षणया वाचाऽपहृतचेतसां अपहृतं तिरोभावितं चेतः कार्याकार्यविवेकविज्ञानं येषां ते अपहृतचेतसः विषयाशाभ्रामितबुद्धयस्तेषां अतएव भोगैश्वर्यप्रसक्तानां भुज्यन्त इति भोगा भोग्यपदार्था ऐश्वर्यं तेषामीश्वरत्वं तयोरेव प्रसक्तानां तेषां । समाधौ समाधीयते पुरुषो विषयेष्वनेनेति समाधिः, वासनात्मना जगत्सर्वं समाधीयते पुरुषेणास्मिन्निति वा समाधिरन्तःकरणं तस्मिन्व्यवसायात्मिका बुद्धिर्योगबुद्धिर्न विधीयते न प्रवेश्यते कामैरन्तरांलाभावान्न प्रविशति यतस्ततः ‘कारणाभावे कार्याभावः’ इति न्यायेन योगबुद्ध्यभावे तत्कार्यभूतो मोक्ष एतेषां कदापि न संभवतीत्यर्थः ।  
+एवं श्रुतिवाक्यानामुपक्रमोपसंहारादिष्वेवावान्तरतात्पर्यं महत्तात्पर्यं चाविजानतामर्थवादैर्मोहितानां कामिनां योगबुद्ध्यभावादीश्वरप्रसादाभावस्तेनैव संसारोपरमाभाव इति प्रतिपाद्य इदानीं केवलमुमुक्षूणां योगबुद्धिमतामीश्वरप्रीतये कर्म कुर्वतां प्ररोचनवाक्यैर्न मोहितव्यमिष्टानिष्टप्राप्तौ समबुद्ध्या श्रद्धाभक्तिभ्यामीश्वराराधनात्मकं कर्म वैदिकं कर्तव्यमिति सूचयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+भोगेति । तया क्रियाविशेषबहुलया वाचा अपहृतं कबलितं चेतो येषां तेषां वेदवादावृतप्रज्ञत्वात् । इहामुत्र च भोक्तव्यभोगैश्वर्यहेत्वविकलसाधनानुष्ठानेनापि भोक्तव्यो भोग ऐश्वर्यं चेति भोगैश्वर्ययोरेव प्रसक्तानां तत्प्रणयवतामव्यवसायित्वेन पुरुषाधमानां निष्कामकर्मयोगोपेयभूते सांख्ये तदुपायभूते निष्कामकर्मयोगे वा प्रत्यगभिन्नब्रह्मगोचरत्वेन व्यवसायात्मिका बुद्धिः समाधीयते अस्मिन्सर्वमिति समाधिः अन्तःकरणम्, तस्मिन् समाधौ न विधीयते नोपलभ्यत इत्यर्थः ।  
+स्वर्गादेः परमपुरुषार्थत्वाभावे स्वर्गसाधनीभूतानि कर्माणि किमिति वेदैः विधीयन्त इति तत्राह —
 </details>
 </details>
 
@@ -238,6 +256,56 @@ by that speech which is full of various special rites.
 <details><summary>शङ्करनारायणः</summary>
 
 2.42-44 Yam imam etc., upto na vidhiyate. Those, who crave for objects of desire, speak, on their own accord, of this flowery Vedic speech which is pervaded by the fruits i.e., the heaven in the future; and who, hence, desire the action itself as the fruit of their birth - these are men without insight. further, having their mind carried away by the same Vedic sentence imagined by themselves, these persons, eventhough they are endowed with the determinate knowledge, are not fit for concentration, because they do not decide this (concentration) as a fruit \[of their action\]. This is the purport of the traid of these verses.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+भोगैश्वर्यप्रसक्तानां तयापहृतचेतसाम् ।  
+व्यवसायात्मिका बुद्धिः समाधौ न विधीयते ॥ ४५ ॥
+
+सैषा व्यवसायात्मिका निश्चयस्वभावा  
+बुद्धिर्भोगैश्वर्यप्रसक्तानां पुंसां समाधौ  
+आत्मलक्षणपरमार्थसतत्त्वविषये प्रणिधाने न विधीयते न  
+अनुशिष्यते तस्यास्तदर्थप्रतिपत्तियोग्यताभावात् । ये हि  
+भोगानामिष्टानां विषयाणामैश्वर्ये स्वाम्ये प्रकर्षेण  
+वस्त्वन्तरपरिहाररूपेण अतिशयेन आसक्तास्तत्परा एव, तेषां  
+भोगात्मकानित्यवस्तुविषया व्यवसायात्मिका बुद्धिः समाधिविषयं  
+व्यवसायं न अवलम्बते एव । कीदृशानां तेषां  
+भोगैश्वर्यप्रसक्तानां समाधौ बुद्धिर्न विधीयते । तया वाचा  
+अपहृतचेतसां स्वीकृतमानसाम् । कया वाचा । यामिमां पुष्पितां  
+परमार्थबोधलक्षणफलरहितत्वात्  
+भोगरूपपुष्पमात्रसंयुक्तां प्रसिद्धां वाचं वेदवादपरा  
+अविपश्चितो वदन्ति व्याचक्षते । वेदशब्दोऽत्र  
+ज्ञानशून्यक्रियामात्रविधायकवेदैकदेशवचनोऽवगन्तव्यः ।  
+तस्य तथाविधस्य वेदस्य वादोऽभिधानं परं प्रकृष्टं तदेव  
+तत्त्वं येषां ते तथोक्ताः । अत एव नान्यदस्तीतिवादिनः  
+स्वर्गादिफलप्राप्तिहेतुभूतानां क्रियाविशेषाणां विधायकात्  
+वेदादृतेऽन्यत् शास्त्रं नास्त्येवेति वदनशीलाः । अत एव अविपश्चितः  
+यज्ञादिक्रियाफलभूतानित्याशुचिसातिशयभोगमात्ररूपमर्थं  
+पुरुषार्थफलत्वेन प्रतिपन्नाः सन्तो न विद्वांसः । ये हि  
+अविनाशिविशुद्धनिरतिशयमात्मतत्त्वलक्षणमेतद्विपरीतमर्थं  
+फलत्वेन प्रतिपद्यन्ते, ते विपश्चित्त्वं भजन्ते । अत एव  
+अविपश्चित्त्वप्रतिपादकानि तेषां विशेषणानि आह । अथाच  
+कामात्मानः कामाः प्रियाः शब्दादयः
+
+प्. ४२) सर्वस्वभूतत्वादात्मा येषाम्, अत एव कामात्मकत्वात्  
+स्वर्गपराः उत्तमभोगाधिकरणं स्वर्गः प्राप्यतया परः प्रकृष्टो  
+येषां ते तथाविधाः, तथा जन्मकर्मफलेप्सवः भोगप्रक्षये  
+अवश्यंभावि जन्म क्वचिदपि योन्यन्तरे सम्भवति, तस्मिंश्च सति  
+धर्माधर्मात्मकं कर्म, तस्मिंश्च सति सुखादिलक्षणं  
+फलमित्येतानि आप्तुमिच्छवः । अत एव भोगैश्वर्यस्य  
+इष्टविषयाधिपत्यस्य गतीर्विविधमार्गान् (क० ग० पु०  
+मार्गान्फलभूतान्प्रतीति पाठः । ) प्रति साधनभूताः  
+क्रियाविशेषा नानाविधा यज्ञदानतपःप्रभृतयः कर्मभेदा  
+बहुला भूयांसो येषाम् । न केवलं नित्यनैमित्तिकक्रियामात्रसक्ताः,  
+यावत् काम्यानपि क्रियाविशेषान् विस्तारयन्तः इति एवंविधाः  
+प्रवक्तारो यां वाचं वदन्ति, तया आवर्जितचित्तानां  
+भोगासक्तानां बुद्धिः समाधौ न विधीयते इति सम्बन्धः । इदमत्र  
+तात्पर्यम्- ये स्वयमेव प्रबोधशून्यत्वात् भोगमात्रपराः,  
+तेऽन्यैस्तथाविधैरेव तमेव अर्थं प्रशंसद्भिः  
+परिपोष्यमाणतादृक्संकल्पाः परमार्थप्राप्तिव्यवसायात्  
+दूरमपाकृष्यन्ते इति तथाविधानां बुद्धिः कथं समाधौ  
+विधेयतामर्हति ॥ ४५ ॥
 </details>
 </details>
 

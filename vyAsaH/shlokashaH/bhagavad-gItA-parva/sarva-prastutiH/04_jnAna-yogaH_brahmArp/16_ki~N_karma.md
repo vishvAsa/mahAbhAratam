@@ -40,6 +40,11 @@ title = "16 किङ् कर्म"
 
 4.16 What is the form of the action which should be done by an aspirant for liberation; And what is non-action; Knowledge about the true nature of the acting self, is spoken of as non-action. The wise, even the learned scholars, are puzzled, i.e., do not truly know, both these - the proper form of the actions to be performed and the proper form of knowledge included in it. I shall teach you that action which includes knowledge within itself. Knowing, i.e., following it, you will be released from evil, i.e., from the bondage of Samsara. Knowledge about the work to be performed results in its performance. Why is it so difficult to know this Karma; Sri Krsna replies:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'What is action? what is inaction? In this (matter), even the wise get confounded. That action will I explain to thee, knowing which thou mayst, from evil, be freed.’footnote{Vide Bhāgavata XI-3-47.}
+</details>
 </details>
 
 </div>
@@ -129,9 +134,28 @@ answer is:
 यत्कर्माकर्मस्वरूपं ज्ञात्वा मोक्ष्यसे मुक्तो भविष्यस्यशुभात्संसारात्।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 किमिति। त्वद्वचनादेवेति। ईश्वरस्य तवादेशेनेत्यर्थः। न हि पूर्वाचार ईश्वरादेशादधिक इति भावः। पूर्वैः पूर्वतरं कृतमिति विशेषितेन विशेषणेन, कर्मण इति भावः, किं कर्मणः पूर्वैः पूर्वतरं कृतमिति विशेषणेन? न किमपि फलमित्यर्थः। यस्मात् कर्मणि महद्वैषम्यमस्ति तस्मात् पूर्वैः पूर्वतरं कृतमिति विशेषितं कर्म। कथं वैषम्यमित्यतः श्लोकोऽयं प्रवृत्त इत्याह`–` कथं किमिति। यदेव पूर्वैः पूर्वतरं कृतं तत् कर्मेति मेधाविनोऽपि जानीयुः, न तु स्वबुद्ध्या - इदं कर्म इदमकर्मेति ज्ञातुं क्षमन्त इत्यर्थः। सर्वज्ञोऽहं तु तत् पूर्वैः पूर्वतरं कृतं कर्माकर्म च तुभ्यं वक्ष्यामि, तज्ज्ञानफलमाह— यदिति॥१६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+What is action? What is inaction?—As to this, even the wise are deluded. I shall teach thee such action, by knowing which thou shalt be liberated from evil.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किं कर्मेति । श्रुतिस्मृतिभ्यां यद्विहितं तत्कर्म यदविहितं तदकर्मेति केचित्पण्डिता जगुः । वैदिकं श्रौतं स्मार्तं च यत्तत्सर्वं कर्म तत्संन्यासोऽकर्मेत्यपरे । चलनात्मकं कर्म अचलनं तूष्णीमासनमकर्मेत्यन्ये । केचित्तु किं कर्म किमकर्मेति किंवा कर्मशब्दवाच्यमकर्मशब्दवाच्यं वा किमिति कवयः सर्वशास्त्रज्ञा अप्यत्र कर्माकर्मतत्त्वनिर्णये मोहिता मूढभावं गताः । तत्तत्त्वं निर्णेतुमसमर्था जाता इत्यर्थः । यत एवं ततः कर्माकर्मस्वरूपमजानते ते तुभ्यं कर्म चाकर्म च प्रवक्ष्यामि तयोर्लक्षणमुपदेक्ष्यामि । यज्ज्ञात्वा ययोस्तत्त्वं विज्ञाय्राऽशुभात्संसारान्मोक्ष्यसे । कर्माकर्मणोस्तत्त्वं सम्यक् ज्ञात्वा मुक्तो भविष्यसीत्यर्थः ।  
+ननु कर्माकर्मणोरुभयोस्तत्त्वमारुरुक्षोर्ज्ञातव्यं वा किमारूढस्यैवेत्याकाङ्क्षायामारुरुक्षोः कर्माकर्मविकर्मणामेव तत्त्वं सम्यक् ज्ञातव्यं तद्बोधस्यैव तस्य दुरवगाहत्वात्तान्येव बोद्धव्यानि प्रयत्नेनास्यात्रैवाधिकारो नान्यत्रेत्याशयेनाह—  
+ननु ‘तमेव विदित्वातिमृत्युमेति’ इत्यात्मतत्त्वज्ञानादेव मुक्तिः श्रूयते, नतु कर्माकर्मणोस्तत्त्वज्ञानादिति चेत्सत्यम् । आत्मज्ञानादेव मुक्तिस्तथापि ‘तदा विद्वान् पुण्यपापे विधूय’ इति पुण्यपापप्रिध्वंसनं कृतवत एव विदुषो मुक्तिः श्रूयते, ततो मुमुक्षोः कर्मादितत्त्वज्ञानेन जन्मादिहेतुभ्यः कर्मादिभ्यो मोक्तव्यं तदर्थं कर्मादीनां तत्त्वं ज्ञातव्यमित्याह—कर्मणो ह्यपीति । कर्मणोऽपि कर्तव्यत्वेन शास्त्रेणोक्तस्य स्वर्गादिहेतोस्तत्त्वं मुमुक्षोर्बोद्धव्यं तद्विपरीतस्य दुर्गतिहेतोर्विकर्मणो निषिद्धस्यापि तत्त्वं बोद्धव्यं तथैवानर्थहेतोरकर्मणोप्यश्रद्धया विहिताकरणलक्षणस्य तत्त्वं बोद्धव्यं सद्गुरोः । ननु चलनात्मकं कर्मेति चलनमेव कर्मणः स्वरूपं किं तस्य बोद्धव्यमस्तीत्याशङ्कायां । न । कर्माकर्मविकर्मणां तत्त्वं मूढैर्ज्ञातुं न शक्यमित्याह—गहनेति । हि यस्मात्कारणात्कर्मणः । कर्मण इतीतरयोरप्युपलक्षणम् । कर्मणो विकर्मणोप्यकर्मणश्च गतिस्तत्त्वावगतिर्याथात्म्यवेदनं सद्गुरूपदेशेन विना ज्ञातुं गहना दुर्घटा दुर्लभेत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+किमिति । किं कर्म कर्मकरणं कीदृशम्, किमकर्म कर्माकरणं कीदृशमित्यत्रास्मिन्नर्थे मोहिताः । किमविद्वांसः ? कवयः क्रान्तदर्शिनो मेधाविनो ऽपि । तर्हि कर्माकर्मज्ञानं कथं मे स्यादिति तत्राह — तत्प्रवक्ष्यामीति । यत्कर्माकर्मस्वरूपं ज्ञात्वा ऽनुष्ठानात् अशुभात् संसारान्मोक्ष्यसे तत्कर्माकर्म च ते तुभ्यमहं प्रवक्ष्यामि शृण्विति शेषः ।  
+देहेन्द्रियादिव्यापारात्मकं कर्म तद्विपरीतमकर्मेति लोकप्रसिद्धम्; कवयो ऽप्यत्र मोहिता इति यदुक्तं तच्चित्रमित्यत आह—
 </details>
 </details>
 
@@ -156,6 +180,11 @@ answer is:
 वक्तव्यंकर्मणः इति कथम् अनुष्ठेयत्वात्। अकर्मादिकं हेयतया ज्ञेयम्। अत
 एवतत्ते कर्म प्रवक्ष्यामि इत्याह। तत्राप्यकर्मादेरुपलक्षणात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+'What is Karma? What is Akarma?' With regard to these, even the wise are bewildered. Of that Karma I will tell thee; having understood which thou shalt be liberated from what is inauspicious.
+</details>
 </details>
 
 </div>
@@ -165,12 +194,25 @@ answer is:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥4.16 4.17॥ अथ उच्यतेऽकरणादेव सिद्धिरिति तन्न। यतः किं कर्म इति। कर्मणो ह्यपि इति। कर्माकर्मणोर्विभागः दुष्परिज्ञानः। तथा च विहिते कर्मण्यपि +++(S N तथा च ( N omit च)+++ कर्मण्यपि ( णोऽपि) मध्ये दुष्टं कर्मास्ति अग्निष्टोमे इव पशुवधः। विरुद्धेऽपि च कर्मणि शुभमस्ति कर्म। तथाहि +++(N यथा instead of तथा हि)+++ हिंस्रप्राणिवधे प्रजोपतापाभावः। अकरणेऽपि च शुभाशुभं कर्म अस्ति वाङ्मनसकृतानां कर्मणामवश्यं भावात् +++(S श्यभावित्वात् K ( n)+++ वित्वादिति) तेषां ज्ञानमन्तरेण दुष्परिहरत्वात्। अतः कुशलैरपि गहनत्वात् कर्म न ज्ञायते अनेन +++(S तेन)+++ शुभकर्मणा शुभमस्माकं भविष्यति अनेन च कर्मणामनारंभेण मोक्षो न (नो) भविष्यति इति। तस्माद्वक्ष्यमाणो विज्ञानवह्निरेव अवश्यं सकलशुभाशुभकर्मेन्धनप्लोषसमर्थः शरणत्वेनान्वेष्य इति भगवतोऽभिप्रायः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 4.16 See Comment under 4.17
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+किं कर्म किमकर्मेति कवयोऽप्यत्र मोहिताः ।  
+तत्ते कर्म प्रवक्ष्यामि यज्ज्ञात्वा मोक्ष्यसेऽशुभात् ॥ १६ ॥
+
+किं कर्म अनुष्ठेयं किं च अकर्म परिहार्यमित्यत्र  
+प्रविभागज्ञाने कवयोऽपि द्रष्टारोऽपि मुनयो मोहिताः तेऽपि  
+सम्यगेतयोर्न विभागं जानते । तस्मादकर्मपरिहारेण तत्  
+अनुष्ठेयं कर्म तुभ्यं प्रकर्षेण इदानीं कथयिष्यामि, यत् विदित्वा  
+संसारबन्धलक्षणात् अशुभात् अकल्याणात् मोक्ष्यसे मुक्तो भविष्यसि  
+॥ १६ ॥
 </details>
 </details>
 
@@ -247,6 +289,16 @@ answer is:
 4.16 किम् what; कर्म action; किम् what; अकर्म inaction; इति thus; कवयः
 wise; अपि also; अत्र in this; मोहिताः (are) deluded; तत् that; ते to thee; कर्म action; प्रवक्ष्यामि (I) shall teach; यत् which; ज्ञात्वा
 having known; मोक्ष्यसे (thou) shalt be liberated; अशुभात् from evil.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even the wise are deluded as to what is action and what is inaction. I shall expound to you that action knowing which you will be free from all ills.
+</details>
+
+<details><summary>Telang</summary>
+
+Even sages are confused as to what is action, what inaction. Therefore I will speak to you about action, and learning that, you will be freed from (this world of) evil.
 </details>
 </details>
 

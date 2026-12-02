@@ -29,6 +29,11 @@ title_full = "050 वनमें पाण्डवोंका आहार"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "Having sent the heroic sons of Pandu into exile, these lamentations, O Muni, of Dhritarashtra were perfectly futile.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं शोचितं राज्ञा धृतराष्ट्रेण वै मुने।  
@@ -53,6 +58,13 @@ _जनमेजय बोले—_ मुने! वीर पाण्डव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why did the king permit his foolish son Duryodhana to thus incense those mighty warriors, the sons of Pandu? Tell us now, O Brahmana, what was the food of the sons of Pandu, while they lived in the woods? Was it of the wilderness, or was it the produce of cultivation?"
+
+Vaisampayana said, "Those bulls among men, collecting the produce of the wilderness and killing the deer with pure arrows, first dedicated a portion of the food to the Brahmanas, and themselves are the rest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +127,11 @@ _जनमेजय बोले—_ मुने! वीर पाण्डव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For, O king, while those heroes wielding large bows lived in the woods, they were followed by Brahmanas of both classes, viz., those worshipping with fire and those worshipping without it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +196,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there were ten thousand illustrious Snataka Brahmanas, all conversant with the means of salvation, whom Yudhishthira supported in the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां सहस्राणि स्नातकानां महात्मनाम्।  
@@ -204,6 +226,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And killing with arrows Rurus and the black deer and other kinds of clean animals of the wilderness, he gave them unto those Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +280,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And no one that lived with Yudhishthira looked pale or ill, or was lean or weak, or was melancholy or terrified. And the chief of the Kurus--the virtuous king Yudhishthira--maintained his brothers as if they were his sons, and his relatives as if they were his uterine brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रानिव प्रियान् भ्रातॄञ्ज्ञातीनिव सहोदरान्।  
@@ -272,6 +304,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Draupadi of pure fame fed her husbands and the Brahmanas, as if she was their mother; and last of all took her food herself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +336,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king himself wending towards the east, and Bhima, towards the south, and the twins, towards the west and the north, daily killed with bow in hand the deer of the forest, for the sake of meat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +371,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was that the Pandavas lived for five years in the woods of Kamyaka, in anxiety at the absence of Arjuna, and engaged all the while in study and prayers and sacrifices."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

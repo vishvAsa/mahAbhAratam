@@ -64,6 +64,11 @@ title = "04 अधिभूतङ् क्षरो"
 
 8.4 The perishable existences which have been declared as fit to be known by the seekers of wealth, power etc., form the Adhibhuta. They are superior material entities that remain in ether or space and other elements. They are the evolutes of material elements and are perishable in their nature. They are also of the nature of sound, touch etc., supported by their basic subtle elements but different from, and finer than, ordinary sound etc., and are of many kinds. Sound, touch, form, taste and smell on this kind, which are manifold and rooted in their several bases, are to be gained by the seekers after prosperity and should be contemplated upon by them. Adhidaivata connotes Purusa. The Purusa is superior to divinities like Indra, Prajapati and others, and is the experiencer of sound etc., which are different from, and superior to, the multitude of enjoyments of Indra, Prajapati etc. The condition of being such an enjoyer is to be contemplated upon by the seekers after prosperity, as the end to be attained. I alone am connoted by the term Adhiyajna (sacrifice). Adhiyajna denotes one who is propitiated in sacrifices. Indra and others, to whom sacrifices are made, form My body. I dwell as their Self and I alone am the object of worship by sacrifice. In this manner the three groups of alified devotees should contemplate at the time of the practice of periodical and occasional rituals like the great sacrificies. This is also common to all the three groups of devotees.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Adhib-hūtam is that which is of the nature of the perishable; and Adhidaivatam is Purusha (the enjoyer); and Adhiyajña in this body, is Myself, O Best of beings!'
+</details>
 </details>
 
 </div>
@@ -199,6 +204,7 @@ is said to be going on in the body.
 अर्जुनस्य सर्वप्राणिश्रेष्ठत्वं भगवदनुग्रहातिशयभाजनत्वात्प्रसिद्धमेव।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 अधिभूतमिति। भूतशब्दार्थमाह—प्राणिजातमिति। प्राणिसमूहः; भूतशब्दाद्भूतत्वग्रहणेन[^१_४१४] तत्समूहलाभः। अधिशब्दार्थमाह — अधि भवतीति। अधिकृत्य भवतीत्यर्थः। कोऽसौ यो भूतजातमधि भवतीत्युच्यत इति पृच्छति—कोऽसाविति। उत्तरयति— क्षरो भाव इति। क्षरति नश्यतीति क्षरः, भवति जायत इति भावः। ‘जातस्य हि ध्रुवो मृत्यु’रिति सिद्धान्तादाह— जनिमदिति। जनेरुक्तत्वे विनाश उक्तप्राय इति भावः। उत्पत्तिविनाशवदिति यावत्। भूतशब्देन सर्वप्राणिग्रहणात् तमधिकृत्य सम्भवान्न प्राणि\[सम्भवन् अप्राणि\]पदार्थजातमेव क्षरो भावः। स च देहादिरूपः शीतोष्णादिरूपश्चेति बोध्यम्। पूर्णं व्याप्तम्। पुरि शरीरे शयनादासनात्। पुरं चादित्यशरीरं हिरण्यगर्भस्य तत्र स्थितत्वात् पुरुषशब्दवाच्यस्य। आदित्यान्तर्गतः सूर्यमण्डलमध्यस्थः हिरण्यगर्भः हिरण्मयः हिरण्यश्मश्रुत्वादिगुणक ईश्वरः सर्वेषां प्राणिनां करणानाम् इन्द्रियाणाम् अनुग्राहकः शक्तिप्रदः, देवतैव दैवतम् , आदित्यस्य च देवजातित्वाद् दैवतत्वम्। तदधिकृत्य स्थितं वस्त्वधिदैवतम्।  
@@ -248,6 +254,25 @@ is said to be going on in the body.
 [^१_४१७]: एवकारेण भवदभिमतमुक्तेः स्वरूपं नास्माभिरपलप्यते, किन्तु तस्याः मुख्यमुक्तित्वमेव निराक्रियत इत्यवध्रियते। 
 
 [[४१७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The physical region (Adhibûta) is the perishable existence, and Purusha or the Soul is the divine region (Adhidaivata). The Adhiyajna (Entity concerned with Sacrifice) is Myself, here in the body, O best of the embodied.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अधिभूतमिति । क्षरो भावः क्षरति नश्यतीति क्षरो भावो नश्वरः पदार्थः सर्वोऽप्यधिभूतमित्युच्यते नतु कारणं कार्यमित्यादिभेदोऽत्र विवक्षितः किंतु स्वकर्माधिकृत्य यद्यद्भवति तत्तज्जनिमद्वस्तु सर्वमधिभूतमित्यर्थः । अधिदैवं तु पुरुषः पूर्णमनेन सर्वं कार्यजातमिति पुरिशयनाद्वा पुरुषो हिरण्यगर्भः । ‘हिरण्यगर्भः समवर्तताग्रे भूतस्य’ इति श्रुत्युक्तः समष्टिव्यष्टिसर्वशरीराभिमानी सर्वप्राणिकरणानां शक्तिप्रदाताऽधिदैवमित्युच्यते नतु भिद्यान्तरम् । चकारः श्रोत्रादिचतुर्दशकरणप्रवर्तकदिग्वातार्कादीनां समुच्चयार्थः । अधियज्ञः इज्यते क्रियत इति यज्ञः श्रौतस्मार्तक्रियात्मको विसर्गः पूर्वोक्तस्तमधिकृत्य तिष्ठतीत्यधियज्ञोऽहमेव सर्वप्राणिनां कर्म तत्फलविभागं तत्परिपाकं प्रवृत्तिं निवृत्तिं च कुर्वन्नत्र देहे त्वहमेवेश्वरो नियन्तास्मीत्यर्थः । ऽयच्च स्वभावं पचति विश्वयोनिः प!च्यांश्च सर्वान् परिणामयेद्यःऽ इति, ऽएषोऽन्तर्याम्येष योनिःऽ ऽएष एव साधु कर्म कारयतिऽ इति श्रुतेः । ऽपृथिव्यां तिष्ठन्ऽ इत्यादौ निराकारतया नियम्याभिन्नत्वं स्वरूपेण तु भिन्नत्वं तद्गोचरत्वं च मम पृथिव्यादिनियन्तुः श्रुत्यैवोच्यते, ततो न साकारता नापि विकारितादिर्मम एवमेवास्मिन्देहे तिष्ठामीति भावः । एवमध्यात्मकर्माधिभूताधिदेवाधियज्ञस्वरूपेण सर्वात्मना स्थितं परं ब्रह्म निःशेषविसृष्टविपरीतप्रत्ययेन सर्वं ब्रह्मैवेत्येकवृत्त्या जरामरणमोक्षकामेन नित्यमुपासितव्यमिति प्रश्नप्रतिवचनयोस्तात्पर्यार्थः ।  
+ऽसाधिभूताधिदैवं मां साधियज्ञं च ये विदुः । प्रयाणकालेऽपि च मां ते विदुःऽ इति साधिभूताधिदेवाधियज्ञरूपपन्नह्मोपासकानामन्तकालेऽपि ब्रह्मवेदनं स्मरणलक्षणं यत् पूर्वमुपक्रान्तं तदिदानीं सफलं विस्तरेण प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अधिभूतमिति । देवस्य प्रत्यगात्मनो दहराकाशालयत्वात् तदुपलब्धियोग्यो देह उच्यते । तं बिभ्रतीति देहभृतः ; तेषां वरिष्ठत्वात् हे देहभृतां वर ! क्षरतीति क्षरो नश्वरो भावो देहादिः यावद्भूतजातमधिकृत्य भवतीत्यधिभूतं पृथिव्यादि समग्रं कार्यजातमधिभूतशब्देनोच्यते । पृथिव्यादिकार्यैकदेशस्य समग्रे ऽन्तर्भावात् । अधिदैवं किमिति प्रश्नोत्तरं विशिनष्टि—पुरुष इति । सर्वप्राणिपुरीतति शेत इति पुरुषः । यद्वा सूर्यादिकरणग्रामान्तर्गतेन करणग्रामानुग्राहकेणानेन स्थूलसूक्ष्मात्मकं जगत्पूर्णमिति पुरुषः सर्वप्राणिवृन्दं सूर्यादिकरणग्रामाधिपवृन्दं चाधिकृत्य भवतीत्यधिदैवम् । सर्वलिङ्गशरीरानुग्राहको हिरण्यगर्भः सूत्रात्मा अधिदैवम्, न देवतान्तरमित्यर्थः ।  
+‘हिरण्यगर्भः समवर्तताग्रे भूतस्य जातः पतिरेक आसीत् । ’ ‘आदिकर्ता स भूतानां ब्रह्माऽग्रे समवर्तत । स वै शरीरी प्रथमः स वै पुरुष उच्यते ॥ ’  
+इत्यादिश्रुतिस्मृतिभ्यः । ‘अधियज्ञः कथं को ऽत्र देहे ऽस्मिन्’ इति प्रश्नोत्तरं प्रकटयति—अहमिति । अग्निष्टोमादियज्ञजातमधिकृत्य भवतीत्यधियज्ञः । सर्वयज्ञाभिमानिनी विष्ण्वाख्या देवता, ‘यज्ञो वै विष्णुः’ इति श्रुतेः । स विष्णुरहमेवात्र व्यवहारभूमौ देहे विज्ञानात्माऽत्यन्ताभेदेन बुद्ध्यादिव्यतिरिक्तः परमात्मा ऽहमेवेत्यर्थः । सर्वेश्वरस्य मम सर्वयज्ञप्रवर्तकत्वेनाध्यात्मादिज्ञानास्पदत्वेन सर्वकर्माध्यक्षत्वेन परमार्थतः सर्वकलनाऽसहनित्यशुद्धबुद्धपरमानन्दसत्तासामान्यब्रह्मरूपत्वेन च प्रसिद्धत्वात् ।  
+प्रयाणकाले च कथं ज्ञेयो ऽसीत्यर्जुनप्रश्नप्रतिवचनरूपेण तत्कालस्मरणोपायं तत्फलं चाह—
 </details>
 </details>
 
@@ -353,6 +378,11 @@ is said to be going on in the body.
 अत्यभिमानविषयत्वाभावात्। महाभूताधिकारगं महाभूतम्। कार्यकारणग्रहणहेतुः।
 तदन्तिकात्तत्तादात्म्यात् देवानामुपकारकृत्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+A. Next Adhibhuta, &c., are explained, / Adhibhuta is the decaying product; and Adhidaivata is Purusha (the soul). In this body of the embodied ones it is I who am Adhiyagna, O the best of living beings.
+</details>
 </details>
 
 </div>
@@ -373,6 +403,12 @@ is said to be going on in the body.
 <details><summary>शङ्करनारायणः</summary>
 
 8.4 Adhibhutam etc. The world of material beings, like pot etc., is of changing nature, because it flows or gushes forth with its innate nature of changes etc. Person : Self. It is the lord of the devinities, as all deities are established in It (or all deities get their perfections in It). On the same reason it is only Myself, the Supreme Soul, Who remain lording - as an enjoyer of sacrifice in its entirty - over sacrifices i.e. actions that are to be performed inevitably; and it is I only Who dwell in the body. Thus, a pair of estions have been decided by single effort. Now, the other estion that remains to be answered viz., 'How are You to be realised at the time of departure ;', the Lord decides as :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अधिभूतं क्षरो भावः पुरुषश्चाधिदैवतम् ।  
+अधियज्ञोऽहमेवात्र देहे देहभृतां वर ॥ ४ ॥
 </details>
 </details>
 
@@ -465,6 +501,16 @@ is said to be going on in the body.
 here; देहे in the body; देहभृताम् of the embodied; वर O best.Commentary Adhibhuta the perishable nature the changing universe of the five elements with all its objects all the material objects everything that has birth the changing world of names and forms.Adhidaiva Purusha literally means that by which everything is filled (pur to fill). It may also mean that which lies in this body. It is Hiranyagarbha or the universal soul or the sustainer from whom all living beings derive their sensepower. It is the witnessing consciousness.Adhiyajna Consciousness the presiding deity of sacrifice. The Lord of all works and sacrifice is  
   
 Vishnu. Lord Vishnu identifies Himself with all sacrificial acts. Yajna is verily Vishnu; says the Taittiriya Samhita of the Veda. Lord Krishna says; I am the presiding deity in all acts of sacrifice in the body. All sacrifices are done by the body and so it may be said that they rest in the body.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Perishable entities are called Adhibhuta, the cosmic Being is called Adhidaiva, and I Myself am called the Adhiyajna in this body, O best of embodied beings.
+</details>
+
+<details><summary>Telang</summary>
+
+The Adhidaivata is the (primal) being. And the Adhiyagña, O best of embodied (beings)! is I myself in this body.
 </details>
 </details>
 

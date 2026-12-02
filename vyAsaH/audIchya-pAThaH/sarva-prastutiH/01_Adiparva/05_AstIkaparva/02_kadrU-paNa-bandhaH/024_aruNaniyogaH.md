@@ -63,6 +63,13 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'Then hearing of and beholding his own body, that bird of beautiful feathers diminished its size.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे सर्वाणि भूतानि विभियुर्देहदर्शनात्।  
@@ -101,6 +108,13 @@ _गरुडजीने कहा—_ देवताओ! मेरे इस 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And Garuda said, 'Let no creature be afraid; as ye are in a fright at the sight of my terrible form, I shall diminish my energy.'
+
+"Sauti continued, 'Then that bird capable of going everywhere at will, that ranger of the skies capable of calling to his aid any measure of energy, bearing Aruna on his back, wended from his father's home and arrived at his mother's side on the other shore of the great ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कामगमः पक्षी कामवीर्यो विहंगमः।  
@@ -133,6 +147,15 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he placed Aruna of great splendour in the eastern regions, just at a time when Surya had resolved to burn the worlds with his fierce rays.'
+
+"Saunaka said, 'When did the revered Surya resolve at the time to burn the worlds? What wrong was done to him by the gods that provoked his ire?'
+
+"Sauti said, 'O sinless one, when Rahu was drinking nectar among the gods at the time of the churning of the ocean he was pointed out to the gods by Surya and Soma, and from that time he conceived an enmity towards those deities. And upon this Rahu sought to devour his afflictor (Surya), became wroth, and thought, 'Oh, this enmity of Rahu towards me hath sprung from my desire of benefiting the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +226,11 @@ _रुरुने पूछा—_ पिताजी! भगवान् स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And this dire consequence I alone have to sustain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चन्द्रार्काभ्यां यदा राहुराख्यातो ह्यमृतं पिबन् ॥ ६ ॥  
@@ -265,6 +293,11 @@ _प्रमतिने कहा—_ अनघ! जब राहु अमृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, at this pass help I obtain not. And before the very eyes of the denizens of heaven I am going to be devoured and they brook it quietly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहाय एव कार्येषु न च कृच्छ्रेषु दृश्यते।  
@@ -289,6 +322,13 @@ _प्रमतिने कहा—_ अनघ! जब राहु अमृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, for the destruction of the worlds must I strive.' And with this resolution he went to the mountains of the west.
+
+"And from that place he began to radiate his heat around for the destruction of the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +355,11 @@ _प्रमतिने कहा—_ अनघ! जब राहु अमृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then the great Rishis, approaching the gods, spake unto them, 'Lo, in the middle of the night springeth a great heat striking terror into every heart, and destructive of the three worlds.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माल्लोकविनाशाय संतापयत भास्करः ।  
@@ -339,6 +384,11 @@ _प्रमतिने कहा—_ अनघ! जब राहु अमृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the gods, accompanied by the Rishis, wended to the Grandsire, and said unto him, 'O what is this great heat today that causeth such panic?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +418,11 @@ _प्रमतिने कहा—_ अनघ! जब राहु अमृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surya hath not yet risen, still the destruction (of the world) is obvious. O Lord, what will happen when he doth rise?" The Grandsire replied, 'Indeed, Surya is prepared to rise today for the destruction of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवाः सर्षिगणा उपगम्य पितामहम्।  
@@ -395,6 +450,11 @@ _प्रमतिने कहा—_ अनघ! जब राहु अमृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As soon as he will appear he will burn everything into a heap of ashes. By me, however, hath the remedy been provided beforehand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष लोकविनाशाय रविरुद्यन्तुमुद्यतः ।  
@@ -419,6 +479,11 @@ _ब्रह्माजीने कहा—_ ये सूर्यदेव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The intelligent son of Kasyapa is known to all by the name of Aruna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +543,15 @@ _ब्रह्माजीने कहा—_ ये सूर्यदेव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is huge of body and of great splendour; he shall stay in front of Surya, doing the duty of his charioteer and taking away all the energy of the former. And this will ensure the welfare of the worlds, of the Rishis, and of the dwellers in heaven.'
+
+"Sauti continued, 'Aruna, at the behest of the Grandsire, did all that he was ordered to do. And Surya rose veiled by Aruna's person. I have told thee now why Surya was in wrath, and how Aruna, the brother of Garuda, was appointed as his charioteer. Hear next of that other question asked by thee a little while ago.'"
+
+And so ends the twenty-fourth section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

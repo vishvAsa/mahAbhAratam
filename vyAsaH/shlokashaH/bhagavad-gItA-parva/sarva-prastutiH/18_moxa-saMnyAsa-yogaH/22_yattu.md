@@ -42,6 +42,11 @@ title = "22 यत्तु"
 'insignificant', because the worship of ghosts and evil spirits yields poor results - for such reasons knowledge of this kind is declared to be
 Tamasika. After having thus classified the threefold division of knowledge relating to work according to Gunas in respect of a person who is alified for work, Sri Krsna explains the triple division of the acts that ought to be done, according to Gunas.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But that (Knowledge) is called Tāmasa, which clings to one act as if it were all, without reason, without grasping the reality, and narrow.'
+</details>
 </details>
 
 </div>
@@ -137,6 +142,7 @@ stated the threehold division of action:
 प्राकृतजनानामीदृशज्ञानदर्शिभिः।
 </details>
 
+
 <details><summary>रामरायः - २२</summary>
 
 यत्त्विति। एकस्मिन् कार्ये सक्तमहैतुकमतत्त्वार्थवदल्पं च कृत्स्नवद् यत् तु ज्ञानं, तत् तामसमुदाहृतं शिष्टैरिति शेषः। देहा- त्मज्ञानम् , अर्चेश्वरज्ञानं च तामसमिति फलितार्थः। कृत्स्नमस्यास्ति, अस्मिन्नस्तीति वा कृत्स्नवत्। विषयिणि ज्ञाने विषयत्वेन सर्व- मस्तीत्यर्थः। इदमेवाह—सर्वविषयमिति। भूतभौतिकादिसर्वजगद्विषयमित्यर्थः। न त्वेकात्मविषयमिति भावः। यथाऽद्वैतिन ‘एकमेवा- द्वितीयं ब्रह्मे’ति मन्यन्ते, तथेमे ‘दृश्यं सर्वं जगत् सत्यमेवे’ति मन्यन्त इति परमार्थः। तथा एकस्मिन् कार्ये सक्तमिति। एककार्य- विषयमित्यर्थः। किं तत् कार्यम्? अत आह—देह इति। पक्षान्तरमाह—प्रतिमादाविति। एकशब्दश्च केवलवाचीत्याह—एतावानेवेति। ‘देह एवात्मा’ इति, ‘प्रतिमैवेश्वरः’ इत्येतद् एककार्यविषयं ज्ञानमित्यर्थः। एवकारार्थमाह— नातः परमस्तीति। अतोऽस्माद् देहात् प्रतिमादेर्वा परम् आत्माख्यमीश्वराख्यं वा वस्तु नास्तीत्यर्थः। के पुनरेवं मन्यन्ते? अत आह—यथेति। नग्नकाः दिगम्बराः, श्र\[क्ष\] पणकाः कापालिकाः, बौद्धविशेषा एते। देहपरिमाण इति। यावत्परिमाणो देहस्तावत्परिमाण इत्यर्थः। अत एव शरीरानुवर्ती हस्ति- मशकादिशरीरानुसारी। एतेन सावयवत्वमात्मनः सिद्धम्। जीवस्य केषांचिदवयवानां नाशाद् मशकादिदेहपरिमाणत्वम् , केषांचिल्ला- भाद् मनुष्यादिदेहपरिमाणत्वं चेति। यद्यपीमे न देहात्मवादिनः, तथापि सावयवात्मवादित्वाद् देहात्मवादितुल्या एवेति निदर्शनतये- होपात्ता इति बोध्यम्। अनेन च ‘देहपरिमाणो जीवः’ इति ज्ञानस्यैव तामसत्वे, किं पुनः ‘देह एव जीवः’ इति ज्ञानस्येत्यर्थापत्तिः सिध्यति। यद्वा एतावानेवेत्यस्य देहमात्रपरिमाण एवेति, प्रतिमादिमात्र एवेति चार्थः। तथा च देहातिरिक्तात्मवादिनोऽप्येते देह- परिमाणात्मवादित्वात् तामसज्ञानवन्त इति निन्द्यन्ते। ‘देहपरिमाणो जीवः’ इति ज्ञानं, ‘प्रतिमादिरूप ईश्वरः’ इति ज्ञानं च तामसमिति श्लोकसारार्थः।
@@ -155,6 +161,23 @@ stated the threehold division of action:
 
 [[८८३]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But that which clings to one single effect as if it were all, without reason, having no real object, and narrow, that is declared to be Tâmasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यदिति । तुशब्दोऽस्य ज्ञानस्योभयत्रिलक्षणत्वद्योतनार्थः । एकस्मिन् कार्ये भूतकार्ये देहे प्रतिमादौ वा कृत्स्नवत्परिपूर्णवत्सक्तमात्मा परमेश्वरश्च स्वयं स्वरूपेणैतावान् देहपरिमाणक एवात्मा प्रतिमापरिमाण एवेश्वरो नैतद्व्यतिरिक्तोऽस्तीति निश्चययुक्तम् । यद्वा कृत्स्नवत् एष घट एष पट इति कृत्स्नपदार्थनिश्चयो यथा । तथा कार्ये देहे प्रतिमादौ वा सक्तं एष देह एवात्माहमिति एष पाषाणादिरेवेश्वर इति निश्चययुक्तमहेतुकं देहस्यैवात्मत्वनिश्चये प्रतिमादेरेश्वरत्वनिर्धारणे च हेतुस्तदभावादहेतुकम् । ननु देह एवात्मा अहमर्थत्वादित्यादियुक्तिरस्तेवेतिचेन्न । स्वप्नमहमद्राक्षमित्यादौ व्यभिचारदर्शनाद्देहदाहे त्वात्मदाहप्रसङ्गाच्च । न देहस्यात्मत्वसाधको हेतुरस्ति नापि प्रतिमादेरीश्वरत्वसाधको हेतुरस्ति । ननु प्रतिमाद्याकार ईश्वरः कामान् प्रयच्छति तत एष प्रतिमादिरेवेश्वरः कामप्रदत्वादित्यादियुक्तिरस्त्येवेति चेन्न । अश्वत्थस्याप्यारोग्यप्रदत्वदर्शनात्तत्रातिव्याप्तिः स्यात् । किंतु तत्र भक्त्याराधितः परमेश्वरः सर्वगतस्तत्र स्थितः सन्कामान् प्रयच्छति नतु प्रतिमादिस्तस्य नाशे ईश्वरस्यापि नाशप्रसङ्गात्ततो देहप्रतिमादेरात्मेश्वरत्वसाधकयुक्तिर्नास्ति । अत एवातत्त्वार्थवद्बाधितार्थस्तत्त्वार्थः स यस्य ज्ञानस्य नास्ति तदतत्वार्थवद्यथार्थविषयकमन एवाल्पं अल्पविषयत्वेनाल्पफलत्वेन चाल्पं निकृष्टमित्यर्थः । यदेवंलक्षणं ज्ञानं तत्तामसं बहुजन्मभिस्तामसयज्ञदानादिकर्मानुष्ठानसंप्राप्ततमोगुणकार्यत्वात्तामसमिति कपिलादिभिरुदाहृतमुच्यत इत्यर्थः । जन्मानेकशर्तैः समनुष्ठितसात्विकयज्ञदानादिसत्कर्मपरिपाकत्समुत्पन्नं सात्विकं ज्ञानं मोक्षायैव भवति राजसं तु स्वर्गाद्यभ्युदयाय निरुक्तलक्षणं । तामसं ज्ञानं तु केवलं मूढव्यवहारगोचरं जननमरणदुःखप्रवाहायैव भवति । नतु स्वर्गाय नाप्यपवर्गायेति सूचितं भवति ।  
+सत्त्वादिगुणभेदात्कर्मणस्त्रैविध्यं प्रतिपादयन्नादौ मुमुक्षूणामनुष्ठेयं सात्त्विकं कर्माह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यत्त्विति । यत्तु नग्नश्रमणानां देहपरिमाणो जीव ईश्वरो वा पाषाणदार्यादिमात्र इति कार्ये सक्तं कृत्स्नवत् समस्तवद् घटपटादिवत् निर्युक्तिकत्वात् अहैतुकं वेदान्तप्रमाणबहिर्मुखत्वादतत्त्वार्थवत् प्रमाणयुक्तिवैकल्याद्विषयतः फलतो वा अल्पं च ज्ञानमस्ति तज्ज्ञानं तामसमुदाहृतम् । तामसप्राणिज्ञानमीदृशमित्यर्थः ।  
+ज्ञानस्य त्रैविध्यमुक्त्वा कर्मणस्त्रैविध्यमाह —नियमिति त्रिभिः ।
+</details>
 </details>
 
 </div>
@@ -170,6 +193,11 @@ stated the threehold division of action:
 <details><summary>जयतीर्थः</summary>
 
 ॥18.22॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+On the other hand, that is declared Támasa knowledge which clings to the one Effect as it does to the Whole, which is destitute of reason, which refers to unreality and is very little.
 </details>
 </details>
 
@@ -265,6 +293,16 @@ without logic, truth or insight, that has its origin in Darkness.
 one single; कार्ये to effect; सक्तम् attached; अहैतुकम् without reason;
 अतत्त्वार्थवत् without foundation in Truth; अल्पम् trivial; च and; तत्
 that;,तामसम् Tamasic (dark); उदाहृतम् is declared.Commentary The knowledge which regards that each and every object or being exists by itself and is perfect by itself; is Tamasic.One single effect Such as the body; thinking it to be the Self; or an idol; taking it for God; and thinking that there is nothing higher than that.The naked Jains consider that the soul which dwells in the body is of the same size as that of the body. Some regard that Isvara is a mere piece of stone or wood. Such knowledge is really not based on reason. It does not see things in their true light. It is narrow (Alpam) as it is not founded on reason. It produces very small results too. It extends over a limited area and is not allcomprehensive. This knowledge is said to be Tamasic; as it is found in Tamasic persons who are devoid of the power of discrimination.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whilst that knowledge which is confined to a single product as if it were the whole, which is irrational, not founded upon truth, and trivial, is declared to be Tāmasika.
+</details>
+
+<details><summary>Telang</summary>
+
+And that is described as dark, which clings to one created (thing) only as everything, which is devoid of reason, devoid of real principle, and insignificant.
 </details>
 </details>
 

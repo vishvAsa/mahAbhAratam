@@ -43,6 +43,11 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 'Undertaking of works' is engagement in works which yield fruits.
 'Unrest' is absence of rest of sense-activities. 'Longing' is the desire for sense objects. These predominate when Rajas has increased. The meaning is that whenever greed etc., prevail, then one should know that Rajas has very much increased.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'When Rajas, Bharata-chief! is uppermost, then are bred parsimony, unrest, engaging in works, disquiet and craving.'
+</details>
 </details>
 
 </div>
@@ -114,9 +119,27 @@ things.
 लिङ्गानि जायन्ते। हे भरतर्षभ; एतैर्लिङ्गैर्विवृद्धं रजो जानीयादित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 लोभ इति। हे भरतर्षभ ! रजसि विवृद्धे सति लोभः प्रवृत्तिः कर्मणामारम्भोऽशमः स्पृहा इत्येतानि जायन्ते। लिप्सा लब्धु- मिच्छा। आरम्भप्रवृत्त्योः सामान्यविशेषभावाद् भेद इत्याह— सामान्यचेष्टेति। गमनादिसामान्यव्यापारः प्रवृत्तिः, यज्ञादिकर्मविशेष- व्यापार आरम्भ इति विवेकः। कर्मणामिति। यज्ञादीनामित्यर्थः। उपशमो निवृत्तिः, तदभावोऽनुपशमः। फलितार्थमाह— हर्षेति। हर्षरागादिविषयेषु प्रवृत्तिरशम इत्यर्थः। सर्वसामान्यवस्तूनि शब्दादयः, येषु सर्वेषां जन्तूनामभिलाषः। लिङ्गानीति। ज्ञापकानि कार्याणीत्यर्थः। कार्येण हि कारणमनुमीयत इति कारणस्य कार्यं लिङ्गम् , वह्नेर्धूमवत्। लोभः स्वकीयद्रव्यस्यात्यागशीलतेति रामानुजः। तत्तु ‘कामस्यान्तं तु क्षुत्तृड्भ्यां क्रोधस्यान्तं फलोदयात्। नरो याति न लोभस्य जित्वा भुक्त्वा दिशो भुवः॥’ इति भागवतविरुद्धत्वादुपेक्ष्यम् ॥१२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Greed, activity, the undertaking of works, unrest, desire,—these arise when Rajas is predominant, O lord of the Bharatas.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+लोभ इति । लोभो विद्यमानवस्तुत्यागासहिष्णुता, प्रवृत्तिः सामान्येन सर्वेन्द्रियचेष्टा, लौकिकानां वैदिकानां च कर्मणामारम्भ उपक्रमः, अशमः कामसंकल्पादिभिरन्तःकरणस्योपशमाभावः, स्पृहा विषयेषु वाञ्छा, रजसि रजोगुणे विवृद्धे सत्येतानि कार्याणि जायन्ते । एतैर्लिङ्गै रजोवृद्धिमन्यह्रासं च जानीयादित्यर्थः ।  
+तमोवृद्धेर्लिङ्गान्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+लोभ इति । हे भरतर्षभ ! रजसि विवृद्ध उद्रिक्ते सति, परद्रव्यलिप्सा स्वद्रव्यादित्सा वा लोभः, मुधाचेष्टाप्रवर्तनं प्रवृत्तिः, नित्यनैमित्तिककाम्यप्रतिषिद्धकर्मणामुपक्रम आरम्भः, अनिगृहीतेन्द्रियत्वमशमः, सर्वसामान्यवस्तुविषयतृष्णा स्पृहा, एतानि लिङ्गानि जायन्ते प्रादुर्भवन्ति ।  
+उद्रिक्ततमोलिङ्गं स्फुटयति—
 </details>
 </details>
 
@@ -134,6 +157,11 @@ things.
 
 ॥14.12॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Greed or the desire not to spend, useless activity, performance of Kamya Karma, absence of peacefulness, eagerness to gain more, these grow when Rajas is increased, O the best of Bharatas.
+</details>
 </details>
 
 </div>
@@ -143,12 +171,18 @@ things.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥14.11 -- 14.13॥ सर्वेत्यादि कुरुनन्दनेत्यन्तम्। सर्वद्वारेषु; सर्वेन्द्रियेषु। लोभादयः +++(S लोकादिकाः)+++ क्रमेणैव रजस्युद्रिच्यमाने जायन्ते। एवमप्रकाशादय क्रमेणैव तमोविवृद्धौ ( तमोवृद्धौ) आविर्भवन्ति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 14.12 See Comment under 14.13
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+लोभः प्रवृत्तिरारम्भः कर्मणामशमश्च तृट् ।  
+रजस्येतानि जायन्ते विवृद्धे भरतर्षभ ॥ १२ ॥
 </details>
 </details>
 
@@ -229,6 +263,16 @@ of actions; अशमः restlessness; स्पृहा longing; रजसि 
 these; जायन्ते arise; विवृद्धे having become predominant; भरतर्षभ O best of the Bharatas (or O Lord of the Bharatas).Commentary Greed Covetousness Desire to appropriate the property of others a desire to possess more wealth though one has sufficient already.Pravritti Action in general.Asamah Restlessness being agitated by joy; attachment; etc. I will do this and then I wil take up that action. After finishing the second; I will take up the third; and so on. There is no end to the continuity of desire; will and action. This is called Asama or restlessness.Spriha Thirsting or longing for all sensual objects in general.These are the characteristic marks that indicate that Rajas is predominant.Do not mistake Rajasic restlessness or Rajasic movements for Karma Yoga or divine activity. People may say that they are doing selfless service to the world; but if you analyse their motives,there will be the taint of personal desire in some form or other. Many persons cannot sit iet even for a moment. They think that moving about here and there or doing some action or other is to full of life. The Yogi or sage who sits still by calming the mind; who does nothing at all physically;
 is the most active man in the whole world whereas the man who runs here and there and who is always very busy does nothing at all. This may be paradoxical to you. Very few can comprehend the truth of this statement.
 Sattva is intense activity. A wheel that revolves very rapidly appears to be at rest. So is Sattva. So is a Sattvic man.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Greed, activity, undertaking of works, restlessness, desire—these prevail, O best of the Bharatas, when Rajas predominates.
+</details>
+
+<details><summary>Telang</summary>
+
+Avarice, activity, performance of actions, want of tranquillity, desire, these are produced, O chief of the descendants of Bharata! when passion is developed.
 </details>
 </details>
 

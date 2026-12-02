@@ -29,6 +29,11 @@ title_full = "067 अन्न और जलके दानकी महिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'I have heard, O sire, of the merits of the different kinds of gift upon which thou hast discoursed to me. I understand, O Bharata, that the gift of food is especially laudable and superior.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं दानफलं तात यत् त्वया परिकीर्तितम्।  
@@ -53,6 +58,11 @@ _युधिष्ठिरने पूछा—_ तात! भरतनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What however, are the great merits of making gifts of drink. I desire to hear of this in detail, O grandsire!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _युधिष्ठिरने पूछा—_ तात! भरतनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'I shall, O chief of Bharata's race, discourse to thee upon this subject. Listen to me, O thou of unbaffled prowess, as I speak to thee. I shall, O sinless one, discourse unto thee of gifts beginning with that of drink.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते वर्तयिष्यामि यथावद् भरतर्षभ।  
@@ -98,6 +113,11 @@ _भीष्मजी कहते हैं—_ सत्यपराक्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The merit that a man acquires by making gifts of food and drink is such that the like of it, I think, is incapable of being acquired through any other gift. There is no gift, therefore, that is superior to that of either food or drink. It is no food that all living creatures are able to exist.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +166,11 @@ _भीष्मजी कहते हैं—_ सत्यपराक्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this reason, food is regarded as a very superior object in all the worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादन्नं परं लोके सर्वलोकेषु कथ्यते।  
@@ -172,6 +197,11 @@ _भीष्मजी कहते हैं—_ सत्यपराक्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From food the strength and energy of living creatures constantly increases. Hence, the lord of all creatures has himself said that the gift of food is a very superior gift. Thou hast heard, O son of Kunti, what the auspicious words are of Savitri herself (on the subject of the gift of food).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +259,11 @@ _भीष्मजी कहते हैं—_ सत्यपराक्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou knowest for what reason those words were said, what those words were, and how they were said in course of the sacred Mantras, O thou of great intelligence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणान् दत्त्वा कपोताय यत् प्राप्तं शिबिना पुरा।  
@@ -255,6 +290,11 @@ _भीष्मजी कहते हैं—_ सत्यपराक्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A man, by making a gift of food, really makes a gift of life itself. There is no gift in this world that is superior to the gift of life. Thou art not unacquainted with this saying of Lomasa, O thou of mighty arms! The end that was attained in former days by king Sivi in consequence of his having granted life to the pigeon is acquired by him, O monarch, who makes a gift of food unto a Brahmana. Hence, it has been heard by us that they that give life attain to very superior regions of felicity in after life. Food, O best of the Kurus, may or may not be superior to drink. Nothing can exist without the aid of what springs from water. The very lord of all the planets, viz., the illustrious Soma, has sprung from water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +326,11 @@ _भीष्मजी कहते हैं—_ सत्यपराक्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amrita and Sudha and Swadha and milk as also every kind of food, the deciduous herbs, O monarch, and creepers (medicinal and of other virtues), spring from water. From these, O king, the life-breath of all living creatures flows. The deities have nectar for their food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीरजातश्च भगवान् सोमो ग्रहगणेश्वरः।  
@@ -315,6 +360,11 @@ _भीष्मजी कहते हैं—_ सत्यपराक्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Nagas have Sudha. The Pitris have Swadha for theirs. The animals have herbs and plants for their food. The wise have said that rice, etc., constitute the food of human beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +421,11 @@ _भीष्मजी कहते हैं—_ सत्यपराक्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All these, O chief of men, spring from water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्च दद्यान्नरो नित्यं यदीच्छेद् भूतिमात्मनः ॥ १६ ॥  
@@ -400,6 +455,11 @@ _भीष्मजी कहते हैं—_ सत्यपराक्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence, there is nothing superior to the gift of water or drink. If a person wishes to secure prosperity for himself, he should always make gifts of drink. The gift of water is regarded as very praiseworthy. It leads to great fame and bestows long life on the giver. The giver of water, O son of Kunti, always stays over the heads of his enemies. Such a person obtains the fruition of all his wishes and earns everlasting fame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वकामानवाप्नोति कीर्तिं चैव हि शाश्वतीम्।  
@@ -419,6 +479,11 @@ _भीष्मजी कहते हैं—_ सत्यपराक्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The giver, O chief of men, becomes cleansed of every sin and obtains unending felicity hereafter as he proceeds to heaven, O thou of great splendour. Mann himself has said that such a person earns regions of inexhaustible bliss in the other world.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

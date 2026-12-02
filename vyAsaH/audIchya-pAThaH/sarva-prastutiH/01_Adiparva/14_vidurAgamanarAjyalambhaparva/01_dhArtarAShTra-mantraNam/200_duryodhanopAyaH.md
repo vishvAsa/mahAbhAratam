@@ -37,6 +37,13 @@ title_full = "200 धृतराष्ट्र और दुर्योधन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Viduragamana Parva continued)
+
+"Vaisampayana said, 'Dhritarashtra replied saying, I desire to do exactly what you would recommend. But I do not wish to inform Vidura of it even by a change of muscle. It was, therefore, O son, that I was applauding the Pandavas in Vidura's presence, so that he might not know even by a sign what is in my mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमप्येवमेवैतच्चिकीर्षामि यथा युवाम् ।  
@@ -87,6 +94,13 @@ _धृतराष्ट्रने कहा—_ बेटा! मैं भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Now that Vidura hath gone away, this is the time, O Suyodhana (Duryodhana), for telling me what thou hast hit upon, and what, O Radheya (Karna), thou too hast hit upon.'
+
+"Duryodhana said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च त्वं मन्यसे प्राप्तं तद् ब्रवीहि सुयोधन।  
@@ -117,6 +131,11 @@ _धृतराष्ट्रने कहा—_ बेटा! मैं भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Let us, O father, by means of trusted and skilful and adroit Brahmanas, seek to produce dissensions between the sons of Kunti and Madri.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य तान् कुशलैर्विप्रैः सुगुप्तैराप्तकारिभिः।  
@@ -143,6 +162,11 @@ _दुर्योधन बोला—_ पिताजी! आज अत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, let king Drupada and his sons, and all his ministers of state, be plied with presents of large wealth, so that they may abandon the cause of Yudhishthira, the son of Kunti. Or, let our spies induce the Pandavas to settle in Drupada's dominions, by describing to them, separately, the inconvenience of residing in Hastinapura, so that, separated from as, they may permanently settle in Panchala.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +214,11 @@ _दुर्योधन बोला—_ पिताजी! आज अत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, let some clever spies, full of resources, sowing the seeds of dissension among the Pandavas, make them jealous of one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +305,11 @@ _दुर्योधन बोला—_ पिताजी! आज अत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, let them incite Krishna against her husbands. She has many lords and this will not present any difficulty. Or, let some seek to make the Pandavas themselves dissatisfied with Krishna, in which case Krishna also will be dissatisfied with them. Or, let, O king, some clever spies, repairing thither, secretly compass the death of Bhimasena. Bhima is the strongest of them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्त्वभिहते राजन् हतोत्साहा हतौजसः।  
@@ -295,6 +329,11 @@ _दुर्योधन बोला—_ पिताजी! आज अत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Relying upon Bhima alone, the Pandavas used to disregard us, of old. Bhima is fierce and brave and the (sole) refuge of the Pandavas. If he be slain, the others will be deprived of strength and energy. Deprived of Bhima who is their sole refuge, they will no longer strive to regain their kingdom. Arjuna, O king, is invincible in battle, if Bhima protecteth him from behind. Without Bhima, Arjuna is not equal to even a fourth part of Radheya. Indeed, O king, the Pandavas conscious of their own feebleness without Bhima and of our strength would not really strive to recover the kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +380,11 @@ _दुर्योधन बोला—_ पिताजी! आज अत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, if, O monarch, coming hither, they prove docile and obedient to us, we would then seek to repress them according to the dictates of political science (as explained by Kanika).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहागतेषु वा तेषु निदेशवशवर्तिषु।  
@@ -360,6 +404,11 @@ _दुर्योधन बोला—_ पिताजी! आज अत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, we may tempt them by means of handsome girls, upon which the princess of Panchala will get annoyed with them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +434,11 @@ _दुर्योधन बोला—_ पिताजी! आज अत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, O Radheya, let messengers be despatched to bring them hither, so that, when arrived, we may through trusted agents, by some of the above methods, cause them to be slain. Strive, O father, to employ any of these (various) methods that may appear to thee faultless. Time passeth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +466,11 @@ _दुर्योधन बोला—_ पिताजी! आज अत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Before their confidence in king Drupada--that bull amongst kings--is established we may succeed, O monarch, to encounter them. But after their confidence hath been established in Drupada, we are sure to fail.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +506,11 @@ _दुर्योधन बोला—_ पिताजी! आज अत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These, O father, are my views for the discomfiture of the Pandavas. Judge whether they be good or bad. What, O Karna, dost thou think?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

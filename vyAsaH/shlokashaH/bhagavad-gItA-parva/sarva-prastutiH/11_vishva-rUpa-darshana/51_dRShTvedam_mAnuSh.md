@@ -43,6 +43,11 @@ title = "51 दृष्ट्वेदम् मानुषम्"
 
 11.51 Arjuna said Having beheld this pleasing and unie form of Yours, human in configuration, endowed with grace, tenderness, beauty etc., the excellence of which is infinite, I have now become composed, and I am restored to my normal nature.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Seeing this, Thy pleasing human Form, Janārdana!footnote{The 128th name of God; vide Sahasra-nāma-bhāshya.} I am now serene and restored to my normal self'.
+</details>
 </details>
 
 </div>
@@ -101,11 +106,29 @@ mind; and gatah, restored; prakrtim, to my own nature.
 भयकृतव्यथाराहित्येन स्वास्थ्यं गतोस्मि स्पष्टमन्यत्।
 </details>
 
+
 <details><summary>रामरायः - ५१</summary>
 
 दृष्ट्वेति। हे जनार्दन ! इदानीं तव सौम्यं मानुषमिदं रूपं दृष्ट्वा सचेताः प्रकृतिं गतः संवृत्तोऽस्मि॥५१॥
 
 [[५४९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Arjuna said: Having seen this Thy gentle human form, O Janârdana, now I have grown serene, and returned to my nature.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दृष्ट्वेति । सौम्यं शान्तं तवेदं रूपं दृष्ट्वेदानीं विकृतिं भयकम्पादिलक्षणां त्यक्त्वा प्रकृतिं स्वभावं गतोऽस्मि । सचेताः स्वस्थचित्तः संवृत्तो जातोऽस्मीत्यर्थः ।  
+प्रशान्तमर्जुनं दृष्ट्वा प्रह्लादयितुं श्रीभगवानुवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दृष्ट्वेति । हे जनार्दन ! तवेदं मत्सखत्वेन प्रसिद्धं सौम्यं मानुषं रूपं दृष्ट्वा ऽहं सचेताः प्रसन्नचित्तो भूत्वेदानीं संवृत्तः संजातस्मृतिः सन् प्रकृतिं स्वस्थचित्ततां गतो ऽस्मि ।  
+सर्वजनोपासनाहं स्वकं विश्वरूपं स्तुवन् श्रीभगवानुवाच—
 </details>
 </details>
 
@@ -123,6 +146,11 @@ mind; and gatah, restored; prakrtim, to my own nature.
 
 ॥11.51॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: Seeing this gentle, human form of Thine, O Janardana, I have now recovered my nature and feel comforted.
+</details>
 </details>
 
 </div>
@@ -138,6 +166,14 @@ mind; and gatah, restored; prakrtim, to my own nature.
 <details><summary>शङ्करनारायणः</summary>
 
 11.51 Drstva etc. At the end of the act of withdrawing all, the Brahman assumes the highly tranil stage of the tattva. Hence at the stage of withdrawl, gentleness is in the Bhagavat.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवं प्रत्यागतप्रकृतिरर्जुन उवाच -
+
+दृष्ट्वेदं मानुषं रूपं तव सौम्यं जनार्दन ।  
+इदानीमस्मि संवृत्तः सचेताः प्रकृतिं गतः ॥ ५६ ॥
 </details>
 </details>
 
@@ -214,6 +250,17 @@ Thy; सौम्यम् gentle; जनार्दन O Krishna; इदान
 संवृत्तः composed; सचेताः with mind; प्रकृतिम् to nature; गतः
 restored.Commentary Arjuna says to Lord Krishna O Lord; I now behold Thy human form. Now my thoughts are collected and I am serene. I can speak.
 My senses perform their proper functions. My fear has vanished. Thou hast treated me as a mother would treat her erring child whom she embraces and nurses. Just as the calf rejoices when it beholds its mother who was missing for some days; so also I rejoice now when I behold Thy gentle form. I have drunk the nectar. Now I am alive.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said : O Janardana, seeing this benign human form of Yours I have now become self-composed and come to normal state.
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+O Ganardana! seeing this mild, human form of yours, I am new in my right mind, and have come to my normal state.
 </details>
 </details>
 

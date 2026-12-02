@@ -40,6 +40,11 @@ title = "38 धूमेनाव्रियते"
 
 3.38 As a fire is enveloped by smoke, as a mirror by dust and as an embryo by the membrance, so are the embodied beings covered by this desire. Sri Krsna teaches the mode of this envelopement:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Like the fire enveloped by smoke, the mirror by stain, and the embryo by the amnion, so is this (world) wrapped in it (lust).'
+</details>
 </details>
 
 </div>
@@ -114,11 +119,29 @@ and which is covered by desire; The answer is:
 स्वकार्यं करोति न वा स्वरूपत उपलभ्यत इति विशेषः।
 </details>
 
+
 <details><summary>रामरायः - ३८</summary>
 
 धूमेनेति। प्रत्याययति प्रत्ययं विश्वासं जनयति, निश्चाययतीत्यर्थः। अप्रकाशात्मकेन सहजेन धूमेन यथा प्रकाशात्मको वह्निराव्रियते इत्यन्वयः॥३८॥
 
 [[१९१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+As fire is surrounded by smoke, as a mirror by rust, as the fœtus is enclosed in the womb, so is this covered by it.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+धूमेनेति द्वाभ्याम् । धूमेनाऽप्रकाशस्वरूपेण स्वयं प्रकाशस्वरूपोऽपि वह्निर्यथाऽऽव्रियते आवृत्तो भवति, मलेन लेपनस्वभावेन रजसा स्वयं बिम्बप्रकाशनेनाह्लादकर आदर्शश्च यथाऽऽव्रियते, अचेतनेनोल्बेन चेतनो गर्भः शिशुर्यथाऽऽवृत्तो भवति तथाऽप्रकाशरूपेण लेपकेन अचेतनेन च तेन पूर्वोक्तेन कामेन प्रकाशस्वरूपमात्मप्रकाशनेनानन्दक आभासव्याप्त्या चेतनतुल्यमिदं पुरुषस्य ज्ञानमावृतं तिरोहितमित्यर्थः ।  
+ज्ञानावरणमेव विशदयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+धूमेनेति । यथा प्रकाशको वह्निरप्रकाशकेन स्वव्याप्येन धूमेनाव्रियते । यथा आदर्शो दर्पण आगन्तुकमलेन चाव्रियते । यथोल्बेन जरायुणा गर्भवेष्टनचर्मणा गर्भः समावृतः । तेन कबलितत्वात् तथा प्रकारलयवत् स्वव्याप्येनाप्रकाशकेन कामेनेदं प्रकाशात्मकमपि ज्ञानमावृतं कबलितमित्यर्थः ।  
+इदंशब्दार्थज्ञानावरणस्य कामस्य वैरित्वं प्रत्याययति—
 </details>
 </details>
 
@@ -148,6 +171,11 @@ and which is covered by desire; The answer is:
 सङ्कुचितो व्यापाराक्षम इति यावत्। उल्बो गर्भवेष्टनम्। कामेनावृतो जीवो
 नेश्वरादिज्ञाने क्षम इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+As flame is surrounded by smoke, as a mirror is covered with dust, as an embryo is wrapped in amnion, so this is enveloped by it (desire).
+</details>
 </details>
 
 </div>
@@ -163,6 +191,34 @@ and which is covered by desire; The answer is:
 <details><summary>शङ्करनारायणः</summary>
 
 3.38 Dhumena etc. \[The foe's tripple nature viz.\] being a mischivous appendage, himself creating mischieves, and being an object of disgust, is explained by the triad of these similes. He : the Self.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+धूमेनाव्रियते वह्निर्यथादर्शो मलेन च ।  
+यथोल्वेनावृतो गर्भस्तथानेनायमावृतः ॥ ४३ ॥
+
+एतेन अहंकारेण अयं संसारिपुरुषाणामात्मा तथावृतो  
+निरुद्धशक्तित्वमापादितः । उपमानेन एतत् प्रकटयति । कथमावृतः ।  
+यथा आर्द्रेन्धनत्वादिदोषजन्मना कलंकेन धूमाख्येन वह्निः  
+अग्निः आव्रियते निरुद्धभास्वरशक्तिः सम्पाद्यते, तथैव अयमात्मा  
+मायाप्रभवेण अनेनैव अहंकारात्मना दोषेण  
+निरुद्धस्वस्वरूपप्रत्यवमर्शात्मकस्वशक्तिः क्रियते । तथा यथा  
+आदर्शो दर्पणो रजोनिःश्वासादिसम्बन्धजन्मना मलेन आव्रियते  
+निरुद्धयथावस्थितभावस्फुरणलक्षणस्वशक्तिः क्रियते । तथा यथा  
+आदर्शो दर्पणो रजोनिःश्वासादिसम्बन्धजन्मना मलेन आव्रियते  
+निरुद्धयथावस्थ्तिअभावस्फुरणलक्षणस्वशक्तिः क्रियते, तथैव  
+अयमात्मा अनेन आव्रियते  
+निरुद्धजगत्पदार्थपरमार्थप्रथनसामर्थ्यः क्रियते । यथा  
+गर्भः जननीकोष्ठवर्ती जीवः उल्वेन गर्भशय्यया आव्रियते
+
+प्. ८९) निरुद्धसर्वेन्द्रियपरिस्पन्दनशक्तिः क्रियते, तथैव अयमात्मा  
+अनेन निरुद्धसर्वकर्तृत्वलक्षणस्वशक्तिः क्रियते इति । अनेन  
+उपमानत्रयेण अहंकारस्य आत्मानं प्रति  
+स्वभावसर्वज्ञत्वसर्वकर्तृत्वलक्षणस्वधर्मत्रयनिरोधकत्वं  
+प्रतिपादितम् ॥ ४३ ॥  
+यद्यपि सर्वशक्तिनिरोधकोऽयमात्मनोऽहंकाराख्यो  
+दोषस्तथापि ज्ञानस्य प्राधान्यविवक्षया इदमाह
 </details>
 </details>
 
@@ -242,6 +298,16 @@ a mirror; मलेन by dust; च and; यथा as; उल्बेन by the
 enveloped; गर्भः embryo; तथा so; तेन by it; इदम् this; आवृतम्
 enveloped.Commentary This means the universe. This also means knowledge.
 That means desire.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+As fire is enveloped by smoke, as a mirror is covered by dust, as a foetus is enveloped by the amnion, even so is this covered by it.
+</details>
+
+<details><summary>Telang</summary>
+
+As fire is enveloped by smoke, a mirror by dust, the fœtus by the womb, so is this enveloped by desire.
 </details>
 </details>
 

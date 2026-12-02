@@ -40,6 +40,11 @@ title = "63 इति ते"
 
 18.63 Thus, in this manner, has been set forth everything that is to be acired by those aspirants for release - the mystery of mysteries, concerning Karma Yoga, Jnana Yoga and Bhakti Yoga. Reflecting on it fully, do what you wish to do according to your alification - i.e., follow Karma Yoga, or Jnana Yoga or Bhakti Yoga according to your liking. Such is the meaning.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Thus is wisdom taught thee by Me,—the mystery of mysteries; reflect on it all and act as thou wilt.’
+</details>
 </details>
 
 </div>
@@ -119,6 +124,7 @@ the subjects dealt with; kuru, do; yatha icchasi tatha, as you like.
 विचारिते च नास्ति मोहावकाश इति भावः।
 </details>
 
+
 <details><summary>रामरायः - ६३</summary>
 
 इतीति। इति गुह्याद् गुह्यतरं ज्ञानं ते मयाऽऽख्यातम्। एतदशेषेण विमृश्य यथेच्छसि तथा कुरु। इतिशब्दः पूर्वोक्तसर्व- शास्त्रार्थपरामर्शीत्याह—एतदिति। अत एव परिसमाप्तिद्योतकमपि इतीदमव्ययं भवति। अतिशयेन गुह्यं गुह्यतरं, गुह्याद् गुह्यतरं गुह्यतममित्यर्थः। ‘आयुर्वित्तं गृहच्छिद्रं मन्त्रौषधसमागमाः। दानं मानावमानौ च नव गोप्या मनीषिभिः॥’ इति वचनादायुरादयो गोप्याः। तत्सर्वापेक्षयाऽपीदमध्यात्मज्ञानमतीव गोप्यमिति भावः। ननु त्वयोक्तमपीदमप्रमाणमेवेत्यत आह—सर्वज्ञेनेश्वरेणेति। सर्वज्ञेश्वरोक्तत्वादिदं शास्त्रं परं प्रमाणमित्यर्थः। विमृश्य आलोच्येत्यर्थः। ‘यथेच्छसि तथा कुरु’ इत्यभ्यनुज्ञामात्रेण न युद्धादुपरति- रर्जुनेन कार्या। किन्तु यथाशास्त्रं कुरु इत्येव श्रीकृष्णाशयाद् युद्धमेव कार्यम्। अत एव विमृश्य कुरु इत्युक्तम्[^२_९५०]। विमृष्टे च शास्त्रे युद्ध- करणेच्छैव जायेतार्जुनस्य, न तूपरमेच्छा, स्वधर्मः कार्य इति बहुश उद्घुष्टत्वात्। तस्माद् यथाशास्त्रं यथेच्छं कुरु॥६३॥
@@ -126,6 +132,24 @@ the subjects dealt with; kuru, do; yatha icchasi tatha, as you like.
 [^२_९५०]: अन्यथा विमृश्येत्युक्तिवैयर्थ्यादिति भावः। 
 
 [[९५०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thus has wisdom, more secret than all that is secret, been declared to thee by Me; reflect thou over it all and act as thou pleasest.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मन्मना इति । मद्याजी मद्यजनशीलो भव । मन्मनाः मय्येव मनो यस्य स मन्मना मच्चित्तो भव । मद्भक्तः मामेव भजतीति मद्भक्तो मद्भजनो भव । मां नमस्कुरु नमस्कारमपि मह्यमेव कुरु । यद्वा मद्याजी वेदोक्तैरेव स्वकर्मभिरौपासनाद्यश्वमेधान्तैर्मामेव परमेश्वरं यष्टुमाराधयितुं शीलमस्यास्तीति मद्याजी भव । स्वकर्मभिर्मामेव यज । मत्प्रीतये सर्वाणि कर्माणि कुर्वित्यर्थः । पुत्रादिकामनयैव परमेश्वरस्याराधनं श्रुतवतः परमपुरुषार्थासंभवात्कामराहित्येन भवितव्यमित्याशयेनाह-मन्मना इति । मयि मोक्षस्वरूप एव मनो यस्य स मन्मना मोक्षैककामो भव नतु पुत्रकामः पशुकामो राष्ट्रकामः स्वर्गकामो मह्लोककामश्च भवेत्यर्थः । स्वकर्मभिः परमेश्वरमेवाराधयतः ऋतुष्वग्नये स्वाहेत्यग्नादिषु देवतान्तरत्वबुद्धौ सत्यां परमेश्वरभक्तिर्विच्छिद्यते ततः सर्वत्र महुद्धिः कर्तव्येत्याशयेनाह-मद्भक्त इति । ऽब्रह्मा नारायणः शिवश्च नारायणःऽ इति, ऽतदेवाग्निस्तद्वायुस्तत्सूर्यस्तदु चन्द्रमाःऽ इति परमेश्वरस्यैव सर्वदेवतात्मकत्वश्रवणात्सर्वदेवतात्मकं मामेकमेव भजतीति मद्भक्तो भव । वह्नयादिषु सर्वत्र मद्बुद्ध्या सर्वात्मकं मामेकमेव भजेत्यर्थः । फलेषु कामत्यागेनाग्न्यादिष्वीश्वरत्वबुद्ध्या च रागद्वेषादिदोषा न संभवन्ति । तथाप्यहं ब्राह्मणो याजी पण्डित इत्याद्यभिमानलक्षणं कालुष्यं चित्तप्रसत्तिप्रतिबन्धकं त्वस्ति तन्निवर्तयितुमाह-मामिति । ऽईश्वरो जीवकलया प्रविष्टो भगवानितिऽ ऽवासुदेवः सर्वम्ऽ इति न्यायेन देहाभिमाननिवृत्तये सर्वभूतात्मकं मां सर्वत्र नमस्कुरु नतु केवलदारुपाषाणादिरूपमित्यर्थः । एवं साधनसंपत्त्या स्वकर्मणा मदाराधनतत्परस्त्वं मत्प्रसादाच्चित्तशुद्धिं प्राप्य संप्राप्तात्मतत्त्वविज्ञानः सन् मामेव त्रिविधपरिच्छेदशून्यं सच्चिदानन्दैकरसं परं ब्रह्मैष्यसि मद्भावं प्राप्स्यसि । सत्यं ब्रवीमि नात्र संदेहः कर्तव्यः । ते तवाह्मस्मिन्नर्थे प्रतिजाने प्रमाणं करोमि । यस्मान्मे  
+मम त्वमुत्तमभक्त्या प्रियोसि तस्मात्तव मद्भावापत्तौ संशयो नास्तीति प्रतिज्ञां करोमीत्यर्थः । श्रद्धाभक्तिभ्यां स्वकर्मभिर्मदाराधनमेव कुर्वाणो निरुक्तसाधनसंपन्नो मुमुक्षुः सत्वशुद्धिसंभावितात्मविज्ञानेन मद्भावं याति नास्त्यत्र संशय इति भगवति प्रतिज्ञां कृतवति सति कस्य ब्राह्मणस्य प्रामाणिकस्य योनिबीजशुद्धिमतो विश्वासो न स्यादत आरुरुक्षोर्मोक्षककामस्याकामनयेश्वरप्रीतये कर्मैवावश्यं कर्तव्यमिति सिद्धम् ।  
+एवमारुरुक्षोर्मोक्षार्थीभीश्वरैकशरणत्वेन कर्तव्यः कर्मयोग एवेति निर्धार्य त्वा रूढस्याविर्भूतात्मविज्ञानस्याप्रतिबद्धत्वसिद्धये सर्वकर्मसंन्यासपूर्वकं ज्ञाननिष्ठैव कर्तव्येति निर्धारयितुमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इतीति । इत्यनेन प्रकारेण ते तुभ्यं सर्वज्ञेन परमकारुणिकेन मया गुह्यात् मन्त्रयोगादिज्ञानादपि गुह्यतरं प्रत्यगभिन्नब्रह्मज्ञानमाख्यातम् । मयोपदिष्टमेतद्गीताशास्त्रमशेषेण विमृश्य पर्यालोच्य पश्चाद्यथेच्छसि तथा कुरु । एतस्मिन्नेवं पर्यालोचिते सति पुरावत्त्वदीयो मोहस्त्वां द्रष्टुं स्प्रष्टुं वा न पारयतीत्यर्थः ।  
+मदुक्तगीताशास्त्रस्यातिगम्भीरत्वेन येन केनाप्यशेषतः पर्यालोचयितुमशक्यत्वं पर्यालोच्य मन्दप्रज्ञेष्वतिकृपया स्वयमेव गीताशास्त्रार्थसारं संगृह्य प्रकाशयति—सर्वगुह्यतममिति त्रिभिः ।
 </details>
 </details>
 
@@ -142,6 +166,11 @@ the subjects dealt with; kuru, do; yatha icchasi tatha, as you like.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.63॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Thus hath knowledge, more hidden than what is generally called hidden been declared to thee by Me. Having fully reflected on it, do as thou wouldst.
 </details>
 </details>
 
@@ -240,6 +269,16 @@ Having thought it over, thou art free to act as thou wilt.
 reflecting over; एतत् this; अशेषेण fully; यथा as; इच्छसि (thou) wishest;
 तथा so; कुरु act.Commentary Thus has wisdom; more profound than all secrets; been declared to thee by Me. This teaching is well known as the Gita; the essence of all the Vedas. If anyone follows it and lives in the spirit of this teaching he will certainly attain supreme peace;
 highest knowledge and immortality. There is no doubt about this. I have revealed the mystery of this secret treasure to thee as thou art dear to Me; O Arjuna.It The teaching declared above. Reflect fully over everything that has been taught to thee.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thus has knowledge more secret than all secrets been declared to you by Me; reflect on it fully and act as you like.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus have I declared to you the knowledge more mysterious than any mystery. Ponder over it thoroughly, and then act as you like.
 </details>
 </details>
 

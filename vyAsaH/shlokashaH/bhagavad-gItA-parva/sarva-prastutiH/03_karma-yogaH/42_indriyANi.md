@@ -37,8 +37,10 @@ title = "42 इन्द्रियाणि"
 इत्य् अभिप्रायेणाह - ज्ञानविरोधिष्विति।  
 </details>
 
+
 ॥3.42॥  
 ज्ञान-विरोधे प्रधानानि **इन्द्रियाण्य् आहुः** -  
+
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -46,6 +48,7 @@ title = "42 इन्द्रियाणि"
 प्राधान्यम् एव विवक्षितं,  
 तच् च प्रकरणवशात् ज्ञान-विरोधापेक्षयेत्य् अभिप्रायेणोक्तञ् - ज्ञान-विरोधे प्रधानानीति।  
 </details>
+
 
 यत इन्द्रियेषु विषय-व्यापृतेष्व्  
 आत्मनि ज्ञानं न प्रवर्तते।  
@@ -56,6 +59,7 @@ title = "42 इन्द्रियाणि"
 सूक्ष्मत्व-दुर्ग्रहत्वादिभिः  
 इन्द्रियाणां प्राधान्यहेतुं विरोधित्व-प्रकारम् आह यत इति।  
 </details>
+
 
 **इन्द्रियेभ्यः परं मनः** -  
 इन्द्रियेषु उपरतेष्व् अपि  
@@ -73,6 +77,7 @@ title = "42 इन्द्रियाणि"
 ततो बाह्येन्द्रियोपरति-वेलायाम् अपि विरोधित्वाद्  
 अस्य तेभ्यः परत्वम्।  
 </details>
+
 
 **मनसस् तु परा बुद्धिः** -  
 मनसि विषयान्तरविमुखे ऽपि  
@@ -101,6 +106,7 @@ title = "42 इन्द्रियाणि"
 एवं च **मनसस् तु** इति तु-शब्दः शङ्का-निरासार्थः  
 एवं-विध-वैलक्षण्यार्थो वा।  
 </details>
+
 
 सर्वेषु बुद्धिपर्यन्तेषु उपरतेष्व् अपि  
 इच्छा-पर्यायः कामो रजःसमुद्भवो वर्तते चेत्  
@@ -133,6 +139,8 @@ title = "42 इन्द्रियाणि"
 रजस्-समुद्भवो वर्तयित्वेति पदाभ्यां कामस्याध्यवसायादि-निरपेक्षोत्पत्तिकत्व--  तद्-उपकरणत्व-लक्षणं वैषम्यं तु-शब्द-द्योतितं विवृतम्।  
 </details>
 
+
+
 तद् इदम् उच्यते  
 **यो बुद्धेः परतस् तु सः** इति  
 बुद्धेर् अपि यः परः  
@@ -152,6 +160,11 @@ title = "42 इन्द्रियाणि"
 <details><summary>आदिदेवानन्दः</summary>
 
 3.42 The senses are called the important obstacles of knowledge, because when the senses keep operating on their objects, the knowledge of the self cannot arise. 'The mind is higher than the senses': even if the senses are withdrawn, if the Manas (mind) ruminates over sense objects, knowledge of the self cannot be had. 'The intellect (Buddhi) is greater than the mind', i.e., even if the mind is indifferent to sense objects, a perverted decision by the intellect can obstruct the dawn of the knowledge of the self. But even if all of them upto the intellect are ietened from their activity, still when desire, identified with will, originating from Rajas, is operating, it by itself obstructs the knowledge of the self by inducing the senses etc., to operate in their fields. Thus it is said here: 'But what is greater than intellect is that.' What is greater than the intellect - is desire. Such is the sense of the last sentence here.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'The senses, they say, are the chief; manas,footnote{See note 3. p. 125.} even more than the senses; yet buddhifootnote{See note 2. p. 125.}, more than manasfootnote{See note 2. p. 123.} but that (saḥfootnote{This pronominal particle has been wrongly interpreted to mean 'Him' or 'Brahm' or 'ātma,' by other commentators, except Rāmānuja, whose interpretation, that it means lust or desire, is justified by the tenor of the subject-matter, which Gītā deals with just here. Cf: Dhammapāda, V-203, which says:—'Desire is the worst of diseases; if one knows that truly, that is Nirvāṇa.' Also read (61): The Quatrains of Omar Khayyam by E. H. Whinfield. M. A. 'Men's lusts like house-dogs, still the house distress, 2 'With clamour, barking for mere wantonness; 3 'Foxes are they, and sleep the sleep of hares; 4 'Crafty as wolves, as tigers pitiless.'}=kāma=lust) is even more than buddhifootnote{See note 2. p. 125.}.
 </details>
 </details>
 
@@ -298,6 +311,7 @@ the portion, 'is tu, however৷৷.buddheh, to the intellect'.-Tr.\]
 परा गतिरपि सैवेत्यर्थः। तदेतत्सर्वं यो बुद्धेः परतस्तु स इत्यनेनोक्तम्।
 </details>
 
+
 <details><summary>रामरायः - ४२</summary>
 
 इन्द्रियाणीति। साश्रयः शत्रुः साश्रयेणैव जिगीषुणा जय्य इत्यभिप्रायादाह— किमाश्रय इति। कः आश्रयो यस्य सः किमाश्रयः। इन्द्रियाणि पराण्याहुः किमपेक्षया? के आहुः? इत्याकाङ्क्षां पूरयन्नाह— देहमिति, पण्डिता इति च। पण्डिताः स्थूलदेहादिन्द्रियाणि पराण्याहुः। कोऽसौ स्थूलदेहः? अत आह— बाह्यमिति। बहिर्भवं बाह्यम् , करचरणादिमत्त्वेन बहिरुपलभ्य- मानमित्यर्थः। घटादिवदेकदेशस्थत्वादाह— परिच्छिन्नमिति। कथमिन्द्रियाणां परत्वं देहादस्माद्? अत आह— सौक्ष्म्येत्यादि। सौक्ष्म्यमन्तःस्थत्त्वं व्यापित्वं चेति हेतुत्रयं क्रमेण स्थूलबाह्यपरिच्छिन्नत्वप्रातिभट्यायोपात्तम्। स्थूलाद् बाह्यात् परिच्छिन्नाच्च देहात् सूक्ष्माणि अन्तर्भवानि व्यापकानि चेन्द्रियाणि पराणीत्यर्थः। इन्द्रियाणां देहापेक्षया व्यापकत्वं चानेकशरीरावस्थितत्वरूपम् , अनेककालावस्थितत्वरूपं वा। चक्षुःश्रोत्रयोस्तु गत्वा ग्राहकत्वेन सूर्यमण्डलभेरीदेशादिगमनोपयोगित्वरूपं च व्यापकत्वं बोध्यम्। आदिपदात् ज्ञानविषयाद् देहाज्ज्ञानकरणानीन्द्रियाणि पराणीत्याद्यूह्यम्। तथा पण्डिताः मनः इन्द्रियेभ्यः परमाहुः; इन्द्रियाणां मनोवश्यत्वाज्जाग्रत्कालमात्रव्यापृतत्वात् क्षणादेव देशान्तरलोकान्तरगमनाशक्तत्वान्मनोपेक्षयाऽपकृष्टत्वमिति बोध्यम्। मनसस्तु बुद्धिः परा; मनसः सङ्कल्पविकल्पात्मकत्वाद् बुद्धेर्निश्चयात्मकत्वाच्च मनसो बुद्धिवश्यत्वाच्च मनोपेक्षया बुद्धेरुत्कर्षः। यो बुद्धेरिति। यः सर्वान्तर इति शेषः। स तु बुद्धेः परत इत्यन्वयः। सर्वान्तरत्वमेवाह— सर्वदृश्येभ्य इति। देहादिभ्यो बुद्ध्यन्तेभ्यः सर्वेभ्यः दृश्येभ्यः अभ्यन्तरो मध्ये वर्तत इति नासावपूर्वोऽप्रकृतश्चेत्याह— यमिति। ‘एतैर्विमोहयत्येष ज्ञानमावृत्य देहिन’मिति श्लोकोक्तो देह्येवायमित्यर्थः। स आत्मा बुद्धेः परतः। प्रथमार्थे तसिः। परः इत्यर्थः। परत्वे हेत्वन्तरमाह— द्रष्टेति। द्रष्टा हि दृश्यादधिकः, घटादिभ्यो देवदत्त इव। बुद्धिस्तु दृश्या, अतस्तस्याः अधिक आत्मेति। एतेन श्लोकेनात्मनः सर्वान्तरत्वं सर्वद्रष्टृत्वं सर्वाधिकत्वं सर्वव्यापकत्वं सर्वसूक्ष्मत्वं चोक्तं भवति। 
@@ -317,6 +331,23 @@ the portion, 'is tu, however৷৷.buddheh, to the intellect'.-Tr.\]
 [^२_१९४]: ‘इन्द्रियाणि मनो बुद्धिः’ (४०) इति श्लोके। 
 
 [[१९४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+They say that the senses are superior; superior to the senses is mind; superior to mind is reason; one who is even superior to reason is He.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इन्द्रियाणीति । ऽइन्द्रियेभ्यः परा ह्यर्था ह्यर्थेभ्यश्च परं मनःऽ इत्याद्याः श्रुतय इन्द्रियाणि पराण्याहुः इन्द्रियाणि श्रोत्रादीनि पञ्च पञ्च कर्मेन्द्रियाणि च स्वापेक्षया जडं बाह्यं स्थूलं व्याप्यं कार्यं प्रवर्त्यं च यच्छरीरं तस्मात्प्रकाशकत्वान्तरत्वसूक्ष्मत्वप्रवर्तकत्वव्यापकत्वकारणत्वादिधर्मैः पराण्युत्कृष्टतराण्याहुर्वदन्ति । येन यः प्रकाश्यते प्रवर्त्यते च तत्तदपेक्ष्य व्यापकं सूक्ष्मं परं भिन्नं च भवति । यथाऽयसोऽयस्थो वह्निस्तथा देहमपेक्ष्येन्द्रियाणि देहतद्धर्मप्रकाशकत्वात्प्रवर्तकत्वाच्च पराणि भिन्नानि च भवन्तीत्यर्थः । तथेन्द्रियेभ्यो मनः प्रकाशकत्वादिधर्मेण परमुत्कृष्टं भिन्नं च भवति । इन्द्रियतद्धर्माणां प्रकाशकत्वान्मनः खल्वन्तस्थं सदिन्द्रियाणि तद्धर्मांश्च प्रकाशयति । ततो मनसस्तत्परत्वं भिन्नत्वं च युक्तमित्यर्थः । एवं मनसोऽपि प्रकाशकत्वादिधर्मैर्बुद्धिः परा भवति । बुद्ध्या खलु मनस्तद्धर्माश्च प्रकाश्यन्ते प्रवर्त्यन्ते च । ततस्तत्परत्वं भिन्नत्वं च बुद्धेः सिद्धमेव सूक्ष्मत्वान्तरत्वव्यापकत्वकारणत्वप्रवर्तकत्वप्रकाशकत्वादिधर्मैर्येः स्वयं सर्वतो व्याप्य बुद्ध्यादिस्थूलपर्यन्तं कार्यकारणसंधातं स्वसन्निधिमात्रेण प्रवर्तयन् तद्धर्मतत्कर्मतद्गुणतद्विकारांश्च सर्वान्विकारात्मना साक्षाज्जानाति प्रकाशयति स एव आत्मा बुद्धेः परतः परः सर्वस्मादुत्कृष्टतमः भिन्नश्च नित्यत्वात्सर्वज्ञत्वात्सर्वप्रकाशकत्वात्सर्वसाक्षित्वाच्च । ऽपुरुषात्न परं किंचित्ऽ इति श्रवणात् । यतएवं ततः सर्वस्मात्परं सर्वद्रष्टारमतएव देहेन्द्रियादिभ्यो भिन्नं सर्वप्रकाशकं चिदानन्दैकरसं सन्मात्रं परिपूर्णमेतमेव स्वात्मानं विजानीहीत्यर्थः ।  
+एवं बुद्ध्यादेर्दृश्यजातस्य द्रष्टारमात्मानं सन्मात्रमात्मत्वेनाधिगम्य तन्निष्ठया स्वशत्रोः कामस्य संसारहेतोर्निःशेषनिर्मूलनं कुर्विति कर्मयोगस्य मोक्षोपायभूतस्योपेयभूतया ज्ञाननिष्ठया संभाव्यमानः सर्वकामनिर्मोक एव मुक्तिरिति सूचयन् कर्मयोगमुपसंहरति---
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इन्द्रियाणीति । स्वग्राह्यदेहादिविषयेभ्यः चक्षुरादीनीन्द्रियाणि पराण्याहुः; पण्डिता इति शेषः । तद्ग्राहकत्वेन सूक्ष्मत्वात् तथेन्द्रियेभ्यः संकल्पविकल्पात्मकं मनः परमुत्कृष्टं मम चक्षुः पट्वित्यादिना चक्षुरादीन्द्रियग्राहकत्वेन तत्प्रवर्तकत्वेन च सूक्ष्मत्वात् । तथा मनसस्तु निश्चयात्मिका बुद्धिः परा; मनोगतसंकल्पादिवृत्तेः निश्चयपूर्वकत्वेन तच्चालकत्वेन तद्विलक्षणत्वेन च सुसूक्ष्मत्वात् । यः पुनः विषयजाततद्ग्राहकेन्द्रियतद्ग्राहकमनस्तद्ग्राहकबुद्धितद्वृत्तीनां भावाभावप्रकाशकत्वेन सर्वान्तरो भवति, स एव खलु ‘एतैर्विमोहयत्येष ज्ञानमावृत्य देहिनम्’ इति देहिशब्दार्थत्वेन प्रसिद्धः प्रत्यगात्मैव परामृश्यत इत्यर्थः ।  
+इन्द्रियादिनिग्रहपूर्वकं निष्कामकर्मानुष्ठानचित्तशुद्धिप्राप्यसर्वकर्मसंन्यासलक्षणप्रत्यगभिन्नब्रह्मज्ञानात् समूलं कामोन्मूलन‌ं भवतीत्युपसंहरति—
 </details>
 </details>
 
@@ -368,6 +399,11 @@ the portion, 'is tu, however৷৷.buddheh, to the intellect'.-Tr.\]
 इत्यस्य जीवात्मानं परमात्मनैकीकृत्येतिव्याख्यानं
 शब्दबाह्यमित्याशयवानात्मशब्दद्वयं व्याख्याति **आत्मानमि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+It is said that the senses are greater than the body; greater than the senses is the mind; greater even than the mind is Buddhi; that which is far greater than Buddhi is He.
+</details>
 </details>
 
 </div>
@@ -377,14 +413,29 @@ the portion, 'is tu, however৷৷.buddheh, to the intellect'.-Tr.\]
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥3.42 3.43॥ अत्र युक्तिं श्लोकद्वयेनाह +++(S omits श्लोकद्वयेन)+++ इन्द्रियाणीति। एवमिति। यत इन्द्रियाणि शत्रुलक्षणात् विषयात् अन्यानि तेभ्यश्चान्यत् मनः तस्मादपि बुद्धेर्व्यतिरेकः बुद्धेरपि यस्यान्यस्वभावत्वं स आत्मा। एवमिन्द्रियोत्पन्नेन क्रोधेन कथं मनसः बुद्धेरात्मनो वा क्षोभ इति पर्यालोचयेत् इत्यर्थः। रहस्यविदां त्वयमाशयः +++(N ह्ययमाशयः)+++ बुद्धेः यः परत्र वर्तते परोऽहंकारः सर्वमहम् इत्यभेदात्मा स खलु परमोऽभेदः। अत एव च परिपूर्णस्य खण्डनाभावात् न क्रोधादय उत्पद्यन्ते +++(S N उदयन्ते)+++। अतः परमहंकारं परमोत्साहं संविदात्मकं +++(K परोत्साहसंवि )+++ गृहीत्वा क्रोधमविद्यत्मानं शत्रु जहि इति।  
-  
-॥ शिवम्॥
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 3.42 See Comment under 3.43
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इन्द्रियाणि पराण्याहुरिन्द्रियेभ्यः परं मनः ।  
+मनसस्तु परा बुद्धिर्यो बुद्धेः परतस्तु सः ॥ ४७ ॥
+
+विषयाः शब्दादयस्तावदिन्द्रियद्वारेण सर्वस्य  
+कस्यचिदुपलभ्यतामुपगच्छन्ति, अतस्तदपेक्षया इन्द्रियाणि पराणि  
+तेभ्यः सूक्ष्माणि आहुः कथयन्ति तत्त्वविदः । नहि इन्द्रियाणि  
+शब्दादिवदुपलभ्यानि साक्षात् कस्यचित् । तेभ्यस्तथाविधेभ्यः  
+सूक्ष्मेभ्यः इन्द्रिभ्यो मनः तत्प्रवृत्तिनिवृत्तिकारणं सूक्ष्मतरम् ।  
+यथा इन्द्रियाणि कथंचित् गम्यन्ते, न तथा अतिचंचलं मनः ।  
+अथाविधात् च मनसो बुद्धिः परा सूक्ष्मेत्यर्थः । यथाहि मनः  
+कथंचित् गम्यते, न तथा  
+निर्विकल्पकप्रत्यक्षक्षणवर्त्यध्यवसायात्मिका बुद्धिः । तस्याश्च  
+एवंविधाया बुद्धेर्यः परतः परमसूक्ष्मत्वेन स्थितः,
 </details>
 </details>
 
@@ -470,6 +521,16 @@ from the sense-organs different is the mind; from the mind too the intellect is 
 इन्द्रियेभ्यः than the senses; परम् superior; मनः the mind; मनसः than the mind; तु but; परा superior; बुद्धिः intellect; यः who; बुद्धेः than the intellect; परतः greater; तु but; सः He.Commentary When compared with the physical body which is gross; external and limited; the senses are certainly superior as they are more subtle; internal and have a wider range of activity. The mind is superior to the senses; as the senses cannot do anything independently without the help of the mind. The mind can perform the functions of the five senses. The intellect is superior to the mind because it is endowed with the faculty of discrimination.
 When the mind is in a state of doubt; the intellect comes to its resuce.
 The Self; the Witness; is superior even to the intellect; as the intellect borrows its light from the Self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The senses are said to be superior (to their objects); superior to the senses is the mind; but superior to the mind is the intellect; while that which is superior to the intellect is the Self.
+</details>
+
+<details><summary>Telang</summary>
+
+It has been said, Great are the senses, greater than the senses is the mind, greater than the mind is the understanding. What is greater than the understanding is that.
 </details>
 </details>
 

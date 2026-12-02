@@ -29,6 +29,11 @@ title_full = "009 युधिष्ठिरका वानप्रस्थ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'For a little while, O Arjuna, concentrate thy attention and fix thy mind and hearing on thy inner soul. If thou listenest to my words in such a frame of mind, they will meet with thy approbation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तं तावदेकाग्रो मनःश्रोत्रेऽन्तरात्मनि ।  
@@ -53,6 +58,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Abandoning all worldly pleasures, I shall betake myself to that path which is trod by the righteous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +120,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall not, for thy sake, tread along the path thou recommendest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हित्वा ग्राम्यसुखाचारं तप्यमानो महत् तपः।  
@@ -155,6 +170,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou askest me what path is auspicious that one should tread alone, I shall tell thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीतवातातपसहः क्षुत्पिपासाश्रमक्षमः ।  
@@ -174,6 +194,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou dost not desire to ask me, I shall yet, unasked by thee, tell thee of it. Abandoning the pleasures and observance of men of the world, engaged in performing the austerest of penances, I shall wander in the forest, with the animals that have their home there, living on fruit and roots.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +225,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pouring libations on the: fire at due hours, and performing ablutions at morn and eve, I shall thin myself by reduced diet, and covering myself with skins, bear matted locks on my head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजिघ्रन्‌ पेशलान्‌ गन्धान् फुल्लानां वृक्षवीरुधाम्।  
@@ -220,6 +250,13 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Enduring cold, wind, and heat as also hunger and thirst and toil, I shall emaciate my body by penances as laid down in the ordinance. Charming to the heart and the ear, I shall daily listen to the clear strains of, cheerful birds and animals residing in the woods. I shall enjoy the fragrance of flower-burthened trees and creepers, and see diverse kinds of charming products that grow in the forest. I shall also see many excellent recluses of the forest.
+
+I shall not do the slightest injury to any creature, what need be said then of those that dwell in villages and towns? Leading a retired life and devoting myself to contemplation, I shall live upon ripe and unripe fruits and gratify the Pitris and the deities with offerings of wild fruits and spring water and grateful hymns. Observing in this way the austere regulations of a forest life, I shall pass my days, calmly awaiting the dissolution of my body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वानप्रस्थजनस्यापि दर्शनं कुलवासिनाम् ।  
@@ -239,6 +276,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, living alone and observing the vow of taciturnity, with my head shaved clean, I shall derive my sustenance by begging each day of only one tree. Smearing my body with ashes, and availing of the shelter of abandoned houses, or lying at the foot of trees, I shall live, casting off all things dear or hateful. Without indulging in grief or joy, and regarding censure and applause, hope and affliction, equally, and prevailing over every couple of opposites, I shall live casting off all the things of the world. Without conversing with anybody, I shall assume the outward form of a blind and deaf idiot, while living in contentment and deriving happiness from my own soul. Without doing the least injury to the four kinds of movable and immovable creatures, I shall behave equally towards all creatures whether mindful of their duties or following only the dictates of the senses. I shall not jeer at any one, nor shall I frown at anybody.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +307,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Restraining all my senses, I shall always be of a cheerful face.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +358,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without asking anybody about the way, proceeding along any route that I may happen to meet with, I shall go on, without taking note of the country or the point of the compass to which or towards which I may go.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पांसुभिः समभिच्छन्नः शून्यागारप्रतिश्रयः ।  
@@ -351,6 +403,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Regardless of whither I may proceed, I shall not look behind. Divesting myself of desire and wrath, and turning my gaze inwards, I shall go on, casting off pride of soul and body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मारामः प्रसन्नात्मा जडान्धबधिराकृतिः ।  
@@ -381,6 +438,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nature always walks ahead; hence, food and drink will somehow be accomplished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +494,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall not think of those pairs of opposites that stand in the way of such a life. If pure food in even a small measure be not obtainable in the first house (to which I may go), I shalt get it by going to other houses. If I fail to procure it by even such a round, I shall proceed to seven houses in succession and fill my craving. When the smoke of houses will cease, their hearth-fires having been extinguished, when husking-rods will be kept aside, and all the inmates will have taken their food, when mendicants and guests Will cease to wander, I shall select a moment for my round of mendicancy and solicit alms at two, three, or five houses at the most.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +555,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall wander over the earth, after breaking the bonds of desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +619,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Preserving equability in success and failure, I shall earn great ascetic merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधूमे न्यस्तमुसले व्यङ्गारे भुक्तवज्जने।  
@@ -576,6 +653,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall behave neither like one that is fond of life nor like one that is about to die. I shall not manifest any liking for life or dislike for death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलाभे सति वा लाभे समदर्शी महातपाः।  
@@ -601,6 +683,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If one strikes off one arm of mine and another smears the other arm with sandal-paste, I shall not wish evil to the one or good to the other. Discarding all those acts conducive to prosperity that one can do in life, the only acts I shall perform will be to open and shut my eyes and take as much food and drink as will barely keep up life. Without ever being attached to action, and always restraining the functions of the senses, I shall give up all desires and purify the soul of all impurities. Freed from all attachments and tearing off all bonds and ties, I shall live free as the wind. Living in such freedom from affections, everlasting contentment will be mine. Through desire, I have, from ignorance, committed great sins. A certain class of men, doing both auspicious and inauspicious acts here, maintain their wives, children, and kinsmen, all bound to them in relations of cause and effect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -722,6 +809,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the period of their life runs out, casting off their weakened bodies, they take upon themselves all the effects of their sinful acts, for none but the actor is burdened with the consequences of his acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीतरागश्चरन्नेवं तुष्टिं प्राप्स्यामि शाश्वतीम्।  
@@ -771,6 +863,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even thus, endued with actions, creatures come into this wheel of life that is continually turning like the wheel of a car, and even thus, coming thither, they meet with their fellow-creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +919,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, however, who abandons the worldly course of life, which is really a fleeting illusion although it looks eternal, and which is afflicted by birth, death, decrepitude, disease, and pain, is sure to obtain happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जन्ममृत्युजराव्याधिवेदनाभिरभिद्रुतम् ।  
@@ -846,6 +948,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When again, the very gods fall down from heaven and great Rishis from their respective positions of eminence who, that is acquainted with truths of causes (and effects) would wish to have even heavenly prosperity?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,6 +979,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Insignificant kings, having performed diverse acts relating to the diverse means of kingcraft (known by the means of conciliation, gift, &c.) often slay a king through some contrivance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा हि विविधं कर्म तत्तद् विविधलक्षणम्।  
@@ -896,6 +1008,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reflecting on these circumstances, this nectar of wisdom hath come to me. Having attained it, I desire to get a permanent, eternal, and unchangeable place (for myself). Always (conducting myself) with such wisdom and acting in this way, I shall, by betaking myself to that fearless path of life, terminate this physical frame that is subject to birth, death, decrepitude, disease, and pain.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

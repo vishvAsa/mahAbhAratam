@@ -62,6 +62,11 @@ title = "12 श्रेयो हि"
 (Aksara), is conducive to the well-being of the self. Better than the imperfect knowledge of the self, is perfect meditation on the self, as it is more conducive to the well-being of the self. More conducive than imperfect meditation (i.e., meditation unaccompanied with renunciation),
 is the activity performed with renunciation of the fruits. It is only after the annihilation of sins, through the performance of works accompanied by renounciation of fruits, that peace of mind is attained. When the mind is at peace, perfect meditation on the self is possible. From meditation results the direct realisation of the self. From the direct realisation of the self results supreme devotion. It is in this way that Atmanistha or devotion to the individual self becomes useful for a person who is incapable of practising loving devotion to the Supreme Being. And for one practising the discipline for attaining the self (Jnana Yoga) without acisition of perfect tranillity of mind, disinterested activity (Karma Yoga), including in it meditation on the self, is the better path for the knowledge of the self. \[Thus the steps are performance of works without desire for fruits, eanimity of mind, meditation on the self, self-realisation, and devotion to the Lord.\] Now Sri Krsna enumerates the attributes reired of one intent on performance of disinterested activity:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Next to (God-) devotion, (soul-) knowledge is preferable; next to (soul-) knowledge, (soul-) meditation is preferable; next to (soul-) meditation, surrender of work's fruit; from surrender follows peace.'
+</details>
 </details>
 
 </div>
@@ -332,6 +337,7 @@ Lord proceeds:
 स्तूयन्ते तद्वत्।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 श्रेय इति। अभ्यासाद् अनुष्ठानात् कर्मणां ‘मत्कर्मपरमो भवे’त्युक्तलक्षणाद् ज्ञानं शास्त्रार्थपाण्डित्यम् , आत्मानात्मपदार्थ- ज्ञानमिति यावत्। श्रेयः प्रशस्यतरं हि। हिः प्रसिद्धौ। ज्ञानाच्च तस्माद् ध्यानं विश्वरूपोपासनं विशिष्यते। ध्यानात् तस्मात् सर्वकर्मफलत्यागो विशिष्यते। यद्यपीश्वरार्थकर्मकरणाशक्तस्यैव फलत्यागो विहितस्तथापि फलत्यागः सर्वोत्कृष्ट एव। कुतः? त्यागाच्छान्तिरनन्तरम् त्यागादनन्तरमेव यस्माच्छान्तिः स्यात् , तस्मात् त्यागो विशिष्यते ज्ञानविशिष्टादपि ध्यानादिति। 
@@ -403,6 +409,28 @@ Lord proceeds:
 यद्वा ज्ञानयोगे प्रवृत्तस्य विदुषः यदा सर्वकामत्यागस्तदा ज्ञाननिष्ठापरिपाक इति ज्ञायते। अपरिपक्वज्ञानस्य सर्वकामत्यागा- सम्भवात्। ज्ञानस्य परिपाक आत्मतत्त्वसाक्षात्कार एव। तथा च त्यागादनन्तरं जातायाः शान्तेर्न त्याग एव हेतुः, किं तर्हि? त्याग- सहकृतं ज्ञानमेवेति न ‘तरति शोकमात्मविदि’ति श्रुतिविरोधः, नापि ज्ञानशान्त्योर्मध्ये त्यागाख्यस्य किञ्चित्कृत्यस्य कर्तव्यतेति। 
 
 अथवा त्यागादनन्तरमेव शान्तिर्भवेदिति न त्यागशान्त्योः कार्यकारणभावः। किं तर्हि? लक्ष्मणादनन्तरमेव शत्रुघ्नो जात इतिवज्ज्ञानादादौ त्यागो जातोऽनन्तरमेव शान्तिरिति ज्ञानत्यागयोरिव ज्ञानशान्त्योरपि कार्यकारणभाव इति। न चैवमपि ज्ञानशान्त्योर्मध्ये त्यागाख्यं किञ्चित्कर्तव्यमस्तीति वाच्यम् ; त्यागेनैव ज्ञानं परिपक्वमित्यनुमीयमानत्वात्। यथा ज्ञानादनन्तरं संसारोपरमस्याकर्तव्यत्वं, तथैव त्यागस्यापीति बोध्यम्। तस्माद् विदुषां यदैवात्मसाक्षात्कारस्तदैव सर्वकामप्रहाणम् , तदैव सर्वसंसारोपरमः, कामपूर्वत्वात् संसारस्येति स्थितम्॥१२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Better indeed is knowledge than practice; than knowledge is meditation more esteemed; than meditation the abandonment of the fruits of actions; on abandonment, Peace follows immediately.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+श्रेय इति । मुमुक्षोरभ्यासात्सर्वसंन्यासपूर्वकाद्यमनियमादिश्रमसाध्याच्छ्रवणाद्यभ्यासाज्ज्ञानं श्रवणमननसंभाविततियुशक्तिजन्यं ब्रह्मात्मकत्ववेदनलक्षणं श्रेयो हि मोक्षस्य श्रेष्ठतरं साधनं खल्विति हिशब्दः सर्वशास्त्रप्रसिद्धिद्योतनार्थः । ज्ञानात् सप्रतिबन्धकात् प्रतिबन्धप्रवृत्तिकारणं ध्यानं सजातीयप्रत्ययावृत्तिलक्षणं विशिष्यते जन्मादिहेतोरविद्याकामसंकल्पादिप्रतिबन्धस्य निवर्तकत्वाद्विशिष्टतरं भवति । निरुक्तलक्षणाद्ध्यानात्कर्मफलत्यागो विशिष्यते मनोनैश्चल्यस्यातिदुर्लभत्वाद्विपरीतप्रत्यय निवारणस्याप्यतिदुष्करत्वान्नित्यनिरन्तरप्रयत्नै कसाध्यत्वाच्च ध्यानं महत्तरक्लेशसाध्यं यतस्ततो यथाशक्ति कृतानां कर्मणां फलपरित्यागस्तु निरुक्तश्रमरहितत्वेन मोक्षं प्रत्यन्तरङ्गसाधनत्वेन च ध्यानाद्विशिष्टतरो भवति कामनाशकत्वधर्मस्योभयत्र तुल्यत्वेऽप्युक्तश्रमरहितत्वेन ततः श्रेष्ठतरो भवति । यदनुष्ठानादनन्तरमुत्तरकाल एव तदनुष्ठातुः सर्वकर्मसंन्यासवत । नियताचित्तस्य कामसंकल्पादिदोषनिर्मुक्तस्य शुद्धबुद्धेः कर्मयोगिनः संसारोपशमो मोक्षः सिद्ध्यतीत्यर्थः । ननु कर्मफलत्यागादेव मोक्षे सिद्धे ऽतरति शोकमात्मवित्ऽ ऽतमेवं विद्वानमृत इह भवति । नान्यः पन्था विद्यतेऽयनायऽ इत्यादिवहुश्रुतिविरोधो ज्ञानान्मुक्तिरिति सर्वशास्त्रज्ञसमयविरोधश्च स्यादितिचेन्न । त्यागाच्छान्तिरनन्तरमित्यस्य वाक्यस्य कर्मफलत्यागस्तुतिपरत्वात् । स्तुतेः प्रवृत्तिप्ररोचनार्थत्वाच्च ।
+
+अथ चित्तं समाधातुमित्यारभ्य मुमुक्षोरतिमन्दप्रज्ञस्याभ्यासेऽपीश्वरोद्देशेन कर्तव्ये कर्मण्यप्यशक्तस्य चित्तशुद्धिसाधनत्वेन करणीयतया कर्मफलत्यागस्य विधानादस्यैव मुख्यत्वे प्राथम्येनैव निर्देशप्रसङ्गात् ऽमत्कर्मकृन्मत्परमःऽ इत्यादिसार्धनपञ्चकविधानवैयर्थ्यापत्तेश्च ऽआत्मा वा अरे द्रष्टव्यःऽ इत्यात्मसाक्षात्कारमुद्दिश्य श्रवणादिविधेरानर्थक्यप्रसङ्गाच्च । ततः कर्मफलत्यागस्तुतिरेवैषा । ब्रह्मण्यर्पितेषु सत्सु कर्मसु पुनस्तत्र तत्फले च संकल्पः कामोऽपि न संभवति तदनुदय एव चित्तस्य शुद्धिरुतया सकृदुपदेशादेव ज्ञानं तेन मोक्षः सिध्यतीत्युपायेन मूढतमं स्वार्थे कर्मणि प्रवर्तयितुं कर्मफलत्यागः स्तूयते श्रेयो हीत्यादिना । ततो नात्र श्रुतिविरोधो नापि समयविरोधश्च । यद्वा ऽमय्येव मन आधत्स्वऽ इत्यारभ्य ऽसर्वकर्मफलत्यागं ततः कुरु यतात्मवान्ऽ इत्यन्तेन ग्रन्थेन मुमुक्षूणां चित्तशुद्धेः परमकारणमधिकारिभेदेन गुरुल्लध्वादिभेदभिन्नं सगुणोपासनं कर्तव्यत्वेन प्रतिपाद्याथुना सगुणोपास्त्या परिशुद्धबुद्धेस्तदुपास्तेः फलभूतमक्षरोपासनं कर्तव्यमिति बोधयितुं तदुपासनस्य श्रवणादेरुत्तरोत्तरस्योत्कृष्टत्वं प्रतिपादयति— श्रेयोहीति । मुमुक्षोः परिशुद्धात्मनस्त्वभ्यासः श्रवणाद्यभ्यासः श्रेयान् सगुणोपासनेभ्यः सर्वेभ्यः श्रेष्ठो भवति ऽज्ञानादेव तु कैवल्यम्ऽ इति श्रुत्यैव तुशब्देनेतरव्यावृत्तिपूर्वकं ज्ञानस्यैव साक्षान्मोक्षकारणत्वावधारणात् ।
+
+तत्सिद्धेः प्रकृष्टं कारणं श्रवणादिरेव ज्ञानहेतोः श्रवणादेरभावे पूर्वोपासनानैष्फल्यमेव यतस्ततो युक्तं श्रवणाद्यभ्यासस्य तेभ्यः श्रेयस्त्वं स एव मोक्षैककामस्य शुद्धात्मनः सर्वकर्मसंन्यासपूर्वकं कर्तव्य इति श्रेय इत्युक्त्या बोधितं भवति । ऽआत्मा वा अरे द्रष्टव्यःऽ ऽसोऽन्वेष्टव्यःऽ इति ऽसंन्यस्य श्रवणं कुर्यात्ऽ इत्यादि श्रुतिस्मृतिप्रसिद्धिद्योतनार्थो हिशब्दः । अभ्यासाच्छ्रवणाद्यभ्यासाज्ज्ञानं तज्जन्यं ब्रह्मात्मैकत्वग्राहकं श्रेयस्ततः श्रेष्ठतरं ज्ञानानुत्पत्तावभ्यासस्य निःफलत्वायुक्तं ज्ञानस्य ततः श्रेष्ठतरत्वम् । अत्रापि श्रेय इत्युक्त्या बहूनां ब्रह्मविदां सन्निधौ बहुधा श्रुत्वावश्यं ज्ञानं संपादनीयमिति बोधितं भवति । तस्माज्ज्ञानादपि सप्रतिबन्धात्तन्निवृत्तिकारणं ध्यानमुक्तलक्षणं विशिष्यते । ऽततस्तु तं पश्यति निष्कलं ध्यायमानःऽ इति श्रवणाद्ध्यानस्याप्रतिबन्धसाक्षात्कारहेतुत्वायुक्तं ज्ञानाद्विशिष्टत्वम् ध्यानात्कर्मफलत्यागः प्रत्यग्वृत्तेर्वासनायाः कर्मत्वेन यत्फलति दृश्यजातं तत्कर्मफलमित्युच्यते, तस्य त्यागः नित्यनिरन्तरनिर्विकल्पकसमाधिनिष्ठयाऽदर्शनं बहिरन्तः सर्वत्र सर्वथा ब्रह्ममात्रोपलम्भः कर्मफलत्यागो ध्यानाद्विशिष्यते । ऽयत्र त्वस्य सर्वमात्मैवाभूत्ऽ इति श्रवणान्निरवशेषितसर्वविशेषत्वात्कर्मफलत्यागस्य त्रिपुटिमतो ध्यानाद्विशिष्टत्वं युक्तं त्यागात्सर्वकर्मफलत्यागान्निर्विकल्पकसमाधेर्निःशेषविनष्टविपरीतवासनाग्रन्थेर्विदुषस्त्वनन्तरमेतद्देहपातानन्तरमेव शान्तिरात्यन्तिकसंसारोपशमो ब्रह्मात्मनावस्थानलक्षणं विदेहकैवल्यं सिध्यतीत्यर्थः ।
+
+उभयत्रापि विशिष्यत इत्युक्त्या मोक्षैककामस्य ज्ञानस्याप्रतिबद्धत्वसिद्धये सविकल्पको निर्विकल्पश्च समाधिरवश्यं कर्तव्य इति बोधितं भवति । निरुक्तशान्तिलक्षणं ब्रह्मभावं विदेहकैवल्यं प्राप्तुमिच्छया यस्त्वद्वेष्टृत्वादिधर्मसंपन्नो भूत्वा ब्रह्मनिष्ठायामेव तिष्ठति स एव मद्भक्तो मम प्रिय इति ब्रह्मविदं स्तौति यतीनां सम्यग्ज्ञानसिद्धये ब्रह्मनिष्ठा कर्तव्येति सूचयितुं सप्तभिः—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+श्रेय इति । ज्ञानरहितात्केवलाभ्यासात् शास्त्रजन्यं ज्ञानं श्रेयः । हिशब्दो वैशिष्ट्यद्योतकः । केवलशास्त्रजन्यज्ञानात् ज्ञानविशिष्टं ध्यानं विशिष्यते । ज्ञानवत्कृतध्यानादपि कर्मफलत्यागो विशिष्यते । एवं सर्वकर्मफलत्यागादनन्तरमेव संसारस्य शान्तिरूपशमो भवति । श्रेयो हि ज्ञानमित्याद्युत्तरोत्तरवैशिष्ट्योपदेशेन कर्मफलत्यागः स्तूयते । ऽअथ चित्तं समाधातुम्ऽ इत्यादिसाधनानुष्ठानाशक्तपुरुषानुष्ठेयत्वेन श्रुतत्वात् स्तुतेः प्ररोचनार्थत्वात् । वस्तुतस्तु ऽयदा सर्वे प्रमुच्यन्ते कामा ये ऽस्य हृदि श्रिताःऽ इत्यादिश्रुत्यनुरोधेन सर्वकर्ममूलसर्वकामप्रहाणतः संसारशान्तिलक्षणामृतत्वं संभवति । न हि त्यक्तसर्वकामाणां कर्मयोग उपपद्यते यतस्ते प्राप्नुवन्ति मामेवेति निष्कलब्रह्मभक्तनिष्ठानां कैवल्यावाप्तौ स्वातन्त्र्यम् । तेषामहं समुद्धर्तेत्यादिनेतरेषामीश्वरपरतन्त्रत्वं दर्शितम् । अतः तदर्जुनप्ररोचनार्थमिति सिद्धम् ।  
+सकलब्रह्मनिष्ठानां तत्प्राप्तौ साधनमुक्त्वा निष्कलब्रह्मनिष्ठानां संन्यासिनां धर्मपूगमुपन्यस्यति - अद्वेष्टेत्यादिभिरष्टभिः ।
 </details>
 </details>
 
@@ -500,6 +528,11 @@ Lord proceeds:
 केवलत्यागस्तुतिर्युक्ता। ध्यानस्य ध्यानान्तराधिक्ये तत्साहाय्यस्य
 हेतुत्वेनोक्तत्वादित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Better indeed is wisdom than constant practice; Dhyana (contemplation) surpasses knowledge; than Dhyana, the renunciation of the fruit of action; than renunciation, (the direct realisation); then Peace.
+</details>
 </details>
 
 </div>
@@ -527,6 +560,7 @@ Lord proceeds:
 
 The same purport is summed up -
 
+
 12.12 Sreyah etc. Knowledge in the form of entering into \[the Lord\] is superior to practice; for practice bears that result. 
 
 Due to the entering into the Lord, the meditation i.e., getting absorbed in the Bhagavat, becomes pre-eminent i.e., attains superiority, because of the achievement of what is desired. 
@@ -536,6 +570,50 @@ When meditation i.e., getting absorbed in the Bhagavat is accomplished, then it 
 When renunciation of fruits of actions is achieved, there arises an uninterrupted peace. 
 
 Therefore, being the root of all \[these\], the knowledge a'one, in the form of fixing the mind in the Lord is important.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+श्रेयो हि ज्ञानमभ्यासाज्ज्ञानाद्ध्यानं विशिष्यते ।  
+ध्यानात् कर्मफलत्यागस्त्यागाच्छान्तिरनन्तरा ॥ १२ ॥
+
+हिशब्दो हेतौ । यस्मादेवं विधो व्याख्यातक्रम इह  
+विवक्षितः, तस्मात् मत्प्राप्तये सर्वकर्मफलत्यागं  
+योग्यतातिशयवशात् सुकरतरं त्वं कुरु, इति  
+पूर्वापरयोर्वाक्ययोः संबन्धः । कीदृशः क्रमः । इह  
+ज्ञानं यथोक्तया उपपत्त्या सर्वभावानां  
+परब्रह्मरूपतावगमः, तत् अभ्यासात् अभ्यासयोगात् पूर्वोक्तात्  
+श्रेयः सुकरत्वात् प्रशस्यतरम् । अभ्यासयोगो हि  
+सर्वविषयप्रतिषेधक्रमेण चित्तवृत्तीनां निरोधे यत्नः । स च  
+यथोक्तज्ञानलब्धप्रतिष्ठबुद्ध्यधिकारिविषयः । ततः  
+प्रतिष्ठितबुद्ध्यधिकारिविषयं ज्ञानं तदपेक्षया  
+सुकरत्वात् श्रेयः उक्तम् । अत एव  
+अभ्यासयोगिनामव्यक्तासक्तचेतसामधिकतरः क्लेश इति  
+प्रागुक्तम् । एवं विधाच्च ज्ञानात् ध्यानं  
+ज्ञाननिश्चितोपेयवस्तुचिन्तनं विशिष्यते सुकरत्वादतिरिच्यते ।  
+तस्य हि ज्ञानापेक्षया  
+तत्त्वसाक्षात्कारप्रवृत्तेर्विशिष्टोऽधिकारी, तद्विषयत्वेन एव  
+तस्य सुकरत्वम् । एवंविधाच्च ध्यानात् कर्मफलत्यागः  
+विशिष्यते, यतो घटमानावस्थोऽसौ तादृग्ध्यानलक्षणे हि  
+कर्मणि व्यतिरेकबुद्धिः स्फुरत्येव । तदधिकार्यपेक्षया त्यागः  
+सिद्ध्यवस्थाधिकारिविषयस्तादृशस्य एव सुकर इति ध्यानात्  
+कर्मफलत्यागो विशिष्यते इति उक्तम् । यस्मात् नेह एवं विधस्त्यागो  
+विवक्षितः, यस्य नाहं कर्ता न मे कर्मफलेन संबन्धः
+
+प्. २७३) इति प्रलापमात्रेण निष्पत्तिः, किन्तु  
+व्यतिक्रान्ताभ्यासादिपूर्वावस्थासिद्धयोगिविषयं  
+सर्वभावानां परब्रह्मस्वरूपे नित्यमनुभवात् व्यतिरिक्तस्य  
+फलस्य अदर्शनमेव त्याग उच्यते । अत एव आह  
+त्यागाच्छान्तिरनन्तरा इति । शान्तिः  
+संकल्पविकल्पक्षोभप्रक्षयादद्वयचिन्मात्रस्वरूपे  
+परमात्मनि एव भगवति अहमित्यभेदेन निरुपप्लवा संविदो  
+विश्रान्तिः । तस्यास्त्यागस्य च न अस्ति अन्तरं व्यवधानं; य एव  
+त्यागः, सैव शान्तिरीश्वरसमापत्तिलक्षणा सिद्धिरिति त्यागात्  
+शान्तिरनन्तरा, इति उक्तम् । अनन्तरमिति पाठे क्रियाविशेषणत्वेन  
+एष एव अर्थो बोद्धव्य इति ॥ १२ ॥
+
+अथ ईदृशस्य त्यागिनः परसाम्यसमापन्नसंविदात्मभूतस्य  
+भक्तस्य लक्षणमाह -
 </details>
 </details>
 
@@ -622,6 +700,16 @@ meditation becomes pre-eminent; from meditation issues the renunciation of fruit
 ध्यानात् than meditation; कर्मफलत्यागः the renunciation of the fruits of actions; त्यागात् from renunciation; शान्तिः peace; अनन्तरम्
 immediately.Commentary Theoretical or indirect knowledge of Brahman gained from the scriptures is better than the practice (of restraining the modifications of the mind or worship of idols or selfmortification for the purpose of control of the mind and the senses) accompained with ignorance. Meditation is better than theoretical knowledge. Renunciation of the fruits of actions is bettern than meditation. Renunciation of the fruits of all actions as a means to the attainment of supreme peace or Moksha is merely eulogised here by the declaration of the superiority of one over the other to encourage Arjuna (and other spiritual aspirants)
 to practise Nishkama Karma Yoga; to create a strong desire in them to take up the Yoga of selfless action; in the same manner as by saying that the ocean was drunk by the Brahmana sage Agastya even the Brahmanas of this age are extolled because they are also Brahmanas.Desire is an enemy of peace. Desire causes restlessness of the mind. Desire is the source of all human miseries; sorrows and troubles. Stop the play of desire through discrimination; dispassion and eniry into the nature of the Self then you will enjoy supreme peace.Renunciation of the fruits of actions; is prescribed for the purification of the aspirants heart. It annihlates desire; the enemy of wisdom. The sage; too; renounces the fruits of actions. It has become natural to him to do so.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Knowledge is superior to (mere) practice, meditation is superior to knowledge, superior to meditation is renunciation of the fruit of action, from renunciation results peace immediately.
+</details>
+
+<details><summary>Telang</summary>
+
+For knowledge is better than continuous meditation; concentration is esteemed higher than knowledge; and the abandonment of fruit of action than concentration; from (that) abandonment, tranquillity soon (results).
 </details>
 </details>
 

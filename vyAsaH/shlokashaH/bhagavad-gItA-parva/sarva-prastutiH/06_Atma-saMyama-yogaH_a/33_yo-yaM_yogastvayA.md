@@ -43,6 +43,11 @@ title = "33 योऽयं योगस्त्वया"
 
 6.33 Arjuna said This Yoga as explained by you consists in maintaining eality of vision everywhere, viz., i) among themselves which have been so far known to be of different kinds such as gods and men, and ii) between the individual selves and the Supreme, in so far as (a) all the selves are of the same form of knowledge, and (b) in so far as the individual self (i.e., the released soul) and the Supreme are alike free from Karma. I do not see how this Yoga can be steadily established in my mind, fickle as the mind is.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+What this sameness-seeing yoga (or doctrine of meditation) is, that thou hast expounded, Madhusūdana!footnote{See note 4, p. 18.}, I do not, from heedlessness, understand the exact nature of.’
+</details>
 </details>
 
 </div>
@@ -107,11 +112,29 @@ mind, which is well known.
 चञ्चलत्वात् मनस इति शेषः।
 </details>
 
+
 <details><summary>रामरायः - ३३</summary>
 
 य इति। साम्येन समत्वेनोपलक्षित इति शेषः। सर्वत्र समदर्शनरूपो योग इत्यर्थः। चञ्चलत्वादिति। कस्येत्यत आह— मनस इति। मनसश्चञ्चलत्वादेतस्य स्थिरां स्थितिमहं न पश्यामीत्यन्वयः॥३३॥
 
 [[३४७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+This Yoga in equanimity, taught by Thee, O Destroyer of Madhu,—I see not its steady continuance, because of the restlessness (of the mind).
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+य इति । ‘योगी युञ्जीत सततम्’ इत्यादिना मुमुक्षोर्यतेः कैवल्यार्थिनः कर्तव्यत्वेन योऽयं ध्यानयोगः साम्येन साधारण्येन त्वया प्रोक्तः नतु मनोनिरोधनसाधननिरूपणपूर्वकं विशेषेणोक्त इत्यर्थः । ततो मनसश्चञ्चलत्वादेतस्य प्रतिपादितस्य योगस्य स्थिरां निश्चलां स्थितिं निष्ठामहं न पश्यामि । ब्रह्मण्यान्तःकरणस्थिरीभावस्य साधनमहं न जानामीत्यर्थः ।  
+यदुक्तं तदेव सविशेषं विस्पष्टयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यो ऽयमिति । हे मधुसूदन ! त्वया साम्येन यो ऽयमात्मौपम्येन सर्वप्राणिसमभावयोगः प्रोक्तः, तस्य साम्ययोगस्य स्थिरां दीर्घकालां स्थितिं न पश्यामि । कस्मात् ? मनसश्चञ्चलत्वात् ।  
+मनश्चाञ्चल्यमेव स्पष्टयति—
 </details>
 </details>
 
@@ -133,6 +156,11 @@ mind, which is well known.
 चञ्चलत्वादित्यस्यान्यो धर्मी न प्रतीयतेऽतो योग एव सम्बध्यते। तथा च
 साध्याविशिष्टतेत्यत आह **मनस** इति। एतच्चोत्तरवाक्यादवगम्यत इति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: This Yoga with this notion of equality which has been described by Thee, O Madhusudana,—of this I cannot see the permanency, it being changeable (restless.)
+</details>
 </details>
 
 </div>
@@ -142,12 +170,21 @@ mind, which is well known.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥6.33 6.34॥ योऽयमिति। चञ्चलमिति। यः अयम् इति परोक्षप्रत्यक्षवाचकाभ्यामेवं सूच्यते भगवदभिहितानन्तरोपायपरम्परया स्पुटमपि प्रत्यक्षनिर्दिष्टमपि ब्रह्म मनसः चाञ्चल्यदौरात्म्यात् सुदूरे वर्तते+++(N. सुदूरीक्रियते)+++ इति परोक्षायमाणम्। प्रमथ्नाति दृष्टादृष्टे बलवत् शक्तम्। दृढं दुष्टव्यापारात्+++(N द्रष्ट्व्यापारात्)+++ वारयितुम् अशक्यम्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.33 See Comment under 6.34
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ सम्प्रति अननुभूतत्वादस्य सर्वसाम्यप्रतिपत्तिफलस्य  
+समाधेरसम्भाव्यतां मन्यमानोऽर्जुन आह -
+
+योऽयं योगस्त्वया प्रोक्तः साम्येन मधुसूदन ।  
+एतस्याहं न पश्यामि चञ्चलत्वात् स्थितिं पराम् ॥ ३४ ॥
 </details>
 </details>
 
@@ -222,6 +259,17 @@ mind, which is well known.
 साम्येन by eanimity; मधुसूदन O slayer of Madhu; एतस्य its; अहम् I; न
 not; पश्यामि see; चञ्चलत्वात् from restlessness; स्थितिम् continuance;
 स्थिराम् steady.Commentary As the mind is restless; impetuous and unsteady I find it difficult to practise this Yoga of eanimity declared by Thee. O my Lord; I cannot have steady concentration of the mind; as it wanders here and there in the twinkling of an eye.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: For this Yoga that you have described as equanimity, O slayer of Madhu (Sri Krishna), I do not see any permanence, owing to restlessness (of the mind).
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+I cannot see, O destroyer of Madhu! (how) the sustained existence (is to be secured) of this devotion by means of equanimity which you have declared-in consequence of fickleness.
 </details>
 </details>
 

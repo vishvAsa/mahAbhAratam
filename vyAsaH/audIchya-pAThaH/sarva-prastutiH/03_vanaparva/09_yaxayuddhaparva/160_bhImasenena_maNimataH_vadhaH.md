@@ -31,6 +31,11 @@ title_full = "160 पाण्डवोंका आर्ष्टिषेण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "How long did my great grandsires, the highsouled sons of Pandu of matchless prowess, dwell in the Gandhamadana mountain?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्ष्टिषेणाश्रमे तस्मिन् मम पूर्वपितामहाः।  
@@ -58,6 +63,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! गन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And what did those exceedingly powerful ones, gifted with manliness, do? And what was the food of those high-souled ones, when those heroes of the worlds dwelt (there)? O excellent one, do thou relate all about this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कानि चाभ्यवहार्याणि तत्र तेषां महात्मनाम्।  
@@ -83,6 +93,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! गन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou describe the prowess of Bhimasena, and what that mighty-armed one did in the mountain Himalayan.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +125,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! गन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surely, O best of Brahmanas, he did not fight again with the Yakshas. And did they meet with Vaisravana?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न खल्वासीत् पुनर्युद्धं तस्य यक्षैर्द्विजोत्तम।  
@@ -130,6 +150,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! गन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Surely, as Arshtishena said, the lord of wealth cometh thither. All this, O thou of ascetic wealth, I desire to hear in detail. Surely, I have not yet been fully satisfied by hearing about their acts."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +182,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! गन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Having heard from that one of incomparable energy, (Arshtishena), that advice conducive to their welfare, those foremost of the Bharatas, began to behave always accordingly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदात्महितं श्रुत्वा तस्याप्रतिमतेजसः ॥ ७ ॥  
@@ -177,6 +207,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those best of men, the Pandavas, dwelt upon the Himavan, partaking of the food eaten by the Munis, and luscious fruit, and the flesh of deer killed with unpoisoned shafts and various kinds of pure honey.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +242,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Living thus, they passed the fifth year, hearing to various stories told by Lomasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा निवसतां तेषां पञ्चमं वर्षमभ्यगात्।  
@@ -226,6 +266,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lord, saying, 'I shall be present when occasion ariseth,' Ghatotkacha, together with all the Rakshasas, had ere this already gone away. Those magnanimous ones passed many months in the hermitage of Arshtishena, witnessing many marvels.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +312,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as the Pandavas were sporting there pleasantly, there came to see them some complacent vow-observing Munis and Charanas of high fortune, and pure souls.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैस्तत्र विहरद्भिश्च रममाणैश्च पाण्डवैः।  
@@ -287,6 +337,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those foremost of the Bharata race conversed with them on earthly topics.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजग्मुः पाण्डवान् द्रष्टुं शुद्धात्मानो यतव्रताः।  
@@ -306,6 +361,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it came to pass that when several days has passed, Suparna all of a sudden carried off an exceedingly powerful and mighty Naga, living in the large lake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +406,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thereupon that mighty mountain began to tremble, and the gigantic trees, break. And all the creatures and the Pandavas witnessed the wonder. Then from the brow of that excellent mountain, the wind brought before the Pandavas various fragrant and fair blossoms. And the Pandavas, and the illustrious Krishna, together with their friends, saw those unearthly blossoms of five hues.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +476,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as the mighty-armed Bhimasena was seated at ease upon the mountain, Krishna addressed him, saying, 'O best of the Bharata race, in the presence of all the creatures, these flowers of five hues, carried by the force of the wind raised by Suparna, are falling in amain on the river Aswaratha. In Khandava thy high-souled brother, firm in promise, had baffled Gandharvas and Nagas and Vasava himself, and slain fierce Rakshasas, and also obtained the bow Gandiva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुपर्णानिलवेगेन श्वसनेन महाचलात् ।  
@@ -445,6 +515,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou also art of exceeding prowess and the might of thy arms is great, and irrepressible, and unbearable like unto the might of Sakra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तवापि सुमहत् तेजो महद् बाहुबलं च ते।  
@@ -464,6 +539,13 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bhimasena, terrified with the force of thy arms, let all the Rakshasas betake themselves to the ten cardinal points, leaving the mountain. Then will thy friends be freed from fear and affliction, and behold the auspicious summit of this excellent mountain furnished with variegated flowers. O Bhima, I have for long cherished this thought in my mind,--that protected by the might of thy arms, I shall see that summit.'
+
+"Thereupon, like a high-mettled bull that hath been struck, Bhimasena, considering himself as censured by Draupadi, could not bear (that).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +643,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that Pandava of the gait of a lion or a bull, and graceful, and generous, and having the splendour of gold, and intelligent, and strong, and proud, and sensitive, and heroic, and having red eyes, and broad shoulders, and gifted with the strength of mad elephants, and having leonine teeth and a broad neck, and tall like a young sala tree, and highsouled, and graceful in every limb, and of neck having the whorls of a shell and mighty-armed, took up his bow plaited at the back with gold, and also his sword.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोहिताक्षः पृथुव्यंसो मत्तवारणविक्रमः ।  
@@ -612,6 +699,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And haughty like unto a lion, and resembling a maddened elephant, that strong one rushed towards that cliff, free from fear or affliction. And all the creatures saw him equipped with bows and arrows, approaching like a lion or a maddened elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स केसरीव चोत्सिक्तः प्रभिन्न इव वारणः।  
@@ -632,6 +724,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And free from fear or affliction, the Pandava taking his mace, proceeded to that monarch of mountains causing the delight of Draupadi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं मृगेन्द्रमिवायान्तं प्रभिन्नमिव वारणम्।  
@@ -651,6 +748,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And neither exhaustion, nor fatigue, nor lassitude, nor the malice (of others), affected that son of Pritha and the Wind-god.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -697,6 +799,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having arrived at a rugged path affording passage to one individual only, that one of great strength ascended that terrible summit high as several palmyra palms (placed one upon another).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेकायनमासाद्य विषमं भीमदर्शनम् ।  
@@ -722,6 +829,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having ascended that summit, and thereby gladdened Kinnaras, and great Nagas, and Munis, and Gandharvas, and Rakshasas, that foremost of the Bharata line, gifted with exceeding strength described the abode of Vaisravana, adorned with golden crystal palaces surrounded on all sides by golden walls having the splendour of all gems, furnished with gardens all around, higher than a mountain peak, beautiful with ramparts and towers, and adorned with door-ways and gates and rows of pennons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सकिन्नरमहानागमुनिगन्धर्वराक्षसान् ।  
@@ -741,6 +853,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the abode was graced with dallying damsels dancing around, and also with pennons waved by the breeze.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +918,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with bent arms, supporting himself on the end of his bow, he stood beholding with eagerness the city of the lord of treasures. And gladdening all creatures, there was blowing a breeze, carrying all perfumes, and of a balmy feel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विलासिनीभिरत्यर्थं नृत्यन्तीभिः समन्ततः ।  
@@ -846,6 +968,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there were various beautiful and wonderful trees of diverse hues resounding with diverse dulcet notes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोदयन् सर्वभूतानि गन्धमादनसम्भवः ।  
@@ -867,6 +994,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at that place the foremost of the Bharatas surveyed the palace of the Lord of the Rakshasas scattered with heaps of gems, and adorned with variegated garlands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -897,6 +1029,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And renouncing all care of life the mighty-armed Bhimasena stood motionless like a rock, with his mace and sword and bow in his hands. Then he blew his shell making the down of his adversaries stand erect; and twanging his bow-string, and striking his arms with the hands he unnerved all the creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदाखड्‌गधनुष्पाणिः समभित्यक्तजीवितः ।  
@@ -919,6 +1056,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereat with their hairs standing erect, the Yakshas and Rakshasas began to rush towards the Pandavas, in the direction of those sounds. And taken by the arms of the Yakshas and Rakshasas the flamed maces and clubs and swords and spears and javelins and axes, and when, O Bharata, the fight ensued between the Rakshasas and Bhima, the latter by arrows cut off the darts, javelins and axes of those possessing great powers of illusion, and he of exceeding strength with arrows pierced the bodies of the roaring Rakshasas, both of those that were in the sky, and of those that remained on the earth. And Bhima of exceeding strength was deluged with the mighty sanguine rain sprung from the bodies of the Rakshasas with maces and clubs in their hands and flowing on all sides from their persons. And the bodies and hands of the Yakshas and Rakshasas were seen to be struck off by the weapon discharged by the might of Bhima's arms. And then all the creatures saw the graceful Pandava densely surrounded by the Rakshasas, like unto the Sun enveloped by clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रहृष्टरोमाणस्तं शब्दमभिदुद्रुवुः ।  
@@ -938,6 +1080,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And even as the Sun surrounds everything with his rays, that mighty-armed and strong one of unfailing prowess, covered all with arrows destroying foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -964,6 +1111,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And although menacing and uttering yells, the Rakshasas did not see Bhima embarrassed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1089,6 +1241,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, with their bodies mangled, the Yakshas afflicted by fear, Bhimasena began to utter frightful sounds of distress, throwing their mighty weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यक्षा विकृतसर्वाङ्गा भीमसेनभयार्दिताः ।  
@@ -1108,6 +1265,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And terrified at the wielder of a strong bow, they fled towards the southern quarter, forsaking their maces and spears and swords and clubs and axes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1135,6 +1297,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then there stood, holding in his hands darts and maces, the broad-chested and mighty-armed friend of Vaisravana, the Rakshasa named Maniman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र शूलगदापाणिर्व्यूढोरस्को महाभुजः ।  
@@ -1154,6 +1321,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that one of great strength began to display his mastery and manliness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1180,6 +1352,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing them forsake the fight, he addressed them with a smile, 'Going to Vaisravana's abode, how will ye say unto that lord of wealth, that numbers have been defeated by a single mortal in battle?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकेन बहवः सङ्ख्ये मानुषेण पराजिताः।  
@@ -1205,6 +1382,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said this unto them that Rakshasa, taking in his hands clubs and javelins and maces, set out and rushed towards the Pandava. And he rushed in amain like a maddened elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाभाष्य तान् सर्वानभ्यवर्तत राक्षसः।  
@@ -1224,6 +1406,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhimasena pierced his sides with three choice arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1245,6 +1432,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty Maniman, on his part, in wrath taking and flourishing a tremendous mace hurled it at Bhimasena.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मणिमानपि संक्रुद्धः प्रगृह्य महतीं गदाम्।  
@@ -1264,6 +1456,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon Bhimasena beset with innumerable shafts sharpened on stones, hurled that mighty mace in the sky, dreadful, and like unto the lightning flash.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1316,6 +1513,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But on reaching the mace those shafts were baffled; and although discharged with force by that adept at hurling the mace, still they could not stay its career.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदायुद्धसमाचारं बुद्ध्यमानः स वीर्यवान्।  
@@ -1341,6 +1543,13 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the mighty Bhima of dreadful prowess, baffled his (the Rakshasa's) discharge by resorting to his skill in mace-fighting. In the meanwhile, the intelligent Rakshasa had discharged a terrible iron club, furnished with a golden shaft.
+
+And that club, belching forth flames and emitting tremendous roars, all of a sudden pierced Bhima's right arm and then fell to the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शक्तिं महाघोरां रुक्मदण्डामयस्मयीम्।  
@@ -1365,6 +1574,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On being severely wounded by that club, that bowman, Kunti's son, of immeasurable prowess, with eyes rolling in ire, took up his mace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1394,6 +1608,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having taken that iron mace, inlaid with golden plates, which caused the fear of foes and brought on their defeat, he darted it with speed towards the mighty Maniman, menacing (him) and uttering shouts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1431,6 +1650,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Maniman on his part, taking his huge and blazing dart, with great force discharged it at Bhima, uttering loud shouts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीप्यमानं महाशूलं प्रगृह्य मणिमानपि ॥ ७२ ॥  
@@ -1456,6 +1680,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereat breaking the dart with the end of his mace, that mighty-armed one skilled in mace-fighting, speedily rushed to slay him, as Garuda (rushed) to slay a serpent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1515,6 +1744,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all of a sudden, advancing ahead in the field, that mighty-armed one sprang into the sky and brandishing his mace hurled it with shouts. And like unto the thunder-bolt hurled by Indra, that mace like a pest, with the speed of the wind destroyed the Rakshasa and then fell to the ground. Then all the creatures saw that Rakshasa of terrible strength slaughtered by Bhima, even like a bull slain by a lion. And the surviving Rakshasas seeing him slain on the ground went towards the east, uttering frightful sounds of distress.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "169 गौतमका समुद्रकी ओर प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'After that night had passed away and that best of Brahmanas had left the house, Gautama, issuing from his abode, began to proceed towards the sea, O Bharata!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां निशायां व्युष्टायां गते तस्मिन् द्विजोत्तमे।  
@@ -79,6 +84,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the way he beheld some merchants that used to make voyages on the sea.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु सार्थो महान् राजन्‌ कस्मिंश्चिद्‌ गिरिगह्वरे।  
@@ -124,6 +134,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With that caravan of merchants he proceeded towards the ocean. It so happened however, O king, that that large caravan was assailed, while passing through a valley, by an infuriated elephant. Almost all the persons were killed. Somehow escaping from that great danger, the Brahmana fled towards the north for saving his life not knowing whither he proceeded. Separated from the caravan and led far away from that spot, he began to wander alone in a forest, like Kimpurusha. At last coming upon a road that led towards the ocean he journeyed on till he reached a delightful and heavenly forest abounding in flowering trees.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु सार्थपरिभ्रष्टस्तस्माद् देशात् तथा च्युतः।  
@@ -144,6 +159,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was adorned with mango trees that put forth flowers and fruits throughout the year.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पन्थानमथासाद्य समुद्राभिसरं तदा।  
@@ -163,6 +183,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It resembled the very woods of Nandana (in heaven) and was inhabited by Yakshas and Kinnaras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +210,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was also adorned with Salas and palmyras and Tamalas, with clusters of black aloes, and many large sandal trees. Upon the delightful tablelands that he saw there, fragrant with perfumes of diverse kinds, birds of the foremost species were always heard to pour forth their melodies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +245,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Other winged denizens of the air, called Bharundas, and having faces resembling those of human beings, and those called Bhulingas, and others belonging to mountainous regions and to the sea, warbled sweetly there, Gautama proceeded through that forest, listening, as he went, to those delightful and charming strains of nature's choristers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनुष्यवदनाश्चान्ये भारुण्डा इति विश्रुताः ॥ ९ ॥  
@@ -240,6 +275,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On his way he beheld a very delightful and level spot of land covered with golden sands and resembling heaven itself, O king, for its beauty. On that plot stood a large and beautiful banian with a spherical top. Possessed of many branches that corresponded with the parent tree in beauty and size, that banian looked like an umbrella set over the plain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +309,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The spot underneath that magnificent tree was drenched with water perfumed with the most fragrant sandal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +353,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great beauty and abounding in delicious flowers all around, the spot looked like the court of the Grandsire himself. Beholding that charming and unrivalled spot, abounding with flowering trees, sacred, and looking like the abode of a very celestial, Gautama became very much delighted. Arrived there, he sat himself down with a well-pleased heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यपुष्पान्वितं श्रीमत् पितामहसभोपमम् ।  
@@ -327,6 +377,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As he sat there, O son of Kunti, a delicious, charming, and auspicious breeze, bearing the perfume of many kinds of flowers, began to blow softly, cooling the limbs of Gautama and filling him with celestial pleasure, O monarch!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +404,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fanned by that perfumed breeze the Brahmana became refreshed, and in consequence of the pleasure he felt he soon fell asleep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रासीनस्य कौन्तेय गौतमस्य सुखः शिवः।  
@@ -370,6 +430,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile the sun set behind the Asta hills.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु विप्रः प्रशान्तश्च स्पृष्टः पुण्येन वायुना।  
@@ -389,6 +454,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the resplendent luminary entered his chambers in the west and the evening twilight came, a bird that was the foremost of his species, returned to that spot, which was his home, from the regions of Brahman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +480,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His name was Nadijangha and he was a dear friend of the creator. He was a prince of Cranes, possessed of great wisdom, and a son of (the sage) Kasyapa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाडीजङ्घ इति ख्यातो दयितो ब्रह्मणः सखा।  
@@ -429,6 +504,15 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He was also known extensively on earth by the name of Rajadharman. Indeed, he surpassed everyone on earth in fame and wisdom. The child of a celestial maiden, possessed of great beauty and learning, he resembled a celestial in splendour. Adorned with the many ornaments that he wore and that were as brilliant as the sun himself, that child of a celestial girl seemed to blaze with beauty. Beholding that bird arrived at that spot, Gautama became filled with wonder. Exhausted with hunger and thirst, the Brahmana began to cast his eyes on the bird from desire of slaying him.' [^g12_12_169_1_n1]
+
+[^g12_12_169_1_n1]: Kimpurusha is half-man and half-horse. The body is supposed to be that of a horse, and the face that of a man.
+
+"Rajadharman said, 'Welcome, O Brahmana!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,6 +559,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By good luck have I got thee today in my abode. The sun is set.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,6 +615,11 @@ _राजधर्मा (पास आकर) बोला—_ विप्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The evening twilight is come. Having come to my abode, thou art today my dear and excellent guest. Having received my worship according to the rites laid down in the scriptures, thou mayst go whither thou wilt tomorrow morning.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

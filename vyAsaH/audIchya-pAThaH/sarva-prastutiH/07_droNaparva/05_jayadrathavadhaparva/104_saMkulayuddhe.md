@@ -29,6 +29,11 @@ title_full = "104 अर्जुनका कौरव महाराथिय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Thy warriors, as soon as they beheld those foremost of persons of the Vrishni-Andhaka and the Kuru races, lost no time, each striving to be first, in proceeding against them from a desire of slaughtering them. And so Vijaya also rushed against those foes of his.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावका हि समीक्ष्यैवं वृष्ण्यन्धककुरूत्तमौ।  
@@ -86,6 +91,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On their great cars, decked with gold, cased in tiger-skins, producing deep rattle, and resembling blazing fire, they rushed, illumining the ten points of the compass, armed, O king, with bows, the backs of whose staves were decked with gold, and which in consequence of their splendour, were incapable of being looked at, and uttering loud cries, and drawn by angry steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुक्मपुङ्खैश्च दुष्प्रेक्ष्यैः कार्मुकैः पृथिवीपते।  
@@ -107,6 +117,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhurisravas, and Sala and Karna, and Vrishasena, and Jayadratha, and Kripa. and the ruler of the Madras, and that foremost of car-warriors, viz., the son of Drona. these eight great car-warriors, as if devouring the skies (as they proceeded) illuminated the ten points of the compass with their splendid cars, cased in tiger-skins and decked with golden moons. Clad in mail, filled with wrath and mounted upon their cars the rattle of which resembled the roar of masses of clouds, they covered Arjuna on every side with a shower of sharp shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +146,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beautiful steeds of the best breed, endued with great speed, bearing those great car-warriors, looked resplendent as they illumined the points of the compass.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +180,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Their cars drawn by foremost steeds of great fleetness were of diverse countries and of diverse species, some bred in mountainous regions, some in rivers, and some in the country of the Sindhus, many foremost of car-warriors among the Kurus desirous, O king, of rescuing thy son quickly rushed towards Dhananjaya's car from every side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +227,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those foremost of men, taking up their conchs blew them, filling O king, the welkin and the earth with her seas (with that blare).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते प्रगृह्य महाशङ्खान् दध्मुः पुरुषसत्तमाः।  
@@ -221,6 +251,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those foremost ones among the gods, viz., Vasudeva and Dhananjaya, also blew their foremost of conchs on earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +277,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Kunti blew Devadatta, and Kesava blew Panchajanya. The loud blast of Devadatta, sent forth by Dhananjaya, filled the earth, the welkin, and ten points of the compass.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +309,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so Panchajanya also blown by Vasudeva, surpassing all sounds, filled the sky and the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +347,13 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while that awful and fierce noise continued, a noise that inspired the timid with fear and the brave with cheers, and while drums and Jharjharas, and cymbals and Mridangas, O great king, were beat by thousands, great car-warriors invited to the Kuru side and solicitous of Dhananjaya's welfare, those great bowmen, filled with rage and unable to bear the loud blast of Arjuna's and Krishna's conchs, those kings from diverse realms supported by their respective troops, in rage blew their great conchs, desiring to answer with their own blasts the blasts of Kesava and Arjuna.
+
+The Kuru army then, urged forward by that blare of conchs, had its car-warriors, elephants, and steeds filled with anxiety and fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +416,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O lord, that host looked as if they that comprised it were ill. The agitated Kuru host, echoing with that blare of conchs blown by brave warriors, seemed to be like the welkin resounding with the noise of thunder and fallen down (through some convulsion of nature).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रविद्धमिवाकाशं शूरैः शङ्खविनादितम्।  
@@ -389,6 +446,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That loud uproar, O monarch, resounded through the ten points and frightened that host like critical incidents at the end of the Yuga frightening all living creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शब्दःसुमहान् राजन् दिशः सर्वा व्यनादयत्।  
@@ -409,6 +471,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, Duryodhana and those eight great car-warriors appointed for the protection of Jayadratha all surrounded the son of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनोऽष्टौ च राजानस्ते महारथाः।  
@@ -428,6 +495,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Drona struck Vasudeva with three and seventy shafts, and Arjuna himself with three broad-headed shafts, and his standard and (four) steeds with five others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +527,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Janardana pierced, Arjuna, filled with rage, struck Aswatthaman with hundred shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमर्जुनः पृषत्कानां शतैः षड्भिरताडयत्।  
@@ -474,6 +551,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then piercing Karna with ten arrows and Vrishasena with three, the valiant Dhananjaya cut off Salya's bow with arrows fixed on the string, at the handle. Salya then, taking up another bow, pierced the son of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +577,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhurisravas pierced him with three arrows whetted on stone, and equipped with golden wings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीत्वा धनुरन्यत्‌ तु शल्यो विव्याध पाण्डवम्।  
@@ -515,6 +602,13 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Karna pierced him with two and thirty arrows, and Vrishasena with seven. And Jayadratha pierced Arjuna with three and seventy shafts and Kripa pierced him with ten.
+
+And the ruler of the Madras also pierced Phalguna in that battle with ten arrows. And the son of Drona pierced him with sixty arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +637,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he, once more, pierced Partha with five arrows, and Vasudeva with twenty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शराणां षष्ट्या तु द्रौणिः पार्थमवाकिरत् ॥ २८ ॥  
@@ -568,6 +667,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the tiger among men, viz., Arjuna owning white steeds and having Krishna for his driver, pierced each of those warriors in return, displaying the lightness of his hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +699,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Piercing Karna with a dozen shafts and Vrishasena with three, Partha cut off Salya's bow at the handle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णं द्वादशभिर्विद्‌ध्या वृषसेनं त्रिभिः शरैः ॥ ३० ॥  
@@ -620,6 +729,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And piercing the son of Somadatta with three arrows and Salya with ten, he pierced Kripa with five and twenty arrows, and the ruler of the Sindhus with a hundred, Partha struck Drona's son with seventy arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +787,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhurisravas filled with rage, cut off the goad in Krishna's hand, and struck Arjuna with three and twenty shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिश्रवास्तु संक्रुद्धः प्रतोदं चिच्छिदे हरेः ॥ ३३ ॥  
@@ -699,6 +818,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Dhananjaya, of white steeds, filled with rage, mangled those enemies of his with hundreds upon hundreds of arrows, like a mighty tempest tearing masses of clouds.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

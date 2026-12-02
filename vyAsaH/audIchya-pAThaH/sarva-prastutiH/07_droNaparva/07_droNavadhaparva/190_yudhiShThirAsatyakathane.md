@@ -29,6 +29,11 @@ title_full = "190 द्रोणाचार्यका घोर कर्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Then Drona caused a great carnage among the Panchalas, like the slaughter caused by Sakra himself in rage amongst the Danavas in the days of yore.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चालानां ततो द्रोणोऽप्यकरोत् कदनं महत्।  
@@ -73,6 +78,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The great car-warriors of the Pandava army, endued with might and energy, though slaughtered, O king, by Drona's weapons, were not yet afraid of Drona in that battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +144,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O monarch, those mighty car-warriors, viz., the Panchalas and the Srinjayas, all rushed against Drona himself, for fighting with him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वाश्वनरयोधानां विपुलं च क्षयं युधि।  
@@ -153,6 +168,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Loud and fierce were the yells they uttered as they rushed towards Drona for encompassing him on all sides and were slaughtered by him with shafts and darts. Beholding the slaughter of the Panchalas in that battle by the illustrious Drona, and seeing his, weapons overwhelm all sides, fear entered the hearts of the Pandavas. Beholding that dreadful carnage of steeds and human beings in that battle, the Pandavas, O monarch, became hopeless of victory. (They began to say unto each other) 'Is it not evident that Drona, that warrior conversant with the mightiest of weapons, will consume us all like a raging conflagration consuming a heap of straw in the season of spring? There is none competent to even look at him in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +194,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Conversant with the ways of morality, Arjuna (who alone is a match for him) will not fight with him.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैनं संयुगे कश्चित् समर्थः प्रतिवीक्षितुम्।  
@@ -193,6 +218,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the sons of Kunti afflicted with the shafts of Drona and inspired with fear, Kesava, endued with great intelligence and, devoted to their welfare, addressed Arjuna and said, 'This foremost of all bowmen is incapable of being ever vanquished by force in battle, by the very gods with Vasava at their head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +244,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When, however, he lays aside his weapons, he becomes capable of being slain on the field even by human beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैष युद्धे न संग्रामे जेतुं शक्यः कथञ्चन।  
@@ -234,6 +269,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Casting aside virtue, ye sons of Pandu, adopt now some contrivance for gaining the victory, so that Drona of the golden car may not slay us all in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +302,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the full of (his son) Aswatthaman he will cease to fight, I think. Let sonic man, therefore, tell him that Aswatthaman, hath been slain in battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थाम्नि हते नैष युध्येदिति मतिर्मम ॥ १२ ॥  
@@ -287,6 +332,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This advice, however, O kin was not approved by Kunti's son, Dhananjaya. Others approved of it. But Yudhishthira accepted it with great difficulty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +364,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mighty-armed Bhima, O king, slew with a mace a foe-crushing, terrible and huge elephant named Aswatthaman, of his own army, belonging to Indravarman, the chief of the Malavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +399,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Approaching Drona then in that battle with some bashfulness Bhimasena began to exclaim aloud, 'Aswatthaman hath been slain.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तु सव्रीडमुपेत्य द्रोणमाहवे ।  
@@ -364,6 +424,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That elephant named Aswatthaman having been thus slain, Bhima spoke of Aswatthaman's slaughter.
+
+Keeping the true fact within his mind, he said what was untrue, Hearing those highly disagreeable words of Bhima and reflecting upon them, Drona's limbs seemed to dissolve like sands in water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थामेति हि गजः ख्यातो नाम्ना हतोऽभवत्।  
@@ -383,6 +450,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Recollecting however, the prowess of his son, he soon came to regard that intelligence as false. Hearing, therefore, of his slaughter, Drona did not become unmanned.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +496,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, soon recovering his senses, he became comforted, remembering that his son was incapable of being resisted by foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स लब्ध्वा चेतनां द्रोणः क्षणेनैव समाश्वसत्।  
@@ -444,6 +521,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rushing towards the son of Prishata and desirous of slaying that hero who had been ordained as his slayer, he covered him with a thousand keen shafts, equipped with kanka feathers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पार्षतमभिद्रुत्य जिघांसुर्मृत्युमात्मनः ।  
@@ -463,6 +545,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then twenty thousand Panchala car-warriors of great energy covered him, while he was thus careering in battle, with their shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +592,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Completely shrouded with those shafts, we could not any longer see that great car-warrior who then resembled, O monarch, the sun, covered with clouds in the season of rains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधूय तान् बाणगणाम् पञ्चालानां महारथः।  
@@ -532,6 +624,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with wrath and desirous of compassing the destruction of those brave Panchalas, that mighty car-warrior, that scorcher of foes, viz., Drona, dispelling all those shafts of the Panchalas, then invoked into existence the Brahma weapon. At that time, Drona looked resplendent like a smokeless, blazing fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,6 +659,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Once more filled with rage the valiant son of Bharadwaja slaughtering all the Somakas, seemed to be invested with great splendour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वध्यमानाः समरे भारद्वाजेन पार्थिवाः।  
@@ -581,6 +683,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that dreadful battle, he felled the heads of the Panchalas and cut off their massive arms, looking like spiked maces and decked with golden ornaments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +729,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, those Kshatriyas, slaughtered in battle by Bharadwaja's son fell down on the earth and lay scattered like trees uprooted by the tempest. In consequence of fallen elephants and steeds, O Bharata, the earth, miry with flesh and blood, became impassable. Having slain twenty thousand Panchala car-warriors, Drona, in that battle, shone resplendent like a smokeless, blazing fire. Once more filled with rage, the valiant son of Bharadwaja cut off, with a broad-headed arrow, the head of Vasudana from his trunk.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव च पुनः क्रुद्धो भारद्वाजः प्रतापवान्।  
@@ -641,6 +753,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once more slaying five hundred Matsyas, and six thousand elephants, he slew ten thousand steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,6 +805,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Drona stationed on the field for the extermination of the Kshatriya race, the Rishis Viswamitra, and Jamadagni, and Bharadwaja, and Gautama, and Vasishtha, and Kasyapa, and Atri, and the Srikatas, the Prisnis, Garga, the Valkhilyas, the Marichis, the descendants of Bhrigu and Angiras, and diverse other sages of subtle forms quickly came thither, with the Bearer of sacrificial libations at their head, and, desirous of taking Drona unto the region of Brahman, addressed Drona, that ornament of battle, and said, 'Thou art fighting unrighteously. The hour of thy death is come. Laying aside thy weapons in battle, O Drona, behold us stationed here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वामित्रो जमदग्निर्भरद्वाजोऽथ गौतमः ।  
@@ -730,6 +852,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After this, it behoveth thee not to perpetrate such exceedingly cruel deeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त एनमब्रुवन् सर्वे द्रोणमाहवशोभिनम्।  
@@ -752,6 +879,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art versed in the Vedas and their branches. Thou art devoted to the duties enjoined by truth, especially, thou art a Brahmana. Such acts do not become thee. Lay aside thy weapons. Drive away the film of error that shrouds thee. Adhere now to the eternal path. The period for which thou art to dwell in the world of men is now full. Thou hast, with the Brahma weapon, burnt men on earth that are unacquainted with weapons. This act that thou hast perpetrated, O regenerate one, is not righteous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदवेदाङ्गविदुषः सत्यधर्मरतस्य ते ।  
@@ -772,6 +904,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Lay aside thy weapons in battle without delay, O Drona, do not wait longer on earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यजायुधममोघेषो तिष्ठ वर्त्मनि शाश्वते।  
@@ -791,6 +928,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not, O regenerate one, perpetrate such a sinful act.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -832,6 +974,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of their as also those spoken by Bhimasena, and beholding Dhrishtadyumna before him, Drona became exceedingly cheerless in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तेषां वचः श्रुत्वा भीमसेनवचश्च तत्।  
@@ -852,6 +999,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Burning with grief and exceedingly afflicted, he enquired of Kunti's son Yudhishthira as to whether his son (Aswatthaman) had been slain or not. Drona firmly believed that Yudhishthira would never speak an untruth even for the sake of the sovereignty of the three worlds. For this reason, that bull among Brahmanas asked Yudhishthira and not any body else. He had hoped for truth from Yudhishthira from the latter's infancy.
+
+"Meanwhile, O monarch, Govinda, knowing that Drona, that foremost of warriors, was capable of sweeping all the Pandavas off the face of the earth, became much distressed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संदिह्यमानो व्यथितः कुन्तीपुत्रं युधिष्ठिरम्।  
@@ -871,6 +1025,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Addressing Yudhishthira he said, 'If Drona fighteth, filled with rage, for even half-a-day, I tell thee truly, thy army will then be annihilated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -912,6 +1071,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Save us, then, from Drona. under such circumstances, falsehood is better than truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निष्पाण्डवामुर्वीं करिष्यन्तं युधां प्रतिम्।  
@@ -937,6 +1101,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By telling an untruth for saving a life, one is not touched by sin. There is no sin in untruth spoken unto women, or in marriages, or for saving king, or for rescuing a Brahmana.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -983,6 +1152,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While Govinda and Yudhishthira were thus talking with each other, Bhimasena (addressing the king) said, 'As soon, O monarch, as I heard of the means by which the high-souled Drona might be slain, putting forth my prowess in battle, I immediately slew a mighty elephant, like unto the elephant of Sakra himself, belonging to Indravarman, the chief of the Malavas, who was standing within thy army. I then went to Drona and told him, 'Aswatthaman has been slain, O Brahmana! Cease, then, to fight. Verily, O bull among men, the preceptor did not believe in the truth of words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः संवदतोरेवं भीमसेनोऽब्रवीदिदम् ॥ ४८ ॥  
@@ -1007,6 +1181,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of victory as thou art, accept the advice of Govinda. Tell Drona, O King, that the son of Saradwat's daughter is no more. Told by thee, that bull among Brahmanas will never fight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1048,6 +1227,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou, O ruler of men, art reputed to be truthful in the three worlds.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा कृष्णवाक्यप्रचोदितः।  
@@ -1068,6 +1252,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing those words of Bhima and induced by the counsels of Krishna, and owing also to the inevitability of destiny, O monarch, Yudhishthira made up his mind to say what he desired. Fearing to utter an untruth, but earnestly desirous of victory, Yudhishthira distinctly said that Aswatthaman was dead, adding indistinctly the world elephant (after the name), Before this, Yudhishthira's car had stayed at a height of four fingers' breadth from the surface of the earth; after, however, he had said that untruth, his (vehicle and) animals touched the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1116,6 +1305,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing those words from Yudhishthira, the mighty car-warrior Drona, afflicted with grief, for the (supposed) death of his son, yielded to the influence of despair.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरात्‌ तु तद् वाक्यं श्रुत्वा द्रोणो महारथः।  
@@ -1136,6 +1330,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By the words, again, of the Rishis, he regarded himself a great offender against the high-souled Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगस्कृतमिवात्मानं पाण्डवानां महात्मनाम् ।  
@@ -1155,6 +1354,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing now about the death of his son, he became perfectly cheerless and filled with anxiety; upon beholding Dhrishtadyumna, O king, that chastiser of foes could not fight as before.'" [^g7_7_191_2_n1]
+
+[^g7_7_191_2_n1]: This verse is omitted in the Bombay text. There can be no doubt, however, about its genuineness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

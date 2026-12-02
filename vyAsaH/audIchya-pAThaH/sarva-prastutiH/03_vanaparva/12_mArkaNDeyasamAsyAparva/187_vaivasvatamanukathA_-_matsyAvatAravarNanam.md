@@ -29,6 +29,13 @@ title_full = "187 वैवस्वत मनुका चरित्र त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Yudhishthira, the son of Pandu, said to the Brahmana, Markandeya, 'Do thou now narrate the history of Vaivaswata Manu?
+
+"Markandeya replied, 'O king, O foremost of men, there was a powerful and great Rishi of the name of Manu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पाण्डवो विप्रं मार्कण्डेयमुवाच ह।  
@@ -59,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He was the son of Vivaswan and was equal unto Brahma in glory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवस्वतः सुतो राजन् महर्षिः सुप्रतापवान्।  
@@ -83,6 +95,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he far excelled his father and grandfather in strength, in power, in fortune, as also in religious austerities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +127,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And standing on one leg and with uplifted hand, that lord of men did severe penance in the jujube forest called Visala. And there with head downwards and with steadfast eyes he practised the rigid and severe penance for ten thousand years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +168,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And one day, whilst he was practising austerities there with wet clothes on and matted hair on head, a fish approaching the banks of the Chirini, addressed him thus, 'Worshipful sir, I am a helpless little fish, I am afraid of the large ones; therefore, do thou, O great devotee, think it worth thy while to protect me from them; especially as this fixed custom is well established amongst us that the strong fish always preys upon the weak ones.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं कदाचित् तपस्यन्तमार्द्रचीरजटाधरम् ।  
@@ -170,6 +197,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore do thou think it fit to save me from being drowned in this sea of terrors!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +243,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall requite thee for thy good offices.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् भयौघान्महतो मज्जन्तं मां विशेषतः।  
@@ -239,6 +276,13 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On hearing these words from the fish, Vaivaswata Manu was overpowered with pity and he took out the fish from the water with his own hands. And the fish which had a body glistening like the rays of the moon when taken out of the water was put back in an earthen water-vessel. And thus reared that fish O king, grew up in size and Manu tended it carefully like a child.
+
+And after a long while, it became so large in size, that there was no room for it in that vessel. And then seeing Manu (one day), it again addressed these words to him, 'Worshipful sir, do thou appoint some better habitation for me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मत्स्यवचनं श्रुत्वा कृपयाभिपरिप्लुतः।  
@@ -263,6 +307,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अलिञ्जरे मणिकाख्यपात्रे ॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अञ्जले प्राक्षिपत् इत्यत्र अरम् अलं जलं यस्मिन् पूर्यते तत् अरञ्जलम् । ‘अरञ्जलः स्यान्मणिकः कर्कर्यालुः’ इत्यभिधानात् जलपूरणपात्रविशेषः । ‘रञ्णिगे’ इत्यपभ्रंशभाषा ।
 </details>
 </details>
 
@@ -302,6 +351,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then the adorable Manu, the conqueror of hostile cities, took it out of that vessel and carried it to a large tank and placed it there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +397,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there again the fish grew for many a long year.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तं प्राक्षिपच्चापि मनुः परपुरंजय।  
@@ -362,6 +421,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And although the tank was two yojanas in length and one yojana in width, even there, O lotus-eyed son of Kunti and ruler of men, was no room for the fish to play about!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +469,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding Manu it said again, 'O pious and adorable father, take me to the Ganga, the favourite spouse of the Ocean so that I may live there; or do as thou listest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नय मां भगवन् साधो समुद्रमहिषीं प्रियाम्।  
@@ -417,6 +486,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 ‘भगवन्! साधुबाबा! अब आप मुझे समुद्रकी प्यारी पटरानी गंगाजीमें ले चलिये। मैं वहीं निवास करूँगा। अथवा तात! आप जहाँ उचित समझें, ले चलें। अनघ! मुझे दोषदृष्टिका परित्याग करके सदा आपके आज्ञापालनमें स्थिर रहना है; क्योंकि आपके कारण ही मैं भलीभाँति पुष्ट होकर इतना बड़ा हुआ हूँ’॥१९-२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समुद्रमहिषीं गङ्गाम् इत्यत्र समुद्रमहिषीं समुद्रपत्नीम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -426,6 +500,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sinless one, as I have grown to this great bulk by thy favour I shall do thy bidding cheerfully.' Thus asked the upright and continent and worshipful Manu took the fish to the river Ganga and he put it into the river with his own hands. And there, O conqueror of thy enemies, the fish again grew for some little time and then beholding Manu, it said again, 'O lord, I am unable to move about in the Ganga on account of my great body; therefore, worshipful sir, do thou please take me quickly to the sea!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +535,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Pritha, Manu then taking it out of the Ganga, carried it to the sea and consigned it there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र ववृधे मत्स्यः किंचित्कालमरिंदम।  
@@ -480,6 +564,13 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And despite its great bulk, Manu transported it easily and its touch and smell were also pleasant to him.
+
+And when it was thrown into the sea by Manu, it said these words to him with a smile, 'O adorable being, thou hast protected me with special care; do thou now listen to me as to what thou shouldst do in the fulness of time!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमहानपि मत्स्यस्तु स मनोर्नयतस्तदा।  
@@ -495,6 +586,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 मत्स्यस्पर्शगन्धजं चिदाभाससम्पर्कजं सुखं यस्यास्तीति तस्य मनोः ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आसीद्यथेष्टहार्य इत्यत्र यथेष्टहार्यः सुखेन हर्तुं नेतुं शक्यः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -504,6 +600,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O fortunate and worshipful sir, the dissolution of all this mobile and immobile world is nigh at hand. The time for the purging of this world is now ripe. Therefore do I now explain what is good for thee! The mobile and immobile divisions of the creation, those that have the power of locomotion, and those that have it not, of all these the terrible doom hath now approached. Thou shall build a strong massive ark and have it furnished with a long rope.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +625,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On that must thou ascend, O great Muni, with the seven Rishis and take with thee all the different seeds which were enumerated by regenerate Brahmanas in days of yore, and separately and carefully must thou preserve them therein. And whilst there, O beloved of the Munis, thou shall wait for me, and I shall appear to thee like a horned animal, and thus, O ascetic, shall thou recognise me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +656,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And I shall now depart, and thou shall act according to my instructions, for, without my assistance, thou canst not save thyself from that fearful flood.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -586,6 +697,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 सम्प्रक्षालनमेकीभावेन शुक्तिरजतस्येव प्रपञ्चमलस्य दूरीकरणम् ॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सम्प्रक्षालनकालोऽयम् इत्यत्र लोकानां पातालादिभूपर्यन्तलोकानां सं सम्यक् प्रक्षालनं जले निमज्जनम् । ऽयच्चेङ्गं यच्च नेङ्गति । तस्य सर्वस्य सम्प्राप्तः कालः परमदारुणऽ इति वचनात् लोकस्थप्राणिनां नाशोऽस्ति । ऽततो हिमवतः शृङ्गं यत्परंऽ जलादुपरि विद्यमानं इति वचनात् उत्तुङ्गहिमवदादिपर्वतशृङ्गात् अधो भाग एव समुद्रजलकल्लोल इति सूचितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -595,6 +711,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Manu said unto the fish, 'I do not doubt all that thou hast said, O great one!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +731,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 त्रसानां जङ्गमानामङ्ग चलनशालं वृक्षादि। नेङ्गति पाषाणादि। कालोऽन्तः ॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चराणां स्थावराणाम् इत्यत्र यत् इङ्गम् ऽइङ्ग चेष्टायाम्ऽ इति धातोः चेष्टावत् ।
 </details>
 </details>
 
@@ -636,6 +762,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 वटारका रज्जुः । 'वट वेष्टनेऽस्यरूपम् । सप्तर्षिभिः प्राणेन्द्रियैः ॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+युक्तवटाङ्कुरा इत्यत्र युक्तः वटाङ्कुरः दीर्घरज्ज्वाकारेण स्थिता वटशिफा यस्यां सा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -645,6 +776,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even so shall I act!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +809,13 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And giving instructions to each other, they both went away.
+
+And Manu then, O great and powerful king and conqueror of thy enemies, procured all the different seeds as directed by the fish, and set sail in an excellent vessel on the surging sea.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नौस्थश्च मां प्रतीक्षेथास्ततो मुनिजनप्रिय।  
@@ -699,6 +842,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 मामन्तरात्मानं प्रतीक्षेथाः प्रतीपं जडानृतादि‌प्रातिकूल्येन ईक्षेथाः आलोचय । आगमिष्याम्याविर्भविष्यामि । शृङ्गी श्रृणाति हिनस्ति जीवोपाधीन् बाधते इति श्रृङ्गं मूर्तिस्तद्वान् । कथापक्षे सुगममेव ॥३३॥
 
 आपः संसारः मया विना मदीयं ज्ञानं विना ॥३४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आपृच्छास्मिन् व्रजाम्यहम् इत्यत्र अस्मिन् उडुपे माम् आपृच्छ तत्त्वानि विचारय ।
 </details>
 </details>
 
@@ -731,6 +879,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then, O lord of the earth, he bethought himself of that fish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +919,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the fish too, O conqueror of thy enemies and foremost scion of Bharata's race, knowing his mind, appeared there with horns on his head. And then, O tiger among men, beholding in the ocean that horned fish emerging like a rock in the form of which he had been before appraised, he lowered the ropy noose on its head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तयामास च मनुस्तं मत्स्यं पृथिवीपते।  
@@ -795,6 +953,13 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And fastened by the noose, the fish, O king and conqueror of hostile cities, towed the ark with great force through the salt waters. And it conveyed them in that vessel on the roaring and billow beaten sea. And, O conqueror of thy enemies and hostile cities, tossed by the tempest on the great ocean, the vessel reeled about like a drunken harlot. And neither land nor the four cardinal points of the compass, could be distinguished.
+
+And there was water everywhere and the waters covered the heaven and the firmament also.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -844,6 +1009,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of Bharata's race, when the world was thus flooded, none but Manu, the seven Rishis and the fish could be seen. And, O king, the fish diligently dragged the boat through the flood for many a long year and then, O descendant of Kuru and ornament of Bharata's race, it towed the vessel towards the highest peak of the Himavat. And, O Bharata, the fish then told those on the vessel to tie it to the peak of the Himavat. And hearing the words of the fish they immediately tied the boat on that peak of the mountain and, O son of Kunti and ornament of Bharata's race, know that that high peak of the Himavat is still called by the name of Naubandhana (the harbour). Then the fish addressing the associated Rishis told them these words, 'I am Brahma, the Lord of all creatures; there is none greater than myself. Assuming the shape of a fish, I have saved you from this cataclysm.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमाम्भसमेवासीत् खं द्यौश्च नरपुङ्गव।  
@@ -880,6 +1050,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 नौर्मत्स्यस्य वचः श्रुत्वा शृङ्गे हिमवतस्तदा।  
 तच्च नौबन्धनं नाम शृङ्गं हिमवतः परम्॥५०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चकर्ष तन्त्रित इत्यत्र तन्त्रितः नौकाधीनः सन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -912,6 +1087,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Manu will create (again) all beings--gods, Asuras and men, all those divisions of creation which have the power of locomotion and which have it not. By practicing severe austerities he will acquire this power, and with my blessing, illusion will have no power over him.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं प्रजापतिर्ब्रह्मा मत्परं नाधिगम्यते।  
@@ -939,6 +1119,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"So saying the fish vanished instantly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा चापि तीव्रेण प्रतिभास्य भविष्यति।  
@@ -960,6 +1145,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vaivaswata Manu himself became desirous of creating the world. In this work of creation illusion overtook him and he, therefore, practised great asceticism.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -983,6 +1173,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And endowed with ascetic merit, Manu, O ornament of Bharata's race, again set about his work of creating all beings in proper and exact order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाः प्रजा मनुः साक्षाद् यथावद् भरतर्षभ।  
@@ -1003,6 +1198,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This story which I have narrated to thee and the hearing of which destroyeth all sin, is celebrated as the Legend of the Fish. And the man who listeneth every day to this primeval history of Manu, attaineth happiness and all other objects of desire and goeth to heaven."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

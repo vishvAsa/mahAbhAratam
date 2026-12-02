@@ -42,6 +42,11 @@ title = "46 किरीटिनङ् गदिनम्"
 
 11.46 I wish to see You thus, as before, with a crown, and with a mace and discus in hand. Hence assume again that four-armed shape, shown to me before, O thousand-armed one of Universal Form! Assume that shape in place of what You have now revealed with thousand arms and a cosmic body. Such is the meaning.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Fain would I see Thee in that four-armed Form, O many-Armed! Be Thou, O Kosmic Form! That, with crown and club and discus in the hand.'
+</details>
 </details>
 
 </div>
@@ -115,11 +120,29 @@ sweet words-
 सर्वदा चतुर्भुजादिरूपमर्जुनेन भगवतो दृश्यत इत्युक्तम्।
 </details>
 
+
 <details><summary>रामरायः - ४६</summary>
 
 किरीटिनमिति। अहं तथैव किरीटिनं गदिनं चक्रहस्तं त्वां द्रष्टुमिच्छामि। हे सहस्रबाहो! विश्वमूर्ते! तेनैव चतुर्भुजेन रूपेणो- पलक्षित इति शेषः। भव। यद्यपि वसुदेवपुत्ररूपं द्विभुजमेव, तथापि चतुर्भुजत्वस्य कादाचित्कत्वात् तत्रापि तथोक्तमिति बोध्यम् ॥४६॥
 
 [[५४७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I wish to see Thee as before, crowned, possessed of the club, with the discus in the hand, in Thy former form only, having four arms, O Thousand-armed, O Universal Form.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किरीटिनमिति । पूर्वं यथा तथैव किरीटिनं गदिनं चक्रहस्तं त्वामिदानीं द्रष्टुमिच्छामि । यत इदं रूपं भयानकं ततश्चतुर्भुजेन भुजचतुष्टयवता तेनैव वासुदेवेन रूपेण शान्तेन युक्तो भव । तदा चतुर्भुजविशिष्टरूपाभावं सूचयितुमाह—सहस्रेति । सहस्रं बाहवो यस्य हे सहस्रबाहो । विश्वं मूर्तिर्यस्य हे विश्वमूर्ते । सर्वात्मन् । एतद्रूपमुपसंहृत्य प्राचीनं शान्तं रूपं दर्शयेत्यर्थः ।  
+‘स्थाने हृषीकेश’ इत्यादिना स्तुतवन्तं विश्वरूपसंदर्शनेन प्रहृष्टं तद्भयेन च क्लिष्टमर्जुनमाश्वासयितुं विश्वरूपसंदर्शनमतिदुर्लभं मदनुग्रहेण ते लब्धमित्युपश्लोकयितुं च श्रीभगवानुवाच— श्रीभगवानुवाच ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+किरीटिनमिति । हे सहस्रबाहो ! विश्वरूपधरत्वात् हे विश्वमूर्ते ! किरीटिनं गदिनं चक्रं हस्ते यस्य तं त्वा त्वामहं द्रष्टुमिच्छामि । यथा पुरा यत्ते रूपं मया दृष्टं तथा तेनैव रूपेण चतुर्भुजेन वसुदेवपुत्ररूपेण भव आविर्भव । मत्प्रत्ययहेतुं विश्वरूपमुपसंहृत्य मद्भागधेयभूतयदूत्तमरूपो भवेत्यर्थः । भवेति प्रार्थनात् पूर्वमेव भगवन्तं दृष्टवानित्यवगम्यते । विश्वरूपदर्शने किरीटिनं गदिनं चक्रिणमित्युक्तिरने ककिरीटाद्यभिप्रायेण । यत एवमतो न पुनरुक्तिः ।  
+अर्जुनप्रत्ययहेतुं विश्वरूपमुपसंहृत्य तद्दर्शनतो भीतमर्जुनं प्रियवचनैराश्वासयन् श्रीभगवानुवाच — मयेति त्रिभिः ।
 </details>
 </details>
 
@@ -137,6 +160,11 @@ sweet words-
 
 ॥11.46॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thee wearing diadem with Gada and discus in the hand, I wish to see as before; pray Thou be in the same form with four arms, O thousand-armed, O Perfect One, to whom everything is like unto a body.
+</details>
 </details>
 
 </div>
@@ -152,6 +180,14 @@ sweet words-
 <details><summary>शङ्करनारायणः</summary>
 
 11.46 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+किरीटिनं गदिनं चक्रहस्त-  
+मिच्छामि त्वां द्रष्टुमहं तथैव ।  
+तेनैव रूपेण चतुर्भुजेन  
+सहस्रबाहो भव विश्वमूर्ते ॥ ५१ ॥
 </details>
 </details>
 
@@ -232,6 +268,26 @@ sweet words-
 11.46 किरीटिनम् wearing crown; गदिनम् bearing a mace; चक्रहस्तम् with a discus in the hand; इच्छामि (I) desire; त्वाम् Thee; द्रष्टुम् to see;
 अहम् I; तथैव as before; तेनैव that same; रूपेण of form; चतुर्भुजेन (by)
 fourarmed; सहस्रबाहो O thousandarmed; भव be; विश्वमूर्ते O Universal Form.Commentary Arjuna says O Lord in the Cosmic Form I do not know where to turn and to whom to address myself. I am frightened. I am longing to see Thee with conch; discus; mace and lotus. Withdraw Thy Cosmic Form. Assume that same fourarmed form as before.Spiritual aspirants are ofen impatient to have the highest spiritual experiences immediately they begin their Sadhana. This is wrong. They will not be able to withstand the great power that will,surge into them. Be patientO thousandarmed refers to the Cosmic Form.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I like to see You as before diademed, bearing a mace and disc in Your hands; assume that very form with four arms, O thousand-armed one, O You of universal form.
+</details>
+
+<details><summary>Telang</summary>
+
+I wish to see you bearing the coronet and the mace, with the discus in hand, just the same (as before). O you of thousand arms! O you of all forms! assume that same four-handed form. [^telang_11_p7_n1] [^telang_11_p7_n2] [^telang_11_p7_n3] [^telang_11_p7_n4] [^telang_11_p7_n5]
+
+[^telang_11_p7_n1]: The commentators interpret this to mean the perceptible, the unperceived, and the higher principle. Cf. p. 84 supra, and also pp. 103, 113 infra and notes there.
+
+[^telang_11_p7_n2]: See p. 94 supra. Here the commentators say the words mean 'that in which the universe is placed at deluge-time.'
+
+[^telang_11_p7_n3]: Professor Tiele mentions great-grandfather as a name for the Creator among Kaffirs (History of Religion, p. 18). Cf. p. 83 supra.
+
+[^telang_11_p7_n4]: I. e. of whom it is impossible to ascertain whether he is such or such. Cf. p. 94 supra.
+
+[^telang_11_p7_n5]: This is the ordinary form of Krishna.
 </details>
 </details>
 

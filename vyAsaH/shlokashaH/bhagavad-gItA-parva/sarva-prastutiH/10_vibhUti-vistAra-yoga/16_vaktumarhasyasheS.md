@@ -40,6 +40,11 @@ title = "16 वक्तुमर्हस्यशेषेण दिव्य�
 
 10.16 Whatever manifestations there be that are divine, unie to Yourself - You alone are capable of describing them without exception. 'You reveal them Yourself' is the meaning. With these innumerable Vibhutis, these instances of your manifestation indicating Your will to rule, You abide, pervading all these worlds as their controller. What is the need for such description; The answer follows:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Thou alone art fit to tell Thy own glories,—glories wherewith Thou abidest by filling all those worlds.'
+</details>
 </details>
 
 </div>
@@ -97,9 +102,26 @@ iman, these; lokan, worlds.
 यस्मात्तस्मात्सर्वज्ञस्त्वमेव ता अशेषेण वक्तुमर्हसि।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 वक्तुमिति। यत एवं ततः, या दिव्याः आत्मविभूतयस्ताः अशेषेण वक्तुमर्हसि हि , त्वमिमान् लोकान् याभिर्विभूतिभिर्व्याप्य तिष्ठसि। यद्वा याभिर्विभूतिभिस्त्वमिमान् लोकान् व्याप्य तिष्ठसि, याश्च दिव्या आत्मविभूतयस्ताः अशेषेण वक्तुमर्हसि हि॥१६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thou shouldstfootnote{Since Thy nature, which it is necessary to know, is invisible to others. (A.)} indeed tell, without reserve, of Thy divine Glories, by which Glories Thou remainest pervading all these worlds.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+वक्तुमिति । दिव्यास्तेजोबलपौरुषशक्तिप्रकाशादिगुणैरप्राकृता आत्मनस्ते परमेश्वरस्य या विभूतयो महत्त्वविस्तारास्ता अशेषेण साकल्येन स्वीयमहत्त्वपारज्ञस्त्वमेव मे मह्यं वक्तुमर्हसि । याभिर्विभूतिभिरात्मनो विविधैर्भावैरिमान् परिदृश्यमानान् लोकान् स्वर्गमर्त्यादीन्व्याप्यऽऽपूर्य तिष्ठसि ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+वक्तुमिति । याभिर्विभूतिभिरिमान् लोकान् व्याप्य पूरयित्वा तिष्ठसि, तासामप्राकृतत्वात् आत्मनो विभूतयः यास्ताः समग्रमशेषं वक्तुमर्हसि ।  
+किमर्थं मद्विभूतीः श्रोतुमिच्छसि ? ध्यानार्थमित्याह--
 </details>
 </details>
 
@@ -118,6 +140,11 @@ iman, these; lokan, worlds.
 ॥10.16॥ विभूतय ऐश्वर्याणि पृष्टानि नानारूपाणि वक्ष्यन्ते। किं केन
 सङ्गतं इत्यत आह -- **विभूतय** इति। विविधभूतयो नानाभूतानि रूपाणि।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Pleased be Thou, O Lord, to tell them completely; divine are Thy glories, with which glories Thou standest pervading all these worlds.
+</details>
 </details>
 
 </div>
@@ -133,6 +160,24 @@ iman, these; lokan, worlds.
 <details><summary>शङ्करनारायणः</summary>
 
 10.16 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+वक्तुमर्हस्यशेषेण विभूतीरात्मनः शुभाः ।  
+याभिर्विभूतिभिर्लोकानिमांस्त्वं व्याप्य तिष्ठति ॥ १६ ॥
+
+आत्मनो विभूतीः स्वैश्वर्यविजृम्भाः अशेषेण साकल्येन  
+वक्तुमर्हसि कथयितुं प्रसीदेत्यर्थः । कीदृशीर्विभूतीः । शुभाः  
+सर्वस्य सदसद्विभागेन व्यवस्थितस्य मायावभासितस्य  
+जगत्पदार्थजातस्य शुभाशुभत्वे सति यत्र यत्र सर्गे या या  
+शुभरूपा विभूतिस्तां तामादिशेत्यर्थः । कास्ता विभूतयः ।  
+याभिरिमान् लोकान् सप्त भुवनानि त्वं व्याप्य आक्रम्य वर्तसे । अत्र
+
+प्. २२९) दिव्या आत्मविभूतय इति प्रथमान्तपाठं केचित् पठन्ति । ते च  
+यत्तच्छब्दाध्याहारेण च्छान्दसप्रयोगेण वा समर्थयन्ते ॥ १६ ॥
+
+विभूतिश्रवणे प्रयोजनमाह -
 </details>
 </details>
 
@@ -211,6 +256,11 @@ iman, these; lokan, worlds.
 दिव्याः divine; हि indeed; आत्मविभूतयः Thy glories; याभिः by which;
 विभूतिभिः by glories; लोकान् worlds; इमान् these; त्वम् Thou; व्याप्य
 having pervaded; तिष्ठसि existest.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Verily, You alone can fully tell about Your divine glories, through which pervading all these worlds You exist.
 </details>
 </details>
 

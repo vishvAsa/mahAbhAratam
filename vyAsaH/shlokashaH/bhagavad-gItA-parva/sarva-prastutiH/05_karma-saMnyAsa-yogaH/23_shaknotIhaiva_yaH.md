@@ -41,6 +41,11 @@ title = "23 शक्नोतीहैव यः"
 5.23 When a man is able to withstand, i.e., to control the impulses of emotions like desire and anger by his longing for the experience of self, he is released 'here itself from the body,' i.e., even during the state when he is practising the means for release, he gains the capacity for experiencing the self. But he becomes blessed by the experience and gets immersed in the bliss of the self only after the fall of the body
 (at the end of his Prarabdha or operative Karma). \[The implication is that in this system there is no Jivan-Mukti or complete liberation even when the body is alive. Only the state of Sthita-prajna or of 'one of steady wisdom' can be attained by an embodied Jiva.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+That man is fit (yuktaḥ), and is happy, who, even here, before deliverance from body, is able to resist the violence born of lust and anger.’
+</details>
 </details>
 
 </div>
@@ -190,6 +195,7 @@ attains Brahman; The Lord says:
 दृष्टान्त इति किमतिनिर्बन्धेन।
 </details>
 
+
 <details><summary>रामरायः - २३</summary>
 
 शक्नोतीति। य इहैव शरीरविमोक्षणात् प्राक् कामक्रोधोद्भवं वेगं सोढुं शक्नोति, स युक्तो नरः सुखी ।अयं चेति वक्ष्यमाणः कामक्रोधोद्भववेगरूप इत्यर्थः। ननु जीवन्नेवेत्यनेन मरणात् प्रागिति लब्धत्वात् पुनस्तद्वचनमनर्थकम्? अत आह— मरणसीमाकरणादिति। अनन्तानि निमित्तानि उत्पत्तिकारणानि अस्य सन्तीति अनन्तनिमित्तवान्। हिः प्रसिद्धौ, तावत् मरणपर्यन्तमित्यर्थः। न विस्रम्भणीयः, न विश्वसनीयः। कामक्रोधयोः स्वरूपे दर्शयति— काम इत्यादिना। इन्द्रियगोचरप्राप्ते इन्द्रियाणां गोचरं विषयं प्राप्ते, इन्द्रियगोचरतां प्राप्ते इत्यर्थः। इन्द्रियविषयभूते इति यावत्। सुखहेतौ अत एव इष्टे विषये स्त्रीपुत्रादौ या तृष्णा स कामः। विधेयप्राधान्यात् स इति पुंलिङ्गनिर्देशः। 
@@ -199,6 +205,23 @@ attains Brahman; The Lord says:
 स च विषयः त्रिविधः— श्रूयमाणः, स्मर्यमाणः, अनुभूतश्चेति। यथा देशान्तरस्थितां कामिनीं श्रुत्वा तत्र सकामो भवति पुरुषः। तामेव मनसि स्मृत्वा स्मृत्वा च। स्मरणमिह चिन्तनम्। तामेव सन्निहितामनुभूय तत्र सकामो भवतीति। सति वक्तरि श्रवणम्। तस्मिन्नसति तु स्मरणमिति विवेकः। श्रूयमाणस्मर्यमाणानुभूयमानान्यतमेष्टविषयविषया तृष्णा कामः इत्युच्यत इति निष्कृष्टार्थः। तथा दृश्यमानश्रूयमाणस्मर्यमाणान्यतमानिष्टविषयविषयविद्वेषः क्रोधः। उद्भवतः आभ्यामित्युद्भवौ उपादानभूता- वित्यर्थः। कामक्रोधाभ्यामुद्भवः उत्पत्तिर्यस्य स कामक्रोधोद्भव इत्यपि समासो वक्तुमुचितः। नेत्रे च वदनं च नेत्रवदनम्। प्रहृष्टं च तन्नेत्रवदनं च प्रहृष्टनेत्रवदनम्। रोमाञ्चनं प्रहृष्टनेत्रवदनं च रोमाञ्चनप्रहृष्टनेत्रवदने लिङ्गे चिह्ने यस्य स रोमाञ्चनप्रहृष्टनेत्रवदनलिङ्गः अन्तःकरणस्य प्रक्षोभः प्रकृष्टं चलनं विकार इति यावत् , तद्रूपः। गात्रप्रकम्पः शरीरचलनं, प्रस्वेदो घर्मजलोद्गमः, सन्दष्टोष्ठपुटौ रक्तनेत्रे एतदादीनि लिङ्गानि यस्य स तथोक्तः। युक्तो योगी चित्तसमाधानवानित्यर्थः। सुखी चेहेति चकारात् परलोकेऽपीत्यर्थः। अयं श्लोको न केवलं संन्यासिविषयः, किन्तु योगिविषयोऽपि। सांख्ययोगयोर्द्वयोरपि श्रेयोमार्गत्वेन दर्शितवेगस्य तदुभयमार्गप्रतिपक्षित्वात् ॥२३॥
 
 [[२९९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He that is able, while still here, to withstand, before liberation from the body, the impulse of desire and anger, he is a Yogin, he is a happy man.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+शक्नोतीति । स्मृते श्रुते दृष्टे प्राप्ते च भोग्यपदार्थे या भोगेच्छा सत्वरा स कामः । यः शिष्टमपि भ्रष्टयति वृद्धमपि गर्धयत्यनुपतापिनमपि संतापयति । अप्रियवस्तुनि स्मृते श्रुते दृष्टे च सति मनःक्षोभको यो द्वेषपरिपाकः स क्रोधः । यः स्वाश्रयं वह्निरिव दहति गुरुमपि हिंसति ताभ्यां कामक्रोधाभ्यां सम्यगुद्भव उत्पत्तिर्यस्य तं कामक्रोधसमुद्भवं वेगं कामक्रोधयोरुद्रेकं शरीरविमोक्षणात्प्रागेव विद्यमानदेहस्य पतनात्पूर्वमेव । यौवनकाल एवेतियावत् । यो मुमुक्षुस्तितिक्षया तीव्रमोक्षेच्छासमुत्पन्नया सोढुं शक्नोति । कामक्रोधौ निर्जित्य शान्तो दान्तो भवितुमर्हतीत्यर्थः । स नरो मोक्षार्थी श्रवणादिना ज्ञानं संपाद्य युक्तो योगी सुखी च ब्रह्मानन्दीभवितुं शक्नोतीत्यर्थः । अत्रायमभिप्रायः । ‘दुर्लभो मानुषो देहो ब्राह्मो देहः सुदुर्लभः । ब्राह्मं देहं समासाद्य येन मुक्त्यै न यत्यते ॥ सुमेरोग्रमासाद्य स्वदेहं पातयत्यधः । तमेव पतितं विद्युर्जातिभ्रष्टं महर्षयः ॥ ’ इति न्यायेन ब्राह्मं मोक्षसंपादनयोग्यं प्राप्य कामक्रोधपरवशो भूत्वा यतिश्चेत्पुनरुक्तलक्षणो देहो दुष्प्रापस्ततो मुमुक्षोर्विवेकवैराग्याभ्यां यौवने पूर्वे वयसि कामादिशत्रून्विजित्य प्रयत्नेनेदानीमेव मोक्षः संपादनीय इति । यद्वा इहैवास्मिन्नेव जन्मनि मोक्षं प्राप्तुमिच्छया शरीरविमोक्षणात् । अत्र शरीरपदेन तदाश्रितगार्हस्थ्यं लक्ष्यते । तस्य विमोक्षणात्संन्यासात्प्रागेव यो मुमुक्षुर्नरौ विवेकवैराग्याभ्यां कामक्रोधोद्भवं वेगं सोढुं शमयितुं शक्नोति स एव शमदमादिसाधनसंपन्नः सन् श्रुत्या मत्या च ज्ञानं संपाद्य युक्तो ब्रह्मयोगयुक्तो भवितुं सुखी ब्रह्मानन्दी च भवितुमर्हति नतु कामक्रोधजयमकृत्वा संन्यस्य श्रवणादिना ज्ञानं तत्फलं ब्रह्मण्यात्मभावं मोक्षसुखं च प्राप्तुं शक्नोतीत्यर्थः ।  
+नित्यानित्यविवेकवैराग्यतीव्रममोक्षेच्छाभिः सर्वं संन्यस्य शमाद्यन्तरङ्गसाधनसंपत्त्या श्रुत्वा मत्वा च ताभ्यां समुत्पन्नात्मविज्ञानो यो यतिः स स्वयं विदेहकैवल्यार्थी सन्नेव ब्रह्मनिष्ठया तिष्ठति चेन्मुक्तिं गच्छति नान्येथेति सूचयितुमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+शक्नोतीति । इन्द्रियगोचरेष्टविषयस्मरणश्रवणदर्शनादितृष्णैव कामः, तद्विपरीतत्वेनानिष्टविषयदर्शनश्रवणाद्यसहिष्णुत्तैव क्रोधः, ताभ्यां कामक्रोधाभ्यामुद्भवो यस्य वेगस्य तं कामक्रोधोद्भवं वेगं मनोनेत्राद्युत्कटक्षोभकारणम् । कामेन वेगितो मातरमप्यभिलषति । तथैव क्रोधवेगितः पितरं हन्तुमारभते । एवं कामादिवेगस्य दुर्निवारता प्रसिद्धा । अतः स्वशरीरविमोक्षणात् पतनात् प्रागिहैव कामक्रोधोद्भववेगसमय एव यः सोढुं शक्नोति सो ऽयं बुधः प्रत्यगभिन्ने ब्रह्मणि युक्तः स्वज्ञानकवलितस्वाज्ञानतत्कार्यकामक्रोधोद्भववेगत्वान् स एवापरिमितसुखी, नेतरः कामक्रोधादिवेगवेगित इत्यर्थः ।  
+यः कामक्रोधवेगसहिष्णुः ज्ञानी सो ऽयमन्तर्मुखः सन्मोक्षमेतीत्याह—
 </details>
 </details>
 
@@ -228,6 +251,11 @@ attains Brahman; The Lord says:
 इति सूचितम्। शरीरविमोक्षणपर्यन्तं न सकृदिति कश्चित्। तदसत् तथा
 सत्याशरीरविमोक्षणादिति स्यात्। इहैवेति च व्यर्थम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who, while here alone, is, before leaving the body, able to bear up against the perturbation that arises from love or hate,—he has Yoga, he is the happy man.
+</details>
 </details>
 
 </div>
@@ -243,6 +271,20 @@ attains Brahman; The Lord says:
 <details><summary>शङ्करनारायणः</summary>
 
 5.23 Saknoti etc. It is not easy to accomplish this; \[for\], if this force of wrath and desire, hard to bear is endured till the last moment of the body, not for a moment alone-then is the total Bliss achievement.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+शक्नोतीहैव यः सोढुं प्राक् शरीरविमोचनात् ।  
+कामक्रोधोद्भवं वेगं स योगी स सुखी मतः ॥ २२ ॥
+
+य इहैव अस्मिन् शरीरे तिष्ठन्  
+तदव्यभिचारविषयसंबन्धवशात् रागद्वेषादिजं  
+संरम्भमात्मैकनिष्ठतया सोढुम् अवधारयितुं  
+देहत्यागादर्वागेव शक्नोति प्रभवति स योगी समाहितः । स च सुखी  
+निरुत्तरानन्दलक्षणसमाधिफलवान् । यतस्तत्त्वविदोऽन्ये हि  
+केवलज्ञानवादिनो विषयेभ्यः पलायमाना योगमभ्यस्यन्ति ।  
+तेषामन्तरप्रेप्सुषु तेषु आततायिषु सत्सु इहैव देहे दुर्लभो
 </details>
 </details>
 
@@ -330,6 +372,16 @@ to withstand; प्राक् before; शरीरविमोक्षणा
 युक्तः united; सः he; सुखी happy; नरः man.Commentary Yukta means harmonised or steadfast in Yoga or selfabiding.Desire and anger are powerful enemies of peace. It is very difficult to annihilate them. You will have to make very strong efforts to destroy these enemies.When the word Kama (desire) is used in a general sense it includes all sorts of desires. It means lust in a special sense.While still here means while yet living. The impulse of desire is the agitation of the mind which is indicated by hairs standing on end and cheerful face. The impulse of anger is agitation of the mind which is indicated by fiery eyes;
 perspiration; biting of the lips and trembling of the body. In this verse you will clearly understand that he who has controlled desire and anger is the most happy man in this world; nor he who has immense wealth; a beautiful wife and beautiful children. Therefore you must try your level best to eradicate desire and anger; the dreadful enemies of eternal bliss.Kama (desire) is longing for a pleasant and agreeable object which gives pleasure and which is seen; heard of; or remembered.
 Anger is aversion towards an unpleasant and disagreeable object which gives pain and which is seen; heard or; or remembered.A Yogi controls the impulse born of desire and anger; destroyes the currents of likes and dislikes,and attains to eanimity of the mind; by resting in the innermost Self; and so he is very happy.(Cf.VI.18)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who is able to withstand the urge arising from passion and anger in this very life, before the fall of the body, is poised and a happy man.footnote{The second construction given by the commentary is adopted in this version of the text.}
+</details>
+
+<details><summary>Telang</summary>
+
+He who even in this world, before his release from the body, is able to bear the agitations produced from desire and wrath, is a devoted man, he is a happy man.
 </details>
 </details>
 

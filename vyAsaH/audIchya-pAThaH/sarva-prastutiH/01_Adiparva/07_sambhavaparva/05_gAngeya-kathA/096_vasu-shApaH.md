@@ -35,6 +35,13 @@ title_full = "096 महाभिषको ब्रह्माजीका श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'There was a king known by the name of Mahabhisha born in the race of Ikshvaku. He was the lord of all the earth, and was truthful (in speech) and of true prowess. By a thousand horse-sacrifices and a hundred Rajasuyas he had gratified the chief of the celestials and ultimately attained to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इक्ष्वाकुवंशप्रभवो राजाऽऽसीत् पृथिवीपतिः ।  
@@ -71,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"One day the celestials had assembled together and were worshipping Brahman. Many royal sages and king Mahabhisha also were present on the spot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिद् ब्रह्माणमुपासांचक्रिरे सुराः।  
@@ -97,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Ganga, the queen of rivers, also came there to pay her adorations to the Grandsire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ गङ्गा सरिच्छ्रेष्ठा समुपायात् पितामहम्।  
@@ -116,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And her garments white as the beams of the moon was displaced by the action of the wind. And as her person became exposed, the celestials bent down their heads. But the royal sage Mahabhisha rudely stared at the queen of rivers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +166,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Mahabhisha was for this cursed by Brahman, who said, 'Wretch, as thou hast forgotten thyself at the sight of Ganga, thou shalt be re-born on earth. But thou shall again and again attain to these regions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +206,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she, too, shall be born in the world of men and shall do thee injuries. But when thy wrath shall be provoked, thou shalt then be freed from my curse.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा ते भविता मन्युस्तदा शापाद् विमोक्ष्यसे।
@@ -207,6 +239,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'King Mahabhisha then recollecting all the monarchs and ascetics on earth, wished to be born as son to Pratipa of great prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +292,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the queen of rivers, too, seeing king Mahabhisha lose his firmness, went away, thinking of him wishfully.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिदं नष्टरूपाः स्थ कच्चित् क्षेमं दिवौकसाम्।  
@@ -283,6 +325,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on her way, she saw those dwellers in heaven, the Vasus, also pursuing the same path. And the queen of rivers beholding them in the predicament, asked them, 'Why look ye so dejected? Ye dwellers in heaven, is everything right with you?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +361,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those celestials, the Vasus, answered her, saying, 'O queen of rivers, we have been cursed, for a venial fault, by the illustrious Vasishtha in anger. The foremost of excellent Rishis, Vasishtha, had been engaged in his twilight adorations and seated as he was, he could not be seen by us. We crossed him in ignorance. Therefore, in wrath he hath cursed us, saying, Be ye born among men!' It is beyond our power to frustrate what hath been said by that utterance of Brahma. Therefore, O river, thyself becoming a human female make us the Vasus, thy children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +414,13 @@ _गंगाजीने कहा—_ वसुओ! मर्त्यलो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O amiable one, we are unwilling to enter the womb of any human female.' Thus addressed, the queen of rivers told them, 'Be it so and asked them, 'On earth, who is that foremost of men whom ye will make your father?'
+
+"The Vasus replied, 'On earth, unto Pratipa shall be born a son, Santanu, who will be a king of world-wide fame.' Ganga then said, 'Ye celestials, that is exactly my wish which ye sinless ones have expressed. I shall, indeed, do good to that Santanu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +488,11 @@ _गंगाजीने कहा—_ निष्पाप देवताओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That is also your desire as just expressed.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातान् कुमारान् स्वानप्सु प्रक्षेप्तुं वै त्वमर्हसि।  
@@ -484,6 +548,11 @@ _गंगाजीने कहा—_ ठीक है, मैं ऐसा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Vasus then said, 'It behoveth thee to throw thy children after birth, into the water, so that, O thou of three courses (celestial, terrestrial, and subterranean) we may be rescued soon without having to live on earth for any length of time.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुरीयार्धं प्रदास्यामो वीर्यस्यैकैकशो वयम्।  
@@ -528,6 +597,13 @@ _वसुगण बोले—_ हम सब लोग अपने तेज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ganga then answered, 'I shall do what ye desire. But in order that his intercourse with me may not be entirely fruitless, provide ye that one son at least may live.' The Vasus then replied, 'We shall each contribute an eighth part of our respective energies With the sum thereof, thou shall have one son according to thy and his wishes. But this son shall not begat any children on earth. Therefore, that son of thine endued with great energy, shall be childless.'
+
+"The Vasus, making this arrangement with Ganga, went away without Waiting to the place they liked.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -33,6 +33,13 @@ title_full = "115 दुःशलाके जन्मकी कथा"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Janamejaya said, 'O sinless one, thou hast narrated to me from the beginning all about the birth of Dhritarashtra's hundred sons owing to the boon granted by the Rishi. But thou hast not told me as yet any particulars about the birth of the daughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्य पुत्राणामादितः कथितं त्वया।  
@@ -59,6 +66,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! महर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast merely said that over and above the hundred sons, there was another son named Yuyutsu begotten upon a Vaisya woman, and a daughter. The great Rishi Vyasa of immeasurable energy said unto the daughter of the king of Gandhara that she would become the mother of a hundred sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +136,13 @@ _जनमेजयने पूछा—_ ब्रह्मन्! महर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Illustrious one, how is that thou sayest Gandhari had a daughter over and above her hundred sons? If the ball of flesh was distributed by the great Rishi only into a hundred parts, and if Gandhari did not conceive on any other occasion, how was then Duhsala born. Tell me this, O Rishi! my curiosity hath been great."
+
+"Vaisampayana said, 'O descendant of the Pandavas, thy question is just, and I will tell thee how it happened. The illustrious and great Rishi himself, by sprinkling water over that ball of flesh, began to divide it into parts. And as it was being divided into parts, the nurse began to take them up and put them one by one into those pots filled with clarified butter. While this process was going on, the beautiful and chaste Gandhari of rigid vows, realising the affection that one feeleth for a daughter, began to think within herself, 'There is no doubt that I shall have a hundred sons, the Muni having said so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साध्वयं प्रश्न उद्दिष्टः पाण्डवेय ब्रवीमि ते।  
@@ -151,6 +170,11 @@ _वैशम्पायनजीने कहा—_ पाण्डवनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It can never be otherwise. But I should be very happy if a daughter were born of me over and above these hundred sons and junior to them all. My husband then may attain to those worlds that the possession of a daughter's sons conferreth. Then again, the affection the women feel for their sons-in-law is great. If, therefore, I obtain a daughter over and above my hundred sons, then, surrounded by sons and daughter's sons, I may feel supremely blest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +206,11 @@ _वैशम्पायनजीने कहा—_ पाण्डवनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If I have ever practised ascetic austerities, if I have ever given anything in charity, if I have ever performed the homa (through Brahamanas), if I have ever gratified my superiors by respectful attentions, then (as the fruit of those acts) let a daughter be born unto me.' All this while that illustrious and best of Rishis, Krishna-Dwaipayana himself was dividing the ball of flesh; and counting a full hundred of the parts, he said unto the daughter of Suvala, 'Here are thy hundred sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +244,11 @@ _वैशम्पायनजीने कहा—_ पाण्डवनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I did not speak aught unto thee that was false. Here, however, is one part in excess of the hundred, intended for giving thee a daughter's son. This part shall develop into an amiable and fortunate daughter, as thou hast desired' Then that great ascetic brought another pot full of clarified butter, and put the part intended for a daughter into it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णं पुत्रशतं त्वेतन्न मिथ्या वागुदाहृता।  
@@ -244,6 +278,11 @@ _व्यासजी बोले—_ गान्धारी! मैंन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus have I, O Bharata, narrated unto thee all about the birth of Duhsala. Tell me, O sinless one, what more I am now to narrate.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

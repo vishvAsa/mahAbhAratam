@@ -29,6 +29,11 @@ title_full = "057 उभयपक्षकी सेनाओंका घमा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "After the ranks of thy army and theirs had been disposed in battle-array, that mighty car-warrior, Dhananjaya, felling in that conflict leaders of car-divisions with his arrows, caused a great carnage, O Bharata, among the car-ranks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो व्यूढेष्वनीकेषु तावकेषु परेषु च।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Dhartarashtras, (thus) slaughtered in battle by Pritha's son, like the Destroyer himself at the end of the Yuga, still fought perseveringly with the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -82,6 +92,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous. of (winning) blazing glory and (bent upon) making death (the only ground for) a cessation of the fight, with minds undirected to anything else, they broke the Pandava ranks in many places and were also themselves broken.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +131,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then both the Pandava and the Kaurava troops broke, changed positions, and fled away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +177,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nothing could be distinguished. An earthly dust arose, shrouding the very sun. And nobody there could distinguish, either the cardinal or the subsidiary directions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुमानेन संज्ञाभिर्नामगोत्रैश्च संयुगे ।  
@@ -182,6 +207,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And everywhere the battle raged, O king, the combatants being guided by the indications afforded by colours, by watch-words, names and tribal distinctions. And the array of the Kauravas, O king, could not be broken, duly protected as it was by Bharadwaja's son, O sire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न व्यूहो भिद्यते तत्र कौरवाणां कथंचन।  
@@ -201,6 +231,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so the formidable array of the Pandava also, protected by Savyasachin, and well-guarded by Bhima, could not be broken. And the cars and elephants in close ranks, O king, of both the armies, and other combatants, coming out of their respective arrays, engaged in conflict.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +277,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in that fierce battle cavalry soldiers felled cavalry soldiers, with polished swords of sharp edges and long lances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हयारोहैर्हयारोहाः पात्यन्ते स्म महाहवे।  
@@ -282,6 +322,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And car-warriors, getting car-warriors (within reach) in that fierce conflict, felled them with shafts decked with golden wings. And elephant-riders, of thy side and theirs, felled large numbers of elephant-riders in close ranks, with broad-headed shafts and arrows and lances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजारोहा गजारोहान् नाराचशरतोमरैः ।  
@@ -301,6 +346,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And large bodies of infantry, inspired with wrath towards one another, cheerfully felled combatants of their own class with short arrows and battle-axes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +398,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And car-warriors, O king, getting elephant-riders (within reach) in that conflict, felled them along with their elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्चित् करिविषाणस्थो वीरो रणविशारदः।  
@@ -388,6 +443,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And elephant-riders similarly felled car-warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथी च समरे राजन्नासाद्य गजयूथपम्।  
@@ -413,6 +473,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of Bharata's race, the cavalry soldier with his lance felled the car-warrior in that conflict, and the car-warrior also felled the cavalry soldier. And both the armies the foot-soldier, felled the car-warrior in the combat, and the car-warrior felled the foot-soldiers, with sharp weapons. And elephant-riders felled horse-riders, and horse-riders felled warriors on the backs of elephants. And all this appeared exceedingly wonderful. And here and there foot-soldiers, were felled by foremost of elephant-riders, and elephant-riders were seen to be felled by the former.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +519,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And bands of foot-soldiers, by hundreds and thousands, were seen to be felled by horse-riders and horse-riders by foot-soldiers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजारोहा हयारोहान् पातयाञ्चक्रिरे तदा।  
@@ -474,6 +544,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And strewn with broken standards and bows and lances and housings of elephants, and costly blankets and bearded darts, and maces, and clubs furnished with spikes, and Kampanas, and darts, and variegated coats of mail and Kunapas, and iron hooks, and polished scimitars, and shafts furnished with golden wings, the field, O best of Bharata's race, shone as if with floral wreaths. And the earth, miry with flesh and blood, became impassable with the bodies of men and steeds and elephants slain in that dreadful battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजारोहवरैश्चापि तत्र तत्र पदातयः।  
@@ -493,6 +568,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And drenched with human blood, the earthy dust disappeared.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +603,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the cardinal points, all around, became perfectly clear, O Bharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +688,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And innumerable headless trunks rose up all around indicating, O Bharata, of the destruction of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थितान्यगणेयानि कबन्धानि समन्ततः ।  
@@ -651,6 +741,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in that terrible and awful battle, car-warriors were seen to run away in all directions. Then Bhishma and Drona, and Jayadratha, the ruler of the Sindhus and Purumitra, and Vikarna, and Sakuni the son of Suvala-these warriors invincible in battle and possessed of leonine prowess-staying in battle broke the ranks of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीष्मश्च द्रोणश्च सैन्धवश्च जयद्रथः।  
@@ -674,6 +769,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so Bhimasena and the Rakshasa Ghatotkacha, and Satyaki, and Chekitana, and the sons of Draupadi, O Bharata, supported by all the kings (on their side), began to grind thy troops and thy sons stationed in battle, like the gods grinding the Danavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -705,6 +805,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those bulls among Kshatriyas, striking one another in battle, became terrible to behold and covered with blood shone like Kinsukas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा ते समरेऽन्योन्यं निघ्नन्तः क्षत्रियर्षभाः।  
@@ -724,6 +829,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the foremost warriors of both armies, vanquishing their opponents, looked, O king, like the planetary luminaries in the firmament.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +860,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then thy son Duryodhana, supported by a thousand cars, rushed to battle with the Pandavas and the Rakshasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथसहस्रेण पुत्रो दुर्योधनस्तव।  
@@ -770,6 +885,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And so all the Pandavas, with a large body of combatants rushed in battle against those chastisers of foes, the heroic Bhishma and Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पाण्डवाः सर्वे महत्या सेनया सह।  
@@ -789,6 +909,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the diadem-decked (Arjuna) also, excited with rage rushed against the foremost of kings. And Arjuna's son (Abhimanyu), and Satyaki, both advanced against the forces of Suvala's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -815,6 +940,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then commenced once more a fearful battle, making the hair to stand on end, between thine and the enemy's troops both desirous of vanquishing each other."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

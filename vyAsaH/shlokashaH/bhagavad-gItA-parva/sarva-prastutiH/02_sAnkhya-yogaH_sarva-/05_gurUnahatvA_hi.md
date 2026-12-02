@@ -44,6 +44,11 @@ title = "05 गुरूनहत्वा हि"
 
 2.4 - 2.5 Arjuna said Again Arjuna, being moved by love, compassion and fear, mistaking unrighteousness for righteousness, and not understanding, i.e., not knowing the beneficial words of Sri Krsna, said as follows: 'How can I slay Bhisma, Drona and others worthy or reverence; After slaying those elders, though they are intensely attached to enjoyments, how can I enjoy those very pleasures which are now being enjoyed by them; For, it will be mixed with their blood.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Than killing these noble-souled teachers, it is in this world by far nobler to subsist by mendicancy; than that by killing them I should have to taste blood-tainted happiness of riches and lusts.
+</details>
 </details>
 
 </div>
@@ -160,9 +165,27 @@ starts from 2.10.
 धर्ममोक्षावित्यर्थकामपदस्य भोगविशेषणतया व्याख्यानान्तरं द्रष्टव्यम्।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 गुरूनिति। महानुभावान् गुरून् अहत्वा इह लोके भैक्षं भिक्षाणां समूहो भैक्षम् , ‘भिक्षादिभ्योऽण्’ इत्यण् , भिक्षान्नमपि भोक्तुं श्रेयः युक्तम्। हिः प्रश्नार्थेऽव्ययम् , अव्ययानामनेकार्थत्वात्। श्रेयः किम्? इत्यर्थः। तुशब्दः पक्षान्तरद्योतनाय। यद्वेत्यर्थः। अर्थकामान् धनाभिलाषिणः, विषयाभिलाषिण इति वा। गुरून् हत्वा इह लोके रुधिरप्रदिग्धान् शोणितव्याप्तान् भोगान् भुञ्जीय अनुभवेयम् , किम् इति शेषः। मम गुर्वहननाद् भिक्षाटनं युक्तं वा , गुरुहननाद् रुधिरसंपृक्तान्नं युक्तं वा? इत्यर्थः॥५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Better indeed in this world to live even upon alms than to slay the teachers of high honor. But, were I to slay these teachers, I should only in this world enjoy the pleasures of wealth, delights stained with blood.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+गुरूनिति । महाननर्गलोऽनुभावो धर्मब्रह्मविषयको बोधो येषां तान् महानुभावान् गुरून् भीष्मद्रोणकृपादीनहत्वा इह लोके भैक्ष्यं भिक्षान्नं नः श्रेयः युद्धवच्छ्रेयस्करं भवति । तदेव भोक्तुं युक्तं गुर्वादिस्वजनहिंसारहितं भिक्षाशनमस्माकं श्रेयस्करमित्यर्थः । ऽअकृत्वा परसंतापमगत्वा खलमन्दिरम् । अक्लेशयित्वा चात्मानं यदल्पमपि तद्बहु ॥ ऽ इत्यादिशास्त्रप्रसिद्धिद्योतनार्थो हिशब्दः । किमनाथवद्भिक्षाशनं शूराणां, शत्रून् जित्वा राज्यभोगः कर्तव्य इत्यत आह-हत्वेति । कामिर्ज्ञानार्थः । अर्थान् धर्मादिपुरुषार्थान् शिष्येभ्यः कामयन्ति बोधयन्तीत्यर्थकामास्तान् धर्मोपदेष्टॄन् गुरून् हत्वाहऽमिहैव लोके रुधिरप्रदिग्धान् रक्तधाराप्रसिक्तान् रुधिरमयान् भोगान् भुज्यन्त इति भोगाः विषयास्तान्नारकीयान् भुञ्जीयाऽनुभवेयम् । नतु नारकीया एव किंतु गुर्वादिवधेन जुगुप्स्यो नरकभोगोऽत्रैव भविष्यत्यतो गुर्वादिसूनुं भिक्षाशनं श्रेयस्करं मन्य इत्यर्थः ।  
+ऽये युध्यन्ते प्रधनेषु शूरासो ये तनुत्यजःऽ इति श्रवणात् क्षत्रियाणां युद्धमेव श्रेयस्करं नतु भिक्षाशनमित्यत आह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+गुरूनिति । श्रुताध्ययनपारीणत्वान्महाऽनुभावा गुरवो भीष्मद्रोणादयः, तानहत्वा इहास्मिꣳल्लोके राज्ञां निषिद्धमपि भैक्षं भिक्षाऽन्नं भोक्तुं श्रेयो हि । आमुष्मिकसुखाभावे ऽप्यैहिकं सुखं निरङ्कुशमिति तत्राह--हत्वेति । ऽ अर्थस्य पुरुषो दासो दासस्त्वर्थो न कस्यचित् । इति सत्यं महाभाग बद्धो ऽस्म्यर्थेन कौरवैः ॥ ऽ इति युधिष्ठिरं प्रति भीष्मेणोक्तत्वात् अर्थकामान्गुरून् हत्वा तु हत्वा ऽपि रुधिरप्रदिग्धान् लोहितलिप्तान् भोगान् अत्यन्तगर्हितान् भुञ्जीय अश्नीयाम् । अतो गुरुवधसाध्यभोगापेक्षया भैक्षाशनमेव श्रेयो भवेदित्यर्थः ।  
+युद्धस्य क्षत्रियधर्मत्वे ऽपि अहिंसाशास्त्रप्रतिषिद्धत्वात् भैक्षयुद्धयोः कतरत् श्रेय इति न विद्मः ; किं च जयाजयस्थितिरपि संदिग्धेत्याह--
 </details>
 </details>
 
@@ -182,6 +205,11 @@ starts from 2.11.
 ॥2.5॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Better to live by begging in this world than to slay the glorious elders, who are pursuing (great) purposes. On the other hand, if I slay the venerable elders, I should enjoy the pleasures besprinkled with their blood.
+</details>
 </details>
 
 </div>
@@ -191,13 +219,25 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.4 2.6॥ क्लैव्यादिभिर्निर्भर्त्सनमभिदधत् अधर्मे तव धर्माभिमानोऽयम् +++(N K [n] omit अयम् S omits the entire sentence)+++ इत्यादि दर्शयति  
-कथमित्यादि। कथं भीष्ममहं संख्ये द्रोणं च इत्यादिना भुञ्जीय भोगान् इत्यनेन च कर्मविशेषानुसन्धानं फलविशेषानुसन्धानं च हेयतया पूर्वपक्षे +++(N omit पूर्वपक्षे)+++ सूचयति। नैतद्विद्मः इत्यनेन च कर्मविशेषानुसन्धानमाह। निरनुसन्धानं +++(S K निरभिसन्धानं)+++ तावत् कर्म नोपपद्यते। न च पराजयमभिसन्धाय युद्धे प्रवर्तते। जयोऽपि नश्चायमनर्थ +++(S k omit नः)+++ एव। तदाह अहत्वा गुरून् भैक्षमपि चर्तुं श्रेयः। एतच्च निश्चेतुमशक्यं किं जयं कांक्षामः किं वा पराजयम् जयेऽपि बन्धूनां विनाशात्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.5 See Comment under 2.6
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+गुरूनहत्वा हि महानुभावान्  
+श्रेयश्चर्तुं भैक्ष्यमपीह लोके ।  
+नत्वर्थकामस्तु गुरून्निहत्य  
+भूञ्जीय भोगान् रुधिरप्रदिग्धान् ॥ ५ ॥
+
+यस्मात् संग्रामपरिहारेण गुरूणां वधः परिहृतो भवति,  
+तांश्च अहत्वा भिक्षान्नमपि अभ्यवहर्तुं प्रशस्यं स्यान्मम, न  
+पुनरहं धर्मलिप्सुस्तान् व्यापाद्य तच्छोणितोपचितान् इष्टान् विषयान्  
+समश्रीयाम् ॥ ५ ॥
 </details>
 </details>
 
@@ -283,6 +323,16 @@ blood.
 अपि even; इह here; लोके in the world; हत्वा having slain; अर्थकामान्
 desirous of wealth; तु indeed; गुरून् Gurus; इह here; एव also; भुञ्जीय
 enjoy; भोगान् enjoyments; रुधिरप्रदिग्धान् stained with blood.No commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Without killing the noble-minded elders, even to live on alms in the world would be much better. But by killing these elders, I shall be enjoying even here pleasures like wealth and fulfilment of desires, drenched with (their) blood.
+</details>
+
+<details><summary>Telang</summary>
+
+Not killing (my) preceptors--(men) of great glory--it is better to live even on alms in this world. But killing them, though they are avaricious of worldly goods, I should only enjoy blood-tainted enjoyments.
 </details>
 </details>
 

@@ -31,6 +31,11 @@ title_full = "149 हनुमान्\u200cजीके द्वारा च
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Thus addressed, the powerful Bhimasena of mighty arms, affectionately, and with a cheerful heart, bowed unto his brother, Hanuman, the monkey-chief, and said in mild words, 'None is more fortunate than I am; now have I seen my elder brother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो महाबाहुर्भीमसेनः प्रतापवान् ।  
@@ -95,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is a great favour shown unto me; and I have been well pleased with thee. Now I wish that thou mayst fulfil this desire of mine. I desire to behold. O hero, that incomparable form of thine, which thou at that time hadst had, in bounding over the main, that abode of sharks and crocodiles. Thereby I shall be satisfied, and also believe in thy words.' Thus addressed, that mighty monkey said with a smile, 'That form of mine neither thou, not any one else can behold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् ते तदाऽऽसीत् प्लवतः सागरं मकरालयम्।  
@@ -130,6 +140,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At that age, the state of things was different, and doth not exist at present.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तच्छक्यं त्वया द्रष्टुं रूपं नान्येन केनचित्।  
@@ -160,6 +175,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the Krita age, the state of things was one; and in the Treta, another; and in the Dwapara, still another. Diminution is going on this age; and I have not that form now. The ground, rivers, plants, and rocks, and siddhas, gods, and celestial sages conform to Time, in harmony with the state of things in the different yugas. Therefore, do not desire to see my former shape, O perpetuator of the Kuru race. I am conforming to the tendency of the age.
+
+Verily, Time is irresistible' Bhimasena said, 'Tell me of the duration of the different yugas, and of the different manners and customs and of virtue, pleasure and profit, and of acts, and energy, and of life and death in the different yugas.' Thereupon Hanuman said, 'O child, that yuga is called Krita when the one eternal religion was extant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +228,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in that best of yugas, every one had religious perfection, and, therefore, there was no need of religious acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +289,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then virtue knew no deterioration; nor did people decrease. It is for this that this age is called Krita (perfect). But in time the yuga had come to be considered as an inferior one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत्र धर्माः सीदन्ति क्षीयन्ते न च वै प्रजाः।  
@@ -287,6 +319,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O child, in the Krita age, there were neither gods, nor demons, nor Gandharvas, nor Yakshas, nor Rakshasas, nor Nagas. And there was no buying and selling.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवगन्धर्वयक्षराक्षसपन्नगाः ।  
@@ -306,6 +343,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Sama, the Rich, and the Yajus did not exist. And there was no manual labour. And then the necessaries of life were obtained only by being thought of. And the only merit was in renouncing the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +374,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And during that yuga, there was neither disease, nor decay of the senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तस्मिन् युगसंसर्गे व्याधयो नेन्द्रियक्षयः।  
@@ -356,6 +403,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there was neither malice, nor pride, nor hypocrisy, nor discord, nor ill-will, nor cunning, nor fear, nor misery, nor envy, nor covetousness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -383,6 +435,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And for this, that prime refuge of Yogis, even the Supreme Brahma, was attainable to all. And Narayana wearing a white hue was the soul of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +471,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in the Krita Yuga, the distinctive characteristics of Brahmanas, Kshatriyas, Vaisyas, and Sudras were natural and these ever stuck to their respective duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +526,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then Brahma was the sole refuge, and their manners and customs were naturally adapted to the attainment of Brahma and the objects of their knowledge was the sole Brahma, and all their acts also had reference to Brahma. In this way all the orders attained merit. And one uniform Soul was the object of their meditation; and there was only one mantra (the Om), and there was one ordinance. And although of different characteristics, all of them followed a single Veda; and they had one religion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -521,6 +588,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And according to the divisions of time, they led the four modes of life, without aiming at any object, and so they attained emancipation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मयोगसमायुक्तो धर्मोऽयं कृतलक्षणः ।  
@@ -552,6 +624,13 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The religion consisting in the identification of self with Brahma indicates the Krita Yuga. And in the Krita Yuga, the virtue of the four orders is throughout entire in four-fold measure. Such is the Krita Yuga devoid of the three qualities. Do thou also hear from me of the character of the Treta Yuga. In this age, sacrifices are introduced, and virtue decreaseth by a quarter. And Narayana (who is the Soul of all creatures) assumeth a red colour. And men practise truth, and devote themselves to religion and religious rites. And thence sacrifices and various religious observances come into existence. And in the Treta Yuga people begin to devise means for the attainment of an object;
+
+and they attain it through acts and gifts. And they never deviate from virtue. And they are devoted to asceticism and to the bestowal of gifts. And the four orders adhere to their respective duties; and perform rites. Such are the men of the Treta Yuga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् कृतयुगं नाम त्रैगुण्यपरिवर्जितम्  
@@ -576,6 +655,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the Dwapara Yuga, religion decreaseth by one half. And Narayana weareth a yellow hue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +686,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Veda becometh divided into four parts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो यज्ञाः प्रवर्तन्ते धर्माश्च विविधाः क्रियाः।  
@@ -626,6 +715,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then some men retain (the knowledge of) the four Vedas, and some of three Vedas, and some of one Veda, while others do not know even the Richs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -697,6 +791,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on the Shastras becoming thus divided, acts become multiplied.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं शास्त्रेषु भिन्नेषु बहुधा नीयते क्रिया।  
@@ -748,6 +847,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And largely influenced by passion, people engage in asceticism and gifts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यात् प्रच्यवमानानां व्याधयो बहवोऽभवन्।  
@@ -767,6 +871,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And from their incapacity to study the entire Veda, it becomes divided into several parts. And in consequence of intellect having decreased, few are established in truth. And when people fall off from truth, they become subject to various diseases; and then lust, and natural calamities ensue. And afflicted with these, people betake themselves to penances. And some celebrate sacrifices, desiring to enjoy the good things of life, or attain heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -792,6 +901,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the coming of the Dwapara Yuga, men become degenerate, in consequence of impiety.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -819,6 +933,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Kunti, in the Kali Yuga a quarter only of virtue abideth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामसं युगमासाद्य कृष्णो भवति केशवः।  
@@ -843,6 +962,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in the beginning of this iron age, Narayana weareth a black hue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1043,13 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Vedas and the institutes, and virtue, and sacrifices, and religious observances, fall into disuse.
+
+And (then) reign iti, and disease, and lassitude, and anger and other deformities, and natural calamities, and anguish, and fear of scarcity. And as the yugas wane, virtue dwindles. And as virtue dwindles away, creatures degenerate. And as creatures degenerate, their natures undergo deterioration. And the religious acts performed at the waning of the yugas, produce contrary effects. And even those that live for several yugas, conform to these changes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् कलियुगं नाम अचिराद् यत् प्रवर्तते।  
@@ -944,6 +1075,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O represser of foes, as regards thy curiosity to know me, I say this,--Why should a wise person be eager to know a superfluous matter?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च ते मत्परिज्ञाने कौतूहलमरिंदम।  
@@ -968,6 +1104,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Thus), O long-armed one, have I narrated in full what thou hadst asked me regarding the characteristics of the different yugas. Good happen to thee! Do thou return.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

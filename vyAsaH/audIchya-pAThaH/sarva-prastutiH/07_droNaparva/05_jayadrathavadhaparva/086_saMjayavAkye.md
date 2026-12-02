@@ -29,6 +29,11 @@ title_full = "086 संजयका धृतराष्ट्रको उप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'I will tell thee all, for everything hath been witnessed by me with my own eyes. Listen calmly. Great is thy fault. Even as an embankment is useless after the waters (of the field) have flowed away, even so, O king, are these lamentations of thine useless!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते सम्प्रवक्ष्यामि सर्वं प्रत्यक्षदर्शिवान्।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull of Bharata's race, do not grieve. Wonderful as are the decrees of the Destroyer, they are incapable of being transgressed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतोदके सेतुबन्धो यादृक् तादृगयं तव।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not grieve, O bull of Bharata's race, for this is not new.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou hadst formerly restrained Yudhishthira, the son of Kunti, and thy sons also from the match at dice, this calamity then would never have overtaken thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वं हि पुरा द्यूतात् कुन्तीपुत्रं युधिष्ठिरम्।  
@@ -113,6 +133,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, again, when time for battle came, hadst thou restrained both the parties inflamed by wrath, this calamity then would never have overtaken thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, again, hadst thou formerly urged the Kurus to slay the disobedient Duryodhana, then this calamity would never have overtaken thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनं चाविधेयं बध्नीतेति पुरा यदि।  
@@ -153,6 +183,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(If thou hadst done any of these acts), the Pandavas, the Panchalas, the Vrishnis, and the other kings would then have never known thy wrong-headedness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +240,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, again, doing, thy duty as a father, thou hadst, by placing Duryodhana in the path of righteousness, caused him to tread along it, then this calamity would never have overtaken thee. Thou art the wisest man on earth. Forsaking eternal virtue, how couldst thou follow the counsels of Duryodhana and Karna and Sakuni?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं तु प्राज्ञतमो लोके हित्वा धर्मं सनातनम्।  
@@ -224,6 +264,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These lamentations of thine, therefore, O king, that I hear,--of thine that art wedded to (worldly) wealth, seem to me to be honey mixed with poison.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +295,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O monarch, formerly Krishna did not respect king Yudhishthira, the son of Pandu, or Drona, so much as he used to respect thee. When, however, he came to know thee as one fallen off from the duties of a king, since then Krishna hath ceased to regard thee with respect. Thy sons had addressed various harsh speeches towards the sons of Pritha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +345,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou wast indifferent to those speeches then, O thou that wieldest sovereignty, unto thy sons. The consequence of that indifference of thine hath now overtaken thee. O sinless one, the ancestral sovereignty is now in danger. (If it is not so), obtain now the whole earth subjugated by the sons of Pritha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +402,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The kingdom that the Kurus enjoy, as also their fame had been acquired by the Pandus. The virtuous sons of Pandu added to that kingdom and that fame. Those achievements, however, of theirs became (to them) barren of fruit as they came in contact with thee, since they were deprived of even their ancestral kingdom by the covetous self.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुना निर्जितं राज्यं कौरवाणां यशस्तथा।  
@@ -387,6 +447,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Now, O king, when the battle has begun, thou censurest thy sons indicating diverse faults of theirs. This is scarcely becoming.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् पुनर्युद्धकाले त्वं पुत्रान् गर्हयसे नृप।  
@@ -406,6 +471,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Kshatriyas, while fighting, do not take care of their very lives. Indeed, those bulls among Kshatriyas fight, penetrating into the array of the Parthas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +502,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who else, indeed, save the Kauravas, would venture to fight with that force which is protected by Krishna and Arjuna, by Satyaki and Vrikodara?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +536,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Them that have Arjuna for their warrior, them that have Janardana for their counsellor, them that have Satyaki and Vrikodara for their protectors, what mortal bowman is there that would dare fight with, save the Kauravas and those that are following their lead?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां योद्धा गुडाकेशो येषां मन्त्री जनार्दनः।  
@@ -482,6 +562,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All that is capable of being achieved by friendly kings endued with heroism and observant of the duties of Kshatriyas, all that is being done by the warriors on the Kauravas side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +592,13 @@ _संजय कहते हैं—_ महाराज! मैंने स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen now, therefore, to everything that hath taken place in the terrible battle between those tigers among men viz., the Kurus and the Pandavas.'" [^g7_7_86_1_n1]
+
+[^g7_7_86_1_n1]: Apavrittam is explained by Nilakantha as endangered or made doubtful. What Sanjaya says is that if it is not so, thou shalt then have to undergo the bitterness of ruling over the whole world bestowed upon thee by the Pandavas. Either the Pandavas will snatch away thy kingdom or make thee ruler of the whole after slaying thy sons. Either of these alternatives would be bitter to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

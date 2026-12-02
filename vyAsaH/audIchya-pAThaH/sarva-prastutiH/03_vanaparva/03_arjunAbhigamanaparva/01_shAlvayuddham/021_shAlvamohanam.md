@@ -33,6 +33,11 @@ title_full = "021 श्रीकृष्णका शाल्वकी मा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'O thou tiger among men, my great enemy king Salwa, thus encountered by me in battle, again ascended the sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स पुरुषव्याघ्र शाल्वराजो महारिपुः।  
@@ -66,6 +71,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And O mighty monarch, inspired with the desire of victory, that wicked one hurled at me Sataghnis, and mighty maces, and flaming lances, and stout clubs, and as the weapons came along the sky, I speedily resisted them with my swift arrows, and cut them in two or three pieces before they came at me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +129,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there was a great noise in the welkins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शतसहस्रेण शराणां नतपर्वणाम्।  
@@ -139,6 +154,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Salwa covered Daruka, and my steeds, and my car also with hundreds of straight shafts. Then, O hero, Daruka, evidently about to faint, said unto me, 'Afflicted with the shafts of Salwa I stay in the field, because it is my duty to do so. But I am incapable of doing so (any longer). My body hath become weak!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +203,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these piteous words of my charioteer, I looked at him, and found the driver wounded with arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तस्योरसि नो मूर्ध्नि न काये न भुजद्वये।  
@@ -200,6 +225,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ प�
 
 बाणवरोत्पीडात् क्षतस्थानात् उल्बणम् उत्कटम् ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शरैर्निचितम् । ‘चिञ् चयने’ इति धातोः पूरितम् अन्तरम् अवकाशं न पश्यामि । हेतुगर्भं विशेषणम् । शरपूरितत्वान्न पश्यामीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -209,6 +239,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nor was there a spot on his breasts or the crown of his head, or body or his arms which was not, O thou foremost of sons of Pandu, covered with shafts! And blood flowed profusely from his wounds inflicted by arrows, and he looked like unto a mountain of red chalk after a heavy shower. And, O thou of mighty arms, seeing the charioteer with the reins in his hands thus pierced and enfeebled by the shafts of Salwa in the field of battle, I cheered him up!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +272,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'And, O Bharata, about this time, a certain person, having his home in Dwaraka quickly coming to my car, addressed me like a friend, delivering to me, O hero, a message from Ahuka! He seemed to be one of Ahuka's followers. And sadly and in a voice choked in sorrow, know, O Yudhishthira, he said words'--O warrior, Ahuka, the lord of Dwaraka, hath said these words unto thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ मां पुरुषः कश्चिद् द्वारकानिलयोऽब्रवीत्।  
@@ -262,6 +302,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ प�
 
 अथ मां पुरुषः कश्चिदित्यादेरध्यायशेषस्य तात्पर्यं भगवानपि क्षुद्रजनमायया मोहितः किमुत क्षुद्रजनो भगवन्माययेति शुद्धचैतन्याश्रितमेवाज्ञानमिति वा ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुनरपि साल्वस्य मायाकौशलमाह- अथ मां पुरुषः कश्चित् इत्यादिना । द्वारकानिलयः तस्य आहुकस्यैव परिचारकः कश्चित्पुरुष इव विषण्णः सन्नकण्ठेन आहुकस्यैव वच इति मामब्रवीत् । हे वीर युधिष्ठिर तन्निबोधेति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -271,6 +316,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Kesava, hear what thy father's friend sayeth: O son of the Vrishni race, O thou irrepressible one, in thy absence today Salwa, coming to Dwaraka, hath by main force killed Vasudeva!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +347,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, no need of battle any more.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपायायाद्य शाल्वेन द्वारकां वृष्णिनन्दन।  
@@ -312,6 +367,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 
 उपायाय उपगम्य विषक्ते अन्यत्र व्यासक्ते शूरसुतो वसुदेवः ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विषक्ते त्वयि इत्यत्र त्वयि विषक्ते सैन्येन सह सम्बद्धे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -321,6 +381,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cease, O Janardana! Do thou defend Dwaraka!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +407,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is thy principal duty!--Hearing these words of his, my heart became heavy, and I could not ascertain what I should do and what I should not.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्यहं तस्य वचनं श्रुत्वा परमदुर्मनाः।  
@@ -361,6 +431,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O hero, hearing of that great misfortune, I mentally censured Satyaki, and Baladeva, and also that mighty pradyumna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +461,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having reposed on them the duty of protecting Dwaraka and Vasudeva, I had gone, O son of the Kuru race, to effect the destruction of Salwa's city.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +493,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in a sorrowful heart, I asked myself,--Doth that destroyer of foes, the mighty-armed Baladeva, live, and Satyaki, and the son of Rukmini and Charudeshna possessed of prowess, and Shamva and others? For, O thou tiger among men, these living, even the bearer himself of the thunderbolt could by no means destroy Suta's son (Vasudeva)! And thought, I, It is plain that Vasudeva is dead and equally plain that the others with Baladeva at their head have been deprived of life--This was my certain conclusion. And, O mighty king, thinking of the destruction of those all, I was overwhelmed with grief! And it was in this state of mind that I encountered Salwa afresh. And now I saw, O great monarch, Vasudeva himself falling from the car of precious metals!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +559,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O warrior I swooned away, and, O king of men, my sire seemed like unto Yayati after the loss of his merit, falling towards the earth from heaven!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य रूपं प्रपततः पितुर्मम नराधिप।  
@@ -493,6 +583,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And like unto a luminary whose merit hath been lost saw my father falling, his head-gear foul and flowing loosely, and his hair and dress disordered.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +641,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then the bow Sharanga dropped from my hand, and, O son of Kunti I swooned away! I sat down on the side of the car. And, O thou descendant of the Bharata race, seeing me deprived of consciousness on the car, and as if dead, my entire host exclaimed Oh! and Alas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हाहाकृतं सर्वं सैन्यं मे गतचेतनम्।  
@@ -586,6 +686,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And my prone father with out-stretched arms and lower limbs, appeared like a dropping bird. And him thus falling, O thou of mighty arms, O hero, the hostile warriors bearing in their hands lances and axes struck grievously!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पतन्तं महाबाहो शूलपट्टिशपाणयः।  
@@ -614,6 +719,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And (beholding this) my heart trembled! and soon regaining my consciousness, O warrior, I could not see in that mighty contest either the car of costly metals, or the enemy Salwa, or my old father!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुहूर्तात् प्रतिलभ्य संज्ञा-  
@@ -641,6 +751,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then I concluded in my mind that it was certainly illusion. And recovering my senses, I again began to discharge arrows by hundreds."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

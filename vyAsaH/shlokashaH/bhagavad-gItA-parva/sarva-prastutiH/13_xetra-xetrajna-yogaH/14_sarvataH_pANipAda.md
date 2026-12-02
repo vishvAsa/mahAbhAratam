@@ -42,6 +42,11 @@ title = "14 सर्वतः पाणिपादम्"
 
 13.14 Everywhere are Its hands and feet i.e., the self in Its pure form is able to perform everywhere the works of hands and feet. Its eyes, heads and mouths are everywhere; It performs everywhere the task of eyes etc. The Sruti declares; 'Without feet or hands, He moves swiftly and seizes things; He sees without eyes, He hears without ears; (Sve. U., 3.19). It may be said that it means that the Supreme Brahman performs everywhere the task of hands, feet etc., even though He is devoid of hands and feet. If 'Brahman' is taken to mean the self, it can be asked how this power of the Supreme Brahman (namely, having hand, feet, eyes, etc., everywhere) can be attributed to the self, then the answer is that it is established in the Srutis that the pure individual self has the capacity of performing the task of hands, feet etc., because It is eal to Him. Sruti also declares: 'Then, the wise seer, shaking off good and evil, stainless, attains the supreme eality with Him' (Mun. U., 3.1.3). Sri Krsna will also teach later on: 'Resorting to this knowledge, It partakes of My nature' (14.2). It exists encompassing all things, whatever aggregate of things that exist in the world; It encompasses them. The sense is that in Its pure state, It is all-pervasive, as It has no limitation of space etc.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Shining with all the sense-faculties, without all the senses; unaffected, assuming all; guṇa-less, guṇa-tasting.'
+</details>
 </details>
 
 </div>
@@ -225,6 +230,7 @@ misconception that the Knowable is possessed of them (adjuncts), the
 भिन्नं तथा प्रपञ्चितं प्राक्।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 सर्वत इति। पूर्वोत्तरश्लोकयोः शङ्काद्वारेण सङ्गतिं दर्शयति— सच्छब्देति। ज्ञेयस्य ब्रह्मणः सच्छब्दप्रत्ययाविषयत्वादसत्त्वा- शङ्कायां प्राप्तायां सत्यां तदस्तित्वं ज्ञेयस्य सत्त्वम्। यद्यपि न सत्तदुच्यत इत्यनेन प्राप्ता तदसत्त्वशङ्का नासत्तदुच्यत इत्यनेन निराकृतैव, तथापि सच्छब्दप्रत्ययाविषयस्य तस्य कथमसच्छब्दवाच्यत्वाभाव इति प्राप्तैव पुनस्तदसत्त्वाशङ्केति बोध्यम्। सर्वतःपाणिपादमित्याद- यस्त्रयोऽलुक्समासाः। [^१_६७१]‘हलदन्तात्सप्तम्याः संज्ञायाम्’ इत्यसंज्ञात्वेऽप्यत्र प्रयोगस्त्वार्षः। तत् सर्वतःपाणिपादं सर्वतोऽक्षिशिरोमुखं सर्वतःश्रुतिमच्च भवति। तद् लोके सर्वमावृत्य तिष्ठति। यद्वा सर्वतः पाणिपादं सर्वतोऽक्षिशिरोमुखं सर्वतः श्रुतिमत् सत् लोके सर्वमावृत्य तिष्ठति। सर्वतः सर्वत्र। ननु कथं ब्रह्मणो निराकारस्य सर्वतःपाणिपादत्वम्? अत आह— सर्वप्राणिकरणोपाधिभिरिति। सर्वेषां प्राणिनां यानि करणानीन्द्रियाणि पाण्यादीनि तान्येवोपाधयः, तैः। सर्वप्राण्यन्तरात्मनः क्षेत्रज्ञस्य सर्वक्षेत्रोपाधिकत्वात् सर्वक्षेत्रगताः सर्वेऽपि पाणयः पादा उपाधय एवेत्यौपाधिकमस्य सर्वतःपाणिपादत्वं, न तु स्वाभाविकमिति भावः। अमीभिरेवोपाधिभि- रुपहितस्य क्षेत्रस्यास्तित्वं निश्चीयत इत्याह— सर्वप्राणीति। उपाधीनामिन्द्रियगम्यत्वेन सत्त्वात्। सद्भिरमीभिरात्मा अनुमीयते, उपहितपरतन्त्रत्वादुपाधीनाम्। आत्मा तावदस्ति, पाण्याद्युपाधिमत्त्वाद् घटोपाधिकाकाशवदिति। पाण्याद्युपाधयः कस्यचित् परतन्त्रा उपाधित्वात् कुण्डलवदिति च प्रयोगादिति भावः। 
@@ -259,6 +265,23 @@ misconception that the Knowable is possessed of them (adjuncts), the
 
 [[६७३]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Shining by the functions of all the senses, (yet) without the senses, unattached, yet supporting all; devoid of qualities; yet enjoying, qualities.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सर्वत इति । यत् ज्ञेयत्वेनोप्रक्रान्तमनादिमत्त्वादिलक्षणं तद्ब्रह्म । सर्वतःपाणिपादं सर्वतः पाणयः पादाश्च सर्वप्राणिसंबन्धिनो यस्य तत्सर्वतःपाणिपादम् । पाणिपादपदमनुक्तकर्मेन्द्रियाणामुपलक्षणम् । सर्वतोक्षीणि शिरांसि मुखानि च यस्य तत्सर्वतोक्षिशिरोमुखम् । अक्षिपदमनुक्तज्ञानेन्द्रियाणां मनोबुद्ध्यादीनां चोपलक्षणम् । सर्वतःशिरोग्रहणं देहानेकत्वसूचनार्थम् । घटमठादिविशेषणैराकाशो यथा तथा ब्रह्मादिपिपीलिकान्तदेहविशेषणैर्नामरूपाभ्यां स्वयं विशेष्यत इत्यर्थः । सर्वतः श्रुतयः श्रोत्राणि यस्य तत्सर्वतःश्रुतिमत् । लोके लोक्यत इति लोकः प्राणिवर्गस्तस्मिन् । लोक इति द्वितीयार्थे सप्तमी । लोकं प्राणिसमुदायं प्रकृतिं प्राकृतं च सर्वं बहिरन्तः सर्वतः स्वरूपेण चैतन्येनावृत्य घटमठादिकमाकाश इव व्याप्य तिष्ठति । स व्याप्तदेहेन्द्रियादिकमयोयस्कान्त इव चेष्टयति स्वयं न चलतीत्यर्थः । निर्विशेषस्य ब्रह्मण इदं पाणिपादादिविशेषणविशेषितं रूपमौपाधिकं मायिकं च नतु स्वाभाविकम् । स्वाभाविकत्वे निषेधायोगात् । निषिध्यते हि वैशेषिकं रूपंऽ न सत्तन्नासदुच्यतेऽ इति । तर्हीदमप्रामाणिकमितिचेन्न । ऽसर्वतःपाणिपादं तत्सर्वतोक्षिशिरोमुखम् । सर्वतः श्रुतिमल्लोके सर्वमावृत्य तिष्ठति । सर्वेन्द्रियगुणाभासं सर्वेन्द्रियविवर्जितम् । सर्वस्य प्रभुमीशानं सर्वस्य शरणं सुहृत्ऽ इत्यादिश्रुतिप्रमाणकत्वादेश्वरं रूपं व्यवहारे तत्सत्यमेव । यदेतदाराध्य तत्प्रसादेन मुमुक्षुर्मुक्तिं गच्छति । तदुक्तं च ऽमत्कर्मकृन्मत्परमःऽ इति निर्विशेषस्य क्षेत्रज्ञस्यात्मनः सविशेषस्वरूपोपन्यासस्तत्सद्भावद्योतनार्थः । सर्वतःपाणिपादालक्षणं प्रतिपादितं क्षेत्रं जानातीति वा क्षेत्रधर्मैः स्वयं ज्ञायत इति वा क्षेत्रज्ञः । तथाहि पाणिपादबुद्धीन्द्रियादयश्चेतनशक्तिनिमित्तस्वव्यापाराः स्वतः जडत्वाच्चर्मदारुमयप्रतिमादिवत् देहेन्द्रियादयः स्वतः जडाश्चेतनाधिष्ठात्रन्तर्बुद्धिपूर्वकं प्रवृत्तिमत्त्वाद्रथादिवत् । एवं सर्वप्राणिदेहेन्द्रियाद्युपाधिभिर्ज्ञेयस्य ब्रह्मणोऽस्तित्वमवगम्यते । एतदर्थमेव क्षेत्रज्ञस्यात्मनोऽसङ्गस्यापि पाणिपादादिमत्त्वमौपाधिकं मिथ्याभूतमप्युररीकृत्योच्यते भगवता मुमुक्षूणां स्वतत्त्वाभिगमाय शाखाग्रे चन्द्र इतिवत् । ततस्तदेव पारमार्थिकं रूपं यत् ऽन सत्तन्नासदुच्यतेऽ इत्युक्तम् । एतेन सर्वक्षेत्रेषु परस्परभिन्नेषु क्षेत्रज्ञस्यात्मन एकत्वं स्वसंनिधिमात्रेण तत्तद्देहेन्द्रियादिप्रवृत्तिनिमित्तत्वं प्रवर्तकत्वेन प्रवर्त्येभ्यस्तेभ्यो भिन्नत्वं निरवयवत्वं नित्यत्वं चेतनत्वमसङ्गत्वमसंसारित्वं पूर्णत्वं च बोधितं भवति ।  
+ननु तर्हि क्षेत्रज्ञस्यैवेश्वरत्वं प्राप्तमिति चेत्तदर्थमेव खलु गीताशास्त्रारम्भः । यस्मात् ऽक्षेत्रज्ञं चापि मां विद्धिऽ इति बोधयति । क्षेत्रलक्षणसंपत्तिमेव प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सर्वत इति । यत्पाणिपादादिकरणसंघाताढ्यं तद्धि क्षेत्रमुच्यते । क्षेत्रतत्कार्यसंबन्धास्पृश्यपि तदुपाधिक इव यो ऽभिलक्ष्यते स हि क्षेत्रज्ञः परमात्मा तदारोपितक्षेत्रोपाधेः मिथ्यात्वेन सदसद्विलक्षणं क्षेत्रज्ञयाथाऽऽत्म्यं ज्ञेयत्वेन व्यपदिश्यते, तस्येन्द्रियद्वयागोचरत्वेन निष्प्रपञ्चत्वात् । तदधिगमाय खलु ऽअध्यारोपापवादाभ्यां निष्प्रपञ्चं प्रपञ्च्यतेऽ इति संप्रदायविदां वचनं प्रवृत्तम् । क्षेत्रजातस्य मिथ्यात्वे ऽपि क्षेत्रज्ञयाथाऽऽत्म्याधिगमोपायत्वात् तदुपाधिकचैतन्याधिगमे निरुपाधिकचैतन्यावगमो भवेदिति सोपाधिकं वैराजं भावमाचष्टे—सर्वत इति । सर्वक्षेत्रानुस्यूतत्वेन सर्वतः पाणयः पादाश्चास्येति यद्वैराजं तत्त्वं तत्सर्वतःपाणिपादम् । तथा सर्वतः अक्षीणि शिरांसि मुखानि च यस्य तत्सर्वतोऽक्षिशिरोमुखम् । सर्वतः श्रुतिः श्रवणेन्द्रियं तदस्येति श्रुतिमत् । एवं जीवलोके सर्वमावृत्य व्याप्य यत्तिष्ठति तदेतद्वैराजं ब्रह्म सर्वोपेयभूतक्षेत्रज्ञयाथाऽऽत्म्योपायत्वात् ज्ञेयमित्युच्यते ।  
+क्षेत्रज्ञे सर्वक्षेत्राध्यारोपात् तद्वत्ता स्यादित्यपेक्षायामाह—
+</details>
 </details>
 
 </div>
@@ -275,6 +298,11 @@ misconception that the Knowable is possessed of them (adjuncts), the
 
 ॥13.14॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+It illuminates the powers of all the senses; it is destitute of all the organs (formed of Prakriti); it is unaffected, it enjoys everything (devours everything), [it supports everything], it is without qualities (of Prakriti); and it enjoys all excellence (i.e., all excellent qualities.)
+</details>
 </details>
 
 </div>
@@ -284,12 +312,18 @@ misconception that the Knowable is possessed of them (adjuncts), the
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥13.13 -- 13.18॥ एतेन ज्ञानेन यत् ज्ञेयं तदुच्यते -- ज्ञेयमित्यादि विष्ठितमित्यन्तम्। अनादिमत् परं ब्रह्म इत्यादिभिर्विशेषणैः ब्रह्मस्वरूपाक्षेपानुग्राहकं,+++(S -- स्वरूपापेक्षानु -- )+++ सर्वप्रवादाभिहितविज्ञानापृथग्भावं कथयति +++(S;;N सर्वप्रवादान्तराभिहितपृथग्भावकमुच्यते)+++। एतानि च विशेषणानि पूर्वमेव व्याख्यातानि इति किं निष्फलया,पुनरुक्त्या।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 13.14 See Comment under 13.18
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सर्वतः पाणिपादं तत् सर्वतोऽक्षिशिरोमुखम् ।  
+सर्वतः श्रुतिमल्लोके सर्वमावृत्य तिष्ठति ॥ १३ ॥
 </details>
 </details>
 
@@ -381,6 +415,16 @@ having enveloped; तिष्ठति exists.Commentary He (the knower of the 
 the Lord says in this verse that the knowable has hands and feet everywhere; etc. It directs the mind and the senses to do their proper functions. This is only the manifest aspect of Saguna Brahman (Brahman with attributes).Just as the enginedriver drives the engine; so also the knowable or the knower of the field drieves the bodyengine. It is the Inner Ruler. It is the innermost Self. It is the support; substratum or basis for this world; body; mind; lifeforce and the senses. The existence of Brahman is determined or ascertained or indicated by the existence of the limiting adjuncts; viz.; body; mind and senses; because there must be selfconsciousness behind their activities. How can you call It nonexistence thenJust as the rope is not affected by the alities or the defects of the illusory superimposed snake; so also Para Brahman
 (the knower of the field) is not affected by the superimposed world;
 body; senses; mind and the lifeforce. There is only one common consciousness is eternal; selfluminous and allpervading. That common consciousness is Para Brahman.The body; mind; senses and the lifeforce are by nature insentient. But they are moved by Brahman to action. They act on account of the mere presence of Brahman or the knower of the field. (The limiting adjuncts are illusory.) Hence they put on the semblance of consciousness; just as the iron piece puts on the semblance of a magnet when it is in the presence of a magnet.The whole world is superimposed on Brahman like the snake on the rope. This is called Adhyaropa. It is sublated by the method (Yukti) of Apavada (negation or denial).This verse is taken from the Svetasvataropanishad 3.16.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+It is manifest in the functions of the various sense-organs, yet bereft of all sense-organs, unattached, yet sustaining everything, without attributes, yet the protector of the qualities.
+</details>
+
+<details><summary>Telang</summary>
+
+It has hands and feet on all sides, it has eyes, heads, and faces on all sides, it has ears on all sides, it stands pervading everything in the world.
 </details>
 </details>
 

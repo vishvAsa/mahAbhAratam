@@ -29,6 +29,13 @@ title_full = "062 ब्राह्मणधर्म और कर्तव्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Tell his those duties in respect of persons like ourselves which are auspicious, productive of happiness in the future, benevolent, approved by all, pleasant, and agreeable.'
+
+"Bhishma said, 'The four modes of life, O puissant one, have been laid down for the Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिवान् सुखान् महोदर्कानहिंस्राल्लोँकसम्मतान् ।  
@@ -66,6 +73,11 @@ _युधिष्ठिर बोले—_ पितामह! अब आप 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The other three orders do not adopt them, O best of the Bharatas! Many acts, O king, leading to heaven and especially fit for the kingly order, have already been declared.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणस्य तु चत्वारस्त्वाश्रमा विहिताः प्रभो।  
@@ -100,6 +112,11 @@ _भीष्मजीने कहा—_ प्रभो! भरतवंश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those, however, cannot be referred to in reply to thy present query, for all of them have been duly laid down for such Kshatriyas as are not disinclined to pitilessness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तानि कर्माणि बहूनि राजन्  
@@ -128,6 +145,11 @@ _भीष्मजीने कहा—_ प्रभो! भरतवंश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmana who is addicted to the practices of Kshatriyas and Vaisyas and Sudras, incurs censure in this world as a person of wicked soul and goes to hell in the next world. Those names which are applied among men to slaves and dogs and wolves and (other) beasts, are applied, O son of Pandu, to the Brahmana who is engaged in pursuits that are improper for him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +201,11 @@ _भीष्मजीने कहा—_ प्रभो! भरतवंश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Brahmana who, in all the four modes of life. is duly engaged in the six-fold acts (of regulating the breath, contemplation, etc.), who performs all his duties, who is not restless, who has his passions under control, whose heart is pure and who is ever engaged in penances, who has no desire of bettering his prospects, and who is charitable, has inexhaustible regions of bliss in the other world. Everyone derives his own nature from the nature of his acts, in respect of their circumstances, place, and means and motives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षट्‌कर्मसम्प्रवृत्तस्य आश्रमेषु चतुर्ष्वपि ।  
@@ -207,6 +234,11 @@ _भीष्मजीने कहा—_ प्रभो! भरतवंश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shouldst, therefore, O king, regard the study of the Vedas, which is fraught with such high merit, to be equal with the exertion of kingly power, or the pursuits of agriculture, trade, and hunting. The world is set agoing by Time. Its operations are settled by the course of Time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +290,11 @@ _भीष्मजीने कहा—_ प्रभो! भरतवंश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Man does all his acts, good, bad, and indifferent, entirely influenced by Time. Those amongst the good acts of a man's past life that exert the greatest influence on the next, are liable to be exhausted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालसंचोदितो लोकः कालपर्यायनिश्चितः ।  
@@ -282,6 +319,15 @@ _भीष्मजीने कहा—_ प्रभो! भरतवंश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Men, however, are always engaged in those acts to which their propensities lead. Those propensities, again, lead a living being to every direction.'" [^g12_12_62_2_n1] [^g12_12_62_2_n2]
+
+[^g12_12_62_2_n1]: The sense seems to be that influenced by past acts everyone acts in subsequent lives. If he is a hunter in this life, it is because the influence of many cruel acts of a past life pursues him even in this.
+
+[^g12_12_62_2_n2]: Men, therefore, have not always balances of good acts to their credit. These are, however, free agents; the new acts they do determine the character of their next lives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

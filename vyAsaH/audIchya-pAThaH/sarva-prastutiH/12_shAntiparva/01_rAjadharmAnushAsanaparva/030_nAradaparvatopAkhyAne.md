@@ -29,6 +29,11 @@ title_full = "030 महर्षि नारद और पर्वतका �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'How did the son of Srinjaya become Suvarnashthivin? Why also did Parvata give Srinjaya that child? And why did he die? When the lives of all men in those days extended for a thousand years, why did Srinjaya's son die in infancy?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कथं कांचनष्ठीवी सृंजयस्य सुतोऽभवत्।  
@@ -87,6 +92,15 @@ _युधिष्ठिरने पूछा—_ भगवन्! पर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, was he in name only Suvarnashthivin? How also did he come to be so? I desire to know all this.' [^g12_12_30_1_n1]
+
+[^g12_12_30_1_n1]: Literally, one whose excreta are gold.
+
+"Krishna said, "I will recite to thee, O king, the facts as they happened.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उताहो नाममात्रं वै सुवर्णष्ठीविनोऽभवत्।  
@@ -111,6 +125,13 @@ _युधिष्ठिरने पूछा—_ भगवन्! पर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There are two Rishis, the foremost ones in the world, named Narada and Parvata. Narada is the maternal uncle and Parvata is his sister's son. With cheerful hearts, the uncle Narada and the nephew Parvata had, in days of old, O king, left heaven for a pleasant ramble on earth for tasting clarified butter and rice. Both of them, possessed of great ascetic merit, wandered over the earth, subsisting on food taken by human beings. Filled with joy and entertaining great affection for each other, they entered into a compact that, whatever wish, good or bad, would be entertained by one should be disclosed to the other, but on the event of one of them acting otherwise, he should be subject to the other's curse. Agreeing to that understanding, those two great Rishis, adored of all the worlds, repaired to king Srinjaya, the son of Sitya and said unto him, 'We two, for thy good, shall dwell with thee for a few days. O lord of earth, do thou attend to all our wants duly.' The king, saying, So be it, set himself to attend upon them hospitably. After a while, one day, the king filled with joy, introduced to those illustrious ascetics his daughter of the fairest complexion, saying, 'This my daughter will wait upon you both.
+
+Bright as the filaments of the lotus, she is beautiful and of faultless limbs, accomplished and of sweet manners, and is called Sukumari by name.' 'Very well,' said the Rishis in reply, upon which the king directed his daughter, telling her, 'O child, attend upon these two Brahmanas as thou wouldst upon the gods or thy sire.' The virtuous princess, saying, 'So be it' began to attend upon them in obedience to her father's behest. Her dutiful services and her unrivalled beauty very soon inspired Narada with a tender flame towards her. That tender sentiment began to grow in the heart of the illustrious saint like the moon gradually waxing on the accession of the lighted fortnight. The virtuous Narada, however, overwhelmed by shame, could not disclose that burning attachment to his sister's son, the high-souled Parvata. By his ascetic power, as also by signs, Parvata understood all. Inflamed with rage, the latter thereupon resolved to curse the love-afflicted Narada. And he said, 'Having of thy own accord made a compact with me that, whatever wish, good or bad, would be cherished by either of us should be disclosed to the other, thou hast violated it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +172,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These were thy own words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +223,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Brahmana!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +282,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this that I shall curse thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवां भवति वत्स्यावः कञ्चित् कालं हिताय ते ॥ १० ॥  
@@ -280,6 +316,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou didst not tell me before that thy heart has been pierced by the charms of the maiden Sukumari! It is for this that I shall curse thee. Thou art a Brahmacharin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +392,13 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art my preceptor. Thou art an ascetic and a Brahmana.
+
+Yet hast thou broken the compact thou hadst made with me. Fitted with rage I shall, for this, curse even thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु कन्या तथेत्युक्त्वा पितरं धर्मचारिणी ॥ १५ ॥  
@@ -376,6 +424,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +566,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This Sukumari shall, without doubt, become thy wife.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि कामं प्रवर्तन्तं भवानाचष्ट मे पुरा ॥ २२ ॥  
@@ -544,6 +602,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From the time of thy marriage, however, O puissant one, both she and all men shall behold thee an ape, for thy true features having disappeared, an ape shalt thou appear unto all.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -609,6 +672,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of his, the uncle Narada, filled with wrath, cursed his nephew Parvata in return, saying, 'Although thou hast ascetic merit and Brahmacharya and truth and self-restraint, and although thou art ever devoted to virtue, thou shalt not yet succeed in proceeding to heaven.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद् वाक्यं तु विज्ञाय नारदः पर्वतं तथा॥२६॥  
@@ -639,6 +707,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Filled with rage and desire of vengeance, they thus cursed and flamed against each other like a couple of infuriated elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तु शप्त्वा भृशं क्रुद्धौ परस्परममर्षणौ ॥ २८ ॥  
@@ -664,6 +737,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From that time the high-souled Parvata began to wander over the earth, respected as he deserved, O Bharata, for his own energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -691,6 +769,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Narada then, that foremost of Brahmanas, obtained according to due rites the hand of Srinjaya's daughter, the faultless Sukumari.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तामलभत् कन्यां नारदः सृंजयात्मजाम् ॥ ३० ॥  
@@ -716,6 +799,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The princess, however, beheld Narada exactly as the curse had said. Indeed, just after the last of the wedding mantras had been recited, Sukumari beheld the celestial Rishi to have a face like that of an ape.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +831,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She, however, did not on that account, disregard her lord. On the other hand, she dedicated her love to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुकुमारी च देवर्षिं वानरप्रतिमाननम् ॥ ३२ ॥  
@@ -768,6 +861,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the princess, chaste as she was, devoted herself entirely to her lord and did not in her heart even desire any one else among the gods, Munis, and Yakshas for a husband.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -821,6 +919,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One day, as the illustrious Parvata, in course of his wanderings, entered a solitary forest, he beheld Narada there. Saluting him, Parvata said, 'Show thy grace unto me by permitting me, O puissant one, to co to heaven.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभिवाद्य प्रोवाच नारदं पर्वतस्तदा ॥ ३५ ॥  
@@ -846,6 +949,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing the cheerless Parvata kneeling before him with joined hands, Narada, himself mere cheerless, said unto him, 'Thou hadst cursed me first, saying, 'Be thou an ape!' After thou hadst said so unto me, I cursed thee from anger, saying, 'From this day thou shalt not dwell in heaven!' It was not well of thee, since thou art like a son unto me.' The two saints then freed each other from their mutual curses. Beholding her husband possessed of celestial form and blazing with beauty, Sukumari fled from him, taking him to be somebody other than her lord. Seeing the beautiful princess flying away from her lord, Parvata addressed her, saying, 'This one is even thy husband. Do not entertain any scruple. This one is the illustrious and puissant Rishi Narada, that foremost of virtuous persons. He is thy lord, of one soul with thee. Do not have any doubt.' Assured in diverse ways by the high Parvata and formed also of the curse on her lord, the princess regained her equanimity. Then Parvata proceeded to heaven and Narada to his home."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +1014,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva continued, 'The illustrious Rishi Narada, who was himself an actor in this matter, is here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यवर्तयेतां तौ शापावन्योन्येन तदा मुनी ॥ ३९ ॥  
@@ -954,6 +1067,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of men, asked by thee, he will tell thee everything that happened.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

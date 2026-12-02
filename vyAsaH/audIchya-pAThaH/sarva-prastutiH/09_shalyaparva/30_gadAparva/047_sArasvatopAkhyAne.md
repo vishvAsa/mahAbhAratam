@@ -29,6 +29,11 @@ title_full = "047 वरुणका अभिषेक तथा अग्न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "This history, O regenerate one, that I have heard from thee is exceedingly wonderful, this narration, in detail, of the installation, according to due rites, of Skanda.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्यद्भुतमिदं ब्रह्मन् श्रुतवानस्मि तत्त्वतः।  
@@ -74,6 +79,11 @@ _जनमेजयने कहा—_ ब्रह्मन्! आज मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou possessed of wealth of asceticism, I deem myself cleansed by having listened to this account.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषेकं कुमारस्य दैत्यानां च वधं तथा।  
@@ -93,6 +103,11 @@ _जनमेजयने कहा—_ ब्रह्मन्! आज मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My hair stands on end and my mind hath become cheerful. Having heard the history of the installation of Kumara and the destruction of the Daityas, great hath been my joy. I feel a curiosity, however, in respect of another matter. How was the Lord of the waters installed by the celestials in that tirtha in days of yore? O best of men, tell me that, for thou art possessed of great wisdom and art skilled in narration!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +134,11 @@ _जनमेजयने कहा—_ ब्रह्मन्! आज मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Listen, O king, to this wonderful history of what transpired truly in a former Kalpa!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +168,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In days of yore, in the Krita age, O king, all celestials, duly approaching Varuna, said unto him these words, 'As Shakra, the Lord of the celestials, always protects us from every fear, similarly be thou the Lord of all the rivers!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथास्मान् सुरराट् शक्रो भयेभ्यः पाति सर्वदा ॥ ६ ॥  
@@ -174,6 +199,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou always residest, O god, in the Ocean, that home of makaras! This Ocean, the lord of rivers, will then be under thy dominion! Thou shalt then wax and wane with Soma!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +235,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Thus addressed) Varuna answered them, saying, 'Let it be so!' All the celestials then, assembling together, made Varuna having his abode in the ocean the Lord of all the waters, according to the rites laid down in the scriptures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति तान् देवान् वरुणो वाक्यमब्रवीत्।  
@@ -232,6 +267,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having installed Varuna as the Lord of all aquatic creatures and worshipping him duly, the celestials returned to their respective abodes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषिच्य ततो देवा वरुणं यादसां पतिम् ॥ १० ॥  
@@ -258,6 +298,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Installed by the celestials, the illustrious Varuna began to duly protect seas and lakes and rivers and other reservoirs of water as Shakra protects the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +333,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in that tirtha also and giving away diverse kinds of gifts, Baladeva, the slayer of Pralamva, possessed of great wisdom, then proceeded to Agnitirtha, that spot where the eater of clarified butter, disappearing from the view, became concealed within the entrails of the Sami wood. When the light of all the worlds thus disappeared, O sinless one, the gods then repaired to the Grandsire of the universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत्राप्युपस्पृश्य दत्त्वा च विविधं वसु।  
@@ -310,6 +360,15 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they said, 'The adorable Agni has disappeared. We do not know the reason. Let not all creatures be destroyed. Create fire, O puissant Lord!'"
+
+Janamejaya said, "For what reason did Agni, the Creator of all the worlds, disappear? How also was he discovered by the gods? Tell me all this in detail."
+
+Vaishampayana said, "Agni of great energy became very much frightened at the curse of Bhrigu. Concealing himself within the entrails of the Sami wood, that adorable god disappeared from the view. Upon the disappearance of Agni, all the gods, with Vasava at their head, in great affliction, searched for the missing god.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +405,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Finding Agni then, they saw that god lying within the entrails of the Sami wood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +522,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The celestials, O tiger among king, with Brihaspati at their head, having succeeded in finding out the god, became very glad with Vasava amongst them. They then returned to the places they had come from.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवाः सर्वे नरव्याघ्र बृहस्पतिपुरोगमाः ॥ २० ॥  
@@ -483,6 +552,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Agni also, from Bhrigu's curse, became an eater of everything, as Bhrigu, that utterer of Brahma, had said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +584,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The intelligent Balarama, having bathed there, then proceeded to Brahmayoni where the adorable Grandsire of all the worlds had exercised his functions of creations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राप्याप्लुत्य मतिमान् ब्रह्मयोनिं जगाम ह ॥ २२ ॥  
@@ -535,6 +614,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In days of yore, the Lord Brahman, along with all the gods, bathed in that tirtha, according to due rites for the celestials. Bathing there and giving away diverse kinds of gifts, Valadeva then proceeded to the tirtha called Kauvera where the puissant Ailavila, having practised severe austerities, obtained, O king, the Lordship over all treasures. While he dwelt there (engaged in austerities), all kinds of wealth, and all the precious gems came to him of their own accord. Baladeva having repaired to that tirtha and bathed in its waters duly gave much wealth unto the Brahamanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -626,6 +710,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rama beheld at that spot the excellent woods of Kuvera. In days of yore, the high-souled Kuvera, the chief of the Yakshas, having practised the severest austerities there, obtained many boons. There were the lordship of all treasures, the friendship of Rudra possessed of immeasurable energy, the status of a god, the regency over a particular point of the compass (the north), and a son named Nakakuvera. These the chief of the Yakshas speedily obtained there, O thou of mighty arms! The Maruts, coming there, installed him duly (in his sovereignty).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददृशे तत्र तत् स्थानं कौबेरे काननोत्तमे ॥ २७ ॥  
@@ -684,6 +773,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He also obtained for a vehicle a well-equipped and celestial car, fleet as thought, as also all the affluence of a god.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषिक्तश्च तत्रैव समागम्य मरुद्‌गणैः ॥ ३० ॥  
@@ -714,6 +808,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bathing in that tirtha and giving away much wealth, Vala using white unguents thence proceeded quickly to another tirtha. Populous with all kinds of creatures, that tirtha is known by the name Vadarapachana. There the fruits of every season are always to be found and flowers and fruits of every kind are always abundant."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

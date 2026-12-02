@@ -29,6 +29,11 @@ title_full = "021 कौरव-सेनाको देखकर युधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said,--"Beholding the vast Dhartarashtra army ready for battle, king Yudhisthira, the son of Kunti, gave way to grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहतीं धार्तराष्ट्रस्य सेनां दृष्ट्वा समुद्यताम्।  
@@ -80,6 +85,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing that impenetrable array formed by Bhishma and regarding it as really impenetrable, the king became pale and addressed Arjuna, saying,--O, mighty-armed Dhananjaya, how shall we be able to fight in battle with the Dhartarashtras who have the Grandsire for their (chief) combatant? Immovable and impenetrable is this array that hath been designed, according to the rules laid down in the scriptures, by that grinder of foes, Bhishma, of transcendent glory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजय कथं शक्यमस्माभिर्योद्‌धुमाहवे ।  
@@ -120,6 +130,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With our troops we have become doubtful (of success), O grinder of foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं संशयं प्राप्ताः ससैन्याः शत्रुकर्षण।  
@@ -145,6 +160,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How, indeed, will victory be ours in the face of this mighty array?'--Thus addressed, that slayer of foes Arjuna answered Yudhisthira, the son of Pritha, who had been plunged into grief at sight, O king, of thy army, in these words,--Hear, O king, how soldiers that are few in number may vanquish the many that are possessed of every quality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथार्जुनोऽब्रवीत् पार्थं युधिष्ठिरममित्रहा ।  
@@ -164,6 +184,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art without malice; I shall, therefore, tell thee means, O king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +210,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishi Narada knows it, as also both Bhishma and Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ते कारणं राजन् प्रवक्ष्याम्यनसूयवे।  
@@ -204,6 +234,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Referring to this means, the Grandsire himself in days of old on the occasion of the battle between the Gods and the Asuras said unto Indra and the other celestials.--They that are desirous of victory do not conquer by might and energy so much as by truth, compassion, righteousness and energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +280,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Discriminating then between righteousness, and unrighteousness, and understanding what is meant by covetousness and having recourse to exertion fight without arrogance, for victory is there where righteousness is.--For this know, O king, that to us victory is certain in (this) battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यक्त्वाधर्मं च लोभं च मोहं चोद्यममास्थिताः।  
@@ -271,6 +311,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, as Narada said,--There is victory where Krishna is.--Victory is inherent to Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं राजन् विजानीहि ध्रुवोऽस्माकं रणे जयः।  
@@ -290,6 +335,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, it followeth Madhava. And as victory is one of its attributes, so humility is his another attribute.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +366,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Govinda is possessed of energy that is infinite.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्ततेजा गोविन्दः शत्रुपूगेषु निर्व्यथः।  
@@ -335,6 +390,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even in the midst of immeasurable foes he is without pain. He is the most eternal of male beings. And there victory is where Krishna is.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +421,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even he, indestructible and of weapons incapable of being baffled, appearing as Hari in olden days, said in a loud voice unto the Gods and the Asuras,--Who amongst you would be victorious?--Even the conquered who said.--With Krishna in the front we will conquer. --And it was through Hari's grace that the three worlds were obtained by the gods headed by Sakra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं कृष्ण जयेमेति यैरुक्तं तत्र तैर्जितम्।  
@@ -380,6 +445,15 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not, therefore, behold the slightest cause of sorrow in thee, thee that hast the Sovereign of the Universe and the Lord himself of the celestials for wishing victory to thyself." [^g6_6_21_1_n1] [^g6_6_21_1_n2]
+
+[^g6_6_21_1_n1]: The Bengal texts read Dharmenikena chanagha which is evidently faulty, remembering that the words are Brahman's to Indra and the celestials. The Bombay reading is Dharmenaivodyamena cha which I have adopted.
+
+[^g6_6_21_1_n2]: The sense is that they, viz., the gods, who accepted Krishna's lead, or selected him for their leader, became victorious. The Bengal reading is evidently superior, viz., Anu Krishna literally "behind Krishna," i.e., "with Krishna in the front, or "with Krishna as a leader." The Bombay reading is Katham Krishna. If this were adopted, the meaning would be, "How O Krishna, shall we conquer?" I do not understand how victory should be theirs who answered in this way. Of course, the answer implies modesty. But modesty is not the sole requisite of victory, nor is modesty inculcated here as the chief means of victory.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

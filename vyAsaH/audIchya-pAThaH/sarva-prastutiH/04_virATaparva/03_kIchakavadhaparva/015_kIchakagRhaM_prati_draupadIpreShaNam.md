@@ -29,6 +29,13 @@ title_full = "015 रानी सुदेष्णाका द्रौपद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Rejected thus by the princess, Kichaka, afflicted with maddening lust and forgetting all sense of propriety, addressed Sudeshna saying, 'Do thou, Kekaya's daughter, so act that thy Sairindhri may come into my arms. Do thou, O Sudeshna, adopt the means by which the damsel of the gait of an elephant may accept me; I am dying of absorbing desire.'
+
+"Vaisampayana continued, 'Hearing his profuse lamentations, that gentle lady, the intelligent queen of Virata, was touched with pity. And having taken counsel with her own self and reflected on Kichaka's purpose and on the anxiety of Krishna, Sudeshna addressed the Suta's son in these words, 'Do thou, on the occasion of some festival, procure viands and wines for me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्याख्यातो राजपुत्र्या सुदेष्णां कीचकोऽब्रवीत्।  
@@ -49,6 +56,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 2–10)</summary>
+
+I shall then send my Sairindhri to thee on the pretence of bringing wine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +190,13 @@ _सुदेष्णा बोली—_ भाई! यह सुन्दर�
 
 राजा भी इसे यहाँ देखकर मोहित हो गये थे, तब मैंने इसकी कही हुई सच्ची बातें बताकर उन्हें किसी प्रकार समझा-बुझाकर शान्त किया।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स प्रोवाच सुदुःखार्तो भगिनीं निश्वसन्निव । अव्यक्तमृदुना नाम्ना  
+शुष्यमाणः पुनः पुनः इत्यत्र अव्यक्तमृदुना नाम्ना सुदेष्णां सम्बोध्य प्रोवाचेति सम्बन्धः ।  
+अन्तर्हितं तत इत्यत्र अन्तर्हितं रक्षः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -240,6 +259,11 @@ _सुदेष्णा बोली—_ भाई! यह सुन्दर�
 
 सैरन्ध्रीने स्वयं ही मुझसे उनके महान् बलका परिचय दिया है। भ्रातृस्नेहके कारण मैंने तुमसे यह गोपनीय बात भी बता दी है।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दुरात्मा ह्यात्मसम्मतेः इत्यत्र आत्मसम्मतेः तादर्थ्ये षष्ठी । आत्मसम्मत्यर्थम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +274,11 @@ _सुदेष्णा बोली—_ भाई! यह सुन्दर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 11–12)</summary>
+
+And when she will repair thither do thou in solitude, free from interruption, humour her as thou likest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा गमिष्यसि वै कृच्छ्रां गतिं परमदुर्गमाम्।  
@@ -259,6 +288,15 @@ _सुदेष्णा बोली—_ भाई! यह सुन्दर�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसे ध्यानमें रखनेसे तुम अत्यन्त दुःखदायिनी संकटपूर्ण परिस्थितिमें नहीं पड़ोगे। गन्धर्वलोग बलवान् हैं। वे तुम्हारे कुल और सम्पत्तिका भी नाश कर सकते हैं।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मा गमिष्यसि वै इत्यत्र मा एतद्द्रोष्ठी तव माऽस्तु इति योजना ।
+
+मा गमिष्यसि दुर्बुद्धे इत्यत्र मा इदं वचनं माऽस्तु । दुर्गान्तरान्तरां दुःखेन गन्तुं योग्यमन्धंतमः तस्य अन्तरन्तर्विद्यमानाम् ।
+
+कीटपुञ्जगुहाशया इत्यत्र कीटपुञ्जवत् वनगुहायां निलीनाः ।
 </details>
 </details>
 
@@ -280,6 +318,11 @@ _सुदेष्णा बोली—_ भाई! यह सुन्दर�
 
 इसलिये यदि तुम्हें अपने प्राण प्रिय हैं और यदि तुम मेरा भी प्रिय करना चाहते हो तो इस सैरन्ध्रीमें मन न लगाओ। उसका चिन्तन छोड़ दो और उसके पास कभी न जाओ।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सा त्वं दृष्ट्वा इत्यत्र सा त्वं जीवितं मम जीवितं इच्छसि यदिच्छसि तर्हि दृष्ट्वा अवसरं दृष्ट्वा एनां मयि नयस्वेति योजना ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +336,11 @@ _सुदेष्णा बोली—_ भाई! यह सुन्दर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 13–18)</summary>
+
+Thus soothed, she may incline her mind to thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +427,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘मैं देखती हूँ; तेरे कारण मेरे सभी भाई और सुहृद् नष्ट हो जायँगे। तू ऐसी अनुचित इच्छाको अपने मनमें स्थान दे रहा है; मैं इसके लिये क्या कर सकती हूँ? अपनी भलाई किस बातमें है, यह तू नहीं समझता है और केवल कामका ही गुलाम हो रहा है।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यत्त्वमेवमभीप्सित इत्यत्र यत् यस्मात्त्वम् एवमभीप्सितः एवम् अभीप्सितं यस्य स तथोक्तोऽसि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -429,6 +482,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 19–20)</summary>
+
+"Vaisampayana continued, 'Thus addressed, he went out of his sister's apartments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतस्त्वं धर्मराजस्य विषयं नात्र संशयः।  
@@ -459,6 +517,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘मेरे लिये सबसे महान् दुःखकी बात यह है कि मैं सारे परिणामोंको समझ-बूझकर भी भ्रातृ-स्नेहके कारण तेरी आज्ञाका पालन करूँगी। तू अपने कुलका संहार करके संतुष्ट हो ले’।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विदितार्था भविष्यामि इत्यत्र विदितः अर्थः मदुक्तवाक्यस्य अर्थः यया सा तथोक्ता ।  
+न युक्तं सूतपुत्रेण इत्यत्र सूतपुत्रेण कृतं न युक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -468,6 +532,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he soon procured wines well-filtered and worthy of a king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +553,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 कृष्णायाः प्राप्त्यर्थे उद्योगमुद्यमं चानुचिन्त्येति योज्यम् ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मध्वन्नार्थं तव इत्यत्र मधु मद्यम् ।  
+क्रोधादस्तमवर्तत इत्यत्र कीचकस्य अस्तम् अस्तमयो यथा भवति तथा अस्तं धूमोच्छ्वासः अवर्ततेति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -493,6 +568,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 5–8)</summary>
+
+And employing skilled cooks, he prepared many and various kinds of choice viands and delicious drinks and many and various kinds of meat of different degrees of excellence. And when all this had been done, that gentle lady Sudeshna, as previously counselled by Kichaka, desired her Sairindhri to repair to Kichaka's abode, saying, 'Get up, O Sairindhri and repair to Kichaka's abode to bring wine, for, O beauteous lady, I am afflicted with thirst.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +614,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 विजने एकान्ते निरवग्रहे निष्प्रतिबन्धे ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विजने निरवग्रहाम् इत्यत्र अव अधःकृत्य ग्रहः ग्रहणं बलात्कारेण ग्रहः तद्रहितां निरवग्रहाम् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -572,6 +657,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 भक्षांश्च विविधाकारान् बहूंश्चोच्चावचांस्तदा।  
 कारयामास कुशलैरन्नं पानं सुशोभनम् ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सम्पाकायां सुरायाम् इत्यत्र सम्यक् पाको यस्याः, सम्पाका ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -580,6 +670,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 25–28)</summary>
+
+Thereupon the Sairindhri replied, 'O princess, I shall not be able to repair to Kichaka's apartments. Thou thyself knowest, O queen, how shameless he is. O thou of faultless limbs, O beauteous lady, in thy palace I shall not be able to lead a lustful life, becoming faithless to my husbands. Thou rememberest, O gentle lady, O beautiful one, the conditions I had set down before entering thy house. O thou of tresses ending in graceful curls, the foolish Kichaka afflicted by the god of desire, will, on seeing me, offer me insult.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +767,11 @@ _कीचक बोला—_ सुदेष्णे! मैंने ना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, I will not go to his quarters. Thou hast, O princess, many maids under thee. Do thou, good betide thee, send one of them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तमाह विनिःश्वस्य प्रतिगच्छ स्वकं गृहम्।  
@@ -682,6 +782,15 @@ _कीचक बोला—_ सुदेष्णे! मैंने ना�
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! तब सुदेष्णा लंबी साँस खींचकर उससे बोली—‘तुम अपने घर लौट जाओ। मैं सैरन्ध्रीको शीघ्र ही वहाँसे मदिरा ले आनेके लिये आज्ञा देती हूँ’।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अथाङ्गुष्ठेनेव गृह्णन् इत्यत्र अङ्गुष्ठेन स्वहस्ताङ्गुष्ठेन भीमस्याङ्गुष्ठं गृह्णन्निव प्रत्यषेधयत् नखरेखया निषेधं कृतवान् ।
+
+आकारं परिरक्षन्ती इत्यत्र धर्मसंहितां प्रतिज्ञाम् आसंवत्सरमेवं स्थास्याम इति भर्तॄणां स्वस्याश्च प्रतिज्ञाम् आकारं प्रतिज्ञानुगुणाकारं च परिरक्षन्ती ।
+
+धर्मे सत्ये प्रतिष्ठताम् इत्यत्र धर्मे सत्ये च प्र प्रकर्षेण तिष्ठतां राज्ञामिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -691,6 +800,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For, surely, Kichaka will insult me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -710,6 +824,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 9–18)</summary>
+
+Sudeshna said, 'Sent by me, from my abode, surely he will not harm thee.' And having said this, she handed over a golden vessel furnished with a cover. And filled with apprehension, and weeping, Draupadi mentally prayed for the protection of the gods, and set out for Kichaka's abode for fetching wine. And she said, 'As I do not know another person save my husbands, by virtue of that Truth let Kichaka not be able to overpower me although I may approach his presence.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -905,6 +1024,17 @@ _सुदेष्णा बोली—_ शुभे! मैंने तु�
 नैव त्वां जातु हिंस्यात् स इतः सम्प्रेषिता मया।  
 इत्युक्त्वा प्रददौ पात्रं सपिधानं हिरण्मयम् ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+व्यवस्यति निराकृत इत्यत्र निराकृतः मया निराकृतोऽपि व्यवस्यति बलाद्ग्रहीतुं निश्चयं करिष्यति ।
+
+सापिधानं हिरण्मयम् इत्यत्र ऽअविधानतिरोधानपिधानाच्छादनानि चऽ इत्यमरः । अपिधानेन सहितं सापिधानम् । या सुरा इत्यत्र जातमन्था सारोद्धाराय जातमथना ।  
+॥ इति षोडशोऽध्यायः ॥  
+॥ अथ सप्तदशोऽध्यायः ॥
+
+विनियुक्तमथापि वै । क्रियाणामक्रियाणां च प्रवणे पुण्यपापयोः इत्यत्र क्रियाणामक्रियाणां च फलभूतयोः पुण्यपापयोः प्रवणे नम्रे आसक्ते सञ्जीवदुर्जीववृन्दे, अथापि पूर्वोक्तद्वन्द्वद्वयादनन्तरमपि विनियुक्तं द्वन्द्वं वै इति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -966,6 +1096,11 @@ _सैरन्ध्रीने कहा—_ भगवन्! यदि म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 19–21)</summary>
+
+"Vaisampayana continued, 'And that helpless damsel then adored Surya for a moment. And Surya, having considered all that she urged, commanded a Rakshasa to protect her invisibly. And from that time the Rakshasa began to attend upon that blameless lady under any circumstances. And beholding Krishna in his presence like a frightened doe, the Suta rose up from his seat, and felt the joy that is felt by a person wishing to cross to the other shore, when he obtains a boat.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

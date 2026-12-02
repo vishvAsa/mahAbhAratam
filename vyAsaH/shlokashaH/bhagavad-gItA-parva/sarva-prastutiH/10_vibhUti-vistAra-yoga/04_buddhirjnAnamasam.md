@@ -48,6 +48,11 @@ is freedom from the delusion of perceiving as silver the mother-of-pearl etc., w
 'Infamy' is notoriety of possessing bad alities. The workings of the mind which are in accordance with fame and infamy must be understood here, because it is the subject-matter of the context. Austerity and beneficence are to be understood in the same way. All these mental faculties - these functioning of the mind - resulting either in activity or inactivity, are from Me alone, i.e., are dependent on My volition.
 Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of all beings, have their activity dependent on My Will.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Decision, Knowledge, Disillusion, Forgiveness, Veracity, Government, Restraint; Happines, and Affliction; Geniality and Non-geniality, Dread and Non-dread;'
+</details>
 </details>
 
 </div>
@@ -129,11 +134,29 @@ Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of 
 एवेत्यर्थः। मत्तएव भवन्तीत्युत्तरेणान्वयः।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 बुद्धिरिति। इतश्चेति। मम सर्वादित्वेन, अनादित्वेन, सुरगणमहर्ष्याद्यविदितप्रभावत्वेन च केवलं न महेश्वरत्वम् , किन्तु हेत्वन्तरादपीत्यर्थः। बुद्धिर्नान्तःकरणं, तस्य द्रव्यत्वेन ज्ञानादिगुणसहपाठायोगादित्यभिप्रेत्याह— अन्तःकरणस्येति। बुद्धिशब्दस्य तत्र प्रयोगे लोकप्रसिद्धिं दर्शयति— तद्वन्तमिति। तच्छब्दस्यान्तःकरणस्य सूक्ष्माद्यर्थावबोधनसामर्थ्यमर्थः। बुद्धिमानिति। अन्यथा सर्वस्याप्यन्तःकरणवत्त्वाविशेषाद् एकस्मिन् पुरुषे बुद्धिमत्त्वप्रसिद्धिर्न सङ्गच्छेतेति भावः। वदन्ति लोका इति शेषः। बोद्धुं शक्येषु बोद्धव्येषु , बोद्धुं योग्येष्विति वा; विज्ञेयेष्वित्यर्थः। प्रत्युत्पन्नेषु उत्पन्नेषूत्पन्नेषु सर्वेषु कार्येष्वित्यर्थः, प्रतेर्वीप्सार्थकत्वात्। ‘सप्तम्या बहुलमम्भावः’ इति [^१_४९६]बहुलग्रहणाद् न अम्भावः। देहेन्द्रियादिसर्वपदार्थेष्विति यावत्। विवेकपूर्विका आत्मानात्मविवेकपूर्विकेत्यर्थः। ‘उत्पन्नानीमानि सर्वाण्यपि कार्याणि देहादीन्यनात्मानः एव’ इत्याकारको विवेकः। स पूर्वः प्रथमो यस्याः सा विवेकपूर्विका विवेक- पुरःसरेत्यर्थः। मतिप्रवृत्तिः बुद्धिप्रवृत्तिः असम्मोहः इत्युच्यते। अनात्मसु आत्मेति मोहाभावः इति यावत्। आत्मानुभवस्य स्वानुभवसिद्धार्थस्येत्यर्थः। बाह्येन्द्रियाणि चक्षुरादीनि। अन्तःकरणम् अन्तरिन्द्रियं मनः। उपशमो निर्व्यापारता। तद्विपर्ययः उत्पत्तिविपर्ययः, नाश इति यावत्। तदभावो भयाभावः॥४॥
 
 [^१_४९६]: ‘तृतीयासप्तम्योः बहुलम्’(पा.सू. २-४-८४) इति सूत्रे इति आदिः।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Intelligence, wisdom, non-illusion, patience, truth, self-restraint, calmness, pleasure, pain, birth, death, fear, and security; innocence, equanimity, contentment, austerity, beneficence, fame, shame; (these) different kinds of dispositions of beings arise from Me alone.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+बुद्धिरिति द्वाभ्याम् । ज्ञानं ब्रह्मात्मैकत्वविषयं परोक्षमपरोक्षं च । बुद्धिस्तदेवाहमिति ज्ञातुर्ब्रह्ममात्रत्वनिश्चयात्मिका असंमोहः पुनर्विपरीतभावनानुदयः । क्षमाऽध्यात्मिकाद्युपद्रवसहिष्णुता । सत्यं यथार्थवचनम् । सत्यमिति ब्रह्मचर्यादीनामुपलक्षणम् । दमो बाह्येन्द्रियनिग्रहः । शमोऽन्तःकरणस्य विषयप्रवृत्त्युपरमः । अहिंसा ब्रह्मनिष्ठया स्वाऽहिंसनम् । समता सर्वत्र समदर्शनम् । तुष्टिः स्वानन्दानुभवः । तपश्चित्तैकाग्र्यम् । दानं दण्डन्यासः । मनोवाक्कायकर्मभिः प्राणिनामदण्डनमपीडनमित्यर्थः । ‘दण्डन्यासः परं दानम्’ इति स्मरणात् । यशः ब्रह्मविदयमिति सर्वत्र कीर्तिः । अयशो दुष्कीर्तिः । अयश इत्यबुद्धिरज्ञानं संमोहः । अक्षमा असत्यमदमोऽशमः हिंसा इत्यादीनामुक्तविपरीतानामुपलक्षणम् । सुखं वैषयिकम् । दुःखमाध्यात्मिकाद्युपद्रवनिमित्तकम् । भवः उत्पत्तिरभावो विनाशः । भयं भूतेभ्यस्त्रासः । अभयं तदभावः । एवं पृथग्विधा नानाप्रकारा उक्ता अनुक्ताः कामक्रोधलोभमोहदम्भदर्पासूयाहंकारादयो भावा विकारा राजसास्तामसाश्चाबुद्ध्याद्ययशोन्ता बन्धहेतवो गुणवद्द्बजनशून्यानां भूतानां प्राणिनां मत्त एवेश्वराद्भवन्ति बुद्ध्यादियशोन्तानि मुक्तिसाधनानि मद्भजनवतां मत्त एव भवन्त्यतो मुमुक्षुभिर्मदुपासनमवश्यं कर्तव्यम् । मदुपास्त्या सर्वपापनिवृत्तिर्ज्ञानं च ससाधनं सिद्ध्यतीति भावः । एतेन संसारमोक्षस्थितिबन्धहेतुरित्यादिश्रुतिप्रसिद्धं संसारबन्धतन्मोक्षकारणत्वं स्वस्य प्रतिपादितं भवति । तेन मुमुक्षुभजनीयत्वं च सिद्धमिति द्वयोरर्थः ।  
+‘भवन्ति भावा भूतानाम्’ इति स्वस्य मुमुक्षूपास्यत्वे कारणं दुष्टशिष्टनिग्रहानुग्रहसामर्थ्यं बन्धमोक्षहेतुत्वं सर्वतन्त्रस्वातन्त्र्यं सर्वज्ञत्वं सर्वेश्वरत्वं च सूचयित्वाऽधुना सामान्येन स्वविभूतिं मन्दप्रज्ञानामुपासनीयं वस्तु निर्दिशति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+बुद्धिरिति । बुद्धिः सदसद्विवेककुशला सदसतोः सूक्ष्मसूक्ष्मतरसूक्ष्मतमग्राहकत्वात् , अत एवैवं बुद्धिविशिष्टं बुद्धिमन्तमाहुः । ज्ञानं श्रुत्याचार्यप्रसादजनितशास्त्रार्थगोचरम् । तस्मिन्नतद्भावः संमोहः, तद्विपरीतो ऽसंमोहः । क्षमा परकृतमानावमानसहिष्णुता । यथा दृष्टं यथा श्रुतं यथा ऽनुभूतं तथा तथा शंसनं सत्यम् । दमो बाह्येन्द्रियनिग्रहः । शमो ऽन्तरिन्द्रियनिग्रहः । स्वानुकूलविषयलाभजं सुखम् । तद्विपरीतं दुःखम् । यस्यकस्यचिद्वस्तुन उद्भवो हि भवः । तद्विपरीतस्त्वभावः । त्रासो भयम् । तद्विपर्ययो ऽभयमेव च । एतत्सर्वं मत्त एव भवतीत्युत्तरेणान्वयः ।  
+अहिंसाऽऽदयो ऽपि मत्त एव भवन्तीत्याह—
 </details>
 </details>
 
@@ -161,6 +184,11 @@ Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of 
 विनयः; शमो बाह्यान्तःकरणसंयम इत्यपरः; तदप्यसदिति भावेनाह -- **दम** इति।
 कुत इत्यत आह --,**शम** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Buddhi (the inner sense, mind or discrimination,) perception, absence of wish to do what is prohibited (or absence of misapprehension), forbearance and forgiveness, truthfulness, restraint of the senses, reposing the mind on the Lord (devotion), pleasure and pain, origination, existence (sustenance), fear and also fearlessness ;
+</details>
 </details>
 
 </div>
@@ -170,12 +198,18 @@ Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.1 -- 10.5॥ प्राक्तनैर्नवभिरध्यायैर्य एवार्थो लक्षितः; स एव प्रतिपदपाठैरस्मिन्नध्याये प्रतायते। तथा चाह -- भूय एव इति। उक्तमेवार्थं स्फुटीकर्तुं +++(;N;K विस्पष्टीकर्तुं)+++ पुनः कथ्यमानं श्रृण्विति। अर्जुनोऽपि एवमेवाभिधास्यति भूयः कथय +++(X; 18)+++ इति। इत्यध्यायतात्पर्यम्। शिष्टं निगदव्याख्यातमिति ( -- व्याख्यानमिति) किं पुनरुक्तेन सन्दिग्धं तु निर्णेष्यते। भूय इत्यादि पृथग्विधा इत्यन्तम्। असंमोहः उत्साहः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.4 See Comment under 10.5
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+बुद्धिर्ज्ञानमसंमोहः क्षमा सत्यं दमः शमः ।  
+सुखं दुःखं भवोऽभावो भयं चाभयमेव च ॥ ४ ॥
 </details>
 </details>
 
@@ -273,6 +307,16 @@ forgiveness; सत्यम् truth; दमः selfrestraint; शमः calmne
 happiness; दुःखम् pain; भवः birth or existence; अभावः nonexistence; भयम्
 fear; च and; अभयम् fearlessness; एव even; च and. Commentary Intellect is the power which the Antahkarana (the fourfold inner instrument -- the mind; the subconscious mind; intellect and egoism) has of understanding subtle objects. Wisdom is knowledge of the Self. Nondelusion is freedom from illusion. It consists in acting with discrimination when anything has to be done or kown at the moment. Patience is the nonagitation of the mind when assaulted or abused. Not thinking of any harm of evil for those who ahve assulted or abused is also patience. Patience is enduring without lamentation the three kinds of pains; Adhyatmika; Adhidaivika and Adhibhautika Taapas. Fever; etc.; is Adhyatmika pain. Pain or discomfort from severe cold; heat; too much rain; thunder; and lightning is Adhidaivika pain. Pain from scorpionsting; snakite; and wild animals is Adhibhautika pain.Satyam or truth is veracity. It is speaking of ones own actual or real experience of things as actually heard or seen. There is not the least twisting or exaggeration or the slightest modification of facts. Dama or selfrestraint is control of the external senses. It is withdrawal of the senses (ear; skin; eyes; tongue and nose) from their respective objects (viz.; sound; touch; form; palatable foods and fragrance). Sama is calmness or tranillity of the mind produced by checking the mind from thinking of external objects of the senses and by disconnecting it from the senses.Sukham Happiness. That which has Dharma or virtue as its chief cause and that which is favourable to all beings;
 is happiness. Duhkham That which has Adhrama as its cause and that which is unfavourable to all beings; is pain.That which appears is Bhavah. Sat is Bhavah. Asat or unreality is Abhavah.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Discrimination, knowledge, nondelusion, forgiveness, truthfulness, selfcontrol, tranquillity, happiness, misery, existence, non-existence, fear and also fearlessness, non-injury, equanimity, contentment, austerity, charity, fame, ill-fame—these different dispositions of beings are indeed born of Me.
+</details>
+
+<details><summary>Telang</summary>
+
+Intelligence, knowledge, freedom from delusion, forgiveness, truth, restraint of the senses, tranquillity, pleasure, pain, birth, death, fear, and also security, harmlessness, equability, contentment, penance, (making) gifts, glory, disgrace, all these different tempers of living beings are from me alone.
 </details>
 </details>
 

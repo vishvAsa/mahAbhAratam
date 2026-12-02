@@ -40,6 +40,11 @@ title = "16 नात्यश्नतस्तु योगोऽस्ति"
 
 6.16 Over-eating and excessive fasting are opposed to Yoga. So also are excessive recreation and non-recreation, too much of sleep and too much of vigil. So too, are overwork and idleness.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Meditation cannot be for him, Arjuna!, who much feasts or who much fasts; or to him who is given to much sleep or who keeps much awake'.
+</details>
 </details>
 
 </div>
@@ -146,6 +151,7 @@ again, does Yoga become possibel; This is being stated:
 कालेष्वेतेषु युञ्जीत न योगं ध्यानतत्परः॥ इत्यादि।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 नेति। आत्मसम्मितमिति। आत्मनः स्वस्य सम्यक् मितं सम्मितम्, आत्मतृप्तये पर्याप्तमित्यर्थः। स्वजठरकोशाय पर्याप्तमिति वा। यदिति श्रुतेरयमर्थः— उ ह वेति प्रसिद्धौ। यदात्मसम्मितमन्नं तत् पुरुषं भोक्तारम् अवति रक्षति। तत् तं न हिनस्ति न नाशयति रोगादिजननद्वारेति भावः। यद्भूयः अपरिमितमन्नं तत् तं हिनस्ति; यत् कनीयः अल्पमप्यन्नं तद् नावति, किन्तु हिनस्त्येवेत्यर्थः। 
@@ -155,6 +161,23 @@ again, does Yoga become possibel; This is being stated:
 व्यञ्जनानि घृतसूपादीनि। अर्धमिति। अन्नकोशस्येति शेषः। अयं श्लोकः ‘द्वौ भागौ पूरयेदन्नैः तोयेनैकं प्रपूरयेत्। मारुतस्य प्रचारार्थं चतुर्थमवशेषयेत्।’ इति प्रकारान्तरेणापि पठ्यते। अर्थस्त्वभिन्न एव। अन्नैरिति बहुत्वं व्यञ्जनापेक्षया। एतेन मिताशिन एव योगलाभ इति सिद्धम्। अतिस्वप्नशीलं\[शीलस्य\] अतिस्वप्नोऽत्यन्तनिद्रा शीलं यस्य स अतिस्वप्नशीलः, नक्तंदिवमपि निद्राण इत्यर्थः; तस्य। अतिनिद्रा अतिजागरणं च योगिना परित्याज्यमित्युत्तरार्धार्थः॥१६॥
 
 [[३३१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Yoga is not possible for him who eats too much, nor for him who does not eat at all, nor for him who is addicted to too much sleep, nor for him who is (ever) wakeful, O Arjuna.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नात्यश्नतस्त्विति । ऽयदात्मसंमितमन्नं तदवति न हिनस्ति यद्भूयो हिनस्ति तद्यत्कनीयो न तदवतिऽ इति श्रवणात् । श्रुतेरयमर्थः । आत्मसंमितं स्वोदरपरिमाणमनुकूलं च यदन्नं भुज्यते तदन्नं भोक्तारमवति धर्मनिर्वाहाय च भवति । न हिनस्ति धातुवैषम्यं संपाद्य पुरुषं न हन्ति न पीडयति च, यद्भूयः स्वोदरपरिमाणादतिरिक्तमन्नं भुज्यते तद्धिनस्ति शूलादिकमुत्पाद्य पुरुषं हन्ति धर्मं च नाशयति, यत्कनीयः यत्कनीयोऽत्यल्पमन्नं भुज्यते न तत्पुरुषमवति क्षुन्निवृत्त्यै धर्मनिर्वाहाय च क्षमं न भवति । ततः परिमितमेव भोक्तव्यमिति सिद्धम् । इदमेवार्थं श्रीभगवानप्याह । अत्यश्नतः स्वोदरपरिमाणमतिक्रम्य जरयितुमशक्यमन्नमश्नतो बह्वाशिनो योगिनो यतेर्न योगोऽस्ति योगनिष्ठा न सिध्यति । शुश्रूषोरपि यतेः श्रवणं मननं ब्रह्मचर्यं च न सिध्यति । एकान्तं नियमेनानश्नतोऽप्यल्पमश्नतश्च यतेर्योगो नास्त्येव, श्रवणं मननं चापि न सिध्यति । किंतु स्वोदरपरिमितममेदोवृद्धिकरं चान्नमनश्नत एव योगः श्रवणं मननं ब्रह्मचर्यं च दिवास्वापादिदोषराहित्यमपि सिध्यतीत्यर्थः । अथवा ऽपूरयेदशनेनार्धं तृतीयमुदकेन तु । वायोः संचरणार्थाय चतुर्थमवशेषयेत् । ऽ इत्यादिशास्त्रपरिमाणमतीत्याश्नतोऽनश्नतश्च योगो न सिध्यति यथा, तथातिस्वप्नशीलस्यात्यन्तनिद्रालोरतिजाग्रतश्च योगो न सिध्यतीत्यर्थः ।  
+तर्हि कीदृशस्य योगः सिध्यतीत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+हे अर्जुन ! अत्यश्नतः अधिकं भुञ्जानस्य एकान्तमत्यन्तमनश्नतः अभुञ्जानस्यापि योगो धारणा न चास्ति, अतिस्वप्नशीलस्यातिजाग्रतः पुरुषस्यापि योगः समाधिर्नास्त्येवेत्यर्थः ।  
+व्यतिरेकमुक्त्वा ऽन्वयमाह—युक्त इति ।
 </details>
 </details>
 
@@ -181,6 +204,11 @@ again, does Yoga become possibel; This is being stated:
 कीदृशं इत्यत आह **यावते**ति। आदिपदेनेन्द्रियोत्सेकालस्यादेः सङ्ग्रहः।
 उपायेन साहित्यं नाम तदविरोधित्वम्। तच्चैवम्भूतमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+However, there is no Yoga (possible) for him who eats too much or abstains altogether from food or who sleeps much or who long keeps awake, O Arjuna.
+</details>
 </details>
 
 </div>
@@ -190,12 +218,18 @@ again, does Yoga become possibel; This is being stated:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥6.16 6.17॥ योगोऽस्तीति। युक्ताहारेति। आहारेषु +++(N योऽपि आहारेषु)+++ आह्रियमाणेषु विषयेषु +++(omits विषयेषु)+++। विहारः उपभोगाय प्रवृत्तिः +++(SK [n] उपयोगाय प्रवृत्तिः)+++। तस्याश्च युक्तत्वं नात्यन्तासक्तिर्नात्यन्तपरिवर्जनम्। एवं सर्वत्र। शिष्टं स्पष्टम्। जागरत इत्यादि मुनेः प्रमाणत्वात्+++(N जाग्रत इति मनःप्रमाणत्वात्)+++ वेदवत्। एवमन्यत्रापि।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.16 See Comment under 6.17
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः ।  
+न चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन ॥ १७ ॥
 </details>
 </details>
 
@@ -269,6 +303,16 @@ nor surely for one who keeps awake.
 अस्ति is; न not; च and; एकान्तम् at all; अनश्नतः of one who does not eat; न not; च and; अतिस्वप्नशीलस्य of one who sleeps too much; जाग्रतः
 one who is awake; न not; एव even; च and; अर्जुन O Arjuna.Commentary In this verse the Lord prescribes the diet for the students of Yoga. You must observe moderation in eating and sleeping. If you eat too much you will feel drowsy; and sleep will overpower you. You will get indigestion; flatulence; diseases of the bowels and the liver. If you eat too little you will get weakness and you will not be able to sit for a long time in meditation. You should eat neither more nor less than what is actually necessary for maintaining the body in a healthy and strong state.It may mean also that success in Yoga is not possible for him who eats more than the antity prescribed in the text books on Yoga.
 They prescribe Half the stomach must be filled with food a arter with water and the remaining fourth must be empty for the free movement of air. This is the Mitahara or moderate diest for a student of Yoga.If you sleep too much you will become lethargic. The mind will be dull and the body will be heavy. You cannot meditate. If you sleep too little you will experience drowsiness. You will sleep during meditation. Keep the golden medium. You will have rapid progress in Yoga.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Yoga is not attained by one who eats too much or who eats nothing at all, nor by him who sleeps too much or who keeps awake (too much), O Arjuna.
+</details>
+
+<details><summary>Telang</summary>
+
+Devotion is not his, O Arguna! who eats too much, nor his who cats not at all; not his who is addicted to too much sleep, nor his who is (ever) awake.
 </details>
 </details>
 

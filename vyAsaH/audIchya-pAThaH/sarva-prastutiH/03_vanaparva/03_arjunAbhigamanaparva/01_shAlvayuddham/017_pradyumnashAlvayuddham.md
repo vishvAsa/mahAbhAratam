@@ -37,6 +37,11 @@ title_full = "017 प्रद्युम्न और शाल्वका �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva continued, 'O bull of the Bharata race, having spoken thus unto the Yadavas, the son of Rukmini (Pradyumna) ascended his golden car. And the car he rode was drawn by excellent steeds in mail. And over it stood a standard bearing the figure of a Makara with gaping mouth and fierce as Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा रौक्मिणेयो यादवान् भरतर्षभ।  
@@ -106,6 +111,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with his steeds, more flying than running on the ground, he rushed against the foe And the hero equipped with quiver and sword, with fingers cased in leather, twanged his bow possessed of the splendour of the lightning, with great strength, and transferring it from hand to hand, as if in contempt of the enemy, spread confusion among the Danavas and other warriors of the city of Saubha. And as hot in contempt of the, foe, and continuously slew the Danavas in battle, no one could mark the slightest interval between his successive shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य विक्षिपतश्चापं संदधानस्य चासकृत्।  
@@ -132,6 +142,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the colour of his face changed not, and his limbs trembled not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +177,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And people only heard his loud leonine roars indicative of wonderful valour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलेचरः काञ्चनयष्टिसंस्थो  
@@ -189,6 +209,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the aquatic monster with mouth wide open, that devourer of all fishes, placed on golden flag-staff of that best of cars, struck terror into the hearts of Salwa's warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तूर्णं विनिष्पत्य प्रद्युम्नः शत्रुकर्षणः।  
@@ -208,6 +233,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, Pradyumna, the mower of foes rushed with speed against Salwa himself so desirous of an encounter! And, O perpetuator of the Kuru race, braved by the heroic Pradyumna in that mighty battle, the angry Salwa could ill bear the challenge!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +259,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that conqueror of hostile cities, Salwa, maddened by anger, descended from his beautiful car of unchecked speed, resolved to encounter Pradyumna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रोषमदमत्तो वै कामगादवरुह्य च।  
@@ -248,6 +283,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the people beheld the fight between Salwa and the foremost of Vrishni heroes, which was even like unto the encounter between Vasava with Vali.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +355,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O hero, mounting on his beautiful car decked with gold and furnished with flags and flag-staffs and quivers, the illustrious and mighty Salwa began to discharge his arrows at Pradyumna! Pradyumna also by the energy of his arms, overwhelmed Salwa in the combat by a thick shower of arrows. The king of Saubha, however, thus attacked in battle by Pradyumna, endured him not, but discharged at my son arrows that were like blazing fire. But the mighty Pradyumna parried off that arrowy shower.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +432,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding this, Salwa rained on my son other weapons of blazing splendour. Then, O foremost of monarchs, pierced by the shafts of Salwa, the son of Rukmini discharged without loss of time an arrow that was capable of entering the vitals of a foe in fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शाल्वबाणै राजेन्द्र विद्धो रुक्मिणिनन्दनः।  
@@ -427,6 +477,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that winged shaft shot by my son, piercing Salwa's mail, entered his heart--whereupon he fell down, in a swoon. And beholding the heroic king Salwa fallen down deprived of sense, the foremost of the Danavas fled away rending the ground beneath their feet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् निपतिते वीरे शाल्वराजे विचेतसि।  
@@ -446,6 +501,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O lord of the earth, the army of Salwa sent up exclamations of Oh! and Alas! seeing their king, the lord of Saubha, drop down bereft of sense!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -467,6 +527,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O son of the Kuru race, regaining his senses, the mighty Salwa rose and all of a sudden discharged his arrows on Pradyumna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्थाय कौरव्य प्रतिलभ्य च चेतनाम्।  
@@ -486,6 +551,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the heroic and mighty armed Pradyumna, sorely pierced by his adversary about his throat, was enfeebled on his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +582,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O mighty king, wounding the son of Rukmini, Salwa sent up a shout like unto the roar of a lion, and filling the entire earth with it!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं स विद्ध्‌वा महाराज शाल्वो रुक्मिणिनन्दनम्।  
@@ -532,6 +607,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, when my son became senseless, Salwa, without losing a moment, again discharged at him other shafts difficult to bear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मोहं समापन्ने तनये मम भारत।  
@@ -551,6 +631,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And pierced with numberless arrows and deprived of his senses, Pradyumna, O chief of the Kuru race, became motionless on the field of battle!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

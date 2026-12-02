@@ -29,6 +29,11 @@ title_full = "087 कौरव-सैनिकोंका उत्साह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'After that fight had passed away, Drona, that foremost of all wielders of weapons, began to array all his divisions for battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां निशायां व्युष्टायां द्रोणः शस्त्रभृतां वरः।  
@@ -61,6 +66,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Diverse sounds were heard, O monarch of angry heroes shouting in wrath and desirous of slaying one another. And some stretched their bows, and some rubbed with their hands their bow-strings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूराणां गर्जतां राजन् संक्रुद्धानाममर्षिणाम्।  
@@ -80,6 +90,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And drawing deep breaths, many of them shouted, saying, Where is that Dhananjaya? And some began to throw upwards (and again seize) their naked swords, unyielding, well-tempered, of the colour of the sky, possessed of great sharpness, and furnished with beautiful hilts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +147,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And brave warriors, desirous of battle, by thousands, were seen to perform the evolutions of swordmen and of bowmen, with skill acquired by practice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरन्तस्त्वसिमार्गांश्च धनुर्मार्गांश्च शिक्षया ।  
@@ -151,6 +171,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some whirling their maces decked with bells, smeared with sandal paste, and adorned with gold and diamonds enquired after the sons of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +197,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some intoxicated with the pride of strength, and possessed of massive arms, obstructed the welkin with their spiked clubs that resembled (a forest of flag) staff raised in honour of Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्ये बलमदोन्मत्ताः परिघैर्बाहुशालिनः ।  
@@ -192,6 +222,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others, brave warriors all, adorned with beautiful garlands of flowers, desirous of battle, occupied diverse portions of the field, armed with diverse weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाप्रहरणैश्चान्ये विचित्रस्रगलङ्कृताः ।  
@@ -211,6 +246,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Where is Arjuna? Where is that Govinda? Where is proud Bhima? Where also are those allies of their?' Even thus did they call upon them in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +277,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then blowing his conch and himself urging the horses to great speed, Drona moved about with great celerity, arraying his troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शङ्खमुपाध्माय त्वरयन् वाजिनः स्वयम्।  
@@ -256,6 +301,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After all those divisions that delight in battle had taken up their stations, Bharadwaja's son, O king, said these words unto Jayadratha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +330,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Thyself, Somadatta's son, the mighty car-warrior Karna, Aswatthaman, Salya, Vrishasena and Kripa, with a hundred thousand horse, sixty thousand cars, four and ten thousand elephants with rent temples, one and twenty thousand foot-soldiers clad in mail take up your station behind me at the distance of twelve miles.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +365,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There the very gods with Vasava at their head will not be able to attack thee, what need be said, therefore, of the Pandavas?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रस्थं त्वां न संसोढुं शक्ता देवाः सवासवाः।  
@@ -330,6 +390,13 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Take comfort, O ruler of the Sindhus. Thus addressed (by Drona), Jayadratha, the ruler of the Sindhus, became comforted. And he proceeded to the spot indicated by Drona, accompanied by many Gandhara warriors, and surrounded by those great car-warriors, and with many foot-soldiers clad in mail, prepared to fight vigorously and armed with nooses. The steeds of Jayadratha, well-skilled in bearing of drawing were all, O monarch, decked with yalk-tails and ornaments of gold. And seven thousand such steeds, and three thousand other steeds of the Sindhu breed were with him.'
+
+"Thy son Durmarshana, desirous of doing battle, stationed himself at the head of all the troops, accompanied by a thousand and five hundred infuriated elephants and awful size clad in mail and of fierce deeds, and all ridden by well-trained elephant-riders. Thy two other sons, viz., Duhsasana and Vikarna, took up their position amid the advance-divisions of the army, for the accomplishment of the objects of Jayadratha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +507,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The array that Bharadwaja's son formed, part Sakata and part a circle, was full forty-eight miles long and the width of its rear measured twenty miles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्घो द्वादश गव्यूतिः पश्चार्धे पञ्च विस्तृतः।  
@@ -464,6 +536,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drona himself formed that array with countless brave kings, stationed with it, and countless cars and steeds and elephants and foot-soldiers. In the rear of that array was another impenetrable array of the form of lotus. And within that lotus was another dense array called the needle. Having formed his mighty array thus, Drona took up his station.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +582,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At the mouth of that needle, the great bowman Kritavarman took up his stand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतं महाव्यूहं व्यूह्य द्रोणो व्यवस्थितः।  
@@ -524,6 +606,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Next to Kritavarman, O sire, stood the ruler of the Kamvojas and Jalasandha. Next to these, stood Duryodhana and Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +632,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behind them hundreds and thousands of unreturning heroes were stationed in that Sakata for protecting its head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शतसहस्राणि योधानामनिवर्तिनाम् ।  
@@ -564,6 +656,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behind them all, O monarch, and surrounded by a vast force, was king Jayadratha stationed at one side of that needle-shaped array.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +682,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At the entrance of the Sakata, O king, was Bharadwaja's son. Behind Drona was the chief of the Bhojas, who protected him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकटस्य तु राजेन्द्र भारद्वाजो मुखे स्थितः।  
@@ -604,6 +706,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Clad in white armour, with excellent head-gear, of broad chest and mighty arms, Drona stood, stretching his large bow, like the Destroyer himself in wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +732,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Drona's car which was graced with a beautiful standard and had red sacrificial altar and a black deer-skin, the Kauravas were filled with delight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पताकिनं शोणहयं वेदिकृष्णाजिनध्वजम् ।  
@@ -645,6 +757,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing that array formed by Drona, which resembled the ocean itself in agitation, the Siddhas and the Charanas were filled with wonder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिद्धचारणसंघानां विस्मयः सुमहानभूत् ।  
@@ -664,6 +781,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all creatures thought that array would devour the whole earth with her mountains and seas and forests, and abounding with diverse things.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -686,6 +808,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And king Duryodhana, beholding that mighty array in the form of a Sakata, teeming with carts and men and steeds and elephants, roaring dreadful of wonderful form, and capable of riving the hearts of foes, began to rejoice.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

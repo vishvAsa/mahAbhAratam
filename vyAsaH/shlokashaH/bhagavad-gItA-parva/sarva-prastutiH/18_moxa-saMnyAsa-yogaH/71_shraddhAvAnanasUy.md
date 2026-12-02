@@ -40,6 +40,11 @@ title = "71 श्रद्धावाननसूयश्च"
 
 18.71 A man who, with faith and without cavilling, hears the Gita when faught by a alified teacher, he too is, by such hearing, released from all evil incompatible with devotional life. He shall reach the Lokas, i.e., the realms of the hosts of My devotees who have done virtuous acts, and who will facilitate the growth of devotion in these new arrivals and lead them ultimately to liberation.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'And whoso man, in faith, and exempt from envy, even hears (it), he also is released and shall reach the Blessed Abodes of the Righteous.'
+</details>
 </details>
 
 </div>
@@ -118,9 +123,27 @@ taking the help of a different method.
 किं वाच्यमिति भावः।
 </details>
 
+
 <details><summary>रामरायः - ७१</summary>
 
 श्रद्धावानिति। यो नरःश्रद्धावाननसूयसश्च सन्नावयोरिमं संवादं शृणुयादपि सोऽपि मुक्तःसन् पुण्यकर्मणां शुभाल्ँलोकान् प्राप्नुयात्। शृणुयादपीत्यपिशब्दार्थमाह—अपीति। श्रोताऽप्येवं, किमुत प्रज्ञावांस्तदर्थाभिज्ञ इत्यपेरर्थः। मुक्तस्य कथं पुण्यलोकप्राप्तिः? अत आह—पापादिति। नायं पुण्यपापविनिर्मुक्तः परमात्मज्ञानिवत्किन्तु पापादेव मुक्त इत्यर्थः। पुण्यकर्मणां स्वर्गिणाम्॥७१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And the man also who hears, full of faith and free from malice, even he, liberated, shall attain to the happy worlds of the righteous.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+श्रद्धावानिति । विचाराध्ययनयोरनधिकारी योपि यश्च नरो नरमात्राकारवान् मूढो वा वृद्धो वा स्त्रीजनो वान्वहं श्रद्धावान् वक्तरि गीतायामपि परमेश्वरे च श्रद्धाभक्तिसंपन्नस्तथानसूयुरसूयादिदोषरहितो भूत्वा नित्यमिदं गीताशास्त्रं शृणुयात् सोपि श्रोतापि ज्ञानाज्ञानकृतेभ्यः पापेभ्यो मुक्तः सन् पुण्यकर्मणामश्वमेधादियागकर्तॄणां ये लोकास्तान् शुभान् अत्यन्तसुखकरान् प्राप्नुयात् । नित्यं गीताश्रवणमात्रेण सत्यादिपुण्यलोकान्प्राप्नोतीत्यर्थः ।  
+शास्त्रार्थे सम्यग्ज्ञाते शिष्यः कृतार्थ एव स्यादज्ञाते तु प्रकारान्तरेण बोधयित्वा तदज्ञानविपरीतग्रहणादिदोषमपास्य तस्य कृतार्थतासंपादनीयाऽयमाचार्यस्य धर्म इत्युपदेष्टॄणां सूचयितुमर्जुनस्य स्वबोधितार्थग्रहणं तदग्रहणं च विज्ञातुमिच्छया पृच्छति श्रीभगवान्-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+श्रद्धावानिति । श्रद्धावान् यो नरः स्वस्य पठनशक्त्यभावे ऽपि परस्य पठतः शृणुयात् श्रोता श्रद्धावानपि किमुच्चैः पठति किमबद्धमिति दोषद्दष्टिं न कुर्यात् तद्व्यावृत्त्यर्थमनसूयुः असूयारहितः सन् शृणुयात् सो ऽपि सर्वपापैः मुक्तः सन् अश्वमेधादिपुण्यकर्मणां शुभान् लोकान् पाप्नुयात् ।  
+त्वयैकाग्रचित्तेन मदुपदिष्टार्थः किं यथावद्गृहीतः येन स्वाज्ञानजमोहनिवृत्तिः स्यात्, यदि ते मदुपदेशतः स्वप्रबोधो नोदितः तदा पुनरुपदेशं करोमीत्याशयेन श्रीभगवानुवाच—
 </details>
 </details>
 
@@ -137,6 +160,11 @@ taking the help of a different method.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.71॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The man who full of faith and uncarping may even listen to this,—even he being liberated may attain to the happy worlds (reached by) those who perform righteous deeds.
 </details>
 </details>
 
@@ -229,6 +257,16 @@ he, too, liberated, shall attain to the happy worlds of those of righteous deeds
 श्रृणुयात् may hear; अपि also; यः who; नरः man; सः he; अपि also; मुक्तः
 liberated; शुभान् happy; लोकान् worlds; प्राप्नुयात् shall attain;
 पुण्यकर्मणाम् of those of righteous deeds.Commentary Liberated from sin.Punyakarmanam Of those who have done Agnihotra and such other sacrifices.He too Much more so who understands the teachings of the Gita; lives in its spirit and who practises the most valuable spiritual instructions contained in it.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+A person who merely hears (the Gita) with devotion and without cavilling shall be freed and attain the blessed spheres attained by men of righteous deeds.
+</details>
+
+<details><summary>Telang</summary>
+
+And the man, also, who with faith and without carping will listen (to this), will be freed (from sin), and attain to the holy regions of those who perform pious acts.
 </details>
 </details>
 

@@ -33,6 +33,13 @@ title_full = "060 जनमेजयके यज्ञमें व्यास
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Adivansavatarana Parva continued)
+
+'Sauti said, 'Hearing that Janamejaya was installed in the snake-sacrifice, the learned Rishi Krishna-Dwaipayana went thither on the occasion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु सर्पसत्राय दीक्षितं जनमेजयम्।  
@@ -57,6 +64,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he, the grand-father of the Pandavas, was born in an island of the Yamuna, of the virgin Kali by Sakti's son, Parasara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +97,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the illustrious one developed by his will alone his body as soon as he was born, and mastered the Vedas with their branches, and all the histories.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातमात्रश्च यः सद्य इष्ट्या देहमवीवृधत्।  
@@ -112,6 +129,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 
 यन्नैतीति । यत्तप आदिना कश्चिन्नैति नात्येति नातिशेते इति प्राञ्चः । यद्वस्तु तप आदिना कश्चिन्नैति न प्राप्नोति तदप्यात्मतत्त्वमधिजगे इति पूर्वेण सम्बन्धः । तथा च न कर्मणा न प्रजया धनेन नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन इत्यादिश्रुतिभ्यस्तप आदिनापि दुष्प्रापमात्मतत्त्वं जातमात्र एवाधिगतवानित्यर्थः । मन्युना यज्ञेन ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यन्नाति तपसा कश्चिन्न वेदाध्ययनेन च इत्यत्र अति अत्येति । ऽउपसर्गाश्च क्रियासन्निधाने सति तद्विशेषका भवन्ति, असन्निधाने तु ससाधनां क्रियामाहुःऽ इति वचनात् अतीत्युपसर्गोऽयं तिङ्साधनसहितां क्रियां वक्ति । तपसा आलोचनेन दुर्वादिनां मनस्सन्तापकरणेन वा । वेदाध्ययनेन वेदानां अधि अधिकतया, ऽअय पय गतौऽ इति धातोः अयनेन ज्ञानेन ब्रह्मणः सकलवेदार्थवेदित्वेऽपि व्यासज्ञानवत् स्पष्ट(त्वा)ताभावान्न साम्यम् । ऽवेदो वेदविदव्यङ्गःऽ इति वचनात् वेदनामक भगवज्ज्ञानेन वा । यद्वा, वेदानाम् आधिः मनोव्यथस्थानीया उत्सन्नता अप्रमाणता अनित्यता पौरुषेयता चेत्यादिः, तस्य अयनेन त्याजनेन, वेदानां सकलविद्याभ्यः अधि आधिक्यस्य अयनेन प्रापणेन वा । व्रतैः कल्पे कल्पे भारतपुराणब्रह्मसूत्रादिग्रन्थकरणव्रतैः । उपवासैः सकलचेतनाचेतनात्मकजगतः उप समीपे वा सैः, ब्रह्मणः शतवर्षपर्यन्तं प्रलये अन्नाद्यनपेक्षणेन स्थितावपि देहपुष्टेरन्यूनत्वादुपवासैर्वा । प्रशान्त्या भृगुणा स्व(पा)पदेनैव वक्षस्ताडने सति सोढ्वैव स्थितत्वात् प्रकृष्टया शान्त्या क्षमया । मन्युना मननानुकूलचेतोव्यापारेण, अनाद्यनन्तकालेऽपि अयोग्येष्वेव नियमेन क्रियमाणे योग्येष्वपि सत्यपराधे सानुग्रहं क्रियमाणेन च कोपेन वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -121,6 +143,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he readily obtained that which no one could obtain by asceticism, by the study of the Vedas, by vows, by fasts, by progeny, and by sacrifice. And the first of Veda-knowing ones, he divided the Vedas into four parts. And the Brahmana Rishi had knowledge of the supreme Brahma, knew the past by intuition, was holy, and cherished truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +180,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of sacred deeds and great fame, he begot Pandu and Dhritarashtra and Vidura in order to continue the line of Santanu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः पाण्डुं धृतराष्ट्रं च विदुरं चाप्यजीजनत्।  
@@ -184,6 +216,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And the high-souled Rishi, with his disciples all conversant with the Vedas and their branches, entered the sacrificial pavilion of the royal sage, Janamejaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनमेजयस्य राजर्षेः स महात्मा सदस्तदा।  
@@ -214,6 +251,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he saw that the king Janamejaya was seated in the sacrificial region like the god Indra, surrounded by numerous Sadasyas, by kings of various countries whose coronal locks had undergone the sacred bath, and by competent Ritwiks like unto Brahman himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +307,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that foremost one of Bharata's race, the royal sage Janamejaya, beholding the Rishi come, advanced quickly with his followers and relatives in great joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनमेजयस्तु राजर्षिर्दृष्ट्वा तमृषिमागतम् ।  
@@ -284,6 +331,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king with the approval of his Sadasyas, gave the Rishi a golden seat as Indra did to Vrihaspati. And when the Rishi, capable of granting boons and adored by the celestial Rishis themselves, had been seated, the king of kings worshipped him according to the rites of the scriptures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +377,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king then offered him--his grandfather Krishna--who fully deserved them, water to wash his feet and mouth, and the Arghya, and kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाद्यमाचमनीयं च अर्घ्यं गां च विधानतः।  
@@ -340,6 +397,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 
 पितामहाय ब्रह्मतुल्याय । कृष्णाय न्यासाय ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+राज्यं गां च विधानत इत्यत्र गां प्रियवाक्यं बहुक्षीरवतीं धेनुं वा । भगवानपि तं दृष्ट्वा कुशलं प्रतिवेद्य च ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -349,6 +411,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And accepting those offerings from the Pandava Janamejaya and ordering the kine also not to be slain, Vyasa became much gratified.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +473,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king, after those adorations bowed to his great-grandfather, and sitting in joy asked him about his welfare. And the illustrious Rishi also, casting his eyes upon him and asking him about his welfare, worshipped the Sadasyas, having been before worshipped by them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवानपि तं दृष्ट्वा कुशलं प्रतिवेद्य च।  
@@ -421,6 +493,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 
 प्रतिवेद्य प्रतिख्याप्य । अत्र पूजा स्तुतिरेव ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सदस्यानभ्यपूजयत् इत्यत्र अभि स्वाभिमुख्येन अपूजयत्, तां पूजामपि अन्तर्यामिणः स्वस्यैवाकरोदिति यावत् । ‘महसि महीयसे च’ इति श्रुतिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -430,6 +507,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after all this, Janamejaya with all his Sadasyas, questioned that first of Brahmanas, with joined palms as follows:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +528,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 
 इदं वक्ष्यमाणम् ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कथान्ते जनमेजय इत्यत्र कथान्ते कथामध्ये ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -460,6 +547,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'O Brahmana, thou hast seen with thy own eyes the acts of the Kurus and the Pandavas. I am desirous of hearing thee recite their history. What was the cause of the disunion amongst them that was fruitful of such extraordinary deeds?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -511,6 +603,11 @@ _जनमेजयने कहा—_ ब्रह्मन्! आप कौ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why also did that great battle, which caused the death of countless creatures occur between all my grandfathers--their clear sense over-clouded by fate? O excellent Brahmana, tell me all this in full as everything had happened.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहानां सर्वेषां दैवेनानिष्टचेतसाम् ।  
@@ -546,6 +643,11 @@ _जनमेजयने कहा—_ ब्रह्मन्! आप कौ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Hearing those words of Janamejaya, Krishna-Dwaipayana directed his disciple Vaisampayana seated by his side, saying, 'The discord that happened between the Kurus and the Pandavas of old, narrate all to the king even as thou hast heard from me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +695,11 @@ _व्यासजी बोले—_ वैशम्पायन! पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then that blessed Brahmana, at the command of his preceptor recited the whole of that history unto the king, the Sadasyas, and all the chieftains there assembled. And he told them all about the hostility and the utter extinction of the Kurus and the Pandavas.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

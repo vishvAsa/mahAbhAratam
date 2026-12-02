@@ -29,6 +29,11 @@ title_full = "270 द्रौपदीद्वारा जयद्रथक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "The hostile Kshatriyas, incensed at sight of Bhimasena and Arjuna, sent up a loud shout in the forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो घोरतरः शब्दो वने समभवत् तदा।  
@@ -56,6 +61,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the wicked king Jayadratha, when he saw the standards of those bulls of the Kuru race, lost his heart, and addressing the resplendent Yagnaseni seated on his car, said, 'Those five great warriors, O Krishna, that are coming, are I believe, thy husbands. As thou knowest the sons of Pandu well, do thou, O lady of beautiful tresses, describe them one by one to us, pointing out which of them rideth which car!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां ध्वजाग्राण्यभिवीक्ष्य राजा  
@@ -79,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, Draupadi replied, 'Having done this violent deed calculated to shorten thy life, what will it avail thee now, O fool, to know the names of those great warriors, for, now that my heroic husbands are come, not one of ye will be left alive in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +166,11 @@ _द्रौपदी बोली—_ अरे मूढ़! आयुका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+However as thou art on the point of death and hast asked me, I will tell thee everything, this being consistent with the ordinance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आख्यातव्यं त्वेव सर्वं मुमूर्षो-  
@@ -179,6 +199,13 @@ _द्रौपदी बोली—_ अरे मूढ़! आयुका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding king Yudhishthira the just with his younger brothers, I have not the slighest anxiety or fear from thee! That warrior at the top of whose flagstaff two handsome and sonorous tabours called Nanda and Upananda are constantly played upon,--he, O Sauvira chief, hath a correct knowledge of the morality of his own acts. Men that have attained success always walk in his train.
+
+With a complexion like that of pure gold, possessed of a prominent nose and large eyes, and endued with a slender make, that husband of mine is known among people by the name of Yudhishthira, the son of Dharma and the foremost of the Kuru race. That virtuous prince of men granteth life to even a foe that yields.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य ध्वजाग्रे नदतो मृदङ्गौ  
@@ -206,6 +233,11 @@ _द्रौपदी बोली—_ अरे मूढ़! आयुका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O fool, throwing down thy arms and joining thy hands, run to him for thy good, to seek his protection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +271,11 @@ _द्रौपदी बोली—_ अरे मूढ़! आयुका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that other man whom thou seest with long arms and tall as the full-grown Sala tree, seated on his chariot, biting his lips, and contracting his forehead so as to bring the two eye-brows together, is he,--my husband Vrikodara! Steeds of the noblest breed, plump and strong, well-trained and endued with great might, draw the cars of that warrior! His achievements are superhuman. He is known, therefore, by the name of Bhima on earth. They that offend him are never suffered to live. He never forgetteth a foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +318,11 @@ _द्रौपदी बोली—_ अरे मूढ़! आयुका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On some pretext or other he wrecketh his vengeance. Nor is he pacified even after he has wrecked a signal vengeance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्यापराद्धाः शेषमवाप्नुवन्ति  
@@ -314,6 +356,11 @@ _द्रौपदी बोली—_ अरे मूढ़! आयुका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there, that foremost of bowmen, endued with intelligence and renown, with senses under complete control and reverence for the old--that brother and disciple of Yudhishthira--is my husband Dhananjaya! Virtue he never forsaketh, from lust or fear or anger! Nor doth he ever commit a deed that is cruel. Endued with the energy of fire and capable of withstanding every foe, that grinder of enemies is the son of Kunti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुर्धराग्र्यो धृतिमान् यशस्वी  
@@ -343,6 +390,11 @@ _द्रौपदी बोली—_ अरे मूढ़! आयुका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that other youth, versed in every question of morality and profit, who ever dispelleth the fears of the affrighted, who is endued with high wisdom, who is considered as the handsomest person in the whole world and who is protected by all the sons of Pandu, being regarded by them as dearer to them than their own lives for his unflinching devotion to them, is my husband Nakula possessed of great prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -383,6 +435,11 @@ _द्रौपदी बोली—_ अरे मूढ़! आयुका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with high wisdom and having Sahadeva for his second, possessed of exceeding lightness of hand, he fighteth with the sword, making dexterous passes therewith.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः खड्‌गयोधी लघुचित्रहस्तो  
@@ -422,6 +479,11 @@ _द्रौपदी बोली—_ अरे मूढ़! आयुका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou, foolish man, shall witness today his performances on the field of battle, like unto those of Indra amid the ranks of Daityas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एष चन्द्रार्कसमानतेजा  
@@ -447,6 +509,11 @@ _द्रौपदी बोली—_ अरे मूढ़! आयुका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that hero skilled in weapons and possessed of intelligence and wisdom, and intent on doing what is agreeable to the son of Dharma, that favourite and youngest born of the Pandavas, is my husband Sahadeva! Heroic, intelligent, wise and ever wrathful there is not another man equal unto him in intelligence or in eloquence amid assemblies of the wise. Dearer to Kunti than her own soul, he is always mindful of the duties of Kshatriyas, and would much sooner rush into fire or sacrifice his own life than say anything that is opposed to religion and morals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +577,13 @@ _द्रौपदी बोली—_ अरे मूढ़! आयुका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the sons of Pandu will have killed thy warriors in battle, then wilt thou behold thy army in the miserable plight of a ship on the sea wrecked with its freight of jewels on the back of a whale.
+
+Thus have I described unto thee the prowess of the sons of Pandu, disregarding whom in thy foolishness, thou hast acted so. If thou escapest unscathed from them, then, indeed thou wilt have obtained a new lease of life.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येते वै कथिताः पाण्डुपुत्रा  
@@ -550,6 +624,11 @@ _द्रौपदी बोली—_ अरे मूढ़! आयुका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Then those five sons of Pritha, each like unto Indra, filled with wrath, leaving the panic-stricken infantry alone who were imploring them for mercy, rushed furiously upon the charioteers, attacking them on all sides and darkening the very air with the thick shower of arrows they shot."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

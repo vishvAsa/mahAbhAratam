@@ -35,6 +35,11 @@ title_full = "093 राजा ययातिका वसुमान् औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृच्छामि त्वां वसुमानौषदश्वि-  
@@ -69,6 +74,13 @@ _वसुमान्‌ने कहा—_ नरेन्द! मैं उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Ashtaka asked, 'Who amongst these, O king, both exerting constantly like the Sun and the Moon, first attaineth to communion with Brahma, the ascetic or the man of knowledge?'
+
+"Yayati answered, 'The wise, with the help of the Vedas and of Knowledge, having ascertained the visible universe to be illusory, instantly realises the Supreme Spirit as the sole existent independent essence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदन्तरिक्षं पृथिवी दिशश्च  
@@ -102,6 +114,11 @@ _ययातिने कहा—_ राजन्! पृथ्वी, आक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While they that devote themselves to Yoga meditation take time to acquire the same knowledge, for it is by practice alone that these latter divest themselves of the consciousness of quality. Hence the wise attain to salvation first.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +155,11 @@ _वसुमान् बोले—_ राजन्! वे सभी लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then again if the person devoted to Yoga find not sufficient time in one life to attain success, being led astray by the attractions of the world, in his next life he is benefited by the progress already achieved, for he devoteth himself regretfully to the pursuit of success. But the man of knowledge ever beholdeth the indestructible unity, and, is, therefore, though steeped in worldly enjoyments, never affected by them at heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +201,13 @@ _ययातिने कहा—_ मैंने इस प्रकार �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, there is nothing to impede his salvation. He, however, who faileth to attain to knowledge, should yet devote himself to piety as dependent on action (sacrifices &c.). But he that devoteth himself to such piety, moved thereto by desire of salvation, can never achieve success. His sacrifices bear no fruit and partake of the nature of cruelty. Piety which is dependent on action that proceedeth not from the desire of fruit, is, in case of such men Yoga itself.'
+
+"Ashtaka said, 'O king, thou lookest like a young man; thou art handsome and decked with a celestial garland.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +267,11 @@ _शिबिने कहा—_ तात! मैं उशीनरका प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy splendour is great! Whence dost thou come and where dost thou go? Whose messenger art thou? Art thou going down into the Earth?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वं वाचा हृदयेनापि साधून्  
@@ -272,6 +306,11 @@ _ययाति बोले—_ नरेन्द्र! जो-जो सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yayati said, 'Fallen from heaven upon the loss of all my religious merits, I am doomed to enter the Earth-hell. Indeed, I shall go there after I have finished my discourse with you. Even now the regents of the points of the universe command me to hasten thither.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्त्वं लोकान् प्रतिपद्यस्व राजन्  
@@ -300,6 +339,17 @@ _शिबिने कहा—_ महाराज! यदि आप खरी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, I have obtained it as a boon from Indra that though fall I must upon the earth, yet I should fall amidst the wise and the virtuous. Ye are all wise and virtuous that are assembled here.'
+
+"Ashtaka said, 'Thou art acquainted with everything. I ask thee, O king, are there any regions for myself to enjoy in heaven or in the firmament? If there be, then, thou shalt not fall, though falling.'
+
+"Yayati answered, 'O king, there are as many regions for thee to enjoy in heaven even as the number of kine and horses on Earth with the animals in the wilderness and on the hills.'
+
+"Ashtaka said, 'If there are worlds for me to enjoy, as fruits of my religious merits, in heaven, O king, I give them all unto thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +470,11 @@ _अष्टकने कहा—_ आकाशमें ये किसक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, though falling, thou shalt not fall.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युष्मानेते वहिष्यन्ति रथाः पञ्च हिरण्मयाः।  
@@ -453,6 +508,11 @@ _ययाति बोले—_ ऊपर आकाशमें स्थि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O, take thou soon all those, wherever they be, in heaven or in the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (एतस्मिन्नन्तरे चैव माधवी तु तपोधना।  
@@ -476,6 +536,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let thy sorrow cease.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञवाटमटन्ती सा पुत्रांस्तानपराजितान् ॥  
@@ -495,6 +560,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yayati answered, 'O best of kings, a Brahma-knowing Brahmana alone can take in gift, but not one like ourselves. And, O monarch, I myself have given away to Brahmanas as one should. Let no man who, is not a Brahmana and let not the wife of a learned Brahmana ever live in infamy by accepting gifts. While on earth, I ever desired to perform virtuous acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +598,11 @@ _ततो वसुमनाः_ [*]_ पृच्छन् मातरं व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having never done so before, how shall I now accept a gift?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवत्या यत् कृतमिदं वन्दनं वरवर्णिनि।  
@@ -554,6 +629,11 @@ _वसुमना बोले—_ माँ! तुम श्रेष्ठ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Pratardana who was amongst them asked, 'O thou of the handsomest form, I am Pratardana by name.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +663,11 @@ _माधवीने कहा—_ पुत्रो! तुम सब लो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I ask thee if there are any worlds for me to enjoy as fruits of my religious merits, in heaven or the firmament?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यास्तद् वचनं श्रुत्वा स्थानभ्रष्टेति चाब्रवीत्।  
@@ -610,6 +695,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Answer me, thou art acquainted with everything.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -765,6 +855,11 @@ _ययाति बोले—_ यदि यह धर्मजनित फ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yayati said, 'O king, numberless worlds, full of felicity, effulgent like the solar disc, and where woe can never dwell, await thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ययातिस्तु पुनः प्रोवाच बुद्धिमान्।  
@@ -822,6 +917,11 @@ _अष्टक बोले—_ राजन्! आप इन रथोंम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou dwellest in each but for seven days, they would not yet be exhausted.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वैरिदानीं गन्तव्यं सह स्वर्गजितो वयम्।  
@@ -875,6 +975,25 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Pratardana said, 'These then I give unto thee. Therefore, though falling, thou must not fall. Let the worlds that are mine be thine, whether they be in the firmament or heaven. O, soon take them. Let thy woes cease.'
+
+"Yayati answered, 'O monarch, no king of equal energy should ever desire to receive as gift the religious merits of another king acquired by Yoga austerities. And no king who is afflicted with calamity through the fates should, if wise, act in a censurable way. A king keeping his eye fixed for ever on virtue should walk along the path of virtue like myself and, knowing what his duties are, should not act so meanly as thou directest. When others desirous of acquiring religious merits do not accept gifts, how can I do what they themselves do not? On the conclusion of this speech, that best of kings, Yayati, was then addressed by Vasumat in the following words.'"
+
+(Sambhava Parva continued)
+
+"Vasumat said, 'I am Vasumat, the son of Oshadaswa. I would ask thee, O king, whether there are any worlds for me to enjoy as fruits of my religious merits, in heaven or the firmament. Thou art, O high-souled one, acquainted with all holy regions.'
+
+"Yayati answered, 'There are as many regions for thee to enjoy in heaven as the number of places in the firmament, the Earth and the ten points of the universe illumined by the Sun.'
+
+"Vasumat then said, 'I give them to thee. Let those regions that are for me be thine. Therefore, though falling, thou shall not fall. If to accept them as gift be improper for thee, then, O monarch, buy them for a straw?'
+
+"Yayati answered, 'I do not remember having ever bought and sold anything unfairly. This has never been done by other kings. How shall I therefore do it?'
+
+"Vasumat said, 'If buying them, O king, be regarded by thee as improper, then take them as gilt from me. For myself I answer that I will never go to those regions that are for me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (अष्टकश्च शिबिश्चैव काशिराजः प्रतर्दनः।  
@@ -903,6 +1022,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let them, therefore, be thine.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं मन्ये पूर्वमेकोऽस्मि गन्ता  
@@ -929,6 +1053,33 @@ _अष्टक बोले—_ राजन्! महात्मा इन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sivi then addressed the king thus, I am, O king, Sivi by name, the son of Usinara. O father, are there in the firmament or in heaven any worlds for me to enjoy? Thou knowest every region that one may enjoy as the fruit of his religious merit.'
+
+"Yayati said, 'Thou hast never, by speech or in mind, disregarded the honest and the virtuous that applied to thee. There are infinite worlds for thee to enjoy in heaven, all blazing like lightning.' Sivi then said, 'If thou regardest their purchase as improper, I give them to thee. Take them all, O king! I shall never take them, viz., those regions where the wise never feel the least disquiet.'
+
+Yayati answered, 'O Sivi, thou hast indeed, obtained for thyself, possessed of the prowess of Indra, infinite worlds. But I do not desire to enjoy regions given to me by others. Therefore, I accept not thy gift.'
+
+"Ashtaka then said, 'O king, each of us has expressed his desire to give thee worlds that each of us has acquired by his religious merits. Thou acceptest not them. But leaving them for thee, we shall descend into the Earth-hell.'
+
+"Yayati answered, 'Ye all are truth-loving and wise. Give me that which I deserve. I shall not be able to do what I have never done before.'
+
+"Ashtaka then said, 'Whose are those five golden cars that we see? Do men that repair to these regions of everlasting bliss ride in them?'
+
+"Yayati answered, 'Those five golden cars displayed in glory, and blazing as fire, would indeed, carry you to regions of bliss.'
+
+"Ashtaka said, 'O king, ride on those cars thyself and repair to heaven. We can wait. We follow thee in time.'
+
+"Yayati said, 'We can now all go together. Indeed, all of us have conquered heaven. Behold, the glorious path to heaven becomes visible."
+
+"Vaisampayana continued, 'Then all those excellent monarchs riding in those cars set out for heaven for gaining admittance into it, illuminating the whole firmament by the glory of their virtues.'
+
+"Then Ashtaka, breaking the silence asked, 'I had always thought that Indra was my especial friend, and that I, of all others, should first obtain admittance into heaven. But how is it that Usinara's son, Sivi hath already left us behind?'
+
+"Yayati answered, 'This Usinara's son had given all he possessed for attaining to the region of Brahman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -990,6 +1141,11 @@ _ययातिने कहा—_ राजन्! उशीनरके प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, is he the foremost among us. Besides, Sivi's liberality, asceticism, truth, virtue, modesty, forgiveness, amiability, desire of performing good acts, have been so great that none can measure them!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंवृत्तो ह्रीनिषेवश्च यस्मात्  
@@ -1014,6 +1170,11 @@ _ययातिने कहा—_ राजन्! उशीनरके प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'After this, Ashtaka, impelled by curiosity, again asked his maternal grandfather resembling Indra himself, saying, 'O king, I ask thee, tell me truly, whence thou art, who thou art, and whose son?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1049,6 +1210,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Is there any other Brahmana or Kshatriya who hath done what thou didst on earth?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृच्छामि त्वां नृपते ब्रूहि सत्यं  
@@ -1078,6 +1244,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yayati answered, 'I tell thee truly, I am Yayati, the son of Nahusha and the father of Puru.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिरस्मि नहुषस्य पुत्रः  
@@ -1106,6 +1277,11 @@ _ययातिने कहा—_ मैं नहुषका पुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I was lord of all the Earth. Ye are my relatives; I tell thee truly, I am the maternal grandfather of you all. Having conquered the whole earth, I gave clothes to Brahmanas and also a hundred handsome horses fit for sacrificial offering. For such acts of virtue, the gods became propitious to those that perform them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1172,6 +1348,11 @@ _ययातिने कहा—_ मैं नहुषका पुत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I also gave to Brahmanas this whole earth with her horses and elephants and kine and gold all kinds of wealth, along with a hundred Arbudas of excellent milch cows. Both the earth and the firmament exist owing to my truth and virtue; fire yet burneth in the world of men owing to my truth and virtue. Never hath a word spoken by me been untrue. It is for this that the wise adore Truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्येन वै द्यौश्च वसुन्धरा च  
@@ -1202,6 +1383,11 @@ _ययातिने कहा—_ मैं नहुषका पुत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Ashtaka, all I have told thee, Pratardana, and Vasumat, is Truth itself. I know it for certain that the gods and the Rishis and all the mansions of the blessed are adorable only because of Truth that characteriseth them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदष्टक प्रब्रवीमीह सत्यं  
@@ -1230,6 +1416,11 @@ _ययातिने कहा—_ मैं नहुषका पुत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that will without malice duly read unto good Brahmanas his account of our ascension to heaven shall himself attain to the same worlds with us.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो नः स्वर्गजितः सर्वान् यथा वृत्तं निवेदयेत्।  
@@ -1256,6 +1447,11 @@ _ययातिने कहा—_ मैं नहुषका पुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'It was thus that the illustrious king Yayati of high achievements, rescued by his collateral descendants, ascended to heaven, leaving the earth and covering the three worlds with the fame of his deeds.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

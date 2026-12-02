@@ -73,6 +73,11 @@ _श्रीभगवान् बोले—_ पाण्डुनन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "O holy one, it behoveth thee to tell me the significance of those diverse names uttering which the great Rishi Vyasa with his disciples hymned the praises of the illustrious slayer of Madhu. I am desirous of hearing those names of Hari, that Supreme Lord of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रक्षालनकालेऽतिक्रान्ते चतुर्युगसहस्रान्ते अव्यक्ते सर्वभूते प्रलये सर्वभूतस्था वरजङ्गमे ज्योतिर्धरणिवायुरहितेऽन्धे तमसि जलैकार्णवे लोके॥३॥
@@ -115,6 +120,11 @@ _श्रीभगवान् बोले—_ पाण्डुनन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, by listening to those names, I shall be sanctified and cleansed even like the bright autumnal moon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वै रात्र्यां न दिवसे न सति नासति न व्यक्ते न चाप्यव्यक्ते व्यवस्थिते॥५॥
@@ -132,6 +142,11 @@ _श्रीभगवान् बोले—_ पाण्डुनन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, Listen, O king, to what the significances are of the diverse names, due to attributes and acts, of Hari as the puissant Hari himself of cheerful soul explained them to Phalguna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +189,11 @@ _श्रीभगवान् बोले—_ पाण्डुनन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That slayer of hostile heroes, viz., Phalguna, had at one time asked Kesava, enquiring after the imports of the some of the names by which the high-souled Keshva is adored.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासीदहो न रात्रिरासीन्न सदासीन्नासदासीत्‌ तम एव पुरस्तादभवद् विश्वरूपम्। सा विश्वरूपस्य रजनी हि एवमस्यार्थोऽनुभाष्यः॥८॥
@@ -191,6 +211,11 @@ _श्रीभगवान् बोले—_ पाण्डुनन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said, "O holy one, O Supreme ordainer of the Past and the Future. O Creator of all Beings, O immutable one, O Refuge of all the worlds, O Lord of the universe, O dispeller of the fears of all persons, I desire to hear from thee in detail, O Kesava, the significance of all those names of thine, O God, which have been mentioned by the great Rishis in the Vedas and the Puranas in consequences of diverse acts of thine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +363,11 @@ _न ह्यृते मन्त्राणां हवनमस्ति 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+None else than thee, O Lord, is competent to explain the significations of those names.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि चात्र सनत्कुमारगीताः श्लोका भवन्ति—  
@@ -428,6 +458,11 @@ _न ह्यृते मन्त्राणां हवनमस्ति 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The holy one said, 'In the Rigveda, in the Yajurveda, in the Atharvans and the Samans, in the Puranas and the Upanishads, as also in the treatises on Astrology, O Arjuna, in the Sankhya scriptures, in the Yoga scriptures, and in the treatises also on the Science of Life, many are the names that have been mentioned by the great Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदपुराणेतिहासप्रामाण्यान्नारायणमुखोद्गताः सर्वात्मानः सर्वकर्तारः सर्वभावाश्च ब्राह्मणाश्च ॥ २० ॥
@@ -464,6 +499,11 @@ _न ह्यृते मन्त्राणां हवनमस्ति 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some of those names are derivable from my attributes and some of them relate to my acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्थं च सुरासुरविशिष्टा ब्राह्मणा य एव मया ब्रह्मभूतेन पुरा स्वयमेवोत्पादिताः सुरासुरमहर्षयो भूतविशेषाः स्थापिता निगृहीताश्च॥२२॥
@@ -481,6 +521,11 @@ _न ह्यृते मन्त्राणां हवनमस्ति 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou hear, with concentrated attention, O sinless one, what the import is of each off those names (in particular) that have reference to my acts. I shall recite them to you. It is said that in days of yore you were half my body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +563,11 @@ _न ह्यृते मन्त्राणां हवनमस्ति 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Salutations unto Him of great glory, Him, viz., that is the Supreme Soul of all embodied creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रतुवधप्राप्तमन्युना च दक्षेण भूयस्तपसा चात्मानं संयोज्य नेत्राकृतिरन्या ललाटे रुद्रस्योत्पादिता॥२५॥
@@ -540,6 +590,11 @@ _न ह्यृते मन्त्राणां हवनमस्ति 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Salutations unto Narayana, unto Him that is identifiable with the universe, unto Him that transcends the three (primal) attributes (of Sattwa, Rajas and Minas), unto Him that is, again, the Soul of those attributes. From His grace 'lath arisen Brahman and from His wrath hath arisen Rudra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +678,13 @@ _न ह्यृते मन्त्राणां हवनमस्ति 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is the source whence have sprung all mobile and immobile creatures. O foremost of all persons endued with Sattwa, the attribute of Sattwa consists of the eight and ten qualities. That attribute is Supreme Nature having for her soul the Sky and Earth and succeeding by her creative forces in upholding the universe.
+
+That Nature is identical with the fruit of all acts (in the form of the diverse regions of felicity to which creatures attain through their acts). She is also the pure Chit. She is immortal, and invincible, and is called the Soul of the universe. From her flows all the modifications of both Creation and Destruction. (She is identical with my Prakriti or Nature).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ विश्वरूपं नन्दनवनमुपगतं मातोवाच पुत्र किं परपक्षवर्धनस्त्वं मातुलपक्षं नाशयसि नार्हस्येवं कर्तुमिति स विश्वरूपो मातुर्वाक्यमनतिक्रमणीयमिति मत्वा सम्पूज्य हिरण्यकशिपुमगात्॥३०॥
@@ -658,6 +720,11 @@ _न ह्यृते मन्त्राणां हवनमस्ति 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Divested of sex, She or He is the penances that people undergo.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -695,6 +762,11 @@ _न ह्यृते मन्त्राणां हवनमस्ति 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is both the sacrifice that is performed and the sacrificer that performs the sacrifice. He is the ancient and the infinite Purusha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ ता विश्वरूपोऽब्रवीदद्यैव सेन्द्रा देवा न भविष्यन्तीति ततो मन्त्रान् जजाप तैर्मन्त्रैरवर्धत त्रिशिरा एकेनास्येन सर्वलोकेषु यथावद् द्विजैः क्रियावद्भियज्ञेषु सुहुतं सोमं पपावेकेनान्नमेकेन सेन्द्रान् देवानथेन्द्रस्तं विवर्धमानं सोमपानाप्यायितसर्वगात्रं दृष्ट्वा चिन्तामापेदे सह देवैः॥३४॥
@@ -717,6 +789,11 @@ _न ह्यृते मन्त्राणां हवनमस्ति 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is otherwise called Aniruddha and is the source of the Creation and the Destruction of the universe. When Brahma's night wore off, through the grace of that Being of immeasurable energy, a lotus made its appearance first, O thou of eyes like lotus petals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -854,6 +931,11 @@ _देवता बोले—_ ‘भगवन्! आप लोकहित�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Within that lotus was born Brahma, springing from Aniruddha's grace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां द्वैधीभूतायां ब्रह्मवध्यायां भयादिन्द्रो देवराज्यं पर्यत्यजदप्सु सम्भवां च शीतलां मानससरोगतां नलिनीं प्रतिपेदे तत्र चैश्वर्ययोगादणुमात्रो भूत्वा बिसग्रन्थिं प्रविवेश॥४२॥
@@ -889,6 +971,13 @@ _देवता बोले—_ ‘भगवन्! आप लोकहित�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Towards the evening of Brahma's day, Aniruddha became filled with wrath, and as a consequence of this, there sprang from his forehead a son called Rudra vested with the power of destroying everything (when the hour for destruction comes). These two, viz., Brahma and Rudra, are the foremost of all the deities, having sprung respectively from the Propitiousness and the Wrath (of Aniruddha). Acting according to Aniruddha's direction, these two deities create and destroy.
+
+Although capable of granting boons unto all creatures, they are, however, in the matter of the concerns to which they attend (viz., Creation and Destruction), merely instruments in the hands of Aniruddha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -949,6 +1038,11 @@ _देवता बोले—_ ‘भगवन्! आप लोकहित�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(It is Aniruddha that does everything, making Brahma and Rudra the visible agents in respect of the universe). Rudra is otherwise called Kaparddin. He has matted locks on his head, and sometimes displays a head that is bald.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामथोवाच नहुष ऐन्द्रं पदमध्यास्यते मया-ऽहमिन्द्रस्य राज्यरत्नहरो नात्राधर्मः कश्चित् त्वमिन्द्रोप-भुक्तेति सा तमुवाचास्ति मम किंचिद् व्रतमपर्यवसितं तस्यावभृथे त्वामुपगमिष्यामि कैश्चिदेवाहोभिरिति स शच्येवमभिहितो जगाम॥४७॥
@@ -972,6 +1066,11 @@ _देवता बोले—_ ‘भगवन्! आप लोकहित�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He loves to dwell in the midst of crematoriums which constitute his home.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शची दुःखशोकार्ता भर्तृदर्शनलालसा नहुष-भयगृहीता बृहस्पतिमुपागच्छत्‌ स च तामत्युद्विग्नां दृष्ट्वैव ध्यानं प्रविश्य भर्तृकार्यतत्परां ज्ञात्वा बृहस्पति-रुवाचानेनैव व्रतेन तपसा चान्विता देवीं वरदामुप-श्रुतिमाह्वय तदा सा ते इन्द्रं दर्शयिष्यतीति साऽथ महानियमस्थिता देवीं वरदामुपश्रुतिं मन्त्रैराह्वयति सोपश्रुतिः शचीसमीपमगादुवाच चैनामियमस्मीति त्वयाऽऽहूतोपस्थिता किं ते प्रियं करवाणीति तां मूर्ध्ना प्रणम्योवाच शची भगवत्यर्हसि मे भर्तारं दर्शयितुं त्वं सत्या ऋता चेति सैनां मानसं सरोऽनयत् तत्रेन्द्रं बिसग्रन्थिगतमदर्शयत्॥४८॥
@@ -989,6 +1088,11 @@ _देवता बोले—_ ‘भगवन्! आप लोकहित�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is an observer of the austerest vows. He is Yogin of mighty puissance and energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1182,6 +1286,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is the destroyer of Daksha's sacrifice and the tearer of Bhaga's eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षस्य या वै दुहितरः षष्टिरासंस्ताभ्यः कश्यपाय त्रयोदश प्रादाद् दश धर्माय दश मनवे सप्तविंशतिमिन्दवे तासु तुल्यासु नक्षत्राख्यां गतासु सोमो रोहिण्यामभ्यधिकं प्रीतिमानभूत् ततस्ताः शिष्टाः पत्न्य ईर्ष्यावत्यः पितुः समीपं गत्वेममर्थं शशंसुर्भगवन्नस्मासु तुल्यप्रभावासु सोमो रोहिणीं प्रत्यधिकं भजतीति सोऽब्रवीद् यक्ष्मैनमाविश्येतेति दक्षशापात्‌ सोमं राजानं यक्ष्मा विवेश स यक्ष्मणाऽऽविष्टो दक्षमगाद् दक्षश्चैनमब्रवीन्न समं वर्तयसीति तत्रर्षयः सोममब्रुवन् क्षीयसे यक्ष्मणा पश्चिमायां दिशि समुद्रे हिरण्यसरस्तीर्थं तत्र गत्वा आत्मानमभिषेचयस्वेत्यथागच्छत् सोमस्तत्र हिरण्यसरस्तीर्थं गत्वा चात्मनः सेचनमकरोत् स्नात्वा चात्मानं पाप्मनो मोक्षयामास तत्र चावभासितस्तीर्थे यदा सोमस्तदा प्रभृति च तीर्थं तत् प्रभासमिति नाम्ना ख्यातं बभूव॥५७॥
@@ -1246,6 +1355,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Pandu, Rudra should be known to have always Narayana for his Soul. If that deity of deities, viz., Maheswara, be worshipped, then O Partha, is the puissant Narayana also worshipped.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणो लोकहितार्थं वडवामुखो नाम पुरा महर्षिर्बभूव तस्य मेरौ तपस्तप्यतः समुद्र आहूतो नागतस्तेनामर्षितेनात्मगात्रोष्मणा समुद्रः स्तिमितजलः कृतः स्वेदप्रस्यन्दनसदृशश्चास्य लवणभावो जनितः॥६०॥
@@ -1269,6 +1383,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am the Soul, O son of Pandu, of all the worlds, of all the universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तश्चाप्यपेयो भविष्यस्येतच्च ते तोयं वडवामुखसंज्ञितेन पेपीयमानं मधुरं भविष्यति तदेतदद्यापि वडवामुखसंज्ञितेनानुवर्तिना तोयं समुद्रात् पीयते॥६१॥
@@ -1286,6 +1405,13 @@ _अदितिर्वै देवानामन्नमपचदेतद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rudra, again, is my Soul. It is for this that I always adore him. If I do not adore the auspicious and boon-giving Isana nobody would then adore my own self. The ordinances I set are followed by all the worlds. Those ordinances should always be adored, and it is, therefore, that I adore them. He who knows Rudra knows myself, and he who knows myself knows Rudra. He who follows Rudra follows me, Rudra is Narayana. Both are one; and one is displayed in two different forms. Rudra and Narayana, forming one person, pervade all displayed things and cause them to act.
+
+No one else than Rudra is competent to grant me a boon. O son of Pandu. Having settled this in my mind, I adored in days of yore the ancient and puissant Rudra, for obtaining the boon of a son. In adoring Rudra thus I adored my own self.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1472,6 +1598,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vishnu never bows his head unto any deity except his own self.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नष्टां च धरणीं पूर्वमविन्दं वै गुहागताम्।  
@@ -1573,6 +1704,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for this reason that I adore Rudra, (Rudra being, as I have already told thee, my own self).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1748,6 +1884,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the deities, including Brahma and Indra and the deities and the great Rishis, adore Narayana, that foremost of deities, otherwise called by the name of Hari. Vishnu is the foremost of all Beings past, present, or future, and as such should always be adored and worshipped with reverence. Do thou bow thy head unto Vishnu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्द एकपदैरेष व्याहृतः परमर्षिभिः।  
@@ -1789,6 +1930,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou bow thy head unto Him who gives protection to all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1839,6 +1985,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou bow, O son of Kunti, unto that great boon-giving deity, that foremost of deities, who eats the offerings made unto him in sacrifices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1929,6 +2080,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have heard that there are four kinds of worshippers, viz., those who are eager for a religious life, those who are enquirers, those who strive to comprehend what they learn and those who are wise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2116,6 +2272,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Among them all, they that are devoted to realising the self and do not adore any other deity, are the foremost. I am the end they seek, and though engaged in acts, they never seek the fruits thereof.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तद् हयशिरः पार्थ समुदेति वरप्रदम् ॥ १०१ ॥  
@@ -2143,6 +2304,13 @@ _अदितिर्वै देवानामन्नमपचदेतद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The three remaining classes of my worshippers are those that are desirous of the fruits of their acts.
+
+They attain to regions of great felicity, but then they have to fall down therefrom upon the exhaustion of their merits. Those amongst my worshippers, therefore, that are fully awakened (and, as such, that know that all happiness is terminable except what is attainable by persons that become identified with me) obtain what is foremost (and invaluable).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2201,6 +2369,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those that are awakened and whose conduct displays such enlightenment, may be engaged in adoring Brahman or Mahadeva or the other deities that occur in heaven but they succeed at least in attaining to myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कण्डरीकोऽथ राजा च ब्रह्मदत्तः प्रतापवान्।  
@@ -2228,6 +2401,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have thus told thee, O Partha, what the distinctions are between my worshippers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुराहमात्मजः पार्थ प्रथितः कारणान्तरे ॥ १०६ ॥  
@@ -2254,6 +2432,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thyself, O son of Kunti, and myself are known as Nara and Narayana. Both of us have assumed human bodies only for the purpose of lightening the burden of the Earth. I am fully cognisant of self-knowledge. I know who I am and whence I am, O Bharata. I know the religion of Nivritti, and all that contributes to the prosperity of creatures. Eternal as I am, I am the one sole Refuge of all men. The waters have been called by the name of Nara, for they sprang from Him called Nara. And since the waters in former times, were my refuge, I am, therefore, called by the name of Narayana. Assuming the form of the Sun I cover the universe with my rays. And because I am the home of all creatures, therefore, am I called by the name of Vasudeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2283,6 +2466,13 @@ _अदितिर्वै देवानामन्नमपचदेतद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am the end of all creatures and their sire, O Bharata.
+
+I pervade the entire firmament on high and the Earth, O Partha, and my splendour transcends every other splendour. I am He, O Bharata, whom all creatures wish to attain to at the time of death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2332,6 +2522,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And because I pervade all the universe, I have come to be called by the name of Vishnu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2383,6 +2578,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desirous of attaining to success through restraint of their senses, people seek to attain to me who am heaven and Earth and the firmament between the two.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ रुद्र उपाधावत् तावृषी तपसान्वितौ।  
@@ -2410,6 +2610,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this am I called by the name of Damodara. The word Prisni includes food, the Vedas, water, and nectar. These four are always in my stomach. Hence am I called by the name of Prisnigarbha. The Rishis have said that once on a time when the Rishi Trita was thrown into a well by Ekata and Dwiti, the distressed Trita invoked me, saying,--O Prisnigarbha, do thou rescue the fallen Trita! That foremost of Rishis, viz., Trita, the spiritual son of Brahma, having called on me thus, was rescued from the pit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ रुद्रविघातार्थमिषीकां नर उद्धरन् ॥ ११५ ॥  
@@ -2435,6 +2640,11 @@ _अदितिर्वै देवानामन्नमपचदेतद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The rays that emanate from the Sun who gives heat to the world, from the blazing fire, and from the Moon, constitute my hair. Hence do foremost of learned Brahmanas call me by the name of Kesava. The high-souled Utathya having impregnated his wife disappeared from her side through an illusion of the gods. The younger brother Vrihaspati then appeared before that high-souled one's wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2500,6 +2710,11 @@ _अर्जुनने पूछा—_ वृष्णिनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto that foremost of Rishis that had repaired thither from desire of congress, the child in the womb of Utathya's wife, O son of Kunti, whose body had already been formed of the five primal elements, said,--O giver of boons, I have already entered into this womb.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः संलग्नयोर्युद्धे रुद्रनारायणात्मनोः ॥ ११८ ॥  
@@ -2550,6 +2765,11 @@ _श्रीभगवान् बोले—_ अर्जुन! रुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee not to assail my mother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2609,6 +2829,11 @@ _श्रीभगवान् बोले—_ अर्जुन! रुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of the unborn child, Vrihaspati, became filled with wrath and denounced a curse on him, saying,--Since thou obstructest me in this way when I have come hither from desire of the pleasures of congress, therefore shalt thou, by my curse, be visited by blindness, without doubt! Through this curse of that foremost of Rishis. the child of Utathya was born blind, and blind he remained for a long time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽञ्जलिप्रग्रहो भूत्वा चतुर्वक्त्रो निरुक्तगः।  
@@ -2636,6 +2861,11 @@ _श्रीभगवान् बोले—_ अर्जुन! रुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was for this reason that, that the Rishi, in days of yore, came to be known by the name of Dirghatamas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2666,6 +2896,11 @@ _श्रीभगवान् बोले—_ अर्जुन! रुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, however, acquired the four Vedas with their eternal limbs and subsidiary parts. After that he frequently invoked me by this secret name of mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरो नारायणश्चैव जातौ धर्मकुलोद्वहौ।  
@@ -2686,6 +2921,11 @@ _श्रीभगवान् बोले—_ अर्जुन! रुद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, according to the ordinance as laid down, he repeatedly called upon me by the name of Kesava. Through the merit he acquired by uttering this name repeatedly, he became cured of his blindness and then came to be called by the name of Gotama. This name of mine, therefore, O Arjuna is productive of boons unto them that utter it among all the deities and the high-souled Rishis. The deity of Fire (Appetite) and Shoma (food) combining together, become transfused into one and the same substance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं प्रसादजस्तस्य कुतश्चित् कारणान्तरे।  
@@ -2705,6 +2945,11 @@ _श्रीभगवान् बोले—_ अर्जुन! रुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for this reason that the entire universe of mobile and immobile creatures is said to be pervaded by those two deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2732,6 +2977,11 @@ _श्रीभगवान् बोले—_ अर्जुन! रुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the Puranas, Agni and Soma are spoken of as complementary to one another. The deities also are said to have Agni for their mouth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2837,6 +3087,11 @@ _श्रीभगवान् बोले—_ अर्जुन! रुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is in consequence of these two beings endued with natures leading to the unification that they are said to be deserving of each other and upholders of the universe.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

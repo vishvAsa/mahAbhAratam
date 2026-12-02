@@ -48,6 +48,11 @@ _अष्टावक्र बोले—_ भयंकर सेनाओं
 
 अत्रेति ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अग्न्यादिकं सर्वमेकमेवेति वन्दिना उक्ते सति ऐक्यवादिनं प्रति भेदवादिवत् द्वावेवेत्युत्तरमाह- द्वौ इत्यादिना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -59,6 +64,11 @@ _अष्टावक्र बोले—_ भयंकर सेनाओं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Ashtavakra said, 'O king, O leader of fierce legions, in this assembly of monarchs of unrivalled power who have met together, I am unable to find out Vandin, chief of the controversialists. But I am searching for him, even as one doth for a swan on a vast expanse of water. O Vandin, thou regardest thyself as the foremost of controversialists. When though wilt engage with me in staking, thou wilt not be able to flow like the current of a river. I am like a full-flaming fire. Be silent before me, O Vandin! Do not awaken a sleeping tiger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -93,6 +103,11 @@ _अष्टावक्र बोले—_ भयंकर सेनाओं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know that thou shalt not escape unstung, after trampling on the head of a venomous snake, licking the corners of its mouth with its tongue, and who hath been hurt by thy foot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +144,11 @@ _बन्दीने कहा—_ मुझे सोता हुआ सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That weak man who, in pride of strength, attempts to strike a blow at a mountain, only gets his hands and nails hurt, but no wound is left on the mountain itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो वै दर्पात् संहननोपपन्नः  
@@ -161,6 +181,11 @@ _बन्दीने कहा—_ मुझे सोता हुआ सि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the other mountains are inferior to the Mainaka, and as calves are inferior to the ox, so are all other kings of the earth inferior to the lord of Mithila.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे राज्ञो मैथिलस्य मैनाकस्येव पर्वताः।  
@@ -188,6 +213,11 @@ _अष्टावक्र बोले—_ जैसे सब पर्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as Indra is the foremost of celestials, and as the Ganga is the best of rivers, so thou alone art, O king, the greatest of monarchs. O king, cause Vandin to be brought to my presence.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +252,11 @@ _अष्टावक्र बोले—_ जैसे सब पर्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'Saying this, O Yudhishthira, wroth with Vandin, Ashtavakra thus thundered in the assembly, and addressed him in these words, 'Do thou answer my questions, and I shall answer thine.' Thereat Vandin said, 'One only fire blazeth forth in various shapes; one only sun illumineth this whole world; one only hero, Indra, the lord of celestials, destroyeth enemies; and one only Yama is the sole lord of the Pitris.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +321,11 @@ _तब बन्दीने कहा—_ अष्टावक्र! एक 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ashtavakra said, 'The two friends, Indra and Agni, ever move together; the two celestial sages are Narada and Parvata; twins are the Aswinikumaras; two is the number of the wheels of a car; and it is as a couple that husband and wife live together, as ordained by the deity.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वाविन्द्राग्नी चरतो वै सखायौ  
@@ -320,6 +360,11 @@ _अष्टावक्र बोले—_ जो दो मित्रो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vandin said, 'Three kinds of born beings are produced by acts; the three Vedas together perform the sacrifice, Vajapeya; at three different times, the Adhwaryus commence sacrificial rites; three is the number of words: and three also are the divine lights.' Ashtavakra said, 'Four are the Asramas of the Brahmanas; the four orders perform sacrifices; four are the cardinal points; four is the number of letters; and four also, as is ever known, are the legs of a cow.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिः सूयते कर्मणा वै प्रजेयं  
@@ -336,6 +381,11 @@ _बन्दीने कहा—_ यह सम्पूर्ण प्र�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 बन्दी बोद्धुः कर्माधीनत्वमिति मीमांसकमतमाह त्रिरिति । पुण्येन देवस्थावरमानुषरूपं जन्मत्रयं सुकृतेनैव लभते । पापेन नारकस्थावरतिर्यग्रूपं स्वर्गान्नरकाद्वा च्युतस्यौषधिभावपूर्वकमेव रेतोद्वारा नृपशुतिर्यग्योनिसम्भवस्य श्रौतप्रसिद्धेः । अत एव त्रयो वेदाः युक्तास्तात्पर्येण सन्नद्धा इव वाजपेयोपलक्षितमाश्रमत्रयोचितं कृत्स्नं कर्मजातं वहन्ति । वेदस्यापि कर्ममात्रपरत्वमित्यर्थः । अध्वर्यवो यज्ञस्य योक्तारस्त्रैवर्णिकास्त्रीण्येव प्रातः सवनादीनि तन्वते । तेन यथाकालं कृतस्य कर्मणः फलं कालानुरोध्येव अनुभवन्तीत्यर्थः । त्रयो लोकाः स्वर्गो नरको भूश्चेति भोगभूमयः । त्रीण्येव वेदे ज्योतिष्मतां ज्योतींषि सुखमार्गप्रकाशकानि जाग्रदादीनि ।' तस्य त्रय आवसथास्त्रयः स्वप्ना' इति श्रुतेः । नास्ति ततोऽन्यत्तत्त्वमित्यर्थः। 'देवः स्थाणुर्नरः स्यात्सुकृतकृदितरो नारकस्थाणुतिर्यग्जन्मा त्रैवर्णिकः स्याच्छ्रुतियुगधिकृतो वाजपेयादियज्ञे। काले काले यजन्ते फलमपि च तथा भुञ्जते यज्ञभाजः सत्त्वाद्यैर्यान्ति लोकान् स्वरवनिनरकान्स्वप्नजाग्रत्सुषुप्तीः ॥३॥' ॥१०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रिः सूयत इत्यत्र धान्यादौ पितरि मातरि चेति त्रिः इत्यर्थः । त्रयो वेदाः, अध्वर्यवः सूर्यचन्द्राग्न्याख्याः, त्रिसवनानि अहोरात्रे सन्ध्याकालं चेति ।
 </details>
 </details>
 
@@ -381,6 +431,11 @@ _अष्टावक्र बोले—_ ब्राह्मणोंक�
 
 अष्टावक्र एतद्दूषयति चतुष्टयामिति । ब्राह्मणानां ब्रह्मविदां निकेतं ज्ञानोपलब्धिस्थानं चतुष्टयं चतुःसङ्ख्यावयवोपेतम् । आश्रमत्रयादन्योऽस्ति मोक्षाश्रमो यदहरेव विरजेत्तदहरेव प्रव्रजेदिति श्रुतिसिद्ध इत्यर्थः । यज्ञं ज्ञानयज्ञं शूद्रस्याप्यस्त्यत्राधिकारोऽकर्मरूपत्वादित्यर्थः दिशः दिश्यन्तः इति दिशः उपदिष्टाः सन्ति चतस्रोऽवस्थाः विराट् सूत्रान्तर्यामितुर्यसाक्षात्काररूपाः विश्वतैजसप्राज्ञेभ्यः सर्वप्राणिप्रसिद्धेभ्योऽन्या इत्यर्थः । अत एव तासां वाचकं चतुष्टयमकारउकारमकारार्धमात्रारूपमुपनिषत्प्रसिद्धम् । न चार्धमात्राया अप्रसिद्धत्वं वाच्यम् । यस्मात् चतुष्पदा परापश्यन्तीमध्यमावैखरीति पादचतुष्टयवती गौर्वाणी शश्वत् सदैव उक्ता । चत्वारिवाक्परिमितापदानीति मन्त्रे इति शेषः । 'जिज्ञास्यं ब्रह्म सद्मिव्रतिवनियतिभिर्ज्ञानयज्ञेधिकारि चातुर्वर्ण्यं चतुष्पात्तदुपदिशति वागण्डसूत्रेशशुद्धम् । चत्वारो वाचि वर्णा अउमदलकला वैखरीमध्यमाख्यौ पश्यन्त्याख्यः पराख्यः स चतुरवयवः प्रत्ययोऽस्याः प्रसिद्धः ॥४॥’॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चतुष्टयम् इत्यत्र चतुष्टयं वेदचतुष्टयम् । चत्वारो वेदाः । तस्मात् त्रिरित्यादिकं ऽइति तु पञ्चम्यामाहुतावापः पुरुषवचसो भवन्तिऽ इति श्रुतेन सम्पूर्णं तत्त्वमिति भावः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +452,11 @@ _अष्टावक्र बोले—_ ब्राह्मणोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vandin said, 'Five is the number of fires; five are the feet of the metre called Punki; five are the sacrifices; five locks, it is said in the Vedas, are on the heads of the Apsaras; and five sacred rivers are known in the world.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +507,11 @@ _बन्दीने कहा—_ यज्ञकी अग्नि गा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ashtavakra said. 'Six cows, it is asserted by some, and paid as a gratuity on the occasion of establishing the sacred fire; six are the seasons belonging to the wheel of time; six is the number of the senses; six stars constitute the constellation Kirtika; and six, it is found in all the Vedas, is the number of the Sadyaska sacrifice.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षडाधाने दक्षिणामाहुरेके  
@@ -480,6 +545,11 @@ _अष्टावक्र बोले—_ कुछ विद्वानो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vandin said, 'Seven is the number of the domesticated animals; seven are the wild animals; seven metres are used in completing a sacrifice; seven are the Rishis, seven forms of paying homage are extant (in the world); and seven, it is known, are the strings of the Vina.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +662,11 @@ _बन्दीने कहा—_ पितृयज्ञमें समि
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तत्र द्वैतघातित्वं शरभस्यानुपपन्नं सर्वेषां युगपत्संसारोच्छेदापत्तेरित्याशङ्कते बन्दी नवैवेति । यथा पितॄणामिष्टौ एकैव उशन्तस्त्वानि धीमहीति ऋकू त्रिरभ्यस्ता प्रत्येकं त्रिसमित्का नवसामिधेन्योऽग्निसमिन्धनार्था ऋचःसम्पद्यन्ते तथा एका प्रकृतिरेव त्रयो गुणाः स्वस्वेतरप्रधानगुणभावेन प्रत्येकं त्रिविधाः सन्तो नवैव संयुज्यमाना अंशानां बहुत्वाल्पत्वतारतम्येन विविधं खर्गं कुर्वन्ति । यथा नवाक्षरैश्चतुर्भिः पादैर्बृहतीसञ्ज्ञकं छन्दो भवति । यथा वा नवेवाङ्काः क्रमभेदेन स्थिता यथेष्टं सङ्ख्यावाचिनो भवन्त्येवं गुणा नवैवोक्तविधया सन्तोनेकधाभावं भजन्ते तस्मात् प्रधाननित्यताया अवश्याभ्युपगन्तव्यत्वाद्द्वैतं सत्यमवेति भावः । 'त्रिः पाठेनानुपाठं त्रिसमिदिति यथा सामिधेन्यृक् नवत्वं प्राप्नोत्येवं प्रधानं त्रिगुणमनुगुणं त्रिप्रवेशान्नवत्वम्। गत्वानन्तं नवाङ्कीगणितमिव महन्मुख्यमेतत्प्रसूते तस्मान्नैतत्प्रधानाधिकामिह बृहती वाक्षरेभ्यो नवभ्यः ॥९॥’॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नवैवोक्ताः सामिधेन्य इत्यत्र सामिधेन्यः सन्निधानस्थानानि ।
 </details>
 </details>
 
@@ -756,6 +831,39 @@ _बन्दीने कहा—_ त्रयोदशी तिथि उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ashtavakra said, 'Eight are the bags containing a hundred fold; eight is the number of the legs of the Sarabha, which preyeth upon lions; eight Vasus, as we hear, are amongst the celestials; and eight are the angles of yupa (stake), in all sacrificial rites.' Vandin said, 'Nine is the number of the mantras used in kindling the fire in sacrifices to the Pitris; nine are the appointed functions in the processes of creation; nine letters compose the foot of the metre, Vrihati; and nine also is ever the number of the figures (in calculation).' Ashtavakra said, 'Ten is said to be the number of cardinal points, entering into the cognition of men in this world; ten times hundred make up a thousand; ten is the number of months, during which women bear; and ten are the teachers of true knowledge, and ten, the haters thereof, and ten again are those capable of learning it.' Vandin said, 'Eleven are the objects enjoyable by beings; eleven is the number of the yupas; eleven are the changes of the natural state pertaining to those having life; and eleven are the Rudras among the gods in heaven.' Ashtavakra said, Twelve months compose the year; twelve letters go to the composition of a foot of the metre called Jagati; twelve are the minor sacrifices; and twelve, according to the learned, is the number of the Adityas.' Vandin said, 'The thirteenth lunar day is considered the most auspicious; thirteen islands exist on earth. [^g3_3_134_2_n1] [^g3_3_134_2_n2] [^g3_3_134_2_n3] [^g3_3_134_2_n4] [^g3_3_134_2_n5] [^g3_3_134_2_n6] [^g3_3_134_2_n7] [^g3_3_134_2_n8] [^g3_3_134_2_n9] [^g3_3_134_2_n10] [^g3_3_134_2_n11] [^g3_3_134_2_n12] [^g3_3_134_2_n13]
+
+[^g3_3_134_2_n1]: Ashtavakra comes to Janaka's sacrifice with the object of proving the unity of the Supreme Being. Vandin avails himself of various system of Philosophy to combat his opponent. He begins with the Buddhistic system. The form of the dialogue is unique in literature being that of enigmas and the latent meaning is in a queer way hid under the appearance of puerile and heterogeneous combinations of things.
+
+[^g3_3_134_2_n2]: There is a Vedic revelation that two birds live together on a tree as friends--one of these eats the fruits and the other looks at the former. From this it is manifest that two are the lords, leaders, and guides of the senses. That there is a second faculty besides the intellect is also proved by the fact that in sleep when the intellect is inactive that faculty continues in action, for if it were not so we could not remember having slept, nor connect the state after awaking with that preceding sleep. Accordingly by citing the number two Ashtavakra assets that besides intellect there is another faculty--consciousness that these two are jointly the lords, leaders and guides of the senses and that they act together as Indra and Agni, etc.
+
+[^g3_3_134_2_n3]: By citing the number three Vandin means to say that as it is Acts that produce the three kinds of born beings, etc., so Acts are supreme and that everything else be it intellect alone, or intellect and consciousness together is subservient to Acts.
+
+[^g3_3_134_2_n4]: Ashtavakra here advances the thesis that even if Acts be supreme still when the (fourth) or Supreme Being becomes manifest to the soul, it stands in no further needs to Acts.
+
+[^g3_3_134_2_n5]: By bringing in the quinquennial series, Vandin wishes to assert that the five senses are competent to cognise their respective objects and that besides these senses and their objects there is neither any other sense to perceive nor any other object of perception. He also cites the authority of the Veda according to which the Apsaras (or consciousness) have five "locks" on their hands--i.e., five objects of perception.
+
+[^g3_3_134_2_n6]: Besides the five senses Ashtavakra contends for an additional sense namely the Mind and accordingly cites the number six.
+
+[^g3_3_134_2_n7]: Vandin admits the existence of the six senses but says that the soul experiences happiness and misery through those as well as through the intellect.
+
+[^g3_3_134_2_n8]: Ashtavakra advances an eighth element, namely, the knowledge of the ego.
+
+[^g3_3_134_2_n9]: Each of the three qualities (existence, foulness and ignorance) of prakriti (the passive or material cause of the world) mixing with each of the three corresponding qualities of pradhana (the active or spiritual cause of the world) in various proportions produces the mundane order of things. Thus is proved the eternity of prakriti or nature and is also established the doctrine of duality.
+
+[^g3_3_134_2_n10]: Prakriti does not really create. It is the Supreme Being who through the medium of illusion in contract with the ten organs (viz., the five locomotive organs and the five organs of sense) makes manifest the system of things. Prakriti therefore has no real existence--her existence is only apparent in the real existence of the soul.
+
+[^g3_3_134_2_n11]: Yupas (stakes) mean here, feelings, etc, which keep men bound to the world. Rudras are those who makes others cry.
+
+[^g3_3_134_2_n12]: The supreme soul unaffected by happiness and misery really exists--but His existence is not susceptible of being proved--nor can the ignorant ever perceive Him. Men attain that condition through these twelve, viz., virtue, true, self-restraint, penances, good-will, modesty, forgiveness, exemption from envy, sacrifice, charity, concentration and control over the senses.
+
+[^g3_3_134_2_n13]: According to some, endeavours to attain emancipation can be successful not in this world but in the world of Brahma. Others say that to that end a special yoga is necessary. By bringing forward the objects numbering thirteen. Vandin advances the opinion that, virtue, etc., are not sufficient for purposes of emancipation but that suitable time and place are also essential.
+
+Lomasa said, 'Having proceeded thus far, Vandin stopped. Thereupon Ashtavakra supplied the latter half of the sloka. Ashtavakra said, 'Thirteen sacrifices are presided over by Kesi; and thirteen are devoured by Atichhandas, (the longer metres) of the Veda.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा विरराम बन्दी  
@@ -808,6 +916,12 @@ _अष्टावक्र बोले—_ केशी नामक दा�
 
 ब्रह्मलोकं गतानामेव ज्ञानं भवतीति केषाञ्चिन्निर्बन्धः कृतयुगादावेव ज्ञानं भवति न कलावित्यपि केचित्तान्निराचष्टे त्रयोदशीति । देशकालापेक्षा चित्तशुद्धिर्न पुरुषयत्नसाध्येत्याक्षेपो बन्दिप्रोक्तपूर्वार्धेन ॥ न त्रेतादौ सधर्मः सकलुषसमयेनापि भूरादिषट्‌के नो पातालेषु सप्तस्वपि तु कृतयुगे सत्यलोके च सोऽस्ति । तस्माद्या सर्वसिद्धातिथिरियमपि न स्वाप्तयेतीव शस्ता नो वा लोकास्तपोन्ता इति मखतपसी श्रेयसे नात्मचर्चा उत्तरार्धे तु केशी अग्निर्वायुः सूर्यश्च केशिन इति वैदिकप्रसिद्धेरग्न्यादिवदसङ्ग आत्मा । त्रयोदशसङ्ख्यानि दशेन्द्रियाणि बुद्धिमनोऽहङ्काराख्यानि । अहःशब्दोऽत्र क्रतुवाच्यपि लक्षणया विषयेन्द्रियसम्बन्धरूपभोगाख्ये यज्ञे वर्तते । असङ्गस्याप्यात्मनो बुध्यादिसङ्गात् ध्यायतीव लेलायतीवेत्त्यादिश्रुतेः सङ्गित्वमिव भाति । अतो बुध्यादयः शोधनीया एव न तूदासीत । न तस्य प्राणा उत्क्रामन्त्यत्रैव समवनीयन्ते तदिदमप्येतर्हि य एवं वेदाहं ब्रह्मास्मीति श्रुत्यवष्टम्भेन इहैव देशे काले च मुक्तिरस्तीति भावः । यतः अतिच्छन्दांसि छादकमज्ञानमतिक्रान्तानि धर्मादीनि द्वादश । त्रयोदशादीनि त्रयोदशानां बुध्यादीनाम् आदीनि अदनशीलानि । धर्मादिबलादुत्पन्ने ज्ञाने बुध्यादयो निवर्तन्त इत्यर्थः । तेषु बुद्ध्यादिषु निवृत्तेषु ब्रह्माद्वैतं कथयितुमागतोऽस्मीति प्राक्प्रतिज्ञातं तदिह स्वयमेव प्रकाशत इत्युक्तमिति भावः । एतर्ह्यत्रैव देवा इव मुनिमनुजा यान्ति सार्वात्म्यमित्याद्युक्तेः साहं मनोधीखदशकमनुयन्नाग्निवाय्वर्कतुल्यः । सङ्गी वासङ्ग्यपि स्यात्त्रिदशगणमदन्त्येव धर्मादयस्ते । येतिच्छन्दोऽभिधानांस्तिभिरमतिगता एवमद्वैतसिद्धिः । तदयं सङ्ग्रहः।। 'तत्त्वन्धीः साक्षिसाक्ष्ये श्रुतिषु कृतिपरोऽस्त्यत्र कर्तापि सोऽत्ता पञ्चानां षष्ठमेतत्खमथ समतिकैस्तैः करोत्यष्टमोऽन्यः । सोऽहं साक्षी ततोऽन्ये गुणमयमखिलं चिन्मयास्ते सदुःखा चित्स्यात् दुःखीतरा सा शमयुगिह चिदद्वैतभागष्टवक्रः॥१५॥' ग्रन्थविस्तरभयादुदाहृतोपक्रमाननुगुण्यात् क्लिष्टत्वात् प्रयोजनवर्यापर्यवसायित्वाच्च टीकान्तरोक्ता अर्था नेह प्रदर्शिताः ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दशाः अवस्थाः दश ।  
+त्रयोदशाहानि इत्यत्र केशी केशिनी दमयन्त्या दूती बाहुकनामतया स्थितनलस्वरूपविवेचनार्थं त्रयोदशाहानि ससार । आदीनि मुख्यानि च्छन्दांसि त्रयोदश आहुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -819,6 +933,11 @@ _अष्टावक्र बोले—_ केशी नामक दा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing Ashtavakra speaking and the Suta's son silent, and pensive, and with head downcast, the assembly broke into a long uproar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -849,6 +968,15 @@ _लोमशजी कहते हैं—_ इतना सुनते ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the tumult thus arose in the splendid sacrifice performed by king Janaka, the Brahmanas well pleased, and with joined hands, approached Ashtavakra, and began to pay him homage.' [^g3_3_134_3_n1]
+
+[^g3_3_134_3_n1]: Ashtavakra concludes by citing the same number thirteen. The soul which is essentially unaffected, becomes subject to happiness and misery through, the thirteen, viz., the ten organs of locomotion and sense, and intellect mind and egoism. But Atichhanadas, i.e., those that have surmounted ignorance, namely, the twelve, virtue, etc. destroy those thirteen and that is emancipation.
+
+"Thereupon Ashtavakra said, 'Before this, this man, defeating the Brahmanas in controversy, used to cast them into water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तथा संकुले वर्तमाने  
@@ -877,6 +1005,11 @@ _लोमशजी कहते हैं—_ इतना सुनते ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let Vandin today meet with the same fate. Seize him and drown him in water.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1052,11 @@ _तत्पश्चात् अष्टावक्रने कहा—_ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vandin said. 'O Janaka, I am the son of king Varuna. Simultaneously with thy sacrifice, there also hath commenced a sacrifice extending over twelve years. It is for this that I have despatched the principal Brahmanas thither.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं पुत्रो वरुणस्योत राज्ञ-  
@@ -942,6 +1080,13 @@ _बन्दी बोला—_ महाराज जनक! मैं रा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They have gone to witness Varuna's sacrifice. Lo! there they are returning. I pay homage to the worshipful Ashtavakra, by whose grace to-day I shall join him who hath begot me.'
+
+"Ashtavakra said, 'Defeating the Brahmanas either by words or subtlety.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1064,6 +1209,11 @@ _अष्टावक्र बोले—_ राजन्! बन्दी�
 
 श्लेष्मातकीशब्दितस्तरुविशेषस्तस्य पत्रेषु भोजनं तत्फलभक्षणं च बुद्धिघ्नं दोषकरं चेति प्रसिद्धम् ॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+श्लेष्मातक इत्यत्र ‘शेलुः श्लेष्मातकः शीत’ इत्यभिधानात् श्लेष्मातकः अपवित्रवृक्षविशेषः, तद्वत् स्थित इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1080,6 +1230,13 @@ _अष्टावक्र बोले—_ राजन्! बन्दी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vandin had cast them into the waters of the sea. (That Vedic truth which he had suppressed by false arguments), have I to-day rescued by dint of my intellect. Now let candid men judge. As Agni, who knoweth the character of both the good and the bad, leaveth unscorched by his heat the bodies of those whose designs are honest, and is thus partial to them, so good men judge the assertions of boys, although lacking the power of speech, and are favourably disposed towards them. O Janaka, thou hearest my words as if thou hast been stupefied in consequence of having eaten the fruit of the Sleshmataki tree. Or flattery hath robbed thee of thy sense, and for this it is that although pierced by my words as an elephant (by the hook), thou hearest them not.'
+
+"Janaka said, 'Listening to thy words, I take them to be excellent and superhuman. Thy form also standeth manifest as superhuman. As thou hast to-day defeated Vandin in discussion, I place even him at thy disposal.' Ashtavakra said, 'O king, Vandin remaining alive, will not serve any purpose of mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1120,6 +1277,13 @@ _जनकने कहा—_ ब्रह्मन्! मैं आपकी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If his father be really Varuna, let him be drowned in the sea.'
+
+Vandin said, 'I am King Varuna's son. I have no fear (therefore) in being drowned. Even at this moment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानेन जीवता कश्चिदर्थो मे बन्दिना नृप।  
@@ -1146,6 +1310,11 @@ _अष्टावक्र बोले—_ महाराज! इस बन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ashtavakra shall see his long-lost sire, Kahoda.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1174,6 +1343,11 @@ _बन्दीने कहा—_ राजन्! मैं वास्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'Then rose before Janaka all the Brahmanas, after having been duly worshipped by the magnanimous Varuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पूजिता विप्रा वरुणेन महात्मना।  
@@ -1198,6 +1372,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kahoda said, 'It is for this, O Janaka, that men pray for sons, by performing meritorious acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1231,6 +1410,11 @@ _उस समय कहोडने कहा—_ जनकराज! लोग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That in which I had failed hath been achieved by my son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उताबलस्य बलवानुत बालस्य पण्डितः।  
@@ -1240,6 +1424,11 @@ _उस समय कहोडने कहा—_ जनकराज! लोग
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जनकराज! कभी-कभी निर्बलके भी बलवान्, मूर्खके भी पण्डित तथा अज्ञानीके भी ज्ञानी पुत्र उत्पन्न हो जाता है॥३४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुत्रो जनक जायत इत्यत्र जनकेति राज्ञः सम्बुद्धिः । पुत्रः पितुरुद्धर्ता जायते ।
 </details>
 </details>
 
@@ -1272,6 +1461,11 @@ _उस समय कहोडने कहा—_ जनकराज! लोग
 
 शितेन तीक्ष्णेन ते तव रिपूणामित्यन्वयः । यमादपि तव शत्रुसंहरणशक्तिरधिकेति भावः ॥३५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सितेन ते परशुना इत्यत्र सितेन ते परशुना पुण्यकीर्त्याख्यपरशुना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1283,6 +1477,11 @@ _उस समय कहोडने कहा—_ जनकराज! लोग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Weak persons may have sons endued with strength; dunces may have intelligent sons; and the illiterate may have sons possessed of learning.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1309,6 +1508,11 @@ _उस समय कहोडने कहा—_ जनकराज! लोग
 
 औक्थ्यम् उक्थ्याख्यक्रतुविशेषे गेयम् । साक्षादित्यपरोक्षं देवतासानिध्यमुच्यते ॥३६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उक्थ्यम् उक्थनामुक मुख्यप्राणसम्बन्धि ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1325,6 +1529,13 @@ _उस समय कहोडने कहा—_ जनकराज! लोग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vandin said, 'It is with thy sharpened axe, O monarch, that even Yama severeth the heads of foes. May prosperity attend thee! In this sacrifice of king Janaka, the principal hymns relating to the Uktha rites are being chanted, and the Soma juice also is being adequately quaffed. And the gods themselves, in person, and with cheerful hearts, are accepting their sacred shares.'
+
+"Lomasa said, 'When in enhanced splendour, the Brahmanas had risen up, Vandin, taking king Janaka's permission, entered into the waters of the sea.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1349,6 +1560,11 @@ _लोमशजी कहते हैं—_ राजन्! बन्दी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then Ashtavakra worshipped his father, and he himself also was worshipped by the Brahmanas. And having thus defeated the Suta's son. Ashtavakra returned to his own excellent hermitage, in company with his uncle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1378,6 +1594,11 @@ _लोमशजी कहते हैं—_ राजन्! बन्दी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then in the presence of his mother, his father addressed him, saying, '(O son), thou speedily enter into this river, Samanga.' And accordingly, he entered (into the water). (And as he plunged beneath the water), all his (crooked) limbs were immediately made straight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1413,6 +1634,11 @@ _लोमशजी कहते हैं—_ राजन्! बन्दी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And from that day that river came to be called Samanga and she became invested with the virtues of purifying (sins). He that shall bathe in her, will be freed from his sins. Therefore, O Yudhishthira, do thou with thy brothers and wife descend to the river, and perform thy ablutions. O Kunti's son, O scion of the Ajamidha race, living happily and cheerfully at this place together with thy brothers and the Brahmanas, thou wilt perform with me other acts of merit, being intent upon good deeds.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "008 शल्यका दुर्योधनके सत्क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'O king, having learnt the news from the messengers, Salya, accompanied by a large body of troops and by his sons, all of whom were mighty in battle, was coming to the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शल्यः श्रुत्वा तु दूतानां सैन्येन महता वृतः।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His encampment covered an area of one and a half yojana, so large was the force owned by that best of men. He was the master, O king, of an Akshauhini and had great prowess and valour. And there were in his army heroes bearing armour of various colours, with diverse kinds of banners and bows and ornaments and cars and animals, all wearing excellent garlands, and various robes and ornaments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य सेनानिवेशोऽभूदध्यर्धमिव योजनम् ।  
@@ -77,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hundreds and thousands of foremost of Kshatriyas were the leaders of his troops, dressed and decorated in the manner of their native land.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +224,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he proceeded by slow marches, giving rest to his troops, towards the place where the Pandava was. And the creatures of the earth felt oppressed and the earth trembled under the tread of his troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कूपाश्च विविधाकारा मनोहर्षविवर्धनाः ।  
@@ -228,6 +248,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And king Duryodhana, hearing that magnanimous and mighty hero was on his way, hastened towards him and paid him honours, O best of the Bharata race and caused finely decorated places of entertainment to be constructed at different spots for his reception, on beautiful sites, and whither many artists were directed to entertain the guests. And those pavilions contained garlands and meat and the choicest viands and drinks, and wells of various forms, capable of refreshing the heart, and tanks of various forms, and edibles, and roomy apartments. And arriving at those pavilions, and waited upon like a very god by the servants of Duryodhana located at different spots, Salya reached another house of entertainment resplendent as a retreat of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +280,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there, greeted with choice creature-comforts fit for beings superior to man, he deemed himself superior even to the lord himself of the gods and thought meanly of Indra as compared with himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजगाम सभामन्यां देवावसथवर्चसम् ।  
@@ -274,6 +304,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that foremost of Kshatriyas, well-pleased, asked the servants, saying, 'Where are those men of Yudhishthira, who have prepared these places of refreshment?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let those men who made these be brought to me. I deem them worthy of being rewarded by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्य पुरुषाः केऽत्र चक्रुः सभा इमाः।  
@@ -315,6 +355,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I must reward them, let it so please the son of Kunti!' The servants, surprised, submitted the whole matter to Duryodhana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसादमेषां दास्यामि कुन्तीपुत्रोऽनुमन्यताम् ।  
@@ -334,6 +379,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when Salya was exceedingly pleased and ready to grant even his life, Duryodhana, who had remained concealed, came forward and showed himself to his maternal uncle. And the kind of the Madras saw him and understood that it was Duryodhana who had taken all the trouble to receive him. And Salya embraced Duryodhana and said, 'Accept something that you may desire.'
+
+"Duryodhana thereupon said, 'O thou auspicious one, let thy word be true, grant me a boon. I ask thee to be the leader of all my army.'
+
+"Vaisampayana continued, 'And hearing this, Salya said, 'Be it so!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +484,11 @@ _दुर्योधनने कहा—_ कल्याणस्वरू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What else is to be done?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाराज यथा वदसि पार्थिव।  
@@ -455,6 +514,11 @@ _शल्यने कहा—_ महाराज! तुम्हारा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son of Gandhari repeated again and again, 'It is done.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतमित्यब्रवीच्छल्यः किमन्यत् क्रियतामिति ।  
@@ -479,6 +543,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Salya said, 'O Duryodhana, O best of men, go to thy own city. I shall proceed to pay a visit to Yudhishthira, the subduer of foes. O king, I shall speedily come back, O ruler of men. That best of men, Pandu's son Yudhishthira, must, by all means, be visited by me.' And bearing this Duryodhana said, 'O king, O ruler of the earth, having seen the Pandava, come speedily back.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +594,11 @@ _शल्य बोले—_ नरश्रेष्ठ दुर्योध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I depend entirely upon thee, O king of kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षिप्रमागम्यतां राजन् पाण्डवं वीक्ष्य पार्थिव।  
@@ -549,6 +623,11 @@ _दुर्योधनने कहा—_ राजन्! पृथ्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Remember the boon that thou hast granted me.' And Salya answered, 'Good betide thee! I shall come speedily back. Repair to thy own city, O protector of men.' And then those two kings Salya and Duryodhana embraced each other. And having thus greeted Salya, Duryodhana came back to his own city.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -576,6 +655,11 @@ _शल्य बोले—_ नरेश्वर! तुम्हारा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Salya went to inform the sons of Kunti of that proceeding of his.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथा शल्यमामन्त्र्य पुनरायात् स्वकं पुरम्।  
@@ -595,6 +679,11 @@ _शल्य बोले—_ नरेश्वर! तुम्हारा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having reached Upaplavya, and entered the encampment, Salya saw there all the sons of Panda. And the mighty-armed Salya having met the sons of Panda, accepted as usual water for washing his feet, and the customary gifts of honour including a cow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -648,6 +737,11 @@ _शल्य बोले—_ नरेश्वर! तुम्हारा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king of the Madras, that slayer of foes, first asked them how they were, and then with great delight embraced Yudhishthira, and Bhima, and Arjuna, and the sons of his sister the two twin-brothers. And when all had sat down, Salya spoke to Yudhishthira, the son of Kunti, saying, 'O tiger among kings, O thou delighter of the race of Kuru, is it all well with thee? O best of victors, how fortunately hast thou spent the term of thy residence in the wilderness, O king, O lord of monarchs, it was an exceedingly hard task that thou hast performed by dwelling in the wilderness together with thy brothers and this noble lady here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुशलपूर्वं हि मद्रराजोऽरिसूदनः।  
@@ -675,6 +769,11 @@ _शल्य बोले—_ नरेश्वर! तुम्हारा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And awfully difficult task again was that sojourn of thine,--the period of concealment,--which task also thou hast performed, O descendant of Bharata; for one pulled down from a throne it is nothing but hardship that awaits him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +820,11 @@ _युधिष्ठिर बोले—_ राजन्! आपका स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, where is there any happiness for him!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -827,6 +931,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O afflicter of thy foes, in compensation for all this vast misery wrought by Dhritarashtra's son, thou wilt attain to proportional happiness after having killed thy foes, O great king, O lord of men, the ways of the world are known to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखस्यैतस्य महतो धार्तराष्ट्रकृतस्य वै।  
@@ -866,6 +975,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O my son, thou art never guided by avarice in any of thy dealings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -944,6 +1058,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O descendant of Bharata, do thou treat on the foot-prints of ancient saintly kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं जगदिदं तात विदितं ते परंतप।  
@@ -969,6 +1088,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My son, Yudhishthira, be steady in the path of liberality, and self-abnegation, and truth. And, O royal Yudhishthira, mercy and self control, and truth and universal sympathy, and everything wonderful in this world, are to be found in thee. Thou art mild, munificent, religious, and liberal, and thou regardest virtue as the highest good. O king, many are the rules of virtue that prevail amongst men, and all those are known to thee. O my son, O afflicter of foes, thou knowest in fact everything relating to this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या पश्यामि राजेन्द्र धर्मात्मानं सहानुगम्।  
@@ -993,6 +1117,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, O best of Bharata's race, how lucky it is that thou hast come out of this difficulty of thine. How lucky, O king, O foremost of monarchs, O lord, it is that I see thee, so virtuous a soul, a treasure-house of righteousness, freed with thy followers from this.'
+
+"Vaisampayana continued, 'Then, O descendant of Bharata, the king spoke of his meeting with Duryodhana and gave a detailed account regarding that promise of his and that boon granted by himself. And Yudhishthira said, O valiant king, it has been well-done by thee that being pleased at heart thou hast plighted thy truth to Duryodhana. But good betide thee, O ruler of the earth, I ask thee to do one thing only. O king, O best of men, thou wilt have to do it solely for my sake, though it may not be proper to be done. O valiant one, hear what I submit to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1041,6 +1172,11 @@ _युधिष्ठिर बोले—_ वीर महाराज! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O great king, thou art equal to Krishna on the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकं त्विच्छामि भद्रं ते क्रियमाणं महीपते।  
@@ -1070,6 +1206,11 @@ _युधिष्ठिर बोले—_ वीर महाराज! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When, O best of kings, the single combat between Karna and Arjuna will take place, I have no doubt thou wilt have to drive Karna's car. On that occasion, if thou art inclined to do good to me, thou must protect Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1125,6 +1266,11 @@ _युधिष्ठिर बोले—_ वीर महाराज! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, thou must likewise so act that the Suta's son Karna may be dispirited and the victory may be ours.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1186,6 +1332,11 @@ _शल्य बोले—_ पाण्डुनन्दन! तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Improper it no doubt is; but, O my uncle, for all that thou must do it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतत् करिष्यामि यथा तात त्वमात्थ माम्।  
@@ -1209,6 +1360,11 @@ _शल्य बोले—_ पाण्डुनन्दन! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Salya said, 'Good betide thee. Listen, O son of Panda. Thou tellest me to so act that the vile son of the Suta may be dispirited in fight. To be sure, I shall be his charioteer' on the field, for he always considers me equal to Krishna. O tiger like descendant of Kuru, I shall certainly speak to him, when desirous of fighting on the field of battle, words contradictory and fraught with harm to him, so that bereft of pride and valour, he may be easily slain by his antagonist. This I tell thee truly. Asked by thee to do it, this I am determined to do, O my son. Whatever else I may be able to bring about, I shall do for thy good. Whatever troubles were suffered by thee together with Draupadi on the occasion of the game at dice, the rude inhuman words uttered by the Suta's son, the misery inflicted by the Asura Jata and by Kichaka, O illustrious one, all the miseries experienced by Draupadi, like those formerly experienced by Damayanti,--will all, O hero, end in joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1239,6 +1395,11 @@ _शल्य बोले—_ पाण्डुनन्दन! तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shouldst not be aggrieved at this; for Destiny is all powerful in this world; and, O Yudhishthira, high-minded persons have to endure miseries of various kinds, nay, even the gods themselves, O king, have suffered misfortunes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखानि हि महात्मानः प्राप्नुवन्ति युधिष्ठिर।  
@@ -1258,6 +1419,11 @@ _शल्य बोले—_ पाण्डुनन्दन! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, O descendant of Bharata, it is narrated that the high-minded Indra, the chief of the celestials, had to endure together with his wife very great misery, indeed.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

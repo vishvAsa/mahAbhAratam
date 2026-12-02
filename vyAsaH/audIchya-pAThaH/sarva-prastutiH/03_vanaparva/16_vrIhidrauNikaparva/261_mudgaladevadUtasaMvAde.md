@@ -29,6 +29,11 @@ title_full = "261 देवदूतद्वारा स्वर्गलो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The messenger of the gods said, 'O great sage, thou art of simple understanding; since, having secured that celestial bliss which bringeth great honour, thou art still deliberating like an unwise person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षे आर्यबुद्धिस्त्वं यः स्वर्गसुखमुत्तमम्।  
@@ -48,6 +53,11 @@ _देवदूत बोला—_ महर्षे! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Muni, that region which is known as heaven, existeth there above us. Those regions tower high, and are furnished with excellent paths, and are, O sage, always ranged by celestial cars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +90,11 @@ _देवदूत बोला—_ महर्षे! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Atheists, and untruthful persons, those that have not practised ascetic austerities and those that have not performed great sacrifices, cannot repair thither.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातप्ततपसः पुंसो नामहायज्ञयाजिनः ।  
@@ -106,6 +121,11 @@ _देवदूत बोला—_ महर्षे! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Only men of virtuous souls, and those of subdued spirits, and those that have their faculties in subjection, and those that have controlled their senses, and those that are free from malice, and persons intent on the practice of charity; and heroes, and men bearing marks of battle, after having, with subdued senses and faculties, performed the most meritorious rites, attain those regions, O Brahmana, capable of being obtained only by virtuous acts, and inhabited by pious men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +220,13 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There, O Mudgala, are established separately myriads of beautiful, shining, and resplendent worlds bestowing every object of desire, owned by those celestial beings, the gods, the Sadhyas, and the Vaiswas, the great sages, Yamas, and the Dharmas, and the Gandharvas and the Apsaras. And there is that monarch of mountains the golden Meru extending over a space of thirty-three thousand Yojanas.
+
+And there, O Mudgala, are the sacred gardens of the celestials, with Nandana at their head, where sport the persons of meritorious acts. And neither hunger, nor thirst, nor lassitude, nor fear, nor anything that is disgusting or inauspicious is there. And all the odours of that place are delightful, and all the breezes delicious to the touch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयस्त्रिंशत्सहस्राणि योजनानि हिरण्मयः ।  
@@ -228,6 +255,11 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the sounds there are captivating, O sage, to the ear and the heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +302,11 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And neither grief, nor decrepitude, nor labour, nor repentance also is there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +352,11 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That world, O Muni, obtained as the fruit of one's own acts, is of this nature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +409,11 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Persons repair thither by virtue of their meritorious deeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तथाविधानां तु लोकानां मुनिपुङ्गव।  
@@ -413,6 +460,11 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the persons of those that dwell there look resplendent, and this, O Mudgala, solely by virtue of their own acts, and not owing to the merits of father or mothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋभवो नाम तत्रान्ये देवानामपि देवताः।  
@@ -453,6 +505,11 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there is neither sweat, nor stench, nor urine there. And, there, O Muni, dust doth not soils one's garments. And their excellent garlands, redolent of divine fragrance, never fade. And, O Brahmana, they yoke such cars as this (that I have brought). And, O mighty sage, devoid of envy and grief and fatigue and ignorance and malice, men who have attained heaven, dwell in those regions happily. And, O bull among Munis, higher and higher over such regions there are others endued with higher celestial virtues. Of these, the beautiful and resplendent regions of Brahma are the foremost.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वर्तयन्त्याहुतिभिस्ते नाप्यमृतभोजनाः ।  
@@ -472,6 +529,13 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thither, O Brahmana, repair Rishis that have been sanctified by meritorious acts.
+
+And there dwell certain beings named Ribhus. They are the gods of the gods themselves. Their regions are supremely blessed, and are adored even by the deities. These shine by their own light, and bestow every object of desire. They suffer no pangs that women might cause, do not possess worldly wealth, and are free from guile. The Ribhus do not subsist on oblations, nor yet on ambrosia. And they are endued with such celestial forms that they cannot be perceived by the senses. And these eternal gods of the celestials do not desire happiness for happiness' sake, nor do they change at the revolution of a Kalpa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +557,11 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Where, indeed, is their decrepitude or dissolution?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरा मृत्युः कुतस्तेषां हर्षः प्रीतिः सुखं न च।  
@@ -512,6 +581,11 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For them there is neither ecstasy, nor joy, nor happiness. They have neither happiness nor misery.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +626,11 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wherefore should they have anger or aversion then, O Muni?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +697,11 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Mudgala, their supreme state is coveted even by the gods. And that crowning emancipation, hard to attain, can never be acquired by people subject to desire. The number of those deities is thirty-three. To their regions repair wise men, after having observed excellent vows, or bestowed gifts according to the ordinance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽत्र दोषो मम मतस्तस्यान्ते पतनं च यत्।  
@@ -637,6 +721,13 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou also hast easily acquired that success by thy charities. Do thou, by effulgence displayed by virtue of thy ascetic austerities, enjoy that condition obtained by thy meritorious acts. Such, O Brahmana, is the bliss of heaven containing various worlds.
+
+"Thus have I described unto thee the blessing of the celestial regions. Do thou now hear from me some of the disadvantages thereof. That in the celestial regions a person, while reaping the fruit of the acts he hath already performed, cannot be engaged in any others, and that he must enjoy the consequences of the former until they are completely exhausted, and, further, that he is subject to fall after he hath entirely exhausted his merit, form, in my opinion, the disadvantages of heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +769,11 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fall of a person whose mind hath been steeped in happiness, must, O Mudgala, be pronounced as a fault. And the discontent and regret that must follow one's stay at an inferior seat after one hath enjoyed more auspicious and brighter regions, must be hard to bear. And the consciousness of those about to fall is stupefied, and also agitated by emotions. And as the garlands of those about to fall fade away, fear invadeth their hearts. These mighty drawbacks, O Mudgala, extend even to the regions of Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आब्रह्मभवनादेते दोषा मौद्‌गल्य दारुणाः।  
@@ -718,6 +814,11 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the celestial regions, the virtues of men who have performed righteous acts, are countless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापि स महाभागः सुखभागभिजायते।  
@@ -737,6 +838,11 @@ _यामा धामाश्च मौद्‌गल्य_ [*]_ गन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Muni, this is another of the attributes of the fallen that, by reason of their merits, they take birth among men. And then they attain to high fortune and happiness. If one, however, cannot acquire knowledge here, one cometh by an inferior birth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -788,6 +894,11 @@ _मुद्‌गल बोले—_ देवदूत! तुमने स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fruits of acts done in this world are reaped in the next.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मणः सदनादूर्ध्वं तद् विष्णोः परमं पदम्।  
@@ -834,6 +945,11 @@ _देवदूतने कहा—_ ब्रह्माजीके भी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This world, O Brahmana, hath been declared to be one of acts; the others, as one of fruit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्ममा निरहङ्‌कारा निर्द्वन्द्वाः संयतेन्द्रियाः।  
@@ -853,6 +969,13 @@ _देवदूतने कहा—_ ब्रह्माजीके भी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus have I, O Mudgala, asked by thee, described all unto thee. Now, O pious one, with thy favour, we shall easily set out with speed.'
+
+"Vyasa continued, 'Having heard this speech, Mudgala began to reflect in his mind. And having deliberated well, that best of Munis spake thus unto the celestial messenger, 'O messenger of the gods, I bow unto thee. Do thou, O sire, depart in peace. I have nothing to do with either happiness, or heaven having such prominent defects. Persons who enjoy heaven suffer, after all, huge misery and extreme regret in this world. Therefore, I do not desire heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -898,6 +1021,11 @@ _व्यासजी कहते हैं—_ राजन्! देवद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall seek for that unfailing region repairing whither people have not to lament, or to be pained, or agitated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -945,6 +1073,11 @@ _व्यासजी कहते हैं—_ राजन्! देवद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast described unto me these great defects belonging to the celestial regions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र गत्वा न शोचन्ति न व्यथन्ति चलन्ति वा।  
@@ -985,6 +1118,11 @@ _व्यासजी कहते हैं—_ राजन्! देवद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou now describe unto me a region free from faults.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्यनिन्दास्तुतिर्भूत्वा समलोष्टाश्मकाञ्चनः ।  
@@ -1011,6 +1149,11 @@ _व्यासजी कहते हैं—_ राजन्! देवद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon the celestial messenger said, 'Above the abode of Brahma, there is the supreme seat of Vishnu, pure, and eternal, and luminous known by the name of Para Brahma. Thither, O Brahmana, cannot repair persons who are attached to the objects of the senses: nor can those subject to arrogance, covetousness, ignorance, anger, and envy, go to that place. It is only those that are free from affection, and those free from pride, and those free from conflicting emotions, and those that have restrained their senses, and those given to contemplation and Yoga, that can repair thither.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्यानयोगाद् बलं लब्ध्वा प्राप्य बुद्धिमनुत्तमाम्।  
@@ -1035,6 +1178,11 @@ _व्यासजी कहते हैं—_ राजन्! देवद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having heard these words, the Muni bade farewell to the celestial messenger, and that virtuous one leading the Unchha mode of life, assumed perfect contentment. And then praise and dispraise became equal unto him; and a brickbat, stone, and gold assumed the same aspect in his eyes. And availing himself of the means of attaining Brahma, he became always engaged in meditation. And having obtained power by means of knowledge, and acquired excellent understanding, he attained that supreme state of emancipation which is regarded as Eternal. Therefore, thou also, O Kunti's son, ought not to grieve. Deprived thou hast truly been of a flourishing kingdom, but thou wilt regain it by thy ascetic austerities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1081,6 +1229,11 @@ _व्यासजी कहते हैं—_ राजन्! देवद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Misery after happiness, and happiness after misery, revolve by turns round a man even like the point of a wheel's circumference round the axle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृपैतामहं राज्यं प्राप्स्यस्यमितविक्रम ।  
@@ -1105,6 +1258,13 @@ _व्यासजी कहते हैं—_ राजन्! देवद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the thirteenth year hath passed away, thou wilt, O thou of immeasurable might, get back the kingdom possessed before thee by thy father and grand-father. Therefore, let the fever of thy heart depart!'"
+
+Vaisampayana continued "Having said this to Pandu's son, the worshipful Vyasa went back to his hermitage for the purpose of performing austerities."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

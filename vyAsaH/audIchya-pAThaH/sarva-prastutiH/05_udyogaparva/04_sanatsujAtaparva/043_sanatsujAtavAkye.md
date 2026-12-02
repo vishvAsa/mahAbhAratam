@@ -31,6 +31,11 @@ title_full = "043 ब्रह्मज्ञानमें उपयोगी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'What is the object of asceticism (mauna)? Of the two kinds of mauna (viz., the restraining of speech and meditation), which is approved by thee? O learned one, tell me the true aspect of mauna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यैष मौनः कतरन्नु मौनं  
@@ -65,6 +70,11 @@ _धृतराष्ट्र बोले—_ विद्वन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Can a person of learning attain to a state of quietude and emancipation (moksha) by that mauna? O Muni, how also is asceticism (mauna) to be practised here?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतो न वेदा मनसा सहैन-  
@@ -97,6 +107,15 @@ _सनत्सुजातने कहा—_ राजन्! जहाँ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanat-sujata said, 'Since the Supreme Soul cannot be penetrated by both the Vedas and the mind, it is for this that Soul itself is called mauna. That from which both the Vedic syllable Om and this one (ordinary sounds) have arisen, that One, O king, is displayed as the Word.'
+
+"Dhritarashtra said, 'Is he that knoweth both the Rig and the Yajus Vedas, is he that knoweth the Sama Veda, sullied by sins or not when he commiteth sins?'
+
+"Sanat-sujata said, 'I tell thee truly that the man that hath not restrained his senses is not rescued from his sinful acts by either the Sama or the Rig, or the Yajus Veda. The Vedas never rescue from sin the deceitful person living by deceit. On the other hand, like newfledged birds forsaking their nest, the Vedas forsake such a person at the end.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋचो यजूंषि यो वेद सामवेदं च वेद यः।  
@@ -127,6 +146,11 @@ _धृतराष्ट्र बोले—_ विद्वन्! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'O thou that hast restrained thy senses, if, indeed, the Vedas are not competent to rescue a person without the aid of virtue, whence then is this delusion of the Brahmanas that the Vedas are always destructive of sins?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैनं सामान्यृचो वापि न यजूंष्यविचक्षणम्।  
@@ -153,6 +177,11 @@ _सनत्सुजातने कहा—_ राजन्! मैं त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanat-sujata said, 'O magnanimous one, this universe hath sprung from that Supreme Soul by the union of Conditions respecting name, form, and other attributes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +215,11 @@ _सनत्सुजातने कहा—_ राजन्! मैं त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Vedas also, pointing it out duly, declare the same, and inculcate that the Supreme Soul and the universe are different and not identical. It is for attaining to that Supreme Soul that asceticism and sacrifices are ordained, and it is by these two that the man of learning earneth virtue. Destroying sin by virtue, his soul is enlightened by knowledge. The man of knowledge, by the aid of knowledge, attaineth to the Supreme Soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चेद् वेदा विना धर्मं त्रातुं शक्ता विचक्षण।  
@@ -214,6 +248,11 @@ _धृतराष्ट्र बोले—_ विद्वन्! यद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Otherwise, he that coveteth the four objects of human pursuit, taking with him all that he doth here, enjoyeth their fruits hereafter, and (as those fruits) are not everlasting cometh back to the region of action (when the enjoyment is over).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +312,11 @@ _सनत्सुजातने कहा—_ महानुभाव! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the fruits of ascetic austerities performed in this world have to be enjoyed in the other world (as regards those persons who have not obtained the mastery of their souls).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानेन चात्मानमुपैति विद्वा-  
@@ -305,6 +349,11 @@ _सनत्सुजातने कहा—_ महानुभाव! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards those Brahmanas employed in ascetic practices (who have the mastery of their souls), even these regions are capable of yielding fruits.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +390,13 @@ _सनत्सुजातने कहा—_ महानुभाव! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'O Sanat-sujata, how can ascetic austerities which are all of the same kind, be sometimes successful and sometimes unsuccessful? Tell us this in order that we may know it!'
+
+"Sanat-sujata said, 'That asceticism which is not stained by (desire and other) faults is said to be capable of procuring emancipation, and is, therefore, successful, while the asceticism that is stained by vanity and want of true devotion is regarded unsuccessful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +453,13 @@ _सनत्सुजातने कहा—_ राजन्! यह तप 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All thy enquiries, O Kshatriya, touch the very root of asceticism. It is by asceticism that they that are learned, know Brahman and win immortality!'
+
+"Dhritarashtra said, 'I have listened to what thou hast said about asceticism unstained by faults, and by which I have succeeded in knowing an eternal mystery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपोमूलमिदं सर्वं यन्मां पृच्छसि क्षत्रिय।  
@@ -426,6 +489,13 @@ _सनत्सुजातने कहा—_ राजन्! यह तप 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me now, O Sanat-sujata, about asceticism that is stained by faults!'
+
+"Sanat-sujata said, 'O king, the twelve, including anger, as also the thirteen kinds of wickedness, are the faults of asceticism that is stained.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +565,11 @@ _सनत्सुजातने कहा—_ राजन्! तपस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Anger, lust, avarice, ignorance of right and wrong, discontent, cruelty, malice, vanity, grief, love of pleasure, envy, and speaking ill of others, are generally the faults of human beings. These twelve should always be avoided by men. Any one amongst these can singly effect the destruction of men, O bull among men. Indeed, every one of these wait for opportunity in respect of men, like a hunter expectant of opportunities in respect of deer. Assertion of one's own superiority, desire of enjoying others' wives, humiliating others from excess of pride, wrathfulness, fickleness, and refusing to maintain those worthy of being maintained, these six acts of wickedness are always practised by sinful men defying all dangers here and hereafter. He that regards the gratification of lust to be one of life's aims, he that is exceedingly proud, he that grieves having given away, he that never spends money, he that persecutes his subjects by exacting hateful taxes, he that delights in the humiliation of others, and he that hates his own wives,--these seven are others that are also called wicked. Righteousness, truth (abstention from injury and truthfulness of speech), self-restraint, asceticism, delight in the happiness of others, modesty, forbearance, love of others, sacrifices, gifts, perseverance, knowledge of the scriptures,--these twelve constitute the practices of Brahmanas. He that succeeds in acquiring these twelve, becomes competent to sway the entire earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधः कामो लोभमोहौ विधित्सा  
@@ -548,6 +623,11 @@ _सनत्सुजातने कहा—_ राजन्! तपस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that is endued with three, two, or even one, of these, should be regarded of heavenly prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -613,6 +693,11 @@ _सनत्सुजातने कहा—_ राजन्! तपस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Self-restraint, renunciation, and knowledge of Self,--in these are emancipation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मश्च सत्यं च दमस्तपश्च  
@@ -647,6 +732,11 @@ _सनत्सुजातने कहा—_ राजन्! तपस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those Brahmanas that are endued with wisdom, say, that these are attributes in which truth predominates. Self-restraint is constituted by eighteen virtues. Breaches and non-observance of ordained acts and omissions, falsehood, malice, lust, wealth, love of (sensual) pleasure, anger, grief, thirst, avarice, deceit, joy in the misery of others, envy, injuring others, regret, aversion from pious acts, forgetfulness of duty, calumniating others, and vanity-he that is freed from these (eighteen) vices; is said by the righteous to be self-restrained. The eighteen faults (that have been enumerated) constitute what is called mada or pride.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -703,6 +793,11 @@ _सनत्सुजातने कहा—_ राजन्! तपस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Renunciation is of six kinds. The reverse of those six again are faults called mada. (The faults, therefore, that go by the name of mada are eighteen and six). The six kinds of renunciation are all commendable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -780,6 +875,11 @@ _सनत्सुजातने कहा—_ राजन्! तपस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The third only is difficult of practice, but by that all sorrow is overcome. Indeed, if that kind of renunciation be accomplished in practice, he that accomplishes it overcomes all the pairs of contraries in the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रेयांस्तु षड्विधस्त्यागः श्रियं प्राप्य न हृष्यति।  
@@ -834,6 +934,11 @@ _सनत्सुजातने कहा—_ राजन्! तपस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'The six kinds of renunciation are all commendable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च कर्मस्वसिद्धेषु दुःखं तेन च न ग्लपेत्।  
@@ -881,6 +986,11 @@ _सनत्सुजातने कहा—_ राजन्! तपस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are these: The first is never experiencing joy on occasions of prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्हते याचमानाय प्रदेयं तच्छुभं भवेत्।  
@@ -910,6 +1020,11 @@ _सनत्सुजातने कहा—_ राजन्! तपस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The second is the abandonment of sacrifices, prayers, and pious acts. That which is called the third, O king, is the abandonment of desire or withdrawing from the world. Indeed, it is in consequence of this third kind of renunciation of desire, which is evidenced by the abandonment of all objects of enjoyment (without enjoying them) and not their abandonment after having enjoyed them to the fill, nor by abandonment after acquisition, nor by abandonment only after one has become incompetent to enjoy from loss of appetite. The fourth kind of renunciation consists in this: One should not grieve nor suffer his self to be afflicted by grief when one's actions fail, notwithstanding one's possession of all the virtues and all kinds of wealth. Or, when anything disagreeable happens, one feeleth no pain. The fifth kind of renunciation consists in not soliciting even one's sons, wives, and others that may all be very dear. The sixth kind consists in giving away to a deserving person who solicits, which act of gifts is always productive of merit. By these again, one acquires the knowledge of Self. As regards this last attribute, it involves eight qualities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दोषा मदस्योक्तास्तान्‌ दोषान्‌ परिवर्जयेत्।  
@@ -935,6 +1050,13 @@ _सनत्सुजातने कहा—_ राजन्! तपस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These are truth, meditation, distinction of subject and object, capacity for drawing inferences, withdrawal from the world, never taking what belongeth to others, the practices of Brahmacharya vows (abstinence), and non-acceptance (of gifts).
+
+'So also the attribute of mada (the opposite of dama or self-restraint) hath faults which have all been indicated (in the scriptures). These faults should be avoided. I have spoken (to thee) of renunciation and self-knowledge. And as, self-Knowledge hath eight virtues, so the want of it hath eight faults. Those faults should be avoided. O Bharata, he that is liberated from this five senses, mind, the past and the future, becomes happy. O king, let thy soul be devoted to truth; all the worlds are established on truth; indeed, self-control, renunciation, and self-knowledge are said to have truth for their foremost attribute. Avoiding (these) faults, one should practise asceticism here. The Ordainer hath ordained that truth alone should be the vow of the righteous. Asceticism, that is dissociated from these faults and endued with these virtues, becomes the source of great prosperity, I have now briefly told these about that sin-destroying and sacred subject which thou hadst asked me and which is capable of liberating a person from birth, death, and decrepitude.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -990,6 +1112,13 @@ _सनत्सुजातने कहा—_ राजन्! तपस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'With Akhyana (Puranas) as their fifth, the Vedas declare the Supreme Soul to be this universe consisting of mobile and immobile things. Others regard four God-heads; and others three; others again regard two; and others only one; and others regard Brahman alone as the sole existent object (there being nothing else possessing a separate existence). Amongst these, which should I know to be really possessed of the knowledge of Brahman.'
+
+"Sanat-sujata, 'There is but one Brahman which is Truth's self.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1052,6 +1181,11 @@ _धृतराष्ट्रने कहा—_ मुने! इतिह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is from ignorance of that One, that god-heads have been conceived to be diverse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विवेदाश्चैकवेदाश्चाप्यनृचश्च तथा परे ।  
@@ -1109,6 +1243,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But who is there, O king, that hath attained to Truth's self or Brahman?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं वेदमविज्ञाय प्राज्ञोऽहमिति मन्यते।  
@@ -1133,6 +1272,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Man regardeth himself wise without knowing that One Object of knowledge, and from desire of happiness is engaged in study and the practices of charity and sacrifices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1159,6 +1303,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They have deviated from Truth (Brahman) and entertain purposes corresponding (with their state) and hence relying on the truth of Vedic texts thereof perform sacrifices. Some perform (or attain the object of) sacrifices by the mind (meditation), some by words (recitation of particular prayers, or Yapa); and some by acts (actual consummation of the Yatishtoma and other costly rites). The person, however, who seeketh Brahman through Truth, obtaineth his desired objects at home.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसान्यस्य भवति वाचान्यस्याथ कर्मणा।  
@@ -1183,6 +1332,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When however, one's purposes become abortive (through absence of knowledge of Self), one should adopt vows of silence and such like, called Dikshavrata. Indeed, Diksha cometh from the root Diksha, meaning the observance of vows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1209,6 +1363,13 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards those that have knowledge of Self, with them Truth is the highest object of pursuit.'
+
+'The fruits of knowledge are visible; asceticism yieldeth fruits hereafter. A Brahmana who (without knowledge and asceticism) hath only read much should only be known as a great reader.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानं वै नाम प्रत्यक्षं परोक्षं जायते तपः।  
@@ -1233,6 +1394,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Kshatriya, never think that one can be a Brahman (Brahman-knowing) by only reading the scriptures. He, on the other hand, should be known by thee to be possessed of the knowledge of the Brahman who doth not deviate from Truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1260,6 +1426,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Kshatriya, the verses that were recited by Atharvan to a conclave of great sages, in days of old, are known by the name of Chhandas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1290,6 +1461,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are not be regarded as acquainted with the Chhandas who have only read through the Vedas, without having attained to the knowledge of Him who is known through the Vedas. The Chhandas, O best of men, become the means of obtaining Brahman independently and without the necessity of anything foreign. They cannot be regarded as acquainted with the Chhandas who are acquainted only with the modes of sacrifice enjoined in the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छन्दांसि नाम द्विपदां वरिष्ठ  
@@ -1318,6 +1494,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the other hand, having waited upon those that are acquainted with the Vedas, have not the righteous attained to the Object that is knowable by the Vedas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1348,6 +1529,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is none who hath truly caught the sense of the Vedas or there may be some who have, O king, caught the sense.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वेदानां वेदिता कश्चिदस्ति  
@@ -1376,6 +1562,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that hath only read the Vedas, doth not know the Object knowable by them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1406,6 +1597,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, however, that is established in Truth, know the Object knowable by the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धामांशभागस्य तथा हि वेदा  
@@ -1433,6 +1629,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst those faculties which lead to perception of the body as the acting agent, there is none by which true knowledge may be acquired.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिजानामि ब्राह्मणं व्याख्यातारं विचक्षणम्।  
@@ -1457,6 +1658,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By the mind alone one cannot acquire the knowledge of Self and Not-Self. Indeed, he that knoweth Self also knoweth what is Not-self. He, on the other hand, that knoweth only what is Not-self, doth not know Truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1508,6 +1714,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, again, that knoweth the proofs, knoweth also that which is sought to be proved.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तूष्णीम्भूत उपासीत न चेष्टेन्मनसापि च।  
@@ -1532,6 +1743,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But what that Object in its nature is (which is sought to be proved) is not known to either the Vedas or those that are acquainted with the Vedas. For all that, however, those Brahmanas that are (truly) acquainted with the Vedas succeed in obtaining a knowledge of the Object knowable (by the Vedas) through the Vedas. As the branch of a particular tree is sometimes resorted to for pointing out the lunar digit of the first day of the lighted fortnight so the Vedas are used for indicating the highest attributes of the Supreme Soul. I know him to be a Brahmana (possessing a knowledge of Brahman) who expoundeth the doubts of others, having himself mastered all his own doubts, and who is possessed of the knowledge of Self. One cannot find what the Soul is by seeking in the East, the South, the West, the North, or in the subsidiary directions or horizontally. Very rarely can it be found in him who regardeth this body be to Self. Beyond the conception of even the Vedas, the man of Yoga-meditation only can behold the Supreme. Completely restraining all thy senses and thy mind also seek thou that Brahman which is known to reside in thy own Soul. He is not a Muni who practiseth only Yoga-meditation; nor he who liveth only in the woods (having retired from the world). He, however, is a Muni and is superior to all who knoweth his own nature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1558,6 +1774,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of one's being able to expound every object (Vyakarana), one is said to be endued with universal knowledge (Vaiyakarana); and, indeed, the science itself is called Vyakarana owing to its being able to expound every object to its very root (which is Brahman).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वार्थानां व्याकरणाद् वैयाकरण उच्यते।  
@@ -1583,6 +1804,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man who beholdeth all the regions as present before his eyes, is said to be possessed of universal knowledge. He that stayeth in Truth and knoweth Brahman is said to be a Brahmana, and a Brahmana, possesseth universal knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षदर्शी लोकानां सर्वदर्शी भवेन्नरः।  
@@ -1607,6 +1833,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A Kshatriya also, that practises such virtues, may behold Brahman. He may also attain to that high state by ascending step by step, according to what is indicated in the Vedas. Knowing it for certain, I tell thee this.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -86,6 +86,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vrihadaswa said. "Bhima's daughter, the cool-headed Damayanti, seeing the righteous king maddened and deprived of his senses at dice, was filled, O king, with alarm and grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्टा ते दमयन्त्येका सर्वमन्यज्जितं मया।  
@@ -105,6 +110,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she thought the affair to be a serious one with the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +138,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And apprehensive of the calamity that threatened Nala, yet seeking his welfare and at last understanding that her lord had lost everything, she said unto her nurse and maid-servant Vrihatsena of high fame, intent upon her good, dexterous in all duties, faithful and sweet-speeched, these words, 'O Vrihatsena, go thou and summon the councillors in the name of Nala, and tell them also what of wealth and other things hath been lost and what remaineth.' The councillors then, hearing of Nala's summons, said, 'This is fortunate for us' and approached the king. And when the subjects in a body had (thus) come a second time, the daughter of Bhima informed Nala of it. But the king regarded her not.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुष्करमालोक्य नलः परममन्युमान्।  
@@ -149,6 +164,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Finding her husband disregarding her words, Damayanti, filled with shame, returned to her apartments. And hearing that the dice were uniformly unfavourable to the virtuous Nala, and that he had lost everything, she again spake unto her nurse, saying, 'O Vrihatsena, go thou again in Nala's name to bring hither, O blessed one, the charioteer, Varshneya. The matter at hand is very serious.' And Vrihatsena, hearing those words of Damayanti caused Varshneya to be summoned by trusty servants. And the blameless daughter of Bhima, acquainted with conduct suitable to time and place, addressing soft words said according to the occasion, 'Thou knowest how the king hath always behaved towards thee. He is now in difficulty, and it behoveth thee to assist him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +195,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The more the king loseth to Pushkara, the greater becometh his ardour for the play.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्करस्तु महाराज घोषयामास वै पुरे।  
@@ -194,6 +219,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as the dice fall obedient to Pushkara, it is seen that they are adverse to Nala in the matter of the play.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +281,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And absorbed in the play, he heedeth not the words of his friends and relatives, nor even those of mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पीड्यमानः क्षुधा तत्र फलमूलानि कर्षयन्।  
@@ -291,6 +326,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not think, however, that in this the high-souled Naishadha is to blame, in as much as the king regarded not my words, being absorbed in play. O Charioteer, I seek thy protection. Do my behest. My mind misgiveth me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चिन्तयामास तदा निषधाधिपतिर्बली।  
@@ -311,6 +351,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king may come to grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तान् परिधानेन वाससा स समावृणोत्।  
@@ -330,6 +375,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yoking Nala's favourite horses endued with the fleetness of the mind, do thou take these twins (my son and daughter) on the car and hie thou to Kundina.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +407,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Leaving the children there with my kindred as also the car and the horses, either stay thou there, or go to any other place as it listeth thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयमक्षाः सुदुर्बुद्धे तव वासो जिहीर्षवः।  
@@ -380,6 +435,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Varshneya, the charioteer of Nala, then reported in detail these words of Damayanti unto the chief officers of the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +516,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having settled (the matter) in consultation with them, and obtaining their assent, O mighty monarch, the charioteer started for Vidarbha, taking the children on that car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +634,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And leaving there the boy Indrasena and the girl Indrasena, as also that best of cars and those steeds, the charioteer, with a sad heart grieving for Nala, bade farewell unto Bhima.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च भार्यासमं किंचिद् विद्यते भिषजां मतम्।  
@@ -593,6 +663,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And wandering for some time, he arrived at the city of Ayodhya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -649,6 +724,11 @@ _नलने कहा—_ सुमध्यमा दमयन्ती! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there he appeared with a sorrowful heart before king Rituparna, and entered the service of that monarch as charioteer."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

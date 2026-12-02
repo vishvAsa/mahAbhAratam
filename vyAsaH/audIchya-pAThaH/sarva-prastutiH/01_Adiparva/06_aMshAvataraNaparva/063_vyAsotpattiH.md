@@ -47,6 +47,13 @@ title_full = "063 राजा उपरिचरका चरित्र त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Adivansavatarana Parva continued)
+
+"Vaisampayana said, 'There was a king of the name of Uparichara. That monarch was devoted to virtue. He was very much addicted also to hunting.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजोपरिचरो नाम धर्मनित्यो महीपतिः।  
@@ -71,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king of the Paurava race, called also Vasu, conquered the excellent and delightful kingdom of Chedi under instructions from Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +111,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some time after, the king gave up the use of arms and, dwelling in a secluded retreat, practised the most severe austerities. The gods with Indra at their head once approached the monarch during this period, believing that he sought the headship of the gods, by those severe austerities of his. The celestials, becoming objects of his sight, by soft speeches succeeded in winning him away from his ascetic austerities.'
+
+"The gods said, 'O lord of the earth, thou shouldst take care so that virtue may not sustain a diminution on earth! Protected by thee, virtue itself will in return protect the universe.' And Indra said, 'O king, protect virtue on earth attentively and rigidly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमाश्रमे न्यस्तशस्त्रं निवसन्तं तपोनिधिम्।  
@@ -115,6 +134,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 साक्षात्प्रत्यक्षीभूय ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इन्द्रोऽहमिति धैर्येण इत्यत्र सः वसुः धैर्येण, तपसा स्वकीयोग्रतपसा इति पूर्वोक्तप्रकारेण च इन्द्रादीनामुपास्त्या च अहमेवेन्द्र इत्यमन्येतेति योजना । अन्यथा इतिशब्दद्वयस्य वैयर्थ्यं स्यात् ।  
+श्रुतिस्मृतिविदो विप्रा इत्यत्र श्रुतिस्मृतिविदः विप्रा इत्युच्यन्ते । ज्ञानात् धर्मिष्ठ इत्युच्यत इति योजना ।
 </details>
 </details>
 
@@ -146,6 +171,11 @@ _देवता बोले—_ पृथ्वीपते! तुम्ह�
 
 न सङ्कीर्येत निर्नायकत्वात् ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न सङ्कीर्येत धर्मोऽयम् इत्यत्र अयं यस्य यस्य हरिणा या या पदवी दत्ता, ब्रह्मणो ब्रह्मता इन्द्रस्येन्द्रता चक्रवर्तिनश्चक्रवर्तित्वेत्यादिरूपेण प्रतीयमानो धर्मः न सङ्कीर्येत; इन्द्रस्यैव ब्रह्मत्वं चक्रवर्तिन एवेन्द्रत्वमित्यादिरूपेण सङ्करवान् भवेदित्यर्थः । त्वं च चक्रवर्त्येव भव, मदिन्द्रत्वं त्वयि न मन्यस्वेति भावः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +190,11 @@ _देवता बोले—_ पृथ्वीपते! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Being virtuous, thou shalt, for all time, behold (in after life) many sacred regions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +216,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And though I am of Heaven, and thou art of earth, yet art thou my friend and dear to me. And, O king of men, dwell thou in that region on earth which is delightful, and aboundeth in animals, is sacred, full of wealth and corn, is well-protected like heaven, which is of agreeable climate, graced with every object of enjoyment, and blessed with fertility.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिविष्ठस्य भुविष्ठस्त्वं सखाभूतो मम प्रियः।  
@@ -196,6 +236,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 दिविष्ठस्य भुविष्ठस्त्वं सखा भूतो मम प्रियः।  
 रम्य पृथिव्यां यो देशस्तमावस नराधिप॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऊधः पृथिव्या यो देश इत्यत्र गोरूपाया उत्तराभिमु(ख्या:) - ख्यायाः परशुरामभूमेः गोकर्णाख्यप्रदेशः कर्णस्थानीयः, वसुपुराख्यनगरीं परितो विद्यमानो यो देशः स ऊधःस्थानीयः क्षीरस्थानीयैः बहुशस्यफलादिभिः परिपूर्ण इति भावः । वसुचक्रवर्तिना रक्षितत्वाद्वि बगुपुरम् । ऽबसूरूरुऽ इत्यपभ्रंशभाषा । तदेव स्पष्टयति – पशव्यश्चेत्यादिना ॥
 </details>
 </details>
 
@@ -214,6 +259,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch of Chedi, this thy dominion is full of riches, of gems and precious stones, and containeth, besides, much mineral wealth. The cities and towns of this region are all devoted to virtue; the people are honest and contented; they never lie even in jest. Sons never divide their wealth with their fathers and are ever mindful of the welfare of their parents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +292,16 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 न त इति । आत्मज्ञानात्सर्वज्ञो भविष्यसीत्यर्थः ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अत्यन्यानेप देशो हि इत्यत्र एष देशः अन्यान् देशान् अति अत्येतीत्यर्थः । वस वेदिषु चेदिष इत्यत्र वेदिषु समुद्रसह्याचलयोर्मध्ये दीर्घाकारेण तिर्यग्वर्तमानत्वात् वेदिस्थानीयेषु, बहुयज्ञवेदिभरितत्वाद्वा वेदिषु देशेषु । वेदिष्वित्युक्त्या यज्ञवेदिसम्पन्नान् ब्राह्मणान् अहिच्छत्रादानीय तत्र स्थापयेति (च) सूचयति ।
+
+विवाहश्चाष्टमोऽधम इत्युक्त्या सप्तमो राक्षस इत्यूह्यम् ।
+
+युञ्जन्ति धुरि नागाश्च इत्यत्र नागाः सर्पाः कृशान् दरिद्रान् धुरि ऐश्वर्ये युञ्जन्ति, अनिष्टं कु(ष्ठा) ष्ठादिकं सन्धुक्षयन्ति नाशयन्तीत्यर्थः । ऽयुञ्जन्ति धुरि नो गाश्चऽ इति पाठे गाः वृषभान् धुरि भारोद्वहने न युञ्जन्ति । घट्टोपरिस्था एव गोषु भारोद्वहनं कुर्वन्ति । तौलवदेशस्थास्तु कर्षणमात्रे युञ्जन्ति, न तु भारोद्वहने । कृशान् व्याधिग्रस्तान् सन्धुक्षयन्ति ऽधिक्षु पोषणंऽ इति धातोः पोषयन्ति । उकारस्ताच्छील्यार्थकः । ऽसम्पुष्णयन्तिऽ इति पाठे सम्यक् पुष्टान् कुर्वन्ति । यद्वा कृशान् दरिद्रान् धुरि बलान्नो युञ्जन्ति; वेतनदानेन सन्धुक्षयन्ति तद्दारिद्यं नाशयन्ति च । ऽधूञ् कम्पनेऽ इति धातुः । अतोऽसौ देशो धर्मिष्ठ इति भावः ।  
+वृद्धां पतिव्रतां वन्ध्याम् इत्यत्र वृद्धां स्वस्माद्वयोवृद्धां, पतिव्रतां त्या पतित्वयोग्येन सह वाङ्निश्चयरूपव्रतवती, वन्ध्यां सामुद्रिकोक्तध्यालक्षणेन वन्ध्याम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -251,6 +311,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Lean cattle are never yoked to the plough or the cart or engaged in carrying merchandise; on the other hand, they are well-fed and fattened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +337,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 उपपत्स्यते उपस्थास्यते ॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आकाशं स्फाटिकं महत् इत्यत्र आ समन्तात्काशत इति आकाशं विमानम् । ऽका शृ दीप्तौऽ इति धातुः ।
 </details>
 </details>
 
@@ -303,6 +373,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In Chedi the four orders are always engaged in their respective vocations. Let nothing be unknown to thee that happens in the three worlds. I shall give thee a crystal car such as the celestials alone are capable of carrying the car through mid air. Thou alone, of all mortals on earth, riding on that best of cars, shall course through mid-air like a celestial endued with a physical frame. I shall also give thee a triumphal garland of unfading lotuses, with which on, in battle, thou shall not be wounded by weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददामि ते वैजयन्तीं मालामम्लानपंकजाम्।  
@@ -327,6 +402,13 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, this blessed and incomparable garland, widely known on earth as Indra's garland, shall be thy distinctive badge.
+
+"The slayer of Vritra (Indra) also gave the king, for his gratification, a bamboo pole for protecting the honest and the peaceful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +450,12 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 इष्टप्रधानं प्रीतिदानमुद्दिश्य यष्टिं ददौ ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वैणवीं यष्टिम् इत्यत्र यष्टिं इन्द्रध्वजरूपाम् ।  
+इष्टप्रदानमुद्दिश्य इत्यत्र इष्टप्रदानाख्यं फलमुद्दिश्य इयं यष्टिः तवेष्टप्रदानं करिष्यतीत्युक्त्वा इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -377,6 +465,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the expiry of a year, the king planted it in the ground for the purpose of worshipping the giver thereof, viz., Sakra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +512,14 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 राजन्! तबसे लेकर आजतक श्रेष्ठ राजाओंद्वारा छड़ी धरतीमें गाड़ी जाती है। वसुने जो प्रथा चला दी, वह अबतक चली आती है॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अस्मच्छासनवाससीम् इत्यत्र अस्मच्छासनमेव वासः वस्त्रस्थानीयं यस्याः सा तथोक्ता । वस्त्रं यथा न मुञ्चति तथाऽस्मदाज्ञामपि नोल्लङ्घयतीति भावः ।  
+यदीच्छेच्छसि२ इत्यत्र वरो न्यसिष्णुश्चेत् पित्रादीनामिच्छा व्यर्था । अतः इच्छा वरस्येच्छा यदीत्युक्तम् । अकुलीना रूपवती वरस्येच्छामात्रेण न स्यात् । अतस्त्वं चेच्छसीत्युक्तम् ।
+
+प्रवेशं कारयामास इत्यत्र विशन्त्यत्र नाना(जा)जनपदा इति प्रवेश उत्सवः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -458,6 +559,14 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 हंसरूपेण युक्तो हंसरूपी । तस्यैव बुद्धिस्थस्य रूपस्य विशेषणं स्वयमेव गृहीतेनेति हंसरूपेण वासव इति पाठे स्पष्टोऽर्थः ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपरेद्युस्ततस्तस्या इत्यत्र अपरेद्युः तस्माद्दिनादपरदिन इत्यर्थः । योग्यताया पूर्वदिनं लभ्यते ।
+
+अलङ्कृतायाः पुलकैः इत्यत्र पुलकैः वनमार्जारवीर्यरूपपरिमलद्रव्यैः ।  
+अदृश्यन्त्या सहैव सा इत्यत्र अदृश्यन्त्या अदृश्यन्तीनाम्न्या पराशरमात्रा स्वस्नुषया ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -471,6 +580,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From that time forth, O monarch, all kings, following Vasu's example, began to plant a pole for the celebration of Indra's worship. After erecting the pole they decked it with golden cloth and scents and garlands and various ornaments. And the god Vasava is worshipped in due form with such garlands and ornaments. And the god, for the gratification of the illustrious Vasu, assuming the form of a swan, came himself to accept the worship thus offered. And the god, beholding the auspicious worship thus made by Vasu, that first of monarchs, was delighted, and said unto him, 'Those men, and kings also, who will worship me and joyously observe this festival of mine like the king of Chedi, shall have glory and victory for their countries and kingdom. Their cities also shall expand and be ever in joy.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -503,6 +617,13 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 महम् उत्सवम् । मह उद्धव उत्सव इत्यमरः ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महारजनवासांसि इत्यत्र महारजनवासांसि रक्तकौसुम्भरसरञ्जितवासांसीत्यर्थः ।
+
+इन्द्राणीं समकारयत् इत्यत्र इन्द्राणीं शचीसन्निधानवतीम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -516,6 +637,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"King Vasu was thus blessed by the gratified Maghavat, the high-souled chief of the gods. Indeed, those men who cause this festivity of Sakra to be observed with gifts of land, of gems and precious stones, become the respected of the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +661,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 वरदानं च महायज्ञाश्च तैः ॥२७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्रस्यां मुनिवरम् इत्यत्र ब्रस्यां ऋषीणामासने १ऽव्रति नामासनं ब्रसीऽ इत्यमरः ।
 </details>
 </details>
 
@@ -566,6 +697,13 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And king Vasu, the lord of Chedis bestowing boons and performing great sacrifices and observing the festivity of Sakra, was much respected by Indra. And from Chedi he ruled the whole world virtuously. And for the gratification of Indra, Vasu, the lord of the Chedis, observed the festivity of Indra.
+
+"And Vasu had five sons of great energy and immeasurable prowess. And the emperor installed his sons as governors of various provinces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रप्रीत्या चेदिपतिश्चकारेन्द्रमहं वसुः ।  
@@ -582,6 +720,12 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 इन्द्रपीत्या चेदिपतिश्चकारेन्द्रमहं वसुः।  
 पुत्राश्चास्य महावीर्याः पञ्चासन्नमितौजसः॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इषुहस्तां समीक्ष्य च इत्यत्र क्षत्रियस्य वसोः पुत्रीत्वात् इषुहस्तां शरहस्तामित्युक्तम् ।  
+स्वर्दास्यमानसुकृतकरणदुष्कृताकरणरूपदक्षिणायाः स्वर्ग एव फलमिति वक्तुमारभन्ते- कर्मभूमिर्हि मानुष्यमिति ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -591,6 +735,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And his son Vrihadratha was installed in Magadha and was known by the name of Maharatha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +751,12 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 सम्राट् वसुने विभिन्न राज्योंपर अपने पुत्रोंको अभिषिक्त कर दिया। उनमें महारथी बृहद्रथ मगध देशका विख्यात राजा हुआ॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महारथो मगधराट् इत्यत्र महारथः महान् रथो यस्य सः । मगधराट् मगधविषयाधिपतिः बृहद्रथ इति विश्रुतो यः जरासन्धपिता स एकः, अपराजितः राजा यदुश्च यदु नामक एकः पुत्रः ।  
+प्रतीच्छयैनाम् इत्यत्र एनां कन्यां पाणिना पाणिं ऽकामेन त्वा प्रतिगृह्णामिऽ इति वचनात् इच्छया कामेन प्रतिगृह्णीष्वेति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -611,6 +766,13 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Another son of his was Pratyagraha; and another, Kusamva, who was also called Manivahana. And the two others were Mavella, and Yadu of great prowess and invincible in battle.
+
+"These, O monarch, were the sons of that royal sage of mighty energy. And the five sons of Vasu planted kingdoms and towns after their own names and founded separate dynasties that lasted for long ages.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +822,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And when king Vasu took his seat in that crystal car, with the gift of Indra, and coursed through the sky, he was approached by Gandharvas and Apsaras (the celestial singers and dancers). And as he coursed through the upper regions, he was called Uparichara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासवाः पञ्च राजानः पृथग्वंशाश्च शाश्वताः।  
@@ -677,6 +844,13 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 वासवाः वसुपुत्राः । इन्द्रप्रासादे इन्द्रदत्ते विमाने ॥३३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इन्द्रप्रासादात् इत्यत्र प्रसाद एव प्रासादः । यद्वा इन्द्रदत्तस्वस्वप्रासादात्, ल्यब्लोपनिमित्ता पञ्चमी, प्रासादमारुह्येत्यर्थः । आकाशस्फुटिके आकाशस्थस्फटिकमयविमाने ।
+
+राजोपरिचर इत्यत्र राज्ञामुपरि चरतीति राजोपरिचर ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -686,6 +860,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And by his capital flowed a river called Suktimati. And that river was once attacked by a life-endued mountain called Kolahala maddened by lust.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -708,6 +887,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 पुरोपवाहिनीं पुरसमीपे वहन्तीम् अरौत्सीत् आत्मन्येवावरुरोध ॥३५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुरोपवाहिनीं तस्य इत्यत्र तस्य वसोः पुरं वसुपुरं, तत्समीपवाहिनीं नदीं चेतनायुक्तः चेतनायोग्यदेहयुक्तः, कामात् मय्येवेयं नदी स्थातव्येति कामात्, कोलाहलः कोलाहलनामको गिरिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -717,6 +901,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vasu, beholding the foul attempt, struck the mountain with his foot. And by the indentation caused by Vasu's stamp, the river came out (of the embraces of Kolahala). But the mountain begat on the river two children that were twins. And the river, grateful to Vasu for his having set her free from Kolahala's embraces, gave them both to Vasu. And the son was made the generalissimo to his forces by Vasu, that best of royal sages and giver of wealth and punisher of enemies. And the daughter called Girika, was wedded by Vasu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -769,6 +958,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'And Girika, the wife of Vasu, after her menstrual course, purifying herself by a bath, represented her state unto her lord. But that very day the Pitris of Vasu came unto that best of monarchs and foremost of wise men, and asked him to slay deer (for their Sraddha).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः पुमानभवत् तत्र तं स राजर्षिसत्तमः।  
@@ -794,6 +988,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king, thinking that the command of the Pitris should not be disobeyed, went a-hunting thinking of Girika alone who was gifted with great beauty and like unto another Sri herself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -842,6 +1041,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the season being the spring, the woods within which the king was roaming, had become delightful like unto the gardens of the king of the Gandharvas himself. There were Asokas and Champakas and Chutas and Atimuktas in abundance: and there were Punnagas and Karnikaras and Vakulas and Divya Patalas and Patalas and Narikelas and Chandanas and Arjunas and similar other beautiful and sacred trees resplendent with fragrant flowers and sweet fruits. And the whole forest was maddened by the sweet notes of the kokila and echoed with the hum of maddened bees.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोकैश्चम्पकैश्चूतैरनेकैरतिमुक्तकैः ।  
@@ -876,6 +1080,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king became possessed with desire, and he saw not his wife before him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्मथाभिपरीतात्मा नापश्यद् गिरिकां तदा।  
@@ -901,6 +1110,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Maddened by desire he was roaming hither and thither, when he saw a beautiful Asoka decked with dense foliage, its branches covered with flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -953,6 +1167,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king sat at his ease in the shade of that tree.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायुना प्रेर्यमाणस्तु धूम्राय मुदमन्वगात्।  
@@ -993,6 +1212,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 मिथ्याप्रसवशून्यत्वेनालीकप्रायम् ॥५०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सप्तवर्षोऽभवत्तदा इत्यत्र सप्तवर्षः सप्तवर्षबालोपमः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1031,6 +1255,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And excited by the fragrance of the season and the charming odours of the flowers around, and excited also by the delicious breeze, the king could not keep his mind away from the thought of the beautiful Girika. And beholding that a swift hawk was resting very near to him, the king, acquainted with the subtle truths of Dharma and Artha, went unto him and said, 'Amiable one, carry thou this seed (semen) for my wife Girika and give it unto her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्रप्रस्थापने कालं महिष्याः प्रसमीक्ष्य वै।  
@@ -1061,6 +1290,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 अभिमन्त्र्य पुत्रोत्पत्तिलिङ्गैर्मन्त्रैः स्पृष्ट्वा आरात् विमानैकदेशसमीपे ॥५३॥
 
 आर्तवम् ऋतुकालीनं स्नानम् ॥५५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्या ह्यार्तवमद्य वै इत्यत्र आर्तवं ऋतुकालसम्बन्धि दिनम् ।
 </details>
 </details>
 
@@ -1118,6 +1352,13 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Her season hath arrived.'
+
+"The hawk, swift of speed, took it from the king and rapidly coursed through the air. While thus passing, the hawk was seen by another of his species. Thinking that the first one was carrying meat, the second one flew at him. The two fought with each other in the sky with their beaks. While they were fighting, the seed fell into the waters of the Yamuna. And in those waters dwelt an Apsara of the higher rank, known by the name of Adrika, transformed by a Brahmana's curse into a fish. As soon as Vasu's seed fell into the water from the claws of the hawk, Adrika rapidly approached and swallowed it at once. That fish was, some time after, caught by the fishermen. And it was the tenth month of the fish's having swallowed the seed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युध्यतोरपतद् रेतस्तच्चापि यमुनाम्भसि ।  
@@ -1153,6 +1394,18 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 मासे दशमे प्राप्ते बबन्धुरिति सम्बन्धः ॥ उज्जहुः उद्धृतवन्तः ॥६१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एतावन्मात्रया इत्यत्र एतावन्मात्रया उपचारक्रिययेति योग्यपदाध्याहारः ।
+
+दृश्यन्त्याश्च पराशर इत्यत्र सत्यवत्याः दृश्यन्त्याः पश्यन्त्याः सत्या इत्यर्थः ।
+
+काये मत्स्या इत्यत्र मत्स्यस्य स्त्री मत्सी तस्याः काय इत्यर्थः ।
+
+पादापसारिणं धर्मम् इत्यत्र धर्मं मर्त्यानामायुः शक्तिं युगाद्युगं च पादापसारिणं एकैकपादस्यापसारः अपसरणं गमनं न्यूनता यस्य तम् । लिङ्गानुसारेण सम्बन्धो द्रष्टव्यः ।  
+अधुना सत्यवतीकथाशेषं वक्तुमारभते- ततः सत्यवतीति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1162,6 +1415,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From the stomach of that fish came out a male and a female child of human form.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1188,6 +1446,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fishermen wondered much, and wending unto king Uparichara (for they were his subjects) told him all. They said, 'O king, these two beings of human shape have been found in the body of a fish!' The male child amongst the two was taken by Uparichara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः पुमांसं जग्राह राजोपरिचरस्तदा।  
@@ -1211,6 +1474,15 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That child afterwards became the virtuous and truthful monarch Matsya.
+
+"After the birth of the twins, the Apsara herself became freed from her curse. For she had been told before by the illustrious one (who had cursed her) that she would, while living in her piscatorial form, give birth to two children of human shape and then would be freed from the curse. Then, according to these words, having given birth to the two children, and been killed by the fishermen, she left her fish-form and assumed her own celestial shape. The Apsara then rose up on the path trodden by the Siddhas, the Rishis and the Charanas.
+
+"The fish-smelling daughter of the Apsara in her piscatorial form was then given by the king unto the fishermen, saying, 'Let this one be thy daughter.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1261,6 +1533,11 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 
 मत्स्यसगन्धिनी मत्स्यसमानगन्धा । दाशाय कैवर्ताय ॥६७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सा कन्या दुहिता मत्स्या इत्यत्र यस्मात्कारणात्सा कन्या मत्स्या मत्स्यस्त्रियाः दुहिता तस्मात्सा च मत्स्यगन्धिनीति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1274,6 +1551,13 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That girl was known by the name of Satyavati. And gifted with great beauty and possessed of every virtue, she of agreeable smiles, owing to contact with fishermen, was for some time of the fishy smell. Wishing to serve her (foster) father she plied a boat on the waters of the Yamuna.
+
+"While engaged in this vocation, Satyavati was seen one day by the great Rishi Parasara, in course of his wanderings. As she was gifted with great beauty, an object of desire even with an anchorite, and of graceful smiles, the wise sage, as soon as he beheld her, desired to have her. And that bull amongst Munis addressed the daughter of Vasu of celestial beauty and tapering thighs, saying, 'Accept my embraces, O blessed one!' Satyavati replied, 'O holy one, behold the Rishis standing on either bank of the river.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1550,6 +1834,15 @@ _सत्यवतीने कहा—_ भगवन्! आपको मा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seen by them, how can I grant thy wish?'
+
+"Thus addressed by her, the ascetic thereupon created a fog (which existed not before and) which enveloped the whole region in darkness. And the maiden, beholding the fog that was created by the great Rishi wondered much. And the helpless one became suffused with the blushes of bashfulness. And she said, 'O holy one, note that I am a maiden under the control of my father. O sinless one, by accepting your embraces my virginity will be sullied. O best of Brahmanas, my virginity being sullied, how shall I, O Rishi, be able to return home? Indeed, I shall not then be able to bear life. Reflecting upon all this, O illustrious one, do that which should be done.' That best of Rishis, gratified with all she said, replied, "Thou shall remain a virgin even if thou grantest my wish. And, O timid one, O beauteous lady, solicit the boon that thou desirest. O thou of fair smiles, my grace hath never before proved fruitless.' Thus addressed, the maiden asked for the boon that her body might emit a sweet scent (instead of the fish-odour that it had). And the illustrious Rishi thereupon granted that wish of her heart.
+
+"Having obtained her boon, she became highly pleased, and her season immediately came. And she accepted the embraces of that Rishi of wonderful deeds. And she thenceforth became known among men by the name of Gandhavati (the sweet-scented one). And men could perceive her scent from the distance of a yojana. And for this she was known by another name which was Yojanagandha (one who scatters her scent for a yojana all around).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो लब्धवरा प्रीता स्त्रीभावगुणभूषिता।  
@@ -1574,6 +1867,11 @@ _सत्यवतीने कहा—_ भगवन्! आपको मा�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 स्त्रीभावे यो गुणः पुष्पवत्ता तेन भूषिता सद्यः पुष्पवत्यभूदित्यर्थः ॥८१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततः व्यासेन सह पराशरस्य स्वाश्रमगमन(स्य)दर्शनानन्तरम् ।
 </details>
 </details>
 
@@ -1639,6 +1937,15 @@ _सत्यवतीने कहा—_ भगवन्! आपको मा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the illustrious Parasara, after this, went to his own asylum.
+
+"And Satyavati gratified with having obtained the excellent boon in consequence of which she became sweet-scented and her virginity remained unsullied conceived through Parasara's embraces. And she brought forth the very day, on an island in the Yamuna, the child begot upon her by Parasara and gifted with great energy. And the child, with the permission of his mother, set his mind on asceticism. And he went away saying, 'As soon as thou rememberest me when occasion comes, I shall appear unto thee.'
+
+"And it was thus that Vyasa was born of Satyavati through Parasara. And because he was born in an island, he was called Dwaipayana (Dwaipa or islandborn).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1737,6 +2044,11 @@ _दाशराजने पूछा—_ बेटी! तेरे शरी�
 
 _सत्यवती बोली—_ पिताजी! महर्षि शक्तिके पुत्र महाज्ञानी पराशर हैं, (वे यमुनाजीके तटपर आये थे; उस समय) मैं नाव खे रही थी। उन्होंने मेरी दुर्गन्धताकी ओर लक्ष्य करके मुझपर कृपा की और मेरे शरीरसे मछलीकी गन्ध दूर करके ऐसी सुगन्ध दे दी, जो एक योजन दूरतक अपना प्रभाव रखती है। महर्षिका यह कृपाप्रसाद देखकर सब लोग बड़े प्रसन्न हुए।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मम दृष्ट्वा सुशिक्षितम् इत्यत्र सुशिक्षितं नौकाप्रापणकौशलम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1748,6 +2060,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the learned Dwaipayana, beholding that virtue is destined to become lame by one leg each yuga (she having four legs in all) and that the period of life and the strength of men followed the yugas, and moved by the desire of obtaining the favour of Brahman and the Brahmanas, arranged the Vedas. And for this he came to be called Vyasa (the arranger or compiler).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1776,6 +2093,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 ब्रह्मणो वेदस्य । अनुग्रहो रक्षणम् । विव्यास शाखाभेदेन विस्तारितवान् । अतो व्यास इत्यपि तस्य नामेत्यर्थः ॥८८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सम्भवं चिन्तयित्वा ताम् इत्यत्र सम्भवं श्येनकराज्जले पतितवसुरे तसः सकाशादुत्पत्तिं चिन्तयित्वा ज्ञात्वा च तां वासवीं कन्यां विद्वान् कार्यवान् व्यासावताराख्यकार्यवान् शक्तिजः मुनिपुङ्गवः तां (प्रो)प्रत्युवाचेति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1787,6 +2109,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The boon-giving great one then taught Sumanta, Jaimini, Paila, his son Suka, and Vaisampayana, the Vedas having the Mahabharata for their fifth. And the compilation of the Bharata was published by him through them separately.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1817,6 +2144,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then Bhishma, of great energy and fame and of immeasurable splendour, and sprung from the component parts of the Vasus, was born in the womb of Ganga through king Santanu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा भीष्मः शान्तनवो गङ्गायाममितद्युतिः।  
@@ -1843,6 +2175,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there was a Rishi of the name of Animandavya of great fame. And he was conversant with the interpretations of the Vedas, was illustrious, gifted with great energy, and of great reputation. And, accused of theft, though innocent, the old Rishi was impaled. He thereupon summoned Dharma and told him these words, 'In my childhood I had pierced a little fly on a blade of grass, O Dharma!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1899,6 +2236,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I recollect that one sin: but I cannot call to mind any other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्मे सहस्रममितं कस्मान्नेहाजयत् तपः।  
@@ -1914,6 +2256,12 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 वधः पीडाऽपमानो वा ॥९५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कलशं भविता भद्रे सहस्रार्धेन सम्मितम् इत्यत्र कलशं मम कमण्डलुः सहस्रार्धेन पञ्चशतजनेन, तावद्भारेणेति यावत् । सम्मितं भविता । शेषः उर्वरितः सहस्रार्धेन सम्मितः अहं भविष्यामि । एवं सहस्रजनभारो भविष्यतीति सहस्रजनसम्पन्ना नौर्मया वाह्यत इति  
+तत्कौशलोक्तेः प्रत्युक्तिरियम् । वस्तुगत्या सहस्रजनेषु मिलितेष्वेव तारयामीत्यस्यासम्भावितत्वाद्विनोद एवायम् । यद्वा सहस्रार्द्धेन सहस्रसङ्ख्या आ समन्तात् ऋद्धेन मुनिजनेन । सम्यक् मितं दृष्टं, सूत्रबन्धादिना निर्मितं वा । कलशं कस्मिंश्चिन्मङ्गलकार्ये पूज्यमानं कलशं भविता अपरपारे भविता । अहं तत्रावश्यापेक्षितः शिष्यत इति शेषः अवशिष्टः भविष्यामि । यद्वा सहस्रार्द्धेन सहस्रेण शीर्षपादादिना सहस्रमहिमभिः सहस्रमूर्तिभिर्वा आ समन्तात् ऋद्धेन नारायणेन संमितं सदृशं कलशं ऽकल ज्ञानेऽ इति धातोः ज्ञानसुखात्मकमपत्यं हे भद्र भविता त्वयि भविष्यति । अहं शेषः, मातापित्रोर्मध्ये त्वयि मातरि जातायां शेषः उर्वरितः पिता अहं भविष्यामि । अतस्तव च मम च हिताय अचिरेण नौर्नीयतामिति गूढाभिसन्धेरुत्तरमिदम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1923,6 +2271,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have, however, since practised penances a thousandfold. Hath not that one sin been conquered by this my asceticism? And because the killing of a Brahmana is more heinous than that of any other living thing, therefore, hast thou, O Dharma, been sinful. Thou shalt, therefore, be born on earth in the Sudra order.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1950,6 +2303,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And for that curse Dharma was born a Sudra in the form of the learned Vidura of pure body who was perfectly sinless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्वान् विदुररूपेण धार्मी तनुरकिल्बिषी।  
@@ -1969,6 +2327,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Suta was born of Kunti in her maidenhood through Surya. And he came out of his mother's womb with a natural coat of mail and face brightened by ear-rings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1995,6 +2358,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vishnu himself, of world-wide fame, and worshipped of all the worlds, was born of Devaki through Vasudeva, for the benefit of the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुग्रहार्थं लोकानां विष्णुर्लोकनमस्कृतः ।  
@@ -2015,6 +2383,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is without birth and death, of radiant splendour, the Creator of the universe and the Lord of all!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादिनिधनो देवः स कर्ता जगतः प्रभुः।  
@@ -2030,6 +2403,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 अनादिनिधन इति स्थूल देहधर्मयोर्जन्ममरणयोर्व्यावृत्तिः । देवो दीन्यमानो जगत्कर्ता । किं तैजसो न प्रभुः जीवस्य स्वप्नेऽपि जगत्कर्तृत्वाभावात् । अन्यथा स्वप्ने प्रतिकूलसृष्ट्यनुपपत्तिः । एतेन कर्मद्वाराऽपि जगत्कर्तृत्वं जीवस्य लाङ्गलं गवादीनुद्वहतीतिवन्निमित्तत्वमात्रेण नत्वीश्वरत्वेनेति दर्शितम् । अव्यक्तम् अव्याकृतम् । किं सौषुप्तं कारणम् । यथोक्तं 'सुषुप्ताख्यं तमोऽज्ञानं यद्बीजं स्वप्नबोधयोः’‘ इति । तद्व्यावर्तयति । अक्षरमिति । न क्षरत्यपरिणामित्वात् । तत्तु क्षयोद्भवयुक्तम् । एतेन व्यष्टिस्थूलसूक्ष्मकारणं देहव्यावर्तनेन त्वं पदार्थशोध उक्तः । अन्यथा भगवति जन्माद्यप्रसक्तेस्तद्वारकमनादिनिधन इति विशेषणमनुपपन्नम् । तत्पदार्थमाह । ब्रह्म बृहत् प्रधानं प्रधीयतेऽस्मिन्सर्वमिति लयस्थानम् । त्रिगुणात्मकं सत्वरजस्तमो मयम् ॥१००॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दृष्टमात्रेण ते वपुः इत्यत्र दृष्टाः मात्राः रूपरसादितन्मात्रात्मकसकलपदार्था येन तदृष्टमात्रं तेन दिव्यज्ञानेन दृष्टं ते वपुः प्रणयग्रहणार्थाय त्वयि स्नेहग्रहणार्थं वक्ष्ये इति सम्बन्धः । हररूपेण इत्यत्र स्वयमेव गृहीतेन भूमेः स्वयमेवोद्भूतेन हररूपेण था (दृआ) हरलिङ्गरूपेणेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2043,6 +2421,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, he who is the invisible cause of all, who knoweth no deterioration, who is the all-pervading soul, the centre round which everything moveth, the substance in which the three attributes of Sattwa, Rajas and Tamas co-inhere, the universal soul, the immutable, the material out of which hath been created this universe, the Creator himself, the controlling lord, the invisible dweller in every object, progenitor of this universe of five elements, who is united with the six high attributes, is the Pranava or Om of the Vedas, is infinite, incapable of being moved by any force save his own will, illustrious, the embodiment of the mode of life called Sannyasa, who floated on the waters before the creation, who is the source whence hath sprung this mighty frame, who is the great combiner, the uncreate, the invisible essence of all, the great immutable, bereft of those attributes that are knowable by the senses, who is the universe itself, without beginning, birth, and decay,--is possessed of infinite wealth, that Grandsire of all creatures, became incarnate in the race of the Andhaka-Vrishnis for the increase of virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2077,6 +2460,17 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 कैवल्यं केवलमेव कैवल्यम् असङ्गम्। निर्गुणं रूपादिभिश्चक्षुरादिभिश्च हीनम् । अत्र विग्रहवत्त्वात्प्रसक्तं परिच्छिन्नत्वं कारणवत्त्वं जन्ममरणं चेति । तच्चतुष्कं क्रमेण व्यावर्तयति । विश्वमनादिमजमव्ययमिति । मायिकत्वाद्विग्रहस्य न तत्कृतपरिच्छेदादयोऽस्मिन्सम्भवन्तीत्यर्थः । य एवंरूपो नारायणः स एव देवकीसूनुरित्याह । पुरुष इत्यादि सार्धेन । स एवं भूतोऽस्त्रज्ञौ रामाकृष्णौ जज्ञे । तदुभयरूपेण जात इत्यर्थः ॥१०३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अङ्गैरङ्गेष्विवाहितान् इत्यत्र अङ्गेषु भुजाद्यङ्गेषु अङ्गैः प्रकोष्ठाद्यङ्गेः आहितान् प्रविष्टानिव स्थितान् । अतिसूक्ष्मत्वादेकाङ्गे अपराङ्गं प्रविष्टमिव तिष्ठतीति भावः ।
+
+यैरारभन्ते कर्माणि इत्यत्र देवानां कल्पान्तजीवित्वेन देहान्तरासम्भवात् तेनैव देहेन पापफलभोगः । यथा रुद्रस्य कपालधारिता, इन्द्रस्य सहस्राक्षता । शापात् क्वचिद्देहान्तरसद्भावोऽस्ति, न केवलं पापादिति भावः । मनुष्याणां क्वचिदत्युत्कटपापफलस्य तेनैव देहेनानुभवेऽपि प्रायः पापानुभवो नरके जन्मान्तरे वेति भावः ।
+
+पितृहीना तु कन्यात्वम् इत्यत्र त्वं पितृहीना पितृविवेकहीना । अभ्याहितादिवत् अस्मत्तोऽपि हीनपितृअङ्गीकारवती वा । वक्तॄणां स्वेषामेव पितृत्वेन साक्षात्पितृहीनत्वस्यायोगादेवं योजना । कन्यात्वं कन्याभावं वसोः कन्यात्वं यतः समुपागता अतो राज्ञः सुता मत्स्ययोनौ भविष्यसि । तत्रापि १ स्वपितृमातृविवेकशून्या हीनस्य दाशस्य कन्येत्येव मतिं करिष्यसीति भावः ।
+
+शङ्करं सुतम् इत्यत्र शङ्करं सुखकरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2106,6 +2500,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And Satyaki and Kritavarma, conversant with (the use of) weapons possessed of mighty energy, well-versed in all branches of knowledge, and obedient to Narayana in everything and competent in the use of weapons, had their births from Satyaka and Hridika.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2138,6 +2537,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the seed of the great Rishi Bharadwaja of severe penances, kept in a pot, began to develop. And from that seed came Drona (the pot-born).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरद्वाजस्य च स्कन्नं द्रोण्यां शुक्रमवर्धत।  
@@ -2162,6 +2566,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And from the seed of Gautama, fallen upon a clump of reeds, were born two that were twins, the mother of Aswatthaman (called Kripi), and Kripa of great strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2189,6 +2598,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then was born Dhrishtadyumna, of the splendour of Agni himself, from the sacrificial fire. And the mighty hero was born with bow in hand for the destruction of Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2225,6 +2639,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from the sacrificial altar was born Krishna (Draupadi) resplendent and handsome, of bright features and excellent beauty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैव वेद्यां कृष्णापि जज्ञे तेजस्विनी शुभा।  
@@ -2252,6 +2671,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then was born the disciple of Prahlada, viz., Nagnajit, and also Suvala. And from Suvala was born a son, Sakuni, who from the curse of the gods became the slayer of creatures and the foe of virtue. And unto him was also born a daughter (Gandhari), the mother of Duryodhana. And both were well-versed in the arts of acquiring worldly profits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2284,6 +2708,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from Krishna was born, in the soil of Vichitravirya, Dhritarashtra, the lord of men, and Pandu of great strength. And from Dwaipayana also born, in the Sudra caste, the wise and intelligent Vidura, conversant with both religion and profit, and free from all sins. And unto Pandu by his two wives were born five sons like the celestials. The eldest of them was Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णद्वैपायनाज्जज्ञे धृतराष्ट्रो जनेश्वरः ।  
@@ -2315,6 +2744,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Yudhishthira was born (of the seed) of Dharma (Yama, the god of justice); and Bhima of the wolf's stomach was born of Marut (the god of wind), and Dhananjaya, blessed with good fortune and the first of all wielders of weapons, was born of Indra; and Nakula and Sahadeva, of handsome features and ever engaged in the service of their superiors, were born of the twin Aswins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्माद् युधिष्ठिरो जज्ञे मारुताच्च वृकोदरः।  
@@ -2336,6 +2770,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And unto the wise Dhritarashtra were born a hundred sons, viz., Duryodhana and others, and another, named Yuyutsu, who was born of a vaisya woman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2366,6 +2805,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And amongst those hundred and one, eleven, viz., Duhsasana, Duhsaha, Durmarshana, Vikarna, Chitrasena, Vivinsati, Jaya, Satyavrata, Purumitra, and Yuyutsu by a Vaisya wife, were all Maharathas (great car-warriors).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुःशासनश्चैव दुःसहश्चापि भारत।  
@@ -2387,6 +2831,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Abhimanyu was born of Subhadra, the sister of Vasudeva through Arjuna, and was, therefore, the grandson of the illustrious Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2430,6 +2879,11 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And unto the five Pandavas were born five sons by (their common wife) Panchali. And these princes were all very handsome and conversant with all branches of knowledge. From Yudhishthira was born Pritivindhya; from Vrikodara, Sutasoma; from Arjuna, Srutakirti; from Nakula, Satanika; and from Sahadeva, Srutasena of great prowess; and Bhima, in the forest begot on Hidimva a son named Ghatotkacha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिविन्ध्यो युधिष्ठिरात्‌ सुतसोमो वृकोदरात्।  
@@ -2451,6 +2905,13 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And from Drupada was born a daughter Sikhandin who was afterwards transformed into a male child. Sikhandini was so transformed into a male by Yaksha named Sthuna from the desire of doing her good.
+
+"In that great battle of the Kurus came hundreds of thousands of monarchs for fighting against one another. The names of the innumerable host I am unable to recount even in ten thousand years. I have named, however, the principal ones who have been mentioned in this history.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

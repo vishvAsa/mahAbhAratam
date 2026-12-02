@@ -44,6 +44,11 @@ title = "17 सहस्रयुगपर्यन्तमहर्यद्�
 
 8.17 These men who know the order of the day and night as established by My will in regard to all beings, beginning with man and ending with Brahma - they understand that what forms Brahma's day is a unit comprising in it a thousand periods of four Yugas (Catur-yugas) and anight is a unit of eal duration.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Those men know what the Day and the Night of Brahmā is, who know that the Day spans one thousand Yugas, and the Night, one thousand Yugas.'¹
+</details>
 </details>
 
 </div>
@@ -131,6 +136,7 @@ during the day and the night of Prajapati is being stated:
 चन्द्रार्कगत्यैव विदुस्ते नाहोरात्रविदः स्वल्पदर्शित्वादित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - १७</summary>
 
 सहस्रेति। कस्माल्लोकाः पुनरावर्तिन इति प्रश्नः। कालपरिच्छिन्नत्वादित्युत्तरम्। कथं कालपरिच्छिन्ना इति पुनः प्रश्नः। सहस्रयुगेत्यादिकमुत्तरमिति विवेकः। 
@@ -146,6 +152,23 @@ during the day and the night of Prajapati is being stated:
 तस्माद् ब्रह्म सत्यं जगन्मिथ्येति स्थितम्। ब्रह्मभिन्नानां सर्वेषां लोकानां लोकस्थानां लोकपालानां च कालावच्छिन्नत्वेन नश्वरत्वाद् ब्रह्मण एकस्यैवाकालावच्छिन्नत्वेन नित्यत्वान्नश्वरत्वस्यैव त्रिकालबाध्यत्वरूपस्य मिथ्यात्वलक्षणत्वात् , त्रिकालाबाध्यत्व- रूपनित्यत्वस्यैव सत्यत्वलक्षणत्वाच्च। 
 
 अत एव ये नित्यमात्मानं प्रपद्यन्ते ते न पुनर्जन्म प्रतिपद्यन्ते; ये त्वनित्यान् ब्रह्मलोकादीन् प्राप्नुवन्ति, ते पुनर्जन्म प्रतिपद्यन्त इति सिद्धम्॥१७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+They—those people who know day and night—know that the day of Brahmâ is a thousand yugas long and the night is a thousand yugas long.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सहस्रेति त्रिभिः । अहोरात्रविदः ‘दैविकानां युगानां च सहस्रपरिसंख्यया । ब्राह्ममेकमहर्ज्ञेयं तावती रात्रिरेव च ॥ ’ इत्युक्तरीत्या ब्रह्मणः प्रजापतेरहोरात्रयोः कालपरिमाणमियदिति विदन्ति जानन्तीत्यहोरात्रविदो मन्वादयो ये महान्तः ब्रह्मणोऽहर्दिनं सहस्रयुगपर्यन्तं सहस्रसंख्याकैर्युगैर्दिव्यैः पर्यन्तं पर्यवसानं यस्य तत्सहस्रयुगपर्यन्तमुक्तयुगसहस्रपरिमाणकमेव यत् यथा विदुर्जानन्ति वदन्ति तथैव ते मन्वादयो रात्रिमपि युगसहस्रान्तां युगसहस्रपरिमाणवतीमेव विदुर्बदन्ति च । ततो भ्रान्तेर्नित्यत्वेनाङ्गीकृतस्य सत्यलोकस्य प्रतीतिः सहस्रयुगपर्यन्तमेव, ततः सत्यलोकस्यैवमनित्यत्वे सति ततोऽपराणां महरादीनां भूरादीनां चानित्यत्वे चाल्पसुखत्वे च का वार्तेति भावः ।  
+एवं सत्यादिलोकानामप्यनित्यत्वं प्रतिपाद्याधुना तल्लोकगतानां प्राणिनामतिदुःखमेवेत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सहस्रेति । ऽसहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो विदुःऽ इति वचनतः सहस्रं चतुर्युगाणि पर्यन्तमवसानं यस्याह्नः तत्सहस्रयुगपर्यन्तं यद् ब्रह्मणो विराजः चतुराननस्याहरहःपरिमाणं विदुः, यथा ऽहस्तथा रात्रिं चतुर्युगसहस्रान्तां विदुः । के विदुरिति तत्राह- त इति । एवं ब्रह्मणः अहोरात्रविभागं शास्त्रदृष्ट्या विदन्ति इत्यहोरात्रविदः । येषां सर्वलोकानामाद्यन्तवत्त्वेन ते लोका जन्मनाशवन्त इति ज्ञानं ते जना उच्यन्ते । त एव ब्रह्मणो ऽहोरात्रविभागं विदुरित्यर्थः । न चन्द्रार्कगत्या कालप्रमाणज्ञाः । शास्त्रदृष्ट्या कालगणनाप्रकार उच्यते-- मनुष्याणां यद्वर्षं तद्देवानामहोरात्रम् । एवं दिनपक्षमासर्तुयनसंवत्सरभेदेन द्वादशवर्षसहस्रैश्चतुर्युगं भवति । चतुर्युगसहस्राणि ब्रह्मणो दिनं भवति । तावता कालेन पुनस्तस्य रात्रिर्भवति । द्वे अहोरात्रे एकं दिनं भवति । तस्मिन्नेकस्मिन्दिने सप्तानामपि लोकानामुदयस्थितिलया जायन्ते । पञ्चदश दिनानि पक्षो भवति । पक्षद्वयं मासो भवति । मासद्वयमृतुर्भवति । ऋतुत्रयमयनं भवति । अयनद्वयं वत्सरो भवति । वत्सरशतं ब्रह्ममानेन ब्रह्मणः परमायुःप्रमाणम् । ‘तावत्कालस्तस्य स्थितिरुच्यते’ इत्यादिश्रुतेः । एवं ब्रह्मलोकादीनां कालपरिच्छिन्नत्वात् पुनरावर्तित्वं सिद्धमित्यर्थः ।  
+ब्रह्मणश्चतुराननस्याहनि रात्रौ च यदाविर्भावतिरोभावपद्मेति तदुच्यते--
 </details>
 </details>
 
@@ -185,6 +208,11 @@ during the day and the night of Prajapati is being stated:
 इति। न ह्यवान्तरप्रलये सर्वेषामाकाशादीनां भूतानां नाशः नापि विरिञ्चस्य
 पञ्चभूतनाशेऽपि अविनाशित्वमिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The people who know the day of Brahman to be a thousand ages in extent and the night (also) a thousand ages in extent—they are the knowers of day and night.
+</details>
 </details>
 
 </div>
@@ -194,12 +222,37 @@ during the day and the night of Prajapati is being stated:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥8.17 -- 8.19॥ ननु क एवं जानाति यत् सर्वभुवनेभ्यः पुनरावृत्तिः। ब्रह्मादय एव ही तावत् चिरतरस्थायिनः श्रूयन्ते। ते एव +++(SN अत एव तावत्)+++ कथं पुनरावर्त्तिनः पुनरावर्त्तित्वे हि तेऽपि स्युः प्रभवाप्ययधर्माणाः इत्या\[शङ्कया \] ह -- सहस्रेत्यादि आगम इत्यन्तम्। ये खलु दीर्घदृश्वानः +++(N अदीर्घ -- )+++ ते ब्रह्मणोऽपि रात्रिं दिवं \[ च \] पश्यन्ति प्रलयोदयतया। तथा च अहरहस्त एव विबुध्य निजां निजामेव चेष्टामनुरुध्यन्ते ( -- मवरुध्यन्ते) प्रतिरात्रि च तेषामेव निवृत्तपरिस्पन्दानां +++(S -- परिस्पन्दिनाम्)+++ शक्तिमात्रत्वेनावस्थानम् +++(N -- त्वेनोपस्थानम्)+++। एवं सृष्टौ प्रलये च पुनः पुनर्भावः +++(K [n] -- र्भवः)+++। नान्येऽन्ये उपसृज्यन्ते अपि तु त एव जीवाः। कालकृतस्तु चिरक्षिप्रप्रत्ययात्मा विशेषः। एष च परिच्छेदः प्रजापतीनामप्यस्ति। ततश्च तेऽपि प्रभवाप्ययधर्माण एवेति,स्थितम्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 8.17 See Comment under 8.19
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सहस्रयुगपर्यन्तमहर्ये ब्रह्मणो विदुः ।  
+रात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः ॥ १७ ॥
+
+प्. १८६) ये  
+जागरस्वप्नाद्यवस्थाहेतुभूतसूर्योदयास्तमयोपलक्षितमेव  
+कालविशेषमहोरात्रतया मन्यन्ते, न ते तत्त्वतोऽहोरात्रस्वरूपज्ञाः  
+ये तु ब्रह्मणः प्रजापतेर्दिव्यया संख्यया चतुर्युगानां सहस्रं  
+पर्यन्तोऽवधिर्यस्य, तावत्प्रमाणमहर्वासरं विदुः जानते,  
+तावत्परिमाणामेव च रात्रिं ते तत्त्वज्ञाः अहोरात्रविदः उच्यन्ते ।  
+किमनेन उक्तं भवति । यथा मर्त्यानां नालिकाषष्ट्यवच्छिन्नः  
+कालोऽहोरात्रः, तथा ब्रह्मलोकनिवासिनां  
+चतुर्युगसहस्रद्वयावच्छिन्नः कालोऽहोरात्रः । ततश्च यथा मर्त्याः  
+स्वाहोरात्रपरिसंख्यया परिकलितं वर्षशतं पुरुषायुषमतिवाह्य  
+पुनर्देहान्तरं भजन्ते इति इह व्यवस्था, तथा ब्रह्मलोकनिवासिनोऽपि  
+यथोक्तपरिमाणावच्छिन्नाहोरात्रकल्पनया वर्षशतं  
+पुरुषायुषमतिवाह्य पुनर्देहान्तरं भजन्ति, इति कर्मभूमिभाजां  
+मर्त्यानां ब्रह्मलोकनिवासिनां च पुण्यकर्मणामहोरात्रादेः  
+पुरुषायुषपर्यन्तस्य कालस्य ह्रासदैर्घ्यकृतो विशेष्ऽह्, नतु  
+संसारित्वे तेषां कश्चित् विशेषः । ततो यथा मर्त्याः पुनरावर्तन्ते,  
+तथा ब्रह्मलोकान्तरनिवासिनोऽपि स्वकालपरिमाणेन  
+पुरुषायुषमतिवाह्य पुनरावर्तन्ते इति
 </details>
 </details>
 
@@ -321,6 +374,16 @@ year of Brahma consisting of 3;110;400;000;000100 such years constitute
 His lifetime of 311;040;000;000;000The world is absorbed in the Avyakta or the Unmanifested or Mulaprakriti during the cosmic Pralaya
 (involution of the world). Just as the tree remains in a latent state in the seed; so also this whole universe remains in a latent state in a seedform in the Mulaprakriti during Pralaya. This is the night of Brahma. This is the cosmic night. Again the world is projected at the beginning of the Mahakalpa (evolution). There comes the cosmic dawn or cosmic day. This eternal rhythm of cosmic day and night (evolution and involution) is kept up in the macrocosm.Nothing that comes under this everrevolving wheel of cosmic day and night lasts for ever. That is the reason why the seers of the Upanishads; the sages of yore; lived in the transcendental Supreme being; the imperishable Self; the indestructible Purusha; the supreme goal of life; the highest end of man; which is beyond the cosmic day and night. Just as the seeds that are fried can hardly germinate; so also those who have attained to the imperishable Brahman; the Absolute; the Eternal; cannot return to this world of sorrow; pain and misery. They know neither day nor night. They are one with Existence Absolute.The manifested and the unmanifested dwell in Brahman. Brahman is beyond the manifested and the unmanifested. When the world and the body are destroyed Brahman is not destroyed. The waves come out and subside; but the ocean remains unaffected. So also the worlds come and subside; but Brahman the source of everything; the source of Mulaprakriti; ever remains unaffected. Just as ornaments come out of gold and then go back to gold when they are melted; so also all the worlds come out of Brahman and go back to Brahman. Gold is in no way affected by the various forms such as earning; bracelets; anklets; etc.;
 that have been made of it. Even so Brahman is not in the least affected by the projection and destruction (dissolution) of the worlds and the bodies of beings. It remains always as It is.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those who know Brahmā's day that lasts for a thousand Yugas and his night that lasts for a thousand Yugas, are knowers of day and night.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who know a day of Brahman to end after one thousand ages, and the night to terminate after one thousand ages, are the persons who know day and night.
 </details>
 </details>
 

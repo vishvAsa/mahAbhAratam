@@ -40,6 +40,11 @@ title = "40 कुलक्षये प्रणश्यन्ति"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+When race declines, its eternal canons of righteousness (dharma) also do decline;—when righteousness declines, irreligion (or wickedness=adharma) rampant, doth prevail.
+</details>
 </details>
 
 </div>
@@ -94,11 +99,28 @@ starts from 2.10.
 दुष्टत्वम्आशुद्धेः संप्रतीक्ष्यो हि महापातकदूषितः इत्यादिस्मृतेः।
 </details>
 
+
 <details><summary>रामरायः - ४०</summary>
 
 कुलक्षय इति। कुलक्षये सति सनातनाः कुलधर्माः प्रणश्यन्ति। धर्मे नष्टे सति कृत्स्नं कुलम् अधर्मोऽभिभवत्युत तिरस्करोत्येव ॥४०॥
 
 [[२५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+On the extinction of a family, the immemorial dharmas of that family disappear. When the dharmas disappear, impiety (adharma) overtakes the whole family. footnote{Of the destroyed (according to some); of the destroyer (according to some others).}
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कुलक्षय इत्यादि पञ्चभिः । अत्र कुलपदेन कुलसंबन्धिनः पुरुषा लक्ष्यन्ते । कुलक्षये कुलधर्मप्रवर्तकपुरुषक्षये सति सनातना वंशपारम्पर्येणागताः कुलधर्माः कुलानुरूपेण जात्यनुरूपेण च कर्तव्या आचारविशेषाः प्रणश्यन्ति प्रवर्तकाभावात्प्रकर्षेण नश्यन्ति । धर्मे कुलाचारे जात्याचारे च नष्टे स्वरूपेणादर्शनं गते सति कृत्स्नं कुलमधर्मस्त्वनाचारोऽप्यभिभवति । शिक्षकाभावादभितः कुले त्वनाचार एवाभिवर्धते ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कुलक्षय इति । पारंपर्यक्रमेणागतत्वात्सनातना अग्निहोत्रादयः कुलधर्माः कुलक्षये सति प्रणश्यन्ति । धर्मे नष्टे सति कृत्स्नं कुलमपि अधर्मो ऽभिभवति उत, व्याप्नोति खल्वित्यर्थः ।  
+कुलस्याधर्मभूयिष्ठत्वे को दोष इति तत्राह—
 </details>
 </details>
 
@@ -118,6 +140,11 @@ starts from 2.11.
 ॥1.40॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In the destruction of the race, the virtues of the race handed down from time immemorial perish altogether. When virtue is lost, vice invades the race. / Being overpowered with vice the women of the race become corrupt; women corrupted, O Varshneya, the confusion of the Varnas (castes) arises; / (such) confusion of castes leads to hell the race as well as those who prove its ruin; for their ancestors fall deprived of rice-balls and libations of water. / By these misdeeds of the slayers of family leading to the confusion of castes, the eternal caste virtues of the race are destroyed, O Janardana, and men who have lost the virtues the family, we are told; surely live for ever in hell.
+</details>
 </details>
 
 </div>
@@ -127,12 +154,18 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.35 1.44॥ निहत्येत्यादि। आततायिनां हनने पापमेव कर्तृ। अतोऽयमर्थः पापेन तावदेतेऽस्मच्छत्रवो हताः परतन्त्रीकृताः। तांश्च निहत्यास्मानपि पापमाश्रयेत् +++(S omits पापम्)+++। पापमत्र लोभादिवशात् +++(S लोभवशात्)+++ कुलक्षयादिदोषादर्शनम् +++(S दोषदर्शनम्)+++। अत एव कुलादिधर्माणामुपक्षेपं +++(K कुलक्षयादि N क्षेपकम्)+++ करोति स्वजनं हि कथमित्यादिना।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 1.35 1.44 Nihatya etc. upto anususruma. Sin alone is the agent in the act of slaying these desperadoes. Therefore here the idea is this : These ememies of ours have been slain, i.e., have been take possession of, by sin. Sin would come to us also after slaying them. Sin in this context is the disregard, on account of greed etc., to the injurious conseences like the ruination of the family and the like. That is why Arjuna makes a specific mention of the \[ruin of the\] family etc., and of its duties in the passage 'How by slaying my own kinsmen etc'. The act of slaying, undertaken with an individualizing idea about its result, and with a particularizing idea about the person to be slain, is a great sin. To say this very thing precisely and to indicate the intensity of his own agony, Arjuna says only to himself \[see next sloka\]:
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+धर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत ।  
+अधर्माभिभवात् कृष्ण प्रदुष्यन्ति कुलस्त्रियः ॥ ४१ ॥
 </details>
 </details>
 
@@ -204,6 +237,16 @@ spirituality; नष्टे being destroyed; कुलम् कृत्स�
 अधर्मः impiety; अभिभवति overcomes; उत indeed.  
   
 Commentary Dharma -- the duties and ceremonies practised by the family in accordance with the injunctions of the scriptures.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+With the destruction of the family the time-honoured family traditions are lost; and when the traditions are lost, unrighteousness overtakes the whole family.
+</details>
+
+<details><summary>Telang</summary>
+
+On the extinction of a family, the eternal rites of families are destroyed. Those rites being destroyed, impiety predominates over the whole family.
 </details>
 </details>
 

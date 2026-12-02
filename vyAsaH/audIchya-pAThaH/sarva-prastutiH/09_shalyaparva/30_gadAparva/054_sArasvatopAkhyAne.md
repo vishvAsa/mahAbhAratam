@@ -29,6 +29,11 @@ title_full = "054 प्लक्षप्रस्रवण आदि तीर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Having visited Kurukshetra and given away wealth there, he of the Satwata race then proceeded, O Janamejaya, to a large and exceedingly beautiful hermitage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरुक्षेत्रं ततो दृष्ट्वा दत्त्वा दायांश्च सात्वतः।  
@@ -55,6 +60,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That hermitage was overgrown with Madhuka and mango trees, and abounded with Plakshas and Nyagrodhas. And it contained many Vilwas and many excellent jack and Arjuna trees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that goodly asylum with many marks of sacredness, Baladeva asked the Rishis as to whose it was. Those high-souled ones, O king, said unto Baladeva, 'Listen in detail, O Rama, as to whose asylum this was in days of yore! Here the god Vishnu in days of yore performed austere penances. Here he performed duly all the eternal sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र विष्णुः पुरा देवस्तप्तवांस्तप उत्तमम्।  
@@ -123,6 +138,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here a Brahmani maiden, leading from youth the vow of Brahmacharya, became crowned with ascetic success. Ultimately, in the possession of Yoga powers, that lady of ascetic penances proceeded to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +164,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The high-souled Sandilya, O king, got a beautiful daughter who was chaste, wedded to severe vows, self-restrained, and observant of Brahmacharya. Having performed the severest of penances such as are incapable of being performed by women, the blessed lady at last went to heaven, worshipped by the gods and Brahmanas!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभूव श्रीमती राजन् शाण्डिल्यस्य महात्मनः।  
@@ -163,6 +188,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having heard these words of the Rishis, Baladeva entered that asylum. Bidding farewell to the Rishis, Baladeva of unfading glory went through the performance of all the rites and ceremonies of the evening twilight on the side of Himavat and then began his ascent of the mountain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +249,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty Balarama having the device of the palmyra on his banner had not proceeded far in his ascent when he beheld a sacred and goodly tirtha and wondered at the sight. Beholding the glory of the Sarasvati, as also the tirtha called Plakshaprasravana, Vala next reached another excellent and foremost of tirthas called Karavapana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातिदूरं ततो गत्वा नगं तालध्वजो बली ॥ १० ॥  
@@ -252,6 +287,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The hero of the plough, of great strength, having made many presents there, bathed in the cool, clear, sacred, and sin-cleansing water (of that tirtha). Passing one night there with the ascetics and the Brahmanas, Rama then proceeded to the sacred asylum of the Mitra-Varunas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्राप्तः कारपवनं प्रवरं तीर्थमुत्तमम्।  
@@ -278,6 +318,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From Karavapana he proceeded to that spot on the Yamuna where in days of yore Indra and Agni and Aryaman had obtained great happiness. Bathing there, that bull of Yadu's race, of righteous soul, obtained great happiness. The hero then sat himself down with the Rishis and the Siddhas there for listening to their excellent talk.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +354,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There where Rama sat in the midst of that conclave, the adorable Rishi Narada came (in course of his wandering).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +416,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Covered with matted locks and attired in golden rays, he bore in his hands, O king, a staff made of gold and a waterpot made of the same precious metal. Accomplished in song and dance and adored by gods and Brahmanas, he had with him a beautiful Vina of melodious notes, made of the tortoise-shell. A provoker of quarrels and ever fond of quarrels, the celestial Rishi came to that spot where the handsome Rama was resting.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृत्ये गीते च कुशलो देवब्राह्मणपूजितः।  
@@ -386,6 +441,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Standing up and sufficiently honouring the celestial Rishi of regulated vows, Rama asked him about all that had happened to the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +474,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Conversant with every duty and usage, Narada then, O king, told him everything, as it had happened, about the awful extermination of the Kurus. The son of Rohini then, in sorrowful words, enquired of the Rishi, saying, 'What is the state of the field? How are those kings now that had assembled there? I have heard everything before, O thou that art possessed of the wealth of penances, but my curiosity is great for hearing it in detail!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्याकथयद् राजन् नारदः सर्वधर्मवित् ॥ २२ ॥  
@@ -441,6 +506,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Already Bhishma and Drona and the lord of the Sindhus have fallen!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +547,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vikartana's son Karna also hath fallen, with his sons, those great car-warriors! Bhurishrava too, O son of Rohini, and the valiant chief of the Madras have fallen!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +612,11 @@ _नारदजीने कहा—_ रोहिणीनन्दन! भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those and many other mighty heroes that had assembled there, ready to lay down their lives for the victory of Duryodhana, those kings and princes unreturning from battle, have all fallen! Listen now to me, O Madhava, about those that are yet alive! In the army of Dhritarashtra's son, only three grinders of hosts are yet alive! They are Kripa and Kritavarma and the valiant son of Drona!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहतांस्तु महाबाहो शृणु मे तत्र माधव ॥ २८ ॥  
@@ -566,6 +646,11 @@ _नारदजीने कहा—_ रोहिणीनन्दन! भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These also, O Rama, have from fear fled away to the ten points of the compass! After Shalya's fall and the flight of Kripa and the others, Duryodhana, in great grief, had entered the depths of the Dvaipayana lake. While lying stretched for rest at the bottom of the lake after stupefying its waters, Duryodhana was approached by the Pandavas with Krishna and pierced by them with their cruel words. Pierced with wordy darts, O Rama, from every side, the mighty and heroic Duryodhana hath risen from the lake armed with his heavy mace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +705,11 @@ _नारदजीने कहा—_ रोहिणीनन्दन! भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He hath come forward for fighting Bhima for the present. Their terrible encounter, O Rama, will take place today!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तुद्यमानो बलवान् वाग्भी राम समन्ततः ॥ ३२ ॥  
@@ -647,6 +737,11 @@ _नारदजीने कहा—_ रोहिणीनन्दन! भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou feelest any curiosity, then hasten, O Madhava, without tarrying here! Go, if thou wishest, and witness that terrible battle between thy two disciples!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -685,6 +780,11 @@ _नारदजीने कहा—_ रोहिणीनन्दन! भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana continued, "Hearing these words of Narada, Rama bade a respectful farewell to those foremost of Brahmanas and dismissed all those that had accompanied him (in his pilgrimage). Indeed, he ordered his attendants, saying, 'Return ye to Dwaraka!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदस्य वचः श्रुत्वा तानभ्यर्च्य द्विजर्षभान्।  
@@ -713,6 +813,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then descended from that prince of mountains and that fair hermitage called Plakshaprasravana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -745,6 +850,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having listened to the discourse of the sages about the great merits of tirthas, Rama of unfading glory sang this verse in the midst of the Brahmanas, 'Where else is such happiness as that in a residence by the Sarasvati? Where also such merits as those in a residence by the Sarasvati?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्वतीवाससमा कुतो रतिः  
@@ -769,6 +879,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men have departed for heaven, having approached the Sarasvati! All should ever remember the Sarasvati! Sarasvati is the most sacred of rivers! Sarasvati always bestows the greatest happiness on men!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्वती सर्वनदीषु पुण्या  
@@ -791,6 +906,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men, after approaching the Sarasvati, will not have to grieve for their sins either here or hereafter!' Repeatedly casting his eyes with joy on the Sarasvati, that scorcher of foes then ascended an excellent car unto which were yoked goodly steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुहुर्मुहुः प्रीत्या प्रेक्षमाणः सरस्वतीम्।  
@@ -810,6 +930,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Journeying then on that car of great fleetness, Baladeva, that bull of Yadu's race, desirous of beholding the approaching encounter of his two disciples arrived on the field."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

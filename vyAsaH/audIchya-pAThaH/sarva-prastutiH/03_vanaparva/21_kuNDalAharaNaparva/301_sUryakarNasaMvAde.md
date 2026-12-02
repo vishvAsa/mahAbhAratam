@@ -29,6 +29,11 @@ title_full = "301 सूर्यका कर्णको समझाते �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Surya said, 'Never do, O Karna, anything that is harmful to thy self and thy friends; thy sons, thy wives, thy father, and thy mother; O thou best of those that bear life, people desire renown (in this world) and lasting fame in heaven, without wishing to sacrifice their bodies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माहितं कर्ण कार्षीस्त्वमात्मनः सुहृदां तथा।  
@@ -70,6 +75,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 शरीरस्थाविरोधेन प्राणिनां प्राणभृद्वर।  
 इष्यते यशसः प्राप्तिः कीर्तिश्च त्रिदिवे स्थिरा॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्राणिनां प्राणभृत्परम् इत्यत्र यः प्राणभृत् तेन इष्यन्त इति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -79,6 +89,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But as thou desirest undying fame at the expense of thy life, she will, without doubt, snatch away thy life! O bull among men, in this world, the father, the mother, the son, and other relatives are of use only to him that is alive.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +105,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 
 यदि तुम प्राणोंका विरोध (नाश) करके सनातन कीर्ति प्राप्त करना चाहते हो तो इसमें संदेह नहीं कि वह (कीर्ति) तुम्हारे प्राणोंको लेकर ही जायगी॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गमिष्यति शमक्षयम् इत्यत्र सा कीर्तिः ते प्राणान् अक्षयं शं च आदाय गमिष्यति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -99,6 +119,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O tiger among men, as regard kings, it is only when they are alive that prowess can be of any use to them. Do thou understand this? O thou of exceeding splendour, fame is for the good of these only that are alive!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +160,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 
 महातेजस्वी नरश्रेष्ठ! राजालोग भी जीवित रहनेपर ही पुरुषार्थसे कीर्तिलाभ करते हैं। इस बातको समझो; जीवित पुरुषके लिये ही कीर्ति अच्छी मानी गयी है॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुरुषेण निबोध तत् इत्यत्र पुरुषेणेत्यस्य जीवतेति पूर्वपदेन सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -144,6 +174,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of what use is fame to the dead whose bodies have been reduced to ashes? One that is dead cannot enjoy renown. It is only when one is alive that one can enjoy it. The fame of one that is dead is like a garland of flowers around the neck of a corpse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +199,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As thou reverest me, I tell thee this for thy benefit, because thou art a worshipper of mine! They that worship me are always protected by me. That also is another reason for my addressing thee thus!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +243,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 भक्तिमन्तो हि मे रक्ष्या इत्येतेनापि हेतुना।  
 भक्तोऽयं परया भक्त्या मामित्येव महाभुज॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मामित्येव महाभुज इत्यत्र मामुद्दिश्येति योग्यपदाध्याहारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -212,6 +257,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thinking again, O mighty-armed one, that this one revereth me with great reverence, I have been inspired with love for thee! Do thou, therefore, act according to my words! There is, besides some profound mystery in all this, ordained by fate. It is for this, that I tell thee so. Do thou act without mistrust of any kind!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +310,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull among men, it is not fit for thee to know this which is a secret to the very gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरुक्तं च वक्ष्यामि त्वं राधेय निबोध तत्।  
@@ -301,6 +356,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 
 विशाखयोः विशाखानक्षत्रस्य द्वे भास्वरे तारे तयोर्मध्ये गतः पूर्णचन्द्रः ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विशाखयोर्मध्यगत इत्यत्र विशाखयोः विशाखानक्षत्रस्य द्वयोस्तारयोः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -310,6 +370,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, I do not reveal that secret unto thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +396,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wilt, however, understand it in time. I repeat what I have already said. Do thou, O Radha's son, lay my words to heart! When the wielder of the thunder-bolt asketh thee for them, do thou never give him thy ear-rings! O thou of exceeding splendour, with thy handsome ear-rings, thou lookest beautiful, even like the Moon himself in the clear firmament, between the Visakha constellation! Dost thou know that fame availeth only the person that is living. Therefore, when the lord of the celestials will ask the ear-rings, thou shouldst, O son, refuse him! Repeating again and again answers fraught with various reasons, thou wilt, O sinless one, be able to remove the eagerness of the lord of the celestial for the possession of the ear-rings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्या बहुविधैर्वाक्यैः कुण्डलेप्सा त्वयानघ।  
@@ -350,6 +420,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, O Karna, after Purandara's purpose by urging answers fraught with reason and grave import and adorned with sweetness and suavity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +471,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou dost always, O tiger among men, challenge him that can draw the bow with his left hand, and heroic Arjuna also will surely encounter thee in fight. But when furnished with thy ear-rings, Arjuna will never be able to vanquish thee in fight even if Indra himself comes to his assistance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु त्वामर्जुनः शक्तः कुण्डलाभ्यां समन्वितम्।  
@@ -421,6 +501,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Karna, if thou wishest to vanquish Arjuna in battle, these handsome ear-rings of thine should never be parted with to Sakra.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

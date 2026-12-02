@@ -44,6 +44,11 @@ title = "28 वेदेषु यज्ञेषु"
 
 8.28 Whatever fruit is said to accrue for meritorious actions in the form of the regular study of the Vedas Rg, Yajus, Saman and Atharvan as also for the performance of sacrifices, austerities, gifts - all these does not transcend on knowing this, namely the greatness of the Lord as taught in the two chapters (7 and 8). By immense joy arising from the knowledge of this, he regards all these results as negligible as straw. Be being a Yogin, viz., a Jnanin, he reaches the supreme, primal abode which is without beginning and is attainable by such a Jnanin.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whatever fruit is declared for Vedas, Sacrifices, Austerities and Gifts, the yogī transcends all by knowing this; and reaches the state, supreme and primal.'
+</details>
 </details>
 
 </div>
@@ -154,6 +159,7 @@ beginning, i.e. Brahman.
 ध्येयत्वेन तत्पदार्थो व्याख्यातः।
 </details>
 
+
 <details><summary>रामरायः - २८</summary>
 
 वेदेष्विति। साक्षाद् वेदादिषु पुण्याभावादाह— सम्यगन्तेष्वित्यादीनि विशेषणानि। सम्यगन्ताः सम्यक्परिसमाप्ताः, तेषु। दानेष्विति। दानानि सुवर्णादीनि तेषु, सर्ववेदपारायणात् साद्गुण्येन यज्ञानुष्ठानात् तपःकरणात् पुण्यक्षेत्रेषु द्रव्यविनियोगाच्च यत्फलं भवति पुंसामिति शास्त्रेणोच्यत इत्यर्थः। योगी इदं विदित्वा तत्सर्वं फलजातमत्येति, ततोऽधिकं लभत इत्यर्थः। न केवलं वेदनमात्रात् किं तर्हि एतदनुष्ठानादेवेत्याह— उक्तमर्थमिति। सप्त प्रश्नाः—किं ब्रह्म? किमध्यात्मम्? किं कर्म? किमधिदैवम्? किमधिभूतम्? कोऽधियज्ञः? प्रयाणकाले कथं ज्ञेय ईश्वरः? इति। ऐश्वरम् ईश्वरस्येदं वैष्णवमित्यर्थः। स्थानं स्वरूपमित्यर्थः। आदौ सर्वस्य जगत आदौ भवति अस्ति प्रकाशत इति वा भवं, ‘सदेव सोम्येदमग्र आसी’दिति श्रुतेरिति भावः। कार्यस्य पश्चाद्भवत्वादाह— ब्रह्मेति। ईश्वरस्वरूपभूतं सच्चिदानन्दं ब्रह्म प्राप्नोतीत्यर्थः; मुक्तो भवतीति यावत् , सति सम्यग्दर्शने। साक्षात् तदभावे ब्रह्मलोकप्राप्तिद्वारेण वा सायुज्यं लभत इति भावः। 
@@ -178,6 +184,22 @@ beginning, i.e. Brahman.
 
 [[४५४]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whatever fruit of merit is declared to accrue from the Vedas, sacrifices, austerities and gifts,—beyond all this goes the Yogin on knowing this; and he attains to the Supreme Primeval Abode.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+वेदेष्विति । वेदेषु ऋगादिषु साङ्गेषु सलक्षणेष्वध्ययनविध्युक्तनियमेन सम्यगधीतेषु सत्सु यज्ञेष्वाधानाद्यश्वमेधान्तेषु यागेषु साङ्गण्येन साङ्गोपाङ्गं सम्यगनुष्ठितेषु तपःसु कृच्छ्रचान्द्रायणादिष्ववैकल्येन सम्यगाचरितेषु, दानेषु कन्यागवाश्वादिविषयेषु यथोक्तदेशकालपात्रादिसंपत्त्या सम्यक्कृतेषु सत्सु तत्कर्तॄणां यत्पुण्यफलं यद्यदूर्ध्वलोकेषु भोक्तव्यं सुखं शास्त्रे प्रदिष्टं निर्दिष्टं तत्सर्वमपि इदम् ऽअक्षरं ब्रह्म परमम्ऽ इत्यादिना निरूपितमध्यात्मकर्माधिभूताधिदैवाधियज्ञादिभेदनिर्मुक्तं ब्रह्म प्रणवालम्बनं वा विदित्वा श्रद्धाभक्तिभ्यामजस्रं सम्यगुपास्य योगी सगुणब्रह्मोपासकः स्वयमग्न्यादिब्रह्मभवनान्तेषु लोकेषु गमनकाले स्थाने स्थाने सम्यगर्चिआदिभिः पूज्यमानः सन् पूर्वोक्तं सुखमत्येति ततोऽप्यतिशयेन प्राप्नोति । नैतावन्मात्रमेव फलं ब्रह्मोपास्तेः किंतु स्थानं सर्वाधिष्ठानमाद्यं सर्वकारणं परं ब्रह्मोपैति प्राप्नोति च मुक्तिं च गच्छतीत्यर्थः ।  
+नवमोऽध्यायः । मन्दबुद्धेश्चित्तशुद्ध्यर्थं योगमार्गेण ब्रह्मप्राप्त्यर्थं चाध्यात्मदिभेदरहितमक्षरशब्दवाच्यं ब्रह्मोपास्यत्वेनोपदिश्य तदुपासकस्य योगिनोऽर्चिरादिमार्गेण गमनं ब्रह्मप्राप्तिं चाष्टमे प्रतिपाद्येदानीं मुमुक्षूणामनेनैव मार्गेण मोक्षप्राप्तिर्नान्यथेति प्राप्तामाशङ्कां निवर्तयितुमधिकारिणां शुद्धबुद्धीनामिहैव मोक्षसिद्ध्यर्थं च साक्षात् मोक्षकारणं परब्रह्मविषयं ज्ञानं विज्ञानं च ब्रह्मस्वरूपं च परस्य ब्रह्मणः स्वस्य प्रकृतिकर्तृकेषु सृष्ट्यादिषु साक्षित्वासङ्गत्वोदासीनत्वादिधर्मांश्चोपासनाप्रकारभेदांश्च स्वस्य सर्वात्म्यं चान्यच्च प्रतिपादयितुं नवमाध्याय आरभ्यते । तत्रादावपृष्टोऽपि भक्तेषु दयाविष्टचित्ततया स्वयमेव ज्ञानं विज्ञानं तन्माहात्म्यं च प्रतिपादयितुं श्रीभगवानुवाच —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+वेदेष्विति । पवित्रपाणित्वादिनियमाधीतेषु वेदेषु तदुदितेषु यज्ञेषु साङ्गुण्यतया ऽनुष्ठितेषु कायशोषणादिविविधतपःसु देशकालपात्रसमर्पितसर्वस्वदानेषु च शास्त्रतो यत्पुण्यफलं प्रदिष्टं देवयानादिमार्गद्वयगम्यमत्येति । किं कृत्वेत्यत आह—विदित्वेति । पार्थभगवत्प्रश्नप्रतिवचनसिद्धान्तार्थं विदित्वा ऽनुष्ठाय प्रत्यगभिन्नब्रह्मज्ञानयोगी भूत्वा मार्गद्वयादिविभ्रममत्येतीत्यर्थः । तदतिक्रम्य किमुपैतीति तत्राह—स्थानमिति । किं लोकान्तरेषु ? तत्राह—परमिति । स्वाविद्याद्वयतत्कार्यविजृम्भितब्रह्मलोकादिसर्वलोकात्परत्वेन यद्विभातं तत्परं स्थानं विष्णोः परमं पदं विदेहकैवल्यमुपैतीत्यर्थः । किमिदानीं रचितं तत्राह—आद्यमिति । यदविद्यापदत्तत्कार्याध्यारोपापवाद्विकल्पासहं त्रिपात्परब्रह्मतत्त्वं सत्तासामान्यमिति विख्यातं तदेवाद्यं स्थानम् । इतिशब्दः अध्यायपरिसमाप्त्यर्थः ।
+</details>
 </details>
 
 </div>
@@ -194,6 +216,11 @@ beginning, i.e. Brahman.
 
 ॥8.28॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having known (realised) this, the Yogi indeed passeth all that meritorious reward which is declared for the Vedas, sacrifices, austerities and charitable gifts and he also attains to the highest and foremost place (Heaven).
+</details>
 </details>
 
 </div>
@@ -209,6 +236,31 @@ beginning, i.e. Brahman.
 <details><summary>शङ्करनारायणः</summary>
 
 8.28 Vedesu etc. He goes beyond : he humiliates, because he, by his \[constant\] remembrance of the Bhagavat, neutralizes all the mental impression of all the activities. When all the actions (their mental impressions) are destroyed, he easily attains the Supreme Siva.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यतोऽस्य योगस्य अयं प्रभावः -
+
+वेदेषु यज्ञेषु तपःसु चैव  
+दानेषु यत् पुण्यफलं प्रदिष्टम् ।  
+प्. १९६) अत्येति तत्सर्वमिदं विदित्वा  
+योगी परं स्थानमुपैति चाद्यम् ॥ २८ ॥
+
+इदं सप्तप्रश्नात्मकव्याकरणरूपं वस्तु विदित्वा ज्ञात्वा  
+योगी यथोक्तसमाधिः तत् सर्वं वेदाध्ययनयज्ञतपोदानादि अन्तवत्  
+पुण्यक्रियाफलम् अत्येति अतिक्रामति, यतः आद्यम् अनुत्तरमत एव परम्  
+अनन्तानन्दमयत्वादत्युत्कृष्टं स्थानं धाम उपैति प्राप्नोति  
+परमात्मनि स्वाभाविकीं प्रतिष्ठां लभते इति । यद्यपि एवं  
+कैश्चिदयमर्थो व्याख्यातः यथामुया एव वृत्त्या  
+उत्तरायणसामग्र्या प्रयाता  
+ब्रह्मविदोऽर्चिरादिसंज्ञलोकान्तराक्रमणक्रमेण ब्रह्म गच्छन्ति,  
+योगिनश्च अत एव योगिशब्देन उक्ता दक्षिणायनकालसामग्र्यां  
+प्रयाताः सन्तः चान्द्रमसं ज्योतिः प्राप्य  
+धूमादिसंज्ञलोकान्तराक्रमणक्रमेण संसार आवर्तन्ते इति ।  
+पूर्वोक्तयुक्त्या च एतदपि व्याख्यानं न संगच्छते । यथोक्तयुक्त्या  
+च अयमपि क्रमोऽनयोरेव गत्योरन्तर्भवतीति केचित् मन्यन्ते । तदत्र  
+परमार्थवेदिनः प्रमाणमिति ॐ ॥ २८ ॥
 </details>
 </details>
 
@@ -300,6 +352,16 @@ this; विदित्वा having known; योगी the Yogi; परम्
 from the performance of sacrifices properly; from the practice of austerities -- above all these rises the Yogi who rightly understands and follows the teaching imparted by Lord Krishna in His answers to the seven estions put by Arjuna; and who meditates on Brahman. He attains to the Supreme Abode of Brahman Which existed even in the beginning
 (primeval); and is the first or ancient.Idam Viditva Having known this.
 Having known properly the answers given by the Lord to the seven estions put by Arjuna at the beginning of this chapter.(This chapter is known by the name Abhyasa Yoga also.)Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the eighth discourse entitledThe Yoga of the Imperishable Brahman. ,
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever good result is declared regarding the Vedas, sacrifices, asceticism and gifts—all that the Yogi who knows the above transcends and attains the primeval supreme Abode.
+</details>
+
+<details><summary>Telang</summary>
+
+A devotee knowing all this, obtains all the holy fruit which is prescribed for (study of) the Vedas, for sacrifices, and also for penances and gifts, and he attains to the highest and primeval seat.
 </details>
 </details>
 

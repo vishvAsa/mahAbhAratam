@@ -40,6 +40,11 @@ title = "46 यदि मामप्रतीकारमशस्त्रम�
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Immense benefit it would be to me if, unresisting and unarmed, I be killed on the battle-field by the armed hosts of Dhṛitarāshtra!'
+</details>
 </details>
 
 </div>
@@ -102,9 +107,27 @@ starts from 2.10.
 श्रीमद्भगवद्गीतागूढार्थदीपिकायां प्रथमोऽध्यायः॥1॥
 </details>
 
+
 <details><summary>रामरायः - ४६</summary>
 
 यदीति। अशस्त्रम् अप्रतीकारं प्रतिक्रियाशून्यं मां शस्त्रपाणयो धार्तराष्ट्राः रणे हन्युर्यदि, तद् हननं मे क्षेमतरं भवेत्॥४६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+It would be better for me, if the sons of Dhritarâshtra, with arms in hand, should slay me unarmed and unresisting in the battle.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यदि मामिति । अप्रतीकारं कृतस्य प्रतिक्रिया प्रतीकारस्ताडयन्तं प्रति ताडनं पापभीत्या दयया चानुरक्त्या च तमकुर्वन्तम् । अत एवाशस्त्रं परित्यक्तायुधं मां धार्तराष्ट्राः स्वयं शस्त्रपाणयः सन्तो रणे यदि हन्युर्निर्दाक्षिण्येन धर्मं त्यक्त्वा मां हिंस्युश्चेत्तद्धननं मम स्वधर्मनिष्ठस्य क्षेमतरमेव भवेत् क्षेमायैव भवति । ‘अप्राप्तप्रापणं योगः क्षेमस्तु स्थितरक्षणम्’ इति न्यायेन स्थितस्य परिपालनं क्षेमस्तस्मादधिकः क्षेमतरः कुलनाशनदोषतद्धेतुकनरकपातदुष्कीर्त्याद्यनर्थराहित्येन प्राकृतपुण्यपुञ्जस्य क्षयभाव एव क्षेमतरशब्दार्थस्तस्मादेव भवतीत्यर्थः ।  
+‘परीक्ष्य लोकान्कर्मचितान्ब्राह्मणो निर्वेदमायान्नास्त्यकृतः कृतेन । तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत्समित्पाणिः श्रोत्रियं ब्रह्मनिष्ठम्’ इत्यादिश्रुत्युक्तरीत्या मुमुक्षुर्ब्राह्मणो विद्वान् कर्मणां कर्मफलानां तदातॄणां च क्लेशकरत्वानित्यत्वसंसारित्वादिदोषवत्त्वं कर्मकर्तृणां च जननमरणप्रवाहपातानपायित्वं निरन्तरसंसारदुःखाभोक्तृत्वाद्यनर्थपरम्परां च श्रुतिस्मृतियुक्तिभिर्निश्चित्य मोक्षैककामनया स्वयमस्तो विरज्यू सहसाधनं कर्म संन्यस्य मुक्त्यै सद्गुरुमुपसीदेदितीममर्थं सूचयितुमर्जुनस्य सदसद्विचारमसत्प्रवृत्तौ परितापमधर्मप्राप्ते राज्ये तत्सुखादौ दोषदर्शनं वैराग्यं च प्रतिपाद्येदानीं हिंसासाधनभूतशस्त्रसंन्यासं युद्धक्रियानिवृत्तिं च प्रतिपादयन्रध्यायमुपसंहरति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदीति । अप्रतीकारं प्रतिक्रियामकुर्वाणम् अशस्त्रम् अशस्त्रपरिग्रहं मां शस्त्रपाणयो धार्तराष्ट्रा रणे हन्युः संहरेयुः यदि तन्मे क्षेमतरम् अत्यन्तहितं भवेत् ।  
+ततः किमिति शङ्कमानं प्रति संजय उवाच—
 </details>
 </details>
 
@@ -134,6 +157,11 @@ starts from 2.11.
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 ॥1.46॥ No commentary.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत् ।
 </details>
 </details>
 
@@ -194,6 +222,30 @@ unresisting and unarmed, that will be better for me.
 1.46 यदि if; माम् me; अप्रतीकारम् unresisting; अशस्त्रम् unarmed;
 शस्त्रपाणयः with weapons in hand; धार्तराष्ट्राः the sons of Dhritarashtra; रणे in the battle हन्युः should slay; तत् that; मे of me;
 क्षेमतरम् better; भवेत् would be.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If the sons of Dhritarāshtra with weapons in (their) hands should slay me in battle, while I am unarmed and unresisting, that would be better for me.
+</details>
+
+<details><summary>Telang</summary>
+
+If the sons of Dhritarâshtra, weapon in hand, should kill me in battle, me weaponless and not defending (myself), that would be better for me. [^telang_1_p7_n1] [^telang_1_p7_n2] [^telang_1_p7_n3] [^telang_1_p7_n4] [^telang_1_p7_n5] [^telang_1_p7_n6] [^telang_1_p7_n7]
+
+[^telang_1_p7_n1]: Such as the appearance of vultures, cars moving without horses, &c., mentioned in the Bhîshma Parvan II, 17. Cf. Sutta Nipâta, p. 100.
+
+[^telang_1_p7_n2]: A demon of this name.
+
+[^telang_1_p7_n3]: Six classes are mentioned: an incendiary; one who administers poison; one who assaults another--weapon in hand; one who destroys property; one who robs another of his wife; or his fields.
+
+[^telang_1_p7_n4]: I. e. there being none to attend to the 'rites,' women being ineligible.
+
+[^telang_1_p7_n5]: I. e. the surviving members.
+
+[^telang_1_p7_n6]: I. e. either by the mere fact of relationship to such men, or by following their bad example.
+
+[^telang_1_p7_n7]: There being no qualified person to perform them; 'their ancestors'--that is to say, of the 'destroyers of families.'
 </details>
 </details>
 

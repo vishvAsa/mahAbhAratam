@@ -29,6 +29,11 @@ title_full = "031 व्यासजीके द्वारा धृतरा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'Blessed be thou, O Gandhari, thou shalt behold thy sons and brothers and friends and kinsmen along with thy sires this night like men risen from sleep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भद्रे द्रक्ष्यसि गान्धारि पुत्रान् भ्रातॄन् सखींस्तथा।  
@@ -48,6 +53,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kunti also shall behold Karna, and she of Yadu's race shall behold her son Abhimanyu. Draupadi shall behold her five sons, her sires, and her brothers also. Even before ye had asked me, this was the thought in my mind. I entertained this purpose when I was urged to that effect by the king, by thee, O Gandhari, and by Kunti.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -69,6 +79,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shouldst not grieve for those foremost of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वमेवैष हृदये व्यवसायोऽभवन्मम ।  
@@ -89,6 +104,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They met with death in consequence of their devotion to the established practices of Kshatriyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते शोच्या महात्मानः सर्व एव नरर्षभाः।  
@@ -108,6 +128,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O faultless one, the work of the gods could not but be accomplished. It was for accomplishing that object that those heroes came down on Earth. They were all portions of the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +156,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gandharvas and Apsaras, and Pisachas and Guhyakas and Rakshasas, many persons of great sanctity, many individuals crowned with success (of penances), celestial Rishis, deities and Danavas and heavenly Rishis of spotless character, met with death on the battle-field of Kurukshetra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वाप्सरसश्चैव पिशाचा गुह्यराक्षसाः ।  
@@ -153,6 +183,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is heard that he that was the intelligent king of the Gandharvas, and named Dhritarashtra, took birth in the world of men as thy lord Dhritarashtra. Know that Pandu of unfading glory and distinguished above all others, sprung from the Maruts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वराजो यो धीमान् धृतराष्ट्र इति श्रुतः।  
@@ -172,6 +207,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kshattri and Yudhishthira are both portions of the deity of Righteousness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +233,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know that Duryodhana was Kali, and Sakuni was Dwapara. O thou of good features, know that Dussasana and others were all Rakshasas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कलिं दुर्योधनं विद्धि शकुनिं द्वापरं तथा।  
@@ -212,6 +257,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhimasena of great might, that chastiser of foes, is from the Maruts. Know that this Dhananjaya, the son of Pritha, is the ancient Rishi Nara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +285,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hrishikesa is Narayana, and the twins are the Aswins. The foremost of heat-giving ones, viz., Surya, having divided his body in twain, continued with one portion to give heat to the worlds and with another to live (on Earth.) as Karna. He that took his birth as the son of Arjuna, that gladdener of all, that heir to the possessions of the Pandavas, who was slain by six great car-warriors (fighting together), was Soma. He was born of Subhadra. Through Yoga-puissance he had divided himself in twain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +334,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhrishtadyumna who sprung with Draupadi from the sacrificial fire, was an auspicious portion of the deity of fire. Sikhandin was a Rakshasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपद्या सह सम्भूतं धृष्टद्युम्नं च पावकात्।  
@@ -298,6 +358,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know that Drona was a portion of Vrihaspati, and that Drona's son is born of a portion of Rudra. Know that Ganga's son Bhishma was one of the Vasus that became born as a human being.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +404,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus, O thou of great wisdom, the deities had taken birth as human beings, and after having accomplished their purposes have gone back to Heaven. That sorrow which is in the hearts of you all, relating to the return of these to the other world, I shall today dispel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च वै हृदि सर्वेषां दुःखमेतच्चिरं स्थितम्।  
@@ -358,6 +428,15 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do you all go towards the Bhagirathi.--You will then behold all those that have been slain on the field of battle.' [^g15_15_31_1_n1]
+
+[^g15_15_31_1_n1]: The sense is that those had been incarnated as human beings and fighting with one another met with death as regards their human existence.
+
+"Vaisampayana continued, 'All the persons there present, having heard the words of Vyasa, raised a loud leonine shout and then proceeded towards the Bhagirathi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +483,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhritarashtra with all his ministers and the Pandavas, as also with all those foremost of Rishis and Gandharvas that had come there, set out as directed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रश्च सामात्यः प्रययौ सह पाण्डवैः।  
@@ -423,6 +507,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arrived at the banks of Ganga, that sea of men took up their abode as pleased them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +553,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king possessed of great intelligence, with the Pandavas, took up his abode in a desirable spot, along with the ladies and the aged ones of his household. They passed that day as if it were a whole year, waiting for the advent of the night when they would behold the deceased princes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगाम तदहश्चापि तेषां वर्षशतं यथा।  
@@ -483,6 +577,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Sun then reached the sacred mountain in the west and all those persons, having bathed in the sacred stream, finished their evening rites."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "157 कप नामक दानवोंके द्वार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Hearing these words of the god of wind, Arjuna remained silent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तूष्णीमासीदर्जुनस्तु पवनस्त्वब्रवीत् पुनः ।  
@@ -54,6 +59,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this, the god of wind once more addressed him, saying, 'When the denizens of heaven, with Indra at their head, found themselves within the mouth of the Asura Mada, at that time Chyavana took away from them the earth. Deprived previously of heaven and now shorn of the earth also, the gods became very cheerless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मदस्यास्यमनुप्राप्ता यदा सेन्द्रा दिवौकसः।  
@@ -73,6 +83,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, those high-souled ones, afflicted with grief, then threw themselves unreservedly upon the Grandsire's protection.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The gods said, 'O thou that art adored by all creatures of the universe, the earth has been taken away from us by Chyavana, while we have been deprived of heaven by the Kapas, O puissant one!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +156,11 @@ _देवता बोले—_ लोकपूजित प्रभो! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Brahmana said, 'Ye denizens of heaven, do you, with Indra at your head, repair quickly and seek the protection of the Brahmanas. By gratifying them you will succeed in regaining both the regions as before.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छध्वं शरणं विप्रानाशु सेन्द्रा दिवौकसः।  
@@ -155,6 +180,11 @@ _ब्रह्माजीने कहा—_ इन्द्रसहित 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus instructed by the Grandsire, the deities repaired to the Brahmanas and became suppliants for their protection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +206,11 @@ _ब्रह्माजीने कहा—_ इन्द्रसहित 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmanas replied, enquiring, 'Whom shall we subjugate?' Thus asked, the deities said unto them, 'Do ye subjugate the Kapas.' The Brahmanas then said, 'Bringing them down on the earth first, we shall speedily subjugate them.' After this, the Brahmanas commenced a rite having for its object the destruction of the Kapas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूगतान् हि विजेतारो वयमित्यब्रुवन् द्विजाः।  
@@ -195,6 +230,11 @@ _ब्रह्माजीने कहा—_ इन्द्रसहित 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As soon as this was heard of by the Kapas, they immediately despatched a messenger of theirs, named Dhanin, unto those Brahmanas. Dhanin, coming to them as they sat on the earth, thus delivered to them the message of the Kapas. The Kapas are even like you all! (They are not inferior to any of you). Hence, what will be the effect of these rites which you seem to be bent upon achieving?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +268,11 @@ _ब्रह्माजीने कहा—_ इन्द्रसहित 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of them are well-conversant with the Vedas and possessed of wisdom. All of them are mindful of sacrifices. All of them have Truth for their vow, and for these reasons all of them are regarded as equal to great Rishis. The goddess of Prosperity sports among them, and they, in their turn, support her with reverence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +317,11 @@ _ब्रह्माजीने कहा—_ इन्द्रसहित 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They never indulge in acts of fruitless congress with their wives, and they never eat the flesh of such animals as have not been killed in sacrifices. They pour libations on the blazing sacrificial fire (every day) and 'are obedient to the behests of their preceptors and seniors. All of them are of souls under perfect control, and never take any food without dividing it duly among their children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे च नियतात्मानो बालानां संविभागिनः।  
@@ -313,6 +363,11 @@ _ब्रह्माजीने कहा—_ इन्द्रसहित 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They always proceed on cars and other vehicles together (without any of them riding his own vehicle while others journey on foot). They never indulge in acts of congress with their spouses when the latter are in midst of their functional period. They all act in such a way as to attain to regions of felicity hereafter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैश्चान्यैश्च बहुभिर्गुणैर्युक्तान् कथं कपान्।  
@@ -338,6 +393,13 @@ _ब्रह्माजीने कहा—_ इन्द्रसहित 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, they are always righteous in their deeds. When women quick with child or old men have not eaten, they never eat anything themselves. They never indulge in play or sports of any kind in the forenoon. They never sleep during the day. When the Kapas have these and many other virtues and accomplishments, why, indeed, would you seek to subjugate them? You should abstain from the endeavour! Verily, by such abstention ye would achieve what is for your good.'
+
+"The Brahmanas said, 'Oh, we shall subjugate the Kapas! In this matter, we art one with the deities. Hence, the Kapas deserve slaughter at your hands. As regards Dhanin, he should return whence he came! After this, Dhanin, returning to the Kapas, said unto them, 'The Brahmanas are not disposed to do you any good!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कपान्वयं विजेष्यामो ये देवास्ते वयं स्मृताः।  
@@ -357,6 +419,11 @@ _तब ब्राह्मणोंने कहा—_ जो देवत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Hearing this, all the Kapas took up their weapons and proceeded towards the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +451,11 @@ _तब ब्राह्मणोंने कहा—_ जो देवत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmanas, beholding the Kapas advancing against them with the standards of their cars upraised, forthwith created certain blazing fires for the destruction of the Kapas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुदग्रध्वजान्‌ दृष्ट्‌वा कपान् सर्वे द्विजातयः।  
@@ -403,6 +475,11 @@ _तब ब्राह्मणोंने कहा—_ जो देवत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those eternal fires, created with the aid of Vedic Mantras, having effected the destruction of the Kapas, began to shine in the firmament like so many (golden) clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +501,11 @@ _तब ब्राह्मणोंने कहा—_ जो देवत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods, having assembled together in battle, slew many of the Danavas. They did not know at that time that it was the Brahmanas who had effected their destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हत्वा वै दानवान् देवाः सर्वे सम्भूय संयुगे।  
@@ -443,6 +525,11 @@ _तब ब्राह्मणोंने कहा—_ जो देवत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Narada of great energy, coming there, O king, informed the deities how their foes; the Kapas, had been really slain by the Brahmanas of mighty energy (and not by deities themselves).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +551,11 @@ _तब ब्राह्मणोंने कहा—_ जो देवत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of Narada, the denizens of heaven became highly gratified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदस्य वचः श्रुत्वा प्रीताः सर्वे दिवौकसः।  
@@ -484,6 +576,11 @@ _तब ब्राह्मणोंने कहा—_ जो देवत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They also applauded those regenerate allies of theirs that were possessed of great fame. The energy and prowess of the deities then began to increase, and worshipped in all the worlds, they acquired also the boon of immortality!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तेजस्तथा वीर्यं देवानां ववृधे ततः।  
@@ -503,6 +600,13 @@ _तब ब्राह्मणोंने कहा—_ जो देवत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the god of wind had said these words, king Arjuna worshipped him duly and addressing him answered in these words, 'Hear, O mighty armed monarch, what Arjuna said.'
+
+"Arjuna said, O puissant god, always and by all means do I live for the Brahmanas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +633,11 @@ _तब ब्राह्मणोंने कहा—_ जो देवत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Devoted to them, I worship them always!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवाम्यहं ब्राह्मणार्थं सर्वथा सततं प्रभो।  
@@ -549,6 +658,11 @@ _अर्जुन बोला—_ प्रभो! मैं सब प्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through the grace of Dattatreya I have obtained this might of mine! Through his grace have I been able to accomplish great feats in the world and achieve high merit!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्तात्रेयप्रसादाच्च मया प्राप्तमिदं बलम्।  
@@ -568,6 +682,11 @@ _अर्जुन बोला—_ प्रभो! मैं सब प्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh, I have, with attention, heard of the achievements, O god of the wind, of the Brahmanas with all their interesting details as recited by thee truly.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +712,11 @@ _अर्जुन बोला—_ प्रभो! मैं सब प्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The god of wind said, 'Do thou protect and cherish the Brahmanas, in the exercise of those Kshatriya duties which are thine by birth. Do thou protect them even as thou protectest thy own senses! There is danger to thee from the race of Bhrigu! All that, however, will take place on a distant day.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

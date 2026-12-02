@@ -125,6 +125,11 @@ _धृतराष्ट्र बोले—_ संजय! जो लोग 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He maketh the unreal appear as real and thereby beguileth all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रष्टारो हि कुरवस्तं समेता  
@@ -157,6 +162,11 @@ _धृतराष्ट्र बोले—_ संजय! जो लोग 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of such attributes, ever devoted to righteousness, and endued with divinity, the slayer of Madhu, that mighty-armed one incapable of decay, will come hither for preventing the slaughter of the Kurus.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

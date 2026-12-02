@@ -65,6 +65,13 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Thou hast discoursed to us on diverse kinds of gift, on tranquillity of soul, on Truth, on compassion, on contentment with one's wedded wife, and the merits of gift. It is known to thee, O grandsire, that there is nothing whose puissance is superior to that of penances. It behoveth thee to expound to us what constitutes the highest penances.'
+
+"Bhishma said, 'I tell thee, O Yudhishthira, that one attains to a region of felicity that corresponds with the kind of penances that one observes. This is what I hold, O son of Kunti, that there is no penance that is superior to abstention from food!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपः प्रचक्षते यावत् तावल्लोको युधिष्ठिर।  
@@ -90,6 +97,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! मन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this connection is recited the ancient narrative of the discourse between Bhagiratha and the illustrious Brahman (the Grandsire of the Creation).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -109,6 +121,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! मन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It has been heard by us, O Bharata, that Bhagiratha attained to that region which transcends that of the deities, of kine, and of the Rishis. Beholding this, O monarch, the Grandsire Brahman, addressing Bhagiratha, said, 'How, O Bhagiratha, hast thou attained to this region that is so difficult of attainment? Neither the deities, nor Gandharvas, nor human beings, O Bhagiratha succeed in coming here without having practised the severest austerities. How, indeed, hast thou attained to this region?'
+
+"Bhagiratha said, 'I used to make gifts of hundreds of thousands of gold coin unto the Brahmanas, observing the Brahmacharya vow all the while, it is not through the merit on those gifts, O learned one, that I have attained to this region.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +233,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I performed the Ekaratra sacrifice for ten times, and the Pancharatra sacrifice for as many times. The Ekadasaratra sacrifice was performed by me eleven times. The great sacrifice of Jyotishtoma was performed by me a hundred times. It is not, however, through the merits of those sacrifices that I have attained to this region of felicity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशैकरात्रान् दशपञ्चरात्रा-  
@@ -242,6 +266,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For a hundred years I lived continuously by the side of the holy Jahnavi, all the while practising the severest austerities. There I made gifts unto the Brahmanas of thousands of male and female slaves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +303,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By the side of the Pushkara lakes I made gifts unto the Brahmanas, for a hundred thousand times, a hundred thousand steeds, and two hundred thousand kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशायुतानि चाश्वानां गोऽयुतानि च विंशतिम्।  
@@ -304,6 +338,13 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I also gave away a thousand damsels of great beauty, each adorned with golden moons, and sixty thousand more decked with ornaments of pure gold. It is not, however, through the merits of those acts that I have succeeded in attaining to these regions.
+
+O lord of the universe, performing those sacrifices known by the name of Gosava, I gave away ten Arvudas of kine, presenting each Brahmana with ten kine, each of whom was accompanied with her calf, each of whom yielded milk at the time, and with each of whom were given a vessel of gold and one of white brass for milking her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +379,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Performing many Soma sacrifices, I gave away unto each Brahmana ten kine each of whom yielded milk, and each of whom had brought forth only her first calf, besides making presents unto them of hundreds of kine belonging to that species which is known by the name of Rohini.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आप्तोर्यामेषु नियतमेकैकस्मिन् दशाददम् ।  
@@ -362,6 +408,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I also gave away unto the Brahmanas twice ten Prayutas of other kine, all yielding milk.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +458,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is not through the merit of those gifts, O Brahman, that I have succeeded in attaining to this region of felicity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +529,13 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I also gave away a hundred thousand horses of the Valhika breed, all white of complexion, and adorned with garlands of gold. It is not, however, through the merits of those acts that I have attained to this region. I gave away eight crores of golden coins unto the Brahmanas, O Brahman, and then another ten crores also, in each sacrifice that I performed. It is not, however, through the merits of those acts that I have attained to this region of felicity. I also gave away ten and then seven crores of steeds, O Grandsire, each of green complexion, each having ears that were dark, and each adorned with garlands of gold.
+
+I also gave away ten and seven thousand elephants of huge size, of teeth as large as plough-shares, each having those whorls on its body which are called Padmas, and each adorned with garlands of gold. I gave away ten thousand cars, O Grandsire, whose limbs were made of gold, and which were adorned with diverse ornaments of gold. I also gave away seven thousand other cars with steeds yoked unto each. All the steeds that were yoked unto them were adorned with ornaments of gold. Those cars represented the Dakshinas of a sacrifice and were of exactly that kind which is indicated in the Vedas. In the ten great Vajapeya sacrifices that I performed, I gave away a thousand horses each endued with the puissance of Indra himself, judged by their prowess and the sacrifices they had performed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षिणावयवाः केचिद् वेदैर्ये सम्प्रकीर्तिताः ॥ २१ ॥  
@@ -505,6 +568,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Spending a vast sum of money, O Grandsire, and performing eight Rajasuya sacrifices, I gave away (unto the Brahmanas that officiated in them) a thousand kings whose necks were adorned with garlands of gold, after having vanquished them in battle. It is not, however, through the merits of those acts that I have attained to this region.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +609,13 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In those sacrifices, O Lord of the universe, the presents that flowed from me were as copious as the stream of Ganga herself. Unto each Brahmana I gave two thousand elephants decked with gold, as many steeds adorned with golden ornaments, and a hundred villages of the best kind. Verily, I gave these unto each Brahmana for three times in succession.
+
+Observant of penances, subsisting on regulated diet, adopting tranquillity of soul, and restraining speech, I dwelt for a long time on the breast of Himavat by the side of that Ganga whose irresistible current (as it fell from heaven) was borne by Mahadeva on his head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्रोतश्च यावद्‌गङ्गाकयाश्छन्नमासीज्जगत्पते ॥ २४ ॥  
@@ -566,6 +641,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is not through the merit of these acts, O Grand sire, that I have attained to this region.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +707,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Throwing the Sami, I adored the gods in myriads of such sacrifices as are completed in course of a single day, and such others as take twelve days for completing, and others still as can be completed in three and ten days, besides many Pundarikas. I have not attained to this region through the merits of any of those sacrifices. I gave unto the Brahmanas eight thousand white-complexioned bulls, each graced with a beautiful hump, and each having one of its horns covered with gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -695,6 +780,13 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto them I also gave beautiful wives whose necks were adorned with chains of gold. I also gave away large heaps of gold and wealth of other kinds. Verily, I gave away hills of gems and precious stones. Villages, numbering by thousands and teeming with wealth and corn, were also given away by me. With all my senses about me, I gave away unto the Brahmanas a hundred thousand kine each of whom had brought forth only her first calf, at many great sacrifices which I performed. It is not, however, through the merits of those acts that I have attained to this region. I adored the deities in a sacrifice that is completed in eleven days.
+
+Twice I adored them in sacrifices that are completed in twelve days. I adored them also many a time in the horse-sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यरत्ननिचयानददं रत्नपर्वतान् ।  
@@ -718,6 +810,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Six and ten times I performed the Arkayana sacrifice. It is not through the merits of those acts that I have attained to this region.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -749,6 +846,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I also gave unto each Brahmana a forest of Kanchana trees extending for a Yojana on every side, and with each tree adorned with jewels and gems. It is not through the merits of that act that I have attained to this region.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्कैककण्ठमददं योजनायतं  
@@ -778,6 +880,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For thirty years, with heart perfectly freed from wrath, I observed the Turayana vow that is possessed of very superior merit, and gave away unto the Brahmanas every day nine hundred kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुरायणं हि व्रतमप्यधृष्य-  
@@ -802,6 +909,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O Lord of the universe, every one of those kine belonged to the Rohini species, and yielded milk at the time I gave them away. It is not through the merits of those acts, O chief of the deities, that I have attained to this region. I worshipped thirty fires, O Brahmana, every day. I adored the deities in eight sacrifices in which the fat of all animals was poured on the fire. I adored them in seven sacrifices in which the fat of human beings was poured on the fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पयस्विनीनामथ रोहिणीनां  
@@ -825,6 +937,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I adored them in a thousand and twenty-eight Viswajit sacrifices. It is not through the merits of those sacrifices O Lord of all the deities, that I have attained to this region.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -853,6 +970,13 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the banks of Sarayu and Vahuda and Ganga as also in the woods of Naimisha, I gave away millions of kine unto the Brahmanas.
+
+It is not through the merits of those acts that I have attained to this region.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरय्वां बाहुदायां च गंगायामथ नैमिषे।  
@@ -874,6 +998,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The vow of fast had been known to Indra. He had, however, kept it a secret. Sukra, the descendant of Bhrigu, obtained a knowledge of it by means of spiritual sight acquired through penances. Blazing with energy as he does, it is Usanas who first made it known to the universe. I observed that vow, O boon giving Deity! When I accomplished that very superior vow, the Brahmana became all gratified with me. A thousand Rishis came thither.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -930,6 +1059,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All those Brahmanas and Rishis, O puissant lord, gratified with me, said, 'Do thou repair to the region of Brahmana! It is in consequence of the merits of that vow that I have succeeded in attaining to this region of very superior felicity. There is no doubt in this. Asked by the Supreme Ordainer of all things, I have duly expounded the merits of the vow of fast. In my opinion, there is no penance higher than fast. I vow to thee, O foremost of all the deities! Be thou propitious unto me!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं यथावद्विहितं विधात्रा  
@@ -956,6 +1090,11 @@ _भगीरथने कहा—_ विद्वन्! मैं ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'King Bhagiratha, who had said so and who deserved every honour was on the conclusion of his speech, honoured by Brahman according to the rites ordained for that purpose. Do thou, therefore, O Yudhishthira, observe the vow of fast and worship the Brahmanas every day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -997,6 +1136,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The words uttered by Brahmanas can accomplish everything both here and hereafter. Indeed, the Brahmanas should ever be gratified with gifts of robes food and white complexioned kine and good dwelling houses and mansions. The very deities should gratify the Brahmanas. Freeing thyself from cupidity, do thou practise this vow of very superior merit that is not known to all!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

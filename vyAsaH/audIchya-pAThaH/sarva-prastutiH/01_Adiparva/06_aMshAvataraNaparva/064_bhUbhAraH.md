@@ -142,6 +142,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 त्रिःसप्तकृत्वः एकविंशतिवारान् ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्राह्मणान् क्षत्रिया राजन् इत्यत्र क्षत्रियाः क्षत्रियस्त्रियः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -175,6 +180,15 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Adivansavatarana Parva continued)
+
+"Janamejaya said, 'O Brahmana, those thou hast named and those thou hast not named, I wish to hear of them in detail, as also of other kings by thousands. And, O thou of great good fortune, it behoveth thee to tell me in full the object for which those Maharathas, equal unto the celestials themselves, were born on earth.'
+
+"Vaisampayana said, 'It hath been heard by us, O monarch, that what thou askest is a mystery even to the gods. I shall, however, speak of it unto thee, after bowing down (to the self-born). The son of Jamadagni (Parasurama), after twenty-one times making the earth bereft of Kshatriyas wended to that best of mountains Mahendra and there began his ascetic penances. And at that time when the earth was bereft of Kshatriyas, the Kshatriya ladies, desirous of offspring, used to come, O monarch, to the Brahmanas and Brahmanas of rigid vows had connection with them during the womanly season alone, but never, O king, lustfully and out of season. And Kshatriya ladies by thousands conceived from such connection with Brahmanas. Then, O monarch, were born many Kshatriyas of greater energy, boys and girls, so that the Kshatriya race, might thrive. And thus sprang the Kshatriya race from Kshatriya ladies by Brahmanas of ascetic penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +231,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the new generation, blessed with long life, began to thrive in virtue. And thus were the four orders having Brahmanas at their head re-established.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यगच्छन्नृतौ नारीं न कामान्नानृतौ तथा।  
@@ -244,6 +263,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And every man at that time went in unto his wife during her season and never from lust and out of season. And, O bull of the Bharata race, in the same way, other creatures also, even those born in the race of birds went in unto their wives during the season alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताः प्रजाः पृथिवीपाल धर्मव्रतपरायणाः।  
@@ -269,6 +293,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O protector of the earth, hundreds of thousands of creatures were born, and all were virtuous and began to multiply in virtue, all being free from sorrow and disease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथेमां सागरापाङ्गीं गां गजेन्द्रगताखिलाम्।  
@@ -293,6 +322,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O thou of the elephant's tread, this wide earth having the ocean for her boundaries, with her mountains and woods and towns, was once more governed by the Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +374,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the earth began to be again governed virtuously by the Kshatriyas, the other orders having Brahmanas for their first were filled with great joy. And the kings giving up all vices born of lust and anger and justly awarding punishments to those that deserved them protected the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा धर्मपरे क्षत्रे सहस्राक्षः शतक्रतुः।  
@@ -365,6 +404,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he of a hundred sacrifices, possessed also of a thousand eyes, beholding that the Kshatriya monarchs ruled so virtuously, poured down vivifying showers at proper times and places and blessed all creatures. Then, O king, no one of immature years died, and none knew a woman before attaining to age.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न बाल एव म्रियते तदा कश्चिज्जनाधिप।  
@@ -381,6 +425,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 न बाल एव म्रियते तदा कश्चिज्जनाधिप।  
 न च स्त्रियं प्रजानाति कश्चिदप्राप्तयौवन:॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न च स्त्रियं प्रजानाति इत्यत्र सम्भोगयोग्या नारी स्त्रीत्युच्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -390,6 +439,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus, O bull of the Bharata race, the earth, to the very coasts of the ocean, became filled with men that were all long-lived.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +471,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kshatriyas performed great sacrifices bestowing much wealth. And the Brahmanas also all studied the Vedas with their branches and the Upanishads.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईजिरे च महायज्ञैः क्षत्रिया बहुदक्षिणैः।  
@@ -436,6 +495,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, no Brahmana in those days ever sold the Vedas (i.e., taught for money) or ever read aloud the Vedas in the presence of a Sudra. The Vaisyas, with the help of bullocks, caused the earth to be tilled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +557,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they never yoked the cattle themselves. And they fed with care all cattle that were lean. And men never milked kine as long as the calves drank only the milk of their dams (without having taken to grass or any other food). And no merchant in those days ever sold his articles by false scales.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फेनपांश्च तथा वत्सान् न दुहन्ति स्म मानवाः।  
@@ -513,6 +582,12 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 फेनपान् अतृणादानभिलक्ष्य न दुहन्ति धेनूरितिशेषः । कूटमानैः कपटतुलाप्रस्थादिभिः ॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+फेनपांश्च तदा वत्सान् दुहन्ति स्म मानवा इत्यत्र फेनपान् वत्सान् मानवा न दुहन्ति ऽदुह प्रपूरणेऽ इति धातोः अन्नरसादिना न पूरयन्ति । क्षीरं सर्वं स्वयमेव गृहीत्वा फेनमात्रपायिनो वत्सान् कृत्वा पुनस्तदुदरपूर्त्यर्थं मानवा न प्रयतन्ते । किन्तु गाव एव स्वक्षीरेण तान् पूरयन्ति । वत्सोदरपूर्त्यनन्तरमुर्वरितं क्षीरमेव मानवा गृह्णन्तीति भावः । यद्वा वत्सान् फेनपान् कृत्वा क्षीरं स्वयमेव न दुहन्तीत्यर्थः ।  
+न कूटमानैर्वणिज इत्यत्र कूटमानैः कपटेन कृतमानैः । मानपदं प्रस्थादीनामप्युपलक्षणम् ।
 </details>
 </details>
 
@@ -544,6 +619,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O tiger among men, all persons, holding to the ways of virtue, did everything with eyes set upon virtue. And, O monarch, all the orders were mindful of their own respective duties. Thus, O tiger among men, virtue in those days never sustained any diminution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वकर्मनिरताश्चासन् सर्वे वर्णा नराधिप।  
@@ -564,6 +644,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, both kine and women gave birth to their offspring at the proper time. And trees bore flowers and fruit duly according to the seasons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काले गावः प्रसूयन्ते नार्यश्च भरतर्षभ।  
@@ -579,6 +664,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 ऋतुषु वसन्तादिषु स्वस्वकाले ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+फलन्त्यृतुषु वृक्षाश्च इत्यत्र ऽफल निष्पत्तौऽ इति धातोः फलन्ति निष्पादयन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -588,6 +678,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus, O king, the krita age having then duly set in, the whole earth was filled with numerous creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +703,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And, O bull of the Bharata race, when such was the blessed state of the terrestrial world, the Asuras, O lord of men, began to be born in kingly lines.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -634,6 +734,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the sons of Diti (Daityas) being repeatedly defeated in war by the sons of Aditi (celestials) and deprived also of sovereignty and heaven, began to be incarnated on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यैर्हि तदा दैत्या बहुशो निर्जिता युधि।  
@@ -653,6 +758,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, the Asuras being possessed of great powers, and desirous of sovereignty began to be born on earth amongst various creatures, such as kine, horses, asses, camels, buffaloes, among creatures such as Rakshasas and others, and among elephants and deer. And, O protector of the earth, owing to those already born and to those that were being born, the earth became incapable of supporting herself. And amongst the sons of Diti and of Danu, cast out of heaven, some were born on the earth as kings of great pride and insolence. Possessed of great energy, they covered the earth in various shapes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +785,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 देवत्वं राज्यं देवभावं वा ॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इह देवत्वमिच्छन्तो मानुषेषु प्रजज्ञिर इत्यत्र मनुष्येषु उत्पद्य तपः कृत्वा देवत्वं प्राप्स्याम इतीच्छन्त इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -687,6 +802,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Capable of oppressing all foes, they filled the earth having the ocean for its boundaries.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोष्वश्वेषु च राजेन्द्र खरोष्ट्रमहिषेषु च।  
@@ -698,6 +818,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजेन्द्र! गौओं, घोड़ों, गदहों, ऊँटों, भैसों, कच्चे मांस खानेवाले पशुओं, हाथियों और मृगोंकी योनिमें भी यहाँ असुरोंने जन्म लिया और अभीतक वे जन्म धारण करते जा रहे थे। उन सबसे यह पृथ्वी इस प्रकार भर गयी कि अपने-आपको भी धारण करनेमें समर्थ न हो सकी॥३०-३१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न शशाकात्मनाऽऽत्मानम् इत्यत्र आत्मना प्रयत्नेन ।
 </details>
 </details>
 
@@ -731,6 +856,13 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 वीर्यवन्तोऽवलिप्तास्ते नानारूपधरा महीम्।  
 इमां सागरपर्यन्तां परीयुररिमर्दनाः॥३३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नानावीर्यधरा महीम् इत्यत्र नानावीर्यान् गजतुरगादीन् धारयन्तीति ते तथोक्ताः । अतो न पौनरुक्त्यम् । ‘नानरूपा’ इति पाठे स्पष्टोऽर्थः ।
+
+बलमदेन सेनामदेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -740,6 +872,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And by their strength they began to oppress Brahmanas and Kshatriyas and Vaisyas and Sudras and all other creatures also.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -842,6 +979,13 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Terrifying and killing all creatures, they traversed the earth, O king, in bands of hundreds and thousands. Devoid of truth and virtue, proud of their strength, and intoxicated with (the wine of) insolence, they even insulted the great Rishis in their hermitages.
+
+"And the earth, thus oppressed by the mighty Asuras endued with great strength and energy and possessed of abundant means, began to think of waiting on Brahman. The united strength of the creatures (such as Sesha, the Tortoise, and the huge Elephant), and of many Seshas too, became capable of supporting the earth with her mountains, burdened as she was with the weight of the Danavas. And then, O king, the earth, oppressed with weight and afflicted with fear, sought the protection of the Grandsire of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यमी भूतसत्त्वौघाः पन्नगाः सनगां महीम्।  
@@ -873,6 +1017,13 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 अव्ययम् अजरत्वादपक्षयशून्यम् ॥४०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इमां महीं तदा राजन् इत्यत्र नागाः शेषाद्याः, भूगर्तेषु तत्र तत्रोद्धृतफणा नागाश्च भुवं धारयन्तीत्यतो बहुवचनम् । नगाः भूधारिणः पर्वताः । गजाः दिग्गजाः ।
+
+तत् तस्मात् अधर्मोपचयात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -882,6 +1033,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she beheld the divine Brahman--the Creator of the worlds who knoweth no deterioration--surrounded by the gods, Brahmanas, and great Rishis, of exceeding good fortune, and adored by delighted Gandharvas and Apsaras always engaged in the service of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -916,6 +1072,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Earth, desirous of protection, then represented everything to him, in the presence, O Bharata, of all the Regents of the worlds. But, O king, the Earth's object had been known beforehand to the Omniscient, Self-create, and Supreme Lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ विज्ञापयामास भूमिस्तं शरणार्थिनी।  
@@ -933,6 +1094,17 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 तद्भूमेः कृत्यम् । प्रधानात्मनः प्रधानजयी आत्मा मनो यस्य तस्य । साङ्ख्ययोगानां हि प्रधानजयिनः सर्वज्ञत्वं सर्वशक्तित्वं च भवतीति प्रसिद्धम् । सर्वज्ञस्य नाविदितं किञ्चिदस्तीत्यर्थः । प्रधानात्मनः कारणात्मनः तद्भूमेः कृत्यमिति वार्थः ॥४३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्प्रधानात्मन इत्यत्र प्रधानात्मनः सकलजीवेषु श्रेष्ठस्वरूपस्य । तत् कृत्यम् ।
+
+वसुवीर्यात्समभवत् इत्यत्र ल्यब्लोपनिमित्ता पञ्चमी । अष्टवसूनां शौर्यं स्वात्मनि सन्निधाप्य समभवदित्यर्थः । यदाहुः ऽतथा बलं नोऽखिलानामुपैतुऽ इति ।
+
+स धर्ममाहूय पुरा इत्यत्र महर्षिः आणिमाण्डव्यः पुरा पूर्वं मक्षिकावधाच्छूलं प्राप्तोऽसीति स्वात्मानं प्रत्युक्तवन्तं धर्मं पुनराहूय आमन्त्र्य इदमब्रवीदिति सम्बन्धः । सहस्रसंमितं मे तपः तपआख्यं कर्तृ तत् मक्षिकावधोत्थक्षुद्रपापं इह कस्मान्नाजयत् अजयदेव । तथापि तदेव पापं पर्वतीकृत्य मक्षीवधाच्छूलं प्राप्तोऽसीत्युक्त्वा मां मत्तपश्चाल्पीकुर्वस्त्वमेव ब्राह्मणं मामवधीरिरिति अर्थात्प्राप्तवाक्यशेषः । यतः ब्रह्मवधः सर्वभूतवधाद्गरीयान्, तस्मात् कारणात् किल्बिषात् मद्वधरूपकिल्बिषात् त्वं शूद्रयोनौ जनिष्यसीति योजना ।
+
+प्रकृतेः प्रभवं परम् इत्यत्र प्रभवत्यस्मादिति व्युत्पत्त्या प्रभवं उत्पत्तिकारणम् । ‘प्रकृतिं परम्’ इति पाठे, प्रकर्षेण करोतीति प्रकृतिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -942,6 +1114,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, Creator as he is of the universe, why should he not know fully what is in the minds of his creatures including the very gods and the Asuras?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -967,6 +1144,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, the Lord of the Earth, the Creator of all creatures, also called Isa, Sambhu, Prajapati, then spake unto her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -998,6 +1180,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Brahman said, 'O holder of wealth, for the accomplishment of the object for which thou hast approached me, I shall appoint all the dwellers in the heavens.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदर्थमभिसम्प्राप्ता मत्सकाशं वसुन्धरे ।  
@@ -1007,6 +1194,13 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _ब्रह्माजीने कहा—_ वसुन्धरे! तुम जिस उद्देश्यसे मेरे पास आयी हो, उसकी सिद्धिके लिये मैं सम्पूर्ण देवताओंको नियुक्त कर रहा हूँ॥४६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तेषामपरिमेयानि नामधेयानि सर्वशः । न शक्यं परिसङ्ख्यातुं वर्षाणामर्बुदैरपि इत्यनेन अनादिकालमारभ्यानन्तकालपर्यन्तं प्रतिकल्पं भूत्वा भूत्वा मुक्तिं गताः सञ्जीवास्तमोगता दुर्जीवाश्चानन्तानन्ताः सन्तीति तत्त्वमभिप्रैति ।  
+॥ इति सप्तमोऽध्यायः ॥  
+॥ अथ अष्टमोऽध्यायः ॥
 </details>
 </details>
 
@@ -1024,6 +1218,11 @@ _ब्रह्माजीने कहा—_ वसुन्धरे! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having said so unto the Earth, O king, the divine Brahman bade her farewell. And the Creator then commanded all the gods saying, 'To ease the Earth of her burden, go ye and have your births in her according to your respective parts and seek ye strife (with the Asuras already born there)'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1061,6 +1260,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Creator of all, summoning also all the tribes of the Gandharvas and the Apsaras, spake unto them these words of deep import, 'Go ye and be born amongst men according to your respective parts in forms that ye like.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव स समानीय गन्धर्वाप्सरसां गणान्।  
@@ -1092,6 +1296,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And all the gods with Indra, on hearing these words of the Lord of the celestials--words that were true, desirable under the circumstances, and fraught with benefit,--accepted them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1127,6 +1336,11 @@ _ब्रह्माजी बोले—_ तुम सब लोग अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they all having resolved to come down on earth in their respected parts, then went to Narayana, the slayer of all foes, at Vaikunth--the one who has the discus and the mace in his hands, who is clad in purple, who is of great splendour, who hath the lotus on his navel, who is the slayer of the foes of the gods, who is of eyes looking down upon his wide chest (in yoga attitude), who is the lord of the Prajapati himself, the sovereign of all the gods, of mighty strength, who hath the mark of the auspicious whirl on his breast, who is the mover of every one's faculties and who is adored by all the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ ते सर्वशोंऽशैः स्वैर्गन्तुं भूमिं कृतक्षणाः।  
@@ -1151,6 +1365,11 @@ _ब्रह्माजी बोले—_ तुम सब लोग अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Him, Indra the most exalted of persons, addressed, saying, "Be incarnate." And Hari replied,--'Let it be.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

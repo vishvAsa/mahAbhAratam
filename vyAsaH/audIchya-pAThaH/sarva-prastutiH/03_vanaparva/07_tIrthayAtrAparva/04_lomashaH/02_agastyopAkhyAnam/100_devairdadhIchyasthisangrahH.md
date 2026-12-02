@@ -29,6 +29,13 @@ title_full = "100 वृत्रासुरसे त्रस्त देव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O best of regenerate ones, I desire again to hear of the achievements in detail of Agastya--that illustrious Rishi endued with great intelligence.'"
+
+"Lomasa said, 'Listen now, O king, to the excellent and wonderful and extraordinary history of Agastya, as also, O monarch, about the prowess of that Rishi of immeasurable energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूय एवाहमिच्छामि महर्षेस्तस्य धीमतः।  
@@ -79,6 +86,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There were in the Krita age certain tribes of fierce Danavas that were invincible in battle. And they were known by the name of Kalakeyas and were endued with terrible prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसन् कृतयुगे घोरा दानवा युद्धदुर्मदाः।  
@@ -98,6 +110,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Placing themselves under Vritra and arming themselves with diverse weapons they pursued the celestials with Indra at their head in all directions. The gods then all resolved upon the destruction of Vritra, and went with Indra at their head to Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +156,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding them standing before him with joined hands, Parameshthi addressed them all and said, "Everything is known to me, ye gods, about what ye seek.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृताञ्जलींस्तु तान् सर्वान् परमेष्ठीत्युवाच ह।  
@@ -160,6 +182,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall indicate now the means by which ye may slay Vritra. There is a high-souled and great Rishi known by the name of Dadhicha. Go ye all together unto him and solicit of him a boon. With well-pleased heart, that Rishi of virtuous soul will even grant you the boon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +215,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desirous as ye are of victory, go ye all together unto him and tell him, 'For the good of the three worlds, give us thy bones.' Renouncing his body, he will give you his bones.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वाच्यः सहितैः सर्वैर्भवद्भिर्जयकाङ्क्षिभिः।  
@@ -208,6 +240,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With these bones of his, make ye a fierce and powerful weapon to be called Vajra, endued with six sides and terrible roar and capable of destroying even the most powerful enemies. With that weapon will he of a hundred sacrifices slay Vritia.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शरीरं समुत्सृज्य स्वान्यस्थीनि प्रदास्यति।  
@@ -227,6 +264,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have now told you all. See that all this is done speedily.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +308,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by him, the gods with the Grandsire's leave (came away), and with Narayana at their head proceeded to the asylum of Dadhicha. That asylum was on the other bank of the river Saraswati and covered with diverse trees and creepers. And it resounded with the hum of bees as if they were reciting Samans.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वः सर्वमाख्यातं तस्माच्छीघ्रं विधीयताम्।  
@@ -295,6 +342,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it also echoed with the melodious notes of the male Kokila and the Chakora. And buffaloes and boars and deer and Chamaras wandered there at pleasure freed from the fear of tigers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +393,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And elephants with the juice trickling down from rent temples, plunging in the stream, sported with the she-elephants and made the entire region resound with their roars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करेणुभिर्वारणैश्च प्रभिन्नकरटामुखैः ।  
@@ -386,6 +443,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the place also echoed with the loud roars of lions and tigers, while at intervals might be seen those grisly monarchs of the forest lying stretched in caves and glens and beautifying them with their presence And such was the asylum, like unto heaven itself, of Dadhicha, that the gods entered. And there they beheld Dadhicha looking like the sun himself in splendour and blazing in grace of person like the Grandsire himself. And the celestials saluted the feet of the Rishi and bowed unto him and begged of him the boon that the Grandsire had bade them do.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु तेष्ववकाशेषु शोभितं सुमनोरमम्।  
@@ -411,6 +473,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Dadhicha, well pleased, addressing those foremost of celestials, said, 'Ye celestials, I will do what is for your benefit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापश्यन् दधीचं ते दिवाकरसमद्युतिम्।  
@@ -430,6 +497,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will even renounce this body of mine myself.' And that foremost of men with soul under control, having said this, suddenly renounced his life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +549,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods then took the bones of the deceased Rishi as directed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्त्वा द्विपदां वरिष्ठः  
@@ -510,6 +587,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the celestials, glad at heart, went to Twashtri (the celestial Artificer) and spake to him of the means of victory. And Twashtri, hearing those words of theirs, became filled with joy, and constructed (out of those bones) with great attention and care the fierce weapons called Vajra. And having manufactured it, he joyfully addressed Indra, saying, 'With this foremost of weapons, O exalted one, reduce that fierce foe of the gods to ashes. And having slain the foe, rule thou happily the entire domain of heaven, O chief of the celestials, with those that follow thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहृष्टरूपाश्च जयाय देवा-  
@@ -537,6 +619,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus addressed by Twashtri, Purandara took the Vajra from his hand, joyfully and with proper respect."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

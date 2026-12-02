@@ -29,6 +29,11 @@ title_full = "223 इन्द्रके द्वारा केशीके
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'O sinless scion of Kuru's race, I have described to thee the various branches of the race of Agni.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वेमां धर्मसंयुक्तां धर्मराजः कथां शुभाम्।  
@@ -81,6 +86,11 @@ _युधिष्ठिर बोले—_ मुने! कुमार (स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen now to the story of the birth of the intelligent Kartikeya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नीनां विविधा वंशाः कीर्तितास्ते मयानघ।  
@@ -106,6 +116,11 @@ _मार्कण्डेयजीने कहा—_ निष्पाप 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall tell thee of that wonderful and famous and highly energetic son of the Adbhuta fire begotten of the wives of the Brahmarshis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्भुतस्याद्भुतं पुत्रं प्रवक्ष्याम्यमितौजसम् ।  
@@ -121,6 +136,11 @@ _मार्कण्डेयजीने कहा—_ निष्पाप 
 
 अद्भुतस्याग्नेरद्भुतमभिनवम् ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अद्भुतस्याद्भुतम् इत्यत्र अद्भुतस्य अद्भुतनामकाग्नेः अद्भुतं पुत्रं षण्मुखं सप्तर्षिभार्यासु सप्तर्षिभार्यासमानरूपस्वाहाकृतिषु । अन्यथा अग्नेः परस्त्रीप्रसङ्गात् उत्तरग्रन्थविरोधाच्च ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -130,6 +150,11 @@ _मार्कण्डेयजीने कहा—_ निष्पाप 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In ancient times the gods and Asuras were very active in destroying one another. And the terrible Asuras always succeeded in defeating the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +175,11 @@ _मार्कण्डेयजीने कहा—_ निष्पाप 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Purandara (Indra) beholding the great slaughter of his armies by them and anxious to find out a leader for the celestial host, thought within himself, 'I must find out a mighty person who observing the ranks of the celestial army shattered by the Danavas will be able to reorganize it with vigour.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +206,11 @@ _मार्कण्डेयजीने कहा—_ निष्पाप 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then repaired to the Manasa mountains and was there deeply absorbed in thought of nature, when he heard the heart-rending cries of a woman to the effect, 'May some one come quick and rescue me, and either indicate a husband for me, or be my husband himself.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +253,11 @@ _मार्कण्डेयजीने कहा—_ निष्पाप 
 
 स्त्रिया देवसेनाभिमानिदेवतया ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शुश्रावार्तस्वरम् इत्यत्र दैत्यभयात् आर्तस्वरम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -248,6 +288,11 @@ _मार्कण्डेयजीने कहा—_ निष्पाप 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Purandara said to her, 'Do not be afraid, lady!' And having said these words, he saw Kesin (an Asura) adorned with a crown and mace in hand standing even like a hill of metals at a distance and holding that lady by the hand. Vasava addressed then that Asura saying, 'Why art thou bent on behaving insolently to this lady? Know that I am the god who wields the thunderbolt. Refrain thou from doing any violence to this lady.' To him Kesin replied, 'Do thou, O Sakra, leave her alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरंदरस्तु तामाह मा भैर्नास्ति भयं तव।  
@@ -257,6 +302,11 @@ _मार्कण्डेयजीने कहा—_ निष्पाप 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह सुनकर इन्द्रने उससे कहा—‘भद्रे! डरो मत, अब तुम्हें कोई भय नहीं है।’ ऐसा कहकर जब उन्होंने उधर दृष्टि डाली, तब केशी दानव सामने खड़ा दिखायी दिया॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+केशिनं स्थितमग्रत इत्यत्र केशिनं केशिनामकदैत्यम् ।
 </details>
 </details>
 
@@ -288,6 +338,11 @@ _मार्कण्डेयजीने कहा—_ निष्पाप 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to possess her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनार्यकर्मन् कस्मात् त्वमिमां कन्यां जिहीर्षसि।  
@@ -313,6 +368,11 @@ _मार्कण्डेयजीने कहा—_ निष्पाप 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thinkest thou, O slayer of Paka, that thou shalt be able to return home with thy life?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसृजस्व त्वमेवैनां शक्रैषा प्रार्थिता मया।  
@@ -332,6 +392,11 @@ _केशी बोला—_ इन्द्र! तू ही इसे छ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With these words Kesin hurled his mace for slaying Indra. Vasava cut it up in its course with his thunderbolt. Then Kesin, furious with rage, hurled a huge mass of rock at him. Beholding that, he of a hundred sacrifices rent it asunder with his thunderbolt, and it fell down upon the ground. And Kesin himself was wounded by that falling mass of rock. Thus sorely afflicted, he fled leaving the lady behind. And when the Asura was gone, Indra said to that lady, 'Who and whose wife art thou, O lady with a beautiful face, and what has brought thee here?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

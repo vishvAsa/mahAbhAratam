@@ -41,6 +41,11 @@ title_full = "029 युधिष्ठिरके द्वारा क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said, 'Anger is the slayer of men and is again their prosperor. Know this, O thou possessed of great wisdom, that anger is the root of all prosperity and all adversity. O thou beautiful one, he that suppresseth his anger earneth prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधो हन्ता मनुष्याणां क्रोधो भावयिता पुनः।  
@@ -83,6 +88,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 तदेवाह योऽहीति ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भावस्तस्य इत्यत्र भावः अविनाशः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +102,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man, again, who always giveth way to anger, reapeth adversity from his fierce anger. It is seen in this world that anger is the cause of destruction of every creature. How then can one like me indulge his anger which is so destructive of the world? The angry man commiteth sin. The angry man killeth even his preceptors. The angry man insulteth even his superiors in harsh words. The man that is angry faileth to distinguish between what should be said and what should not. There is no act that an angry man may not do, no word that an angry man may not utter. From anger a man may slay one that deserveth not to be slain, and may worship one that deserveth to be slain. The angry man may even send his own soul to the regions of Yama. Beholding all these faults, the wise control their anger, desirous of obtaining high prosperity both in this and the other world. It is for this that they of tranquil souls have banished wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +133,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How can one like us indulge in it then? O daughter of Drupada, reflecting upon all this, my anger is not excited One that acteth not against a man whose wrath hath been up, rescueth himself as also others from great fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रुद्धः पापं नरः कुर्यात् क्रुद्धो हन्याद् गुरूनपि।  
@@ -133,6 +153,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 तदेवाह क्रुद्ध इति। श्रेयसः श्रेष्ठान् श्रेयोऽपि प्राप्येति वा ल्यब्लोपे पञ्चमीमाश्रित्य व्याख्येयम्॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऽश्रेयाञ्श्रेष्ठः पुष्कलः स्यात्ऽ इत्यभिधानात् श्रेयः श्रेष्ठान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +167,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In fact, he may be regarded to be the physician of the two (viz., himself and angry man).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +233,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If a weak man, persecuted by others, foolishly becometh angry towards men that are mightier than he, he then becometh himself the cause of his own destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं क्रोधं वर्जितं धीरैः कथमस्मद्विधश्चरेत्।  
@@ -243,6 +278,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 अप्रतिक्रुध्यन् त्रायते द्वयोरात्मपरयोः चिकित्सकः दोषापहर्ता ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्वयोः क्रुध्यतः परस्य स्वस्य च चिकित्सकः क्रोधाख्यरोगपरिहारकः । स्वशान्तिं दृष्ट्वा सोऽपि शान्तो गमिष्यतीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -252,6 +292,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in respect of one who thus deliberately throweth away his life, there are no regions hereafter to gain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +318,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 एतदेवाह मूढ इति । बलीयसामुपरि यदि अशक्तिमान् क्लिश्यते क्रुध्यते । तर्हि आत्मानं देहं त्यजति ॥१०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+बलीयसां मनुष्याणाम् इत्यत्र बलीयसां मनुष्याणां आत्मानं त्यजति ददाति । ते बध्नन्तीत्यर्थः ।
 </details>
 </details>
 
@@ -299,6 +349,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 अनात्मनः अजितचित्तस्य । नियमनं कर्तव्यमिति स्मृतम् । अशक्तः क्रोधं जित्वा आत्मानमात्महत्यादोषात् । परं च परहत्यादोषात्त्रायत इत्यर्थः ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनात्मनः मनोजयरहितस्य ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -308,6 +363,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O daughter of Drupada, it hath been said that a weak man should always suppress his wrath. And the wise man also who though presecuted, suffereth not his wrath to be roused, joyeth in the other world--having passed his persecutor over in indifference.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +414,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this reason hath it been said that a wise man, whether strong or weak, should ever forgive his persecutor even when the latter is in the straits. It is for this, O Krishna, that the virtuous applaud them that have conquered their wrath. Indeed, it is the opinion of the virtuous that the honest and forgiving man is ever victorious. Truth is more beneficial than untruth; and gentleness than cruel behaviour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्योर्हि विजयं कृष्णे प्रशंसन्तीह साधवः।  
@@ -374,6 +439,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How can one like me, therefore, even for the purpose of slaying Duryodhana, exhibit anger which hath so many faults and which the virtuous banish from their souls?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +503,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that are regarded by the learned of foresight, as possessed of (true) force of character, are certainly those who are wrathful in outward show only.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु क्रोधं समुत्पन्नं प्रज्ञया प्रतिबाधते ॥ १७ ॥  
@@ -458,6 +533,13 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Men of learning and of true insight call him to be possessed of force of character who by his wisdom can suppress his risen wrath. O thou of fair hips, the angry man seeth not things in their true light.
+
+The man that is angry seeth not his way, nor respecteth persons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +598,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The angry man killeth even those that deserve not to be killed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दाक्ष्यं ह्यमर्षः शौर्यं च शीघ्रत्वमिति तेजसः।  
@@ -572,6 +659,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man of wrath slayeth even his preceptors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधस्त्वपण्डितैः शश्वत् तेज इत्यभिनिश्चितम्।  
@@ -593,6 +685,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 पण्डितैरित्युपहासो मूर्खैरित्यर्थः । अपण्डितैरिति गौडपाठः स्वच्छः । रजः रजोगुणपरिणामः ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत् क्रोधाख्यं वस्तु रजः रजोगुण एव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -602,6 +699,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, the man possessing force of character should ever banish wrath to a distance. The man that is overwhelmed with wrath acquireth not with ease generosity, dignity, courage, skill, and other attributes belonging to real force of character. A man by forsaking anger can exhibit proper energy, whereas, O wise one, it is highly difficult for the angry man to exhibit his energy at the proper time!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +720,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 स्वधर्मान् अपगः अपहाय गच्छतीति तथा द्वितीयाया अलुगार्षः । जातिभ्रष्टात् पतितादपि क्रोधी हीन इत्यर्थः ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्रुद्धः श्रेयान् नेति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -627,6 +734,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ignorant always regard anger as equivalent to energy. Wrath, however hath been given to man for the destruction of the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -643,6 +755,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 सर्वं क्षमार्जवादिकम् अबुद्धीनां मूढैः अतिक्रान्तं लङ्घितम् अनिन्दिते प्रशस्ते विषये क्षमादौ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अतिक्रान्तमबुद्धानाम् इत्यत्र अतिक्रान्तम् अतिक्रमणं यदि यद्यप्यस्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -652,6 +769,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man, therefore, who wisheth to behave properly, must ever forsake anger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +801,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even one who hath abandoned the excellent virtues of his own order, it is certain, indulgeth in wrath (if behaveth properly).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषक्तो ह्यभिषजेदाहन्याद् गुरुणा हतः।  
@@ -693,6 +820,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अभिषक्तः तापितः अभिषजेत्तापयेत् गुरुणापि हतस्तम् आहन्यात् ताडयेत् किमुतान्यमिति भावः एवं विनाशः अधर्मश्च प्रथितो भवेत् ॥२६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अभिपक्तो ह्यभिषजत् इत्यत्र यदा अभिपक्तः वनितादिविषयैः सक्तः सङ्गवान् पुरुषः अभिषजेत् अभितः तेष्वेव सङ्गं कुर्यात्, यदा गुरुणा आहताः पुरुषाः, तानेव आहन्युः ।
 </details>
 </details>
 
@@ -729,6 +861,13 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If fools, of mind without light, transgress in every respect, how, O faultless one, can one like me transgress (like them)? If amongst men there were not persons equal unto the earth in forgiveness, there would be no peace among men but continued strife caused by wrath. If the injured return their injuries, if one chastised by his superior were to chastise his superior in return, the consequence would be the destruction of every creature, and sin also would prevail in the world. If the man who hath ill speeches from another, returneth those speeches afterwards;
+
+if the injured man returneth his injuries: if the chastised person chastiseth in return; if fathers slay sons, and sons fathers and if husbands slay wives, and wives husbands; then, O Krishna, how can birth take place in a world where anger prevaileth so!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्युर्हि पितरः पुत्रान् पुत्राश्चापि तथा पितॄन्।  
@@ -748,6 +887,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For, O thou of handsome face, know that the birth of creatures is due to peace!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -770,6 +914,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 जन्म उत्पत्तिः तत्र हेतुः प्रजानां सन्धिः दम्पत्योः प्रीतिः । शम इति पाठे क्षमा ॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जन्मसिद्धिः कर्मूमौ जन्मनिष्पत्तिः प्रजानां वृद्धिमूलम् अभिवृद्धेर्मूलं हि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -779,6 +928,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the kings also, O Draupadi, giveth way to wrath, his subjects soon meet with destruction. Wrath, therefore, hath for its consequence the destruction and the distress of the people.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -794,6 +948,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तादृशे क्रोधपरे राज्ञि सति क्षिपेरन् नश्येयुः। अभवाय अनैश्वर्याय ॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अभवाय अजननाय । भवाय शोभनाय ।
 </details>
 </details>
 
@@ -830,6 +989,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And because it is seen that there are in the world men who are forgiving like the Earth, it is therefore that creatures derive their life and prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षन्तव्यं पुरुषेणेह सर्वापत्सु सुशोभने।  
@@ -839,6 +1003,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सुशोभने! पुरुषको सभी आपत्तियोंमें क्षमाभाव रखना चाहिये। क्षमाशील पुरुषसे ही समस्त प्राणियोंका जीवन बताया गया है॥३२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्षमा भावो हि भूतानाम् इत्यत्र भावः सद्भावः ।
 </details>
 </details>
 
@@ -865,6 +1034,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 बलीयसा बलवत्तरेण स्वाम्यादिना यथा आक्रुष्टस्ताडितो वाऽशक्तः क्षमते तथा यः प्रभाववानपि क्षमते तस्य लोका इति सार्धश्लोको वाक्यम् ॥३३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रतापवानपि प्रकृष्टतापवानपि यः जितक्रोध इति पूर्वेण सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -874,6 +1048,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O beautiful one, one should forgive under every injury.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -899,6 +1078,13 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It hath been said that the continuation of species is due to man being forgiving. He, indeed, is a wise and excellent person who hath conquered his wrath and who showeth forgiveness even when insulted, oppressed, and angered by a strong person. The man of power who controleth his wrath, hath (for his enjoyment) numerous everlasting regions; while he that is angry, is called foolish, and meeteth with destruction both in this and the other world. O Krishna, the illustrious and forgiving Kashyapa hath, in this respect, sung the following verses in honour of men that are ever forgiving, 'Forgiveness is virtue; forgiveness is sacrifice, forgiveness is the Vedas, forgiveness is the Shruti. He that knoweth this is capable of forgiving everything.
+
+Forgiveness is Brahma; forgiveness is truth; forgiveness is stored ascetic merit; forgiveness protecteth the ascetic merit of the future; forgiveness is asceticism; forgiveness is holiness; and by forgiveness is it that the universe is held together.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -930,6 +1116,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Persons that are forgiving attain to the regions obtainable by those that have preformed meritorious sacrifices, or those that are well-conversant with the Vedas, or those that have high ascetic merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -987,6 +1178,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those that perform Vedic sacrifices as also those that perform the meritorious rites of religion obtain other regions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अति यज्ञविदां लोकान् क्षमिणः प्राप्नुवन्ति च।  
@@ -1037,6 +1233,13 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men of forgiveness, however, obtain those much-adored regions that are in the world of Brahma. Forgiveness is the might of the mighty; forgiveness is sacrifice;
+
+forgiveness is quiet of mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमा तेजस्विनां तेजः क्षमा ब्रह्म तपस्विनाम्।  
@@ -1076,6 +1279,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How, O Krishna, can one like us abandon forgiveness, which is such, and in which are established Brahma, and truth, and wisdom and the worlds? The man of wisdom should ever forgive, for when he is capable of forgiving everything, he attaineth to Brahma. The world belongeth to those that are forgiving; the other world is also theirs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1122,6 +1330,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The forgiving acquire honours here, and a state of blessedness hereafter. Those men that ever conquer their wrath by forgiveness, obtain the higher regions. Therefore hath it been said that forgiveness is the highest virtue.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां मन्युर्मनुष्याणां क्षमयाभिहतः सदा।  
@@ -1146,6 +1359,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those are the verses sung by Kashyapa in respect of those that are everforgiving. Having listened, O Draupadi, to these verses in respect of forgiveness, content thyself!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1172,6 +1390,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Give not way to thy wrath!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहः शान्तनवः शमं सम्पूजयिष्यति।  
@@ -1191,6 +1414,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Our grandsire, the son of Santanu, will worship peace; Krishna, the son of Devaki, will worship peace; the preceptor (Drona) and Vidura called Kshatri will both speak of peace; Kripa and Sanjaya also will preach peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1217,6 +1445,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Somadatta and Yuyutshu and Drona's son and our grandsire Vyasa, every one of them speaketh always of peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1253,6 +1486,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 राजा धृतराष्ट्रः तत्पुत्रो वा दाता दास्यति ॥४९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एतैर्हि राजा इत्यत्र एतैः श्लोकैः शमं प्रति चोद्यमानः अहं शममेव आदास्यामि, न तु क्रोधम् । इयं च बुद्धिः ते लोभात् राज्यलोभात् न नशिष्यति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1264,6 +1502,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ever urged by these towards peace, the king (Dhritarashtra) will, I think, return us our kingdom. If however, he yieldeth to temptation, he will meet with destruction. O lady, a crisis hath come in the history of Bharatas for plunging them into calamity! This hath been my certain conclusion from some time before! Suyodhana deserveth not the kingdom. Therefore hath he been unable to acquire forgiveness. I, however, deserve the sovereignty and therefore is it that forgiveness hath taken possession of me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1284,6 +1527,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 
 नार्हति राज्यमिति शेषः तत्र हेतुः इतीति । एवम् उक्तरीत्या ॥५१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सुयोधनो नार्हति इत्यत्र नार्हति अनुजत्वादराज्यं नार्हतीति हेतोः सुयोधनः एवं मद्वत् क्षमाम् न विन्दति । तस्य राज्यस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1293,6 +1541,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Forgiveness and gentleness are the qualities of the self-possessed. They represent eternal virtue. I shall, therefore, truly adopt those qualities."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -43,6 +43,11 @@ title = "22 यं लब्ध्वा"
 (Atman)' by 'the mind (Atman)' one is delighted by the self and indifferent to all other objects; and where, through Yoga, one 'knows',
 i.e., experiences that infinite happiness which can be grasped only by the 'intellect' contemplating on the self, but is beyond the grasp of the senses; where, remaining in that Yoga, one does not 'swerve from that state,' because of the overwhelming happiness that state confers; having gained which, he desires for it alone, even when he is awakened from Yoga, and does not hold anything else as a gain; where one is not moved even by 'the heaviest sorrow' caused by any berevaement like that of a virtuous son - let him know that disunion from all union with pain, i.e., which forms the opposite of union with pain, is called by the term Yoga. This Yoga must be practised with the determination of its nature as such from the beginning with a mind free from despondency, i.e., with zestful exaltation.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That, which gained, no other is considered a footnote{Śrī Bhāgavata, III-24-44, gives another illustration: 'Praṣāntormir iva udadhiḥ; meaning: like the ocean with its waves subsided.} higher gain; that, wherein harboured, no affliction, ever so heavy, can agitate one;'
+</details>
 </details>
 
 </div>
@@ -115,9 +120,29 @@ gets withdrawn,' (20) etc.-
 क्षुद्रेणेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २२</summary>
 
 यमिति। यं लब्ध्वा ततोऽधिकमपरं लाभं न च मन्यते, यस्मिन् स्थितो गुरुणा दुःखेनापि न विचाल्यते। लभ्यत इति लाभः प्राप्यं वस्तु॥२२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When, having obtained it, he thinks no other acquisition superior to it; when, therein established, he is not moved even by a great pain;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच यमिति । आत्मसाक्षात्कार एव परमो लाभस्तल्लब्धेरसाधारणकारणं योगसिद्धिरपि परमलाभ एवेति मत्वा । यमिति कार्यकारणयोरभेदेन निर्देशः । सदानन्दैकरसस्यात्मन उपलब्धेः परमकारणं यं निर्विकल्पकसमाधिं तत्कार्यमात्मलाभं च लब्ध्वा योगारूढो यतिः कचित्प्राप्तमपरमनात्मविषयकं लाभं ततः सर्वस्य ब्रह्ममात्रोपलम्भकनिर्विकल्पकसमाधेस्तत्फलादात्मलाभादधिकमुत्कृष्टं न मन्यते । आत्मव्यतिरिक्तस्य सर्वस्यापि पदार्थस्य मायिकत्वेनासत्त्वात्तुच्छत्वात्सोपद्रवत्वादुःखबीजत्वान्मिथ्यात्वाच्च धर्मादेर्लाभं सन्तो न लाभाय मन्यन्त इत्यर्थः । ननु ब्रह्मविष्ण्वादिलोकप्राप्तिस्तु विदुषो लाभ एवेति चेन्न, सत्यलोकवैकुण्ठादेरपि मायिकत्वेनोक्तदोषवत्तया मिथ्यात्वाविशेषात्तल्लाभस्तत्स्वामित्वलाभोप्यलाभ एव भवति । ऽआत्मलाभान्न परं विद्यतेऽ इति स्मृत्यैवात्मलाभातिरिक्तलाभस्य लाभत्वनिषेधान्नित्यनिरतिशयानन्दरूपस्यात्मन एव लाभो लाभाय भवति । तस्माद्ब्रह्मसच्चिदात्मसाक्षात्कारकरणत्वादमुमेव योगं परमं लाभं मन्यते न ततोऽन्यं लाभमित्यर्थः । किंच यस्मिन् यस्यामन्तःकरणपरिपाकविशेषावस्थायां स्थितः बाह्यमाभ्यन्तरं च विस्मृत्य सद्भावापन्नया वृत्त्या पूर्णानन्दैकरसब्रह्मरूपेण संस्थितो ब्रह्मविद्यतिः गुरुणा खड्गपातादिजनितेनान्येन वाऽध्यात्मिकेन महता दुःखेन न विचाल्यते स्वरूपाच्चालयितुं न शक्यते । बाह्याभ्यन्तरविक्षेपशतैर्विपरीतभावं गमयितुं न शक्यत इत्यर्थः ।  
+योगस्य लक्षणान्युक्त्वाऽधुनोक्तलक्षणवन्तं योगं विजानीयादित्याह--
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यमिति । स्वज्ञानमहाराजबलेन स्वापहारित्वेन प्रसिद्धं स्वाज्ञानतस्करं निर्मूल्य तन्मुषितं स्वात्मलाभं यं पुनर्लब्ध्वा ततो ऽधिकतरमपरं लाभं न मन्यते,  
+ऽब्रह्मात्मलाभादपरं विद्यते न जगत्त्रये । येन विस्मृत्य निखिलं स्वाराज्ये सुखमश्नुते ॥ ऽ  
+इति स्मृतेः । नष्टद्रव्यलाभादपरं तुष्टिहेतुः किमन्यदस्ति ? तस्यैव निरतिशयानन्दत्वेन स्वेतरविस्मारकत्वात् । एवं परमसुखपरवशत्वेन यस्मिन्नसंप्रज्ञातसमाधौ स्थितो योगी गुरुणा दुःखेन शीतोष्णसुखदुःखादिना आध्यात्मिकादिना वा शस्त्रपातेन वा ऽपि न विचाल्यते । स्वेतरगुरुलघुसुखदुःखाभावेन स्वस्वरूपान्न कदाचिदपि प्रच्यवत इत्यर्थः ।  
+यत्रोपरमत इत्यारभ्य यो ऽयमसंप्रज्ञातसमाधियोगः प्रतिपादितः तमेव योगमुपसंहरति—
 </details>
 </details>
 
@@ -136,6 +161,11 @@ gets withdrawn,' (20) etc.-
 ॥6.21 6.22॥ तत्त्वतस्तद्भावात् ब्रह्मत्वादिति प्रमाणविरुद्धं व्याख्यानं
 व्यावर्तयितुमाह **तत्त्वत** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+(That state), having attained which he does not regard any other gain to be superior to it, and, being established in which he is not shaken by misery, however great it be;
+</details>
 </details>
 
 </div>
@@ -144,12 +174,19 @@ gets withdrawn,' (20) etc.-
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/purANam_vaiShNavam/mahAbhAratam/06-bhIShma-parva/02-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/mUlam/06_Atma-saMyama-yogaH_a/23_taM_vidyAd.md"></div>
+
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.20 See Comment under 6.23
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः ।  
+यस्मिन् स्थितो न दुःखेन गुरुणापि विचाल्यते ॥ २३ ॥
 </details>
 </details>
 

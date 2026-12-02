@@ -29,6 +29,11 @@ title_full = "312 पानी लानेके लिये गये हु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said, "There is no limit to calamities. Nor is it possible to ascertain either their final or efficient cause. It is the Lord of justice alone who distributeth the fruits of both virtue and vice.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापदामस्ति मर्यादा न निमित्तं न कारणम्।  
@@ -51,6 +56,11 @@ _युधिष्ठिर बोले—_ भैया! आपत्ति�
 
 नापदामिति । निमित्तं फलं धर्मः प्रारब्धरूपस्तु अर्थं फलं सुखदुःखरूपं विभजति ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न निमित्तं न कारणम् इत्यत्र दृष्टं निमित्तकारणं उपादानकारणं च । किन्त्वदृष्टमेव कारणमित्याह धर्म इति । अधर्मस्याप्युपलक्षणमेतत् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _युधिष्ठिर बोले—_ भैया! आपत्ति�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon Bhima said, 'Surely, this calamity hath befallen us, because I did not slay the Pratikamin on the very spot, when he dragged Krishna as a slave into the assembly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -81,6 +96,11 @@ _भीमसेनने कहा—_ जब प्रातिकामीक
 
 प्रेष्यवत् प्रेष्यामिव ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रातिकाम्येन यत् इत्यत्र यत् यदा प्रेष्यवत् कृता ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +115,11 @@ _भीमसेनने कहा—_ जब प्रातिकामीक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arjuna said, 'Surely, this calamity hath befallen us because I resented not those biting words piercing the very bones, uttered by the Suta's son!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +145,11 @@ _अर्जुन बोले—_ सूतपुत्र कर्णके
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sahadeva said, 'Surely, O Bharata, this calamity hath befallen us because I did not slay Sakuni when he defeated thee at dice!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +178,11 @@ _सहदेवने कहा—_ भारत! जब शकुनिने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Then king Yudhishthira addressed Nakula saying, 'Do thou, O son of Madri, climb this tree and look around the ten points of the horizon. Do thou see whether there is water near us or such trees as grow on watery grounds! O child, these thy brothers are all fatigued and thirsty.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा नकुलं वाक्यमब्रवीत्।  
@@ -170,6 +205,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon saying, 'So be it,' Nakula speedily climbed up a tree, and having looked around, said unto his eldest brother, 'O king, I see many a tree that groweth by the water-side, and I hear also the cries of cranes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलस्तु तथेत्युक्त्वा शीघ्रमारुह्य पादपम्।  
@@ -190,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, without doubt, water must be somewhere here.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यामि बहुलान् राजन् वृक्षानुदकसंश्रयान्।  
@@ -209,6 +254,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words, Kunti's son Yudhishthira, firm in truth, said, 'O amiable one, go thou and fetch water in these quivers!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +285,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying, 'So be it,' at the command of his eldest brother Nakula quickly proceeded towards the place where there was water and soon came upon it. And beholding a crystal lake inhabited by cranes he desired to drink of it, when he heard these words from the sky, 'O child, do not commit this rash act! This lake hath already been in my possession.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +348,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, O son of Madri, first answer my questions and then drink of this water and take away (as much as thou requirest).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा तात साहसं कार्षीर्मम पूर्वपरिग्रहः।  
@@ -308,6 +368,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 
 साहसं जलपानरूपम् । परिग्रहो नियमः यो मत्प्रश्नान्वदेत् स एव इतः पयः पिबेत् हरेद्वेति॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मम पूर्वपरिग्रह इत्यत्र पूर्वं पूर्वमारभ्य इदं जलं परिगृह्यत इति व्युत्पत्त्या मम परिग्रहः मदधीनम् । प्रश्नानु माद्रेय इत्यत्र प्रश्नानु प्रश्नानामुत्तरदानान्तरम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -317,6 +382,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nakula, however, who was exceedingly thirsty, disregarding these words, drank of the cool water, and having drunk of it, dropped down dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +408,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O represser of foes, seeing Nakula's delay, Yudhishthira the son of Kunti said unto Sahadeva, the heroic brother of Nakula, 'O Sahadeva, it is long since our brother, he who was born immediately before thee, hath gone from hence! Do thou, therefore, go and bring back thy uterine brother, together with water.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिरायमाणे नकुले कुन्तीपुत्रो युधिष्ठिरः।  
@@ -357,6 +432,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this, Sahadeva, saying, 'So be it,' set out in that direction; and coming to the spot, beheld his brother lying dead on the ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +484,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And afflicted at the death of his brother, and suffering severely from thirst, he advanced towards the water, when these words were heard by him, 'O child, do not commit this rash act! This lake hath already been in my possession.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातृशोकाभिसंतप्तस्तृषया च प्रपीडितः ।  
@@ -423,6 +508,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+First answer my question, and then drink of the water and take away as much as thou mayst require.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +534,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sahadeva, however, who was extremely thirsty, disregarding these words, drank of the water, and having drunk of it, dropped down dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादृत्य तु तद् वाक्यं सहदेवः पिपासितः।  
@@ -463,6 +558,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Yudhishthira, the son of Kunti, said unto Vijaya, 'It is long since, O Vibhatsu, that thy two brothers have gone, O represser of foes! Blessed be thou! Do thou bring them back, together with water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -490,6 +590,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art, O child, the refuge of us all when plunged in distress!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ चैवानय भद्रं ते पानीयं च त्वमानय।  
@@ -509,6 +614,13 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, the intelligent Gudakesa, taking his bow and arrows and also his naked sword, set out tor that lake of waters. And reaching that spot, he whose car was drawn by white steeds beheld those tigers among men, his two younger brothers who had come to fetch water, lying dead there.
+
+And seeing them as if asleep, that lion among men, exceedingly aggrieved, raised his bow and began to look around that wood. But he found none in that mighty forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +661,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, being fatigued, he who was capable of drawing the bow by his left hand as well, rushed in the direction of the water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +709,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as he was rushing (towards the water), he heard these words from the sky, 'Why dost thou approach this water? Thou shalt not be able to drink of it by force. If thou, O Kaunteya, can answer the question I will put to thee, then only shalt thou drink of the water and take away as much as thou requirest, O Bharata!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिधावंस्ततो वाक्यमन्तरिक्षात् स शुश्रुवे।  
@@ -622,6 +744,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus forbidden, the son of Pritha said, 'Do thou forbid me by appearing before me! And when thou shalt be sorely pierced with my arrows, thou wilt not then again speak in this way!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वारितस्त्वब्रवीत् पार्थो दृश्यमानो निवारय।  
@@ -647,6 +774,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said this, Partha covered all sides with arrows inspired by mantras. And he also displayed his skill in shooting at an invisible mark by sound alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततः पार्थः शरैरस्त्रानुमन्त्रितैः।  
@@ -667,6 +799,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, sorely afflicted with thirst, he discharged barbed darts and javelins and iron arrows, and showered on the sky innumerable shafts incapable of being baffled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -700,6 +837,13 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, the invisible Yaksha said, 'What need of all this trouble, O son of Pritha? Do thou drink only after answering my questions!
+
+If thou drink, however, without answering my questions, thou shalt die immediately after.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं विघातेन ते पार्थ प्रश्नानुक्त्वा ततः पिब ॥ ३१ ॥  
@@ -722,6 +866,11 @@ _यक्ष बोला—_ पार्थ! इस प्रकार प्
 
 विधानेन यत्नेन ॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किं विद्या वै न त इत्यत्र हे पार्थ तव विद्या न किम् । ॥ इति त्रिशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -731,6 +880,11 @@ _यक्ष बोला—_ पार्थ! इस प्रकार प्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, Pritha's son Dhananjaya capable of drawing the bow with his left hand as well, disregarding those words, drank of the water, and immediately after dropped down dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -765,6 +919,11 @@ _यक्ष बोला—_ पार्थ! इस प्रकार प्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And (seeing Dhananjaya's delay) Kunti's son Yudhishthira addressed Bhimasena, saying, 'O represser of foes, it is a long while that Nakula and Sahadeva and Vibhatsu have gone to fetch water, and they have not come yet, O Bharata! Good betide thee! Do thou bring them back, together with water!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीद् भीमसेनं कुन्तीपुत्रो युधिष्ठिरः ॥ ३३ ॥  
@@ -796,6 +955,11 @@ _यक्ष बोला—_ पार्थ! इस प्रकार प्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon saying, 'So be it,' Bhimasena set out for that place where those tigers among men, his brothers, lay dead. And beholding them, Bhima afflicted though he was with thirst, was exceedingly distressed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तथेत्युक्त्वा तं देशं प्रत्यपद्यत ॥ ३५ ॥  
@@ -826,6 +990,13 @@ _यक्ष बोला—_ पार्थ! इस प्रकार प्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that mighty armed hero thought all that to have been the act of some Yaksha or Rakshasa. And Pritha's son Vrikodara thought, 'I shall surely have to fight today. Let me, therefore, first appease my thirst.' Then that bull of the Bharata race rushed forward with the intention of drinking. Thereupon the Yaksha said, 'O child, do not commit this rash act! This lake hath already been in my possession. Do thou first answer my questions, and then drink and take away as much water as thou requirest!'"
+
+Vaisampayana continued, "Thus addressed by that Yaksha of immeasurable energy, Bhima, without answering his questions, drank of the water. And as soon as he drank, he fell down dead on the spot. Then thinking that his brothers had left him long since, Yudhishthira waited for some time. And the king said unto himself again and again, 'Why is it that the two sons of Madri are delaying? And why doth the wielder also of the Gandiva delay? And why doth Bhima too, endued with great strength, delay? I shall go to search for them!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -874,6 +1045,11 @@ _यक्ष बोला—_ तात! पानी पीनेका सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And resolved to do this, the mighty-armed Yudhishthira then rose up, his heart burning in grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तदा भीमो यक्षेणामिततेजसा ।  
@@ -901,6 +1077,11 @@ _यक्ष बोला—_ तात! पानी पीनेका सा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that bull among men, the royal son of Kunti thought within himself. 'Is this forest under some malign influence? Or, is it infested by some wicked beasts? Or, have they all fallen, in consequence of having disregarded some mighty being? Or, not finding water in the spot whither those heroes had first repaired, they have spent all this time in search through the forest? What is that reason for which those bulls among men do not come back?' And speaking in this strain, that foremost of monarchs, the illustrious Yudhishthira, entered into that mighty forest where no human sound was heard and which was inhabited by deer and bears and birds, and which was adorned with trees that were bright and green, and which echoed with the hum of the black-bee and the notes of winged warblers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -950,6 +1131,11 @@ _यक्ष बोला—_ तात! पानी पीनेका सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As he was proceeding along, he beheld that beautiful lake which looked as if it had been made by the celestial artificer himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गच्छन् कानने तस्मिन्‌ हेमजालपरिष्कृतम्।  
@@ -976,6 +1162,11 @@ _यक्ष बोला—_ तात! पानी पीनेका सा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was adorned with flowers of a golden hue and with lotuses and Sindhuvars. And it abounded with canes and Ketakas and Karaviras and Pippalas, and fatigued with toil, Yudhishthira saw that tank and was struck with wonder."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "18 द्रुपदो द्रौपदेयाश्च"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Drupada and the Draupadeyāḥ, Saubhadra the mighty-armed, all, O Lord of Earth (Dhṛitarāshtra)! each his conch-shell, sounded.
+</details>
 </details>
 
 </div>
@@ -102,9 +107,30 @@ starts from 2.10.
 धृतराष्ट्र स्थिरो भूत्वा शृण्वित्यभिप्रायः। सुगममन्यत्।
 </details>
 
+
 <details><summary>रामरायः - १८</summary>
 
 **द्रुपद इति**। हे **पृथिवी-पते**! काश्य्-आदयः सर्वशः पृथक्-पृथक् शङ्खान् दध्मुः ॥१७, १८॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Drupada and the sons of Draupadî, O lord of earth, and the son of Subhadrâ, of mighty arms, all together blew their respective conches.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+द्रुपद इति । द्रुपदो द्रौपदेयाश्च महाबाहुराजानुबाहुः सौभद्रश्च निरुक्ता योधाः सर्वशः पृथक्पृथक् शङ्खान्दध्मुः प्रत्येकं पूरयामासुरित्यर्थः १८
+
+किंच स इति । पाञ्चजन्यदेवदत्तपौण्ड्रादिमहाशङ्खेभ्यः समुत्पन्नो यो घोषो महाध्वनिः स सर्वशङ्खनिनादैस्तुमुलः संकीर्णो भूत्वा नभ आकाशं चकाराद्दिशः सर्वाः पृथिवीं चकारात्पर्वतबिलानि व्यनुनादयन् स्वस्वनादानुरूपं प्रतिध्वनयन् तद्ध्वनिना संभूय स्वयं धार्तराष्ट्राणाम् । अत्र संबन्धार्थोऽण्प्रत्ययः । धृतराष्ट्रस्य पुत्राः पौत्राः सैनिकाश्च सर्वे धार्तराष्ट्राः तेषां हृदयानि हृदयस्थकालखण्डान्यदारयदद्विदालतवान् । तेन नादेन भग्नहृदया जाता इत्यर्थः ।  
+ऽतद्यथेह कर्मचितो लोकः क्षीयतेऽ, ऽसस्यमिव मर्त्यः पच्यते सस्यमिवाजायते पुनःऽ, ऽअष्टादशोक्तमवरं येषु कर्मऽ, ऽएतच्छ्रेयो येऽभिनन्दन्ति मूढा जरामृत्युं ते पुनरेवापियन्तिऽ, ऽश्वोभावा मर्त्यस्य यदन्तकैतत्ऽ, ऽपराचः कामाननुयन्ति बालाःऽ इति, ऽकर्मणा पितृलोको विद्यया देवलोकःऽ इति, ऽअन्धं तमः प्रविशन्ति येऽविद्यामुपासते । ततो भूय इव ते तमो य उ विद्याया रताःऽ इत्यादिश्रुतिभिः, ऽजातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य चऽ, ऽमोघाशा मोघकर्माणःऽ, ऽक्षीणे पुण्ये मर्त्यलोकं विशन्तिऽ इत्यादिस्मृतिभिश्च जन्यत्वदृश्यत्वाद्युक्तिभिश्चापि पण्डितस्य मोक्षैककामिनः स्वेन यष्टव्येदेवानां तदुद्देशेन क्रियमाणकर्मणां तत्फलानां च विचारः सम्यक्कर्तव्य इति सूचयितुमर्जुनस्य परमार्थिनः कर्तव्यं योद्धव्यं योद्धॄणां युद्धक्रियायास्तत्फलस्य च विचारं तदुदितवैराग्यं च प्रतिपादयितुमिदं प्रकरणमारभ्यते—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+काश्य इति । हे पृथिवीपते महीपते धृतराष्ट्र । काश्यादिसौभद्रान्तानां परमेष्वासत्वादि विशेषणचतुष्टयं प्रत्येकं संबध्यते । ऽपरेरधृष्यशरधिः परमेष्वास उच्यते ॥ एकादश सहस्राणि धन्विनां यस्तु योधयेत् । शस्त्रशास्त्रप्रवीणश्च स महारथ उच्यते ॥ अमितान्योधयेद्यस्तु स प्रोक्तो ऽतिरथो᳙ महान् । रथेनैकेन योद्धा चेत्स वा अर्धरथो मतः । प्रतिपक्षापृष्ठदर्शी स भवेदपराजितः ॥  
+विष्णुतद्भक्तपूजायां स्वाश्रमोचितकर्मणि । दाने च शौण्डौ यद्वाहू स महाबाहुरुच्यते ॥ ’ इति राजधर्मे । एवंविशेषणविशिष्टा मया परिगणिताः काश्यादयो राजानः तदन्ये च पृथक्पृथक् शङ्खान्दध्मुरित्यर्थः ॥ १७, १८ ॥  
+स शङ्खनादसमूहस्त्वदीयानां भयावह आसीदित्याह—
 </details>
 </details>
 
@@ -124,6 +150,11 @@ starts from 2.11.
 ॥1.18॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Drupada, and the sons of Draupadi, O Lord of earth, Saubhadra the mighty-armed, all separately blew their conches.
+</details>
 </details>
 
 </div>
@@ -139,6 +170,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सौभद्रश्च महाबाहुः शंखान्दध्मुः पृथक् पृथक् ।  
+स घोषो धार्तराष्ट्राणां हृदयाणि व्यदारयत् ॥ १९ ॥
 </details>
 </details>
 
@@ -212,6 +249,11 @@ starts from 2.11.
 all; पृथिवीपते O Lord of the earth; सौभद्रः the son of Subhadra
 (Abhimanyu); च and महाबाहुः the mightyarmed; शङ्खान् conches; दध्मुः
 blew; पृथक् पृथक् separately.Commentary This blowing of conches announced the commencement of the battle.
+</details>
+
+<details><summary>Telang</summary>
+
+And the king of Kâsî, too, who has an excellent bow, and Sikhandin, the master of a great car, and Dhrishtadyumna, Virâta, and the unconquered Sâtyaki, and Drupada, and the sons of Draupadî, and the son of Subhadrâ, of mighty arms, blew conchs severally from all sides, O king of the earth!
 </details>
 </details>
 

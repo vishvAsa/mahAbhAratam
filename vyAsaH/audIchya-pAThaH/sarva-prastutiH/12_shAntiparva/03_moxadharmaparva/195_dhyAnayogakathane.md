@@ -29,6 +29,11 @@ title_full = "195 ध्यानयोगका वर्णन"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'I shall now, O son of Pritha, discourse to thee upon the four kinds of yoga meditation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त वक्ष्यामि ते पार्थ ध्यानयोगं चतुर्विधम्।  
@@ -73,6 +78,11 @@ _भीष्मजी कहते हैं—_ कुन्तीनन्द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The great Rishis, obtaining a knowledge of the same, attain to eternal success even here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +142,11 @@ _भीष्मजी कहते हैं—_ कुन्तीनन्द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Great Rishis gratified with knowledge, with hearts set upon Emancipation, and conversant with yoga, act in such a way that their yoga meditation may get on properly. These, O son of Pritha, being freed from the faults of the world, never come back (for rebirth). Liberated from liability to rebirth, they live in their original Soul-state. Freed from the influence of all pairs of opposites (such as heat and cold, joy and sorrow, etc.), ever existing in their own (original) state, liberated (from attachments), never accepting anything (in gift), they live in places free from the companionship of wives and children, without others with whom disputes may arise, and favourable to perfect tranquillity of heart. There such a person, restraining speech, sits like a piece of wood, crushing all the senses, and with mind undividedly united by the aid of meditation (with the Supreme Soul). He has no perception of sound through the ear; no perception of touch through the skin; no perception of form through the eye; no perception of taste through the tongue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दं न विन्देच्छ्रोत्रेण स्पर्शं त्वचा न वेदयेत्।  
@@ -160,6 +175,11 @@ _भीष्मजी कहते हैं—_ कुन्तीनन्द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He has no perception also of scents through the organ of smell.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +332,11 @@ _भीष्मजी कहते हैं—_ कुन्तीनन्द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Immersed in yoga, he would abandon all things, rapt in meditation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिर्वेदो गतक्लेशो गततन्द्रिरमत्सरी ।  
@@ -394,6 +419,11 @@ _भीष्मजी कहते हैं—_ कुन्तीनन्द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of great energy of mind, he has no desire for anything that excites the five senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पांसुभस्मकरीषाणां यथा वै राशयश्चिताः।  
@@ -452,6 +482,11 @@ _भीष्मजी कहते हैं—_ कुन्तीनन्द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wise man, withdrawing his five senses into the mind, should then fix the unstable mind with the five senses (into the Intellect).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत्पुरुषकारेण न च दैवेन केनचित्।  
@@ -479,6 +514,17 @@ _भीष्मजी कहते हैं—_ कुन्तीनन्द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of patience, the yogin should fix his mind which always wanders (among worldly objects), so that his five gates (under the influence of training) may be made stable in respect of things that are themselves unstable. He should, in the firmament of the heart, fix his mind into the path of meditation, making it independent of the body or any other refuge. I have spoken of the path of meditation as the first, since the yogin has first to crush his senses and the mind (and direct them to that path). The mind, which constitutes the sixth, when thus restrained, seeks to flash out like the capricious and flighty lightning moving in frolic among the clouds. As a drop of water on a (lotus) leaf is unstable and moves about in all directions, even so becomes the yogin's mind when first fixed on the path of meditation. When fixed, for a while the mind stays in that path. When, however, it strays again into the path of the wind, it becomes as flighty as the wind. The person conversant with the ways of yoga-meditation, undiscouraged by this, never regarding the loss of the toil undergone, casting aside idleness and malice, should again direct his mind to meditation. Observing the vow of silence, when one begins to set his mind on yoga, then discrimination, knowledge, and power to avoid evil, are gained by him. Though feeling annoyed in consequence of the flightiness of his mind, he should fix it (in meditation). The yogin should never despair, but seek his own good. As a heap of dust or ashes; or of burnt cow-dung, when drenched with water, does not seem to be soaked, indeed, as it continues dry if drenched partially, and requires incessant drenching before it becomes thoroughly soaked, even thus should the yogin gradually control all his senses. He should gradually withdraw them (from all objects). The man that acts in this way succeeds in controlling them. One, O Bharata, by oneself directing one's mind and senses to the path of meditation, succeeds in bringing them under perfect control by steadfast yoga. The felicity that he feels who has succeeded in controlling his mind and senses is such that its like can never be obtained through Exertion or Destiny. United with such felicity, he continues to take a pleasure in the act of meditation. Even in this way yogins attain to Nirvana which is highly blessed.'" [^g12_12_195_1_n1] [^g12_12_195_1_n2] [^g12_12_195_1_n3]
+
+[^g12_12_195_1_n1]: The soul-state is the state of purity. One falls away from it in consequence of worldly attachments. One may recover it by yoga which aids one in liberating oneself from those attachments.
+
+[^g12_12_195_1_n2]: The three words used here are vichara, viveka, and vitarka. They are technical terms implying different stages of progress in yoga. The commentator explains them at length.
+
+[^g12_12_195_1_n3]: Everything that man has is the product of either exertion or destiny; of exertion, that is, as put forth in acts, and destiny as dependent on the acts of a past life or the will of the gods or pure chance. Yoga felicity is unattainable through either of these two means.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

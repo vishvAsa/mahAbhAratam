@@ -35,6 +35,13 @@ title_full = "146 विदुरके भेजे हुए खनकद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Jatugriha Parva continued)
+
+"Vaisampayana continued, 'A friend of Vidura's, well-skilled in mining, coming unto the Pandavas, addressed them in secret, saying, 'I have been sent by Vidura and am a skilful miner. I am to serve the Pandavas. Tell me what I am to do for ye. From the trust he reposeth in me Vidura hath said unto me, 'Go thou unto the Pandavas and accomplish thou their good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरस्य सुहृत् कश्चित् खनकः कुशलो नरः।  
@@ -61,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What shall I do for you?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Purochana will set fire to the door of thy house on the fourteenth night of this dark fortnight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णपक्षे चतुर्दश्यां रात्रावस्यां पुरोचनः।  
@@ -117,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To burn to death those tigers among men, the Pandavas, with their mother, is the design of that wicked wretch, the son of Dhritarashtra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मात्रा सह प्रदग्धव्याः पाण्डवाः पुरुषर्षभाः।  
@@ -136,6 +158,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Pandu, Vidura also told thee something in the Mlechchha tongue to which thou also didst reply in same language. I state these particulars as my credentials.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +191,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, Yudhishthira, the truthful son of Kunti replied, 'O amiable one, I now know thee as a dear and trusted friend of Vidura, true and ever devoted to him. There is nothing that the learned Vidura doth not know.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच तं सत्यधृतिः कुन्तीपुत्रो युधिष्ठिरः।  
@@ -191,6 +223,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As his, so ours art thou. Make no difference between him and us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा तस्य तथा नस्त्वं निर्विशेषा वयं त्वयि।  
@@ -206,6 +243,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 यथा वयं तस्य तथा भवतश्च पालनीयाः । अतोस्मान्यथा कविः पालयति तथा त्वमपि पालयेत्यर्थः ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भवितास्मो यथा तस्य इत्यत्र तस्य विदुरस्य वयं यथा भवितास्मः भविष्यामः । कविः स विदुरः यथा अस्मान् पालयति तथा स्मान् त्वं पालयेति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -215,6 +257,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We are as much thine as his. O, protect us as the learned Vidura ever protecteth us. I know that this house, so inflammable, hath been contrived for me by Purochana at the command of Dhritarashtra's son. That wicked wretch commanding wealth and allies pursueth us without intermission.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +288,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O, save us with a little exertion from the impending conflagration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पापः कोषवांश्चैव ससहायश्च दुर्मतिः।  
@@ -266,6 +318,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If we are burnt to death here, Duryodhana's most cherished desire will be satisfied. Here is that wretch's well-furnished arsenal. This large mansion hath been built abutting the high ramparts of the arsenal without any outlet.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +352,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But this unholy contrivance of Duryodhana was known to Vidura from the first, and he it was who enlightened us beforehand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समृद्धमायुधागारमिदं तस्य दुरात्मनः ।  
@@ -321,6 +383,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The danger of which Kshattri had foreknowledge is now at our door. Save us from it without Purochana's knowledge thereof.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +424,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 परिखा प्राकारपरिधिभूतो गर्तः ताम् । नाम प्रसिद्धम् । उत्किरन्परिखापरिष्कारव्याजेन बिलान्मृदम् उत्किरन् बहिः क्षिपन् महाबिलं सुरङ्गाख्यं चकार ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परिघामुत्किरन्नाम इत्यत्र नाम लोकप्रसिद्ध्या परिखाम् उत्किरन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -366,6 +438,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On hearing these words, the miner said, 'So be it,' and carefully beginning his work of excavation, made a large subterranean passage. And the mouth of that passage was in the centre of that house, and it was on a level with the floor and closed up with planks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +459,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 मध्येन मध्यतः ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मध्ये नातिमहन्मुखम् इत्यत्र नातिमहत् सूक्ष्मं मुखं गुहामुखं चक्रे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -395,6 +477,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mouth was so covered from fear of Purochana, that wicked wretch who kept a constant watch at the door of the house. The Pandavas used to sleep within their chambers with arms ready for use, while, during the day, they went a-hunting from forest to forest. Thus, O king, they lived (in that mansion) very guardedly, deceiving Purochana by a show of trustfulness and contentment while in reality they were trustless and discontented. Nor did the citizens of Varanavata know anything about these plans of the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +513,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In fact, none else knew of them except Vidura's friend, that good miner.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

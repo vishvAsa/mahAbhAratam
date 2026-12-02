@@ -66,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शिष्यात् समानीय आचार्योऽर्थमचोदयत्।  
@@ -113,6 +118,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 पञ्चालराजं द्रुपदं गृहित्वा रणमूर्धनि।  
 पर्यानयत भद्रं वः सा स्यात्परमदक्षिणा॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+राजा बभूव पाञ्चाल इत्यत्र पाञ्चालः पृष(द)तनामको द्रुपदपिता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -147,6 +157,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Beholding the Pandavas and the son of Dhritarashtra accomplished in arms, Drona thought the time had come when he could demand the preceptorial fee. And, O king, assembling his pupils one day together, the preceptor Drona asked of them the fee, saying, 'Seize Drupada, the king of Panchala in battle and bring him unto me. That shall be the most acceptable fee.' Those warriors then answering, 'So be it', speedily mounted up on their chariots, and for bestowing upon their preceptor the fee he had demanded, marched out, accompanied by him. Those bulls among men, smiting the Panchalas on their way, laid siege to the capital of the great Drupada. And Duryodhana and Karna and the mighty Yuyutsu, and Duhsasana and Vikarna and Jalasandha and Sulochana,--these and many other foremost of Kshatriya princes of great prowess, vied with one another in becoming the foremost in the attack. And the princes, riding in first class chariots and following the cavalry, entered the hostile capital, and proceeded along the streets.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभिजग्मुः पञ्चालान् निघ्नन्तस्ते नरर्षभाः।  
@@ -160,6 +175,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर दुर्योधन, कर्ण, महाबली युयुत्सु, दुःशासन, विकर्ण, जलसंध तथा सुलोचन—ये और दूसरे भी बहुत-से महापराक्रमी नरश्रेष्ठ क्षत्रियशिरोमणि राजकुमार ‘पहले मैं युद्ध करूँगा, पहले मैं युद्ध करूँगा’ इस प्रकार कहते हुए पंचालदेशमें जा पहुँचे और वहाँके निवासियोंको मारते-पीटते हुए महाबली राजा द्रुपदकी राजधानीको भी रौंदने लगे॥५—७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+व्यत्ययात् सुतकारणात् इत्यत्र व्यत्ययात्, विशेषेण अत्ययात् गतोऽभूत् ।
 </details>
 </details>
 
@@ -187,6 +207,12 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 ततो वरराथारूढाः कुमाराः सादिभिः सह।  
 प्रविश्य नगरं सर्वे राजमार्गमुपाययुः॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+बुद्ध्वा तयोर्बलं बुद्धिं कनीयांसमुपह्वर इत्यत्र तयोः याजोपयाजयोर्मध्ये बलं तपोबलं बुद्धिं च बुद्ध्वा कनीयांसं उपयाजं उपह्वरे रहसि ।  
+तस्यां च विलपन्त्यां वै इत्यत्र विशेषेण लपन्त्यां, पुनः पुनः क्रीडन्त्यां च सत्याम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -196,6 +222,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Meanwhile, the king of Panchala, beholding that mighty force and hearing its loud clamour, came out of his palace, accompanied by his brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +247,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though king Yajnasena was well-armed, the Kuru army assailed him with a shower of arrows, uttering their war-cry.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +283,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yajnasena, however, not easy to be subdued in battle, approaching the Kurus upon his white chariot, began to rain his fierce arrows around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +333,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Before the battle commenced, Arjuna, beholding the pride of prowess displayed by the princes, addressed his preceptor, that best of Brahmanas, Drona, and said, 'We shall exert ourselves after these have displayed their prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +398,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 राजा द्रुपदने कौरवोंको देखकर उनपर सब ओरसे धावा बोल दिया और बाणोंका बड़ा भारी जाल-सा बिछाकर कौरव-सेनाको मूर्च्छित कर दिया। युद्धमें फुर्ती दिखानेवाले राजा द्रुपद रथपर बैठकर यद्यपि अकेले ही बाण-वर्षा कर रहे थे, तो भी अत्यन्त भयके कारण कौरव उन्हें अनेक-सा मानने लगे॥१५-१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्मात्तु द्रुपद इत्यत्र तस्मात् पदा द्रुतत्वात् ।
+
+तदपश्यमहं भ्रातुरसाम्प्रतमनुव्रजन् । विमर्शं सङ्करादाने नायं कुर्यात् कथञ्चन इत्यत्र असाम्प्रतम् इति पदस्य अयुक्तं कर्मेत्यर्थः । सङ्करादान इति पदस्य सङ्करे अशुद्धवस्तुसम्मिश्रणे सत्यपि आदाने स्वाभीष्टफलादेः सङ्ग्रहे इत्यर्थः ।
+
+यो नापश्यत् फलं दृष्ट्वा दोषांस्तस्यानुबन्धिकान् । विविनक्ति न शौचार्थी सोऽन्यत्रापि कथं भवेत् इत्यत्र फलं दृष्ट्वा तस्यानुबन्धिकान् दोषान् यो नापश्यत् न विविनक्ति च क्षालनादिना विवेकं न करोति च सोऽन्यत्रापि शौचार्थी कथं भवेदिति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -364,6 +419,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king of Panchala can never be taken on the field of the battle by any of these. Having said this, the sinless son of Kunti surrounded by his brothers, waited outside the town at a distance of a mile from it. Meanwhile Drupada beholding the Kuru host, rushed forward and pouring a fierce shower of arrows around, terribly afflicted the Kuru ranks. And such was his lightness of motion on the field of battle that, though he was fighting unsupported on a single chariot, the Kurus from panic supposed that there were many Drupadas opposed to them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +461,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the fierce arrows of that monarch fell fast on all sides, till conchs and trumpets and drums by thousands began to be sounded by the Panchalas from their houses (giving the alarm). Then there arose from the mighty Panchala host a roar terrible as that of the lion, while the twang of their bow-strings seemed to rend the very heavens. Then Duryodhana and Vikarna, Suvahu and Dirghalochana and Duhsasana becoming furious, began to shower their arrows upon the enemy. But the mighty bowman, Prishata's son, invincible in battle, though very much pierced with the arrows of the enemy, instantly began, O Bharata, to afflict the hostile ranks with greater vigour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनो विकर्णश्च सुबाहुर्दीर्घलोचनः ॥ १९ ॥  
@@ -428,6 +493,14 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 नानानृपसुतान्वीरान्सैन्यानि विविधानि च।  
 अलातचक्रवत्सर्वं चरन्बाणैरतर्पयत्॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भैक्षमुञ्छेन सहितम् इत्यत्र उञ्छेन सस्यखण्डनानन्तरं भूमौ पतितव्रीह्यादिधान्येन ।
+
+अलातचक्रवत् सर्वान् इत्यत्र अलातम् उल्मुकम् । ‘अङ्गारोऽलातमुल्मुकम्’ इत्यमरः । सर्वतोप्युल्मुकमुद्गिरच्चक्रबाणवदित्यर्थः ।  
+अघृणी यो मुहुर्मुहुः इत्यत्र अघृणी जुगुप्सारहितः । ऽगर्हा निन्दा घृणा जुगुप्सा चऽ इति हलायुधः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -446,6 +519,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And careering over the field of battle like a fiery wheel, king Drupada with his arrows smote Duryodhana and Vikarna and even the mighty Karna and many other heroic princes and numberless warriors, and slaked their thirst for battle. Then all the citizens showered upon the Kurus various missiles like clouds showering rain-drops upon the earth. Young and old, they all rushed to battle, assailing the Kurus with vigour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +566,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kauravas, then, O Bharata, beholding the battle become frightful, broke and fled wailing towards the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सबालवृद्धास्ते पौराः कौरवानभ्यायुस्तदा ।  
@@ -518,6 +601,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तुमुलं युद्धमुपस्थितं श्रुत्वा चारमुखात् न तु दृष्ट्वा कौरवाः न इवेति च्छेदः न द्रवन्तीति न अपि तु द्रवन्त्येव पाण्डवान्प्रतीत्यर्थः तथा नदन्तीत्यपि ज्ञेयम् ॥२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सबालवृद्धाः काम्पिल्या इत्यत्र काम्पिल्याः कम्पिलनगरस्थाः । कम्पिलमिति द्रुपदनगरस्य नाम ।
 </details>
 </details>
 
@@ -554,6 +642,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Pandavas, hearing the terrible wail of the beaten host, reverentially saluted Drona and ascended their chariots.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -644,6 +737,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Arjuna hastily bidding Yudhishthira not to engage in the fight, rushed forward, appointing the sons of Madri (Nakula and Sahadeva) the protectors of his chariot-wheels, while Bhimasena ever fighting in the van, mace in hand, ran ahead. The sinless Arjuna, thus accompanied by his brothers, hearing the shouts of the enemy, advanced towards them, filling the whole region with the rattle of his chariot-wheels. And like a Makara entering the sea, the mighty-armed Bhima, resembling a second Yama, mace in hand, entered the Panchala ranks, fiercely roaring like the ocean in a tempest. And Bhima, mace in hand, first rushed towards the array of elephants in the hostile force, while Arjuna, proficient in battle, assailed that force with the prowess of his arms. And Bhima, like the great Destroyer himself, began to slay those elephants with his mace. Those huge animals, like unto mountains, struck with Bhima's mace, had their heads broken into pieces. Covered with stream of blood, they began to fall upon the ground like cliffs loosened by thunder. And the Pandavas prostrated on the ground elephants and horses and cars by thousands and slew many foot-soldiers and many car-warriors. Indeed, as a herdsman in the woods driveth before him with his staff countless cattle with ease, so did Vrikodara drive before him the chariots and elephants of the hostile force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते गजा गिरिसंकाशाः क्षरन्तो रुधिरं बहु।  
@@ -685,6 +783,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Meanwhile, Phalguna, impelled by the desire of doing good unto Bharadwaja's son, assailed the son of Prishata with a shower of arrows and felled him from the elephant on which he was seated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +912,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 यशस्वी अर्जुन बड़ी फुर्तीसे बाण छोड़ते और निरन्तर नये-नये बाणोंका संधान करते थे। उनके धनुषपर बाण रखने और छोड़नेमें थोड़ा-सा भी अन्तर नहीं दिखायी पड़ता था॥४१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तथेत्युक्त्वा तु तं याज इत्यत्र याज्यस्य याजयितुं योग्यस्य द्रुपदस्य अर्थः प्रयोजनं यस्मात्तद्वाक्यमिति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -901,6 +1009,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O monarch, Arjuna, like unto the terrible fire that consumeth all things at the end of the Yuga, began to prostrate on the ground horses and cars and elephants by thousands. The Panchalas and the Srinjayas, on the other hand, thus assailed by the Pandava, met him with a perfect shower of weapons of various kinds. And they sent up a loud shout and fought desperately with Arjuna. The battle became furious and terrible to behold. Hearing the enemy's shouts, the son of Indra was filled with wrath and assailing the hostile host with a thick shower of arrows, rushed towards it furiously afflicting it with renewed vigour. They who observed the illustrious Arjuna at that time could not mark any interval between his fixing the arrows on the bowstring and letting them off. Loud were the shouts that rose there, mingled with cheers of approval. Then the king of the Panchalas, accompanied by (the generalissimo of his forces) Satyajit, rushed with speed at Arjuna like the Asura Samvara rushing at the chief of the celestials (in days of yore). Then Arjuna covered the king of Panchala with a shower of arrows. Then there arose a frightful uproar among the Panchala host like unto the roar of a mighty lion springing at the leader of a herd of elephants. And beholding Arjuna rushing at the king of Panchala to seize him, Satyajit of great prowess rushed at him. And the two warriors, like unto Indra and the Asura Virochana's son (Vali), approaching each other for combat, began to grind each other's ranks. Then Arjuna with great force pierced Satyajit with ten keen shafts at which feat the spectators were all amazed. But Satyajit, without losing any time, assailed Arjuna with a hundred shafts. Then that mighty car-warrior, Arjuna, endued with remarkable lightness of motion, thus covered by that shower of arrows, rubbed his bow-string to increase the force and velocity of his shafts. Then cutting in twain his antagonist's bow, Arjuna rushed at the king of the Panchalas, but Satyajit, quickly taking up a tougher bow, pierced with his arrows Partha, his chariot, charioteer, and horses. Arjuna, thus assailed in battle by the Panchala warrior, forgave not his foe. Eager to slay him at once, he pierced with a number of arrows his antagonist's horses, flags, bow, clenched (left) fist, charioteer, and the attendant at his back. Then Satyajit, finding his bows repeatedly cut in twain and his horses slain, desisted from the fight.
+
+"The king of the Panchalas, beholding his general thus discomfited in the encounter, himself began to shower his arrows upon the Pandava prince. Then Arjuna, that foremost of warriors, crowned with success, began to fight furiously, and quickly cutting his enemy's bow in twain as also his flagstaff which he caused to fall down, pierced his antagonist's horses, and charioteer also with five arrows. Then throwing aside his bow Arjuna took his quiver, and taking out a scimitar and sending forth a loud shout, leaped from his own chariot upon that of his foe. And standing there with perfect fearlessness he seized Drupada as Garuda seizeth a huge snake after agitating the waters of the ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा पार्थं तदाऽऽयान्तं सत्यजित् सत्यविक्रमः।  
@@ -947,6 +1062,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 ततः सत्यजितं पार्थो दशभिर्मर्मभेदिभिः।  
 विव्याध बवलद्गाढं तदद्भुतमिवाभवत्॥४७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आचख्यौ कर्म वैतानम् इत्यत्र वैतानं यज्ञसम्बन्धि । ऽवितानं यज्ञ उच्यतेऽ इति वागुरिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -958,6 +1078,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the sight of this, the Panchala troops ran away in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -979,6 +1104,12 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 वेगं चक्रे महावेगो धनुर्ज्यामवमृज्य च।  
 ततः सत्यजितश्चापं छित्वा राजानमभ्ययात्॥४९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कोकिलानामतां तस्य चक्रे वै पुत्रगृद्धिन इत्यत्र ऽकुक आदानेऽ इति धातोः लोकेऽपि परैः काकैः पुष्टसुतानामादात्री हि कोकिला इत्युच्यते । पुत्रगृद्धिनः तस्य द्रुपदस्य कोकिलानामतां कोकिला इति नाम  
+यस्यासौ कोकिलानामा तस्य भावः कोकिलानामृता तां चक्रे । अग्निदत्तपुत्रस्य त्वमेवादाता, न तु तव पत्नी इत्यागामिकार्यसूचनाय पत्नीसहायं विना त्वत्कर्मवीर्यात्त्वयैवाग्नौ प्रसूतं अग्निनैव पुष्टत्वात् परपुष्टं सुखरकण्ठत्वात् कलकण्ठशिशूपमं तन्मिथुनं तवैव स्यान्न तु तव पत्न्याः । अतः मातृस्थानीयोऽपि त्वमेवेति सूचनाय च प्रागेव कोकिलानाम्रतां चक्र इति भावः । अनेन होतुर्याजस्य आगामिसर्वज्ञता सूचिता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -998,6 +1129,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब सत्यजित्‌ने दूसरा अत्यन्त वेगशाली धनुष लेकर तुरंत ही घोड़े, सारथि एवं रथसहित अर्जुनको बींध डाला॥५०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सौत्रामणिं तां तु पत्नीं ततः कालेऽभ्यधात्तदा । याजस्तु सवनस्यान्ते देवीमाह्वापयत्तदा इत्यत्र तदा तस्मिन् समये याजः मवनस्यान्ते देवीमाह्वापयत् । ततः आह्वपनानन्तरं काले यागावमानकाले सौत्रामणिं सूत्रसम्बन्धिनः सौत्राः कण्ठादावा समन्ता ॥ यमाना मणयः हारमङ्गलसूत्रमण्यादिरूपाः, सौत्राः आमणयः यस्याः गा तां सौत्रामणिं सर्वालङ्कारभरितामित्यर्थः । उपरि क्रियमाणाहङ्कार ॥ शनाय हेतुगर्भमिदं विशेषणम् । मद्यपानोपेतसौत्रामण्याख्ययाग ॥ ग्यपदम्हिम्ना मधुपानमत्तेति च ध्वनयितुमप्रसिद्धपदोपादानम् । तां ॥ पत्नीं तदा तदैव अभ्यधादिति योजना ।
 </details>
 </details>
 
@@ -1057,6 +1193,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 वेगेन महता राजन्नभ्यधावत पार्षतम्।  
 तदा चक्रे महद्युद्धमर्जुनो जयतां वरः॥४४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नालिप्तं वै मम मुखं पुण्यान् गन्धान् बिभर्मि च । न पत्नी तेऽस्ति सूत्यर्थं तिष्ठ याज मम प्रिये इत्यत्र मम मुखं आलिप्तं कुङ्कुमरसाद्यालेपैरलङ्कृतं न । पुण्यान् गन्धान् कस्तुरीतिलकादिभिः कृतान् गन्धान् न बिभर्मीति नञावृत्त्या योजना । मुखादिकमलङ्कृत्य तिष्ठेति भर्त्रा नोक्तवानिति कोपादिदं वचनम् । अतः मुखालङ्कारानन्तरमायास्यामि, नेदानीमिति भावः । ते तपस्सामर्थ्यवतस्तव पत्नी नास्ति लौकिकवदपेक्षिता नास्ति । पत्नीं विनाऽपि त्वं पुत्रं जनयितुं समर्थोऽसीति भावः । यद्वा अहं ते तव पत्नी न, किन्तु सूत्यर्थं ते पत्नी पृथगेवास्तीति । मम प्रिये भर्तरि आह्वानकर्तरि सति हे याज त्वं तिष्ठ तूष्णीं तिष्ठ । ‘आलिप्तं वै मम मुखम्’ इति पाठे मुखमालिप्तम् । पुण्यान् गन्धान् बिभर्मि च । एतादृशालङ्कारभरितायाश्च मम आह्वानं कर्तुं मम प्रिये भर्तरि विद्यमाने सति हे याज तिष्ठ त्वं तूष्णीं तिष्ठ । सूत्यर्थं ते पत्नी नास्ति अपेक्षिता नास्ति । भर्त्राऽपि प्रागेव नाहूता, होत्रा त्वयाऽपि नाहूतेति कोपादिदं वचनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1076,6 +1217,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन्होंने पंचालराजका धनुष काटकर उनकी ध्वजाको भी धरतीपर काट गिराया। फिर पाँच बाणोंसे उनके घोड़ों और सारथिको घायल कर दिया॥५५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्वितीयायां च होत्रायाम् इत्यत्र जुहोत्यनयेति होत्रा आहुतिः तस्याम् ।
 </details>
 </details>
 
@@ -1102,6 +1248,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 तच्छिन्नं धनुः ततः उत्सृज्य चापं शरावरं तूणं चाददानं तमुद्दिश्य खङ्गमुद्धृत्य सिंहनादमकरोदिति सम्बन्धः ॥५६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आददानः शरावरम् इत्यत्र शरान् आ समन्ताद्वारयतीति शरावरं चर्म ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1113,6 +1264,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then Dhananjaya, having thus exhibited the might of his arm in the presence of both hosts, sent forth a loud shout and came out of the Panchala ranks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1161,6 +1317,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding him returning (with his captive), the princes began to lay waste Drupada's capital. Addressing them Arjuna said, 'This best of monarchs, Drupada, is a relative of the Kuru heroes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयान्तमर्जुनं दृष्ट्वा कुमाराः सहितास्तदा।  
@@ -1185,6 +1346,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Bhima, slay not his soldiers. Let us only give unto our preceptor his fee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1211,6 +1377,11 @@ _तब अर्जुनने कहा—_ भैया भीमसेन! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'O king, thus prevented by Arjuna, the mighty Bhimasena, though unsatiated with the exercise of battle, refrained from the act of slaughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तदा राजन्नर्जुनेन निवारितः ।  
@@ -1230,6 +1401,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, the princes then, taking Drupada with them after having seized him on the field of battle along with his friends and counsellors, offered him unto Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1256,6 +1432,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Drona beholding Drupada thus brought under complete control--humiliated and deprived of wealth--remembered that monarch's former hostility and addressing him said, 'Thy kingdom and capital have been laid waste by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1297,6 +1478,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But fear not for thy life, though it dependeth now on the will of thy foe. Dost thou now desire to revive thy friendship (with me)?' Having said this, he smiled a little and again said, 'Fear not for thy life, brave king! We, Brahmanas, are ever forgiving.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा प्रहस्यैनं किंचित् स पुनरब्रवीत्।  
@@ -1316,6 +1502,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull among Kshatriyas, my affection and love for thee have grown with me in consequence of our having sported together in childhood in the hermitage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1343,6 +1534,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O king, I ask for thy friendship again. And as a boon (unasked), I give thee half the kingdom (that was thine). Thou toldest me before that none who was not a king could be a king's friend.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रार्थयेयं त्वया सख्यं पुनरेव जनाधिप।  
@@ -1363,6 +1559,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore is it, O Yajnasena, that I retain half thy kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अराजा किल नो राज्ञः सखा भवितुमर्हसि।  
@@ -1379,6 +1580,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 अराजा किल नो राज्ञः सखा भवितुमर्हति।  
 अतः प्रयतितं राज्ये यज्ञसेन मया तव॥६९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न चैनान् हर्षसम्पूर्णान् इत्यत्र यथा भूमेर्भारो भवति तावान् जनसम्मद जातः इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1388,6 +1594,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art the king of all the territory lying on the southern side of the Bhagirathi, while I become king of all the territory on the north of that river.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1423,6 +1634,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _द्रुपदने कहा—_ ब्रह्मन्! आप-जैसे पराक्रमी महात्माओंमें ऐसी उदारताका होना आश्चर्यकी बात नहीं है। मैं आपसे बहुत प्रसन्न हूँ और आपके साथ सदा बनी रहनेवाली मैत्री एवं प्रेम चाहता हूँ॥७१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धृष्टत्वादतिधृष्णुत्वात् इत्यत्र धृष्टत्वात् स्वयं धैर्यवत्त्वात् अतिधृष्णुत्वात् शत्रूणामतिशयेन धर्षणशीलत्वाच्च धृष्टः । धर्मात् यज्ञजनितपुण्यवशात्, द्युत्सम्भवात् कान्त्याख्यद्रविणसम्भवात्, नामैकदेशे नामग्रहणमिति न्यायात् द्युत्पदेनैव सर्वालङ्काराख्यद्रव्यत्वाद्वा द्युम्नः । ऽद्युम्नं द्रव्यं द्रविणम्ऽ इति हलः ॥
 </details>
 </details>
 
@@ -1461,6 +1677,15 @@ _वैशम्पायनजी कहते हैं—_ भारत! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Panchala, if it pleaseth thee, know me hence for thy friend.'
+
+"On hearing these words, Drupada answered, 'Thou art of noble soul and great prowess. Therefore, O Brahmana, I am not surprised at what thou doest. I am very much gratified with thee, and I desire thy eternal friendship.'
+
+"Vaisampayana continued, 'After this, O Bharata, Drona released the king of Panchala, and cheerfully performing the usual offices of regard, bestowed upon him half the kingdom. Thenceforth Drupada began to reside sorrowfully in (the city of) Kampilya within (the province of) Makandi on the banks of the Ganga filled with many towns and cities. And after his defeat by Drona, Drupada also ruled the southern Panchalas up to the bank of the Charmanwati river. And Drupada from that day was well-convinced that he could not, by Kshatriya might alone, defeat Drona, being very much his inferior in Brahma (spiritual) power. And he, therefore, began to wander over the whole earth to find out the means of obtaining a son (who would subjugate his Brahmana foe).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माकन्दीमथ गङ्गायास्तीरे जनपदायुताम् ।  
@@ -1485,6 +1710,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Meanwhile Drona continued to reside in Ahicchatra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षात्रेण च बलेनास्य नापश्यत् स पराजयम्।  
@@ -1497,6 +1727,13 @@ _वैशम्पायनजी कहते हैं—_ भारत! द�
 
 द्रुपदको अपने क्षात्रबलके द्वारा द्रोणाचार्यकी पराजय होती नहीं दिखायी दी। वे अपनेको ब्राह्मण-बलसे हीन जानकर (द्रोणाचार्यको पराजित करनेके लिये) शक्तिशाली पुत्र प्राप्त करनेकी इच्छासे पृथ्वीपर विचरने लगे। इधर द्रोणाचार्यने (उत्तर-पांचालवर्ती) अहिच्छत्र नामक राज्यको अपने अधिकारमें कर लिया॥७५-७६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आसन्दीम् इत्यत्र आसन्दीम् आसन्दीसञ्ज्ञां सीमाम् ।  
+॥ इति एकाशीतितमोऽध्यायः ॥  
+॥ अथ द्व्यशीतितमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1506,6 +1743,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus, O king, was the territory of Ahicchatra full of towns and cities, obtained by Arjuna, and bestowed upon Drona.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

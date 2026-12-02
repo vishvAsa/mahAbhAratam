@@ -62,6 +62,11 @@ title = "61 ईश्वरः सर्वभूतानाम्"
 18.61 Lord Vasudeva, who is the ruler over all, lives in 'the heart of all beings,' i.e., in the region from which arises all knowledge which is at the root of all secular and spiritual activities. How and doing what does He exist; He exists enabling, by His Maya (power), 'all beings who are mounted, as it were, on the machine Prakrti' in the form of body and senses created by Himself, to act in accordance with their Gunas of Sattva and others. It was already expressed in 'And I am seated in the hearts of all. From Me are memory, knowledge and their removal also'
 (15.15) and in 'From Me proceed everything' (10.8). The Srutis also proclaim 'He who, dwelling in the self' (Br. U. Madh., 3.7.22). He now explains the way to get rid of the Maya:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Īśvara, Arjuna! sits in the heart-region of all beings, borne (as it were) on a machine, spinning them by His māyā.’footnote{Magic, Marvellous or Mysterious Power of the Almighty, vide., Commy to VII-14.}
+</details>
 </details>
 
 </div>
@@ -177,6 +182,7 @@ revolving').
 तद्वदित्यर्थशेषः।
 </details>
 
+
 <details><summary>रामरायः - ६१</summary>
 
 ईश्वर इति। न केवलं प्रकृतिरेव त्वां नियोक्ष्यति, किन्त्वीश्वरोऽपीत्याह—ईश्वर इति। यद्वा ‘अवशः’ इत्यनेन न केवलं प्रकृतिपरवशत्वं तवोच्यते, किन्त्वीश्वरपरवशत्वमपीत्याह—ईश्वर इति। अथवा कुतो मां स्वतन्त्रमीश्वरं प्रकृतिर्नियोक्ष्यतीत्यत आह— ईश्वर इति। हे अर्जुन, यन्त्रारूढानि माययेव सर्वभूतानि भ्रामयन् सन्नीश्वरः सर्वभूतानां हृद्देशे तिष्ठति। अर्जुनशब्दार्थमाह—शुक्लेति। शुक्लः परिशुद्धोऽन्तरात्मस्वभावो यस्य स शुक्लान्तरात्मस्वभावः। अस्यैवार्थमाह—विशुद्धान्तःकरण इति। नन्वर्जुनशब्दः श्वेतवाची- त्यत आह—अहश्चेति। कृष्णमपरिशुद्धं मेघाच्छादनादिनेति भावः। अर्जुनं परिशुद्धं मेघाभावादिनेति भावः। मेघच्छन्नेऽह्नि दुर्दिनशब्द- व्यवहारात्। न ह्यह्नि शुक्लकृष्णरूपयोगः। तस्मादर्जुनशब्दः परिशुद्धवाची। इदं च सम्बोधनं वेदान्तशास्त्रोपदेशार्हत्वसूचनाय, परिशुद्धान्तःकरणस्य तव मदुक्तार्थग्रहणमुचितमिति सूचनाय वा; परिशुद्धान्तःकरणस्य तवोच्छास्त्रप्रवृत्तिरयुक्तेति सूचनाय वा; परिशुद्धान्तःकरणस्त्वं समाहितेन मनसा हृद्देशस्थमीश्वरं साक्षात्कर्तुं क्षमसे इति सूचनाय वा। 
@@ -223,6 +229,25 @@ revolving').
 
 [[९४८]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Lord dwells in the hearts of all beings, O Arjuna, whirling by Mâyâ all beings (as if) mounted on a machine.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ईश्वर इति । ईश्वरः ईशनशीलः सर्वलोकनियन्ता परमेश्वरः सूत्रधारी यन्त्रारूढानि दारुमयं प्रतिमा यथा तथा सर्वभूतानि ब्रह्मादिस्तम्बान्तानि वासनात्मिकया मायया विक्षेपशक्त्या भ्रामयन् स्वस्वकर्मसु प्रवर्तयन् हृद्देशे हृदये बुद्धिगुहायां तिष्ठति । यद्वा ऽएष एव साधु कर्म कारयति यम्ऽ इति, ऽयः सर्वेषु भूतेषु तिष्ठन् सर्वेभ्यो भूतेभ्योऽन्तरो यं सर्वाणि भूतानि न विदुर्यस्य सर्वाणि भूतानि शरीरं यः सर्वाणि भूतान्यन्तरो यमयतिऽ इति श्रवणाद्यन्त्रारूढानि यन्त्राणि शरीराणि तेष्वात्मत्वाभिमानेनाधिष्ठितानि भूतानि प्राणिनो भ्रामयन् तत्तत्कर्मसु प्रवर्तयन् ईश्वरः सर्वभूतानां हृद्देशे तिष्ठति अतस्तत्प्रेरणया प्राप्तं कर्म तत्परतन्त्रस्य त्यक्तुं न शक्यते । ततो ऽयथा नियुक्तोऽस्मि तथा करोमिऽ इति मुमुक्षोः कर्तव्यतया प्राप्तं कर्मावश्यं करणीयमित्यर्थः ।  
+आरुरुक्षोश्चित्तशुद्ध्यै कर्मैव कर्तव्यमिति निर्धारयितुमेवं नयेन भयेन च कर्मणः कर्तव्यत्वमेव संपाद्य, अधुना तस्यैव मोक्षककामस्य तदेकशरणतया स्वकर्मणा तदाराधनं कुर्वतस्तत्प्रसादाज्ज्ञानं मोक्षश्च सिद्ध्यतस्तत्प्रीतये कर्म कुर्वन् तमेव शरणं याहीत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ईश्वर इति । हे अर्जुन ! यथा लोके सूत्रधारो दारुयन्त्रारूढानि कृत्रिमाणि भूतानि भ्रामयन्नलक्ष्यः तत्रैव तिष्ठति तथेश्वरो निजमायाशक्त्या स्वाविद्याकामकर्मगहने ऽनिशं भ्रामयन् सन् सर्वभूतानां हृद्देशे गूढस्तिष्ठति ‘यः सर्वेषु भूतेषु तिष्ठन् सर्वेभ्यो भूतेभ्यो ऽन्तरो यं सर्वाणि भूतानि न विदुः यस्य सर्वाणि भूतानि शरीरं यः सर्वेभ्यो भूतेभ्यो ऽन्तरो यमयत्येष त आत्मा ऽन्तर्याम्यमृतः꣡ । ’  
+‘एको देवः सर्वभूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा । कर्माध्यक्षः सर्वभूताधिवासः साक्षी चेता केवलो निर्गुणश्च꣢ ॥ ’  
+इति श्रुतेः ।  
+एवमीश्वरेणैव कृतं चेत् संसारभ्रमणशान्तिः केनोपायेन भवेदित्यपेक्षायामाह—
+</details>
 </details>
 
 </div>
@@ -238,6 +263,11 @@ revolving').
 <details><summary>जयतीर्थः</summary>
 
 ॥18.61॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The Supreme Ruler, O Arjuna, is seated in the heart of all beings causing all beings, that are mounted on wheels (bodies) to revolve by (the power of His own) will.
 </details>
 </details>
 
@@ -347,6 +377,16 @@ mounted on a \[revolving\] mechanical contrivance.
 
 18.61 ईश्वरः the Lord; सर्वभूतानाम् of all beings; हृद्देशे in the hearts; अर्जुन O Arjuna; तिष्ठति dwells; भ्रामयन् causing to revolve;
 सर्वभूतानि all beings; यन्त्रारूढानि mounted on a machine; मायया by illusion.Commentary Isvara The Lord the Ruler of the universe Narayana.The Lord abides in the hearts of all beings. It is He Who has given a gift of this marvellous machine to you. It is by His power that all bodies move. The Lord is the real Actor within.By Maya By causing illusion.He causes all beings to revolve like wooden dolls mounted on a machine. (Cf.X.20.XIII.18)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+In the heart of all beings, O Arjuna, resides the Lord, whirling all of them by His Māyā as if they were mounted on a machine.
+</details>
+
+<details><summary>Telang</summary>
+
+The lord, O Arguna! is seated in the region of the heart of all beings, turning round all beings (as though) mounted on a machine, by his delusion.
 </details>
 </details>
 

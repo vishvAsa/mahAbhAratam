@@ -40,6 +40,11 @@ title = "22 स तया"
 
 7.22 He, endowed with that faith without obstacles, performs the worship of Indra and other divinities. Thence, i.e., from the worship of Indra and other divinities, who constitute My body, he attains the objects of his desire, which are in reality granted by Me alone. Although he does not know at the time of worship that divinities like Indra, who are his objects of worship, are My body only, and that worship of them is My worship, still, inasmuch as this worship is, in reality, My worship, he attains his objects of desire granted by Me alone.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Possessed with that faith, whoso devotes himself to that worship, obtains thence his wishes, but they are verily granted by Myself.,
+</details>
 </details>
 
 </div>
@@ -118,6 +123,7 @@ cannot be beneficial to anyone!
 प्रतीयमानानित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २२</summary>
 
 स इति। मद्विहितया मया स्थिरीकृतयेत्यर्थः, न तु मयोत्पादितयेति, स्वभावत एवोत्पन्नत्वात्। देवतातन्वाः देवतारूपा- यास्तन्वा इत्यर्थः। देवतायाः कार्यकरणसङ्घाताभिमानीन्द्रादिजीवस्य तनुः शरीरम् , तस्या इति वा। चेष्टते करोति। (तस्याः सकाशात्) राधनम् आराधनम् , पूजामिति यावत्। स्वाभाविकश्रद्धया देवतामर्चितुमिच्छति; मत्स्थिरीकृतश्रद्धया तु देवतामर्चतीति विवेकः। विहितान् निर्मितान् , न तु दत्तानित्यर्थः। एतद्देवतोपासकस्य एतत्कामलाभ इति सव्यवस्थं निर्मितानित्यर्थः। एतेनेश्वरकृतां व्यवस्थामनतिक्रम्यैव तत्तद्देवतास्तं तं कामं तस्मै तस्मै सेवकाय दिशन्ति, न तु स्वातन्त्येणेति सर्वस्येश्वरपारतान्त्यं सूचितम्। स तया श्रद्धया युक्तःसन् तस्या राधनमीहते। मयैव विहितान् तान् कामान् ततो लभते च। हिशब्दस्य शेषपूरणेन वाक्यान्तरत्वं दर्शयति— हि यस्मादिति। यस्मात् ते कामा मयैवैतदर्थं विहितास्तस्मादेते तान् कामान् लभन्ते तत्तद्देवताद्वारेणेत्यर्थः। 
@@ -131,6 +137,23 @@ cannot be beneficial to anyone!
 [^१_३९५]: रामकवेस्तु पूर्वत्र वाक्यभेदः—यस्मात् ते भगवता विहिताः कामाः, तस्मात् तान् अवश्यं लभते—इति। उत्तरत्र तु तदैक्यमिति इति उत्तरमेव व्याख्यानमभिप्रेतम्। 
 
 [[३९५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Possessed of that faith he engages in the worship of that (form); thence he obtains his desires, these being indeed ordained by Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+स तयेति । स च भक्तोऽपि तया उक्तरीत्या मया संभाविताया श्रद्धया युक्तः सन् । संधिरत्रार्षः । तस्याः स्वस्वदेवताया आराधनं तत्तद्देवताविषयं कर्म मन्त्रजपहोमादिलक्षणमीहते करोति, पश्चान्मयैव तत्तद्देवतान्तर्यामिणा ततस्तत्तद्देवताद्वारा विहितान्दत्तान् । देवतया दापितानित्यर्थः । हितानिष्टान्कामांश्च कामितार्थानपि लभते । ऽएष एव साधु कर्म कारयतिऽ इति, ऽएको बहूनां यो विदधाति कामान्ऽ इति च श्रवणान्ममैव कर्मकारयितृत्वं तत्तत्कर्मफलदातृत्वं चेति तत्तद्देवतानामनात्मत्वमनीश्वरत्वमस्वायत्तत्वं च सूचितम् । तेन चेतनमीश्वरं सर्वार्थदमात्मभूतमनायासलभ्यं मां त्यक्त्वा मूढा देवतान्तरमुक्तलक्षणं भजन्तीति व्यञ्जितं च ।  
+ऽकाम एष क्रोध एषःऽ इति कामस्य दुष्पूरत्वं पातक्तित्वं वैरित्वं च पूर्वमेवोक्तं, ततः काम एव सर्वानर्थबीजं तद्गता कृतं कर्म तत्फलं च ध्वंसप्रतियोगित्वादपुरुषार्थकरमेवेत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+स तयेति । यो ऽयं क्षुद्रदेवतोपासकः स मद्व्यतिरिक्तान्यदेवतायाजी मद्दत्तया तया श्रद्धया युक्तः सन् तस्या देवतायास्तन्वा राधनमीहते उत्कटेच्छया करोतीत्यर्थः । ततो मदभिन्नदेवतारूपतस्तात्कालिकहितान् तत्तद्देवतान्तर्यामिणा मयैव विहितान् निर्मितान् कामान् लभते । चशब्दस्तल्लाभस्यान्तवत्त्वद्योतनार्थः । सर्वज्ञस्य मम तत्तत्प्राणिचित्तशुद्ध्यनुसारेण कर्मकाण्डादिकाण्डत्रयविहितफलदातृत्वेन प्रसिद्धत्वात् ऽकर्माध्यक्षः सर्वभूताधिवासःऽ ऽएको बहूनां यो विदधाति कामान्ऽ इत्यादिश्रुतेः ।  
+सर्वासां देवतानां त्वत्तनुत्वात्तदाराधनस्यापि त्वदाराधनत्वात्तवैव सर्वकर्माध्यक्षत्वेन सर्वेषां फलदातृत्वाच्च साक्षात्त्वद्भक्तानामन्यदेवताभक्तानां च को विशेष इति तत्राह —
 </details>
 </details>
 
@@ -158,6 +181,11 @@ cannot be beneficial to anyone!
 अनन्तफलत्वं मूलरूपभक्तानामस्तु अवतारतनुभक्तानामन्तवत्फलाङ्गीकारे को
 विरोधः इत्यत आह **अवतार इति**। कुत्र चावतारे।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Endowed with such faith he follows the worship of That; and thence he obtains those desires which are ordained only by Me.
+</details>
 </details>
 
 </div>
@@ -166,12 +194,19 @@ cannot be beneficial to anyone!
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/purANam_vaiShNavam/mahAbhAratam/06-bhIShma-parva/02-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/mUlam/07_jnAna-vijnAna-yogaH/23_antavattu_phalam.md"></div>
+
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 7.22 See Comment under 7.23
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+स तया श्रद्धया युक्तस्तस्याराधनमीहते ।  
+लभते च ततः कामान्मयैव विहितान् हितान् ॥ २२ ॥
 </details>
 </details>
 
@@ -252,6 +287,11 @@ verily; तान् those.Commentary The last two words Hi and Tan are taken as
 Unwise or undiscriminating people only take recourse to the means of getting these finite rewards which can hardly give entire satisfaction.
 Pitiable indeed is their lot They have,no power of eniry (VicharaSakti)
 or right understanding. They get hold of pieces of glass instead of attaining the jewel of the Self; of incalculabe value.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Endowed with that faith, he worships that deity, and from him gets his desires, which are indeed granted by Me alone.
 </details>
 </details>
 

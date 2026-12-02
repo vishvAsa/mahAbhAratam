@@ -29,6 +29,13 @@ title_full = "108 दसवें दिन उभयपक्षकी से�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said, "How did Sikhandin advance against the son of Ganga in battle, and how did Bhishma also advance against the Pandavas? Say all this unto me, O Sanjaya!"
+
+Sanjaya said, "Then all those Pandavas, towards the hour of sun-rise, with beat of drums and cymbals and smaller drums, and with the blare of conches of milky whiteness, all around, went out for battle, placing Sikhandin in their van.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं शिखण्डी गाङ्गेयमभ्यवर्तत संयुगे।  
@@ -61,6 +68,11 @@ _धृतराष्ट्रने पूछा—_ संजय! शिख�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they marched out, O king, having formed an array that was destructive of all foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पाण्डवाः सर्वे सूर्यस्योदयनं प्रति।  
@@ -83,6 +95,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sikhandin, O monarch, was stationed in the very van of all the troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा व्यूहं महाराज सर्वशत्रुनिबर्हणम्।  
@@ -103,6 +120,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhimasena and Dhananjaya became the protectors of his car-wheels. And in his rear were the sons of Draupadi and the valiant Abhimanyu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्ररक्षौ ततस्तस्य भीमसेनधनंजयौ ।  
@@ -122,6 +144,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those mighty car-warriors, viz., Satyaki and Chekitana, became the protectors of the last. And behind them was Dhrishtadyumna protected by the Panchalas. Next to Dhrishtadyumna, behind, marched the royal lord Yudhishthira, accompanied by the twins, filling the air with leonine shouts, O bull of Bharata's race. Next behind him was Virata, surrounded by his own troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +190,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Next to him marched Drupada, O mighty-armed one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटस्तु ततः पश्चात् स्वेन सैन्येन संवृतः।  
@@ -182,6 +214,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the five Kaikeya brothers and the valiant Dhrishtaketu, O Bharata, protected the rear of the Pandava army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +240,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having disposed their vast army in such an array, the Pandavas rushed against thy host, prepared to cast away their lives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं व्यूह्य महासैन्यं पाण्डवास्तव वाहिनीम्।  
@@ -222,6 +264,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And similarly the Kauravas, O king, placing that mighty car-warrior Bhishma at the head of their whole host, proceeded against the Pandavas. And that invincible warrior was protected by thy mighty sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +290,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Next behind them was the great bowman Drona, as also his mighty son (Aswatthaman).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +323,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Next behind was Bhagadatta surrounded by his elephant division. And behind Bhagadatta were Kripa and Kritavarman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगदत्तस्ततः पश्चाद् गजानीकेन संवृतः।  
@@ -290,6 +347,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behind them were Sudakshina the mighty ruler of the Kamvojas, and Jayatsena, the king of the Magadhas, and Suvala's son and Vrihadvala.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +373,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And similarly, many other kings, that were all great bowmen, protected the rear of thy host, O Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवान्ये महेष्वासाः सुशर्मप्रमुखा नृपाः।  
@@ -330,6 +397,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As each day came, Bhishma the son of Santanu, formed arrays in battle, sometimes after the manner of the Asuras, sometimes after that of the Pisachas, and sometimes after that of the Rakshasas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +423,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then commenced the battle between thy troops, O Bharata, and theirs, both parties smiting one another and increasing the population of Yama's kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते युद्धं तव तेषां च भारत।  
@@ -370,6 +447,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Parthas with Arjuna at their head, placing Sikhandin in the van, proceeded against Bhishma in that battle, scattering diverse kinds of arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +479,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then, O Bharata afflicted by Bhishma with his shafts, (many of) thy warriors, profusely bathed in blood, repaired to the other world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र भारत भीमेन ताडितास्तावकाः शरैः।  
@@ -423,6 +510,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Nakula and Sahadeva, and the mighty car-warrior Satyaki, approaching thy army, began to afflict it with great vigour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलः सहदेवश्च सात्यकिश्च महारथः।  
@@ -442,6 +534,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus slaughtered in battle, O bull of Bharata's race, thy warriors were unable to resist that vast host of the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +560,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then thy host, vigorously afflicted by great car-warriors and thus slaughtered by them everywhere, fled away on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु तावकं सैन्यं वध्यमानं समन्ततः।  
@@ -482,6 +584,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slaughtered with sharp shafts by the Pandavas and the Srinjayas they found not a protector, O bull of Bharata's race."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +614,13 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said, "Tell me, O Sanjaya, what the valiant Bhishma, excited with rage, did in battle, upon beholding my host afflicted by the Parthas. O sinless one, tell me how that hero, that chastiser of foes, rushed against the Pandavas in battle, and slaughtered the Somakas."
+
+Sanjaya said, "I will tell thee, O king, what thy sire did when thy sons' host was afflicted by the Pandavas and the Srinjayas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +667,11 @@ _धृतराष्ट्रने पूछा—_ संजय! कुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With cheerful hearts, the brave sons of Pandu, O elder brother of Pandu, encountered thy son's host, slaughtering (all whom they met).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचक्षे ते महाराज यदकार्षीत् पिता तव।  
@@ -593,6 +712,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That carnage, O chief of men, of human beings, elephants and steeds, that destruction by the foe of thy army in battle, Bhishma could not brook.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विनाशं मनुष्येन्द्र नरवारणवाजिनाम्।  
@@ -613,6 +737,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That invincible and great bowman, then, reckless of his very life poured upon the Pandavas, the Panchalas, and the Srinjayas, showers of long shafts and calf-toothed and crescent-shaped arrows. And with weapons, O monarch, he checked with his shafts and with showers of other weapons, both offensive and defensive, all sped with energy and wrath, the five foremost of mighty car-warriors of the Pandavas, who had been struggling vigorously in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +769,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Excited with wrath, he slaughtered in that battle countless elephants and steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +828,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that bull among men, O monarch, throwing down many car-warriors from their cars, and horsemen from their horses, and crowds of foot soldiers, and elephant-warriors from the backs of the beasts they rode, struck terror into the foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथिनोऽपातयद् राजन् रथेभ्यः पुरुषर्षभः ॥ ३२ ॥  
@@ -722,6 +861,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Pandava warriors all rushed together upon Bhishma singly, upon that mighty car-warrior struggling in battle with great activity, like the Asuras rushing together upon him with the thunderbolt in hand. Shooting on all sides his whetted arrows whose touch resembled that of Indra's thunder, he seemed to the enemy to have assembled a terrible visage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेकं समरे भीष्मं त्वरमाणं महारथम्।  
@@ -748,6 +892,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While fighting in that battle, his large bow, resembling that of Sakra himself, seemed to be always drawn to a circle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्राशनिसमस्पर्शान् विमुञ्चन् निशिताञ्छरान् ।  
@@ -773,6 +922,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding those feats in battle, thy sons, O monarch, filled with exceeding wonder, worshipped the grandsire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -826,6 +980,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Parthas cast their eyes, with cheerless hearts, upon thy heroic sire struggling in battle, like the celestials upon (the Asura) Viprachitti (in days of old). They could not resist that warrior who then resembled the Destroyer himself with wide-open mouth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्था विमनसो भूत्वा प्रैक्षन्त पितरं तव ॥ ३८ ॥  
@@ -852,6 +1011,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that battle on the tenth day, Bhishma, with his sharp shafts, consumed the division of Sikhandin like a conflagration consuming a forest. Him resembling an angry snake of virulent poison, or the Destroyer urged by Death himself, Sikhandin pierced with three shafts in the centre of the chest. Deeply pierced therewith, Bhishma saw that it was Sikhandin (who was piercing him). Excited with wrath, but unwilling (to fight with Sikhandin) Bhishma laughingly said, 'Whether thou choosest to strike me or not, I will never fight with thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -967,6 +1131,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art that Sikhandin still which the Creator had made thee first', Hearing these words of his, Sikhandin, deprived of his senses by wrath, and licking the corners of his mouth addressed Bhishma in that battle, saying, 'I know thee, O mighty-armed one, to be the exterminator of the Kshatriya race. I have heard also of thy battle with Jamadagni's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानामि त्वां महाबाहो क्षत्रियाणां क्षयंकर।  
@@ -987,6 +1156,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have also heard much of thy super-human prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यश्च ते प्रभावोऽयं मया च बहुशः श्रुतः।  
@@ -1006,6 +1180,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowing thy prowess I will still fight with thee today. For doing what is agreeable to the Pandavas and is agreeable to my own self, O chastiser of foes, I will today fight with thee in battle, O best of men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1103,6 +1282,19 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will, of a certainty, slay thee. I swear this before thee by my troth! Hearing these words of mine, do that which thou shouldst. Whether thou choosest to strike me or not, thou shall not escape me with life. O thou that art ever victorious, O Bhishma, look thy last on this world. [^g6_6_109_4_n1] [^g6_6_109_4_n2] [^g6_6_109_4_n3]
+
+[^g6_6_109_4_n1]: The adjective Vahu in the first line of 32 qualifies rathinas in the second line. The last of the verse is a nom. sing. and not a vocative.
+
+[^g6_6_109_4_n2]: The Bengal texts read mahasuram in the second line of the verse. This seems to be vicious. A latter reading would be mahasuram (the great Asura). The Bombay text reads rane suram. I adopt the last.
+
+[^g6_6_109_4_n3]: i.e. Thou art still a woman though the sex hath been changed.
+
+Sanjaya continued, "Having said so, Sikhandin in that battle pierced Bhishma with five straight shafts, having already pierced him with his wordy shafts. Hearing those words of his, the mighty car-warrior Arjuna, regarding Sikhandin to be Bhishma's Destroyer, urged him on, saying, 'I will fight behind thee, routing the foe with my shafts. Excited with fury, rush thou against Bhishma of terrible prowess. The mighty Bhishma will not be able to afflict thee in battle. Therefore, O mighty-armed one, encounter Bhishma with vigor. If, O sire, thou returnest today without slaying Bhishma, thou wilt, with myself, be an object of ridicule to the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा सव्यसाची महारथः।  
@@ -1143,6 +1335,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seek to do that in battle by which, O hero, we may not incur ridicule in this great battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि ते संयुगे पीडां शक्तः कर्तुं महाबलः।  
@@ -1162,6 +1359,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Stay the grandsire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1188,6 +1390,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of great strength, I will protect thee in this battle, checking all the car-warriors (of the Kuru army).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1220,6 +1427,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou slay the grandsire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं ते रक्षणं युद्धे करिष्यामि महाबल।  
@@ -1244,6 +1456,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drona, and Drona's son, and Kripa, and Suyodhana, and Chitrasena, and Vikarna, and Jayadratha the ruler of the Sindhus, Vinda and Anuvinda. of Avanti, and Sudakshina the ruler of the Kamvojas, and the brave Bhagadatta, and the mighty king of the Magadhas, and Somadatta's son, and the brave Rakshasas who is Rishyasringa's son and the ruler of the Trigartas, alone with all the other great car-warriors (of the Kuru army). I will check like the continent resisting the surging sea.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1279,6 +1496,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, I will hold in check all the mighty warriors of the Kuru army assembled together and battling with us. Do thou slay the grandsire.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

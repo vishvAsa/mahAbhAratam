@@ -29,6 +29,11 @@ title_full = "180 सद्\u200cबुद्धिका आश्रय ले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Which of these, O grandsire, viz., kinsmen, or acts, or wealth, or wisdom should be the refuge of a person? Questioned by me, answer me this!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बान्धवाः कर्म वित्तं वा प्रज्ञा वेह पितामह।  
@@ -59,6 +64,11 @@ _युधिष्ठिरने पूछा—_ पितामह! अब �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Wisdom is the refuge of creatures. Wisdom is regarded as the highest of acquisitions. Wisdom is the highest felicity in the world. Wisdom is heaven in the estimation of the good and virtuous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञा प्रतिष्ठा भूतानां प्रज्ञा लाभः परो मतः।  
@@ -78,6 +88,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was through wisdom that Vali, Prahlada, Namuchi, and Manki, when they lost their (earthly) prosperity, succeeded in acquiring felicity. What is there that is superior to wisdom?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +120,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this connection is cited the old story of the discourse between Indra and Kasyapa. Listen to it, O Yudhishthira!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -129,6 +149,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once on a time a prosperous Vaisya, in the enjoyment of prosperity, and proud of his affluence, threw down, by negligently driving his car, a Rishi's son of rigid vows named Kasyapa, devoted to penances. Prostrated on the ground, the young man, in exceeding pain, gave way to his wrath; and under the influence of despair resolved, saying, 'I shall cast off my life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -155,6 +180,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A poor man has no need of life in this world.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्तः स पतितः क्रुद्धस्त्यक्त्वाऽऽत्मानमथाब्रवीत्।  
@@ -179,6 +209,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While the Brahmana was lying in that state, silent and agitated, deprived of energy and at the point of death, Indra appeared on the scene in the form of a jackal and addressing him, said, 'All (inferior) creatures covet birth in the human race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +251,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Among men again, the status of a Brahmana is much desired.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनुष्ययोनिमिच्छन्ति सर्वभूतानि सर्वशः ।  
@@ -241,6 +281,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou, O Kasyapa, art a human being! Amongst human beings, thou art again a Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनुष्यो ब्राह्मणश्चासि श्रोत्रियश्चासि काश्यप।  
@@ -265,6 +310,13 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Among Brahmanas, thou art again one that is conversant with the Vedas. Having obtained that which is attainable with very great difficulty, it behoveth thee not to give up life from folly!
+
+All kinds Of (worldly) acquisitions are fraught with pride. The declaration of the Srutis in that respect is perfectly true. Thou lookest the picture of contentment. In forming such a resolve (which is so derogatory of thy own self) about casting off thy life, thou actest from cupidity!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +362,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O, they are crowned with success that have hands! I eagerly wish for the status of those creatures that have hands! We covet hands as eagerly as you covet riches. There is no acquisition that is more valuable than the acquisition of hands. Behold, O Brahmana, I cannot extract this thorn that has entered my body, or crush these insects and worms that are biting and afflicting me greatly!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +419,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that have bestowed upon them two hands with ten fingers, succeed in throwing away or crushing the worms (by scratching) that bite their limbs. They succeed in constructing shelters for themselves from rain, cold, and heat. They succeed also in enjoying excellent clothes for themselves, good food, comfortable beds, and excellent habitations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ येषां पुनः पाणी देवदत्तौ दशाङ्‌गुली।  
@@ -406,6 +468,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Lying on this Earth, they that have hands enjoy kine and other animals and cause them to carry burthens or drag their vehicles, and by the aid of diverse means bring those animals under sway (for their own purposes). Those living creatures that are without tongues, that are helpless, of little strength, and destitute of hands, bear all the several kinds of misery (indicated above).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +524,13 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By good luck, O ascetic, thou art not like them.
+
+By good luck, thou art not a jackal, nor a worm, nor a mouse, nor a frog, nor an animal of any other miserable order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या त्वं न शृगालो वै न कृमिर्न च मूषकः।  
@@ -477,6 +551,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With this measure of gain (that thou hast won), thou shouldst, O Kasyapa, be contented! How happy, again, shouldst thou feel at the thought that amongst living creatures thou art a superior Brahmana! These worms are biting me! For want of hands I am unable to drive them off.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावतापि लाभेन तोष्टुमर्हसि काश्यप।  
@@ -496,6 +575,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold this my miserable plight! I do not cast off life because to do so is a very sinful act, and lest, indeed, I fall into a more miserable order of existence! This order of existence, viz., that of a jackal, to which I now belong is rather tolerable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +631,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Miserable as it is, there are many orders of existence below it that are more miserable still. By birth certain classes of creatures become happier than others who become subject to great woe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्ये वै पापयोनीनां शार्गालीं यामहं गतः।  
@@ -571,6 +660,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But I never see that there is any order of being which can be said to be in the possession of perfect happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +691,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Human beings, obtaining affluence, next wish for sovereignty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनुष्या ह्याढ्यतां प्राप्य राज्यमिच्छन्त्यनन्तरम्।  
@@ -621,6 +720,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having achieved sovereignty their next wish is for the status of gods. Having won that status they then wish for the chiefdom of the celestials. If thou becomest affluent, thou wilt never succeed in becoming a king (for thou art a Brahmana by birth), nor in becoming a god (because, in reality, thy status of Brahmanahood is equal if not superior to that of a god).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -667,6 +771,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If by any means (led away by the alluring prospect of heavenly bliss) thou becomest a god (instead of attaining to a superior position), thou wilt then covet for the chiefdom of the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्येव त्वयि शोकोऽपि हर्षश्चापि तथा त्वयि।  
@@ -698,6 +807,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In no condition wilt thou be contented.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिच्छिद्यैव कामानां सर्वेषां चैव कर्मणाम्।  
@@ -722,6 +836,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Contentment does not result from acquisition of desirable objects. Thirst is never slaked although there is profusion of water. The thirst for acquisition only blazes up with each fresh acquisition like a fire with new faggots thrown into it. In thee there is grief. But joy also dwells in thee. Both happiness and misery dwell in thee. Why then shouldst thou yield to grief? One should shut up, like birds in a cage, the very springs, viz., the understanding and the senses of, all one's desires and acts. There can be no cutting of a second head, nor of a third hand. That which does not exist can produce no fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -748,6 +867,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One that is not acquainted with the enjoyment a certain object affords, never feels a desire for that object. Desires arise from the actual experience of the pleasures that touch or sight, or hearing gives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न खल्वप्यरसज्ञस्य कामः क्वचन जायते।  
@@ -773,6 +897,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast no idea of the taste of the wine called Varuni or of the meat of the birds called Ladwaka. There is no drink and no food more delicious than these.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वं स्मरसि वारुण्या लट्‌वाकानां च पक्षिणाम्।  
@@ -797,6 +926,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast no idea also, O Kasyapa, of every other superior kind of drink and food that exists among men, for thou hast never tasted it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -873,6 +1007,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, therefore, not to taste, not to see, should be the vow of a man if he is to win happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वधबन्धपरिक्लेशैः क्लिश्यन्ते च पुनः पुनः।  
@@ -892,6 +1031,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Creatures that have hands, without doubt, become strong and earn wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -913,6 +1057,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men are reduced by men to a state of servitude, and are repeatedly afflicted (at the hands of their own species) with death, imprisonment, and other tortures. Although such is their condition, yet even they (without yielding to grief) laugh and sport and indulge in merriment. Others again, though endued with might of arms, and possessed of knowledge and great energy of mind, follow censurable, sinful, and miserable professions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सहन्ते च ते वृत्तिमन्यामप्युपसेवितुम्।  
@@ -933,6 +1082,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They seek to change such professions for other pursuits (that are more dignified) but then they are bound by their own acts (of a previous life) and by the force of Destiny.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पुल्कसो न चाण्डाल आत्मानं त्यक्तुमिच्छति।  
@@ -952,6 +1106,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The vilest man of the Pukkasa or the Chandala orders never wishes to cast off his life. He is quite contented with the order of his birth. Behold the illusion in this respect! Beholding those amongst thy species that are destitute of arms, or struck with palsy, or afflicted with other diseases, thou canst regard thyself as very happy and possessed of valuable accompaniments amongst the members of thy own order. If this thy regenerated body remains safe and sound, and free from disease, and all thy limbs remain perfect, thou art sure of never incurring any reproach amongst men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -977,6 +1136,13 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It would not behove thee, O Brahmana, to cast off thy life even if any blame, founded on fact and capable of bringing about thy dismissal from caste, attached to thee! Rise, and practise virtue.
+
+It is not meet that thou shouldst throw away thy life! If, O regenerate one, thou listen to me and place credence on my words, thou wilt then obtain the highest reward of the religion inculcated in the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1023,6 +1189,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou set thyself to Vedic studies, and duly maintain thy sacred fire, and observe truth, and self-restraint, and charity. Never compare thyself boastfully with another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि ब्रह्मन् शृणोष्येतच्छ्रद्दधासि च मे वचः।  
@@ -1047,6 +1218,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who, by devoting themselves to the study of the Vedas, become competent for performing sacrifices for themselves and others, have no need to indulge in any kind of regret or fear any kind of evil.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1097,6 +1273,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that are born under an auspicious constellation on an auspicious lunation and at an auspicious hour, strive their best for performing sacrifices, practising charity, and procreating children, and desiring to pass their time cheerfully in those acts, at last win very great happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत जाताः सुनक्षत्रे सुतिथौ सुमुहूर्तजाः।  
@@ -1121,6 +1302,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They, on the other hand, that are born under evil constellations, inauspicious lunations, and at evil hours, become destitute of sacrifices and progeny and at last fall into the Asura order. In my former life I had much useless learning. I always sought for reasons and had very little faith.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1153,6 +1339,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I was a slanderer of the Vedas. I was destitute of the (fourfold) objects of life, and was devoted to that science of argumentation which is based upon ocular or tangible proofs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमासं पण्डितको हैतुको वेदनिन्दकः।  
@@ -1177,6 +1368,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I used to utter words based on (plausible) reasons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1234,6 +1430,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, in assemblies, I always spoke of reasons (and never faith).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि जातु तथा तस्मादहोरात्रशतैरपि।  
@@ -1265,6 +1466,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I used to speak irreverently of the declarations of the Srutis and address Brahmanas in domineering tones. I was an unbeliever, skeptical of everything, and though really ignorant, proud of my learning. This status of a jackal that I have obtained in this life is the consequence, O regenerate one, of those sins of mine! If even after hundreds of days and nights I that am a jackal can once again obtain the status of humanity, I shall then pass my life in contentment, heedful of the true objects of existence, and engaged in sacrifices and gifts. I shall then know what should be known, and avoid what should be avoided!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संतुष्टश्चाप्रमत्तश्च यज्ञदानतपोरतिः ।  
@@ -1285,6 +1491,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, the ascetic Kasyapa, rising up, said, 'O, thou art certainly possessed of knowledge and great intelligence! I am really surprised at all this!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स मुनिरुत्थाय काश्यपस्तमुवाच ह।  
@@ -1304,6 +1515,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With eyes whose vision was extended by knowledge, the Brahmana then beheld that being who had addressed him to be Indra, chief of the gods and the lord of Sachi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1329,6 +1545,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kasyapa then worshipped that god having the best of steeds for the animal that bore him. Receiving afterwards the god's permission, the Brahmana returned to his abode.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

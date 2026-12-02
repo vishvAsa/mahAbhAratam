@@ -29,6 +29,11 @@ title_full = "069 उत्तराका विलाप और भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'The helpless Uttara, desirous of getting back her child, having indulged in these piteous lamentations, fell down in affliction on the earth like a demented creature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैवं विलप्य करुणं सोन्मादेव तपस्विनी।  
@@ -61,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the princess fallen on the earth deprived of her son and with her body uncovered, Kunti as also all the (other) Bharata ladies deeply afflicted, began to weep aloud.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां तु दृष्ट्वा निपतितां हतपुत्रपरिच्छदाम्।  
@@ -81,6 +91,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Resounding with the voice of lamentation, the palace of the Pandavas, O king, was soon converted into a mansion of sorrow where nobody could remain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तमिव राजेन्द्र पाण्डवानां निवेशनम्।  
@@ -100,6 +115,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Exceedingly afflicted by grief on account of her son, Virata's daughter, O king, seemed to be struck down for some time by sorrow and cheerlessness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +146,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Regaining consciousness, O chief of Bharata's race, Uttara took up her child on her lap and said these words: Thou art the child of one who was conversant with every duty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +199,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Art thou not conscious then of the sin thou committest, since thou dost not salute this foremost one of the Vrishni's race? O son, repairing to thy sire tell him these words of mine, viz.,--it is difficult for living creatures to die before their time comes, since though reft of thee, my husband, and now deprived of my child also, I am yet alive when I should die, unendued as I am with everything auspicious and everything possessed of value.--O mighty-armed one, with the permission of king Yudhishthira the just I shall swallow some virulent poison or cast myself on the blazing fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +255,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sire, difficult of destruction is my heart since, though I am deprived of husband and child, that heart of mine does not yet break into a thousand pieces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा दुर्मरं तात यदिदं मे सहस्रधा।  
@@ -271,6 +306,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rise, O son and behold this thy afflicted great-grandmother. She is deeply afflicted with grief, bathed in tears, exceedingly cheerless, and plunged in an ocean of sorrow. Behold the reverend princess of Panchala, and the helpless princess of the Satwata race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्यां च पश्य पाञ्चालीं सात्वतीं च तपस्विनीम्।  
@@ -297,6 +337,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold myself, exceedingly afflicted with grief, and resembling a deer pierced by a hunter. Rise, O child, and behold the face of this lord of the worlds, that is endued with great wisdom, and possessed of eyes like lotus-petals and resembling thy sire of restless glance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठ पश्य वदनं लोकनाथस्य धीमतः।  
@@ -321,6 +366,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Uttara, who indulged in these lamentations, fallen on the earth, all those ladies, raising her, caused her to sit up.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +398,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having sat up, the daughter of the king of the Matsyas, summoning her patience, joined her hands in reverence and touched the earth with her head for saluting Kesava of eyes like the petals of the lotus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थाय च पुनर्धैर्यात् तदा मत्स्यपतेः सुता।  
@@ -368,6 +423,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That foremost of beings, hearing those heart-rending lamentations of hers, touched water and withdrew the (force of the) Brahma-weapon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा स तस्या विपुलं विलापं पुरुषर्षभः।  
@@ -387,6 +447,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That hero of unfading glory, belonging to the race of the Dasarhas, promised to give the child his life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +478,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then he of pure soul, said these words in the hearing of the whole universe,--'O Uttara, I never utter an untruth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +524,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My words will prove true. I shall revive this child in the presence of all creatures. Never before have I uttered an untruth even in jest. Never have I turned back from battle. (By the merit of those acts) let this child revive! As righteousness is dear to me, as Brahmanas are specially dear to me, (by the merit of that disposition of mine) let Abhimanyu's son, who is born dead, revive!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा मे दयितो धर्मो ब्राह्मणश्च विशेषतः।  
@@ -473,6 +548,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Never hath a misunderstanding arisen between me and my friend Vijaya. Let this dead child revive by that truth!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +574,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As truth and righteousness are always established in me, let this dead child of Abhimanyu revive (by the merit of these)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा सत्यं च धर्मश्च मयि नित्यं प्रतिष्ठितौ।  
@@ -514,6 +599,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As Kansa and Kesi have been righteously slain by me, let this child revive today by that truth!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा कंसश्च केशी च धर्मेण निहतौ मया।  
@@ -533,6 +623,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After these words were uttered by Vasudeva, that child, O foremost one of Bharata's race, became animate and began gradually to move, O monarch.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

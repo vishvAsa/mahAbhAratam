@@ -40,6 +40,11 @@ title = "03 एवमेतद्यथात्थ"
 
 11.3 O Supreme Lord, it is certain that it is even as you have described Yourself. O Supreme Person, O ocean of compassion for your dependants! I, however, wish to see or wish to realise directly, Your Lordly form peculiar to you - the form as the sovereign, protector, creator, destroyer, supporter of all, the mine of auspicious attributes, supreme and distinct from all other entities.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+. 3. 'As didst Thyself declare, Parameṣvara!footnote{The 379th name of Vishṇu=The Supreme Sovereign.} so do I wish to see Thy Sovereign Form, Purushottama!
+</details>
 </details>
 
 </div>
@@ -112,11 +117,29 @@ Knowledge, Sovereignty, Power, Strength, Valour and Formidability.
 सर्वज्ञत्वात्त्वं जानासि सर्वान्तर्यामित्वाच्चेति सूचयति।
 </details>
 
+
 <details><summary>रामरायः - ३</summary>
 
 एवमिति। हे परमेश्वर ! त्वं यथा आत्मानं कथयसि, एतदेवमेव। हे पुरुषोत्तम! ते ऐश्वरं रूपं द्रष्टुमिच्छामि। ते ऐश्वरम् ईश्वरस्य विष्णोः तव सम्बन्धि रूपं, विश्वरूपमित्यर्थः। ईश्वरेण मायया कल्पितमिति भावः॥३॥
 
 [[५२४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+So it is, as Thou, O Supreme Lord, hast declared Thyself to be. (Still) I desire to see Thy form as Îsvara, O Purusha Supreme.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एवमिति । सर्वातिशयम महत्त्वात्परमः सर्वव्याप्तिहेतुत्वादीश्वरः हे परमेश्वर, सर्वज्ञस्त्वं मम भूतमहेश्वरमित्यात्मानमात्मस्वरूपं यथाऽऽत्थ येन प्रकारेण स्थितं वक्षि एतदेवं यथार्थमेव सर्वकारणं सर्वव्यापकं च सर्वनियन्तृ चैव तवैश्वरं रूपं नान्यथेश्वरवचनमस्ति, न तत्र परीक्षा कर्तव्या किंतु त्वदनुग्रहपात्रीभूतस्य ममैवं तृष्णेत्याह-द्रष्टुमिति । पुरुषाभ्यां व्याकृताव्याकृताभ्यां स्वमहिम्नोत्तमत्वात् हे पुरुषोत्तम, मज्जन्मसाफल्याय तवैश्वरं समग्रैश्वर्यज्ञानतेजःशक्तिसंपन्नं सर्वात्मकं स्वरूपं द्रष्टुमिच्छामि तथा ममेच्छास्तीत्यर्थः ।  
+तदेव प्रार्थयते-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एवमिति । विराडादीनामीश्वराणामपीश्वरत्वात् हे परमेश्वर ! त्वं यथा येन प्रकारेण ‘विष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्’ ‘न मे विदुः सुरगणाः प्रभवं न महर्षयः’ इत्याद्येवमात्मानं सकलं निष्कलं वा ऽऽत्थ कथयसि मद्गतमोहनिकृन्तनपूर्वकं त्वत्प्रसादलब्धविवेकेन त्वदुक्तं सर्वं यथाऽर्थं मन्ये । हे पुरुषोत्तम ! चतुर्भुजादिरूपवैलक्षण्यात् पारमेश्वरमकुण्ठितक्रियाज्ञानेच्छाशक्तिसंपन्नं ते तव सोपाधिकं रूपं द्रष्टुमिच्छामि ।  
+तावकमैश्वरं रूपं मया द्रष्टुं शक्यं चेद्दर्शयेत्याह—
 </details>
 </details>
 
@@ -134,6 +157,11 @@ Knowledge, Sovereignty, Power, Strength, Valour and Formidability.
 
 ॥11.3॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+So it is, as Thou hast declared Thyself; I wish to see Thy Lordly form, O Purushottama, omnipotent Lord; if Thou thinkest it is possible for me to see that, O Lord of yogas, then show Thou unto me Thy immutable Self.
+</details>
 </details>
 
 </div>
@@ -149,6 +177,23 @@ Knowledge, Sovereignty, Power, Strength, Valour and Formidability.
 <details><summary>शङ्करनारायणः</summary>
 
 11.3 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवमेतद् यथात्थ त्वमात्मानं परमेश्वरम् ।  
+द्रष्टुमिच्छामि ते रूपमैश्वरं पुरुषोत्तम ॥ ३ ॥
+
+यथा येन प्रकारेण पूर्वोक्तेन त्वया आत्मानं स्वरूपं  
+परमेश्वरं ब्रह्मादीनामपि ईश्वराणामीशितृत्वात् प्रवरं  
+प्रभुम् आत्थकथयसि । एतत् वस्तु एवम् अनेन प्रकारेण स्थितम्, न अत्र मे  
+भ्रान्तिरित्यर्थः । तत एव ते रूपं दिव्यं वपुः ऐश्वरं ईश्वरस्य  
+तव संबन्धि द्रष्टुं साक्षात् निरूपयितुम् इच्छामि अभिकाङ्क्षामि ।  
+अनेन हि अधुना दृष्यमानेन पुरुषाकृतिना रूपेण तत् परं रूपं  
+वाङ्मात्रेण मम केवलं कथितं यत्र इदमेकस्मिन् सर्वमेव स्थितम्,  
+तदिदानीं भगवद्वचनप्रत्ययात् मया सत्यतस्तथा विद्यमानतया  
+प्रतिपन्नम् । अतः पुरुषोत्तम परमपुरुषत्वत्प्रसादात् प्रत्यक्षतः  
+प्रेक्षितुमभिकाङ्क्षामीति ॥ ३ ॥
 </details>
 </details>
 
@@ -230,6 +275,16 @@ Knowledge, Sovereignty, Power, Strength, Valour and Formidability.
 desire; ते Thy; रूपम् form; ऐश्वरम् sovereign; पुरुषोत्तम O Supreme Purusha.Commentary Some commentators take the two halves of this verse as two independent sentences and interpret it thusSo it is; O Supreme Lord; as Thou hast declared Thyself to be. (But still) I desire to see Thy form as Isvara; O Supreme Person.Rupamaisvaram Thy form as Isvara;
 that of Vishnu as possessed of infinite knowledge; sovereignty; power;
 strength; prowess and splendour.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+What You say about Yourself, O great Lord, is just so; O best of persons, I desire to see Your Divine form.
+</details>
+
+<details><summary>Telang</summary>
+
+O highest lord! what you have said about yourself is so. I wish, O best of beings! to see your divine form.
 </details>
 </details>
 

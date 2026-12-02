@@ -29,6 +29,11 @@ title_full = "190 सत्यकी महिमा, असत्यके द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhrigu said, 'Truth is Brahma; Truth is Penance; it is Truth that creates all creatures. It is by Truth that the whole universe is upheld; and it is with the aid of Truth that one goes to heaven. Untruth is only another form of Darkness. It is Darkness that leads downwards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं ब्रह्म तपः सत्यं सत्यं विसृजते प्रजाः।  
@@ -53,6 +58,11 @@ _भृगुजी कहते हैं—_ मुने! सत्य ही
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those who are afflicted by Darkness and covered by it fail to behold the lighted regions of heaven. It has been said that Heaven is Light and that Hell is Darkness. The creatures that dwell in the universe may obtain both heaven and hell.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -84,6 +94,11 @@ _भृगुजी कहते हैं—_ मुने! सत्य ही
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this world also, truth and untruth lead to opposite courses of conduct and opposite indications, such as Righteousness and Unrighteousness, light and darkness, pleasure and pain. Amongst these, that which is Truth is Righteousness; that which is Righteousness is Light; and that which is Light is Happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +154,11 @@ _भृगुजी कहते हैं—_ मुने! सत्य ही
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, that which is Untruth is Unrighteousness; that which is Unrighteousness is Darkness; and that which is Darkness is Sorrow or Misery.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +261,19 @@ _भृगुजी कहते हैं—_ मुने! सत्य ही
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this respect it is said that they that are possessed of wisdom, beholding that the world of lire is overwhelmed with sorrow, both bodily and mental, and with happiness that is sure to end in misery, never suffer themselves to be stupefied. He that is Wise will strive to rescue himself from sorrow. The happiness of living creatures is unstable both here and hereafter. The happiness of creatures that are overwhelmed by Darkness disappears like the splendour of the Moon when afflicted by Rahu. Happiness is said to be of two kinds, viz., bodily and mental. Both in this and the other world, the visible and the invisible fruits (of action) are specified (in the Vedas) for the sake of happiness. There is nothing more important than happiness and among the fruits or consequences of the triple aggregate. Happiness is desirable. It is an attribute of the Soul. Both Virtue and Profit are sought for its sake. Virtue is its root. This, indeed, is its origin. All acts have for their end the attainment of happiness.' [^g12_12_190_1_n1] [^g12_12_190_1_n2] [^g12_12_190_1_n3]
+
+[^g12_12_190_1_n1]: The felicity that is obtained in heaven is not everlasting, being limited in point of duration by the degree or measure of merit that is achieved here.
+
+[^g12_12_190_1_n2]: The Pauranic theory of both the solar and the lunar eclipse is that the Sun and the Moon are sought to be devoured by the Daitya, Rahu.
+
+[^g12_12_190_1_n3]: The sense seems to be that Vedas declare those fruits in order that men may strive for them when they lead to happiness.
+
+"Bharadwaja said, 'You have said that happiness is the highest object, I do not comprehend this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् खलु द्विविधं सुखमुच्यते शारीरं मानसं च। इह खल्वमुष्मिंश्च लोके वस्तुप्रवृत्तयः सुखार्थ-मभिधीयन्ते। न ह्यतः परं त्रिवर्गफलं विशिष्टतरमस्ति स एव काम्यो गुणविशेषो धर्मार्थगुणारम्भस्तद्धेतुर-स्योत्पत्तिः सुखप्रयोजनार्थ आरम्भः॥९॥
@@ -317,6 +350,13 @@ _भरद्वाजने पूछा—_ प्रभो! आपने ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This attribute of the soul that (you say) is so desirable is not sought by the Rishis who are regarded to be engaged in something promising a higher reward. It is heard that the Creator of the three worlds, viz., the puissant Brahman, lives alone, observant of the vow of Brahmacharya. He never devotes himself to the happiness obtainable from the gratification of desire. Also, the divine Master of the universe, the lord of Uma, reduced Kama (the deity of desire) to extinction. For this reason, we say that happiness is not acceptable to high-souled people. Nor does it appear to be a high attribute of the Soul. I cannot put faith in what thy divine self has said, viz., that there is nothing higher than happiness. That there are two kinds of consequences in respect of our acts, viz., the springing of happiness from good acts and of sorrow from sinful, acts, is only a saying that is current in the world.'
+
+"Bhrigu said, 'On this it is said as follows: from Untruth springs Darkness. They that are overwhelmed by Darkness pursue only Unrighteousness and not Righteousness, being overmastered by wrath, covetousness, malice, falsehood, and similar evils. They never obtain happiness either here or hereafter, On the other hand, they are afflicted by various kinds of disease and pain and trouble.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रोच्यते-अनृतात् खलु तमः प्रादुर्भूतं ततस्तमो-ग्रस्ता अधर्ममेवानुवर्तन्ते न धर्मं क्रोधलोभहिंसानृता-दिभिरवच्छन्ना न खल्वस्मिल्ँलोके नामुत्र सुखमाप्नु-वन्ति। विविधव्याधिरुजोपतापैरवकीर्यन्ते। वधबन्धन-परिक्लेशादिभिश्च क्षुत्पिपासाश्रमकृतैरुपतापैरुप-तप्यन्ते। वर्षवातात्युष्णातिशीतकृतैश्च प्रतिभयैः शारीरैर्दुःखैरुपतप्यन्ते। बन्धुधनविनाशविप्रयोगकृतैश्च मानसैः शोकैरभिभूयन्ते जरामृत्युकृतैश्चान्यैरिति॥११॥
@@ -380,6 +420,11 @@ _भृगुजीने कहा—_ मुने! असत्यसे अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are also tortured by Death, imprisonment, and diverse other griefs of that kind, and by the sorrows, attending on hunger and thirst and toil. They are also pained by the numerous bodily griefs that arise from rain and wind and burning heat and exceeding cold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमुखः पवनः स्वर्गे गन्धश्च सुरभिस्तथा।  
@@ -406,6 +451,11 @@ _भृगुजीने कहा—_ मुने! असत्यसे अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are also overwhelmed by numerous mental griefs caused by loss of wealth and separation from friends, as also by griefs caused by decrepitude and death. They that are not touched by these diverse kinds of physical and mental afflictions, know what happiness is. These evils are never found in heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यमेव सुखं स्वर्गे सुखं दुःखमिहोभयम्।  
@@ -425,6 +475,11 @@ _भृगुजीने कहा—_ मुने! असत्यसे अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There delicious breezes blow. In heaven there is also perpetual fragrance. In heaven there is no hunger, no thirst, no decrepitude, no sin. In this world there is both happiness and misery. In hell there is only misery. Therefore, happiness is the highest object of acquisition. The Earth is the progenitrix of all creatures. Females partake of her nature. The male animal is like Prajapati himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +511,13 @@ _भृगुजीने कहा—_ मुने! असत्यसे अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The vital seed, it should be known, is the creative energy. In this way did Brahman ordain in days of old that the creation should go on. Each, affected by his own acts, obtains happiness or misery.'" [^g12_12_190_3_n1]
+
+[^g12_12_190_3_n1]: Nearly the whole of this section is prose.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

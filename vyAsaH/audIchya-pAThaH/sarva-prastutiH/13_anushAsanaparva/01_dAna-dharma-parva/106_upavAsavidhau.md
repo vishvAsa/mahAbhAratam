@@ -29,6 +29,11 @@ title_full = "106 मास, पक्ष एवं तिथिसम्बन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'The disposition is seen, O grandsire, in all the orders of men, including the very Mlechchhas, of observing fasts. The reason, however, of this is not known to us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषामेव वर्णानां म्लेच्छानां च पितामह।  
@@ -53,6 +58,11 @@ _युधिष्ठिरने पूछा—_ पितामह! सभ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It has been heard by us that only Brahmanas and Kshatriyas should observe the vow of fasts. How, O grandsire, are the other orders to be taken as earning any merit by the observance of fasts? How have vows and fasts come to be observed by persons of all orders, O king? What is that end to which one devoted to the observance of fasts attains?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _युधिष्ठिरने पूछा—_ पितामह! सभ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It has been said that fasts are highly meritorious and that fasts are a great refuge. O prince of men, what is the fruit that is earned in this world by the man that observe fasts? By what means is one cleansed of one's sins? By what means doth one acquire righteousness?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपवासः परं पुण्यमुपवासः परायणम्।  
@@ -114,6 +129,11 @@ _युधिष्ठिरने पूछा—_ पितामह! सभ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By what means, O best of the Bharatas, doth one succeed in acquiring heaven and merit? After having observed a fast, what should one give away, O king?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मान्मुच्यते केन धर्ममाप्नोति वा कथम्।  
@@ -133,6 +153,11 @@ _युधिष्ठिरने पूछा—_ पितामह! सभ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O, tell me, what those duties are by which one may succeed in obtaining such objects as lead to happiness?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +189,11 @@ _युधिष्ठिरने पूछा—_ पितामह! सभ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Unto Kunti's son by the deity of Dharma, who was conversant with every duty and who said so unto him, Santanu's son, Bhishma, who was acquainted with every duty, answered in the following words.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +246,11 @@ _भीष्मजीने कहा—_ राजन्! भरतश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma, said, 'In former days, O king, I heard of these high merits, O chief of Bharata's race, as attaching to the observance of fasts according to the ordinance, I had, O Bharata, asked the Rishi Angiras of high ascetic merit, the very same questions which thou hast asked me today. Questioned by me thus, the illustrious Rishi, who sprang from the sacrificial fire, answered me even thus in respect of the observance of fasts according to the ordinance.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिमंगिरसं पूर्वं पृष्टवानस्मि भारत।  
@@ -261,6 +296,11 @@ _भीष्मजीने कहा—_ राजन्! भरतश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Angiras said, 'As regards Brahmanas and Kshatriyas, fasts for three nights at a stretch are ordained for them, O delighter of the Kurus. Indeed, O chief of men, a fast for one night, for two nights, and for three nights, may be observed by them. (They should never go beyond three nights).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मक्षत्रे त्रिरात्रं तु विहितं कुरुनन्दन।  
@@ -286,6 +326,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards Vaisyas and Sudras, the duration of fasts prescribed for them is a single night. If, from folly, they observe fasts for two or three nights, such fasts never lead to their advancement. Indeed, for Vaisyas and Sudras, fasts for two nights have been ordained (on certain special occasions).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्याः शूद्राश्च यन्मोहादुपवासं प्रचक्रिरे।  
@@ -310,6 +355,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fasts for three nights, however, have not been laid down for them by persons conversant with and observant of duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +388,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man of wisdom who, with his senses and soul under control, O Bharata, fasts, by abstaining from one of the two meals, on the fifth and the sixth days of the moon as also on the day of the full moon, becomes endured with forgiveness and beauty of person and conversance with the scriptures. Such a person never becomes childless and poor. He who performs sacrifices for adoring the deities on the fifth and sixth days of the moon, transcends all the members of his family and succeeds in feeding a large number of Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चम्यां वापि षष्ठ्यां च पौर्णमास्यां च भारत।  
@@ -360,6 +415,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who observes fasts on the eighth and the fourteenth days of the dark fortnight, becomes freed from maladies of every kind and possessed of great energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +452,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man who abstains from one meal every day throughout the month called Margasirsha, should, with reverence and devotion, feed a number of Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +514,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By so doing he becomes freed from all his sins. Such a man becomes endued with prosperity, and all kinds of grain become his. He becomes endued with energy. In fact, such a person reaps an abundance of harvest from his fields, acquires great wealth and much corn.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौषमासं तु कौन्तेय भक्तेनैकेन यः क्षिपेत्।  
@@ -469,6 +539,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man, O son of Kunti, who passes the whole month of Pausha, abstaining every day from one of two meals, becomes endued with good fortune and agreeable features and great fame. He who passes the whole month of Magha, abstaining every day from one of the two meals, takes birth in a high family and attains to a position of eminence among his kinsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माघं तु नियतो मासमेकभक्तेन यः क्षिपेत्।  
@@ -488,6 +563,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who passes the whole month of Bhagadaivata, confining himself every day to only one meal becomes a favourite with women who, indeed, readily own his sway.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +595,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who passes the whole of the month of Chaitra, confining himself every day to one meal, takes birth in a high family and becomes rich in gold, gems, and pearls.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चैत्रं तु नियतो मासमेकभक्तेन यः क्षिपेत्।  
@@ -534,6 +619,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The person, whether male or female, who passes the month of Vaisakha, confining himself or herself every day to one meal, and keeping his or her senses under control, succeeds in attaining to a position of eminence among kinsmen. The person who passes the month of Jyaishtha confining himself every day to one meal a day, succeeds in attaining to a position of eminence and great wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +690,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If a woman, she reaps the same reward. He who passes the month of Ashadha confining himself to one meal a day and with senses steadily concentrated upon his duties, becomes possessed of much corn, great wealth, and a large progeny. He who passes the month of Sravana, confining himself to one meal a day, receives the honours of Abhisheka wherever he may happen to reside, and attains to a position of eminence among kinsmen whom he supports.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रावणं नियतो मासमेकभक्तेन यः क्षिपेत्।  
@@ -619,6 +714,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man who confines himself to only one meal a day for the whole month of Proshthapada, becomes endued with great wealth and attains, to swelling and durable affluence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +740,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man who passes the month of Aswin, confining himself to one meal a day, becomes pure in soul and body, possessed of animals and vehicles in abundance, and a large progeny.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवाश्वयुजं मासमेकभक्तेन यः क्षिपेत्।  
@@ -659,6 +764,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who passes the month of Kartika, confining himself to one meal every day, becomes possessed of heroism, many spouses, and great fame. I have now told thee, O chief of men what the fruits are that are obtained by men by observing fasts for the two and ten months in detail. Listen now, O king, to me as I tell thee what the rules are in respect of each of the lunar days.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +816,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man who, abstaining from it every day, takes rice at the expiration of every fortnight, becomes possessed of a great many kine, a large progeny, and a long life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पक्षे पक्षे गते यस्तु भक्तमश्नाति भारत।  
@@ -731,6 +846,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who observes a fast for three nights every month and conducts himself thus for two and ten years, attains to a position of supremacy among his kinsmen and associates, without a rival to contest his claim and without any anxiety caused by any one endeavouring to rise to the same height.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मासि मासि त्रिरात्राणि कृत्वा वर्षाणि द्वादश।  
@@ -750,6 +870,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These rules that I speak of, O chief of Bharata's race, should be observed for two and ten years. Let the inclination be manifested towards it. That man who eats once in the forenoon and once after evening and abstains from drinking (or eating anything) in the interval, and who observes compassion, towards all creatures and pours libations of clarified butter on his sacred fire every day, attains to success, O king, in six years. There is no doubt in this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -773,6 +898,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such a man earns the merit that attaches to the performance of the Agnishtoma sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु प्रातस्तथा सायं भुञ्जानो नान्तरा पिबेत्।  
@@ -795,6 +925,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with merit and freed from every kind of stain, he attains to the region of the Apsaras that echo with the sound of songs and dance, and passes his days in the company of a thousand damsels of great beauty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिवासे सोऽप्सरसां नृत्यगीतविनादिते ।  
@@ -815,6 +950,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He rides on a car of the complexion of melted gold and receives high honours in the region of Brahma. After the exhaustion of that merit such a person comes back to earth and attains to pre-eminence of position.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -843,6 +983,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man who passes one whole year, confining himself every day to only one meal, attains to the merit of the Atiratra sacrifice. He ascends to heaven after death and receives great honours there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु संवत्सरं पूर्णमेकाहारो भवेन्नरः ॥ ३९ ॥  
@@ -868,6 +1013,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon the exhaustion of that merit he returns to earth and attains to a position of eminence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -896,6 +1046,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who passes one whole year observing fasts for three days in succession and taking food on every fourth day, and abstaining from injury from every kind adheres to truthfulness of speech and keeps his senses under control, attains to the merit of the Vajapeya sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -927,6 +1082,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such a person ascends to heaven after death and receives high honours there. That man, O son of Kunti, who passes a whole year observing fasts for five days and taking food on only the sixth day, acquires the merit of the Horse-sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्ठे काले तु कौन्तेय नरः संवत्सरं क्षिपन् ॥ ४३ ॥  
@@ -952,6 +1112,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The chariot he rides is drawn by Chakravakas. Such a man enjoys every kind of happiness in heaven for full forty thousand years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -979,6 +1144,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who passes a whole year observing fasts for seven days and taking food on only every eighth day, acquires the merit of the Gavamaya sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टमेन तु भक्तेन जीवन् संवत्सरं नृप ॥ ४५ ॥  
@@ -1005,6 +1175,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The chariot he rides is drawn by swans and cranes. Such a person enjoys all kinds of happiness in Heaven for fifty thousand years. He who passes a whole year, O king, eating only at intervals of a fortnight, acquires the merit of a continuous fast for six months.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हंससारसयुक्तेन विमानेन स गच्छति ॥ ४६ ॥  
@@ -1030,6 +1205,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This has been said by the illustrious Angiras himself. Such a man dwells in heaven for sixty thousand years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1063,6 +1243,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is roused every morning from his bed by the sweet notes of Vinas and Vallakis and flutes, O king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिर्वर्षसहस्राणि दिवमावसते च सः ॥ ४८ ॥  
@@ -1092,6 +1277,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who passes a whole year, drinking only a little water at the expiration of every month, acquires, O monarch, the merit of the Viswajit sacrifice. Such a man rides a chariot drawn by lions and tigers. He dwells in heaven for seventy thousand years in the enjoyment of every kind of happiness. No fast for more than a month, O chief of men, has been ordained.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवत्सरमिहैकं तु मासि मासि पिबेदपः।  
@@ -1116,6 +1306,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this, O son of Pritha, is the ordinance in respect of fasts that has been declared by sages conversant with duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1157,6 +1352,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man who, unafflicted by disease and free from every malady, observes a fast, verily acquires, at every step the merits that attach to Sacrifices. Such a man ascends to Heaven on a car drawn by swans. Endued with puissance, he enjoys every kind of happiness in heaven for a hundred years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनार्तो व्याधिरहितो गच्छेदनशनं तु यः।  
@@ -1177,6 +1377,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A hundred Apsaras of the most beautiful features wait upon and sport with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1231,6 +1436,13 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is roused from his bed every morning by the sound of the Kanchis and the Nupuras of those damsels. Such a person rides on a car drawn by a thousand swans. Dwelling, again, in a region teeming with hundreds of the most beautiful damsels, he passes his time in great joy.
+
+The person who is desirous of heaven does not like the accession of strength when he becomes weak, or the cure of wounds when he is wounded, or the administration of healing drugs when he is ill, or soothing by others when he is angry, or the mitigation, by the expenditure of wealth, of sorrows caused by poverty, Leaving this world where he suffers only privations of every kind, he proceeds to heaven and rides on cars adorned with gold, his person embellished with ornaments of every kind. There, in the midst of hundreds of beautiful damsels, he enjoys all kinds of pleasure and happiness, cleansed of every sin. Indeed, abstaining from food and enjoyments in this world, he takes leave of this body and ascends to heaven as the fruit of his penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चीनूपुरशब्देन सुप्तश्चैव प्रबोध्यते ॥ ५६ ॥  
@@ -1259,6 +1471,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, freed from all his sins, health and happiness become his and whatever wishes arise in his mind become crowned with fruition.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1329,6 +1546,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such a person rides on a celestial car of golden complexion, of the effulgence of the morning sun, set with pearls and lapis lazuli, resounding with the music of Vinas and Murajas, adorned with banners and lamps, and echoing with the tinkle of celestial bells, such a person enjoys all kinds of happiness in heaven for as many years as there are pores in his body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनश्नन् देहमुत्सृज्य फलं प्राप्नोति मानवः ॥ ६१ ॥  
@@ -1382,6 +1604,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no Sastra superior to the Veda. There is no person more worthy of reverence than the mother. There is no acquisition superior to that of Righteousness, and no penance superior to fast.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति वेदात् परं शास्त्रं नास्ति मातृसमो गुरुः।  
@@ -1422,6 +1649,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is nothing, more sacred, in heaven or earth, than Brahmanas. After the same manner there is no penance that is superior to the observance of fasts. It was by fasts that the deities have succeeded in becoming denizens of heaven. It is by fasts that the Rishis have attained to high success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपोष्य विधिवद् देवास्त्रिदिवं प्रतिपेदिरे।  
@@ -1441,6 +1673,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Viswamitra passed a thousand celestial years, confining himself every day to only one meal, and as the consequence thereof attained to the status of a Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1462,6 +1699,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Chyavana and Jamadagni and Vasishtha and Gautama and Bhrigu--all these great Rishis endued with the virtue of forgiveness, have attained to heaven through observance of fasts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 च्यवनो जमदग्निश्च वसिष्ठो गौतमो भृगुः।  
@@ -1481,6 +1723,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In former days Angiras declared so unto the great Rishis. The man who teaches another the merit of fasts have never to suffer any kind of misery.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1503,6 +1750,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ordinances about fasts, in their due order, O son of Kunti, have flowed from the great Rishi Angiras. The man who daily reads these ordinances or hears them read, becomes freed from sins of every kind. Not only is such a person freed from every calamity, but his mind becomes incapable of being touched by any kind of fault.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1527,6 +1779,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such a person succeeds in understanding the sounds of all creatures other than human, and acquiring eternal fame, become foremost of his species.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

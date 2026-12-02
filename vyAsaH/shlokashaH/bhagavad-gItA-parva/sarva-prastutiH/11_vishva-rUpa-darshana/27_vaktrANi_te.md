@@ -46,6 +46,11 @@ title = "27 वक्त्राणि ते"
 
 11.26 11.27 All these sons of Dhrtarastra like Duryodhana and others like Bhisma, Drona, and Suta's son Karna together with the hosts of monarchs on their side and also the leading warriors on our side, are hastening to their destruction; they enter Your fearful mouths with terrible fangs; some, caught between the teeth are seen with their heads crushed to powder.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Are fast speeding into Thy mouths, terrific with terrific teeth. Some are seen, heads caught between the teeth and ground to dust.'
+</details>
 </details>
 
 </div>
@@ -108,9 +113,22 @@ he says:
 संलग्ना दृश्यन्ते मया सम्यगसंदेहेन।
 </details>
 
+
 <details><summary>रामरायः - २७</summary>
 
 वक्त्राणीति। केचिच्चूर्णितैरुत्तमाङ्गैरुपलक्षिता दशनान्तरेषु विलग्नाःसन्तो मया संदृश्यन्ते। ननु दशनान्तरेषु केचित् किमिव विलग्नाः? अत आह— भक्षितं मांसमिवेति। यथा भक्षितमांसविशेषो दन्तान्तरे लगति, तद्वदित्यर्थः॥२७॥
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+वक्राणीति । त्वरमाणाः सन्तः भयानकानी भयंक्राणि दंष्ट्राकरालानि ते वक्राणि विशन्ति प्रविशन्ति । तत्र केचियोधमुख्याश्चूर्णीकृतैरुत्तमाङ्गैः शिरोभिरुपलक्षिताः सन्तो दशनान्तरेषु दन्तविवरेषु संदृश्यन्ते ।  
+पुनरपि तेषां भगवद्वक्रप्रवेशनमेव सदृष्टान्तं प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+वक्त्राणीति । ये पूर्वोक्ता धार्तराष्ट्रादयः ते सर्वे दंष्ट्राकरालानि विकृतानि भयानकानी भयंकरणानि ते तव वक्त्राणि त्वरमाणाः सन्तो विशन्ति । तव वक्त्राणि प्रविष्टानां मध्ये केचिद्दशनान्तरेषु विलग्नाः सन्तः चूर्णितैरुत्तमाङ्गैः शिरोभिः संदृश्यन्ते । दन्तपङ्क्तिसंलग्नमांसखण्डवत् समुपलभ्यन्त इत्यर्थः ।  
+भगवद्वक्त्रप्रवेशमेव दृष्टान्तेन स्पष्टयति—
 </details>
 </details>
 
@@ -128,6 +146,11 @@ he says:
 
 ॥11.27॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Hasten to enter into Thy mouths of tremendous teeth and of terrific appearance; some are seen, caught in the gaps between (Thy) teeth, their heads crushed to powder.
+</details>
 </details>
 
 </div>
@@ -143,6 +166,19 @@ he says:
 <details><summary>शङ्करनारायणः</summary>
 
 11.27 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. २५२) वक्त्राणि ते त्वरमाणा विशन्ति  
+दंष्ट्राकरालानि भयानकानि ।  
+केचिद् विलग्ना दशनान्तरेषु  
+संदृश्यन्ते चूर्णितैरुत्तमाङ्गैः ॥ २७ ॥
+
+नानारूपैः पुरुषैर्बाध्यमाना  
+विशन्ति ते वक्त्रमचिन्त्यरूपम् ।  
+यौधिष्ठिरा धार्तराष्ट्राश्च योधाः  
+शस्त्रैः कृत्ता विविधैः सर्व एव ॥ २८ ॥
 </details>
 </details>
 
@@ -217,6 +253,11 @@ Some are seen sticking in the gaps between the teeth, with their heads crushed!
 some; विलग्नाः sticking; दशनान्तरेषु in the gaps between the teeth;
 संदृश्यन्ते are found; चूर्णितैः crushed to powder; उत्तमाङ्गैः with
 (their) heads.Commentary How do they enter into the mouth Arjuna continues
+</details>
+
+<details><summary>Telang</summary>
+
+And some with their heads smashed are seen (to be) stuck in the spaces between the teeth.
 </details>
 </details>
 

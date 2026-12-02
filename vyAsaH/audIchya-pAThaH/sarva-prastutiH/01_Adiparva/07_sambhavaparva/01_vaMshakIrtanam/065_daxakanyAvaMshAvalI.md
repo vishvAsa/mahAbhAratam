@@ -78,6 +78,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva)
+
+"Vaisampayana said, 'Then Indra had a consultation with Narayana about the latter's descent on the earth from heaven with all the gods according to their respective parts. And, having commanded all the dwellers in heaven, Indra returned from the abode of Narayana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदिश्य च स्वयं शक्रः सर्वानेव दिवौकसः।  
@@ -93,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 क्षयात् स्थानात् ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्षयान्नारायणस्य ह इत्यत्र क्षयात् मन्दिरात् । ‘निवेशः शरणं क्षयः’ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -102,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the dwellers in heaven gradually became incarnate on earth for the destruction of the Asuras and for the welfare of the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +139,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then, O tiger among kings, the celestials had their births, according as they pleased, in the races of Brahmarshis and royal sages.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +166,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they slew the Danavas, Rakshasas, Gandharvas and Snakes, other man-eaters, and many other creatures. And, O bull in the Bharata race, the Danavas, Rakshasas and Gandharvas and Snakes, could not slay the incarnate celestials even in their infancy, so strong they were.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +215,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'I desire to hear from the beginning of the births of the gods, the Danavas, the Gandharvas, the Apsaras, men, Yakshas and Rakshasas. Therefore, it behoveth thee to tell me about the births of all creatures.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवसङ्घानां गन्धर्वाप्सरसां तथा ।  
@@ -215,6 +247,11 @@ _जनमेजय बोले—_ भगवन्! मैं देवता,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Indeed, I shall, having bowed down to the Self-create, tell thee in detail the origin of the celestials and other creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते कथयिष्यामि नमस्कृत्य स्वयम्भुवे।  
@@ -240,6 +277,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is known that Brahman hath six spiritual sons, viz., Marichi, Atri, Angiras, Pulastya, Pulaha and Kratu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः।  
@@ -259,6 +301,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Marichi's son is Kasyapa, and from Kasyapa have sprung these creatures. Unto Daksha (one of the Prajapatis) were born thirteen daughters of great good fortune.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +329,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The daughters of Daksha are, O tiger among men and prince of the Bharata race, Aditi, Diti, Danu, Kala, Danayu, Sinhika, Krodha, Pradha, Viswa, Vinata, Kapila, Muni, and Kadru. The sons and grandsons of these, gifted with great energy, are countless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदितिर्दितिर्दनुः काला दनायुः सिंहिका तथा।  
@@ -304,6 +356,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From Aditi have sprung the twelve Adityas who are the lords of the universe. And, O Bharata, as they are according to their names, I shall recount them to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदित्यां द्वादशादित्याः सम्भूता भुवनेश्वराः।  
@@ -325,6 +382,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are Dhatri, Mitra, Aryaman, Sakra, Varuna, Ansa, Vaga, Vivaswat, Usha, Savitri, Tvashtri, and Vishnu. The youngest, however, is superior to them all in merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +415,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Diti had one son called Hiranyakasipu. And the illustrious Hiranyakasipu had five sons, all famous throughout the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एक एव दितेः पुत्रो हिरण्यकशिपुः स्मृतः।  
@@ -372,6 +439,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The eldest of them all was Prahlada, the next was Sahradha; the third was Anuhrada; and after him were Sivi and Vashkala.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +471,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, it is known everywhere that Prahlada had three sons. They were Virochana, Kumbha, and Nikumbha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रह्रादस्य त्रयः पुत्राः ख्याताः सर्वत्र भारत।  
@@ -425,6 +502,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And unto Virochana was born a son, Vali, of great prowess. And the son of Vali is known to be the great Asura, Vana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरोचनस्य पुत्रोऽभूद् बलिरेकः प्रतापवान्।  
@@ -444,6 +526,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And blessed with good fortune, Vana was a follower of Rudra, and was known also by the name of Mahakala. And Danu had forty sons, O Bharata!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +566,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The eldest of them all was Viprachitti of great fame Samvara, and Namuchi and Pauloman; Asiloman, and Kesi and Durjaya; Ayahsiras, Aswasiras, and the powerful Aswasanku; also Gaganamardhan, and Vegavat, and he called Ketumat; Swarbhanu, Aswa, Aswapati, Vrishaparvan, and then Ajaka; and Aswagriva, and Sukshama, and Tuhunda of great strength, Ekapada, and Ekachakra, Virupaksha, Mahodara, and Nichandra, and Nikumbha, Kupata, and then Kapata; Sarabha, and Sulabha, Surya, and then Chandramas; these in the race of Danu are stated to be well-known.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +615,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Surya and Chandramas (the Sun and the Moon) of the celestials are other persons, and not the sons of Danu as mentioned above.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +669,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The following ten, gifted with great strength and vigour, were also, O king, born in the race of Danu;--Ekaksha, Amritapa of heroic courage, Pralamva and Naraka, Vatrapi, Satrutapana, and Satha, the great Asura; Gavishtha, and Vanayu, and the Danava called Dirghajiva. And, O Bharata, the sons and the grandsons of these were known to be countless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकाक्षो मृतपा वीरः प्रलम्बनरकावपि।  
@@ -602,6 +704,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sinhika gave birth to Rahu, the persecutor of the Sun and the Moon, and to three others, Suchandra, Chandrahantri, and Chandrapramardana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहिका सुषुवे पुत्रं राहुं चन्द्रार्कमर्दनम्।  
@@ -621,6 +728,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the countless progeny of Krura (krodha) were as crooked and wicked as herself. And the tribe was wrathful, of crooked deeds, and persecutors of their foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -647,6 +759,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Danayu also had four sons who were bulls among the Asuras. They were Vikshara, Vala, Vira, and Vritra the great Asura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दनायुषः पुनः पुत्राश्चत्वारोऽसुरपुङ्गवाः ।  
@@ -666,6 +783,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the sons of Kala were all like Yama himself and smiter of all foes. And they were of great energy, and oppressors of all foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +809,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the sons of Kala were Vinasana and Krodha, and then Krodhahantri, and Krodhasatru. And there were many others among the sons of Kala.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनाशनश्च क्रोधश्च क्रोधहन्ता तथैव च।  
@@ -707,6 +834,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sukra, the son of a Rishi, was the chief priest of the Asuras. And the celebrated Sukra had four sons who were priests of the Asuras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुराणामुपाध्यायः शुक्रस्त्वृषिसुतोऽभवत् ।  
@@ -723,6 +855,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 असुराणामुपाध्यायः शक्रस्त्वषिसुतोऽभवत्।  
 ख्याताश्चोशनसः पुत्राश्चत्वारोऽसुरयाजकाः॥३६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+असुराणामुपाध्याय इत्यत्र शुक्र इति ख्यातः कवेः कविनामकभृगुपुत्रस्य पुत्रः असुराणामुपाध्याय इति योजना । कविपुत्रत्वादेव हि शुक्रः काव्य इत्युच्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -732,6 +869,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they were Tashtadhara and Atri, and two others of fierce deeds. They were like the Sun himself in energy, and set their hearts on acquiring the regions of Brahman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +885,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 इनके अतिरिक्त त्वष्टाधर तथा अत्रि ये दो पुत्र और हुए, जो रौद्र कर्म करने और करानेवाले थे। उशनाके सभी पुत्र सूर्यके समान तेजस्वी तथा ब्रह्मलोकको ही परम आश्रय माननेवाले थे॥३७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वष्टाऽवर इत्यत्र त्वष्टा अवरः अनुजः, तथा अत्रिश्चेति द्वौ; अन्यौ भद्रकर्म्मिणौ पुत्रौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -752,6 +899,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus hath been recited by me, as heard in the Purana, of progeny of the gods and the Asuras, both of great strength and energy. I am incapable, O king, of counting the descendants of these, countless as they are, are not much known to fame.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +926,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And the sons of Vinata were Tarkhya and Arishtanemi, and Garuda and Aruna, and Aruni and Varuni.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -827,6 +984,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sesha or Ananta, Vasuki, Takshaka, Kumara, and Kulika are known to be the sons of Kadru; and Bhimasena, Ugrasena, Suparna, Varuna, Gopati, and Dhritarashtra, and Suryavarchas the seventh, Satyavachas, Arkaparna, Prayuta, Bhima, and Chitraratha known to fame, of great learning, and a controller of his passions, and then Kalisiras, and, O king, Parjanya, the fourteenth in the list, Kali, the fifteenth, and Narada, the sixteenth--these Devas and Gandharvas are known to be the sons of Muni (Daksha's daughter as mentioned before). I shall recount many others, O Bharata!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनोग्रसेनौ च सुपर्णो वरुणस्तथा।  
@@ -841,6 +1003,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! भीमसेन, उग्रसेन, सुपर्ण, वरुण, गोपति, धृतराष्ट्र, सातवें सूर्यवर्चा, सत्यवाक्, अर्कपर्ण, विख्यात प्रयुत, भीम, सर्वज्ञ और जितेन्द्रिय चित्ररथ, शालिशिरा, चौदहवें पर्जन्य, पंद्रहवें कलि और सोलहवें नारद—से सब देवगन्धर्व जातिवाले सोलह पुत्र मुनिके गर्भसे उत्पन्न कहे गये हैं॥४२—४४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मौनेयाः परिकीर्तिता इत्यत्र मौनेयाः मुनिनामककश्यपपत्नीपुत्राः ।
 </details>
 </details>
 
@@ -863,6 +1030,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Anavadya Manu, Vansa, Asura, Marganapria, Anupa, Subhaga, Vasi, were the daughters brought forth by Pradha, Siddha, and Purna, and Varhin, and Purnayus of great fame, Brahmacharin, Ratiguna, and Suparna who was the seventh; Viswavasu, Bhanu, and Suchandra who was the tenth, were also the sons of Pradha. All these were celestial Gandharvas. And it is also known that this Pradha of great fortune, through the celestial Rishi (Kasyapa, her husband), brought forth the sacred of the Apsaras, Alamvusha, Misrakesi, Vidyutparna, Tilottama, Aruna, Rakshita, Rambha, Manorama, Kesini, Suvahu, Surata, Suraja, and Supria were the daughters, and Ativahu and the celebrated Haha and Huhu, and Tumvuru were the sons--the best of Gandharvas--of Pradha and Amrita.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -886,6 +1058,13 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 
 भारत! इसके अतिरिक्त अन्य बहुत-से वंशोंकी उत्पत्तिका वर्णन करता हूँ। प्राधा नामवाली दक्षकन्याने अनवद्या, मनु, वंशा, असुरा, मार्गणप्रिया, अरूपा, सुभगा और भासी इन कन्याओंको उत्पन्न किया। सिद्ध, पूर्ण, बार्हि, महायशस्वी पूर्णायु, ब्रह्मचारी, रतिगुण, सातवें सुपर्ण, विश्वावसु, भानु और दसवें सुचन्द्र—से दस देव-गन्धर्व भी प्राधाके ही पुत्र बताये गये हैं। इनके सिवा महाभागा देवी प्राधाने पहले देवर्षि (कश्यप)-के समागमसे इन प्रसिद्ध अप्सराओंके शुभ लक्षणवाले समुदायको उत्पन्न किया था। उनके नाम ये हैं—अलम्बुषा, मिश्रकेशी, विद्युत्पर्णा, तिलोत्तमा, अरुणा, रक्षिता, रम्भा, मनोरमा, केशिनी, सुबाहु, सुरता, सुरजा और सुप्रिया। अतिबाहु, सुप्रसिद्ध हाहा और हूहू तथा तुम्बुरु—ये चार श्रेष्ठ गन्धर्व भी प्राधाके ही पुत्र माने गये हैं॥४५—५१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इमं त्वप्सरसाम् इत्यत्र इमं वक्ष्यमाणम् ।
+
+सुप्रिया च सुबाहुश्च इत्यत्र ऽसुप्रियाऽ इत्यस्य पूर्वेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -895,6 +1074,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmanas, kine, Gandharvas, and Apsaras, were born of Kapila as stated in the Purana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -917,6 +1101,11 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus hath been recited to thee by me the birth of all creatures duly--of Gandharvas and Apsaras, of Snakes, Suparnas, Rudras, and Maruts; of kine and of Brahmanas blessed with great good fortune, and of sacred deeds. And this account (if read) extendeth the span of life, is sacred, worthy of all praise, and giveth pleasure to the ear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -961,6 +1150,13 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It should be always heard and recited to others, in a proper frame of mind.
+
+"He who duly readeth this account of the birth of all high-souled creatures in the presence of the gods and Brahmanas, obtaineth large progeny, good fortune, and fame, and attaineth also to excellent worlds hereafter.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "048 अभिमन्युद्वारा अश्वके�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Phalguni's son once more pierced Karna in the car with a barbed arrow, and for angering him still further, he pierced him with fifty other shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कर्णं कर्णिना कर्णे पुनर्विव्याध फाल्गुनिः।  
@@ -115,6 +120,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Radha pierced Abhimanyu in return with as many shafts. Covered all over with arrows, Abhimanyu, then, O sire, looked exceedingly beautiful. Filled with rage, he caused Karna also to be bathed in blood. Mangled with arrows and covered with blood, the brave Karna also shone greatly. Both of them pierced with arrows, both bathed in blood, those illustrious warriors then resembled a couple of flowering Kinsukas. The son of Subhadra then slew six of Karna's brave counsellors, conversant with all modes of warfare, with their steeds and charioteers and cars. As regards other great bowmen Abhimanyu fearlessly pierced each of them in return, with ten arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुभौ शरचित्राङ्गौ रुधिरेण समुक्षितौ।  
@@ -155,6 +165,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That feat of his seemed highly wonderful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेतरान् महेष्वासान् दशभिर्दशभिः शरैः।  
@@ -174,6 +189,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slaying next the son of the ruler of the Magadhas, Abhimanyu, with six straight shafts, slew the youthful Aswaketu with his four steeds and charioteer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +215,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then slaying, with a sharp razor-headed arrow, the Bhoja prince of Martikavata, bearing the device of an elephant (on his banner), the son of Arjuna uttered a loud shout and began to scatter his shafts on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्तिकावतकं भोजं ततः कुञ्जरकेतनम्।  
@@ -214,6 +239,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the son of Duhsasana pierced the four steeds of Abhimanyu with four shafts, his charioteer with one and Abhimanyu himself with ten.
+
+The son of Arjuna, then, piercing Duhsasana's son with ten fleet shafts, addressed him in a loud tone and with eyes red in wrath, said, 'Abandoning the battle, thy sire hath fled like a coward. It is well thou knowest how to fight. Thou shalt not, however, escape today with life.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +272,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying these words unto him, Abhimanyu sped a long arrow, well polished by smith's hand, at his foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +324,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Drona cut that arrow with three shafts of his own.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा वचनं कर्मारपरिमार्जितम् ।  
@@ -307,6 +349,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Leaving Aswatthaman alone, Arjuna's son struck Salya, in return, fearlessly pierced him in the chest with highly nine shafts, equipped with vulture's feathers. That feat seemed highly wonderful. The son of Arjuna then cut off Salya's bow and slew both his Parshni charioteers. Abhimanyu then pierced Salya himself with six shafts made wholly of iron.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +382,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, the latter, leaving that steedless car, mounted another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यार्जुनिर्ध्वजं छित्त्वा हत्वोभौ पार्ष्णिसारथी ॥ १४ ॥  
@@ -361,6 +413,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Abhimanyu then slew five warriors., named Satrunjaya, and Chandraketu, and Mahamegba, and Suvarchas, and Suryabhasa. He then pierced Suvala's son. The latter piercing Abhimanyu with three arrows, said unto Duryodhana, 'Let us all together grind this one, else, fighting singly with us he will slay us all. O king, think of the means of slaying this one, taking counsel with Drona and Kripa and others.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +448,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Karna, the son of Vikartana, said unto Drona, 'Abhimanyu grindeth us all.
+
+Tell us the means by which we may slay him.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्व एनं विमथ्नीमः पुरैकैकं हिनस्ति नः।  
@@ -410,6 +474,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, the mighty bowman, Drona, addressing them all, said, 'Observing him with vigilance, have any of you been able to detect any defeat in this youth? He is careening in all directions. Yet have any of you been able to detect today the least hole in him? Behold the lightness of hand and quickness of motion of this lion among men, this son of Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +511,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the track of his car, only his bow drawn to a circle can be seen, so quickly is he aiming his shafts and so quickly is he letting them off.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति वास्यान्तरं किंचित् कुमारस्याथ पश्यत।  
@@ -462,6 +536,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, this slayer of hostile heroes, viz., the son of Subhadra, gratifieth me although he afflicteth my vital breath and stupefieth me with shafts. Even the mightiest car-warriors, filled with wrath, are unable to detect any flaw in him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -490,6 +569,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Subhadra, therefore, careering on the field of battle, gratifieth me greatly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -521,6 +605,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not see that in battle there is any difference between the wielder of Gandiva himself and this one of great lightness of hand, filling all the points of the horizon with his mighty shafts.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरं यस्य संरब्धा न पश्यन्ति महारथाः।  
@@ -547,6 +636,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words, Karna, afflicted with the shafts of Arjuna's son, once more said unto Drona, 'Exceedingly afflicted with the shafts of Abhimanyu, I am staying in battle, only because (as a warrior) I should stay here. Indeed, the arrows of this south of great energy are exceedingly fierce.
+
+Terrible as they are and possessed of the energy of fire, these arrows are weakening my heart.' The preceptor then, slowly and with a smile, said unto Karna, 'Abhimanyu is young, his prowess is great. His coat of mail is impenetrable. This one's father had been taught by me the method of wearing defensive armour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -606,6 +702,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This subjugator of hostile towns assuredly knoweth the entire science (of wearing armour).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभेद्यमस्य कवचं युवा चाशुपराक्रमः।  
@@ -628,6 +729,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With shafts well shot, you can, however, cut off his bow, bow-string, the reins of his steeds, the steeds themselves, and two Parshni charioteers. O mighty bowman, O son of Radha, if competent, do this. Making him turn back from the fight (by this means), strike him then.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीषूंश्च हयांश्चैव तथोभौ पार्ष्णिसारथी।  
@@ -647,6 +753,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With his bow in hand he is incapable of being vanquished by the very gods and the Asuras together. If you wish, deprive him of his car, and divest him of his bow.'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -669,6 +780,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of the preceptor, Vikartana's son Karna quickly cut off, by means of his shafts, the bow of Abhimanyu, as the latter was shooting with great activity. He, of Bhoja's race (viz., Kritavarman) then slew his steeds, and Kripa slew his two Parshni charioteers. The others covered him with showers of arrows after he had been divested of his bow. Those six great car-warriors, with great speed, when speed was so necessary, ruthlessly covered that carless youth, fighting single-handed with them, with showers of arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -720,6 +836,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bowless and carless, with an eye, however, to his duty (as a warrior), handsome Abhimanyu, taking up a sword and a shield, jumped into the sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च्छिन्नधन्वा विरथः स्वधर्ममनुपालयन् ॥ ३४ ॥  
@@ -745,6 +866,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Displaying great strength and great activity, and describing the tracks called Kausika and others, the son of Arjuna fiercely coursed through the sky, like the prince of winged creatures (viz., Garuda.). 'He may fall upon me sword in hand,' with such thoughts, those mighty bowmen, were on the lookout for the laches of Abhimanyu, and began to pierce him in that battle, with their gaze turned upwards.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -803,6 +929,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Drona of mighty energy, that conqueror of foes with a sharp arrow quickly cut off the hilt, decked with gems, of Abhimanyu's sword.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य द्रोणोऽच्छिनन्मुष्टौ खड्‌गं मणिमयत्सरुम् ॥ ३७ ॥  
@@ -829,6 +960,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Radha's son Karna, with sharp shafts, cut off his excellent shield. Deprived of his sword and shield thus, he came down, with sound limbs, from the welkin upon the earth. Then taking up a car-wheel, he rushed in wrath against Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -861,6 +997,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His body bright with the dust of car-wheels, and himself holding the car-wheel in his upraised arms, Abhimanyu looked exceedingly beautiful, and imitating Vasudeva (with his discus), became awfully fierce for a while in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चक्ररेणूज्ज्वलशोभिताङ्गो  
@@ -884,6 +1025,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His robes dyed with the blood flowing (from his wounds), his brow formidable with the wrinkles visible thereon, himself uttering loud leonine roars, lord Abhimanyu of immeasurable might, staying in the midst of those kings, looked exceedingly resplendent on the field of battle.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "159 प्रश्नके रूपमें आर्ष्ट
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Having approached that one, whose sins had been consumed by asceticism, Yudhishthira announced his name, and gladly greeted him, bending his head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्तमासाद्य तपसा दग्धकिल्बिषम् ।  
@@ -74,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then Krishna, and Bhima, and the devout twins, having bowed down their heads unto the royal sage, stood (there) surrounding him. And that priest of the Pandavas, the virtuous Dhaumya, also duly approached that vow-observing sage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव धौम्यो धर्मज्ञः पाण्डवानां पुरोहितः।  
@@ -93,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And by his prophetic eye that virtuous Muni had already known (the identity of) those foremost of the Kurus, the sons of Pandu. And he said unto them. 'Be ye seated.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that one of rigid austerities, after having duly received that chief of the Kurus, when the latter with his brothers had seated himself enquired after his welfare saying, 'Dost thou not turn thy inclination upon untruth?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरूणामृषभं पार्थं पूजयित्वा महातपाः।  
@@ -138,6 +158,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And art thou intent upon virtue? And.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +189,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Partha, hath not thy attention to thy father and thy mother diminished? Are all thy superiors, and the aged, and those versed in the Vedas, honoured by thee? And O Pritha's son, dost thou not turn thy inclination unto sinful acts?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् ते गुरवः सर्वे वृद्धा वैद्याश्च पूजिताः।  
@@ -189,6 +219,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And dost thou, O best of the Kurus, properly know how to perform meritorious acts, and to eschew wicked deeds? Dost thou not exalt thyself? And are pious men gratified, being honoured by thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुकृतं प्रतिकर्तुं च कच्चिद्धातुं च दुष्कृतम्।  
@@ -213,6 +248,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And even dwelling in the woods, dost thou follow virtue alone?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +282,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Partha, doth not Dhaumya grieve at thy conduct? Dost thou follow the customs of thy ancestors, by charity, and religious observances, and asceticism, and purity, and candour, and forgiveness?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् धौम्यस्त्वदाचारैर्न पार्थ परितप्यते।  
@@ -266,6 +311,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And dost thou go along the way taken by the royal sages? On the birth of a son in their (respective) lines, the Pitris in their regions, both laugh and grieve, thinking--Will the sinful acts of this son of ours harm us, or will meritorious deeds conduce to our welfare?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वे स्वे किल कुले जाते पुत्रे नप्तरि वा पुनः।  
@@ -287,6 +337,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He conquereth both the worlds that payeth homage unto his father, and mother, and preceptor, and Agni, and fifthly, the soul.' Yudhishthira said, 'O worshipful one, those duties have been mentioned by thee as excellent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +373,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To the best of my power I duly and properly discharge them.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +415,11 @@ _युधिष्ठिरने कहा—_ भगवन्! आर्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arshtishena said, 'During the Parvas sages subsisting on air and water come unto this best of the mountains ranging through the air.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +486,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on the summits of the mountain are seen amorous Kimpurushas with their paramours, mutually attached unto each other; as also, O Partha, many Gandharvas and Apsaras clad in white silk vestments; and lovely-looking Vidyadharas, wearing garlands; and mighty Nagas, and Suparnas, and Uragas, and others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्याधरगणाश्चैव स्रग्विणः प्रियदर्शनाः ।  
@@ -447,6 +517,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on the summits of the mountain are heard, during the Parvas, sounds of kettle-drums, and tabors, shells and mridangas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्य चोपरि शैलस्य श्रूयते पर्वसंधिषु।  
@@ -466,6 +541,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of the Bharatas, even by staying here, ye shall hear those sounds; do ye by no means feel inclined to repair thither.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +567,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Further, O best of the Bharata race, it is impossible, to proceed beyond this. That place is the sporting-region of the celestials. There is no access thither for mortals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाप्यतः परं शक्यं गन्तुं भरतसत्तमाः।  
@@ -506,6 +591,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, at this place all creatures bear ill-will to, and the Rakshasas chastise, that man who committeth aggression, be it ever so little.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +623,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beyond the summit of this Kailasa cliff, is seen the path of the celestial sages.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यातिक्रम्य शिखरं कैलासस्य युधिष्ठिर।  
@@ -552,6 +647,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If any one through impudence goeth beyond this, the Rakshasas slay him with iron darts and other weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +677,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, O child, during the Parvas, he that goeth about on the shoulders of men, even Vaisravana is seen in pomp and grandeur surrounded by the Apsaras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +723,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when that lord of all the Rakshasas is seated on the summit, all creatures behold him like unto the sun arisen, O best of Bharatas, that summit is the sporting-garden of the celestials, and the Danavas, and the Siddhas, and Vaisravana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवसिद्धानां तथा वैश्रवणस्य च।  
@@ -649,6 +759,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And during the Parvas, as Tumburu entertaineth the Lord of treasures, the sweet notes of his song are heard all over the Gandhamadana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपासीनस्य धनदं तुम्बुरोः पर्वसंधिषु।  
@@ -668,6 +783,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O child, O Yudhishthira, here during the Parvas, all creatures see and hear marvels like this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -689,6 +809,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Pandavas, till ye meet with Arjuna, do ye stay here, partaking of luscious fruits, and the food of the Munis. O child as thou hast come hither, do thou not betray any impertinence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भुञ्जाना मुनिभोज्यानि रसवन्ति फलानि च।  
@@ -709,6 +834,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O child, after living here at thy will and diverting thyself as thou listest, thou wilt at length rule the earth, having conquered it by the force of thy arms.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

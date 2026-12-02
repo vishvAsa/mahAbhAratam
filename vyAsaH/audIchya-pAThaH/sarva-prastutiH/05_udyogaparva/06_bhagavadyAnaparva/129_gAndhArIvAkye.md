@@ -29,6 +29,11 @@ title_full = "129 धृतराष्ट्रका गान्धारी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Hearing these words of Krishna, king Dhritarashtra lost no time in addressing Vidura, who was conversant with all dictates of virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णस्य तु वचः श्रुत्वा धृतराष्ट्रो जनेश्वरः।  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king said, 'Go, O child, unto Gandhari, possessed of great wisdom and foresight and bring her hither. With her I will solicit this wicked-hearted (son of mine).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If she can pacify this wicked wretch, of evil heart, we may yet be able to act according to the words of our friend Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि लोभाभिभूतस्य पन्थानमनुदर्शयेत् ।  
@@ -113,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It may be that speaking words in recommendation of peace, she may yet succeed in pointing out the right path to this fool, afflicted by avarice and having wicked allies, If she can dispel this great and dreadful calamity (about to be) occasioned by Duryodhana, it will then conduce to the attainment and preservation of happiness and peace for ever and ever.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +158,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of the king, Vidura, at Dhritarashtra's command, brought (thither) Gandhari, possessed of great foresight. And Dhritarashtra then addressed Gandhari and said, 'Behold, O Gandhari, this thy son of wicked soul, transgressing all my commands, is about to sacrifice both sovereignty and life in consequence of his lust for sovereignty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +209,11 @@ _उस समय धृतराष्ट्रने कहा—_ गान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of wicked soul and little understanding, he hath, like one of uncultivated mind, left the court, with his sinful counsellors, disregarding his superiors and setting at naught the words of his well-wishers.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशिष्टवदमर्यादः पापैः सह दुरात्मवान्।  
@@ -208,6 +238,11 @@ _उस समय धृतराष्ट्रने कहा—_ गान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Hearing these words of her husband, that princess of great fame, Gandhari, desirous of what was highly beneficial, said these words, 'Bring hither, without loss of time, that kingdom-coveting, sick son of mine. He that is of uncultivated heart and sacrificeth both virtue and profit, doth not deserve to govern a kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +414,13 @@ _गान्धारीने कहा—_ महाराज! राज्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For all that, however, Duryodhana, who is destitute of humility hath, by every means, obtained a kingdom. Indeed, O Dhritarashtra, thou so fond of thy son, art very much to be blamed for this, for knowing well his sinfulness, thou followest yet his counsel. That son of thine, completely possessed by lust and wrath is now the slave of delusion, and is, therefore, incapable, O king, of being now forcibly turned back by thee. Thou art now reaping the fruit, O Dhritarashtra, of having made over the kingdom to an ignorant fool of wicked soul, possessed by avarice and having wicked counsellors. Why is the king indifferent (today) to that disunion, which is about to take place between persons related so closely? Indeed, beholding thee disunited with those that are thy own, thy enemies will laugh at thee. Who is there that would use force for getting over that calamity, O king, which can be overcome by conciliation and gift?'
+
+"Vaisampayana continued, 'Kshattri then, and at Dhritarashtra's command, and of his mother's also, once more caused vindictive Duryodhana to enter the court.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शासनाद् धृतराष्ट्रस्य दुर्योधनममर्षणम् ।  
@@ -398,6 +440,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Expectant of his mother's words, the prince re-entered the court, with eyes red as copper from wrath, and breathing heavily as a snake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +466,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding her son, who was treading in a wrong path, enter the court, Gandhari rebuked him severely and said these words for bringing about peace.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रविष्टमभिप्रेक्ष्य पुत्रमुत्पथमास्थितम् ।  
@@ -438,6 +490,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Gandhari said, 'O Duryodhana, attend, O dear son, to these words of mine that are beneficial to thee as also to all thy followers,--words that thou art competent to obey and that will conduce to thy happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +521,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Duryodhana, obey thou the words of thy well-wishers, those words, viz., which that best of the Bharatas--thy father--and Bhishma, and Drona, and Kripa, and Kshattri, have spoken.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन यदाह त्वां पिता भरतसत्तम।  
@@ -483,6 +545,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou makest peace, thou wouldst by that render homage to Bhishma, to thy father, to me, and to all thy well-wishers with Drona at their head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +575,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of great wisdom, nobody, O best of the Bharatas, succeedeth by his own desire alone in acquiring and keeping or enjoying a kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -560,6 +632,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One that hath not his senses under control, cannot enjoy sovereignty for any length of time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामक्रोधौ हि पुरुषमर्थेभ्यो व्यपकर्षतः।  
@@ -580,6 +657,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that hath his soul under control and is endued with great intelligence, can rule a kingdom. Lust and wrath wean away a man from his possessions and enjoyments. Conquering these foes first, a king bringeth the earth under his subjection. Sovereignty over men is a great thing. Those that are of wicked souls may easily desire to win a kingdom, but they are not competent to retain a kingdom (when won). He that desireth to obtain extensive empire must bind his senses to both profit and virtue, for if the senses are restrained, intelligence increaseth, like fire that increaseth when fed with fuel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकेश्वर प्रभुत्वं हि महदेतद् दुरात्मभिः।  
@@ -599,6 +681,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If not controlled, these can even slay their possessor, like unbroken and furious horses, capable of killing an unskilful driver.
+
+One that seeketh to conquer his counsellors without conquering his own self, and to conquer foes without conquering his counsellors, is soon vanquished himself and is ruined. He who conquereth his own self first, taking it for a foe, will not seek in vain to conquer his counsellors and enemies afterwards.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,6 +759,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Prosperity worshippeth greatly that person who hath conquered his senses and his counsellors, who inflicteth punishments on transgressors, who acteth after deliberation, and who is possessed of wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानमेव प्रथमं द्वेष्यरूपेण योजयेत्।  
@@ -710,6 +804,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Lust and wrath that dwell in the body are deprived of their strength by wisdom, like a couple of fishes ensnared in a net with close holes. Those two in consequence of which the gods shut the gates of heaven against one, who freed from worldly propensities is desirous of going thither, are excited by lust and wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुद्राक्षेणेव जालेन झषावपिहितावुभौ ।  
@@ -734,6 +833,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king who knoweth well how to conquer lust and wrath and avarice and boastfulness and pride, can own the sovereignty of the whole earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -791,6 +895,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who is desirous of gaining wealth and virtue and vanquishing his enemies, should always be engaged in controlling his passions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सततं निग्रहे युक्त इन्द्रियाणां भवेन्नृपः।  
@@ -836,6 +945,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Influenced by lust, or from wrath, he that behaveth deceitfully towards his own kinsmen or others, can never win many allies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकीभूतैर्महाप्राज्ञैः शूरैररिनिबर्हणैः ।  
@@ -855,6 +969,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Uniting thyself with those chastisers of foes--the heroic sons of Pandu--who are all endued with great wisdom, thou canst, O son, enjoy the earth in happiness.
+
+What Bhishma, the son of Santanu, and that mighty car-warrior, Drona, have told thee is, O son, quite true,--Krishna and Dhananjaya are invincible. Seek thou, therefore, the protection of this mighty-armed one, this one that is not worried by exertion, for if Kesava becometh gracious, both sides will be happy. That min, who is not obedient to the wishes of wise and learned friends, always seeking his prosperity, only gladdeneth his enemies. O son, there is no good in battle, no virtue, no profit. How can it bring happiness then?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -882,6 +1003,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even victory is not always certain. Do not set thy heart, therefore, on battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रपद्यस्व महाबाहुं कृष्णमक्लिष्टकारिणम् ।  
@@ -907,6 +1033,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of great wisdom, Bhishma and thy father and Vahlika (formerly) gave unto the Pandavas their share (of the kingdom) from fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -947,6 +1078,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O chastiser of foes, never think of disunion with them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1005,6 +1141,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou beholdest today the fruit of that (peaceful) cession in the fact of thy sovereignty over the whole earth, with all its thorns removed by those heroes. Give, O chastiser of foes, unto the son of Pandu what is their due. If thou wishest to enjoy, with the counsellors even half (the empire), let their share then be given unto them. Half the earth is sufficient to yield the means of support unto thee and thy counsellors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयच्छ पाण्डुपुत्राणां यथोचितमरिंदम ।  
@@ -1024,6 +1165,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By acting according to the words of thy well-wishers, thou wilt, O Bharata, win great fame.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1045,6 +1191,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A quarrel with the sons of Pandu who are all endued with prosperity, who have their souls under complete control, who are possessed of great intelligence and have conquered their passions, will only divest thee of thy great prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रीमद्भिरात्मवद्भिस्तैर्बुद्धिमद्भिर्जितेन्द्रियैः ।  
@@ -1065,6 +1216,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dispelling the wrath of all thy well-wishers, rule thou thy kingdom as becometh thee, giving, O bull of Bharata's race, unto the sons of Pandu the share that belongeth to them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निगृह्य सुहृदां मन्युं शाधि राज्यं यथोचितम्।  
@@ -1084,6 +1240,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son, persecution of the sons of Pandu for full thirteen years hath been enough.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1110,6 +1271,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Augmented by lust and wrath, quench (that fire) now, O thou of great wisdom. Thou that covetest the wealth of the Pandavas are not a match for them, nor this Suta's son, who is exceedingly wrathful, nor this thy brother Dussasana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैष शक्तः पार्थानां यस्त्वमर्थमभीप्ससि।  
@@ -1135,6 +1301,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, when Bhishma and Drona and Kripa and Karna and Bhimasena and Dhananjaya and Dhrishtadyumna will be enraged, the population of the earth will be exterminated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मे द्रोणे कृपे कर्णे भीमसेने धनंजये।  
@@ -1154,6 +1325,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Under the influence of wrath, do not, O son, exterminate the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1180,6 +1356,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let not the wide earth be destroyed for thy sake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च त्वं मन्यसे मूढ भीष्मद्रोणकृपादयः।  
@@ -1199,6 +1380,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of little understanding as thou art, thou thinkest that Bhishma, and Drona, and Kripa, all others will fight (for thee) with all their might. That will never happen, for as regards these, that are endued with self-knowledge, their affection towards the Pandavas and yourselves is equal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1220,6 +1406,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If for the sake of the sustenance they have obtained from the king (Dhritarashtra), they consent to yield up their very lives, they will not yet be able to cast angry glances upon king Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजपिण्डभयादेते यदि हास्यन्ति जीवितम्।  
@@ -1239,6 +1430,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is never seen in this world that men acquire wealth by avarice. Give up thy avarice then, O son, and desist, O bull of Bharat's race.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

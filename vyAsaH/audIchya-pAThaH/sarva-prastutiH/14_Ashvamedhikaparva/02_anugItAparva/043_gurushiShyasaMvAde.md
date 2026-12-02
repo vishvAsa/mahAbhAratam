@@ -31,6 +31,11 @@ title_full = "043 चराचर प्राणियोंके अधिप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Brahmana said, 'Among men, the royal Kshatriya is (endued with) the middle quality. Among vehicles, the elephant (is so); and among denizens of the forest the lion; among all (sacrificial) animals, the sheep; among all those that live in holes, is the snake; among cattle, the bovine bull; among females, the mule.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनुष्याणां तु राजन्यः क्षत्रियो मध्यमो गुणः।  
@@ -58,6 +63,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is no doubt in this that in this world, the Nyagrodha, the Jamvu, the Pippala, the Salmali, and Sinsapa, the Meshasringa, and the Kichaka, are the foremost ones among trees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -88,6 +98,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Himavat, Patipatra, Sahya, Vindhya, Trikutavat, Sweta, Nila, Bhasa, Koshthavat, Guruskandha, Mahendra and Malayavat,--these are the foremost of mountains. Likewise the Maruts are the foremost of the Ganas. Surya is the lord of all the planets, and Chandramas of all the constellations. Yama is the lord of the Pitris; Ocean is the lord of all rivers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +137,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Varuna is the king of the waters. Indra is said to be the king of the Maruts. Arka is the king of all hot bodies, and Indra of all luminous bodies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमः पितॄणामधिपः सरितामथ सागरः।  
@@ -141,6 +161,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Agni is the eternal lord of the elements, and Vrihaspati of the Brahmanas. Soma is the lord of (deciduous) herbs, and Vishnu is the foremost of all that are endued with might.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +187,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tashtri is the king of Rudras, and Siva of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओषधीनां पतिः सोमो विष्णुर्बलवतां वरः।  
@@ -181,6 +211,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sacrifice is the foremost of all initiatory rites, and Maghavat of the deities. The North is the lord of all the points of the compass; Soma of great energy is the lord of all learned Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +242,13 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kuvera is the lord of all precious gems, and Purandara of all the deities.
+
+Such is the highest creation among all entities. Prajapati is the lord of all creatures. Of all entities whatever, I, who am full of Brahman, am the foremost.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +296,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no entity that is higher than myself or Vishnu. The great Vishnu, who is full of Brahman, is the king of kings over all. Know him to be the ruler, the creator, the uncreated Hari.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजाधिराजः सर्वेषां विष्णुर्ब्रह्ममयो महान्।  
@@ -285,6 +332,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is the ruler of men and Kinnaras and Yakshas and Gandharvas, and Snakes and Rakshasas, and deities and Danavas and Nagas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरकिन्नरयक्षाणां गन्धर्वोरगरक्षसाम् ।  
@@ -306,6 +358,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Among those that are followed by persons full of desire is the great goddess Maheswari of beautiful eyes. She is otherwise called by the name of Parvati. Know that the goddess Uma is the foremost and the most auspicious of women. Among women that are a source of pleasure, the foremost are the Apsaras who are possessed of great splendour. Kings are desirous of acquiring piety, and Brahmanas are causeways of piety. Therefore, the king should always strive to protect the twice-born ones. Those kings in whose dominions good men languish are regarded as bereft of the virtues of their order. Hereafter they have to go into wrong paths. Those kings in whose dominions good men are protected, rejoice in this world and enjoy happiness hereafter. Verily, those high-souled ones attain to the highest seat. Understand this, ye foremost of regenerate ones. I shall after this state the everlasting indications of duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +392,13 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Abstention from injury is the highest duty. Injury is an indication of unrighteousness.
+
+Splendour is the indication of the deities. Men have acts for their indications. Ether (or space) has sound for its characteristic. Wind has touch for its characteristic. The characteristic of lighted bodies is colour, and water has taste for its characteristic. Earth, which holds all entities, has smell for its characteristic. Speech has words for its characteristic, refined into vowels and consonants. Mind has thought for its characteristic. Thought has, again, been said to be the characteristic of the understanding. The things thought of by the mind are ascertained with accuracy by the understanding. There is no doubt in this, viz., that the understanding, by perseverance, perceives all things. The characteristic of mind is meditation. The characteristic of the good man is to live unperceived. Devotion has acts for its characteristic. Knowledge is the characteristic of renunciation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +440,13 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore keeping knowledge, before his view, the man of understanding should practise renunciation. The man who has betaken himself to renunciation and who is possessed of knowledge, who transcends all pairs of opposites, as also darkness, death, and decrepitude, attains to the highest goal. I have thus declared to you duty what the indications are of duty. I shall, after this, tell you of the seizure (comprehension) of qualities. Smell, which appertains to earth, is seized by the nose. The wind, that dwells in the nose is likewise appointed (as an agent) in the perception of smell.
+
+Taste is the essence of water. That is seized by the tongue. Soma, who resides in the tongue, is appointed likewise in the perception of taste.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -557,6 +628,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The quality of a lighted body is colour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संन्यासी ज्ञानसंयुक्तः प्राप्नोति परमां गतिम्।  
@@ -613,6 +689,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That is seized by the eye.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवो यस्तु गन्धो वै घ्राणेन हि स गृह्यते।  
@@ -637,6 +718,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Aditya who always resides in the eye has been appointed in the perception of colour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +769,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Touch always appertains to the wind (as its quality). That is perceived by the skin. The wind that always resides in the skin has been appointed in apprehending touch. The quality of ether is sound. That is seized by the ear. All the quarters, which reside in the ear, have been appointed in apprehending sound. The quality of the mind is thought. That is seized by the understanding. The upholder of consciousness, residing in the heart, has been appointed in apprehending the mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायव्यस्तु सदा स्पर्शस्त्वाचा प्रज्ञायते च सः।  
@@ -708,6 +799,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The understanding is apprehended in the form of determination or certitude, and Mahat in the form of knowledge. The unperceived (Prakriti) has been, it is evident, appointed for the seizure of all things after certitude.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +850,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no doubt in this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिरध्यवसायेन ज्ञानेन च महांस्तथा।  
@@ -779,6 +880,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kshetrajna which is eternal and is destitute of qualities as regards its essence, is incapable of being seized by symbols. Hence, the characteristic of the Kshetrajna, which is without symbols, is purely knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलिङ्गग्रहणो नित्यः क्षेत्रज्ञो निर्गुणात्मकः।  
@@ -803,6 +909,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The unmanifest resides in the symbol called Kshetra, and is that in which the qualities are produced and absorbed. I always see, know, and hear it (though) it is hidden.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -830,6 +941,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Purusha knows it: therefore is he called Kshetrajna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -885,6 +1001,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kshetrajna perceives also the operations of the qualities and absence of their operations. The qualities, which are created repeatedly, do not know themselves, being unintelligent, as entities to be created and endued with a beginning, middle, and end. No one else attains, only the Kshetrajna attains, to that which is the highest and great and which transcend the qualities and those entities which are born of the qualities. Hence one who understands duties, casting off qualities and the understanding, and having his sins destroyed, and transcending the qualities, enters the Kshetrajna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् गुणांश्च सत्त्वं च परित्यज्येह धर्मवित्।  
@@ -915,6 +1036,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One that is free from all pairs of opposites, that never bends his head to any one, that is divested of Swaha, that is immovable, and homeless, is the Kshetrajna. He is the Supreme Lord."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

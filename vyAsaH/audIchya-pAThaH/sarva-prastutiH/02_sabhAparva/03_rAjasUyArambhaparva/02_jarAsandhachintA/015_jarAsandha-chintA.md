@@ -37,6 +37,11 @@ title_full = "015 जरासंधके विषयमें राजा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said,--"Intelligent as thou art, thou hast said what none else is capable of saying. There is none else on earth who is settler of all doubts. Behold, there are kings in every province employed in benefiting their respective selves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तं त्वया बुद्धिमता यन्नान्यो वक्तुमर्हति।  
@@ -56,6 +61,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But no one amongst them hath been able to achieve the imperial dignity. Indeed, the title emperor is difficult of acquisition. He that knoweth the valour and strength of others never applaudeth himself. He, indeed, is really worthy of applause (worship) who, engaged in encounters with his enemies, beareth himself commendably.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -82,6 +92,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou supporter of the dignity of the Vrishni race, man's desires and propensities, like the wide earth itself adorned with many jewels, are varied and extensive. As experience can seldom be gained but by travelling in regions remote from one's home, so salvation can never be attained except by acting according to principles that are very high, compared with the ordinary level of our desire and propensities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +143,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I regard peace of mind as the highest object here, for from that quality may proceed my prosperity. In my judgment, if I undertake to celebrate this sacrifice, I shall never win the highest reward.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शममेव परं मन्ये शमात् क्षेमं भवेन्मम।  
@@ -153,6 +173,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Janardana, endued with energy and intelligence, these that have been born in our race think that some one amongst them will at one time become the foremost amongst all Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +205,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O exalted one, we also were all frightened by the fear of Jarasandha and, O sinless one, by the wickedness of that monarch. O thou invincible in battle, the might of thy arm is my refuge. When, therefore, thou taken fright at Jarasandha's might, how should I regard myself strong in comparison with him?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +249,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Madhava, O thou of the Vrishni race, I am repeatedly depressed by the thought whether Jarasandha is capable or not of being slain by thee, by Rama, by Bhimasena, or by Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्सकाशाच्च रामाच्च भीमसेनाच्च माधव।  
@@ -244,6 +279,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But what shall I say, O Keshava? Thou art my highest authority on everything.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +330,11 @@ _भीमसेन बोले—_ महाराज! जो राजा उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"On hearing these words, Bhima well-skilled in speech said,--'That king who is without exertion, or who being weak and without resources entereth into hostility with one that is strong, perisheth like an ant-hill. It may be generally seen, however, that even a king that is weak may vanquish an enemy that is strong and obtain the fruition of all his wishes, by wakefulness and by the application of policy. In Krishna is policy, in myself strength, in Arjuna triumphs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतन्द्रितश्च प्रायेण दुर्बलो बलिनं रिपुम्।  
@@ -315,6 +360,11 @@ _भीमसेन बोले—_ महाराज! जो राजा उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+So like the three (sacrificial) fires that accomplish a sacrifice, we shall accomplish the death of the king of Magadha."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णे नयो मयि बलं जयः पार्थे धनंजये।  
@@ -339,6 +389,11 @@ _भीमसेन बोले—_ महाराज! जो राजा उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Krishna then said,--'One that is immature in understanding seeketh the fruition of his desire without an eye to what may happen to him in future. It is seen that no one forgiveth for that reason a foe that is of immature understanding and inclined to serve his own interests.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +421,11 @@ _भीमसेन बोले—_ महाराज! जो राजा उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It hath been heard by us that in the krita age, having brought every one under their subjection, Yauvanaswin by the abolition of all taxes, Bhagiratha by his kind treatment to his subjects, Kartavirya by the energy of his asceticism, the lord Bharata by his strength and valour, and Maruta by his prosperity, all these five became emperors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +457,11 @@ _श्रीकृष्णने कहा—_ राजन्! अज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O Yudhishthira, thou who covetest the imperial dignity deserves it, not by one but by all these qualities, viz., victory, protection afforded to thy people, virtue, prosperity, and policy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋद्ध्या मरुत्तस्तान् पञ्च सम्राजस्त्वनुशुश्रुम।  
@@ -426,6 +491,11 @@ _श्रीकृष्णने कहा—_ राजन्! अज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know, O bull of the Kuru race, that Jarasandha, the son of Vrihadratha, is even such (i.e., a candidate for the imperial dignity).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बार्हद्रथो जरासंधस्तद् विद्धि भरतर्षभ।  
@@ -452,6 +522,11 @@ _श्रीकृष्णने कहा—_ राजन्! अज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A hundred dynasties of kings have become unable to oppose Jarasandha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रत्नभाजो हि राजानो जरासंधमुपासते।  
@@ -471,6 +546,11 @@ _श्रीकृष्णने कहा—_ राजन्! अज्ञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, therefore, may be regarded to be an emperor for his strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +577,11 @@ _श्रीकृष्णने कहा—_ राजन्! अज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kings that are wearers of jewels worship Jarasandha (with presents of jewels). But, wicked from his childhood, he is scarcely satisfied with such worship. Having become the foremost among all, he attacketh yet with violence kings with crowns on their heads. Nor is there seen any king from whom he taketh not tribute. Thus hath he brought under his sway nearly a hundred kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सर्वान् वशे चक्रे जरासंधः शतावरान्।  
@@ -522,6 +607,11 @@ _श्रीकृष्णने कहा—_ राजन्! अज्ञ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How can, O son of Pritha, any weak monarch approach him with hostile intentions? Confined in the temple of Shiva and offered as sacrifice unto him like so many animals, do not these monarchs dedicated unto that god feel the most poignant misery, O bull of the Bharata race?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रोक्षितानां प्रमृष्टानां राज्ञां पशुपतेर्गृहे।  
@@ -546,6 +636,11 @@ _श्रीकृष्णने कहा—_ राजन्! अज्ञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A Kshatriya that dieth in battle is ever regarded with respect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +691,11 @@ _श्रीकृष्णने कहा—_ राजन्! अज्ञ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why shall we not, therefore, meet together and oppose Jarsandha in battle? He hath already brought eighty-six kings; fourteen only are wanting to complete one hundred. As soon as he obtaineth those fourteen, he will begin his cruel act. He that shall be to obstruct that act will surely win blazing renown. And he that will vanquish Jarasandha will surely become the emperor of all the Kshatriyas.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

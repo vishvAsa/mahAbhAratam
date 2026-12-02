@@ -33,6 +33,11 @@ title_full = "033 ब्राह्मणका पत्नीके प्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'I do not, O timid one, move in this world in that manner which thou, according to thy own understanding, censurest. I am a Brahmana possessed of Vedic knowledge, I am emancipated. I am a forest recluse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं तथा भीरु चरामि लोके  
@@ -63,6 +68,11 @@ _ब्राह्मणने कहा—_ भीरु! तुम अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am an observer of the duties of a house-holder. I observe vows. I am not what thou seest me in good and bad acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +145,11 @@ _ब्राह्मणने कहा—_ भीरु! तुम अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By me is pervaded everything that exists in this universe. Whatever creatures exist in the world, mobile or immobile, know that I am the destroyer of them all, even as fire is (the destroyer) of all kinds of wood. Of sovereignty over the whole Earth or over Heaven (on the one hand), or this knowledge (of my identity with the universe), this knowledge is my wealth. This is the one path for Brahmanas, by which they who understand it proceed to house-holds, or abodes in the forest, or residence with preceptors, or among mendicants. With numerous unconfused symbols, only one knowledge is worshipped. Those who, whatever the symbols and modes of life to which they adhere, have acquired an understanding having tranquillity for its essence, attain to that one entity even as numerous rivers all meeting the Ocean. The path is traversable with the aid of the understanding and not of this body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लिङ्गैर्बहुभिरव्यग्रैरेका बुद्धिरुपास्यते ।  
@@ -162,6 +177,11 @@ _ब्राह्मणने कहा—_ भीरु! तुम अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Actions have both beginning and end, and the body has actions for its bonds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्‌ध्यायं गम्यते मार्गः शरीरेण न गम्यते।  
@@ -188,6 +208,19 @@ _ब्राह्मणने कहा—_ भीरु! तुम अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hence, O blessed lady, thou needst have no apprehension in respect of the world hereafter. With thy heart intent upon the real entity, it is my soul into which thou wilt come.'" [^g14_14_33_1_n1] [^g14_14_33_1_n2] [^g14_14_33_1_n3] [^g14_14_33_1_n4]
+
+[^g14_14_33_1_n1]: The sense seems to be this. The sovereignty of the whole Earth or of Heaven, and this knowledge of my identity with the universe--of these two alternatives, I would freely choose the latter. Hence, he says--'This knowledge is my wealth.'
+
+[^g14_14_33_1_n2]: These are different modes of life.
+
+[^g14_14_33_1_n3]: The sense is this: the knowledge to be acquired is that all is one. Diverse ways there are for acquiring it. Those, again, that have attained to tranquillity have acquired it.
+
+[^g14_14_33_1_n4]: Actions are perishable and can lead to no lasting result. It is by the understanding that that knowledge, leading to what is permanent, is to be attained.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

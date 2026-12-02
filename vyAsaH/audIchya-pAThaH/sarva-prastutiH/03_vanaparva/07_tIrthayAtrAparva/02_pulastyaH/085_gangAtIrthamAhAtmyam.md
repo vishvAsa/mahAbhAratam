@@ -29,6 +29,11 @@ title_full = "085 गंगासागर, अयोध्या, चित्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Pulastya said, 'Arriving next at the excellent tirtha called Samvedya in the evening, and touching its waters, one surely obtaineth knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ संध्यां समासाद्य संवेद्यं तीर्थमुत्तमम्।  
@@ -53,6 +58,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Created a tirtha in days of yore by Rama's energy, he that proceedeth to Lauhitya obtaineth the merit of giving away gold in abundance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +90,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proceeding next to the river Karatoya, and fasting there for three nights, a man acquireth the merit of the horse-sacrifice. Even this is the injunction of the Creator himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करतोयां समासाद्य त्रिरात्रोपोषितो नरः।  
@@ -100,6 +115,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been said by the wise, O king, that if a person goeth to the spot where the Ganga mingleth with the sea, he reapeth merit which is ten times that of the horse-sacrifice. Crossing over to the opposite bank of the Ganga, he that batheth there having resided for three nights is, O king, cleansed from all his sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गायास्तत्र राजेन्द्र सागरस्य च संगमे।  
@@ -119,6 +139,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should next proceed to the Vaitarani capable of destroying every sin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +170,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arriving next at the tirtha named Viraja one shineth like the moon, and sanctifying his race rescueth it and is himself cleansed of all his sins. He that bathes in Viraja further reapeth the merit of giving away a thousand kine besides sanctifying his line.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +216,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Residing with purity at the confluence of the Sona and the Jyotirathi, and offering oblations of water to the gods and the Pitris, a man reapeth the merit of the Agnishtoma sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोणस्य ज्योतिरथ्यायाः संगमे नियतः शुचिः।  
@@ -205,6 +240,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Touching next the waters of the Vansagulma constituting the sources of both the Sona and the Narmada, one obtaineth the merit of the horse-sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +272,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sojourning next to the tirtha called Rishabha in Kosala, O lord of men, and fasting there for three nights one earneth the merit of the Vajapeya sacrifice, and of the gift of a thousand kine, and also delivereth his race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +306,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arriving at Kosala, a man should bathe in the tirtha named Kala. By this one surely obtaineth the merit of giving away one and ten bulls. By bathing in Pushpavati and fasting there, O king, for three nights one sanctifieth his own race, besides earning the merit of the gift of a thousand kine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +342,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O foremost of the Bharata race, by bathing in the tirtha called Vadarika, one obtaineth long life, and also goeth to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बदरिकातीर्थं स्नात्वा भरतसत्तम ॥ १३ ॥  
@@ -317,6 +372,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arriving next at Champa, and bathing in the Bhagirathi, and seeing Danda one earneth the merit of giving away a thousand kine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +404,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then should one go to the sacred Lapetika, graced by the presence of the pious. By so doing one reapeth the merit of the Vajapeya sacrifice and also becometh regarded by the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लपेटिकां ततो गच्छेत् पुण्यां पुण्योपशोभिताम् ॥ १५ ॥  
@@ -370,6 +435,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proceeding next to the mountain called Mahendra, inhabited (of yore) by Jamadagnya, and bathing in Rama's tirtha, a person acquireth the merit of the horse-sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महेन्द्रमासाद्य जामदग्न्यनिषेवितम् ॥ १६ ॥  
@@ -395,6 +465,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here is Matanga's tirtha called Kedara, O son of the Kuru race! Bathing in it, O foremost of the Kurus, a man obtaineth the merit of giving away a thousand kine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +527,13 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Going to the mountain Sree, one who toucheth the waters of the stream that is there by worshipping there the god having the bull for his mark obtaineth the merit of the horse-sacrifice. On the mountain Sree dwelleth happily, the effulgent Mahadeva with the goddess, as also Brahma with the other gods. By bathing in the lake of Deva, with purity and restrained mind, one obtaineth the merit of the-horse-sacrifice, and also attaineth to the highest success."'
+
+Proceeding next to the mountain Rishabha in Pandya, worshipped by the gods, one obtains the merit of the Vajapeya sacrifice and rejoices in heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रीपर्वते महादेवो देव्या सह महाद्युतिः ॥ १९ ॥  
@@ -487,6 +569,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should next proceed to the river Kaveri, frequented by Apsaras. Bathing there, O monarch, one obtaineth, the merit of giving away a thousand kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गच्छेत कावेरीं वृतामप्सरसां गणैः।  
@@ -506,6 +593,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Touching next the waters of the tirtha called Kanya on the shores of the sea one is cleansed from every sin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +629,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proceeding next to Gokarna celebrated over the three worlds, and which is situate, O best of kings, in the midst of the deep, and is reverenced by all the worlds, and where the gods headed by Brahma, and Rishis endued with wealth of asceticism, and spirits and Yakshas and Pisachas, and Kinnaras and the great Nagas, and Siddhas and Charanas and Gandharvas, and men and Pannagas, and rivers, Seas and Mountains, worship the lord of Uma, one should worship Isana, fasting there for three nights.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ गोकर्णमासाद्य त्रिषु लोकेषु विश्रुतम्।  
@@ -561,6 +658,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By this, one acquireth the merit of the horse-sacrifice, and the status of Ganapatya. By staying there for twelve nights, one's soul is cleansed of all sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रेशानं समभ्यर्च्य त्रिरात्रोपोषितो नरः।  
@@ -581,6 +683,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should next proceed to the tirtha known as Gayatri celebrated over the three worlds. Staying there for three nights, one acquireth the merit of giving away a thousand kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उष्य द्वादशरात्रं तु पूतात्मा च भवेन्नरः।  
@@ -600,6 +707,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A strange phenomenon is seen to occur there in respect to Brahmanas, O Lord of men!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +737,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If a Brahmana, whether born of a Brahmani or any other woman, reciteth the Gayatri there, the recitation becomes rhythmic and musical, while, O king, a person who is not a Brahmana cannot adequately hymn it at all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -669,6 +786,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proceeding next to the inaccessible tank of the Brahmana Rishi Samvarta, one acquireth personal beauty and prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवर्तस्य तु विप्रर्षेर्वापीमासाद्य दुर्लभाम् ॥ ३१ ॥  
@@ -700,6 +822,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Repairing next to Vena, he that offers oblations of water to the gods and the Pitris, obtains a car drawn by peacocks and cranes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वेणां समासाद्य त्रिरात्रोपोषितो नरः ॥ ३२ ॥  
@@ -726,6 +853,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Going next to the Godavari, ever frequented by the Siddhas, one earneth the merit of the cow-sacrifice, and goeth to the excellent region of Vasuki. Bathing next at the confluence of the Venna, one obtains the merit of the Vajapeya sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +889,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By a dip next at the confluence of Varada, one acquireth the merit of giving away a thousand kine. Arriving next at Brahmasthuna, one that stayeth there for three nights acquireth the merit of giving away a thousand kine, and also ascendeth to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरदासंगमे स्नात्वा गोसहस्रफलं लभेत्।  
@@ -784,6 +921,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Coming next to Kusaplavana, with subdued soul and leading a Brahmacharya mode of life, and staying there for three nights he that bathes in it obtains the merit of the horse-sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुशप्लवनमासाद्य ब्रह्मचारी समाहितः ॥ ३६ ॥  
@@ -809,6 +951,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bathing next at the romantic Deva-hrada that is supplied by the waters of the Krishna-Venna, and also in the Jatismara-hrada, one acquireth the memory of one's former life. It was there that the chief of the celestials celebrated a hundred sacrifices and ascended to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -836,6 +983,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By a visit only to that spot, one acquireth the merit of the Agnishtoma sacrifice. Bathing next in the Sarvadeva-hrada, a person obtaineth the merit of giving away a thousand kine. Proceeding next to the highly sacred tank called Payoshni, that best of waters, he that offers oblations of water to the gods and the Pitris acquires the merit of the gift of a thousand kine. Arriving next at the sacred forest of Dandaka, a person should bathe (in the waters) there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -886,6 +1038,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By this, O king, one at once obtains, O Bharata, the merit of giving away a thousand kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डकारण्यमासाद्य पुण्यं राजन्नुपस्पृशेत् ।  
@@ -905,6 +1062,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Proceeding next to the asylum of Sarabhanga and that of the illustrious Suka, one acquireth immunity from misfortune, besides sanctifying his race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -926,6 +1088,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then should one proceed to Surparaka, where Jamadagni's son had formerly dwelt. Bathing in that tirtha of Rama, one acquireth the merit of giving away gold in abundance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शूर्पारकं गच्छेज्जामदग्न्यनिषेवितम् ।  
@@ -945,6 +1112,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bathing next in the Saptagadavara, with the subdued sense and regulated diet, one earneth great merit, and goeth also to the region of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -966,6 +1138,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proceeding next to Deva-hrada, with subdued sense and regulated diet, a man obtaineth the merit of the Devasatra sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवपथं गत्वा नियतो नियताशनः।  
@@ -985,6 +1162,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should proceed next to the forest of Tungaka, with subdued senses and leading a Brahmacharya mode of life It was here that in olden days Muni Saraswata taught the Vedas to the ascetics.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1006,6 +1188,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the Vedas had been lost (in consequence of the Munis having forgotten them), Angirasa's son, seated at ease on the upper garments of the Munis (duly spread out), pronounced distinctly and with emphasis the syllable Om.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र वेदेषु नष्टेषु मुनेरङ्गिरसः सुतः।  
@@ -1026,6 +1213,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at this, the ascetics again recollected all that they had learnt before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओङ्कारेण यथान्यायं सम्यगुच्चारितेन ह।  
@@ -1045,6 +1237,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was there that the Rishis and the gods Varuna, Agni, Prajapati, Narayana also called Hari, Mahadeva and the illustrious Grandsire of great splendour, appointed the resplendent Bhrigu to officiate at a sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1088,6 +1285,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gratifying Agni by libations of clarified butter poured according to the ordinance, the illustrious Bhrigu once performed the Agnyadhana sacrifice for all those Rishis, after which both they and the gods went away to their respective homes one after another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स चक्रे भगवानृषीणां विधिवत् तदा।  
@@ -1110,6 +1312,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One who enters the forest of Tungaka, is, O best of kings, male or female, cleansed of every sin. There in that tirtha, O hero, one should reside for a month, with subdued senses and regulated diet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदरण्यं प्रविष्टस्य तुङ्गकं राजसत्तम।  
@@ -1129,6 +1336,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By this, O king, one ascendeth to the region of Brahma, and delivereth also his race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1150,6 +1362,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arriving next at Medhavika, one should offer oblations of water to the gods and the Pitris. By this, one acquires the merit of the Agnishtoma sacrifice, and also memory and intellect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेधाविकं समासाद्य पितॄन् देवांश्च तर्पयेत्।  
@@ -1169,6 +1386,15 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There in that tirtha is the mountain known over the whole world and called Kalanjara. Bathing in the celestial lake that is there, one acquires the merit of giving away a thousand kine.
+
+He that, O king, after a bath, offereth oblations (to the gods and the Pitris)
+
+on the Kalanjara mountain, is, without doubt, regarded in heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1224,6 +1450,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proceeding next, O monarch, to the river Mandakini capable of destroying all sins and which is on that best of mountains called Chitrakuta, he that bathes there and worships the gods and the Pitris, obtains the merit of the horse-sacrifice and attains to an exalted state.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गिरिवरश्रेष्ठे चित्रकूटे विशाम्पते।  
@@ -1275,6 +1506,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should next, O virtuous one, proceed to the excellent tirtha called Bhartristhana, where, O king, ever dwells the celestial generalissimo Kartikeya. By a journey only to that spot, a person, O foremost of kings, attaineth to success. Bathing next at the tirtha called Koti, one earneth the merit of giving away a thousand kine. Having walked round Koti, one should proceed next to Jyeshthasthana. Beholding Mahadeva who is there, one shineth like the moon. There, O mighty monarch, is a celebrated well.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोटितीर्थे नरः स्नात्वा गोसहस्रफलं लभेत् ॥ ६१ ॥  
@@ -1303,6 +1539,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull of the Bharata race! There in that well, O foremost of warriors, are the four seas. He that bathes there, O foremost of kings, and with subdued soul worships the gods and the Pitris, is cleansed of all his sins and attaineth to an exalted state.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1344,6 +1585,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O mighty king, should one proceed to the great Sringaverapura, where, O foremost of kings, formerly Rama, Dasharatha's son, had crossed (the Ganga).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गच्छेत राजेन्द्र शृङ्गवेरपुरं महत्।  
@@ -1364,6 +1610,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bathing in that tirtha, one, O mighty-armed one, is cleansed of all his sins. Bathing with subdued senses and leading a Brahmacharya mode of life, in the Ganga, one is cleansed of every sin, and obtains also the merit of the Vajapeya sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1393,6 +1644,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should next proceed to the place called Mayuravata, consecrated to Mahadeva of high intelligence. Beholding there the god, bowing down to him and walking round the spot, one acquireth, O Bharata, the Ganapatya status.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1434,6 +1690,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bathing in Ganga at that tirtha, one is cleansed of all his sins. Then, O king, should one proceed to Prayaga, whose praises have been sung by Rishis and where dwell the gods with Brahma at their head, the Directions with their presiding deities, the Lokapalas, the Siddhas, the Pitris adored by the worlds, the great Rishis-Sanatkumara and others, stainless Brahmarshis--Angiras and others,--the Nagas, the Suparnas, the Siddhas, the Snakes, the Rivers, the Seas, the Gandharvas, the Apsaras, and the Lord Hari with Prajapati. There in that tirtha are three fiery caverns between which the Ganga, that foremost of tirthas, rolleth rapidly. There in that region also the world-purifying daughter of the sun, Yamuna, celebrated over the three worlds, uniteth with the Ganga. The country between the Ganga and the Yamuna is regarded as the mons veneris of the world, and Prayaga as the foremost point of that region.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1499,6 +1760,13 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The tirthas Prayaga, Pratisthana, Kamvala, Aswatara and Bhogavati are the sacrificial platforms of the Creator. There in those places, O foremost of warriors, the Vedas and the Sacrifices, in embodied forms, and the Rishis endued with wealth of asceticism, adore Brahma, and there the gods and rulers of territories also celebrate their sacrifices.
+
+The learned, however, say that of all these tirthas, O exalted one, Prayaga is the most sacred, in fact, the foremost of all tirthas in the three worlds. By going to that tirtha, by singing its praises, or by taking a little earth from it, one is cleansed from every sin. He that bathes in that confluence celebrated over the world, acquires all the merits of the Rajasuya and the horse-sacrifices. This sacrificial place is worshipped by the gods themselves. If a man giveth there ever so little, it increaseth, O Bharata, a thousandfold. O child, let not the texts of the Veda, nor the opinions of men dissuade thy mind from the desire of dying at Prayaga. O son of the Kuru race, the wise say that six hundred million and ten thousand tirthas exist at Prayaga. Bathing in the confluence of Ganga and Yamuna, one obtains the merit that attaches to the four kinds of knowledge and the merits also of those that are truthful. There at Prayaga is the excellent tirtha of Vasuki called Bhogavati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयागं जघनस्थानमुपस्थमृषयो विदुः ।  
@@ -1551,6 +1819,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that batheth in it, obtaineth the merit of the horse-sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1654,6 +1927,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There also in the Ganga is the tirtha famed over the three worlds, called Ramaprapatana, which conferreth the merit of ten horse-sacrifices. O son of the Kuru race!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र हंसप्रपतनं तीर्थं त्रैलोक्यविश्रुतम्।  
@@ -1673,6 +1951,13 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wherever may a person bathe in the Ganga, he earneth merit equal to that of a trip to Kurukshetra. An exception, however, is made in favour of Kanakhala, while the merit attaching to Prayaga is the greatest.
+
+Having committed a hundred sins, he that bathes in the Ganga, hath all his sins washed off by the waters thereof, even as fuel is consumed by fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1697,6 +1982,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It hath been said that in the Satyayuga all the tirthas were sacred; in the Treta, Pushkara alone was such; in Dwapara, Kurukshetra; and in the Kali-yuga, the Ganga alone is sacred. In Pushkara, one should practise austerities; in Mahalaya, one should give away; in the Malaya mountains, one should ascend the funeral pyre; and in Bhrigutunga, one should renounce one's body by forgoing food. Bathing in Pushkara, in Kurukshetra, in the Ganga and in the confluence (of the Ganga and the Yamuna), one sanctifieth seven generations of one's race up and down.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1731,6 +2021,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that reciteth the name of the Ganga is purified; while he that beholdeth her, receiveth prosperity; while he that bathes in her and drinks of her waters sanctifieth seven generations of his race up and down.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1824,6 +2119,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As long, O king, as one's bones lie in contact with the waters of the Ganga, so long doth he live regarded in heaven, even as one liveth in heaven in consequence of the merit he earneth by pious pilgrimages to sacred tirthas and holy spots. There is no tirtha that is like unto the Ganga, there is no god like unto Kesava, and there is none superior to Brahmanas,--this hath been said even by the Grandsire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न गङ्गासदृशं तीर्थं न देवः केशवात् परः।  
@@ -1843,6 +2143,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O great king, the region through which the Ganga flows should be regarded as a sacred asylum, and a spot of land that is on the Ganga's banks, should be regarded as one favourable to the attainment of ascetic success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1972,6 +2277,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This truthful description (of the tirthas) one should recite only unto the regenerate ones, unto those that are pious, unto one's son and friends and disciples and dependents.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रो यथेप्सितान् कामान् ब्राह्मणः पारगः पठन्।  
@@ -2011,6 +2321,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This narrative, without a rival, is blessed and holy and leadeth to heaven. Holy and entertaining and sanctifying, it is productive of merit and high worth. Destructive of every sin, it is a mystery that the great Rishis cherish with care. By reciting it in the midst of Brahmanas, one is cleansed of every sin, and ascends to heaven. This description of tirthas is auspicious and heaven-giving and sacred; ever blessed as it is, it destroys one's enemies; foremost of all accounts, it sharpens the intellect. By reading this narrative the sonless obtains sons, the destitute obtains riches, a person of the royal order conquereth the whole earth, the Vaisya cometh by wealth, the Sudra obtaineth all his desires, and the Brahmana crosseth the ocean (of the world). Purifying himself, he that listens daily to the merits of the different tirthas, recollects the incidents of many previous births and rejoices in heaven. Of the tirthas that have been recited here, some are easily accessible, while others are difficult of access. But he that is inspired with the desire of beholding all tirthas, should visit them even in imagination. Desirous of obtaining merit, the Vasus, and the Sadhyas, the Adityas, the Maruts, the Aswins, and the Rishis equal unto celestials, all bathed in these tirthas. Do thou also, O thou of the Kuru race, observing the ordinance as explained by me, visit, with subdued senses, these tirthas, increasing thy merit, O thou of excellent vows. Men of piety and learning are able to visit these tirthas, by reason of their purified senses, their belief in Godhead, and their acquaintance with the Vedas. He that doth not observe vows, he that hath not his soul under control, he that is impure, he that is a thief, and he that is of crooked mind, doth not, O Kauravya, bathe in tirthas. Thou art ever observant of virtue, and art of pure character. By thy virtue, O virtuous one, thou hast always gratified thy father and thy grand-father, and great-grand-fathers, and the gods with Brahma at their head, and the Rishis also, O thou versed in virtue! Thou who resemblest Vasava, thou wilt, O Bhishma, attain to the region of the Vasus, and also eternal fame on earth!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2078,6 +2393,11 @@ _पुलस्त्यजी कहते हैं—_ भीष्म! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada continued, 'Having cheerfully spoken thus, the illustrious Rishi Pulastya, well-pleased, bidding Bhishma farewell, disappeared there and then.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वाभ्यनुज्ञाय पुलस्त्यो भगवानृषिः ।  
@@ -2098,6 +2418,11 @@ _नारदजी कहते हैं_ —युधिष्ठिर! ऐ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhishma also, O tiger among men, well understanding the true import of the Shastras, wandered over the world at the command of Pulastya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मश्च कुरुशार्दूल शास्त्रतत्त्वार्थदर्शिवान् ।  
@@ -2117,6 +2442,11 @@ _नारदजी कहते हैं_ —युधिष्ठिर! ऐ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus, O thou blessed one, did Bhishma end at Prayaga his highly meritorious journey to the tirthas capable of destroying all sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2180,6 +2510,11 @@ _नारदजी कहते हैं_ —युधिष्ठिर! ऐ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man that ranges the earth in accordance with these injunctions, obtains the highest fruit of a hundred horse-sacrifices and earns salvation hereafter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्चाष्टगुणं पार्थ प्राप्स्यसे धर्ममुत्तमम्।  
@@ -2205,6 +2540,11 @@ _नारदजी कहते हैं_ —युधिष्ठिर! ऐ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou wilt, O son of Pritha, obtain merit consisting of the eight attributes, even like that which Bhishma, the foremost of the Kurus, had obtained of yore.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2264,6 +2604,11 @@ _नारदजी कहते हैं_ —युधिष्ठिर! ऐ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as thou wilt lead these ascetics to those tirthas, thy merit will be much greater. Those tirthas are infested by Rakshasas, and no one, save thyself, O son of Kuru race, can go there. Rising early he that reciteth this narrative by the celestial Rishis on the subject of the tirthas, becometh free from all sins. Those foremost of Rishis, Valmiki, and Kasyapa, and Atreya, and Kundajathara, and Viswamitra, and Gautama, and Asita, and Devala, and Markandeya, and Galava, and Bharadwaja, and Vasishtha, and the Muni Uddalaka, and Saunaka with his son, and Vyasa, that best of ascetics, and Durvasas, that foremost of Munis, and Javali of great austerities--all these illustrious Rishis endued with wealth of asceticism, are staying in expectation of thee. With these, O mighty king, do thou meet by visiting these tirthas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिमुख्याः सदा यत्र वाल्मीकिस्त्वथ कश्यपः।  
@@ -2290,6 +2635,11 @@ _नारदजी कहते हैं_ —युधिष्ठिर! ऐ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O illustrious monarch, a great Rishi of immeasurable energy, Lomasa by name, will come to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ते लोमशो नाम महर्षिरमितद्युतिः।  
@@ -2309,6 +2659,11 @@ _नारदजी कहते हैं_ —युधिष्ठिर! ऐ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou follow him, and me, and by turns visit these tirthas, O thou virtuous one! By this, thou wilt acquire great fame, like king Mahabhisha!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2336,6 +2691,11 @@ _नारदजी कहते हैं_ —युधिष्ठिर! ऐ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O tiger among kings, even as the virtuous Yayati and king Pururavas, dost thou blaze forth with thy own virtue. Like king Bhagiratha and the illustrious Rama, dost thou shine among kings even as the Sun himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2369,6 +2729,11 @@ _नारदजी कहते हैं_ —युधिष्ठिर! ऐ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thou art, O great king, celebrated (in the world) even as Muni or Ikshwaku, or the highly famous Puru or Vainya! And as in days of yore the slayer of Vritra, after burning all his foes, ruled the three worlds, his mind freed from anxiety, so wilt thou rule thy subjects, after slaying all thy enemies. And, O thou of eyes like lotus leaves, having conquered the earth according to the customs of thy order, thou wilt obtain renown by thy virtue, even like Kartaviryaryuna.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा मनुर्यथेक्ष्वाकुर्यथा पूरुर्महायशाः ।  
@@ -2399,6 +2764,11 @@ _नारदजी कहते हैं_ —युधिष्ठिर! ऐ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "O great king, having comforted the monarch thus, the illustrious Rishi Narada, bidding farewell to the king, disappeared there and then.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाश्वास्य राजानं नारदो भगवानृषिः।  
@@ -2418,6 +2788,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the virtuous Yudhishthira, reflecting upon the subject, began to recite unto the ascetics the merit attaching to tirthas!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

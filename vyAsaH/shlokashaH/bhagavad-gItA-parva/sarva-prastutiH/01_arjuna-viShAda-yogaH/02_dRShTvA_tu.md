@@ -43,6 +43,11 @@ title = "02 दृष्ट्वा तु"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Sañjaya replied:—"King Duryodhana, then, (thy son), surveying the Pāṇḍava forces marshalled, approached his preceptor (Droṇa)footnote{The Brāhmaṇa instructor of the Pāṇḍavas and the Kauravas in military sciences.} and addressed him thus:—
+</details>
 </details>
 
 </div>
@@ -127,11 +132,28 @@ starts from 2.10.
 वचनमात्रमेवाब्रवीन्नतु कंचिदर्थमिति वा।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 **सञ्जय उवाच** । धृतराष्ट्रं प्रतीति शेषः। तद् एवाह — **दृष्ट्वेत्य्-आदिना**। [^२_१७]**दृष्ट्वेति**। राजा दुर्योधनस् तु तदा **व्यूढं** व्यूहाकारेण स्थितं **पाण्डवानीकं** पाण्डव-सेनां दृष्ट्वा, **आचार्यं** द्रोणम् **उपसङ्गम्य** उपसृत्य, वचनं वक्ष्यमाण-प्रकारं वाक्यम्, जात्य्-एक-वचनम्, वचनानीत्य् अर्थः। **अब्रवीद्** उवाच। पाकं पचतीति-वन्-निर्देशः सर्व-कवि-सम्मतत्त्वान् न पुनरुक्ति-दोषावहः ॥२॥
 
 [^२_१७]: दृष्ट्वेत्य्-आदिनेति समग्रं सञ्जय-वचनं गृहीतम्। दृष्ट्वेतीति तु अस्यैव श्लोकस्य विवरणार्थं प्रतीक-ग्रहणम्।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having seen the army of the Pândavas drawn up in battle-array, prince Duryodhana then approached his teacher and spoke (these) words:
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दृष्ट्वा तु पाण्डवानीकमिति । राजा दुर्योधनस्तदा युद्धसन्नाहकाले व्यूढं व्यूहाकारतामापन्नं पाण्डवानामनीकं बलं दृष्ट्वा धनुर्विद्याचार्यं द्रोणमुपसंगम्य पाण्डवबलोत्कर्षवर्णनेन स्वबलस्य शौर्यबलपौरुषोत्साहोद्रेकं संपादयितुमिच्छुयेदं वचनमब्रवीत् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दृष्ट्वेति । तुशब्देन पाण्डवानां भयलेशो ऽपि नास्ति, प्रत्युत दुर्योधनस्यैव भयं प्रादुर्भूतमिति द्योत्यते । अतिधृष्टैर्धृष्टद्युम्नादिभिः व्यूढमधिष्ठितं पाण्डवानाम् अनीकं सैन्यं दृष्ट्वा तदा युद्धप्रदेशावस्थितिकाले परित्रस्तहृदयो राजा दुर्योधनः स्वरक्षितारं द्रोणाचार्यमुपसंगम्य वक्ष्यमाणमर्थसहितं वचनमब्रवीत् उक्तवानित्यर्थः ।  
+तद्वचनमेव नवभिः श्लोकैराह—पश्यैत्यादिना ।
 </details>
 </details>
 
@@ -151,6 +173,52 @@ starts from 2.11.
 ॥1.2॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Sanjaya said:—Now the prince Duryodhana having seen the army of the Pandavas arrayed (in battle order) approached his teacher (Drona) and spoke (these) words.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+शरीरिणां तु देहहान्यादिनाशो विद्यत एव . "येन सर्वमिदं ततम्" इति तस्यैव लक्षणकथनात् न जीवानां देशतो गुणतश्च पूर्णता . अनिच्छया देहहान्यादेतेव दुःखावाप्तिः सिद्धा . तस्मादनाशिनोऽप्रमेयस्य विष्णोः पूजार्थं युध्यस्व . तत्प्रसादाधीनत्वद्दुःखनिवृत्तेः सुखस्य च . "ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः . तेषामहं समुद्धर्ता" इत्यादेः .  
+जीवपक्षे नित्यस्योक्ता इत्युत्वादनाशिन इति पुनरुक्तिः . "अविनाशि" "येन सर्वमिदं ततम्" इत्युक्तस्यैव "अनाशिनोऽप्रनेयस्य" इति प्रत्यभिज्ञानाच्च .  
+"इमे देहाः" इति विशेषणान्नित्यश्चिदानन्दात्मकः स्वरूपभूतो देहो मुक्तानामपि विद्यत इति ज्ञायते .  
+" न वर्तते यत्र रजस्तमस्तयोः सत्त्वं च मिश्रं न च कालविक्रमः .  
+न यत्र माया किमुतापरे हतेरनुव्रता यत्र सुरासुरार्चिताः .  
+श्यामावदाताः शतपत्रलोचनाः पिशङ्गवस्त्राः सुरुचः सुपेशसः .  
+सर्वे चतुर्बाहव उन्मिषन्मणिप्रवेकनिष्काभरणाः सुवर्चसः"  
+प्रवालवैदूर्यमृणालवर्चसां परिस्फुरत्कुण्डलमौसिमासिनाम् .  
+भ्राजिष्णुभिर्यः परितो विराजते लसद्विमानावलिभिर्महात्मनाम् .  
+विद्योतमानप्रमदोत्तमाभिः सविद्युदभ्रावलिभिर्यथा मभः .. इति हि भागवते .  
+"चिदानन्दशरीरेण सर्वे मुक्ता यथा हरिः .  
+भुञ्जते कामतो भोगांस्तदन्तर्बहिरेव च१ .." इति परमश्रुतिः .  
+न च जीवेश्वरैक्यं मुक्तावपि .  
+"इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः .  
+सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च .. (गी.१४.३)  
+"यो वेद निहितं गुहायां परमे व्योमन् . सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता ."
+
+"एतमानन्दमयमात्मानमुपसङ्क्रम्य . इमान् लोकान् कामान्नी कामरूप्यनुसञ्चरन् . एतत्साम गायन्नास्ते ."  
+"सर्वे नन्दन्ति यशसाऽऽगतेन सभासाहेन सख्या सखायः . किल्बिषस्पृत् पितुषणिर्ह्येषामरं हितो भवति वाजिनाय ."  
+"ऋचां त्वः पोषमास्ते पुपुष्वान् गायत्रं त्वो गायति शक्वरपषु . ब्रह्मा त्वो वदति जातविद्यां यज्ञस्य मात्रां विमिमीत उ त्वः"  
+.  
+"परं ज्योतिरूप सम्पद्य स्वेन रूपेणाभिनिष्पद्यते ."  
+"स तत्र पर्येति जक्षन् क्रीडन् रममाणः"१ . तदा विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति ."  
+" मुक्ताः प्राप्य परं विष्णुं तद्देहं संश्रिता अपि .  
+तारतम्येन तिष्ठन्ति गुणैरानन्दपूर्वकैः ..  
+भूपा मनुष्यगन्धर्वा देवाः पितर एव च .  
+आजानेयाः कर्मदेवास्तत्त्वरूपाः पुरन्दरः ..  
+शिवो विरुञ्च इत्येते क्रमाच्छतगुणोत्तराः .  
+मुक्तावपि तदन्ये ये भूपाच्छतगुणावराः ..  
+न समो ब्रह्मणः कश्चिन्मुक्तावपि कथञ्चन .  
+ततः सहस्रगुणिता श्रीस्ततः परमो हरिः ..  
+अनन्तगुणितत्वेन तत्समः परमोऽपि न ."  
+"अक्षण्वन्तः कर्णवन्तः सखायो मनोजवेष्वसमा बभूवुः१ ."  
+"कामस्य यत्राऽप्ताः कामाः तत्र माममृतं कृधि२" इत्यादि मोक्षानन्तरमपि भेदवचनेभ्यः .  
+न च " यत्र त्वस्य सर्वमात्मैवाभूत्तत्केन कं पश्येत् ." " यद्वै तन्न पश्यति पश्यन् वै तन्न पश्यति ." "न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यते . अविनाशित्वात् . न तु तद्‌द्वितीयमस्ति . ततोऽन्यद्विभक्तं यत्पश्येत् ." "परमं ब्रह्म वेद ब्रह्यैव भवति ." "तत्त्वमसि", "अहं ब्रह्मास्मि" इत्यादिश्रुति३विरोधः .  
+संज्ञानाशो यदि भवेत् किं मुक्त्या नः प्रयोजनम् .  
+मोहं मां प्रपयामास भवानत्रेति चोदितः ..
+</details>
 </details>
 
 </div>
@@ -160,7 +228,15 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.2 1.9॥ किं वा अनेन बहुपरिगणनेन +++(K omits बहु )+++। इदं तावद्वस्तुतत्त्वम् इत्याह ।
+[[अग्रे व्याख्यातम्]]
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सञ्जय उवाच
+
+दृष्ट्वा तु पाण्डवानीकं व्यूढं दुर्योधनस्तदा ।  
+आचार्यमुपसंगम्य राजा वचनमब्रवीत् ॥ २ ॥
 </details>
 </details>
 
@@ -237,6 +313,17 @@ and spoke at that time, these words:
 1.2 दृष्ट्वा having seen; तु indeed; पाण्डवानीकम् the army of the Pandavas; व्यूढम् drawn up in battlearray; दुर्योधनः Duryodhana; तदा
 then; आचार्यम् the teacher; उपसङ्गम्य having approached; राजा the king;
 वचनम् speech; अब्रवीत् said.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sanjaya said: Having seen the army of the sons of Pāndu arrayed, King Duryodhana then approached the preceptor (Drona), and spoke (these) words:
+</details>
+
+<details><summary>Telang</summary>
+
+Sañgaya said:
+Seeing the army of the Pândavas drawn up in battle-array, the prince Duryodhana approached the preceptor, and spoke (these) words: 'O preceptor! observe this grand army of the sons of Pându, drawn up in battle-array by your talented pupil, the son of Drupada.
 </details>
 </details>
 

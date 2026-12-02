@@ -44,6 +44,13 @@ title_full = "042 अर्जुनका हिमालयसे विदा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Indralokagamana Parva)
+
+Vaisampayana said, "After the Lokapalas had gone away, Arjuna--that slayer of all foes--began to think, O monarch, of the car of Indra!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतेषु लोकपालेषु पार्थः शत्रुनिबर्हणः।  
@@ -68,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as Gudakesa gifted with great intelligence was thinking of it, the car endued with great effulgence and guided by Matali, came dividing the clouds and illuminating the firmament and filling the entire welkin with its rattle deep as the roar of mighty masses of clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Swords, and missiles of terrible forms and maces of frightful description, and winged darts of celestials splendour and lightnings of the brightest effulgence, and thunderbolts, and propellors furnished with wheels and worked with atmosphere expansion and producing sounds loud as the roar of great masses of clouds, were on that car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असयः शक्तयो भीमा गदाश्चोग्रप्रदर्शनाः।  
@@ -143,6 +160,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there were also on that car fierce and huge-bodied Nagas with fiery mouths, and heaps of stones white as the fleecy clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र नागा महाकाया ज्वलितास्याः सुदारुणाः।  
@@ -163,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the car was drawn by ten thousands of horses of golden hue, endued with the speed of the wind. And furnished with prowess of illusion, the car was drawn with such speed that the eye could hardly mark its progress.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशवाजिसहस्राणि हरीणां वातरंहसाम् ।  
@@ -182,6 +209,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arjuna saw on that car the flag-staff called Vaijayanta, of blazing effulgence, resembling in hue the emerald or the dark-blue lotus, and decked with golden ornaments and straight as the bamboo.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +246,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding a charioteer decked in gold seated on that car, the mighty-armed son of Pritha regarded it as belonging to the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् रथे स्थितं सूतं तप्तहेमविभूषितम्।  
@@ -233,6 +270,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while Arjuna was occupied with his thoughts regarding the car, the charioteer Matali, bending himself after descending from the car, addressed him, saying, 'O lucky son of Sakra!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +300,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sakra himself wisheth to see thee. Ascend thou without loss of time this car that hath been sent by Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +335,11 @@ _मातलि बोला—_ इन्द्रकुमार! श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The chief of the immortals, thy father--that god of a hundred sacrifices--hath commanded me, saying, 'Bring the son of Kunti hither. Let the gods behold him.' And Sankara himself, surrounded by the celestials and Rishis and Gandharvas and Apsaras, waiteth to behold thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आह माममरश्रेष्ठः पिता तव शतक्रतुः।  
@@ -309,6 +361,11 @@ _मातलि बोला—_ इन्द्रकुमार! श्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the command of the chastiser of Paka, therefore, ascend thou with me from this to the region of the celestials. Thou wilt return after obtaining weapons.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +398,11 @@ _मातलि बोला—_ इन्द्रकुमार! श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna replied, 'O Matali, mount thou without loss of time this excellent car, a car that cannot be attained even by hundreds of Rajasuya and horse sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातले गच्छ शीघ्रं त्वमारोहस्व रथोत्तमम्।  
@@ -360,6 +422,11 @@ _अर्जुनने कहा—_ मातले! आप जल्दी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even kings of great prosperity who have performed great sacrifices distinguished by large gifts (to Brahmanas), even gods and Danavas are not competent to ride this car. He that hath not ascetic merit is not competent to even see or touch this car, far less to ride on it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +468,11 @@ _अर्जुनने कहा—_ मातले! आप जल्दी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O blessed one, after thou hast ascended, it, and after the horses have become still, I will ascend it, like a virtuous man stepping into the high-road of honesty.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयि प्रतिष्ठिते साधो रथस्थे स्थिरवाजिनि।  
@@ -431,6 +503,11 @@ _अर्जुनने कहा—_ मातले! आप जल्दी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Matali, the charioteer of Sakra, hearing these words of Arjuna, soon mounted the car and controlled the horses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +541,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arjuna then, with a cheerful heart, purified himself by a bath in the Ganges. And the son of Kunti then duly repeated (inaudibly) his customary prayers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनो हृष्टमना गङ्गायामाप्लुतः शुचिः।  
@@ -488,6 +570,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then, duly and according to the ordinance, gratified the Pitris with oblations of water. And, lastly, he commenced to invoke the Mandara--that king of mountains--saying, 'O mountain, thou art ever the refuge of holy, heaven-seeking Munis of virtuous conduct and behaviour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +616,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is through thy grace, O mountain, that Brahmanas and Kshatriyas and Vaisyas attain heaven, and their anxieties gone, sport with the celestials. O king of mountains, O mountain, thou art the asylum of Munis, and thou holdest on thy breast numerous sacred shrines. Happily have I dwelt on thy heights. I leave thee now, bidding thee farewell.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्प्रसादात् सदा शैल ब्राह्मणाः क्षत्रिया विशः।  
@@ -548,6 +640,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oft have I seen thy tablelands and bowers, thy springs and brooks, and the sacred shrines on thy breast.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +720,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have also eaten the savoury fruits growing on thee, and have slated my thirst with draughts of perfumed water oozing from the body. I have also drunk the water of thy springs, sweet as amrita itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिशुर्यथा पितुरङ्के सुसुखं वर्तते नग ॥ २७ ॥  
@@ -648,6 +750,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O mountain, as a child sleepeth happily on the lap of his father, so have I, O king of mountains, O excellent one, sported on thy breast, echoing with the notes of Apsaras and the chanting of the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -680,6 +787,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O mountain, every day have I lived happily on thy tablelands.' Thus having bidden farewell to the mountain, that slayer of hostile heroes--Arjuna--blazing like the Sun himself, ascended the celestial car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वार्जुनः शैलमामन्त्र्य परवीरहा ॥ २९ ॥  
@@ -706,6 +818,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Kuru prince gifted with great intelligence, with a glad heart, coursed through the firmament on that celestial car effulgent as the sun and of extra-ordinary achievements. And after he had become invisible to the mortals of the earth, he beheld thousands of cars of extra-ordinary beauty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +853,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in that region there was no sun or moon or fire to give light, but it blazed in light of its own, generated by virtue of ascetic merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्शाद्भुतरूपाणि विमानानि सहस्रशः ।  
@@ -765,6 +887,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those brilliant regions that are seen from the earth in the form of stars, like lamps (in the sky)--so small in consequence of their distance, though very large--were beheld by the son of Pandu, stationed in their respective places, full of beauty and effulgence and blazing with splendour all their own. And there he beheld royal sages crowned with ascetic success, and heroes who had yielded up their lives in battle, and those that had acquired heaven by their ascetic austerities, by hundreds upon hundreds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -799,6 +926,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there were also Gandharvas, of bodies blazing like the sun, by thousands upon thousands, as also Guhyakas and Rishis and numerous tribes of Apsaras. And beholding those self-effulgent regions, Phalguna became filled with wonder, and made enquiries of Matali.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा च जितं स्वर्गं सम्पेतुः शतसङ्घशः।  
@@ -826,6 +958,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Matali also gladly replied unto him, saying, 'These, O son of Pritha, are virtuous persons stationed in their respective places. It is these whom thou hast seen, O exalted one, as stars, from the earth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -856,6 +993,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna saw standing at the gates (Indra's region) the handsome and ever victorious elephant--Airavata--furnished with four tusks, and resembling the mountain of Kailasa with its summits. And coursing along that path of the Siddhas, that foremost of the Kurus and the son of Pandu, sat in beauty like Mandhata--that best of kings. Endued with eyes like lotus leaves, he passed through the region set apart for virtuous kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -894,6 +1036,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the celebrated Arjuna having thus passed through successive regions of heaven at last beheld Amaravati, the city of Indra."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

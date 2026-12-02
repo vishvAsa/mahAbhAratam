@@ -49,6 +49,11 @@ title = "01 श्री भगवानुवाच"
 
 7.1 The Lord said Listen attentively to My words imparting knowledge to you, by which you will understand Me indubitably and fully - Me, the object of the Yogic contemplation in which you are engaged with a mind so deeply bound to Me by virtue of overwhelming love that it would disintegrate instantaneously the moment it is out of touch with My essential nature, attributes, deeds and glories, and with your very self resting so completely on Me that it would break up when bereft of Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Hearken, Pārtha! how thou canst know Me, with certitude, in My finality, by thy mind placed in love with Me; and—relying on Me—by engaging in (bhakti-)yoga.’
+</details>
 </details>
 
 </div>
@@ -187,6 +192,7 @@ will.\] in their fullness.
 मां यथा येन प्रकारेण ज्ञास्यसि तच्छृणूच्यमानं मया।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 पूर्वोत्तराध्याययोः सङ्गतिं दर्शयति— योगिनामिति। प्रश्नबीजमुपन्यस्येति। कीदृशं वासुदेवस्य तव तत्त्वम्? कथं वा योगी वासुदेवगतान्तरात्मा स्यात्? इत्यर्जुनस्य प्रश्नद्वयं यथा स्यात् तथोक्त्वेत्यर्थः। न हि ‘तस्माद् योगी भवार्जुन’ इति श्लोकेनैव पूर्वाध्यायस्य समाप्तौ कृतायां दर्शितयोः प्रश्नयोरुत्थितिः स्यादिति भावः। एतेन ३तत्पदार्थस्य वासुदेवस्य तत्त्वनिर्धारणपरमिदं सप्तमा- ध्यायप्रभृतिकं मध्यमषट्कं गीताशास्त्रस्येति सूचितम्। स्वयमेवेति। अर्जुनेनापृष्टः सन्नेवेत्यर्थः। शिष्यप्रीत्यादिनेति भावः। ‘मदीयं तत्त्वमीदृशम् , योगी एवं मद्गतान्तरात्मा स्याद्’ इत्येतदंशद्वयं विवक्षुः वक्तुमिच्छुः भगवानुवाच— मयीत्यादिकम्। हे पार्थ! त्वं मय्यासक्तमनाः मदाश्रयःसन् योगं युञ्जन् असंशयं समग्रं मां यथा ज्ञास्यसि, तच्छृणु इत्यन्वयः। मयीत्यस्यार्थमाह— परमेश्वर इति। 
@@ -206,6 +212,23 @@ will.\] in their fullness.
 [[३६१]]
 
 अत्र - ‘यथा येन ज्ञानेने’ति रामानुजः, तत् तु ‘प्रकारवचने थाल्’ इति पाणिनीयशासनविरुद्धत्वादुपेक्ष्यम्। मूलकर्तुः सत्यामेतद्विवक्षायां ‘येन ज्ञास्यसि तच्छृणु’ इत्येव ब्रूयात्॥१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Blessed Lord said: With the mind intent on Me, O Pârtha, practising Yoga, and finding refuge in Me, how in full without doubt thou shalt know Me, that do thou hear.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मयीति । हे पार्थ, त्वं योगं ऽतं विद्याद्दुःखसंयोगवियोगं योगसंज्ञितम्,ऽ इत्युक्तलक्षणं युञ्जन् युयुक्षन् कर्तुमिच्छन्, मदाश्रयः अहमेव सर्वात्मा सर्वान्तर्यामी भक्तत्राणपरायणः परमेश्वर आश्रय आलम्बनं शरणं यस्य स मदाश्रयः । यथा स्वर्गकाम्यग्निहोत्रादिकर्माश्रयः यथा वा जयैषी शस्त्रास्त्रादिसाधनाश्रयो भवति तथा मुमुक्षुर्योर्गी मदाश्रयः ‘ईश्वरानुग्रहादेव पुंसामद्वैतवासना’ इति स्मरणात् मदाश्रयेण खलु मुमुक्षोर्ज्ञानं तत्साधनपौष्कल्यं मोक्षश्च निर्विघ्नेन सिध्यत्यतस्त्वं मदाश्रयः सन् मयि वक्ष्यमाणलक्षणे ज्ञातव्ये परे ब्रह्मण्येवासक्तमनाः मल्लक्षणमत्तत्त्वमन्महत्त्वविचारतदवगमतन्निश्चयादावेवासक्तं संलग्नं मनो यस्य स मय्यासक्तमना भूत्वा नत्वन्यत्रासक्तमनाः सन् मां मायया तद्गुणतद्धर्मतच्छक्तितद्वैभवोपलक्षितं वस्तुतस्तद्रहितं च परमात्मानं प्रतिपाद्यमानमसंशयं संशयं विना समग्रं साक्षात्कारपर्यवसानं यथा येन प्रकारेण ज्ञास्यसि इदं खलु परं तत्त्वमिति ज्ञातुं शक्नुयास्तत्तथा वक्ष्यामि शृणुष्वेत्यर्थः ।  
+यदुपदेक्ष्यामीति प्रतिज्ञातं तद्वेदनमेवाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मयीति । हे पार्थ ! तत्पदार्थत्वेन सकलजगदधिष्ठाने वक्ष्यमाणलक्षणे सर्वेश्वरे मयि आसक्तं संलग्नं मनो यस्य स त्वं मय्यासक्तमना यदि तदा मय्येव योगं मनःसमाधानं युञ्जन्सन् अहमेवाश्रयो यस्य स त्वं मदाश्रयो भूत्वा समस्तविभूतिबलशक्त्यैश्वर्यादिसंपन्नं तत्पदवाच्यं नित्यबुद्धानन्दशुद्धचैतन्यरूपेण तत्पदलक्ष्यं वा यथा येन प्रकारेणासंशयं विस्पष्टं मां ज्ञास्यसि तन्मत्स्वरूपविषयकविज्ञानं शृणु ।  
+वक्ष्यमाणं ज्ञानं स्तौति—
 </details>
 </details>
 
@@ -245,6 +268,11 @@ will.\] in their fullness.
 ज्ञातुम्स्वयमेवात्मनाऽऽत्मानं वेत्थ त्वं 10।15 इति वक्ष्यमाणत्वादिति
 भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: With the mind wholly clinging to Me, O Partha, practising Yoga and dependent upon Me, listen thou to that by which thou shalt know Me entirely and without doubt.
+</details>
 </details>
 
 </div>
@@ -254,12 +282,38 @@ will.\] in their fullness.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥7.1 7.2॥ मय्यासक्तेति ज्ञानमिति। ज्ञानविज्ञाने ज्ञानक्रिये एव। ततो न किञ्चिदवशिष्यते सर्वस्य ज्ञेयजातस्य ज्ञानक्रियानिष्ठत्वात्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 7.1 See comment under 7.2
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ सप्तमोऽध्यायः ।
+
+एवं यदङ्गभावमापन्नानां योगान्तराणां  
+योगत्वसिद्धिः तस्य ज्ञानकर्मसमुच्चयरूपस्य निरतिशयस्य  
+अनुष्ठातुः मद्भक्तस्य कर्मयोगिनोऽपि सतः तव ज्ञेयशेषो विद्यत  
+एव इत्यात्मन एव जगत्कारणत्वादि प्राक्सूचितप्रायं ज्ञेयान्तरं  
+स्फुटतया प्रतिपादयितुं भगवानुवाच -
+
+मय्यासक्तमनाः पार्थ योगं युञ्जन् मदाश्रितः ।  
+असंशयं समग्रं मां यथा ज्ञास्यसि तच्छृणु ॥ १ ॥
+
+षष्ठाध्यायपरिसमाप्तौ मद्गतेनान्तरात्मना यो मां  
+भजते स युक्ततमः इति यदुक्तं, तदेव मय्यासक्तमना मदाश्रितश्च  
+इत्यनेन पद्द्वयेन इह अनूदितम्, ततश्च मत्स्वरूपं ज्ञात्वा मां  
+भजंस्त्वं यथा येन प्रकारेण सन्देहरहितं कृत्वा समग्रं  
+संपूर्णस्वरूपं मां ज्ञास्यसि प्रतिपत्स्यसे, तदिदानीं शृणु ।  
+अयं हि जगत्प्रपञ्चः स्वतःसिद्धनित्यप्रधानपरिणामतया कैश्चित्  
+प्रतिपन्नः, अन्यैः परमाणुपाकप्रभवत्वेन, इतरैः  
+क्षणिकज्ञानसन्तानभ्रमजन्यतया, परैश्च अन्यथा चेति, किमत्र  
+तत्त्वं स्यादित्यस्ति संशयस्यावकाशः, तन्निश्चयार्थं चेदं  
+वक्ष्यमाणमवधारय, तदवधारणादेव च समग्रं  
+मत्स्वरूपज्ञानं भविष्यति इति ॥ १ ॥
 </details>
 </details>
 
@@ -372,6 +426,16 @@ hear, O Arjuna.
 hear.Commentary He who wishes to attain some result or reward performs the ritual known as Agnihotra or does charity; sinks wells; builds hospitals; resting places; etc.; with Sakama Bhavana (with an inner profit motive) and attains them. But the Yogi on the contrary practises Yoga with a steadfast mind and takes refuge in the Lord alone; with the mind wholly fixed on Him; on His lofty attributes such as omnipotence;
 omniscience; omnipresence; infinite love; beauty; grace; strength;
 mercy; inexhaustible wealth; ineffable splendour; pristine glory and purity.The servant of a king; though he constantly serves the king; has not got his mind fixed on him. The mind is ever fixed on his wife and children. Unlike the servant; fix your mind on Me; (the allpervading One); and take refuge in Me alone. Practise control of the mind in accordance with the instructions given in chapter VI. Then you will know Me and My infinite attributes in full.If you sing the glory and the attributes of the Lord; you will develop love for Him and then your mind will be fixed on Him. Intense love for the Lord is real devotion. You must get full knowledge of the Self without any doubt.He who has taken refuge in the Lord; and he who is trying to fix or has fixed his mind on the Lord cannot bear the separation from the Lord even for a second.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: Listen how, with the mind intent on Me, taking refuge in Me, and practising Yoga, O Pārtha (Arjuna), you will know Me in full, free from doubt.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said: O son of Prithâ! now hear how you can without doubt know me fully, fixing your mind on me, and resting in me, and practising devotion.
 </details>
 </details>
 

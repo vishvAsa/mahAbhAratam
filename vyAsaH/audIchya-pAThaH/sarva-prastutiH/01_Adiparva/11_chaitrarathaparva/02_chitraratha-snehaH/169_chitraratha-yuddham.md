@@ -98,6 +98,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those tigers among men, the sons of Pandu, arrived at the banks of the Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते त्वगच्छन्नहोरात्रात् तीर्थं सोमाश्रयायणम्।  
@@ -119,6 +124,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 सोमाश्रयः चन्द्रधरो रुद्रः तस्य स्थानं सोमाश्रयायणम् ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लोकनदीं गङ्गाम् इत्यत्र लोकनदीं लोकपावननदीम् ।
+
+तीर्थं सोमाश्रयायणम् इत्यत्र सोमाश्रयो रुद्रः स एव अयनं शिरसि धर्ता यस्य तत्तथोक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -128,6 +140,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhananjaya, that mighty car-warrior, walking before them, torch in hand, for showing the way and guarding them (against wild animals).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +170,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it so happened that at that time the proud king of the Gandharvas, with his wives, was sporting in that solitary region in the delightful waters of the Ganga. The king of the Gandharvas heard the tread of the Pandavas as they approached the river.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +255,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On hearing the sounds of their foot-steps, the mighty Gandharvas were inflamed with wrath, and beholding those chastisers of foes, the Pandavas, approach towards him with their mother, he drew his frightful bow to a circle and said, 'It is known that excepting the first forty seconds the grey twilight preceding nightfall hath been appointed for the wandering of the Yakshas, the Gandharvas and the Rakshasas, all of whom are capable of going everywhere at will. The rest of the time hath been appointed for man to do his work.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संध्या संरज्यते घोरा पूर्वरात्रागमेषु या।  
@@ -260,6 +287,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 तदेव मुहूर्तं यक्षादीनां कर्मचारेषु विहितम् अन्यन्मनुष्याणां कर्मचारेषु स्मृतमित्यन्वयः । सन्ध्यायामशीतिलवोपरि रात्रौ यक्षादीनामेव सञ्चारकालः । अन्यदहर्मनुष्याणामित्यर्थः ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सन्ध्या संरज्यते घोरा पूर्वरात्रागमेषु या । अशीतित्रुटिभिर्हीनान् त्रीन्मुहूर्तान् प्रवक्षत इत्यत्र पूर्वरात्रागमेषु अमाष्टम्यादिपूर्वरात्रागमेषु भांग क्रूरा सन्ध्या पूर्वार्धरात्रोत्तरार्धरात्रसन्धौ विद्यमाना या वेला संरज्यते सम्बद्धा भवति । तस्यां निशीथरूपसन्ध्यायां ये त्रिमुहूर्ताः षड्घटिकारूपाः तान् अशीतित्रुटिभिः, त्रुटिपदेन पाणिवादाः कथ्यन्ते । षष्टित्रुटिभिर्मध्यस्था एका घटिका तस्याः पूर्वं दश त्रुटयः पश्चाच्च दश त्रुटयः, एवमशीतिसङ्ख्याकत्रुटिकालैः करणैः हीनान् अत्यन्तहीनान् त्रीन् मुहूर्तान् प्रवक्षते । घटिकाषट्कमध्ये आदौ घटिकाद्वयं विंशतित्रुटयः, अन्तेऽपि घटिकाद्वयं विंशतित्रुटयश्च घोरा एव । तत्रापि भागे उर्वरिता या अशीतित्रुटिपरिमिता वेला सा त्वत्यन्तं घोरेति भावः । यदा अशीतित्रुटिभिर्हीनान् न्यूनान् त्रीन्मुहूर्तान् पादत्रयाधिकघटिकाचतुष्टयात्मकान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -269,6 +301,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If therefore, men, wandering during those moments from greed of gain, come near us, both we and the Rakshasas slay those fools. Therefore, persons acquainted with the Vedas never applaud those men--not even kings at the head of their troops--who approach any pools of water at such a time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +326,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Stay ye at a distance, and approach me not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +365,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know ye not that I am bathing in the waters of the Bhagirathi? Know that I am Angaraparna the Gandharva, ever relying on my own strength! I am proud and haughty and am the friend of Kuvera. This my forest on the banks of the Ganga, where I sport to gratify all my senses, is called Angaraparna after my own name. Here neither gods, nor Kapalikas, nor Gandharvas nor Yakshas, can come. How dare ye approach me who am the brightest jewel on the diadem of Kuvera?'
+
+"Hearing these words of the Gandharva, Arjuna said, 'Blockhead, whether it be day, night, or twilight, who can bar others from the ocean, the sides of the Himalayas, and this river?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरात् तिष्ठत मा मह्यं समीपमुपसर्पत।  
@@ -344,6 +393,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O ranger of the skies, whether the stomach be empty or full, whether it is night or day, there is no special time for anybody to come to the Ganga--that foremost of all rivers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +429,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘मेरी उपस्थितिमें यहाँ राक्षस, यक्ष, देवता अथवा मनुष्य—कोई भी नहीं आने पाते; फिर तुमलोग कैसे आ रहे हो?’॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न कौणपाः शृङ्गिणो वा इत्यत्र कौणपाः राक्षसाः । ऽनक्तञ्चरा नैरृताः कौणपकाः कैकसेयाः स्युःऽ इति हलः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -389,6 +448,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards ourselves endued with might, we care not when we disturb thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +475,11 @@ _अर्जुन बोले—_ दुर्मते! समुद्र, 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 यत्तु रात्रौ जलं न स्प्रष्टव्यमित्युक्तं तत्राह समुद्रे इति ॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कस्य कॢप्तः परिग्रह इत्यत्र परिग्रहः कस्य कॢप्तः अस्यैवेति नियमितः न कस्यापि । किन्तु सदा सर्वेऽपि सञ्चरन्तीत्यर्थः ।
 </details>
 </details>
 
@@ -448,6 +517,11 @@ _अर्जुन बोले—_ दुर्मते! समुद्र, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wicked being, those who are weak in fighting worship thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं च शक्तिसम्पन्ना अकाले त्वामधृष्णुम।  
@@ -479,6 +553,11 @@ _अर्जुन बोले—_ दुर्मते! समुद्र, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This Ganga, issuing out of the golden peaks of Himavat, falleth into the waters of the ocean, being distributed into seven streams. They who drink the waters of these seven streams, viz., Ganga, Yamuna, Saraswati, Vitashtha, Sarayu, Gomati, and Gandaki, are, cleansed of all their sins. O Gandharva, this sacred Ganga again, flowing through the celestial region is called there the Alakananda, It hath again in the region of the Pitris become the Vaitarani, difficult of being crossed by sinners, and, Krishna-Dwaipayana himself hath said so. The auspicious and celestial river, capable of leading to heaven (them that touch its waters), is free from all dangers. Why dost thou then desire to bar us from it? This act of thine is not in consonance with eternal virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +631,11 @@ _अर्जुन बोले—_ दुर्मते! समुद्र, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Disregarding thy words, why shall we not touch the sacred waters of the Bhagirathi free from all dangers and from which none can bar us?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिवार्यमसम्बाधं तव वाचा कथं वयम्।  
@@ -561,6 +645,11 @@ _अर्जुन बोले—_ दुर्मते! समुद्र, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जिसे कोई रोक नहीं सकता, जहाँ पहुँचनेमें कोई बाधा नहीं है, भागीरथीके उस पावन जलका तुम्हारे कहनेसे हम अपने इच्छानुसार स्पर्श क्यों न करें?॥२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनाश्चर्यमसम्बाधम् इत्यत्र न विद्यते आश्चर्यं यस्मात् तत् अनाश्चर्यम् । असम्बाधं केनापि नेति सम्बाधयितुमशक्यम् ।
 </details>
 </details>
 
@@ -576,6 +665,11 @@ _अर्जुन बोले—_ दुर्मते! समुद्र, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words of Arjuna, Angaraparna became inflamed with wrath and drawing his bow to a circle began to shoot his arrows like venomous snakes at the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +695,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Dhananjaya, the son of Pandu, wielding a good shield and the torch he held in his hand, warded off all those arrows and addressing the Gandharva again said, 'O Gandharva, seek not to terrify those that are skilled in weapons, for weapons hurled at them vanish like froth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +730,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think, O Gandharva, that ye are superior (in prowess) to men; therefore shall I fight with thee, using celestial weapons and not with any crooked means.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -703,6 +807,11 @@ _अर्जुनने कहा—_ गन्धर्व! जो अस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This fiery weapon (that I shall hurl at thee), Vrihaspati the revered preceptor of Indra, gave unto Bharadwaja, from whom it was obtained by Agnivesya, and from Agnivesya by my preceptor, that foremost of Brahmanas, Drona, who gave it away to me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरद्वाजादग्निवेश्य अग्निवेश्याद् गुरुर्मम ।  
@@ -737,6 +846,11 @@ _अर्जुनने कहा—_ गन्धर्व! जो अस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Saying these words, the Pandava wrathfully hurled at the Gandharva that blazing weapon made of fire which burnt the Gandharva's chariot in a trice. Deprived of consciousness by the force of that weapon, the mighty Gandharva was falling, head downward, from his chariot. Dhananjaya seized him by the hair of his head adorned with garlands of flowers and thus dragged the unconscious Gandharva towards his brothers. Beholding this, that Gandharva's wife Kumbhinasi, desirous of saving her husband, ran towards Yudhishthira and sought his protection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -791,6 +905,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Gandharvi said, 'O exalted one, extend to me thy protection! O, set my husband free! O lord, I am Kumbhinasi by name, the wife of this Gandharva, who seeketh thy protection!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -847,6 +966,11 @@ _युधिष्ठिरने कहा—_ तात! शत्रुस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding her (so afflicted), the mighty Yudhishthira addressed Arjuna and said, 'O slayer of foes, O child, who would slay a foe who hath been vanquished in fight, who hath been deprived of fame, who is protected by a woman, and who hath no prowess?' Arjuna replied, saying, 'Keep thou thy life, O Gandharva! Go hence, and grieve not I Yudhishthira, the king of the Kurus, commandeth me to show thee mercy.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवितं प्रतिपद्यस्व गच्छ गन्धर्व मा शुचः।  
@@ -872,6 +996,11 @@ _अर्जुन बोले—_ गन्धर्व! जीवन धा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Gandharva replied, 'I have been vanquished by thee, I shall, therefore, abandon my former name Angaraparna (the blazing vehicle).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जितोऽहं पूर्वकं नाम मुञ्चाम्यङ्गारपर्णताम्।  
@@ -887,6 +1016,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 
 अङ्गारवत् भास्वरं दुःस्पर्शं च पणं वाहनं रथो यस्य सोङ्गारपर्णस्तस्य भावस्तत्ताम् ॥३८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जितोऽहं पूर्वकं नाम मुञ्चाम्यङ्गारवर्णताम् । यशोहीनं न च श्लाघ्यं स्वनाम्ना जनसंसदि ॥ साधिदं लब्धवान् लाभं यो मे दिव्यास्त्रधारिणम् । गान्धर्व्या मायया योद्धुं दिशाम्यस्त्रं परावरम् इत्यत्र त्वया जितः अहं जनसंसदि न श्लाघ्यं यशोहीनं च चित्ररथ इति पूर्वकं नाम मुञ्चामि । त्वदस्त्रेण दग्धरथस्य मम चित्ररथत्वं हास्यमिति भावः । स्वनाम्ना अङ्गारवर्णतां अङ्गारवतां न मुञ्चामीत्यर्थानुसारा(न्नञ)न्नाध्याहारेण क्रियावृत्तिः । साधिदं आधिना सहितं सुखं साधि तत्प्रदमित्यर्थः । लाभं लब्धवानस्मि । तमेव लाभं विशिनष्टि । दिव्यास्त्रधारिणं गन्धर्वाधिकं गान्धर्व्या मायया योद्धुं परावरं पराण्यस्त्राण्यवराणि यस्मात्तत्परावरं तादृशमस्त्रं तुभ्यं दिशामीति यो मे लाभः तं लाभं लब्धवानस्मीति पूर्वेणान्वयः । ऽइच्छामिऽ इति पाठे अस्त्रं दातुमिच्छामीति यो लाभ इति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -896,6 +1030,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In name alone, O friend, I should not be boastful when my pride in my strength hath been overcome: I have been fortunate in that I have obtained thee; O Arjuna, that wielder of celestial weapons! I like to impart to thee the power of (producing) illusions which Gandharvas alone have.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -927,6 +1066,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My excellent and variegated chariot hath been burnt by means of thy fiery weapon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -973,6 +1117,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I who had formerly been called after my excellent chariot should now be called after my burnt chariot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्तम्भयित्वा तरसा जितं शरणमागतम्।  
@@ -997,6 +1146,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The science of producing illusions that I have spoken of was formerly obtained by me by ascetic penances. That science I will today impart to the giver of my life-thy illustrious self! What good luck doth he not deserve who, after overcoming a foe by his might, giveth him life when that foe asketh for it? This science is called Chakshushi. It was communicated by Manu unto Soma and by Soma unto Viswavasu, and lastly by Viswavasu unto me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1038,6 +1192,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Communicated by my preceptor, that science, having come unto me who am without energy, is gradually becoming fruitless. I have spoken to thee about its origin and transmission.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चक्षुषा द्रष्टुमिच्छेत् त्रिषु लोकेषु किंचन।  
@@ -1053,6 +1212,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 
 यदिति तत् धर्मिस्वरूपं पश्येत् यादृशं यद्धर्मविशिष्टं सामान्यतो विशेषतश्च सर्वं सर्वावस्थं वस्तु सर्वदा स्वसङ्कल्पानुसारेण पश्येदित्यर्थः॥४५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्पश्येद्यादृशं रूपं तादृशं द्रष्टुमर्हति इत्यत्र तत् त्रिषु लोकेषु द्रष्टुमभीप्सितं वस्तु । पश्येदित्युक्तं दर्शनं मर्त्यादीनां घटादिदर्शनमिव न सामान्यतः; किन्तु पलपरिमाणादिना यादृशं रूपं तत्तद्वस्तुस्वरूपं तादृशं द्रष्टुमर्हतीति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1062,6 +1226,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen now to its power!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1078,6 +1247,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 
 अनुनेष्यामि पश्चात्प्रापयिष्यामि ॥४६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समानपादः षण्मासान् इत्यत्र समानौ पादौ यस्य स तथोक्तः तादृशः सन् स्थितः तपसि स्थितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1087,6 +1261,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One may see (by its aid) whatever one wisheth to see, and in whatever way he liketh (generally or particularly). One can acquire this science only after standing on one leg for six months. I shall however, communicate to thee this science without thyself being obliged to observe any rigid vow. O king, it is for this knowledge that we are superior to men. And as we are capable of seeing everything by spiritual sight, we are equal to the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1113,6 +1292,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of men, I intend to give thee and each of thy brothers a hundred steeds born in the country of the Gandharvas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वजानामश्वानामहं पुरुषसत्तम ।  
@@ -1133,6 +1317,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of celestial colour and endued with the speed of the mind, those horses are employed in bearing the celestial, and the Gandharvas. They may be lean-fleshed but they tire not, nor doth their speed suffer on that account. In days of yore the thunderbolt was created for the chief of the celestials in order that he might slay (the Asura) Vritra with it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवगन्धर्ववाहास्ते दिव्यवर्णा मनोजवाः ।  
@@ -1148,6 +1337,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 
 क्षीणाश्च अक्षीणाश्च क्षीणाक्षीणाः । वृद्धास्तरुणा वा एते न भवन्ति । रंहसो वेगाच्च न हीयन्ते इति नकारानुषङ्गेण योज्यम् । क्षीणाः क्षीणा इति पाठे समर्थाः समर्था इत्यर्थः । ऐश्वर्यार्थस्य क्षयतेः कर्तरि निष्ठायां दैर्घ्यं णत्वं च । एते रंहसो वेगातिशयान्न हीयन्ते अपि तु अधिकमधिकं समर्था भवन्तीत्यर्थः ॥४९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्षीणे क्षीणे भवन्त्यन्य इत्यत्र अन्ये वाहाः एतेषामग्रे क्षीणे क्षीणे वेगे भवन्ति । एते तु रंहसः न हीयन्ते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1157,6 +1351,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But hurled at Vritra's head it broke in a thousand pieces.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1183,6 +1382,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The celestials worship with reverence those fragments of the thunderbolt. That which is known in the three worlds as glory is but a portion of the thunderbolt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भागीकृतो देवैर्वज्रभाग उपास्यते।  
@@ -1198,6 +1402,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 
 भागीकृतः शीर्णत्वादनेकधा भूतो वज्रभागस्तेषु तेषु स्थानेषु देवैरुपास्यते । स्थानान्येव सामान्यतो विशेषतश्चाह । लोके इति । यशोधनम् उत्कृष्टं स्पृहणीयं सैव वज्रतनुः वज्रस्य स्वरूपम् । सैवेति विधेयलिङ्गापेक्षया स्त्रीत्वम् । तप्ते पयसिं दध्या नयति सा वैश्वदेव्यामिक्षेतिवत् ॥५१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लोके यत्साधनं किञ्चित् इत्यत्र साधनं श्रेयस्साधनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1207,6 +1416,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The hand of the Brahmana with which he poureth libations on the sacrificial fire, the chariot upon which the Kshatriya fighteth, the charity of the Vaisya, and the service of the Sudra rendered unto the three other classes, are all fragments of the thunderbolt. It hath been said that horses, forming as they do a portion of the Kshatriya's chariot, are, on that account, unslayable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1223,6 +1437,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 
 ब्राह्मणस्य पाणिः हविः प्रदत्वात् वज्रः । इतरेषामार्त्विज्याभावेन हविःप्रक्षेपानर्हत्वात् । अतः स देवैरुपास्यते । रथो हि देवब्राह्मणद्विषां नाशहेतुत्वाद्वज्रं देवोपास्यम् । दानकर्मणोरपि ब्रह्मक्षत्रप्रीतिकरत्वाद्वज्रत्वम् । तेन वज्रवन्तो ब्राह्मणादयो देवैरुपजीव्यन्तः इत्यर्थः ॥५२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वैश्यवज्रं तु वै सीरम् इत्यत्र सीरं लाङ्गलम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1232,6 +1451,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Again horses which form a portion of the Kshatriya's chariot, are the offspring of Vadava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1264,6 +1488,13 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those amongst them that are born in the region of the Gandharvas can go everywhere and assume any hue and speed at the will of their owners. These horses of mine that I give thee will always gratify thy wishes."
+
+"On hearing these words of the Gandharva, Arjuna said, 'O Gandharva, if from satisfaction for having obtained thy life at my hands in a situation of danger, thou givest me thy science, and these horses, I would not accept thy gift.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामवर्णाः कामजवाः कामतः समुपस्थिताः।  
@@ -1293,6 +1524,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Gandharva replied, saying, 'A meeting with an illustrious person is ever a source of gratification; besides thou hast given me my life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1324,6 +1560,11 @@ _अर्जुनने कहा—_ गन्धर्व! यदि तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gratified with thee, I will give thee my science.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संयोगो वै प्रीतिकरो महत्सु प्रतिदृश्यते।  
@@ -1348,6 +1589,13 @@ _गन्धर्व बोला—_ महापुरुषोंके स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That the obligation, however, may not all be on one side, I will take from thee, O Vibhatsu, O bull in Bharata's race, thy excellent and eternal weapon of fire!'
+
+"Arjuna said, 'I would accept thy horses in exchange for my weapon. Let our friendship last for ever.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1379,6 +1627,11 @@ _गन्धर्व बोला—_ महापुरुषोंके स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O friend, tell us for what we human beings have to stand in fear of the Gandharvas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1412,6 +1665,13 @@ _अर्जुनने कहा—_ ठीक है, मैं यह अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Chastisers of foes that we are and virtuous and conversant with the Vedas, tell us, O Gandharva, why in travelling in the night-time we have been censured by thee.'
+
+"The Gandharva said, 'Ye are without wives (though ye have completed the period of study). Ye are without a particular Asrama (mode of life).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारणं ब्रूहि गन्धर्व किं तद् येन स्म धर्षिताः।  
@@ -1436,6 +1696,11 @@ _अर्जुनने कहा—_ ठीक है, मैं यह अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Lastly, ye are out without a Brahmana walking before, therefore, ye sons of Pandu, ye have been censured by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1465,6 +1730,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Yakshas, Rakshasas, Gandharvas, Pisachas, Uragas and Danavas, are possessed of wisdom and intelligence, and acquainted with the history of the Kuru race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1496,6 +1766,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O hero, I have heard too from Narada and other celestial Rishis about the good deeds of your wise ancestors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदप्रभृतीनां तु देवर्षीणां मया श्रुतम्।  
@@ -1516,6 +1791,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I myself, too, while roaming over the whole earth bounded by her belt of seas, have witnessed the prowess of thy great race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयं चापि मया दृष्टश्चरता सागराम्बराम्।  
@@ -1535,6 +1815,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Arjuna, I have personal knowledge of thy preceptor, the illustrious son of Bharadwaja, celebrated throughout the three worlds for his knowledge of the Vedas and the science of arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1557,6 +1842,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O tiger in Kuru's race, O son of Pritha, I also know Dharma, Vayu, Sakra, the twin Aswins, and Pandu,--these six perpetuators of Kuru race,--these excellent celestials and human progenitors of you all. I also know that you five brothers are learned and high-souled, that ye are foremost of all wielders of weapons, that ye are brave and virtuous and observant of vows. Knowing that your understanding and hearts are excellent and your behaviour faultless, I have yet censured you. For, O thou of Kuru's race, it behoveth no man endued with might of arms to bear with patience any ill usage in the sight of his wife.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मं वायुं च शक्रं च विजानाम्यश्विनौ तथा।  
@@ -1577,6 +1867,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Especially as, O son of Kunti, our might increaseth during the hours of darkness, accompanied by my wife I was filled with wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1623,6 +1918,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of vow-observing men, I have, however, been vanquished by thee in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीसकाशे च कौरव्य न पुमान् क्षन्तुमर्हति।  
@@ -1643,6 +1943,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 बाहुद्रविणं बाहुबलम् ॥६८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्त्रीसकाशे च कौरव्य न पुमान् क्षन्तुमर्हति । धर्षणामात्मनः पश्यन् बाहुद्रविणमात्मन इत्यत्र आत्मनः धर्षणां धिक्कारं आत्मनः स्वस्य बाहुद्रविणं बाहुपराक्रमं च पश्यन् न क्षन्तुमर्हतीति पूर्वेणा -न्वयः ।
 </details>
 </details>
 
@@ -1674,6 +1979,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen to me as I tell thee the reasons that have led to my discomfiture.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं त्वयेह विजितः संख्ये तापत्यवर्धन।  
@@ -1684,6 +1994,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 
 तपतीके कुलकी वृद्धि करनेवाले अर्जुन! आपने जिस कारण युद्धमें मुझे पराजित किया है, उसे (भी) बतलाता हूँ; सुनिये॥७०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सोऽहं त्वयेह विजितः सखे तापत्यनन्दन इत्यत्र तपती नाम सूर्यतनया संवरणपत्नी, तस्याः पुत्रः कुरुः तापत्यः, तस्य नन्दन तापत्यनन्दन कुरुनन्दनेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1693,6 +2008,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmacharya is a very superior mode of life, and as thou art in that mode now, it is for this, O Partha, that I have been defeated by thee in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1713,6 +2033,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O chastiser of foes, if any married Kshatriya fight with us at night, he can never escape, with life. But, O Partha, a married Kshatriya, who is sanctified with Brahma, and who hath assigned the cares of his State to a priest, might vanquish! all wanderers in the night.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1759,6 +2084,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O child of Tapati, men should therefore, ever employ learned priests possessing self-command for the acquisition of every good luck they desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् तापत्य यत्किंचिन्नॄणां श्रेय इहेप्सितम्।  
@@ -1774,6 +2104,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 
 तस्मात्तापत्य यत्किञ्चिन्नृणां श्रेय इहेप्सितम्।  
 तस्मिन्कर्मणि योक्तव्या दान्तात्मानः पुरोहिताः॥७४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्मात्तापत्य यत्किञ्चित् इत्यत्र तापत्यकुलोत्पन्नत्वात्तापत्येत्यर्जुनस्य सम्बुद्धिः ।
 </details>
 </details>
 
@@ -1804,6 +2139,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Brahmana is worthy of being the king's priest who is learned in the Vedas and the six branches thereof, who is pure and truthful, who is of virtuous soul and possessed of self-command. The monarch becometh ever victorious and finally earneth heaven who hath for his priest a Brahmana conversant with the rules of morality, who is a master of words, and is pure and of good behaviour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1850,6 +2190,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king should always select an accomplished priest in order to acquire what he hath not and protect what he hath. He who desireth his own prosperity should ever be guided by his priest, for he may then obtain ever the whole earth surrounded by her belt of seas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरोहितमते तिष्ठेद् य इच्छेद् भूतिमात्मनः।  
@@ -1870,6 +2215,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Tapati, a king, who is without a Brahmana, can never acquire any land by his bravery or glory of birth alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि केवलशौर्येण तापत्याभिजनेन च।  
@@ -1889,6 +2239,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know, therefore, O perpetuator of Kuru's race, that the kingdom lasteth for ever in which Brahmanas have power.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "056 तीसरे दिन—कौरव-पाण्डवो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "When the forenoon of that day had passed away, O Bharata, and when the destruction of cars, elephants, steeds, foot-soldiers and horse-soldiers, proceeded on, the prince of Panchala engaged himself in battle with these three mighty car-warriors, viz., Drona's son, Salya, and the high-souled Kripa. And the mighty heir of Panchala's king with many sharp shafts, slew the steeds of Drona's son that were celebrated over all the world. Deprived then of his animals, Drona's son quickly getting up on Salya's car, showered his shafts on the hair of the Panchala king. And beholding Dhrishtadyumna engaged in battle with Drona's son, the son of Subhadra, O Bharata, quickly came up scattering his sharp arrows. And, O bull of Bharata's race, he pierced Salya with five and twenty, and Kripa with nine arrows, and Aswatthaman with eight. Drona's son, however, quickly pierced Arjuna's son with many winged arrows, and Salya pierced him with twelve, and Kripa with three sharp arrows. Thy grandson Lakshmana then, beholding Subhadra's son engaged in battle, rushed at him, excited with rage. And the battle commenced between them. And the son of Duryodhana, excited with rage, pierced Subhadra's son with sharp shafts in that combat. And that (feat), O king, seemed highly wonderful. The light-handed Abhimanyu then, O bull of Bharata's race, excited with rage, quickly pierced his cousin with five hundred arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभातायां च शर्वर्यां भीष्मः शान्तनवस्तदा।  
@@ -54,6 +59,19 @@ _संजयने कहा—_ भारत! जब रात बीती �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Lakshmana also, with his shafts, then cut off his (cousin's) bow-staff at the middle, at which, O monarch, all the people sent forth a loud shout. Then that slayer of hostile heroes, the son of Subhadra, leaving aside that broken bow, took up another that was beautiful and tougher. And thereupon those two bulls among men, thus engaged in combat and desirous of counteracting each other's feats, pierced each other with sharp shafts. King Duryodhana then, O monarch, beholding his mighty son thus afflicted by thy grandson (Abhimanyu), proceeded to that spot. And when thy son turned (towards that spot), all the kings surrounded the son of Arjuna on every side with crowds of cars. Incapable of being defeated in battle and equal in prowess unto Krishna himself, that hero, O king, thus surrounded by those heroes, was not agitated in the least. Then Dhananjaya, beholding Subhadra's son engaged in battle, rushed to that spot, excited with wrath, desirous of rescuing his own son. Thereupon the kings (on the Kuru side), headed by Bhishma and Drona and with cars, elephants and steeds, rushed impetuously at Savyasachin. Then a thick earthly dust, suddenly raised by foot-soldiers and steeds and cars and cavalry troopers, covering the sky appeared on the view. And those thousands of elephants and hundreds of kings, when they came within reach of Arjuna's arrows, were all unable to make any further advance. And all creatures there set up loud wails, and the points of the compass became dark.
+
+And then the transgression of the Kurus assumed a fierce and dreadful aspect as regards its consequences. Neither the welkin, nor the cardinal points of the compass nor the earth, nor the sun, could be distinguished, O best of men, in consequence of the arrows shot by Kiritin. And many were the elephants there deprived of the standards (on their backs), and many car-warriors also, deprived of their steeds. And some leaders of car divisions were seen wandering, having abandoned their cars. And other car-warriors, deprived of their cars, were seen to wander hither and thither, weapon in hand and their arms graced with Angadas. And riders of steeds abandoning their steeds and of elephants abandoning their elephants from fear of Arjuna, O king, fled away in all directions. And kings were seen felled or falling from cars and elephants and steeds in consequence of Arjuna's shafts. And Arjuna, assuming a fierce countenance, cut off with his terrible shafts, the upraised arms of warriors, mace in grasp, and arms bearing swords, O king, or darts, or quivers, or shafts, or bows, or hooks, or standards, all over the field.
+
+And spiked maces broken in fragments, and mallets, O sire, and bearded darts, and short arrows, and swords also, in that battle, and sharp-edged battle-axes, and lances, O Bharata, and shields broken into pieces, and coats of mail also, O king, and standards, and weapons of all kinds thrown away and umbrellas furnished with golden staves, and iron hooks also, O Bharata, and goads and whips, and traces also, O sire, were seen strewn over the field of battle in heaps. There was no man in thy army, O sire, who could advance against the heroic Arjuna in battle. Whoever, O king, advanced against Pritha's son in battle, pierced by sharp shafts was despatched to the other world. When all these combatants of thine broke had fled away, Arjuna and Vasudeva blew their excellent conches. Thy sire Devavrata then, beholding the (Kuru) host routed, smilingly addressed the heroic son of Bharadwaja in the battle and said, "This mighty and heroic son of Pandu, viz., Dhananjaya, accompanied by Krishna, is dealing with (our) troops as he alone is competent to deal with them. He is incapable of being vanquished in battle today by any means, judging by his form that we see now so like unto that of the Destroyer himself at the end of the Yuga. This vast host again (of ours) is incapable of being rallied. Behold, looking at one another, our troops are flying away. Yon Sun, robbing in every way the vision of the whole world, is about to reach that best of mountains called Asta.
+
+For this, O bull among men, I think that the hour is come for the withdrawal (of the army). The warriors, who have all been tired and struck with panic, will never fight. Having said this unto Drona that best of preceptors, Bhishma, that mighty car-warrior, caused thy army to be withdrawn. And then when the sun set, the withdrawal of both thy army and theirs took place, O sire, and twilight set in."
+
+Sanjaya said,--"When the night having passed away, the dawn came, Santanu's son Bhishma, that chastiser of foes, gave the order for the (Kuru) army to prepare for battle. And the son of Santanu, the old Kuru grandsire, desirous of victory to thy sons, formed that mighty array known after the name of Garuda.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गारुडं च महाव्यूहं चक्रे शान्तनवस्तदा।  
@@ -74,6 +92,11 @@ _संजयने कहा—_ भारत! जब रात बीती �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on the beak of that Garuda was thy sire Devavrata himself. And its two eyes were Bharadwaja's son and Kritavarman of Satwata's race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गरुडस्य स्वयं तुण्डे पिता देवव्रतस्तव।  
@@ -93,6 +116,11 @@ _संजयने कहा—_ भारत! जब रात बीती �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those renowned warriors, Aswatthaman and Kripa, supported by the Trigartas, the Matsyas, the Kekayas, and the Vatadhanas, were in its head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +149,11 @@ _संजयने कहा—_ भारत! जब रात बीती �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhurisravas and Sala, and Salya and Bhagadatta, O sire, and the Madrakas, the Sindhu-Souviras, and they that were called the Pancha-nodas, together with Jayadratha, were placed on its neck.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिश्रवाः शलः शल्यो भगदत्तश्च मारिष।  
@@ -148,6 +181,11 @@ _संजयने कहा—_ भारत! जब रात बीती �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on its back was king Duryodhana with all his followers. And Vinda and Anuvinda of Avanti, and the Kamvojas with the Sakas, and the Surasenas, O sire, formed its tail, O great king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +216,11 @@ _संजयने कहा—_ भारत! जब रात बीती �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Magadhas and the Kalingas, with all the tribes of the Daserakas, accoutred in mail, formed the right wing of that array.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मागधाश्च कलिङ्गाश्च दासेरकगणैः सह।  
@@ -204,6 +247,11 @@ _संजयने कहा—_ भारत! जब रात बीती �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Karushas, the Vikunjas, the Mundas, and the Kaundivrishas, with Vrithadvala, were stationed on the left wing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारूषाश्च विकुञ्जाश्च मुण्डाः कुण्डीवृषास्तथा।  
@@ -226,6 +274,11 @@ _संजयने कहा—_ भारत! जब रात बीती �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that chastiser of foes, Savyasachin, beholding the host disposed in battle-array, aided by Dhrishtadyumna, disposed his troops in counter-array. And in opposition to that array of thine, the son of Pandu formed fierce array after the form of the half-moon. And stationed on the right horn, Bhimasena shone surrounded by kings of diverse countries abundantly armed with various weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढं दृष्ट्‌वा तु तत् सैन्यं सव्यसाची परंतपः।  
@@ -247,6 +300,11 @@ _संजयने कहा—_ भारत! जब रात बीती �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Next to him were those mighty car-warriors Virata and Drupada; and next to them was Nila armed with envenomed weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +348,11 @@ _संजयने कहा—_ भारत! जब रात बीती �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And next to Nila was the mighty car-warrior Dhrishtaketu, surrounded by the Chedis, the Kasis, the Karushas, and the Pauravas. And Dhrishtadyumna, and Sikhandin, with the Panchalas and the Prabhadrakas, and supported by other troops, were stationed in the middle, O Bharata, for battle. And thither also was king Yudhishthira the just, surrounded by his elephant division.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेदिकाशिकरूषैश्च पौरवैरपि संवृतः ।  
@@ -312,6 +375,11 @@ _संजयने कहा—_ भारत! जब रात बीती �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And next to him were Satyaki, O king, and the five sons of Draupadi. And immediately next to them was Iravan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु सात्यकी राजन् द्रौपद्याः पञ्च चात्मजाः।  
@@ -332,6 +400,11 @@ _संजयने कहा—_ भारत! जब रात बीती �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And next to him were Bhimasena's son (Ghatotkacha) and those mighty car-warriors, the Kekayas. And next, on the left horn (of that array), was that best of men, viz., he who had for his protector, Janardana--that protector of the whole Universe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +484,11 @@ _संजयने कहा—_ भारत! जब रात बीती �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was thus that the Pandavas formed their mighty counter-array for the destruction of thy sons and of those who had sided with them. Then commenced the battle between thy troops and those of the foe striking one another, and in which cars and elephants mingled in the clash of combat. Large numbers of elephants and crowds of cars were seen everywhere, O king, to rush towards one another for purposes of slaughter. And the rattle of innumerable cars rushing (to join the fray), or engaged separately raised a loud uproar, mingling with the beat of drums. And the shouts of the heroic combatants belonging to thy army and theirs, O Bharata, slaying one another in that fierce encounter, reached the very heavens."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

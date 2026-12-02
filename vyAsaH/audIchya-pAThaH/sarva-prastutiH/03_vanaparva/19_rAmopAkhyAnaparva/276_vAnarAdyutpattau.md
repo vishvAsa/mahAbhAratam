@@ -29,6 +29,11 @@ title_full = "276 देवताओंका ब्रह्माजीके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'Then the Brahmarshis, the Siddhas and the Devarshis, with Havyavaha as their spokesman, sought the protection of Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ब्रह्मर्षयः सर्वे सिद्धा देवर्षयस्तथा।  
@@ -61,6 +66,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Agni said, 'That powerful son of Visrava, the Ten-headed cannot be slain on account of thy boon! Endued with great might he oppresseth in every possible way the creatures of the earth. Protect us, therefore, O adorable one! There is none else save thee to protect us!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽसौ विश्रवसः पुत्रो दशग्रीवो महाबलः।  
@@ -87,6 +97,11 @@ _अग्निदेव बोले—_ भगवन्! आपने पह�
 
 विप्रकारैः विविधैः प्रकारैः ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+राक्षसेश्वरः राक्षसानां राजा कुबेरः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -101,6 +116,11 @@ _अग्निदेव बोले—_ भगवन्! आपने पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Brahma said, 'O Agni, he cannot be conquered in battle by either the gods or the Asuras! I have already ordained that which is needful for that purpose. Indeed his death is near!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +141,11 @@ _ब्रह्माजीने कहा—_ अग्ने! देवत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Urged by me, the four-headed God hath already been incarnate for that object. Even Vishnu, that foremost of smiters will achieve that object!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +172,11 @@ _ब्रह्माजीने कहा—_ अग्ने! देवत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Then the Grandsire also asked Sakra, in their presence, 'Be thou, with all the celestials, born on earth!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहस्ततस्तेषां संनिधौ शक्रमब्रवीत् ।  
@@ -166,6 +196,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beget ye on monkeys and bears, heroic sons possessed of great strength and capable of assuming any form at will as allies of Vishnu!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +228,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at this, the gods, the Gandharvas and the Danavas quickly assembled to take counsel as to how they should be born on earth according to their respective parts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भागानुभागेन देवगन्धर्वपन्नगाः ।  
@@ -219,6 +259,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in their presence the boon-giving god commanded a Gandharvi, by name Dundubhi saying, 'Go there for accomplishing this object!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां समक्षं गन्धर्वीं दुन्दुभीं नाम नामतः।  
@@ -238,6 +283,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Dundubhi hearing these words of the Grandsire was born in the world of men as the hunchbacked Manthara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +310,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the principal celestials, with Sakra and others begot offspring upon the wives of the foremost of monkeys and bears. And those sons equalled their sires in strength and fame. And they were capable of splitting mountain peaks and their weapons were stones and trees of the Sala and the Tala species. And their bodies were hard as adamant, and they were possessed of very great strength. And they were all skilled in war and capable of mustering any measure of energy at will.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +371,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they were equal to a thousand elephants in might, and they resembled the wind in speed. And some of them lived wherever they liked, while others lived in forests.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागायुतसमप्राणा वायुवेगसमा जवे ।  
@@ -340,6 +400,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the adorable Creator of the Universe, having ordained all this, instructed Manthara as to what she would have to do. And Manthara quick as thought, understood all his words, and went hither and thither ever engaged in fomenting quarrels."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +461,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सन्धुक्षणे दीपने ॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वैरसन्धुक्षणे रता इत्यत्र वैरसन्धाने ।
 </details>
 </details>
 

@@ -40,6 +40,11 @@ title = "39 आवृतञ् ज्ञानमेतेन"
 
 3.39 The knowledge, having the self for its subject, of this embodied person (the Jiva) whose nature is knowledge, is enveloped by this constant enemy in the shape of desire, which brings about attachment for sense-objects. This desire is difficult to satisfy, i.e., has for its object things unworthy of attainment and is insatiable, i.e., never attains satisfaction. Now listen to what constitutes the instruments with which desire subdues the self. Sri Krsna goes on to expound this:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The understanding (jñāna)footnote{Jñāna is a term in Saṁskṛit, which, according to the place where} of the jñāni (the wise man), Kaunteyafootnote{A matronymic of Arjuna, see Note 1. p. 42.}! is enwrapped by this eternal foe, in the guise of lust, insatiable and inexhaustible.'
+</details>
 </details>
 
 </div>
@@ -159,9 +164,27 @@ the enemy, therefore the Lord says:
 किंतु विषयदोषदृष्टिरेव तथेति भावः।
 </details>
 
+
 <details><summary>रामरायः - ३९</summary>
 
 आवृतमिति। हे कौन्तेय! ज्ञानिनो नित्यवैरिणा दुष्पूरेणानलेन कामरूपेणैतेन ज्ञानमावृतम्। नित्यं सदाऽपि वैरी नित्यवैरी। पूर्वमेवेति। दुःखात्पूर्वमेवेत्यर्थः। तृष्णाकाल एवेति यावत्। यथा अजीर्णरोगी कदलीफलं भोक्तुकामः कामकालेऽपि ‘भवेदनेन ममानर्थः’ इति जानाति, तद्वदिति भावः। न च जानतः कुतस्तत्र प्रवृत्तिरिति वाच्यम् ; कामस्य सत्त्वात्॥३९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Covered, O son of Kuntī, is wisdom by this constant enemy of the wise, in the form of desire, which is greedy and insatiable.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+आवृतमिति । यस्मादनलेन निरन्तरविषयसेवयाप्यलंभावो यस्य नास्ति सोऽनलः दृष्ट्यन्तरनलवदाचरतीति वाऽनलस्तेन दुष्पूरेण दुःखेन पूरणमिष्टप्रापणं यस्य स दुष्पूरः, कामिताप्राप्तौ पुरुषं दुःखेन पूरयतीति वा दुष्पूरस्तेन कामरूपेण काम्यत इति कामो विषयस्तमेव सर्वत्र रूपयति गोचरयति न कचिद्ब्रह्मेति कामरूपस्तेन, तस्मादेव ज्ञानिनो नित्यवैरिणा नित्यं बाह्यालम्बनहेतुत्वेन प्रतिकूलत्वान्नित्यवैरी. नित्यग्रहणहेतोर्ज्ञानस्यावरकत्वाद्वा नित्यवैरिणा । एतेन कामेन ज्ञानं सर्वत्र ब्रह्मग्राहिकी बुद्धिवृत्तिरावृतम् । पङ्केन जलमिव राहूणा चन्द्रबिम्बमिव पिहितमित्यर्थः ।  
+ननु संसारकारणं कामस्तत्कार्यं ज्ञानतिरोधानं विषयसंनिधापनं तापनं दुःखप्रापणं च निरूपितं, तथापि मुमुक्षोस्तज्जयो दुर्घटस्तदधिष्ठानाज्ञानात् । ज्ञाते हि शत्रोः स्थाने तज्जित्यै यत्नः कर्तुं शक्यत इत्याकाङ्क्षायामाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+आवृतमिति । हे कौन्तेय ! इदं ज्ञानमेतेन कामेनावृतमाच्छादितम् । कीदृशेनेत्याकाङ्क्षायामाह—नित्यवैरिणेति । कस्येत्यत आह—ज्ञानिन इति । कामो ऽनर्थकर इति जानातीति ज्ञानी, तस्य नित्यवैरित्वं कथमित्यत्र पुरा ऽनेनाहं संकटे नियोजितः, सो ऽयं कामः सर्वानर्थहेतुरिति तद्दौरात्म्यस्य ज्ञातत्वात् तदाविर्भावात् पुरैव कामस्य नावसरं ददाति । कामस्येयत्ताज्ञानिनस्तु कामकार्यावस्थायामनेनाहं संसारदुःखे पातितो ऽस्मीति वैरित्वे ऽपि तदुत्पत्तिवेलायां तात्कालिकसुखहेतुत्वान्न नित्यवैरित्वम् । ज्ञानिनस्तु तदुत्पत्तिकार्यावस्थयोरपि कामस्यानिष्टत्वात् नित्यवैरित्वं सिद्धमित्यर्थः । तस्य रूपं किमिति तत्राह—कामेति । कामो ऽभिलाषः इच्छैव रूपं यस्य तेन कामरूपेण कामितार्थपूरणात् पूर्यत इति तत्राह— दुष्पूरेणेति । दुःखेनाप्यस्य कुक्षिः न पूर्यत इत्यर्थः । कामस्य दुष्पूरत्वं स्फोरयति—अनलेनेति । यत एवमतो हविषा ऽग्नेरिवालं पर्याप्तिः न विद्यत इत्यनलः । तेनैवंविशेषणविशिष्टेन कामेन श्रुत्याचार्यप्रसादलब्धमपि ज्ञानमावृतमित्यर्थः ।  
+रागद्वेषमूलतां कामस्योक्त्वा इदानीं काममूलं तज्जयोपायं चाह— इन्द्रियाणीति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -208,6 +231,11 @@ the enemy, therefore the Lord says:
 जीवस्य गर्भस्योल्ब इति सर्वत्र गूढोपमाएतेनेदं इत्युक्तस्य विवरणं
 द्वितीयश्लोक इति व्याख्यानमपाकृतं भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Even the knowledge of the learned man is completely obscured by this constant enemy in the form of Desire, O Kunti's son, who is hard to gratify and is never satisfied.
+</details>
 </details>
 
 </div>
@@ -223,6 +251,24 @@ the enemy, therefore the Lord says:
 <details><summary>शङ्करनारायणः</summary>
 
 3.39 Avrtam etc. Looks like a desired one : For it acts when there is desire. It is fire, because it is like fire impossible to satiate. For, it burns down both the visible and the invisible results \[of rightious actions\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+आवृतं ज्ञानमेतेन ज्ञानिनो नित्यवैरिणा ।  
+कामरूपेण कौन्तेय दुष्पूरेणानलेन च ॥ ४४ ॥
+
+एतेन यथाप्रतिपादितेन देहाद्यात्मप्रत्ययलक्षणेन शत्रुणा  
+ज्ञानिनः स्वात्मसंवेदनलक्षणमुख्यज्ञानवतश्चेतनस्य  
+तादृशं मुख्यं ज्ञानमावृतं निरुद्धं यतः कामो  
+बाह्यार्थनिबन्धनोऽभिलाषो रूपं यस्य, अत एव असौ दुष्पूरो न  
+केनचित् विषयेण प्राप्तेन सता पूरयितुं शक्यः । यतोऽस्य  
+आह्रियमाणा विषया रागं विवर्धयन्त इन्द्रियाणां च  
+उत्तरोत्तरविशिष्टतरविषयरसज्ञतां पुष्णन्तस्तेभ्यो  
+विरतिमापादयन्ति । अत एव अनलः न अस्य अलंभावो विषयेभ्यो  
+निवारणमस्तीति । एवंविधेन अनेन स्वभावसंवेदनलक्षणं  
+मुख्यं ज्ञानमावृतं, तस्मिंश्च आवृते सर्वाः शक्तयोऽस्य  
+आवृता इति तात्पर्यम् ॥ ४४ ॥
 </details>
 </details>
 
@@ -299,6 +345,16 @@ and.Commentary Manu says; Desire can never be satiated or cooled down by the enj
   
 objects. But as fire blazes forth the more when fed with Ghee (melted butter) and wood; so it grows the more it feeds on the objects of enjoyment. If all the foodstuffs of the earth; all the precious metals;
 all the animals and all the beautiful women were to pass into the possession of one man endowed with desire; they would still fail to give him satisfaction.The ignorant man considers desire as his friend when he craves for objects. He welcomes desire for the gratification of the senses but the wise man knows from experience even before suffering the conseence that desire will bring only troubles and misery for him. So it is a constant enemy of the wise but not of the ignorant.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O son of Kuntī (Arjuna), knowledge is covered by this eternal enemy of the wise in the form of desire, which is like an insatiable fire.
+</details>
+
+<details><summary>Telang</summary>
+
+Knowledge, O son of Kuntî! is enveloped by this constant foe of the man of knowledge, in the shape of desire, which is like a fire and insatiable.
 </details>
 </details>
 

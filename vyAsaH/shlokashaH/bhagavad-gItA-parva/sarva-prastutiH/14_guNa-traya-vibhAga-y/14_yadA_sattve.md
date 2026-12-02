@@ -43,6 +43,11 @@ title = "14 यदा सत्त्वे"
 
 14.14 When the 'Sattva prevails' i.e., while the Sattva continues to be prevalent, if the embodies self meets with death, It reaches the pure worlds, i.e., regions conducive to the knowledge of the self. The purport is this: If Satva preponderates in a person at the time of death, he will be rorn in the families of those who have the knowledge of the self, and thus be alified to perform auspicious acts which are the means of attaining the true knowledge of the self.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'If the embodied passes into death, when Satvam is regnant, then doth he attain to the spotless abodes of the blest.'
+</details>
 </details>
 
 </div>
@@ -112,6 +117,7 @@ principles-mahat and the rest.
 प्राप्नोति।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 यदेति। तदपि फलं सहेतुकं सकारणं गौणं सत्त्वादिगुणप्रयुक्तमेवेत्यर्थः। यदा देहभृत् सत्त्वे प्रवृद्धे सति तु प्रलयं याति, तदा अमलानुत्तमविदां लोकान् प्रतिपद्यते। आत्मेति। अनात्मन्यात्माभिमानवानज्ञ इत्यर्थः। यद्वा आत्मा प्रलयं यातीव, लोकान् प्रतिपद्यत इवेति बोध्यम्। न हि वस्तुत आत्मनो मरणादिसम्भवः। 
@@ -119,6 +125,23 @@ principles-mahat and the rest.
 [[७५२]]
 
 उत्तमविदां तत्त्वविदां लोकान् समूहान् प्रतिपद्यते, आत्मविदां कुलेषु जायत इत्यर्थः इति रामानुजः। तन्मन्दम् , लोकशब्दस्य प्रसिद्धं भुवनार्थं त्यक्त्वा अप्रसिद्धसमूहार्थकल्पनम् , तत्रापि समूहान् प्रतिपद्यत इत्यस्य कुलेषु जायत इत्यर्थवर्णनं चायुक्तमिति॥१४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+If the embodied one meets death when Sattva is predominant, then he attains to the spotless regions footnote{The Brahma-loka and the like, where Rajas and Tamas never predominate, as we are told in the scriptures (âgamas).—A.} of the knowers of the Highest.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यदेति । तुशब्दस्तमोरजसोर्व्यावृत्त्यर्थः । यदा यस्मिन्काले सत्त्वे तु सत्त्वगुणे प्रवृद्धे सति देहभृत्प्राणी प्रलयं याति म्रियते तदोत्तमविदां हिरण्यगर्भादय उत्तमास्तान् विदन्त्युपासत इत्युत्तमविदस्तेषां प्राप्यानमलान् मलं जन्मजरादिदुःखमेव तद्रहितान् लोकान् हिरण्यगर्भादिलोकान् प्रतिपद्यते प्राप्नोतीत्यर्थः । ननु ऽयत्कर्म कुरुते तदभिसंपद्यतेऽ इति पुण्यापुण्यकर्मानुरूपेण परलोकगतिः श्रूयते, कथं गुणानुगुण्येन गतिरुच्यते श्रुतिविरुद्धेतिचेत्सत्यम् । प्राणिनां स्वकर्मानुरूपेणैव शुभाशुभगतिर्न तु वर्णाश्रमाद्यनुरूपेण नापि पाण्डित्यानुरूपेण संभवति, तथाप्यसुभृतां मृतिकाले जन्मान्तरीयपुण्यापुण्यकर्मवशादेव सत्त्वादिगुणोत्कर्षस्तदनुरूपेणैव ब्रह्मादिलोकप्राप्तिस्ततो न श्रुतिविरोधो न स्मृतिविरोधश्चेति सिद्धम् ।  
+रजस्तमसश्च उत्कर्षे मृतस्य गतिमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदेति । यदा सत्त्वे प्रवृद्धे वृद्धिं गते तु सति देहभृदात्मा जीवः प्रलयं मरणं याति तदोत्तमान् हिरण्यगर्भादीन् विदन्तीत्युत्तमविदः, तेषां ये लोकाः अमलाः सुखभोगस्थानविशेषास्तान् लोकान् प्रतिपद्यते ।  
+रजस्तमसोरेद्रके मरणं प्रपन्नस्य फलविशेषं विवृणोति—
 </details>
 </details>
 
@@ -136,6 +159,11 @@ principles-mahat and the rest.
 
 ॥14.14॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+If Satva especially prevails when the embodied one goes to dissolution, then he attains to the pure worlds of those that know the Highest.
+</details>
 </details>
 
 </div>
@@ -145,12 +173,32 @@ principles-mahat and the rest.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥14.14 -- 14.15॥ यदेति। रजसीति। यदा समग्रेणैव जन्मना अनवरतसात्त्विकव्यापाराभ्यासात् सत्त्वं विवृद्धं भवति; तदा प्राप्तप्रलयस्य शुभलोकावाप्तिः। एवं जन्माभ्यस्तराजसकर्मणः प्रयाणात् विमिश्रोपभोगाय ( विशिष्टोपभोगाय S;N (विशिष्टोप) विमिश्रोपभोगाय) मानुष्यावाप्तिः +++(S;;N मानुष्याप्तिः)+++। तथा; तेनैव क्रमेण +++(S substitutes क्रमेण with प्रकारेण)+++ यदा समग्रेण जन्मना तामसमेव कर्म अभ्यस्यते तदा नरकतिर्यग्वृक्षादिदेहेषु उत्पद्यते। ये तु व्याचक्षते मरणकाले एव सत्त्वादौ विवृद्धे एतानि फलानि इति ते न सम्यक् शारीरेऽनुभवे प्रविष्टाः। यतः सर्वस्यैव सर्वथा अन्त्ये क्षणे मोह एवोपजायते। अस्मद्व्याख्यायां च संवादीनि इमानि; श्लोकान्तराणि,\[च\]।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 14.14 See Comment under 14.15
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. ३१०) इति जानीयात् । तथा रजसि प्रवृद्धे  
+अभिभूतसत्त्वतमस्कत्वादुपचिते सति एतानि लिङ्गानि उत्पद्यन्ते । तद्यथा  
+लोभः इष्टविषये प्राप्तेऽपि नैव निवृत्तिः, तदाहरणार्थं प्रवृत्तिः  
+उन्मुखीभावः । ततश्च अनन्तरं आरम्भः क्रिया तदाहरणव्यापार  
+इत्यर्थः । तथा प्राप्तेऽपि कस्मिंश्चिद्विषये विषयान्तरविषयाणां  
+क्रियाणाम् अशमः शान्त्यभावः । तथा तृट् तृष्णाभिलाषो राग  
+इत्यर्थः । तथा तमसि विवृद्धे सत्त्वरजोऽभिभवात् लब्धबले सति एतानि  
+लिङ्गानि जायन्ते । तद्यथा अप्रकाशः सत्त्वगुणाभिभवात्  
+प्रकाशाभावो विषयासंवेदनम् । तथा रजोगुणाभिभवात् अप्रवृत्तिः  
+क्रियाभावः । ततश्च स्वयं विवृद्धत्वात्  
+प्रमादमोहावुक्तलक्षणाविति ॥ ११-१३ ॥  
+अथ एषां वृद्धौ सत्यां प्राणप्रयाणे सति  
+विशिष्टलोकान्तरप्राप्तिनिर्देशेन बन्धहेतुत्वमेव प्रतिपादयितुमाह् -
+
+यदा सत्त्वे विवृद्धे तु प्रलयं याति देहभृत् ।  
+तदोत्तमविदां लोकानमलान् प्रतिपद्यते ॥ १४ ॥
 </details>
 </details>
 
@@ -229,6 +277,16 @@ then he attains to the spotless worlds of the knowers of the Highest.
 तु verily; प्रलयम् death; याति meets; देहभृत् the embodied one; तदा
 then; उत्तमविदाम् of the knowers of the Highest; लोकान् to the worlds;
 अमलान् of the spotless; प्रतिपद्यते (he) attains.Commentary Lokan Amalan Sptless worlds Brahmaloka and the like where Rajas and Tamas never predominate.The Highest Deities such as Hiranyagarbha.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If the embodied self meets with death when Sattva is predominant, then it attains the pure spheres of the worshippers of the highest deities.
+</details>
+
+<details><summary>Telang</summary>
+
+When an embodied (self) encounters death, while goodness is developed, then he reaches the untainted worlds of those who know the highest.
 </details>
 </details>
 

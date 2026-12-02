@@ -29,6 +29,11 @@ title_full = "298 पत्नीसहित राजा द्युमत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'Meanwhile the mighty Dyumatsena, having regained his sight, could see everything. And when his vision grew clear he saw everything around him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु द्युमत्सेनो महाबलः।  
@@ -54,6 +59,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, proceeding with his wife Saivya to all the (neighbouring) asylums in search of his son, he became extremely distressed on his account.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सर्वानाश्रमान् गत्वा शैब्यया सह भार्यया।  
@@ -73,6 +83,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that night the old couple went about searching in asylums, and rivers, and woods, and floods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +115,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And whenever they heard any sound, they stood rising their heads, anxiously thinking that their son was coming, and said, 'O yonder cometh Satyavan with Savitri!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा शब्दं तु यं कञ्चिदुन्मुखौ सुतशङ्कया।  
@@ -119,6 +139,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they rushed hither and thither like maniacs, their feet torn, cracked, wounded, and bleeding, pierced with thorns and Kusa blades. Then all the Brahmanas dwelling in that hermitage came unto them, and surrounding them on all sides, comforted them, and brought them back to their own asylum.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +169,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there Dyumatsena with his wife surrounded by aged ascetics, was entertained with stories of monarchs of former times. And although that old couple desirous of seeing their son, was comforted, yet recollecting the youthful days of their son, they became exceedingly sorry.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +228,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And afflicted with grief, they began to lament in piteous accents, saying, 'Alas, O son, alas, O chaste daughter-in-law, where are you?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरुक्त्वा च करुणां वाचं तौ शोककर्शितौ।  
@@ -231,6 +266,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then a truthful Brahmana of the name of Suvarchas spake unto them, saying, 'Considering the austerities, self-restraint, and behaviour of his wife Savitri, there can be no doubt that Satyavan liveth!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथास्य भार्या सावित्री तपसा च दमेन च।  
@@ -259,6 +299,11 @@ _सुवर्चा बोले—_ सत्यवान्‌की पत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Gautama said, 'I have studied all the Vedas with their branches, and I have acquired great ascetic merit. And I have led a celibate existence, practising also the Brahmacharya mode of life. I have gratified Agni and my superiors. With rapt soul I have also observed all the vows: and I have according to the ordinance, frequently lived upon air alone. By virtue of this ascetic merit, I am cognisant of all the doings of others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +334,11 @@ _गौतम बोले—_ मैंने छहों अंगोंस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, do thou take it for certain that Satyavan liveth.' Thereupon his disciple said, 'The words that have fallen from the lips of my preceptor can never be false.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपाध्यायस्य मे वक्त्राद् यथा वाक्यं विनिःसृतम्।  
@@ -314,6 +364,11 @@ _गौतमके शिष्यने कहा—_ मेरे गुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, Satyavan surely liveth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथास्य भार्या सावित्री सर्वैरेव सुलक्षणैः।  
@@ -338,6 +393,11 @@ _कुछ ऋषियोंने कहा—_ सत्यवान्‌क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Rishi said, 'Considering the auspicious marks that his wife Savitri beareth and all of which indicate immunity from widowhood, there can be no doubt that Satyavan liveth!' And Varadwaja said, 'Having regard to the ascetic merit, self-restraint, and conduct of his wife Savitri, there can be no doubt that Satyavan liveth.' And Dalbhya said, 'Since thou hast regained thy sight, and since Savitri hath gone away after completion of the vow, without taking any food, there can be no doubt that Satyavan liveth.' And Apastamba said, 'From the manner in which the voices of birds and wild animals are being heard through the stillness of the atmosphere on all sides, and from the fact also of thy having regained the use of thy eyes, indicating thy usefulness for earthly purposes once more, there can be no doubt that Satyavan liveth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +456,11 @@ _दाल्भ्यने कहा—_ राजन्! जिस प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Dhauma said, 'As thy son is graced with every virtue, and as he is the beloved of all, and as he is possessed of marks betokening a long life, there can be no doubt that Satyavan liveth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वदन्ति शान्तायां दिशि वै मृगपक्षिणः।  
@@ -410,6 +475,11 @@ _आपस्तम्ब बोले—_ इस शान्त (एवं प
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 शान्तायां प्रसन्नायां पार्थिवी पार्थिवत्वयोग्या प्रवृत्तिर्धर्मः ॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पार्थिवी चैव वृद्धिस्त इत्यत्र पार्थिवी पृथिवीसम्बन्धिनी अभिवृद्धिः राज्यप्राप्तिरित्यर्थः । यथा भवतीति पूर्वेणान्वयः ।
 </details>
 </details>
 
@@ -458,6 +528,11 @@ _धौम्यने कहा—_ महाराज! आपका यह प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Thus cheered by those ascetics of truthful speech, Dyumatsena pondering over those points, attained a little ease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाश्वासितस्तैस्तु सत्यवाग्भिस्तपस्विभिः ।  
@@ -477,6 +552,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A little while after, Savitri with her husband Satyavan reached the hermitage during the night and entered it with a glad heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +603,11 @@ _तब ब्राह्मणोंने कहा—_ महाराज! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmanas then said, 'Beholding this meeting with thy son, and thy restoration to eye-sight, we all wish thee well, O lord of earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समागमेन पुत्रस्य सावित्र्या दर्शनेन च।  
@@ -542,6 +627,11 @@ _तब ब्राह्मणोंने कहा—_ महाराज! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy meeting with thy son, the sight of thy daughter-in-law, and thy restoration to sight--constitute a threefold prosperity which thou hast gained. What we all have said must come to pass: there can be no doubt of this. Henceforth thou shalt rapidly grow in prosperity.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +653,11 @@ _तब ब्राह्मणोंने कहा—_ महाराज! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O Pritha's son, the twice-born ones lighted a fire and sat themselves down before king Dyumatsena.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽग्निं तत्र संज्वाल्य द्विजास्ते सर्व एव हि।  
@@ -582,6 +677,11 @@ _तब ब्राह्मणोंने कहा—_ महाराज! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Saivya, and Satyavan, and Savitri who stood apart, their hearts free from grief, sat down with the permission of them all. Then, O Partha, seated with the monarch those dwellers of the woods, actuated by curiosity, asked the king's son, saying, 'Why didst thou not, O illustrious one, come back earlier with thy wife? Why hast thou come so late in the night? What obstacle prevented thee! We do not know, O son of a king, why thou hast caused such alarm to us, and to thy father and mother. It behoveth thee to tell us all about this,' Thereupon, Satyavan said, 'With the permission of my father, I went to the woods with Savitri. There, as I was hewing wood in the forest, I felt a pain in my head. And in consequence of the pain, I fell into a deep sleep.--This is all that I remember. I had never slept so long before I have come so late at night, in order that ye might not grieve (on my account). There is no other reason for this.' Gautama then said, 'Thou knowest not then the cause of thy father's sudden restoration to sight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -663,6 +763,11 @@ _ऋषि बोले—_ राजकुमार! तुम अपनी प
 
 राजपुत्र! तुमने आनेमें विलम्ब करके अपने माता-पिता तथा हमलोगोंको भी भारी संतापमें डाल दिया था। तुमने ऐसा क्यों किया? यह हम नहीं जान पाते हैं, अतः सब बातें स्पष्ट रूपसे बताओ॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नाकस्मादेव जानीम इत्यत्र अकस्मात् अकारणान्न ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -677,6 +782,11 @@ _ऋषि बोले—_ राजकुमार! तुम अपनी प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It, therefore, behoveth Savitri to relate it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -718,6 +828,11 @@ _सत्यवान् बोले—_ मैं पिताकी आज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I wish to hear it (from thee), for surely thou art conversant with the mysteries of good and evil.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषामेव भवतां संतापो मा भवेदिति।  
@@ -743,6 +858,11 @@ _सत्यवान् बोले—_ मैं पिताकी आज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Savitri, I know thee to be like the goddess Savitri herself in splendour. Thou must know the cause of this. Therefore, do thou relate it truly! If it should not be kept a secret, do thou unfold it unto us!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकस्माच्चक्षुषः प्राप्तिर्द्युमत्सेनस्य ते पितुः।  
@@ -764,6 +884,11 @@ _गौतम बोले—_ तुम्हारे पिता द्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At these words of Gautama Savitri said, 'It is as ye surmise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -800,6 +925,11 @@ _गौतम बोले—_ तुम्हारे पिता द्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Your desire shall surely not be unfulfilled. I have no secret to keep. Listen to the truth then!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतद् यथा वेत्थ संकल्पो नान्यथा हि वः।  
@@ -819,6 +949,11 @@ _सावित्री बोली—_ मुनीश्वरो! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The high-souled Narada had predicted the death of my husband. To-day was the appointed time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -860,6 +995,11 @@ _सावित्री बोली—_ मुनीश्वरो! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I could not, therefore, bear to be separated from my husband's company.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्तौषं तमहं देवं सत्येन वचसा विभुम्।  
@@ -879,6 +1019,11 @@ _सावित्री बोली—_ मुनीश्वरो! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after he had fallen asleep, Yama, accompanied by his messengers, presented himself before him, and tying him, began to take him away towards the region inhabited by the Pitris. Thereupon I began to praise that august god, with truthful words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -900,6 +1045,11 @@ _सावित्री बोली—_ मुनीश्वरो! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he granted me five boons, of which do ye hear from me! For my father-in-law I have obtained these two boons, viz., his restoration to sight as also to his kingdom. My father also hath obtained a hundred sons. And I myself have obtained a hundred sons. And my husband Satyavan hath obtained a life of four hundred years. It was for the sake of my husband's life that I had observed that vow. Thus have I narrated unto you in detail the cause by which this mighty misfortune of mine was afterwards turned into happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्वर्षशतायुर्मे भर्ता लब्धश्च सत्यवान्।  
@@ -910,6 +1060,11 @@ _सावित्री बोली—_ मुनीश्वरो! आप�
 
 पाँचवें वरके रूपमें मुझे मेरे पति सत्यवान् चार सौ वर्षोंकी आयु लेकर प्राप्त हुए हैं। पतिके जीवनकी रक्षाके लिये ही मैंने यह व्रत किया था॥४१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चतुर्वर्षशतायुर्म इत्यत्र यः सत्यवान् तस्य मे भर्तुरिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -919,6 +1074,13 @@ _सावित्री बोली—_ मुनीश्वरो! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Rishis said, 'O chaste lady of excellent disposition, observant of vows and endued with virtue, and sprung from an illustrious line, by thee hath the race of this foremost of kings, which was overwhelmed with calamities, and was sinking in an ocean of darkness, been rescued.'
+
+"Markandeya continued, 'Then having applauded and reverenced that best of women, those Rishis there assembled bade farewell to that foremost of kings as well as to his son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -982,6 +1144,11 @@ _ऋषि बोले—_ पतिव्रते! राजा द्यु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having saluted them thus, they speedily went, in peace with cheerful hearts, to their respective abodes.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

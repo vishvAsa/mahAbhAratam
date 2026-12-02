@@ -45,6 +45,11 @@ title = "35 एतच्छ्रुत्वा वचनम्"
 
 11.35 Sanjaya said Having heard the speech of Krsna, ocean of affection for the seekers of refuge in Him, Arjuna did obeisance to Him. Trembling with fear, he bowed again and again before Him. With folded palms, and trembling, Arjuna spoke in a choked voice with emotion.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Hearing this, Keṣava'sfootnote{The 654th name of Vishṇu.} speech, tremblingly did Kirīṭifootnote{Arjuna; or he who is helmed.} clasp his palms; and reverently bowing, again did he timorously and in broken accents, address Kṛishṇa.'
+</details>
 </details>
 
 </div>
@@ -152,6 +157,7 @@ listen to that!
 प्रणम्यात्यन्तनम्रो भूत्वाहेति संबन्धः।
 </details>
 
+
 <details><summary>रामरायः - ३५</summary>
 
 एतदिति। केशवस्य एतद् वचनं श्रुत्वा वेपमानः किरीटी कृताञ्जलिःसन् नमस्कृत्वा भीतभीतःसन् प्रणम्य कृष्णं प्रति सगद्गदं भूय एवाह। ननु सञ्जय उवाचेति वचनमत्र व्यर्थम् , कृष्णार्जुनप्रश्नोत्तरिकाया असमाप्तत्वादित्यत्राह— अत्रेति। सञ्जयवचनमिति। एतच्छ्रुत्वेत्यादिश्लोकरूपमित्यर्थः। 
@@ -161,6 +167,17 @@ listen to that!
 अयं भावः—‘श्रीभगवानुवाच...जेतासि रणे सपत्ना’नित्यन्तं वाक्यजातम्। ततस्तु ‘अर्जुन उवाचे’त्यर्जुनवचनमेव निबद्धव्यम् , न त्वनवसरं सञ्जयवचनमिति। ततश्च कृष्णार्जुनप्रश्नोत्तरिकाया मध्ये सञ्जयवचननिबन्धनं ‘कालोऽस्मी’त्यारभ्य ‘जेतासि रणे सपत्नानि’त्यन्तं श्रीकृष्णवाक्यं श्रुत्वा सन्धिं करिष्यति धृतराष्ट्र इत्याशया धृतराष्ट्रं प्रति सञ्जयो ‘जेतासि रणे सपत्नानि’त्यन्तं ग्रन्थमुक्त्वा तूष्णीं बभूव क्षणकालम्। तथापि धृतराष्ट्रे सन्धावप्रवृत्ते सति पुनः सञ्जयो वक्तुं प्रववृत इत्येतद्वृत्तान्तसूचनाय सञ्जय उवाचेति सञ्जयवचनमिह निबद्धं भगवता बादरायणेनेति। 
 
 नाश्रौषीदिति। त्वदुक्तविधया सन्धिमहं करिष्यामीति नाङ्गीचकारेत्यर्थः। नन्विदमश्रवणं कस्य दोषः? अत आह— भवितव्येति। ‘यद् भावि तद् भवत्येव, यदभावि न तद् भवेद्’ इति न्यायात् भवितव्यं कुरुपाण्डवयुद्धमवश्यं भवत्येव, न त्वभवितुं शक्नोतीति भावः॥३५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having heard that speech of Keśava, the crowned one (Arjuna), with joined palms, trembling, prostrating himself, again addressed Kṛshṇa, stammering, bowing down, overwhelmed with fear.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एतदिति । केशवस्यैतत्पूर्वश्लोकत्रयात्मकं वचनं श्रुत्वा वेपमानः किरीटी कृताञ्जलिः सन् श्रीकृष्णं नमस्कृत्वा हर्षशोकोत्थितेनाश्रुपूर्णलोचनाञ्चितेनास्पष्टशब्दोच्चारणलक्षणेन गद्गदेन सह वर्तत इति सगद्गदं यथा भवति तथा भीतभीतः पुनः पुनर् भयाविष्टचेताः सन् भूयो ऽपि प्रणम्य वक्ष्यमाणं वचनमाह । निमित्तीकृत्यार्जुनं भगवता द्रोणादिषु चतुर्ष्वपराजितेषु पराजितेषु सत्सु दुर्योधनस्यापि नाशमाशङ्क्य धृतराष्ट्रः तयोः संधिं करिष्यतीति संजयाभिप्रायः । भगवतः सत्यसंकल्पत्वेन तदन्यथा कर्तुमशक्यत्वात् धृतराष्ट्रः तद्वचः कथं श्रद्दध्यादिति भावः ।  
+भगवन्तं प्रत्यर्जुनः किं तद्गद्गदवचनमुक्तवानित्यपेक्षायाम् अर्जुन उवाचेत्यर्जुनवाक्यमनुक्रामति—स्थाने इत्येकादशभिः ।
 </details>
 </details>
 
@@ -178,6 +195,11 @@ listen to that!
 
 ॥11.35॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Sanjaya said: Having heard this word of Krishna with joined hands, Kiriti, trembling, bowed down again, spoke to Krishna in a faltering voice, very much terrified and bowing.
+</details>
 </details>
 
 </div>
@@ -193,6 +215,14 @@ listen to that!
 <details><summary>शङ्करनारायणः</summary>
 
 11.35 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एतच्छ्रुत्वा वचनं केशवस्य  
+कृताञ्जलिर्वेपमानः किरीटी ।  
+नमस्कृत्वा भूय एवाह कृष्णं  
+सगद्गदं भीतभीतः प्रणम्य ॥ ३६ ॥
 </details>
 </details>
 
@@ -273,6 +303,19 @@ with joined palms, trembling, prostrating himself, again addressed Krishna, in a
 कृताञ्जलिः with joined palms; वेपमानः trembling; किरीटि Arjuna;
 नमस्कृत्वा prostrating (himself); भूयः again; एव even; आह addressed;
 कृष्णम् to Krishna; सगद्गदम् in a choked voice; भीतभीतः overwhelmed with fear; प्रणम्य having prostrated.Commentary When anyone is in a state of extreme terror or joy he sheds tears on account of pain or exhilaration of spirits. Then his throat is choked and he stammers or speaks indistinctly or in a dull; choked voice. Arjuna was extremely frightened when he saw the Cosmic Form and so he spoke in a stammering tone.There is great significane in Sanjayas words. He thought that Dhritarashtra might come to terms or make peace with the Pandavas when he knew that his sons would certainly be killed for want of proper support when Drona and Karna would be killed by Arjuna. He hoped that conseently there would be peace and happiness to both the parties. But Dhritarashtra was obstinate he did not listen to this suggestion on account of the force of destiny.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sanjaya said: Hearing these words of Keshava (Sri Krishna), the trembling Arjuna, saluted with folded palms and said again to Sri Krishna in faltering accents, bowing down and in great fear.
+</details>
+
+<details><summary>Telang</summary>
+
+Sañgaya said:
+Hearing these words of Kesava, the wearer of the coronet, trembling, and with joined hands, bowed down; and sorely afraid, and with throat choked up, he again spoke to Krishna after saluting him. [^telang_11_p6_n1]
+
+[^telang_11_p6_n1]: Arguna, who had this coronet given him by Indra.--Madhusûdana.
 </details>
 </details>
 

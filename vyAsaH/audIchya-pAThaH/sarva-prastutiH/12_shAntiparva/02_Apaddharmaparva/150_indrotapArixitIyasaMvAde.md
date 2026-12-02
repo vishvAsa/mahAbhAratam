@@ -29,6 +29,11 @@ title_full = "150 इन्द्रोत मुनिका राजा ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O best of the Bharatas, when a person commits sin from want of judgment, how may he be cleansed from it? Tell me everything about it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अबुद्धिपूर्वं यत् पापं कुर्याद् भरतसत्तम।  
@@ -66,6 +71,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'I shall in this connection recite to thee the old narrative, applauded by the Rishis, of what the regenerate Indrota, the son of Sunaka, said unto Janamejaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि पुराणमृषिसंस्तुतम्।  
@@ -85,6 +95,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There was in days of yore, a king possessed of great energy, called Janamejaya, who was the son of Parikshit. That lord of earth on one occasion, from want of judgment became guilty of killing a Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +126,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon this, all the Brahmanas together with his priests abandoned him. Burning day and night with regret, the king retired into the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाः सर्व एवैते तत्यजुः सपुरोहिताः।  
@@ -131,6 +151,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deserted by his subjects too, he took this step for achieving high merit. Consumed by repentance, the monarch underwent the most rigid austerities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजाभिः स परित्यक्तश्चकार कुशलं महत्।  
@@ -150,6 +175,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For washing himself of the sin of Brahmanicide he interrogated many Brahmanas, and wandered from country to country over the whole earth. I shall now tell thee the story of his expiation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +207,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Burning with the remembrance of his sinful act, Janamejaya wandered about. One day, in course of his wanderings, he met Indrota, the son of Sunaka, of rigid vows, and approaching him touched his feet.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +248,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sage, beholding the king before him, reproved him gravely, saying, 'Thou hast committed a great sin. Thou hast been guilty of foeticide. Why has thou come here? What business hast thou with us?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समासाद्योपजग्राह पादयोः परिपीडयन् ॥ ८ ॥  
@@ -246,6 +286,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not touch me by any means! Go, go away! Thy presence does not give us pleasure. Thy person smells like blood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुधिरस्येव ते गन्धः शवस्येव च दर्शनम्।  
@@ -266,6 +311,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy appearance is like that of a corpse. Though impure, thou seemest to be pure, and though dead thou movest like a living! Dead within, thou art of impure soul, for thou art ever intent upon sin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्ममृत्युरशुद्धात्मा पापमेवानुचिन्तयन् ।  
@@ -285,6 +335,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though thou sleepest and wakest, thy life, however, is passed in great misery. Thy life, O king, is useless. Thou livest most miserably. Thou hast been created for ignoble and sinful deeds. Sires wish for sons from desire of obtaining diverse kinds of blessings, and hoping they perform penances and sacrifices, worship the gods, and practise renunciation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +386,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, the whole race of thy ancestors has fallen into hell in consequence of thy acts. All the hopes thy sires had placed upon thee have become fruitless. Thou livest in vain, for thou art always inspired with hatred and malice towards the Brahmanas--them, that is, by worshipping whom other men obtain long life, fame, and heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृवंशमिमं पश्य त्वत्कृते नरकं गतम्।  
@@ -371,6 +431,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Leaving this world (when the time comes), thou shalt have to fall (into hell) with head downwards and remain in that posture for innumerable years in consequence of thy sinful deeds. There thou shalt be tortured by vultures and peacocks having iron beaks. Returning thence into this world, thou shalt have to take birth in a wretched order of creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं लोकं विमुच्य त्वमवाङ्‌मूर्द्धा पतिष्यसि।  
@@ -395,6 +460,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou thinkest, O king, that this world is nothing and that the next world is the shadow of a shadow, the myrmidons of Yama in the infernal regions will convince thee, dispelling thy unbelief.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +491,13 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+[^g12_12_150_2_n1]
+
+[^g12_12_150_2_n1]: Making gifts, etc.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

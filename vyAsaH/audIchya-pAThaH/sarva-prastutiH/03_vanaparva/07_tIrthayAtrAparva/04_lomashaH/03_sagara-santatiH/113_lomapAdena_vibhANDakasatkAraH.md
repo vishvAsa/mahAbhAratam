@@ -108,6 +108,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vibhandaka said, 'Those are, O son!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असज्जनेनाचरितानि पुत्र  
@@ -131,6 +136,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rakshasas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +170,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They walk about in that wonderfully beautiful form.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +211,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their strength is unrivalled and their beauty great And they always meditate obstruction to the practice of penances. And, O my boy, they assume lovely forms and try to allure by diverse means. And those fierce beings hurled the saints, the dwellers of the woods, from blessed regions (won by their pious deeds) And the saint who hath control over his soul, and who is desirous of obtaining the regions where go the righteous, ought to have nothing to do with them. And their acts are vile and their delight is in causing obstruction to those who practise penance; (therefore) a pious man should never look at them. And, O son! those were drinks unworthy to be drunk, being as they were spirituous liquors consumed by unrighteous men. And these garlands, also, bright and fragrant and of various hues, are not intended for saints.' Having thus forbidden his son by saying that those were wicked demons, Vibhandaka went in quest of her. And when by three day's search he was unable to trace where she was he then came back to his own hermitage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वैव तामृष्यशृङ्गः प्रहृष्टः  
@@ -226,6 +246,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the meanwhile, when the son of Kasyapa had gone out to gather fruits, then that very courtesan came again to tempt Rishyasringa in the manner described above. And as soon as Rishyasringa had her in sight, he was glad and hurriedly rushing towards him said, 'Let us go to thy hermitage before the return of my father.' Then, O king! those same courtesans by contrivances made the only son of Kasyapa enter their bark, and unmoored the vessel. And by various means they went on delighting him and at length came to the side of Anga's king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजन् काश्यपस्यैकपुत्रं  
@@ -249,6 +274,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And leaving then that floating vessel of an exceedingly white tint upon the water, and having placed it within sight of the hermitage, he similarly prepared a beautiful forest known by the name of the Floating Hermitage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +309,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king, however, kept that only son of Vibhandaka within that part of the palace destined for the females when of a sudden he beheld that rain was poured by the heavens and that the world began to be flooded with water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तःपुरे तं तु निवेश्य राजा  
@@ -308,6 +343,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Lomapada, the desire of his heart fulfilled, bestowed his daughter Santa on Rishyasringa in marriage. And with a view to appease the wrath of his father, he ordered kine to be placed, and fields to be ploughed, by the road that Vibhandaka was to take, in order to come to his son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +383,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king also placed plentiful cattle and stout cowherds, and gave the latter the following order:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभाण्डकस्याव्रजतः स राजा  
@@ -371,6 +416,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"When the great saint Vibhandaka should enquire of you about his son, ye must join your palms and say to him that these cattle, and these ploughed fields belong to his son and that ye are his slaves, and that ye are ready to obey him in all that he might bid.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपायात् स मुनिश्चण्डकोपः  
@@ -394,6 +444,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Now the saint, whose wrath was fierce, came to his hermitage, having gathered fruits and roots and searched for his son. But not finding him he became exceedingly wroth. And he was tortured with anger and suspected it to be the doing of the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +498,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And therefore, he directed his course towards the city of Champa having made up his mind to burn the king, his city, and his whole territory. And on the way he was fatigued and hungry, when he reached those same settlements of cowherds, rich with cattle. And he was honoured in a suitable way by those cowherds and then spent the night in a manner befitting a king. And having received very great hospitality from them, he asked them, saying, 'To whom, O cowherds, do ye belong?' Then they all came up to him and said, 'All this wealth hath been provided for thy son.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवाप्य सत्कारमतीव तेभ्यः  
@@ -491,6 +551,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At different places he was thus honoured by that best of men, and saw his son who looked like the god Indra in heaven. And he also beheld there his daughter-in-law, Santa, looking like lightning issuing from a (cloud).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पूजितस्तेन नरर्षभेण  
@@ -514,6 +579,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having seen the hamlets and the cowpens provided for his son and having also beheld Santa, his great resentment was appeased. And O king of men! Vibhandaka expressed great satisfaction with the very ruler of the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +609,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the great saint, whose power rivalled that of the sun and the god of fire, placed there his son, and thus spake, 'As soon as a son is born to thee, and having performed all that is agreeable to the king, to the forest must thou come without fail.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र निक्षिप्य सुतं महर्षि-  
@@ -562,6 +637,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Rishyasringa did exactly as his father said, and went back to the place where his father was. And, O king of men!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +673,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Santa obediently waited upon him as in the firmament the star Rohini waits upon the Moon, or as the fortunate Arundhati waits upon Vasishtha, or as Lopamudra waits upon Agastya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरुन्धती वा सुभगा वसिष्ठं  
@@ -618,6 +703,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as Damayanti was an obedient wife to Nala, or as Sachi is to the god who holdeth the thunderbolt in his hand or as Indrasena, Narayana's daughter, was always obedient to Mudgala, so did Santa wait affectionately upon Rishyasringa, when he lived in the wood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +740,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the holy hermitage which belonged to him. Beautifying the great lake here, it bears holy fame. Here perform thy ablutions and have thy desire fulfilled. And having purified thyself, direct thy course towards other holy spots,'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

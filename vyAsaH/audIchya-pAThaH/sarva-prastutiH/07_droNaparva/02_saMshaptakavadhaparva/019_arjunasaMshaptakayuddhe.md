@@ -29,6 +29,11 @@ title_full = "019 संशप्तकगणोंके साथ अर्ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Beholding those Samsaptakas once more return to the field, Arjuna addressed the high-souled Vasudeva, saying, 'Urge the steeds, O Hrishikesa, towards the Samsaptakas. They will not give up the battle alive. This is what I think.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा तु संनिवृत्तांस्तान् संशप्तकगणान् पुनः।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Today thou shalt witness the terrible might of my arms as also of my bow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चोदयाश्वान् हृषीकेश संशप्तकगणान् प्रति।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Today I shall slay all these, like Rudra slaying creatures (at the end of the Yuga).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, the invincible Krishna smiled, and gladdening him with auspicious speeches, conveyed Arjuna to those places whither the latter desired to go.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णः स्मितं कृत्वा प्रतिनन्द्य शिवेन तम्।  
@@ -113,6 +133,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While borne in battle by those white steeds, that car looked exceedingly resplendent like a celestial car borne along the firmament.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And like Sakra's car, O king, in the battle between the gods and the Asuras in days of old, it displayed circular, forward, backward, and diverse other kinds of motion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मण्डलानि ततश्चक्रे गतप्रत्यागतानि च।  
@@ -153,6 +183,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the Narayanas, excited with wrath and armed with diverse weapons, surrounded Dhananjaya, covering him with showers of arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +215,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of Bharata's race, they soon made Kunti's son, Dhananjaya, together with Krishna, entirely invisible in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदृश्यं च मुहूर्तेन चक्रुस्ते भरतर्षभ।  
@@ -200,6 +240,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Phalguni, excited with wrath, doubled his energy, and quickly rubbing its string, grasped Gandiva, (firmly) in the battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रुद्धस्तु फाल्गुनः संख्ये द्विगुणीकृतविक्रमः।  
@@ -219,6 +264,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Causing wrinkles to form themselves on his brow, sure indications of wrath, the son of Pandu blew his prodigious conch, called Devadatta, and then he shot the weapon called Tvashtra that is capable of slaying large bodies of foes together.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +296,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, thousands of separate forms started into existence there (of Arjuna himself and of Vasudeva). Confounded by those diverse images after the form of Arjuna, the troops began to strike each other, each regarding the other as Arjuna's self.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथास्त्रमरिसंघघ्नं त्वाष्ट्रमभ्यस्यदर्जुनः ।  
@@ -272,6 +327,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'This is Arjuna!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनः प्रतिरूपैस्तैर्नानारूपैर्विमोहिताः ।  
@@ -291,6 +351,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'This is Govinda!' 'They are Pandu's son and he is of Yadu's race!' Uttering such exclamations, and deprived of their senses, they slew one another in that battle. Deprived of their senses by that mighty weapon, they slew one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +377,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, those warriors (while striking one another) looked beautiful like blossoming Kinsukas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोहिताः परमास्त्रेण क्षयं जग्मुः परस्परम्।  
@@ -332,6 +402,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Consuming those thousands of arrows shot by them, that (mighty) weapon despatched those heroes to Yama's abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शरसहस्राणि तैर्विमुक्तानि भस्मसात्।  
@@ -351,6 +426,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vibhatsu, laughing, crushed with his arrows the Lalithya, the Malava, the Mavellaka, and the Trigarta warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +458,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While those Kshatriyas, urged by fate, were thus slaughtered by that hero, they shot at Partha showers of diverse kinds of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हन्यमाना वीरेण क्षत्रियाः कालचोदिताः।  
@@ -397,6 +482,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Overwhelmed with those terrible showers of arrows, neither Arjuna, nor his car, nor Kesava, could any longer be seen. Seeing their arrows strike the aim, they uttered joyous shouts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +528,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And regarding the two Krishnas as already slain, they joyously waved their garments in the air.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भेरीमृदङ्गशङ्खांश्च दध्मुर्वीराः सहस्रशः ।  
@@ -457,6 +552,13 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those heroes also blew their conchs and beat their drums and cymbals by thousands, and uttered many leonine shouts, O sire! Then Krishna, covered with sweat, and much weakened, addressed Arjuna, saying, 'Where art thou, O Partha! I do not see thee.
+
+Art thou alive, O slayer of foes?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +580,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing those words of his, Dhananjaya with great speed dispelled, by means of the Vayavya weapon, that arrowy downpour shot by his foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् भाषितं श्रुत्वा त्वरमाणो धनंजयः।  
@@ -497,6 +604,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the illustrious Vayu (the presiding deity of that mighty weapon) bore away crowds of Samsaptakas with steeds and elephants and cars and weapons, as if these were dry leaves of trees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +630,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Borne away by the wind, O king, they looked highly beautiful, like flights of birds, O monarch, flying away from trees.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उह्यमानास्तु ते राजन् बह्वशोभन्त वायुना।  
@@ -538,6 +655,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Dhananjaya, having afflicted them thus, with great speed struck hundreds and thousands of them with sharp shafts. And he cut off their heads and also hands with weapons in their grasp, by means of his broad-headed arrows. And he felled on the ground, with his shafts, their thighs, resembling the trunks of elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तथा व्याकुलीकृत्य त्वरमाणो धनंजयः।  
@@ -557,6 +679,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some were wounded on their backs, arms and eyes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -584,6 +711,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thus Dhananjaya deprived his foes of diverse limbs, and cars decked and equipped according to rule, and looking like the vapour edifices in the welkin, he cut off into fragments, by means of his arrows, their riders and steeds and elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृष्ठच्छिन्नान्‌ विचरणान् बाहुपार्श्वेक्षणाकुलान् ।  
@@ -603,6 +735,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in many places crowds of cars, whose standards had been cut off, looked like forests of headless palmyras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -644,6 +781,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And elephants with excellent weapons, banners, hooks, and standards fell down like wooded mountains, split with Sakra's thunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोत्तरायुधिनो नागाः सपताकाङ्कुशध्वजाः ।  
@@ -668,6 +810,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Graced with tails, looking like those of the yak, and covered with coats of mail, and with their entrails and eyes dragged out, steeds along with their riders, rolled on the ground, slain by means of Partha's shafts. No longer holding in their grasp the swords that had served for their nails, with their coats of mail tom, and the joints of their bones broken, foot-soldiers with their vital limbs cut open, helplessly laid themselves down on the field, slain by means of Arjuna's arrows. And the field of battle assumed an awful aspect in consequence of those warriors slain, or in the course of being slaughtered, falling and fallen, standing or in course of being whirled along.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -709,6 +856,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the air was purified of the dust that had arisen, by means of the showers of blood (caused by Arjuna's arrows).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैर्हतैर्हन्यमानैश्च पतद्भिः पतितैरपि ।  
@@ -729,6 +881,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the earth, strewn with hundreds of headless trunks, became impassable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रजश्च सुमहज्जातं शान्तं रुधिरवृष्टिभिः।  
@@ -748,6 +905,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the car of Vibhatsu in that battle shone fiercely like the car of Rudra himself, while engaged at the end of the Yuga in destroying all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +936,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While slaughtered by Partha thus, those warriors, with their steeds and cars and elephants in great distress, ceased not to rush against him; though, deprived of life one after another, they had to become the guests of Sakra. Then the field of battle, O chief of the Bharatas, strewn with mighty car-warriors deprived of life, looked dreadful like Yama's domains, abounding with the spirits of the departed creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -834,6 +1001,11 @@ _संजय कहते हैं—_ राजन्! उन संशप्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, when Arjuna was furiously engaged (with the Samsaptakas), Drona, at the head of his forces arrayed for battle, rushed against Yudhishthira, and many warriors, accomplished in smiting and properly arrayed, followed him, actuated by the desire of seizing Yudhishthira. The battle then that ensued became exceedingly fierce.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -41,6 +41,11 @@ title = "13 विधिहीनमसृष्टान्नम्"
 17.13 They say that sacrifice is Tamasa, which is bereft of the authority of injunction of Brahmanas of learning and good conduct as 'Do this sacrifice,' which is 'Asrstanna' viz., which uses offerings
 (materials) not sanctioned by the Sastras; which is performed without recitation of hymns; and which is bereft of gifts and faith. Now, to explain the threefold division of austerities according to their source in the Gunas, Sri Krsna describes their differences in respect of the body, speech and mind:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That Yajña, they say, is Tāmasa, which is void of authority, which is devoid of earned food, devoid of Mantra and money-gifts; and devoid of faith.'
+</details>
 </details>
 
 </div>
@@ -111,11 +116,29 @@ stated the three kinds of austerity:
 त्वयथाशास्त्रानुष्ठानान्न किमप्यपूर्वमस्तीत्यतिशयः।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 विधिहीनमिति। चोदितमनतिक्रम्य वर्तमानं यथाचोदितं, तस्माद्विपरीतं यथाचोदितविपरीतं विधिविरुद्धमित्यर्थः। मन्त्रहीन- मिति। मन्त्रान् यद्यपि पठन्ति, तथापि स्वरवर्णविपर्ययेण पठन्ति, अत उक्तम्— मन्त्रहीनमिति। स्वरवर्णविपर्ययरहितमन्त्ररहित- मित्यर्थः। इदमेवाह— स्वरतो वर्णतश्च वियुक्तमिति। मन्त्रशब्दोऽत्र तद्गतस्वरवर्णपरः। यद्वा स्वरवर्णातिरिक्तमन्त्रपदार्थाभावात् स्वरयुक्तवर्णसमुदायो मन्त्रः। तेन हीनोऽयं यज्ञः स्वरतो वर्णतश्च वियुक्त इति। श्रद्धाविरहितमिति। तामसश्रद्धावत्त्वेऽप्येषां तामस- श्रद्धाया देवपूजायामनुपयुक्तत्वात् सात्त्विकश्रद्धायाश्चाभावादिति भावः। यद्वा भूतप्रेतादिपूजायामेवैषां तामसी श्रद्धा, न तु यज्ञे इति भावः॥१३॥
 
 [[८३१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+They declare that worship to be Tâmasic which is contrary to the ordinances, in which no food is distributed, which is devoid of mantras and gifts, and which is devoid of faith.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+विधिहीनमिति । स्पष्टोऽर्थः ।  
+शारीरादिभेदेन तपसस्त्रैविध्यमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+विधिहीनमिति । चोदनास्पर्शानर्हत्वात् विधिहीनम्, ब्राह्मणादिभ्यो यस्मिन्यज्ञे ऽन्नमसृष्टमदत्तं सो ऽयमसृष्टान्नस्तम्, मन्त्रैर्हीनम्, तत्र हेतुरदक्षिणम् उक्तिमात्रदक्षिणं पश्चाद्दास्याम इति, अत एव श्रद्धाविरहितं च यज्ञं तामसमिति शिष्टाः परिचक्षते कथयन्ति । ऐहिकामुष्मिकफलवैरल्यात् राजसतामसयज्ञौ सात्त्विकैः त्याज्यावित्यर्थः ।  
+अथेदानीं शारीरादिभेदेन तपसस्त्रैविध्यमुच्यते—देवेति त्रिभिः ।
 </details>
 </details>
 
@@ -132,6 +155,11 @@ stated the three kinds of austerity:
 <details><summary>जयतीर्थः</summary>
 
 ॥17.13॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+They declare it Tâmasa Yagna—that which is performed without rules, without the distribution of food, without mantra's and Dakshina and without any faith.
 </details>
 </details>
 
@@ -220,6 +248,16 @@ Vedic hymns, where no food and \[sacrifical\] fee are distributed, and which is 
 17.13 विधिहीनम् without keeping to ordinance; असृष्टान्नम् in which no food is distributed; मन्त्रहीनम् which is devoid of Mantras; अदक्षिणम्
 which is devoid of gifts; श्रद्धाविरहितम् which is devoid of faith;
 यज्ञम् sacrifice; तामसम् Tamasic; परिचक्षते (they) declare.Commentary A sacrifice performed by a Tamasic man is never guided by any consideration for the prescribed rites or incantation. You will find every irregularity in this sacrifice. No food is distributed. No fees which are prescribed in the scriptures are given to the priests. The Mantras are not changed properly. The hymns recited are defective in utterance and accent. Sometimes there is no recitation at all. There is no faith. A man who performs such a sacrifice does not get any merit.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The sacrifice which is contrary to ordinance, in which no food is distributed, which is devoid of Mantras, gifts to the priests and faith, is said to be Tāmasika.
+</details>
+
+<details><summary>Telang</summary>
+
+They call that sacrifice dark, which is against the ordinances (of scripture), in which no food is dealt out (to Brâhmanas, &c.), which is devoid of Mantras, devoid of Dakshinâ presents, and which is without faith.
 </details>
 </details>
 

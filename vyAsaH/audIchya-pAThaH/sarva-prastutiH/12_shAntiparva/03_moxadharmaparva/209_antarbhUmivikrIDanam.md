@@ -29,6 +29,11 @@ title_full = "209 भगवान् विष्णुका वराहरू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–4)</summary>
+
+"Yudhishthira said, 'O grandsire, O thou of great wisdom and invincible prowess in battle, I wish to hear in detail of Krishna who is immutable and omnipotent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामह महाप्राज्ञ युधि सत्यपराक्रम।  
@@ -120,6 +125,11 @@ _भीष्मजीने कहा—_ राजन्! पहलेकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 5–7)</summary>
+
+O bull among men, tell me truly everything about his great energy and the great feats achieved by him in days of old.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते मधुपर्केण पूजां चक्रुरथो मयि।  
@@ -186,6 +196,11 @@ _भीष्मजीने कहा—_ राजन्! पहलेकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 8–9)</summary>
+
+Why did that puissant one assume the form of an animal, and for achieving what particular act?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव चान्ये बहवो दानवा युद्धदुर्मदाः।  
@@ -225,6 +240,11 @@ _भीष्मजीने कहा—_ राजन्! पहलेकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 10–12)</summary>
+
+Tell me all this, O mighty warrior!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +306,11 @@ _भीष्मजीने कहा—_ राजन्! पहलेकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 13–16)</summary>
+
+"Bhishma said, 'Formerly, on one occasion, while out ahunting, I arrived at the hermitage of Markandeya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +389,11 @@ _भीष्मजीने कहा—_ राजन्! पहलेकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There I beheld diverse classes of ascetics seated by thousands. The Rishis honoured me by the offer of honey and curds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा च सहिताः सर्वे दैत्याः सत्त्वममानुषम्।  
@@ -383,6 +413,11 @@ _भीष्मजीने कहा—_ राजन्! पहलेकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accepting their worship, I reverentially saluted them in return.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +439,11 @@ _भीष्मजीने कहा—_ राजन्! पहलेकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The following that I shall recite was narrated there by the great Rishi Kasyapa. Listen with close attention to that excellent and charming account. In former days, the principal Danavas, endued with wrath and cupidity, and mighty Asuras numbering by hundreds and drunk with might, and innumerable other Danavas that were invincible in battle, became exceedingly jealous of the unrivalled prosperity of the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानवेन्द्रा महाकाया महावीर्यबलोच्छ्रिताः ।  
@@ -423,6 +463,11 @@ _भीष्मजीने कहा—_ राजन्! पहलेकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 20–24)</summary>
+
+Oppressed (at last) by the Danavas, the gods and the celestial Rishis, failing to obtain peace, fled away in all directions. The denizens of heaven saw the earth looking like one sunk in sore distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +567,11 @@ _भीष्मजीने कहा—_ राजन्! पहलेकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Overspread with mighty Danavas of terrible mien, the earth seemed to be oppressed with a heavy weight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते दानवाः सर्वे तेन नादेन भीषिताः।  
@@ -541,6 +591,11 @@ _भीष्मजीने कहा—_ राजन्! पहलेकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 26–30)</summary>
+
+Cheerless and griefstricken, she seemed as if going down into the nether depths.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +706,11 @@ _भीष्मजीने कहा—_ राजन्! पहलेकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 31–35)</summary>
+
+The Adityas, struck with fear, repaired to Brahman, and addressing him, said, 'How, O Brahman, shall we continue to bear these oppressions of the Danavas?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्य दानवपतीन् महावर्ष्मा महाबलः।  
@@ -750,6 +810,11 @@ _ब्रह्माजी बोले—_ देवताओ! ये मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 36–38)</summary>
+
+The Self-born answered them, saying, 'I have already ordained what is to be done in this matter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +955,11 @@ _नारदजीने पूछा—_ भगवन्! महर्षि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 39–41)</summary>
+
+Endued with boons, and possessed of might, and swelling with pride, those senseless wretches do not know that Vishnu of invisible form, that God incapable of being vanquished by the very deities all acting together, hath assumed the form of a boar. That Supreme Deity, rushing to the spot whither those wretches among Danavas, of terrible aspect, are dwelling in thousands below the earth, will slay them all.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं च जप्यं जपेन्नित्यं कल्यमुत्थाय मानवः।  
@@ -956,6 +1026,11 @@ _श्रीभगवान् बोले—_ देवर्षे! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 42–43)</summary>
+
+Hearing these words of the Grandsire, foremost ones among the deities felt great joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओङ्कारमग्रतः कृत्वा मां नमस्कृत्य नारद।  
@@ -1002,6 +1077,11 @@ _श्रीभगवान् बोले—_ देवर्षे! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sometime after, Vishnu those of mighty energy, encased in the form of a Boar, penetrating into the nether regions, rushed against those offspring of Diti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तं शाश्वतं देवं प्रभवं पुरुषोत्तमम्॥  
@@ -1021,6 +1101,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 45–46)</summary>
+
+Beholding that extraordinary creature, all the Daityas, uniting together and stupefied by Time, quickly proceeded against it for exerting their strength, and stood surrounding it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1062,6 +1147,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon after, they all rushed against that Boar and seized it simultaneously.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्रष्टारं सर्वलोकानामनन्तं विश्वतोमुखम् ॥  
@@ -1081,6 +1171,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with rage they endeavoured to drag the animal from every side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1102,6 +1197,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those foremost of Danavas, of huge bodies, possessed of mighty energy, swelling with strength, succeeded not, however, O monarch, in doing anything to that Boar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रशीर्षं पुरुषं महर्षिं तत्त्वभावनम्॥  
@@ -1122,6 +1222,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this they wondered much and then became filled with fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणं पुराणर्षिं योगात्मानं सनातनम्॥  
@@ -1141,6 +1246,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 51–52)</summary>
+
+Numbering in thousands, they regarded that their last hour had come.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1184,6 +1294,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that Supreme God of all the gods, having yoga for his soul and yoga for his companion, became rapt in yoga, O chief of the Bharatas, and began to utter tremendous roars, agitating those Daityas and Danavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः पुरा प्रलये प्राप्ते नष्टे स्थावरजङ्गमे।  
@@ -1205,6 +1320,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 54–55)</summary>
+
+All the worlds and the ten points of the compass resounded with those roars, which, for this reason, agitated all creatures and filled them with fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1248,6 +1368,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 56–57)</summary>
+
+The very gods with Indra at their head became terror-stricken.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नीषोमार्कताराणां ब्रह्मरुद्रेन्द्रयोगिनाम् ।  
@@ -1288,6 +1413,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole universe became stilled in consequence of that sound.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्मूर्ते परं धाम लक्ष्म्यावास परार्चित।  
@@ -1308,6 +1438,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was a dreadful time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजस्त्वमगमः पन्था ह्यमूर्तिर्विश्वमूर्तिधृक् ।  
@@ -1327,6 +1462,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 60–63)</summary>
+
+All mobile and immobile beings became stupefied by that sound.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1408,6 +1548,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Danavas, terrified by that sound, began to fall down lifeless, paralysed by the energy of Vishnu. The Boar, with its hoofs, began to pierce those enemies of the gods, those denizens of the nether regions, and tear their flesh, fat, and bones.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकांशेन जगत् सर्वमवष्टभ्य विभुः स्थितः।  
@@ -1428,6 +1573,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of those tremendous roars, Vishnu came to be called by the name of Sanatana. He is also called Padmanabha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोमार्काग्निमयं तेजो या च तारामयी द्युतिः।  
@@ -1447,6 +1597,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 66–77)</summary>
+
+He is the foremost of yogins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1690,6 +1845,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 78–79)</summary>
+
+He is the Preceptor of all creatures, and their supreme Lord. All the tribes of the gods then repaired to the Grandsire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चराचरमिदं सर्वं भूतग्रामं चतुर्विधम्॥  
@@ -1730,6 +1890,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 80–81)</summary>
+
+Arrived at the presence, those illustrious ones a dressed the Lord of the universe, saying, 'What sort of a noise is this, O puissant one?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते भूतेषु संयोगो भूततत्त्वगुणातिगः॥  
@@ -1769,6 +1934,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 82–83)</summary>
+
+We do not understand it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1817,6 +1987,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 84–85)</summary>
+
+Who is this one, or whose is this sound at which the universe hath been stupefied?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाण्यपि संयान्तु स्वासु स्वासु च योनिषु॥  
@@ -1860,6 +2035,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 86–87)</summary>
+
+With the energy of this sound or of its maker, the gods and the Danavas have all been deprived of their senses.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्कैवल्यपदं तात काङ्क्षेऽहं परमं तव।  
@@ -1900,6 +2080,13 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile, O mighty-armed one, Vishnu in his porcine form was in sight of the assembled gods, his praises hymned by the great Rishis.'
+
+"The Grandsire said, 'That is the Supreme God, the Creator of all beings, the soul of all creatures, the foremost of all yogins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वदेहकृता ये मे व्याधयः प्रविशन्तु माम्।  
@@ -1919,6 +2106,11 @@ _नारदजीने कहा—_ प्रभो! जो अव्यक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 89–93)</summary>
+
+Of huge body and great strength, he cometh here, having slain the foremost ones among the Danavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2029,6 +2221,11 @@ _श्रीभगवान् बोले—_ नारद! मैं उस 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 94–95)</summary>
+
+He is the Lord of all beings, the master of yoga, the great ascetic, the Soul of all living beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनाऽऽत्मनि संयोज्य परमात्मन्यनुस्मरेत् ॥  
@@ -2071,6 +2268,11 @@ _श्रीभगवान् बोले—_ नारद! मैं उस 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 96–97)</summary>
+
+Be still, all of you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमामनुस्मृतिं दिव्यां वैष्णवीं सुसमाहितः॥  
@@ -2110,6 +2312,11 @@ _श्रीभगवान् बोले—_ नारद! मैं उस 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 98–99)</summary>
+
+He is Krishna, the destroyer of all obstacles and impediments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2151,6 +2358,11 @@ _श्रीभगवान् बोले—_ नारद! मैं उस 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Supreme God, of immeasurable splendour, that great refuge of all blessings, having achieved a most difficult feat that is incapable of being accomplished by others, has returned to his own unmixed nature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञो दानं तपश्चैव पावनानि मनीषिणाम्॥  
@@ -2170,6 +2382,11 @@ _श्रीभगवान् बोले—_ नारद! मैं उस 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 101–102)</summary>
+
+It is He from whose navel the primeval lotus had sprung.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2212,6 +2429,11 @@ _श्रीभगवान् बोले—_ नारद! मैं उस 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 103–104)</summary>
+
+He is the foremost of yogins. Of supreme soul, He is the creator of all beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्माण्याद्यन्तवन्तीह मद्भक्तो नान्तमश्नुते ॥  
@@ -2252,6 +2474,11 @@ _श्रीभगवान् बोले—_ नारद! मैं उस 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 105–106)</summary>
+
+There is no need for sorrow or fear or grief, ye foremost of gods! He is the Ordainer. He is the Creating Principle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2298,6 +2525,11 @@ _श्रीभगवान् बोले—_ नारद! मैं उस 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 107–108)</summary>
+
+He is all-destroying Time. It is He who upholds all the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं पृष्टः पुरा तेन नारदेन सुरर्षिणा।  
@@ -2338,6 +2570,11 @@ _भीष्मजी कहते हैं—_ सुव्रत! इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 109–110)</summary>
+
+The roars that have alarmed you are being uttered by that high-souled one. Of mighty arms, He is the object of the universal worship.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वैतन्नारदो वाक्यं दिव्यं नारायणेरितम्।  
@@ -2377,6 +2614,15 @@ _भीष्मजी कहते हैं—_ सुव्रत! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 111–112)</summary>
+
+Incapable of deterioration, that lotus-eyed one is the origin of all beings and their lord.'" [^g12_12_209_3_n1] [^g12_12_209_3_n2]
+
+[^g12_12_209_3_n1]: Atma Atmanah is explained by Nilakantha as jivasya paramarthikam swarupam.
+
+[^g12_12_209_3_n2]: Swamatmanam is Pratyathatmyam.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

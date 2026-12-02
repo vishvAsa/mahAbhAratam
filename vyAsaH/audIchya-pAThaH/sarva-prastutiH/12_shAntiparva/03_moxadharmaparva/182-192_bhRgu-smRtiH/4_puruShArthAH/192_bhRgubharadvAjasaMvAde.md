@@ -28,6 +28,11 @@ title_full = "192 वानप्रस्थ और संन्यास ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhrigu said, 'Forest recluses seeking the acquisition of virtue go to sacred waters and rivers and springs, and undergo penances in lone and secluded woods abounding with deer and buffaloes and boars and tigers and wild elephants. They forsake all kinds of robes and food and enjoyments for which people living in society have a taste.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वानप्रस्थाः खल्वपि धर्ममनुसरन्तः पुण्यानि तीर्थानि नदीप्रस्रवणानि सुविविक्तेष्वरण्येषु मृगमहिषवराहशार्दूवनगजाकीर्णेषु तपस्यन्तोऽनुसंचरन्ति त्यक्तग्राम्यवस्त्राभ्यवहारोपभोगा वन्यौषधि-फलमूलपर्णपरिमितविचित्रनियताहाराः स्थानास-निनो भूमिपाषाणसिकताशर्करावालुकाभस्म-शायिनः काशकुशचर्मवल्कलसंवृताङ्गाः केश-श्मश्रुनखरोमधारिणो नियतकालोपस्पर्शना अस्क-न्दितकालबलिहोमानुष्ठायिनः समित्कुशकुसुमापहा-रसम्मार्जनलब्धविश्रामाः शीतोष्णवर्षपवनविष्टम्भवि-भिन्नसर्वत्वचो विविधनियमोपयोगचर्यानुष्ठानविहि-तपरिशुष्कमांसशोणितत्वगस्थिभूता धृतिपराः सत्त्व-योगाच्छरीराण्युद्वहन्ते॥१॥
@@ -57,6 +62,11 @@ _भृगुजी कहते हैं—_ मुने! तीसरे आ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They subsist abstemiously upon wild herbs and fruits and roots and leaves of diverse kinds. The bare ground is their seat. They lie down on the bare earth or rocks or pebbles or gravel or sand or ashes. They cover their limbs with grass and animal skins and barks of trees.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वेतां नियतश्चर्यां ब्रह्मर्षिविहितां चरेत् स दहेदग्निवद्दोषान् जयेल्लोकांश्च दुर्जयान्॥२॥
@@ -80,6 +90,15 @@ _भृगुजी कहते हैं—_ मुने! तीसरे आ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They never shave their heads and beards or pare their nails. They perform their ablutions at regular intervals. They pour libations on the ground, as also on the sacred fire at the proper time without fail. They never enjoy any rest till completion of their daily gathering of the sacred fuel (for their homa fires) and sacred grass and flowers (for sacrifice and worship) and till they have swept and rubbed clean (their sacrificial altars). They bear without the least regard cold and heat, and rain and wind, and, therefore, the skin of their bodies is cracked all over; and in consequence of observing and laying down for themselves various kinds of rites and vows and acts, their flesh and blood and skin and bones become emaciated. Endued with great patience and fortitude, they live, always practising the quality of goodness. That person who, with restrained soul, observes such a course of duties originally ordained by regenerate Rishis, burns all his sins like fire and obtains regions of felicity difficult of attainment.' [^g12_12_192_1_n1]
+
+[^g12_12_192_1_n1]: Niyama is explained by the commentator as a rite; upayoga as a vow about food; charyya as an act like visiting sacred waters; vihita is vidhana.
+
+"I shall now describe the conduct of those called Parivrajakas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +131,11 @@ _भृगुजी कहते हैं—_ मुने! तीसरे आ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That is as follows: freeing themselves from attachment to the sacred fire, wealth, spouse and children, and robes, seats, beds, and such other objects of enjoyment, and breaking the bonds of affection, they roam about, regarding with an equal eye a clump of earth or rock and gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्ति चात्र श्लोकाः—  
@@ -141,6 +165,11 @@ _भृगुजी कहते हैं—_ मुने! तीसरे आ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They never set their hearts on the acquisition or enjoyment of the triple aggregate. They cast an equal eye on foes and friends and neutrals or strangers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +241,11 @@ _भृगुजी कहते हैं—_ मुने! तीसरे आ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They never injure, in thought, word, or deed, immobile things or creatures that are viviparous, or oviparous or born of filth, or called vegetables. They have no homes. They roam over hills and mountains, upon shores of rivers or seas, under shades of trees, and among temples of deities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माल्लोकात् परो लोकः श्रूयते नोपलभ्यते।  
@@ -241,6 +275,11 @@ _भरद्वाजने पूछा—_ ब्रह्मन्! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They may go to towns or villages for residence. In a town, however, they should not live for more than five nights, while in a village their residence should never exceed one night.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +343,11 @@ _भृगुजीने कहा—_ मुने! उत्तरदिश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Entering a town or a village, they should, for the support of life, repair to the abodes of only Brahmanas of liberal deeds. They should never ask for any alms except what is thrown into the (wooden) bowls they carry.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स स्वर्गसदृशो देशस्तत्र ह्युक्ताः शुभा गुणाः।  
@@ -329,6 +373,11 @@ _भृगुजीने कहा—_ मुने! उत्तरदिश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They should free themselves from lust, wrath, pride, cupidity, delusion, miserliness, deceit, slander, vanity, and injury to living creatures. On this subject there are some verses: that person, who, observing the vow of taciturnity, roveth without giving any creature cause of fear, is never inspired with any fear himself by any creature. That learned person who performs the Agnihotra (not by kindling of, external fire but) with the aid of the fire that is his own body, indeed, who poureth libations into his own mouth and upon the fire that exists in his own body, succeeds in attaining to numerous regions of felicity in consequence of that fire being fed with such libations obtained by a life of eleemosynation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +407,15 @@ _भृगुजीने कहा—_ मुने! उत्तरदिश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That person of regenerate birth who observes in the aforesaid way this mode of life having Emancipation for its end, with a pure heart and with an understanding freed from resolution, attains to Brahma after the manner of a tranquil ray of light that is not fed by any blazing fuel.' [^g12_12_192_2_n1]
+
+[^g12_12_192_2_n1]: The Hindus had no poor laws. The injunctions of their scriptures have always sufficed to maintain the poor, particularly their religious mendicants. The mendicants themselves are restrained from disturbing the householders often. None again save the well-to-do were to be visited by the mendicants, so that men of scanty means might not be compelled to support the recluses.
+
+"Bharadwaja said, 'Beyond this region (that we inhabit) there is a region that we have heard of but never seen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +456,11 @@ _भृगुजीने कहा—_ मुने! उत्तरदिश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire to know all about it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +519,11 @@ _भृगुजीने कहा—_ मुने! उत्तरदिश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee to describe it to me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह वार्ता बहुविधा धर्माधर्मस्य कारिणः।  
@@ -482,6 +550,11 @@ _भृगुजीने कहा—_ मुने! उत्तरदिश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhrigu said, 'Towards the north, on the other side of Himavat, which is sacred and possessed of every merit, there is a region that is sacred, blessed, and highly desirable. That is called the other world. The men that inhabit that region are righteous in act, pious, of pure hearts, freed from cupidity and errors of judgment, and not subject to afflictions of any kind. That region is, indeed, equal to heaven, possessed as it is of such excellent attributes. Death comes there at the proper season. Diseases never touch the inhabitants. Nobody cherishes any desire for the wives of other people. Every one is devoted to his own wife. These people do not afflict or kill one another, or covet one another's things. There no sin occurs, no doubt arises. There the fruits of all (religious) acts are visible. There some enjoy seats and drinks and viands of the best kind, and live within palaces and mansions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -521,6 +594,11 @@ _भृगुजीने कहा—_ मुने! उत्तरदिश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There some, adorned with ornaments of gold, surround themselves with every article of enjoyment. There are, again, some that eat very abstemiously, for only keeping body and soul together. There some, with great toil, seek to hold the life-breaths. Here (in this region that is inhabited by us), some men are devoted to righteousness and some to deceit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह चिन्ता बहुविधा धर्माधर्मस्य कर्मणः।  
@@ -546,6 +624,11 @@ _भृगुजीने कहा—_ मुने! उत्तरदिश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some are happy and some miserable; some are poor and some rich. Here toil, and fear and delusion, and painful hunger make their appearance. Here cupidity for wealth is also seen, a passion that stupefies even those that are learned amongst men. Here diverse opinions prevail, broached by those that do deeds which are righteous or sinful. That man possessed of wisdom who knows all those opinions which may be divided into two kinds, is never stained by sin. Deceit With fraud, theft, slander, malice, oppression, injury, treachery, and untruth, and vices that detract from the merit of his penances who practises them. He, on the other hand, possessed of learning, who avoids them, finds the merit of his penances increased. Here there is much reflection about acts that are righteous and those that are unrighteous. This region that we inhabit is the field of action. Having done good and evil here, one obtains good for his good acts and evil for acts that are evil. Here the very Creator in days of yore, and all the gods with the Rishis, having performed proper penances, become cleansed and attain to Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +679,11 @@ _भृगुजीने कहा—_ मुने! उत्तरदिश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The northern portion of the earth is highly auspicious and sacred.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -653,6 +741,11 @@ _भृगुजीने कहा—_ मुने! उत्तरदिश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those belonging to this region (that we inhabit) that are doers of righteous deeds or that show regard for yoga, become born in that region. Others (that are of a different disposition) take their births in the intermediate species. Some again, when their allotted periods run out, become lost on earth. Employed in feeding upon one another and stained by cupidity and delusion, these mea return to this very region without being able to go (after death) to that northern region. Those men of wisdom who with vows and observant of Brahmacharyya listen with veneration to the instructions of preceptors, succeed in knowing the ends reserved for all classes of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये गुरून् पर्युपासन्ते नियता ब्रह्मचारिणः।  
@@ -708,6 +801,27 @@ _भृगुजीने कहा—_ मुने! उत्तरदिश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have now told thee in brief the course of duties ordained by Brahman. He, indeed, is said to be possessed of intelligence who knows what is righteousness and what its reverse in this world.' [^g12_12_192_4_n1] [^g12_12_192_4_n2] [^g12_12_192_4_n3] [^g12_12_192_4_n4] [^g12_12_192_4_n5] [^g12_12_192_4_n6] [^g12_12_192_4_n7]
+
+[^g12_12_192_4_n1]: The words used by Bharadwaja in the question are capable of being construed as an enquiry after the next world. Bhrigu also, in his answer, uses the word Paro lokah. The reference to Himavat, therefore, is explained by the commentator as metaphorical. The whole answer of Bhrigu, however, leaves little room for doubt that the sage speaks of a region on earth and not in the invisible world after death.
+
+[^g12_12_192_4_n2]: Nilakantha would read amritya for mritya. It is a forced correction for keeping up the metaphorical sense.
+
+[^g12_12_192_4_n3]: All knowledge there is certain.
+
+[^g12_12_192_4_n4]: i.e., to practise yoga. The Bengal reading is dharanam. The commentator goes or explaining all the verses as metaphorical. Considerable ingenuity is displayed by him, and he even cites the Srutis in support.
+
+[^g12_12_192_4_n5]: This at least is a verse that evidently refers to the other or the next world, and, therefore, lends colour to the supposition that throughout the whole passage, it is the next world and no fictitious region north of the Himalayas that is described. Some western scholars think that a verbal translation is all that is necessary. Such passages, however, are incapable of being so rendered. The translator must make his choice of, either taking the verses in a plain or a metaphorical sense. If he inclines towards the latter, he cannot possibly give a verbal version. The genius of the two tongues are quite different.
+
+[^g12_12_192_4_n6]: Pushkara in Rajputanah is supposed to be the spot where Brahman underwent his penances.
+
+[^g12_12_192_4_n7]: The Burdwan translator makes a mess of this verse 21 runs into 22 as explained by the commentator. K.P. Singha avoids the blunder, although in rendering the last line of 22 he becomes rather inaccurate.
+
+"Bhishma continued, 'Thus, O king, did Bhrigu speak unto Bharadwaja of great energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो भृगुणा राजन् भरद्वाजः प्रतापवान्।  
@@ -732,6 +846,11 @@ _भीष्मजी कहते हैं—_ राजन्! भृगु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of soul highly virtuous, the latter became filled with wonder and worshipped the great sage with veneration. Thus, O monarch, the origin of the universe has been narrated to thee in detail. What, O thou of great wisdom, dost thou wish to hear after this?"'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

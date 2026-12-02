@@ -31,6 +31,11 @@ title_full = "276 तृष्णाके परित्यागके वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Cruel and sinful that we are, alas, we have slain brothers and sires and grandsons and kinsmen and friends and sons. How, O grandsire, shall we dispel this thirst for wealth. Alas, through that thirst we have perpetrated many sinful deeds.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातरः पितरः पौत्रा ज्ञातयः सुहृदः सुताः।  
@@ -58,6 +63,11 @@ _युधिष्ठिरने पूछा—_ पितामह! हम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old narrative of what was said by the ruler of the Videhas unto the enquiring Mandavya. The ruler of the Videhas said, 'I have nothing (in this world), yet I live in great happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -77,6 +87,11 @@ _भीष्मजी बोले—_ राजन्! एक बार मा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the whole of Mithila (which is said to be my kingdom) burn in a conflagration, nothing of mine will be burnt down.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +115,11 @@ _भीष्मजी बोले—_ राजन्! एक बार मा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tangible possessions, however valuable, are a source of sorrow to men of knowledge; while possessions of even little value fascinate the foolish.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थाः खलु समृद्धा हि बाढं दुःखं विजानताम्।  
@@ -121,6 +141,11 @@ _भीष्मजी बोले—_ राजन्! एक बार मा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever happiness exists here, derivable from the gratification of desire, and whatever heavenly happiness exists of high value, do not come up to even a sixteenth part of the felicity that attends the total disappearance of desire. As the horns of a cow grow with the growth of the cow itself, after the same manner the thirst for wealth increases with increasing acquisitions of wealth. Whatever the object for which one feels an attachment, that object becomes a source of pain when it is lost.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +187,11 @@ _भीष्मजी बोले—_ राजन्! एक बार मा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should not cherish desire. Attachment to desire leads to sorrow. When wealth has been acquired, one should apply it to purposes of virtue. One should even then give up desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कामाननुरुद्ध्येत दुःखं कामेषु वै रतिः।  
@@ -181,6 +211,11 @@ _भीष्मजी बोले—_ राजन्! एक बार मा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man of knowledge always looks upon other creatures even as he looks upon himself. Having cleansed his soul and attained to success, he casts off everything here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +237,11 @@ _भीष्मजी बोले—_ राजन्! एक बार मा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By casting off both truth and falsehood, grief and joy, the agreeable and disagreeable, fearlessness and fear, one attains to tranquillity, and becomes free from every anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभे सत्यानृते त्यक्त्वा शोकानन्दौ प्रियाप्रिये।  
@@ -221,6 +261,11 @@ _भीष्मजी बोले—_ राजन्! एक बार मा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That thirst (for earthly things) which is difficult of being cast off by men of foolish understanding, which wanes not with the wane of the body, and which is regarded as a fatal disease (by men of knowledge), one who succeeds in casting off is sure to find felicity. The man of virtuous soul, by beholding his own behaviour that has become bright as the moon and free from evil of every kind, succeeds in happily attaining to great fame both here and hereafter.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +287,15 @@ _भीष्मजी बोले—_ राजन्! एक बार मा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of the king, the Brahmana became filled with joy, and applauding what he heard, Mandavya betook himself to the path of Emancipation.'" [^g12_12_276_2_n1] [^g12_12_276_2_n2]
+
+[^g12_12_276_2_n1]: The commentator points out that possessions of value include even the region of Brahman. Men of knowledge, who seek Emancipation, do not set any value on even the joy of the region of the Creator.
+
+[^g12_12_276_2_n2]: The commentator explains that one should not cherish 'the desire for wealth even for the sake of acquiring virtue therewith. When, however, wealth is obtained without effort, such wealth should be applied to the acquisition of virtue. One is also directed to give up the desire of acquiring wealth (by even innocent means) the reason being that desire, when cherished, is sure to increase and get the better of one's heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चारित्रमात्मनः पश्यंश्चन्द्रशुद्धमनामयम् ।  
@@ -261,6 +315,13 @@ _भीष्मजी बोले—_ राजन्! एक बार मा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+[^g12_12_276_2_n3]
+
+[^g12_12_276_2_n3]: The commentator observes that the first line means that the man of knowledge should wish for happiness to all, and never wish sorrow to any one. Sarvam includes virtue and vice. Of course, the practice of nishkama dharma is recommended.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

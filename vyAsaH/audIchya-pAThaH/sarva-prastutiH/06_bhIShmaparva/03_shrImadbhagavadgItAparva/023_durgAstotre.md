@@ -29,6 +29,11 @@ title_full = "023 अर्जुनके द्वारा दुर्गा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said,--"Beholding the Dhartarashtra army approach for fight, Krishna said these words for Arjuna's benefit."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्तराष्ट्रबलं दृष्ट्वा युद्धाय समुपस्थितम्।  
@@ -59,6 +64,11 @@ _संजय कहते हैं—_ दुर्योधनकी से�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The holy one said,--'Cleansing thyself, O mighty-armed one, utter on the eve of the battle thy hymn to Durga for (compassing) the defeat of the foe."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुचिर्भूत्वा महाबाहो संग्रामाभिमुखे स्थितः।  
@@ -88,6 +98,11 @@ _श्रीभगवान् बोले—_ महाबाहो! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sanjaya continued.--Thus addressed on the eve of battle by Vasudeva endued with great intelligence, Pritha's son Arjuna, alighting from his car, said the following hymn with joined hands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +136,11 @@ _संजय कहते हैं—_ परम बुद्धिमान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said,--'I bow to thee, O leader of Yogins, O thou that art identical with Brahman, O thou that dwellest in the forest of Mandara, O thou that art freed from decrepitude and decay, O Kali, O wife of Kapala, O thou that art of a black and tawny hue, I bow to thee. O bringer of benefits to thy devotees, I bow to thee, O Mahakali, O wife of the universal destroyer, I bow to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमस्ते सिद्धसेनानि आर्ये मन्दरवासिनि।  
@@ -150,6 +170,11 @@ _अर्जुन बोले—_ मन्दराचलपर निवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O proud one, O thou that rescuest from dangers, O thou that art endued with every auspicious attribute.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कात्यायनि महाभागे करालि विजये जये।  
@@ -174,6 +199,11 @@ _अर्जुन बोले—_ मन्दराचलपर निवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou that art sprung from the Kata race, O thou that deservest the most regardful worship, O fierce one, O giver of victory, O victory's self, O thou that bearest a banner of peacock plumes, O thou that art decked with every ornament, O thou that bearest an awful spear, O thou that holdest a sword and shield, O thou that art the younger sister of the chief of cow-herds, O eldest one, O thou that wert born in the race of the cowherd Nanda!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +236,11 @@ _अर्जुन बोले—_ मन्दराचलपर निवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou that art always fond of buffalo's blood, O thou that wert born in the race of Kusika, O thou that art dressed in yellow robes, O thou that hadst devoured Asuras assuming the face of a wolf, I bow to thee that art fond of battle!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महिषासृक्प्रिये नित्यं कौशिकि पीतवासिनि।  
@@ -230,6 +265,11 @@ _अर्जुन बोले—_ मन्दराचलपर निवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Uma, Sakambhari, O thou that art white in hue, O thou that art black in hue, O thou that hast slain the Asura Kaitabha, O thou that art yellow-eyed, O thou that art diverse-eyed, O thou of eyes that have the colour of smoke, I bow to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +302,11 @@ _अर्जुन बोले—_ मन्दराचलपर निवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou that art the Vedas, the Srutis, and the highest virtue, O thou that art propitious to Brahmanas engaged in sacrifice, O thou that hast a knowledge of the past, thou that art ever present in the sacred abodes erected to thee in cities of Jamvudwipa, I bow to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदश्रुति महापुण्ये ब्रह्मण्ये जातवेदसि।  
@@ -287,6 +332,11 @@ _अर्जुन बोले—_ मन्दराचलपर निवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the science of Brahma among sciences, and thou that art that sleep of creatures from which there is no waking.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं ब्रह्मविद्या विद्यानां महानिद्रा च देहिनाम्।  
@@ -311,6 +361,11 @@ _अर्जुन बोले—_ मन्दराचलपर निवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O mother of Skanda, O thou that possessest the six (highest) attributes, O Durga, O thou that dwellest in accessible regions, thou art described as Swaha, and Swadha, as Kala, as Kashta, and as Saraswati, as Savitra the mother of the Vedas, and as the science of Vedanta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +423,11 @@ _अर्जुन बोले—_ मन्दराचलपर निवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With inner soul cleansed, I praise thee. O great goddess, let victory always attend me through thy grace on the field of battle. In inaccessible regions, where there is fear, in places of difficulty, in the abodes of thy worshippers and in the nether regions (Patala), thou always dwellest. Thou always defeatest the Danavas. Thou art the unconsciousness, the sleep, the illusion, the modesty, the beauty of (all creatures).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कान्तारभयदुर्गेषु भक्तानां चालयेषु च।  
@@ -387,6 +447,11 @@ _अर्जुन बोले—_ मन्दराचलपर निवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art the twilight, thou art the day, thou art Savitri, and thou art the mother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +477,19 @@ _अर्जुन बोले—_ मन्दराचलपर निवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art contentment, thou art growth, thou art light. It is thou that supportest the Sun and the Moon and that makes them shine. Thou art the prosperity of those that are prosperous. The Siddhas and the Charanas behold thee in contemplation. '" [^g6_6_23_4_n1] [^g6_6_23_4_n2] [^g6_6_23_4_n3] [^g6_6_23_4_n4]
+
+[^g6_6_23_4_n1]: follow Nilakantha in rendering many of the names occurring in this and the succeeding slokas. I retain, however, those names that are of doubtful etymology, as also those that are very common.
+
+[^g6_6_23_4_n2]: Every scholar knows the derivation of this word as given in this sloka of Kalidasa (in his Kumara Sambhavam) Umeti matra tapasonishiddha paschadumakhyam Sumukhi Jagama.
+
+[^g6_6_23_4_n3]: Both Swaha and Swadha are mantras of high efficacy. Kala and Kastha are divisions of time. Saraswati implies speech.
+
+[^g6_6_23_4_n4]: Sankhye is explained by Nilakantha to be Samyak Khyanam Prakasana Yasmin; hence Atmanatma-vivekarupa Samadhi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +521,13 @@ _अर्जुन बोले—_ मन्दराचलपर निवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya continued,--Understanding (the measure of) Partha's devotion, Durga who is always graciously inclined towards mankind, appeared in the firmament and in the presence of Govinda, said these words.
+
+'"The goddess said,--'Within a short time thou shalt conquer thy foes, O Pandava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्थस्य विज्ञाय भक्तिं मानववत्सला।  
@@ -473,6 +558,11 @@ _संजय कहते हैं—_ राजन्! अर्जुनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O invincible one, thou hast Narayana (again) for aiding thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +631,13 @@ _देवीने कहा—_ पाण्डुनन्दन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art incapable of being defeated by foes, even by the wielder of the thunderbolt himself.'
+
+'"Having said this, the boon-giving goddess disappeared soon. The son of Kunti, however, obtaining that boon, regarded himself as successful, and the son of Pritha then mounted his own excellent car. And then Krishna and Arjuna, seated on the same car, blew their celestial conches.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णार्जुनावेकरथौ दिव्यौ शङ्खौ प्रदध्मतुः।
@@ -559,6 +656,11 @@ _देवीने कहा—_ पाण्डुनन्दन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man that recites this hymn rising at dawn, hath no fear any time from Yakshas, Rakshasas, and Pisachas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -626,6 +728,11 @@ _देवीने कहा—_ पाण्डुनन्दन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He can have no enemies; he hath no fear, from snakes and all animals that have fangs and teeth, as also from kings. He is sure to be victorious in all disputes, and if bound, he is freed from his bonds. He is sure to get over all difficulties, is freed from thieves, is ever victorious in battle and winneth the goddess of prosperity for ever. With health and strength, he liveth for a hundred years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्गं तरति चावश्यं तथा चौरैर्विमुच्यते।  
@@ -651,6 +758,11 @@ _देवीने कहा—_ पाण्डुनन्दन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"I have known all this through the grace of Vyasa endued with great wisdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -693,6 +805,11 @@ _देवीने कहा—_ पाण्डुनन्दन! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy wicked sons, however, all entangled in the meshes of death, do not, from ignorance, know them to be Nara and Narayana. Nor do they, entangled in the meshes of death, know that the hour of this kingdom hath arrived. Dwaipayana and Narada, and Kanwa, and the sinless Rama, had all prevented thy son. But he did not accept their words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तकालमिदं वाक्यं कालपाशेन गुण्ठिताः।  
@@ -720,6 +837,11 @@ _देवीने कहा—_ पाण्डुनन्दन! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There where righteousness is, there are glory and beauty. There where modesty is, there are prosperity and intelligence. There where righteousness is, there is Krishna; and there where Krishna is, there is victory."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

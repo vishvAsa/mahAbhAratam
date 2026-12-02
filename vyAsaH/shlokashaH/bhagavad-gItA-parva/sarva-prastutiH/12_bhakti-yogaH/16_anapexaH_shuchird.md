@@ -42,6 +42,11 @@ title = "16 अनपेक्षः शुचिर्दक्ष"
 'indifferent', i.e., not interested in matters other than those enjoined by the Sastras; who is free from 'agony', i.e., of pain caused by heat,
 cold, contact with coarse things etc., which are inevitably associated with the performance of rites prescribed by the Sastras; who renounces all 'undertakings,' i.e., who renounces all undertakings except those demanded by the Sastras - the devotee who is like this is dear to Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Desireless, pure, proficient, unconcerned, unafflicted, surceasing from all undertakings,—that Bhakta is dear to Me.’
+</details>
 </details>
 
 </div>
@@ -132,6 +137,7 @@ madbhaktah, devotee of Mine; he is priyah, dear; me, to Me. Further,
 स सर्वारम्भपरित्यागी संन्यासी यो मद्भक्तः स मे प्रियः।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 अनपेक्ष इति। देहश्चेन्द्रियाणि च विषयाः शब्दादयश्च देहेन्द्रियविषयाः, तेषां सम्बन्धादिषु। आदिपदाद् वृद्ध्यादिग्रहणम्। ‘देहादिसम्बन्धो मम स्यात् , स च चिरमवतिष्ठे’दित्याद्यपेक्षारहितोऽनपेक्षः। अथवा विषयसम्बन्धो विषयप्राप्तिः। देहश्चेन्द्रियाणि च विषयसम्बन्धश्च देहेन्द्रियविषयसम्बन्धाः, आदिपदाज्जरारोगाद्यभावादिग्रहणम्। अयं न कर्मिणः सम्भवति, कर्मणो देहादिसाध्यत्वेन तस्य देहादिपाटवापेक्षत्वात्। शौचं परिशुद्धिः, बाह्यं स्नानादिजन्यम्। आभ्यन्तरं तु मानसिकं शमदमादिजन्यम्। अविक्षिप्तचित्तत्वं हि चित्तस्य शुद्धिः। संन्यासिनस्तु चित्तविक्षेपाभावादुपपद्यते आभ्यन्तरशुद्धिः। कर्मिणस्तु नोपपद्यते, कर्मतत्साधनसम्पादनादिना चित्तविक्षेपात् तस्य। प्रत्युत्पन्नेष्विति। [^१_५८४]उत्पन्नेषूत्पन्नेषु प्रत्युत्पन्नेषु सर्वेष्वपि प्राप्तेष्वित्यर्थः। यथावत्प्रतिपत्तुमिति। मिथ्यात्वेन ज्ञातुमित्यर्थः। कार्यमात्रं हि मिथ्या। तस्य मिथ्यात्वमेव याथार्थ्यम्। कार्यमात्रस्य नैवं प्रतिपत्तुं कर्मी क्षमते, ज्ञानाभावात् , कर्मणो मिथ्यात्वज्ञाने तत्र प्रवृत्त्यनुपपत्तेश्च। स यतिरुदासीनः इत्यन्वयः। कर्मिणा तु मित्रादयः सत्कार्याः कर्मनिर्वर्तनार्थमिति भावः। गतभय इति। द्वितीयवस्त्वभावात्। ‘द्वितीयाद्वै भयं भवती’ति श्रुतिः। अद्वितीयात्मैव सर्वमिति हि प्रत्येति विद्वान्। अतः कथं तस्य भयम्? उक्तं हि मुरारिणाऽपि `–` ‘भयमिति किमेतद् ब्राह्मणस्ये’ति। कर्मिणस्तु द्वैतसद्भावादस्त्येव भयमिति भावः। अत्र गतव्यथो गतदुःख इत्यपि वक्तुं शक्यम्। कर्मिणः कर्मनिर्वर्तकसाधनादिसम्प्रदानप्रयुक्तबहुक्लेशसद्भावान्न गतव्यथत्वम्। संन्यासिनस्तु नास्ति कश्चिदपि क्लेश इति गतव्यथत्वमिति भावः। 
@@ -141,6 +147,23 @@ madbhaktah, devotee of Mine; he is priyah, dear; me, to Me. Further,
 [^१_५८४]: वीप्सार्थे प्रतीत्यव्ययस्योत्पन्नशब्देनाव्ययीभावसमास इति भावः।
 
 [^२_५८४]: वस्तुतस्तु— कामाः हेतवो येषां कर्मणामिति बहुव्रीहिरत्र युक्तः। भाष्ये— कामहेतूनि इति पाठः उपलभ्यते। स चेत्थं समर्थनीयः।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who is free from wants, who is pure, clever, unconcerned, untroubled, renouncing all undertakings, he who is (thus) devoted to Me is dear to Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अनपेक्ष इति । दृष्टे श्रुतेऽपि च वस्तुनि सर्वत्र देहजीवनादावप्यसद्बुद्ध्या जीवत एव मुक्तत्वान्मोक्षेऽप्यपेक्षा न विद्यते यस्य ब्रह्मनिष्ठस्य यतेः सोऽनपेक्षः । सर्वकामानिर्मुक्त इत्यर्थः । शुचिः ऽकर्मस्वसंगमः शौचम्ऽ इति न्यायेन देहेन्द्रियादिभिरेव नतु स्वेन क्रियमाणेष्वन्नादानविसर्गादिषु दुष्टेष्वदुष्टेषु च कर्मसु कर्मण्यकर्मत्वदर्शनेन स्वस्य तैः संबन्धाभावादकर्तात्मदर्शी ब्रह्मविदेव शुचिर्निर्मलशुद्ध इत्यर्थः । दक्षः श्रुतिस्मृतीतिहासपुराणन्यायमीमांसादिसर्वशास्त्राणामध्ययन । ध्यापनतदर्थप्रकाशनानुष्ठानानुष्ठापनेषु सर्वेष्वपि च कर्मसु स्वयं बोद्धुं बोधयितुं कर्तुं कारयितुं च समर्थ इत्यर्थः । तथापि सर्वारम्भपरित्यागी आरभ्यन्त इत्यारम्भाः सर्वे च ते आरम्भाश्च सर्वारम्भाः कर्माणि लौकिकानि वैदिकलनि च सर्वाणि कर्माण्यविद्याकामसंकल्पाहंकारादिदोषप्रवर्धकत्वेन ज्ञानतत्फलप्रतिबन्धकत्वात् तानि परित्यक्तुं शीलमस्यास्तीति सर्वारम्भपरित्यागी सर्वकर्मसंन्यासीत्यर्थः । ननु विहिताचरणं धर्मस्तत्त्यागस्त्वधर्मः अधर्मे धर्मबुद्धिर्धर्मे त्वधर्मबुद्धिश्च श्रोत्रियस्य विवेकिनः संतापायैव भवति कथं धर्मं त्यक्त्वा स्वयमधर्मं कृत्वा श्रोत्रियो न संतपतीत्याशङ्कायां न । कर्मणां मोक्षं प्रत्यसाधनत्वात्समुत्पन्नज्ञानस्य प्रतिबन्धकत्वाच्च मुमुक्षोस्तत्त्यागस्य न्यायसिद्धत्वात् न्यायानुवर्तित्वाद्द्विद्वान्न तपतीत्याह—गतव्यथ इति । गता चित्तान्निर्गता व्यथा कृत्याकृत्याननुष्ठानानुष्ठानकृतः संतापो यस्य स गतव्यथः । कृत्याकृत्ययोरनात्मकर्तृकयोरकर्तात्मदर्शी ब्रह्मविन्न तपतीत्यर्थः । ऽनैनं कृताकृते तपतःऽ इति श्रुतेः । तर्हि कथं तिष्ठतीत्यत आह—उदासीन इति । आहारादौ कर्मणि युक्तेऽयुक्ते च देहेन्द्रियादिषु स्वारब्धानुरूपेण प्रवृत्तेषु सत्सु स्वयं तटस्थवदुदासीनः साक्षी भूत्वाऽविक्रियात्मना तूष्णीं तिष्ठतीत्यर्थः । एवंलक्षणो यो मद्भक्तः स मे प्रिय इत्युक्तार्थः ।  
+रागद्वेषातिरिक्तो मुक्तेः प्रतिबन्धो न कश्चिदस्ति मुमुक्षोस्ताववश्यं परिहर्तव्याविति सूचयितुं मुक्तस्य तद्राहित्यं लक्षणमित्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अनपेक्ष इति । अनपेक्षः देहेन्द्रियादिषु आत्मत्वात्मीयत्वाभिमानवैकल्येन कुत्राप्यपेक्षाऽभावात् निस्पृह इत्यर्थः । शुचिः मद्भावनोदकेन स्वान्तर्बहिर्विलसिताशुचेः क्षालितत्वात् । दक्षः प्रत्यक्परैक्यानुसंधानकबलितजामिताकत्वात् । उदासीनः मित्रामित्रेष्वपि समत्वेन पक्षपाताभावात् । गतव्यथः परैस्ताडने कृते ऽप्यविक्षिप्तचित्तत्वात् । सर्वे चारभ्यन्त इत्यारम्भाश्चेहामुत्रविजृम्भितकामकार्यकर्माणि सर्वारम्भाः, तान्परित्यक्तुं शीलमस्येति सर्वारम्भपरित्यागी । एवंविशेषणसंपन्नो यो मद्भक्तः स मे प्रियः ।  
+द्वेषहर्षादिराहित्यमपि ज्ञानिलक्षणमित्याह—
 </details>
 </details>
 
@@ -175,6 +198,11 @@ madbhaktah, devotee of Mine; he is priyah, dear; me, to Me. Further,
 अक्षरोपासकानधिकृत्यैतदुच्यते इत्यसत्। सन्निहितसम्बन्धे सति
 व्यवहितसम्बन्धप्रहणायोगात्योमद्भक्तः स मे प्रियः इत्यादिवचनाच्च।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who wants nothing, is pure, capable, indifferent, untroubled, renouncing every undertaking becomes My devotee,—he is beloved of Me.
+</details>
 </details>
 
 </div>
@@ -184,14 +212,18 @@ madbhaktah, devotee of Mine; he is priyah, dear; me, to Me. Further,
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥12.15 -- 12.20॥ यस्मादित्यादि मे प्रिया इत्यन्तम्। अनिकेतः -- इदमेव मया कर्तव्यम् इति यस्य नास्ति प्रतिज्ञा। यथाप्राप्तहेवाकितया सुखदुःखादिकमुपभुञ्ज्ञानः परमेश्वरविषयसमावेशितहृदयः सुखेनैव प्राप्नोति परमकैवल्यम् इति।  
-  
-॥ शिवम्॥
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 12.16 See Comment under 12.20
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अनपेक्षः शुचिर्दक्ष उदासीनो गतव्यथः ।  
+सर्वारम्भपरित्यागी यो मद्भक्तः स मे प्रियः ॥ १६ ॥
 </details>
 </details>
 
@@ -276,6 +308,16 @@ devoted to Me, is dear to Me.
 उदासीनः unconcerned; गतव्यथः free from pain; सर्वारम्भपरित्यागी
 renouncing all undertakings or commencements; यः who; मद्भक्तः
 My,devotee; सः he; मे to Me; प्रियः dear.CommentarY He is free from dependence. He is indifferent to the body; the senses; the objects of the senses and their mutual connections. He has external and internal purity. External purity is attained through earth and water (washing and bathing). Inner purity is attained by the eradication of likes and dislikes; lust; anger; jealousy; etc.; and through the cultivation of the virtues -- friendship (towards eals); compassion (towards those who are inferior) and complacency (towards superiors).Daksha Prompt; swift and skilful in all actions expert. He is able to decide rightly and immediately in matters that demand prompt attention and action.Udasina He who does not take up the side of a friend and the like (in a controversy) he who is indifferent to whatever happens.Gatavyathah He who is free from pain. He is not troubled even if he is beaten by a wicked man. He is not pained or afflicted by any result of any action or any happening.Sarvarambhaparityagi He habitually renounces all actions calculated to secure the objects of enjoyment; whether of this world or of the next. He has abandoned all egoistic; personal and mental initiative in all actions; mental and physical. He has merged his will in the cosmic will. He allows the divine will to work through him. He has neither preference nor personal desire and so he is swift; prompt and skilful in all actions. The divine will works through him in a dynamic manner.Such a devotee is My own Self and so he is very dear to Me.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Independent, clean, dexterous, indifferent, untroubled, and discarding all endeavours—such a devotee of Mine is dear to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+That devotee of mine, who is unconcerned, pure, assiduous, impartial, free from distress, who abandons all actions (for fruit), he is dear to me.
 </details>
 </details>
 

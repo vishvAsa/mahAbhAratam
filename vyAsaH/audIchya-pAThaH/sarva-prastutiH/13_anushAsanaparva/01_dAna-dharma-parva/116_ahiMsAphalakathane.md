@@ -29,6 +29,11 @@ title_full = "116 मांस न खानेसे लाभ और अहि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Alas, those cruel men, who, discarding diverse kinds of food, covet only flesh, are really like great Rakshasas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमे वै मानवा लोके नृशंसा मांसगृद्धिनः।  
@@ -53,6 +58,11 @@ _युधिष्ठिर कहते हैं—_ पितामह! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, they do not relish diverse kinds of cakes and diverse sorts of potherbs and various species of Khanda with juicy flavour so much as they do flesh!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -88,6 +98,11 @@ _युधिष्ठिर कहते हैं—_ पितामह! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My understanding, for this reason, becomes stupefied in this matter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -161,6 +176,11 @@ _युधिष्ठिर कहते हैं—_ पितामह! ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think, when such is the case, that, there is nothing which can compare with flesh in the matter of taste, I desire, therefore, O puissant one, to hear what the merits are of abstention from flesh, and the demerits that attach to the eating of flesh, O chief of Bharata's race. Thou art conversant with every duty. Do thou discourse to me in full agreeably to the ordinances on duty, on this subject. Do tell me what, indeed, is edible and what inedible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाबाहो यथा वदसि भारत।  
@@ -220,6 +240,13 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me, O grandsire, what is flesh, of what substances it is, the merits that attach to abstention from it, and what the demerits are that attach to the eating of flesh.'
+
+"Bhishma said, 'It is even so, O mighty-armed one, as thou sayest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वमांसं परमांसेन यो वर्धयितुमिच्छति।  
@@ -239,6 +266,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is nothing on earth that is superior to flesh in point of taste. There is nothing that is more beneficial then flesh to persons that are lean, or weak, or afflicted with disease, or addicted to sexual congress or exhausted with travel. Flesh speedily increases strength. It produces great development. There is no food, O scorcher of foes, that is superior to flesh. But, O delighter of the Kurus, the merits are great that attach to men that abstain from it. Listen to me as I discourse to thee on it. That man who wished to increase his own flesh by the flesh of another living creature is such that there is none meaner and more cruel than he. In this world there is nothing that is dearer to a creature than his life. Hence (instead of taking that valuable possession), one should show compassion to the lives of others as one does to one's own life. Without doubt, O son, flesh has its origin in the vital seed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +402,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is great demerit attaching to its eating, as, indeed, there is merit in abstaining from it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यतः सदृशं किंचिदिह लोके परत्र च।  
@@ -400,6 +437,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One does not, however, incur any fault by eating flesh sanctified according to the ordinances of the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +497,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The audition is heard that animals were created for sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभयं सर्वभूतेभ्यो यो ददाति दयापरः।  
@@ -475,6 +522,15 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They who eat flesh in any other way are said to follow the Rakshasa practice. Listen to me as I tell thee what the ordinance is that has been laid down for the Kshatriyas.
+
+They do not incur any fault by eating flesh that has been acquired by expenditure of prowess. All deer of the wilderness were dedicated to the deities and the Pitris in days of old, O king, by Agastya. Hence, the hunting of deer is not censured. There can be no hunting without risk of one's own life. There is equality of risk between the slayer and the slain. Either the animal is killed or it kills the hunter. Hence, O Bharata, even royal sages betake themselves to the practice of hunting. By such conduct they do not become stained with sin. Indeed, the practice is not regarded as sinful. There is nothing, O delighter of the Kurus, that is equal in point of merit, either here or hereafter, to the practice of compassion to all living creatures. The man of compassion has no fear. Those harmless men that are endued with compassion have both this world and the next. Persons conversant with duty say that that Religion is worthy of being called Religion which has abstention from cruelty for its indication. The man of cleansed soul should do only such acts as have compassion for their soul. That flesh which is dedicated in sacrifices performed in honour of the deities and the Pitris is called Havi (and, as such, is worthy of being eaten). That man who is devoted to compassion and who behaves with compassion towards others, has no fear to entertain from any creature. It is heard that all creatures abstain from causing any fear unto such a creature.
+
+Whether he is wounded or fallen down or prostrated or weakened or bruised, in whatever state he may be, all creatures protect him. Indeed, they do so, under all circumstances, whether he is on even or uneven ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षतं च स्खलितं चैव पतितं कृष्टमाहतम्।  
@@ -494,6 +550,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Neither snakes nor wild animals, neither Pisachas nor Rakshasas, ever slay him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +602,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When circumstances of fear arise, he becomes freed from fear who frees others from situations of fear. There has never been, nor will there ever be, a gift that is superior to the gift of life. It is certain that there is nothing dearer to oneself than one's life. Death, O Bharata, is a calamity or evil unto all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिष्टं सर्वभूतानां मरणं नाम भारत।  
@@ -586,6 +652,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the time comes for Death, a trembling of the whole frame is seen in all creatures. Enduring birth in the uterus, decrepitude and afflictions of diverse kinds, in this ocean of the world, living creatures may be seen to be continually going forward and coming back. Every creature is afflicted by death. While dwelling in the uterus, all creatures are cooked in the fluid juices, that are alkaline and sour and bitter, of urine and phlegm and faeces,--juices that produce painful sensations and are difficult to bear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गर्भवासेषु पच्यन्ते क्षाराम्लकटुकै रसैः।  
@@ -605,6 +676,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There in the uterus, they have to dwell in a state of helplessness and are even repeatedly torn and pierced. They that are covetous of meat are seen to be repeatedly cooked in the uterus in such a state of helplessness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +708,13 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Attaining to diverse kinds of birth, they are cooked in the hell called Kumbhipaka.
+
+They are assailed and slain, and in this way have to travel repeatedly. There is nothing so dear to one as one's life when one comes to this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुम्भीपाके च पच्यन्ते तां तां योनिमुपागताः।  
@@ -651,6 +734,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hence, a person of cleansed soul should be compassionate to all living creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +760,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man, O king, who abstains from every kind of meat from his birth, without doubt, acquires a large space in Heaven, They who eat the flesh of animals who are desirous of life, are themselves eaten by the animals they eat, without doubt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमांसानि यो राजन् यावज्जीवं न भक्षयेत्।  
@@ -692,6 +785,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this is my opinion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये भक्षयन्ति मांसानि भूतानां जीवितैषिणाम्।  
@@ -711,6 +809,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Since he hath eaten me, I shall eat him in return,--even this, O Bharata, constitutes the character as Mansa of Mansa. The slayer is always slain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +846,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After him the eater meets with the same fate. He who acts with hostility towards another (in this life) becomes the victim of similar acts done by that other. Whatever acts one does in whatever bodies, one has to suffer the consequences thereof in those bodies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घातको वध्यते नित्यं तथा वध्यति भक्षिता।  
@@ -768,6 +876,13 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Abstention from cruelty is the highest Religion. Abstention from cruelty is the highest self-control. Abstention from cruelty is the highest gift. Abstention from cruelty is the highest penance. Abstention from cruelty is the highest sacrifice. Abstention from cruelty is the highest puissance. Abstention from cruelty is the highest friend. Abstention from cruelty is the highest happiness. Abstention from cruelty is the highest truth. Abstention from cruelty is the highest Sruti.
+
+Gifts made in all sacrifices, ablutions performed in all sacred waters, and the merit that one acquires from making all kinds of gifts mentioned in the scriptures,--all these do not come up to abstention from cruelty (in point of the merit that attaches to it).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +924,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The penances of a man that abstains from cruelty are inexhaustible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंसा परमो यज्ञस्तथाहिंसा परं फलम्।  
@@ -849,6 +969,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man that abstains from cruelty is regarded as always performing sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंस्रस्य तपोऽक्षय्यमहिंस्रो यजते सदा।  
@@ -874,6 +999,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man that abstains from cruelty is the father and mother of all creatures. Even these, O chief of Kuru's race, are some of the merits of abstention from cruelty. Altogether, the merits that attach to it are so many that they are incapable of being exhausted even if one were to speak for a hundred years."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -75,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Vaisampayana said, 'Having issued forth from the city, the dauntless son of Virata addressed his charioteer, saying, 'Proceed whither the Kurus are.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तांश्चोदयामास सदश्वान् पाण्डुनन्दनः ।  
@@ -96,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Defeating the assembled Kurus who have come hither from desire of victory, and quickly rescuing my kine from them. I will return to the capital.' At these words of the prince, the son of Pandu urged those excellent steeds. And endued with the speed of the wind and decked with necklaces of gold, those steeds, urged by that lion among men, seemed to fly through the air. And they had not proceeded far when those smiters of foes, Dhananjaya and the son of Matsya, sighted the army of the powerful Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातिदूरमथो गत्वा मत्स्यपुत्रधनंजयौ ।  
@@ -115,6 +125,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And proceeding towards the cemetary, they came upon the Kurus and beheld their army arrayed in order of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +157,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that large army of theirs looked like the vast sea or a forest of innumerable trees moving through the sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदनीकं महत् तेषां विबभौ सागरोपमम्।  
@@ -167,6 +187,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then was seen, O best among the Kurus, the dust raised by that moving army which reached the sky and obstructed the sight of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददृशे पार्थिवो रेणुर्जनितस्तेन सर्पता।  
@@ -176,6 +201,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुश्रेष्ठ जनमेजय! कौरव-सेनाके चलनेसे ऊपर उठी हुई धरतीकी धूल अन्तरिक्षको छूती-सी दिखायी देती थी। उसके कारण समस्त प्राणियोंकी दृष्टिका लोप-सा हो गया था—किसीको कुछ सूझ नहीं पड़ता था॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ददृशे पार्थिवो रेणुः इत्यत्र पार्थिवः पृथिवीसम्बन्धी रेणुः तेन सैन्येन ।
 </details>
 </details>
 
@@ -188,6 +218,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding that mighty host abounding in elephants, horses and chariots, and protected by Karna and Duryodhana and Kripa and Santanu's son, and that intelligent and great bowman Drona, with his son (Aswatthaman), the son of Virata, agitated with fear and the bristles on his body standing on their ends, thus spake unto Partha, 'I dare not fight with the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +256,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+See, the bristles on my body have stood on their ends.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नोत्सहे कुरुभिर्योद्‌धुं रोमहर्षं हि पश्य मे।  
@@ -246,6 +286,11 @@ _उत्तर बोला—_ बृहन्नले! मुझमें �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am incapable of battling with this countless host of the Kurus, abounding in the heroic warriors, that are extremely fierce and difficult of being vanquished even by the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतियोद्‌धुं न शक्ष्यामि कुरुसैन्यमनन्तकम्।  
@@ -265,6 +310,11 @@ _उत्तर बोला—_ बृहन्नले! मुझमें �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not venture to penetrate into the army of the Bharatas consisting of terrible bowmen and abounding in horses and elephants and cars and footsoldiers and banners.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +342,11 @@ _उत्तर बोला—_ बृहन्नले! मुझमें �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My mind is too much perturbed by the very sight of the foe on the field of battle on which stand Drona and Bhishma, and Kripa, and Karna, and Vivingsati, and Aswatthaman and Vikarna, and Saumadatti, and Vahlika, and the heroic king Duryodhana also--that foremost of car-warriors, and many other splendid bowmen, all skilled in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +405,13 @@ _उत्तर बोला—_ बृहन्नले! मुझमें �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My hairs have stood on their ends, and I am fainting with fear at the very sight of these smiters, the Kurus arrayed in order of battle.' [^g4_4_38_1_n1]
+
+[^g4_4_38_1_n1]: This sloka is not correctly printed in any of the texts that I have seen. The Burdwan Pandits read tat-samim. This I think, is correct, but then asasada in the singular when the other verbs are all dual seems to be correct. The poet must have used some other verb in the dual for asasada.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +476,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'And the low-minded and foolish Uttara out of folly alone, began to bewail (his fate) in the presence of the high-spirited (Arjuna) disguised (as his charioteer) in these words, 'My father hath gone out to meet the Trigartas taking with him his whole army, leaving me in the empty city.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +571,11 @@ _बृहन्नलाने कहा—_ राजकुमार! तु�
 
 आमिषं मांसं तत्र यथा गृध्राः पतन्ति तत्तुल्यानां गोलुब्धानाम् । पृथिव्यां निमित्तभूतायाम् । एतेनाग्रे भाविसङ्ग्रामेष्वपि त्वां नेष्यामीत्युक्तम् ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मध्यमामिषगृध्राणाम् इत्यत्र आमिषगृध्राणां ऽगृधु आकाङ्क्षायाम्ऽ इति धातोः शत्रूणामामिषाकाङ्क्षिणाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -539,6 +611,13 @@ _बृहन्नलाने कहा—_ राजकुमार! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There are no troops to assist me. Alone and a mere boy who has not undergone much exercise in arms, I am unable to encounter these innumerable warriors and all skilled in weapons. Do thou, therefore, O Vrihannala, cease to advance!'
+
+"Vrihannala said, 'Why dost thou look so pale through fear and enhance the joy of thy foes? As yet thou hast done nothing on the field of battle with the enemy. It was thou that hadst ordered me, saying, Take me towards the Kauravas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चेद् विजित्य गास्तास्त्वं गृहान् वै प्रतियास्यसि।  
@@ -549,6 +628,11 @@ _बृहन्नलाने कहा—_ राजकुमार! तु�
 
 यदि उन गौओंको बिना जीते ही तुम घर लौटोगे, तो वीर पुरुष तुम्हारी हँसी उड़ायेंगे और यत्र-तत्र स्त्रियाँ और पुरुष एकत्र हो तुम्हारा उपहास करेंगे॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कोऽयं धावत्यसङ्गेन इत्यत्र असङ्गेन युद्धादिप्रसङ्गाभावेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -558,6 +642,11 @@ _बृहन्नलाने कहा—_ राजकुमार! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will, therefore, take thee, thither where those innumerable flags are.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +658,15 @@ _बृहन्नलाने कहा—_ राजकुमार! तु�
 
 मैं भी सैरन्ध्रीके द्वारा सारथ्यके कार्यमें कुशल बतायी गयी हूँ, अतः अब गौओंको जीतकर वापस लिये बिना मैं नगरमें नहीं जा सकूँगी॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किञ्चित्तस्य यथा पुंस इत्यत्र किञ्चित् शीलम् ।
+
+मतौ शुक्राङ्गिरोपम इत्यत्र मतौ बुद्धौ ।
+
+किं विचारणया कार्यम् इत्यत्र एतेन पूर्वं गतेनोत्तरकुमारेण, अनु अनन्तरं सृतेन गतेन सारथिना च निमित्तेन विचारणया किं कार्यम् । पलायमानयोर्विचारः किमिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -578,6 +676,11 @@ _बृहन्नलाने कहा—_ राजकुमार! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will certainly take thee, O mighty-armed one, into the midst of the hostile Kurus, prepared to fight as they are for the kine like hawks for meat. I would do this, even if I regarded them to have come hither for battling for a much higher stake such as the sovereignty of the earth. Having, at the time of setting out, talked before both men and women so highly of thy manliness, why wouldst thou desist from the fight? If thou shouldst return home without recapturing the kine, brave men and even women, when they meet together, will laugh at thee (in derision). As regards myself, I cannot return to the city without having rescued the kine, applauded as I have been so highly by the Sairindhri in respect of my skill in driving cars. It is for those praises by the Sairindhri and for those words of thine also (that I have come). Why should I not, therefore, give battle to the Kurus? (As regards thyself), be thou still.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +708,11 @@ _बृहन्नलाने कहा—_ राजकुमार! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Uttara said, 'Let the Kurus rob the Matsyas off all their wealth. Let men and women, O Vrihannala, laugh at me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +765,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let my kine perish, let the city be a desert. Let me stand exposed before my father. Still there is no need of battle.'
+
+"Vaisampayana continued, 'Saying this, that much affrighted prince decked in ear-ring jumped down from his car, and throwing down his bow and arrows began to flee, sacrificing honour and pride. Vrihannala, however, exclaimed, 'This is not the practice of the brave, this flight of a Kshatriya from the field of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +826,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even death in battle is better than flight from fear.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क एष वेषसंच्छन्नो भस्मन्येव हुताशनः।  
@@ -732,6 +852,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said this, Dhananjaya, the son of Kunti, coming down from that excellent car ran after that prince thus running away, his own long braid and pure red garments fluttering in the air. And some soldiers, not knowing that it was Arjuna who was thus running with his braid fluttering in the air, burst out into laughter at the sight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सारूप्यमर्जुनस्येव क्लीबरूपं बिभर्ति च।  
@@ -742,6 +867,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘इसका स्वरूप तो अर्जुनसे मिलता-जुलता है; किंतु वेषभूषा इसने नपुंसकों-जैसी बना रखी है। देखो न, वही अर्जुन-जैसा सिर है, वैसी ही ग्रीवा है, वे ही परिघ-जैसी मोटी भुजाएँ हैं और उन्हींके समान इसकी चाल-ढाल है; अतः यह अर्जुनके सिवा दूसरा कोई नहीं है॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नटे वैतच्छिरोग्रीवम् इत्यत्र शिरश्च ग्रीवा च शिरोग्रीवम् एतस्य शिरोग्रीवं नटे वा नटे यथा तथाऽस्ति ।
+
+एकोऽस्माननुयात्येष इत्यत्र पृष्ठतो गन्तुरर्जुनस्य धैर्याएद्रेकं दृष्ट्वा, तस्य शिखां गृहीत्वा युद्धायोयास्यतीति भावेन अस्माननुयातीत्युक्तम् ।
 </details>
 </details>
 
@@ -773,6 +905,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding him thus running, the Kurus began to argue, 'Who is this person, thus disguised like fire concealed in ashes?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकः पुत्रो विराटस्य शून्ये संनिहितः पुरे।  
@@ -792,6 +929,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is partly a man and partly a woman. Although bearing a neuter form, he yet resembleth Arjuna. His are the same head and neck, and his the same arms like unto a couple of maces.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -823,6 +965,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 ‘मालूम होता है, हमलोगोंको देखकर यह बहुत डर गया है; इसीलिये भागा जाता है और ये अर्जुन अवश्य ही उस भागते हुए राजकुमारको पकड़ लाना चाहते हैं’॥३८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स नो मनो ध्वजान् इत्यत्र नः मनः धैर्ययुक्तं मनः, ध्वजांश्च दृष्ट्वेति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -838,6 +985,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this one's gait also is like unto his.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -876,6 +1028,13 @@ _वैशम्पायनजी कहते हैं—_ भारत! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He can be none else than Dhananjaya. As Indra is among the celestials, so Dhananjaya is among men. Who else in this world than Dhananjaya, would alone come against us? Virata left a single son of his in the empty city. He hath come out from childishness and not from true heroism. It is Uttara who must have come out of the city, having, without doubt, made as a charioteer Arjuna, the son of Pritha, now living in disguise. It seems that he is now flying away in panic at sight of our army. And without doubt Dhananjaya runneth after him to bring him back.'
+
+"Vaisampayana continued, 'Beholding the disguised son of Pandu, the Kauravas, O Bharata, began to indulge in these surmises, but they could not come to any definite conclusion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (दुर्योधन उवाचेदं सैनिकान् रथसत्तमान्॥  
@@ -895,6 +1054,15 @@ _वैशम्पायनजी कहते हैं—_ भारत! इ�
 
 उस समय दुर्योधनने रथियोंमें श्रेष्ठ समस्त सैनिकोंसे इस प्रकार कहा—‘अर्जुन, श्रीकृष्ण, बलराम और प्रद्युम्न भी संग्रामभूमिमें हमलोगोंका सामना नहीं कर सकते। यदि कोई दूसरा मनुष्य ही हीजड़ेका रूप धारण करके इन गौओंके स्थानपर आयेगा, तो मैं उसे अपने तीखे बाणोंसे घायल करके धरतीपर सुला दूँगा। यह उपर्युक्त वीरोंमेंसे ही कोई एक हो, तो भी अकेला समस्त कौरवोंके साथ कैसे युद्ध कर सकता है?’ उधर ‘यह अर्जुन ही तो नहीं है? नहीं, वे नहीं जान पड़ते।’ इस प्रकार आपसमें मन्त्रणा करते हुए समस्त कौरव महारथी अर्जुनके विषयमें कोई निश्चय नहीं कर पाते थे। कई एक कहने लगे कि ‘अर्जुनकी शक्ति महान् है। उनका पराक्रम इन्द्रके समान है। वे दृढ़तापूर्वक शत्रुओंका वेधन करनेवाले हैं। यदि वे ही आज युद्ध करनेके लिये आ रहे हैं, तब तो समस्त सैनिकोंका जीवन संशयमें पड़ गया।’ वे इस मनुष्यको वहाँ अर्जुनसे भिन्न भी नहीं निश्चित कर पाते थे॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इति स्म वक्ष्यमाणप्रकारेण ।
+
+संशयितं बलम् इत्यत्र संशयितं संशयोपेतम् ।
+
+सङ्गच्छामि पदान्यस्य इत्यत्र यः स उत्तरः भीतः पलायति अस्य पदानि न सङ्गच्छामि नानुसरामि । सः अर्जुनः उत्तरं सारथिं कृत्वा स च स्वयं च समायाताम् । ॥ इति षट्त्रिंशोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -904,6 +1072,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, Dhananjaya, hastily pursuing the retreating Uttara, seized him by the hair within a hundred steps.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -931,6 +1104,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seized by Arjuna, the son of Virata began to lament most woefully like one in great affliction, and said, 'Listen, O good Vrihannala, O thou of handsome waist.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -977,6 +1155,11 @@ _उत्तर बोला—_ सुन्दर कटिवाली क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Turn thou quickly the course of the car. He that liveth meeteth with prosperity. I will give thee a hundred coins of pure gold and eight lapis lazuli of great brightness set with gold, and one chariot furnished with a golden flag-staff and drawn by excellent steeds, and also ten elephants of infuriate prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शातकुम्भस्य शुद्धस्य शतं निष्कान् ददामि ते।  
@@ -996,6 +1179,11 @@ _उत्तर बोला—_ सुन्दर कटिवाली क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, O Vrihannala, set me free.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1043,6 +1231,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed, that tiger among men laughingly dragged Uttara who was almost deprived of his senses and who was uttering these words of lamentation towards the car. And the son of Pritha then addressed the affrighted prince who had nearly lost his senses, saying, 'If, O chastiser of foes, thou dost not venture to fight with enemy, come thou and hold the reins of the steeds as I fight with the foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनमब्रवीत् पार्थो भयार्तं नष्टचेतसम्।  
@@ -1064,6 +1257,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Protected by the might of my arms, penetrate thou yon formidable and invincible array of cars guarded by heroic and mighty warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयाह्येतद् रथानीकं मद्बाहुबलरक्षितः ।  
@@ -1083,6 +1281,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fear not, O chastiser of foes, thou art a Kshatriya and the foremost of royal princess. Why dost thou, O tiger among men, succumb in the midst of the foe?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1104,6 +1307,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall surely fight with the Kurus and recover the kine, penetrating into this formidable and inaccessible array of cars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं वै कुरुभिर्योत्स्ये विजेष्यामि च ते पशून्।  
@@ -1122,6 +1330,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Be thou my charioteer, O best of men, I will fight with the Kurus.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1143,6 +1356,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus speaking unto Uttara, the son of Virata, Vibhatsu, heretofore unconquered in battle, for a while comforted him. And then the son of Pritha, that foremost of smiters, raised on the car that fainting and reluctant prince stricken with fear!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

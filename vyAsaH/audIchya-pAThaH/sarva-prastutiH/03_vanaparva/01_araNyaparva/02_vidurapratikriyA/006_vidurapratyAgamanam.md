@@ -33,6 +33,11 @@ title_full = "006 धृतराष्ट्रका संजयको भे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'O king, after Vidura had gone to the abode of the Pandavas, Dhritarashtra, O Bharata, of profound wisdom, repented of his action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते तु विदुरे राजन्नाश्रमं पाण्डवान् प्रति।  
@@ -57,6 +62,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thinking of the great intelligence of Vidura in matters connected with both war and peace, and also of the aggrandisement of the Pandavas in the future, Dhritarashtra, pained at the recollection of Vidura, having approached the door of the hall of state fell down senseless in the presence of the monarchs (in waiting) And regaining consciousness, the king rose from the ground and thus addressed Sanjaya standing by, 'My brother and friend is even like the god of justice himself!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 विदुरस्मारमोहितः स्मरः कामः तस्मात्केनचित्प्रतिबद्धादुत्पन्नो द्वेषः स्मार इत्युच्यते । विदुरद्वेषेण मम नाशो भविष्यतीति चिन्तया मोहं प्राप्त इत्यर्थः स्नेहेत्यपपाठः ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विदुरस्मारमोहित इत्यत्र स्मारः स्मरणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -113,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Recollecting him today, my heart burneth in grief! Go, bring unto me without delay my brother well-versed in morality!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +179,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saying this, the monarch wept bitterly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमानयस्व धर्मज्ञं मम भ्रातरमाशु वै।  
@@ -179,6 +204,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And burning in repentance, and overwhelmed with sorrow at the recollection of Vidura, the king, from brotherly affection, again addressed Sanjaya saying, 'O Sanjaya, go thou and ascertain whether my brother, expelled by my wretched self through anger, liveth still! That wise brother of mine of immeasurable intelligence hath never been guilty of even the slightest transgression, but, on the other hand, he it is who hath come by grievous wrong at my hands! Seek him, O wise one, and bring him hither; else, O Sanjaya, I will lay down my life!"
+
+"Vaisampayana continued, 'Hearing these words of the king, Sanjaya expressed his approbation, and saying 'So be it,' went in the direction of the Kamyaka woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्चात्तापाभिसंतप्तो विदुरस्मारमोहितः ।  
@@ -188,6 +220,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज धृतराष्ट्र विदुरकी याद आनेसे मोहित हो पश्चात्तापसे खिन्न हो उठे और भ्रातृस्नेहवश संजयसे पुनः इस प्रकार बोले—॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+निकृतः ऽनिकृतः स्याद्विप्रकृतःऽ इत्यभिधानात् अपकृतः, निरस्त इति यावत् ।
 </details>
 </details>
 
@@ -239,6 +276,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 व्यलीकम् अप्रियम् ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+व्यलीकं कृतपूर्वम् इत्यत्र ऽअलीकं त्वप्रियेऽनृतम्ऽ इत्यभिधानात् व्यलीकं अप्रियम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -273,6 +315,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And arriving without loss of time at the forest where the sons of Pandu dwelt, he beheld Yudhishthira clad in deer-skin, seated with Vidura, in the midst of Brahmanas by thousands and guarded by his brothers, even like Purandara in the midst of the celestials!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा राज्ञस्तमनुमान्य च।  
@@ -301,6 +348,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And approaching Yudhishthira, Sanjaya worshipped him duly and was received with due respect by Bhima and Arjuna and the twins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +384,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 राजा युधिष्ठिरके कुशल-प्रश्न करनेके पश्चात् जब संजय सुखपूर्वक बैठ गया, तब अपने आनेका कारण बताते हुए उसने इस प्रकार कहा॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शशंसागमने हेतुम् इत्यत्र आगमने हेतुं धृतराष्ट्रं पाण्डवदर्शनाख्यमहाफललभात् शशंस ऽशंस स्तुतौऽ इति धातोः अस्तौषीत् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -347,6 +404,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Yudhishthira made the usual enquiries about his welfare and when he had been seated at his ease, he disclosed the reason of his visit, in these words, 'King Dhritarashtra, the son of Amvika, hath, O Kshatta! remembered thee! Returning unto him without loss of time, do thou revive the king!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा स्मरति ते क्षत्तर्धृतराष्ट्रोऽम्बिकासुतः।  
@@ -357,6 +419,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 _संजयने कहा—_ विदुरजी! अम्बिकानन्दन महाराज धृतराष्ट्र आपको स्मरण करते हैं। आप जल्दी चलकर उनसे मिलिये और उन्हें जीवनदान दीजिये॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्म एव वेतनं जीवनोपायो येषां ते धर्मवेतनाः । दीनानुपातिन इत्यत्र दीनाननुसृत्य पतन्तीति दीनानुपातिनः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -366,6 +433,11 @@ _संजयने कहा—_ विदुरजी! अम्बिका�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O thou best of men, with the permission of these Kuru princes--these foremost of men--it behoveth thee, at the command of that lion among kings, to return unto him!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +466,11 @@ _संजयने कहा—_ विदुरजी! अम्बिका�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, 'Thus addressed by Sanjaya, the intelligent Vidura, ever attached to his relatives, with the permission of Yudhishthira returned to the city named after the elephant. And after he had approached the king, Dhritarashtra of great energy, the son of Amvika, addressed him, saying, 'From my good luck alone, O Vidura, thou, O sinless one, of conversant with morality, hast come here remembering me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु विदुरो धीमान् स्वजनवल्लभः।  
@@ -420,6 +497,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O thou bull of the Bharata race, in thy absence I was beholding myself, sleepless through the day and the night, as one that hath been lost on earth!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +534,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king then took Vidura on his lap and smelt his head, and said, 'Forgive me, O sinless one, the words in which thou wert addressed by me!' And Vidura said, 'O king, I have forgiven thee. Thou art my superior, worthy of the highest reverence!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽङ्कमानीय विदुरं मूर्धन्याघ्राय चैव ह।  
@@ -478,6 +565,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here am I, having come back, eagerly wishing to behold thee! All virtuous men, O tiger among men, are (instinctively) partial towards those that are distressed! This, O king, is scarcely the result of deliberation! (My partiality to the Pandavas proceedeth from this cause)!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -506,6 +598,11 @@ _विदुरने कहा—_ राजन्! मैंने तो स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, thy sons are as dear to me as the sons of Pandu, but as the latter are now in distress, my heart yearneth after them!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डोः सुता यादृशा मे तादृशास्तव भारत।  
@@ -530,6 +627,11 @@ _विदुरने कहा—_ राजन्! मैंने तो स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'And addressing each other thus in apologetic speeches, the two illustrious brothers, Vidura and Dhritarashtra, felt themselves greatly happy!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

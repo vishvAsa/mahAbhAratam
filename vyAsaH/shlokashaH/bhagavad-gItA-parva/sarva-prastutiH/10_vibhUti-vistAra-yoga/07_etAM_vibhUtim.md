@@ -40,6 +40,11 @@ title = "07 एतां विभूतिम्"
 
 10.7 'Supernal manifestation' is the glory (Vibhuti) of the Lord. He who in truth knows this supernal manifestation that all origination, sustentation and activity depend on Me, and also that Yoga of Mine which is in the form of auspicious attributes antagonistic to all that is evil - such a person becomes united with the Yoga or Bhakti of an unshakable nature. Of this, there is no doubt. The meaning is: You yourself will see that the knowledge concerning the supernal manifestation and auspicious attributes of Mine will increase devotion. Sri Krsna now shows that the growth of devotion is of the form of the development of knowledge of His supreme state.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso comprehends the truths of My vibhūti and yoga, will be linked in steady (bhakti-) yoga. No doubt is there about this.'
+</details>
 </details>
 
 </div>
@@ -117,6 +122,7 @@ kind of unwavering Yoga does he become endued; This is being answered:
 कश्चित्।
 </details>
 
+
 <details><summary>रामरायः - ७</summary>
 
 एतामिति। विस्तारं जगद्रूपमिति भावः। आत्मनो मम घटनं सङ्घटनम् , पितृपितामहादिरूपेण प्रजानां जगति कल्पनमिति यावत्। किं तत् सामर्थ्यम्? अत आह— सर्वज्ञत्वमिति। ननु योगसामर्थ्ये कथं योगशब्दप्रवृत्तिः? अत आह— योगजमिति। उच्यते लक्षणयेति शेषः। कोऽसौ योगः? अत आह— सम्यगिति। सम्यग्दर्शनम् ‘अहं ब्रह्मे’ति ज्ञानम् , तस्य स्थैर्यं दृढता, तदेव लक्षणं स्वरूपं यस्य, तेन तथोक्तेन। ‘अहं ब्रह्मे’त्याकारकदृढज्ञानमेव योगः, तेन युज्यते युक्तो भवति। 
@@ -128,6 +134,25 @@ kind of unwavering Yoga does he become endued; This is being answered:
 अस्मिन्नर्थे ईश्वरतत्त्वज्ञानाद् ‘ब्रह्माहम्’ इति सम्यग्दर्शनस्थैर्यं भवतीत्युक्तार्थे, संशयो नास्ति, ईश्वरेण मयैव साक्षादुक्तत्वादिति भावः। 
 
 यत्तु रामानुजः— ‘विभूतिमैश्वर्यं, योगं कल्याणगुणगणं, योगेन भक्तियोगेन’ इति, तन्मन्दम् ; ईश्वरे तदैश्वर्याद्यनभिज्ञस्यापि भक्तियोगदर्शनात्। तदभिज्ञस्य तस्मिन् भक्तियोगोत्पत्तेर्लोकत एव सिद्धत्वेन वचनस्य व्यर्थत्वाच्च। राजगतैश्वर्यादिगुणाभिज्ञा हि राजानं भजन्ते। योगशब्दस्य कल्याणगुणार्थप्रतिपादनमपि लोकशास्त्रविरुद्धम्॥७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who knows in truth this glory and power of Mine is endowed with unshaken Yoga; there is no doubt of it.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एतामिति । मम निर्विशेषस्यैव परस्य ब्रह्मणः एतां प्रतिपादितां विभूतिं मायया विविधाकारेण भवनं विभूतिस्तां सर्वात्मतां योगं च मायायोगजमैश्वर्यं सृष्टिस्थित्यदनप्रवेशनियमननिग्रहानुग्रहादिसामर्थ्यं चैतत्सर्वं तत्त्वतो याथार्थ्येन यो विचक्षणः शास्त्राचार्योपदेशजन्यविवेकविज्ञानेन वेत्ति नेदं जगत्किंतु परमात्मनः स्वरूपमेवेति सर्वं मत्स्वरूपत्वेन मामेव बन्धमोक्षयोः सर्वस्य च कारणत्वेन सम्यग्विजानाति स मुमुक्षुरविकम्पेन विकम्पो विकल्पस्तद्रहितेन योगेन मद्बुपास्तियोगेन युज्यते युक्तो भवति । मोक्षेच्छया सर्वत्र विरक्तो भूत्वा श्रद्धाभक्तिभ्यां वासुदेवः सर्वमिति सर्वत्र मद्बुद्ध्या मामेवोपास्ते नात्र संशयः । मुमुक्षुः सर्वं संन्यस्य श्रवणादिनिष्ठया मामेवोपास्त इत्यत्र संशयो न कर्तव्य इत्यर्थः ।  
+तस्य वस्तुतत्त्वनिश्चयप्रकारं चोपास्तिं च विस्पष्टयति—  
+एतां यथोक्तां विभूतिं महत्त्वविस्तारं योगं च सृष्टिस्थितिलयप्रवेशनियमनादिक्रियासामर्थ्यं च सर्वं मम निर्विशेषस्याविक्रियस्य परस्य ब्रह्मणो माययैव नतु वस्तुतोऽस्तीति तत्त्वतो यथाभूतार्थदर्शनेन यो ब्रह्मविद्यतिः सद्गुरुप्रसादलब्धात्मविज्ञानो वेत्ति सर्वमिदं मायिकं मिथ्यैवेति विजानाति स ब्रह्मविदविकम्पेन विकम्पो विक्षेपस्तद्रहितेन ब्रह्मात्मैकत्वविज्ञानदार्ढ्याद्विकल्पनर्मुक्तेन योगेन सम्यग्दर्शनलक्षणेन युज्यते देहादावात्मभावमुत्सृज्य ब्रह्मैवाहमिति ब्रह्मण्ये-  
+ऽमय्येव सकलं जातं मयि सर्वं प्रतिष्ठितम्ऽ इत्यादिश्रुतिप्रसिद्धं ब्रह्मात्मैकत्वविज्ञाननिष्ठावतामनुभवमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एतामिति । एतां यथोक्तलक्षणा मन्त्र्यादिरूपां मद्विभूतिं मत्सार्वात्मकतां योगमघटितघटनाचातुर्यरक्षणं पारमैश्वर्यं च भक्तपूगस्वपदप्राप्त्युपायभूतमेतत्सर्वं मायामात्रम् , परमार्थतः स्वभिन्नविभूतियोगयोरभावादिति तत्त्वतो यो वेत्ति जानाति, सो ऽयमविकम्पेनाप्रचलितेन ब्रह्मात्मैक्यज्ञानयोगेन युज्यते, सकलज्ञानस्य निष्कलज्ञानहेतुत्वात् । अत्रास्मिन्नर्थे संशयो नास्तीत्यर्थः ।  
+पूर्वोक्तसकलनिष्ठातो निष्कलनिष्ठा भवतीत्याह—अहमिति चतुर्भिः ।
 </details>
 </details>
 
@@ -145,6 +170,11 @@ kind of unwavering Yoga does he become endued; This is being answered:
 
 ॥10.7॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This Vibhuti and Yoga of Mine, he who truly understandeth becomes endowed with unperturbed contemplation; of this there is no doubt.
+</details>
 </details>
 
 </div>
@@ -154,12 +184,29 @@ kind of unwavering Yoga does he become endued; This is being answered:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.6 -- 10.11॥ महर्षय इत्यादि भास्वता इत्यन्तम्। परस्परबोधनया अन्योन्यबोधस्फारसंक्रमणात् सर्व एव हि प्रमातारः एक ईश्वर इति विततव्याप्त्या +++(S;;N वितत्य व्याप्त्या)+++ सुखेनैव सर्वशक्तिकसर्वगतस्वात्मरूपताधिगमेन +++(S -- ताधिशयनेन अधिगमेन)+++ माहेश्वर्यमेषामिति भावः +++(After इति भावः ;N add तेषां सततयुक्तानाम् इत्यतः प्रभृति अध्यायान्ता टीका उट्टङ्किता युगपद्धि वेद्या। तेषामेव अनु च अर्जुनप्रश्नपद्यानि षट् उल्लिखति। श्रीभगवान् अथवा बहुना इति पर्यन्तानि पद्यानि 23,वक्ति॥ These sentences are obviously of some copyist. It is to be noted however that the Mss. generally contain seven (not six)+++ verses of Arjuna and then 24 +++(not 23)+++ verses of the hagavan) ।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.7 See Comment under 10.11
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एतां विभूतिं योगं च मम यो वेत्ति तत्त्वतः ।  
+सोऽविकम्पेन योगेन युज्यते नात्र संशयः ॥ ७ ॥
+
+एतां यथोक्तां विभूतिं जगत्कर्तृत्वादिरूपमैश्वर्यं, तथा  
+योगं नानाभावप्रपञ्चावभासनरूपकर्तृत्वादिसंबन्धेऽपि  
+अद्वयचिन्मात्रस्वभावाप्रच्युतिलक्षणमत्यद्भुतमनन्यसाधा-  
+रणं समाधिं मम यः तत्त्वतः परमार्थतो वेत्ति जानाति, सः  
+मदीयेनैव अविकम्पेन सर्वदानिरूपप्लवेन योगेन समाधिना युज्यते  
+संबध्यते । न अत्र अर्थे कश्चित् संदेहः संभवति यतो  
+मदनुग्रहाविर्भूतसम्यग्ज्ञानतया ममैव एकस्य तत्त्वस्य  
+जगल्लक्षणं विभवं सम्यग् यो विभावयति, स  
+मत्स्वरूपसमाविष्टत्वात् मदीयेन समाधिना संबध्यते, इति कोऽत्र  
+संशयस्य अवकाशः ॥ ७ ॥
 </details>
 </details>
 
@@ -235,6 +282,16 @@ there is no doubt about it.
 Commentary Knowledge of the glory of the Lord is really conducive to Yoga. He who knows in essence the immanent pervading power of the Lord by which He causes the manifestations; and His diverse manifestations
 (Vibhutis); unites with Him in firm unalterable Yoga and attains eternal bliss and perfect harmony. From the ant to the Creator there is nothing except the Lord. He who knows in reality this extensive manifestation of the Lord and His Yoga (Yoga here stands for what is born of Yoga; viz.;
 infinite Yogic powers as well as omniscience); is endowed with firm unwavering Yoga. He lives in the Eternal and is endowed with the highest knowledge of the Self. He who has realised this Truth is free from the superiority and inferiority complexes. There i real awakening of wisdom in him. He will behold the Lord in all beings and all beings in the Lord. He will never hate any creature on this earth. This is a rare living cosmic experience. The Yogi realises that the Lord and His manifestations are one. He attains the supreme goal and is absorbed in Him through his wholehearted devotion. He is perfectly aware of his oneness with the Supreme by My divine Yoga.He can keep his balance of mind now in whatever environments and circumstances he is placed and can do any action without losing his consciousness of oneness or identity with the Supreme Self. (Cf.VII.25IX.5XI.8)What is that unshaken Yoga with which they are endowedThe answer follows.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who knows in truth this glory and power of Mine, attains unflinching Yoga; there is no doubt about this.
+</details>
+
+<details><summary>Telang</summary>
+
+Whoever correctly knows these powers and emanations of mine, becomes possessed of devotion free from indecision; of this (there is) no doubt.
 </details>
 </details>
 

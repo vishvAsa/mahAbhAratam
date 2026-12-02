@@ -36,6 +36,13 @@ title_full = "140 पाण्डवोंके प्रति पुरवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Jatugriha Parva)
+
+"Vaisampayana said, 'Then the son of Suvala (Sakuni), king Duryodhana, Duhsasana and Kama, in consultation with one another, formed an evil conspiracy. With the sanction of Dhritarashtra, the king of the Kurus, they resolved to burn to death Kunti and her (five) sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुबलपुत्रस्तु राजा दुर्योधनश्च ह।  
@@ -64,6 +71,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But that wise Vidura, capable of reading the heart by external signs, ascertained the intention of these wicked persons by observing their countenances alone. Then the sinless Vidura, of soul enlightened by true knowledge, and devoted to the good of the Pandavas, came to the conclusion that Kunti with her children should fly away from her foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +156,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And providing for that purpose a boat strong enough to withstand both wind and wave, he addressed Kunti and said, 'This Dhritarashtra hath been born for destroying the fame and offspring of the (Kuru) race. Of wicked soul, he is about to cast off eternal virtue. O blessed one, I have kept ready on the stream a boat capable of withstanding both wind and wave. Escape by it with thy children from the net that death hath spread around you.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष जातः कुलस्यास्य कीर्तिवंशप्रणाशनः।  
@@ -171,6 +188,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words, the illustrious Kunti was deeply grieved, and with her children, O bull of Bharata's race, stepped into the boat and went over the Ganges.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा व्यथिता कुन्ती पुत्रैः सह यशस्विनी।  
@@ -196,6 +218,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then leaving the boat according to the advice of Vidura, the Pandavas took with them the wealth that had been given to them (while at Varanavata) by their enemies and safely entered the deep woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विदुरवाक्येन नावं विक्षिप्य पाण्डवाः।  
@@ -220,6 +247,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the house of lac, however, that had been prepared for the destruction of the Pandavas, an innocent Nishada woman who had come there for some purpose, was, with her children burnt to death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +279,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that worst of Mlechchhas, the wretched Purochana (who was the architect employed in building the house of lac) was also burnt in the conflagration. And thus were the sons of Dhirtarashtra with their counsellors deceived in their expectations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च म्लेच्छाधमः पापो दग्धस्तत्र पुरोचनः।  
@@ -266,6 +303,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus also were the illustrious Pandavas, by the advice of Vidura, saved with their mother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +335,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the people (of Varanavata) knew not of their safety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् पुरे लोका नगरे वारणावते।  
@@ -314,6 +361,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the citizens of Varanavata, seeing the house of lac consumed (and believing the Pandavas to have been burnt to death) became exceedingly sorry. And they sent messengers unto king Dhritarashtra to represent everything that had happened. And they said to the monarch, 'Thy great end hath been achieved!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +396,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast at last burnt the Pandavas to death! Thy desire fulfilled, enjoy with thy children. O king of the Kurus, the kingdom.' Hearing this, Dhritarashtra with his children, made a show of grief, and along with his relatives, including Kshattri (Vidura) and Bhishma the foremost of the Kurus, performed the last honours of the Pandavas.'
+
+"Janamejaya said, 'O best of Brahmanas, I desire to hear in full this history of the burning of the house of lac and the escape of the Pandavas there from. That was a cruel act of theirs (the Kurus), acting under the counsels of the wicked (Kanika).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +449,11 @@ _जनमेजय बोले—_ विप्रवर! मैं लाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Recite the history to me of all that happened.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुनृशंसमिदं कर्म तेषां क्रूरोपसंहितम्।  
@@ -420,6 +484,11 @@ _जनमेजय बोले—_ विप्रवर! मैं लाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am burning with curiosity to hear it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु विस्तरशो राजन् वदतो मे परंतप।  
@@ -439,6 +508,11 @@ _वैशम्पायनजीने कहा—_ शत्रुओंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'O chastiser of all foes, listen to me, O monarch, as I recite the (history of the) burning of the house of lac and the escape of the Pandavas. The wicked Duryodhana, beholding Bhimasena surpass (everybody) in strength and Arjuna highly accomplished in arms became pensive and sad.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +539,11 @@ _वैशम्पायनजीने कहा—_ शत्रुओंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Karna, the offspring of the Sun, and Sakuni, the son of Suvala, endeavoured by various means to compass the death of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वैकर्तनः कर्णः शकुनिश्चापि सौबलः।  
@@ -490,6 +569,11 @@ _वैशम्पायनजीने कहा—_ शत्रुओंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Pandavas too counteracted all those contrivances one after another, and in obedience to the counsels of Vidura, never spoke of them afterwards.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +606,11 @@ _वैशम्पायनजीने कहा—_ शत्रुओंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the citizens, beholding the son of Pandu possessed of accomplishments, began, O Bharata, to speak of them in all places of public resort.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणैः समुदितान्‌ दृष्ट्वा पौराः पाण्डुसुतांस्तदा।  
@@ -541,6 +630,11 @@ _वैशम्पायनजीने कहा—_ शत्रुओंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And assembled in courtyards and other places of gathering, they talked of the eldest son of Pandu (Yudhishthira) as possessed of the qualifications for ruling the kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +660,11 @@ _वैशम्पायनजीने कहा—_ शत्रुओंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they said, 'Dhritarashtra, though possessed of the eye of knowledge, having been (born) blind, had not obtained the kingdom before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -612,6 +711,11 @@ _वैशम्पायनजीने कहा—_ शत्रुओंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How can he (therefore) become king now?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं पाण्डवज्येष्ठं तरुणं वृद्धशीलिनम्।  
@@ -643,6 +747,11 @@ _वैशम्पायनजीने कहा—_ शत्रुओंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhishma, the son of Santanu, of rigid vows and devoted to truth, having formerly relinquished the sovereignty would never accept it now. We shall, therefore, now install (on the throne) with proper ceremonies the eldest of the Pandavas endued with youth, accomplished in battle, versed in the Vedas, and truthful and kind. Worshipping Bhishma, the son of Santanu and Dhritarashtra conversant with the rules of morality, he will certainly maintain the former and the latter with his children in every kind of enjoyment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि भीष्मं शांतनवं धृतराष्ट्रं च धर्मवित्।  
@@ -662,6 +771,11 @@ _वैशम्पायनजीने कहा—_ शत्रुओंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The wretched Duryodhana, hearing these words of the parting partisans of Yudhishthira, became very much distressed. Deeply afflicted, the wicked prince could not put up with those speeches. Inflamed with jealousy, he went unto Dhritarashtra, and finding him alone he saluted him with reverence and distressed at (the sight of) the partiality of the citizens for Yudhishthira, he addressed the monarch and said, 'O father, I have heard the parting citizens utter words of ill omen. Passing thee by, and Bhishma too, they desire the son of Pandu to be their king. Bhishma will sanction this, for he will not rule the kingdom. It seems, therefore, that the citizens are endeavouring to inflict a great injury on us. Pandu obtained of old the ancestral kingdom by virtue of his own accomplishments, but thou, from blindness, didst not obtain the kingdom, though fully qualified to have it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -708,6 +822,11 @@ _वैशम्पायनजीने कहा—_ शत्रुओंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If Pandu's son now obtaineth the kingdom as his inheritance from Pandu, his son will obtain it after him and that son's son also, and so on will it descend in Pandu's line.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +891,11 @@ _दुर्योधन बोला—_ ‘पिताजी! मैंन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In that case, O king of the world, ourselves with our children, excluded from the royal line, shall certainly be disregarded by all men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मतमेतच्च भीष्मस्य न स राज्यं बुभुक्षति।  
@@ -828,6 +952,11 @@ _दुर्योधन बोला—_ ‘पिताजी! मैंन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O monarch, adopt such counsels that we may not suffer perpetual distress, becoming dependent on others for our food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एष पाण्डोर्दायाद्यं यदि प्राप्नोति पाण्डवः।  
@@ -872,6 +1001,11 @@ _दुर्योधन बोला—_ ‘पिताजी! मैंन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, if thou hadst obtained the sovereignty before, we would certainly have succeeded to it, however much the people might be unfavourable to us.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

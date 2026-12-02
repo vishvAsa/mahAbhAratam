@@ -33,6 +33,13 @@ title_full = "034 इन्द्र और गरुडकी मित्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+'Sauti continued, 'Garuda then said, 'O Purandara, let there be friendship between thee and me as thou desirest. My strength, know thou, is hard to bear. O thou of a thousand sacrifices, the good never approve of speaking highly of their own strength, nor do they speak of their own merits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सख्यं मेऽस्तु त्वया देव यथेच्छसि पुरन्दर।  
@@ -83,6 +90,11 @@ _गरुडने कहा—_ देव पुरन्दर! जैसी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But being made a friend, and asked by thee, O friend, I will answer thee, although self-praise without reason is ever improper.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सखेति कृत्वा तु सखे पृष्टो वक्ष्याम्यहं त्वया।  
@@ -107,6 +119,11 @@ _गरुडने कहा—_ देव पुरन्दर! जैसी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I can bear, on a single feather of mine, O Sakra, this Earth, with her mountains and forests and with the waters of the ocean, and with thee also stationed thereon. Know thou, my strength is such that I can bear without fatigue even all the worlds put together, with their mobile and immobile objects.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +176,11 @@ _गरुडने कहा—_ देव पुरन्दर! जैसी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'O Saunaka, after Garuda of great courage had thus spoken, Indra the chief of the gods, the wearer of the (celestial) crown, ever bent upon the good of the worlds, replied, saying, 'It is as thou sayest. Everything is possible in thee. Accept now my sincere and hearty friendship. And if thou hast no concern with the Soma, return it to me. Those to whom thou wouldst give it would always oppose us.' Garuda answered, 'There is a certain reason for which the Soma is being carried by me. I shall not give the Soma to any one for drink. But, O thou of a thousand eyes, after I have placed it down, thou, O lord of the heavens, canst then, taking it up, instantly bring it away.' Indra then said, 'O oviparous one, I am highly gratified with these words now spoken by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +240,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of all rangers of the skies; accept from me any boon that thou desirest.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +314,11 @@ _इन्द्र बोले—_ पक्षिराज! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'Then Garuda, recollecting the sons of Kadru and remembering also the bondage of his mother caused by an act of deception owing to the well-known reason (viz., the curse of Aruna), said, 'Although I have power over all creatures, yet I shall do your bidding. Let, O Sakra, the mighty snakes become my food.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्रत्युवाचेदं कद्रूपुत्राननुस्मरन् ।  
@@ -323,6 +355,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्द्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The slayer of the Danavas having said unto him, 'Be it so,' then went to Hari, the god of gods, of great soul, and the lord of Yogins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वान्वगच्छत् तं ततो दानवसूदनः।  
@@ -349,6 +386,13 @@ _उग्रश्रवाजी कहते हैं—_ इन्द्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the latter sanctioned everything that had been said by Garuda. And the illustrious lord of heaven again said unto Garuda, 'I shall bring away the Soma when thou placest it down.' And having said so, he bade farewell to Garuda. And the bird of fair feathers then went to the presence of his mother with great speed.
+
+"And Garuda in joy then spake unto all the snakes, 'Here have I brought the Amrita.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +478,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्द्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let me place it on some Kusa grass. O ye snakes, sitting here, drink of it after ye have performed your ablutions and religious rites. As said by you, let my mother become, from this day, free, for I have accomplished your bidding.' The snakes having said unto Garuda, 'Be it so,' then went to perform their ablutions. Meanwhile, Sakra taking up the Amrita, wended back to heaven. The snakes after performing their ablutions, their daily devotions, and other sacred rites, returned in joy, desirous of drinking the Amrita. They saw that the bed of kusa grass whereon the Amrita had been placed was empty, the Amrita itself having been taken away by a counter-act of deception. And they began to lick with their tongues the kusa grass, as the Amrita had been placed thereon. And the tongues of the snakes by that act became divided in twain. And the kusa grass, too, from the contact with Amrita, became sacred thenceforth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथागतास्तमुद्‌देशं सर्पाः सोमार्थिनस्तदा ।  
@@ -489,6 +538,17 @@ _उग्रश्रवाजी कहते हैं—_ इन्द्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus did the illustrious Garuda bring Amrita (from the heavens) for the snakes, and thus were the tongues of snakes divided by what Garuda did.
+
+"Then the bird of fair feathers, very much delighted, enjoyed himself in those woods accompanied by his mother. Of grand achievements, and deeply reverenced by all rangers of the skies, he gratified his mother by devouring the snakes.
+
+"That man who would listen to this story, or read it out to an assembly of good Brahmanas, must surely go to heaven, acquiring great merit from the recitation of (the feats of) Garuda.'"
+
+And so ends the thirty-fourth section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

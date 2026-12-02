@@ -41,6 +41,11 @@ title = "15 न माम्"
 7.15 'Evil-doers', those who commit evil deeds, do not resort to Me. They are of four types, according to the degree of their evil deeds: (i) the foolish, (ii) the lowest of men, (iii) those persons deprived of knowledge by Maya, and (iv) those given to demoniac nature. 'The foolish' are those who have misconceived knowledge. True knowledge consists in understanding that the self is dependent on the Lord and exists for Him. But 'the foolish' think they are independent and also that all enjoyable things of the world are their own and for their enjoyment. 'The lowest of men' are those who are incapable of turning towards Me, even though My essential nature is known to them generally.
 'Persons who are deprived of knowledge by Maya' are those who, though possessing knowledge about Me and My manifestations, are moved by deceitful reasonings to contend that such knowledge is inconsistent and impossible. 'Those of demoniac nature' are those who have positive knowledge about Myself and My manifestation but hate Me. The intensity of sinfulness in these types in the order in which they are successively placed.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Men of evil deeds, the ignorant, ignoble men, divorced of understanding by māyā, and men of demoniac nature, do not resort to Me.'
+</details>
 </details>
 
 </div>
@@ -119,11 +124,29 @@ the supreme God.
 प्रपद्यन्ते न भजन्ते। अहो दौर्भाग्यं तेषामित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 नेति। दुष्कृतिनो मूढा नराधमाः मायया अपहृतज्ञाना अत एवासुरं भावमाश्रिताः सन्तः मां न प्रपद्यन्ते, जन्मान्तरदुष्कृत- वशान्मायया आत्मानात्मविवेकेऽपहृते सति देहादिष्वात्माभिमानग्रस्ताःसन्तः देहादिविलक्षण आत्मा नास्ति न भातीत्येवं ब्रुवाणाः शिश्नोदरपरायणाः ‘आड्योऽभिजनवानस्मि कोऽन्योऽस्ति सदृशो मया’ इत्यादि वक्ष्यमाणासुरसम्पच्छालिनः संसरन्तीत्यर्थः॥१५॥
 
 [[३८२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Not Me do the evil-doers seek, the deluded, the vilest of men, deprived of wisdom by Illusion, following the ways of the Demons.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+न मामिति । क्रियत इति कर्म दुष्टं जननमकरणादिदुःखप्रदं काम्यलक्षणं कर्म एषामस्ति ते दुष्कृतिनो मीमांसकाः पण्डिता अप्यपहृतज्ञानाः मायया कामादिरूपिण्यापहृतं तिरोभावितं ज्ञानं सदसद्विवेकलक्षणं येषां ते अपहृतज्ञानास्तत एवासुरं भावं ‘इदमद्य मया लब्धम्’ इत्युक्तप्रकारमेवाश्रिताः सन्तो वेदान्तानां कर्तृस्तावकतया ‘आम्नायस्य क्रियार्थत्वात्’ इति न्यायेन कर्मशेषत्वमेवाभ्युपगम्याविश्वासेन तद्विचारमेव न कुर्वन्ति कुतस्तेषां मज्ज्ञानं तदसत्त्वे कुतो मदुपास्तिप्रसक्तिस्तत एव मां न प्रपद्यन्ते । तार्किका वैशेषिकाश्च पण्डिता अपि माययापहृतज्ञानास्तत एव मूढाः सन्तो जगदुपादानमणव एवेति मामुपसर्जनं कृत्वा स्वस्वाभिमतपदार्थज्ञानादेवमुक्तिरित्यभिमानेन मद्विचारज्ञानशून्या भूत्वा मां न प्रपद्यन्ते । अन्ये चार्वाकजैनबौद्धादयो नराधमा अपि न मां प्रपद्यन्त एवेत्यर्थः ।  
+ननु महापण्डितानामप्येवंविधत्वे के पुनस्त्वां प्रपद्यन्ते इत्याकाद्वायां ये शुद्धात्मानः शास्त्रतो गुरुतश्च मतत्त्वं श्रुत्वा मामेव सर्व्वेश्वरं सर्वार्थदं जानन्ति ते मां प्रपद्यन्ते तथापि तेषां मद्भजनपराणां भेदोऽस्तीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नेति । दुष्टजनश्लाघनीया कृतिः येषां ते दुष्कृतिनः पापकर्मोचरणपरायणत्वात् । न ते मां प्रपद्यन्त इति योजना । कथं ते त्वत्प्रापकहेतुं पुण्यकर्म हित्वा पापकर्मैव कुर्वन्तीति तत्राह—मूढा इति । मूलाविद्यादृढपटेन कर्तव्याकर्तव्यज्ञानदृष्टेः गाढमावृतत्वात् । कथमेवमावृतमिति तत्राह— अपहृतेति । किं ज्ञानं कया ? मायया मदीयया अपहृतं शास्त्रजन्यज्ञानं येषां ते अपहृतज्ञानाः मद्भक्तिविमुखानां शास्त्रजन्यज्ञानस्याकिंचित्करत्वात् । त्वद्भावाभावे ऽपि शास्त्रजन्यज्ञानिनो नरोत्तमाः स्युरिति तत्राह—नराधमा इति । मद्भावारूढेतरप्राणिगम्यरौरवादिनरकोपमसंसारे स्वविज्ञातशास्त्रज्ञानं विस्मृत्याधमजनवद्भ्रमन्त इति नराधमाः । मद्भाववैमुख्येन निकृष्टत्वात् त्वद्भावं विना कं भावं ते भजन्तीति तत्राह—आसुरमिति । ‘दम्भो दर्पो ऽतिमानश्च क्रोधः पारुष्यमेव चऽ इत्यादिवक्ष्यमाणलक्षणम् आसुरं भावमाश्रिताः सन्तः स्वात्मभूतमपि मां न प्रपद्यन्ते, न भजन्तीत्यर्थः ।  
+के त्वां प्रपद्यन्त इत्यत्र पूर्वोक्तविपरीताः सुकृतिन इत्याह—
 </details>
 </details>
 
@@ -167,6 +190,11 @@ the supreme God.
 गौणविग्रहत्वज्ञानस्य कारणमुक्तम्। अत्र तु स्वदोषादेव न मां प्रपद्यन्ते।
 न तु मत्प्रपत्तेर्मायातरणोपायत्वाभावादित्यतो महान्भेदः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The worst of men, unrighteous and undiscerning, deluded by Maya and having attained to the nature of Asuras do not resort to Me.
+</details>
 </details>
 
 </div>
@@ -182,6 +210,21 @@ the supreme God.
 <details><summary>शङ्करनारायणः</summary>
 
 7.15 Na mam etc. Those who do not take refuge with attention in Me, even while their body remains fit for the purpose, they are evil-doers and the basest of men, deluded, demoniac, i.e. given to darkness (ignorance). Hence, this is only the power of the trick-of-illusion.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ननु कस्मात् त्वां सर्वः कश्चिन्न प्रपद्यते इत्याह -
+
+प्. १६७) न मां दुष्कृतिनो मूढाः प्रपद्यन्ते नराधमाः ।  
+माययापहृतज्ञाना आसुरं भावमाश्रिताः ॥ १५ ॥
+
+मदिच्छयैव आसुरं रजस्तमोबहुलं भावं सत्तां सर्गम्  
+आश्रिताः आपन्नाः, अत एव मायया यथोक्तस्वरूपया अविद्यया  
+अपहृतज्ञानाः आक्षिप्तपरमार्थबोधाः, ततश्च दुष्कृतिनः  
+संसारश्वभ्रपातपर्यवसायिज्ञानशून्यदुष्टक्रियावन्तः, अत एव  
+मूढाः विचेतसो नराधमाः पुरुषेषु मध्ये निकृष्टाः मां  
+परमात्मानं न प्रपद्यन्ते न आश्रयन्ते ॥ १५ ॥
 </details>
 </details>
 
@@ -272,6 +315,16 @@ do not take refuge in Me.
 deprived of knowledge; आसुरम् belonging to demons; भावम् nature;
 आश्रिताः having taken to.Commentary These three kinds of people have no discrimination between right and wrong; the Real and the unreal. They commit murder; robbery; theft and other kinds of atrocious actions. They speak untruth and injure others in a variety of ways. Those who follow the ways of the demons take the body as the Self like Vivochana and worship it with flowers; scents; unguents; nice clothes and palatable foods of various sorts. They are deluded souls. They try to nourish their body and do various sorts of evil actions to attain this end.
 Therefore they do not worship Me. Ignorance is the root cause of all these evils. (Cf.XVI.16and20)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Wretches among men, the wicked and the ignorant do not take refuge in Me, being deprived of discrimination by Māyā, and betaking themselves to demoniac attitude.
+</details>
+
+<details><summary>Telang</summary>
+
+Wicked men, doers of evil (acts), who are deluded, who are deprived of their knowledge by (this) delusion, and who incline to the demoniac state of mind, do not resort to me.
 </details>
 </details>
 

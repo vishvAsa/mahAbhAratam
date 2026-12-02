@@ -40,6 +40,11 @@ title = "32 न काङ्क्षे"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Kṛishṇa!footnote{The 58th and 554th name of God. Its etymology is 'Kṛishir-bhūvācakaṣ-ṣabdo ṇaṣcha nirvṛiti-vāchakah, Kṛishṇastad-bhāva-yogācca &c.,} I desire no victory, no empire, no delights. What use, Govinda!footnote{The 189th and 543rd name of God. Its one etymology is 'Nashṭāñca dharaṇīm pūrvam avindañca guhām gatam, Govinda iti ten-āham &c.} is to rule and to enjoy? (what use) is life itself?
+</details>
 </details>
 
 </div>
@@ -117,9 +122,21 @@ starts from 2.10.
 निर्दिष्टोऽप्यत्र पृथक्सुखग्रहणात्सुखसाधनविषयपरः।
 </details>
 
+
 <details><summary>रामरायः - ३२</summary>
 
 नेति। हे कृष्ण ! विजयं न काङ्क्षे नेच्छामि। राज्यं च न काङ्क्षे। सुखानि च न काङ्क्षे। हे गोविन्द ! नः राज्येन किम्? भोगैः किम्? जीवितेनापि किम्?॥३२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I desire not victory, O Krishṇa, nor kingdom, nor pleasures. Of what avail is dominion to us, O Govinda? Of what avail are pleasures and even life?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+न काङ्क्ष इति । स्वजनहिंसया प्राप्तो यो जयस्तमहं न काङ्क्ष । तेन प्राप्तं राज्यं च तन्मूलकानि विषयसुखान्याप नाहं काङ्क्ष इत्यर्थः । एतेनाधर्मप्राप्तमैहिकसुखभस्माकं मास्त्वित्युक्तं भवति । एतैऐर्यथा राज्याद्यपेक्षया युध्यते तथा भवद्भिरपि युध्यतामित्यत आह—किमिति । धर्माधर्मविवेकवतां नोऽस्माकं स्वजनहिंसया प्राप्तेन राज्येन किं फलम् । तन्मूलकैर्भोगैर्वा किम् । तदर्थकेन जीवितेन वा किम् । अधर्ममूलकं दोषावहमेतत्सर्वं सतां नाशास्यमित्यर्थः ।  
+‘अप्यकार्यशतं कृत्वा भर्तव्या मनुरब्रवीत्’ इतिवचनात्पित्रादिभरणार्थं कृतोऽप्यधर्मो न दोषायेत्यत आह—
 </details>
 </details>
 
@@ -148,12 +165,18 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.30 1.34॥ न च श्रेयोऽनुपश्यामीत्यादि। अमी आचार्यदयः इति विशेषबुद्ध्या +++(N शेषबुद्ध्या)+++ बुद्धौ आरोप्यमाणाः वधकर्मतया अवश्यं पापदायिनः। तथा भोगसुखादिदृष्टार्थमेतद्युद्धं क्रियते इति बुद्ध्या क्रियमाणं युद्धे +++(S युद्धेषु वध्य K युद्धेष्ववध्य )+++ वध्यहननादि तदवश्यं पातककारि इति पूर्वपक्षाभिप्रायः। अत एव स्वधर्ममात्रतयैव कर्माणि अनुतिष्ठ न विशेषधियेति उत्तरं दास्यते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 1.30 1.34 Na ca sreyah, etc., upto mahikrte. Those who are wrongly conceived as object of slaying, with the individualizing idea that 'these are my teachers etc.'8 would necessarily generate sin. Similarly, the act of slaying even of those deserving to be slain in the battle-if undertaken with the idea that 'This battle is to be fought for the apparent results like pleasures, happiness etc.'- then it generates sin necessarily. This idea lurks in the objection \[of Arjuna\]. That is why a reply is going to be given \[by Bhagavat\] as 'You must undertake actions simply as your own duty, and not with an individualizing idea'.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+किं नो राज्येन गोविन्द किं भोगैर्जीवितेन किम् ।  
+येषामर्थे कांक्षितं नो राज्यं भोगाः सुखानि च ॥ ३३ ॥
 </details>
 </details>
 
@@ -232,6 +255,11 @@ the very same persons stand arrayed to fight, giving up their life and wealth.
 च and; राज्यम् kingdom; सुखानि pleasures; च and; किम् what; नः to us;
 राज्येन by kindom; गोविन्द O Govinda; किम् what; भोगैः by pleasures;
 जीवितेन life; वा or.No Commentary.
+</details>
+
+<details><summary>Telang</summary>
+
+I do not wish for victory, O Krishna! nor sovereignty, nor pleasures: what is sovereignty to us, O Govinda! what enjoyments, and even life?
 </details>
 </details>
 

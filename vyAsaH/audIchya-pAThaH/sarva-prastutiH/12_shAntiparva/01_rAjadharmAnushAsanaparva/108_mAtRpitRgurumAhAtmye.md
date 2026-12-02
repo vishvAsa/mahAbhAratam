@@ -30,6 +30,11 @@ title_full = "108 माता-पिता तथा गुरुकी से�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'The path of duty is long. It has also, O Bharata, many branches. What, however, according to thee, are those duties that most deserve to be practised? What acts, according to thee, are the most important among all duties, by the practice of which I may earn the highest merit both here and hereafter?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानयं धर्मपथो बहुशाखश्च भारत।  
@@ -80,6 +85,11 @@ _युधिष्ठिरने पूछा—_ भारत! धर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'The worship of mother, father, and preceptor is most important according to me. The man who attends to that duty here, succeeds in acquiring great fame and many regions of felicity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातापित्रोर्गुरूणां च पूजा बहुमता मम।  
@@ -99,6 +109,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Worshipped with respect by thee, whatever they will command thee, be it consistent with righteousness or in consistent with it, should be done unhesitatingly, O Yudhishthira! One should never do what they forbid. Without doubt, that which they command should always be done.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +135,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are the three worlds. They are the three modes of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तैरभ्यनुज्ञातो धर्ममन्यं समाचरेत्।  
@@ -140,6 +160,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are the three Vedas. They are the three sacred fires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एत एव त्रयो लोका एत एवाश्रमास्त्रयः।  
@@ -159,6 +184,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The father is said to be the Garhapatya fire; the mother, the Dakshina fire, and the preceptor is that fire upon which libations are poured. These three fires are, of course, the most eminent. If thou attendest with heedfulness to these three fires, thou wilt succeed in conquering the three worlds. By serving the father with regularity, one may cross this world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +243,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By serving the mother in the same way, one may attain to regions of felicity in the next.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्यगेतेषु वर्तस्व त्रिषु लोकेषु भारत ॥ ९ ॥  
@@ -239,6 +274,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By serving the preceptor with regularity one may obtain the region of Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +360,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behave properly towards these three, O Bharata, thou shalt then obtain great fame in the three worlds, and blessed be thou, great will be thy merit and reward.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चास्मिन्नपरे लोके यशस्तस्य प्रकाशते।  
@@ -340,6 +385,13 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Never transgress them in any act. Never eat before they eat, nor eat anything that is better than what thy eat. Never impute any fault to them. One should always serve them with humility.
+
+That is an act of high merit. By acting in that way, O best of kings, thou mayst obtain fame, merit, honour, and regions of felicity hereafter. He who honours these three is honoured in all the worlds. He, on the other hand, who disregards these three, falls to obtain any merit from any of his acts. Such a man, O scorcher of foes, acquires merit neither in this world nor in the next. He who always disregards these three seniors never obtains fame either here or hereafter. Such a man never earns any good in the next world. All that I have given away in honour of those three has become a hundredfold or a thousandfold of its actual measure. It is in consequence of that merit that even now, O Yudhishthira, the three worlds are clearly before my eyes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +421,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One Acharya is superior to ten Brahmanas learned in the Vedas. One Upadhyaya is again superior to ten Acharyas. The father, again, is superior to ten Upadhyayas. The mother again, is superior to ten fathers, or perhaps, the whole world, in importance. There is no one that deserves such reverence as the mother. In my opinion, however, the preceptor is worthy of greater reverence than the father or even the mother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +457,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The father and the mother are authors of one's being.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुर्गरीयान् पितृतो मातृतश्चेति मे मतिः ॥ १८ ॥  
@@ -425,6 +487,13 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The father and the mother, O Bharata, only create the body. The life, on the other hand, that one obtains from one's preceptor, is heavenly. That life is subject to no decay and is immortal. The father and the mother, however much they may offend, should never be slain.
+
+By not punishing a father and a mother, (even if they deserve punishment), one does not incur sin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +521,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, such reverend persons, by enjoying impunity, do not stain the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +596,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods and the Rishis do not withhold their favours from such persons as strive to cherish even their sinful fathers with reverence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्यां श्रुत्वा ये गुरुं नाद्रियन्ते  
@@ -551,6 +630,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who favours a person by imparting to him true instruction, by communicating the Vedas, and giving knowledge which is immortal, should be regarded as both a father and a mother. The disciple, in grateful recognition of what the instructor has done, should never do anything that would injure the latter. They that do not reverence their preceptors after receiving instruction from them by obeying them dutifully in thought and deed, incur the sin of killing a foetus. There is no sinner in this world like them. Preceptors always show great affection for their disciples. The latter should, therefore, show their preceptors commensurate reverence. He, therefore, that wishes to earn that high merit which has existed from ancient days, should worship and adore his preceptors and cheerfully share with them every object of enjoyment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् पूजयितव्याश्च संविभज्याश्च यत्नतः।  
@@ -576,6 +660,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With him who pleases his father is pleased Prajapati himself. He who pleases his mother gratifies the earth herself. He who pleases his preceptor gratifies Brahma by his act.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -617,6 +706,13 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this reason, the preceptor is worthy of greater reverence than either the father or the mother.
+
+If preceptors are worshipped, the very Rishis, and the gods, together with the Pitris, are all pleased. Therefore, the preceptor is worthy of the highest reverence. The preceptor should never be disregarded in any manner by the disciple.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयश्च हि देवाश्च प्रीयन्ते पितृभिः सह।  
@@ -657,6 +753,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither the mother nor the father deserves such regard as the preceptor. The father, the mother, and the preceptor, should never be insulted. No act of theirs should be found fault with. The gods and the great Rishis are pleased with him that behaves with reverence towards his preceptors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तेऽवमानमर्हन्ति न तेषां दूषयेत् कृतम्।  
@@ -678,6 +779,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that injure in thought and deed their preceptors, or fathers, or mothers, incur the sin of killing a foetus. There is no sinner in the world equal to them. That son of the sire's loins and the mother's womb, who, being brought up by them and when he comes to age, does not support them in his turn, incurs the sin of killing a foetus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -731,6 +837,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no sinner in the world like unto him. We have never heard that these four, viz., he who injures a friend, he who is ungrateful, he who slays a woman, and he who slays a preceptor, ever succeed in cleansing themselves. I have now told thee generally all that a person should do in this world. Besides those duties that I have indicated, there is nothing productive of greater felicity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रद्रुहः कृतघ्नस्य स्त्रीघ्नस्य गुरुघातिनः।  
@@ -752,6 +863,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thinking of all duties, I have told thee their essence.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

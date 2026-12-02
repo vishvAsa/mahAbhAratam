@@ -31,6 +31,11 @@ title_full = "051 युधिष्ठिरका विलाप"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'After the slaughter of that hero, that leader of car-divisions, viz., the son of Subhadra, the Pandava warriors, leaving their cars and putting off their armour, and throwing aside their Lows, sat, surrounding king Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हते तस्मिन् महावीर्ये सौभद्रे रथयूथपे।  
@@ -85,6 +90,11 @@ _संजय कहते हैं—_ राजन्! महापराक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they were brooding over that grief of theirs, their hearts fixed upon the (deceased) Abhimanyu. Indeed, upon the fall of that heroic nephew of his, viz., the mighty car-warrior Abhimanyu, king Yudhishthira, overwhelmed with grief, indulged in (these) lamentations: 'Alas, Abhimanyu, from desire of achieving my good, pierced the array formed by Drona and teeming with his soldiers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (एष जित्वा कृपं शल्यं राजानं च सुयोधनम्।  
@@ -124,6 +134,11 @@ _संजय कहते हैं—_ राजन्! महापराक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Encountering him in battle, mighty bowmen endued with great courage, accomplished in weapons and incapable of being easily defeated in battle, were routed and forced to retreat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (विक्रीडितं रणे तेन निघ्नता वै परान् वरान्।)  
@@ -153,6 +168,11 @@ _संजय कहते हैं—_ राजन्! महापराक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Encountering our implacable foe Duhsasana in battle, he with his arrows, caused that warrior to fly away from the field, deprived of his senses. Alas, the heroic son of Arjuna, having crossed the vast sea of Drona's army, was ultimately obliged to become a guest of Yama's abode, upon encountering the son of Duhsasana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्यन्तशत्रुरस्माकं येन दुःशासनः शरैः।  
@@ -175,6 +195,11 @@ _संजय कहते हैं—_ राजन्! महापराक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Abhimanyu is slain, how shall I cast my eyes on Arjuna and also the blessed Subhadra deprived of her favourite son?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं द्रक्ष्यामि कौन्तेयं सौभद्रे निहतेऽर्जुनम्।  
@@ -194,6 +219,11 @@ _संजय कहते हैं—_ राजन्! महापराक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What senseless, disjointed, and improper words shall we have to say today unto Hrishikesa and Dhananjaya!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +255,11 @@ _संजय कहते हैं—_ राजन्! महापराक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of achieving what is good, and expectant of victory, it is I who have done this great evil unto Subhadra and Kesava and Arjuna. He that is covetous never beholdth his faults. Covetousness spring from folly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +307,11 @@ _संजय कहते हैं—_ राजन्! महापराक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Collectors of honey see not the fall that is before them; I am even like them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि भोज्ये पुरस्कार्यो यानेषु शयनेषु च।  
@@ -291,6 +331,11 @@ _संजय कहते हैं—_ राजन्! महापराक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who was only a child, he who should have been provided with (good) food, with vehicles, with beds, with ornaments, alas, even he was placed by us in the van of battle. How could good come to a child of tender years, unskilled in battle, in such a situation of great danger. Like a horse on proud mettle, he sacrificed himself instead of refusing to do the bidding of his master. Alas, we also shall today lay ourselves down on the bare earth, blasted by the glances of grief, cast by Arjuna filled with wrath. Dhananjaya liberal, intelligent, modest, forgiving, handsome, mighty, possessed of well-developed and beautiful limbs, respectful to superiors, heroic, beloved, and devoted to truth; of glorious achievements' the very gods applaud his feats.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +393,11 @@ _संजय कहते हैं—_ राजन्! महापराक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That valiant hero slew the Nivatakavachas and the Kalakeyas, those enemies of Indra having their abode in Hiranyapura. In the twinkling of an eye he slew the Paulomas with all their followers. Endued with great might, he granteth quarter to implacable enemies asking for quarter! Alas, we could not protect today the son of even such a person from danger.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलुब्धो मतिमान् ह्रीमान् क्षमावान् रूपवान् बली।  
@@ -391,6 +441,11 @@ _संजय कहते हैं—_ राजन्! महापराक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A great fear hath overtaken the Dhartarashtras endued though they might be with great strength! Enraged at the slaughter of his son, Partha will exterminate the Kauravas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भयं तु सुमहत् प्राप्तं धार्तराष्ट्रान् महाबलान्।  
@@ -410,6 +465,11 @@ _संजय कहते हैं—_ राजन्! महापराक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is evident also that the mean-minded Duryodhana having mean counsellors, that destroyer of his own race and partisans, beholding this extermination of the Kaurava army, will give up his life in grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +498,13 @@ _संजय कहते हैं—_ राजन्! महापराक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding this son of Indra's son, of unrivalled energy and prowess, on the field of battle, neither victory, nor sovereignty, nor immortality, nor abode with the very celestials, causeth me the least delight!'" [^g7_7_49_1_n1]
+
+[^g7_7_49_1_n1]: The correct reading is Mahavalan Mahavalat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

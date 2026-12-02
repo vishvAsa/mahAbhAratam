@@ -29,6 +29,11 @@ title_full = "154 ब्राह्मणशिरोमणि उतथ्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The god of wind said, 'Once on a time, O king, a ruler of the name of Anga desired to give away the whole earth as sacrificial present unto the Brahmanas. At this, the earth became filled with anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमां भूमिं द्विजातिभ्यो दित्सुर्वै दक्षिणां पुरा।  
@@ -53,6 +58,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'I am the daughter of Brahman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +109,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hold all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तां कश्यपो दृष्ट्‌वा व्रजन्तीं पृथिवीं तदा।  
@@ -123,6 +138,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having obtained me, alas, why does this foremost of kings wish to give me away unto the Brahmanas? Abandoning my character as the soil, I shall now repair to the presence of my sire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +169,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let this king with all his kingdom meet with destruction?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं वर्षसहस्राणि दिव्यानि विपुलव्रतः।  
@@ -174,6 +199,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arrived at this conclusion, she departed for the region of Brahman The Rishi Kasyapa, beholding goddess Earth on the point of departing, himself immediately entered the visible embodiment of the goddess, casting off his own body, by the aid of Yoga. The earth thus penetrated by the spirit of Kasyapa, grew in prosperity and became full of all kinds of vegetable produce. Indeed, O king for the time that Kasyapa pervaded the earth, Righteousness became foremost everywhere and all fears ceased. In this way, O king, the earth remained penetrated by the spirit of Kasyapa for thirty thousand celestial years, fully alive to all those functions which it used to discharge while it was penetrated by the spirit of Brahman's daughter. Upon the expiry of this period, the goddess returned from the region of Brahman and arrived here bowed unto Kasyapa and from that time became the daughter of that Rishi, Kasyapa is a Brahmana. Even this was the feat, O king, that a Brahmana did.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथागम्य महाराज नमस्कृत्य च कश्यपम्।  
@@ -193,6 +223,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me the name of the Kshatriya who can be held to be superior to Kasyapa! Hearing these words, king Arjuna remained silent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +257,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto him the god of wind once more said, 'Hear now, O king, the story of Utathya who was born in the race of Angiras. The daughter of Soma, named Bhadra, came to be regarded as unrivalled in beauty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तूष्णीं बभूव नृपतिः पवनस्त्वब्रवीत् पुनः।  
@@ -243,6 +283,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Her sire Soma regarded Utathya to be the fittest of husbands for her. The famous and highly blessed maiden of faultless limbs, observing diverse vows, underwent the severest austerities from the desire of obtaining Utathya for her lord. After a while, Soma's father Atri, inviting Utathya to his house, bestowed upon him the famous maiden. Utathya, who used to give away sacrificial presents in copious measure, duly received the girl for his wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +333,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It so happened, however, that the handsome Varuna had, from a long time before, coveted the girl.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +401,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Coming to the woods where Utathya dwelt, Varuna stole away the girl when she had plunged into the Yamuna for a bath. Abducting her thus, the Lord of the waters took her to his own abode. That mansion was of a wonderful aspect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र देवस्तया सार्धं रेमे राजन् जलेश्वरः।  
@@ -375,6 +430,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was adorned with six hundred thousand lakes. There is no mansion that can be regarded more beautiful than that palace of Varuna. It was adorned with many palaces and by the presence of diverse tribes of Apsaras and of diverse excellent articles of enjoyment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +490,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There, within that palace, the Lord of waters; O king, sported with the damsel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति श्रुत्वा वचस्तस्य सोऽथ तं वरुणोऽब्रवीत् ॥ २० ॥  
@@ -455,6 +520,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A little while after, the fact of the ravishment of his wife was reported to Utathya. Indeed, having heard all the facts from Narada, Utathya addressed' the celestial Rishi, saying, 'Go, O Narada, unto Varuna and speak with due severity unto him. Ask him as to why he has abducted my wife, and, indeed, tell him in my name that he should yield her up. Thou mayst say to him further, 'Thou are a protector of the worlds, O Varuna, and not a destroyer! Why then hast thou abducted Utathya's wife bestowed upon him by Soma?' Thus requested by Utathya, the celestial Rishi Narada repaired to where Varuna was and addressing him, said, 'Do thou set free the wife of Utathya. Indeed, why hast thou abducted her?' Hearing these words of Narada, Varuna replied unto him, saying, 'This timid girl is exceedingly dear to me. I dare not let her go!' Receiving this reply, Narada repaired to Utathya and cheerlessly said, 'O great ascetic, Varuna has driven me out from his house, seizing me by the throat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +553,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is unwilling to restore to thee thy spouse. Do thou act as thou pleasest.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गले गृहीत्वा क्षिप्तोऽस्मि वरुणेन महामुने।  
@@ -502,6 +577,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of Narada, Angiras became inflamed with wrath. Endued with wealth of penances, he solidified the waters and drank them off, aided by his energy. When all the waters were thus drunk off, the Lord of that element became very cheerless with all his friends and kinsfolk.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +623,13 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For all that, he did not still give up Utathya's wife.
+
+Then Utathya, that foremost of regenerate persons, filled with wrath, commanded Earth, saying, 'O amiable one, do thou show land where there are at present the six hundred thousand lakes.' At these words of the Rishi, the Ocean receded from the spot indicated, and land appeared which was exceedingly sterile.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत क्रुद्धोऽब्रवीद् भूमिमुतथ्यो ब्राह्मणोत्तमः।  
@@ -570,6 +657,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto the rivers that flowed through that region, Utathya said, 'O Saraswati, do thou become invisible here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +692,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O timid lady, leaving this region, go thou to the desert!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +743,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O auspicious goddess, let this region, destitute of thee, cease to become sacred.' When that region (in which the lord of waters dwelt) became dry, he repaired to Angiras, taking with him Utathya's spouse, and made her over to him. Getting back his wife, Utathya became cheerful. Then, O chief of the Haihaya race, that great Brahmana rescued both the universe and the Lord of waters from the situation of distress into which he had brought them. Conversant with every duty, the Rishi Utathya of great energy, after getting back his spouse, O king, said so unto Varuna, 'I have recovered my wife, O Lord of waters, with the aid of my penances and after inflicting such distress on thee as made thee cry aloud in anguish!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स लब्ध्वा तां भार्यां वरुणं प्राह धर्मवित्।  
@@ -666,6 +768,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said this, he went home, with that wife of his.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयैषा तपसा प्राप्ता क्रोशतस्ते जलाधिप।  
@@ -685,6 +792,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even such, O king, was Utathya, that foremost of Brahmanas. Shall I go on? Or, will you yet persist in thy opinion? What, is there a Kshatriya that is superior to Utathya?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -62,6 +62,15 @@ _जनमेजयने पूछा—_ ब्रह्मन्! इस प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Aranya Parva)
+
+Janamejaya said, "Having felt great affliction on account of the abduction of their wife and having rescued Krishna thereafter, what did the Pandavas next do?"
+
+Vaisampayana said, "Having felt great affliction on account of the abduction of Krishna, king Yudhishthira of unfading glory, with his brothers, left the woods of Kamyaka and returned to the delightful and picturesque Dwaitavana abounding in trees and containing delicious fruits and roots.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं हृतायां कृष्णायां प्राप्य क्लेशमनुत्तमम्।  
@@ -83,6 +92,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the sons of Pandu with their wife Krishna began to reside there, living frugally on fruits and practising rigid vows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +125,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while those repressers of foes, the virtuous king Yudhishthira, the son of Kunti, and Bhimasena, and Arjuna, and those other sons of Pandu born of Madri, were dwelling in Dwaitavana, practising rigid vows, they underwent, for the sake of a Brahmana, great trouble, which, however, was destined to bring about their future happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसन् द्वैतवने राजा कुन्तीपुत्रो युधिष्ठिरः।  
@@ -132,6 +151,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will tell thee all about the trouble which those foremost of Kurus underwent while living in those woods, and which in the end brought about their happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +208,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou listen to it! Once on a time, as a deer was butting about, it chanced that the two sticks for making fire and a churning staff belonging to a Brahmana devoted to ascetic austerities, struck fast into its antlers. And, thereupon, O king, that powerful deer of exceeding fleetness with long bounds, speedily went out of the hermitage, taking those articles away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदादाय गतो राजंस्त्वरमाणो महामृगः।  
@@ -209,6 +238,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O foremost of Kurus, seeing those articles of his thus carried away, the Brahmana, anxious on account of his Agnihotra, quickly came before the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियमाणं तु तं दृष्ट्‌वा स विप्रः कुरुसत्तम।  
@@ -228,6 +262,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And approaching without loss of time Ajatasatru seated in that forest with his brothers, the Brahmana, in great distress, spake these words, 'As a deer was butting about, it happened, O king, that my fire-sticks and churning staff which had been placed against a large tree stuck fast to its antlers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +320,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, that powerful deer of exceeding fleetness hath speedily gone out of the hermitage with long bounds, taking those articles away. Tracking that powerful deer, O king, by its foot-prints, do ye, ye sons of Pandu, bring back those articles of mine, so that my Agnihotra may not be stopped!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य गत्वा पदं राजन्नासाद्य च महामृगम्।  
@@ -306,6 +350,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of the Brahmana, Yudhishthira became exceedingly concerned.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणस्य वचः श्रुत्वा संतप्तोऽथ युधिष्ठिरः।  
@@ -325,6 +374,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Kunti taking up his bow sallied out with his brothers. And putting on their corselets and equipped with their bows, those bulls among men, intent upon serving the Brahmana, swiftly sallied out in the wake of the deer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +420,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And descrying the deer at no great distance, those mighty warriors discharged at it barbed arrows and javelins and darts, but the sons of Pandu could not pierce it by any means. And as they struggled to pursue and slay it, that powerful deer became suddenly invisible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां प्रयतमानानां नादृश्यत महामृगः।  
@@ -386,6 +445,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And losing sight of the deer, the noble-minded sons of Pandu, fatigued and disappointed and afflicted with hunger and thirst, approached a banian tree in that deep forest, and sat down in its cool shade.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीतलच्छायमागम्य न्यग्रोधं गहने वने।  
@@ -405,6 +469,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when they had sat down, Nakula stricken with sorrow and urged by impatience, addressed his eldest brother of the Kuru race, saying, 'In our race, O king, virtue hath never been sacrificed, nor hath there been loss of wealth from insolence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +496,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And being asked, we have never said to any creature, Nay! Why then in the present case have we met with this disaster?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

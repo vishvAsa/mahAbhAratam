@@ -29,6 +29,11 @@ title_full = "015 शल्यके साथ भीमसेनका यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Thou hast, O Sanjaya, described to me many excellent single combats. Hearing about them, I envy those that have eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहूनि सुविचित्राणि द्वन्द्वयुद्धानि संजय।  
@@ -61,6 +66,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This battle between the Kurus and the Pandavas, resembling that (of old) between the gods and the Asuras, will be spoken of as exceedingly wonderful by all men. I am scarcely gratified by listening to thy narrations of this stirring battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्चर्यभूतं लोकेषु कथयिष्यन्ति मानवाः।  
@@ -80,6 +90,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me, therefore, about this combat between Artayani (Salya) and Subhadra's son.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +121,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Beholding his driver slain, Salya, upraising a mace made wholly of iron, jumped down in rage from his excellent car. Bhima, then taking up his own huge mace, quickly rushed towards Salya who then resembled the blazing Yuga-fire or the Destroyer himself armed with his bludgeon. Subhadra's son also, taking up a prodigious mace resembling the bolt of heaven, addressed Salya, saying, 'Come, Come!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सादितं प्रेक्ष्य यन्तारं शल्यः सर्वायसीं गदाम्।  
@@ -125,6 +145,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhima, however, with much ado, persuaded him to stand aside.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +197,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The valiant Bhimasena, then, having persuaded Subhadra's son to stand aside, approached Salya in battle and stood immovable as a hill.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वारयित्वा तु सौभद्रं भीमसेनः प्रतापवान्।  
@@ -191,6 +221,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty ruler of Madras also, beheld Bhima, and proceeded towards him like a tiger towards an elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +247,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then was heard there the loud blare of trumpets and conchs by thousands and leonine shouts, and the sound of drums.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तूर्यनिनादाश्च शङ्खानां च सहस्रशः।  
@@ -232,6 +272,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And loud cries of 'Bravo, Bravo,' arose among hundreds of Pandava and Kaurava warriors rushing towards each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यतां शतशो ह्यासीदन्योन्यमभिधावताम् ।  
@@ -251,6 +296,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is none else among all the kings, O Bharata, save the ruler of Madras who can venture to bear the might of Bhimasena in battle; similarly, who else save Vrikodara, in the world, can venture to bear the impetus of the illustrious Salya's mace in battle?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +342,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bound in hempen strings mixed with wires of gold, the prodigious mace, of Bhima, capable of delighting by its beauty all spectators, being grasped by him, shone, brilliantly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पट्‌टैर्जाम्बूनदैर्बद्धा बभूव जनहर्षणी ।  
@@ -311,6 +366,13 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And similarly the mace of Salya, also, who coursed in beautiful circles, looked like a blazing flash of lightning.
+
+Both of them roared like bulls, and both coursed in circles.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +394,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And both Salya and Vrikodara, standing as they did, with their maces slightly bent, looked like a couple of horned bulls.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ वृषाविव नर्दन्तौ मण्डलानि विचेरतुः।  
@@ -351,6 +418,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whether as regards coursing in circles or in whirling and striking with their maces, the combat that took place between those two lions among men was in every way equal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +444,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Struck by Bhimasena with his mace, the prodigious mace of Salya, emitting fierce sparks of fire, soon broke unto fragments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताडिता भीमसेनेन शल्यस्य महती गदा।  
@@ -391,6 +468,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And similarly, Bhimasena's mace, struck by the foe, looked beautiful like a tree covered fire-flies during the season of rains at even-tide.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +494,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mace that the ruler of Madras hurled in that battle, irradiating the welkin, O Bharata, frequently caused sparks of fire (to fly around).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदा क्षिप्ता तु समरे मद्रराजेन भारत।  
@@ -431,6 +518,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, the mace hurled by Bhimasena at the foe scorched his antagonist's forces like a fierce meteor falling down (from the firmament).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +575,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And both those best of maces, striking against each other, resembled sighing she-snakes and caused flashes of fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नखैरिव महाव्याघ्रौ दन्तैरिव महागजौ।  
@@ -509,6 +606,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like two large tigers attacking each other with their claws, or like two mighty elephants with their tusks, those mighty warriors coursed in circles, encountering each other with those two foremost of maces, and soon covered with blood, those two illustrious warriors seemed to resemble a couple of flowering Kinsukas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गदाग्राभिहतौ क्षणेन रुधिरोक्षितौ।  
@@ -528,6 +630,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the blows, loud as Indra's thunder, of the maces wielded by those two lions among men were heard on all sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +656,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Struck by the ruler of Madras with his mace on both the left and the right side, Bhima moved not in the least, like a hill riven by the thunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदया मद्रराजेन सव्यदक्षिणमाहतः ।  
@@ -568,6 +680,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, the mighty ruler of Madras, struck by Bhima with his mace, patiently stood still like a hill struck with the thunder. Both of them, with upraised maces, endued as they were with great impetus, fell upon each other, coursing in shorter circles.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -609,6 +726,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Quickly nearing each other, then by eight steps and falling upon each other like two elephants, they suddenly struck each other with those maces of theirs made entirely or iron.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाप्लुत्य पदान्यष्टौ संनिपत्य गजाविव।  
@@ -629,6 +751,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And each of those heroes, in consequence of the other's impetuosity and violence being struck with each other's mace, fell down at the same instant of time like a couple of Indra's poles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ परस्परवेगाच्च गदाभ्यां च भृशाहतौ।  
@@ -648,6 +775,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mighty car-warrior Kritavarman quickly approached Salya who, deprived of his senses, was breathing hard as he lay on the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -689,6 +821,13 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding him, O king, struck violently with the mace, and writhing like a snake, and deprived of his senses in a swoon, the mighty car-warrior Kritavarman, taking him upon his car, quickly bore the ruler of Madras away from the field. Reeling like a drunken man, the heroic Bhima of mighty arms, rising up within the twinkling of an eye, stood mace in hand. Thy sons then, beholding the ruler of the Madras turn away from the fight, began, O sire, to tremble, along with their elephants, and foot-soldiers, and cavalry, and cars.
+
+Ground then by the Pandavas desirous of victory, those warriors of thy army, struck with fear, fled away in all directions, like masses of clouds driven away by the wind. And those mighty car-warriors, viz., the Pandavas, having vanquished the Dhritarashtras, looked resplendent in that battle. O king, like blazing fires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्वरथमारोप्य मद्राणामधिपं रणे।  
@@ -708,6 +847,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they uttered loud leonine roars, and blew their conchs, elated with joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -753,6 +897,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they beat their drums, large and small, and cymbals and other instruments.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

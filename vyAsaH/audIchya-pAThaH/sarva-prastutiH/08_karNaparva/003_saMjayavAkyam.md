@@ -29,6 +29,11 @@ title_full = "003 दुर्योधनके द्वारा सेना
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Upon the fall of the great bowman Drona, thy sons, those mighty car-warriors, became pale and deprived of their senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हते द्रोणे महेष्वासे तव पुत्रा महारथाः।  
@@ -53,6 +58,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Armed with weapons, all of them, O monarch, hung down their heads. Afflicted with grief and without looking at one another, they stood perfectly silent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +90,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding them with such afflicted countenances, thy troops, O Bharata, themselves perturbed by grief, vacantly gazed upwards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् दृष्ट्‌वा व्यथिताकारान् सैन्यानि तव भारत।  
@@ -105,6 +120,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing Drona slain in battle, the weapons of many of them, O king, dyed with blood, dropped from their hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शस्त्राण्येषां तु राजेन्द्र शोणिताक्तानि सर्वशः।  
@@ -124,6 +144,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Innumerable weapons, again, O Bharata, still retained in the grasp of the soldiers, seemed in their pendent attitude, to resemble falling meteors in the sky.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +175,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then king Duryodhana, O monarch, beholding that army of thine thus standing as if paralysed and lifeless, said, "Relying upon the might of your army I have summoned the Pandavas to battle and caused this passage-at-arms to commence!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु स्तिमितं दृष्ट्‌वा गतसत्त्वमवस्थितम्।  
@@ -175,6 +205,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the fall of Drona, however, the prospect seems to be cheerless. Warriors engaged in battle all die in battle. Engaged in battle, a warrior may have either victory or death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवतां बाहुवीर्यं हि समाश्रित्य मया युधि।  
@@ -196,6 +231,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What can be strange then in this (viz., the death of Drona)? Fight ye with faces turned towards every direction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +266,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold now the high-souled Karna, the son of Vikartana, that great bowman of mighty strength, careering in battle, using his celestial weapons!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यध्वं च महात्मानं कर्णं वैकर्तनं युधि।  
@@ -251,6 +296,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through fear of that warrior in battle, that coward, viz., Dhananjaya, the son of Kunti, always turns back like a small deer at the sight of a lion!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य वै युधि संत्रासात् कुन्तीपुत्रो धनंजयः।  
@@ -270,6 +320,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is he who, by the ordinary methods of human battle, brought the mighty Bhimasena endued with the strength of 10,000 elephants to that plight!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +351,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is he who, uttering a loud roar, slew with his invincible dart the brave Ghatotkaca of a 1,000 illusions and well-acquainted with celestial weapons!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन दिव्यास्त्रविच्छूरो मायावी स घटोत्कचः।  
@@ -315,6 +375,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold today the inexhaustible might of arms of that intelligent warrior of sure aim and invincible energy!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +406,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the sons of Pandu behold today the prowess of both Ashvatthama and Karna resembling that of Vishnu and Vasava!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणपुत्रस्य विक्रान्तं राधेयस्यैव चोभयोः।  
@@ -361,6 +431,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of you are singly able to slay the sons of Pandu with their troops in battle! How much more then are you capable, when united together, of that feat!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +467,11 @@ _संजयने कहा—_ महाराज! महाधनुर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with great energy and accomplished in weapons, you will today behold one another engaged in the achievement of mighty tasks!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +513,11 @@ _संजय कहते हैं—_ निष्पाप नरेश! ऐ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Having said these words, O sinless one, thy son Duryodhana, with his brothers, made Karna the generalissimo (of the Kuru army). Obtaining the command, the mighty car-warrior Karna, so fierce in battle, uttered loud roars and fought with the foe. He caused, O sire, a great carnage among the Srinjayas, the Pancalas, the Kekayas, and the Videhas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सृंजयानां सर्वेषां पञ्चालानां च मारिष।  
@@ -452,6 +537,11 @@ _संजय कहते हैं—_ निष्पाप नरेश! ऐ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From his bow issued innumerable lines of arrows, one close behind the wings of another, like flights of bees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +573,11 @@ _संजय कहते हैं—_ निष्पाप नरेश! ऐ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having afflicted the Pancalas and the Pandavas endued with great activity, and slain thousands of warriors, he was at last slain by Arjuna!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

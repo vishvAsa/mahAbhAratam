@@ -42,6 +42,11 @@ title = "10 वीतरागभयक्रोधा मन्मया"
 (Tai. A., 3.13.1). 'Dhiras' means the foremost among the wise. The
 meaning is the wise know the manner of His birth thus. It is not that I protect only those who resort to Me in incarnations in the shapes of gods, men etc.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Weaned are they from desire, dread and passion; full of Me, are they; entirely reliant on Me, are they; manyfootnote{A distinct declaration of the plurality of souls.} are they, who, purified by wisdom-meditation (jñāna-tapas), have come to My state (mad-bhāva).’
+</details>
 </details>
 
 </div>
@@ -144,9 +149,27 @@ answer is:
 वा। तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते इति हि वक्ष्यति।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 वीतेति। वीतरागभयक्रोधाः मामुपाश्रिताः ज्ञानतपसा पूताः बहवो मन्मयाः मद्भावमागताः, रागभयादित्यागपूर्वकं केवल- ज्ञानयोगमाश्रित्य तत एव परिशुद्धा अनेके ब्रह्मविदो मोक्षं प्राप्ता इत्यर्थः। केवलज्ञाननिष्ठा इति। इतरतपोनैरपेक्ष्येण ज्ञानयोगनिष्ठा इत्यर्थः। ननु किमत्र ज्ञापकम्? अत आह— लिङ्गमिति। ‘ज्ञानतपसा पूताः’ इति विशेषणमेव लिङ्गं ज्ञापकम्। ज्ञानमेव तपो ज्ञानतप इति हि समासः। तत्रैवकारेण तपोऽन्तरव्यवच्छेद इति भावः। यद्वा ज्ञाने तपस्त्वारोपणात् तपोऽन्तरव्यवच्छेदः। सति त्वितरतपसि किमिति ज्ञाने तपस्त्वारोपणपूर्वकं कृत्रिमतपसो ज्ञानस्योपादानम्? न हि ज्ञानं वस्तुतस्तपः इति॥१०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Free from passion, fear and anger, absorbed in Me, taking refuge in Me, purified by the fire (tapas) of wisdom, many have reached My being.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+वीतरागेति । भोगेषूपकारिषु च राग आध्यात्मिकाद्युपद्रवेभ्यो भयं न्यस्यापकारिषु क्रोधः । क्रोध इत्यापस्तम्बेनोक्तानां भूतदाहीयानां दुर्गुणानामुपलक्षणम् । तीव्रमुमुक्षया सदसद्विवेकवैराग्याभ्यां वीता विशिष्य निर्गता रागभयक्रोधा येषां ते वीतरागभयक्रोधाः ज्ञानतपसा ज्ञानं ब्रह्मैवाहमिति साक्षाद्ब्रह्मण्यात्मत्ववेदनमप्रतिबद्धं यज्ज्ञानं तदेव तपः मुमुक्षोर्यतः कर्तव्यं ऽमनसश्चेन्द्रियाणां च ह्येकाग्र्यं परमं तपःऽ इति स्मरणात्तेन ज्ञानतपसा पूताः सम्यग्विनष्टानात्मस्वभावत्वेन शुद्ध आत्मा मनो येषां ते शुद्धात्मानो बहवो वामदेवादयो मुमुक्षवः स्वयं सर्वदा मामुपाश्रिताः मामपूर्वमनपरमनन्तरमबाह्यमद्वितीयं परं ब्रह्मैवोपाश्रिताः । उपश्रयणं नाम सर्वं ब्रह्मैवेति बहिरन्तः सर्वत्र प्रत्यग्दृष्ट्या सदैकत्वदर्शनं तदेव कुर्वन्तः सन्तो मन्मया मदात्मना पूर्णा भूत्वा देहपातान्तरं मद्भावं ब्रह्मात्मनावस्थानलक्षणमागताः । विदेहमुक्तिं प्राप्तां इत्यर्थः ।  
+ननु सर्वे प्राणिनः सुधाब्धाविव त्वय्येवाद्वितीये परे ब्रह्मणि तिष्ठन्ति त्वदात्रासस्य सर्वसमत्वे केभ्यश्चिदेव तत्र मुक्तिं प्रयच्छसि नतु सर्वेभ्यः कस्तवायं पक्षपात इत्याशङ्कायां न । सुधाब्धिवासस्य सर्वसमत्वेऽपि निपीतसुधानामेवामरत्वं न त्वितरेषां यथा, तथैव मय्यवस्थानस्य सर्वसमत्वेऽपि मामेकं परं भावं ये भजन्ति तेषामेव विमुक्तिर्न त्वपरं भावं भजतां कामिनामिति ‘तं यथायथोपासते तथैव भवति’ इत्येतच्छ्रुत्यर्थमनुसृत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+वीतेति । वासुदेवः सर्वमिति मद्वुद्ध्या वीताः कवलिताः स्वेष्टविषयाभिलाषो रागश्च स्वभिन्नवस्तुदर्शनजं भयं च कामापूरणसंजातः क्रोधश्च येषां ते वीतरागभयक्रोधाः, स्वान्तर्बहिर्विजृम्भितविक्षेपद्वयाभावात् देहादावहंममाभिमानस्य दुस्त्यजत्वात् , ते कथं वीतरागपदं भजन्तीति तत्राहमन्मया इति । मद्व्यतिरेकेण देहतदभिमानाभावात् सर्वं मन्मयमेव पश्यन्तीति मन्मयाः पूर्णांहंभावान्वारूढा इत्यर्थः । परिच्छिन्नाहंभावं विना तेषां पूर्णांहंभावः कथमिति तत्राह- मामुपाश्रिता इति । परिच्छिन्नाहंभावं प्रत्यक्त्वेन प्रविलाप्य प्रत्यगभेदेन परमात्मानं मामुपाश्रिताः ब्रह्मात्मनिष्ठाकबलितपरिच्छिन्नाहंमतित्वात् ऽभावाभावकलावनिर्मुक्तः सर्वसंशयध्वस्तः पूर्णांहंभावः कृतकृत्यो भवतिऽ इति श्रुतेः । एवंभूताः परिगणनीयाः कियन्त इति तत्राहबहव इति । इत्थंभूताः कृतकृत्या बहवो ऽनेके श्रीशुकवामदेवप्रभृतयो वर्तन्त इत्यर्थः । तूलाविद्यापरिणामाईशवारूढत्वेन तेषामपवित्रत्वात् ते कथं कैवल्यस्पर्शनाहर्हा इति तत्राह-पूता इति । पाविता इत्यर्थः । केनेत्यत आह-ज्ञानतपसेति । अविद्याद्वयतत्कार्यग्रासकप्रत्यगभिन्नब्रह्मज्ञानमेव तपः तेनाईशवस्पर्शनदोषतः पाविता इत्यर्थः । ते कमागता इति तत्राहमद्भावमिति । स्वाविद्याद्वयतत्कार्यापवित्रग्रासकं मद्भावलक्षणं कैवल्यमागताः ये पूर्वं देवा ऋषयश्च तद्विदुः ते तन्मयाः ऽअमृता वै बभूवुःऽ इति श्रुतेः । ज्ञानतपसेति विशेषाणात् भगवद्भावलक्षणस्य कैवल्यस्य तद्भावज्ञानं विनोपायान्तरागम्यता द्योत्यते ।  
+ऽतान्यहं वेद सर्वाणि न त्वं वेत्थऽ इत्यादिना विद्याऽविद्योपाधिकत्वेन जीवेश्वरौ प्रकल्प्य तत्रेश्वरस्य वशीकृतविद्याऽविद्यत्वेन जगत्सर्गस्थितिभङ्गहेतुत्वेन सर्वज्ञत्वादिविशेषणविशिष्टत्वेन च नित्यशुद्धबुद्धपरमानन्दतां प्रतिपाद्याविद्यावशं प्रपन्नस्य जीवस्येश्वरप्रसादलब्धज्ञानेनाज्ञाननिवृत्तितः प्रत्यगभिन्नब्रह्मस्वरूपावस्थानलक्षणकैवल्यप्राप्तिरुक्ता । इदानीं तवेश्वरस्य सर्वसमत्वेन सर्वेषु समदयत्वाद्यदि त्वं समत्वसिद्धये सर्वेषां त्वद्भावलक्षणं कैवल्यं ददासि, तदा त्वदुक्तोपायोपेयात्मकनिष्ठाद्वयस्याकिंचित्करता; तस्य सर्वसाधारणत्वाभावात् निष्ठाद्वयस्य संप्राप्ताकिंचित्करताऽपनुत्तये निष्ठाद्वयानुष्ठातॄणां केषांचित् कैवल्यं दत्त्वा केषांचिन्निष्ठाद्वयबहिःष्ठानां यदि तन्न दास्यसि तदा तव विषमदृष्टित्वेन सर्वत्र रागद्वेषादिमत्त्वेन च सर्वसमत्वलक्षणेश्वरता कथं सिद्धुं पारयतीति प्राप्ते, तत्रोच्यते—
 </details>
 </details>
 
@@ -169,6 +192,11 @@ answer is:
 भगवान् प्रचुरः को विशेषो ज्ञानिना इत्यत आह **सर्वत्रे**ति। सर्वेषु
 पदार्थेषु किञ्चित्सत्तादिकम्। मदायत्तमेव सर्वे पश्यन्तीत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Freed from affection, (hope), fear and anger, having seen Me, the Supreme, and sought Me as the asylum, many have become pure with penance of knowledge and attained to the state of being with Me.
+</details>
 </details>
 
 </div>
@@ -184,6 +212,27 @@ answer is:
 <details><summary>शङ्करनारायणः</summary>
 
 4.10 Vita-etc. Therefore many persons, who realise in this manner are free anger etc., because they have \[all\] their desires completely fulfilled, due to their being full of Me; and who perform actions which are to be performed and which do not yield any fruit \[for them\] - they have attained My own nature. For-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+वीतरागभयक्रोधा मन्मया मद्व्यपाश्रयाः ।  
+बहवो ज्ञानतपसा पूता मद्भावमागताः ॥ १० ॥
+
+प्. ९६) यथोक्तज्ञानलक्षणेन निरतिशयशुद्धिहेतुना व्रतविशेषेण  
+पूताः पवित्राः सन्तो बहवो योगिनो मद्भावं मामिकां सत्ताम्  
+आगताः मदभेदं प्राप्ता इत्यर्थः । यतो विज्ञानपरिशीलनात्  
+वीतरागभयक्रोधाः रागो विषयेषु अभिलाषः, तथा  
+तद्विघातहेतुभ्योऽशक्यप्रतीकारेभ्यो भयं त्रासः, तथा  
+शक्यप्रतीकारेषु क्रोधः इति । एते संसारदुर्गदुरुच्छेदनिगडभूता  
+दोषा वीता विगतास्त्रुटिता येषां ते, अत एव मन्मयाः  
+मदेकस्वभावाः मद्व्यपाश्रयाः अहमेव व्यपाश्रयो निरपायत्वात्  
+विशिष्टोऽपाश्रयः स्थितिहेतुर्येषां, ते तथाविधाः ॥ १० ॥  
+ननु प्रबन्धतो भगवता एकमेव तत्त्वं  
+यथाप्रतिपादितविशेषणविशिष्टं परमार्थसत्त्वेन प्रतिपादितं,  
+तदेवच इदानीमहन्तया व्यपदिश्यते । तत् कथं केचिदेव  
+मद्भावमागता इति उच्यते इति अर्जुनस्य  
+सम्यगगृहीतपारमेश्वरक्रीडाविधेर्विकल्पमाशंक्य आह
 </details>
 </details>
 
@@ -281,6 +330,16 @@ absorbed in Me; माम् Me; उपाश्रिताः taking refuge in
 attachment to senseobjects ceases. When he realises he is the constant;
 indestructible; eternal Self and that change is simply a ality of the body; then he becomes fearless. When he becomes desireless; when he is free from selfishness; when he beholds the Self only everywhere; how can anger arise in himHe who takes refuge in Brahman or the Absolute becomes firmly devoted to Him. He becomes,absorbed in Him (Brahmalina or Brahmanishtha). Jnanatapas is the fire of wisdom. Just as fire burns cotton; so also this Jnanatapas burns all the latent tendencies
 (Vasanas); cravings (Trishnas); mental impressions (Samskaras); sins and all actions; and purifies the aspirants. (Cf.II.56IV.19to37).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Free from attachment, fear and anger, with their minds intent on Me, taking refuge in Me, purified by knowledge and penance, many have attained My Being.
+</details>
+
+<details><summary>Telang</summary>
+
+Many from whom affection, fear, and wrath have departed, who are full of me, who depend on me, and who are purified by the penance of knowledge, have come into my essence.
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "021 गान्धारीके द्वारा कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Gandhari said, ‘Then the mighty Karna, that great bowman, lieth on the ground! In battle he was like a blazing fire! That fire, however, hath now been extinguished by the energy of Partha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष वैकर्तनः शेते महेष्वासो महारथः।  
@@ -60,6 +65,11 @@ _गान्धारी बोलीं—_ श्रीकृष्ण! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, Vikartana’s son Karna, after having slain many atirathas, has been prostrated on the bare ground, and is drenched with blood. Wrathful and possessed of great energy, he was a great bowman and a mighty car-warrior.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य वैकर्तनं कर्णं निहत्यातिरथान् बहून्।  
@@ -79,6 +89,11 @@ _गान्धारी बोलीं—_ श्रीकृष्ण! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slain in battle by the wielder of gandiva, that hero now sleepeth on the ground. My sons, those mighty car-warriors, from fear of the Pandavas, fought, placing Karna at their head, like a herd of elephants with its leader to the fore.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +122,11 @@ _गान्धारी बोलीं—_ श्रीकृष्ण! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, like a tiger slain by a lion, or an elephant by an infuriated elephant, that warrior hath been slain in battle by Savyasaci.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +158,11 @@ _गान्धारी बोलीं—_ श्रीकृष्ण! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Assembled together, O tiger among men, the wives of that warrior, with dishevelled tresses and loud wails of grief, are sitting around that fallen hero!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेताः पुरुषव्याघ्र निहतं शूरमाहवे।  
@@ -161,6 +186,11 @@ _गान्धारी बोलीं—_ श्रीकृष्ण! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with anxiety caused by the thoughts of that warrior, king Yudhishthira the just could not, for thirteen years, obtain a wink of sleep! Incapable of being checked by foes in battle like Maghavat himself who is invincible by enemies, Karna was like the all-destroying fire of fierce flames at the end of the yuga, and immovable like Himavat himself! That hero became the protector of Dhritarashtra’s son, O Madhava! Alas, deprived of life, he now lieth on the bare ground, like a tree prostrated by the wind!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +226,11 @@ _गान्धारी बोलीं—_ श्रीकृष्ण! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, the wife of Karna and mother of Vrishasena, is indulging in piteous lamentations and crying and weeping and falling upon the ground! Even now she exclaims, "Without doubt, thy preceptor’s curse hath pursued thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य कर्णस्य पत्नीं त्वं वृषसेनस्य मातरम्।  
@@ -217,6 +252,11 @@ _गान्धारी बोलीं—_ श्रीकृष्ण! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the wheel of thy car was swallowed up by the Earth, the cruel Dhananjaya cut off thy head with an arrow! Alas, fie (on the heroism and skill)!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +282,11 @@ _गान्धारी बोलीं—_ श्रीकृष्ण! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That lady, the mother of Sushena, exceedingly afflicted and uttering cries of woe, is falling down, deprived of her senses, at the sight of the mighty-armed and brave Karna prostrated on the earth, with his waist still encircled with a belt of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हाहा धिगेषा पतिता विसंज्ञा  
@@ -266,6 +311,11 @@ _गान्धारी बोलीं—_ श्रीकृष्ण! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Carnivorous creatures, feeding on the body of that illustrious hero, have reduced it to very small dimensions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पावशेषोऽपि कृतो महात्मा  
@@ -289,6 +339,11 @@ _गान्धारी बोलीं—_ श्रीकृष्ण! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sight is not gladdening, like that of the moon on the fourteenth night of the dark fortnight. Falling down on the earth, the cheerless dame is rising up again. Burning with grief on account of the death of her son also, she cometh and smelleth the face of her lord!’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -44,6 +44,11 @@ title = "08 असत्यमप्रतिष्ठन् ते"
 
 16.8 They maintain that the universe is 'without truth,' viz., they do not accept that this universe, which is the effect of Brahman denoted by the term Satya, has Brahman for its Self. They contend that it is bereft of any 'foundation,' viz., they do not accept that it has Brahman for its foundation. Brahman as Ananta supports the earth and bears all the worlds, as declared in 'This earth, sustained upon the head of this great serpent, supports in its turn, this garland of worlds, along with their men, demons and gods' (V.P., 2.5.27). They say that it is 'without a Lord,' viz. they don't accept that this universe is controlled by Me, the Lord of all, the Supreme Brahman, whose will is always true. It has been already averred: 'I am the origin of all; from Me proceed everything' (10.8). And they also contend thus: 'What else can exist without mutual causation;' i.e., except by the union of the male and the female among men, beasts etc. What else exists apart from this nature; The meaning is that nothing else is seen. Therefore the entire world is rooted in sexual lust.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Say they : "the Universe is unreal, without prop, footnote{Dakshasmriti: 'Sandhyā-hīno2 ṣuchir nityam &c.} without Lord; and what else is it but the product of mutual union, (of male and female) having lust for (its) cause?"
+</details>
 </details>
 
 </div>
@@ -149,6 +154,7 @@ beings is the cause of the world. This is the view of the materialists.
 नान्यददृष्टेश्वरादीत्याहुरिति लोकायतिकदृष्टिरियम्।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 असत्यमिति। ते जगद् असत्यमप्रतिष्ठमनीश्वरं चाहुः। अपरस्परसम्भूतं किञ्चिन्न। कामहेतुकम्। असत्यप्रायाः अनृतप्रचुराः। असत्यं सत्यरहितम्। ‘आत्मवन्मन्यते जगदि’ति न्यायादिति भावः। जगतोऽसत्यत्वं तद्गतप्राणिद्वारेति बोध्यम्। जगति कोऽपि प्राणी सत्यवान् न भवतीत्यर्थः। अप्रतिष्ठं धर्माधर्माख्यप्रतिष्ठारहितम् , धर्माधर्मपरतन्त्रं न भवतीत्यर्थः। जन्मान्तरकृतधर्माधर्मवशात् प्राणिनां सुखदुःखसम्भव इति वचनमयुक्तम् , किन्तु स्वाभाविक एव सुखदुःखानुभवः प्राणिनामिति भावः। धर्माधर्मसव्यपेक्षं धर्माधर्मसापेक्षं यथा, तथा अस्य प्राणिवर्गस्य शासिता शिक्षकः कश्चिदीश्वरो न विद्यत इत्यन्वयः। ईश्वरेऽभ्युपगते सति धर्माधर्माभ्युपगमः स्यात्। ततश्चाधर्मानुष्ठानान्नरकादिभयमाशङ्क् येतेति कृत्वा तावदीश्वरमेव नाभ्युपगच्छन्त्यासुरा जना इति भावः। 
@@ -168,6 +174,23 @@ beings is the cause of the world. This is the view of the materialists.
 [^२_८१४]: ‘अपरस्पराःक्रियासातत्ये’ (पा.सू. ६-१-१४२) इति सूत्रे इति शेषः। 
 
 [[८१४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+They say, "the universe is unreal, without a basis, without a Lord, born of mutual union, brought about by lust; what else?"
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+असत्यमिति । दयातःपःसत्यशौचरहितास्ते आसुरा जना यथा स्वयमसम्यपरास्तथा जगत्सर्वमप्यसत्यं आहुः प्राहुः । वेदाः वेदोक्तधर्मास्तत्फलभूता लोकाश्च सर्वे मिथ्यैवेति वदन्तीत्यर्थः । ननु सुखदुःखादिभेदलक्षणं जगद्वैचित्र्यं दृश्यते यतस्तत्कारणं धर्माधर्मौ तन्मूलभूतौ वेदाश्च लोकाश्च सर्वं सत्यमित्यवगन्तुं शक्यत इत्यत आह— अप्रतिष्ठमिति । प्रतिष्ठन्त्यनेनेति प्रतिष्ठा कारणं सुखदुःखादिवैचित्र्यहेतुभूतौ धर्माधर्मौ न प्रतिष्ठाऽस्येत्यप्रतिष्ठं प्राहुर्न धर्माधर्मनिमित्तकं जगद्वैचित्र्यं । किंतु वस्तुस्वभावादेव सुखदुःखादिवैचित्र्यमिति वदन्तीत्यर्थः । तथा अनीश्वरं च न यस्येश्वर उत्पत्तिकारणं तदनीश्वरं जगदाहुरित्यर्थः । नन्वीश्वरस्य जगदुत्पत्तिकारणत्वानङ्गीकारे कथं प्रजासर्ग इत्यत आह—अपरस्परसंभूतमिति । अपरश्च परश्च अपरस्परं मिथुनं तस्मात्संभूतमपरस्परसंभूतं प्राहुः । स्त्रीपुंसयोः संयोगाज्जगत्सर्वं जातमिति वदन्तीत्यर्थः । ननु तयोरपि प्रेरकं निमित्तकारणमीश्वरोऽभ्युपगन्तव्य इत्यत आह—कामहैतुकमिति । प्रजासर्गे काम एव हेतुर्यस्य तत्कामहेतुकं कामहेतुकमेव कामहैतुकं । तयोः प्रेरणे प्रजासृष्टौ काम एव कारणं किमन्यत्ततोऽन्यत्कारणं किमस्तीति प्राहुः । दृष्टं त्यक्त्वा अदृष्टस्य धर्मादेरीश्वरस्य वा कारणत्वकल्पना न युक्तेति वदन्तीत्यर्थः ।  
+एवं तेषामासुराणां प्रत्यक्षैकमानवतां निश्चयमुक्त्वा निश्चयस्य कार्यमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+असत्यमिति । यथा वयमनृतप्रायाः तथेद्ं जगदसत्यम् । नास्य धर्माधर्मौ प्रतिष्ठाहेतू विद्येते । अत एवाप्रतिष्ठितं जगदाहुः । न च जगच्छासितेश्वरो विद्यते । यत एवमतो निरीश्वरं जगदाहुः । के ते ? आसुरा जनाः । तर्हि जगत्कस्मादुत्पन्नमिति तत्राह—अपरस्परेति । अपरः परश्चेत्यपरस्परम्, अपरस्परतः अन्योन्यतः स्त्रीपुरुषमिथुनात् जगत्सम्भूतम् । किमन्यदस्ति कारणम् ? किं तु स्त्रीपुरुषयोरन्योन्यसंयोगः कामः, स एव प्रवाहरूपेण हेतुः । एवं कामहेतुकम् । न हि कामातिरेकेण धर्माधर्मादिकारणान्तरं विद्यत इति लौकायतिकदृष्टिमाश्रित्य प्राहुरित्यर्थः ।  
+कां दृष्टिमवष्टभ्यैवमेते वदन्तीति तत्राह—
 </details>
 </details>
 
@@ -208,6 +231,11 @@ beings is the cause of the world. This is the view of the materialists.
 **परस्परे**ति। यद्वाऽनेन परव्याख्यानासाधुत्वमुपपादयति। भगवता
 परस्परसम्भवस्योक्तत्वात् तद्वचनं कथमासुरं इति। ईश्वराक्षेपे तात्पर्यमिति
 चेत्; न पुनरुक्तिप्रसङ्गात्।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+"The universe is unreal, unsupported (without any basis)," they say, "without a God, is not produced by things mutually related as cause and effect. What then? It is quite another thing (It is neither real nor unreal). It is caused by Kama (i.e., Avidya or Nescience, the cause of Kama)."
 </details>
 </details>
 
@@ -323,6 +351,16 @@ what else;"
 जगत् the world; आहुः say; अनीश्वरम् without a God; अपरस्परसम्भूतम्
 brought about by mutual union; किम् what; अन्यत else; कामहैतुकम् with lust for its cause.Commentary They hold that the universe is without any substratum or support or an undying basic reality.This is a description of the opinion of atheists like the Charvakas and other materialists.
 They do not believe in the existence of Brahman Who is the support of this world. They do not even accept the existence of an Isvara in this world. They say We are unreal. Therefore this world also is unreal; the scriptures which declare the truth are also unreal. What else but lust can be the cause of this universe Sexual passion is the sole cause of all living creatures. There is no such thing as the theory of Karma. The whole world is caused by the mutual union of man and woman under the impulse of lust. There is neither virtue nor vice. There is no Lord Who dispenses the fruits of actions of the individuals according to virtue and vice. Dharma and Adharma are not the basis of this world. Sexual desire is the sole basis for this universe. This world is a world of chance. They are not endowed with the faculty of introspection. They are ignorant of the field (Nature) and knower of the field (God).Mutual union Sexual union it may mean the union of atoms. The world arose from the combination of atoms according to the Vaiseshikas.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+They describe the world as being without a truth, without a basis, without a God and brought about by mutual union—as nothing but originating in lust.
+</details>
+
+<details><summary>Telang</summary>
+
+They say the universe is devoid of truth, devoid of fixed principle, and devoid of a ruler, produced by union (of male and female) caused by lust, and nothing else.
 </details>
 </details>
 

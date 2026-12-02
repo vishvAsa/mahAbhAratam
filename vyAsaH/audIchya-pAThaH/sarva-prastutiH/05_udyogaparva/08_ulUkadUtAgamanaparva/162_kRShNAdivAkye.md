@@ -29,6 +29,11 @@ title_full = "162 पाण्डवपक्षकी ओरसे दुर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'O monarch, provoking Arjuna still further who was like a snake of virulent poison, by means of those wordy strokes of his Uluka once more repeated the words he had once spoken.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूकस्त्वर्जुनं भूयो यथोक्तं वाक्यमब्रवीत्।  
@@ -74,6 +79,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandavas had before such repetition, been sufficiently provoked, but hearing these words (a second time) and receiving those censures through the gambler's son, they were provoked beyond endurance. They all stood up, and began to stretch their arms. And looking like enraged snakes of virulent poison, they began to cast their eyes on one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसनेषूदतिष्ठन्त बाहूंश्चैव प्रचिक्षिपुः ।  
@@ -100,6 +110,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhimasena, with face downwards, and breathing heavily like a snake, began to glance obliquely at Kesava, directing the blood-red corners of his eyes towards him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवाक्‌शिरा भीमसेनः समुदैक्षत केशवम्।  
@@ -120,6 +135,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding the Wind-god's son to be greatly afflicted and extremely provoked with rage, he of Dasarha's race smilingly addressed the gambler's son and said, 'Depart hence without a moment's delay.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्तं वातात्मजं दृष्ट्‌वा क्रोधेनाभिहतं भृशम्।  
@@ -139,6 +159,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O gambler's son, and say unto Suyodhana these words, viz.,--Thy words have been heard and sense understood. Let that take place which thou desirest.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +191,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said this, O best of monarchs, the mighty-armed Kesava looked once more at Yudhishthira endued with great wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महाबाहुः केशवो राजसत्तम।  
@@ -189,6 +219,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then in the midst and presence of all the Srinjayas, of Krishna possessed of great fame, of Drupada with his sons, of Virata, and all the kings (there assembled), Uluka once more repeated unto Arjuna the words he had said, provoking him still further thereby, like one annoying wrathful snake of virulent poison by means of a stake. And he also said unto all of them, viz.,--Krishna and others, those words that Duryodhana had instructed him to say.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +249,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing those harsh and highly disagreeable words uttered by Uluka, Partha was greatly excited and wiped the sweat off his forehead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूकस्य तु तद् वाक्यं पापं दारुणमीरितम्।  
@@ -233,6 +273,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding Partha, O king, in that condition, that assembly of monarchs could not bear it at all. And at that insult to Krishna and the high-souled Partha, the car-warriors of the Pandavas were greatly agitated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +303,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though endued with great steadiness of mind, those tigers among men began to burn with anger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +340,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Dhrishtadyumna and Sikhandin and that mighty car-warrior, Satyaki, and the five Kekaya brothers, and the Rakshasa Ghatotkacha, the sons of Draupadi, and Abhimanyu, and king Dhrishtaketu, and Bhimasena, endued with great prowess, and those mighty car-warriors--the twins,--jumped up from their seats, their eyes red with anger, tossing their handsome arms decked with red sandal-paste and ornaments of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +392,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Vrikodara, the son of Kunti, understanding their gestures and hearts, sprang up from his seat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामाकारभावज्ञः कुन्तीपुत्रो वृकोदरः ॥ १७ ॥  
@@ -367,6 +427,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And gnashing his teeth, and licking with his tongue the corners of his mouth, and burning with rage, and squeezing his hands and turning his eyes fiercely, said these words unto Uluka, Ignorant fool, thy words have now been heard which Duryodhana said unto thee for the object of provoking us as if we were a set of imbeciles!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशक्तानामिवास्माकं प्रोत्साहननिमित्तकम् ॥ १९ ॥  
@@ -393,6 +458,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hear now the words which I say and which thou art to repeat unto the inaccessible Suyodhana in the midst of all the Kshatriyas and in the hearing of the Suta's son and the wicked-hearted Sakuni.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +513,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We always seek to gratify our elder brother! It was for this, O thou of wicked behaviour, that we tolerated thy acts. Dost thou not regard this as highly fortunate for thee? It was for only the good of our race that king Yudhishthira the Just, endued with great intelligence, sent Hrishikesa to the Kurus for bringing about a peace!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेषितश्चहृषीकेशः शमाकाङ्क्षी कुरून् प्रति।  
@@ -483,6 +558,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Impelled by Fate, without doubt, thou art desirous of repairing unto Yama's abode! Come, fight with us. That, however, is certainly to take place tomorrow! I have, indeed, vowed to slay thee with thy brothers! O sinful fool, do not entertain the slightest doubt, for it will be as I have vowed!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयापि च प्रतिज्ञातो वधः सभ्रातृकस्य ते।  
@@ -502,6 +582,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The very ocean, the abode of Varuna-may all on a sudden transgress its continents. The very mountains may split, yet my words can never be false!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +609,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If Yama himself, or Kuvera, or Rudra, assisteth thee, the Pandavas will still accomplish what they have vowed! I shall certainly drink Dussasana's blood according to my pleasure!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहायस्ते यदि यमः कुबेरो रुद्र एव वा।  
@@ -544,6 +634,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And I also vow that Kshatriya whatsoever may then angrily approach me, even if he cometh with Bhishma himself at the van, I will send him to Yama's abode! That which I have said in the midst of a Kshatriya assembly will certainly be true.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +665,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I swear this by my soul!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चैतदुक्तं वचनं मया क्षत्रस्य संसदि।  
@@ -595,6 +695,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Hearing these words of Bhimasena, the wrathful Sahadeva also, with eyes red in anger, said these words in the presence of the (assembled) troops,--words that become that proud hero.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनवचः श्रुत्वा सहदेवोऽप्यमर्षणः ।  
@@ -614,6 +719,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he said, 'Listen, O sinful one, to the words I utter and which must be repeated to thy father!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +750,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A difference would never have arisen between us and the Kurus, if Dhritarashtra had no relationship with thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्माकं भविता भेदः कदाचित् कुरुभिः सह।  
@@ -665,6 +780,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of sinful acts and the exterminator of thy own race, thou hast been born as an embodiment of quarrel for the destruction of the whole world as also for the destruction of Dhritarashtra's race!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं तु लोकविनाशाय धृतराष्ट्रकुलस्य च।  
@@ -684,6 +804,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From our very birth, O Uluka, that sinful father of thine hath always sought to do us injury and evil. I desire to attain the opposite shore of that hostile relation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -710,6 +835,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slaying thee first before the very eyes of Sakuni, I shall then slay Sakuni himself in the sight of all bowmen!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -739,6 +869,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Hearing these words of both Bhima and Sahadeva, Falguni smilingly addressed Bhima, saying, 'O Bhimasena, they that have provoked hostilities with thee, cannot live! Though they may dwell happily in their homes, those fools become yet entangled in the meshes of death!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -775,6 +910,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of men, Uluka doth not deserve to be addressed harshly by thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूकश्च न ते वाच्यः परुषं पुरुषोत्तम ॥ ३८ ॥  
@@ -800,6 +940,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What fault do envoys commit, repeating as they only do what they are instructed (to say)?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -827,6 +972,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having thus addressed Bhima of terrible prowess that mighty-armed hero then addressed his heroic allies and well-wishers headed by Dhrishtadyumna, saying, 'Ye have heard the words of the sinful son of Dhritarashtra in dispraise of Vasudeva and especially of myself! And hearing them ye have been filled with anger because ye wish us well!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -857,6 +1007,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But through Vasudeva's might and your endeavours, I do not reckon even all the Kshatriyas of the earth assembled together!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभावाद् वासुदेवस्य भवतां च प्रयत्नतः।  
@@ -876,6 +1031,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With your permission I will now communicate to Uluka what the reply to those words is, what, indeed, he should say unto Duryodhana!--When the morrow cometh, stationed at the head of my division, the answer to these words shall I give through Gandiva!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -897,6 +1057,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For they that are eunuchs, answer in words!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वोभूते कत्थितस्यास्य प्रतिवाक्यं चमूमुखे।  
@@ -916,6 +1081,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Hearing this, all those best of kings applauded Dhananjaya, wondering at the ingenuity of that reply.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -987,6 +1157,13 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Yudhishthira the Just, then, having spoken mildly unto all the kings each according to his age and as each deserved said, at last, unto Uluka these words so that he might carry them to Duryodhana. And Yudhishthira said, 'No good king should patiently bear an insult. Having so long heard what thou hadst to say, I shall now tell thee what my reply is!'
+
+'Having heard then, O best of Bharata's race, those words of Duryodhana, Yudhishthira, that bull of the Bharata race, with eyes exceedingly red in anger and himself sighing like a snake of virulent poison, licking the corners of his mouth with his tongue, as if swelling with wrath, and casting his eyes on Janardana and his own brothers, said unto Uluka these words that were fraught with both mildness and vigour. And tossing his massive arms he said unto the gambler's son, 'Go, O Uluka, and say unto Duryodhana, that ungrateful, wicked-minded embodiment of hostilities, that infamous wretch of his race, these words, viz.,--O sinful wretch, thou always behavest with crookedness towards the Pandavas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूकं भरतश्रेष्ठ सामपूर्वमथोर्जितम् ।  
@@ -1041,6 +1218,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sinful fool, he that displayeth his prowess relying on his own might and summoneth his foes (to battle) and fulfilleth his own words, even he is a man of the Kshatriya order! Be thou a Kshatriya, O sinful wretch, and summon us to battle! O infamous one of thy race, do not come to battle, placing at thy head others for whom we profess respect! O Kaurava, relying on thy own might and on that of thy servants, summon the sons of Pritha to battle! Be Kshatriya in every way!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1100,6 +1282,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, who summoneth his foes, relying on the might of others, and incapable of receiving them himself is, indeed, a eunuch!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मवीर्यं समाश्रित्य भृत्यवीर्यं च कौरव।  
@@ -1145,6 +1332,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou, however, thinkest highly of thyself, relying on the might of others! Being weak and unable thyself, why then dost thou roar so (in words) at us?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं परेषां वीर्येण आत्मानं बहु मन्यसे।  
@@ -1175,6 +1367,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Krishna said, 'My words also, O gambler's son, should be communicated unto Suyodhana. Let that morrow come to thee on which the battle is to take place. O thou of wicked soul, be a man!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्वचश्चापि भूयस्ते वक्तव्यः स सुयोधनः।  
@@ -1202,6 +1399,11 @@ _तत्पश्चात् भगवान् श्रीकृष्ण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O fool, thou thinkest Janardana will not fight, since he hath been chosen by the Pandavas to act only as a charioteer, so thou art not alarmed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्यसे यच्च मूढ त्वं न योत्स्यति जनार्दनः।  
@@ -1221,6 +1423,11 @@ _तत्पश्चात् भगवान् श्रीकृष्ण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That, however, will not be, even for a moment. If my wrath is excited, I may then consume all the kings (assembled by thee) like a fire consuming a heap of straw.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1246,6 +1453,11 @@ _तत्पश्चात् भगवान् श्रीकृष्ण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At Yudhishthira's command, however, I shall only discharge the functions of charioteer to the high-souled Falguni, of senses under complete control and who alone, (amongst us two) will fight!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1273,6 +1485,11 @@ _तत्पश्चात् भगवान् श्रीकृष्ण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou fliest beyond the limits of the three worlds, if thou sinkest into the depths of the earth, thou shalt, even at these places, behold Arjuna's car tomorrow morning. Thou thinkest that Bhima's words have been spoken in vain!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्युत्पतसि लोकांस्त्रीन् यद्याविशसि भूतलम्।  
@@ -1293,6 +1510,11 @@ _तत्पश्चात् भगवान् श्रीकृष्ण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But know that Dussasana's blood hath already been quaffed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चापि भीमसेनस्य मन्यसे मोघभाषितम्।  
@@ -1312,6 +1534,11 @@ _तत्पश्चात् भगवान् श्रीकृष्ण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know this also that although thou hast uttered such cross and perverse words, yet neither Partha, nor king Yudhishthira, nor Bhimasena, nor any of the twins, regardeth thee as straw!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

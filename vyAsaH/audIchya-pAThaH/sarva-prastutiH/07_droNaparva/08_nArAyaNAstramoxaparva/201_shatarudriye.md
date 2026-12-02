@@ -29,6 +29,11 @@ title_full = "201 अश्वत्थामाके द्वारा आग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Beholding that force broken, Kunti's son, Dhananjaya, of immeasurable soul, proceeded against Aswatthaman from desire of slaying him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रभग्नं बलं दृष्ट्‌वा कुन्तीपुत्रो धनंजयः।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those troops then, O king, rallied with effort by Govinda and Arjuna, stayed on the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते सैनिका राजन् नैव तत्रावतस्थिरे।  
@@ -78,6 +88,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Only Vibhatsu, supported by the Somakas and the Matsyas, shot his arrows at the Kauravas and checked their onset.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +141,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Quickly approaching Aswatthaman, that great bowman having the mark of the lion's tail on his banner, Arjuna addressed him, saying, 'Show me now the might thou hast, the energy, the knowledge, and the manliness, that are in thee, as also thy affection for the Dhartarashtras and thy hatred for us, and the high mettle of which thou art capable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या शक्तिर्यच्च विज्ञानं यद् वीर्यं यच्च पौरुषम्।  
@@ -156,6 +176,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even Prishata's son, that slayer of Drona, will quell thy pride today. Come now and encounter the Panchala prince, that hero resembling the Yuga fire and like the Destroyer himself with Govinda. Thou hast displayed thy pride in battle, but I shall quell that pride of thine.' [^g7_7_201_5_n1]
+
+[^g7_7_201_5_n1]: I adopt the Bombay reading.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +217,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'The preceptor's son, O Sanjaya, is possessed of might and worthy of respect. He beareth great love to Dhananjaya and the high-souled Dhananjaya also loveth him in return. Vibhatsu had never addressed Drona's son before in this way. Why then did the son of Kunti address his friend in such words?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्यपुत्रो मानार्हो बलवांश्चापि संजय।  
@@ -220,6 +252,11 @@ _धृतराष्ट्रने पूछा—_ संजय! आचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Upon the fall of the youthful prince of the Chedis, of Vrihatkshatra of Puru's race, and of Sudarsana, the chief of the Malavas, who was well-accomplished in the science of arms, and upon the defeat of Dhrishtadyumna and Satyaki and Bhima, and feeling great pain and touched to the quick by those words of Yudhishthira, and remembering a his former woes, O lord, Vibhatsu, in consequence of his grief, felt such wrath rise within him the like of which he had never experienced before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +314,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was for this that like a vulgar person, he addressed the preceptor's son who was worthy of every respect, in such unworthy, indecent, bitter, and harsh language.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः श्वसन् क्रोधान्महेष्वासतमो नृप।  
@@ -297,6 +339,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Addressed, from wrath, in such harsh and cruel words by Partha, O king, Drona's son, that foremost of all mighty bowmen, became highly angry with Partha and especially with Krishna. The valiant Aswatthaman, then, staying resolutely on his car, touched water and invoked the Agneya weapon incapable of being resisted by the very gods. Aiming at all his visible and invisible foes, the preceptor's son, that slayer of hostile heroes, inspired with mantras a blazing shaft possessed of the effulgence of a smokeless fire, and let it off on all sides, filled with rage. Dense showers of arrows then issued from it in the welkin. Endued with fiery flames, those arrows encompassed Partha on all sides. Meteors flashed down from the firmament.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +372,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A thick gloom suddenly shrouded the (Pandava) host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +427,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the points of the compass also were enveloped by that darkness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उल्काश्च गगनात् पेतुर्दिशश्च न चकाशिरे।  
@@ -394,6 +451,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rakshasas and Pisachas, crowding together, uttered fierce cries.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +496,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Inauspicious winds began to blow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +551,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sun himself no longer gave any heat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -557,6 +629,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ravens fiercely croaked on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैः शरैर्द्रोणपुत्रस्य वज्रवेगैः समाहताः।  
@@ -576,6 +653,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Clouds roared in the welkin, showering blood. Birds and beasts and kine, and Munis of high vows and souls under complete control, became exceedingly uneasy. The very elements seemed to be perturbed. The sun seemed to turn. The universe, scorched with heat, seemed to be in a fever.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +684,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The elephants and other creatures of the land, scorched by the energy of that weapon, ran in fright, breathing heavily and desirous of protection against that terrible force.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +722,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The very waters heated, the creatures residing in that element, O Bharata, became exceedingly uneasy and seemed to burn. From all the points of the compass, cardinal and subsidiary, from the firmament and the very earth, showers of sharp and fierce arrows fell and issued with the impetuosity of Garuda or the wind. Struck and burnt by those shafts of Aswatthaman that were all endued with the impetuosity of the thunder, the hostile warriors fell down like trees burnt down by a raging fire. Huge elephants, burnt by that weapon, fell down on the earth all around, uttering fierce cries loud as the rumblings of the clouds. Other huge elephants, scorched by that fire, ran hither and thither, and roared aloud in fear, as if in the midst of a forest conflagration. The steeds, O king, and the cars also, burnt by the energy of that weapon, looked, O sire, like the tops of trees burnt in a forest-fire. Thousands of cars fell down on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुमाणां शिखराणीव दावदग्धानि मारिष।  
@@ -661,6 +753,13 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O Bharata, it seemed that the divine lord Agni burnt the (Pandava) host in that battle, like the Samvarta fire consuming everything at the end of the Yuga.
+
+'Beholding the Pandava army thus burning in that dreadful battle, thy soldiers, O king, filled with joy, uttered leonine shouts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +818,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the combatants, desirous of victory and filled with joy, speedily blew thousands of trumpets, O Bharata, of diverse kinds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तूर्यसहस्राणि नानालिङ्गानि भारत ॥ ३३ ॥  
@@ -744,6 +848,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Darkness having enveloped the world during that fierce battle, the entire Pandava army, with Savyasachin, the son of Panda, could not be seen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +880,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We had never before, O king, heard of or seen the like of that weapon which Drona's son created in wrath on that occasion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव नस्तादृशं राजन् दृष्टपूर्वं न च श्रुतम् ॥ ३५ ॥  
@@ -797,6 +911,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Arjuna, O king, invoked into existence the Brahma weapon, capable of baffling every other weapon, as ordained by the Lotus-born (Brahma) himself. Within a moment that darkness was dispelled, cool winds began to blow, and all the points of the compass became clear and bright. We then beheld a wonderful sight, viz., a full Akshauhini (of the Pandava troops) laid low.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्तु महाराज ब्राह्ममस्त्रमुदैरयत् ॥ ३६ ॥  
@@ -822,6 +941,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Burnt by the energy of Aswatthaman's weapon, the forms of the slain could not be distinguished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -875,6 +999,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those two heroic and mighty bowmen, viz., Kesava and Arjuna, freed from that darkness, were seen together, like the sun and the moon in the firmament. Indeed, the wielder of Gandiva and Kesava were both unwounded. Equipped with its banners and standards and steeds, with the Anukarsa unjoined; and with all the mighty weapons stored on it remaining uninjured, that car, so terrible to thy warriors, freed from that darkness, shone resplendent on the field. And soon there arose diverse sounds of life mingled with the blare of conchs and the beat of drums, from among the Pandava troops filled with joy. Both hosts thought that Kesava and Arjuna had perished Beholding Kesava and Arjuna, therefore (freed from darkness and the energy of that weapon) and seeing that reappear so quickly, the Pandavas were filled with joy, and the Kauravas with wonder. Unwounded and full of cheerfulness, those two heroes blew their excellent conchs. Indeed, seeing Partha filled with joy, thy soldiers became exceedingly melancholy. Seeing those two high-souled ones (viz., Kesava and Arjuna), freed (from the energy of his weapon) the son of Drona became very cheerless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वीरौ महेष्वासौ विमुक्तौ केशवार्जुनौ ॥ ३९ ॥  
@@ -901,6 +1030,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For a moment he reflected, O sire, on what had happened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -936,6 +1070,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having reflected, O king, he became filled with anxiety and grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः किलकिलाशब्दः शङ्खभेरीस्वनैः सह।  
@@ -955,6 +1094,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Breathing long and hot sighs, he became exceedingly cheerless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1007,6 +1151,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Laying aside his bow, then, the son of Drona speedily alighted from his car, and saying, 'O fie, fie!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुक्तौ च महात्मानौ दृष्ट्वा द्रौणिः सुदुःखितः।  
@@ -1047,6 +1196,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Every thing is untrue,' he ran away from the fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रौणिर्धनुस्त्यक्त्वा रथात् प्रस्कन्द्य वेगितः।  
@@ -1079,6 +1233,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On his way he met Vyasa, the abode of Saraswati, the compiler of the Vedas, the habitation of those scriptures, unstained by sin, and of the hue of rain-charged cloud.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्निग्धाम्बुदाभासं वेदावासमकल्मषम् ।  
@@ -1103,6 +1262,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him, that perpetuator of Kura's race, standing on his way, the son of Drona with voice choked in grief, and like one exceedingly cheerless, saluted him and said, 'O sire, O sire, is this an illusion, or is it a caprice (on the part of the weapon)? I do not know what it is. Why, indeed, hath my weapon become fruitless? What breach (has there been in the method of invocation)? Or, is it something abnormal, or, is it a victory over Nature (achieved by the two Krishnas) since they are yet alive?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1160,6 +1324,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seems that Time is irresistible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधरोत्तरमेतद् वा लोकानां वा पराभवः।  
@@ -1187,6 +1356,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither Asuras, nor Gandharvas, nor Pisachas, nor Rakshasas, nor Uragas, Yakshas, and birds, nor human beings, can venture to baffle this weapon shot by me. This fiery weapon, however, having slain only one Akshauhini of troops, hath been pacified. This exceedingly fierce weapon shot by me is capable of slaying all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासुरा न च गन्धर्वा न पिशाचा न राक्षसाः।  
@@ -1209,6 +1383,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For what reason then could it not slay Kesava and Arjuna, both of whom are endued with the attributes of humanity? Asked by me, O holy one, answer me truly. O great Muni, I desire to hear all this in detail.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वघाति मया मुक्तमस्त्रं परमदारुणम्।  
@@ -1228,6 +1407,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'O highly significant is this matter that thou enquirest of me from surprise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1260,6 +1444,11 @@ _संजयने कहा—_ प्रभो! चेदिदेशके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will tell thee everything; listen attentively.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महान्तमेवमथ मां यं त्वं पृच्छसि विस्मयात्।  
@@ -1287,6 +1476,11 @@ _व्यासजी बोले—_ तू जिसके सम्बन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that is called Narayana is older than the oldest ones.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1327,6 +1521,11 @@ _व्यासजी बोले—_ तू जिसके सम्बन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For accomplishing some purpose, that creator of the universe took his birth as the son of Dharma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1420,6 +1619,11 @@ _व्यासजी बोले—_ तू जिसके सम्बन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the mountain of Himavat he underwent the severest ascetic austerities. Endued with mighty energy, and resembling fire or the sun (in splendour), he stood there with arms upraised. Possessed of eyes like: lotus-petals, he emaciated himself there for sixty-six thousand years, subsisting all the while upon air alone. Once more undergoing severe austerities of another kind for twice that period, he filled the space between earth and heaven with his energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन तपसा तात ब्रह्मभूतो यदाभवत्।  
@@ -1446,6 +1650,11 @@ _व्यासजी बोले—_ तू जिसके सम्बन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When by those austerities, O sire, he became: like Brahma he then beheld the Master, Origin, and Guardian of the Universe, the Lord of all the gods, the Supreme Deity, who is exceedingly difficult of being gazed at, who is minuter than the minutest and larger than, the largest, who is called Rudra, who is the lord of all the superior ones, who is called Hara and Sambhu, who has matted locks on his head, who is the infuser of life into every form, who is the First cause of all immobile: and mobile things, who is irresistible and of frightful aspect, who is of fierce wrath and great Soul, who is the All-destroyer, and of large heart;
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1502,6 +1711,11 @@ _व्यासजी बोले—_ तू जिसके सम्बन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+who beareth the celestial bow and a couple of quivers, who is cased in golden armour, and whose energy is infinite, who holdeth Pinaka, who is; armed with thunderbolt, a blazing trident, battle axe, mace, and a large sword; whose eye-brows are fair, whose locks are matted, who wieldeth the heavy short club, who hath the moon on his forehead, who is clad in tiger-skin, and who is armed with the bludgeon; who is decked with beautiful angadas, who hath snakes for his sacred thread, and who is surrounded by diverse creatures of the universe and by numerous ghosts and spirits, who is the One, who is the abode of ascetic austerities, and who is highly adored by persons of venerable age; who is Water, Heaven, Sky, Earth, Sun, Moon, Wind and Fire, and who is the measure of the duration of the universe. Persons of wicked behaviour can never obtain a sight of that unborn one, that slayer of all haters of Brahmanas, that giver of emancipation. Only Brahmanas of righteous conduct, when cleansed of their sins and freed from the control of grief, behold him with their mind's eye.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1562,6 +1776,11 @@ _व्यासजी बोले—_ तू जिसके सम्बन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of his ascetic austerities, Narayana obtained a sight of that unfading one, that embodiment of righteousness, that adorable one, that Being having the universe for his form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलं दिशं खं क्षितिं चन्द्रसूर्यौ  
@@ -1599,6 +1818,11 @@ _व्यासजी बोले—_ तू जिसके सम्बन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that supreme Abode of all kinds of splendour, that God with a garland of Akshas round his neck, Vasudeva, with gratified soul, became filled with delight which he sought to express by words, heart, understanding, and body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं पश्यन्ति ब्राह्मणाः साधुवृत्ताः  
@@ -1627,6 +1851,11 @@ _व्यासजी बोले—_ तू जिसके सम्बन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Narayana worshipped that Divine Lord, that First cause of the universe, that giver of boons, that puissant one sporting with the fair-limbed Parvati, that high-souled Being surrounded by large bands of ghosts, spirits, that Unborn one, that Supreme Lord, that Embodiment of the unmanifest, that Essence of all causes, that One of unfading power.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1676,6 +1905,11 @@ _व्यासजी बोले—_ तू जिसके सम्बन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having saluted Rudra, that destroyer of the Asura Andhaka, the lotus eyed Narayana, with emotion filling his heart, began to praise the Three-eyed one (in these words), 'O adorable one, O first of all the gods, the creator of everything (viz., the Prajapatis) who are the regents of the world, and who having entered the earth,--thy first work,--had, O lord, protected it before, have all sprung from thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1743,6 +1977,13 @@ _श्रीनारायण बोले—_ सर्वश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gods, Asuras, Nagas, Rakshasas, Pisachas, human beings, birds, Gandharvas, Yakshas and other creatures: with the entire universe, we know, have all sprung from thee. Everything that is done for propitiating Indra, and Yama, and Varuna, and Kuvera and Pitris and Tvashtri, and Soma, is really offered to thee. Form and light, sound and sky, wind and touch, taste and water, scent and earth, time, Brahma himself, the Vedas, the Brahmanas and all these mobile objects, have sprung from thee.
+
+Vapours rising from diverse receptacles of water, becoming rain-drops, which failing upon the earth, are separated from one another. When the time of the Universal dissolution comes those individual drops, separated from one another, once more unite together and make the earth one vast expanse of water. He that is learned, thus observing the origin and the destruction, of all things, understands thy oneness. Two birds (viz., Iswara and Jiva), four Aswatthas with their wordy branches (viz., the Vedas), the seven guardians (viz., the five essences or elements and the heart and the understanding), and the ten others that hold this city (viz., the ten senses that constitute the body), have all been created by thee, but thou art separate from and independent of them. The Past, the Future, and the Present, over each of which none can have any sway, are from thee, as also the seven worlds and this universe. I am thy devoted adorer,--be graceful unto me. Do not injure me, by causing evil thoughts to penetrate my heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरासुरान् नागरक्षःपिशाचान्  
@@ -1802,6 +2043,11 @@ _श्रीनारायण बोले—_ सर्वश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art the Soul of souls, incapable of being known.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1867,6 +2113,11 @@ _श्रीनारायण बोले—_ सर्वश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that knows thee as the Universal Seed, attaineth to Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतं भव्यं भविता चाप्यधृष्यं  
@@ -1897,6 +2148,11 @@ _श्रीनारायण बोले—_ सर्वश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desiring to pay thee respects, I am praising thee, endeavouring to ascertain thy real nature, O thou that art incapable of being understood by the very gods. Adored by me, grant me the boons I desire but which are difficult of acquisition. Do not hide thyself in thy illusion.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1939,6 +2195,11 @@ _श्रीनारायण बोले—_ सर्वश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa continued, 'The blue-throated God, of inconceivable soul, that wielder of Pinaka, that divine Lord ever praised by the Rishis, then gave boons unto Vasudeva who deserved them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै वरानचिन्त्यात्मा नीलकण्ठः पिनाकधृत्।  
@@ -1969,6 +2230,11 @@ _व्यासजी कहते हैं—_ द्रोणकुमार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great God said, 'O Narayana, through my grace, amongst men, gods, and Gandharvas, thou shalt be of immeasurable might and soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्प्रसादान्मनुष्येषु देवगन्धर्वयोनिषु ।  
@@ -1990,6 +2256,11 @@ _श्रीभगवान् बोले—_ नारायण! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Neither gods, nor Asuras, nor great Uragas, nor Pisachas, nor Gandharvas, nor men, nor Rakshasas, nor birds, nor Nagas, nor any creatures in the Universe, shall ever be able to bear thy prowess. No one amongst even the celestials shall be able to vanquish thee in battle. Through my grace, none shall ever be able to cause thee pain by the weapon of thunderbolt or with any object that is wet or dry, or with any mobile or immobile thing. Thou shalt be superior to myself if thou ever goest to battle against me.' Thus were these boons acquired by Sauri in days of yore. Even that God now walketh the earth (as Vasudeva), beguiling the universe by his illusion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2019,6 +2290,11 @@ _श्रीभगवान् बोले—_ नारायण! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From Narayana's asceticism was born a great Muni of the name of Nara, equal to Narayana himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2069,6 +2345,11 @@ _श्रीभगवान् बोले—_ नारायण! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know that Arjuna is none else than that Nara. Those two Rishis, said to be older than the oldest gods, take their births in every Yuga for serving the purposes of the world. Thyself also, O thou of great heart, hast been born as a portion of Rudra, by virtue of all thy religious acts and as a consequence of high ascetic austerities, endued with great energy and wrath. Thou wert (in a former life) endued with great wisdom and equal to a god.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैव तपसा जातं नरं नाम महामुनिम्।  
@@ -2088,6 +2369,11 @@ _श्रीभगवान् बोले—_ नारायण! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Regarding the universe to consist only of Mahadeva, thou hadst emaciated thyself by diverse vows from desire of gratifying that God.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2152,6 +2438,11 @@ _श्रीभगवान् बोले—_ नारायण! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Assuming the form of a very superior person, that blazes fourth with splendour, thou hast, O giver of honours, worshipped the great god with mantras, with homa, and with offerings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभ्रमत्र भवान् कृत्वा महापुरुषविग्रहम्।  
@@ -2202,6 +2493,11 @@ _श्रीभगवान् बोले—_ नारायण! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus adored by thee in thy former life, the great god became gratified with thee, and granted thee numerous boons, O learned one, that thou hadst cherished in thy heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2323,6 +2619,13 @@ _श्रीभगवान् बोले—_ नारायण! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like Kesava's and Arjuna's thy birth acts, and ascetic austerities are also superior. Like them, in thy worship, thou hast, in every Yuga, adored the great God in his Phallic form. Kesava is that devoted worshipper of Rudra who has sprung from Rudra himself. Kesava always worship the Lord Siva, regarding his Phallic emblem to be the origin of the universe. In Kesava is always present that knowledge, in consequence of which he views the identity of Brahman with the: universe and that other knowledge by which the Past, the Present and the Future, the near and the remote, are all seen, as if the whole are before his eyes. The gods, the Siddhas and the great Rishis, adore Kesava for obtaining that highest object in the universe, viz., Mahadeva. Kesava is the creator of everything. The Eternal Krishna should be adored with sacrifices. The Lord Kesava always worshippeth Siva in the Phallic emblem as the origin of all creatures. The God having the bull for his mark cherisheth greater regard for Kesava.'
+
+"Sanjaya continued, 'Hearing these words of Vyasa, Drona's son, that mighty car-warrior, bowed unto Rudra and regarded Kesava as worthy of the highest regards. Having his soul under complete control, he became filled with delight, the marks whereof appeared on his body. Bowing unto the great Rishi, Aswatthaman then, casting his eyes on the (Kuru) army, caused it-to be withdrawn (for nightly rest).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा द्रोणपुत्रो महारथः।  
@@ -2342,6 +2645,11 @@ _संजय कहते हैं—_ राजन्! व्यासजी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, when, after the fall of Drona, the cheerless Kurus retired from the field, the Pandavas also, O monarch, caused their army to be withdrawn. Having fought for five days and caused an immense carnage, that Brahman well-versed in the Vedas, viz., Drona, repaired, O king, to the region of Brahma!'."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

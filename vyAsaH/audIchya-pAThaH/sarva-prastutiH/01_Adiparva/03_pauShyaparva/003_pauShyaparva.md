@@ -40,6 +40,13 @@ title_full = "003 जनमेजयको सरमाका शाप, जन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Paushya Parva)
+
+Sauti said, "Janamejaya, the son of Parikshit, was, with his brothers, attending his long sacrifice on the plains of Kurukshetra. His brothers were three, Srutasena, Ugrasena, and Bhimasena. And as they were sitting at the sacrifice, there arrived at the spot an offspring of Sarama (the celestial bitch).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनमेजयः पारीक्षितः सह भ्रातृभिः कुरुक्षेत्रे दीर्घसत्रमुपास्ते। तस्य भ्रातरस्त्रयः श्रुतसेन उग्रसेनो भीमसेन इति। तेषु तत्सत्रमुपासीनेष्वागच्छत् सारमेयः॥१॥
@@ -62,6 +69,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 पौष्यपर्व जनमेजयस्य सर्पसत्रे कथेयं प्रवृत्तेत्युक्तं तदुपोद्घातत्वेन जनमेजयस्य सरमाशापादिकमाह । जनमेजयः पारिक्षित इत्यादिना । दीर्घसत्रं बहुवार्षिकं सत्रम् उपास्ते अनितिष्ठति सारमेयः श्वा ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्राभ्यागच्छत्सारमेय इत्यत्र सारमेयः श्वा । ऽकौलेयकः सारमेयः कुकुरो मृगदंशकः । शुनको भषकः श्वा स्यात्ऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -70,6 +82,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And belaboured by the brothers of Janamejaya, he ran away to his mother, crying in pain. And his mother seeing him crying exceedingly asked him, 'Why criest thou so? Who hath beaten thee? And being thus questioned, he said unto his mother, 'I have been belaboured by the brothers of Janamejaya.' And his mother replied, 'Thou hast committed some fault for which hast thou been beaten!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +134,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He answered, 'I have not committed any fault.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तो मातरं प्रत्युवाच जनमेजयस्य भ्रातृभिरभिहतोऽस्मीति ॥ ४ ॥
@@ -158,6 +180,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have not touched the sacrificial butter with my tongue, nor have I even cast a look upon it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तां पुनरुवाच नापराध्यामि किंचिन्नावेक्षे हवींषि नावलिह इति॥६॥
@@ -181,6 +208,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His mother Sarama hearing this and much distressed at the affliction of her son went to the place where Janamejaya with his brothers was at his long-extending sacrifice. And she addressed Janamejaya in anger, saying, 'This my son hath committed no fault: he hath not looked upon your sacrificial butter, nor hath he touched it with his tongue. Wherefore hath he been beaten?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा तस्य माता सरमा पुत्रदुःखार्ता तत् सत्रमुपागच्छद् यत्र स जनमेजयः सह भ्रातृभिर्दीर्घ-सत्रमुपास्ते॥७॥
@@ -189,6 +221,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह सुनकर पुत्रके दुःखसे दुःखी हुई उसकी माता सरमा उस सत्रमें आयी, जहाँ जनमेजय अपने भाइयोंके साथ दीर्घकालीन सत्रका अनुष्ठान कर रहे थे॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्य माता सरमा इत्यत्र सरमा शुनी । ऽसरमा शुनीऽ इत्यमरः ।
 </details>
 </details>
 
@@ -217,6 +254,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They said not a word in reply; whereupon she said, 'As ye have beaten my son who hath committed no fault, therefore shall evil come upon ye, when ye least expect it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न किञ्चिदुक्तवन्तस्ते सा तानुवाच यस्मादयमभिहतोऽनपकारी तस्माददृष्टं त्वां भयमागमिष्यतीति॥९॥
@@ -239,6 +281,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Janamejaya, thus addressed by the celestial bitch, Sarama, became exceedingly alarmed and dejected.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +311,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after the sacrifice was concluded returned to Hastinapura, and began to take great pains in searching for a Purohita who could by procuring absolution for his sin, neutralise the effect of the curse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +345,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"One day Janamejaya, the son of Parikshit, while a-hunting, observed in a particular part of his dominions a hermitage where dwelt a certain Rishi of fame, Srutasrava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कदाचिन्मृगयां गतः पारीक्षितो जनमेजयः कस्मिंश्चित् स्वविषय आश्रममपश्यत्॥१२॥
@@ -316,6 +373,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He had a son named Somasrava deeply engaged in ascetic devotions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र कश्चिदृषिरासांचक्रे श्रुतश्रवा नाम । तस्य तपस्यभिरतः पुत्र आस्ते सोमश्रवा नाम ॥ १३ ॥
@@ -333,6 +395,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Being desirous of appointing that son of the Rishi as his Purohita, Janamejaya, the son of Parikshit, saluted the Rishi and addressed him, saying, 'O possessor of the six attributes, let this thy son be my purohita.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +442,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishi thus addressed, answered Janamejaya, 'O Janamejaya, this my son, deep in ascetic devotions, accomplished in the study of the Vedas, and endued with the full force of my asceticism, is born of (the womb of) a she-snake that had drunk my vital fluid.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तः प्रत्युवाच जनमेजयं भो जनमेजय पुत्रोऽयं मम सर्प्यां जातो महातपस्वी स्वाध्याय-सम्पन्नो मत्तपोवीर्यसम्भृतो मच्छुक्रं पीतवत्यास्तस्याः कुक्षौ जातः॥१६॥
@@ -398,6 +470,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is able to absolve thee from all offences save those committed against Mahadeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थोऽयं भवतः सर्वाः पापकृत्याः शमयितु-मन्तरेण महादेवकृत्याम् ॥ १७ ॥
@@ -407,6 +484,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 यह तुम्हारी सम्पूर्ण पापकृत्याओं (शापजनित उपद्रवों)-का निवारण करनेमें समर्थ है। केवल भगवान् शंकरकी कृत्याको यह नहीं टाल सकता॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अन्तरेण महादेवकृत्याम् इत्यत्र महतो देवस्य नारायणस्य द्रोहरूपकृत्यामन्तरेण विनेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -415,6 +497,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But he hath one particular habit, viz. he would grant to any Brahmana whatever might be begged of him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +517,12 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 उपांशुव्रतं निगूढवन्नियमः ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तं यदेनं तस्मात्सहसि इत्यत्र यत् यदि तं द्विजाभीष्टदातारं एनं मम पुत्रं तस्मात् द्विजाभीष्टदानात् सहसि सोढाऽसि कस्माद्वत्तमिति न  
+पृच्छसि ततः तर्हि नयस्वेति योजना । ऽयद्यतत्सम्पाद०ऽ इति पाठे स्पष्टोऽर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -438,6 +531,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou canst put up with it, then thou take him.' Janamejaya thus addressed replied to the Rishi, 'It shall be even so.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +555,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And accepting him for his Purohita, he returned to his capital; and he then addressed his brothers saying, 'This is the person I have chosen for my spiritual master; whatsoever he may say must be complied with by you without examination.' And his brothers did as they were directed. And giving these directions to his brothers, the king marched towards Takshyashila and brought that country under his authority.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तं पुरोहितमुपादायोपावृत्तो भ्रातॄनुवाच मयायं वृत उपाध्यायो यदयं ब्रूयात् तत् कार्यमविचारयद्भिर्भवद्भिरिति। तेनैवमुक्ता भ्रातरस्तस्य तथा चक्रुः। स तथा भ्रातॄन् संदिश्य तक्षशिलां प्रत्यभिप्रतस्थे तं च देशं वशे स्थापयामास॥२०॥
@@ -471,6 +574,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 उपावृत्तः स्वदेशं प्रत्यागतः । तक्षशिलां देशविशेषं विजेतुमिति शेषः ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तं च तं देशम् इत्यत्र तं तक्ष(क)स्थानभूताश्मानं, सोऽश्मा यत्र तिष्ठति तं देशं कुरुक्षेत्रप्रदेशं चेत्यर्थः ।
+</details>
 </details>
 
 ## धौम्य-शिक्षा
@@ -481,6 +589,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"About this time there was a Rishi, Ayoda-Dhaumya by name. And Ayoda-Dhaumya had three disciples, Upamanyu, Aruni, and Veda.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +613,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 एतस्मिन्निति एवं गुरुप्रसादादपेतभयो विजयी उत्तङ्केन प्रोत्साहितः सर्पसत्रं कृतवानिति वक्तुं तद्गुरोर्वेदस्य प्रशंसाप्रसङ्गादितरावपि तत्सहाध्यायिना वारुण्युपमन्यू प्रस्तौति । तेन च गुरुभक्तिमाहात्म्यमत्र मुख्यं प्रमेयं ज्ञेयम् । धौम्यो नामतः अपोऽत्तीत्यपोदः अब्भक्षस्तस्यापत्यमापोदः । अयोद इतिपाठे अयोदः लोहदन्तः । दच्छब्दात्समासान्तोडट् । उपाध्यायस्य ते कार्ष्णायसा दन्ता इति वाक्यशेषात् क्रूरवचा इत्यर्थः ॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धौम्यो नामायोद इत्यत्र आयोदो धौम्यः आयोदधौम्य इत्यर्थः ।
 </details>
 </details>
 
@@ -531,6 +649,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 केदारो महाक्षेत्रान्तर्गतं चतुरस्त्रं तस्य खण्डः जलनिरोधभित्तिस्तां बधान बघ्नीहि । केदारे बहुजलप्रवेशेन बीजनाशो मा भूदिति भावः ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+केदारखण्डं बधान इत्यत्र केदारखण्डं केदारस्य सस्योत्पत्तिक्षेत्रस्य खण्डं जलवारणाय परितः कृतसूक्ष्मसेतौ क्वचित्कदाचिज्जलप्रस्रवणाय कृतखण्डं बधान, बध्नीहीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -559,6 +682,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 नाशकत् शिष्यपरीक्षार्थं गुरुणा योगबलेन जलप्रवाहस्य दुर्वारत्वसम्पादनादित्यर्थः ॥२३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भवत्वेवं करिष्यामि इत्यत्र भवतु स्वदेहदण्डनेनापि गुरुसेवा भवतु । अत एवं करिष्यामीत्यपश्यत् ।
 </details>
 </details>
 
@@ -634,6 +762,15 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Rishi bade one of these disciples, Aruni of Panchala, to go and stop up a breach in the water-course of a certain field. And Aruni of Panchala, thus ordered by his preceptor, repaired to the spot. And having gone there he saw that he could not stop up the breach in the water-course by ordinary means. And he was distressed because he could not do his preceptor's bidding. But at length he saw a way and said, 'Well, I will do it in this way.' He then went down into the breach and lay down himself there. And the water was thus confined.
+
+"And some time after, the preceptor Ayoda-Dhaumya asked his other disciples where Aruni of Panchala was. And they answered, 'Sir, he hath been sent by yourself saying, 'Go, stop up the breach in the water-course of the field,' Thus reminded, Dhaumya, addressing his pupils, said, 'Then let us all go to the place where he is.'
+
+"And having arrived there, he shouted, 'Ho Aruni of Panchala! Where art thou? Come hither, my child.' And Aruni hearing the voice of his preceptor speedily came out of the water-course and stood before his preceptor. And addressing the latter, Aruni said, 'Here I am in the breach of the water-course. Not having been able to devise any other means, I entered myself for the purpose of preventing the water running out. It is only upon hearing thy voice that, having left it and allowed the waters to escape, I have stood before thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र गत्वा तस्याह्वानाय शब्दं चकार। भो आरुणे पाञ्चाल्य क्वासि वत्सैहीति॥२७॥
@@ -657,6 +794,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I salute thee, Master; tell me what I have to do.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +854,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The preceptor, thus addressed, replied, 'Because in getting up from the ditch thou hast opened the water-course, thenceforth shalt thou be called Uddalaka as a mark of thy preceptor's favour. And because my words have been obeyed by thee, thou shalt obtain good fortune.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्त उपाध्यायः प्रत्युवाच यस्माद् भवान् केदारखण्डं विदार्योत्थितस्तस्मादुद्दालक एव नाम्ना भवान् भविष्यतीत्युपाध्यायेनानुगृहीतः॥३१॥
@@ -726,6 +873,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 उत् ऊर्ध्वं दारयतीत्युद्दालकः रलयोरभेदादुद्दालक इति निरुक्तिः ण्वुल् ॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्माद्द्भवानुद्दालक एव नाम्ना भवतु इत्यत्र उद्धृत्य केदारखण्डं दा(र)लयति विदारयतीत्युद्दालको नाम्ना भवत्वित्यर्थः । इतः परं त्वं गुरुसेवाङ्कितनाम्नैव कथ्यस इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -734,6 +886,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the Vedas shall shine in thee and all the Dharmasastras also.' And Aruni, thus addressed by his preceptor, went to the country after his heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -759,6 +916,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The name of another of Ayoda-Dhaumya's disciples was Upamanyu. And Dhaumya appointed him saying, 'Go, my child, Upamanyu, look after the kine.' And according to his preceptor's orders, he went to tend the kine. And having watched them all day, he returned in the evening to his preceptor's house and standing before him he saluted him respectfully. And his preceptor seeing him in good condition of body asked him, 'Upamanyu, my child, upon what dost thou support thyself? Thou art exceedingly plump.' And he answered, 'Sir, I support myself by begging'. And his preceptor said, 'What is obtained in alms should not be used by thee without offering it to me.' And Upamanyu, thus told, went away. And having obtained alms, he offered the same to his preceptor. And his preceptor took from him even the whole. And Upamanyu, thus treated, went to attend the cattle. And having watched them all day, he returned in the evening to his preceptor's abode. And he stood before his preceptor and saluted him with respect. And his preceptor perceiving that he still continued to be of good condition of body said unto him, 'Upamanyu, my child, I take from thee even the whole of what thou obtainest in alms, without leaving anything for thee. How then dost thou, at present, contrive to support thyself?' And Upamanyu said unto his preceptor, 'Sir, having made over to you all that I obtain in alms, I go a-begging a second time for supporting myself.' And his preceptor then replied, 'This is not the way in which thou shouldst obey the preceptor. By this thou art diminishing the support of others that live by begging. Truly having supported thyself so, thou hast proved thyself covetous.' And Upamanyu, having signified his assent to all that his preceptor said, went away to attend the cattle. And having watched them all day, he returned to his preceptor's house. And he stood before his preceptor and saluted him respectfully. And his preceptor observing that he was still fat, said again unto him, 'Upamanyu, my child, I take from thee all thou obtainest in alms and thou dost not go a-begging a second time, and yet art thou in healthy condition. How dost thou support thyself?' And Upamanyu, thus questioned, answered, 'Sir, I now live upon the milk of these cows.' And his preceptor thereupon told him, 'It is not lawful for thee to appropriate the milk without having first obtained my consent.' And Upamanyu having assented to the justice of these observations, went away to tend the kine. And when he returned to his preceptor's abode, he stood before him and saluted him as usual. And his preceptor seeing that he was still fat, said, 'Upamanyu, my child, thou eatest no longer of alms, nor dost thou go a-begging a second time, not even drinkest of the milk; yet art thou fat. By what means dost thou contrive to live now? And Upamanyu replied, 'Sir, I now sip the froth that these calves throw out, while sucking their mother's teats.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -923,6 +1085,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 उस दशामें भी उपमन्युको पूर्ववत् हृष्ट-पुष्ट ही देखकर उपाध्यायने पूछा—‘बेटा उपमन्यु! तुम्हारी सारी भिक्षा तो मैं ले लेता हूँ, फिर तुम इस समय कैसे जीवन-निर्वाह करते हो?’॥४०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पीवानमेव दृष्ट्वा इत्यत्र पीवा पुष्टः तेन त्वया ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -964,6 +1131,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 वृत्त्युपरोधो वृतिप्रतिबन्ध: ॥४२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एवं वर्तमानो लुब्धोऽसि इत्यत्र द्विवारमन्नयाचनादन्नं लुब्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -972,6 +1144,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the preceptor said, 'These generous calves, I suppose, out of compassion for thee, throw out large quantities of froth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1014,6 +1191,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wouldst thou stand in the way of their full meals by acting as thou hast done?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तस्तमुपाध्यायं प्रत्युवाच भो एतासां गवां पयसा वृत्तिं कल्पयामीति। तमुवाचोपाध्यायो नैतन्न्याय्यं पय उपयोक्तुं भवतो मया नाभ्यनुज्ञातमिति॥४५॥
@@ -1054,6 +1236,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know that it is unlawful for thee to drink the froth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1167,6 +1354,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Upamanyu, having signified his assent to this, went as before to tend the cows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तस्मिन्ननागच्छति सूर्ये चास्ताचलावलम्बिनि उपाध्यायः शिष्यानवोचत्—नायात्युपमन्युस्त ऊचुर्वनं गतो गा रक्षितुमिति॥५२॥
@@ -1184,6 +1376,15 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And restrained by his preceptor, he feedeth not on alms, nor hath he anything else to eat; he drinketh not of the milk, nor tasteth he of the froth!
+
+"And Upamanyu, one day, oppressed by hunger, when in a forest, ate of the leaves of the Arka (Asclepias gigantea). And his eyes being affected by the pungent, acrimonious, crude, and saline properties of the leaves which he had eaten, he became blind. And as he was crawling about, he fell into a pit. And upon his not returning that day when the sun was sinking down behind the summit of the western mountains, the preceptor observed to his disciples that Upamanyu was not yet come. And they told him that he had gone out with the cattle.
+
+"The preceptor then said, 'Upamanyu being restrained by me from the use of everything, is, of course, and therefore, doth not come home until it be late. Let us then go in search of him.' And having said this, he went with his disciples into the forest and began to shout, saying, 'Ho Upamanyu, where art thou?' And Upamanyu hearing his preceptor's voice answered in a loud tone, 'Here I am at the bottom of a well.' And his preceptor asked him how he happened to be there. And Upamanyu replied, 'Having eaten of the leaves of the Arka plant I became blind, and so have I fallen into this well.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1255,6 +1456,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And his preceptor thereupon told him, 'Glorify the twin Aswins, the joint physicians of the gods, and they will restore thee thy sight.' And Upamanyu thus directed by his preceptor began to glorify the twin Aswins, in the following words of the Rig Veda:
+
+'Ye have existed before the creation! Ye first-born beings, ye are displayed in this wondrous universe of five elements! I desire to obtain you by the help of the knowledge derived from hearing, and of meditation, for ye are Infinite! Ye are the course itself of Nature and intelligent Soul that pervades that course! Ye are birds of beauteous feathers perched on the body that is like to a tree!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुपाध्यायः प्रत्युवाच—अश्विनौ स्तुहि। तौ देवभिषजौ त्वां चक्षुष्मन्तं कर्ताराविति। स एवमुक्त उपाध्यायेनोपमन्युरश्विनौ स्तोतुमुपचक्रमे देवावश्विनौ वाग्भिर्ऋग्भिः॥५६॥
@@ -1305,6 +1513,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 ऋग्भिरित्युक्तं ता ऋचः पठति । प्रपूर्वगौ सृष्टेः प्राग्विद्यमानौ । 'स देवसोम्येदमग्र आसीदेकमेवाद्वितयिम्' इतिश्रुतेः । पूर्वजौ तावेव हिरण्यगर्भात्मकतां गतौ पूर्वोत्पन्नौ । 'स वै शरीरी प्रथमः' इति श्रुतेः । चित्रभानू विचित्रप्रपञ्चाकारेण भासमानौ । ऐतदात्म्यमिदं सर्वम्’ श्रुतेः । गिरा श्रवणजज्ञानेन वा शब्दश्चार्थे । तपसा मननध्यानात्मकेनालोचनेन । आशंसामि प्रत्यगात्मत्वेन प्राप्तुमिच्छामि । हि यस्मादनन्तौ देशकालवस्तुभिरपरिच्छन्नौ । एतेन सत्त्वस्यावस्तुत्वमुक्तम् । अन्यथा चितो वस्तुपरिच्छेदापत्तेः । यस्मादनन्तौ तस्मादाशंसाम्यभयाय । 'ब्रह्मविद्ब्रह्मैव भवति' इति श्रुतेः। तज्ज्ञानादहमप्यनन्तः स्यामित्यर्थः । अन्यथा 'द्वितीयाद्वैभयं भवति' इति श्रुतेः संसारभयानिवृत्तिप्रसङ्गः । दिव्यौ वृत्ति तदुपारूढचैतन्यरूपेण द्योतमानौ । सुपर्णौ पक्षिवच्छरीरवृक्षारूढौ । अधिक्षिपन्तौ भुवनानि विश्वा सत्वगतविक्षेपशक्त्या सर्वाणि भुवनानि विक्षिपन्तौ । तदेतत् सत्त्वं येन स्वप्नं पश्यतीति श्रुतेः । विश्वा विश्वानि । सुपां सुलुगिति सुपो डादेशः । विरजौ रजः शब्दिताः परमाणवी वा रजःप्रधानं साङ्ख्याभिमतं गुणत्रयं वा तद्रहितौ । सृष्टौ तदनपेक्षावित्यर्थः । बहुस्यां प्रजायेयेति । तदात्मानं स्वयमकुरुतेति स्वस्यैव बहुभवनाशंसनकरणश्रवणात् । विमानौ विगतं मानं प्रमासाधनं यतस्तौ । 'तुच्छयेनाभ्वपिहितं यदासीत्' इति सत्त्वस्य तुच्छत्वान्मानासहिष्णुत्वेन विमानत्वम् | चितस्तु 'यतो वाचो निवर्तन्ते अप्राप्यमनसा सह' इति वाङ्मनसातीतत्वादमानत्वम् ॥५७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्र पूर्वगौ पूर्वजौ चित्रभानू इत्याद्यश्विस्तोत्रस्येत्थं योजना - प्रेत्युपसर्गस्य प्रशंसामीति सम्बन्धः । पूर्वगौ सर्वेषामग्रेसरौ पूर्वजौ जगति पूर्वं जातौ । चित्रभानू विचित्रप्रकाशवन्तौ । तापनौ द्विषतां सन्तापकारिणौ । अनन्तौ अमृतपायित्वात्राशरहितौ । दिव्यौ देवतावर्गगतौ । सुपर्णौ शोभनरथवन्तौ, ऽपत्रं पर्णं च वाहनम्ऽ इति वागुरिः । अरजौ रजोगुणरहितौ । विमानौ विगताभिमानौ विश्वा विश्वानि भुवनानि । अधिक्षिपन्तौ स्वमहिम्ना धिक्कुर्वन्तौ । हे अश्विनौ दस्रौ ! गिरा स्तुतिरूपगिरा प्रशंसामीति प्रथमश्लोकस्यार्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1316,6 +1529,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye are without the three common attributes of every soul!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1334,6 +1552,12 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 अस्यैव सूत्रभूतस्य विवरणार्था उत्तरश्लोकाः । प्रपूर्वगावितिसृष्टेः प्राक्पूर्वशब्देन कालसत्ता प्रतीयते तां निराचष्टे । कालस्यैवाश्विप्रवर्त्यत्वं वदन् हिरण्मयाविति । हिरण्मयौ शकुनी ‘हिरण्यमयः शकुनिर्ब्रह्मनामा' इति श्रुतेः । रमणीयौ असङ्गौचेत्यर्थः । साम्परायौ सर्वस्य लयाधिष्ठानभूतौ । स्वयं च नासत्यदस्रो । असत्यं रज्जुभुजङ्गादिदस्त्रम् उपक्षयधर्मकं घटादि तदुभयाभावरूपौ । सुनसौ शोभननासिकौ । विग्रहधर्मोऽयम् । वै निश्चित्तं जयन्तौ कालम् एतदेवाह विवस्वतः । ल्यब्लोपे पञ्चमी । विवस्वन्तं सूर्यं सृष्ट्वा तद्द्वरा असितं कृष्णं रात्रिजातम् । शुक्लं दिनजातं च तन्तुस्थानीयं तेन संवत्सररूपं पटं वयन्तौ तन्तुवायाविव । तेन च पटेन तरसा वेगेन सुवेमौ सुमार्गौ वेति लोको येन स सुवेमः वेतेरौणादिको मन् । तौ देवपितृयानौ अधिव्ययन्तौ उपस्थापयन्तौ । 'शुक्लकृष्णे गतीह्येते जगतः शाश्वते मते' इति भगवद्वचनात् । एतावेव कर्मफलोपभोगाय तत्तल्लोकमार्गप्रदौ कालस्य च प्रवर्तकौ । तस्मान्नाद्वैततत्त्वक्षतिरिति भावः ॥५८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हिरण्मयौ शकुनी इत्यत्र हिरण्मयौ सुवर्णालङ्कृतौ शकुनी आरोग्यकरणेन शकुं शक्तिं नयतः प्रापयत इति शकुनी साम्परायौ साम्परायो᳙ मोक्षः तद्वन्तौ ऽअर्श आदिभ्योऽच्ऽ इति वचनात् । साम्परायां आपदि अयः प्राप्तिर्ययोस्ताविति वा, ऽअय पय गतौऽ इति धातुः । भक्तानामापदि तद्रक्षणाय आगच्छन्तौ । सुनसौ शोभननासावन्तौ । वैजयन्तौ वै सम्यक् जयन्तौ । शुक्नं शुक् शोकस्तया रं रहितं परमात्मानम् । वयन्तौ जानन्तौ, ऽवय गतौऽ इति धातुः । गत्यर्थानां ज्ञानार्थत्वात् । अन्तर्यामिविषये तु शुक्नं शोकरहितं मोक्षम् । वयन्तौ  
+प्रापयन्तौ । देवभिषक्त्वात् । शुक्लं छिन्नाङ्गसन्धिम् । वयन्तौ बध्नन्तौ वा । ‘वय बन्धने’ इति धातुः । तरसा स्वकीयवेगेन । सुवेपौ असुरेषु सुष्ठु वेपः कम्पो(याभ्यां) ययोः तौ, ‘वेपृ कम्पने’ इति धातुः । असितं ‘शुक्लं कृष्णं कनीनिके’ति वचनात् मध्ये कृष्णम् । विवस्वत् विशेषेण वसवो रश्मयो यस्य तत्सूर्यमण्डलम् । अभि आभिमुख्येन, वि विशेषेण, अयन्तौ पितृसेवार्थं गच्छन्तौ । ‘अधिश्रयन्तौ’ इति पाठे अधि आधिक्येन श्रयन्तौ स्वपितृसन्निधानस्थानत्वादाश्रयन्तौ । नासत्यदस्रौ नासत्यौ असत्यरहितौ, नासापुटजातौ वा, दस्रौ भक्ताभीष्टदानशीलत्वादस्रपदवाच्यावश्विनौ प्रशंसामीति पूर्वेण सम्बन्धः । अनाहूतयोरश्विनोरागमनायोगान्नासत्यदस्राविति मूले स्पष्टमुक्तत्वाच्च अश्विनोरेवेयं स्तुतिः, न तु सूर्याचन्द्रमसोः । इति द्वितीयश्लोकस्यार्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1345,6 +1569,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye are incomparable! Ye, through your spirit in every created thing, pervade the Universe!
+
+"Ye are golden Eagles! Ye are the essence into which all things disappear! Ye are free from error and know no deterioration!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1369,6 +1600,12 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 एवं ब्रह्माद्वैतं प्रसायैतदेव वीतरागैर्ज्ञातं सन्मुक्तयेऽन्यथा बन्धाय भवतीत्याह । सुपर्णस्य परमात्मनो । बलेन कालशक्त्या ग्रस्तां वर्तिकां सुपर्णसरूपां जीवपक्षिणीम् । अश्विनौ देवौ सौभगाय महते भाग्याय कैवल्याय । अमुञ्चतां मोचितवन्तौ । मुक्त्युपायविदमित्यर्थः । व्यतिरेकमुखेन मुक्त्युपायमाह । तावदिति । मायया अज्ञानेन सह 'वसत्तमाः अतिशयेन वसन्तः । अत्यन्तं मूढाः पुरुषाः । अरुणाः रागादिविषयाक्रान्ताः । गाः इन्द्रियाणि प्रति यावत् अनमन्त नतवन्तः । इन्द्रियकैङ्कर्यं यावदासीदित्यर्थः । तावत्सुवृत्तौ अनात्मदोषास्पर्शिनौ । युवां जीवात्मरूपौ कर्मीभूतौ उदा उदकप्रधानेन शरीरेण 'आपः पुरुषवचसः' इति श्रुतेः । उन्दी-क्लेदने इत्यस्मात्क्विप्यनिदितामितिनलोपे उदितिरूपम् । इत्थम्भावे तृतीया । तद्रूपेण अवहन् ऊढवन्तः रागादि ग्रस्ता यावद्भवन्ति । आत्मानं देहमेव तावन्मन्यन्ते ततश्च संसरन्ति । तस्माद्रागादिजयो मुक्त्युपाय इत्युक्तं भवति ॥५९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ग्रस्तां सुपर्णस्य बलेन वर्तिकाम् इत्यत्र या ये, ‘सुपां सुलुक्’ इति सूत्रात् बहुवचनस्य डादेशः । सत्तमाः अत्युत्तमाः ऋषयः । अरुणाः अप्रतिरुद्धा । गाः वेदवाचः । उदावहन् उत्कृष्टतयाऽध्ययनादिना धृतवन्तः; तेषां सौभगाय अनमत्तमाय लोके कं प्रत्यपि नमन्तो न भवन्तीत्यनमन्तो ब्रह्माद्याः, अतिशयेनानमन् अनमत्तमो नारायणः  
+तदर्थं च । सुवृत्तौ शोभनवृत्तवन्तौ । यौ हे अश्विनौ भवन्तौ । सुपर्णस्य सुपूर्णस्य परमात्मनः । बलेन सङ्कल्पबलेन । ग्रस्तां याज्ञिकैर्ग्रसीकृताम् । वर्तिकां वृत्तिरेव वर्तिका, दातुः स्वर्गादिफलं वर्तयतीति वा वर्तिका, तां यज्ञेषु विद्यमानामश्व्याहुत्याख्यवृत्तिम् । तावत् च्यवनऋषिणा दानपर्यन्तम् । अमुञ्चतां तदुपरि मा मुञ्चतां च । तौ प्रशंसामीति पूर्वेणान्वयः । अथवा सत्तमाः अत्युत्तमाः ऋषयः । अरुणा अप्रतिरुद्धाः । या गाः वेदवाचः । उदावहन् । सुपर्णस्य जीवस्य । बलेन अज्ञानबलेन । ग्रस्तां ग्रासीकृतां । अनमत्तमाय सर्वोत्तमय नारायणाय तादर्थ्ये चतुर्थी, तन्महिम्प्रतिपादनार्थं विद्यमानां वर्तिकां ज्ञानारख्यदीपं पुनः पुनर्वर्तयतीति वर्तिका हरिसर्वोत्तमत्वविषयकज्ञानारख्यदीपस्य वर्तिकास्थानीयेत्यर्थः । पूर्वं बहुवचनेन प्रस्ताव्या पुनरेकवचनेन परामर्शः सर्वेषां वेदनामेकवाक्यत्वप्रदर्शनार्थम् । तां वेदवाचं तावत् मोक्षपर्यन्तम् । मा मुञ्चताम्, ‘तदुपर्यपि बादरायणः सम्भवात्’ इति सूत्रात् विधिबद्धतयैव मा मुञ्चताम् । ‘ऋचां त्वः पोषमास्ते पुपुष्वान्’ इत्यादिश्रुतेः मोक्षानन्तरं भत्त्युद्रेकादेव मा मुञ्चतामिति योजना । इति तृतीयश्लोकस्यार्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1380,6 +1617,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye are of beauteous beaks that would not unjustly strike and are victorious in every encounter! Ye certainly prevail over time!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1398,6 +1640,12 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 काले कृतं कर्मापि मुक्त्युपाय इत्याह । धेनवोऽभिमतफलदोग्ध्र्यो गावोऽहोरात्ररूपाः । षष्टिश्च त्रिशताश्च सङ्ख्याताः एकं वत्सं संवत्सरं सुवते निर्वर्तयन्ति तं वत्सं गौणकर्मभूतम् । नाना गोष्ठाः पृथक्फला अपि विहिताः क्रियाः मुख्यकर्मभूताः एकदोहनाः एकमेव विविदिषाख्यं दुह्यते तद्दोहनं दोह्यं येषां ते 'अकर्तरि च कारके' इति कर्मणि ल्यूट् । दुहन्ति विविदिषवः । 'विविदिषन्ति यज्ञेन' इत्यादिश्रुतेः । यथोक्तं यज्ञेनेत्यादिवाक्यं शतपथविहितं कर्मवृन्दं गृहीत्वा स्वोत्पत्याम्नानसिद्धं पुरुषं विविदिषामात्रसाध्ये युनक्तीति । एकदोहनाः यं वत्सं दुहन्ति तं तावश्विनौ प्रसिद्धौ गोस्थानीयौ दुहतः । अश्विनावेव कालं प्रसुवाते इत्यर्थः । एतच्च युवां दिशो जनयथ इत्यत्र स्पष्टीकरिष्यते । कीदृशं वत्सं धर्मं तापकं संहर्तारमिति यावत् । उक्थ्यम् उत्तिष्ठत्यस्मात्कार्यजातम् । उत्पादकमित्यर्थः ॥६०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+षष्टिश्च गाव इत्यत्र एकदोहनाः - ऽतद्दिनं दुर्दिनं मन्ये मेघच्छन्नं न दुर्दिनम् । यद्दिनं हरिसंलापकथापीयूषवर्जितम्ऽ इति वचनात् एकस्य भगवद्विषयकज्ञानाख्यक्षीरस्यैव दोहनं याभ्यस्ताः । विहिताः तदर्थमेव भगवता विहिताः । नानागोष्ठाः मानुषदिनस्य षष्टिघटिकाश्रितत्वात्, पितॄणां दिनस्य अष्टादशशतघटिकास्वाश्रितत्वात्, देवतादिनस्य एकविंशत्सहस्रादुपरि षट्शतघटिकास्वाश्रितत्वात् स्वस्वरूपस्थौल्यानुसारेण नानाविधानि गोष्ठानि यासां ताः । धेनवः ऽधिनु पुष्टौऽ इति धातोः दिनेदिने देहपुष्टिहेतुत्वात् धेनुशब्दवाच्याः । षष्टिः त्रिशतं षष्ट्युत्तरत्रिशतसङ्ख्याका गावः दिनारूपा गावः मिलित्वा । एकं वत्सं (सं)वत्सराख्यं वत्सम् । सुवते उत्पादयन्ति । बहुभ्यो गोभ्यः एकवत्सप्रसव अपूर्व इति सूचयितुमेकमित्युक्तम् । वत्सरस्य दोहादर्शनात् तं वत्सं दुहन्तीति यथास्थितयोजना न व्यासस्याभिमता । तस्मात्त्रिविधजीवेष्वधमा दैत्यादयस्तं तमोगुणोद्रेकादनादिकालमारभ्य स्वमनसि परिवर्तमानं दुर्विषयभोगमेव सवत्साभ्यस्ताभ्यो गोभ्यः क्षीरमिव दुहन्ति । स्वायुःपरिमाणरूपशतवत्सरपर्यन्तं दिने दिने भोगानैव भुञ्जत इति भावः । मध्यमास्तु रजोगुणोद्रेकात् यौ ऐहिकस्त्रीणां स्वर्गस्त्रीणां च भोगौ स्वमनसि वर्तेते तौ बहुस्त्रीविवाहेन यज्ञकरणेन च क्षीरमिव दुहन्ति । उत्तमास्तु दे॒वर्षादयः सत्त्वगुणोद्रेकात् याभ्यामश्विभ्यां सह ‘घर्मा समन्तात्त्रिवृतं व्यापतुस्तयोर्जुष्टिं मातरिश्वा जगामऽ इति श्रुतेः । ऽत्वमुक्थमसि त्वमुक्थमसिऽ इति श्रुतेश्च उक्थ्यम् ।  
+‘यदीमनु प्रदिवो मध्व आधवे गुहासन्तं मातरिश्वा मथायति’ इति श्रुतेः भगवत्सेवकाधिकारिसर्वोत्तमवायुसम्बन्धिवायूपदेशादेव लभ्यं, न तु यादृशतादृशाचार्योपदेशाल्लभ्यमित्यर्थः । घर्म्यं ‘घृ क्षरणदीप्त्योः’ इति धातोः सकलदोषक्षरणसमर्थत्वात् अनन्तसूर्यप्रकाशत्वात् दुर्जनानामुष्णत्वाच्च घर्मपदवाच्यस्य हरेः सम्बन्धि, निर्दोषसगुणभगवद्विषयमित्यर्थः । एतादृशं ज्ञानं दुहते । अत एव पूर्वोक्तदुग्धयोरात्मघातकत्वेनात्मगामिफलाभावात् दुहन्तीति परस्मैपदप्रयोगः । इह तु आत्मगामिमोक्षादिफलसद्भावात् दुहते इत्यात्मनेपदप्रयोगः । तावश्विनौ प्रशंसामीति पूर्वेणान्वयः । इति चतुर्थश्लोकस्यार्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1409,6 +1657,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having created the sun, ye weave the wondrous cloth of the year by means of the white thread of the day and the black thread of the night!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1427,6 +1680,12 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 एतत्कालचक्रमजरं सर्वान्देवमनुष्यान् क्षिणोतीत्याह । चक्रस्यान्तरमध्यमबाह्यवलयानि नाभिप्रधि नेमयः । तेषां सम्भेदकाष्ठानि तिर्यञ्चि अराः । एवं सति एकां नाभि संवत्सराख्यां सप्तशता अरा विंशतिश्चाराः । ते चार्धशोऽहानि रात्रयश्च श्रिता नाभिं प्रधिषु च मध्यमवलयखण्डेषु ते द्वादशमाससञ्ज्ञाः । द्वादशप्रधयश्चक्रमिति श्रुतेः । तेषु अर्पिताः। नेमिचक्रं नियतप्रचारम् इदं तु न तथा । प्रत्यहन्दिनमानभेदेन परिवर्तते । अजरम् अक्षयम् । मायामाययामयं हेअश्विनौ । युवाभ्यां प्रवर्तितमित्यर्थात्समनक्ति स्पृशति के चर्षणी ऐहिक्यामुष्मिक्यौ प्रजे । ततश्च द्विविधमपि भोगं नेच्छेत्क्षयिष्णुत्वादिति भावः ॥६१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एकं नाभिम् इत्यत्र एकं नाभिं कालाख्यचक्रस्य संवत्सराख्यं स्थूलमेकं नाभिं । सप्तशता अराः त्रिंशतदिनानां षष्ट्यन्तर्गतपञ्चाशद्दिनानां च अहोरात्रविभागे क्रियमाणे सप्तशता अराः कीलकस्थानीयाः श्रिताः आश्रिताः । अस्यां नाभौ । प्रथिषु पृथारख्यविस्तारवत्सु प्रदेशेषु;  
+पुनरुर्वरितदशदिनानामहोरात्रविभागे क्रियमाणे ग्रीष्मर्तौ वृद्धिमन्ति विस्तृतदशाहानि विस्तृतदशाराः हेमन्तर्तौ च विस्तृतदशरात्रयोविस्तृतदशाराः एवं विंशत्यरा अर्पिताः । यद्यप्यल्पा (तु)वृद्धिः प्राक् क्रमेण वृद्धिकाले, उत्तरत्र क्रमेण ह्रासकाले च दिनान्तरेष्वप्यस्ति । तथापि सम्पूर्णवृद्धिमंध्ये एकत्र दशाहस्सु अपरत्र दशरात्रिष्वेव, अतः सुष्ठूक्तं प्रथिषु विंशतिरिति । अजरं नाशरहितं । सुनेमि शोभनधारायुक्तं इदं चक्रं । परिवर्तते एकस्यानन्तरमेकस्यारम्भात् पुनः पुनरावर्तते । हे अश्विनौ । चर्षणी जगत्सञ्चारयन्तौ, ‘चर गतिभक्षणयोः’ इति धातुः । वां समवर्ती यमः, ‘समवर्ती परेत्‌राट्’ इत्यमरः । यया धारया । मा मा स्पृशति । मनुष्याणां घातिकाऽपि सा कालचक्रधारा देवभिषजोर्युवयोर्घातिका न भवतीति भावः । तावश्विनौ प्रशंसामीति पूर्वेणान्वयः । इति पञ्चमश्लोकस्यार्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1438,6 +1697,19 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with the cloth so woven, ye have established two courses of action appertaining respectively to the Devas and the Pitris. The bird of Life seized by Time which represents the strength of the Infinite soul, ye set free for delivering her unto great happiness! They that are in deep ignorance, as long as they are under delusions of their senses, suppose you, who are independent of the attributes of matter, to be gifted with form! Three hundred and sixty cows represented by three hundred and sixty days produce one calf between them which is the year. That calf is the creator and destroyer of all. Seekers of truth following different routes, draw the milk of true knowledge with its help. Ye Aswins, ye are the creators of that calf!
+
+"The year is but the nave of a wheel to which is attached seven hundred and twenty spokes representing as many days and nights. The circumference of this wheel represented by twelve months is without end. This wheel is full of delusions and knows no deterioration. It affects all creatures whether to this or of the other worlds. Ye Aswins, this wheel of time is set in motion by you!
+
+"The wheel of Time as represented by the year has a nave represented by the six seasons. The number of spokes attached to that nave is twelve as represented by the twelve signs of the Zodiac. This wheel of Time manifests the fruits of the acts of all things. The presiding deities of Time abide in that wheel. Subject as I am to its distressful influence, ye Aswins, liberate me from that wheel of Time. Ye Aswins, ye are this universe of five elements! Ye are the objects that are enjoyed in this and in the other world! Make me independent of the five elements! And though ye are the Supreme Brahma, yet ye move over the Earth in forms enjoying the delights that the senses afford.
+
+"In the beginning, ye created the ten points of the universe! Then have ye placed the Sun and the Sky above! The Rishis, according to the course of the same Sun, perform their sacrifices, and the gods and men, according to what hath been appointed for them, perform their sacrifices also enjoying the fruits of those acts!
+
+"Mixing the three colours, ye have produced all the objects of sight! It is from these objects that the Universe hath sprung whereon the gods and men are engaged in their respective occupations, and, indeed, all creatures endued with life!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1462,6 +1734,12 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 एवं भचक्रस्य षष्टिघटिकात्मकैकाहोरात्रं निर्वर्त्य प्रदक्षिणप्रक्रमैः षष्ट्यधिकशतत्रयं सम्मितैः सावनाख्यं संवत्सरचक्रं जगदायुःक्षेपणमुक्तं द्वाभ्याम् । इदानीं प्रदक्षिणावर्ते भचक्रे सूर्यचन्द्रयोरप्रदक्षिणप्रक्रमेण निर्वर्त्ये सौरचान्द्रसंवत्सरचक्रे कर्मोपयोगिनी आह । तत्र एकस्मिन् शङ्कौ प्रोताः षट्शलाकाः पृथक् अन्ताश्चेद्वादशारं षण्णाभि एकं चक्रं भवति । तत्र संवत्सरोक्षः । मेषाद्या राशयो द्वादशाराः । षड् ऋतवो नाभयः । तच्चक्रम् ऋतस्य कर्मफलस्य धारणं ध्रियतेऽस्मिन्निति तथा । अत्र हेतुः । यस्मिन्विश्वेदेवाः कालाभिमानिनाः अधिविषक्ताः । व्यवहिताश्चेति छन्दसि न्यवहितक्रिययाप्युपसर्गाणां सम्बन्धस्मरणात् । तावश्विनौ मा मां मुञ्चतं मोचयन्तम् । अस्माच्चक्रादिति शेषः । किं भूतं मां विषदतं जन्मादिदुःखेन विषादं प्राप्नुवन्तम् । नुमभावच्छान्दसः । ततः कालोचितकर्मकरणोचिताः कालाभिमानिन्यो देवतास्तृप्यन्ति इष्टं फलं च यजमानाय प्रयच्छन्त्यन्यथा विपरीतं कुर्वन्तीति भावः ॥६२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एकं चक्रं वर्तते द्वादशारम् इत्यत्र यदिदमेकं चक्रं द्वादशारं कयाचन विवक्षया द्वादशमासाख्यातिस्थूलारयुक्तं षण्णाभं षडृत्वारव्यनाभिषट्कयुक्तम् । एकाक्षम् एकपरमात्माख्याक्षयुक्तम् । ऋतस्य सत्यभूत-  
+जगतः । धारं धारकं वर्त्तते प्रवर्त्तते । यस्मिन् विश्वे समस्ताः सूर्यचन्द्रादिदेवाः अधि आधिक्येन मनुष्यदृग्गोचरतयेत्यर्थः । विपक्ताः सम्बद्धाः । हे अश्विनौ तं चक्रं मयि यूयं मा मुञ्चथः । वि विशेषेण सीदथ प्रसीदथ । द्वयोरपि तयोर्गौरवात् यूयं प्रसीदथेति बहुवचनम् । चक्रे महापुरुषस्य भगवतः सन्निधानात् तमिति पुंल्लिङ्गप्रयोगः । इति षष्ठश्लोकस्यार्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1473,6 +1751,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Ye Aswins, I adore you!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1491,6 +1774,12 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 एवं कर्मणां विविदिषोत्पादनद्वारा विद्याहेतुत्वमुक्त्वा सर्वं खल्विदं ब्रह्म तज्जलानिति शान्त उपासीतेति श्रुत्युक्तां ब्रह्मोपास्तिमाह चित्तैकाग्र्याय । अश्विनौ वृत्तभूयौ वृत्तं निर्वृत्तमुत्पन्नं वियदादि तस्य भूयं भावः । 'भुवो भावे' इति क्यप् । आश्विनौ कृत्स्नप्रपञ्चात्मकावित्यर्थः । ऐतदेवाश्विनोर्लयकारणप्रदर्शनेन द्रढयति । अश्विनौ इन्दुं सोमं तदुपलक्षितानि कर्माणि । अमृतं तत्फलभूतमैहिकामुष्मिकं भोग्यजातम् । दासपत्नी । सुपांसुलुगितिपूर्वसवर्णः । अपः नैरुक्तप्रसिद्धेः । अबुपलक्षितं वियदादि च तिरोधत्तां रज्जुरिव स्वाध्यस्तभुजङ्गमम्तहितं कुरुतः। अश्विनावेव सर्वात्मरूपेणापास्यावितिभावः । एवमुपासनालब्धचित्तकाग्र्यस्य प्रत्यक्तत्वख्यापनाय ब्रह्मण एव तावद्बन्धप्रसक्तिमाह । हित्वेति । अश्विनौ स्वरूपेण ब्रह्मैव सन्तौ बलस्य गिरि साधनसम्पत्तेरुच्छ्रायम् अनाद्यविद्यया हित्वा गाः इन्द्रियाणि मुदा विषयेन्द्रियसंयोगजहर्षेण चरन्तौ चारयन्तौ विषयभूमिषु । तद्वृमिष्ठह्ना तस्याः मुदो वृष्टिस्तद्वृष्टिस्तन्माहात्म्येन प्रस्थितौ विषयजसुखर्धिमाहात्म्यात्पराक् प्रावण्यमेव प्राप्तौ । अत्र 'नायमात्मा बलहीनेन लभ्य' इत्यत्र बलशब्दस्य बोधसाधनसम्पद्वाचित्वं दृष्टम् । गिरिशब्दस्यापि गिरति ह वै द्विषन्तं पाप्मानमिति श्रौतनिर्वचनबलात्साधनसम्पदुच्छ्राय परतयाख्यानं कृतम् । एवं चानादिविषयवासना वशाद्ब्रह्मैव बद्धमिति दर्शितम् ॥६३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अश्विनाविन्द्रममृतम् इत्यत्र हे अश्विनौ अश्विनोरन्तर्यामिणौ भगवन्तौ, याम्यो गोभ्यः वेदविद्याभ्यः, इन्द्रम् इदं जगद्गमयतीति इन्द्रपदवाच्यं मोक्षदान समर्थं वा । अमृतं ज्ञानामृतम् । इन्द्रं परमैश्वर्यवन्तं नारायणमुद्दिश्य प्रवृत्तमासीत् । तथा हे अश्विनौ याश्च गाः दासपत्नीः ऽशूद्रश्च द्विजसेवयाऽ इति वचनात् त्रिवर्णदासान् शूद्रान् मनुष्यपत्नीश्च प्रति । तिरोधत्तां तिरोहिता अकुरुताम् । हे अश्विनौ युवयोर्मत्स्यहयग्रीवव्यासादिरूपाणि याश्च गाः, गिरीन् ऽगृ निगरणेऽ इति धातोः वेदोपरि द्वेषात् स्वमुखादुद्गिरतः बहिष्कुर्वतः अपठत इति यावत्, मधुकैटभादिदैत्यान् गिरिवदन्यैरभेद्यान्वा । भित्वा संहृत्य याः गाः उपा-  
+चरन् उप समीपे रक्षणाय अचरन् लोके, उप उपदेशेन अचारयंश्च । हे अश्विनौ अदृष्टं ब्रह्मणो रात्रिरूपमहाप्रलये कैरप्यदृष्टं तं वेदराशिम् । अह्ना अह्नि सृष्टिकाले युवयोः मूलरूपी नारायणः । अबलस्य अस्वतन्त्रस्य ब्रह्मादेः स्वशिष्यस्य । प्रथिता प्रथयिता । तादृशवेदप्रवर्तकभगवत्सन्निधानपात्रीभूतौ वां प्रशंसामीति पूर्वेणान्वयः । इति सप्तमश्लोकस्यार्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1502,6 +1791,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I also adore the Sky which is your handiwork!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1520,6 +1814,12 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 अस्य जीवस्य ब्रह्मात्मतावबोधार्थं तत्पदार्थस्वरूपं तावदाह । हे अश्विनौ युवा अग्रे सृष्टेःप्राक् दशदिशः प्राच्याद्याः जनयथः । अत्राकाशे एव सूर्योपाधिकी दिक्कल्पनातस्तत्स्रष्टृत्वमप्याह । मूर्ध्नि अर्थाद्दिशाम् । अन्तरिक्षे इत्यर्थः। रथयानं रथेन यानं गमनमस्य तं सूर्यं समानं सर्वेषामेकं तथा वियन्ति व्योमानि । कल्पभेदात्सृष्टिभेदाद्वा बहुत्वम् । जनयथ इत्यनुवर्तते । तासां दिशां यातम् । अर्थात्तत्सम्बन्धिनः सूर्यस्य यातं गमनमनुसूर्यकृतदिक्कालावनुलक्ष्य ऋषयः प्रयान्ति कर्मभिः प्रचरन्ति । तथा देवा मनुष्याश्च यथाधिकारं क्षितिम् ऐश्वर्यम् आचरन्ति आसमन्ताद्भुञ्जते ॥६४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+युवां दिश इत्यत्र हे अश्विनौ अश्व्यन्तर्गतभगवन्तौ युवाम् । अग्रे सृष्टिकाले दश दिशः जनयथः । तासां दिशां समानमूर्ध्नि ‘रथ गतौ’ इति धातोः, रथता परितो गच्छता ज्योतिश्चक्रेण । वियन्ति वि विशिष्टाः सूर्यचन्द्रादिदेवाः यन्ति प्राप्नुवन्ति । दशदिक्ष्वपि एकच्छाययैव तन्मूर्ध्नि ज्योतिश्चक्रस्य सञ्चारात्समानमूर्ध्नीत्युक्तम् । ‘अथ यथा वियन्ति’ इति पाठे, अथ दिक्‌सृष्ट्यनन्तरम् । यथा यथायोग्यम् । वि विशिष्टाः सूर्यचन्द्रादिदेवाः । यन्ति ज्योतिश्चक्रेण गच्छन्ति । तस्मिन् ज्योतिश्चक्रे याति सति तासां दिशाम् । यानं यान्त्यनेन देवा इति यानं ज्योतिश्चक्रम् । ये देवाः ये च मनुष्याः ते सर्वे अनु स्वयोग्यतामनुसृत्य । क्षितिं स्वनिवासस्थानम् । आ समन्तात् चरन्ति कुर्वन्ति । स्वपुण्यफल  
+भोगपर्यन्तं मनुष्याः तदनुस्यूतविमानेषु निवसन्ति, देवास्तु सर्वदेति प्रदर्शनाय अन्वित्युक्तम् । इत्यष्टमश्लोकस्यार्थः । इदं श्लोकद्वयं केवलमन्तर्यामिविषय(क)म् । १‘गुहाशयायैव न देहमानिने’ इति स्मृतेः सर्वाऽपि स्तुतिरन्तर्यामिविषया किम्वद्यटितेति स्तोतुरुपमन्योर्हृदयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1531,6 +1831,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye are the ordainers of the fruits of all acts from which even the gods are not free! Ye are yourselves free from the fruits of your acts!
+
+"Ye are the parents of all! As males and females it is ye that swallow the food which subsequently develops into the life creating fluid and blood! The new-born infant sucks the teat of its mother. Indeed it is ye that take the shape of the infant!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1549,6 +1856,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 एवं भूतसृष्टिमुक्त्वा भौतिकीं सृष्टिमाह । भो अश्विनौ युवां वर्णान् तेजोबन्नानि लोहितशुक्लकृष्णवर्णवन्ति विकुरुथः । परस्परमिश्रणेन विविधाकारान् कुरुथः सेयं देवतैक्षतहन्ताहमिमास्तिस्रो देवता अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणि तासां त्रिवृतं त्रिवृतमेकैकां करवाणि इति श्रुतेः । विश्वरूपान् त्रीणि रूपाणीत्येव सत्यमितिश्रुतेः । सर्वेषां रूपाणां त्रिष्वेवान्तर्भावाद्वर्णानां वैश्वरूप्यं ते वर्णा अघियन्ते जनयन्ति भुवनानि चतुर्दशभौतिकानि । विश्वा सर्वाणि । ते प्रसिद्धा जीवाः अर्थात् भानवोंशा इवांशा अपि विश्वानि भूतानि अनुसृताः । देहेन्द्रियबुद्धिरूपविकारानुसारिणो भूत्वा चरन्ति विषयान् भुञ्जते । त एते देवा मनुष्याः अन्येऽपि पश्वादयः क्षितिं भूमिमाश्रित्य चरन्ति वर्तन्ते । अत्राद्य श्लोकेन ’तस्माद्वा एतस्मादात्मन आकाशः सम्भूत' इत्यादिश्रुतेरर्थो दर्शितः । द्वितीये ईक्षणादिप्रवेशान्ता सृष्टिरीशेन कल्पितेत्येत्प्रदर्शनेन तत्पदार्थतत्वं सर्वभूतस्रष्टृत्वं सर्वान्तःप्रविष्टत्वं चेत्येवं लक्षणं प्रदर्शितम् ॥६५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+युवां पर्णा वीरुधो विश्वरूपा इत्यत्र हे अश्विनौ युवां विश्वा भुवनानि उद्दिश्य । विक्षिपन्तौ भिषक्त्वात् विशेषेण रोगादिनिरसनं कुर्वन्तौ स्थः । युवयोराश्रमे ये पर्णाः वृक्षगलितपर्णाः । विश्वरूपाः नानावर्णवत्यः याः वीरुधः लताश्च सन्ति ते सर्वेऽपि भवन्मन्त्रौषधवाताभिसम्बन्धात्, ३विक्षिपन्तः व्याध्यादिनिरसनं कुर्वन्तः । सूर्यस्य ते उष्णतया प्रसिद्धाः भानवश्च । अनुसृताः वामनुसृताः सन्तश्चरन्ति । भवदाश्रमस्थवृक्षलतादीन् न शोषयन्तीति भावः । देवा मनुष्याश्च भवदाश्रमे, क्षितिं स्थानमाचरन्ति । इति नवमश्लोकस्यार्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1560,6 +1872,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye Aswins, grant me my sight to protect my life!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1584,6 +1901,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 उक्तविघं तत्पदार्थमनूद्य स एव सङ्घातप्रवर्तको जीवो नान्यस्ततोऽस्तीत्याह । तौ प्रसिद्धौ नासत्यावश्विनौ वां युवां महे पूजयेऽहम् । वां युवां पुष्करस्य व्यामेपुष्करमम्बरम् । आकाशोऽव्याकृमव्यक्तमित्यनर्थान्तरम् । तस्य स्रजं सृज्यते इति स्रक्कार्यजातं विभृथः । प्रविश्य धारयथस्तदपि महे इत्यनुषज्यते । तौ नासत्यौ अमृतौ नित्यमुक्तौ ऋतावृधौ ऋतस्य कर्मफलस्योपबृंहकौ । न हि वृत्तिवृधीत्यादिना दीर्घः । ऋते विना देवा वागाद्यभिमानिनोऽग्न्यादयः । तत्प्रपदे तेषां वागादिविषयाणां वचनादीनां प्रपदे प्राप्तये न सूते न सुवते न समर्था भवन्ति । सूते इति च्छान्दसो व्यत्ययः । कोह्येवान्यात्कः प्राण्यात् यदेष आकाश आनन्दो न स्यादिति श्रुतेः। न चेतनं प्रवर्तकमृते शकटवदचेतनः । सङ्घातः प्रवर्तत इति भावः । तदेवं नान्योतोस्ति द्रष्टेति चेतनान्तरऽनिषेधात् तत्त्वमसीति जीवेशयोरभेदश्रवणात्प्रपञ्चस्य च वाचारम्भणं विकारो नामधेयमित्यनृतत्वश्रवणाच्चाद्वैतं ब्रह्मशास्त्रसिद्धमत्रापि अश्विनोर्जगदुपादानत्वोक्त्या तौ नासत्याविति पदद्वयेन तत्त्वं पदार्थयोः पूर्वापरार्धयोस्तुल्यशब्दोपादाने न जीवेशाभेदप्रतिपादनेन च प्रसाधितम् ॥६६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सन्तौ नासत्यावश्विनौ इत्यत्र हे अश्विनौ सन्तौ उत्तमौ । नासत्यौ असतां योग्यौ असत्यौ असत्यौ न भवत इति नासत्यौ । ऽसत्यौ नासत्यौऽ इति पाठे सत्यौ सतां योग्यौ । ऋते सत्यभूते । सूते मम नष्टयोश्चक्षुषोः पुनः प्रसवे विषये, चक्षुःप्राप्त्यर्थमित्यर्थः । १ऽविष्णुर्योनिं कल्पयतुऽ इति सूक्ते ये विष्णवाद्या देवाः, ततः तैः सह यौ युवाम् । पुष्करस्य अरविन्दस्य स्रजं बिभृथः । २ऽगर्भं ते अश्विनौ देवावाधत्तां पुष्करस्रजाऽ इति श्रुतेः स्पर्शमात्रेण गर्भरक्षणसमर्थया ततः तया स्रजा च सह । अमृतौ अमृतपानान्मृतिरहितौ । ऋतावृधौ ऋतेन सत्येन आवृधौ अभिवृद्धौ । अश्विनौ वां, तत्प्रपदेन तेषां देवानां, तस्याः मालायाः, तयोर्युवयोश्च प्रकृष्टानि पदानि यस्मिन् सूक्ते तत्प्रपदं ऽविष्णुर्योनिं कल्पयतुऽ इति प्रागुक्तं सूक्तं तेन आह्वये । इति दशमश्लोकस्यार्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1595,6 +1917,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The twin Aswins, thus invoked, appeared and said, 'We are satisfied. Here is a cake for thee. Take and eat it.' And Upamanyu thus addressed, replied, 'Your words, O Aswins, have never proved untrue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1619,6 +1946,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 एवं ब्रह्मविद्यां समाप्य केषाञ्चिन्मते सङ्घात एव चेतयते नान्यस्ततश्चेतनोस्तीति तद्दूषणपूर्वकं स्वस्य चक्षुः प्रार्थयते । युवानौ मातापितरौ । अन्नात्पुरुष इति श्रुतेः । मुखेनान्नरूपं गर्भं प्रथमं लभेतां ततः एतत् एतं गर्भं छान्दसं क्लीबत्वं पुंसि रेतोरूपेण । योषिति शोणितरूपेण परिणतम् । गतासुरचेतनो देहः प्रपदेन प्रकर्षेण पद्यते सुखमनेनेति प्रपदमुपस्थेन्द्रियम् । सर्वेषामानन्दानामुपस्थ एकायनमिति श्रुतेः । तेन पूर्वं रेतःसिक् सूते पश्चास्त्री । अतः सङ्घातस्य मलपिण्डवदचेतनत्वं सिद्धम् । सद्यो जात उत्पन्नमात्रो गर्भो बालः मातरम् अत्ति स्तनपाने प्रवर्तत इत्यर्थः। तदेतज्जन्मान्तरीयानुभवाहितसंस्कारमन्तरेण सम्भवतीत्यस्ति पूर्वसिद्धः सङ्घातादन्यश्चेतनस्तत्प्रवर्तक इति सिद्धम् । तावश्विनौ स्तः अश्व्युपलक्षितं ब्रह्म । ताविति विधेयापेक्षया द्वित्वम् । शैत्यं हि यत्सा प्रकृतिर्जलस्येतिवत् । एतेन तत्वमसीति वाक्यार्थ उक्तः । जीवसे जीवनाय । गाः चक्षूंषि मञ्चथः चक्षुः प्रतिन्वधापनयनक्रियास्तामित्यर्थः ॥६७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मुखेन गर्भं लभतां युवानौ इत्यत्र युवानौ स्त्रीपुरुषौ युवयोः कृपया गर्भम् । लभतां लभेताम् । लभतामिति लोटि परस्मैपदे द्विवचनम् । गतासुरिक्तं मृतव्यतिरिक्तं तं गर्भं माता मुखेन अग्रतो निस्सृतेन, प्रपदेन (प)पादाग्रेण वा अग्रतो निस्सृतेन सूते । इत्थम्भूतलक्षणे चेयं तृतीया । क्वचित् अजातः सुखेन अप्रसूतः स गर्भः सद्यः मातरम्ति । उपलक्षणं चैतत् । स्वयं च मृतो भवति । अतः कारणात् हे अश्विनौ तौ मातृगर्भौ प्रति बीजसेकं सुखप्रसवेन उभयोर्मातृगर्भयोः जीवनहेतुभूतामृतसेकम् । मुञ्चथः तदुपरि वर्षथः । पयो वर्षत्सु मेघेषु ऽपयोमुचऽ इत्यपि प्रयोगदर्शनान्मुञ्चथ इत्युक्तम् । एवंविधौ वां नष्टयोर्मम नेत्रयोरमृतसेकेन पुनः प्रसवार्थं आह्वय इति पूर्वेणान्वयः । इत्येकादशश्लोकस्यार्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1630,6 +1962,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But without first offering this cake to my preceptor I dare not take it.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1651,6 +1988,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Aswins thereupon told him, 'Formerly, thy preceptor had invoked us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1675,6 +2017,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We thereupon gave him a cake like this; and he took it without offering it to his master. Do thou do that which thy preceptor did.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तः प्रत्युवाच नानृतमूचतुर्भगवन्तौ न त्वहमेतमपूपमुपयोक्तुमुत्सहे गुरवेऽनिवेद्येति ॥ ७० ॥
@@ -1692,6 +2039,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, Upamanyu again said unto them, 'O Aswins, I crave your pardon. Without offering it to my preceptor I dare not apply this cake.' The Aswins then said, 'O, we are pleased with this devotion of thine to thy preceptor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1720,6 +2072,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 उनके ऐसा कहनेपर उपमन्युने उत्तर दिया—‘इसके लिये तो आप दोनों अश्विनीकुमारोंकी मैं बड़ी अनुनय-विनय करता हूँ। गुरुजीके निवेदन किये बिना मैं इस पूएको नहीं खा सकता’॥७२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एतेन प्रीत्याऽनुनयेन इत्यत्र एतेन गुरुणा प्रीत्या मयि प्रीत्या अनुनयेन अश्विनौ स्तुहीति गुरुशिक्षया च हे अश्विनौ भवन्तौ मया अभिषुतौ; न तु स्वशक्त्या । उपाध्यायेन तु स्वशक्त्यैव भवन्तावभिष्टुतौ । अतो नोत्सह इत्युत्तरेण सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1728,6 +2085,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy master's teeth are of black iron. Thine shall be of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1770,6 +2132,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shall be restored to sight and shall have good fortune.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचचक्षे च स चास्य प्रीतिमान् बभूव ॥ ७५ ॥
@@ -1787,6 +2154,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus spoken to by the Aswins he recovered his sight, and having gone to his preceptor's presence he saluted him and told him all. And his preceptor was well-pleased with him and said unto him, 'Thou shalt obtain prosperity even as the Aswins have said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1816,6 +2188,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the Vedas shall shine in thee and all the Dharma-sastras.' And this was the trial of Upamanyu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे च ते वेदाः प्रतिभास्यन्ति सर्वाणि च धर्मशास्त्राणीति। एषा तस्यापि परीक्षोपमन्योः॥७७॥
@@ -1840,6 +2217,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then Veda the other disciple of Ayoda-Dhaumya was called. His preceptor once addressed him, saying, 'Veda, my child, tarry some time in my house and serve thy preceptor. It shall be to thy profit.' And Veda having signified his assent tarried long in the family of his preceptor mindful of serving him. Like an ox under the burthens of his master, he bore heat and cold, hunger and thirst, at all times without a murmur.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1957,6 +2339,21 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was not long before his preceptor was satisfied. And as a consequence of that satisfaction, Veda obtained good fortune and universal knowledge. And this was the trial of Veda.
+
+"And Veda, having received permission from his preceptor, and leaving the latter's residence after the completion of his studies, entered the domestic mode of life. And while living in his own house, he got three pupils. And he never told them to perform any work or to obey implicitly his own behests; for having himself experienced much woe while abiding in the family of his preceptor, he liked not to treat them with severity.
+
+"After a certain time, Janamejaya and Paushya, both of the order of Kshatriyas, arriving at his residence appointed the Brahman. Veda, as their spiritual guide (Upadhyaya). And one day while about to depart upon some business related to a sacrifice, he employed one of his disciples, Utanka, to take charge of his household. 'Utanka', said he, 'whatsoever should have to be done in my house, let it be done by thee without neglect.' And having given these orders to Utanka, he went on his journey.
+
+"So Utanka always mindful of the injunction of his preceptor took up his abode in the latter's house. And while Utanka was residing there, the females of his preceptor's house having assembled addressed him and said, 'O Utanka, thy mistress is in that season when connubial connection might be fruitful. The preceptor is absent; then stand thou in his place and do the needful.' And Utanka, thus addressed, said unto those women, 'It is not proper for me to do this at the bidding of women. I have not been enjoined by my preceptor to do aught that is improper.'
+
+"After a while, his preceptor returned from his journey. And his preceptor having learnt all that had happened, became well-pleased and, addressing Utanka, said, 'Utanka, my child, what favour shall I bestow on thee? I have been served by thee duly; therefore hath our friendship for each other increased. I therefore grant thee leave to depart. Go thou, and let thy wishes be accomplished!'
+
+"Utanka, thus addressed, replied, saying, "Let me do something that you wish, for it hath been said, 'He who bestoweth instruction contrary to usage and he who receiveth it contrary to usage, one of the two dieth, and enmity springeth up between the two.--I, therefore, who have received thy leave to depart, am desirous of bringing thee some honorarium due to a preceptor. His master, upon hearing this, replied, 'Utanka, my child, wait a while.' Sometime after, Utanka again addressed his preceptor, saying, 'Command me to bring that for honorarium, which you desire.' And his preceptor then said, 'My dear Utanka, thou hast often told me of your desire to bring something by way of acknowledgment for the instruction thou hast received.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कस्मिंश्चित् काले वेदं ब्राह्मणं जनमेजयः पौष्यश्च क्षत्रियावुपेत्य वरयित्वोपाध्यायं चक्रतुः॥८२॥स कदाचिद् याज्यकार्येणाभिप्रस्थित उत्तङ्कनामानं शिष्यं नियोजयामास॥८३॥भो यत् किंचिदस्मद्‌गृहे परिहीयते तदिच्छाम्यहमपरिहीयमानं भवता क्रियमाणमिति स एवं प्रतिसंदिश्योत्तङ्कं वेदः प्रवासं जगाम॥८४॥
@@ -2010,6 +2407,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go then in and ask thy mistress what thou art to bring.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपाध्यायानी ते ऋतुमती, उपाध्यायश्च प्रोषितोऽस्या यथायमृतुर्वन्ध्यो न भवति तथा क्रियतामेषा विषीदतीति॥८६॥
@@ -2058,6 +2460,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And bring thou that which she directs.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पुनरुपाध्यायः कालान्तरेण गृहमाजगाम तस्मात् प्रवासात्। स तु तद् वृत्तं तस्याशेषमुपलभ्य प्रीतिमानभूत्॥८८॥
@@ -2075,6 +2482,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus directed by his preceptor Utanka addressed his preceptress, saying, 'Madam, I have obtained my master's leave to go home, and I am desirous of bringing something agreeable to thee as honorarium for the instruction I have received, in order that I may not depart as his debtor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2124,6 +2536,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, please command me what I am to bring.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चाधर्मेण वै ब्रूयाद् यश्चाधर्मेण पृच्छति।  
@@ -2139,6 +2556,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 यश्चेति याजने हि ददतं वै ते तमयाजयंस्तस्माद्ददद्याञ्ज्यः प्रतिगृह्णन्तो वै ते तमयाजयंस्तस्मात्प्रतिगृह्णता याज्यमुभये राध्रुवन्तीति श्रूयते । तद्वदध्यापनेऽपि याजने प्रतिग्रहवज्जीविकारूपे दददेवाध्याप्यः प्रतिगृह्णतैवाध्याप्यमिति धर्मः । तत्र यो दक्षिणाया अग्रहणेन अधर्मेण यो ब्रूयात् अध्यापयेत् । यश्च अधर्मेण तस्या असमर्पणेन पृच्छति अधीते । अन्यतरः अदाता अप्रतिग्रहीता वा प्रैति म्रियते । विद्वेषं चान्यतरोऽदानादप्रतिग्रहाद्वाधिगच्छति । मद्दत्तदक्षिणाया अग्रहे तव अधर्मः स्यात् मम च त्वयि द्वेषः स्यादहमनेन कृतार्थो न कृत इति भावः ॥९१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एवमप्याह इत्यत्र एवमपि एवमुक्तोऽपि गुरुर्राह अधर्मेण यत् कश्चित्पृच्छति, अधर्मेण यत् कश्चिद् विब्रूते प्रतिब्रूते तयोरन्यतरः प्रेषी वा प्रेषको गुरुर्वा वाशब्देन प्रेष्यः शिष्यो वा विद्वेषं निगच्छति । गच्छेत्याज्ञानन्तरं तव प्रश्नोऽप्ययमधर्मः । एवञ्चाधर्ममूलप्रश्नप्रतिवचनाभ्यां तव कार्यालाभे उक्तकार्यं न कृतवानिति प्रेषकस्य गुरोः कोपः असाध्यकार्यमुक्तवानिति प्रेष्यस्य वा कोपः स्यादिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2147,6 +2569,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, his preceptress replied, 'Go unto King Paushya and beg of him the pair of ear-rings worn by his Queen, and bring them hither.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2167,6 +2594,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 उष्यतामिति । कालान्तरे एतस्य गुरुदक्षिणादाननिर्बन्धमपनेष्यामीति भावः ॥९२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गुर्वर्थमुपहर्तुम् इत्यत्र इच्छामीती योग्यपदाध्याहारः ।
 </details>
 </details>
 
@@ -2223,6 +2655,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fourth day hence is a sacred day when I wish to appear before the Brahmanas (who may dine at my house) decked with these ear-rings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्त उपाध्यायेनोपाध्यायानीमपृच्छद् भगवत्युपाध्यायेनास्म्यनुज्ञातो गृहं गन्तुमिच्छामीष्टं ते गुर्वर्थमुपहृत्यानृणो गन्तुमिति ॥ ९५ ॥ तदाज्ञापयतु भवती किमुपाहरामि गुर्वर्थमिति ।
@@ -2246,6 +2683,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then accomplish this, O Utanka! If thou shouldst succeed, good fortune shall attend thee; if not, what good canst thou expect?'
+
+"Utanka thus commanded, took his departure. And as he was passing along the road he saw a bull of extraordinary size and a man of uncommon stature mounted thereon. And that man addressed Utanka and said, 'Eat thou of the dung of this bull.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2305,6 +2749,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Utanka, however, was unwilling to comply. The man said again, 'O Utanka, eat of it without scrutiny.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2375,6 +2824,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy master ate of it before.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तो बाढमित्युक्त्वा तदा तद् वृषभस्य मूत्रं पुरीषं च भक्षयित्वोत्तङ्कः सम्भ्रमादुत्थित एवाप उपस्पृश्य प्रतस्थे॥१०१॥
@@ -2397,6 +2851,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Utanka signified his assent and ate of the dung and drank of the urine of that bull, and rose respectfully, and washing his hands and mouth went to where King Paushya was.
+
+'On arriving at the palace, Utanka saw Paushya seated (on his throne).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2494,6 +2955,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And approaching him Utanka saluted the monarch by pronouncing blessings and said, 'I am come as a petitioner to thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तः पौष्यः क्षणमात्रं विमृश्योत्तङ्कं प्रत्युवाच नियतं भवानुच्छिष्टः स्मर तावन्न हि सा क्षत्रिया उच्छिष्टेनाशुचिना शक्या द्रष्टुं पतिव्रतात्वात् सैषा नाशुचेर्दर्शनमुपैतीति॥१०७॥
@@ -2517,6 +2983,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And King Paushya, having returned Utanka's salutations, said, 'Sir, what shall I do for thee?' And Utanka said, 'I came to beg of thee a pair of ear-rings as a present to my preceptor. It behoveth thee to give me the ear-rings worn by the Queen.'
+
+"King Paushya replied, 'Go, Utanka, into the female apartments where the Queen is and demand them of her.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैवमुक्त उत्तङ्कः स्मृत्वोवाचास्ति खलु मयोत्थितेनोपस्पृष्टं गच्छतां चेति। तं पौष्यः प्रत्युवाच—एष ते व्यतिक्रमो नोत्थितेनोपस्पृष्टं भवतीति शीघ्रं गच्छता चेति॥१०८॥
@@ -2537,6 +3010,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 अथेति । तिष्ठता गच्छता चोपस्पृष्टम् आचमनं कृतम् । तदकृतमेवेत्यर्थः ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तदेव हि गच्छतोपस्पृष्टम् इत्यत्र यद्गच्छता त्वया उपस्पृष्टं भक्षितं पुनर्गण्डूषाद्यकरणादेतदेवाशौचमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2545,6 +3023,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Utanka went into the women's apartments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2569,6 +3052,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But as he could not discover the Queen, he again addressed the king, saying, 'It is not proper that I should be treated by thee with deceit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तां क्षत्रियामपश्यत्, सा च दृष्ट्वैवोत्तङ्कं प्रत्युत्थायाभिवाद्योवाच स्वागतं ते भगवन्नाज्ञापय किं करवाणीति॥११०॥
@@ -2586,6 +3074,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy Queen is not in the private apartments, for I could not find her.' The king thus addressed, considered for a while and replied, 'Recollect, Sir, with attention whether thou art not in a state of defilement in consequence of contact with the impurities of a repast. My Queen is a chaste wife and cannot be seen by any one who is impure owing to contact with the leavings of a repast.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2609,6 +3102,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nor doth she herself appear in sight of any one who is defiled.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2643,6 +3141,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Utanka, thus informed, reflected for a while and then said, 'Yes, it must be so. Having been in a hurry I performed my ablutions (after meal) in a standing posture.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्त्वा तां क्षत्रियामामन्त्र्य पौष्यसकाशमागच्छत्। आह चैनं भोः पौष्य प्रीतोऽस्मीति तमुत्तङ्कं पौष्यः प्रत्युवाच॥११३॥
@@ -2660,6 +3163,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Paushya then said, 'Here is a transgression, purification is not properly effected by one in a standing posture, not by one while he is going along.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2679,6 +3187,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Utanka having agreed to this, sat down with his face towards the east, and washed his face, hands, and feet thoroughly. And he then, without a noise, sipped thrice of water free from scum and froth, and not warm, and just sufficient to reach his stomach and wiped his face twice. And he then touched with water the apertures of his organs (eyes, ears, etc.). And having done all this, he once more entered the apartments of the women. And this time he saw the Queen. And as the Queen perceived him, she saluted him respectfully and said, 'Welcome, Sir, command me what I have to do.' And Utanka said unto her, 'It behoveth thee to give me those ear-rings of thine. I beg them as a present for my preceptor.' And the Queen having been highly pleased with Utanka's conduct and, considering that Utanka as an object of charity could not be passed over, took off her ear-rings and gave them to him. And she said, 'These ear-rings are very much sought after by Takshaka, the King of the serpents. Therefore shouldst thou carry them with the greatest care.'
+
+"And Utanka being told this, said unto the Queen, 'Lady, be under no apprehension. Takshaka, Chief of the serpents, is not able to overtake me.' And having said this, and taking leave of the Queen, he went back into the presence of Paushya, and said, 'Paushya, I am gratified.' Then Paushya said to Utanka, 'A fit object of charity can only be had at long intervals. Thou art a qualified guest, therefore do I desire to perform a sraddha. Tarry thou a little. And Utanka replied, 'Yes, I will tarry, and beg that the clean provisions that are ready may be soon brought in.' And the king having signified his assent, entertained Utanka duly. And Utanka seeing that the food placed before him had hair in it, and also that it was cold, thought it unclean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुत्तङ्कः प्रत्युवाच कृतक्षण एवास्मि शीघ्रमिच्छामि यथोपपन्नमन्नमुपस्कृतं भवतेति स तथेत्युक्त्वा यथोपपन्नेनान्नेनैनं भोजयामास॥११५॥
@@ -2696,6 +3211,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he said unto Paushya, 'Thou givest me food that is unclean, therefore shalt thou lose thy sight.' And Paushya in answer said, 'And because dost thou impute uncleanliness to food that is clean, therefore shalt thou be without issue.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2721,6 +3241,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Utanka thereupon rejoined, 'It behoveth thee not, after having offered me unclean food, to curse me in return.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पौष्यः प्रत्युवाच यस्मात्त्वमप्यदुष्टमन्नं दूषयसि तस्मात्त्वमनपत्यो भविष्यसीति तमुत्तङ्कः प्रत्युवाच॥११७॥
@@ -2739,6 +3264,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Satisfy thyself by ocular proof.'
+
+"And Paushya seeing the food alleged to be unclean satisfied himself of its uncleanliness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न युक्तं भवतान्नमशुचि दत्त्वा प्रतिशापं दातुं तस्मादन्नमेव प्रत्यक्षीकुरु। ततः पौष्यस्तदन्नमशुचि दृष्ट्वा तस्याशुचिभावमपरोक्षयामास॥११८॥
@@ -2756,6 +3288,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Paushya having ascertained that the food was truly unclean, being cold and mixed with hair, prepared as it was by a woman with unbraided hair, began to pacify the Rishi Utanka, saying, 'Sir, the food placed before thee is cold, and doth contain hair, having been prepared without sufficient care. Therefore I pray thee pardon me. Let me not become blind.' And Utanka answered, 'What I say must come to pass. Having become blind, thou mayst, however, recover the sight before long. Grant that thy curse also doth not take effect on me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2798,6 +3335,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Paushya said unto him, 'I am unable to revoke my curse. For my wrath even now hath not been appeased. But thou knowest not this. For a Brahmana's heart is soft as new-churned butter, even though his words bear a sharp-edged razor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मृषा ब्रवीमि भूत्वा त्वमन्धो न चिरादनन्धो भविष्यसीति। ममापि शापो भवता दत्तो न भवेदिति॥१२१॥
@@ -2824,6 +3366,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is otherwise in respect of these with the Kshatriya. His words are soft as new-churned butter, but his heart is like a sharp-edged tool, such being the case, I am unable, because of the hardness of my heart, to neutralise my curse. Then go thou thy own way.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2861,6 +3408,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To this Utanka made answer, "I showed thee the uncleanliness of the food offered to me, and I was even now pacified by thee. Besides, saidst thou at first that because I imputed uncleanliness to food that was clean I should be without issue. But the food truly unclean, thy curse cannot affect me. Of this I am sure.' And Utanka having said this departed with the ear-rings.
+
+"On the road Utanka perceived coming towards him a naked idle beggar sometimes coming in view and sometimes disappearing. And Utanka put the ear-rings on the ground and went for water. In the meantime the beggar came quickly to the spot and taking up the ear-rings ran away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेवं गते न शक्तोऽहं तीक्ष्णहृदयत्वात् तं शापमन्यथा कर्तुं गम्यतामिति। तमुत्तङ्कः प्रत्युवाच भवताहमन्नस्याशुचिभावमालक्ष्य प्रत्यनुनीतः प्राक् च तेऽभिहितम्॥१२४॥यस्माददुष्टमन्नं दूषयसि तस्मादनपत्यो भविष्यसीति। दुष्टे चान्ने नैष मम शापो भविष्यतीति॥१२५॥
@@ -2874,6 +3428,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 गम्यतां त्वयेति शेषः। ते त्वया ॥२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तदेवं गते इत्यत्र तत् तस्मात् एवं गते एवं स्थिते सतीत्यर्थः ।
 </details>
 </details>
 
@@ -2906,6 +3465,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 साधयामः शापाभावं निश्चिनुमः क्षपणकं पाखण्डभिक्षुकम् ॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+साधयामस्तावत् इत्यत्र स्वगुरुकार्यमिति योग्यपदाध्याहारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2914,6 +3478,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Utanka having completed his ablutions in water and purified himself and having also reverently bowed down to the gods and his spiritual masters pursued the thief with the utmost speed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2961,6 +3530,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having with great difficulty overtaken him, he seized him by force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तक्षको दृढमासन्नः स तं जग्राह गृहीतमात्रः स तद्रूपं विहाय तक्षकस्वरूपं कृत्वा सहसा धरण्यां विवृतं महाबिलं प्रविवेश॥१२९॥
@@ -2983,6 +3557,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But at that instant the person seized, quitting the form of a beggar and assuming his real form, viz., that of Takshaka, speedily entered a large hole open in the ground. And having got in, Takshaka proceeded to his own abode, the region of the serpents.
+
+"Now, Utanka, recollecting the words of the Queen, pursued the Serpent, and began to dig open the hole with a stick but was unable to make much progress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3007,6 +3588,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Indra beholding his distress sent his thunder-bolt (Vajra) to his assistance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद् बिलं दण्डकाष्ठेन चखान न चाशकत्। तं क्लिश्यमानमिन्द्रोऽपश्यत् स वज्रं प्रेषयामास॥१३१॥
@@ -3024,6 +3610,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the thunder-bolt entering that stick enlarged that hole.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3046,6 +3637,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Utanka began to enter the hole after the thunder-bolt. And having entered it, he beheld the region of the serpents infinite in extent, filled with hundreds of palaces and elegant mansions with turrets and domes and gate-ways, abounding with wonderful places for various games and entertainments. And Utanka then glorified the serpents by the following slokas:
+
+"Ye Serpents, subjects of King Airavata, splendid in battle and showering weapons in the field like lightning-charged clouds driven by the winds! Handsome and of various forms and decked with many coloured ear-rings, ye children of Airavata, ye shine like the Sun in the firmament! On the northern banks of the Ganges are many habitations of serpents. There I constantly adore the great serpents. Who except Airavata would desire to move in the burning rays of the Sun? When Dhritarashtra (Airavata's brother) goes out, twenty-eight thousand and eight serpents follow him as his attendants. Ye who move near him and ye who stay at a distance from him, I adore all of you that have Airavata for your elder brother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3097,6 +3695,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 कल्माषकुण्डलाः चित्रकुण्डलाः ॥३५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऐरावतोद्भवा इत्यत्र ऐरावताख्यनागकुलोद्भवा इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3136,6 +3739,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"I adore thee also, to obtain the ear-rings, O Takshaka, who formerly dwelt in Kurukshetra and the forest of Khandava! Takshaka and Aswasena, ye are constant companions who dwell in Kurukshetra on the banks of the Ikshumati! I also adore the illustrious Srutasena, the younger brother of Takshaka, who resided at the holy place called Mahadyumna with a view to obtaining the chiefship of the serpents.
+
+"The Brahmana Rishi Utanka having saluted the chief serpents in this manner, obtained not, however, the ear-rings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3180,6 +3790,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 महद्युम्नि तीर्थविशेष इति प्राञ्चः । महद्युम्नि सूर्ये तत्समीपे नागमुख्यतां प्रार्थयन् कुरुक्षेत्रेऽवसदिति पूर्वेण सम्बन्धः कुरुक्षेत्रवासमात्रादेव महत्स्थानं प्राप्यत इत्याशयः । द्युमानित्यत्रमनिच आदिलोप ́ आर्षः । अत्रायमाख्यायिकातात्पर्यार्थः । कुण्डलरत्नं वस्तुतत्त्वम् । तक्षकेणेव पाखण्डिना अपहृतं परमेश्वरप्रसादलब्धविवेकवज्रबलेन पाखण्डमतबिलमवदार्य विवेकमनुनागराजबिलतुल्यमान्तरमान्तरङ्कोशं पूर्वपूर्वकोशाद्रमणीयतरं प्रविश्य तत्रत्यां सत्यसङ्कल्पत्वादि सम्पदं दृष्ट्वा तदभिमानिनां सर्पतुल्यानामिन्द्रियबुद्ध्यादि स्थानीयानामनुनयेनापि तत्त्वरत्नं यदा न प्राप्तं तदा सङ्कटस्थः स्वयमेवपूर्वार्जितसाङ्गाध्ययनधर्मबलादालोचितवानिति । तत्र वेदेऽपि छान्दोग्यादौ गुरुशुश्रूषया तुष्टः परमात्मा स्वयमेवानुगृह्णातीति दृष्टम् । यथा सत्यकामस्य उपाध्यायगवीरभिरक्षतोऽमानुषेभ्य ऋषभादिभ्यो विद्यालाभः । तथा उपकोसलस्य गुरोरनीन्सेवमानस्याग्निभ्य एव विद्यालाभः । एवमुत्तङ्कस्यापि ब्रह्मचर्यदार्ढ्यात्प्रजापतेरिव स्वत एव ज्ञानमुद्वभाविति युज्यत एवेति ॥४२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्पाणां प्रग्रहा यान्ति इत्यत्र सर्पाणां प्रग्रहाः परिग्रहाः धृतराष्ट्रो नागराजो जयेदिति वदन्तो यान्तीति योजना । ये(वे)चेदमुपशृण्वन्ति इत्यत्र इदं मम वचनम् ।
+
+ऐरावतज्येष्ठभ्रातृभ्य ऐरावत एव ज्येष्ठो येषां भ्रातॄणां, तेभ्य इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3189,6 +3806,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he thereupon became very thoughtful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3210,6 +3832,13 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when he saw that he obtained not the ear-rings even though he had adored the serpents, he then looked about him and beheld two women at a loom weaving a piece of cloth with a fine shuttle; and in the loom were black and white threads. And he likewise saw a wheel, with twelve spokes, turned by six boys. And he also saw a man with a handsome horse. And he began to address them the following mantras:
+
+"This wheel whose circumference is marked by twenty-four divisions representing as many lunar changes is furnished with three hundred spokes! It is set in continual motion by six boys (the seasons)! These damsels representing universal nature are weaving without intermission a cloth with threads black and white, and thereby ushering into existence the manifold worlds and the beings that inhabit them!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3263,6 +3892,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 श्लोकानेवाह । त्रीणीति । अत्र सवत्सरः प्रजापतिरिति श्रुतेः संवत्सररूपकेण प्रजापतिं विश्वात्मानं कृत्स्नसंसाराभिमानिनं समष्टिजीवं स्तौति । तत्र संवत्सरस्य षष्ट्यधिकशतत्रयमहोरात्रा दर्शपूर्णमासाख्यानि चतुर्विंशतिपर्वाणि षडृतवश्चेत्यवयवाः । एवं प्रजापतेरपि चतुर्विंशतेस्तत्त्वानां योगेसङ्घातरूपे चक्रे स्थूलसूक्ष्मशरीरात्मके । तत्त्वानि च मूलप्रकृतिः महान् अहङ्कारः पञ्चतन्मात्राणि एकादशेन्द्रियाणि, पञ्चमहाभूतानीति । तत्र ध्रुवे यावन्मोक्षस्थायिनि चक्रे चक्रवदनिशं भ्राम्यमाणे । मध्येऽन्तर्योनित्यं चरति विषयान् भुङ्क्ते । भोक्ताऽत्मा । अत्रास्मिन्नेव प्रत्यग्रूपे त्रीणि शतानि षष्टिश्च वासनातन्तुयूथानि समर्पितानि । तथा हृदयस्य हि ता नाड्यो द्वासप्ततिः । सहस्राणीति श्रूयमाणसङ्ख्याका नाड्यस्तत्तल्लोकगतिप्रदाः सन्ति । तासां चैकैकस्मिन्लोके शब्दादीनां पञ्चानामपि सत्त्वात्प्रत्येकं पञ्चविधत्वम् । तथा च विस्तरेण तावत्सहस्रसङ्ख्याका अपि सङ्क्षेपात्त्रीणि शतानि षष्टिश्चोच्यन्ते । एवं चास्मिन् भोक्तरि तावत्यो वासना अर्पिता इत्यर्थः । षट्कुमाराः जीवगता अविद्यास्मितारागद्वेषाभिनिवेशाख्याः । 'तमो मोहो महामोहस्ताभिस्त्रो ह्यन्धसञ्ज्ञितः । अविद्या पश्चवर्षैषा प्रादुर्भूता महात्मनः' इति स्मृत्युक्ततम आद्याख्या वा पञ्चक्लेशाः । अनित्याशुचिदुःखानात्मसु नित्यशुचिदुःखात्मधीरविद्या । अहमेव महानस्मीति धीरस्मिता । शेषाः प्रसिद्धाः । षष्ठी ऐश्वरी माया च । एते षट्कुमारा इव विवेकवैराग्यबलवता सुजेया अपि ते परिवर्तयन्ति जन्ममरणप्रबन्धं घटीयन्त्रवदनिशं चालयन्तीत्यर्थः (१)॥१४६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चतुर्विंशतिपर्वयोग इत्यत्र द्वादशामावास्याः द्वादशपौर्णमास्यश्चेति चतुर्विंशतिपर्वणां योगो यस्मिन् संवत्सराख्यकालचक्रे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3292,6 +3926,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 तन्त्रं चेदमिति । इदं तन्त्रं वासना जालं विश्वरूपे विश्वरूपा तावन्मायैव तामनुचितिरपि विश्वरूपा । ‘इन्द्रो मायाभिःपुरुरूप ईयते' । 'रूपं रूपं प्रति रूपो बभूव' इत्यादि श्रुतिभ्यः । युवत्यौ बाल्यवार्धक्यकृतापकर्षशून्ये । वयतः सन्तनुतः । कथं सततं तन्तून् वासनामयान् वर्तयन्त्यौ चालयन्त्यौ । तन्तुवायाविव इमे एव बुद्धिचिदाभासरूपाभ्यां घटादिकं कवलीकृत्य तद्विषयां वासनां द्रढयत इत्यर्थः । यद्वा युवत्यौ धाताविधातारौ तत्र धाता मायोपाधिरीश्वरः पर्जन्यवत्साधारणं कारणम् । विधाता विविधवासनामयत्वेन विचित्ररूपः सन् कर्त्ता जीवः तत्तद्बीजवदासाधारणं कारणम् । तावेतौ प्रयोज्यप्रयोजकरूपेणेदं तन्त्रं संसाराख्यं वयतः इत्यादि यथायोग्यं व्याख्येयम् । कृष्णान् दुःखरूपान्सितान्सुखमयान् । विवर्तयन्त्यौ वैपरीत्येन सुखे दुःखबुद्धिं दुःखे सुखबुद्धिं च सम्पादयन्त्यौ । तथाऽजस्त्रं भूतानि जरायुजादीनि भुवनानि तदाश्रयरूपाणि चतुर्दश । तानि सर्वाणि विवर्तयन्त्यावित्यनुकृष्यते । उर्ध्वाधरीभावेन चालयन्त्यावित्यर्थः (२)॥१४७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इदं वयन्त्यौ इत्यत्र इदं तन्तुवृन्दं वयन्त्यौ क्रमेण प्रापयन्त्यौ पुनस्तत्र कालचक्रे भुवनानि लोकान् भूतानि प्राणिनश्च आ मर्यादया एकस्मिन् काले एकं ब्रह्माण्डं तद्गतप्राणिनः पुनरन्यस्मिन् काले अन्यद्ब्रह्माण्डं तद्गतप्राणिनश्चेति क्रमेण अजस्रं अनाद्यनन्तकालेषु, वयन्त्यौ प्रापयन्त्यावित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3307,6 +3946,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou wielder of the thunder, the protector of the universe, the slayer of Vritra and Namuchi, thou illustrious one who wearest the black cloth and displayest truth and untruth in the universe, thou who ownest for thy carrier the horse which was received from the depths of the ocean, and which is but another form of Agni (the god of fire), I bow to thee, thou supreme Lord, thou Lord of the three worlds, O Purandara!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3370,6 +4014,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 अस्यैवम्भूतस्य चिदात्मनः समष्टिव्यष्टिपिण्डान्तः प्रविष्टत्वं दर्शयति । य इति । यः आत्मा पूर्वोक्तो वैश्वानरं विराजं विश्वं वा वाहनं स्वारोहणस्थानम् । अभ्युपैति अभितः उपेत्युपगच्छति ।’तत्सृष्ट्वा तदेवानुप्राविशत्' इति श्रुतेः । उपाध्यात्मतां धत्ते इत्यर्थः । आकस्मिकत्वम् अभ्युपगन्तव्याभ्युपगमयोर्वारयति । पुराणमिति । कार्यरूपेण क्षयिष्णुमपि कारणरूपेण सततं सन्तमित्यर्थः । अपां गर्भमिव गर्भं प्रतिबिम्बभूतं न तु ब्रह्मैकदेशभूतम् । तस्यासङ्गत्वात् । अनंशत्वाश्च । वाजिनम् इन्द्रियं वै वीर्यं वाजिनमिति श्रुतेश्चिदात्मनो जडशक्तिरूपम् । य एवं भूतोऽपि जीवत्वं मिथ्यैव प्रतिबिम्बरूपेणापद्यते तस्मै नमोऽस्तु । जगदीश्वराय चतुर्दशभुवननियन्त्रे । लोकत्रयं जाग्रत्स्वप्नसुषुप्तानि तेषामीशाय । एवं तत्त्वं पदवाच्यार्थरूपित्वमुक्तम् । तल्लक्ष्यार्थरूपत्वमाह । पुरन्दरायेति । पुराणि व्यष्टिसमष्ट्यात्मकानि त्रीणि त्रीणि शरीराणि दारयति विद्ययाऽविद्योच्छेदेन समूलमुन्मूलयतीति तथा सर्वोपाधिशून्यचिन्मात्रायेत्यर्थः । एतमश्वमपाने धमस्वेति वैराजमैश्वर्यं प्रदर्शयेत्यर्थः ॥१५१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपाने धम इत्यत्र धम मुखस्थवायुना फूत्कारं कुरु ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3392,6 +4041,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 स्रोतोभ्यः शरीररन्ध्रेभ्यः ॥१५२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वस्रोतोभ्य इत्यत्र स्रोतोभ्यः वायुस्रवणहेतुभ्यो नवद्वारेभ्यः अग्नेः सधूमार्चिषो निष्पेतुरिति सम्बन्धः ।
 </details>
 </details>
 
@@ -3425,6 +4079,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then the man with the horse said unto Utanka, 'I am gratified by this thy adoration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमे कुण्डले गृह्णातु भवानिति स ते प्रतिजग्राहोत्तङ्कः प्रतिगृह्य च कुण्डलेऽचिन्तयत्॥१५४॥
@@ -3444,6 +4103,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What good shall I do to thee?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3468,6 +4132,17 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Utanka replied, 'Even let the serpents be brought under my control.' Then the man rejoined, 'Blow into this horse.' And Utanka blew into that horse. And from the horse thus blown into, there issued, from every aperture of his body, flames of fire with smoke by which the region of the Nagas was about to be consumed. And Takshaka, surprised beyond measure and terrified by the heat of the fire, hastily came out of his abode taking the ear-rings with him, and said unto Utanka, 'Pray, Sir, take back the ear-rings.' And Utanka took them back.
+
+"But Utanka having recovered his ear-rings thought, 'O, this is that sacred day of my preceptress. I am at a distance. How can I, therefore, show my regard for her? And when Utanka was anxious about this, the man addressed him and said, 'Ride this horse, Utanka, and he will in a moment carry thee to thy master's abode.' And Utanka having signified his assent, mounted the horse and presently reached his preceptor's house.
+
+"And his preceptress that morning after having bathed was dressing her hair sitting, thinking of uttering a curse on Utanka if he should not return within time. But, in the meantime, Utanka entered his preceptor's abode and paid his respects to his preceptress and presented her the ear-rings. 'Utanka', said she, 'thou hast arrived at the proper time at the proper place. Welcome, my child; thou art innocent and therefore I do not curse thee! Good fortune is even before thee. Let thy wishes be crowned with success!'
+
+"Then Utanka waited on his preceptor. And his preceptor said, 'Thou art welcome! What hath occasioned thy long absence?' And Utanka replied to his preceptor, 'Sir, in the execution of this my business obstruction was offered by Takshaka, the King of serpents.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तङ्क एनमेवाश्वमधिरोह त्वां क्षणेनैवोपाध्यायकुलं प्रापयिष्यतीति ॥ १५६ ॥
@@ -3485,6 +4160,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore I had to go to the region of the Nagas. There I saw two damsels sitting at a loom, weaving a fabric with black and white threads.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3514,6 +4194,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pray, what is that? There likewise I beheld a wheel with twelve spokes ceaselessly turned by six boys. What too doth that import? Who is also the man that I saw?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तस्मिन्नन्तरे स उत्तङ्कः प्रविश्य उपाध्यायकुलमुपाध्यायानीमभ्यवादयत् ते चास्यै कुण्डले प्रायच्छत् सा चैनं प्रत्युवाच॥१५८॥
@@ -3531,6 +4216,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And what the horse of extraordinary size likewise beheld by me?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3612,6 +4302,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 इदानीं स्वयमपरोक्षकृतमर्थं गुरुमुखेनाधिगन्तुमुतङ्कः पृच्छति तत्र चेत्यादिना ॥१६२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्मिंश्च तन्त्रे इत्यत्र तन्त्रपदेन तन्तुसङ्ग्राहकटारुमयचक्रं कथ्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3639,6 +4334,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when I was on the road I also saw a bull with a man mounted thereon, by whom I was endearingly accosted thus, 'Utanka, eat of the dung of this bull, which was also eaten by thy master?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पथि गच्छता च मया ऋषभो दृष्टस्तं च पुरुषोऽधिरूढस्तेनास्मि सोपचारमुक्त उत्तङ्कास्य ऋषभस्य पुरीषं भक्षय उपाध्यायेनापि ते भक्षितमिति॥१६४॥
@@ -3662,6 +4362,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+So I ate of the dung of that bull according to his words. Who also is he? Therefore, enlightened by thee, I desire to hear all about them.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्य वचनान्मया तदृषभस्य पुरीषमुपयुक्तं स चापि कः। तदेतद् भवतोपदिष्टमिच्छेयं श्रोतुं किं तदिति। स तेनैवमुक्त उपाध्यायः प्रत्युवाच॥१६५॥
@@ -3676,6 +4381,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 आचार्याद्वै विद्या विदिता साधिष्ठं प्राप इति श्रुतेरमानुषैरुक्ताऽपि विद्यागुरुमुखेन दृढीकृता बाढं फलवतीभवतीति भावः ॥१६५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भवतोपदिष्टं तत् इत्यत्र तत् तस्मात्कारणात् । यन्मया पथि मार्गे दृष्टं तत्सर्वं ^२किमिति त्वया उपदिष्टं सत् वेदितुमिच्छामि । त्वदुपदेशेन वेदितुमिच्छामीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3684,6 +4394,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And his preceptor thus addressed said unto him, 'The two damsels thou hast seen are Dhata and Vidhata; the black and white threads denote night and day; the wheel of twelve spokes turned by the six boys signified the year comprising six seasons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3714,6 +4429,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man is Parjanya, the deity of rain, and the horse is Agni, the god of fire. The bull that thou hast seen on the road is Airavata, the king of elephants; the man mounted thereon is Indra; and the dung of the bull which was eaten by thee was Amrita.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः पुरुषः स पर्जन्यो योऽश्वः सोऽग्निर्य ऋषभस्त्वया पथि गच्छता दृष्टः स ऐरावतो नागराट्॥१६७॥
@@ -3741,6 +4461,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was certainly for this (last) that thou hast not met with death in the region of the Nagas; and Indra who is my friend having been mercifully inclined showed thee favour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3770,6 +4495,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this that thou returnest safe, with the ear-rings about thee. Then, O thou amiable one, I give thee leave to depart. Thou shall obtain good fortune.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि भगवानिन्द्रो मम सखा त्वदनुक्रोशादि-ममनुग्रहं कृतवान्। तस्मात् कुण्डले गृहीत्वा पुनरागतोऽसि॥१६९॥
@@ -3792,6 +4522,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And Utanka, having obtained his master's leave, moved by anger and resolved to avenge himself on Takshaka, proceeded towards Hastinapura. That excellent Brahmana soon reached Hastinapura. And Utanka then waited upon King Janamejaya who had some time before returned victorious from Takshashila. And Utanka saw the victorious monarch surrounded on all sides by his ministers. And he pronounced benedictions on him in a proper form. And Utanka addressed the monarch at the proper moment in speech of correct accent and melodious sounds, saying, 'O thou the best of monarchs!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3876,6 +4611,11 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How is it that thou spendest thy time like a child when there is another matter that urgently demandeth thy attention?'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यस्मिन् करणीये तु कार्ये पार्थिवसत्तम।  
@@ -3893,6 +4633,11 @@ _उत्तंक बोले—_ नृपश्रेष्ठ! जहा�
 अन्यस्मिन्करणीये तु कार्ये पार्थिवसत्तम।  
 बाल्यादिवान्यदेवं त्वं कुरुषे नृपसत्तम॥१७४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अन्यस्मिन् करणीये त इत्यत्र ते करणीये अवश्यकर्तव्ये कार्ये सति तद्विहाय बाल्यादिव अन्यदेव कार्यं कुरुष इति योजना ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -3907,6 +4652,11 @@ _उत्तंक बोले—_ नृपश्रेष्ठ! जहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'The monarch Janamejaya, thus addressed, saluting that excellent Brahmana replied unto him, 'In cherishing these my subjects I do discharge the duties of my noble tribe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3934,6 +4684,13 @@ _उग्रश्रवाजी कहते हैं—_ विप्रव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Say, what is that business to be done by me and which hath brought thee hither.'
+
+"The foremost of Brahmanas and distinguished beyond all for good deeds, thus addressed by the excellent monarch of large heart, replied unto him, 'O King! the business is thy own that demandeth thy attention; therefore do it, please.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4018,6 +4775,11 @@ _इतना कहकर उत्तंक फिर बोले—_ भू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou King of kings!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्यकालं हि मन्येऽहं विधिदृष्टस्य कर्मणः।  
@@ -4063,6 +4825,11 @@ _इतना कहकर उत्तंक फिर बोले—_ भू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy father was deprived of life by Takshaka; therefore do thou avenge thy father's death on that vile serpent. The time hath come, I think, for the act of vengeance ordained by the Fates. Go then avenge the death of thy magnanimous father who, being bitten without cause by that vile serpent, was reduced to five elements even like a tree stricken by thunder. The wicked Takshaka, vilest of the serpent race, intoxicated with power committed an unnecessary act when he bit the King, that god-like father, the protector of the race of royal saints.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलदर्पसमुत्सिक्तस्तक्षकः पन्नगाधमः ।  
@@ -4082,6 +4849,11 @@ _इतना कहकर उत्तंक फिर बोले—_ भू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wicked in his deeds, he even caused Kasyapa (the prince of physicians) to run back when he was coming for the relief of thy father. It behoveth thee to burn the wicked wretch in the blazing fire of a snake-sacrifice. O King!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4108,6 +4880,11 @@ _इतना कहकर उत्तंक फिर बोले—_ भू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Give instant orders for the sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 होतुमर्हसि तं पापं ज्वलिते हव्यवाहने।  
@@ -4130,6 +4907,11 @@ _इतना कहकर उत्तंक फिर बोले—_ भू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is thus thou canst avenge the death of thy father. And a very great favour shall have also been shown to me. For by that malignant wretch, O virtuous Prince, my business also was, on one occasion, obstructed, while proceeding on account of my preceptor."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं पितुश्चापचितिं कृतवांस्त्वं भविष्यसि।  
@@ -4141,6 +4923,11 @@ _इतना कहकर उत्तंक फिर बोले—_ भू�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा करके आप अपने पिताकी मृत्युका बदला चुका सकेंगे एवं मेरा भी अत्यन्त प्रिय कार्य सम्पन्न हो जायगा। समूची पृथ्वीका पालन करनेवाले नरेश! तक्षक बड़ा दुरात्मा है। पापरहित महाराज! मैं गुरुजीके लिये एक कार्य करने जा रहा था, जिसमें उस दुष्टने बहुत बड़ा विघ्न डाल दिया था॥१८४-१८५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपचितिम् इत्यत्र अपचितिम् उपकारं पूजां वा । काश्यपं त्वत्पितुरुज्जीवनाया (गम्यमानं) गच्छन्तं काश्यपमृषिम् ।
 </details>
 </details>
 
@@ -4156,6 +4943,11 @@ _इतना कहकर उत्तंक फिर बोले—_ भू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti continued, The monarch, having heard these words, was enraged with Takshaka. By the speech of Utanka was inflamed the prince, even as the sacrificial fire with clarified butter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4181,6 +4973,13 @@ _उग्रश्रवाजी कहते हैं—_ महर्षि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Moved by grief also, in the presence of Utanka, the prince asked his ministers the particulars of his father's journey to the regions of the blessed. And when he heard all about the circumstances of his father's death from the lips of Utanka, he was overcome with pain and sorrow.
+
+And thus endeth the section called Paushya of the Adi Parva of the blessed Mahabharata."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4226,6 +5025,11 @@ _उग्रश्रवाजी कहते हैं—_ महर्षि
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 वृत्तं मृतम् । 'वृत्तोऽतीते दृढे ख्याते वर्तुलेऽपि मृते वृते' इति विश्वः । तक्षकविषेणेतिशेषः ।'धर्मोद्यमेऽनुकूलाः स्युर्देवास्तत्प्रतिबध्नतः । तक्षकस्यैव दुःखाप्तिरिति पौष्ये व्यवस्थितम्' इति रत्नगर्भः ॥१८८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यदैकं पितरं वृत्तम् इत्यत्र एवं वृत्तमिति सम्बन्धः । एतादृशवर्तनवन्तमित्यर्थः ।
 </details>
 </details>
 

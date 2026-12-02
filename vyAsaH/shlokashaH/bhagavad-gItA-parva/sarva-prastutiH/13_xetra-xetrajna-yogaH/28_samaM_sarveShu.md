@@ -44,6 +44,11 @@ title = "28 समं सर्वेषु"
 
 13.28 He who sees the Atman as It really is - he is the one who sees the Atman as a distinct entity in all embodied beings that are composed of Prakrti and Purusa, even in bodies of diverse nature of gods, men etc. The true seer is one who sees the Atman as the supreme ruler in all these bodies as the imperishable self, though the bodies are subject to destruction. Conversely the purport is that he who sees the Atman, only as characterised by the uneal forms of the bodies as men, gods etc., and as possessed of birth, death etc. - such a person is perpetually caught up in transmigratory existence.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Verily, by seeing the lord (soul) abiding alike everywhere, one causes not to his self mental injury; thereby doth he pass to the highest goal.'footnote{I draw the attention of the readers to the excellent article: 'Theosophical Axioms illustrated,' No. II. Religious consciousness, by W. A. Mayers (Theosophist for Octr: 1898 p. 31, 32 where reference is made to the 'Spiritual Soul as the Basis of Unity' &c., much in accord with Rāmānuja's System.}
+</details>
 </details>
 
 </div>
@@ -211,6 +216,7 @@ praised by stating its result. Hence the verse begins:
 अन्यत्कण्ठोक्तमिति विवेकः।
 </details>
 
+
 <details><summary>रामरायः - २८</summary>
 
 सममिति। वृत्तवर्तिष्यमाणयोः सङ्गतिसूचनाय वृत्तमनुवदति—न स भूय इत्यादिना उक्त इत्यन्तेन ग्रन्थेन। सम्यग्दर्शनफलं ज्ञानफलभूतो जन्माभाव उक्तः। अत इति। अविद्यानिमित्तकक्षेत्रक्षेत्रज्ञसंयोगस्य जन्मकारणत्वादित्यर्थः। तस्या इति। जन्मकारण- भूतसंयोगकारणभूताया इत्यर्थः। जन्मनः परमकारणभूताया इति यावत्। अविद्याया निवृत्तौ क्षेत्रक्षेत्रज्ञसंयोगो निवर्तते, ततश्च जन्म निवर्तत इति तावदविद्यैव विद्यया निवर्तनीयेति भावः। उक्तमपि सुबोधाय पुनरुच्यत इत्याह— उक्तमपीति। एतेन ज्ञानस्य दुर्बोधत्वं सूचितम्। न ह्यात्मन्यनादिकालान्निरूढोऽनात्माभिमानः संसारित्वभ्रमश्च सुखेन निवर्तते। नापि तदनिवृत्तिं विना ब्रह्माहमस्मीति निरूढं ज्ञानं भवति। तस्मात् पुनःपुनरुच्यते आत्मतत्त्वं कृपालुना भगवता भक्तानुग्रहार्थमिति भावः। शब्दान्तरेणेति। भङ्ग्यन्तरेणे- त्यर्थः। यः विनश्यत्सु सर्वेषु भूतेषु समं तिष्ठन्तमविनश्यन्तं परमेश्वरं पश्यति, स एव पश्यति। निर्विशेषं यथा तथेति स्थितिक्रिया- विशेषणम्। एकरूपेणेत्यर्थः। सच्चिदानन्दस्वरूपेणेति यावत्। निर्विशेषमिति परमेश्वरविशेषणं वा। सर्वेषु तिष्ठन्तमित्यनेनात्मभेद- स्याप्रामाण्यं सूचितम्। आधारबहुत्वस्याधेयैकत्वस्य च बहुवचनैकवचनाभ्यामुक्तत्वात्। ततश्चौपाधिकभेदोऽप्यात्मन्यप्रमाणः इति सिद्धम्। स्थितिं गतिनिवृत्तिं कुर्वन्तं, न हि परिपूर्णमचलं वस्तु क्वापि गच्छेदिति भावः। एतेन सर्वव्यापित्वलक्षणं विभुत्वं सिद्धम्। ब्रह्मा हिरण्यगर्भः। प्राणिनः कार्यकरणसङ्घातात्मकाः। परमः उत्कृष्टः। किमपेक्षयाऽस्योत्कर्षः? अत आह— देहेति। आत्मत्वेनाविद्यया परिकल्पितेभ्यो देहात्मेन्द्रियात्ममनआत्मबुद्ध्यात्माव्यक्तात्मभ्यः[^१_७१६] उत्कृष्टः। अहमज्ञः इति प्रतीत्या अज्ञानस्याप्यात्मत्वमवगम्यत इत्यभिप्रेत्योक्तम् अव्यक्तात्मेति। न त्वज्ञानमहमिति साक्षादज्ञाने आत्मत्वप्रतीतिः कस्यापि। काणोऽहं बधिरोऽहमित्यादिप्रतीत्या त्विन्द्रियस्यात्मत्वमिति बोध्यम्। न हि कोऽपि चक्षुरहं श्रोत्रमहमिति प्रत्येति। देहो हि घटपटादीनामीशनशीलः, देहपरतन्त्रत्वात् तेषाम्। स च इन्द्रियपरतन्त्रः, इन्द्रियव्यापारपूर्वकत्वाद् देहव्यापारस्येति देहस्य ईशनशीलानीन्द्रियाणि। तेषां मनः ईश्वरम्। तस्य बुद्धिरीशनशीला। तस्या अज्ञानम्[^२_७१६]। अमीषां सर्वेषामपि ईशनशीलः आत्मेति परमेश्वरत्वमात्मन इति भावः। न चाज्ञानस्येशनशीलः परमात्मैव, न त्वात्मेति वाच्यम् ; आत्मन एव परमात्मत्वात् , ‘परमात्मेति चाप्युक्तः’ इति ह्युक्तम्। तं चेति। विशिनष्टीति शेषः। ननु भूतानां विनश्यत्स्विति विशेषणदानं, परमेश्वरस्याविनश्यन्तमिति विशेषणदानं च व्यर्थमित्यत आह— भूतानामिति। वैलक्षण्यं भेदः। एतेन भूतानि प्राणिनो जीवा आत्मशब्दवाच्या एवेत्यपास्तम्। भूतविलक्षणपरमेश्वरस्यैवात्मत्वात्। भूतानामनात्मत्वात् तत्र दृश्यमान- चैतन्यस्य चाभासभूतत्वादिति। कथं वैलक्षण्यप्रदर्शनमित्याक्षिपति— कथमिति। तदेवोपपादयति— सर्वेषामिति। भवन्तीति भावाः पृथिव्यादिपदार्थाः। तेषां विकाराः - जायते, अस्ति, वर्धते, विपरिणमते, अपक्षीयते, नश्यतीति षट्। तेषां मध्ये जनिलक्षणो भावविकारो मूलमादिः प्रथम इत्यर्थः। अन्ये सत्तादिविनाशान्ताः सर्वे पञ्चेत्यर्थः। भावविकाराः जन्मोत्तरकाले भवन्तीति जन्मोत्तरकालभाविनः। जातस्यैव देहादिभावस्य सत्तावृद्धिपरिणामापक्षयनाशदर्शनाज्जनिरूपविकार एव तेषामादिरित्यर्थः। ननु नाशानन्तरं कोऽप्यस्तु विकार इति विकाराणां विनाशान्तत्वकथनमयुक्तमित्यत आह— विनाशादिति। विनाशोऽदर्शनं, तं प्राप्तस्या- सतो वस्तुनः शशशृङ्गादितुल्यस्य कथं पुनर्भावविकारप्राप्तिः? भावो हि सन् पदार्थः। तद्विकाराश्च सत एव वस्तुनो भवितुमर्हन्ति, न त्वसत इति भावः। इदमेवाह— भावाभावादिति। भावस्य सत्पदार्थस्याभावात्। नन्वसतोऽपि विकाराः भवन्तु , अत आह— सतीति। धर्मिणि देहादिभावपदार्थे सति धर्मा भवन्ति। धर्मिण एवाभावे कथं धर्मभवनं, न कथमपीत्यर्थः। 
@@ -255,6 +261,24 @@ praised by stating its result. Hence the verse begins:
 
 यच्चानेनोक्तम् - अविनश्यन्तमिति विशेषणं जीवपरत्व एव घटते, न त्वीश्वरपरत्वे, देहाभिमानिनो हि जीवं विनश्यन्तं मन्यन्ते, न त्वीश्वरमिति विनाशप्रसक्तेरेवाभावादीश्वरस्य तन्निषेधो व्यर्थ इति। तत्तुच्छम् - आस्तिका एवात्राधिकारिणो न तु नास्तिक इति तावदविवादम्। अधीतवेदवेदाङ्गानामेव वेदान्तशास्त्रेऽधिकारात्। ते चास्तिकाः देहादिविलक्षणं नित्यमेवात्मानं मन्यन्ते। अन्यथा स्वर्गादिफलभोगाय यज्ञादिकर्मसु तेषामप्रवृत्त्यापत्तेः। मृतं पित्रादिकं प्रति पिण्डप्रदानाद्ययोगाच्च। तस्मात् कथं जीवेऽपि नाशप्रसक्तिः? यदि देहनाशाज्जीवनाशमेते मन्यन्ते, तर्हि श्रीरामस्य श्रीकृष्णस्य वा परमेश्वरत्वेनाभिमतस्य देहनाशदर्शनादीश्वरस्यापि नाशं ते किमिति न मन्येरन्? ये तु नास्तिकास्ते जीवमिवेश्वरमपि नाभ्युपगच्छन्त्येवेति कथं तद् दृष्ट्या ईश्वरनित्यत्वम्? तस्माद् ईश्वरवज्जीवेऽपि नाशप्रसक्त्यभावाद् व्यर्थ एव तन्निषेधः। अत एव अविनश्यन्तमित्यस्य निर्विकारत्वप्रतिपादनं फलमित्युक्तमाचार्यैः। न च षड्भावविकाराभाव एव प्रतिपादित इति वाच्यम् ; यस्य षड्भावविकारास्तस्यैव तदतिरिक्तविकारा अपि। सुखदुःखादिविकाराः खलु जन्मादिविकारप्रयुक्ताः। अत एव सह तत्कार्यैः प्रतिषिद्धा भवन्तीत्युक्तम्। न चात्मनि नाशवद् विकारित्वस्याप्यप्रसक्तिरिति वाच्यम् ; आस्तिकैरपि कर्ता भोक्ताऽऽत्मेति गृह्यमाणत्वात्। कर्तृत्वादिकं हि विकारः। तस्मादीश्वरस्यापि क्षेत्रज्ञस्याविनश्यन्तमिति विशेषणदानं युक्तमेव। मूढैरास्तिकैर्विपरीतत्वेन (विकारिजीवत्वेन) गृह्यमाणो यः क्षेत्रज्ञः स वस्तुतो निर्विकारः परमेश्वर एवेति जीवेश्वराभेदरूपमहावाक्यार्थबोधसम्भवात्। न च निर्विकारत्ववचनमात्रेण कथं परमेश्वरत्वं जीवस्येति वाच्यम् ; निर्विकारत्व- प्रतिपादनेनासंसारित्वलाभाद् असंसारित्वस्य चेश्वरधर्मत्वात्। यो हि सुखदुःखादिभिर्विक्रियते, स हि संसारी जीव इति हि सर्वेषामास्तिकानां प्रत्ययः। तस्मान्निर्विकारोऽसंसारी क्षेत्रज्ञ ईश्वर एव, न तु तद्भिन्नः, ‘क्षेत्रज्ञं चापि मां विद्धि’ इत्युपक्रमादिति॥२७॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Because he who sees the Lord, seated the same everywhere, destroys not the self by the self, therefore he reaches the Supreme Goal.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सममिति । भवन्ति जनिलक्षणं विकारं भजन्तीति भूतानि ब्रह्मादिस्थावरान्तानि भूतानीत्युक्त्या भूतानामेव भवनं नत्वात्मन इत्यात्मनो नित्यस्य भवनाभावस्तन्निमित्तकास्तित्वाभावश्च सूचितः । तेषु भूतेषु नामरूपजातिक्रियागुणविशेषैः परस्परं विभक्तेषु विषमेषु सर्वेष्वपि प्राणिशरीरेष्वविभक्तं सममेकरूपमुत्कर्षापकर्षवर्जितं समरसं निर्विशेषमित्यर्थः । आत्मन्यारोपितभूतेष्वेव नामरूपजातिगुणादिकृतो विशेषः नत्वधिष्ठाने आत्मनि । निरवयवत्वान्निर्गुणत्वादात्मनः केवलस्योत्कर्षापकर्षानुपपत्तेः । सममित्युक्त्या वृद्धयपक्षयलक्षणौ भावविकारावात्मनो न स्त इति सूचितं भवति । किंच तिष्ठन्तं ‘क्षरः सर्वाणि भूतानि’ इति न्यायेन क्षरस्वभावेषु भूतेषु प्रतिक्षणं विपरिणममाणेषु सत्सु  
+स्वयं तद्रहिततया सर्वदैकरूपेण वर्तमानं निरवयवत्वादक्षरमाशैशवादापातं तत्तद्देहेन्द्रियादिषु विपरीतेषु सत्स्वहमस्मीत्यात्मसत्तायाः सदैकरूपत्वावगमात्सर्वदैकरूपेण स्थितमित्यर्थः । ऽअशरीरं शरीरेष्वनवस्थेष्ववस्थितम्ऽ इति श्रुतेः । भूतानामेव विपरिणामो नत्वात्मन इत्यात्मनो विपरिणामाभावः सूचितः । किंच अविनश्यन्तं जनिमत्त्वात् भूतेषु नश्यत्सु सत्सु स्वयमविनश्यन्तं चरमविकारवर्जितं नित्यमित्यर्थः । सुषुप्तौ सर्वभूतप्रलये सुखमहमस्वाप्समित्यात्मसद्भावावगादात्मनित्यत्वे प्रत्यक्षम् । आत्मा नित्यः अजत्वादित्यनुमानम् । ऽअविनाशी वा अरेऽयमात्माऽ इति श्रुतिश्च प्रमाणम् । ततएव परमेश्वरं देहेन्द्रियप्राणमनोबुद्धयव्यक्तेभ्यः परं नित्यत्वेनातिसूक्ष्मत्वेनान्तरत्वेन व्यापकत्वेन चेतनत्वेन प्रकाशकत्वेनाधिष्ठानत्वेनानन्दत्वेन चोत्कृष्टतममित्यर्थः । ऽइन्द्रियेभ्यः परा ह्यर्था ह्यर्थेभ्यःऽ इति श्रुतेः । ईश्वरमीशनशीलं अयसश्चुम्बकवत्स्वसन्निधिमात्रेण प्रकृतेः प्रवृत्तिहेतुत्वमीश्वरत्वमात्मनो नतु राजादिवन्नियन्तृत्वं ऽनैव कुर्वन्न कारयन्ऽ इति ऽस्वभावस्तु प्रवर्ततेऽ इत्युक्तत्वात् । एवं समत्वकूटस्थत्वनित्यत्वचेतनत्वादिभिः स्वधर्मैर्विषमत्वसत्रिक्रियत्वविनाशित्वजडत्वादिधर्मवतः क्षेत्राद्विलक्षणत्वेनोपलभ्यमानं निर्विशेषमस्मत्प्रत्ययार्थमात्मानं क्षेत्रज्ञं क्षेत्रतद्धर्मतत्कर्मास्पृष्टं यः पश्यति नित्यनिरन्तरश्रवणमनननिदिध्याससमाधिभिः क्रमेण समनुष्ठितैः संभावितसम्यग्ज्ञानेन नित्यकूटस्थासङ्गचिद्रूपः प्रत्यगेवास्मि नतु क्वचित्संसारीति संसारिविलक्षणमात्मानं यः साक्षात्पश्यति स ब्रह्मविद्यतिर्यथाभूतस्वरूपं कर्तृत्वभोक्तृत्वादिसर्वसंसारधर्मवर्जितं सर्वोपाधिविनिर्मुक्तमाकाशवदत्यन्तनिर्मलं परिपूर्णमात्मानं स्वं मुक्तमेव सर्वावस्थासु सर्वदा पश्यति नत्वन्यः श्रवणमात्रेण स्वं कृतार्थं मन्यमान आत्मानं मुक्तं पश्यतीत्यर्थः । एतेन घटमठादिष्वाकाशस्येव ब्रह्मादिस्तम्बान्तशरीरेष्वात्मनो व्यापकत्वं समत्वमसङ्गत्वं नित्यत्वं निष्क्रियत्वं पूर्णत्वं च दृष्ट्वा प्रारब्धानुरूपेण देहेन्द्रियादिषु प्रवृत्तेषु सत्सु निवृत्तेषु वा स्वस्य तदुभयराहित्यमेव यः सर्वदा पश्यति स्वयमविकारात्मना पूर्णवृत्त्या तिष्ठति स एव जीवन्मुक्त इति सूचितं भवति ।  
+ब्रह्मविद्यतिः सर्वत्र परिपूर्णमात्मानमेवैकरूपेण सदा यत्पश्यति तेनैव नैरन्तर्यदर्शनेन मुक्तो भवतीत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सममिति । समं निर्विशेषं यथा भवति तथा ब्रह्मादिस्तम्बान्तभूतेषु तिष्ठन्तं नित्यादिप्रलये सर्वभूतेषु विनश्यत्स्वप्यविनश्यन्तं षड्भावविकारवद्भूतजातात् परत्वेन विभानात् परमः सर्वोत्कृष्टश्चासावीश्वरश्चेति परमेश्वरः, तं प्रत्यगभेदेन यो मुमुक्षुः पश्यति स हि ब्रह्मात्मानं पश्यति । न चैवं मुमुक्षुरेव पश्यति नेतर इति को ऽयं नियमः सर्वो ऽपि पश्यतीति वाच्यम् । मुमुक्ष्वितरस्य विपरीतदृष्टित्वात् । यथा तिमिरदृष्टिः स्वदृष्टिदोषादनेकं चन्द्रं पश्यति तमपेक्ष्य य एकचन्द्रदर्शी स पश्यतीति विशिष्यते, तथैव स्वदृष्टिदोषादनेकात्मदर्शिभ्य एकमविभक्तं सर्वप्रत्यगभेदेन समं ब्रह्मास्मीति यः पश्यति स पश्यतीति विशिष्यते, इतरो लोकस्तावत् पश्यन्नपि न पश्यति, स्वाज्ञानावृतदृष्टित्वादित्यर्थः ।  
+सम्यग्ज्ञानसाधनश्रवणादौ पुरुषं प्रवर्तयितुं तत्फलं स्तौति—
+</details>
 </details>
 
 </div>
@@ -271,6 +295,11 @@ praised by stating its result. Hence the verse begins:
 
 ॥13.28॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Indeed, seeing the Lord well-seated everywhere to be the same, he does not ruin his own-self with his own Buddhi or thought ;. thence he attains the highest goal.
+</details>
 </details>
 
 </div>
@@ -286,6 +315,38 @@ praised by stating its result. Hence the verse begins:
 <details><summary>शङ्करनारायणः</summary>
 
 13.28 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. २९६) अस्य अपर्यवसानस्य नानाचराचरभावरूपस्य प्रपञ्चस्य  
+अविवेचितस्वरूपतया प्रकृतिपुरुषयोः शरीरशरीरिभावेन एकतया  
+संबन्धो निमित्तम् । अतः शरीरशरीरिणोर्विवेक आद्यः प्रकारो यथा  
+प्रतिपादितस्य ज्ञानस्य तेन शरीरभावपरिणतप्रकृतिविविक्तस्वरूपे  
+सुविज्ञाते आत्मनि वेदकत्वमात्रैकलक्षणाव्यभिचारात्  
+सर्वक्षेत्रज्ञप्रतिपत्तिभ्रमनिवृत्तेरिति ॥ २६ ॥
+
+योगी परमात्मनः स्वाभाविकैक्यदर्शनात् सम्यग्दर्शी  
+भवतीत्याह -
+
+समं सर्वेषु भूतेषु तिष्ठन्तं परमेश्वरम् ।  
+निनश्यत्स्वविनश्यन्तं यः पश्यति स पश्यति ॥ २७ ॥
+
+सर्वेषु जङ्गमेषु स्थावरेषु च द्विप्रकारेषु अपि  
+अवान्तरभेदादनन्तविशेषेषु अपि भूतेषु समं  
+जन्मादिविकाररहितत्वात् निर्विशेषं तिष्ठन्तं परमार्थनित्यत्वात्  
+सदा वर्तमानं परमेश्वरं स्वतन्त्रं परमात्मानं यो योगी  
+पश्यति आत्मत्वेन प्रत्यवमर्शात् साक्षात्कुरुते, स पश्यति तस्य एव  
+सत्यार्थदर्शित्वात् पारमार्थिकं द्रष्ट्ट्वं  
+तद्व्यतिरिक्तात्मनानात्वदर्शिनः सर्वे मिथ्यार्थदर्शिन इत्यर्थः ।  
+कीदृशेषु भूतेषु कीदृशं पश्यति । विनश्यत्सु  
+विनाशान्तजन्मादिविकारभागिषु अविनश्यन्तं  
+वेदकत्वमात्रादेकस्मात् स्वभावादप्रच्यवमानम् । स हि तथाविधो  
+योगी समुन्मिषितेन यथोपवर्णितेन ज्ञानमयेन चक्षुषा  
+प्रादुर्भावतिरोभावधर्मकसकलवेद्यांशविविक्तस्वरूपं  
+वेदकैकलक्षणं परमात्मानं सर्वावस्थासु एकतत्त्वमात्मत्वेन  
+साक्षात्कुर्वन् सम्यग्दर्शन उच्यते, अन्ये तु विपरीतदर्शना इत्यर्थः । स  
+एवच आत्मवानिति ॥ २७ ॥
 </details>
 </details>
 
@@ -369,6 +430,66 @@ saints and rogues.The Self is indestructible all living beings are perishable. I
 mind; intellect; the Unmanifested Nature and the individual soul.Birth is the root cause of the BhavaVikaras or the modifications; viz.;
 change; growth; decay and death. The other changes of state manifest themselves after the birth of the body.The Supreme Lord is one and changeless as He is birthless; decayless and deathless. He is the one common consciousness in all beings. He sees rightly who sees the Supreme Lord as now described. He is a Jivanmukta. He has knowledge of the knower of the field or the immortal Self. He is the real seer or a liberated sage.The sage alone sees properly on account of knowledge. The whole world sees erroneously on account of ignorance. He who is suffering from defective vision beholds many moons. He sees erroneously.
 But he who sees one moon only sees in the proper manner; correctly. Even so he who beholds the one immortal indivisible Self in all beings really sees the Truth. He alone sees. He who sees many distinct selves erroneously does not really see though he sees. He is like the man who beholds many moons. (Cf.VIII.20
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For, seeing the Lord abiding equally everywhere, he does not injure the Self by the self; therefore he attains the supreme goal.
+</details>
+
+<details><summary>Telang</summary>
+
+He sees (truly) [^telang_13_p1_n1] [^telang_13_p1_n2] [^telang_13_p1_n3] [^telang_13_p1_n4] [^telang_13_p1_n5] [^telang_13_p1_n6] [^telang_13_p1_n7] [^telang_13_p1_n8] [^telang_13_p1_n9] [^telang_13_p1_n10] [^telang_13_p1_n11] [^telang_13_p1_n12] [^telang_13_p1_n13] [^telang_13_p1_n14] [^telang_13_p1_n15] [^telang_13_p1_n16] [^telang_13_p1_n17] [^telang_13_p1_n18] [^telang_13_p1_n19] [^telang_13_p1_n20] [^telang_13_p1_n21] [^telang_13_p1_n22] [^telang_13_p1_n23] [^telang_13_p1_n24]
+
+[^telang_13_p1_n1]: I retain the original for want of a good equivalent.
+
+[^telang_13_p1_n2]: Cf. Svetâsvataropanishad, p. 368, and Maitrî, pp. 25-72.
+
+[^telang_13_p1_n3]: I. e. the Kshetragña.
+
+[^telang_13_p1_n4]: Hymns = scil. from the Vedas about ordinary or special actions and so forth. Argument = e.g. in texts like 'How can entity come from non-entity? Who could breathe, if &c.?'
+
+[^telang_13_p1_n5]: Cf. Aitareya-âranyaka, p. 97. The subtle elements, earth, fire, &c., are meant. The unperceived = nature; the one = mind; courage = that by which the drooping body and senses are supported; egoism = self-consciousness-the feeling 'this is I.'
+
+[^telang_13_p1_n6]: See the last page. Changes = development.
+
+[^telang_13_p1_n7]: Internal as well as external; as to devotion to a preceptor, cf. Âpastamba, p. 11 (p. 23 in this series); Taittirîya-upanishad, p. 38; Svetâsvatara, p. 117; and Sutta Nipâta, p. 87; as to egoism, see p. 52 supra.
+
+[^telang_13_p1_n8]: Cf. Sutta Nipâta, pp. 18-95.
+
+[^telang_13_p1_n9]: Cf. Sutta Nipâta, p. 12.
+
+[^telang_13_p1_n10]: Cf. Sutta Nipâta, p. 11.
+
+[^telang_13_p1_n11]: Viz. removal of ignorance and acquisition of happiness.
+
+[^telang_13_p1_n12]: Words indicate a class, a quality, an action, or a relation, says Sankara. None of these can be predicated of the Brahman; so you cannot apply either of these words to it. Cf. pp. 84, 96 supra, also Svetâsvatara, p. 346.
+
+[^telang_13_p1_n13]: Cf. Svetâsvatara, p. 331. He has no ears, but has the quality of hearing, and so forth; unattached = really out of relation to everything, though seeming to be connected with other things through delusion.
+
+[^telang_13_p1_n14]: I. e. he perceives them.
+
+[^telang_13_p1_n15]: Îsopanishad, p. 12; Mundaka, p. 313.
+
+[^telang_13_p1_n16]: Everything being really one. Cf. inter alia, p. 124 infra. The various manifestations of The Brahman are really one in essence, though apparently different, like foam and water.
+
+[^telang_13_p1_n17]: Cf. p. 88.
+
+[^telang_13_p1_n18]: Developments = body, senses, &c. Qualities = pleasure, pain, &c.; altogether the expression means the body and feelings and so forth.
+
+[^telang_13_p1_n19]: Srîdhara says that 'is said to be' means by Kapila and others. For the notion that activity is not a function of the soul, see inter alia, p. 55 supra. Enjoyment, however, is, according to this passage, the function of the soul, not of nature. See also Maitrî-upanishad, pp. 107, 108.
+
+[^telang_13_p1_n20]: I. e. 'the senses,' says Srîdhara; good = gods, &c. evil beasts, &c.
+
+[^telang_13_p1_n21]: Scil. concerning the operations of the body and senses. Cf. Nrisimha-tâpinî, p. 224. He is adviser because, though he does not interfere, he sees and therefore may be said to sanction the operations alluded to. Supporter, i. e. of body &c. in their workings.
+
+[^telang_13_p1_n22]: I. e. though he may have transgressed rules.
+
+[^telang_13_p1_n23]: Concentration = fixing of the mind exclusively on the soul, the senses being quiescent. 'See the self,' i. e. the soul; 'in the self,' i. e. within themselves; 'by the self,' i. e. by the mind. Sânkhya-yoga = belief that qualities are distinct from the self, which is only a passive spectator of their operations. Cf. Svetâsvatara, p. 109. Karma-yoga = dedication of actions to the supreme. Cf. as to this the gloss on Sankara's Bhâshya on Vedânta-sûtra IV, 2, 21.
+
+[^telang_13_p1_n24]: Cf. Sutta Nipâta, p. 49.
+
+who sees the supreme lord abiding alike in all entities, and not destroyed though they are destroyed.
 </details>
 </details>
 

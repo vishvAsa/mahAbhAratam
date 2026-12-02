@@ -132,6 +132,11 @@ _वासुकिने कहा—_ भद्रे! सर्पोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्यस्ति गर्भः सुभगे तस्मात् ते मुनिसत्तमात्।  
@@ -207,6 +212,11 @@ _वासुकिने कहा—_ भद्रे! सर्पोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'O thou of ascetic wealth, soon after her lord had left her, Jaratkaru went to her brother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरत्कारुस्ततो वाक्यमित्युक्ता प्रत्यभाषत ।  
@@ -237,6 +247,11 @@ _वासुकिने कहा—_ भद्रे! सर्पोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she told him everything that had happened.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृष्टो मयापत्यहेतोः स महात्मा महातपाः।  
@@ -265,6 +280,13 @@ _जरत्कारुने कहा—_ भाई! मैंने सं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the prince of snakes, hearing the calamitous news, spake unto his miserable sister, himself more miserable still.'
+
+"And he said, 'Thou knowest, 'O amiable one, the purpose of thy bestowal, the reason thereof. If, from that union, for the welfare of the snakes, a son be born, then he, possessed of energy, will save us all from the snake-sacrifice. The Grandsire had said so, of old, in the midst of the gods. O fortunate one, hast thou conceived from thy union with that best of Rishis? My heart's desire is that my bestowal of thee on that wise one may not be fruitless. Truly, it is not proper for me to ask thee about this. But from the gravity of the interests I ask thee this. Knowing also the obstinacy of thy lord, ever engaged in severe penances, I shall not follow him, for he may curse me. Tell me in detail all that thy lord, O amiable one, hath done, and extract that terribly afflicting dart that lies implanted for a long time past in my heart.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +321,13 @@ _जरत्कारुने कहा—_ भाई! मैंने सं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Jaratkaru, thus addressed, consoling Vasuki, the king of the snakes, at length replied, saying, 'Asked by me about offspring, the high-souled and mighty ascetic said, 'There is,'--and then he went away. I do not remember him to have ever before speak even in jest aught that is false. Why should he, O king, speak a falsehood on such a serious occasion? He said, 'Thou shouldst not grieve, O daughter of the snake race, about the intended result of our union. A son shall be born to thee, resplendent as the blazing sun.' O brother, having said this to me, my husband of ascetic wealth went away--Therefore, let the deep sorrow cherished in thy heart disappear.'
+
+"Sauti continued, 'Thus addressed, Vasuki, the king of the snakes, accepted those words of his sister, and in great joy said, 'Be it so!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +375,13 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the chief of the snakes then adored his sister with his best regards, gift of wealth, and fitting eulogies. Then, O best of Brahmanas, the embryo endued with great splendour, began to develop, like the moon in the heavens in the bright fortnight.
+
+And in due time, the sister of the snakes, O Brahmana, gave birth to a son of the splendour of a celestial child, who became the reliever of the fears of his ancestors and maternal relatives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृधे गर्भो महातेजा महाप्रभः।  
@@ -365,6 +401,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The child grew up there in the house of the king of the snakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +431,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He studied the Vedas and their branches with the ascetic Chyavana, the son of Bhrigu. And though but a boy, his vows were rigid. And he was gifted with great intelligence, and with the several attributes of virtue, knowledge, freedom from the world's indulgences, and saintliness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +463,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the name by which he was known to the world was Astika. And he was known by the name of Astika (whoever is) because his father had gone to the woods, saying.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चीर्णव्रतो बाल एव बुद्धिसत्त्वगुणान्वितः।  
@@ -442,6 +493,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'There is', when he was in the womb. Though but a boy, he had great gravity and intelligence. And he was reared with great care in the palace of the snakes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्तीत्युक्त्वा गतो यस्मात् पिता गर्भस्थमेव तम्।  
@@ -463,6 +519,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he was like the illustrious lord of the celestials, Mahadeva of the golden form, the wielder of the trident. And he grew up day by day, the delight of all the snakes.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

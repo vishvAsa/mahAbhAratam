@@ -29,6 +29,11 @@ title_full = "211 पंचमहाभूतोंके गुणोंका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'O Bharata, the Brahmana, thus interrogated by the virtuous fowler, resumed again this discourse so pleasing to the mind. The Brahmana said, 'O best of the cherishers of religion, it is said that there are five great elements; do thou describe to me in full the properties of any one of the five.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स विप्रस्तु धर्मव्याधेन भारत।  
@@ -83,6 +88,11 @@ _ब्राह्मण बोला—_ धर्मात्माओंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The fowler replied, 'The earth, water, fire, air and sky all have properties interlapping each other. I shall describe them to thee. The earth, O Brahmana, has five qualities, water four, fire three and the air and sky together three also. Sound, touch, form, odour and taste--these five qualities belong to earth, and sound, touch, form and taste, O austere Brahmana, have been described to thee as the properties of water, and sound, touch and form are the three properties of fire and air has two properties sound and touch, and sound is the property of sky. And, O Brahmana, these fifteen properties inherent in five elements, exist in all substances of which this universe is composed. And they are not opposed to one another; they exist, O Brahmana, in proper combination. When this whole universe is thrown into a state of confusion, then every corporeal being in the fulness of time, assumes another corpus. It arises and perishes in due order.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +237,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there are present the five elementary substances of which all the mobile and immobile world is composed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यं नातिवर्तन्ते सम्यक् च भवति द्विज।  
@@ -253,6 +268,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 नातिवर्तन्ते पञ्चस्वेकेन विना इतराणि भूतानि न तिष्ठन्तीत्यर्थः । सम्यक् च भवति एकीभावेन प्रकाशन्ते । एकत्वमार्षं सम्पूर्वादञ्चु गतिपूजनयोरित्यस्माद्धातो ऋत्विगादिना क्विनि समः समिरादेशः । 'समित्येकीभावे' इति यास्कः । ननु भूतानां परस्परमवियोगे मरणं न स्यात् तत्सङ्घातो हि चेतन आत्मेति लोकायतमतमाशङ्क्याह यदेति । अविषयं विषयमिव यत्र भावयति स सङ्कल्पो विषयीभावः । ते जीवास्तीव्रसङ्कल्पावेशाद्यं देहं भावयन्ति तदभिमानदार्ढ्येन पूर्वदेहस्यात्यन्तविस्मृतौ सत्यां मृता इत्युच्यन्ते न तु मृतदेहेऽपि भूतानां मिथो वियोगोऽस्तीत्यर्थः । पाठान्तरे भावं सङ्कल्पं विषमं स्वदेहविलक्षणं देहान्तरविषयम् ॥९॥
 
 विनश्यन्ति तिरोभवन्ति । जायन्ते आविर्भवन्ति ॥१०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अन्योन्यम् इत्यत्र एकस्मिन् देहे यावद्यावत्पृथिव्यादिकम्, तावत्तावच्चेन्नातिवर्तन्ते, तदा सम्पच्च भवति । चराचराः चराचरसम्बन्धिनः पञ्चपदार्था यदा विषमं भावं स्वभावमाचरन्ति । पृथिव्याधिक्ये देहो भारायते, जलाधिक्ये महोदरं जायते, आकाशस्याधिक्ये बहुभोजनादिना अजीर्त्यादिकम्, एवमाकारिका विपद्भवतीति भावः । तेन च मरणं भवतीत्याह- तदा इति ।
 </details>
 </details>
 
@@ -288,6 +308,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever is perceptible by the senses, is called vyakta (knowable or comprehensible) and whatever is beyond the reach of the senses and can only be perceived by guesses, is known to be avyakta (not vyakta). When a per on engages in the discipline of self-examination, after having subdued the senses which have of their own proper objective play in the external conditions of sound, form, &c, then he beholds his own spirit pervading the universe, and the universe reflected in itself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +364,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who is wedded to his previous karma, although skilled in the highest spiritual wisdom, is cognisant only of his soul's objective existence, but the person whose soul is never affected by the objective conditions around, is never subject to ills, owing to its absorption in the elementary spirit of Brahma. When a person has overcome the domination of illusion, his manly virtues consisting of the essence of spiritual wisdom, turn to the spiritual enlightenment which illumines the intelligence of sentient beings. Such a person is styled by the omnipotent, intelligent Spirit as one who is without beginning and without end, self-existent, immutable, incorporeal and incomparable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोके विततमात्मानं लोकं चात्मनि पश्यति।  
@@ -359,6 +389,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 आत्मनः सोपाधिकं रूपमपेक्ष्याह लोके इति । विततं कुण्डले कनकमिव उपादानत्वेन व्यापकं निरुपाधिकं रूपमपेक्ष्याह लोकमिति । लोकं च सैन्धवखिल्यवदात्मनि चिदेकरसे विलीनं पश्यति । तथाच श्रुती ब्रह्मविदां द्वे अवस्थे निरूपयतः - 'य एवं वेदाहं ब्रह्मास्मीति स इदं सर्वं भवति' । 'यत्र त्वस्य सर्वमात्मैवाभूत्तत्केन कं पश्येत्' इति । उक्तं चाभियुक्तैः - 'सोपाधिर्निरुपाधिश्च द्वेधा ब्रह्मविदुच्यते । सोपाधिकः स्यात् सर्वात्मा निरुपाख्योऽनुपाधिकः' इति । परापरज्ञः । परं निरुपाधि । अपरं सोपाधि । सक्तः प्रारब्धकर्मणा बद्धः सन् यावद्देहपातमेव समाधौ सोपाधिकावस्थामनुभवति न तु विदेहकैवल्येऽपीत्यर्थः ॥१४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लोके विततमात्मानम् इत्यत्र आत्मानं परमात्मानम् ।
 </details>
 </details>
 
@@ -385,6 +420,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 
 विद्याफलमाह पश्यत इति । 'ब्रह्म वेद ब्रह्मैव भवति' इति श्रुतं ब्रह्मभूतस्य उपाधित्यागादित्यर्थः । अशुभेन पुण्यपापयोः फलेन सम्प्रज्ञातसमाधाविवैकात्म्यधीदार्ढ्याज्जाग्रत्स्वप्नयोरपि तदेव पश्यन् कर्मणा न लिप्यत इत्यर्थः ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्रह्मभूतेन इत्यत्र ब्रह्मणो वेदाद्भूतेन प्रतिपादितेन सद्धर्मेण ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -394,6 +434,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This, O Brahmana, that thou hast enquired of me is only the result of self discipline.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +460,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ज्ञानमूलेति । ज्ञानं विद्या । तस्याः मूलं माया ब्रह्माकारान्तःकरणवृत्तेरपि मायाकार्यत्वात् । मायात्मकं मिथ्यारूपं क्लेशमविद्यादिरूपम् । अतिवृत्तस्य अतिक्रम्य गतस्य योगिनः लोकसम्बन्धिन्याः वृत्तेर्वर्तनजीवनात्मिकायाः प्रकाशो येन तादृशेन ज्ञानरूपेण ज्ञानमार्गेण पौरुषं परमपुरुषार्थरूपो मोक्षो गम्यते प्रकाशते मायिक्येवाविद्या मायिक्यैव विद्यया नष्टा चेन्मुच्यते इत्यर्थः । यथोक्तं श्रीभागवते - 'विद्याविद्ये मम तनू विध्युद्धव शरीरिणाम् । मोक्षबन्धकरी आद्ये मायया मे विनिर्मिते' इति ज्ञानपूर्वात्मकमिति पाठेऽपि स एवार्थः ॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ज्ञानमूलात्मकम् इत्यत्र ज्ञानं मूलयति निर्मूलयतीति ज्ञानमूलात्म्कम् ।
 </details>
 </details>
 
@@ -441,6 +491,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 
 मुक्तजीवस्य स्वरूपमाह अनादीति । आद्यविशेषणेन लोकायतसम्मतं देहस्यात्मत्वं निरस्तम् । जन्तुं पुत्तिकादिब्रह्मान्तं जीवमात्मयोनिं जीवस्यात्मयोनित्वं वदता जीवत्वहेतोरविद्यादेः पृथक्सत्ता साङ्ख्याद्यभिमता निरस्ता । अव्ययमिति । तार्किकाभिमतं सुखदुःखादिविकारवत्त्वं निरस्तं सदेति आगन्तुकविकारास्पर्शित्वमुक्तम् । एतेनैव क्षणिकशून्यवादावपि निरस्तौ । अमूर्तमिति । अत एवात्मवादो देहसम्मितात्मवादश्च परास्तः । अनौपम्यं तर्कागम्यमित्यर्थः । भगवानाह स्वनिःश्वसितरूपेण वेदेन हेतुदृष्टान्तवर्जितम् - 'नित्यं विभुं सर्वगतं सुसूक्ष्मं यद्भूतयोनिं परिपश्यन्ति धीराः' इत्यादिना । बुद्धिमान् बुद्धिः नियम्यत्वेनास्यास्तीति सन्तथा ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भगवानाह बुद्धिमान् इत्यत्र पूर्वोक्तं वस्तु भगवानित्याह बुद्धिमान् जन्तुरिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -450,6 +505,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this self-discipline can only be acquired by subduing the senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +536,13 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It cannot be otherwise, heaven and hell are both dependent on our senses. When subdued, they lead to heaven; when indulged in, they lead to perdition.
+
+This subjugation of the senses is the highest means of attaining spiritual light.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाण्येव तत् सर्वं यत् स्वर्गनरकावुभौ।  
@@ -490,6 +557,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 इन्द्रियाणि निगृहीतानि स्वर्गाय विसृष्टानि नरकायेति योजनया पूर्वार्धस्यैव व्याख्या ॥१९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इन्द्रियाण्येव इत्यत्र यौ स्वर्गनरकाबुभौ, तत्सर्वं इन्द्रियाण्येव प्रापयन्तीति योग्यपदाध्याहारः । तत्कथमित्यत आह– निगृहीतविसृष्टानि इति । निगृहीतानीन्द्रियाणि स्वर्गाय, विसृष्टानि नरकायेति विभागः ।
 </details>
 </details>
 
@@ -521,6 +593,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Our senses are at the (cause) root of our spiritual advancement as also at the root of our spiritual degradation. By indulging in them, a person undoubtedly contracts vices, and by subduing these, he attains salvation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणां प्रसङ्गेन दोषमार्च्छन्त्यसंशयम् ।  
@@ -536,6 +613,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 
 एतन्मूलमित्येतद्व्याचष्टे इन्द्रियाणामिति । दोषं रागविद्वेषादिरूपम् आर्च्छन्ति प्राप्नुवन्ति ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इन्द्रियाणां प्रसङ्गेन इत्यत्र इन्द्रियाणां प्रसङ्गेन प्रकृष्टविषयसङ्गेन ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -545,6 +627,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The self-restrained person who acquires mastery over the six senses inherent in our nature, is never tainted with sin, and consequently evil has no power over him. Man's corporeal self has been compared to a chariot, his soul to a charioteer and his senses to horses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +677,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 
 उक्तेऽर्थे प्रमाणसूचनार्थम् - 'आत्मानं रथिनं विद्धि शरीरं रथमेव च' इत्यादि कठवल्लीनामर्थं सङ्गृह्णाति रथ इत्यादिना ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रथं शरीरम् इत्यत्र आत्मा परमात्मा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -599,6 +691,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A dexterous man drives about without confusion, like a quiet charioteer with well-broken horses. That man is an excellent driver who knows how to patiently wield the reins of those wild horses,--the six senses inherent in our nature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +727,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When our senses become ungovernable like horses on the high road, we must patiently rein them in; for with patience, we are sure to get the better of them. When a man's mind is overpowered by any one of these senses running wild, he loses his reason, and becomes like a ship tossed by storms upon the high ocean.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +789,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men are deceived by illusion in hoping to reap the fruits of those six things, whose effects are studied by persons of spiritual insight, who thereby reap the fruits of their clear perception."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषु विप्रतिपद्यन्ते षट्‌सु मोहात् फलागमम्।  
@@ -711,6 +818,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 षट्सु स‌ङ्कल्पेषु शब्दादिषु फलागमे तज्जन्ये सुखाद्युपलम्भे विषये विप्रतिपद्यन्ते रागिणः । सुखमुपादेयामत्याहुर्वीतरागा हेयमित्यादिरूपा विप्रतिपत्तिः । तत्र यस्तेषु अध्यवसितं वस्तुदृष्ट्या निश्चितं यद्धेयत्वं तदेवाध्यातुं शीलं यस्य सः विषयदोषदर्शनेन वीतराग इत्यर्थः ॥२७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ज्ञात्वैष्वध्यासितो ध्यायी इत्यत्र अध्यासितः अधिकतया आसितः आसनवान् स्थित इत्यर्थः । ध्यायी परमात्मध्यानवान् ।
 </details>
 </details>
 

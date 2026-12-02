@@ -29,6 +29,11 @@ title_full = "110 पश्चिम दिशाका वर्णन"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Garuda said, 'This quarter is the favourite one of king Varuna, the ruler of the ocean. Indeed, the lord of the waters had his origin here, and it is hither that sovereignty lieth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं दिग् दयिता राज्ञो वरुणस्य तु गोपतेः।  
@@ -53,6 +58,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And since it is here that towards the day's end (paschat) the sun dismisseth his rays that this quarter, O best of the twice-born ones, is called the west (paschima).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For ruling over all aquatic creatures and for the protection of the water themselves, illustrious and divine Kasyapa installed Varuna here (as the king of this region).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यादसामत्र राज्येन सलिलस्य च गुप्तये।  
@@ -99,6 +114,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Quaffing all the six juices of Varuna, the moon, the dispeller of darkness, becometh young again in the beginning of the fortnight. It was in the quarter, O Brahmana, that the Daityas were routed and bound fast by the wind-god. And afflicted by a mighty tempest, and breathing hard (as they fled), they at last laid themselves down in this region to sleep (the sleep that knows no waking).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र पीत्वा समस्तान् वै वरुणस्य रसांस्तु षट्।  
@@ -118,6 +138,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hither is that mountain called Asta which is the cause of the evening twilight, and which (daily) receiveth the sun lovingly turning towards it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +189,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is from this quarter that both Night and Sleep, issuing out at the close of day, spread themselves, as if, for robbing all living creatures of half their allotted periods of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतो रात्रिश्च निद्रा च निर्गता दिवसक्षये।  
@@ -189,6 +219,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was here that Sakra, beholding (his stepmother) the goddess Diti lying asleep in a state of pregnancy, cut off the foetus (into forty-nine parts), whence sprang the (forty-nine) Maruts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र देवीं दितिं सुप्तामात्मप्रसवधारिणीम्।  
@@ -208,6 +243,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is towards this direction that the roots of Himavat stretch towards the eternal Mandara (sunk in the ocean). By journeying for even a thousand years one cannot attain to the end of those roots.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +280,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is in this region that Surabhi (the mother of cows), repairing to the shores of the extensive lake, adorned with golden lotuses, poureth forth her milk.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र काञ्चनशैलस्य काञ्चनाम्बुरुहस्य च।  
@@ -265,6 +310,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here in the midst of the ocean is seen the headless trunk of the illustrious Swarbhanu (Rahu) who is always bent upon devouring both sun and the moon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र मध्ये समुद्रस्य कबन्धः प्रतिदृश्यते।  
@@ -284,6 +334,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here is heard the loud chanting of the Vedas by Suvarnasiras, who is invincible and of immeasurable energy, and whose hair is eternally green.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +371,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is in this region that the daughter of Muni Harimedhas remained transfixed in the welkin in consequence of Surya's injunction couched in the words--Stop, Stop.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ध्वजवती नाम कुमारी हरिमेधसः।  
@@ -340,6 +400,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here, O Galava, wind, and fire, and earth, and water, are all free, both day and night, from their painful sensations.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +456,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is from this region that the sun's course begins to deviate from the straight path, and it is in this direction that all the luminous bodies (the constellations) enter the solar sphere. And having moved for twenty-eight nights with the sun, they come out of the sun's course to move in accompaniment with the moon. It is in this region that the rivers which always feed the ocean have their sources.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टाविंशतिरात्रं च चङ्क्रम्य सह भानुना।  
@@ -415,6 +485,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here, in the abode of Varuna, are the waters of the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +536,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this region is situate the abode of Anarta, the prince of snakes. And here is the unrivalled abode also of Vishnu, who is without beginning and without end. In this region is also situate the abode of the great Rishi Kasyapa, the son of Maricha. The western quarter is thus narrated to thee in course of telling thee of the different points.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रानलसखस्यापि पवनस्य निवेशनम् ।  
@@ -480,6 +560,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me now, O Galava, towards which side, O best of regenerate persons, shall we go?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "139 भीष्मसे वार्तालाप आरम्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Thus addressed by them, Duryodhana, contracting the space between his eye-brows, became cheerless, and with face bent down began to cast oblique glances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु विमनास्तिर्यग्दृष्टिरधोमुखः ।  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he said not a word in reply.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding him cheerless, those bulls among men, Bhishma and Drona, looking at each other, once more addressed him, and said (these words).'
+
+"Bhishma said, 'What can be a matter of greater grief to us than that we shall have to light against that Yudhishthira who is devoted to the service of his superiors, destitute of envy, conversant with Brahma, and truthful in speech.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुश्रूषुमनसूयं च ब्रह्मण्यं सत्यवादिनम्।  
@@ -104,6 +121,11 @@ _भीष्म बोले—_ अहो! जो गुरुजनोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Drona said, 'My affection for Dhananjaya is greater than that which I bear for my son Aswatthaman. There is greater reverence also and humility (towards me) in that Ape-bannered hero (than in Aswatthaman).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थाम्नि यथा पुत्रे भूयो मम धनंजये।  
@@ -124,6 +146,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, in observance of the Kshatriya duties, I shall have to light even against that Dhananjaya who is dearer to me than my son. Fie on the Kshatriya profession.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं च पुत्रात् प्रियतमं प्रतियोत्स्ये धनंजयम्।  
@@ -143,6 +170,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Vibhatsu who hath no other bowman in the world as his equal, hath, through my grace, acquired this superiority over all bowmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +221,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that hateth his friends, he that is of wicked disposition, he that denieth Godhead, he that is crooked and deceitful, never obtaineth the worship of the righteous, like an ignorant person present at a sacrifice. Though dissuaded from sin, a sinful man would still wish to commit sinful acts; while he that is righteous, though tempted by sin, would not yet abandon righteousness. Though thou hast conducted thyself with falsehood and deceit towards them, the Pandavas are still desirous of doing what is agreeable to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वार्यमाणोऽपि पापेभ्यः पापात्मा पापमिच्छति।  
@@ -208,6 +245,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards thyself, O thou best of the Bharatas, all thy faults are calculated to bring about disasters on thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +276,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast been addressed by the eldest of the Kurus, by me, by Vidura, and by Vasudeva. Thou dost not yet understand what is beneficial for thyself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमुक्तः कुरुवृद्धेन मया च विदुरेण च।  
@@ -259,6 +306,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have a large force,--with this conviction thou desirest to pierce the Pandava host, abounding with heroes, like the current of the Ganga piercing the ocean abounding with sharks and alligators and makaras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +343,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having obtained Yudhishthira's prosperity like the cast off robes or garlands of another, thou regardest it as thy own.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वास एव यथा त्यक्तं प्रावृण्वानोऽभिमन्यसे।  
@@ -322,6 +379,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the son of Pritha and Pandu stayeth even in the woods with Draupadi, and surrounded by his armed brothers, who is there, even in the possession of a kingdom, that is competent to vanquish him?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदीसहितं पार्थं सायुधैर्भ्रातृभिर्वृतम् ।  
@@ -341,6 +403,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the presence of even that Ailavila (Kuvera) under whose command all the Yakshas live as servants, Yudhishthira the Just, shone with splendour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +433,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having proceeded to Kuvera's abode and having procured wealth therefrom, the Pandavas are now desirous of attacking thy swelling kingdom and winning sovereignty for themselves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +485,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(As regards us two), we have made gifts, poured libations on fire, studied (the scriptures), and gratified the Brahmanas by presents of wealth. The (allotted) periods of our life have also run out. Know that our work has been done. (As regards thyself however), giving up happiness, kingdom, friends, and wealth, great will be thy calamity if thou seekest war with the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं तु हित्वा सुखं राज्यं मित्राणि च धनानि च।  
@@ -433,6 +510,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How canst thou vanquish the son of Pandu, when Draupadi who is truthful in speech and devoted to rigid vows and austerities, prayeth for his success?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदी यस्य चाशास्ते विजयं सत्यवादिनी।  
@@ -452,6 +534,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How wilt thou vanquish that son of Pandu who hath Janardana. for his counsellor, and who hath for a brother that Dhananjaya who is the foremost of wielders of weapons? How wilt thou vanquish that son of Pandu, of severe austerities, who hath for his allies so many Brahmanas, endued with intelligence and mastery over their senses? In accordance with what a prosperity-wishing friend should do when he sees his friends sinking in an ocean of distress, I again tell thee, there is no necessity for war.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +599,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Make peace with those heroes for the sake of prosperity to the Kurus. Do not court defeat, with thy sons, counsellors, and the army!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

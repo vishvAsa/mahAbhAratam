@@ -40,6 +40,11 @@ title = "17 काश्यश्च परमेष्वासः"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Kāsya and Parameshvāsa, Shikhaṇḍī the great-carred, Dhṛishtadyumna and Virāṭa, Sātyaki the invincible,
+</details>
 </details>
 
 </div>
@@ -102,11 +107,22 @@ starts from 2.10.
 धृतराष्ट्र स्थिरो भूत्वा शृण्वित्यभिप्रायः। सुगममन्यत्।
 </details>
 
+
 <details><summary>रामरायः - १७</summary>
 
 **काश्य इति। परमेष्वासो महा-शरासनः**॥
 
 [[२०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The king of Kâsî, an excellent archer, Sikhandin, the master of a great car, Dhrishtadyumna and Virâta, and the unconquered Sâtyaki;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच काश्य इति । परमो महानिष्वासो यस्य स काश्यः काशीपतिश्च ऽशिखण्डं श्मश्रुशून्यताऽ इत्यभिधानात्तदस्यास्तीति शिखण्डी पाञ्चालः महारथो धृष्टद्युम्नः धृष्टं परधर्षकं द्युम्नं बलं यस्य स धृष्टद्युम्नः सेनापतिः विराटश्च न पराजितो रिपुभिरपराजितः सत्यकस्यापत्यं पुमान्सात्यकिः १७
 </details>
 </details>
 
@@ -126,6 +142,11 @@ starts from 2.11.
 ॥1.17॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And Kâsya of the great bow, Sikhandi of the great chariot and Styaki the unconquered,
+</details>
 </details>
 
 </div>
@@ -141,6 +162,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+धृष्टद्युम्नो विराटश्च सात्यकिश्चापराजितः ।  
+पाञ्चालश्च महेष्वासो द्रौपदेयाश्च पंच ये ॥ १८ ॥
 </details>
 </details>
 
@@ -213,6 +240,11 @@ starts from 2.11.
 1.17 काश्यः Kasya; the king of Kasi; च and; परमेष्वासः an excellent archer; शिखण्डी Sikhandi; च and; महारथः mighty carwarrior; धृष्टद्युम्नः
 Dhrishtadyumna; विराटः Virata; च and; सात्यकिः Satyaki; च and; अपराजितः
 unconered.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Mighty-bowed king of Kāshi, the mighty warrior Shikhandi, Dhrishtadyumna, Virāta, the unconquered Sāyaki, Drupada, the sons of Draupadi, and Subhadrā's son of powerful arms, (all), O Lord of the earth, blew their respective conchs on all sides.
 </details>
 </details>
 

@@ -42,6 +42,11 @@ title = "19 तुल्यनिन्दास्तुतिर्मौन�
 
 12.18 - 12.19 The absence of hate etc., towards foes, friends etc., has already been taught in the stanza beginning with, 'He who never hates any being' (11.13). What is now taught is that eanimity to be practised even when such persons mentioned above are present before one who is superior to those having a general eanimous temperament referred to earlier. Who has no 'home', namely, who is not attached to home, etc., as he possesses firmness of mind with regard to the self. Because of this, he is 'same even in honour and dishonour.' He who is devoted to Me and who is like this - he is dear to Me. Showing the superiority of Bhakti-Nistha over Atma-nistha, Sri Krsna now concludes in accordance with what is stated at the beginning of this chapter in Verse 2.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Unto praise and blame the same; silent; with anything satisfied; not home-tied; mind-steady; that man of Bhakti is dear to Me?'
+</details>
 </details>
 
 </div>
@@ -177,6 +182,11 @@ creature' (13), is being concluded:
 
 ॥12.19॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He for whom praise is equal to reproach, who being silent is satisfied with something or other, who without any fixed abode is of unshaken conclusions and full of devotion, that man is dear to Me.
+</details>
 </details>
 
 </div>
@@ -186,14 +196,18 @@ creature' (13), is being concluded:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥12.15 -- 12.20॥ यस्मादित्यादि मे प्रिया इत्यन्तम्। अनिकेतः -- इदमेव मया कर्तव्यम् इति यस्य नास्ति प्रतिज्ञा। यथाप्राप्तहेवाकितया सुखदुःखादिकमुपभुञ्ज्ञानः परमेश्वरविषयसमावेशितहृदयः सुखेनैव प्राप्नोति परमकैवल्यम् इति।  
-  
-॥ शिवम्॥
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 12.19 See Comment under 12.20
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तुल्यनिन्दास्तुतिर्मौनी संतुष्टो येन केनचित् ।  
+अनिकेतः स्थितमतिर्भक्तिमान् मे प्रियो नरः ॥ १९ ॥
 </details>
 </details>
 

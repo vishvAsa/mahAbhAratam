@@ -29,6 +29,11 @@ title_full = "028 द्रौपदीद्वारा प्रह्ला�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Draupadi continued, 'On this subject, the ancient story of the conversation between Prahlada and Vali, the son of Virochana, is quoted as an example.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -54,6 +59,11 @@ _द्रौपदी कहती है—_ महाराज! इस वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One day Vali asked his grand-father Prahlada, the chief of the Asuras and the Danavas, possessed of great wisdom and well-versed in the mysteries of the science of duty, saying, 'O sire, is forgiveness meritorious or might and energy such? I am puzzled as regards this; O sire, enlighten me who ask thee this! O thou conversant with all duties, tell me truly which of these is meritorious? I will strictly obey whatever thy command may be! Thus asked (by Vali), his wise grandfather, conversant with every conclusion, replied upon the whole subject unto his grand-son who had sought at his hands the resolution of his doubts. And Prahlada said, 'Know, O child, these two truths with certainty, viz., that might is not always meritorious and forgiveness also is not always meritorious!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुरेन्द्रं महाप्राज्ञं धर्माणामागतागमम् ।  
@@ -68,6 +78,11 @@ _द्रौपदी कहती है—_ महाराज! इस वि
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 आगतागमं प्राप्तरहस्यम् ॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्माणामागतागमम् इत्यत्र आ सम्यक् गतः अवगतः आगमः शास्त्रं येन तम् ।
 </details>
 </details>
 
@@ -104,6 +119,11 @@ _बलिने पूछा—_ तात! क्षमा और तेजम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that forgiveth always suffereth many evils.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रेयो यदत्र धर्मज्ञ ब्रूहि मे तदसंशयम्।  
@@ -128,6 +148,11 @@ _बलिने पूछा—_ तात! क्षमा और तेजम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Servants and strangers and enemies always disregard him. No creature ever bendeth down unto him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +179,11 @@ _बलिने पूछा—_ तात! क्षमा और तेजम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore it is, O child, that the learned applaud not a constant habit of forgiveness!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न श्रेयः सततं तेजो न नित्यं श्रेयसी क्षमा।  
@@ -175,6 +205,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The servants of an ever-forgiving person always disregard him, and contract numerous faults. These mean-minded men also seek to deprive him of his wealth. Vile souled servants also appropriate to themselves his vehicles and clothes and ornaments and apparel and beds and seats and food and drink and other articles of use.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +256,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 
 सेवकगण उसकी अवहेलना करके बहुत-से अपराध करते रहते हैं। इतना ही नहीं, वे मूर्ख भृत्यगण उसके धनको भी हड़प लेनेका हौसला रखते हैं॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तैजसी सामर्थ्यवती ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -232,6 +272,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They do not also at the command of their master, give unto others the things they are directed to give Nor do they even worship their master with that respect which is their master's due.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +303,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 
 अधिकृताः अन्नपानादिसंरक्षणे नियुक्ताः प्रदिष्टानि इदमस्मै देयमित्याज्ञापितानि ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पितामहः प्रह्लादः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -267,6 +317,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Disregard in this world is worse than death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +347,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O child, sons and servants and attendants and even strangers speak harsh words unto the man who always forgiveth. Persons, disregarding the man of an ever-forgiving temper, even desire his wife, and his wife also, becometh ready to act as she willeth. And servants also that are ever fond of pleasure, if they do not receive even slight punishments from their master, contract all sorts of vices, and the wicked ever injure such a master.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +393,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These and many other demerits attach to those that are ever-forgiving!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा च नित्यमुदिता यदि नाल्पमपीश्वरात्।  
@@ -358,6 +423,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Listen now, O son of Virochana, to the demerits of those that are never forgiving! The man of wrath who, surrounded by darkness, always inflicteth, by help of his own energy, various kinds of punishment on persons whether they deserve them or not, is necessarily separated from his friends in consequence of that energy of his.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च बहवो नित्यं दोषाः क्षमावताम्।  
@@ -377,6 +447,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such a man is hated by both relatives and strangers. Such a man, because he insulteth others, suffereth loss of wealth and reapeth disregard and sorrow and hatred and confusion and enemies. The man of wrath, in consequence of his ire, inflicteth punishments on men and obtaineth (in return) harsh words. He is divested of his prosperity soon and even of life, not to say, of friends and relatives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +477,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that putteth forth his might both upon his benefactor and his foe, is an object of alarm to the world, like a snake that hath taken shelter in a house, to the inmates thereof.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +598,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What prosperity can he have who is an object of alarm to the world? People always do him an injury when they find a hole. Therefore, should men never exhibit might in excess nor forgiveness on all occasions. One should put forth his might and show his forgiveness on proper occasions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मान्नात्युत्सृजेत् तेजो न च नित्यं मृदुर्भवेत्।  
@@ -537,6 +622,13 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that becometh forgiving at the proper time and harsh and mighty also at the proper time, obtaineth happiness both in this world and the other.
+
+"'I shall now indicate the occasions in detail of forgiveness, as laid down by the learned, and which should ever be observed by all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +675,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearken unto me as I speak!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वोपकारी यस्ते स्यादपराधे गरीयसि।  
@@ -598,6 +695,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 
 पूर्वेषां पूर्वकाले वा उपकारी उपकर्ता ॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उपकारेण तत्तस्य इत्यत्र अपराधिनः तत् कर्म ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -607,6 +709,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that hath done thee a service, even if he is guilty of a grave wrong unto thee, recollecting his former service, shouldst thou forgive that offender. Those also that have become offenders from ignorance and folly should be forgiven for learning and wisdom are not always easily attainable by man.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +746,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that having offended thee knowingly, plead ignorance should be punished, even if their offences be trivial. Such crooked men should never be pardoned. The first offence of every creature should be forgiven. The second offence, however, should be punished, even if it be trivial.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ चेद्‌ बुद्धिजं कृत्वा ब्रूयुस्ते तदबुद्धिजम्।  
@@ -649,6 +761,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 
 परंतु जो जान-बूझकर किये हुए अपराधको भी उसे कर लेनेके बाद अनजानमें किया हुआ बताते हों, उन उद्‌दण्ड पापियोंको थोड़े-से अपराधके लिये भी अवश्य दण्ड देना चाहिये॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अथ चेद्बुद्धिजम् इत्यत्र अथ बुद्धिजं कुर्युः, अबुद्धित इति प्राहुश्चैतेऽपि हन्तव्याः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -658,6 +775,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, however, a person commiteth an offence unwillingly, it hath been said that examining his plea well by a judicious enquiry, he should be pardoned.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +806,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Humility may vanquish might, humility may vanquish weakness. There is nothing that humility may not accomplish. Therefore, humility is truly fiercer (than it seemeth)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजानता भवेत् कश्चिदपराधः कृतो यदि।  
@@ -703,6 +830,13 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should act with reference to place and time, taking note of his own might or weakness. Nothing can succeed that hath been undertaken without reference to place and time. Therefore, do thou ever wait for place and time! Sometimes offenders should be forgiven from fear of the people. These have been declared to be times of forgiveness. And it hath been said that on occasions besides these, might should be put forth against transgressors.'
+
+"Draupadi continued, 'I, therefore, regard, O king, that the time hath come for thee to put forth thy might!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -783,6 +917,11 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto those Kurus the covetous sons of Dhritarashtra who injure us always, the present is not the time for forgiveness!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदहं तेजसः कालं तव मन्ये नराधिप।  
@@ -833,6 +972,11 @@ _(द्रौपदी कहती है—)_  नरेश्वर! धृ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee to put forth thy might. The humble and forgiving person is disregarded; while those that are fierce persecute others. He, indeed, is a king who hath recourse to both, each according to its time!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

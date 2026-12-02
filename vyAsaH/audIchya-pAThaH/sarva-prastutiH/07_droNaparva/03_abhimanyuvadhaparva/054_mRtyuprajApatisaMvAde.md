@@ -29,6 +29,11 @@ title_full = "054 मृत्युकी घोर तपस्या, ब्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'The helpless lady, suppressing her arrow within her own self, addressed, with joined hands, the Lord of the creation, bending with humility like a creeper.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनीय दुःखमबला आत्मन्येव प्रजापतिम्।  
@@ -58,6 +63,11 @@ _नारदजी कहते हैं—_ राजन्! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she said, O foremost of speakers, created by thee how shall I, being a female, do such a cruel and evil act knowing it to be cruel and evil? I fear unrighteousness greatly. O divine Lord, be inclined to grace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +117,11 @@ _मृत्युने कहा—_ वक्ताओंमें श्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sons and friends and brothers and sires and husbands are always dear; (if I kill them), they who will suffer these losses will seek to injure me. It is this that I fear. The tears that will fall from the eyes of woe-stricken and weeping persons, inspire me with fear, O Lord! I seek thy protection. O divine Being, O foremost of gods, I will not go to Yama's abode. O boon-giving one, I implore thee or thy grace, bowing my head and joining my palms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृपणानां हि रुदतां ये पतन्त्यश्रुबिन्दवः ॥ ४ ॥  
@@ -138,6 +153,11 @@ _मृत्युने कहा—_ वक्ताओंमें श्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O grandsire of the worlds, I solicit (the accomplishment of even) this wish at thy hands!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +195,11 @@ _मृत्युने कहा—_ वक्ताओंमें श्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire, with thy permission, to undergo ascetic penances, O Lord of created things!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इच्छेयं त्वत्प्रसादाद्धि तपस्तप्तुं प्रजेश्वर।  
@@ -194,6 +219,17 @@ _मृत्युने कहा—_ वक्ताओंमें श्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Grant me this boon, O divine Being, O great master! Permitted by thee, I will go to the excellent asylum of Dhenuka! Engaged in adoring Thyself, I will undergo the severest austerities there. I will not be able, O Lord of the gods, to take away the dear life-breaths of living creatures weeping in sorrow. Protect me from unrighteousness.' [^g7_7_52_1_n1]
+
+[^g7_7_52_1_n1]: The first line of 6 is read differently in the Bombay edition. The Bengal reading, however, seems to me to be preferable.
+
+"Brahma said, 'O Death, thou hast been intended for achieving the destruction of creatures. Go, destroy all creatures, thou needst have no scruples. Even this must be. It cannot be otherwise. Do but my behest. Nobody in the world will find any fault in thee.'
+
+"Narada continued, 'Thus addressed, that lady became very much affrighted.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +276,11 @@ _मृत्युने कहा—_ वक्ताओंमें श्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Looking at Brahma's face, she stood with joined hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृत्यो संकल्पितासि त्वं प्रजासंहारहेतुना।  
@@ -285,6 +326,11 @@ _ब्रह्माजीने कहा—_ मृत्यो! प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From desire of doing good to creatures, she did not set her heart upon their destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ताभवत् प्रीता प्राञ्जलिर्भगवन्मुखी ।  
@@ -324,6 +370,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The divine Brahma also, that Lord of the lord of all creatures, remained silent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +421,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And soon the Grandsire became gratified in his own self. And casting his eyes upon all the creation he smiled. And, thereupon, creatures continued to live as before i.e., unaffected by premature death. And upon that, invincible and illustrious Lord having shaken off his wrath, that damsel left the presence of that wise Deity. Leaving Brahma, without having agreed to destroy creatures, the damsel called Death speedily proceeded to the retreat called Dhenuka. Arrived there, she practised excellent and highly austere vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपसृत्याप्रतिश्रुत्य प्रजासंहरणं तदा ।  
@@ -396,6 +452,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she stood there on one leg for sixteen billions of years, and five times ten billions also, through pity for living creatures and from desire of doing them good, and all the time restraining her senses from their favourite objects.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +485,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And once again, O king she stood there on one leg for one and twenty times ten billions of years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्वेकेन पादेन पुनरन्यानि सप्त वै।  
@@ -444,6 +510,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then she wandered for ten times ten thousand billions of years with the creatures (of the earth), Next, repairing to the sacred Nanda that was full of cool and pure water, she passed in those waters eight thousand years. Observing rigid vows at Nanda, she cleansed herself of all her sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +543,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then she proceeded, first of all, to the sacred Kausiki, observant of vow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +578,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Living upon air and water only, she practised austerities there, Repairing then to Panchaganga and next to Vetasa, that cleansed damsel, by diverse kinds of especial austerities, emaciated her own body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चगङ्गासु सा पुण्या कन्या वेतसकेषु च।  
@@ -521,6 +602,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Going next to the Ganga and thence to the great Meru, she remained motionless like a stone, suspending her life-breath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -548,6 +634,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thence going to the top of Himavat, where the gods had performed their sacrifice (in days of yore), that amiable and auspicious girl remained for a billion of years standing on the toe only of her feet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनर्हिमवतो मूर्ध्नि यत्र देवाः पुरायजन्।  
@@ -567,6 +658,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wending then to Pushkara, and Gokarna, and Naimisha, and Malaya, she emaciated her body, practising austerities agreeable to her heart. Without acknowledging any other god, with steady devotion to the Grandsire, she lived and gratified the Grandsire in every way. Then the unchangeable Creator of the worlds, gratified said unto her, with a softened and delighted heart. 'O Death, why dost thou undergo ascetic austerities so severe?' Thus addressed, Death said unto the divine Grandsire, 'Creatures, O Lord, are living in health. They do not injure one another even by words. I shall not be able to slay them. O Lord, I desire even this boon at thy hands. I fear sin, and it is for this that I am engaged in ascetic austerities. O blessed one, undertake to remove for ever my fears. I am a woman, in distress, and without fault. I beg thee, be thou protector. Unto her the divine Brahman acquainted with the past, the present and the future, said, 'Thou shalt commit no sin, O Death, by slaying these creatures. My words can never be futile., O amiable one! Therefore, O auspicious damsel, slay these creatures of four kinds. Eternal virtue shall always be thine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +750,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Regent of the world, viz., Yama, and the diverse disease shall become thy helpmates.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं हन्यां प्रजा देव स्वस्थाश्चाक्रोशतीस्तथा।  
@@ -720,6 +821,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I myself and all the gods will grant thee boons, so that, freed from sin and perfectly cleansed, thou mayst even acquire glory.' Thus addressed, O monarch, that lady, joining her hands, once more said these words, seeking her grace by bowing down unto him with her head, If, O Lord, this is not to be without me, then thy command I place upon my head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मो नास्ति ते मृत्यो संहरन्त्या इमाः प्रजाः।  
@@ -739,6 +845,15 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen, however, to what I say, Let covetousness, wrath, malice, jealousy, quarrel, folly and shamelessness, and other stern passions tear the bodies of all embodied creatures.' [^g7_7_52_3_n1]
+
+[^g7_7_52_3_n1]: Both the Bengal and Bombay editions, in the first line of 12, read prita, i.e., gratified. There can be no doubt, however, that the correct reading is Bhita, i.e., affrighted, as I have put it. I find that some of the Bengali translators have also made this correction.
+
+"Brahman said, 'It will be, O Death, as thou sayest. Meanwhile, slay creatures duly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -760,6 +875,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sin shall not be thine, nor shall I seek to injure thee, O auspicious one. Those tear-drops of thine that are in my hands, even they will become diseases, springing from living creatures themselves. They will kill men; and if men are killed, sin shall not be thine. Therefore, do not fear, Indeed, sin shall not be thine. Devoted to righteousness, and observant of thy duty, thou shalt sway (all creatures). Therefore, take thou always the fives of these living creatures. Casting off both desire and wrath, take thou the life of all living creatures. Even thus will eternal virtue be thine. Sin will stay those that are of wicked behaviour. By doing my bidding cleanse thyself. It will be thine to sink them in their sins that are wicked.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -840,6 +960,11 @@ _नारदजी कहते हैं—_ राजन्! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, cast off both desire and wrath, and kill these creatures endued with life.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोभः क्रोधोऽभ्यसूयेर्ष्या द्रोहो मोहश्च देहिनाम् ॥ ३८ ॥  
@@ -906,6 +1031,11 @@ _ब्रह्माजीने कहा—_ मृत्यो! ऐसा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada continued, 'That damsel, seeing that she was (persistently) called by the name of Death, feared (to act otherwise). And in terror also of Brahma's curse, she said, 'Yes!' Unable to do otherwise, she began, casting off desire and wrath, to take the lives of living creatures when the time came (for their dissolution). It is only living creatures that die. Diseases spring from living creatures themselves. Disease is the abnormal condition of creatures. They are pained by it. Therefore, indulge not in fruitless grief for creatures after they are dead. The senses, upon the death of creatures, go with the latter (to the other world), and achieving their (respective) functions, once more come back (with creatures when the latter are reborn). Thus all creatures, O lion among beings, the very gods included going, thither, have to act, like mortals. The wind, that is awful, of terrible roars and great strength, omnipresent and endued with infinite energy, it is the wind that will rive the bodies of living creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यान्यश्रुबिन्दूनि करे ममासं-  
@@ -960,6 +1090,11 @@ _ब्रह्माजीने कहा—_ मृत्यो! ऐसा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It will, in this matter put forth no active energy, nor will it suspend its functions; (but do this naturally).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां वै प्राणिनां कामरोषौ  
@@ -1013,6 +1148,11 @@ _ब्रह्माजीने कहा—_ मृत्यो! ऐसा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even all the gods have the appellation of mortals attached to them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा वै भीता मृत्युसंज्ञोपदेशा-  
@@ -1036,6 +1176,11 @@ _नारदजी कहते हैं—_ राजन्! वह मृत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O lion among kings, do not grieve for thy son!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1066,6 +1211,11 @@ _नारदजी कहते हैं—_ राजन्! वह मृत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Repairing to heaven, the son of thy body is passing his days in perpetual happiness, having obtained those delightful regions that are for heroes. Casting off all sorrows, he hath attained to the companionship of the righteous. Death hath been ordained by the Creator himself for all creatures! When their hour comes, creatures are destroyed duly. The death of creatures arises from the creatures themselves. Creatures kill themselves. Death doth not kill any one, armed with her bludgeon!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे देवाः प्राणिभिः प्रायणान्ते  
@@ -1094,6 +1244,11 @@ _नारदजी कहते हैं—_ राजन्! वह मृत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, they that are wise, truly knowing death to be inevitable, because ordained by Brahma himself, never grieve for creatures that are dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1165,6 +1320,13 @@ _नारदजी कहते हैं—_ राजन्! वह मृत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowing this death to be ordained by the Supreme God, cast off, without delay; thy grief for thy dead son!' [^g7_7_52_5_n1]
+
+[^g7_7_52_5_n1]: Devas, in the first line of 46, means the senses, Vrittas, as explained by Nilakantha, means Vritavantus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यक्त्वा दुःखं संगतः पुण्यकृद्भि-  
@@ -1230,6 +1392,11 @@ _नारदजी कहते हैं—_ राजन्! वह मृत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa continued, 'Hearing these words of grave import spoken by Narada, king Akampana, addressing his friend, said, 'O illustrious one, O foremost of Rishi, my grief is gone, and I am contented.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वार्थवद् वाक्यं नारदेन प्रकाशितम्।  
@@ -1249,6 +1416,11 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing this history from thee, I am grateful to thee and I worship thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1270,6 +1442,11 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That foremost of superior Rishi, that celestial ascetic of immeasurable soul, thus addressed by the king, proceeded to the woods of Nandava. The frequent recital of this history for the hearing of others, as also the frequent hearing of this history, is regarded as cleansing, leading to fame and heaven and worthy of approbation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथोक्तो नारदस्तेन राज्ञा ऋषिवरोत्तमः।  
@@ -1289,6 +1466,11 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It enhanceth besides, the period of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1310,6 +1492,11 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having listened to this instructive story, cast off thy grief, O Yudhishthira, reflecting besides or, the duties of a Kshatriya and the high state (of blessedness) attainable by heroes. Abhimanyu, that mighty car-warrior, endued with mighty energy, having slain (numerous) foes before the gaze of all bowmen, hath attained to heaven. The great bowman, that mighty car-warrior, struggling on the field, hath fallen in the battle struck with sword and mace and dart, and bow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1369,6 +1556,13 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sprung from Soma, he hath disappeared in the lunar essence, cleansed of all his impurities. Therefore, O son of Pandu, mustering all thy fortitude. thyself with thy brothers, without allowing your senses to be stupefied speedily set out, inflamed with rage, for battle.'" [^g7_7_52_6_n1]
+
+[^g7_7_52_6_n1]: Verse 55, as occuring in both the Bengal and the Bombay text, requires corrections, 55 is incomplete. For the words tada Raja, therefore, I read Sokam tyaja, as suggested by K. P. Singha. Then the Visarga after Yudhishthira must be dropped to make it a vocative. Similarly, Pandavas in 58 should be Pandava, a vocative and not a nominative upakramat should be upakrama. The last two corrections are made in the Bombay text. The fact, is, are 55 to 58 the words of Vyasa, or of Sanjaya? Evidently, it is Vyasa that speaks, and, hence the necessity of the corrections noted.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -30,6 +30,13 @@ title_full = "184 निद्रासे व्याकुल हुए उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Drona-vadha Parva)
+
+"Sanjaya said, 'Thus addressed by Vyasa, the heroic king Yudhishthira the just refrained, O bull of Bharata's race, from himself seeking to slay Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यासेनैवमथोक्तस्तु धर्मराजो युधिष्ठिरः ।  
@@ -54,6 +61,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence, however of the slaughter of Ghatotkacha by the Suta's son that night, the king became filled with grief and anger. Beholding thy vast host held in check by Bhima, Yudhishthira, addressing Dhrishtadyumna, said, 'Resist the Pot-born!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +107,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O scorcher of foes, thou hadst, clad in mail, and armed with bow and arrows and scimitar, sprung from fire, for the destruction of Drona! Cheerfully rush thou to battle, thou needst have no fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि द्रोणविनाशाय समुत्पन्नो हुताशनात्।  
@@ -115,6 +132,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let also Janamejaya and Sikhandin and Durmukha's son and Yasodhara, rush in wrath against the Pot-born on every side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +166,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let Nakula and Sahadeva and the sons of Draupadi and the Prabhadrakas, and Drupada and Virata with their sons and brothers, and Satyaki and the Kaikeyas and the Pandavas and Dhananjaya, rush with speed against Bharadwaja's son, from desire of slaying him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +228,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let also all our car-warriors and all the elephants and horses we have, and all our foot-soldiers, overthrow the mighty car-warrior Drona in battle.' Thus ordered by the illustrious son of Pandu, all of them rushed impetuously against the Pot-born from desire of slaughtering him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथाऽऽज्ञप्तास्तु ते सर्वे पाण्डवेन महात्मना ॥ ९ ॥  
@@ -226,6 +258,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drona, however, that foremost of all wielders of arms, received in battle all those Pandava warriors thus rushing towards him suddenly with great force and perseverance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +290,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king Duryodhana, desiring to protect Drona's life, rushed, filled with wrath, against the Pandavas, with great force and perseverance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजा सर्वोद्योगेन पाण्डवान् ॥ ११ ॥  
@@ -279,6 +321,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then commenced the battle between the Kurus and the Pandavas who roared at each other. The animals of both hosts as also the warriors were all tired.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते युद्धं श्रान्तवाहनसैनिकम् ॥ १२ ॥  
@@ -304,6 +351,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The great car-warriors also, O king, with eyes closing in sleep and worn out with exertion in battle, knew not what to do. That night of nine hours, so terrible and awful and so destructive of creatures, appeared to them to be everything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +409,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While they were being thus slain and mangled by one another, and while sleep sat heavy on their eyes, it became midnight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यतां च तथा तेषां क्षतानां च विशेषतः ॥ १५ ॥  
@@ -382,6 +439,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the Kshatriyas became cheerless. Thy troops, as also those of the toe, had no more weapons and arrows. Passing the time thus (most of), the warriors (of both armies) endued with modesty and energy and observant of the duties of their order, din not abandon their divisions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +471,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others, blind with sleep, abandoning their weapons, laid themselves down.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तदापारयन्तश्च ह्रीमन्तश्च विशेषतः ॥ १७ ॥  
@@ -434,6 +501,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some laid themselves down on the backs of elephants, some on cars, and some on horseback, O Bharata!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +559,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blind with sleep, they became perfectly motionless, O king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +654,13 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Other warriors (that were yet awake) in that battle, despatched these to Yama's abode. Others, deprived of their senses, and dreaming in sleep, slew themselves, that is, their own comrades, as also foes. Indeed, these fought in that dreadful battle, uttering various exclamations.
+
+Many warriors, O monarch, of our army, desirous of continuing the fight with the foe, stood with eyes drowsy with sleep. Some brave warriors, during that terrible hour of darkness, though blind with sleep, yet gliding along the field, slew one another in that battle. Many amongst the foe, entirely stupefied by slumber, were slain without their being conscious (of the strokes that launched them into eternity). Beholding this condition of the soldiers, O bull among men, Vibhatsu in a very loud voice, said these words: all of you, with your animals, are worn out with exertion and blind with sleep. Ye warriors, ye are enveloped in darkness and with dust. Therefore, if ye like, ye may rest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामेतादृशीं चेष्टां विज्ञाय पुरुषर्षभः।  
@@ -599,6 +683,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, here, on the field of battle close your eyes for a while.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रान्ता भवन्तो निद्रान्धाः सर्व एव सवाहनाः।  
@@ -620,6 +709,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then when the moon will rise, ye Kurus and Pandavas, ye may again, having slept and taken rest, encounter each other for the sake of heaven.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +755,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of the virtuous Arjuna, the virtuous warriors (of the Kuru army) assented to the suggestion, and addressing one another, loudly said, 'O Karna, O Karna, O king Duryodhana, abstain from the fight. The Pandava host hath ceased to strike us.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चुक्रुशुः कर्ण कर्णेति तथा दुर्योधनेति च।  
@@ -680,6 +779,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then at those words of Phalguna, uttered loudly by him, the Pandava army as also thine, O Bharata, abstained from battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -701,6 +805,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, these noble words of Partha were highly applauded by the gods, the high-souled Rishis, and all the gladdened soldiers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामस्य वाचं देवाश्च ऋषयश्च महात्मनः।  
@@ -720,6 +829,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Applauding those kind words, O Bharata, all the troops, O king, worn out with exertion, laid -themselves down for sleep, O bull of Bharata's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -741,6 +855,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that army of thine, O Bharata, happy at the prospect of rest and sleep, sincerely blessed Arjuna saying, 'In thee are the Vedas as also all weapons! In thee are intelligence and prowess!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु सम्प्राप्य विश्रामं ध्वजिनी तव भारत।  
@@ -761,6 +880,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In thee, O mighty armed one, are righteousness and compassion for all creatures, O sinless one!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयि वेदास्तथास्त्राणि त्वयि बुद्धिपराक्रमौ।  
@@ -780,6 +904,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And since we have been comforted by thee, we wish thy good, O Partha! Let prosperity be to thee! Soon do thou get, O hero, those objects that are dear to thy heart!' Blessing him thus, O tiger among men, those great car-warriors, overcome with sleep, became silent, O monarch! Some laid themselves down on horseback, some on the car-boxes, some on the necks of elephants, and some on the bare ground. Many men, with their weapons and maces and swords and battle axes and lances and with their armours on, laid themselves down for sleep, apart from one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +951,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Elephants, heavy with sleep, made the earth cool with the breath of their nostrils, that passed through their snake-like trunks spotted with dust.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -871,6 +1005,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the elephants, as they breathed on the ground, looked beautiful like hills scattered (on the field of battle) over whose breasts hissed gigantic snakes. Steeds, in trappings of gold and with manes mingling with their yokes, stamping their hoofs made even grounds uneven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुप्ताः शुशुभिरे तत्र निःश्वसन्तो महीतले।  
@@ -890,6 +1029,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus every one, O king, slept there with the animal he rode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -911,6 +1055,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus steeds and elephants and warriors, O bull of Bharata's race, very much worn out with exertion, slept, abstaining from battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -940,6 +1089,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That slumbering host, deprived of sense and sunk in sleep, then looked like a wonderful picture drawn on canvas by skilful artists.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् तथा निद्रया भग्नमबोधं प्रास्वपद् भृशम्।  
@@ -968,6 +1122,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those Kshatriyas, decked in ear-rings and endued with youth, with limbs mangled by shafts, and immersed in sleep, having laid themselves down on the coronal globes of elephants, looked as if they were lying on the deep bosom of beautiful ladies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते क्षत्रियाः कुण्डलिनो युवानः  
@@ -990,6 +1149,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the moon, that delighter of eye and lord of lilies, of hue white as the checks of a. beautiful lady, rose, adorning the direction presided over by Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुमुदनाथेन कामिनीगण्डपाण्डुना ।  
@@ -1011,6 +1175,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, like a lion of the Udaya hills, with rays constituting his manes of brilliant yellow, he issued out of his cave in the east, tearing to pieces the thick gloom of night resembling an extensive herd of elephants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1035,6 +1204,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That lover of all assemblage of lilies (in the world), bright as the body of Mahadeva's excellent bull, full-arched and radiant as Karna's bow, and delightful and charming as the smile on the lips of a bashful bride, bloomed in the firmament.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1084,6 +1258,13 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon, however, that divine lord having the hare for his mark showed himself shedding brighter rays around. Indeed, the moon, after this seemed to gradually emit a bright halo of far-reaching light that resembled the splendour of gold.
+
+Then the rays of that luminary, dispelling the darkness by their splendour, slowly spread themselves over all the quarters, the welkin, and the earth. Soon, therefore, the world became illuminated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरुणस्य तु तस्यानु जातरूपसमप्रभम्।  
@@ -1103,6 +1284,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The unspeakable darkness that had hidden everything quickly fled away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1150,6 +1336,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the world was thus illuminated into almost daylight by the moon, amongst the creatures that wander at night, some continued to roam about and some abstained. That host, O king, awakened by the rays of the sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिप्रकाशिते लोके दिवाभूते निशाकरे।  
@@ -1189,6 +1380,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, that sea of troops was awakened by the rays of the moon bloomed (into life) like an assemblage of lotuses expanded by the rays of the sun. Indeed, that sea of troops was awakened by the risen moon like the ocean swelling up in agitated surges at the rise of that luminary. Then, O king, the battle once more commenced on earth, for the destruction of the earth's population, between men that desired to attain to heaven.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

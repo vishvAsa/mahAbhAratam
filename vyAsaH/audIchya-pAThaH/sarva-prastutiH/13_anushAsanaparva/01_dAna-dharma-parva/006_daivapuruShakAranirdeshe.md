@@ -65,6 +65,13 @@ _युधिष्ठिरने पूछा—_ सम्पूर्ण श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Tell me, O learned sire that art versed in all the scriptures, of Exertion and Destiny which is the most powerful?'
+
+"Bhishma said, 'This ancient story of the conversation of Vasishtha and Brahma, O Yudhishthira, is an illustration in point.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -84,6 +91,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In olden times the adorable Vasishtha enquired of Brahma as to which among these two, viz., the Karma of a creature acquired in this life, or that acquired in previous lives (and called Destiny), is the more potent in shaping his life. Then, O king, the great god Brahma, who had sprung from the primeval lotus, answered him in these exquisite and well-reasoned words, full of meaning.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +144,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Brahma said, 'Nothing comes into existence without seed. Without seed, fruits do not grow. From seeds spring other seeds. Hence are fruits known to be generated from seeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (बीजतो ह्यङ्‌कुरोत्पत्तिरङ्‌कुरात् पर्णसम्भवः ।  
@@ -153,6 +170,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Good or bad as the seed is that the husbandman soweth in his field, good or bad are the fruits that he reaps. As, unsown with seed, the soil, though tilled, becomes fruitless, so, without individual Exertion, Destiny is of no avail.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +233,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One's own acts are like the soil, and Destiny (or the sum of one's acts in previous births) is compared to the seed. From the union of the soil and the seed doth the harvest grow. It is observed every day in the world that the doer reaps the fruit of his good and evil deeds; that happiness results from good deeds, and pain from evil ones; that acts, when done, always fructify; and that, if not done, no fruit arises.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा बीजं विना क्षेत्रमुप्तं भवति निष्फलम्।  
@@ -261,6 +288,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A man of (good) acts acquires merits with good fortune, while an idler falls away from his estate, and reaps evil like the infusion of alkaline matter injected into a wound. By devoted application, one acquires beauty, fortune, and riches of various kinds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणः फलनिर्वृत्तिं स्वयमश्नाति कारकः।  
@@ -306,6 +338,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Everything can be secured by Exertion: but nothing can be gained through Destiny alone, by a man that is wanting in personal Exertion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृती सर्वत्र लभते प्रतिष्ठां भाग्यसंयुताम्।  
@@ -325,6 +362,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even so does one attain to heaven, and all the objects of enjoyment, as also the fulfilment of one's heart's desires by well-directed individual Exertion. Al!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +413,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+the luminous bodies in the firmament, all the deities, the Nagas, and the Rakshasas, as also the Sun and the Moon and the Winds, have attained to their high status by evolution from man's status, through dint of their own action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्योतींषि त्रिदशा नागा यक्षाश्चन्द्रार्कमारुताः।  
@@ -402,6 +449,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Riches, friends, prosperity descending from generation to generation, as also the graces of life, are difficult of attainment by those that are wanting in Exertion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थो वा मित्रवर्गो वा ऐश्वर्यं वा कुलान्वितम्।  
@@ -427,6 +479,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmana attains to prosperity by holy living, the Kshatriya by prowess, the Vaisya by manly exertion, and the Sudra by service. Riches and other objects of enjoyment do not follow the stingy, nor the impotent, nor the idler.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +536,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nor are these ever attained by the man that is not active or manly or devoted to the exercise of religious austerities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन लोकास्त्रयः सृष्टा दैत्याः सर्वाश्च देवताः।  
@@ -503,6 +565,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even he, the adorable Vishnu, who created the three worlds with the Daityas and all the gods, even He is engaged in austere penances in the bosom of the deep. If one's Karma bore no fruit, then all actions would become fruitless, and relying on Destiny men would become idlers. He who, without pursuing the human modes of action, follows Destiny only, acts in vain, like unto the woman that has an impotent husband. In this world the apprehension that accrues from performance of good or evil actions is not so great if Destiny be unfavourable as one's apprehension of the same in the other world if Exertion be wanting while here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +621,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Man's powers, if properly exerted, only follow his Destiny, but Destiny alone is incapable of conferring any good where Exertion is wanting. When it is seen that even in the celestial regions, the position of the deities themselves is unstable, how would the deities maintain their own position or that of others without proper Karma?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तथा मानुषे लोके भयमस्ति शुभाशुभे।  
@@ -585,6 +657,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The deities do not always approve of the good deeds of others in this world, for, apprehending their own overthrow, they try to thwart the acts of others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतः पुरुषकारस्तु दैवमेवानुवर्तते ।  
@@ -609,6 +686,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is a constant rivalry between the deities and the Rishis, and if they all have to go through their Karma, still it can never be averted that there is no such thing as Destiny, for it is the latter that initiates all Karma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -666,6 +748,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How does Karma originate, if Destiny form the prime spring of human action? (The answer is) that by this means, an accretion of many virtues is made even in the celestial regions. One's own self is one's friend and one's enemy too, as also the witness of one's good and evil deeds. Good and evil manifest themselves through Karma. Good and evil acts do not give adequate results. Righteousness is the refuge of the gods, and by righteousness is everything attained.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषीणां देवतानां च सदा भवति विग्रहः।  
@@ -690,6 +777,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Destiny thwarts not the man that has attained to virtue and righteousness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -791,6 +883,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In olden times, Yayati, falling from his high estate in heaven descended on the Earth but was again restored to the celestial regions by the good deeds of his virtuous grandsons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा ययातिर्विभ्रष्टश्च्यावितः पतितः क्षितौ।  
@@ -816,6 +913,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The royal sage Pururavas, celebrated as the descendant of Ila, attained to heaven through the intercession of the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरूरवाश्च राजर्षिर्द्विजैरभिहितः पुरा ।  
@@ -835,6 +937,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saudasa, the king of Kosala, though dignified by the performance of Aswamedha and other sacrifices, obtained the status of a man-eating Rakshasa, through the curse of a great Rishi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -861,6 +968,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Aswatthaman and Rama, though both warriors and sons of Munis, failed to attain to heaven by reason of their own actions in this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थामा च रामश्च मुनिपुत्रौ धनुर्धरौ।  
@@ -880,6 +992,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vasu, though he performed a hundred sacrifices like a second Vasava, was sent to the nethermost regions, for making a single false statement.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +1023,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vali, the son of Virochana, righteously bound by his promise, was consigned to the regions under the Earth, by the prowess of Vishnu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलिर्वैरोचनिर्बद्धो धर्मपाशेन दैवतैः ।  
@@ -925,6 +1047,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Was not Janamejaya, who followed the foot-prints of Sakra, checked and put down by the gods for killing a Brahmana woman?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -950,6 +1077,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Was not the regenerate Rishi Vaisampayana too, who slew a Brahmana in ignorance, and was polluted by the slaughter of a child, put down by the gods? In olden times the royal sage Nriga became transmuted into a lizard.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -977,6 +1109,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He had made gifts of kine unto the Brahmanas at his great sacrifice, but this availed him not.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोप्रदानेन मिथ्या च ब्राह्मणेभ्यो महामखे।  
@@ -1001,6 +1138,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The royal sage Dhundhumara was overwhelmed with decrepitude even while engaged in performing his sacrifices, and foregoing all the merits thereof, he fell asleep at Girivraja.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1027,6 +1169,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandavas too regained their lost kingdom, of which they had been deprived by the powerful sons of Dhritarashtra, not through the intercession of the fates, but by recourse to their own valour. Do the Munis of rigid vows, and devoted to the practice of austere penances, denounce their curses with the aid of any supernatural power or by the exercise of their own puissance attained by individual acts? All the good which is attained with difficulty in this world is possessed by the wicked, is soon lost to them. Destiny does not help the man that is steeped in spiritual ignorance and avarice. Even as a fire of small proportions, when fanned by the wind, becomes of mighty power, so does Destiny, when joined with individual Exertion, increase greatly (in potentiality). As with the diminution of oil in the lamp its light is extinguished so does the influence of Destiny is lost if one's acts stop. Having obtained vast wealth, and women and all the enjoyments of this world, the man, without action is unable to enjoy them long, but the high-souled man, who is even diligent, is able to find riches buried deep in the Earth and watched over by the fates. The good man who is prodigal (in religious charities and sacrifices) is sought by the gods for his good conduct, the celestial world being better than the world of men, but the house of the miser though abounding in wealth is looked upon by the gods as the house of dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवानां हृतं राज्यं धार्तराष्ट्रैर्महाबलैः।  
@@ -1051,6 +1198,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man that does not exert himself is never contented in this world nor can Destiny alter the course of a man that has gone wrong.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1107,6 +1259,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So there is no authority inherent in Destiny.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1167,6 +1324,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the pupil follows one's own individual perception, so the Destiny follows Exertion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपुलमपि धनौघं प्राप्य भोगान् स्त्रियो वा  
@@ -1225,6 +1387,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The affairs in which one's own Exertion is put forth, there only Destiny shows its hand. O best of Munis, I have thus described all the merits of individual Exertion, after having always known them in their true significance with the aid of my yogic insight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च फलति विकर्मा जीवलोके न दैवं  
@@ -1259,6 +1426,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By the influence of Destiny, and by putting forth individual Exertion, do men attain to heaven. The combined aid of Destiny and Exertion, becomes efficacious.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

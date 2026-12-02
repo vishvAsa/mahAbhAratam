@@ -33,6 +33,13 @@ title_full = "043 तक्षकका धन देकर काश्यप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'And Takshaka, after this, answered, 'If, indeed, thou art able to cure any creature bitten by me, then, O Kasyapa, revive thou this tree bit by me. O best of Brahmanas, I burn this banian in thy sight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि दष्टं मयेह त्वं शक्तः किंचिच्चिकित्सितुम्।  
@@ -57,6 +64,11 @@ _तक्षक बोला—_ काश्यप! यदि इस जगत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Try thy best and show me that skill in mantras of which thou hast spoken.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +109,12 @@ _काश्यपने कहा—_ नागराज! यदि तुम�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 दश दंशं कुरु ॥३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दश नागेन्द्र इत्यत्र वृक्षं दश दशनं कुर्वित्यर्थः ।  
+फलपत्रोदकं गृह्य इत्यत्र फ(लं)ले स्वयं सूक्ष्मजन्तुरूपेण अन्तः प्रविश्य तदेव फलं पत्रं उदकं च मुनिरूपान् तान् भुजङ्गमान् गृह्य ग्राहयित्वा प्राहिणोदिति शेषं पूरयित्वा योजनीयम् । अन्यथा फलान्तस्तक्षकप्रवेशस्य अनुक्त्या उपरितनकथा निर्मूला स्यात् ।
 </details>
 </details>
 
@@ -152,6 +170,15 @@ _उग्रश्रवाजी कहते हैं—_ महात्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And Kasyapa said, If thou art so minded, bite thou then, O king of snakes, this tree. O snake, I shall revive it, though bit by thee.
+
+"Sauti continued, 'That king of snakes, thus addressed by the illustrious Kasyapa, bit then that banian tree. And that tree, bit by the illustrious snake, and penetrated by the poison of the serpent, blazed up all around. And having burnt the banian so, the snake then spake again unto Kasyapa, saying, 'O first of Brahmanas, try thy best and revive this lord of the forest.'
+
+"Sauti continued, 'The tree was reduced to ashes by the poison of that king of snakes. But taking up those ashes, Kasyapa spoke these words. 'O king of snakes, behold the power of my knowledge as applied to this lord of the forest!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +236,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O snake, under thy very nose I shall revive it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्याबलं पन्नगेन्द्र पश्य मेऽद्य वनस्पतौ।  
@@ -228,6 +260,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then that best of Brahmanas, the illustrious and learned Kasyapa, revived, by his vidya, that tree which had been reduced to a heap of ashes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +286,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And first he created the sprout, then he furnished it with two leaves, and then he made the stem, and then the branches, and then the full-grown tree with leaves and all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्‌कुरं कृतवांस्तत्र ततः पर्णद्वयान्वितम्।  
@@ -268,6 +310,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Takshaka, seeing the tree revived by the illustrious Kasyapa, said unto him, 'It is not wonderful in thee that thou shouldst destroy my poison or that of any one else like myself. O thou whose wealth is asceticism, desirous of what wealth, goest thou thither? The reward thou hopest to have from that best of monarchs, even I will give thee, however difficult it may be to obtain it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +361,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Decked with fame as thou art, thy success may be doubtful on that king affected by a Brahmana's curse and whose span of life itself hath been shortened.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तेऽभिलषितं प्राप्तुं फलं तस्मान्नृपोत्तमात्।  
@@ -344,6 +396,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that case, this blazing fame of thine that hath overspread the three worlds will disappear like the Sun when deprived of his splendour (on the occasion of the eclipse).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +542,17 @@ _उग्रश्रवाजी कहते हैं—_ तक्षकक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Kasyapa said, 'I go there for wealth, give it unto me, O snake, so that taking thy gold. I may return.' Takshaka replied, 'O best of regenerate ones, even I will give thee more than what thou expectest from that king. Therefore do not go.'
+
+"Sauti continued, 'That best of Brahmanas, Kasyapa, of great prowess and intelligence, hearing those words of Takshaka, sat in yoga meditation over the king. And that foremost of Munis, viz., Kasyapa, of great prowess and gifted with spiritual knowledge, ascertaining that the period of life of that king of the Pandava race had really run out, returned, receiving from Takshaka as much wealth as he desired.
+
+"And upon the illustrious Kasyapa's retracing his steps, Takshaka at the proper time speedily entered the city of Hastinapura. And on his way he heard that the king was living very cautiously, protected by means of poison-neutralising mantras and medicines.'
+
+"Sauti continued, 'The snake thereupon reflected thus, 'The monarch must be deceived by me with power of illusion. But what must be the means?' Then Takshaka sent to the king some snakes in the guise of ascetics taking with them fruits, kusa grass, and water (as presents). And Takshaka, addressing them, said, 'Go ye all to the king, on the pretext of pressing business, without any sign of impatience, as if to make the monarch only accept the fruits and flowers and water (that ye shall carry as presents unto him).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यज्ञानः स तेजस्वी ज्ञात्वा तं नृपतिं तदा।  
@@ -532,6 +600,11 @@ _उग्रश्रवाजी कहते हैं—_ तक्षकक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'Those snakes, thus commanded by Takshaka, acted accordingly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चिन्तयामास तदा मायायोगेन पार्थिवः ॥ २२ ॥  
@@ -573,6 +646,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they took to the king, Kusa grass and water, and fruits. And that foremost of kings, of great prowess, accepted those offerings. And after their business was finished, he said upto them, 'Retire.' Then after those snakes disguised as ascetics had gone away, the king addressed his ministers and friends, saying, 'Eat ye, with me, all these fruits of excellent taste brought by the ascetics.' Impelled by Fate and the words of the Rishi, the king, with his ministers, felt the desire of eating those fruits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छध्वं यूयमव्यग्रा राजानं कार्यवत्तया ॥ २४ ॥  
@@ -603,6 +681,11 @@ _तक्षकने कहा—_ तुमलोग कार्यकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The particular fruit, within which Takshaka had entered, was taken by the king himself for eating. And when he was eating it, there appeared, O Saunaka, an ugly insect out of it, of shape scarcely discernible, of eyes black, and of coppery colour. And that foremost of kings, taking that insect, addressed his councillors, saying, 'The sun is setting; today I have no more tear from poison. Therefore, let this insect become Takshaka and bite me, so that my sinful act may be expiated and the words of the ascetic rendered true.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +748,11 @@ _उग्रश्रवाजी कहते हैं—_ तक्षकक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those councillors also, impelled by Fate, approved of that speech.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा तेषां च कार्याणि गम्यतामित्युवाच तान्।  
@@ -721,6 +809,11 @@ _उग्रश्रवाजी कहते हैं—_ तक्षकक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then the monarch smiled, losing his senses, his hour having come.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भक्षयतस्तस्य फलात् कृमिरभूदणुः।  
@@ -766,6 +859,11 @@ _उग्रश्रवाजी कहते हैं—_ तक्षकक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he quickly placed that insect on his neck.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यवागस्तु स मुनिः कृमिर्मां दशतामयम्।  
@@ -781,6 +879,11 @@ _उग्रश्रवाजी कहते हैं—_ तक्षकक
 
 परिहृतं परिहारः ब्राह्मणावमाननादोषस्य भवेत् ॥३३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तथा परिहृतं भवेत् इत्यत्र तथा तेन प्रकारेण ऋषिवाक्यमिति शेषः । परिहृतं भवतु अस्यैव जन्तोस्तक्षकनाम्नि दत्ते अनेन दंशने च कृते ‘तक्षको द शतु’ इति वाक्यस्यैबमपि परिहारः स्यात् । एवञ्च ऋषिवाक्यमपि सत्यं भवेत्, मम मरणं च न स्यादिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -795,6 +898,11 @@ _उग्रश्रवाजी कहते हैं—_ तक्षकक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as the king was smiling, Takshaka, who had (in the form of that insect) come out of the fruit that had been offered to the king, coiled himself round the neck of the monarch. And quickly coiling round the king's neck and uttering a tremendous roar, Takshaka, that lord of snakes, bit that protector of the earth.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

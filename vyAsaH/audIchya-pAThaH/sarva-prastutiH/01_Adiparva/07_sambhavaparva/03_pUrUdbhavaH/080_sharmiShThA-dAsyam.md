@@ -33,6 +33,11 @@ title_full = "080 शुक्राचार्यका वृषपर्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः काव्यो भृगुश्रेष्ठः समन्युरुपगम्य ह।  
@@ -68,6 +73,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘राजन्! जो अधर्म किया जाता है, उसका फल तुरंत नहीं मिलता। जैसे गायकी सेवा करनेपर धीरे-धीरे कुछ कालके बाद वह ब्याती और दूध देती है अथवा धरतीको जोत-बोकर बीज डालनेसे कुछ कालके बाद पौधा उगता और यथासमय फल देता है, उसी प्रकार किया जानेवाला अधर्म धीरे-धीरे कर्ताकी जड़ काट देता है॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सद्यः फलति गौरिव इत्यत्र गौरिव दुरुक्तिरिव । यथा दुरुक्तिः सद्यः फलति एवमधर्मः सद्यो न फलतीति व्यतिरेकदृष्टान्तः । यद्वा गौरिव धृष्टिरिव । यथा धृष्टिः शनैरेव फलति तथा अधर्मोऽपि शनैः फलतीत्यन्वयदृष्टान्तो वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -99,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 पुत्रेष्विति । ननु पितृकृतं पुत्रेण भुज्यते चेच्छास्त्रफलं प्रयोक्तरीति न्यायविरोधापत्तिरिति चेन्न। यो वै भागिनं भागान्नुदते चयते वैनं ससयदि वैनं न चयतेऽथ पुत्रमथ पौत्रं चयत इति धनमानभागिनां दूरीकरणादवश्यं स्वयम्पुत्रः पौत्रो वा नश्यतीति श्रुतेः। न्यायस्य तु जातेष्ट्यादिवत् पुत्रगतमपि फलं तदैकात्म्याभिमानात्पितर्यपि वक्तुं शक्यमतो न व्याकोपः। मृतेऽपि पितरि पुत्राणां दारिद्र्यदौर्जन्यादिना श्राद्धलोपादिकृतं दुःखादिफलमन्वेत्येवेति सुष्टूक्तं पुत्रेषु वेत्यादि ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गुरुभुक्तमिवोदरे इत्यत्र गुरुभुक्तं बहुभोजनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -127,6 +142,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 यदघातयिथा विप्रं कचमाङ्गिरसं तदा।  
 अपापशीलं धर्मज्ञं शुश्रूषुं मद्गृहे रतम्॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विप्रमाङ्गिरसम् इत्यत्र अङ्गिरसः कुलोत्पन्नं विप्रं कचम् ।
+
+कल्पेत समर्था भवति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -137,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, 'After some length of time, O best of monarchs, Devayani of the fairest complexion went into the same woods for purposes of pleasure. And accompanied by Sarmishtha with her thousand maids she reached the same spot and began to wander freely. And waited upon by all those companions she felt supremely happy. And sporting with light hearts, they began drinking the honey in flowers, eating various kinds of fruit and biting some. And just at that time, king Yayati, the son of Nahusha, again came there tired and thirsty, in course of his wanderings, in search of deer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -187,6 +214,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 उपेक्षसे शपथमात्रेण मां सान्त्वयसि न तु दृष्टं दोषं निगृह्णासि ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शर्मिष्ठया देवयानीम् इत्यत्र कूपे पातयितुमुपदिशामीति योग्यपदाध्याहारेण योजना ।
+
+तथेममात्मनो दोषम् इत्यत्र इमं मिथ्याप्रलापित्वाख्यमात्मनो दोषं तथा त्वद्वत् मयि कर्तुं चिकीर्षसीति योजना ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +235,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king saw Devayani and Sarmishtha, and those other maidens also, all decked with celestial ornaments and full of voluptuous languor in consequence of the flower-honey they drank. And Devayani of sweet smiles, unrivalled for beauty and possessed of the fairest complexion amongst them all, was reclining at her ease. And she was waited upon by Sarmishtha who was gently kneading her feet.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +262,11 @@ _वृषपर्वा बोले—_ ब्रह्मन्! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And Yayati seeing all this, said, 'O amiable ones, I would ask you both your names and parentage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +324,11 @@ _वृषपर्वा बोले—_ ब्रह्मन्! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seems that these two thousand maids wait on you two.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्रं प्रविशध्वं वा दिशो वा द्रवतासुराः।  
@@ -306,6 +355,11 @@ _शुक्राचार्यने कहा—_ असुरो! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Hearing the monarch, Devayani then answered, 'Listen to me, O best of men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +403,11 @@ _वृषपर्वा बोले—_ भृगुनन्दन! अस�
 यत्किञ्चिदसुरेन्द्राणां विद्यते वसु भार्गव।  
 भुवि हस्तिगवाश्वं च तस्य त्वं मम चेश्चरः॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दैवेनोपहता सुभ्रू इत्यत्र उपहता ऐश्वर्यादुपहता ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -363,6 +422,11 @@ _वृषपर्वा बोले—_ भृगुनन्दन! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know that I am the daughter of Sukra, the spiritual guide of the Asuras. This my companion is my waiting-maid. She attendeth on me wherever I go.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +453,11 @@ _शुक्राचार्यने कहा—_ महान् असु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She is Sarmishtha, the daughter of the Asura king Vrishaparvan.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तथेत्याह वृषपर्वा महाकविः ।  
@@ -403,6 +472,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 महाकविरित्यादि पृथग्वाक्यम् ॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विधानमनुवर्तत इत्यत्र विधानं विधिः दैवमित्यर्थः ।
 </details>
 </details>
 
@@ -428,6 +502,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _तब देवयानीने कहा—_ तात! यदि आप राजाके धनके स्वामी हैं तो आपके कहनेसे मैं इस बातको नहीं मानूँगी। राजा स्वयं कहें, तो मुझे विश्वास होगा॥१४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यदि त्वम् इति देवयान्या अनुवादबलात् मम मद्वित्तस्य च त्वमेव  
+इति वृषपर्वणा प्रार्थितत्वात् राज्ञः वृषपर्वणः तद्वित्तस्य चाहमेवेश्वरोऽस्मीति शुक्रवाक्यमप्यनुमीयते ।  
+एवं कृत्वा करिष्यामि इत्यत्र करिष्यामि तव दास्यं करिष्यामि ।
 </details>
 </details>
 
@@ -498,6 +579,19 @@ _देवयानीने कहा—_ मैं चाहती हूँ, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yayati then asked, 'I am curious to know why is this thy companion of fair eye-brows, this maiden of the fairest complexion, the daughter of the Asura chief thy waiting-maid!' Devayani replied, 'O best of king, everything resulteth from Fate. Knowing this also to be the result of Fate, wonder not at it. Thy feature and attire are both like a king's. Thy speech also is fair and correct as that of the Vedas. Tell me thy name, whence thou art and whose son also.'
+
+"The monarch replied, 'During my vow of Brahmacharya, the whole Vedas entered my ears. I am known as Yayati, a king's son and myself a king.' Devayani then enquired, 'O king, what hast thou come here for? Is it to gather lotuses or to angle or to hunt?' Yayati said, 'O amiable one, thirsty from the pursuit of deer, I have come hither in search of water. I am very much fatigued. I await but your commands to leave this spot.'
+
+"Devayani answered, 'With my two thousand damsels and my waiting-maid Sarmishtha, I wait but your commands. Prosperity to thee. Be thou my friend and lord.'
+
+"Yayati, thereupon, replied, 'Beautiful one, I do not deserve thee. Thou art the daughter of Sukra far superior to me. Thy father cannot bestow thee even on a great king.' To this Devayani replied, 'Brahmanas had before this been united with the Kshatriyas, and Kshatriyas with Brahmanas. Thou art the son of a Rishi and thyself a Rishi. Therefore, O son of Nahusha, marry me.' Yayati, however, replied, 'O thou of the handsomest features, the four orders have, indeed, sprung from one body. But their duties and purity are not the same, the Brahmana being truly superior to all.' Devayani answered, 'This hand of mine hath never been touched before by any man save thee. Therefore, do I accept thee for my lord. How, indeed, shall any other man touch my hand which had before been touched by thyself who art a Rishi? Yayati then said, 'The wise know that a Brahmana is more to be avoided than an angry snake of virulent poison, or a blazing fire of spreading flames.' Devayani then told the monarch, 'O bull amongst men, why dost thou, indeed, say that Brahmana should be more avoided than an angry snake of virulent poison or a blazing fire of spreading flames?' The monarch answered, 'The snake killeth only one. The sharpest weapon slayeth but a single person. The Brahmana, when angry destroyeth whole cities and kingdoms! Therefore, O timid one, do I deem a Brahmana as more to be avoided than either. I cannot hence wed thee, O amiable one, unless thy father bestoweth thee on me. Devayani then said, 'Thou art, indeed, chosen by me. And, O king, it is understood that thou wilt accept me if my father bestoweth me on thee. Thou needst not fear to accept my poor self bestowed on thee. Thou dost not, indeed, ask for me.'
+
+"Vaisampayana continued, 'After this, Devayani quickly sent a maidservant to her father. The maid represented to Sukra everything as it had happened. And as soon as he had heard all, Bhargava came and saw Yayati. And beholding Bhargava come, Yayati worshipped and adored that Brahmana, and stood with joined palms in expectation of his commands.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +690,11 @@ _वैशम्पायनजी कहते हैं—_ तब धाय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And Devayani then said, 'This O father, is the son of Nahusha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं सा कामयते कामं करवाण्यहमद्य तम्।  
@@ -606,6 +705,14 @@ _वैशम्पायनजी कहते हैं—_ तब धाय�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _शर्मिष्ठा बोली—_ यदि इस प्रकार देवयानीके लिये ही शुक्राचार्यजी मुझे बुला रहे हैं तो देवयानी जो कुछ चाहती है, वह सब आजसे मैं करूँगी। मेरे अपराधसे शुक्राचार्यजी न जायँ और देवयानी भी मेरे कारण अन्यत्र जानेका विचार न करे॥२०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अवरा भिक्षुका इत्यत्र अवरा नीचकुलोत्पन्ना भिक्षुका धनभिक्षामपेक्षमाणा वेइयेत्यर्थः ।
+
+अन्यत्वमस्ति न तयोः इत्यत्र अन्यत्वम् अत्यन्तदुरत्वम् । एकान्तरतरमास्थिते एकं कण्ठमेव मध्यं कृत्वा हरेर्मुखबाह्वोर्ब्रह्मक्षत्रे स्थिते इत्यर्थः । ऽतयोरभ्यन्तरं नास्तिऽ इति पाठे स्पष्टोऽर्थः ।  
+ऋषिश्चाप्यृषिपुत्र इत्यत्र ऋषिपुत्रः ऽब्राह्मणास्ताः समभ्ययुःऽ इति वचनात् ऋषीणां ब्राह्मणानां पुत्राः क्षत्रिया अपि ऋषय एव । जात्येकवचनमिदम् ।
 </details>
 </details>
 
@@ -621,6 +728,11 @@ _शर्मिष्ठा बोली—_ यदि इस प्रका�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He took hold of my hand, when I was in distress. I bow to thee. Bestow me upon him. I shall not wed any other person in the world.' Sukra exclaimed, 'O thou of splendid courage, thou hast, indeed, been accepted as her lord by this my dear daughter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +769,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 _शर्मिष्ठा बोली—_ देवयानी! मैं एक सहस्र दासियोंके साथ तुम्हारी दासी बनकर सेवा करूँगी और तुम्हारे पिता जहाँ भी तुम्हारा ब्याह करेंगे, वहाँ तुम्हारे साथ चलूँगी॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दुर्गे मे पाणिमस्पृशत् इत्यत्र दुर्गे गन्तुमशक्ये कूपे ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -671,6 +788,11 @@ _शर्मिष्ठा बोली—_ देवयानी! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I bestow her on thee. Therefore, O son of Nahusha, accept her as thy wife.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -697,6 +819,11 @@ _देवयानीने कहा—_ अरी! मैं तो स्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yayati then said, 'I solicit the boon, O Brahmana, that by so doing, the sin of begetting a half-breed might not touch me.' Sukra, however, assured him by saying, 'I shall absolve thee from the sin. Ask thou the boon that thou desirest. Fear not to wed her. I grant thee absolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन केनचिदार्तानां ज्ञातीनां सुखमावहेत्।  
@@ -714,6 +841,11 @@ _शर्मिष्ठा बोली—_ जिस किसी उपा�
 येन केनचिदार्तानां ज्ञातीनां सुखमावहेत्।  
 अतस्त्वामनुयास्यामि तत्र दास्यति ते पिता॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वृतस्त्वन्नाहुषः पतिः इत्यत्र त्वत् त्वत्तः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -728,6 +860,13 @@ _शर्मिष्ठा बोली—_ जिस किसी उपा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Maintain virtuously thy wife--the slender-waisted Devayani. Transports of happiness be thine in her company. This other maiden, Vrishaparvan's daughter, Sarmishtha should ever be regarded by thee. But thou shall not summon her to thy bed.'
+
+"Vaisampayana continued, 'Thus addressed by Sukra, Yayati then walked round the Brahmana. And the king then went through the auspicious ceremony of marriage according to the rites of the scriptures. And having received from Sukra this rich treasure of the excellent Devayani with Sarmishtha and those two thousand maidens, and duly honoured also by Sukra himself and the Asuras, the best of monarchs, then, commanded by the high-souled Bhargava, returned to his capital with a joyous heart.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "111 उत्तर दिशाका वर्णन"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Garuda said, 'O Brahmanas, since this quarter saveth from sin, and since one attaineth to salvation here, it is for this saying (Uttarana) power that it is called the north (uttara).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मादुत्तार्यते पापाद् यस्मान्निःश्रेयसोऽश्नुते ।  
@@ -53,6 +58,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Galava, because the abode of all the treasures of the north stretches in a line towards the east and the west, therefore is the north sometimes called the central region (madhyama).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull among the twice-born, in this region that is superior to all, none can live that is unamiable, or of unbridled passions, or unrighteous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यां दिशि वरिष्ठायामुत्तरायां द्विजर्षभ।  
@@ -104,6 +119,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hither, in the asylum, known by the name of Vadari, eternally dwell Krishna who is Narayana's self, and Jishnu that most exalted, of all male beings, and Brahman (the Creator).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र नारायणः कृष्णो जिष्णुश्चैव नरोत्तमः।  
@@ -123,6 +143,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hither, on the breast of Himavat always dwelleth Maheswara endued with the effulgence of the fire that blazeth up at the end of the Yuga. As Purusha, he sporteth here with Prakriti (the universal mother).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +174,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Except by Nara and Narayana, he is incapable of being seen by the diverse classes of Munis, the gods with Vasava at their head, the Gandharvas, the Yakshas, and the Siddhas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स दृश्यो मुनिगणैस्तथा देवैः सवासवैः।  
@@ -173,6 +203,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though invested with Maya, him the eternal Vishnu alone, of a thousand heads and thousand legs, can behold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +234,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was in this region that Chandramas (the moon) was installed into the sovereignty of the entire regenerate order. It was in this region, O thou foremost of all acquainted with Brahma, that Mahadeva first receiving her on his head, afterwards let (the sacred stream) Ganga fall from the heavens to the world of men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +267,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was here that the Goddess (Uma) underwent her ascetic austerities from her desire of obtaining Maheswara (as her Lord). It was in this region that Kama, the wrath (of Siva), Himavat, and Uma, all together shone brilliantly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र देव्या तपस्तप्तं महेश्वरपरीप्सया ॥ ९ ॥  
@@ -253,6 +298,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was here, on the breast of Kailasa, O Galava, that Kuvera, was installed on the sovereignty of the Rakshasas, the Yakshas, and the Gandharvas. It is in this region that (Kuvera's gardens called) Chitraratha lie, and it is here that the asylum of (the Munis called the) Vaikhanasas is situate.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +333,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is here, O bull among the twice-born, that the celestial stream called Mandakini, and the mountain Mandara are to be seen. It is here that the gardens called Saugandhi-kanaka are always guarded by the Rakshasas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र मन्दाकिनी चैव मन्दरश्च द्विजर्षभ।  
@@ -303,6 +358,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here are many plains covered with grassy verdure, as also the plantain forest, and those celestial trees called the Sautanakas. It is in this, region, O Galava, that the Siddhas, with souls ever under control and always sporting at will, have their fit abodes, abounding with every object of enjoyment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +396,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is here that the seven Rishis with Arundhati may be seen. It is here that the constellation Swati is to be seen, and it is here that it first rises to the view.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते ऋषयः सप्त देवी चारुन्धती तथा ॥ १४ ॥  
@@ -361,6 +426,13 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is in this region that the Grandsire Brahman dwelleth in the vicinity of Yajna (sacrifice embodied). It is in this quarter that the sun, the moon, and the other luminaries are seen to revolve regularly.
+
+It is in this region, O foremost of Brahmanas, that those illustrious and truth-speaking Munis called by the name of Dharma, guard the source of the Ganges. The origin and physical features and ascetic penances of these Munis are not known to all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +461,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The thousand dishes they use for serving the food offered in hospitality and the edibles also they create at will, are all a mystery, The man, O Galava, that passeth beyond the point guarded by these Munis, is certain, O foremost of Brahmanas, to meet with destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +506,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+None else, O bull among Brahmanas, save the divine Narayana, and the eternal Nara called also Jishnu, succeeded in passing beyond the point so guarded. It is in this region that the mountains of Kailasa lie, the abode of Ailavila (Kuvera).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,6 +557,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is here that the ten Apsaras known by the name of Vidyutprabha had their origin. In covering, O Brahmana, the three worlds with three steps in the sacrifice of Vali (the Asura king), Vishnu had covered this whole northern region; and, accordingly, there is a spot here called Vishnupada. And it is so called after the footprint of Vishnu caused on that occasion. Here, in this quarter, at a place called Usiravija, by the side of the golden lake, king Marutta performed, O foremost of Brahmanas, a sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र विद्युत्प्रभा नाम जज्ञिरेऽप्सरसो दश।  
@@ -505,6 +592,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is here that the brilliant and shining gold mines of Himavat exhibit themselves to the illustrious and regenerate Rishi Jimuta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +660,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Jimuta gave away the whole of that wealth to the Brahmanas. And having given it away, that great Rishi solicited them to call it after his own name. And hence that wealth is known by the name of the Jaimuta gold. Here, in this region, O bull among Bharatas, the regents of the worlds, O Galava, every morning and evening, proclaim, 'What business of what person shall we do?' It is for these, O foremost of Brahmanas, and other incidents, that the northern region is superior to all quarters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र नित्यं दिशाम्पालाः सायम्प्रातर्द्विजर्षभ ॥ २५ ॥  
@@ -598,6 +695,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And because this region is superior (uttara) to all, therefore, it is called the north (uttara).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -655,6 +757,11 @@ _गरुड़ कहते हैं—_ गालव! इस मार्ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The four regions have thus, O sire, been, one after another described to thee in details. Towards which quarter then dost thou desire to go? I am ready, O foremost of Brahmanas, to show thee all the quarters of the earth!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

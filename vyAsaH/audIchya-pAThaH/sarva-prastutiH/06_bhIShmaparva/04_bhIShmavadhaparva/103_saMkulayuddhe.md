@@ -29,6 +29,11 @@ title_full = "103 उभय पक्षकी सेनाओंका घम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "At mid-day, O king, happened a fierce battle, fraught with great carnage, between Bhishma and the Somakas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्यन्दिने महाराज संग्रामः समपद्यत।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That foremost of car-warriors, viz., Ganga's son began to consume the ranks of the Pandavas with keen shafts by hundreds and thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाङ्गेयो रथिनां श्रेष्ठः पाण्डवानामनीकिनीम्।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy sire Devavrata began to grind those troops like a herd of bulls grinding (with their tread) a heap of paddy sheaves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Dhrishtadyumna and Sikhandin and Virata and Drupada, falling upon Bhishma in that battle, struck that mighty car-warrior with numerous arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नः शिखण्डी च विराटो द्रुपदस्तथा।  
@@ -113,6 +133,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhishma then, having pierced Dhrishtadyumna and Virata each with three arrows, sped a long shaft, O Bharata, at Drupada.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +165,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus pierced in battle by Bhishma, that grinder of foes, those great bowmen became filled with wrath O king, like snakes trod upon (by human feet).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन विद्धा महेष्वासा भीष्मेणामित्रकर्षिणा।  
@@ -159,6 +189,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Sikhandin pierced the grandsire of the Bharatas (with many shafts). Of unfading glory, Bhishma, however, regarding his foe as a female struck him not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +220,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhrishtadyumna then, in that battle, blazing up with wrath like fire, struck the grandsire with three shafts in his arms and chest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नस्तु समरे क्रोधेनाग्निरिव ज्वलन्।  
@@ -204,6 +244,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Drupada pierced Bhishma with five and twenty shafts, and Virata pierced him with ten, and Sikhandin with five and twenty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +270,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deeply pierced (with those shafts) he became covered with blood, and looked beautiful like a red Asoka variegated with flowers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽतिविद्धो महाराज शोणितौघपरिप्लुतः ।  
@@ -245,6 +295,13 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the son of Ganga pierced, in return, each of them with three straight shafts. And then, O sire, he cut off Drupada's bow with a broad-headed arrow.
+
+The latter then, taking up another bow, pierced Bhishma with five shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् प्रत्यविध्यद्‌ गाङ्गेयस्त्रिभिस्त्रिभिरजिह्मगैः ।  
@@ -264,6 +321,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he pierced Bhishma's charioteer also with three sharp shafts on the field of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +348,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the five sons of Draupadi, and the five Kaikeya brothers and Satyaki also of the Satwata race, headed by Yudhishthira, all rushed towards Ganga's son, desirous of protecting the Panchalas headed by Dhrishtadyumna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +490,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And so all the warriors of thy army also, O king, prepared to protect Bhishma, rushed at the head of their troops against the Pandava host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृद्‌नन्तस्ते नरान् राजन् हयांश्च सुबहून् रणे।  
@@ -482,6 +554,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then happened there a fierce general engagement between thy army of men and steeds and theirs, that increased the population of Yama's kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दन्तिनश्च नरश्रेष्ठ हीनाः परमसादिभिः।  
@@ -503,6 +580,15 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And car-warriors falling upon car-warriors despatched one another to Yama's abode. And so men and elephant-riders and horse-riders, falling upon others (of their class), despatched them to the other world with straight shafts And here and there on the field, O monarch, cars, deprived of riders and charioteers by means of diverse kinds of fierce shafts, were in that battle dragged on all sides over the field. And those cars, O king, crushing large numbers of men and steeds in battle, were seen to resemble the wind itself (in speed) and vapoury edifices in the firmament (for their picturesque forms).
+
+And many car-warriors cased in mail and endued with great energy, decked with ear-rings and head-gears and adorned with garlands and bracelets, resembling the children of the celestials, equal to Sakra himself for prowess in battle, surpassing Vaisravana in wealth and Vrishaspati in intelligence, ruling over extensive territories, and possessed of great heroism, O monarch, deprived of their cars, were seen to run hither and thither like ordinary men. Huge tuskers also, O chief of men, deprived of their skilled riders, ran, crushing friendly ranks, and fell down with loud shrieks. Prodigious elephants looking like newly-risen clouds and roaring also like the clouds, were seen to run in all directions, deprived of their coats of mail. And, O sire, their Chamaras and variegated standards, their umbrellas with golden staves, and the bright lances (of their riders), lay scattered about. And elephant-riders, O king, deprived of their elephants, belonging both of thy army and theirs, were seen to run (on foot) amid that awful press. And steeds from diverse countries, decked with ornaments of gold, were seen, by hundreds and thousands, to run with the speed of the wind. And horse-riders, deprived of their horses, and armed with swords were in that battle seen to run, or made to run (by others assailing them). Elephant, meeting with a flying elephant in that dreadful battle, proceeded, quickly crushing foot-soldiers and steeds.
+
+And, similarly, O king those prodigious creatures crushed many cars in that battle, and cars also, coming upon fallen steeds crushed them (in their course). And steeds too, in the press of battle, crushed many foot-soldiers, O king (with their hoofs). And thus, O monarch, they crushed one another in diverse ways.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +665,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in that fierce and awful battle there flowed a terrible river of bloody current.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वारोहान् हतैरश्वैर्गृहीतासीन् समन्ततः ।  
@@ -618,6 +709,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And heaps of bows obstructed its straight course, and the hair (of slain warriors) formed its moss.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +761,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And (broken) cars formed its lakes, and arrows its eddies. And steeds formed its fishes. And heads (severed from trunks) formed its blocks of stone. And it abounded with elephants that formed its crocodiles. And coats of mail and head-gears formed its froth. And bows (in the hands of the warriors) constituted the speed of its current, and swords its tortoises. And banners and standards in profusion formed the trees on its banks. And mortals constituted its banks which that river continually ate away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् रौद्रे तथा युद्धे वर्तमाने महाभये।  
@@ -711,6 +812,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it abounded with cannibals that formed its swans.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीर्षोपलसमाकीर्णा हस्तिग्राहसमाकुला ।  
@@ -730,6 +836,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that stream (instead of swelling the ocean with its discharge) swelled the population of Yama's kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -751,6 +862,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And brave Kshatriyas,--mighty car-warriors,--casting off all fear, O king, sought to cross that river with the aid of cars, elephants, and steeds that played the part of rafts and boats.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां नदीं क्षत्रियाः शूरा रथनागहयप्लवैः।  
@@ -770,6 +886,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as the river Vaitarani beareth all departed spirits towards the domains of the King of the Dead, so that river of bloody current bore away all timid men deprived of their senses in a swoon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -791,6 +912,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Kshatriyas, beholding that awful carnage, all exclaimed, saying, 'Alas, through Duryodhana's fault the Kshatriyas are being exterminated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राक्रोशन् क्षत्रियास्तत्र दृष्ट्‌वा तद् वैशसं महत्।  
@@ -811,6 +937,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why, Oh, Dhritarashtra of sinful soul, deluded by avarice, harboured envy for the sons of Pandu, who are graced with numerous virtues.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणवत्सु कथं द्वेषं धृतराष्ट्रो जनेश्वरः।  
@@ -830,6 +961,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Diverse exclamations of this kind were heard there, made by one another, fraught with the praises of the Pandavas and censure of thy sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -852,6 +988,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing then these words uttered by all the combatants, thy son Duryodhana, that offender against all, addressed Bhishma and Drona and Kripa and Salya, O Bharata, saying, 'Fight ye without boastfulness. Why tarry ye at all?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -880,6 +1021,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the battle was resumed between the Kurus and the Pandavas, that fierce battle, O king, caused by the match at dice and marked by an awful slaughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते युद्धं कुरूणां पाण्डवैः सह।  
@@ -900,6 +1046,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou beholdest now, O son of Vichitravirya, the dreadful fruit of that rejection by thee (of the counsels of thy friends) though warned against it by many illustrious persons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् पुरा न निगृह्णासि वार्यमाणो महात्मभिः।  
@@ -919,6 +1070,11 @@ _संजय कहते हैं—_ महाराज! दोपहर ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Neither the sons of Pandu, O king, nor their troops, nor they that follow them, nor the Kauravas, show the least regard for their lives in battle. For this reason, O tiger among men, a dreadful destruction of kinsmen is taking place, caused either by Destiny or by thy evil policy, O king."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

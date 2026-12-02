@@ -29,6 +29,11 @@ title_full = "070 ब्राह्मणके धनका अपहरण �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection, O perpetuator of Kuru's race, is recited by the righteous the narrative of the great calamity that overtook king Nriga in consequence of his spoliation of what had belonged to a Brahmans.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रैव कीर्त्यते सद्भिर्ब्राह्मणस्वाभिमर्शने ।  
@@ -114,6 +119,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some time before, certain young men of Yadu's race, while searching for water, had come upon a large well covered with grass and creepers. Desirous of drawing water from it, they laboured very much for removing the creepers that covered its mouth. After the mouth had been cleaned, they beheld within the well a very large lizard residing within it. The young men made strong and repeated efforts for rescuing the lizard from that situation. Resembling a very hill in size, the lizard was sought to be freed by means of cords and leathern tongs. Not succeeding in their intention the young men then went to Janardana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चोद्धरणे यत्नमकुर्वंस्ते सहस्रशः ॥ ४ ॥  
@@ -143,6 +153,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Addressing him they said, 'Covering the entire space of a well, there is a very large lizard to be seen. Notwithstanding our best efforts we have not succeeded in rescuing it from that situation.' Even this was what they represented unto Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खमावृत्योदपानस्य कृकलासः स्थितो महान्।  
@@ -171,6 +186,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vasudeva then proceeded to the spot and took out the lizard and questioned it as to who it was. The lizard said that it was identical with the soul of king Nriga who had flourished in days of old and who had performed many sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वासुदेवेन समुद्‌धृतश्च  
@@ -195,6 +215,13 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto the lizard that said those words, Madhava spoke, 'Thou didst perform many righteous acts. No sin didst thou commit.
+
+Why, then, O king, hast thou come to such a distressful end? Do thou explain what this is and why it has been brought about. We have heard that thou didst repeatedly make gifts unto the Brahmanas of hundreds upon hundreds of thousands and once again eight times hundreds upon hundreds of ten thousands of kine. Why, therefore, has this end overtaken thee?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा ब्रुवाणं तु तमाह माधवः  
@@ -218,6 +245,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nriga then replied unto Krishna, saying, 'On one occasion a cow belonging to a Brahmana who regularly worshipped his domestic fire, escaping from the owner's abode while he was absent from home entered my flock.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +293,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The keepers of my cattle included that cow in their tale of a thousand. In time that cow was given away by me unto a Brahmana, acting as I did from desire of happiness in heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गवां सहस्रे संख्याता तदा सा पशुपैर्मम।  
@@ -301,6 +338,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The true owner, returning home, sought for his lost cow and at last saw it in the house of another.' Finding her, the owner said, 'This cow is mine!' The other person contested his claim, till both, disputing and excited with wrath, came to me. Addressing me one of them said, 'Thou hast been the giver of this cow!' The other one said, 'Thou hast robbed me of this cow--she is mine! I then solicited the Brahmana unto whom I had given that cow, to return the gift in exchange for hundreds upon hundreds of other kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुभौ समनुप्राप्तौ विवदन्तौ भृशज्वरौ।  
@@ -322,6 +364,13 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without acceding to my earnest solicitations, he addressed me, saying. 'The cow I have got is well-suited to time and place. She yields a copious measure of milk, besides being very quiet and very fond of us.
+
+The mills she yields is very sweet. She is regarded as worthy of every praise in my house. She is nourishing, besides, a weak child of mine that has just been weaned. She is incapable of being given up by me.' Having said these words, the Brahmana went away. I then solicited the other Brahmana offering him an exchange, and saying, 'Do thou take a hundred thousand kine for this one cow.' The Brahmana, however, replied unto me, saying, 'I do not accept gifts from persons of the kingly order. I am able to get on without help. Do thou then, without loss of time, give me that very cow which was mine.' Even thus, O slayer of Madhu, did that Brahmana speak unto me. I offered to make gifts unto him of gold and silver and horses and cars. That foremost of Brahmanas refused to accept any of these as gift and went away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +414,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile, urged by time's irresistible influence, I had to depart from this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तमपरं विप्रं याचे विनिमयेन वै।  
@@ -389,6 +443,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wending to the region of the Pitris I was taken to the presence of the king of the dead.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +488,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Worshipping me duly Yama addressed me, saying, 'The end cannot be ascertained, O king, of thy deed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +538,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is, however, a little sin which was unconsciously perpetrated by thee. Do thou suffer the punishment for that sin now or afterwards as it pleases thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षितास्मीति चोक्तं ते प्रतिज्ञा चानृता तव।  
@@ -498,6 +567,13 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hadst (upon thy accession to the throne) sworn that thou wouldst protect (all persons in the enjoyment of their own). That oath of thine was not rigidly kept by thee. Thou tookest also what belonged to a Brahmana.
+
+Even this has been the two-fold sin thou hast committed.' I answered, saying, 'I shall first undergo the distress of punishment, and when that is over, I shall enjoy the happiness that is in store for me, O lord!' After I had said those words unto the king of the dead, I fell down on the Earth. Though fallen down I still could hear the words that Yama said unto me very loudly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +601,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those words were, Janardana the son of Vasudeva, will rescue thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +662,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the completion of a full thousand years, when the demerit will be exhausted of thy sinful act, thou shalt then attain to many regions of inexhaustible felicity that have been acquired by thee through thy own acts of righteousness. Falling down I found myself, with head downwards, within this well, transformed into a creature of the intermediate order. Memory, however, did not leave me. By thee I have been rescued today.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया तु तारितोऽस्म्यद्य किमन्यत्र तपोबलात्।  
@@ -607,6 +693,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What else can it testify to than the puissance of thy penances? Let me have thy permission. O Krishna! I desire to ascend to heaven! permitted then by Krishna, king Nriga bowed his head unto him and then mounted a celestial car and proceeded to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातः स कृष्णेन नमस्कृत्य जनार्दनम्।  
@@ -626,6 +717,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After Nriga had thus proceeded to heaven, O best of the Bharatas, Vasudeva recited this verse, O delighter of the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -647,6 +743,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No one should consciously appropriate anything belonging to a Brahmana. The property of a Brahmana, if taken, destroys the taker even as the Brahmana's cow destroyed king Nriga!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणस्वं न हर्तव्यं पुरुषेण विजानता।  
@@ -667,6 +768,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I tell thee, again, O Partha, that a meeting with the good never proves fruitless. Behold, king Nriga was rescued from hell through meeting with one that is good. As a gift is productive of merit even so an act of spoliation leads to demerit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सतां समागमः सद्भिर्नाफलः पार्थ विद्यते।  
@@ -686,6 +792,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hence also, O Yudhishthira, one should avoid doing any injury to kine.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

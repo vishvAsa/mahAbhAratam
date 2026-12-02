@@ -43,6 +43,11 @@ _मय्यासक्तमनाः_ १_ पार्थ योगं य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Holy One said, 'Listen, O son of Pritha, how, without doubt, thou mayst know me fully, fixing thy mind on me, practising devotion, and taking refuge in me. I will now, without leaving anything speak to thee about knowledge and experience, knowing which there would be left nothing in this world (for thee) to know.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं समग्रं मां यथा ज्ञास्यसि तच्छृणु ॥ १ ॥
@@ -106,6 +111,11 @@ _श्रीभगवान् बोले—_ हे पार्थ! अन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One among thousands of men striveth for perfection. Of those even that are assiduous and have attained to perfection, only some one knoweth me truly. Earth, water, fire, air, space, mind, also understanding, and consciousness,--thus hath my nature been divided eight-fold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +181,11 @@ _श्रीभगवान् बोले—_ हे पार्थ! अन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is a lower (form of my) nature. Different from this, know there is a higher (form of my) nature which is animate, O thou of mighty arms, and by which this universe is held. Know that all creatures have these for their source. I am the source of evolution and also of the dissolution of the entire universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद्योनीनि भूतानि सर्वाणीत्युपधारय ।  
@@ -199,6 +214,11 @@ _श्रीभगवान् बोले—_ हे पार्थ! अन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is nothing else, O Dhananjaya, that is higher than myself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +272,11 @@ _श्रीभगवान् बोले—_ हे पार्थ! अन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon me is all this like a row of pearls on a string.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यो गन्धः पृथिव्यां च तेजश्चास्मि विभावसौ।  
@@ -278,6 +303,11 @@ _श्रीभगवान् बोले—_ हे पार्थ! अन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taste I am in the waters, O soil of Kunti, (and) I am the splendour of both the moon and the sun, I am the Om in all the Vedas, the sound in space, and the manliness in men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +429,11 @@ _श्रीभगवान् बोले—_ हे पार्थ! अन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am the fragrant odour in earth, the splendour in fire, the life in all (living) creatures, and penance in ascetics.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवी ह्येषा गुणमयी मम माया दुरत्यया।  
@@ -426,6 +461,11 @@ _श्रीभगवान् बोले—_ हे पार्थ! अन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know me, O son of Pritha, to be the eternal seed of all beings. I am the intelligence of all creatures endued with intelligence, the glory of all glorious objects.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +497,11 @@ _चतुर्विधा भजन्ते मां जनाः सुक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am also the strength of all that are endued with strength, (myself) freed from desire and thirst, and, O bull of Bharata's race, am the desire, consistent with duty, in all creatures. And all existences which are of the quality of goodness, and which are of the quality of passion and quality of darkness, know that they are, indeed, from me. I am, however, not in them, but they are in me. This entire universe, deluded by these three entities consisting of (these) three qualities knoweth not me that am beyond them and undecaying; since this illusion of mine, depending on the (three) qualities, is exceedingly marvellous and highly difficult of being transcended. They that resort to me alone cross this illusion. Doers of evil, ignorant men, the worst of their species, robbed of their knowledge by (my) illusion and wedded to the state of demons, do not resort to me. Four classes of doers of good deeds worship me, O Arjuna, viz., he that is distressed, that is possessed of knowledge, being always devoted and having his faith in only One, is superior to the rest, for unto the man of knowledge I am dear above everything, and he also is dear to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,6 +571,11 @@ _चतुर्विधा भजन्ते मां जनाः सुक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All these are noble. But the man of knowledge is regarded (by me) to be my very self, since he, with soul fixed on abstraction, taketh refuge in me as the highest goal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम्।  
@@ -562,6 +612,13 @@ _बहूनां जन्मनामन्ते_ ५_ ज्ञानव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the end of many births, the man possessed of knowledge attaineth to me, (thinking) that Vasudeva is all this. Such a high-souled person, however, is exceedingly rare.
+
+They who have been robbed of knowledge by desire, resort to their godheads, observant of diverse regulations and controlled by their own nature. Whatever form, (of godhead or myself) any worshipper desireth to worship with faith, that faith of his unto that (form) I render steady. Endued with that faith, he payeth his adorations to that (form), and obtaineth from that all his desire, since all those are ordained by me. The fruits, however, of those persons endued with little intelligence are perishable. They that worship the divinities, go to the divinities, (while) they that worship me come even to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +681,11 @@ _बहूनां जन्मनामन्ते_ ५_ ज्ञानव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that have no discernment, regard me who am (really) unmanifest to have become manifest, because they do not know the transcendent and undecaying state of mine than which there is nothing higher.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो यो यां यां तनुं भक्तः श्रद्धयार्चितुमिच्छति।  
@@ -675,6 +737,11 @@ _बहूनां जन्मनामन्ते_ ५_ ज्ञानव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Shrouded by the illusion of my inconceivable power, I am not manifest to all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -734,6 +801,11 @@ _बहूनां जन्मनामन्ते_ ५_ ज्ञानव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This deluded world knoweth not me that I am unborn and undecaying.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं प्रकाशः सर्वस्य योगमायासमावृतः।
@@ -773,6 +845,11 @@ _मूढोऽयं नाभिजानाति लोको_ १_ मा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know, O Arjuna, all things that have been past, and all things that are present, and all things that are to be. But there is nobody that knoweth me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाहं समतीतानि वर्तमानानि चार्जुन।  
@@ -799,6 +876,11 @@ _मूढोऽयं नाभिजानाति लोको_ १_ मा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All creatures, O chastiser of foes, are deluded at the time of their birth by the delusion, O Bharata, of pairs of opposites arising from desire and aversion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -827,6 +909,11 @@ _मूढोऽयं नाभिजानाति लोको_ १_ मा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But those persons of meritorious deeds whose sins have attained their end, being freed from the delusion of pairs of opposites, worship me, firm in their vow (of that worship).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां त्वन्तगतं पापं जनानां पुण्यकर्मणाम्।  
@@ -854,6 +941,11 @@ _मूढोऽयं नाभिजानाति लोको_ १_ मा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those who, taking refuge in me, strive for release from decay and death, know Brahman, the entire Adhyatma, and action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरामरणमोक्षाय मामाश्रित्य यतन्ति ये।  
@@ -880,6 +972,11 @@ _मूढोऽयं नाभिजानाति लोको_ १_ मा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they who know me with the Adhibhuta, the Adhidaiva, and the Adhiyajna, having minds fixed on abstraction, know me at the time of their departure (from this world).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

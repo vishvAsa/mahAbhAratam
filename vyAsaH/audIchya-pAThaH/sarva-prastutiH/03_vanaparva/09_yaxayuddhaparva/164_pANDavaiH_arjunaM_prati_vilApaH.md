@@ -31,6 +31,11 @@ title_full = "164 पाण्डवोंकी अर्जुनके लि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Dwelling in that best of mountains those high-souled ones observing excellent vows, felt themselves attracted (to that place), and diverted themselves, eager to behold Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् नगेन्द्रे वसतां तु तेषां  
@@ -67,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And multitudes of Gandharvas and Maharshis gladly visited those energetic ones, possessing prowess, of chaste desires and being the foremost of those endued with truth and fortitude.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् वीर्ययुक्तान् सुविशुद्धकामां-  
@@ -91,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having arrived at that excellent mountain furnished with trees bearing blossoms, those mighty charioteers were exceedingly delighted, even as the Marutas, on arriving at the celestial regions. And experiencing great exhilaration, they lived (there), seeing the slopes and summits of that mighty mountain, filled with flowers, and resonant with the cries of peacocks and cranes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पादपैः पुष्पधरैरुपेतं  
@@ -114,6 +129,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on that beautiful mountain they beheld lakes filled with lotuses, and having their shores covered with trees, and frequented by darkness, and karandavas and swans.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +164,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the flourishing sporting-regions, graceful on account of the various flowers, and abounding in gems, was capable of captivating that king, the dispenser of wealth (Kuvera).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साक्षात् कुबेरेण कृताश्च तस्मिन्  
@@ -173,6 +198,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And always ranging (there), those foremost of ascetics (the Pandavas)
+
+were incapable of conceiving (the significance of) that Summit, furnished with mighty trees, and masses of wide-spreading clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रीडाप्रदेशांश्च समृद्धरूपान्  
@@ -197,6 +229,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O great hero, owing to its native splendour, and also on account of the brilliance of the annual plants, there was no difference there between night and day. And staying in the mountain, remaining in which the Sun of unrivalled energy cherisheth the mobile and immobile things, those heroes and foremost of men beheld the rising and the setting of the Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेकवर्णैश्च सुगन्धिभिश्च  
@@ -220,6 +257,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having seen the rising and the setting points of the Sun and the rising and the setting mountain, and all the cardinal points, as well as the intervening spaces ever blazing with the rays of the Dispeller of darkness, those heroes, in expectation of the arrival of that mighty charioteer firm in truth, became engaged in reciting the Vedas, practising the daily rituals, chiefly discharging the religious duties, exercising sacred vows, and abiding by the truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +374,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And saying, 'Let us even here experience delight by joining without delay Arjuna accomplished in arms,' those highly blessed Parthas became engaged in the practice of Yoga. And beholding romantic woods on that mountain, as they always thought of Kiriti, every day and night appeared unto them even as a year. From that very moment joy had taken leave of them when, with Dhaumya's permission, the high-souled Jishnu, matting his hair, departed (for the woods).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहैव हर्षोऽस्तु समागतानां  
@@ -386,6 +433,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+So, how could they, absorbed in his contemplation, experience happiness there?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदैव धौम्यानुमते महात्मा  
@@ -409,6 +461,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They had become overwhelmed with grief ever since the moment when at the command of his brother, Yudhishthira, Jishnu of the tread of a mad elephant had departed from the Kamyaka forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +496,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, in this way, on that mountain those descendants of Bharata passed a month with difficulty, thinking of him of the white steeds, who had gone to Vasava's abode for learning arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तं चिन्तयतां सिताश्व-  
@@ -466,6 +528,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arjuna, having dwelt for five years in the abode of him of a thousand eyes, and having from that lord of celestials obtained all the celestial weapons,--such as those of Agni, of Varuna, of Soma, of Vayu, of Vishnu, of Indra, of Pasupati, of Brahma, of Parameshthi, of Prajapati, of Yama, of Dhata, of Savita, of Tvashta, and of Vaisravana; and having bowed down to and gone round him of a hundred sacrifices, and taken his (Indra's) permission, cheerfully came to the Gandhamadana."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

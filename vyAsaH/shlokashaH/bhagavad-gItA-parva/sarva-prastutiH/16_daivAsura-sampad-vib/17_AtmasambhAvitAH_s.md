@@ -43,6 +43,11 @@ title = "17 आत्मसम्भाविताः स्तब्धा"
 'possessed of the intoxication of wealth and pride,' viz., they are intoxicated by wealth and pride of wealth, learning and descent. They perform sacrifices in name only,' viz., they perform sacrifices for the fame of it, the purpose being gaining fame as the performers of sacrifice. These are performed for ostentation acutated with the motive of becoming famous as the performers of sacrifices and not in accordance with the proper rulesof the Sastras, viz., without regard to any
 ;ndment. Sri Krsna says that they perform sacrifices in the following manner:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Self-adulated, self-sufficient, and inflated with wealth and pride, are they. They perform name-sacrifices for show, with no rule conforming.'
+</details>
 </details>
 
 </div>
@@ -119,9 +124,26 @@ performance as enjoined.
 अतस्तत्फलभाजो न भवन्तीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १७</summary>
 
 आत्मेति। आत्मसम्भाविताः स्तब्धाः धनमानमदान्वितास्ते दम्भेनाविधिपूर्वकं नामयज्ञैर्यजन्ते। आत्मसम्भाविता इति। सर्व- गुणविशिष्टोऽहमिति स्वयमेव स्वात्मानं श्लाघयन्त इत्यर्थः। आत्मनैव स्वेनैव। सम्भाविताः श्लाघिताः। अप्रणतात्मानः अप्रणतः प्रकर्षेणानतः आत्मा मनो देहो वा स्वभावो वा येषां ते तथोक्ताः। स्वप्नेऽपि नामीषां नम्रतेत्यर्थः। नाममात्रैरिति। धर्मतो नास्ति तेषा- मासुरजनक्रियमाणयज्ञानां यज्ञत्वं, किन्तु नामत एवेत्यर्थः। नाममात्रस्वरूपैरिति यावत्। विधिः शास्त्रं, तेन विहिता अङ्गानां यज्ञाङ्गानां यूपादीनां या इतिकर्तव्यता, इदमित्थं कर्तव्यमिति विधिस्तया रहितं यथा तथेति क्रियाविशेषणम्। विधिमतिक्रम्येति यावत्। स्वेच्छया अश्रद्धया यथाकथञ्चिद् यजन्त इति भावः॥१७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Self-honored, stubborn, filled with the pride and intoxication of wealth, they perform sacrifices in name with hypocrisy, without regard to ordinance.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+आत्मेति द्वाभ्याम् । धनमानमदान्विताः मानो गर्वः मदो मत्तता धनोत्कर्षसमुत्पन्नौ मानमदौ ताभ्यां समन्वितास्तत एवात्मसंभाविता आत्मना स्वेनैव नतु क्वचिदपि शिष्टैः संभाविताः बहुकृतास्तत एव स्तब्धा उद्धताः नम्रताशून्यास्ते आसुरा नामयज्ञैर्नाम्ना यज्ञैर्नतु वैदिकक्रियया लक्षणेन वा किंत्वभासयज्ञैरविधिपूर्वकं नियतकालमन्त्रहोमर्त्विग्विवर्जितं दम्भेन स्वमहत्त्वप्रसिद्धयै यजन्ते नत्वीश्वरप्रीतिसिद्धये ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+आत्मेति । आत्मसंभाविताः सर्वगुणविशिष्टा वयमित्यात्मनैवात्मानं स्तुवन्तो न तु सन्मार्गगामिभिः संभाविता वैदिका आसुराः, सकृन्नतिमात्रतः स्वाघहारिषु यदृच्छया प्राप्तेषु सत्स्वपि तेषु स्वाधिकत्वबुद्धिविकलत्वात् स्तब्धा अनम्रा अस्मानेते न नमन्तीति विक्षिप्तचित्ता भूत्वा धनेन संजातो यो मानो मदश्च ताभ्यामन्विताः सन्तः, नाममात्रेण ये यज्ञाः ते नामयज्ञाः दीक्षितः सोमयाजी वाजपेयीत्यादिनाममात्रसिद्धये दम्भेन न तु श्रद्धया अविधिपूर्वकं यथा भवति तथा नामयज्ञैः वाचारम्भणपर्यवसानैः यजन्ते । तादृशयज्ञफलं रौरवादावनुभवन्तीत्यर्थः ।  
+आसुरवैदिकानामविधिपूर्वकत्वमेव प्रपञ्चयति—
 </details>
 </details>
 
@@ -138,6 +160,11 @@ performance as enjoined.
 <details><summary>जयतीर्थः</summary>
 
 ॥16.17॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Erect in self-esteem, possessed with wealth, conceit and intoxicating pride, they nominally perform sacrifices for ostentation, but not in accordance with Vidhi or Sastra.
 </details>
 </details>
 
@@ -236,6 +263,16 @@ filled with the pride and intoxication of wealth; यजन्ते (they) perf
 They have a very high opinion of their own greatness. They esteem themselves as possessed of all the virtuous attributes. They are not humble. They have no humility or meekness. Their minds are entirely filled with a sense of their own importance. They treat others with contempt. They think that others are inferior to them. They never bend their heads and make prostrations to elders or superiors or spiritual teachers and monks. They stand erect like a pillar or iron post;
 intoxicated as they are with the wine of wealth. They pretend to perform Yajnas.They do not care for an altar; a sacrifical bower or a receptacle for the fire; or any of the proper materials to be used in the sacrifices. They do not pay any attention to the prescribed rules. They do sacrifices in order to increase their own fame. They will not hear even the mentioning of the name of God or Brahmana. How can God or a Brahmana attend their sacrifices They perform sacrifices without paying attention to the several parts of them and the obligations enjoined in the scriptural ordinances such as the recitation of the Mantras; worship of the gods; giving of the fees; etc. They will not do the sacrifices with reverence and faith. They want that all the people should say that they are Somayajis (performers of the Soma sacrifice). They will not attain the fruits of the sacrifice. There is no idea of service in them.
 They perform sacrifice to deceive the world; but not out of sincerity and faith.Mana Pride consists in supposing oneself worthy of a high honour (on account of ones wealth or learning; etc.).Mada On account of intoxication of wealth the wealthy man treats the Guru and other persons who are worthy of being honoured; with contempt. Wealth and learning turn their heads. This is Mada.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Self-esteemed, arrogant, filled with vanity and haughtiness due to wealth, they ostentatiously perform sacrifices in name, disregarding prescribed methods.
+</details>
+
+<details><summary>Telang</summary>
+
+Honoured (only) by themselves, void of humility, and full of the pride and frenzy of wealth, these calumniators (of the virtuous) perform sacrifices, which are sacrifices only in name, with ostentatiousness and against prescribed rules; indulging (their) vanity, brute force, arrogance, lust, and anger; and hating me in their own bodies and in those of others.
 </details>
 </details>
 

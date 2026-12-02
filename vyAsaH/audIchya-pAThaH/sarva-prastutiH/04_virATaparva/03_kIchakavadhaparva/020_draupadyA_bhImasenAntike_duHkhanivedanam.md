@@ -29,6 +29,11 @@ title_full = "020 द्रौपदीद्वारा भीमसेनस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Draupadi said, 'Alas, on account of that desperate gambler, I am now under Sudeshna's command, living in the palace in the guise of a Sairindhri.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं सैरन्ध्रिवेषेण चरन्ती राजवेश्मनि।  
@@ -53,6 +58,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O chastiser of foes, behold the plight of poignant woe which I, a princess, am now in. I am living in expectation of the close of this stated period. The extreme of misery, therefore, is mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Success of purpose, victory, and defeat, as regards mortals, are transitory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रवत्परिवर्तन्ते ह्यर्थाश्च व्यसनानि च।  
@@ -114,6 +129,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is in this belief that I am living in expectation of the return of prosperity to my husbands. Prosperity and adversity revolve like a wheel. It is in this belief that I am living in expectation of the return of prosperity to my husbands. That cause which bringeth on victory, may bring defeat as well. I live in this hope. Why dost thou not, O Bhimasena, regard me as one dead?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +160,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have heard that persons that give may beg: that they who slay may be slain; and that they who over-throw others may themselves be overthrown by foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +196,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nothing is difficult for Destiny and none can over-ride Destiny.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +277,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this that I am awaiting the return of favourable fortune. As a tank once dried, is filled up once again, so hoping for a change for the better, I await the return of prosperity. When one's business that hath been well-provided for is seen to be frustrated, a truly wise person should never strive for bringing back good fortune. Plunged as I am an sorrow, asked or unasked by thee to explain the purpose of these words spoken by me, I shall tell thee everything.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तु मे वचनस्यास्य कथितस्य प्रयोजनम्।  
@@ -267,6 +302,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Queen of the sons of Pandu and daughter of Drupada, who else, save myself, would wish to live, having fallen into such a plight?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महिषी पाण्डुपुत्राणां दुहिता द्रुपदस्य च।  
@@ -286,6 +326,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O represser of foes, the misery, therefore, that hath overtaken me, hath really humiliated the entire Kuru race, the Panchalas, and the sons of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +363,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surrounded by numerous brothers and father-in-law and sons, what other woman having such cause for joy, save myself, would be afflicted with such woe?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातृभिः श्वशुरैः पुत्रैर्बहुभिः परिवारिता।  
@@ -343,6 +393,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surely, I must, in my childhood, have committed act highly offensive to Dhatri through whose displeasure, O bull of the Bharata race, I have been visited with such consequences. Mark, O son of Pandu, the pallour that hath come over my complexion which not even a life in the woods fraught as it was with extreme misery, could bring about.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं हि बालया धातुर्मया वै विप्रियं कृतम्।  
@@ -367,6 +422,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou, O Pritha's son, knowest what happiness, O Bhima, was formerly mine. Even, I, who was such have now sunk into servitude. Sorely distressed, I can find no rest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +454,13 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That the mighty-armed and terrible bowman, Dhananjaya the son of Pritha, should now live like a fire that hath been put out, maketh me think of all this as attributable to Destiny. Surely, O son of Pritha, it is impossible for men to understand the destinies of creatures (in this world). I, therefore, think this downfall of yours as something that could not be averted by forethought.
+
+Alas, she who hath you all, that resemble Indra himself to attend to her comforts--even she, so chaste and exalted, hath now to attend to the comforts of others, that are to her far inferior in rank. Behold, O Pandava, my plight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +516,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is what I do not deserve. You are alive, yet behold this inversion of order that time hath brought.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्या मम मुखप्रेक्षा यूयमिन्द्रसमाः सदा।  
@@ -470,6 +542,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+She who had the whole Earth to the verge of the sea under her control, is now under the control of Sudeshna and living in fear of her. She who had dependants to walk both before and behind her, alas, now herself walketh before and behind Sudeshna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +592,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This, O Kaunteya, is another grief of mine that is intolerable. O, listen to it. She who had never, save for Kunti, pounded unguents even for her own use, now, good betide thee, poundeth sandal (for others). O Kaunteya, behold these hands of mine which were not so before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु दुःखं कौन्तेय ममासह्यं निबोध तत्।  
@@ -542,6 +624,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying this she showed him her hands marked with corns.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +660,13 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she continued, she who had never feared Kunti herself nor thee and thy brothers, now standeth in fear before Virata as a slave, anxious of what that king of kings may say unto her regarding the proper preparation of the unguents, for Matsya liketh not sandal pounded by others.'
+
+"Vaisampayana continued, 'Relating her woes thus, O Bharata, unto Bhimasena, Krishna began to weep silently, casting her eyes on Bhima. And then, with words choked in tears, and sighing repeatedly, she addressed Bhima in these words, powerfully stirring his heart, 'Signal, O Bhima, must have been my offence of old unto the gods, for, unfortunate as I am.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभेमि कुन्त्या या नाहं युष्माकं वा कदाचन।  
@@ -592,6 +686,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am yet alive, when, O Pandava, I should die.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -704,6 +803,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then that slayer of hostile heroes, Vrikodara, covering his face with those delicate hands of his wife marked with corns, began to weep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्याः करौ सूक्ष्मौ किणबद्धौ वृकोदरः।  
@@ -730,6 +834,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that mighty son of Kunti, holding the hands of Draupadi in his, shed copious tears. And afflicted with great woe, he spoke these words.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

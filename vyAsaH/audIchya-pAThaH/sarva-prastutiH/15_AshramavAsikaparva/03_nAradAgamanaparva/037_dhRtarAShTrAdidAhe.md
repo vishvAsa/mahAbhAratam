@@ -30,6 +30,13 @@ title_full = "037 नारदजीसे धृतराष्ट्र आद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After two years had elapsed from the date of the return of the Pandavas (from the retreat of their sire), the celestial Rishi, Narada, O king, came to Yudhishthira. The mighty-armed Kuru king, that foremost of speakers, viz., Yudhishthira, having duly worshipped him, caused him to take a seat. After the Rishi had rested awhile, the king asked him, saying,--'It is after a long time that I behold thy holy self arrived at my court. Art thou in peace and happiness, O learned Brahmana? What are those countries which thou hast passed through? What shall I do to thee? Do thou tell me. Thou art the foremost of regenerate ones, and thou art our highest refuge.'
+
+"Narada said, 'I have not seen thee for a long while.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विवर्षोपनिवृत्तेषु पाण्डवेषु यदृच्छया ।  
@@ -90,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence it is that I have come to thee from my ascetic retreat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के देशाः परिदृष्टास्ते किं च कार्यं करोमि ते।  
@@ -114,6 +126,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have seen many sacred waters, and the sacred stream Ganga also, O king.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +157,11 @@ _नारदजीने कहा—_ नरेश्वर! बहुत द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'People dwelling on the banks of Ganga report that the high-souled Dhritarashtra is practising the austerest of penances. Hast thou seen him there?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वदन्ति पुरुषा मेऽद्य गङ्गातीरनिवासिनः।  
@@ -159,6 +181,11 @@ _युधिष्ठिर बोले—_ भगवान्! गङ्ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Is that perpetuator of Kuru's race in peace? Are Gandhari and Pritha, and the Suta's son Sanjaya also, in peace? How, indeed, is it faring with that royal sire of mine?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +232,13 @@ _युधिष्ठिर बोले—_ भगवान्! गङ्ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to hear this, O holy one, if thou hast seen the king (and knowest of his condition).'
+
+"Narada said, 'Listen, O king, with calmness to me as I tell thee what I have heard and seen in that ascetic retreat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थिरीभूय महाराज शृणु वृत्तं यथातथम्।  
@@ -226,6 +260,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After thy return from Kurukshetra, O delighter of the Kurus, thy sire, O king, proceeded towards Gangadwara. That intelligent monarch took with him his (sacred) fire, Gandhari and his daughter-in-law Kunti, as also Sanjaya of the Suta caste, and all the Yajakas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +308,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of wealth of penances, thy sire set himself to the practice of severe austerities. He held pebbles of stone in his mouth and had air alone for his subsistence, and abstained altogether from speech. Engaged in severe penances, he was worshipped by all the ascetics in the woods. In six months the king was reduced only to a skeleton.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वने स मुनिभिः सर्वैः पूज्यमानो महातपाः।  
@@ -288,6 +332,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Gandhari subsisted on water alone, while Kunti took a little every sixth day. The sacred fire, O monarch, (belonging to the Kuru king) was duly worshipped by the sacrificing assistants that were with him, with libations of clarified butter poured on it. They did this whether the king saw the rite or not. The king had no fixed habitation. He became a wanderer through those woods. The two queens, as also Sanjaya, followed him. Sanjaya acted as the guide on even and uneven land. The faultless Pritha, O king, became the eye of Gandhari.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +418,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One day, that best of kings proceeded to a spot on the margin of Ganga. He then bathed in the sacred stream and finishing his ablutions turned his face towards his retreat. The wind rose high. A fierce forest-conflagration set in.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिद् गङ्गायाः कच्छे स नृपसत्तमः।  
@@ -409,6 +463,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It began to burn that forest all around.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दह्यत्सु मृगयूथेषु द्विजिह्वेषु समन्ततः।  
@@ -429,6 +488,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the herds of animals were being burnt all around, as also the snakes that inhabited that region, herds of wild boars began to take themselves to the nearest marshes and waters. When that forest was thus afflicted on all sides and such distress came upon all the living creatures residing there, the king, who had taken no food, was incapable of moving or exerting himself at all. Thy two mothers also, exceedingly emaciated, were unable to move.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +515,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king, seeing the conflagration approach him from all sides, addressed the Suta Sanjaya, that foremost of skilful charioteers, saying,--'Go, O Sanjaya, to such a place where the fire may not burn thee. As regards ourselves, we shall suffer our bodies to be destroyed by this fire and attain to the highest goal.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स नृपतिर्दृष्ट्वा वह्निमायान्तमन्तिकात् ॥ २२ ॥  
@@ -470,6 +539,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto him, Sanjaya, that foremost of speakers, said,--'O king, this death, brought on by a fire that is not sacred, will prove calamitous to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +587,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not, however, see any means by which thou canst escape from this conflagration. That which should next be done should be indicated by thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदत्रानन्तरं कार्यं तद् भवान् वक्तुमर्हति।  
@@ -533,6 +612,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Sanjaya the king once more said,--'This death cannot be calamitous to us, for we have left our home of our own accord. Water, fire, wind, and abstention from food, (as means of death), are laudable for ascetics.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -555,6 +639,13 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, leave us, O Sanjaya, without any delay. Having said these words to Sanjaya, the king concentrated his mind.
+
+Facing the east, he sat down, with Gandhari and Kunti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा संजयं राजा समाधाय मनस्तथा ॥ २८ ॥  
@@ -574,6 +665,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him in that attitude, Sanjaya walked round him. Endued with intelligence, Sanjaya said,--'Do thou concentrate thy soul, O puissant one.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +691,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of a Rishi, and himself possessed of great wisdom, the king acted as he was told. Restraining all the senses, he remained like a post of wood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिपुत्रो मनीषी स राजा चक्रेऽस्य तद् वचः ॥ ३० ॥  
@@ -615,6 +716,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The highly blessed Gandhari, and thy mother Pritha too, remained in the same attitude. Then thy royal sire was overtaken by the forest-conflagration. Sanjaya, his minister, succeeded in escaping from that conflagration.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +744,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I saw him on the banks of Ganga in the midst of ascetics. Endued with great energy and great intelligence, he bade them farewell and then started for the mountains of Himavat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गाकूले मया दृष्टस्तापसैः परिवारितः।  
@@ -659,6 +770,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even thus the high-souled Kuru king met with his death, and it was even thus that Gandhari and Kunti, thy two mothers, also met with death, O monarch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स निधनं प्राप्तः कुरुराजो महामनाः ॥ ३४ ॥  
@@ -678,6 +794,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In course of my wanderings at will, I saw the bodies of that king and those two queens, O Bharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +840,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many ascetics came to that retreat, having heard of the end of king Dhritarashtra. They did not at all grieve for that end of theirs. There, O best of men, I heard all the details of how the king and the two queens, O son of Pandu, had been burnt. O king of kings, thou shouldst not grieve for him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राश्रौषमहं सर्वमेतत् पुरुषसत्तम ॥ ३७ ॥  
@@ -738,6 +864,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The monarch, of his own will, as also Gandhari and thy mother, obtained that contact with fire.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -764,6 +895,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued,--'Hearing of the exit of Dhritarashtra from this world, the high-souled Pandavas all gave way to great grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा च सर्वेषां पाण्डवानां महात्मनाम् ॥ ३९ ॥  
@@ -784,6 +920,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Loud sounds or wailing were heard within the inner apartments of the palace. The citizens also, hearing of the end of the old king, uttered loud lamentations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तःपुराणां च तदा महानार्तस्वरोऽभवत् ॥ ४० ॥  
@@ -803,6 +944,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'O fie! cried king Yudhishthira in great agony, raising his arms aloft. Thinking of his mother, he wept like a child.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +971,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All his brothers too, headed by Bhimasena, did the same.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनपुरोगाश्च भ्रातरः सर्व एव ते ॥ ४२ ॥  
@@ -845,6 +996,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing that Pritha had met with such a fate, the ladies of the royal household tittered loud lamentations of grief. All the people grieved upon hearing that the old king, who had become childless, had been burnt to death and that the helpless Gandhari too had shared his fate. When those sounds of wailing ceased for a while, king Yudhishthira the just, stopping his tears by summoning all his patience, said these words."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "305 कुन्तीकी सेवासे संतुष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "And that maiden of rigid vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु कन्या महाराज ब्राह्मणं संशितव्रतम्।  
@@ -74,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O mighty monarch, by serving with a pure heart, that Brahmana of rigid vows, succeeded in gratifying him. And, O foremost of kings, saying, 'I will come back in the morning,' that best of Brahmanas sometimes came in the evening or in night. Him, however, the maiden worshipped at all hours with sumptuous food and drink and bed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं च सर्वासु वेलासु भक्ष्यभोज्यप्रतिश्रयैः।  
@@ -98,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as day after day passed away, her attentions to him, in respect of food and seat and bed, increased instead of undergoing any diminution. And, O king, even when the Brahmana reproved her, finding fault with any of her arrangements, or addressed her in harsh words, Pritha did not do anything that was disagreeable to him. And on many occasions the Brahmana came back after the appointed hour had long passed away. And on many occasions (such as the depth of night) when food was hard to procure, he said, 'Give me food!' But on all those occasions saying, 'All is ready,'--Pritha held before him the fare. And even like a disciple, daughter, or a sister, that blameless gem of a girl with a devoted heart, O king, gratified that foremost of Brahmanas. And that best of Brahmanas became well-pleased with her conduct and ministrations. And he received those attentions of hers, valuing them rightly. And, O Bharata, her father asked her every morning and evening saying, "O daughter, is the Brahmana satisfied with thy ministrations? And that illustrious maiden used to reply, 'Exceedingly well!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +139,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thereupon, the high-souled Kuntibhoja experienced the greatest delight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्भर्त्सनापवादैश्च तथैवाप्रियया गिरा ।  
@@ -149,6 +169,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when after a full year that best of ascetics was unable to find any fault whatever in Pritha, who was engaged in ministering unto him, well-pleased he said unto her, 'O gentle maid, I have been well-pleased with thy attentions, O beautiful girl! Do thou, O blessed girl, ask even for such boons as are difficult of being obtained by men in this world, and obtaining which, thou mayst surpass in fame all the women in this world'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यस्ते काले पुनश्चैति न चैति बहुशो द्विजः।  
@@ -168,6 +193,13 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At these words of his, Kunti said, 'Everything hath already been done in my behalf since thou, O chief of those that are versed in the Vedas, and my father also, have been pleased with me! As regards the boons, I consider them as already obtained by me, O Brahmana!' The Brahmana thereupon said, 'If, O gentle maid, thou dost not, O thou of sweet smiles, wish to obtain boons from me, do thou then take this mantra from me for invoking the celestials! Any one amongst the celestials whom thou mayst invoke by uttering this mantra, will appear before thee and be under thy power. Willing or not, by virtue of this mantra, that deity in gentle guise, and assuming the obedient attitude of slave, will become subject to thy power!'"
+
+Vaisampayana continued, "Thus addressed, that faultless maiden could-not, O king, from fear of a curse, refuse tor the second time compliance with the wishes of that best of the twice-born ones. Then, O king, that Brahmana imparted unto that girl of faultless limbs those mantras which are recited in the beginning of the Atharvan Veda.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +297,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, having imparted unto her those mantras, he said unto Kuntibhoja. 'I have, O monarch, dwelt happily in thy house, always worshipped with due regard and gratified by thy daughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं सा परममित्येव प्रत्युवाच यशस्विनी।  
@@ -288,6 +325,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall now depart.' And saying this, he vanished there and then. And beholding that Brahmana vanish there and then, the king was struck with amazement. And the monarch then treated his daughter Pritha with proper regard."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +395,11 @@ _कुन्ती बोली—_ वेदवेत्ताओंमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "When that foremost of Brahmanas had gone away on some other errand, the maiden began to ponder over the virtue of those mantras. And she said to herself, 'Of what nature are those mantras that have been bestowed on me by that high-souled one? I shall without delay test their power'. And as she was thinking in this way, she suddenly perceived indications of the approach of her season. And her season having arrived, while she was yet unmarried, she blushed in shame. And it came to pass that as she was seated in her chamber on a rich bed, she beheld the solar orb rising in the east. And both the mind and the eyes of that maiden of excellent waist became rivetted fast upon the solar orb. And she gazed and gazed on that orb without being satiated with the beauty of the morning Sun. And she suddenly became gifted with celestial sight. And then she beheld that god of divine form accoutred in mail and adorned with ear-rings. And at sight of the god, O lord of men, she became curious as to the (potency of the) mantras. And thereupon that maiden resolved to invoke him. And having recourse to Pranayama, she invoked the Maker of day. And thus invoked by her, O king, the Maker of day speedily presented himself. And he was of a yellowish hue like honey, and was possessed of mighty arms, and his neck was marked with lines like those of a conchshell. And furnished with armlets, and decked with a diadem, he came smiling, and illumining all the directions. And it was by Yoga power that he divided himself in twain, one of which continued to give heat, and the other appeared before Kunti. And he addressed Kunti in words that were exceedingly sweet, saying, 'O gentle maiden, over-powered by the mantras, I come hither obedient to thee. Subject as I am to thy power, what shall I do, O queen? Tell me, for I shall do whatever thou mayst command? Hearing these words of the deity, Kunti said, 'O worshipful one, go thou back to the place thou hast come from! I invoked thee from curiosity alone. Pardon me, O worshipful one!' Surya then said, 'O damsel of slender waist, I will, even as thou hast said, return to the place I have come from! Having called a celestial, it is not, however, proper to send him away in vain. Thy intention, O blessed one, it is to have from Surya a son furnished with a coat of mail and ear-rings, and who in point of prowess would be beyond compare in this world! Do thou, therefore, O damsel of elephantine gait, surrender thy person to me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि नेच्छसि मत्तस्त्वं वरं भद्रे शुचिस्मिते।  
@@ -373,6 +420,11 @@ _ब्राह्मणने कहा—_ भद्रे! पवित्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shall then have, O lady, a son after thy wish! O gentle girl, O thou of sweet smiles, I will go back after having known thee! If thou do not gratify me to-day by obeying my word, I shall in anger curse thee, thy father and that Brahmana also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं यं देवं त्वमेतेन मन्त्रेणावाहयिष्यसि।  
@@ -392,6 +444,11 @@ _ब्राह्मणने कहा—_ भद्रे! पवित्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For thy fault, I will surely consume them all, and I shall inflict condign punishment on that foolish father of thine that knoweth not this transgression of thine and on that Brahmana who hath bestowed the mantras on thee without knowing thy disposition and character!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -450,6 +507,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yonder are all the celestials in heaven, with Purandara at their head, who are looking at me with derisive smiles at my being deceived by thee, O lady! Look at those celestials, for thou art now possessed of celestial sight! Before this I have endued thee with celestial vision, in consequence of which thou couldst see me!'"
+
+Vaisampayana continued, "Thereupon the princess beheld the celestials standing in the firmament, each in his proper sphere, even as she saw before her that highly resplendent deity furnished with rays, viz., Surya himself. And beholding them all, the girl became frightened and her face was suffused with blushes of shame. And then she addressed Surya, saying, 'O lord of rays, go thou back to thy own region. On account of my maidenhood, this outrage of thine is fraught with woe to me! It is only one's father, mother, and other superiors, that are capable of giving away their daughter's body. Virtue I shall never sacrifice, seeing that in this world the keeping of their persons inviolate is deemed as the highest duty of women, and is held in high regard! O thou possessed of wealth of splendour, it is only to test the power of my mantras that I have, from mere childishness, summoned thee. Considering that this hath been done by a girl of tender years, it behoveth thee, O lord, to forgive her!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तामनवद्याङ्गीं ग्राहयामास स द्विजः।  
@@ -478,6 +542,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Surya said, 'It is because I consider thee a girl that, O Kunti, I am speaking to thee so mildly. To one that is not so I would not concede this. Do thou, O Kunti, surrender thyself! Thou shalt surely attain happiness thereby.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रदाय तु राजेन्द्र कुन्तिभोजमुवाच ह।  
@@ -504,6 +573,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Since, O timid maiden, thou hast invoked me with mantras, it is not proper for me to go away without any purpose being attained, for, if I do so I shall then. O thou of faultless limbs, be the object of laughter in the world, and, O beauteous damsel, a bye-word with all the celestials. Do thou, therefore, yield to me! By that thou shalt obtain a son even like myself, and thou shalt also be much praised in all the world.'" [^g3_3_304_2_n1]
+
+[^g3_3_304_2_n1]: In the original., Vimanam, i. e., a car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

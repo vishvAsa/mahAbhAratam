@@ -29,6 +29,11 @@ title_full = "216 स्वप्न और सुपुप्ति-अवस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'The yogin who wishes to always practise sinless Brahmacharya and who is impressed with the faults attaching to dreams should, with his whole heart, seek to abandon sleep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्कल्मषं ब्रह्मचर्यमिच्छता चरितुं सदा।  
@@ -48,6 +53,11 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In dreams, the embodied soul, affected by the attributes of Passion and Darkness, seems to become possessed of another body and move and act influenced by desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +119,11 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of application for the acquisition of knowledge and of continued reflection and recapitulation, the yogin remains always awake. Indeed, the yogin can keep himself continually awake by devoting himself to knowledge. On this topic it has been asked what is this state in which the embodied creature thinks himself surrounded by and engaged in objects and acts? True it is that the embodied being, with its senses really suspended, still thinks itself to be possessed of body with all the senses of knowledge and of action. As regards the question started, it is said that that master of yoga, named Hari, comprehends truly how it happens. The great Rishis say that the explanation offered by Hari is correct and consistent with reason. The learned say that it is in consequence of the senses being worn out with fatigue, dreams are experienced by all creatures. (Though the senses are suspended) the mind, however, never disappears (or becomes inactive) and hence arise dreams.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रोच्यते यथा ह्येतद् वेद योगेश्वरो हरिः।  
@@ -134,6 +149,11 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is said by all to be their noted cause.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +195,11 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the imaginings of a person that is awake and engaged in acts, are due only to the creative power of the mind, after the same manner the impressions in a dream appertain only to the mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्काराणामसंख्यानां कामात्मा तदवाप्नुयात् ।  
@@ -200,6 +225,11 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A person with desire and attachment obtains those imaginings (in dreams) based upon the impressions of countless lives in the past. Nothing that impresses the mind once is ever lost, and the Soul being cognisant of all those impressions causes them to come forth from obscurity. Whichever among the three attributes of Goodness, Passion, and Darkness is brought about by the influence of past acts and by whichever amongst them the mind is affected for the time being in whatever way, the elements (in their subtile forms) display or indicate accordingly (in the way of images). After images have thus been produced, the particular attribute of Goodness or Passion or Darkness that may have been brought by past act rises in the mind and conduces to its last result, viz., happiness or misery.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +277,11 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those images having wind, bile, and phlegm for their chief causes, which men apprehend through ignorance and in consequence of propensities fraught with Passion and Darkness, cannot, it has been said, be easily discarded.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पश्यन्त्यसम्बुद्ध्या वातपित्तकफोत्तरान् ।  
@@ -293,6 +328,13 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever objects again a person perceives in the mind (while wakeful) through the senses in a state of perspicuity are apprehended by the mind in dreams while the senses are obscured in respect of their functions. The Mind exists unobstructedly in all things.
+
+This is due to the nature of the Soul. The Soul should be comprehended. All the elements and the objects they compose exist in the Soul. In the state called dreamless slumber (sushupti), the manifest human body which, of course, is the door of dreams, disappears in the mind. Occupying the body the mind enters the soul which is manifest and upon which all existent and non-existent things depend, and becomes transformed into a wakeful witness with certainty of apprehension.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यापकं सर्वभूतेषु वर्ततेऽप्रतिघं मनः।  
@@ -335,6 +377,11 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus dwelling in pure Consciousness which is the soul of all things; it is regarded by the learned as transcending both Consciousness and all things in the universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लिप्सेत मनसा यश्च संकल्पादैश्वरं गुणम्।  
@@ -354,6 +401,11 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That yogin who in consequence of desire covets any of the divine attributes (of Knowledge or Renunciation, etc.) should regard a pure mind to be identical with the object of his desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +433,11 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All things rest in a pure mind or soul. This is the result attained to by one who is engaged in penances. That yogin, however, who has crossed Darkness or ignorance, becomes possessed of transcending effulgence. When darkness or ignorance has been transcended, the embodied Soul becomes Supreme Brahma, the cause of the universe. The deities have penances and Vedic rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपो ह्यधिष्ठितं देवैस्तपोघ्नमसुरैस्तमः ।  
@@ -400,6 +457,13 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Darkness (or pride and cruelty), which is destructive of the former, has been adopted by the Asuras. This, viz., Brahma, which has been said to have Knowledge only for its attribute, is difficult of attainment by either the deities or the Asuras.
+
+It should be known that the qualities of Goodness, Passion and Darkness belong to the deities and the Asuras. Goodness is the attribute of the deities; while the two others belong to the Asuras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +485,11 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Brahma transcends all those attributes. It is pure Knowledge. It is Deathlessness. It is pure effulgence. It is undeteriorating. Those persons of cleansed souls who know Brahma attain to the highest end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म तत् परमं ज्ञानममृतं ज्योतिरक्षरम्।  
@@ -440,6 +509,11 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One having knowledge for one's eye can say this much with the aid of reason and analogy. Brahma which is indestructible can be comprehended by only withdrawing the senses and the mind (from external objects into the soul itself).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

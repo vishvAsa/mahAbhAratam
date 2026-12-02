@@ -40,6 +40,11 @@ title = "14 ततः स"
 
 11.14 Then Arjuna became overcome with amazement on seeing the Lord, at a point of whose being this wonderful universe in its entirely stands supported, who enables all things to act, and who is the possesor of a host of auspicious attributes like omniscience. With his hairs standing erect, he bowed down like a stick, and with folded hands, he spoke thus:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Then, struck with amazement, and hairs thrilling in ecstasy, did Dhanañjaya reverently bow his head to the Deva, and did, palms joined exclaim.
+</details>
 </details>
 
 </div>
@@ -121,9 +126,21 @@ You'-thus expressing his own experience,
 परमानन्दास्वादरूपेणाद्भुतरसो भवतीति सूचितम्।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 तत इति। ततः स धनञ्जयः विस्मयाविष्टो हृष्टरोमा चाभवत्। भूत्वेति वा शेषः। शिरसा देवं प्रणम्य कृताञ्जलिपुटःसन् इदमभाषत॥१४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Then he, Dhanañjaya, filled with amazement, with his hair standing on end, bowed down with his head, and, with joined palms, thus addressed the God.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तत इति । धनंजयः ततो विश्वरूपदर्शनानन्तरं विस्मयेनाश्चर्येणाविष्टो व्याप्तो भूत्वा हृष्टानि पुलकितानि रोमाणि यस्य सो ऽयं हृष्टरोमा सन् देवं देदीप्यमानं विष्णुं प्रणम्य भक्तिश्रद्धाऽतिशयेन कृताञ्जलिः संपुटीकृतहस्तो भूत्वा ऽभाषत उक्तवान् ।  
+भगवदनुग्रहात्तद्विश्वरूपं यथा दृष्टं तथा स्वानुभवमाविष्कुर्वन् अर्जुन उवाच—पश्यामीति सप्तभिः ।
 </details>
 </details>
 
@@ -141,6 +158,11 @@ You'-thus expressing his own experience,
 
 ॥11.14॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Then he, Dhananjaya, overwhelmed with astonishment, his hair upstanding, bowed down his head to the Lord, and with joined hands spoke.
+</details>
 </details>
 
 </div>
@@ -156,6 +178,20 @@ You'-thus expressing his own experience,
 <details><summary>शङ्करनारायणः</summary>
 
 11.14 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ततः स विस्मयाविष्टो हृष्टरोमा धनञ्जयः ।  
+प्रणम्य शिरसा देवं कृताञ्जलिरभाषत ॥ १४ ॥
+
+ततः तादृगत्यद्भुतभगवद्रूपसाक्षात्कारक्षणादनन्तरं  
+पुनर्मानुषभावाविर्भावेऽपि अनुभूतपरतत्त्वस्मरणजनितेन  
+विस्मयेन आविष्टः आक्रान्तचित्तवृत्तिः, अत एव हृष्टरोमा  
+संजातपुलकः धनञ्जयः देवकीपुत्रं पुरोवर्तिनं  
+साक्षात्कृतनिरतिशयप्रभावत्वात् संजाततद्विषयबहुमानातिशयो  
+मूर्ध्ना प्रणामं कृत्वा कृताञ्जलिः सन् इदं वक्ष्यमाणं  
+अभाषत उवाचेति ॥ १४ ॥
 </details>
 </details>
 
@@ -229,6 +265,20 @@ Dhananjaya (Arjuna) with his head bowed to the God and with folded palms spoke \
 11.14 ततः then; सः he; विस्मयाविष्टः filled with wonder; हृष्टरोमा with hair standing on end; धनञ्जयः Arjuna; प्रणम्य having prostrated; शिरसा
 with (his) head; देवम् the God; कृताञ्जलिः with joined palms; अभाषत
 spoke.Commentary Tatah Then; having seen the Cosmic Form.Arjuna joined his palms in order to do prostration to the Cosmic Form. The great hero had attained true humility which the bowed head and joined palms represented; and which is the essential ingredient of devotion.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Then Dhananjaya, filled with wonder and his hairs standing on end, bowing his head before the Lord said with joined palms.
+</details>
+
+<details><summary>Telang</summary>
+
+Then Dhanañgaya filled with amazement, and with hair standing on end, bowed his head before the god, and spoke with joined hands. [^telang_11_p3_n1] [^telang_11_p3_n2]
+
+[^telang_11_p3_n1]: Cf. p. 90 supra. Sankara explains it as meaning 'pervading everything.' The expression occurs in the Nrisimha-tâpinî-upanishad, p. 50, where it is said, 'as, without organs, it sees, hears, goes, takes from all sides and pervades everything, therefore it has faces on all sides.'
+
+[^telang_11_p3_n2]: Gods, manes, men, and so forth.
 </details>
 </details>
 

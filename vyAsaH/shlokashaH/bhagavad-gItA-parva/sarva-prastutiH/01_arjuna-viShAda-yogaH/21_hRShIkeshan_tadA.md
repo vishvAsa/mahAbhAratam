@@ -43,6 +43,11 @@ title = "21 हृषीकेशन् तदा"
 
 1.20 - 1.25 Arjuna said - Sanjaya said Thus, directed by him, Sri Krsna did immediately as He had been directed, while Bhisma, Drona and others and all the kings were looking on. Such is the prospect of victory for your men.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Address Hrishīkeṣafootnote{Kṛishṇa's name, see note 2, p. 13.} this-wise:—'O Lord of Earth! Achyutafootnote{Do. see note 3, p. 2.}! do Thou place my chariot between the two armies,
+</details>
 </details>
 
 </div>
@@ -122,9 +127,20 @@ starts from 2.10.
 निर्विकारत्वेन नियोगनिमित्तः कोपोऽपि परिहृतः।
 </details>
 
+
 <details><summary>रामरायः - २१</summary>
 
 हृषीकेशमिति। हे महीपते धृतराष्ट्र ! हृषीकेशं प्रति तदा इदं वक्ष्यमाणं वाक्यं वचनमाह— हे अच्युत! मे रथमुभयोः सेनयोर्मध्ये स्थापय॥२१॥
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+हृषीकेशमिति । तदा हृषिकेशमिदं वक्ष्यमाणं वाक्यमाह—सेनयोरिति । योद्धुकामान्युयुत्सून् । अतएवावस्थितान्सेनां सन्नह्य युद्धायोद्युक्तानेतान्योधान्सर्वान् यावत् यावति देशे स्थित्वाऽहं निरीक्षे सम्यक्पश्यामि हे अच्युत, तावन्तं देशं मे रथं नीत्वा सेनयोरुभयोर्मध्ये स्थापय । किमिह सेनां द्रष्टुमागतोऽसि वा त्वमित्यत आह-कैरिति । अस्मिन् रणसमुद्यमे युद्धव्यापारे कैः सह मया योद्धव्यं युद्धं कर्तव्यं भवतीति द्वयोरर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सेनयोरिति । उभयोः सेनयोः मध्ये मे मम रथं स्थापयेत्यर्जुनेन स्वधामतो जात्वपि न च्यवत इत्यच्युतेति संबोधनया स्वयं सर्वनियामको ऽपि भगवान्सारथ्ये नियुज्यते । सर्वेश्वरो यन्नियोगमनुवर्तते तस्य किमशक्यम् । भक्तचित्तानुवर्तनं भगवतो ऽपि युक्तमेव भक्तवश्यत्वप्रसिद्धेरित्यभिप्रायः ॥ -२१ ॥ रथस्थापनप्रदेशं निर्दिशति--
 </details>
 </details>
 
@@ -144,6 +160,13 @@ starts from 2.11.
 ॥1.21॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And then speaketh (spoke) this word to Hrishikesa, O Lord of earth,
+
+"Achyuta, stay my chariot in the middle of these two armies,
+</details>
 </details>
 
 </div>
@@ -159,6 +182,14 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अर्जुन उवाच
+
+सेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ।  
+यावदेतान्निरीक्षेऽहं योद्धुकामानवस्थितान् ॥ २२ ॥
 </details>
 </details>
 

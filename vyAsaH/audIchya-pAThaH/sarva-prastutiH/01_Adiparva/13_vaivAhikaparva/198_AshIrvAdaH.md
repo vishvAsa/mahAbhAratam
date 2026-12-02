@@ -60,6 +60,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Vaivahika Parva continued)
+
+"Vaisampayana said, 'King Drupada, after his alliance with the Pandavas, had all his fears dispelled. Indeed, the monarch no longer stood in fear even of the gods. The ladies of the illustrious Drupada's household approached Kunti and introduced themselves unto her, mentioning their respective names, and worshipped her feet with heads touching the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीमासाद्य ता नार्यो द्रुपदस्य महात्मनः।  
@@ -111,6 +118,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Krishna also, attired in red silk and her wrists still encircled with the auspicious thread, saluting her mother-in-law with reverence, stood contentedly before her with joined palms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपलक्षणसम्पन्नां शीलाचारसमन्विताम् ।  
@@ -132,6 +144,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Pritha, out of affection, pronounced a blessing upon her daughter-in-law endued with great beauty and every auspicious mark and possessed of a sweet disposition and good character, saying, 'Be thou unto thy husband as Sachi unto Indra, Swaha unto Vibhavasu, Rohini unto Soma, Damayanti unto Nala, Bhadra unto Vaisravana, Arundhati unto Vasishtha, Lakshmi unto Narayana! O amiable one, be thou the mother of long-lived and heroic children, and possessed of everything that can make thee happy!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +180,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let luck and prosperity ever wait on thee! Wait thou ever on husbands engaged in the performance of grand sacrifices. Be thou devoted to thy husbands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवसूर्वीरसूर्भद्रे बहुसौख्यसमन्विता ।  
@@ -187,6 +209,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And let thy days be ever passed in duly entertaining and reverencing guests and strangers arrived at thy abode, and the pious and the old; children and superiors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +241,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Be thou installed as the Queen of the kingdom and the capital of Kurujangala, with thy husband Yudhishthira the just! O daughter, let the whole earth, conquered by the prowess of thy husbands endued with great strength, be given away by thee unto Brahmanas at horse-sacrifice!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरुजाङ्गलमुख्येषु राष्ट्रेषु नगरेषु च।  
@@ -238,6 +270,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O accomplished one whatever gems there are on earth possessed of superior virtues, obtain them, O lucky one, and be thou happy for a full hundred years!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +316,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O daughter-in-law, as I rejoice today beholding thee attired in red silk, so shall I rejoice again, when, O accomplished one, I behold thee become the mother of a son!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा च त्वाभिनन्दामि वध्वद्य क्षौमसंवृताम्।  
@@ -312,6 +354,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'After the sons of Pandu had been married, Hari (Krishna) sent unto them (as presents) various gold ornaments set with pearls and black gems (lapis lazuli). And Madhava (Krishna) also sent unto them costly robes manufactured in various countries, and many beautiful and soft blankets and hides of great value, and many costly beds and carpets and vehicles. He also sent them vessels by hundreds, set with gems and diamonds. And Krishna also gave them female servants by thousands, brought from various countries, and endued with beauty, youth and accomplishments and decked with every ornament.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +411,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He also gave them many well-trained elephants brought from the country of Madra, and many excellent horses in costly harness, cars drawn by horses of excellent colours and large teeth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजान् विनीतान् भद्रांश्च सदश्वांश्च स्वलंकृतान्।  
@@ -392,6 +444,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The slayer of Madhu, of immeasurable soul, also sent them coins of pure gold by crores upon crores in separate heaps. And Yudhishthira the just, desirous of gratifying Govinda, accepted all those presents with great joy.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

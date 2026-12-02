@@ -33,6 +33,11 @@ title_full = "112 द्रोणाचार्यका अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "The heroic Drona, that great bowman endued with the prowess of an infuriate elephant, that foremost of men possessed of great might, taking up his large bow which was capable of checking even an infuriate elephant, and shaking it (in his hands), was engaged in afflicting the Pandava ranks, having penetrated into their midst. That valiant warrior acquainted with every omen, beholding the omens on all sides, addressed his son who also was scorching the hostile ranks and said these words, 'This is that day, O son, on which the mighty Partha, desirous of slaying Bhishma in battle, will exert himself to the best of his might. My arrows are coming out (of the quiver, of their own accord).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ वीरो महेष्वासो मत्तवारणविक्रमः।  
@@ -93,6 +98,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My bow seems to yawn. My weapon seems unwilling to obey my behests, and my heart also is cheerless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पतन्ति हि मे बाणा धनुः प्रस्फुरतीव च।  
@@ -118,6 +128,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Animals and birds are uttering fearful and incessant cries. Vultures seem to disappear beneath the feet of the Bharata troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +185,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Sun himself seems to have lost hue. The quarters are all ablaze. The Earth seems to shriek, inspire fear, and tremble everywhere. Kankas, and vultures, and cranes are frequently crying. Jackals are uttering inauspicious and fierce yells foreboding great danger. Large meteors seem to fall from the centre of the solar disc.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कङ्का गृध्रा बलाकाश्च व्याहरन्ति मुहुर्मुहुः।  
@@ -196,6 +216,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The constellation called Parigha, with a trunkless form, appeareth around the Sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +261,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The solar and the lunar discs have become awful, foreboding great danger to Kshatriyas about the mangling of their bodies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +318,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The idols of the Kuru king in his temples tremble and laugh and dance and weep. The illustrious Moon riseth with his horns downward. The bodies of the kings belonging to the Kuru army all seem to be pale, and though clad in mail, are shorn of splendour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वपूंषि च नरेन्द्राणां विगताभानि लक्षये।  
@@ -307,6 +342,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The loud blare of Panchajanya and the twang of Gandiva are heard on all sides of both the armies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +393,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, Arjuna, relying upon his great weapons and avoiding other warriors will advance upon the grandsire. The pores of my body are contracting, and my heart also is depressed, thinking, O mighty-armed one, of the encounter between Bhishma and Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृष्यन्ति रोमकूपाणि सीदतीव च मे मनः।  
@@ -372,6 +417,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Keeping on his fore the Panchala prince of sinful soul and conversant with deceit, Partha is proceeding towards Bhishma for battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +449,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhishma said before that he would not slay Sikhandin. By the Creator had that one been made female, though through chance he subsequently became a male person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रवीच्च पुरा भीष्मो नाहं हन्यां शिखण्डिनम्।  
@@ -418,6 +473,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That mighty son of Yajnasena is also an inauspicious omen (by himself). The son of the Ocean-going (Ganga) will not strike that person of inauspicious self.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +525,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thinking of this, viz., that Arjuna, excited with wrath, is about to fall upon the aged Kuru grandsire, my heart is exceedingly depressed. The wrath of Yudhishthira, an encounter between Bhishma and Arjuna in battle, and an endeavour like this (of the shooting of weapons) by myself,--these (three) are certainly fraught with great harm to creatures. Arjuna is endued with great energy;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्य च क्रोधो भीष्मश्चार्जुनसङ्गतः।  
@@ -489,6 +554,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+he is powerful, brave, accomplished in weapons, and possessed of valour that is very active.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +586,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Capable of shooting his arrows to a great distance and shooting them with force, he is, besides, acquainted with omens, Endued with great might and intelligence, and above fatigue, that foremost of warriors is incapable of defeat by the very gods with Vasava at their head. The son of Pandu possesses terrible weapons and is ever victorious in battle. Avoiding his path, go thou to battle (for Bhishma's victory) O thou of rigid vows. Today in this dreadful battle thou wilt behold a great carnage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजेयः समरे चापि देवैरपि सवासवैः।  
@@ -535,6 +610,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The beautiful and costly coats of mail, decked with gold, of brave warriors will be pierced with straight shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -588,6 +668,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the tops of standards, and bearded javelins, and bows, and bright lances of sharp points, and darts bright with gold, and the standards on the backs of elephants, will all be cut off by Kiritin in wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रासाश्च विमलास्तीक्ष्णाः शक्त्यश्च कनकोज्ज्वलाः।  
@@ -633,6 +718,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son, this is not the time when dependants should take care of their lives. Go to battle, keeping heaven before thee, and for the sake of fame and victory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथनागहयावर्तां महाघोरां सुदुर्गमाम् ।  
@@ -654,6 +744,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, the ape-bannered (Arjuna) crosseth on his car the river of battle that is awful and incapable of being easily crossed, and hath cars, elephants, and steeds, for its eddies.
+
+Regard for Brahmanas, self-restraint, liberality, asceticism, and noble conduct, are seen in Yudhishthira alone who hath for his brothers Dhananjaya, and the mighty Bhimasena, and the twin sons of Madri by Pandu, and who hath Vasudeva of the Vrishni race for his protector.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -682,6 +779,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wrath, born of grief, of that Yudhishthira whose body hath been purified by the flames of penance, directed to the wicked-souled son of Dhritarashtra, is consuming this Bharata host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैष मन्युप्रभवो धार्तराष्ट्रस्य दुर्मतेः।  
@@ -707,6 +809,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There cometh Partha, having Vasudeva for his protector, checking (as he cometh) this entire Dhartarashtra army.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष संदृश्यते पार्थो वासुदेवव्यपाश्रयः।  
@@ -727,6 +834,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, Kiritin is agitating this host like a large whale agitating the vast sea of crested waves. Hark, cries of distress and woe are heard in the van of the army.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदालोक्यते सैन्यं क्षोभ्यमाणं किरीटिना।  
@@ -746,6 +858,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Go, encounter the heir of the Panchala king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -773,6 +890,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As for myself, I will proceed against Yudhishthira. The heart of king Yudhishthira's very strong array is difficult of access. Inaccessible as the interior of the sea, it is guarded on all sides by Atirathas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्गमं ह्यन्तरं राज्ञो व्यूहस्यामिततेजसः।  
@@ -792,6 +914,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Satyaki, and Abhimanyu and Dhrishtadyumna, and Vrikodara, and the twins, even these are protecting that ruler of men, viz., king Yudhishthira.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -813,6 +940,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dark as the younger brother of Indra, and risen like a tall Sala, behold Abhimanyu advancing at the head of the (Pandava) host, like a second Phalguna!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपेन्द्रसदृशः श्यामो महाशाल इवोद्‌गतः।  
@@ -832,6 +964,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Take up thy mighty weapons, and with thy large bow in hand proceed against the royal son of Prishata (viz., Sikhandin), and against Vrikodara. Who is there that doth not wish his dear son to live for many years?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -853,6 +990,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Keeping the duties of a Kshatriya, however, before me, I am engaging thee (to this task). So Bhishma also, in this battle, is consuming the mighty host of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को हि नेच्छेत् प्रियं पुत्रं जीवन्तं शाश्वतीः समाः।  
@@ -872,6 +1014,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son, he is, in battle, equal to Yama or Varuna himself.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

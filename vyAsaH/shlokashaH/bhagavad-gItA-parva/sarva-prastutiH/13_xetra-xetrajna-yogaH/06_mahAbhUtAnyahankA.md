@@ -46,6 +46,11 @@ taste and smell. Desire, hatred, pleasure and pain, being the transformation of 
 'In the experience of pleasure and pain, the self is said to be the cause' (13.20). The combination of elements serves as the support
 (Adhrti) of the intelligent self. As such, the word Adhrti means substratum. The combination of material elements has arisen as the substratum for the self to experience pleasure and pain, and for aciring worldly experiences and the final release. The combination of elements is formed by substances commencing from the Prakrti and ending with the earth; it is the basis of senses which are endowed with the modifications of the nature of desire, hatred, pleasure and pain. These form a Sanghata or an association of elements. It serves as the basis of the experience of pleasure and pain by the individual self. This is what is said of the Ksetra. This Ksetra has been explained briefly with its modifications and effects. Now certain alities, the effects of the Ksetra, worthy of being acired as being the means for securing the knowledge of the self, are enumerated.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Longing and aversion; joy and affliction, constitute Kshetra with its mutations. This is (thus) briefly described—this aggregate, this basis for the soul.'footnote{Cp: Bh: Gī: VII-4.}
+</details>
 </details>
 
 </div>
@@ -204,6 +209,7 @@ field:
 तान्येतानि साङ्ख्याश्चतुर्विंशतितत्त्वान्याचक्षते।
 </details>
 
+
 <details><summary>रामरायः - ६</summary>
 
 महाभूतानीति। सर्वविकाराः सर्वकार्याणि। सूक्ष्माणीति। अपञ्चीकृतानीत्यर्थः। प्रकृत्यवधारणार्थ इत्यस्यार्थं स्वयमेवाह— एतावत्येवेति। भेदसमुच्चयः प्रकृत्यवान्तरभेदसमुच्चय इत्यर्थः। बुद्ध्युत्पादकत्वात् ज्ञानजनकत्वात्। शब्दादय इति। शब्दादिगुणकपञ्च- स्थूलभूतानीत्यर्थः। स्थूलानि त्विन्द्रियगोचरशब्देनाभिधास्यन्त इत्युक्तत्वात्। स्थूलसूक्ष्मभेदाद् भूतानि दश, ज्ञानकर्मभेदादिन्द्रियाणि दश, मनोबुद्ध्यहङ्कारभेदाद् अन्तःकरणत्रयं, प्रकृतिरेका मिलित्वा चतुर्विंशतिः। कपिलावतारोक्तसाङ्ख्याद् भिन्नमस्ति किञ्चित् साङ्ख्यं नाम मतम्। यत्रायं तत्त्वसंग्रहश्लोकः `–` ‘मूलप्रकृतिरविकृतिर्महदाद्याः प्रकृतिविकृतयः सप्त। षोडशकश्च विकारो न प्रकृतिर्न विकृतिः पुरुषः’ इति। सप्त महदहङ्कारपञ्चतन्मात्राणि। षोडश इन्द्रियदशकं स्थूलभूतपञ्चकं मनश्च। अत्र महत्तत्वं बुद्धिरिति विवेकः। पुरुषस्तु पञ्चविंशः। आचक्षत इति कथयन्ति। साङ्ख्याः आचक्षते इत्यनेन न वेदान्तमते तत्त्वत्वमेतेषामिति सूचितम् , ब्रह्मभिन्नस्य सर्वस्याप्यतत्त्वत्वात्। ‘तत्त्वं नारायणः परः’ इति श्रुतेः। 
@@ -213,6 +219,23 @@ field:
 ननु इन्द्रियगोचरशब्देन यदि शब्दादिविषयाः गृह्यन्ते, तर्हि स्थूलभूतपञ्चकस्याक्षेत्रत्वम् ; यदि स्थूलभूतानि गृह्यन्ते, तर्हि शब्दादिविषयाणामक्षेत्रत्वमिति चेत्? नैष दोषः, शब्दादिविषयपञ्चकातिरिक्तस्थूलभूतपदवाच्यवस्तुन एवाभावात्। न हि गन्धरसा- द्यतिरिक्तपृथिवीजलादिसद्भावः। बुद्ध्या पृथिवीजलादिभ्यः सकाशाद् गन्धरसादिषु विवेचितेषु सत्सु पृथ्व्यादीनां निस्तत्त्वत्वसिद्धेः। अत एव साङ्ख्यैरपि पृथिव्यादयः पञ्च शब्दादयः पञ्च च पृथङ् न गृहीताः। तस्माच्छब्दादय एव शब्दादिगुणकपञ्चभूतानीति स्थितम्। ततश्च शब्दादिगुणानां गगनादिद्रव्याणां च क्षेत्रत्वमिति सिद्धम्। न च प्राणस्य पृथगनुक्तिरिति वाच्यम् ; तस्यान्तरवायुत्वेन वायावन्तर्भावादिति ॥५॥
 
 [[६५२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Desire, hatred, pleasure, pain, the aggregate, intelligence, courage;—the Kshetra has been thus briefly described with its modifications.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+महाभूतानीति द्वाभ्याम् । महाभूतानि भवन्तीति भूतान्याकाशादीनि सूक्ष्माण्यपञ्चीकृतानि । स्थूलानि तु पञ्च चेन्द्रियगोचरा इति वक्ष्यति ततोऽत्र तन्मात्राण्येव गृह्यन्ते । भूतशब्देन महान्ति च तानि भूतानि च महाभूतानि सर्वकार्यव्यापकत्वात् भूतानां महत्त्वम् । अहंकारो महाभूतकारणम् ऽअहंकारात्पञ्चतन्मात्राणिऽ इति श्रुतेः । बुद्धिमहत्तत्त्वमहंकारकारणं ऽमहतोऽहंकारःऽ इति श्रुतेः महतः कारणमव्यक्तं मूलप्रकृतिर्महदादिवन्न व्यज्यत इत्यव्यक्तमव्याकृतं जगद्बीजं त्रिगुणात्मकं परमेश्वरशक्तिरपरा ऽभिन्ना प्रकृतिरष्टधा ! अपरेयम्ऽ इति च ऽदैवी ह्येषा गुणमयी मम माया दुरत्ययाऽ इत्युक्तलक्षणाष्टधाभिन्ना त्वपरैव प्रकृतिरिति प्रकृतिस्वरूपावधारणार्थ एवकारः । चकारः समुच्चयार्थः । अव्यक्तमेव क्षेत्रस्य स्वाभाविकं रूपं महदादिभिः सप्तभिः ऽइन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचराःऽ इति वक्ष्यमाणैश्च षोडशभिर्विकारैर्यद्विकारीत्युक्तविशेषणवतः क्षेत्रस्यैव वैकारिकं रूपम्, चक्षुरादीनि वागादीनि च दशेन्द्रियाणि एकमन्तरिन्द्रियं मनश्चैकादश तथेन्द्रियगोचराः शब्दादयः पञ्च च मिलित्वा षोडशविकाराः पञ्चमहाभूतानि महदहंकारावव्यक्तं च चतुर्विंशतिपदार्थाः । ऽमूलप्रकृतिरविकृतिर्महदाद्याः प्रकृतिविकृतयः सप्त । षोडशकश्च विकारो न प्रकृतिर्न विकृतिः पुरुषः ॥ ऽ इति सांख्यानां चतुर्विंशतितत्त्वानि भवन्ति ।  
+यादृक्चेत्युक्तविशेषणं स्फुटयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+महाभूतानीति । महान्ति च तानि भूतानि च महाभूतानि अपञ्चीकृतपञ्चमहाभूतानीत्यर्थः । सर्वविकारव्यापकत्वात् । अहंकारो महाभूतकारणं भूतानामहंकारव्याप्तत्वात् । बुद्धिरध्यवसायलक्षणा । अहंकारकारणमव्यक्तमेव च बुद्धिकारणम् । अव्यक्तशब्देन मूलप्रकृतिरीश्वरशक्तिरुच्यते, ऽदैवी ह्येषा गुणमयी मम माया दुरत्ययाऽ इत्युक्तत्वात् । एवकारः प्रकृत्यवधारणार्थः । एतावत्येव सप्तमाध्याये अष्टधा भिन्ना प्रकृतिरित्युक्ता । चशब्दो भेदसमुच्चयार्थः । श्रोत्रादीनि ज्ञानेन्द्रियाणि पञ्च ज्ञानोत्पादकत्वात्, वागादीनि कर्मेन्द्रियाणि पञ्च कर्मनिर्वर्तकत्वात्, ज्ञानकर्मेन्द्रियाणि दश, एकं च, किं तत् ? संकल्पात्मकं मनः, शब्दादिविषयाः पञ्च चेन्द्रियगोचराः । तानि खल्वेतानि चतुर्विंशतिस्तत्त्वान्युच्यन्ते ।  
+यान् काणादा आत्मगुणा इति वदन्ति ते ऽपि क्षेत्रधर्मा एवेत्याह—
 </details>
 </details>
 
@@ -230,6 +253,11 @@ field:
 
 ॥13.6॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Desire, aversion, pleasure and pain, the body, intellectual pervasion, courage: now this Kshetra is briefly described along with its Vikaras or modifications.
+</details>
 </details>
 
 </div>
@@ -239,14 +267,18 @@ field:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥13.6 -- 13.7॥ महाभूतानीति। इच्छेति। अव्यक्तम् प्रकृतिः। इन्द्रियाणि मनसा सह एकादश। इन्द्रियगोचराः रूपादयः पंच। चेतना दृक्छक्तिः पुरुषः। धृतिरिति -- अन्ते +++(;N अत्रान्ते किल)+++ किल सर्वस्य आ ब्रह्मणः क्रिमिपर्यन्तस्य प्रारब्धे निष्पन्ने वा कार्ये कामक्रोधादिषु च इयतैव मम पर्याप्तं; किमन्येन ईदृशश्चाहं नित्यमेव भूयासम् इति प्राणसन्धारिणी +++(S;N
--- संधारणी -- साधारणी)+++ धृतिः आश्वासनात्मिका पररहस्यशासनेषु रागशब्दवाच्या
-जायते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 13.6 See Comment under 13.7
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. २८०) महाभूतान्यहङ्कारो बुद्धिरव्यक्तमेव च ।  
+इन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचराः ॥ ५ ॥
 </details>
 </details>
 
@@ -331,6 +363,11 @@ Mind is Avidya (ignorance). Mind is at the root of all activities. It gives stre
 It confers force on egoism and stimultates,aspirations. Every tendency has its origin in the mind. It augments passions; gives strength to hope and awakens the sense of duality. It increases ignorance and plunges the senses in the ocean of senseobjects. It creates distinctions and differences. It separates; divides and limits. It is a strong wall or an iron barrier that stands between the individual soul and the Absolute.
 It is this mind that has brought Brahman to the condition of the individual soul. It is the storehouse of error; cravings; doubt;
 delusion and ignorance. It is an everrevolving wheel that generates thoughts. It is a miraculous thoughtproducing machine. It creates at one moment. It destroys at the next moment.
+</details>
+
+<details><summary>Telang</summary>
+
+The great elements, egoism, the understanding, the unperceived also, the ten senses, and the one, and the five objects of sense, desire, aversion, pleasure, pain, body, consciousness, courage, thus in brief has been declared the Kshetra with changes.
 </details>
 </details>
 

@@ -40,6 +40,11 @@ title = "16 मनःप्रसादः सौम्यत्वम्"
 
 17.16 Serenity of mind, viz., absence of wrath etc., practice of benevolence, viz., the direction of the mind for the good of others, silence, viz., contorl of speech by the mind; self-control, viz., focusing the activity of the mind on the object of contemplation; purity of mind, viz., absence of thought about subjects other than the self - these constitute the austerity of the mind.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is called Mental Austerity, which consists in good temper, benevolence, quietude, self-control, and purity of purpose.'
+</details>
 </details>
 
 </div>
@@ -136,6 +141,7 @@ poeple are divided into three classes-of sattva etc.-is being stated:
 इत्येतदेवंप्रकारं तपो मानसमुच्यते।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 मन इति। स्वच्छता कामादिकालुष्याभावः। सौम्यत्वं सौमनस्यम् , तस्य च लिङ्गं मुखादिप्रसादः। भ्रूविक्षेपनेत्रारुणत्वादिभिः लिङ्गैः क्रुद्धं पितरं ज्ञात्वा पुत्रः स्वापराधक्षमापणं स्तुतिनमस्कारादिभिः कुर्वन् मुखप्रसादादिना तं पुनःसौम्यत्वमापन्नं निश्चित्य कृता- र्थोऽहमिति मन्यते। सेयं मुखप्रसादादिकार्योन्नेया अन्तःकरणवृत्तिः सौम्यत्वमित्युच्यते। स्वानुभवैकवेद्यो मनःप्रसादः, परप्रत्यक्षं तु सौम्यत्वमिति विवेकः। 
@@ -149,6 +155,23 @@ poeple are divided into three classes-of sattva etc.-is being stated:
 [^२_८३३]: ‘अन्तःकरणवृत्ति’रिति भाष्ये पाठान्तरं भाति। 
 
 [[८३३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Serenity of mind, good-heartedness, silence, self-control, purity of nature,—this is called the mental austerity.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मन इति । मनःप्रसादः मनसो विषयेभ्यो विश्लिष्याविकारात्मनैकत्रावस्थानं प्रसादः । सौम्यत्वं उपकारिण्यपकारिण्यपीष्टेऽप्यनिष्टे च पक्षपातरहितत्वेन मनसोऽवस्थानं सौम्यत्वमक्रूरता वा । मौनं मुनेर्भावो मौनं सगुणस्य वा निर्गुणस्य वाप्यनुसंधानपरत्वं मौनं ध्यानपरायण एव मुनिस्तद्भाव एव मौनं नतु वाङ्मात्रनिरोधः । अन्यथा पश्वादीनामपि तद्वृत्तापत्तेः । आत्मविनिग्रह आत्मनो मनसो विनिग्रहो विषयेषु प्रवृत्तिनिरोधनं । भावसंशुद्धिः भाव्यतेऽर्थोऽनेनेति भावोऽन्तःकरणं तस्य रागद्वेषादिदोषसंश्लेषाभावापादनं भावसंशुद्धिरित्येतत् सर्वं मनएकसाध्यत्वान्मानसं तप उच्यते । महर्षिभिरित्यर्थः ।  
+उक्तस्यैव तपसस्त्रिविधस्य सत्त्वादिगुणभेदेन त्रैविध्यमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मन इति । मनसः प्रसादः संकल्पत्यागतः स्वच्छताऽऽपादनम्, मुखादिप्रसादहेत्वन्तःकरणवृत्तेः सौमनस्यं सौम्यत्वम्, ऽयच्छेद्वाङ् मनसी प्राज्ञः꣡ऽ इति श्रुत्यनुरोधेन वाक्संयमस्यापि मनःसंयमहेतुत्वादिति मनःसंयमो मौनं मननं वा, आत्मनः करणग्रामस्य स्वार्थेभ्यो निरोध आत्मविनिग्रहः, परैर्व्यवहारकाले ऽपि कुटिलतावैरल्यं यत्तत्तपो मानसमुच्यते ।  
+कायवाङ्मनोनिर्वर्त्यं तपः कथं त्रैविध्यमर्हतीति तत्राह—श्रद्धयेति त्रिभिः ।
 </details>
 </details>
 
@@ -179,6 +202,11 @@ poeple are divided into three classes-of sattva etc.-is being stated:
 शेषः। वाङ्नियम एव न मौनं किन्त्वत्र तत्कारणमनोनियमो लक्ष्यत इति कश्चित्
 तदसत्; आत्मविनिग्रह इति पुनरुक्तिदोषात्। कथञ्चित् तत्परिहारेऽपि
 मुख्यार्थसम्भवे लक्षणाश्रयणस्यैव दोषत्वात्।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Serenity of mind, gentleness, thoughtfulness, confining the mind to Atman (i.e., confining the mind to Paramatman's contemplation), purity in thought,—these constitute what is called mental Tapas.
 </details>
 </details>
 
@@ -268,6 +296,16 @@ silence; आत्मविनिग्रहः selfcontrol; भावसंश
 thus; एतत् this; तपः austerity; मानसम् mental; उच्यते is called.Commentary Just as a lake which is without a ripple on it surface is very tranil; so also the mind which is free from modifications; from wandering thoughts of sensual objects; is ite serene and calm.Saumyatvam Intent on the welfare of all beings the state of mind which may be inferred from its effects; such as brightness of the face; etc.Maunam Even silence of speech is necessarily preceded by the control of thought; and so the effect is here used to stand for the cause; viz.;
 the control of thought this is the result of the control of thought so far as it concerns speech; silence of the mind; ability to remain calm even amidst disturbing factors from without. Mauna is the condition of the Muni (sage); i.e.; practice of meditation with onepointedness of mind.Atmavinigrahah Selfcontrol A general control of the mind.
 Asamprajnata Samadhi wherein all the modifications of the mind are controlled. The mind cannot run after the senses and the senses cannot run after their objects. In Mauna there is control of thought so far as it concerns speech.Bhavasamsuddhih Purity of nature Honesty of purpose freedom from cunningness in dealing with other people the pure state of the mind wherein there is absence of lust; anger; greed; etc.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Serenity of mind, kindliness, silence, self-control and purity of heart, are said to be mental austerity.
+</details>
+
+<details><summary>Telang</summary>
+
+Calmness of mind, mildness, taciturnity, self-restraint, and purity of heart, this is called the penance mental.
 </details>
 </details>
 

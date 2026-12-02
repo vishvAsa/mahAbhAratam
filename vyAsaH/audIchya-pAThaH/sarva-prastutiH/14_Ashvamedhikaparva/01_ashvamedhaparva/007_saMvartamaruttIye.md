@@ -29,6 +29,11 @@ title_full = "007 संवर्त और मरुत्तकी बात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Samvarta said, 'How hast thou come to know me, and who has referred thee to me, do thou tell this to me truly, if thou wishest me to do what is good to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमस्मि त्वया ज्ञातः केन वा कथितोऽस्मि ते।  
@@ -79,6 +84,11 @@ _संवर्त बोले—_ राजन्! तुमने मुझ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And if thou speak truly, thou shalt attain all the objects of thy desire, and shouldst thou tell a lie, thy head shall be riven in a hundred pieces.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदेन भवान् मह्यमाख्यातो ह्यटता पथि।  
@@ -110,6 +120,15 @@ _मरुत्तने कहा—_ मुने! भ्रमणशील �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Marutta said, 'I have been told by Narada, wandering on his way, that thou art the son of our family-priest, and this (information) has inclined my mind (towards thee), with exquisite satisfaction.'
+
+Samvarta said, 'Thou hast told this to me truly. He (Narada) knows me to be a performer of sacrifices. Now tell me where is Narada living at present.'
+
+Marutta said, 'That prince of celestial saints (Narada) having given me this information about thee, and commended me to thy care, has entered into the fire.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +212,11 @@ _व्यासजी कहते हैं—_ राजन्! राजा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vyasa said, 'Hearing these words from the king (Marutta) Samvarta was highly gratified, and he said (addressing Marutta). 'I too am quite able to do all that.' Then, O prince, that Brahmana, raving like a lunatic, and repeatedly scolding Marutta with rude words, again accosted him thus, 'I am afflicted with a cerebral disorder, and, I always act according to the random caprices of my own mind. Why art thou bent upon having this sacrifice performed by a priest of such a singular disposition?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मरुत्तमुन्मत्तो वाचा निर्भर्त्सयन्निव।  
@@ -212,6 +236,11 @@ _व्यासजी कहते हैं—_ राजन्! राजा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My brother is able to officiate at sacrifices, and he has gone over to Vasava (Indra), and is engaged in performing his sacrifices, do thou therefore have thy sacrifice performed by him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +302,11 @@ _व्यासजी कहते हैं—_ राजन्! राजा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My elder brother has forcibly taken away from me all my household goods and mystical gods, and sacrificing clients, and has now left to me only this physical body of mine, and, O son of Avikshit, as he is worthy of all respect from me, I cannot by any means officiate at thy sacrifice, unless with his permission.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं तेनाननुज्ञातस्त्वामाविक्षित कर्हिचित् ।  
@@ -292,6 +326,11 @@ _व्यासजी कहते हैं—_ राजन्! राजा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou must therefore go to Vrihaspati first, and taking his permission thou canst come back to me, if thou hast any desire to perform a sacrifice, and then only shall I officiate at thy sacrifice.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +357,11 @@ _व्यासजी कहते हैं—_ राजन्! राजा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Marutta said, 'Do thou listen to me, O Samvarta, I did go to Vrihaspati first, but desiring the patronage of Vasava, he did not wish to have me as his sacrificer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतिं गतः पूर्वमहं संवर्त तच्छृणु।  
@@ -339,6 +383,11 @@ _मरुत्तने कहा—_ संवर्तजी! मैं प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He said, 'Having secured the priesthood of the Immortals, I do not desire to act for mortals, and, I have been forbidden by Sakra (Indra) to officiate at Marutta's sacrifice, as he told me that Marutta having become lord of the earth, was always filled with a desire to rival him.' And to this thy brother assented by saying to the Slayer of Vala (Indra),--Be it so. Know thou, O best of ascetics, that as he had succeeded in securing the protection of the Lord of the Celestials, I repaired to him with gratified heart, but he did not agree to act as my priest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +439,11 @@ _मरुत्तने कहा—_ संवर्तजी! मैं प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thus repulsed, I now desire to spend all I possess, to have this sacrifice performed by thee, and to outstrip Vasava by the merit of thy good offices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहमिच्छामि भवता सर्वस्वेनापि याजितुम्।  
@@ -409,6 +463,11 @@ _मरुत्तने कहा—_ संवर्तजी! मैं प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As I have been repulsed by Vrihaspati for no fault of mine, I have now no desire, O Brahmana, to go to him to seek his aid in this sacrifice."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +513,11 @@ _संवर्तने कहा—_ पृथ्वीनाथ! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Samvarta said, 'I can certainly, O king, accomplish all that thou desirest, if only thou agree to do all that I shall ask thee to do, but I apprehend that Vrihaspati and Purandara (Indra) when they will learn that I am engaged in performing thy sacrifice, will be filled with wrath, and do all they can to injure thee. Therefore, do thou assure me of thy steadfastness, so as to ensure my coolness and constancy, as otherwise. if I am filled with wrath against thee, I shall reduce (destroy) thee and thy kindred to ashes."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,6 +590,11 @@ _मरुत्तने कहा—_ ब्रह्मन्! यदि म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Marutta said, 'If ever I forsake thee, may I never attain the blessed regions as long as the mountains shall exist, and the thousand-rayed sun continue to emit heat: if I forsake dice, may I never attain true wisdom, and remain for ever addicted to worldly (material) pursuits."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा चापि शुभबुद्धित्वं लभेयमिह कर्हिचित्।  
@@ -576,6 +645,11 @@ _संवर्तने कहा—_ अविक्षित्-कुमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Samvarta said, "Listen, O son of Avikshit, excellent as it is the bent of thy mind to perform this act, so too, O king, have I in my mind the ability to perform the sacrifice, I tell thee, O king, that thy good things will become imperishable, and that thou shalt lord it over Sakra and the Celestials with Gandharvas. For myself, I have no desire to amass wealth or sacrificial presents, I shall only do what is disagreeable to both Indra and my brother, I shall certainly make thee attain equality with Sakra, and I tell thee truly that I shall do what is agreeable to thee."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "07 तेषामहं समुद्धर्ता"
 
 12.6 - 12.7 But those who, with a mind 'focused on Me,' the Supreme Self, and 'intent upon Me,' namely, holding Me as their sole object, dedicating to Me all their actions - i.e., including all worldly actions like eating which are meant for supporting the body, as also Vedic rites like sacrifices, gifts, fire-offerings, austerities etc., generally done by worldly-minded people for other purposes - worship Me and meditate on Me with exclusive devotion, namely, with devotion without any other purpose, adoring Me by all such acts as meditation, worship, prostration, praises and hymns which are by themselves exceedingly dear to them and are eal to the end itself - to these I become soon their saviour from the sea of Samsara which, on account of its being antagonistic to the attainment of Myself, is deadly.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'For those whose thoughts are centred in Me, soon do I become their good Saviour from the ocean of deadly saṃsārafootnote{Conditioned and painful existence, Vide note 1, p: 61.}'.
+</details>
 </details>
 
 </div>
@@ -148,6 +153,7 @@ is so, therefore,
 नचिरात् क्षिप्रमेव तस्मिन्नेव जन्मनि। हे पार्थेति संबोधनमाश्वासार्थम्।
 </details>
 
+
 <details><summary>रामरायः - ७</summary>
 
 तेषामिति। हे पार्थ! अहं मय्यावेशितचेतसां तेषां मृत्युसंसारसागराद् नचिरात् समुद्धर्ता भवामि। मय्यावेशितचेतसस्तान् भक्तानहं मृत्युसंसारसागराद् नचिरादेवोद्धारयिष्यामीत्यर्थः। न चिरात् नचिरादिति नशब्देन समासः। अतो न नलोपः। मदुपासनेति। मम विश्वरूपस्योपासनं मदुपासनं, तदेवैकं परं प्रधानं येषां तेषां तथोक्तानाम् , मदुपासने एकस्मिन्नेव पराणाम् आसक्तानामिति वा। भक्तानामिति यावत्। समुद्धर्ता उत्तारकः। ज्ञानप्रदानद्वारेति भावः। न हि ज्ञानं विना मोक्षः सम्भवति। 
@@ -198,6 +204,18 @@ is so, therefore,
 
 [[५६७]]
 </details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तेषामिति । मयि विश्वरूपे ‘एष सर्वभूतान्तरात्मा’ इत्यादिश्रुतिप्रसिद्धे परमेश्वर एवावेशितं सर्वं ब्रह्मैवेति भावनायामेव स्थापितं चेतो येषां तेषां सर्वदा सर्वथा मामेव भजतां मद्भजनेन संप्राप्तसत्त्वशुद्धीनां तेषां मद्भक्तानां नचिराच्छीघ्रं मदुपास्त्या सम्यक् चित्तशुद्धयुत्पत्त्युत्तरक्षण एवं ‘तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम् । ददामि बुद्धियोगं तं येन मामुपयान्ति ते ॥ तेषामेवानुकम्पार्थमहमज्ञानजं तमः । नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता ॥ ’ इत्युक्तप्रकारेणाहं परमेश्वरः सम्यग्दर्शनलक्षणं ज्ञानयोगं दत्त्वा ज्ञानदीपेनाज्ञानध्वान्तविध्वंसनं च कृत्वा । सम्यङ्निर्गुणब्रह्मनिष्ठां संपादयेत्यर्थः । मृत्युसंसारसागरात् म्रियन्ते पुनः पुनः प्राणिनो यस्मात्स मृत्युरज्ञानं सर्वानर्थकारणं तेन युक्तस्तत्कार्यभूतोऽहंममेत्यादिप्रवृत्तिलक्षणः संसारः सोऽयं निरवधिकत्वात् दुस्तरत्वात्तापत्रयवडवानलभयत्वाच्च सागरवद्भवतीति मृत्युसंसारसागरस्तस्मादुद्धर्त्तास्मि समुद्धरणकर्ता भवामि । ब्रह्मज्ञानं तन्निष्ठा तत्प्राप्तिश्च यथा सिद्धयेत्तथाऽनुग्रहं करोमीत्यर्थः । एतेन सगुणोपास्तिरङ्गं निर्गुणोपास्तिरङ्गी तयोः फलं तु मोक्ष एव मत्प्रसादैकलभ्य इति सूचितं भवति ।  
+यस्मादक्षरज्ञानं तत्फलं च मत्प्रसादैकलभ्यं मत्प्रसादोऽपि मदुपास्त्येकलभ्यस्तस्मान्मदुपासनं कुर्वित्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ये त्विति । हे पार्थ ! ये तु सकलशरणाः पुरुषाः । तुशब्दो भगवत्प्रसादलब्धसम्यग्ज्ञानद्वारा कैवल्यद्योतकः । विश्वरूपधरः परमेश्वरो ऽहं परो येषां ते मत्पराः सन्तः परमेश्वरे मयि श्रौतस्मार्तचोदितानि सर्वाणि कर्माणि संन्यस्य समर्प्य विश्वरूपः परमेश्वर एवास्माभिः भजनीयो नान्य इति भावो ऽनन्यः, तेन समाधियोगेनैव मां विराड्रूपं ध्यायन्तः सन्तः उपासते, तेषां मय्यावेशितचेतसां सकलब्रह्मभक्तिनिष्ठानां मृत्युः स्वाज्ञानं मरणाद्यनर्थनिदानत्वात् , तत्कार्यं संसारः स एव समुद्रः, तस्मान्मृत्युसंसारसागरात् मज्ज्ञानप्लवदानेनोद्धर्ता भवामि ॥ ६, ७ ॥  
+यतो मदुपासना विशिष्टफला अतः तन्निष्ठायां प्रयतितव्यमित्याह—
+</details>
 </details>
 
 </div>
@@ -226,6 +244,11 @@ is so, therefore,
 अत्र श्रुत्यादिसम्मतिं चाह -- **उक्तं चे**ति। तेषामार्तादीनां मध्ये गतिः
 साधनादिसम्पादकः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of them that have thoroughly given their mind to Me, I ere long become, O Partha, the protector from the ocean of life and death (birth and death).
+</details>
 </details>
 
 </div>
@@ -235,30 +258,18 @@ is so, therefore,
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥12.6 -- 12.8॥ येत्वित्यादि आस्थित इत्यन्तम्। प्रागुक्तोपदेशेन +++(S प्रागुपदेशेन)+++ तु ये सर्वं मयि संन्यस्यन्ति; तेषामहं समुद्धर्त्ता सकलविघ्नादिक्लेशेभ्यः। चेतस आवेशनं व्याख्यातम्। तथा च एष एवोत्तमो योगः; अकृत्रिमत्त्वात्। तथा च मम स्तोत्रे -- विशिष्टकरणासनस्थितिसमाधिसंभावना  
-  
-विभाविततया यदा कमपि बोधमुल्लासयेत्।  
-  
-न सा तव सदोदिता स्वरसवाहिनी या चिति  
-  
-र्यतस्त्रितयसन्निधो स्फुटमिहापि संवेद्यते॥ यदा तु विगतेन्धनः स्ववशवर्त्तितां संश्रय  
-  
-न्नकृत्रिमसमुल्लसत्पुलककम्पबाष्पानुगः।  
-  
-शरीरनिरपेक्षतां स्फुटमुपाददानश्चितः  
-  
-स्वयं झगिति बुध्यते युगपदेव बोधानलः।  
-  
-तदैव तव देवि तद्वपुरुपाश्रयैर्वर्जितं ( -- वपुरुपाशयैर्वर्जितं N -- वपुरुपाशयैर्वर्जितं (श्रितैर्वर्जितं)  
-  
-महेशमवबुध्यते विवशपाशसंक्षोभकम्॥  
-  
-इत्यादि।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 12.7 See Comment under 12.8
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तेषामहं समुद्धर्ता मृत्युसंसारसागरात् ।  
+भवामि नचिरात्पार्थ मय्यावेशितचेतसाम् ॥ ७ ॥
 </details>
 </details>
 
@@ -340,6 +351,11 @@ before long, a redeemer from the ocean of the death-cycle, O son of Prtha !
 12.7 तेषाम् for them; अहम् I; समुद्धर्ता the saviour; मृत्युसंसारसागरात्
 out of the ocean of the mortal Samsara; भवामि (I) become; नचिरात् ere long; पार्थ O Arjuna; मयि in Me; आवेशितचेतसाम् of those whose minds are set.Commentary Mortal Samsara The round of birth and death. The devotee who does total; unconditional; and ungrudging selfsurrender to the Lord;
 who places himself completely at the mercy of the Lord; and who fixes of actions by offering them to the Lord and who thus destroys any power in the actions to bear fruit; and who has abandoned even the idea of liberation; is soon lifted by the Lord from the mortal plane to the abode of Immortality.I redeem such persons who have become Macchitta i.e.; mind united with Me; from the ocean of the mortal world or worldly life; without delay. (Cf.X.10.11XII.6and7)
+</details>
+
+<details><summary>Telang</summary>
+
+As to those, however, O son of Prithâ! who, dedicating all their actions to me, and (holding) me as their highest (goal), worship me, meditating on me with a devotion towards none besides me, and whose minds are fixed on me, I, Without delay, come forward as their deliverer from the ocean of this world of death.
 </details>
 </details>
 

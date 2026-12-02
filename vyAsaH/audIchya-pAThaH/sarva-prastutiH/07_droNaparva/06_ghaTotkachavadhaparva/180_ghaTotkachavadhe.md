@@ -29,6 +29,11 @@ title_full = "180 घटोत्कचके वधसे पाण्डवो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Beholding Hidimva's son slain and lying like a riven mountain, all the Pandavas became filled with grief and began to shed copious tears.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हैडिम्बिं निहतं दृष्ट्वा विशीर्णमिव पर्वतम्।  
@@ -60,6 +65,11 @@ _संजय कहते हैं—_ राजन्! जैसे पर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Only Vasudeva filled with transports of delight, began to utter leonine shouts, grieving the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +131,11 @@ _संजय कहते हैं—_ राजन्! जैसे पर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, uttering loud shouts he embraced Arjuna. Tying the steeds and uttering loud roars, he began to dance in a transport of joy, like a tree shaken by a tempest. Then embracing Arjuna once more, and repeatedly slapping his own armpits, Achyuta endued with great intelligence once more began to shout, standing on the terrace of the car. Beholding those tokens of delight that Kesava manifested, Dhananjaya, O king, with heart in grief, addressed him, saying, 'O slayer of Madhu, thou showest great joy at a time scarcely fit for it, indeed on an occasion for sorrow caused by the death of Hidimva's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहृष्टमनसं ज्ञात्वा वासुदेवं महाबलः।  
@@ -167,6 +182,11 @@ _संजय कहते हैं—_ राजन्! जैसे पर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Our troops are flying away, beholding Ghatotkacha slain. We also are filled with anxiety in consequence of the fall of Hidimva's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुखानीह सैन्यानि हतं दृष्ट्वा घटोत्कचम्।  
@@ -186,6 +206,11 @@ _संजय कहते हैं—_ राजन्! जैसे पर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Janardana, the cause must be very grave when at such a time thou feelest such joy. Therefore, O foremost of truthful men, asked by me, tell me truly (what that cause is). Indeed, if it be not a secret, it behoveth thee, O chastiser of foes, to say it unto me. O slayer of Madhu, tell me what has removed thy gravity today. This act of thine, O Janardana, this lightness of heart, seems to me like the drying up of the ocean or the locomotion of Meru.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +257,11 @@ _संजय कहते हैं—_ राजन्! जैसे पर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, Great is the joy I feel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्रस्येव संशोषं मेरोरिव विसर्पणम्।  
@@ -257,6 +287,11 @@ _संजय कहते हैं—_ राजन्! जैसे पर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen to me, Dhananjaya! This that I will tell thee will immediately dispel thy sorrow and infuse delight into thy heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिहर्षमिमं प्राप्तं शृणु मे त्वं धनंजय।  
@@ -276,6 +311,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of great splendour, know, O Dhananjaya, that Karna, his dart being baffled through Ghatotkacha, is already slain in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +337,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man does not exist in this world that could not stay before Karna armed with that dart and looking like Kartikeya in battle. By good luck, his (natural) armour had been taken away. By good luck, his earrings also had been taken away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तिहस्तं पुनः कर्णं को लोकेऽस्ति पुमानिह।  
@@ -316,6 +361,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By good luck, his infallible dart also is now baffled, through Ghatotkacha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +387,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Clad in (natural) coat of mail and decked with his (natural) ear-rings, Karna, who had his senses under control, could singly vanquish the three worlds with the very gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि हि स्यात् सकवचस्तथैव स्यात् सकुण्डलः।  
@@ -356,6 +411,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Neither Vasava, nor Varuna the lord of the waters, nor Yama, could venture to approach him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +437,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, if that bull among men had his armour and ear-rings, neither thyself, bending the Gandiva, nor myself, uplifting my discus, called Sudarsana, could vanquish him in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाण्डीवमुद्यम्य भवांश्चक्रं चाहं सुदर्शनम्।  
@@ -396,6 +461,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For thy good, Karna was divested of his ear-rings by Sakra with the help of an illusion. Similarly was that subjugator of hostile towns deprived of his (natural) armour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +487,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, because Karna, cutting off his (natural) armour and his brilliant car-rings, gave them unto Sakra, it is for that he came to be called Vaikartana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्कृत्य कवचं यस्मात् कुण्डले विमले च ते।  
@@ -436,6 +511,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Karna now seems to me to be like an angry snake of virulent poison stupefied by power of incantation, or like a fire of mild flames.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +544,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From that time, O mighty-armed one, when the high-souled Sakra gave that dart unto Karna in exchange for the latter's ear-rings, and celestial armour, that dart, viz., which has slain Ghatotkacha, from that time, Vrisha, having obtained it, had always regarded thee as slain in battle! But though deprived of that dart, O sinless one, I swear to thee that hero is still incapable of being slain by anybody else save thee. Devoted to Brahmanas, truthful in speech, engaged in penances, observant of vows, kind even unto foes, for these reasons Karna is called Vrisha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +585,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Heroic in battle, possessed of mighty arms and with bow always uplifted, like the lion in the forest depriving leaders of elephantine herds of their pride, Karna always deprives the greatest car-warriors of their pride on the field of battle, and resembles the mid-day sun at whom none can gaze.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंगतोऽपि शक्योऽयं हन्तुं नान्येन केनचित्।  
@@ -519,6 +609,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Contending with all the illustrious and foremost of warriors of thy army, O tiger among men, Karna, while shooting his arrowy showers, looked like the autumnal sun with his thousand rays. Indeed, incessantly shooting showers of shafts like the clouds pouring torrents of rain at the end of summer, Karna is like a pouring cloud charged with celestial weapons. He is incapable of being vanquished in battle by the gods, he would mangle them in such a way that their flesh and blood would fall copiously on the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +640,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Deprived, however, of his armour as also of his car-rings, O son of Pandu, and divested also of the dart given him by Vasava, Karna is now like a man (and no longer like a god). There win occur one opportunity for his slaughter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +673,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When his car-wheels will sink in the earth, availing thyself of that opportunity, thou shouldst slay him in that distressful situation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +728,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will make thee a sign beforehand. Warned by it, thou shouldst act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिदशैरपि चास्यद्भिः शरवर्षं समन्ततः।  
@@ -648,6 +758,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The vanquisher of Vala himself, that foremost of heroes, wielding his thunder, is incapable of slaying the invincible Karna while the latter stands weapon in hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -697,6 +812,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O Arjuna, for thy good, with the aid of diverse contrivances I have slain, one after another, Jarasandha and the illustrious ruler of the Chedis and the mighty-armed Nishada of the name of Ekalavya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्युद्यतास्त्रं युधि हन्यादजय्य-  
@@ -728,6 +848,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Other great Rakshasas having Hidimva and Kirmira and Vaka for their foremost, as also Alayudha, that grinder of hostile troops, and Ghatotkacha, that crusher of foes and warrior of fierce deeds, have all been slain.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

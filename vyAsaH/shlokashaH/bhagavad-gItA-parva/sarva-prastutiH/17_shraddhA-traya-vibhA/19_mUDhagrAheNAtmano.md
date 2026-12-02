@@ -40,6 +40,11 @@ title = "19 मूढग्राहेणात्मनो"
 
 17.19 Deluded persons are those who lack correct understanding. That austerity which is practised from deluded notion, viz., from the obstinate determination by deluded persons, by self-torture regardless of one's own capacity or which is performed for causing sufferings to others - that is said to be Tamasika.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is declared as Tāmasa-Tapas which by the witless willed is done to torture self, or others to hurt.'
+</details>
 </details>
 
 </div>
@@ -99,9 +104,27 @@ of tamas. Now the classification of charity is being spoken of:
 विनाशार्थमभिचाररूपं वा तत्तामसमुदाहृतं शिष्टैः।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 मूढग्राहेणेति। मूढग्राहेणात्मनः पीडया परस्योत्सादनार्थं वा यत् तपः क्रियते नरैस्तत् तामसमुदाहृतं शिष्टैः। मूढैरविवेक- निश्चयेन कृतं स्वशरीरेन्द्रियादिपीडकं परनाशफलकं च तपः तामसमित्यर्थः। अविवेकनिश्चयो मनुष्योऽहं ब्राह्मणोऽहमित्यादिरूपः। आत्मन आत्मत्वेन गृहीतस्य शरीरेन्द्रियादेः। वाशब्दो विकल्पार्थः। आत्मपीडाकरत्वेन परनाशकरत्वेन च तामसतपसो द्वैविध्यात् ॥१९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That austerity which is practised out of a foolish notion, with self-torture, or for the purpose of ruining another, is declared to be Tâmasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मूढग्राहेणेति । मूढग्राहेण अर्थानर्थस्वरूपानभिज्ञो मूढस्तस्य ग्राहस्त्वहमेव बुद्धिमानित्यभिनिवेशो मूढग्राहस्तेनात्यन्तमूढबुद्ध्या स्वस्य पीडया कायक्लेशेन यदुक्तं त्रिविधं तपः क्रियते कायक्लेशमात्रैकप्रयोजनं अथवा परस्योत्सादनार्थमाभिचारिकक्रियया शत्रुविनाशार्थं वा यत्करोति तत्तपस्तामसं तमःसंभावितश्रद्धानिष्पादितत्वात्तासममिति मुनिभिरुदाहृतमित्यर्थः ।  
+दानस्य त्रैविध्यमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मूढेति । मूढग्राहो ऽविवेकिनिश्चयः, तेन मूढग्राहेणात्मनः पीडया परस्योत्सादनार्थं नाशनाथं वा यत्क्रियते तत्तपः तामसमुदाहृतम् ।  
+दानस्यापि त्रैविध्यं यत्प्रतिज्ञातं तत्र सात्त्विकं दानं संक्षिपति—
 </details>
 </details>
 
@@ -118,6 +141,11 @@ of tamas. Now the classification of charity is being spoken of:
 <details><summary>जयतीर्थः</summary>
 
 ॥17.19॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+What is practised with foolish pertinacity and self-tormentation, or for the purpose of ruining another,—that Tapas is declared Tâmasa.
 </details>
 </details>
 
@@ -202,6 +230,16 @@ of tamas. Now the classification of charity is being spoken of:
 17.19 मूढग्राहेण out of a foolish notion; आत्मनः of the self; यत् which;
 पीडया with torture; क्रियते is practised; तपः austerity; परस्य of another; उत्सादनार्थम् for the purpose of destroying; वा or; तत् that;
 तामसम् Tamasic; उदाहृतम् is declared.Commentary Some burn sulphur in a pot and place it on their head. Some thrust hooks of iron into their flesh. Some hang themselves with their head downwards over fire and swallow smoke. Some stand in cold water immersed up to the neck. Some torture the body by lighting fires on the four sides (with the sun as the fifth fire -- this is known as the Panchagni Tapas). Some sit in the centre of a circle of fire. Such austerities are Tamasic. These will not help one to attain knowledge of the Self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That austerity which is practised out of a foolish notion, with self-torture, or for the purpose of ruining another, is called Tāmasika.
+</details>
+
+<details><summary>Telang</summary>
+
+And that penance is described as dark, which is performed under a misguided conviction, with pain to oneself, or for the destruction of another.
 </details>
 </details>
 

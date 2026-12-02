@@ -40,6 +40,11 @@ title = "22 अनन्याश्चिन्तयन्तो माम्"
 
 9.22 There are Mahatmas who, excluding everything else and having no other purpose, meditate on Me as their only purpose, because without Me they are unable to sustain themselves. They think of Me and worship Me with all my auspicious attributes and with all my glories. In the case of such devotees aspiring after eternal union with Me, I Myself undertake the responsibility of bringing them to Myself (Yoga translated as 'prosperity') and of preserving them in that state for ever (Ksema translated as 'welfare'). The meaning is that they do not return to Samsara.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso, personages, devoutly meditate on Myself, precluded from all else, for such,—the ambitious of eternal unionship with Me,—I undertake to secure that unionship (yoga), and perpetuate it (kshema).'
+</details>
 </details>
 
 </div>
@@ -170,6 +175,7 @@ even, then do not their devotees too worship You alone;' 'Quite so!'
 तद्द्वारा वहति; ज्ञानिनां तु तदर्थं प्रयत्नमनुत्पाद्य वहतीति विशेषः।
 </details>
 
+
 <details><summary>रामरायः - २२</summary>
 
 अनन्या इति। मत्तोऽन्ये न भवन्तीत्यनन्याः, मदभिन्ना इत्यर्थः। कथमभेदो जीवेश्वरयोरत्यन्तविलक्षणयोः? अत आह— आत्मत्वेनेति। यदेव जीवस्य स्वरूपभूतं चैतन्यं तदेवेश्वर इति जीवस्यात्मैवेश्वरः। स्वात्मा हि स्वस्मादपृथग्भूतः, स्वस्यैवात्मत्वात्। तथा चेश्वरस्य जीवात्मत्वाज्जीवेश्वरयोरपृथग्भाव इति भावः। 
@@ -185,6 +191,23 @@ even, then do not their devotees too worship You alone;' 'Quite so!'
 यत्तु रामानुजः - मद्भक्तानां मत्प्राप्तिरूपं योगम् , अपुनरावृत्तिलक्षणं क्षेमं च वहामीति। तन्मन्दम् ; ईश्वरस्य परिपूर्णचैतन्यरूपस्यात्मनः नित्याप्तत्वेनाप्राप्तत्वाभावात्। ईश्वरं प्राप्तानां पुनरावृत्तिशङ्काया एवाभावेनापुनरावृत्तिं वहामीति वचनस्य व्यर्थत्वेनायुक्तत्वात्॥२२॥
 
 [^१_४८४]: क्तिन्प्रत्यये ‘गृद्धि’ इति रूपं स्यात्। अतः इन्प्रत्ययेन निर्वाह्यम्। अथवा गृद्धिमित्येवात्र पाठः स्यात्।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Those men who, meditating on Me as non-separate, worship Me all around,—to them who are ever devout, I secure gain and safety.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अनन्या इति । अनन्याः न विद्यते अन्यो मद्व्यतिरिक्तो विषयस्त्वहंबुद्धेरिदंबुद्धेश्च येषां ते अनन्याः सदाऽद्वैतदर्शननिष्ठाः सन्तो ये यतयो मां निर्विशेषं नित्यानन्दैकरसं परं ब्रह्मैव चिन्तयतो बहिरन्तश्चैकवृत्त्या विषयानवगाहिन्या सर्वमिदमहं च ब्रह्मैवेति भावयन्तः पर्युपासते स्वं च सर्वं च सर्वदा ब्रह्मैव ये पश्यन्तीत्यर्थः । नित्याभियुक्तानां नित्यो निरन्तरोऽविच्छिन्नोऽभियोगः आभिमुख्येन बुद्धिवृत्तेर्वस्तुसंयोगः साक्षात्कारलक्षणस्तद्वतो ये ते नित्याभियुक्ता निरन्तरसमाहितचित्तास्तेषां नित्याभियुक्तानां ब्रह्मविदां योगक्षेमम् । अप्राप्तस्यापेक्षितस्य वस्तुनः प्रापणं योगः स्थितस्य परिपालनं क्षेमस्तदुभयमहमेव वहामि । यद्वा तेषां नित्याभियुक्तानां योगक्षेमं योगो निरन्तरब्रह्मनिष्ठा तस्य क्षेममाध्यात्मिकाद्युपद्रवैर्विच्छेदाहित्यं तदहं सर्वदा करोमीत्यर्थः ।  
+नन्वहं क्रतुरित्यादिना क्रतुयज्ञमन्त्रदेवतादिकं सर्वमहमेवेति तवैव सर्वात्म्यं त्वयैव साक्षात्प्रतिपादितम् । कामकामा अपि इन्द्रादिदेवतारूपं त्वामेव ऋतुभिरुपासते । त्वद्भक्तानां तेषां कथं मुख्यफलभ्रंशो जन्माद्यनर्थपातश्चेति चेदुच्यते । ऽसर्वं ह्येतद्ब्रह्मऽ, ऽसर्वं खल्विदं ब्रह्मऽ, ऽइन्द्रं मित्रंऽ, ऽएकं सद्विप्रा बहुधा वदन्तिऽ इत्यादिश्रुतिभिः ऽभूतानि विष्णुःऽ इत्यादिस्मृतिभिः सर्वं ब्रह्मैवेति प्रतिपाद्यते । अहं क्रतुरिति ममैव सर्वात्मत्वं मयाप्युक्तं सर्वदेवात्मक एवाहं । सत्यं । तेऽपि मामेव ऋतुभिरुपासते तथापि श्रुतौ मदुक्तौ च विश्वासमकृत्वाऽविद्यास्मितादिदोषेण सर्वं ब्रह्मैवेति मामज्ञात्वा स्वेषु देवेषु मन्त्रादिषु भेदबुद्धिममुञ्चमाना मामुपासते । ततस्ते मद्भक्ता न भवन्ति किंतु देवयज एव भवन्ति । तेनैव तेषां मुख्यफलभ्रंशोऽनर्थापातश्चेति सिंहावलोकनन्यायेन तत्पूर्वश्लोकार्थमनुसृत्य प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अनन्या इति । सर्वप्रत्यगभिन्नः परमात्मा ऽहमेव न मत्तो ऽन्यः परमात्मेति दृढभावनाऽऽरूढत्वात् अनन्याः संन्यासिनो मुख्याधिकारिणः । तेषां मुख्याधिकारित्वं कुत इति तत्राह—जना इति । जन्मादिषड्भावविकारा देहादेरेव नात्मन इति निश्चयात् जना उच्यन्ते । देहात्मभावनावैधुर्यं हि मुख्याधिकारित्वम् । एवमुत्तमाधिकारिणः संन्यासिनो ये जनाः परमात्मानं मां प्रत्यगभेदेन चिन्तयन्तो ध्यायन्तः सन्तः पर्युपासते, परिच्छेदत्रयातीतं मां सर्वत्र पश्यन्तीत्यर्थः । एवं चिन्तयतां किं करोषीति तत्राह—वहामीति । किं वहसि ?—योगक्षेममिति । तेषां स्वान्तर्बाह्ये नित्यमभितो मद्ध्यानयुक्तानां मद्भावारूढानाम् । अप्राप्तवस्तुप्रापणं योगः, प्राप्तवस्तुरक्षणं क्षेमः, तदुभयं वहामि प्रापयामीत्यर्थः । ‘प्रियो हि ज्ञानिनो ऽत्यर्थमहं स च मम प्रियः । उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम्’ इत्युक्तत्वादार्तादित्रयाणां योगक्षेमं किं त्वं न वहसि ? तत्रोच्यते । सर्वेषां योगक्षेमवाहको मदन्यः को ऽस्ति ? किं त्वार्तादयस्त्रयः स्वाभिन्नमपि मां स्वभिन्नं भावयित्वा योगक्षेममीहन्ते । ततः परं ताननुगृह्णामि । मदनन्यभावमारूढानां ज्ञानिनां मद्व्यतिरेकेण योगक्षेमतत्प्रापकेच्छाऽभावात् ते स्वात्मार्थं न किंचिदपीहन्ते । तैरप्रार्थितमपि योगक्षेमं वहामीत्यर्थः ।  
+त्वद्व्यतिरेकेण देवताऽन्तरस्य मृग्यत्वेनेन्द्रादिदेवतायाजिनां त्वद्भक्तत्वात् त्वत्प्राप्तिं विना कथं ते गतागतलक्षणसंसारचक्रे भ्रमन्तीति तत्राह—
 </details>
 </details>
 
@@ -215,6 +238,11 @@ even, then do not their devotees too worship You alone;' 'Quite so!'
 सर्वतः सर्वस्मिन्देशे। शरीरेन्द्रियमनोभिर्वा युक्तानां भगवति
 सेवोद्युक्तानाम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those men who devoutly worship Me, thinking of no other—of those who are ever devoted to Me I (bear) look after the Yoga and Kshema.
+</details>
 </details>
 
 </div>
@@ -230,6 +258,34 @@ even, then do not their devotees too worship You alone;' 'Quite so!'
 <details><summary>शङ्करनारायणः</summary>
 
 9.22 Ananyah etc. \[See for example\] those who are different \[from the above mentioned\] and who think of Me. How \[do they think\] ; They have nothing else : They have no other fruit apart from Me to desire for. Acisition : gaining (realising) My nature not gained (realised) earlier. Security of acisition : protection of the already achieved gain of being well established in the nature of the Bhagavat. On account of this there may not be even a doubt regarding the fall from the Yoga. This is the idea here.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते ।  
+तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ॥ २३ ॥
+
+ये जनाः परां दैवीं प्रकृतिमाश्रिता  
+दृष्टानुश्रविकगुणात्मकेभ्यो  
+भोगेभ्योऽशुद्ध्यतिशयक्षयादिदोषवद्भ्यो विरक्ताः सन्तो  
+नित्यनिर्मलनिरतिशयानन्तानन्दसुधासागरं मां परमकारणं  
+ब्रह्मतत्त्वं पर्युपासते यथाप्रतिपादितज्ञाननिष्ठतया  
+स्वकर्माणि अजहतः समन्तात् सेवन्ते । कीदृशाः सन्तः । अनन्याः  
+अविद्यमानमन्यत् मद्व्यतिरिक्तं वस्तु येषां ते, तथाविधा  
+मन्मयमेव सर्वमिदमनुभवन्त इत्यर्थः । तेषां तादृशानां  
+नित्याभियुक्तानां यथोक्तज्ञानैकतानतया सततोद्युक्तानां  
+सर्वास्ववस्थासु यथोक्तमत्स्वरूपस्मरणैकपरायणानामित्यर्थः  
+अहं परमेश्वरः योगक्षेमं वहामि योगं प्रागनासादितेन  
+मत्स्वरूपसंवेदनात्मकेन फलेन संबन्धं, क्षेममासादितस्य  
+पुनरपरिलोपलक्षणं धारयामि । ये नित्यं मन्मयास्तेषां कुतो  
+योगक्षेमक्षतिरित्यर्थः । एवं  
+यथोक्तोपायनिरपायनिवेशितान्तःकरणतया  
+मत्स्वरूपानुभवरूपां परां काष्ठामधिरूढा भक्तिरेव  
+विज्ञानमिति तात्पर्यम् ॥ २३ ॥
+
+ननु विश्वतोमुखस्त्वमेवैकं तत्त्वमिति देवतान्तरयाजिनोऽपि  
+अनन्या एव, तत् कथमुक्तम् अनन्या ये मामुपासते, तेषां योगक्षेमं  
+वहामीति । अत्र आह -
 </details>
 </details>
 
@@ -343,6 +399,16 @@ Conseently the Lord Himself looks after their bodily wants; such as food and clo
 the Lord takes the whole burden of securing gain (Yoga) and safety
 (Kshema) for them upto Himself.Nityayuktah Those who constantly meditate on the Lord with intense devotion and onepointed mind.
 (Cf.VIII.14XVIII.66)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those persons, who think of nothing else and worship Me through meditation—the accession to and the maintenance of the welfare of such ever devout persons I look after.
+</details>
+
+<details><summary>Telang</summary>
+
+To those men who worship me, meditating on me and on no one else, and who are constantly devoted, I give new gifts and preserve what is acquired by them.
 </details>
 </details>
 

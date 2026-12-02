@@ -29,6 +29,11 @@ title_full = "361 नागराज और ब्राह्मणका प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Having said these words unto his dear spouse, the chief of the Nagas proceeded to that place where the Brahmana was sitting in expectation of an interview with him. As he proceeded, he thought of the Brahman and wandered as to what the business could be that had brought him to the Naga city. Arrived at his presence, O chief of men, that foremost of Nagas devoted by his nature to righteousness, addressed his guest in sweet words, saying, O Brahmana do not yield to wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पन्नगपतिस्तत्र प्रययौ ब्राह्मणं प्रति।  
@@ -68,6 +73,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I address thee in peace. Do not be angry. After whom hast thou come hither? What is thy object? Coming to thee, I ask thee in affection, O regenerate one whom dost thou adore in this retired spot on the banks of the Gomati!'
+
+"The Brahmana said, 'Know that my name is Dharmaranya, and that I have come hither for obtaining a sight of the Naga Padmanabha, O foremost of all regenerate persons. With him I have some business. I have heard that he is not at home and that, therefore, I am not now near his present quarters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +131,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like a Chataka waiting in expectation of the clouds, I am waiting for him whom I regard as dear to me. For dispelling all evil from him and bringing about what is beneficial to him, I am engaged in reciting the Vedas till he comes and am in Yoga and passing my time happily.'
+
+"The Naga said, 'Verily, thy conduct is exceedingly good. Pious thou art and devoted to the good of all righteous persons. O highly blessed Brahmana, every praise is due to thee. Thou beholdest the Naga with eyes of affection. I am that Naga, O learned Rishi, whom thou seekest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +284,11 @@ _नागने कहा—_ महाभाग! आपका आचरण ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou command me, as thou wishest, in respect of what is agreeable to thee and what I should do for thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं हि भवता सर्वे गुणक्रीता विशेषतः।  
@@ -330,6 +354,15 @@ _ब्राह्मणने कहा—_ महाभाग नागरा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having heard from my spouse that thou art here, I have approached this spot, O regenerate one, for beholding thee. When thou hast come hither, thou art certain to return hence with thy object fulfilled. It behoveth thee, O foremost of regenerate persons, to employ me to any task with all confidence. All of us have certainly been purchased by thee with thy merits, since thou, disregarding what is for thy own good, hast employed thy time in seeking the good of ourselves.' [^g12_12_361_3_n1]
+
+[^g12_12_361_3_n1]: A form of expression meaning that 'we are your slaves'.
+
+"The Brahmana said, 'O highly blessed Naga, I have come hither, moved by the desire of obtaining a sight of thee. I have come here, ignorant as I am with all things, for asking thee about something, O Naga, relying on the Jiva-soul, I desire to attain to the Supreme Soul which is the end of the Jiva-soul. I am neither attached to, nor dissociated from, the world. Thou shinest with the effulgence of thy own merits covered by pure fame,--with an effulgence that is as agreeable as that of the moon. O thou that livest on air alone, do thou first answer a question that I wish to put to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकाशितस्त्वं स्वगुणैर्यशोगर्भगभस्तिभिः ।  
@@ -349,6 +382,13 @@ _ब्राह्मणने कहा—_ महाभाग नागरा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Afterwards I shall inform thee of the object that has brought me hither!'" [^g12_12_361_4_n1]
+
+[^g12_12_361_4_n1]: Atmanam is Brahma; atmasthah is 'relying in the Soul', i.e., withdrawn from all worldly objects; atmanogatim implies the end of the Jiva-soul, i.e., the Supreme Soul; the last is an adjective of atmanam.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

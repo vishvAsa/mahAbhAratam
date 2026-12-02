@@ -78,6 +78,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vrihadaswa said, "O king, after Nala had gone away, the beauteous Damayanti, now refreshed, timorously awoke in that lonely forest. And O mighty monarch, not finding her lord Naishadha, afflicted with grief and pain, she shrieked aloud in fright, saying, 'O lord? O mighty monarch! O husband, dost thou desert me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शालवेणुधवाश्वत्थतिन्दुकेङ्‌गुदकिंशुकैः ।  
@@ -112,6 +117,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh, I am lost and undone, frightened in this desolate place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाधातुशतैर्नद्धान् विविधानपि चाचलान् ।  
@@ -139,6 +149,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O illustrious prince, thou art truthful in speech, and conversant with morality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +208,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How hast thou then, having pledged thy word, deserted me asleep in the woods?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +292,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh, why hast thou deserted thy accomplished wife, even devoted to thee, particularly one that hath not wronged thee, though wronged thou hast been by others?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वयोक्तं नरश्रेष्ठ तत् समक्षं महाद्युते।  
@@ -318,6 +343,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king of men, it behoveth thee to act faithfull, according to those words thou hadst spoken unto me before in the presence of the guardians of the worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चत्वार एकतो वेदाः साङ्गोपाङ्गाः सविस्तराः।  
@@ -357,6 +387,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull among men, that thy wife liveth even a moment after thy desertion of her, is only because mortals are decreed to die at the appointed time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +437,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull among men, enough of this joke!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +547,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O irrepressible one, I am terribly frightened. O lord, show thyself. I see thee! I see thee, o king! Thou art seen, O Naishadha, Hiding thyself behind those shrubs, why dost thou not reply unto me? It is cruel of thee, O great king, that seeing me in this plight and so lamenting, thou dost not, O king, approach and comfort me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वने चास्मिन् महाघोरे सिंहव्याघ्रनिषेविते।  
@@ -527,6 +572,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I grieve not for myself, nor for anything else.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रस्थितं वा नरश्रेष्ठ मम शोकविवर्धन।  
@@ -546,6 +596,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I only grieve to think how thou wilt pass thy days alone, O king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +656,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the evening oppressed with hunger and thirst and fatigue, underneath the trees, how wilt it take with thee when thou seest me not?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरण्यराडयं श्रीमांश्चतुर्दंष्ट्रो महाहनुः ॥ ३१ ॥  
@@ -630,6 +690,17 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then Damayanti, afflicted with anguish and burning with grief, began to rush hither and thither, weeping in woe. And now the helpless princess sprang up, and now she sank down in stupor; and now she shrank in terror, and now she wept and wailed aloud. And Bhima's daughter devoted to her husband, burning in anguish and sighing ever more, and faint and weeping exclaimed, 'That being through whose imprecation the afflicted Naishadha suffereth this woe, shall bear grief that is greater than ours. May that wicked being who hath brought Nala of sinless heart this, lead a more miserable life bearing greater ills.'
+
+"Thus lamenting, the crowned consort of the illustrious (king) began to seek her lord in those woods, inhabited by beasts of prey. And the daughter of Bhima, wailing bitterly, wandered hither and thither like a maniac, exclaiming, 'Alas! Alas! Oh king!' And as she was wailing loudly like a female osprey, and grieving and indulging in piteous lamentations unceasingly, she came near a gigantic serpent. And that huge and hungry serpent thereupon suddenly seized Bhima's daughter, who had come near and was moving about within its range. And folded within serpent's coils and filled with grief, she still wept, not for herself but for Naishadha. And she said 'O lord, why dost thou not rush towards me, now that I am seized, without anybody to protect me, by this serpent in these desert wilds? And, O Naishadha, how will it fare with thee when thou rememberest me? O lord, why hast thou gone away, deserting me today in the forest? Free from thy course, when thou wilt have regained thy mind and senses and wealth, how will it be with thee when thou thinkest of me? O Naishadha, O sinless one, who will soothe thee when thou art weary, and hungry, and fainting, O tiger among kings?' And while she was wailing thus, a certain huntsman ranging the deep woods, hearing her lamentations, swiftly came to the spot. And beholding the large-eyed one in the coils of the serpent, he rushed towards it and cut off its head with his sharp weapon. And having struck the reptile dead, the huntsman set Damayanti free. And having sprinkled her body with water and fed and comforted her. O Bharata, he addressed her saying, 'O thou with eyes like those of a young gazelle, who art thou? And why also hast thou come into the woods? And, O beauteous one, how hast thou fallen into this extreme misery' And thus accosted, O monarch, by that man, Damayanti, O Bharata, related unto him all that had happened. And beholding that beautiful woman clad in half a garment, with deep bosom and round hips, and limbs delicate and faultless, and face resembling the full moon, and eyes graced with curved eye-lashes, and speech sweet as honey, the hunter became inflamed with desire. And afflicted by the god of love, the huntsman began to soothe her in winning voice and soft words. And as soon as the chaste and beauteous Damayanti, beholding him understood his intentions, she was filled with fierce wrath and seemed to blaze up in anger. But the wicked-minded wretch, burning with desire became wroth, attempted to employ force upon her, who was unconquerable as a flame of blazing fire. And Damayanti already distressed upon being deprived of husband and kingdom, in that hour of grief beyond utterance, cursed him in anger, saying, 'I have never even thought of any other person than Naishadha, therefore let this mean-minded wrath subsisting on chase, fall down lifeless.' And as soon as she said this, the hunter fell down lifeless upon the ground, like a tree consumed by fire." 131
+
+"Vrihadaswa continued, 'Having destroyed that hunter Damayanti of eyes like lotus leaves, went onwards through that fearful and solitary forest ringing with the chirp of crickets. And it abounded with lions, and leopards, and Rurus and tigers, and buffaloes, and bears and deer. And it swarmed with birds of various species, and was infested by thieves and mlechchha tribes. And it contained Salas, and bamboos and Dhavas, and Aswatthas, and Tindukas and Ingudas, and Kinsukas, and Arjunas, and Nimvas, and Tinisas and Salmalas, and Jamvus, and mango trees, and Lodhras, and the catechu, and the cane, and Padmakas, and Amalahas, and Plakshas, and Kadamvas, and Udumvaras and Vadaris, and Vilwas, and banians, and Piyalas, and palms, and date-trees, and Haritakas and Vibhitakas. And the princess of Vidarbha saw many mountains containing ores of various kinds, and groves resounding with the notes of winged choirs, and many glens of wondrous sight, and many rivers and lakes and tanks and various kinds of birds and beasts. And she saw numberless snakes and goblins and Rakshasas of grim visage, and pools and tanks and hillocks, and brooks and fountains of wonderful appearance. And the princess of Vidarbha saw there herds of buffaloes. And boars, and bears as well as serpents of the wilderness. And safe in virtue and glory and good fortune and patience, Damayanti wandered through those woods alone, in search of Nala.
+
+And the royal daughter of Bhima, distressed only at her separation from her lord, was not terrified at aught in that fearful forest. And, O king, seating herself down upon a stone and filled with grief, and every limb of hers trembling with sorrow on account of her husband, she began to lament thus: 'O king of the Nishadhas, O thou of broad chest and mighty arms, whither hast thou gone, O king, leaving me in this lone forest?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदर्भराजतनयां दमयन्तीति विद्धि माम्।  
@@ -649,6 +720,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O hero, having performed the Aswamedha and other sacrifices, with gifts in profusion (unto the Brahmanas), why hast thou, O tiger among men, played false with me alone? O best of men, O thou of great splendour, it behoveth thee. O auspicious one, to remember what thou didst declare before me, O bull among kings! And, O monarch, it behoveth thee also to call to mind what the sky-ranging swans spake in thy presence and in mine. O tiger among men, the four Vedas in all their extent, with the Angas and the Upangas, well-studied, on one side, and one single truth on the other, (are equal). Therefore, O slayer of foes, it behoveth thee, O lord of men, to make good what thou didst formerly declare before me. Alas, O hero! warrior! O Nala! O sinless one being thine, I am about to perish in this dreadful forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +766,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh! wherefore dost thou not answer me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वारण्ये विलपितं न मामाश्वासयत्ययम्।  
@@ -715,6 +796,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This terrible lord of the forest, of grim visage and gaping jaws, and famishing with hunger, filleth me with fright.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -768,6 +854,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Doth it not behove thee to deliver me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहशार्दूलमातङ्गवराहर्क्षमृगायुतम् ।  
@@ -814,6 +905,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wert wont to say always, 'Save thee there existeth not one dear unto me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरिद्भिः सविहङ्गाभिः शिखरैश्च समाकुलम्।  
@@ -834,6 +930,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O blessed one, O king, do thou now make good thy words so spoken before. And, O king, why dost thou not return an answer to thy beloved wife bewailing and bereft of sense, although thou lovest her, being loved in return? O king of the earth, O respected one, O represser of foes, O thou of large eyes, why dost thou not regard me, emaciated, and distressed and pale, and discoloured, and clad in a half piece of cloth, and alone, and weeping, and lamenting like one forlorn, and like unto a solitary doe separated from the herd?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन्नचलश्रेष्ठ दिव्यदर्शन विश्रुत ।  
@@ -853,6 +954,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O illustrious sovereign, it is, I, Damayanti, devoted to thee, who, alone in this great forest, address thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -920,6 +1026,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wherefore, then, dost thou not reply unto me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मण्यः साधुवृत्तश्च सत्यवागनसूयकः ।  
@@ -964,6 +1075,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh, I do not behold thee today on this mountain, O chief of men, O thou of noble birth and character with every limb possesed of grace!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1083,6 +1199,13 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this terrible forest, haunted by lions and tigers, O king of the Nishadhas, O foremost of men, O enhancer of my sorrows, (Wishing to know) whether thou art lying down, or sitting, or standing, or gone, whom shall I ask, distressed and woe-stricken on thy account, saying, 'Hast thou seen in this woods the royal Nala?' Of whom shall I in this forest enquire alter the departed Nala, handsome and of high soul, and the destroyer of hostile arrays?
+
+From whom shall I today hear the sweet words, viz., 'That royal Nala, of eyes like lotus-leaves, whom thou seekest, is even here?' Yonder cometh the forest-king, that tiger of graceful mien, furnished with four teeth and prominent cheeks. Even him will I accost fearlessly: Thou art the lord of all animals, and of this forest the king. Know me for Damayanti, the daughter of the king of the Vidarbhas, and the wife of Nala, destroyer of foes, and the king of the Nishadhas. Distressed and woe-stricken, I am seeking my husband alone in these woods. Do thou, O king of beasts, comfort me (with news of Nala) if thou hast seen him. Or, O lord of the forest, if thou cannot speak of Nala, do thou, then, O best of beasts, devour me, and free me from this misery. Alas! hearing my plaintive appeal in the wilderness, this king of mountains, this high and sacred hill, crested with innumerable [...?-JBH] rolleth towards the sea.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजेन्द्रविक्रमो धीमान् दीर्घबाहुरमर्षणः ।  
@@ -1142,6 +1265,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let me, then, for tidings of the king, ask this king of mountains, this high and sacred hill, crested with innumerable heaven-kissing and many-hued and beauteous peaks, and abounding in various ores, and decked with gems of diverse kings, and rising like a banner over this broad forest, and ranged by lions and tigers and elephants and boars and bears and stags, and echoing all around with (the notes of) winged creatures of various species, and adorned with kinsukas and Asokas and Vakulas and Punnagas, with blossoming Karnikaras, and Dhavas and Plakshas, and with streams haunted by waterfowls of every kind, and abounding in crested summits, O sacred one!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदा सुस्निग्धगम्भीरां जीमूतस्वनसंनिभाम् ॥ ५७ ॥  
@@ -1170,6 +1298,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of mountains! O thou of wondrous sight! O celebrated hill! O refuge (of the distressed)! O highly auspicious one! I bow to thee, O pillar of the earth! Approaching, I bow to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1200,6 +1333,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know me for a king's daughter, and a king's daughter-in-law, and king's consort, Damayanti by name that lord of earth who ruleth the Vidarbhas, that mighty warrior-king Bhima by name, who protecteth the four orders, is my sire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1312,6 +1450,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That best of kings celebrated the Rajasuya and Aswamedha sacrifices, with profuse gifts to the Brahmanas. Possessed of beautiful and large eyes, distinguished for devotion to the Vedas, of unblemished character, truth-telling, devoid of guile, gentle, endued with prowess, lord of immense wealth, versed in morality, and pure, he having vanquished all his foes, effectually protecteth the inhabitants of Vidarbha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानामृगगणैर्जुष्टं शाखामृगगणायुतम् ।  
@@ -1331,6 +1474,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know me, O holy one, for his daughter, thus come to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1356,6 +1504,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That best of men--the celebrated ruler of the Nishadha--known by the name of Virasena of high fame, was my father-in-law.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1456,6 +1609,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of that king, heroic and handsome and possessed of energy incapable of being baffled, who ruleth well the kingdom which hath descended to him from his father, is named Nala. Know, O mountain, that of that slayer of foes, called also Punyasloka, possessed of the complexion of gold, and devoted to the Brahmanas, and versed in the Vedas, and gifted with eloquence,--of that righteous and Soma-quaffing and fire-adoring king, who celebrateth sacrifices and is liberal and warlike and who adequately chastiseth (criminals), I am the innocent spouse--the chief of his queens--standing before thee. Despoiled of prosperity and deprived of (the company of my) husband without a protector, and afflicted with calamity, hither have I come, O best of mountains, seeking my husband.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूहि सर्वानवद्याङ्गि का त्वं किं च चिकीर्षसि।  
@@ -1510,6 +1668,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hast thou, O foremost of mountains, with thy hundreds of peaks towering (into the sky) seen king Nala in this frightful forest?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्तरेणाभिधास्यामि तन्मे शृणुत सर्वशः।  
@@ -1531,6 +1694,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hast thou seen my husband, that ruler of the Nishadhas, the illustrious Nala, with the tread of a mighty elephant, endued with intelligence, long-armed, and of fiery energy, possessed of prowess and patience and courage and high fame?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1558,6 +1726,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing me bewailing alone, overwhelmed with sorrow, wherefore, O best of mountains, dost thou not today soothe me with thy voice, as thy own daughter in distress?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोप्ता निषधवंशस्य महातेजा महाबलः।  
@@ -1584,6 +1757,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O hero, O warrior of prowess, O thou versed in every duty, O thou adhering to truth--O lord of the earth, if thou art in this forest, then, O king, reveal thyself unto me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सपत्नानां मृधे हन्ता रविसोमसमप्रभः।  
@@ -1605,6 +1783,13 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh, when shall I again hear the voice of Nala, gentle and deep as that of the clouds, that voice, sweet as Amrita, of the illustrious king, calling me Vidharva's daughter, with accents distinct, and holy, and musical as the chanting of the Vedas and rich, and soothing all my sorrows. O king, I am frightened. Do thou, O virtuous one, comfort me.'
+
+"Having addressed that foremost of mountain thus, Damayanti then went in a northerly direction. And having proceeded three days and nights, that best of women came to an incomparable penance grove of ascetics, resembling in beauty a celestial grove. And the charming asylum she beheld was inhabited and adorned by ascetics like Vasishtha and Bhrigu and Atri, self-denying and strict in diet, with minds under control, endued with holiness, some living on water, some on air, and some on (fallen) leaves, with passions in check, eminently blessed, seeking the way to heaven, clad in barks of trees and deer-skins, and with senses subdued. And beholding that hermitage inhabited by ascetics, and abounding in herds of deer and monkeys, Damayanti was cheered. And that best of women, the innocent and blessed Damayanti, with graceful eye-brows, and long tresses, with lovely hips and deep bosom, and face graced with fine teeth and with fine black and large eyes, in her brightness and glory entered that asylum. And saluting those ascetics grown old in practising austerities, she stood in an attitude of humility. And the ascetics living in that forest, said, 'Welcome!' And those men of ascetic wealth, paying her due homage, said, 'Sit ye down, and tell us what we may do for thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1652,6 +1837,13 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That best of women replied unto them, saying, 'Ye sinless and eminently blessed ascetics, is it well with your austerities, and sacrificial fire, and religious observances, and the duties of your own order?
+
+And is it well with the beasts and birds of this asylum? And they answered, 'O beauteous and illustrious lady, prosperity attendeth us in every respect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् भगवतां रम्यं तपोवनमिदं नृपः।  
@@ -1673,6 +1865,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O thou of faultless limbs, tell us who thou art, and what thou seekest. Beholding thy beauteous form and thy bright splendour, we have been amazed. Cheer up and mourn not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1699,6 +1896,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell us, O blameless and blessed one, art thou the presiding deity of this forest, or of this mountain, or of this river?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को नु मे जीवितेनार्थस्तमृते पुरुषर्षभम्।  
@@ -1719,6 +1921,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Damayanti replied unto those ascetics, saying, 'O Brahmanas, I am not the goddess of this forest, or of this mountain, or of this stream. O Rishis of ascetic wealth, know that I am a human being. I will relate my history in detail.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा विलपतीमेकामरण्ये भीमनन्दिनीम् ।  
@@ -1738,6 +1945,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do ye listen to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1763,6 +1975,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is a king--the mighty ruler of the Vidarbhas--Bhima by name. O foremost of regenerate ones, know me to be his daughter. The wise ruler of the Nishadhas, Nala by name, of great celebrity, heroic, and ever victorious in battle, and learned, is my husband. Engaged in the worship of the gods, devoted to the twice-born ones, the guardian of the line of the Nishadhas, of mighty energy, possessed of great strength, truthful, conversant with all duties, wise, unwavering in promise, the crusher of foes, devout, serving the gods, graceful, the conqueror of hostile towns, that foremost of kings, Nala by name, equal in splendour unto the lord of celestials, the slayer of foes, possessed of large eyes, and a hue resembling the full moon, is my husband.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1820,6 +2037,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The celebrator of great sacrifices, versed in the Vedas and their branches, the destroyer of enemies in battle, and like unto the sun and the moon in splendour, is he.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1990,6 +2212,17 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king devoted to truth and religion was summoned to dice by certain deceitful persons of mean mind and uncultured soul and of crooked ways, and skilful in gambling, and was deprived of wealth and kingdom. Know that I am the wife of that bull among kings, known to all by the name of Damayanti, anxious to find out my (missing) lord. In sadness of heart am I wandering among woods, and mountains, and lakes, and rivers, and tanks and forests, in search of that husband of mine--Nala, skilled in battle, high-souled, and well-versed in the use of weapons, O hath king Nala, the lord of the Nishadhas, come to this delightful asylum of your holy selves? It is for him, O Brahmanas, that I have come to this dreary forest full of terrors and haunted by tigers and other beasts. If I do not see king Nala within a few days and nights, I shall seek my good by renouncing this body. Of what use is my life without that bull among men? How shall I live afflicted with grief on account of my husband?'
+
+Unto Bhima's daughter, Damayanti, lamenting forlorn in that forest, the truth-telling ascetics replied, saying, 'O blessed and beauteous one, we see by ascetic power that the future will bring happiness to thee, and that thou wilt soon behold Naishadha. O daughter of Bhima, thou wilt behold Nala, the lord of the Nishadhas, the slayer of foes, and the foremost of the virtuous freed from distress. And O blessed lady, thou wilt behold the king--thy lord--freed from all sins and decked with all kinds of gems, and ruling the selfsame city, and chasting his enemies, and striking terror into the hearts of foes, and gladdening the hearts of friends, and crowned with every blessing.'
+
+"'Having spoken unto that princess--the beloved queen of Nala--the ascetics with their sacred fires and asylum vanished from sight. And beholding that mighty wonder, the daughter-in-law of king Virasena, Damayanti of faultless limbs, was struck with amazement. And she asked herself, 'Was it a dream that I saw? What an occurrence hath taken place! Where are all those ascetics? And where is that asylum? Where, further, is that delightful river of sacred waters--the resort of diverse kinds of fowls? And where, again, are those charming trees decked with fruits and flowers?' And after thinking so for some time, Bhima's daughter, Damayanti of sweet smiles melancholy and afflicted with grief on account of her lord, lost the colour of her face (again). And going to another part of the wood, she saw an Asoka tree. And approaching that first of trees in the forest, so charming with blossoms and its load of foliage, and resounding with the notes of birds, Damayanti, with tears in her eyes and accents choked in grief, began to lament, saying, 'Oh, this graceful tree in the heart of the forest, decked in flowers, looketh beautiful, like a charming king of hills. O beauteous Asoka, do thou speedily free me from grief. Hast thou seen king Nala, the slayer of foes and the beloved husband of Damayanti,--freed from fear and grief and obstacles?
+
+Hast thou seen my beloved husband, the ruler of the Nishadhas, clad in half a piece of cloth, with delicate skin, that hero afflicted with woe and who hath come into this wilderness?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशोकां कुरु मां क्षिप्रमशोक प्रियदर्शन।  
@@ -2045,6 +2278,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Asoka tree, do thou free me from grief!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा विशोका गच्छेयमशोकनग तत् कुरु।  
@@ -2069,6 +2307,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Asoka, vindicate thy name, for Asoka meaneth destroyer of grief. And going round that tree thrice, with an afflicted heart, that best of women, Bhima's daughter, entered a more terrible part of the forest. And wandering in quest of her lord, Bhima's daughter beheld many trees and streams and delightful mountains, and many beasts and birds, and caves, and precipices, and many rivers of wonderful appearance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2127,6 +2370,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as she proceeded she came upon a broad way where she saw with wonder a body of merchants, with their horses and elephants, landing on the banks of a river, full of clear and cool water, and lovely and charming to behold, and broad, and covered with bushes of canes, and echoing with the cries of cranes and ospreys and Chakravakas, and abounding in tortoises and alligators and fishes, and studded with innumerable islets.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रोद्‌घुष्टां क्रौञ्चकुररैश्चक्रवाकोपकूजिताम् ।  
@@ -2152,6 +2400,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as soon as as she saw that caravan, the beauteous and celebrated wife of Nala, wild like a maniac, oppressed with grief, clad in half a garment, lean and pale and smutted, and with hair covered with dust, drew near and entered into its midst.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2203,6 +2456,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding her, some fled in fear, and some became extremely anxious, and some cried aloud, and some laughed at her, and some hated her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्वा तत्र मनुजाः केचिद् भीताः प्रदुद्रुवुः।  
@@ -2222,6 +2480,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some, O Bharata, felt pity for, and even addressed, her, saying, 'O blessed one, who art thou, and whose?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2263,6 +2526,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What seekest thou in woods? Seeing thee here we have been terrified. Art thou human? Tell us truly, O blessed one if thou art the goddess of this wood or of this mountain or of the points of the heaven. We seek thy protection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वद सत्यं वनस्यास्य पर्वतस्याथवा दिशः।  
@@ -2284,6 +2552,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Art thou a female Yaksha, or a female Rakshasa, or a celestial damsel?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2307,6 +2580,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of faultless features, do thou bless us wholly and protect us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथोक्ता तेन सार्थेन दमयन्ती नृपात्मजा।  
@@ -2329,6 +2607,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O blessed one, do thou so act that his caravan may soon go hence in prosperity and that the welfare of all of us may be secured.' Thus addressed by that caravan, the princess Damayanti, devoted to her husband and oppressed by the calamity that had befallen her, answered, saying, 'O leader of the caravan, ye merchants, ye youths, old men, and children, and ye that compose this caravan, know me for a human being. I am the daughter of a king, and the daughter in-law of a king, and the consort also of a king, eager for the sight of my lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सार्थवाहं च सार्थं च जना ये चात्र केचन।  
@@ -2350,6 +2633,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ruler of the Vidarbhas is my father, and my husband is the lord of the Nishadhas, named Nala. Even now I am seeking that unvanquished and blessed one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2382,6 +2670,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If ye have chanced to see my beloved one, king Nala, that tiger among men, that destroyer of hostile hosts, O tell me quick.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि जानीत नृपतिं क्षिप्रं शंसत मे प्रियम्।  
@@ -2401,6 +2694,13 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon the leader of that great caravan, named Suchi, replied unto Damayanti of faultless limbs, saying, 'O blessed one, listen to my words.
+
+O thou of sweet smiles, I am a merchant and the leader of this caravan.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2422,6 +2722,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O illustrious lady, I have not seen any man of the name of Nala.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं सार्थस्य नेता वै सार्थवाहः शुचिस्मिते।  
@@ -2442,6 +2747,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this extensive forest uninhabited by men, there are only elephants and leopards and buffaloes, and tigers and bears and other animals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुञ्जरद्वीपिमहिषशार्दूलर्क्षमृगानपि ।  
@@ -2461,6 +2771,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Except thee, I have not met with any man or woman here, so help us now Manibhadra, the king of Yakshas!' Thus addressed by them she asked those merchants as well as the leader of the host saying, 'It behoveth you to tell me whither this caravan is bound.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2506,6 +2821,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The leader of the band said, 'O daughter of a great king, for the purpose of profit this caravan is bound direct for the city of Suvahu, the truth-telling ruler of the Chedis.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

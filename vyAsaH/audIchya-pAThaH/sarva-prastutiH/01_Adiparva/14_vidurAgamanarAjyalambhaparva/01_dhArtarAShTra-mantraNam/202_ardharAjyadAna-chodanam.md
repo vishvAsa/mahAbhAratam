@@ -35,6 +35,11 @@ title_full = "202 भीष्मकी दुर्योधनसे पाण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Viduragamana Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न रोचते विग्रहो मे पाण्डुपुत्रैः कथंचन।  
@@ -60,6 +65,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Asked by Dhritarashtra to give his opinion, Bhishma replied, 'O Dhritarashtra, a quarrel with the Pandavas is what I can never approve of. As thou art to me, so was Pandu without doubt. And the sons of Gandhari are to me, as those of Kunti. I should protect them as well as I should thy sons, O Dhritarashtra!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धार्याश्च यथा पुत्रास्तथा कुन्तीसुता मम।  
@@ -79,6 +89,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, the Pandavas are as much near to me as they are to prince Duryodhana or to all the other Kurus. Under these circumstances a quarrel with them is what I never like. Concluding a treaty with those heroes, let half the land be given unto them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +117,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is without doubt, the paternal kingdom of those foremost ones of the Kuru race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गते विग्रहं तैर्न रोचे  
@@ -123,6 +143,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Duryodhana, like thee who lookest upon this kingdom as thy paternal property, the Pandavas also look upon it as their paternal possession. If the renowned sons of Pandu obtain not the kingdom, how can it be thine, or that of any other descendant of the Bharata race? If thou regardest thyself as one that hath lawfully come into the possession of the kingdom, I think they also may be regarded to have lawfully come into the possession of this kingdom before thee. Give them half the kingdom quietly. This, O tiger among men, is beneficial to all. If thou actest otherwise, evil will befall us all. Thou too shall be covered with dishonour. O Duryodhana, strive to maintain thy good name.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +209,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A good name is, indeed, the source of one's strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुरेणैव राज्यस्य तेषामर्धं प्रदीयताम्।  
@@ -219,6 +249,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 
 यदि इसके विपरीत कुछ किया जायगा तो हमारी भलाई नहीं हो सकती और तुम्हें भी पूरा-पूरा अपयश मिलेगा—इसमें संशय नहीं है॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तवाप्यकीर्तिः सकला भविष्यति इत्यत्र भूधातोः प्राप्त्यर्थकत्वात् भविष्यति प्राप्स्यति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -228,6 +263,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It hath been said that one liveth in vain whose reputation hath gone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +288,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A man, O Kaurava, doth not die so long as his fame lasteth. One liveth as long as one's fame endureth, and dieth when one's fame is gone. Follow thou, O son of Gandhari, the practice that is worthy of the Kuru race. O thou of mighty arms, imitate thy own ancestors. We are fortunate that the Pandavas have not perished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +355,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 
 ध्रियन्ते जीवन्ति । सकामो नासीत् । अत्ययं नाशम् ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दिष्ट्या धरन्ति ते वीरा इत्यत्र धरन्ति प्राणान् धारयन्ति । न सकामोत्ययं गत इत्यत्र अत्ययं गतः स पुरोचनः दिष्ट्या सकामः कामसंसिद्धिमान् न नाभूत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -322,6 +372,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We are fortunate that Kunti liveth. We are fortunate that the wretch Purochana without being able to accomplish his purpose hath himself perished. From that time when I heard that the sons of Kuntibhoja's daughter had been burnt to death, I was, O son of Gandhari, ill able to meet any living creature. O tiger among men, hearing of the fate that overtook Kunti, the world doth not regard Purochana so guilty as it regardeth thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +405,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 
 दोषेण युक्तं गच्छति जानाति ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न चापि दोषेण इत्यत्र दोषेण युक्तमिति योग्यपदाध्याहारः । इदानीं राज्यार्धे त्वया दत्ते सति तत्र स्नेहं दृष्ट्वा एवं स्नेहवान् दुर्योधनः तदाऽपि दाहार्थं न प्रेरितवान् । किन्तु मनुष्यस्यैव दोष इति लोको वदेत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -375,6 +435,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 
 सम्मन्तव्यं सम्मतं कर्तव्यम् ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अतस्तज्जीवनमेव तवापि हितमभूदित्याह-तदिदम् इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -384,6 +449,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, the escape, therefore, of the sons of Pandu with life from that conflagration and their re-appearance, do away with thy evil repute. Know, O thou of Kuru's race, that as long as those heroes live, the wielder of the thunder himself cannot deprive them of their ancestral share in the kingdom. The Pandavas are virtuous and united.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +499,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are being wrongly kept out of their equal share in the kingdom. If thou shouldst act rightly, if thou shouldst do what is agreeable to me, if thou shouldst seek the welfare of all, then give half the kingdom unto them.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

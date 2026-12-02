@@ -40,6 +40,7 @@ title = "18 उदाराः सर्व"
 तद्-एकोपायत्वस्य साधारण्यम् "माम् एवोपासत" इत्यनेन दर्शितम्।  
 </details>
 
+
 **सर्वे एव एते**  
 माम् एव उपासते  
 इति **उदाराः** वदान्याः।   
@@ -50,6 +51,7 @@ title = "18 उदाराः सर्व"
 मन्द-प्रयोजनोत्कर्ष-मात्र-परत्व-व्युदासाय  
 प्रसिद्ध्य्-अनुरोधेनाह **वदान्या** इति। 
 </details>
+
 
 ये मत्तो यत् किञ्चिद् अपि गृह्णन्ति  
 ते हि मम सर्व-स्व-दायिनः।  
@@ -66,6 +68,7 @@ title = "18 उदाराः सर्व"
 
 इत्य् उक्तं भवति।  
 </details>
+
 
 **ज्ञानी त्व् आत्मा +एव मे मतं**  
 तद्-आयत्तात्म-धारणो ऽहम्  
@@ -93,6 +96,8 @@ title = "18 उदाराः सर्व"
 सावधारणो ऽयम् आत्मत्वारोपः।  
 </details>
 
+
+
 कस्माद् एवं?  
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -106,6 +111,7 @@ title = "18 उदाराः सर्व"
 
 इत्य् आह कस्माद् एवम् इति।  
 </details>
+
 
 यस्माद् अयं मया विना आत्म-धारणा-सम्भावनया  
 **माम् एव** +अनुत्तमं प्राप्यम् आस्थितः।  
@@ -132,6 +138,7 @@ title = "18 उदाराः सर्व"
 
 प्राप्यम् इति गति-शब्दोऽत्र गन्तव्य-परः।  
 </details>
+
 
 अतस् तेन विना  
 मम अप्य् आत्म-धारणं न सम्भवति।  
@@ -160,6 +167,7 @@ title = "18 उदाराः सर्व"
 इति।  
 </details>
 
+
 ततो मम अप्य् आत्मा **हि सः**। 
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -185,6 +193,11 @@ title = "18 उदाराः सर्व"
 <details><summary>आदिदेवानन्दः</summary>
 
 7.18 Because they worship Me alone, all these are generous i.e., benefactors. For, those who receive from Me anything, however small they are, I consider them as contributing everything to Me (and thus as benefactors). But I deem the man of knowledge to be My very self. I consider Myself as depending on him for My support. Why is it so; Because this person considers Me to be the highest and finds it impossible to support himself without Me; I also find it impossible to be without him. Thus, verily, he is My self. The attainment of this state of mind reires innumerable auspicious births. It is attained after gaining the knowledge of the real nature of the self and the self feels that Its happiness consists in being a dependant (Sesa) of Myself.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+‘Noble are they all; but the jñānī is to be known as My very soul. Is not he My sole-devoted, dependent on Me as the only Unsurpassed Goal?’
 </details>
 </details>
 
@@ -306,6 +319,7 @@ The man of Knowledge is being eulogized again:
 फलमास्थितोऽङ्गीकृतवान् नतु मद्भिन्नं किमपि फलं स मन्यत इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १८</summary>
 
 उदारा इति। ननु सर्वसमस्य वासुदेवस्य कुतो ज्ञान्येव प्रियः, इतरे त्रयो न प्रिया इति शङ्कायामाह`—`न हीति। आर्तादयस्त्रयो वासुदेवस्य प्रिया न हीति न। किं तर्हि? किन्तु। सर्वशब्दः पूर्वोक्तत्रित्वपर इत्याह`—`त्रयोऽपीति। उदारशब्दस्य फलितार्थमाह`—`प्रिया एवेति। यथा राजभक्तो राज्ञः प्रियस्तद्वदिति भावः। तत् ज्ञानिनोऽत्यर्थं प्रियत्वमित्यर्थः। कस्माद्धेतोरित्यपेक्षायाम् आह भगवानिति शेषः। आत्मैव अहमेवेत्यर्थः। एवकारार्थमाह`—`नान्य इति। पञ्चम्यास्तसिः मत्तः इति।  
@@ -350,6 +364,23 @@ The man of Knowledge is being eulogized again:
 
 [[३८९]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Noble indeed are all these; but the wise man, I deem, is the very Self; for, steadfast in mind, he resorts to Me alone as the unsurpassed goal.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+उदारा इति । अत्र सर्व इति सर्वशब्देन ज्ञानिनोऽप्यार्त्ताद्यन्तःपातित्वेऽपि ज्ञानी त्विति विभक्तत्वात्तद्व्यतिरिक्तानामेव सर्वशब्दवाच्यत्वम् । एते पूर्वोक्ताः सर्वे आर्त्तादयोऽप्युदारा उत्कृष्टत्वमेवादधन्तीत्युदारा उत्कृष्टा मद्भजनविमुखीभूतमीमांसकादिभ्यः श्रेष्ठा एव भवन्ति । यस्मान्मदर्पणबुद्ध्या कर्मानुष्ठानं चित्तशुद्धिरयमेव परमेश्वर इति ज्ञानं मद्भजनं चात्यन्तदुर्लभमेते एतत्सर्वं प्राप्य मामेव भजन्ते तस्मादेतेषामपि श्रेष्ठत्वमस्त्येव । ननु भजनक्रियाया ज्ञानिनोऽप्येतेषां च समे सति श्रेष्ठत्वे ज्ञानी विशिष्यत इति कथं सर्वसमस्य तव तत्र पक्षपात इयत आह-आस्थित इति । हि यस्मात्स ज्ञानी युक्तात्मा प्रत्यग्वृत्त्या सदा सर्वत्र मत्स्वरूपग्रहणएव युक्तोऽभिनिविष्ट आत्मा मनो यस्य स युक्तात्मा सन् । अनुत्तमां यस्याः नित्यत्वेन महत्त्वेन सूक्ष्मत्वेनान्तरत्वेनानन्दत्वेन ज्ञेयत्वेन प्राप्यत्वेन च लोकशास्त्रप्रसिद्ध उत्तमः पदार्थः प्रमाणाबाधितो नास्ति साऽनुत्तमा तां गतिं ज्ञानेनैवैकेन गम्यत इति गतिस्तां केवलतां तदात्मकमेव मामास्थितः । अयमेवाहमिति मामेव परं ब्रह्म चिदेकरसमद्वितीयमहमर्थं कृत्वा आसमन्तात् स्थितः आस्थितः पूर्णात्मना तिष्ठति । न कचिदपि देहेन्द्रियादिभिः परिच्छिन्नो भवतीत्यर्थः । तस्मादेव ज्ञानी श्रेष्ठ एवेति न किंतु मे मम परमेश्वरस्य पूर्वोक्तरीत्यात्मैव भवति । ब्रह्मैवाहमिति सर्वदा पूर्णात्मना स्थितत्वात् स्वरूपमेव भवतीति मम मतम् । निश्चय इत्यर्थः । तस्मादेव सगुणभक्तेभ्यः सर्वेभ्यो ज्ञानी विशिष्यत इत्युक्तम् ।  
+एवं ज्ञानिनो ज्ञानाधिक्यत्वेन सर्वोत्तमत्वं प्रतिपाद्येदानीं कतिपयैर्जन्मभिर्ब्रह्मनिष्ठैकप्रयोजनैः सम्यक् परिपक्वविज्ञानेन विनष्टाशेषप्रतिबन्धकेन सर्वं ब्रह्मैव पश्यतो महात्मन एवं समुत्पन्नज्ञानस्य फलं विदेहमुक्तिं प्रतिपादयति--
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+उदारा इति । आर्त्तादयः सर्वे त्रयो ऽप्युदाराः मम प्रिया एव ; क्रमादेते मां प्रपद्यन्त इत्यर्थः । आर्त्तादीनामुदारत्वे ऽपि ज्ञानिनः स्वात्मत्वेन तदतिरेकित्वं स्फुटयति--ज्ञानीति । प्रत्यगभेदेन मद्भावारूढो ज्ञानी तु मदात्मैवेति सर्वेश्वरस्य मे मम मतं निश्चयः । अवधारणार्थं विशदयति--आस्थित इति । यस्मात् ज्ञानी मदेकभक्तित्वेन युक्तात्मा सन्ननुत्तमां सर्वोत्तमां गतिं मुक्तालिंगम्यं मामेवास्थितो मद्भावं प्रपन्नो भवति, मद्व्यतिरिक्तभावानामभावात् । तस्मात् त्रिभ्यो मद्भावारूढत्वेन ज्ञान्यधिक इति भावः ।  
+एवंभूतो ज्ञानी दुर्लभ इत्याह--
+</details>
 </details>
 
 </div>
@@ -366,6 +397,11 @@ The man of Knowledge is being eulogized again:
 
 ॥7.18॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Great are all these without exception ; but the wise man is indeed Myself (Atman only) ; this is My conclusion; for having devoted his mind (to Me) towards the supreme goal he is indeed come to Me.
+</details>
 </details>
 
 </div>
@@ -375,12 +411,29 @@ The man of Knowledge is being eulogized again:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥7.16 7.19॥ चतुर्विधा इत्यादि सुदुर्लभ इत्यन्तम्। ये तु मां भजन्ते ते सुकृतिनः। ते च चत्वारः। सर्वे चैते उदाराः। यतः अन्ये कृपणबुद्धयः आर्त्तिनिवारणम् अर्थादि च तुल्यपाणिपादोदरशरीरसत्त्वेभ्योऽधिकतरं वा आत्मन्यूनेभ्यो मार्गयन्ते। ज्ञान्यपेक्षया तु ते न्यूनसत्त्वाः यतः तेषां तावत्यपि भेदोऽस्ति भगवतः इदमहमभिलष्यामि इति भेदस्य स्फुटप्रतिभासात्। ज्ञानी तु मामेवाभेदतया अवलम्बते इति +++(S omits इति)+++ ततोऽहमभिन्न एव। तस्य च अहमेव प्रियः न तु फलम्। अत एव स वासुदेव एव सर्वम् इत्येव +++(S वासुदेवः सर्वमेवम्)+++ दृढप्रतिपत्तिपवित्रीकृतहृदयः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 7.18 See Comment under 7.19
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतः ।  
+आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम् ॥ १८ ॥
+
+एते आर्तादयो यद्यपि उत्तरोत्तरविशिष्टत्वेन अन्योन्यभिन्नरूपाः,  
+तथापि भक्तिमूर्त्या कृतोदयया परया एकया मच्छक्त्या अधिष्ठिताः  
+सन्तः सर्वएवोदाराः उदात्तचेतस औदार्यलक्षणेन एकेन गुणेन  
+युक्ताः, किन्तु आर्तिजिज्ञासार्थार्थितादशासु ये वर्तन्ते, ते  
+व्यतिरिक्तार्थालम्बिनः । ज्ञानवान् पुनरहमिति अभेदेन  
+मत्स्वरूपैकालम्बन इति आत्मैव असौ मम अभिप्रेतः । एतदेव  
+प्रकटयतियस्मात् स ज्ञानी ममैव, न अन्यस्य व्यतिरिक्तस्य वस्त्वन्तरस्य  
+अनुत्तमां निरतिशयां गतिं प्राप्तिहेतुमभेदज्ञानलक्षणं  
+पन्थानम् आस्थितः समाश्रितो यतो युक्तात्मा मय्येव  
+समाहितान्तःकरणोऽयम् ॥ १८ ॥
 </details>
 </details>
 
@@ -470,6 +523,16 @@ but; आत्मा Self; एव very; मे My; मतम् opinion; आस�
 सः he; हि verily; युक्तात्मा steadfastminded; माम् Me; एव verily;
 अनुत्तमाम्,the supreme; गतिम् goal.Commentary Are not the other three kinds of devotees dear to the Lord They are. They are all noble souls.
 But the wise man is exceedingly dear because he has a steady mind he has fixed his mind on Brahman. He does not want any worldly object; but only the Supreme Being. He seeks Brahman alone as the supreme goal. He practises Ahamgraha Upasana (meditation on the Self as the all). He tries to realise that he is identical with the Supreme Self. Therefore I regard a wise man as My very Self. (Cf.II.49)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All of these are indeed noble, but the man of realization I regard as My very Self; for with his mind fixed (on Me), he has taken refuge in Me alone as the highest goal.
+</details>
+
+<details><summary>Telang</summary>
+
+All these are noble. But the man possessed of knowledge is deemed by me to be my own self. For he with (his) self devoted to abstraction, has taken to me as the goal than which there is nothing higher.
 </details>
 </details>
 

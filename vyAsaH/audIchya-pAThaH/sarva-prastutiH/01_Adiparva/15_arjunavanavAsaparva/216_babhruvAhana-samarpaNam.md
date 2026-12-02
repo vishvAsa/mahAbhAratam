@@ -35,6 +35,13 @@ title_full = "216 वर्गाकी प्रार्थनासे अर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Arjuna-vanavasa Parva continued)
+
+"Vaisampayana said, 'Varga continued, 'We were then, O foremost one of Bharata's race, deeply distressed at this curse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वयं प्रव्यथिताः सर्वा भारतसत्तम।  
@@ -79,6 +86,11 @@ _वर्गा बोली—_ भरतवंशके महापुरु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We sought to propitiate that Brahmana of ascetic wealth that departed not from his vow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +148,11 @@ _वर्गा बोली—_ भरतवंशके महापुरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Addressing him, we said, 'Inflated with a sense of our beauty and youth, and urged by the god of desire, we have acted very improperly. It behoveth thee, O Brahmana, to pardon us! Truly, O Brahmana, it was death to us that we had at all come hither to tempt thee of rigid vows and ascetic wealth. The virtuous, however, have said that women should never be slain. Therefore grow thou in virtue. It behoveth thee not to slay us so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतेषु धर्मज्ञ मैत्रो ब्राह्मण उच्यते।  
@@ -151,6 +168,11 @@ _वर्गा बोली—_ भरतवंशके महापुरु
 
 मैत्रः सर्वभूतसुहृत् । एष वादः मैत्रो ब्राह्मण इत्युद्घोषः ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मैत्रो ब्राह्मण उच्यत इत्यत्र मैत्रीं कुर्वन् मैत्रः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -160,6 +182,11 @@ _वर्गा बोली—_ भरतवंशके महापुरु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou that art conversant with virtue, it hath been said that a Brahmana is ever the friend of every creature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +244,11 @@ _वैशम्पायनजी कहते हैं—_ वीरवर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of great prosperity, let this speech of the wise become true. The eminent always protect those that seek protection at their hands. We seek thy protection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं शतसहस्रं तु सर्वमक्षय्यवाचकम्।  
@@ -232,6 +264,11 @@ _ब्राह्मण बोले—_ ‘शत’ और ‘शतसह�
 
 शतसहस्रादयः शब्दा अनन्तवाचकाः इह तु शतशब्दः शतमेव वक्तीत्यर्थः ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विश्वं शतं सहस्रं च सर्वमक्षयवाचकम् इत्यत्र ‘विश्वं शतं सहस्रमि’त्यादिप्रकारेण सङ्ख्यावाचकपदं सर्वमक्षय्यवाचकम् । शतादीनां पुनः पुनर्गुणने क्रियमाणे अनन्तवाचकमित्यर्थः । एतच्छतं परिमाणं एवं पूर्ववत् अक्षय्यवाचकं न । यदा च वः मोचकपुरुषसमागमो भवति तदैव शतकलामादाय वा शतदिनान्यादाय वा शतमासानादाय वा स एव कालः शतपदेन समापदेन च विवक्षित इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -243,6 +280,11 @@ _ब्राह्मण बोले—_ ‘शत’ और ‘शतसह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee to grant us pardon.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +342,13 @@ _ब्राह्मण बोले—_ ‘शत’ और ‘शतसह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed, that Brahmana of virtuous soul and good deeds and equal in splendour, O hero, unto the sun or the moon, became propitious unto them. And the Brahmana said, 'The words hundred and hundred thousand are all indicative of eternity. The word hundred, however, as employed by me is to be understood as a limited period and not indicative of a period without end. Ye shall, therefore, becoming crocodiles, seize and take away men (for only a hundred years as explained by me). At the end of that period, an exalted individual will drag you all from water to the land. Then ye will resume your real forms. Never have I spoken an untruth even in jest. Therefore, all that I have said must come to pass. And those sacred waters (within which I assign you your places), will, after you will have been delivered by that individual, become known all over the world by the name of Nari-tirthas (or sacred waters connected with the sufferings and the deliverance of females), and all of them shall become sacred and sin cleansing in the eyes of the virtuous and the wise.'
+
+"Vaisampayana continued, 'Varga then addressing Arjuna, finished her discourse, saying, 'Hearing these words of the Brahmana, we saluted him with reverence and walked round him. Leaving that region we came away with heavy hearts, thinking as we proceeded, 'Where shall we all soon meet with that man who will give us back our own shapes (after our transformation)?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभिवाद्य तं विप्रं कृत्वा चापि प्रदक्षिणम्।  
@@ -322,6 +371,11 @@ _वर्गा कहती है—_ भारत! तदनन्तर उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As we were thinking of it, in almost a moment, O Bharata, we beheld even the eminent celestial Rishi Narada. Beholding that Rishi of immeasurable energy, our hearts were filled with joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ता वयं चिन्तयित्वैव मुहूर्तादिव भारत।  
@@ -341,6 +395,11 @@ _वर्गा कहती है—_ भारत! तदनन्तर उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saluting him with reverence, O Partha, we stood before him, with blushing faces. He asked of us the cause of our sorrow and we told him all. Hearing what had happened the Rishi said, 'In the low-lands bordering on the southern ocean, there are five regions of sacred water. They are delightful and eminently holy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +441,11 @@ _वर्गा कहती है—_ भारत! तदनन्तर उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go ye thither without delay.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षिणे सागरानूपे पञ्च तीर्थानि सन्ति वै।  
@@ -403,6 +467,11 @@ _वर्गा कहती है—_ भारत! तदनन्तर उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That tiger among men, Dhananjaya, the son of Pandu of pure soul, will soon deliver you, without doubt, from this sad plight.' O hero, hearing the Rishi's words, all of us came hither. O sinless one, true it is that I have today been delivered by thee. But those four friends of mine are still within the other waters here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +503,11 @@ _वर्गा कहती है—_ भारत! तदनन्तर उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O hero, do a good deed by delivering them also.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतास्तु मम ताः सख्यश्चतस्रोऽन्या जले श्रिताः।  
@@ -458,6 +532,11 @@ _वर्गा कहती है—_ भारत! तदनन्तर उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then, O monarch, that foremost of the Pandavas, endued with great prowess, cheerfully delivered all of them from that curse. Rising from the waters they all regained their own forms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +565,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those Apsaras then, O king, all looked as before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थाय च जलात् तस्मात् प्रतिलभ्य वपुः स्वकम्।  
@@ -505,6 +589,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Freeing those sacred waters (from the danger for which they had been notorious), and giving the Apsaras leave to go where they chose, Arjuna became desirous of once more beholding Chitrangada. He, therefore, proceeded towards the city of Manipura.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +641,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arrived there, he beheld on the throne the son he had begotten upon Chitrangada, and who was called by the name of Vabhruvahana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्राङ्गदायाः शुल्कं त्वं गृहाण बभ्रुवाहनम्।  
@@ -562,6 +656,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘महाराज! इस बभ्रुवाहनको आप चित्रांगदाके शुल्करूपमें ग्रहण कीजिये, इससे मैं आपके ऋणसे मुक्त हो जाऊँगा’॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चित्राङ्गदायाः शुल्कार्थम् इत्यत्र गृह्ण गृहीष्व । अनेन तु महिष्यद्य इत्यत्र बभ्रुवाहन वर्धनात् वर्धनमुद्दिश्येत्यर्थः । ॥ इति षट्सप्तत्यधिकशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -571,6 +670,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing Chitrangada once more, Arjuna proceeded, O monarch, towards the spot called Gokarna.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

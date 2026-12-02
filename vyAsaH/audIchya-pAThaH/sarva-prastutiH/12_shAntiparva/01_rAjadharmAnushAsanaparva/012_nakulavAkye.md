@@ -31,6 +31,11 @@ title_full = "012 नकुलका गृहस्थ-धर्मकी प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Hearing these words of Arjuna, O chastiser of foes, Nakula of mighty arms and a broad chest, temperate in speech and possessed of great wisdom, with face whose colour then resembled that of copper, looked at the king, that foremost of all righteous persons, and spoke these words, besieging his brother's heart (with reason).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्य वचः श्रुत्वा नकुलो वाक्यमब्रवीत्।  
@@ -65,6 +70,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Nakula said, 'The very gods had established their fires in the region called Visakha-yupa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशाखयूपे देवानां सर्वेषामग्नयश्चिताः ।  
@@ -89,6 +99,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know, therefore, O king, that the gods themselves depend upon the fruits of action.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +130,19 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Pitris, that support (by rain) the lives of even all disbelievers, observing the ordinances (of the Creator as declared in the Vedas), are, O king, engaged in action. Know them for downright atheists that reject the declaration of the Vedas (which inculcate action). The person that is learned in the Vedas, by following their declarations in all his acts, attains, O Bharata, to the highest region of heaven by the way of the deities. [^g12_12_12_2_n1] [^g12_12_12_2_n2] [^g12_12_12_2_n3]
+
+[^g12_12_12_2_n1]: The sense is that the gods themselves have become so by action.
+
+[^g12_12_12_2_n2]: The first word is compounded of an and astika.
+
+[^g12_12_12_2_n3]: Deva-yana is the Yana or way along which the deities have gone, the strict observance of the Vedic rites.
+
+This (domestic mode of life again) has been said by all persons acquainted with Vedic truths to be superior to all the (other) modes of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +176,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowing this, O king, that the person who in sacrifices gives away his righteously acquired wealth unto those Brahmanas that are well conversant with the Vedas, and restrains his soul, is, O monarch, regarded as the true renouncer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्याश्रमानयं सर्वानित्याहुर्वेदनिश्चयाः ॥ ६ ॥  
@@ -178,6 +211,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, however, who, disregarding (a life of domesticity, that is) the source of much happiness, jumps to the next mode of life,--that renouncer of his own self, O monarch, is a renouncer labouring under the quality of darkness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +304,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man who is homeless, who roves over the world (in his mendicant rounds), who has the foot of a tree for his shelter, who observes the vow of taciturnity, never cooks for himself, and seeks to restrain all the functions of his senses, is, O Partha, a renouncer in the observance of the vow of mendicancy. That Brahmana who, disregarding wrath and joy, and especially deceitfulness, always employs his time in the study of the Vedas, is a renouncer in the observance of the vow of mendicancy. The four different modes of life were at one time weighed in the balance. The wise have said, O king, that when domesticity was placed on one scale, it required the three others to be placed on the other for balancing it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधहर्षावनादृत्य पैशुन्यं च विशेषतः।  
@@ -319,6 +362,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the result of this examination by scales, O Partha, and seeing further, O Bharata, that domesticity alone contained both heaven and pleasure, that became the way of the great Rishis and the refuge of all persons conversant with the ways of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समीक्ष्य तुलया पार्थ कामं स्वर्गं च भारत।  
@@ -343,6 +391,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, therefore, O bull of Bharata's race, who betakes himself to this mode of life, thinking it to be his duty and abandoning all desire for fruit, is a real renouncer, and not that man of clouded understanding who goes to the woods, abandoning home and its surroundings. A person, again, who under the hypocritical garb of righteousness, fails to forget his desires (even while living in the woods), is bound by the grim King of death with his deadly fetters round the neck.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +472,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those acts that are done from vanity, are said to be unproductive of fruit. Those acts, on the other hand, O monarch I that are done from a spirit of renunciation, always bear abundant fruits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शमो दमस्तथा धैर्यं सत्यं शौचमथार्जवम्।  
@@ -449,6 +507,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tranquillity, self-restraint, fortitude, truth, purity, simplicity, sacrifices, perseverance, and righteousness,--these are always regarded as virtues recommended by the Rishis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -565,6 +628,13 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In domesticity, it is said, are acts intended for Pitris, gods, guests. In this mode of life alone, O monarch, are the threefold aims to be attained. The renouncer that rigidly adheres to this mode of life, in which one is free to do all acts, has not to encounter ruin either here or hereafter.
+
+The sinless Lord of all creatures, of righteous soul, created creatures, with the intention that they would adore him by sacrifices with profuse presents.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् सम्प्राप्य गृहस्था ये पशुधान्यधनान्विताः।  
@@ -589,6 +659,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Creepers and trees and deciduous herbs, and animals that are clean, and clarified butter, were created as ingredients of sacrifice. For one in the observance of domesticity the performance of sacrifice is fraught with impediments. For this, that mode of life has been said to be exceedingly difficult and unattainable. Those persons, therefore, in the observance of the domestic mode of life, who, possessed of wealth and corn and animals, do not perform sacrifices, earn, O monarch, eternal sin. Amongst Rishis, there are some that regard the study of the Vedas to be a sacrifice: and some that regard contemplation to be a great sacrifice which they perform in their minds. The very gods, O monarch, covet the companionship of a regenerate person like this, who in consequence of his treading along such a way which consists in the concentration of the mind, has become equal to Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +710,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By refusing to spend in sacrifice the diverse kinds of wealth that thou hast taken from thy foes, thou art only displaying thy want of faith.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रत्नानि विचित्राणि संहृतानि ततस्ततः।  
@@ -660,6 +740,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have never seen, O monarch, a king in the observance of a life of domesticity renouncing his wealth in any other way except in the Rajasuya, the Astwamedha, and other kinds of sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुटुम्बमास्थिते त्यागं न पश्यामि नराधिप।  
@@ -684,6 +769,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like Sakra, the chief of the celestial, O sire, perform those other sacrifices that are praised by the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +826,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king, through whose heedlessness the subjects are plunged by robbers, and who does not offer protection to those whom he is called upon to govern, is said to be the very embodiment of Kati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -792,6 +887,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, without giving away steeds, and kine, and female slaves, and elephants adorned with trappings, and villages, and populous regions, and fields, and houses, unto Brahmanas, we retire into the woods with hearts not harbouring friendly feeling towards kinsmen, even we shall be, O monarch, such Kalis of the kingly order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिष्ट्वा च महायज्ञैरकृत्वा च पितृस्वधाम्।  
@@ -826,6 +926,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those members of the kingly order that do not practise charity and give protection (to others), incur sin. Woe is their portion hereafter and not bliss. If, O lord, without performing great sacrifices and the rites in honour of thy deceased ancestors, and it, without bathing in sacred waters, thou betakest thyself to a wandering life, thou shalt then meet with destruction like a small cloud separated from a mass and dashed by the winds. Thou shalt then fall off from both worlds and have to take thy birth in the Pisacha order. A person becomes a true renouncer by casting off every internal and external attachment, and not simply by abandoning home for dwelling in the woods. A Brahmana that lives in the observance of these ordinances in which there are no impediments, does not fall off from this or the other world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -874,6 +979,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Observant of the duties of one's own order,--duties respected by the ancients and practised by the best of men, who is there, O Partha, that would grieve, O king, for having in a trice stain in battle his foes that swelled with prosperity, like Sakra slaying the forces of the Daityas?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्य शत्रूंस्तरसा समृद्धान्  
@@ -897,6 +1007,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having in the observance of Kshatriya duties subjugated the world by the aid of thy prowess, and having made presents unto persons conversant with the Vedas, thou canst, O monarch, go to regions higher than heaven. It behoves thee not, O Partha, to indulge in grief."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

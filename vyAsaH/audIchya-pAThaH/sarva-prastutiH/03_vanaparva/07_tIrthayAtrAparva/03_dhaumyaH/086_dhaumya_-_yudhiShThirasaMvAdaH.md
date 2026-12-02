@@ -29,6 +29,11 @@ title_full = "086 युधिष्ठिरका धौम्य मुनि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having ascertained the opinion of his brothers, and of the intelligent Narada, king Yudhishthira, addressing Dhaumya, who was like unto the Grandsire himself, said, 'I have for the acquisition of arms, sent away that tiger among men, Jishnu, whose prowess is incapable of being baffled, and who is possessed of long arms and immeasurable intelligence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातॄणां मतमाज्ञाय नारदस्य च धीमतः।  
@@ -79,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of ascetic wealth, that hero is devoted to me, endued with ability, and well-skilled in weapons, and like unto the exalted Vasudeva himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि वीरोऽनुरक्तश्च समर्थश्च तपोधनः।  
@@ -99,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know them both, Krishna and Arjuna, those destroyers of enemies, O Brahmana, endued with prowess, even as the puissant Vyasa knoweth them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं ह्येतावुभौ ब्रह्मन् कृष्णावरिविघातिनौ।  
@@ -118,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I know Vasudeva and Dhananjaya to be none else than Vishnu himself, possessed of the six attributes. And this is also what Narada knoweth, for he hath always spoken so unto me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +167,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I also know them to be Rishis, Nara and Narayana. Knowing him to possess the ability, I have sent him (on the mission). Not inferior unto Indra and fully competent (for the task), I have sent that son of a god to see the lord of the celestials and obtain weapons from him. Bhishma and Drona are Atirathas. Kripa and the son of Drona are invincible; these mighty warriors have been installed by Dhritarashtra's son in the command of his army. All these are versed in the Vedas, are heroic, and possessed of the knowledge of every weapon. Endued with great strength, these always desire to encounter Arjuna in fight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +203,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Karna also of the Suta caste is a mighty warrior versed in celestial weapons. In respect of the impetus of his weapons, he is endued with the strength of the Wind-god.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे वेदविदः शूराः सर्वास्त्रविदुषस्तथा।  
@@ -205,6 +235,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Himself like a flame of fire, the arrows (proceeding from him) constitute its tongues. The slaps of his left hand cased in leathern fence constitute the crackling of that flame. The dust of the battle-field is its smoke. Urged by the sons of Dhritarashtra even as the wind urgeth the fire, Karna like unto the all-consuming fire at the end of the Yuga that is sent by Death himself, will, without doubt, consume my troops like unto a heap of straw.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +273,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Only that mighty mass of clouds called Arjuna, aided by Krishna like unto a powerful wind, with celestial weapon representing its fierce lightning, the white steeds, the rows of white cranes coursing underneath and the unbearable Gandiva, the rainbow ahead, is capable of extinguishing the blazing flame represented by Karna by means of its arrowy showers let off with unflagging steadiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +341,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That conqueror of hostile cities, Vibhatsu, will, without doubt, succeed in obtaining from Indra himself all the celestial weapons with their fullness and life. Alone he is equal, I think, unto them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं पाण्डवं सर्वे गृहीतास्त्रमरिंदमम्।  
@@ -351,6 +396,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Otherwise it is impossible (for us) to vanquish in fight all those foes, who have attained to eminent success in all their purposes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवानन्यद् वनं साधु बह्वन्नं फलवच्छुचि।  
@@ -371,6 +421,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We shall behold Arjuna, that repressor of foes, fully equipped with celestial weapons, for Vibhatsu having once undertaken a task, never, droopeth under its weight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र कंचिद् वयं कालं वसन्तः सत्यविक्रमम्।  
@@ -380,6 +435,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘यहाँ हमलोग कुछ काल रहकर सत्यपराक्रमी वीर अर्जुनके आगमनकी उसी प्रकार प्रतीक्षा करें, जैसे वृष्टिकी इच्छा रखनेवाले किसान बादलोंकी राह देखते हैं॥१९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वत्पुकाम इवाम्बुदम् इत्यत्र वसुं बीजावापं कर्तुं कामो यस्य स कृषीवल इत्यर्थः ।
 </details>
 </details>
 
@@ -392,6 +452,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without that hero, however, that best of men, ourselves, with Krishna, cannot be at rest in Kamyaka. Therefore, do thou mention some other wood that is sacred and delightful, and abounds in food and fruits, and that is inhabited by men of pious practices:--where we may pass some time, expecting the warlike Arjuna of unbaffled prowess, like the Chataka in expectation of gathering clouds. Do thou tell us of some asylums open to the regenerate ones, and lakes and streams and beautiful mountains. O Brahmana, deprived of Arjuna, I do not like to stay in this wood of Kamyaka. We wish to go somewhere else.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

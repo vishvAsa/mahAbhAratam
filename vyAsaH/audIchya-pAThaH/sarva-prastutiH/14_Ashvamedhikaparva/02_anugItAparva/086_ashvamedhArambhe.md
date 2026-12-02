@@ -29,6 +29,11 @@ title_full = "086 राजा युधिष्ठिरका भीमसे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Beholding those kings--lords of Earth--all conversant with the Vedas, arrive, king Yudhishthira, addressing Bhimasena, said,--'O chief of men, let proper honours be paid to these kings who have come (to my sacrifice), for these foremost of men are all worthy of the highest honours.' Thus addressed by king Yudhishthira of great fame Pandu's son Bhimasena of mighty energy did as he was enjoined, assisted by the twins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समागतान् वेदविदो राज्ञश्च पृथिवीश्वरान्।  
@@ -96,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The foremost of all men, viz., Govinda, came there, accompanied by the Vrishnis, and with Valadeva in the van. He was accompanied by Yuyudhana and Pradyumna and Gada, and Nisatha and Samvo and Kritavarman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाभ्यगच्छद्‌गोविन्दो वृष्णिभिः सह धर्मजम्।  
@@ -118,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty car-warrior Bhima offered them the most reverential worship. Those princes then entered the palaces, adorned with gems, that were assigned to them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामपि परां पूजां चक्रे भीमो महारथः।  
@@ -137,6 +152,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the end of a conversation he had with Yudhishthira, the slayer of Madhu referred to Arjuna who had been emaciated in consequence of many fights. The son of Kunti repeatedly asked Krishna, that chastiser of foes, about Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +178,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto Dharma's son, the lord of all the universe began to speak about Jishnu, the son of Sakra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तं पप्रच्छ कौन्तेयः पुनः पुनररिंदमम्।  
@@ -177,6 +202,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'O king, a confidential agent of mine residing in Dwaraka came to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +234,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He had seen Arjuna, that foremost of Pandu's sons. Indeed, the latter has been very much emaciated with the fatigue of many battles. O puissant monarch, that agent of mine informed me that the mighty-armed hero is very near to us. Do thou set thyself to accomplish thy Horse-sacrifice.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समीपे च महाबाहुमाचष्ट च मम प्रभो।  
@@ -223,6 +258,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, king Yudhishthira the just, said unto him,--'By good luck, O Madhava, Arjuna comes back safely. I desire to ascertain from thee, O delighter of the Yadavas, what has been said in this matter by that mightiest of heroes among the song of Pandu.' Thus addressed by king Yudhishthira the just, the lord of the Vrishnis and the Andhakas, that foremost of eloquent men, said these words unto that monarch of righteous soul,--'My agent, recollecting the words of Partha, reported them thus to me, O great king,--Yudhishthira, O Krishna, should be told these words of mine when the time comes. O chief of the Kauravas. many kings will come (to thy sacrifice). When they arrive, high honours should be paid unto them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +284,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This would, indeed, be worthy for us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं संदिदेशास्मिन् पाण्डवानां बलाग्रणीः।  
@@ -263,6 +308,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O giver of honours, the king should further be informed at my request that he should do what is necessary for preventing a carnage similar to what took place at the time of presenting the Arghya (on the occasion of the Rajasuya-sacrifice). Let Krishna also approve of this. Let not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +400,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, through the ill-feeling of kings, the people be slaughtered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्तुमर्हति तद् राजा भवांश्चाप्यनुमन्यताम्।  
@@ -369,6 +424,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My man further reported, O king, these words of Dhananjaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +450,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen as I repeat them, 'O monarch, the ruler of Manipura, my dear son Vabhruvahana, will come at the sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपायास्यति यज्ञं नो मणिपूरपतिर्नृपः।  
@@ -409,6 +474,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou honour him duly for my sake. O puissant one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +505,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is always attached and deeply devoted to me.'--Hearing these words, king Yudhishthira the just, approved of them and said as follows.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

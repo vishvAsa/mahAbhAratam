@@ -45,6 +45,11 @@ title = "13 तत्रैकस्थञ्"
 with a single fraction of Myself sustaining this whole universe'
 (10.42).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Then did Arjuna see there, lying in a spot of the body of the Deva of the Devas, all the Kosmos, divided out in various ways.
+</details>
 </details>
 
 </div>
@@ -117,11 +122,28 @@ human beings, and others; ekastham, united in the one (Consmic form).
 विश्वरूपाश्चर्यदर्शनदशायाम्।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 तत्रेति। तदा पाण्डवो देवदेवस्य तत्र शरीरे एकस्थमनेकधा प्रविभक्तं कृत्स्नं जगदपश्यत्। एकस्थम् एकदेशस्थम्॥१३॥
 
 [[५२८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+There, in the body of the God of Gods, the son of Pâṇḍu then beheld the whole world established in one, and separated into many groups.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तत्रेति । यदा यस्मिन् क्षणे दिव्यं चक्षुर्दत्तं तदैव पाण्डवो देव-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तत्रेति । पाण्डवो ऽर्जुनस्तदा विश्वरूपदर्शनसमये देवदेवस्य विश्वरूपधरस्य भगवतः शरीरे तत्र शरीरैकदेशे तिष्ठतीत्येकस्थमनेकधा देवर्षिमनुष्यादिभेदतः प्रविभक्तं चेतनाचेतनात्मकं कृत्स्नं जगदपश्यत् सम्यगनुभूतवानित्यर्थः ।  
+तदपरोक्षानन्तरं किं कृतवानित्यपेक्षायामाह—
 </details>
 </details>
 
@@ -139,6 +161,11 @@ human beings, and others; ekastham, united in the one (Consmic form).
 
 ॥11.13॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+There the Pâṇḍava then beheld the whole world of distinct things standing together in the body of the Deity of deities.
+</details>
 </details>
 
 </div>
@@ -154,6 +181,22 @@ human beings, and others; ekastham, united in the one (Consmic form).
 <details><summary>शङ्करनारायणः</summary>
 
 11.13 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तत्रैकस्थं जगत् कृत्स्नं प्रविभक्तमनेकधा ।  
+अपश्यद् देवदेवस्य शरीरे पाण्डवस्तदा ॥ १३ ॥
+
+तदा  
+तादृग्भगवद्वैश्वरूप्यदर्शनकारणभूतदिव्यज्ञानात्मक-  
+चक्षुर्दानलक्षणपरानुग्रहरूपे काले तत्र तादृशि परप्रकाशात्मनि  
+देवदेवस्य सर्वेश्वरस्य शरीररूपे एकस्थं एकत्रैव आश्रये स्थितम् ।  
+अथच नैकधा प्रविभक्तं विश्वभावरूपैर्विप्रकीर्णं कृत्स्नं  
+अखिलं
+
+प्. २४६) जगत् अर्जुनः अपश्यत् साक्षात् कृत्वान्, इति संजयोदिव्येन चक्षुषा  
+पारमेश्वरमनुग्रहमर्जुनस्य दृष्ट्वा एतदुक्तवानिति ॥ १३ ॥
 </details>
 </details>
 
@@ -236,6 +279,16 @@ all embraced in One, its Supreme Lord.
 the whole; प्रविभक्तम् divided; अनेकधा in many groups; अपश्यत् saw;
 देवदेवस्य of the God of gods; शरीरे in the body; पाण्डवः son of Pandu;
 तदा then.Commentary Tatra There -- in the Cosmic Form.Anekadha Many groups -- gods; manes; men and other species of beings.Arjuna beheld all forms as the forms of the Lord; all heads as His heads; all eyes as His eyes; all hands as His hands; all feet as His feet; every part of every body as the limb of the Lords divine form. Wherever he looked he beheld nothing but the Lord. He got mystic divine knowledge.Sanjaya has given a truly graphic description of the Cosmic Form. Yet; it would be futile to grasp it with the finite mind. It is a transcendental vision; beyond the reach of the mind and senses. It has to be realised in Samadhi.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Then the son of Pāṇḍu saw the entire universe with its manifold divisions united there, in the body of the God of gods.
+</details>
+
+<details><summary>Telang</summary>
+
+There the son of Pându then observed in the body of the god of gods the whole universe (all) in one, and divided into numerous (divisions).
 </details>
 </details>
 

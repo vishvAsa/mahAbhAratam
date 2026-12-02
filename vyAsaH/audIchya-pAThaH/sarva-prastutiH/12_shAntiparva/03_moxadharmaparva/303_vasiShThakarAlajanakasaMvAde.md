@@ -29,6 +29,11 @@ title_full = "303 प्रकृति संसर्गके कारण �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'What is that which is called Undeteriorating and by attaining to which no one has to come back?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमप्रतिबुद्धत्वादबुद्धमनुवर्तते ।  
@@ -56,6 +61,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What, again, is that which is called Deteriorating, and by attaining to which one has to return once more?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिर्यग्योनिसहस्रेषु कदाचिद् देवतास्वपि ।  
@@ -75,6 +85,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of foes, I ask thee the distinction that exists, O thou of mighty arms, between the Deteriorating and the Undeteriorating ones for understanding them both truly, O delighter of the Kurus, Brahmanas conversant with the Vedas speak of thee as an Ocean of knowledge. Highly-blessed Rishis and Yatis of high souls do the same. Thou hast very few days to live. When the Sun turns from the southern path for entering into the northern, thou shalt attain to thy high end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +137,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When thou shalt leave us, from whom shall we hear of all that is beneficial for us? Thou art the lamp of Kuru's race. Indeed thou art always blazing with the light of knowledge. O perpetuator of Kuru's race, I desire, therefore to hear all this from thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वन्द्वमेति च निर्द्वन्द्वस्तासु तास्विह योनिषु।  
@@ -141,6 +161,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listening to thy discourses that are always sweet like nectar, my curiosity, without being satiated is always increasing!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +333,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'I shall, in this connection, relate to thee the old narrative of the discourse that took place between Vasishtha and king Karala of Janaka's race. Once on a time when that foremost of Rishis, viz., Vasishtha, endued with the effulgence of the Sun, was seated at his ease, king Janaka asked him about that highest knowledge which is for our supreme good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकरात्रान्तराशित्वमेककालिकभोजनम् ।  
@@ -327,6 +357,13 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Highly proficient in that department of knowledge which is concerned with the Soul and possessed of certain conclusions in respect of all branches of that science, as Maitravaruni, that foremost of Rishis, was seated the king approaching him with joined hands, asked him in humble words, well pronounced and sweet and destitute of all controversial spirit, the question,--O holy one, I desire to hear, of Supreme and Eternal Brahma by attaining to which men of wisdom have not to come back. I desire also to know that which is called Destructible and That into which this universe enters when destroyed. Indeed, what is That which is said to be indestructible, suspicious, beneficial and free from evil of every kind? [^g12_12_303_2_n1]
+
+[^g12_12_303_2_n1]: The commentator explains the compound Adhyatmagatinischayam differently.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +390,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vasishtha said, Hear, O lord of Earth, as to haw this universe is destroyed, and, of That which was never destroyed and which will never be destroyed at any time. Twelve thousand years, (according to the measure of the celestials), make a Yuga, four such Yugas taken a thousand times, make a Kalpa which measures one day of Brahman. Brahman's night also, O king, is of the same measure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +436,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Brahman himself is destroyed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्तयन् शीर्णपर्णैश्च प्रकीर्णफलभोजनः ।  
@@ -413,6 +460,13 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sambhu of formless soul and to whom the Yuga attributes of Anima, Laghima, &c, naturally inhere, awakes, and once more creates that First or Eldest of all creatures, possessed of vast proportions of infinite deeds, endued with form, and identifiable with the universe. That Sambhu is otherwise called Isana (the lord of everything). He is pure Effulgence, and transcends all deterioration, having his hands and feet stretching in all directions, with eyes and head and mouth everywhere, and with ears also in every place. That Being exists, overwhelming the entire universe. The eldest-born Being is called Hiranyagarbha. This holy one has (in the Vedanta) been called the Understanding. In the Yuga scriptures He is called the Great, and Virinchi, and the Unborn. In the Sankhya scriptures, He is indicated by diverse name, and regarded as having Infinity for his Soul. Of diverse forms and constituting the soul of the universe. He is regarded as One and Indestructible.
+
+The three worlds of infinite ingredients have been created by Him without assistance from any source and have been overwhelmed by him. In consequence of His manifold forms, He is said to be of universal form. Undergoing modifications He creates Himself by Himself. Endued with mighty energy, He first creates Consciousness and that Great Being called Prajapati endued with Consciousness. The Manifest (or Hiranyagarbha) is created from the Unmanifest. This is called by the learned the Creation of Knowledge. The creation of Mahan (or Virat) and Consciousness, by Hiranyagarbha, is the creation of Ignorance. Ascription of attributes (worthy of worship) and the destruction thereof, called respectively by the names of Ignorance and Knowledge by persons learned by the interpretation of the Srutis, then arose, referring to this, that, or the other of the three (viz., Akshara, Hiranyagarbha, or Virat).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +507,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know, O king, that the creation of the (subtile) elements from consciousness is the third.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +557,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In all kinds of consciousness is the fourth creation which flows modification of the third.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वणिक्यथं द्विजं क्षत्रं वैश्यशूद्रांस्तथैव च।  
@@ -524,6 +588,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This fourth creation comprises Wind and Light and Space and Water and Earth, with their properties of sound, touch, form, taste and scent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्यत्यसम्बोधात् तथैव त्रिविधान् गुणान्।  
@@ -549,6 +618,13 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This aggregate of ten arose, without doubt, at the same time. The fifth creation, O monarch, is that which has arisen from combination of the primal elements (named above).
+
+This comprises the ear, the skin, the eyes, the tongue, and the nose forming the fifth, and speech, and the two hands, and the two legs, and the lower duct, and the organs of generation. The first five of these constitute the organs of knowledge, and the last five the organs of action. All these, with mind, arose simultaneously O king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +665,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These constitute the four and twenty topics that exist in the forms of all living creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +775,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By understanding these properly, Brahmanas possessed of insight into the truth have never to yield to sorrow. In the three worlds a combination of these, called body, is possessed by all embodied creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृत्या सर्वमेवेदं जगदन्धीकृतं विभो।  
@@ -718,6 +804,13 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O king a combination of those is known as such in deities and men and Danavas, and Yakshas and spirits and Gandharvas and Kinnaras and great snakes, and Charanas and Pisachas, in celestial Rishis and Rakshasas, in biting flies, and worms, and gnats, and vermin born of filth and rats, and dogs and Swapakas and Chaineyas and Chandalas and Pukkasas in elephants and steeds and asses and tigers, and trees and kine. Whatever other creatures exist in water or space or on earth, for there is no other place in which creatures exist as we have heard, have this combination. All these, O sire, included within the class called Manifest, are seen to be destroyed day after day. Hence, all creatures produced by union of these four and twenty are said to be destructible.
+
+"This then is the Indestructible. And since the universe, which is made up of Manifest and Unmanifest, meet with destruction, therefore, it is said to be Destructible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं द्वन्द्वान्यथैतानि समावर्तन्ति नित्यशः।  
@@ -741,6 +834,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The very Being called Mahan who is the eldest-born is always spoken of as an instance of the Destructible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -781,6 +879,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have now told thee, O monarch, all that thou hadst asked me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -829,6 +932,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Transcending the four and twenty topics already adverted to is the twenty-fifth called Vishnu. That Vishnu in consequence of the absence of all attributes, is not a topic (of knowledge) though as then which pervades all the topics, he has been called so by the wise. Since that which is destructible has caused all this that is Manifest, therefore, all this is endued with form. The twenty-fourth, which is Prakriti, is said to preside over all this (which has sprung from her modifications). The twenty-fifth, which is Vishnu, is formless and, therefore, cannot be said to preside over the universe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -882,6 +990,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is that Unmanifest (Prakriti), which, when endued with body (in consequence of union with Chit) dwells in the hearts of all creatures endued with body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृतिः कुरुते कर्म शुभाशुभफलात्मकम्।  
@@ -908,6 +1021,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards eternal Chetana (the Indestructible), although he is without attributes and without form, yet he (in consequence of a union with Prakriti) assumes all forms. Uniting with Prakriti which has the attributes of birth and death, he also assumes the attributes of birth and death. And in consequence of such union he becomes an object of perception and though in reality divested of all attributes yet he comes to be invested therewith. It is in this way that the Mahan-Soul (Hiranyagarbha), becoming united with Prakriti and invested with Ignorance, undergoes modifications and becomes conscious of Self. Uniting with the attributes of Sattwa and Rajas and Tamas, he becomes identified with diverse creatures belonging to diverse orders of Being, in consequence of his forgetfulness and his waiting upon Ignorance. In consequence of his birth and destruction arising from the fact of his dwelling in upon with Prakriti, he thinks himself to be no other than what he apparently is. Regarding himself as this or that, he follows the attributes of Sattwa, Rajas, and Tamas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -975,6 +1093,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Under the influence of Tamas, he attains to diverse kinds of conditions that are affected by Tamas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोत्रादीनि तु सर्वाणि पञ्चकर्मेन्द्रियाण्यथ।  
@@ -1027,6 +1150,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Under the influence of Rajas and Sattwa, he attains similarly to conditions that are affected by Rajas and Sattwa. There are three colours in all, viz., White, Red, and Dark. All those colours appertain to Prakriti (so that He it is who becomes White or Red or Dark according as the nature of the Prakriti with which is He becomes identified for the time being). Through Tamas one goes to hell. Through Rajas one attains to and remains in the status of humanity. Through Sattwa, people ascend to the regions of the deities and become sharers of great felicity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलिङ्गो लिङ्गमात्मानमकालः कालमात्मनः ।  
@@ -1046,6 +1174,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By adhering to sin continuously one sinks into the intermediate order of beings. By acting both righteously and sinfully one attains to the status of the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1067,6 +1200,13 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this way the twenty-fifth, viz., Akshara (the Indestructible), the wise say, by union with the unmanifest (Prakriti), becomes transformed into Kshara (destructible). By means of knowledge however, the Indestructible becomes displayed in His true nature--" [^g12_12_303_4_n1]
+
+[^g12_12_303_4_n1]: The meanings of such verses depend upon the grammatical significations of certain words that are used. They can scarcely be rendered accurately into any other language not derived from Sanskrit. What is said here is that it is Prakriti which must be said to be the Adhishthatri of the universe. Vishnu is not so. Vishnu, Brahma, Akshara, or the Indestructible, however, is said to cover or pervade the universe (vyapnoti). Vishnu is Vyapka but not Adhishthatri.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

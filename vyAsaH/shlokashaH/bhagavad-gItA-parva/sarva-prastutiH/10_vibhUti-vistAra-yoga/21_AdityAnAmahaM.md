@@ -42,6 +42,11 @@ title = "21 आदित्यानामहं"
 
 10.21 Of Adityas, who are twelve in number, I am the twelfth Aditya, called Visnu, who is paramount. Of luminuous bodies, namely, among luminaries in the world, I am the sun, the most brilliant luminary. Of Maruts I am the paramount Marici. Of constellations, I am the moon. The genitive case here is not to specify one out of many included in a group. Its use is the same as what is exemplifed in the statement 'I am the consciousness in all beings' (10.22). I am the moon who is the Lord of the constellations.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of the Ādityas I am Vishṇu: of the luminous orbs, the radiant Sun; of the Maruts, I am Marīchi: of the stars I am the Moon'.
+</details>
 </details>
 
 </div>
@@ -114,6 +119,7 @@ called Marici. Naksatranam, among the stars; I am sasi, the moon.
 प्रायेणायमध्यायः स्पष्टार्थ इति क्वचित्किंचिद्व्याख्यास्यामः।
 </details>
 
+
 <details><summary>रामरायः - २१</summary>
 
 आदित्यानामिति। अनेन च विष्ण्वादयो मद्विभूतय इति कथनेन विष्ण्वादिभावेष्वीश्वरस्य ध्येयत्वं, तेषां भावानां चेश्वरात्मक- तया ध्येयत्वं सूच्यते। आदित्यानां विष्णुरहं भवामीति शेषः। तथा च विष्णावादित्ये ध्येय ईश्वरो हिरण्मयपुरुषरूपेणेति द्योत्यते। ‘ध्येयः सदा सवितृमण्डलमध्यवर्ती नारायणः सरसिजासनसन्निविष्टः’ इति स्मृतेः। ज्योतिषां नक्षत्रादीनां मध्ये अंशुमान् रविरहम्। अनेन च रवेस्तन्मण्डलस्थपुरुषस्य च ध्येयत्वं सूच्यते। मरुतां मरुन्नामकदेवताविशेषाणां मध्ये मरीचिरहम्। अनेन च मरीचेस्त- दन्तरपुरुषस्य च ध्येयत्वं सूच्यते। नक्षत्राणां मध्ये शश्यहम्। अनेन चन्द्रस्य तन्मण्डलस्थहयग्रीवस्य च ध्येयत्वं सूच्यते। एवमुत्तरत्राप्यूह्यम्। 
@@ -123,6 +129,22 @@ called Marici. Naksatranam, among the stars; I am sasi, the moon.
 वस्तुतस्तु ‘यो वा इह यजमानोऽमुं लोकं नक्षते तन्नक्षत्राणां नक्षत्रत्व’मिति श्रुतेर्यजमानेन पुण्यफलभोगार्थं देहान्ते गन्तव्या लोका नक्षत्राणीत्युच्यन्ते। श्रुतौ नक्षत इत्यस्य गच्छतीत्यर्थः। नक्षते गच्छति यजमान एतदिति नक्षत्रमिति व्युत्पत्तिः। तथा च शशी च नक्षत्रमेव, इष्टाधि\[दि\]कारिगन्तव्यलोकत्वाच्छशिन इति। न च नक्षत्राणामधिपतिः शश्यहमिति व्याख्येयमिति वाच्यम् , प्रकरणविरोधात्। आदित्यानामहं विष्णुरित्यादिषु निर्धारणषष्ठ्या एव प्रकृतत्वात्॥२१॥
 
 [[५०७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of the Âdityas I am Vishṇu; of the radiances, the resplendent Sun; I am Marîchi of the Maruts; of the asterisms, the Moon.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+आदित्यानामिति । द्वादशादित्याः सर्वेऽपि मम त्रिभूतिरेव नामरूपादिभिर्विशेषाआय भवतीति विभूतिस्तेषामादित्यानां मध्ये तु विष्णुरहं विष्णुर्नामादित्यः प्रभावातिशयेन मम विभूतिविशेषः सोऽयं परमेश्वर एवेति मद्बुद्धयोपास्य इत्यर्थः । ज्योतिश्चक्रे वर्तमानानि ज्योतींषि सर्वाणि च मम विभूतिरेव तेषां मध्ये त्वंशुमान् रविरहं तेजआधिक्येन मम विभूतिविशेषः । सोयं परमेश्वर एवेति मद्बुद्धयोपास्य इत्यर्थः । मरुत इति देवताविशेषा मम विभूतिरेव तेषां मध्ये मरीचिरहं मरीचिर्नामदेवता मम विभूतिविशेषो मद्बुद्धयोपास्य इत्यर्थः । अश्विन्यादिनक्षत्राणि सर्वाणि मम विभूतिरेव तेषां मध्ये शश्यहं शोभाधिक्येन मम विभूतिविशेषः सोयं मद्बुद्धयोपास्य इत्यर्थः । एवं सर्वत्र षष्ठ्यन्तानां विभूतित्वं प्रथमान्तानां द्वितीयान्तानां च तद्विशेषत्वं चेश्वरत्वेनोपास्यत्वं च द्रष्टव्यम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+आदित्यानामिति । अदितेः गर्भसंभूता द्वादशादित्याः, तेषां मध्ये विष्णुर्नामादित्यो ऽहम् । यद्वा आदित्यानामिन्द्रादिदेवानां मध्ये विष्णुरुपेन्द्रो वामनो ऽहम्, आदित्यानामित्यादौ निर्धारणे षष्ठी । वामनशंकररामवासुदेवानां स्वस्वरूपत्वे ऽपि तत्तदवतारप्रभावातिशयख्यापनार्थं विभूतित्वेन परिगणनमित्यर्थः । ज्योतिषां प्रकाशयितॄणां विपुलप्रकाशो ऽंशुमान् मद्विभूतित्वेनोपास्य इत्याह—रवैरिति । मरुतां वायूनां मरीचिर्नाम मरुत् मद्बुद्धयोपास्य इत्याचष्टे—मरीचिरिति । नक्षत्राणां शश्यहमिति निर्द्दिशति—शशीति ।  
+सामवासवमनोबुद्धयो मद्विभूतित्वेनोपास्या इत्याह—
 </details>
 </details>
 
@@ -157,6 +179,11 @@ called Marici. Naksatranam, among the stars; I am sasi, the moon.
 वयतेर्वष्टेश्च पूर्ववद्रूपम्। क्रमणात् त्रिविक्रमरूपेण पादविक्षेपात्।
 पूर्ववद्वयतेर्गत्यर्थात्कर्तरि प्रत्ययः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of the (twelve) Adityas I am Vishnu; of luminaries I am the radiant Sun; I am Marîchi of the Maruts (forty-nine); among the stars I am the Moon;
+</details>
 </details>
 
 </div>
@@ -166,12 +193,34 @@ called Marici. Naksatranam, among the stars; I am sasi, the moon.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.21 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+आदित्यानामहं विष्णुर्ज्योतिषां रविरंशुमान् ।  
+मरीचिर्मरुतामस्मि नक्षत्राणामहं शशी ॥ २१ ॥
+
+आदित्यपत्यत्वात् सर्वदेवानामादित्यत्वे प्राप्ते रूढ्या  
+द्वादशसंख्यावच्छिन्नपुराणपठितधातृमित्रार्यमादिसंज्ञा-  
+नां देवविशेषसर्गे आदित्यसंज्ञा प्रसिद्धा, तेषां मध्ये  
+तद्गणान्तःपठितो विष्णुसंज्ञ आदित्यः अहम् । तस्य  
+जगत्स्थितिपालनलक्षणप्रभवातिशययोगात् मद्विभूत्यंशत्वम् ।  
+तथा ज्योतिषां दिवि द्योतमानानां सर्वतेजसां मध्ये रविः  
+सूर्योऽहम् । कीदृशः । अंशुमान्  
+सकलभुवनप्रकाशनाद्यंशुयुक्तत्वे सति प्रकृष्टैरंशुभिर्युक्तः,  
+अत एव तस्य मद्विभूत्यंशत्वम् । तथा मारुतां  
+देवविशेषाणामेकोनपञ्चाशतो मन्ये मरीचिः नाम मरुदहम् । तस्य  
+तन्मध्ये प्रजासर्गकर्तृत्वलक्षणप्रभावयोगात्  
+मद्विभूत्यंशत्वम् । तथा नक्षत्राणाम् अष्टाविंशतिसंख्यानां  
+मध्ये शशी चन्द्रमा अहम् । शशिनो नक्षत्रनाथत्वात् तन्मध्ये  
+गणनं, तस्य च आप्यायनहेतुत्वादिसामर्थ्ययोगात्  
+मद्विभूत्यंशत्वम् ॥ २१ ॥
 </details>
 </details>
 
@@ -262,6 +311,16 @@ among lights; रविः the sun; अंशुमान् radiant; मरी�
 शशी the moon.Commentary Of the twelve Adityas I am the Aditya known as Vishnu; Dhata; Mitra; Aryama; Rudra; Varuna; Bhaga; Surya; Vivasvan;
 Pusham; Savita; Tvashta and Vishnu are the twelve Adityas. The twelve months of the year are the Adityas.The Maruts are the gods controlling the winds. Some hold that there are seven of them while others say there are fortynine.The twelve Adityas; the luminaries like Agni; lightning;
 etc.; the Maruts; the stars; etc.; are the Samanya Vibhutis (ordinary manifestations) of the Lord. Vishnu; the sun; Marichi; and the moon are His Visesha Vibhutis (special manifestations) and hence they have greater splendour in them.You can superimpose the Lord on the sun and the moon; and meditate on them as forms of the Lord. You can practise the same kind of meditation on all forms mentioned in the following verses of this chapter.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of the Ādityas I am Vishnu, of luminaries I am the radiant sun, of the Maruts I am Marichi, and among constellations I am the moon.
+</details>
+
+<details><summary>Telang</summary>
+
+I am Vishnu among the Âdityas, the beaming sun among the shining (bodies); I am Marîki among the Maruts, and the moon among the lunar mansions.
 </details>
 </details>
 

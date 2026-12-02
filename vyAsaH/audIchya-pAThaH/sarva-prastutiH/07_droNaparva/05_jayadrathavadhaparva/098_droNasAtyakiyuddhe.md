@@ -31,6 +31,13 @@ title_full = "098 द्रोणाचार्य और सात्यकि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'After that shafts of Drona had been cut off and Dhrishtadyumna thus rescued, O Sanjaya, by Yuyudhana, that foremost one of the Vrishni race, what did that great bowman, that foremost of all wielders of weapons, viz., Drona, do in battle unto that tiger among men, viz., the grandson of Sini?'
+
+"Sanjaya said, 'Then Drona, like a mighty snake, having wrath for his poison, his stretched bow for his wide-open mouth, his sharp shafts for his teeth and whetted arrows for his fangs, with eyes red as copper from rage, and breathing hard, that mighty hero among men, perfectly fearless, borne on his red steeds of great speed, that seemed to soar into the skies or get at the top of a mountain, rushed towards Yuyudhana, scattering his arrows equipped with golden wings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाणे तस्मिन् निकृत्ते तु धृष्टद्युम्ने च मोक्षिते।  
@@ -63,6 +70,11 @@ _धृतराष्ट्रने पूछा—_ संजय! जब व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that subjugator of hostile cities, that hero of Sini's race invincible in battle, beholding that irresistible Drona cloud having showers of arrows for its watery downpour, the rattle of car-wheels for its roar, the out-stretched bow for its volume, long shafts for its lightning-flashes, darts and swords for its thunder, wrath for the winds and urged on by those steeds that constituted the hurricane (impelling it forwards), rushed towards him, addressed his charioteer and smilingly said, O Suta, proceed quickly and cheerfully, urging the steeds to their greatest speed, against that heroic Brahmana, fallen off from the duties of his order, that refuge of Dhritarashtra's son, that dispeller of the (Kuru) king's sorrows and fear, that preceptor of all the princes, that warrior ever boastful of his prowess.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +163,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the excellent steeds of silvery hue belonging to him of Madhu's race, endued with the speed of the wind, quickly proceeded towards Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वैवाभिपतन्तं तं शूरः परपुरंजयः।  
@@ -172,6 +189,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those two chastisers of foes, viz., Drona and Sini's grandson, fought with each other, each striking the other with thousands of shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +245,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those two bulls among men filled the welkin with their arrowy showers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ द्रोणशैनेयौ युयुधाते परंतपौ।  
@@ -269,6 +296,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the two heroes covered the ten points of the compass with their shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेघाविवातपापाये धाराभिरितरेतरम् ।  
@@ -310,6 +342,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they poured on each other their shafts like two clouds pouring their contents (on the earth) on the expiration of summer. The sun became invisible. The very wind ceased to blow. And in consequence of those showers of shafts filling the welkin, a continuous and thick gloom was caused there that became unbearable to the other heroes. And when the shafts of Drona and Sini's grandson had caused that gloom there, none beheld any cessation in shooting in either of them. They were both quick in the use of weapons, and they were both looked upon as lions among men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्धकारीकृते लोके द्रोणशैनेययोः शरैः।  
@@ -336,6 +373,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sound produced by those torrents of arrows, shot by both striking against each other was heard to resemble the sound of the thunder hurled by Sakra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +409,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The forms of heroic warriors pierced with long shafts looked like those of snakes, O Bharata, hit by snakes of virulent poison.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +467,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Brave warriors incessantly heard the twangs of their bows and the sounds of their palms to resemble the sound of thunder falling upon summits of mountains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभयोस्तौ रथौ राजंस्ते चाश्वास्तौ च सारथी ॥ २० ॥  
@@ -472,6 +524,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The cars of both of those warriors, O king, their steeds, and their charioteers pierced with shafts of golden wings, became beautiful to behold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभयोः पतिते छत्रे तथैव पतितौ ध्वजौ ॥ २२ ॥  
@@ -497,6 +554,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fierce was the downpour, O monarch, of shafts that were bright and straight and that looked resplendent like snakes of virulent poison freed from their sloughs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +612,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The umbrellas of both were cut off, as also the standards of both. And both of them were covered with blood, and both were inspired with the hope of victory. With blood trickling down every limb of theirs, they resembled a couple of elephants with secretions trickling down their bodies. And they continued to strike each other with fatal shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तूष्णीम्भूतान्यनीकानि योधा युद्धादुपारमन् ॥ २५ ॥  
@@ -602,6 +669,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The roars and shouts and other cries of the soldiers, the blare of conchs and the beat of drums ceased, O king, for none uttered any sound.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हस्त्यनीकान्यतिष्ठन्त तथानीकानि वाजिनाम् ॥ २७ ॥  
@@ -633,6 +705,13 @@ _संजयने कहा—_ महाराज! उस समय क्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, all the divisions became silent, and all the warriors stopped fighting. People, filled with curiosity became spectators of that single combat. Car-warriors and elephant riders and horsemen and foot-soldiers, surrounding those two bulls among men, witnessed their encounter with steadfast eyes. And the elephant-divisions stood still and so also the horse-divisions, and so also the car-divisions. All stood still, disposed in array.
+
+Variegated with pearls and corals, decked with gems and gold, adorned with standards and ornaments, with coats of mail made of gold, with triumphal banners with rich caparisons of elephants, with fine blankets, with bright and sharp weapons, with yak-tails, ornamented with gold and silver, on the heads of steeds, with garlands, round the frontal globes of elephants and rings round their tusks, O Bharata, the Kuru and the Pandava hosts then looked like a mass of clouds at the close of summer, decked with rows of cranes and myriads of fire-flies (under them) and adorned with rainbows and flashes of lightning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +791,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both our men and those of Yudhishthira, beheld that battle between Yuyudhana and high-souled Drona; the gods also, headed by Brahma and Soma, and the Siddhas, and the Charanas, and the Vidyadharas, and the great Snakes, saw it, stationed on their foremost of sky-ranging cars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमानाग्रगता देवा ब्रह्मसोमपुरोगमाः ॥ ३३ ॥  
@@ -737,6 +821,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding the diverse motion, forward and backward, of those lions among men, and their acts of striking each other, the spectators were filled with wonder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -769,6 +858,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And both endued with great strength, Drona and Satyaki, displaying their lightness of hand in the use of weapons, began to pierce each other with shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हस्तलाघवमस्त्रेषु दर्शयन्तौ महाबलौ ॥ ३५ ॥  
@@ -795,6 +889,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then he of Dasarha's race, with his mighty shafts, cut off those of the illustrious Drona in that battle, and then, within a moment, the latter's bow also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणस्य दाशार्हः शरांश्चिच्छेद संयुगे ॥ ३६ ॥  
@@ -820,6 +919,13 @@ _संजयने कहा—_ महाराज! उस समय क्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Within, however, the twinkling of an eye, the son of Bharadwaja took up another bow and strung it.
+
+Even that bow of his was cut off by Satyaki. Drona then, with utmost quickness waited with another bow in hand. As often, however, as Drona strung his bow, Satyaki cut it off. And this he did full nine and seven times. Beholding then that superhuman feat of Yuyudhana in battle, Drona, O monarch, thought in his mind, 'This force of weapons that I see in this foremost one among the Satwatas exists in Rama and Dhananjaya and was seen also in Kartavirya and that tiger among men, viz., Bhishma. The son of Bharadwaja, therefore, mentally applauded the prowess of Satyaki.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -955,6 +1061,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that lightness of hand equal unto that of Vasava himself, that foremost of regenerate ones, that first of all persons conversant with weapons, was highly gratified with Madhava. And the gods also, with Vasava at their head, were gratified with it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लाघवं वासवस्येव सम्प्रेक्ष्य द्विजसत्तमः।  
@@ -975,6 +1086,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods and the Gandharvas, O monarch, had never before witnessed that lightness of hand of the quickly moving Yuyudhana, although they and the Siddhas and the Charanas had been acquainted with the feats of which Drona was capable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1008,6 +1124,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Drona, that foremost of persons acquainted with weapons, that grinder of Kshatriyas, taking up another bow, aimed some weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्यद् धनुरादाय द्रोणः क्षत्रियमर्दनः ॥ ४५ ॥  
@@ -1039,6 +1160,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Satyaki, however, baffling those weapons with the illusion of his own weapon struck him with some sharp shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यास्त्राण्यस्त्रमायाभिः प्रतिहत्य स सात्यकिः ॥ ४६ ॥  
@@ -1065,6 +1191,13 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All this seemed highly wonderful.
+
+Beholding that superhuman feat of his in battle, that feat of which nobody else was capable, and which displayed very great skill, those amongst thy warriors that were judges of skill, applauded it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यातिमानुषं कर्म दृष्ट्वान्यैरसमं रणे ॥ ४७ ॥  
@@ -1090,6 +1223,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Satyaki shot the same weapons that Drona shot. Beholding this, that scorcher of foes, viz., the preceptor, fought with a little less boldness, than usual.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1122,6 +1260,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that master of military science, O king, filled with wrath, invoked celestial weapons for the destruction of Yuyudhana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्रुद्धो महाराज धनुर्वेदस्य पारगः ॥ ४९ ॥  
@@ -1147,6 +1290,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that terrible foe-slaughtering Agneya weapon, Satyaki, that mighty bowman, invoked another celestial weapon, viz., the Varuna. Seeing them both take up celestial weapons, loud cries of Oh and Alas arose there. The very creatures having the sky for their element ceased to range through it. Then the Varuna and the Agneya weapons which had thus been grafted on their shafts coming against each other became fruitless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1200,6 +1348,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Just at that time, the sun passed down in his course.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रे ते वारुणाग्नेये ताभ्यां बाणसमाहिते ॥ ५२ ॥  
@@ -1225,6 +1378,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Yudhishthira and Bhimasena, the son of Pandu, and Nakula, and Sahadeva, desirous of protecting Satyaki, and the Matsyas, and the Salweya troops, speedily proceeded towards Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1283,6 +1441,11 @@ _संजयने कहा—_ महाराज! उस समय क्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then thousands of princes placing Duhsasana at their head, hastily proceeded towards Drona (for protecting him) who was surrounded by foes. Then, O king, commenced a fierce battle between them and thy bowmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनं पुरस्कृत्य राजपुत्राः सहस्रशः ॥ ५५ ॥  
@@ -1334,6 +1497,13 @@ _संजयने कहा—_ महाराज! उस समय क्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The earth was covered with dust and with showers of arrows shot (by both sides).
+
+And everything being thus covered, nothing could any longer be discerned. Indeed, when the troops were thus overwhelmed with dust, the battle proceeded in utter disregard (of persons and rules).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

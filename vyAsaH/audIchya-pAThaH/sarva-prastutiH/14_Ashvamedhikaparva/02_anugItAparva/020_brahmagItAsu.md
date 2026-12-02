@@ -58,6 +58,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'In this connection is cited the ancient narrative, O son of Pritha, of the discourse that took place between a married couple. A certain Brahmana's spouse, beholding the Brahmana, her husband who was a complete master of every kind of knowledge and wisdom, seated in seclusion, said unto him,--Into what region shall I go, depending on thee as my husband,--thee that art seated, having cast off all (religious) acts, that art harsh in thy conduct towards me, and that art so undiscerning?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणी ब्राह्मणं कंचिज्ज्ञानविज्ञानपारगम् ।  
@@ -123,6 +128,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It has been heard by us that a wife attains to those regions which are acquired by her husband.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्राह्यं दृश्यं च सत्यं वा यदिदं कर्म विद्यते।  
@@ -173,6 +183,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What, indeed, is the goal that I shall attain, having obtained thee for my husband?--Thus questioned, that Brahmana of tranquil soul then said unto her, smilingly,--O blessed dame, I am not offended with these words of thine, O sinless one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा मनसा वाचा शुभं वा यदि वाशुभम्।  
@@ -197,6 +212,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever acts exist that are adopted with the aid of others, that are seen (in consequence of their grossness), and that are true, are done as acts by men devoted to acts. Those persons that are destitute of knowledge, only store delusion by acts. Freedom from acts, again, is incapable of being attained in this world for even a moment. From birth to the attainment of a different form, action good or bad, and accomplished by acts, mind, or speech, exists in all beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +243,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those paths (of action) which are characterised by visible objects (such as Soma-juice and ghee for libations) being destroyed by Rakshasas, turning away from them I have perceived the seat (of the soul) that is in the body, without the aid of the soul. There dwells Brahma transcending all pairs of opposites; there Soma with Agni: and there the urger of the understanding (viz., Vayu) always moves, upholding all creatures. It is for that seat that the Grandsire Brahman and others, concentrated in Yoga, worship the Indestructible. It is for that seat that men of learning and excellent vows, of tranquil souls, and of senses completely vanquished, strive.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र तद् ब्रह्म निर्द्वन्द्वं यत्र सोमः सहाग्निना।  
@@ -247,6 +272,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That is not capable of being smelt by the sense of smell; nor tasted by the tongue; or touched by the organs of touch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +329,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is by the mind that that is attained. It is incapable of being conquered by the eye.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्षुषामविषह्यं च यत् किंचिच्छ्रवणात् परम्।  
@@ -319,6 +354,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It transcends the sense of hearing. It is destitute of scent, taste, touch, and form as attributes. It is that from which proceeds the well-ordained universe, and it is that upon which it rests.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +393,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The life-breaths called Prana and Apana and Samana and Vyana and Udana flow from it, and it is that into which they again enter. The breaths Prana and Apana move between Samana and Vyana. When the soul sleeps, both Samana and Vyana are absorbed. Between Apana and Prana, Udana dwells, pervading all. Hence, Prana and Apana do not desert a sleeping person.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +437,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of its controlling all the life-winds, the controlling breath is called Udana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणानामायतत्वेन तमुदानं प्रचक्षते ।  
@@ -416,6 +466,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hence, utterers of Brahman undergo penances which have myself for their goal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +498,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the midst of all those life-breaths that swallow up one another and move within the body, blazes forth the fire called Vaiswanara made up of seven flames. The nose, the tongue, the eye, the skin, the ear which numbers the fifth, the mind, and the understanding,--these are the seven tongues of that Vaiswanara's flame.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +538,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That which is smelt, that which is seen, that which is drunk, that which is touched, as also that which is heard, that which is thought of, and that which is understood,--these are the seven sorts of fuel for me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +583,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That which smells, that which eats, that which sees, that which touches, that which hears numbering the fifth; that which thinks, and that which understands,--these are the seven great officiating priests.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -575,6 +645,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, O blessed one, learned sacrificers duly casting seven libations in seven ways in the seven fires, viz., that which is smelt, that which is drunk, that which is seen, that which is touched, as also that which is heard, that which is thought of, and that which is understood, create them in their own wombs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हविर्भूता गुणाः सर्वे प्रविशन्त्यग्निजं गुणम्।  
@@ -599,6 +674,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Earth, Wind, Ether, Water, and Light numbering as the fifth, Mind, and Understanding--these seven are called wombs (of all things).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -626,6 +706,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the attributes which constitute the sacrificial offerings, enter into the attribute that is born of the fire, and having dwelt within that dwelling became reborn in their respective wombs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संजायते रूपं ततः स्पर्शोऽभिजायते।  
@@ -651,6 +736,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thither also, viz., in that which generates all beings, they remain absorbed during the period for which dissolution lasts. From that is produced smell, from that is produced taste, from that is produced colour, and from that is produced touch; from that is produced sound; from that arises doubt; and from that is produced resolution. This is what is known as the sevenfold creation. It is in this very way that all this was comprehended by the ancients. By the three full and final libations, the full become full with light.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

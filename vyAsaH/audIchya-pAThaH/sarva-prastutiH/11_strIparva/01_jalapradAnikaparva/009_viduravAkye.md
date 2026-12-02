@@ -29,6 +29,11 @@ title_full = "009 धृतराष्ट्रका शोकातुर ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "After the holy Vyasa had departed, what, O regenerate sage, did king Dhritarashtra, do? It behoveth thee to tell me this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते भगवति व्यासे धृतराष्ट्रो महीपतिः।  
@@ -54,6 +59,11 @@ _जनमेजयने पूछा—_ विप्रर्षे! भग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What also did the Kuru king, the high-souled son of Dharma, do? And how did those three, Kripa and others, do?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव कौरवो राजा धर्मपुत्रो महामनाः।  
@@ -73,6 +83,11 @@ _जनमेजयने पूछा—_ विप्रर्षे! भग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have heard of the feats of Ashvatthama and the mutual denouncement of curses. Tell me what happened next and what Sanjaya next said (unto the old king)."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,13 @@ _जनमेजयने पूछा—_ विप्रर्षे! भग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "After Duryodhana had been slain and all the troops slaughtered, Sanjaya, deprived of his spiritual sight, came back to Dhritarashtra.
+
+"Sanjaya said, ‘The kings of diverse peoples, that came from diverse realms, have all, O king, gone to the regions of the dead, along with thy sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +171,11 @@ _संजय बोला—_ राजन्! नाना जनपदों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy son, O king, who had constantlybeen implored (for peace) but who always wished to terminate his hostility (with the Pandavas by slaughtering them) has caused the earth to be exterminated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याच्यमानेन सततं तव पुत्रेण भारत।  
@@ -168,6 +195,11 @@ _संजय बोला—_ राजन्! नाना जनपदों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, O king, cause the obsequial rites of thy sons and grandsons and sires to be performed according to due order!’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +226,11 @@ _संजय बोला—_ राजन्! नाना जनपदों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana continued, "Hearing these terrible words of Sanjaya, the king fell down on the Earth and lay motionless like one deprived of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वचनं घोरं संजयस्य महीपतिः।  
@@ -214,6 +251,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Approaching the monarch who was lying prostrate on the Earth, Vidura, conversant with every duty, said these words: ‘Rise, O king, why dost thou lie down thus?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं शयानमुपागम्य पृथिव्यां पृथिवीपतिम्।  
@@ -233,6 +275,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not grieve, O bull of Bharata’s race! Even this, O lord of Earth, is the final end of all creatures. At first creatures are non-existent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +306,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the interim, O Bharata, they become existent. At the end, they once more become non-existent. What cause of sorrow is there in all this? By indulging in grief, one cannot get back the dead. By indulging in grief, one cannot die himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +356,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When such is the course of the world, why dost thou indulge in grief?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +408,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One may die without having been engaged in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वायुस्तृणाग्राणि संवर्तयति सर्वतः।  
@@ -396,6 +458,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One also escapes with life after being engaged in battle. When one’s Time comes, O king, one cannot escape! Time drags all kinds of creatures. There is none dear or hateful to Time, O best of the Kurus! As the wind tears off the ends of all blades of grass, even so all creatures, O bull of Bharata’s race, are brought by Time under its influence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यांश्चापि निहतान् युद्धे राजंस्त्वमनुशोचसि।  
@@ -422,6 +489,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All creatures are like members of the same caravan bound for the same destination. What cause of sorrow is there if Time meets with one a little earlier than with another? Those again, O king, that have fallen in battle and for whom thou grievest, are not really objects of thy grief, since all those illustrious ones have gone to heaven. By sacrifices with profuse presents, by ascetic austerities, and by knowledge, people cannot so easily repair to heaven as heroes by courage in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न यज्ञैर्दक्षिणावद्भिर्न तपोभिर्न विद्यया।  
@@ -442,6 +514,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All those heroes were conversant with the Vedas; all of them were observant of vows; all of them have perished, facing the foe in battle. What cause of sorrow then is there?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे वेदविदः शूराः सर्वे सुचरितव्रताः।  
@@ -461,6 +538,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They poured their arrowy libations upon the bodies of their brave foes as upon a fire. Foremost of men, they bore in return the arrowy libations poured upon themselves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +570,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I tell thee, O king, that there is no better way to heaven for a Kshatriya than through battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं राजंस्तवाचक्षे स्वर्ग्यं पन्थानमुत्तमम्।  
@@ -513,6 +600,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them were high-souled Kshatriyas, all of them were heroes and ornaments of assemblies. They have attained to a high state of blessedness. One should not grieve for them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियास्ते महात्मानः शूराः समितिशोभनाः।  
@@ -532,6 +624,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou comfort thy own self. Do not grieve, O bull among men! It behoveth thee not to suffer thyself to be overwhelmed with sorrow and abandon all action.’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

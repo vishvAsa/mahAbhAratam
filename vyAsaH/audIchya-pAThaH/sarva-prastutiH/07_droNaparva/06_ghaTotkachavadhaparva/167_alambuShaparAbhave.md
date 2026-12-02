@@ -29,6 +29,11 @@ title_full = "167 कर्णके द्वारा सहदेवकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–5)</summary>
+
+"Sanjaya said, 'The ruler of the Madras shrouded on all sides, with clouds of shafts, Virata with his troops, who was proceeding quickly for getting at Drona. The battle that took place between those two great bowmen resembled, O king, that between Vala and Vasava in days of yore.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवमथायान्तं द्रोणप्रेप्सुं विशाम्पते ।  
@@ -133,6 +138,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 6–13)</summary>
+
+The ruler of the Madras, O monarch, with great activity, struck Virata, that commander of a large division, with a hundred straight shafts. King Virata, in return, pierced the ruler of the Madras with nine keen arrows, and once more with three and seventy, and once again with a hundred. The ruler of the Madras, then, slaying the four steeds yoked unto Virata's car, cut down with a couple of shafts, the latter's umbrella and standard.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +315,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–28)</summary>
+
+Quickly jumping down from that steedless car, the king stood, drawing his bow and shooting keen shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -626,6 +641,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding his brother deprived of his steeds, Satanika quickly approached him on his car in the very sight of all the troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतानीकस्ततो दृष्ट्वा भ्रातरं हतवाहनम्।  
@@ -645,6 +665,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 30–31)</summary>
+
+The ruler of the Madras, however, piercing the advancing Satanika with many shafts, despatched him to the abode of Yama. Upon the fall of the heroic Satanika, Virata, that commander of a large division, ascended the fallen hero's car, decked with standard and garlands. opening his eyes wide, and with prowess doubled by wrath, Virata quickly covered the car of the ruler of the Madras with winged arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -686,6 +711,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The ruler of the Madras then, excited with rage, deeply pierced Virata, that commander of a large division, in the chest, with a hundred straight shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विस्फार्य नयने क्रोधाद् द्विगुणविक्रमः।  
@@ -711,6 +741,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 33–34)</summary>
+
+Deeply pierced by the mighty ruler of the Madras, that great car-warrior, viz., Virata, sat down on the terrace of his car and swooned away. His driver, then, beholding him mangled with shafts in that encounter, bore him away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -753,6 +788,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that vast force, O Bharata, fled away on that night, oppressed by hundreds of arrows of Salya, that ornament of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सारथिस्तमपोवाह समरे शरविक्षतम् ।  
@@ -780,6 +820,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the troops flying away, Vasudeva and Dhananjaya quickly advanced to that spot, O monarch, where Salya was stationed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्वा विद्रुतां सेनां वासुदेवधनंजयौ ॥ ३६ ॥  
@@ -805,6 +850,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 37–41)</summary>
+
+Then that prince of the Rakshasas, viz., Alamvusha, O king, riding upon a foremost car, harnessed with eight steeds, having terrible-looking Pisachas of equine faces yoked unto it, furnished with blood-red banners, decked with floral garlands made of black iron, covered with bear-skins, and possessing a tall standard over which perched a terrible, fierce-looking, and incessantly shrieking vulture, of spotted wings and wide-open eyes, proceeded against those advancing heroes. That Rakshasa, O king, looked beautiful like a loose heap of antimony, and he withstood the advancing Arjuna, like Meru withstanding a tempest, scattering showers of arrows, O monarch, upon Arjuna's head. The battle then that commenced between the Rakshasa and that human warrior, was exceedingly fierce.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -917,6 +967,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it filled all the spectators there, O Bharata, with wonder. And it conduced to the joy also of vultures and crows, of ravens and owls and Kanakas and jackals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतितीव्रं महद् युद्धं नरराक्षसयोस्तदा ॥ ४२ ॥  
@@ -946,6 +1001,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arjuna struck Alamvusha with six shafts and then cut off his standard with ten sharp arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमर्जुनः शतेनैव पत्रिणां समताडयत्।  
@@ -971,6 +1031,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 45–46)</summary>
+
+With a few other arrows, he cut off his driver, and with some others his Trivenu, and with one more, his bow, and with four others his four steeds. Alamvusha strung another bow, but that also Arjuna cut off in two fragments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1012,6 +1077,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O bull of Bharata's race, Partha pierced that prince of the Rakshasas with four keen arrows. Thus pierced, the Rakshasas fled away in fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनं निशितैर्बाणैश्चतुर्भिर्भरतर्षभ ।  
@@ -1032,6 +1102,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having vanquished him, Arjuna quickly proceeded towards the spot where Drona was, shooting as he went, many shafts, O king, at men, elephants, and steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विजित्यार्जुनस्तूर्णं द्रोणान्तिकमुपाययौ ।  
@@ -1051,6 +1126,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slaughtered O monarch, by the illustrious son of Pandu, the combatants fell down on the ground, like trees laid low by a tempest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1077,6 +1157,13 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus treated by the illustrious son of Pandu, all of them fled like a frightened herd of deer.'" [^g7_7_167_1_n1]
+
+[^g7_7_167_1_n1]: 'The second line of 9 is read differently in the Calcutta edition. I adopt the Bombay reading.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

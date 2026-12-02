@@ -41,6 +41,11 @@ title = "10 अनेकवक्त्रनयनमनेकाद्भु�
 11.10 - 11.11 'Divyam' means resplendent. 'Anantam' (boundless) means that form is not limited by time and space because of its being the foundation of the entire universe in the past, present and future.
 'Visvatomukham' means facing in all directions. This form is adorned with divine raiments, perfumes, garlands, ornaments and weapons appropriate to it. He explains the same resplendence expressed by the term 'Divyam':
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Of countless mouths and eyes, the cynosure of marvels, of countless divine adornments, of countless divine weapons;
+</details>
 </details>
 
 </div>
@@ -110,11 +115,28 @@ verse. Moreover,
 अस्त्राणि यस्मिन् तत्तथा रूपम्।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 अनेकेति। विश्वरूपमेव विशिनष्टि— अनेकेति। दृश्यन्त इति दर्शनानि, दृश्यानि, विषयाः इति यावत्। [^१_५२७]अनेकानामद्भुतानां दर्शनं यस्मिन् तदिति वा। उद्यतानि उद्धृतानि, शत्रुमारणे उद्युक्तानीति वा। दिव्यत्वम् अप्राकृतत्वम् , मायामयत्वमिति यावत्॥१०॥
 
 [^१_५२७]: ‘अनेकेषा’मिति पाठः संभाव्यते।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Containing many mouths and eyes, possessed of many wondrous sights, of many heavenly ornaments, of many heavenly weapons held up;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अनेकेति द्वाभ्याम् । अनेकान्यपरिमितान्यद्भुतान्याश्चर्यकराणि दर्शनान्यूर्ध्वाधस्तिर्यक्रूपेऽन्यतो विकृताः सौम्याः साधारणा भयंकराश्चित्रा दृष्टयो यस्य तदनेकाद्भुतदर्शनं दिव्यानि प्रचण्डप्रकाशवन्त्यनेकान्युद्यतान्युद्धृतानि चक्रगदाद्यायुधानि यस्य तद्दिव्यानेकोद्यतायुधं रूपम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अनेकेति । अनेकानि वक्त्राणि नयनानि च यस्मिन् विश्वरूपे दृश्यन्ते तदनेकवक्त्रनयनम् । अनेकानि पश्यदाश्चर्यकरत्वात् अद्भुतानि दर्शनानि यस्मिन् तदनेकाद्भुतदर्शनम् । तथा ऽनेकानि दिव्यानि अप्राकृतान्याभरणानि यस्मिन् भान्ति तदनेकदिव्याभरणम् । तथा दिव्यान्यदृष्टपूर्वाण्युद्यतायुधानि शङ्खचक्रगदाशार्ङ्गशूलासिपरशुपरिघादीनि यस्मिन् जाग्रति तद्दिव्यानेकोद्यतायुधं पार्थाय भगवान् दर्शयामासेति पूर्वेण संबन्धः ।  
+प्रकारान्तरेण पारमेश्वरं रूपं व्यनक्ति —
 </details>
 </details>
 
@@ -138,6 +160,11 @@ verse. Moreover,
 साकारस्यैवानन्तपूजास्थानेषु स्वरूपेणैव युगपत्सन्निधाने किं वक्तव्यं
 महायोगेश्वरत्वं इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The form with many mouths and eyes, in which many marvels are seen, with many divine ornaments, with many up-raised divine weapons (10), wearing divine wreaths and vestments, anointed with divine pigments, the embodiment of all marvels, brilliant, boundless, with face turned everywhere:
+</details>
 </details>
 
 </div>
@@ -153,6 +180,12 @@ verse. Moreover,
 <details><summary>शङ्करनारायणः</summary>
 
 11.10 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अनेकवक्त्रनयनमनेकाद्भुतदर्शनम् ।  
+अनेकदिव्याभरणं दिव्यानेकोद्यतायुधम् ॥ १० ॥
 </details>
 </details>
 
@@ -231,6 +264,17 @@ with numerous divine ornaments, with numerous divine weapons uplifted
 
 11.10 अनेकवक्त्रनयनम् with numerous mouthsand eyes; अनेकाद्भुतदर्शनम्
 with numerous wonderful sights; अनेकदिव्याभरणम् with numerous divine ornaments; दिव्यानेकोद्यतायुधम् with numerous divine weapons uplifted.Commentary Countless faces appeared there. Arjuna looked at this Cosmic Form in all its magnificence. He saw the Lord everywhere and in everything. The whole manifestation appeared as one gigantic body of the Lord. He saw the Lord as the allinall.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Having many mouths and eyes, and containing many a wonderful sight, with many heavenly ornaments and wielding many heavenly uplifted weapons.
+</details>
+
+<details><summary>Telang</summary>
+
+Sañgaya said:
+Having spoken thus, O king! Hari, the great lord of the possessors of mystic power, then showed to the son of Prithâ. his supreme divine form, having many mouths and eyes, having (within it) many wonderful sights, having many celestial ornaments, having many celestial weapons held erect, wearing celestial flowers and vestments, having an anointment of celestial perfumes, full of every wonder, the infinite deity with faces in all directions.
 </details>
 </details>
 

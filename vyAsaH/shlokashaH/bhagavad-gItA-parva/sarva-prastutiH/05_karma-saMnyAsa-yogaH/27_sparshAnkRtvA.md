@@ -41,6 +41,11 @@ title = "27 स्पर्शान्कृत्वा"
 5.27 - 5.28 'Shutting off all contact with outside objects,' i.e., stopping the outward functioning of the senses; seated with his trunk straightened in a posture fit for meditation (Yoga); 'fixing the gaze between the eye-brows,' i.e., at the root of the nose where the eye-brows meet; 'ealising inward and outward breaths,' i.e., making exhalatory and inhalatory breath move eally: making the senses, Manas and intellect no longer capable of anything except the vision of the self, conseently being free from 'desire, fear and wrath'; 'who is intent on release as his final goal,' i.e., having release as his only aim - the sage who is thus intent on the vision of the self 'is indeed liberated for ever,' i.e., he is almost a liberated person, as he would soon be in the ultimate stage of fruition. Sri Krsna now says that Karma Yoga, described above, which is facilitated by the performance of obligatory and occasional rites and which culminates in meditation
 (Yoga), is easy to practise:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Shutting out all outward (sense-) contacts ; fixing the eyes between the brows ; equalizing the nasal currents prāṇa and apāna' ;
+</details>
 </details>
 
 </div>
@@ -208,6 +213,7 @@ one who has his mind thus concentrated; The answer this is beig stated:
 मोक्षः तस्य कर्तव्योऽस्ति। अथवा य एतादृशः स सदा जीवन्नपि मुक्त एव।
 </details>
 
+
 <details><summary>रामरायः - २७</summary>
 
 स्पर्शानिति। अन्तरङ्गं साधनमिति शेषः। अनेन कर्मयोगस्य सम्यग्दर्शनं प्रति बहिरङ्गसाधनत्वं सूचितम्। ततश्च— ‘तयोस्तु कर्मसंन्यासात् कर्मयोगो विशिष्यते’ इति वचनं कर्मयोगस्तुतिपरमेवेति सिद्धम्। 
@@ -223,6 +229,22 @@ one who has his mind thus concentrated; The answer this is beig stated:
 [[३०१]]
 
 चक्षुरिति। दृष्टिमिति यावत्। भ्रुवोरन्तरे इति। यथा भ्रूमध्यभागो वीक्ष्येत चक्षुषा, तथा कृत्वेत्यर्थः। नासाभ्यन्तरचारिणौ नासिकामध्ये सञ्चरन्तौ प्राणापानौ वायू उच्छ्वासनिश्वासात्मकाविति भावः। कथमन्यथा ‘हृदि प्राणो गुदेऽपानः’ इत्युक्तलक्षण- प्राणापानयोः नासाभ्यन्तरचारित्वं स्यात्? एक एव वायुर्नासापुटेन निष्क्रामन् प्रविशंश्च प्राणोऽपानः इति चोच्यते। उच्छ्वासनिःश्वासयोः समीकरणं नाम न दीर्घमुच्छ्वसन् नापि निःश्वसन्नित्यर्थः। यद्वा नैवोच्छ्वसन् , नापि निःश्वसन्नित्यर्थः। कुम्भके स्थित इति यावत्॥२७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Shutting out all external contacts and fixing the sight between the eye-brows, equalising the out-going and the in-going breaths which pass through the nostrils, controlling the senses, mind and intellect, having moksha as his highest goal, free from desire, fear and anger,—the sage who ever (remains thus) is verily liberated.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+स्पर्शानिति । आत्मनो बहिरैव भ्रान्त्या कल्पिता बाह्यास्तान् बाह्यान् स्पर्शान् शब्दाविषयान् बहिः कृत्वा बहिर्देशे एव संस्थाप्य । मनसा न किंचित्स्मृतेत्यर्थः । इतस्ततो दर्शनं यथा न स्यात्तथा भ्रुवोरन्तरं चक्षुर्द्दष्टिं कृत्वा तथा नासाभ्यन्तरचारिणौ प्राणापानौ च समौ साम्यावस्थापन्नौ हृदये कृत्वा केवलं कुम्भकं कुर्वन्नित्यर्थः । पापक्षयार्थं मनोनैश्चल्यार्थं केवलकुम्भकं मुमुक्षोः कर्तव्यम् । यतेन्द्रियमनोबुद्धिः इन्द्रियाणि च मनश्च बुद्धिश्चेन्द्रियमनोबुद्धयः यताः संयताः स्वस्वविषयवैमुख्यं गमिता यस्य स यतेन्द्रियमनोबुद्धिः । इन्द्रियैर्विषयग्रहणं मनसा विषयचिन्तनं बुद्ध्याऽवेशाःप्राप्तस्याप्यर्थस्य ग्रहणमकुर्वन्नित्यर्थः । विगतेच्छाभयक्रोधः इच्छा च भयं च क्रोधश्च इच्छाभयक्रोधाः विशिष्य बुद्धिं परित्यज्य गता विगता इच्छाभयक्रोधा यस्य स विगतेच्छाभयक्रोधो भूत्वा यस्मिन् कस्मिन् विषये इच्छायां सत्यां समाधिर्न सिध्यति द्विवारात्रावरण्ये गुहादौ प्राणिभ्यो भयमस्ति चेत्समाधिर्न सिध्यति मशकपिपीलिकादिष्वपकारिषु च क्रोधो ह्यस्ति चेत्समाधिर्न सिध्यत्यत एव तत्रितयं निदिध्यासुः परित्यजेदित्यर्थः । किंच मोक्षपरायणः प्रयत्नेन कर्तव्यं कार्यं सर्वं परित्यज्य तीव्रमोक्षेच्छया मोक्षसाधनैकनिष्ठः सन्मोक्षपरायणः सन् यो मुमुक्षुः सर्वं संन्यस्य सदा मुनिर्भवति मुनिर्मननशीलः मननं वस्तुध्यानं नियमेन तदेवं करोतीति मुनिः यः सदा मुनिरेव भवति स एव मुक्तो भवति नान्यः शतधा कृतश्रवणोपीति द्वयोरर्थः ।  
+श्लोकद्वयेन ध्यातुः साधनं ध्यातारं च निरूप्येदानीं तृतीयेन तस्य ध्येयं वस्तु निरूपयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+स्पर्शानिति । बाह्या अपि स्पर्शाः शब्दादिविषयाः स्वान्तश्चिन्तिताः सन्तो ऽन्तः प्रविशन्ति, अन्तश्चिन्तापरित्यागेन बाह्यस्पर्शान् बहिरेव कृत्वा ऽथ चक्षुर्युग्मनिमीलनान्मनो निद्रातमसि विलीयते, तथोन्मीलने च यथापूर्वं बहिः प्रचरेत्, उभयविधान्तरायनिकृन्तनायार्धोन्मीलनेन भ्रुवोरन्तरे मनोवृत्तिकलितं चक्षुश्च कृत्वा ; भ्रुवोर्मध्ये चक्षुषी निधायेत्यर्थः । उच्छ्वासनिःश्वासरूपेण नासाबिलयोरभ्यन्तरचारिणौ प्राणापानौ भवतः । यथा प्राणो बहिर्न गच्छत्यपानो ऽन्तर्न विशति तथा मन्दोच्छ्वासनिःश्वासाभ्यां प्राणापानौ समौ निर्व्यापारौ कृत्वा अनेनैवोपायेन यताः संयताः इन्द्रियमनोबुद्धयः यस्य सो ऽयं यतेन्द्रियमनोबुद्धिः, अहं ब्रह्म ब्रह्माहमिति मननशीलो मुनिः, अविद्याद्वयतत्कार्यग्रासो यो मोक्षः स एव परमयनं पर्यवसानं यस्य सो ऽयं मोक्षपरायणः, विगता इच्छाभयक्रोधा यस्य सो ऽयं विगतेच्छाभयक्रोधः ; एवं यो वर्तते सो ऽयं यतिः नित्यं सदा स्वदेहे परदृष्ट्या स्थिते मृते वा मुक्त एव भवतीत्यर्थः ॥ २७, २८ ॥
 </details>
 </details>
 
@@ -255,6 +277,11 @@ one who has his mind thus concentrated; The answer this is beig stated:
 प्राणायामे ततश्च समौ निर्विकारौ निश्चलावित्यर्थः। इतरत्समीकरणं
 कुम्भकार्थमेवेति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having made the external contacts purely external and fixed the sight only between the brows and having balanced Prana and Apana that are passing through the nostrils,
+</details>
 </details>
 
 </div>
@@ -264,12 +291,18 @@ one who has his mind thus concentrated; The answer this is beig stated:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥5.27 5.28॥ स्पर्शानिति। यतेन्द्रियेति। बाह्यस्पर्शान् बहिः कृत्वा अनङ्गीकृत्य भ्रुवोः वामदक्षिणदृष्ट्योः क्रोधरागात्मकयोः अन्तरे तद्रहिते स्थानविशेषे चक्षुरुपलक्षितानि सर्वेन्द्रियाणि कृत्वा विधाय प्राणापानौ धर्माधर्मौ चित्तवृत्त्यभ्यन्तरे साम्येनावस्थाप्य आसीत +++(K omits आसीत)+++। नसते कौटिल्येन असाम्येन क्रोधादिवशात् व्यवहरति इति नासा चित्तवृत्तिः। एतदेव बाह्ये। एवंविधो योगी सर्वव्यवहारान् वर्तयन्नपि मुक्त एव।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 5.27 See Comment under 5.28
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+स्पर्शान् कृत्वा बहिर्बाह्यांश्चक्षुश्चैवान्तरे भ्रुवोः ।  
+प्राणापानौ समौ कृत्वा नासाभ्यन्तरचारिणौ ॥ २६ ॥
 </details>
 </details>
 
@@ -367,6 +400,11 @@ whose chief aim is emancipation; and from whom desire, fear and wrath have depar
 कृत्वा having made; नासाभ्यन्तरचारिणौ moving inside the nostrils.Commentary The verses 27 and 28 deal with the Yoga of meditation (Dhyana). External objects or contacts are the sound and the other senseobjects. If the mind does not think of the external objects they are shut out from the mind. The senses are the doors or avenues through which sound and the other senseobjects enter the mind.If you fix the gaze between the eyrows the eyalls remain fixed and steady.
 Rhythmical breathing is described here. You will have to make the breath rhythmical. The mind becomes steady when the breath becomes rhythmical.
 When the breath becomes rhythmical there is perfect harmony in the mind and the whole system. (Cf.VI.10;14VIII.10)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Shutting out external sense-objects, fixing the gaze between the eyebrows, controlling the outgoing and incoming breaths that move through the nostrils, with the senses, mind and intellect restrained, and free from desire, fear and anger, the sage who has Liberation as his highest goal is indeed ever free.
 </details>
 </details>
 

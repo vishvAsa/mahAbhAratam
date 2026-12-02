@@ -29,6 +29,13 @@ title_full = "082 लक्ष्मी और गौओंका संवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'I have heard that the dung of the cow is endued with Sree. I desire to hear how this has been brought about. I have doubts, O grandsire, which thou shouldst dispel.' [^g13_13_82_1_n1]
+
+[^g13_13_82_1_n1]: Sri is the goddess of Prosperity. The answer of Bhishma will explain the question fully.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया गवां पुरीषं वै श्रिया जुष्टमिति श्रुतम्।  
@@ -58,6 +65,11 @@ _युधिष्ठिरने कहा—_ पितामह! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old story, O monarch, of the conversation between kine and Sree, O best of the Bharatas! Once on a time the goddess Sree, assuming a very beautiful form, entered a herd of kine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +116,13 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The kine, beholding her wealth of beauty, became filled with wonder.'
+
+"The kine said, 'Who art thou, O goddess? Whence hast thou become unrivalled on earth for beauty? O highly blessed goddess, we have been filled with wonder at thy wealth of beauty. We desire to know who thou art. Who, indeed, art thou? Whither wilt thou proceed? O thou of very superior splendour of complexion, do tell us in detail all we wish to know.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कासि देवि कुतो वा त्वं रूपेणाप्रतिमा भुवि।  
@@ -123,6 +142,11 @@ _गौओंने पूछा—_ देवि! तुम कौन हो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sri said, 'Blessed be ye, I am dear unto all creatures. Indeed, I am known by the name of Sri.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -155,6 +179,11 @@ _गौओंने पूछा—_ देवि! तुम कौन हो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Forsaken by me, the Daityas have been lost for ever.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोककान्तास्मि भद्रं वः श्रीर्नामाहं परिश्रुता।  
@@ -174,6 +203,11 @@ _लक्ष्मी बोलीं—_ गौओ! तुम्हारा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The deities, viz., Indra, Vivaswat, Soma, Vishnu, Varuna, and Agni, having obtained me, are sporting in joy and will do so for ever.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +248,11 @@ _लक्ष्मी बोलीं—_ गौओ! तुम्हारा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, the Rishis and the deities, only when they are endued with me, have success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +361,15 @@ _गौओंने कहा—_ देवि! तुम चंचला हो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye kine, those beings meet with destruction into whom I do not enter. Religion, wealth, and pleasure, only when endued with me, become sources of happiness. Ye kine who are givers of happiness, know that I am possessed of even such energy! I wish to always reside in every one of you. Repairing to your presence, I solicit you. Be all of you endued with Sri.
+
+"The kine said, 'Thou art fickle and restless. Thou sufferest thyself to be enjoyed by many persons. We do not desire to have thee. Blessed be thou, go wheresoever thou pleasest. As regards ourselves, all of us are possessed of good forms. What need have we with thee? Go wheresoever thou likest. Thou hast already (by answering our questions) gratified us exceedingly.'
+
+"Sri said, 'Is it proper with you, ye kine that you do not welcome me? I am difficult of being attained.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमेतद् वः क्षमं गावो यन्मां नेहाभिनन्दथ।  
@@ -342,6 +390,11 @@ _लक्ष्मीजीने कहा—_ गौओ! यह क्या 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why then do you not accept me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं च लोकवादोऽयं लोके चरति सुव्रताः।  
@@ -361,6 +414,15 @@ _लक्ष्मीजीने कहा—_ गौओ! यह क्या 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It seems, ye creatures of excellent vows, that the popular proverb is true, viz., that it is certain that when one come to another of one's own accord and without being sought, one meets with disregard. The Gods, the Danavas, the Gandharvas, the Pisachas, the Uragas, the Rakshasas and human beings succeed in obtaining me only after undergoing the severest austerities. You who have such energy, do ye take me. Ye amiable ones, I am never disregarded by any one in the three worlds of mobile and immobile creatures.'
+
+"The kine said, 'We do not disregard thee, O goddess. We do not show thee a slight! Thou art fickle and of a very restless heart. It is for this only that we take leave of thee. What need of much talk? Do thou go wheresoever thou choosest. All of us are endued with excellent forms. What need have we with thee, O sinless one?'
+
+"Sri said, 'Ye givers of honours, cast off by you in this way, I shall certainly be an object of disregard with all the world. Do ye show me grace. Ye are all highly blessed. Ye are ever ready to grant protection unto those that seek your protection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +468,11 @@ _लक्ष्मीजीने कहा—_ गौओ! यह क्या 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have come to you soliciting your protection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +525,11 @@ _गौओंने कहा—_ देवि! हम तुम्हारा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have no fault. Do you rescue me (from this situation). Know that I shall always be devoted to you. I am desirous of residing in any parts, however repulsive, of your bodies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवज्ञाता भविष्यामि सर्वलोकस्य मानदाः।  
@@ -478,6 +550,11 @@ _लक्ष्मीने कहा—_ दूसरोंको सम्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, I wish to reside in even your rectum.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभागा भवत्यो वै शरण्याः शरणागताम्।  
@@ -497,6 +574,11 @@ _लक्ष्मीने कहा—_ दूसरोंको सम्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye sinless ones, I do not see that ye have any part in your bodies that may be regarded as repulsive, for ye are sacred, and sanctifying, and highly blessed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +605,13 @@ _लक्ष्मीने कहा—_ दूसरोंको सम्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do ye, however, grant my prayer. Do ye tell me in which part, of your bodies I shall take up my residence.'
+
+"Bhishma continued, 'Thus addressed by Sri, the kine, always auspicious and inclined to kindness unto all who are devoted to them, took counsel with one another, and then addressing Sri, and unto her, O king, these words.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +667,11 @@ _लक्ष्मीने कहा—_ दूसरोंको सम्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The kine said, 'O thou of great fame, it is certainly desirable that we should honour thee. Do thou live in our urine and dung. Both these are sacred, O auspicious goddess!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवश्यं मानना कार्या तवास्माभिर्यशस्विनि।  
@@ -603,6 +697,11 @@ _लक्ष्मीने कहा—_ दूसरोंको सम्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sri said, 'By good luck, ye have shown me much grace implying your desire to favour me. Let it be even as ye say! Blessed be ye all, I have really been honoured by you, ye givers of happiness!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्‌या प्रसादो युष्माभिः कृतो मेऽनुग्रहात्मकः।  
@@ -623,6 +722,11 @@ _लक्ष्मीने कहा—_ सुखदायिनी गौओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Having, O Bharata, made this compact with the kine, Sri, there and then, in the very sight of those kine, rendered herself invisible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कृत्वा तु समयं श्रीर्गोभिः सह भारत।  
@@ -642,6 +746,11 @@ _लक्ष्मीने कहा—_ सुखदायिनी गौओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have thus told thee, O son, the glory of the dung of kine, I shall once again discourse to thee on the glory of kine. Do thou listen to me."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

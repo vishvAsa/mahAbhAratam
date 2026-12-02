@@ -47,6 +47,11 @@ title = "01 सन्न्यासङ् कर्मणाम्"
 
 5.1 Arjuna said 'You praise the renunciation of actions, i.e., Jnana Yoga at one time, and next Karma Yoga'. This is what is objected to: In the second chapter, you have said that Karma Yoga alone should be practised first by an aspirant for release; and that the vision of the self should be achieved by means of Jnana Yoga by one whose mind has its blemishes washed away by Karma Yoga. Again, in the third and fourth chapters, you have praised Karma Yoga or devotion to Karma as better than Jnana Yoga even for one who has attained the stage of Jnana Yoga, and that, as a means of attaining the self, it (Karma Yoga) is independent of Jnana Yoga. Therefore, of these two, Jnana Yoga and Karma Yoga - tell me precisely which by itself is superior, i.e., most excellent, being more easy to practise, and icker to confer the vision of the self.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'On renouncal of work, Kṛishṇa! footnote{See note 4, p-15.} and again on doing of works (yoga), dost Thou descant. Which of the two is better, conclusively tell me.'
+</details>
 </details>
 
 </div>
@@ -385,6 +390,7 @@ opinion in order to arrive at a conclusion-
 वा तन्मे ब्रूहि सुनिश्चितं तव मतमनुष्ठानाय।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 द्वितीयेऽध्याये कर्मयोगं ज्ञानयोगं च प्रतिपाद्य तत्र कर्मणो ज्ञानस्य श्रेयस्त्वमुपपादितं भगवता। अत एव तृतीये— ‘ज्यायसी चेत् कर्मणस्ते मता बुद्धिर्जनार्दन’ इत्यर्जुनेनोक्तम्। ततस्तृतीये ज्ञानयोगस्य साङ्ख्यविषयत्वात् कर्मयोगस्य च योगिविषयत्वाद् अर्जुनस्य चासाङ्ख्यत्वात् कर्मयोग एव कर्तव्य इति प्रतिपादितम्। चतुर्थे स्वयमेव भगवान् ज्ञानयोगं पुनः प्रशशंस। तदन्ते च ‘ज्ञानेन संशयं छित्त्वा योगमातिष्ठे’त्यर्जुनाय योग एवोपदिष्टः। एवं स्थिते अर्जुनः पृच्छति पञ्चमाध्याये— संन्यासमिति। 
@@ -459,6 +465,17 @@ opinion in order to arrive at a conclusion-
 
 कर्तव्य’मिति मम संशयो जात इत्याह— अत इति। किंशब्दाद् द्वयोर्निर्धारणे डतरच्प्रत्यये कतरदिति रूपं भवति। द्वयोर्मध्ये किं श्रेय इत्यर्थः। संशयमेवाभिनीय दर्शयति— किमिति। तद्धानमिति। कर्मत्याग इत्यर्थः। श्रेय इति। प्रशस्यस्य श्रादेशः। अतिशयेन प्रशस्यं श्रेयः। इदमेवाभिप्रेत्याह— प्रशस्यतरमिति। यद्यपि विहितत्वादुभयमपि प्रशस्यमेव, तथापि प्रशस्यतरबुभुत्सया पृच्छामीत्यर्थः। किं तव प्रशस्यतरज्ञानात् फलम्? तत्राह— प्रशस्यतरं चानुष्ठेयमिति। अतश्चेति। प्रशस्यतरस्यैवानुष्ठेयत्वादित्यर्थः। योगस्य प्रशस्यतरत्वं च श्रेयःप्रदत्वादेवेत्याह— श्रेयोऽवाप्तिरिति। निःश्रेयसप्राप्तिरित्यर्थः। योगद्वयमपि श्रेयोऽवापकत्वात् कर्तव्यमेवेत्यत्राह— सहैकेति। युगपदेकेन योगद्वयस्याप्यनुष्ठातुमशक्यत्वाद् नैकेनोभयं कर्तव्यमित्यर्थः। सर्वज्ञस्य तव यदभिप्रेतं तदेव मादृशेन कर्तव्यमित्याह— तवेति॥१॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Renunciation of actions, O Krishna, Thou praisest, and again Yoga. Tell me conclusively that which is the better of the two.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+संन्यासमिति । सदानन्दरूपत्वात्परमात्मा कृष्ण इत्युच्यते तस्य संबुद्धिर्हे कृष्ण, पूर्वोक्तैर्वचनैः संन्यासं विध्युक्तानामवश्यमनुष्ठेयानां कर्मणां त्यागं शंससि कथयसि । पुनर्भूयोपि ऽकुरु कर्मैव तस्मात्त्वम्ऽ इति ऽयोगमातिष्ठऽ इति च कर्मयोगमपि शंससि ! क्रिययाप्यधिकारितः साधनसंपत्त्या चाश्रमेण च परस्परविरुद्धौ संन्यासकर्मयोगावेकेनैकदा कर्तुमशक्यौ मह्यं तत्कर्तव्यत्वेन विधत्से । ममात्र संशयः-कर्तव्यः कर्मयोगो वा संन्यासो वेति द्वयोरप्याश्रमादिभेदेन विरुद्धत्वादेके नैकदा कर्तुमशक्यत्वात्तयोर्यच्छ्रेयःसाधनं भवति तदेव कर्तव्यं नतु द्वयमिति भाति । अत एतयोर्यदेकं प्रशस्यतरं मोक्षसाधनत्वेन भवता सुनिश्चितं तदेव मे ब्रूहीत्यर्थः ।  
+एवं कर्मसंन्यासकर्मयोगयोरेके नैकदाननुष्ठेयत्वे सिद्धे तयोरन्यतरस्य ज्यायस्त्वनिर्णयाय ऽदेशकालवयोवस्थाबुद्धिशक्त्यनुरूपतः । धर्मोपदेशो भैषज्यं वक्तव्यं धर्मपारगैःऽ इति न्यायेनाधिकार्यनुरूपमुत्तरं श्रीभगवानुवाच —
+</details>
 </details>
 
 </div>
@@ -505,6 +522,17 @@ opinion in order to arrive at a conclusion-
 अतस्तत्यक्त्वा सन्न्यास एव कर्तव्ये किं वैगुण्यमङ्गीकृत्यापि विधीयते
 युद्धमित्याशयशेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: Thou speakest, O Krishna, now of the Sanyasa of actions and now again of Yoga. Whichever is better of these two, that one please conclusively tell me.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+हरिः ॐ.. योगसंन्यासयोर्लक्षणं स्पष्टयत्यनेनाध्यायेन . "योगसंन्यस्तकर्माणं" इत्यादौ न्यासशब्दः सर्वकर्मत्यागविषय  
+इत्याशंक्य योगसंन्यासयोर्भिन्नपुन्निष्ठत्वाभिप्रायेण पृच्छति-संन्यासमिति .. १ ..
+</details>
 </details>
 
 </div>
@@ -520,6 +548,23 @@ opinion in order to arrive at a conclusion-
 <details><summary>शङ्करनारायणः</summary>
 
 5.1 Samnyasam etc. Is renunciation superior or Yoga ; this is the estion of the doubting person (Arjuna).
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+योगसंन्यस्तकर्माणं ज्ञानसंच्छिन्नसंशयम् (४ । ४१)
+
+इत्यत्र योगसंन्यासशब्दौ श्रुत्वा संन्यासं त्यागं मन्यमानः  
+पुनरुत्पन्नसंशयोर्ऽजुन उवाच -
+
+संन्यासं कर्मणां कृष्ण पुनर्योगं च शंससि ।  
+यः श्रेयानेतयोरेकस्तं मे ब्रूहि विनिश्चितम् ॥ १ ॥
+
+हे कृष्ण कर्मणां त्यागं प्रशंससि स्तौषि, पुनश्च  
+तेषामेव योगम् अनुष्ठानेन स्वीकारं स्तौषि । तदेतयोर्विरुद्धयोः  
+कर्मत्यागस्वीकारयोः संन्यासयोगशब्देन उक्तयोर्यौगपद्येन  
+अनुष्ठानं तावत् न संभवति । अतो द्वयोर्मध्यात् एकः संन्यासो वा  
+योगो वा यः एव श्रेयान् प्रशस्यतरः तं मे निःसन्देहतया ब्रूहि ॥ १ ॥
 </details>
 </details>
 
@@ -609,6 +654,19 @@ opinion in order to arrive at a conclusion-
 again; योगम् Yoga; च and; शंससि (Thou) praisest; यत् which; श्रेयः
 better; एतयोः of these two; एकम् one; तत् that; मे to me; ब्रूहि tell;
 सुनिश्चितम् conclusively.Commentary Thou teachest renunciation of actions and also their performance. This has confused me. Tell decisively now which is better. It is not possible for a man to resort to both of them at the same time. Yoga here means Karma Yoga. (Cf.III.2)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: O Krishna, You teach renunciation of actions and again action; tell (me) decisively that one of the two which is good for me.
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+O Krishna! you praise renunciation of actions and also the pursuit (of them). Tell me determinately which one of these two is superior.
+
+The Deity said: Renunciation and pursuit of action are both instruments of happiness. But of the two, pursuit of action is superior to renunciation of action.
 </details>
 </details>
 

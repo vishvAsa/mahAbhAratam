@@ -54,6 +54,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhaumya continued, 'I shall describe to thee those sacred spots capable of producing merit that lie on the west, in the country of the Anarttas, O Bharata, there, flows in a westward course the sacred river Narmada, graced by Priyangu and mango trees, and engarlanded with thickest of canes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियङ्ग्वाम्रवणोपेता वानीरफलमालिनी ।  
@@ -81,6 +86,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the tirthas and sacred spots, and rivers and woods and foremost of mountains that are in the three worlds, all the gods with the Grandsire, along with the Siddhas, the Rishis and the Charanas, O best of the Kurus, always come, O Bharata, to bathe in the sacred waters of the Narmada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैलोक्ये यानि तीर्थानि पुण्यान्यायतनानि च।  
@@ -103,6 +113,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it hath been heard by us that the sacred asylum of the Muni Visravas, had stood there, and that there was born the lord of treasures, Kuvera, having men for his vehicles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकेतः श्रूयते पुण्यो यत्र विश्रवसो मुनेः।  
@@ -122,6 +137,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There also is that foremost of hills, the sacred and auspicious Vaidurya peak abounding with trees that are green and which are always graced with fruit and flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +169,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O lord of the earth, on the top of that mountain is a sacred tank decked with full-blown lotus and resorted to by the gods and the Gandharvas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य शैलस्य शिखरे सरः पुण्यं महीपते।  
@@ -168,6 +193,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many are the wonders, O mighty monarch, that may be seen on that sacred mountain which is like unto heaven itself and which is visited by celestial Rishis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +225,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, O subjugator of hostile cities, is the sacred river called Viswamitra belonging to the royal sage of that name and which abounds, O king, in many sacred tirthas. It was on the banks of this river, that Yayati, the son of Nahusha, (fell from heaven) among the virtuous, and obtained once more the eternal regions of the righteous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +261,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here also are the well-known lake called Punya, the mountain called Mainaka, and that other mountain called Asita abounding in fruits and roots.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र पुण्यो ह्रदः ख्यातो मैनाकश्चैव पर्वतः।  
@@ -251,6 +291,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And here also is the sacred asylum of Kakshasena, and O Yudhishthira, the asylum of Chyavana also, which is famed over every country, O son of Pandu! In that spot, O exalted one, men attain to (ascetic) success without severe austerities. Here also, O mighty king, is the region called Jamvumarga, inhabited by birds and deer, and which constitutes the retreat of ascetics with souls under control, O thou foremost of those that have subdued their senses!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +346,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Next lie the exceedingly sacred Ketumala, and Medhya ever graced with ascetics, and, O lord of earth, Gangadwara, and the well-known woods of Saindhava which are sacred and inhabited by the regenerate ones.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुण्यतमा राजन् सततं तापसैर्युता ॥ १४ ॥  
@@ -335,6 +385,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There also is the celebrated tank of the Grandsire, called Pushkara, the favourite abode of the Vaikanasas, and Siddhas and Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहसरः पुण्यं पुष्करं नाम नामतः।  
@@ -360,6 +415,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Moved by the desire of obtaining its protection, the Creator sang this verse at Pushkara, O chief of the Kurus and foremost of virtuous men!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्यत्र संश्रयार्थाय प्रजापतिरथो जगौ।  
@@ -384,6 +444,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If a person of pure soul purposes a pilgrimage to the Pushkaras in imagination even, he becometh purged from all his sins and rejoiceth in heaven!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

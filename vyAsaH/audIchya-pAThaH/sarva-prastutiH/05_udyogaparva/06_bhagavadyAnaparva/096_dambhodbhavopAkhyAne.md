@@ -29,6 +29,11 @@ title_full = "096 परशुरामजीका दम्भोद्भव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'And after all the kings had been seated and perfect silence had ensued, Krishna possessing fine teeth and having a voice deep as that of the drum, began to speak. And Madhava although he addressed Dhritarashtra, spoke in a voice deep as the roll of clouds in the rainy season, making the whole assembly hear. And he said, 'In order that, O Bharata, peace may be established between the Kurus and the Pandavas without a slaughter of the heroes, I have come hither. Besides this, O king, I have no other beneficial words to utter, O chastiser of foes, everything that should be learnt in this world is already known to thee. This thy race, O king, owing to its learning and behaviour, and owing also to its being adorned with every accomplishment, is most distinguished among all royal dynasties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नभिहिते वाक्ये केशवेन महात्मना।  
@@ -74,6 +79,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Joy in the happiness of others, grief at sight of other people's misery, desire to alleviate distress, abstention from injury, sincerity, forgiveness, and truth,--these, O Bharata, prevail amongst the Kurus. Then thy race, therefore, O king, is so noble, it would be a pity if anything improper were done by any one belonging to it, and greater pity still if it were done by thee. O chief of the Kurus, thou art the first of those that should restrain the Kurus if they behave deceitfully towards strangers or those numbering with themselves.
+
+Know, O thou of Kuru's race, that those wicked sons of thine, headed by Duryodhana, abandoning both virtue and profit, disregarding morality, and deprived of their senses by avarice, are now acting most unrighteously towards, O bull of men, their foremost of kinsmen. That terrible danger (which threatens all) hath its origin in the conduct of the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तेषु च सर्वेषु तूष्णीम्भूतेषु राजसु।  
@@ -114,6 +126,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou becomest indifferent to it, it will then produce a universal slaughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा दम्भोद्भवो नाम सार्वभौमः पुराभवत्।  
@@ -133,6 +150,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, O Bharata, thou art willing, thou mayest be able to allay that danger even yet, for, O bull of Bharata's race, peace, I think, is not difficult of acquisition.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +176,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The establishment of peace, O king, depends on thee and myself, O monarch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति कश्चिद् विशिष्टो वा मद्विधो वा भवेद् युधि।  
@@ -173,6 +200,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Set right thy sons, O thou of Kuru's race, and I will set the Pandavas right. Whatever be thy command, O king, it behoveth thy sons with their followers to obey it. If again they live in obedience to thee, that would be the very best they could do. If thou strivest for peace by restraining thy sons, it will be to thy profit, O king, as also to the benefit of the Pandavas. Having reflected carefully, act thou thyself, O king. Let those sons of Bharata (the Pandavas), be, O ruler of men, thy allies. Supported by the Pandavas, O king, seek thou both religion and profit. By every exertion in thy power, thou canst not have, O king, such allies as they who are such. Protected by the illustrious sons of Pandu, Indra himself at the head of the celestials will not be able to vanquish thee.
+
+How would it be possible then for mere earthly kings to withstand thy prowess? If with Bhishma, and Drona, and Kripa, and Karna, and Vivingsati, and Aswatthaman, Vikarna, and Somadatta, and Vahlika and the chief of the Sindhus, and the ruler of the Kalingas, and Sudakshina, the king of the Kamvojas, there were Yudhishthira, and Bhimasena and Savyasachin, and the twins, and if Satyaki of mighty energy, and Yuyutsu, that mighty car warrior, are stationed, who is there, O bull of Bharata's race, of such misdirected intelligence that would fight these? If, O slayer of foes, thou hast both the Kurus and the Pandavas at thy back, the sovereignty of the whole world and invincibility before all foes will be thine. All the rulers of the earth, O monarch, that are either equal to thee or superior, will then seek alliance with thee. Protected on all sides by sons, grandsons, fathers, brothers, and friends, thou wilt then be able to live in exceeding happiness. Keeping these before thee and treating them with kindness as in days of yore, thou, O monarch, wilt enjoy the sovereignty of the whole earth. With these as thy supporters and with the sons of Pandu also, thou wilt, O Bharata, be able to conquer all thy foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +249,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this is thy best advantage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +341,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O chastiser of foes, thou art united with thy sons and kinsmen and counsellors, thou wilt' enjoy sovereignty of the whole earth won for thee by them. In battle, O great king, nothing but wholesale destruction is visible.
+
+Indeed, in the destruction of both the parties, what merit dost thou see?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरो नारायणश्चैव तापसाविति नः श्रुतम्।  
@@ -321,6 +367,11 @@ _ब्राह्मण बोले—_ भूपाल! हमने सु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the Pandavas are slaughtered in battle, or if thy own mighty sons fall, tell me, O bull of Bharata's race, what happiness wilt thou enjoy? All of them are brave and skilled in weapons. All of them are desirous of battle, the Pandavas as also thy sons. Oh, save them from the terrible danger that threatens them. After the battle thou wilt not behold all the Kurus or all the Pandavas, Car-warriors slain by car-warriors, thou wilt behold the heroes of both parties reduced in numbers and strength. All the rulers of the earth, O best of kings, have been assembled together. Inflamed with wrath, they will certainly exterminate the population of the earth. Save, O king, the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +435,11 @@ _ब्राह्मण बोले—_ भूपाल! हमने सु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let not the population of the earth be exterminated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा विषमं घोरं पर्वतं गन्धमादनम्।  
@@ -409,6 +465,11 @@ _ब्राह्मण बोले—_ भूपाल! हमने सु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Kuru's race, if thou regainest thy natural disposition, the earth may continue to be peopled as now.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +498,11 @@ _ब्राह्मण बोले—_ भूपाल! हमने सु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Save, O king, these monarchs, who are all of pure descent, endued with modesty and liberality and piety, and connected with on another in bonds of relationship or alliance, from the terrible danger that threatens them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +560,11 @@ _ब्राह्मण बोले—_ भूपाल! हमने सु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Abandoning wrath and enmity, O chastiser of foes, let these kings, embracing one another in peace, eating and drinking with one another, dressed in excellent robes and decked with garlands, and doing courtesies to one another, return to their respective homes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपेतक्रोधलोभोऽयमाश्रमो राजसत्तम ॥ २२ ॥  
@@ -530,6 +601,13 @@ _नर-नारायण बोले—_ नृपश्रेष्ठ! ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the affection thou hadst for the Pandavas be revived in thy bosom, and let it, O bull of Bharata's race, lead to the establishment of peace. Deprived of their father while they were infants, they were brought up by thee. Cherish them now as becomes thee, O bull of Bharata's race, as if they were thy own sons. It is thy duty to protect them. And especially it is so when they are distressed. O bull of Bharata's race, let not thy virtue and profit be both lost. Saluting and propitiating thee, the Pandavas have said unto thee, 'At thy command we have, with our followers, suffered great misery. For these twelve years have we lived in the woods, and for the thirteenth year have we lived incognito in an uninhabited part of the world. We broke not our pledge, firmly believing that our father also would abide by his. That we violated not our word is well-known to the Brahman as who were with us. And as we, O bull of the Bharata race, have abided by our promise, also do thou abide by thine. Long have we suffered the greatest misery, but let us now have our share of the kingdom. Fully conversant as thou art with virtue and profit, it behoveth thee to rescue us. Knowing that our obedience is due to thee, we have quietly undergone much misery. Behave thou then unto us like a father or brother. A preceptor should behave as a preceptor towards his disciples, and as disciples we are willing to behave as such towards thee, our preceptor.
+
+Act thou, therefore, towards us as a preceptor should. If we go wrong, it is the duty of our father to set us right. Therefore, set us on the way and tread thou also the excellent path of righteousness.' Those sons of thine, O bull of the Bharata race, have also said unto these kings assembled in the court these words, 'If the members of an assembly are conversant with morality, nothing improper should be permitted by them to happen. Where, in the presence of the virtuous members of an assembly, righteousness is sought to be overpowered by unrighteousness, and truth by the untruth, it is those members themselves that are vanquished and slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्यमानस्तथापि स्म भूय एवाभ्यभाषत।  
@@ -561,6 +639,23 @@ _परशुरामजी कहते हैं—_ भारत! उन द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When righteousness, pierced by unrighteousness, seeketh the protection of an assembly, if the arrow is not extracted, it is the members themselves that are pierced by that arrow. Indeed, in that case, righteousness slayeth the members of that assembly, like a river eating away the roots of the trees on its bank.' Judge now, O bull of the Bharata race. The Pandavas, with their eyes turned towards righteousness and reflecting on everything, are maintaining a calm attitude, and what they have said is consistent with truth and virtue and justice. O ruler of men, what canst thou say unto them, but that thou art willing to give them back their kingdom? Let these rulers of earth that are sitting here say (what the answer should be)!
+
+If it appears to thee that what I have said after reflecting well on virtue to be true, save all these Kshatriyas, O bull of the Bharata race, from the meshes of death. Effect peace, O chief of Bharata's race, and yield not to anger. Giving unto the Pandavas their just share of the paternal kingdom, enjoy thou then, with thy sons, O chastiser of foes, happiness and luxury, thy wishes being all crowned with success. Know that Yudhishthira always treadeth the path that is trod by the righteous. Thou knowest also, O king, what the behaviour of Yudhishthira is towards thee and thy sons. Although thou hadst sought to burn him to death and hadst exiled him from human habitation, yet he came back and once more repose confidence in thee. Again, didst thou with thy sons, banish him to Indraprastha? While there, he brought all the kings of the earth to subjection and yet looked up to thy face, O king, without seeking to disregard thee. Although he behaved in this way, yet Suvala's son, desirous of robbing him of his dominions and wealth and possessions, applied the very efficacious means of dice. Reduced to that condition and even beholding Krishna dragged into the assembly, Yudhishthira of immeasurable soul, did not yet swerve from the duties of a Kshatriya. As regards myself, I desire, O Bharata, thy good as also theirs.
+
+For the sake of virtue, of profit, of happiness, make peace, O king, and do not allow the Earth's population to be slaughtered, regarding evil as good and good as evil. Restrain thy sons, O monarch, who have from covetousness proceeded too far. As regards the sons of Pritha, they are equally ready to wait upon thee in dutiful service or to fight. That which, O chastiser of foes, seems to thee to be for thy good, do thou adopt!'
+
+"Vaisampayana continued, 'All the rulers of earth there present highly applauded these words of Kesava within their hearts, but none of them ventured to say anything in the presence of Duryodhana.'
+
+"Vaisampayana said, 'Hearing these words uttered by the high-souled Kesava, all the persons who sat in that assembly remained silent, their hair standing on their ends. And all the kings thought within themselves that there was no man who could dare reply to that speech. And seeing that all the kings sat silent, Jamadagni's son (addressing Duryodhana) then said these words in that assembly of Kurus, 'Listen confidingly to my words illustrated by an example, and seek thy own good if my speech recommends itself to thee. There was a king of yore named Dambhodbhava, who was the Head of the earth. It hath been heard by us that his sovereignty extended over the whole world. And that mighty car-warrior, rising every morning after the night had passed away, called the Brahmanas and the Kshatriyas unto himself and asked them, saying, 'Be he a Sudra, a Vaisya, a Kshatriya, or a Brahmana, is there any one who is superior or even equal to me in battle?' And uttering these words that king wandered over the earth, intoxicated with pride and thinking of nothing else. And it so happened that certain Brahmanas endued with high souls, conversant with the Vedas, and fearing nothing on earth, counselled the monarch, repeatedly boasting of his prowess, to curb his pride. But though forbidden by those Brahmanas to boast in that way, the king continued to ask the Brahmanas as before the same question day after day. And some high-souled Brahmanas then, endued with ascetic merit and acquainted with the proofs furnished by the Vedas, were inflamed with anger, and addressing that proud and boastful king intoxicated with prosperity, told him, 'There are two persons who are foremost of all men and who are always victorious in battle. Thou, O king, wilt by no means be equal to them if thou seekest an encounter with any one of them.' And thus addressed by them, the king asked those Brahmanas, saying, 'Where may those two heroes be found? In what race are they born? What feats have they achieved? And who are they? And the Brahmanas answered him, saying, It had been heard by us that those two persons are ascetics called Nara and Narayana. They have both taken their births in the race of man. Go and fight with them, O king. It is that illustrious pair, Nara and Narayana, who are now practising the severest of penances in some hidden region of the mountains of Gandhamadana.' Hearing those words of the Brahmanas, that king speedily mustered his large army consisting of six kinds of forces, and unable to bear their reputation, marched to the spot where those unvanquished ascetics were, and arrived at the rugged and frightful mountains of Gandhamadana. He began to search after those Rishis, and at last, came upon them concealed within the woods. And beholding those two best of persons emaciated with hunger and thirst, their veins swollen and visible, and themselves much afflicted with cold winds, and the hot rays of the sun, he approached them, and touching their feet, enquired after their welfare. And the two Rishis received the king hospitably, with fruits and roots, and a seat and water. And they then enquired after the king's business, saying, 'Let it be done.' And thus addressed by them, the king said unto them the same words that he was in the habit of saying unto all. And he said, 'The whole earth has been conquered by the might of my arms. All my foes have been slain. Desiring a battle with you both I have come to this mountain. Offer me this hospitality. I have been cherishing this wish from a long time.' Thus addressed, Nara and Narayana said, 'O best of kings, wrath and covetousness have no place in this retreat. How can a battle, therefore, be possible here? There are no weapons here, and nothing of unrighteousness and malice. Seek battle elsewhere. There are many Kshatriyas on earth.' [^g5_5_96_1_n1]
+
+[^g5_5_96_1_n1]: Cars, elephants, horses, infantry, vehicles other than cars, and warriors fighting from the backs of camels.
+
+"Rama continued, 'Although thus addressed, the king still pressed them for giving him battle. The Rishis, however, continually soothed him and overlooked his importunity. King Dambhodbhava, still desirous of battle, repeatedly summoned those Rishis to fight. Nara, then, O Bharata, taking up a handful of grass-blades, said, 'Desirous of battle as thou art, come, O Kshatriya, and fight!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -908,6 +1003,13 @@ _परशुरामजी कहते हैं—_ ऐसा कहकर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Take up all thy arms, and array thy troops. I will curb thy eagerness for battle hereafter!' Dambhodbhava then said, If, O ascetic, thou thinkest this weapon of thine fit to be used against us, I shall fight with thee though thou mayest use that weapon, for I have come hither desirous of fighting.' Saying this, Dambhodbhava with all his troops, desirous of slaying that ascetic, covered all sides with a shower of arrows. That ascetic, however, by means of those blades of grass, baffled all those terrible shafts of the king that were capable of mangling the bodies of hostile warriors. The invincible Rishi then let off towards the king his own terrible weapon made of grass-blades and which was incapable of being counteracted. And highly wonderful was that which happened, for that ascetic, incapable of missing his aim, pierced and cut off, by those grass-blades alone, the eyes and ears and noses of the hostile warriors, aided also by his power of illusion. And beholding the entire welkin whitened by those grass-blades, the king fell at the feet of the Rishi and said, 'Let me be blessed!
+
+Ever inclined to grant protection unto those that sought it, Nara then, O king, said unto that monarch, 'Be obedient to the Brahmanas and be virtuous. Never do so again. O king, O tiger among monarchs, a conqueror of hostile towns, a Kshatriya mindful of the duties of his own or, should never, within even his heart, be as thou art. Filled with pride, never insult anybody on any occasion, be inferior or superior to thee. Even such conduct would befit thee. Acquiring wisdom, abandoning covetousness and pride, controlling thy soul, restraining thy passions, practising forgiveness and humility, and becoming amiable, O king, go, and cherish thy subjects. Without ascertaining the strength and weakness of men, never insult any one under any circumstances. Blessed be thou, and with our leave, go hence, and never again behave in this way. At our command, enquire thou always of the Brahmanas as to what is for thy good! The king then, worshipping the feet of those two illustrious Rishis, returned to his city, and from that time began to practise righteousness. Great indeed, was that feat achieved of old by Nara. Narayana, again, became superior to Nara in consequence of many more qualities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमहच्चापि तत् कर्म तन्नरेण कृतं पुरा।  
@@ -954,6 +1056,11 @@ _परशुरामजी कहते हैं—_ ऐसा कहकर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O king, besides such weapons as Kakudika, Suka, Naka, Akshisantarjana, Santana, Nartana, Ghora, and Asyamodaka, are placed on the string of that best of bows called Gandiva, go thou unto Dhananjaya, laying aside thy pride Struck with these weapons, men always yield up their lives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काकुदीकं शुकं नाकमक्षिसंतर्जनं तथा।  
@@ -988,6 +1095,11 @@ _परशुरामजी कहते हैं—_ ऐसा कहकर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, these weapons have other means corresponding with the eight passions, such as lust, wrath, covetousness, vanity, insolence, pride, malice, and selfishness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैर्विद्धाः सर्व एव मरणं यान्ति मानवाः।  
@@ -1015,6 +1127,11 @@ _परशुरामजी कहते हैं—_ ऐसा कहकर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Struck with them, men are confounded, and move about frantically deprived of their senses. Under their influence, persons always sleep heavily, cut capers, vomit, pass urine and excreta, weep, and laugh incessantly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1045,6 +1162,11 @@ _परशुरामजी कहते हैं—_ ऐसा कहकर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, that Arjuna is irresistible in fight, who hath for his friend Narayana--the Creator and Lord of all the worlds--fully acquainted with the course of everything.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्माता सर्वलोकानामीश्वरः सर्वकर्मवित् ।  
@@ -1064,6 +1186,11 @@ _परशुरामजी कहते हैं—_ ऐसा कहकर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who is there in the three worlds, O Bharata, who would venture to vanquish that hero--the Ape-bannered Jishnu--who hath no equal in battle?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1087,6 +1214,11 @@ _परशुरामजी कहते हैं—_ ऐसा कहकर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Countless are the virtues that reside in Partha. Janardana again, is superior to him. Thou art thyself well-acquainted with Dhananjaya, the son of Kunti. They that were Nara and Narayana in days of yore are now Arjuna and Kesava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंख्येया गुणाः पार्थे तद्विशिष्टो जनार्दनः।  
@@ -1109,6 +1241,11 @@ _परशुरामजी कहते हैं—_ ऐसा कहकर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know then, O great king, who those brave and foremost of persons are. If thou believest in this and dost not mistrust me adopt thou a virtuous resolution and make peace with the sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येतदेवं जानासि न च मामभिशङ्कसे।  
@@ -1129,6 +1266,11 @@ _परशुरामजी कहते हैं—_ ऐसा कहकर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou regardest this as thy good, viz., that there should be no disunion in thy family, then make peace, O foremost of Bharata's race, and do not set thy heart upon battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ चेन्मन्यसे श्रेयो न मे भेदो भवेदिति।  
@@ -1148,6 +1290,11 @@ _परशुरामजी कहते हैं—_ ऐसा कहकर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou, that are foremost of Kuru's line, the race to which thou belongest is highly regarded on earth. Let that regard continue to be paid to it. Blessed be thou, think of what conduces to thy own welfare.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

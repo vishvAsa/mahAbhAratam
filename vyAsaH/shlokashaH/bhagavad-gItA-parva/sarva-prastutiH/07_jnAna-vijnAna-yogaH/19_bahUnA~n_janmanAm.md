@@ -31,6 +31,7 @@ title = "19 बहूनाञ् जन्मनामन्ते"
 नाल्प-सङ्ख्या-सङ्ख्यातानां पुण्य-जन्मनां फलम् इदं  
 यन्-मच्-छेषतैक-रसात्म--याथात्म्य-ज्ञान-पूर्वकं मत्-प्रपदनम् अपि तु
 
+
 ॥7.19॥ **बहूनां जन्मनां** पुण्य-जन्मनाम् **अन्ते** अवसाने  
 वासुदेव-शेषतैक-रसः  
 
@@ -59,6 +60,11 @@ title = "19 बहूनाञ् जन्मनामन्ते"
 <details><summary>आदिदेवानन्दः</summary>
 
 7.19 Further after passing through innumerable auspicious births, one gets the knowledge: 'I find my sole joy as a Sesa of Vasudeva. I find my essence, existence and activities to be dependent on Him. He is superior over all others on account of His innumerable auspicious attributes.' Conseent to this knowledge he resorts to Me, i.e., meditates on Me, realising, 'Vasudeva alone is my highest end and also the means for attaining it, and whatever other desire remains in the mind, He alone is all that too for me'. Such a great-souled person, i.e., great-minded man is hard to find. It is very hard to find such persons in this world. This is the only meaning of the statement that 'Vasudeva is all,' because of the topic having been begun with the statements: 'For I am very dear to the man of knowledge' (7.17) and 'For he, integrated, is devoted to Me alone as the highest end' (7.18). It is so, also because that Jnanin whose traits are given here, possesses the same alities as the man of knowledge described earlier. For, it has been said that the two Prakrtis, the animate and the inanimate, have their sole essence in being the Sesa (dependants) of the Supreme Person in the verses beginning with 'Earth, water' (7.4) and ending with, 'Ego-sense, thus My Prakrti is divided eightfold. This is my lower (Prakrti). But know that which is other than this (lower nature) and forms the life-principle to be the higher Prakrti' (7.4-5). Then take the beginning from 'I am the origin and dissolution of the whole universe. There is nothing higher than Myself, O Arjuna' (7.6-7), and ending with, 'Know that all the states of Sattva, Rajas and Tamas are from Me alone. But I am not in them. They are in Me' (7.12). It has been declared in these texts that the two Prakrtis, both in their states of cause and effect, depend upon Him for their essence, existence and activities and that the Supreme Person is superior to everything in all respects. Therefore the knower of this truth alone is here spoken of as a man of knowledge or as one knowing 'All this is Vasudeva.' \[The purpose of this explanation is to eliminate any pure monistic slant to this passage.\] Sri Krsna now explains the rarity of finding such a person of knowledge.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+Become wise at the end of many births, one worships Me. That high-souled saint (mahātma) is very rare, to whom Vāsudevafootnote{This is the 334th, 700th and 714th name of God. See Mahā-bhā. Moksha Dharma-166; Ud: par: 68-3; and Vish: pur: i-2-12. Vāsudeva has four hypostases, Para-Vāsudeva, Vyūhas-Vāsudeva, Vāsudeva's Son, He who permeates all and sports. Vide note 2, p: 261.} is all³.'
 </details>
 </details>
 
@@ -152,6 +158,7 @@ this is verily Vasudeva, the Self, is being stated:
 युक्तमेवेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 बहूनामिति। पुरुषः बहूनां जन्मनामन्ते ‘वासुदेवः सर्व’मिति ज्ञानवान् सन् मां प्रपद्यते। यद्वा पुरुषः बहूनां जन्मनामन्ते ज्ञानवान् सन् वासुदेवः सर्वमिति मां प्रपद्यते। अथवा बहूनां जन्मनामन्ते ज्ञानवान् पुरुषः ‘वासुदेवः सर्व’मिति मां प्रपद्यते। स महात्मा सुदुर्लभः। पशुपक्ष्यादिबहुजन्मान्त इति भ्रान्तिवारणायाह`—`ज्ञानार्थसंस्काराश्रयाणामिति। आत्मसाक्षात्कारजनकयोगादि- सुकृतजन्यसंस्काराश्रयाणामित्यर्थः। अनेकेषु सहस्रेषु मनुष्यजन्मसु प्राग् योगी कर्मी वा भूत्वा वेदान्तविचारं वा कृत्वा ज्ञानार्थसंस्कारमुपचित्य इदानीं जन्मनि तत्संस्कारवशाद् वेदान्तविचारे प्रवृत्त्य ज्ञानं प्राप्तवानित्यर्थः। किं तज्ज्ञानम्? अत आह`—` परिपाकेति। फलभूतमात्मसाक्षात्कारात्मकं ज्ञानं प्राप्त इत्यर्थः। आत्मैवेदं सर्वमित्याकारिकां ज्ञानस्य परां काष्ठां प्राप्त इति वा। प्रपद्यते निरन्तरं भजते, साक्षात्करोतीति वा। कथं प्रपद्यत इत्याक्षिपति— कथमिति। कथं ज्ञानवानिति वाऽऽक्षिपति— कथमिति। सर्वस्य वासुदेवत्वे स्वस्यापि वासुदेवत्वं सिद्धमिति भावः। यद्वा सर्वमप्यहमेव ममैव वासुदेवत्वात् , सर्वस्य च वासुदेवमयत्वादिति भावः। वसति सर्वभूतेष्विति वासुः, दीव्यति स्वयं प्रकाशत इति देवः, वासुश्चासौ देवो वासुदेव आत्मा, आत्मन एव सर्वान्तरत्वात् स्वयम्प्रभ (व)त्वाच्च। दीपादिप्रातिलोम्येनाञ्चति भासत इति प्रत्यक्। दीपादयो हि स्वात्मानमन्यांश्च परस्मै भासयन्ति। आत्मा तु स्वात्मानमन्यांश्च स्वस्मै भासयतीति दीपादिप्रातिलोम्यादात्मा प्रत्यक्छब्दवाच्यः। यद्वा प्रति सर्वमञ्चति, गच्छति, व्याप्नोति, जानातीति वा प्रत्यक्, सर्वव्यापी सर्वसाक्षी चेत्यर्थः। अतति सर्वं व्याप्नोतीत्यात्मा, उभयोः कर्मधारयः। प्रत्यगात्मा अहंशब्दलक्ष्यार्थः कूटस्थः; तच्छब्दलक्ष्यार्थस्तु परमात्मा; उभयोश्च चिन्मात्रत्वाद् एकत्वं ‘तत्त्वमसि’ ‘अहं ब्रह्मास्मी’त्यादिश्रुतिसिद्धम्। अत एव भाष्ये क्वचिद् वासुदेवं परमात्मानं, क्वचित् प्रत्यगात्मानं च प्रतिपादयति भाष्यकारः। प्रत्यगात्मपरमात्मशब्दयोरेकार्थवाचित्वाभिप्रायात्।  
@@ -210,6 +217,25 @@ this is verily Vasudeva, the Self, is being stated:
 
 [[३९२]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+At the end of many births, the man of wisdom comes to Me, (realising) that Vâsudeva is the all: he is the noble-souled (Mahàtman), very hard to find.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+बहूनामिति । बहूनामनेकेषां द्वित्रिचतुःसंख्याकानां जन्मनां ऽतत्र तं बुद्धिसंयोगम्ऽ इत्युक्तप्रकारेण सम्यग्ज्ञानसिद्धयेकप्रयोजनानां जन्मनामन्ते चरमे जन्मनि प्राक्तनयाप्याधुनिकया च समाधिनिष्ठया निःशेषविनष्टविपरीतभावकारणकोटितया ब्रह्मविद्यासुदेवः सर्वमित्यप्रतिबद्धवृत्त्या सर्वस्य वासुदेवमात्रत्वज्ञानवान् । ननु नामरूपक्रियाजातिविशेषैः पृथिव्यप्तेजोवाय्वादितत्कार्यभेदेन पृथक्सत्तावत्तया प्रत्यक्षेणोपलभ्यमानस्य जगतः सर्वस्य कथं वासुदेवः सर्वमिति तद्विलक्षणवासुदेवाभिन्नत्वं सिद्ध्यतीतिचेन्न । श्रुतियुक्तिभिर्विचार्यमाणे नामरूपादेस्तद्विशिष्टस्य जगतोऽपि ब्रह्मसत्ताव्यतिरेकेण सत्ताऽसिद्धेः । मृदि घटवन्मरी जलवद्ब्रह्मणि कल्पितस्य जगतः सति सत्तासंभवे नामरूपजात्यादिभिरनेकत्वं तद्विलक्षणत्वं च सिद्ध्येत्तदभावात्तदसिद्धेः । नहि घटस्य मृत्सत्ताव्यतिरेकेण प्रमाणैः सत्ता निरूपयितुं शक्यते । ननु पृथुबुध्नोकम्बुग्रीवाद्याकारेण मृदोभिन्नतया घटस्वरूपस्योपलभ्यमानत्वात्तद्विन्नस्य घटस्य तत्सत्ताभिन्नसत्तोपपद्यत एवेति चेन्न । पृथुबुध्नोत्वाद्याकारवत्तया मृदः एव स्थितत्वाज्जडत्वगन्धवत्त्वादिमृद्धर्माणामव्यभिचारात् स्थितिभेदाद्भेद एवेतिचेन्न । मृद्येव स्थितिभेदस्य कल्पितत्वात्स्थितिभेदानुगतत्वेन मृद एवोपलभ्यमानत्वादुक्तधर्माव्यभिचाराच्च । प्रत्यक्षेण घटस्य मृत्सत्ताभिन्नसत्ताया निरूपयितुमशक्यत्वात्तद्भिन्नत्वासिद्धेर्मृदभिन्नत्वस्य प्रत्यक्षत्वात् । घटस्य तद्भिन्नत्वं साधयितुमनुमानमशक्तं प्रत्यक्षेणासंदिग्धे चानुमानाऽप्रवृत्तेः । घटादावप्येतन्न्यायस्य युक्तत्वात्सा दृश्यानुपपत्तावुपमानस्याप्यनुपपत्तिः । ऽयथा सोम्यैकेन मृत्पिण्डेन सर्वं मृन्मयं विज्ञातं स्यात्ऽ इति घटस्य मृणमात्रत्वश्रवणाच्छब्देनापि घटस्य पृथक्सत्ता संपादयितुं न शक्यते । तद्वज्जगतोऽपि मृदि घटवद्ब्रह्मणि कल्पितस्य सर्वप्रमाणैः पृथक्सत्ता संपादयितुं न शक्यते । कल्पितत्वस्योभयसाधारण्यात्ततः स्वतः सत्ताशून्यस्य जगतो ब्रह्माभिन्नत्वमेव सिद्धम् । पूर्वोक्तरीत्या जगत्सत्ताया बाधितत्वे तदाश्रयनामरूपजात्यादेरपि बाधितत्वात्स्वकार्यनिर्वाहानुपपत्तेः । यत एवं ततो वासुदेवः सर्वमिति भ्रान्त्या प्रतीतस्य सर्वस्याधिष्ठानाऽनन्यत्वेन वासुदेवमात्रत्वात्प्रत्यग्दृष्ट्याऽप्रतिबद्धया सकलमिदमहं च वासुदेव एवेति ज्ञानवान् सन् ब्रह्मविद्वरिष्ठः प्रारब्धशेषसमाप्तौ ऽतस्य तावदेव चिरम्ऽ इति श्रुत्युक्तरीत्या पतितेऽस्मिन्विद्वच्छरीरे निरस्ताशेषविशेषमपूर्वमनपरमनन्तरमबाह्यं सच्चिदानन्दैकरसमद्वितीयं मां परं ब्रह्म प्रतिपद्येत । घटे नष्टे घटाकाशो महाकाशात्मना यथा, तथोपाधौ विनष्टे परिच्छित्तिहेतोरभावात्पूर्णात्मना तिष्ठति । विदेहकैवल्यं प्राप्नोतीत्यर्थः । एवमप्रतिबद्धवृत्त्या सर्वत्र ब्रह्ममात्रत्वदर्शी महात्मा पुरुषो ब्रह्मविद्वरिष्ठो लोके सुदुर्लभः शुकादिवत्कश्चिदेव नतु प्रायश इत्यभिप्रायः । यद्वा बहूनामनेकेषां सम्यग्ज्ञानसिद्धिकारणसमाध्येकप्रयोजनानां जन्मनामन्तेऽवसाने तत्तज्जन्मन्यनुष्ठितसमाधिविशेषैरविद्याकामादिप्रतिबन्धकजातस्य निःशेषनिवृत्त्या विशुद्धविज्ञानः सन् ज्ञानवान् ज्ञानी वासुदेवः सर्वं ब्रह्मैवेत्यप्रतिबद्धवृत्त्या मां सर्वात्मकं परं ब्रह्म प्रपद्यते इदमेवाहमिति स्वस्वरूपत्वेन विजानाति । एवं सर्वं खं च ब्रह्मैव यो विजानाति स एष महात्मा महान् सर्वदा ब्रह्माकारेणैव वर्तत इति महानुत्कृष्टः आत्मान्तःकरणं यस्य स महात्मा महानुभावः लोके सुदुर्लभः सुतरां दुर्लभः दुसुर्लभो᳙ विरलः शतसहस्रेषु कृतश्रवणादिषु कश्चिदित्यर्थः ।  
+ननु स्वस्वरूपमेव प्रत्यग्लक्षणं सर्वात्मकं ब्रह्मेति चेत्सर्वे किमात्मानमेव परिपूर्णमासन्नतरमश्रमलभ्यं न जानन्ति, ज्ञात्वा किमिति मुक्तिं न प्राप्नुवन्तीत्याकाङ्क्षायां मदीयया माययापहृतविवेकविज्ञानाः सन्तो देवतान्तरा लिनेन्राधनपरा भूत्वा मां न जानन्ति न भजन्ति तत्फलं च न प्राप्नुवन्तीत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+बहूनामिति । बहूनां प्रत्यगभिन्नब्रह्मज्ञानहेतुपुण्यकर्मानुष्ठानजनितचित्तशुद्ध्याश्रयाणामनन्तकोटिजन्मनामन्ते चरमजन्मनि सर्वकर्मसंन्याससल्लक्षणप्रत्यगभिन्नब्रह्मज्ञानवान्मां ब्रह्मात्मरूपं वासुदेवं प्रपद्यते । केनोपायेनेति तत्राह—वासुदेवः सर्वमिति । ऽब्रह्मैवेदं सर्वम्ऽ ऽआत्मैवेदं सर्वम्ऽ ऽसत्तामात्रं हीदं सर्वम्꣡ऽ ऽनारायण एवेदं सर्वम्ऽ  
+‘स्वयं ब्रह्मा स्वयं विष्णुः स्वयमिन्द्रः स्वयं शिवः । स्वयं विश्वमिदं सर्वं स्वस्मादन्यन्न किंचन ॥ न तदस्ति न यत्राहं न तदस्ति न तन्मयम् । किमन्यदभिवाञ्छामि सर्वं सच्चिन्मयं ततम् ॥ ’  
+इत्यादिश्रुत्यनुरोधेन यतः सर्वं चराचरात्मकं जगद्वासुदेवः ममापि सर्वान्तःपातित्वादतो ऽहमपि वासुदेव एवेत्यनेनोपायेनायं ज्ञानी मां प्रपद्यते,. अपरिच्छिन्नदृष्टित्वात् । तादृशं महानुभावं ज्ञानिनं स्तौति---स इति । स ब्रह्मात्मभावारूढत्वेन महानात्मा ऽन्तःकरणं यस्य स महाऽऽत्मा ब्रह्मात्मनिष्ठो मुनिः मनुष्याणां सहस्रेष्वित्यत्र चतुर्थपर्यायारूढत्वेन सुदुर्लभः तत्रोओत् समो ऽन्यो नास्तीत्यर्थः ।  
+सर्वेषाम् ऽवासुदेवः सर्वम्ऽ इति ब्रह्मात्मैक्यरूपैकभक्तिः कुतो नोदेतीत्यत्र हेतुः ऽन मां दुष्कृतिनःऽ इति श्लोकेनोक्तमपि पुनर्हेत्वन्तरमाह—कामैरिति चतुर्भिः ।
+</details>
 </details>
 
 </div>
@@ -229,6 +255,38 @@ this is verily Vasudeva, the Self, is being stated:
 बहुजन्मव्यवधानमुच्यत इति निरासार्थमाह **बहूनामि**ति। प्रतीतमेव किं न
 स्यात् इत्यत आह **तच्चे**ति। ततस्तदैव।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who at the close of many births resorts to Me with the knowledge that Vasudeva is all,—he, such a Mahatma is very rare to find.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+-ऽयेतनया तन्मेयत्वात्तु मायया .  
+लक्ष्म्या वशगया लोको विष्णुनैव विमोहितः .  
+ये तु विष्णुं प्रपद्यन्ते ते मायां १तां तरन्ति हि ..  
+लक्ष्मीः सा जडमाया या देवता ते उभे अपि .  
+विष्णोर्वशे ततोऽनन्यभक्त्या तं शरणं व्रजेत् ..  
+यादृशी तत्र भक्तिः स्यात्तादृश्यन्यत्र नैव चेत् .  
+अनन्यभक्तिः सा ज्ञेया विष्णावेव तु सा भवेत् ..  
+अन्येषु वैष्णवत्वेन लक्ष्मीब्रह्महरादिषु .  
+कुर्याद्भक्तिं नान्यथा तु तद्वशा एव ते यतः ..  
+एवं यानंस्तमाप्नोति नान्यथा तु कथञ्चन .  
+पूर्णं वस्तु यतो ह्येको वासुदेवो न चापरः ..  
+एवंविद् दुर्लभो लोके यत्सर्वे मिश्रयाजिनः .  
+विष्णुं तत्परमज्ञात्वा रमाब्रह्महरादिकान् ..  
+यजन्नपि तमो घोरं नित्यदुःखं प्रयाति हि .  
+अज्ञानां तु कुले जातो यावद्विष्णोः समर्चनम् .  
+विष्णुतत्त्वं च जानीयत्तावत्सेवा पृथक् कृता ..  
+विद्याद्यैहिकभोगाय यदि बुद्ध्वा पुनर्न तु .  
+परिवारतामृते कुर्यादन्यदेवार्चनं क्वचित् ..  
+अजानता कृतं त्यक्तं न दोषाय भविष्यति .  
+जन्मादिप्रदमेव स्यादत्यागे पुनरेव तु ..  
+क्षिप्रं च ज्ञापयत्वेव भगवान् स्वयमेव तु .  
+यदि जन्मान्तरे स्वीयो निमित्तीकृत्य कञ्चन .. " इत्यादि च .  
+मत्त एवेति, तान् विद्धीत्युपसंहाराच्च तत्तत्कारणत्वात् तत्तन्नामेत्यवसीयते . " मयि सर्वमिदं प्रोतम् " इति भेदेनैवोपक्रमाच्च .आप्नोति विष्णुमित्येवाऽत्मशब्दो ज्ञानिनि . " यच्चाप्नोति यदादत्ते " इत्यादेः . " आस्थितः स हि " , " मां प्रपद्यते " इत्यादिवाक्यशेषाच्च . बहूनां जन्मनामन्ते ज्ञानवान् भवति . ततो मां प्रपद्यते . वासुदेवः सर्वमिति पूर्णमिति जानन् . " प्रपद्यन्तेऽन्यदेवताः " इति वाक्यशेषे भेददर्शनाच्च . " देवान् देवयजो यान्ति मद्भक्ता यान्ति मामपि . " इति च .. २१-२२ ..
+</details>
 </details>
 
 </div>
@@ -244,6 +302,23 @@ this is verily Vasudeva, the Self, is being stated:
 <details><summary>शङ्करनारायणः</summary>
 
 7.16-19 Caturvidhah etc., upto sudurlabhah. Those who worship Me are men of good action. They are of four types. All these are noble ones. For, other persons, mean-minded as they are, beg a cure of their affliction, and money etc., from persons who have hands, feet, stomach, body and intelligence (or bodily strength) that are eal to their (the beggers) own, or even from those who are very much inferior. But, by comparison with the man of wisdom, \[the other three under estion\] are of inferior intelligence. For, they entertain, at that sage too, a sense of duality. Becuase, a sense of duality 'I seek this from the Bhagavat' is clearly discernible in them. On the other hand, the man of wisdom hangs on Me alone with a sense of identity \[of him with Me\]. Hence, I am verily indentical with him. It is I alone, and not \[any other\] gain, that is dear to him. That is why he is having a mind purified by the firm conviction 'All is nothing but Vasudeva'.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+बहूनां जन्मनामन्ते ज्ञानवान् मां प्रपद्यते ।  
+वासुदेवः सर्वमिति स महात्मा सुदुर्लभः ॥ १९ ॥
+
+आर्तत्वाद्यवस्थाजुषां भूयसां जन्मनां  
+शरीरपरिग्रहाणां अन्ते परिक्षये सर्वम् इदं चराचरं भावजातं  
+परमार्थसततनिर्विकारसामान्यसंविद्रूपो भगवान् सर्वत्र वसनात्  
+सर्वस्य वा तत्र वसनात् वासुदेव इति सर्वाद्वयत्वनिश्चयेन मां  
+परमकारणं प्रतिपद्यते । स चैवंविधः सर्वोत्कृष्टस्वभावः  
+सुदुर्लभः सुतरां दुर्लभो दुष्प्रापो मनुष्यकोटिषु अपि तादृशो  
+महानुभावो लभ्यते नवा ॥ १९ ॥
+
+कस्मात् तथाविधः सुदुर्लभ इत्यत्र स्वेच्छामात्रमेकं  
+कारणं प्रतिपादयितुमाह -
 </details>
 </details>
 
@@ -332,6 +407,16 @@ is very hard to find.
 7.19 बहूनाम् of many; जन्मनाम् of births; अन्ते in the end; ज्ञानवान्
 the wise; माम् to Me; प्रपद्यते approaches; वासुदेवः Vaasudeva; सर्वम्
 all; इति thus; सः he; महात्मा the great soul; सुदुर्लभः (is) very hard to find.Commentary Vaasudeva is a name of Lord Krishna as He is the son of Vasudeva. He is the allpervading Brahman.The aspirant gradually evolves through Yogic practices; selfless service; devotion and constant meditation in many births and ultimately attains the inner Self. He realises that all is Vaasudeva. It is very difficult to find such a great soul; who has attained to perfection. No one is eal to him. That is the reason why the Lord has said; One in a thousand perchance strives for perfection even among those successful strivers; only one perchance knows Me in essence. (Cf.VII.3.)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+At the end of innumerable births, the man of realization takes refuge in Me, knowing that all this is Vāsudeva. Such a saint is exceedingly rare.
+</details>
+
+<details><summary>Telang</summary>
+
+At the end of many lives, the man possessed of knowledge approaches me, (believing) that Vâsudeva is everything. Such a high-souled man is very hard to find.
 </details>
 </details>
 

@@ -46,6 +46,13 @@ title_full = "012 अर्जुन और द्रौपदीके द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Arjunabhigamana Parva)
+
+Vaisampayana said, 'Hearing that the Pandavas had been banished, the Bhojas, the Vrishnis, and the Andhakas went to those heroes residing in affliction in the great forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भोजाः प्रव्रजिताञ्छ्रुत्वा वृष्णयश्चान्धकैः सह।  
@@ -80,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the consanguineous relatives of Panchala, and Dhrishtaketu the king of Chedi, and those celebrated and powerful brothers--the Kaikeyas, their hearts fired with wrath, went to the forest to see the sons of Pritha. And reproaching the sons of Dhritarashtra, they said, 'What should we do?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाञ्चालस्य च दायादो धृष्टकेतुश्च चेदिपः।  
@@ -102,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those bulls of the Kshatriya race, with Vasudeva at their head, sat themselves down round Yudhishthira the just.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +146,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And respectfully saluting that foremost of the Kurus, Kesava mournfully said, 'The earth shall drink the blood of Duryodhana and Karna, of Dussasana and the wicked Sakuni!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्य कर्णस्य शकुनेश्च दुरात्मनः।  
@@ -155,6 +177,11 @@ _श्रीकृष्णने कहा—_ राजाओ! जान प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slaying these in battle and defeating their followers along with their royal allies, will we all install Yudhishthira the just on the throne!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +219,15 @@ _श्रीकृष्णने कहा—_ राजाओ! जान प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wicked deserve to be slain! Verily, this is eternal morality.'
+
+Vaisampayana continued, 'And when on account of the wrongs of Pritha's sons, Janardana had thus got into a passion, and seemed bent upon consuming all created things, Arjuna exerted himself to pacify him. And beholding Kesava angry, Falguna began to recite the feats achieved in his former lives by that soul of all things, himself immeasurable, the eternal one, of infinite energy, the lord of Prajapati himself, the supreme ruler of the worlds, Vishnu of profound wisdom!'
+
+"Arjuna said, 'In days of old, thou, O Krishna, hadst wandered on the Gandhamadana mountains for ten thousand years as a Muni having his home where evening fell!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थानामभिषङ्गेण तथा क्रुद्धं जनार्दनम्।  
@@ -217,6 +253,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अभिषङ्गेण दुःखेन पराभवेन वा ॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पूर्वदेवेषु भारत इत्यत्र पूर्वं देवो देवनं अक्षक्रीडा यैः कृता ते पूर्वदेवाः दुर्योधनादयः, दैत्या वा तेषु ।  
+नानावतारेष्वप्यभेदाद्वदरीनारायणादिरूपैः कृतकर्माणि कृष्णकर्मतया स्तौति - दशवर्षसहस्राणि इत्यादिना ।
 </details>
 </details>
 
@@ -285,6 +327,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Living upon water alone, thou hadst, in days of old, O Krishna, also dwelt for full eleven thousand years by the lake of Pushkara!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दश वर्षसहस्राणि दश वर्षशतानि च।  
@@ -305,6 +352,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O slayer of Madhu, with arms upraised and standing on one leg, thou hadst passed a hundred years on the high hills of Vadari, living all the while upon air!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वबाहुर्विशालायां बदर्यां मधुसूदन ।  
@@ -324,6 +376,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And leaving aside thy upper garment, with body emaciated and looking like a bundle of veins, thou hadst lived on the banks of the Saraswati, employed in thy sacrifice extending for twelve years!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +450,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Krishna of mighty energy, in observance of thy vow thou hadst stood on one leg for the length of a thousand years of the celestials, on the plains of Prabhasa which it behoveth the virtuous to visit! Vyasa hath told me that thou art the cause of the creation and its course! And, O Kesava, the lord of Kshetra, thou art the mover of all minds, and the beginning and end of all things! All asceticism resteth in thee, and thou too art the embodiment of all sacrifices, and the eternal one!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षेत्रज्ञः सर्वभूतानामादिरन्तश्च केशव ।  
@@ -412,6 +474,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slaying the Asura Naraka, offspring of the Earth-first begotten, thou hadst obtained his ear-rings, and performed, O Krishna, the first horse-sacrifice (offering up that Asura as the sacrificial horse)!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +511,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of all the worlds, having performed that feat, thou hast become victorious over all!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा तत् कर्म लोकानामृषभः सर्वलोकजित्।  
@@ -469,6 +541,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hadst slain all the Daityas and Danavas mustered in battle, and giving the lord of Sachi (Indra) the sovereignty of the universe, thou hast, O Kesava of mighty arms, taken thy birth among men!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वेश्वरत्वं च सम्प्रदाय शचीपतेः।  
@@ -490,6 +567,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of all foes, having floated on the primordial waters, thou subsequently becamest Hari, and Brahma and Surya and Dharma, and Dhatri and Yama and Anala and Vasu, and Vaisravana, and Rudra, and Kala and the firmament the earth, and the ten directions! Thyself increate, thou art the lord of the mobile and the immobile universe, the Creator of all, O thou foremost of all existences!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +602,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O slayer of Madhu, O thou of abundant energy, in the forest of Chitraratha thou didst, O Krishna, gratify with thy sacrifice the chief of all the gods, the highest of the high!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परायणं देवमूर्धा क्रतुभिर्मधुसूदन ।  
@@ -545,6 +632,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Janardana, at each sacrifice thou didst offer, according to shares, gold by hundreds and thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं शतसहस्राणि सुवर्णस्य जनार्दन।  
@@ -564,6 +656,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O son of the Yadava race, becoming the son of Aditi, O exalted one of the supreme attributes, thou hast been known as the younger brother of Indra!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +682,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O thou chastiser of foes, even while a child thou didst, O Krishna, in consequence of thy energy, fill by three steps only the heaven, the firmament, and the earth!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिशुर्भूत्वा दिवं खं च पृथिवीं च परंतप।  
@@ -604,6 +706,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O thou soul of all covering the heaven and the firmament (while thou wert thus transformed), thou didst dwell in the body of the sun and afflict him with thy own splendour!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +737,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O exalted one, in thy incarnations on those thousand occasions, thou hadst slain, O Krishna, sinful Asuras by hundreds!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रादुर्भावसहस्रेषु तेषु तेषु त्वया विभो।  
@@ -649,6 +761,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By destroying the Mauravas and the Pashas, and slaying Nisunda and Naraka. Thou hast again rendered safe the road to Pragjyotisha!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +792,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast slain Ahvriti at Jaruthi, and Kratha and Sisupala with his adherents, and Jarasandha and Saivya and Satadhanwan!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जारूथ्यामाहुतिः क्राथः शिशुपालो जनैः सह।  
@@ -690,6 +812,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 जारूथ्यां नगर्याम् ॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जारूथ्यामाहुतिः क्रुद्ध इत्यत्र ऽजॄ वयोहानौऽ इति धातोः जारुः जराशीलो वृद्धः, तस्मिन्नेव ध्या स्थिरीकर्तुं योग्या जारूथ्या अग्रपूजेत्यर्थः । तां, आवृणोत्याच्छादयतीत्यावृतिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -699,6 +826,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on thy car roaring like unto clouds and effulgent like the sun, thou didst obtain for thy queen the daughter of Bhoja, defeating Rukmi in battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -725,6 +857,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou didst in fury slay Indradyumna and the Yavana called Kaseruman! And slaying Salwa the lord of Saubha, thou didst destroy that city of Saubha itself! These have all been slain in battle; listen to me as I speak of others (also slain by thee)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रद्युम्नो हतः कोपाद् यवनश्च कसेरुमान्।  
@@ -749,6 +886,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At Iravati thou hast slain king Bhoja equal unto Karttavirya in battle, and both Gopati and Talaketu also have been slain by thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +918,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Janardana, thou hast also appropriate unto thyself the sacred city of Dwarka, abounding in wealth and agreeable unto the Rishi themselves, and thou wilt submerge it at the end within the ocean!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +953,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O slayer of Madhu, how can crookedness be in thee, devoid as thou art, O thou of the Dasarha race, of anger and envy and untruth and cruelty? O thou who knowest no deterioration, all the Rishis, coming unto thee seated in thy glory on the sacrificial ground, seek protection of thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न क्रोधो न च मात्सर्यं नानृतं मधुसूदन।  
@@ -834,6 +986,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 आसीनं चैत्यमध्ये त्वां चैत्यम् आयतनम् आध्यात्मिकं हृदयपुण्डरीकं बाह्यं देवालयादि । चित्तमध्यस्थमित्यपि पाठः । नित्यमध्यस्थमिति पाठेऽपि मध्यं हृदयाब्जमेव ॥३६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आगम्य मुनय इत्यत्र आगम्य ज्ञात्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -843,6 +1000,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O slayer of Madhu, thou stayest at the end of the Yuga, contracting all things and withdrawing this universe into thy own self, thou repressor of all foes!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -868,6 +1030,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of the Vrishni race, at the beginning of the Yuga, there sprang from thy lotus-like navel, Brahma himself, and lord of all mobile and immobile things, and whose is this entire universe!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -895,6 +1062,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the dreadful Danavas Madhu and Kaitava were bent on slaying Brahma, beholding their impious endeavour thou wert angry, and from thy forehead, O Hari, sprang Sambhu, the holder of the trident. Thus these two foremost of the deities have sprung from thy body in order to do thy work!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -931,6 +1103,13 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even Narada it was who hath told me this! O Narayana, thou didst, in the forest of Chaitraratha, celebrate with plentiful gifts a grand sacrifice consisting of a multitude of rites! O God, O thou of eyes like lotus leaves, the deeds thou hast performed while still a boy, having recourse to thy might and aided by Baladeva, have never been done by others, nor are they capable of being achieved by others in the future! Thou didst even dwell in Kailasa, accompanied by Brahmanas!'
+
+"Vaisampayana continued, 'Having addressed Krishna thus, the illustrious Pandava, who was the soul of Krishna, became dumb, when Janardana (in reply addressed that son of Pritha) saying, 'Thou art mine and I am thine, while all that is mine is thine also! He that hateth thee hateth me as well, and he that followeth thee followeth me! O thou irrepressible one, thou art Nara and I am Narayana or Hari! We are the Rishis Nara and Narayana born in the world of men for a special purpose.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वन्नियोगकरावेताविति मे नारदोऽब्रवीत् ।  
@@ -966,6 +1145,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Partha, thou art from me and I am from thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महात्मानमात्मा कृष्णस्य पाण्डवः।  
@@ -980,6 +1164,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 एवं तत्पदार्थस्वरूपं प्रपञ्च्य तस्य त्त्वम्पदार्थाभेदमाह एवमिति ॥४४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वं स्वकीयम्, आत्मानं परमात्मानम्, आत्मा प्रियः ।
 </details>
 </details>
 
@@ -1036,6 +1225,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull of the Bharata race, no one can understand the difference that is between us!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्यः पार्थ मत्तस्त्वं त्वत्तश्चाहं तथैव च।  
@@ -1050,6 +1244,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ननु मित्रयोर्ममात्मा त्वं तवात्माहमित्यभेदोपचारो दृष्टः न त्वभेद इत्याशङ्क्याहानन्य इति । मित्रयोर्हि अन्यत्वं प्रत्यक्षदृष्टं तदिह निरस्यते । अपूर्वार्थज्ञापकत्वाद्वाक्यस्य अनन्यत्वमप्यौपचारिकमस्त्वित्याशङ्क्याह नावयोरिति। अन्तरं भेदः । वेदितुं विचारयितुं जोवेशयोर्भेदो दुर्निरूप इत्यर्थः । तथा हि किं देहभेदादात्मभेद उत आत्मभेदात् । नाद्यः कायव्यूहकृतयोगिन्यव्याप्तेः नान्त्यः उपाधिपरामर्शं विना भेदस्याविभाव्यमानत्वात् । मुक्तात्मानौ जीवेशौ वा न स्वभावभिन्नौ उक्तहेतोः घटमठाकाशवदिति ॥४७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनन्यः पार्थ मत्तस्त्वम् इत्यत्र हे भारत पार्थ ! मत्तः मन्मूलरूपात् अनन्यः अभिन्नः अहमेव । त्वं च त्वमेव । हे भरतर्षभ आवयोः मूलरूपावताररूपयोरावयोः अन्तरं देशतः कालतो गुणतश्चावधिं वेदितुं न शक्यम् । आवयोः तव च मम चेत्यावयोः अन्तरं तारतम्यं च वेदितुं न शक्यम् ।
 </details>
 </details>
 
@@ -1102,6 +1301,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'When the illustrious Kesava had said so in the midst of that assembly of brave kings, all excited with anger, Panchali surrounded by Dhrishtadyumna and her other heroic brothers, approached him of eyes like lotus leaves seated with his cousins, and, desirous of protection, addressed in angry accents that refuge of all, saying, 'Asita and Devala have said that in the matter of the creation of all things, thou hast been indicated (by the sages) as the only Prajapati and the Creator of all the worlds!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वे प्रजाभिसर्गे त्वामाहुरेकं प्रजापतिम्।  
@@ -1134,6 +1338,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O irrepressible one, Jamadagnya sayeth that thou art Vishnu, and, O slayer of Madhu, that thou art (embodiment of) Sacrifice, Sacrificer and he for whom the sacrifice is performed! And, O best of male beings, the Rishis indicate thee as Forgiveness and Truth!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुस्त्वमसि दुर्धर्ष त्वं यज्ञो मधुसूदन।  
@@ -1158,6 +1367,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kasyapa hath said that thou art Sacrifice sprung from Truth!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1184,6 +1398,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O exalted one, Narada calleth thee the god of the Sadhyas, and of the Sivas, as alone the Creator and the Lord of all things.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साध्यानामपि देवानां शिवानामीश्वरेश्वर ।  
@@ -1208,6 +1427,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O tiger among men, thou repeatedly sportest with the gods including, Brahma and Sankara and Sakra even as children sporting with their toys!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1260,6 +1484,13 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O exalted one, the firmament is covered by thy head, and the earth by thy feet; these worlds are as thy womb and thou art the Eternal one! With Rishis sanctified by Vedic lore and asceticism, and whose souls have been purified by penance, and who are contented with soul-vision, thou art the best of all objects! And, O chief of all male beings;
+
+thou art the refuge of all royal sages devoted to virtuous acts, never turning their backs on the field of the battle, and possessed of every accomplishment!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्यातपोऽभितप्तानां तपसा भावितात्मनाम् ।  
@@ -1285,6 +1516,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art the Lord of all, thou art Omnipresent, thou art the Soul of all things, and thou art the active power pervading everything!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1350,6 +1586,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The rulers of the several worlds, those worlds themselves, the stellar conjunctions, the ten points of the horizon, the firmament, the moon, and the sun, are all established in thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मर्त्यता चैव भूतानाममरत्वं दिवौकसाम्।  
@@ -1375,6 +1616,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O mighty-armed one, the morality of (earthly) creatures, the immortality of the universe, are established in thee! Thou art the Supreme lord of all creatures, celestial or human! Therefore it is, O slayer of Madhu, that impelled by the affection thou bearest me that I will relate to thee my griefs!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तेऽहं दुःखमाख्यास्ये प्रणयान्मधुसूदन।  
@@ -1399,6 +1645,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Krishna, how could one like me, the wife of Pritha's sons, the sister of Dhrishtadyumna, and the friend of thee, be dragged to the assembly!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1426,6 +1677,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, during my season, stained with blood, with but a single cloth on, trembling all over, and weeping, I was dragged to the court of the Kurus!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीधर्मिणी वेपमाना शोणितेन समुक्षिता।  
@@ -1441,6 +1697,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 स्त्रीधर्मिणी रजस्वला ॥६२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्त्रीधर्मिणी वेपमान इत्यत्र ‘स्त्रीधर्मिण्यविरात्रेयी मलिनी पुष्पवत्यपि’ इत्यभिधानात् स्त्रीधर्मिणी रजस्वला ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1450,6 +1711,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding me, stained with blood in the presence of those kings in the assembly, the wicked sons of Dhritarashtra laughed at me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1476,6 +1742,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of Madhu, while the sons of Pandu and the Panchalas and the Vrishnis lived, they dared express the desire of using me as their slave!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1507,6 +1778,13 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Krishna, I am according to the ordinance, the daughter in-law of both Dhritarashtra and Bhishma!
+
+Yet, O slayer of Madhu, they wished to make of me a slave by force! I blame the Pandavas who are mighty and foremost in battle, for they saw (without stirring) their own wedded wife known over all the world, treated with such cruelty!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1558,6 +1836,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh, fie on the might of Bhimasena, fie on the Gandiva of Arjuna, for they, O Janardana, both suffered me to be thus disgraced by little men! This eternal course of morality is ever followed by the virtuous--viz., that the husband, however weak, protecteth his wedded wife!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिग् बलं भीमसेनस्य धिक् पार्थस्य च गाण्डिवम्।  
@@ -1572,6 +1855,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 विप्रकृतां दुःखं प्रापितां मर्षयेतां क्षमेताम् ॥६७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विप्रकृतां छिद्रै इत्यत्र ‘छिद्रं निर्व्यथनं रोको रन्ध्रं श्वभ्रं वपा सुषिः’ इत्यभिधानात् छिद्रैः तुच्छैरित्यर्थः । छिदि छेत्तरि सति रीयन्ते क्षीयन्ते इति छिद्रा दुर्बलाः तैर्वा ।
 </details>
 </details>
 
@@ -1603,6 +1891,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By protecting the wife one protecteth his offspring and by protecting the offspring one protecteth his own self!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्यायां रक्ष्यमाणायां प्रजा भवति रक्षिता।  
@@ -1623,6 +1916,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One's own self is begotten on one's wife, and therefore it is that the wife is called Jaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मा हि जायते तस्यां तस्माज्जाया भवत्युत।  
@@ -1637,6 +1935,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 जायात् उत्पद्येत् ॥७०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कथं जायेत् इत्यत्र न चेदिति योग्यपदाध्याहारः । जायेत् जायेत ।
 </details>
 </details>
 
@@ -1663,6 +1966,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 नान्वपद्यन्त नानुगृहीतवन्तः ॥७१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ते मां शरणमापन्नां इत्यत्र परान् शत्रून् कथं अन्वपद्यन् अन्वपादयन् । अन्तर्णीतो णिच् । प्रापयन्नित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1672,6 +1980,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A wife also should protect her lord, remembering that he is to take his birth in her womb! The Pandavas never forsake the person that soliciteth their protection, and yet they abandoned me who solicited it!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1701,6 +2014,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By my five husbands five sons of exceeding energy have been born of me: Prativindhya by Yudhishthira, Sutasoma by Vrikodara, Srutakirti by Arjuna, Satanika by Nakula and Srutakarman by the youngest, all of them of energy that cannot be baffled. For their sake, O Janardana, it was necessary to protect me! Even as (thy son) Pradyumna, they are, O Krishna, mighty warriors all!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिविन्ध्यो युधिष्ठिरात् सुतसोमो वृकोदरात्।  
@@ -1722,6 +2040,13 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are foremost of bowmen, and invincible in battle by any foe! Why do they bear the wrongs inflicted (on me) by the sons of Dhritarashtra of such contemptible strength?
+
+Deprived of their kingdom by deception, the Pandavas were made bondsmen and I myself was dragged to the assembly while in my season, and having only a single cloth on!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1768,6 +2093,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fie on that Gandiva which none else can string save Arjuna and Bhima and thyself, O slayer of Madhu!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाधिज्यमपि यच्छक्यं कर्तुमन्येन गाण्डिवम्।  
@@ -1792,6 +2122,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fie on the strength of Bhima, and fie on the prowess of Arjuna, since, O Krishna, Duryodhana (after what he had done) hath drawn breath even for a moment! He it is, O slayer of Madhu, who formerly drove the guileless Pandavas with their mother from the kingdom, while they were children still engaged in study and the observance of their vows. It is that sinful wretch, who, horrible to relate, mixed in Bhima's food fresh and virulent poison in full dose. But, O Janardana, Bhima digested that poison with the food, without sustaining any injury, for, O best of men and mighty-armed one, Bhima's days had not been ended! O Krishna, it is Duryodhana who at the house standing by the banyan called Pramana bound Bhima sleeping unsuspectingly, and casting him into the Ganges returned to the city. But the powerful Bhimasena the son of Kunti, possessed of mighty arms, on waking from sleep, tore his bonds and rose from the water. It is Duryodhana, who caused venomous black-cobras to bite all over the body of Bhimasena, but that slayer of foes died not. Awaking, the son of Kunti smashed all the serpents and with his left hand killed (the agent, viz.) the favourite charioteer of Duryodhana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1837,6 +2172,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Again, while the children were asleep at Varanavata with their mother, it is he who set fire to the house intending to burn them to death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1884,6 +2224,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 सशेषत्वात् आयुष इति शेषः ॥८१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सशेषत्वात् इत्यत्र शेषो विशेषः, सामर्थ्यविशेष इत्यर्थः । तेन (सं) सहितत्वात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1893,6 +2238,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who is there capable of doing such an act?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1909,6 +2259,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 प्रमाणकोट्यां प्रमाणाख्यो गङ्गातीरस्थो वटविशेषस्तत्प्रदेशे ॥८२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विश्वस्तं विशेषेण श्वासवन्तं, सुप्तमित्यर्थः । प्राक्षिप्य प्रकर्षेण आक्षिप्य दुरुक्तीरुक्त्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1918,6 +2273,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was then that the illustrious Kunti, overtaken by this calamity, and surrounded by the flames, began to cry out in terror, speaking to the children, 'Alas, I am undone!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2005,6 +2365,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 उपाधाक्षीत् दाहार्थम् उपहृतवान् । आर्या श्वश्रूः ॥८६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उपाधाक्षीत् ‘दह भस्मीकरणे’ इति धातोर्लुङ् । आर्यया मात्रा कुन्त्या ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2057,6 +2422,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How shall we escape from this fire today! Alas, I shall meet with destruction with my little children!' Then Bhima, possessed of mighty arms, and prowess like unto the force of the wind, comforted his illustrious mother as also his brothers, saying, 'Like that king of birds, Garuda, the son of Vinata, I will spring up into the air. We have no fear from this fire'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र भीमो महाबाहुर्वायुवेगपराक्रमः ।  
@@ -2086,6 +2456,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then taking his mother on his left flank, and the king in his right, and the twins on each shoulder, and Vivatsu on his back, the mighty Vrikodara, thus taking all of them, at one leap cleared the fire and delivered his mother and brother from the conflagration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्यामङ्केन वामेन राजानं दक्षिणेन च।  
@@ -2110,6 +2485,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Setting out that night with their renowned mother, they came near the forest of Hidimva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते रात्रौ प्रस्थिताः सर्वे सह मात्रा यशस्विनः।  
@@ -2129,6 +2509,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while fatigued and distressed, they were sleeping fast with her, a Rakshasa woman called Hidimva approached them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2216,6 +2601,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the Pandavas with their mother asleep on the ground, influenced by desire she sought to have Bhimasena for her lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता तु भीमेन राक्षसी कामरूपिणी।  
@@ -2255,6 +2645,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The weak one then took up Bhima's feet on her lap to press them with her soft hands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2307,6 +2702,11 @@ _द्रौपदीने कहा—_ प्रभो! ऋषिलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty Bhima of immeasurable energy, of prowess that could not be baffled, then woke from sleep, and asked her, saying, 'O thou of faultless features, what dost thou wish here?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन सार्धं कथयसि आनयैनं ममान्तिकम्।  
@@ -2352,6 +2752,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus asked by him, the Rakshasa lady of faultless features, capable, besides, of assuming any form at will, replied unto the high-souled Bhima, saying, 'Do ye speedily fly from this place! My brother gifted with strength will come to slay ye! Therefore speed and tarry not!' But Bhima haughtily said, 'I do not fear him! If he cometh here, I will slay him!' Hearing their converse, that vilest of cannibals came to the spot. Of frightful form and dreadful to behold, uttering loud cries as he came, the Rakshasa said, 'O Hidimva, with whom dost thou converse? Bring him unto me, I will eat him up. It behoveth thee to tarry not.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नादान् विनदन्‌ घोरान् राक्षसः पुरुषादकः।  
@@ -2373,6 +2778,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But moved by compassion, the Rakshasa lady of faultless features and pure heart said nothing out of pity. Then the man-eating monster, uttering dreadful cries, rushed at Bhima with great force. And approaching him furiously, the mighty cannibal, possessed with rage, caught hold of Bhima's hand with his own and clenching fast his other hand and making it hard as the thunder-bolt of Indra, suddenly struck Bhima a blow that descended with the force of lightning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2409,6 +2819,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His hand having been seized by the Rakshasa, Vrikodara, without being able to brook it, flew into a rage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीतं पाणिना पाणिं भीमसेनस्य रक्षसा।  
@@ -2435,6 +2850,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then a dreadful combat took place between Bhimasena and Hidimva, both skilled in all weapons and which was like unto the encounter of Vasava with Vritra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदाऽऽसीत् तुमुलं युद्धं भीमसेनहिडिम्बयोः।  
@@ -2454,6 +2874,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O sinless one, after sporting with the Rakshasa for a long while the powerful Bhima of mighty energy slew the cannibal when the latter had become weak with exertion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2475,6 +2900,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then having slain Hidimva, and taking (his sister) Hidimva at their head, of whom was (subsequently) born Ghatotkacha, Bhima and his brothers went away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हत्वा हिडिम्बं भीमोऽथ प्रस्थितो भ्रातृभिः सह।  
@@ -2495,6 +2925,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then all those repressors of their foes, accompanied by their mother and surrounded by many Brahmanas proceeded towards Ekachakra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्प्राद्रवन् सर्वे सह मात्रा परंतपाः।  
@@ -2514,6 +2949,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the matter of this their journey, Vyasa ever engaged in their welfare had become their counsellor. Then arriving at Ekachakra, the Pandavas of rigid vows there also slew a mighty cannibal, Vaka by name, terrible as Hidimva himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2555,6 +2995,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having slain that fierce cannibal, Bhima that foremost of smiters, went with all his brothers to the capital of Drupada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चापि विनिहत्योग्रं भीमः प्रहरतां वरः।  
@@ -2575,6 +3020,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Krishna, as thou hadst acquired Rukmini, the daughter of Bhishmaka, even so Savyasachin, while residing there, obtained me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्धाहमपि तत्रैव वसता सव्यसाचिना।  
@@ -2594,6 +3044,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of Madhu, Arjuna won me in the Swayamvara, having performed a feat difficult of achievement by others and having fought also with the assembled kings!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2634,6 +3089,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Thus, O Krishna, afflicted with numerous griefs, and in great distress, am I living, with Dhaumya at our head, but deprived of the company of the adorable Kunti!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2681,6 +3141,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why do these that are gifted with strength and possessed of the prowess of the lion, sit indifferently, beholding me thus afflicted by enemies so despicable?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुले महति जातास्मि दिव्येन विधिना किल।  
@@ -2725,6 +3190,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Suffering such wrongs at the hands of wicked and evil-doing foes of small strength, am I to burn in grief so long?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2771,6 +3241,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Born I was in a great race, coming into the world in an extraordinary way!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्षुषी परिमार्जन्ती निःश्वसन्ती पुनः पुनः।  
@@ -2781,6 +3256,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 
 कुपित हुई द्रौपदी बार-बार सिसकती और आँसू पोंछती हुई आँसूभरे कण्ठसे बोली—॥१२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पर्यष्वजत परिष्वङ्गम् आलिङ्गनमकरोत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2790,6 +3270,13 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am also the beloved wife of the Pandavas, and the daughter-in-law of the illustrious Pandu! The foremost of women and devoted to my husbands, even I, O Krishna, was seized by hair, O slayer of Madhu, in the sight of the Pandavas, each of whom is like an Indra himself!
+
+'Saying this the mild-speeched Krishna hid her face with her soft hands like the buds of lotus, and began to weep. And the tears of Panchali begot of grief washed her deep, plump and graceful breasts crowned with auspicious marks. And wiping her eyes and sighing frequently she said these words angrily and in a choked voice, 'Husbands, or sons, or friends, or brothers, or father, have I none! Nor have I thee, O thou slayer of Madhu, for ye all, beholding me treated so cruelly by inferior foes, sit still unmoved!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2810,6 +3297,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My grief at Karna's ridicule is incapable of being assuaged!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2835,6 +3327,11 @@ _राक्षस बोला—_ हिडिम्बे! ‘तू कि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On these grounds I deserve to be ever protected by thee, O Kesava, viz., our relationship, thy respect (for me), our friendship, and thy lordship (over me)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2897,6 +3394,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'In that assembly of heroes Vasudeva then spake unto the weeping Draupadi as follows, 'O fair lady, the wives of those with whom thou art angry, shall weep even like thee, beholding their husbands dead on the ground, weltering in blood and their bodies covered with the arrows of Vivatsu! Weep not, lady, for I will exert to the utmost of my powers for the sons of Pandu! I promise thou shalt (once more) be the queen of kings! The heavens might fall, or the Himavat might split, the earth might be rent, or the waters of the ocean might dry up, but my words shall never be futile!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रोदिष्यन्ति स्त्रियो ह्येवं येषां क्रुद्धासि भाविनि।  
@@ -2933,6 +3435,11 @@ _श्रीकृष्ण बोले—_ भाविनि! तुम ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing those words of Achyuta in reply, Draupadi looked obliquely at her third husband (Arjuna). And, O mighty king, Arjuna said unto Draupadi, 'O thou of beautiful coppery eyes, grieve not! O illustrious one, it shall be even as the slayer of Madhu hath said!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2975,6 +3482,11 @@ _श्रीकृष्ण बोले—_ भाविनि! तुम ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It can never be otherwise, O beautiful one!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा रोदीः शुभताम्राक्षि यदाह मधुसूदनः।  
@@ -3007,6 +3519,11 @@ _श्रीकृष्ण बोले—_ भाविनि! तुम ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhrishtadyumna said, 'I will slay Drona, Sikhandin will slay the grandfather. And Bhimasena will slay Duryodhana, and Dhananjaya will slay Karna. And, O sister, assisted by Rama and Krishna, we are invincible in battle by even the slayer himself of Vritra--what are the sons of Dhritarashtra?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3048,6 +3565,11 @@ _धृष्टद्युम्नने कहा—_ बहिन! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'After these words had been spoken, all the heroes there turned their faces towards Vasudeva, who then in their midst began to speak as follows.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

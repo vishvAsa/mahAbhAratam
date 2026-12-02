@@ -29,6 +29,11 @@ title_full = "084 शकुनिपुत्रकी पराजय"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'The heroic son of Sakuni, who was a mighty car-warrior among the Gandharas, accompanied by a large force, proceeded against the Kuru hero of curly hair. That force was properly equipt with elephants and horses and cars, and was adorned with many flags and banners.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकुनेस्तनयो वीरो गान्धाराणां महारथः।  
@@ -62,6 +67,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unable to bear and, therefore, burning to avenge, the slaughter of their king Sakuni, those warriors, armed with bows, rushed together at Partha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हस्त्यश्वरथयुक्तेन पताकाध्वजमालिना ।  
@@ -89,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The unvanquished Vibhatsu of righteous soul addressed them peacefully, but they were unwilling to accept the beneficial words of Yudhishthira (through Arjuna).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तानुवाच धर्मात्मा बीभत्सुरपराजितः ॥ ३ ॥  
@@ -115,6 +130,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though forbidden by Partha with sweet words, they still gave themselves up to wrath and surrounded the sacrificial steed. At this, the son of Pandu became filled with wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वार्यमाणाऽपि पार्थेन सान्त्वपूर्वममर्षिताः ॥ ४ ॥  
@@ -140,6 +160,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna, carelessly shooting from Gandiva many shafts with razor-like heads that blazed with splendour, cut off the heads of many Gandhara warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +218,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While thus slaughtered by Partha, the Gandharas, O king, exceedingly afflicted, set free the horse, moved by fear and desisted from battle. Resisted, however, by those Gandhara combatants who still surrounded him on every side, the son of Pandu, possessed of great energy, felled the heads of many, previously naming those whom he thus despatched.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निरुध्यमानस्तैश्चापि गान्धारैः पाण्डुनन्दनः ॥ ७ ॥  
@@ -218,6 +248,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the Gandhara warriors were thus being slain all around him in battle, the royal son of Sakuni came forward to resist the son of Pandu.
+
+Unto the Gandhara king who was fighting with him, impelled by Kshatriya duty, Arjuna said, 'I do not intend to slay the kings who fight with me, in consequence of the commands of Yudhishthira.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +282,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cease, O hero, to fight with me. Do not court defeat.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +317,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed the son of Sakuni, stupefied by folly, disregarded that advice and covered with many swift arrows the Kuru hero who resembled Sakra himself in the feats he accomplished in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तस्तदनादृत्य वाक्यमज्ञानमोहितः ।  
@@ -294,6 +341,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Partha, with a crescent-shaped arrow, cut off the head-gear of his foe. Of immeasurable soul, he also caused that head-gear to be borne along a great distance like the head of Jayadratha (after he had cut it off in the battle of Kurukshetra).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +367,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding this feat, all the Gandhara warriors became filled with wonder. That Arjuna voluntarily spared their king was well understood by them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा विस्मयं जग्मुर्गान्धाराः सर्व एव ते।  
@@ -334,6 +391,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The prince of the Gandharas then began to fly away from the field, accompanied by all his warriors who resembled a flock of frightened deer. The Gandharas, through fear, lost their senses and wandered over the field, unable to escape. Arjuna, with his broad-headed shafts, cut off the heads of many. Many there were who lost their arms in consequence of Arjuna's arrows, but so stupefied were they with fear that they were not aware of the loss of that limb. Verity, the Gandhara army was exceedingly afflicted with those large shafts which Partha sped from Gandiva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +443,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That army, which then consisted of frightened men and elephants and horses, which lost many warriors and animals, and which had been reduced to a rabble and put to rout, began to wander and wheel about the field repeatedly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्छ्रितांस्तु भुजान् केचिन्नाबुध्यन्त शरैर्हृतान्।  
@@ -406,6 +473,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Among those foes who were thus being slaughtered none could be seen standing in front of the Kuru hero famed for foremost of feats.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +505,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No one could be seen who was able to bear the prowess of Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभ्यदृश्यन्त वीरस्य केचिदग्रेऽग्र्यकर्मणः ।  
@@ -452,6 +529,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mother of the ruler of the Gandharas, filled with fear, and with all the aged ministers of state, came out of her city, bearing an excellent Arghya for Arjuna. She forbade her brave son of steady heart from fighting any longer, and gratified Jishnu who was never fatigued with toil. The puissant Vibhatsu worshipped her and became inclined to show kindness towards the Gandharas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +587,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Comforting the son of Sakuni, he said, 'Thou hast not, O mighty-armed hero, done what is agreeable to me by getting thy heart upon these measures of hostility.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां पूजयित्वा बीभत्सुः प्रसादमकरोत् प्रभुः।  
@@ -524,6 +611,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of heroes, thou art my brother, O sinless one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +637,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Recollecting my mother Gandhari, and for the sake of Dhritarashtra also, I have not taken thy life. It is for this, O king, that thou livest still. Many of thy followers, however, have been slain by me. Let not such a thing happen again.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धारीं मातरं स्मृत्वा धृतराष्ट्रकृतेन च।  
@@ -564,6 +661,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let hostilities cease. Let not thy understanding again go astray. Thou shouldst go to the Horse-sacrifice of our king which comes off on the day of full moon of the month of Chaitra.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "116 पिताकी आज्ञासे परशुराम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Akritavrana said, 'Jamadagni devoted himself to the study of the Veda and the practice of sacred penances, and became famous for his great austerities. Then he pursued a methodical course of study and obtained a mastery over the entire Veda.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वेदाध्ययने युक्तो जमदग्निर्महातपाः।  
@@ -62,6 +67,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, he paid a visit to Prasenajit and solicited the hand of Renuka in marriage. And this prayer was granted by the king. And the delight of Bhrigu's race having thus obtained Renuka for his wife, took his residence with her in a hermitage, and began to practice penances, being assisted by her. And four boys were born of her, with Rama for the fifth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +119,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And although the youngest, Rama was superior to all in merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः कुमाराश्चत्वारो जज्ञिरे रामपञ्चमाः।  
@@ -128,6 +143,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Now once upon a time, when her sons had gone out for the purpose of gathering fruits, Renuka who had a pure and austere life, went out to bathe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +170,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, while returning home, she happened to cast her glance towards the king of Martikavata, known by the name of Chitraratha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +202,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king was in the water with his wives, and wearing on his breast a lotus wreath, was engaged in sport. And beholding his magnificent form, Renuka was inspired with desire. And this unlawful desire she could not control, but became polluted within the water, and came back to the hermitage frightened at heart. Her husband readily perceived what state she was in.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +239,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And mighty and powerful and of a wrathful turn of mind, when he beheld that she had been giddy and that the lustre of chastity had abandoned her, he reproached her by crying out 'Fie!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तां दृष्ट्‌वा च्युतां धैर्याद् ब्राह्म्या लक्ष्म्या विवर्जिताम्।  
@@ -234,6 +269,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At that very moment came in the eldest of Jamadagni's sons, Rumanvan; and then, Sushena, and then, Vasu, and likewise, Viswavasu. And the mighty saint directed them all one by one to put an end to the life of their mother. They, however, were quite confounded and lost heart. And they could not utter a single word.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +315,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then he in ire cursed them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शशाप तान् क्रोधात् ते शप्ताश्चेतनां जहुः।  
@@ -295,6 +340,13 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on being cursed they lost their sense and suddenly became like inanimate objects, and comparable in conduct to beasts and birds. And then Rama, the slayer of hostile heroes, came to the hermitage, last of all. Him the mighty-armed Jamadagni, of great austerities, addressed, saying, 'Kill this wicked mother of thine, without compunction, O my son.' Thereupon Rama immediately took up an axe and therewith severed his mother's head. Then, O great king, the wrath of Jamadagni of mighty soul, was at once appeased; and well-pleased, he spake the following words, 'Thou hast, my boy, performed at my bidding this difficult task, being versed in virtue. Therefore, whatsoever wishes there may be in thy heart, I am ready to grant them all.
+
+Do thou ask me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रामोऽभ्ययात् पश्चादाश्रमं परवीरहा।  
@@ -314,6 +366,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon Rama solicited that his mother might be restored to life, and that he might not be haunted by the remembrance of this cruel deed and that he might not be affected by any sin, and that his brothers might recover their former state, and that he might be unrivalled on the field of battle, and that he might obtain long life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +416,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata's son, Jamadagni, whose penances were the most rigid, granted all those desires of his son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममेदं वचनात् तात कृतं ते कर्म दुष्करम्।  
@@ -382,6 +444,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once, however, O lord, when his sons had gone out as before, the valourous son of Kartavirya, the lord of the country near the shore of the sea, came up to the hermitage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +502,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when he arrived at that hermitage, the wife of the saint received him hospitably. He, however, intoxicated with a warrior's pride, was not at all pleased with the reception accorded to him, and by force and in defiance of all resistance, seized and carried off from that hermitage the chief of the cows whose milk supplied the sacred butter, not heeding the loud lowing of the cow. And he wantonly pulled down the large trees of the wood. When Rama came home, his father himself told him all that had happened. Then when Rama saw how the cow was lowing for its calf, resentment arose in his heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगताय च रामाय तदाचष्ट पिता स्वयम्।  
@@ -456,6 +528,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he rushed towards Kartavirya's son, whose last moments had drawn nigh.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +564,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the descendant of Bhrigu, the exterminator of hostile heroes, put forth his valour on the field of battle, and with sharpened arrows with flattened tips, which were shot from a beautiful bow, cut down Arjuna's arms, which numbered a thousand, and were massive like (wooden) bolts for barring the door. He, already touched by the hand of death, was overpowered by Rama, his foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिभूतः स रामेण संयुक्तः कालधर्मणा।  
@@ -512,6 +594,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the kinsmen of Arjuna, their wrath excited against Rama, rushed at Jamadagni in his hermitage, while Rama was away. And they slew him there; for although his strength was great, yet being at the time engaged in penances, he would not fight. And while thus attacked by his foes, he repeatedly shouted the name of Rama in a helpless and piteous way.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमस्थं विना रामं जमदग्निमुपाद्रवन्।  
@@ -536,6 +623,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Yudhishthira, the sons of Kartavirya shot Jamadagni, with their arrows, and having thus chastised their foe, went their way. And when they had gone away, and when Jamadagni had breathed his last, Rama, the delight of Bhrigu's race, returned to the hermitage, bearing in his arms, fuel for religious rites. And the hero beheld his father who had been put to death. And grieved exceedingly he began to bewail the unworthy fate that had laid his father low."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

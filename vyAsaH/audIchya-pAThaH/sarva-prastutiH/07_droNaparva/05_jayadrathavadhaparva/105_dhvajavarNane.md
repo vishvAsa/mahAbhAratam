@@ -29,6 +29,13 @@ title_full = "105 अर्जुन तथा कौरव महारथि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra, said, 'Describe to me, O Sanjaya, the diverse kinds of standards resplendent with great beauty, of both the Partha and our warriors (in that battle).'
+
+"Sanjaya said, 'Hear, O king, of the diverse kinds of standards of those high-souled warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्वजान् बहुविधाकारान् भ्राजमानानति श्रिया।  
@@ -83,6 +90,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen to me as I describe their forms and names.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +216,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O king, upon the cars of those foremost of car-warriors were seen diverse kinds of standards that shone like blazing flames of fire. Made of gold, or decked with gold, or adorned with strings of gold and each looking like the golden mountain (Meru), diverse kinds of standards were there that were highly beautiful. And those standards of the warriors had attached all around them excellent banners. Indeed, having banners of diverse hues attached to them all around, those standards looked exceedingly beautiful. Those banners, again, moved by the wind, looked like fair ladies dancing in the midst of a sporting arena. Endued with the splendour of the rainbow, those banners, O bull of Bharata's race, of those car-warriors, floating in the breeze, highly adorned their cars. The standard, bearing the sign of the ape of fierce face and tail, like that of the lion, belonging to Dhananjaya, seemed to inspire fear in that battle. That standard, O king of the wielder of Gandiva, bearing that foremost of apes, and adorned with many banners, frightened the Kuru host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहलाङ्‌गूलमुग्रास्यं ध्वजं वानरलक्षणम् ॥ ८ ॥  
@@ -255,6 +272,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, the lion-tail standard-top of Drona's son, O Bharata, we saw, was endued with the effulgence of the rising sun Decked with gold, floating in the breeze, possessed of the splendour of the rainbow, the standard mark of Drona's son appeared on high, inspiring the foremost of Kuru warriors with joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +335,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The standard of Adhiratha's son bore the mark of an elephant-rope made of gold. It seemed, O king, in battle to fill the whole welkin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हस्तिकक्ष्या पुनर्हैमी बभूवाधिरथेर्ध्वजः ॥ १२ ॥  
@@ -338,6 +365,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The banner, adorned with gold and garlands, attached to the standard of Karna in battle, shaken by the wind, seemed to dance upon his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +404,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The preceptor of the Pandavas, that Brahmana, given to ascetic penances, viz., Kripa the son of Gotama, had for his mark an excellent bovine bull. That high-souled one, O king, with that bovine bull, looked as resplendent, as the Destroyer of the three cities looks resplendent with his bull.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्यस्य तु पाण्डूनां ब्राह्मणस्य तपस्विनः ॥ १४ ॥  
@@ -402,6 +439,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vrishasena has a peacock made of gold and adorned with jewels and gems.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयूरो वृषसेनस्य काञ्चनो मणिरत्नवान् ॥ १६ ॥  
@@ -427,6 +469,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it stood on his standard, as if in the act of crowing, and always adorned the wan of the army. With that peacock, the car of the high-souled Vrishasena shone, like the car, O king, of Skanda (the celestial generalissimo) shining 'with his peacock unrivalled and beautiful ploughshare made of gold and looking like flame of fire. That ploughshare, O sire, looked resplendent on his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +505,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Salya, the ruler of the Madras, we saw, had on his standard-top an image like the presiding goddess of corn, endued with beauty and producing every seed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -511,6 +563,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A silver boar adorned the standard-top of the ruler of the Sindhus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वराहः सिन्धुराजस्य राजतोऽभिविराजते ॥ २० ॥  
@@ -536,6 +593,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Decked with golden chains, it was of the splendour of a white crystal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +630,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With that silver mark on his barrier, the ruler of the Sindhus looked as resplendent, as Surya in days of yore in the battle between the celestials and the Asuras. The standard of Somadatta's son, devoted to sacrifices, bore the sign of the sacrificial stake. It was seen to shine like the sun or the moon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौमदत्तेः पुनर्यूपो यज्ञशीलस्य धीमतः ॥ २२ ॥  
@@ -593,6 +660,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That sacrificial stake made of gold, O king of Somadatta's son, looked resplendent like the tall stake erected in the foremost of sacrifices called the Rajasuya. The standard of Salya, O monarch, bearing a huge silver-elephant was adorned, on all sides, with peacocks made of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +692,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The standard, O bull of Bharata's race, adorned thy troops like the huge white elephant adorning the host of the celestial king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +727,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the standard decked with gold, of king Duryodhana, was an elephant adorned with gems. Tinkling with the sound of a hundred bells, O king, that standard stood upon the excellent car of that hero.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा श्वेतो महानागो देवराजचमूं तथा।  
@@ -670,6 +752,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, thy son, that bull among the Kurus, looked resplendent, O monarch, with that tall standard in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -698,6 +785,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These nine excellent standards stood erect among thy divisions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नवैते तव वाहिन्यामुच्छ्रिताः परमध्वजाः ॥ २८ ॥  
@@ -724,6 +816,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The tenth standard seen there was of Arjuna, decked with that huge ape. And with that standard Arjuna looked highly resplendent, like Himavat with a blazing fire (on its top).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशमस्त्वर्जुनस्यासीदेक एव महाकपिः ॥ २९ ॥  
@@ -749,6 +846,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then many mighty car-warriors, all chastisers of foes, quickly took up their beautiful, bright and large bows for the sake of (resisting) Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -781,6 +883,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, Partha also, that achiever of celestial feats, took up his foe-destroying bow Gandiva, in consequence, O king, of thy evil policy. Many royal warriors, O king, were then slain in that battle owing to thy fault.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव धनुरायच्छत् पार्थः शत्रुविनाशनः ॥ ३१ ॥  
@@ -807,6 +914,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rulers of men came from different realms invited (by thy sons). And with them perished many steeds and many elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तवापराधाद् राजानो निहता बहुशो युधि ॥ ३२ ॥  
@@ -832,6 +944,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those mighty car-warriors headed by Duryodhana (on one side) and that bull amongst the Pandavas on the other, uttered loud roars and began the encounter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +1007,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the feat that Kunti's son, having Krishna for his charioteer, achieved there, was highly wonderful, inasmuch as, alone, he encountered fearlessly all those warriors united together. And that mighty-armed hero looked resplendent as he stretched his bow Gandiva, desirous of vanquishing all those tigers among men for slaying the ruler of the Sindhus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोभत महाबाहुर्गाण्डीवं विक्षिपन् धनुः ॥ ३५ ॥  
@@ -915,6 +1037,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With his shafts shot in thousands, that tiger among men, viz., Arjuna, that scorcher of foes, made all those warriors invisible (by means of his arrowy showers).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -942,6 +1069,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On their side, those tigers among men, those mighty car-warriors, also made Partha invisible by means of their clouds of shafts shot from all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तेऽपि नरव्याघ्राः पार्थं सर्वे महारथाः ॥ ३७ ॥  
@@ -967,6 +1099,11 @@ _संजयने कहा—_ राजन्! उन महामनस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Arjuna, that bull of Kuru's race covered by those lions among men with their shafts, loud was the uproar made by thy troops.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

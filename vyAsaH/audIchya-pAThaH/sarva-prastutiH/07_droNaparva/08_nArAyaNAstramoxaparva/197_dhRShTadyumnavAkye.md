@@ -100,6 +100,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wedded as thou art to duties of a Kshatriya, thou hast quietly borne these. Remembering all those acts of unrighteousness, I came here with thee for avenging myself of them. (When, however, I see that thou art so indifferent, why), I myself will slay those low wretches that despoiled us of our kingdom. Thou hadst formerly said these words, viz., Addressing ourselves to battle, we will exert to the utmost extent of our abilities. Today, however, thou reproachest us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षतत्राता क्षताज्जीवन् क्षन्ता स्त्रीष्वपि साधुषु।  
@@ -119,6 +124,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou now seekest, virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +169,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those words, therefore, that thou saidst formerly were untrue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +222,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We are already afflicted with fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +278,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou cuttest, however, the very core of our hearts with these thy words, O crusher of foes, like one pouring acid upon the sores of wounded men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमधर्ममपाकृष्टं स्मृत्वाद्य सहितस्त्वया ।  
@@ -297,6 +322,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Afflicted with thy wordy darts, my heart is breaking.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +374,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art virtuous, but thou dost not know in what righteousness truly consists, since thou applaudest neither thyself nor us, though all of us are worthy of applause.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्ममेनं विपुलं धार्मिकः सन् न बुद्‌ध्यसे।  
@@ -370,6 +405,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Kesava himself is here, praisest thou the son of Drona, a warrior that does not come up to even a sixteenth part of thyself, O Dhanajaya, confessing thy own faults, why dost thou not feel shame? I can rend asunder this earth in rage, or split the very mountains in whirling that terrible and heavy mace of mine, decked with gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवे स्थिते चापि द्रोणपुत्रं प्रशंससि।  
@@ -391,6 +431,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the tempest, I can break down gigantic trees looking like hills.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +466,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I can, with my arrows, rout the united celestials with Indra at their head, together with all the Rakshasas, O Partha, and the Asuras, the Uragas and human beings. Knowing me, thy brother, to be such, O bull among men, it behoveth thee not, O thou of immeasurable prowess, to entertain any fear about Drona's son. Or, O Vibhatsu, stand thou here, with all these bulls amongst men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +512,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alone and unsupported, I shall, armed with my mace, vanquish this one in great battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा तिष्ठ बीभत्सो सह सर्वैः सहोदरैः।  
@@ -481,6 +536,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After Bhima had ended, the son of the Panchala king, addressing Partha, said these words, like Hiranyakasipu (the leader of the Daityas) unto the enraged and roaring Vishnu, 'O Vibhatsu, the sages have ordained these to be the duties of Brahmanas, viz., assisting at sacrifices, teaching, giving away, performance of sacrifices, receiving of gifts, and study as the sixth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +570,13 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To which of these six was that Drona devoted who has been stain by me? Fallen off from the duties of his own order and practising those of the Kshatriya order, that achiever of wicked deeds used to stay us by means of superhuman weapons.
+
+Professing himself to be a Brahmana, he was in the habit of using irresistible illusion. By an illusion itself hath he been slain today. O Partha, what is there that is improper in this? Drona having been thus punished by me, if his son, from rage, uttereth loud roars, what do you lose by that? I do not think it at all wonderful that Drona's son, urging the Kauravas to battle, will cause them to be slain, unable to protect them himself. Thou art acquainted with morality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +628,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why then dost thou say that I am a slayer of my preceptor?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तथा मया शस्ते यदि द्रौणायनी रुषा।  
@@ -601,6 +673,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was for this that I was born as a son to the king of the Panchalas, having sprung from the (sacrificial) fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च मां धार्मिको भूत्वा ब्रवीषि गुरुघातिनम्।  
@@ -621,6 +698,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How, O Dhananjaya, you call him a Brahmana or Kshatriya, with whom, while engaged in battle, all acts, proper and improper, were the same? O foremost of men, why should not he be slain, by any means in our power, who, deprived of his senses in wrath, used to slay with the Brahma weapons even those that were unacquainted with weapons?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य कार्यमकार्यं वा युध्यतः स्यात् समं रणे।  
@@ -640,6 +722,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that is unrighteous is said by those that are righteous to be equal to poison.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -667,6 +754,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowing this, O thou that art well versed with the truths of morality, why dost thou, O Arjuna, reproach me? That cruel car-warrior was seized and slain by me. I have done nothing that is worthy of reproach.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधर्मिणं धर्मविद्भिः प्रोक्तं तेषां विषोपमम्।  
@@ -687,6 +779,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why then, O Vibhatsu, dost thou not congratulate me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृशंसः स मयाऽऽक्रम्य रथ एव निपातितः।  
@@ -706,6 +803,13 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Partha, I have cut off that terrible head, like unto the blazing sun or virulent poison or the all-destroying Yuga fire, of Drona.
+
+Why then dost thou not applaud an act that is worthy of applause? He had slain in battle only my kinsmen and not those of any one else.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -733,6 +837,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I say that having only cut off his head, the fever of my heart hath not abated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽसौ ममैव नान्यस्य बान्धवान्‌ युधि जघ्निवान्।  
@@ -752,6 +861,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The very core of my heart is being pierced for my not having thrown that head within the dominion of the Nishadas, like that of Jayadratha!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +893,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been heard, O Arjuna, that one incurreth sin by not slaying his foes. Even this is the duty of a Kshatriya, viz., to slay or be slain. Drona was my foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथावधश्च शत्रूणामधर्मः श्रूयतेऽर्जुन ।  
@@ -798,6 +917,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He hath been righteously slain by me in battle, O son of Pandu, even as thou hast slain the brave Bhagadatta, thy friend. Having slain thy grandsire in battle, thou regardest that act to be righteous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -819,6 +943,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why then shouldst thou regard it unrighteous in me for my having slain my wretched foe?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहं रणे हत्वा मन्यसे धर्ममात्मनः।  
@@ -839,6 +968,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of our relationship, O Partha, I cannot raise my head in thy presence and am like a prostrate elephant with a ladder against his body (for helping puny creatures to get on his back). It, therefore, behoveth thee not to reproach me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्बन्धावनतं पार्थ न मां त्वं वक्तुमर्हसि।  
@@ -858,6 +992,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I forgive all the faults of thy speech, O Arjuna, for the sake of Draupadi and Draupadi's children and not for any other reason. It is well known that my hostility with the preceptor has descended from sire to son. All persons in this world know it. Ye sons of Pandu, are ye not acquainted with it? The eldest son of Pandu hath not been untruthful in speech. I myself, O Arjuna, am not sinful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -898,6 +1037,13 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wretched Drona was a hater of his disciples.
+
+Fight now. Victory will be thine.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

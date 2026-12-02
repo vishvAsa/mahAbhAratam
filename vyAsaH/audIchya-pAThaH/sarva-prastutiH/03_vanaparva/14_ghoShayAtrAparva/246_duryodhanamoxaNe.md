@@ -31,6 +31,11 @@ title_full = "246 चित्रसेन, अर्जुन तथा यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Then that mighty bowman of blazing splendour, Arjuna, smilingly said unto Chitrasena in the midst of the Gandharva host, 'What purpose dost thou serve, O hero, in punishing the Kauravas? O, why also hath Suyodhana with his wives been thus punished?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनश्चित्रसेनं प्रहसन्निदमब्रवीत् ।  
@@ -67,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Chitrasena replied, 'O Dhananjaya, without stirring from my own abode I became acquainted with the purpose of the wicked Duryodhana and the wretched Karna in coming hither. The purpose was even this,--knowing that ye are exiles in the forest and suffering great afflictions as if ye had none to take care of you, himself in prosperity, this wretch entertained the desire of beholding you plunged in adversity and misfortune. They came hither for mocking you and the illustrious daughter of Drupada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितोऽयमभिप्रायस्तत्रस्थेन दुरात्मनः ।  
@@ -97,6 +107,11 @@ _चित्रसेनने कहा—_ धनंजय! देवरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The lord of the celestials also, having ascertained this purpose of theirs, told me, 'Go thou and bring Duryodhana hither in chains along with his counsellors. Dhananjaya also with his brother should always be protected by thee in battle, for he is thy dear friend and disciple.' At these words of the lord of the celestials I came hither speedily. This wicked prince hath also been put in chains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छ दुर्योधनं बद्‌ध्वा सहामात्यमिहानय।  
@@ -124,6 +139,11 @@ _चित्रसेनने कहा—_ धनंजय! देवरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will now proceed to the region of the celestials, whither I will lead this wicked wight at the command of the slayer of Paka!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +179,13 @@ _चित्रसेनने कहा—_ धनंजय! देवरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna answered, saying, 'O Chitrasena, if thou wishest to do what is agreeable to me, set Suyodhana free, at the command of king Yudhishthira the just, for he is our brother!'
+
+Chitrasena said, "This sinful wretch is always full of vanity. He deserveth not to be set free.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृज्यतां चित्रसेन भ्रातास्माकं सुयोधनः।  
@@ -184,6 +211,11 @@ _अर्जुन बोले—_ चित्रसेन! दुर्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Dhananjaya, he hath deceived and wronged both king Yudhishthira the just and Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापोऽयं नित्यसंतुष्टो न विमोक्षणमर्हति।  
@@ -208,6 +240,11 @@ _चित्रसेनने कहा—_ धनंजय! यह पाप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira the son of Kunti as yet knoweth not the purpose on which the wretch came hither.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +276,11 @@ _चित्रसेनने कहा—_ धनंजय! यह पाप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the king, therefore, do what he desires after knowing everything!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सर्व एव राजानमभिजग्मुर्युधिष्ठिरम्।  
@@ -259,6 +301,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "After this, all of them went to king Yudhishthira the just. And going unto the king, they represented unto him everything about Duryodhana's conduct. And Ajatasatru, hearing everything that the Gandharvas had said, liberated all the Kauravas and applauded the Gandharvas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजातशत्रुस्तच्छ्रुत्वा गन्धर्वस्य वचस्तदा ।  
@@ -278,6 +325,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king said, 'Fortunate it is for us that though gifted with great strength, ye did not yet slay the wicked son of Dhritarashtra along with all counsellors and relatives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +396,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This, O sir, hath been an act of great kindness done to me by the Gandharvas. The honour also of my family is saved by liberating this wicked wight. I am glad at seeing you all. Command me what I am to do for you. And having obtained all you wish, return ye soon whence ye came!'
+
+"Thus addressed by the intelligent son of Pandu, the Gandharvas became well-pleased and went away with the Apsaras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातास्तु गन्धर्वाः पाण्डुपुत्रेण धीमता।  
@@ -365,6 +424,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the lord of the celestials then, coming to that spot, revived those Gandharvas that had been slain in the encounter with the Kurus, by sprinkling the celestial Amrita over them. And the Pandavas also, having liberated their relatives along with the ladies of the royal household, and having achieved that difficult feat (the defeat of the Gandharvas host) became well-pleased.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +460,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those illustrious and mighty warriors worshipped by the Kurus along with their sons and wives, blazed forth in splendour like flaming fires in the sacrificial compound.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातींस्तानवमुच्याथ राजदारांश्च सर्वशः ।  
@@ -418,6 +487,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Yudhishthira then addressing the liberated Duryodhana in the midst of his brothers, from affection, told him these words: 'O child, never again do such a rash act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनं मुक्तं भ्रातृभिः सहितस्तदा।  
@@ -437,6 +511,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, a rash wight never cometh by happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +541,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of the Kuru race, pleased be thou with all thy brothers. Go back to thy capital as pleaseth thee, without yielding thyself to despondency or cheerlessness!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +584,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Thus dismissed by the son of Pandu, king Duryodhana then saluted king Yudhishthira the just and overwhelmed with shame, and his heart rent in twain, mechanically set out for his capital, like one destitute of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवेनाभ्यनुज्ञातो राजा दुर्योधनस्तदा ।  
@@ -529,6 +618,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after the Kaurava prince had departed, the brave Yudhishthira, the son of Kunti, along with his brothers, was worshipped by the Brahmanas, and surrounded by those Brahmanas endued with the wealth of asceticism, like Sakra himself by the celestials, he began to pass his days happily in the woods of Dwaita."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

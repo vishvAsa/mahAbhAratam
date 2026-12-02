@@ -79,6 +79,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana said, 'The son of Pritha are all as other men, and are, in fact, of earthly birth as other men. Why then dost thou think that they are sure to win victory? Both ourselves and they are equal in energy, in prowess, in age, in intelligence, in knowledge of the scriptures, in weapons, in the art of war, in lightness of hand, and in skill. All of us are of the of same species, all being men by birth. How then, O grandsire, dost thou know that victory will be theirs?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रेण योधयुग्या च शीघ्रत्वे कौशले तथा।  
@@ -111,6 +116,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not seek the accomplishment of my aims by relying upon thee, or Drona, or Kripa or Valhika, or upon the other kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामह विजानीषे पार्थेषु विजयं कथम्।  
@@ -138,6 +148,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Myself, and Karna, the son of Vikartana, and my brother Dussasana, will slay in battle the five sons of Pandu by sharpened arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं वैकर्तनः कर्णो भ्राता दुःशासनश्च मे ॥ ५ ॥  
@@ -163,6 +178,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then shall we, O king, gratify Brahmanas by performing great sacrifices of diverse kinds, with abundant Dakshinas, and by gifts of kine and horses and wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +211,13 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When my troops will drag by the aid of their mighty arms the Pandavas in battle, like hunters dragging a herd of deer by a net, or whirlpools drawing a crewless boat, then the sons of Pandu, beholding us their foe, supported by crowds and cars and elephants, will give up their pride, and not they alone but Kesava also.' Hearing this, Vidura said, 'Venerable persons of infallible knowledge say that in this world self-restraint is highly beneficial. In the case of Brahmana especially, it is his duty.
+
+He whose self-restraint followeth charity, asceticism, knowledge, and study of the Vedas, always winneth success, forgiveness, and the fruit of his gifts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +285,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Self-restraint enhanceth energy, and is an excellent and holy attribute.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य दानं क्षमा सिद्धिर्यथावदुपपद्यते।  
@@ -282,6 +314,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Freed from sin and his energy increased by Self-restraint, one acquireth even Brahma through it. People are always afraid of those that are without self-restraint, as if the latter were very Rakshasas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +345,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it is for keeping these under check that the self-Existent created the Kshatriyas. It hath been said that Self-restraint is an excellent vow for all the four modes of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रव्याद्भ्य इव भूतानामदान्तेभ्यः सदा भयम्।  
@@ -327,6 +369,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I regard those attributes as its indications which woe their origin to self-restraint, Those indications are forgiveness, firmness of mind, abstention from injury, an equal regard for all things, truthfulness of speech, simplicity, control over the senses, patience, gentleness of speech, modesty, steadiness, liberality, mildness, contentment, and faith, he that hath self-restraint casteth off Just, avarice, pride, wrath, sleep, boastfulness, self-esteem, malice, and sorrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +438,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Purity and absence of crookedness and fraud, are the distinctive marks of a man of self-restraint. He that is not covetous, that is satisfied with a little, that regardeth not objects provoking lust, and that is as grave as the ocean, is known as a man of self-restraint.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामो लोभश्च दर्पश्च मन्युर्निद्रा विकत्थनम्।  
@@ -423,6 +475,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that is well-behaved, of good disposition and contented soul, that knoweth his own self is possessed of wisdom, winneth great regard here and attaineth to a blissful state hereafter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +531,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of mature wisdom, he that hath no fear of other creatures and whom other creatures fear not, is said to be the foremost of men. Seeking the good of all, he is a universal friend, and no one is made unhappy by him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभयं यस्य भूतेभ्यः सर्वेषामभयं यतः।  
@@ -513,6 +575,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with gravity, like that of the ocean and enjoying contentment in consequence of his wisdom, such a man is always calm and cheerful. Regulating their conduct according to the acts practised by the righteous olden times and before their eyes, they that are self-restrained, being devoted to peace, rejoice in this world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +637,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, abandoning Action, because contented in consequence of Knowledge, such a person, with his senses under control moveth quickly in this world, waiting for the inevitable hour and absorption into Brahma. And as the track of feathery creatures in the sky is incapable of being perceived, so the path of the sage enjoying contentment in consequence of Knowledge is not visible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकुनीनामिवाकाशे पदं नैवोपलभ्यते ।  
@@ -594,6 +666,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Abandoning, the world he that betaketh himself, in pursuit of emancipation, to the Sannyasa mode of life, hath bright and eternal regions assigned to him in heaven.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

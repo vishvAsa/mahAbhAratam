@@ -49,6 +49,11 @@ title = "08 न हि"
 
 2.6 - 2.8 If you say, 'After beginning the war, if we withdraw from the battle, the sons of Dhrtarastra will slay us all forcibly', be it so. I think that even to be killed by them, who do not know the difference between righteousness and unrighteousness, is better for us than gaining unrighteous victory by killing them. After saying so, Arjuna surrendered himself at the feet of the Lord, overcome with dejection, saying. 'Teach me, your disciple, who has taken refuge in you, what is good for me.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Though I obtain unrivalled sway over this prosperous earth, though I obtain even sovereignty over the Suras,footnote{Or Devas, the celestials.} I do yet indeed fail to see that which could assuage my sense-witheringfootnote{Meaning affliction or grief which deprives one of his faculties.} affliction.'
+</details>
 </details>
 
 </div>
@@ -136,6 +141,7 @@ starts from 2.10.
 एतेनेहामुत्रभोगविरागोऽधिकारिविशेषणत्वेन दर्शितः।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 यदि तव[^१_३१] युद्धकरणमेव श्रेय इति मतम् , तर्हि शोकसंविग्नमानसस्य मम युद्धकरणं न संभवति। तस्मात् तावत् त्वं मम शोकनाशोपायं ब्रूहीति प्रार्थयते— न हीति। ममेन्द्रियाणामुच्छोषणं शोकं यदपनुद्यात् तन्नैव प्रपश्यामि। ननु जये लब्धे सति राज्येन शोको नश्येदित्यत आह— भूमाविति। भूमौ असपत्नं निष्कण्टकम् ऋद्धं समृद्धिमद् राज्यमवाप्य, सुराणामाधिपत्यं देवेन्द्रपदमप्यवाप्य, नाहमिमं शोकं तरेयमिति वाक् यशेषः। तस्मान्न राज्यप्राप्त्याशा मम शोकनाशकारिणी भवेदेवेति भावः[^२_३१]॥८॥
@@ -145,6 +151,22 @@ starts from 2.10.
 [^२_३१]: एतेनेहामुत्रार्थभोगविरागोऽधिकारिविशेषणत्वेन दर्शितः। 
 
 [[३१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I do not indeed see what can dispel the grief which burns up my senses, even after attaining unrivalled and prosperous dominion on earth or even lordship over gods.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नहीति । इन्द्रियाणां देहेन्द्रियमनोबुद्धीनामुच्छोषणमत्यन्तसंतापकं मम शोकं यदपनुद्याद्द्रव्यगुणकर्मणां मध्ये विशिष्टं यत्प्राप्तं सन्मामकं दुःखं निवर्तयेत्तदहं न प्रपश्यामि तादृशं न किंचिज्जानामि ज्ञातं चेत्कुतोऽयं शोक इति । हिस्तदज्ञानप्रसिद्धिद्योतनार्थः । शत्रून् जित्वा राज्यं प्राप्य शोकस्त्यक्तुं शक्यते विशिष्टपदार्थभोगेनेत्यत आह— अवाप्येति । भूमावसपत्नं निःशात्रवं समृद्धं समग्रं राज्यं सार्वभौमत्वमवाप्य प्राप्य वा । सुराणामाधिपत्यमिन्द्रत्वं ब्रह्मत्वं वाथ प्राप्याहं शोकं त्यक्तुं न शक्नुयाम् । सार्वभौमत्वेन्द्रत्वब्रह्मत्वादीनां जन्यत्वेन ध्वंसप्रतियोगित्वान्नद्दतः शॉकनिवृत्तिर्न संभवति, प्रकृतेऽपि स्वजनध्वंसहेतुकत्वाच्छोकस्य । अतो विवेकवतो विषयप्राप्तिस्तद्भोगश्च न शोकनिवर्तको भवति । यतः शोकं निःशेषं त्यक्ष्यामि तं धर्मं ममोपदिशेति सर्वभोगविरतया तीव्रमुमुक्षया च भगवन्तं प्रार्थितवानर्जुनः शाधि मामिति । एतेनात्यन्तिकसंसारदुःखनिवृत्तिकारणं न भवति ब्रह्मविष्ण्वादिपदलाभः किंतु दुःखायैव विनैव ब्रह्मज्ञानं, तच्च गुरूपदेशं विना न सिध्यति ऽआचार्यवान् पुरुषो वेदऽ इति श्रवणादतस्तदर्थिना गुरूपसत्तिः कर्तव्येति सूचितम् । ऽशिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम्ऽ इति एवमर्जुनस्य वृत्तं धृतराष्ट्रं प्रति ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न हीति । भूमावसपत्नं शत्रुवर्जितं निष्कण्टकम् ऋद्धं समृद्धम्, प्रजारक्षणशिक्षणहेतुं राज्यं सुराणामाधिपत्यमिन्द्रत्वं ब्रह्मत्वं वा ऽवाप्यापि ममेन्द्रियाणामुच्छोषणं यच्छोकमविवेकजं मनस्तापमपनुद्यात् अपनयेत् , तच्छोकनिवृत्तिसाधनं न हि प्रपश्यामि । यत एवमतः त्वमेव मच्छोकाग्निं प्रत्यगभिन्नत्वत्प्रबोधामृतवर्षेण शमनं कुर्वित्यर्थः । ऽतरति शोकमात्मवित्ऽ इति श्रुतेः ।  
+एवमर्जुनेन भगवन्तं प्रति विज्ञापितमिति संजय उवाच —
 </details>
 </details>
 
@@ -164,6 +186,11 @@ starts from 2.11.
 ॥2.8॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Indeed I see not what could drive away the grief that withers my senses, even if I should on earth obtain the richest kingdom without any rivals, or even the lordship over the gods.
+</details>
 </details>
 
 </div>
@@ -173,14 +200,29 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.7 2.10॥ कार्पण्येत्यादि। सेनयोरुभयोर्मध्ये इत्यादिनेदं सूचयति संशयाविष्टोऽर्जुनो नैकपक्षेण  
-  
-( नोऽनेक ) युद्धान्निवृत्तः यत एवमाह स्म शाधि मा त्वां +++(S omits त्वाम्)+++ प्रपन्नम् इति। अतः उभयोरपि ज्ञानाज्ञानयोर्मध्यगः श्रीभगवतानुशिष्यते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.8 See Comment under 2.10
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+न तं प्रपश्यामि ममापनुद्यात्  
+यः शोकमुच्छोषणमिन्द्रियाणाम् ।  
+अवाप्य भूमावसपतमृद्धं  
+राज्यं सुराणामपि चाधिपत्यम् ॥ ८ ॥
+
+यस्मात् तम् अहं कंचित् त्वां वर्जयित्वा न तर्कयामि, यो मम  
+शोकं शोचनमपसारयेत् । कीदृशम् । इन्द्रियाणां  
+बाह्याभ्यन्तराणां करणानाम् उच्छोषणं सन्तापकम् । किं कृत्वा  
+। निर्विपक्षं स्फीतं भूपालाधिपत्यं लब्ध्वा अपि । अथवा  
+अत्यल्पमिदमुच्यते, देवानामपि ऐश्वर्यमधिगम्य मम  
+कार्पण्यदोषोपहतस्वभावस्य शोचनमेव स्यात्, अतो मां शाधि, इति ।  
+एवं शोचनक्रियापेक्षमवाप्तिक्रियायाः पौर्वकाल्यमवसेयम्, नतु  
+अपनोदनक्रियापेक्षम्;
 </details>
 </details>
 
@@ -258,6 +300,22 @@ that; शोकम् grief; उच्छोषणम् drying up; इन्द
 अवाप्य having obtained; भूमौ on the earth; असपत्नम् unrivalled; ऋद्धम्
 prosperous; राज्यम् dominion; सुराणाम् over the gods; अपि even; च and;
 आधिपत्यम् lordship.No commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I do not indeed see that which would remove this grief of mine that is utterly drying up my senses, even if I were to attain in this world a kingdom without rivals and prosperous, and even lordship over the gods.
+</details>
+
+<details><summary>Telang</summary>
+
+For I do not perceive what is to dispel that grief which will dry up my organs after I shall have obtained a prosperous kingdom on earth without a foe, or even the sovereignty of the gods. [^telang_2_p3_n1] [^telang_2_p3_n2] [^telang_2_p3_n3]
+
+[^telang_2_p3_n1]: The commentators say that 'heart' here signifies the dispositions which are stated in chapter XVIII infra, p. 126. The feeling. of 'helplessness' is incompatible with what is there stated as the proper disposition for a Kshatriya.
+
+[^telang_2_p3_n2]: I. e. by the heat of vexation; the meaning is, 'which will cause constant vexation of spirit.'
+
+[^telang_2_p3_n3]: I. e. if the means employed are the sinful acts referred to.
 </details>
 </details>
 

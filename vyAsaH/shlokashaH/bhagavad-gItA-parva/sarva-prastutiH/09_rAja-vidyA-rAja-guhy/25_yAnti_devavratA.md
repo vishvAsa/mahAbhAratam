@@ -45,6 +45,11 @@ title = "25 यान्ति देवव्रता"
 
 9.25 The term 'Vrata' in the text denotes will, intention or motive. Those who intend to worship gods, like Indra and others with the resolution, 'Let us worship Indra and other gods by ceremonies like the new moon and full moon sacrifices' - such worshippers go to Indra and other gods. Those who intend worshipping manes, resolving 'Let us worship the manes through sacrifices,' - such worshippers go to the manes or others resolving - 'Let us worship the Yaksas, Raksasas,' Pisacas and other evil spirits' - they go to them. But those who, with the same rites of worship, worship Me with the intention, 'Let us worship Lord Vasudeva, the Supreme Self, whose body is constituted of gods, the manes and the evil spirits' - they are My worshippers and they reach Me only. Those who intend worshipping gods etc., attain gods etc. After sharing limited enjoyment with them, they are destroyed with them when the time comes for their destruction. But My worshippers attain Me, who has no beginning or end, who is omniscient, whose will is unfailingly effective, who is a great ocean of innumerable auspicious attributes of unlimited excellence and whose bliss too is of limitless excellence. They do not return to Samsara. Such is the meaning. Sri Krsna continues to say, 'There is also another distinguishing characteristic of My worshippers.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'To the Devasfootnote{Celestial beings.} go the devotees of the Devas'; to the Pitṛisfootnote{The Manes or the Lords of ancestors next to the Rishis (vide Manu III-194 to 201).} go the devotees of the Pitṛis ; to the Bhūtas go the worshippers of the Bhūtas, and My worshippers indeed to Myself (go).'footnote{Vide Bhāg : III-32 to 35.}
+</details>
 </details>
 
 </div>
@@ -149,6 +154,7 @@ How;
 देवतान्तरमाराध्यान्तवत्फलं यान्तीत्यहो दुर्दैववैभवमज्ञानमित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २५</summary>
 
 यान्तीति। देवान् यान्ति देवलोकं गच्छन्तीत्यर्थः। एवमुत्तरत्रापि। वैष्णवा विष्णोरीश्वरस्यात्मनो भक्ताः। मां यान्ति ईश्वर- सायुज्यं लभन्त इत्यर्थः। ते देवादिभक्ता अल्पफलं क्षुद्रफलं स्वर्गादिकम् , नश्वरत्वात् तस्य। अनेन विष्णुभक्तानां विष्णुसायुज्यरूप- महाफलप्राप्तिरिति द्योतितम्। 
@@ -156,6 +162,23 @@ How;
 [[४८५]]
 
 यत्तु रामानुजः - ‘देवव्रता देवान् यजामह इति सङ्कल्पशालिनः देवान् यान्ती’त्यादि। तन्मन्दम् ; सङ्कल्पमात्रेण क्रियाकरणं विना फलसिद्ध्ययोगात्। अन्यथा ‘अहं काशीं गमिष्यामी’ति सङ्कल्पवशादेव काशीगमनं विनाऽपि गङ्गास्नानविश्वेश्वरदर्शनादिजन्य- फलसिद्धिप्रसङ्गात्॥२५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Votaries of the Gods go to the Gods; to the Pitṛis go the votaries of the Pitṛis; to the Bhūtas go the worshippers of the Bhūtas; My worshippers come to Myself.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यान्तीति । देवव्रता देवेष्विन्द्रादिषु यज्ञदानादिनियमा व्रतं शिवविष्ण्वादिषु जपपूजोपवासादिनियमा व्रतं येषां ते देवव्रता देवयाजिनो देवानिन्द्रादीन् शिवविष्ण्वादींश्च यान्ति । तत्तत्पदं गच्छन्तीत्यर्थः । पितृव्रताः पितृषु व्रतं श्राद्धभूरिभोजनादिनियमो येषां ते पितृव्रताः पितॄनग्निष्वात्तादीन्यान्ति । भूतेज्याः भूतानि विनायकवेतालदुर्गाक्षेत्रपालयक्षिण्यादयस्तानि जपहोमबल्यादिभिर्ये यजन्ति ते भूतेज्या भूतानि यान्ति । मद्याजिनः मां सगुणं ब्रह्म ऽआदित्यो ब्रह्म मनो ब्रह्म सर्वं खल्विदं ब्रह्मऽ इति ये भेदेनाभेदेन च यजन्ति ते मद्याजिनः सगुणोपासका अर्च्यार्चिरादिक्रमेण मां यान्ति । अत्रत्योऽपिशब्दो निर्गुणं परं ब्रह्म स्वात्मना ये विदुस्तेषामुत्क्रमणाभावं प्राप्यभावं च सूचयति । यद्वा मद्याजिनो निर्गुणोपासकाः सगुणोपासका अपि मामेव परं ब्रह्म साक्षात्क्रमेण च यान्ति मद्भावं भजन्तीत्यर्थः । यद्यपि विवेकवैराग्यसंन्यासशमदमादिसंपत्त्या वेदान्तश्रवणादिना ब्रह्मज्ञानं सुलभं तत्फलप्राप्तिश्च सुलभा गमनादिश्रमशून्या, तथापि नित्यश्रमसाध्यैर्जपहोमोपवासस्तोत्रपाठादिभिरतिदुष्करैः श्राद्धनियमैर्बह्वर्थव्ययैकप्रधानैर्देहायाससाध्यैश्च ऋतुयज्ञदानादिभिरुक्तरनुक्तैश्च क्रियाविशेषैर्बहुश्रममूलैर्लब्धव्यं यत्फलं तदल्पकालिकं क्षयिष्णु सप्रतियोगिकं पुनरावृत्तिकरं च भवति । पण्डितानामपि तत्रैव कामः संकल्पः प्रयत्नः प्रवृत्तिश्च दृश्यते नतु ज्ञाने ज्ञानशास्त्रे स्वल्पश्रमे नित्यफले अहो एषैव पारमेश्वरी माया जगन्मोहिनीति वयं मन्यामहे ।  
+नन्वधिकारिणां महात्मनां ब्रह्मज्ञानं सुलभं तत्फलमप्यनावृत्तिलक्षणमनन्तमखण्डानन्दमद्वयं मोक्षाख्यं चातिसुलभमेव भवति । तत्रानधिकारिणामतिमन्दप्रज्ञानां तु मुमुक्षूणां का वा गतिरित्याकाङ्क्षायां सतामारुरुक्षूणामपि भक्तानामहं सुलभ एवेत्याशयेनाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यान्तीति । इन्द्रादिदेवेषु हविर्भागप्रदानादि व्रतं नियमो येषां ते देवव्रताः देवानन्तवतो यान्ति । पितृदेवतोद्देशेनाष्टकाऽन्वष्टकाऽऽदिषण्णवतिश्राद्धादि व्रतं येषां ते पितृव्रता अन्तवतो ऽग्निष्वात्तादिपितॄन्यान्ति । विनायकमातृकाऽऽदिभूतगणोद्देशेन यजनं कुर्वन्तीति भूतेज्या विनायकादिभूतानि यान्ति । देवपितृभूतादिषु मामन्तर्यामित्वेन ये यजन्ति मद्याजिनः ते ऽपि मां क्रमाद्यान्ति । यद्वा सर्वप्रत्यगभेदेन ये मां यजन्ति ते मद्याजिनः मामेव जीवन्मुक्तपटलगम्यं यान्ति । सद्योमुक्ता भवन्तीत्यर्थः ।  
+बहुलतरायासलभ्यदेवादिप्राप्तिफलमन्तवन्मत्प्राप्तिफलमनन्तमपि कर्तुमतिसुकरमित्युपदिशति-
 </details>
 </details>
 
@@ -174,6 +197,11 @@ How;
 ॥9.25॥ ते पुण्यमासाद्य \[9।20\] इतियोगक्षेमं वहाम्यहम् \[9।22\] इति च
 फलभेदस्योक्तत्वात्किं यान्तीत्यादिनेत्यत आह -- **फलमि**ति। तस्यैवायं
 प्रपञ्च इति भावः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Those that worship the gods go to the gods; to Pitris, go the worshippers of Pitris; they who worship the Bhûtas (such as Saptamatri, &c.,) go to the Bhûtas; so also My worshippers come unto Me.
 </details>
 </details>
 
@@ -198,6 +226,24 @@ How;
 <details><summary>शङ्करनारायणः</summary>
 
 9.24 See Comment under 9.26
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यान्ति देवव्रता देवान् पितृन् यान्ति पितृव्रताः ।  
+भूतानि यान्ति भूतेज्या यान्ति मद्याजिनोऽपि माम् ॥ २६ ॥
+
+देवेभ्यो देवार्थं व्रतं नियमो येषां, ते  
+शक्रादिदेवाराधकाः देवव्रताः तत्सपर्यासिद्धौ देवान् एव यान्ति  
+तल्लोकभाजो भवन्तीत्यर्थः । एवं पितृव्रताः पितॄन् यान्ति । तथा  
+भूतेभ्यो
+
+प्. २१३) यक्षरक्षःपिशाचादिभ्यस्तदर्थमिज्या यागो येषां, ते  
+तादृशास्तानि एव पूर्ववत् यान्ति । देवपितृयाजिनः सात्त्विकाः,  
+भूतयाजिनस्तु राजसास्तामसाश्च । यदुक्तं
+
+यजन्ते सात्त्विका देवान् यक्षरक्षांसि राजसाः ।  
+प्रेतान् भूतपिशाचांश्च यजन्ते तामसा जनाः ॥ (१७ । ४)
 </details>
 </details>
 
@@ -281,6 +327,42 @@ How;
 9.25 यान्ति go; देवव्रताः worshippers of the gods; देवान् to the gods;
 पितॄन् to the Pitris or ancestors; यान्ति go; पितृव्रताः worshippers of the Pitris; भूतानि to the Bhutas; यान्ति go; भूतेज्याः the worshippers of the Bhutas; यान्ति go; मद्याजिनः My worshippers; अपि also; माम् to Me.Commentary The worshippers of the manes such as the Agnisvattas who perform Sraaddha and other rites in devotion to their ancestors go to the manes. Those who worship the gods with devotion and vows go to them.Bhutas are elemental beings lower than the gods but higher than human beigns they are the Vinayakas; the hosts of Matris; the four Bhaginis and the like.Those who devote themselves to the gods attain the form of those gods at death. Similar is the fate of those who worship the manes (their own ancestors) or the Bhutas. The fruit of the worship is in accordance with the knowledge; faith; offering and nature of worship of the devotee.Though the exertion is the same; people do not worship Me on account of their ignorance. Conseently they get very little reward.My devotees obtain endless fruit. They do not come back to this mortal world. It is also easy for them to worship Me. How
 (Cf.VII.23)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The worshippers of the gods go to the gods, the worshippers of the manes go to the manes, the worshippers of the spirits go to the spirits, and My worshippers too come to me.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who make vows to the gods go to the gods; [^telang_9_p3_n1] [^telang_9_p3_n2] [^telang_9_p3_n3] [^telang_9_p3_n4] [^telang_9_p3_n5] [^telang_9_p3_n6] [^telang_9_p3_n7] [^telang_9_p3_n8] [^telang_9_p3_n9] [^telang_9_p3_n10] [^telang_9_p3_n11] [^telang_9_p3_n12]
+
+[^telang_9_p3_n1]: Sacrifice of knowledge, viz. the knowledge that Vâsudeva is all; as one = believing that all is one; as distinct = believing that sun, moon, &c. are different manifestations of 'me.'
+
+[^telang_9_p3_n2]: Kratu is a Vedic sacrifice; Yagña, a sacrifice laid down in Smritis. Svadhâ = offering to the manes; 'product of the herbs' = food prepared from vegetables, or medicine.
+
+[^telang_9_p3_n3]: Cf. p. 61 supra.
+
+[^telang_9_p3_n4]: P. 9 supra.
+
+[^telang_9_p3_n5]: I. e. the seat of enjoyment; receptacle = where things are preserved for future use, say the commentators.
+
+[^telang_9_p3_n6]: The gross and the subtle elements, or causes and effects.
+
+[^telang_9_p3_n7]: Cf. Mundakopanishad, p. 279; and Khândogya, p. 344.
+
+[^telang_9_p3_n8]: Cf. Dhammapada, stanza 23. I. e. attainment to the Brahman and not returning from it.--Râmânuga.
+
+[^telang_9_p3_n9]: Because in form they worship other divinities.
+
+[^telang_9_p3_n10]: Giver of the fruit. As to enjoyer, cf. p. 67 supra.
+
+[^telang_9_p3_n11]: I. e. return to the mortal world.
+
+[^telang_9_p3_n12]: I. e. some regulation as to mode of worship. Cf. also p. 76 supra.
+
+those who make vows to the manes go to the manes, those who worship the Bhûtas go to the Bhûtas; and those likewise who worship me go to me.
 </details>
 </details>
 

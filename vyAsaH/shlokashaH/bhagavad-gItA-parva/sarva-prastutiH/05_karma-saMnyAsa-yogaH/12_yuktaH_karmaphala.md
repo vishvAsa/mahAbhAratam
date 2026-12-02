@@ -40,6 +40,11 @@ title = "12 युक्तः कर्मफलम्"
 
 5.12 A Yogin is one who has no hankering for fruits other than the self, and who is exclusively devoted to the self. If a man renounces the fruits of actions and performs actions merely for the purification of himself, he attains lasting peace, i.e., he attains bliss which is of the form of lasting experience of the self. The unsteady person is one who is inclined towards fruits other than the self. He has turned himself away from the vision of the self. Being impelled by desire, he becomes attached to fruits of actions, and remains bound for ever by them. That is, he becomes a perpetual Samsarin or one involved in transmigratory cycle endlessly. What is said is this: Free of attachment for fruits and attributing one's actions to Prakrti which has developed into the form of senses, one should perform actions merely to free the self from bondage. Next, the shifting of agency to Prakrti, from which the body has come into existence, is described:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The yuktaḥ, forsaking actions' fruit, attains to everlasting rest. The a-yuktaḥ, prompted by lust, clings to fruit thereof, and remains bound.'
+</details>
 </details>
 
 </div>
@@ -128,11 +133,31 @@ supreme Reality-
 सन्कर्माणि कुर्विति वाक्यशेषः।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 युक्त इति। निष्ठायां ज्ञाननिष्ठायामित्यर्थः। ननु कथं ज्ञाननिष्ठाभवमोक्षस्य कर्मयोगेन सिद्धिरत आह— सत्त्वशुद्धीति। कर्मयोगात् सत्त्वशुद्धिः, ततः परोक्षज्ञानप्राप्तिः, ततः सर्वकर्मसंन्यासः, ततोऽपरोक्षज्ञाननिष्ठा, ततो विदेहकैवल्यात्मको मोक्ष इत्यर्थः। वाक्यशेष इति। येनार्थः परिसमाप्यते पदेना\[ध्या\]हार्येण, स वाक्यशेष इत्युच्यते। असमाहित इति। फलाशाविक्षिप्तचित्त इत्यर्थः। कामकारः, कामस्य आशायाः कारः करणं कामकारः, तेन फलाशायुक्तत्वेनेत्यर्थः। निबध्यते कर्मभिर्जन्मादिरूपं संसारं प्राप्यत इत्यर्थः। किमनेन श्लोकेनोपदिष्टमर्जुनायेत्यत आह— अत इति। योगेन मुक्तिसत्त्वादयोगेन बन्धसत्त्वाच्चेत्यर्थः। त्वमिति मुक्तिकाम इत्यर्थः ॥१२॥
 
 [[२८१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The steady-minded one, abandoning the fruit of action, attains the peace born of devotion. The unsteady one, attached to the fruit through the action of desire, is firmly bound.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+युक्त इति । यस्तु सदसद्विवेकी मोक्षेच्छया कर्मफलं त्यक्त्वा स्वेनानुष्ठीयमानानां कर्मणां फलमनपेक्ष्य युक्तो भवति लाभालाभयोः सिद्धयसिद्धयोश्च समो भूत्वा परमेश्वरप्रीतय एव यः कर्म करोति स एव नैष्ठिकीं कर्मनिष्ठाजन्यां शान्तिं चित्तशुद्धिं प्राप्नोति । यद्वा । नैष्ठिकीं कर्मनिष्ठासमुत्पन्नचित्तशुद्धिसंभावितज्ञानप्रकाशितां शान्तिं मुक्तिं प्राप्नोति । यस्त्वविवेकी कामकारेण कामनया फले कर्मफले सक्त आसक्तः सन् न युक्त उक्तलक्षणकर्मानुष्ठानपरो न भवति स निबध्यते । ज्ञानानुत्पत्त्या जन्मादिबन्धवान् भवति ततस्त्वमुक्तलक्षणयोगयुक्तो भवेत्यर्थः । एतेन निष्कामेन कृतं कर्म मोक्षाय भवति सकामेन कृतं कर्म बन्धाय भवतीति सूचितम् ।  
+नन्वकामस्य कर्मयोगेनैव मुक्तिश्चेत्तर्हि सर्वैरप्यकामनया कर्मैव कर्तव्यं न तु संन्यास इत्याशङ्कायां न नित्यनैमित्तिकैरेवेति न्यायेन अकामनया कृतकर्मणां फलं चित्तशुद्धिस्तस्याः फलं ज्ञानं ज्ञानस्य सर्वकर्मसंन्यासः ऽनित्यनैमित्तिकैरेव कुर्वाणो दुरितक्षयम् । ज्ञानं च विमलीकुर्वन्नभ्यासेन च वासयेत् । अभ्यासात्पक्वविज्ञानः कैवल्यं लभते नरः ॥ ऽ इति सदात्मनावस्थानं च फलमतो बहुजन्मकृतसुकृतपरिपाकात्संप्राप्तचित्तशुद्धेस्तस्यैव समुत्पन्नपरावरैकत्वविज्ञानस्य सर्वात्मदर्शिनो ब्रह्मविदः कर्मेपदपि न संभवति कारणाभावात्किंतु ब्रह्मविद्वर्यः सर्वाणि कर्माणि संन्यस्य स्वयमविक्रियब्रह्मात्मना तूष्णीं तिष्ठतीत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+युक्त इति । ईश्वराराधनार्थमिदं कर्म न मे तत्फलभोगायेति धिया युक्तः समाहितो योगी कर्मफलसङ्गं त्यक्त्वा नित्यादि कर्म कुर्वन् तदुदितां चित्तशुद्धिं प्राप्य ज्ञानद्वारा नैष्कर्म्यप्रभवत्वात् नैष्ठिकीमविद्याद्वयतत्कार्यशान्तिं कैवल्यमुक्तिमाप्नोति ।  
+‘तपसा प्राप्यते सत्त्वं सत्त्वात्संप्राप्यते मनः । मनसा प्राप्यते ह्यात्मा चात्मापत्त्या निवर्तते ॥ ’  
+इति श्रुतेः । अन्वयमुक्त्वा व्यतिरेकमाह — अयुक्त इति । कामस्य कर्मफलाभिलाषस्य करणं कामकारः, तेन कामकारेण स्वच्छन्दतः सर्वोत्तमेन मया कर्तव्यं कर्म भोक्तव्यं तत्फलमिति निश्चित्य तत्साधनीभूतकर्मानुष्ठानेन तत्फलमवश्यं साधयामीति कुबुद्धिमानयुक्तः मम पशुपुत्रस्वर्गादिफलायेदं कर्म करोमीति तत्फले ऽतीव सक्तो निबध्यते, यथा पशुः तृणेच्छया बध्यते तथा ऽयं कर्मठः फल्गुकर्मफलेच्छया बध्यते । यत एवमतः त्वं युक्तो भव सदेत्यर्थः ।  
+चित्तशुद्धिविकलस्यैवं तावत्केवलकर्मसंन्यासात्कर्मयोगो विशिष्यत इत्युक्त्वा विशुद्धचित्तस्य सर्वसंन्यास एव श्रेष्ठ इत्युपदिशति—
 </details>
 </details>
 
@@ -157,6 +182,11 @@ supreme Reality-
 योगसन्न्यासवतस्तदुभयाभाववतश्च मुक्तिसंसारविस्तारलक्षणं फलमाहेत्यर्थः।
 युक्तशब्दस्य सहिताद्यर्थनिवारणायार्थमाह **युक्त** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who abandoning the fruit of action follows Yoga obtains the natural peace. He who destitute of Yoga is by force of desire attached to the result is bound down.
+</details>
 </details>
 
 </div>
@@ -172,6 +202,26 @@ supreme Reality-
 <details><summary>शङ्करनारायणः</summary>
 
 5.12 Yuktah etc. Highest : that from which there is no return.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. १२४) स च सङ्गत्यागः कर्मफलत्यागात् प्रबन्धप्रतिपादितात्  
+भवतीत्याह -
+
+युक्तः कर्मफलं त्यक्त्वा शान्तिमाप्नोति नैष्ठिकीम् ।  
+अयुक्तः कामकारेण फले सक्तो निबध्यते ॥ १२ ॥
+
+यो ज्ञाननिष्ठतया कर्मणि युक्तः सन्ननभिसन्धानेन  
+कर्मफलं त्यक्त्वा नैष्ठिकीं निष्ठायां परस्यां काष्ठायां  
+स्थितां शान्तिं  
+द्वैतप्रत्ययलक्षणक्षोभरहितसत्यात्मस्वरूपविश्रमात्मकं  
+प्रशमं समधिगच्छति, यस्तु निसर्गदुस्त्यजे कर्मणि सर्वदा प्रवृत्तः  
+सन् युक्तो न भवति यथोक्तेन क्रमेण समाहितो न भवति, सोऽवश्यमेव  
+फलसङ्गित्वात् बध्यते संसारे नियम्यते ॥ १२ ॥  
+अथ एवंविधयोः कर्मयोगसंन्यासयोरध्यायेऽस्मिन्  
+प्रबन्धेन प्रतिपादितयोरुपसंहारावसरे स्वरूपानुवादपूर्वं  
+तदनुष्ठातुर्नैष्ठिकीं फलसिद्धिं स्फुटीकर्तुमाह -
 </details>
 </details>
 
@@ -250,6 +300,16 @@ becomes bound.
 त्यक्त्वा having abandoned; शान्तिम् peace; आप्नोति attains; नैष्ठिकीम्
 final; अयुक्तः the nonunited one; कामकारेण impelled by desire; फले in the fruit (of action); सक्तः attached; निबध्यते is bound.Commentary Santim naishthikim is interpreted as peace born of devotion of steadfastness. The harmonious man who does actions for the sake of the Lord without expectation of the fruit and who says; I do actions for my Lord only; not for my personal gain or profit; attains to the peace born of devotion; through the following four stages; viz.; purity of mind;
 the attainment of knowledge; renunciation of actions; and steadiness in wisdom. But the unbalanced or the unharmonised man who is led by desire and who is attached to the fruits of the actions and who says; I have done such and such an action I will get such and such a fruit; is firmly bound.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The harmonised one, giving up the fruit of action, attains the highest peace; the non-harmonised one, working under the sway of desire, is attached to the fruit and gets bound.
+</details>
+
+<details><summary>Telang</summary>
+
+He who is possessed of devotion, abandoning the fruit of actions, attains the highest tranquillity. He who is without devotion, and attached to the fruit (of action), is tied down by (reason of his) acting in consequence of (some) desire.
 </details>
 </details>
 

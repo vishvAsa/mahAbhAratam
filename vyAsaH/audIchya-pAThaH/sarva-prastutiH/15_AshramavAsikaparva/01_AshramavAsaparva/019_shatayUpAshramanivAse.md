@@ -29,6 +29,11 @@ title_full = "019 धृतराष्ट्र आदिका गंगात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said. 'Following the advice of Vidura, the king took up his abode on the banks of the Bhagirathi which were sacred and deserved to be peopled with the righteous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भागीरथीतीरे मेध्ये पुण्यजनोचिते।  
@@ -48,6 +53,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There many Brahmanas who had taken up their abode in the woods, as also many Kshatriyas and Vaisyas and Sudras, came to see the old monarch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sitting in their midst, he gladdened them all by his words. Having duly worshipped the Brahmanas with their disciples, he dismissed them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैः परिवृतो राजा कथाभिः परिनन्द्य तान्।  
@@ -88,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As evening came, the king, and Gandhari of great fame, both descended into the stream of the Bhagirathi and duly performed their ablutions for purifying themselves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +129,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king and the queen, and Vidura and others, O Bharata, having bathed in the sacred stream, performed the usual rites of religion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चैवान्ये पृथक् सर्वे तीर्थेष्वाप्लुत्य भारत।  
@@ -128,6 +153,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the king had purified himself by a bath, the daughter of Kuntibhoja gently led both him, who was to her as her father-in-law and Gandhari from the water into the dry bank.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +179,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Yajakas had made a sacrificial altar there for the king. Devoted to truth, the latter poured libations then on the fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञस्तु याजकैस्तत्र कृतो वेदीपरिस्तरः।  
@@ -169,6 +204,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From the banks of the Bhagirathi the old king, with his followers, observant of vows and with senses restrained, then proceeded to Kurukshetra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भागीरथीतीरात् कुरुक्षेत्रं जगाम सः।  
@@ -188,6 +228,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of great intelligence, the king arrived at the retreat of the royal sage Satayupa of great wisdom and had an interview with him. Satayupa, O scorcher of foes, had been the great king of the Kekayas. Having made over the sovereignty of his kingdom to his son he had come into the woods. Satayupa, received king Dhritarashtra with due rites.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +274,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Accompanied by him, the latter proceeded to the retreat of Vyasa. Arrived at Vyasa's retreat, the delighter of the Kurus received his initiation into the forest mode of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनासौ सहितो राजा ययौ व्यासाश्रमं प्रति।  
@@ -248,6 +298,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Returning he took up his abode in the retreat of Satayupa. The high-souled Satayupa, instructed Dhritarashtra in all the rites of the forest mode, at the command of Vyasa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +344,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this way the high-souled Dhritarashtra set himself to the practice of penances, and all his followers also to the same course of conduct.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स तपसा राजन् धृतराष्ट्रो महामनाः।  
@@ -308,6 +368,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Queen Gandhari also, O monarch, along with Kunti, assumed barks of trees and deer-skins for her robe, and set herself to the observance of the same vows as her lord. Restraining their senses in thought, words, and deeds, as well as by eye, they began to practise severe austerities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +416,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Divested of all stupefaction of mind, king Dhritarashtra began to practise vows and penances like a great Rishi, reducing his body to skin and bones, for his flesh was all dried up, bearing matted locks on head, and his person clad in barks and skins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वगस्थिभूतः परिशुष्कमांसो  
@@ -374,6 +444,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vidura, conversant with the true interpretations of righteousness, and endued with great intelligence, as also Sanjaya, waited upon the old king with his wife. Both of them with souls under subjection, Vidura and Sanjaya also reduced themselves, and wore barks and rags."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

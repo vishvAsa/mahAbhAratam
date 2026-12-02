@@ -49,6 +49,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 2–8)</summary>
+
+'Yajnavalkya said, Listen now to me, with attention, O king, as to what the places are to which those who die have to go.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाऽऽर्षेणेह विधिना चरताऽवनतेन ह।  
@@ -172,6 +177,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 9–16)</summary>
+
+If the Jiva-soul escapes through the feet, it is said that the man goes to the region of the Vishnu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +357,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 17–19)</summary>
+
+If through the calves, it has been heard by us, that the man repairs to the regions of the Vasus. if through the knees, he attains to the companionship of those deities that are called Sadhyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा चाध्ययनं तेषां शिष्याणां शतमुत्तमम्।  
@@ -395,6 +410,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 20–21)</summary>
+
+If through the lower duct, the man attains to the regions of Mitra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमन्तुनाथ पैलेन तथा जैमिनिना च वै।  
@@ -437,6 +457,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If through the posteriors, the man returns to the Earth, and if through the thighs to the region of Prajapati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीजमेतत् पुरस्कृत्य देवीं चैव सरस्वतीम्।  
@@ -458,6 +483,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 24–25)</summary>
+
+If through the flanks, the man attains to the regions of the Maruts, and if through the nostrils, to the region of Chandramas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +529,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 26–28)</summary>
+
+If through arms, the man goes to the region of Indra, and if through the chest, to that of Rudra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -557,6 +592,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 29–30)</summary>
+
+If through the neck, the man repairs to the excellent region of that foremost of ascetics known by the name of Nara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानं ज्ञेयं तथा ज्ञोऽज्ञः कस्तपा अतपास्तथा।  
@@ -605,6 +645,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 31–33)</summary>
+
+If through the mouth, the man attains to the region of the Viswadevas and if through the ears, to the region of the deities of the several points of the horizon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोक्तश्च महाराज राजा गन्धर्वसत्तमः।  
@@ -652,6 +697,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 34–36)</summary>
+
+If through the nose, the man attains to the region of the Windgod; and if through the eyes, to the region of Agni.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -713,6 +763,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 37–38)</summary>
+
+If through the brows, the man goes to the region of the Aswins; and if through the forehead, to that of Pitris.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वाविश्वेति यदिदं गन्धर्वेन्द्रानुपृच्छसि ।  
@@ -759,6 +814,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If through the crown of the head, the man attains to the region of the puissant Brahman, that foremost of the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तं प्रकृतिं प्राहुः पुरुषेति च निर्गुणम्।  
@@ -778,6 +838,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 40–43)</summary>
+
+I have thus told thee, O ruler of Mithila, the several places to which men repair according to the manner in which their Jiva-souls escape from their bodies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -879,6 +944,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 44–51)</summary>
+
+I shall now tell thee the premonitory indication, as laid down by the wise of those who have but one year to live.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1027,6 +1097,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 52–55)</summary>
+
+One, who having previously seen the fixed star called Arandhati, fails to see it, or that other star called Dhruva, or one that sees the full Moon or the flame of a burning lamp to be broken towards the south, has but one year to live.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा वेद्यमवेद्यं च वेदविद्यो न विन्दति।  
@@ -1108,6 +1183,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 56–69)</summary>
+
+Those men, O king, who can no longer see images of themselves reflected in the eyes of others, have but one year to live.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1387,6 +1467,11 @@ _याज्ञवल्क्यजीने कहा—_ अर्थात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 70–71)</summary>
+
+One, who, being endued with lustre loses it, or being endued with wisdom loses it,--indeed, one whose inward and outward nature is thus changed,--has but six months more to live.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अबुध्यमानां प्रकृतिं बुध्यते पञ्चविंशकः।  
@@ -1426,6 +1511,11 @@ _याज्ञवल्क्यजीने कहा—_ अर्थात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 72–79)</summary>
+
+He, who disregards the deities, or quarrels with the Brahmanas, or one, who, being naturally of a dark complexion becomes pale of hue, has but six months more to live.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1596,6 +1686,11 @@ _____________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 80–88)</summary>
+
+One, who sees the lunar disc to have many holes like a spider's web, or one, who sees the solar disc to have similar holes has but one week more to live.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1819,6 +1914,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 89–90)</summary>
+
+One, who, when smelling fragrant scents in place of worship, perceives them to be as offensive as the scent of corpses, has but one week more to live. The depression of the nose or of the ears, the discolour of the teeth or of the eye, the loss of all consciousness, and the loss also of all animal heat, are symptoms indicating death that very day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे वर्णा ब्राह्मणा ब्रह्मजाश्च  
@@ -1866,6 +1966,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 91–92)</summary>
+
+If, without any perceptible cause a stream of tears suddenly flows from one's left eye, and if vapours be seen to issue from one's head, that is a sure indication that the man will die before that day expires.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1921,6 +2026,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowing all these premonitory symptoms, the man of cleansed soul should day and night unite his soul with the Supreme Soul (in Samadhi). Thus should he go on till the day-comes for his dissolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् ते पृष्टं तन्मया चोपदिष्टं  
@@ -1947,6 +2057,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 94–97)</summary>
+
+If, however, instead of wishing to die he desires to live in this world, he casts off all enjoyments,--all scents and tastes,--O king, and lives on in abstinence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2016,6 +2131,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He thus conquers death by fixing his soul on the Supreme Soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांख्यज्ञानमधीयानो योगशास्त्रं च कृत्स्नशः।  
@@ -2039,6 +2159,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 101–106)</summary>
+
+Indeed, the man, who is blessed with knowledge of the Soul, O monarch, practises the course of life recommended by the Sankhyas and conquers death by uniting his soul with the Supreme Soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2152,6 +2277,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 107–108)</summary>
+
+At last, he attains to what is entirely indestructible, which is without birth, which is auspicious, and immutable, and eternal, and stable, and which is incapable of being attained to by men of uncleansed souls.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव महतः स्थानमाहङ्कारिकमेव च।  
@@ -2193,6 +2323,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 109–112)</summary>
+
+[^g12_12_318_1_n1]
+
+[^g12_12_318_1_n1]: The pole-star.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

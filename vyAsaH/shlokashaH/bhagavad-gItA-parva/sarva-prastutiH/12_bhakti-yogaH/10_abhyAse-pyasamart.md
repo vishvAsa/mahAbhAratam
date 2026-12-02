@@ -45,6 +45,7 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 **मत्कर्मपरमो भव** मदीयानि कर्माण्य् आलय-निर्माणोद्यान-करण-- प्रदीपारोपण-- मार्जनाभ्युक्षणोपलेपन-- पुष्पापहरण- पूजनोद्वर्तन-- नाम-कीर्तन-- प्रदक्षिण-नमस्कार-स्तुत्य्-आदीनि;  
 तान्य् अत्य्-अर्थ-प्रियत्वेन आचर।
 
+
 <details><summary>वेङ्कटनाथः</summary>
 
 सर्वकर्म -- \[12।11, 18।2\] इति  
@@ -59,6 +60,7 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 इत्य् अभिप्रायेण - आलयनिर्माणेत्यादिकम् उक्तम्।
 </details>
 
+
 <details><summary>वेङ्कटनाथः</summary>
 
 परमशब्दाभिप्रेतम् आह - **तान्य् अत्यर्थप्रियत्वेनाचरेति**।  
@@ -69,6 +71,7 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 सिद्धि-शब्देन विवक्षितेति  
 तत्-स्थान-प्राप्त्या प्रतीयते।  
 </details>
+
 
 अत्यर्थप्रियत्वेन **मदर्थं कर्माणि कुर्वन्न् अपि**  
 अचिराद् अभ्यास-योग-पूर्विकां मयि स्थिरां चित्त-स्थितिं लब्ध्वा  
@@ -96,6 +99,11 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 <details><summary>आदिदेवानन्दः</summary>
 
 12.10 If you are incapable of practising remembrance in the above manner, then devote yourself to 'My deeds.' Such devotional acts consist in the construction of temples, laying out temple gardens, lighting up lamps therein, sweeping, sprinkling water and plastering the floor of holy shrines, gathering flowers, engaging in My worship, chanting My names, circumambulating My temples, praising Me, prostrating before Me etc. Do these with great affection. Even performing such works which are exceedingly dear to Me, you will, before long, get your mind steadily focused on Me as through the practice of repetitions, and will gain perfection through attaining Me.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'If for this effort also, thou art unfit, then devote thyself to My works. Doing works for My sake, thou shalt gain the Goal.'
 </details>
 </details>
 
@@ -165,11 +173,29 @@ gradually aciring purification of mind, concentration and Knowledge.
 सत्त्वशुद्धिं ज्ञानोत्पत्तिद्वारेणावाप्स्यसि।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 अभ्यास इति। मत्कर्म परमं प्रधानं यस्य स मत्कर्मपरमः, ईश्वरार्पणबुद्ध्या यज्ञादिविहितकर्मकारीत्यर्थः। सहजचपलस्य चित्तस्यैकत्रावस्थानरूपाभ्यासस्यापि दुष्करत्वाच्चित्तसमाधानं विनैव यज्ञादिकर्मणां सुकरत्वादभ्यासेऽप्यसमर्थोऽसि मत्कर्मपरमो भवेत्युक्तम्। कर्मणां बन्धकत्वादुक्तं मत्कर्मेति। कर्माणि हि फलद्वारा बध्नन्ति पुरुषम्। यदि कर्मणां फलमीश्वरे समर्पितम् , तर्हि कर्माणि नैव बध्नन्ति तम्। 
 
 ननु विश्वरूपोपासनादभ्याससाध्याद् भवति पुंसां सिद्धिः, किम्पुनः त्वत्कर्मकरणात्? अत आह— मदर्थमिति। मदर्थं कर्माणि कुर्वन्नपि सिद्धिमवाप्स्यसि। अपिशब्दात् किं पुनः मद्विश्वरूपोपासकः इति द्योत्यते। अभ्याससापेक्षत्वाद् विश्वरूपोपासनं दुष्करम् , तन्निरपेक्षत्वात् कर्म सुकरमिति सूचनायाह— अभ्यासेन विनेति। केवलमिति। फलसङ्गादिराहित्येनेत्यर्थः। यद्वा केवलं भक्तियोगा- संस्पृष्टत्वेनेत्यर्थः। अथवा विवेकादिराहित्येनेत्यर्थः। काऽसौ सिद्धिः? अत आह— सत्त्वेति। चित्तशुद्धिमित्यर्थः। अर्थान्तरमाह— मुक्तिमिति। कथं कर्मकरणान्मुक्तिः? अत आह— योगेति। चित्तसमाधानं योगः॥१०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+(If) thou art not equal to practice either, then be thou intent on (doing) actions for My sake. Even doing actions for My sake, thou shalt attain perfection.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अभ्यासेऽपीति । अभ्यासेपि सजातीयप्रत्ययावृत्तिलक्षणाभ्यासेपि यदि त्वमसमर्थोऽशक्तोसि तर्हि त्वमभ्यासयोगमकृत्वैव नियमेन मत्कर्म वैदिकं लौकिकं च सर्वं कर्म मदर्थमेव न तु स्वार्थमीषदपि तत् परं प्रधानं तात्पर्येण कर्तव्यं नतु ध्यानादिकं यस्य स मत्कर्मपरमो भव । यथा राजार्थं भटस्तथा मदर्थमेव सर्वं कर्म कुर्वित्यर्थः । एवमीश्वरार्थमेव कर्म कुर्वतस्तदनुष्ठानस्य फलमाह—मदर्थमिति । नियमेन श्रद्धया च मदर्थमेव सर्वाणि कर्माणि कुर्वन्नपि तदनुष्ठानसंभावितचित्तशुद्धिजन्यद्वारा सिद्धिं कैवल्यसिद्धिं प्राप्स्यसीत्यर्थः । एतेनाङ्गस्येश्वरोद्देशेन सर्वकर्माचरणमभ्यासापेक्षया मुक्तेः सुखसाधनमिति सूचितं भवति ।  
+उक्तलक्षणकर्मानुष्ठानेऽप्यसमर्थस्यात्यन्तमन्दबुद्धेः साधनान्तरमाह सर्वदा मदुपासनमेव मुमुक्षोरवश्यं कर्तव्यमिति सूचयितुम्—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अभ्यासेति । अभ्यासयोगे ऽप्यसमर्थो यदि भवसि तदा मदाराधनलक्षणस्वाश्रमोचितश्रुतिस्मृतिविहितनित्यनैमित्तिकोपवासपूजानमस्कारना - मसंकीर्तनादि कर्मैव परमं साधनं यस्य स त्वं मत्कर्मपरमो भव । त्वदर्थं कर्म कुर्वतः किं फलमिति तत्राह—अवाप्स्यसीति । मदर्थमेवंरूपं कर्म कुर्वंस्त्वं तदुदितचित्तशुद्धिप्राप्यज्ञानद्वारा सिद्धिं मुक्तिमवाप्स्यसि ।  
+मत्कर्मयोगमनुष्ठातुमप्यसमर्थस्योपायान्तरमादिशति—
 </details>
 </details>
 
@@ -186,6 +212,11 @@ gradually aciring purification of mind, concentration and Knowledge.
 <details><summary>जयतीर्थः</summary>
 
 ॥12.10॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+If thou art not able constantly to practise even, be it thy chief thing (aim) to do duties towards Me; even (by doing duties for My sake) thou shalt obtain the reward (lit. what is sought after).
 </details>
 </details>
 
@@ -204,6 +235,12 @@ gradually aciring purification of mind, concentration and Knowledge.
 <details><summary>शङ्करनारायणः</summary>
 
 12.10 Abhyase'pi etc. The constant practice too becomes impossible due to the predominance of the obstacles etc. In that case, in order to eradicate them, you should perform actions like worship, repetition \[of the Lord's name etc.\], recitation \[of scriptures\], offering oblations, etc.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अभ्यासेऽप्यसमर्थः सन् मत्कर्मपरमो भव ।  
+मदर्थमपि कर्माणि कुर्वन् सिद्धिमवाप्स्यसि ॥ १० ॥
 </details>
 </details>
 
@@ -285,6 +322,16 @@ perfection; अवाप्स्यसि thou shalt attain.Commentary Even if 
 (feeling that one is serving the Lord in all) is also doing actions for the sake of the Lord. such service should go hand in hand with worship of God and meditation.If you are not able to practise the Yoga of meditation mentioned in verse 8 or the Yoga of constant practice mentioned in verse 9; hear the glorious stories connected with the Lord by attending religious discourses; conducted by the devotees of the Lord; sing Kirtan and the praises of the Lord.Practise the nine kinds of Bhagavata Dharma (the nine modes of devotion). viz.; (1) hearing the Lilas (glorious and divine sports) of the Lord (Sravana); (2) singing His Names (Kirtana); (3) constant remembrance of the Lord and constant repetition of His Names or Mantras (Smarana); (4) service of His feet
 (Padasevana); (5) offering flowers in worship (Archana); (6) doing prostrations to the Lord (Vandana); (7) becoming His servant (Dasya);
 (8) friendship with Him (Sakhya); and (9) doing total selfsurrender to the Lord (Atmanivedana). (Cf.III.19XI.55)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If you are unable even to practise, then be soley devoted to rites for Me ; even by doing rites for My sake, you will attain perfection.
+</details>
+
+<details><summary>Telang</summary>
+
+Even performing actions for (propitiating) me, you will attain perfection.
 </details>
 </details>
 

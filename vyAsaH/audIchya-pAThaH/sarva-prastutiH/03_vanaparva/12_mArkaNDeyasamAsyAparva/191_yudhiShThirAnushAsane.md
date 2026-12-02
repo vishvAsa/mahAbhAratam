@@ -64,6 +64,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 उनका यश तथा कर्म सभी परम पावन होंगे। वे ब्रह्माजीकी चलायी हुई मंगलमयी मर्यादाओंकी स्थापना करके (तपस्याके लिये) रमणीय वनमें प्रवेश करेंगे॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वनं पुण्ययशःकर्म इत्यत्र जरया वनं संश्रयिष्यति । जनाभावात् प्राक्सर्वत्र पूर्णं वनं ब्राह्मणग्रामैः सम्पूर्य नाशयिष्यतीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -73,6 +78,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Having exterminated the thieves and robbers, Kalki will, at a great Horse-sacrifice, duly give away this earth to the Brahmanas, and having established anew the blessed rectitude ordained by the Self-create, Kalki, of sacred deeds and illustrious reputation, will enter a delightful forest, and the people of this earth will imitate his conduct, and when the Brahmanas will have exterminated the thieves and robbers, there will be prosperity everywhere (on earth).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +117,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as the countries of the earth will one after another be subjugated, that tiger among Brahmanas, Kalki, having placed deer skins and lances and tridents there, will roam over the earth, adored by foremost Brahmanas and showing his regard for them and engaged all the while in slaughtering thieves and robbers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णाजिनानि शक्तीश्च त्रिशूलान्यायुधानि च।  
@@ -132,6 +147,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 कृष्णजिनानि ब्रह्मचारिपरिधेयानि । तेन सर्वाणि ब्राह्मणकर्माणि लक्ष्यन्ते । शक्तीरित्यादिना राजधर्माः स्थापयन् ब्रह्मक्षत्रयोर्धर्मव्यवस्थां चक्रे इति भावः ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृष्णाजिनानि शक्तीश्च इत्यत्र विजितेषु देशेषु विप्रशार्दूलान् याज्ञिकान् ब्राह्मणान् तेषां कृष्णाजिनानि च शक्तीः त्रिशूलान्यायुधानि च स्थापयन् । यथा आयुधादिभ्यः चोरा भीता भवन्ति, तथा कल्क्याज्ञया याज्ञिकान् ब्राह्मणान् तेषां कृष्णाजिनानि च दृष्ट्वा भीता भवन्तीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -143,6 +163,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he will exterminate the thieves and robbers amid heart-rending cries of 'Oh, father--' 'Oh, mother!--'O son!' and the like, and O Bharata, when sin will thus have been rooted out and virtue will flourish on arrival of the Krita age, men will once more betake themselves to the practice of religious rites.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +198,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in the age that will set in, viz., the Krita, well-planted gardens and sacrificial compounds and large tanks and educational centres for the cultivation of Brahmanic lore and ponds and temples will re-appear everywhere.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरामाश्चैव चैत्याश्च तटाकावसथास्तथा ।  
@@ -195,6 +225,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the ceremonies and rites of sacrifices will also begin to be performed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमा हतपाखण्डाः स्थिताः सत्यरताः प्रजाः।  
@@ -216,6 +251,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 ये आश्रमाः सहपाषण्डाः प्राक् स्थितास्ते प्रजाश्च सत्यजना भविष्यन्तीति सम्बन्धः । प्रयन्ति नश्यन्ति । बीजानि संस्काराः रोप्यमाणानि क्रियमाणैः कर्मभिर्दृढं सम्पाद्यमानान्यपि ज्ञानबलान्नश्यन्तीत्यर्थः ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आश्रमाश्चाविपाषण्डा इत्यत्र विशेषेण पाखण्डरहिता अविपाषण्डाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -225,6 +265,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Brahmanas will become good and honest, and the regenerate ones, devoted to ascetic austerities, will become Munis and the asylums of ascetics, which had before been filled with wretches will once more be homes of men devoted to truth, and men in general will begin to honour and practise truth. And all seeds, sown on earth, will grow, and, O monarch, every kind of crop will grow in every season. And men will devotedly practise charity and vows and observances, and the Brahmanas devoted to meditation and sacrifices will be of virtuous soul and always cheerful, and the rulers of the earth will govern their kingdoms virtuously, and in the Krita age, the Vaisyas will be devoted to the practices of their order.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +318,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Brahmanas will be devoted to their six-fold duties (of study, teaching, performance of sacrifices on their own account, officiating at sacrifices performed by others, charity and acceptance of gifts), and the Kshatriyas will be devoted to feats of prowess. And Sudras will be devoted to service of the three (high) orders,
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यवहाररता वैश्या भविष्यन्ति कृते युगे।  
@@ -300,6 +350,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"These, O Yudhishthira, are the courses of the Krita, the Treta, the Dwapara and the succeeding age.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +466,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have now narrated to thee everything. I have also told thee, O son of Pandu, the periods embraced by the several Yugas as generally known.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निबोध च शुभां वाणीं यां प्रवक्ष्यामि तेऽनघ।  
@@ -442,6 +502,15 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have now told thee everything appertaining to both the past and the future as narrated by Vayu in the Purana (which goes by his name and) which is adored by the Rishis. Being immortal I have many a time beheld and otherwise ascertained the courses of the world. Indeed, all I have seen and felt I have now told thee. And, O thou of unfading glory, listen now with thy brothers to something else I will presently tell thee for clearing thy doubts about religion! O thou foremost of virtuous men, thou shouldst always fix thy soul on virtue, for, O monarch, a person of virtuous soul obtaineth bliss both here and hereafter. And, O sinless one, listen to the auspicious words that I will now speak to thee. Never do thou humiliate a Brahmana, for a Brahmana, if angry, may by his vow destroy the three worlds."
+
+Vaisampayana continued, "Hearing these words of Markandeya, the royal head of the Kurus, endued with intelligence and possessed of great lustre, spoke these words of great wisdom, 'O muni, if I am to protect my subjects, to what course of conduct should I adhere? And how should I behave so that I may not fall away from the duties of my order?'
+
+"Markandeya, hearing this, answered, 'Be merciful to all creatures, and devoted to their good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +571,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Love all creatures, scorning none. Be truthful in speech, humble, with passions under complete control, and always devoted to the protection of thy people.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दयावान् सर्वभूतेषु हितो रक्तोऽनसूयकः ॥ २३ ॥  
@@ -531,6 +605,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Practise virtue and renounce sin, and worship thou the manes and the god and whatever thou mayst have done from ignorance or carelessness, wash them off and expiate them by charity. Renouncing pride and vanity, be thou possessed to humility and good behaviour. And subjugating the whole earth, rejoice thou and let happiness be thine. This is the course of conduct that accords with virtue. I have recited to thee all that was and all that will be regarded as virtuous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -584,6 +663,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is nothing appertaining to the past or the future that is unknown to thee. Therefore, O son, take not to heart this present calamity of thine. They that are wise are never overwhelmed when they are persecuted by Time. O thou of mighty arms, the very dwellers of heaven cannot rise superior to Time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राज्ञास्तात न मुह्यन्ति कालेनापि प्रपीडिताः।  
@@ -594,6 +678,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! त�
 
 तात! विद्वान् पुरुष कालसे पीड़ित होनेपर भी कभी मोहमें नहीं पड़ते। महाबाहो! यह काल सम्पूर्ण देवताओंपर भी अपना प्रभाव डालता है॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपि सर्वदिवौकसामित्यत्र सर्वदिवौकसां प्रजा अपि मुह्यन्ते इति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -603,6 +692,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Time afflicts all creatures. O sinless one, let not doubt cross thy mind regarding the truth of what I have told thee, for, if thou sufferest doubt to enter thy heart, thy virtue will suffer diminution!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +719,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull of the Bharata race, thou art born in the celebrated family of the Kurus. Thou shouldst practise that which I have told thee, in thought, word and deed.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशङ्क्य मद्वचो ह्येतद् धर्मलोपो भवेत् तव।  
@@ -642,6 +741,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! त�
 अशङ्क्यं मद्वचो ह्येतद्धर्मलोपो भवेत् तव।  
 जातोऽसि प्रथिते वंशे कुरूणां भरतर्षभ॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जातोऽसि पश्चिमे वंश इत्यत्र पश्चिमे चरमे ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -658,6 +762,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira answered, "O thou foremost of the regenerate ones, at thy command I will certainly act according to all the instructions thou hast given me, and which, O lord, are all so sweet to the ear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -696,6 +805,13 @@ _युधिष्ठिरने कहा—_ द्विजश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O foremost of Brahmanas, avarice and lust I have none, and neither fear nor pride nor vanity. I shall, therefore, O lord, follow all that thou hast told me."
+
+Vaisampayana continued, "Having listened to the words of the intelligent Markandeya, the sons of Pandu, O king, along with the wielder of the bow called Saranga, and all those bulls among Brahmanas, and all others that were there, became filled with joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु वचनं तस्य मार्कण्डेयस्य धीमतः ॥ ३३ ॥  
@@ -725,6 +841,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having heard those blessed words appertaining to olden time, from Markandeya gifted with wisdom, their hearts were filled with wonder."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

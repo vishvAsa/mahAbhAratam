@@ -31,6 +31,11 @@ title_full = "115 भीष्मके आदेशसे युधिष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–26)</summary>
+
+Sanjaya said, "Abhimanyu, O king, displaying his prowess for the sake of Bhishma, fought with thy son who was supported by a large force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं शान्तनवो भीष्मो दशमेऽहनि संजय।  
@@ -518,6 +523,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 27–42)</summary>
+
+Then Duryodhana, excited with wrath, struck Abhimanyu in the chest with rune straight arrows, and once more with three. Then in that battle, Arjuna's son, inflamed with wrath, hurled at Duryodhana's car a terrible dart resembling the rod of Death himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणपुत्रं शिनेर्नप्ता धृष्टकेतुस्तु पौरवम्।  
@@ -861,6 +871,11 @@ _संजयने कहा—_ भारत! कौरवोंने पा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy son, however, that mighty car-warrior, O king, with a broad-headed arrow of great sharpness, cut off in twain that dart of terrible force coursing towards him with great speed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

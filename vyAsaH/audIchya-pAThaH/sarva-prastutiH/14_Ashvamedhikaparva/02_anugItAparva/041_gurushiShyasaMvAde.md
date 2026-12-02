@@ -29,6 +29,11 @@ title_full = "041 अहंकारकी उत्पत्ति और उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Brahmana said, 'That Mahat who was first produced is called Egoism.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य उत्पन्नो महान् पूर्वमहंकारः स उच्यते।  
@@ -53,6 +58,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When it sprang up as I, it came to be called as the second creation. That Egoism is said to be the source of all creatures, for these have sprung from its modifications. It is pure effulgence and is the supporter of consciousness. It is Prajapati. It is a deity, the creator of deities, and of mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is that which creates the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानां प्रभवो देवो मनसश्च त्रिलोककृत्।  
@@ -103,6 +118,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is said to be that which feels--I am all this.--That is the eternal world existing for those sages who are contented with knowledge relating to the soul, who have meditated on the soul, and who have won success by Vedic study and sacrifices. By consciousness of soul one enjoys the qualities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +156,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That source of all creatures, that creator of all creatures, creates (all creatures) even in this way. It is that which causes all changes. It is that which causes all beings to move. By its own light it illuminates the universe likewise.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

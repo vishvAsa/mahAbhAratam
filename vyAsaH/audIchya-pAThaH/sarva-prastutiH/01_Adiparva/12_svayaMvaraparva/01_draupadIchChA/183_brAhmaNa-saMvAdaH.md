@@ -35,6 +35,13 @@ title_full = "183 पाण्डवोंकी पंचालयात्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Swayamvara Parva)
+
+"Vaisampayana said, 'Then those tigers among men--those brothers--the five Pandavas, set out for Panchala to behold that country and Draupadi and the festivities (in view of her marriage).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते नरशार्दूला भ्रातरः पञ्च पाण्डवाः।  
@@ -62,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those tigers among men--those oppressors of all enemies--in going along with their mother, saw on the way numerous Brahmanas proceeding together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते प्रयाता नरव्याघ्राः सह मात्रा परंतपाः।  
@@ -83,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those Brahmanas who were all Brahmacharis beholding the Pandavas, O king, asked them, 'Where are ye going to? Whence also are ye come?' And Yudhishthira replied unto them, saying, 'Ye bulls among Brahmanas, know ye that we are uterine brothers proceeding together with our mother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We are coming even from Ekachakra.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगतानेकचक्रायाः सोदर्यानेकचारिणः ।  
@@ -143,6 +165,11 @@ _युधिष्ठिर बोले—_ विप्रवरो! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmanas then said, 'Go ye this very day to the abode of Drupada in the country of the Panchalas. A great Swayamvara takes place there, on which a large sum of money will be spent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +200,11 @@ _ब्राह्मणोंने कहा—_ आज ही पंचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We also are proceeding thither. Let us all go together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकसार्थं प्रयाताः स्म वयं तत्रैव गामिनः।  
@@ -200,6 +232,11 @@ _ब्राह्मणोंने कहा—_ आज ही पंचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Extraordinary festivities will take place (in Drupada's abode). The illustrious Yajnasena, otherwise called Drupada, had a daughter risen from the centre of the sacrificial altar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +288,11 @@ _ब्राह्मणोंने कहा—_ आज ही पंचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of eyes like lotus-petals and of faultless features endued with youth and intelligence, she is extremely beautiful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो जातः कवची खड्गी सशरः सशरासनः।  
@@ -273,6 +315,11 @@ _ब्राह्मणोंने कहा—_ आज ही पंचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the slender-waisted Draupadi of every feature perfectly faultless, and whose body emitteth a fragrance like unto that of the blue lotus for two full miles around, is the sister of the strong-armed Dhrishtadyumna gifted with great prowess--the (would-be) slayer of Drona--who was born with natural mail and sword and bow and arrows from the blazing fire, himself like unto the second Fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वसा तस्यानवद्याङ्गी द्रौपदी तनुमध्यमा।  
@@ -294,6 +341,11 @@ _ब्राह्मणोंने कहा—_ आज ही पंचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that daughter of Yajnasena will select a husband from among the invited princes. And we are repairing thither to behold her and the festivities on the occasion, like unto the festivities of heaven. And to that Swayamvara will come from various lands kings and princes who are performers of sacrifices in which the presents to the Brahmanas are large: who are devoted to study, are holy, illustrious, and of rigid vows; who are young and handsome; and who are mighty car-warriors and accomplished in arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +405,11 @@ _ब्राह्मणोंने कहा—_ आज ही पंचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desirous of winning (the hand of) the maiden those monarchs will all give away much wealth and kine and food and other articles of enjoyment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तत्र विविधान् दायान् विजयार्थं नरेश्वराः।  
@@ -374,6 +431,11 @@ _ब्राह्मणोंने कहा—_ आज ही पंचा�
 
 दायान् देयानि तानेवाह धनमित्यादि ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पार्था योज्या इत्यत्र योज्या नियोज्याः शिष्याः वृताः शिष्यत्वेन वृता इत्यर्थः । तेनैव सहिताश्च पाण्डवा राज्यं प्राप्तं मेनिर इति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -385,6 +447,13 @@ _ब्राह्मणोंने कहा—_ आज ही पंचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And taking all they will give away and witnessing the Swayamvara, and enjoying the festivities, we shall go wheresoever we like. And there will also come unto that Swayamvara, from various countries, actors, and bards singing the panegyrics of kings, and dancers, and reciters of Puranas, and heralds, and powerful athletes. And beholding all these sights and taking what will be given away to illustrious ones, ye will return with us. Ye are all handsome and like unto the celestials! Beholding you, Krishna may, by chance, choose some one amongst you superior to the rest. This thy brother of mighty arms and handsome and endued with beauty also, engaged in (athletic) encounters, may, by chance, earn great wealth.'
+
+"On hearing these words of the Brahmanas, Yudhishthira replied, 'Ye Brahmanas, we will all go with you to witness that maiden's Swayamvara--that excellent jubilee.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +497,11 @@ _ब्राह्मणोंने कहा—_ आज ही पंचा�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 नटाः वेषभेदकारिणः । वैतालिकाः मङ्गलपाठकारिणः । नर्तकाः प्रसिद्धाः । सूताः पौराणिकाः मागधाः वंशसूचकाः नियोधकाः मल्लाः ॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नटा वैतालिकास्तत्र इत्यत्र वैतालिकाः वेतालवद्विनोदं कुर्वन्तो जना वैतालिकाः ।
 </details>
 </details>
 

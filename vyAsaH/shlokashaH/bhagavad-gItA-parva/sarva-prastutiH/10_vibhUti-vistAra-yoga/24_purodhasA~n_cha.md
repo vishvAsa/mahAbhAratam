@@ -40,6 +40,11 @@ title = "24 पुरोधसाञ् च"
 
 10.24 I am that Bhraspati who is paramount among family priests. Of generals, I am Skanda. Of reservoirs of waters, O am the ocean.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Know Me, Pārtha! to be Bṛihaspati,footnote{The household priest of Indra.} the chief of the domestic priests; of the army-commanders, I am Skandafootnote{The 2nd son of Śiva also called Kumārasvāmi, or Subrahmaṇya. (Vide, Bhag: Vish: p. 1515).}; of water-reservoirs, I am the Ocean.'
+</details>
 </details>
 
 </div>
@@ -96,11 +101,28 @@ reservoirs); I am sagarah, the sea.
 सरसां देवखातजलाशयानां मध्ये सागरः सगरपुत्रैः खातो जलाशयोऽहमस्मि।
 </details>
 
+
 <details><summary>रामरायः - २४</summary>
 
 पुरोधसामिति। पुरोऽग्रे हितं दधत इति पुरोधसः पुरोहिताः शतानन्दादयः। कुतो बृहस्पतेः प्राधान्यम्? अत आह— स हीति। इन्द्रस्य त्रिलोकाधिपतित्वेन महाराजत्वात् तत्पुरोहितस्योत्कृष्टत्वं राजपुरोहितानां मध्ये इति भावः। पृथग्जनपुरोहितापेक्षया राजपुरोहितस्योत्कृष्टत्वादुक्तम्—राजपुरोहितानामिति। सेनां नयन्ति स्ववशमापादयन्तीति सेनान्यः। स्कन्दस्य देवसेनापतित्वात् प्राधान्यमिति सूचनाया(मा)ह— देवसेनापतिरिति। वापीकूपतटाकादयो मनुष्यैः खाताः, तेभ्यो देवखातानि सरांस्युत्कृष्टानि, तेषां च सरसां मध्ये सगरैः खातः सागर उत्कृष्टः। यद्यपि मनुष्यखातः सागरस्तथापि गङ्गाजलभरितत्वेन, अपारजलवत्त्वेन, सगराणां देवाधिकप्रभावयुक्तत्वेन वा सागरस्योत्कृष्टत्वमिति बोध्यम्। अथवा सगरैः खातादन्य एव ब्रह्मसृष्टः समुद्र इह सागरशब्देन प्रतिपाद्यत इति देवाधिकत्वाद् ब्रह्मणस्तदीयः सागर उत्कृष्ट इति बोध्यम्॥२४ ॥
 
 [[५०८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And of the household priests of kings, O son of Prithâ, know Me the chief one, Brihaspati; of generals I am Skanda, of lakes I am the Ocean.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+पुरोधसामिति । सरांसि पुण्यतीर्थानि तेषां मध्ये सागरोऽहम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पुरोधसामिति । पुरोधसां मध्ये बृहस्पतेर्मुख्यत्वात् तं मां मद्धिभूतित्वेन वा विद्धीत्याह—बृहस्पतिमिति । प्रज्ञाबाहुल्यात् । सेनानीनां देवसेनापतिरहमित्याह—स्कन्द इति । अकुण्ठितपराक्रमत्वात् । सरसां देवखातानां समुद्रो ऽस्मीत्याह—सागर इति ।  
+भृग्वेकाक्षरजपयज्ञहिमाद्रयो ऽपि मद्धिभूतित्वेन सेव्या इत्याचष्टे—
 </details>
 </details>
 
@@ -118,6 +140,11 @@ reservoirs); I am sagarah, the sea.
 
 ॥10.24॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+O Partha, know Me to be Brihaspati the foremost of Purohitás (priests); of generals I am Skanda; of reservoirs of water I am the Ocean;
+</details>
 </details>
 
 </div>
@@ -127,12 +154,25 @@ reservoirs); I am sagarah, the sea.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.24 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम् ।  
+सेनान्यामप्यहं स्कन्दः सरसामस्मि सागरः ॥ २४ ॥
+
+पुरोधसां राजगुरुणां मध्ये मुख्यं प्रधानं  
+बृहस्पतिं देवराजगुरुं मां विद्धि तस्य तेषु प्रकृष्टत्वात् ।  
+सेनान्यां चमूनायकानां मध्ये चमूनायकः स्कन्दः कुमारः  
+अहम् तस्य तन्मध्ये वीर्यातिशययोगात् प्राधान्यम् । सरसां  
+जलाशयानां मध्ये सागरः समुद्रोऽहम्, तन्मध्ये  
+नानारत्नप्रभवहेतुत्वादिना सागरस्य प्राधान्यम् ॥ २४ ॥
 </details>
 </details>
 
@@ -206,6 +246,16 @@ Of generals, I am Skanda. Of reservoirs of water, I am the ocean.
 माम् Me; विद्धि know; पार्थ O Partha; बृहस्पतिम् Brihaspati; सेनानीनाम्
 among generals; अहम् I; स्कन्दः Skanda; सरसाम् among lakes; अस्मि (I)
 am; सागरः the ocean.Commentary Brihaspati is the chif priest of the gods. He is the househld priest of Indra.Skanda is Kartikeya or Lord Subramanya. He is the general of the hosts of the gods.Of things holding water -- natural reservoirs or lakes -- I am the ocean.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Know that I am Brihaspati, the foremost among priests, O Pārtha; of army leaders I am Skanda, of natural reservoirs I am the ocean.
+</details>
+
+<details><summary>Telang</summary>
+
+And know me, O Arguna! to be Brihaspati, the chief among domestic priests. I am Skanda among generals. I am the ocean among reservoirs of water.
 </details>
 </details>
 

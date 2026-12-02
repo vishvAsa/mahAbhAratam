@@ -29,6 +29,11 @@ title_full = "069 दमयन्तीका अपने पिताके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sudeva said, 'There is a virtuous and illustrious ruler of the Vidarbhas, Bhima by name. This blessed lady is his daughter, and widely known by the name of Damayanti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदर्भराजो धर्मात्मा भीमो नाम महाद्युतिः।  
@@ -54,6 +59,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there is a king ruling the Nishadhas, named Nala, the son of Virasena. This blessed lady is the wife of that wise and righteous monarch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा तु नैषधो नाम वीरसेनसुतो नलः।  
@@ -74,6 +84,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Defeated at dice by his brother, and despoiled of his kingdom, that king, accompanied by Damayanti, went away without the knowledge of any one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स द्यूतेन जितो भ्रात्रा हृतराज्यो महीपतिः।  
@@ -93,6 +108,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We have been wandering over the whole earth in search of Damayanti. And that girl is at last found in the house of thy son. No woman existeth that is her rival in beauty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +159,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Between the eye-brows of this ever-youthful damsel, there is an excellent mole from birth, resembling a lotus. Noticed by us (before) it seems to have disappeared, covered, (as her forehead is) with (a coat of) dust even like the moon hid in clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्यामायाः पद्मसंकाशो लक्षितोऽन्तर्हितो मया।  
@@ -162,6 +187,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Placed there by the Creator himself as an indication of prosperity and wealth, that mole is visible faintly, like the cloud-covered lunar crescent of the first day of the lighted fortnight. And covered as her body is with dust, her beauty hath not disappeared. Though careless of her person, it is still manifest, and shineth like gold. And this girl--goddess-like--capable of being identified by this form of hers and that mole, hath been discovered by me as one discovereth a fire that is covered, by its heat!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -187,6 +217,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"O king, hearing these words of Sudeva, Sunanda washed the dust that covered the mole between Damayanti's eye-brows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वचनं तस्य सुदेवस्य विशाम्पते।  
@@ -206,6 +241,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thereupon it became visible like the moon in the sky, just emerged from the clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +271,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing that mole, O Bharata, Sunanda and the queen-mother began to weep, and embracing Damayanti stood silent for a while.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +303,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the queen-mother, shedding tears as she spoke, said in gentle accents, 'By this thy mole, I find that thou art the daughter of my sister.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृज्य बाष्पं शनकै राजमातेदमब्रवीत्।  
@@ -277,6 +327,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O beauteous girl, thy mother and I are both daughters of the high-souled Sudaman, the ruler of the Dasarnas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +353,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She was bestowed upon king Bhima, and I on Viravahu. I witnessed thy birth at our father's palace in the country of the Dasarnas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमस्य राज्ञः सा दत्ता वीरबाहोरहं पुनः।  
@@ -317,6 +377,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O beautiful one, my house is to thee even as thy father's.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +409,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And this wealth, O Damayanti, is thine as much as mine.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां प्रहृष्टेन मनसा दमयन्ती विशाम्पते।  
@@ -363,6 +433,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As this, O king, Damayanti bowing down to her mother's sister with a glad heart, spake unto her these words, 'Unrecognised, I have still lived happily with thee, every want of mine satisfied and myself cared for by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +485,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And happy as my stay hath been, it would, without doubt, be happier still. But, mother, I have long been an exile.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारकौ च हि मे नीतौ वसतस्तत्र बालकौ।  
@@ -439,6 +519,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee, therefore, to grant me permission (to depart). My son and daughter, sent to my father's palace, are living there. Deprived of their father, and of their mother also, how are they passing their days stricken with sorrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि चापि प्रियं किंचिन्मयि कर्तुमिहेच्छसि।  
@@ -463,6 +548,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou wishest to do what is agreeable to me, do thou without loss of time, order a vehicle, for I wish to go to the Vidarbhas.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा न चिरादेव विदर्भानगमत् पुनः।  
@@ -485,6 +575,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this, O king, the sister to (Damayanti's) mother, with a glad heart, said, 'So be it'. And the queen-mother with her son's permission, O chief of the Bharatas, sent Damayanti in handsome litter carried by men, protected by a large escort and provided with food and drink and garments of the first quality. And soon enough she reached the country of the Vidarbhas. And all her relatives, rejoicing (in her arrival) received her with respect. And seeing her relatives, her children, both her parents, and all her maids, to be well, the illustrious Damayanti, O king, worshipped the gods and Brahmanas according to the superior method. And the king rejoiced at beholding his daughter gave unto Sudeva a thousand kine and much wealth and a village. And, O king, having spent that night at her father's mansion and recovered from fatigue, Damayanti addressed her mother, saying, 'O mother, if thou wishest me to live, I tell thee truly, do thou endeavour to bring Nala, that hero among men.' Thus addressed by Damayanti, the venerable queen became filled with sorrow. And bathed in tears, she was unable to give any answer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वान् कुशलिनो दृष्ट्वा बान्धवान् दारकौ च तौ।  
@@ -506,6 +601,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding her in that plight, all the inmates of the inner apartments broke out into exclamation of 'Oh!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +656,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And 'Alas'! and began to cry bitterly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -629,6 +734,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then the queen addressed the mighty monarch Bhima, saying, 'Thy daughter Damayanti mourneth on account of her husband.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीमं महाराजं भार्या वचनमब्रवीत्।  
@@ -648,6 +758,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nay, banishing away all bashfulness, she hath herself, O king, declared her mind to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +790,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let thy men strive to find out (Nala) the righteous.' Thus informed by her the king sent the Brahmanas under him in all directions, saying, 'Exert ye to discover Nala.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तया प्रदेशितो राजा ब्राह्मणान् वशवर्तिनः।  
@@ -699,6 +819,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those Brahmanas, commanded by the ruler of the Vidarbhas (to seek Nala) appeared before Damayanti and told her of the journey they were about to undertake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -762,6 +887,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhima's daughter spake unto them saying, 'Do ye cry in every realm and in every assembly, 'O beloved gambler, where hast thou gone cutting off half of my garment, and deserting the dear and devoted wife asleep in the forest?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व नु त्वं कितवच्छित्त्वा वस्त्रार्धं प्रस्थितो मम।  
@@ -808,6 +938,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that girl, as commanded by thee stayeth expecting thee, clad in half a piece of cloth and burning with grief!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या रुदत्याः सततं तेन शोकेन पार्थिव।  
@@ -839,6 +974,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, O hero, relent towards, and answer, her who incessantly weepeth for that grief. This and more ye will say, so that he may be inclined to pity me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमन्यच्च वक्तव्यं कृपां कुर्याद् यथा मयि।  
@@ -863,6 +1003,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Assisted by the wind, fire consumeth the forest. (Further, ye will say that) the wife is always to be protected and maintained by the husband. Why then, good as thou art and acquainted with every duty, hast thou neglected both the duties?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -920,6 +1065,13 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of fame and wisdom, and lineage, and kindness, why hast thou be unkind? I fear, this is owing to the loss of my good luck! Therefore, O tiger among men, have pity on me. O bull among men!
+
+I have heard it from thee that kindness is the highest virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् कुरुष्व नरव्याघ्र दयां मयि नरर्षभ।  
@@ -960,6 +1112,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Speaking so, if anybody answereth you, that person should by all means, be known, and ye should learn who he is, and where he dwelleth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चैवं वचनं श्रुत्वा ब्रूयात् प्रतिवचो नरः।  
@@ -986,6 +1143,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And ye foremost of regenerate ones, do ye bring me the words of him who hearing this your speech will chance to answer. Ye should also act with such care that no one may know the words ye utter to be at my command, nor that ye will come back to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा च वो न जानीयाद् ब्रुवतो मम शासनात्।  
@@ -1011,6 +1173,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And ye should also learn whether that answers is wealthy, or poor, or destitute of power, in fact all about him.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वासौ समृद्धः स्याद् यदि वाप्यधनो भवेत्।  
@@ -1033,6 +1200,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Thus instructed by Damayanti, O king, the Brahmanas set out in all directions in search of Nala overtaken with such disaster. And the Brahmanas, O king, searched for him in cities and kingdoms and villages, and retreats of ascetics, and places inhabited by cow-herds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तास्त्वगच्छंस्ते ब्राह्मणाः सर्वतो दिशम्।  
@@ -1054,6 +1226,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, wherever they went they recited the speeches that Damayanti had directed them to do."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

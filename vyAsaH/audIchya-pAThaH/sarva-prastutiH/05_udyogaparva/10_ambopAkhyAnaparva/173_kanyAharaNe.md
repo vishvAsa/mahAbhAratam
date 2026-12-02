@@ -30,6 +30,11 @@ title_full = "173 अम्बोपाख्यानका आरम्भ—�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana said, 'For what reason, O chief of the Bharatas, wilt thou not slay Sikhandin even if thou beholdest him approach thee as a foe with arms upraised?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं भरतश्रेष्ठ नैव हन्याः शिखण्डिनम्।  
@@ -54,6 +59,11 @@ _दुर्योधनने पूछा—_ भरतश्रेष्ठ!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hadst, O mighty-armed one, formerly told me,--I will slay the Panchalas with the Somakas'--O son of Ganga, tell me, O grandsire (the reason of the present reservation),'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +90,11 @@ _दुर्योधनने पूछा—_ भरतश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Listen, O Duryodhana, to this history, with all these lords of earth, as to why I will not slay Sikhandin even if I behold him in battle!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु दुर्योधन कथां सहैभिर्वसुधाधिपैः।  
@@ -101,6 +116,11 @@ _भीष्मजीने कहा—_ दुर्योधन! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My father, Santanu, O king, was celebrated over all the world. O bull of the Bharata race, that king of virtuous soul paid his debt to nature in time, Observing my pledge, O chief of the Bharatas, I then installed my brother, Chitrangada, on the throne of the extensive kingdom of the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +148,11 @@ _भीष्मजीने कहा—_ दुर्योधन! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After Chitrangada's demise, obedient to the counsels of Satyavati, I installed, according to the ordinance, Vichitravirya as king. Although young in age, yet being installed duly by me, O monarch, the virtuous Vichitravirya looked up to me in everything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +193,11 @@ _भीष्मजीने कहा—_ दुर्योधन! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of marrying him, I set my heart upon procuring daughters from a suitable family.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +243,11 @@ _भीष्मजीने कहा—_ दुर्योधन! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(At that time) I heard, O thou of mighty arms, that three maidens, all unrivalled for beauty, daughters of the ruler of Kasi, by name Amva, Amvika, and Amvalika would select husbands for themselves, and that all the kings of the earth, O bull of the Bharata's race, had been invited. Amongst those maidens Amva was the eldest, Amvika the second, while the princess Amvalika, O monarch, was the youngest. Myself repairing on a single car to the city of the ruler of Kasi, I beheld, O thou of mighty arms, the three maidens adorned with ornaments and also all the kings of the earth invited thither on the occasion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानश्च समाहूताः पृथिव्यां भरतर्षभ।  
@@ -255,6 +290,11 @@ _भीष्मजीने कहा—_ दुर्योधन! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O bull of Bharata's race, challenging to battle all those kings who were ready for the encounter, I took up those maidens on my car and repeatedly said unto all the kings assembled there these words--Bhishma, the son of Santanu, is carrying away by force these maidens. Ye kings, strive ye all to the best of your power for rescuing them!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं तान् नृपान् सर्वानाहूय समरे स्थितान्।  
@@ -277,6 +317,11 @@ _भीष्मजीने कहा—_ दुर्योधन! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By force do I take them away, ye bulls among men, making you spectators of my act!--At these words of mine those rulers of the earth sprang up with weapons unsheathed. And they angrily urged the drivers of their cars, saying, 'Make ready the cars,--Make ready the cars.' And those monarchs sprang up to the rescue, with weapons unsheathed; car-warriors on their cars resembling masses of clouds, those fighting from elephants, on their elephants, and others on their stout and plump steeds. Then all those kings, O monarch, surrounded me on all sides with a multitudinous number of cars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +417,11 @@ _भीष्मजीने कहा—_ दुर्योधन! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With a shower of arrows, I stopped their onrush on all sides and vanquished them like the chief of celestials vanquishing hordes of Danavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानहं शरवर्षेण समन्तात् पर्यवारयम्।  
@@ -392,6 +442,11 @@ _भीष्मजीने कहा—_ दुर्योधन! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Laughingly, with easiness I cut down the variegated standards, decked with gold, of the advancing kings, with blazing shafts, O bull of Bharata's race!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपातयं शरैर्दीप्तैः प्रहसन् भरतर्षभ।  
@@ -411,6 +466,11 @@ _भीष्मजीने कहा—_ दुर्योधन! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that combat I overthrew their steeds and elephants and car-drivers, each with a single arrow. Beholding that lightness (of hand) of mine, they desisted (from the fight) and broke.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +493,11 @@ _भीष्मजीने कहा—_ दुर्योधन! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having vanquished all those rulers of the earth, I came back to Hastinapura, I then, O thou of mighty arms, made over those maidens, intending them for my brothers to Satyavati and represented unto her everything I had done.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

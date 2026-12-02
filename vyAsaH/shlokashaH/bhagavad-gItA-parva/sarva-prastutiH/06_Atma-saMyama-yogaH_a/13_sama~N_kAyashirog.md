@@ -40,6 +40,11 @@ title = "13 समङ् कायशिरोग्रीवम्"
 
 6.13 - 6.14 Keeping the trunk, head and neck erect and motionless; well seated in order to be steady; looking not in any direction but gazing at the tip of the nose; serene, i.e., holding the mind extremely peaceful; fearless; firm in the vow of celibacy; holding the mind in check; and fixing his thoughts on Me - he should sit in Yoga, i.e., remain concentrated and intent on Me, i.e., he should concentrating on Me only.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Keeping the body, head and neck straight, unmoving and firm, fixing the gaze on the nose-tipfootnote{See note 1. p: 189. The tip of the nose is the directrix to bring the gaze to the middle of the eye-brows.} (so as to be) unwandering into space,
+</details>
 </details>
 
 </div>
@@ -132,6 +137,7 @@ title = "13 समङ् कायशिरोग्रीवम्"
 सन्नासीतेत्युत्तरेण संबन्धः।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 सममिति। कायशिरोग्रीवं सममचलं च धारयन् स्थिरो भूत्वा स्वं नासिकाग्रं सम्प्रेक्ष्येव दिशश्चानवलोकयन् सन् प्रशान्तात्मा विगतभीः ब्रह्मचारिव्रते स्थितश्च सन् , योगीति शेषः, मनः संयम्य मच्चित्तः युक्तः मत्परश्च सन् , आसने इति शेषः। आसीत इति श्लोकद्वयस्यान्वयः। [^१_३२८]कायशिरोग्रीवमिति समाहारत्वादेकत्वं क्लीबत्वं च। कायश्च शिरश्च ग्रीवा च तत्समाहारः कायशिरोग्रीवम्। कण्ठश्रोणिमध्यदेशोऽत्र कायः, ऊर्वादिकायस्यासनबन्धनेनैव समीकृतत्वादचलीकृतत्वाच्च। ग्रीवाग्रहणं स्पष्टार्थम् , शिरश्चलनं विना ग्रीवाचलनासम्भवात् , शिरसि समेऽचले च कृते सति ग्रीवायाः समत्वाचलत्वलाभाच्च। 
@@ -147,6 +153,23 @@ title = "13 समङ् कायशिरोग्रीवम्"
 [^१_३२९]: ‘स्वो ज्ञातौ, आत्मनि स्वं, त्रिष्वात्मीये, स्वोऽस्त्रियां धने’ (अमर. नानार्थ. २११) इति रामकविसंमता योजना। ‘स्वो ज्ञातौ आत्मनि, स्वं त्रिष्वात्मीये, स्वोऽस्त्रियां धने’ इति योजनायां तु नेदं युक्तम्।
 
 [[३२९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Holding erect and still the body, head, and neck, firm, gazing on the tip of his nose, without looking around;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सममिति द्वाभ्याम् । कायशिरोग्रीवं कायः कटेरूर्ध्वप्रदेशः । कायश्च शिरश्च ग्रीवा च कायशिरोग्रीवम् । समं ऋज्वचलं च यथा स्यात्तथा धारयन् । कायशिरोग्रीवे समतया ऋजुत्वेन धार्यमाणे पार्श्वयोः पश्चाच्च द्रष्टुं स्प्रष्टुं च न शक्यते, तथापि मशकपिपीलिकाद्युपद्रवे चलनं संभवति तन्निरासार्थमचलमित्युक्तम् । एवं कायशिरोग्रीवमृज्वचलं च धारयन् स्थिरः स्थाणुवन्निश्चलो भूत्वा स्वं स्वकीयं नासिकाग्रमेव चक्षुषा संप्रेक्ष्य । चक्षुषा नासिकाग्रं संप्रेक्ष्येत्युक्तिश्चक्षुषा तद्विषयं रूपं न गृह्णीयादिति नियमार्थं नतु नासिकाग्रदर्शनार्थम् । यदि नासिकाप्रदर्शनमेव विवक्षितं स्यात्तदा मनस्तदाकारेण तत्रैव स्थितं स्यात्, तेन चित्तस्य ब्रह्मण्यवस्थानं न संभवति, ब्रह्मणि चित्तस्थापनं खलु समाधिः । यत आत्मसंस्थं मनः कृत्वेत्युच्यते ततश्चक्षुषा नासिकाग्रदर्शनविधी रूपाग्रहणसूचनार्थमेव चक्षुषोरचाञ्चल्यार्थं च । तेन सिद्धं चक्षुषो यथारूपाग्रहणं तथा श्रोत्रादीनामपि शब्दाद्यग्रह्णमत्र विवक्षितमिति ज्ञातव्यम् । चक्षुषो रूपाग्रहणविधानादेव निदिध्यासुं नियमयति—दिशश्चानवलोकयन्निति । यद्यपि नासिकाग्रदर्शनविधिनेव तदतिरिक्तदर्शनं निषिद्धमेव भवति तथापि कचित्पुरस्तात्पश्चात्पार्श्वयोर्विपरीतशब्दोत्पत्तावपि दिशश्च प्राच्यादींश्चकारादात्मशरीरं चानवलोकयन्नेव युक्त आसीतेत्युत्तरेण संबन्धः ।  
+समकायशिरोग्रीवत्वं स्थिरत्वं नासिकाग्रदृष्ट्वत्वं दिगनवलोकनं च योगिनो योगसिद्धेरङ्गानीति सूचयित्वेतोऽप्यन्तरङ्गानि तत्सिद्धेर साधारणसाधनानि च सूचयन्नुक्तसाधनसंपन्नो यतिः समाधिं कुर्यादित्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सममिति । कायश्च शिरश्च ग्रीवा च कायशिरोग्रीवम् । सिद्धासनस्थकायस्यापादमस्तकं सममवक्रमचलं धारयन् स्थिरो दृढप्रयत्नो भूत्वा अर्धोन्मीलितचक्षुर्भ्यां स्वनासिकाऽग्रं संप्रेक्ष्य दश दिशश्चानवलोकयन्यथोक्तासन आसीतेत्यर्थः ।  
+प्रमादवृत्तिजुष्टस्यैकत्रावस्थानं कुत इति तत्राह—
 </details>
 </details>
 
@@ -165,6 +188,11 @@ title = "13 समङ् कायशिरोग्रीवम्"
 ॥6.12 6.14॥ उपविश्यासन इत्यत्रापि योगशब्द एवमेव व्याख्येय इत्याह
 योगमिति। स्थानविवेकार्थं युञ्ज्यादित्युक्तम् कुर्यादिति यावत्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Holding his body, his head and neck all erect and motionless, firm (in his seat), closely looking to the tip of the nose, without turning the eyes to the several directions.
+</details>
 </details>
 
 </div>
@@ -174,12 +202,18 @@ title = "13 समङ् कायशिरोग्रीवम्"
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥6.10 6.15॥ ननु जितात्मनः इत्युक्तम् तत्कथं तज्जय इत्याशङ्क्य आरुरुक्षोः कश्चिदुपायः कायसमत्वादिकः +++(SN कायसमुद्धारकः)+++ चित्तसंयम उपदिश्यते योगीत्यादि अधिगच्छतीत्यन्तम्। आत्मानं च चित्तं च युञ्जीत एकाग्रीकुर्यात्। सततमिति न परिमितं कालम्। एकाकित्वादिषु सत्सु एतद्युज्यते +++(N युञ्जीत)+++ नान्यथा। आसनस्थैर्यात् कालस्थैर्ये +++(S कालस्थैर्यम्)+++ चित्तस्थैर्यम्। चित्तक्रियाः संकल्पात्मनः अन्याश्चेन्द्रियक्रिया येन यताः नियमं नीताः। धारयन् यत्नेन। नासिकाग्रस्यावलोकने सति दिशामनवलोकनम्। मत्परमतया युक्त आसीत +++(N आसीत्)+++ इत्यर्थः +++(S omits इत्यर्थः)+++। एवमात्मानं युञ्जतः समादधतः शान्तिर्जायते यस्यां संस्थापर्यन्तकाष्ठा मत्प्राप्तिः+++(K प्राप्तिर्योगोऽस्तीति)+++।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.13 See Comment under 6.15
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+समं कायशिरोग्रीवं धारयन्नचलः स्थिरः ।  
+संपश्यन् नासिकाग्रं स्वं दिशश्चानवलोकयन् ॥ १४ ॥
 </details>
 </details>
 
@@ -263,6 +297,16 @@ There is an intimate connection between the body and the mind.You should not sha
 There may be distraction of the mind also. Do not strain the eyes.
 Practise gently. When you practise concentration at the tip of the nose you will experience DivyaGandha (various aromas). When you concentrate your gaze at the Ajna Chakra you will experience DivyaJyotis (perception of supraphenomenal lights). This is an experience to give you encouragement; push you up in the spiritual path and convince you of the existence of transcendental or supraphysical things. Do not stop your Sadhana. Yogins and those Bhaktas who meditate on Lord Siva concentrate on the Ajna Chakra with the Bhrumadhya Drishti. You can select whichever Drishti suits you best.Though the gaze is directed towards the tip of the nose when the eyes are halfclosed and the eyalls are steady the mind should be fixed only on the self. Therefore you will have to gaze; as it were; at the tip of the nose. In chapter VI; verse 25; the Lord says Having made the mind abide in the Self; let him not think of anything.
 Gazing at the tip of the nose will soon bring about concentration of the mind.Whichever be the point selected; visualise your own tutelary deity there and feel His Living Presence.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Holding the trunk, head and neck erect and steady, becoming firm, fixing the gaze on the tip of his nose and not looking around, tranquil in mind, fearless, practising continence, controlling the mind, intent on Me, he should sit absorbed having Me as the supreme goal.
+</details>
+
+<details><summary>Telang</summary>
+
+Holding his body, head, and neck even and unmoved, (remaining) steady, looking at the tip of his own nose, and not looking about in (all) directions, with a tranquil self, devoid of fear, and adhering to the rules of Brahmakârins, he should restrain his mind, and (concentrate it) on me, and sit down engaged in devotion, regarding me as his final goal.
 </details>
 </details>
 

@@ -149,6 +149,11 @@ _संजयने कहा—_ भारत! सिंधुराज जय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 6–7)</summary>
+
+Beholding the ruler of the Kamvojas slain, as also Alamvusha and many other allies of mine, what object can I have for preserving my life?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन किमेवं मां वाक्‌शरैरपि कृन्तसि।  
@@ -196,6 +201,11 @@ _द्रोणाचार्य बोले—_ दुर्योधन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those unretreating heroes who, fighting for my sake and struggling to the utmost of their powers to vanquish my foes, have laid down their lives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवध्यं निहतं दृष्ट्वा संयुगे देवदानवैः।  
@@ -220,6 +230,11 @@ _द्रोणाचार्य बोले—_ दुर्योधन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 9–14)</summary>
+
+I shall today, O scorcher of foes, exerting the utmost measure of my might, free myself from the debt that I owe them and gratify them with oblations of water by repairing to the Yamuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +346,11 @@ _द्रोणाचार्य बोले—_ दुर्योधन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 15–23)</summary>
+
+O foremost of all bearers of arms, I tell thee truly and swear by the good acts I have performed, by the prowess I possess and by my sons, that slaying all the Panchalas with the Pandavas, I shall obtain peace of mind, or slain by them in battle I shall repair to those regions whither those allies of mine have gone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +524,11 @@ _द्रोणाचार्य बोले—_ दुर्योधन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall certainly proceed thither whither those bulls among men, slain, while engaged in battle for my sake, by Arjuna have gone!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मय्येव हि विशेषेण तथा दुर्योधन त्वयि।  
@@ -523,6 +548,11 @@ _द्रोणाचार्य बोले—_ दुर्योधन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 25–28)</summary>
+
+Our allies, seeing that they are not well-protected by us, no longer desire to stand by us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +640,13 @@ _द्रोणाचार्य बोले—_ दुर्योधन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, they now regard the Pandavas to be preferable to ourselves.
+
+Thyself, of sure aim, hast ordained our extermination in battle, for thou treatest Arjuna leniently, since he is thy disciple.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्ये महारथानां च यत्राहन्यत सैन्धवः।  
@@ -629,6 +666,11 @@ _द्रोणाचार्य बोले—_ दुर्योधन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for this that all those have been slain who had endeavoured to secure victory to us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -658,6 +700,11 @@ _द्रोणाचार्य बोले—_ दुर्योधन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seems that only Karna now wishes us victory. The man of weak understanding who without duly examining another, accepteth him for a friend and engageth him in concerns that require friends for their accomplishment, is certain to suffer injury even so hath this affair of mine been managed by my best friend!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्रापश्यं हतं भीष्मं पश्यतस्तेऽनुजस्य वै।  
@@ -679,6 +726,11 @@ _द्रोणाचार्य बोले—_ दुर्योधन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 33–36)</summary>
+
+I am exceedingly covetous, sinful, crooked-hearted, and characterised by avarice! Alas, king Jayadratha hath been slain, and Somadatta's son also of great energy, and the Abhishahas, the Surasenas, the Sivis, and the Vasatis!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +818,11 @@ _द्रोणाचार्य बोले—_ दुर्योधन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 37–38)</summary>
+
+I shall go thither today whither those bulls among men, slain, while engaged in battle for my sake, by Arjuna, have gone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मार्थकामकुशलो धर्मार्थावप्यपीडयन् ।  
@@ -806,6 +863,11 @@ _द्रोणाचार्य बोले—_ दुर्योधन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 39–40)</summary>
+
+In the absence of those bulls among men, I have no need for life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष त्वहमनीकानि प्रविशाम्यरिसूदन ।  
@@ -845,6 +907,11 @@ _द्रोणाचार्य बोले—_ दुर्योधन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O preceptor of the sons of Pandu, let me have thy permission in this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

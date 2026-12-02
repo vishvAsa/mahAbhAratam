@@ -79,6 +79,11 @@ _भीष्मजी कहते हैं—_ राजा युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Having cast off the status of a worm and taken birth as a Kshatriya of great energy, the person (of whom I am speaking), remembering his previous transformations, O monarch, began to undergo severe austerities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षात्रं देवव्रतं कीट भूतानां परिपालनम्।  
@@ -107,6 +112,15 @@ _व्यासजीने कहा—_ पूर्वजन्मके क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding those severe austerities of the Kshatriya who was well-conversant with religion and wealth, the Island-born Krishna, that foremost of Brahmanas, went to him.'
+
+"Vyasa said, The penances that appertain, O worm, to the Kshatriya order consist of the protection of all creatures. Do thou regard these duties of the Kshatriya order to be the penances laid down for thee. Thou shalt then attain to the status of a Brahmana. Ascertaining what is right and what is wrong, and cleansing thy soul, do thou duly cherish and protect all creatures, judiciously gratifying all good desires and correcting all that is unholy. Be thou of cleansed soul, be thou contented and be thou devoted to the practice of righteousness. Conducting thyself in this way, thou wilt then, when thou castest off thy life-breaths, become a Brahmana!'
+
+"Bhishma continued, 'Although he had retired into the woods, yet, O Yudhishthira, having heard the words of the great Rishi he began to cherish and protect his subjects righteously. Soon, O best of kings, that worm, in consequence of the due discharge of the duty of protecting his subjects, became a Brahmana after casting off his Kshatriya body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +173,13 @@ _भीष्मजी कहते हैं—_ नृपश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding him transformed into a Brahmana, the celebrated Rishi, viz., the Island-born Krishna of great wisdom, came to him.'
+
+"Vyasa said, 'O chief of Brahmanas, O blessed one, be not troubled (through fear of death)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं ब्राह्मणं दृष्ट्वा पुनरेव महायशाः।  
@@ -205,6 +226,11 @@ _व्यासजीने कहा—_ ब्राह्मणशिरो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who acts righteously attains to respectable birth. He, on the other hand, who acts unrighteously attains to a low and vile birth, O thou that art conversant with righteousness, one attains to misery agreeably the measure of one's sin. Therefore, O worm, do not be troubled through fear of death. The only fear thou shouldst entertain is about the loss of righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपद्यति धर्मज्ञ यथापापफलोपगम् ।  
@@ -236,6 +262,15 @@ _व्यासजीने कहा—_ ब्राह्मणशिरो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, go on practising righteousness.'
+
+"The worm said, 'Through thy grace, O holy one, I have attained from happy to happier positions! Having obtained such prosperity as has its roots in righteousness, I think, my demerits have been lost.'
+
+"Bhishma said, 'The worm having, at the command of the holy Rishi, attained to the status of a Brahmana that is so difficult to attain, caused the earth to be marked with a thousand sacrificial stakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +305,11 @@ _भूतपूर्व कीटने कहा—_ भगवन्! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That foremost of all persons conversant with Brahma then obtained a residence in the region of Brahman himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवद्वचनात् कीटो ब्राह्मण्यं प्राप्य दुर्लभम् ॥ १२ ॥  
@@ -299,6 +339,11 @@ _भीष्मजी कहते हैं—_ राजन्! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O son of Pritha, the worm attained to the highest status, viz., that of eternal Brahma, as the result of his own acts done in obedience to the counsels of Vyasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवाप च पदं कीटः पार्थ ब्रह्म सनातनम्।  
@@ -318,6 +363,11 @@ _भीष्मजी कहते हैं—_ राजन्! भगवा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those bulls among Kshatriyas, also, who have cast off their life-breaths (on the field of Kurukshetra) exerting their energy the while, have all attained to a meritorious end. Therefore O king, do not mourn on their account.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

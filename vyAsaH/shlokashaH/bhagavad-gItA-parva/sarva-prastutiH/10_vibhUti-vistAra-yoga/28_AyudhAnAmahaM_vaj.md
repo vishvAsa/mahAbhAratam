@@ -40,6 +40,11 @@ title = "28 आयुधानामहं वज्रम्"
 
 10.26 - 10.29 Of trees I am Asvattha which is worthy of worship. Of celestial seers I am Narada. Kamadhuk is the divine cow. I am Kandarpa, the cause of progeny. Sarpas are single-headed snakes while Nagas are many-headed snakes. Aatic creatures are known as Yadamsi. Of them I am Varuna. Of subdures, I am Yama, the son of the sun-god.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Of weapons, I am Vajra; of kine, the Kāmadhuk; the procreator Kandarpa, I am; and of serpents (sarpas) Vāsuki.
+</details>
 </details>
 
 </div>
@@ -98,9 +103,26 @@ serpents.
 तत्र सर्पाणां मध्ये तेषां राजा वासुकिरहमस्मि।
 </details>
 
+
 <details><summary>रामरायः - २८</summary>
 
 आयुधानामिति। आयुधानां खड्गादीनां मध्ये। किं तद् वज्रम्? अत आह— दधीचीति। तथा च तपःसारभूतत्वाद् वज्रस्योत्कर्षः। दुहन्ति इष्टानि दिशन्तीति दोग्ध्र्यः, कामदायिन्यो धेनवः। तासां मध्ये वसिष्ठसम्बन्धिनी समुद्रमथनोद्भवा कामधेनुः अहमस्मि। विश्वामित्रसैन्यनिषूदनसमये म्लेच्छाद्युत्पादनरूपस्य वसिष्ठधेनुसामर्थ्यस्य प्रसिद्धत्वादिति भावः। सामान्येति। क्षीराब्धे- रजातेति भावः। अस्मिन् पक्षे धेनवः पयोदोग्ध्र्यः गावः, तन्मध्ये कामदोग्धृत्वात् कामधुग् धेनुरुत्कृष्टा।\[प्रजन इति।\] जनयितॄणामिति शेषः। प्रजनः कन्दर्पोऽहमस्मि। तपआदिद्वारा प्रजासर्जकेभ्यो दक्षादिप्रजापतिभ्यः मैथुनद्वारा प्रजासर्जकः कन्दर्प उत्कृष्टः। मैथुनेनैव प्रजावृद्धेर्जातत्वात् , मैथुनस्य च कन्दर्पाधीनत्वात्। न हि निष्कामस्य मैथुनप्रवृत्तिः। इदमेव प्रजनयितेति शब्देन सूचितवान् भाष्यकारः। प्रकर्षेण विस्तरेण \[विस्तारेण\] जनयिता प्रजनयितेति व्युत्पत्तेः। सृष्टिहेतूनामपि विद्याकालकर्मादीनां मध्ये कन्दर्पः श्रेष्ठः। ईश्वरसङ्कल्पस्यैव कामत्वात् , तस्यैव सृष्टौ प्रधानहेतुत्वाच्च। ‘तदैक्षत बहु स्या’मिति श्रुतेः। सृष्टेः सङ्कल्पपूर्वकत्वात्। एवं कन्दर्पस्य सृष्टिं प्रति प्रकृष्टहेतुत्वादेव प्रकर्ष इति सूचयितुं प्रजन इति विशेषणम्। प्रकर्षेण जनयतीति प्रजन इति वा। कामानां मध्ये प्रजनः प्रजनयिता पुत्रोत्पत्त्यर्थः कन्दर्पः कामोऽहमस्मीति वा। यद्वा सुन्दराणामिति शेषः। जयन्तवसन्तनलकूबरादीनां मध्ये कन्दर्पस्य श्रेष्ठत्वम् , प्रजनयितृत्वात्। कन्दर्पो हि स्त्रीपुरुषयोर्मोहको घटयिता च। सर्पभेदानामिति। एकशिरसामित्यर्थः। सविषाणामिति श्रीधरः। वासुकेः एकशिरस्कत्वात् सर्पजातीयत्वम्॥२८॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of weapons I am the thunderbolt, of cows I am the Kâmadhuk, I am the progenitor Kandarpa, of serpents I am Vâsuki.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+आयुधानामिति । कामधुक् कामधेनुः । प्रजनयिता कन्दर्पः कामोऽहम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+आयुधानामिति । आयुधानामायोधनकरणानां मध्ये दधीचिमुन्यस्थिसंभवः पविरहमस्मीत्याह—वज्रमिति । क्षीरमात्रं दोग्धॄणां मध्ये वसिष्ठादेः वाञ्छितार्थप्रदा धेनुरहमस्मीत्याह—कामधुगिति । प्रकर्षेण जनयतीति व्युत्पत्त्या प्रजनो जनयिता ऽहमस्मीत्याह—कंदर्प इति । सर्पाणां सर्पराजो ऽस्मीत्याह—वासुकिरिति ।  
+अनन्तवरुणार्यमयमा अपि मद्विभूतय इत्याह—
 </details>
 </details>
 
@@ -118,6 +140,11 @@ serpents.
 
 ॥10.28॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of weapons I am Vajra (thunderbolt); of cows, I am Kamadhuk (Kāmadhenu that yields anything desired); and I am Kandarpa the great progenitor; of serpents I am Vasuki;
+</details>
 </details>
 
 </div>
@@ -127,12 +154,18 @@ serpents.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.28 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+आयुधानामहं वज्रं धेनूनामस्मि कामधुक् ।  
+प्रजनश्चास्मि कन्दर्पः सर्पाणामस्मि वासुकिः ॥ २८ ॥
 </details>
 </details>
 
@@ -206,6 +239,16 @@ among cows; अस्मि (I) am; कामधुक् kamadhenu; the heavenl
 Kandarpa (Kamadeva); सर्पाणाम् among serpents; अस्मि (I) am; वासुकिः
 Vasuki.Commentary Vajram the thunderbolt weapon made of the bones of Dadhichi an implement of warfare which can only be handled by Indra who has fininshed a hundred sacrifices.Kamadhuk The cow Kamadhenu of the great sage Vasishtha which yielded all the desired objects; also born of the ocean of milk.Kandarpa Cupid.Vasuki The Lord of hoodless or ordinary serpents.Sarpa (serpent) has only one head. Vasuki is yellowcoloured.
 Nagas have many heads. Ananta is firecoloured.Sridhara says that the Sarpa is poisonous and the Naga is nonpoisonous. Sri Ramanuja says that Sarpa has only one head and Naga has many heads.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of weapons I am the thunderbolt, of cows I am the Kāmadhenu, I am the productive passion, and of poisonous serpents I am Vāsuki.
+</details>
+
+<details><summary>Telang</summary>
+
+I am the thunderbolt among weapons, the wish-giving (cow) among cows. And I am love which generates. Among serpents I am Vâsuki.
 </details>
 </details>
 

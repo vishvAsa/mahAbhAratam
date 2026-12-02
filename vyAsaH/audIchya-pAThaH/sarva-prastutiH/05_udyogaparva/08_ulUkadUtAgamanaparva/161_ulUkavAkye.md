@@ -29,6 +29,11 @@ title_full = "161 पाण्डवोंके शिविरमें पह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Having reached the Pandava camp, the gambler's son (Uluka) presented himself before the Pandavas, and addressing Yudhishthira said, 'Thou art fully conversant with what envoys say!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेनानिवेशं सम्प्राप्तः कैतव्यः पाण्डवस्य ह।  
@@ -53,6 +58,15 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee not, therefore, to be angry with me if I repeat those words only which Duryodhana hath instructed me to tell!'
+
+"Hearing this, Yudhishthira said, 'Thou hast no fear., O Uluka! Tell us, without any anxiety what are the views of the covetous Duryodhana of limited sight!' Then in the midst and presence of the illustrious and high-souled Pandavas, of the Srinjayas, and Krishna possessed of great fame, of Drupada with his sons, of Virata, and of all monarchs, Uluka said these words.'
+
+"Uluka said, 'Even this is what the high-souled king Duryodhana hath in the presence of all the Kuru heroes, said unto thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +148,11 @@ _(संजय कहते_  हैं—) तब वहाँ बैठे ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen to those words, O Yudhishthira! Thou wert defeated at dice, and Krishna was brought into the assembly!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं त्वामब्रवीद् राजा धार्तराष्ट्रो महामनाः।  
@@ -161,6 +180,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this, a person who regardeth himself a man would be justified in giving way to wrath! For twelve years wert thou banished from home into the woods!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पराजितोऽसि द्यूतेन कृष्णा चानायिता सभाम्।  
@@ -180,6 +204,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For one whole year didst thou live in Virata's service. Remembering the reason there is for wrath, thy exile, and the persecution of Krishna, be a man, O son of Pandu!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +230,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though weak, Bhima yet, O Pandava, made a vow!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षं राज्यहरणं वनवासं च पाण्डव।  
@@ -220,6 +254,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let him, if able, drink the blood of Dussasana! Thy weapons have been properly worshipped and their presiding deities have been invoked!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +285,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The field of Kurukshetra also is without mire. The roads are even. Thy steeds are well-fed. Engage in battle, therefore, on the morrow, with Kesava as thy ally! Without having yet approached Bhishma in battle, why dost thou indulge in boasts?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोहाभिसारो निर्वृत्तः कुरुक्षेत्रमकर्दमम् ।  
@@ -271,6 +315,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like a fool that boasteth of his intention to ascend the mountains of Gandhamadana, thou, O son of Kunti, art indulging in a vain boast.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +348,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without having vanquished in battle the Suta's son (Karna) who is invincible, and Salya, that foremost of mighty persons, and that first of all warriors and equal unto Sachi's lord himself in combat, why, O son of Pritha, dost thou wish for sovereignty?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +385,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A preceptor in both the Vedas and the bow, he hath reached the end of both these branches of learning. Thou desirest in vain, O son of Pritha, to vanquish that leader of troops, the illustrious Drona, who fightest in the van, is incapable of being agitated, and whose strength knows no diminution. Never have we heard that the mountains of Sumeru have been crushed by the wind!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मे धनुषि चाचार्यं वेदयोरन्तगं द्वयोः।  
@@ -352,6 +411,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the wind will bear away Sumeru, heaven itself will fall down on the earth, the very Yugas will be reversed if what thou hast said unto me really taketh place!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +483,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is there fond of life, fighting from the back of an elephant or of a horse or from a car, that would return home (safe and sound), after having encountered that grinder of foes? What creature treading the earth with his feet, would escape with life from battle, having been attacked by Drona and Bhishma, or pierced with their terrible shafts? Like a frog within a well, why dost thou not realise the strength of this assembled host of monarchs, which resembleth the very celestial host, and which is protected by these kings like the gods protecting theirs in heaven, and which, swarming with the kings of the East, West, South, and North, with Kamvojas, Sakas, Khasas, Salwas, Matsyas, Kurus of the middle country, Mlechchhas, Pulindas, Dravidas, Andhras, and Kanchis, indeed, with many nations, all addressed for battle, is uncrossable like the swollen tide of Ganga? O fool of little understanding, how wilt thou fight with me while I am stationed in the midst of my elephant force?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं दर्दुरः कूपशयो यथेमां  
@@ -469,6 +538,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Having said these words unto king Yudhishthira, the son of Dharma, Uluka, turning his face then towards Jishnu, said unto him these words, 'Fight without bragging, O Arjuna!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा राजानं धर्मपुत्रं युधिष्ठिरम्।  
@@ -515,6 +589,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why dost thou brag so much? Success resulteth from the application of method. A battle is never won by bragging. If acts in this world, O Dhananjaya, succeeded in consequence only of boasts, then all men would have succeeded in their objects, for who is there that is not competent to brag?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदीदं कत्थनाल्लोके सिध्येत् कर्म धनंजय।  
@@ -536,6 +615,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I know that thou hast Vasudeva for thy ally.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +663,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know that thy Gandiva is full six cubits long. I know that there is no warrior equal to thee. Knowing all this, I retain thy kingdom yet!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयोदश समा भुक्तं राज्यं विलपतस्तव।  
@@ -599,6 +688,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A man never winneth success in consequence of the attribute of lineage. It is the Supreme Ordainer alone who by his fiat maketh (things hostile) friendly and subservient. For these thirteen years have I enjoyed sovereignty, while ye were weeping! I shall continue to rule in the same way, slaying thee with thy kinsmen! Where was thy Gandiva then when thou wert made a slave won at dice? Where, O Falguni, was Bhimasena's might then?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व तदा गाण्डिवं तेऽभूद् यत् त्वं दास पणैर्जितः।  
@@ -618,6 +712,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Your deliverance then came neither from Bhimasena armed with mace, nor from you armed with Gandiva, but from faultless Krishna. It was she, the daughter of Prishata's house, that delivered you all, sunk in slavery, engaged in occupations worthy only of the low, and working as servitors! I characterised ye as sesame seeds without kernel. That is very true, for, did not Partha bear a braid while living in Virata's city? In the cooking apartments of Virata, Bhimasena was fatigued with doing the work of a cook.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -659,6 +758,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this, O son of Kunti, is (evidence of) thy manliness!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवोचं यत् षण्ढतिलानहं वस्तथ्यमेव तत्।  
@@ -678,6 +782,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Flying from an encounter with braids and waist-bands thyself binding thy hair into a braid, thou wert employed in teaching the girls to dance!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +808,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is thus that Kshatriyas always inflict punishment on a Kshatriya!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतत् सदा दण्डं क्षत्रियाः क्षत्रिये दधुः।  
@@ -718,6 +832,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From fear of Vasudeva, or from fear of thyself, O Falguni, I will not give up the kingdom. Fight, with Kesava as thy ally!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -739,6 +858,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither deception, nor conjuror's tricks, nor jugglery can terrify an armed man ready for fight. On the other hand, all this provokes only his wrath!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न माया हीन्द्रजालं वा कुहका वापि भीषणा।  
@@ -758,6 +882,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A thousand Vasudevas, a hundred Falgunis, approaching me whose aim and weapons never go for nothing, will fly away in all directions, Encounter Bhishma in combat, or pierce the hills with thy head, or cross with the aid of thy two arms the vast and deep main!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -799,6 +928,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards my army, it is a veritable ocean with Saradwat's son as its large fish; Vivingsati, its smaller fish; Vrihadvala its waves; Somadatta's son its whale; Bhishma its mighty force; Drona its unconquerable alligator; Karna and Salya, its fishes and whirlpools; Kamvoja its equine head vomiting fire, Jayadratha its (submarine) rock, Purumitra its depth, Durmarshana its waters, and Sakuni its shores!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शारद्वतमहामीनं विविंशतिमहोरगम् ।  
@@ -824,6 +958,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When having plunged into this swelling ocean with its inexhaustible waves of weapons thou wilt from fatigue be deprived of thy senses, and have all thy relatives and friends slain, then will repentance possess thy heart!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -894,6 +1033,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then will thy heart turn away, O Partha, from the thought of ruling the earth like the heart of a person of impure deeds turning away from (hope of) heaven. Indeed, for thee to win a kingdom to rule is as impossible as for one not possessed of ascetic merit to obtain heaven!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -43,6 +43,11 @@ title = "23 अन्तवत्तु फलम्"
 7.23 The men of 'small understanding' means those whose understanding is poor, who worship only Indra and other divinities. The fruit of their worship is small and finite. Why; The worshippers of divinities like Indra go to the divinities. And Indra and other divinities possess limited joy and live only for a limited time. So if they attain eality of enjoyment with them, they also fall down along with them in due course; but My devotees, knowing that their acts are of the nature of My worship, renouncing attachment for finite, fruits, reach Me, having for their purpose the pleasing of Me alone. That is, they never more return to Samsara. For Sri Krsna teaches later on: 'But on reaching Me there is no rirth, O Arjuna' (8.16). Now Sri Krsna declares: 'But these others
 (i.e., who worship Indra etc.) regard as insignificant even My incarnations among men and other beings in order to make Myself easy for all to resort to.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But to those of small understanding, (all) fruit has an ending. The votaries of the deities join the deities; My votaries join Myself.'
+</details>
 </details>
 
 </div>
@@ -136,6 +141,7 @@ alone;' The answer is:
 तस्मात्साधूक्तमुदाराः सर्व एवैत इति।
 </details>
 
+
 <details><summary>रामरायः - २३</summary>
 
 अन्तवदिति। अन्तवान् साधनव्यापारः कारकव्यापारो येषां ते अन्तवत्साधनव्यापाराः। अतः कामिनामन्तवत्साधनव्यापा- रत्वादित्यर्थः। अल्पमेधसां ‘नित्यमसिच्प्रजामेधयो’रित्यसिच्। यजन्ते पूजन्ते। यज देवपूजादिष्विति धातुपाठः। मद्भक्ता आत्म- सेविनः, मामात्मानमनादिमनन्तं सच्चिदानन्दमयमीश्वरं परब्रह्म यान्ति; मुच्यन्त इति यावत्। आयासो भजनश्रमः। 
@@ -143,6 +149,23 @@ alone;' The answer is:
 इदं च देवयजनात्मभजनक्लेशसाम्यप्रतिपादनं स्थूलदृष्ट्यैव। सूक्ष्मदृष्ट्या तु अनेककारणोपसंहारपूर्वकदेवयजनमेवाति- क्लेशावहम्। आत्मयजनं तु सुलभमेव। ‘आत्मत्वात् सर्वभूतानां सिद्धत्वादिह सर्वतः’ इति प्रह्लादेनोक्तत्वाद् भागवते, कारकोपसंहारा- भावाच्च न कश्चिदपि क्लेशः। किन्तु विषयप्रवणस्य मनस आत्मन्यवस्थापनमेवेह क्लेशः। तच्चाविरक्तानां दुष्करमपि विरक्तानाम् अभ्यासवशेन सुकरमेव। विरक्तानां संन्यासिनामेव चात्मभजनेऽधिकार इति प्रागेवोक्तम्। तथा च देवयजने वाचिककायिकमानसिक- क्लेशास्त्रयः सन्ति, आत्मभजने तु मानसिकक्लेश एक एव। तस्मादात्मभजने देवयजनवन्नातीवायास इति बोध्यम्। 
 
 अनन्तफलाय मोक्षायात्मसायुज्यायेति यावत्। कष्टतरमतिकष्टं वर्तते जनानामिति शेषः। अल्पमेधसां तेषां तु तत्फलमन्तवद् भवति। तुशब्दात्प्राज्ञानां निष्कामानां मद्भक्तानामनन्तं फलं भवतीति सूच्यते॥२३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That result indeed is finite, (which accrues) to those men of small intellect. Worshippers of Gods (Devatās) go to Gods (Devatās); My devotees come unto Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अन्तवच्चिति । अल्पमेधसां अल्पा सदसद्विवेचनाऽसत्त्यागसदादानादिक्रियानर्हा मन्दा मेधा विवेकबुद्धिर्येषां तेषां कामिनां, तत्फलं उपवासनियमायासबहुर्थसाध्ययज्ञदानादिक्रियाप्रसन्नदेवताभ्य उपलब्धं फलं तदन्तवदेव । तुशब्दोऽवधारणार्थः । सेवाया महद्विषयत्वे फलस्यापि महत्त्वं तद्विपरीतत्वे विपरीतत्वं ऽमहत्सेवां द्वारमाहुर्विमुक्तेःऽ इति प्रसिद्धं राजभटसेवाद्यौ दृष्टं च, यस्मादेतैः सेविता देवताः सगुणत्वाददित्याः परिच्छिन्नाः सोपाधिकाश्चानीश्वराश्चाल्पविभूतयस्तासां सेवया भटसेवावदल्पमेव फलमनित्यं च तस्मात्तेषां कामिनां तत्तत्फलं ऽयो वा एतदक्षरं गार्ग्यत्रिदित्वारूꣳल्लोके जुहोति यजते तपस्तप्यते अन्तवदेवास्य तद्भवतिऽ इति श्रवणादन्तवन्नाशवदेव भवति नतु मोक्षवन्नित्यम् । नह्यनित्योपासनया नित्यं महत्फलं सिध्यति, यस्मादेवं तस्माद्देवयजो देवान्ब्रह्मादीनिन्द्रादीन्यजन्ति तत्तच्छास्त्रोक्तविधिना भजन्तीति देवयजो देवताभक्तास्तानेव देवान्यान्ति । ऽकर्मणा पितृलोको विद्यया देवलोकःऽ इति, ऽदेवो भूत्वा देवानप्येतिऽ इति च श्रवणात्तत्तत्सारूप्यं प्राप्य तत्तद्देवतालोकं प्राप्नुवन्ति । एतेन सगुणोपासकानां देहायासक्लेशोऽप्यर्थव्ययक्लेशोऽप्यल्पफलत्वक्लेशश्चेत्यहो कष्टमिति गम्यते । एवं सगुणोपासकानामुपासन! फलं प्रतिपाद्य ऽवासुदेवः सर्वमितिऽ ऽज्ञानवान्मां प्रपद्यतेऽ इत्युक्तमर्थं पुण्यात्मनां श्रोतॄणां विवेकवतां स्वोपास्तावेव श्रद्धा भूयादिति पुनरपि प्रतिपादयति-मद्भक्ता इति । अपिशब्दस्त्वर्थः । मद्भक्ताः सदसद्विवेकवैराग्यशमदमसंन्यासाद्युत्तमसाधनसंपत्त्या ब्रह्मविद्वर्यप्रसत्त्या च श्रवणमननाभ्यामात्मानं मां परं ब्रह्म ज्ञात्वाऽजस्रमेकात्मिकया भक्त्या ये भजन्ति ते मद्भक्ता यतयस्तु मां परं ब्रह्मैव यान्ति । ऽसंप्राप्यैनमृषयो ज्ञानतृप्ताः कृतात्मानो वीतरागाः प्रशान्ताः । ते सर्वगं सर्वतः प्राप्य धीरा युक्तात्मानः सर्वमेवाविशन्तिऽ इति श्रवणान्नित्यनिरतिशयानन्दं पुनरावृत्तिवर्जितं विदेहकैवल्यं प्राप्नुवन्तीत्यर्थः । ऽतेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यतेऽ इति, ऽयो मद्भक्तः स मे प्रियःऽ इति च ज्ञानिनोऽपि भक्तत्वप्रतिपादनादत्र मद्भक्ता इति ज्ञानिन एवोच्यन्ते न त्वितरे । पूर्वं ऽज्ञानवान्मां प्रपद्यतेऽ इति स्वभक्तस्यैव ज्ञानिनः स्वप्राप्तिप्रतिपादनादितरभक्तस्य वासुदेवः सर्वमिति ज्ञानासंभवाच्च, ऽसर्वारम्भपरित्यागीऽ इति सर्वकर्मपरित्यागायोगाच्च, ऽततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम्ऽ इति स्वस्वरूपं तत्त्वतो विज्ञातवत एव वक्ष्यति च विदेहमुक्तिम् । यत एवं ततोऽत्र भक्ता ब्रह्मविद एवेति ज्ञातव्यम् ।  
+ननु महापण्डिता उक्ता भक्ताः सर्वेऽपि शास्त्रार्थं सम्यग्विचार्य ज्ञात्वा त्वामेव प्रत्यगलक्षणमात्मानं निर्विशेषमविनाभूतमूपास्य कस्माद्विदेहमुक्तिं न प्राप्नुवन्तीत्याकाङ्क्षायामविद्यातत्काआर्योपहतचित्तत्वात् मद्विषयकं ज्ञानं विपरीतं विना समीचीनं नोदेति, तदभावान्मत्प्राप्त्यभाव इति बोधयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अन्तवदिति । अस्मत्प्रत्ययालम्बनभूतप्रत्यगात्मनः सकाशादियं देवता भिन्नेति परिच्छिन्नदृष्टत्वादल्पा मेधा प्रज्ञा येषां तेषामल्पमेधसां तत्तच्चित्तानुरोधेन तत्तद्देवतारूपं स्वीकृत्य सर्वेश्वरेण मया दत्तमपि तत्तत्फलं पशुपुत्रस्वर्गाद्यन्तवत् विनाशवदेवेत्यर्थः, तुशब्दस्यावधारणार्थत्वात् । अन्तवत्त्वमेव स्पष्टयति — देवानिति । देवानग्न्यादीन्यजन्तीति देवयजः, ते देवानन्तवतो यान्ति । त्वद्भक्ताः कं यान्तीति तत्राह— मामिति । मद्भक्तास्तु सर्वप्रत्यगभिन्नं मामेव यान्ति प्रत्यग्भावकबलितपरागभावत्वान्नित्यशुद्धबुद्धमुक्तस्वरूपा भवन्तीत्यर्थः ।  
+क्षुद्रदेवताऽपेक्षया परमदयालुत्वेन निर्हेतुजातकटाक्षतो भक्तवृन्दानामनितरसाधारणकैवल्यफलप्रदातृत्वेन च सर्वसमर्थे त्वयि सति सर्वप्रकारेण त्वां विहाय त्वद्विपरीतविशेषणविशिष्टक्षुद्रदेवतामेव कथं भजन्तीति तत्राह—
 </details>
 </details>
 
@@ -159,6 +182,11 @@ alone;' The answer is:
 <details><summary>जयतीर्थः</summary>
 
 ॥7.23॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+But perishable is the fruit accruing to them who are of limited understanding; (for) to the gods they go, who worship the gods; My votaries go to Me also.
 </details>
 </details>
 
@@ -183,6 +211,12 @@ alone;' The answer is:
 <details><summary>शङ्करनारायणः</summary>
 
 7.20-23 Kamaih etc. upto man api. On the other hand, those persons, whose minds are conditioned by a variety of their own respective desires for the best and so on (or the desires that may be classified as the best and so on) - they have thier thinking faculty carried away by their desires, and worship a particular deity who possesses nothing but My intermediate body that suits only to those devotees' desires. Hence, they obtain their desired result from Me alone. But, that result has an end of its own, because it is limited by the mental impressions of their own. Therefore those who perform sacrifice etc., with the aim of becming Indra etc., (or of attaining the houses of Indra etc.) gain their desired fruit accordingly. On the other hand, those whose chief aim is to attain Me, they gain Me alone. But, while the Absolute-being is immanent in all, how is it that the fruit achieved by the worshippers of other deities is limited ; The answer is given as :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अन्तवत्तु फलं तेषां तद्भवत्यल्पमेधसाम् ।  
+देवान्देवयजो यान्ति मद्भक्ता यान्ति मामपि ॥ २३ ॥
 </details>
 </details>
 
@@ -277,6 +311,16 @@ that; भवति is; अल्पमेधसाम् those of small intellig
 perishable and temporary.Yajnas (Vedic rituals); Homas (rituals in which oblations are offered into the sacred fire) and Tapas (penance) of various sorts can bestow only temporary rewards on the performer.
 Liberation from the wheel of transmigration alone will give everlasting bliss and eternal peace.Those who worship Indra and others are Sattvic devotees those who worship Yakshas and Rakshasas (demoniacal beings) are Rajasic devotees and those who worship the Bhutas and Pretas (discarnate spirits) are Tamasic devotees.The knowledge of those who worship the small deities is partial and incomplete. It cannot lead to liberation.
 (Cf.IX.25)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But that fruit of these men of little understanding has an end; the worshippers of gods go to the gods, (but) My devotees come to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+But the fruit thus (obtained) by them, who have little judgment, is perishable. Those who worship the divinities go to the divinities, and my worshippers, too, go to me.
 </details>
 </details>
 

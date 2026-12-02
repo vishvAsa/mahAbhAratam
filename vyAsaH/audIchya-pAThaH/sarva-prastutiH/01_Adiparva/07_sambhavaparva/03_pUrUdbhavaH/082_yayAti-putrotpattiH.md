@@ -37,6 +37,17 @@ title_full = "082 ययातिसे देवयानीको पुत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'When Devayani of sweet smiles heard of the birth of this child, she became jealous, and O Bharata, Sarmishtha became an object of her unpleasant reflections. And Devayani, repairing to her, addressed her thus, 'O thou of fair eye-brows, what sin is this thou hast committed by yielding to the influence of lust?' Sarmishtha replied, 'A certain Rishi of virtuous soul and fully conversant with the Vedas came to me. Capable of granting boons he was solicited by me to grant my wishes that were based on considerations of virtue. O thou of sweet smiles, I would not seek the sinful fulfilment of my desires. I tell thee truly that this child of mine is by that Rishi!' Devayani answered, 'It is all right if that be the case, O timid one! But if the lineage, name, and family of that Brahmana be known to thee, I should like to hear them.' Sarmishtha replied, 'O thou of sweet smiles, in asceticism and energy, that Rishi is resplendent like the Sun himself. Beholding him, I had not, any need to make these enquiries--' Devayani then said, 'If this is true, if indeed, thou hast obtained thy child from such a superior Brahmana, then, O Sarmishtha, I have no cause of anger.'
+
+"Vaisampayana continued, 'Having thus talked and laughed with each other, they separated, Devayani returning to the palace with the knowledge imparted to her by Sarmishtha. And, O king, Yayati also begot on Devayani two sons called Yadu and Turvasu, who were like Indra and Vishnu. And Sarmishtha, the daughter of Vrishaparvan, became through the royal sage the mother of three sons in all, named Drahyu, Anu, and Puru.
+
+"And, O king, it so came to pass that one day Devayani of sweet smiles, accompanied by Yayati, went into a solitary part of the woods, (in the king's extensive park).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिः स्वपुरं प्राप्य महेन्द्रपुरसंनिभम्।  
@@ -125,6 +136,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 व्यजायत अजनयत् ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुमारं चाप्यजायत इत्यत्र अजायत जनयामास ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -175,6 +191,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 स्नान करके शुद्ध हो समस्त आभूषणोंसे विभूषित हुई शर्मिष्ठा सुन्दर पुष्पोंके गुच्छोंसे भरी अशोक-शाखाका आश्रय लिये खड़ी थी। दर्पणमें अपना मुँह देखकर उसके मनमें पतिके दर्शनकी लालसा जाग उठी और वह शोक एवं मोहसे युक्त हो इस प्रकार बोली—‘हे अशोक वृक्ष! जिनका हृदय शोकमें डूबा हुआ है, उन सबके शोकको तुम दूर करनेवाले हो। इस समय मुझे प्रियतमका दर्शन कराकर अपने ही जैसे नामवाली बना दो’ ऐसा कहकर शर्मिष्ठा फिर बोली—।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वन्नामानं कुरु इत्यत्र त्वन्नामानं शोकापहरणादशोकाख्यनामवतीम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -184,6 +205,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there she saw three children of celestial beauty playing with perfect trustfulness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +237,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Devayani asked in surprise, 'Whose children are they, O king, who are so handsome and so like unto the children of the celestials? In splendour and beauty they are like thee, I should think.'
+
+"Vaisampayana continued, 'And Devayani without waiting for a reply from the king, asked the children themselves, 'Ye children, what is your lineage?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवयानी प्रजातासौ वृथाहं प्राप्तयौवना।  
@@ -225,6 +258,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रजाता प्रजारूपेण वितता वल्लीवत् ॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+देवयानी प्रजाता इत्यत्र प्रजाता प्रजया अता व्याप्ता । यद्वा प्रकर्षेण जाता सपुत्रत्वात् सार्थकजन्मवती ।  
+माध्वीकरससंयुक्ता इत्यत्र माध्वीका मधुरगुडादिद्रव्यैर्निष्पन्ना, अत एव रससंयुक्ता ताम् । माध्वी, गौडी, पौष्पी, पैष्टी चेति चतुर्विधा  
+मदिरा । तत्र गुडरसोत्पन्ना गौडीत्युच्यते । इयमपि१ मदिरा गौडीति भावः । रक्तपिञ्जरां रक्ता, पिञ्जरा सुवर्णवर्णा च ।
 </details>
 </details>
 
@@ -256,6 +296,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is your father?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ निष्क्रम्य राजासौ तस्मिन् काले यदृच्छया।  
@@ -282,6 +327,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Answer me truly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेकं रहिते दृष्ट्वा शर्मिष्ठा चारुहासिनी।  
@@ -296,6 +346,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 रहिते विजने ॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+केशे बद्ध्वा इत्यत्र ‘अञ्जलिं कृत्वा’ इति वक्ष्यमाणत्वात् केशे अञ्जलिं बद्ध्वेत्यर्थः ।  
+क(किं)श्चित्क्षणमवाप स इत्यत्र क्षणम् अवसरमित्यर्थः ।
 </details>
 </details>
 
@@ -313,6 +369,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire to know all.' Those children then pointed at the king (with their forefingers) and spoke of Sarmishtha as their mother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +396,13 @@ _शर्मिष्ठाने कहा—_ नहुषनन्दन! �
 रूपाभिजनशीलैर्हि त्वं राजन्वेत्थ मां सदा।  
 सा त्वां याचे प्रसाद्याहमृतुं देहि नराधिप॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तव वा नहुष ! कुले कः स्त्रियं स्प्रष्टुमर्हति इत्यत्र तव कुले वा स्थितां स्त्रियं दासीभूतां वा पत्नीभूतां वा कः अन्यः स्प्रष्टुमर्हति । ‘कुलऽ पदेन गृहमुपलक्ष्यते ।
+
+ऋतुं देहि नराधिप इत्यत्र ऋतुं देहि; मम पतिर्भवेति भावः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -349,6 +417,11 @@ _शर्मिष्ठाने कहा—_ नहुषनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And having so said, the children approached the king to clasp his knees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +442,11 @@ _ययातिने कहा—_ शर्मिष्ठे! तुम द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the king dared not caress them in the presence of Devayani. The boys then left the place, and made towards their mother, weeping in grief. And the king, at this conduct of the boys, became very much abashed. But Devayani, marking the affection of the children for the king learnt the secret and addressing Sarmishtha, said, 'How hast thou dared to do me an injury, being, as thou art, dependent on me?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +479,13 @@ _ययातिने कहा—_ शर्मिष्ठे! तुम द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dost thou not fear to have recourse once more to that Asura custom of thine?'
+
+"Sarmishtha said, 'O thou of sweet smiles, all that I told thee of a Rishi is perfectly true. I have acted rightly and according to the precepts of virtue, and therefore, do I not fear thee. When thou hadst chosen the king for thy husband, I, too, chose him as mine. O beautiful one, a friend's husband is, according to usage, one's own husband as well. Thou art the daughter of a Brahmana and, therefore, deservest my worship and regard.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +533,11 @@ _शर्मिष्ठाने कहा—_ राजन्! परिह�
 
 स्त्रीष्वनृतं न हिनस्ति प्रत्युतत्सत्यादरेण तत्त्याग एव हिनस्तीत्याह । पृष्टं त्विति । साक्ष्ये पृष्टं सदस्यैः अन्यथा प्रवदन्तं पुरुषं पतितं यद्वदन्ति तन्मिथ्या । गोब्राह्मणस्त्रीदीनानाथाद्यर्थे कूटसाक्ष्यस्यापि पुण्यहेतुत्वात्। तथा च हिंसाहेतुः सत्यमप्यनृतमेव । अहिंसाहेतुरनृतमपि सत्यमेवेति भावः । प्रकृतमाह । एकार्थतायाम् एकप्रयोजनतायां समाहितायाम् आवयोस्त्वदाराधनरूपे प्रयोजने तुल्यत्वेन निश्चिते सति देवयान्येव मम भार्या न शर्मिष्ठेति मिथ्यावदन्तं त्वामेवानृतं हिनस्तित्यर्थः ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एकार्थतायाम् इत्यत्र कस्यचिद्वस्तुनः एकार्थतायां एकस्य द्रव्यतायां समाहितायां सम्यङ्निश्चितायां सत्यां; साक्षिवचनेऽप्यनृतं दोषः द्रव्यविषये च अनृतं दोष इति भावः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +552,11 @@ _शर्मिष्ठाने कहा—_ राजन्! परिह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But dost thou not know that this royal sage is held by me in greater esteem still?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +624,17 @@ _शर्मिष्ठाने कहा—_ राजन्! अपना �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Devayani then, hearing those words of hers, exclaimed, O king, thus, 'Thou hast wronged me, O monarch! I shall not live here any longer.' And saying this, she quickly rose, with tearful eyes, to go to her father. And the king was grieved to see her thus, and alarmed greatly, followed in her foot-steps, endeavouring to appease her wrath. But Devayani, with eyes red with anger, would not desist. Speaking not a word to the king, with eyes bathed in tears, she soon reached the side of her father Usanas, the son of Kavi. And beholding her father, she stood before him, after due salutations. And Yayati also, immediately after, saluted and worshipped Bhargava.'
+
+"And Devayani said, 'O father, virtue hath been vanquished by vice. The low have risen, and the high have fallen. I have been offended again by Sarmishtha, the daughter of Vrishaparvan. Three sons have been begotten upon her by this king Yayati. But, O father, being luckless I have got only two sons! O son of Bhrigu, this king is renowned for his knowledge of the precepts of religion. But, O Kavya, I tell thee that he hath deviated from the path of rectitude.'
+
+"Sukra, hearing all this, said, 'O monarch, since thou hast made vice thy beloved pursuit, though fully acquainted with the precepts of religion, invincible decrepitude shall paralyse thee!' Yayati answered, 'Adorable one, I was solicited by the daughter of the Danava king to fructify her season. I did it from a sense of virtue and not from other motives. That male person, who being solicited by a woman in her season doth not grant her wishes, is called, O Brahmana, by those conversant with the Vedas, a slayer of the embryo. He who, solicited in secret by a woman full of desire and in season, goeth not in unto her, loseth virtue and is called by the learned a killer of the embryo, O son of Bhrigu, for these reasons, and anxious to avoid sin, I went into Sarmishtha.' Sukra then replied, 'Thou art dependent on me. Thou shouldst have awaited my command. Having acted falsely in the matter of thy duty, O son of Nahusha, thou hast been guilty of the sin of theft.'
+
+"Vaisampayana continued, 'Yayati, the son of Nahusha, thus cursed by the angry Usanas, was then divested of his youth and immediately overcome by decrepitude. And Yayati said, 'O son of Bhrigu, I have not yet been satiated with youth or with Devayani. Therefore, O Brahmana, be graceful unto me so that decrepitude might not touch me.' Sukra then answered, 'I never speak an untruth. Even now, O king, art thou attacked by decrepitude. But if thou likest, thou art competent to transfer this thy decrepitude to another.' Yayati said, 'O Brahmana, let it be commanded by thee that that son of mine who giveth me his youth shall enjoy my kingdom, and shall achieve both virtue and fame.' Sukra replied, 'O son of Nahusha, thinking of me thou mayst transfer this thy decrepitude to whomsoever thou likest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (सह दत्तास्मि काव्येन देवयान्या महर्षिणा।  
@@ -547,6 +653,11 @@ _शर्मिष्ठाने कहा—_ राजन्! अपना �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! महर्षि शुक्राचार्यने देवयानीके साथ मुझे भी यह कहकर आपको समर्पित किया है कि तुम इसका भी पालन-पोषण और आदर करना। आप उनके वचनको मिथ्या न करें। महाराज! आप प्रतिदिन याचकोंको जो सुवर्ण, मणि, रत्न, वस्त्र, आभूषण, गौ और भूमि आदि दान करते हैं, वह बाह्य दान कहा गया है। वह शरीरके आश्रित नहीं है। पुत्रदान और शरीरदान अत्यन्त कठिन है। नहुषनन्दन! शरीरदानसे उपर्युक्त सब दान सम्पन्न हो जाता है। राजन्! ‘जिसकी जैसी इच्छा होगी उस-उस मनुष्यको मैं मुँहमाँगी वस्तु दूँगा’ ऐसा कहकर आपने नगरमें जो तीनों समय दानकी घोषणा करायी है, वह मेरी प्रार्थना ठुकरा देनेपर झूठी सिद्ध होगी। वह सारी घोषणा ही व्यर्थ समझी जायगी। राजेन्द्र! आप कुबेरकी भाँति अपनी उस घोषणाको सत्य कीजिये।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुष्कलं पुत्रदानं च इत्यत्र हे मारिष श्रेष्ठ ययाते इति सम्बुद्धिः । आत्मदानं परमात्मनो हृदि सन्निधापनं नारीणां पुत्रदानमात्मदानं च पत्या स्वशरीरे दत्ते सत्येव भवति । ‘पतिरेव गुरुः स्त्रीणाम्’ इति वचनात् पत्युः प्रसादादात्माऽपि हृदि सन्निहितो भवति । पुत्रोऽपि भवति । तस्मात्पतिभावं प्राप्य तव शरीरं मह्यं देयमिति भावः ।
 </details>
 </details>
 
@@ -593,6 +704,11 @@ _ययाति बोले—_ याचकोंको उनकी अभ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That son who shall give thee his youth shall become thy successor to the throne.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मात् पाहि मां राजन् धर्मं च प्रतिपादय।  
@@ -633,6 +749,11 @@ _शर्मिष्ठाने कहा—_ राजन्! मुझे �
 
 ननु त्वमपि पित्रा दत्तेन धनेन धर्मं चरन्तीं गतिं प्राप्नुहि किं सन्तत्येत्याशङ्क्याह । त्रय इति ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यत्ते समधिगच्छन्ति इत्यत्र ते भार्यादयः स्वबन्धुभ्यः स्वभर्तुः सकाशाद्वा यत् वस्त्राभरणादिरूपं धनं समधिगच्छन्ति तद्धनं एते यस्य वशे तस्यैव । स्वाधीनधनाभावात् स्वयं त्वधना एवेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -642,6 +763,11 @@ _शर्मिष्ठाने कहा—_ राजन्! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He shall also have long life, wide fame, and numerous progeny!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +813,11 @@ _वैशम्पायनजी कहते हैं—_ शर्मिष
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 भुजिष्या त्वमस्यास्तथ्यमिति अभिजज्ञिवान् । अभितः साकल्येन ज्ञातवान् धर्मे ऋतुदानेन अर्त्तत्राणम् ॥२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तथ्यमित्येव जज्ञिवान् इत्यत्र जज्ञिवान् ज्ञातवान् । ॥ इति अष्टादशोऽध्यायः ॥ ॥ अथ एकोनविंशोऽध्यायः ॥
 </details>
 </details>
 

@@ -70,6 +70,11 @@ title = "01 एवं सततयुक्ता"
 
 12.1 Arjuna said These are two types of spiritual aspirants who are contrasted thus: (1) On the one hand there are those devotees who adore You 'thus'; namely, in the way taught in such text as 'Whosoever works for Me' (11.55), and who are desirous of being ever 'integrated' with You, namely, considering You as the supreme end. They adore You in utter devotion - You, the ocean of boundless attributes of limitless excellence like grace, affability, omniscience, true resolve etc., and endowed with all glory. (2) On the other hand there are those who meditate on the 'Imperishable', (Aksara) namely, the individual self in Its true nature, which is the same as the 'Unmanifest' (Avyakta), namely that whose nature cannot be grasped by organs such as the eye etc. The estion posed is: Which of these two classes of devotees have greater knowledge of Yoga; Who would reach their respective goals sooner; Such is the meaning of the estion. Sri Krsna clearly states later on, 'O Arjuna, I become before long their redeemer from the fatal sea of recurring births and deaths' (12.7), with reference to the speed with which the latter kind of devotees reach Him.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of those who thus—Thy bhaktas—ever devout, worship Thee, and of those who betake to the Imperishable-Immanifest, which are the better informed of yoga?
+</details>
 </details>
 
 </div>
@@ -296,6 +301,7 @@ with regard to them, we shall say later on. As for those others-
 श्रेष्ठा योगिनः। केषां ज्ञानं मयानुसरणीयमित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 वृत्तं कीर्तयित्वा तत्र प्रश्नसङ्गतिमर्जुनस्य दर्शयति— विभूत्यन्तेष्विति। विभूत्यध्यायान्तेष्वित्यर्थः। दशमाध्यायावसानेष्विति यावत्। अध्यायेष्विति नवस्विति भावः। विध्वस्ताः निरस्ताः सर्वे उपाधिविशेषा यस्य तस्य विध्वस्तसर्वोपाधिविशेषस्य निरुपाधिकस्य, शुद्धस्येति यावत्। तव चेति। मायाशबलितब्रह्मण इत्यर्थः। उभयोरिति। निर्गुणसगुणब्रह्मोपासनयोरित्यर्थः। न च निर्गुणसगुणोपासनयोः फलभेदाद् अन्यतरस्योत्कृष्टत्वं सुबोधमिति वाच्यम् ; फले भेदाभावाद् , उभयस्यापि सायुज्यफलश्रवणात्। न च निर्गुणोपासनस्यैव सायुज्यं फलमिति वाच्यम् ; मत्कर्मकृदित्यादिना सगुणोपासनस्यापि सायुज्यफलकथनादित्यभिप्रेत्याह— मत्कर्मकृदित्याद्युक्तवानसीति। अत इति। फलैकत्वादित्यर्थः। ये भक्ता एवं सततयुक्ताः सन्तः त्वां पर्युपासते, ये चाप्यव्यक्तमक्षरं पर्युपासते, तेषां मध्ये के योगवित्तमाः? अयमाशयः— सर्वत्र लोके आस्तिकानां प्रवृत्तिर्निवृत्तिश्चेति मार्गद्वयमेवास्ति। तथा च दर्शितं भाष्यारम्भे भाष्यकृद्भिः। तदेव मार्गद्वयम् `–` ‘लोकेऽस्मिन् द्विविधा निष्ठा पुरा प्रोक्ता मयाऽनघ। ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिनाम्॥’ इति श्रीकृष्णेनाप्युक्तम्। निवृत्तिर्ज्ञानयोगः, प्रवृत्तिस्तु कर्मयोग इति विवेकः। इयमेव प्रवृत्तिः कर्मफलासङ्गादित्यागद्वारा कर्मयोगीभूय मुमुक्षून् संसारात् तारयति, तदत्यागात्तु संसारिणः संसारयतीति बोध्यम्। इदं च मार्गद्वयं भिन्नाधिकारिविषयम् , एकस्य युगपन्मार्गद्वयप्रवृत्त्यसम्भवात्। तत्र ज्ञानिनां निवृत्तिर्विषयः`–` ‘ज्ञानयोगेन साङ्ख्याना’मित्युक्तत्वात्। ‘वेदाविनाशिनं नित्यं य एनमजमव्ययम्। कथं स पुरुषः पार्थ कं घातयति हन्ति कम्॥’ इति ज्ञानिनः सर्वकर्माभावस्योक्तत्वाच्च। अमी च ज्ञानिनः संन्यासिन एव, तेषामेव कर्मपरित्यागसम्भवात्। अग्निहोत्रादिकं सर्वं कर्म परित्यज्य व्रजति हि परिव्राट्। कर्मिणस्तु परिशेषाद् ब्रह्मचारि- गृहस्थवानप्रस्थाः। अमीषां प्रवृत्तिरेव विषयः। एवं स्थिते ये निर्गुणं प्रत्यगभिन्नं परमात्मानमुपासते, तेषां ज्ञानिनां संन्यासिनां विश्वरूपोपासनमिदं विधीयते किम्? यद्वा कर्मिणाम्? नाद्यः, निर्गुणोपासकानां सगुणोपासनाया असम्भवात्। मत्कर्मकृदित्यादिना विश्वरूपोपासकानां भक्तानां कर्मविधानाच्च। न हि संन्यासिनां कर्म सम्भवति। तस्मात् कर्मिणामेव विश्वरूपोपासनम्। एवं कर्मयोगिनां विश्वरूपादिसगुणोपासकानामिह भक्तशब्देन व्यवहारः। अन्येषां तु ज्ञानिशब्देनेति विवेकः। न च कर्मिभ्यो ज्ञानिभ्यश्चान्ये एव भक्ता इति वाच्यम् ; ‘ये वर्णाश्रमधर्मस्थास्ते भक्ताः केशवं प्रति’ इति स्मरणात्। ‘लोकेऽस्मिन् द्विविधा निष्ठे’ति निष्ठाद्वैविध्यस्यैवेहाप्युक्तत्वेन निष्ठात्रैविध्यकल्पनस्याप्रमाणत्वात्। तस्मात् स्ववर्णाश्रमधर्माचरणमेव भक्तिः। न च पूज्येषु प्रीतिर्भक्तिरिति वाच्यम् ; पूज्यप्रीति- कारित्वस्यापि धर्म एवान्तर्भावात्। न च सगुणस्य साकारस्य भगवत उपासनं भक्तिरिति वाच्यम् ; तस्या अपि कर्मस्वेवान्तर्भावात्। ब्राह्मणानां विहितेषु षट्कर्मसु देवार्चनं ह्येकं कर्म। तस्मान्न कर्मयोगाद् भिन्नो भक्तियोगः। न च - बहिः प्रतिमादौ देवार्चनस्य कर्मत्वेऽपि, मनसि भगवद्विग्रहार्चनस्याकर्मत्वमिति - वाच्यम् ; तस्यापि मानसिकक्रियात्वेन कर्मत्वात्। अहमिदानीं भगवतः स्नानं कल्पयामि, प्राग्दन्तधावनं कल्पितम् , अथ वस्त्रबन्धनं कल्पयिष्यामीत्येवं हि बहिरिव मनस्यप्यनुसन्धत्ते भक्तः। एवं मानसिकैरपि अनेकै- र्वस्त्राभरणाद्युपकरणैः साध्यस्य भगवन्मानसिकार्चनस्य कथमकर्मत्वम्? कारकव्यापारतन्त्रं हि कर्म। तस्माद् भक्तियोगः कर्मयोगा- दनन्य इति स्थितम्। अनयोश्च योगयोः कः उत्तम इति पृच्छत्यर्जुनः। 
@@ -323,6 +329,24 @@ with regard to them, we shall say later on. As for those others-
 [^१_५५६]: भाष्ये ‘व्यञ्जे- र्धातोस्तत्कर्मकत्वात्’ इति पाठः अत्रादृत इति भाति। व्यजिधातुः धातुपाठे नोपलभ्यते। चुरादिगणपाठस्य बाहुलकत्वादिदं संगमनीयमिति भाति। 
 
 [[५५५]] [[५५६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Those devotees who, always devout, thus contemplate Thee, and those also who (contemplate) the Imperishable, the Unmanifest,—which of them are better versed in Yoga?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एवमिति । एवमेवंप्रकारैस्त्वत्कर्मकृत्त्वत्वत्परमत्वत्वद्भक्तत्वासङ्गत्वनिवैस्त्वलक्षणैः साधनैः सततायुक्ताः सततं सर्वदाऽभिन्नतया युक्ता विशिष्टा भूत्वा ये भक्ताः सगुणनिष्ठास्त्वां विश्वरूपं सर्वज्ञं सर्वकारणं परमेश्वरं पर्युपासते भजन्ते । किंच अव्यक्तं शब्दादिविशेषाभावान्न व्यज्यत इत्यव्यक्तं सर्वेन्द्रियागोचरं ऽअस्थूलमनण्वह्रस्वम्ऽ इत्यादिश्रुतिप्रसिद्धमक्षरं स्वस्मिन्नध्यस्तं सर्वं महदादिस्थूलान्तमश्नुत इत्यक्षरमपि निर्विशेषं त्वां परं ब्रह्म ये च ब्रह्मविदः शमदमादिभिरद्वेष्टृत्वादिभिः सत्सोधनैः संपन्नाः सन्तः पर्युपासते निरन्तरमनुसंदधते तेषामेतेषामुभयेषां मध्ये के योगवित्तमाः योगः समाधिस्तं विदन्ति प्राप्नुवन्तीति योगविदस्तषां मध्ये के विशिष्टयोगिन इत्यर्थः । अत्रायमभिप्रायः—मुमुक्षूणां सगुणोपासनं निर्गुणोपासनं चोभयमपि मोक्षसाधनं त्वयोपदिष्टं तत्र सुकरं किं साक्षान्मोक्षहेतुः किं तद्वक्तव्यमिति ।  
+एवं पृष्टवते आरुरुक्षोः प्रथममेवोक्तं साधनं सुकरं द्वितीयं त्वारूढस्येति सूचयन्नारुरुक्षवेऽर्जुनायादिममेव प्ररोचनपूर्वकमुपदेष्टुं श्रीभगवानुवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एवमिति । मत्कर्मकृदित्यादिनैवं ये सकलब्रह्मभक्ताः सर्वकर्मार्पणादिना सततं नैरन्तर्येण युक्ताः समाहितचित्ताः सन्तः सर्वज्ञं परमेश्वरम् अकुण्ठितक्रियाज्ञानेच्छाशक्तिसंपन्नत्वेन विश्वरूपधरं त्वां पर्युपासते ध्यायन्ति, ये चापि संन्यस्तसर्वकर्माणः त्वदनन्यभावलक्षणब्रह्मात्मनिष्ठाव्याविद्धसर्वोपाधित्वेन कालत्रये ऽपि न क्षरतीत्यक्षरमिन्द्रियद्वयागोचरत्वादव्यक्तं नित्यशुद्धबुद्धपरमानन्दस्वरूपसत्तासामान्यब्रह्माहमस्मीति त्वां पर्युपासते तेषां सकलनिष्कलब्रह्मभक्तिनिष्ठानां मध्ये के योगवित्तमाः ब्रह्मात्मनिष्ठाः ।  
+ये निष्कलब्रह्मात्मभक्तिनिष्ठास्ते तिष्ठन्तु ‘ज्ञानी त्वात्मैव मे मतम्’ इत्युक्तमपि तान्प्रति यद्वक्तव्यं तदुपरिष्टादुच्यते । संप्रति किमनयोर्निष्ठयोः सुशका निष्ठा केति पृच्छयते, किमव्यवधानेन साक्षात्कैवल्यहेतुः केति वेति विकल्प्य क्रमेणोत्तरं श्रीभगवानुवाच—  
+किमितरे निष्कलब्रह्मनिष्ठा युक्ततमा न भवन्तीत्यपेक्षायां ब्रह्मैवाहमहमैव ब्रह्मेति मद्भावारूढानां मत्स्वरूपत्वेन मद्भावमारोढुमिच्छतां साधकानाभिव युक्ततमत्वस्य वक्तुमरमणीयत्वात् स्वातन्त्र्येण ते मामेव प्राप्नुवन्तीत्याज्ञापयति—ये त्विति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -476,6 +500,11 @@ with regard to them, we shall say later on. As for those others-
 उत्तरापव्याख्याननिराकरणं तु तात्पर्यनिर्णय इत्युक्तमेव व्याख्यानमिति
 स्थितम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: Those that are always engaged in contemplation,—the devotees who thus with faith worship Thee such, (of these and of) those who devoutly worship the imperishable Avyakta, which are the best that have known Yoga?
+</details>
 </details>
 
 </div>
@@ -491,6 +520,40 @@ with regard to them, we shall say later on. As for those others-
 <details><summary>शङ्करनारायणः</summary>
 
 12.1 Evam etc. The estion is for getting an explanation regarding the superiority among those who are the worshippers of the Absolute with Sovereign power, by the said method and those who worship the Self alone \[without any attribute\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवं परमाप्तभगवद्वचनलक्षणात्  
+समस्तप्रमाणप्रामाण्यहेतोः प्रमाणोत्तमात्  
+सम्यगवगतेऽध्यायैकादशके,  
+प्रतिपादितप्रत्यध्यायसमुच्चयानुष्ठामपर्यवसिततात्पर्ये  
+ज्ञानविज्ञानादौ प्रकरणाभिधेयवस्तुव्युपपन्नतमत्वेन  
+उत्पन्ननिष्कम्पप्रतिपत्तिः, अत एव  
+तथापात्रीभूतप्रज्ञत्वदर्शनप्रसन्नात् भगवत एव  
+परज्ञानरूपं दिव्यचक्षुरुन्मेषकारणं  
+परममनुग्रहमवाप्तवान्, स्वं यत्नं विनैव  
+पारमेश्वरपरानुग्रहप्रभावमात्रादेव क्षणमात्रं  
+साक्षात्कृतस्य परस्य तत्त्वस्य इदानीं स्वातन्त्र्येण अनुस्मरणे  
+सुगमः कः पन्था मया आस्थेयः, अथवा  
+मद्वचनासादितपरानुग्रहेण अभियोगिना जनेन केन मार्गेण तत्  
+तत्त्वमुपासादितव्यमिति स्वपरार्थघनप्रतरोपायं जिज्ञासुरर्जुन  
+उवाच -
+
+एवं सततयुक्ता ये भक्तास्त्वां पर्युपासते ।  
+ये चाप्यक्षरमव्यक्तं तेषां के योगवित्तमाः ॥ १ ॥
+
+यथा विश्वातीतस्वरूप एव विश्वात्मकतया साक्षात्कृतोऽसि,  
+एवमनेन प्रकारेण ये सततयुक्ताः सततं सर्वदा जागरादिषु  
+सर्वासु अवस्थासु युक्ताः समाहिताः सन्तो भक्ताः प्रणयिनः त्वां  
+पर्युपासते सेवन्ते, ये च केचन अक्षरं  
+चिन्मात्रैकस्वरूपासंचलनशीलम्, अत एव अव्यक्तं व्यक्तादस्मात्  
+सर्वेन्द्रियगोचरात् नानाभावलक्षणात् वस्तुनोऽन्यं  
+सर्वार्थनिषेधसमाधिनिष्णातधिषणाः त्वां पर्युपासते तेषां  
+उभयेषां योगिनां मध्ये
+
+प्. २६६) के योगवित्तमाः अतिशयेन त्वत्स्वरूपोपलब्धिफलसमाधिज्ञा इति  
+॥ १ ॥
 </details>
 </details>
 
@@ -595,6 +658,17 @@ Ultimately he is led to the supreme worship of the allpervading Brahman
 (Para Puja).Thus As declared in the last verse of the previous chapter.Avyaktam The unmanifested; i.e.; incomprehensible to the senses;
 transcending all limiting adjuncts. The unmanifested Brahman is beyond all limitations. That which is visible to the senses is called Vyakta or manifest.The hearts of the devotees are wholly fixed on Thee. They worship Thee with all their heart and soul.There are others who worship the unmanifested Brahman which is beyond time; space and causation;
 which is attributeless; which is eternal and indefinable; which is beyond the reach of speech and mind. These are the wise sages.Of these two; the devotees and the men of knowledge -- who are the better knowers of Yoga (Cf.XI.55)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: Between those devotees who worship You being thus ever devoted, and those who worship the Imperishable, the Unmanifest, who are better versed in Yoga?
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+Of the worshippers, who thus, constantly devoted, meditate on you, and those who (meditate) on the unperceived and indestructible, which best know devotion?
 </details>
 </details>
 

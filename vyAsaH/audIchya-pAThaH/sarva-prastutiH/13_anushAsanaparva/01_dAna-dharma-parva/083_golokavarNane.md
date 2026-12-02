@@ -29,6 +29,11 @@ title_full = "083 ब्रह्माजीका इन्द्रसे ग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'They who make gifts of kine, and who subsist upon the remnants of things offered as libations on the sacred fire, are regarded, O Yudhishthira, as always performing sacrifices of every kind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च गां सम्प्रयच्छन्ति हुतशिष्टाशिनश्च ये।  
@@ -54,6 +59,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No sacrifice can be performed without the aid of curds and ghee. The very character as sacrifice which sacrifices have, depends upon ghee. Hence ghee (or, the cow from which it is produced) is regarded as the very root of sacrifice. Of all kinds of gifts, the gift of kine is applauded as the highest. Kine are the foremost of all things. Themselves sacred, they are the best of cleansers and sanctifiers. People should cherish kine for obtaining prosperity and even peace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋते दधि घृतेनेह न यज्ञः सम्प्रवर्तते।  
@@ -73,6 +83,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The milk, curds, and ghee that kine yield are capable of cleansing one from every kind of sin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kine are said to represent the highest energy both in this world and the world that is above.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्ट्यर्थमेताः सेवेत शान्त्यर्थमपि चैव ह।  
@@ -113,6 +133,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is nothing that is more sacred or sanctifying than kine, O chief of Bharata's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this connection is recited the ancient narrative, O Yudhishthira, of the discourse between the Grandsire and the chief of celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -153,6 +183,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the Daityas had been defeated and Sakra had become the lord of the three worlds all creatures grew in prosperity and became devoted to the true religion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +216,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, on one occasion, the Rishis, the Gandharvas, the Kinnaras, the Uragas, the Rakshasas, the Deities, the Asuras, the winged creatures and the Prajapatis, O thou of Kuru's race, all assembled together and adored the Grandsire.
+
+There were Narada and Parvata and Viswavasu and Haha-Huhu, who sang in celestial strains for adoring that puissant lord of all creatures. The deity of wind bore thither the fragrance of celestial flowers. The Seasons also, in their embodied forms, bore the perfumes of flowers peculiar to each, unto that conclave of celestials, that gathering of all creatures of the universe, where celestial maidens danced and sang in accompaniment with celestial music. In the midst of that assembly, Indra, saluting the Lord of all the deities and bowing his head unto him with reverence, asked him, saying, 'I desire, O Grandsire, to know why the region of kine is higher, O holy one, than the region of the deities themselves who are the lords of all the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +286,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What austerities, what Brahmacharya, O lord, did kine perform in consequence of which they are able to reside happily in a region that is even above that of the deities?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं तपो ब्रह्मचर्यं वा गोभिः कृतमिहेश्वर।  
@@ -271,6 +318,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Indra, Brahman said unto the slayer of Vala, 'Thou hast always, O slayer of Vala, disregarded kine. Hence, thou art not acquainted with the glorious pre-eminence of kine. Listen now to me, O puissant one, as I explain to thee the high energy and glorious pre-eminence of kine, O chief of the celestials! Kine have been said to be the limbs of sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +354,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They represent sacrifice itself, O Vasava!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञांगं कथिता गावो यज्ञ एव च वासव।  
@@ -322,6 +379,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without them, there can be no sacrifice. With their milk and the Havi produced therefrom, they uphold all creatures.
+
+Their male calves are engaged in assisting at tillage and thereby produce diverse kinds of paddy and other seeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +414,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From them flow sacrifices and Havya and Kavya, and milk and curds and ghee. Hence, O chief of the deities, kine are sacred. Afflicted by hunger and thirst, they bear diverse burdens. Kine support the Munis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +449,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They uphold all creatures by diverse acts, O Vasava, kine are guileless in their behaviour. In consequence of such behaviour and of many well-performed acts, they are enabled to live always in regions that are even above ours.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुनींश्च धारयन्तीह प्रजाश्चैवापि कर्मणा।  
@@ -406,6 +480,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have thus explained to thee today, O thou of a hundred sacrifices, the reason, O Sakra of kine residing in a place that is high above that of the deities. Kine obtained many excellent forms, O Vasava, and are themselves givers of boons (to others).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +513,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are called Surabhis. Of sacred deeds and endued with many auspicious indications, they are highly sanctifying Listen to me also, O slayer of Vala, as I tell thee in detail the reason why kine,--the offspring of Surabhi,--have descended on the earth, O best of the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +550,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In day of yore, O son, when in the Devayuga the high soused Danavas became lords of the three world, Aditi underwent the severest austerities and got Vishnu within her womb (as the reward thereof). Verify, O chief of the celestials, she had stood upon one leg for many long years, desirous of having a son.
+
+Beholding the great goddess Aditi thus undergoing the severest austerities, the daughter of Daksha, viz., the illustrious Surabhi, herself devoted to righteousness, similarly underwent very severe austerities upon the breast of the delightful mountains of Kailasa that are resorted to by both the deities and the Gandharvas. Established on the highest Yoga she also stood upon one leg for eleven thousand years. The deities with the Rishis and the great Nagas all became scorched with the severity of her penances. Repairing thither with me, all of them began to adore that auspicious goddess. I then addressed that goddess endued with penances and said, 'O goddess, O thou of faultless conduct, for what purpose, dost thou undergo such severe austerities. O highly blessed one, I am gratified with thy penances, O beautiful one!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +619,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, O goddess, solicit what boon thou desirest. I shall grant thee whatever thou mayst ask.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गत्वा मया सार्धं पर्युपासन्त तां शुभाम्।  
@@ -548,6 +644,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even these were my words unto her, O Purandara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +701,11 @@ _सुरभीने कहा—_ भगवन्! निष्पाप ल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by me, Surabhi answered me, saying, 'I have no need, O Grandsire, of boons. Even this, O sinless one, is a great boon to me that thou hast been gratified with me.' Unto the illustrious Surabhi, O chief of the celestials who said so unto me, O lord of Sachi, I answered even in these words, O foremost of the deities, viz., 'O goddess, at this exhibition of thy freedom from cupidity and desire and at these penances of thine, O thou of beautiful face, I have been exceedingly gratified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामेवं ब्रुवतीं देवीं सुरभिं त्रिदशेश्वर।  
@@ -627,6 +733,11 @@ _ब्रह्माजीने कहा—_ देवेश्वर! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I, therefore, grant thee the boon of immortality. Thou shalt dwell in a region that is higher than the three worlds, through my grace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलोभकाम्यया देवि तपसा च शुभानने।  
@@ -651,6 +762,11 @@ _ब्रह्माजीने कहा—_ देवेश्वर! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That region shall be known to all by the name of Goloka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -692,6 +808,11 @@ _ब्रह्माजीने कहा—_ देवेश्वर! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy offspring, ever engaged in doing good acts, will reside in the world of men. In fact, O highly blessed one, thy daughters will reside there. All kinds of enjoyment, celestial and human, that thou mayst think of, will immediately be thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसा चिन्तिता भोगास्त्वया वै दिव्यमानुषाः।  
@@ -718,6 +839,11 @@ _ब्रह्माजीने कहा—_ देवेश्वर! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever happiness exists in Heaven, will also be thine, O blessed one.' The regions, O thou of a hundred eyes, that are Surabhi's are endued with means for the gratification of every wish. Neither Death, nor Decrepitude, nor fire, can overcome its denizens.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या लोकाः सहस्राक्ष सर्वकामसमन्विताः।  
@@ -738,6 +864,11 @@ _ब्रह्माजीने कहा—_ देवेश्वर! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No ill luck, O Vasava, exists there. Many delightful woods, and delightful ornaments and objects of beauty may be seen there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -768,6 +899,11 @@ _ब्रह्माजीने कहा—_ देवेश्वर! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There many beautiful cars, all excellently equipped, which move at the will of the rider, may be seen, O Vasava, O thou of eyes like lotus-petals, it is only by Brahmacharya, by penances, by Truth, by self-restraint, by gifts, by diverse kinds of righteous deeds, by sojourns to sacred waters, in fact, by severe austerities and righteous acts well-performed, that one can attain to Goloka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचर्येण तपसा यत्नेन च दमेन च ॥ ४२ ॥  
@@ -797,6 +933,13 @@ _ब्रह्माजीने कहा—_ देवेश्वर! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast asked me, O Sakra, and I have answered the in full, O slayer of Asuras, thou shouldst never disregard kine.'
+
+"Bhishma continued, 'Having heard these words of the self-born Brahman, O Yudhishthira, Sakra of a thousand eyes began from that time to worship kine every day and to show them the greatest respect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -856,6 +999,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have thus told thee everything about the sanctifying character of kine, O thou of greet splendour. The sacred and high pre-eminence and glory of kine, that is capable of cleansing one from every sin, has, O chief of men, been thus explained to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं पावनं च महाद्युते।  
@@ -877,6 +1025,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man who with senses withdrawn from every other object will recite this account unto Brahmanas, on occasions when Havya and Kavya are offered, or at sacrifices, or on occasions of adoring the Pitris, succeeds in conferring upon his ancestors an inexhaustible felicity fraught with the fruition of every wish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -920,6 +1073,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man who is devoted to kine succeeds in obtaining the fruition of every wish of his. Indeed, even those women that are devoted to kine succeed in obtaining the accomplishment of every wish of theirs. He that desireth sons obtaineth them. He that desireth daughters obtaineth them. He that desireth wealth succeedeth in aquiring it and he that desireth religious merit succeedeth in winning it. He that desireth knowledge acquireth it and he that desireth felicity succeedeth in acquiring it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रार्थी लभते पुत्रं कन्यार्थी तामवाप्नुयात्।  
@@ -939,6 +1097,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O Bharata, there is nothing that is unattainable to one that is devoted to kine.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

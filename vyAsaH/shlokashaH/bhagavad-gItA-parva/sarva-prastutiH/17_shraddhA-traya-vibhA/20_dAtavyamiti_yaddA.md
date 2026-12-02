@@ -40,6 +40,11 @@ title = "20 दातव्यमिति यद्दानम्"
 
 17.20 Gifts given without thought of return of favours and with the feelings, 'These gifts must be given,' at the proper places and time to a worthy person who makes no return - such gifts are said to be Sattvika.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is considered Sātvika-gift, which thus: 'it ought to be given,' is given, to one unable to return; (given) in place, in time, and to recipient, meet.'
+</details>
 </details>
 
 </div>
@@ -124,11 +129,30 @@ versed in the Vedas together with their six branches, and such others.
 प्रतिगृह्णीयादिति शास्त्रादिति। तदेवंभूतं दानं सात्त्विकं स्मृतम्।
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 दातव्यमिति। दातव्यमिति मत्वा देशे काले पात्रे चानुपकारिणे यद्दानं दीयते, तद्दानं सात्त्विकं स्मृतम्। अनुपकारिण इति। इतः प्राक् स्वस्योपकारमकृतवते पश्चादप्यात्मन उपकर्तुमक्षमाय, समर्थत्वेऽपि त्वमिदं द्रव्यं गृहीत्वा काले मम प्रत्युपकारं कुर्वित्येवं वाचा स्वेनानुक्ताय। मनसाऽप्ययमुद्देशो न कार्य इत्याह— निरपेक्षमिति। पात्र इति। पात्रभूतायानुपकारिण इत्यर्थः॥२०॥
 
 [[८३५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That gift which is given—knowing it to be a duty to give—to one who does no service, in place and in time, and to a worthy person, that gift is held Sâttvic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दातव्यमिति त्रिभिः । स्पष्टोऽर्थः ।
+
+यदति । परिक्लिष्टं लोभातिशयेनान्तःकरणक्लेशसंयुक्तं यत्तद्दानं राजसम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दातव्यमिति । अनुपकारिणे प्रत्युपकारासमर्थाय निरपेक्षं यथा भवति तथा दातव्यमिति यद्दानं दीयते कुरुक्षेत्रादिपुण्यदेशे संक्रान्तिग्रहणादिपुण्यकाले च सषडङ्गवेदपारगब्रह्मविदादौ पात्रे च तद्दानं सात्त्विकं स्मृतम् ।  
+राजसं दानमाह—
 </details>
 </details>
 
@@ -145,6 +169,11 @@ versed in the Vedas together with their six branches, and such others.
 <details><summary>जयतीर्थः</summary>
 
 ॥17.20॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The giving with the belief that charitable gifts ought to be made, and that, to one from whom no return is expected, and that too, at the proper place and time and to the worthy recipient—that gift is known to be Sâtvika.
 </details>
 </details>
 
@@ -242,6 +271,16 @@ knowing it to be a duty to give in a fit place and time to a worthy person, that
 is given; अनुपकारिणे to one who does no service (in return); देशे in a fit place; काले in time; च and; पात्रे to a worthy person; च and; तत्
 that; दानम् gift; सात्त्विकम् Sattvic; स्मृतम् is held to be.Commentary The gift should be given to one who cannot return the good or to one from whom no such return is expected.It is necessary to be in Kurukshetra or Varanasi or any part of the world that is eally sacred when one offes gifts. The time should be during solar or lunar eclips or an eally auspicious occasion.Worthy A pious person who is a Tapasvin;
 who is well versed in the scriptures (the Vedas and the,Vedangas); who is able to protect himself and the donor; etc.At such a time and such a place there shoule be a person worthy to receive the gift; a person who is the very incarnation of purity; the very abode of good conduct. A gift may be freely given to such a highly deserving person. The donor should not boast of his charity.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+To give is a duty—a gift given with this idea to one who will do no service in return, in a fit place and time and to a worthy person, is known to be Sāttvika.
+</details>
+
+<details><summary>Telang</summary>
+
+That gift is said (to be) good, which is given, because it ought to be given, to one who (can) do no service (in return), at a (proper) place and time, an d to a (proper) person.
 </details>
 </details>
 

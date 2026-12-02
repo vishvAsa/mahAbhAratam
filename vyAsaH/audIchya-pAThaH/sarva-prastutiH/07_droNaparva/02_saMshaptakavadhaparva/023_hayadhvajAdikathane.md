@@ -297,6 +297,11 @@ _संजय कहते हैं—_ राजन्! रीछके सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 12–13)</summary>
+
+These, I think, will not again come to battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञस्त्वनन्तरो राजा पाञ्चाल्यो द्रुपदोऽभवत्।  
@@ -341,6 +346,11 @@ _संजय कहते हैं—_ राजन्! रीछके सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–15)</summary>
+
+They have been broken by Drona like mighty trees by the tempest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +410,11 @@ _संजय कहते हैं—_ राजन्! रीछके सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afflicted by that high-souled warrior with those shafts winged with gold, they are fleeing away, no two persons are together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हरिद्रासमवर्णास्तु जवना हेममालिनः ॥ १६ ॥  
@@ -425,6 +440,11 @@ _संजय कहते हैं—_ राजन्! रीछके सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 17–39)</summary>
+
+Indeed, they seem to be dragged in eddies all over the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1048,6 +1068,11 @@ _संजय कहते हैं—_ राजन्! रीछके सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 40–68)</summary>
+
+Checked by the Kauravas as also by the high-souled Drona, they are huddling close to one another like (a herd of) elephants in the midst of a conflagration.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1787,6 +1812,19 @@ _संजय कहते हैं—_ राजन्! रीछके सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 69–98)</summary>
+
+Like a blossoming trees penetrated by flights of bees, these warriors, pierced with the sharp shafts of Drona, are huddling close to one another, as they are flying away from the field. There, the wrathful Bhima, abandoned by the Pandavas and the Srinjayas, and surrounded by my warriors, delighteth me greatly, O Karna! It is evident, that wicked wight beholdeth the world today to be full of Drona! Without doubt, that son of Pandu hath today become hopeless of life and kingdom.'
+
+"Karna said, 'That mighty-armed warrior will not certainly abandon the battle as long as he is alive. Nor will he, O tiger among men, brook these leonine shouts (of ours). Nor will the Pandavas, I think, be defeated in battle. They are brave, endued with great might, accomplished in weapons, and difficult of being resisted in battle. Recollecting the woes caused them by our attempts at poisoning and burning them, and the woes that arose from the match at dice, bearing in mind also their exile in, the woods, the Pandavas, I think, will not abandon the fight. The mighty-armed Vrikodara of immeasurable energy hath already turned back (for the fight). The son of Kunti will certainly slay many of our foremost car-warriors. With sword and bow and dart, with steeds and elephants and men and cars, with his mace made of iron, he will slay crowds (of our soldiers). Other car-warriors headed by Satyajit, together with the Panchalas, the Kekayas, the Matsyas, and especially the Pandavas, are following him. They are all brave, and possessed of great might and prowess. Mighty car-warriors, they are again led by Bhima in wrath. Those bulls of the race, surrounding Vrikodara on all sides, like the clouds surrounding the Sun, begin to approach Drona from all sides. Closely intent upon one object, these will certainly afflict unprotected Drona, like flights of insects, on the point of death, striking a blazing lamp. Accomplished in weapons, they are certainly competent to resist Drona. Heavy is the burthen, I think, that now rests on Bharadwaja's son. Let us then quickly go to the spot where Drona is. Let not those slay him of regulated vows like wolves slaying a mighty elephant!' [^g7_7_22_4_n1]
+
+[^g7_7_22_4_n1]: Using even these as implements for striking, for Bhima's might was superhuman.
+
+"Sanjaya continued, 'Hearing these words of Radheya, king Duryodhana then, accompanied by his brothers, O monarch, proceeded towards Drona's car. The noise there was deafening, of Pandava warriors returned to the fight on their cars drawn by excellent steeds of diverse hue, all actuated by the desire of slaying Drona alone.'" [^g7_7_22_5_n1]
+
+[^g7_7_22_5_n1]: Hemadandais is a mistake of the Bengal texts for Hemabhandiers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

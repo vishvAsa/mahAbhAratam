@@ -40,6 +40,11 @@ title = "09 सत्त्वं सुखे"
 
 14.9 Sattva mainly attaches one to pleasure. Rajas mainly attaches one to actions. But Tamas, veiling knowledge of true things and being the cause of false knowledge, mainly attaches one to actions which are contrary to those which ought to be done. The Sattva and other alities evolve from the nature of Prakrti, developed into the form of the body. Owing to this fact that they have evolved out of the nature of Prakrti, they always co-exist in bodies at all time. How, then, can they cause effects which are mutually contrary; He replies:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Satvam, Bhārata! unites (one) to blessedness, Rajas to activity, and Tamas, forsooth! beclouds intelligence, and unites (one) to inattention.'
+</details>
 </details>
 
 </div>
@@ -111,9 +116,27 @@ is being answered:
 संजयतीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ९</summary>
 
 सत्त्वमिति। देहिनमिति शेषः। सत्त्वं सुखे सञ्जयति। रजः कर्मणि सञ्जयति। तमस्तु ज्ञानमावृत्य प्रमादे सञ्जयत्युत संश्लेषयति; सङ्गमयतीवेत्यर्थः। केनावृत्येत्यत आह— स्वेनेति। किंरूपेण स्वेनेत्यत आह— आवरणात्मनेति। स्वस्वरूपेणैवावृत्ये- त्यर्थः। आवारकत्वात् स्वस्वरूपस्य तमस इति भावः। आवरणात्मकं हि तमः, प्रकाशात्मकं तु सत्त्वं, रागात्मकं तु रज इति बोध्यम्। प्रमादशब्दार्थमाह— प्राप्तेति। प्राप्तं शास्त्रादज्ञस्य प्राप्तं यत् कर्तव्यं कर्म, तस्याकरणं प्रमाद इत्युच्यते। इदमेव ह्यनवधानं नाम, यत् कर्तव्यस्य कर्मणोऽकरणम्। कर्तव्यात् कर्मणोऽन्यत्र प्रवृत्तिहेतुभूतमनवधानं प्रमाद इति रामानुजः। तन्मन्दम्— कर्तव्याकरणस्यैवा- नवधानत्वेन तदन्यत्र प्रवृत्तिहेतुरनवधानमिति कल्पनस्यन्याय्यत्वात्। यो ह्यनवहितचित्तः स प्राप्तमेव न करोति, किं पुनरप्राप्तं न करोतीति॥९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Sattva attaches to happiness, Rajas to action, O Bhârata, while Tamas, enshrouding wisdom, attaches, on the contrary, to heedlessness.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सत्वमिति । पुरुषं सत्वं सत्वगुणः सुखे वैषयिके संजयति सक्तं करोति । रजः कर्मणि वैदिके चान्यत्र च संजयति लगयति । तमस्तु ज्ञानं स्वरूपज्ञानमावृत्य प्रमादे नियमेन कर्तव्यज्ञाननिष्ठाविस्मरणे संजयति । उताप्यर्थः । आलस्यादावपि संजयतीत्यर्थः ।  
+ननु वेणीकरणे केशभागानामिव त्रयाणामपि गुणानां साम्येन प्रवृत्तौ सत्यां समष्ट्या स्वकार्यारम्भकत्वं विना कथं तेषां प्रत्येकं कार्यारम्भः संभवतीत्याकाङ्क्षायां प्राणिकर्मफलानुरूपेण गुणानां ह्रासो वृद्धिश्च भवति नतु साम्येन प्रवृत्तिस्तथात्वे कर्मतत्फलवैचित्र्यासंभवात्ततोऽमीषां गुणप्रधानभावेन प्रवृत्तिरिति बोधयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सत्त्वमिति । हे भारत ! सत्त्वं सत्त्वगुणः दुःखमोहहेतौ सत्यपि पुरुषं सुखे सञ्जयति संश्लेषयति । स्वात्मसुखमपि विषयसुखाभिमुखं करोतीत्यर्थः । रजो रजोगुणः पुरुषं सुखमोहहेतौ सत्यपि ऐहिकामुष्मिकसाध्ये कर्मणि सञ्जयति । अकर्त्रात्मानं कर्तृत्वे नियोजयतीत्यर्थः । तमस्तु सुखदुःखहेतौ सत्यपि सत्सङ्गोत्थज्ञानमावृत्याच्छाद्य प्रमादे सञ्जयति उत । निरावृतज्ञानं संपन्नमपि आवृणोति जामिताऽऽदावपि नियोजयतीत्यर्थः ।  
+सत्त्वादय इतरेतरतिरोधानक्रमेण वा युगपद्बोत्कृष्यन्त इत्याशङ्क्य सत्त्वादीनामितरेतराभिभवार्थं क्रमपक्षावष्टम्भैनोत्तरमाह—
 </details>
 </details>
 
@@ -131,6 +154,11 @@ is being answered:
 
 ॥14.9॥**सत्त्व**मिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Satva puts one into bliss; Rajas into action, O Bharata; whereas, Tamas enveloping knowledge puts one into heedlessness also.
+</details>
 </details>
 
 </div>
@@ -140,13 +168,23 @@ is being answered:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥14.9 -- 14.10॥ सत्त्वमिति। रज इति। संजयति योजयति। रजस्तमसी अभिभूय सत्त्वं वर्धते रस्तु सत्त्वतमसी; तमः सत्त्वरजसी। उक्तं हि
---,अन्योन्याभिभवेन गुणवृद्धिः इति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 14.9 See Comment under 14.10
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सत्त्वं सुखे सञ्जयति रजः कर्मणि भारत ।  
+ज्ञानमावृत्य तु तमः प्रमादे सञ्जयत्युत ॥ ९ ॥
+
+सुखलक्षणे सत्त्वगुणकार्ये सति सत्त्वं सञ्जयति सम्यगतिशयं  
+लभते । एवं रजोगुणकार्ये कर्मणि रजः सञ्जयति । तथा प्रमादे  
+पूर्वोक्तलक्षणे सति तमः सञ्जयति । किं कृत्वा । ज्ञानं  
+विषयावगमम् आवृत्य तिरस्कृत्य ॥ ९ ॥
 </details>
 </details>
 
@@ -226,6 +264,16 @@ rajas to action, while tamas, covering up knowledge, leads to inadvertence also.
 14.9 सत्त्वम् purity; सुखे to happiness; सञ्जयति attaches; रजः active force; कर्मणि to action; भारत O Bharata; ज्ञानम् knowledge; आवृत्य
 shrouding; तु verily; तमः inertia; प्रमादे to heedlessness; सञ्जयति
 attaches; उत but.Commentary Just as a dark cloud enshrouds the sun; so also Tamas envelops knowledge or the light of the Self. Tamas creates an attachment for heedlessness; that is; ignorance or forgetfulness of duty or the nonperformance of necessary (obligatory) duties.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sattva binds (one) to happiness, Rajas, O descendant of Bharata, (binds one) to work, while Tamas by covering knowledge binds (one) to inadvertence, etc.
+</details>
+
+<details><summary>Telang</summary>
+
+Goodness unites (the self) with pleasure; passion, O descendant of Bharata! with action; and darkness with heedlessness, after shrouding up knowledge.
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "168 अर्जुनद्वारा स्वर्गलो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'O Bharata, by the grace of that god of gods the Supreme Soul, Tryamvaka, I passed the night at that place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तामवसं प्रीतो रजनीं तत्र भारत।  
@@ -54,6 +59,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having passed the night, when I had finished the morning rituals, I saw that foremost of the Brahmanas whom I had seen before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्युषितो रजनीं चाहं कृत्वा पौर्वाह्णिकीः क्रियाः।  
@@ -73,6 +83,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And unto him I told all as it had happened, O Bharata, namely, that I had met the divine Mahadeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -113,6 +128,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, O king of kings, well-pleased, he said unto me, 'Since thou hast beheld the great god, incapable of being beheld by any one else, soon wilt thou mix with Vaivaswata and the other Lokapalas and the lord of the celestials; and Indra too will grant thee weapons.' O king, having said this unto me and having embraced me again and again, that Bhrahmana resembling the Sun, went away whither he listed. And, O slayer of foes, it came to pass that on the evening of that day refreshing the whole world, there began to blow a pure breeze.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +176,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in my vicinity on the base of the Himalaya mountain fresh, fragrant and fair flowers began to bloom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापराह्णे तस्याह्नः प्रावात् पुण्यः समीरणः।  
@@ -178,6 +203,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on all sides there were heard charming symphony and captivating hymns relating to Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वादित्राणि च दिव्यानि सुघोराणि समन्ततः।  
@@ -198,6 +228,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And before the lord of the celestial hosts of Apsaras and Gandharvas chanted various songs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गणाश्चाप्सरसां तत्र गन्धर्वाणां तथैव च।  
@@ -217,6 +252,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And ascending celestial cars, there approached the Marutas and the followers of Mahendra and the dwellers of heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +283,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And afterwards, Marutvan together with Sachi and all the celestials appeared on the scene in cars yoked with horses elegantly adorned.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मरुत्वान् हरिभिर्युक्तैर्वाहैः स्वलङ्कृतैः।  
@@ -262,6 +307,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at this very moment, O king, he that goeth about on the shoulders of men manifested himself unto me in excellent grace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +339,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And I saw Yama seated on the south and Varuna and the lord of the celestials at their respective regions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षिणस्यां दिशि यमं प्रत्यपश्यं व्यवस्थितम्।  
@@ -313,6 +368,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O foremost of men, O mighty monarch, they after having cheered me said, 'O Savyasachin, behold us--the Lokapalas--seated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +399,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For the performance of the task of the gods thou hast obtained the sight of Sankara. Do thou now receive weapons from us seated around.' Thereupon, O lord, having bowed down unto those foremost of the celestials with regard, I duly accepted those mighty weapons. And then they recognised me as one of their own.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +445,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afterwards the gods repaired to the quarter from whence they had come.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीतास्त्रस्ततो देवैरनुज्ञातोऽस्मि भारत ।  
@@ -399,6 +469,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that lord of the celestials, the divine Maghavan too having ascended his glorious chariot, said, 'O Phalguna, thou shalt have to repair unto the celestial region.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +495,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Dhananjaya, even before this thy arrival I knew that thou wouldst come hither. Then I, have O best of the Bharatas, manifested myself unto thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरैवागमनादस्माद् वेदाहं त्वां धनंजय।  
@@ -439,6 +519,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As formerly thou hadst performed thy ablution in the various tirthas and now hast performed severe austerities, so thou wilt be able to repair unto the celestial regions, O Pandava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +566,13 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wilt, however, again have to practise extreme penance, for thou shouldst at any rate journey to heaven. And at my command, Matali shall take thee to the celestial regions.
+
+Thou hast already been recognised by the celestials and the celestial sages of high soul.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातलिर्मन्नियोगात् त्वां त्रिदिवं प्रापयिष्यति।  
@@ -508,6 +600,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon I said unto Sakra, 'O divine one, be thou favourable unto me. With the view of learning arms do I beseech thee that thou mayst 'be my preceptor.' At this Indra said, 'O child, having learnt weapons thou wouldst perform terrible deeds and with this object thou desirest to obtain the weapons. However, obtain thou the arms, as thou desirest.' Then I said, 'O slayer of foes, I never would discharge these celestial weapons at mortals except when all my other arms should have been baffled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहमब्रुवं शक्रं प्रसीद भगवन् मम।  
@@ -532,6 +629,11 @@ _अर्जुन कहते हैं—_ भारत! देवाधि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, O lord of the celestials, grant me the celestial weapons (so that) I may hereafter, obtain the regions attainable by warriors.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +710,11 @@ _इन्द्रने कहा—_ परंतप तात अर्ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indra said, 'O Dhananjaya it is to try thee that I have said such words unto thee. Having been begotten of me this speech of thine well becometh thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परीक्षार्थं मयैतत् ते वाक्यमुक्तं धनंजय।  
@@ -631,6 +738,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, O Bharata, repairing unto my abode learn all the weapons of Vayu, of Agni, of the Vasus, of Varuna, of the Marutas, of the Siddhas, of Brahma, of the Gandharvas of the Uragas, of the Rakshasas, of Vishnu and of the Nairitas; and also all the weapons that are with me, O perpetuator of the Kuru race.' Having said this unto me Sakra vanished at the very spot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -666,6 +778,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O king, I saw the wonderful and sacred celestial car yoked with steeds arrive conducted by Matali.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापश्यं हरियुजं रथमैन्द्रमुपस्थितम् ।  
@@ -690,6 +807,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the Lokapalas went away Matali said unto me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -738,6 +860,13 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'O thou of mighty splendour, the lord of the celestials is desirous of seeing thee.
+
+And O mighty-armed one, do thou acquire competence and then perform thy task. Come and behold the regions, attainable by merit and come unto heaven even in this frame. O Bharata, the thousand-eyed lord of the celestials wisheth to see thee.' Thus addressed by Matali, I, taking leave of the mountain Himalaya and having gone round it ascended that excellent car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवराजः सहस्राक्षस्त्वां दिदृक्षति भारत।  
@@ -765,6 +894,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then the exceedingly generous Matali, versed in equine lore, drove the steeds, gifted with the speed of thought or the wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चोदयामास स हयान् मनोमारुतरंहसः ॥ ३६ ॥  
@@ -790,6 +924,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the chariot began to move that charioteer looking at my face as I was seated steadily, wondered and said these words, 'Today this appeareth unto me strange and unprecedented that being seated in this celestial car, thou hast not been jerked ever so little.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -844,6 +983,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O foremost of Bharata race, I have ever remarked that at the first pull by the steeds even the lord of the celestials himself getteth jerked. But all the while that the car had moved, thou hast been sitting unshaken.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवराजोऽपि हि मया नित्यमत्रोपलक्षितः ॥ ३९ ॥  
@@ -880,6 +1024,13 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This appeareth unto me as transcending even the power of Sakra.'
+
+"Having said this, O Bharata, Matali soared in the sky and showed me the abodes of the celestials and their palaces. Then the chariot yoked with steeds coursed upwards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिशक्रमिदं सर्वं तवेति प्रतिभाति मे।  
@@ -901,6 +1052,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the celestials and the sages began to worship (that car), O prime of men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1093,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And I saw the regions, moving anywhere at will, and the splendour also of the highly energetic Gandharvas, Apsaras, and the celestial sages. And Sakra's charioteer, Matali, at once showed me Nandana and other gardens and groves belonging to the celestials. Next I beheld Indra's abode, Amaravati, adorned with jewels and trees yielding any sort of fruit that is desired. There the Sun doth not shed heat; nor doth heat or cold or fatigue there affect (one), O king. And, O great monarch, the celestials feel neither sorrow nor poverty of spirit, nor weakness, nor lassitude, O grinder of foes. And, O ruler of men, the celestials and the others have neither anger nor covetousness. And, O king, in the abodes of the celestials, the beings are ever contented. And there the trees ever bear verdant foliage, and fruits, and flowers; and the various lakes are embalmed with the fragrance of lotuses. And there the breeze is cool, and delicious, and fragrant, and pure, and inspiring.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वाप्सरसां चैव प्रभावममितौजसाम् ।  
@@ -960,6 +1121,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the ground is variegated with all kinds of gems, and adorned with blossoms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1000,6 +1166,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there were seen innumerable beautiful beasts and in the air innumerable rangers of the sky.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1046,6 +1217,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then I saw the Vasus, and the Rudras, and the Sadhyas with the Marutas, and the Adityas, and the two Aswins and worshipped them. And they conferred their benison on me, granting me strength and prowess, and energy, and celebrity, and (skill in) arms, and victory in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वरत्नविचित्रा च भूमिः पुष्पविभूषिता।  
@@ -1081,6 +1257,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, entering that romantic city adored by the Gandharvas and the celestials, with joined hands, I stood before the thousand-eyed lord of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1118,6 +1299,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, that best of bestowers gladly offered unto me half of his seat; and Vasava also with regard touched my person. And, O Bharata, with the view of acquiring arms and learning weapons, I began to dwell in heaven, together with the gods and the Gandharvas of generous souls. And Viswavana's son, Chitrasena became my friend.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुमानाच्च गात्राणि पस्पर्श मम वासवः।  
@@ -1151,6 +1337,13 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he, O king, imparted unto me the entire Gandharva (science). And, O monarch, I happily lived in Sakra's abode, well cared for having all my desires gratified, learning weapons, listening to the notes of songs, and the clear sounds of musical instruments, and beholding the foremost of Apsaras dance. And without neglecting to study the arts, which I learnt properly, my attention was specially fixed on the acquisition of arms. And that lord of a thousand eyes was pleased with that purpose of mine. Living thus in heaven, O king, I passed this period.
+
+"And when I had acquired proficiency in weapons, and gained his confidence that one having for his vehicle the horse (Uchchaisrava), (Indra), patting me on the head with his hand, said these words, 'Now even the celestials themselves cannot conquer thee,--what shall I say of imperfect mortals residing on earth?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च गान्धर्वमखिलं ग्राहयामास मां नृप।  
@@ -1173,6 +1366,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast become invulnerable in strength, irrepressible, and incomparable in fight.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1229,6 +1427,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then with the hair of his body standing on end, he again accosted me saying, 'O hero, in fighting with weapons none is equal unto thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1304,6 +1507,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O perpetuator of the Kuru race, thou art even watchful, and dexterous, and truthful, and of subdued senses, and the protector of the Brahmanas and adept in weapons, and warlike. And, O Partha, together with (a knowledge of) the five modes, using (them), thou hast obtained five and ten weapons and, therefore, there existeth none, who is thy peer. And thou hast perfectly learnt the discharge (of those weapons) and (their) withdrawal, and (their) re-discharge and re-withdrawal, and the Prayaschitta connected (with them), and also their revival, in case of their being baffled. Now, O represser of foes, the time hath arrived for thy paying the preceptor's fee. Do thou promise to pay the fee; then I shall unfold unto thee what thou wilt have to perform.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रयुद्धे समो वीर न ते कश्चिद् भविष्यति।  
@@ -1355,6 +1563,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereat, O king, I said unto the ruler of the celestials, 'If it be in my power to do the work, do thou consider it as already accomplished by me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिजानीष्व तं कर्तुं ततो वेत्स्याम्यहं परम्।  
@@ -1384,6 +1597,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, when I had said these words, Indra with a smile said unto me 'Nothing is there in the three worlds that is not in thy power (to achieve) My enemies, those Danavas, named, Nivata-Kavachas dwell in the womb of the ocean. And they number thirty million and are notorious, and all of equal forms and strength and splendour. Do thou slay them there, O Kunti's son; and that will be thy preceptor's fee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाविषह्यं तवाद्यास्ति त्रिषु लोकेषु किंचन।  
@@ -1407,6 +1625,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Saying this he gave unto me the highly resplendent celestial car, conducted by Matali, furnished with hair resembling the down of peacocks. And on my head he set this excellent diadem. And he gave me ornaments for my body, like unto his own. And he granted unto me the impenetrable mail--the best of its kind, and easy to the touch; and fastened unto the Gandiva this durable string.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1466,6 +1689,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then I set out, ascending that splendid chariot riding on which in days of yore, the lord of the celestials and vanquished Vali--that son of Virochana. And, O ruler of men, startled by the rattling of the car, all the celestials, approached (there), taking me to be the king of the celestials. And seeing me, they asked, 'O Phalguna, what art thou going to do?' And I told them as it had fallen out,--and said, 'I shall even do this in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजरां ज्यामिमां चापि गाण्डीवे समयोजयत्।  
@@ -1497,6 +1725,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye that are highly fortunate, know that I have set out desirous of slaying the Nivata-Kavachas. O sinless ones, do ye bless me.' Thereupon, they began to eulogise me even as they (eulogise) the god, Purandara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1534,6 +1767,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they said, 'Riding on this car, Maghavan conquered in battle Samvara, and Namuchi, and Vala, and Vritra, and Prahrada, and Naraka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथेनानेन मघवा जितवान् शम्बरं युधि।  
@@ -1559,6 +1797,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And mounted on this car also Maghavan, had conquered in battle many thousands and millions and hundreds of millions of Daityas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1586,6 +1829,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Kaunteya, thou also, riding on this car, by thy prowess shalt conquer the Nivatha-Kavachas in conflict, even as did the self-possessed Maghavan in days of yore.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमप्यनेन कौन्तेय निवातकवचान् रणे।  
@@ -1605,6 +1853,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And here is the best of shells; by this also thou shalt defeat the Danavas And by this it is that the high souled Sakra conquered the words.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1627,6 +1880,11 @@ _इन्द्र बोले—_ धनंजय! मैंने तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying this, the gods offered (unto me) this shell, Devadatta, sprung in the deep; and I accepted it for the sake of victory. And at this moment, the gods fell extolling me. And in order to be engaged in action, I proceeded to the dreadful abode of the Danavas, furnished with the shell, the mail, and arrows, and taking my bow."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

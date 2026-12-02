@@ -29,6 +29,11 @@ title_full = "214 माता-पिताकी सेवाका दिग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'When, O Yudhishthira, all this mystery of salvation was explained to that Brahmana, he was highly pleased and he said addressing the fowler, 'All this that thou hast explained, is rational, and it seems to me that there is nothing in connection with the mysteries of religion which thou dost not know.' The fowler replied, 'O good and great Brahmana, thou shalt perceive with thine own eyes, all the virtue that I lay claim to, and by reason of which I have attained this blissful state.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संकथिते कृत्स्ने मोक्षधर्मे युधिष्ठिर।  
@@ -53,6 +58,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rise, worshipful sir, and quickly enter this inner apartment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +109,11 @@ _धर्मव्याधने कहा—_ विप्रवर! अब �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O virtuous man, it is proper that thou shouldst see my father and my mother.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठ भगवन् क्षिप्रं प्रविश्याभ्यन्तरं गृहम्।  
@@ -125,6 +140,11 @@ _धर्मव्याधने कहा—_ विप्रवर! अब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Markandeya continued, 'Thus addressed the Brahmana went in, and beheld a fine beautiful mansion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +200,11 @@ _मार्कण्डेयजी कहते हैं—_ धर्मव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was a magnificent house divided in four suites of rooms, admired by gods and looking like one of their palaces; it was also furnished with seats and beds, and redolent of excellent perfumes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठोत्तिष्ठ धर्मज्ञ धर्मस्त्वामभिरक्षतु ।  
@@ -199,6 +224,11 @@ _तब बूढ़े माता-पिताने (स्नेहपू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His revered parents clad in white robes, having finished their meals, were seated at ease.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +250,11 @@ _तब बूढ़े माता-पिताने (स्नेहपू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The fowler, beholding them, prostrated himself before them with his head at their feet.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +283,11 @@ _तब बूढ़े माता-पिताने (स्नेहपू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His aged parents then addressed him thus, 'Rise, O man of piety, rise, may righteousness shield thee; we are much pleased with thee for thy piety; mayst thou be blessed with a long life, and with knowledge, high intelligence, and fulfilment of thy desires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितुः पितामहा ये च तथैव प्रपितामहाः।  
@@ -268,6 +308,11 @@ _तब बूढ़े माता-पिताने (स्नेहपू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art a good and dutiful son, for, we are constantly and reasonably looked after by thee, and even amongst the celestials thou hast not another divinity to worship. By constantly subduing thyself, thou hast become endowed with the self-restraining power of Brahmanas and all thy grandsires and ancestors are constantly pleased with thee for thy self-restraining virtues and for thy piety towards us. In thought, word or deed thy attention to us never flags, and it seems that at present thou hast no other thought in thy mind (save as to how to please us).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसा कर्मणा वाचा शुश्रूषा नैव हीयते।  
@@ -287,6 +332,11 @@ _तब बूढ़े माता-पिताने (स्नेहपू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As Rama, the son of Jamadagni, laboured to please his aged parents, so hast thou, O Son, done to please us, and even more. Then the fowler introduced the Brahmana to his parents and they received him with the usual salutation of welcome, and the Brahmana accepting their welcome, enquired if they, with their children and servants, were all right at home, and if they were always enjoying good health at that time (of life). The aged couple replied, 'At home, O Brahmana, we are all right, with all our servants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +416,11 @@ _तब बूढ़े माता-पिताने (स्नेहपू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hast thou, adorable sir, reached this place without any difficulty?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुशलं नौ गृहे विप्र भृत्यवर्गे च सर्वशः।  
@@ -428,6 +483,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Markandeya continued, "The Brahmana replied, 'Yes, I have.' Then the fowler addressing himself to the Brahmana said to him, 'These my parents, worshipful sir, are the idols that I worship; whatever is due to the gods, I do unto them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता माता च भगवन्नेतौ मद्दैवतं परम्।  
@@ -470,6 +530,11 @@ _धर्मव्याध बोला—_ भगवन्! ये मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the thirty-three gods with Indra at their head are worshipped by men, so are these aged parents of mine worshipped by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपाहारानाहरन्तो देवतानां यथा द्विजाः।  
@@ -490,6 +555,11 @@ _धर्मव्याध बोला—_ भगवन्! ये मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As Brahmanas exert themselves for the purpose of procuring offering for their gods, so do I act with diligence for these two (idols of mine). These my father and mother, O Brahmana, are my supreme gods, and I seek to please them always with offering of flowers, fruits and gems.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतौ मे परमं ब्रह्मन् पिता माता च दैवतम्।  
@@ -509,6 +579,11 @@ _धर्मव्याध बोला—_ भगवन्! ये मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To me they are like the three sacred fires mentioned by the learned; and, O Brahmana, they seem to me to be as good as sacrifices or the four Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +625,11 @@ _धर्मव्याध बोला—_ भगवन्! ये मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My five life-giving airs, my wife and children and friends are all for them (dedicated to their service). And with my wife and children I always attend on them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयं च स्नापयाम्येतौ तथा पादौ प्रधावये।  
@@ -570,6 +650,11 @@ _धर्मव्याध बोला—_ भगवन्! ये मात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O good Brahmana, with my own hands I assist them in bathing and also wash their feet and give them food and I say to them only what is agreeable, leaving out what is unpleasant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुकूलं तथा वच्मि विप्रियं परिवर्जये।  
@@ -589,6 +674,11 @@ _धर्मव्याध बोला—_ भगवन्! ये मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I consider it to be my highest duty to do what is agreeable to them even though it be not strictly justifiable. And, O Brahmana, I am always diligent in attending on them. The two parents, the sacred fire, the soul and the spiritual preceptor, these five, O good Brahmana, are worthy of the highest reverence from a person who seeks prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -636,6 +726,11 @@ _धर्मव्याध बोला—_ भगवन्! ये मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By serving them properly, one acquires the merit of perpetually keeping up the sacred fire. And it is the eternal and invariable duty of all householders."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

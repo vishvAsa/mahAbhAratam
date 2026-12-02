@@ -40,6 +40,11 @@ title = "03 सत्त्वानुरूपा सर्वस्य"
 
 17.3 'Sattva' means internal organ (i.e., mind). The faith of everyone is according to his internal organ. The meaning is that with whatever Guna his internal organ is conjoined, one's faith corresponds to that Guna (i.e., Guna as object). The term Sattva covers here body, senses etc., already mentioned. Man consists of faith, viz., is the product of his faith. Of whatever faith he is, viz., with whatever faith a man is possessed, that verily he is; he is a transformation of faith of that nature. The purport is this: If the person is associated with faith in auspicious acts he becomes associated with fruit of these auspicious acts. Conseently, attainment chiefly follows one's faith. Sri Krsna further explains the same subject:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The faith of every one, Bhārata! accords with his mind; one is saturated with faith; of what one is, he is that:'footnote{'Desire first fathers the belief' says Alger. thought, and then thought woos}
+</details>
 </details>
 
 </div>
@@ -142,6 +147,7 @@ of his actions such as worship of gods etc. Hence the Lord says:
 सात्त्विको राजसस्तामसो वा श्रद्धयैव निष्ठा व्याख्यातेत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - ३</summary>
 
 सत्त्वेति। हे भारत ! सर्वस्य सत्त्वानुरूपा श्रद्धा भवति। अयं पुरुषः श्रद्धामयो भवति। यो यच्छ्रद्धः सः स एव भवति। सत्त्वम् अन्तःकरणम्। कीदृशमिदम्? अत आह— विशिष्टेति। तत्तत्पुरुषनियतधर्माधर्मादिसंस्कारोपेतमित्यर्थः। तस्यानुरूपा सत्त्वानुरूपा। श्रद्धाप्रायः प्रचुरश्रद्धः। प्राचुर्ये मयड्विधानात्। श्रद्धा प्रकृतमुच्यते यस्मिन् स श्रद्धामय इति [^१_८२६]समासः। अन्नमयो यज्ञ इतिवत्। असंसार्यसङ्गात्मनः कथं श्रद्धासङ्गः? अत आह— संसारीति। स एवेति। तच्छ्रद्ध एवेत्यर्थः। यो जीवो यच्छ्रद्धः स तच्छ्रद्ध एव। किमनेनाभिप्रेतम्? अत आह— तच्छ्रद्धानुरूप एवेति। तच्छ्रद्धानुगुणप्रवृत्तिरित्यर्थः। सर्वे पुरुषाः स्वस्वसात्त्विक् यादिश्रद्धानुसारेण देवपूजादिषु प्रवर्तन्त इत्यर्थः। 
@@ -151,6 +157,23 @@ of his actions such as worship of gods etc. Hence the Lord says:
 [^१_८२६]: समास इति। विग्रहः इति भावः। 
 
 [[८२६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The faith of each is in accordance with his nature, O Bhârata. The man is made up of his faith ; as a man's faith is, so is he.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सत्वेति । सत्त्वानुरूपा सत्त्वमिति रजस्तमसोश्पलक्षणम् । सत्त्वरजस्तमोगुणानामनुरूपा गुणत्रयभेदानुवृत्ता सर्वस्य प्राणिजातस्य श्रद्धा भवति पुण्यापुण्यकर्मवशादन्तःकरणविजृम्भितसत्त्वादिगुणभेदमाश्रित्यैव पुरुषाणां श्रद्धा भवति नतु पुरुषभेदमाश्रित्येत्यर्थः । ननु सत्त्वादिगुणानुगुण्येन प्राणिनां श्रद्धा भवतु प्रकृते किमायातमित्याकाङ्क्षायामाह—श्रद्धामय इति । अयमिति दृष्टव्यवहारो गृह्यते । अयं प्रत्यक्षः व्यवहारविषयः पुरुषः श्रद्धामयः अधिकृते पुरुषे श्रद्धाप्राचुर्येण दृश्यते ततोयं श्रद्धामयः श्रद्धाप्रधानत्वाच्छ्रद्धामय इत्युच्यत इत्यर्थः । ननु पुरुषस्य श्रद्धामयत्वे सिद्धेऽपि का निष्ठेत्युक्तेः किमुत्तरमित्याकाङ्क्षायामाह—य इति । योऽधिकारी पुरुषः स्वधर्मनिष्ठो यच्छ्रद्धः यद्गुणसंभावितश्रद्धावान् भवति स पुरुषः स एव तद्गुण एव भवति । सत्वगुणसंभावितश्रद्धावान् सात्विकः, रजोगुणसंभावितश्रद्धावान् राजसः, तमोगुणसंभावितश्रद्धावान् तामसो भवतीत्यर्थः । यद्यपि श्रद्धा सत्त्वस्यैव धर्मो नतु रजस्तमसोस्तथापि तयोः प्राधान्ये सत्यपि तत्र सत्त्वस्योपसर्जनत्वसंभवात्तद्गतस्वपि तद्धर्माभासः श्रद्धाभासिकी संभवत्यत एवोच्यते यो यच्छ्रद्धः स एव स इति । एतेन सत्त्वरजस्तमोगुणसंभावितश्रद्धावतां तेषां निष्ठा क्रमात्सात्विकी राजसी तामसी चेत्युत्तरं सूचितं भवति । ततः सिद्धं सात्विकानां दैवीसंपद्राजसतामसानां त्वासुरी संपदिति ।  
+एवं सत्त्वरजस्तमःसंभावितश्रद्धावतां पुरुषाणां सात्विकी राजसी तामसी च प्रकृतिरिति सूचयित्वा तेषां प्रकृत्यनुरूपाणि कर्माण्याह कर्मणा लिङ्गेन तेषां स्वभावो ज्ञातव्य इति सूचयितुं—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सत्त्वेति । विवेकिनो ऽविवेकिनो वा सर्वस्य लोकस्य सत्त्वतारतम्यानुरूपा श्रद्धा भवति । यद्येवं ततः किं स्यादिति तत्राह—श्रद्धेति । यो ऽयं पुरुषः संसारी जीवः श्रद्धामयः श्रद्धाप्रचुरो भवति । या श्रद्धा यस्य जीवस्य सो ऽयं यच्छ्रद्धः तच्छ्रद्धारूप एव स भवति ।  
+कथं पुनः पुरुषस्य सात्त्विकादिश्रद्धा ज्ञातुं शक्येत्यपेक्षायां कार्येणानुमेय इत्याह—
 </details>
 </details>
 
@@ -173,6 +196,23 @@ of his actions such as worship of gods etc. Hence the Lord says:
 तदाश्रित्य जीवस्वरूपं; अतो न सङ्गतमुत्तरमित्यतो येन तदुच्यते तत्पठित्वा
 व्याचष्टे -- **य** इति। इत्यादि ज्ञातव्यमिति शेषः। राजसश्रद्धो राजसः;
 तामसश्रद्धस्तामस इत्यर्थः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The Sraddha of every one is according to his own essential nature ; this person (the soul) is Sraddha itself ; of whatever faith he is, he is but that.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+सत्त्वानुरूपा जीवानुरूपा . अतो ये सात्त्विकश्रद्धान्ते सात्त्विका इति ज्ञेया१ अन्येभ्य इति . श्रद्धामयः श्रद्धास्वरूपः .  
+"श्रद्धा स्वपूपं जीवस्य तस्माच्छ्रद्धाविभेदतः .  
+उत्तमाधममध्यास्तु जीवा ज्ञेयाः पृथक् पृथत् ..  
+स्वरूपभूता श्रद्धैव तमोगानां च मोक्षिणाम् .  
+शिष्यते संसृतिस्थानां श्रद्धारूपं मनोऽपरम् ..  
+तत्र स्वरूपश्रद्धैव व्यज्यते प्रायशः क्वचित् .  
+सात्त्विकस्य तमोरूपा श्रद्धाऽन्तःकरणात्मिका .  
+सात्त्विकी तामसस्यापि भूयस्त्वात्तद्विविच्यते .. ३ ..
 </details>
 </details>
 
@@ -287,6 +327,16 @@ faith; अयम् this; पुरुषः man; यः who; यच्छ्र
 His faith will indicate his Nishtha (state of being; conviction). The faith of each man is according to his natural disposition or the specific tendencies or Samskaras or the selfreprodutive latent impressions of the good and bad actions which were performed in the past births. The faith of each man takes its colour and ality from the stuff of his being; his temperament; tendencies or Samskaras.Sattva Nature Natural disposition the mind with its specific tendencies.Each Every living being.Purusha Man The individual soul which is caught up in the wheel of transmigration the soul alified by mind.Sraddhamayah Full of faith Just as the Annamaya Kosa is full of food; just as the Anandamaya Kosa is full of bliss; so also the Antahkarana (mind; intellect; etc.)
 is full of faith.The man consists of his faith that which his faith is;
 he is verily that. This theory is only a repetition of the theory propounded in chapter VII; verses 20 and 23; and in chapter IX; verse 25.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The faith of each person is according to his stuff, O descendant of Bharata. A man is made up of his faith: he verily is what his faith is.
+</details>
+
+<details><summary>Telang</summary>
+
+The faith of all, O descendant of Bharata! is conformable to the heart. A being here is full of faith, and whatever is a man's faith, that is a man himself.
 </details>
 </details>
 

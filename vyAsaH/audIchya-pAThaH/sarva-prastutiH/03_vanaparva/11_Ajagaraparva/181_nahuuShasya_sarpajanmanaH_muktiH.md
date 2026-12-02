@@ -29,6 +29,11 @@ title_full = "181 युधिष्ठिरद्वारा अपने प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'In this world, you are so learned in the Vedas and Vedangas; tell me (then), what one should do to attain salvation?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवानेतादृशो लोके वेदवेदाङ्गपारगः ।  
@@ -58,6 +63,11 @@ _युधिष्ठिरने पूछा—_ तुम सम्पूर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The serpent replied, 'O scion of the Bharata's race, my belief is that the man who bestows alms on proper objects, speaks kind words and tells the truth and abstains from doing injury to any creature goes to heaven.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +126,11 @@ _युधिष्ठिरने पूछा—_ नागराज! दा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira enquired, 'Which, O snake, is the higher of the two, truth or alms-giving?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानं च सत्यं तत्त्वं वा अहिंसा प्रियमेव च।  
@@ -166,6 +181,11 @@ _सर्पने कहा—_ महाराज! दान, सत्य-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me also the greater or less importance of kind behaviour and of doing injury to no creature.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव महेष्वास प्रियवाक्यान्महीपते ।  
@@ -190,6 +210,11 @@ _सर्पने कहा—_ महाराज! दान, सत्य-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The snake replied, 'The relative merits of these virtues, truth and alms-giving, kind speech and abstention from injury to any creature, are known (measured) by their objective gravity (utility). Truth is (sometimes) more praiseworthy than some acts of charity; some of the latter again are more commendable than true speech. Similarly, O mighty king, and lord of the earth, abstention from doing injury to any creature is seen to be important than good speech and vice-versa. Even so it is, O king, depending on effects.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +271,11 @@ _युधिष्ठिरने पूछा—_ सर्प! मनुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And now, if thou hast anything else to ask, say it all, I shall enlighten thee!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिस्रो वै गतयो राजन् परिदृष्टाः स्वकर्मभिः।  
@@ -272,6 +302,11 @@ _सर्पने कहा—_ राजन्! अपने-अपने क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira said, 'Tell me, O snake, how the incorporal being's translation to heaven, its perception by the senses and its enjoyment of the immutable fruits of its actions (here below), can be comprehended.' The snake replied, 'By his own acts, man is seen to attain to one of the three conditions of human existence, of heavenly life, or of birth in the lower animal kingdom. Among these, the man who is not slothful, who injures no one and who is endowed with charity and other virtues, goes to heaven, after leaving this world of men. By doing the very contrary, O king, people are again born as men or as lower animals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +335,11 @@ _सर्पने कहा—_ राजन्! अपने-अपने क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O my son, it is particularly said in this connection, that the man who is swayed by anger and lust and who is given to avarice and malice falls away from his human state and is born again as a lower animal, and the lower animals too are ordained to be transformed into the human state; and the cow, the horse and other animals are observed to attain to even the divine state.' O my son, the sentient being, reaping the fruits of his actions, thus transmigrates through these conditions; but the regenerate and wise man reposes his soul in the everlasting Supreme Spirit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपरीतैश्च राजेन्द्र कारणैर्मानुषो भवेत्।  
@@ -327,6 +367,15 @@ _सर्पने कहा—_ राजन्! अपने-अपने क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The embodied spirit, enchained by destiny and reaping the fruits of its own actions, thus undergoes birth after birth but he that has lost touch of his actions, is conscious of the immutable destiny of all born beings. [^g3_3_180_4_n1] [^g3_3_180_4_n2]
+
+[^g3_3_180_4_n1]: More literally, the state of the gods. It may appropriately be remarked here that the ordinary Hindu gods, of the post-Vedic period, like the gods of Ancient Greece and Italy, were simply a class of superhuman beings, distinctly contra-distinguished from the Supreme Spirit, the Paramatman or Parabrahma. After death, a virtuous man was supposed to be transformed into one of these so-called gods.
+
+[^g3_3_180_4_n2]: This is the well-known and popular doctrine of transmigration of souls.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिर्यग्योन्याः पृथग्भावो मनुष्यार्थे विधीयते।  
@@ -353,6 +402,11 @@ _सर्पने कहा—_ राजन्! अपने-अपने क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira asked, 'O snake, tell me truly and without confusion how that dissociated spirit becomes cognisant of sound, touch, form, flavour, and taste.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +475,11 @@ _युधिष्ठिरने पूछा—_ सर्प! शब्द, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O great-minded one, dost thou not perceive them, simultaneously by the senses?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं न गृह्णाति विषयान् युगपच्च महामते।  
@@ -457,6 +516,11 @@ _युधिष्ठिरने पूछा—_ सर्प! शब्द, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, O best of snakes, answer all these queries!' The snake replied, 'O long-lived one, the thing called Atman (spirit), betaking itself to corporeal tenement and manifesting itself through the organs of sense, becomes duly cognisant of perceptible objects.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदात्मद्रव्यमायुष्मन् देहसंश्रयणान्वितम् ।  
@@ -481,6 +545,11 @@ _सर्पने कहा—_ आयुष्मन्! स्थूल, स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O prince of Bharata's race, know that the senses, the mind, and the intellect, assisting the soul in its perception of objects, are called Karanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,6 +631,11 @@ _सर्पने कहा—_ आयुष्मन्! स्थूल, स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O my son, the eternal spirit, going out of its sphere, and aided by the mind, acting through the senses, the receptacles of all perceptions, successively perceives these things (sound, form, flavour, &c).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +724,13 @@ _युधिष्ठिरने कहा—_ सर्प! मुझे म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O most valiant of men, the mind of living creatures is the cause of all perception, and, therefore, it cannot be cognisant of more than one thing at a time. That spirit, O foremost of men, betaking itself to the space between the eyebrows, sends the high and low intellect to different objects. What the Yogins perceive after the action of the intelligent principle by that is manifested the action of the soul.'
+
+"Yudhishthira said, 'Tell me the distinguishing characteristics of the mind and the intellect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिरात्मानुगा तात उत्पातेन विधीयते।  
@@ -718,6 +799,13 @@ _सर्पने कहा—_ तात! आत्माके भोग औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The knowledge of it is ordained as the chief duty of persons meditating on the Supreme Spirit.'
+
+"The snake replied, 'Through illusion, the soul becomes subservient to the intellect. The intellect, though known to be subservient to the soul, becomes (then) the director of the latter. The intellect is brought into play by acts of perception; the mind is self-existent. The Intellect does not cause the sensation (as of pain, pleasure, &c), but the mind does.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो बुद्धिमतां श्रेष्ठ शुभा बुद्धिरियं तव।  
@@ -770,6 +858,11 @@ _युधिष्ठिर बोले—_ बुद्धिमानों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This, my son, is the difference between the mind and the intellect. You too are learned in this matter, what is your opinion?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुप्रज्ञमपि चेच्छूरमृद्धिर्मोहयते नरम् ।  
@@ -789,6 +882,11 @@ _सर्पने कहा—_ राजन्! यह धन-सम्पत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O most intelligent one, you have fine intelligence and you know all that is fit to be known. Why do you ask me that question? You knew all and you performed such wonderful deeds and you lived in heaven. How could then illusion overpower you? Great is my doubt on this point.' The snake replied, 'Prosperity intoxicates even the wise and valiant men. Those who live in luxury, (soon) lose their reason. So, I too, O Yudhishthira, overpowered by the infatuation of prosperity, have fallen from my high state and having recovered my self-consciousness, am enlightening thee thus!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -835,6 +933,11 @@ _सर्पने कहा—_ राजन्! यह धन-सम्पत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O victorious king, thou hast done me a good turn. By conversing with thy pious self, my painful curse has been expiated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि दिवि दिव्येन विमानेन चरन् पुरा।  
@@ -855,6 +958,11 @@ _सर्पने कहा—_ राजन्! यह धन-सम्पत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In days of yore, while I used to sojourn in heaven in a celestial chariot, revelling in my pride, I did not think of anything else, I used to exact tribute from Brahmarshis, Devas, Yakshas, Gandharvas, Rakshasas, Pannagas and all other dwellers of the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मर्षिदेवगन्धर्वयक्षराक्षसपन्नगाः ।  
@@ -874,6 +982,11 @@ _सर्पने कहा—_ राजन्! यह धन-सम्पत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lord of earth, such was the spell of my eyes, that on whatever creature, I fixed them, I instantly destroyed his power.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -901,6 +1014,11 @@ _सर्पने कहा—_ राजन्! यह धन-सम्पत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thousands of Brahmarshis used to draw my chariot. The delinquency, O king, was the cause of my fall from my high prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मर्षीणां सहस्रं हि उवाह शिबिकां मम।  
@@ -920,6 +1038,11 @@ _सर्पने कहा—_ राजन्! यह धन-सम्पत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Among them, Agastya was one day drawing my conveyance, and my feet came in contact with his body; Agastya then pronounced (this curse) on me, in anger, 'Ruin seize thee, do thou become a snake.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -974,6 +1097,11 @@ _सर्पने कहा—_ राजन्! यह धन-सम्पत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+So, losing my glory, I fell down from that excellent car and while falling, I beheld myself turned into a snake, with head downwards. I thus implored that Brahmana, 'May this curse be extinguished, O adorable one! You ought to forgive one who has been so foolish from infatuation.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमादात् सम्प्रमूढस्य भगवन् क्षन्तुमर्हसि।  
@@ -995,6 +1123,11 @@ _सर्पने कहा—_ भगवन्! मैं प्रमाद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then he kindly told me this, as I was being hurled down (from heaven), "The virtuous king Yudhishthira will save thee from this curse, and when, O king, horrible sin of pride will be extinguished in thee; thou shalt attain salvation.' And I was struck with wonder on seeing (this) power of his austere virtues; and therefore, have I questioned thee about the attributes of the Supreme Spirit and of Brahmanas. Truth, charity, self-restraint, penance, abstention from doing injury to any creature, and constancy in virtue, these, O king, and not his race of family connections, are the means, by which a man must always secure salvation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1029,6 +1162,11 @@ _सर्पने कहा—_ भगवन्! मैं प्रमाद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+May this brother of thine, the mighty Bhimasena, meet with good luck and may happiness abide with thee! I must go to Heaven again.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म च ब्राह्मणत्वं च येन त्वाहमचूचुदम्।  
@@ -1056,6 +1194,11 @@ _सर्पने कहा—_ भगवन्! मैं प्रमाद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "So saying, that king, Nahusha, quitted his serpentine form, and assuming his celestial shape he went back to Heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1113,6 +1256,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The glorious and pious Yudhishthira, too, returned to his hermitage with Dhaumya and his brother Bhima.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरोऽपि धर्मात्मा भ्रात्रा भीमेन संगतः।  
@@ -1132,6 +1280,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the virtuous Yudhishthira narrated all that, in detail, to the Brahmanas who had assembled (there).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1153,6 +1306,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On hearing that, his three brothers and all the Brahmanas and the renowned Draupadi too were covered with shame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा ते द्विजाः सर्वे भ्रातरश्चास्य ते त्रयः।  
@@ -1172,6 +1330,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all those excellent Brahmanas desiring the welfare of the Pandavas, admonished Bhima for his foolhardiness, telling him not to attempt such things again, and the Pandavas too were greatly pleased at seeing the mighty Bhima out of danger, and continued to live there pleasantly."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

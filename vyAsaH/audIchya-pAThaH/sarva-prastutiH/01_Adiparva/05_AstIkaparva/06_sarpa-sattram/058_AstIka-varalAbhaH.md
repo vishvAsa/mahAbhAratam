@@ -37,6 +37,13 @@ title_full = "058 यज्ञकी समाप्ति एवं आस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva, continued)
+
+"Sauti said, 'Listen now to another very wonderful incident in connection with Astika. When king Janamejaya was about to gratify Astika by granting the boon, the snake (Takshaka), thrown off Indra's hands, remained in mid air without actually falling.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमत्यद्भुतं चान्यदास्तीकस्यानुशुश्रुम ।  
@@ -98,6 +105,13 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Janamejaya thereupon became curious, for Takshaka, afflicted with fear, did not at once fall into the fire although libations were poured in proper form into the blazing sacrificial Agni in his name.'
+
+"Saunaka said, 'Was it, O Suta, that the mantras of those wise Brahmanas were not potent; since Takshaka did not fall into the fire?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं सूत तेषां विप्राणां मन्त्रग्रामो मनीषिणाम्।  
@@ -123,6 +137,11 @@ _शौनकजीने पूछा—_ सूत! उस यज्ञमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti replied, 'Unto the unconscious Takshaka, that best of snakes, after he had been cast off Indra's hands, Astika had thrice said, 'Stay,' 'Stay,' 'Stay.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमिन्द्रहस्ताद् वित्रस्तं विसंज्ञं पन्नगोत्तमम्।  
@@ -142,6 +161,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! इन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he succeeded in staying in the skies, with afflicted heart, like a person somehow staying between the welkin and the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +192,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! इन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The king then, on being repeatedly urged by his Sadasyas, said, 'Let it be done as Astika hath said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजाब्रवीद् वाक्यं सदस्यैश्चोदितो भृशम्।  
@@ -187,6 +216,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! इन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the sacrifice be ended, let the snakes be safe, let this Astika also be gratified, O Suta, thy words also be true.' When the boon was granted to Astika, plaudits expressive of joy rang through the air.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +243,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! इन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus the sacrifice of the son of Parikshit--that king of the Pandava race--came to an end. The king Janamejaya of the Bharata race was himself pleased, and on the Ritwiks with the Sadasyas, and on all who had come there, the king, bestowed money by hundreds and thousands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +308,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! इन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And unto Suta Lohitaksha--conversant with the rules of building and foundations--who had at the commencement said that a Brahmana would be the cause of the interruption of the snake-sacrifice, the king gave much wealth. The king, of uncommon kindness, also gave him various things, with food and wearing apparel, according to his desire, and became very much pleased.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोहिताक्षाय सूताय तथा स्थपतये विभुः।  
@@ -302,6 +346,13 @@ _उग्रश्रवाजीने कहा—_ शौनक! इन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then he concluded his sacrifice according to the prescribed rites, and after treating him with every respect, the king in joy sent home the wise Astika exceedingly gratified, for he had attained his object. And the king said unto him, 'Thou must come again to become a Sadasya in my great Horse-sacrifice.' And Astika said, 'yes' and then returned home in great joy, having achieved his great end after gratifying the monarch. And returning in joy to his uncle and mother and touching their feet, he recounted to them everything as it had happened.'
+
+"Sauti continued, 'Hearing all he had said, the snakes that had come thither became very much delighted, and their fears were allayed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्तीकं प्रेषयामास गृहानेव सुसंस्कृतम्।  
@@ -329,6 +380,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! इन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They were much pleased with Astika and asked him to solicit a boon, saying, 'O learned one, what good shall we do unto thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा प्रदुद्राव तदाऽऽस्तीको मुदा युतः।  
@@ -353,6 +409,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! इन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We have been very much gratified, having been all saved by thee. What shall we accomplish for thee, O child!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +441,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! इन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Astika said, 'Let those Brahmanas, and other men, who shall, in the morning or in the evening, cheerfully and with attention, read the sacred account of this my act, have no fear from any of you.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +500,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the snakes in joy thereupon said, 'O nephew, in the nature of thy boon, let it be exactly as thou sayest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सायं प्रातर्ये प्रसन्नात्मरूपा  
@@ -446,6 +517,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! स�
 
 _आस्तीकने कहा—_ नागगण! लोकमें जो ब्राह्मण अथवा कोई दूसरा मनुष्य प्रसन्नचित्त होकर मेरे इस धर्ममय उपाख्यानका पाठ करे, उसे आपलोगोंसे कोई भय न हो॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सायं प्रातः पन्नगेन्द्रा इत्यत्र पन्नगेन्द्रा इति सम्बोधनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -457,6 +533,11 @@ _आस्तीकने कहा—_ नागगण! लोकमें ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That which thou askest we all shall cheerfully do, O nephew!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +566,11 @@ _आस्तीकने कहा—_ नागगण! लोकमें ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those also that call to mind Astika, Artiman and Sunitha, in the day or in the night, shall have no fear of snakes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असितं चार्तिमन्तं च सुनीथं चापि यः स्मरेत्।  
@@ -511,6 +597,11 @@ _आस्तीकने कहा—_ नागगण! लोकमें ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He again shall have no fear of snakes who will say, 'I call to mind the famous Astika born of Jaratkaru, that Astika who saved the snakes from the snake-sacrifice. Therefore, ye snakes of great good fortune, it behoveth you not to bite me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो जरत्कारुणा जातो जरत्कारौ महायशाः।  
@@ -529,6 +620,11 @@ _आस्तीकने कहा—_ नागगण! लोकमें ज�
 आस्तीकः सर्पसत्रे वः पन्नगान्योऽभ्यरक्षत।  
 तं स्मरन्तं महाभागा न मां हिंसितुमर्हथ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इतिस्मरं महानागा इत्यत्र इति स्मरः स्मरणं यस्य सः तं इतिस्मरम् । तमप्याकाशगोचरे ५ इत्यत्र आकाशे गवि भूमौ च चरे भवतां सञ्चारे सति हिंसितुं नार्हथेति पूर्वेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -538,6 +634,11 @@ _आस्तीकने कहा—_ नागगण! लोकमें ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But go ye away, blessed be ye, or go away thou snake of virulent poison, and remember the words of Astika after the snake sacrifice of Janamejaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -564,6 +665,11 @@ _आस्तीकने कहा—_ नागगण! लोकमें ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That snake who does not cease from biting after hearing such mention of Astika, shall have his hood divided a hundredfold like the fruit of Sinsa tree.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +706,11 @@ _आस्तीकने कहा—_ नागगण! लोकमें ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'That first of Brahmanas, thus addressed by the foremost of the chief snakes assembled together, was very much gratified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तस्तु तदा द्विजेन्द्रः  
@@ -619,6 +730,11 @@ _उग्रश्रवाजी कहते हैं—_ विप्रव
 
 दिष्टान्तं मोक्षम् ॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दिष्टान्तं पुत्रपौत्रवान् इत्यत्र दिष्टान्तो नाशः । १ऽदिष्टान्तः प्रलयोऽत्ययःऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -628,6 +744,15 @@ _उग्रश्रवाजी कहते हैं—_ विप्रव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the high-souled one then set his heart upon going away.
+
+"And that best of Brahmanas, having saved the snakes from the snake-sacrifice, ascended to heaven when his time came, leaving sons and grandsons behind him.
+
+'Thus have I recited to thee this history of Astika exactly as it happened. Indeed, the recitation of this history dispelleth all fear of snakes'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +775,11 @@ _उग्रश्रवाजी कहते हैं—_ विप्रव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Sauti continued, 'O Brahmanas, O foremost one of Bhrigu's race, as thy ancestor Pramati had cheerfully narrated unto his inquiring son Ruru, and as I had heard it, thus have I recited this blessed history, from the beginning, of the learned Astika. And, O Brahmana, O oppressor of all enemies, having heard this holy history of Astika that increaseth virtue, and which thou hadst asked me about after hearing the story of the Dundubha, let thy ardent curiosity be satisfied.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -720,6 +850,11 @@ _उग्रश्रवाजी कहते हैं—_ विप्रव
 'अमृतमथनगुह्यं यत्नतौल्येपि देवैरमृतमसुरसङ्घः स्त्रीमनस्को न लेभे।  
 अपि फणिमखगोप्यं साध्वसाध्वोरपिस्तोभयमभयमवश्यं विप्रहेलाश्रयाभ्याम्' ॥२॥  
 रन्तगर्भस्तु । 'सन्ततिस्तुतिरास्तीके तथा सर्वापदामपि । निवृत्तिर्ब्राह्मणात्तस्य शक्तिश्वातीव कथ्यते ॥३२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+श्रुत्वा २धर्मिष्ठमाख्यानम् इत्यत्र श्रुत्वा पुण्यवर्धनं पुण्यस्याभिवर्धनं भवतीति योग्यक्रियाध्याहारेण योजना ।
 </details>
 </details>
 

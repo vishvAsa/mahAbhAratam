@@ -46,6 +46,11 @@ title = "18 यस्मात्क्षरमतीतोऽहमक्ष�
 (Cha. U., 8.12.3). In the Smrti we have texts like 'I will approach Him
 (Sri Krsna), the Supreme Person who is the incarnation of a portion of Visnu, who is without beginning, middle or end' (V. P., 5.17.33).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Since I do surpass the Kshara and even do excel the Akshara, I am reputed as Purushottama both in the Smṛitis and the Vedas.'
+</details>
 </details>
 
 </div>
@@ -135,11 +140,29 @@ who knows the Self as described:
 महिमानमनन्तपारमास्वादयन्नमृतसारमहं तु मुक्तः।
 </details>
 
+
 <details><summary>रामरायः - १८</summary>
 
 यस्मादिति। अहं यस्मात् क्षरमतीतो यस्माच्चाक्षरादप्युत्तमः, अतोऽहं लोके वेदे च पुरुषोत्तम इति प्रथितोऽस्मि। ऊर्ध्वमूल- मित्युपक्रमादुपसंहारेऽपि तं स्मारयति— संसारेति। सर्वभूतमयः संसारवृक्षः क्षरपदार्थः, तमतीतोऽतिक्रान्तः क्षरादुत्तम इत्यर्थः। बीजेति। यद्यप्यूर्ध्वमूलमिति साव्यक्तं ब्रह्मैव मूलमित्युक्तम् , तथापि तत्र मायांशस्यैव बीजत्वमिति बोध्यम्। निर्विशेषचिन्मात्रस्य जगद्धेतुत्वाभावाद् अक्षरादव्यक्तादित्यर्थः। उत्कृष्टतम इति। सच्चिदानन्दरूपत्वादिति भावः। ऊर्ध्वतम इति। ‘तमसः परस्ता’दिति श्रुतेरिति भावः। सबीजात् संसारमण्डलादुपरि वर्तते, न तु तदन्तः देहादिपदार्थवदिति परमार्थः। अत इत्यस्यार्थं स्वयमेवाह— ताभ्यामिति। पुरुषाभ्यां द्वाभ्यां क्षराक्षराभ्यामुत्तमः पुरुषोत्तम इति निरुक्तिः। पुरुषेषु क्षराक्षरपरमात्मसु त्रिषु मध्ये उत्तमः पुरुषोत्तमः इति निरुक्तिरप्यस्ति, तस्याः अप्यत्रैव पर्यवसानं बोध्यम्। लोके प्रसिद्धिं दर्शयितुं कवयः इत्यादिकमुक्तम्। स च ‘\[न च\] तेन विना निद्रां लभते पुरुषोत्तमः’ इत्यादिकाव्ये प्रयोगः॥१८॥
 
 [[८०३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Because I transcend the perishable and am even higher than the imperishable, therefore am I known in the world and in the Veda as 'Purushottama,' the Highest Spirit.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यस्मादिति । यस्मान्नित्यत्वज्ञातृत्वादिधर्मैः क्षरं महदादिस्थूलान्तमुत्पत्तिव्यादिविकारविशिष्टं कर्तृत्वभोक्तृत्वादिसंसारधर्मकं कार्यलक्षणं पुरुषमहमतीतोऽतिक्रान्तोऽस्मि । नित्यत्वादिधर्मैर्विलक्षणत्वेनोत्कृष्टत्वादुत्तमोऽस्मीत्यर्थः । तथा प्रकाशस्वरूपत्वप्रकाशकत्वाधारत्वादिधर्मैर्महत्त्वादक्षरात्संसारबीजादव्यक्तादपि चोत्तमोऽस्मि यस्मादतोऽस्मादेव लोके पुराणे वेदे च वेदेषु च पुरुषोत्तमः पुरुषाभ्यामुक्तलक्षणाभ्यां निष्कलत्वनित्यत्वनिर्गुणत्वचेतनत्वादिधर्मैरुत्तमत्वात्पुरुषोत्तम इति । पुरुषतद्धर्मतत्कर्मतदवस्थासंबंधलेशशून्यत्वान्नित्यशुद्धबुद्धमुक्तस्वभावः केवलसच्चिदानन्दैकरसः परमात्मेति प्रथितः प्रख्यातः । ‘महतो व्यक्तमुत्तमं अव्यक्तात्तु परः पुरुषः’ इति ‘पुरुषात्न परं किंचित्’ इति, ‘अयमात्मा सन्मात्रो नित्यः शुद्धो बुद्धः सत्यो मुक्तो निरञ्जनो विभुरद्वय आनन्दः परः प्रत्यगेकरसः’ इति ‘तेभ्यो विलक्षणः साक्षी चिन्मात्रोऽहं सदाशिवः’ इत्यादिश्रुतिभिः ‘कार्यकारणसंबन्धरहितः केवलः शिवः’ इत्यादिस्मृतिभिश्च प्रतिपादित इत्यर्थः । चित्रमतीत्य भित्तिस्तिष्ठतीत्यत्र युक्त्या सूक्ष्मबुद्ध्या च विचार्यमाणे भित्तिव्यतिरेकेण चित्रस्य स्वरूपं न दृश्यते । भित्तिसत्ताव्यतिरेकेण चित्रस्य पृथक्सत्ताभावात्तद्वत् क्षराक्षराख्यौ पुरुषावतीतोहमित्यत्र ‘विकल्पो नहि वस्तु’ ‘मायामात्रमिदं द्वैतं’ ‘असत्त्वादन्यस्य’ इत्यादिश्रुतिभिरिदं सर्वमसन्मायाकार्यत्वादिन्द्रजालवत्सर्वं सदेव सदानुवृत्तत्वान्मृदनुवृत्तघटादिवदित्यादियुक्तिभिश्च विचार्यमाणे परमात्मसत्ताव्यतिरेकेण तयोः पृथक्सत्ताभावात् ‘सर्वं ह्येतद्ब्रह्म’ इत्यादिश्रुतिवाक्यबलाच्च पुरुषोत्तमाख्यं परं ब्रह्माद्वितीयमेव भवति ततः सर्वं ब्रह्मैवेति ज्ञातव्यमिति सिद्धम् ।  
+एवं स्वमायातत्कार्यसंबन्धराहित्येन स्वस्य नित्यशुद्धबुद्धमुक्तस्वभावत्वं प्रतिपाद्य, मामेवंलक्षणं यो विजानाति स मुक्तो भवतीत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यस्मादिति । यस्मात् संसारमायावृक्षं क्षरतीति क्षरमतीतो ऽहं मायासंसारवृक्षबीजादक्षरादपि चोत्तम उत्कृष्टतमो भवामि, अतस्तस्मात्ताभ्यां क्षराक्षराभ्यामुत्तमत्वात् पुरुषोत्तम इति लोके वेदे च प्रथितः प्रख्यात इति कवयः सर्वत्रेदं नाम निबध्नन्ति ।  
+यथोक्तं पुरुषोत्तमतत्त्वं यो वेद तस्य सर्वज्ञत्वं फलमादिशति—
 </details>
 </details>
 
@@ -156,6 +179,11 @@ who knows the Self as described:
 <details><summary>जयतीर्थः</summary>
 
 ॥15.18॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+For the reason that I am above the Kshara and far above the Akshara-also,—for this reason I am well known as Purushottama, both in the Vedas and in the holy works of the world.
 </details>
 </details>
 
@@ -262,6 +290,16 @@ who knows the Self as described:
 therefore; अस्मि (I) am; लोके in the world; वेदे in the Vedas; च and;
 प्रथितः declared; पुरुषोत्तमः the Highest Purusha.Commentary Purushottama is a wellknown name of the Lord. The name is ite appropriate as He is the supreme Purusha.Kshara The perishable -- the tree of Samsara.Akshara The imperishable -- the seed of the tree of Samsara.Because I excel the perishable (the tree of illusory Samsara)
 and am more excellent also than the imperishable (the seed of the tree of the illusory Samsara) and because I am thus superior to the perishable and the imperishable; I am proclaimed in the world and in the Vedas as the highest Purusha. Devotees know Me as such. Poets also describe Me as such.I am beyond all limitations. There is no trace of dualism in Me. Therefore; I am called by all and by the scriptures the highest Purusha.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Since I am beyond the perishable and even excel the imperishable, therefore I am well known in this world and in the Vedas as the supreme Being (Purushottama).
+</details>
+
+<details><summary>Telang</summary>
+
+And since I transcend the destructible, and since I am higher also than the indestructible, therefore am I celebrated in the world and in the Vedas as the best of beings.
 </details>
 </details>
 

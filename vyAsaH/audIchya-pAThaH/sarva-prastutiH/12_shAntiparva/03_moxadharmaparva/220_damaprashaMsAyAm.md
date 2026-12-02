@@ -30,6 +30,11 @@ title_full = "220 श्वेतकेतु और सुवर्चलाक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–9)</summary>
+
+"Yudhishthira said, 'By doing what does one acquire happiness, and what is that by doing which one meets with woe?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति कश्चिद् यदि विभो सदारो नियतो गृहे।  
@@ -237,6 +242,11 @@ _सुवर्चला बोली—_ पिताजी! मैं पग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 10–18)</summary>
+
+What also is that, O Bharata, by doing which one becomes freed from fear and sojourns here crowned with success (in respect of the objects of life)?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति चोक्त्वा तां कन्यामृषिः शिष्यानुवाच ह।  
@@ -437,6 +447,11 @@ _सुवर्चलाने कहा—_ इस ब्राह्मण-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 19–23)</summary>
+
+"Bhishma said, 'The ancients who had their understandings directed to the Srutis, highly applauded the duty of self-restraint for all the orders generally but for the.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिद् ब्रह्मण्यो विद्वान् न्यायविशारदः।  
@@ -544,6 +559,11 @@ _सुवर्चलाने कहा—_ इस ब्राह्मण-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 24–51)</summary>
+
+Brahmanas in especial.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1190,6 +1210,11 @@ _श्वेतकेतुने कहा—_ प्रिये! श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 52–55)</summary>
+
+Success in respect of religious rites never occurs in the case of one that is not self-restrained. Religious rites, penances, truth,--all these are established upon self-restraint. Self-restraint enhances one's energy. Self-restraint is said to be sacred. The man of self-restraint becomes sinless and fearless and wins great results. One that is self-restrained sleeps happily and wakes happily. He sojourns happily in the world and his mind always remains cheerful. Every kind of excitement is quietly controlled by self-restraint. One that is not self-restrained fails in a similar endeavour. The man of self-restraint beholds his innumerable foes (in the form of lust, desire, and wrath, etc.), as if these dwell in a separate body. Like tigers and other carnivorous beasts, persons destitute of self-restraint always inspire all creatures with dread. For controlling these men, the Self-born (Brahman) created kings. In all the (four) modes of life, the practice or self-restraint is distinguished above all other virtues. The fruits of self-restraint are much greater than those obtainable in all the modes of life. I shall now mention to thee the indications of those persons who prize self-restraint highly. They are nobility, calmness of disposition, contentment, faith, forgiveness, invariable simplicity, the absence of garrulity, humility, reverence for superiors, benevolence, compassion for all creatures, frankness, abstention from talk upon kings and men in authority, from all false and useless discourses, and from applause and censure of others. The self-restrained man becomes desirous of emancipation and, quietly bearing present joys and griefs, is never exhilarated or depressed by prospective ones.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दः कोऽत्र इति ख्यातस्तथार्थश्च महामुने।  
@@ -1290,6 +1315,11 @@ _श्वेतकेतुने कहा—_ शब्द और अर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 56–57)</summary>
+
+Destitute of vindictiveness and all kinds of guile, and unmoved by praise and blame, such a man is well-behaved, has good manners, is pure of soul, has firmness or fortitude, and is a complete master of his passions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थे स्थितिर्हि शब्दस्य नान्यथा च स्थितिर्भवेत्।  
@@ -1339,6 +1369,11 @@ _श्वेतकेतुने कहा—_ अर्थके साथ �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 58–60)</summary>
+
+Receiving honours in this world, such a man in afterlife goes to heaven. Causing all creatures to acquire what they cannot acquire without his aid, such a man rejoices and becomes happy. Devoted to universal benevolence, such a man never cherishes animosity for any one. Tranquil like the ocean at a dead calm, wisdom fills his soul and he is never cheerful. Possessed of intelligence, and deserving of universal reverence, the man of self-restraint never cherishes fear of any creature and is feared by no creature in return. That man who never rejoices even at large acquisitions and never feels sorrow when overtaken by calamity, is said to be possessed of contented wisdom. Such a man is said to be self-restrained.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1414,6 +1449,11 @@ _सुवर्चला बोली—_ यह ‘अहम्’ शब्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 61–73)</summary>
+
+Indeed, such a man is said to be a regenerate being.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1687,6 +1727,11 @@ _श्वेतकेतुने कहा—_ मनुष्य त्वच
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Versed with the scriptures and endued with a pure soul, the man of self-restraint, accomplishing all those acts that are done by the good, enjoys their high fruits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमिसंस्थानयोगेन वस्तुसंस्थानयोगतः ।  
@@ -1706,6 +1751,11 @@ _श्वेतकेतुने कहा—_ मनुष्य त्वच
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 75–78)</summary>
+
+They, however, that are of wicked soul never betake themselves to the path represented by benevolence, forgiveness, tranquillity, contentment, sweetness of speech, truth, liberality and comfort.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1801,6 +1851,11 @@ _श्वेतकेतुने कहा—_ ‘शुद्धस्वर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 79–82)</summary>
+
+Their path consists of lust and wrath and cupidity and envy of others and boastfulness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृह्यन्ते तद्वदित्येव न वर्तन्ते परात्मनि।  
@@ -1884,6 +1939,13 @@ _श्वेतकेतुने कहा—_ ‘शुद्धस्वर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 83–84)</summary>
+
+Subjugating lust and wrath, practising the vow of Brahmacharya and becoming a complete master of his senses, the Brahmana, exerting himself with endurance in the austerest of penances, and observing the most rigid restraints, should live in this world, calmly waiting for his time like one seeming to have a body though fully knowing that he is not subject to destruction.'" [^g12_12_220_2_n1]
+
+[^g12_12_220_2_n1]: Samudayah is explained by the commentator as equivalent to hetu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानारूपवदस्यैवमैश्वर्यं दृश्यते शुभे ।  
@@ -1929,6 +1991,13 @@ _श्वेतकेतुने कहा—_ ‘शुद्धस्वर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+[^g12_12_220_2_n2]
+
+[^g12_12_220_2_n2]: Giving food and clothes to the poor and needy in times of scarcity is referred to.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "188 अम्बाका राजा द्रुपदके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana said, 'Tell me, O grandsire, how Sikhandin, O Ganga's son, having before been born a daughter, afterwards became a man, O foremost of warriors.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं शिखण्डी गाङ्गेय कन्या भूत्वा पुरा तदा।  
@@ -66,6 +71,11 @@ _दुर्योधनने पूछा—_ समरश्रेष्ठ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'O great king, the eldest and beloved queen of king Drupada was, O monarch, childless (at first).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्या तु तस्य राजेन्द्र द्रुपदस्य महीपतेः।  
@@ -85,6 +95,11 @@ _भीष्मने कहा—_ प्रजापालक राजेन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+During those years, king Drupada, O monarch, paid his adoration to the god Sankara for the sake of offspring, resolving in his mind to compass my destruction and practising the austerest of penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +123,11 @@ _भीष्मने कहा—_ प्रजापालक राजेन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 4–8)</summary>
+
+And he begged Mahadeva, saying, 'Let a son, and not a daughter, be born unto me. I desire, O god, a son for revenging myself upon Bhishma.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +204,11 @@ _भीष्मने कहा—_ प्रजापालक राजेन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 9–12)</summary>
+
+Thereupon, that god of gods said unto him, 'Thou shalt have a child who will be a female and male.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा नियता भूत्वा ऋतुकाले मनस्विनी।  
@@ -258,6 +283,11 @@ _भीष्मने कहा—_ प्रजापालक राजेन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 13–14)</summary>
+
+Desist, O king, it will not be otherwise.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपुत्रस्य सतो राज्ञो द्रुपदस्य महीपतेः।  
@@ -318,6 +348,11 @@ _भीष्मने कहा—_ प्रजापालक राजेन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 15–19)</summary>
+
+Returning then to his capital, he addressed his wife, saying, 'O great goddess, great hath been the exertion made by me. Undergoing ascetic austerities, I paid my adorations to Siva, and I was told by Sambhu that my child becoming a daughter (first) would subsequently become a male person. And though I solicited him repeatedly, yet Siva said,--This is Destiny's decree. It will not be otherwise. That which is destined must take place!' Then that lady of great energy, the queen of king Drupada, when her season came, observing all the regulations (about purity), approached Drupada. And in due time the wife of Prishata conceived, agreeably to Destiny's decree, as I was informed, O king, by Narada. And that lady, of eyes like lotus-petals, continued to hold the embryo in her womb. And, O son of Kuru's race, the mighty-armed king Drupada, from paternal affection, attended to every comfort of that dear wife of his. And, O Kaurava, the wife of that lord of earth, the royal Drupada, who was childless, had all her wishes gratified. And in due time, O monarch, that goddess, the queen of Drupada, gave birth to a daughter of great beauty. Thereupon, the strong-minded wife of that king, the childless Drupada, gave out, O monarch, that the child she had brought forth was a son. And then king Drupada, O ruler of men, caused all the rites prescribed for a male child to be performed in respect of that misrepresented daughter, as if she were really a son. And saying that the child was a son, Drupada's queen kept her counsels very carefully. And no other man in the city, save Prishata, knew the sex of that child. Believing these words of that deity of unfading energy, he too concealed the real sex of his child, saying,--She is a son. And, O king, Drupada caused all the rites of infancy, prescribed for a son, to be performed in respect of that child, and he bestowed the name of Sikhandin on her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +432,11 @@ _भीष्मने कहा—_ प्रजापालक राजेन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 20–23)</summary>
+
+I alone, through my spies and from Narada's words, knew the truth, informed as I previously was of the words of the god and of the ascetic austerities of Amva!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

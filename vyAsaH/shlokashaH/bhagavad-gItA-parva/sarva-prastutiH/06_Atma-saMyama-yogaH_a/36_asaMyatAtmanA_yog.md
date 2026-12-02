@@ -43,6 +43,11 @@ title = "36 असंयतात्मना योगो"
 6.36 Yoga is hard to attain even in spite of great efforts by one of unrestrained self, i.e., of unrestrained mind. But the same Yoga which is of the form of sameness of vision can be attained by proper means by one who is striving, whose 'mind is subdued,' i.e., by one whose mind is conered by works (Karma Yoga) taught before, which is of the nature of My worship and which includes within itself knowledge (Jnana). Then Arjuna puts estions in order to hear the greatness of Yoga, as it really is, which he has already heard about at the beginning of the teaching,
 'Here there is no loss of effort' (2.40). There the greatness of Karma Yoga as inclusive of knowledge of the self with Yoga as its culmination was taught. This alone is the real greatness of Yoga.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'My belief is that yogafootnote{Yoga means here the quiescent state into which by practice &c., the mind is disciplined. It is the state of mind freed from all thoughts or trains of consciousness relating to worldly concerns. This state of mind functioning purely on the spiritual plane is called samādhi, when all consciousness of body and self are withdrawn for the time being. It is the state of trance, or spiritual ecstasy. (vide, my Lectures on Inspiration, Intuition and Ecstasy in 3 Parts).} is hard to be won by him of ungoverned mind; but can be won by him of mind mastered, using (proper) means (therefor).'
+</details>
 </details>
 
 </div>
@@ -153,11 +158,29 @@ ruined.
 अवशिष्टं जीवन्मुक्तिविवेके सविस्तरमनुसंधेयम्।
 </details>
 
+
 <details><summary>रामरायः - ३६</summary>
 
 असंयतेति। असंयतोऽनियतः; अस्वाधीन इत्यर्थः। दुःखेन प्राप्तुं शक्यो दुष्प्रापः, प्राप्तुमशक्य इत्यर्थः। मे मतिः मम मतम्। भूयोऽपीति। इतः प्राक् मनसः स्वायत्तीकरणे प्रयत्नस्य कृतत्वाद् भूयोऽपीत्युक्तम्। अनेन जितेऽपि मनसि न विश्वासः कर्तव्यः, किन्तु सर्वदापि तज्जय एव कृतावधानेन भवितव्यम् , अन्यथा स्वाभाविकदोषस्य पुनरप्यापातप्रसङ्गान्मनस इति सूचितम्। उपायः साधनानुष्ठानम्। तच्चोक्तं निश्चयानिर्वेदसमदर्शनादिकम्॥३६॥
 
 [[३४९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Yoga, methinks, is hard to attain for a man of uncontrolled self; but by him who (often) strives, self-controlled, it can be acquired by (proper) means.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच असंयतात्मनेति । तीव्रमोधेच्छावैराग्याभावयुक्तेनासंयतात्मना असंयतः ज्ञातेऽप्यात्मनि तत्तद्वासनया वहिरेव प्रवृत्तिस्ततश्चिरकालं नित्यं निरन्तरमत्यन्तास्थया ब्रह्मण्यस्थापित आत्मा मनो यस्य तेनासंयतात्मना समाधिमकुर्वता यतिना योगो ज्ञानयोगः सदा सर्वत्र ब्रह्ममात्रदर्शनलक्षणोऽप्रतिबद्धः शुक्तिकासंदर्शनेन शुक्तिप्रत्ययवदधिष्ठानत्रह्मदर्शनसमुत्पन्नः सन्ततो यो ब्रह्मप्रत्ययः स दुष्प्रापः । नित्यनिरन्तराभ्यासश्रमदुःखेन विना प्राप्तुमशक्यो दुष्प्राप इति मे ममेश्वरस्य मतिर्निश्चयः । कृतास्वपि श्रवणकोटिषु यतेः समाधिना विना सम्यक् दर्शनं न सिध्यतीत्यर्थः । मुमुक्षोर्यतः समाधिनैव सम्यग्ज्ञानं मोक्षश्च सिध्यतः समाधिरेव कर्तव्य इति सूचयितुमाह-वश्यात्मना त्विति । पूर्वस्मादस्य वैलक्षण्यद्योतनार्थस्तुशब्दः । वश्यात्मना वश्यः स्वायत्तस्तीव्रमोधेच्छातीव्रवैराग्याभ्यां सुतरां विषयेष्वप्रवर्तित आत्मा मन इन्द्रियग्रामश्च येन तेन वश्यात्मना, यतताऽत्यन्तश्रद्धया यथाकालं यथालक्षणं योगसिद्धयै यत्नं कुर्वतैव यतिना योग उक्तलक्षणोऽनेनैवोपायेन अवाप्तुं प्राप्तुं शक्यो भवति नान्येनेत्यर्थः ।  
+एवं योगप्राप्त्युपायं ज्ञात्वा पुनर्विदानीमिहामुत्र च सुखकारणानि श्रौतादीनि कर्माणि सर्वाणि च संन्यस्य, योगनिष्ठायां प्रवृत्तस्य यतेर्योगसिद्धयसंभवकाले एव मृतस्य स्वर्गापवर्गसाधनविधुरस्य का वा गतिर्भविष्यतीत्याशङ्कायां तां गतिं ज्ञातुकामोऽर्जुन उवाच —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+असंयतेति । स्वातिरिक्तविषयलोलुपत्वेनासंयत आत्मा मनो यस्य तेनासंयतात्मना पुरुषकीटेन साम्यबुद्धियोगो दुष्प्राप इति मे मम मतिः निश्चय इत्यर्थः । केन सुप्राप इति तत्राह—वश्यात्मनेति । विषयदोषदर्शनवैराग्येण स्वातिरेकेण मनो नास्तीत्यभ्यासेन वश्यत्वं विधेयत्वमापादितः आत्मा ऽन्तःकरणं यस्य तेन वश्यात्मना पुरुषधौरेयेण तु पूर्वोक्तवैराग्यसहकृताभ्यासोपायतो भूयो भूयो यतता प्रयत्नं कुर्वता समत्वबुद्धियोगः प्राप्तुं शक्यः ।  
+इहामुत्रफलप्रापकाणि सर्वकर्माणि संन्यस्य ध्यानयोगाभ्यासं कुर्वतः तत्फलमप्यप्राप्तस्य स्वारब्धकर्मक्षयतः स्वचेतसि चलिते कर्मसंन्यासात् कर्मफलासिद्धेः सम्यग्ज्ञानाभावात् योगफलासिद्धेश्च तत उभयभ्रष्टो भूत्वा योगी कां गतिं गच्छतीति तद्गतिं विविदिषुरर्जुन उवाच—अयतिरिति त्रिभिः ।
 </details>
 </details>
 
@@ -182,6 +205,11 @@ ruined.
 अनेनात्र शुभेच्छादिकमप्युलक्षितमिति सूचितम्। मुक्तिबीजत्वान्मनोनियमनस्य
 मुक्तिरित्युक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That the Yoga is very difficult to be accomplished by him who has not restrained the mind, is My conclusion, but that it is possible to accomplish for him who with the restraint of the mind endeavours (after it) by this means.
+</details>
 </details>
 
 </div>
@@ -197,6 +225,18 @@ ruined.
 <details><summary>शङ्करनारायणः</summary>
 
 6.36 Asamyata - etc. In do way whatsoever, is the Yoga attainable for a man with uncontrolled self i.e., for a man without desirelessness. One, with subdued self : one, with an attitude of desirelessness. By him who exerts : by him who has practice. By means : by undertaking the means enjoined in many scriptures of the Siddanta and the rest.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+असंयतात्मना योगो दुष्प्राप इति मे मतिः ।  
+वश्यात्मना तु यतता शक्योऽवाप्तुमुपायतः ॥ ३७ ॥
+
+यतो व्याख्याताभ्यासलक्षणसाधनाभावात् असंयतात्मना  
+अनियमितान्तःकरणेन पुरुषेण एष योगो दुष्प्रापः दुर्लभः ।  
+वश्यात्मना विधेयान्तःकरणेन पुनः पुरुषेण यतता यतमानेन  
+नित्यमविच्छिन्नोत्साहतया प्रयत्नं कुर्वता उपायतः  
+यथोक्तज्ञानलक्षणादुपायात् स्वीकर्तुं शक्य एव ॥ ३७ ॥
 </details>
 </details>
 
@@ -278,6 +318,18 @@ but the self-controlled and striving one can attain to it by the
 6.36 असंयतात्मना by a man of uncontrolled self; योगः Yoga; दुष्प्रापः
 hard to attain; इति thus; मे My; मतिः opinion; वश्यात्मना by the selfcontrolled one; तु but; यतता by the striving one; शक्यः possible;
 अवाप्तुम् to obtain; उपायतः by (proper) means.Commentary Uncontrolled self he who has not controlled the senses and the mind by the constant practice of dispassion and meditation. Selfcontrolled he who has controlled the mind by the constant practice of dispassion and meditation. He can attain Selfrealisation by the right means and constant endeavour.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For one whose mind is not controlled, I consider Yoga is hard to attain; but it is attainable by one whose mind is under control and who strives through (the prescribed) means.
+</details>
+
+<details><summary>Telang</summary>
+
+It is my belief, that devotion is hard to obtain for one who does not restrain his self. But by one who is self-restrained and assiduous, it can be obtained through (proper) expedients. [^telang_6_p3_n1]
+
+[^telang_6_p3_n1]: Cf. Dhammapada, stanza 33 seq.
 </details>
 </details>
 

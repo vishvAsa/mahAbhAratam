@@ -29,6 +29,11 @@ title_full = "007 युधिष्ठिरको धृतराष्ट्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O lord of Earth, I shall do as thou biddest me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संधिविग्रहमप्यत्र पश्येथा राजसत्तम ।  
@@ -68,6 +73,11 @@ _धृतराष्ट्रने कहा—_ नृपश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of kings, I should be further instructed by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +119,11 @@ _धृतराष्ट्रने कहा—_ नृपश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhishma has ascended to Heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयास्यमानो नृपतिस्त्रिविधां परिचिन्तयेत् ।  
@@ -129,6 +144,11 @@ _धृतराष्ट्रने कहा—_ नृपश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The slayer of Madhu has departed (for Dwaraka). Vidura and Sanjaya also will accompany thee to the forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्साहप्रभुशक्तिभ्यां मन्त्रशक्त्या च भारत।  
@@ -148,6 +168,11 @@ _धृतराष्ट्रने कहा—_ नृपश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who else, therefore, than thee will teach me?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +214,11 @@ _धृतराष्ट्रने कहा—_ नृपश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those instructions which thou imparted today, desirous of doing good to me, I shall certainly follow, O lord of Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा चारबलं चैव परस्परसमं नृप।  
@@ -208,6 +238,11 @@ _धृतराष्ट्रने कहा—_ नृपश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Be thou assured of this, O king.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +348,11 @@ _धृतराष्ट्रने कहा—_ नृपश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed by king Yudhishthira the just, of great intelligence, the royal sage, Dhritarashtra, O chief of the Bharatas, wished to obtain the king's permission (about his retirement to the forest).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपपत्त्या शकटं पद्मवज्रं च भारत।  
@@ -352,6 +392,11 @@ _धृतराष्ट्रने कहा—_ नृपश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he said, 'Cease, O son, great has been my toil.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

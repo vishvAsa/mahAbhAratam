@@ -29,6 +29,11 @@ title_full = "006 धृतराष्ट्रद्वारा राजन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–2)</summary>
+
+Agreeably to the science known to Usanas, arrays called Sakata, Padma, and Vijra, should be formed, O Bharata, for fighting the enemy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मण्डलानि च बुध्येथाः परेषामात्मनस्तथा।  
@@ -71,6 +76,11 @@ _धृतराष्ट्रने कहा—_ भरतनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 3–5)</summary>
+
+Knowing everything about the enemy's strength through spies, and examining his own strength himself the king should commence war either within his own territories or within those of his foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +128,11 @@ _धृतराष्ट्रने कहा—_ भरतनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 6–8)</summary>
+
+The king should always gratify his army, and hurl all his strongest warriors (against the enemy).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विसप्तत्यां महाबाहो ततः षाड्‌गुण्यजा गुणाः ॥ ६ ॥  
@@ -160,6 +175,11 @@ _धृतराष्ट्रने कहा—_ भरतनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+First ascertaining the state of his kingdom, he should apply conciliation or the other well-known means.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रव्याणां संचयश्चैव कर्तव्यः सुमहांस्तथा।  
@@ -180,6 +200,11 @@ _धृतराष्ट्रने कहा—_ भरतनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 10–12)</summary>
+
+By all means, O king, should the body be protected.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +251,11 @@ _धृतराष्ट्रने कहा—_ भरतनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 13–15)</summary>
+
+One should do that which is highly beneficial for one both here and hereafter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृतीनां च राजेन्द्र राजा दीनान् विभावयेत् ॥ १३ ॥  
@@ -267,6 +297,11 @@ _धृतराष्ट्रने कहा—_ भरतनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king, O monarch, by behaving duly according to these ways, attains to Heaven hereafter, after ruling his subjects righteously in this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौन्तेय तं न हिंसेत् स यो महीं विजिगीषते।  
@@ -286,6 +321,11 @@ _धृतराष्ट्रने कहा—_ भरतनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost one of Kuru's race, it is even thus that thou shouldst always seek the good of thy subjects for attaining to both the worlds. Thou hast been instructed in all duties by Bhishma, by Krishna, and by Vidura, I should also, O best of kings, from the affection I bear thee, give thee these instructions. O giver of profuse presents in sacrifices, thou shouldst do all this duly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +347,11 @@ _धृतराष्ट्रने कहा—_ भरतनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 18–19)</summary>
+
+Thou shalt, by conducting thyself in this way, become dear to thy subjects and attain to felicity in Heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +393,11 @@ _धृतराष्ट्रने कहा—_ भरतनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king who adores the deities in a hundred horse-sacrifices, and he who rules his subjects righteously, acquire merit that is equal.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

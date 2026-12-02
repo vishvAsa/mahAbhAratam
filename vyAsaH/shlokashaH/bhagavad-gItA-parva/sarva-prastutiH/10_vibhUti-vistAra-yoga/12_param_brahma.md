@@ -57,6 +57,13 @@ Those who know the Vedas and those who know the self declare the great-minded Kr
 (Ma. Bha. Sabha., 38.23). And you yourself say so in the passage beginning with 'Earth, water, fire, ether, mind, intellect and Ahankara
 - this Prakrti, which is divided eightfold, is Mine' (7.4) and ending with 'I am the origin of all; from Me proceed everything' (10.8).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+11½. 'Thou art the Supreme-Great, the Supernal Light, the Superbly Holy (Paramam-Pavitram).'
+
+‘The Spirit (Purusha), the Constant, the Divine the First Lord, the Birthless, the Omnipresent.’
+</details>
 </details>
 
 </div>
@@ -145,11 +152,29 @@ svayam, You Yourself; eva, verily; bravisi, tell; me, me (so).
 स्वप्रकाशमादिदेवं अतएवाजं विभुं सर्वगतं त्वामाहुरिति संबन्धः।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 परमिति। भवान् परमं पवित्रं, परं धाम, परं ब्रह्म भवति। देवर्षिर्नारदः, असितः, देवलः, व्यासः एवमाद्याः सर्वे ऋषयः त्वां शाश्वतं दिव्यमादिदेवमजं विभुं पुरुषमाहुः। स्वयं चैव मे ब्रवीषीति श्लोकद्वयान्वयः। ब्रह्मशब्दस्य प्रकृत्यादिपरत्वात् तद्व्युदासाय परत्व- विशेषणम्। धामशब्दस्य दीपादिपरत्वात् तद्व्युदासाय परत्वविशेषणम्। धाम चात्र ज्ञानम्। चिन्मयस्येश्वरस्य अग्न्यादितेजोरूपत्वा- भावात्। गङ्गादीनामपि पवित्रत्वात् तद्व्युदासाय परमत्वविशेषणम्। दिवि हृदयाकाशे भवतीति दिव्यः, देवानामादिः आदिदेवः; आदिश्चासौ देवः आदिदेव इति वा समासः। अर्थस्त्वेक एव। विभवनं व्यापनं नियमनं वा शीलं यस्य तं विभवनशीलम् ॥१२॥
 
 [[५०२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Supreme Brahman, the Supreme Light, the Supreme Purifier art Thou. All the Rishis declare Thee as Eternal, Divine Purusha, the Primal God, Unborn, Omnipresent; so said the divine sage Nârada, as also Asita, Devala and Vyâsa; and Thou Thyself also sayest (so) to me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+परमिति द्वाभ्याम् । परं सविशेषाद्विलक्षणमप्राकृतमतिसूक्ष्ममतीन्द्रियमनुदयास्तमयवृद्धिक्षयमनाद्यन्तमप्रमेयं धाम केवलकूटस्थासङ्गचित्सकृत्स्मृतिमात्रेण शतकोटिकल्पार्जितपापपटलविध्वंसकत्वात्परममुत्कृष्टतमं वाय्वर्कान्यादीनामपि पावकत्वात्तेभ्योऽप्युत्तमं पवित्रं पावनं यत् ऽसत्यं ज्ञानमनन्तं ब्रह्मऽ इति ऽपवित्राणां पवित्रं यो मङ्गलानां च मङ्गलम्ऽ इत्यादिश्रुतिस्मृतिप्रसिद्धं निर्विशेषं ब्रह्म तद्भवानेव नान्य इत्यर्थः । ननु त्वमेव परं ब्रह्मेति निर्धार्यते कथमेतत्वया विदितमित्याकाङ्क्षायामाप्तवाक्याद्विज्ञातमिति सूचयितुमाह—पुरुषमिति । देवर्षिर्नारदस्तथैवासितो देवलो व्यास इत्याद्याः सर्वे ऋपयस्त्वां शाश्वतं नित्यं दिवि स्वे महिम्नि स्थातुं योग्यं दिव्यं दिव्यव्याकृताकाशे बुद्धिगुहायां भवति सत्तां भजतीति वा तं दिव्यमादिदेवं सर्वकारणत्वादार्दद्योतनशीलत्वाद्देवः स चासौ देवश्च तमादिदेवमजं जन्मादिविकारवर्जितं विभुं व्यापकं परिपूर्णं पुरुषं परमात्मानमाहुर्वदन्ति । भक्त्या पृष्टा मह्यं कथयन्तीत्यर्थः । एतेन बहुभ्यः श्रोतव्यं ज्ञातव्यं वस्त्विति सूचितं भवति । किंच स्वयं चैव त्वमपि । ऽभोक्तारं यज्ञतपसाम्ऽ इति, ऽसर्वभूतस्थितं यो माम्ऽ इति च स्वं परमात्मानं मे मह्यं ब्रवीषि कथयसि यस्मात्तस्मात्त्वमेव परं ब्रह्मेति द्वयोरर्थः ।  
+ननु मयापि शतधाप्युक्तं ऋषिभिरपि सहस्रधा कथितं तदस्तु तत्र निश्चयः कथमित्यत आह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+परमिति । स्वाविद्यातत्कर्यात्परत्वेन बृंहणात् परं ब्रह्म भवानेव नान्य इत्यर्थः । परब्रह्मत्वं मे कथमिति तत्राह—परं धामेति । परमुत्कृष्टं धाम ज्योतिर्मुक्तप्राप्यत्वात् । किमर्थं मुक्ता मां प्रपद्यन्त इति तत्राह— पवित्रं परमिति । सर्वस्मात्परतो विभानात् परमं स्वाज्ञानापवित्रस्य स्वज्ञानशुद्धोदक्षालनात्पवित्रमपि भवानेवेत्यर्थः । कथं मामेवं ज्ञातवानसीत्यपेक्षायाम् ऋषिगणवाक्यादित्याह—पुरुषमिति । पुरि शयनात्पुरुषः तम् । पुरीततो ऽशाश्वतत्वात् तथात्वं कुतो न स्यादिति तत्राह—शाश्वतमिति । शश्वद्भवः शाश्वतः तं पुरीतति संबन्धाभावात् । तथा चेत् केन रूपेण कुत्र वर्त इति तत्राह—दिव्यमिति । दिवि स्वे महिम्नि स्वेन रूपेण भवसीति दिव्यः तं सर्वप्रपञ्चातीतत्वात् । सर्वस्यादिः क इत्यपेक्षायामाह- आदिदेवमिति । सर्वकारणत्वादादिश्चासौ स्वेनैव देदीप्यमानत्वाद्देवश्चेत्यादिदेवः तमादिदेवम् । जन्माद्यभावादजम् । सर्वव्यापकत्वाद्विभुं भवन्तं ज्ञातवानित्यर्थः ।  
+के मामेवं तुभ्यं वदन्तीति तत्राह—
 </details>
 </details>
 
@@ -179,6 +204,65 @@ svayam, You Yourself; eva, verily; bravisi, tell; me, me (so).
 विभुः। सोऽकामयत इति विविधभवने श्रुत्यन्तरम्। विप्रसम्भ्यो ड्वसंज्ञायाम्
 \[अष्टा.3।2।180\] इति च स्मृतिः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: O Kesava, Thou art the most excellent and perfect being, the most exalted abode; Thee, the most holy, the divine sage Narada as well as Asita, Devala and Vyasa, all the Rishis declare to be the Purusha (perfect in the six attributes), the Eternal (unmodified), the Divine (far different from the world) the first God, the Unborn, and the Vibhu (the most exalted being assuming multifarious forms); Thou also tellest me the same.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" येषां विष्णुस्वरूपाणां सन्निधेरन्यवस्तुषु .  
+विशिष्टत्वं स्वचातेः स्याद्विभूत्याख्यानि तानि तु ..  
+ब्रह्मनामा ब्रह्मगतः सर्वदैवतसञ्चयात् .  
+आधिक्यहेतुर्भगवान् सामस्थः सामनामकः ..  
+आधिक्यहेतुर्वेदेभ्यस्तथाऽपश्वत्थस्थितो हरिः .  
+उक्तर्षहेतुर्वृक्षेभ्यो य एवाश्वत्थनामकः .. " इत्यादि विभूतितत्त्वे .  
+" केषु केषु च भवेषव " इत्युक्तत्वाच्च ब्रह्मादिजीवेभ्योऽन्यदेव विभूतिरूपम् .  
+" द्विविधं वैभवं रूपं प्रत्यक्षं च तिरोहितम् .  
+कपिलव्यासकृष्णाद्यं प्रत्यक्षं वैभवं स्मृतम् ..  
+भिन्नं ब्रह्मादिजीवेभ्यो जडेभ्यश्चापि तद्गतम् .  
+स्वजात्याधिक्यदं तेषां तत्तिरोहितवैभवम् .. " इत्यादि च .  
+" आत्माऽऽततगुणत्वेन रवज्ञेयो यतो रविः .  
+उदवन्मेघचलनान्मरीचिः साम साम्यतः ..  
+सुखात् सुखत्वात्तु शशी वेदो वेदनतो हरिः .  
+ववासवर्ती वासवोऽसौ चेतोतेता तु चेतना ..  
+पालकैर्वननीयत्वात् पवनो बोधनान्मनः .  
+पावकः शोधनान्मेरुरीरो यन्माश़स्य सागरः ..  
+सारस्य गरणात् स्कन्दो जगतः स्कन्दनाद् भृगुः .  
+भर्जनाज्जपयज्ञश्च जातपो याज्य एव च .  
+अश्वाकारस्थितोऽश्वत्थ ऐरं१ श्रीश्च तदश्रयः ..  
+ऐरावतो नराणां यद् दद्यात्सर्वं स नारदः .  
+ह्रीश्रीसमाश्रयत्वाच्च हिमालय इतीरितः ..  
+वर्ज्यत्वादरिभिर्वज्रो वैनतेयो नतास्पदः .  
+वासुकिर्वाससुखदः कन्दर्पः सुखभेदपः ..  
+अर्यमा ज्ञेयमातृत्वात् काल आकलनादपि .  
+वरुणो वरणाद् द्वन्द्वो द्विरूपोऽन्तर्बहिर्यतः ..  
+मकरो मानकर्तृत्वाद् यमः संयमनाद्विभुः .  
+प्रह्लादः स महानन्दो मृगेन्द्रो मृगयत्पतिः ..  
+जाह्नवी जहतां स्थानमध्यात्मं चाऽत्मनां पतिः .  
+विद्या ज्ञप्तिस्वरूपत्वाद् वादो वाच्यत्वतो हरिः ..  
+कीर्त्यो वक्ताऽऽश्रयः कीर्तिर्वाक् श्रीरिति च नामकः .  
+स्मरणीयः स्मृतिर्मेघाक्षमारूपस्तथेर्यते ..  
+द्यूतं क्रीडापरत्वाच्च गायत्री त्राति गायकान् .  
+सत्त्वं साधुगुणत्वाच्च दण्‍डनाद्दण्ड उच्यते ..  
+बृहत्सारोऽप्यमेयश्च बृहत्सामोशनोशतेः .  
+शुभाशुभज्ञानकरः कुसुमाकर ईरितः ..  
+ज्ञानं ज्ञानात्मतो मौनं मुनीड्यो नीतिरानयन् .  
+मार्गाणामन्तगत्वात्तु मार्गशीर्षः प्रकीर्तितः ..  
+सुखं पिबल्लीलयैव कपिलो व्यास एव च .  
+विशिष्टत्वाद्विष्णुनामा विशिष्टप्राणसौख्यतः ..  
+एवलं नानागुणैर्विष्णुर्नानानामभिरीरितः .  
+नानाप्राण्यादिसंस्थश्च विभूतिरिति शब्दितः ..  
+शश्यादिषु विजातीयस्वाम्यदः सारदः क्वचित् .  
+शर्वादिषु सजातीरयश्रैष्ठ्यदत्वेन संस्थितः ..  
+शक्रोशनार्जुनाद्येषु सजातीयैकदेशतः .  
+देवेष्वप्यधिको ब्रह्मा यतो विष्णोरनन्तरः ..  
+कवित्वादिगुऊणएष्वव१ यत्समो नास्ति कश्चन .  
+तथा भीमश्च पार्थेषु ज्ञानं यज्ञेषु चोत्तमम् ..  
+सुदर्शनं२ चाऽयुधेषु वेदेष्वृग्वेद उच्यते . " इत्यादि विभूतितत्त्वे .  
+क्वचित्साम्न आधिक्यमभिमान्यपेक्षया- " ऋचः श्रीर्गीरुमाद्याश्च साम्नः प्राणशिवादः " इत्याद्यभिमानिभेदात् . तत्रापि यथायोग्यम् .. २१-४० ..
+</details>
 </details>
 
 </div>
@@ -194,6 +278,12 @@ svayam, You Yourself; eva, verily; bravisi, tell; me, me (so).
 <details><summary>शङ्करनारायणः</summary>
 
 10.12 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+परं ब्रह्म परं धाम पवित्रं परमं भवान् ।  
+पुरुषं शाश्वतं दिव्यमादिदेवमजं विभुम् ॥ १२ ॥
 </details>
 </details>
 
@@ -300,6 +390,18 @@ purifier; परमम् supreme; भवान् Thou; पुरुषम् P
 दिव्यम् divine; आदिदेवम् primeval God; अजम् unborn; विभुम्
 omnipresent.Commentary Param Brahma The highest Self. The word Param indicates the pure and attributeless Absolute; free from the limiting adjuncts. It is Satchidananda Brahman. The inferior Brahman is the Brahman with alities (Saguna) or Isvara; Brahman with the limiting adjuncts or the chosen object of meditation by the devotees.Param Dhama means Param Tejah or the supreme light. From the Creator down to the blade of grass the Supreme Being is the support or substratum. Therefore He is known as the supreme abode.Adideva The primeval God or the original God Who existed before all other gods. This God is Para Brahman Itself. It is selfluminous.Pavitram Paramam Supreme purifier. The sacred rivers and holy places of pilgrimage can remove only the sins but Para Brahman can destroy all sins and ignorance; the root cause of all sins.
 Therefore Para Brahman or the Supreme Self is the supreme purifier.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said : You are the supreme Brahman, the supreme abode and extremely holy. All sages, the divine sage Nārada, (as also) Asita, Devala and Vyāsa call You the eternal, resplendent Being, the primeval Deity, birthless and omnipresent. And You too are telling me so.
+</details>
+
+<details><summary>Telang</summary>
+
+[^telang_10_p1_n6]
+
+[^telang_10_p1_n6]: Sankara renders the word here by perseverance in pursuit of truth.
 </details>
 </details>
 

@@ -33,6 +33,13 @@ title_full = "203 द्रोणाचार्यकी पाण्डवो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Viduragamana Parva continued)
+
+"Vaisampayana said, 'After Bhishma had concluded, Drona spoke, saying, 'O king Dhritarashtra, it hath been heard by us that friends summoned for consultation should always speak what is right, true, and conductive to fame. O sire, I am of the same mind in this matter with the illustrious Bhishma. Let a share of the kingdom be given unto the Pandavas. This is eternal virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्राय समुपानीतैर्धृतराष्ट्र हितैर्नृप ।  
@@ -78,6 +85,11 @@ _द्रोणाचार्यने कहा—_ राजा धृतर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Send, O Bharata, unto Drupada without loss of time some messenger of agreeable speech, carrying with him a large treasure for the Pandavas. And let the man go unto Drupada carrying costly presents for both the bridegrooms and the bride, and let him speak unto that monarch of thy increase of power and dignity arising from this new alliance with him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेष्यतां द्रुपदायाशु नरः कश्चित् प्रियंवदः।  
@@ -111,6 +123,11 @@ _द्रोणाचार्यने कहा—_ राजा धृतर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O monarch, let the man know also that both thyself and Duryodhana have become exceedingly glad in consequence of what hath happened. Let him say this repeatedly unto Drupada and Dhrishtadyumna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मिथः कृत्यं च तस्मै स आदाय वसु गच्छतु।  
@@ -135,6 +152,11 @@ _द्रोणाचार्यने कहा—_ राजा धृतर
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 मिथःकृत्यं साम्बन्धिकं वरपक्षीयैर्वध्वलङ्कारादि कन्यापक्षीयैर्वरालङ्कारादि । तस्मै द्रुपदाय तदर्थे । ऐतन मिथःकृत्ये एव श्वशुरो जामातृदायं गृह्णीयान्नान्यथेति सिद्धम् । वृद्धिं चेति । त्वत्संयोगादस्माकं महत्वाप्तिर्जातेति धृतराष्ट्रो दुर्योधनश्च मन्यत इति तत्र वक्तव्यमित्यर्थः ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मिथः कृत्यं च तस्मै स इत्यत्र मिथः कृत्यं तैरस्माकं कर्तव्यं, अस्माभिस्तेषां कर्तव्यं च बहुप्रमेयं तस्मै धर्मराजाय वक्तुं आदाय स्वमनसा सङ्गृह्य गच्छत्विति सम्बन्धः । तत्सुयोगोद्भवां तदा इत्यत्र तस्य धर्मराजस्य अस्मासु सुयोगमुद्भावयतीति तत्सुयोगोद्भवा ताम् ।
 </details>
 </details>
 
@@ -177,6 +199,11 @@ _द्रोणाचार्यने कहा—_ राजा धृतर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And let him speak also about the alliance as having been exceedingly proper, and agreeable unto thee, and of thyself being worthy of it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्मयानि शुभ्राणि बहून्याभरणानि च।  
@@ -202,6 +229,11 @@ _द्रोणाचार्यने कहा—_ राजा धृतर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And let the man repeatedly propitiate the sons of Kunti and those of Madri (in proper words). And at thy command, O king, let plenty of ornaments of pure gold be given unto Draupadi. And let, O bull of Bharata's race, proper presents be given unto all the sons of Drupada. Let the messenger then propose the return of the Pandavas to Hastinapura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा द्रुपदपुत्राणां सर्वेषां भरतर्षभ।  
@@ -226,6 +258,11 @@ _द्रोणाचार्यने कहा—_ राजा धृतर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the heroes will have been permitted (by Drupada), to come hither, let Duhsasana and Vikarna go out with a handsome train to receive them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +310,11 @@ _द्रोणाचार्यने कहा—_ राजा धृतर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when they will have arrived at Hastinapura, let those foremost of men be received with affection by thee. And let them then be installed on their paternal throne, agreeably to the wishes of the people of the realm.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पाण्डवाः श्रेष्ठाः पूज्यमानाः सदा त्वया।  
@@ -293,6 +335,11 @@ _द्रोणाचार्यने कहा—_ राजा धृतर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This, O monarch of Bharata's race, is what I think should be thy behaviour towards the Pandavas who are to thee even as thy own sons.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् तव महाराज पुत्रेषु तेषु चैव हि।  
@@ -307,6 +354,11 @@ _द्रोणाचार्यने कहा—_ राजा धृतर
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 औपयिकम् अवश्यकर्तव्यम् ॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भीष्मेण सह भारत इत्यत्र भीष्मेण सह अहं मन्य इति योजना ।
 </details>
 </details>
 
@@ -323,6 +375,11 @@ _द्रोणाचार्यने कहा—_ राजा धृतर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'After Drona had ceased, Karna spake again, 'Both Bhishma and Drona have been pampered with wealth that is thine and favours conferred by thee! They are also always regarded by thee as thy trusted friends! What can therefore be more amusing than that they both should give thee advice which is not for thy good?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योजितावर्थमानाभ्यां सर्वकार्येष्वनन्तरौ ।  
@@ -337,6 +394,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अनन्तरौ अन्तरङ्गौ भीष्मद्रोणौ ॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वकार्येष्वनन्तरौ इत्यत्र अनन्तरौ व्यवधानरहितौ अन्तरङ्गावित्यर्थः ।
 </details>
 </details>
 
@@ -369,6 +431,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 
 नन्वन्तरङ्गौ चेत्कथं मच्छ्रेयो नानुमन्त्रयेतामित्याशङ्क्यान्तरङ्गाभासाविमौ नत्वन्तरङ्गावित्याह । दुष्टेनेति । दुष्टेन मित्रद्रोहवता । मनसा सङ्कल्पेन । प्रच्छन्नेन शत्रुहितेप्सुनापि स्वामिहितवदाभासमानेन । अन्तरात्मना बुद्ध्या । योब्रूयान्मन्त्रं स सतां साधूनां विश्वस्तानां स्वामिनां मतम् इष्टं निःश्रेयसं कल्याणं कथं कुर्यान्न कथमपि । शठमित्रं हि पातयत्येव न हितायेत्यर्थः ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्रूयान्निःश्रेयसं नाम इत्यत्र प्रच्छन्नेनान्तरात्मना इत्युक्तत्वात् अश्रेय एव निःश्रेयसं नाम ब्रूयादिति योग्यपदाध्याहारेण योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -378,6 +445,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How can the wise approve that advice which is pronounced good by a person speaking with wicked intent but taking care to conceal the wickedness of his heart? Indeed, in a season of distress, friends can neither benefit nor injure. Every one's happiness or the reverse dependeth on destiny.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +466,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 
 ननु शठमित्रत्वं त्वस्य त्वय्यप्याशङ्क्येत तथा च सर्वत्रानाश्वासप्रसङ्ग इत्याशङ्क्य दैवमेव मुख्यं वृद्धिह्रासादिहेतुरित्याह । न मित्राणीति । मित्राणि साध्वसाधूनि । अर्थकृच्छ्रेषु कार्यसङ्कटेषु । श्रेयसे इतराय नाशाय वा न प्रभवन्ति । हि यस्माद्विधिपूर्वं पुण्यापुण्यैकहेतुकं सर्वं सुखादिकम् ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न मित्राण्यथंकृच्छ्रेषु इत्यत्र मित्राणि न दुर्योधनस्य मित्राणि न सन्ति सर्वस्य जनस्य दुःखं न्ना यदि सुखं वा विधिपूर्वं हि विधिः शिरसि लेखको विधाता तत्पूर्वं तन्निमित्तं हि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -403,6 +480,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that is wise and he that is foolish, he that is young (in years) and he that is old, he that hath allies and he that hath none, all become, it is seen everywhere, happy or unhappy at times.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +501,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 
 एतदेव स्पष्टयति । कृतेति । सर्वं दैवोपनीतम् । सर्वत्र देशे काले च ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वः सर्वत्र विन्दति इत्यत्र सर्वो जनः सर्वत्र बिन्दति विधिविहितं प्रागुक्तं सुखं वा दुःखं वा विन्दति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -428,6 +515,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It hath been heard by us that there was, of old, a king by name Amvuvicha. Having his capital at Rajagriha, he was the king of all the Magadha chiefs. He never attended to his affairs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +571,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All his exertion consisted in inhaling the air.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यामात्यो महाकर्णिर्बभूवैकेश्वरस्तदा ।  
@@ -494,6 +591,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 
 अवमन्यते राजानमिति शेषः ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मन्यमानोऽवमन्यत इत्यत्र अवमन्यते राजानमवमन्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -503,6 +605,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All his affairs were in the hands of his minister. And his minister, named Mahakarni, became the supreme authority in the state. Regarding himself all powerful, he began to disregard the king. And the wretch himself appropriated everything belonging unto the king, his queens and treasures and sovereignty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +630,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the possession of all these, instead of satisfying his avarice, only served to inflame him the more.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +662,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having appropriated everything belonging to the king, he even coveted the throne.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हीनस्य करणैः सर्वैरुच्छ्‌वासपरमस्य च।  
@@ -565,6 +682,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 
 न शशाक हर्तुमिति शेषः ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यतमानो न शक्नोति इत्यत्र यतमानो राजा विनन्दः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,6 +698,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But it hath been heard by us that with all his best endeavours he succeeded not in acquiring the kingdom of the monarch, his master, even though the latter was inattentive to business and content with only breathing the air. What else can be said, O king, than that monarch's sovereignty was dependent on destiny? If, therefore, O king, this kingdom be established in thee by destiny, it will certainly continue in thee, even if the whole world were to become thy enemy! If, however, destiny hath ordained otherwise, howsoever mayest thou strive, it will not last in thee! O learned one, remembering all this, judge of the honesty or otherwise of thy advisers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +721,13 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 
 आख्यायिकातात्पर्यमाह । किमिति । तस्य अम्बुवीचस्य सा पुरुषेन्द्रता तन्नरेन्द्रत्वं नूनं विहिता विधिप्राप्तैव न तु यत्नसम्पादिता । किमन्यददृष्टात्परायणमस्ति न किमपीति भावः । प्रकृते योजयति यदीति ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किमन्यविहिता नूनं तस्य सा पुरुषेन्द्रता इत्यत्र तस्य मन्त्रिणः सा पुरुषेन्द्रता पुरुषस्वामिता राज्यस्वामितेति यावत् । नूनं अन्यविहिता विधेरन्येन केनचिद्विहिता किम् । नैवेत्यर्थः ।
+
+अतोऽन्यथा चेत् इत्यत्र विहितं विधिविहितं, अतः तव राज्यलाभात् अन्यथा चेत् यतमानः न लप्स्यसे राज्यं न लप्स्यसे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -603,6 +737,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ascertain also who amongst them are wicked and who have spoken wisely and well.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -629,6 +768,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words of Karna, Drona replied, 'As thou art wicked it is evident thou sayest so in consequence of the wickedness of thy intent. It is for injuring the Pandavas that thou findest fault with us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्म ते भावदोषेण यदर्थमिदमुच्यते।  
@@ -643,6 +787,11 @@ _द्रोणाचार्यने कहा—_ ओ दुष्ट! त�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ते तव मतं विद्म भावदोषेण चित्तगतद्वेषेण ॥२६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दुष्टः पाण्डवहेतोस्त्वम् इत्यत्र पाण्डवहेतोः दुष्टः दुर्वचनारव्यदोषैवांस्त्वं, त्मनः आत्मनः दोषं हीनकुलजत्वदोषं ख्यापयसे । अकुलीन एव कुलीननिन्दक इति भावः ।
 </details>
 </details>
 
@@ -674,6 +823,11 @@ _द्रोणाचार्यने कहा—_ ओ दुष्ट! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But know, O Karna, what I have said is for the good of all and the prosperity of the Kuru race. If thou regardest all this as productive of evil, declare thyself what is for our good. If the good advice I have given be not followed, I think the Kurus will be exterminated in no time.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतोऽन्यथा चेत् क्रियते यद् ब्रवीमि परं हितम्।  
@@ -704,6 +858,11 @@ _द्रोणाचार्यने कहा—_ ओ दुष्ट! त�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अहं यद्ब्रवीमि अतोऽन्यथा ॥२८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अतोऽन्यथा चेत्क्रियत इत्यत्र अतः अस्मदुक्तसन्धिकार्यात् । ॥ इति द्विपष्ट्यधिकशततमोऽध्यायः ॥
 </details>
 </details>
 

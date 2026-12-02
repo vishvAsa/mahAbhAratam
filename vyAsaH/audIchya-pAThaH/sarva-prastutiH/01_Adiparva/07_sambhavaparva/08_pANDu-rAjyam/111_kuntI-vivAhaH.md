@@ -33,6 +33,11 @@ title_full = "111 कुन्तीद्वारा स्वयंवरम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वरूपगुणोपेता धर्मारामा महाव्रता ।  
@@ -91,6 +96,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said. 'The large-eyed daughter of Kuntibhoja, Pritha by name, was endued with beauty and every accomplishment. Of rigid vows, she was devoted to virtue and possessed of every good quality. But though endued with beauty and youth and every womanly attribute, yet it so happened that no king asked-for her hand. Her father Kuntibhoja seeing this, invited, O best of monarchs, the princes and kings of other countries and desired his daughter to select her husband from among her guests.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा कुन्तिभोजेन राज्ञाऽऽहूय नराधिपान्।  
@@ -110,6 +120,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The intelligent Kunti, entering the amphitheatre, beheld Pandu--the foremost of the Bharatas--that tiger among kings--in that concourse of crowned heads. Proud as the lion, broad-chested, bull-eyed, endued with great strength, and outshining all other monarchs in splendour, he looked like another Indra in that royal assemblage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +174,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The amiable daughter of Kuntibhoja, of faultless features, beholding Pandu--that best of men--in that assembly, became very much agitated. And advancing with modesty, all the while quivering with emotion, she placed the nuptial garland about Pandu's neck.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिष्ठन्तं राजसमितौ पुरन्दरमिवापरम् ।  
@@ -191,6 +211,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The other monarchs, seeing Kunti choose Pandu for her lord, returned to their respective kingdoms on elephants, horses and cars, as they had come. Then, O king, the bride's father caused the nuptial rites to be performed duly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रीडमाना स्रजं कुन्ती राज्ञः स्कन्धे समासजत्।  
@@ -221,6 +246,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kuru prince blessed with great good fortune and the daughter of Kuntibhoja formed a couple like Maghavat and Paulomi (the king and queen of the celestials).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तया कुन्तिभोजस्य दुहित्रा कुरुनन्दनः।  
@@ -245,6 +275,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O best of Kuru monarchs, king Kuntibhoja, after the nuptials were over, presented his son-in-law with much wealth and sent him back to his capital. Then the Kuru prince Pandu, accompanied by a large force bearing various kinds of banners and pennons, and eulogised by Brahmanas and great Rishis pronouncing benedictions, reached his capital. And after arriving at his own palace, he established his queen therein.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

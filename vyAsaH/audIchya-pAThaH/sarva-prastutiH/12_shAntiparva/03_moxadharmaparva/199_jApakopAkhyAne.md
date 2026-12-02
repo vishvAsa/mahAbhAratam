@@ -29,6 +29,11 @@ title_full = "199 जापकको सावित्रीका वरदा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Thou hadst referred to the dispute between Time, Mrityu, Yama, Ikshvaku, and a Brahmana. It behoveth thee to narrate the story in full.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालमृत्युयमानां ते इक्ष्वाकोर्ब्राह्मणस्य च।  
@@ -60,6 +65,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In connection with this subject that I am discoursing upon, is cited the old history of what transpired between Surya's son Ikshvaku and a certain Brahmana, and Time and Mrityu. Listen to me as to what occurred, and what was the conversation that took place between them, and the place where it happened. There was a certain Brahmana of great fame and pious behaviour. He was a Reciter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +108,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of great wisdom, he was conversant with the six Angas (of the Vedas). He was of the Kusika race and son of Pippalada. He acquired (by his austerities) spiritual insight into the Angas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +199,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Residing at the foot of Himavat, he was devoted to the Vedas. Silently reciting the Gayatri composition, he practised severe austerities for attaining to Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यानुकम्पया देवी प्रीता समभवत् तदा।  
@@ -203,6 +223,15 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A thousand years passed over his head while he was engaged in the observance of vows and fasts. The goddess (of Gayatri or Savitri) showed herself to him and said, 'I am gratified with thee.' Continuing to recite the sacred mantra, the Brahmana remained silent and spoke not a word to the goddess. The goddess felt compassion for him and became highly gratified. Then that progenitrix of the Vedas applaud that recitation in which the Brahmana had been engaged. After finishing his recitation (for that day) the Brahmana stood up and, bending his head, prostrated himself before the goddess's feet. The righteous-souled Reciter, addressing the goddess, said, 'By good luck, O goddess, thou hast been gratified with me and shown thyself to me. If, indeed, thou art gratified with me, the boon I ask is that my heart may take pleasure in act of recitation.' [^g12_12_199_2_n1] [^g12_12_199_2_n2]
+
+[^g12_12_199_2_n1]: The six Angas are Siksha, Kalpa, Vyakarana, Nirukta, Chhandas, Jyotish.
+
+[^g12_12_199_2_n2]: i.e., an insight not obtained in the ordinary way but by intuition.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +259,17 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Savitri said, 'What dost thou ask, O regenerate Rishi? What wish of thine shall I accomplish? Tell me, O foremost of Reciters, everything will be as thou wishest.' Thus addressed by the goddess, the Brahmana, conversant with duties, replied, saying, 'Let my wish about continuing my recitations go on increasing every moment. Let also, O auspicious goddess, the absorption of my mind into Samadhi be more complete.' The goddess sweetly said, 'Let it be as thou wishest.' Desiring to do good to the Brahmana, the goddess once again addressed him, saying, 'Thou shalt not have to go to hell, i.e., thither where great Brahmanas go. Thou shalt go into the region of Brahma which is uncreate and free from every fault. I go hence, but that which thou hast asked me shall happen. Go on reciting with restrained soul and rapt attention. The god Dharma will in person come to thee. Time, Mrityu. and Yama also will all approach thy presence. There will be a dispute here between them and thee on a question of morality.' [^g12_12_199_3_n1]
+
+[^g12_12_199_3_n1]: K.P. Singha mistranslates the word sadhaye. It means 'I go', and not 'I will strive etc.' The Burdwan translator is correct.
+
+'Bhishma continued, 'Having said these words, the goddess went back to her own abode. The Brahmana. continued engaged in recitation for a thousand celestial years. Restraining wrath, and always controlling self, he passed his time, firmly devoting himself to truth and freed from malice. Upon the completion of his observance by the intelligent Brahmana, Dharma, gratified with him, showed his person unto that regenerate individual.'
+
+'Dharma said, 'O regenerate one, behold me who am Dharma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या देवि प्रसन्ना त्वं दर्शनं चागता मम।  
@@ -255,6 +295,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have come here for seeing thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं प्रार्थयसि विप्रर्षे किं चेष्टं करवाणि ते।  
@@ -275,6 +320,11 @@ _सावित्रीने कहा—_ ब्रह्मर्षे! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast won the reward of this recitation in which thou hadst been engaged. Listen to ma as to what that reward is. Thou hast won all the regions of felicity which appertain to either gods or men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +358,19 @@ _सावित्रीने कहा—_ ब्रह्मर्षे! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O good man, thou shalt ascend above all the abodes of the deities. O ascetic, cast off thy vital breaths then, and go unto whatever regions thou pleasest. By casting off thy body thou wilt win many regions of felicity.'
+
+"The Brahmana said, 'What business have I with those regions of felicity of which thou speakest? O Dharma, go whithersoever thou pleasest. I will not, O puissant lord, cast off this body which is subject to much happiness and misery.'
+
+"Dharma said, 'Thy body, O foremost of ascetics, should certainly be cast off. Do thou ascend to heaven, O Brahmana! Or, tell us what else should please thee, O sinless one!'
+
+"The Brahmana said, 'I do not, O puissant lord, wish to reside in heaven itself without this body of mine. Leave me, O Dharma! I have no desire to go to heaven itself without my own body.'
+
+"Dharma said, 'Without (thus) setting thy heart on thy body, cast it off and be happy Go into regions that are free from the attribute of Passion. Indeed, going thither, thou shalt never have to feel any misery.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +454,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऐसा क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'O highly-blessed one, I take great pleasure in recitation. What need have I for those eternal regions of which thou speakest?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदा दान्तो जितक्रोधः सत्यसंधोऽनसूयकः ॥ १८ ॥  
@@ -429,6 +497,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऐसा क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O puissant lord, I do not desire to go to heaven with even this body of mine.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +568,11 @@ _धर्म बोले—_ विप्रवर! तुम मेरी ओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dharma said, 'If thou dost not wish to cast off thy body, behold, O regenerate one, there is Time, and there is Mrityu, and there is Yama, who are all approaching thee!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु लोकैर्हि मे धर्म गच्छ त्वं च यथासुखम्।  
@@ -525,6 +603,11 @@ _ब्राह्मणने कहा—_ धर्म! मुझे उन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Bhishma continued, 'After Dharma had said this, Vivaswat's son (Yama), Time, and Mrityu,--the trio (who snatch away all creatures from the earth), approached that Brahmana, O blessed king, and addressed him thus.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवश्यं भोः शरीरं ते त्यक्तव्यं मुनिपुङ्गव।  
@@ -549,6 +632,11 @@ _धर्म बोले—_ निष्पाप मुनिश्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yama said, 'I am Yama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +667,11 @@ _ब्राह्मणने कहा—_ प्रभो! मैं इस 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I say unto thee that a high reward awaits thee for these well-performed penances of thine, and for this pious conduct that thou hast observed.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +733,11 @@ _ब्राह्मणने कहा—_ महाभाग! मैं त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Time said, 'Thou hast won a high reward which is, indeed, commensurate with this course of recitation that thou hast finished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वं नेच्छसे त्यक्तुं शरीरं पश्य वै द्विज।  
@@ -690,6 +788,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The time is come for thee to ascend to heaven.. I am Time and I have come to thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसोऽस्य सुतप्तस्य तथा सुचरितस्य च।  
@@ -715,6 +818,11 @@ _यमराज बोले—_ ब्रह्मन्! तुम्हा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Mrityu said, 'O thou that art conversant with righteousness, know me for Mrityu herself in her proper form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथावदस्य जप्यस्य फलं प्राप्तमनुत्तमम्।  
@@ -739,6 +847,11 @@ _कालने कहा—_ विप्रवर! तुम्हारे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have come to thee in person, urged by Time, for bearing thee hence, O Brahmana.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +885,11 @@ _मृत्युने कहा—_ धर्मज्ञ ब्राह्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'Welcome to Surya's son, to Time possessed of high soul, to Mrityu, and to Dharma! What shall I accomplish for you all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वागतं सूर्यपुत्राय कालाय च महात्मने।  
@@ -796,6 +914,11 @@ _ब्राह्मणने कहा—_ सूर्यपुत्र य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'In that meeting, the Brahmana gave them water to wash their feet, and the usual articles of the Arghya. Highly gratified, he then addressed them, saying, 'What shall I do for you all by exerting my own might?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -824,6 +947,11 @@ _भीष्मजी कहते हैं—_ राजन्! वहाँ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Just at that time, 01 monarch, (king) Ikshvaku, who had set out on a sojourn to holy waters and shrines, came to that spot where those deities had been assembled together. 'The royal sage Ikshvaku bowed his head and worshipped them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नेवाथ काले तु तीर्थयात्रामुपागतः।  
@@ -843,6 +971,11 @@ _भीष्मजी कहते हैं—_ राजन्! वहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That best of kings then enquired after the welfare of all of them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -869,6 +1002,11 @@ _भीष्मजी कहते हैं—_ राजन्! वहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmana gave the king a seat, as also water to wash his feet, and the usual Arghya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -921,6 +1059,11 @@ _भीष्मजी कहते हैं—_ राजन्! वहाँ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having next made the usual enquiries of courtesy, he said, 'Thou art welcome, O great monarch!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजाहं ब्राह्मणश्च त्वं यदा षट्‌कर्मसंस्थितः।  
@@ -972,6 +1115,15 @@ _ब्राह्मणने कहा—_ राजन्! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me all this thy wishes! Let thy noble self tell me what I shall have to accomplish for thee by putting forth my might.'
+
+"The king said, 'I am a king. Thou art a Brahmana in the observance of the six well-known duties. (1 cannot ask), I will give thee some wealth. That is well-known. Tell me how much I shall give thee.'
+
+"The Brahmana said, 'There are two kinds of Brahmanas, O monarch! Morality of righteousness also is of two kinds; addiction to work, and abstention from work. As regards myself, I have abstained from acceptance of gifts. Give presents unto them, O, king, that are addicted to the duty of work and acceptance. I shall not, therefore, accept anything in gift. On the other hand, I ask thee, what is for thy good? What, indeed, shall I give thee? Tell me, O foremost of kings, and I shall accomplish it with the aid of my penances.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेभ्यः प्रयच्छ दानानि ये प्रवृत्ता नराधिप।  
@@ -998,6 +1150,11 @@ _ब्राह्मणने कहा—_ राजन्! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The king said, 'I am a Kshatriya. I do not know how to say the word 'Give.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियोऽहं न जानामि देहीति वचनं क्वचित्।  
@@ -1022,6 +1179,15 @@ _राजा बोले—_ द्विजश्रेष्ठ! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The only thing, O best of regenerate persons, that we can say (by way of asking) is Give (us) battle.'
+
+"The Brahmana said, 'Thou art content with the observance of the duties of thy order. Similarly, I am content with the duties of mine, O king! There is, therefore, little difference between us. Do as thou pleasest!'
+
+"The king said, 'Thou saidst these words first, viz., 'I shall give thee according to my might.' I, therefore, solicit thee, O regenerate one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1080,6 +1246,13 @@ _राजाने कहा—_ ब्रह्मन्! आपने मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Give me the fruits of this recitation (which thou hast gone through).'
+
+"The Brahmana said, 'Thou wert boasting that thy utterances always solicit battle. Why then dost thou not solicit battle with me?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धं मम सदा वाणी याचतीति विकत्थसे।  
@@ -1111,6 +1284,11 @@ _ब्राह्मणने कहा—_ राजन्! आप तो ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The king said, 'It has been said that Brahmanas are armed with the thunder of speech, and that Kshatriyas have might of arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1169,6 +1347,11 @@ _ब्राह्मणने कहा—_ राजेन्द्र! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence, learned Brahmana, this wordy warfare has set in between thee and me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्तद् वर्षशतं पूर्णं जप्यं वै जपता त्वया।  
@@ -1223,6 +1406,11 @@ _ब्राह्मणने कहा—_ राजन्! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'As regards myself, even that is my resolution today.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतं सर्वेण भद्रं ते जप्यं यद् याचितं मया।  
@@ -1252,6 +1440,11 @@ _राजाने कहा—_ ब्रह्मन्! मैंने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What shall I give thee according to my might? Tell me, O king of kings, and I shall give thee, having wealth of my own.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1310,6 +1503,11 @@ _राजाने कहा—_ ब्रह्मन्! यदि आप म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not tarry.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाददेऽपरवक्तव्यं दत्तं चास्य फलं मया।  
@@ -1334,6 +1532,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The king said, 'If, indeed, thou desirest to give me anything, then give me the fruits thou hast earned by practising recitation for these thousand years.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1390,6 +1593,19 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'Take the highest fruit of the recitations I have gone through. Indeed, take half, without any scruple, of that fruit. Or, O king, if thou wishest, take without any scruple the entire fruits of my recitations.'
+
+"The king said, 'Blessed be thou, I have no need for the fruits of thy recitations which I solicited. Blessings on thy head. I am about to leave thee. Tell me, however, what those fruits are (of thy recitations).'
+
+"The Brahmana said, 'I have no knowledge of the fruits I have won. I have, however, given thee those fruits that I have acquired by recitation. These, viz., Dharma and Time, and Yama, and Mrityu, are witnesses (of the act of gift).'
+
+"The king said, 'What will the fruits, that are unknown, of these thy observances, do for me? If thou dost not tell me what the fruits are of thy recitations, let those fruits be thine, for without doubt I do not wish for them.'
+
+"The Brahmana said, 'I will not accept any other utterance (from thee). I have given thee the fruits of my recitations. Let, O royal sage, both thy words and mine become true. As regards my recitations, I never cherished any specific desire to accomplish. How then, O tiger among kings, should I have any knowledge of what the fruits are of those recitations? Thou saidst, 'Give!' I said 'I give!' I shall not falsify these words. Keep the truth. Be calm! If thou request to keep my word, O king, great will be thy sin due to falsehood. O chastiser of foes, it does not become thee to utter what is untrue. Similarly, I dare not falsify what I have uttered. I have, before this, unhesitatingly said, 'I give!' If, therefore, thou art firm in truth, accept my gift. Coming here, O king, thou didst solicit of me the fruits of my recitations.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1457,6 +1673,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, take what I have given away, if, indeed, thou art firm in truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहागम्य हि मां राजन् जाप्यं फलमयाचथाः।  
@@ -1502,6 +1723,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who is addicted to falsehood had neither this world nor the next.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न यज्ञाध्ययने दानं नियमास्तारयन्ति हि।  
@@ -1528,6 +1754,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such a person fails to rescue his (deceased) ancestors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपांसि यानि चीर्णानि चरिष्यन्ति च यत् तपः।  
@@ -1553,6 +1784,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How again shall he succeed in doing good to his (unborn) progeny?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यमेकाक्षरं ब्रह्म सत्यमेकाक्षरं तपः।  
@@ -1577,6 +1813,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The rewards of sacrifices and gifts, as also of fasts and religious observances, are not so efficacious in rescuing (a person from evil and hell) as Truth, O bull among men, in both this and the next world. All the penances that have been undergone by thee and all those that thou wilt undergo in the future for hundreds and thousands of years do not possess efficacy greater than that of Truth. Truth is one un deteriorating Brahma. Truth is the one undeteriorating Penance. Truth is the one undeteriorating sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1604,6 +1845,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Truth is the one undeteriorating Veda. Truth is awake in the Vedas. The fruits attached to Truth have been said to be the highest. From Truth arise Righteousness and Self-restraint. Everything rests on Truth. Truth is the Vedas and their branches. Truth is Knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं वेदास्तथाङ्गानि सत्यं विद्यास्तथा विधिः।  
@@ -1624,6 +1870,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Truth is the Ordinance. Truth is the observance of vows and fasts. Truth is the Primeval Word Om. Truth is the origin of creatures. Truth is their progeny. It is by Truth that the Wind moves. It is by Truth that the Sun gives heat. It is by Truth that Fire burns. It is on Truth that Heaven rests.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणिनां जननं सत्यं सत्यं संततिरेव च।  
@@ -1643,6 +1894,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Truth is Sacrifice, Penance, Vedas, the utterance of Samans, Mantras, and Saraswati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1684,6 +1940,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been heard by us that once on a time Truth and all religious observances were placed on a pair of scales. When both were weighed, that scale on which Truth was, seen to be heavier. There is Truth where Righteousness is. Everything increaseth through Truth. Why, O king, dost thou wish to do an act that is stained with falsehood? Be firm in Truth. Do not act falsely, O monarch! Why wouldst thou falsify thy words 'Give (me),' which thou hast uttered?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतो धर्मस्ततः सत्यं सर्वं सत्येन वर्धते।  
@@ -1703,6 +1964,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou refusest, O monarch, to accept the fruits that I have given thee of my recitations, thou shalt then have to wander over the world, fallen away from Righteousness!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1749,6 +2015,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That person who does not give after having promised, and he also that does not accept after having solicited, are both stained with falsehood. It behoveth thee, therefore, not to falsify thy own words.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संश्रुत्य यो न दित्सेत याचित्वा यश्च नेच्छति।  
@@ -1774,6 +2045,15 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The king said, 'To fight and protect (subjects) are the duties of Kshatriyas. It is said that Kshatriyas are givers (of presents). How then shall I take anything from thee (in gift)?'
+
+"The Brahmana said, 'I never insisted on thee, O king (for accepting anything from me in the first instance). I did not seek thy house. Thyself, coming here, didst solicit me. Why then dost thou not take?'
+
+"Dharma said, 'Know ye both that I am Dharma himself. Let there be no dispute between you. Let the Brahmana become endued with the reward attaching to gift, and let the monarch also obtain the merit of Truth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योद्धव्यं रक्षितव्यं च क्षत्रधर्मः किल द्विज।  
@@ -1798,6 +2078,11 @@ _राजाने कहा—_ ब्रह्मन्! क्षत्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Heaven said, 'Know, O great king, that I am Heaven's self in my embodied form, come hither in person.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1862,6 +2147,15 @@ _धर्म बोले—_ आप दोनोंमें विवाद �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let this dispute between you cease. You are both equal in respect of the merit or rewards earned.'
+
+"The king said, 'I have no use with Heaven. Go, O Heaven, to the place you have come from. If this learned Brahmana desires to repair to thee, let him take the rewards that I have won (by my acts in life).'
+
+"The Brahmana said, 'In my younger days I had, through ignorance, stretched my hand (for acceptance of gifts).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गं मां विद्धि राजेन्द्र रूपिणं स्वयमागतम्।  
@@ -1891,6 +2185,11 @@ _स्वर्ग बोला—_ राजेन्द्र! आपको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At present, however, I recite the Gayatri, observing the duty of abstention.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1924,6 +2223,11 @@ _राजाने कहा—_ मुझे स्वर्गकी को�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why dost thou, O king, tempt me thus, me who have for a long time observed the duty of abstention? I shall myself do what my duty is. I do not wish to have any share of the rewards won by thee, O monarch!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाल्ये यदि स्यादज्ञानान्मया हस्तः प्रसारितः।  
@@ -1944,6 +2248,15 @@ _ब्राह्मणने कहा—_ यदि बाल्यावस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am devoted to penances and to study of the Vedas, and I have abstained from acceptance.' [^g12_12_199_37_n1]
+
+[^g12_12_199_37_n1]: Work and Abstention from work are the two courses of duty prescribed or followed.
+
+"The king said, 'If, O Brahmana, thou art really to give me the excellent reward of thy recitation, then let half that reward be mine, thyself taking at the same time half the reward that I myself have won by my acts. Brahmanas are engaged in the duty of acceptance. Persons born in the royal order are engaged in the duty of giving.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1970,6 +2283,13 @@ _ब्राह्मणने कहा—_ यदि बाल्यावस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou art not unaware of the duties (laid down for both the orders), let our fruits be equal (according to the suggestion I have made). Or, if thou dost not wish to be my equal in respect of our rewards, take then the whole of the rewards that I may have won. Do take the merit I have won, if thou wishest to show me grace.'
+
+"Bhishma continued, 'At this time, two individuals of very ungainly aspect came there. Each had his arm upon the other's shoulder; both were ill-dressed. They said these words, 'Thou owest me nothing. I really owe thee. If we dispute in this way, here is the king who ruleth individuals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2010,6 +2330,11 @@ _राजाने कहा—_ विप्रवर! यदि आपने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I say truly, thou owest me nothing!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2061,6 +2386,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou speakest falsely.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे धारयसीत्येको धारयामीति चापरः।  
@@ -2101,6 +2431,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do owe thee a debt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुभौ सुभृशं तप्तौ राजानमिदमूचतुः।  
@@ -2125,6 +2460,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both of them, waxing very hot in dispute, then addressed the king, saying, 'See, O monarch, that none of us may become stained with sin.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2156,6 +2496,13 @@ _विरूप बोला—_ पुरुषसिंह! मैं वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Virupa said, 'I woe my companion, Vikrita, O monarch, the merits of the gift of a cow. I am willing to pay off that debt. This Vikrita, however, refuses to take repayment.' [^g12_12_199_40_n1]
+
+[^g12_12_199_40_n1]: It seems that Vikrita had given away a cow. He had then made a gift to Virupa of the merit he had won by that righteous act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे धारयते किञ्चिद् विरूपोऽयं नराधिप।  
@@ -2181,6 +2528,15 @@ _विकृतने कहा—_ नरेश्वर! इस विरू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vikrita said, 'This Virupa, O monarch, oweth me nothing. He speaks a falsehood with the appearance of truth, O king.'
+
+"The king said, "Tell me, O Virupa, what is that which thou owest thy friend here. It is my resolution to hear thee and then do what is proper.'
+
+"Virupa said, 'Hear attentively, O king, all the circumstances in detail, about how I owe my companion, viz., this Vikrita, O ruler of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरूप किं धारयते भवानस्य ब्रवीतु मे।  
@@ -2205,6 +2561,11 @@ _राजा बोले—_ विरूप! तुम्हारे ऊप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This Vikrita had, in bygone days, for the sake of winning merit, O sinless one, given away an auspicious cow, O royal sage, unto a Brahmana devoted to penances as the study of the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2251,6 +2612,11 @@ _विरूप बोला—_ राजन्! नरेश्वर! आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Going unto him, O king, I begged of him the reward of that act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याश्चायं मया राजन् फलमभ्येत्य याचितः।  
@@ -2272,6 +2638,11 @@ _विरूप बोला—_ राजन्! नरेश्वर! आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With a pure heart, Vikrita made a gift to me of that reward. I then, for my purification, did some good acts. I also purchased two kapila cows with calves, both of which used to yield large quantities of milk. I then made a present, according to due rites and with proper devotion, of those two cows unto a poor Brahmana living by the Unchha method.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2333,6 +2704,11 @@ _विरूप बोला—_ राजन्! नरेश्वर! आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having formerly accepted the gift from my companion, I desire, O lord, even here, to give him return twice the reward! The circumstances being such, O tiger among men, who amongst us two shall be innocent and who guilty (according to your judgment)? Disputing with each other about this, we have both come to thee, O monarch!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विवदमानौ स्वस्त्वामिहाभ्यागतौ नृप।  
@@ -2352,6 +2728,13 @@ _विरूप बोला—_ राजन्! नरेश्वर! आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whether thou judgest rightly or wrongly, establish both of us in peace. If this my companion does not wish to take from me in return a gift equal to what he gave me, thou shalt have to judge patiently and set us both on the right track.' [^g12_12_199_43_n1]
+
+[^g12_12_199_43_n1]: Picking solitary grains from the crevices in the fields after the crops have been gathered and taken away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2378,6 +2761,17 @@ _विरूप बोला—_ राजन्! नरेश्वर! आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g12_12_199_43_n2]
+
+[^g12_12_199_43_n2]: He gave me the merit he won by giving away one cow. I wish to give him in return the merit I have won by giving away two cows.
+
+"The king said, 'Why do you not accept payment that is sought to be made of the debt that is owing to thee? Do not delay, but accept payment of what thou knowest is thy due.'
+
+"Vikrita said, 'This one says that he owes me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीयमानं न गृह्णासि ऋणं कस्मात् त्वमद्य वै।  
@@ -2402,6 +2796,19 @@ _राजाने कहा—_ विकृत! जब विरूप तु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I say unto him that what I gave I gave away. He doth not, therefore, owe me anything. Let him go whithersoever he wishes.'
+
+"The king said, 'He is ready to give thee. Thou., however, art unwilling to take. This does not seem proper to me. I think that thou deservest punishment for this. There is little doubt in this.'
+
+"Vikrita said, 'I made a gift to him, O royal sage! How can I take it back? If I am guilty in this, do thou pronounce the punishment, O puissant one.'
+
+"Virupa said, 'If thou refusest to take when I am ready to give, this king will certainly punish thee, for he is an upholder of justice.'
+
+"Vikrita said, 'Solicited by him I gave him what was my own. How shall I now retake that? Thou mayst go away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2465,6 +2872,11 @@ _राजाने कहा—_ विकृत! यह तुम्हें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast my leave.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयास्य दत्तं राजर्षे गृह्णीयां तत् कथं पुनः।  
@@ -2489,6 +2901,13 @@ _विकृत बोला—_ राजर्षे! मैंने इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'Thou hast heard, O king, the words of these two. Do thou take without scruple that which I have pledged myself to give thee.'
+
+"The king said, 'This matter is, indeed, as deep (in importance) as an unfathomable pit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2522,6 +2941,11 @@ _विरूपने कहा—_ विकृत! यदि तुम मे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How will the pertinacity of this Reciter end?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वं मया याचितेनेह दत्तं कथमिहाद्य तत्।  
@@ -2547,6 +2971,11 @@ _विकृत बोला—_ तुम्हारे माँगनेप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If I do not accept what has been given by this Brahmana, how shall I avoid being stained with a great sin?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतमेतत्त्वया राजन्ननयोः कथितं द्वयोः।  
@@ -2571,6 +3000,11 @@ _इसी बीचमें जापक ब्राह्मण बोल �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The royal sage then said unto the two disputants, 'Go ye both, having won your respective objects. I should see that kingly duties, vested in me, may not become futile.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2612,6 +3046,17 @@ _राजाने मन-ही-मन कहा—_ इन दोनोंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is settled that kings should observe the duties laid down for them. To my misfortune, however, the course of duties prescribed for Brahmanas has possessed my wretched self.' [^g12_12_199_51_n1]
+
+[^g12_12_199_51_n1]: Verses 107 and 108 are rather obscure. What the king says in 107 seems to be that you two have referred your dispute to me who am a king. I cannot shirk my duty, but am bound to judge fairly between you. I should see that kingly duties should not, so far as I am concerned, become futile. In 108 he says, being a king I should discharge the duties of a king, i.e., I should judge disputes, and give, if need be, but never take. Unfortunately, the situation is such that I am obliged to act as a Brahmana by taking what this particular Brahmana is desirous of offering.
+
+"The Brahmana said, 'Accept, O king! I owe thee. Thou didst solicit it, and I also have become pledged (to give thee). If, however, thou refuse to take, O monarch, I shall without doubt curse thee.'
+
+"The king said, 'Fie on kingly duties, the settled conclusion about the operation of which is even such. I should, however, take what thou givest, for only this reason, viz., rendering the two courses of duty exactly equal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ चोवाच स राजर्षिः कृतकार्यौ गमिष्यथः।  
@@ -2631,6 +3076,11 @@ _राजाने मन-ही-मन कहा—_ इन दोनोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is my hand, that was never before (stretched forth for acceptance of gifts), is now stretched forth (for acceptance as also) for giving away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2682,6 +3132,11 @@ _ब्राह्मणने कहा—_ राजन्! आपने ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Give me what thou owest me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिग्राजधर्मं यस्यायं कार्यस्येह विनिश्चयः।  
@@ -2701,6 +3156,13 @@ _राजाने कहा—_ धिक्कार है राजधर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+[^g12_12_199_53_n1]
+
+[^g12_12_199_53_n1]: This verse also seems to be very obscure. The king's natural inclination, it seems, prompts him to oblige the Brahmana by accepting his gift. The ordinances about kingly duties restrain him. Hence his condemnation of those duties. In the second line, he seems to say that he is morally bound to accept the gift, and intends to make a gift of his own merits in return. The result of this act, he thinks, will be to make both courses of duty (viz., the Kshatriya, and the Brahmana's) produce the same kind of rewards in the next world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2731,6 +3193,15 @@ _राजाने कहा—_ धिक्कार है राजधर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'If I have won any fruits by reciting the Gayatri, accept them all.'
+
+"The king said, 'These drops of water, behold, O foremost of Brahmanas, have fallen upon my hand. I also desire to give thee. Accept my gift. Let there be equality between us (through thy accepting my gift as I have accepted thine).'
+
+"Virupa said, 'Know, O king, that we two are Desire and Wrath. It hath been by us that thou hast been induced to act in this way. Thou hast made a gift in return to the Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2786,6 +3257,11 @@ _राजाने कहा—_ द्विजश्रेष्ठ! मे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let there be equality between thee and this regenerate person in respect of regions--of felicity in the next world. This Vikrita really does not owe me anything. We appealed to thee for thy own sake. Time, Dharma, Mrityu, and we two, have examined everything about thee, here in thy very presence, by producing this friction between thee and that Brahmana. Go now, as thou choosest, to those regions of felicity which thou hast won by means of thy deeds.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2851,6 +3327,11 @@ _विरूपने कहा—_ राजन्! आपको विदि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'I have now told thee how Reciters obtain the fruits (of their recitation) and what, indeed, is their end, what the spot, and what the regions, that a Reciter may win.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जापकानां फलावाप्तिर्मया ते सम्प्रदर्शिता।  
@@ -2883,6 +3364,11 @@ _भीष्मजी कहते हैं—_ राजन्! जापक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A Reciter of Gayatri goes to the supreme god Brahman, or repairs to Agni or enters the region of Surya. If he sports there in his (new) energetic form, then stupefied by such attachment, he catches the attributes of those particular regions. The same becomes the case with him if he goes to Soma, or Vayu, or Earth, or Space. The fact is, he dwells in all these, with attachment, and displays the attributes peculiar to those regions. If, however, he goes to those regions after having freed himself from attachments, and feels a. mistrust (respecting the felicity he enjoys) and wishes for That Which is Supreme and Immutable, he then enters even That. In that case he attains to the ambrosia of ambrosia, to a state free from desire and destitute of separate consciousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयाति संहिताध्यायी ब्रह्माणं परमेष्ठिनम्।  
@@ -2907,6 +3393,11 @@ _भीष्मजी कहते हैं—_ राजन्! जापक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He becomes Brahma's self freed from the influence of opposites, happy, tranquil, and without pain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2958,6 +3449,11 @@ _भीष्मजी कहते हैं—_ राजन्! जापक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, he attains to, that condition which is free from pain, which is tranquillity's self, which is; called Brahma, whence there is no return, and which is styled the One and Immutable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तत्र विरागी स गच्छति त्वथ संशयम्।  
@@ -2983,6 +3479,11 @@ _भीष्मजी कहते हैं—_ राजन्! जापक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He becomes freed from the four means of apprehension, the six conditions, and also the other six and ten attributes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमृताच्चामृतं प्राप्तः शान्तीभूतो निरात्मवान्।  
@@ -3007,6 +3508,11 @@ _भीष्मजी कहते हैं—_ राजन्! जापक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Transcending the Creator (Brahman), he attains to absorption into the One Supreme Soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3064,6 +3570,11 @@ _भीष्मजी कहते हैं—_ राजन्! जापक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, if under the influence of attachments, he wishes not for such absorption, but desires to have a separate existence as dependent on that Supreme Cause of everything, then obtains the fruition of everything for which he cherishes a wish.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ नेच्छति रागात्मा सर्वं तदधितिष्ठति।  
@@ -3088,6 +3599,21 @@ _भीष्मजी कहते हैं—_ राजन्! जापक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, if he looks (with aversion) upon all regions of felicity, which have been (as previously stated) [^g12_12_199_57_n1] [^g12_12_199_57_n2] [^g12_12_199_57_n3] [^g12_12_199_57_n4]
+
+[^g12_12_199_57_n1]: This is not Emancipation, but merely terminable felicity.
+
+[^g12_12_199_57_n2]: Attains to Emancipation or Absorption in-to the essence of Brahma.
+
+[^g12_12_199_57_n3]: These are Direct knowledge (through the senses), Revelation, Inference, and Intuition.
+
+[^g12_12_199_57_n4]: The first six are Hunger, Thirst, Grief, Delusion, Disease, and Death. The other sixteen are the five breaths, the ten senses, and the mind.
+
+called hells, he then, driving off desire and freed from everything, enjoys supreme felicity even in those very regions. Thus, O monarch, I have discoursed to thee about the end attained by Reciters. I have told thee everything. What else thou wishest to hear?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

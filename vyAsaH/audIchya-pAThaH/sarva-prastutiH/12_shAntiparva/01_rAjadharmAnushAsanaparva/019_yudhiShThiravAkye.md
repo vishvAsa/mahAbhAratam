@@ -29,6 +29,11 @@ title_full = "019 युधिष्ठिरद्वारा अपने म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'I am conversant with both the Vedas and the scriptures that lead to the attainment of Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाहं तात शास्त्राणि अपराणि पराणि च।  
@@ -53,6 +58,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the Vedas there are precepts of both kinds, viz., those that inculcate action and those that inculcate renouncement of action. The scriptures are confounding and their conclusions are based upon reasons. The truth, however, that is in the Mantras, is duly known to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art conversant only with weapons and observant of the practices of heroes. Thou art unable to understand truly the sense of the scriptures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं तु केवलमस्त्रज्ञो वीरव्रतसमन्वितः।  
@@ -104,6 +119,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou wert really acquainted with duty, then thou couldst have understood that words such as these ought not to have been addressed to me by even one possessed of the clearest insight into the meaning of the scriptures and acquainted with the truths of religion. That, however, which thou hast said unto me, induced by fraternal affection, has been fit and proper, O son of Kunti!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शास्त्रार्थसूक्ष्मदर्शी यो धर्मनिश्चयकोविदः ।  
@@ -123,6 +143,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am, for that, pleased with thee, O Arjuna!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +169,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no one equal to thee in the three worlds in all duties connected with battle and in skill in respect of diverse kinds of acts. Thou mayst, therefore, speak of the subtleties connected with those subjects,--subtleties, that is, that are impenetrable by others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धधर्मेषु सर्वेषु क्रियाणां नैपुणेषु च।  
@@ -163,6 +193,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee not, however, O Dhananjaya, to doubt my intelligence. Thou art conversant with the science of battle, but thou hast never waited upon the aged. Thou knowest not the conclusions arrived at by those that have studied the subject in brief and detail.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +243,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this is the conclusion of intelligent men whose understanding are bent on achieving salvation, viz., that amongst ascetic penances, renunciation, and knowledge of Brahma, the second is superior to the first, and the third is superior to the second. This, however, that thou thinkest, viz., that there is nothing superior to wealth, is an error.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +300,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will convince thee of it, so that wealth may not again appear to thee in that light.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपःस्वाध्यायशीला हि दृश्यन्ते धार्मिका जनाः।  
@@ -284,6 +329,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All men that are righteous are seen to be devoted to ascetic penances and the study of the Vedas. The Rishis also, that have many eternal regions for them, have the merit of penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +366,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others possessed of tranquillity of soul, having no enemies, and dwelling in the woods, have, through penances and study of the Vedas, proceeded to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरेण तु पन्थानमार्या विषयनिग्रहात्।  
@@ -341,6 +396,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pious men, by restraining desire for worldly possessions, and casting off that darkness which is born of folly, proceed northward (i.e., by luminous paths) to the regions reserved for practisers of renunciation. The path that lies to the south and that leads to regions of light (i.e., lunar regions), are reserved for men devoted to action. These are attained by persons subject to birth and death. That end, however, which persons desirous of salvation have before their eyes, is indescribable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षिणेन तु पंथानं यं भास्वन्तं प्रचक्षते।  
@@ -365,6 +425,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yoga is the best means for attaining to it. It is not easy to explain it (to thee). Those that are learned live, reflecting on the scriptures from desire of finding what is unreal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +459,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are, however, often led away to this and to that in the belief that the object of their search exists in this and that.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुस्मृत्य तु शास्त्राणि कवयः समवस्थिताः।  
@@ -419,6 +489,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having mastered, however, the Vedas, the Aranyakas, and the other scriptures, they miss the real, like men failing to find solid timber in an uprooted banana plant. Some there are who., disbelieving in its unity, regard the Soul, that dwells in this physical frame consisting of the five elements, to be possessed of the attributes of desire and aversion (and others). Incapable of being seen by the eye, exceedingly subtle, and inexpressible by words, it revolves in a round (of re-births) among the creatures of the earth, keeping before it that which is the root of action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदवादानतिक्रम्य शास्त्राण्यारण्यकानि च ।  
@@ -443,6 +518,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having made the Soul advance towards itself which is the spring of every kind of blessedness, having restrained all desires of the mind, and having cast off all kinds of action, one may become perfectly independent and happy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,6 +599,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When there is such a path that is trod by the righteous and that is attainable by Knowledge, why, O Arjuna, dost thou applaud wealth which is full of every kind of calamity?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्नेवं सूक्ष्मगम्ये मार्गे सद्भिर्निषेविते।  
@@ -543,6 +628,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Men of olden times that were conversant with the scriptures, O Bharata,--men that were always engaged in gifts and sacrifice and action, were of this opinion. O Bharata! There are some fools who, accomplished in the science of argumentation, deny the existence of the Soul, in consequence of the strength of their convictions of a previous life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +684,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is very difficult to make them accept this truth about final emancipation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनृतस्यावमन्तारो वक्तारो जनसंसदि ।  
@@ -619,6 +714,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those wicked men, though possessed of great learning, travel all over the earth, making speeches in assemblies, and deprecating the true doctrine about emancipation. O Partha, who else will succeed in understanding that which we do not understand?' Indeed, (as those men cannot understand the true meaning of the scriptures), similarly they cannot succeed in knowing those wise and pious persons that are truly great and that have deep acquaintance with the scriptures. O son of Kunti, men acquainted with truth obtain Brahma by asceticism and intelligence, and great happiness by renunciation.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -59,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "The virtuous king Yudhishthira, having listened to this excellent religious discourse, again addressed himself to the rishi Markandeya saying, 'Why did the fire-god hide himself in water in olden times, and why is it that Angiras of great splendour officiating as fire-god, used to convey oblations during his dissolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमग्निर्वनं यातः कथं चाप्यङ्गिराः पुरा।  
@@ -91,6 +96,11 @@ _युधिष्ठिरने पूछा—_ मुने! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is but one fire, but according to the nature of its action, it is seen to divide itself into many.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निर्यदा त्वेक एव बहुत्वं चास्य कर्मसु।  
@@ -115,6 +125,11 @@ _युधिष्ठिरने पूछा—_ मुने! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O worshipful sir, I long to be enlightened on all these points,--How the Kumara was born, how he came to be known as the son of Agni (the fire-god) and how he was begotten by Rudra or Ganga and Krittika.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +187,11 @@ _युधिष्ठिरने पूछा—_ मुने! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O noble scion of Bhrigu's race, I desire to learn all this accurately as it happened. O great muni, I am filled with great curiosity.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -191,6 +211,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Markandeya replied, 'In this connection this old story is cited by the learned, as to how the carrier of oblations (the fire-god) in a fit of rage, sought the waters of the sea in order to perform a penance, and how the adorable Angiras transforming himself into the fire-god, destroyed darkness and distressed the world with his scorching rays. In olden times, O long-armed hero, the great Angiras performed a wonderful penance in his hermitage; he even excelled the fire-god, the carrier of oblations, in splendour and in that state he illumined the whole universe. At that time the fire-god was also performing a penance and was greatly distressed by his (Angirasa's) effulgence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +269,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He was greatly depressed, but did not know what to do.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपश्चरंस्तु हुतभुक् संतप्तस्तस्य तेजसा।  
@@ -290,6 +320,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that adorable god thought within himself, 'Brahma has created another fire-god for this universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नित्वं विप्रणष्टं हि तप्यमानस्य मे तपः।  
@@ -317,6 +352,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As I have been practising austerities, my services as the presiding deity of fire have been dispensed with; and then he considered how he could re-establish himself as the god of fire. He beheld the great muni giving heat to the whole universe like fire, and approached him slowly with fear. But Angiras said to him, 'Do thou quickly re-establish yourself as the fire animating the universe, thou art well-known in the three stable worlds and thou wast first created by Brahma to dispel darkness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +417,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, O destroyer of darkness, quickly occupy thine own proper place.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नष्टकीर्तिरहं लोके भवान् जातो हुताशनः।  
@@ -396,6 +441,11 @@ _अग्निदेव बोले—_ मुने! संसारमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Agni replied, 'My reputation has been injured now in this world. And thou art become the fire-god, and people will know thee, and not me, as fire. I have relinquished my god-hood of fire, do thou become the primeval fire and I shall officiate as the second or Prajapatyaka fire.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +513,11 @@ _अङ्गिराने कहा—_ अग्निदेव! आप प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Angiras replied, 'Do thou become the fire-god and the destroyer of darkness and do thou attend to thy sacred duty of clearing people's way to heaven, and do thou, O lord, make me speedily thy first child.' Markandeya continued, 'Hearing these words of Angiras, the fire-god did as desired, and, O king, Angiras had a son named Vrihaspati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वाङ्गिरसो वाक्यं जातवेदास्तथाकरोत् ।  
@@ -494,6 +549,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowing him to be the first son of Angiras by Agni, the gods, O Bharata, came and enquired about the mystery. And thus asked by the gods he then enlightened them, and the gods then accepted the explanation of Angiras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +604,19 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this connection, I shall describe to thee religious sorts of fire of great effulgence which are here variously known in the Brahmanas by their respective uses." [^g3_3_216_1_n1] [^g3_3_216_1_n2] [^g3_3_216_1_n3] [^g3_3_216_1_n4]
+
+[^g3_3_216_1_n1]: Agni or fire was supposed to convey the oblations offered by men to the gods.
+
+[^g3_3_216_1_n2]: Kumara means a boy, hence a prince. Here Kartika the war-god is meant.
+
+[^g3_3_216_1_n3]: By carrying their oblations to the gods.
+
+[^g3_3_216_1_n4]: Portions of the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -30,6 +30,11 @@ title_full = "259 युधिष्ठिरकी चिन्ता, व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Dwelling in the woods, O bull of the Bharata race, the high-souled Pandavas spent one and ten years in a miserable plight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वने निवसतां तेषां पाण्डवानां महात्मनाम्।  
@@ -55,6 +60,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And although deserving of happiness, those foremost of men, brooding over their circumstances, passed their days miserably, living on fruits and roots.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फलमूलाशनास्ते हि सुखार्हां दुःखमुत्तमम्।  
@@ -76,6 +86,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 ध्यान्तः ध्यायन्तः ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्राप्तकालमनुध्यायन्त इत्यत्र अनुध्यायन्तः अनुध्यायन्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -85,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that royal sage, the mighty-armed Yudhishthira, reflecting that the extremity of misery that had befallen his brothers, was owing to his own fault, and remembering those sufferings that had arisen from his act of gambling, could not sleep peacefully. And he felt as if his heart had been pierced with a lance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And remembering the harsh words of the Suta's son, the Pandava, repressing the venom of his wrath, passed his time in humble guise, sighing heavily.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न सुष्वाप सुखं राजा हृदि शल्यैरिवार्पितैः।  
@@ -142,6 +167,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Arjuna and both the twins and the illustrious Draupadi, and the mighty Bhima--he that was strongest of all men--experienced the most poignant pain in casting their eyes on Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनों यमजौ चोभौ द्रौपदी च यशस्विनी।  
@@ -168,6 +198,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thinking that a short time only remained (of their exile), those bulls among men, influenced by rage and hope and by resorting to various exertions and endeavours, made their bodies assume almost different shapes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +231,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"After a little while, that mighty ascetic, Vyasa, the son of Satyavati, came there to see the Pandavas. And seeing him approach, Kunti's son, Yudhishthira, stepped forward, and duly received that high-souled one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +271,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having gratified Vyasa by bowing down unto him, Pandu's son of subdued senses, after the Rishi had been seated, sat down before him, desirous of listening to him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding his grandsons lean and living in the forest on the produce of the wilderness, that mighty sage, moved by compassion, said these words, in accents choked in tears, 'O mighty-armed Yudhishthira, O thou best of virtuous persons, those men that do not perform ascetic austerities never attain great happiness in this world. People experience happiness and misery by turns; for surely, O bull among men, no man ever enjoyeth unbroken happiness. A wise man endued with high wisdom, knowing that life hath its ups and downs, is neither filled with joy nor with grief. When happiness cometh, one should enjoy it; when misery cometh, one should bear it, as a sower of crops must bide his season.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर महाबाहो शृणु धर्मभृतां वर ॥ १२ ॥  
@@ -315,6 +365,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nothing is superior to asceticism: by asceticism one acquireth mighty fruit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यनन्तं सुखं कश्चित् प्राप्नोति पुरुषर्षभ।  
@@ -336,6 +391,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अनन्तं सुखं न प्राप्नोति कश्चित् पृथग्जनः । कस्तर्हि तत् प्राप्नोतीत्याह प्रज्ञावानिति । परया धिया ब्रह्मविद्यया ॥१४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उदयास्तमयज्ञो हि इत्यत्र कदाचित्सम्पदुदयः कदाचित्सम्पदस्तमयश्च उदयास्तमयौ ।
 </details>
 </details>
 
@@ -377,6 +437,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou know, O Bharata, that there is nothing that asceticism cannot achieve.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +504,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Truth, sincerity, freedom from anger, justice, self-control, restraint of the faculties, immunity from malice, guilelessness, sanctity, and mortification of the senses, these, O mighty monarch, purify a person of meritorious acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मरुचयो मूढास्तिर्यग्गतिपरायणाः ।  
@@ -478,6 +548,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Foolish persons addicted to vice and bestial ways, attain to brutish births in after life and never enjoy happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +604,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fruit of acts done in this world is reaped in the next.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दान्तः शमपरः शश्वत् परिक्लेशं न विन्दति।  
@@ -553,6 +633,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore should one restrain his body by asceticism and the observance of vows. And, O king, free from guile and with a cheerful spirit, one should, according to his power, bestow gifts, after going down to the recipient and paying him homage. A truth-telling person attaineth a life devoid of trouble. A person void of anger attaineth sincerity, and one free from malice acquireth supreme contentment. A person who hath subdued his senses and his inner faculties, never knoweth tribulation; nor is a person of subdued senses affected by sorrow at the height of other's prosperity. A man who giveth everyone his due, and the bestower of boons, attain happiness, and come by every object of enjoyment; while a man free from envy reapeth perfect ease. He that honoureth those to whom honour is due, attaineth birth in an illustrious line; and he that hath subdued his senses, never cometh by misfortune.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +664,15 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A man whose mind followeth good, after having paid his debt to nature, is on this account, born again endued with a righteous mind.'
+
+"Yudhishthira said, 'O eminently virtuous one, O mighty sage, of the bestowal of gifts and the observance of asceticism, which is of greater efficacy in the next world, and which, harder of practice?'
+
+"Vyasa said, 'There is nothing, O child, in this world harder to practise than charity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +766,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men greatly thirst after wealth, and wealth also is gotten with difficulty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानान्न दुष्करं तात पृथिव्यामस्ति किंचन।  
@@ -712,6 +811,11 @@ _व्यासजीने कहा—_ तात! दानसे बढ़�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nay, renouncing even dear life itself, heroic men, O magnanimous one, enter into the depths of the sea and the forest for the sake of wealth. For wealth, some betake themselves to agriculture and the tending of kine, and some enter into servitude. Therefore, it is extremely difficult to part with wealth that is obtained with such trouble.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृषिगोरक्ष्यमित्येके प्रतिपद्यन्ति मानवाः ।  
@@ -731,6 +835,11 @@ _व्यासजीने कहा—_ तात! दानसे बढ़�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Since nothing is harder to practise than charity, therefore, in my opinion, even the bestowal of boons is superior to everything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -756,6 +865,11 @@ _व्यासजीने कहा—_ तात! दानसे बढ़�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Specially is this to be borne in mind that well-earned gains should, in proper time and place, be given away to pious men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -783,6 +897,11 @@ _व्यासजीने कहा—_ तात! दानसे बढ़�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the bestowal of ill-gotten gains can never rescue the giver from the evil of rebirth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यायात् समुपात्तेन दानधर्मो धनेन यः।  
@@ -803,6 +922,11 @@ _व्यासजीने कहा—_ तात! दानसे बढ़�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been declared, O Yudhishthira, that by bestowing, in a pure spirit, even a slight gift in due time and to a fit recipient, a man attaineth inexhaustible fruit in the next world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पात्रे दानं स्वल्पमपि काले दत्तं युधिष्ठिर।  
@@ -822,6 +946,13 @@ _व्यासजीने कहा—_ तात! दानसे बढ़�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this connection is instanced the old story regarding the fruit obtained by Mudgala, for having given away only a drona of corn.'" [^g3_3_257_4_n1]
+
+[^g3_3_257_4_n1]: A very small measure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -852,6 +983,11 @@ _व्यासजीने कहा—_ तात! दानसे बढ़�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 द्रोणो मानविशेषस्तन्मिता व्रीहयस्तेषां दानात् ॥३५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+व्रीहिद्रोणपरित्यागात् इत्यत्र द्रोणः प्रस्थविशेषः ।
 </details>
 </details>
 

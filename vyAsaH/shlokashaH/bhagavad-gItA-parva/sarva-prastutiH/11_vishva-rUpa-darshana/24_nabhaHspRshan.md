@@ -47,6 +47,11 @@ title = "24 नभःस्पृशन्"
 (11.20). 'Beholding Your form shining, multicoloured, and with yawning mouths and large and resplendent eyes, my inner being trembles in fear.
 I am unable to find support, namely, I am unable to find support for the body. I am unable to get peace of mind and of the senses. O Visnu, namely, O Pervader, beholding You pervading everything, incomparable in magnitude, extremely wonderful and terrible, I find my limbs ivering and my senses agitated.' Such is the meaning.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'O Vishṇu! footnote{The 259th and 663rd name of God = He who pervades all.} my very inner self quakes at seeing Thee reaching the firmament, effulgent, of numerous colors, wide-opened mouths, and large shining eyes; and neither courage nor peace can I command.'
+</details>
 </details>
 
 </div>
@@ -120,9 +125,21 @@ steadiness; ca, and; samam, peace, calmness of mind. Why;
 धृतिं शमं च न विन्दामीत्यन्वयः।
 </details>
 
+
 <details><summary>रामरायः - २४</summary>
 
 नभःस्पृशमिति। हे विष्णो! नभःस्पृशं दीप्तमनेकवर्णं व्यात्ताननं दीप्तविशालनेत्रं त्वां दृष्ट्वा प्रव्यथितान्तरात्मा सन् धृतिं शमं च न विन्दामि हि। ननु नभसः सर्वसंस्पृष्टत्वाद् व्यर्थं नभःस्पृशमिति विशेषणम् , क्षुद्राणामपि तथात्वाद्, अत आह— द्युस्पृशमिति। अन्तरिक्षलोकस्पृशमित्यर्थः। स्वर्गलोकस्पृशमिति वा। व्याप्तमहाकाशमिति यावत्। त्वद्रूपगताः नभोव्यापित्वव्यात्ताननत्वदीप्त- विशालनेत्रत्वदीप्तत्वानेकवर्णत्वरूपा धर्माः लोकत्रयस्य मम च प्रव्यथितत्वे कारणम्। एवं सर्वलोकभीतिकरत्वादेव एवंविधत्वद्दर्शनात् प्रव्यथितं मनो मे। भीते च मनसि कथं धैर्यशमयोरवस्थानम्? न कथमपीत्यर्थः॥२४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+On seeing Thee (Thy Form) touching the sky, blazing in many colours, with mouths wide open, with large fiery eyes, I am terrified at heart and find no courage nor peace, O Vishṇu.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नभ इति । हे विष्णो ! नभो द्युलोकं स्पृशतीति नभःस्पृशम् । दीप्तं प्रज्वलितम् । अनेकवर्णा भयंकरा नानारूपा यस्मिन् तमनेकवर्णम् । व्यात्तानि विवृतान्याननानि यस्मिन् तं व्यात्ताननम् । दीप्तानि प्रज्वलितानि विशालानि च नेत्राणि यस्मिन् तं दीप्तविशालनेत्रम् । एवंरूपं त्वां दृष्ट्वा भीत्या प्रव्यथितो ऽन्तरात्मा मनो यस्य सो ऽहं प्रव्यथितान्तरात्मा धृतिं धैर्यं शमं तुष्टिं च न विन्दामि नोपलभ इत्यर्थः ।  
+दृश्यमाने ऽपि भगवद्रूपे धृतितुष्टयभावे हेत्वन्तरमाह—
 </details>
 </details>
 
@@ -140,6 +157,11 @@ steadiness; ca, and; samam, peace, calmness of mind. Why;
 
 ॥11.24॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thee, touching heaven, blazing, of many hues, with open mouth, and shining vast-orbed eyes, having seen Thee, agitated in mind, I do not find my strength or peace, O Vishnu.
+</details>
 </details>
 
 </div>
@@ -155,6 +177,14 @@ steadiness; ca, and; samam, peace, calmness of mind. Why;
 <details><summary>शङ्करनारायणः</summary>
 
 11.24 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नभःस्पृशं दीप्तमनेकवर्णं  
+व्यात्ताननं दीप्तविशालनेत्रम् ।  
+दृष्ट्वा हि त्वा प्रव्यथितान्तरात्मा  
+धृतिं न विन्दामि शमं च विष्णो ॥ २४ ॥
 </details>
 </details>
 
@@ -232,6 +262,16 @@ multicoloured, with yawning mouths and large resplendent eyes, my inner being tr
 11.24 नभःस्पृशम् touching the sky; दीप्तम् shining; अनेकवर्णम् in many colours; व्यात्ताननम् with mouths wide open; दीप्तविशालनेत्रम् with larve fiery eyes; दृष्ट्वा having seen; हि verily; त्वाम् Thee;
 प्रव्यथितान्तरात्मा terrified at heart; धृतिम् courage; न not; विन्दामि
 (I) find; शमम् peace; च and; विष्णो O Vishnu.Commentary Dhriti also means patience and strength. Sama also means control.The vision of the Cosmic Form has frightened Arjuna considerably.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O Vishnu, seeing You touching the sky, blazing, of many hues, with gaping mouths and large fiery eyes, I am frightened at heart, and I feel neither fortitude nor peace.
+</details>
+
+<details><summary>Telang</summary>
+
+Seeing you, O Vishnu! touching the skies, radiant, possessed of many hues, with a gaping mouth, and with large blazing eyes, I am much alarmed in my inmost self, and feel no courage, no tranquillity.
 </details>
 </details>
 

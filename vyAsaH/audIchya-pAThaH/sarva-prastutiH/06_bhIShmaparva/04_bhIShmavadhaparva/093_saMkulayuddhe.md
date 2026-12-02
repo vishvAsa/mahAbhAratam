@@ -29,6 +29,11 @@ title_full = "093 घटोत्कचकी रक्षाके लिये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Having in that battle made all those warriors (of thy army) turn their faces from the field, the Rakshasa then, O chief of the Bharatas, rushed at Duryodhana, desirous of slaying him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुखीकृत्य सर्वांस्तु तावकान् युधि राक्षसः।  
@@ -74,6 +79,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding him rushing with great impetuosity towards the king, many warriors of thy army, incapable of defeat in battle, rushed towards him (in return) from desire of slaying him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तालमात्राणि चापानि विकर्षन्तो महारथाः।  
@@ -94,6 +104,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those mighty car-warriors, drawing their bows that measured full six cubits long, and uttering loud roars like a herd of lions, all rushed together against that single warrior. And surrounding him on all sides, they covered him with their arrowy showers like the clouds covering the mountain-breast with torrents of rain in autumn. Deeply pierced with those arrows and much pained, he resembled then an elephant pierced with the hook. Quickly then he soared up into the firmament like Garuda.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनं शरवर्षेण समन्तात् पर्यवाकिरन्।  
@@ -113,6 +128,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And (while there) he uttered many loud roars like the autumnal clouds, making the welkin and all the points of the compass, cardinal and subsidiary, resounded with those fierce cries.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +194,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing those roars of the Rakshasa, O chief of the Bharatas, king Yudhishthira then, addressing Bhima, said unto that chastiser of foes these words, 'The noise that we hear uttered by the fiercely-roaring Rakshasa, without doubt, indicates that he is battling with the mighty car-warriors of the Dhartarashtra army.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युध्यते राक्षसो नूनं धार्तराष्ट्रैर्महारथैः।  
@@ -193,6 +218,13 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I see also that the burden has proved heavier than what that bull among Rakshasas is able to bear.
+
+The grandsire, too, excited with rage, is ready to slaughter the Panchalas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +246,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For protecting them Phalguni is battling with the foe. O thou of mighty arms hearing now of these two tasks, both of which demand prompt attention, go and give succour to Hidimva's son who is placed in a position of very great danger.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +278,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listening to these words of his brother, Vrikodara, with great speed, proceeded, frightening all the kings with his leonine roars, with great impetuosity, O king, like the ocean itself during the period of the new full moon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +314,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Him followed Satyadhriti and Sauchiti difficult of being vanquished in battle, and Srenimat, and Vasudana and the powerful son of the ruler of Kasi, and many car-warriors headed by Abhimanyu, as also those mighty car-warriors, viz., the sons of Draupadi, and the valiant Kshatradeva, and Kshatradharman, and Nila, the ruler of the low countries, at the head of his own forces.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +357,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And these surrounded the son of Hidimva with a large division of cars (for aiding him). And they advanced to the rescue of Ghatotkacha, that prince of the Rakshasas, with the six thousand elephants, always infuriate and accomplished in smiting.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुञ्जरैश्च सदा मत्तैः षट्‌सहस्रैः प्रहारिभिः।  
@@ -335,6 +387,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with their loud leonine roars, and the clatter of their car-wheels, and with the tread of their horse's hoofs, they made the very earth to tremble.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +419,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing the din of those advancing warriors the faces of thy troops who were filled with anxiety in consequence of their fear of Bhimasena became pale.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामापततां श्रुत्वा शब्दं तं तावकं बलम्।  
@@ -382,6 +444,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Leaving Ghatotkacha then they all fled away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +503,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then commenced in that part of the field a dreadful battle between those high-souled warriors and thine, both of whom were unretreating. Mighty car-warriors, hurling diverse kinds of the weapons, chased and smote one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यतिषक्तं महारौद्रं युद्धं भीरुभयावहम् ॥ २१ ॥  
@@ -462,6 +534,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That fierce battle striking terror into the hearts of the timid, was such that the different classes of combatants became entangled with one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +568,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Horses engaged with elephants and foot-soldiers with car-warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +614,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And challenging one another, O king, they engaged in the fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शस्त्राणां भरतश्रेष्ठ मनुष्याणां च गर्जताम्।  
@@ -557,6 +644,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in consequence of that clash of cars, steeds, elephants, and foot-soldiers, a thick dust appeared, raised by the car-wheels and the tread (of those combatants and animals). And that dust, thick and of the colour of reddish smoke, shrouded the field of battle. And the combatants were unable to distinguish their own from the foe. Sire recognised not the son, and son recognised not the sire, in that dreadful engagement which made the hair stand on end and in which no consideration was shown (by any one for any body). And the noise made by the hissing weapons and the shouting combatants resembled, O chief of Bharata's race, that made by departed spirits (in the infernal regions). And there flowed a river whose current consisted of the blood of elephants and steeds and men. And the hair (of the combatants) formed its weeds and moss.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +690,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in that battle heads falling from the trunks of men made a loud noise like that of a falling shower of stones.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशिरस्कैर्मनुष्यैश्च च्छिन्नगात्रैश्च वारणैः ।  
@@ -637,6 +734,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the earth was strewn with the headless trunks of human beings, with mangled bodies of elephants and with the hacked limbs of steeds. And mighty car-warriors chased one another for smiting one another down, and hurled diverse kinds of weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +780,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Steeds, urged by their riders and falling upon steeds, dashed against one another and fell down deprived of life. And men, with eyes red in wrath, rushing against men and striking one another with their chests, smote one another down. And elephants, urged by their guides against hostile elephants, slew their compeers in that battle, with the points of their tusks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेषिताश्च महामात्रैर्वारणाः परवारणैः।  
@@ -697,6 +804,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Covered with blood in consequence of their wounds and decked with standards (on their backs), elephants were entangled with elephants and looked like masses of clouds charged with lightning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -770,6 +882,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And some amongst them mounted (by others) with the points of their tusks, and some with their frontal globes split with lances, ran hither and thither with loud shrieks like masses of roaring clouds. And some amongst them with their trunks lopped off, and others with mangled limbs, dropped down in that dreadful battle like mountains shorn of their wings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्श्वैस्तु दारितैरन्ये वारणैर्वरवारणाः ।  
@@ -810,6 +927,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Other huge elephants, copiously shedding blood from their flanks, ripped open by compeers, looked like mountains with (liquified) red chalk running down their sides (after a shower).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचित् क्रोधसमाविष्टा मदान्धा निरवग्रहाः।  
@@ -829,6 +951,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Others, slain with shafts or pierced with lances and deprived of their riders, looked like mountains deprived of their crests. Some amongst them, possessed by wrath and blinded (with fury) in consequence of the juice (trickling down their temples and cheeks). and no longer restrained with the hook, crushed cars and steeds and foot-soldiers in that battle by hundreds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -889,6 +1016,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so steeds, attacked by horsemen with bearded darts and lances, rushed against their assailants, as if agitating the points of the compass. Car-warriors of noble parentage and prepared to lay down their lives, encountering car-warriors, fought fearlessly, relying upon their utmost might. The combatants, O king, seeking glory or heaven, struck one another in that awful press, as if in a marriage by self-choice. During however, that dreadful battle making the hair stand on end, the Dhartarashtra troops generally were made to run their backs on the field."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -39,6 +39,11 @@ title_full = "141 ‘ब्राह्मण भयंकर संकटका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'When the high righteousness suffers decay and is transgressed by all, when unrighteousness becomes righteousness, and righteousness assumes the form of its reverse, when all wholesome restraints disappear, and all truths in respect of righteousness are disturbed and confounded, when people are oppressed by kings and robbers, when men of all the four modes of life become stupefied in respect of their duties, and all acts lose their merit, when men see cause of fear on every direction in consequence of lust and covetousness and folly, when all creatures cease to trust one another, when they slay one another by deceitful means and deceive one another in their mutual dealings, when houses are burnt down throughout the country, when the Brahmanas become exceedingly afflicted, when the clouds do not pour a drop of rain, when every one's hand is turned against every one's neighbour, when all the necessaries of life fall under the power of robbers, when, indeed, such a season of terrible distress sets in, by what means should a Brahmana live who is unwilling to cast off compassion and his children?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हीने परमके धर्मे सर्वलोकाभिलङ्घिते।  
@@ -99,6 +104,11 @@ _युधिष्ठिरने पूछा—_ प्रजानाथ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How, indeed, should a Brahmana maintain himself at such a time? Tell me this, O grandsire! How also should the king live at such a time when sinfulness overtakes the world?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं च राजा वर्तेत लोके कलुषतां गते।  
@@ -123,6 +133,13 @@ _युधिष्ठिरने पूछा—_ प्रजानाथ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How, O scorcher of foes, should the king live so that he might not fall away from both righteousness and profit?'
+
+"Bhishma said, 'O mighty-armed one, the peace and prosperity of subjects, sufficiency and seasonableness of rain, disease, death and other fears, are all dependent on the king. I have no doubt also in this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +166,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull of Bharata's race, that Krita, Treta, Dwapara, and Kali, as regards their setting in, are all dependent on the king's conduct.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतं त्रेतां द्वापरं च कलिश्च भरतर्षभ।  
@@ -169,6 +191,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When such a season of misery as has been described by thee sets in, the righteous should support life by the aid of judgment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्त्वभ्यागते काले प्रजानां दोषकारके।  
@@ -188,6 +215,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this connection is cited the old story of the discourse between Viswamitra and the Chandala in a hamlet inhabited by Chandalas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +245,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Towards the end of Treta and the beginning of Dwapara, a frightful drought occurred, extending over twelve years, in consequence of what the gods had ordained. At that time which was the end of Treta and the commencement of Dwapara, when the period came for many creatures superannuated by age to lay down their lives, the thousand-eyed deity of heaven poured no rain. The planet Vrihaspati began to move in a retrograde course, and Soma abandoning his own orbit, receded towards the south.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +296,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Not even could a dew-drop be seen, what need then be said of clouds gathering together?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ववर्ष सहस्राक्षः प्रतिलोमोऽभवद् गुरुः।  
@@ -290,6 +332,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The rivers all shrank into narrow streamlets. Everywhere lakes and wells and springs disappeared and lost their beauty in consequence of that order of things which the gods brought about.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नावश्यायोऽपि तत्राभूत् कुत एवाभ्रजातयः।  
@@ -315,6 +362,13 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Water having become scarce, the places set up by charity for its distribution became desolate.
+
+The Brahmanas abstained from sacrifices and recitation of the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरांसि सरितश्चैव कूपाः प्रस्रवणानि च।  
@@ -336,6 +390,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They no longer uttered Vashats and performed other propitiatory rites.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +445,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Agriculture and keep of cattle were given up.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्वचिच्चोरैः क्वचिच्छस्त्रैः क्वचिद् राजभिरातुरैः।  
@@ -411,6 +475,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Markets and shops were abandoned.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +507,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Stakes for tethering sacrificial animals disappeared. People no longer collected diverse kinds of articles for sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतविप्रा हतारक्षा प्रणष्टौषधिसंचया ।  
@@ -462,6 +536,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All festivals and amusements perished. Everywhere heaps of bones were visible and every place resounded with the shrill cries and yells of fierce creatures. The cities and towns of the earth became empty of inhabitants. Villages and hamlets were burnt down. Some afflicted by robbers, some by weapons, and some by bad kings, and in fear of one another, began to fly away. Temples and places of worship became desolate. They that were aged were forcibly turned out of their houses. Kine and goats and sheep and buffaloes fought (for food) and perished in large numbers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +567,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmanas began to die on all sides. Protection was at an end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +612,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Herbs and plants were dried up.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -575,6 +664,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The earth became shorn of all her beauty and exceedingly awful like the trees in a crematorium.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभिन्नकलशाकीर्णं श्वचर्मच्छेदनायुतम् ।  
@@ -594,6 +688,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that period of terror, when righteousness was nowhere, O Yudhishthira, men in hunger lost their senses and began to eat one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +734,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The very Rishis, giving up their vows and abandoning their fires and deities, and deserting their retreats in woods, began to wander hither and thither (in search of food).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूकपक्षिध्वनिभिर्देवतायतनैर्वृतम् ।  
@@ -654,6 +758,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The holy and great Rishi Viswamitra, possessed of great intelligence, wandered homeless and afflicted with hunger. Leaving his wife and son in some place of shelter, the Rishi wandered, fireless and homeless, and regardless of food clean and unclean. One day he came upon a hamlet, in the midst of a forest, inhabited by cruel hunters addicted to the slaughter of living creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -695,6 +804,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The little hamlet abounded with broken jars and pots made of earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो कृच्छ्रं मया प्राप्तमिति निश्चित्य कौशिकः।  
@@ -714,6 +828,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dog-skins were spread here and there. Bones and skulls, gathered in heaps, of boars and asses, lay in different places. Cloths stripped from the dead lay here and there, and the huts were adorned with garlands of used up flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -739,6 +858,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many of the habitations again were filled with sloughs cast off by snakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +895,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The place resounded with the loud crowing of cocks and hens and the dissonant bray of asses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चिन्तयामास तदा स्तैन्यं कार्यमितो मया।  
@@ -790,6 +919,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here and there the inhabitants disputed with one another, uttering harsh words in shrill voices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -817,6 +951,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here and there were temples of gods bearing devices of owls and other birds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हीनादादेयमादौ स्यात् समानात् तदनन्तरम्।  
@@ -843,6 +982,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Resounding with the tinkle of iron bells, the hamlet abounded with canine packs standing or lying on every side.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहमन्त्यावसायानां हराम्येनां प्रतिग्रहात् ।  
@@ -868,6 +1012,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great Rishi Viswamitra, urged by pangs of hunger and engaged in search after food, entered that hamlet and endeavoured his best to find something to eat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतां बुद्धिं समास्थाय विश्वामित्रो महामुनिः।  
@@ -887,6 +1036,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though the son of Kusika begged repeatedly, yet he failed to obtain any meat or rice or fruit or root or any other kind of food.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,6 +1068,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then, exclaiming, 'Alas, great is the distress that has overtaken me!' fell down from weakness in that hamlet of the Chandalas. The sage began to reflect, saying to himself, 'What is best for me to do now?' Indeed, O best of kings, the thought that occupied him was of the means by which he could avoid immediate death. He beheld, O king, a large piece of flesh, of a dog that had recently been slain with a weapon, spread on the floor of a Chandala's hut. The sage reflected and arrived at the conclusion that he should steal that meat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सुप्त इव चाण्डालः श्लेष्मापिहितलोचनः।  
@@ -940,6 +1099,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he said unto himself, 'I have no means now of sustaining life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1002,6 +1166,11 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Theft is allowable in a season of distress for even an eminent person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चाण्डालस्तद् वचः श्रुत्वा महर्षेर्भावितात्मनः।  
@@ -1021,6 +1190,11 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It will not detract from his glory. Even a Brahmana for saving his life may do it. This is certain. In the first place one should steal from a low person. Failing such a person one may steal from one's equal. Failing an equal, one may steal from even an eminent and righteous man. I shall then, at this time when my life itself is ebbing away, steal this meat. I do not see demerit in such theft. I shall, therefore, rob this haunch of dog's meat.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1046,6 +1220,17 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having formed this resolution, the great sage Viswamitra laid himself down for sleep in that place where the Chandala was. Seeing some time after that the night had advanced and that the whole Chandala hamlet had fallen asleep, the holy Viswamitra, quietly rising up, entered that hut. The Chandala who owned it, with eyes covered with phlegm, was lying like one asleep.
+
+Of disagreeable visage, he said these harsh words in a broken and dissonant voice.
+
+"The Chandala said, 'Who is there, engaged in undoing the latch? The whole Chandala hamlet is asleep. I, however, am awake and not asleep. Whoever thou art, thou art about to be slain.' These were the harsh words that greeted the sage's ears. Filled with fear, his face crimson with blushes of shame, and his heart agitated by anxiety caused by that act of theft which he had attempted, he answered, saying, 'O thou that art blest with a long life, I am Viswamitra. I have come here oppressed by the pangs of hunger. O thou of righteous understanding, do not slay me, if thy sight be clear.' Hearing these words of that great Rishi of cleansed soul, the Chandala rose up in terror from his bed and approached the sage. Joining his palms from reverence and with eyes bathed in tears, he addressed Kusika's son, saying, 'What do you seek here in the night, O Brahmana?' Conciliating the Chandala, Viswamitra said, 'I am exceedingly hungry and about to die of starvation. I desire to take away that haunch of dog's meat. Being hungry, I have become sinful. One solicitous of food has no shame. It is hunger that is urging me to this misdeed. It is for this that I desire to take away that haunch of dog's meat. My life-breaths are languishing. Hunger has destroyed my Vedic lore. I am weak and have lost my senses. I have no scruple about clean or unclean food. Although I know that it is sinful, still I wish to take away that haunch of dog's meat.
+
+After I had filed to obtain any alms, having wandered from house to house in this your hamlet, I set my heart upon this sinful act of taking away this haunch of dog's meat. Fire is the mouth of the gods. He is also their priest. He should, therefore, take nothing save things that are pure and clean. At times, however, that great god becomes a consumer of everything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1091,6 +1276,11 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know that I have now become even like him in that respect.' Hearing these words of the great Rishi, the Chandala answered him, saying, 'Listen to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1139,6 +1329,11 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having heard the words of truth that I say, act in such a way that thy religious merit may not perish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1203,6 +1398,11 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hear, O regenerate Rishi, what I say unto thee about thy duty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मं तवापि विप्रर्षे शृणु यत् ते ब्रवीम्यहम् ॥ ५६ ॥  
@@ -1232,6 +1432,11 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wise say that a dog is less clean than a jackal. The haunch, again, of a dog is a much worse part than other parts of his body. This was not wisely resolved by thee, therefore, O great Rishi, this act that is inconsistent with righteousness, this theft of what belongs to a Chandala, this theft, besides, of food that is unclean. Blessed be thou, do thou look for some other means for preserving thy life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेदं सम्यग् व्यवसितं महर्षे धर्मगर्हितम्।  
@@ -1251,6 +1456,11 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O great sage, let not thy penances suffer destruction in consequence of this thy strong desire for dog's meat. Knowing as thou dost the duties laid down in the scriptures, thou shouldst not do an act whose consequence is a confusion of duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1272,6 +1482,11 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not cast off righteousness, for thou art the foremost of all persons observant of righteousness.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानता विहितं धर्मं न कार्यो धर्मसंकरः।  
@@ -1291,6 +1506,11 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, O king, the great Rishi Viswamitra, afflicted by hunger, O bull of Bharata's race, once more said, 'A long time has passed away without my having taken any food. I do not see any means again for preserving my life. One should, when one is dying, preserve one's life by any means in one's power without judging of their character.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1332,6 +1552,11 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afterwards, when competent, one should seek the acquisition of merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन येन विशेषण कर्मणा येन केनचित्।  
@@ -1358,6 +1583,11 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kshatriyas should observe the practices of Indra. It is the duty of the Brahmanas to behave like Agni. The Vedas are fire. They constitute my strength. I shall, therefore, eat even this unclean food for appeasing my hunger. That by which life may be preserved should certainly be accomplished without scruple. Life is better than death. Living, one may acquire virtue. Solicitous of preserving my life, I desire, with the full exercise of my understanding, to eat this unclean food. Let me receive thy permission. Continuing to live I shall seek the acquisition of virtue and shall destroy by penances and by knowledge the calamities consequent on my present conduct, like the luminaries of the firmament destroying even the thickest gloom.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐन्द्रो धर्मः क्षत्रियाणां ब्राह्मणानामथाग्निकः।  
@@ -1382,6 +1612,13 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Chandala said, 'By eating this food one (like thee) cannot obtain long life. Nor can one (like thee) obtain strength (from such food), nor that gratification which ambrosia offers. Do thou seek for some other kind of alms. Let not thy heart incline towards eating dog's meat. The dog is certainly an unclean food to members of the regenerate classes.'
+
+"Viswamitra said, 'Any other kind of meat is not to be easily had during a famine like this. Besides, O Chandala, I have no wealth (wherewith to buy food). I am exceedingly hungry. I cannot move any longer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1422,6 +1659,11 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am utterly hopeless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1484,6 +1726,11 @@ _चाण्डालने कहा—_ मुने! इसे खाकर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think that all the six kinds of taste are to be found in that piece of dog's meat.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दुर्भिक्षे सुलभं मांसमन्यत्  
@@ -1518,6 +1765,11 @@ _विश्वामित्र बोले—_ श्वपाक! सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Chandala said, 'Only the five kinds of five-clawed animals are clean food for Brahmanas and Kshatriyas and Vaisyas, as laid down in the scriptures. Do not set thy heart upon what is unclean (for thee).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्च पञ्चनखा भक्ष्या ब्रह्मक्षत्रस्य वै विशः।  
@@ -1547,6 +1799,11 @@ _चाण्डालने कहा—_ ब्राह्मण, क्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Viswamitra said, 'The great Rishi Agastya, while hungry, ate up the Asura named Vatapi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1640,6 +1897,11 @@ _विश्वामित्र बोले—_ शिष्टपुरु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am fallen into distress. I am hungry.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असता यत् समाचीर्णं न च धर्मः सनातनः।  
@@ -1697,6 +1959,11 @@ _विश्वामित्र बोले—_ कोई श्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall therefore, eat that haunch of dog's meat.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् ब्राह्मणार्थे कृतमर्थितेन  
@@ -1731,6 +1998,29 @@ _चाण्डालने कहा—_ महर्षि अगस्त्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Chandala said, 'Do thou seek some other alms. It behoves thee not to do such a thing. Verily, such an act should never be done by thee. If however, it pleases thee, thou mayst take away this piece of dog's meat.'
+
+"Viswamitra said, 'They that are called good are authorities in matters of duty. I am following their example. I now regard this dog's haunch to be better food than anything that is highly pure.'
+
+"The Chandala said, 'That which is the act of an unrighteous person can never be regarded as an eternal practice. That which is an improper act can never be a proper one. Do not commit a sinful act by deception.'
+
+"Viswamitra said, 'A man who is a Rishi cannot do what is sinful. In the present case, deer and dog, I think, are same (both being animals). I shall, therefore, eat this dog's haunch.' [^g12_12_141_11_n1]
+
+[^g12_12_141_11_n1]: Agastya was a Rishi. He could not do what was sinful.
+
+"The Chandala said, "Solicited by the Brahmanas, the Rishi (Agastya) did that act. Under the circumstances it could not be a sin. That is righteousness in which there is no sin. Besides, the Brahmanas, who are the preceptors of three other orders, should be protected and preserved by every means.'
+
+"Viswamitra said, 'I am a Brahmana. This my body is a friend of mine. It is very dear to me and is worthy of the highest reverence from me. It is from the desire of sustaining the body that the wish is entertained by me of taking away that dog's haunch. So eager have I become that I have no longer any fear of thee and thy fierce brethren.'
+
+"The Chandala said, 'Men lay down their lives but they still do not set their hearts on food that is unclean. They obtain the fruition of all their wishes even in this world by conquering hunger. Do thou also conquer thy hunger and obtain those rewards.'
+
+"Viswamitra said, 'As regards myself, I am observant of rigid vows and my heart is set on peace. For preserving the root of all religious merit, I shall eat food that is unclean. It is evident that such an act would be regarded as righteous in a person of cleansed soul. To a person, however, of uncleansed soul, the eating of dog's flesh would appear sinful. Even if the conclusion to which I have arrived be wrong, (and if I eat this dog's meat) I shall not, for that act, become one like thee.'
+
+"The Chandala said, 'It is my settled conclusion that I should endeavour my best to restrain thee from this sin. A Brahmana by doing a wicked act falls off from his high state. It is for this that I am reproving thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रं च मे ब्राह्मणस्यायमात्मा  
@@ -1764,6 +2054,11 @@ _विश्वामित्र बोले—_ (यदि अगस्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Viswamitra said, 'Kine continue to drink, regardless of the croaking of the frogs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1828,6 +2123,11 @@ _विश्वामित्र बोले—_ यदि उपवास �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou canst lay no claim to what constitutes righteousness (and what not).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्ध्यात्मके व्यक्तमस्तीति पुण्यं  
@@ -1890,6 +2190,11 @@ _चाण्डालने कहा—_ यह कुत्तेका म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not be a self-eulogiser.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिबन्त्येवोदकं गावो मण्डूकेषु रुवत्स्वपि।  
@@ -1945,6 +2250,15 @@ _चाण्डालने कहा—_ ब्रह्मन्! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Chandala said, 'I have become thy friend. For this reason only I am preaching to thee. Do what is beneficial. Do not, from temptation, do what is sinful.'
+
+"Viswamitra said, 'If thou be a friend desirous of my happiness, do thou then raise me up from this distress. In that case, relinquishing this dog's haunch, I may consider myself saved by the aid of righteousness (and not by that of sinfulness).'
+
+"The Chandala said, 'I dare not make a present of this piece of meat to thee, nor can I quietly suffer thee to rob me of my own food. If I give thee this meat and if thou take it, thyself being a Brahmana, both of us will become liable to sink in regions of woe in the next world.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृन्मे त्वं सुखेप्सुश्चेदापदो मां समुद्धर।  
@@ -1971,6 +2285,11 @@ _विश्वामित्र बोले—_ भैया! यदि त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Viswamitra said, 'By committing this sinful act today I shall certainly save my life which is very sacred. Having saved my life, I shall afterwards practise virtue and cleanse my soul. Tell me which of these two is preferable (to die without food, or save my life by taking this food that is unclean).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2013,6 +2332,11 @@ _चाण्डालने कहा—_ ब्रह्मन्! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Chandala said: 'In discharging the duties that appertain to one's order or race, one's own self is the best judge (of its propriety or impropriety). Thou thyself knowest which of those two acts is sinful. He who would regard dog's meat as clean food, I think, would in matters of food abstain from nothing!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्याहमेतद् वृजिनं कर्म कृत्वा  
@@ -2042,6 +2366,11 @@ _विश्वामित्र बोले—_ आज यह पापक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Viswamitra said, 'In accepting (an unclean present) or in eating (unclean food) there is sin. When one's life, however, is in danger there is no sin in accepting such a present or eating such food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मैव साक्षी कुलधर्मकृत्ये  
@@ -2070,6 +2399,11 @@ _चाण्डालने कहा—_ किस कुलके लिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Besides, the eating of unclean food, when unaccompanied by slaughter and deception and when the act will provoke only mild rebuke, is not matter of much consequence.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2104,6 +2438,11 @@ _विश्वामित्र बोले—_ चाण्डाल! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Chandala said, 'If this be thy reason for eating unclean food, it is then clear thou dost not regard the Veda and Arya morality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2180,6 +2519,11 @@ _विश्वामित्र बोले—_ अखाद्य वस्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Taught by what thou art going to do, I see, O foremost of Brahmanas, that there is no sin in disregarding the distinction between food that is clean and food that is unclean.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्थानतो हीनतः कुत्सिताद् वा  
@@ -2211,6 +2555,15 @@ _चाण्डालने कहा—_ जो अयोग्य स्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Viswamitra said, 'It is not seen that a person incurs a grave sin by eating (forbidden food). That one becomes fallen by drinking wine is only a wordy precept (for restraining men from drinking). The other forbidden acts (of the same species), whatever they be, in fact, every sin, cannot destroy one's merit.'
+
+"The Chandala said, 'That learned person who takes away dog's meat from an unworthy place (like this), from an unclean wretch (like me), from one who (like me) leads such a wicked life, commits an act that is opposed to the behaviour of those that are called good. In consequence, again, of his connection with such a deed, he is certain to suffer the pangs of repentance.'
+
+"Bhishma continued, 'The Chandala, having said these words unto Kusika's son, became silent. Viswamitra then, of cultivated understanding, took away that haunch of dog's meat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2259,6 +2612,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great ascetic having possessed himself of that piece of dog's meat for saving his life, took it away into the woods and wished with his wife to eat it. He resolved that having first gratified the deities according to due rites, he should then eat that haunch of dog's meat at his pleasure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथास्य बुद्धिरभवद् विधिनाहं श्वजाघनीम्।  
@@ -2278,6 +2636,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Igniting a fire according to the Brahma rites, the ascetic, agreeably to those rites that go by the name of Aindragneya, began himself to cook that meat into sacrificial Charu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2305,6 +2668,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then, O Bharata, began the ceremonies in honour of the gods and the Pitris, by dividing that Charu into as many portions as were necessary, according to the injunctions of the scriptures, and by invoking the gods with Indra at their head (for accepting their shares).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समारभत् कर्म दैवं पित्र्यं च भारत।  
@@ -2325,6 +2693,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile, the chief of the celestials began to pour copiously. Reviving all creatures by those showers, he caused plants and herbs to grow once more.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु प्रववर्ष स वासवः।  
@@ -2344,6 +2717,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Viswamitra, however, having completed the rites in honour of the gods and the Pitris and having gratified them duly, himself ate that meat. Burning all his sins afterwards by his penances, the sage, after a long time, acquired the most wonderful (ascetic) success. Even thus, when the end in view is the preservation of life itself, should a high-souled person possessed of learning and acquainted with means rescue his own cheerless self, when fallen into distress, by all means in his power. By having recourse to such understanding one should always preserve one's life. A person, if alive, can win religious merit and enjoy happiness and prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2384,6 +2762,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this reason, O son of Kunti, a person of cleansed soul and possessed of learning should live and act in this world, relying upon his own intelligence in discriminating between righteousness and its reverse.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "02 अहिंसा"
 
 16.2 'Non-injury' is abstaining from injury to others. 'Truth' is communication by words of what one knows for certain and what is conducive to the good of others. 'Freedom from anger' is the absence in oneself of the mental state, which, if permitted, leads to injury to others. 'Renunciation' is the abandonment of everything that is contrary to the good of the self. 'Tranillity' is practice of controlling the senses from their propensity towards sense-objects. 'Not-slandering others' means refraining oneself from speech that may cause evil to others. 'Compassion to all beings' means one's incapacity to stand the suffering of others. 'Aloluptvam' means freedom from desire for sense-objects. 'Gentleness' means absence of harshness, and being worthy of associating with the good. 'Sense of shame' is shrinking from doing what should not be done. 'Acapalam' means being unattracted by objects enjoyable by the senses even when they are at hand.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Harmlessness, veracity, wrathlessness, renunciation, serenity, slanderlessness, sympathy for life, relishlessness, gentleness, modesty, ficklelessness.
+</details>
 </details>
 
 </div>
@@ -126,6 +131,7 @@ use of organs such as speech, hands and feet-. Besides,
 आर्जवादयोऽचापलान्ता ब्राह्मणस्यासाधारणा धर्माः।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 अहिंसेति। न हिंसा अहिंसा, हिंसाऽभावः। अप्रियानृतवर्जितमिति। अप्रियानृताभ्यामन्यदित्यर्थः। यदप्रियं न भवति, यच्चानृतं न भवति तदिति यावत्। प्रियं नामात्र हितम् , न त्विष्टम् , यथाभूतार्थवचनस्यापि केषाञ्चित् पिशुनादीनामनिष्टत्वात्। अनिष्टमपि हितमेव चोरस्यापि सत्यवचनम् , राजदण्डनेन पापक्षयादिति। यद्वा अप्रियानृतवर्जितम् अप्रियत्वानृतत्वरहितम्। तथा च स्मर्यते `–` ‘सत्यं ब्रूयात् प्रियं ब्रूयान्न ब्रूयात् सत्यमप्रियम्। प्रियं च नानृतं ब्रूयादेष धर्मः सनातनः॥’ इति। यथाभूतार्थवचनमिति। यथाभूतप्रियार्थवचनमित्यर्थः। योऽर्थो यथाभूतस्तस्यार्थस्य प्रियस्य तथैव कथनमिति यावत्। यथाभूतस्याप्यप्रियस्य वर्जनाय प्रियस्येत्युक्तम्। प्रियस्याप्यनृतस्य वर्जनाय यथाभूतार्थस्येत्युक्तम्। यथाभूतप्रियार्थवचनं, यथाभूतहितार्थवचनं वा सत्यमिति फलितार्थः। अप्रियानृतवर्जितं वचनं सत्यमित्युच्यते। अप्रियानृतवर्जितमित्यस्यैव व्याख्यानं यथाभूतार्थवचनमिति विवेकः। अन्यथा अनृतवर्जितमित्यनेनैव यथाभूतार्थसिद्धौ यथाभूतेत्यस्य पुनरुक्तिः स्यात्। यथाभूतेत्यनेनैवानृतवर्जितत्वसिद्धावनृतवर्जितमित्यस्य वा पुनरुक्तेः। अप्रियवर्जितं यथाभूतार्थकथनमिति भाष्यपाठस्तु निरवद्यः। यथाभूतप्रियार्थकथनं सात्त्विकस्वभावः। तेन यः सात्त्विकीं दैवीं सम्पदमिच्छति प्राप्तुं स पुरुषो यथाभूतप्रियार्थमेव ब्रूयात्। 
@@ -133,6 +139,22 @@ use of organs such as speech, hands and feet-. Besides,
 रामानुजेनाप्युक्तम् - सत्यं यथादृष्टार्थगोचरभूतहितवाक् यमिति। यद्यपि यथाभूतार्थवचनेनैव सत्यवादी भवति, तथापि ‘सत्यं भूतहितं प्रोक्त’मिति नियमात् तथाभूतोक्तिरिति वेदान्तदेशिकेनाप्युक्तम्। परन्तु वाक् यमिति कथनमयुक्तं रामानुजस्य। वाक् यप्रयोगस्यैव सात्त्विकपुरुषधर्मत्वम् , न तु वाक् यमिति \[वाक्यस्येति\]। आक्रुष्टस्य अधिक्षिप्तस्य अभिहतस्य ताडितस्य वा सतः स्वस्य यः प्राप्तः क्रोधः, तस्योपशमनमक्रोधः। संन्यासः कर्मणां तत्फलस्य वा परित्यागः। न तु द्रव्यत्याग इत्याह— पूर्वमिति। पिशुनः सूचकः। रन्ध्राणि दोषाः। लज्जेति। आत्मगुणश्रवणादिष्विति भावः। अकार्यकरणे इति रामानुजः, तदसत् , अकार्यकरणेच्छाप्रसक्तेरप्यभावात् सात्त्विकपुरुषस्य। अव्यापारयितृत्वं वचनादिव्यापाराजनकत्वम्॥२॥
 
 [[८०९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Harmlessness, truth, absence of anger, renunciation, serenity, absence of calumny, compassion to creatures, uncovetousness, gentleness, modesty, absence of fickleness;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच—अहिंसेति । अहिंसा तीर्थेभ्योऽन्यत्र प्राण्यहिंसनं । सत्यं यथार्थभाषणं । अक्रोधो न क्रोधोऽक्रोधस्ताडनपीडनाद्यपकारेणाग्रहानुदयः । त्याग. क्रियमाणकर्मणां श्रौतादीनामीश्वरार्पणबुद्ध्या फलत्यागः । शान्तिः अन्तःकरणस्य सर्वत्रोपरतिः । अपैशुनं परोक्षं परर्माप्रकाशंनं । दया भूतेषु दीनेष्वार्तान्धादिषु करुणा । अलोलुप्त्वं विषयसंन्निधाविन्द्रियाणां विकारराहित्यं । मार्दवं चित्तस्य काठिन्यराहित्यं शीतलता । ह्रीर्लज्जा अकार्याचरणे चित्तस्य संकोचः । अप्रवृत्तिकारणं अचापलं मनस इन्द्रियाणां च निर्निमित्तव्यापारशून्यता ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अहिंसेति । प्राणिनामहिंसनमहिंसा । प्राण्‍यप्रियानृतवर्जनपूर्वकं यथाऽर्थवचनं सत्यम् । स्थावरजनकृतस्वपरिभवताडनादिभवक्रोधसहनमक्रोधः । सर्वसङ्गरपरित्यागलक्षणः संन्यासस्त्यागः, पूर्वमेव दानस्योक्तत्वात् । सर्वत्रालंमतिः शान्तिः । अन्यत्र पररन्ध्रप्रकटीकरणं पैशुनम्, अपैशुनं तद्भावः । दुःखितेषु भूतेषु कृपैव दया । विषयसंनिधाने ऽप्यविकृतचित्तत्वमलोलुप्त्वम् । अलोलुपत्वमिति वक्तव्ये अलोप आर्षः । कुत्रापि क्रौर्यानवकाशात् सर्वत्र मृदुत्वं मार्दवम् । अविद्वद्गोचरार्थप्रवृत्तौ लज्जैव ह्रीः । दुःसाधे ऽर्थे बाह्यान्तरिन्द्रियाव्यापारयितृत्वमचापलम् ।  
+प्रागल्भ्यादिकमपि दैवी संपदित्याह—
 </details>
 </details>
 
@@ -160,6 +182,11 @@ use of organs such as speech, hands and feet-. Besides,
 धात्वर्थोऽप्यनुगतः। एतेनासुरलक्षणं दर्पोऽपि व्याख्यातः।
 अलोलुप्त्वाचापलत्वयोर्भेदं क्रमेण सप्रमाणकं दर्शयति -- **लौल्यमि**ति।
 लोलुप्त्वपर्यायोऽयमिति अतएवमुक्तम्।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Harmlessness, truthfulness, absence of anger (forbearance), generosity, devoutness, not being a tale-bearer, compassion to living beings, being unagitated by sensuous objects, abence of revengeful spirit (mildness), modesty, absence of fickle-mindedness.
 </details>
 </details>
 
@@ -268,6 +295,16 @@ compassion; भूतेषु in beings; अलोलुप्त्वम् n
 gentleness; ह्रीः modesty; अचापलम् absence of fickleness.Commentary Ahimsa Noninjury in thought; word and deed. By refraining from injuring living creatures the outgoing forces of Rajas are curbed. Ahimsa is divided into physical; verbal and mental.Satyam Truth Speaking of things as they are; without uttering unpleasant words or lies. This includes selfrestraint; absence of jealousy; forgiveness; patience; endurance and kindness.Akrodhah Absence of anger when insulted; ruked or beaten; i.e.;
 even under the gravest provocation.Tyagah Renunciation -- literally;
 giving up giving up of Vasanas; egoism and the fruits of action. Charity is also Tyaga. This has already been mentioned in the previous verse.Santih Serenity of the mind.Apaisunam Absence of narrowmindedness.Daya Compassion to those who are in distress. A man of compassion has a tender heart. He lives only for the benefit of the world. Compassion indicates realisation of unity or oneness with other creatures.Aloluptvam Noncovetousness. The senses are not affected or excited when they come in contact with their respective objects the senses are withdrawn from the objects of the senses; just as the limbs of the tortoise are withdrawn by it into its own shell.Hrih It is shame felt in the performance of actions contrary to the rules of the Vedas or of society.Achapalam Not to speak or move the hands and legs in vain avoidance of useless action.Straightforwardness; noninjury; absence of anger; etc.; are special alities of the Brahmanas. They are the Sattvic virtues which belong to them.Moreover --
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Non-injury, truthfulness, absence of anger, self-sacrifice, tranquillity, freedom from slander, kindness to beings, non-covetousness, gentleness, modesty, absence of fickleness,
+</details>
+
+<details><summary>Telang</summary>
+
+Freedom from fear, purity of heart, perseverance in (pursuit of) knowledge and abstraction of mind, gifts, self-restraint, and sacrifice, study of the Vedas, penance, straightforwardness, harmlessness, truth, freedom from anger, renunciation, tranquillity, freedom from the habit of backbiting, compassion for (all) beings, freedom from avarice, gentleness, modesty, absence of vain activity, noblemindedness, forgiveness, courage, purity, freedom from a desire to injure others, absence of vanity, (these), O descendant of Bharata! are his who is born to godlike endowments.
 </details>
 </details>
 

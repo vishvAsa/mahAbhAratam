@@ -32,6 +32,13 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Tell me, O Sanjaya, the distinctive indications of the cars of all those who, excited with wrath and headed by Bhimasena, had proceeded against Drona.'
+
+"Sanjaya said, 'Beholding Vrikodara advancing (on a car drawn) by steeds of dappled hue (like: that of the antelope), the brave grandson of Sini (Satyaki) proceeded, borne by steeds of a silvery hue. The irresistible Yudhamanyu, excited with rage, proceeded against Drona, borne by excellent steeds of variegated hue. Dhristadyumna, the son of the Panchala king, proceeded, borne by steeds of great fleetness in trappings of gold and of the hue of pigeons. Desirous of protecting his sire, and wishing him complete success, Dhristadyumna's son, Kshatradharman of regulated vows, proceeded., borne by red steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यथयेयुरिमे सेनां देवानामपि संजय।  
@@ -72,6 +79,11 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kshatradeva, the son of Sikhandin, himself urging well-decked steeds of the hue of lotus-leaves and with eyes of pure white, proceeded (against Drona). Beautiful steeds of the Kamvoja breed, decked with the feathers of the green parrot, bearing Nakula, quickly ran towards thy army. Dark steeds of the clouds wrathfully bore Uttamaujas, O Bharata, to battle, against the invincible Drona, standing with arrows aimed. Steeds, fleet as the wind, and of variegated hue, bore Sahadeva with upraised weapons to that fierce battle. Of great impetuosity, and possessed of the fleetness of the wind, steeds of the ivory hue and having black manes on the neck, bore Yudhishthira, that tiger among men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +134,13 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And many warriors followed Yudhishthira, borne on their steeds, decked in trappings of gold and all fleet as the wind.
+
+Behind the king was the royal chief of the Panchalas, viz., Drupada, with a golden umbrella over his head and himself protected by all those soldiers (that followed Yudhishthira).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्यूतव्यसनमासाद्य क्लेशितो हि युधिष्ठिरः।  
@@ -143,6 +162,11 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That great bowman among all the kings, viz., Sautabhi, proceeded, borne by beautiful steeds capable of bearing every noise. Accompanied by all the great car-warriors, Virata quickly followed the former. The Kaikeyas and Sikhandin, and Dhrishtaketu, surrounded by their respective troops, followed the ruler of Matsyas. Excellent steeds of the (pale red) hue of trumpet-flowers, looked exceedingly beautiful as they bore Virata. Fleet steeds of yellow colour and decked in chains of gold, bore with great speed the son (Uttara) of that slayer of foes, viz., Virata, the royal chief of the Matsyas. The five Kekaya brothers were borne by steeds of deep red hue. Of the splendour of gold and owning standards of the red hue, and decked with chains of gold, all of them heroes, accomplished in battle, they proceeded, clad in mail, and showering arrows like the very clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +190,11 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Excellent steeds, the gift of Tumvuru, of the hue of unbaked earthen pots, bore Sikhandin, the Panchala prince of immeasurable energy. Altogether, twelve thousand mighty car-warriors of the Panchala race proceeded to battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य सेनासमूहस्य मध्ये द्रोणः सुरक्षितः।  
@@ -185,6 +214,13 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of these, six thousand followed Sikhandin. Sportive steeds, O sire, of the dappled hue of the antelope, bore the son of Sisupal, that tiger among men.
+
+That bull among the Chedis, viz., Dhrishtaketu, endued with great strength, and difficult of being vanquished in battle, proceeded, borne by Kamvoja steeds of variegated hue. Excellent steeds of the Sindhu breed, of beautiful limbs, and of the hue of the smoke of straw, quickly bore the Kaikeya prince, Vrihatkshatra. Possessed of eyes of pure white, of the hue of the lotus, born in the country of the Valhikas, and decked with ornaments, bore Sikhandin's son, the brave Kshatradeva. Decked in trappings of gold, and possessed of the hue of red silk, quiet steeds bore Senavindu, that chastiser of foes, to battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +242,11 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Excellent steeds of the hue of cranes, bore to battle the youthful and delicate son of the king of the Kasis, that mighty car-warrior. White steeds with black necks, endued with the speed of the mind, O monarch, and exceedingly obedient to the driver, bore prince Prativindhya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समनुप्राप्तकृच्छ्रोऽहं मोहं परममागतः ।  
@@ -225,6 +266,11 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whitish yellow steeds bore Sutasoma, the son of Arjuna, whom the latter had obtained from Soma himself. He was born in the Kuru city known by the name of Udayendu. Endued with effulgence of a thousand moons, and because he also had won great renown in an assembly of the Somakas, he came to be called Sutasoma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +343,11 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Steeds of the hue of Sala flowers or of morning sun bore Nakula's son Satanika worthy of every praise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य चाप्यस्य राष्ट्रस्य हतोत्साहस्य संजय।  
@@ -316,6 +367,11 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Steeds decked in trappings of gold, and endued with the hue of the peacock's neck, bore that tiger among men, Srutakarman, the son of Draupdi (by Bhima).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +393,11 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Excellent steeds of the hue of the king-fishers bore Draupadi's son Srutkirti to that battle, who like Partha was an ocean of learning. Steeds of a tawny hue bore the youthful Abhimanyu who was regarded as superior to Krishna or Partha one and a half times in battle. Gigantic steeds bore Yuyutsu to battle, that only warrior amongst the sons of Dhritarashtra who (abandoning his brothers) hath sided with the Pandavas. Plump and well-decked steeds of the hue of the (dried) paddy stalk bore Vardhakshemi of great activity to that dreadful battle. Steeds with black legs, equipped in breast-plates of gold, and exceedingly obedient to the driver, bore youthful Sauchitti to battle. Steeds whose backs were covered with golden armour, decked with chains of gold, well-broken, and of the hue of red silk, bore Srenimat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यक्तमेव च मे शंस यथा युद्धमवर्तत।  
@@ -356,6 +417,11 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Steeds of a red hue bore the advancing Satyadhriti accomplished in the science of arms and in the divine Vedas. That Panchala who was commander (of the Pandava army) and who took Drona as the victim allotted to his share,--that Dhrishtadyumna,--was borne by steeds of the hue of pigeons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +448,11 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Him followed Satyadhriti, and Sauchitti irresistible in battle, and Srenimat, and Vasudana, and Vibhu, the son of the ruler of the Kasis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाऽऽसीच्च निवृत्तेषु पाण्डवेयेषु संजय।  
@@ -401,6 +472,11 @@ title_full = "024 धृतराष्ट्रका अपना खेद �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These had fleet steeds of the best Kamvoja breed decked with chains of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -41,6 +41,11 @@ title = "57 यः"
 
 2.57 He, who, has no love for all pleasing objects, i.e., who is indifferent to them, and who does not feel attraction or repulsion when he is united with or separated from attractive or repulsive objects respectively, who neither rejoices at the former, nor hates the latter - he also is of firm wisdom. Sri Krsna now mentions the next lower state.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘His will (or consciousness) is (said to be) established who, nowhere, forms attachments; who neither exults when an auspicious event may befal, nor abhors an inauspicious event befalling.’footnote{This stage is called Vyatireka-Samjñā,}
+</details>
 </details>
 
 </div>
@@ -143,9 +148,27 @@ remains established.
 प्रभाषेत इति व्यतिरेक उक्तः।
 </details>
 
+
 <details><summary>रामरायः - ५७</summary>
 
 य इति। ‘यः सर्वत्रानभिस्नेहःसन् तत्तच्छुभाशुभं प्राप्य नाभिनन्दति, न द्वेष्टि, तस्य प्रज्ञा प्रतिष्ठिता’ इत्यन्वयः। तस्य प्रज्ञा प्रतिष्ठितेत्यस्य स स्थितप्रज्ञः इत्यर्थः॥५७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whoso, without attachment anywhere, on meeting with anything good or bad, neither exults nor hates, his knowledge becomes steady.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+य इति । यः समाधौ प्रवृत्तो यतिः सर्वत्र कन्थाकौपीनादिपरिग्रहे देहजीवनेऽप्यनभिस्नेहः अत्यन्तासक्तिरहितो भवति । प्रारब्धवशादागतं यच्छुभमनुकूलं तन्नाभिनन्दति, यदशुभं प्रतिकूलं तत् न द्वेष्टि । हर्षविषादरहितो भूत्वा सर्वत्र समबुद्धिः सन् समाधावेव तिष्ठति तस्यैव प्रज्ञा प्रतिष्ठिता स्याज्ज्ञाननिष्ठा सिध्यति नेतरस्येत्यर्थः ।  
+यद्यपि ज्ञाननिष्ठासिद्धेर्महद्वैराग्यं तीव्रमोक्षेच्छा तत्परत्वं चैतत्त्रितयमेव कारणं तथापीन्द्रियनिग्रहाभावे वैराग्यादि ज्ञाननिष्ठा च न सिध्यतीत्यतः साधकस्य यतेर्यत्नत इन्द्रियजयः संपाद्यः प्रज्ञासिद्ध्या इत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+य इति । उक्तलक्षणो यो मुनिः सर्वत्र स्वदेहेन्द्रियतत्संबन्धिशिष्यप्रशिष्यवर्गेषु तदितरेषु भक्तेष्वपि परेष्विवाहंममाभिमानविकलत्वादनभिस्नेहः सन्, इहामुत्र च शोभनहेतुः शुभं तद्विपरीतमशुभम् ; स्वस्यानुकूलं शुभं प्रतिकूलमशुभं च प्राप्यापि शुभलाभतो नाभिनन्दति न प्रशंसति, अशुभलाभतो न द्वेष्टि न निन्दति; किं तु केवलमुदासीन एव भाषते अविद्वद्विलक्षणत्वात्, तस्य मुनेः प्रज्ञा ब्रह्मणि प्रतिष्ठिता । सदा तद्भावापन्नेत्यर्थः ।  
+मुक्तस्यैवं स्थितप्रज्ञता ऽस्तु, इन्द्रियैरिन्द्रियार्थान्मजतो मुमुक्षोः स्थितप्रज्ञपदप्राप्तिः कथमिति तत्राह-
 </details>
 </details>
 
@@ -165,6 +188,11 @@ remains established.
 ॥2.57॥ वीतरागभयक्रोधः 2।56 इत्युक्तत्वान्न द्वेष्टीति पुनरुक्तिरित्यत
 आह  **सर्वत्रे**ति। सकारणकद्वेषवर्जितत्वमत्रोच्यत इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who is on every side without strong attachments, neither rejoices at nor abhors whatever may hap, auspicious or inauspicious; (good or bad), of such a one wisdom becomes established (steadfast).
+</details>
 </details>
 
 </div>
@@ -181,6 +209,12 @@ remains established.
 <details><summary>शङ्करनारायणः</summary>
 
 2.57 Yah sarvatra etc. There is no joy or sorrow in him while meeting the good or the bad.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यः सर्वत्रानभिस्नेहस्तत्तत्प्राप्य शुभाशुभम् ।  
+नाभिनन्दति न द्वेष्टि तस्य प्रज्ञा प्रतिष्ठिता ॥ ५९ ॥
 </details>
 </details>
 
@@ -261,6 +295,16 @@ stabilized.
 that; तत् that; प्राप्य having obtained; शुभाशुभम् good and evil; न not;
 अभिनन्दति rejoices; न not; द्वेष्टि hates; तस्य of him; प्रज्ञा wisdom;
 प्रतिष्ठिता is fixed.Commentary The sage possesses poised understanding or evenness of mind. He does not rejoice in pleasure nor is he averse to pain that may befall him. He is ite indifferent as he is rooted in the Self. He has no attachment even for his life or body as he identifies himself with Brahman or the Supreme Self. He will not praise anybody when the latter does any good to him nor censure anyone when one does him any harm. This is the answer given by the Lord to Arjunas ery How does a sage of steady wisdom talk
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who is free from affection everywhere, and who getting whatever good or evil neither welcomes nor hates them, has steady wisdom.
+</details>
+
+<details><summary>Telang</summary>
+
+His mind is steady, who, being without attachments anywhere, feels no exultation and no aversion on encountering the various agreeable and disagreeable (things of this world).
 </details>
 </details>
 

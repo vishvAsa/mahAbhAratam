@@ -42,6 +42,11 @@ title = "04 यजन्ते सात्त्विका"
 
 17.4 'Those who have abundance of Sattva ality and are conjoined with Sattvika faith worship the gods. The meaning is this: The faith in the worship (sacrifice) of the gods which causes supreme joy unmixed with pain is of Sattvika nature. The Rajasika types worship Yaksas and Raksasas. And the others, i.e., the Tamasika types, worship the departed ancestors and hosts of Bhutas. The faith born of Rajas brings about limited joy mixed with pain, while the faith born of Tamas gives rise to extremely limited joy which verges almost on pain. Therefore, there is difference in fruits according to the Gunas regarding sacrifices etc., which are enjoined in the Sastras and associated with faith. However, no happiness whatsoever will result from penances, sacrifices etc., not enjoined in the Sastras and therefore antagonistic to My ;ndment. On the contrary, calamity results from them. Sri Krsna proceeds to explain this more fully.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Those of Satvam worship the Devas; those of Rajas, the Yakshas and Rakshas; and then those of Tamas worship the Pretas and the hosts of the Bhūtas.'
+</details>
 </details>
 
 </div>
@@ -121,9 +126,27 @@ be sure, creatures are mostly rooted deeply in rajas or tamas. How;
 संबध्यते।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 यजन्त इति। ततश्चेति। श्रद्धानुरूपत्वात् पुरुषप्रवृत्तेरित्यर्थः। कार्येणेति। सत्त्वादिनिष्ठाकार्यभूतया देवादिपूजयैव लिङ्गेन कार- णभूता सत्त्वादिनिष्ठा अनुमातुं शक् याऽनुमेया। अस्य सत्त्वनिष्ठाऽस्ति, देवपूजकत्वाद् , यः सत्त्वनिष्ठः स देवान् पूजयति, यो नैवं स नैवम् , यथा रजोनिष्ठस्तमोनिष्ठश्च देवान् न पूजयति, एवमादिप्रयोगा ऊह्याः। सत्त्वनिष्ठा इति। सात्त्विकश्रद्धायुक्ता इत्यर्थः। स्वधर्मात् प्रच्युता विप्रादयो देहपातादूर्ध्वं वायवीयं देहमापन्नाः प्रेता इत्युच्यन्ते॥४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Sâttvic men worship the Gods ; Râjasic, the Yakshasfootnote{★ Gods : such as the Vasus. Yakshas : such as Kubera. Râkshasas : such as Nairṛita. Pretas : those who, while they had been on earth as brâhmaṇas, etc., neglected their proper duties, and who, after death, attained Vâyu-dehas (ærial bodies). We may understand that all these beings, when worshipped, answer the prayers of the devotees by granting their respective desires—A.} and the Râkshasas ; the others,—Tâmasic men,—the Pretas and the hosts of Bhûtas.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यजन्त इति । सात्विकाः श्रोत्रिया देवसंपत्तिमन्तो देवानग्न्यादीन् वैदिकेन कर्मणा यजन्ते सात्विकया श्रद्धया । तदन्ये राजसास्तामसाश्चासुरसंपत्तिमन्तो राजस्या तामस्या च श्रद्धया यक्षरक्षांसि पिशाचान् भूतगणांश्च यजन्ते ।  
+राजसानां तामसानां चासुरमेव धर्म प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यजन्त इति । सत्त्वगुणप्रधानाः सात्त्विका जनाः सत्त्वप्रकृतीन्देवानेव यजन्ते । रजोगुणप्रधानाः राजसास्तु रजःप्रकृतीन्यक्षात्रक्षांसि च यजन्ते । एतेभ्यो ऽन्ये तु तामसाः प्रेतान् स्वाश्रमाचारभ्रंशतः प्रादुर्भूतवायुशरीरान् भूतगणान् ब्राह्म्यादिचामुण्डाऽन्तमातृकाऽऽदीन्यजन्ते । एवमुक्तप्रकारेण सत्त्वादि निष्ठाः स्वस्वकार्यलिङ्गेन द्रष्टव्याः । लोके तावत् सहस्रेषु कश्चिदेव सत्त्वनिष्ठो भूत्वा देवान् यजते । प्रायशो बाहुल्येन रजोनिष्ठास्तमोनिष्ठाश्च प्राणिनो भवन्तीति भावः ।  
+राजसतामसेषु पुनर्विशेषमाह—अशास्त्रविहितमिति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -143,6 +166,13 @@ be sure, creatures are mostly rooted deeply in rajas or tamas. How;
 चोच्यत इत्यत आह -- **क** इति। इत्यादि जिज्ञासायामिति शेषः। विभज्य
 श्रद्धास्वरूपम्। प्रतिज्ञातं श्रद्धात्रैविध्यमेवोच्यते अतो नासङ्गतिरिति
 भावः। एतेन सात्त्विका इत्यादेः सात्त्विकश्रद्धा इत्यादिरर्थ उक्तो भवति।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Sâtvika people sacrifice to the gods (Devas) ; Rajasas to Yakshas and Rakshasas ; the others, Tamasa people, to demons and ghosts.
+
+state of being Bhutas, the spirits that are the attendants of god Śiva.
 </details>
 </details>
 
@@ -236,6 +266,16 @@ and the men of the Tamas (Strand) perform sacrifices intending for the imps, the
 
 17.4 यजन्ते worship; सात्त्विकाः the Sattvic or pure men; देवान् the gods; यक्षरक्षांसि the Yakshas and the Rakshasas; राजसाः the Rajasic or the passionate; प्रेतान् ghosts; भूतगणान् the hosts of Bhutas or the naturespirits; च and; अन्ये the others; यजन्ते worship; तामसाः the Tamasic; जनाः people.Commentary Lord Krishna; after defining faith;
 tells Arjuna how this faith determines the object of worship. The nature of the faith (whether it is Sattvic; Rajasic or Tamasic) has to be inferred from its characteristic effects; viz.; the worship of the gods and the like. Each man selects his object of worship according to the ruling Guna of his being. The expression of a mans faith depends on the Guna that is predominant in him. A Sattvic man will give his faith the Sattvic expression; a Rajasic man the Rajasic expression and a Tamasic man the Tamasic expression.Sattvic persons or people with Sattvic faith who are devoted to the worship of the gods; are rare in this world.Yakshas are the brothers of Kubera; the lord of wealth gnomes; the spirits that guard wealth.Rakshasas Beings of strength and power such as Nairrita demons giants gifted with illusive powers.Bhutas Ghosts.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Sāttvika worship the gods, the Rājasika (worship) the Yakshas and Rākshasas, while others the Tāmasika men, worship spirits and goblins.
+</details>
+
+<details><summary>Telang</summary>
+
+Those of the quality of goodness worship the gods; those of the quality of passion the Yakshas and Rakshases; and the others, the people of the quality of darkness, worship departed (spirits) and the multitudes of Bhûtas.
 </details>
 </details>
 

@@ -40,6 +40,11 @@ title = "69 या निशा"
 
 2.69 That Buddhi (understanding) which has the self for its object, is night to all beings, i.e., is obscure like night to all. But he, who has subdued the senses and is serene, is awake in respect of the self. The meaning is that he has the vision of the self. All beings are awake, i.e., are actively cognisant in respect of objects of the senses like sound. But such sense objects are like things enshrouded by night to the sage who is awake to the self.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘What is night to all creatures, then awake is the saṁyamī (sense-victor); when all creatures are awake, that is night to the seeing muni.’footnote{‘The silent and steady meditator,’ read verse 56 and Commentary thereon (ante). A holy retired man. An Ascetic.}
+</details>
 </details>
 
 </div>
@@ -331,6 +336,7 @@ establishing this with the help of an illustration, the Lord says:
 स्यादिति स्वतःसिद्ध एव तस्येन्द्रियसंयम इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ६९</summary>
 
 येति। सर्वभूतानां या निशा तस्यां संयमी जागर्ति, यस्यां भूतानि जाग्रति, पश्यतो मुनेः सा निशा। लौकिक इति भोजनादिः, वैदिकः यज्ञादिः, व्यवहारः कर्म मनोवाक्कायनिष्पाद्यः। अविद्या ‘अहमज्ञः’ इत्यनुभवसिद्धा अनादिभावत्वे सति ज्ञाननिवर्त्यत्व- लक्षणलक्षिता अज्ञानशक्त्यादिपर्याया माया। विद्या ‘अहं ब्रह्म’ इति ज्ञानम्। स्थितप्रज्ञस्य ज्ञानेनाज्ञाननिवृत्तौ तत्कार्यव्यवहार- निवृत्तिरित्यर्थः। सर्वपदार्थानां घटादीनाम् अविवेककरी विवेकाभावकारिणी। न हि निशायां दीपादिज्योतिरभावे ‘घटोऽयं पटोऽयम्’ इति विवेकः कस्यापि सम्भवति। तत्र हेतुमाह— तमःस्वभावत्वादिति। अन्धकारमयत्वादित्यर्थः। अत्र निशावर्णनस्याप्रकृतत्वात् पृच्छति— किं तदिति। का सा निशेत्यर्थः। निशापदाभिधेयं तद् वस्तु किमित्यक्षरार्थः। उत्तरयति— परमार्थतत्त्वमिति। आत्मेति यावत्। तस्यैव परमार्थसत्यत्वात्। प्रपञ्चो हि व्यवहारसत्यः। कस्तद्वेदेत्यत आह— स्थितप्रज्ञस्य विषय इति। गोचर इत्यर्थः। तद्बुद्धिविषय इति यावत्। ननु या सर्वभूतानामविवेककरी निशा सा स्थितप्रज्ञस्याविवेककरी निशैव भवितुमर्हतीति कथं तस्याः स्थितप्रज्ञविषयत्वम्? अत आह—यथेत्यादि। अन्येषामस्मदादीनामहरेव सद् नक्तञ्चराणां निशा भवति,अहनि नक्तञ्चराणाम- प्रवृत्तेश्चेति भावः। नक्तं निशायां चरन्तीति नक्तञ्चराः भूतपिशाचोलूकादयः। तद्वदज्ञानिनां सर्वभूतानां निशा सत्यपि स्थितप्रज्ञस्य विषय एव परमार्थतत्त्वमिति। ननु परमार्थतत्त्वस्य कथं निशात्वम्? अत आह— निशेव निशेति। औपचारिकः प्रयोग इति भावः। ननु गौणप्रयोगेऽपि साम्यं वक्तव्यम्? अत आह— अगोचरत्वादिति। अतद्बुद्धयः आत्मज्ञानशून्याः, तेषामगोचरत्वाद् अविषयत्वात्। यथा निशा अस्मदादिचक्षुर्वृत्त्यविषयः, तथा आत्मतत्त्वमप्यविदुषां बुद्धिवृत्त्यविषय इत्यर्थः।
@@ -375,6 +381,25 @@ establishing this with the help of an illustration, the Lord says:
 
 [[१३९]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+What is night to all beings, therein the self-controlled one is awake. Where all beings are awake, that is the night of the sage who sees.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+या निशेति । प्राचीनकर्मफलानुभूत्यै पुनःपुनर्भवन्ति जायन्त इति भूतानि प्राणिनस्तेषां सर्वेषां भूतानां स्थितप्रज्ञव्यतिरिक्तानां सर्वभूतानां या निशा भवति ऽतेजः परस्यां देवतायांऽ इत्यादिश्रुत्युक्ता या परदेवता सर्वप्रमाणगोचरा निर्विशेषा सत्तामात्रा स्वयं निशेव भवति । यथा निशा नितरां शेरते प्राणिनो यत्र सा निशा तमिस्रा रात्रिः सर्वव्यापकत्वेन दृष्टेः प्रवेष्टुमशक्यत्वेन सर्वपदार्थानां स्वमात्रत्वापादनेन च भूतानां मनुष्यादीनां व्यवहर्तुमशक्या भवति, तथा सेयं परदेवतापि सर्वव्यापकत्वादिधर्मैः सर्वभूतानां व्यवहर्तुमशक्यत्वान्निशेत्युच्यते । शं सुखं नितरां सुखरूपत्वान्निशा तस्यां निशायामन्तसुखरूपायां परस्यां देवतायां परे ब्रह्मण्यानन्दघने स्वयमविद्यानिद्राप्रबुद्धः संयमी बहिःप्रवृत्तिनिवृत्तसर्वेन्द्रियो ब्रह्मविदेक एव जागर्ति । तत्रैवारमति क्रीडत्यानन्दति । तदन्ये तु शेरते । श्रुतवेदान्ता अपि निद्रिता इव तत्स्वरूपं किमपि न जानन्तीत्यर्थः । यस्यामविद्यायां द्रष्टृदर्शनदृश्यादिभेदवत्यां भूतानि जाग्रति अहं ममेदमिष्टमनिष्टमिदं कार्यमिदमकार्यमिति व्यवहरन्ति सात्वविद्या द्वैतभूमिः पश्यतः द्रष्टारं दर्शनं दृश्यं च सर्वं प्रत्यग्दृष्ट्या ब्रह्मैव पश्यतो मुनेर्ब्रह्मनिष्ठस्य निशा भवति । यथा निशायां प्राणिनो न व्यवहरन्ति तथाऽयमविद्यानिशायामहंममेति न व्यवहरति । अहं ममेत्यादिप्रत्ययहेतूनामनाद्यविद्यावासनानां निःशेषविनष्टत्वेन तद्बुद्धेर्ब्रह्ममय्याः प्रवेष्टुमशक्यत्वादत्राहं ममेदमिति प्राकृतमेव व्यवहारं न करोति, कुत एवलक्षणस्यास्य विदुषो वैदिकव्यवहारः सिध्यतीत्यर्थः ।
+
+यद्वा ऽअधीहि भगवो ब्रह्मविद्यां वरिष्ठांऽ इत्यादिश्रुतिप्रसिद्धा या ब्रह्मविद्या सर्वभूतानां सर्वेषां प्राणिनां निशा भवति । स्वयं चिदाकृत्या सूर्यप्रभावत्प्रकाशनूपापि सुदृष्टिशून्यानां निशेव भवतीति निशेत्युच्यते । यथा प्रसिद्धनिशा स्वकीयतमःशक्त्या नामरूपभेदमपास्य सर्वं वस्तुजातं तमोमात्रं कृत्वा स्वयमेव सर्वत्र विजृम्भते तथैवैषा ब्रह्मविद्या स्वकीयचिच्छक्त्या नामरूपभेदमपोह्य सर्वं दृष्टजातं चिन्मात्रं कृत्वा स्वयमेकैव सर्वत्र विजृम्भते । यत्र निशायामिव अज्ञास्तज्ज्ञाश्च सर्वे व्यवस्थानरूपान् स्वप्नान् पश्यन्तः शेरते तस्यां ब्रह्मविद्यायां संयमी बहिःप्रवृत्तिशून्यः स्थितप्रज्ञो ब्रह्मविदेक एव जागर्ति । ऽआत्मरतिरात्मक्रीड आत्ममिथुन आत्मज्योतिरात्मानन्दो भूत्वा । सर्वदाऽऽस्ते । यस्यामविद्यायां सर्वाणि भूतानि जाग्रति त्वमहमिदमद इति व्यवहरन्ति सात्वविद्या द्वैतावस्था, पश्यतो द्रष्टारं दर्शनं दृश्यं च सर्वं मिथ्यैवेति पश्यतो ब्रह्मविदो निशां भवति । यथा प्राणिनां ब्रह्मविद्या निशा तथा ब्रह्मविदोऽप्यविद्या निशा । ब्रह्मविद्यया ब्रह्मैवाहमिति स्वमानन्दैकरसं परिपूर्णं विषयीकर्तुं यथैवाऽज्ञाः न शक्नुवन्ति तथैवायं ब्रह्मविद्विद्ययाहंममेदमिति देहेन्द्रियादिकं विषयीकर्तुं न शक्नोतीत्यर्थः । तत एवास्य लौकिके वैदिके च कर्मण्यनधिकारः योग्यत्वाभावात् । यस्य देहतदाश्रितवर्णजात्यादावभिमानः फलार्थित्वं ममेदं कर्तव्यमिदं न कर्तव्यमिति क्रियासु गुणदोषदर्शनं च विद्यते तस्यैव कर्मणि योग्यता दृश्यते नतूक्तलक्षणशून्यस्य ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+येति । सर्वेषां भूतानामतद्भावारूढानामज्ञानां या सर्वकर्मसंन्यासलक्षणा ऽद्वितीयब्रह्मात्मनिष्ठा निशेव निशा ब्रह्मानन्दाविवेककरी भवति । यथा चक्षुष्मतां प्रचण्डमार्तण्डदीधितिव्याप्तमहरेव दिवाभीतानां चक्षुरावारिका निशा भवति । तथोलूकस्थानीयानामज्ञानामद्वितीयब्रह्मनिष्ठा स्वयंप्रकाशरूपा ऽपि निशा भवतीत्यर्थः । तस्यामज्ञवृन्दनिशाभूतायामद्वैतनिष्ठायामिन्द्रियद्वयसंयमवान् स्थितप्रज्ञः संन्यासी जागर्ति, यथोक्तलक्षणब्रह्मज्ञानाग्निभस्मीकृतस्वस्वरूपावारकाज्ञानतूलराशित्वात् । यस्यां ग्राह्यग्राहकभीदलक्षणायां स्वावरणरूपायां स्वाविद्याद्वयतत्कार्यमहामोहनिद्रायां परमार्थतत्त्वज्ञातिरिक्तानि भूतानि जाग्रति तद्रूचापारवन्ति भवन्ति अहमेव ब्रह्म ब्रह्मैवाहमिति प्रत्यगभिन्नं ब्रह्म पश्यतो मुनेः संन्यासिनः सैव स्वाविद्याविजृम्भितद्वैतनिष्ठा निशा रात्रिर्भवति । तादृशब्रह्मात्मनिष्ठस्य ग्राह्यग्राहकलक्षणद्वैतप्रपञ्चप्रवृत्तिनिवृत्त्यभावात्— ‘ नैतज्जाग्रन्न च स्वप्नः संकल्पानामभावनातू । सुषुप्तभावो नाप्येतदभावाज्जडतास्थितेः ॥ किं करोमि क्व गच्छामि किं गृह्णामि त्यजामि किम् । यन्मया पूरितं विश्वं महाकल्पाम्बुना यथा ॥ ’ ‘यत्र त्वस्य सर्वमात्मैवाभूत् तत्केन कं पश्येत्’  
+इत्यादिद्वैतप्रपञ्चप्रवृत्तिनिवृत्त्यभावश्रुतेः । यस्यैवं भेदजातं निशेतिज्ञानं तस्य सर्वकर्मसंन्यास एवाधिकारो न कर्मणि, तद्धेत्वज्ञानाभावात् । अत एव विद्योदयात्प्रागविद्याऽवस्थायामविदुषः कर्माणि चोद्यन्ते । उदिते स्वविद्यासवितरि क्रियाकारकफलात्मकस्वाविद्याकर्मध्वान्तादर्शनात्तत्प्रवृत्तिस्तन्निवृत्तिर्वा न संभवति । अत एव ब्रह्मात्मनिष्ठस्य स्वाधिष्ठेयेन्द्रियद्वयतत्कार्याणां ब्रह्मात्मरूपत्वेन सुषुप्तपुरुषवत्प्रवृत्तिनिवृत्त्योरभावात्स्थितप्रज्ञलक्षणं साध्वेवेत्यर्थः ।  
+स्थितप्रज्ञस्य ब्रह्मात्मदृष्टित्वेन विषयपराङ्मुखत्वमुक्तम् ; इदानीं विषयभोक्तृत्वे ऽपि न तस्य काचिद्विकृतिरस्तीत्याह—
+</details>
 </details>
 
 </div>
@@ -414,6 +439,11 @@ establishing this with the help of an illustration, the Lord says:
 तल्लाभ इत्याशयेनेति ब्रूमः अन्यथाप्रभाषेत
 इत्यादेरुत्तरमाहेत्यत्रैवावेक्ष्यत् किं तत्र स्थानप्रदर्शनादिना इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In respect of that which is the night of all beings the man of self-restraint keeps awake; in respect of which the beings are awake, that is the night of the contemplating sage who sees (the Lord).
+</details>
 </details>
 
 </div>
@@ -434,6 +464,31 @@ establishing this with the help of an illustration, the Lord says:
 <details><summary>शङ्करनारायणः</summary>
 
 2.69 Ya nisa etc. Infatuating is the Illusion which is night for all beings. In that , the sage is awake (vigilant) with the thought 'How It could be avoided' The stage where the worldly men keep awake i.e., perform multifarious \[worldly\] activities, that stage is the night for the sage, as he is ignorant regarding the worldly activities. It amounts to this statement : What is well-known as illusion, Its nature is indeed two-ford, viz., to delude and also to wear a deceptive appearance of spinning pleasure. Of them (the two natures), the worldly man, not considering Its former nautre, remains with a memory well teid to the second nature. On the other hand, the man of Yoga, who is contrary to the other, observes Its deluding nature in order to root It out. Thus the man of perfect knowledge, while seeing \[properly\], pays no attention to Its nature of spinning pleasure. His indifference to Its nature of spinning pleasure is due to the destruction of his false knowledge. That stage is night to him, even while he sees. Hence this is strange. The man of Yoga is awake (or understands) in the field of wisdom, where everyone else is unconscious (or totally perplexed); but in \[the field\] of ignorance he is not awake (or does not understand), where ordinary man is awake (or understands well). This is also strange. That is why-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+या निशा सर्वभूतानां तस्यां जागर्ति संयमी ।  
+यस्यां जाग्रति भूतानि सा रात्रिः पश्यतो मुनेः ॥ ७१ ॥
+
+सर्ववस्तुप्रकाशकस्वरूपप्रकाशनिरूपणरूपा वृत्तिरेव इह  
+संसारिणः प्रति निशाशब्देन उक्ता, तद्विषयत्वेन हि सर्वभूतानि  
+अनुन्मिषितदृक्शक्तित्वात् प्रसुप्तानि तिष्ठन्ति । एवंविधा या  
+सर्वभूतानां निशा तस्यां तद्विषये संयमी यथोक्तप्रकारेण  
+निगृहीतसर्वेन्द्रियः प्रबुद्धो जागर्ति  
+प्रविकसितस्वभावनिर्मलविज्ञानमयविलोचनविभाव्यमानां तामेव  
+अविमुञ्चन् विगतमोहनिद्र आस्ते । यस्यां तु  
+प्रतिक्षणविनश्वरसुखदुःखसाधनभूतविषयग्रहणोत्सर्गमात्रव्  
+यग्रसमग्रेन्द्रियग्रामायां संसारव्यवहारवृत्तौ सर्वभूतानि  
+समस्तप्राणभृतो जाग्रति तावन्मात्रावहितत्वात् विनिद्रतामिव  
+अनुभवन्ति, सा तादृशी वृत्तिः पश्यतः  
+सदसत्पदार्थसार्थपरमार्थमालोकयतो मुनेः संयमिनः  
+प्रबुद्धस्य रात्रिः निशा तां प्रति तस्य निरवधानत्वात् ॥ ७१ ॥  
+एवं सततमनस्तमितसामान्यसंवित्प्रकाशात्मनि स्वभावे  
+सुव्यवस्थितप्रसन्नबुद्धिः प्रबुद्धः पवन इव  
+सदसदामोदैर्विविधैः पदार्थैः परिचयमुपगच्छन्नपि  
+तत्संपर्कसंजातैः सुखादिभिर्मनागपि न विकृतिं नीयते इति  
+उपमाननिदर्शनेन स्फुटतरं तत्स्वरूपं प्रतिपादयितुमाह
 </details>
 </details>
 
@@ -519,6 +574,16 @@ who sees.
 2.69 या which; निशा night; सर्वभूतानाम् of all beings; तस्याम् in that;
 जागर्ति wakes; संयमी the selfcontrolled; यस्याम् in which; जाग्रति wake;
 भूतानि all beings; सा that; निशा night; पश्यतः (of the) seeing; मुनेः of the Muni.Commentary That which is real for the wordlyminded people is illusion for the sage; and vice versa. The sage lives in the Self. This is day for him. He is unconscious of the wordly phenomena. They are night for him; as it were. The ordinary man is unconscious of his real nature. Life in the spirit is night for him. He is experiencing the objects of sensual enjoyment. This is day for him. The Self is a nonentity for him For a sage this world is a nonentity.The wordlyminded people are in utter darkness as they have no knowledge of the Self. What is darkness for them is all light for the sage. The Self; Atman or Brahman is night for the worldlyminded persons. But the sage is fully awake. He is directly cognising the supreme Reality; the Light of lights. He is full of illumination and AtmaJnana or knowledge of the Self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That which to all creatures is night, is where the man of self-control is wide awake, and that in which (all) creatures are wide awake is night to the sage who sees.
+</details>
+
+<details><summary>Telang</summary>
+
+The self-restrained man is awake, when it is night for all beings; and when all beings are awake, that is the night of the right-seeing sage.
 </details>
 </details>
 

@@ -29,6 +29,13 @@ title_full = "140 भारद्वाज कणिकका सौराष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'When both righteousness and men, O Bharata, decay in consequence of the gradual lapse of Yuga, and when the world becomes afflicted by robbers, how, O Grandsire, should a king then behave?' [^g12_12_140_1_n1]
+
+[^g12_12_140_1_n1]: Everything decays in course of time. Vide the characteristics of the different Yugas, ante.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगक्षयात् परिक्षीणो धर्मे लोके च भारत।  
@@ -66,6 +73,11 @@ _युधिष्ठिरने पूछा—_ भरतनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'I shall tell thee, O Bharata, the policy the king should Pursue at such distressful times. I shall tell thee how he should bear himself at such a time, casting off compassion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि नीतिमापत्सु भारत।  
@@ -90,6 +102,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this connection is cited the old story of the discourse between Bharadwaja and king Satrunjaya. There was a king named Satrunjaya among the Sauviras. He was a great car-warrior.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +134,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Repairing to Bharadwaja, he asked the Rishi about the truths of the science of Profit,--saying,--How can an unacquired object be acquired?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा शत्रुंजयो नाम सौवीरेषु महारथः।  
@@ -142,6 +164,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How again, when acquired, can it be increased?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +210,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How also, when increased, can it be protected?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यमुद्यतदण्डः स्यान्नित्यं विवृतपौरुषः ।  
@@ -223,6 +255,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And how, when protected, should it be used?--Thus questioned about the truths of the science of Profit, the regenerate Rishi said the following words fraught with excellent reason unto that ruler for explaining those truths.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दण्डं प्रशंसन्ति पण्डितास्तत्त्वदर्शिनः।  
@@ -242,6 +279,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Rishi said, 'The king should always stay with the rod of chastisement uplifted in his hand. He should always display his prowess. Himself without laches, he should mark the laches of his foes. Indeed, his eyes should ever be used for that purpose. At the sight of a king who has the rod of chastisement ever uplifted in his hand, every one is struck with fear. For this reason, the king should rule all creatures with the rod of chastisement. Men possessed of learning and knowledge of truth applaud Chastisement. Hence, of the four requisites of rule, viz., Conciliation, Gift, Disunion, and Chastisement, Chastisement is said to be the foremost. When the foundation of that which serves for a refuge is cut away, all the refugees perish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +331,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the roots of a tree are cut away, how would the branches live?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमन्त्रितं सुविक्रान्तं सुयुद्धं सुपलायितम्।  
@@ -335,6 +382,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A king possessed of wisdom should cut away the very roots of his foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सपत्नसहिते कार्ये कृत्वा सन्धिं न विश्वसेत्।  
@@ -360,6 +412,15 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He should then win over and bring under his sway the allies and partisans of that foe. When calamities overtake the king, he should without losing time, counsel wisely, display his prowess properly, fight with ability, and even retreat with wisdom. In speech only should the king exhibit his humility, but at heart he should be sharp as a razor. He should cast off lust and wrath, and speak sweetly and mildly. When the occasion comes for intercourse with an enemy, a king possessed of foresight should make peace, without reposing blind trust on him.
+
+When the business is over, he should quickly turn away from the new ally. One should conciliate a foe with sweet assurances as if he were a friend. One, however, should always stand in fear of that foe as living in a room within which there is a snake. He whose understanding is to be dominated by thee (with the aid of thine intellect) should be comforted by assurances given in the past. He who is of wicked understanding should be assured by promises of future good. The person, however, that is possessed of wisdom, should be assured by present services. The person who is desirous of achieving prosperity should join hands, swear, use sweet words, worship by bending down his head, and shed tears. One should bear one's foe on one's shoulders as long as time is unfavourable. When however, the opportunity has come, one should break him into fragments like an earthen jar on a stone. It is better, O monarch that a king should blaze up for a moment like charcoal of ebony-wood than that he should smoulder and smoke like chaff for many years. A man who has many purposes to serve should not scruple to deal with even an ungrateful person. If successful, one can enjoy happiness. If unsuccessful, one loses esteem. Therefore in accomplishing the acts of such persons, one should, without doing them completely, always keep something unfinished. A king should do what is for his good, imitating a cuckoo, a boar, the mountains of Meru, an empty chamber, an actor, and a devoted friend.
+
+The king should frequently, with heedful application, repair to the houses of his foes, and even if calamities befall them, ask them about their good. They that are idle never win affluence; nor they that are destitute of manliness and exertion; nor they that are stained by vanity; nor they that fear unpopularity; nor they that are always procrastinating.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +468,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king should act in such a way that his foe may not succeed in detecting his laches. He should, however, himself mark the laches of his foes. He should imitate the tortoise which conceals its limbs. Indeed, he should always conceal his own holes. He should think of all matters connected with finance like a crane.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अञ्जलिं शपथं सान्त्वं प्रणम्य शिरसा वदेत्।  
@@ -447,6 +513,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should put forth his prowess like a lion. He should lie in wait like a wolf and fall upon and pierce his foes like a shaft. Drink, dice, women, hunting, and music,--these he should enjoy judiciously. Addiction to these is productive of evil.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तमपि राजेन्द्र तिन्दुकालातवज्ज्वलेत् ।  
@@ -472,6 +543,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He should make bows with bamboos, etc.; he should sleep cautiously like the deer; he should be blind when it is necessary that he should be so, or he should even be deaf when it is necessary to be deaf.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +614,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king possessed of wisdom should put forth his prowess, regardful of time and place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थायोत्थाय गच्छेत नित्ययुक्तो रिपोर्गृहान्।  
@@ -577,6 +658,13 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If these are not favourable, prowess becomes futile. Marking timeliness and untimeliness reflecting upon his own strength and weakness, and improving his own strength by comparing it with that of the enemy, the king should address himself to action.
+
+That king who does not crush a foe reduced to subjection by military force, provides for his own death like the crab when she conceives. A tree with beautiful blossoms may be lacking in strength. A tree carrying fruits may be difficult of climbing; and sometimes trees with unripe fruits look like trees with ripe fruits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +763,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing all these facts a king should not allow himself to be depressed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देशकालौ समासाद्य विक्रमेत विचक्षणः।  
@@ -715,6 +808,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If he conducts himself in such a way, then he would succeed in upholding himself against all foes. The king should first strengthen the hopes (of those that approach him as suitors). He should then put obstacles in the way of the fulfilment of those hopes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डेनोपनतं शत्रुं यो राजा न नियच्छति।  
@@ -746,6 +844,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should say that those obstacles are merely due to occasion. He should next represent that those occasions are really the results of grave causes. As long as the cause of fear does not actually come, the king should make all his arrangements like a person inspired with fear. When, however, the cause of fear comes upon him, he should smite fearlessly. No man can reap good without incurring danger. If, again, he succeeds in preserving his life amid danger, he is sure to earn great benefits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुपुष्पितः स्यादफलः फलवान् स्याद्‌ दुरारुहः।  
@@ -765,6 +868,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A king should ascertain all future dangers; when they are present, he should conquer them; and lest they grow again, he should, even after conquering them, think them to be unconquered.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -812,6 +920,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The abandonment of present happiness and the pursuit of that which is future, is never the policy of a person possessed Of intelligence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न संशयमनारुह्य नरो भद्राणि पश्यति।  
@@ -857,6 +970,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king who having made peace with a foe sleeps happily in truthfulness is like a man who sleeping on the top of a tree awakes after a fall.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्युपस्थितकालस्य सुखस्य परिवर्जनम् ।  
@@ -897,6 +1015,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When one falls into distress, one should raise one's self by all means in one's power, mild or stern; and after such rise, when competent, one should practise righteousness. The king should always honour the foes of his foes. He should take his own spies as agents employed by his foes. The king should see that his own spies are not recognised by his foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा येन तेनैव मृदुना दारुणेन च।  
@@ -916,6 +1039,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He should make spies of atheists and ascetics and send them to the territories of his enemies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -943,6 +1071,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sinful thieves, who offend against the laws of righteousness and who are thorns in the side of every person, enter gardens and places of amusement and houses set up for giving drinking water to thirsty travellers and public inns and drinking spots and houses of ill fame and holy places and public assemblies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चारस्त्वविदितः कार्य आत्मनोऽथ परस्य च।  
@@ -962,6 +1095,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These should be recognised and arrested and put down. The king should not trust the person that does not deserve to be trusted nor should he trust too much the person that is deserving of trust. Danger springs from trust. Trust should never be placed without previous examination.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1003,6 +1141,13 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having by plausible reasons inspired confidence in the enemy, the king should smite him when he makes a false step. The king should fear him, from whom there is no fear; he should also always fear them that should be feared. Fear that arises from an unfeared one may lead to total extermination.
+
+By attention (to the acquisition of religious merit), by taciturnity, by the reddish garb of ascetics, and wearing matted locks and skins, one should inspire confidence in one's foe, and then (when the opportunity comes) one should jump upon him like the wolf. A king desirous of prosperity should not scruple to slay son or brother or father or friend, if any of these seek to thwart his objects.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न विश्वसेदविश्वस्ते विश्वस्ते नातिविश्वसेत्।  
@@ -1023,6 +1168,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The very preceptor, if he happens to be arrogant, ignorant of what should be done and, what should not, and a treader of unrighteous paths, deserves to be restrained by chastisement. Even as certain insects of sharp stings cut off all flowers and fruits of the trees on which they sit, the king should, after having inspired confidence in his foe by honours and salutations and gifts, turn against him and shear him of everything. Without piercing the very vitals of others, without accomplishing many stern deeds, without slaughtering living creatures after the manner of the fisherman, one cannot acquire great prosperity. There is no separate species of creatures called foes or friends. Persons become friends or foes according to the force of circumstances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वासयित्वा तु परं तत्त्वभूतेन हेतुना।  
@@ -1042,6 +1192,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king should never allow his foe to escape even if the foe should indulge piteous lamentations.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1083,6 +1238,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should never be moved by these; on the other hand, it is his duty to destroy the person that has done him an injury.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रो वा यदि वा भ्राता पिता वा यदि वा सुहृत्।  
@@ -1123,6 +1283,13 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A king desirous of prosperity should take care to attach to himself as many men as he can, and to do them good.
+
+In behaving towards his subjects he should always be free from malice. He should also, with great care, punish and check the wicked and disaffected. When he intends to take wealth, he should say what is agreeable. Having taken wealth, he should say similar things. Having struck off one's head with his sword, he should grieve and shed tears. A king desirous of prosperity should draw others unto himself by means of sweet words, honours, and gifts. Even thus should he bind men unto his service. The king should never engage in fruitless disputes. He should never cross a river with the aid only of his two arms. To eat cow-horns is fruitless and never invigorating.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्युत्थानाभिवादाभ्यां सम्प्रदानेन केनचित् ।  
@@ -1153,6 +1320,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By, eating them one's teeth are broken while the taste is not gratified.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1204,6 +1376,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The triple aggregate has three disadvantages with three Inseparable adjuncts. Carefully considering those adjuncts, the disadvantages should be avoided.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1265,6 +1442,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The unpaid balance of a debt, the unquenched remnant of a fire, and the unslain remnant of foes, repeatedly grow and increase. Therefore, all those should be completely extinguished and exterminated. Debt, which always grows, is certain to remain unless wholly extinguished. The same is the cause with defeated foes and neglected maladies. These always produce great feat. (One should, therefore, always eradicate them).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमन्त्रयीत सान्त्वेन सम्मानेन तितिक्षया।  
@@ -1285,6 +1467,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Every act should be done thoroughly One should be always heedful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1311,6 +1498,13 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such a minute thing as a thorn, if extracted badly, leads to obstinate gangrene.
+
+By slaughtering its population, by tearing up its roads and otherwise injuring them, and by burning and pulling down its houses, a king should destroy a hostile kingdom. A kings should be far-sighted like the vulture, motionless like a crane, vigilant like a dog, valiant like a lion, fearful like a crow, and penetrate the territories of his foes like a snake with ease and without anxiety.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1342,6 +1536,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A king should win over a hero by joining his palms, a coward by inspiring him with fear, and a covetous man by gifts of wealth while with an equal he should wage war.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1389,6 +1588,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should be mindful of producing disunion among the leaders of sects and of conciliating those that are dear to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासम्यक् कृतकारी स्यादप्रमत्तः सदा भवेत्।  
@@ -1428,6 +1632,13 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He should protect his ministers from disunion and destructions. If the king becomes mild, the people disregard him. If he becomes stern, the people feel it as an affliction. The rule is that he should be stern when the occasion requires sternness, and mild when the occasion requires mildness. By mildness should the mild be cut. By mildness one may destroy that which is fierce. There is nothing that mildness cannot effect. For this reason, mildness is said to be sharper than fierceness. That king who becomes mild when the occasion requires mildness and who becomes stern when sternness is required, succeeds in accomplishing all his objects, and in putting down his foes.
+
+Having incurred the animosity of a person possessed of knowledge and wisdom, one should not draw comfort from the conviction that one is at a distance (from one's foe).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1480,6 +1691,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Far-reaching are the arms of an intelligent man by which he injures when injured.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रेणीमूख्योपजापेषु वल्लभानुनयेषु च ।  
@@ -1511,6 +1727,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That should not be sought to be crossed which is really uncrossable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृदुरित्यवजानन्ति तीक्ष्ण इत्युद्विजन्ति च।  
@@ -1530,6 +1751,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That should not be snatched from the foe which the foe would be able to recover.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1577,6 +1803,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should not seek to dig at all if by digging one would not succeed in getting at the root of the thing for which one digs. One should never strike him whose head one would not cut off. A king should not always act in this way.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पण्डितेन विरुद्धः सन् दूरस्थोऽस्मीति नाश्वसेत्।  
@@ -1623,6 +1854,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This course of conduct that I have laid down should be pursued only in seasons of distress. Inspired by the motive of doing thee good I have said this for instructing thee as to how thou shouldst bear thyself when assailed by foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतीदमुक्तं वृजिनाभिसंहितं  
@@ -1651,6 +1887,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ऐसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'The ruler of the kingdom of the Sauviras, hearing these words spoken by that Brahmana inspired with the desire of doing him good, obeyed those instructions cheerfully and obtained with his kinsmen and friends blazing prosperity.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

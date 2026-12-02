@@ -40,6 +40,11 @@ title = "38 कच्चिन्नोभयविभ्रष्टश्छ�
 
 6.37 - 6.39 Arjuna said What way does he go, who has embarked on Yoga endowed with faith, but who by inadeacy of exertion in practice, does not gain success in Yoga and has his mind wandering from Yoga; Does he not perish like a small piece of cloud torn from a large mass of cloud - perish without reaching another large mass of cloud; Now does he not fall away from both (sides); He has no support and is confused on the path leading to the Brahman. He is without any support in the sense that Karma or rituals which constitutes the means of heaven etc., does not give support for a person who is devoid of attachment to fruits; for Karma is the means for generating its own fruits. He is also confused in the path leading to the Brahman on which he has just begun to traverse; He has lost his way. Does he then get lost by falling down from both sides, these being attainment of heaven on the one hand and liberation on the other. Does he not thus perish; You should remove this doubt altogether from my mind; for there is no other remover of this doubt than You, who always perceive directly all matters simultaneously.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Is he, cut off from both (ends), lost, like a divided cloud, unfixed (apratiṣṭho), and unenlightened in the Path of Brahma?
+</details>
 </details>
 
 </div>
@@ -145,6 +150,7 @@ scattered cloud; Or is it that he does not;
 अनर्थप्राप्तिशङ्कायास्तत्रैव संभवात्।
 </details>
 
+
 <details><summary>रामरायः - ३८</summary>
 
 कच्चिदिति। हे महाबाहो! पूर्वश्लोकोक्तो योगी अप्रतिष्ठः, ब्रह्मणः पथि विमूढःसन् , अत एव उभयभ्रष्टःसन् , छिन्नाभ्रमिव न नश्यति कच्चित्? संन्यासस्वीकारात् कर्ममार्गभ्रंशः, योगस्यासमाप्तत्वाद् योगमार्गाद् भ्रंश इत्युभयभ्रंशवान् उभयभ्रष्टः। छिन्नाभ्रं वायुना विशकलितो मेघः। तद्धि निराश्रयं गगन एव नश्यति, न तु पर्वतादिकं स्वस्थानं प्राप्नोति, नापि समुद्रं गम्यस्थानम् , किन्तु मध्य एव नश्यति, अत उभयभ्रष्टमेव तत्। स्वस्थानत्यागाद् गन्तव्यस्थानाप्राप्तेश्च; तद्वदयमपीति भावः। 
@@ -154,6 +160,26 @@ scattered cloud; Or is it that he does not;
 यत्तु रामानुजः— यथावस्थितं स्वर्गादिसाधनभूतं कर्म फलाभिसन्धिरहितस्यास्य पुरुषस्य स्वफलसाधनत्वेन प्रतिष्ठा न भवतीत्यप्रतिष्ठः। प्रक्रान्ते ब्रह्मणः पथि विमूढः तस्मात् पथः प्रच्युतः, अत उभयभ्रष्ट इति, तत्तुच्छम् ; स्वर्गादिसाधनभूतस्यापि फलाभिसन्धिरहितस्यानुष्ठितस्य कर्मणः चित्तशुद्धिदुरितक्षयादिरूपमहाफलसत्त्वात् , ईश्वरार्थमनुष्ठितस्यापि कर्मणो महाफलसत्त्वात् , स्वर्गाद्यसाधननित्यकर्मफलसत्त्वाच्च न गृहस्थस्य योगमार्गाश्रयणमात्रेण कर्मपथभ्रंशः। तस्मान्न गृहस्थं प्रत्युभयभ्रष्टप्रश्नोपपत्तिः। प्रतिपादितं चैतदध्यायारम्भ एव श्रीमच्छङ्करभगवत्पादाचार्यैः॥३८॥
 
 [[३५१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having failed in both, does he not perish like a riven cloud, supportless, O mighty-armed, and perplexed in the path to Brahman ?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ऽसंन्यासाद्ब्रह्मणः स्थानम्ऽ इति संन्यासस्य ब्राह्मस्थानं फलं स्मर्यते तद्विद्वत्संन्यासस्य वा विविदिषासंन्यासस्य वा उताऽपत्संन्यासस्य वा । नाद्यः । ऽन तस्य प्राणा उत्क्रामन्तिऽ इति विदुषः प्राणोत्क्रमणाभावश्रवणात्तत्कर्तृकसंन्यासफलत्वानुपपत्तेः । न द्वितीयः । विविदिषासंन्यासस्य श्रवणाद्यर्थसिद्धयेकफलत्वात्पुनः फलान्तरकल्पनायोगात्पारिशेष्यादापत्संन्यासस्यैव ब्रह्मलोकः फलमित्यवसीयते । तथैव स्मर्यतेऽआपद्यपि च कुर्वीत संन्यासं ब्राह्मणोत्तमः । यदनुष्ठानमात्रेण प्रयाति ब्रह्मणः पदम् ॥ ऽ इत्यतः ऽसंन्यासाद्ब्रह्मणः स्थानम्ऽ इत्यादिस्मृतिवाक्यानामापत्संन्यासविषयत्वेन सार्थकत्वान्न कदाचिदप्यनुपपत्तिः । नन्वापदि संन्यस्यापि पुनर्जीवित्वा विवेकी श्रवणादिना ज्ञानं संपाद्य मुक्तो भवति कथमापत्संन्यासस्य ब्रह्मलोकैकफलत्वमिति चेदुच्यते । जन्मान्तरे मोक्षेच्छया संन्यस्य श्रवणं कृतवतस्तस्य प्रतिबन्धवशाज्ज्ञानानुत्पत्तौ पुनरत्रापि जन्मन्याप्त्युपदेशेन पूर्वसंस्कारवशात्संन्यस्य श्रुत्वा मत्वा च ज्ञानं प्राप्य मुक्तो भवति । इममेवार्थं श्रीभगवानपि वक्ष्यति ऽशुचीनां श्रीमतां गेहे योगभ्रष्टोऽभिजायतेऽ इत्यादिना । ततो न कश्चिदत्र विरोधः । नन्वप्राप्तयोगसंसिद्धेरपि योगिनो यतेः संन्यासस्य श्रवणाद्युपक्षीणत्वेपि ऽभिक्षाटनं जपः शौचं स्नानं ध्यानं सुरार्चनम् । कर्तव्यानि षडेतानि यतीनां नृपदण्डवत् । स्वशाखोपनिषद्गीताम्ऽ इत्यादिस्मृत्युक्तमन्त्रजपस्तोत्रसुरार्चनादिपुण्यकर्मणः स्वर्गादिहेतोः संभवादस्त्येव तत्प्राप्यपुण्यलोक इतिचेन्न ।
+
+स्तोत्रमन्त्रजपादेर्भेदप्रत्ययघटितत्वेन विपरीतभावहेतुत्वात् ब्रह्मविद्विषयत्वानुपपत्तेः । ऽनैतादृशं ब्राह्मणस्यास्ति वित्तंऽ ऽउपरमः क्रियाभ्यःऽ ऽनैव धर्मी न चाधर्मी तूष्णीं किंचिदचिन्तयेत्ऽ इति योगिनो यतेः सर्वकर्मोपरमस्मरणात् । ध्यानयोगपरो नित्यमित्यत्र निदिध्यासोः क्रियान्तरानवकाशार्थं नित्यपदमिति श्रीभाष्यकृद्भिर्व्याख्यातत्त्वाच्च । निरन्तरयोगनिष्ठापरस्य यतेर्मन्त्रजपादिपुण्यकर्मानुष्ठानानुपपत्तौ तत्फलभूतपुण्यलोकगतिर्न संभवत्येव । अतएवार्जुनः पृच्छति कां गतिं कृष्ण गच्छतीति ।
+
+किंच कच्चिदिति । ब्रह्मणः पथि ब्रह्ममार्गे योगनिष्ठायां विमूढः विशिष्य मूढो विमूढः प्रतिबन्धककर्मदोषेण विपरीतभावं प्राप्तः । समाधिनिष्ठाप्रच्युत इत्यर्थः । तत एवाप्रतिष्ठः प्रतितिष्ठत्यनयेति प्रतिष्ठा आधारस्तद्रहितोऽप्रतिष्ठः ज्ञानकर्मान्यतरालम्बन रहितो यतिः स्वयमुभयविभ्रष्टः योगनिष्ठाप्रच्युतत्वाज्ज्ञानफलभ्रष्टः सर्वकर्मसंन्यासात्कर्मफलभ्रष्टश्चैवमुभयविधगतिशून्यः सन् छिन्नाभ्रमिव प्राग्गच्छन्मेघमण्डलसंबन्धरहितं पश्चादागच्छन्मेघमण्डलसंबन्धरहितं च यन्मध्यवर्ति स्वल्पमभ्रं तद्वायुना छिन्नं सद्यथान्तराले नश्यति स्वरूपनाशं प्राप्नोति, तथायमपि नश्यति कच्चित् । तद्वत्स्वरूपनाशं प्राप्नोति वा किमित्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कच्चिदिति । हे महाबाहो ! योगाभ्यासव्याजेन समस्तकर्मणां संन्यस्तत्वात् न पुनरनुष्ठानाच्च तत्फलस्वर्गादिदुर्लभत्वाद्योगफलानिष्पत्त्या मोक्षस्यापि तथात्वादुभयभ्रष्टो योगी ब्रह्मप्रापकज्ञानमार्गे ब्रह्मणः पथि स्वाविद्याऽऽवृतदृष्टित्वेन विमूढो भूत्वा वायुना तिलशः शकलीकृतत्वेन च्छिन्नाभ्रमिव नश्यति कच्चित् । कच्चिच्छब्दः किंशब्दार्थः । नश्यति किं न वेति प्रश्नार्थः ।  
+मद्गतसंशयच्छेत्ता त्वदन्यो नास्तीत्याह—
 </details>
 </details>
 
@@ -171,6 +197,11 @@ scattered cloud; Or is it that he does not;
 
 ॥6.37 6.39॥ अचतुर्थाश्रमीति प्रतीतिनिरासायाह **अयतिरि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Does he, (fallen from) losing both, with nothing to stand upon, ignorant of the path leading to Brahman—does he like a cloud rent by the wind go to destruction, or does he not, O Mighty-armed?
+</details>
 </details>
 
 </div>
@@ -180,14 +211,18 @@ scattered cloud; Or is it that he does not;
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥6.37 6.39॥ अयतः इत्यादि नह्युपपद्यते इत्यन्तम्। प्राप्ताद्योगात् यदि ( N यस्य instead यदि) चलितेऽपि चित्ते श्रद्धा न हीयते। विनष्टश्रद्धौ हि सिद्धयोगोऽपि सर्वं निष्फलं कुरुते। उक्तं हि यदा प्राप्यापि विज्ञानं दूषितं चित्तविभ्रमात्।  
-  
-तदैव ( तदैवम्) ध्वंसते शीघ्र तूलराशिवानलात्॥ योगस्य सम्यक् सिद्धौ अजातायां किं लोकान्निष्क्रान्तः सम्यक् च ब्रह्मणि न निलीन +++(K न लीन इति)+++ इति नश्येत् अथवा ब्रह्मणि अप्रतिष्ठितत्वात् विनश्यति परलोकबाधाय इति प्रश्नः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.38 See Comment under 6.39
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कच्चिन्नोभयविभ्रंशाच्छिन्नाभ्रमिव नश्यति ।  
+अप्रतिष्ठो महाबाहो विनाशं वाधिगच्छति ॥ ४० ॥
 </details>
 </details>
 
@@ -271,6 +306,16 @@ supportless, O mighty-armed (Krishna), deluded on the path of Brahman;
 supportless; महाबाहो O mightyarmed; विमूढः deluded; ब्रह्मणः of Brahman;
 पथि in the path.Commentary Both the path of Karma or the path of ritualistic activity in accordance with the Karma Kanda of the Vedas on the one hand and the path of Yoga on the other.Path of Brahman the path by which Brahman can be reached or the way that leads to Brahman.The Yoga taught by the Lord here demands onepointed devotion to its practice. The aspirant turns away from the world and spurns heaven; too.
 Some people held that if he failed to attain the goal; he would have lost everything for nothing. Hence the estion.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Does he not, O mighty-armed one, fallen from both and without any support perish like a detached cloud, being deluded in the path of Brahman?
+</details>
+
+<details><summary>Telang</summary>
+
+Does he, fallen from both (paths), go to ruin like a broken cloud, being, O you of mighty arms! without support, and deluded on the path (leading) to the Brahman?
 </details>
 </details>
 

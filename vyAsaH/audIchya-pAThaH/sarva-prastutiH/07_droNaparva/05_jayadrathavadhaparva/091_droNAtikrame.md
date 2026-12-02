@@ -29,6 +29,11 @@ title_full = "091 अर्जुन और द्रोणाचार्यक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Slaying the force of Duhsasana, the mighty car-warrior, Savyasachin, desirous of getting at the ruler of the Sindhus, proceeded against the division of Drona, Having approached Drona who was stationed at the entrance of the array, Partha, at Krishna's request joined his hands and said these words unto Drona: 'Wish me well, O Brahmana, and bless me, saying Swasti!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनबलं हत्वा सव्यसाची महारथः।  
@@ -74,6 +79,11 @@ _संजय कहते हैं—_ राजन्! दुःशासन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through thy grace, I wish to penetrate into this impenetrable array. Thou art to me even as my sire, or even as king Yudhishthira the just, or even as Krishna!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिवेन ध्याहि मां ब्रह्मन् स्वस्ति चैव वदस्व मे।  
@@ -93,6 +103,11 @@ _संजय कहते हैं—_ राजन्! दुःशासन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I tell thee this truly. O sire, O sinless one!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +129,11 @@ _संजय कहते हैं—_ राजन्! दुःशासन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even as Aswatthaman deserves to be protected by thee, I also deserve to be protected by thee, O foremost of regenerate ones!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थामा यथा तात रक्षणीयस्त्वयानघ।  
@@ -133,6 +153,11 @@ _संजय कहते हैं—_ राजन्! दुःशासन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through thy grace, O foremost of men, I desire to stay the ruler of the Sindhu in battle. O lord, see that my vow is accomplished.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +184,11 @@ _संजय कहते हैं—_ राजन्! दुःशासन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Thus addressed by him, the preceptor, smiling, replied unto him, saying, 'O Vibhatsu, without vanquishing me, thou shalt not be able to vanquish Jayadratha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तदाचार्यः प्रत्युवाच स्मयन्निव ।  
@@ -178,6 +208,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Telling him this much, Drona, with a smile covered him with showers of sharp arrows, as also his car and steeds and standard and charioteer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +234,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, Arjuna baffling Drona's arrowy showers with his own arrows, rushed against Drona, shooting mightier and More awful shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनः शरव्रातान् द्रोणस्यावार्य सायकैः।  
@@ -218,6 +258,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Observant of Kshatriya duties, Arjuna then pierced Drona in that battle with nine arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +312,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cutting the shafts of Arjuna by his own shafts, Drona then pierced both Krishna and Arjuna with many shafts that resembled poison or fire, Then, while Arjuna was thinking of cutting of Drona's bow with his arrows, the latter, endued with great valour, fearlessly and quickly cut off, with shafts the bow-string of the illustrious Phalguna. And he also pierced Phalguna's steeds and standard and charioteer. And the heroic Drona covered Phalguna himself with many arrows, smiling the while.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयेष पाण्डवस्तस्य बाणैश्छेत्तुं शरासनम्।  
@@ -290,6 +340,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meantime, stringing his large bow anew, Partha, that foremost of all persons conversant with arms, getting the better of his preceptor, quickly shot six hundred arrows as if he had taken and shot only one arrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +408,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And once more he shot seven hundred other arrows, and then a thousand arrows incapable of being resisted, and ten thousand other arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसूताश्वध्वजाः पेतुः संछिन्नायुधजीविताः ।  
@@ -398,6 +458,13 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All these slew many warriors of Drona's array.
+
+Deeply pierced with those weapons by the mighty and accomplished Partha, acquainted with all modes of warfare, many men and steeds and elephants fell down deprived of life. And car-warriors, afflicted by those shafts, fell down from their foremost of cars, deprived of horses and standards and destitute of weapons and life. And elephants fell down like summits of hills, or masses of clouds, or large houses, loosened, dispersed, or burnt down by the thunder, or by the wind, or fire. Struck with Arjuna's shafts, thousands of steeds fell down like swans on the breast of Himavat, struck down by the force of watery current.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पेतुरश्वसहस्राणि प्रहतान्यर्जुनेषुभिः ।  
@@ -423,6 +490,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the Sun, that rises at the end of the Yuga, drying up with his rays, vast quantities of water, the son of Pandu, by his showers of weapons and arrows, slew a vast number of car-warriors and steeds and elephants and foot-soldiers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +524,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then like the clouds covering the sun, the Drona-cloud, with its arrowy showers, covered the Pandava-sun, whose rays in the shape of thick showers of arrows were scorching in the battle the foremost ones among the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पाण्डवादित्यशरांशुजालं  
@@ -473,6 +550,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then the preceptor struck Dhananjaya at the breast with a long shaft shot with great force and capable of drinking the life-blood of every foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +596,13 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Arjuna, deprived of strength, shook in all his limbs, like a hill during an earthquake. Soon, however, regaining for fortitude, Vibhatsu pierced Drona with many winged arrows. Then Drona struck Vasudeva with five arrows.
+
+And he struck Arjuna with three and seventy arrows, and his standard with three.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणस्तु पञ्चभिर्बाणैर्वासुदेवमताडयत् ।  
@@ -533,6 +622,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O king, the valorous Drona getting the better of his disciple, within the twinkling of an eye made Arjuna invisible by means of his arrowy showers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +648,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We then beheld the shafts of Bharadwaja's son falling in continuous lines, and his bow also was seen to present the wonderful aspect of being incessantly drawn to a circle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसक्तान् पततोऽद्राक्ष्म भारद्वाजस्य सायकान्।  
@@ -573,6 +672,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those shafts, countless in number, and winged with the Kanka feathers, shot by Drona in that battle, incessantly fell, O king, on Dhananjaya and Vasudeva. Beholding then that battle between Drona and the son of Pandu, Vasudeva of great intelligence began to reflect upon the accomplishment of the (important) task.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +724,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Vasudeva, addressing Dhananjaya, said these words: 'O Partha, O thou of mighty arms, we should not waste time. We must go on, avoiding Drona, for a more important task awaits us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीद् वासुदेवो धनंजयमिदं वचः।  
@@ -647,6 +756,13 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In reply Partha said unto Krishna, O Kesava, as thou pleasest! Then keeping the mighty-armed Drona to their right, Arjuna proceeded onwards. Turning his face round, Vibhatsu proceeded, shooting his shafts. Then Drona, addressing Arjuna, said, Whither dost thou proceed, O son of Pandu! Is it not true that thou ceasest not (to fight) till thou hast vanquished thy foe?'
+
+"Arjuna answered, 'Thou art my preceptor and not my foe. I am thy disciple and, therefore, like to thy son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -702,6 +818,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nor is there the man in the whole world who can vanquish thee in battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुर्भवान् न मे शत्रुः शिष्यः पुत्रसमोऽस्मि ते।  
@@ -734,6 +855,11 @@ _अर्जुन बोले—_ ब्रह्मन्! आप मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Saying these words, the mighty-armed Vibhatsu, desirous of slaying Jayadratha, quickly proceeded against the (Kaurava) troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवाणो बीभत्सुर्जयद्रथवधोत्सुकः ।  
@@ -754,6 +880,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहते
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while he penetrated into thy army, those high-souled princes of Panchala, viz., Yudhamanyu, and Uttamaujas, followed him as the protector of his wheels.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चक्ररक्षौ पाञ्चाल्यौ युधामन्यूत्तमौजसौ।  
@@ -773,6 +904,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहते
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O King, Jaya, and Kritavarman of the Satwata race, and the ruler of the Kamvojas, and Srutayus, began to oppose the progress of Dhananjaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -797,6 +933,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहते
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And these had ten thousand car-warriors for their followers. The Abhishahas, the Surasenas, the Sivis, the Vasatis, the Mavellakas, the Lilithyas, the Kaikeyas, the Madrakas, the Narayana Gopalas, and the various tribes of the Kamvojas who had before been vanquished by Karna, all of whom were regarded as very brave, placing Bharadwaja's son at their head, and becoming regardless of their lives, rushed towards Arjuna, for resisting that angry hero, burning with grief on account of the death of his son, that warrior resembling all-destroying Death himself, clad in mail, conversant with all modes of warfare, prepared to throw away his life in thick of battle,--that mighty bowman of great prowess, that tiger among men,--who resembled an infuriate leader of elephantine herd, and who seemed ready to devour the whole hostile army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -846,6 +987,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहते
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The battle then that commenced was exceedingly fierce and made the hair stand on end, between all those combatants on the one side and Arjuna on the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते युद्धं तुमुलं लोमहर्षणम्।  
@@ -865,6 +1011,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहते
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all of them, uniting together, began to resist that bull among men, advancing for the slaughter of Jayadratha, like medicines resisting a raging disease.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

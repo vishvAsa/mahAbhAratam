@@ -57,6 +57,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Then, O bull among the Bharatas, that mighty bowman, Karna, surrounded by a large army, besieged the beautiful city of Drupada. And he, after a hard conflict, brought the hero under subjection, and, O best of monarchs, made Drupada contribute silver and gold and gems, and also pay tribute. And, O foremost of kings, having subdued him, (Karna) brought under subjection those princes that were under him (Drupada) and made them pay tribute.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धेन महता चैनं चक्रे वीरं वशानुगम्।  
@@ -91,6 +96,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then going to the north, he subdued the sovereigns (of that quarter) and having effected the defeat of Bhagadatta, Radha's son ascended that mighty mountain Himavat, all along fighting his foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोत्तरां दिशं गत्वा वशे चक्रे नराधिपान् ॥ ४ ॥  
@@ -124,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And ranging all sides, he conquered and brought under subjection all the kings inhabiting the Himavat, and made them pay dues.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेपालविषये ये च राजानस्तानवाजयत्।  
@@ -145,6 +160,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then descending from the mountain and rushing to the east, he reduced the Angas, and the Bangas, and the Kalingas, and the Mandikas, and the Magadhas. the Karkakhandas; and also included with them the Avasiras, Yodhyas, and the Ahikshatras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +204,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having (thus) conquered the eastern quarter Karna then presented himself before Batsa-bhumi. And having taken Batsa-bhumi, he reduced Kevali, and Mrittikavati, and Mohana and Patrana, and Tripura, and Kosala,--and compelled all these to pay tribute.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वत्सभूमिं विनिर्जित्य केवलां मृत्तिकावतीम्।  
@@ -211,6 +236,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then going to the south, Karna vanquished the mighty charioteers (of that quarter) and in Dakshinatya, the Suta's son entered into conflict with Rukmi. After having fought dreadfully, Rukmi spake to the Suta's son saying, 'O foremost of monarchs, I have been pleased with thy might and prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +296,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall not do thee wrong: I have only fulfilled the vow of a Kshatriya. Gladly will I give thee as many gold coins as thou desirest.' Having met with Rukmi, Karna, repaired to Pandya and the mountain, Sri.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीत्या चाहं प्रयच्छामि हिरण्यं यावदिच्छसि।  
@@ -298,6 +333,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And by fighting, he made Karala, king Nila, Venudari's son, and other best of kings living in the southern direction pay tribute.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स केरलं रणे चैव नीलं चापि महीपतिम्।  
@@ -325,6 +365,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then going to Sisupala's son, the son of the Suta defeated him and that highly powerful one also brought under his sway all the neighbouring rulers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैशुपालिं ततो गत्वा विजिग्ये सूतनन्दनः ॥ १६ ॥  
@@ -350,6 +395,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, having subjugated the Avantis and concluded peace with them, and having met with the Vrishnis, he conquered the west.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +427,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, having come to the quarter of Varuna, he made all the Yavana and Varvara kings pay tribute.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +461,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, having conquered the entire earth--east, west, north and south--that hero without any aid brought under subjection all the nations of the Mlechchhas, the mountaineers, the Bhadras, the Rohitakas, the Agneyas and the Malavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +499,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, having conquered the mighty charioteers, headed by the Nagnajitas, the Suta's son brought the Sasakas and the Yavanas under his sway. Having thus conquered and brought under his subjection the world, the mighty charioteer and tiger among men came (back) to Hastinapura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नग्नजित्प्रमुखांश्चैव गणान् जित्वा महारथान् ॥ २१ ॥  
@@ -469,6 +534,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That lord of men, Dhritarashtra's son, accompanied by his father and brothers and friends, came to that mighty bowman, who had arrived, and duly paid homage unto Karna crowned with martial merit. And the king proclaimed his feats, saying, 'What I have not received from either Bhishma, or Drona, or Kripa, or Vahlika, I have received from thee. May good betide thee! What need of speaking at length! Hear my words, O Karna! In thee, O chief of men, I have my refuge. O mighty-armed one. O tiger among men, without doubt all the Pandavas and the other kings crowned with prosperity, come not to a sixteenth part of thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +638,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, O mighty bowman, O Karna, see Dhritarashtra, and the illustrious Gandhari, as the bearer of the thunderbolt did Aditi.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् धृतराष्ट्रं तं गान्धारीं च यशस्विनीम्।  
@@ -587,6 +662,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then, O king, there arose in the city of Hastinapura a clamour, and sounds of Oh! and Alas! and, O lord of men, some of the kings praised him (Karna), while others censured him, while others, again, remained silent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -613,6 +693,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having thus, O foremost of monarchs, in a short time conquered this earth furnished with mountains and forests and skies, and with oceans, and fields, and filled with high and low tracts, and cities, and replete also with islands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिदेनं प्रशंसन्ति निन्दन्ति स्म तथापरे।  
@@ -636,6 +721,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lord of earth, and brought the monarchs under subjection,--and having gained imperishable wealth, the Suta's son appeared before the king. Then, O represser of foes, entering into the interior of the palace that hero saw Dhritarashtra with Gandhari, O tiger among men, that one conversant with morality took hold of his feet even like a son. And Dhritarashtra embraced him affectionately, and then dismissed him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -691,6 +781,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ever since that time, O monarch, O Bharata, king Duryodhana and Sakuni, the son of Suvala, thought that Pritha's sons had already been defeated in battle by Karna."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

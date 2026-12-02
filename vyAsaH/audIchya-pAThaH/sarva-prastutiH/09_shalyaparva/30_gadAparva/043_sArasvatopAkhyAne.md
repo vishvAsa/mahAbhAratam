@@ -29,6 +29,11 @@ title_full = "043 ऋषियोंके प्रयत्नसे सरस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Cursed by the intelligent Vishvamitra in anger, Sarasvati, in that auspicious and best of tirthas, flowed, bearing blood in her current.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा शप्ता तेन क्रुद्धेन विश्वामित्रेण धीमता।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O king, many Rakshasas came, O Bharata, and lived happily there, drinking the blood that flowed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाजग्मुस्ततो राजन् राक्षसास्तत्र भारत।  
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Exceedingly gratified with that blood, cheerfully and without anxiety of any kind, they danced and laughed there like persons that have (by merit) attained to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After some time had passed away, some Rishis, possessed of wealth of asceticism, came to the Sarasvati, O king, on a sojourn to her tirthas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यचित् त्वथ कालस्य ऋषयः सुतपोधनाः।  
@@ -114,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those foremost of Munis, having bathed in all the tirthas and obtained great happiness, became desirous of acquiring more merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +168,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those learned persons at last came, O king, to that tirtha where the Sarasvati ran a bloody current.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथागम्य महाभागास्तत् तीर्थं दारुणं तदा ॥ ६ ॥  
@@ -171,6 +201,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those highly blessed ones, arriving at that frightful tirtha, saw the water of the Sarasvati mixed with blood and that innumerable Rakshasas, O monarch, were drinking it. Beholding those Rakshasas, O king, those ascetics of rigid vows made great endeavours for rescuing the Sarasvati from that plight. Those blessed ones of high vows, arrived there, invoked that foremost of rivers and said these words unto her, 'Tell us the reason, O auspicious lady, why this lake in thee hath been afflicted with such distress Hearing it, we shall endeavour (to restore it to its proper condition).' Thus questioned, Sarasvati, trembling as she spoke, informed them of everything that had occurred.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +298,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing her afflicted with woe, those ascetics said, 'We have heard the reason. We have heard of thy curse, O sinless lady! All of us shall exert ourselves!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारणं श्रुतमस्माभिः शापश्चैव श्रुतोऽनघे।  
@@ -282,6 +322,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words unto that foremost of rivers, they then consulted with one another thus, 'All of us shall emancipate Sarasvati from her curse.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +349,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all those Brahmanas, O king, worshipping Mahadeva, that lord of the universe and protector of all creatures, with penance and vows and fasts and diverse kinds of abstinences and painful observances, emancipated that foremost of rivers, the divine Sarasvati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +406,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the water of Sarasvati purified by those Munis, the Rakshasas (that had taken up their abode there), afflicted with hunger, sought the protection of those Munis themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मुक्ता च सरिच्छ्रेष्ठा विबभौ सा यथा पुरा।  
@@ -383,6 +438,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Afflicted with hunger, the Rakshasas, with joined hands, repeatedly said unto those ascetics filled with compassion, these words, 'All of us are hungry! We have swerved from eternal virtue! That we are sinful in behaviour is not of our free will!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +474,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through the absence of your, grace and through our own evil acts, as also through the sexual sins of our women, our demerits increase and we have become Brahma-Rakshasas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च नः कामकारोऽयं यद् वयं पापकारिणः।  
@@ -441,6 +506,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So amongst Vaisyas and Sudras, and Kshatriyas, those that hate and injure Brahmanas became Rakshasas. Ye best of Brahmanas, make arrangements then for our relief! Ye are competent to relieve all the worlds!' Hearing these words of theirs, those ascetics praised the great river.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,6 +540,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For the rescue of those Rakshasas, with rapt minds those ascetics said, 'The food over which one sneezed, that in which there are worms and insects, that which may be mixed with any leavings of dishes, that which is mixed with hair, that which is mixed with tears, that which is trodden upon shall form the portion of these Rakshasas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -511,6 +586,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The learned man, knowing all this, shall carefully avoid these kinds of food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु वचनं श्रुत्वा तुष्टुवुस्तां महानदीम्।  
@@ -533,6 +613,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that shall take such food shall be regarded as eating the food of Rakshasas!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -565,6 +650,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having purified the tirtha in this way, those ascetics thus solicited that river for the relief of those Rakshasas. Understanding the views of those great Rishis, that foremost of rivers caused her body, O bull among men, to assume a new shape called Aruna. Bathing in that new river (a branch of the Sarasvati) the Rakshasas cast off their bodies and went to heaven. Ascertaining all this, the chief of the celestials, (Indra of a hundred sacrifices), bathed in that foremost of tirthas and became cleansed of a grievous sin."
+
+Janamejaya said, "For what reason was Indra tainted with the sin of Brahmanicide? How also did he become cleansed by bathing in that tirtha?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोधयित्वा ततस्तीर्थमृषयस्ते तपोधनाः ॥ २८ ॥  
@@ -592,6 +684,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Listen to that history, O ruler of men!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +751,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hear of those occurrences as they happened!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं भगवान् शक्रो ब्रह्मवध्यामवाप्तवान् ॥ ३२ ॥  
@@ -686,6 +788,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! भगव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hear how Vasava, in days of yore, broke his treaty with Namuchi!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणुष्वैतदुपाख्यानं यथावृत्तं जनेश्वर ॥ ३३ ॥  
@@ -714,6 +821,11 @@ _वैशम्पायनजीने कहा—_ जनेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Asura Namuchi, from fear of Vasava, had entered a ray of the Sun. Indra then made friends with Namuchi and entered into a covenant with him, saying, 'O foremost of Asuras, I shall not slay thee, O friend, with anything that is wet or with anything that is dry! I shall not slay thee in the night or in the day! I swear this to thee by truth. Having made this covenant, the lord Indra one day beheld a fog. He then, O king, cut off Namuchi's head, using the foam of water (as his weapon). The severed head of Namuchi thereupon pursued Indra from behind, saying unto him from a near point these words, 'O slayer of a friend, O wretch!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -797,6 +909,11 @@ _वैशम्पायनजीने कहा—_ जनेश्वर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Urged on incessantly by that head, Indra repaired to the Grandsire and informed him, in grief, of what had occurred.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स शिरसा तेन चोद्यमानः पुनः पुनः ॥ ३८ ॥  
@@ -822,6 +939,11 @@ _वैशम्पायनजीने कहा—_ जनेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Supreme Lord of the universe said unto him, 'Performing a sacrifice, bathe with due rites, O chief of the celestials, in Aruna, that tirtha which saveth from the fear of sin!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -849,6 +971,11 @@ _वैशम्पायनजीने कहा—_ जनेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The water of that river, O Shakra, hath been made sacred by the Munis! Formerly the presence of that river at its site was concealed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -880,6 +1007,11 @@ _वैशम्पायनजीने कहा—_ जनेश्वर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The divine Sarasvati repaired to the Aruna, and flooded it with her waters. This confluence of Sarasvati and Aruna is highly sacred! Thither, O chief of the celestials, perform a sacrifice! Give away gifts in profusion! Performing thy ablutions there, thou shall be freed from thy sin.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्वत्यारुणायाश्च पुण्योऽयं संगमो महान्।  
@@ -908,6 +1040,11 @@ _वैशम्पायनजीने कहा—_ जनेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, Shakra, at these words of Brahma, O Janamejaya, performed in that abode of Sarasvati diverse sacrifices. Giving away many gifts and bathing in that tirtha, he of a hundred sacrifices, the piercer of Vala, duly performed certain sacrifices and then plunged in the Aruna. He became freed from the sin arising out of the slaughter of a Brahmana. The lord of heaven then returned to heaven with a joyful heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -938,6 +1075,11 @@ _वैशम्पायनजीने कहा—_ जनेश्वर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The head of Namuchi also fell into that stream, O Bharata, and the Asura obtained many eternal regions, O best of kings, that granted every wish."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -973,6 +1115,11 @@ _वैशम्पायनजीने कहा—_ जनेश्वर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana continued, "The high-souled Baladeva having bathed in that tirtha and given away many kinds of gifts, obtained great merit. Of righteous deeds, he then proceeded to the great tirtha of Soma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राप्युपस्पृश्य बलो महात्मा  
@@ -996,6 +1143,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, in days of yore, Soma himself, O king of kings, had performed the Rajasuya sacrifice. The high-souled Atri, that foremost of Brahmanas, gifted with great intelligence became the Hotri in that grand sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1027,6 +1179,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the conclusion of that sacrifice, a great battle took place between the gods (on the one side) and the Danavas, the Daityas, and the Rakshasas (on the other). That fierce battle is known after the name of (the Asura) Taraka. In that battle Skanda slew Taraka. There, on that occasion, Mahasena (Skanda), that destroyer of Daityas, obtained the command of the celestial forces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्यान्तेऽभूत् सुमहद् दानवानां  
@@ -1050,6 +1207,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that tirtha is a gigantic Aswattha tree. Under its shade, Kartikeya, otherwise called Kumara, always resides in person."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

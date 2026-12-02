@@ -29,6 +29,11 @@ title_full = "156 पाण्डवोंका आकाशवाणीके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Once upon a time Yudhishthira, while living at that place, addressed Krishna, his brother, and the Brahmanas, saying, 'By us have been attentively seen one after another sacred and auspicious tirthas, and woods, delightful to beheld, which had ere this been visited by the celestials and the high-souled sages, and which had been worshipped by the Brahmanas. And in various sacred asylums we have performed ablutions with Brahmanas, and have heard from them the lives and acts of many sages, and also of many royal sages of yore, and other pleasant stories.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् निवसमानोऽथ धर्मराजो युधिष्ठिरः।  
@@ -138,6 +143,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with flowers and water have the gods been worshipped by us. And with offerings of fruits and roots as available at each place we have gratified the pitris. And with the high-souled ones have we performed ablutions in all sacred and beautiful mountains and lakes, and also in the highly sacred ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वतेषु च रम्येषु सर्वेषु च सरस्सु च।  
@@ -157,6 +167,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with the Brahmanas we have bathed in the Ila, and in the Saraswati, and in the Sindhu, and in the Yamuna, and in the Narmada, and in various other romantic tirthas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +213,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having passed the source of the Ganga, we have seen many a lovely hill and the Himalaya mountains, inhabited by various species of birds, and also the jujube named Visala, where there is the hermitage of Nara and Narayana. And (finally) we have beheld this unearthly lake, held in veneration by the Siddhas, the gods and the sages.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशाला बदरी दृष्टा नरनारायणाश्रमः।  
@@ -218,6 +238,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In fact, O foremost of Brahmanas, we have one by one carefully seen all celebrated and sacred spots in company with the high-souled Lomasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाक्रमविशेषेण सर्वाण्यायतनानि च ।  
@@ -237,6 +262,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Now, O Bhima, how shall we repair to the sacred abode of Vaisravana, inhabited by the Siddhas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +304,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou think of the means of entering (the same)."
+
+Vaisampayana said, "When that king had said this, an aerial voice spake, saying. 'Thou will not be able to go to that inaccessible spot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवति राजेन्द्रे वागुवाचाशरीरिणी।  
@@ -299,6 +336,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By this very way, do thou repair from this region of Kuvera to the place whence thou hadst come even to the hermitage of Nara and Narayana, known by the name of Vadari.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेनैव पथा राजन् प्रतिगच्छ यथागतम्।  
@@ -318,6 +360,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thence, O Kaunteya. thou wilt repair to the hermitage of Vrishaparva, abounding in flowers and fruit, and inhabited by the Siddhas and the Charanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +386,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having passed that, O Partha, thou wilt proceed to the hermitage of Arshtisena, and from thence thou wilt behold the abode of Kuvera.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिक्रम्य च तं पार्थ त्वार्ष्टिषेणाश्रमे वसेः।  
@@ -358,6 +410,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Just at that moment the breeze became fresh, and gladsome and cool and redolent of unearthly fragrance; and it showered blossoms, And on hearing the celestial voice from the sky, they all were amazed,--more specially those earthly rishis and the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +442,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On hearing this mighty marvel, the Brahmana Dhaumya, said, 'This should not be gainsaid.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु दिव्यामाकाशाद् वाचं सर्वे विसिस्मियुः।  
@@ -404,6 +466,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, let this be so.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +493,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, king Yudhishthira obeyed him. And having returned to the hermitage of Nara and Narayana, he began to dwell pleasantly, surrounded by Bhimasena and his other brothers, Panchali the Brahmanas."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -43,6 +43,11 @@ title = "09 एतान् दृष्टिमवष्टभ्य"
 16.9 Holding this view, viz., supporting this view, these men of lost souls do not realise that the self is different from the body. They are of 'fele understanding,' they lack the discernment that the self is to be known as different from the body, because of Its being the knower in the body which is an object of knowledge such as jars etc. These are of
 'cruel deeds' viz., they do much harm to everybody; they are born to bring ruin to the world.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Adopting this view, the soul-lost, small-witted, and deed-cruel, vile (beings), become the ruin of the Universe.'
+</details>
 </details>
 
 </div>
@@ -110,11 +115,29 @@ construction.
 श्रेयोर्थिभिर्हेयैवेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ९</summary>
 
 एतामिति। जना इति शेषः, आसुरा जनाः इति प्रकरणात्। एतां दृष्टिमवष्टभ्य नष्टात्मानोऽल्पबुद्धयः उग्रकर्माणो जगतोऽहि- ताश्च सन्तो जगतः क्षयाय प्रभवन्ति। एतां पूर्वोक्तां दृष्टिं लोकायतिकदर्शनमवष्टभ्य। नष्टोऽदर्शनं गतः, शून्य इति यावत्। स्वभावो ज्ञानात्मको येषां ते नष्टस्वभावाः, नष्टज्ञानाः इत्यर्थः। चेतनानां हि ज्ञानं स्वभावः। ज्ञानशून्याः पाषाणकल्पाः इति यावत्। अर्थान्तरमाह—विभ्रष्टेति। आत्मशब्दस्य यत्नार्थवाचित्वाद् भ्रष्टपारलौकिकप्रयत्ना इत्यर्थः। बुद्धेरल्पत्वं नाम विषयविषयत्वमेवेत्यभि- प्रेत्याह— विषयविषयैवेति। विषयाः शब्दादयो विषया गोचरा यस्याः सा विषयविषया, विषयासक्तेत्यर्थः। बुद्धिरन्तःकरणावस्था- विशेषः, न तु ज्ञानम्। उद्भवन्ति जायन्ते। जन्मना सहैव जायते एतेषामियमासुरी प्रवृत्तिरिति भावः। हिंसात्मका इति। हिंसायामेव आत्मा मनो येषां ते हिंसात्मकाः, घातुकाः इत्यर्थः। क्षयायेति। लोकायतिकदृष्ट्यवलम्बानाम् अत एव नष्टात्मनाम् अल्पबुद्धीनाम् उग्रकर्मणां जगदहितानां जनानां जन्म जगतः क्षयायैव भवति। अत एवैते लोकशत्रवः।  
 
 ननु कुतः क्षयायेति चेद्? उच्यते - असुरप्रवृत्तयो हीमे जनाः प्राणिनो हिंसन्ति। वैदिकमार्गात् स्वयं भ्रष्टाः अन्यानपि बलात्कारोपदेशादिना भ्रंशयित्वा यज्ञाद्यभावेन वर्षाद्यभावपूर्वकं क्षामाद्युपद्रवेण लोकं हिंसन्ति चेति॥९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Holding this view, these ruined souls of small intellect, of fierce deeds, rise as the enemies of the world footnote{World: Sentient beings—A.} for its destruction.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एतामिति । प्रागुपदिष्टामेतां लोकायतिकदृष्टिमवष्टभ्याऽवलम्ब्य नष्टात्मानः कामक्रोधलोभमोहादिलक्षणेन रजस्तमोदोषेण नष्टस्तिरोहित आत्मा विवेकबुद्धिर्येषां ते नष्टात्मानस्तत एवाल्पबुद्धयः अल्पे तुच्छे स्रगादिविषयभोगे बुद्धिर्येषां तेऽल्पबुद्धयः । यद्वा अल्पे मलमंसास्थिमये देहे अहमिति बुद्धिर्येषां ते देहमात्रात्मदर्शिनः । अतएवोग्रकर्माणः उग्रं क्रूरं शास्त्रविरुद्धं देहपोषणैकप्रयोजनं परहिंसाप्रधानं कर्म येषां ते उग्रकर्माणः । अतएवासुरास्तत एवाहिताः साधूनां शत्रवः । स्वयं जगतो नाशाय जगतः स्थितिहेतुभूतवेदतदुक्तधर्मनाशायैव प्रभवन्ति समर्था भवन्ति नतु रक्षणायेत्यर्थः ।  
+जगन्नाशाय कथं प्रभवन्तीत्यत आह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एतामिति । देहादावात्मत्वात्मीयत्वाभिमानेनाल्पा परिच्छिन्नविषया बुद्धिर्येषामासुराणां ते अल्पबुद्धयः पुरुषा लौकायिकाश्रयामेतां दृष्टिमवष्टभ्य नष्ट आत्मा ऽन्तःकरणं येषां ते नष्टात्मानः भ्रष्टपरलोकसाधनानुष्ठानमनसो भूत्वा प्राणिमात्रस्य जगतो ऽहिताः शत्रवः सन्तः उग्रं क्रूरं हिंसाऽऽत्मकं कर्म येषां त उग्रकर्माणो भूत्वा जगतः क्षयाय प्रभवन्ति प्रादुर्भवन्तीत्यर्थः ।  
+तानेव प्रकारान्तरेण व्यनक्ति—
 </details>
 </details>
 
@@ -131,6 +154,11 @@ construction.
 <details><summary>जयतीर्थः</summary>
 
 ॥16.9॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Embracing this view the evil-minded souls of small understanding, of fierce deeds, the enemies of the world are born for its destruction.
 </details>
 </details>
 
@@ -225,6 +253,16 @@ whose intelligence is negligible and whose deeds are monstrous - come into the w
 of fierce deeds; क्षयाय for the destruction; जगतः of the world; अहिताः
 enemies.Commentary They rob others. They acire wealth by destroying others. They boast of their evil actions.Nashtatmanah Ruined souls They have lost all chances of attaining Selfrealisation or going to the higher world.Alpabuddhayah They have a small intellect as they identify themselves with their little bodies full of impurities; as they have no conception of the Supreme Beign; and as their intellects are concerned with the little sensual pleasures only (eating; drinking;
 etc.).Ugrakarmanah Of fierce deeds They always injure others. They murder for aciring wealth. They do any heinous crime to get money and women. They bring great confusion and destroy the peace and harmony of the world.Enemies of the world World here means people who live in the world.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Holding this view, these ruined souls of small intellects and of fierce deeds, are born for the destruction of the world as its enemies.
+</details>
+
+<details><summary>Telang</summary>
+
+Holding this view, (these) enemies of the world, of ruined selfs, of little knowledge, and of ferocious actions, are born for the destruction (of the world).
 </details>
 </details>
 

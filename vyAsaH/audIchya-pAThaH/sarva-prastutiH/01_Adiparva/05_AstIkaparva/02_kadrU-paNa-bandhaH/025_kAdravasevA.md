@@ -33,6 +33,13 @@ title_full = "025 सूर्यके तापसे मूर्च्छि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'Then that bird of great strength and energy and capable of going at will to every place repaired to his mother's side on the other shore of the great ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कामगमः पक्षी महावीर्यो महाबलः।  
@@ -58,6 +65,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thither lived Vinata in affliction, defeated in wager and put into a state of slavery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र सा विनता तस्मिन् पणितेन पराजिता।  
@@ -77,6 +89,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once Kadru calling Vinata who had prostrated herself before the former, addressed her these words in the presence of her son, 'O gentle Vinata, there is in the midst of the ocean, in a remote quarter, a delightful and fair region inhabited by the Nagas. Bear me thither!' At this that mother of the bird of fair feathers bore (on her shoulders) the mother of the snakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +115,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Garuda also, directed by his mother's words, carried (on his back) the snakes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागानामालयं भद्रे सुरम्यं चारुदर्शनम्।  
@@ -118,6 +140,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that ranger of the skies born of Vinata began to ascend towards the Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुपर्णमाता तामवहत् सर्पमातरम्।  
@@ -137,6 +164,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thereupon the snakes, scorched by the rays of the Sun, swooned away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +194,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Kadru seeing her sons in that state prayed to Indra, saying, 'I bow to thee, thou Lord of all the gods! I bow to thee, thou slayer of Vritra! I bow to thee, thou slayer of Namuchi!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +231,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of a thousand eyes, consort of Sachi!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमुचिघ्न नमस्तेऽस्तु सहस्राक्ष शचीपते।  
@@ -213,6 +255,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By thy showers, be thou the protector of the snakes scorched by the Sun. O thou best of the deities, thou art our great protector. O Purandara, thou art able to grant rain in torrents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +281,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art Vayu (the air), the clouds, fire, and the lightning of the skies. Thou art the propeller of the clouds, and hast been called the great cloud (i.e., that which will darken the universe at the end of Yuga).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेव मेघस्त्वं वायुस्त्वमग्निर्विद्युतोऽम्बरे ।  
@@ -254,6 +306,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the fierce and incomparable thunder, and the roaring clouds. Thou art the Creator of the worlds and their Destroyer. Thou art unconquered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं वज्रमतुलं घोरं घोषवांस्त्वं बलाहकः।  
@@ -273,6 +330,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art the light of all creatures, Aditya, Vibhavasu, and the wonderful elements. Thou art the ruler of all the gods. Thou art Vishnu. Thou hast a thousand eyes. Thou art a god, and the final resource. Thou art, O deity, all amrita, and the most adored Soma. Thou art the moment, the lunar day, the bala (minute), thou art the kshana (4 minutes). Thou art the lighted fortnight, and also the dark fortnight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +386,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art kala, thou kashtha, and thou Truti.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +449,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the year, the seasons, the months, the nights, and the days. Thou art the fair Earth with her mountains and forests. Thou art also the firmament, resplendent with the Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महायशास्त्वमिति सदाभिपूज्यसे  
@@ -410,6 +482,15 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art the great Ocean with heaving billows and abounding with whales, swallowers of whales, and makaras, and various fishes. Thou art of great renown, always adored by the wise and by the great Rishis with minds rapt in contemplation. Thou drinkest, for the good of all creatures, the Soma juice in sacrifices and the clarified butter offered with sacred invocation. Thou art always worshipped at sacrifices by Brahmanas moved by desire of fruit. O thou of incomparable mass of strength, thou art sung in the Vedas and Vedangas. It is for that reason that learned Brahmanas bent upon performing sacrifices, study the Vedas with every care.'" [^g1_1_25_2_n1]
+
+[^g1_1_25_2_n1]: These are divisions of time.
+
+And so ends the twenty-fifth section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

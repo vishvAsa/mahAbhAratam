@@ -29,6 +29,11 @@ title_full = "249 दुर्योधनका कर्णसे अपनी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duryodhana said, "That slayer of hostile heroes, Arjuna, then approaching Chitrasena, smilingly addressed him in these manly words: 'O hero, O foremost of the Gandharvas, it behoveth thee to set my brothers at liberty. They are incapable of being insulted as long as the sons of Pandu are alive.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रसेनं समागम्य प्रहसन्नर्जुनस्तदा ।  
@@ -54,6 +59,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Thus addressed by the illustrious son of Pandu, the chief of the Gandharvas, O Karna, disclosed unto the Pandavas the object we had in view in proceeding to that place, viz., that we came there for casting our eyes on the sons of Pandu with their wife, all plunged in misery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातॄनर्हसि मे वीर मोक्तुं गन्धर्वसत्तम।  
@@ -74,6 +84,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while the Gandharva was disclosing those counsels of ours, overwhelmed with shame I desired the earth to yield me a crevice, so that I might disappear there and then.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +143,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Gandharvas then, accompanied by the Pandavas, went to Yudhishthira, and, disclosing unto him also counsels, made us over, bound as we were, to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरमथागम्य गन्धर्वाः सह पाण्डवैः ॥ ५ ॥  
@@ -153,6 +173,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, what greater sorrow could be mine than that I should thus be offered as a tribute unto Yudhishthira, in the very sight of the women of our household, myself in chains and plunged in misery, and under the absolute control of my enemies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +205,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, they, who have ever been persecuted by me, they unto whom I have ever been a foe released me from captivity, and wretch that I am, I am indebted to them for my life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये मे निराकृता नित्यं रिपुर्येषामहं सदा ॥ ७ ॥  
@@ -206,6 +236,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O hero, I had met with my death in that great battle, that would have been far better than that I should have obtained my life in this way.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तः स्यां यद्यहं वीर वधं तस्मिन् महारणे ॥ ८ ॥  
@@ -231,6 +266,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If I had been slain by the Gandharvas, my fame would have spread over the whole earth, and I should have obtained auspicious regions of eternal bliss in the heaven of Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +303,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen to me therefore, ye bulls among men, as to what I intend to do now. I will stay here forgoing all food, while ye all return home.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वद्य मे व्यवसितं तच्छृणुध्वं नरर्षभाः ॥ १० ॥  
@@ -289,6 +334,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let all my brothers also go to Hastinapura. Let all our friends, including Karna, and all our relatives headed by Dussasana, return now to the capital. Insulted by the foe, I myself will not repair thither. I who had before wrested from the foe his respect, I who had always enchanced the respect of my friends, have now become a source of sorrow unto friends and of joy unto enemies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +389,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What shall I now say unto the king, going to the city named after the elephant?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सुहृच्छोकदो जातः शत्रूणां हर्षवर्धनः।  
@@ -360,6 +415,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What will Bhishma and Drona, Kripa, and Drona's son, Vidura and Sanjaya, Vahuka and Somadatta and other revered seniors,--what will the principal men of the other orders and men of independent professions, say to me and what shall I say unto them in reply? Having hitherto stayed over the heads of my enemies, having hitherto trod upon their breasts, I have fallen away from my position. How shall I ever speak with them?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +448,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Insolent men having obtained prosperity and knowledge and affluence, are seldom blest for any length of time like myself puffed up with vanity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रिपूणां शिरसि स्थित्वा तथा विक्रम्य चोरसि।  
@@ -407,6 +472,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, led by folly I have done a highly improper and wicked act, for which, fool that I am, I have fallen into such distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +518,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, will I perish by starving, life having become insupportable to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् प्रायमुपासिष्ये न हि शक्ष्यामि जीवितुम्।  
@@ -467,6 +542,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Relieved from distress by the foe, what man of spirit is there who can drag on his existence? Proud as I am, shorn of manliness, the foe hath laughed at me, for the Pandavas possessed of prowess have looked at me plunged in misery!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +573,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, 'While giving way to such reflections Duryodhana spoke unto Dussasana thus: 'O Dussasana, listen to these words of mine, O thou of the Bharata race! Accepting this installation that I offer thee, be thou king in my place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं चिन्तापरिगतो दुःशासनमथाब्रवीत् ।  
@@ -513,6 +598,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rule thou the wide earth protected by Karna and Suvala's sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतीच्छ त्वं मया दत्तमभिषेकं नृपो भव।  
@@ -532,6 +622,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like Indra himself looking after the Maruts, cherish thou thy brothers in such a way that they may all confide in thee. Let the friends and relatives depend on thee like the gods depending on him of a hundred sacrifices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +680,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Always shouldst thou bestow pensions on Brahmanas, without idleness, and be thou ever the refuge of thy friends and relatives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +750,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like Vishnu looking after the celestials, thou shouldst always look after all consanguineous relatives. Thou shouldst also ever cherish thy superiors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदीर्येत्‌ सकला भूमिर्द्यौश्चापि शकलीभवेत्।  
@@ -674,6 +779,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Go, rule thou the earth gladdening thy friends and reproving thy foes.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -701,6 +811,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And clasping his neck, Duryodhana said, 'Go!' Hearing these words of his, Dussasana in perfect cheerlessness and overwhelmed with great sorrow, his voice choked in tears, said, with joined hands and bending his head unto his eldest brother, 'Relent!' And saying this he fell down on earth with heavy heart. And afflicted with grief that tiger among men, shedding his tears on the feet of his brother again said, 'This will never be! The earth may split, the vault of heaven may break in pieces, the sun may cast off his splendour, the moon may abandon his coolness, the wind may forsake its speed, the Himavat may be moved from its site, the waters of the ocean may dry up, and fire may abandon its heat, yet I, O king, may never rule the earth without thee.' And Dussasana repeatedly said, 'Relent, O king! Thou alone shall be king in our race for a hundred years.' And having spoken thus unto the king, Dussasana began to weep melodiously catching, O Bharata, the feet of his eldest brother deserving of worship from him.
+
+"And beholding Dussasana and Duryodhana thus weeping, Karna in great grief approached them both and said, 'Ye, Kuru princes, why do you thus yield to sorrow like ordinary men, from senselessness?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +871,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Mere weeping can never ease a sorrowing man's grief. When weeping can never remove one's griefs, what do you gain by thus giving way to sorrow? Summon patience to your aid to not gladden the foe by such conduct. O king, the Pandavas only did their duty in liberating thee. They that reside in the dominions of the king, should always do what is agreeable to the king. Protected by thee, the Pandavas are residing happily in thy dominion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +931,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee not to indulge in such sorrow like an ordinary person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाल्यमानास्त्वया ते हि निवसन्ति गतज्वराः।  
@@ -829,6 +956,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, thy uterine brothers are all sad and cheerless at seeing thee resolved to put an end to thy life by forgoing food. Blest be thou! Rise up and come to thy city and console these thy uterine brothers."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

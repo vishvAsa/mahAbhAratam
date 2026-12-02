@@ -31,6 +31,11 @@ title_full = "163 पाँचों पाण्डवों, विराट, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Having heard those words of Duryodhana, Gudakesha of great fame looked at the gambler's son with eyes exceedingly red. And eyeing Kesava also and tossing his massive arms, he addressed the gambler's son, saying, 'He, who, relying on his own strength, summoneth his foes and fighteth with them fearlessly, is spoken of as a man. He, however, who, relying on the strength of others, summoneth his foes, is an infamous Kshatriya. In consequence of his incapacity, such a one is regarded as the lowest of men. Relying on the strength of others, thou (O Duryodhana), being a coward thyself, desirest yet, O fool, to rebuke thy foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्य तद् वाक्यं निशम्य भरतर्षभ।  
@@ -83,6 +88,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having installed (Bhishma) the oldest of all the Kshatriyas, whose heart is ever bent in doing what is good, who hath all his passions under control, and who is endued with great wisdom, in the command of thy troops and made him liable to certain death, thou indulgest in brag!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परवीर्यं समाश्रित्य यः समाह्वयते परान्।  
@@ -128,6 +138,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of wicked understanding, thy object (in doing this) is fully known to us, O wretch of thy race!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वं वृद्धं सर्वराज्ञां हितबुद्धिं जितेन्द्रियम्।  
@@ -153,6 +168,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast done it, believing that sons of Pandu will not, from kindness, slay the son of Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भावस्ते विदितोऽस्माभिर्दुर्बुद्धे कुलपांसन ।  
@@ -172,6 +192,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know, however, O Dhritarashtra's son, that I will slay that Bhishma first in the sight of all the bowmen, relying upon whose strength thou indulgest in such boasts!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +224,13 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O gambler's son, repairing (hence) unto the Bharatas and approaching Duryodhana the son of Dhritarashtra, say unto him that Arjuna hath said,--So be it!
+
+After this night will have passed away, the fierce encounter of arms will take place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +264,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Bhishma of unfailing might and firmly adhering to truth, hath told thee in the midst of the Kurus these words, viz.,--I will slay the army of the Srinjayas and the Salweyas. Let that be my task.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +314,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Excepting Drona I can slay the whole world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दर्पपूर्णो न समीक्षसे त्व-  
@@ -305,6 +347,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou needest not, therefore, entertain any fear oil the Pandavas! At this, thou, O Duryodhana, regardest the kingdom as thy own and thinkest that the Pandavas have sunk into distress. Thou hast been filled with pride at this. Thou seest not, however, danger that is in thy own self. I shall, therefore, in battle, first slay before thy very eyes, Bhishma the eldest of the Kurus! At sunrise (tomorrow) at the head of the troops, with standards and cars protect ye that leader of thy forces firm in his promises. I shall, with my arrows, throw him down who is your refuge from his car before the eyes of you all!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +386,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the morrow cometh, Suyodhana will know what it is to indulge in brag, beholding the grandsire covered with my arrows!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वोभूते कत्थनावाक्यं विज्ञास्यति सुयोधनः।  
@@ -366,6 +418,13 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shalt, O Suyodhana, very soon see the fulfilment of that which Bhimasena in anger had said, in the midst of the assembly, unto thy brother, that man of limited sight, viz., Dussasana, wedded to unrighteousness, always quarrelsome, of wicked understanding, and cruel in behaviour.
+
+Thou shalt soon see the terrible effects of vanity and pride, of wrath and arrogance, of bragging and heartlessness, cutting words and acts, of aversion from righteousness, and sinfulness and speaking ill of others, of transgressing the counsels of the aged, of oblique sight, and of all kinds of vices!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +503,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O scum of humanity, how canst thou, O fool, hope for either life or kingdom, if I, having Vasudeva for my second, give way to anger?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवद्वितीये हि मयि क्रुद्धे नराधम।  
@@ -470,6 +534,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After Bhishma and Drona will have been quieted and after the Suta's son will have been overthrown, thou shalt be hopeless of life, kingdom and sons!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शान्ते भीष्मे तथा द्रोणे सूतपुत्रे च पातिते।  
@@ -489,6 +558,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing of the slaughter of thy brothers and sons, and struck mortally by Bhimasena, thou wilt, O Suyodhana, recollect all thy misdeeds!--Tell him, O gambler's son, that I do not vow a second time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,6 +591,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I tell thee truly that all this will be true!--Departing hence, O Uluka, say, O sire, these words of mine, unto Suyodhana!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +664,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee not to apprehend my behaviour by the light of thy own! Know the difference there is between thy conduct and mine, which is even the difference between truth and falsehood! I do not wish harm to even insects and ants. What shall I say, therefore, of my ever wishing harm to my kinsmen? O sire, it was for this that five villages only were solicited by me! Why, O thou of wicked understanding, dost thou not see the dire calamity that threatens thee? Thy soul overwhelmed with lust, thou indulgest in vauntings from defectiveness of understanding.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदर्थं मया तात पञ्च ग्रामा वृताः पुरा।  
@@ -616,6 +700,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this also thou acceptest not the beneficial words of Vasudeva. What need now of much talk? Fight (against us) with all thy friends!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं कामपरीतात्मा मूढभावाच्च कत्थसे।  
@@ -635,6 +724,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Say, O gambler's son, unto the Kuru prince who always doth what is injurious to me (these words also, viz.,)--Thy words have been heard; their sense also hath been understood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं चेदानीं बहूक्तेन युध्यस्व सह बान्धवैः।
@@ -653,6 +747,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let it be as thou wishest!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -680,6 +779,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'O son of king, Bhimasena then once more said these words, 'O Uluka, say those words of mine unto the wicked-minded, deceitful, and unrighteous Suyodhana, who is an embodiment of sin, who is wedded to guile, and whose behaviour is exceedingly wicked. Thou shalt have to dwell in the stomach of a vulture or in Hastinapura.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +815,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O scum of human kind, I shall assuredly fulfil the vow I have made in the midst of the assembly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृध्रोदरे वा वस्तव्यं पुरे वा नागसाह्वये।  
@@ -738,6 +847,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I swear in the name of Truth, slaying Dussasana in battle, I shall quaff his life-blood! Slaying also thy (other) brothers, I shall smash thy own thighs. Without doubt, O Suyodhana, I am the destroyer of all the sons of Dhritarashtra, as Abhimanyu is of all the (younger) princes!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -768,6 +882,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall by my deeds, gratify you all! Hearken once more to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां राजपुत्राणामभिमन्युरसंशयम् ।  
@@ -787,6 +906,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Suyodhana, slaying thee, with all thy uterine brothers, I shall strike the crown of thy head with my foot in the sight of the king Yudhishthira the Just!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +933,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Nakula, then, O king, said these words, 'O Uluka, say unto Dhritarashtra's son, Suyodhana, of Kuru's race that all the words uttered by him have now been heard and their sense understood. I shall, O Kauravya, do all that thou hast commended me to do.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -842,6 +971,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'And Sahadeva also, O monarch, said these words of grave import, 'O Suyodhana, it will all be as thou wishest! Thou shalt have to repent, O great king, along with thy children, kinsmen, and counsellors, even as thou art now bragging joyously in view of our sufferings.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवोऽपि नृपते इदमाह वचोऽर्थवत्।  
@@ -869,6 +1003,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Then Virata and Drupada, both venerable in years, said these words unto Uluka, It is even our wish that we become slaves of a virtuous person!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -916,6 +1055,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whether, however, we are slaves or masters, will be known tomorrow, as also who owns what manliness!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -976,6 +1120,15 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'After them, Sikhandin said these words unto Uluka, 'Thou must say unto king Duryodhana who is always addicted to sinfulness, these words, viz.,--See, O king, what fierce deed is perpetrated by me in battle! I shall slay grandsire of thine from his car, relying upon whose prowess thou art certain of success in battle! Without doubt, I have been created by the high-souled Creator for the destruction of Bhishma. I shall assuredly slay Bhishma in the sight of all bowmen.'
+
+'After this, Dhrishtadyumna also said unto Uluka, the gambler's son, these words, 'Say unto prince Suyodhana these my words, viz., I shall slay Drona with all his followers and friends. And I shall do a deed which none else will ever do.'
+
+'King Yudhishthira once more said these high words fraught with clemency, viz.,--O monarch, I never desire the slaughter of my kinsmen. O thou of wicked understanding, it is from thy fault that all this will assuredly take place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नोऽपि कैतव्यमुलूकमिदमब्रवीत् ॥ ४५ ॥  
@@ -1004,6 +1157,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall, of course, have to sanction the fulfilment of their great feats by all these (around me).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1056,6 +1214,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go hence, O Uluka, without delay or stay here, O sire, for, blessed be thou, we too are thy kinsmen.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तवैव दोषाद् दुर्बुद्धे सर्वमेतत् त्वनावृतम्।  
@@ -1083,6 +1246,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Uluka, then, O king, thinking permission of Yudhishthira, the son of Dharma, went thither where king Suyodhana was. Thus addressed, the gambler's son carefully bearing in mind all he had heard, returned to the place from which he had come.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूकस्तु तो राजन् धर्मपुत्रं युधिष्ठिरम् ॥ ५० ॥  
@@ -1109,6 +1277,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And arriving there, he fully represented unto the vindictive Duryodhana all that Arjuna had charged him with.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1140,6 +1313,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he also faithfully communicated unto Dhritarashtra's son the words of Vasudeva, of Bhima, of king Yudhishthira the Just, of Nakula and Virata and Drupada, O Bharata and the words of Sahadeva and Dhrishtadyumna and Sikhandin, and the words also that were spoken (subsequently) by Kesava and Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलस्य विराटस्य द्रुपदस्य च भारत।  
@@ -1161,6 +1339,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having listened to the words of the gambler's son, Duryodhana, that bull of Bharata's race, ordered Dussasana and Karna and Sakuni, O Bharata, and their own troops and the troops of the allies, and all the (assembled) kings, to be arrayed in divisions and be ready for battle before sunrise (next morrow).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैतव्यस्य तु तद् वाक्यं निशम्य भरतर्षभः।  
@@ -1180,6 +1363,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Messengers then, instructed by Karna and hastily mounting on cars and camels and mares and good steeds endued with great fleetness, quickly rode through the encampment. And at Karna's command they promulgated the order--Array (yourselves) before sunrise tomorrow!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

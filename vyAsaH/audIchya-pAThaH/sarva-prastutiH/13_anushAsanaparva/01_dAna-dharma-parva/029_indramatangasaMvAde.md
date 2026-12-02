@@ -29,6 +29,11 @@ title_full = "029 मतंगकी तपस्या और इन्द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Thus advised by Indra, Matanga, observant of vows, refused, to hear what he was bid. On the other hand, with regulated vows and cleansed soul, he practised austere penances by standing on one foot for a thousand years, and was deeply engaged in Yoga-meditation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो मतङ्गस्तु संशितात्मा यतव्रतः।  
@@ -53,6 +58,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After a thousand years had passed away, Sakra once more came to see him. Indeed, the slayer of Vala and Vritra said unto him the same words.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Matanga said, 'I have passed these thousand years, standing on one foot, in deep meditation, observing of the vow of Brahmacharyya. Why is it that I have not yet succeeded in acquiring the status of a Brahmana?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं वर्षसहस्रं वै ब्रह्मचारी समाहितः।  
@@ -104,6 +119,11 @@ _मतंगने कहा—_ देवराज! मैंने ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Sakra said, 'One born on a Chandala cannot, by any means acquire the status of a Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चण्डालयोनौ जातेन नावाप्यं वै कथंचन।  
@@ -123,6 +143,11 @@ _इन्द्रने कहा—_ मतंग! चाण्डालक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, therefore name some boon so that all this labour of thine may not prove fruitless--Thus addressed by the chief of the celestials, Matanga became filled with grief. He repaired to Prayaga, and passed there a hundred years, standing all the while on his toes. In consequence of the observance of such Yoga which was extremely difficult to bear, he became very much emaciated and his arteries and veins became swollen and visible. He was reduced to only skin and bones. Indeed, it has been heard by us that the righteous-souled Matanga, while practising those austerities at Gaya, dropped down on the ground from sheer exhaustion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +200,11 @@ _इन्द्रने कहा—_ मतंग! चाण्डालक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The lord and giver of boons, engaged in the good of all creatures, viz., Vasava beholding him falling down, quickly came to that spot and held him fast.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +292,15 @@ _इन्द्रने कहा—_ मतंग! इस जन्ममे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sakra said, 'It seems, O Matanga, that the status of a Brahmana which thou seekest is ill-suited to thee. That status is incapable of being attained by thee. Verily, in thy case, it is surrounded by many dangers. A person by worshipping a Brahmana obtains happiness; while by abstaining from such worship, he obtains grief and misery. The Brahmana is, with respect to all creatures, the giver of what they prize or covet and the protector of what they already have. It is through the Brahmanas that the Pitris and the deities become gratified. The Brahmana, O Matanga, is said to be foremost of all created Beings. The Brahmana grants all objects that are desired and in the way they are desired? Wandering through innumerable orders of Being and undergoing repeated rebirths, one succeeds in some subsequent birth in acquiring the status of a Brahmana. That status is really incapable of being obtained by persons of uncleansed souls. Do thou, therefore, give up the idea. Do thou name some other boon. The particular boon which thou seekest is incapable of being granted to thee.' [^g13_13_29_4_n1]
+
+[^g13_13_29_4_n1]: Kurute may mean also makes. The sense is that the Brahmana grants to others whatever objects are desired by them. In his own case also, he creates those objects that he himself desires. His puissance is great and it is through his kindness that others get what they wish or seek.
+
+"Matanga said, 'Afflicted as I am with grief, why, O Sakra, dost thou afflict me further (with such speeches as these)? Thou art striking one that is already dead, by this behaviour. I do not pity thee for having acquired the status of a Brahmana thou now failest to retain it (for thou hast no compassion to show for one like me). O thou of a hundred sacrifices, the status of a Brahmana as thou sayest be really unattainable by any of the three other orders, yet, men that have succeeded in acquiring (through natural means) that high status do not adhere to it (for what sins do net even Brahmanas commit). Those who having acquired the status of a Brahmana that, like affluence, is so difficult to acquire, do not seek to keep it up (by practising the necessary duties), must be regarded to be the lowest of wretches in this world. Indeed, they are the most sinful of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेभ्योऽनुतृप्यन्ते पितरो देवतास्तथा ।  
@@ -287,6 +326,11 @@ _इन्द्रने कहा—_ मतंग! इस जन्ममे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, the status of a Brahmana is exceedingly difficult to attain, and once being attained, it is difficult to maintain it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +453,11 @@ _मतंगने कहा—_ देवराज! मैं तो यों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is capable of dispelling every kind of grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः पापेभ्यः पापतमस्तेषामधम एव सः ॥ १५ ॥  
@@ -471,6 +520,11 @@ _मतंगने कहा—_ देवराज! मैं तो यों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, having attained to it, men do not always seek to keep it up (by practising righteousness and the other duties that attach to it).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकारामो ह्यहं शक्र निर्द्वन्द्वो निष्परिग्रहः ॥ १७ ॥  
@@ -496,6 +550,11 @@ _मतंगने कहा—_ देवराज! मैं तो यों
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When even such persons are regarded as Brahmanas why is it that I, who am contented with my own self, who am above all couples of opposites, who am dissociated from all worldly objects, who am observant of the duty of compassion towards all creatures and of self-restraint of conduct, should not be regarded as deserving of that status. How unfortunate I am, O Purandara, that through the fault of my mother I have been reduced to this condition, although I am not unrighteous in my behaviour? Without doubt, Destiny is incapable of being warded off or conquered by individual exertion, since, O lord, I am unable to acquire, notwithstanding these persistent efforts of mine, the object, upon the acquisition of which I have set my heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +618,13 @@ _मतंगने कहा—_ देवराज! मैं तो यों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When such is the case, O righteous one, it behoves thee to grant me some other boon if, indeed, I have become worthy of thy grace or if I have a little of merit.' [^g13_13_29_5_n1]
+
+[^g13_13_29_5_n1]: Ekaramah is one who sports with one's own self, i.e., who is not dependant on others for his joy or happiness; one who has understood the soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंगते तु धर्मज्ञ दातुमर्हसि मे वरम् ॥ २० ॥  
@@ -590,6 +656,13 @@ _मतंगने कहा—_ देवराज! मैं तो यों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'The slayer of Vala and Vritra then said unto him,--Do thou name the boon.--Thus urged by the great Indra, Matanga said the following words:
+
+"Matanga said, 'Let me be possessed of the power of assuming any form at will, and journeying through the skies and let me enjoy whatever pleasures I may set my heart upon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृणीष्वेति तदा प्राह ततस्तं बलवृत्रहा ॥ २१ ॥  
@@ -617,6 +690,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And let me also have the willing adorations of both Brahmanas and Kshatriyas. I bow to thee by bending my head, O god. It behoveth thee to do that also by which my fame, O Purandara, May live for ever in the world.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -653,6 +731,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sakra said, 'Thou shalt be celebrated as the deity of a particular measure of verse and thou shalt obtain the worship of all woman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छन्दोदेव इति ख्यातः स्त्रीणां पूज्यो भविष्यसि ॥ २४ ॥  
@@ -680,6 +763,11 @@ _इन्द्रने कहा—_ वत्स! तुम स्त्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy fame, O son, shall become unrivalled in the three worlds.'--Having granted him these boons, Vasava disappeared there and then. Matanga also, casting off his life-breaths, attained to a high place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तस्मै वरं दत्त्वा वासवोऽन्तरधीयत ॥ २५ ॥  
@@ -704,6 +792,11 @@ _इन्द्रने कहा—_ वत्स! तुम स्त्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou mayst thus see, O Bharata, that the status of a Brahmana is very high. That status is incapable of being acquired here (except in the natural way of birth) as said by the great Indra himself.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

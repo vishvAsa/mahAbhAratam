@@ -41,6 +41,13 @@ title_full = "194 द्रुपद और युधिष्ठिरकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Vaivahika Parva continued)
+
+"Vaisampayana said, 'Then the illustrious king of Panchala, addressing prince Yudhishthira in the form applicable to Brahmanas, cheerfully enquired of that illustrious son of Kunti, saying, 'Are we to know you as Kshatriyas, or Brahamanas, or are we to know you as celestials who disguising themselves as Brahmanas are ranging the earth and come hither for the hand of Krishna?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आहूय पाञ्चाल्यो राजपुत्रं युधिष्ठिरम्।  
@@ -101,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O tell us truly, for we have great doubts!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि नः संशयस्यान्ते मनः संतुष्टिमावहेत्।  
@@ -148,6 +160,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Shall we not be glad when our doubts have been removed? O chastiser of enemies, have the fates been propitious unto us? Tell us the truth willingly! Truth becometh monarchs better than sacrifices and dedications of tanks. Therefore, tell us not what is untrue. O thou of the beauty of a celestial, O chastiser of foes, hearing thy reply I shall make arrangements for my daughter's wedding according to the order to which ye belong.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा ह्यमरसंकाश तव वाक्यमरिंदम।  
@@ -173,6 +190,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing these words of Drupada, Yudhishthira answered, saying 'Be not cheerless, O king; let joy fill thy heart! The desire cherished by thee hath certainly been accomplished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा राजन् विमना भूस्त्वं पाञ्चाल्य प्रीतिरस्तु ते।  
@@ -192,6 +214,11 @@ _युधिष्ठिर बोले—_ पांचालराज! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We are Kshatriyas, O king, and sons of the illustrious Pandu. Know me to be the eldest of the sons of Kunti and these to be Bhima and Arjuna. By these, O king, was thy daughter won amid the concourse of monarchs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +246,11 @@ _युधिष्ठिर बोले—_ पांचालराज! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The twins (Nakula and Sahadeva) and Kunti wait where Krishna is.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आभ्यां तव सुता राजन् निर्जिता राजसंसदि।  
@@ -238,6 +270,11 @@ _युधिष्ठिर बोले—_ पांचालराज! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull amongst men, let grief be driven from thy heart, for we are Kshatriyas. Thy daughter, O monarch, hath like a lotus been transferred only from one lake into another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +320,11 @@ _युधिष्ठिर बोले—_ पांचालराज! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, thou art our revered superior and chief refuge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +373,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have told thee the whole truth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पप्रच्छ चैनं धर्मात्मा यथा ते प्रद्रुताः पुरात्।  
@@ -352,6 +399,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing those words, the king Drupada's eyes rolled in ecstasy. And. filled with delight the king could not, for some moments answer Yudhishthira. Checking his emotion with great effort, that chastiser of foes at last replied unto Yudhishthira in proper words. The virtuous monarch enquired how the Pandavas had escaped from the town of Varanavata. The son of Pandu told the monarch every particular in detail of their escape from the burning palace of lac. Hearing everything that the son of Kunti said, king Drupada censured Dhritarashtra, that ruler of men. And the monarch gave every assurance unto Yudhishthira, the son of Kunti. And that foremost of eloquent men then and there vowed to restore Yudhishthira to his paternal throne.
+
+"Then Kunti and Krishna and Bhima and Arjuna and the twins, commanded by the king, to reside there, treated by Yajnasena with due respect. Then king Drupada with his sons, assured by all that had happened, approaching Yudhishthira, said, 'O thou of mighty arms, let the Kuru prince Arjuna take with due rites, the hand of my daughter on this auspicious day, and let him, therefore, perform the usual initiatory rites of marriage.'
+
+"Vaisampayana continued, 'Hearing these words of Drupada, the virtuous king Yudhishthira replied, saying, 'O great king, I also shall have to marry.' Hearing him, Drupada said, 'If it pleaseth thee, take thou the hand of my daughter thyself with due rites. Or, give Krishna in marriage unto whomsoever of thy brothers thou likest.' Yudhishthira said, 'Thy daughter, O king, shall be the common wife of us all! Even thus it hath been ordered, O monarch, by our mother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +441,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am unmarried still, and Bhima also is so amongst the sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुन्ती च कृष्णा च भीमसेनार्जुनावपि।  
@@ -406,6 +467,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This thy jewel of a daughter hath been won by Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -664,6 +730,11 @@ _युधिष्ठिरने कहा—_ महाराज! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This, O king, is the rule with us; to ever enjoy equally a jewel that we may obtain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे वागनृतं प्राह नाधर्मे धीयते मतिः।  
@@ -709,6 +780,11 @@ _युधिष्ठिरने कहा—_ महाराज! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of monarchs, that rule of conduct we cannot now abandon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं च कुन्ती च कौन्तेय धृष्टद्युम्नश्च मे सुतः।  
@@ -740,6 +816,11 @@ _द्रुपद बोले—_ कुन्तीनन्दन! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Krishna, therefore, shall become the wedded wife of us all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

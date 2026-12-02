@@ -33,6 +33,11 @@ title_full = "060 द्यूतक्रीड़ाका आरम्भ"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"When the play commenced, all those kings with Dhritarashtra at their head took their seats in that assembly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपोह्यमाने द्यूते तु राजानः सर्व एव ते।  
@@ -57,6 +62,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, Bhishma and Drona and Kripa and the high-souled Vidura with cheerless hearts sat behind. And those kings with leonine necks and endued with great energy took their seats separately and in pairs upon many elevated seats of beautiful make and colour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, that mansion looked resplendent with those assembled kings like heaven itself with a conclave of the celestials of great good fortune.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुशुभे सा सभा राजन् राजभिस्तैः समागतैः।  
@@ -123,6 +138,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they were all conversant with the Vedas and brave and of resplendent countenances. And, O great king, the friendly match at dice then commenced.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +196,11 @@ _युधिष्ठिरने कहा—_ राजन्! यह सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said,--"O king, this excellent wealth of pearls of great value, procured from the ocean by churning it (of old), so beautiful and decked with pure gold, this, O king, is my stake. What is thy counter stake, O great king,--the wealth with which thou wishest to play with me?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् राजन् मम धनं प्रतिपाणोऽस्ति कस्तव।  
@@ -206,6 +231,11 @@ _युधिष्ठिरने कहा—_ राजन्! यह सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana said,--'I have many jewels and much wealth. But I am not vain of them. Win thou this stake.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्ति मे मणयश्चैव धनानि सुबहूनि च।  
@@ -235,6 +265,11 @@ _दुर्योधन बोला—_ मेरे पास भी मण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Then Sakuni, well-skilled at dice, took up the dice and (casting them) said unto Yudhishthira, 'Lo, I have won!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

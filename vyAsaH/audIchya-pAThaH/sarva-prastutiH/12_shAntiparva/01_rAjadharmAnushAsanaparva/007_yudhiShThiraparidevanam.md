@@ -29,6 +29,11 @@ title_full = "007 युधिष्ठिरका अर्जुनसे आ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "The righteous-souled Yudhishthira, with an agitated heart and burning with sorrow, began to grieve for that mighty car-warrior Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्तु धर्मात्मा शोकव्याकुलचेतनः ।  
@@ -60,6 +65,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sighing repeatedly, he addressed Arjuna, saying, 'If, O Arjuna, we had led a life of mendicancy in the cities of the Vrishnis and the Andhakas, then this miserable end would not have been ours in consequence of having exterminated our kinsmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +126,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Our foes, the Kurus, have gained in prosperity, while we have become divested of all the objects of life, for what fruits of righteousness can be ours when we have been guilty of self-slaughter?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमित्रा नः समृद्धार्था वृत्तार्थाः कुरवः किल।  
@@ -146,6 +161,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fie on the usages of Kshatriyas, fie on might and valour, and fie on wrath, since through these such a calamity hath overtaken us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +223,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Blessed are forgiveness, and self-restraint, and purity, with renunciation and humility, and abstention from injury, and truthfulness of speech on all occasions, which are all practised by forest-recluses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं तु लोभान्मोहाच्च दम्भं मानं च संश्रिताः।  
@@ -222,6 +247,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Full of pride and arrogance, ourselves, however, through covetousness and folly and from desire of enjoying the sweets of sovereignty, have fallen into this plight. Beholding those kinsmen of ours that were bent on acquiring the sovereignty of the world slain on the field of battle, such grief hath been ours that one cannot gladden us by giving the sovereignty of even the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +278,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, having slain, for the sake of the earth, such lords of earth as deserved not to be slain by us, we are bearing the weight of existence, deprived of friends and reft of the very objects of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं पृथिवीहेतोरवध्यान् पृथिवीश्वरान्।  
@@ -267,6 +302,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like a pack of dogs fighting one another for a piece of meat, a great disaster has overtaken us! That piece of meat is no longer dear to us. On the other hand, it shall be thrown aside. They that have been slain should not have been slain for the sake of even the whole earth or mountains of gold, or all the horses and kine in this world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +358,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Filled with envy and a hankering for all earthly objects, and influenced by wrath and pleasure, all of them, betaking themselves to the highway of Death, have repaired to the regions of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काममन्युपरीतास्ते क्रोधहर्षसमन्विताः ।  
@@ -342,6 +387,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Practising asceticism and Brahmacharya and truth and renunciation, sires wish for sons endued with every kind of prosperity. Similarly, by fasts and sacrifices and vows and sacred rites and auspicious ceremonies mothers conceive. They then hold the foetus for ten months.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +420,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Passing their time in misery and in expectation of fruit, they always ask themselves in anxiety, 'Shall these come out of the womb safely? Shall these live after birth? Shall they grow in might and be objects of regard on earth? Shall they be able to give us happiness in this and the other world?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +463,13 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, since their sons, youthful in years and resplendent with ear-rings, have been slain, therefore, those expectations of theirs rendered fruitless, have been abandoned by them.
+
+Without having enjoyed the pleasure of this world, and without having paid off the debts they owed to their sires and the gods, they have repaired to Yama's abode. Alas, O mother, those kings have been slain just at that time when their parents expected to reap the fruits of their might and wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +533,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They were always fitted with envy and a hankering after earthly objects, and were exceedingly subject to anger and joy. For this, they could not be expected to enjoy at any time or any place the fruits of victory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संयुक्ताः काममन्युभ्यां क्रोधहर्षासमञ्जसाः ।  
@@ -496,6 +563,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think that they among the Panchalas and the Kurus that have fallen (in this battle) have been lost, otherwise he that has slain would, by that act of his, obtain all regions of bliss. We are regarded as the cause of the destruction that has overtaken the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चालानां कुरूणां च हता एव हि ये हताः।  
@@ -520,6 +592,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The fault, however, is really ascribable to the sons of Dhritarashtra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +647,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana's heart was always set upon guile. Always cherishing malice, he was addicted to deception. Although we never offended him, yet he always behaved falsely towards us. We have not gained our object, nor have they gained theirs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -633,6 +715,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We have not vanquished them, nor have they vanquished us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मद्‌द्वेषेण संतप्तः सुखं न स्मेह विन्दति।  
@@ -653,6 +740,13 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Dhartarashtras could not enjoy this earth, nor could they enjoy women and music. They did not listen to the counsels of ministers and friends and men learned in the scriptures. They could not, indeed, enjoy their costly gems and well-filled treasury and vast territories. Burning with the hate they bore us, they could not obtain happiness and peace.
+
+Beholding our aggrandisement, Duryodhana became colourless, pale and emaciated. Suvala's son informed king Dhritarashtra of this. As a father full of affection for his son, Dhritarashtra tolerated the evil policy his son pursued. Without doubt, by disregarding Vidura and the high-souled son of Ganga, and in consequence of his neglect in restraining his wicked and covetous son, entirely governed by his passions, the king has met with destruction like my poor self.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -735,6 +829,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, Suyodhana, having caused his uterine brothers to be slain and having east this couple into burning grief, hath fallen off from his blazing fame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमौ हि वृद्धौ शोकाग्नौ प्रक्षिप्य स सुयोधनः।  
@@ -816,6 +915,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Burning with the hate he bore to us Duryodhana was always of a sinful heart. What other kinsman of high birth could use such language towards kinsmen as he, from desire of battle, actually used in the presence of Krishna? We also have, through Duryodhana's fault, been lost for eternity, like suns burning everything around them with their own energy. That wicked-souled wight, that embodiment of hostility, was our evil star. Alas, for Duryodhana's acts alone, this race of ours has been exterminated. Having slain those whom we should never have slain, we have incurred the censures of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽस्माकं वैरपुरुषो दुर्मतिः प्रग्रहं गतः।  
@@ -841,6 +945,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Dhritarashtra, having installed that wicked-souled prince of sinful deeds, that exterminator of his race, in the sovereignty, is obliged to grieve today. Our heroic foes have been slain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -874,6 +983,13 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We have committed sin. His possessions and kingdom are gone.
+
+Having slain them, our wrath has been pacified. But grief is stupefying me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हताः शूराः कृतं पापं विषयः स्वो विनाशितः ॥ ३५ ॥  
@@ -904,6 +1020,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Dhananjaya, a perpetrated sin is expiated by auspicious acts, by publishing it wildly, by repentance, by alms-giving, by penances, by trips to tirthas after renunciation of everything, by constant meditation on the scriptures. Of all these, he that has practised renunciation is believed to be incapable of committing sins anew.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -936,6 +1057,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Srutis declare that he that practises renunciation escapes from birth and death, and obtaining the right rood, that person of fixed soul attains to Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -973,6 +1099,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, therefore, O Dhananjaya, go to the woods, with your leave, O scorcher of foes, disregarding all the pairs of opposites, adopting the vow of taciturnity, and walking in the way pointed out by knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तवर्त्मा कृतमतिर्ब्रह्म सम्पद्यते तदा।  
@@ -998,6 +1129,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of foes, the Srutis declare it and I myself have seen it with my eyes, that one who is wedded to this earth can never obtain every kind Of religious merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1034,6 +1170,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desirous of obtaining the things of this earth, I have committed sin, through which, as the Srutis declare, birth and death are brought about.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया निसृष्टं पापं हि परिग्रहमभीप्सता ॥ ४१ ॥  
@@ -1065,6 +1206,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Abandoning the whole of my kingdom, therefore, and the things of this earth, I shall go to the woods, escaping from the ties of the world, freed from grief, and without affection for anything. Do thou govern this earth, on which peace has been restored, and which has been divested of all its thorns.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स परिग्रहमुत्सृज्य कृत्स्नं राज्यं सुखानि च ॥ ४२ ॥  
@@ -1090,6 +1236,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of Kuru's race, I have no need for kingdom or for pleasure.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1121,6 +1272,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words, king Yudhishthira the just stopped. His younger brother Arjuna then addressed him in the following words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

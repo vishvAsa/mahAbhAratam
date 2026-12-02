@@ -29,6 +29,11 @@ title_full = "176 तापसोंके आश्रममें राजर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Issuing out of the city, Amva reflected sorrowfully in this strain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते तापसाः सर्वे कार्यवन्तोऽभवंस्तदा।  
@@ -54,6 +59,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'There is not in the whole world a young woman in such a miserable plight as I!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिदाहुः पितुर्वेश्म नीयतामिति तापसाः।  
@@ -73,6 +83,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, destitute of friends, I am rejected by Salwa also! I cannot go back to the city named after an elephant, for I was permitted by Bhishma to leave that city, expectant of Salwa! Whom then shall I blame? Myself? Or, the invincible Bhishma? Or, that foolish father of mine who made arrangements for my self-choice? Perhaps, it is my own fault! Why did I not leap down before from Bhishma's car, when that fierce battle took place, for coming to Salwa? That I am so afflicted now, as if deprived of my senses, is the fruit of that omission of mine! Cursed be Bhishma! Cursed be my own wretched father of foolish understanding, who had arranged prowess to be my dower, sending me out as if I were a woman (disposed) for a consideration! Cursed be myself! Cursed be king Salwa himself and cursed be my creator too! Cursed be they through whose fault such great misery hath been mine! Human beings always suffer what is destined for them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +131,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The cause, however, of my present affliction is Bhishma, the son of Santanu; I, therefore, see that at present my vengeance should fall upon him, either through ascetic austerities or by battle, for he is the cause of my woe! But what king is there that would venture to vanquish Bhishma in battle?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलं प्रव्रजितेनेह भद्रे शृणु हितं वचः।  
@@ -138,6 +158,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having settled this, she issued out of the city for repairing to an asylum of the high-souled ascetics of virtuous deeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तेऽन्या गतिर्न्याय्या भवेद् भद्रे यथा पिता।  
@@ -157,6 +182,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The night she stayed there, surrounded by those ascetics.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +236,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that lady of sweet smiles told those ascetics, O Bharata, all that had happened to herself with the minutest details, O mighty-armed one, about her abduction, and her rejection by Salwa.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +330,11 @@ _अम्बा बोली—_ तापसो! अब मेरे लिय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"There lived in that asylum an eminent Brahmana of rigid vows, and his name was Saikhavatya. Endued with ascetic merit of a high order, he was a preceptor of the scriptures and the Aranyakas. And the sage Saikhavatya, of great ascetic merit, addressed that afflicted maiden, that chaste girl sighing heavily in grief, and said, 'If it hath been so, O blessed lady, what can high-souled ascetics residing in their (woody) retreats and engaged in penances do?' That maiden, however, O king, answered him, saying, 'Let mercy be shown to me; I desire a life in the woods, having renounced the world. I will practise the severest of ascetic austerities. All that I now suffer is certainly the fruit of those sins that I had committed from ignorance in my former life. I do not venture to go back to my relatives, ye ascetics, rejected and cheerless that I am knowing that I have been humiliated by Salwa!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा परेऽपि मे लोके न स्यादेवं महात्ययः।  
@@ -325,6 +365,13 @@ _अम्बा बोली—_ तापसो! अब मेरे लिय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye that have washed away your sins, godlike as ye are, I desire that ye should instruct me in ascetic penance! Oh, let mercy be shown to me!' Thus addressed, that sage then comforted the maiden by examples and reasons borrowed from the scriptures. And having consoled her thus, he promised, with the other Brahmanas, to do what she desired.'"
+
+"Bhishma said, 'Those virtuous ascetics then set themselves about their usual avocations, thinking all the while as to what they should do for that maiden.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं तेषु विप्रेषु चिन्तयत्सु यथातथम्।  
@@ -344,6 +391,11 @@ _भीष्मजी कहते हैं—_ इस प्रकार व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some amongst them said, 'Let her be taken to her father's abode.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +437,11 @@ _भीष्मजी कहते हैं—_ इस प्रकार व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And some amongst them set their hearts upon reproaching ourselves. And some thought that repairing to the ruler of the Salwas, he should be solicited to accept the maiden. And some said, 'No, that should not be done, for she hath been rejected by him.' And after some time had passed thus, those ascetics of rigid vows once more said unto her, 'What, O blessed lady, can ascetics with senses under control do?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अम्बायास्तां कथां श्रुत्वा काशिराज्ञश्च भारत।  
@@ -425,6 +482,11 @@ _भीष्मजी कहते हैं—_ इस प्रकार व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not devote thyself to a life in the woods, renouncing the world! O blessed lady, listen to these words that are beneficial to thee! Depart hence, blessed be thou, to thy father's mansion! The king, thy father, will do what should next be done. O auspicious one, surrounded by every comfort, thou mayest live there in happiness. Thou art a woman! At present, therefore, O blessed one, thou hast no other protector save thy father.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वेपमान उत्थाय मातुस्तस्याः पिता तदा।  
@@ -444,6 +506,13 @@ _भीष्मजी कहते हैं—_ इस प्रकार व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of the fairest complexion, as regards a woman, she hath her father for her protector or her husband. Her husband is her protector when she is in comfortable circumstances, but when plunged in misery, she hath her father for her protector. A life in the woods is exceedingly painful, especially to one that is delicate. Thou art a princess by birth; over this, thou art, again, very delicate, O beautiful dame! O blessed lady, there are numerous discomforts and difficulties attaching to a life in a (woody) retreat, none of which, O thou of the fairest complexion, shalt thou have to bear in thy father's abode!' Other ascetics, beholding that helpless girl said to her, 'Seeing thee alone in deep and solitary woods, kings may court thee! Therefore, set not thy heart upon such a course!'
+
+"Hearing these words, Amva said, 'I am incapable of going back to my father's abode in the city of Kasi, for without doubt I shalt then be disregarded by all my relatives. Ye ascetics, I lived there, in my father's abode, during my childhood. I cannot, however, now go to thither where my father is.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -490,6 +559,11 @@ _भीष्मजी कहते हैं—_ इस प्रकार व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Protected by the ascetics, I desire to practise ascetic austerities, so that in even future life of mine such sore afflictions may not be mine! Ye best of ascetics, I desire, therefore, to practise ascetic austerities!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +653,11 @@ _भीष्मजी कहते हैं—_ इस प्रकार व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'When those Brahmanas were thinking thus about her, there came into that forest that best of ascetics, the royal sage Hotravahana. Then those ascetics reverenced the king with worship, enquiries of welcome and courtesy, a seat, and water. And after he was seated and had rested for a while, those denizens of the forest once more began to address that maiden in the hearing of that royal sage. Hearing the story of Amva and the king of Kasi, that royal sage of great energy became very anxious at heart. Hearing her speak in that strain, and beholding her (distressed), that royal sage of rigid austerities, viz., the high-souled Hotravahana, was filled with pity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिष्ठापयिता स त्वां समे पथि महातपाः।  
@@ -601,6 +680,11 @@ _भीष्मजी कहते हैं—_ इस प्रकार व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O lord, that maternal grandsire of her rose up with trembling frame and causing that maiden to sit on his lap, began to comfort her. He then acquired of her in details about that distress of hers from its beginning. And she, thereupon, represented to him minutely all that had happened. Hearing all she said, the royal sage was filled with pity and grief. And that great sage settled in mind what she would do. Trembling from agitation he addressed the afflicted maiden sunk in woe, saying, 'Do not go back to thy father's abode, O blessed lady! I am the father of thy mother. I will dispel thy grief. Rely on me, O daughter! Great, indeed, must thy affliction he when thou art so emaciated!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -628,6 +712,13 @@ _भीष्मजी कहते हैं—_ इस प्रकार व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At my advice, go unto the ascetic Rama, the son of Jamadagni. Rama will dispel this great affliction and grief of thine. He will slay Bhishma in battle if the latter obeyeth not his behest. Go, therefore, unto that foremost one of Bhrigu's race who resembleth the Yuga-fire itself in energy! That great ascetic will place thee once more on the right track!' Hearing this, that maiden, shedding tears all the while, saluted her maternal grandsire, Hotravahana, with a bend of her head and addressed him, saying, 'Go I will at thy command! But shall I succeed in obtaining a sight of that reverend sire celebrated over the world? How will he dispel this poignant grief of mine? And how shall I go to that descendant of Bhrigu? I desire to know all this.'
+
+"Hotravahana said, 'O blessed maiden, thou wilt behold Jamadagni's son, Rama, who is devoted to truth and endued with great might and engaged in austere penances in the great forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामं द्रक्ष्यसि भद्रे त्वं जामदग्न्यं महावने।  
@@ -647,6 +738,11 @@ _होत्रवाहन बोले—_ भद्रे! जमदग्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rama always dwelleth in that foremost of the mountains called Mahendra. Many Rishis, learned in the Vedas, and many Gandharvas and Apsaras also dwell there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -668,6 +764,11 @@ _होत्रवाहन बोले—_ भद्रे! जमदग्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go, blessed be thou, and tell him these words of mine, having saluted with thy bent head that sage of rigid vows and great ascetic merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गच्छस्व भद्रं ते ब्रूयाश्चैनं वचो मम।  
@@ -688,6 +789,11 @@ _होत्रवाहन बोले—_ भद्रे! जमदग्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell him also, O blessed girl, all that thou seekest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूयाश्चैनं पुनर्भद्रे यत् ते कार्यं मनीषितम्।  
@@ -707,6 +813,11 @@ _होत्रवाहन बोले—_ भद्रे! जमदग्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou namest me, Rama will do everything for thee, for Rama, the heroic son of Jamadagni, that foremost of all bearers of arms, is a friend of mine highly pleased with me, and always wisheth me well!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -734,6 +845,11 @@ _होत्रवाहन बोले—_ भद्रे! जमदग्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while king Hotravahana, was saying all this unto that maiden, thither appeared Akritavrana, a dear companion of Rama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवति कन्यां तु पार्थिवे होत्रवाहने।  
@@ -753,6 +869,11 @@ _होत्रवाहन बोले—_ भद्रे! जमदग्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on his advent those Munis by hundreds, and the Srinjaya king Hotravahana, old in years, all stood up.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -794,6 +915,11 @@ _होत्रवाहन बोले—_ भद्रे! जमदग्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those denizens of the forest, uniting with one another, did him all the rites of hospitality. And they all took their seats surrounding him. And filled, O monarch, with gratification and joy, they then started various delightful, laudable, and charming subjects of discourse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते कथयामासुः कथास्तास्ता मनोरमाः।  
@@ -813,6 +939,11 @@ _होत्रवाहन बोले—_ भद्रे! जमदग्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after their discourse was over, that royal sage, the high-souled Hotravahana enquired of Akritavrana about Rama that foremost of great sages, saying, 'O thou of mighty arms, where, O Akritavrana, may that foremost of persons acquainted with the Vedas, viz., Jamadagni's son of great prowess be seen?' Akritavrana answered him saying, 'O lord, Rama always speaketh of thee, O king, saying,--That royal sage of the Srinjayas is my dear friend,--I believe, Rama will be here tomorrow morning. Thou wilt see him even here when he cometh to behold thee. As regards this maiden, for what, O royal sage, hath she come to the wood? Whose is she, and what is she to thee? I desire to know all this.' Hotravahana. said, 'The favourite daughter of the ruler of Kasi, she is, O lord, my daughter's child!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -932,6 +1063,11 @@ _अकृतव्रणने कहा—_ राजन्! परशुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The eldest daughter of the king of Kasi, she is known by the name of Amva. Along with her two younger sisters, O sinless one, she was in the midst of her Swayamvara ceremonies. The names of her two younger sisters are Amvika and Amvalika, O thou endued with wealth of asceticism! All the Kshatriya kings of the earth were assembled together at the city of Kasi. And, O regenerate Rishi, great festivities were going on there on account of (the self-choice of) these maidens.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दौहित्रीयं मम विभो काशिराजसुता प्रिया।  
@@ -973,6 +1109,11 @@ _होत्रवाहन बोले—_ प्रभो! यह मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the midst of these, Santanu's son, Bhishma, of mighty valour, disregarding all the kings, abducted the girls.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1020,6 +1161,11 @@ _होत्रवाहन बोले—_ प्रभो! यह मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vanquishing all the monarchs, the pure-souled prince Bhishma of Bharata's race then reached Hastinapura, and representing everything unto Satyavati, ordered his brother Vichitravirya's marriage to take place with the girls he had brought.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यवत्यै निवेद्याथ विवाहं समनन्तरम्।  
@@ -1039,6 +1185,11 @@ _होत्रवाहन बोले—_ प्रभो! यह मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the arrangements for those nuptials complete, this maiden, O bull among Brahmanas, then addressed Ganga's son in the presence of his ministers and said,--I have, O hero, within my heart chosen the lord of the Salwas to be my husband.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1065,6 +1216,11 @@ _होत्रवाहन बोले—_ प्रभो! यह मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Conversant as thou art with morality, it behoveth thee not to bestow me on thy brother, whose heart is given away to another!--Hearing these words of hers, Bhishma took counsel with his ministers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया शाल्वपतिर्वीरो मनसाभिवृतः पतिः।  
@@ -1085,6 +1241,11 @@ _होत्रवाहन बोले—_ प्रभो! यह मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deliberating on the matter, he, at last, with Satyavati's consent, dismissed this maiden, Permitted thus by Bhishma, this girl gladly repaired to Salwa, the lord of Saubha, and approaching him said,--Dismissed I have been by Bhishma. See that I do not fall off from righteousness! In my heart, I have chosen thee for my lord, O bull among kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वचनं भीष्मः सम्मन्त्र्य सह मन्त्रिभिः।  
@@ -1104,6 +1265,11 @@ _होत्रवाहन बोले—_ प्रभो! यह मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Salwa, however, rejected her, suspecting the purity of her conduct.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1145,6 +1311,11 @@ _होत्रवाहन बोले—_ प्रभो! यह मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even she hath come to these woods, sacred for asceticism, being ardently inclined to devote herself to ascetic penances!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्याचख्यौ च शाल्वोऽस्याश्चारित्रस्याभिशङ्कितः ।  
@@ -1164,6 +1335,13 @@ _होत्रवाहन बोले—_ प्रभो! यह मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+She was recognised by me from the account that she gave of her parentage.
+
+As regards her sorrow, Bhishma is considered by her to be its root!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1194,6 +1372,11 @@ _होत्रवाहन बोले—_ प्रभो! यह मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After Hotravahana had ceased, Amva herself said, 'O holy one, it is even so as this lord of earth, this author of my mother's body, Hotravahana of the Srinjaya race hath said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1234,6 +1417,11 @@ _अम्बा बोली—_ भगवन्! जैसा कि मेर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I cannot venture to go back to my own city, O thou that art endued with wealth of asceticism, for shame and fear of disgrace, O great Muni! At present, O holy one, even this is what hath been my determination, viz., that that would be my highest duty which the holy Rama, O best of Brahmanas, might point out to me!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

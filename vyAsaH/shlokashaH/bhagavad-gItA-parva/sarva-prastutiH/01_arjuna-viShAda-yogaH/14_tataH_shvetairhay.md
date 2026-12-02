@@ -40,6 +40,11 @@ title = "14 ततः श्वेतैर्हयैर्युक्ते"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Thereon Mādhavafootnote{The 169th and 741st name of Vishṇu—the husband of ‘Mā’ or Lakshmī, signifying that Mādhava stands in the relation of both Father and Mother to the universe. (Vide Bh. Gī. verse 17, Bk. IX); also it is said: “Mā vidyā cha hareḥ proktā tatrā īṣo yato bhavān, tasmān-Mādhava nāmāsi dhavas-svām-īti śabditaḥ;” also “Maunāddhyānācca yogācca viddhi Bhārata! Mādhavam” (Bhārata, Ud. Parva,—69, 4).} (Śrī Kṛishṇa) and Pāṇḍava (Arjuna), seated in their huge war-chariot, drawn by milk-white chargers, blew their divine conches.
+</details>
 </details>
 
 </div>
@@ -107,9 +112,29 @@ starts from 2.10.
 धृतराष्ट्र स्थिरो भूत्वा शृण्वित्यभिप्रायः। सुगममन्यत्।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 **तत इति**। श्वेतैर्-हयैर्-युक्ते महति स्यन्दने स्थितौ **माधवः** कृष्णः, **पाण्डवो** ऽर्जुनश् च दिव्यौ शङ्खौ प्रदध्मतुर् एव ॥१४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Then, too, Mâdhava and the son of Pându, seated in a grand chariot yoked to white horses, blew their celestial conches.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तत इति । ततो भीष्मादिशङ्खोद्घोषानन्तरमेव श्वेतैर्हयैर्युक्ते महति पूज्ये स्यन्दने रथे स्थितौ माधवः पाण्डवोऽर्जुनश्च दिवि भवौ दिव्यौ शङ्खौ प्रदध्मतुः ।  
+उक्तमेव विस्पष्टयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तत इति । ततः प्रतिपक्षयुद्धप्रवृत्त्यनन्तरं माया लक्ष्म्या धवो माधवः पाण्डवश्चैव, परिसरवर्तिनौ कृष्णार्जुनौ पराक्रमान्वितैः श्वेताश्वैः युक्ते महत्यप्रधृष्ये स्यन्दने स्थितौ दिव्यावप्राकृतौ शङ्खौ प्रदध्मतुः पूरितवन्तावित्यर्थः ।  
+तयोर्दिव्यत्वं स्फोरयति—  
+पाञ्चजन्यमिति । स्वार्थसंयोगतो हृष्यन्तीति हृषीकाणि इन्द्रियाणि, तेषामधीशत्वात् हृषीकेशो भगवान् । शत्रूञ्जित्वा तद्धनापहरणाद् धनंजयो ऽर्जुनः । पञ्चजनासुरदेहजं पाञ्चजन्यनामकं शङ्खम् । देवेन इन्द्रेण दत्तं देवदत्तनामकं शङ्खम् । प्रदध्मतुरिति पूर्वेणान्वयः ।  
+कृष्णार्जुनयुद्धोत्साहानन्तरं भीमादीनां चतुर्णां प्रवृत्तियाह—
 </details>
 </details>
 
@@ -129,6 +154,11 @@ starts from 2.11.
 ॥1.14॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Then seated in their great chariot yoked to white horses, Mâdhava and the Pândava (Arjuna) blew their divine conches.
+</details>
 </details>
 
 </div>
@@ -144,6 +174,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+माधवः पाण्डवश्चैव दिव्यौ शंखौ प्रदध्मतुः ।  
+पांचजन्यं हृषीकेशो देवदत्तं धनंजयः ॥ १५ ॥
 </details>
 </details>
 
@@ -227,6 +263,16 @@ seated in the magnificent chariot, yoked with white horses, blew divine conches.
 magnificent; स्यन्दने in the chariot; स्थितौ seated; माधवः Madhava;
 पाण्डवः Pandava; the son of Pandu; च and; एव also; दिव्यौ divine; शङ्खौ
 conches; प्रदध्मतुः blew.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Then, seated in a great chariot to which white horses were yoked, Mādhava (Sri Krishna) and Pāṇḍava (Arjuna) blew their celestial conchs.
+</details>
+
+<details><summary>Telang</summary>
+
+Then, too, Mâdhava and the son of Pându (Arguna), seated in a grand chariot to which white steeds were yoked, blew their heavenly conchs.
 </details>
 </details>
 

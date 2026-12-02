@@ -48,6 +48,15 @@ title = "25 दैवमेवापरे यज्ञम्"
 'sacrifice' is used in the sense of the oblation, the ladle etc., reired for performing a sacrifice and therefore they are said to constitute
 'sacrificing.' These are of the nature of Brahman. 'Offer by means of sacrifice' indicates the ladle and other implements for the accomplishment of sacrifice.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+24½. 'Some Yogīs devoutly observe the Daiva-yajña only.
+
+'Others pour into Brahma-fire, yajña with yajña'.footnote{Cp: 'Yajñēna yajñam ayajanta Devāḥ.' (Tait: Up°. Purusha-sūkta).} Here, with yajña refers to the apparatus, food etc., used in the (Vedic) Sacrifices.
+
+'By Brahma-apparatus, the Brahma-oblation' &c (iv-
+</details>
 </details>
 
 </div>
@@ -196,6 +205,7 @@ than the sacrifices involving (sacrificial) materials'.
 स्तोतुम्।
 </details>
 
+
 <details><summary>रामरायः - २५</summary>
 
 दैवमिति। देवानामयं दैवः ‘तस्येद’मित्यण्। देवयजनसाधन इत्यर्थः। यज्ञोऽपूर्वः, तत्साधकं कर्म वा। यज्ञस्योपासना- सम्भवादुपासनमिह करणमेवेत्याह— कुर्वन्तीति। [^१_२४२]कर्मयज्ञोऽयं सर्वत्र प्रसिद्ध एवेति भावः। साक्षादपरोक्षादिति श्रुतावपरोक्षादिति पञ्चमी प्रथमार्थे छान्दसी, अपरोक्षमित्यर्थः। साक्षात् करणव्यापारं विनैवेत्यर्थः। आत्मत्वादिति भावः। सर्वान्तरः सर्वेषामन्नमया- द्यानन्दमयान्तानां पञ्चानां कोशानामान्तरः अन्तः स्थितः, जगदन्तःस्थितः इति वा। अशनाया क्षुत्। आदिपदात् सुखदुःखादि- ग्रहणम्। नेति नेतीति श्रुत्या निरस्ता अशेषा विशेषाः भेदा यस्मिन् तत् , अस्थूलमनण्वह्रस्वमित्येवं स्थूलत्वाणुत्वह्रस्वत्वादयः सर्वे विशेषाः आत्मनि निराकृता इत्यर्थः। ब्रह्मणि अग्नित्वारोपणं किंविवक्षयेत्यत आह— होमाधिकरणविवक्षयेति। हविरादिहोमस्य अग्नेरधिकरणत्वादिति भावः। अत एवाग्नावित्यधिकरणे सप्तमी। कोऽसावात्मेत्यत आह— परमार्थत इत्यादि। यथा परमार्थतो महाकाश एव घटाद्युपाधिवशाद् घटाकाशादिभेदेन व्यवह्रियते, तथा परमार्थतो ब्रह्मैव बुद्ध्याद्युपाधिवशादात्मेति व्यवह्रियते। अस्मिंश्च बुद्ध्याद्यवच्छिन्ने आत्मनि बुद्ध्याद्युपाधिधर्माः अज्ञानेनाध्यस्ताः। अत एवाहं सुखी दुःखी काणो बधिरः स्थूलः कृश इत्यादिव्यवहारः। बुद्ध्यादीत्यादिपदान्मनःप्राणेन्द्रियदेहग्रहणम्।  
@@ -213,6 +223,23 @@ than the sacrifices involving (sacrificial) materials'.
 [^१_२४३]: ब्रह्माग्नावपरे यज्ञं यज्ञेनैवोपजुह्वति इत्यस्य— अपरे स्रुगादिसाधनेन ब्रह्माग्नौ हविः प्रक्षिपन्ति इति तदभिमतोऽर्थः। 
 
 [[२४३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Other yogins resort to sacrifices to Gods; in the fire of Brahman others offer the Self by the Self.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दैवमिति । देवानिन्द्रादीनुद्दिश्य प्रवृत्तो यज्ञो दैवस्तं दैवमेव यज्ञं श्रौतं स्मार्तं चापरे मोक्षकामा योगिनः कर्मयोगिनो गृहिणश्चित्तशुद्ध्यर्थं पर्युपासतेऽनुतिष्ठन्तीति दैव एव वैदिको यज्ञो गृहिणां कर्तव्य इति सूचयित्वा ब्रह्मविदां यतीनां त्वयमेव यज्ञः कर्तव्यो मुक्त्यर्थमित्युक्तमेव ज्ञानयज्ञं प्रकारान्तरेण वर्णयति- ब्रह्माग्नाविति । अपरे गृहिभ्यो भिन्ना यतयः श्रवणादिभिर्विज्ञातात्मतत्त्वाः स्वयं ब्रह्माग्नौ ऽसत्यं ज्ञानमनन्तं ब्रह्मऽ, ऽआनन्दो ब्रह्मऽ, ऽतदेतद्ब्रह्मापूर्वमनपरम्ऽ इत्यादिश्रुतिप्रसिद्धं निरस्ताशेषविशेषं सच्चिदानन्दघनं यत्परं ब्रह्म तदेवाग्निरविद्यातत्कार्यदावदाहकत्वात्सोपाधिकात्माहुतिप्रक्षेपस्याधिकरणत्वाच्च परं ब्रह्माग्निरित्युच्यते । तस्मिन् ब्रह्माग्नौ यज्ञं पामरैरहं भोक्तेति विषयोपभोगैरिज्यत इति यज्ञ आत्मा सोपाधिकस्तं यज्ञं वस्तुतो निर्विशेषमप्यध्यासतो बुद्ध्याद्युपाधियुक्तमात्मानमाहुतिनिक्षेपणकाले यज्ञेनात्मना निर्विशेषस्वरूपेणैव ब्रह्मणि जुह्वति । अहं ब्रह्मास्मीत्यहमित्यहंपदार्थं सोपाधिकवत्प्रतीयमानं विवेकवृत्त्या निर्विशेषं भावयित्वा ब्रह्माभिन्नमनुभवन्तीत्यर्थः । यद्वा यज्ञमात्मानं सोपाधिकं यज्ञेन ऽयज्ञो वै विष्णुःऽ इति श्रवणात्सोपाधिकेनेश्वरेण सहैव जुह्वति । सोपाधिकमीश्वरं सोपाधिकमात्मानं चोभौ तत्तदुपाधिमपोह्य चोभयोरधिष्ठानभूतेन तुरीयेण निर्विशेषेण ब्रह्मणाऽभिन्नौ पश्यन्ति । यथा तरङ्गबुद्बुदौ तन्नामरूपापोहेन तदाधारभूतसमुद्रेणाऽभिन्नौ पश्यन्ति तद्वदित्यर्थः ।  
+एवं ब्रह्मविदां कर्तव्यं ज्ञानयज्ञं विधायाथाऽब्रह्मविदां कर्तव्यानि यज्ञान्तराण्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दैवमिति । अपरे योगिनः कर्मठाः येनेज्यन्ते देवा इन्द्रादय इति दैवो यज्ञः, तमेव पर्युपासते श्रद्धया कुर्वन्तीत्यर्थः । एवकारेणेन्द्रादिषु ब्रह्मबुद्धिराहित्यं द्योत्यते, तेषां बलीवर्दौपम्यमतित्वेन कर्मठत्वात् । तद्विपरीता ज्ञानिनः किं कुर्वन्तीति तत्राह—ब्रह्मेति । अपरे कर्मादावकर्मार्मादिदर्शिनो ब्रह्मात्मनिष्ठाः संन्यासिनः स्वाज्ञदृष्ट्यारोपिताविद्याद्वैयतत्कार्यजातम् ‘नेति नेति’ इति निरस्ताशेषसामान्यविशेषं प्रत्यक्सुखाभिन्नं परमसुखं ब्रह्मशब्दार्थः । ब्रह्म च तदग्निश्चेति ब्रह्माग्निः, तस्मिन् ब्रह्माग्नौ स्वाज्ञारोपितकर्तृत्वादिकर्मवन्तं परमार्थतः तदतीतं त्वंपदार्थाभिधानं यज्ञमविद्याद्वयतत्कार्यरहितेन यज्ञस्वरूपाभिधानतत्पदलक्ष्येणैवोपजुह्वति जीवपरैक्यमेव सदा भावयन्तीत्यर्थः । यद्वा देहेन्द्रियादिव्यापाररूपं कर्मैव यज्ञः, तं ब्रह्मार्पणमित्याद्युक्तज्ञानयज्ञेनैवोपजुह्वति । अतद्धोमप्रकरणादतत्कार्यजातं तन्मात्रत्वेन प्रविलापयन्तीत्यर्थः ।  
+नैष्ठिकब्रह्मचारिणः किं कुर्वन्तीति तत्राह --
 </details>
 </details>
 
@@ -256,6 +283,11 @@ than the sacrifices involving (sacrificial) materials'.
 एवं तर्ह्यग्रतो जातं तं पुरुषं यज्ञं भगवन्तं प्रति बर्हिषि
 प्रौक्षन्नित्यर्थः स्यात्। स च निर्मूल इत्यत आह **उक्तं** चेति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Some that have obtained self-control perform the contemplation itself of the Deity as Yagna (sacrifice); some others make offerings to Yagna into the fire of Brahman by means of Yagna (sacrifice).
+</details>
 </details>
 
 </div>
@@ -271,6 +303,12 @@ than the sacrifices involving (sacrificial) materials'.
 <details><summary>शङ्करनारायणः</summary>
 
 4.25 Daivam etc. the Devas are the sense-organs that are playful. The yajna that stands based on them is nothing but the act of receiving objects of their own. Certain persons are thoroughly devoted only to that yajna, i.e., they gain the gain of their own Self by examining this (yajna) from its root . That is why they are men of Yoga; for, they are absorbed in the Yoga permanently at all stages. Indeed in Yogin the suffix ini, a synonym of matup, here signifies 'perpetual connection'. Further, they (Yogins) pour, as an offering, the self-same yajna, above defined, into the Brhaman-fire that is insatiable i.e. that cannot be satisfied. Thus \[the verse\] has been interpreted by some. However, the Sage (the author of the Gita) does not violate the context. Hence, that meaning which exists in his heart we shall show : Certain masters of Yoga perform godly sacrifice i.e., sacrifice, consisting of external objects, and intending only deities like Indra etc., of varied forms. Further, with a single conviction that 'It is a Yajna and a thing to be performed', i.e., with no craving for fruit, they offer the same sacrifice, that is being performed, into the Brahman - fire which is insatiable i.e., difficult to satisfy. Thus even those, who perform sacrificial rites with material objects, attain the Supreme Brahman. For, it is going to be declared in the seel : 'All these persons too have understood sacrifice' (IV, 30 below). The Vedic text also \[says\] : 'The gods offered sacrifice \[just\] as sacrifice'. (RV, I, 164, 50; TS, III, v, II, 5; etc.)
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+दैवमेवापरे यज्ञं योगिनः समुपासते ।  
+ब्रह्माग्नावपरे यज्ञं यज्ञेनैवोपजुह्वति ॥ २५ ॥
 </details>
 </details>
 
@@ -358,6 +396,16 @@ connected with the devas and offer that yajna, simply as a yajna, into the insat
 offer as sacrifice.Commentary Some Yogis who are devoted to Karma Yoga perform sacrificial rites to the shining ones or Devas (gods). The second Yajna is JnanaYajna or the wisdom sacrifice performed by those who are devoted to Jnana Yoga. The oblation in this sacrifice is the Self. Yajna here means the Self. The Upadhis or the limiting adjuncts such as the physical body; the mind; the intellect; etc.; which are superimposed on Brahman through ignorance are sublated and the identity of the individual soul with the Supreme Soul or Brahman is realised. To sacrifice the self in Brahman is to know through direct cognition
 (Aparoksha Anubhuti) that the individual soul is identical with Brahman.
 This is the highest Yajna. Those who are established in Brahman; those who have realised their oneness with the Supreme Soul or Paramatma perform this kind of sacrifice. This is superior to all other sacrifices.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sacrifices to the gods alone other (Karma-) Yogins resort to. (Still) others offer the sacrifice by way of a sacrifice in the fire of Brahman alone.
+</details>
+
+<details><summary>Telang</summary>
+
+Some devotees perform the sacrifice to the gods, some offer up the sacrifice by the sacrifice itself in the fire of Brahman.
 </details>
 </details>
 

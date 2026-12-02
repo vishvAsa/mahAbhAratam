@@ -31,6 +31,11 @@ title_full = "135 मर्यादाका पालन करने-कर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old story of a robber who having in this would been observant of restraints did not meet with destruction in the next.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -61,6 +66,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There was a robber of the name of Kayavya, born of a Kshatriya father and a Nishada mother. Kayavya was a practiser of Kshatriya duties. Capable of smiting, possessed of intelligence and courage, conversant with the scriptures, destitute of cruelty, devoted to the Brahmanas, and worshipping his seniors and preceptors with reverence, he protected the ascetics in the observance of their practices. Though a robber, he still succeeded in winning felicity in heaven. Morning and evening he used to excite the wrath of the deer by chasing them. He was well conversant with all the practices of the Nishadas as also of all animals living in the forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +125,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Well acquainted with the requirements of time and place, he roved over the mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +191,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Acquainted as he was with the habits of all animals, his arrows never missed their aim, and his weapons were strong.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुमांसैर्मूलफलैरन्नैरुच्चावचैरपि ।  
@@ -203,6 +223,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alone, he could vanquish many hundreds of troops. He worshipped his old, blind, and deaf parents in the forest every day. With honey and flesh and fruits and roots and other kinds of excellent food, he hospitably entertained all persons deserving of honour and did them many good offices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +283,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He showed great respect for those Brahmanas that had retired from the world for taking up their residence in the woods. Killing the deer, he often took flesh to them. As regards those that were unwilling, from fear of others, to accept gifts from him because of the profession he followed, he used to go to their abodes before dawn and leave flesh at their doors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +350,15 @@ _डाकू बोले—_ तुम देश, काल और मुह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One day many thousands of robbers, destitute of compassion in their conduct and regardless of all restraints, desired to elect him as their leader.' [^g12_12_135_1_n1]
+
+[^g12_12_135_1_n1]: It is always reproachful to accept gifts from persons of questionable character.
+
+"The robbers said, 'Thou art acquainted with the requirements of place and time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथा वक्ष्यसि नः करिष्यामस्तथा तथा।  
@@ -346,6 +385,11 @@ _डाकू बोले—_ तुम देश, काल और मुह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast wisdom and courage. Thy firmness also is great in everything thou undertakest. Be thou our foremost of leaders, respected by us all, We will do as thou wilt direct. Protect us duly, even as a father or mother.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +424,11 @@ _कायव्यने कहा—_ प्रिय बन्धुओ! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Kayavya said, 'Never kill ye a woman, or one that from fear keeps away from the fight, or one that is a child, or one that is an ascetic. One that abstains from fight should never be slain, nor should women be seized or brought away with force.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +490,11 @@ _कायव्यने कहा—_ प्रिय बन्धुओ! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+None of you should ever slay a woman amongst all creatures. Let Brahmanas be always blessed and you should always fight for their good. Truth should never be sacrificed. The marriages of men should never be obstructed. No injury should be inflicted on those houses in which the deities, the Pitris, and guests are worshipped.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतेष्वपि च वै ब्राह्मणो मोक्षमर्हति।  
@@ -489,6 +543,11 @@ _कायव्यने कहा—_ प्रिय बन्धुओ! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Amongst creatures, Brahmanas deserve to be exempted by you in your plundering excursions. By giving away even your all, you should worship them. He who incurs the wrath of the Brahmanas, he for whose discomfiture they wish, fails to find a rescuer in the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +603,11 @@ _कायव्यने कहा—_ प्रिय बन्धुओ! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who speaks ill of the Brahmanas and wishes for their destruction, himself meets with destruction like darkness at sunrise. Residing here, ye shall acquire the fruits of your valour. Troops shall be sent against those that will refuse to give us our dues. The rod of chastisement is intended for the wicked. It is not intended for self-aggrandisement. They who oppress the god deserve death, it is said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्ट्यर्थं विहितो दण्डो न वृद्ध्यर्थं विनिश्चयः।  
@@ -598,6 +662,11 @@ _कायव्यने कहा—_ प्रिय बन्धुओ! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They who seek to aggrandise their fortunes by afflicting kingdoms in unscrupulous ways, very soon come to be regarded as vermin in a dead body. Those robbers again that would conduct themselves by conforming to these restraints of the scriptures, would soon win salvation although leading a plundering life.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये पुनर्धर्मशास्त्रेण वर्तेरन्निह दस्यवः।  
@@ -625,6 +694,11 @@ _कायव्यने कहा—_ प्रिय बन्धुओ! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Those robbers, thus addressed, obeyed all the commands of Kayavya. By desisting from sin, they obtained great prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सर्वमेवानुचक्रुः कायव्यस्यानुशासनम् ।  
@@ -646,6 +720,11 @@ _भीष्मजी कहते हैं—_ राजन्! यह सु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By behaving himself in such a way by thus doing good to the honest and by thus restraining the robbers from bad practices, Kayavya won great success (in the next world). He who always thinks of this narrative of Kayavya will not have any fear from the denizens of the forest, in fact, from any earthly creature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +769,11 @@ _भीष्मजी कहते हैं—_ राजन्! यह सु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such a man will have no fear from any creature, O Bharata! He will have no fear from wicked men. If such a man goes to the forest, he will be able to live there with the security of a king.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

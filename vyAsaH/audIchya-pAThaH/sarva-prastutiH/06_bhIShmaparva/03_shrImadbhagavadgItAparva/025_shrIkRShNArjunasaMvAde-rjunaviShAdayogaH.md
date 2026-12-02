@@ -30,6 +30,13 @@ title_full = "025 (श्रीमद्भगवद्\u200cगीताया�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(This where is the Bhagavad Gita proper starts. I have added the chapter headings to aid in comparison with other translations, they are not part of the original Ganguli text.--John Bruno Hare)
+
+Dhritarashtra said,--"Assembled together on the sacred plain of Kurukshetra from desire of fighting what did my sons and the Pandavas do. O Sanjaya."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः।  
@@ -59,6 +66,11 @@ _धृतराष्ट्र बोले—_ हे संजय! धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya said,--"Beholding the army of the Pandavas arrayed, king Duryodhana, approaching the preceptor (Drona) said these words: Behold, O preceptor, this vast army of the son of Pandu, arrayed by Drupada's son (Dhrishtadyumna), thy intelligent disciple.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +126,11 @@ _संजय बोले—_ उस समय राजा दुर्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There (in that army) are many brave and mighty bowmen, who in battle are equal to Bhima and Arjuna. (They are) Yuyudhana, and Virata, and that mighty car-warrior Drupada, and Dhrishtaketu, and Chekitana, and the ruler of Kasi endued with great energy; and Purujit, and Kuntibhoja, and Saivya that bull among men; and Yudhamanyu of great prowess, and Uttamaujas of great energy; and Subhadra's son, and the sons of Draupadi, all of whom are mighty car-warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र शूरा महेष्वासा भीमार्जुनसमा युधि।  
@@ -157,6 +174,11 @@ _संजय बोले—_ उस समय राजा दुर्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hear, however, O best of regenerate ones, who are the distinguished ones among us, the leader of army. I will name them to thee for (thy) information.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माकं तु विशिष्टा ये तान् निबोध द्विजोत्तम।  
@@ -181,6 +203,11 @@ _संजय बोले—_ उस समय राजा दुर्यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(They are) thyself, and Bhishma, and Karna, and Kripa who is ever victorious; and Aswatthaman and Vikarna, and Saumadatta, and Jayadratha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +265,11 @@ _संजय बोले—_ उस समय राजा दुर्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besides these, are many heroic warriors, prepared to lay down their lives for my sake, armed with diverse kinds of weapons, and all accomplished in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम्।  
@@ -288,6 +320,11 @@ _संजय बोले—_ उस समय राजा दुर्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Our army, therefore, protected by Bhishma, is insufficient.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य संजनयन् हर्षं कुरुवृद्धः पितामहः।  
@@ -333,6 +370,11 @@ _संजय बोले—_ उस समय राजा दुर्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This force, however, of these (the Pandavas), protected by Bhima, is sufficient. Stationing yourselves then in the entrances of the divisions that have been assigned to you, all of you protect Bhishma alone.--(Just at this time) the valiant and venerable grandsire of the Kurus, affording great joy to him (Duryodhana) by loudly uttering a leonine roar, blew (his) conch. Then conches and drums and cymbals and horns were sounded at once and the noise (made) became a loud uproar. Then Madhava and Pandu's son (Arjuna), both stationed on a great car unto which were yoked white steeds, blew their celestial conches.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ।  
@@ -359,6 +401,11 @@ _संजय बोले—_ उस समय राजा दुर्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Hrishikesha blew (the conch called) Panchajanya and Dhananjaya (that called) Devadatta; and Vrikodara of terrible deeds blew the huge conch (called) Paundra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाञ्चजन्यं हृषीकेशो देवदत्तं धनंजयः।  
@@ -378,6 +425,11 @@ _संजय बोले—_ उस समय राजा दुर्यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Kunti's son king Yudhishthira blew (the conch called) Anantavijaya; while Nakula and Sahadeva, (those conches called respectively) Sughosa and Manipushpaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +452,11 @@ _संजय बोले—_ उस समय राजा दुर्यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that splendid bowman, the ruler of Kasi and that mighty car-warrior, Sikhandin, Dhrishtadyumna, Virata, and that unvanquished Satyaki, and Drupada, and the sons of Draupadi, and the mighty-armed son of Subhadra--all these, O lord of earth, severally blew their conches.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +505,27 @@ _संजय बोले—_ उस समय राजा दुर्यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that blare, loudly reverberating through the welkin, and the earth, rent the hearts of the Dhartarashtras. Then beholding the Dhartarashtra troops drawn up, the ape-bannered son of Pandu, rising his bow, when, the throwing of missiles had just commenced, said these words, O lord of earth, to Hrishikesha. [^g6_6_25_3_n1] [^g6_6_25_3_n2] [^g6_6_25_3_n3] [^g6_6_25_3_n4]
+
+[^g6_6_25_3_n1]: The text of the Gita has come down to us without, it may be ventured to be stated, any interpolation. The difference of reading are few and far between. For Jayadratha some texts read tathaivacha.
+
+[^g6_6_25_3_n2]: The words Aparyaptam and Paryaptam have exercised all commentators. If paryaptam is sufficient (as it certainly is), aparyaptam may mean either more or less than sufficient. The context, however, would seem to show that Duryodhana addressed his preceptor in alarm and not with confidence of success, I, therefore, take aparyaptam to be less than sufficient.
+
+[^g6_6_25_3_n3]: It has been observed before that Schlegel renders the names of these conches as Gigantea, Theodotes, Arundinca, Triumpphatrix, Dulcisona, and Gemmiflora, and that Professor Wilson approves of them.
+
+[^g6_6_25_3_n4]: It seems a fashion to doubt the etymology of this word, as if commentators of the learning of Sreedhara and Sankara, Anandagiri and Nilakantha even upon a question of derivation and grammar can really be set aside in favour of anything that may occur in the Petersburgh lexicon. Hrishikesa means the lord of the senses.
+
+"Arjuna said,--'O thou that knoweth no deterioration, place my car (once) between the two armies, so that I may observe these that stand here desirous of battle, and with whom I shall have to contend in the labours of this struggle. I will observe those who are assembled here and who are prepared to fight for doing what is agreeable in battle to the evil-minded son of Dhritarashtra.'" [^g6_6_25_4_n1]
+
+[^g6_6_25_4_n1]: Ranasamudyame may also mean "at the outset of battle."
+
+Sanjaya continued,---'Thus addressed by Gudakesa, O Bharata, Hrishikesa, placing that excellent car between the two armies, in view of Bhishma and Drona and all the kings of the earth, said,--'Behold, O Partha these assembled Kurus,--And there the son of Pritha beheld, standing (his) sires and grandsons, and friends, and father-in-law and well-wishers, in both the armies. Beholding all those kinsmen standing (there), the son of Kunti, possessed by excessive pity, despondingly said (these words).
+
+"Arjuna said,--'Beholding these kinsmen, O Krishna, assembled together and eager for the fight, my limbs, become languid, and my mouth becomes dry. My body trembles, and my hair stands on end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +678,11 @@ _संजय बोले—_ हे धृतराष्ट्र! अर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gandiva slips from my hand, and my skin burns.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापश्यत् स्थितान् पार्थः पितॄनथ पितामहान्।  
@@ -631,6 +714,11 @@ _संजय बोले—_ हे धृतराष्ट्र! अर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am unable to stand (any longer); my mind seems to wander.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -737,6 +825,11 @@ _अर्जुन बोले—_ हे कृष्ण! युद्धक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I behold adverse omens, too, O Kesava. I do not desire victory, O Krishna, not sovereignty, nor pleasures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमित्तानि च पश्यामि विपरीतानि केशव।  
@@ -756,6 +849,11 @@ _अर्जुन बोले—_ हे कृष्ण! युद्धक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of what use would sovereignty be to us, O Govinda, or enjoyments, or even life, since they, for whose sake sovereignty, enjoyments, and pleasures are desired by us, are here arrayed for battle ready to give up life and wealth, viz., preceptors, sires, sons and grandsires, maternal uncles, father-in-laws, grandsons, brother-in-laws, and kinsmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +899,11 @@ _अर्जुन बोले—_ हे कृष्ण! युद्धक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I wish not to slay these though they slay me, O slayer of Madhu, even for the sake of the sovereignty of the three worlds, what then for the sake of (this) earth?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -858,6 +961,11 @@ _अर्जुन बोले—_ हे कृष्ण! युद्धक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What gratification can be ours, O Janardana, by slaying the Dhartarashtras? Even if they be regarded as foes, sin will overtake us if we slay them. Therefore, it behoveth us not to slay the sons of Dhritarashtra who are our own kinsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्य धार्तराष्ट्रान् नः का प्रीतिः स्याज्जनार्दन।  
@@ -880,6 +988,11 @@ _अर्जुन बोले—_ हे कृष्ण! युद्धक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How, O Madhava can we be happy by killing our own kinsmen?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मान्नार्हा वयं हन्तुं धार्तराष्ट्रान् स्वबान्धवान्।  
@@ -901,6 +1014,11 @@ _अर्जुन बोले—_ हे कृष्ण! युद्धक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even if these, with judgments perverted by avarice, do not see the evil that ariseth from the extermination of a race, and the sin of internecine quarrels, why should not we, O Janarddana, who see the evils of the extermination of a race, learn to abstain from that sin? A race being destroyed, the eternal customs of that race are lost; and upon those customs being lost, sin overpowers the whole race. From the predominance of sin, O Krishna, the women of that race become corrupt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -966,6 +1084,11 @@ _अर्जुन बोले—_ हे कृष्ण! युद्धक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the women becoming corrupt, an intermingling of castes happeneth, O descendant of Vrishni. This intermingling of castes leadeth to hell both the destroyer of the race and the race itself. The ancestors of those fall (from heaven), their rites of pinda and water ceasing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्माभिभवात् कृष्ण प्रदुष्यन्ति कुलस्त्रियः।  
@@ -1016,6 +1139,11 @@ _अर्जुन बोले—_ हे कृष्ण! युद्धक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By these sins of destroyers of races, causing intermixture of castes, the rules of caste and the eternal rites of families become extinct.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दोषैरेतैः कुलघ्नानां वर्णसंकरकारकैः ।  
@@ -1035,6 +1163,11 @@ _अर्जुन बोले—_ हे कृष्ण! युद्धक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We have heard, O Janarddana, that men whose family rites become extinct, ever dwell in hell.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1056,6 +1189,11 @@ _अर्जुन बोले—_ हे कृष्ण! युद्धक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, we have resolved to perpetrate a great sin, for we are ready to slay our own kinsmen from lust of the sweets of sovereignty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो बत महत्पापं कर्तुं व्यवसिता वयम्।  
@@ -1075,6 +1213,17 @@ _अर्जुन बोले—_ हे कृष्ण! युद्धक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Better would it be for me if the sons of Dhritarashtra, weapon in hand, should in battle slay me (myself) unavenging unarmed.--'" [^g6_6_25_6_n1] [^g6_6_25_6_n2] [^g6_6_25_6_n3]
+
+[^g6_6_25_6_n1]: The meaning is that even for the sake of such a rich reward in prospect I would not kill persons so dear and near to me. I would much rather suffer them strike me, myself not returning their blows.
+
+[^g6_6_25_6_n2]: The word is atatayinas.
+
+[^g6_6_25_6_n3]: Most editions read savandhavam "with (their) kinsmen or friends," I think, however, that swa (own) for (with) is the correct reading. K. T. Telang adopts it in his translation published ill Vol. VIII of the Sacred Books of the East.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1105,6 +1254,15 @@ _अर्जुन बोले—_ हे कृष्ण! युद्धक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sanjaya continued,--"Having spoken thus on the field of battle, Arjuna, his mind troubled with grief, casting aside his bow and arrows, sat down on his car."
+
+[Here ends the first lesson entitled "Survey of Forces" in the dialogue between Krishna and Arjuna of the Bhagavadgita, the essence of religion, the knowledge of Brahma, and the system of Yoga, comprised within the Bhishma Parva of the Mahabharata of Vyasa containing one hundred thousand verses.] [^g6_6_25_8_n1]
+
+[^g6_6_25_8_n1]: In some editions this lesson is stated to be "Arjuna's grief." The description of the lesson again is given in fewer words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

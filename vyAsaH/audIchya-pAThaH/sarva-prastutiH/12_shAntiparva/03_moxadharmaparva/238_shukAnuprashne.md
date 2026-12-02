@@ -29,6 +29,11 @@ title_full = "238 नाना प्रकारके भूतोंकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'These, then, are the obligatory acts ordained for Brahmanas. One possessed of knowledge always attains to success by going through (the prescribed) acts. If no doubt arises in respect of acts, then acts done are sure to lead to success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा पूर्वतरा वृत्तिर्ब्राह्मणस्य विधीयते।  
@@ -55,6 +60,11 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The doubt to which we refer is this: whether acts are obligatory or whether they are optional. As regards this (doubt about the true character of acts, it should be said that), if acts are ordained for man for inducing knowledge (by which alone Brahma or Emancipation is to be attained, even then) they should be regarded as obligatory (and not optional).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +112,11 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall now discourse on them by the light of inferences and experience. Listen to me. With respect to acts some men say that Exertion is their cause. Others say that Necessity is their cause. Others, again, maintain that Nature is the cause. Some say that acts are the result of both Exertion and Necessity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरुषं कारणं केचिदाहुः कर्मसु मानवाः।  
@@ -121,6 +136,11 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some maintain that acts flow from Time, Exertion, and Nature. Some say that of the three (viz., Exertion, Necessity, and Nature), one only (and not the other two) is the cause. Some are of opinion that all the three combined are the cause.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +182,13 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some persons that are engaged in the performance of acts say, with respect to all objects, that they exist, that they do not exist, that they cannot be said to exist, that they cannot be said not to exist, that it is not that they cannot be said to exist, and lastly, that it is not that they cannot be said not to exist.
+
+(These then are the diverse views entertained by men). They, however, that are Yogins, behold Brahma to be the universal cause. The men of the Treta, the Dwapara, and the Kali Yugas are inspired with doubts. The men, however, of the Krita Yuga are devoted to penances, possessed of tranquil souls, and observant of righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रेतायां द्वापरे चैव कलिजाश्च ससंशयाः।  
@@ -182,6 +209,11 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In that age all men regard the Richs, the Samans, and the Yajuses as identical not withstanding their apparent diversity. Analysing desire and aversion, they worship only penance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपृथग्दर्शनाः सर्वे ऋक्सामसु यजुःषु च।  
@@ -201,6 +233,11 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Devoted to the practice of penances, steadfast in them, and rigid in their observance, one obtains the fruition of all desires by penances alone. By penance one attains to that by becoming which one creates the universe. By penance one becomes that in consequence of which one becomes the puissant master of all things.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +279,11 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Brahma has been expounded in the declarations of the Vedas. For all that, Brahma is inconceivable by even those that are conversant with those declarations. Once more has Brahma been declared in the Vedanta. Brahma, however, cannot be beheld by means of acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदुक्तं वेदवादेषु गहनं वेददर्शिभिः।  
@@ -261,6 +303,13 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sacrifice ordained for Brahmans consists in japa (meditation and recitation), that for Kshatriyas consists in the slaughter of (clean) animals for the gratification of the deities; that for Vaisyas consists in the production of crops and, the keep of domestic animals; and that for Sudras in menial service of the: three other orders.
+
+By observing the duties laid down for him and by studying the Vedas and other scriptures, one becomes a Dwija (regenerate).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +333,11 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whether one does any other act or not, one becomes a Brahmana by becoming the friend of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिनिष्ठितकार्यो हि स्वाध्यायेन द्विजो भवेत्।  
@@ -304,6 +358,11 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the beginning of Treta, the Vedas and sacrifices and the divisions of caste and the several modes of life existed in, their entirety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रेतादौ केवला वेदा यज्ञा वर्णाश्रमास्तथा।  
@@ -323,6 +382,11 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence, however, of the duration of life being decreased in Dwapara, those are overtaken by decline. In the Dwapara age as also in the Kali, the Vedas are overtaken by perplexity. Towards the close of Kali again, it is doubtful if they ever become even visible to the eye. In that age, the duties of the respective order disappear, and men become afflicted by iniquity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +428,11 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The juicy attributes of kine, of the earth, of water, and (medicinal and edible) herbs, disappear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मान्तर्हिता वेदा वेदधर्मास्तथाऽऽश्रमाः ।  
@@ -383,6 +452,11 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through (universal) iniquity the Vedas disappear and with them all the duties inculcated in them as also the duties in respect of the four modes of life. They who remain observant of the duties of their own order become afflicted, and all mobile and immobile objects undergo a change for the worse. As the showers of heaven cause all products of the earth to grow, after the same manner the Vedas, in every age, cause all the angas to grow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +498,13 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, Time assumes diverse shapes. It has neither beginning nor end. It is Time which produces all creatures and again devours them. I have already spoken of it to thee. Time is the origin of all creatures;
+
+Time is that which makes them grow; Time is that which is their destroyer; and lastly it is time that is their ruler.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चेदं प्रभवः स्थानं भूतानां संयमो यमः।  
@@ -443,6 +524,11 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Subject to pairs of opposites (such as heat and cold, pleasure and pain, etc.), creatures of infinite variety rest on Time according to their own natures (without being otherwise than how they have been ordained by supreme Brahma).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

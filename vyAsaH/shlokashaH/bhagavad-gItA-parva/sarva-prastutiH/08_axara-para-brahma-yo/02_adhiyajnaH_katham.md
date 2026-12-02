@@ -40,6 +40,11 @@ title = "02 अधियज्ञः कथम्"
 
 8.1 8.2 Arjuna said What are that brahman, Adhyatma and Karma which have been mentioned as what should be known by those who aspire for release from old age and death while they take refuge with the Lord; What are Adhibuta and Adhidaiva, which should be known by the aspirants for wealth; Who is Adhiyajna that is to be known by the three groups as their dying hour. In what manner are You to be known by these three groups who are self-controlled;
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Who, Madhusūdana!, and how, is the Adhiyajña in this body; and how art Thou known by the mind-fixt (bhaktas) at their departing time?
+</details>
 </details>
 
 </div>
@@ -117,11 +122,24 @@ title = "02 अधियज्ञः कथम्"
 कथयेत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 अधियज्ञ इति। हे मधुसूदन! अस्मिन् देहे कोऽधियज्ञः? कथं चिन्तनीय इति शेषः। प्रयाणकाले च त्वं नियतात्मभिः कथं ज्ञेयोऽसि?॥२॥
 
 [[४११]]
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अधियज्ञ इति । ‘विज्ञानं यज्ञं तनुते’ इति, ‘यज्ञो वै विष्णुः’ इति यज्ञमधिष्ठायावस्थितेरुभयत्रान्यत्रापि च संभवादत्र विज्ञानात्मा वा विष्णुर्वान्यो वा को विवक्षितः । स चात्र देहे कथं तिष्ठति साकारेण वाप्युत निराकारेण बुद्ध्याद्यन्यतमो वा भिन्नो वा । किंच प्रयाणकालेऽपि नियतात्मभिः समाहितचित्तैस्त्वं कथं केन प्रकारेण ज्ञेयो ज्ञातव्योऽसि । सगुणरूपेण निर्गुणरूपेण वान्येन रूपेण वान्यथा वा सर्वं सम्यग्वक्तव्यमिति पृच्छति ।  
+किं तद्ब्रह्मेत्यादिना सप्तानामप्युक्तानां प्रश्नानां क्रमेण प्रष्टुरर्थावबोधसांकर्याय स्वाभिमतमर्थं श्रीभगवानुवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+किमिति । क्षराक्षरादिविभागास्पृष्टसत्तासामान्यरूपत्वात् हे पुरुषोत्तम ! ऽते ब्रह्म तद्विदुःऽ इत्यत्र यद्ब्रह्म मुमुक्षुभिः वेदितव्यं तत्किं सकलं निष्कलं वा, ब्रह्मशब्दस्योभयार्थसंभवात् । कृत्स्नमध्यात्ममित्यत्रात्मानं देहमधिकृत्य भवतीत्यध्यात्मम् । तत्किं श्रोत्रादिकरणग्रामः तत्प्रत्यगात्मा वा, तयोरध्यात्मत्वाविशेषात् । कर्म चाखिलमित्यत्र किं तत्कर्म कृष्यादिर्यज्ञादिर्वा, ऽविज्ञानं यज्ञं तनुते, कर्माणि तनुते ऽपि चऽ इत्यत्र द्वैविध्यदर्शनात् । साधिभूताधिदैवमित्यत्र भूतान्यधिकृत्य भवतीत्यधिभूतम् । तत्किं पृथिव्यादिकार्यैकदेशं तत्समग्रं वा तयोरप्यधिभूतत्वाविशेषात् । दैवमधिकृत्य भवतीत्यधिदैवम् । तत्किमुच्यते ? देवताऽन्तरज्ञानं तदन्तर्यामि चैतन्यं वा, तयोरपि देवतात्वस्य तुल्यत्वात् । हे मधुसूदन ! साधियज्ञं चेत्यत्र यज्ञमधिकृत्य भवतीति अधियज्ञः कः विज्ञानात्मा परमात्मा वा ? स कथं केन प्रकारेण चिन्त्यः ? किं तादात्म्येनात्यन्ताभेदेन वा ? येन केन वा स चिन्त्यो भवतु, सो ऽस्मिन्देहे किं वर्तते तद्वहिर्वा ? देहे वर्तमानो ऽपि को ऽसौ बुद्ध्यादिः तद्व्यतिरिक्तो वा ? अधियज्ञः कथं को ऽत्र इति न प्रश्नभेदः, प्रकारभेदसंभवात् । प्रयाणकाले ऽपि चेत्यत्र नियतः आत्मा ऽन्तःकरणं येषां तैः नियतात्मभिः त्वद्भक्तैः कथं केन प्रकारेण सगुणत्वेन निर्गुणत्वेन वा ज्ञेयो ऽसि ? तत्सर्वं वदेत्यर्थः ॥ १, २ ॥  
+अर्जुनकृतप्रश्नक्रमेण प्रतिवचनं सर्वज्ञो भगवानुवाच—
 </details>
 </details>
 
@@ -145,6 +163,11 @@ title = "02 अधियज्ञः कथम्"
 तेनानन्तर्यलक्षणाऽपि सङ्गतिः सिद्धा तत्प्रसङ्गेनैव
 मरणकालकर्तव्याद्युपदेशात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Who is Adhiyagna in this body and how, O Madhusudana? And how at the hour of departing art Thou known by those that have controlled the mind?
+</details>
 </details>
 
 </div>
@@ -160,6 +183,12 @@ title = "02 अधियज्ञः कथम्"
 <details><summary>शङ्करनारायणः</summary>
 
 8.1-2 What has been introduced by the Bhagavat by saying 'They know that Brahmn etc.,' \[at the end of the last chapter\], the same \[the Sage\] decides by raising nine estions \[as follows\] : Kim tad Brahman etc. Adhiyajnah etc. Who and how is the adhiyajna ; Who in this body ; : 'does reside' may be supplimented.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अधियज्ञः कथं कोऽत्र देहेऽस्मिन् मधुसूदन ।  
+प्रयाणकाले च कथं ज्ञेयोऽसि नियतात्मभिः ॥ २ ॥
 </details>
 </details>
 
@@ -257,6 +286,16 @@ Is this the Para Brahman (Supreme Being) or any special god Is it of the same fo
   
 they lose their vitality) how can the man of onepointedness and of steadfast mind know the LordO Lord Madhusudana Thou art allmerciful.
 Thou hast killed Madhu and removed the miseries of the people. Even so Thou canst remove my difficulties and doubts very easily. This is nothing for Thee; the omniscient Lord. (This is the reason why Arjuna addresses the Lord by the name Madhusudana.)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Who and how is the Adhiyajna in this body, O slayer of Madhu (Sri Krishna)? And how are You known at the time of death by the self-restrained?
+</details>
+
+<details><summary>Telang</summary>
+
+And who is the Adhiyagña, and how in this body, O destroyer of Madhu? And how, too, are you to be known at the time of departure (from this world) by those who restrain their selfs?
 </details>
 </details>
 

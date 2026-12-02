@@ -81,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'That lady of eyes like lotus petals, having indulged in copious lamentations, and burning with grief, at last lost her senses and fell down on the Earth. Regaining consciousness and seeing Ulupi, the daughter of the snake chief, queen Chitrangada endued with celestial beauty, said unto her these words, 'Behold. O Ulupi, our ever-victorious husband slain in battle, through thee, by my son of tender years. Art thou conversant with the practices of the respectable?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूपि पश्य भर्तारं शयानं निहतं रणे।  
@@ -100,6 +105,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Art thou a wife devoted to thy lord? It is through thy deed that thy husband is laid low, slain in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +137,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If Dhananjaya hath offended against thee in every respect, do thou forgive him I solicit thee, do thou revive that hero. O righteous lady, thou art conversant with piety. Thou art, O blessed one, known (for thy virtues) over the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंतु सर्वापराधोऽयं यदि तेऽद्य धनंजयः।  
@@ -147,6 +162,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How is it that having caused thy husband to be slain by my son, thou dost not indulge in grief? O daughter of the snake chief, I do not grieve for my slain son. I grieve for only my husband who has received this hospitality from his son.' Having said these words unto the queenly Ulupi, the daughter of the snake chief, the illustrious Chitrangada proceeded to where her husband lay on the Earth and addressing him, said, 'Rise, O dear lord, thou occupiest the foremost place in the affections of the Kuru king (Yudhishthira).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ननु त्वमार्ये धर्मज्ञा त्रैलोक्यविदिता शुभे।  
@@ -166,6 +186,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here is that steed of thine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +244,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It has been set free by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठ कुरुमुख्यस्य प्रियमुख्य मम प्रिय।  
@@ -265,6 +295,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily, O puissant one, this sacrificial steed of king Yudhishthira the just, should be followed by thee. Why then dost thou lie still on the Earth? My life-breaths depend on thee, O delighter of the Kurus. How is it that he who is the giver of other people's life-breaths casts off his own life-breaths today?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयि प्राणा ममायत्ताः कुरूणां कुरुनन्दन।  
@@ -290,6 +325,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, O Ulupi, this goodly sight of thy husband lying prostrate on the ground. How is it that thou dost not grieve, having caused him to be slain through my son when thou didst excite with thy words? It is fit that this boy should succumb to the power of death and lie thus on the ground beside his own sire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +357,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh, let Vijaya, let him that is called Gudakesa, let this hero with reddish eyes, come back O life. O blessed lady, polygamy is not fault with men. Women only incur fault by taking more than one husband. Do not, therefore, harbour such thoughts (of vengeance). This relationship was ordained by the Supreme ordainer himself. It is, besides, an eternal and unchangeable one. Do thou attend to that relationship.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं स्वपितु बालोऽयं भूमौ मृत्युवशं गतः।  
@@ -336,6 +381,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let thy union (with Dhananjaya) be made true.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +427,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, having slain thy husband through my son, thou dost not revive him today before my eyes, I shall then cast off my life-breaths.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रेण घातयित्वैनं पतिं यदि न मेऽद्य वै।  
@@ -397,6 +452,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, O reverend lady, afflicted as I am with grief and deprived as I am of both husband and son, I shall sit here today in Praya in thy very sight!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साहं दुःखान्विता देवि पतिपुत्रविनाकृता।  
@@ -416,6 +476,17 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said so unto the daughter of the snake chief, who was a co-wife with her to Arjuna, the princess Chaitravahini sat in Praya, O king, restraining speech.' [^g14_14_80_1_n1] [^g14_14_80_1_n2]
+
+[^g14_14_80_1_n1]: Yahubharyyata, meaning polygamy in the first line, should, as the noun of reference for Eshah be taken as vahunam bharyyata, i.e., polyandry, in the second line.
+
+[^g14_14_80_1_n2]: To sit in Praya is to remain seated in a particular spot, abstaining from food and drink with a view to cast off one's life-breaths.
+
+"Vaisampayana continued, 'Ceasing to lament, the cheerless queen, taking upon her lap the feet of her husband, sat there, sighing heavily and wishing also the restoration of her son to life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +532,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Vabhruvahana then, regaining consciousness, saw his mother seated in that guise on the field of battle. Addressing her he said, 'What can be more painful than the sight of my mother, who has been brought up in luxury, lying on the bare ground beside her heroic husband stretched thereon?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +584,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, this slayer of all foes, this foremost of all wielders of weapons, hath been slain by me in battle, It is evident that men do not die till their hour comes. Oh, the heart of this princess seems to be very hard since it does not break even at the sight of her mighty-armed and broad-chested husband lying dead on the ground. It is evident that one does not die till one's hour comes, since neither myself, nor my mother is deprived of life (at even such a sight). Alas, alas, the golden coat of mail of this foremost hero of Kuru's race, slain by me, his son, knowingly, is lying on the ground, cut off from his body. Alas, ye Brahmanas, behold my heroic sire lying prostrate on the Earth, on a hero's bed, slain by his son. What benefit is done to this hero, slain by me in battle, by those Brahmanas who were commissioned to attend upon this foremost one of Kuru's race engaged in following the steed? Let the Brahmanas direct what expiation should now be undergone by me, a cruel and sinful wretch, that has slain his own sire in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहन्तारं रणेऽरीणां सर्वशस्त्रभृतां वरम्।  
@@ -528,6 +609,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having slain my own sire, I should, suffering every kind of misery, wander over the Earth, cruel that I am, covering myself with his skin. Give me the two halves of my sire's head to day, (so that I may wander over the Earth with them for that period), for there is no other expiation for me that have slain my own sire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +740,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, O daughter of the foremost of snakes, thy husband slain by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुश्चरा द्वादशसमा हत्वा पितरमद्य वै।  
@@ -683,6 +774,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, by slaying Arjuna in battle I have accomplished what is agreeable to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +832,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall today follow in the track by which my sire has gone. O blessed one, I am unable to comfort myself. Be happy today, O mother, seeing myself and the wielder of Gandiva both embrace death today. I swear to thee by truth itself (that I shall castoff my life-breaths).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा त्वं मयि मृते मातस्तथा गाण्डीवधन्वनि।  
@@ -776,6 +877,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words, the king, deeply afflicted with grief, O monarch, touched water, and exclaimed in sorrow, 'Let all creatures, mobile and immobile, listen to me. Do thou also listen to me, O mother. I say the truth, O best of all daughters of the snakes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृण्वन्तु सर्वभूतानि स्थावराणि चराणि च।  
@@ -802,6 +908,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If this best of men, Jaya, my sire, does not rise up, I shall emaciate my own body, sitting on the field of battle. Having slain my sire, there is no rescue for me (from that dire sin).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि नोत्तिष्ठति जयः पिता मे नरसत्तमः।  
@@ -821,6 +932,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Afflicted as I am with the sin of slaying my sire, I shall without doubt have to sink in Hell.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -842,6 +958,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By slaying a heroic Kshatriya one becomes cleansed by making a gift of a hundred kine. By slaying my sire, however, so dire has been my sin that my I rescue is impossible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीरं हि क्षत्रियं हत्वा गोशतेन प्रमुच्यते।  
@@ -862,6 +983,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This Dhananjaya, the son of Pandu, was the one hero endued with mighty energy. Possessed of righteous soul, he was the author of my being. How can I be rescued after having slain him?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष एको महातेजाः पाण्डुपुत्रो धनंजयः।  
@@ -881,6 +1007,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having uttered these lamentations, the high-souled son of Dhananjaya, king Vabhruvahana, touched water and became silent, vowing to starve himself to death.' [^g14_14_80_2_n1]
+
+[^g14_14_80_2_n1]: The sense is, that 'grief does not kill; one does not die till one's hour comes. If it were otherwise, I would have died, so heavy is the load of my affliction.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -909,6 +1042,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'When the king of Manipura, that chastiser of foes, afflicted with grief, along with his mother, sat down to starve himself to death, Ulupi then thought of the gem that has the virtue of reviving a dead man.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रायोपविष्टे नृपतौ मणिपूरेश्वरे तदा।  
@@ -931,6 +1069,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gem, the great refuge of the snakes, thus thought of, came there. The daughter of the prince of snakes taking it up, uttered these words that highly gladdened the combatants standing on the field. 'Rise up, O son. Do not grieve. Jishnu has not been vanquished by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं गृहीत्वा तु कौरव्य नागराजपतेः सुता।  
@@ -950,6 +1093,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This hero is incapable of being vanquished by men as also by the deities with Vasava himself at their head I have exhibited this illusion, deceiving your senses, for the benefit of this foremost of men, viz., thy illustrious sire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -999,6 +1147,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of Kuru's race, desirous of ascertaining the prowess of thyself, his son, this slayer of hostile heroes, O king, came here for battling with thee. It was for that reason, O son, that thou wert urged by me to do battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जिज्ञासुर्ह्येष पुत्रस्य बलस्य तव कौरवः।  
@@ -1029,6 +1182,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O puissant king, O son, do not suspect that thou hast committed any, even the least, fault, by accepting his challenge. He is a Rishi, of a mighty soul, eternal and indestructible. O dear son, Sakra himself is incapable of vanquishing him in battle. This celestial gem has been brought by me, O king. It always revives the snakes as often as they die. O puissant king, do thou place this gem on the breast of thy sire. Thou shalt then see the son of Pandu revived.' Thus addressed, the prince who had committed no sin, moved by affection for his sire, then placed that gem on the breast of Pritha's son of immeasurable energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिरेष महानात्मा पुराणः शाश्वतोऽक्षरः।  
@@ -1056,6 +1214,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the gem had been placed on his breast; the heroic and puissant Jishnu became revived.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1107,6 +1270,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Opening his red eyes he rose up like one who had slept long.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् न्यस्ते मणौ वीरो जिष्णुरुज्जीवितः प्रभुः।  
@@ -1127,6 +1295,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding his sire, the high-souled hero of great energy, restored to consciousness and quite at his ease, Vabhruvahana worshipped him with reverence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुत्थितं महात्मानं लब्धसंज्ञं मनस्विनम्।  
@@ -1146,6 +1319,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When that tiger among men, O puissant one, awoke from the slumber of death with every auspicious sign of life, the chastiser of Paka rained down celestial flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1173,6 +1351,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kettle-drums struck by nobody, produced their music deep as the roar of the cloud. A loud uproar was heard in the welkin consisting of the words--Excellent, Excellent!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाहता दुन्दुभयो विनेदुर्मेघनिःस्वनाः ।  
@@ -1192,6 +1375,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty-armed Dhananjaya, rising up and well-comforted, embraced Vabhruvahana and smelled his head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1213,6 +1401,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He saw sitting at a distance from his son, this latter's mother afflicted with grief, in the company of Ulupi. Dhananjaya asked,--'Why is it that every thing in the field of battle seems to bear the indications of grief, wonder, and joy?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श चापि दूरेऽस्य मातरं शोककर्शिताम्।  
@@ -1232,6 +1425,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, O slayer of foes, the cause is known to thee, do thou then tell me. Why has thy mother come to the field of battle?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1259,6 +1457,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why also has Ulupi, the daughter of the prince of snakes, come here?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जननी च किमर्थं ते रणभूमिमुपागता।  
@@ -1279,6 +1482,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know that thou hadst fought this battle with me at my own command. I desire to know what the cause is that has brought out the ladies.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानाम्यहमिदं युद्धं त्वया मद्‌‌वचनात् कृतम्।  
@@ -1298,6 +1506,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The intelligent ruler of Manipura, thug questioned by Dhananjaya, gratified him by bending his head in reverence, and then said,--'Let Ulupi be questioned.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

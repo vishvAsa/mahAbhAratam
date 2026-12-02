@@ -29,6 +29,11 @@ title_full = "171 दानवोंके मायामय युद्धक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'Then with rocks of the proportions of trees, there commenced a mighty shower of crags; and this exercised me exceedingly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽश्मवर्षं सुमहत् प्रादुरासीत् समन्ततः।  
@@ -54,6 +59,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in that high encounter, I crushed (those crags) by swift-speeding showers of arrows, issuing from Mahendra's weapon, like unto the thunder-bolt itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदहं वज्रसंकाशैर्महेन्द्रास्त्रप्रचोदितैः ।  
@@ -73,6 +83,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the rocks had been reduced to powder, there was generated fire; and the rocky dust fell like unto masses of flames. And when the showers of crags had been repelled, there happened near me a mightier shower of water, having currents of the proportions of an axle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +136,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And falling from the welkin, those thousands of powerful torrents covered the entire firmament and the directions and the cardinal points. And on account of the pouring of the shower, and of the blowing of the wind, and of roaring of the Daityas, nothing could be perceived.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नभसः प्रच्युता धारास्तिग्मवीर्याः सहस्रशः।  
@@ -161,6 +181,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And touching heaven and the entire earth, and incessantly falling on the ground, the showers bewildered me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धारा दिवि च सम्बद्धा वसुधायां च सर्वशः।  
@@ -180,6 +205,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, I discharged that celestial weapon which I had learnt from Indra--even the dreadful and flaming Visoshana: and by that the water was dried up.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +231,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, when the rocky shower had been destroyed, and the watery shower had been dried up, the Danavas began to spread illusions of fire and wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतेऽश्मवर्षे च मया जलवर्षे च शोषिते।  
@@ -221,6 +256,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then by aqueous appliances I extinguished the flames; and by a mighty rock-issuing arm, resisted the fury of the winds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहमग्निं व्यधमं सलिलास्त्रेण सर्वशः।  
@@ -240,6 +280,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when these had been repelled, the Danavas, irrepressible in battle, O foremost of the Bharata, simultaneously created various illusions. And there happened a tremendous horrifying shower of rocks and dreadful weapons of fire and wind. And that illusory downpour afflicted me in fight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +326,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then on all sides there appeared a dense and thick darkness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु मायामयी वृष्टिः पीडयामास मां युधि।  
@@ -301,6 +351,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the world had been enveloped in deep and dense darkness, the steeds turned away, Matali fell off, and from his hand the golden lash fell to the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमसा संवृते लोके घोरेण परुषेण च।  
@@ -320,6 +375,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O foremost of the Bharatas, being frightened, he again and again cried, 'Where art thou?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +407,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when he had been stupefied, a terrible fear possessed me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां च भीराविशत् तीव्रा तस्मिन् विगतचेतसि।  
@@ -366,6 +431,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then in a hurry, he spake unto me, saying, 'O Partha, for the sake of nectar, there had taken place a mighty conflict between the gods and the demons. I had seen that (encounter), O sinless one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +457,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on the occasion of the destruction of Samvara, there had occurred a dreadful and mighty contest. Nevertheless I had acted as charioteer to the lord of the celestials. In the same way, on the occasion of the slaying of Vritra, the steeds had been conducted by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शम्बरस्य वधे घोरः संग्रामः सुमहानभूत्।  
@@ -406,6 +481,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And I had also beheld the high and terrific encounter with Virochana's son, and, O Pandava, with Vala, and with Prahrada and with others also. In these exceedingly dreadful battles, I was present; but, O Pandu's son, never (before) had I lost my senses. Surely the Great-father hath ordained the destruction of all creatures;
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +538,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+for this battle cannot be for any other purpose than destruction of the universe.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहेन संहारः प्रजानां विहितो ध्रुवम्।  
@@ -481,6 +566,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having heard these words of his, pacifying my perturbation by my own effort, I will destroy the mighty energy of the illusion spread by the Danavas quoth I unto the terrified Matali. Behold the might of my arms, and the power of my weapons and of the bow, Gandiva. To-day even by (the help of) illusion-creating arms, will I dispel this deep gloom and also this horrible illusion of theirs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -506,6 +596,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not fear, O charioteer. Pacify thyself.' Having said this, O lord of men, I created for the good of the celestials, an illusion of arms capable of bewildering all beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वाहमसृजमस्त्रमायां नराधिप ।  
@@ -525,6 +620,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when (their) illusion had been dispelled, some of the foremost amongst the Asuras, of unrivalled prowess, again spread diverse kinds of illusion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +651,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, now (the world) displayed itself, and now it was devoured by darkness; and now the world disappeared from view and now it was submerged under water. And when it had brightened up.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनः प्रकाशमभवत् तमसा ग्रस्यते पुनः।  
@@ -570,6 +675,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Matali, sitting in front of the car, with the wellconducted steeds, began to range that hair-erecting field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +707,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the fierce Nivata-Kavachas assailed me. And finding my opportunity. I began to send them to the mansion of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पर्यपतन्नुग्रा निवातकवचा मयि।  
@@ -622,6 +737,11 @@ _अर्जुन बोले—_ महाराज! तदनन्तर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, in that conflict then raging, calculated to annihilate the Nivata-Kavachas on a sudden, I could not see the Danavas concealed by illusion."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -33,6 +33,11 @@ title_full = "026 श्रीगंगाजीके माहात्म्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said,--'Equal unto Vrihaspati in intelligence and Brahma himself in forgiveness, resembling Sakra in prowess and Surya in energy, Bhishma the son of Ganga, of infinite might, had been overthrown in battle by Arjuna. Accompanied by his brothers and many other people, king Yudhisthira asked him these questions. The old hero was lying on a bed that is coveted by heroes, in expectation of that auspicious time when he could take leave of the physical frame. Many great Rishis had come there for seeing that foremost one of Bharata's race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतिसमं बुद्‌ध्या क्षमया ब्रह्मणः समम्।  
@@ -72,6 +77,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst them were Atri and Vasishtha and Bhrigu and Pulastya and Pulaha and Kratu. There were also Angiras and Gotama and Agastya and Sumati of well-restrained soul, and Viswamitra and Sthulasiras and Samvarta and Pramati and Dama. There were also Vrihaspati and Usanas, and Vyasa and Chyavana and Kasyapa and Dhruva, and Durvasas and Jamadagni and Markandeya and Galava, and Bharadwaja and Raibhya and Yavakrita and Trita. There were Sthulaksha and Savalaksha and Kanwa and Medhatithi and Krisa and Narada and Parvata and Sudhanwa and Ekata and Dwita. There were also Nitambhu and Bhuvana and Dhaumya and Satananda and Akritavrana and Rama, the son of Jamadagni and Kacha. All these high-souled and great Rishis came there for seeing Bhishma lying on his bed of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रिर्वसिष्ठोऽथ भृगुः पुलस्त्यः पुलहः क्रतुः।  
@@ -100,6 +110,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira with his brothers duly worshipped those high-souled Rishis who had come there, one after another in proper order.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +247,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Receiving that worship, those foremost of Rishis sat themselves down and began to converse with one another. Their conversation related to Bhishma, and was highly sweet and agreeable to all the senses. Hearing that talk of theirs having reference to himself, Bhishma became filled with delight and regarded himself to be already in heaven. Those Rishis then, having obtained the leave of Bhishma and of the Pandava princes, made themselves invisible, vanishing in the very sight of all the beholders. The Pandavas repeatedly bowed and offered their adorations to those highly blessed Rishis, even after they had made themselves invisible. They then with cheerful souls waited upon the son of Ganga, even as Brahmanas versed in Mantras wait with reverence upon the rising Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसन्नमनसः सर्वे गाङ्गेयं कुरुसत्तमम् ॥ १४ ॥  
@@ -321,6 +341,17 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandavas beheld that the points of the compass blazed forth with splendour in consequence of the energy of their penances, and became filled with wonder at the sight. Thinking of the high blessedness and puissance of those Rishis, the Pandava princes began to converse on the subject with their grandsire Bhishma."
+
+"Vaisampayana continued, 'The conversation being over, the righteous Yudhishthira, the son of Pandu; touched Bhishma's feet with his head and then resumed his questions relating to morality and righteousness.'
+
+"Yudhishthira said, 'Which countries, which provinces, which retreats, which mountains, and which rivers, O grandsire, are the foremost in point of sanctity?'
+
+"Bhishma said, "In this connection is cited the old narrative of a conversation between a Brahmana in the observance of the Sila and the Unccha vows, O Yudhishthira, and a Rishi crowned with ascetic success. Once on a time, a foremost person, having roamed over this entire earth adorned with mountains, arrived at last in the house of a foremost person leading the domestic mode of life in accordance with the Sila vow. The latter welcomed his guest with due rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथान्ते शिरसा पादौ स्पृष्ट्वा भीष्मस्य पाण्डवः।  
@@ -345,6 +376,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Received with such hospitality, the happy Rishi passed the night happily in the house of his host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +462,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The next morning the Brahmana in the observance of the Sila vow, having finished all his morning acts and rites and purified himself duly, very cheerfully approached his guest crowned with ascetic success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिलवृत्तिस्तु यत् कृत्यं प्रातस्तत् कृतवान् शुचिः।  
@@ -452,6 +493,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meeting with each other and seated at their ease, the two began to converse on agreeable subjects connected with the Vedas and the Upanishads.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ समेत्य महात्मानौ सुखासीनौ कथाः शुभाः।  
@@ -471,6 +517,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Towards the conclusion of the discourse, the Brahmana in the observance of the Sila vow respectfully addressed the Rishi crowned with success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +547,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with intelligence, he put this very question which thou, O Yudhisthira, hast put to me.'
+
+"The poor Brahmana said, 'What countries, what provinces, what retreats, what mountains, and what rivers should be regarded as the foremost in point of sanctity? Do thou discourse to me on this.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +591,11 @@ _शिलवृत्तिवाले ब्राह्मणने पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Rishi crowned with success said, 'Those countries, those provinces, those retreats, and those mountains, should be regarded as the foremost in point of sanctity through which or by the side of which that foremost of all rivers, viz., Bhagirathi flows. That end which a creature is capable of attaining by penances, by Brahmacharyya, by sacrifices, or by practising renunciation, one is sure to attain by only living by the side of the Bhagirathi and bathing in its sacred waters. Those creatures whose bodies have been sprinkled with the sacred waters of Bhagirathi or whose bones have been laid in the channel of that sacred stream, have not to fall away--from heaven at any time. Those men, O learned Brahmana, who use the waters of Bhagirathi in all their acts, surely ascend to heaven after departing from this world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -604,6 +667,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even those men who, having committed diverse kinds of sinful deeds in the first part of their lives, betake themselves in after years to a residing by the side of Ganga, succeed in attaining to a very superior end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाणि येषां गाङ्गेयैस्तोयैः कार्याणि देहिनाम्।  
@@ -623,6 +691,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hundreds of sacrifices cannot produce that merit which men of restrained souls are capable of acquiring by bathing in the sacred waters of Ganga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -674,6 +747,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A person is treated with respect and worshipped in heaven for as long a period as his bones lie in the channel of the Ganga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -775,6 +853,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even as the Sun, when he rises at the dawn of day, blazes forth in splendour, having dispelled the gloom of night, after the same manner the person that has bathed in the waters of Ganga is seen to shine in splendour, cleansed of all his sins. Those countries and those points of the compass that are destitute of the sacred waters of Ganga are like nights without the moon or like trees without flowers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिषु लोकेषु ये केचित् प्राणिनः सर्व एव ते।  
@@ -794,6 +877,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, a world without Ganga is like the different orders and modes of life when they are destitute of righteousness or like sacrifices without Soma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -819,6 +907,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, countries and points of the compass that are without Ganga are like the firmament without the Sun, or the Earth without mountains, or the welkin without air.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -865,6 +958,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The entire body of creatures in the three worlds, if served with the auspicious waters of Ganga, derive a pleasure, the like of which they are incapable of deriving from any other source. He who drinks Ganga water that has been heated by the Sun's rays derives merit much greater than that which attaches to the vow of subsisting upon the wheat or grains of other corn picked up from cowdung. It cannot be said whether the two are equal or not, viz., he who performs a thousand Chandrayana rites for purifying his body and he who drinks the water of Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लंबतेऽवाक्‌शिरा यस्तु युगानामयुतं पुमान्।  
@@ -884,6 +982,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It cannot be said whether the two are equal or not, viz., one who stands for a thousand years on one foot and one who lives for only a month by the side of Ganga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -910,6 +1013,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One who lives permanently by the side of Ganga is superior in merit to one who stays for ten thousand Yugas with head hanging downwards. As cotton, when it comes into contact with fire, is burnt off without a remnant, even so the sins of the person that has bathed in Ganga become consumed without a remnant. There is no end superior to Ganga for those creatures who with hearts afflicted by sorrow, seek to attain to ends that may dispel that sorrow of theirs. As snakes become deprived of their poison at the very sight of Garuda, even so one becomes cleansed of all one's sins at the very sight of the sacred stream of Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतानामिह सर्वेषां दुःखोपहतचेतसाम् ।  
@@ -929,6 +1037,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that are without good name and that are addicted to deeds of sinfulness, have Ganga for their fame, their protection, their means of rescue, their refuge or cover.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -970,6 +1083,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many wretches among men who become afflicted with diverse sins of a heinous nature, when they are about to sink into hell, are rescued by Ganga in the next world (if, notwithstanding their sins, they seek the aid of Ganga in their after-years).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृष्टैरशुभैर्ग्रस्ताननेकैः पुरुषाधमान् ।  
@@ -995,6 +1113,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They, O foremost of intelligent men, who plunge every day in the sacred waters of Ganga, become the equals of great Munis and the very deities with Vasava at their head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1022,6 +1145,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those wretches among men that are destitute of humility or modesty of behaviour and that are exceedingly sinful, become righteous and good, O Brahmana, by betaking themselves to the side of Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनयाचारहीनाश्च अशिवाश्च नराधमाः ।  
@@ -1041,6 +1169,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As Amrita is to the deities, as Swadha is to the Pritis, as Sudha is to the Nagas, even so is Ganga water to human beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1062,6 +1195,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As children afflicted with hunger solicit their mothers for food, after the same manner do people desirous of their highest good pay court to Ganga. As the region of the self-born Brahma is said to be the foremost of all places, even so is Ganga said to be foremost of all rivers for those that desire to bathe. As the Earth and the cow are said to be the chief sustenance of the deities and other celestials, even so is Ganga the chief sustenance of all living creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपासते यथा बाला मातरं क्षुधयार्दिताः।  
@@ -1081,6 +1219,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As the deities support themselves upon the Amrita that occurs in the Sun and the Moon and that is offered in diverse sacrifices, even so do human beings support themselves upon Ganga water. One besmeared with the sand taken from the shores of Ganga regards oneself as a denizen of heaven, adorned with celestial unguents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1108,6 +1251,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who bears on his head the mud taken from the banks of Ganga presents an effulgent aspect equal to that of Sun himself bent on dispelling the surrounding darkness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोपजीविनां धेनुर्देवादीनां धरा स्मृता।  
@@ -1127,6 +1275,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When that wind which is moistened with the particles of Ganga-water touches one's person, it cleanses him immediately of every sin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1178,6 +1331,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A person afflicted by calamities and about to sink under their weight, finds all his calamities dispelled by the joy which springs up in his heart at sight of that sacred stream.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1244,6 +1402,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By the melody of the swans and Kokas and other aquatic fowls that play on her breast, Ganga challenges the very Gandharvas and by her high banks the very mountains on the Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हंसारावैः कोकरवै रवैरन्यैश्च पक्षिणाम्।  
@@ -1283,6 +1446,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding her surface teeming with swans and diverse other aquatic fowls, and having banks adorned with pasture lands with kine grazing on them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1329,6 +1497,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Heaven herself loses her pride.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तावरान् सप्त परान् पितॄंस्तेभ्यश्च ये परे।  
@@ -1348,6 +1521,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The high happiness which one enjoys by a residence on the banks of Ganga, can never be his who is residing even in heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1400,6 +1578,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have no doubt in this that the person who is afflicted with sins perpetrated in speech and thought and overt act, becomes cleansed at the very sight of Ganga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1467,6 +1650,13 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By holding that sacred stream, touching it, and bathing in its waters, one rescues one's ancestors to the seventh generation, one's descendants to the seventh generation, as also other ancestors and descendant. By hearing of Ganga, by wishing to repair to that river, by drinking its waters, by touching its waters, and by bathing in them a person rescues both his paternal and maternal races. By seeing, touching, and drinking the waters of Ganga, or even by applauding Ganga, hundreds and thousands of sinful men became cleansed of all their sins. They who wish to make their birth, life and learning fruitful, should repair to Ganga and gratify the Pitris and the deities by offering them oblations of water.
+
+The merit that one earns by bathing in Ganga is such that the like of it is incapable of being earned through the acquisition of sons or wealth or the performance of meritorious acts. Those who, although possessed of the physical ability, do not seek to have a sight of the auspicious Ganga of sacred current, are, without doubt, to be likened to persons afflicted with congenital blindness or those that are dead or those that are destitute of the power of locomotion through palsy or lameness. What man is there that would not reverence this sacred stream that is adored by great Rishis conversant with the Present, the Past, and the Future, as also by the very deities with Indra at their head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतभव्यभविष्यज्ञैर्महर्षिभिरुपस्थिताम् ।  
@@ -1492,6 +1682,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What man is there that would not seek the protection of Ganga whose protection is sought for by forest recluses and householders, and by Yatis and Brahmacharins alike?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वानप्रस्थैर्गृहस्थैश्च यतिभिर्ब्रह्मचारिभिः ।  
@@ -1511,6 +1706,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man of righteous conduct who, with rapt soul, thinks of Ganga at the time when his life-breaths are about to leave his body, succeeds in attaining to the highest end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1538,6 +1738,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man who dwells by the side of Ganga up to the time of his death, adoring her with reverence, becomes freed from the fear of every kind of calamity, of sin, and of kings. When that highly sacred stream fell from the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भयेभ्यो भयं तस्य न पापेभ्यो न राजतः।  
@@ -1562,6 +1767,13 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Maheswara held it on his head. It is that very stream which is adored in heaven. The three regions, viz., (Earth, Heaven, and the nether place called Patala) are adorned by the three courses of this sacred stream.
+
+The man who uses the waters of that stream becomes certainly crowned with success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1603,6 +1815,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the solar ray is to the deities in heaven, as Chandramas is to the Pitris, as the king is to human beings, even such is Ganga unto all streams. One who becomes bereaved of mother or father or sons or spouses or wealth does not fell that grief which becomes one's, when one becomes bereaved of Ganga. One does not obtain that joy through acts that lead to the region of Brahma, or through such sacrifices and rites that lead to heaven, or through children or wealth, which one obtain from a sight of Ganga. The pleasures that men derive from a sight of Ganga is equal to what they derive from a sight of the full moon. That man becomes dear to Ganga who adores her with deep devotion, with mind wholly fixed upon her, with a reverence that refuses to take any other object within its sphere, with a feeling that there is nothing else to the universe worthy of similar adoration, and with a steadiness that knows no failing away. Creatures that live on Earth, in the welkin, or in Heaven, indeed, even beings that are very superior,--should always bathe in Ganga. Verily, this is the foremost of all duties with those that are righteous. The fame of Ganga for sanctity has spread over the entire universe, since she bore all the sons of Sagara, who had been reduced to ashes, from here to Heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवि ज्योतिर्यथाऽऽदित्यः पितॄणां चैव चन्द्रमाः।  
@@ -1634,6 +1851,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men who are washed by the bright, beautiful, high, and rapidly moving waves, raised by the wind, of Ganga, became cleansed of all their sins and resemble in splendour the Sun with his thousand rays.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मात्रा पित्रा सुतैर्दारैर्विमुक्तस्य धनेन वा।  
@@ -1659,6 +1881,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those men of tranquil souls that have cast off their bodies in the waters of Ganga whose sanctity is as great as that of the butter and other liquids poured in sacrifices and which are capable of conferring merits equal to those of the greatest of sacrifices, have certainly attained to a station equal to that of the very deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1711,6 +1938,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily, Ganga, possessed of fame and vast extent and identical with the entire universe and reverenced by the deities with Indra at their head, the Munis and human beings, is competent to bestow the fruition of all their wishes upon them that are blind, them that are idiots, and them that are destitute of all things.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्भावस्तद्‌गतमनास्तन्निष्ठस्तत्परायणः ।  
@@ -1762,6 +1994,13 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that sought the refuge of Ganga, that protectress of all the universe, that flows in three streams, that is filled with water at once highly sacred and sweet as honey and productive of every kind of good, have succeeded in attaining to the beatitude of Heaven. That mortal who dwells by the side of Ganga and beholds her every day, becomes cleansed by her sight and touch. Unto him the deities give every kind of happiness here and a high end hereafter. Ganga is regarded as competent to rescue every creature from sin and lead him to the felicity of Heaven. She is held to be identical with Prisni, the mother of Vishnu.
+
+She is identical with the Word or Speech. She is very remote, being incapable of easy attainment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वलोकेषु पुण्यत्वाद् गङ्गायाः प्रथितं यशः।  
@@ -1788,6 +2027,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+She is the embodiment of auspiciousness and prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1824,6 +2068,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She is capable of bestowing the six well-known attributes beginning with lordship or puissance. She is always inclined to extend her grace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पयस्विनीं घृतिनीमत्युदारां  
@@ -1853,6 +2102,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She is the displayer of all things in the universe, and she is the high refuge of all creatures. Those who have sought her protection in this life have surely attained heaven. The fame of Ganga has spread all over the welkin, and Heaven, and Earth, and all the points, cardinal and subsidiary, of the compass. Mortal creatures, by using the waters of that foremost of streams, always become crowned with high success. That person who himself beholding Ganga, points her out to others, finds that Ganga rescues him from rebirth and confers Emancipation on him. Ganga held Guha, the generalissimo of the celestial forces, in her womb. She bears the most precious of all metals, viz., gold, also in that womb of hers. They who bathe in her waters every day in the morning, succeed in obtaining the aggregate of three, viz., Righteousness, Wealth and Pleasure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्धान् जडान् द्रव्यहीनांश्च गङ्गा  
@@ -1880,6 +2134,13 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those waters are, again, equal in point of sanctity to the butter that is poured with Mantras on the sacrificial fire. Capable of cleansing one from every sin, she has descended from the celestial region, and her current is held in high esteem by every one.
+
+Ganga is the daughter of Himavat, the spouse of Hara, and the ornament of both Heaven and Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्जावतीं महापुण्यां मधुमतीं त्रिवर्त्मगाम्।  
@@ -1906,6 +2167,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+She is the bestower of everything auspicious, and is competent to confer the six well-known attributes beginning with lordship or puissance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1935,6 +2201,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily O king, Ganga is the one object of great sanctity in the three worlds and confers merit upon all. Truly, O monarch, Ganga is Righteousness in liquefied form. She is energy also running in a liquid form over the Earth. She is endued with the splendour or puissance that belongs to the butter that is poured with Mantras on the sacrificial fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1994,6 +2265,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She is always adorned with large waves as also with Brahmanas who may at all times be seen performing their ablutions in her waters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं गङ्गेति नियतं प्रतिष्ठा  
@@ -2028,6 +2304,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Falling from Heaven, she was held by Siva on his head. The very mother of the heavens, she has sprung from the highest mountain for running over the plains and conferring the most precious benefits on all creatures of the Earth. She is the highest cause of all things; she is perfectly stainless. She is as subtile as Brahma. She affords the best bed for the dying. She leads creatures very quickly to heaven. She bears away a large volume of water. She bestows great fame on all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2088,6 +2369,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She is the protectress of the universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुस्रवा घृतधारा घृतार्चि-  
@@ -2123,6 +2409,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She is identical with every form. She is very much coveted by persons crowned with success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योनिर्वरिष्ठा विरजा वितन्वी  
@@ -2151,6 +2442,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, Ganga is the path to Heaven of those that have bathed in her current.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2210,6 +2506,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmanas hold Ganga as equalling the Earth in forgiveness, and in the protection and upholding of those that live by her; further, as equalling Fire and Surya in energy and splendour; and, lastly, as always equalling Guha himself in the matter of showing favours unto the regenerate class. Those men who, in this life, even mentally seek with their whole souls that sacred stream which is praised by the Rishis, which has issued out of the feet of Vishnu, which is very ancient, and which is exceedingly sacred, succeed in repairing to the regions of Brahman. Fully convinced that children and other possessions, as also regions possessed by every kind of felicity, are transitory or liable to destruction, men of subdued souls, who are desirous of attaining to that everlasting station which is identical with Brahma, always pay their adorations to Ganga with that reverence and love which are due from a son to mother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकानवेक्ष्य जननीव पुत्रान्  
@@ -2245,6 +2546,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The men of cleansed soul who is desirous of achieving success should seek the protection of Ganga who is like a cow that yields Amrita instead of ordinary milk, who is prosperity's self, who is possessed of omniscience, who exists for the entire universe of creatures, who is the source of all kinds of food, who is the mother of all mountains, who is the refuge of all righteous persons, who is immeasurable in puissance and energy, and who charms the heart of Brahma himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उस्रां पुष्टां मिषतीं विश्वभोज्या-  
@@ -2274,6 +2580,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having, with austere penances, gratified all the deities with the Supreme Lord (Vishnu), Bhagiratha brought Ganga down on the Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसाद्य देवान् सविभून् समस्तान्  
@@ -2302,6 +2613,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Repairing unto her, men always succeed in freeing themselves from every kind of fear both here and hereafter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2338,6 +2654,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Observing with the aid of intelligence, I have mentioned to thee only a small part of the merits of Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेरोः समुद्रस्य च सर्वयत्नैः  
@@ -2361,6 +2682,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My power, however, is inadequate to speak of all the merits of the sacred river, or, indeed, to measure her puissance and sanctity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2397,6 +2723,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One may, by putting forth one's best powers, count the stones that occur in the mountains of Meru or measure the waters that occur in the ocean, but one cannot count all the merits which belong to the waters of Ganga. Hence, having listened to these particular merits of Ganga which I have uttered with great devotion, one should, in thought, word and deed, reverence them with faith and devotion. In consequence of thy having listened to those merits which I have recited, thou art sure to fill all the three regions with fame and attain to a measure of success that is very large and that is difficult of being attained to by any other person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकानिमांस्त्रीन् यशसा वितत्य  
@@ -2425,6 +2756,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, thou shalt, soon after that, sport in joy many a region of great felicity created by Ganga herself for those that reverence her. Ganga always extends her grace unto those that are devoted to her with humbleness of heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2466,6 +2802,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She unites those that are so devoted to her with every kind of happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति परममतिर्गुणानशेषान्  
@@ -2488,6 +2829,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I pray that the highly-blessed Ganga may always inspire thy heart and mine with such attributes as are fraught with righteousness'.
+
+"Bhishma continued, 'The learned ascetic endued with high intelligence and great illumination, and crowned with success, having in this manner discoursed unto that poor Brahmana in the observance of the Sila vow, on the subjects of the infinite merits of Ganga, then ascended the firmament. The Brahmana in the observance of Sila vow, awakened by the words of that ascetic crowned with success, duly worshipped Ganga and attained to high success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिलवृत्तिस्तु सिद्धस्य वाक्यैः सम्बोधितस्तदा।  
@@ -2507,6 +2855,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou also, O son of Kunti, seek Ganga with great devotion, for thou shalt then, as the reward thereof, attain to high and excellent success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2533,6 +2886,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued 'Hearing this discourse from Bhishma that was fraught with the praise of Ganga, Yudhishthira with his brothers became filled with great delight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वेतिहासं भीष्मोक्तं गङ्गायाः स्तवसंयुतम्।  
@@ -2552,6 +2910,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That person who recites or hears recited this sacred discourse fraught with the praise of Ganga, becomes cleansed of every sin.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

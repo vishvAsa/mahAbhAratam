@@ -29,6 +29,13 @@ title_full = "061 पाण्डव-सैनिकोंद्वारा भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Beholding Duryodhana struck down in battle by Bhimasena, what, O Sanjaya, did the Pandavas and the Srinjayas do?'
+
+"Sanjaya said, 'Beholding Duryodhana slain by Bhimasena in battle, O king, like a wild elephant slain by a lion, the Pandavas with Krishna became filled with delight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतं दुर्योधनं दृष्ट‌्वा भीमसेनेन संयुगे।  
@@ -89,6 +96,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pancalas and the Srinjayas also, upon the fall of the Kuru king, waved their upper garments (in the air) and uttered leonine roars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चाला सृञ्जयाश्चैव निहते कुरुनन्दने ॥ ३ ॥  
@@ -118,6 +130,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The very Earth seemed to be unable to bear those rejoicing warriors. Some stretched their bows; others drew their bowstrings. Some blew their huge conchs; others beat their drums. Some sported and jumped about, while some amongst thy foes laughed aloud.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनूंष्यन्ये व्याक्षिपन्त ज्याश्चाप्यन्ये तथाक्षिपन्।  
@@ -143,6 +160,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many heroes repeatedly said these words unto Bhimasena, "Exceedingly difficult and great hath been the fears that thou hast achieved today in battle, by having struck down the Kuru king, himself a great warrior, with thy mace!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +206,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All these men regard this slaughter of the foe by thee to be like that of Vritra by Indra himself!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रेणेव हि वृत्रस्य वधं परमसंयुगे।  
@@ -203,6 +230,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who else, save thyself, O Vrikodara, could slay the heroic Duryodhana while careering in diverse kinds of motion and performing all the wheeling manoeuvres (characteristic of such encounters)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +256,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast now reached the other shore of these hostilities, that other shore which none else could reach. This feat that thou hast achieved is incapable of being achieved by any other warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैरस्य च गतः पारं त्वमिहान्यैः सुदुर्गमम्।  
@@ -243,6 +280,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By good luck, thou hast, O hero, like an infuriated elephant, crushed with thy foot the head of Duryodhana on the field of battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +306,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having fought a wonderful battle, by good luck, O sinless one, thou hast quaffed the blood of Duhshasana, like a lion quaffing the blood of a buffalo!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहेन महिषस्येव कृत्वा सङ्गरमुत्तमम्।  
@@ -283,6 +330,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By good luck, thou hast, by thy own energy, placed thy foot on the head of all those that had injured the righteous-souled king Yudhishthira!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +356,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of having vanquished thy foes and of thy having slain Duryodhana, by good luck, O Bhima, thy fame hath spread over the whole world!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमित्राणामधिष्ठानाद् वधाद् दुर्योधनस्य च।  
@@ -323,6 +380,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bards and eulogists applauded Shakra after the fall of Vritra, even as we are now applauding thee, O Bharata, after the fall of thy foes!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +412,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know, O Bharata, that the joy we felt upon the fall of Duryodhana hath not yet abated in the least!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनवधे यानि रोमाणि हृषितानि नः।  
@@ -370,6 +437,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even these were the words addressed to Bhimasena by the assembled eulogists on that occasion! Whilst those tigers among men, the Pancalas and the Pandavas, all filled with delight were indulging in such language, the slayer of Madhu addressed them, saying, "You rulers of men, it is not proper to slay a slain foe with such cruel speeches repeatedly uttered. This wight of wicked understanding hath already been slain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -450,6 +522,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This sinful, shameless, and covetous wretch, surrounded by sinful counsellors and ever regardless of the advice of wise friends, met with his death even when he refused, though repeatedly urged to contrary by Vidura and Drona and Kripa and Sanjaya, to give unto the sons of Pandu their paternal share in the kingdom which they had solicited at his hands!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुशो विदुरद्रोणकृपगाङ्गेयसृञ्जयैः ॥ २० ॥  
@@ -514,6 +591,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This wretch is not now fit to be regarded either as a friend or a foe! What use in spending bitter breath upon one who hath now become a piece of wood! Mount your cars quickly, ye kings, for we should leave this place!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति श्रुत्वा त्वधिक्षेपं कृष्णाद् दुर्योधनो नृपः ॥ २३ ॥  
@@ -544,6 +626,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By good luck, this sinful wretch hath been slain with his counsellors and kinsmen and friends!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्टिं भ्रूसङ्कटां कृत्वा वासुदेवे न्यपातयत्।  
@@ -571,6 +658,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these rebukes from Krishna, king Duryodhana, O monarch, gave way to wrath and endeavoured to rise. Sitting on his haunches and supporting himself on his two arms, he contracted his eyebrows and cast angry glances at Vasudeva. The form then of Duryodhana whose body was half raised looked like that of a poisonous snake, O Bharata, shorn of its tail. Disregarding his poignant and unbearable pains, Duryodhana began to afflict Vasudeva with keen and bitter words, "O son of Kansa's slave, thou hast, it seems, no shame, for hast thou forgotten that I have been struck down most unfairly, judged by the rules that prevail in encounters with the mace?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणान्तकरिणीं घोरां वेदनामप्यचिन्तयन् ॥ २६ ॥  
@@ -596,6 +688,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was thou who unfairly caused this act by reminding Bhima with a hint about the breaking of my thighs!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +720,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dost thou think I did not mark it when Arjuna (acting under thy advice) hinted it to Bhima?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊरू भिन्धीति भीमस्य स्मृतिं मिथ्या प्रयच्छता ॥ २८ ॥  
@@ -648,6 +750,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having caused thousands of kings, who always fought fairly, to be slain through diverse kinds of unfair means, feelest thou no shame or no abhorrence for those acts?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +782,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Day after day having caused a great carnage of heroic warriors, thou causedst the grandsire to be slain by placing Shikhandi to the fore!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहन्यहनि शूराणां कुर्वाणः कदनं महत् ॥ ३० ॥  
@@ -700,6 +812,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having again caused an elephant of the name of Ashvatthama to be slain, O thou of wicked understanding, thou causedst the preceptor to lay aside his weapons. Thinkest thou that this is not known to me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +844,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While again that valiant hero was about to be slain this cruel Dhrishtadyumna, thou didst not dissuade the latter!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चानेन नृशंसेन धृष्टद्युम्नेन वीर्यवान् ॥ ३२ ॥  
@@ -753,6 +875,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The dart that had been begged (of Shakra as a boon) by Karna for the slaughter of Arjuna was baffled by thee through Ghatotkacha! Who is there that is more sinful than thou?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वधार्थं पाण्डुपुत्रस्य याचितां शक्तिमेव च ॥ ३३ ॥  
@@ -778,6 +905,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, the mighty Bhurishrava, with one of his arms lopped off and while observant of the Praya vow, was caused to be slain by thee through the agency of the high-souled Satyaki.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +938,13 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Karna had done a great feat for vanquishing Partha. Thou, however, causedst Aswasena, the son of that prince of snakes (Takshaka), to be baffled in achieving his purpose! When again the wheel of Karna's car sank in mire and Karna was afflicted with calamity and almost vanquished on that account, when, indeed, that foremost of men became anxious to liberate his wheel, thou causedst that Karna to be then slain! If ye had fought me and Karna and Bhishma and Drona by fair means, victory then, without doubt, would never have been yours. By adopting the most crooked and unrighteous of means thou hast caused many kings observant of the duties of their order and ourselves also to be slain!'
+
+"'Vasudeva said, "Thou, O son of Gandhari, hast been slain with thy brothers, sons, kinsmen, friends, and followers, only in consequence of the sinful path in which thou hast trod! Through thy evil acts those two heroes, Bhishma and Drona, have been slain! Karna too hath been slain for having imitated thy behaviour! Solicited by me, O fool, thou didst not, from avarice, give the Pandavas their paternal share, acting according to the counsels of Shakuni! Thou gavest poison to Bhimasena!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -896,6 +1035,11 @@ _संजयने कहा—_ महाराज! जैसे कोई म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hadst, also, O thou of wicked understanding, endeavoured to burn all the Pandavas with their mother at the palace of lac!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतस्त्वमसि गान्धारे सभ्रातृसुतबान्धवः ॥ ३९ ॥  
@@ -955,6 +1099,11 @@ _भगवान् श्रीकृष्ण बोले—_ गान्ध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the occasion also of the gambling, thou hadst persecuted the daughter of Yajnasena, while in her season, in the midst of the assembly!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषं ते भीमसेनाय दत्तं सर्वे च पाण्डवाः ॥ ४२ ॥  
@@ -985,6 +1134,11 @@ _भगवान् श्रीकृष्ण बोले—_ गान्ध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Shameless as thou art, even then thou becamest worthy of being slain! Thou hadst, through Subala's son well-versed in dice, unfairly vanquished the virtuous Yudhishthira who was unskilled in gambling! For that art thou slain!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनक्षज्ञं च धर्मज्ञं सौबलेनाक्षवेदिना ॥ ४४ ॥  
@@ -1012,6 +1166,11 @@ _भगवान् श्रीकृष्ण बोले—_ गान्ध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through the sinful Jayadratha again, Krishna was on another occasion persecuted when the Pandavas, her lords, had gone out hunting towards the hermitage of Trinavindu!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1103,6 +1262,11 @@ _भगवान् श्रीकृष्ण बोले—_ गान्ध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Causing Abhimanyu, who was a child and alone, to be surrounded by many, thou didst slay that hero.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनः समरे राजन् युध्यमानः कदाचन।  
@@ -1183,6 +1347,11 @@ _भगवान् श्रीकृष्ण बोले—_ गान्ध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is in consequence of that fault, O sinful wretch, that thou art slain!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्मर पार्थस्य विक्रान्तं गन्धर्वेषु कृतं तदा।  
@@ -1223,6 +1392,11 @@ _भगवान् श्रीकृष्ण बोले—_ गान्ध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All those unrighteous acts that thou sayest have been perpetrated by us, have in reality been perpetrated by thee in consequence of thy sinful nature!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यान्यकार्याणि चास्माकं कृतानीति प्रभाषसे ॥ ४७ ॥  
@@ -1248,6 +1422,13 @@ _भगवान् श्रीकृष्ण बोले—_ गान्ध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou didst never listen to the counsels of Brihaspati and Usanas! Thou didst never wait upon the old! Thou didst never hear beneficial words! Enslaved by ungovernable covetousness and thirst of gain, thou didst perpetrate many unrighteous acts! Bear now the consequences of those acts of thine!"
+
+"'Duryodhana said, "I have studied, made presents according to the ordinance, governed the wide Earth with her seas, and stood over the heads of my foes! Who is there so fortunate as myself! That end again which is courted by Kshatriyas observant of the duties of their own order, death in battle, hath become mine. Who, therefore, is so fortunate as myself? Human enjoyments such as were worthy of the very gods and such as could with difficulty be obtained by other kings, had been mine. Prosperity of the very highest kind had been attained by me! Who then is so fortunate as myself?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1359,6 +1540,11 @@ _दुर्योधनने कहा—_ मैंने विधिपू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With all my well-wishers, and my younger brothers, I am going to heaven, O thou of unfading glory!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवार्हा मानुषा भोगाः प्राप्ता असुलभा नृपैः ॥ ५२ ॥  
@@ -1411,6 +1597,11 @@ _दुर्योधनने कहा—_ मैंने विधिपू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards yourselves, with your purposes unachieved and torn by grief, live ye in this unhappy world!"'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (न मे विषादो भीमेन पादेन शिर आहतम्।  
@@ -1435,6 +1626,11 @@ _दुर्योधनने कहा—_ मैंने विधिपू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Upon the conclusion of these words of the intelligent king of the Kurus, a thick shower of fragrant flowers fell from the sky.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1462,6 +1658,11 @@ _संजय कहते हैं—_ राजन्! बुद्धिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Gandharvas played upon many charming musical instruments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1519,6 +1720,11 @@ _संजय कहते हैं—_ राजन्! बुद्धिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Apsaras in a chorus sang the glory of king Duryodhana. The Siddhas uttered loud sound to the effect, "Praise be to king Duryodhana!" Fragrant and delicious breezes mildly blew on every side. All the quarters became clear and the firmament looked blue as the lapis lazuli. Beholding these exceedingly wonderful things and this worship offered to Duryodhana, the Pandavas headed by Vasudeva became ashamed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्यद्भुतानि ते दृष्ट्वा वासुदेवपुरोगमाः।  
@@ -1539,6 +1745,11 @@ _संजय कहते हैं—_ राजन्! बुद्धिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing (invisible beings cry out) that Bhishma and Drona and Karna and Bhurishrava were slain unrighteously, they became afflicted with grief and wept in sorrow. Beholding the Pandavas filled with anxiety and grief, Krishna addressed them in a voice deep as that of the clouds or the drum, saying, "All of them were great car-warriors and exceedingly quick in the use of weapons!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतांश्चाधर्मतः श्रुत्वा शोकार्ताः शुशुचुर्हि ते।  
@@ -1558,6 +1769,11 @@ _संजय कहते हैं—_ राजन्! बुद्धिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If ye had put forth all your prowess, even then ye could never have slain them in battle by fighting fairly!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1645,6 +1861,11 @@ _संजय कहते हैं—_ राजन्! बुद्धिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Duryodhana also could never be slain in a fair encounter! The same is the case with all those mighty car-warriors headed by Bhishma! From desire of doing good to you, I repeatedly applied my powers of illusion and caused them to be slain by diverse means in battle. If I had not adopted such deceitful ways in battle, victory would never have been yours, nor kingdom, nor wealth!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि नैवंविधं जातु कुर्यां जिह्ममहं रणे।  
@@ -1664,6 +1885,11 @@ _संजय कहते हैं—_ राजन्! बुद्धिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those four were very high-souled warriors and regarded as Atirathas in the world. The very Regents of the Earth could not slay them in fair fight!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1685,6 +1911,11 @@ _संजय कहते हैं—_ राजन्! बुद्धिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, the son of Dhritarashtra, though fatigued when armed with the mace, could not be slain in fair fight by Yama himself armed with his bludgeon!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवायं गदापाणिर्धार्तराष्ट्रो गतक्लमः ।  
@@ -1705,6 +1936,11 @@ _संजय कहते हैं—_ राजन्! बुद्धिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+You should not take it to heart that this foe of yours hath been slain deceitfully. When the number of one's foes becomes great, then destruction should be effected by contrivances and means.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च वो हृदि कर्तव्यं यदयं घातितो रिपुः।  
@@ -1724,6 +1960,11 @@ _संजय कहते हैं—_ राजन्! बुद्धिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods themselves, in slaying the Asuras, have trod the same way.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1777,6 +2018,11 @@ _संजय कहते हैं—_ राजन्! बुद्धिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That way, therefore, that hath been trod by the gods, may be trod by all. We have been crowned with success. It is evening. We had better depart to our tents. Let us all, ye kings, take rest with our steeds and elephants and cars." Hearing these words of Vasudeva, the Pandavas and the Pancalas, filled with delight, roared like a multitude of lions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेववचः श्रुत्वा तदानीं पाण्डवैः सह।  
@@ -1796,6 +2042,11 @@ _संजय कहते हैं—_ राजन्! बुद्धिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of them blew their conchs and Jadava himself blew Panchajanya, filled with joy, O bull among men, at the sight of Duryodhana struck down in battle.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

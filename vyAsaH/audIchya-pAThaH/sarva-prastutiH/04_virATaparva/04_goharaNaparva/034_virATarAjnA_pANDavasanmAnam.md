@@ -29,6 +29,11 @@ title_full = "034 राजा विराटद्वारा पाण्ड
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Thus addressed by Yudhishthira Susarman was overwhelmed with shame and hung down his head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते तु सव्रीडः सुशर्माऽऽसीदधोमुखः।  
@@ -83,6 +88,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And liberated (from slavery), he went to king Virata, and having saluted the monarch, took his departure. And the Pandavas also replying on the might of their own arms, and endued with modesty and observant of vows, having slain their enemies and liberated Susarman, passed that night happily on the field of battle. And Virata gratified those mighty warriors, the sons of Kunti, possessed of super-human prowess with wealth and honour. And Virata said, "All these gems of mine are now as much mine as yours.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विराटः कौन्तेयानतिमानुषविक्रमान् ।  
@@ -122,6 +132,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 _विराटने कहा—_ युद्धमें शत्रुओंका संहार करनेवाले वीरो! ये रत्न और धन जैसे मेरे हैं, वैसे ही तुमलोगोंके भी। तुम सब लोग यहाँ सुखपूर्वक रहो और जिस कार्यमें तुमलोगोंकी रुचि हो, वही करो। मैं तुम सबको वस्त्राभूषणोंसे विभूषित कन्याएँ, नाना प्रकारके रत्न, धन तथा और भी मनोवांछित पदार्थ देता हूँ॥४-५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हन्यतां वै महारथैः इत्यत्र हन्यतां हन्यमानानाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -131,6 +146,11 @@ _विराटने कहा—_ युद्धमें शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do ye according to your pleasure live here happily. And ye smiter of foes in battle, I will bestow on you damsels decked with ornaments, wealth in plenty, and other things that ye may like. Delivered from perils today by your prowess, I am now crowned with victory.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +176,13 @@ _विराटने कहा—_ युद्धमें शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do ye all become the lords of the Matsyas.'
+
+"Vaisampayana continued, 'And when the king of the Matsyas had addressed them thus, those descendants of the Kurus with Yudhishthira at their head, joining their hands, severally replied unto him saying, 'We are well-pleased with all that thou sayest, O monarch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +211,11 @@ _वैशम्पायनजी कहते हैं—_ इस प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We, however, have been much gratified that thou hast today been freed from thy foes.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिनन्दाम ते वाक्यं सर्वं चैव विशाम्पते।  
@@ -210,6 +242,11 @@ _वैशम्पायनजी कहते हैं—_ इस प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus answered, that foremost of kings, Virata the lord of the Matsyas, again addressed Yudhishthira, saying, 'Come, we will install thee in sovereignty of the Matsyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीत् प्रीतमना मत्स्यराजो युधिष्ठिरम्।  
@@ -226,6 +263,11 @@ _वैशम्पायनजी कहते हैं—_ इस प्र�
 
 ततोऽब्रवीत् प्रतिमना मत्स्यराजो युधिष्ठिरम्।  
 पुनरेव महाबाहुर्विराटो राजसत्तमः ॥९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दृष्ट्वा भूमिश्रयं नाम इत्यत्र भूमिश्रय इत्यप्युत्तरकुमारस्य नाम ।
 </details>
 </details>
 
@@ -264,6 +306,11 @@ _वैशम्पायनजी कहते हैं—_ इस प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And we will also bestow on thee things that are rare on earth and are objects of desire, for thou deservest everything at our hands. O foremost of Brahmanas of the Vaiyaghra order I will bestow on thee gems and kine and gold and rubies and pearls.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रत्नानि गाः सुवर्णं च मणिमुक्तमथापि च।  
@@ -299,6 +346,11 @@ _वैशम्पायनजी कहते हैं—_ इस प्र�
 
 ‘आपके कारण ही आज मैं अपने राज्य और संतानका मुख देख पाऊँगा; क्योंकि पकड़े जानेपर मैं भयभीत हो गया था, किंतु आपके पराक्रमसे शत्रुके अधीन नहीं रहा’॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यतश्च जात इत्यत्र यतः सुशर्मणः सकाशात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -309,6 +361,11 @@ _वैशम्पायनजी कहते हैं—_ इस प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I bow unto thee. It is owing to thee that I once more behold today my sons and kingdom. Afflicted and threatened as I had been with disaster and danger, it is through thy prowess that I have not succumbed to the foe.' Then Yudhishthira again addressed the Matsyas, saying, 'Well-pleased are we with the delightful words that thou hast spoken. Mayst thou be ever happy, always practising humanity towards all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +413,11 @@ _वैशम्पायनजी कहते हैं—_ इस प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let messengers now, at thy command, speedily repair into the city, in order to communicate the glad tidings to our friends, and proclaim thy victory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरेव विराटश्च राजा कङ्कमभाषत।  
@@ -372,6 +434,13 @@ _वैशम्पायनजी कहते हैं—_ इस प्र�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! कंकनामधारी युधिष्ठिरके यों कहनेपर राजा विराट पुनः उनसे इस प्रकार बोले—‘द्विजश्रेष्ठ! बल्लव नामक रसोइयेका कर्म भी अद्‌भुत है। इस युद्धमें बल्लवने ही मेरी रक्षा की है। निष्पाप विप्रवर! आपके ही करनेसे यह सब कुछ सम्भव हुआ है। आपका कल्याण हो। आप मुझसे वर माँगिये और बताइये, मैं आपकी क्या सेवा करूँ? मैं बड़ी प्रसन्नताके साथ आपको नाना प्रकारके उत्तमोत्तम रत्न, शय्या, आसन, वाहन, वस्त्राभूषणोंसे विभूषित सुन्दरी कन्याएँ, हाथी, घोड़े और रथोंके समूह तथा भाँति-भाँतिके जनपद भेंट करता हूँ। सुव्रत! आप मेरी प्रसन्नताके लिये इन सब वस्तुओंको ग्रहण करें।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्राप्य दण्डसमस्वराम् इत्यत्र दण्डसमस्वराम् अन्तर्दण्डाहतघण्टासमस्वराम् ।
+
+ध्वजं च सिंहसौवर्णम् इत्यत्र सौवर्णः सिंहो यस्य स सिंहसौवर्णः तम् ।
 </details>
 </details>
 
@@ -397,6 +466,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 तब वहाँ ऐसी बातें कहनेवाले राजा विराटको कुरुकुलनन्दन युधिष्ठिरने इस प्रकार उत्तर दिया—‘महाराज! आप शत्रुओंके हाथसे छूट गये, यही मेरे लिये बड़ी प्रसन्नताकी बात है। अनघ! आप निर्भय होकर संतोषपूर्वक अपने नगरमें प्रवेश करेंगे और अपने स्त्री-पुत्रोंसे मिलकर सुखी होंगे; यही मेरे लिये अनुपम प्रसन्नताकी बात होगी।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रतीपस्ते पुन: इत्यत्र ते प्रतीप: वैरी सुशर्मा दारै: पुत्रैश्च संश्लिष्ट: पुन: प्रवेक्ष्यति स्वगृहप्रवेशं करिष्यति । एतत् इदमेव वरं वृणु इत्युत्तरेण सम्बन्ध: ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -407,6 +481,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of him, king Matsya ordered the messengers, saying,' 'Do ye repair to the city and proclaim my victory in battle. And let damsels and courtesons, decked in ornaments, come out of the city with every kind of musical instruments.' Hearing this command uttered by the king of the Matsyas, the men, laying the mandate on their head, all departed with cheerful hearts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +535,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having repaired to the city that very night, they proclaimed at the hour of sunrise the victory of the king about the city-gates.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वादित्राणि च सर्वाणि गणिकाश्च स्वलंकृताः।  
@@ -501,6 +585,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>सूचना (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 (दाक्षिणात्य अधिक पाठके ६ श्लोक मिलाकर कुल २५ श्लोक हैं।)
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नान्दीमघोषयन् इत्यत्र नान्दीं सन्तोषसम्बन्धिनीं वार्ताम् । ॥ इति द्वात्रिंशोऽध्यायः ॥ ॥ अथ त्रयस्त्रिंशोऽध्यायः ॥
 </details>
 </details>
 

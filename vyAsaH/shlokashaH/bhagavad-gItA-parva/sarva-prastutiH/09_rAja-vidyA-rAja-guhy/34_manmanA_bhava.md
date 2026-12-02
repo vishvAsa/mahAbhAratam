@@ -54,6 +54,11 @@ title = "34 मन्मना भव"
 
 9.34 Focus your mind on Me; fix your mind on Me uninterruptedly like a continous stream of oil - on Me the Ruler of rulers, antagonistic to all that is evil, the sole abode of auspiciousness, omniscient, whose resolve is always true, the sole cause of the entire universe, the Supreme Brahman, the Supreme Person; on Me, of long large eyes like a lotus petal; who has the complexion of a clear blue cloud; whose shining lustre is like that of a thousand suns simultaneously risen; on Me, the great ocean of the nectar of beauty; of four arms, noble and strong, and of brilliant yellow raiment; on Me, adorned with a pure crown, fish-shaped ear-rings, garlands, bracelet on the arms and bangles at the wrist; on Me, the ocean of infinite mercy, affability, beauty, sweetness, majesty, magnanimity and parental affection; on Me, the refuge of all without exception and without regard to their differences; on Me the Lord of all. Sri Krsna again makes the same clear. Be My devotee. Be one whose mind is focussed on Me by contemplating on Me as exceedingly dear. Such is the meaning. He makes thie yet clearer. Be My worshipper, namely, become engaged in My worship, which you have begun to practise by your experience of Me as supremely dear and unlimited and unsurpassed. What is called worship is the conduct of one who realises that he is absolutely a subsidiary - (Sesa) of God. Worship consists also in offering all things of enjoyment such as waving of lights etc., all those things which come into bodily contact like garlands, sandal paste etc., and those meant for offering like food preparations and other edibles. The meaning is this: Let your mind be focussed on Me so as to be engaged in My worship, resulting from love which is unlimited and unsurpassed and which is born from the experience of Myself. Again Sri Krsna expounds the same: Bow down to Me. Do not be satisfied only with services of one who is absolutely subsidiary to me. Do services which are incomparably dear and animated by an experience of Myself who is dear and unlimited and unsurpassed. Also bow down to Me in utter humility, regarding Me as the supreme goal, i.e., He who is the supreme abode and the supreme goal. The meaning is that having resorted to Me, it is impossible for you to live without Me. Having disciplined the mind in this way and considering Me as the supreme goal, you will thus, through love which is unsurpassed and incomparable, obtain a mind which is fit for experiencing Me. You will then reach Me alone. Here the term Atman stands for the mind. The import is that, holding Me as the sole support, possesing a mind of this kind, meditating on Me, experiencing Me, worshipping Me and bowing down to Me - you will reach Me alone. Thus, with such a turn of mind you carry on, for pleasing Me alone, your secular works for bodily sustenance and Vedic activities like obligatory and occasional rites, regarding them as actuated by Me and finding sole joy in absolute subservience to Me. You shall ever engage yourself in praising My names with love and in endeavouring to serve Me and bowing down to Me etc. You shall contemplate on the entire universe as being under My rule and being subsidiary (Sesa) to Me. Contemplating on the multitudes of My attributes, which are exceedingly dear to you, and practising every day this worship as described, you will reach Me alone.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Fix thy heart on Me, be My beloved, be My worshipper, and bend thyself to Me. Mind thus devoted, and giving thyself up to Me, thou shalt gain Myself.’
+</details>
 </details>
 
 </div>
@@ -154,6 +159,7 @@ mam (Me). This is the purport.
 विमलां विन्दन्ति चानन्दताम्॥
 </details>
 
+
 <details><summary>रामरायः - ३४</summary>
 
 मन्मना इति। मन्मना भव, मद्भक्तो भव, मद्याजी भव, मां नमस्कुरु। एवं युक्त्वा मत्परायणः सन्नात्मानं मामेवैष्यसि। युक्त्वेत्यस्यार्थमाह— चित्तं समाधायेति। कुतस्तवात्मत्वम्? अत आह— अहं हीति। सर्वभूतात्मत्वान्ममात्मत्वमित्यर्थः। मत्परायणः अहं परमयनं परा गतिर्यस्य स तथोक्तः। इदमेवाह - अहं परा च गतिरिति। गतिः प्राप्यः। परायणशब्दगतपरपदार्थमाह— अनन्तमिति। अयनविशेषणत्वात् क्लीबत्वम्। परम् अनन्तम् अयनं गतिः परायणम् , अहमेव परायणं यस्य स मत्परायणः। एवम्भूतमिति। सर्वभूतानामात्मानं परायणं चेत्यर्थः। अतीतेनेति। युक्त्वैष्यसीत्यस्यातीतत्वम्। एष्यसि प्राप्स्यसि। 
@@ -172,6 +178,25 @@ mam (Me). This is the purport.
 
 [[४९१]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Fix thy mind on Me, be devoted to Me, sacrifice to Me, bow down to Me. Thus steadied, with Me as thy Supreme Goal, thou shalt reach Myself, the Self.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे राजविद्याराजगुह्ययोगो नाम नवमोऽध्यायः ।  
+मन्मना इति । मन्मनाः भूतानि विष्णुरितिन्यायेन सर्वात्मके मयि लग्नं मनो यस्य स त्वं मन्मना भव । वासुदेवः सर्वमिति जगत्सर्वं मामेव सदा भावय । यद्वा ऽमनो मोक्षे निवेशयेत्ऽ इति स्मरणान्मय्यानन्दात्मनि मोक्षस्वरूपे संस्थापितं मनो यस्य स मन्मना मोक्ष एवैकस्मिन्पुरुषार्थेऽतिसंसक्तमना भव । न तु धर्मफले चार्थे च कामे चेत्यर्थः । मुमुक्षोरेवं मोक्षककामत्वमुक्त्वा तस्य कर्तव्यमाह— मद्याजीति । मामेव परमेश्वरं श्रौतैः स्मार्तैश्च कर्मभिर्यष्टुं शीलमस्यास्तीति मद्याजी भव । मामेव कर्मभिर्यजस्वेत्यर्थः । कर्मकरणे त्विन्द्रादिदेवतासु भेदबुद्धिर्न कर्तव्या किंतु मद्बुद्ध्या भवितव्यमित्याशयेनाह— मद्भक्त इति । ब्रह्मार्पणं ब्रह्महविरिति न्यायेनेज्यो यजनं यजमानो यागश्च सर्वे ब्रह्मैवेति सर्वत्र मद्बुद्ध्या मां भजतीति मद्भक्तो भव । सर्वत्र ब्रह्मबुद्धिं कुर्वित्यर्थः । तथैव मां नमस्कुरु वासुदेवः सर्वमिति सर्वे मामेव मत्वा नमस्कुरु । ऽआश्वचण्डालगोखरम्ऽ इतिस्मरणात् । यद्वा मातृपितृगुरुदेवतादिभ्यो मद्बुद्ध्या प्रणामं च कुरु । किंच मत्परायणः अहमेव परमयनं गतिर्यस्य स मत्परायणः सर्वावस्थासु सर्वदा परमेश्वर एव मम गतिरिति मच्छरणो भव । यद्वा मत्प्रीतय एव लौकिकं वैदिकं च सर्वं कर्म करोतीति मत्परायणः सन्नेवमुक्तप्रकारेण युक्त्वा योगं कृत्वा कर्मयोगेन मामुपास्यन्ते आत्मानं परमात्मानं मामेव परं ब्रह्मैष्यसि क्रमेण प्राप्स्यसि । विदेहकैवल्यसुखं गमिष्यसीत्यर्थः ।  
+इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीसदानन्दात्मसरस्वतीशिष्यश्रीशंकरानन्दसरस्वतीकृतौ गीतातत्त्वबोधिन्यां नवमोऽध्यायः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इति श्रीमद्भगवद्गीतासूपनिष० राजविद्याराजगुह्ययोगो नाम नवमो ऽध्यायः ॥ मन्मना भवेति । हे पार्थ ! प्रत्यगभिन्ने मयि वासुदेवे मनो यस्य स त्वं मन्मना भव । मदन्यत्र मनो मा कुर्वित्यर्थः । तथा वासुदेवो ऽहमहमेव वासुदेव इति भक्तिः भजनं यस्य स त्वं मद्भक्तो भव । मदितरदेवताभक्तिं कदा ऽपि मा कुर्वित्यर्थः । प्रत्यगभेदेन मद्यजनं मदनुसंधानं करोषीति मद्याजी भव । मद्यजनाधिकाराभावे ऽपि तादृशाधिकारतासिद्धये मां सदा नमस्कुरु । दासो ऽहं सो ऽहमिति वेत्यर्थः । ‘नमस्त्वैक्यं प्रवदेत्’ इति श्रुतेः । एवं कृते किं स्यादिति तत्राह— मामेवैष्यसीति । वासुदेवो ऽहमेव परमयनं प्राप्यं यस्य सः त्वं मत्परायणः सन् मय्येव चित्तं युक्त्वा निधाय सर्वप्रत्यगभिन्नं परमात्मानमखण्डैकरसं मामेवैष्यसि । तदा नित्यशुद्धबुद्धपरमानन्दस्वरूपो भवसि । इतिशब्दः अध्यायपरिसमाप्त्यर्थः ।  
+पुरोक्ता अपि संक्षेपात्सप्तमादौ विभूतयः । सर्वत्र स्वावगतये वितन्यन्ते पुनश्च ताः ॥  
+सप्तमाद्यध्यायत्रयेण मुमुक्षुकोटिभजनीयं तत्त्वं निरूपितम् ‘रसो ऽहमप्सु’ इत्यादिना । ‘अहं क्रतुरहम्’ इत्यादिना च संक्षेपतो विभूतयो ऽपि निरूपिताः । तथा ऽपि स्वतत्त्वस्य दुर्विज्ञेयत्वेन विभूतीनामनन्तत्वेन च यावद्विभूतीनां वक्तुमशक्यत्वे ऽपि प्राधान्येन येषु येषु भावेषु चिन्त्यो ऽहं स्यां ते ते भावा वक्तव्या इति सर्वत्र स्वावगतये भूय एव विभूतीः प्रपञ्चयिष्यन् स्वानन्यभक्तेः स्वपदप्राप्तिहेतुतां विशदयन् श्रीभगवानुवाच—
+</details>
 </details>
 
 </div>
@@ -187,6 +212,11 @@ mam (Me). This is the purport.
 <details><summary>जयतीर्थः</summary>
 
 ॥9.34॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Give thy mind to Me; be thou My devotee; offer thy sacrifices to Me; prostrate thyself before Me; having thus used thy mind and made Me thy goal, thou shalt surely come unto Me:
 </details>
 </details>
 
@@ -205,6 +235,28 @@ mam (Me). This is the purport.
 <details><summary>शङ्करनारायणः</summary>
 
 See Comment under 9.32
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु ।  
+मामेवैष्यसि युक्त्वैवमात्मानं मत्परायणः ॥ ३५ ॥
+
+एवंविधः सन् मद्भक्तो भव । कीदृशः । मन्मनाः मद्याजी  
+तथा मन्नमस्कारपरः । एतेन विशेषणत्रयेण  
+चित्तकायवचनक्रियाणां भगवत्स्वरूपलक्षणैकतत्त्वविशेणात्मको  
+मुख्यो भक्तिप्रकारः प्रतिपादितः । मां नमस्कुरु इत्यनेन हि  
+मन्त्रजपनमस्कारस्तुत्यादिरूपा भगवत्प्रणतिरुक्ता । एवम् अनेन  
+प्रकारेण
+
+प्. २१८) आत्मानम् अन्तःकरणं युक्त्वा समाधाय मत्परायणः  
+मदेकालम्बनः संवृत्तः सन् मामेवैष्यसि मदभेदसमापन्नो  
+भविष्यसीत्योम् ॥ ३५ ॥
+
+व्योम्नि ज्योतिर्गण इव घनध्वान्तशान्तिप्रसन्ने  
+सूर्येन्द्वादिद्विगुणविकसन्निर्मलस्वप्रसादः ।  
+यत्रार्थौघः स्फुरति सुतरां ज्ञानविज्ञानपूर्व-  
+स्तत्राध्याये तरतु नवमे राजहंसीव गीर्वः ॥
 </details>
 </details>
 
@@ -304,6 +356,26 @@ surrender to Me, make Me the object of thy aspirations, and thou shalt assuredly
 मद्याजी sacrificing unto Me; माम्,unto Me; नमस्कुरु bow down; माम् to Me; एव alone; एष्यसि thou shalt come; युक्त्वा having united; एवम् thus;
 आत्मानम् the self; मत्परायणः taking Me as the Supreme Goal.Commentary Fill thy mind with Me. Fix your head; heart and hands on Me. Get your heart in tune with Me. Become a true worshipper. You will secure eternal bliss. Having known Me; you will cross beyond death.The whole being of man should be surrendered to the Lord without reservation. Then the whole life will undergo a wonderful transformation. You will have the vision of God everywhere. All sorrows and pains will vanish. Your mind will be one with the divine consciousness.Just as the potether becomes one with the universal ether when the limiting adjunct (pot) is broken;
 just as the Ganga and the Yamuna; leaving their names and forms become one with the ocean; so also the sage gets rid of Avidya and all sorts of limiting adjuncts through the direct realisation of the Self and becomes identical with Para Brahman.Yukta means steadied in thought; having thus fixed the mind on the Lord; knowing that I am the Self of all beings and the highest goal. (Cf.V.17VII.7;14XVIII.65)(This chapter is known by the name Adhyatma Yoga also.)Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the ninth discourse entitledThe Yoga of the Kingly Science and the Kingly Secret.,
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Fix your mind on Me, be My devotee, sacrifice to Me and bow down to Me; thus fixing the mind on Me and having Me for the supreme goal, you will attain Me alone.
+</details>
+
+<details><summary>Telang</summary>
+
+(Place your) mind on me, become my devotee, my worshipper; reverence me, and thus making me your highest goal, and devoting your self to abstraction, you will certainly come to me. [^telang_9_p4_n1] [^telang_9_p4_n2] [^telang_9_p4_n3] [^telang_9_p4_n4] [^telang_9_p4_n5]
+
+[^telang_9_p4_n1]: Cf. p. 55 supra, and other passages.
+
+[^telang_9_p4_n2]: This mode of action is at once devotion and renunciation: the first, because one cares not for fruit; the second, because it is offered to the supreme.
+
+[^telang_9_p4_n3]: 'They dwell in me' by their devotion to me; I dwell in them as giver of happiness to them.
+
+[^telang_9_p4_n4]: Viz. that the supreme Being alone should be reverenced.
+
+[^telang_9_p4_n5]: Sankara takes Vaisyas &c. as examples of this; not so Srîdhara. Cf. as to women and Sûdras, Nrisimha-tâpinî, p. 14. 'Of sinful birth' = of low birth (Srîdhara) = birth resulting from sins (Sankara).
 </details>
 </details>
 

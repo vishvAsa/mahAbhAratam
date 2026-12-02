@@ -40,6 +40,11 @@ title = "75 व्यासप्रसादाच्छ्रुतवान�
 
 18.75 By the grace of Vyasa i.e., by the benefit of the divine sense of perception, granted by him, I have heard this supreme mystery called Yoga from Sri Krsna himself - Sri Krsna who is the treasure-house of knowledge, strength, sovereignty, valour, power and brilliance.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+What, direct by Kṛishṇa Himself—the Lord of Yoga,—was narrated, that most Mysterious and Exalted Yoga, I did, by Vyāsa's blessings, hear.
+</details>
 </details>
 
 </div>
@@ -125,9 +130,27 @@ actually; not indirectly through others.
 व्याख्यानमिदमिति तद्व्याख्यातारः।
 </details>
 
+
 <details><summary>रामरायः - ७५</summary>
 
 व्यासेति। अहं साक्षात् स्वयं कथयतो योगेश्वरात् कृष्णाद् व्यासप्रसादाद् गुह्यतमं परं योगमिमं श्रुतवान्। कोऽसौ व्यासप्रसादः? अत आह—दिव्यचक्षुर्लाभादिति। दिव्यचक्षुर्दानरूपव्यासप्रसादादित्यर्थः। अतिव्यवहितमपि दुर्दर्शमर्थमव्यवहितमिव येन पश्यति तद् दिव्यचक्षुः, योगिनां स्वाभाविकमिदं चक्षुः। अत एवातीन्द्रियार्थदर्शिनो योगिनः। इदंशब्दार्थमाह—संवादमिति। ग्रन्थमित्यर्थः। ग्रन्थस्य कथं योगत्वम्? अत आह—योगार्थत्वादिति। योगः कर्मयोगज्ञानयोगोभयात्मकः; स एवार्थोऽभिधेयो यस्य तत्त्वात्। अत एवास्य योगशास्त्रत्वमिति भावः। योगप्रतिपादकं शास्त्रं हि योगशास्त्रम्। न चात्मसंयमयोगादयो बहव इहोक्ता इति कृत्वा किमिति कर्मज्ञानयोगद्वयमेव त्वयोक्तमित्युच्यत इति वाच्यम् ; सर्वेषां योगानां तदुभयेऽन्तर्भावात्। व्याख्यानान्तरमाह— संवादमिति। संवादरूपमिमं योगमित्यर्थः। योगेश्वरादिति। कर्मयोगज्ञानयोगफलप्रदात् तन्निर्वाहकाच्चेत्यर्थः। न हीश्वरानुग्रहाभावे कर्मयोगे ज्ञानयोगे वा प्रवृत्तः पुरुषस्तत्पारं पश्येदिति भावः। साक्षात् स्वयं कथयत इत्यस्यार्थमाह—न परम्परयेति। एतेन नात्र ग्रन्थ- लोपतद्विस्तराद्याशङ्का कार्येति सिद्धम्॥७५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Through the grace of Vyâsa have I heard this Supreme and most secret Yoga direct from Krishna, the Lord of Yoga, Himself declaring it.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+व्यासेति—व्यासप्रसादाद्वेदानां शास्त्राणां पुराणां च विस्तरकरणाद्व्यासस्तस्य मद्गुरोः श्रीकृष्णद्वैपायनस्य प्रसादादनुग्रहात्तज्जनितज्ञानशक्तेरेवैतत् । एतच्छब्दस्य विधेयप्राधान्येन लिङ्गनिर्देशः । एतदेवं मोक्षैकसाधनत्वात्परमत्यन्तं गुह्यं गोपनीयं रहस्यमित्यर्थः । योगं ज्ञानयोगमहं श्रुतवानस्मि । कस्य मुखाच्छ्रुतमित्याकाङ्क्षायां योगेश्वरादिति । योगानां हठादीनां तत्फलसिद्धेश्च कारणत्वायोस्प्लित्गेश्वरः । यद्वा योगो मायायोगः सृष्ट्यादिस्तत्कर्तृत्वायोस्प्लित्गेश्वरः । यद्वा योगो ज्ञानयोगः आत्यन्तिकसंसारदुःखनिवृत्तिकारणं तत्सिद्धिर्यस्य प्रसादात्स योगेश्वरस्तस्माद्योगेश्वरात्साक्षाच्छ्रीकृष्णादेव स्वयं स्वमुखेनैव कथयत एतं ज्ञानयोगमहं श्रुतवानस्मि । अहो मम भाग्यमहो गुरुप्रसाद इति स्वधृत्तिमाविष्कृतवानित्यर्थः ।  
+श्रुत्वा किं कृतवानसीत्याकाङ्क्षायां संतुष्यामीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+व्यासेति । व्यासेन भगवता यतो मह्यं दिव्यं चक्षुःश्रोत्रं दत्तम्, अतो ऽहमेतद्गुह्यतमं सर्ववेदान्तसारसंग्रहभूतं गीताशास्त्रं श्रुतवानस्मि । किं तदिति तत्राह-परमिति । स्वाविद्याद्वयतत्कार्यात्परं प्रत्यक्परचितोः योगमैक्यज्ञानं श्रुतवानित्यर्थः । कस्मादिति तत्राह-कृष्णादिति साक्षात्स्वयमेव कथयत उपायोपेयभूतनिष्ठाद्वयात्मकं गीताशास्त्रं योगेश्वरात् कृष्णात् ब्रह्मादिस्तम्बान्तदेशिकादित्यर्थः ।  
+एतदेव स्मृत्वा सदा हृष्यामीत्याह-
 </details>
 </details>
 
@@ -144,6 +167,11 @@ actually; not indirectly through others.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.75॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Through the grace of Vyasa I have heard this supreme secret, this Yoga, directly from Krishna, the Master of Yogas, Himself explaining it.
 </details>
 </details>
 
@@ -291,6 +319,16 @@ actually; not indirectly through others.
 एतत् this; गुह्यम् secret; अहम् I; परम् supreme; योगम् Yoga; योगेश्वरात्
 from the Lord of Yoga; कृष्णात् from Krishna; साक्षात् directly; कथयतः
 declaring; स्वयम् Himself.Commentary Through the grace of Vyasa By obtaining the divine eye from him.Yoga This dialogue between Krishna and Arjuna; I have heard it direct from Him. This dialogue is called Yoga because it treats of Yoga and it leads to the attainment of union with the Lord.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Through the grace of Vyāsa I have heard this supreme and secret Yoga direct from Sri Krishna, the Lord of Yoga, as He declared it Himself.
+</details>
+
+<details><summary>Telang</summary>
+
+By the favour of Vyâsa, I heard this highest mystery, (this) devotion, from Krishna himself, the lord of the possessors of mystic power, who proclaimed it in person.
 </details>
 </details>
 

@@ -31,6 +31,11 @@ title_full = "047 लोमश मुनिका स्वर्गमें �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "One day, the great Rishi Lomasa in course of his wanderings, went to the abode of Indra, desirous of beholding the lord of the celestials. And the great Muni, having approached the chief of the gods, bowed to him respectfully. And he beheld the son of Pandu occupying half of the seat of Vasava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदाचिदटमानस्तु महर्षिरुत लोमशः ।  
@@ -58,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And worshipped by the great Rishis, that foremost of Brahmanas sat on an excellent seat at the desire of Sakra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शक्राभ्यनुज्ञात आसने विष्टरोत्तरे।  
@@ -77,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding Arjuna seated on Indra's seat, the Rishi began to think as to how Arjuna who was a Kshatriya had attained to the seat of Sakra himself. What acts of merit had been performed by him and what regions, had been conquered by him (by ascetic merit), that he had obtained a seat that was worshipped by the gods themselves? And as the Rishi was employed with these thoughts, Sakra, the slayer of Vritra, came to know of them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having known them, the lord of Sachi addressed Lomasa with a smile and said, 'Listen, O Brahmarshi, about what is now passing in thy mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य विज्ञाय संकल्पं शक्रो वृत्रनिषूदनः।  
@@ -137,6 +157,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This one is no mortal though he hath taken his birth among men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O great Rishi, the mighty-armed hero is even my son born of Kunti. He hath come hither, in order to acquire weapons for some purpose. Alas! dost thou not recognise him as an ancient Rishi of the highest merit? Listen to me, O Brahamana, as I tell thee who is and why he hath come to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षे मम पुत्रोऽयं कुन्त्यां जातो महाभुजः।  
@@ -182,6 +212,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those ancient and excellent Rishis who were known by the names of Nara and Narayana are, know, O Brahmana, none else than Hrishikesa and Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरनारायणौ यौ तौ पुराणावृषिसत्तमौ।  
@@ -201,6 +236,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those Rishis, celebrated throughout the three worlds, and known by the names of Nara and Narayana have, for the accomplishment of a certain purpose, been born on earth--for the acquisition of virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +264,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That sacred asylum which even gods and illustrious Rishis are not competent to behold, and which is known throughout the world by the name of Vadari, and situate by the source of the Ganga, which is worshipped by the Siddhas and the Charanas, was the abode, O Brahmana, of Vishnu and Jishnu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्न शक्यं सुरैर्द्रष्टुमृषिभिर्वा महात्मभिः।  
@@ -245,6 +290,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those Rishis of blazing splendour have, O Brahmarshi, at my desire, been born on earth, and endued with mighty energy, will lighten the burden thereof.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +322,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besides this, there are certain Asuras known as Nivatakavachas, who, proud of the boon they have acquired, are employed in doing us injuries.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्‌वृत्ता ह्यसुराः केचिन्निवातकवचा इति।  
@@ -291,6 +346,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Boastful of their strength, they are even now planning the destruction of the gods, for, having received a boon, they no longer regard the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +373,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those fierce and mighty Danavas live in the nether regions. Even all the celestials together are incapable of fighting with them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +416,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The blessed Vishnu--the slayer of Madhu--he, indeed who is known on earth as Kapila, and whose glance alone, O exalted one, destroyed the illustrious sons of Sagara, when they approached him with loud sounds in the bowels of the earth,--that illustrious and invincible Hari is capable, O Brahmana of doing us a great service.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन पूर्वं महात्मानः खनमाना रसातलम्।  
@@ -371,6 +441,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Either he or Partha or both may do us that great service, without doubt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन कार्यं महत् कार्यमस्माकं द्विजसत्तम।  
@@ -390,6 +465,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily as the illustrious Hari had slain the Nagas in the great lake, he, by sight alone, is capable of slaying those Asuras called the Nivatakavachas, along with their followers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +516,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the slayer of Madhu should not be urged when the task is insignificant. A mighty mass of energy that he is. It swelleth to increasing proportions, it may consume the whole universe. This Arjuna also is competent to encounter them all, and the hero having slain them in battle, will go back to the world of men. Go thou at my request to earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं तेषां समस्तानां शक्तः प्रतिसमासने।  
@@ -461,6 +546,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wilt behold the brave Yudhishthira living in the woods of Kamyaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवानस्मन्नियोगेन यातु तावन्महीतलम् ।  
@@ -480,6 +570,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And for me tell thou the virtuous Yudhishthira of unbaffled prowess in battle, that he should not be anxious on account of Phalguna, for that hero will return to earth a thorough master of weapons, for without sanctified prowess of arms, and without skill in weapons, he would not be able to encounter Bhishma and Drona and others in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +615,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou wilt also represent unto Yudhishthira that the illustrious and mighty-armed Gudakesa, having obtained weapons, hath also mastered the science of celestial dancing and music both instrumental and vocal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +670,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thou wilt also tell him, O king of men, O slayer of foes, thyself also, accompanied by all thy brothers, should see the various sacred shrines. For having bathed in different sacred waters, thou wilt be cleansed from thy sins, and the fever of thy heart will abate. And then thou wilt be able to enjoy thy kingdom, happy in the thought that thy sins have been washed off.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवांश्चैनं द्विजश्रेष्ठ पर्यटन्तं महीतलम्।  
@@ -590,6 +695,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O foremost of Brahmanas, endued with ascetic power, it behoveth thee also to protect Yudhishthira during his wandering over the earth. Fierce Rakshasas ever live in mountain fastnesses and rugged steppes. Protect thou the king from those cannibals.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गिरिदुर्गेषु च सदा देशेषु विषमेषु च।  
@@ -609,6 +719,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"After Mahendra had spoken thus unto Lomasa, Vibhatsu also reverently addressed that Rishi, saying, 'Protect thou ever the son of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -636,6 +751,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of men, let the king, O great Rishi, protected by thee, visit the various places of pilgrimage and give away unto Brahmanas in charity.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा गुप्तस्त्वया राजा चरेत् तीर्थानि सत्तम।  
@@ -661,6 +781,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "The mighty ascetic Lomasa, having answered both saying, 'So be it,' set out for the earth, desirous of arriving at Kamvaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति सम्प्रतिज्ञाय लोमशः सुमहातपाः।  
@@ -685,6 +810,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having arrived at those woods, he beheld the slayer of foes and son of Kunti, king Yudhishthira the just, surrounded by ascetics and his younger brothers."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "203 ब्रह्माजीकी उत्पत्ति औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'Thus addressed by Utanka, that unvanquished royal sage, with joined hands, O thou foremost of the Kuru race, replied unto Utanka, saying, 'This visit of thine, O Brahmana, will not be in vain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तो राजर्षिरुत्तङ्केनापराजितः ।  
@@ -54,6 +59,11 @@ _मार्कण्डेयजी कहते हैं—_ कौरवश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This my son, O holy one, known by the name of Kuvalaswa is endued with steadiness and activity. In prowess also he is unequalled on earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -82,6 +92,11 @@ _मार्कण्डेयजी कहते हैं—_ कौरवश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt he will accomplish all this that is agreeable to thee, aided by all his brave sons endued with arms like unto iron maces. Give me leave to retire, O Brahmana, for I have now given up my weapons.' Thus addressed by the king, that Muni of immeasurable energy replied unto him, saying, 'So be it."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +127,13 @@ _मार्कण्डेयजी कहते हैं—_ कौरवश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the royal sage Vrihadaswa then, having commended his son to obey the behest of the high-souled Utanka saying, 'Let it be done by thee,' himself retired into an excellent forest.'
+
+"Yudhishthira said, 'O holy one, O thou possessed of the wealth of asceticism, who was this Daitya of great energy?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +195,11 @@ _युधिष्ठिरने पूछा—_ तपोधन! भगव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whose son and whose grandson was he? I desire to know all this; O thou possessed of the wealth of asceticism I never heard of this mighty Daitya before. I desire to know all this truly, O holy one, and with all particulars in detail, O thou of great wisdom and ascetic wealth!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं महाबलो दैत्यो न श्रुतो मे तपोधन ॥ ७ ॥  
@@ -207,6 +234,11 @@ _युधिष्ठिरने पूछा—_ तपोधन! भगव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'O monarch, know everything as it happened, O ruler of men, as I narrate the particulars truly, O thou of great wisdom!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन्निदं सर्वं यथावृत्तं नराधिप।  
@@ -234,6 +266,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the world became one broad expanse of water and creatures mobile and immobile were destroyed, when, O bull of the Bharata race, the entire creation came to its end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकार्णवे तदा लोके नष्टे स्थावरजङ्गमे।  
@@ -255,6 +292,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who is the Source and Creator of the Universe, viz., the Eternal and unfading Vishnu, He who is called by Munis crowned with ascetic success as the Supreme Lord of the Universe, that Being of great holiness, then lay in Yoga sleep on the wide hood of the Snake Sesha of immeasurable energy, and the Creator of the Universe, that highly-blessed and holy Hari, knowing no deterioration, lay on the hood of that Snake encircling the whole Earth and as the Deity lay asleep on that bed, a lotus, endued with great beauty and effulgence equal unto that of the Sun, sprang from his navel.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +354,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from that lotus possessed of effulgence like unto the Sun's, sprang the Grandsire Brahma, that lord of the worlds who is the four Vedas, who hath four forms and four faces, who is invincible in consequence of his own energy and who is endued with mighty strength and great prowess and as the Lord Hari of wondrous frame, possessed of great lustre and decked with a crown and the Kaustubha gem and attired in purple silk, lay stretched for many a yojana on that excellent bed furnished by the hood of the snake itself extending far and wide, blazing, O king, in his beauty and the lustre of his own body like a thousand Suns concentrated in one mass.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्वेदश्चतुर्मूर्तिस्तथैव च चतुर्मुखः ॥ १५ ॥  
@@ -337,6 +384,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He was beheld some time after by two Danavas of great prowess named Madhu and Kaitabha and beholding Hari (in that posture) and the Grandsire with eyes like lotus-leaves seated on that lotus, both Madhu and Kaitabha wandered much and they began to terrify and alarm Brahma of immeasurable prowess, and the illustrious Brahma alarmed by their continued exertions trembled on his seat, and at his trembling the stalk of the lotus on which he was seated began to tremble and when the lotus-stalk trembled, Kesava awoke. And awakened from his slumber, Govinda beheld those Danavas of mighty energy, and beholding them the Deity said unto them, 'Welcome, ye mighty ones!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +446,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am gratified with you!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीप्यमानं श्रिया राजंस्तेजसा वपुषा तथा।  
@@ -442,6 +499,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, I will grant you excellent boons!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा तावब्रवीद् देवः स्वागतं वां महाबलौ।  
@@ -462,6 +524,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thereupon both those proud and mighty Danavas, O king, laughingly replied unto Hrishikesa, saying, 'Ask boons of us, O Divine one!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ प्रहस्य हृषीकेशं महादर्पौ महाबलौ।  
@@ -481,6 +548,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou that art the Supreme Deity, we are disposed to grant thee a boon. Indeed, we will grant thee a boon!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +606,11 @@ _श्रीभगवान् बोले—_ वीरो! मैं तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, ask thou of us anything that cometh to thy mind.' Thus addressed by them the holy one spoke, 'Ye brave ones, I will accept a boon from you. There is a boon that I desire. Both of you are possessed of mighty energy. There is no male person like unto any of you. O ye of unbaffled prowess, submit ye to be slain by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यत्वमुपगच्छेतां मम सत्यपराक्रमौ ।  
@@ -558,6 +635,11 @@ _श्रीभगवान् बोले—_ वीरो! मैं तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even that is what I desire to accomplish for the good of the world.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +667,11 @@ _मधु और कैटभने कहा—_ पुरुषोत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of the Deity, both Madhu and Kaitabha said, 'We have never before spoken an untruth; no, not even in jest; what shall we say of other occasions! O thou foremost of male Beings, know that we have ever been firm in truth and morality. In strength, in forms, in beauty, in virtue, in asceticism, in charity, in behaviour, in goodness, in self control, there is no one equal unto either of us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बले रूपे च शौर्ये च न शमे च समोऽस्ति नौ।  
@@ -610,6 +697,11 @@ _मधु और कैटभने कहा—_ पुरुषोत्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A great danger, O Kesava, hath approached us. Accomplish thou, therefore, what thou hast said. No one can prevail over Time. But, O Lord, there is one thing that we desire to be done by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -652,6 +744,11 @@ _मधु और कैटभने कहा—_ पुरुषोत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou best and foremost of all Deities, thou must slay us at a spot that is absolutely uncovered. And, O thou of excellent eyes, we also desire to become thy sons. This is the boon that we desire, know then, O chief of the gods! Let not that O Deity, be false which thou hadst at first promised to us.' The Holy One then replied unto them saying, 'Yes, I will do as ye desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रत्वमधिगच्छाव तव चापि सुलोचन।  
@@ -683,6 +780,11 @@ _मधु और कैटभने कहा—_ पुरुषोत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Everything will be as ye wish!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाढमेवं करिष्यामि सर्वमेतद् भविष्यति ॥ ३३ ॥
@@ -711,6 +813,11 @@ _श्रीभगवान् बोले—_ बहुत अच्छा, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Then Govinda began to reflect but uncovered space found he none and when he could not discover any spot that was uncovered on earth or in the sky, that foremost Deity then beheld his thighs to be absolutely uncovered. And there, O king, the illustrious Deity cut off the heads of Madhu and Kaitabha with his keenedged discus!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

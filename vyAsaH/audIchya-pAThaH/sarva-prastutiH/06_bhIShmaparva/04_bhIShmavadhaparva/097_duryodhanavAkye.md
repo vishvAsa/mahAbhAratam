@@ -31,6 +31,11 @@ title_full = "097 दुर्योधनका अपने मन्त्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Then king Duryodhana, and Sakuni the son of Suvala, and thy son Dussasana, and the invincible Suta's son (Karna) meeting together, consulted in the following way. How could the sons of Pandu, with their followers, be vanquished in battle? Even this was the subject of their consultation. Then king Duryodhana, addressing the Suta's son and the mighty Sakuni, said unto all those counsellors of his, 'Drona, Bhishma, and Kripa, and Salya and Somadatta's son do not resist the Parthas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजा शकुनिश्चापि सौबलः।  
@@ -78,6 +83,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not know what the cause is of such conduct (of theirs).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणो भीष्मः कृपः शल्यः सौमदत्तिश्च संयुगे।  
@@ -97,6 +107,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unslain by any of these, the Pandavas are destroying my forces. Therefore, O Karna, I am becoming weaker in strength and my weapons also are being exhausted'. I am deceived by the heroic Pandavas--they that are incapable of being vanquished by the very gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +155,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Doubt filleth my mind as to how, indeed, I shall succeed is smiting them in battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृतः पाण्डवैः शूरैरवध्यैर्दैवतैरपि ।  
@@ -159,6 +179,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto the king who said so, O great monarch, the Suta's son answered, 'Do not grieve, O chief of the Bharata. Even I will do what is agreeable to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +209,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let Santanu's son Bhishma soon withdraw from the great battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +241,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After Ganga's son will have withdrawn from the fight and laid aside his weapons, I will slay the Partha along with all the Somakas, in the very sight of Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +302,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I pledge my truth, O king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमानी रणे भीष्मो नित्यं चापि रणप्रियः।  
@@ -307,6 +347,13 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, Bhishma every day showeth mercy towards the Pandavas. He is, besides incapable of vanquishing those mighty car-warriors. Bhishma is proud of showing his prowess in battle.
+
+He is again, very fond of fight. Why, O sire, will he, therefore, vanquish the assembled Pandavas (for then the battle will be over)? Therefore, repairing without delay to the tent of Bhishma, solicit that old and reverend signior to lay aside his weapons. After he will have laid aside his weapons, O Bharata, think the Pandavas as already slain, with all their friends and kinsmen, O king, by myself alone.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यस्तशस्त्रे ततो भीष्मे निहतान् पश्य पाण्डवान्।  
@@ -328,6 +375,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Karna, thy son Duryodhana then said unto his brother Dussasana these words, 'See, O Dussasana, that without delay that all who walk in my train be dressed.' Having said these words, O monarch, the king addressed Karna, saying, 'Having caused Bhishma, that foremost of men, to consent to this, I will, without delay, come to thee, O chastiser of foes. After Bhishma will have retired from the fight, thou wilt smite (the foe) in battle'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +427,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then thy son, O monarch, set out without delay, accompanied by his brothers like He of a hundred sacrifices (accompanied) by the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्पपात ततस्तूर्णं पुत्रस्तव विशाम्पते।  
@@ -394,6 +451,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then his brother Dussasana caused that tiger among king, endued, besides, with the prowess of a tiger, to mount on his horse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +501,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Graced with bracelets, with diadem on head, and adorned with other ornaments on his arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +559,13 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, thy son shone brightly as he proceeded along the streets.
+
+Smeared with fragrant sandal-paste of the hue of the Bhandi flower and bright as burnished gold, and clad in clean vestments, and proceeding with the sportive gait of the lion, Duryodhana looked beautiful like the Sun of brilliant radiance in the firmament. And as that tiger among men proceeded towards the tent of Bhishma, many mighty bowmen, celebrated over the world, followed him behind. And his brothers also walked in his train, like the celestials walking behind Vasava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रयान्तं नरव्याघ्रं भीष्मस्य शिबिरं प्रति।  
@@ -519,6 +593,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And others, foremost of men, mounted upon steeds, and others again on elephants, O Bharata, and others on cars, surrounded him on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हयानन्ये समारुह्य गजानन्ये च भारत ॥ २४ ॥  
@@ -544,6 +623,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many amongst those that wished him well, taking up arms for the protection on his royal self, appeared there in large bodies, like the celestials surrounding Sakra in heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +655,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty chief of the Kurus, adored by all the Kauravas, thus proceeded, O king, towards the quarters of the renowned son of Ganga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +696,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ever followed and surrounded, by his uterine brothers, he proceeded, often raising his right arm, massive and resembling the trunk of an elephant and capable of resisting all foes. And with that arm of his, he accepted the regards that were paid to him from all sides by by-standers who stood raising towards him their joined hands. And he heard, as he journeyed, the sweet voices of the natives of diverse realms. Of great fame, he was eulogised by bards and eulogists.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -663,6 +757,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in return that great king paid his regards unto them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदीपैः काञ्चनैस्तत्र गन्धतैलावसेचितैः ।  
@@ -682,6 +781,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many high-souled persons stood around him with lighted lamps of gold fed with fragrant oil. And surrounded with golden lamps, the king looked radiant like the Moon attended by the blazing planets around him. And (attendants) with head-gears decked with gold, having canes and Jhariharas in hand, softly caused the crowd all around to make way. The king then, having reached the excellent quarters of Bhishma, alighted from his horse. And arrived at Bhishma's presence, that ruler of men saluted Bhishma and then sat himself down on an excellent seat that was made of gold, beautiful throughout and overlaid with a rich coverlet.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +861,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With hands joined, eyes bathed in tears, and voice chocked in grief, he then addressed Bhishma, saying, 'Taking thy protection, this battle, O slayer of foes, we ventured to vanquish the very gods and the Asuras with Indra at their head. What shall I say, therefore, of the sons of Pandu, heroic though they be, with their kinsmen and friends? Therefore, O son of Ganga, it behoveth thee, O lord, to show me mercy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच प्राञ्जलिर्भीष्मं बाष्पकण्ठोऽश्रुलोचनः ।  
@@ -793,6 +902,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slay the brave sons of Pandu like Mahendra slaying the Danavas.--I will slay, O king, all the Somakas and the Panchalas and the Karushas along with the Kekayas, O Bharata-these were thy words to me. Let these words become true. Slay the assembled Parthas, and those mighty bowmen, viz., the Somakas. Make thy words true, O Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं सर्वान् महाराज निहनिष्यामि सोमकान्।  
@@ -817,6 +931,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If from kindness (for the Pandavas), O king, or from thy hatred of my unfortunate self, thou sparest the Pandavas, then permit Karna, that ornament of battle, to fight. He will vanquish in battle the Parthas with all their friends and kinsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दयया यदि वा राजन् द्वेष्यभावान्मम प्रभो।  
@@ -838,6 +957,11 @@ _कर्ण बोला—_ भरतश्रेष्ठ! शोक न क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king, thy son Duryodhana having said this, shut his lips without saying anything more to Bhishma of terrible prowess."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

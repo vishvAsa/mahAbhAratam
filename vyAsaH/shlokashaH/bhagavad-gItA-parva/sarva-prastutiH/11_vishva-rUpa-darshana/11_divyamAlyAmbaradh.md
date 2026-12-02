@@ -41,6 +41,11 @@ title = "11 दिव्यमाल्याम्बरधरन्"
 11.10 - 11.11 'Divyam' means resplendent. 'Anantam' (boundless) means that form is not limited by time and space because of its being the foundation of the entire universe in the past, present and future.
 'Visvatomukham' means facing in all directions. This form is adorned with divine raiments, perfumes, garlands, ornaments and weapons appropriate to it. He explains the same resplendence expressed by the term 'Divyam':
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Wreathed in divine garlands, robed in divine garments, anointed in divine unguents, all-wonderful, brilliant, infinite and all-faced.
+</details>
 </details>
 
 </div>
@@ -108,6 +113,7 @@ more being given of the effulgence of the Cosmic form of the Lord:
 अर्जुनो ददर्शेत्यध्याहारो वा।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 दिव्येति। धरतीति धरः, दिव्यमाल्याम्बराणां धरो दिव्यमाल्याम्बरधर इति समासः। गन्धानुलेपनं गन्धचर्चा। सर्वाण्या- श्चर्याणि [^२_५२७]प्रकृतमुच्यन्ते यस्मिन् तं सर्वाश्चर्यमयम् , सर्वाश्चर्यप्रचुरमित्यर्थः। सर्वतोमुखमिति। अनेकमुखमित्यर्थः। तत्र हेतुमाह—सर्व- भूतेति। एकैकभूतस्य एकैकं मुखमिति सर्वभूतानामनन्तमुखानि सन्ति, तानि सर्वाण्यपि मुखानि ईश्वरमुखान्येव। ईश्वरस्य सर्वभूत- रूपत्वादिति भावः॥११॥
@@ -115,6 +121,23 @@ more being given of the effulgence of the Cosmic form of the Lord:
 [^२_५२७]: ‘तत्प्रकृतवचने मयट्’ इति प्राचुर्ये मयडिति भावः। 
 
 [[५२७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Wearing heavenly garlands and vestures, anointed with heavenly unguents, all-wonderful, resplendent, boundless, with faces on all sides.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच दिव्यति । सर्वाश्चर्यमयं तेजोबलवीर्यशक्तिरूपगुणावयवावस्थानादिविशेषैः सर्वैराश्चर्यप्रचुरं सर्वतः स्वयमेव दीव्यते प्रकाशत इति दिवम् । सर्वतोमुखं सर्वात्मकमत एवानन्तमपरिच्छिन्नं स्वरूपं दर्शयामासेति पूर्वेणान्वयः ।  
+विश्वरूपस्य यद्देवत्वं तदेव विशदयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दिव्येति । दिव्यानि माल्यानि तुलसीपुष्पाद्यञ्चितानि अम्बराणि वासांसि च येन ध्रियन्ते तं दिव्यमाल्याम्बरधरम् । दिव्यो गन्धः, सो ऽनुलेपनं यस्य तं दिव्यगन्धानुलेपनम् । सर्वेषामाश्चर्याणामास्पदत्वात् सर्वाश्चर्यमयं देवं स्वप्रकाशतो देदीप्यमानम् । अनन्तमपरिच्छिन्नम् । विश्वतोमुखं सर्वतोमुखं सर्वभूतात्मभूतत्वात् । एवंरूपं भगवन्तमर्जुनो ददर्शेत्यर्थः ।  
+भगवतो विश्वरूपत्वेन विश्वस्य जडत्वेन चाभारूपत्वाद्यदि तस्य भारूपत्वमुच्येत तदा तस्योपमा कीदृशीत्यत आह—
 </details>
 </details>
 
@@ -134,6 +157,65 @@ more being given of the effulgence of the Cosmic form of the Lord:
 तदसत्; सर्वशब्देन गतार्थत्वादिति भावेनाह -- **सर्वे**ति।
 मयटस्तादात्म्यार्थत्वे प्रमाणमुक्तमेव।
 </details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+हरिः ॐ.. आत्मानमव्ययम्, परमं रूपमैश्वरम्, " सर्वाश्चर्यमयं देवमनन्तं विश्वतो मुखम् " इत्यादिरूपविशेषणाच्च रूपस्येश्चर्यमयं नित्यत्वं तत एव चिदानन्दाद्यात्मकत्वं च सिद्धम् . " मम देह " इत्युक्तत्वाच्चादित्यादीनां भेदः सिद्धः . " मे रूपाणि " , " सर्वतोऽनन्तरूपम् " , " द्रष्टुमिच्छामि ते रूपम् " इत्यादेश्चैकस्यैवाभिन्नानन्तरूपत्वं च .  
+" एकं रूपं हरेर्नित्यमचिन्त्यैश्वर्ययोगतः .  
+बहुसङ्ख्यागोचरं च विशेषादेव केवलम् ..  
+अभावो यत्र भेदस्य प्रमाणावसितो भवेत् .  
+विशेषो नाम तत्रैव विशेषव्यसहारवान् ..  
+विशेषोऽपि स्वरूपं स स्वनिर्वाहक एव च .  
+द्रव्यात्मना स नित्योऽपि विशेषात्मैव जायते ..  
+१नित्या एव विशेषाश्च केचिदेवं द्विधैव सः .  
+वस्तुस्वरूपमस्त्यमादिष्वभेदिनः ..  
+विशेषोऽनुभवादेव ज्ञायते सर्ववस्तुषु .  
+न चाविशेषितं किञ्चिद्वाच्यं लक्ष्यं तथा मितम् ..  
+विशिष्टस्य स्वतोऽन्यत्वे स्वस्यामेयत्वहेतुतः .  
+नैव ज्ञेयं विशिष्टं च मानाभावाच्च नो भवेत् ..  
+स्वयमित्यपि हि स्वत्वविशेषेण विवर्जितम् .  
+न ज्ञेयं तद्विशेष्यं च तथैवेत्यनवस्थितिः ..  
+अभेदे न विरोधोऽस्ति ज्ञाताज्ञातं यतोऽखिलम् .  
+तदेव ज्ञातरूपेण ज्ञातमज्ञातमन्यथा ..  
+अभिन्नस्य विशिष्टत्वान्न दोषद्वयमप्युत .  
+एकत्वानुभवाच्चैव विशेषानुभवादपि ..  
+तज्ज्ञानानुभवाच्चैव न दोषद्वयसम्भवः .  
+भेदाभेदौ च तौ नैव कर्तृभोक्तृविशेषणे ..  
+मदन्य इत्यनुभवो यतो नैवास्ति कस्यचित् .  
+भेदो विशेषणस्यापि नान्तरस्य क्वचिद्भवेत् ..  
+शुद्धस्वरूप इत्यादावभेदस्यैव दर्शनात् .  
+अपृथग्‌दृष्टिनियमाद् बलज्ञानादिकस्य च ..  
+ऐक्यं बाह्यविशेषाणां पृथग्‌ दृष्ट्यैव तन्न तु ..  
+विशेषहेत्वभावेऽपि देवैविध्यं कल्प्यते यदि .  
+कल्पनागौरवाद्यास्तु दोषान्तत्रातिसङ्गताः ..  
+नैकत्वं नापि नानात्वं नियमादस्त्यचेतने .  
+भेदाभेदावनुभवादतस्तत्रान्यथागतेः ..  
+एकोऽहमन्यतोऽन्यश्चेत्येवमेव व्यवस्थितौ .  
+भेदाभेदौ चेतनेषु तस्मान्नैकप्रकारता ..  
+एकमित्येव यज्ज्ञातं बहुत्वेनैव तत्पुनः .  
+पटाद्यं ज्ञायते यस्माद्भेदाभेदौ कुतो न तत् ..  
+तन्तुभ्योऽन्यः पटः साक्षात् कस्य दृष्टिपथं गतः .  
+अनन्यश्चेत्तन्तुभावे पटाभावः कुतो भवेत् ..  
+न चाऽत्मनि विशेषोऽत्र दृष्टान्तत्वं गमिष्यति .  
+शुद्धोऽहंप्रत्ययो यस्मात् तत्राभेदप्रदर्शकः ..  
+अत्रावयवभेदेन स्यादेव ह्यनवस्थितिः .  
+न चानवयवं वस्तु क्वचित् स्यान्मानगोचरम् ..  
+पूर्वापरादिभेदेन यतोंऽशोऽस्यावगम्यते .  
+उपाधिरप्येकदेशसम्बद्धः सन्तमेव हि ..  
+ज्ञापयेद्भेदमखिलं ग्रसन् स विभजेत् कथम् .  
+तस्माद् गुणादिकमपि नास्त्यसंशतया क्वचित् ..  
+भावाभावव्यवहृतेर्विद्यचमानेऽपि वस्तुनि .  
+भेदाभेदौ गुणादेश्च जडे वस्तुनि संस्थितौ ..  
+चेतने शक्तिरूपेण गुणादेर्भाव इष्यते .  
+सुप्तोऽयं बलवान् विद्वानित्यादिव्यवहारतः ..  
+न चैवं शक्तिरूपेण जडे व्यवहृतिः क्वचित् .  
+एकमेवाद्वितीयं तन्नेह नानास्ति किञ्चन ..  
+मृत्योः स मृत्युमाप्नोति य इह नानेव पश्यति .  
+यथोदकं दुर्गे वृष्टं पर्वतेषु विधावति ..  
+एवं धर्मान् पृथक् पश्यन् तानेवानुविधावति .  
+इत्यादिश्रुतिमानाच्च परमैश्वर्यतस्तथा .  
+सर्वं तु घटते विष्णौ यत्कल्याणगुणात्मकम् .. " इत्यादि ब्रह्मतर्के .. १-१४ ..
+</details>
 </details>
 
 </div>
@@ -149,6 +231,19 @@ more being given of the effulgence of the Cosmic form of the Lord:
 <details><summary>शङ्करनारायणः</summary>
 
 11.11 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+दिव्यमालाम्बरधरं दिव्यगन्धानुलेपनम् ।  
+सर्वाश्चर्यमयं देवमनन्तं विश्वतोमुखम् ॥ ११ ॥
+
+प्. २४५)	गतार्थमेतत् श्लोकत्रयम् । किन्तु एकमेव ऐश्वरं  
+भगवत्सम्बन्धि विशुद्धसंविन्मात्रं परमार्थतो यद्रूपं,  
+तदेव सकलजीवलोकविचित्राकृतिभेदेन तन्मायाशक्त्यैव अवभासते । ततो  
+विश्वमेव भगवद्रूपमित्येतावन्मात्रतात्पर्याणि रूपविशेषाणि  
+अवगन्तव्यानि, येन रूपसामानाधिकरण्येन अनन्तं विश्वतोमुखं  
+देवम् इति ग्रन्थः संबन्धमेतीति ॥ ११ ॥
 </details>
 </details>
 
@@ -230,6 +325,11 @@ infinite; and it has faces in all directions.
 विश्वतोमुखम् with faces on all sides.Commentary Visvatomukham With faces on all sides; as He is the Self of all beings.Devam God. Also means resplendent.Anantam Endless. He Who is free from the three kinds of limitations; viz.; DesaKalaVastuPariccheda (limitations of space; time;
 and thing respectively) is Anantam. He is Brahman. This philosophical concept is explained below.The pot is here. This is spacelimitatio. The pot is now here. This is timelimitation. The pot is not a cloth. This is thing(material) limitation. There is saffron in Kashmir only. This is limitation of space and thing. You can have apples only in September.
 This is limitation of time and thing. But Brahman is everywhere; as It is allpervading. It exists in the past; the present and the future. It dwells in all parts. Hence It is beyond these three limitations. It is therefore endless.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Wearing celestial garlands and apparel, anointed with heavenly perfumes, full of wonders, resplendent, infinite and having faces on every side.
 </details>
 </details>
 

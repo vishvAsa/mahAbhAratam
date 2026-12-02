@@ -45,6 +45,11 @@ title = "04 मया ततमिदम्"
 9.4 This 'entire universe,' composed to sentient and non-sentient beings, is pervaded by Me, the inner controller, whose 'form is not manifest,' namely, whose essential nature is unmanifest. The meaning is that all this is pervaded by Me, the Principal (Sesi), so that I may sustain and rule this universe. This, the pervasion of all by the inner controller, who is invisible to the entire group of sentient and non-sentient beings, is taught in the following passage of the Antaryami-brahmana: 'He who dwells in the earth ৷৷. whom the earth 'does not know' (Br. U., 3.7.3) and 'He who dwells in the self ৷৷. whom the self does not know etc.,' (Br. U. Madh., 3.7.22). Therefore 'all beings abide in Me'; all beings rest in Me who am their inner controller. In the same Brahmana it is taught that their existence and control are dependent on Him, as they are subject to His control and as they constitute His body: 'He whose body is the earth ৷৷. who controls the earth from within' (Br. U., 3.7.3) and 'He whose body is the self ৷৷. He who controls the self from within' (Br. U. Madh., 3.7.22). So also His primacy over everything is taught. 'I am not in them,' namely, I do not
 'depend' on them for My existence. There is no help derived from them for My existence.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'By Me is all this Kosmos filled,—by My subtle Form. All existences find in Me their rest, but I do not rest in them.'
+</details>
 </details>
 
 </div>
@@ -171,6 +176,7 @@ that I am not in contact with anyting-
 तत्कृतेन गुणेन दोषेण वाणुमात्रेणापि न स संबध्यत इति।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 मयेति। इदं सर्वं जगदव्यक्तमूर्तिना मया ततम्। सर्वभूतानि मत्स्थानि भवन्ति। अहं तेषु न चावस्थितः। भावः स्वरूपम्। ईश्वरस्य परमपरं चेति स्वरूपद्वयमस्ति। तत्र परं स्वरूपं ब्रह्म सच्चिदानन्दम् , अपरं तु आध्यासिकमोङ्कारादिरूपं बहुविधम्। तत्र परेण भावेन जगतो व्याप्तिरित्याह— ममेत्यादि। मया प्रत्यगभिन्नेन परमात्मनेति यावत्। ततमिति। परमात्मनः सच्चिदानन्दरूपत्वात् तेनैव रूपेण व्याप्तं जगदिदं सर्वम् , जगदस्ति, जगद्भाति, जगत्प्रियमिति प्रतीतिभिर्जगति सच्चिदानन्दान्वयदर्शनात्। जगति परमात्मा- व्याप्तौ तु नैताः प्रतीतय उपपद्येरन्। कार्ये हि घटे कारणमृदंशव्याप्त्यैव हि मृद्घट इति प्रतीतिः। जगतश्च ब्रह्मकार्यत्वं स्पष्टम्। कीदृशस्तव परो भावः? अत आह— अव्यक्तमूर्तिनेति। यदि मनइन्द्रियात्मककरणगोचरस्तर्हीदृश इति वक्तुं शक्येत, न तु तथा करणगोचर इति नास्त्यस्मिन्नीदृक्ता, निर्विशेषचिन्मात्रत्वात्। करणगोचरेण सच्चिदानन्दात्मकेन मम परस्वरूपेण जगदिदं सर्वं व्याप्तमिति निष्कृष्टार्थः। करणागोचरत्वं चास्य ‘यतो वाचो निवर्तन्ते। अप्राप्य मनसा सह’ इत्यादिश्रुतिसिद्धम्। न चानन्दः मनःकरणगोचर इति वाच्यम् , वैषयिकसुखस्यैव तद्गोचरत्वादिति। तस्मिन् पूर्वोक्ते सच्चिदानन्दरूपे ब्रह्मणि मयि ब्रह्मादीनि सर्वाणि भूतानि कार्यकरणसंघातात्मकानि स्थितानि, रज्जौ सर्पवदित्यर्थः। मय्येव भूतानां मायया कल्पितत्वादिति भावः। कुतस्त्वयि स्थितानीत्यत आह— न हीति। निरधिष्ठानभ्रमायोगाद् भ्रमस्य चाधिष्ठानात्मकत्वान्निरात्मकं किञ्चिदपि वस्तु न व्यवहारयोग्यं भवति। अन्यथा शशशृङ्गादेरपि व्यवहारार्हत्वापत्तेरिति भावः। निरात्मकं निस्तत्त्वं स्वरूपशून्यमिति यावत्। शशशृङ्गादिरूपमिति भावः। न च रज्जुसर्पादिरूपमिति वाच्यम् , रज्जुस्वरूपेणैव रज्जुसर्पस्य स्वरूपवत्त्वेन भ्रमस्य सर्पाधिष्ठानभूतरज्ज्वात्मत्वेन सात्मकत्वात्। भ्रमस्य ह्यधिष्ठानमेव स्वरूपम् , अधिष्ठानातिरिक्तस्वरूपाभावात्। न चायं न्यायो भ्रमस्थले एव, किन्तु कार्यमात्रेऽपि - मृत्कार्यस्य घटस्य स्वाधिष्ठानमृद्रूपातिरिक्तरूपाभावेऽपि मृद्रूपेणैव सरूपत्वदर्शनात्। तस्माद् भ्रमरूपं प्रमारूपं वा सर्वमपि कार्यं स्वाधिष्ठानभूतकारणा- त्मकत्वेन न निरात्मकम् , किन्तु शशशृङ्गादिकमेव निरात्मकमिति स्थितम्। कार्यस्य च कारणमेवाधिष्ठानं मृद्येव घटदर्शनादिति च स्थितम्। एवं सति सर्वेषां ब्रह्मादिस्तम्बपर्यन्तानां भूतानां ब्रह्मकार्यत्वाद् ब्रह्मण्येव स्थितिः। ब्रह्माधिष्ठानत्वाच्च ब्रह्मात्मकत्वं, ब्रह्मात्मकत्वादेव व्यवहारयोग्यत्वमिति सिद्धम्। तथा च व्यवहारयोग्यानां ब्रह्मकार्याणां ब्रह्मात्मकानां चामीषां भूतानां ब्रह्मणि स्थितिरुचिता, जलाहरणादियोग्यस्य मृत्कार्यस्य मृदात्मकस्य घटस्य मृदि स्थितिवदिति भावः।  
@@ -207,6 +213,23 @@ that I am not in contact with anyting-
 
 [[४६१]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+By Me all this world is pervaded, My form unmanifested. All beings dwell in Me; and I do not dwell in them.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मयेति । न केनापि प्रमाणेन व्यज्यते बोध्यत इत्यव्यक्ताऽप्रमेया मूर्तिः स्वरूपं यस्य सोऽव्यक्तमूर्तिः । ननु केनापि प्रमाणेन बोध्यत इति यदुक्तं तन्न ऽतं त्वौपनिषदम्ऽ इति श्रवणाद् ब्रह्मणः श्रुतिबोध्यत्वमस्त्येवेति चेन्न । श्रुतेरप्यगोचरत्वात्तद्बोधकत्वानुपपत्तेः । श्रुतिः खलु ऽअस्थूलम्ऽ इत्यादिना सर्वदृश्यनिषेधं कृत्वा यन्निषेधाविषयं सर्वदृश्यविलक्षणं तद्ब्रह्मेति बोधयति नतु साक्षादिदमिति । ननु ऽसत्यं ज्ञानम्ऽ इति ऽआनन्दो ब्रह्मऽ इति च श्रुतिः सत्यादिस्वरूपं ब्रह्मेति बोधयत्येवेति चेन्न । तस्याः श्रुतेर्ब्रह्मणस्त्वसद्वैलक्षण्यप्रतिपादनपरत्वाज्जगतः सकारणस्यानृतजडदुःखात्मकस्य प्रत्यक्षत्वादर्थात्सिद्धं तद्वैलक्ष्यं ब्रह्मणस्तदेव श्रुत्याप्यसद्वैलक्षण्यमुपदेष्टुं ऽसत्यं ज्ञानमनन्तं ब्रह्मऽ ऽआनन्दो ब्रह्मऽ इत्युक्तं नतु साक्षादिदमित्युपदिश्यते । वाग्मृत्त्वाच्छ्रुतेस्तद्वृत्तेरविषयत्वाद्ब्रह्मणः, ततः सिद्धं सर्वप्रमाणाव्यज्यत्वं तेनाव्यक्तमूर्तिना निर्विशेषेण मया ब्रह्मणा सर्वमिदं जगत्ततं व्याप्तं यथा रूपवद्द्रव्यं जडं सर्वं सर्वत्र सूर्यालोकव्याप्तमेव सचक्षुर्ग्राह्यत्वमापद्यते नत्वव्याप्तम्, तद्वन्मया चिदेकस्वरूपेण बहिरन्तः सर्वतो व्याप्तमेव सज्जगत्सर्वं सर्वकरणव्यवहार्यत्वमापद्यते नत्वव्याप्तं स्वतो निरात्मकत्वादप्रकाशत्वाच्च । ऽतस्य भासा सर्वमिदं विभातिऽ इति श्रुतेस्ततः सर्वमिदं जगन्मया सर्वतो व्याप्य प्रकाश्यत इत्यर्थः । एतेन सर्वजगत्प्रकाशकं यत्तद्ब्रह्मेति ज्ञानमुपदिष्टं भवति । किंच सर्वभूतानि सर्वाण्यव्यक्तमहदादीनि स्थूलान्तानि भूतानि चराणि स्थावराणि च सर्वाणि मत्स्थानि मय्यव्यक्तमूर्तौ तिष्ठन्तीति मत्स्थानीत्युच्यते । यथा तोये तरङ्गबुद्बुदादयस्तोयसत्तया सत्तावन्तो भूत्वा तोये तिष्ठन्ति यथा वा नगरनिवासिनो दर्पणसत्तया सत्तावन्तो भूत्वा दर्पणे तिष्ठन्ति तथा सर्वाणि भूतानि मत्सत्तया सत्तां प्राप्य मयि तिष्ठन्तीत्यर्थः । ऽसदायतनाः सत्प्रतिष्ठाःऽ इति श्रुतेः । एतेन सर्वभूताधारं यत्तद्ब्रह्मेति ज्ञानमुपदिष्टं भवति । ऽपरस्तस्मात्तु भावोऽन्यो व्यक्तोऽव्यक्तात्सनातनःऽ इत्यत्राव्यक्तात्परमात्मा पर उत्कृष्ट इति यदुक्तं स्वस्योत्कृष्टत्वमव्यक्तस्य तु निकृष्टत्वं तदेव पुनर्विस्पष्टयितुमव्यक्तस्य सकार्यस्य व्याप्यत्वेनाधेयत्वेन च निकृष्टत्वं स्वस्य व्यापकत्वेनाधारत्वेन चोत्कृष्टत्वं च दर्शयित्वा, इदानीमेवं व्याप्यव्यापकभावेनाधाराधेयभावेन च भेदेऽङ्गीक्रियमाणे भेदस्य यथार्थत्वं भेददर्शिनां मुमुक्षूणां मोक्षाभावश्चाद्वैतश्रुतिविरोधश्च प्रसजत इति तं परिहर्तुं ऽअथात आदेशो नेतिनेतिऽ ऽन सन्नासन्नसदसत्ऽ इत्यादिश्रुतिप्रसिद्धं सर्वदृश्यनिषेधं करोति ब्रह्मणोऽद्वितीयत्वसिद्धये— न चाहमित्यादिना । चकारोऽवधारणार्थः । तेष्वव्यक्तादिस्थूलान्तेषु भूतेषु ब्रह्मादिस्तम्बान्तेषु कूटस्थाऽसङ्गचिद्रूपः परमात्मानहमन्तःप्रविश्यात्मरूपेण वा व्यापकत्वेन वा नैवावस्थितोऽस्मि । गृहे वायुरिव बिले सर्प इवायःपिण्डमग्निरिवाहं विकारीव तेषु भूतेषु प्रविश्य व्याप्य वा नैव तिष्ठामीत्यर्थः । विकारिणः खलु वाय्वग्न्यादेर्गृहायःपिण्डादौ प्रवेशो व्याप्तिश्चोपपद्यते नत्वविकारिणो निरवयवस्याऽसङ्गस्याक्रियस्य मम परिपूर्णस्योपपद्यते यथाकाशस्य तथा । ननु घटाकाश इत्यत्र यथाऽऽकाशस्य घटे प्रविश्य स्थितिरुपयुज्यते तद्वद्भूतेषु तवाप्यस्त्विति चेन्न । आकाशस्यापि घटान्तःप्रवेशकल्पना भ्रम एव निरवयवस्य चलनासंभवात् । ननु ऽतत्सृष्ट्वा तदेवानुप्राविशत्ऽ इत्यादिश्रुतिभिर्ब्रह्मणो भूतेषु प्रवेश उच्यत इति चेन्न । तस्याभासविषयत्वान्न ब्रह्मविषयत्वोपपत्तिः । ऽनिष्कलं निष्क्रियम्ऽ इति ऽअसङ्गो नहि सज्यतेऽ ऽआकाशवत्सर्वगतःऽ इति ऽपूर्णमदःऽ इति च ब्रह्मणो निरवयवत्वनिष्क्रियत्वाऽसङ्गत्वपूर्णत्वश्रवणात्प्रवेशक्रिया वा व्यापनक्रिया वा संयोगो वान्यद्वा संभावयितुं न शक्यते ततस्तेषु प्रविश्याहं नैव स्थित इति सिद्धम् ।  
+नन्यविक्रियस्य पूर्णस्य तव परस्य ब्रह्मणो भूतेष्ववस्थितिर्व्याप्तिश्च मास्तु भूतानि तु त्वयि तिष्ठन्त्येवेत्याशङ्कायामाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मयेति । परमकारणभूतेन मया चेतनाचेतनात्मकं सर्वमिदं जगत्ततम् । किमस्मद्गोचरव्यक्तमूर्तिना त्वया व्याप्तम् ? नेत्याह—अव्यक्तेति । भक्तेच्छोपात्तमूर्तभावस्य करणाग्रामगोचरत्वेन व्याप्त्यसंभवात् तद्विपरीतत्वेनाव्यक्ता मूर्तिर्यस्य तेनाव्यक्तमूर्तिना परमार्थनित्यनिष्कलसच्चिदानन्दरूपेण मया सर्वमिदं कबलितमित्यर्थः । न च निरात्मकं भूतजातं किंचिद्व्यवहाराय कल्पते । इदमस्तीदं भातीदं प्रियमिति व्यवहारास्पदत्वेन विद्यमानत्वात् सर्वं मदात्मकमेवेति भावः । त्वदात्मकान्यपि भूतानि किं त्वय्येव तिष्ठन्त्युत त्वदन्यत्रेति तत्राह—मत्स्थानीति । परमकारणभूते ऽव्यक्तमूर्तौ मयि तिष्ठन्तीति मत्स्थानि सर्वभूतानि चेतनाचेतनात्मकानि ब्रह्मादिस्तम्बान्तानि मत्स्थानीत्युच्यन्ते । तेषां मदात्मकत्वेन मदन्यत्र विश्रमाभावात् । यथा मृदात्मका घटशरावादयो मृत्स्थाः तथा त्वदात्मकानि सर्वभूतानि त्वत्स्थानि भवन्तु । घटशरावादिषु मृदिव तन्मयभूतेषु त्वमपि किं तिष्ठसि ? नेत्याह— न चेति । कार्यकारणभावमापन्नयोः मूर्तद्रव्ययोरितरेतराश्रयतोपपद्यते । न चामूर्तस्य मूर्तेन संश्लेषो ऽस्ति । यथा ऽनुवृत्तव्योम्नो व्यावृत्तघटाद्यश्लेषो दृश्यते, तथा व्योम्नो ऽप्यन्तरतमत्वेन सर्वानुवृत्तस्य मम न केनचित्संश्लेषो युक्तः । तस्मात्तेषु भूतेषु न चाहमवस्थितः । यत एवमतो ऽनुवृत्तव्यावृत्तयोरितरेतराश्रयता नोपपद्यत एवेत्यर्थः ।  
+अव्यक्ताक्षरस्य तवामूर्तत्वेन व्यावृत्तभूतसंश्लेषाभावे ऽपि सर्वानुवृत्ते त्वयि व्यावृत्तभूतजातस्य संश्लेषसंभवात् तैस्संश्लिष्टत्वं कुत इति तत्राह—
+</details>
 </details>
 
 </div>
@@ -233,6 +256,11 @@ that I am not in contact with anyting-
 कृत्स्नाध्यायप्रतिपाद्योक्तिरियम्। विशेषणवैयर्थ्यमाशङ्क्याह --
 **तर्ही**ति। सर्वव्यापी चेदित्यर्थः। न दृश्यते सर्वत्रेति शेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+All this world is pervaded by Me of unmanifest person; all beings stand on Me; I do not stand on them.
+</details>
 </details>
 
 </div>
@@ -248,6 +276,12 @@ that I am not in contact with anyting-
 <details><summary>शङ्करनारायणः</summary>
 
 9.4 Maya etc. All beings exist in Me : Because no other abode of rest is available, even if one wanders \[in search of it\] for long. The beings (or elements) that form the objects of knowledge possess their well-known nature of insentiency. When these beings manifest with this nature foremost, their other innate nature viz., sentiency, that is opposed to this \[former nature\], remain hidden. This is what He says by I do not exist in them.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मया ततमिदं सर्वं जगदव्यक्तमूर्तिना ।  
+मत्स्थानि सर्वभूतानि न चाहं तेष्ववस्थितः ॥ ४ ॥
 </details>
 </details>
 
@@ -340,6 +374,16 @@ that I am not in contact with anyting-
 placed.Commentary Avyaktamurti is Para Brahman or the Supreme Unmanifested Being invisible to the senses but cognisable through intuition. All beings from Brahma; the Creator; down to the blade of grass or an ant; dwell in the transcendental Para Brahman. They have no independent existence they exist through the Self which is the support for everythin; which underlies them all.Nothing here contains It. As Brahman is the Self of all beings; one may imagine that It dwells in them. But it is not so. How could it be How can the Infinite be contained in a finite object Brahman has no connection or contact with any material object; just as a chair or a table has contact with the ground or a man or a book. So It does not dwell in those beings. That which has no connection or contact with objects or beings cannot be contained anywhere as if in a vessel; trunk; room or receptacle. The Self is not rooted in all these forms. It is not contained by any of these forms just as the ether is not contained in any form though all forms are derived from the ether.All beings appear to be living in Brahman; but this is an illusion. If this illusion vanishes; nothing remains anywhere except Brahman. When ignorance; the cause of this illusion; disappears; the very idea of the existence of these beings also will vanish.In verses 4 and 5 the Lord uses a paradox or an apparent contradiction All beings dwell in Me and yet do not dwell in Me I do not dwell in them. For a thinker there is no real contradiction at all. Just as space contains all beings and yet is not touched by them;
 so also Para Brahman contains everything and yet is not touched by them.
 Even Mulaprakriti; the source or womb of this world; is supported by Brahman. Brahman has no support or root. It rests in Its own pristine glory. (Cf.VII.12;24VIII.22)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All this is pervaded by Me of unmanifest form; all beings are in me, but I am not in them.
+</details>
+
+<details><summary>Telang</summary>
+
+This whole universe is pervaded by me in an unperceived form. All entities live in me, but I do not live in them.
 </details>
 </details>
 

@@ -46,6 +46,11 @@ title = "19 स घोषो"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+The din rent the hearts of Dhṛitarāshtra's men, filled the earth below and the vault (above).
+</details>
 </details>
 
 </div>
@@ -103,6 +108,7 @@ starts from 2.10.
 नभश्च पृथिवीं च प्रतिध्वनिभिरापूरयन्।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 स इति। तुमुलः स घोषो नभश्च पृथिवीं च [^१_२१]अनुनादयन् प्रतिध्वनयन् सन् धार्तराष्ट्राणां हृदयानि व्यदारयत् बिभेदैव[^२_२१]॥१९॥
@@ -110,6 +116,17 @@ starts from 2.10.
 [^१_२१]: ‘व्यनुनादयन्’ इति पाठः संभाव्यते। 
 
 [^२_२१]: ‘बिभेदैव’ इति एवकारस्य भिन्नक्रमेण योजना प्रदर्शिता।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That tumultuous sound rent the hearts of (the people) of Dhritarâshtra's party, making both heaven and earth resound.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+स इति । स शङ्खसमूहघोषः नभश्चान्तरिक्षं च पृथिवीं मर्त्यलोकमपि व्यनुनादयन् प्रतिध्वनिना पूरयन्सन् धार्तराष्ट्राणां हृदयानि व्यदारयत् व्यभिनदित्यर्थः ।  
+तदानीमर्जुनो भगवन्तं प्रति किंचिद्विज्ञापनं कृतवानित्याह— अथेति सार्धेन श्लोकेन ।
 </details>
 </details>
 
@@ -129,6 +146,11 @@ starts from 2.11.
 ॥1.19॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That tumultuous uproar rent the hearts of the sons of Dhritarashtra, resounding through earth and sky.
+</details>
 </details>
 
 </div>
@@ -144,6 +166,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. १३) नभश्च पृथिवीं चैव तुमुलो व्यनुनादयत् ।  
+अथ व्यवस्थितान् दृष्ट्वा धार्तराष्ट्रान् कपिध्वजः ॥ २० ॥
 </details>
 </details>
 
@@ -222,6 +250,16 @@ Dhritarashtra's party, making both the heaven and the earth resound.
 1.19 सः that; घोषः uproar; धार्तराष्ट्राणाम् of Dhritarashtras party;
 हृदयानि hearts; व्यदारयत् rent; नभः sky; च and; पृथिवीम् earth; च and;
 एव also; तुमुलः tumultuous; व्यनुनादयन् resounding.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That great tumult, making the heaven and earth resound, rent the hearts of Dhritarāshtra's sons.
+</details>
+
+<details><summary>Telang</summary>
+
+That tumultuous din rent the hearts of all (the people) of Dhritarâshtra's (party), causing reverberations throughout heaven and earth.
 </details>
 </details>
 

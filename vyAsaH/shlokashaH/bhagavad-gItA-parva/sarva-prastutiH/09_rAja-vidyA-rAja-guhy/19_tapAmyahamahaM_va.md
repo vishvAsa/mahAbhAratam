@@ -40,6 +40,11 @@ title = "19 तपाम्यहमहं वर्षम्"
 
 9.19 I send out 'heat' in the form of fire, the sun etc. I 'hold back' the rain during summer. Likewise, I pour out the rains during the rainy season. I am 'immortality as well as death' - I am both these conditions through which the world lives and dies. Why say more; I am 'the being and the non-being.' Being is that which exists in the present time. Non-being is that which existed in the past and that which may exist in the future, but is not experienced now as existing. The meaning is that, I alone am existent, having all the entities for my modes, as all intelligent and inhert beings existing in all states, constitute My body. In this way, they (the wise) worship Me, contemplating, through the realisation of My essential unity, as the entire universe distinguished by names and forms and characterished by varied pluralities constituting My body. I alone exist; all the pluralities are only My modes. Thus, after depiciting the character of the noble-minded, whose enjoyment consists of only the experience of the Lord, and in order to bring into bolder relief their greatness, He describes the behaviour of ignorant men who covet the objects of desire.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'I give heat; I send, and also hold back, rain; I am Immortality as well as Death; and Sat and Asat am I, Arjuna!'.footnote{See Praṣ: Up°: II-5 (Eshoz gnis-tapati etc).}
+</details>
 </details>
 
 </div>
@@ -149,6 +154,7 @@ according to their conceptions.
 इत्युपपन्नम्।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 तपामीति। अहं तपामि; अहं वर्षं निगृह्णामि; अहं वर्षमुत्सृजामि च। केन रूपेण तपसीत्यत आह— आदित्यो भूत्वेति। वर्षोत्सर्जननिग्रहणे अप्यादित्यरूपेणैवेत्यभिप्रेत्याह— कैश्चिद् रश्मिभिरिति। ‘याभिरादित्यस्तपति रश्मिभि’रित्यादिश्रुतेरिति भावः। सूर्यरश्मीनामेव कासांचित् पर्जन्यरूपत्वाद् वर्षोत्सर्जनं रश्मीनाम्। चतुरो मासानिति। आषाढादिमासचतुष्कमित्यर्थः। अत्यन्तसंयोगे द्वितीया। अष्टभिर्मासैरिति। अष्ट मासानित्यर्थः। पुनरिति। अनेन वर्षोत्सर्जननिग्रहणयोः प्रवाहानादित्वं द्योत्यते बीजाङ्कुरवत्। अमृतं मृत्यभावः, तस्य देवधर्मत्वादाह— देवानामिति। यद्वा मरणाभावहेतुः सुधा अमृतम्। मृत्युः मरणं मरणहेतुर्देवताविशेषो वा। मृत्युदेवता हि प्रसिद्धा। यस्य पुत्रादेः यत् सम्बन्धितया विद्यमानं पित्रादिरूपं वस्तु तदहमेव। तद्विपरीतमिति। सम्बन्धितया अविद्यमानमित्यर्थः। असम्बन्धितया विद्यमानमिति यावत्। विद्यमानं वस्तु सत् , अविद्यमानं तु असत् इत्युक्तौ शशशृङ्गादेरपि भगवद्रूपत्वं स्यात्। तच्चानिष्टम् , सद्रूपस्य भगवतः शशशृङ्गादिरूपत्वासम्भवादित्याह— न पुनरिति। यद्वा सत् व्यक्तत्वात् स्फुटं कार्यम्। असद् अव्यक्तत्वादस्फुटं कारणमित्याह— कार्येति। 
@@ -156,6 +162,23 @@ according to their conceptions.
 यत्तु रामानुजः - ‘सद् वर्तमानम् , असद् अतीतमनागतं च’ इति; तन्मन्दम् ; येन केनापि रूपेण सर्वस्य सर्वदाऽपि वर्तमानत्वेनातीतानागतयोरपि वर्तमानत्वात्॥१९॥
 
 [[४८१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I give heat, I hold back and send forth rain, I am the immortality as well as death, existence and non-existence, O Arjuna.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच तपामीति । आदित्यरूपोऽहं वसन्तग्रीष्मयोस्तपामि जगतस्तापक्रियां करोमि । जगत्सर्वं तापयामीत्यर्थः । कार्त्तिकाद्यष्टौ मासान् वर्षं निगृह्णामि । वर्षासु चतुरो मासान्वर्षमुत्सृजामि । चकारादतिवृष्ट्यनावृष्टिभ्यां सुभिक्षं दुर्भिक्षं च करोमि । न म्रियन्ते येन देवतास्तदमृतमहमेव । म्रियन्ते प्राणिनो येन स मृत्युरहमेव । यदिदमस्तीति नाम्ना रूपेण च निर्दिश्यते तद्व्यक्तं नामरूपात्मकं कार्यं सदित्युच्यते । तद्विलक्षणमव्यक्तं नामरूपकारणमसदित्युच्यते तदुभयं सच्चाऽसच्चाहमेव । चकारस्तयोरुभयोः सदसतोर्व्यक्ताव्यक्तयोर्निषेधे कृते तन्निषेधावधित्वेन स्थितं कार्यकारणभावविकलं निर्विषयं निर्विशेषं यत्परं वस्तु तदहमिति सूचनार्थः । एतेन ऋतुयज्ञादेः सदसदन्तस्य वस्तुनः सर्वस्य ब्रह्मस्वरूपत्वात् । मुमुक्षुभिर्ब्रह्मबुद्ध्या यद्यद्वस्तूप्रास्यते तत्तदात्मना तूप्रास्यब्रह्मत्वान्मुमुक्षोश्चित्तशुद्धिः क्रमान्मोक्षसिद्धिश्च भवतीति सूचितम् । नन्वब्रह्मणि ब्रह्मबुद्ध्या क्रियमाणोपास्तिः कथं फलाय भवति कथं वा दृश्यं ब्रह्म भविष्यति चेद्भवानत्र प्रष्टव्यः । दृश्यं नाम यत्किंचिद्वस्त्वस्ति वा न वेति । न द्वितीयः । सर्वव्यवहारलोपप्रसङ्गात् । आद्ये दृश्यं वस्तु सद्गूपेणास्ति वा किमसद्रूपेणेति । न द्वितीयः । शशविषाणकल्पस्यासतो वस्तुनोऽस्तीति निर्देशायोगात् । तर्हि सद्गूपेणैवेति चेत्तथात्वे सर्वं ब्रह्मैव । ब्रह्मातिरिक्तस्य सत्त्वाभावात् । ननु सर्वस्य ब्रह्मत्वे घटपटादेर्नाशे सति ब्रह्मणोऽपि नाशप्रसङ्ग इति चेन्न । नाशस्य भ्रमकल्पितव्याप्यांशविषयत्वात् यथा दण्डादिना कल्पितकम्बुग्रीवाद्याकारवतो घटस्यैव व्याप्यांशस्य नाशो दृश्यते नतु मृदो व्यापकांशस्य । तथा भ्रमकल्पितनामरूपादेरेव व्याप्यांशस्य नाशो नतु व्यापकांशस्य सतः । तन्नाशे दृश्याभावभानाभावप्रसङ्गात्ततो दृश्यं च दृश्याभावश्च सदात्मनैव तिष्ठतः सर्वं ब्रह्मैवेति सिद्धम् । तेनेष्टे वस्तुनि ब्रह्मबुद्ध्या कृतोपास्तिः फलायैव भवति भावनानुरूपत्वात्फलसिद्धेः ।  
+एवं मुमुक्षूणां मन्दबुद्धीनामुपास्तिसिद्धयै ऋत्वाद्यसदन्तं सर्वमहमेवेति सर्वस्य स्वमात्रत्वं प्रतिपाद्य, राजविद्येत्यत्र ब्रह्मविद्याव्यतिरिक्तानां विद्यानां सकलवेदशास्त्राध्ययनजनितानां यदुक्तं संसारवर्धकत्वमेव तदेवाश्रद्दधानाः पुरुषा इत्यत्र निरूप्याधुनापि मुमुक्षूणां विवेकसिद्धयै पुनः प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तपामीति । ग्रीष्मकाले सूर्यादिरूपेण जगतत्तापं करोमीत्याह-तपामीति । कैश्चिद्रश्मिभिः वर्षं निगृह्णामीत्यर्थः । प्रावृट्काले कैश्चिद्रश्मिभिः वृष्टिं वितरामीत्याह-- वर्षमुत्सृजामीति । सर्वप्राणिजीवनं देवानामुपभोग्यं वा ऽहमित्याचष्टे---अमृतमिति । सर्वप्राणिपूगोपसंहर्ता ऽहमित्याह—मृत्युश्चेति । चाक्षुषमभिव्यक्तनामरूपं विशेषवस्तुजातमहमित्याह—सदिति । अनभिव्यक्तनामरूपत्वेनाचाक्षुषं सामान्यवस्तुजातं चाहमित्याह—असच्चेति । एतत्सर्वमहमेवेति मत्वा बहुधा मामेवोपासत इति पूर्वेणान्वयः ।  
+‘महाऽऽत्मानस्तु मां पार्थ’ इत्यादिना प्रत्यक्परयोरेकत्वेन पृथक्त्वेन बहुधा वा तरतमज्ञानयज्ञारूढा ये मामुपासते ते स्वकृतोपासनातारतम्येन सद्योमुक्तिं क्रममुक्तिं वा प्राप्नुवन्तीति प्रकटयितुम् ‘अवजानन्ति मां मूढाः’ इत्यादिश्लोकद्वयेन क्षिप्रफलप्रतिपित्सया मदतिरिक्तधिया देवताऽन्तरयाजकानां गतागतत्वलक्षणसंसारगतिं निगमयति—त्रैविद्या इति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -179,6 +202,11 @@ according to their conceptions.
 कारणमप्यव्यक्तरूपत्वादेव असच्छब्दितम्। कार्यकारणयोः सदसच्छब्दप्रयोगं च
 दर्शयति -- **असच्चे**ति। तस्मात्सदसतोर्विश्वस्माद्ब्रह्म परम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I give heat (from the sun); (from within the clouds) I hold back and send forth rain; (abiding in the organs of sense and supporting life) I am Amrita or immortality; and also death (as destroying beings); I am Sat as well as Asat, O Arjuna.
+</details>
 </details>
 
 </div>
@@ -198,6 +226,20 @@ according to their conceptions.
 <details><summary>शङ्करनारायणः</summary>
 
 9.16-19 Ahim kratuh etc. upto Arjuna. The Brahman-being is of course only one and admits of no parts. The action also depends only on the assumed \[or not real\] causes. Hence, it accomplishes the aloneness (or oneness) of the Brahman. For, if it is performed with the realisation that all the different causes are nothing but the Self, then the action is not far away from reaching the Bhagavat. That has also been stated - 'This self same action-power of Siva, if it exists in the ignorant, binds \[him\]; the same power, when it is realised that it is a path to his own Self \[Siva\], then it leads to the goal (the Lord).' (SpK, III, 16). I have myself (Ag.) stated elsewhere as : The intellect that confirms, in the beginning, to \[the duality of\] the beings and the non-beings; the same intellect does not conform, at the time of withdrawl, to \[the duality of\] the beings and the non-beings. This subject has been discussed in detail in different places. Hence let us stop \[the present discussion\] here. I give heat etc. This is said in the context of discussing the One that admits no duality. But if the Brahman can be attained by means of external sacrifices also, then, is a different god (different from Vasudeva) worshipped in the sacrifices like the Agnistoma ; If it is admitted, then it would lead to the doctrine of duality. If \[on the other hand\] it is Vasudeva Himself, the how is it that emancipation is not attained by the performence \[of these sacrifices\] ; Therefore it is stated -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तपाम्यहमहं वर्षं निगृह्णाम्युत्सृजामि च ।  
+अमृतं चैव मृत्युश्च सदसच्चाहमर्जुन ॥ २० ॥
+
+सूर्यो भूत्वा ग्रीष्मादौ रसमाददानः अहं तपामि यतः,  
+तदा हि अहमेव वर्षं निगृह्णामि निरुणध्मि, वर्षाकाले च अहमेव  
+पर्जन्यो भूत्वा उत्सृजामि तपनवर्षणक्रियया अन्नाद्युत्पादनेन  
+अहमेव जगत् प्रवर्तयामीत्यर्थः । तथा अमृतम् अविनाशि यत् वस्तु  
+मृत्युश्च विनाशहेतुरहमेव । किं बहुना उक्तेन यत् किञ्चित् सत्  
+विद्यमानं शोभनं वा, यत् असत् तद्विपरीतं किञ्चित् जगति संभवति;  
+तत् सर्वम् अहं मच्छक्तिरेव एका सदसद्भावेन अवभासते इति ॥ २० ॥
 </details>
 </details>
 
@@ -289,6 +331,16 @@ death; च and; सत् existence; असत् nonexistence; च and; अह�
 viz.; the gross (Sthula); the subtle (Sukshma) and the causal (Karana).
 Mahakarana (the great causeless cause) is Para Brahman. The gross and the subtle states are the effects of Karana. What you see outside is the physical body. This physical body is moved by the astral (the subtle)
 body made up of the mind; liferoce and the senses. The causal body is the seedbody. From this seedbody have sprung the subtle and the gross bodies. Take the case of an orange. The outer skin is its physical body the inner pulp or essence is the subtle body the innermost causal body which gives rise to the pulp and the outer skin is the seed. This is only a gross illustration. The orange has got another kind of subtle and causal bodies. The worldlyminded man beholds the physical body only and takes this as the Truth. For him; the astral and the causal bodies are unreal.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I give heat, I restrain and let loose the rain, I am immortality, I am death, I am manifest and unmanifest also, O Arjuna.
+</details>
+
+<details><summary>Telang</summary>
+
+I cause heat and I send forth and stop showers. I am immortality and also death; and I, O Arguna! am that which is and that which is not.
 </details>
 </details>
 

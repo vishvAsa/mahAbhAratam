@@ -30,6 +30,11 @@ title_full = "061 राजा दिलीपका उत्कर्ष"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Dilipa, the son of Havila, too, O Srinjaya, we hear, fell a prey to death. Brahmanas, vested in knowledge of Truth, devoted to the performance of sacrifices, blessed with children and children's children and numbering myriads upon myriads, were present at his hundreds of sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिलीपं चेदैलविलं मृतं सृञ्जय शुश्रुम।  
@@ -81,6 +86,11 @@ _नारदजी कहते हैं—_ सृंजय! इलविल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Dilipa, having performed various sacrifices, gave away this earth, filled with treasures, unto the Brahmanas. At the sacrifices of Dilipa, the roads were all made of gold. The very gods, with Indra at their head used to come to him regarding him as Dharma himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिलीपस्य तु यज्ञेषु कृतः पन्था हिरण्मयः।  
@@ -125,6 +135,11 @@ _नारदजी कहते हैं—_ सृंजय! इलविल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The upper and lower rings of his sacrificial stake were made of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +210,11 @@ _नारदजी कहते हैं—_ सृंजय! इलविल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Eating his Raga-khandavas, many persons, at his sacrifices, were seen to lie down on the roads.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रागखाण्डवभोज्यैश्च मत्ताः पथिषु शेरते।  
@@ -228,6 +248,11 @@ _नारदजी कहते हैं—_ सृंजय! इलविल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While battling over the waters, the two wheels of Dilipa's car never sank in that liquid. This seemed exceedingly wonderful, and never occured to other kings, Even those that saw king Dilipa, that firm bowman, always truthful in speech and giving away profuse gifts at his sacrifices, succeeded in ascending to heaven. In the abode of Dilipa, called also Khattanga, these five sounds were always to be heard, viz., the sound of Vedic recitations, the twang of bows, and Drink, Enjoy, and Eat!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +318,13 @@ _नारदजी कहते हैं—_ सृंजय! इलविल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he died, O Srinjaya, who was superior to thee in respect of the four cardinal virtues and who superior to thee, was much superior to thy son, thou shouldst not, saying, 'Oh, Swaitya, Oh, Swaitya,' grieve for thy son who performed no sacrifice and made no sacrificial gifts.'" [^g7_7_61_1_n1]
+
+[^g7_7_61_1_n1]: In the Bombay edition some verses occur after the 3rd.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

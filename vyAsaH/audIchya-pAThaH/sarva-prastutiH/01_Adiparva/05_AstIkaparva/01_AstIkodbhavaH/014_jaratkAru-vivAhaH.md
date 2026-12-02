@@ -33,6 +33,13 @@ title_full = "014 जरत्कारुद्वारा वासुकि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'That Brahmana of rigid vows then wandered over the earth for a wife but a wife found he not.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निवेशाय तदा स विप्रः संशितव्रतः।  
@@ -58,6 +65,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One day he went into the forest, and recollecting the words of his ancestors, he thrice prayed in a faint voice for a bride.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कदाचिद् वनं गत्वा विप्रः पितृवचः स्मरन्।  
@@ -82,6 +94,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon Vasuki rose and offered his sister for the Rishi's acceptance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +166,13 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the Brahmana hesitated to accept her, thinking her not to be of the same name with himself. The high-souled Jaratkaru thought within himself, 'I will take none for wife who is not of the same name with myself.' Then that Rishi of great wisdom and austere penances asked him, saying, 'Tell me truly what is the name of this thy sister, O snake.'
+
+"Vasuki replied, 'O Jaratkaru, this my younger sister is called Jaratkaru. Given away by me, accept this slender-waisted damsel for thy spouse. O best of Brahmanas, for thee I reserved her. Therefore, take her.' Saying this, he offered his beautiful sister to Jaratkaru who then espoused her with ordained rites.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरत्कारो जरत्कारुः स्वसेयमनुजा मम।  
@@ -174,6 +198,11 @@ _वासुकिने कहा—_ जरत्कारो! यह मे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So ends the thirteenth section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

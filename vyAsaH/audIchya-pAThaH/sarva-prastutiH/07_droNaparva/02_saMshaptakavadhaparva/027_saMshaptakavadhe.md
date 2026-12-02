@@ -29,6 +29,11 @@ title_full = "027 अर्जुनका संशप्तक-सेनाक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Thou askest me about the feats of Arjuna in battle. Listen, O thou of mighty arms, to what Partha achieved in the fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्मां पार्थस्य संग्रामे कर्माणि परिपृच्छसि।  
@@ -92,6 +97,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the risen dust and hearing the wail of the troops when Bhagadatta was performing great feats on the field, the son of Kunti addressed Krishna and said 'O slayer of Madhu, it seems that the ruler of the Pragjyotishas hath, on his elephant, with great impetuosity, advanced to battle. This loud din that we hear must be due to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा प्राग्ज्योतिषो राजा गजेन मधुसूदन।  
@@ -112,6 +122,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Well-versed in the art of grinding and battling from the back of an elephant, and not inferior to Indra himself in battle, he, I think, is the formost of all elephant-warriors in the world. His elephant, again, is the foremost of elephants, without a rival to encounter it in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रादनवरः संख्ये गजयानविशारदः ।  
@@ -131,6 +146,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of great dexterity and above all fatigue, it is, again, impervious to all weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +177,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Capable of bearing every weapon and even the touch of fire, it will, O sinless one, alone destroy the Pandava force today. Except us two, there is none else capable of checking that creature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहः शस्त्रनिपातानामग्निस्पर्शस्य चानघ ।  
@@ -182,6 +207,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go quickly, therefore, to that spot where the ruler of the Pragjyotishas is.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चावाभ्यामृतेऽन्योऽस्ति शक्तस्तं प्रतिबाधितुम्।  
@@ -201,6 +231,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Proud in battle, in consequence of the strength of his elephant, and arrogant in consequence of his age, I will this very day send him as a guest to the slayer of Vala.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +267,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At these words of Arjuna, Krishna began to proceed to the place where Bhagadatta was breaking the Pandava ranks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +317,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While Arjuna was proceeding towards Bhagadatta, the mighty Samsaptaka car-warriors, numbering fourteen thousand, made up of ten thousand Gopalas or Narayanas who used to follow Vasudeva, returning to the field, summoned him to battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +401,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the Pandava host broken by Bhagadatta, and summoned on the other hand by the Samsaptakas, Arjuna's heart was divided in twain. And he began to think, 'Which of these two act will be better for me to do today, to return from this spot for battling with Samsaptakas or to repair to Yudhishthira?' Reflecting with the aid of his understanding, O perpetuator of Kuru's race, Arjuna's heart, at last, was firmly fixed on the slaughter of the Samsaptakas. Desirous of alone slaughtering in battle thousands of car-warriors, Indra's son (Arjuna) having the foremost of apes on banner, suddenly turned back.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य बुद्ध्या विचार्यैवमर्जुनस्य कुरूद्वह।  
@@ -396,6 +446,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this was what both Duryodhana and Karna had thought of for achieving the slaughter of Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा हि दुर्योधनस्यासीन्मतिः कर्णस्य चोभयोः।  
@@ -415,6 +470,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was for this that they had made arrangements for the double encounter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +496,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Pandu allowed his heart to waver this side and that, but, at last, resolving to slay those foremost of warriors, viz., the Samsaptakas, he baffled the purpose of his enemies. Then mighty Samsaptakas car-warriors, O king, shot at Arjuna thousands of straight arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शतसहस्राणि शराणां नतपर्वणाम्।  
@@ -455,6 +520,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Covered with those arrows, O monarch, neither Kunti's son Partha, nor Krishna, otherwise called Janardana, nor the steeds, nor the car, could be seen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +551,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Janardana became deprived of his senses and perspired greatly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -521,6 +596,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, Partha shot the Brahma weapon and nearly exterminated them all. Hundreds upon hundreds of arms with bows and arrows and bowstrings in grasp, cut off from trunks, and hundreds upon hundreds of standards and steeds and charioteers and car-warriors, fell down on the ground. Huge elephants, well-equipped and resembling foremost hills over-grown with woods or masses of clouds, afflicted with Partha's shafts and deprived of riders, fell down on the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -588,6 +668,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many elephants again, with riders on their backs, crushed by means of Arjuna's shafts, fell down, deprived of life, shorn of the embroidered cloths on their backs, and with their housings torn. Cut off by Kiritin with his broad-headed arrows, countless arms having swords and lances and rapiers for their nails or having clubs and battle-axes in grasp, fell down on the earth. Heads also, beautiful, O king, as the morning sun or the lotus or the moon, cut off by Arjuna with his arrows, dropped down on the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालादित्याम्बुजेन्दूनां तुल्यरूपाणि मारिष ।  
@@ -613,6 +698,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While Phalguni in rage was thus engaged in slaying the foe with diverse kinds of well-adorned and fatal shafts, that host seemed to be ablaze.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +730,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Dhanunjaya crushing that host like an elephant crushing lotus-stalks, all creatures applauded him, saying, 'Excellent, Excellent!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षोभयन्तं तदा सेनां द्विरदं नलिनीमिव।  
@@ -659,6 +754,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing that feat of Partha resembling that of Vasava himself, Madhava wondered much and, addressing him with joined hands, said, 'Verily, O Partha, I think that this feat which thou hast achieved, could not be performed by Sakra, or Yama, or the Lord of treasures himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +819,11 @@ _संजय कहते हैं—_ महाबाहो! आप जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I see that thou hast today felled in battle hundreds and thousands of mighty Samsaptaka warriors an together.' Having slain the Samsaptakas then,--that is, who were engaged in battle,--Partha addressed Krishna, saying, 'Go towards Bhagadatta.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "033 श्रीकृष्णका युधिष्ठिर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Whilst Duryodhana, O king, was repeatedly roaring in this strain, Vasudeva, filled with wrath, said these words unto Yudhishthira, "What rash words hast thou spoken, O king, to the effect, 'Slaying one amongst us be thou king among the Kurus.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दुर्योधने राजन् गर्जमाने मुहुर्मुहुः।  
@@ -53,6 +58,11 @@ _संजय कहते हैं—_ राजन्! जब यों क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, indeed, O Yudhishthira, Duryodhana select thee for battle, or Arjuna, or Nakula, or Sahadeva (what will be the consequence)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +105,11 @@ _संजय कहते हैं—_ राजन्! जब यों क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From desire of slaying Bhimasena, O king, for these thirteen years hath Duryodhana practised with the mace upon a statue of iron!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न समर्थानहं मन्ये गदाहस्तस्य संयुगे।  
@@ -127,6 +142,11 @@ _संजय कहते हैं—_ राजन्! जब यों क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How then, O bull of Bharata's race, will our purpose be achieved? From compassion, O best of kings, thou hast acted with great rashness!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं नाम भवेत् कार्यमस्माभिर्भरतर्षभ ॥ ५ ॥  
@@ -153,6 +173,11 @@ _संजय कहते हैं—_ राजन्! जब यों क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not at this moment behold a match (for Duryodhana) except Pritha's son Vrikodara! His practice, again, with the mace, is not so great!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्यमस्यानुपश्यामि प्रतियोद्धारमाहवे ॥ ६ ॥  
@@ -178,6 +203,11 @@ _संजय कहते हैं—_ राजन्! जब यों क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast, therefore, once more allowed a wretched game of chance to commence as that one in former days between thyself and Shakuni, O monarch! Bhima is possessed of might and prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +239,11 @@ _संजय कहते हैं—_ राजन्! जब यों क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Suyodhana, however, is possessed of skill! In a contest between might and skill, he that is possessed of skill, O king, always prevails! Such a foe, O king, thou hast, by thy words, placed in a position of ease and comfort! Thou hast placed thine own self, however, in a position of difficulty. We have, in consequence of this, been placed in great danger!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +298,11 @@ _संजय कहते हैं—_ राजन्! जब यों क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is there that would abandon sovereignty within grasp, after having vanquished all his foes and when he hath only one foe to dispose of and that one plunged in difficulties?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को नु सर्वान् विनिर्जित्य शत्रूनेकेन वैरिणा ॥ १० ॥  
@@ -291,6 +331,11 @@ _संजय कहते हैं—_ राजन्! जब यों क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not see that man in the world today, be he a god, who is competent to vanquish the mace-armed Duryodhana in battle! Neither thou nor Bhima, nor Nakula nor Sahadeva, nor Phalguna, is capable of vanquishing Duryodhana in fair fight! King Duryodhana is possessed of great skill! How then, O Bharata, canst thou say unto such a foe words such as these, 'Fight, selecting the mace as thy weapon, and if thou canst slay one amongst us, thou shalt then be king?' If Duryodhana encounters Vrikodara amongst us wishing to fight fairly with him, even then our victory would be doubtful. Duryodhana is possessed of great might and great skill.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +383,11 @@ _संजय कहते हैं—_ राजन्! जब यों क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How couldst thou say unto him, 'Slaying only one amongst us be thou king'?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कथं वदसे शत्रुं युध्यस्व गदयेति हि।  
@@ -379,6 +429,11 @@ _संजय कहते हैं—_ राजन्! जब यों क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without a doubt, the offspring of Pandu and Kunti are not destined to enjoy sovereignty! They were born for passing their lives in continued exile in the woods or in mendicancy!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकं वास्मान् निहत्य त्वं भव राजेति वै पुनः।  
@@ -416,6 +471,11 @@ _संजय कहते हैं—_ राजन्! जब यों क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Bhimasena said, "O slayer of Madhu, do not, O delighter of the Yadus, give way to sorrow! However, difficult to reach it, I shall today reach the end of these hostilities!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुसूदन मा कार्षीर्विषादं यदुनन्दन ॥ १७ ॥  
@@ -443,6 +503,11 @@ _यह सुनकर भीमसेन बोले—_ मधुसूद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, I shall slay Suyodhana in battle! It appears, O Krishna, that the victory of Yudhishthira the just is certain! This mace of mine is heavier than Duryodhana's by one and a half times!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं सुयोधनं संख्ये हनिष्यामि न संशयः ॥ १८ ॥  
@@ -469,6 +534,11 @@ _यह सुनकर भीमसेन बोले—_ मधुसूद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not, O Madhava, give way to grief! I dare fight him, selecting the mace as the weapon!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +569,11 @@ _यह सुनकर भीमसेन बोले—_ मधुसूद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let all of you, O Janardana, stand as spectators of the encounter! What do you say of Suyodhana, I would fight with the three worlds including the very gods, even if they be armed with every kind of weapon!"'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +607,11 @@ _यह सुनकर भीमसेन बोले—_ मधुसूद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'After Vrikodara had said these words, Vasudeva, filled with joy, applauded him highly and said unto him, "Relying on thee, O thou of mighty arms, king Yudhishthira the just will, without doubt, get back his own blazing prosperity after the slaughter of all his foes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा सम्भाषमाणं तु वासुदेवो वृकोदरम् ॥ २२ ॥  
@@ -559,6 +639,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast slain all the sons of Dhritarashtra in battle! At thy hands many kings and princes and elephants have met with their fate!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +675,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kalingas, the Magadhas, the Kauravas the Westerners, the Gandharas have all been slain in dreadful battle, O son of Pandu!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानो राजपुत्राश्च नागाश्च विनिपातितः।  
@@ -617,6 +707,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slaying Duryodhana then, O son of Kunti, bestow the earth with her oceans upon Yudhishthira the just, like Vishnu (conferring the sovereignty of three worlds) upon the Lord of Sachi!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हत्वा दुर्योधनं चापि प्रयच्छोर्वीं ससागराम् ॥ २६ ॥  
@@ -642,6 +737,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wretched son of Dhritarashtra, obtaining thee for a foe in battle, will, without doubt, meet with his fate! Thou wilt certainly accomplish thy vow by breaking his bones!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -669,6 +769,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shouldst, however, O son of Pritha, always fight with care with the son of Dhritarashtra! He is possessed of both skill and strength and always takes delight in battle!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्नेन तु सदा पार्थ योद्धव्यो धृतराष्ट्रजः ॥ २८ ॥  
@@ -695,6 +800,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Satyaki, O king, applauded the son of Pandu. The Pancalas and the Pandavas, also, headed by king Yudhishthira the just, all applauded those words of Bhimasena.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -725,6 +835,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhima of terrible might addressed Yudhishthira, who was staying amid the Srinjayas like the blazing sun himself, saying, "Encountering this one in battle, I venture to fight with him!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीमबलो भीमो युधिष्ठिरमथाब्रवीत्।  
@@ -744,6 +859,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This wretch among men is not competent to vanquish me in fight!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +891,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Today I shall vomit that wrath which hath been nursed in my bosom upon Suyodhana, the son of Dhritarashtra, like Arjuna throwing fire on the forest of Khandava! I shall today pluck out the dart, O son of Pandu, that lay so long sticking to thy heart! Be happy, O king, after I shall have laid low this wretch with my mace!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य क्रोधं विमोक्ष्यामि निहितं हृदये भृशम्।  
@@ -790,6 +915,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Today I shall recover, O sinless one, thy wreath of glory!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +941,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Today Suyodhana shall abandon his life breath, his prosperity, and his kingdom!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य कीर्तिमयीं मालां प्रतिमोक्ष्ये तवानघ।  
@@ -830,6 +965,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Today king Dhritarashtra also, hearing of his son's slaughter, will remember all those wrongs (that he did unto us) arising from the suggestions of Shakuni!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -851,6 +991,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words that prince of Bharata's race, possessed of great energy, stood up for battle, like Shakra summoning Vritra (to an encounter).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा भरतश्रेष्ठो गदामुद्यम्य वीर्यवान्।  
@@ -871,6 +1016,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unable to endure that summons, thy son, of great energy, proceeded to the encounter, like one infuriated elephant proceeding to assail another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदाह्वानममृष्यन् वै तव पुत्रोऽतिवीर्यवान्।  
@@ -890,6 +1040,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Pandavas beheld thy son, as he came armed with mace, look like the crested mountain of Kailasa. Indeed, seeing that mighty son of thine standing alone like a prince of elephants separated from the herd, the Pandavas became filled with delight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -943,6 +1098,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Standing in battle like a very lion, Duryodhana had no fear, no alarm, no pain, no anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न सम्भ्रमो न च भयं न च ग्लानिर्न च व्यथा।  
@@ -963,6 +1123,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding him stand there with uplifted mace like the crested mountain of Kailasa, Bhimasena, O monarch, addressed him, saying, "Call to thy mind all those wrongs that king Dhritarashtra and thyself have done unto us!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्यतगदं दृष्ट्वा कैलासमिव शृङ्गिणम्।  
@@ -982,6 +1147,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Recollect what happened at Varanavata! Recollect how Draupadi, while in her season, was maltreated in the midst of the assembly and how king Yudhishthira was defeated at dice through Shakuni's suggestion! See now, O thou of wicked soul, the terrible consequence of those acts as also of the other wrongs that thou didst unto the innocent Parthas! It is for thee that that illustrious chief of the Bharatas, the son of Ganga, the grandsire of us all, lieth now on a bed of arrows, struck down (by us)! Drona also hath been slain! Karna hath been slain!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1059,6 +1229,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Shalya of great valour hath been slain! Yonder Shakuni also, the root of these hostilities, hath been slain in battle! Thy heroic brothers, as also thy sons, with all thy troops, have been slain!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतो द्रोणश्च कर्णश्च हतः शल्यः प्रतापवान्।  
@@ -1085,6 +1260,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Other kings also, possessed of heroism, and never retreating from battle, have been slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातरस्ते हताः शूराः पुत्राश्च सहसैनिकाः।  
@@ -1104,6 +1284,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These and many other bulls among Kshatriyas, as also the Pratikamin, that wretch who had seized the tresses of Draupadi, have been slain! Thou alone art still alive, thou exterminator of thy race, thou wretch among men! Thee also I shall today slay with my mace! Of this there is no doubt! Today, O king, I shall, in battle, quell all thy pride! I shall destroy also thy hope of sovereignty, O king, and pay off all thy misdeeds unto the sons of Pandu!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1131,6 +1316,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Duryodhana said, "What use is there of many words?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवशिष्टस्त्वमेवैकः कुलघ्नोऽधमपूरुषः ।  
@@ -1150,6 +1340,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fight now with me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1176,6 +1371,11 @@ _संजय कहते हैं—_ महाराज! भीमसेन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Today, O Vrikodara, I shall beat out of thee thy desire for battle! Why dost thou not behold me, O wretch, standing here for an encounter with the mace? Am I not armed with a formidable mace that looks like a cliff of Himavat?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं कत्थितेन बहुना युद्ध्यस्वाद्य मया सह।  
@@ -1195,6 +1395,11 @@ _दुर्योधन बोला—_ वृकोदर! बहुत ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What foe is there, O wretch, that would venture to vanquish me armed with this weapon?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1222,6 +1427,11 @@ _दुर्योधन बोला—_ वृकोदर! बहुत ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If it be a fair fight, Purandara himself, amongst the gods, is not competent for that end! For all those wicked deeds of mine to which thou hast referred, thou couldst not (hitherto) do me the slightest injury! By exercising my might, I caused ye to dwell in the woods, to serve in another's dwelling, to conceal yourselves in disguises! Your friends and allies also have been slain. Our loss has been equal! If, then my fall takes place in this battle, that would be highly praiseworthy. Or, perhaps, Time will be the cause! Up to this day I have never been vanquished in fair fight on the field of battle! If you vanquish me by deceit, your infamy will certainly last for ever! That act of yours will, without doubt, be unrighteous and infamous! Do not, O son of Kunti, roar fruitlessly in this way like autumnal clouds uncharged with water!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदिनं कोऽद्य मां पाप हन्तुमुत्सहते रिपुः।  
@@ -1248,6 +1458,11 @@ _दुर्योधन बोला—_ वृकोदर! बहुत ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Show all the strength thou hast in battle now!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा वृथा गर्ज कौन्तेय शारदाभ्रमिवाजलम्।  
@@ -1267,6 +1482,11 @@ _दुर्योधन बोला—_ वृकोदर! बहुत ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of his, the Pandavas with the Srinjayas, all inspired with desire of victory, applauded them highly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1288,6 +1508,11 @@ _दुर्योधन बोला—_ वृकोदर! बहुत ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like men exciting an infuriated elephant with clapping of hands, all of them then gladdened king Duryodhana (with those praises and cheers). The elephants that were there began to grunt and the steeds to neigh repeatedly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उन्मत्तमिव मातङ्गं तलशब्देन मानवाः।  
@@ -1307,6 +1532,11 @@ _दुर्योधन बोला—_ वृकोदर! बहुत ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The weapons of the Pandavas, who were inspired with desire of victory blazed forth of their own accord.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

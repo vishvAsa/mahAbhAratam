@@ -39,6 +39,11 @@ title_full = "036 युधिष्ठिरका भीमसेनको स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Hearing those words of Bhima, Yudhishthira. the son of Kunti--tiger among men and slayer of all foes--began to sigh heavily, and reflect in silence. And he thought within himself, 'I have heard recited the duties of kings, also all truths about the duties of the different orders.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनवचः श्रुत्वा कुन्तीपुत्रो युधिष्ठिरः।  
@@ -57,6 +62,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 भीमसेनेति ॥१॥
 
 आयत्यामुत्तरकाले तदात्वे वर्तमानकाले यः तान्पश्यति ॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आयत्यां च तदात्वे च इत्यत्र आयत्याम् आये अतिरतिक्रमः तत्सम्बन्धी अत्ययः आयतिः । तस्याः आयतेः आत्वे अत्यये नाश इत्यर्थः । तं राजधर्मं यः पश्यति स एव पश्यति ।
 </details>
 </details>
 
@@ -93,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is said to observe those duties truly who keepeth them before his eyes, so as to regulate his conduct both in the present and the future. Knowing as I do the true course of virtue, which, however is so very difficult of being known, how can I forcibly grind virtue down like grinding the mountains of Meru?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मुहूर्तमिव ध्यात्वा विनिश्चित्येतिकृत्यताम्।  
@@ -107,6 +122,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 इतिकृत्यताम् इतिकर्तव्यताम् अपदान्तरम् अविलम्बितम् ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपदान्तरमब्रवीत् इत्यत्र अपदान्तरं प्रत्युत्तररहितम् । नारब्धव्यानि इत्यत्रापि त्वरान्वितैः इत्यावर्तनीयम् ।
 </details>
 </details>
 
@@ -154,6 +174,13 @@ _युधिष्ठिर बोले—_ महाबाहु भरतक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having reflected so for a moment, and settled what he should do, he replied unto Bhima as follows without allowing him another word:
+
+"O thou of mighty arms, it is even so as thou hast said. But, O thou foremost of speakers, listen now to another word I say. Whatever sinful deeds, O Bhima, one seeketh to achieve, depending on his courage alone, become always a source of pain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +232,11 @@ _युधिष्ठिर बोले—_ महाबाहु भरतक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O thou of mighty arms, whatever is begun with deliberation, with well-directed prowess, with all appliances, and much previous thought, is seen to succeed. The gods themselves favour such designs. Hear from me something about what, proud of thy might, O Bhima, and led away by thy restlessness, thou thinkest should be immediately begun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तु केवलचापल्याद् बलदर्पोत्थितः स्वयम्।  
@@ -234,6 +266,11 @@ _युधिष्ठिर बोले—_ महाबाहु भरतक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhurisravas, Sala, the mighty Jarasandha, Bhishma, Drona, Karna, the mighty son of Drona, Dhritarashtra's sons--Duryodhana and others--so difficult of being vanquished, are all accomplished in arms and ever ready for battle with us. Those kings and chiefs of the earth also who have been injured by us, have all adopted the side of the Kauravas, and are bound by ties of affection to them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिश्रवाः शलश्चैव जलसंधश्च वीर्यवान्।  
@@ -257,6 +294,11 @@ _युधिष्ठिर बोले—_ महाबाहु भरतक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, they are engaged in seeking the good of Duryodhana and not of us. With full treasures and aided by large forces, they will certainly strive their best in battle. All the officers also of the Kuru army together with their sons and relatives, have been honoured by Duryodhana with wealth and luxuries. Those heroes are also much regarded by Duryodhana. This is my certain conclusion that they will sacrifice their lives for Duryodhana in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +345,11 @@ _युधिष्ठिर बोले—_ महाबाहु भरतक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Although the behaviour of Bhishma, Drona, and the illustrious Kripa, is the same towards us as towards them, yet, O thou of mighty arms, this is my certain conclusion that in order to pay off the royal favours they enjoy, they will throw their very lives, than which there is nothing dearer, in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनेन ते वीरा मानिताश्च विशेषतः।  
@@ -325,6 +372,11 @@ _युधिष्ठिर बोले—_ महाबाहु भरतक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them are masters of celestial weapons, and devoted to the practice of virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समा यद्यपि भीष्मस्य वृत्तिरस्मासु तेषु च।  
@@ -342,6 +394,11 @@ _युधिष्ठिर बोले—_ महाबाहु भरतक
 
 राजपिण्डः राजदत्तो ग्रासः । निर्वेश्यः आनृण्यार्थं शोधनीयः ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अवश्यं राजपिण्ड इत्यत्र राज्ञा दत्तवेतनरूपान्नपिण्डः निवेश्यः प्रत्युपकारेण निवेदनीयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -351,6 +408,11 @@ _युधिष्ठिर बोले—_ महाबाहु भरतक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think they are incapable of being vanquished even by gods led by Vasava himself. There is again amongst them that mighty warrior--Karna--impetuous, and ever wrathful, master of all weapons, and invincible, and encased in impenetrable mail.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +460,11 @@ _युधिष्ठिर बोले—_ महाबाहु भरतक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without first vanquishing in battle all those foremost of men, unaided as thou art, how canst thou slay Duryodhana?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिर्जित्य रणे सर्वानेतान् पुरुषसत्तमान्।  
@@ -417,6 +484,11 @@ _युधिष्ठिर बोले—_ महाबाहु भरतक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Vrikodara, I cannot sleep thinking of the lightness of hand of that Suta's son, who, I regard, is the foremost of all wielders of the bow!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +511,11 @@ _युधिष्ठिर बोले—_ महाबाहु भरतक
 
 लाघवं शीघ्रताम् ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अति सर्वान् इत्यत्र अति अत्येति ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -453,6 +530,11 @@ _युधिष्ठिर बोले—_ महाबाहु भरतक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, "Hearing these words of Yudhishthira, the impetuous Bhima became alarmed, and forbore from speaking anything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +556,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while the sons of Pandu were thus conversing with each other, there came to that spot the great ascetic Vyasa, the son of Satyavati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः संवदतोरेवं तदा पाण्डवयोर्द्वयोः।  
@@ -493,6 +580,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as he came, the sons of Pandu worshipped him duly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +610,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that foremost of all speakers, addressing Yudhishthira, said, O, Yudhishthira, O thou of mighty arms, knowing by spiritual insight what is passing in thy heart, I have come to thee, O thou bull among men!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +644,11 @@ _व्यासजीने कहा—_ नरश्रेष्ठ महा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The fear that is in thy heart, arising from Bhishma, and Drona, and Kripa, and Karna, and Drona's son, and prince Duryodhana, and Dussasana, I will dispell, O slayer of all foes, by means of an act enjoined by the ordinance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +680,11 @@ _व्यासजीने कहा—_ नरश्रेष्ठ महा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing it from me, accomplish it thou with patience, and having accomplished it, O king, quell this fever of thine soon.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा धृतिमास्थाय कर्मणा प्रतिपादय।  
@@ -597,6 +704,11 @@ _व्यासजीने कहा—_ नरश्रेष्ठ महा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That foremost of speakers then, the son of Parasara, taking Yudhishthira to a corner, began to address him in words of deep import, saying, 'O best of the Bharatas, the time is come for thy prosperity, when, indeed Dhananjaya--that son of Pritha--will slay all thy foes in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +750,11 @@ _व्यासजीने कहा—_ नरश्रेष्ठ महा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Uttered by me and like unto success personified, accept from me this knowledge called Pratismriti that I impart to thee, knowing thou art capable of receiving it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहाणेमां मया प्रोक्तां सिद्धिं मूर्तिमतीमिव।  
@@ -659,6 +776,11 @@ _व्यासजीने कहा—_ नरश्रेष्ठ महा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Receiving it (from thee), Arjuna will be able to accomplish his desire. And let Arjuna, O son of Pandu, go unto Mahendra and Rudra, and Varuna, and Kuvera, and Yama, for receiving weapon from them. He is competent to behold the gods for his asceticism and prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,6 +810,11 @@ _व्यासजीने कहा—_ नरश्रेष्ठ महा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is even a Rishi of great energy, the friend of Narayana; ancient, eternal a god himself, invincible, ever successful, and knowing no deterioration. Of mighty arms, he will achieve mighty deeds, having obtained weapons from Indra, and Rudra, and the Lokapalas, O son of Kunti, think also of going from this to some other forest that may, O king, be fit for thy abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -737,6 +864,11 @@ _व्यासजीने कहा—_ नरश्रेष्ठ महा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To reside in one place for any length of time is scarcely pleasant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकत्र चिरवासो हि न प्रीतिजननो भवेत्।  
@@ -756,6 +888,11 @@ _व्यासजीने कहा—_ नरश्रेष्ठ महा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In thy case, it might also be productive of anxiety to the ascetics. And as thou maintainest numerous Brahmanas versed in the Vedas and the several branches thereof, continued residence here might exhaust the deer of this forest, and be destructive of the creepers and plants.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +943,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अनुज्ञाय पृष्ट्वा ॥३९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मानसम् मनसि विद्यमानम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -815,6 +957,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Having addressed him thus, that illustrious and exalted ascetic Vyasa, of great wisdom, acquired with the mysteries of the world, then imparted unto the willing Yudhishthira the just, who had meanwhile purified himself, that foremost of sciences. And bidding farewell unto the son of Kunti, Vyasa disappeared then and there. The virtuous and intelligent Yudhishthira, however, having obtained that knowledge carefully retained it in his mind and always recited it on proper occasions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -841,6 +988,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Glad of the advice given him by Vyasa, the son of Kunti then, leaving the wood Dwaitavana went to the forest of Kamyaka on the banks of the Saraswati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स व्यासवाक्यमुदितो वनाद् द्वैतवनात् ततः।  
@@ -860,6 +1012,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, numerous Brahmanas of ascetic merit and versed in the science of orthoepy and orthography, followed him like the Rishis following the chief of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -881,6 +1038,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arrived at Kamyaka, those illustrious bulls amongst the Bharata took up their residence there along with their friends and attendants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः काम्यकमासाद्य पुनस्ते भरतर्षभ।  
@@ -901,6 +1063,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And possessed of energy, those heroes, O king, lived there for some time, devoted to the exercise of the bow and hearing all the while the chanting of the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ते न्यवसन् राजन् किंचित् कालं मनस्विनः।  
@@ -920,6 +1087,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they went about those woods every day in search of deer, armed with pure arrows. And they duly performed all the rites in honour of the Pitris, the celestials and the Brahmanas."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

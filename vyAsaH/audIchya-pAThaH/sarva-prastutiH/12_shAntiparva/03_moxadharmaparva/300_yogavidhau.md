@@ -29,6 +29,15 @@ title_full = "300 सांख्य और योगका अन्तर ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O grandsire, learned men praise truth, self-restraint, forgiveness, and wisdom. What is thy opinion of these virtues?'
+
+"Bhishma said, 'In this connection I shall recite to thee an old narrative, O Yudhishthira, of the discourse between the Sadhyas and a Swan. Once on a time the Unborn and eternal Lord of all creatures (viz., Brahman), assuming the form of a golden Swan, wandered through the three worlds till in course of his wanderings he came upon the Sadhyas.'
+
+"The Sadhyas said, 'O ford, we are the deities called Sadhyas. We like to question thee. Indeed, we would ask thee about the religion of Emancipation. Thou art well-acquainted with it. We have heard, O bird, that thou art possessed of great learning, and eloquent and wise of speech.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांख्ये योगे च मे तात विशेषं वक्तुमर्हसि।  
@@ -74,6 +83,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bird, what dost thou think is the highest of all objects?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनीश्वरः कथं मुच्येदित्येवं शत्रुकर्शन।  
@@ -101,6 +115,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O high-souled one, in what does thy mind find pleasure?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +151,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, O foremost of birds, instruct us as to what that one act is which thou regardest as the foremost of all acts, and by doing which, O chief of the feathery creation, one may soon be freed from all bonds.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वपक्षे कारणं ग्राह्यं समये वचनं हितम्।  
@@ -151,6 +175,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Swan said, 'Ye who have drunk Amrita, I have heard that one should have recourse to these, viz., penances, self-restraint, truth, and subjugation of the mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +226,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Untying all the knots of the heart, one should also bring under one's control both what is agreeable and what is disagreeable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +302,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should not wound the vitals of others. One should not be an utterer of cruel speeches. One should never take scriptural lectures from a person that is mean. One should never utter such words as inflict pain on others, as cause others to burn (with misery), and as lead to hell. Wordy shafts fall from the lips. Pierced therewith one (to whom they are directed) burns incessantly. Those shafts do not strike any part other than the very vitals of the person aimed. Hence he that is possessed of learning should never aim them at others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चानिमिषाः स्थूला जालं छित्त्वा पुनर्जलम्।  
@@ -289,6 +328,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If a person deeply pierces a man of wisdom with wordy shafts, the wise mart should then adopt peace (without giving way to wrath). The man who, though sought to be angered, rejoices without yielding to anger, taketh away from the provoker all his merits. That man of righteous soul, who, full of joy and freed from malice, subdues his blazing wrath which, if indulged, would lead him to speak ill of others and verily become his foe, takes away the merits of others. As regards myself, I never answer I when another speaks ill of me. If assailed, I always forgive the assault.
+
+The righteous are of opinion that forgiveness and truth and sincerity and compassion are the foremost (of all virtues). Truth is the arcanum of the Vedas. The arcanum of Truth is self-restraint. The arcanum of self-restraint is Emancipation. This is the teaching of all the scriptures. I regard that person to be Brahmana and Muni who subjugates the rising impulse of speech, the impulse of wrath appearing in the mind, the impulse of thirst (after unworthy things), and the impulses of the stomach and the organ of pleasure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +377,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One who does not yield to wrath is superior to one who does.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +427,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One who practises renunciation is superior to one who does not. One who possesses the virtues of manhood is superior to one who has them not. One who is endued with knowledge is superior to one who is destitute of it. Assailed with harsh speeches one should not assail in return. Indeed, one who, under such circumstances, renounces wrath, succeeds in burning the assailant and taking away all his merits. That person who when assailed with harsh speeches does not utter a harsh word in reply, who when praised does not utter what is agreeable to him that praises, who is endued with such fortitude as not to strike in return when struck and not to even wish evil to the striker, finds his companionship always coveted by the gods. He that is sinful should be forgiven as if he were righteous, by one that is insulted, struck, and calumniated. By acting in this way one attains to success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पकश्च यथा राजन् वह्निः शाम्यति दुर्बलः।  
@@ -415,6 +471,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though all my objects have been fulfilled, yet I always wait reverentially on those that are righteous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +517,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have no thirst. My wrath hath been suppressed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेव च महास्रोतो विष्टम्भयति वारणः।  
@@ -475,6 +541,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seduced by covetousness I do not fall away from the path of righteousness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +567,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not also approach any one (with solicitations) for wealth. If cursed, I do not curse in return. I know that self-restraint is the door of immortality. I disclose unto you a great mystery. There is no status that is superior to that of humanity. Freed from sin like the Moon from murky clouds, the man of wisdom, shining in resplendence, attains to success by patiently waiting for his time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न यमो नान्तकः क्रुद्धो न मृत्युर्भीमविक्रमः।  
@@ -516,6 +592,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A person of restrained soul, who becomes the object of adoration with all by becoming the foremost of the supporting pillars of the universe, and towards whom only agreeable words are spoken by all, attains to the companionship of the deities. Revilers never come forward to speak of the merits of a person as they speak of his demerits. That person whose speech and mind are properly restrained and always devoted to the Supreme, succeeds in attaining to the fruits of the Vedas, Penances, and Renunciation. The man of wisdom should never revile (in return) those that are destitute of merit, by uttering their dispraise and by insults. He should not extol others (being extolled by them) and should never injure themselves. The man endued with wisdom and learning regards revilement as nectar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनां च सहस्राणि बहूनि भरतर्षभ।  
@@ -535,6 +616,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reviled, he sleeps without anxiety.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +667,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The reviler, on the other hand, meets with destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -644,6 +735,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sacrifices that one performs in anger, the gifts one makes in anger, the penances one undergoes in anger, and the offerings and libations one makes to the sacred fire in anger, are such that their merits are robbed by Yama. The toil of an angry man becomes entirely fruitless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नेहपूर्णे यथा पात्रे मन आधाय निश्चलम्।  
@@ -667,6 +763,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye foremost of immortals, that person is said to be conversant with righteousness whose four doors, viz., the organ of pleasure, the stomach, the two arms, and speech, are well-restrained. That person who, always practising truth and self-restraint and sincerity and compassion and patience and renunciation, becomes devoted to the study of the Vedas, does not covet what belongs to others, and pursues what is good with a singleness of purpose, succeeds in attaining to heaven. Like a calf sucking all the four teats of its dam's udders, one should devote oneself to the practice of all these virtues. I do not know whether anything exists that is more sacred than Truth. Having roved among both human beings and the deities, I declare it that Truth is the only means for reaching heaven even as a ship is the only means for crossing the ocean. A person becomes like those with whom he dwells, and like those whom he reverences, and like to what he wishes to be.
+
+If a person waits with reverence on him who is good or him who is otherwise, if he waits with reverence on a sage possessed of ascetic merit or on a thief, passes under his way and catches his hue like a piece of cloth catching the dye in which it is steeped. The deities always converse with those that are possessed of wisdom and goodness. They, therefore, never entertain the wish for even seeing the enjoyments in which men take pleasure. The person who knows that all objects of enjoyment (which human beings cherish) are characterised by vicissitudes, has few rivals, and is superior to the very Moon and the Wind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +802,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the Purusha that dwells in one's heart is unstained, and walks in the path of the righteous, the gods take a pleasure in him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -751,6 +859,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods from a distance cast off those that are always devoted to the gratification of their organs of pleasure and the stomach, that are addicted to thieving, and that always indulge in harsh speeches, even if they expiate their offences by performing the proper rites.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -823,6 +936,11 @@ _युधिष्ठिरने पूछा—_ भरतनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods are never pleased with one of mean soul, with one who observes no restrictions in the matter of food, and with one who is of sinful deeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कणानां भक्षणे युक्तः पिण्याकस्य च भारत।  
@@ -863,6 +981,11 @@ _भीष्मजीने कहा—_ भारत! जो धानकी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the other hand, the gods associate with those men that are observant of the vow of truth, that are grateful, and that are engaged in the practice of righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पक्षान् मासानृतूंश्चैतान् संवत्सरानहस्तथा ।  
@@ -882,6 +1005,13 @@ _भीष्मजीने कहा—_ भारत! जो धानकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Silence is better than speech. To speak the truth is better than silence.
+
+Again to speak truth that is connected with righteousness is better than to speak the truth. To speak that which, besides being true and righteous, is agreeable, is better than to speak truth connected with righteousness.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -907,6 +1037,13 @@ _भीष्मजीने कहा—_ भारत! जो धानकी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Sadhyas said, 'By what is this world covered? For what reason does one fail to shine? For what cause do people cast off their friends? For what reason do people fail to attain to heaven?'
+
+"The Swan said, 'The world is enveloped by (the darkness of) Ignorance. Men fail to shine in consequence of malice. People cast off friends, induced by covetousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं जित्वा तथा क्रोधं शीतोष्णे वर्षमेव च।  
@@ -930,6 +1067,11 @@ _भीष्मजीने कहा—_ भारत! जो धानकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Men fail to attain to heaven in consequence of attachment.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -960,6 +1102,17 @@ _भीष्मजीने कहा—_ भारत! जो धानकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Sadhyas said, 'Who alone among the Brahmanas is always happy? Who alone amongst them can observe the vow of silence though dwelling in the midst of many? Who alone amongst them, though weak, is still regarded as strong? And who alone amongst them does not quarrel?'
+
+"The Swan said, 'He alone amongst the Brahmanas that is possessed of wisdom is always happy. He alone amongst the Brahmanas that is possessed of wisdom succeeds in observing the vow of silence, though dwelling in the midst of many. He alone amongst the Brahmanas who is possessed of wisdom, though actually weak, is regarded as strong. He alone amongst them that has wisdom succeeds in avoiding quarrel.' [^g12_12_300_8_n1]
+
+[^g12_12_300_8_n1]: The commentator explains that the object of this verse is to show the merits of that man whose ignorance has disappeared.
+
+"The Sadhyas said, 'in what consists the divinity of the Brahmanas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -995,6 +1148,11 @@ _भीष्मजीने कहा—_ भारत! जो धानकी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In what their purity? In what their impurity?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुस्थेयं क्षुरधारासु निशितासु महीपते।  
@@ -1014,6 +1172,11 @@ _भीष्मजीने कहा—_ भारत! जो धानकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in what their status of humanity?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1088,6 +1251,15 @@ _भीष्मजीने कहा—_ भारत! जो धानकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Swan said, 'In the study of the Vedas is the divinity of the Brahmanas. In their vows and observances is their purity. In obloquy is their impurity. In death is their humanity.' [^g12_12_300_10_n1]
+
+[^g12_12_300_10_n1]: i.e., when Brahmanas incur obloquy they are said to become impure; they are again regarded as possessing the status of humanity only because they die.
+
+"Bhishma continued, 'Thus have I recited to thee excellent narrative of the discourse between the Sadhyas (and the Swan). The body (both gross and subtile) is the origin of acts, and existence or Jiva is truth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

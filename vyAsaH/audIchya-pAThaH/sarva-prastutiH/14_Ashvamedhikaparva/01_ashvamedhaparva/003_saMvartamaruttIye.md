@@ -29,6 +29,11 @@ title_full = "003 व्यासजीका युधिष्ठिरको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'O Yudhishthira, thy wisdom, I conceive, is not adequate. None doth any act by virtue of his own power.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर तव प्रज्ञा न सम्यगिति मे मतिः।  
@@ -54,6 +59,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is God. who engageth him in acts good or bad, O bestower of honour. Where then is the room for repentance? Thou deemest thyself as having perpetrated impious acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईश्वरेण च युक्तोऽयं साध्वसाधु च मानवः।  
@@ -76,6 +86,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, O Bharata, harken as to the way in which sin may be removed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानं मन्यसे चाथ पापकर्माणमन्ततः।  
@@ -95,6 +110,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Yudhishthira, those that commit sins, can always free themselves from them through penance, sacrifice and gifts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +136,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, O foremost of men, sinful people are purified by sacrifice, austerities and charity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञेन तपसा चैव दानेन च नराधिप।  
@@ -136,6 +161,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The high-souled celestials and Asuras perform sacrifices for securing religious merit; and therefore sacrifice are of supreme importance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुराश्च सुराश्चैव पुण्यहेतोर्मखक्रियाम् ।  
@@ -155,6 +185,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is through sacrifices that the high-souled celestials had waxed so wondrously powerful; and having celebrated rites did they vanquish the Danavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +216,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, O Yudhishthira, prepare for the Rajasuya, and the horse-sacrifice, as well as, O Bharata, for the Sarvamedha and the Naramedha. And then as Dasaratha's son, Rama, or as Dushmanta's and Sakuntala's son, thy ancestor, the lord of the Earth, the exceedingly puissant king Bharata, had done, do thou agreeably to the ordinance celebrate the Horse-sacrifice with Dakshinas. Yudhishthira replied, 'Beyond a doubt, the Horse-sacrifice purifieth princes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +261,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But I have a purpose of which it behoveth thee to hear. Having caused this huge carnage of kindred, I cannot, O best of the regenerate ones, dispense gifts even on a small scale; I have no wealth to give.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +312,11 @@ _युधिष्ठिरने कहा—_ विप्रवर! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nor can I for wealth solicit these juvenile sons of kings, staying in sorry plight, with their wounds yet green, and undergoing suffering.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं ज्ञातिवधं कृत्वा सुमहान्तं द्विजोत्तम।  
@@ -307,6 +357,11 @@ _युधिष्ठिरने कहा—_ विप्रवर! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How, O foremost of twice-born ones, having myself destroyed the Earth can I, overcome by sorrow, levy dues for celebrating a sacrifice?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयं विनाश्य पृथिवीं यज्ञार्थं द्विजसत्तम।  
@@ -326,6 +381,11 @@ _युधिष्ठिरने कहा—_ विप्रवर! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through Duryodhana's fault, O best of ascetics, the kings of the Earth have met with destruction, and we have reaped ignominy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +407,11 @@ _युधिष्ठिरने कहा—_ विप्रवर! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For wealth Duryodhana hath wasted the Earth; and the treasury of that wicked-minded son of Dhritarashtra is empty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनेन पृथिवी क्षयिता वित्तकारणात्।  
@@ -366,6 +431,11 @@ _युधिष्ठिरने कहा—_ विप्रवर! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(In this sacrifice), the Earth is the Dakshina; this is the rule that is prescribed in the first instance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +482,11 @@ _युधिष्ठिरने कहा—_ विप्रवर! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The usual reversal of this rule, though sanctioned, is observed, by the learned as such. Nor, O ascetic, do I like to have a substitute (for this process). In this matter, O reverend sir, it behoveth thee to favour me with thy counsel'. Thus addressed by Pritha's son, Krishna Dwaipayana, reflecting for a while, spoke unto the righteous king,--'This treasury, (now) exhausted, shall be full.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु पार्थेन कृष्णद्वैपायनस्तदा ।  
@@ -433,6 +508,11 @@ _युधिष्ठिरने कहा—_ विप्रवर! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Pritha, in the mountain Himavat (The Himalayas) there is gold which had been left behind by Brahmanas at the sacrifice of the high-souled Marutta.' Yudhishthira asked, 'How in that sacrifice celebrated by Marutta was so much gold amassed?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +541,11 @@ _युधिष्ठिरने कहा—_ विप्रवर! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O foremost of speakers, when did he reign?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं यज्ञे मरुत्तस्य द्रविणं तत् समाचितम्।  
@@ -485,6 +570,15 @@ _युधिष्ठिरने पूछा—_ वक्ताओंमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vyasa said 'If, O Pritha's son, thou art anxious to hear concerning that king sprung from the Karandhama race, then listen to me as I tell thee when that highly powerful monarch possessed of immense wealth reigned.'" [^g14_14_3_1_n1] [^g14_14_3_1_n2]
+
+[^g14_14_3_1_n1]: i.e., human sacrifice. From this it appears that the sacrifice of human beings was in vogue at the time.
+
+[^g14_14_3_1_n2]: King Marutta celebrated a sacrifice in the Himalayas, bestowing gold on Brahmanas. Not being able to carry the entire quantity, they had carried as much as they could, throwing away the remainder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

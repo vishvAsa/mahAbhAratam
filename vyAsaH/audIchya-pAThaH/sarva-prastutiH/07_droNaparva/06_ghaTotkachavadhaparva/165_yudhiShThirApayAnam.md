@@ -31,6 +31,11 @@ title_full = "165 दोनों सेनाओंका युद्ध औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'During the progress of that terrible nocturnal engagement, O king, which was fraught with an indiscriminate carnage, Dharma's son Yudhishthira, addressed the Pandavas, the Panchalas, and the Somakas. Indeed, O king, for the destruction of men, cars, and elephants, king Yudhisthira commanded his own troops, saying, 'Proceed ye against Drona only, for slaying him!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्तमाने तदा रौद्रे रात्रियुद्धे विशाम्पते।  
@@ -58,6 +63,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At the command of the king, O monarch, the Panchalas and the Somakas rushed against Drona alone, uttering terrible shouts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञस्ते वचनाद् राजन् पञ्चालाः सृञ्जयास्तथा।  
@@ -77,6 +87,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ourselves excited with rage, and loudly roaring in return, rushed against them, to the best of our prowess, courage, and might, in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kritavarman, the son of Hridika, rushed against Yudhishthira, as the latter was advancing against Drona, like an infuriated elephant against an infuriated compeer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतवर्मा तु हार्दिक्यो युधिष्ठिरमुपाद्रवत्।  
@@ -117,6 +137,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Against Sini's grandson who advanced scattering arrowy showers all around, rushed, O king, the Kuru warrior Bhuri, that grinder (of foes) in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +163,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Karna, the son of Vikartana, O king, resisted that mighty car-warrior, viz., Pandu's son, Sahadeva, as the letter advanced for getting at Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवमथायान्तं द्रोणप्रेप्सुं महारथम् ।  
@@ -157,6 +187,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Duryodhana, in that battle, himself rushed against that foremost of car-warriors, viz., Bhimasena, advancing on his car like the Destroyer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +213,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sakuni, the son of Suvala, O king, proceeding quickly, resisted that foremost of warriors, viz., Nakula, who was conversant with every kind of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलं च युधां श्रेष्ठं सर्वयुद्धविशारदम्।  
@@ -198,6 +238,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kripa, the son of Saradwat, O king, resisted Sikhandin in that battle, that foremost of car-warrior, as the latter advanced on his car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डिनमथायान्तं रथेन रथिनां वरम्।  
@@ -217,6 +262,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duhsasana, O king, contending vigorously, resisted Prativindhya as the letter advanced with resolution (on his car), drawn by steeds looking like peacocks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +294,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Aswatthaman, O monarch, resisted Bhimasena's son, viz., Rakshasa (Ghatotkacha) acquainted with a hundred kinds of illusion, as the latter advanced.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भैमसेनिमथायान्तं मायाशतविशारदम् ।  
@@ -268,6 +323,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vrishasena. in that battle resisted the mighty Drupada with his troops and followers as the latter advanced for getting at Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +369,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The ruler of the Madras, O king, excited with wrath resisted Virata, O Bharata, as the latter quickly advanced for the slaughter of Drona; Chitrasena, in that battle, resisted, with great force and shooting many shafts, Nakula's son, Satanika, as the latter advanced for slaying Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतानीकमथायान्तं नाकुलिं रभसं रणे।  
@@ -328,6 +393,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The prince of the Rakshasas, viz., Alambhusha, O king, resisted Arjuna, that foremost of car-warriors, as the latter advanced. Dhrishtadyumna, the prince of the Panchalas, cheerfully resisted the great bowman Drona as the latter was engaged in slaughtering the foe. As regards the mighty car-warriors of the Pandavas, that advanced (against Drona), other car-warriors of thy army, O king, resisted them with great force.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +439,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Elephant riders speedily encountering elephant riders in that dreadful battle, began to fight, with each other and grind each other by thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथान्यान् पाण्डुपुत्राणां समायातान्‌ महारथान्।  
@@ -408,6 +483,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At dead of night, O monarch, as the steeds rushed against each other with impetuosity, they looked like winged hills.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +529,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Horsemen, O monarch, encountered horsemen, armed with lances and darts and swords, and uttering loud shouts. Large numbers of men slaughtered one another in heaps, with maces and short clubs and diverse other weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरास्तु बहवस्तत्र समाजग्मुः परस्परम्।  
@@ -468,6 +553,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kritavarman, the son of Hridika, excited with wrath, resisted Dharma's son, Yudhishthira, like continents resisting the swelling sea. Yudhishthira, however, piercing Hridika's son with five arrows, once more pierced him with twenty, and addressing him, said, Wait, Wait.' Then Kritavarman, O sire, excited with wrath, cut off with a broad-headed shaft, the bow of king Yudhishthira the just and pierced the latter with seven arrows. Taking up another bow, that mighty car-warrior, viz., Dharma's son, pierced the son of Hridika in the arms and chest with ten arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +585,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that warrior of Madhu's race, thus pierced, O sire, by Dharma's son in that battle, trembled with rage and afflicted Yudhishthira with seven shafts. Then Pritha's son cutting off his enemy's bow as also the leathern fence that cased his hands, sped at him five keen shafts whetted on stone. Those fierce shafts, piercing through the latter's costly armour, decked with gold, entered the earth like snakes into an ant-hill.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्तु हार्दिक्यं विद््ध्वा पञ्चभिराशुगैः।  
@@ -514,6 +609,13 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With the twinkling of an eye, Kritavarman, taking up another bow, pierced the son of Pandu with sixty arrows and once more with ten.
+
+Of immeasurable soul, the son of Pandu, then placing his large bow on his car, sped at Kritavarman a dart resembling a snake. That dart decked with gold, shot by the son of Pandu, piercing through Kritavarman's right arm, entered the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +774,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile, Pritha's son, taking up his formidable bow, shrouded the son of Hridika with showers of straight shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा हेमचित्रा महती पाण्डवेन प्रवेरिता।  
@@ -711,6 +818,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then brave Kritavarman, that great car-warrior among the Vrishnis, within less than the twinkling of an eye, made Yudhishthira steedless and driverless and carless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -752,6 +864,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, the eldest son of Pandu took up a sword and a shield. Then he, of Madhu's race, cut off both those weapons in that battle. Yudhishthira then, taking up a fierce lance, equipped with a gold-decked staff, quickly sped it, in that battle, at the illustrious son of Hridika. Hridika's son, however, smiling the while, and displaying great lightness of hand, cut off into two fragments that lance hurled from the arms of Yudhishthira, as it coursed impetuously towards him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तोमरं तु ततो गृह्य स्वर्णदण्डं दुरासदम्।  
@@ -777,6 +894,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then covered the son of Dharma with a hundred arrows in that encounter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -818,6 +940,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Excited with wrath, he then cut off the latter's coat of mail with showers of shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हार्दिक्यशरसंछन्नं कवचं तन्महाधनम् ।  
@@ -844,6 +971,11 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira's armour, decked with gold, cut off by Hridika's son with his shafts, dropped down from his body, O king, like a cluster of stars dropping down from the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च्छिन्नधन्वा विरथः शीर्णवर्मा शरार्दितः।  
@@ -869,6 +1001,13 @@ _संजय कहते हैं—_ प्रजानाथ! जब सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His armour cut off, himself deprived of car and afflicted with the shafts of Kritavarman, Dharma's son, Yudhishthira, quickly retreated from battle.
+
+The mighty car-warrior Kritavarman, then, having vanquished Yudhishthira, the son of Dharma, once more began to protect the wheel of Drona's car.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

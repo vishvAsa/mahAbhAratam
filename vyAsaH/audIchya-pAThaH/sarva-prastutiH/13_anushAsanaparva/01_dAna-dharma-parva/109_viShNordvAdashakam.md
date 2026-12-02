@@ -29,6 +29,11 @@ title_full = "109 प्रत्येक मासकी द्वादशी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'It behoveth thee, O grandsire, to tell me what are the highest, the most beneficial, and the most certain fruit of all hinds of fasts k this world.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषामुपवासानां यच्छ्रेयः सुमहत्फलम् ।  
@@ -59,6 +64,11 @@ _युधिष्ठिरने कहा—_ पितामह! समस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Listen, O king, to what was sung by the Self-born himself and by accomplishing which a person, without doubt, attains to the highest happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् यथा गीतं स्वयमेव स्वयम्भुवा।  
@@ -85,6 +95,11 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man who fasts on the twelfth day of the moon in the month called Margasirsha and worships Krishna as Kesava for the whole day and night, attains to the merit of the Horse-sacrifice and becomes cleansed of all his sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वादश्यां मार्गशीर्षे तु अहोरात्रेण केशवम्।  
@@ -110,6 +125,11 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who; after the same manner, fasts on the twelfth day of the moon in the month of Pausha and worships Krishna as Narayana, for the whole day and night, attains to the merits of the Vajapeya sacrifice and the highest success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पौषमासे तु पूज्यो नारायणेति च।  
@@ -129,6 +149,11 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who fasts on the twelfth day of the moon in the month of Magha and worships Krishna as Madhava, for the whole day and night, attains to the merits of the Rajasuya sacrifice, and rescues his own race (from misery).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +175,11 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who fasts on the twelfth day of the moon in the month of Phalguna and worships Krishna as Govinda, for the whole day and night, attains to the merit of the Atiratra sacrifice and goes to the region of Soma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव फाल्गुने मासि गोविन्देति च पूजयन्।  
@@ -169,6 +199,11 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who fasts on the twelfth day of the moon in the month of Chaitra and worship Krishna as Vishnu, for the whole day and night, attains to the merit of the Pundarika sacrifice and proceeds to the region of the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +225,11 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By observing a similar fast on the twelfth day of the month of Vaisakha and worshipping Krishna as the slayer of Madhu for the whole day and night, one attains to the merits of the Agnishtoma sacrifice and proceeds to the region of Soma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैशाखमासे द्वादश्यां पूजयन् मधुसूदनम्।  
@@ -209,6 +249,11 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By observing a fast on the twelfth lunar day in the month of Jyaishtha and worshipping Krishna as him who had (in Vali's sacrifice) covered the universe with three steps of his, one attains to the merits of the Gomedha sacrifice and sports with the Apsaras in great happiness. By observing a fast on the twelfth day of the moon in the month of Ashadha and worshipping Krishna as the dwarf (who beguiled the Asura king Vali), one attains to the merits of the Naramedha sacrifice and sports in happiness with the Apsaras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +295,11 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By observing a fast for the twelfth lunar day of the month Sravana and worshipping Krishna for day and night as Sridhara, one attains to the merits of the sacrifice called Panchayajna and acquires a beautiful car in Heaven whereon he sports in joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहोरात्रेण द्वादश्यां श्रावणे मासि श्रीधरम्।  
@@ -269,6 +319,11 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By observing a fast on the twelfth day of the moon in the month of Bhadrapada and worshipping Krishna as Hrishikesa for the whole day and night, one attains to the merits of the Sautramani sacrifice and becomes cleansed of all sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +351,11 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By observing a fast for the twelfth day of the moon in the month of Aswin and worship-ping Krishna as Padmanabha, one attains without doubt, to the merits of the sacrifice in which a thousand kine are given away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वादश्यामाश्विने मासि पद्मनाभेति चार्चयन्।  
@@ -316,6 +376,11 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By observing a fast for the twelfth day of the moon in the month of Kartika and worshipping Krishna as Damodara, one attains, without doubt, to the combined merits of all the sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वादश्यां कार्तिके मासि पूज्य दामोदरेति च।  
@@ -335,6 +400,11 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who, in this way, adores Krishna for a whole year as Pundarikaksha, acquires the power of recollecting the incidents of his past births and wins much wealth in gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +431,11 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, he who worships Krishna every day as Upendra attains to identity with him. After Krishna has been worshipped in this way, one should, at the conclusion of one's vow, feed a number of Brahmanas or make gifts unto them of ghee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +467,15 @@ _भीष्मजीने कहा—_ राजन्! स्वयम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The illustrious Vishnu, that ancient Being, has himself said that there is no fast that possesses merits superior to what attach to fast of this kind.'" [^g13_13_109_2_n1] [^g13_13_109_2_n2]
+
+[^g13_13_109_2_n1]: Such a man, through the merit he acquires, causes his deceased ancestors and descendants to be freed from every kind of misery in the next world.
+
+[^g13_13_109_2_n2]: In the Naramedha, a human being was offered up as the sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

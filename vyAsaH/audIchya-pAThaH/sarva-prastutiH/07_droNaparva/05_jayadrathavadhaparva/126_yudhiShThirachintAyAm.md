@@ -29,6 +29,11 @@ title_full = "126 युधिष्ठिरका चिन्तित हो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'When the army of the Pandavas was thus agitated on all sides, the Parthas and the Panchalas and the Somakas, retreated to a great distance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूहेष्वालोड्‌यमानेषु पाण्डवानां ततस्ततः ।  
@@ -76,6 +81,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+During the progress of that fierce battle, making the hair stand on end, and that universal carnage like to what happens, O Bharata, at that end of the Yuga, when, indeed, Drona of great prowess was repeatedly uttering leonine shouts, and when the Panchalas were being weakened and the Pandavas slaughtered, king Yudhishthira the Just, failing in that battle to find any refuge in that distress, began, O king, to think how the matter would end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणे युधि पराक्रान्ते नर्दमाने मुहुर्मुहुः।  
@@ -105,6 +115,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Casting his eyes around in expectation of seeing Savyasachin, Yudhishthira, however, saw neither that son of Pritha nor Madhava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +171,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Not seeing that tiger among men viz., the ape-bannered Arjuna, and not hearing also the twang of Gandiva, the monarch became filled with anxiety, not seeing Satyaki also, that foremost of car-warriors among the Vrishnis, king Yudhishthira the Just became equally anxious. Indeed, not seeing those two foremost of men, Yudhishthira knew no peace. The high-souled king Yudhishthira the Just, of mighty arms, fearing the evil opinion of the world, began to think of Satyaki's car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +231,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sini's grandson Satyaki, of true prowess, that dispeller of the fears of friends, hath been sent by me in the track of Phalguna. I had only one source of anxiety before, but now I have two.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्तयन्महाबाहुः शैनेयस्य रथं प्रति।  
@@ -239,6 +264,13 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I should have tidings of both Satyaki and Dhananjaya, the son of Pandu.
+
+Having despatched Satyaki to follow in the track of Arjuna, whom shall I now send in the track of Satyaki?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिश्च हि विज्ञेयः पाण्डवश्च धनंजयः।  
@@ -266,6 +298,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If by every means I endeavour to obtain intelligence of my brother only, without enquiring after Yuyudhana, the world will reproach me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करिष्यामि प्रयत्नेन भ्रातुरन्वेषणं यदि ॥ १२ ॥  
@@ -291,6 +328,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They will say that, 'Yudhishthira, the son of Dharma, having enquired after his brother, leaves Satyaki of Vrishni's race, that hero of unfailing prowess, to his fate!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +360,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fearing, as I do, the reproach of the world, I should therefore, send Vrikodara, the son of Pritha, in the track of the high-souled Madhava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकापवादभीरुत्वात् सोऽहं पार्थं वृकोदरम् ॥ १४ ॥  
@@ -344,6 +391,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The love I bear to the Vrishni hero, to that invincible warrior of the Satwata race, (viz., Satyaki), is not less than the love I bear to Arjuna, that slayer of foes. The delighter of the Sinis hath again, been set by me to a very heavy task.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +426,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That mighty warrior, however, hath, either for the sake of a friend's request or for that of honour, penetrated into the Bharata army like a Makara into the ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु मित्रोपरोधेन गौरवात्तु महाबलः।  
@@ -400,6 +457,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Loud is the noise I hear of unretreating heroes, fighting together against that Vrishni hero of great intelligence. Without doubt, they are too many for him. The time, therefore, is come when I should think of his rescue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असौ हि श्रूयते शब्दः शूराणामनिवर्तिनाम्।  
@@ -420,6 +482,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It seems to me that armed with the bow, Bhimasena, the son of Pandu, should go there where those two mighty car-warriors are. There is nothing on earth that Bhima cannot bear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +545,13 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If he struggles with resolution, he is a match in battle for all the bowmen in the world.
+
+Depending on the might of his own arms, he can stand against all foes. Relying on the strength of arms of that high-souled warrior, we have been able to come back from our exile in the woods and we have never been vanquished in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य बाहुबलं सर्वे समाश्रित्य महात्मनः।  
@@ -504,6 +578,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If Bhimasena, the son of Pandu, proceedeth hence to Satyaki, both Satyaki and Phalguna will derive real aid.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतो गते भीमसेने सात्वतं प्रति पाण्डवे।  
@@ -523,6 +602,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, I should not feel any anxiety for Satyaki and Phalguna. Both of them are accomplished in weapons, and Vasudeva himself is protecting them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +628,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(For all that, I feel anxious on their account), I should certainly seek to remove my anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवश्यं तु मया कार्यमात्मनः शोकनाशनम्।  
@@ -564,6 +653,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall, therefore, set Bhima to follow in the wake of Satyaki. Having done this, I should regard my arrangements complete for the rescue of Satyaki.' Yudhishthira, the son of Dharma, having settled this in his mind, addressed his charioteer and said, 'Take me to Bhima.' Hearing the command of king Yudhishthira the Just, the charioteer who was versed in horse-lore, took that car decked with gold to where Bhima was.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +717,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arrived at the presence of Bhima, the king, remembering the occasion, became unmanned by grief, and pressed Bhima with diverse solicitations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनमनुप्राप्य प्राप्तकालमचिन्तयत् ॥ २८ ॥  
@@ -648,6 +747,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, overwhelmed with grief, the monarch addressed Bhima.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +779,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And these were the words, O king, that Yudhishthira the son of Kunti then said unto him, 'O Bhima, I do not behold the standard of that Arjuna, who on a single car had vanquished all the gods, the Gandharvas and Asuras!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः सदेवान् सगन्धर्वान् दैत्यांश्चैकरथोऽजयत् ॥ ३० ॥  
@@ -700,6 +809,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Bhimasena, addressing king Yudhishthira the Just who was in that plight, said, 'Never before did I see, or hear thy 'Words afflicted with such cheerlessness. Indeed, formerly, when we were smitten with grief, it was thou who hadst been our comforter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +841,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rise, Rise, O king of kings, say what I am to do for thee. O giver of honours, there is nothing that I cannot do.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरातिदुःखदीर्णानां भवान् गतिरभूद्धि नः ॥ ३२ ॥  
@@ -752,6 +871,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me what your commands are, O foremost one of Kuru's race!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +903,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not set your heart on grief.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीदश्रुपूर्णः कृष्णसर्प इव श्वसन् ॥ ३४ ॥  
@@ -805,6 +934,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto Bhimasena then, the king with a sorrowful face and with eyes bathed in tears, said, sighing the while like a black cobra, 'The blasts of the conch Panchajanya, wrathfully blown by Vasudeva of world-wide renown, are being heard. It seems, from this, that thy brother Dhananjaya lieth today on the field, deprived of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -836,6 +970,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, Arjuna having been slain, Janardana is fighting. That hero of great might, relying on whose prowess the Pandavas are alive, he to whom we always turn in times of fear like the celestials towards their chief of a thousand eyes, that hero hath, in search after the ruler of Sindhus, penetrated into the Bharata host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -879,6 +1018,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know this, O Bhima, viz., that he hath gone, but he hath not yet returned.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढोरस्को महाबाहुर्मत्तद्विरदविक्रमः ।  
@@ -908,6 +1052,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dark in complexion, youthful in years, of curly locks, exceedingly handsome mighty car-warrior, of broad chest and long arms, possessed of the tread of an infuriated elephant, of eyes of the colour of burnished copper and like those a chakra, that brother of thine enhances the fears of foes. Blessed be thou, even this is the cause of my grief, O chastiser of foes! For Arjuna's sake, O thou of mighty arms, as also for the sake of Satwata, my grief increaseth like a blazing fire fed with libations of clarified butter. I do not see his standard.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (मम प्रियहितार्थं च शक्रलोकादिहागतः।  
@@ -933,6 +1082,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this am I stupefied with sorrow. Without doubt, he hath been slain, and Krishna, skilled in battle, is fighting.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -963,6 +1117,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know also that the tiger among men, that mighty car-warrior, Satwata is slain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1010,6 +1169,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहायोनास्य वै कश्चित् तेन विन्दामि कश्मलम्।  
@@ -1034,6 +1198,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Satyaki hath followed in the wake of that other mighty car-warrior, with thy brother. Without seeing Satyaki also, I am stupefied by grief. Therefore, O son of Kunti, go thither, where Dhananjaya is and Satyaki also of mighty energy, if, of course, thou thinkest it thy duty to obey my words, O thou that art acquainted with duty.' Remember that I am thy eldest brother. Thou shouldst think Satyaki to be dearer to thee than Arjuna himself. O son of Pritha, Satyaki hath gone, from desire of doing good to me, in the track of Arjuna, a track that is incapable of being trod by persons of vile souls.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1070,6 +1239,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the two Krishnas and Satyaki also of the Satwata race sound and whole, send me a message, O son of Pandu, by uttering a leonine roar.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "020 अष्टावक्र और उत्तर दिश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Thus commanded, the lady said,--Be it so. She then brought oil (for rubbing the Rishi's body therewith) and a piece of cloth for his wear during the ablutions. Permitted by the ascetic, she rubbed every part of his body with the fragrant oil she had brought for him. Gently was the Rishi rubbed, and when the process of rubbing was over, he proceeded to the room set apart for the performance of ablutions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ सा स्त्री तमुवाच बाढमेवं भवत्विति।  
@@ -53,6 +58,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऋषिक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There he sat upon a new and excellent seat of great splendour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +120,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऋषिक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the Rishi had taken his seat upon it, the old lady began to wash his person with her own soft hands whose touch was exceedingly agreeable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपविष्टश्च यदा तस्मिन् भद्रासने तदा।  
@@ -130,6 +145,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऋषिक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One after another in due order, the lady rendered the most agreeable services to the Rishi in the matter of his ablutions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +178,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऋषिक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Between the lukewarm water with which he was washed, and the soft hands that were employed in washing him, the Rishi of rigid vows failed to understand that the whole night had passed away in the process. Rising from the bath the Rishi became highly surprised.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +218,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऋषिक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He saw the Sun risen above the horizon on the East.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपास्य सहस्रांशुं किं करोमीत्युवाच ताम्।  
@@ -218,6 +248,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऋषिक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He was amazed at this and asked himself,--Was it really so or was it an error of the understanding?--The Rishi then duly worshipped the god of a thousand rays.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +299,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऋषिक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This done, he asked the lady as to what he should do.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथक् चैव तथा सुप्तौ सा स्त्री स च मुनिस्तदा।  
@@ -288,6 +328,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऋषिक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The old lady prepared some food for the Rishi that was as delicious to the taste as Amrita itself. In consequence of the delicious character of that food the Rishi could not take much. In taking that little, however, the day passed away and evening came. The old lady then asked the Rishi to go to bed and sleep. An excellent bed was assigned to the Rishi and another was occupied by herself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +389,13 @@ _भीष्मजी कहते हैं—_ राजन्! इस प्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishi and the old lady occupied different beds at first but when it was midnight, the lady left her own bed for coming to that of the Rishi.' [^g13_13_20_1_n1]
+
+[^g13_13_20_1_n1]: Utsaditah is explained by the commentator to mean chalitah. Here, however, I think it does not mean so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति स्वतन्त्रता स्त्रीणामस्वतन्त्रा हि योषितः।  
@@ -373,6 +425,11 @@ _अष्टावक्र बोले—_ भद्रे! स्त्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Ashtavakra said, 'O blessed lady, my mind turns away from sexual congress with one who is the spouse of another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +486,11 @@ _अष्टावक्रने कहा—_ भद्रे! स्वे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Leave my bed, O good lady.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिरसा प्रणमे विप्र प्रसादं कर्तुमर्हसि।  
@@ -470,6 +532,13 @@ _स्त्री बोली—_ अनघ! विप्रवर! मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Blessed be thou, do thou desist from this of thy own accord.' [^g13_13_20_2_n1]
+
+[^g13_13_20_2_n1]: 'The last words may also mean--'Go to thy own bed and rest by thyself!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दोषो भविता चैव सत्येनैतद् ब्रवीम्यहम्।  
@@ -501,6 +570,11 @@ _स्त्री बोली—_ अनघ! विप्रवर! मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Thus dissuaded by that Brahmana with the aid of his self-restraint, the lady answered him, saying,--I am my own mistress. In accepting me thou wilt incur no sin.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वतन्त्रा त्वं कथं भद्रे ब्रूहि कारणमत्र वै।  
@@ -520,6 +594,23 @@ _अष्टावक्रने कहा—_ भद्रे! तुम स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Ashtavakra said, 'Women can never be their own mistresses. This is the opinion of the Creator himself, viz., that a woman never deserves to be independent.'
+
+"The lady said, 'O learned Brahmana, I am tortured by desire. Mark my devotion to thee. Thou incurrest sin by refusing to accost me lovingly.'
+
+"Ashtavakra said, 'Diverse faults, drag away the man that acts as he likes. As regards myself, I am able to control my inclinations by self-restraint. O good lady, do thou return to thy own bed.'
+
+"The lady said, 'I bow to thee, bending my head. It behoves thee to show me thy grace. O sinless one, I prostrate myself before thee, do thou become my refuge. If indeed, thou seest such sin in congress with one that is not thy spouse, I yield myself unto thee. Do thou, O regenerate one, accept my hand in marriage. Thou wilt incur no sin. I tell thee truly. Know that I am my own mistress. If there by any sin in this, let it be mine alone. My heart is devoted to thee. I am my own mistress. Do thou accept me.'
+
+"Ashtavakra said, 'How is it, O good lady, that thou art thy own mistress. Tell me the reason of this. There is not a single woman in the three worlds that deserves to be regarded as the mistress of her own self. The father protects her while she is a maiden. The husband protects her while she is in youth. Sons protect her when she is aged. Women can never be independent as long as they live!'
+
+"The lady said, 'I have since my maidenhood, adopted the vow of Brahmacharyya. Do not doubt it. I am still a maid. Do thou make me thy wife. O Brahmana, do not kill this devotion of mine to thee.'
+
+"Ashtavakra said, 'As thou art inclined to me, so I am inclined to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +636,11 @@ _अष्टावक्रने कहा—_ भद्रे! तुम स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is this question, however, that should be settled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -576,6 +672,11 @@ _स्त्री बोली—_ विप्रवर! मैं कुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Is it true that by yielding to my inclinations I shall not be regarded as acting in opposition to what the Rishi (Vadanya) wishes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा मम तथा तुभ्यं यथा तुभ्यं तथा मम।  
@@ -600,6 +701,11 @@ _अष्टावक्रने कहा—_ जैसी मेरी द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is very wonderful. Will this lead to what is beneficial? Here is a maiden adorned with excellent ornaments and robes. She is exceedingly beautiful. Why did decrepitude cover her beauty so long?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +738,11 @@ _अष्टावक्रने कहा—_ जैसी मेरी द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At present she looks like a beautiful maiden.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं त्वस्याः परमं रूपं जीर्णमासीत् कथं पुनः।  
@@ -662,6 +773,15 @@ _अष्टावक्रने कहा—_ जैसी मेरी द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is no knowing what form she may take hereafter. I shall never swerve from that restraint which I have over desire and the other passions or from contentment with what I have already got. Such swerving does not seem to be good. I shall keep myself united with truth!' [^g13_13_20_10_n1] [^g13_13_20_10_n2]
+
+[^g13_13_20_10_n1]: The commentator takes the words kimivottaram bhavet to imply what will be better for me? Shall I adhere to Vadanya's daughter or shall I take this girl? I think this is rather far-fetched.
+
+[^g13_13_20_10_n2]: By Sakti is implied kamadidamanasamarthyam and by dhriti purvapraptasya atyagah. The last half of the last line of verse 25 is rendered erroneously by both the vernacular translators. Adhering to the commentator's explanation, they add their own interpretation which is different. This sort of jumble is very peculiar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

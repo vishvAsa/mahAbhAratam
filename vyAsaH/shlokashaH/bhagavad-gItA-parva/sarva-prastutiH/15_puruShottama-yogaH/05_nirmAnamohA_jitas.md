@@ -44,6 +44,11 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 
 15.5 Thus, when they have taken refute in Me, become free from 'perverse notions conerning the self', namely, become free from the delusion in the form of misconceiving the non-self (body) as the self; 'victorious over the evil of attachment', namely, victorious over the evil known as attachment to sense-objects consisting of the Gunas; 'ever devoted to self', namely completely absorbed in the knowledge of the self which is called Adhyatma or knowledge about the self; when they have 'turned away from desires' other than this self-knowledge; when they are liberated from 'dualities called pleasure and pain' - such 'undeluded souls', namely, those who are able to discern the natures of self and non-self, attain to that 'imperishable status'. They attain the self as It is, in the form of infinite knowledge. Conseently for those who seek refuge in Me, all actions become easy of performance till perfection is attained by My grace.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That enduring state, only those enlightened reach, who are rid of love for non-self;—those victors over the evils of attachment;—the soul-absorbed;—the weaned from lusts;—the freed from the 'pairs' of joys and griefs;'—
+</details>
 </details>
 
 </div>
@@ -143,9 +148,27 @@ above. The very State is being elaborated again:
 गच्छन्ति।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 निर्मानेति। निर्मानमोहाः जितसङ्गदोषाः अध्यात्मनित्याः विनिवृत्तकामाः अमूढाः यतयः इति शेषः। सुखदुःखसंज्ञैर्द्वन्द्वै- र्विमुक्ताः सन्तः तदव्ययं पदं गच्छन्ति। मानोऽहंममाभिमानः। मोहोऽज्ञानम्। मूढोऽविवेकी तद्भिन्ना अमूढाः विवेकिनः इत्यर्थः। निर्लेपेन निःशेषेणेत्यर्थः। गृहिणां दारापत्यादिसङ्गस्यावर्जनीयत्वादुक्तम्— यतय इति। अध्यात्ममात्मनि नित्याः आसक्ताः, आत्मन्यासक्तिः नामात्मस्वरूपालोचनासक्तिरित्यभिप्रेत्याह— परमात्मेति। इदं मे स्यादिदं मे स्यादितीच्छाः कामाः। प्रियमिष्टं सुखसंज्ञं सुखे तद्धेतौ च सर्वेषामिच्छाऽस्ति हि। अप्रियमनिष्टं दुःखसंज्ञं दुःखे तद्धेतौ च सर्वेषामकामोऽस्ति हि। आदिपदात् स्तुतिनिन्दादिद्वन्द्वग्रहणम्। यद्यपि शीतोष्णमानावमानादयः सर्वे द्वन्द्वपदार्थाः प्रियाप्रियद्वन्द्वेऽन्तर्भूतास्तथापि तद्विशेषसङ्ग्रहायादि- पदनिर्देशः कृतः इति बोध्यम्। ‘न ह वै स शरीरस्य प्रियाप्रिययोरपहतिरस्ति, अशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः’ इति श्रुतेः अशरीरत्वं प्राप्नुवन्तीत्यर्थः। पद्यते गम्यत इति पदं स्वरूपम् , ब्रह्मेति यावत्॥५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Free from pride and delusion, with the evil of attachment conquered, ever dwelling in the Self, their desires having completely turned away, liberated from the pairs of opposites known as pleasure and pain, the undeluded reach that Goal Eternal.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+निर्मानेति । मानोऽभिमानो देहेन्द्रियादिष्वहमित्यभिनिवेशलक्षणोऽहंकारस्तत्कारणं मोहोऽज्ञानमावृत्तिलक्षणोऽनात्मन्यात्मधीहेतुस्तावभौ मानमोहौ स्वरूपज्ञानेनात्मन्येवात्मभावापत्त्या च ताभ्यां मानमोहाभ्यां निर्गतास्ते निर्मानमोहाः श्रवणादिसमुत्पन्नेनायमहमस्मीति विज्ञानेनात्मन्येवात्मत्वधीव्यवस्थाया चानात्मन्यहंभावशून्या इत्यर्थः । मानमोहयोर्वक्ष्यमाणाविद्याकामादेश्च निःशेषनिवृत्तौ कारणमाह—अध्यात्मनित्या इति । अध्यात्मं आत्मज्ञानं सर्वत्र ब्रह्ममात्रदर्शनलक्षणं तत्रैव नित्या निरता आत्माराम्रा ये ते ह्याध्यात्मनित्याः । सर्वमिदमहं च ब्रह्मैवेति स्वस्मिन्सर्वत्र च ब्रह्मप्रत्ययदाढर्याय निरन्तरं ब्रह्मनिष्ठायामेव परिनिष्ठिता इत्यर्थः । अत एव विनिवृत्तकामाः काम्यन्ते विषया एभिरिति कामाः वासनाः । वासनया खलु विषयान् कामयते ततो वासनानां कामत्वव्यपदेशः । निरन्तरं ब्रह्मनिष्ठयान्तःकरणसकाशाद्विशिष्य निवृत्ताः कामा बाह्यवासना येषां ते विनिवृत्तकामाः । निरन्तरसमाधिनिष्ठानिर्दुग्धाहामादिसर्ववासनाग्रन्थय इत्यर्थः । सर्ववासनानाशस्य फलमाह-जितेति । इन्द्रियाणां मनसश्च विषयैः संसर्गः सङ्गः स एव कामसंकल्पादिदोषहेतुत्वादोष इत्युच्यते । ध्यानश्रवणदर्शनादिभिश्चित्तस्येन्द्रियाणां च सति विषयसंसर्गे कामसंकल्पादयो दोषा जायन्ते । ततो भोक्तृभोगायध्यासस्ततः प्रवृत्तिस्ततः प्रत्यग्दर्शनविच्छित्तिस्ततो, ऽध्यायतो विषयान्पुंसःऽ इत्युक्तानर्थपरम्परापत्तिस्तत्तदभावाय जितो वर्जितः सङ्गदोषो यैस्ते जितसङ्गदोषाः । बहिःप्रावण्यरहिता इत्यर्थः । यतो नित्यमध्यात्मनित्यास्तत एव निर्मानमोहास्तत एव विनिवृत्तकामास्तत एव जितसङ्गदोषास्तत एव सुखदुःखसंज्ञैः सुखमिति दुःखमिति संज्ञा संज्ञानं येभ्यो जायते तानि सुखदुःखसंज्ञानि शीतोष्णप्रियाप्रियशत्रुमित्रादीनि द्वन्द्वानि तैर्द्वन्द्वैः सुखदुःखसंज्ञैर्विमुक्ताः । गुणातीता इत्यर्थः । यत एवंलक्षणा अतएवामूढाः अहंममेदमिति भेदप्रत्ययवन्तो मूढास्तद्विलक्षणास्त्वमूढा निःशेषनिवृत्ताविद्याः ब्राह्मणाः ऽअमौनं च मौनं च निर्विद्याथ ब्राह्मणःऽ इत्युक्तलक्षणा यतयो ब्रह्मविदः । अव्ययं न केनापि व्येति नश्यतीत्यव्ययम् ऽनित्यं विभुं सर्वगतं सुसूक्ष्मं तदव्ययम्ऽ इति श्रुतेः । अव्ययमित्युक्त्या निर्विशेषब्रह्मव्यतिरिक्तानां व्ययः सूचितस्तेन मुमुक्षूणां निर्विशेषमेव परं ब्रह्म ज्ञातव्यं स्मर्तव्यं वक्तव्यमिति ज्ञापितं भवति । यत्सर्ववेदान्तप्रसिद्धं यत्प्राप्य मुक्ता न निवर्तन्ते तदव्ययं शाश्वतं नित्यशुद्धबुद्धमुक्तस्वभावं सच्चिदानन्दैकरसमद्वितीयं पदं परं ब्रह्म गच्छन्ति । उपाधिविच्छित्त्याभासपरिच्छित्तिं परित्यज्य पूर्णत्वं गच्छन्तीत्यर्थः ।  
+ननु ब्रह्मविष्ण्वादिलोकप्राप्तानामिव निर्विशेषब्रह्मभावं प्राप्तानामपि पुनरावृत्तिः किं न स्यादित्याशङ्कायां ऽन स पुनरावर्तते न स पुनरावर्ततेऽ इति दहराद्युपासनं कृतवतः क्रमेण मुक्तिं गच्छतः सगुणोपासकस्यैव पुनरावृत्त्यभावः श्रूयते किमु वक्तव्यमुपाधिविलये साक्षान्निर्विशेषमेव परं ब्रह्म सच्चिदानन्दैकरसं स्वात्मभावेन प्राप्तवतां ब्रह्मविदां पुनरावृत्तिर्नास्तीतीममर्थं बोधयितुमर्धाइश्लोणः सूर्याद्यभास्यत्वं स्वयंज्योतिष्ट्वं तस्यैव निजस्वरूपत्वं च बोधयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+निर्मानेति । मूलाज्ञानारूढा मूढाः कामिनः, तद्विपरीता अमूढाः संन्यासिनः यत्स्वतः परतो वा न व्येतीत्यव्ययं तदेतत् पदं विदेहकैवल्यं गच्छन्ति । मानमोहजुष्टानामामूढत्वं कुत इति तत्राह-निर्मानमोहा इति । अहंकारो मानश्च अतस्मिंस्तद्भावो मिथ्याऽभिनिवेशो मोहश्च, तौ मानमोहौ येभ्यो निर्गतौ ते खल्वमूढपदमर्हन्तीत्यर्थः । दारपुत्रादिसङ्गिनां निर्मानमोहता कथमिति तत्राह-जितसङ्गदोषा इति । यैः एषणात्रयव्युत्थानतः पुत्रादिसङ्गदोषो जितः तेषां निर्मानमोहत्वमुपपद्यत इत्यर्थः । कथमध्यात्मशास्त्रविमुखानां जितसङ्गदोषत्वमिति तत्राह-अध्यात्मनित्या इति । ब्रह्मात्मयाथाऽऽत्म्यमधिकृत्य भवतीत्यध्यात्मं प्रत्यक्परैक्यज्ञानम् , तदेव नित्यत्वसाधनं येषां त एव जितसङ्गदोषाः । तादृशज्ञानं विना दारादिसङ्गस्य दुस्त्यजत्वात् कुतः कामिनामध्यात्मनित्यतेति तत्राह-विनिवृत्तकामा इति । मनोगतनानासंकल्पत्यागतो विनिवृत्तः कामो येभ्यस्तेषामकामिनामध्यात्मनित्यत्वं सिद्धमित्यर्थः । द्वंद्वाभिभूतानामकामित्वं कुत इति तत्राह-विमुक्ता इति । शीतोष्णसुखदुःखप्रियाप्रियादिद्वंद्वैर्विमुक्तत्वात् तेषामकामित्वं निरङ्कुशमित्यर्थः ।  
+एवंविशेषणविशिष्टैः सूरिभिः यत्पदं प्राप्यते तदेव पुनर्विशिनष्टि—
 </details>
 </details>
 
@@ -163,6 +186,11 @@ above. The very State is being elaborated again:
 
 ॥15.5॥ तर्हि ब्रह्मज्ञानसाधनं विश्वविमर्शस्तत्र साधनं च
 तत्प्रतिपत्तिरिति समस्तमुक्तं किमुत्तरेण इत्यत आह -- **साधनान्तरमि**ति।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Those who are free from pride and delusion, who have subdued the evil of attachment (to the objects of sense), who are ever devoted to the knowledge of Paramâtman, who have especially turned away from desires and have got themselves freed from the pairs of opposites known as pleasure and pain and have got over delusion—those go to that unchanging goal.
 </details>
 </details>
 
@@ -264,6 +292,16 @@ the undeluded go to that imperishable status.
 द्वन्द्वैः from the pairs of opposites; विमुक्ताः freed; सुखदुःखसंज्ञैः
 known as pleasure and pain; गच्छन्ति reach; अमूढाः the undeluded; पदम्
 goal; अव्ययम् eternal; तत् That.Commentary Wherever there is pride there is stiff egoism. Absence of discrimination between the Real and the unreal is Moha. Perversion is Moha. Infatuation is Moha. Those who are free from likes and dislikes even when they attain pleasant or unpleasant objects have triumphed over the,evil of attachment. Kartritva Abhimana or the idea I am the doer is Sanga. Likes and dislikes are the Doshas or the evils. Heat and cold; pleasure and pain; honour and dishonour; censure and praise; etc.; are the pairs of opposites. Only those who have destroyed ignorance and who have attained the knowledge of the Self reach the eternal goal.Adhyatmanityah Ever engaged in the contemplation of the nature of Brahman or the Supreme Being.Vinivrittakamah All the desires vanish in toto without leaving any trace or taint behind. They who have reached this stage become Yatis or Sannyasins. In the fire of wisdom all desires are burnt. As the birds fly away from a tree which has caught fire; so do desires go away from him.Tat That (the goal) described above.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Free from pride and delusion, overcoming the evil of attachment, ever devoted to spiritual pursuits, rid of desires and the dual throng named pleasure and pain, the wise go to that immutable goal.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who are free from pride and delusion, who have overcome the evils of attachment, who are constant in (contemplating) the relation of the supreme and individual self, from whom desire has departed, who are free from the pairs (of opposites) called pleasure and pain, go undeluded to that imperishable seat.
 </details>
 </details>
 

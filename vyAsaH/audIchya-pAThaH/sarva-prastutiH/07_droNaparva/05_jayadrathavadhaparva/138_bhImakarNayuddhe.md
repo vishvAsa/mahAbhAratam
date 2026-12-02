@@ -29,6 +29,11 @@ title_full = "138 भीमसेन और कर्णका भयंकर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'O Suta, O Sanjaya, this grievous result that has now overtaken us is, I think, certainly due to my evil policy. I had hitherto thought that what is past.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानपनयः सूत ममैवात्र विशेषतः।  
@@ -54,6 +59,11 @@ _धृतराष्ट्र बोले—_ सूत संजय! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O Sanjaya, what measures should I now adopt? I am now once more calm, O Sanjaya, therefore, tell me how this slaughter of heroes is going on, having my evil policy for its cause.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् गतं तद् गतमिति ममासीन्मनसि स्थितम्।  
@@ -73,6 +83,11 @@ _धृतराष्ट्र बोले—_ सूत संजय! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Indeed, O king, Karna and Bhima, both endued with great prowess, continued in that battle to pour their arrowy showers like two rain-charged clouds. The arrows, winged with gold and whetted on stone and marked with Bhima's name, approaching Karna, penetrated into his body, as if piercing into his very life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +134,11 @@ _संजयने कहा—_ महाराज! जलकी वर्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, Bhima also, in that battle was shrouded with the shafts of Karna in hundreds and thousands, resembling snakes of virulent poison.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमनामाङ्किता बाणाः स्वर्णपुङ्खाः शिलाशिताः।  
@@ -158,6 +178,11 @@ _संजयने कहा—_ महाराज! जलकी वर्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With their arrows, O king, failing on all sides, an agitation was produced among the troops resembling that of the very ocean.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +229,11 @@ _संजयने कहा—_ महाराज! जलकी वर्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many were the combatants, O chastiser of foes, in thy host that were deprived of life by arrows, resembling snakes of virulent poison shot from Bhima's bow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वारणैः पतितै राजन् वाजिभिश्च नरैः सह।  
@@ -224,6 +254,11 @@ _संजयने कहा—_ महाराज! जलकी वर्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Strewn with fallen elephants and steeds mixed with the bodies of men, the field of battle looked like one covered with trees broken by a tempest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वध्यमानाः समरे भीमचापच्युतैः शरैः।  
@@ -243,6 +278,11 @@ _संजयने कहा—_ महाराज! जलकी वर्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slaughtered in battle with the arrows from Bhima's bow, thy warriors fled away, 'saying, What is this?' Indeed, that host of the Sindhus, the Sauviras, and the Kauravas, afflicted with the impetuous shafts of both Karna and Bhima, was removed to a great distance. The remnant of those brave soldiers, with their steeds and elephants killed, leaving the vicinity of both Karna and Bhima, fled away in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +329,11 @@ _संजयने कहा—_ महाराज! जलकी वर्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(And they cried out), 'Verily, for the sake of the Parthas, the gods are stupefying us, since those arrows shot by both Bhima and Karna are slaying our forces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं पार्थार्थमेवास्मान् मोहयन्ति दिवौकसः।  
@@ -328,6 +373,11 @@ _संजयने कहा—_ महाराज! जलकी वर्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying those words, these troops of thine afflicted with fear avoiding the range of (Karna's and Bhima's) arrows, stood at a distance for witnessing that combat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +432,13 @@ _संजयने कहा—_ महाराज! जलकी वर्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, on the field of battle there began to flow a terrible river enhancing the joy of the heroes and the fears of the timid. And it was caused by the blood of elephants and steeds and men. And covered with the lifeless forms of men and elephants and steeds, with flagstaffs and the bottoms of cars, with the adornments of cars and elephants and steeds with broken cars and wheels and Akshas and Kuveras, with loud-twanged bows decked with gold, and gold-winged arrows and shafts in thousands, shot by Karna and Bhima, resembling snakes just freed from their sloughs, with countless lances and spears and scimitars and battleaxes, with maces and clubs and axes, all adorned with gold, with standards of diverse shapes, and darts and spiked clubs, and with beautiful Sataghnis, the earth, O Bharata, looked resplendent. And strewn all over with earrings and necklaces of gold and bracelets loosened (from wrists), and rings, and precious gems worn on diadems and crowns, and head-gears, and golden ornaments of diverse kinds, O sire, and coats of mail, and leathern fences, and elephants' ropes, and umbrellas displaced (from their places)
+
+and Yak-tails, and fans with the pierced bodies of elephants and steeds and men, with blood-dyed arrows, and with diverse other objects, lying about and loosened from their places, the field of battle looked resplendent like the firmament bespangled with stars. Beholding the wonderful, inconceivable, and superhuman feats of those two warriors, the Charanas and the Siddhas were exceedingly amazed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सानुकर्षपताकैश्च द्विपाश्वरथभूषणैः ।  
@@ -427,6 +484,11 @@ _संजयने कहा—_ महाराज! जलकी वर्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As a blazing conflagration, having the wind for its ally, courses through an (extended) heap of dry grass, even so, Adhiratha's son, engaged with Bhima, coursed fiercely in that battle. Both of them felled countless standards and cars and slew steeds and men and elephants, like a pair of elephants crushing a forest of reeds while engaged in battle with other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कनकाङ्गदहारैश्च कुण्डलैर्मुकुटैस्तथा ॥ २१ ॥  
@@ -464,6 +526,15 @@ _संजयने कहा—_ महाराज! जलकी वर्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy host looked like a mass of clouds, O king, of men, and great was the carnage caused in that battle by Karna and Bhima.'" [^g7_7_137_3_n1] [^g7_7_137_3_n2]
+
+[^g7_7_137_3_n1]: The sense seems to be that Karna and Bhima were like fire and wind.
+
+[^g7_7_137_3_n2]: Verse 28 is a triplet. The second line is obscure. It seems that a line has been omitted.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -57,6 +57,11 @@ are merely particular states of an existent entity. Now thread etc., do really e
 (finally) powder. Here, what is called annihilation is the attainment of a succeeding stage by an entity which existed previously in a preceding stage. And this annihilation itself is called birth in that stage. Thus,
 the seence called birth and annihilation being inevitable for an evolving entity, it is not worthy of you to grieve. Now Sri Krsna says that not even the slightest grief arising from seeing an entity passing from a previous existing stage to an opposite stage, is justifiable in regard to human beings etc.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'To what is born death is certain; and birth is as certain to what dies. Hence, a matter which cannot be averted, thou shouldst not deplore.'
+</details>
 </details>
 
 </div>
@@ -205,6 +210,7 @@ tvam, you; na arhasi, ought not; socitum, to grieve.
 स्पष्टमन्यम्। भाष्यमप्यस्मिन्पक्षे योजनीयम्।
 </details>
 
+
 <details><summary>रामरायः - २७</summary>
 
 जातस्येति। जनिक्रियाश्रयस्येत्यर्थः। लब्धजन्मन इति। जन्मना लब्धसत्ताकस्येति यावत्। अव्यभिचारीति। यो यो जातः स स मृत इति व्याप्तेः क्वापि नास्ति व्यभिचार इत्यर्थः। न च विभीषणहनूमन्मार्कण्डेयादिषु व्यभिचार इति वाच्यम् , प्रलये तेषामपि नाशश्रवणात्। स्वाभाविकः स्वभावसिद्धो धर्मः, यथा अग्नेरौष्ण्यं, जलस्य शैत्यं च, तद्वदिति भावः। 
@@ -225,6 +231,22 @@ tvam, you; na arhasi, ought not; socitum, to grieve.
 
 [[९३]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+To that which is born, death is indeed certain; and to that which is dead, birth is certain. Wherefore, about the unavoidable thing, thou oughtst not to grieve.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+जातस्येति । हि यस्मात्कारणाज्जातस्य जन्मवतो मृत्युर्मरणं ध्रुवोऽनपायी । तथा मृतस्य च जन्म पुनर्जन्मं ध्रुवं नियतं एवं जन्ममरणयोर्मरणजन्मनोश्चाहोरात्रयोरिवाव्यभिचार्यं नियमोऽपरिहार्यस्तस्मादपरिहार्ये ब्रह्मणापि परिहर्तुमशक्येऽर्थे अयं देवदत्तो मदीयो म्रियत इति त्वं शोचितुं नार्हसीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+जातस्येति । हि यस्मादारब्धकर्मणा जातस्य जन्तोः मृत्युर्ध्रुवः प्रारब्धक्षयात् । मृतस्य च पुनः संचितकर्मोद्भूतालब्धकर्मतो जन्म ध्रुवम् । जन्मवतो नाशो नाशवतो जन्मेत्येवमवश्यंभाविनौ जन्मनाशौ भवतः । तस्मादपरिहार्ये ऽर्थे न त्वं विवेकी शोचितुमर्हसि ।  
+देहादेरदृष्टदृष्टनष्टत्वस्वभावं पर्यालोच्यापि शोको न कार्य इत्याह—
+</details>
 </details>
 
 </div>
@@ -243,6 +265,13 @@ tvam, you; na arhasi, ought not; socitum, to grieve.
 **कुत** इति। शङ्कामनूद्य तथापि न शोचितुमर्हसीत्युक्तम् तत्र को
 हेतुरित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+For, certain is death for the born, and certain is birth for the dead, therefore in matters inevitable thou shouldst not grieve.
+
+Further, if thou knowest that he is invariably born and he is invariably dead, &c.
+</details>
 </details>
 
 </div>
@@ -259,6 +288,12 @@ tvam, you; na arhasi, ought not; socitum, to grieve.
 <details><summary>शङ्करनारायणः</summary>
 
 2.27 Jatasya etc. Destruction comes after birth, and after the destruction comes birth. Thus, this series of birth-and-death is like a circle. Hence to what extent is this to be lamented for ; Furthermore-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च ।  
+तस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि ॥ २८ ॥
 </details>
 </details>
 
@@ -335,6 +370,16 @@ unavoidable.
 2.27 जातस्य of the born; हि for; ध्रुवः certain; मृत्युः death; ध्रुवम्
 certain; जन्म birth; मृतस्य of the dead; च and; तस्मात् therefore;
 अपरिहार्ये inevritable; अर्थे in matter; न not; त्वम् thou; शोचितुम् to grieve; अर्हसि (thou) oughtest.Commentary Birth is sure to happen to that which is dead death is sure to happen to what which is born. Birth and death are certainly unavoidable. Therefore; you should not grieve over an inevitable matter.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+For to one who is born, death is certain, and to one who dies, rebirth is certain. Therefore over this inevitable fact you ought not to grieve.
+</details>
+
+<details><summary>Telang</summary>
+
+For to one that is born, death is certain; and to one that dies, birth is certain. Therefore about (this) unavoidable thing, you ought not to grieve.
 </details>
 </details>
 

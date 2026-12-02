@@ -29,6 +29,11 @@ title_full = "138 शत्रुओंसे घिरे हुए राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Thou hast, O bull of Bharata's race, said that that intelligence which provides against the future, as well as that which can meet present emergencies, is everywhere superior, while procrastination brings about destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वत्र बुद्धिः कथिता श्रेष्ठा ते भरतर्षभ।  
@@ -55,6 +60,11 @@ _युधिष्ठिर बोले—_ भरतश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire, O grandsire, to hear of that superior intelligence aided by which a king, conversant with the scriptures and well versed with morality and profit, may not be stupefied even when surrounded by many foes. I ask thee this, O chief of Kuru's race!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +108,11 @@ _युधिष्ठिर बोले—_ भरतश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee to discourse to me on I his. I desire to hear everything, comfortable to what has been laid down in the scriptures, about the manner in which a king should conduct himself when he is assailed by many foes. When a king falls into distress, a large number of foes, provoked by his past acts, range themselves against him and seek to vanquish him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषमस्थं हि राजानं शत्रवः परिपन्थिनः।  
@@ -123,6 +138,11 @@ _युधिष्ठिर बोले—_ भरतश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How may, a king, weak and alone, succeed in holding up his head when he is challenged on all sides by many powerful kings leagued together? How does a king at such times make friends and foes?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वत्र प्रार्थ्यमानेन दुर्बलेन महाबलैः।  
@@ -147,6 +167,11 @@ _युधिष्ठिर बोले—_ भरतश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How should he, O bull of Bharata's race, behave at such a time towards both friends and foes?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +219,11 @@ _युधिष्ठिर बोले—_ भरतश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When those that have indications of friends really become his foes, what should the king then do if he is to obtain happiness? With whom should he make war and with whom should he make peace? Even if he be strong, how should he behave in the midst of foes? O scorcher of foes, this I regard to be the highest of all questions connected with the discharge of kingly duties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विग्रहं केन वा कुर्यात् संधिं वा केन योजयेत्।  
@@ -220,6 +250,11 @@ _युधिष्ठिर बोले—_ भरतश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There are few men for listening to the answer of this question and none to answer it save Santanu's son, Bhishma, firmly wedded to truth and having all his senses under control. O thou that art highly blessed reflect upon it and discourse to me on it!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +283,13 @@ _युधिष्ठिर बोले—_ भरतश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'O Yudhishthira, this question is certainly worthy of thee. Its answer is fraught with great happiness. Listen to me, O son, as I declare to thee, O Bharata, all the duties generally known that should be practised in seasons of distress. A foe becomes a friend and a friend also becomes a foe. The course of human actions, through the combination of circumstances, becomes very uncertain. As regards, therefore, what should be done and what should not, it is necessary that paying heed to the requirements of time and place, one should either trust one's foes or make war. One should, even exerting, one's self to one's best, make friends with men of intelligence and knowledge that desire one's welfare. One should make peace with even one's foes, when, O Bharata, one's life cannot otherwise be saved. That foolish man who never makes peace with foes, never succeeds in winning any gain or acquiring any of those fruits for which others endeavour. He again who makes peace with foes and quarrels with even friends after a full consideration of circumstances, succeeds in obtaining great fruits. In this connection is cited the old story of the discourse between a cat and a mouse at the foot of a banian.'
+
+"Bhishma continued, 'There was a large banian in the midst of an extensive forest. Covered with many kinds of creepers, it was the resort of diverse kinds of birds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वद्‌युक्तोऽयमनुप्रश्नो युधिष्ठिर सुखोदयः ।  
@@ -267,6 +309,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It had a large trunk from which numerous branches extended in all directions. Delightful to look at, the shade it afforded was very refreshing. It stood in the midst of the forest, and animals of diverse species lived on it. A mouse of great wisdom, named Palita, lived at the foot of that tree, having made a hole there with a hundred outlets. On the branches of the tree there lived a cat, of the name of Lomasa, in great happiness, daily devouring a large number of birds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +400,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some time after, a Chandala came into the forest and built a hut for himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वमित्रेण संदध्यान्मित्रेण च विरुद्ध्यते।  
@@ -372,6 +424,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Every evening after sunset he spread his traps. Indeed, spreading his nets made of leathern strings he went back to his hut, and happily passing the night in sleep, returned to the spot at the dawn of day. Diverse kinds of animals fell into his traps every night.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +481,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it so happened that one day the cat, in a moment of heedlessness, was caught in the snare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्कन्धवान् मेघसङ्काशः शीतच्छायो मनोरमः।  
@@ -444,6 +506,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of great wisdom, when his foe the cat who was at all times an enemy of the mouse species was thus caught in the net, the mouse Palita came out of his hole and began to rove about fearlessly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य मूलं समाश्रित्य कृत्वा शतमुखं बिलम्।  
@@ -463,6 +530,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While trustfully roving through the forest in search of food, the mouse after a little while saw the meat (that the Chandala had spread there as lure). Getting upon the trap, the little animal began to eat the flesh.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +557,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Laughing mentally, he even got upon his enemy entangled helplessly in the net.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +597,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Intent on eating the flesh, he did not mark his own danger, for as he suddenly cast his eyes he saw a terrible foe of his arrived at that spot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +655,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That foe was none else than a restless mongoose of coppery eyes, of the name of Harita. Living in underground holes, its body resembled the flower of a reed. Allured to that spot by the scent of the mouse, the animal came there with great speed for devouring his prey.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनानुचरता तस्मिन् वने विश्वस्तचारिणा।  
@@ -598,6 +685,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he stood on his haunches, with head upraised, licking the corners of his mouth with his tongue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -649,6 +741,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mouse beheld at the same time another foe living in the trees, then sitting on the branch of the banian.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलं हरिणं नाम चपलं ताम्रलोचनम्।  
@@ -669,6 +766,13 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was a night-prowling owl of the name of Chandraka of sharp beaks. Having become an object of sight with both the mongoose and the owl, the mouse, in great alarm, began to think in this strain: 'At such a season of great danger, when death itself is staring me in the face, when there is fear on every side, how should one act that wishes for one's good? Encompassed on all sides by danger, seeing fear in every direction, the mouse, filled with alarm for his safety, made a high resolution. Warding off even innumerable dangers by hundreds of means, one should always save one's life. Danger, at the present moment, encompasses me on every side. If I were to descend from this trap on the ground, without adequate precautions, the mongoose will surely seize and devour me.
+
+If I remain on this trap, the owl will surely seize me. If, again, that cat succeeds in disentangling himself from the net, he also is certain to devour me. It is not proper, however, that a person of our intelligence should lose his wits. I shall, therefore, strive my best to save my life, aided by proper means and intelligence. A person possessed of intelligence and wisdom and conversant with the science of policy never sinks, however great and terrible the danger that threatens him. At present, however, I do not behold any other refuge than this cat. He is an enemy. But he is in distress. The service that I can do him is very great. Sought to be made a prey by three foes, how should I now act for saving my life? I should now seek the protection of one of those foes, viz., the cat. Taking the aid of the science of policy, let me counsel the cat for his good, so that I may, with my intelligence, escape from all the three. The cat is my great foe, but the distress into which he has fallen is very great. Let me try whether I can succeed in making this foolish creature understand his own interests.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +827,13 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having fallen into such distress, he may make peace with me. A person when afflicted by a stronger one should make peace with even an enemy. Professors of the science of policy say that even this should be the conduct of one who having fallen into distress seeks the safety of his life. It is better to have a learned person for an enemy than a fool for a friend.
+
+As regards myself, my life now rests entirely in the hands of my enemy the cat. I shall now address the cat on the subject of his own liberation. Perhaps, at this moment, it would not be wrong to take the cat for an intelligent and learned foe.' Even thus did that mouse, surrounded by foes, pursue his reflections. Having reflected in this strain, the mouse, conversant with the science of Profit and well acquainted with occasions when war should be declared and peace made, gently addressed the cat, saying, 'I address thee in friendship, O cat! Art thou alive? I wish thee to live! I desire the good of us both.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपद्यस्यां सुकष्टायां मरणे प्रत्युपस्थिते ॥ ३४ ॥  
@@ -774,6 +885,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O amiable one, thou hast no cause for fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -837,6 +953,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shalt live in happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वेवास्मद्विधः प्राज्ञः सम्मोहं गन्तुमर्हति ॥ ३८ ॥  
@@ -890,6 +1011,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall rescue thee, if, indeed, thou dost not slay me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वन्यामिह मार्जाराद् गतिं पश्यामि साम्प्रतम्।  
@@ -936,6 +1062,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is an excellent expedient in this case, which suggests itself to me, and by which you may obtain your escape and I may obtain great benefit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीतिशास्त्रं समाश्रित्य हितमस्योपवर्णये ।  
@@ -976,6 +1107,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By reflecting earnestly I have hit upon that expedient for thy sake and for my sake, for it will benefit both of us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1029,6 +1165,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There are the mongoose and the owl, both waiting with evil intent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1086,6 +1227,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Only so long, O cat, as they do not attack me, is my life safe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौहृदेनाभिभाषे त्वां कच्चिन्मार्जार जीवसि।  
@@ -1106,6 +1252,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There that wretched owl with restless glances and horrid cries is eyeing me from the branch of that tree.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते सौम्य भयं कार्यं जीविष्यसि यथासुखम्।  
@@ -1125,6 +1276,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am exceedingly frightened by it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1192,6 +1348,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Friendship, as regards the good, is seven-paced.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कूजंश्चपलनेत्रोऽयं कौशिको मां निरीक्षते।  
@@ -1231,6 +1392,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of wisdom as thou art, thou art my friend.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1292,6 +1458,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I, shall act towards thee as a friend.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् विवर्धतां प्रीतिर्नित्यं संगतमस्तु नौ।  
@@ -1331,6 +1502,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou needst have no fear now.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1372,6 +1548,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without my help, O cat, thou wilt not succeed in tearing the net.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु पलितस्तमर्थमुभयोर्हितम् ।  
@@ -1412,6 +1593,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I, however, shall cut the net for serving thee, if thou abstain from killing me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिमान् वाक्यसम्पन्नस्तद्वाक्यमनुवर्णयन् ।  
@@ -1431,6 +1617,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast lived on this tree and I have lived at its foot. Both of us have dwelt here for many long years. All this is known to thee. He upon whom nobody places his trust, and he who never trusts another, are never applauded by the wise. Both of them are unhappy. For this reason, let our love for each other increase, and let there be union amongst us two. Men of wisdom never applaud the endeavour to do an act when its opportunity has passed away. Know that this is the proper time for such an understanding amongst us. I wish that thou shouldst live, and thou also wishest that I should live. A man crosses a deep and large river by a piece of wood. It is seen that the man takes the piece of wood to the other side, and the piece of wood also takes the man to the other side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1471,6 +1662,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like this, our compact, also will bring happiness to both of us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1518,6 +1714,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will rescue thee, and thou also wilt rescue me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यस्तमानोऽस्मि भक्तोऽस्मि शिष्यस्त्वद्धितकृत् तथा।  
@@ -1537,6 +1738,13 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words that were beneficial to both of them, that were fraught with reason and on that account highly acceptable, the mouse Palita waited in expectation of an answer.
+
+"'Hearing these well-chosen words, fraught with reason and highly acceptable, that the mouse said, the mouse's foe possessed of judgment and forethought, viz., the cat spoke in reply. Endued with great intelligence, and possessed of eloquence, the cat, reflecting upon his own state, praised the Words of the speaker and honoured him by gentle words in return. Possessed of sharp foreteeth and having eyes that resembled the stones called lapis lazuli, the cat called Lomasa, gentle eyeing the mouse, answered as follows: I am delighted with thee, O amiable one! Blessed be thou that wishest me to live!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1558,6 +1766,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do that, without hesitation, which thou thinkest to be of beneficial consequences.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदारं यद् भवानाह नैतच्चित्रं भवद्विधे।  
@@ -1577,6 +1790,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am certainly in great distress. Thou art, if possible, in greater distress still. Let there be a compact between us without delay. I will do that which is opportune and necessary for the accomplishment of our business, O Puissant one! If thou rescuest me, the service will go for nothing I place myself in thy hands. I am devoted to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1598,6 +1816,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall wait upon and serve thee like a disciple.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूकाच्चैव मां रक्ष क्षुद्रः प्रार्थयते हि माम्।  
@@ -1617,6 +1840,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I seek thy protection and shall always obey thy behests,' Thus addressed, the mouse Palita, addressing in return the cat who was completely under his control, said these words of grave import and high wisdom: 'Thou hast spoken most magnanimously. It could scarcely be unexpected from one like thee. Listen to me as I disclose the expedient I have hit upon for benefiting both of us. I will crouch myself beneath thy body. I am exceedingly frightened at the mongoose. Do thou save me. Kill me not. I am competent to rescue thee. Protect me also from the owl, for that wretch too wishes to seize me for his prey. I shall cut the noose that entangles thee. I swear by Truth, O friend!' Hearing these judicious words fraught with reason, Lomasa, filled with delight, cast his eyes upon Palita and applauded him with exclamations of welcome.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1638,6 +1866,13 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having applauded Palita, the cat, disposed to friendliness, reflected for a moment, and gladly said without losing any time, 'Come quickly to me! Blessed be thou, thou art, indeed, a friend dear to me as life. O thou of great I wisdom, through thy grace I have almost got back my life. Whatever it is in my power to do for thee now, tell me and I shall do it. Let there be peace between us, O friend! Liberated from this danger, I shall, with all my friends and relatives, do all that may be agreeable and beneficial to thee. O amiable one, freed from this distress, I shall certainly seek to gladden thee, and worship and honour thee on every occasion in return for thy services. A person by doing even abundant services in return never becomes equal to the person that did him good in the first instance. The former does those services for the sake of services received. The latter, however, should be held to have acted without any such motive.'
+
+"Bhishma continued, 'The mouse, having thus made the cat understand his own interests, trustfully crouched beneath his enemy's body. Possessed of learning, and thus assured by the cat, the mouse trustfully laid himself thus under the breast of the cat as if it were the lap of his father or mother. Beholding him thus ensconced within the body of the cat, the mongoose and the owl both became hopeless of seizing their prey. Indeed, seeing that close intimacy between the mouse and the cat, both Harita and Chandraka became alarmed and filled with wonder. Both of them had strength and intelligence. Clever in seizing their prey, though near, the mongoose and the owl felt unable to wean the mouse and the cat from that compact. Indeed, beholding the cat and the mouse make that covenant for accomplishing their mutual ends, the mongoose and the owl both left that spot and went away to their respective abodes. After this, the mouse Palita, conversant with the requirements of time and place, began, as he lay under the body of the cat, to cut strings of the noose slowly, waiting for the proper time to finish his work.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं सम्पूज्याथ पलितं मार्जारः सौहृदे स्थितः।  
@@ -1658,6 +1893,13 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Distressed by the strings that entangled him, the cat became impatient upon seeing the mouse slowly cutting away the noose. Beholding the mouse employed so slowly in the work, the cat wishing to expedite him in the task, said: 'How is it, O amiable one, that thou dost not proceed with haste in thy work? Dost thou disregard me now, having thyself succeeded in thy object?
+
+O slayer of foes, do thou cut these strings quickly. The hunter will soon come here.' Thus addressed by the cat who had become impatient, the mouse possessed of intelligence said these beneficial words fraught with his own good unto the cat who did not seem to possess much wisdom: 'Wait in silence, O amiable one! Expedition is not necessary. Drive all thy fears. We know the requirements of time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीघ्रमागच्छ भद्रं ते त्वं मे प्राणसमः सखा।  
@@ -1677,6 +1919,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We are not wasting time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1773,6 +2020,11 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When an act is begun at an improper time, it never becomes profitable when accomplished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्राहयित्वा तु तं स्वार्थं मार्जारं मूषिकस्तथा।  
@@ -1826,6 +2078,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That act, on the other hand, which is begun at the proper time, always produces splendid fruits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लीनं तु तस्य गात्रेषु मार्जारस्य च मूषिकम्।  
@@ -1845,6 +2102,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou be freed at an improper time, I shall have to stand in great fear of thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1892,6 +2154,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, do thou wait for the proper time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्यार्थं कृतसंधी तौ दृष्ट्‌वा मार्जारमूषिकौ।  
@@ -1933,6 +2200,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not be impatient, O friend!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1976,6 +2248,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I shall see the hunter approach towards this spot armed with weapons, I shall cut the strings at that moment of fear to both of us. Freed then, thou wilt ascend the tree.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तस्त्वरता तेन मतिमान् पलितोऽब्रवीत्।  
@@ -2016,6 +2293,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At that time thou wilt not think of anything else save the safety of thy life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकाले कृत्यमारब्धं कर्तुर्नार्थाय कल्पते।  
@@ -2035,6 +2317,15 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when thou, O Lomasa, wilt fly away in fear, I shall enter my hole and thou wilt get upon the tree.' Thus addressed by the mouse in words that were beneficial to him, the cat, possessed of intelligence and eloquence, and impatient of saving his life, replied unto the mouse in the following words.
+
+Indeed, the cat, who had quickly and properly done his own part of the covenant, addressing the mouse who was not expeditious in discharging his part, said, 'I rescued thee from a great danger with considerable promptness. Alas! honest persons never do the business of their friends in this way. Filled with delight while doing it, they do it otherwise. Thou shouldst do what is for my good with greater expedition. O thou of great wisdom, do thou exert a little so that good may be done to both of us. If, on the other hand, remembering our former hostility thou art only suffering the time to slip away, know, O wicked wight, that the consequence of this act of thine will surely be to lessen the duration of thy own life! If I have ever, before this, unconsciously done thee any wrong, thou shouldst not bear it in remembrance. I beg thy forgiveness. Be gratified with me.' After the cat had said these words, the mouse, possessed of intelligence and wisdom and knowledge of the scriptures, said these excellent words unto him: 'I have, O cat, heard what thou hast said in furtherance of thy own object. Listen, however, to me as I tell thee what is consistent with my own objects. That friendship in which there is fear and which cannot be kept up without fear, should be maintained with great caution like the hand (of the snake-charmer) from the snake's fangs.
+
+The person that does not protect himself after having made a covenant with a stronger individual, finds that covenant to be productive of injury instead of benefit. Nobody is anybody's friend; nobody is anybody's well-wisher; persons become friends or foes only from motives of interest. Interest enlists interest even as tame elephants catch wild individuals of their species. After, again, an act has been accomplished, the doer is scarcely regarded. For this reason, all acts should be so done that something may remain to be done. When I shall set thee free, thou wilt, afflicted by the fear of the hunter, fly away for thy life without ever thinking of seizing me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2076,6 +2367,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, all the strings of this net have been cut by me. Only one remains to be cut.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् काले प्रमुक्तस्त्वं तरुमेवाधिरोक्ष्यसे।  
@@ -2095,6 +2391,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will cut that also with haste. Be comforted, O Lomasa!' While the mouse and the cat were thus talking with each other, both in serious danger, the night gradually wore away. A great fear, however, penetrated the heart of the cat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2280,6 +2581,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When at last morning came, the Chandala, whose name was Parigha, appeared on the scene.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं मे तव मार्जार स्वमर्थं परिगृह्णतः।  
@@ -2452,6 +2758,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His visage was frightful. His hair was black and tawny. His hips were very, large and his aspect was very fierce.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः संवदतोरेवं तथैवापन्नयोर्द्वयोः ॥ ११४ ॥  
@@ -2479,6 +2790,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of a large mouth that extended from car to car, and exceedingly filthy, his ears were very long.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2536,6 +2852,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Armed with weapons and accompanied by a pack of dogs, the grim-looking man appeared on the scene.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तावपि संत्रस्तौ तं दृष्ट्‌वा घोरसंकुलम् ॥ ११८ ॥  
@@ -2588,6 +2909,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the individual who resembled a messenger of Yama, the cat became filled with fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्यार्थे कृतसंधानौ दृष्ट्‌वा मार्जारमूषिकौ ॥ १२० ॥  
@@ -2615,6 +2941,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Penetrated with fright, he addressed Palita and said, 'What shalt thou do now?' The mouse very quickly cut the remaining string that held fast the cat. Freed from the noose, the cat ran with speed and got upon the banian. Palita also, freed from that situation of danger and from the presence of a terrible foe, quickly fled and entered his hole. Lomasa meanwhile had climbed the high tree. The hunter, seeing everything, took tip his net. His hopes frustrated, he also quickly left that spot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2647,6 +2978,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O bull of Bharata's race, the Chandala returned to his abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उन्माथमप्यथादाय चाण्डालो वीक्ष्य सर्वशः ॥ १२३ ॥  
@@ -2675,6 +3011,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Liberated from that great peril, and having obtained back his life which is so very valuable, the cat from the branches of that tree addressed the mouse Palita then staying within the hole, and said, 'Without having conversed with me, thou hast suddenly run away. I hope thou dost not suspect me of any evil intent. I am certainly grateful and thou hast done me a great service. Having inspired me with trustfulness and having given me my life, why dost thou not approach me at a time when friends should enjoy the sweetness of friendship? Having made friends, he that forgets them afterwards, is regarded a wicked person and never succeeds in obtaining friends at times of danger and need. I have been, O friend, honoured and served by thee to the best of thy power. It behoveth thee to enjoy the company of my poor self who has become thy friend.
+
+Like disciples worshipping their preceptor, all the friends I have, all my relatives and kinsmen, will honour and worship thee. I myself too shall worship thee with all thy friends and kinsmen. What grateful person is there that will not worship the giver of his life?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2716,6 +3059,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Be thou the lord of both my body and home.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गत्वा च मम विश्वासं दत्त्वा च मम जीवितम्।  
@@ -2755,6 +3103,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Be thou the disposer of all my wealth and possessions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2796,6 +3149,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Be thou my honoured counsellor and do thou rule me like a father.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं च पूजयिष्ये त्वां समित्रगणबान्धवम्।  
@@ -2836,6 +3194,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I swear by my life that thou hast no fear from us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमात्यो मे भव प्राज्ञ पितेवेह प्रशाधि माम्।  
@@ -2856,6 +3219,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In intelligence thou art Usanas himself. By the power of thy understanding thou hast conquered us. Possessed of the strength of policy, thou hast given us our life.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्ध्या त्वमुशना साक्षाद् बलेनाधिकृता वयम्।  
@@ -2875,6 +3243,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Addressed in such soothing words by the cat, the mouse, conversant with all that is productive of the highest good, replied in these sweet words that were beneficial to himself: 'I have heard, O Lomasa, all that thou hast said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2936,6 +3309,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen now as I say what appears to me. Friends should be well examined. Foes also should be well studied. In this world, a task like this is regarded by even the learned as a difficult one depending upon acute intelligence. Friends assume the guise of foes, and foes assume the guise of friends. When compacts of friendship are formed, it is difficult for the parties to understand whether the other parties are really moved by lust and wrath. There is no such thing as a foe. There is no such thing in existence as a friend. It is force of circumstances that creates friends and foes.
+
+He who regards his own interests ensured as long as another person lives and thinks them endangered when that other person will cease to live, takes that other person for a friend and considers him so as long as those interests of his are not clashed against. There is no condition that deserves permanently the name either of friendship or hostility. Both friends and foes arise from considerations of interest and gain. Friendship becomes changed into enmity in the course of time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रुरूपा हि सुहृदो मित्ररूपाश्च शत्रवः।  
@@ -2955,6 +3335,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A foe also becomes a friend.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3002,6 +3387,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Self-interest is very powerful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति मैत्री स्थिरा नाम न च ध्रुवमसौहृदम्।  
@@ -3028,6 +3418,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who reposes blind trust on friends and always behaves with mistrust towards foes without paying any regard to considerations of policy, finds his life to be unsafe. He who, disregarding all considerations of policy, sets his heart upon an affectionate union with either friends or foes, comes to be regarded as a person whose understanding has been unhinged. One should not repose trust upon a person undeserving of trust, nor should one trust too much a person deserving of trust. The danger that arises from blind reposing of confidence is such that it cuts the very roots (of the person that reposes such confidence). The father, the mother, the son, the maternal uncle, the sister's son, other relatives and kinsmen, are all guided by considerations of interest and profit. Father and mother may be seen to discard the dear son if fallen. People take care of their own selves. Behold the efficacy of self-interest.
+
+O thou that art possessed of great wisdom, his escape is very difficult who immediately after he is freed from danger seeks the means of his enemy's happiness. Thou camest down from the tree-top to this very spot. Thou couldst not, from levity of understanding, ascertain that a net had been spread here. A person, possessed of levity of understanding, fails to protect his own self. How can he protect others? Such a person, without doubt, ruins all his acts. Thou tellest me in sweet words that I am very dear to thee. Hear me, however, O friend, the reasons that exist on my side. One becomes dear from an adequate cause. One becomes a foe from an adequate cause. This whole world of creatures is moved by the desire of gain (in some form or other). One never becomes dear to another (without cause). The friendship between two uterine brothers, the love between husband and wife, depends upon interest. I do not know any kind of affection between any persons that does not rest upon some motive of self-interest. If, as is sometimes seen, uterine brothers or husband and wife having quarrelled reunite together from a natural affection, such a thing is not to be seen in persons unconnected with one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रं च शत्रुतामेति कस्मिंश्चित् कालपर्यये।  
@@ -3048,6 +3445,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One becomes dear for one's liberality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3102,6 +3504,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Another becomes dear for his sweet words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थयुक्त्या हि जायन्ते पिता माता सुतस्तथा ॥ १४५ ॥  
@@ -3127,6 +3534,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A third becomes so in consequence of his religious acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3180,6 +3592,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Generally, a person becomes dear for the purpose he serves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् निलय एव त्वं न्यग्रोधादवतारितः ॥ १४८ ॥  
@@ -3232,6 +3649,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The affection between us arose from a sufficient cause.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3290,6 +3712,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That cause exists no longer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यपि भ्रातरः क्रुद्धा भार्या वा कारणान्तरे ॥ १५३ ॥  
@@ -3315,6 +3742,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the other hand, from adequate reason, that affection between us has come to an end. What is that reason, I ask, for which I have become so dear to thee, besides thy desire of making me thy prey? Thou shouldst know that I am not forgetful of this. Time spoils reasons. Thou seekest thy own interests. Others, however, Possessed of wisdom, understand their own interests. The world rests upon the example of the wise. Thou shouldst not address such words to a person possessed of learning and competent to understand his own interests. Thou art powerful. The reason of this affection that thou showest for me now is ill-timed. Guided, however, by my own interests, I myself am firm in peace and war that are themselves very unstable. The circumstances under which peace is to be made or war declared are changed as quickly as the clouds change their form. This very day thou wert my foe. This very day, again, thou wert my friend. This very day thou hast once more become my enemy. Behold the levity of the considerations that move living creatures. There was friendship between us as long as there was reason for its existence. That reason, dependant upon time, has passed away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3368,6 +3800,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without it, that friendship also has passed away. Thou art by nature my foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु तत् कारणं मन्ये येनाहं भवतः प्रियः॥१५६॥  
@@ -3394,6 +3831,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From circumstances thou becomest my friend. That state of things has passed away. The old state of enmity that is natural has come back.
+
+Thoroughly conversant as I am with the dictates of policy that have been thus laid down, tell me, why I should enter today, for thy sake, the net that is spread for me. Through thy power I was freed from a great danger. Through my power thou hast been freed from a similar danger. Each of us has served the other. There is no need of uniting ourselves again in friendly intercourse. O amiable one, the object thou hadst hath been accomplished. The object I had has also been accomplished. Thou hast now no use for me except to make me your meal. I am thy food. Thou art the eater. I am weak. Thou art strong. There cannot be a friendly union between us when we are situated so unequally. I understand thy wisdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3472,6 +3916,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having been rescued from the net, thou applaudest me so that thou mayst succeed in easily making a meal of me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीन्मैत्री तु तावन्नौ यावद्धेतुरभूत् पुरा ॥ १६१ ॥  
@@ -3497,6 +3946,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou wert entangled in the net for the sake of food. Thou hast been freed from it. Thou feelest now the pangs of hunger. Having recourse to that wisdom which arises from a study of the scriptures, thou seekest verily to eat me up today. I know that thou art hungry. I know that this is thy hour for taking food. Thou art seeking for thy prey, with thy eyes directed towards me. Thou hast sons and wives. Thou seekest still friendly union with me and wishest to treat me with affection and do me services. O friend, I am incapable of acceding to this proposal. Seeing me with thee, why will not thy dear spouse and thy loving children cheerfully eat me up?
+
+I shall not, therefore, unite with thee in friendship. The reason no longer exists for such a union. If, indeed, thou dost not forget my good offices, think of what will be beneficial to me and be comfortable. What person is there possessed of any wisdom that will place himself under the power of a foe that is not distinguished for righteousness, that is in pangs of hunger, and that is on the look-out for a prey? Be happy then, I will presently leave thee. I am filled with alarm even if I behold thee from a distance. I shall not mingle with thee, cease in thy attempts, O Lomasa! If thou thinkest that I have done thee a service, follow then the dictates of friendship when I may happen to rove trustfully or heedlessly. Even that will be gratitude in thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3601,6 +4057,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A residence near a person possessed of strength and power is never applauded, even if the danger that existed be regarded to have passed away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3712,6 +4173,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I should always stand in fear of one more powerful than myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया मां सहितं दृष्ट्वा प्रिया भार्या सुताश्च ते॥१७१॥  
@@ -3763,6 +4229,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou dost not seek thy own interests (of the kind indicated), tell me then what is there that I should do for thee. I shall certainly give thee everything except my life. For protecting one's own self one should give up one's very children, and kingdom, and jewels, and wealth. One should sacrifice one's all for protecting one's own self. If a person lives he can recover all the affluence that he may have to give unto foes for protecting his life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3820,6 +4291,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is not desirable to give up life like one's wealth.
+
+Indeed, one's own self should always be protected by, as I have already said, giving up one's wives and wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं त्वया समेष्यामि निवृत्तो भव लोमश।  
@@ -3867,6 +4345,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Persons who are mindful of protecting their own selves and who do all their acts after a proper consideration and survey, never incur danger as the consequence of their acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं सर्वं प्रदास्यामि न त्वाऽऽत्मानं कदाचन।  
@@ -3893,6 +4376,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that are weak always know him for a foe who is possessed of greater strength. Their understanding, firm in the truths of the scriptures, never loses its steadiness.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3998,6 +4486,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Thus rebuked soundly by the mouse Palita, the cat, blushing with shame, addressed the mouse and said the following words."
+
+"Lomasa said, 'Truly I swear by thee that to injure a friend is in my estimation very censurable. I know thy wisdom. I know also that thou art devoted to my good. Guided by the science of Profit, thou said that there is cause for a breach between thee and me. It doth not behove thee, however, O good friend, to take me for what I am not. I cherish a great friendship for thee in consequence of thy having granted me my life. I am, again, acquainted with duties. I am all appreciator of other people's merits. I am very grateful for services received. I am devoted to the service of friends. I am, again, especially devoted to thee. For these reasons, O good friend, it behoveth thee to reunite thyself with me. If I am commanded by thee, I can, with all my kinsmen and relatives, lay down my very life. They that are possessed of learning and wisdom see ample reason for placing their trust in persons of such mental disposition as ourselves. O thou that art acquainted with the truths of morality, it behoveth thee not to cherish any suspicion in respect of me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्यभिव्यक्तमेवं स पलितेनाभिभर्त्सितः ॥ १८३ ॥  
@@ -4050,6 +4545,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by the cat, the mouse reflecting a little, said these words of grave import unto the former, 'Thou art exceedingly good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तवानर्थतत्त्वेन मया सम्भिन्नदर्शनः ।  
@@ -4093,6 +4593,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have heard all that thou hast said and am glad to hear thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4189,6 +4694,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For all that, however, I cannot trust thee. It is impossible for thee, by such eulogies or by gifts of great wealth, to induce me to unite with thee again. I tell thee, O friend, that they who are possessed of wisdom never place themselves, when there is not sufficient reason, under the power of a foe. A weak person having made a compact with a stronger one when both are threatened by foes, should (when that common danger passes away) conduct himself heedfully and by considerations of policy. Having gained his object, the weaker of the two parties should not again repose confidence on the stronger. One, should never trust a person who does not deserve to be trusted. Nor should one repose blind confidence upon a person deserving of trust. One should always endeavour to inspire others with confidence in himself-. One should not, however, himself repose confidence in foes. For these reasons one should, under all circumstances, protect his own self. One's possessions and children and everything are so long valuable as one is alive. In brief, the highest truth of all treatises on policy is mistrust. For this reason, mistrust of all is productive of the greatest good. However weak people may be, if they mistrust their foes, the latter, even if strong, never succeed in getting them under power.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्नर्थे च गाथे द्वे निबोधोशनसा कृते।  
@@ -4242,6 +4752,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O cat, one like myself should always guard ones life from persons like thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सर्वास्ववस्थासु रक्षेज्जीवितमात्मनः ॥ १९५ ॥  
@@ -4268,6 +4783,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou also protect thy own life from the Chandala whose rage has been excited.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संक्षेपो नीतिशास्त्राणामविश्वासः परो मतः ॥ १९६ ॥  
@@ -4293,6 +4813,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While the mouse thus spake, the cat, frightened at the mention of the hunter, hastily leaving the branch of the tree, ran away with great speed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4372,6 +4897,15 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having thus displayed his power of understanding, the mouse Palita also, conversant with the truths of scripture and possessed of wisdom, entered another hole.' [^g12_12_138_7_n1]
+
+[^g12_12_138_7_n1]: The correct reading is Jatakilwishat.
+
+"Bhishma continued, 'Even thus the mouse Palita, possessed of wisdom, though weak and alone, succeeded in baffling many powerful foes. One possessed of intelligence and learning should make peace with a powerful foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शास्त्रार्थतत्त्वज्ञो बुद्धिसामर्थ्यमात्मनः ॥ २०० ॥  
@@ -4399,6 +4933,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mouse and the cat owed their escape to their reliance upon each other's services.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4430,6 +4969,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have thus pointed out to thee the course of Kshatriya duties at great length. Listen now to me in brief. When two persons who were once engaged in hostilities make peace with each other, it is certain that each of them has it in his heart to over-reach the other. In such a case he that is possessed of wisdom succeeds by the power of his understanding in over-reaching the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं क्षत्रधर्मस्य मया मार्गो निदर्शितः ॥ २०३ ॥  
@@ -4455,6 +4999,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, on the other hand, who is destitute of wisdom suffers himself, in consequence of his heedlessness, to be over-reached by the wise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4508,6 +5057,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is necessary, therefore, that, in fear one should seem to be fearless, and while really mistrusting others one should seem to be trustful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादभीतवद् भीतो विश्वस्तवदविश्वसन् ॥ २०६ ॥  
@@ -4559,6 +5113,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One who acts with such heedfulness never trips, or tripping, is never ruined.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4612,6 +5171,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the time comes for it, one should make peace with an enemy; and when the time comes, one should wage war with even a friend.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भयं विद्यते राजन् भीतस्यानागते भये ॥ २१० ॥  
@@ -4637,6 +5201,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even thus should one conduct oneself, O king, as they have said that are conversant with the considerations of peace (and war).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4664,6 +5233,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowing this, O monarch, and bearing the truths of scripture in mind, one should, with all his senses about one and without heedfulness, act like a person in fear before the cause of fear actually presents itself. One should, before the cause of fear has actually come, act like a person in fear, and make peace with foes. Such fear and heedfulness lead to keenness of understanding. If one acts like a man in fear before the cause of fear is at hand, one is never filled with fear when that cause is actually present. From the fear, however, of a person who always acts with fearlessness, very great fear is seen to arise. 'Never cherish fear'--such a counsel should never be given to any one. The person that cherishes fear moved by a consciousness of his weakness, always seeks 'the counsel of wise and experienced men. For these reasons, one should, when in fear, seem to be fearless, and when mistrusting (others) should seem to be trustful. One should not, in view of even the gravest acts, behave towards others with falsehood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादभीतवद् भीतो विश्वस्तवदविश्वसन् ॥ २१२ ॥  
@@ -4689,6 +5263,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus have I recited to thee, O Yudhishthira, the old story (of the mouse and the cat). Having listened to it, do thou act duly in the midst of thy friends and kinsmen. Deriving from that story a high understanding, and learning the difference between friend and foe and the proper time for war and peace, thou wilt discover means of escape when overwhelmed with danger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4716,6 +5295,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Making peace, at a time of common danger, with one that is powerful, thou shouldst act with proper consideration in the matter of uniting thyself with the foe (when the common danger has passed away).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपलभ्य मतिं चाग्य्रामरिमित्रान्तरं तथा ॥ २१४ ॥  
@@ -4742,6 +5326,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, having gained thy object, thou shouldst not trust the foe again. This path of policy is consistent with the aggregate of three (viz., Virtue, Profit, and Pleasure), O king!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रुसाधारणे कृत्ये कृत्वा संधिं बलीयसा ॥ २१५ ॥  
@@ -4767,6 +5356,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Guided by this Sruti, do thou win prosperity by once more protecting thy subjects. O son of Pandu, always seek the companionship of Brahmanas in all thy acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4820,6 +5414,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Brahmans constitute the great source of benefit both in this world and the next. They are teachers of duty and morality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते धर्मस्य वेत्तारः कृतज्ञाः सततं प्रभो ॥ २१८ ॥  
@@ -4845,6 +5444,13 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are always grateful, O puissant one! If worshipped, they are sure to do thee good. Therefore, O king, thou shouldst always worship them. Thou wilt then, O king, duly obtain kingdom, great good, fame, achievement's and progeny in their proper order. With eyes directed to this history of peace and war between the mouse and the cat, this history couched in excellent words and capable of sharpening the intelligence, a king should always conduct himself in the midst of his foes.'" [^g12_12_138_8_n1]
+
+[^g12_12_138_8_n1]: The sense, of course, is that such a man, when filled with fear, becomes unable to ward off his dangers and calamities. Prudence requires that one should fear as long as the cause of fear is not at hand. When, however, that cause has actually presented itself, one should put forth one's courage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

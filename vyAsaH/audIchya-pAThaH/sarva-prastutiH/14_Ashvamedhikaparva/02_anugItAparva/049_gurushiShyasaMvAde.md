@@ -29,6 +29,11 @@ title_full = "049 धर्मका निर्णय जाननेके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Rishis said,--'Which among the duties is deemed to be the most worthy of being performed? The diverse modes of duty, we see, are contradictory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को वा स्विदिह धर्माणामनुष्ठेयतमो मतः।  
@@ -54,6 +59,11 @@ _ऋषियोंने पूछा—_ ब्रह्मन्! इस ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some say that (it remains) after the body (is destroyed). Others say that it does not exist. Some say that everything is doubtful. Others have no doubts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वं देहाद् वदन्त्येके नैतदस्तीति चापरे।  
@@ -78,6 +88,11 @@ _ऋषियोंने पूछा—_ ब्रह्मन्! इस ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some say that the eternal (principle) is not eternal. Some say that it exists, and some that it exists not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +144,11 @@ _ऋषियोंने पूछा—_ ब्रह्मन्! इस ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some say it is of one form, or two-fold, and others that it is mixed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देशकालावुभौ केचिन्नैतदस्तीति चापरे ।  
@@ -179,6 +199,11 @@ _ऋषियोंने पूछा—_ ब्रह्मन्! इस ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some Brahmanas who are conversant with Brahman and utterers of truth regard it to be one. Others, that it is distinct; and others again that it is manifold. Some say that both time and space exist; others, that it is not so. Some bear matted locks on their heads and are clad in deer-skins. Others have shaven crowns and go entirely naked. Some are for entire abstention from bathing, and some for bathing. Such differences of views may be seen among deities and Brahmanas conversant with Brahman and endued with perceptions of truth. Some are for taking food; while some are devoted to fasts. Some applaud action; others applaud perfect tranquillity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहारं केचिदिच्छन्ति केचिच्चानशने रताः।  
@@ -199,6 +224,11 @@ _ऋषियोंने पूछा—_ ब्रह्मन्! इस ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some applaud Emancipation; some, various kinds of enjoyments. Some desire diverse kinds of wealth; some, poverty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +255,11 @@ _ऋषियोंने पूछा—_ ब्रह्मन्! इस ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some say that means should be resorted to; others, that this is not so. Some are devoted to a life of abstention from harm; others are addicted to destruction. Some are for merit and glory, others say that this is not so.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +317,11 @@ _ऋषियोंने पूछा—_ ब्रह्मन्! इस ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some are devoted to goodness; others are established on doubt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञमित्यपरे विप्राः प्रदानमिति चापरे।  
@@ -326,6 +366,11 @@ _ऋषियोंने पूछा—_ ब्रह्मन्! इस ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some are for pleasure; some are for pain. Other people say that it is meditation. Other learned Brahmanas say that it is Sacrifice. Others, again, say that it is gift.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +418,11 @@ _ऋषियोंने पूछा—_ ब्रह्मन्! इस ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others applaud penances; others, the study of the scriptures. Some say that knowledge and renunciation (should be followed). Others who ponder on the elements say that it is Nature. Some extol everything; others, nothing. O foremost one of the deities, duty being thus confused and full of contradictions of various kinds, we are deluded and unable to come to any conclusion. People stand up for acting, saying,--This is good,--This is good--He that is attached to a certain duty applauds that duty as the best. For this reason our understanding breaks down and our mind is distracted. We therefore, wish, O best of all beings, to know what is good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन नोऽविहिता प्रज्ञा मनश्च बहुलीकृतम्।  
@@ -398,6 +448,11 @@ _ऋषियोंने पूछा—_ ब्रह्मन्! इस ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoves thee to declare to us, after this, what is (so) mysterious, and what is the cause of the connection between the Kshetrajna and Nature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः परं तु यद् गुह्यं तद् भवान्‌ वक्तुमर्हति।  
@@ -422,6 +477,13 @@ _ऋषियोंने पूछा—_ ब्रह्मन्! इस ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by those learned Brahmanas, the illustrious creator of the worlds, endued with great intelligence and possessed of a righteous soul, declared to them accurately what they asked.'" [^g14_14_49_1_n1]
+
+[^g14_14_49_1_n1]: The doubts appertain to duties, that is whether they should be done or not, and whether they have any effects here and hereafter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

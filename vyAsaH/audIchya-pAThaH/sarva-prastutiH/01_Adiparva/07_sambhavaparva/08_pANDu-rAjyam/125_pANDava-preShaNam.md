@@ -39,6 +39,11 @@ title_full = "125 ऋषियोंका कुन्ती और पाण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डोरुपरमं दृष्ट्वा देवकल्पा महर्षयः।  
@@ -141,6 +146,11 @@ _तपस्वी बोले—_ महान् यशस्वी मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'The godlike Rishis, wise in counsels, beholding the death of Pandu, consulted with one another, and said, 'The virtuous and renowned king Pandu, abandoning both sovereignty, and kingdom came hither for practising ascetic austerities and resigned himself to the ascetics dwelling on this mountain. He hath hence ascended to heaven, leaving his wife and infant sons as a trust in our hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते परस्परमामन्त्र्य देवकल्पा महर्षयः।  
@@ -172,6 +182,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Our duty now is to repair to his kingdom with these his offspring, and his wife.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नेव क्षणे सर्वे तानादाय प्रतस्थिरे।  
@@ -191,6 +206,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then those godlike Rishis of magnanimous hearts, and crowned with ascetic success, summoning one another, resolved to go to Hastinapura with Pandu's children ahead, desiring to place them in the hands of Bhishma and Dhritarashtra. The ascetics set out that very moment, taking with them those children and Kunti and the two dead bodies. And though unused to toil all her life, the affectionate Kunti now regarded as very short the really long journey she had to perform.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +236,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having arrived at Kurujangala within a short time, the illustrious Kunti presented herself at the principal gate. The ascetics then charged the porters to inform the king of their arrival. The men carried the message in a trice to the court. And the citizens of Hastinapura, hearing of the arrival of thousands of Charanas and Munis, were filled with wonder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +287,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was soon after sunrise that they began to come out in numbers with their wives and children to behold those ascetics.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चारणसहस्राणां मुनीनामागमं तदा।  
@@ -307,6 +337,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seated in all kinds of cars and conveyances by thousands, vast numbers of Kshatriyas with their wives, and Brahmanas with theirs came out.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीसङ्घाः क्षत्रसङ्घाश्च यानसङ्घसमास्थिताः ।  
@@ -326,6 +361,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the concourse of Vaisyas and Sudras too was as large on the occasion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +392,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The vast assemblage was very peaceful, for every heart then was inclined to piety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा भीष्मः शान्तनवः सोमदत्तोऽथ बाह्लिकः।  
@@ -371,6 +416,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there also came out Bhishma, the son of Santanu, and Somadatta or Valhika and the royal sage (Dhritarashtra) endued with the vision of knowledge and Vidura himself and the venerable Satyavati and the illustrious princess of Kosala and Gandhari accompanied by the other ladies of the royal household.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +446,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the hundred sons of Dhritarashtra, decked with various ornaments, also came out.
+
+"The Kauravas, then, accompanied by their priest, saluted the Rishis by lowering their heads, and took their seats before them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +499,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The citizens also saluting the ascetics and bowing down unto them with touching the ground, took their seats there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव शिरसा भूमावभिवाद्य प्रणम्य च।  
@@ -464,6 +526,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Bhishma, setting that vast concourse perfectly still, duly worshipped, O king, those ascetics by offering them water to wash their feet with and the customary Arghya. And having done this, he spoke unto them about the sovereignty and the kingdom. Then the oldest of the ascetics with matted locks on head and loins covered with animal skin, stood up, and with the concurrence of the other Rishis, spoke as follows, 'You all know that that possessor of the sovereignty of the Kurus who was called king Pandu, had, after abandoning the pleasures of the world, repaired hence to dwell on the mountain of a hundred peaks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +565,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He adopted the Brahmacharya mode of life, but for some inscrutable purpose the gods have in view, this his eldest son, Yudhishthira, was born there, begotten by Dharma himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +610,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that illustrious king obtained from Vayu this other son--the foremost of all mighty men--called Bhima.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैनं बलिनां श्रेष्ठं तस्य राज्ञो महात्मनः।  
@@ -557,6 +634,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This other son, begotten upon Kunti by Indra, is Dhananjaya whose achievements will humble all bowmen in the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +665,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Look here again at these tigers among men, mighty in the use of the bow, the twin children begotten upon Madri by the twin Aswins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -612,6 +699,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Leading in righteousness the life of a Vanaprastha in the woods, illustrious Pandu hath thus revived the almost extinct line of his grandfather.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (नकुलः सहदेवश्च तावप्यमिततेजसौ ।  
@@ -639,6 +731,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The birth, growth, and Vedic studies of these children of Pandu, will, no doubt, give you great pleasure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -686,6 +783,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Steadily adhering to the path of the virtuous and the wise, and leaving behind him these children, Pandu departed hence seventeen days ago.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चितागतमाज्ञाय वैश्वानरमुखे हुतम्।  
@@ -727,6 +829,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His wife Madri, beholding him placed in the funeral pyre and about to be consumed, herself ascended the same pyre, and sacrificing her life thus, hath gone with her lord to the region reserved for chaste wives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +913,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accomplish now whatever rites should be performed for their benefit. These are (the unburnt portions of) their bodies. Here also are their children--these oppressors of foes--with their mother. Let these be now received with due honours. After the completion of the first rites in honour of the dead, let the virtuous Pandu, who had all along been the supporter of the dignity of the Kurus, have the first annual Sraddha (sapindakarana) performed with a view to installing him formally among the Pitris.'
+
+"Vaisampayana continued, 'The ascetics with Guhyakas, having said this unto the Kurus, instantly disappeared in the very sight of the people. And beholding the Rishis and the Siddhas thus vanish in their sight like vapoury forms appearing and disappearing in the skies, the citizens filled with wonder returned to their homes.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "06 सन्न्यासस्तु महाबाहो"
 
 5.6 Renunciation, i.e., Jnana Yoga, cannot be attained without Yoga, i.e., Karma Yoga. A person following Yoga, i.e., following Karma Yoga, being himself a Muni, i.e., one engaged in the contemplation of self, after practising Karma Yoga reaches with ease the Brahman i.e., attains the self soon, i.e., in a short time. But one following Jnana Yoga by itself, completes Jnana Yoga with great difficulty only. On account of this great difficulty, he attains the self after a long period only.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But sannyāsa without (karma)-yoga, is difficult to achieve, O Mighty-armed!. But the (karma-) yoga-united muni soon attains brahma (ātma).
+</details>
 </details>
 
 </div>
@@ -185,6 +190,7 @@ knowledge of the supreme Self.
 तदुपपन्नम्।
 </details>
 
+
 <details><summary>रामरायः - ६</summary>
 
 संन्यास इति। हे महाबाहो! संन्यासस्तु अयोगत आप्तुं दुःखम्। योगयुक्तो मुनिरचिरेण ब्रह्माधिगच्छति। दुःखमाप्तुमिति। दुर्लभ इत्यर्थः। मननाद् ध्यानात्। ननु कथं योगिनोऽचिराद् ब्रह्मप्राप्तिर्ज्ञाननिष्ठया व्यवधानादित्यत आह— ब्रह्म संन्यासमिति। कथं पारमार्थिकस्यापि संन्यासस्य ब्रह्मशब्दवाच्यतेत्यत्र हेतुमाह—परमात्मज्ञानलक्षणत्वादिति। परमात्मज्ञानं लक्षणं स्वरूपं यस्य तत्त्वात्। परमात्मज्ञानलक्षणे संन्यासे परमात्मवाचिब्रह्मशब्दप्रयोग औपचारिक इति भावः। 
@@ -214,6 +220,25 @@ knowledge of the supreme Self.
 [[२७७]]
 
 ज्ञानम्? नाद्यः, कर्मणा मुक्त्ययोगात्। आत्मप्राप्तेर्मुक्तित्वेन त्वयाऽनभ्युपेतत्वाच्च। द्वितीये, यदात्मज्ञानं कर्मयोगसुप्रापं तद्योगस्यैव ज्ञानयोगत्वेन कथं ज्ञानयोगदुष्प्रापत्वं ज्ञानस्य? न च - ज्ञानयोगगतं ज्ञानं परोक्षम् , कर्मयोगप्राप्यं त्वपरोक्षमिति - वाच्यम् ; परोक्षज्ञानं विना अपरोक्षज्ञानालाभात् , तथापि ज्ञानयोगसुप्रापमेवापरोक्षज्ञानम्। कर्मयोगस्तु परोक्षज्ञानमुत्पाद्य तत एवापरोक्षं जनयेदिति बहिरङ्गसाधनमेवेत्यलम्॥ ६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But renunciation, O mighty-armed, is hard to attain except by Yoga; a sage equipped with Yoga ere long reaches Brahman.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+संन्यास इति । अयोगतस्त्वयोगे कर्मयोगानुष्ठानजन्यचित्तशुद्ध्यभावे संन्यासो ज्ञाननिष्ठालक्षण आप्तुमधिगन्तुं दुःखं दुर्घटम् । चित्तशुद्ध्येकसाध्यत्वात् ज्ञाननिष्ठालक्षणसंन्यासस्य ऽकारणाभावे कार्याभावःऽ इति न्यायेन कर्मसंभावितचित्तशुद्ध्यभावे संन्यासो न सिध्यतीत्यर्थः । एवं संन्यासस्य कर्मयोगानुष्ठानसंभावितचित्तप्रसादैकलभ्यत्वं निश्चित्य इदानीं कर्मयोगेन सुपक्वान्तःकरणस्य तु मुमुक्षोः संन्यासः कर्तव्य इत्याशयेनाह—योगेति । योगयुक्तः योगेन योगानुष्ठानसंभूतचित्तप्रसादेन युक्तः संयुक्तः स्वयं मुनिर्गृही ब्रह्म । ब्रह्मशब्देनात्र संन्यास उच्यते । ऽन्यास इति ब्रह्मा ब्रह्माहि परःऽ इति श्रवणाद्ब्रह्मस्वरूपेणावस्थानलक्षणं प्रधानसंन्यासं परिपक्वान्तःकरणत्वान्मुमुक्षुरधिकारी न चिरेण शीघ्रमेवाधिगच्छति प्राप्नोतीत्यर्थः । यद्वा योगयुक्तः योगसंभावितचित्तशुद्धियुक्तः स्वयं मुमुक्षुश्चित्तप्रसादमहिम्नैव मुनिः संन्यासी निरुक्तलक्षणसंन्यासवान् भूत्वा तन्निष्ठया नचिरेण क्षिप्रमेव ब्रह्माधिगच्छति । ब्रह्मैवाहमित्यप्रतिबद्धवृत्त्या स्वं ब्रह्मैव विजानातीत्यर्थः । एतेनापक्वान्तःकरणस्य कृतेपि कर्मसंन्यासे मुख्यसंन्यासो न सिध्यति, परिपक्वान्तःकरणस्य तु बाह्योऽप्यबाह्यश्च संन्यासः सिध्यति तत्फलमपि सिध्यति सर्वात्मतापत्तिरिति सूचितं भवति ।  
+यः कर्मानुष्ठानसंप्राप्तचित्तशुद्धिर्जितेन्द्रियः सर्वात्मभावापन्नो ब्रह्मवित्तमः स शारीरं कर्म यत्किंचित्कुर्वन्नपि न लिप्यत इत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+संन्यासस्त्विति । हे महाबाहो ! चित्तशुद्धिसाधनीभूतनिष्कामकर्मानुष्ठानायोगतः पारमार्थिकसंन्यासस्त्वाप्तुं दुःखमशक्यमित्यर्थः । व्यतिरेकमुक्त्वा ऽन्वयमाह--योग इति । ईश्वराराधनलक्षणनिष्कामकर्मानुष्ठानं योगः, तेन युक्तः तदनुष्ठाता मुनिः विद्वान् ब्रह्म न चिरेण क्षिप्रमधिगच्छति । प्रकृतपारमार्थिककर्मसंन्यासो ब्रह्मोच्यते । ऽन्यास इति ब्रह्मा ब्रह्मा हि परःऽ इति श्रुतेः । चित्तशुद्धेः प्राक्कालींनकर्मसंन्यासात् कर्मानुष्ठानं श्रेय इत्यत्र  
+‘प्रमाथिनो बहिश्चिन्नाः पिशुनाः कलहोत्सुकाः । संन्यासिनो ऽपि दृश्यन्ते वेदसंदूषिताशयाः ॥ ’  
+इति वार्त्तिककारपठितश्रुतिरेव प्रमाणमिति भावः ।  
+अविद्याऽवस्थाऽनुष्ठितकर्माणीव विद्याऽवस्थायां संन्यासिभिः क्रियमाणानि स्नानादिकर्माण्यपि बन्धकानि स्युरिति तत्राह--
 </details>
 </details>
 
@@ -256,6 +281,15 @@ knowledge of the supreme Self.
 तत्कथमेवमुच्यते इत्यत आह **मुनिरि**ति। मुनिशब्दस्य
 कामवर्जनलक्षणसन्न्यासवचनत्वं कुतः इत्यत आह **तच्चे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Children talk that Sankhya and Yoga are separate; but not the wise; he who properly follows even one realises the fruit of both.
+
+Further, Sanyasa, O Mighty-armed, is hard to realise in the absence of Yoga; the sage united to Yoga ere long reaches Brahman.
+
+Whereas Sanyasa is hard to realise except in the form of Yoga; the sage united to Yoga ere long reaches Brahman.
+</details>
 </details>
 
 </div>
@@ -271,6 +305,25 @@ knowledge of the supreme Self.
 <details><summary>शङ्करनारायणः</summary>
 
 5.6 Samnyasastu etc. \[Here\] the word tu is used in the sense of 'affirmation' and it is to be construed in a different order. \[Hence the meaning is\] : For a person without Yoga, it is certainly hard to attain renunciation. Because, as it has been already shown logically, it is difficult to renounce actions. But, it is certainly easy for men of Yoga to attain this. That has been said earlier.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः ।  
+योगयुक्तो मुनिर्ब्रह्म न चिरेणाधिगच्छति ॥ ६ ॥
+
+अयोगतः योगात् यथोक्तनीत्या कर्मानुष्ठानसमाधानात् विना  
+संन्यासः पुनर्बन्धसंबन्धाभावफलः कर्मत्यागः  
+प्राप्तुमासादयितुं दुःखं कृच्छ्रेण आप्यत इत्यर्थः । यस्मात्  
+योगयुक्तः योगे कर्मसमाधौ युक्तो यथोक्तज्ञानैकतानतया  
+नित्यसंबद्धः सन् मुनिः भूत्वा शीघ्रमेव ब्रह्म  
+परमात्मलक्षणं परं तत्त्वम् अधिगच्छति आत्मतया समासादयति ।  
+किमुक्तं भवति । ज्ञाननिष्टत्वेन स्वकर्मानुष्ठानं  
+मुनित्वकारणं ब्रह्मप्राप्तिलक्षणस्य फलस्य  
+अच्छलाविसंवाद्युपायभूतत्वात्, नतु केवलं ज्ञानमात्रं  
+सर्वात्मना कर्मत्यागानुपपत्तेस्तस्य अनुपायत्वादिति ॥ ६ ॥
+
+कस्मात् योगयुक्तस्यैव ब्रह्म सुप्रापमित्याह
 </details>
 </details>
 
@@ -357,6 +410,16 @@ knowledge of the supreme Self.
 5.6 संन्यासः renunciation; तु but; महाबाहो O mightyarmed; दुःखम् hard;
 आप्तुम् to attain; अयोगतः without Yoga; योगयुक्तः Yogaharmonised; मुनिः
 Muni; ब्रह्म to Brahman; नचिरेण ickly; अधिगच्छति goes.Commentary Muni is one who does Manana (meditation or reflection). Yoga is performance of action without selfish motive as an offering unto the Lord.Brahman here signifies renunciation or Sannyasa because renunciation consists in the knowledge of the Self. A Muni; the sage of meditation; the Yogaharmonised; i.e.; purified by the performance of action; ickly attains Brahman; the true renunciation which is devotion to the knowledge of the Self. Therefore Karma Yoga is better. It is easy for a beginner. It prepares him for the higher Yoga by purifying his mind.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But renunciation of action, O mighty-armed one, is difficult to attain without performance of (selfless) action; the sage devoted to (selfless) action attains Brahman quickly.
+</details>
+
+<details><summary>Telang</summary>
+
+Renunciation, O you of mighty arms! is difficult to reach without devotion; the sage possessed of devotion attains Brahman without delay.
 </details>
 </details>
 

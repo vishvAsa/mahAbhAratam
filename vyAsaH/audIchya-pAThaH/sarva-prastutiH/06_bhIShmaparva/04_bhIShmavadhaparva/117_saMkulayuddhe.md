@@ -54,6 +54,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said,--Sikhandin, O bull among men, approaching Bhishma in battle, struck him in the centre of the chest with ten broad-headed arrows The son of Ganga, however, O Bharata, only looked at Sikhandin with wrath and as if consuming the Panchala prince with that look.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डिनं तु गाङ्गेयः क्रोधदीप्तेन चक्षुषा।  
@@ -74,6 +79,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Remembering his femininity, O king, Bhishma, in the very sight of all, struck him not.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीत्वं तस्य स्मरन् राजन् सर्वलोकस्य पश्यतः।  
@@ -93,6 +103,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sikhandin, however, understood it not. Then Arjuna, O monarch, addressed Sikhandin, saying,--'Rush quickly and slay the grandsire. What needst thou say, O hero? Slay the mighty car-warrior Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +130,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not see any other warrior in Yudhishthira's army who is competent to fight with Bhishma in battle, save thee, O tiger among men. I say this truly.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +163,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by Partha, Sikhandin, O bull of Bharata's race, quickly covered the grandsire with diverse kinds of weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु पार्थेन शिखण्डी भरतर्षभ।  
@@ -163,6 +188,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Disregarding those shafts, thy sire Devavrata began, with his shafts, to check the angry Arjuna only in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्तयित्वा तान् बाणान् पिता देवव्रतस्तव।  
@@ -182,6 +212,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that mighty car-warrior, O sire, began also to despatch, with his shafts of keen points, the whole army of the Pandavas to the other world. The Pandavas also, O king, after the same manner, supported by their vast host, began to overwhelm Bhishma like the clouds covering the maker of day. O bull of Bharata's race, surrounded on all sides, that Bharata hero consumed many brave warriors in that battle like a raging conflagration in the forest (consuming numberless trees).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +298,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The prowess that we then beheld there of thy son (Dussasana) was wonderful, inasmuch as he battled with Partha and protected the grandsire at the same time. With that feat of thy son Dussasana, that illustrious bowman, all the people there were highly gratified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा तेन समरे तव पुत्रस्य धन्विनः।  
@@ -282,6 +322,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alone he battled with all the Pandavas having Arjuna amongst them; and he fought with such vigour that the Pandavas were unable to resist him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +353,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many car-warriors were in that battle deprived of their cars by Dussasana. And many mighty bowmen on horseback and many mighty-warriors, elephants, pierced with Dussasana's keen shafts, fell down on the earth. And many elephants, afflicted with his shafts, ran away in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +386,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As a fire fiercely blazeth forth with bright flames when fed with fuel, so did thy son blaze forth, consuming the Pandava host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +421,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And no car-warrior, O Bharata, of the Pandava host ventured to vanquish or even proceed against that warrior of gigantic proportions, save Indra's son (Arjuna) owning white steeds and having Krishna for his charioteer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +459,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Arjuna also called Vijaya, vanquishing Dussasana in battle, O king, in the very sight of all the troops, proceeded against Bhishma. Though vanquished, thy son, however, relying upon the might of Bhishma's arms, repeatedly comforted his own side and battled with the Pandavas with great fierceness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि तं समरे राजन् निर्जित्य विजयोऽर्जुनः ॥ १९ ॥  
@@ -425,6 +490,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arjuna, O king, fighting with his foes in that battle, looked exceedingly resplendent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +525,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Sikhandin, in that battle, O king, pierced the grandsire with many arrows whose touch resembled that of the bolts of heaven and which were as fatal as the poison of the snake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डी तु रणे राजन्‌ विव्याधैव पितामहम्।  
@@ -474,6 +549,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These arrows, however, O monarch, caused thy sire little pain, for the son of Ganga received them laughingly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +575,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, as a person afflicted with heat cheerfully receives torrents of rain, even so did the son of Ganga received those arrows of Sikhandin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उष्णार्तो हि नरो यद्वज्जलधाराः प्रतीच्छति।  
@@ -514,6 +599,13 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Kshatriyas there, O king, beheld Bhishma in that great battle as a being of fierce visage who was incessantly consuming the troops of the high-souled Pandavas. [^g6_6_118_1_n1]
+
+[^g6_6_118_1_n1]: Both the Bengal and the Bombay texts read Arjunas in the second line of 21. The Burdwan Pundits are for correcting it as Arjunam. I do not think the correction happy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +627,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then thy son (Duryodhana), addressing all his warriors, said unto them, 'Rush ye against Phalguni from all sides. Bhishma, acquainted with the duties of a commander, will protect you'. Thus addressed, the Kaurava troops casting off all fear, fought with the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीत्तव सुतः सर्वसैन्यानि मारिष।  
@@ -555,6 +652,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(And once more, Duryodhana said unto them).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मो वः समरे सर्वान् पालयिष्यति धर्मवित्।  
@@ -574,6 +676,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'With his tall standard bearing the device of the golden palmyra, Bhishma stayeth, protecting the honour and the armour of all the Dhartarashtra warriors. The very gods, striving vigorously, cannot vanquish the illustrious and mighty Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -599,6 +706,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What need be said, therefore, of the Parthas who are mortals?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -626,6 +738,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, ye warriors, fly not away from the field, getting Phalguni for a foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् द्रवत मा योधाः फाल्गुनं प्राप्य संयुगे।  
@@ -652,6 +769,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I myself, striving vigorously, will today fight with the Pandavas.. uniting with all of you, ye lords of earth, exerting yourselves actively.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -682,6 +804,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words, O monarch, of thy son with bow in hand, many mighty combatants, excited with rage, belonging to the Videhas, the Kalingas, and the diverse tribes of the Daserkas, fell upon Phalguni. And many combatants also, belonging to the Nishadas, the Sauviras, the Valhikas, the Daradas, the Westerners, the Northerners, the Malavas, the Abhighatas, the Surasenas, the Sivis, the Vasatis, the Salwas, the Sakas, the Trigartas, the Amvashthas, and the Kekayas, similarly fell upon Partha, like flights of insects upon a fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +846,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty Dhananjaya, otherwise called Vibhatsu, then, O monarch, calling to mind diverse celestial weapons and aiming them at those great car-warriors at the heads of their respective divisions, quickly consumed them all, by means of those weapons of great force, like fire consuming a flight of insects. And while that firm bowman was (by means of his celestial weapons) creating thousands upon thousands of arrows, his Gandiva looked highly resplendent in the welkin. Then those Kshatriyas, O monarch, afflicted with those arrows with their tall standards torn and overthrown, could not even together, approach the ape-bannered (Partha).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +938,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Car-warriors fell down with their standards, and horsemen with their horses, and elephant-riders with their elephants, attacked by Kiritin with his shafts. And the earth was soon covered all on all sides with the retreating troops of those kings, routed in consequence of the shafts shot from Arjuna's arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सध्वजा रथिनः पेतुर्हयारोहा हयैः सह ॥ ३९ ॥  
@@ -836,6 +973,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Partha then, O monarch, having routed the Kaurava army, sped many arrows at Dussasana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पार्थो महाराज द्रावयित्वा वरूथिनीम् ॥ ४१ ॥  
@@ -861,6 +1003,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those arrows with iron heads, piercing thy son Dussasana through, all entered the earth like snakes through ant-hills. Arjuna then slew Dussasana's steeds and then felled his charioteer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -888,6 +1035,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the lord Arjuna, with twenty shafts, deprived Vivingsati of his car, and struck him five straight shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -918,6 +1070,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And piercing Kripa and Vikarna and Salya with many arrows made wholly of iron, Kunti's son owning white steeds deprived all of them of their cars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृपं विकर्णं शल्यं च विद्ध्वा बहुभिरायसैः।  
@@ -938,6 +1095,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus deprived of their cars and vanquished in battle by Savyasachin, Kripa and Salya, O sire, and Dussasana, and Vikarna and Vivingsati, all fled away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -966,6 +1128,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having vanquished those mighty car-warriors, O chief of the Bharatas, in the forenoon, Partha blazed up in that battle like a smokeless conflagration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वाह्णे भरतश्रेष्ठ पराजित्य महारथान् ॥ ४७ ॥  
@@ -991,6 +1158,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Scattering his shafts all around like the Sun shedding rays of light, Partha felled many other kings, O monarch.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1018,6 +1190,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Making those mighty car-warriors turn their backs upon the field by means of his arrowy showers, Arjuna caused a large river of bloody current to flow in that battle between the hosts of the Kurus and the Pandavas, O Bharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1068,6 +1245,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Large numbers of elephants and steeds and car-warriors were slain by car-warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तराच्छिद्यमानानि शरीराणि शिरांसि च।  
@@ -1107,6 +1289,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many were the car-warriors slain by elephants, and many also were the steeds slain by foot-soldiers. And the bodies of many elephant-riders and horsemen and car-warriors, cut off in the middle, as also their heads, fell down on every part of the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1148,6 +1335,13 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the field of battle, O king, was strewn with (slain) princes,--mighty car-warriors,--falling or fallen, decked with ear-rings and bracelets. And it was also strewn with the bodies of many warriors cut off by car-wheels, or trodden down by elephants. And foot-soldiers ran away, and horsemen also with their horses. And many elephants and car-warriors fell down on all sides. And many cars, with wheels and yokes and standards broken, lay scattered all about on the field.
+
+And the field of battle, dyed with the gore of large numbers of elephants, steeds, and car-warriors, looked beautiful like a red cloud, in the autumnal sky. Dogs, and crows, and vultures, and wolves, and jackals, and many other frightful beasts and birds, set up loud howls, at the sight of the food that lay before them. Diverse kinds of winds blew along all directions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् गजाश्वरथौघानां रुधिरेण समुक्षितम्।  
@@ -1187,6 +1381,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Rakshasas and evil spirits were seen there, uttering loud roars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1232,6 +1431,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And strings, embroidered with gold, and costly banners, were seen to wave, moved by the wind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1281,6 +1485,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thousands of umbrellas and great cars with standards attached to them, were seen lying scattered about on the field. Then Bhishma, O king, invoking a celestial weapon, rushed at the son of Kunti, in the very sight of all the bowmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीष्मो महाराज दिव्यमस्त्रमुदीरयन् ॥ ६२ ॥  
@@ -1306,6 +1515,11 @@ _संजय कहते हैं—_ महाराज! शिखण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon Sikhandin, clad in mail, rushed at Bhishma who was dashing towards Arjuna. At this, Bhishma withdrew that weapon resembling fire (in effulgence and energy). Meanwhile Kunti's son owning white steeds slaughtered thy troops, confounding the grandsire. "
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

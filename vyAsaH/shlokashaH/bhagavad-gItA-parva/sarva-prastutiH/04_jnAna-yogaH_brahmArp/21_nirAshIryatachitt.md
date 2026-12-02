@@ -40,6 +40,11 @@ title = "21 निराशीर्यतचित्तात्मा"
 
 4.21 'Free from desire' means having no attachment to the fruits of actions. 'His intellect and mind controlled' means one whose intellect and mind are under control. 'Giving up all possessions' means one who, on account of his having the self as his primary objective, is devoid of the sense of ownership in relation to Prakrti and its derivatives. One who is thus engaged in bodily work alone as long as he lives, does not incur any sin, i.e., does not get engrossed in Samsara. He gets the vision of the self by Karma Yoga of this kind itself, and need not resort to any exlusive practice of Jnana Yoga in between liberation and the practice of Karma Yoga of the alone description.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Bereft of expectancy, restraining the anxiety (chitta)footnote{Buddhi, ahaṅkāra and chitta are the vṛittis or functions of the mind. Buddhi is adhyavasāya (or determination), ahaṅkāra is abhimāna (attachment or longing), and chitta is chintā (anxiety or anxious thought). If mind is thought, then buddhi, ahaṅkāra, and chitta, are respectively, the determinative, the longing, and the anxious, thoughts, which are certain classes into which thought in general is divided. Buddhi and ahaṅkāra of mind are not to be confused with the buddhi-tatva and ahaṅkāra-tatva of primordial matter. Read also p: 10, of Vivekānanda's Vedānta (1897.)} of mind, and forsaking all possessions (parigraha), whoso does work as if it were a mere bodily function, incurs no evil.'
+</details>
 </details>
 
 </div>
@@ -266,6 +271,7 @@ devoted people.\] (Bo. Sm. 21. 8. 12) etc., the Lord says:
 व्याघात इति भाष्य एव विस्तरः।
 </details>
 
+
 <details><summary>रामरायः - २१</summary>
 
 निराशीरिति श्लोकमवतारयति— य इति। प्रागेव कर्मारम्भादिति। गृहस्थाश्रम एव यज्ञादिकर्मणां प्रारम्भाद् गृहस्थाश्रम- स्वीकारात् प्रागेवेत्यर्थः। ब्रह्मचर्यादेवेति यावत् , ‘ब्रह्मचर्यादेव प्रव्रजेदि’ति श्रुतेरिति भावः। यद्वा ब्रह्मचर्याश्रमस्वीकारात् प्रागेवेत्यर्थः। तत्रैव वेदाध्ययनादिकर्मप्रारम्भादिति भावः। ब्रह्मणि सञ्जातमात्मेति दर्शनं बुद्धिर्यस्य सः ‘अहं ब्रह्मास्मी’ति ज्ञानवानित्यर्थः। शुकसनकवामदेवादिवदिति भावः। 
@@ -287,6 +293,25 @@ devoted people.\] (Bo. Sm. 21. 8. 12) etc., the Lord says:
 यत्तु रामानुजः—शारीरं केवलं कर्म कुर्वन् ज्ञाननिष्ठाव्यवधानरहितं कर्मयोगमनुतिष्ठन् किल्बिषं संसारं नाप्नोतीति, तत्तुच्छम् ; वाचिकमानसिकजपध्यानादिकर्मानुष्ठानेन संसारप्राप्तिप्रसङ्गात् , केवलपदस्याव्यवधानार्थाश्रयणस्याप्रमाणत्वाच्च॥२१॥
 
 [[२३२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Free from desire, with the mind and the self controlled, having relinquished all possessions, doing mere bodily action, he incurs no sin.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+निराशीरिरिति । निःशेषं निर्गता आशिषो वैषयिक्यः कामना यस्मात्स निराशीः । विनष्टसर्वकाम इत्यर्थः । तत एव त्यक्तसर्वपरिग्रहः त्यक्ता कौपीनकन्थातिरिक्ताः सर्वे परिग्रहा येन स त्यक्तसर्वपरिग्रहो योगनिष्ठापरो यतिः स्वयं यतचित्तात्मा आत्मा देहः यतौ निरुद्धौ चित्तात्मानौ येन स यतचित्तात्मा, यद्वा यतं संस्थापितं चित्तमात्मन्येव न क्वचिदनात्मनि येन स यतचित्तात्मा सन् । शारीरं शरीरस्थितिकारणं शारीरं प्राणत्राणैकप्रयोजनं तत्रापि केवलं यतित्वज्ञानित्वकर्तृत्वाभिमाननिर्मुक्तं शारीरं कर्म कुर्वन् किल्बिषं नाप्नोति । ननु ऽव्युत्थायाथ भिक्षाचर्यं चरन्तिऽ इति प्राणत्राणहेतोर्भिक्षाया यतेर्विहितत्वाद्धिहितानुष्ठित्या किल्बिषासंभवादप्राप्तकिल्बिषप्राप्त्यभावप्रतिपादनमयुक्तमिति चेन्न । क्वचित्किल्बिषप्राप्तिप्रसङ्गाद्यतचित्तात्मेत्युक्त्या वाचोऽपि निरुद्धत्वान्मौनिनो यतेः कचिदभिशस्तादिभ्योऽपि भिक्षाग्रहप्रसङ्गादभिशस्तपतितवर्जमित्यादिश्रुतिप्रतिषिद्धाननुष्ठित्या स्यादेव किल्बिषं सम्यग्ज्ञानप्रतिबन्धकं यत्तदेव कर्मण्यकर्मत्वदर्शनाग्निना निर्दह्य मुक्तिं प्राप्नोतीत्याशयेनोच्यते कुर्वन्नाप्नोति किल्बिषमिति । यद्वा ‘मधु मांसं च मद्यं च ताम्बूलं तैलमौषधम् । त्याज्यान्यष्टौ यतेर्दूरात्तथा कान्ता च काञ्चनम् ॥ ’ इत्यतिनिषिद्धमपि शारीरं शरीरस्थितिकारणं यदभावे शरीरं निर्गच्छति श्रवणादि न सिध्यति तच्छारीरं सर्पदंशननेत्ररोगोदरशूलादिमहोपद्रवे औषधसेवालक्षणमौषधवदाशमनादाचरेदिति श्रवणाच्छारीरं कर्म केवलमयतसिद्धं कुर्वन् यतिः श्रवणादिशीलः किल्विषं न प्राप्नोति । यद्वा निराशीर्नित्यानित्यविवेकवैराग्यतीव्रमोक्षेच्छाभिराशीर्भ्य ऐहिकामुष्मिकसुखाशाभ्यस्तुच्छविषयाभ्यो निर्गतो यः स निराशीस्तत एव त्यक्तसर्वपरिग्रहः धर्मप्रजासंपत्त्यर्थं परिगृह्यत इति परिग्रहो दारादिः सर्वोपि मोक्षेच्छया परित्यक्तो येन स त्यक्तसर्वपरिग्रहः संन्यस्तसर्वकर्मतत्सायनो यतिः स्वयं यतचित्तात्मा यतौ बाह्यवृत्तेर्निवर्तितौ चित्तमात्मा कार्यकारणसंघातश्च द्वौ येन स यतचित्तात्मा सन् शारीरं शरीरोपाधिकत्वादात्मा शारीरस्तत्प्रापकं कर्मापि श्रवणादिकं शारीरमेव भवति । बाह्यं जपादिकर्म सर्वं परित्यज्यान्तरं केवलं शारीरमेव श्रवणादिलक्षणं कर्म कुर्वन् किल्बिषं दुःखप्रदं संसारबन्धनं न प्राप्नोति । कुर्वन्नाप्नोति किल्बिषमिति वदता भगवता जपादिकर्मणा सह श्रवणादि कुर्वन् वा श्रवणादि त्यक्त्वा यतिस्तद्व्यतिरिक्तं कर्मैव कुर्वन् किल्बिषमेव प्राप्नोतीति सूचितं भवति । तेन यतेः श्रवणाद्येव सर्वदा कर्तव्यं नान्यत्स्तोत्रमन्त्रजपादिकमिति सिद्धं भवति । तथाच स्मृतिः ‘यमानभीक्ष्णं सेवेत नियमान्परतस्त्यजेत् । जिज्ञासायां संप्रवृत्तो नाद्रियेत्कर्मचोदनाम् ॥ ’ इति ‘संन्यस्य श्रवणं कुर्यान्नान्यत्कुर्याद्यतिः क्वचित्’ इति च ।  
+परावरैकत्वविज्ञानाग्निनिर्दग्धाविद्यातत्कार्यग्रन्थेर्जीवन्मुक्तस्य विदुषः शरीरयात्रारितिक्तं कर्तव्यं कर्म नास्तीति प्रतिपाद्य निदिध्यासोर्यतेर्मौनिनस्त्वन्नमदातृविचारमन्तरेण शरीरयात्रां कुर्वतोऽपि विमुक्तिर्न प्रतिबध्यत इत्युक्त्वा जीवन्मुक्तस्याजगरवृत्तेर्यदृच्छाप्राप्तेन जीवनं कुर्वतोऽपि यतेर्या वृत्तिः सा मुक्तिप्रतिबन्धकी न भवतीतीदानीं प्रतिपादयति श्रीभगवान्-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+निराशीरिरिति । यः कर्मादावकर्मादिदर्शी स शारीरं कर्म कुर्वन्नपि न लिप्यते । आशीर्युक्तस्य निर्लेपता कथमिति तत्राह—निराशीरिरिति । निर्गता आशीः विषयेच्छा यस्मात्सो ऽयं निराशीः । अन्तर्बाह्यकरणसत्त्वे कथमाशीर्निवर्तत इति तत्राह-यतेति । चित्तमन्तःकरणं बहिःकरणमात्मा कार्यकरणसंघातः, तावुभावपि यतौ नियतौ येन सो ऽयं यतचित्तात्मा । करणद्वयस्य नियतत्वेन निराशीष्ट्वमुपपद्यत इत्यर्थः । शारीरे कर्मणि प्रवृत्तस्य परिग्रहं विना तदसंभवात्परिग्रहवतो यतचित्तात्मता कथमिति तत्राह— त्यक्तेति । शरीरस्थितिमात्रप्रयोजकं परिग्रहं विना अन्यः परिग्रहो येन त्यक्तः सो ऽयं त्यक्तसर्वपरिग्रहः । तत्रापि स्पृहाऽभावात् यतचित्तात्मतोपपद्यत इत्यर्थः । शारीरं कर्म कुर्वतः तत्फलस्यापि किल्बिषस्यावश्यंभावित्वात्त्फलमाप्नोतीति तत्राह—नाप्नोतीति । शारीरं कर्म कीदृशम् ? शरीरेण यन्निर्वर्त्यं तदेव कर्म शारीरमिति वदसि चेत्तर्हि विहितकर्मवत्प्रतिषिद्धकर्मणो ऽपि शरीरनिर्वर्त्यत्वेन तदुभयं शरीरेण कुर्वन्नाप्नोति किल्बिषमिति वदतो भगवतो विरुद्धाभिधायित्वं भवेत्, प्रतिषिद्धाचरणे ऽपि किल्बिषाभावोक्त्या प्रतिषेधशास्त्रवैय्यर्थ्यं स्यात् ; नैतद्युक्तं भगवति । तस्मात् शरीरनिर्वर्त्यं शारीरमित्यनुपपन्नम् । केवलशब्दप्रयोगात् शरीरस्थितिमात्रप्रयोजनं शारीरं कर्मेति वक्तुमुचितम् । तत्राप्यभिमानविकलत्वात् परारोपितप्रातिभासिकशरीरस्थितिमात्रप्रयोजनस्नानभिक्षाऽऽदिकर्म कुर्वन्नपि स्वव्यतिरेकेण परतदारोपप्रातिभासिकशरीरकर्मतत्फलकिल्बिषाद्यभावात् पुण्यपापलक्षणं किल्बिषं नाप्नोति, पुण्यस्यापि बन्धहेतुत्वात् ऽकिमहमं साधु नाकरवम् , किमहमं पापमकरवमितिऽ ऽविद्वान्पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति ऽ  
+ऽप्रियेषु स्वेषु सुकृतमप्रियेषु च दुष्कृतम् । विसृज्य ध्यानयोगेन ब्रह्माप्येति सनातनम् ॥ ऽ  
+इत्यादिश्रुतेः । एवंभूतो यतिर्ज्ञानाग्निदग्धपापपुण्यकर्मतत्फलत्वादप्रतिबन्धेन विमुक्तो भवतीत्यर्थः ।  
+कर्मादावकर्मादिदर्शिनः संन्यासिनः शरीरस्थितिमात्रप्रयोजनः परिग्रहो ऽपि बन्धाय भवतीति तत्राह—
 </details>
 </details>
 
@@ -315,6 +340,11 @@ devoted people.\] (Bo. Sm. 21. 8. 12) etc., the Lord says:
 श्लोके अन्यथा तदभिप्रायस्य वर्णितत्वादिति भावेनाह **नैवे**ति। गौण्या
 वृत्त्यैतदभिप्रायकथनमवधेयम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who has controlled the mind and heart becomes freed from desire and divested of all surroundings; by doing what is barely physical (bodily) work he acquires no sin.
+</details>
 </details>
 
 </div>
@@ -330,6 +360,12 @@ devoted people.\] (Bo. Sm. 21. 8. 12) etc., the Lord says:
 <details><summary>शङ्करनारायणः</summary>
 
 4.21 Tyaktva etc. Nirasih etc. Even though he sets upon : Even though he is directly exerting in. Bodily action : the action which is in the form of activity of the organs for simply maintaining the body, and which is not coloured (desired) so much by the mind and intellect.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+निराशीर्यतचित्तात्मा त्यक्तसर्वपरिग्रहः ।  
+शरीरं केवलं कर्म कुर्वन्नाप्नोति किल्विषम् ॥ २१ ॥
 </details>
 </details>
 
@@ -415,6 +451,16 @@ abandoning all sense of possession, and performing exclusively bodily action, he
 शारीरम् bodily; केवलम् merely; कर्म action; कुर्वन् doing; न not;
 आप्नोति obtains; किल्बिषम् sin.Commentary The liberated sage renounces all actions except what is necessary for the bare maintenance of the body. He has abandoned all possessions. He incurs no sin which will cause evil effects. For a man who thirsts for liberation (Mumukshu) even righteous activity (Dharma) is a sin as it causes bondage to Samsara.
 Dharma is a golden fetter for him. A golden fetter is also a fetter. A sage is liberated from both Dharma and Adharma; good and evil or virtue and vice. (Cf.III.7)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Bereft of desire, controlled in mind and body, with all possessions relinquished and doing merely bodily action, he does not get tainted.
+</details>
+
+<details><summary>Telang</summary>
+
+Devoid of expectations, restraining the mind and the self, and casting off all belongings, he incurs no sin, performing actions merely for the sake of the body.
 </details>
 </details>
 

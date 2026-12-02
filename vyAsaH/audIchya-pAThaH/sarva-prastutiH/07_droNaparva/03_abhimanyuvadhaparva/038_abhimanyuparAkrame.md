@@ -29,6 +29,11 @@ title_full = "038 अभिमन्युके द्वारा शल्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'While Arjuna's son was thus grinding, by means of his straight arrows, our foremost bowmen, what warriors of my army endeavoured to check him?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा प्रमथमानं तं महेष्वासानजिह्मगैः।  
@@ -66,6 +71,11 @@ _धृतराष्ट्रने पूछा—_ संजय! अर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Hear, O king, of the splendid prowess in battle of youthful Abhimanyu while engaged in breaking the car-ranks (of the Kauravas), protected by the son of Bharadwaja himself.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् कुमारस्य रणे विक्रीडितं महत्।  
@@ -92,6 +102,11 @@ _संजयने कहा—_ राजन्! रणक्षेत्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Beholding the ruler of the Madras disabled in battle by Subhadra's son with his shafts, the younger brother of Salya, filled with wrath, advanced against Abhimanyu, scattering his shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +165,11 @@ _संजयने कहा—_ राजन्! रणक्षेत्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arjuna's son however. endued with great lightness of hand, cut off his antagonist's head and charioteer, his triple bamboo-pole, his bed (on the car), his car-wheels, his yoke, and shafts and quiver, and car-bottom, by means of his arrows, as also his banner and every other implements of battle with which his car was equipped. So quick were his movements that none could obtain a sight of his person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यार्जुनिः शिरोग्रीवं पाणिपादं धनुर्हयान्।  
@@ -191,6 +211,11 @@ _संजयने कहा—_ राजन्! रणक्षेत्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deprived of life, that foremost and chief of all ornaments of battle fell down on the earth, like a huge hill uprooted by a mighty tempest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुगास्तस्य वित्रस्ताः प्राद्रवन् सर्वतो दिशः ॥ ८ ॥  
@@ -220,6 +245,11 @@ _संजयने कहा—_ राजन्! रणक्षेत्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His followers then, struck with fear, fled away in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +286,13 @@ _संजयने कहा—_ राजन्! रणक्षेत्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that feat of the son of Arjuna, all creatures were highly gratified, and cheered him, O Bharata, with loud shouts of 'Excellent, Excellent!'
+
+"After Salya's brother had thus been slain, many followers of his, loudly proclaiming their families, places of residence, and names, rushed against Arjuna's son, filled with rage and armed With diverse weapons. Some of them were on cars, some on steeds and some on elephants; and others advanced on foot. And all of them were endued with fierce might. And they rushed frightening the son of Arjuna with the loud whiz of their arrows, the deep roar of their car-wheels, their fierce whoops and shouts and cries, their leonine roars, the loud twang of their bow-string, and the slaps of their palms. And they said, 'Thou shalt not escape us with life today!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथैरश्वैर्गजैश्चान्ये पद्भिश्चान्ये बलोत्कटाः ॥ ११ ॥  
@@ -289,6 +326,11 @@ _संजयने कहा—_ राजन्! रणक्षेत्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing them say so, the son of Subhadra, smiling the while, pierced with his shafts those amongst them that had pierced him first.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तथा ब्रुवतो दृष्ट्वा सौभद्रः प्रहसन्निव।  
@@ -309,6 +351,11 @@ _संजयने कहा—_ राजन्! रणक्षेत्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Displaying diverse weapons of beautiful look and of great celerity, the heroic son of Arjuna battled mildly with them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संदर्शयिष्यन्नस्त्राणि विचित्राणि लघूनि च।  
@@ -328,6 +375,11 @@ _संजयने कहा—_ राजन्! रणक्षेत्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those weapons that he had received from Vasudeva and those that he had received from Dhananjaya, Abhimanyu displayed in the very same way as Vasudeva and Dhananjaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +425,11 @@ _संजयने कहा—_ राजन्! रणक्षेत्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Disregarding the heavy burthen he had taken upon himself and casting off all fear, he repeatedly shot his arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +538,13 @@ _संजयने कहा—_ राजन्! रणक्षेत्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No interval, again, could be noticed between his aiming and letting off an arrow. Only his trembling bow drawn to a circle could be seen on every side, looking like the blazing disc of the autumnal sun. And the twang of his bow, and the slap of his palms, O Bharata, were heard to resound like the roaring of clouds charged with thunder. Modest, wrathful, reverential to superiors, and exceedingly handsome, the son of Subhadra, out of regard for the hostile heroes, fought with them mildly. Commencing gently, O king, he gradually became fierce, like the illustrious maker of the day when autumn comes after the season of the rains is over. Like the Sun himself shedding his rays, Abhimanyu, filled with wrath, shot hundreds and thousands of whetted arrows, furnished with golden wings. In the very sight of Bharadwaja's son, that celebrated warrior covered the car-division of the Kaurava army with diverse kinds of arrows. Thereupon, that army thus afflicted by Abhimanyu with his shafts, turned its back on the field.'" [^g7_7_36_4_n1]
+
+[^g7_7_36_4_n1]: I omit the names as they occur in the text. These are: (1) Kshurupras, i.e., arrows sharp as razors, (2) Vatsadantas, i.e., arrows having heads like the calf-tooth, (3) Vipathas, i.e., long arrows having stout bodies, (4) Narachas, long arrows; Ardhachandrabhais, i.e., looking like shafts furnished with heads of the form of the half-moon; it is an adjective qualifying Narachis, (5) Anjalikas were broad-headed shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

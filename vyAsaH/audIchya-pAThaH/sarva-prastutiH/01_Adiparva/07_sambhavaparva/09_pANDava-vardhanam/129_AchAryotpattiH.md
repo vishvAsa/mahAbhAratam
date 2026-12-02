@@ -104,6 +104,11 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिजग्मुर्यथा वेदांस्तपसा ब्रह्मचारिणः ।  
@@ -160,6 +165,12 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 ततो जालवतीं नाम देवकन्यां सुरेश्वरः।  
 प्राहिणोत्तपसो विघ्नं कुरु तस्येति कौरव॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततो जालवतीं नाम देवकन्यां सुरेश्वर इत्यत्र जालवतीं  
+स्वलावण्याख्यजालेन परवशीकरणसमर्थत्वात् उर्वश्या एव जालवतीति नामान्तरम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -179,6 +190,11 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह जानपदी शरद्वान्‌के रमणीय आश्रमपर जाकर धनुष-बाण धारण करनेवाले गौतमको लुभाने लगी॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धनुर्बाणधरं दृष्ट्वा लोभयामास गौतमम् इत्यत्र गौतम इति कुलनाम ।
 </details>
 </details>
 
@@ -304,6 +320,11 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Desirous of giving his grandsons a superior education, Bhishma was on the look-out for a teacher endued with energy and well-skilled in the science of arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -503,6 +524,13 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deciding, O chief of the Bharatas, that none who was not possessed of great intelligence, none who was not illustrious or a perfect master of the science of arms, none who was not of godlike might, should be the instructor of the Kuru (princes), the son of Ganga, O tiger among men, placed the Pandavas and the Kauravas under the tuition of Bharadwaja's son, the intelligent Drona skilled in all the Vedas. Pleased with the reception given him by the great Bhishma, that foremost of all men skilled in arms, viz., illustrious Drona of world-wide fame, accepted the princes as his pupils. And Drona taught them the science of arms in all its branches. And, O monarch, both the Kauravas and the Pandavas endued with immeasurable strength, in a short time became proficient in the use of all kinds of arms.'
+
+"Janamejaya asked, 'O Brahmana, how was Drona born?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषार्थी ततो भीष्मः पौत्राणां विनयेप्सया ॥ २४ ॥  
@@ -538,6 +566,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 अदेवसत्त्वः नास्ति देवस्येव सत्त्वं सामर्थ्यं यस्य सः ॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तथाऽनानास्त्रकोविद इत्यत्र नानास्त्रकोविदो न भवतीति अनानास्त्रकोविदः । विनयेत् शिक्षयेत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -567,6 +600,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How and whence did he acquire his arms?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -613,6 +651,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How and why came he unto the Kurus? Whose son also was he endued with such energy?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं समभवद् द्रोणः कथं चास्त्राण्यवाप्तवान्।  
@@ -623,6 +666,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 _जनमेजयने पूछा—_ ब्रह्मन्! द्रोणाचार्यकी उत्पत्ति कैसे हुई? उन्होंने किस प्रकार अस्त्र-विद्या प्राप्त की? वे कुरुदेशमें कैसे आये? तथा वे महापराक्रमी द्रोण किसके पुत्र थे?॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वाऽस्ति कुत्र ननु ब्रह्मन् कस्य पुत्रः प्रतापवान् इत्यत्र कुत्र वा [अ]स्तीति सम्बन्धः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -632,6 +680,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! द्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Again, how was his son Aswatthaman, the foremost of all skilled in arms born? I wish to hear all this! Please recite them in detail.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -663,6 +716,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! द्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'There dwelt at the source of the Ganga, a great sage named Bharadwaja, ceaselessly observing the most rigid vows. One day, of old, intending to celebrate the Agnihotra sacrifice he went along with many great Rishis to the Ganga to perform his ablutions. Arrived at the bank of the stream, he saw Ghritachi herself, that Apsara endued with youth and beauty, who had gone there a little before. With an expression of pride in her countenance, mixed with a voluptuous languor of attitude, the damsel rose from the water after her ablutions were over. And as she was gently treading on the bank, her attire which was loose became disordered. Seeing her attire disordered, the sage was smitten with burning desire. The next moment his vital fluid came out, in consequence of the violence of his emotion. The Rishi immediately held it in a vessel called a drona. Then, O king, Drona sprang from the fluid thus preserved in that vessel by the wise Bharadwaja.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -698,6 +756,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 स इति ततः पूर्वमेवाप्लुतामिति सम्बन्धः । अङ्गलग्नवस्त्रां विवृताङ्गीं ददर्शेति भावः सार्धः ॥३४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महर्षिस्तु भरद्वाजो हविर्धानेऽभवत्पुरा इत्यत्र हविर्धाने हविर्धनाख्ये आश्रमे नगरे वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -723,6 +786,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 द्रोणे द्रोणकलशाख्ये यज्ञियपात्रविशेषे ॥३७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तदृषिर्द्रोण आदधत् इत्यत्र द्रोणे द्रोणपरिमाणे कलशे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -732,6 +800,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the child thus born studied all the Vedas and their branches.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -758,6 +831,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Before now Bharadwaja of great prowess and the foremost of those possessing a knowledge of arms, had communicated to the illustrious Agnivesa, a knowledge of the weapon called Agneya. O foremost one of Bharata's race, the Rishi (Agnivesa) sprung from fire now communicated the knowledge of that great weapon to Drona the son of his preceptor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निवेशं महाभागं भरद्वाजः प्रतापवान्।  
@@ -779,6 +857,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 भरद्वाज आग्नेयमस्त्रम् अग्निवेशाय ददौ । स चाग्नेः पुत्रोऽग्निवेशो भारद्वाजं द्रोणं स्वगुरुपुत्रमाग्नेयमस्त्रमशिक्षयदिति श्लोकद्वयार्थः ॥३९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अग्निवेश्यम् अग्निवेश्यनामकं स्वभ्रातृपुत्रम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -788,6 +871,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"There was a king named Prishata who was a great friend of Bharadwaja.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -808,6 +896,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+About this time Prishata had a son born unto him, named Drupada. And that bull among Kshatriyas, viz., Drupada, the son of Prishata, used every day to come to the hermitage of Bharadwaja to play with Drona and study in his company. O monarch, when Prishata was dead, this Drupada of mighty arms became the king of the northern Panchalas. About this time the illustrious Bharadwaja also ascended to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -854,6 +947,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drona continuing to reside in his father's hermitage devoted himself to ascetic austerities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -903,6 +1001,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having become well-versed in the Vedas and their branches and having burnt also all his sins by asceticism, the celebrated Drona, obedient to the injunctions of his father and moved by the desire of offspring married Kripi, the daughter of Saradwat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदवेदाङ्गविद्वान् स तपसा दग्धकिल्बिषः।  
@@ -930,6 +1033,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And this woman, ever engaged in virtuous acts and the Agnihotra, and the austerest of penances, obtained a son named Aswatthaman. And as soon as Aswatthaman was born, he neighed like the (celestial) steed Ucchaihsravas. Hearing that cry, an invisible being in the skies said, 'The voice of this child hath, like the neighing of a horse, been audible all around. The child shall, therefore, be known by the name of Aswatthaman, (the horse-voiced).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलभद् गौतमी पुत्रमश्वत्थामानमेव च।  
@@ -952,6 +1060,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Bharadwaja (Drona) was exceedingly glad at having obtained that child. Continuing to reside in that hermitage he devoted himself to the study of the science of arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वान्तर्हितं भूतमन्तरिक्षस्थमब्रवीत् ।  
@@ -969,6 +1082,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 स्थामशब्दसकारस्य तकारादेशेऽश्वत्थामेति ॥४८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अश्वस्येवास्य यत्थाम नदतः प्रदिशो गतम् इत्यत्र ‘थमु शब्द’ इति धातोः थाम ध्वनिः हेषेति यावत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -980,6 +1098,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"O king, it was about this time that Drona heard that the illustrious Brahmana Jamadagnya, that slayer of foes, that foremost one among all wielders of weapons, versed in all kinds of knowledge, had expressed a desire of giving away all his wealth to Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1003,6 +1126,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having heard of Rama's knowledge of arms and of his celestial weapons also, Drona set his heart upon them as also upon the knowledge of morality that Rama possessed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रामस्य धनुर्वेदं दिव्यान्यस्त्राणि चैव ह।  
@@ -1022,6 +1150,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Drona of mighty arms, endued with high ascetic virtues, accompanied by disciples who were all devoted to vows ascetic austerities, set out for the Mahendra mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1049,6 +1182,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arrived at Mahendra, the son of Bharadwaja possessed of high ascetic merit, beheld the son of Bhrigu, the exterminator of all foes, endued with great patience and with mind under complete control.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महेन्द्रमासाद्य भारद्वाजो महातपाः।  
@@ -1075,6 +1213,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, approaching with his disciples that scion of the Bhrigu race Drona, giving him his name, told him of his birth in the line of Angiras. And touching the ground with his head, he worshipped Rama's feet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणो वृतः शिष्यैरुपगम्य भृगूद्वहम्।  
@@ -1097,6 +1240,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding the illustrious son of Jamadagni intent upon retiring into the woods after having given away all his wealth, Drona said, 'Know me to have sprung from Bharadwaja, but not in any woman's womb! I am a Brahmana of high birth, Drona by name, come to thee with the desire of obtaining thy wealth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1128,6 +1276,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"On hearing him, that illustrious grinder of the Kshatriya race replied, Thou art welcome, O best of regenerate ones! Tell me what thou desirest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीन्महात्मा स सर्वक्षत्रियमर्दनः ॥ ५८ ॥
@@ -1154,6 +1307,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Rama, the son of Bharadwaja replied unto that foremost of all smiters, desirous of giving away the whole of his wealth, 'O thou of multifarious vows, I am a candidate for thy eternal wealth,' 'O thou of ascetic wealth, returned Rama, 'My gold and whatever other wealth I had, have all been given away unto Brahmanas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1183,6 +1341,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This earth also, to the verge of the sea, decked with towns and cities, as with a garland of flowers, I have given unto Kasyapa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1232,6 +1395,13 @@ _परशुरामजी बोले—_ तपोधन! मेरे प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have now my body only and my various valuable weapons left. I am prepared to give either my body or my weapons. Say, which thou wouldst have! I would give it thee! Say quickly!'
+
+"Drona answered, O son of Bhrigu, it behoveth thee to give me all thy weapons together with the mysteries of hurling and recalling them.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्राणि वा शरीरं वा वरयैतन्मयोद्यतम्।  
@@ -1277,6 +1447,11 @@ _द्रोणने कहा—_ भृगुनन्दन! आप मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Saying, 'So be it,' the son of Bhrigu gave all his weapons unto Drona,--indeed, the whole science of arms with its rules and mysteries.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा ततस्तस्मै प्रादादस्त्राणि भार्गवः।  
@@ -1296,6 +1471,11 @@ _द्रोणने कहा—_ भृगुनन्दन! आप मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accepting them all, and thinking himself amply rewarded that best of Brahmanas then, glad at heart, set out, for (the city of) his friend Drupada.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

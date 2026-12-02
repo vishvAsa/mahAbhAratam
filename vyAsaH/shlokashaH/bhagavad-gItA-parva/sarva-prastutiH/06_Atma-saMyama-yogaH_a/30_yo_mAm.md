@@ -42,6 +42,11 @@ title = "30 यो माम्"
 
 6.30 (ii) He who, having reached the highest stage of maturity, views similarity of nature with Me, i.e., sees similarity of all selves to Myself when They are freed from good and evil and when they remain in Their own essence, as declared in the Sruti, 'Stainless he attains supreme degree of eality' (Mun. U., 3.1.3); and 'sees Me in all selves and sees all selves in Me.' That is, on viewing one of Them (selves), one views another also to be the same, because of their similarity to one another. To him who perceives the nature of his own self, I am not lost on account of My similarity to him i.e., I do not become invisible to him. He (the Yogin) viewing his own self as similar to Me, always remains within My sight when I am viewing Myself, because of similarity of his self with Me. Sri Krsna describes a still more mature steps (of Yoga):
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso perceiveth Me everywhere, and perceiveth all in Me, to him I am never lost, nor to Me is he lost.'footnote{Cp. IV-35.—(Nehābhikrama &c.,) 'lost' means 'lost sight of', for says Amarakōṣa: vināśas-syād-adarśanam.'}
+</details>
 </details>
 
 </div>
@@ -160,6 +165,7 @@ of the Self in all.
 विद्वांस्तु सदैव संनिहितो भगवतोऽनुग्रहभाजनमित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ३०</summary>
 
 य इति। ‘सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनीक्षते’ इत्यस्यैवानुवादः ‘यो मां पश्यति सर्वत्र सर्वं च मयि पश्यती’ति। एतस्यात्मैकत्वदर्शनस्य फलं तु— ‘तस्याहं न प्रणश्यामि स च मे न प्रणश्यती’ति— इति विवेकः। 
@@ -181,6 +187,24 @@ of the Self in all.
 यत्तु रामानुजः— यः सर्वत्रात्मवस्तुनि च मां पश्यति, मयि सर्वमात्मवस्तु च पश्यतीति, तत्तुच्छम् ; आत्मवस्तुनीति आत्मवस्त्विति च मूलाद् बहिः पदद्वयस्य कल्पनाया अप्रमाणत्वात्। अर्थासम्भवस्तु दर्शित एव॥३०॥
 
 [[३४४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who sees Me everywhere and sees everything in Me, to him I vanish not, nor to Me does he vanish.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+य इति । य उक्तसाधनसंपत्त्या योगारूढो ब्रह्मविद्यतिर्मा सच्चिदानन्दैकरसं परं ब्रह्म सर्वत्र ब्रह्मादिस्तम्बपर्यन्तेषु भूतेषु प्रत्यगात्मस्वरूपेण स्थितं पश्यति । तथैवोक्तलक्षणे मयि परे ब्रह्मण्यव्याकृतादिस्थूलान्तं जगच्च सर्वं व्योम्नि गन्धर्वनगरवदाभासमात्रं निःसत्ताकं पश्यति तस्यैवं स्वस्य च मम च सर्वभूतस्थत्वसर्वभूताधारत्वलक्षणाभ्यां नियताभ्यां श्रुतियुक्तिबलाच्च स्वरूपेणैकत्वमेव सदैव पश्यतो ब्रह्मवित्तमस्याहं सच्चिदानन्दैकरसं परं ब्रह्म न प्रणश्यामि । प्रणाशोऽदर्शनम् । वृत्तेरविषयत्वं न गच्छामि । किंतु तिष्ठतो गच्छत आसीनस्य वा शयानस्य वाप्युन्मिषतो निमिषतो भुञ्जतो वा यथेच्छया तिष्ठतस्तद्बुद्धिवृत्तेः सदा सर्वत्र चक्षुषो रूपवत्परमानन्दमावहन्विषयो भवामीत्यर्थः । यथा घटः स्वद्रष्टुः स्वयं भिन्न एव भूत्वा विषयो भवति तथा ब्रह्मापि सर्वत्र स्वं पश्यतो ब्रह्मविदः स्वयं भिन्नमेव सद्विषयं भवति । तथात्वे ऽउदरमन्तरं कुरुते अथ तस्य भयं भवतिऽ इति श्रवणादेवं भेददृष्टेः सतोऽपि मोक्षाभावप्रसङ्गाद्भेददृष्टिं परिहर्तुमाह-स चेति । स च ब्रह्मविद्धि मे मम चिदेकरसस्य निर्विशेषस्य ब्रह्मणो न प्रणश्यति । प्रणाशो नानात्मतादात्म्यापत्तिरेव विदुषः । यथा वैधर्म्यापत्तिः पुरुषस्य नरकाद्यनर्थहेतुस्तथा ब्रह्मविदो विपरीतभावापत्तिरेव जन्माद्यनर्थहेतुर्यतस्ततोऽयं क्वचिदप्यनात्मन्यात्मभावं न करोति । किंतु देवदत्तः स्वदेह इव ब्रह्मैवाहमिति  
+स्वात्मना विषयीकृते निर्विशेषे परे ब्रह्मण्येव सर्वदाहंवृत्त्या तिष्ठतीत्यर्थः ।  
+एवं योगानुष्ठानसंभावितसम्यग्दर्शनस्य सर्वस्य ब्रह्ममात्रत्वावगाहिनः फलं सदा सर्वत्र ब्रह्मदर्शनं ब्रह्मण्यात्मत्वदर्शनं सर्वदा ब्रह्मानन्दानुभूतिश्चेति सूचयित्वाऽधुना त्वेवंलक्षणो ब्रह्मवित्तमः स्वप्रारब्धानुरूपेण देहे नानाधर्मवत्यपि सति स्वयं स्वनिष्ठयैव वर्तमानः सन् मुक्तिं प्राप्नोतीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+य इति । यो ब्रह्मात्मनिष्ठो मुनिः सर्वत्र चेतनाचेतनात्मक्रे जगति वासुदेवं मां पश्यति, पुनश्चेतनाचेतनात्मकं सर्वं जगच्च वासुदेवे मयि पश्यति, तस्य ब्रह्मात्मनिष्ठस्याहं वासुदेवो न प्रणश्यामि स्वरूपतिरोधानं न करोमि । स च ब्रह्मात्मनिष्ठो ज्ञानी मे वासुदेवस्य न प्रणश्यति कदा ऽपि मद्भावं न जहाति । तादृशं महाऽनुभावं कृपादृष्ट्या ऽवलोक्याऽनुगृह्णामीत्यर्थः ।  
+भूयो ब्रह्मज्ञानफलं स्तौति—
 </details>
 </details>
 
@@ -210,6 +234,11 @@ of the Self in all.
 तथात्वाभावात्न प्रणश्यामि इत्यादिरूढोपचारश्चायम्। अतो न
 प्रयोजनान्वेषणमिति। अत्र पुराणसम्मतिमाह **उक्तं चे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who sees Me everywhere and sees everything in Me, to him I am not lost, nor is he lost to Me. I do not disappear from his view nor does he disappear from Mine.
+</details>
 </details>
 
 </div>
@@ -225,6 +254,12 @@ of the Self in all.
 <details><summary>शङ्करनारायणः</summary>
 
 6.30 Yo Mam etc. Loss : i.e., on account of serving no purpose \[on the part of a thing\]. For example : He who does not see the all-pervasive nature of the Supreme Self, from him the Supreme Self has fled away, because It does not reveal Its own nature. Further, this aggregate of objects, which is being perceived, remains settled down in the Supreme Self, which is the very nature of their illumination (being known). Now, whosoever fails to veiw the object as such, he gets lost from the naute of that Supreme Self. For, nothing shines without It. On the other hand, he who finds Me (the Supreme Consciousness) as immanent in all - for him I am not lost; because I appear \[to him\] in my own nature. \[Again\], when he perceives objects in Me-when his perceiverhood is complete on account of the possibility of illumination and manifestation of these objects due to This - then he is not lost for the Supreme Self.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति ।  
+तस्याहं न प्रणश्यामि स च मे न प्रणश्यति ॥ ३१ ॥
 </details>
 </details>
 
@@ -309,6 +344,16 @@ of the Self in all.
 6.30 यः who; माम् Me; पश्यति sees; सर्वत्र everywhere; सर्वम् all; च
 and; मयि in Me; पश्यति sees; तस्य of him; अहम् I; न not; प्रणश्यामि
 vanish; सः he; च and; मे to Me; न not; प्रणश्यति vanishes.Commentary In this verse the Lord describes the effect of the vision of the unity of the Self or oneness.He who sees Me; the Self of all; in all beings; and everything (from Brahma the Creator down to the blade of grass) in Me; I am not lost to him; nor is he lost to Me. I and the sage or seer of unity of the Self become identical or one and the same. I never leave his presence nor does he leave My presence. I never lose hold of him nor does he lose hold of Me. I dwell in him and he dwells in Me.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who sees Me everywhere and sees all things in Me, does not lose sight of Me, nor do I of him.
+</details>
+
+<details><summary>Telang</summary>
+
+To him who sees me in everything, and everything in me, I am never lost, and he is not lost to me.
 </details>
 </details>
 

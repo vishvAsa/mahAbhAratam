@@ -163,6 +163,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "On the forenoon of that awful day, O king, the terrible battle that mangled the bodies of (so many) kings commenced. And the loud shouts, resembling leonine roars of the Kurus and the Srinjayas, both desirous of victory in battle, made both the welkin and the earth resound therewith. And a tumultuous uproar was heard mingled with the flaps of leathern fences and the blare of conches. And many were the leonine roars that rose there of men shouting against one another. And, O bull of Bharata's race, the sound of bowstrings stretched by (hands cased in) fences, the heavy tread of infantry, the furious neigh of chargers, the falling of sticks and iron hooks (on the beads of elephants), the clash of weapons, the jingle of bells of elephants rushing against one another, and the clatter of cars resembling the roar of clouds, mingled together, produced a loud uproar making one's hair stand on end. And all the Kuru warriors, reckless of their very lives and with cruel intentions, rushed, with standards upraised, against the Pandavas. And Santanu's son himself, taking up a terrible bow that resembled the rod of Death, rushed, O king, on the field of battle, against Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शान्तनवो राजन्नभ्यधावद् धनंजयम्।  
@@ -182,6 +187,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arjuna also, endued with great energy, taking up the bow Gandiva celebrated overall the world, rushed, on the field of battle, against Ganga's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +218,13 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And both those tigers among the Kurus became desirous of slaying each other.
+
+The mighty son of Ganga however, piercing in battle the son of Pritha could not make him waver. And so, O king, the son of Pandu also could not make Bhishma waver in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुभौ कुरुशार्दूलौ परस्परवधैषिणौ ।  
@@ -227,6 +244,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the mighty bowman Satyaki rushed against Kritavarman. And the battle between these two was fierce in the extreme and made the hair (of onlookers) stand on end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +276,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Satyaki afflicted Kritavarman, and Kritavarman afflicted Satyaki, with loud shouts and each weakened the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः समभवद् युद्धं तुमुलं लोमहर्षणम्।  
@@ -280,6 +307,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And pierced all over with arrows those mighty warriors shone like two blossoming Kinsukas in spring adorned with flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +344,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the mighty bowman Abhimanyu battled with Vrihadvala. Soon, however, in that encounter, O king, the ruler of Kosala cut off the standard and overthrew the charioteer of Subhadra's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +384,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Subhadra then upon the overthrow of his charioteer, was filled with wrath and pierced Vrihadvala, O king, with nine shafts, and with a couple of sharp arrows that grinder of foes also cut off (Vrihadvala's) standard, and with one (more) cut off one of the protectors of his car-wheels and with the other his charioteer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौभद्रस्तु ततः क्रुद्धः पातिते रथसारथौ।  
@@ -367,6 +409,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those chastisers of foes continued to weaken each other with sharp arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +447,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhimasena struggled in battle with thy son Duryodhana, that mighty car-warrior, proud and inflated, who had injured (the sons of Pandu).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानिनं समरे दृप्तं कृतवैरं महारथम् ॥ १८ ॥  
@@ -426,6 +478,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both of those foremost (princes) among the Kurus, are tigers among men and mighty car-warriors. And they covered each other, on the field of battle, with their arrowy showers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुभौ नरशार्दूलौ कुरुमुख्यौ महाबलौ ॥ १९ ॥  
@@ -451,6 +508,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding those high-souled and accomplished warriors conversant with all modes of warfare, all creatures were filled with amazement of Bharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +545,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Dussasana, rushing against that mighty car-warrior Nakula, pierced him with many sharp arrows capable of penetrating into the very vitals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनस्तु नकुलं प्रत्युद्याय महाबलम् ॥ २१ ॥  
@@ -509,6 +576,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Madri, then, laughing the while, cut off, with sharp arrows (of his), adversary's standard and bow, and then he struck him with five and twenty small-headed arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +616,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy son, however, then, who can with difficulty be vanquished, slew in that fierce encounter the steeds of Nakula and cut off his standard.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रस्तु तव दुर्धर्षो नकुलस्य महाहवे।  
@@ -563,6 +640,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Durmukha rushing against the mighty Sahadeva battling in that terrific encounter, pierced him with a shower of arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -584,6 +666,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The heroic Sahadeva then, in that fearful battle, overthrew Durmukha's charioteer with an arrow of great sharpness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्ततो वीरो दुर्मुखस्य महारणे।  
@@ -604,6 +691,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both of them, irrepressible in fight, approaching each other in combat, and each attacking the other and desirous of warding off the other's attack, began to strike terror into each other with terrible shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावन्योन्यं समासाद्य समरे युद्धदुर्मदौ।  
@@ -623,6 +715,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And king Yudhishthira himself encountered the ruler of the Madras. The chief of the Madras then in his very sight cut off in twain Yudhishthira's bow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +743,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon the son of Kunti, throwing aside that broken bow, took up another that was stronger and capable of imparting a greater velocity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदपास्य धनुश्च्छिन्नं कुन्तीपुत्रो युधिष्ठिरः।  
@@ -668,6 +770,13 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king then, with straight arrows, covered the ruler of the Madras, and in great wrath said, 'wait, wait'.
+
+And Dhrishtadyumna, O Bharata rushed against Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -701,6 +810,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Drona, then, in great wrath, cut off in that encounter the hard bow of the high-souled prince of Panchala that was capable of always taking the lives of foes. And at the same time he shot in that conflict a terrible arrow that was like a second rod of Death. And the arrow shot penetrated the body of the prince.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरं चैव महाघोरं कालदण्डमिवापरम् ॥ ३२ ॥  
@@ -727,6 +841,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking up then another bow and fourteen arrows, the son of Drupada pierced Drona in that encounter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +876,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And enraged with each other, they battled on fiercely.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौमदत्तिं रणे शङ्खो रभसं रभसो युधि।  
@@ -781,6 +905,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the impetuous Sankha encountered Somadatta's son who was equally impetuous in battle and addressed him, O king, saying 'wait, wait'. And that hero then pierced his (adversary's) right arm in that combat. And thereupon the son of Somadatta struck Sankha on the shoulders.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -852,6 +981,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the battle that ensued between those two proud heroes, O king, soon became as terrible as a combat between the gods and the Danavas. And that mighty car-warrior Dhrishtaketu of immeasurable soul, with wrath excited, rushed in battle, O king, against Valhika, the very embodiment of wrath. Valhika, then, O king, setting up a leonine roar, weakened the wrathful Dhrishtaketu with innumerable arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्लीकस्तु रणे राजन् धृष्टकेतुममर्षणः।  
@@ -872,6 +1006,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king of the Chedis, however, exceedingly provoked, quickly pierced Valhika in that encounter with nine arrows. Like an infuriate elephant against an infuriate elephant, in that combat they roared against each other repeatedly, both exceedingly enraged.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेदिराजस्तु संक्रुद्धो बाह्लीकं नवभिः शरैः।  
@@ -891,6 +1030,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they encountered each other with great wrath and looked like the planets Angaraka and Sukra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -917,6 +1061,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Ghatotkacha of cruel deeds encountered the Rakshasa Alamvusha of cruel deeds like Sakra (encountering) Vala in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसं रौद्रकर्माणं क्रूरकर्मा घटोत्कचः।  
@@ -937,6 +1086,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Ghatotkacha, O Bharata, pierced that infuriate and powerful Rakshasa with ninety keen-edged shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कचस्ततः क्रुद्धो राक्षसं तं महाबलम्।  
@@ -956,6 +1110,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Alamvusha also in that combat pierced the mighty son of Bhimasena in many places with straight arrows (of his).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -982,6 +1141,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And mangled with arrows they shone in that encounter like the mighty Sakra and the powerful Vala in the combat (of old) between the celestials and the Asuras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यभ्राजेतां ततस्तौ तु संयुगे शरविक्षतौ।  
@@ -1005,6 +1169,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The powerful Sikhandin, O king, rushed against Drona's son, Aswatthaman, however deeply piercing the angry Sikhandin stationed (before him) with a keen-edged shaft, caused him to tremble, Sikhandin also, O king, smote Drona's son with a sharp-whetted shaft of excellent temper.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1045,6 +1214,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they continued in that encounter to strike each other with various kinds of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगदत्तं रणे शूरं विराटो वाहिनीपतिः।  
@@ -1064,6 +1238,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And against the heroic Bhagadatta in battle, Virata, the commander of a large division, rushed impetuously, O king, and then commenced (their) combat. Virata, exceedingly provoked, poured on Bhagadatta an arrowy shower like, O Bharata, the clouds showering rain on the mountain breast. But Bhagadatta, that lord of the earth, speedily enveloped Virata in that encounter (with arrows) like the clouds enveloping the risen sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1111,6 +1290,13 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kripa, the son of Saradwat, rushed against Vrihadkshatra, the ruler of the Kaikeyas.
+
+And Kripa, O Bharata, enveloped him with a shower of arrows. Vrihadkshatra also shrouded the infuriate son of Gautama with an arrowy downpour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहत्क्षत्रं तु कैकेयं कृपः शारद्वतो ययौ।  
@@ -1138,6 +1324,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those warriors, then, having slain each other's steeds and cut off each other's bows, were both deprived of their cars. And exceedingly enraged, they then approached each other for fighting with their swords.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1168,6 +1359,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the combat which then took place between them was terrible in aspect and unparalleled. That chastiser of foes, king Drupada, then, in great wrath rushed against Jayadratha, the ruler of the Sindhus, cheerfully waiting (for battle).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदस्तु ततो राजन् सैन्धवं वै जयद्रथम्।  
@@ -1194,6 +1390,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The ruler of the Sindhus pierced Drupada in that combat with three shafts, and Drupada pierced him in return.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सैन्धवको राजा द्रुपदं विशिखैस्त्रिभिः।  
@@ -1214,6 +1415,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the battle that took place between them was terrible and fierce, and productive of satisfaction in the hearts of all the spectators and resembling a conflict between the planets Sukra and Angaraka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोस्तदभवद् युद्धं घोररूपं सुदारुणम्।  
@@ -1233,6 +1439,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vikarna, son to thee, with fleet steeds, rushed against the mighty Sutasoma and the combat between them commenced.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1259,6 +1470,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vikarna, however, although he pierced Sutasoma with many arrows, failed to make him waver. Neither could Sutasoma make Vikarna waver.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकर्णः सुतसोमं तु विद्‌ध्वा नाकम्पयच्छरैः।  
@@ -1278,6 +1494,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that appeared wonderful (to all).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1309,6 +1530,13 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And against Susarman, that mighty car-warrior and tiger among men, viz., Chekitana of great prowess, rushed in exceeding wrath for the sake of the Pandavas. And Susarman also, O great king, in that encounter checked the advance of that mighty car-warrior Chekitana with plentiful shower of arrows.
+
+And Chekitana also, greatly provoked, showered on Susarman, in that terrible conflict, a shower of arrows like a mighty mass of clouds showering rain on the mountain breast.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1350,6 +1578,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sakuni, endued with great prowess, rushed, O king, against Prativindhya of great prowess, like a lion against an infuriate elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकुनिः प्रतिविन्ध्यं तु पराक्रान्तं पराक्रमी।  
@@ -1369,6 +1602,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon the son of Yudhishthira, in exceeding wrath, mangled Suvala's son in that combat, with sharp arrows, like Maghavat (mangling) a Danava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1390,6 +1628,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sakuni also, in that fierce conflict, pierced Prativindhya in return and mangled that warrior of great intelligence with straight arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकुनिः प्रतिविन्ध्यं तु प्रतिविध्यन्तमाहवे।  
@@ -1409,6 +1652,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Srutakarman rushed in battle, O great king, against that mighty car-warrior Sudakshina of great prowess, the ruler of the Kamvojas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1430,6 +1678,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sudakshina, however, O great king, piercing that mighty car-warrior, viz., the son of Sahadeva, failed to make him waver (for he stood) like the Mainaka mountain (against the assaults of Indra).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदक्षिणस्तु समरे साहदेविं महारथम्।  
@@ -1449,6 +1702,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon Srutakarman, exceedingly provoked, weakened that mighty car-warrior of the Kamvojas with innumerable arrows and mangled him in every part of his body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1476,6 +1734,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Iravan, that chastiser of foes, in great wrath and exerting carefully, rushed in battle against the wrathful Srutayush.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इरावानथ संक्रुद्धः श्रुतायुषमरिंदमम् ।  
@@ -1501,6 +1764,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The powerful son of Arjuna, that mighty car-warrior, then slaying the steeds of his adversary, set up a loud roar, and thereupon, O king, all the warriors (who saw the feat) praised him greatly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्जुनिस्तस्य समरे हयान् हत्वा महारथः।  
@@ -1520,6 +1788,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Srutasena also, exceedingly provoked, slew in that conflict the steeds of Falguni's son with a powerful mace, and the battle between them continued.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1546,6 +1819,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vinda and Anuvinda, those two princes of Avanti, approached in battle that mighty car-warrior the heroic Kuntibhoja at the head of his troops accompanied by his son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विन्दानुविन्दावावन्त्यौ कुन्तिभोजं महारथम् ।  
@@ -1570,6 +1848,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And wonderful was the prowess we beheld of those two princes on that occasion, for they fought on very cooly though battling with a large body of troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1596,6 +1879,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Anuvinda hurled a mace at Kuntibhoja, but Kuntibhoja quickly covered him with a shower of arrows. And the son of Kuntibhoja pierced Vinda with many arrows, and the latter also pierced him in return.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुविन्दस्तु गदया कुन्तिभोजमताडयत् ।  
@@ -1620,6 +1908,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the combat (between them) looked very wonderful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1647,6 +1940,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Kekaya brothers, O sire, at the head of their troops, encountered in battle the five Gandhara princes with their troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केकया भ्रातरः पञ्च गान्धारान् पञ्च मारिष।  
@@ -1667,6 +1965,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thy son Viravahu battled with that best of car-warriors Uttara, the son of Virata and pierced him with nine arrows. And Uttara also pierced that hero with sharp-edged arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1696,6 +1999,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the ruler of the Chedis, O king, rushed in battle against Uluka. And he pierced Uluka with a shower of arrows, and Uluka also pierced him with sharp arrows furnished with excellent wing. And the combat that took place between them, O king, was fierce in the extreme, for unable to vanquish each other, they mangled each other terribly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेदिराट् समरे राजन्नुलूकं समभिद्रवत् ॥ ७८ ॥  
@@ -1724,6 +2032,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus in that general engagement thousands of single combats took place between men on car, warriors on elephants and horsemen, and foot-soldiers, of their side and thine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1776,6 +2089,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For a short while only that engagement offered a beautiful sight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तमिव तद् युद्धमासीन्मधुरदर्शनम् ।  
@@ -1816,6 +2134,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon, however, O king, it became furious and nothing could be discovered. In the battle (that ensued) elephants rushed against elephants, car-warriors against car-warriors, steed against steed and foot-soldier against foot-soldier. The conflict then became confused and fierce in the extreme, of heroes rushing against each other in the melee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युद्धं सुदुर्धर्षं व्याकुलं समपद्यत।  
@@ -1835,6 +2158,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the celestial Rishi, and Siddhas and Charanas, that were present there, beheld that terrific battle to resemble the combat of the gods and the Asuras. And elephants in thousands, and cars also in thousands, and vast bodies of infantry, O sire, seemed to alter their character.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1880,6 +2208,11 @@ _संजय कहते हैं—_ प्रजानाथ! उस भय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O tiger among men, it was seen that cars and elephants and steeds and infantry fought with each other repeatedly on the same places.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

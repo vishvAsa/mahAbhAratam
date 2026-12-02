@@ -42,6 +42,11 @@ title = "18 ऊर्ध्वङ् गच्छन्ति"
 'middle'. This is mostly suffering, as it is characterised by rirths.
 Those of Tamasic nature 'stoop down' into lower levels, as Tamas grows ever worse in them. They go 'downwards' i.e., to the lowest state among human beings, then to the condition of animals; then to that of worms; insects etc., then of immovable things, and even to the condition of shrubs and creepers, and ultimately to the condition of stones, wood, clod of earth, straw etc. Sri Krsna now teaches about the manner of those in whom the Sattva has gradually increased by adopting special holy food and performance of special disinterested deeds, and who thus rise upward by transcending the Gunas.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Upward rise those fixed in Satva; in the middle stay those of Rajas; downward go those fixed in the low impulses of Tamas-quality.'
+</details>
 </details>
 
 </div>
@@ -142,6 +147,7 @@ knowledge. Hence the Lord says:
 भावः।
 </details>
 
+
 <details><summary>रामरायः - १८</summary>
 
 ऊर्ध्वमिति। ये आमरणं सत्त्वस्थास्ते मरणानन्तरमूर्ध्वं गच्छन्ति। ये त्वेवमामरणं रजःस्थास्ते मरणानन्तरं पुनरपि मध्य एव तिष्ठन्ति। ये त्वामरणं तमःस्थास्ते मरणानन्तरमधो गच्छन्ति। उत्पद्यन्त इति। देवादिजन्म लभन्त इत्यर्थः। सत्त्वगुणस्य या वृत्तयः, तासु स्थिताः। सात्त्विककार्यपरा इत्यर्थः। मध्ये तिष्ठन्ति मनुष्येष्वेवोत्पद्यन्ते। राजसाः रजोगुणवृत्तिस्थाः। राजसकर्मकर्तार इत्यर्थः। [^१_७५४]तामस इति। तमोगुण इत्यर्थः। स्वार्थेऽण्। उत्कृष्टत्वाद् देवादिजन्मन ऊर्ध्वस्थत्वम् , अपकृष्टत्वात् पश्वादिजन्मनोऽधःस्थत्वम् , उत्कर्षापकर्षरहितत्वान्मनुष्यजन्मनो मध्यस्थत्वमिति भावः। पुण्यप्रयुक्तत्वाद् देवजन्मोत्कृष्टम् , पापप्रयुक्तत्वात् पश्वादिजन्मापकृष्टम् , उभयात्मकत्वान्मनुष्यजन्म मध्यस्थमिति बोध्यम्। 
@@ -151,6 +157,22 @@ knowledge. Hence the Lord says:
 [[७५४]]
 
 ऊर्ध्वं गच्छन्ति मुच्यन्त इति रामानुजः, तदयुक्तम्— ‘नास्त्यकृतः कृतेने’ति श्रुत्या सात्त्विककर्मकरणादपि मुक्त्यसम्भवात्। मुक्तेर्ब्रह्मभावलक्षणाया ऊर्ध्वस्थत्वासम्भवाच्च। परिपूर्णं हि ब्रह्म॥१८॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Those who follow Sattva go upwards; the Râjasic remain in the middle; and the Tâmasic, who follow in the course of the lowest guṇa, go downwards.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ऊर्ध्वमिति । सत्त्वस्थाः मोक्षेच्छया सत्त्वगुणोत्पन्ने सदसद्विवेकज्ञाने ज्ञानकार्ये च परमेश्वरोपास्यादौ ये तिष्ठन्ति ते सत्त्वस्थाः पुरुषाः ऊर्ध्वं ऊर्ध्वलोकं ब्रह्मविष्ण्वादिस्यानं गच्छन्ति । राजसा रजोगुणनिष्पन्ने ज्ञाने कामसंकल्पादिगुणयुक्ते ज्ञानकार्ये च श्रौतादौ कर्मणि भोगेच्छया ये तिष्ठन्ति ते राजसाः पुरुषाः मध्ये ब्रह्मतिर्यग्लोकयोरन्तराले गमागमाभ्यां देवलोके मनुष्यलोके च तिष्ठन्ति । जघन्यो निकृष्टो यस्तमोगुणस्तद्वृत्तौ तमःप्रधाने ज्ञाने सदसद्विवेकवर्जिते कर्मणि वा ये तिष्ठन्ति ते जघन्यगुणवृत्तिस्थास्तामसाः पुरुषाः कृत्याकृत्यविवेकज्ञानशून्या अधो गच्छन्ति तिर्यग्योनिषु जायन्ते पुनःपुनर्म्रियन्त इत्यर्थः १८ ऽत्रिभिर्गुणमयैर्भावैःऽ इति ऽदेवी ह्येषा गुणमयी मम माया दुरत्ययाऽ इति. ऽकारणं गुणसङ्गोऽस्यऽ इति च यदुक्तं गुणानां मोहकत्वं दुर्जयत्वं सदसद्योनिषु जन्मकारणत्वं च तस्यैव विस्पष्टत्वाय पुनरपि ऽसत्त्वं रजस्तमःऽ इत्यादिना गुणानामेव सुखज्ञानतृष्णासक्तिकर्मप्रवृत्तिप्रमादालस्यनिद्रादिषु संजकत्वेन पुरुषस्याविद्यादिदोषवतो गुणतत्कार्येन्वहंममेति मिथ्याज्ञानेन तिष्ठतो देवमर्त्यतिर्यग्योनिषु जन्माद्यनर्थकारणत्वं प्रतिपाद्याधुना ऽमामेव ये प्रपद्यन्ते मायामेतां तरन्ति तेऽ इत्युक्तरीत्या शास्त्राचार्यप्रसादेन मदनुग्रहेण च सम्यग्विविच्य, विज्ञातात्मानात्मस्वरूपो ब्रह्मविद्यतिर्गुणसङ्गकृतार्थं विज्ञायोनात्मवासनायाः स्वयमवशो भूत्वा प्रत्यग्दृष्टिममुञ्चानः सन् सर्वास्ववस्थासु सर्वदा गुणानामेव कर्तृत्वं कारयितृत्वं भोक्तृत्वं च स्वस्यासङ्गत्वं गुणतत्कार्यतदवस्थासाक्षित्वं च पश्यन् सदात्मनिष्ठया सकार्यांस्त्रीन् गुणानतीत्य मुक्तो भवतीति प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ऊर्ध्वमिति । सत्त्वस्थाः सत्त्वगुणप्रधानाः पुरुषा ऊर्ध्वमुच्चस्थानं गच्छन्ति, देवलोकादिषूत्पद्यन्ते । राजसा रजोगुणप्रधानाः पुरुषा मध्ये तिष्ठन्ति, मनुष्ययोनिषु जायन्ते । जघन्यश्चासौ गुणश्चेति जघन्यगुणस्तमोगुणः, तस्य वृत्तिः निद्राऽऽलस्यादिः, तस्मिन् तिष्ठन्तीति जघन्यगुणवृत्तिस्थाः तमोगुणप्रधाना मूढा अधो गच्छन्ति, पश्चाद्योनिषूत्पद्यन्ते ।  
+‘कारणं गुणसङ्गो ऽस्य सदसद्योनिजन्मसु’ इति पूर्वाध्याये संक्षेपतो यो ऽर्थो ऽभिहितः, तमेतमर्थम् ‘सत्त्वं रजस्तम इति गुणाः प्रकृतिसंभवाः’ इत्यारभ्य सत्त्वादिगुणस्वरूपं गुणानां बन्धकत्वं तत्तद्गुणप्रधानस्य गतिरपि च एतत्सर्वं क्रमेण व्याख्यातम् । एतावती द्वैतनिष्ठा संसारगतिः । यत एतत्सर्वं क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्याज्ञानकल्पितमतः सर्वं मिथ्यैव । ततः परं यद्वक्तव्यमद्वैतनिर्गुणब्रह्मात्मसम्यग्ज्ञानं तदुच्यते—
 </details>
 </details>
 
@@ -168,6 +190,11 @@ knowledge. Hence the Lord says:
 
 ॥14.18॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Upwards go those who are in Satva; those in Rajas remain in the middle; those in ignorance, the effect of the lowest quality, the Tamasas, go down.
+</details>
 </details>
 
 </div>
@@ -177,12 +204,18 @@ knowledge. Hence the Lord says:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥14.16 -- 14.20॥ कर्मण इत्यादि अश्नुते इत्यन्तम्। अत्र केचिदसंबद्धाः श्लोकाः कल्पिताः; पुनरुक्तत्वात् ( पुनरुक्तार्थत्वात्) ते त्याज्या एव। एतद्गुणातीतवृत्तिस्तु +++(N गुणातीतश्रुतिस्तु)+++ मोक्षायैव कल्पते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 14.18 See Comment under 14.20
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः ।  
+जघन्यगुणवृत्तिस्था अधो गच्छन्ति तामसाः ॥ १८ ॥
 </details>
 </details>
 
@@ -263,6 +296,16 @@ in the middle; तिष्ठन्ति dwell; राजसाः the Rajasic
 abiding in the function of the lowest Guna; अधः downwards; गच्छन्ति go;
 तामसाः the Tamasic.Commentary Those who abide in Sattva become the lords of heaven after giving up the physical body. The Rajasic are rorn on this earth as human beings. The Tamasic go downwards; i.e.; they will be born in the wormbs of cattle and beasts. They may take their birth amongst the lowest grades of human beings. The lowest grades of human beings are only brutes though they have assumed human form. Their actions are brutal. Therefore it is not necessary for them to enter into animal incarnation.Man identifies himself with Nature on account of the force of ignorance or illusory knowledge and gets attached to the alities of Nature. This is the cause of his birth in the wombs of high or low creatures. He feels; I am happy; miserable or deluded; on account of the attachment to the Gunas.The nature of the Gunas; their functions;
 how they bind a man to the Samsara; the effects of each Guna when it is predominant; and the plane reached by the man when he is under the influence of a particular Guna are described in the previous verses. Now the Lord describes in the following verse that liberation comes when one knows Him Who is above the three Gunas.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those who abide in Sattva go upwards (to higher spheres), the Rājasika dwell in the middle (spheres), and the Tāmasika, dwelling in the functions of the lowest Guna, go downwards (to lower spheres.)
+</details>
+
+<details><summary>Telang</summary>
+
+Those who adhere to (the ways of) goodness go up; the passionate remain in the middle; while those of the qualities of darkness, adhering to the ways of the lowest quality, go down.
 </details>
 </details>
 

@@ -51,6 +51,11 @@ title = "40 नेहाभिक्रमनाशोऽस्ति"
 2.40 Here, in Karma Yoga, there is no loss of 'Abhikrama' or of effort that has been put in; 'loss' means the loss of efficacy to bring about the fruits. In Karma Yoga if work is begun and left unfinished, and the continuity is broken in the middle, it does not remain fruitless, as in the case of works undertaken for their fruits. No evil result is acired if the continuity of work is broken. Even a little of this Dharma known as Karma Yoga or Niskama Karma (unselfish action without desire for any reward) gives protection from the great fear, i.e., the fear of transmigratory existence. The same purport is explained later thus:
 'Neither in this world nor the next, O Arjuna, there is annihilation for him' (6.40). But in works, Vedic and secular, when there is interruption in the middle, not only do they not yield fruits, but also there is accrual of evil. Now, Sri Krsna distinguishes the Buddhi or mental disposition concerned with those acts which constitute a means for attaining release from those which are concerned with the acts meant for gaining the desired objects:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'In this¹ there is no loss of effort, nor can any harm accrue. Even an iota of this Dharma² saves from great fear.'
+</details>
 </details>
 
 </div>
@@ -203,6 +208,7 @@ mundance existence characterized by death, birth, etc.
 प्रहास्यसि इति।
 </details>
 
+
 <details><summary>रामरायः - ४०</summary>
 
 नेहेति। इहाभिक्रमनाशो नास्ति, प्रत्यवायो न विद्यते, अस्य धर्मस्य स्वल्पं लेशोऽपि महतो भयात् त्रायते अनुष्ठातारमिति शेषः। मोक्षमार्ग इति। परम्परया कर्मयोगस्यापि मोक्षहेतुत्वादिति भावः। कृष्यादेरिति। कृष्यादेः प्रारम्भस्य यथा नाशोऽस्ति तद्वदित्यर्थः। ननु प्रारम्भस्य कथं नाशः, प्रारब्धस्य तु भवेन्नाश इत्यत आह— नानैकान्तिकमिति। प्रारम्भस्य फलव्यभिचारित्वमेव नाश इत्यर्थः। कृष्यादिप्रारम्भस्य तु न नियतं फलं, वर्षाभावतदाधिक् यादिना निष्फलत्वसम्भवात्। योगविषयप्रारम्भस्य तु नियतं फलमित्यर्थः। ननु प्रारब्धे योगे अपरिसमाप्ते सति कथं योगप्रारम्भस्यानैकान्तिकं फलं नेति? अत आह— स्वल्पमपीति। योगस्यारम्भमात्रादपि संसारभयनिवृत्तिर्भवेत् , किं पुनर्योगस्य परिसमाप्तेरिति द्योतयितुं स्वल्पमपीत्यपिपदम्। ननु रोगनिवृत्त्यर्थं क्रियमाणे चिकित्सात्मके योगे असमाप्ते सति प्रत्यवायोऽस्ति, पूर्वापेक्षया समधिकतरव्याधिविजृम्भदर्शनात्। तथा संसारनिवृत्त्यर्थं क्रियमाणे कर्मयोगे असमाप्ते सति संसारविजृम्भरूपप्रत्यवायः स्यादिति, अत आह— प्रत्यवायो न विद्यत इति। कर्मयोगस्यासमाप्तौ दोषो न विद्यते, परं तु संसारो यथापूर्वं वर्तते इत्यर्थः। यद्वा चिकित्साया अकरणे रोगस्य वृद्धिरूपः प्रत्यवायो विद्यते यथा, तद्वत् कर्मयोगस्याकरणे दोषोऽस्ति किमिति? अत आह— प्रत्यवाय इति। अकरणे दोषः प्रत्यवायः इति शास्त्रवित्समयः; सन्ध्या- वन्दनादिवत् कर्मयोगस्याकरणे नास्ति प्रत्यवाय इत्यर्थः। न च - सन्ध्यावन्दनादिनित्यकर्मविधानमेव कर्मयोग इति कृत्वा कथमुच्यते सन्ध्यावन्दनादिवदिति - वाच्यम् , ईश्वराराधनबुद्ध्या कर्मानुष्ठानस्यैव कर्मयोगत्वात् , नित्यकर्मविधानस्य फलाभिसन्धिपूर्वकत्वाच्च। नित्यकर्मानुष्ठानमेव फलाभिसन्ध्या[^१_१०३] विरहितं सत् कर्मयोग इत्युच्यत इति भावः। अथवा रोगनिवृत्त्यर्थं चिकित्सायां क्रियमाणायां यथा रसौषध्यादिमारणरूपजीवहिंसावत्त्वेन नरकपातलक्षणः प्रत्यवायोऽस्ति कर्तुस्तथा कर्मयोगानुष्ठातुर्नास्ति प्रत्यवायः, कर्मयोगे हिंसाऽभावात्। न चात्रापि पशुहिंसादिकमस्तीति वाच्यम् , ‘अग्नीषोमीयं पशुमालभेते’त्यादिशास्त्राद् विहितस्य पश्वालम्भनादे- रहिंसात्वात्। न च ‘मा हिंस्यात् सर्वा भूतानि’ इति निषिद्धैव हिंसेति वाच्यम् , [^२_१०३]सामान्यविधित्वात् तस्य। विशेषविधिना हि सामान्यविधिर्बाध्यते। न च पश्वालम्भनस्य पशुदुःखहेतुत्वात् कुतो न हिंसात्वमिति वाच्यम् , यज्ञादावालम्भितस्य[^३_१०३] पशोः स्वर्गलाभात्। यद्वा चिकित्सायां क्रियमाणायां व्याधिनिवृत्तिरवश्यं भवतीति वक्तुं न शक् यते, प्राणिकर्मविपाकस्य विचित्रत्वात् ; प्रत्युत व्याध्यतिशयो मरणं वा भविष्यतीत्यस्ति दोषश्चिकित्साकरणे। एवं कर्मयोगस्य करणे नास्ति यः कश्चिद् दोषः, नियतफलत्वात् कर्मयोगस्य। यद्यपि चिकित्साया अकरणेऽपि तदुभयं भविष्यति, तथापि तत्करणेऽपि तदुभयसत्त्वात् तत्करणस्य दुष्टत्वमिति बोध्यम्। 
@@ -219,6 +225,23 @@ mundance existence characterized by death, birth, etc.
 
 [^१_१०४]: सप्तम्यन्ताद् वतिरित्यर्थः।
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+There is no loss of effort here, there is no harm. Even a little of this devotion delivers one from great fear.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नेहेति । इह मोक्षैकप्रयोजने उक्तकर्मयोगे नाभिक्रमनाशोऽस्ति अभिक्रम उपक्रमः कर्मण आरम्भस्तस्य नाशो नास्ति । कृषिवाणिज्यादावारब्धे सति क्वचित्फलति क्वचिन्न फलति न तथेढं किंतु नियतफलवदेव भवति भुक्तिवत् । अत्र प्रत्यवायो न विद्यते ज्ञानाज्ञानकृतकर्मनियमादिलोपकृतो दोषः राजाज्ञावन्नानर्थाय कल्पते । अस्य भक्त्या क्रियमाणस्येश्वराराधनात्मकस्य वेदोक्तस्य धर्मस्य संबन्धि स्वल्पमपि केवलाग्निहोत्रं वा श्रौतमौपासनं वा स्मार्तं श्रद्धया कृतं कर्म चित्तशुद्धिजननद्वारा ज्ञानहेतुत्वात् कर्तारं महतो भयाज्जननमरणदुःखात्त्रायते रक्षत्यतो मुमुक्षोः श्रौतं स्मार्तं चोभयं वा श्रद्धाभक्तिभ्यामकामनयेश्वरप्रीतयै यथाशक्त्यवश्यं कर्तव्यमीश्वरप्रीत्यर्थमेव कृतेन कर्मणा पुमान् तरति नान्यथेति सूचितं भवति ।  
+योगविषयिण्या बुद्ध्या विशिष्टः पुमान् तरतीत्युक्तं योगविषयिणी बुद्धिः कीदृश्याकाङ्क्षायां तस्याः स्वरूपं वदन् तदितरबुद्धिविशिष्टानां न कदाचित्तरणमस्तीति सूचयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नेति । इह निष्कामतया ऽनुष्ठिते कर्मयोगे ऽभिक्रमः उपक्रमः, तस्य नाशः निष्फलत्वं नास्ति, फलाभिसंधिविकलत्वात् । अभिक्रमनाशाभावे ऽपि किंचिद्वैगुण्यात्प्रत्यवायः स्यादिति तत्राह—न विद्यत इति । कामिनो विगुणं कर्म फलोपधायकं न भवत्येव । तद्विपरीतस्य फलाभिसंधिविकलत्वेन स्वानुष्ठिते कर्मणि किंचिद्वैगुण्यपदं गते ऽपि प्रत्यवायात्मको दोषो न विद्यते । प्रत्यवायाभावे ऽपि जन्मादिभयत्राणं कथं स्यादिति तत्राह— त्रायत इति । ईश्वरप्रसादार्थं निष्कामतया ऽनुष्ठितस्यास्य धर्मस्य स्वल्पमप्युपक्रममात्रमपि चित्तशुद्धिगम्यज्ञानद्वारा महतो भयात् जन्ममृतिप्रदात्कर्मबन्धात् त्रायते रक्षतीत्यर्थः । कृषिवाणिज्यस्थानीयकाम्यकर्मवद्वैगुण्यान्नैष्फल्यमस्य न भवति । निष्कामकर्मणामुपात्तदुरितक्षयद्वारा चित्तशुद्धिहेतुत्वात् ‘ ज्ञानमुत्पद्यते पुंसां क्षयात्पापस्य कर्मणः । यथा ऽऽदर्शे स्वमात्मानं पश्यत्यात्मानमात्मनि ॥ ’ इति स्मृत्यनुरोधेन विशुद्धचित्तस्य ज्ञानसंभवात् ज्ञानद्वारा कर्मबन्धनिऱासकत्वान्नाकिंचित्करतेति भावः ।  
+भगवदुक्तबुद्धिद्वयातिरिक्तानां बुद्धीनां विद्यमानत्वात्कथं बुद्धिद्वयमेव भगवतोपदिष्टमिति तत्राह—
+</details>
 </details>
 
 </div>
@@ -234,6 +257,11 @@ mundance existence characterized by death, birth, etc.
 <details><summary>जयतीर्थः</summary>
 
 ॥2.40॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Moreover, there is no loss here of endeavours; there arises no evil; even a little of this duty saves (man) from the great fear.
 </details>
 </details>
 
@@ -252,6 +280,33 @@ mundance existence characterized by death, birth, etc.
 <details><summary>शङ्करनारायणः</summary>
 
 2.40 Neha etc. Here in this determinate knowledge there arises no loss through transgression, an offence due to negligence; because negligence is \[itself\] absent there. And just as a burning oil in the boiler get cooled soon, due to a limited antity of sandal (put in it), in the same way due to this knowledge of Yoga-eventhough it is very little-the great danger in the form of the cycle of birth-and-death perishes completely. And this knowledge is not introduced as a new thing. Then what ;
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नेहातिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते ।  
+स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात् ॥ ४१ ॥
+
+इह वक्तुं प्रक्रान्ते कर्मयोगे चित्तवृत्तिनिरोधलक्षणयोगवत्  
+अतिक्रमनाशो नास्ति । स हि  
+यथोपदिष्टक्रमस्वभ्यस्तसमस्तभूमिकाभिर्निर्वर्त्यस्वरूपत्वात्  
+पूर्वपूर्वभूमिकानामनवाप्तावुत्तरोत्तरभूमिकारोहणरूपक्रम्  
+ओल्लंघनलक्षणेऽतिक्रमे सति विनश्यति स्वरूपमेव न लभते । स  
+तादृशो विनाश इह योगे समनन्तरवक्ष्यमाणोपपत्त्या न विद्यते ।  
+तथा तत्र तत्तदंगवैकल्यादसम्यगनुष्ठिते  
+व्याध्यादिर्वर्तमानशरीरानुभवनीयः  
+पुनर्गर्भवासदुःखादिर्भविष्यच्छरीरानुभवनीयः प्रत्यवायः  
+अनिष्टयोगः संभवति, इह तु पूर्ववत् सोऽपि न विद्यते यतः अस्य  
+धर्मस्य यथोक्तज्ञानपूर्वतया  
+शास्त्रचोदितस्वकर्मानुष्ठानसमाधिरूपस्य सदाचारविशेषस्य  
+सम्बन्धि स्वल्पमपि परिमितकाललवानुभूतस्वरूपं महतः  
+समस्तभवहेनोरनात्मन्यात्मप्रत्ययलक्षणात् भयात्  
+साध्वसादनुष्ठातारं योगिनं त्रायते परिरक्षति  
+पुनस्तत्सम्बन्धं तिरस्करोतीत्यर्थः । अत्र हि धर्मे  
+सततमनस्तमितसमस्तवस्तुप्रथैकहेतुसामान्यसंविद्रूपपरप्रका"  
+सैकलक्षणस्वात्मप्रत्यवमर्शो निरुत्तरः समाधिः  
+सकृद्विभातत्वेनैव निर्वर्त्यसंपूर्णस्वरूपो विधीयते । सच  
+विभातमात्रः संपूर्णं फलं सम्पादयति । तथाच वक्ष्यति
 </details>
 </details>
 
@@ -342,6 +397,16 @@ great; भयात् fear.Commentary If a religious ceremony is left uncomplet
 But it is not so in the case of Karma Yoga because every action causes immediate purification of the heart.In agriculture there is uncertainty.
 The farmer may till the land; plough and sow the seed but he may not get a crop if there is no rain. This is not so in Karma Yoga. There is no uncertainty at all. Further; there is no chance of any harm coming out of it. In the case of medical treatment great harm will result from the doctors injudicious treatment if he uses a wrong medicine. But it is not so in the case of Karma Yoga. Anything done; however little it may be;
 in this path of Yoga; the Yoga of action; saves one from great fear of being caught in the wheel of birth and death. Lord Krishna here extols Karma Yoga in order to create interest in Arjuna in this Yoga.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+In this there is no waste of any undertaking nor chance of incurring sin : even the least bit of this religion saves one from great danger.
+</details>
+
+<details><summary>Telang</summary>
+
+and even a little of this (form of) piety protects one from great danger.
 </details>
 </details>
 

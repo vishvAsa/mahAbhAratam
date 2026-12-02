@@ -29,6 +29,11 @@ title_full = "168 कौरवपक्षके रथियों और अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Both the brothers Achala and Vrisha are Rathas. Invincible (in battle) they will slay thy foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचलो वृषकश्चैव सहितौ भ्रातरावुभौ।  
@@ -54,6 +59,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great strength, those tigers among men, those foremost of Gandharvas, are firm in wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलवन्तौ नरव्याघ्रौ दृढक्रोधौ प्रहारिणौ।  
@@ -75,6 +85,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Young and handsome, they are possessed of great strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +124,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards this thy ever dear friend, this one who is always boastful of his skill in battle, this one who always urgeth thee, O king, to fight with the Pandavas, this vile braggart, Karna, the son of Surya, this one who is thy counsellor, guide, and friend, this vain wight who is destitute of sense, this Karna, is neither a Ratha nor an Atiratha. Without sense, this one hath been deprived of his natural coat of mail. Always kind, he hath also been deprived of his celestial ear-rings. In consequence of the curse of Rama (his preceptor in arms) as also of the words of a Brahmana (who cursed him on another occasion), owing also to his deprivation of the accoutrements of battle, he, in my judgment, is only half a Ratha. Having approached Falguni (in battle), he will not certainly escape with life!' Hearing this, Drona, that foremost of all wielders of weapons, said, 'It is even so as thou hast said. That is not untrue! He boasteth on the eve of every battle, but yet he is seen to retreat from every engagement. Kind (out of season) and blundering, it is for this that Karna, in my judgment, is only half a Ratha!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +238,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing these words, Radha's son, expanding his eyes in rage, and afflicting Bhishma with words like sharp hooks, said unto Ganga's son these words, 'O grandsire, though I am innocent yet from thy aversion to me, thou manglest me thus, according to thy pleasure, with thy wordy arrows at every step.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामह यथेष्टं मां वाक्‌शरैरुपकृन्तसि।  
@@ -238,6 +263,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I tolerate, however, all this for the sake of Duryodhana. Indicating me as only half a Ratha, thou regardest me worthless, as if, indeed, I were a coward!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मर्षयामि च तत् सर्वं दुर्योधनकृतेन वै।  
@@ -257,6 +287,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What doubt is there in this?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +319,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not speak an untruth when I say that thou, O Ganga's son, art an enemy of the whole universe, and especially of all the Kurus! The king, however, doth not know this! Who else is there that would thus seek to disunite and abate the energy of these kings that are all equal and that are all equally brave, as thou, from thy hatred of merit, seekest to do?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +360,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Kaurava, neither years, nor wrinkles, nor wealth, nor possession of friends, would entitle a Kshatriya to be regarded as a Maharatha!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हायनैर्न पलितैर्न वित्तैर्न च बन्धुभिः।  
@@ -345,6 +390,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It hath been said that a Kshatriya acquireth eminence only through might, as Brahmanas acquire eminence through superiority in mantras, as Vaisyas through wealth, and Sudras through age.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +422,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Influenced, however, by lust and envy, and acting from ignorance, thou hast indicated Rathas and Atirathas according only to thy own caprice!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथेच्छकं स्वयं ब्रूया रथानतिरथांस्तथा।  
@@ -396,6 +451,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blessed be thou, O mighty-armed Duryodhana, judge properly!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +508,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let this wicked Bhishma, who only wrongeth thee, be abandoned by thee! Thy warriors, once disunited, can with difficulty be united again. O tiger among men, thy main army, under such circumstances, can with difficulty be united; far greater will the difficulty be in uniting an army gathered from various provinces! Behold, O Bharata, doubt (of success) hath already arisen in the hearts of thy warriors! This Bhishma weakeneth our energy in our very presence!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषां द्वैधं समुत्पन्नं योधानां युधि भारत।  
@@ -467,6 +532,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Where is the task of ascertaining the merits of Rathas, and where is Bhishma of little understanding?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +583,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I alone will withstand the army of Pandavas. Coming in contact with me, whose arrows never go for nothing, the Pandavas and the Panchalas will fly away in all directions like oxen when they come in contact with a tiger! Where, Oh, are battle, the press of armed encounter, good counsels and well-expressed words, and where is Bhishma, who is superannuated and of wicked soul, and who is impelled by the very fates to become their victim? Alone he challengeth the whole universe! Of false vision he regardeth none else as a man. It is true the scriptures teach that the words of the old should be listened to. That, however, doth not refer to those that are very old, for these, in my judgment, become children again. Alone I will exterminate the army of the Pandavas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -604,6 +679,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fame, however, of such a feat will attach to Bhishma, O tiger among kings, for this Bhishma, O monarch, hath been made by thee the commander of thy forces, and the renown always attacheth to the leader and not to those that fight under him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतः सेनापतिस्त्वेष त्वया भीष्मो नराधिप।  
@@ -628,6 +708,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will not, therefore, O king, fight as long as Ganga's son liveth!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -656,6 +741,11 @@ _भीष्म कहते हैं—_ अचल और वृषक—य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After Bhishma, however, hath been laid low, I will fight with all the Maharathas of the enemy united together!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्यतोऽयं भारो मे सुमहान् सागरोपमः।  
@@ -677,6 +767,11 @@ _भीष्मने कहा—_ सूतपुत्र! इस युद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'This burden, vast as the ocean, in the matter of Duryodhana's battle (with the Pandavas), is about to be taken up by me. I have thought of it for many years. Now that the hour is come for that terrible encounter, dissensions amongst ourselves should not be created by me. It is for this, Suta's son, that thou livest!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -702,6 +797,11 @@ _भीष्मने कहा—_ सूतपुत्र! इस युद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Else, superannuated though I am and young in years thou art, I would quell thy desire for battle and crush thy hope of life! (Thy preceptor) Rama, the son of Jamadagni, shooting his great weapons, could not cause me the slightest pain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,6 +829,11 @@ _भीष्मने कहा—_ सूतपुत्र! इस युद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What canst thou, therefore, do to me? They that are good, do not approve self-praise. Infamous wretch of thy race, know that I indulge in little boast because I am enraged.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं नैतत् प्रशंसन्ति सन्तः स्वबलसंस्तवम्।  
@@ -748,6 +853,11 @@ _भीष्मने कहा—_ सूतपुत्र! इस युद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vanquishing on a single car all the assembled Kshatriyas of the world at the Swayamvara of the daughters of the ruler of Kasi, I abducted those maidens.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -775,6 +885,11 @@ _भीष्मने कहा—_ सूतपुत्र! इस युद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alone, I stopped on the field of battle the rush of countless kings with their soldiers!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईदृशानां सहस्राणि विशिष्टानामथो पुनः।  
@@ -794,6 +909,11 @@ _भीष्मने कहा—_ सूतपुत्र! इस युद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Obtaining thee as embodiment of strife, a great calamity is ready to overtake the Kurus! Strive then for slaying our antagonists.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -815,6 +935,11 @@ _भीष्मने कहा—_ सूतपुत्र! इस युद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Be a man, fight with that Partha, whom thou so often challengest. O thou of wicked understanding, I desire to see thee come out of that encounter with thy life!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्ध्यस्व समरे पार्थं येन विस्पर्धसे सह।  
@@ -834,6 +959,11 @@ _भीष्मने कहा—_ सूतपुत्र! इस युद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"King Duryodhana then said unto Bhishma, of great prowess, 'Cast thy eyes on me, O Ganga's son!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -855,6 +985,11 @@ _भीष्मने कहा—_ सूतपुत्र! इस युद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Great is the business that is at hand! Think earnestly as how I may be most benefited! Both of you will render me great services!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्त्यतामिदमेकाग्रं मम निःश्रेयसं परम्।  
@@ -875,6 +1010,11 @@ _भीष्मने कहा—_ सूतपुत्र! इस युद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire now to bear of the best car-warriors among the enemy, that is, of those that are Atirathas among them and of those that are leaders of car-division.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयश्च श्रोतुमिच्छामि परेषां रथसत्तमान्।  
@@ -894,6 +1034,11 @@ _भीष्मने कहा—_ सूतपुत्र! इस युद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Kaurava, I desire to hear of the strength and weakness of my foes, since when this night will dawn, our great battle will take place.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

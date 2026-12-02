@@ -29,6 +29,11 @@ title_full = "185 ब्राह्मणकी महिमाके विष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Do ye again hear from me the glory of the Brahmanas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूय एव महाभाग्यं ब्राह्मणानां निबोध मे।  
@@ -54,6 +59,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is said that a royal sage of the name of Vainya was once engaged in performing the horse-sacrifice and that Atri desired to go to him for alms. But Atri subsequently gave up his desire of wealth, from religious scruples.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमत्रिर्गन्तुमारेभे वित्तार्थमिति नः श्रुतम्।  
@@ -78,6 +88,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After much thought he, of great power, became desirous of living in the woods, and, calling his wife and sons together, addressed them thus, 'Let us attain the highly tranquil and complete fruition of our desires. May it, therefore, be agreeable to you to repair quickly to the forest for a life of great merit.' His wife, arguing from motives of virtue also then said to him, 'Hie thee to the illustrious prince Vainya, and beg of him vast riches!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +143,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Asked by thee, that royal sage, engaged in sacrifice will give thee wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +208,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having gone there, O regenerate Rishi, and received from him vast wealth, thou canst distribute it among thy sons and servants and then thou canst go whithersoever thou pleasest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथितो मे महाभागे गौतमेन महात्मना।  
@@ -207,6 +232,11 @@ _अत्रि बोले—_ महाभागे! महात्मा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This, indeed, is the higher virtue as instanced by men conversant with religion.' Atri replied, 'I am informed, O virtuous one, by the high-souled Gautama, that Vainya is a pious prince, devoted to the cause of truth; but there are Brahmanas (about his persons) who are jealous of me; and as Gautama hath told me this, I do not venture to go there, for (while) there, if I were to advise what is good and calculated to secure piety and the fulfilment of one's desires, they would contradict me with words unproductive of any good. But I approve of any counsel and will go there; Vainya will give me kine and hoards of riches.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +269,11 @@ _अत्रि बोले—_ महाभागे! महात्मा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'So saying, he, of great ascetic merit, hastened to Vainya's sacrifice and reaching the sacrificial altar and making his obeisance to the king and praising him with well-meaning speeches, he spoke these words, 'Blessed art thou, O king! Ruling over the earth, thou art the foremost of sovereigns!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्म वाचं कल्याणीं धर्मकामार्थसंहिताम्।  
@@ -263,6 +298,11 @@ _अत्रि बोले—_ महाभागे! महात्मा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Munis praise thee, and besides thee there is none so versed in religious lore'!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +329,11 @@ _अत्रि बोले—_ महाभागे! महात्मा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To him the Rishi Gautama, of great ascetic merit, then indignantly replied saying, 'Atri, do not repeat this nonsense.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +397,11 @@ _अत्रि बोले—_ राजन्! तुम इस भूतल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(It seems) thou art not in thy proper senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तुवन्ति त्वां मुनिगणास्त्वदन्यो नास्ति धर्मवित्।  
@@ -402,6 +452,11 @@ _गौतम बोलें—_ अत्रे! फिर कभी ऐसी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this world of ours, Mahendra the lord of all created beings (alone) is the foremost of all sovereigns!' Then, O, great prince, Atri said to Gautama, 'As Indra, the lord of all creatures, ruleth over our destinies, so doth this king! Thou art mistaken. It is thou who hast lost thine senses from want of spiritual perception!' Gautama replied, 'I know I am not mistaken; it is thou who art labouring under a misconception in this matter. To secure the king's countenance, thou art flattering him in (this) assembly of the people. Thou dost not know what the highest virtue, is nor dost thou feel the need for it. Thou art like a child steeped in ignorance, for what then hast thou become (so) old in years?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +516,11 @@ _गौतम बोले—_ मैं नहीं मोहमें पड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'While those two men were thus disputing in the presence of the Munis, who were engaged in Vainya's sacrifice the latter enquired, 'What is the matter with them, that maketh them talk so vociferously?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वेत्थ परमं धर्मं न चावैषि प्रयोजनम्।  
@@ -508,6 +568,11 @@ _गौतम बोले—_ मैं नहीं मोहमें पड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the very pious Kasyapa learned in all religious lore, approaching the disputants asked them what was the matter. And then Gautama, addressing that assembly of great Munis said, 'Listen, O great Brahmanas, to the point in dispute between us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवेशः केन दत्तोऽयमुभयोर्वैन्यसंसदि ।  
@@ -534,6 +599,13 @@ _गौतम बोले—_ मैं नहीं मोहमें पड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Atri hath said that Vainya is the ruler of our destinies; great is our doubt on this point.'
+
+"Markandeya continued, 'On hearing this, the great-mind Munis went instantly to Sanatkumara who was well versed in religion to clear their doubt. And then he of great ascetic merit, having heard the particulars from them addressed them these words full of religious meaning. And Sanatkumara said, 'As fire assisted by the wind burneth down forests, so a Brahmana's energy in union with a Kshatriya's or a Kshatriya's joined with a Brahmana's destroyeth all enemies. The sovereign is the distinguished giver of laws and the protector of his subjects.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +644,11 @@ _गौतम बोले—_ मैं नहीं मोहमें पड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is (a protector of created beings) like Indra, (a propounder of morals) like Sukra, (a counsellor) like Vrihaspati and (hence he is also called) the ruler of men's destinies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म क्षत्रेण सहितं क्षत्रं च ब्रह्मणा सह।  
@@ -604,6 +681,11 @@ _सनत्कुमार बोले—_ ब्राह्मण क्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who does not think it proper to worship the individual of whom such terms as 'preserver of created beings,' 'royal,' 'emperor,' 'Kshatriya' (or saviour of the earth), 'lord of earth', 'ruler of men', are applied in praise? The king is (also) styled the prime cause (of social order, as being the promulgator of laws), 'the virtuous in wars,' (and therefore, preserver after peace), 'the watchman,' 'the contented,' 'the lord,' 'the guide to salvation,' 'the easily victorious,' 'the Vishnu like,' 'of effective wrath,' 'the winner of battles' and 'the cherisher of the true religion.' The Rishis, fearful of sin, entrusted (the temporal) power to the Kshatriyas. As among the gods in heaven the Sun dispelleth darkness by his effulgence, so doth the king completely root out sin from this earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -645,6 +727,11 @@ _सनत्कुमार बोले—_ ब्राह्मण क्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore is the king's greatness reduced from the evidences of the sacred books, and we are bound to pronounce for that side which hath spoken in favour of the king.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -697,6 +784,11 @@ _सनत्कुमार बोले—_ ब्राह्मण क्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Then that illustrious prince, highly pleased with the victorious party, joyfully said to Atri, who had praised him erewhile. 'O regenerate Rishi, thou hast made and styled me the greatest and most excellent of men here, and compared me to the gods; therefore, shall I give thee vast and various sorts of wealth. My impression is that thou art omniscient. I give thee, O well-dressed and well-adorned one, a hundred millions of gold coins and also ten bharas of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजा संहृष्टः सिद्धे पक्षे महामनाः।  
@@ -722,6 +814,11 @@ _मार्कण्डेयजी कहते हैं—_ तदनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Atri, of high austere virtues and great spiritual powers, thus welcomed (by the king), accepted all the gifts without any breach of propriety, and returned home. And then giving his wealth to his sons and subduing his self, he cheerfully repaired to the forest with the object of performing penances."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

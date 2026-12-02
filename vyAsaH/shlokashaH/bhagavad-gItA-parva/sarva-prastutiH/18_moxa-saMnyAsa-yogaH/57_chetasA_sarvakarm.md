@@ -44,6 +44,11 @@ title = "57 चेतसा सर्वकर्माणि"
 (3.30). Surrendering all acts to Me along with agentship and the object of worship and regarding 'Me as the goal,' i.e., constantly contemplating that I alone am to be attained as the goal; performing all acts; and resorting to Buddhi-Yoga - focus your mind on Me always.
 Buddhi Yoga here implies the mental attitude special to the seeker of salvation in regard to agency of works, the fruits etc. Thus
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'In thought, dedicating all works to Me, be ever thoughtful of Me, wedded to Buddhi-Yoga.'
+</details>
 </details>
 
 </div>
@@ -122,9 +127,27 @@ Having the intellect (buddhi) concentrated on Me is buddhi-yoga.
 वासुदेव एव चित्तं यस्य न राजनि कामिन्यादौ वा स मच्चित्तः सततं भव।
 </details>
 
+
 <details><summary>रामरायः - ५७</summary>
 
 चेतसेति। त्वं चेतसा सर्वकर्माणि मयि संन्यस्य मत्परःसन् बुद्धियोगमुपाश्रित्य सततं मच्चित्तो भव। यस्मादेवमिति। यस्मा- दीश्वराराधनात्मककर्मयोगानुष्ठानादीश्वरानुग्रहात् परमपदप्राप्तिस्तस्मादित्यर्थः। दृष्टेति। ऐहिकान्यामुष्मिकाणि चेत्यर्थः। कथं संन्यासः? अत आह—यत्करोषीति। ‘यत्करोषि यदश्नासि यज्जुहोषि ददासि यत्। यत्तपस्यसि कौन्तेय तत्कुरुष्व मदर्पणम्’ इति पूर्वोक्तरीत्येत्यर्थः। कर्मणामीश्वरार्पणमेवेह संन्यास इत्युच्यते, उपचारात्। न तु मुख्यः संन्यासः। ‘सर्वकर्माणि कुर्वाणः’ इति प्रकरणत्वादस्य। परः उत्कृष्टः, प्राप्यः इति वा। बुद्धियोगमुपाश्रित्य बुद्धियोगोपाश्रयः सन्नित्यर्थः। उपाश्रयं कृत्वोपाश्रित्य। उपाश्रय- शब्दार्थमाह—अनन्यशरणत्वमिति। न विद्यतेऽन्यच्छरणं यस्य तत्त्वम्। बुद्धियोगैकशरणो भूत्वेति यावत्॥५७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Mentally resigning all deeds to Me, regarding Me as the Supreme, resorting to mental concentration, do thou ever fix thy heart in Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+चेतसेति । कर्मणा संतुष्टेश्वरानुग्रहादेव मुक्तिरिति ज्ञानं चेतस्तेन चेतसा विवेकबुद्ध्या त्वं मत्परः अहमेव परः परमपुरुषार्थः प्राप्यं वस्त्विति बुद्धिर्यस्य स मत्परः । तीव्रमुमुक्षुः सन्नित्यर्थः । मत्प्रसादसिद्धये ऽकर्ता भोक्ता जनार्दनःऽ इति न्यायेन सर्वकर्माणि श्रौतानि स्मार्तानि च सर्वाणि कर्माणि कृतानि मयि परमेश्वरे संन्यस्य । कर्माणि कर्मफलानि च मह्यं समर्प्येत्यर्थः । बुद्धियोगं बुद्धेर्मय्येव योगः स्थितिरुपाश्रित्य । सततं मद्भजनपरो भूत्वेत्यर्थः । यद्वा ऽभूतानि विष्णुर्भुवनानि विष्णुःऽ इति न्यायेन सर्वत्र परमेश्वरत्वबुद्धिर्बुद्धियोगस्तं सततमाश्रित्य, यद्वा ऽन्यायार्जितधनस्तत्त्वज्ञाननिष्ठोऽतिथिप्रियःऽ इति गृहिणोऽपि वेदान्तविचारस्य कर्तव्यत्वस्मरणात्कर्माणि कुर्वन्सन् बुद्धियोगः ज्ञानसिद्धिहेतुः श्रवणमननादिस्तं बुद्धियोगमुपाश्रित्य सर्वदा वेदान्तार्थविचारपरो भूत्वा सततं मच्चित्तः मय्येव सर्वमये परमात्मनि चित्तं यस्य स मच्चित्तः ज्ञानसिद्धयै तत्फलसिद्धयै च सर्वदा मच्छरणो भवेत्यर्थः ।  
+वेदान्तार्थविचारपरत्वस्य त्वदेकशरणत्वस्य किं फलमिति चेदुच्यते शृणु-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+चेतसेति । निष्कामचेतसा सर्वकर्माणि मयि संन्यस्य समर्प्यहमेव परः पुरुषार्थो यस्य स त्वं मत्परो भूत्वा सततं कर्मानुष्ठानकाले ऽपि ‘ब्रह्मार्पणं ब्रह्म हविः’ इत्यादिना सांख्यबुद्धियोगमुपाश्रित्य प्रत्यगभिन्नब्रह्मरूपे मय्येव चित्तं यस्य स त्वं मच्चित्तो भव ।  
+त्वच्चित्तत्वे किं स्यादित्यपेक्षायामाह—
 </details>
 </details>
 
@@ -141,6 +164,11 @@ Having the intellect (buddhi) concentrated on Me is buddhi-yoga.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.57॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Having mentally rested in Me all the duties, having come to think Me to be the Supreme Being; having embraced Buddhi Yoga, be always with thy mind fixed in Me.
 </details>
 </details>
 
@@ -237,6 +265,11 @@ Having the intellect (buddhi) concentrated on Me is buddhi-yoga.
 18.57 चेतसा mentally; सर्वकर्माणि all actions; मयि in Me; संन्यस्य
 resigning; मत्परः having Me as the highest goal; बुद्धियोगम् the Yoga of discrimination; उपाश्रित्य resorting to; मच्चित्तः with the mind fixed on Me; सततम् always; भव be.Commentary Do thou; O Arjuna; surrender all thy actions to Me whilst at the same time fixing thy mind on discrimination. Then through that discrimination thou wilt see thy Self as separate from the body and activity and existing in My pure Being.
 Chetasa Mentally with the discriminative faith that knowledge finally leads to liberation when the heart is purified through selfless works done with the spirit of offering to God.Sarvakarmani All actions producing visible and invisible results.Me The Lord As taught in verse 27 of chapter IX Whatever thou doest; whatever thou eatest; etc.; do thou dedicate all thy actions to Me.Matparah Taking Me; Vaasudeva; as the supreme goal; and his whole self centred in Me.Resorting to Buddhi Yoga As thy sole refuge steadymindedness.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Resigning mentally all actions to Me, regarding Me as the supreme goal, and resorting to Yoga through the intellect, ever fix your mind on Me.
 </details>
 </details>
 

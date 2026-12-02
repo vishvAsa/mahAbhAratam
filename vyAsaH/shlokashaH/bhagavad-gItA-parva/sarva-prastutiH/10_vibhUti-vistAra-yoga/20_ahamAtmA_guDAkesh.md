@@ -49,6 +49,11 @@ immortal Self (Br. U., 3.7.15); and 'He who, dwelling in the self is within the 
 'grammatical co-ordination.' It is a context in which a number of words,
 usually having varying denotations, are used to signify an identical object. This kind of co-ordinate relation occurs in all the following verses in which Sri Krsna eates Himself with various objects having different denotations as Atman, Visnu among the Adityas, Indra, Marici, Sankara, Kubera, etc. Further explanation is given in the commentary.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'I am the Soul, Guḍākeṣa!footnote{Lit: the Conqueror of Sleep (guḍāka = sleep).} enthroned in the hearts of all beings. I am the Beginning, the Middle as well as the End of all creatures.'
+</details>
 </details>
 
 </div>
@@ -137,6 +142,7 @@ to be meditated upon thus also:'
 इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 अहमिति। केषु केषु भावेषु कथं वा तव चिन्तनम्? इत्यर्जुनस्य यः प्रश्नः, तत्रोत्तरं तावद् वक्तीत्याह— तत्रेति। हे गुडाकेश! सर्वभूताशयस्थित आत्मा अहमेव। भूतानामादिः, मध्यम् , अन्तश्चाहमेव। ‘निद्रालस्ये गुडाके स्यादि’त्यभिधानादाह— गुडाका निद्रेति। जितनिद्र इति। परिभूततमोगुण इत्यर्थः। अत एव जितालस्योऽपि गुडाकेश इत्युच्यते। निद्रालस्ययोस्तमोगुणकार्यत्वात्। अर्थान्तरमाह— घनेति। वनवासादिषु तपश्चर्यया जटीभूतत्वेन गुडवद् घनाः केशा यस्य स गुडाकेशः। गुडकेश इति भवितव्ये पृषोदरादित्वादाकारः। हृदि \[गुहा\]पदार्थे प्रत्यग्रूपेणेश्वरो नित्यं ध्येय इत्ययं प्रथमः पक्षः। अत एव लीलाशुकः `–` ‘उपासतामात्मविदः पुराणाः परं पुमांसं निहितं गुहायाम्। वयं यशोदाशिशुबाललीलाकथासुधासिन्धुषु लीलयामः॥’ इत्यवोचत्। तदशक्तेनेति। तस्मिन् प्रत्यगात्मध्याने अशक्तेन असमर्थेन तूत्तरेषु वक्ष्यमाणेष्वादित्यादिष्वित्यर्थः। ननु कुतस्त्वमेव चिन्त्यः? इत्यत आह— अहमिति। मत्त एव भूतानि जायन्ते, मय्येव लीयन्ते, भूतानामन्तश्चाहमेव स्थित इत्यहमेव ध्येयः। ‘कश्चिद् ध्येयः कारणं तु ध्येयः’ इति श्रुतेः। मम कारणत्वात् , मद्भिन्नस्य सर्वस्य मदात्मकत्वाच्चेति भावः।  
@@ -148,6 +154,23 @@ to be meditated upon thus also:'
 [^२_५०६]: ‘शारीरश्चोभयेऽपि हि भेदेनैनमधीयते’ ( ब्र.सू. १-२-२०) इति सूत्रभाष्ये तु ‘य आत्मनि तिष्ठन्’ इति आत्मपदस्य जीवपरत्वं व्याख्यातम्। तच्च बुद्ध्युपाधिकत्वाज्जीवस्येति संगमनीयम्। 
 
 [[५०६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I am the Self, O Guḍâkêśa, seated in the heart of all beings; I am the beginning and the middle, as also the end, of all beings.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अहमिति । गुडाका निद्रा तस्याः ईशः गुडाकेशः स्ववश चोओक् इत्यर्थः । हे गुडाकेश, सर्वभूताशयस्थितः सर्वेषां ब्रह्मादिस्तम्बान्तानां प्राणिनामा नये आसमन्तात्सर्वतः शेते शयान इव नैश्चल्येनात्मा तिष्ठति यत्र स आशयो बुद्धिगुहा तत्र स्वरूपत्वेन सर्वप्रकाशत्वेन साक्षित्वेन च तिष्ठतीति सर्वभूताशयस्थितः । सर्वभूताधिवासः कूटस्थासङ्गचिद्रूप आत्मा प्रत्यगात्माहं ब्रह्मविदां यतीनामुपास्य इत्यर्थः । ऽअन्तःशरीरे ज्योतिर्मयो हि शुभ्रो यं पश्यन्ति यतयः क्षीणदोषाःऽ इत्यादिश्रुतेः एवं मुख्याधिकारिणामुपास्यं निरूप्य मध्यमाधिकारिणामुपास्यमाहअहमिति । भूतानामाकाशादीनामादिरुपादानमव्यक्तं तद्रूपश्च भूतानां मध्यं स्थितिव्यक्तस्वरूपश्च भूतानामन्त एव चान्तः प्रलयस्तद्रूपश्चाहमुपास्यः । प्रपञ्चकारणरूपेण च प्रपञ्चरूपेण च प्रपञ्चप्रलयरूपेणापि च स्थितोऽहं सगुणः परमात्मा मध्यमानामुपास्य इत्यर्थः ।  
+एवमुत्तममध्यमानामुपास्यभेदं निरूप्याऽधुनाधमानामुपासनार्थमात्मीयानेव विभूतिविशेषान्निरूपयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अहमिति । हे गुडाकेश ! वासुदेवो ऽहं परमात्मा सर्वेषां भूतानामाशेरते ऽविद्याकामकर्मप्रभवाः प्रज्ञा यस्मिन्निति आशयो हृदयम्, तस्मिन् सर्वभूताशये अन्तर्हृदये तत्रत्यकामादिवृत्तिसहस्रभावाभावप्रकाशकप्रत्यगात्मत्वेन तिष्ठामीति सर्वभूताशयस्थितः । ‘सत्यं ज्ञानमनन्तं ब्रह्म’ इति श्रुत्यनुरोधेन स्वरूपलक्षणमुक्त्वा ‘यतो वा इमानि भूतानि जायन्ते’ इत्यादिश्रुत्यनुरोधिना तटस्थलक्षणेन ध्येयत्वमाह—अहमिति । ब्रह्मादिस्तम्बान्तभूतानामादिश्चोत्पत्तिकारणं मध्यं च स्थितिकारणम् अन्त एव च प्रलयकारणमहमेवेत्यर्थः ।  
+एवं स्वरूपतटस्थलक्षणाभ्यामुत्तमाधिकारिणां ध्येयो ऽहमित्युक्त्वा मध्यममन्दाधिकारिणां वक्ष्यमाणादित्यादिविभूतिषु तदधिष्ठानत्वेन तदन्तर्यामित्वेन च ध्येयो ऽहमित्याह—आदित्यानामित्यादि यावदध्यायपरिसमाप्ति ।
 </details>
 </details>
 
@@ -165,6 +188,11 @@ to be meditated upon thus also:'
 
 ॥10.20॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+O Gudakesa, I as Atman am present in the heart of all beings; I am the beginning and the middle and also the end of all beings.
+</details>
 </details>
 
 </div>
@@ -174,12 +202,34 @@ to be meditated upon thus also:'
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.20 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अहमात्मा गुडाकेश सर्वभूताशयस्थितः ।  
+अहमादिश्च मध्यं च भूतानामन्त एव च ॥ २० ॥
+
+सर्वेषां चेतनानामाशये हृदि स्थितः कृतप्रतिष्ठः आत्मा  
+अहम् सकलक्षेत्रज्ञहृदयाभिव्यक्तसामान्यसंविद्रूप एक एव  
+परमार्थत आत्मा । सैव परा विभूतिः, यतस्तन्निबन्धन एव अयं  
+स्वमायाशक्तिप्रकाशितविश्वभावात्मकनानाविभूतिप्रपञ्चः ।  
+तद्रूपतया चिन्तितोऽहमनन्तविभूतिविस्तरैककारणतया ज्ञातो  
+भवामि यतः सर्वभूतानाम् आदिः प्रागवस्था सर्गरूपा अन्तश्च  
+नाशावस्था मध्यं स्थित्यवस्था अहमेव एकः । यतो मन्मायावशात्  
+सर्गस्थितिविनाशावस्थायोगित्वेन परस्परमवभासमानेषु  
+सर्वभूतेषु नित्यनिर्विशेषैकचिन्मात्रस्वभावोऽहमेव स्थितः । यैस्तु  
+तादृश्या महाव्याप्त्या अहं चिन्तयितुमशक्यः,  
+तैस्तदधिगमाभ्यासाय यत्र यत्र वर्गे यत् यदुत्कृष्टं तत् तत्  
+मद्विभूत्यंशतया चिन्तयद्भिर्निरुत्तरा सर्वव्यापिनी  
+सामान्यसंविदात्मिका परा मदीया विभूतिरधिगन्तुं शक्यते यां  
+नानाविभूतिप्रतिपादनप्रकरणस्य अन्तेऽपि  
+सामान्यरूपजडांशव्यतिरेकिणीं
 </details>
 </details>
 
@@ -269,6 +319,16 @@ seated in the hearts of all beings; अहम् I; आदिः the beginning; 
 even; च and.Commentary O Gudakesa I am the soul (Pratyagatma) which exists in the hearts of all beings and I am also the source or origin;
 the middle or stay; and the end of all created beings. I am the birth;
 the life and the death of all beings. Meditate on Me as the innermost Self.Gudakesa means either coneror of sleep or thickhaired.He who is able to meditate on the Self with Abheda Bhavana (attitude of nonduality); is a alified aspirant (Adhikari) of the first class. He who is not able to meditate on the Self should think of the Lord in those things which are mentioned below. This type of meditation is for the aspirants of the middle class.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am, O Guḍākesha, the Self residing in the minds of all creatures ; I am the beginning, the middle and also the end of beings.
+</details>
+
+<details><summary>Telang</summary>
+
+I am the self, O Gudâkesa! seated in the hearts of all beings. I am the beginning and the middle and the end also of all beings.
 </details>
 </details>
 

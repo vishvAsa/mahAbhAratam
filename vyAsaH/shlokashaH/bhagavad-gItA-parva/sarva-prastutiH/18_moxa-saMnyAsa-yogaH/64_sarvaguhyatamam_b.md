@@ -113,6 +113,11 @@ title = "64 सर्वगुह्यतमम् भूयः"
 
 18.64 It has been said that Bhakti Yoga is the most secret of all secrets, in such texts as 'I will declare to you, who does not cavil, this most mysterious knowledge' (9.1). Hear again My supreme word concerning it (i.e., Bhakti Yoga). As you are exceedingly dear to Me, therefore, I shall declare what is good for you.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Hearken again to My Supreme Word, the most secret of all as thou art to Me, precious and beloved. So I will tell what is good for thee.'
+</details>
 </details>
 
 </div>
@@ -198,11 +203,28 @@ the Lord says:
 हितं परमं श्रेयः।
 </details>
 
+
 <details><summary>रामरायः - ६४</summary>
 
 सर्वेति। भूयः सर्वगुह्यतमं परमं मे वचः शृणु। त्वं मे दृढमिष्टोऽसीति, कृत्वेति शेषः। ततस्ते हितं वदामि। विस्तरेणोक्तार्थस्य बुद्धिसौकर्याय संग्रहेण वचनं न्याय्यमिति, संग्रहेणोक्तस्यापि भङ्ग्यन्तरेण बुद्धिसौकर्याय पुनर्वचनं न्याय्यमिति वा हेतोरसकृदुक्तस्यापि अर्थस्य पुनर्वचनम्। ननु किमर्थं त्वं वदसि पुनः पुनः? किं राज्ञे भृत्य इव भयात्? किमुपाध्यायः शिष्यायेव धनार्थमिति शङ्कायामाह —न भयादित्यादि। तर्हि किमर्थं वक्ष्यसीति पृच्छति—किं तर्हीति। उत्तरयति—इष्ट इति। अव्यभिचारेणेति। त्वयि मम प्रीतिः कदाचि- दपि न व्यभिचरतीत्यर्थः। ध्रौव्येणेति यावत्। कृत्वेति। मत्वेत्यर्थः। गम्यमानार्थत्वात् कृत्वेत्यस्याप्रयोगः। तेन कारणेनेति। तव मत्प्रियत्वेन हेतुनेत्यर्थः। कुतस्तद्वचनस्य हितत्वम्? अत आह—विज्ञानप्राप्तिसाधनमिति। विज्ञानम् ‘अहं ब्रह्मास्मी’ति सम्यग्ज्ञानम्। तद्धि मोक्षकारणम्। अत एव तद्धिततममित्याह—तद्धीति। तद् विज्ञानप्राप्तिसाधनं वचनमित्यर्थः। विज्ञानमिति वा। सर्वहितानामिति। धर्मादिपुरुषार्थहेतूनां सर्वेषां हितानां मध्य इत्यर्थः। हिततमम् अतिशयेन हितम्। मोक्षस्य परमपुरुषार्थत्वात् तत्साधनस्य हिततमत्व- मिति भावः॥६४॥
 
 [[९५१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Hear thou again My word supreme, the most secret of all; because thou art My firm friend, therefore will I tell thee what is good.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सर्वधर्मानिति । नन्वस्य वचनस्य कर्मप्रकरणान्तःपातित्वात्कर्मिपरत्वमेव न त्वकर्मिपरत्वमिति चेन्न । सर्वधर्मानिति सर्वकर्मसंन्यासश्रवणात् । न ह्यारुरुक्षोर्मुमुक्षोर्गृहिणः सर्वकर्मसंन्यास उपयुज्यते ऽये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम् । सर्वज्ञानविमूढांस्तान्विद्धि नष्टानचेतसःऽ इति, ऽसर्वकर्मबहिष्कृतःऽ इति, ऽतद्विहीनः पतत्येव ह्यालम्बरहितान्धवत्ऽ इति स्मरणात्सर्वकर्मपरित्यागे दुर्ब्राह्मणत्वपतितत्वादिदोषापत्तेः । ननु मामेकं शरणं व्रजेतीश्वरभजनात्मकस्य कर्मणो विहितस्यात्यक्तत्वाद्युक्तदोषा न संभवन्तीति चेन्न । स्वकर्मणा तमभ्यर्च्येति स्मरणान्नामकीर्त्यादिलक्षणस्य कर्मणः श्रुतिस्मृत्यविहितत्वात्स्वधर्मत्वानुपपत्तेर्विहितत्यागाविहितकरणदोषौ च प्रसज्येयाताम् । ऽश्रेयान्स्वधर्मो विगुणःऽ इति विगुणस्यापि स्वधर्मस्य श्रेष्ठत्वस्मरणात् ऽनियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणःऽ इति, ऽकर्मण्येवाधिकारस्तेऽ इति, ऽन कर्मणामनारम्भात्ऽ इति, ऽनहि संन्यसनादेव सिद्धिं समधिगच्छतिऽ इति, ऽतस्मादसक्तः सततं कार्यं कर्म समाचरऽ इति, ऽमत्कर्मकृन्मत्परमःऽ इति, ऽयज्ञदानतपःकर्म न त्याज्यं कार्यमेव तत्ऽ इति, ऽउपनयनं वेदाध्ययनं फलवन्ति च कर्माणिऽ इति, ऽदारं कृत्वाग्नीनाधाय कर्माण्द्यारभन्तेऽ इति, ऽपाणिग्रहणादि गृहं परिचरेत्ऽ इति, ऽउदिते सूर्ये प्रातर्जुहोतिऽ ऽयावज्जीवमग्निहोत्रं जुहोतिऽ इत्यादिश्रुतिस्मृतिकोटिभिर्ब्राह्मणादेर्वैदिकस्यैव कर्मणः स्वधर्मत्वेन कर्तव्यत्वविधानात् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सर्वेति । असकृदुक्तमपि भूयः पुनरपि प्रकृष्टफलहेतुत्वात् मे मम परमं वचः शृणु, प्रत्यक्परविभागासहसत्तासामान्यब्रह्मस्वरूपावस्थानलक्षणकैवल्यासाधारणहेतुत्वात् । तत्कीदृशमिति तत्राह—सर्वेति । सर्वेभ्यो गुह्येभ्यो गुह्यतरेभ्यश्चात्यन्तगुह्यत्वादुह्यतमम् । गुह्यं मन्त्रशास्त्रगोचरं वचः, गुह्यतरं योगशास्त्रगोचरम्, गुह्यतमं प्रत्यगभिन्नब्रह्मगोचरम् । एवं गुह्यतमं चेत् किमर्थं मह्यं वक्ष्यसीति तत्राह— इष्टो ऽसीति । दृढमव्यभिचारेण मे मम परमेश्वरस्येष्टो भक्तो ऽसीति ते तव हितं हिततमं ततः कारणात् वक्ष्यामि न भयान्नाप्यर्थान्तरकाङ्क्षयेत्यर्थः ।  
+यदेतद्वक्ष्यामीत्युक्तं तदेवाह—
 </details>
 </details>
 
@@ -219,6 +241,11 @@ the Lord says:
 <details><summary>जयतीर्थः</summary>
 
 ॥18.64॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Listen thou again to My Supreme Word, most hidden of all; beloved art thou certainly of Me; therefore I shall tell thee what is beneficial.
 </details>
 </details>
 
@@ -318,6 +345,16 @@ My; परमम् supreme; वचः word; इष्टः beloved; असि 
 दृढम् dearly; इति thus; ततः therefore; वक्ष्यामि (I) will speak; ते thy;
 हितम् what is good.Commentary Now listen once more with rapt attention to My words. Thou art very dear to Me. Thou art a sincere aspirant.
 Therefore I am telling thee this most mysterious truth. Hear from Me this mystery of all mysteries. I shall tell it to you again to make a deep impression on your mind; although it has been declared more than once. I do not hope to get any reward from thee. Thou art My most beloved friend and disciple. Therefore I will speak what is good for thee; the means of attaining Selfrealisation. This is the supreme good or the highest of all kinds of good for thee.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Hear again My supreme word, the most secret of all. Because you are dearly beloved of Me, therefore I shall tell you what is good for you.
+</details>
+
+<details><summary>Telang</summary>
+
+Once more, listen to my excellent words-most mysterious of all. Strongly I like you, therefore I will declare what is for your welfare.
 </details>
 </details>
 

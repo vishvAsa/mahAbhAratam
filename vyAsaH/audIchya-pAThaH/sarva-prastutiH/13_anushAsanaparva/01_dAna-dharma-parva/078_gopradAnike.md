@@ -31,6 +31,17 @@ title_full = "078 वसिष्ठका सौदासको गोदान
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In days of yore, king Saudasa born of Ikshvaku's race, that foremost of eloquent men, on one occasion approached his family priest, viz., Vasishtha, that foremost of Rishis, crowned with ascetic success, capable of wandering through every region, the receptacle of Brahma, and endued with eternal life and put him the following question.'
+
+"Saudasa said, 'O holy one, O sinless one, what is that in the three worlds which is sacred and by reciting which at all times a man may acquire high merit?'
+
+"Bhishma said, 'Unto king Saudasa who stood before him with head bent in reverence, the learned Vasishtha having first bowed unto kine and purified himself (in body and mind), discoursed upon the mystery relating to kine, a topic that is fraught with result highly beneficial to all persons.'
+
+"Vasishtha said, 'Kine are always fragrant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु वसिष्ठमृषिसत्तमम्।  
@@ -134,6 +145,11 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The perfume emanated by the exudation of the Amytis agallochum issues out of the bodies. Kine are the great refuge of all creatures. Kine constitute the great source of blessing unto all. Kine are the Past and the Future. Kine are the source of eternal growth. Kine are the root of Prosperity. Anything given to kine is never lost. Kine constitute the highest food. They are the best Havi for the deities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावो भूतं च भव्यं च गावः पुष्टिः सनातनी।  
@@ -153,6 +169,11 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Mantras called Swaha and Vashat are forever established in kine. Kine constitute the fruit of sacrifices. Sacrifices are established in kine. Kine are the Future and the Past, and Sacrifice rest on them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +215,11 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Morning and evening kine yield unto the Rishis, O foremost of men, Havi for use in Homa, O thou of great effulgence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सायं प्रातश्च सततं होमकाले महाद्युते।  
@@ -234,6 +260,11 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They who make gift of kine succeed in transcending all sins which they may have committed and all kinds of calamities into which they may fall, O thou of great puissance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकां च दशगुर्दद्याद् दश दद्याच्च गोशती।  
@@ -253,6 +284,13 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man possessing ten kine and making a gift of one cow, he possessing a hundred kine and making a gift of ten kine, and he possessing a thousand kine and making a gift of a hundred kine, all earn the same measure of merit.
+
+The man who, though possessed of hundred kine, does not establish a domestic fire for daily worship, that man who though possessed of a thousand kine does not perform sacrifices, and that man who though possessed of wealth acts as a miser (by not making gift and discharging the duties of hospitality), are all three regarded as not worthy of any respect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +322,11 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those men who make gift of Kapila king with their calves and with vessel of white brass for milking them,--kine, that is, which are not vicious and which while given away, are wrapped round with cloths,--succeed in conquering both this and the other world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +372,11 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such persons as succeed in making gift of a bull that is still in the prime of youth, that has all its senses strong, and that may be regarded as the foremost one among hundreds of herds, that has large horns adorned with ornaments (of gold or silver), unto a Brahmana possessed of Vedic learning, succeed, O scorcher of foes, its attaining to great prosperity and affluence each time they take birth in the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाकीर्तयित्वा गाः सुप्यात्‌ तासां संस्मृत्य चोत्पतेत्।  
@@ -369,6 +417,11 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should never go to bed without reciting the names of kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाश्च संकीर्तयेन्नित्यं नावमन्येत तास्तथा।  
@@ -389,6 +442,11 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nor should one rise from bed in the morning without a similar recitation of the names of kine. Morning and evening one should bend one's head in reverence to kine. As the consequence of such acts, one is sure to attain to great prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोमयेन सदा स्नायात् करीषे चापि संविशेत्।  
@@ -408,6 +466,13 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should never feel any repugnance for the urine and the dung of the cow. One should never eat the flesh of kine.
+
+As the consequence of this, one is sure to attain to great prosperity. One should always take the names of kine. One should never show any disregard for kine in any way. If evil dreams are seen, men should take the names of kine. One should always bathe, using cow-dung at the time. One should sit on dried cowdung. One should never cast one's urine and excreta and other secretions on cowdung. One should never obstruct kine in any way. One should eat, sitting on a cowhide purified by dipping it in water, and then cast one's eyes towards the west, Sitting with restrained speech, one should eat ghee, using the bare earth as one's dish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +499,11 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One reaps, in consequence of such acts, that prosperity of which kine are the source. One should pour libations on the fire, using ghee for the purpose. One should cause Brahmanas to utter blessings upon one, by presents of ghee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घृतेन जुहुयादग्निं घृतेन स्वस्ति वाचयेत्।  
@@ -459,6 +529,11 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should make gift of ghee. One should also eat ghee. As the reward of such acts one is sure to attain to that prosperity which kine confer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोमत्या विद्यया धेनुं तिलानामभिमन्त्र्य यः।  
@@ -478,6 +553,11 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man who inspires a vaccine form made of sesame seeds by uttering the Vedic Mantras called by the name of Gomati, and then adorns that form with every kind of gems and makes a gift of it, has never to suffer any grief on account of all his acts of omission and commission,--Let kine that yield copious measures of milk and that have horns adorned with gold,--kine viz., that are Surabhis or the daughters of Surabhis.--approach me even as rivers approach the ocean!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +598,11 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I always look at kine. Let kine always look at me. Kine are ours. We are theirs. Ourselves are there where kine are!--Even thus, at night or day, in happiness or woe, verily, at times of even great fear,--should a man exclaim. By uttering such words he is certain to become freed from every fear.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

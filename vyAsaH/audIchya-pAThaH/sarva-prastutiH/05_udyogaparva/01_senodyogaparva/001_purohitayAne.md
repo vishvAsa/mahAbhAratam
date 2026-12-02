@@ -36,6 +36,13 @@ title_full = "001 राजा विराटकी सभामें भग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+OM! HAVING BOWED down to Narayana, and Nara the most exalted of male beings, and also to the goddess Saraswati, must the word Jaya be uttered.
+
+"Vaisampayana said, 'Then those valiant descendants of Kuru, who belonged to the same party (with Virata), having joyfully celebrated the nuptials of Abhimanyu and rested themselves that night, presented themselves at dawn, well pleased, in the court of Virata, And the chamber of the king of the Matsya was full of riches, and variegated with choice gems and precious stones, with seats methodically arranged, adorned with garlands, and filled with fragrance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणं नमस्कृत्य नरं चैव नरोत्तमम्।  
@@ -121,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those mighty monarchs of men all came to that place, And on the seats in front sat the two kings Virata and Drupada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथासनान्याविशतां पुरस्ता-  
@@ -149,6 +161,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the revered and aged rulers of the earth, and Valarama and Krishna along with their father, all sat there. And close to the king of Panchala was seated the great hero of the race of Sini, together with the son of Rohini.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +199,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And side by side with the king of the Matsya sat Krishna and Yudhishthira, and all the sons of king Drupada, and Bhima and Arjuna, and the two sons of Madri, and Pradyumna and Samva, both valiant in battle, and Abhimanyu with Virata's sons. And those princes, the sons of Draupadi, rivalling their fathers in valour, strength, grace, and prowess, sat upon excellent seats inlaid with gold. And when those mighty heroes wearing shining ornaments and robes had set themselves down, that gorgeous assembly of kings looked beautiful like the firmament spangled with resplendent stars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +257,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those valiant men, assembled together, having conversed with one another upon various topics, remained for some time in a pensive mood, with their eyes fixed upon Krishna. And at the end of their talk, Krishna drew their attention to the affairs of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कथास्ते समवाययुक्ताः  
@@ -258,6 +285,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those powerful kings together listened to Krishna's speech, pregnant and lofty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +331,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Krishna said, It is known to you all, how this Yudhishthira was deceitfully defeated at dice by the son of Suvala, and how he was robbed of his kingdom and how a stipulation was made by him concerning his exile in the forest. And capable as they were of conquering the earth by force, the sons of Pandu remained firm in their plighted faith. And accordingly for six and seven years these incomparable men accomplished the cruel task imposed upon them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वैर्भवद्भिर्विदितं यथायं  
@@ -327,6 +364,11 @@ _श्रीकृष्णने भाषण देना प्रारम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this last, the thirteenth year, was exceedingly hard for them to pass. Yet unrecognised by any one they have passed it, as known to you, suffering unendurable hardships of various kinds. This is known to you all. These illustrious men have spent the thirteenth year, employed in menial service of others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +433,13 @@ _श्रीकृष्णने भाषण देना प्रारम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This being so, it is for you to consider what will be for the good of both Yudhishthira and Duryodhana, and what, as regards the Kurus and the Pandavas, will be consistent with the rules of righteousness and, propriety and what will meet with the approbation of all. The virtuous king Yudhishthira would not unrighteously covet even the celestial kingdom.
+
+But righteously he would accept the rule even of a single village.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैः परप्रेष्यनियोगयुक्तै-  
@@ -418,6 +467,11 @@ _श्रीकृष्णने भाषण देना प्रारम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How the sons of Dhritarashtra fraudulently robbed him of his paternal kingdom, and how he hath passed a life of unendurable hardships, are known to all the kings assembled here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +508,11 @@ _श्रीकृष्णने भाषण देना प्रारम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sons of Dhritarashtra are incapable of overcoming by strength Arjuna, the son of Pritha. Nevertheless, king Yudhishthira and his friends have no other desire than the good of Dhritarashtra's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मिथ्योपचारेण यथा ह्यनेन  
@@ -483,6 +542,11 @@ _श्रीकृष्णने भाषण देना प्रारम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These brave sons of Kunti, and the two sons of Madri, ask for only what they themselves, achieving victory in battle, had won from the defeated kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +593,11 @@ _श्रीकृष्णने भाषण देना प्रारम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+You, no doubt, know full well how those enemies of the Pandavas--with the object of possessing themselves of the kingdom, endeavoured by various means to destroy them, when they were yet mere boys. So wicked and rancorous they were. Consider, how grasping they are and how virtuous Yudhishthira is. Consider also the relationship that exists between them. I beseech you all to consult together and also think separately. The Pandavas have always had a regard for truth. They have fulfilled their promise to the very letter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां च लोभं प्रसमीक्ष्य वृद्धं  
@@ -568,6 +637,11 @@ _श्रीकृष्णने भाषण देना प्रारम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If now treated wrongfully by the sons of Dhritarashtra, they would slay them all though banded together. They have friends, who, on being informed of their unworthy treatment at the hands of others, would stand by them, engaged in fight with their persecutors, and willingly slay them even if they should lose their own lives for it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतोऽन्यथा तैरुपचर्यमाणा  
@@ -596,6 +670,11 @@ _श्रीकृष्णने भाषण देना प्रारम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If you suppose them to be too few to be capable of winning a victory over their enemies, you must know that united together and followed by their friends, they would, no doubt, try their utmost to destroy those enemies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +711,11 @@ _श्रीकृष्णने भाषण देना प्रारम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What Duryodhana thinks is not exactly known, nor what he may do.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेत्य सर्वे सहिताः सुहृद्भि-  
@@ -656,6 +740,11 @@ _श्रीकृष्णने भाषण देना प्रारम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the mind of the other side is not known, what opinion can be formed by you as to what is best to be done?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अज्ञायमाने च मते परस्य  
@@ -678,6 +767,11 @@ _श्रीकृष्णने भाषण देना प्रारम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, let a person, virtuous and honest and of respectable birth, and wary,--an able ambassador, set out to beseech them mildly for inducing them to give half the kingdom to Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दूतः समर्थः प्रशमाय तेषां  
@@ -699,6 +793,11 @@ _श्रीकृष्णने भाषण देना प्रारम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having listened to the speech of Krishna, marked by prudence and a regard for virtue and showing a pacific and impartial spirit, his elder brother then addressed the assembly bestowing high encomiums on the words of the younger brother.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

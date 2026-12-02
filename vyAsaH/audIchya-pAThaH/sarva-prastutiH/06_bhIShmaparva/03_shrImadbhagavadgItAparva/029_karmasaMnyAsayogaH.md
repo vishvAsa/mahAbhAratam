@@ -35,6 +35,11 @@ title_full = "029 (श्रीमद्भगवद्\u200cगीताया�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said,--'Thou applaudest, O Krishna, the abandonment of actions, and again the application (to them). Tell me definitely which one of these two is superior.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संन्यासं कर्मणां कृष्ण पुनर्योगं च शंससि।  
@@ -72,6 +77,11 @@ _संन्यासः_ २_ कर्मयोगश्च निःश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Holy One said--'Both abandonment of actions and application to actions lead to emancipation. But of these, application to action is superior to abandonment. He should always be known to be an ascetic who hath no aversion nor desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +143,11 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For, being free from pairs of opposites, O thou of mighty arms, he is easily released from the bonds (of action).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांख्ययोगौ पृथग् बालाः प्रवदन्ति न पण्डिताः।  
@@ -159,6 +174,11 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fools say, but not those that are wise, that Sankhya and Yoga are distinct. One who stayeth in even one (of the two) reapeth the fruit of both. Whatever seat is attained by those who profess the Sankhya system, that too is reached by those who profess the Yoga. He seeth truly who seeth Sankhya and Yoga as one. But renunciation, O mighty-armed one, without devotion (to action), is difficult to attain. The ascetic who is engaged in devotion (by action) reacheth the Supreme Being without delay.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +236,11 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who is engaged in devotion (by action) and is of pure soul, who hath conquered his body and subdued his senses, and who indentifieth himself with all creatures, is not fettered though performing (action).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगयुक्तो विशुद्धात्मा विजितात्मा जितेन्द्रियः।  
@@ -244,6 +269,13 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man of devotion, who knoweth truth, thinking--I am doing nothing--When seeing, hearing, touching, smelling, eating, moving, sleeping, breathing, talking, excreting, taking, opening the eyelids or closing them; he regardeth that it is the senses that are engaged in the objects of senses. He who renouncing attachment engageth in actions, resigning them to Brahma, is not touched by sin as the lotus-leaf (is not touched) by water.
+
+Those who are devotees, casting off attachment, perform actions (attaining) purity of self, with the body, the mind, the understanding, and even the senses (free from desire).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +316,11 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who is possessed of devotion, renouncing the fruit of action, attaineth to the highest tranquillity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +403,11 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, who is not possessed of devotion and is attached to the fruit of action, is fettered by action performed from desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी।  
@@ -393,6 +435,11 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The self-restrained embodied (self), renouncing all actions by the mind, remains at ease within the house of nine gates, neither acting himself nor causing (anything) to act.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +473,11 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Lord is not the cause of the capacity for action, or of the actions of men, or of the connection of actions and (their) fruit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नादत्ते कस्यचित् पापं न चैव सुकृतं विभुः।  
@@ -454,6 +506,11 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is nature that engages (in action). The Lord receiveth no one's sin, nor also merit. By ignorance, knowledge is shrouded. It is for this that creatures are deluded. But of whomsoever that ignorance hath been destroyed by knowledge of self, that knowledge (which is) like the Sun discloseth the Supreme Being. Those whose mind is on Him, whose very soul is He, who abide in Him, and who have Him for their goal, depart never more to return, their sins being all destroyed by knowledge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +577,11 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those, who are wise cast an equal eye on a Brahmana endued with learning and modesty, on a cow, an elephant, a dog, and a chandala.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि।  
@@ -575,6 +637,11 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even here has birth been conquered by them whose minds rest on equality; and since Brahma is faultless and equable, therefore, they (are said to) abide in Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -636,6 +703,11 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He whose mind is steady, who is not deluded, who knows Brahma, and who rests in Brahma, doth not exult on obtaining anything that is agreeable, nor doth he grieve on obtaining that is disagreeable. He whose mind is not attached to external objects of sense, obtaineth that happiness which is in self; and by concentrating his mind on the contemplation of Brahma, he enjoyeth a happiness that is imperishable. The enjoyments born of the contact (of the senses with their objects) are productive of sorrow. He who is wise, O son of Kunti, never taketh pleasure in these that have a beginning and an end. That man whoever here, before the dissolution of the body, is able to endure the agitations resulting from desire and wrath, is fixed on contemplation, and is happy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये हि संस्पर्शजा भोगा दुःखयोनय एव ते।  
@@ -670,6 +742,11 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who findeth happiness within himself, (and) who sporteth within himself, he whose light (of knowledge) is deprived from within himself, is a devotee, and becoming one with Brahma attaineth to absorption into Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -742,6 +819,11 @@ _श्रीभगवान् बोले—_ कर्मसंन्या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those saintly personages whose sins have been destroyed, whose doubts have been dispelled, who are self-restrained, and who are engaged in the good of all creatures, obtain absorption into Brahma. For these devotees who are freed from desire and wrath, whose minds are under control, and who have knowledge of self, absorption into Brahma exists both here and thereafter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लभन्ते ब्रह्मनिर्वाणमृषयः क्षीणकल्मषाः ।  
@@ -774,6 +856,11 @@ _कामक्रोधवियुक्तानां यतीनां_ �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Excluding (from his mind) all external objects of sense, directing the visual glance between the brows, mingling (into one) the upward and the downward life-breaths and making them pass through the nostrils, the devotee, who has restrained the senses, the mind, and the understanding, being intent on emancipation, and who is freed from desire, fear, and wrath, is emancipated, indeed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -851,6 +938,11 @@ _कामक्रोधवियुक्तानां यतीनां_ �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowing me to be enjoyer of all sacrifices and ascetic austerities, the great Lord of all the worlds, and friend of all creatures, such a one obtaineth tranquillity.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

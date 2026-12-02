@@ -31,6 +31,11 @@ title_full = "163 काम, क्रोध आदि तेरह दोषो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Tell me, O thou of great wisdom, everything about that from which spring wrath and lust, O bull of Bharata's race, and sorrow and loss of judgment, and inclination to do (evil to others), and jealousy and malice and pride, and envy, and slander, and incapacity to bear the good of others, and unkindness, and fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतः प्रभवति क्रोधः कामो वा भरतर्षभ।  
@@ -94,6 +99,13 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me everything truly and in detail about all these.'
+
+"Bhishma said, 'These thirteen vices are regarded as very powerful foes of all creatures. These, O Monarch, approach and tempt men from every side. They goad and afflict a heedless man or one that is insensate.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते प्रमत्तं पुरुषमप्रमत्तास्तुदन्ति च।  
@@ -113,6 +125,11 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, as soon as they see a person, they assail him powerfully like wolves jumping upon their prey. From these proceed all kinds of grief. From these proceed all kinds of sin. Every mortal, O foremost of men, should always know this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +179,11 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall now speak to thee of their origin, of the objects upon which they rest, and of the means of their destruction, O lord of the earth! Listen, first, O king, with undivided attention, to the origin of wrath truly and in detail. Anger springs from covetousness. It is strengthened by the faults of others. Through forgiveness it remains dormant, and through forgiveness it disappears.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोभात् क्रोधः प्रभवति परदोषैरुदीर्यते ॥ ७ ॥  
@@ -192,6 +214,11 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards lust, it springs from resolution. Indulgence strengthens it. When the man of wisdom resolutely turns away from it, it disappears and dies. Envy of others proceeds from between wrath and covetousness. It disappears in consequence of compassion and knowledge of self.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +286,11 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of compassion for all creatures, and of that disregard for all worldly objects (that knowledge brings in its train), it disappears. It also arises from seeing the faults of other people. But in men of intelligence it quickly disappears in consequence of true knowledge. Loss of judgment has its origin in ignorance and proceeds from sinfulness of habit. When the man whom this fault assails begins to take delight in (the company and counsels of) wise men, the vice at once and immediately hides its head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अज्ञानप्रभवो मोहः पापाभ्यासात् प्रवर्तते।  
@@ -284,6 +316,11 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men, O thou of Kuru's race, see conflicting scriptures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरुद्धानीह शास्त्राणि ये पश्यन्ति कुरूद्वह।  
@@ -308,6 +345,11 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From that circumstance springs the desire for diverse kinds of action. When true Knowledge has been gained, that desire is allayed. The grief of an embodied creature proceeds from affection which is awakened by separation. When, however, one learns that the dead do not return (whatever the grief one may feel for them), it subsides. Incapacity to bear other people's good proceeds from wrath and covetousness. Through compassion for every creature and in consequence of a disregard for all earthly objects, it is extinguished. Malice proceeds from the abandonment of truth and indulgence in wickedness. This vice, O child, disappears in consequence of one's waiting upon the wise and good. Pride, in men, springs from birth, learning, and prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +401,11 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When those three, however, are truly known, that vice instantly disappears.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यत्यागात् तु मात्सर्यमहितानां च सेवया।  
@@ -398,6 +445,11 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Jealousy springs from lust and delight in low and vulgar people. In consequence of wisdom it is destroyed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +497,11 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From errors (of conduct) inconsistent with the ordinary course of men, and through disagreeable speeches expressive of aversion, slander takes its rise. It disappears, O king, upon a survey of the whole world. When the person that injures is powerful and the injured one is unable to avenge the injury, hate shows itself. It subsides, however, through kindliness. Compassion proceeds from a sight of the helpless and miserable persons with whom the world abounds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिकर्तुं न शक्ता ये बलस्थायापकारिणे।  
@@ -476,6 +533,11 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That sentiment disappears when one understands the strength of virtue. Covetousness in all creatures spring from ignorance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृपणान् सततं दृष्ट्‌वा ततः संजायते कृपा।  
@@ -500,6 +562,11 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the instability of all objects of enjoyment, it suffers destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,6 +593,15 @@ _भीष्मजीने कहा—_ महाराज युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It has been said that tranquillity of soul can alone subdue all these thirteen faults. All these thirteen faults stained the sons of Dhritarashtra. Thyself, always desirous of truth, hast conquered all of those vices in consequence of thy regard for seniors.'" [^g12_12_163_2_n1] [^g12_12_163_2_n2]
+
+[^g12_12_163_2_n1]: In the Bengal texts, verse 9 is a triplet. In the second line the correct reading is nirvedat and not nirdesat. Avadya is fault. Vinivartate is understood at the end of the third line, as suggested by Nilakantha. Both the Bengali versions of 9 are incomplete, the Burdwan one being also incorrect.
+
+[^g12_12_163_2_n2]: The commentator explains that compassion, like the faults enumerated above, agitates the heart and should be checked for the sake of individual happiness or tranquillity of soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -37,6 +37,11 @@ title_full = "162 भीमसेनका भोजन-सामग्री �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Vaka-vadha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपन्नमिदं मातस्त्वया यद् बुद्धिपूर्वकम्।  
@@ -116,6 +121,13 @@ _युधिष्ठिर बोले—_ माँ! आपने समझ-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Having heard these words of his mother, Yudhishthira said, 'What thou, O mother, hast deliberately done, moved by compassion for the afflicted Brahmana, is, indeed, excellent Bhima will certainly come back with life, after having slain the cannibal, inasmuch as thou art, O mother, always compassionate unto Brahmanas. But tell the Brahmana, O mother, that he doth not do anything whereby the dwellers in this town may know all about it, and make him promise to keep thy request.'
+
+"Vaisampayana continued, 'Then, when the night passed away, Bhimasena, the son of Pandu, taking with him the Rakshasa's food set out for the place where the cannibal lived.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (युधिष्ठिरेण सम्मन्त्र्य ब्राह्मणार्थमरिंदम ।  
@@ -148,6 +160,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty son of Pandu, approaching the forest where the Rakshasa dwelt, began to eat himself the food he carried, calling loudly to the Rakshasa by name. The Rakshasa, inflamed with anger at Bhima's words, came out and approached the place where Bhima was.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +206,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Of huge body and great strength, of red eyes, red beard, and red hair, he was terrible to behold, and he came, pressing deep the earth with his tread. The opening of his mouth, was from ear to ear and his ears themselves were straight as arrows. Of grim visage, he had a forehead furrowed into three lines.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकर्णाद् भिन्नवक्त्रश्च शङ्कुर्णो बिभीषणः।  
@@ -220,6 +242,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Bhima eating his food, the Rakshasa advanced, biting his nether lip and expanding his eyes in wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भुञ्जानमन्नं तं दृष्ट्वा भीमसेनं स राक्षसः।  
@@ -239,6 +266,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And addressing Bhima he said, 'Who is this fool, who desiring to go to the abode of Yama, eateth in my very sight the food intended for me?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +297,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, Bhima, O Bharata, smiled in derision and disregarding the Rakshasa, continued eating with averted face.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्ततः श्रुत्वा प्रहसन्निव भारत।  
@@ -284,6 +321,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding this, the cannibal uttered a frightful yell and with both arms upraised ran at Bhima desiring to kill him, there and then.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +349,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even then disregarding the Rakshasa and casting only a single glance at him, Vrikodara, that slayer of hostile heroes continued to eat the Rakshasa's food. Filled with wrath at this, the Rakshasa struck, from behind with both his arms a heavy blow on the back of Vrikodara, the son of Kunti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथापि परिभूयैनं प्रेक्षमाणो वृकोदरः।  
@@ -328,6 +375,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Bhima, though struck heavily by the mighty Rakshasa, with both his hands, did not even look up at the Rakshasa but continued to eat as before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +405,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mighty Rakshasa, inflamed with wrath, tore up a tree and ran at Bhima for striking him again.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +457,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile the mighty Bhima, that bull among men had leisurely eaten up the whole of that food and washing himself stood cheerfully for fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षिप्तं क्रुद्धेन तं वृक्षं प्रतिजग्राह वीर्यवान्।  
@@ -439,6 +501,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O Bharata, possessed of great energy, Bhima, smiling in derision, caught with his left hand the tree hurled at him by the Rakshasa in wrath. Then that mighty Rakshasa, tearing up many more trees, hurled them at Bhima, and the Pandava also hurled as many at the Rakshasa. Then, O king, the combat with trees between that human being and the Rakshasa, became so terrible that the region around soon became destitute of trees. Then the Rakshasa, saying that he was none else than Vaka, sprang upon the Pandava and seized the mighty Bhima with his arms. That mighty hero also clasping with his own strong arms the strong-armed Rakshasa, and exerting himself actively, began to drag him violently.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +551,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dragged by Bhima and dragging Bhima also, the cannibal was overcome with great fatigue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +608,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The earth began to tremble in consequence of the strength they both exerted, and large trees that stood there broke in pieces.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्वेगेन महता पृथिवी समकम्पत।  
@@ -578,6 +655,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhima, beholding the cannibal overcome with fatigue, pressed him down on the earth with his knees and began to strike him with great force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य जानुना पृष्ठमवपीड्य बलादिव।  
@@ -614,6 +696,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then placing one knee on the middle of the Rakshasa's back, Bhima seized his neck with his right hand and the cloth on his waist with his left, and bent him double with great force. The cannibal then roared frightfully. And, O monarch, he also began to vomit blood while he was being thus broken on Bhima's knee.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

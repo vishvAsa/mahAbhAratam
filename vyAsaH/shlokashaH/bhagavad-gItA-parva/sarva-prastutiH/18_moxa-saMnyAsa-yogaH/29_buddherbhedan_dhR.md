@@ -42,6 +42,11 @@ title = "29 बुद्धेर्भेदन् धृतेश्चैव"
 
 18.29 'Buddhi' is the knowledge in the form of discriminative determination. 'Dhrti' is the resolution to hold on with perseverance to what has been undertaken even against all obstacles. Of these two, hear now the threefold division according to Sattva and other Gunas.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Listen Dhanañjaya ! to the distinction of Reason and Purpose made threefold by the Guṇas;—completely and severally to be described.'
+</details>
 </details>
 
 </div>
@@ -125,9 +130,26 @@ qaurters. he won immense human and divine wealth (dhana).
 रहस्यम्।
 </details>
 
+
 <details><summary>रामरायः - २९</summary>
 
 बुद्धेरिति। हे धनञ्जय ! अशेषेण पृथक्त्वेन प्रोच्यमानं बुद्धेर्धृतेश्चैव गुणतस्त्रिविधं भेदं शृणु। सूत्रोपन्यास इति। बुद्धिर्धृतिश्च गुणतस्त्रिविधेतीदं सूत्रभूतं वाक् यमित्यर्थः। प्रवृत्तिं च निवृत्तिं चेत्यादिवक्ष्यमाणग्रन्थस्तु तद्वृत्तिस्थानीय इति भावः। धनञ्जयेति सम्बुद्धिः यथा बाह्यान् शत्रून् जित्वा त्वया धनं सम्पादितम् , तथा कामादीनन्तःशत्रूनपि जित्वा मोक्षः सम्पादनीय इत्यभिप्रायगर्भा॥२९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The threefold division of intellect and firmness according to qualities, about to be taught fully and distinctively (by Me), hear thou, O Dhananjaya.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+बुद्धेरिति । यया पदार्थतत्त्वमध्यवसाय कार्ये पुमान्प्रवर्तते तस्या बुद्धे अन्तःकरणवृत्तिविशेषस्य धृतेश्च वृत्तिविशेषस्य । चकारः समुच्चयार्थः । एवकारोऽन्यव्यवच्छेदार्थः । पृथक्प्रत्येकं गुणतः सत्त्वादिगुणभेदेन त्रिविधं भेदमशेषेण साकल्येन मयोच्यमानं शृणु । यद्यपि पूर्वं ज्ञानस्य त्रैविध्यं प्रतिपादितं तथापि ज्ञानं वृत्तिसामान्यं बुद्धिस्तु वृत्तिविशेषः धृतिरपि वृत्तिविशेष एव ततो न पुनरुक्तिप्रसङ्गः ।  
+सत्त्वबुद्धेर्लक्षणमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+बुद्धेरिति । हे धनंजय ! मानुषदैवधनयोजितत्वात् ; सत्त्वादिगुणतो बुद्धेर्धृतेश्च भेदं त्रिविधमशेषेण प्रोच्यमानं पृथक्त्वेन विवेकतः शृणु ।
 </details>
 </details>
 
@@ -144,6 +166,11 @@ qaurters. he won immense human and divine wealth (dhana).
 <details><summary>जयतीर्थः</summary>
 
 ॥18.29॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The difference by Gunas in Buddhi and Dhriti also is threefold; listen to it, O Dhananjaya, to be separately and fully explained.
 </details>
 </details>
 
@@ -235,6 +262,16 @@ qaurters. he won immense human and divine wealth (dhana).
 18.29 बुद्धेः of intellect; भेदम् division; धृतेः of firmness; च and; एव
 even; गुणतः according to alities; त्रिविधम् threefold; श्रृणु hear;
 प्रोच्यमानम् as I declare; अशेषेण fully; पृथक्त्वेन distinctly; धनञ्जय O Dhananjaya.Commentary Dhananjaya The coneror of wealth Arjuna is so called because he acired much material and spiritual wealth during his tours of conest (Digvijaya) to the four arters of the earth.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Listen now to the threefold variety, according to the Guṇas, of the understanding and tenacity, as I declare them exhaustively and severally, O Dhananjaya.
+</details>
+
+<details><summary>Telang</summary>
+
+Now hear, O Dhanañgaya! the threefold division of intelligence and courage, according to qualities, which I am about to declare exhaustively and distinctly. That intelligence, O son of Prithâ!
 </details>
 </details>
 

@@ -40,6 +40,11 @@ title = "27 उच्चैःश्रवसमश्वानां"
 
 10.26 - 10.29 Of trees I am Asvattha which is worthy of worship. Of celestial seers I am Narada. Kamadhuk is the divine cow. I am Kandarpa, the cause of progeny. Sarpas are single-headed snakes while Nagas are many-headed snakes. Aatic creatures are known as Yadamsi. Of them I am Varuna. Of subdures, I am Yama, the son of the sun-god.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Of steeds, know, I am Ucchaiṣravas, the nectar-bornfootnote{Amṛita = the Milky Ocean. The horse Ucchaiṣravas was born at the time of its churning.}; of elephant monarchs, Airāvata; of men, the king,—their ruler.
+</details>
 </details>
 
 </div>
@@ -93,9 +98,21 @@ men.
 राजानं मां विद्धीत्यनुषज्यते।
 </details>
 
+
 <details><summary>रामरायः - २७</summary>
 
 उच्चैःश्रवसमिति। क्षीरसमुद्रजातत्वेन्द्रवाहनत्वादिभिः उच्चैःश्रवस उत्कर्षः। अमृतोद्भवमिति पदं काकाक्षिन्यायेन उच्चैःश्रव- ऐरावतयोरन्वेति। तच्च प्राशस्त्यहेतुगर्भं विशेषणम्। अत्रामृतपदम् अमृतनिमित्तमथनलक्षकमित्याह— अमृतनिमित्तमथनोद्भवमिति। अमृतं सुधा, तदुपादानं समुद्रोऽपि लक्षणयाऽमृतमित्युच्यते। अमृतोद्भवं क्षीरसमुद्रजातमित्यर्थः। अमृतं मथ्यमानावस्था सुधा, तदुद्भवमिति वा वक्तुं शक्यते। इराः आपः, ता अस्याः सन्तीति इरावती गजीरूपिणी मेघबाला॥२७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Know Me among horses as Uchchaissravas, born of Amrita, of lordly elephants the Airâvata, and of men the king.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+उच्चैःश्रवसमिति । अश्वानां मध्ये क्षीराब्धावमृतार्थे मथिते सति तस्मादुत्पन्नम् उच्चैःश्रवोनामकंमश्वं मां मद्भूतिं विद्धीत्याह — उच्चैःश्रवसमिति । गजेन्द्राणामिरावत्या अपत्यमहमस्मीत्याह — ऐरावतमिति । मद्भूतिं विद्धीत्यर्थः । नराणामधिपतिं मां विद्धीत्याह — नराधिपमिति ।  
+वज्रकामधुक्कंदर्पवासुकयो मद्विभूतय इत्यादिशति—
 </details>
 </details>
 
@@ -125,6 +142,11 @@ men.
 चैवमागामि च जगज्ज्ञानैर्बिभर्ति जानातीति यावत्। कथं कपिलः इत्यत उक्तं --
 **सुखादि**ति। यच्छब्दद्वयस्य तमित्यनेनान्वयः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Know Me to be Uchaisravas the nectar-born, of all horses; to be Iráwata of lordly elephants; and to be the Lord of men (monarch) among men;
+</details>
 </details>
 
 </div>
@@ -134,12 +156,18 @@ men.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.27 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+उच्चैःश्रवसमश्वानां विद्धि माममृतोद्भवम् ।  
+ऐरावतं गजेन्द्राणां नराणां च नराधिपम् ॥ २७ ॥
 </details>
 </details>
 
@@ -212,6 +240,16 @@ men.
 10.27 उच्चैःश्रवसम् Ucchaisravas; अश्वानम् among horses; विद्धि know;
 माम् Me; अमृतोद्भवम् born of nectar;,ऐरावतम् Airavata; गजेन्द्राणाम्
 among lordly elephants; नराणाम् among men; च and; नराधिपम् the king.Commentary Nectar was obtained by the gods by churning the ocean of milk. Ucchaisravas is the name of the royal horse which was born in that ocean of milk when it was churned for the nectar.Airavatam The offspring of Iravati; the elephant of Indra born at the time when the ocean of milk was churned.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of horses know Me to be Uchchaiḥshravas born of (the churning for) nectar, of lordly elephants Airāvata, and amongst men the king.
+</details>
+
+<details><summary>Telang</summary>
+
+Among horses know me to be Ukkaissravas, brought forth by (the labours for) the nectar; and Airâvata among the great elephants, and the ruler. of men among men.
 </details>
 </details>
 

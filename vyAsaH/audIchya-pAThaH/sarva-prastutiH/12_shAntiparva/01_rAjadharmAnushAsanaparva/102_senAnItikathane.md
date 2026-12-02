@@ -29,6 +29,11 @@ title_full = "102 विजयसूचक शुभाशुभ लक्षण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said. 'What are the well-known indications, O bull of Bharata's race, of the (future) success of an army? I desire to know them.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयित्र्याः कानि रूपाणि भवन्ति भरतर्षभ।  
@@ -59,6 +64,11 @@ _युधिष्ठिरने पूछा—_ ‘भरतश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'I shall tell thee, O bull of Bharata's race, all the well-known indications of the (future) success of an army. When the gods become angry and inert are urged by fate, persons of learning, beholding everything with the eye of heavenly knowledge, perform diverse auspicious acts and expiatory rites including homa and the silent recitation of mantras, and thus allay all evils.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयित्र्या यानि रूपाणि भवन्ति भरतर्षभ।  
@@ -88,6 +98,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That army in which the troops and the animals are all undepressed and cheerful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवे पूर्वं प्रकुपिते मानुषे कालचोदिते।  
@@ -115,6 +130,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, is sure to win a decided victory. The wind blows favourably from behind such troops. Rainbows appear in the sky. The clouds cast their shadows upon them and at times the sun shines upon them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदीर्णमनसो योधा वाहनानि च भारत।  
@@ -136,6 +156,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The jackals become auspicious to them, and ravens and vultures as well.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +215,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When these show such regard to the army, high success is sure to be won by it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गम्भीरशब्दाश्च महास्वनाश्च  
@@ -218,6 +248,13 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Their (sacrificial) fires blaze up with a pure splendour, the light going upwards and the smokeless flames slightly bending towards the south. The libations poured thereon emit an agreeable fragrance. These have been said to be the indications of future success. The conchs and drums, blown and beat, send forth loud and deep peals. The combatants become filled with alacrity. These have been said to be the indications of future success. If deer and other quadrupeds be seen behind or to the left of those that have already set out for battle or of those that are about to set out, they are regarded auspicious.
+
+If they appear to the right of the warriors while about to engage in slaughter, that is regarded as an indication of success. If, however, they make their appearance in the van of such persons, they indicate disaster and defeat. If these birds, viz., swans and cranes and Satapatras and Chashas utter auspicious cries, and all the able-bodied combatants become cheerful, these are regarded as indications of future success. They whose array blazes forth with splendour and becomes terrible to look at in consequence of the sheen of their weapons, machines, armour, and standards as also of the radiant complexion of the faces of the vigorous men that stand within it, always succeed in vanquishing their foes. If the combatants of a host be of pure behaviour and modest deportment and attend to one another in loving-kindness, that is regarded as an indication of future success. If agreeable sounds and orders and sensations of touch prevail, and if the combatants become inspired with gratitude and patience, that is regarded as the root of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +334,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The crow on the left of a person engaged in battle and on the right of him who is about to engage in it, is regarded auspicious.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुश्रूषवश्चानभिमानिनश्च  
@@ -318,6 +360,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Appearing at the back, it indicates non-fulfilment of the objects in view, while its appearance in the front forebodes danger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +411,13 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even after enlisting a large army consisting of the four kinds of forces, thou shouldst, O Yudhishthira, first behave peacefully.
+
+If thy endeavours after peace fail, then mayst thou engage in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्भृत्य महतीं सेनां चतुरङ्गां युधिष्ठिर।  
@@ -383,6 +437,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The victory, O Bharata, that one acquired by battle is very inferior.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +463,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Victory in battle, it seems, is dependent on caprice or destiny. When a large army breaks and the troops begin to fly away, it is exceedingly difficult to check their flight. The impetuosity of the flight resembles that of a mighty current of water or of a frightened herd of deer. Some have broken. For this, without adequate cause, others break, even they that are brave and skilled in fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपामिव महावेगस्त्रस्ता इव महामृगाः।  
@@ -424,6 +488,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A large army, consisting of even brave soldiers, is like a large herd of Ruru deer. Sometimes again it may be seen that even fifty men, resolute and relying upon one another, cheerful and prepared to lay down their lives, succeed in grinding enemies numerically much superior. Sometimes even five, or six, or seven men, resolute and standing close together, of high descent and enjoying the esteem of those that know them, vanquish foes much superior to them in number. The collision of battle is not desirable as long as it can be avoided.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भग्ना इत्येव भज्यन्ते विद्वांसोऽपि न कारणम्।  
@@ -443,6 +512,13 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The policy of conciliation, or producing disunion, and making gifts should first be tried, the battle, it is said, should come after these.
+
+At the very sight of a (hostile) force, fear paralyses the timid, even as at the sight of the blazing bolt of heaven they ask, 'Oh, upon what would it fall?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +564,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having ascertained that a battle is raging, the limbs of those that go to join it, as also of him that is conquering, perspire profusely.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +626,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The entire country. O king, (that is the seat of war), becomes agitated and afflicted with all its mobile and immobile population.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिप्रयातां समितिं ज्ञात्वा ये प्रतियान्त्यथ।  
@@ -601,6 +687,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The very marrow of embodied creatures scorched with the heat of weapons, languishes with pain. A king should, therefore, on all occasions, apply the arts of conciliation, mixing them with measures of severity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां सान्त्वं क्रूरमिश्रं प्रणेतव्यं पुनः पुनः।  
@@ -625,6 +716,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When people are afflicted by foes, they always show a disposition to come to terms. Secret agents should be sent for producing disunion amongst the allies of the foe. Having produced disunion, it is very desirable that peace should then be made with that king who happens to be more powerful than the foe (sought to be crushed).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +747,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the invader does not proceed in the way, he can never succeed in completely crushing his foe. In dealing with the foe, care should be taken for hemming him in from all sides. Forgiveness always comes to those that are good. It never comes to those that are bad.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि तस्यान्यथा पीडा शक्या कर्तुं तथाविधा।  
@@ -670,6 +771,13 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen now, O Partha, to the uses of forgiveness and of severity. The fame of a king who displays forgiveness after conquest spreads more widely.
+
+The very foes of a person that is of a forgiving disposition trust him even when he becomes guilty of a grave transgression.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -695,6 +803,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Samvara has said that having afflicted a foe first, forgiveness should be shown afterwards, for a wooden pole, if made straight without the application of heat in the first instance, very soon assumes its former state.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -752,6 +865,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Persons skilled in the scriptures do not, however, applaud this. Nor do they regard this as an indication of a good king. On the other hand, they say that a foe should be subdued and checked, like a sire subduing and checking a son, without anger and without destroying him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतत् प्रशंसन्त्याचार्या न च साधुनिदर्शनम्।  
@@ -777,6 +895,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O Yudhishthira, a king becomes severe, he becomes an object of hatred with all creatures. If, on the other hand, he becomes mild, he becomes disregarded by all. Do thou, therefore, practise both severity and mildness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वेष्यो भवति भूतानामुग्रो राजा युधिष्ठिर।  
@@ -796,6 +919,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Before smiting, O Bharata, and while smiting, utter sweet words; and having smitten, show them compassion and let them understand that thou art grieving and weeping for them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -844,6 +972,13 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having vanquished an army, the kind should address the survivors saying, 'I am not at all glad that so many have been slain by my troops. Alas, the latter, though repeatedly dissuaded by me, have not obeyed my direction. I wish they.(that are slain) were all alive. They do not deserve such death. They were all good men and true, and unretreating from battle. Such men, indeed, are rare.
+
+He that has slain such a hero in battle, has surely done that which is not agreeable to me.' Having uttered such speeches before the survivors of the vanquished foe, the king should in secret honour those amongst his own troops that have bravely slain the foe. For soothing the wounded slayers for their sufferings at the hand of the foe, the king, desirous of attaching them to himself, should even weep, seizing their hands affectionately.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -900,6 +1035,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king should thus, under all circumstances, behave with conciliation. A king that is fearless and virtuous, becomes the beloved of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सर्वास्ववस्थासु सान्त्वपूर्वं समाचरेत्।  
@@ -926,6 +1066,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All creatures, also, O Bharata, trust such a ruler. Winning their trust, he succeeds in enjoying the earth as he pleases.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वासं चात्र गच्छन्ति सर्वभूतानि भारत।  
@@ -950,6 +1095,11 @@ _भीष्मजीने कहा—_ भरतभूषण! विजय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king should, therefore, by abandoning deceitfulness, seek to obtain the trust of all creatures. He should also seek to protect his subjects from all fears if he seek to enjoy the earth.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

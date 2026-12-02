@@ -163,6 +163,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 6–8)</summary>
+
+Vaisampayana said, "It was, O lord of earth, on the first day of the lighted fortnight during the tenth month of the year that Pritha conceived a son like the lord himself of the stars in the firmament. And that damsel of excellent hips from fear of her friends, concealed her conception, so that no one knew her condition. And as the damsel lived entirely in the apartments assigned to the maidens and carefully concealed her condition, no one except her nurse knew the truth. And in due time that beauteous maiden, by the grace of deity, brought forth a son resembling a very god.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा वै शापपरित्रस्ता बहु चिन्तयती हृदा।  
@@ -229,6 +234,11 @@ _कुन्तीने कहा—_ देव! मेरे पिता, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 9–10)</summary>
+
+And even like his father, the child was equipped in a coat of mail, and decked with brilliant ear-rings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया तु संगमो देव यदि स्याद् विधिवर्जितः।  
@@ -273,6 +283,11 @@ _कुन्तीने कहा—_ देव! मेरे पिता, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 11–12)</summary>
+
+And he was possessed of leonine eyes and shoulders like those of a bull.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +352,11 @@ _भगवान् सूर्यने कहा—_ शुचिस्मि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And no sooner was the beauteous girl delivered of a child, then she consulted with her nurse and placed the infant in a commodious and smooth box made of wicker work and spread over with soft sheets and furnished with a costly pillow. And its surface was laid over with wax, and it was encased in a rich cover.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वान् कामयते यस्मात् कमेर्धातोश्च भाविनि।  
@@ -361,6 +381,11 @@ _भगवान् सूर्यने कहा—_ शुचिस्मि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–16)</summary>
+
+And with tears in her eyes, she carried the infant to the river Aswa, and consigned the basket to its waters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +461,11 @@ _भगवान् सूर्यने कहा—_ शुचिस्मि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 17–22)</summary>
+
+And although she knew it to be improper for an unmarried girl to bear offspring, yet from parental affection, O foremost of kings, she wept piteously.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +610,11 @@ _कुन्ती बोली—_ भगवन्! गोपते! जैस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 23–24)</summary>
+
+Do thou listen to the words Kunti weepingly uttered, while consigning the box to the waters of the river Aswa, 'O child, may good betide thee at the hands of all that inhabit the land, the water, the sky, and the celestial regions. May all thy paths be auspicious! May no one obstruct thy way! And, O son, may all that come across thee have their hearts divested of hostility towards thee: And may that lord of waters, Varuna. protect thee in water!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा तु तां कुन्तीमाविवेश विहङ्गमः।  
@@ -625,6 +660,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And may the deity that rangeth the skies completely protect thee in the sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साधयिष्यामि सुश्रोणि पुत्रं वै जनयिष्यसि।  
@@ -644,6 +684,11 @@ _सूर्यने कहा—_ सुन्दरी! मैं ऐसी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And may, O son, that best of those that impart heat, viz., Surya, thy father, and from whom I have obtained thee as ordained by Destiny, protect thee everywhere!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

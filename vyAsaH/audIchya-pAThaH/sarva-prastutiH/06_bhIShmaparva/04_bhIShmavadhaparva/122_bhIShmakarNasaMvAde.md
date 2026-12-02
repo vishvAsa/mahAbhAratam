@@ -29,6 +29,11 @@ title_full = "122 भीष्म और कर्णका रहस्यम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said,--'After Santanu's son Bhishma, O monarch, had become silent, all those rulers of earth, there present, then returned to their respective quarters. Hearing of Bhishma's slaughter that bull among men, viz., Radha's son (Karna), partially inspired with fear quickly came there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पार्थिवाः सर्वे जग्मुः स्वानालयान् पुनः।  
@@ -59,6 +64,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He beheld that illustrious hero lying on his bed of reeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +117,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Vrisha (Karna) endued with great glory, with voice choked in tears, approaching that hero lying with eyes closed, fell at his feet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमीलिताक्षं तं वीरं साश्रुकण्ठस्तदा वृषः।  
@@ -131,6 +146,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he said,--O chief of the Kurus, I am Radha's son, who while before thy eyes, was everywhere looked upon by thee with hate!--Hearing these words, the aged chief of the Kurus, the son of Ganga, whose eyes were covered with film slowly raising his eyelids, and causing the guards to be removed, and seeing the place deserted by all, embraced Karna with one arm, like a sire embracing his son, and said these words with great affection:--Come, come! Thou art an opponent of mine who always challengest comparison with me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा कुरुवृद्धो हि बली संवृतलोचनः।  
@@ -153,6 +173,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou hadst not come to me, without doubt, it would not have been well with thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एह्येहि मे विप्रतीप स्पर्धसे त्वं मया सह।  
@@ -173,6 +198,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art Kunti's son, not Radha's! Nor is Adhiratha thy father!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौन्तेयस्त्वं न राधेयो न तवाधिरथः पिता।  
@@ -192,6 +222,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, I heard all this about thee from Narada as also from Krishna-Dwaipayana! Without doubt, all this is true! I tell thee truly, O son, that I bear thee no malice! It was only for abating thy energy that I used to say such harsh words to thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +253,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of excellent vows without any reason thou speakest ill of all the Pandavas! Sinfully didst thou come into the world. It is for this that thy heart hath been such. Through pride, and owning also to thy companionship with the low, thy heart hateth even persons of merit!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +286,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for this that I spoke such harsh words about thee in the Kuru camp!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +341,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know thy prowess in battle, which can with difficulty be borne on earth by foes! I know also thy regard for Brahmanas. thy courage, and thy great attachment to alms-giving! O thou that resemblest a very god, amongst men there is none like thee! For fear of intestine dissensions I always spoke harsh words about thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वया सदृशः कश्चित् पुरुषेष्वमरोपम।  
@@ -315,6 +365,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In bowmanship, in aiming weapon, in lightness of hand and in strength of weapons, thou art equal to Phalguni himself, or the high-souled Krishna!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +397,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Karna, proceeding to the city of Kasi, alone with thy bow, thou hadst crushed the kings in battle for procuring a bride for the Kuru king!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्ण काशिपुरं गत्वा त्वयैकेन धनुष्मता।  
@@ -361,6 +421,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty and invincible king Jarasandha also, ever boastful of his prowess in battle, could not become thy match in fight! Thou art devoted to Brahmanas; thou always fightest fairly!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +477,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In energy and strength, thou art equal to a child of the celestials and certainly much superior to men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यपनीतोऽद्य मन्युर्मे यस्त्वां प्रति पुरा कृतः।  
@@ -431,6 +501,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wrath I cherished against thee is gone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +557,11 @@ _संजय कहते हैं—_ महाराज! शान्तन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Destiny is incapable of being avoided by exertion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानाम्येव महाबाहो सर्वमेतन्न संशयः।  
@@ -504,6 +584,13 @@ _कर्णने कहा—_ महाबाहो! भीष्म! आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of foes, the heroic sons of Pandu are thy uterine brothers! If thou wishest to do what is agreeable to me, unite with them, O thou of mighty arms! O son of Surya, let these hostilities end with me! Let all the kings of Earth be to-day freed from danger!--
+
+"'Karna said I know this, O thou of mighty arms! All this without doubt, is (as thou sayest)! As thou tellest me, O, Bhishma, I am Kunti's son, and not the son of a Suta! I was, however, abandoned by Kunti, and I have been reared by a Suta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +628,11 @@ _कर्णने कहा—_ महाबाहो! भीष्म! आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having (so long) enjoyed the wealth of Duryodhana, I dare not falsify it now. Like Vasudeva's son who is firmly resolved for the sake of the Pandavas, I also, O thou that makest profuse presents to Brahmanas, am prepared to cast away my possessions, my body itself, my children, and my wife, for Duryodhana's sake! Death from disease, O thou of Kuru's race, doth not become a Kshatriya! Relying upon Suyodhana I have always offended the Pandavas! This affairs is destined to take its course. It is incapable of being prevented. Who was there that would venture to overcome Destiny by exertion? Various omens indicating the destruction of the Earth. O grandsire, were noticed by thee and declared in the assembly. It is well known to me that the son of Pandu, and Vasudeva, are incapable of being conquered by other men. Even with them we venture to fight! I will vanquish the son of Pandu in battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +723,11 @@ _कर्णने कहा—_ महाबाहो! भीष्म! आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this is my firm resolve!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवा वासुदेवश्च विदिता मम सर्वशः ॥ २९ ॥  
@@ -665,6 +762,11 @@ _कर्णने कहा—_ महाबाहो! भीष्म! आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am not capable, of casting off this fierce animosity (that I cherish against the Pandavas)! With a cheerful heart, and keeping the duties of my order before my eye, I will contend against Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च शक्यमवस्रष्टुं वैरमेतत् सुदारुणम्।  
@@ -684,6 +786,11 @@ _कर्णने कहा—_ महाबाहो! भीष्म! आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Firmly resolved that I am on battle, grant me thy permission, O hero! I will fight. Even this is my wish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -735,6 +842,11 @@ _कर्णने कहा—_ महाबाहो! भीष्म! आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee to forgive me also any harsh words that I may have at any time uttered against thee or any act that I may have done against thee from anger or inconsiderateness!--"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चेच्छक्यमवस्रष्टुं वैरमेतत् सुदारुणम्।  
@@ -755,6 +867,11 @@ _भीष्मने कहा—_ कर्ण! यदि यह भयंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Bhishma said,--If, indeed, thou art unable to cast off this fierce animosity, I permit thee, O Karna! Fight, moved by the desire of heaven! Without anger and without vindictiveness, serve thou the king according to thy power and according to thy courage and observant of the conduct of the righteous! Have then my permission, O Karna! Obtain thou that which thou seekest!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मन्युर्गतसंरम्भः कृतकर्मा रणे स्म ह।  
@@ -774,6 +891,11 @@ _भीष्मने कहा—_ कर्ण! यदि यह भयंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through Dhananjaya thou wilt obtain all those regions (hereafter) which are capable of being had by fulfilling the duties of a Kshatriya!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +923,11 @@ _भीष्मने कहा—_ कर्ण! यदि यह भयंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Freed from pride, and relying on thy (own) might and energy, engage in battle, since a Kshatriya cannot have a (source of) greater happiness than a righteous battle. For a long while I made great efforts for bringing about peace!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युध्यस्व निरहङ्कारो बलवीर्यव्यपाश्रयः ।  
@@ -820,6 +947,11 @@ _भीष्मने कहा—_ कर्ण! यदि यह भयंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But I succeeded not, O Karna, in the task! Truly do I say this unto thee!--"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -845,6 +977,13 @@ _भीष्मने कहा—_ कर्ण! यदि यह भयंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"'Sanjaya continued,--'After the son of Ganga had said this, Radha's son (Karna) having saluted Bhishma and obtained his forgiveness, got up on his car and proceeded towards (the quarters of) thy son.'
+
+The End of Bhishma Parva
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

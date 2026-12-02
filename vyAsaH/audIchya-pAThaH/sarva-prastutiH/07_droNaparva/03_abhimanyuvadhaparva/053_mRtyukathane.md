@@ -29,6 +29,13 @@ title_full = "053 शंकर और ब्रह्माका संवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sthanu said, 'O lord, thou hadst taken great care for creating diverse creatures. Indeed, creatures of diverse kinds were created and reared by thee. Those very creatures, again, are now being consumed through thy fire. Seeing this, I am filled with compassion. O illustrious lord, be inclined to grace.'
+
+"Brahma said, 'I had no desire of destroying the universe, I desired good of the earth, and it was for this that wrath possessed me. The goddess Earth, afflicted with the heavy weight of creatures, always urged me for destroying the creatures on her. Urged by her, I could not however, find any means for the destruction of the infinite creation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजासर्गनिमित्तं हि कृतो यत्नस्त्वया विभो।  
@@ -90,6 +97,11 @@ _स्थाणु (रुद्रदेव)-ने कहा—_ प्रभ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this wrath possessed me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहर्तुं न च मे काम एतदेवं भवेदिति।  
@@ -136,6 +148,11 @@ _ब्रह्माजी बोले—_ रुद्र! मेरी इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Rudra said, 'Be inclined to grace. O lord of the universe, cherish not the wrath for the destruction of creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं नाधिगच्छामि तथा बहुविधं तदा।  
@@ -166,6 +183,11 @@ _ब्रह्माजी बोले—_ रुद्र! मेरी इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No more let creatures, immobile and mobile, be destroyed. Through thy grace, O illustrious one, let the threefold universe, viz., the Future, the Past, and the Present exist. Thou, O Lord, hadst blazed up with wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहारार्थं प्रसीदस्व मा रुषो वसुधाधिप।  
@@ -190,6 +212,11 @@ _रुद्रने कहा—_ वसुधाके स्वामी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From that wrath of thine, a substance like fire sprang into existence, That fire is even now blasting rocks and trees and rivers, and all kinds of herbs and grass. Indeed, that fire is exterminating the immobile and the mobile universe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +265,11 @@ _रुद्रने कहा—_ वसुधाके स्वामी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mobile and the immobile universe is being reduced to ashes. Be inclined to grace, O illustrious one! Do not give way to wrath. Even this is the boon I solicit, All created things, O divine Being, belonging to thee, are being destroyed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पल्वलानि च सर्वाणि सर्वांश्चैव तृपोलपान्।  
@@ -272,6 +304,11 @@ _रुद्रने कहा—_ वसुधाके स्वामी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, let thy wrath be appeased. Let it be annihilated in thy own self. Cast thy eye on thy creatures, inspired with the desire of doing them good. Do that by which creatures endued with life may not cease to be.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +355,11 @@ _रुद्रने कहा—_ वसुधाके स्वामी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let not these creatures, with their productive powers weakened be exterminated. O Creator of the worlds, thou hast appointed me their Protector, O Lord of the universe, let not the mobile and the immobile universe to be destroyed. Thou art inclined to grace, and it is for this that I say these words unto thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभावं नेह गच्छेयुरुत्सन्नजननाः प्रजाः।  
@@ -342,6 +384,11 @@ _रुद्रने कहा—_ वसुधाके स्वामी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Narada continued, Hearing these words (of Mahadeva) the divine Brahma, from desire of benefiting creatures, held in his own inner self his wrath that had been roused.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +434,11 @@ _नारदजी कहते हैं—_ राजन्! प्रजा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Extinguishing the fire, the divine Benefactor of the world, the great Master, declared the duties of Production and Emancipation. And while the Supreme Deity exterminated that fire born of his wrath, there came out from the doors of his diverse senses a female who was dark and red and tawny, whose tongue and face and eyes were red, and who was decked with two brilliant ear-rings and diverse other brilliant ornaments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +500,11 @@ _नारदजी कहते हैं—_ राजन्! प्रजा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Issuing out of his body, she smilingly looked at those two lords of the universe and then set out for the southern quarter, Then Brahma, that controller of the creation and destruction of the worlds, called after her by the name of Death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा निःसृत्य तथा खेभ्यो दक्षिणां दिशमाश्रिता।  
@@ -507,6 +564,11 @@ _नारदजी कहते हैं—_ राजन्! प्रजा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Brahma, O king, said unto her, 'Slay these creatures of mine! Thou hast been born of that wrath of mine which I cherished for the destruction (of the universe). By doing this, kill all creatures including idiots and seers at my command. By doing this, thou wilt be benefited.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि संहारबुद्ध्याथ प्रादुर्भूता रुषो मम।  
@@ -564,6 +626,11 @@ _नारदजी कहते हैं—_ राजन्! प्रजा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou lotus-lady, called Death, thus addressed by him reflected deeply, and then helplessly wept aloud in melodious accents. The Grandsire then caught the tears she had shed, with his two hands, for the benefit of all creatures, and began to implore her (with these words).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -55,6 +55,11 @@ title = "10 रजस्तमश्चाभिभूय सत्त्वम�
 
 14.10 Even though all the three Gunas of Sattva etc., are associated with the nature of the self conjoined with Prakrti in the form of body, yet owing to the dominance of previous Karmas and the differences in the food nourishing the body, Sattva etc., preponderate or are subdued by turn. Sometimes Sattva preponderates prevailing over Rajas and Tamas; sometimes Rajas preponderates prevailing over Tamas and Sattva, and sometimes Tamas preponderates prevailing over Rajas and Sattva. He teaches that this changing preponderance of the Gunas can be inferred from the knowledge of the effects produced by them.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Overpowering Rajas and Tamas, Bhārata! Satvam prevails; Rajas, similarly, over Satvam and Tamas; and Tamas, over Satvam and Rajas'.
+</details>
 </details>
 
 </div>
@@ -134,6 +139,7 @@ preponderates, then what is its indication; This is being answered:
 प्रागुक्तं करोतीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 रज इति। हे भारत! सत्त्वं कर्तृ , रजस्तमश्चाभिभूय भवति। रजः कर्तृ , सत्त्वं तमश्चाभिभूय भवति। तथा तमः कर्तृ , सत्त्वं रजश्चाभिभूय भवति। यदा, तदा सत्त्वादयः स्वं स्वं कार्यमारभन्त इति वाक्यशेषः। अभिभूय तिरस्कृत्य। उद्भवतीति। ननु प्रागेव सिद्धस्य कथं पुनरुद्भवः? अत आह— वर्धत इति। लब्धात्मकं प्राप्तप्रतिष्ठम्। आरभते जनयति।  
@@ -141,6 +147,23 @@ preponderates, then what is its indication; This is being answered:
 रामानुजस्तु— सत्त्वादयः प्रकृतिसंसृष्टात्मस्वरूपानुबन्धिन इत्युक्तवान्। तत्तु देहाकारपरिणतप्रकृतिस्वरूपानुबन्धिनः सत्त्वा- दयो गुणा इति। तदीयेनैव वचनेन पराहतम्। न हि प्रकृतिस्वरूपानुबन्धिनो गुणाः प्रकृतिविलक्षणात्मस्वरूपानुबन्धिनो भवितुमर्हन्ति। नाप्यात्मस्वरूपस्य प्रकृतिसंसृष्टत्वमस्ति, असङ्गत्वादात्मनो निरवयवत्वाच्च॥१०॥
 
 [[७५०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Sattva arises, O Bhârata, predominating over Rajas and Tamas; and Rajas, over Sattva and Tamas; so Tamas, over Sattva and Rajas.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+रज इति । प्राण्यदृष्टेन सुखे साध्ये सति रजः रजोगुणं तमः तमोगुणं चाभिभूय ह्रस्वीकृत्य सत्त्वं स्वमुत्कृष्टं भवति । गुणद्वयमङ्गीकृत्य स्वयमङ्गीभूय स्वकार्यं करोतीत्यर्थः । कर्मणि साध्ये सति सत्त्वं तमश्चाभिभूयैव रजोगुण उत्कृष्टो भवति । गुणद्वयमङ्गीकृत्य स्वयमङ्गीभूय स्वकार्यं करोतीत्यर्थः । तथा ज्ञानावणे साध्ये सति रजः सत्त्वं चाभिभूय तमः स्वयमुत्कृष्टं भवति । तद्द्वयमङ्गीकृत्य स्वयमङ्गीभूय स्वकार्यं करोतीत्यर्थः ।  
+ननु सत्त्वादिगुणानां ह्रासो वृद्धिश्च कथं केन लिङ्गेन ज्ञायते, ज्ञाते खलु तदुत्कर्षे तदुपशमाय यतितुं शक्यते नाज्ञात इत्याकाङ्क्षायामाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+रज इति । हे भारत ! सत्त्वं सत्त्वगुणः रजस्तमश्चेति गुणद्वयमभिभूय तिरस्कृत्य प्राण्यदृष्टवशात् भवति । ततः स्वकार्यसुखादौ पुरुषं संयोजयति । सत्त्वं तमश्चेति गुणद्वयमभिभूय रजो ऽपि भवति । ततः स्वकार्यतृष्णाऽऽदौ सञ्जयति । सत्त्वं रजश्चेति गुणद्वयमभिभूय तमो ऽपि भवति उद्रिक्तं भवति । ततः स्वकार्यप्रमादालस्यादौ सञ्जयति ।  
+इदानीं सत्त्वादीनां लिङ्गानि दर्शयति—सर्वद्वारेष्विति त्रिभिः ।
 </details>
 </details>
 
@@ -158,6 +181,11 @@ preponderates, then what is its indication; This is being answered:
 
 ॥14.10॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Satva remains overpowering Rajas and Tamas, O Bharata; Rajas also overpowering Satva and Tamas; likewise Tamas overpowering Satva and Rajas.
+</details>
 </details>
 
 </div>
@@ -174,6 +202,17 @@ preponderates, then what is its indication; This is being answered:
 <details><summary>शङ्करनारायणः</summary>
 
 14.9-10 Sattvam etc. Rajah etc. Dominates fully i.e. sets \[to work\]. The Sattva flourishes by overpowering the Rajas and the Tamas. But, the Rajas \[flourishes by overpowering\] both the Sattva and the Tamas; and the Tamas \[does so by overpowering\] both the Sattva and the Rajas. That has been stated : 'The Strands augment by overpowering each other'.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+रजस्तमश्चाभिभूय सत्त्वं भारत वर्धते ।  
+रजः सत्त्वं तमश्चैव तमः सत्त्वं रजस्तथा ॥ १० ॥
+
+रजस्तमसी अभिभूय न्यक्कृत्य सत्त्वगुणो वर्धते । किमुक्तं  
+भवति । यदा सत्त्वं विवृद्धं बलवत् भवति, न तदा तदितरो गुणः  
+स्वकार्यमारभते । एवं तमःसत्त्वे अभिभूय रजोगुणो वर्धते । तथा  
+रजःसत्त्वे अभिभूय तमोगुणो वर्धते ॥ १० ॥
 </details>
 </details>
 
@@ -253,6 +292,16 @@ Sattva; भवति arises; भारत O Arjuna; रजः Rajas; सत्�
 inertia; च and; एव even; तमः inertia; सत्त्वम् purity; रजः active force;
 तथा also.Commentary Just as winter has its sway when summer and autumn have gone; just as sleep has its sway when a man is neither dreaming nor waking; so also Sattva has its sway when Rajas and Tamas are suppressed and makes people say that they are happy. The Sadhana for increasing Sattva is given in the 17th and 18th chapters.Each ality acts in its own turn at different times. All the three alities cannot operate at one and the same time. When one ality asserts itself or prdominates by overpowering or suppressing the other two; it produces its own effect.
 Sattva produces knowledge and happiness Rajas action Tamas veiling of knowledge; inertia; error; indolence; sloth and sleep. When Sattva is in the ascendant in a man; he is endowed with discrimination. Sublime thoughts roll in his mind. He has pure understanding. His mind turns away from sensual pleasures and moves inward towards the Self.What is the characteristic mark by which you can know that a particular ality is predominant or is in the ascendant The answer is given in the following three verses.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sattva manifests, O descendant of Bharata, overpowering Rajas and Tamas; Rajas (manifests) overpowering Sattva and Tamas and likewise Tamas (manifests) overpowering Sattva and Rajas.
+</details>
+
+<details><summary>Telang</summary>
+
+Passion and darkness being repressed, goodness stands, O descendant of Bharata! Passion and goodness (being repressed), darkness; and likewise darkness and goodness (being repressed), passion.
 </details>
 </details>
 

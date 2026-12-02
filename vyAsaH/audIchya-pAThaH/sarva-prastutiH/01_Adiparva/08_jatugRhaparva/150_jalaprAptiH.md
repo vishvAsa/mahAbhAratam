@@ -37,6 +37,11 @@ title_full = "150 माता कुन्तीके लिये भीम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Jatugriha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन विक्रममाणेन ऊरुवेगसमीरितम् ।  
@@ -93,6 +98,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said," As the mighty Bhima proceeded, the whole forest with its trees and their branches seemed to tremble, in consequence of their clash with his breast.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मृद्‌नन् पुष्पितांश्चैव फलितांश्च वनस्पतीन्।  
@@ -123,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The motion of his thighs raised a wind like unto that which blows during the months of Jyaishtha and Ashadha (May and June). And the mighty Bhima proceeded, making a path for himself, but treading down the trees and creepers before him. In fact, he broke (by the pressure of his body) the large trees and plants, with their flowers and fruits, standing on his way. Even so passeth through the woods breaking down mighty trees, the leader of a herd of elephants, of the age of sixty years, angry and endued with excess of energy, during the season of rut when the liquid juice trickle down the three parts of his body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -155,6 +170,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, so great was the force with which Bhima endued with the speed of Garuda or of Marut (the god of wind), proceeded that the Pandavas seemed to faint in consequence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छतस्तस्य वेगेन तार्क्ष्यमारुतरंहसः ।  
@@ -175,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Frequently swimming across streams difficult of being crossed, the Pandavas disguised themselves on their way from fear of the sons of Dhritarashtra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असकृच्चापि संतीर्य दूरपारं भुजप्लवैः।  
@@ -189,6 +214,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 दूरपारं गङ्गाप्रवाहं वनेऽपि तस्माद्विभ्यतीति भावः भुजप्लवैः भुजाभ्यां प्लवनैः बहुत्वं व्यापारभेदात् ॥६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परं पारं भुजप्लवा इत्यत्र नौकादण्डग्राहिभिर्भुजैर्नाविं प्लावयन्तीति भुजप्लवाः । दूरपारं भुजप्लवैः इत्यत्र दूरे पारम् अपरतीरं यस्य तादृशं गङ्गाख्यं जलप्रवाहं भुजप्लवैः भीमसेनस्य भुजारख्यप्लवैः ।
 </details>
 </details>
 
@@ -231,6 +261,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhima carried on his shoulder his illustrious mother of delicate sensibilities along the uneven banks of rivers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगमच्च वनोद्देशमल्पमूलफलोदकम् ।  
@@ -251,6 +286,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Towards the evening, O bull of Bharata's race, Bhima (bearing his brothers and mother on his back) reached a terrible forest where fruits and roots and water were scarce and which resounded with the terrible cries of birds and beasts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घोरा समभवत् संध्या दारुणा मृगपक्षिणः।  
@@ -265,6 +305,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अनार्तवैः अनृतुभवैः उत्पातरूपैरित्यर्थः ॥९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वातैरासन्ननार्तवैः इत्यत्र वातयोग्यऋतुसम्बन्धिनो न भवन्तीति अनार्तवाः तैः वातैः अकालिकवातैरित्यर्थः ।
 </details>
 </details>
 
@@ -290,6 +335,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 गुल्मः स्तम्बः क्षुपो ह्रस्वशाखो वृक्षः अवभुग्नो नामितः ॥१०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+बहुगुल्मक्षपद्रुमैः इत्यत्र बहुगुल्मानि क्षपा निबिडान्धकारश्च येषु तैर्द्रुमैरित्यर्थः ।
 </details>
 </details>
 
@@ -325,6 +375,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The twilight deepened the cries of birds and beasts became fiercer, darkness shrouded everything from the view and untimely winds began to blow that broke and laid low many a tree large and small and many creepers with dry leaves and fruits. The Kaurava princes, afflicted with fatigue and thirst, and heavy with sleep, were unable to proceed further. They then all sat down in that forest without food and drink. Then Kunti, smitten with thirst, said unto her sons, 'I am the mother of the five Pandavas and am now in their midst. Yet I am burning with thirst!' Kunti repeatedly said this unto her sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +427,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, Bhima's heart, from affection for his mother, was warmed by compassion and he resolved to go (along as before).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा भीमसेनस्य मातृस्नेहात् प्रजल्पितम्।  
@@ -411,6 +471,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Bhima, proceeding through that terrible and extensive forest without a living soul, saw a beautiful banian tree with widespreading branches.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +544,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Setting down there his brothers and mother, O bull of Bharata's race; he said unto them, 'Rest you here, while I go in quest of water. I hear the sweet cries of aquatic fowls. I think there must be a large pool here.' Commanded, O Bharata, by his elder brother who said unto him, 'Go', Bhima proceeded in the direction whence the cries of those aquatic fowls were coming. And, O bull of Bharata's race, he soon came upon a lake and bathed and slaked his thirst. And affectionate unto his brothers, he brought for them, O Bharata, water by soaking his upper garments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र पीत्वा पानीयं स्नात्वा च भरतर्षभ।  
@@ -499,6 +569,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hastily retracing his way over those four miles he came unto where his mother was and beholding her he was afflicted with sorrow and began to sigh like a snake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -530,6 +605,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Distressed with grief at seeing his mother and brothers asleep on the bare ground, Vrikodara began to weep, 'Oh, wretch that I am, who behold my brothers asleep on the bare ground, what can befall me more painful than this?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +662,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, they who formerly at Varanavata could not sleep on the softest and costliest beds are now asleep on the bare ground!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शयनेषु परार्घ्येषु ये पुरा वारणावते।  
@@ -612,6 +697,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh, what more painful sight shall I ever behold than that of Kunti--the sister of Vasudeva, that grinder of hostile hosts--the daughter of Kuntiraja,--herself decked with every auspicious mark, the daughter-in-law of Vichitravirya,--the wife of the illustrious Pandu,--the mother of us (five brothers),--resplendent as the filaments of the lotus and delicate and tender and fit to sleep on the costliest bed--thus asleep, as she should never be, on the bare ground!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वसारं वसुदेवस्य शत्रुसङ्घावमर्दिनः ।  
@@ -635,6 +725,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh, she who hath brought forth these sons by Dharma and Indra and Maruta--she who hath ever slept within palaces--now sleepeth, fatigued, on the bare ground!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +770,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What more painful sight shall ever be beheld by me than that of these tigers among men (my brothers) asleep on the ground!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -888,6 +988,17 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh, the virtuous Yudhishthira, who deserveth the sovereignty of the three worlds, sleepeth, fatigued, like an ordinary man, on the bare ground!
+
+This Arjuna of the darkish hue of blue clouds, and unequalled amongst men sleepeth on the ground like an ordinary person! Oh, what can be more painful than this? Oh the twins, who in beauty are like the twin Aswins amongst the celestials, are asleep like ordinary mortals on the bare ground! He who hath no jealous evil-minded relatives, liveth in happiness in this world like a single tree in a village. The tree that standeth single in a village with its leaves and fruits, from absence of other of the same species, becometh sacred and is worshipped and venerated by all. They again that have many relatives who, however, are all heroic and virtuous, live happily in the world without sorrow of any kind. Themselves powerful and growing in prosperity and always gladdening their friends and relatives, they live, depending on each other, like tall trees growing in the same forest. We, however, have been forced in exile by the wicked Dhritarashtra and his sons having escaped with difficulty, from sheer good fortune, a fiery death. Having escaped from that fire, we are now resting in the shade of this tree. Having already suffered so much, where now are we to go? Ye sons of Dhritarashtra of little foresight, ye wicked fellows, enjoy your temporary success. The gods are certainly auspicious to you. But ye wicked wretches, ye are alive yet, only because Yudhishthira doth not command me to take your lives.
+
+Else this very day, filled with wrath, I would send thee, (O Duryodhana), to the regions of Yama (Pluto) with thy children and friends and brothers, and Karna, and (Sakuni) the son of Suvala! But what can I do, for, ye sinful wretches, the virtuous king Yudhishthira, the eldest of the Pandavas, is not yet angry with you?'
+
+"Having said this, Bhima of mighty arms, fired with wrath, began to squeeze his palms, sighing deeply in affliction. Excited again with wrath like an extinguished fire blazing up all on a sudden, Vrikodara once more beheld his brothers sleeping on the ground like ordinary persons sleeping in trustfulness. And Bhima said unto himself, 'I think there is some town not far off from this forest. These all are asleep, so I will sit awake. And this will slake their thirst after they rise refreshed from sleep.' Saying this, Bhima sat there awake, keeping watch over his sleeping mother and brothers.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सकामो भव दुर्बुद्धे धार्तराष्ट्राल्पदर्शन।  
@@ -929,6 +1040,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तुभ्यं तव ॥३९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परासुत्वं न पश्यामि इत्यत्र परासुत्वं मृतत्वम् ।
+
+सर्वथा विकृतं तत्तु यदि ते निधनं गता इत्यत्र तत् मृतत्वं विकृतं विरुद्धतया कृतं विरुद्धमित्यर्थः ।
 </details>
 </details>
 
@@ -976,6 +1094,17 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 लक्षये यामिकानामाक्रोशादिना ॥४४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जागर्तव्ये स्वपन्तीम इत्यत्र जागर्तव्ये जागरणयोग्ये महाकानने ।
+
+जजागार स्वयं तदा इत्यत्र जजागार जागरं कृतवान् । लिटो रूपमिदम् ।
+
+कथं त्वत्प्रमुखाः सर्व इत्यत्र त्वं प्रमुखं प्रधानपुरुषो येषां ते त्वत्प्रमुखाः ।
+
+सुरङ्गं वै बिलं तदा इत्यत्र सुरङ्गम् इति भूम्यन्तःक्रियमाणबहुजनगमनयोग्यबिलस्य नाम ।
 </details>
 </details>
 

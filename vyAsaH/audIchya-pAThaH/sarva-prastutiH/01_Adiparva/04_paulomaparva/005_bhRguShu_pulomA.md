@@ -33,6 +33,13 @@ title_full = "005 भृगुके आश्रमपर पुलोमा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Pauloma Parva continued)
+
+"Saunaka said, 'Child, thy father formerly read the whole of the Puranas, O son of Lomaharshana, and the Bharata with Krishna-Dwaipayana. Hast thou also made them thy study?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुराणमखिलं तात पिता तेऽधीतवान् पुरा।  
@@ -91,6 +98,11 @@ _शौनकजीने कहा—_ तात लोमहर्षणकु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In those ancient records are chronicled interesting stories and the history of the first generations of the wise men, all of which we heard being rehearsed by thy sire. In the first place, I am desirous of hearing the history of the race of Bhrigu. Recount thou that history, we shall attentively listen to thee."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र वंशमहं पूर्वं श्रोतुमिच्छामि भार्गवम्।  
@@ -106,6 +118,11 @@ _शौनकजीने कहा—_ तात लोमहर्षणकु
 
 कल्याः समर्थाः तवत्वत्तः श्रोतुमिति सम्बन्धः ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कल्पाः स्मः श्रवणे तव इत्यत्र कल्पाः समर्थाः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +137,11 @@ _शौनकजीने कहा—_ तात लोमहर्षणकु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti answered, 'By me hath been acquired all that was formerly studied by the high-souled Brahmanas including Vaisampayana and repeated by them; by me hath been acquired all that had been studied by my father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +180,13 @@ _सूतपुत्र उग्रश्रवाने कहा—_ भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O descendant of the Bhrigu race, attend then to so much as relateth to the exalted race of Bhrigu, revered by Indra and all the gods, by the tribes of Rishis and Maruts (Winds). O great Muni, I shall first properly recount the story of this family, as told in the Puranas.
+
+"The great and blessed saint Bhrigu, we are informed, was produced by the self-existing Brahma from the fire at the sacrifice of Varuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +233,11 @@ _सूतपुत्र उग्रश्रवाने कहा—_ भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhrigu had a son, named Chyavana, whom he dearly loved. And to Chyavana was born a virtuous son called Pramati. And Pramati had a son named Ruru by Ghritachi (the celestial dancer).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 च्यवनस्य च दायादः प्रमतिर्नाम धार्मिकः।  
@@ -230,6 +264,11 @@ _सूतपुत्र उग्रश्रवाने कहा—_ भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And to Ruru also by his wife Pramadvara, was born a son, whose name was Sunaka. He was, O Saunaka, thy great ancestor exceedingly virtuous in his ways. He was devoted to asceticism, of great reputation, proficient in law, and eminent among those having a knowledge of the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुरोरपि सुतो जज्ञे शुनको वेदपारगः।  
@@ -254,6 +293,11 @@ _सूतपुत्र उग्रश्रवाने कहा—_ भृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He was virtuous, truthful, and of well-regulated fare.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +329,11 @@ _सूतपुत्र उग्रश्रवाने कहा—_ भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Saunaka said, 'O son of Suta, I ask thee why the illustrious son of Bhrigu was named Chyavana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतपुत्र यथा तस्य भार्गवस्य महात्मनः।  
@@ -310,6 +359,11 @@ _शौनकजी बोले—_ सूतपुत्र! मैं पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do tell me all.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृगोः सुदयिता भार्या पुलोमेत्यभिविश्रुता।  
@@ -331,6 +385,11 @@ _उग्रश्रवाजीने कहा—_ महामुने! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti replied, 'Bhrigu had a wife named Puloma whom he dearly loved. She became big with child by Bhrigu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +421,11 @@ _उग्रश्रवाजीने कहा—_ महामुने! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And one day while the virtuous continent Puloma was in that condition, Bhrigu, great among those that are true to their religion, leaving her at home went out to perform his ablutions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रविश्याश्रमं दृष्ट्वा भृगोर्भार्यामनिन्दिताम्।  
@@ -387,6 +451,11 @@ _उग्रश्रवाजीने कहा—_ महामुने! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was then that the Rakshasa called Puloma came to Bhrigu's abode. And entering the Rishi's abode, the Rakshasa saw the wife of Bhrigu, irreproachable in everything. And seeing her he became filled with lust and lost his senses. The beautiful Puloma entertained the Rakshasa thus arrived, with roots and fruits of the forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यागतं तु तद्रक्षः पुलोमा चारुदर्शना।  
@@ -406,6 +475,13 @@ _उग्रश्रवाजीने कहा—_ महामुने! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Rakshasa who burnt with desire upon seeing her, became very much delighted and resolved, O good sage, to carry her away who was so blameless in every respect.
+
+'My design is accomplished,' said the Rakshasa, and so seizing that beautiful matron he carried her away. And, indeed, she of agreeable smiles, had been betrothed by her father himself, to him, although the former subsequently bestowed her, according to due rites, on Bhrigu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +560,11 @@ _उग्रश्रवाजीने कहा—_ महामुने! �
 
 यही अच्छा मौका है, ऐसा विचारकर उसने उस समय पुलोमाको हर ले जानेका पक्का निश्चय कर लिया। इतनेहीमें राक्षसने देखा, अग्निहोत्र-गृहमें अग्निदेव प्रज्वलित हो रहे हैं॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अथाग्निशरणेऽपश्यत् इत्यत्र अग्निशरणे अग्यागारे । ऽशरणं गृहरक्षित्रोःऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -494,6 +575,13 @@ _उग्रश्रवाजीने कहा—_ महामुने! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of the Bhrigu race, this wound rankled deep in the Rakshasa's mind and he thought the present moment very opportune for carrying the lady away.
+
+"And the Rakshasa saw the apartment in which the sacrificial fire was kept burning brightly. The Rakshasa then asked the flaming element 'Tell me, O Agni, whose wife this woman rightfully is. Thou art the mouth of gods; therefore thou art bound to answer my question.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमपृच्छत् ततो रक्षः पावकं ज्वलितं तदा।  
@@ -503,6 +591,11 @@ _उग्रश्रवाजीने कहा—_ महामुने! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब पुलोमाने उस समय उस प्रज्वलित पावकसे पूछा—‘अग्निदेव! मैं सत्यकी शपथ देकर पूछता हूँ, बताओ, यह किसकी पत्नी है?’॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अग्ने पृच्छ ऋतेन वै इत्यत्र पृच्छे इति पदच्छेदः ।
 </details>
 </details>
 
@@ -536,6 +629,11 @@ _उग्रश्रवाजीने कहा—_ महामुने! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This lady of superior complexion had been first accepted by me as wife, but her father subsequently bestowed her on the false Bhrigu. Tell me truly if this fair one can be regarded as the wife of Bhrigu, for having found her alone, I have resolved to take her away by force from the hermitage. My heart burneth with rage when I reflect that Bhrigu hath got possession of this woman of slender waist, first betrothed to me.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +676,13 @@ _उग्रश्रवाजीने कहा—_ महामुने! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'In this manner the Rakshasa asked the flaming god of fire again and again whether the lady was Bhrigu's wife. And the god was afraid to return an answer. 'Thou, O god of fire,' said he, residest constantly within every creature, as witness of her or his merits and demerits. O thou respected one, then answer my question truly. Has not Bhrigu appropriated her who was chosen by me as my wife? Thou shouldst declare truly whether, therefore, she is my wife by first choice. After thy answer as to whether she is the wife of Bhrigu, I will bear her away from this hermitage even in sight of thee. Therefore answer thou truly.'"
+
+"Sauti continued, 'The Seven flamed god having heard these words of the Rakshasa became exceedingly distressed, being afraid of telling a falsehood and equally afraid of Bhrigu's curse. And the god at length made answer in words that came out slowly. 'This Puloma was, indeed, first chosen by thee, O Rakshasa, but she was not taken by thee with holy rites and invocations. But this far-famed lady was bestowed by her father on Bhrigu as a gift from desire of blessing. She was not bestowed on thee O Rakshasa, this lady was duly made by the Rishi Bhrigu his wife with Vedic rites in my presence. This is she--I know her. I dare not speak a falsehood. O thou best of the Rakshasas, falsehood is never respected in this world.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +817,11 @@ _उग्रश्रवाजी कहते हैं—_ राक्षस
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 भृगोरित्युक्तेऽनृतं पूर्वं रक्षः परिग्रहत्वात्तस्याः रक्षस इत्युक्ते भृगुतः शापभयम् ॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भीतोऽनृताच्च शापाच्च इत्यत्र रक्षोभयात् राक्षसभार्येति कथिते सति यदनृतं तन्निमित्ताच्छापादित्यर्थः ।
 </details>
 </details>
 

@@ -40,6 +40,11 @@ title = "33 धृत्या यया"
 
 18.33 That Dhrti by which one through unswerving Yoga sustains the activities of the mind and the vital force and the sense-organs is said to be of the nature of Sattva. 'Yoga is worship of the Lord which forms the means for release. The meaning is that the Dhrti or fortitude by means of which one sustains the activities of the mind and other organs in the practice of Yoga (worship) until one's object is accomplished, is of the nature of Sattva.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is Sātvikā-Purpose, Pārtha!,—that of unerring Yoga,—by which the energies of mind prāṇa and the senses are sustained.'
+</details>
 </details>
 
 </div>
@@ -126,11 +131,29 @@ concentration.
 पार्थ; सात्त्विकी।
 </details>
 
+
 <details><summary>रामरायः - ३३</summary>
 
 धृत्येति। पुरुष इति शेषः। योगेनाऽव्यभिचारिण्या यया धृत्या मनःप्राणेन्द्रियक्रियाः धारयते, हे पार्थ ! सा सात्त्विकी भवति। धारयति नियमयतीत्यर्थः। कुत इत्यत आह—उच्छास्त्रमार्गप्रवृत्तेरिति। उत्सृष्टं शास्त्रं येन स उच्छास्त्रः, स चासौ मार्ग उच्छास्त्रमार्गः, शास्त्रविरोधिमार्ग इत्यर्थः। तत्र प्रवृत्तेः सकाशात्। अव्यभिचारिण्या व्यभिचारशून्यया। केनास्या आशङ्कितो व्यभिचारः? अत आह— योगेनेति। योगव्यभिचारशून्ययेत्यर्थः। फलितमाह—नित्येति। सदाऽपि समाधानवत्येत्यर्थः। अव्यभिचारिण्या ध्रुवया, तत्र हेतुस्तु योगेनेति व्याख्यानान्तरम्। योगेन हेतुना अव्यभिचारिण्येत्यर्थः। अस्मिन्नेव व्याख्यानान्तरेऽभिप्रायमाह—एतदुक्तमित्यादिना। अव्य- भिचारिण्या धृत्या मनःप्राणेन्द्रियक्रिया यथा धार्यमाणा भवेयुस्तथा योगेन धारयतीत्यन्वयः॥३३॥
 
 [[८९०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The firmness which is ever accompanied by Yoga, and by which the activities of thought, of life-breaths and sense-organs, O Pârtha, are held fast, such a firmness is Sâttvic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+धृत्येति । योगेन ब्रह्मणि चित्तैकाग्र्यलक्षणेन समाधिना अव्यभिचारिण्या अविनाभूतया धृत्या धारणात्मिकया धीवृत्त्या यया मनःप्राणेन्द्रियक्रियाः मनसः प्राणानामिन्द्रियाणां चक्षुरादीनां च क्रियाः या याश्चेष्टाः बहिःप्रवृत्तिरूपास्ताः सर्वा धारयते ब्रह्मनिष्ठो धारयति नियच्छति । ब्रह्मणि चित्तैकाग्रतायां स्थिरायां सत्यां मनःप्राणेन्द्रियक्रियाः सर्वाः स्वयमेव स्थिरा भवन्ति तेनैकाग्रताधारणाशक्त्योर्गाव्यभिचारित्वं मनःप्राणेन्द्रियक्रियाधारकत्वं च सहैव सिध्यति अतएवोच्यते योगेनाव्यभिचारिण्या यया धृत्या मनःप्राणेन्द्रियक्रिया धारयते सा धृतिर्धारणाशक्तिः सात्त्विकी शुद्धसत्त्वगुणसंभूतत्वात्सात्त्विकीत्युच्यते मुनिभिरित्यर्थः । पुण्यकर्मपरिपाकवशात्संप्राप्तशुद्धसत्त्वस्य पुरुषस्य ज्ञानं सात्विकं बुद्धिः सात्विकी धृतिरपि सात्विकी मनःप्राणेन्द्रियवृत्तयोपि सात्विक्य एव भवन्ति ज्ञानादीनां सात्विकत्वं नाम बाह्यानालम्बनमेव ततो मुमुक्षोः सत्त्वशुद्धिरेव संपादनीयेति सिद्धम् ।  
+राजसीं धृतिमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+धृत्येति । हे पार्थ ! चित्तसमाधानहेतुना योगेन यया ऽव्यभिचारिण्या विषयान्तरपराङ्मुख्‍या धृत्या मनश्च प्राणश्चेन्द्रियाणि च तेषां क्रियाश्चेष्टारूपा धारयते उच्छास्त्रप्रवृत्तितो वारयति, यया धृत्या धार्यमाणा उच्छास्त्रविषयविमुखा भवन्ति, सा धृतिः सात्त्विकी ।  
+राजसीं धृतिमाह—
 </details>
 </details>
 
@@ -147,6 +170,11 @@ concentration.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.33॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+That Dhriti (fortitude) is Sâtvika, O Partha, by which unswerving Dhriti joined to Yoga, he sustains the operations of the mind, of Prâna (Breath) and of the organs.
 </details>
 </details>
 
@@ -240,6 +268,16 @@ the activities of mind, the living breath and the senses-that content is conside
 that; पार्थ O Arjuna; सात्त्विकी Sattvic (pure).Commentary When firmness is awakened in the mind; the activities of the mind; the lifeforce and the senses are brought under control. The senses are withdrawn into the mind. The Prana and the Apana pass into the Sushumna Nadi.Yoga Samadhi or concentration of the mind. You cannot restrain the mind; the lifeforce and the senses by mere firmness. You can control them only by firmness which is ever accompanied by concentration of the mind.When the mind; the lifeforce and the senses are curbed by unwarvering firmness;
 they cannot run towards external sensual objects; they cannot do any mischief; they cannot move in ways which are opposed to the scriptures;
 they will be absorbed into their respective causes and their outgoing tendencies will be totally checked.This firmness is not repression or suppression; but an intelligent sublimation and inner transformation.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That tenacity, unswerving through Yoga, by which one controls the functions of the mind, the breaths (Prāṇas) and the senses, is Sāttvika, O Pārtha.
+</details>
+
+<details><summary>Telang</summary>
+
+That courage, O son of Prithâ! is good courage, which is unswerving, and by which one controls the operations of the mind, breath, and senses, through abstraction.
 </details>
 </details>
 

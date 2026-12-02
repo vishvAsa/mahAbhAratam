@@ -102,6 +102,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think, I am very near to Savyasachin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हस्तप्राप्तमहं मन्ये साम्प्रतं सव्यसाचिनम्।  
@@ -122,6 +127,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having vanquished in battle the invincible Drona with his followers, and that foremost of warriors, viz., the son of Hridika, I think, I cannot be distant from Dhananjaya. Fear never comes to my heart even if I behold countless foes before me. These to me are like a heap of straw and grass to a blazing conflagration in the woods. Behold, the track by which the diadem-decked (Arjuna), that foremost one among the Pandavas, hath gone, is rendered uneven with large bodies of foot-soldiers and steeds and car-warriors and elephants lying slain on the ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +187,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, routed by that high-souled warrior, the Kaurava army is flying away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रवते तद् यथा सैन्यं तेन भग्नं महात्मना ॥ ९ ॥  
@@ -206,6 +221,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, O charioteer, a dark brown dust is raised by those retreating cars and elephants and steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्याशस्थमहं मन्ये श्वेताश्वं कृष्णसारथिम्।  
@@ -231,6 +251,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think, I am very near to Arjuna of white steeds having Krishna for his charioteer. Hark, the well-known twang of Gandiva of immeasurable energy is being heard. From the character of the omens that appear to my view, I am sure that Arjuna will slay the ruler of the Sindhus before the sun sets.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +306,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without causing their strength to be spent, urge the steeds slowly to where those hostile ranks are staying, that is, to where yonder warriors headed by Duryodhana, their hands cased in leathern fences, and yonder Kamvojas of fierce deeds, clad in mail and difficult of being defeated in battle, and those Yavanas armed with bow and arrows and skilled in smiting, and under Sakas and Daradas and Barbaras and Tamraliptakas, and other countless Mlecchas, armed with diverse weapons, are,--to the spot (I repeat) where, indeed, yonder warriors headed by Duryodhana, their hands cased in leathern fences,--are waiting with their faces turned towards me and inspired with the resolution of battling with me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दंशिताः क्रूरकर्माणः काम्बोजा युद्धदुर्मदाः।  
@@ -304,6 +334,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Regard me to have already passed through this fierce fastness, O Suta, having slain in battle all these combatants with cars and elephants and steeds and foot-soldiers that are amongst them.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +364,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The charioteer, thus addressed, said, 'O thou of Vrishni's race, fear I have none, O thou of prowess that cannot be baffled!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +415,11 @@ _सारथिने कहा—_ सत्यपराक्रमी वृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou hast before the Jamadagni's son himself in wrath, or Drona, that foremost of car-warriors, or the ruler of the Madras himself, even then fear doth not enter my heart, O thou of mighty arms, as long as I am under the shadow Of thy protection, O slayer of foes, countless Kamvojas, clad in mail, of fierce deeds, and difficult to defeat in battle, have already been vanquished by thee, as also many Yavanas armed with bow and arrows and accomplished in smiting, including Sakas and Daradas and Tamraliptakas, and many other Mlecchas armed with various weapons. Never before did I experience fear in any battle. Why shall I, therefore, O thou of great courage, experience any fear in this miserable fray? O thou that art blessed with length of days, by which way shall I take thee to where Dhananjaya is? With whom hast thou been angry, O thou of Vrishni's race? Who are they that will fly away from battle, beholding thee endued with such a prowess, resembling the Destroyer himself as he appears at the end of the Yuga, and putting forth that prowess of thine (against thy foes)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +468,11 @@ _सारथिने कहा—_ सत्यपराक्रमी वृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, who are they of whom king Vaivaswata is thinking today?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के त्वां युधि पराक्रान्तं कालान्तकयमोपमम्।  
@@ -455,6 +505,11 @@ _सारथिने कहा—_ सत्यपराक्रमी वृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Satyaki said, 'Like Vasava destroying the Danavas, I shall slay these warriors with shaved heads. By slaying these Kamvojas I will fulfil my vow. Bear me thither. Causing a great carnage amongst these, I shall today repair to the dear son of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +548,11 @@ _सात्यकि बोले—_ सूत! जैसे इन्द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kauravas, with Suyodhana at their head, will today behold my prowess, when this division of Mlecchas, of shaved heads, will have been exterminated and the whole Kaurava army put to the greatest distress. Hearing the loud wails of the Kaurava host, today, mangled and broken by me in battle Suyodhana will be inspired with grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य द्रक्ष्यन्ति मे वीर्यं कौरवाः ससुयोधनाः।  
@@ -514,6 +574,11 @@ _सात्यकि बोले—_ सूत! जैसे इन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Today, I shall show unto my preceptor, the high-souled Pandava, of white steeds, the skill in weapons acquired by me from him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -540,6 +605,11 @@ _सात्यकि बोले—_ सूत! जैसे इन्द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding today thousands of foremost warriors slain with my arrows, king Duryodhana will be plunged into great grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य मद्‌बाणनिहतान् योधमुख्यान् सहस्रशः।  
@@ -559,6 +629,11 @@ _सात्यकि बोले—_ सूत! जैसे इन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Kauravas will today behold the bow in my hands to resemble a circle of fire when, light-handed, I will stretch the bowstring for shooting my host of shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +655,11 @@ _सात्यकि बोले—_ सूत! जैसे इन्द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the incessant slaughter of his troops today, their bodies covered with blood and pierced all over with my shafts, Suyodhana will be filled with grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्सायकचिताङ्गानां रुधिरं स्रवतां मुहुः।  
@@ -599,6 +679,11 @@ _सात्यकि बोले—_ सूत! जैसे इन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While I shall slay in wrath the foremost of Kuru warriors, Suyodhana will today behold to count two Arjunas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +716,11 @@ _सात्यकि बोले—_ सूत! जैसे इन्द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding thousands of kings slain by me in battle, king Duryodhana will be filled with grief in today's great battle. Slaying thousands of kings today, I will show my love and devotion to those high-souled ones, viz., the royal sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य राजसहस्राणि निहतानि मया रणे।  
@@ -651,6 +741,11 @@ _सात्यकि बोले—_ सूत! जैसे इन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Kauravas will know today the measure of my might and energy, and my gratefulness (to the Pandavas).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +779,11 @@ _सात्यकि बोले—_ सूत! जैसे इन्द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Thus addressed, the charioteer urged to their utmost speed those well-trained coursers of delightful pace and of the hue of the moon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तदा सूतः शिक्षितान् साधुवाहिनः ॥ ३७ ॥  
@@ -710,6 +810,11 @@ _संजय कहते हैं—_ राजन्! सात्यकि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those excellent animals, endued with the speed of the wind or thought, proceeded, devouring the very skies, and bore Yuyudhana to the spot where those Yavanas were.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -763,6 +868,11 @@ _संजय कहते हैं—_ राजन्! सात्यकि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, the Yavanas, many in number and endued with lightness of hands, approaching unretreating Satyaki, covered him with showers of arrows. The rushing Satyaki, however, O king, cut off by means of his own straight arrows, all those shafts and weapons of the Yavanas. Inflamed with wrath, Yuyudhana. then, with his straight shafts of great sharpness, winged with gold and vulture's feathers, cut off the heads and arms of those Yavanas. Many of those arrows, again, piercing through their coats of mail, made of iron and brass, entered the earth. Struck by the brave Satyaki in that battle, the Mlecchas began to fall down on the earth in hundreds, deprived of life. With his arrows shot in continuous lines from his bow drawn to its fullest stretch, that hero began to slay five, six, seven, or eight Yavanas at a time. Thousands of Kamvojas, and Sakas, and Barbaras, were similarly slain by Satyaki.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामिषूनथास्त्राणि वेगवान् नतपर्वभिः ॥ ४० ॥  
@@ -789,6 +899,11 @@ _संजय कहते हैं—_ राजन्! सात्यकि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the grandson of Sini, causing a great carnage among thy troops, made the earth impassable and miry with flesh and blood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -851,6 +966,11 @@ _संजय कहते हैं—_ राजन्! सात्यकि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The field of battle was strewn with the head-gears of those robbers and their shaved heads too that looked, in consequence of their long beards, like featherless birds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -915,6 +1035,11 @@ _संजय कहते हैं—_ राजन्! सात्यकि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the field of battle covered with headless trunks dyed all over with blood, looked beautiful like the welkin covered with coppery clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दस्यूनां सशिरस्त्राणैः शिरोभिर्लूनमूर्धजैः ॥ ४७ ॥  
@@ -966,6 +1091,11 @@ _संजय कहते हैं—_ राजन्! सात्यकि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slain by Satwata by means of his straight shafts whose touch resembled that of Indra's thunder, the Yavanas covered the surface of the earth. The small remnant of those mail-clad troops vanquished in battle, O king, by Satwata, becoming cheerless, their lives on the point of being taken, broke and urging their steeds with goads and whips to their utmost speed, fled from fear in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1027,6 +1157,11 @@ _संजय कहते हैं—_ राजन्! सात्यकि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Routing the invincible Kamvoja host in battle, O Bharata, as also that host of the Yavanas and that large force of the Sakas, that tiger among men who had penetrated into thy army, viz., Satyaki, of prowess incapable of being baffled, crowned with victory, urged his charioteer, saying, 'Proceed!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काम्बोजसैन्यं विद्राव्य दुर्जयं युधि भारत ॥ ५२ ॥  
@@ -1057,6 +1192,11 @@ _संजय कहते हैं—_ राजन्! सात्यकि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that feat of his in battle, never before achieved by any one else, the Charanas and the Gandharvas applauded him highly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् तस्य समरे कर्म दृष्ट्वान्यैरकृतं पुरा ॥ ५४ ॥  
@@ -1082,6 +1222,11 @@ _संजय कहते हैं—_ राजन्! सात्यकि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O king, the Charanas, as also thy warriors, beholding Yuyudhana thus proceeded for aiding Arjuna, became filled with delight (at his heroism).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

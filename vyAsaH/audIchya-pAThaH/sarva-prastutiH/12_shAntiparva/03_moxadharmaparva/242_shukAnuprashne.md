@@ -29,6 +29,11 @@ title_full = "242 आश्रमधर्मकी प्रस्तावन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Suka said, 'I have now understood that there are two kinds of creation, viz., one commencing with Kshara (which is universal), and which is from the (universal) Soul. The other, consisting of the senses with their objects, is traceable to the puissance of the knowledge. This last transcends the other and is regarded to be the foremost. I desire, however, to once more hear of that course of righteousness which runs in this world, regulated by the virtue of Time and according to which all good men frame their conduct. In the Vedas there are both kinds of declarations, viz., do acts and avoid acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षरात्प्रभृति यः सर्गः सगुणानीन्द्रियाणि च।  
@@ -68,6 +73,11 @@ _शुकदेवजीने पूछा—_ पिताजी! क्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How shall I succeed in ascertaining the propriety of this or that? It behoveth thee to expound this clearly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +124,19 @@ _शुकदेवजीने पूछा—_ पिताजी! क्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having obtained, through thy instructions, a thorough knowledge of the course of conduct of human beings, having purified myself by the practice of only righteousness, and having cleansed my understanding, I shall, after casting off my body, behold the indestructible Soul.' [^g12_12_242_1_n1] [^g12_12_242_1_n2] [^g12_12_242_1_n3] [^g12_12_242_1_n4]
+
+[^g12_12_242_1_n1]: I follow Nilakantha substantially in his interpretation of this verse. Two kinds of creation are here referred to as those of which Vyasa has spoken in the previous Sections. The first is Ksharat prabhriti yah sargah, meaning that creation which consists of the four and twenty entities commencing with Kshara or Prakriti. The other creation, consisting of the senses with their objects, represents buddhaiswarya or the puissance of the buddhi, these being all buddhikalpitah. This second creation is also atisargah which means, according to the commentator, utkrishtah and which is also pradhanah or foremost, the reason being bandhakatwam or its power to bind all individuals. I take atisargah to mean 'derivative creation,' the second kind of creation being derived from or based upon the other, or (as I have put it in the text) transcends or overlies the other.
+
+[^g12_12_242_1_n2]: It is explained in previous sections how the course of righteousness is regulated by the character of the particular Yuga that sets in.
+
+[^g12_12_242_1_n3]: Vyasa has already explained the character of the two apparently hostile declarations. The meaning of Suka's question, therefore, is that if two declarations are only apparently hostile,--if, as explained in the Gita, they are identical,--how is that identity to be clearly ascertained? The fact is, Suka wishes his sire to explain the topic more clearly.
+
+[^g12_12_242_1_n4]: The course of conduct of human beings,' i.e., the distinctions between right and wrong. Vimuktatma is taken by the commentator to imply tyaktadehah. The second line may also mean 'having cast off (by Yoga) the consciousness of body, I shall behold my own Soul.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वै विहिता वृत्तिः पुरस्ताद् ब्रह्मणा स्वयम्।  
@@ -133,6 +156,11 @@ _व्यासजीने कहा—_ बेटा! पूर्वका�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'The course of conduct that was first established by Brahma himself was duly observed by the wise and pious persons of old, viz., the great Rishis of ancient times. The great Rishis conquer all the worlds by the practice of Brahmacharya. Seeking all things that are good for himself by fixing the mind on the knowledge, practising severe austerities by residing in the forest and subsisting on fruits and roots, by treading on sacred spots, by practising universal benevolence, and by going on his rounds of mendicancy at the proper time to the huts of forest recluses when these become smokeless and the sound of the husking rod is hushed, a person succeeds in attaining to Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +202,13 @@ _व्यासजीने कहा—_ बेटा! पूर्वका�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Abstaining from flattery and from bowing thy heads to others, and avoiding both good and evil, live thou in the forest by thyself, appeasing hunger by any means that comes by the way.' [^g12_12_242_2_n1]
+
+[^g12_12_242_2_n1]: I do not follow the commentator in his interpretation of this line.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधूमे सन्नमुसले वानप्रस्थप्रतिश्रये ।  
@@ -193,6 +228,13 @@ _व्यासजीने कहा—_ बेटा! पूर्वका�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+[^g12_12_242_2_n2]
+
+[^g12_12_242_2_n2]: 'When the huts become smokeless,' i.e., when the cooking and the eating of the inmates are over. 'When the sound of the husking rod is hushed,' i.e., when the pestle for cleaning rice no longer works, and consequently when the inmates are not likely to be able to give much to the mendicant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +269,11 @@ _व्यासजीने कहा—_ बेटा! पूर्वका�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Suka said, 'The declarations of the Vedas (already referred to in respect of acts) are, in the opinion of the vulgar, contradictory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं वेदवचनं लोकवादे विरुध्यते।  
@@ -254,6 +301,15 @@ _शुकदेवने पूछा—_ पिताजी! ‘कर्म �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whether this is authoritative or that is so, when there is this conflict, how can they be said to be scriptural? I desire to hear this: how can both be regarded as authoritative? How, indeed, can Emancipation be obtained without violating the ordinance about the obligatory character of acts?' [^g12_12_242_3_n1]
+
+[^g12_12_242_3_n1]: There is an apparent conflict between the two declarations. If both are authoritative, they cannot be regarded to be scriptural declarations in consequence of their conflict.. if one is so and the other not so, the scriptural character of the latter at least is lost. The scriptures cannot but be certain and free from fault. How then (the question proceeds) is the scriptural character of both to be maintained?
+
+"Bhishma continued, 'Thus addressed, the son of Gandhavati, viz., the Rishi, applauding these words of his son possessed of immeasurable energy, replied unto him, saying the following.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्रत्युवाचेदं गन्धवत्याः सुतः सुतम्।  
@@ -278,6 +334,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'One that is a Brahmacharin, one that leads a life of domesticity, one that is a forest recluse, and one that leads a life of (religious) mendicancy, all reach the same high end by duly observing the duties of their respective modes of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +380,11 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, if one and the same person, freed from desire and aversion, practises (one after another) all these four modes of life according to the ordinances that have been laid down, he is certainly fitted (by such conduct) to understand Brahma. The four modes of life constitute a ladder or flight of steps. That flight is attached to Brahma. By ascending that Right one--succeeds in reaching the region of Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुष्पदी हि निःश्रेणी ब्रह्मण्येषा प्रतिष्ठिता।  
@@ -339,6 +405,11 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For the fourth part of his life, the Brahmacharin, conversant--with the distinctions of duty and freed from malice, should live with his preceptor or his preceptor's son. While residing in the preceptor's house, he should go to bed after the preceptor has gone to his, and rise therefrom before the preceptor rises from his.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयुषस्तु चतुर्भागं ब्रह्मचार्यनसूयकः ।  
@@ -358,6 +429,11 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All such acts again as should be done by the disciple, as also those which should be done by a menial servant, should be accomplished by him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +475,11 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Finishing these he should humbly take his stand by the side of the preceptor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मातिशेषेण गुरावध्येतव्यं बुभूषता ।  
@@ -418,6 +499,11 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Skilled in every kind of work, he should conduct himself like a menial servant, doing every act for his preceptor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +544,11 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having accomplished all acts (without leaving any portion undone), he should study, sitting at the feet of his preceptor, with eager desire to learn. He should always behave with simplicity, avoid evil, speech, and take lessons only when his preceptor invites him for it. Become pure in body and mind, and acquiring cleverness and other virtues, he should now and then speak what is agreeable. Subduing his senses, he should look at his preceptor without eyes of longing curiosity. He should never eat before his preceptor has eaten; never drink before his preceptor has drunk; never sit down before his preceptor has sat down; and never go to bed before his preceptor has gone to bed. He should gently touch his preceptor's feet with upturned palms, the right foot with the right and the left with the left. Reverentially saluting the preceptor, he should say unto him, 'O illustrious one, teach me. I shall accomplish this (work), O illustrious one! This (other work) I have already accomplished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +591,11 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O regenerate one, I am ready to accomplish whatever else thy reverend self may be pleased to command.' Having said all this, and having duly offered himself unto him (thus), he should accomplish whatever acts of his preceptor wait for accomplishment, and having completed them inform the preceptor once more of their completion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मंस्तदपि कर्तास्मि यद् भवान् वक्ष्यते पुनः।  
@@ -527,6 +623,11 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever scents or tastes the Brahmacharin may abstain from while actually leading a life of Brahmacharya may be used by him after his return from the preceptor's abode. This is consistent with the ordinance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यांस्तु गन्धान् रसान् वापि ब्रह्मचारी न सेवते ॥ २५ ॥  
@@ -552,6 +653,11 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever observances have been elaborately laid down for Brahmacharins (in the scriptures) should all be regularly practised by him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +685,11 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should, again, be always near his preceptor (ready within call). Having contributed to his preceptor's gratification in this way to the best of his powers, the disciple should, from that mode of life, pass into the others (one after another) and practise the duties of each.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवं गुरवे प्रीतिमुपहृत्य यथाबलम् ॥ २७ ॥  
@@ -604,6 +715,11 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having (thus) passed a fourth part of his life in the study of the Vedas, and observance of vows and fasts, and having given the preceptor the (final) fee, the disciple should, according to the ordinance, take his leave and return home (for entering into a life of domesticity).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +747,19 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, having taken spouses, obtaining them in the ways indicated in the ordinances, and having carefully established the domestic fire, he should, observant all the while of vows and fasts, become a house-holder and pass the second period of life.'" [^g12_12_242_5_n1] [^g12_12_242_5_n2] [^g12_12_242_5_n3] [^g12_12_242_5_n4]
+
+[^g12_12_242_5_n1]: The Burdwan translator makes a ridiculous blunder in rendering Jaghanyasayi, which he takes to mean 'sleeping on a wretched bed.' Jaghanya implies, here as elsewhere, subsequence in point of time.
+
+[^g12_12_242_5_n2]: Both the Vernacular translators have misunderstood the last part of the second line., It does not mean that the disciple should approach the preceptor when summoned, implying that he should be prompt to answer the summons, but that he should not disturb his Preceptor by clamouring for lessons or instruction. He should go to his preceptor for taking lessons only when his preceptor summons him for it.
+
+[^g12_12_242_5_n3]: Meaning, he should cast submissive or humble glances instead of staring boldly or rudely.
+
+[^g12_12_242_5_n4]: Learning was never sold in this country in ancient times. The final fee is not a return for the services of the preceptor but a token of gratitude from the pupil. Its value depended upon the ability of the disciple, though there are stories in the scriptures of disciples coming to grief on account of their persistent forwardness in pressing the acceptance of this fee. Vide the story of Galava in the Udyoga Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

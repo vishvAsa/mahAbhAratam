@@ -33,6 +33,11 @@ title_full = "281 रावण और सीताका संवाद"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'And while the chaste Sita was dwelling there afflicted with melancholy and grief on account of her lord, attired in mean garb, with but a single jewel (on the marital thread on her wrist), and incessantly weeping, seated on a stone, and waited upon by Rakshasa women, Ravana, afflicted by the shafts of the god of desire, came to her and approached her presence. And inflamed by desire, that conquerer in battle of the gods, the Danavas, the Gandharvas, the Yakshas, and the Kimpurushas, attired in celestial robes and possessing handsome features, decked with jewelled earrings and wearing a beautiful garland and crown, entered the Asoka woods, like an embodiment of the vernal season.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तां भर्तृशोकार्तां दीनां मलिनवाससम्।  
@@ -101,6 +106,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And dressed with care, Ravana looked like the Kalpa tree in Indra's garden.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कल्पवृक्षसदृशो यत्नादपि विभूषितः।  
@@ -147,6 +157,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But though adorned with every embellishment, that inspired her only with awe, like a beautified banian in the midst of a cemetery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तामामन्त्र्य सुश्रोणीं पुष्पकेतुशराहतः।  
@@ -171,6 +186,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that night wanderer, having approached the presence of that slender-waisted lady, looked like the planet Saturn in the presence of Rohini.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +237,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And smitten with the shafts of the god of the flowery emblem he accosted that fair-hipped lady then affrighted like a helpless doe, and told her these words, 'Thou hast, O Sita, shown thy regard for thy lord too much! O thou of delicate limbs, be merciful unto me. Let thy person be embellished now (by these maids in waiting). O excellent lady, accept me as thy lord!
+
+And, O thou of the most beautiful complexion, attired in costly robes and ornaments, take thou the first place among all the women of my household. Many are the daughters of the celestials and also the Gandharvas that I possess! I am lord also of many Danava and Daitya ladies!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्ति मे देवकन्याश्च गन्धर्वाणां च योषितः।  
@@ -236,6 +263,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One hundred and forty millions of Pisachas, twice as many man-eating Rakshasa of terrible deed, and thrice as many Yaksha do my bidding!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +289,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some of these are under the sway of my brother who is the lord of all treasures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मे त्रिगुणा यक्षा ये मद्वचनकारिणः।  
@@ -276,6 +313,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In my drinking hall, O excellent lady of beautiful thighs, Gandharvas and Apsaras wait on me as they do on my brother!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +339,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am, again, the son of that regenerate Rishi Visravas himself of high ascetic merit. I am renowned, again, as the fifth Regent of the Universe!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रोऽहमपि विप्रर्षेः साक्षाद् विश्रवसो मुनेः।  
@@ -317,6 +364,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O beautiful lady, of food and edibles and drinks of the very best kind, I have as much as the Lord himself of the celestials! Let all thy troubles consequent on a life in the woods cease!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यानि भक्ष्यभोज्यानि पानानि विविधानि च।  
@@ -336,6 +388,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of fair hips, be my Queen, as Mandodari herself!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +416,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by him, the beautiful princess of Videha, turning away and regarding him as something less than a straw, replied unto that wanderer of the night. And at that time the princess of Videha, that girl of beautiful hips, had her deep and compact bosom copiously drenched by her inauspicious tears shed ceaselessly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +453,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she who regarded her husband as her god, answered that mean wretch, saying, 'By sheer ill-luck it is, O king of the Rakshasas, that I am obliged to hear such words of grievous import spoken by thee! Blessed be thou, O Rakshasa fond of sensual pleasures, let thy heart be withdrawn from me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +493,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am the wife of another, ever devoted to my husband, and, therefore, incapable of being possessed by thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परदारास्म्यलभ्या च सततं च पतिव्रता।  
@@ -441,6 +513,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 औपयिकी उपयोगार्हा ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न चैवौपयिकी भार्या इत्यत्र ‘युक्तमौपयिकं लभ्यं भजमानाभिनीतवत्’२ इत्यभिधानात् औपयिकी नवं नवं पुरुषं प्राप्नुवन्ती, स्वैरिणीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -450,6 +527,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A helpless human being that I am, I cannot be a fit wife for thee! What joy can be thine by using violence towards an unwilling woman? Thy father is a wise Brahmana, born of Brahma and equal unto that Lord himself of the creation! Why dost thou not, therefore, thyself being equal to a Regent of the Universe, observe virtue?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +553,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Disgracing thy brother, that king of the Yakshas, that adorable one who is the friend of Maheswara himself, that lord of treasures, how is it that thou feelest no shame?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +586,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words, Sita began to weep, her bosom shivering in agitation, and covering her neck and face with her garments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा प्रारुदत् सीता कम्पयन्ती पयोधरौ ॥ २४ ॥  
@@ -524,6 +616,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the long and well-knit braid, black and glossy, falling from the head of the weeping lady, looked like a black snake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -558,6 +655,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing these cruel words uttered by Sita, the foolish Ravana, although thus rejected, addressed Sita once more, saying, 'O lady, let the god having the Makara for his emblem burn me sorely.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तद् रावणो वाक्यं सीतयोक्तं सुनिष्ठुरम् ॥ २६ ॥  
@@ -588,6 +690,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will, however, on no account, O thou of sweet smiles and beautiful hips, approach thee, as thou art unwilling!
+
+What can I do to thee that still feelest a regard for Rama who is only a human being and, therefore, our food?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु शक्यं मया कर्तुं यत् त्वमद्यापि मानुषम्॥२८॥  
@@ -605,6 +714,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 किं नु शक्यं मया कर्तुं यत्त्वमद्यापि मानुषम्॥२८॥  
 आहारभूतमस्माकं राममेवानुरुध्यसे॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किं नु शक्यं मया इत्यत्र यद्यस्माद्राममेव अनुरुध्यसे अङ्गीकरोषि, तस्मात् मया किं नु कर्तुं शक्यम् । अकामाया अङ्गीकारायोगात् तव मयि कामस्य चाभावात् इदानीं गृहं प्रति गमनमेव न्याय्यमिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -614,6 +728,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said those words unto that lady of faultless features, the king of the Rakshasa made himself invisible then and there and went away to the place he liked.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -634,6 +753,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sita, surrounded by those Rakshasa women, and treated with tenderness by Trijata, continued to dwell there in grief."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

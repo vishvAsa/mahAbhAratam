@@ -43,6 +43,11 @@ title = "04 कथम् भीष्ममहम्"
 
 2.4 - 2.5 Arjuna said Again Arjuna, being moved by love, compassion and fear, mistaking unrighteousness for righteousness, and not understanding, i.e., not knowing the beneficial words of Sri Krsna, said as follows: 'How can I slay Bhisma, Drona and others worthy or reverence; After slaying those elders, though they are intensely attached to enjoyments, how can I enjoy those very pleasures which are now being enjoyed by them; For, it will be mixed with their blood.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Madhusūdana!footnote{See note 4, p. 18.} How can I, with darts, fight against Bhīshmafootnote{& 4. Both are preceptors of Pāṇḍavas and Kauravas. Bhīshma is the son of Śāntanu (See Geneal: Tree at end of Lec: I) and is a Kshatriya. He is called Bhīshma or "the Dreadful" because of his vow in abdicating the kingdom of his father in favor of a step-mother's sons. He is one of the leading characters of the Mahābhārata, a model of faithfulness and loyalty. In the great war he became the generalissimo of the Kaurava army. He was mortally wounded by Arjuna on the 10th day. Droṇa is a Brāhmaṇa by birth, the son of Rishi Bharadvāja. After his leaving the court of Pāñchāla in disgust, he was entrusted by Bhīshma with the education of the five Pāṇḍus and the hundred young Kuru princes. He assumed command of the Kuru army after Bhīshma's disablement.} and Droṇa?footnote{That is, Bhīshma and Droṇa.} O Striker of foes! are they not (on the other hand) fit to worship?
+</details>
 </details>
 
 </div>
@@ -121,9 +126,27 @@ starts from 2.10.
 संग्रामस्याधर्मत्वे निषिद्धत्वे चेति।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 कथमिति। हे मधुसूदन ! मधुनामकराक्षसहन्तः! न तु देववत्पूज्याचार्यादिहन्ता त्वमपीति सूचयितुमिदं संबोधनम्। हे अरिसूदन शत्रुमारक ! न तु स्वजनमारक इति भावः। अहम् , पूजार्हौ भीष्मं द्रोणं चेति द्वाविति शेषः, संख्ये युद्धे इषुभिर्बाणैः कथं प्रतियोत्स्यामि केन वा प्रकारेण प्रहरिष्यामि ॥४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+O slayer of Madhu, how shall I assail in battle with arrows Bhīshma and Droṇa, who are worthy of worship, O slayer of enemies.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कथमिति । कुलवृद्धं गुणवृद्धं च भीष्मं, विद्यागुरुं द्रोणं च संख्ये युद्धे इषुभिः कथं प्रतियोत्स्यामि प्रतिपक्षीभूय युद्धं करिष्यामि । किं तौ शौर्याधिकाविति भीत्या ताभ्यां योद्धुं न शक्नोषीत्यत आह-पूजेति । अरीन् कामादीन् भक्तानां सूदयतीत्यरिसूदनः हे अरिसूदन, भीष्मद्रोणौ गृहे पितृवत्पुष्पादिभिः पूजार्हौ नतु वाचापि युद्धार्हौ, किमुत बाणैर्मर्मघातिभिर्न युद्धार्हाविति शरैस्तयोर्मर्मच्छेदं कथं करिष्यामीत्यर्थः ।  
+क्षत्रियाणां युद्धं श्रेयस्करं कथं त्यक्तुं शक्यत इत्यत आह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कथमिति । स्वाज्ञोलङ्घकानरीनस्वहस्तपरहस्ताभ्यां सूदयतीति हे अरिसूदन ! मधुसूदन ! संख्ये युद्धे पुष्पादिभिः पूजाहौꣳ तौ भीष्मद्रोणाचायौꣳ केवलवाचा ऽपि योत्स्यामीति वक्तुमविषयौ प्रति कथम् इषुभिः योत्स्यामि युद्धं कुर्वे ।  
+तथा चेत्तव देहयात्रा न सिध्यतीति तत्राह--
 </details>
 </details>
 
@@ -143,6 +166,11 @@ starts from 2.11.
 ॥2.4॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said :—O Madhusudana, how in battle shall I attack the venerable Bhishma and Drona with arrows, O slayer of foes?
+</details>
 </details>
 
 </div>
@@ -152,13 +180,28 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.4 2.6॥ क्लैव्यादिभिर्निर्भर्त्सनमभिदधत् अधर्मे तव धर्माभिमानोऽयम् +++(N K [n] omit अयम् S omits the entire sentence)+++ इत्यादि दर्शयति  
-कथमित्यादि। कथं भीष्ममहं संख्ये द्रोणं च इत्यादिना भुञ्जीय भोगान् इत्यनेन च कर्मविशेषानुसन्धानं फलविशेषानुसन्धानं च हेयतया पूर्वपक्षे +++(N omit पूर्वपक्षे)+++ सूचयति। नैतद्विद्मः इत्यनेन च कर्मविशेषानुसन्धानमाह। निरनुसन्धानं +++(S K निरभिसन्धानं)+++ तावत् कर्म नोपपद्यते। न च पराजयमभिसन्धाय युद्धे प्रवर्तते। जयोऽपि नश्चायमनर्थ +++(S k omit नः)+++ एव। तदाह अहत्वा गुरून् भैक्षमपि चर्तुं श्रेयः। एतच्च निश्चेतुमशक्यं किं जयं कांक्षामः किं वा पराजयम् जयेऽपि बन्धूनां विनाशात्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.4 See Comment under 2.6
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कथं भीष्ममहं संख्ये द्रोणं च मधुसूदन ।  
+इषुभिः प्रतियोत्स्यामि पूजार्हावरिसूदन ॥ ४ ॥
+
+मधुसूदन ! कथं केन शास्त्रोपपन्नेन प्रकारेण भीष्मं  
+पितामहं गुरुं च द्रोणं ब्राह्मणं संगरे सायकैः प्रतीपं  
+संप्रहारेण योजयिष्यामि । यदिवा प्रतिशब्दयोगे द्वितीया व्याख्येया ।  
+युधिश्च अकर्मक एव । परस्मैपदमत्र च्छान्दसम् । अन्यत्रापि एवं  
+द्रष्टव्यम् । यतस्तौ विद्याभिधानधनप्रदानपरमोपकारिणौ  
+प्राणैरपि परितोषणीयहृदयौ पूजनमेव अर्हतः । अत्र एतेन  
+कथमितिप्रकारप्रश्नेन प्रस्तुतरणपरिजिहीर्षायाः कश्मलत्वं  
+भगवता उपन्यस्तं धर्मविरोधादनुपपन्नमेवेति अभिप्रायः  
+सूचितोऽर्जुनेन ॥ ४ ॥
 </details>
 </details>
 
@@ -235,6 +278,17 @@ starts from 2.11.
 
 2.4 कथम् how; भीष्मम् Bhishma; अहम् I; संख्ये in battle; द्रोणम् Drona;
 च and; मधुसूदन O Madhusudana; इषुभिः with arrows; प्रतियोत्स्यामि shall fight; पूजार्हौ worthy to be worshipped; अरिसूदन O destroyer of enemies.No commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said : How, O Madhusudana, shall I in battle fight with arrows against Bhishma and Drona, who are worthy of respect, O slayer of enemies ?
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+How, O destroyer of Madhu! shall I encounter with arrows in the battle Bhîshma and Drona--both, O destroyer of enemies! entitled to reverence?
 </details>
 </details>
 

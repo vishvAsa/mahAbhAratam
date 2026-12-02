@@ -29,6 +29,11 @@ title_full = "202 उत्तंकका राजा बृहदश्वस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Markandeya said, "O king, after the death of Ikshvaku, a highly virtuous king of the name of Sasada, ascending the throne of Ayodhya ruled this earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इक्ष्वाकौ संस्थिते राजन् शशादः पृथिवीमिमाम्।  
@@ -54,6 +59,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from Sasada was descended Kakutstha of great energy. And Kakutshta had a son of name Anenas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शशादस्य तु दायादः ककुत्स्थो नाम वीर्यवान्।  
@@ -64,6 +74,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 शशादके पुत्र पराक्रमी ककुत्स्थ हुए। ककुत्स्थके पुत्र अनेना और अनेनाके पृथु हुए॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनेनाश्चापि काकुत्स्थ इत्यत्र काकुत्स्थः ककुत्स्थपुत्रः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -73,6 +88,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Anenas had a son named Prithu and Prithu had a son named Viswagaswa and from Viswagaswa sprang Adri and from Adri sprang Yuvanaswa and from Yuvanaswa sprang Sravastha and it was by this Sravastha that the city called Sravasthi was built and from Sravastha was descended Vrihadaswa and from Vrihadaswa sprang Kuvalaswa and Kuvalaswa had twentyone thousand sons and all these sons were fierce and powerful and skilled in learning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +140,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Kuvalaswa excelled his father in every quality. And when the time came, his father Vrihadaswa installed him--the brave and highly virtuous Kuvalaswa--on the throne.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहदश्वस्य दायादः कुवलाश्व इति स्मृतः।  
@@ -160,6 +185,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having thus made over the royal dignity to his son, that slayer of foes--king Vrihadaswa of great intelligence--retired into the woods for asceticism."
+
+"Markandeya continued, 'O king, when the royal sage Vrihadaswa was about to retire into the woods, that best of Brahmanas, Utanka heard of it. And Utanka who was possessed of great energy and immeasurable soul, approached that foremost of all wielders of weapons and best of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समये तं पिता राज्ये बृहदश्वोऽभ्यषेचयत्।  
@@ -180,6 +212,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And approaching him, the Rishis began to persuade him to give up asceticism.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रसंक्रामितश्रीस्तु बृहदश्वो महीपतिः ।  
@@ -199,6 +236,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Utanka said, 'O king, to protect (the people) is thy duty. It behoveth thee to do that duty of thine. Let us be free from all anxiety through thy grace. Possessed as thou art of a great soul, protected by thee, the earth will be freed from all dangers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +294,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, it behoveth thee, not to retire into the woods. Great merit attaches to the act of protecting people in this world. Such merit can never be acquired in the woods. Let not thy heart, therefore, turn to this course.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवता रक्षणं कार्यं तत् तावत् कर्तुमर्हसि।  
@@ -291,6 +338,11 @@ _उत्तङ्क बोले—_ महाराज! प्रजाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The merit, great king, that was acquired in days of old by great royal sages by protecting their subjects was so great that nothing equal to it could be seen. The king should always protect his subjects. It behoveth thee, therefore, to protect thy people.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +384,11 @@ _उत्तङ्क बोले—_ महाराज! प्रजाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O lord of the earth, I cannot (at present) perform my ascetic devotions peacefully.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षितव्याः प्रजा राज्ञा तास्त्वं रक्षितुमर्हसि।  
@@ -357,6 +414,11 @@ _उत्तङ्क बोले—_ महाराज! प्रजाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Close to my asylum there is a sea of sands known by the name of Ujjalaka. And it occupies a level country and is without any water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +447,11 @@ _उत्तङ्क बोले—_ महाराज! प्रजाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it extends many yojanas in length and breadth and in that desert dwells a chief of the Danavas called Dhundhu by name. And Dhundhu is the son of Madhu and Kaitabha, and is fierce and terrible and possessed of great prowess. And endued with immeasurable energy, that Danava, O king, dwelleth under the ground, and, O king, it behoveth thee to retire into the woods, having first slain that Asura.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +484,11 @@ _उत्तङ्क बोले—_ महाराज! प्रजाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Asura is now lying still in the observance of an ascetic penance of great austerity and, O king, the object he hath in view is sovereignty over the celestials as also of the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं निहत्य महाराज वनं त्वं गन्तुमर्हसि।  
@@ -444,6 +516,11 @@ _उत्तङ्क बोले—_ महाराज! प्रजाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, having, obtained a boon from the Grandsire of all creatures, that Asura hath become incapable of being slain by the gods and Daityas and Rakshasas and Gandharvas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +571,11 @@ _उत्तङ्क बोले—_ महाराज! प्रजाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slay though him, O king, and blessed be thou and let not thy heart turn to any other course.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रूरस्य तस्य स्वपतो बालुकान्तर्हितस्य च।  
@@ -538,6 +620,11 @@ _उत्तङ्क बोले—_ महाराज! प्रजाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By slaying him thou wilt without doubt, achieve a great thing and thou wilt also obtain eternal and undying fame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन राजन् न शक्नोमि तस्मिन् स्थातुं स्व आश्रमे।  
@@ -580,6 +667,11 @@ _उत्तङ्क बोले—_ महाराज! प्रजाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O king, when at the end of every year that wicked Asura lying covered with sands, wakes up and begins to breathe, then the whole earth with her mountains, forests and woods begins to tremble. And his breath raiseth up clouds of sands, and shroudeth the very sun, and for seven days continually the earth tremble all over, and sparks and flames of fire mixed with smoke spread far around and for all this, O king, I cannot rest in peace in my asylum. Slay thou him, O king, for the good of the world. Indeed, when that Asura is slain the triple world will be in peace and happiness. That thou art competent, O king, to slay that Asura, I fully believe. Thy energy will be enhanced by Vishnu with the addition of his own. In days of old, O king, Vishnu gave this boon that the king who should slay this fierce and great Asura would be pervaded by the invincible energy of Vishnu himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजसा तव तेजश्च विष्णुराप्याययिष्यति।  
@@ -610,6 +702,11 @@ _उत्तङ्क बोले—_ महाराज! प्रजाक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bearing that invincible Vaishnava energy in thyself, slay thou, O great king, that Daitya of fierce prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् तेजस्त्वं समाधाय राजेन्द्र भुवि दुःसहम्।  
@@ -635,6 +732,11 @@ _उत्तङ्क बोले—_ महाराज! प्रजाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed as Dhundhu is of mighty energy, no one, O king, that is endued with small energy himself will be capable of consuming him, even if he were to strive for a hundred years.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

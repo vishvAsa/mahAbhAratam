@@ -40,6 +40,11 @@ title = "39 एतन्मे संशयम्"
 
 6.37 - 6.39 Arjuna said What way does he go, who has embarked on Yoga endowed with faith, but who by inadeacy of exertion in practice, does not gain success in Yoga and has his mind wandering from Yoga; Does he not perish like a small piece of cloud torn from a large mass of cloud - perish without reaching another large mass of cloud; Now does he not fall away from both (sides); He has no support and is confused on the path leading to the Brahman. He is without any support in the sense that Karma or rituals which constitutes the means of heaven etc., does not give support for a person who is devoid of attachment to fruits; for Karma is the means for generating its own fruits. He is also confused in the path leading to the Brahman on which he has just begun to traverse; He has lost his way. Does he then get lost by falling down from both sides, these being attainment of heaven on the one hand and liberation on the other. Does he not thus perish; You should remove this doubt altogether from my mind; for there is no other remover of this doubt than You, who always perceive directly all matters simultaneously.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Thou art fit, Kṛishṇa! to thoroughly clear this doubt of mine. None else, save Thee, have I, to cut this doubt asunder."
+</details>
 </details>
 
 </div>
@@ -107,9 +112,27 @@ Therefore you Yourself should dispel (the doubt). This is the meaning.
 संशयमेतं मम छेत्तुमर्हसीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ३९</summary>
 
 एतमिति। एतं पूर्वोक्तं संन्यासिनोऽप्रतिष्ठितयोगस्योभयभ्रष्टत्वप्रयुक्तनाशसत्त्वासत्त्वरूपमित्यर्थः। ईश्वरादन्यत्वं द्विपात्पश्वादि- ष्वप्यस्ति, परन्तु तेषु दर्शितसंशयच्छेदनसामर्थ्यशङ्काया एवासम्भव इत्यभिप्रेत्याह— ऋषिर्देवो वेति। ऋषिः मन्त्रद्रष्टा वसिष्ठादिः। देवो ब्रह्मादिः। सामान्यतःसंशयच्छेदनसामर्थ्यशाल्यपि ऋषिर्देवो वा नास्य संशयस्य छेदने प्रभवतीति मन्येऽहमित्यर्थः। अत इति। यस्मादन्यः प्रकृतसंशयच्छेत्ता नास्ति तस्मादित्यर्थः। तवैव सर्वज्ञत्वादिति भावः॥३९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+This doubt of mine, O Krishna, do Thou dispel completely ; for none other than Thyself can possibly destroy this doubt.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एतमिति । हे कृष्ण सदानन्दस्वरूप परमात्मन्, त्वमेव सर्वज्ञः परमेश्वरः मे ममैतं प्रतिपादितं संशयमशेषतो निःशेषं यथातथा छेत्तुं श्रुतिस्मृतियुक्तिभिर्निरासितुमर्हसि । समर्थोऽसीत्यर्थः । यस्मिन् छिन्ने सति मुमुक्षवो निर्भयाः सन्तः सर्वकर्माणि संन्यस्य योगनिष्ठायां प्रवर्तेरन् । ननु देवा वा ऋषयो वा सर्वज्ञा महान्तस्ते संशयं छेत्स्यन्ति ते प्रष्टव्या इत्याशङ्कायामाह-त्वदन्य इति । ऽअहमादिर्हि देवानां महर्षीणां च सर्वशःऽ इति वचनात्त्वमेव देवानां ऋषीणां चादिः सर्वज्ञः त्वत्तोऽन्यस्त्वदन्यो देवो वा ऋषिर्वा यः कश्चिदप्यस्य संशयस्य च्छेत्ता निवर्तको नोपपद्यते न संभवतीत्यर्थः । ऽमेधावी छिन्नसंशयःऽ इति सर्वसंशयच्छेत्तृत्वं तव शास्त्रप्रसिद्धमिति प्रसिद्धियोतनार्थो हिशब्दः ।  
+ऽन्यास इति ब्रह्मा ब्रह्मा हि परः परो हि ब्रह्मा । तानि वा एतान्यवराणि तपांसि न्यास एवात्यरेचयत्ऽ इति संन्यासस्य ब्रह्मस्वरूपत्वं सर्वतपोभ्यश्च वरिष्ठत्वं श्रूयते । तथैव ऽवेदान्तविज्ञानसुनिश्चितार्थाः संन्यासयोगाद्यतयः शुद्धसत्त्वाःऽ इति संन्यासयोगवतां यतीनां शुद्धसत्त्वत्वं वेदान्तार्थविज्ञातृत्वं च श्रूयते । ऽऋतं तपः सत्यं तपः श्रुतं तपः शान्तं तपःऽ इति ऽशमेन शान्ताः शिवमाचरन्ति शमेन नाकं मुनयोन्वविन्दन् । तस्माच्छमं परमं वदन्तिऽ ऽदमेन दान्ताः किल्विषमवधुन्वन्ति दमेन ब्रह्मचारिणः सुवरगच्छन् दमो भूतानां दुराधर्षऽ ऽसत्यं परं परं सत्यं सत्येन न सुवर्गाल्लोकाच्च्यवन्ते कदाचन सतां हि सत्यम्ऽ इत्यादिना वाक्यजातेन ऋतसत्यश्रुतशान्त्यादीनां मुमुक्षुधर्माणां श्रुत्या तपस्त्वमुच्यते । ऽमानसं वै प्राजापत्यम्ऽ इति, ऽमनसश्चेन्द्रियाणां च ह्येकाग्र्यं परमं तपःऽ इति, ऽअश्वमेधसहस्राणि वाजपेयशतानि च । एकस्य ध्यानयोगस्य कलां नार्हन्ति षोडशीम्ऽ इति समाधेः परमतपस्त्वं श्रूयते । स्मर्यतेच ऽअथ यद्यज्ञ इत्याचक्षते ब्रह्मचर्यमेव ब्रह्मलोकं निगच्छति ब्रह्मचर्यैकनिष्ठयाऽ ऽअहिंसा परमो धर्मो यया याति त्रिविष्टपम्ऽ इति, ऽतपसामपि सर्वेषां वैराग्यं परमं तपःऽ इति, ऽसत्यं तीर्थं क्षमा तीर्थ तीर्थमिन्द्रियनिग्रहः । सर्वभूतदया तीर्थं तीर्थमार्जवमेव च ॥ ऽ इति ब्रह्मचर्यादीनां मुमुक्षुधर्माणां परममहत्त्वं श्रूयते । स्मर्यते च विघ्ननिहतयोगानां जडभरतवीतहव्यादीनां जन्मान्तरे योगपारंगतत्वं विष्णुपुराणवासिष्ठादिषु प्रसिद्धम् । एवं निरुक्तलक्षणैः संन्यासऋतसत्यशमदमाद्युत्तमतपोभिर्ब्रह्मचर्याद्युत्तमधर्मैरपि विशिष्टस्य योगिनो यतेः क्वचिद्दुष्कर्मवशाद्योगभ्रंशे सत्यपि ब्रह्मविद् इहाप्यमुत्रापि न कश्चिदनर्थोऽस्तीति बोधयितुं श्रीभगवानुवाच —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एतदिति । हे कृष्ण ! हि यस्मात् अस्य संशयस्य च्छेत्ता निवर्तकः त्वदन्यो नोपपद्यते तस्मात्त्वमेव मे संशयमशेषतः छेत्तुमर्हसि ।  
+योगभ्रष्टस्य नाशशङ्कामुन्मूलयन् प्रश्नोत्तरं श्रीभगवानुवाच —
 </details>
 </details>
 
@@ -126,6 +149,11 @@ Therefore you Yourself should dispel (the doubt). This is the meaning.
 <details><summary>जयतीर्थः</summary>
 
 ॥6.37 6.39॥ अचतुर्थाश्रमीति प्रतीतिनिरासायाह **अयतिरि**ति।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+This my doubt, O Krishna, Thou wilt be pleased to completely dispel; for there is none else than Thyself that can dispel this doubt.
 </details>
 </details>
 
@@ -145,6 +173,22 @@ Therefore you Yourself should dispel (the doubt). This is the meaning.
 
 6.37-39 Ayatah etc. upto na hyupapadyate. Even if his mind has moved away from the Yoga, he had reached, the faith in \[his\] mind is not lost. for, a person - even if he has achieved the Yoga - makes all \[achievements\] useless, if his faith is completely lost. That has been said :- 'Even after attaining the perfect knowledge, if it gets vitiated due to the caprices of mind, that very moment it perishes soon, just as a heap of cotton does due to fire'. If a complete success in the Yoga has not been achieved, then having come out of this \[material\] world, and having not yet got himself absorbed in the Brahman, would he get lost ; Or, because he has not yet got established in the Brahman, does he permanently get destroyed as the other world (heaven) is \[also\] ruined for him ; This is the estion. On this \[estion\], the conclusion
 -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एतन्मे संशयं कृष्ण च्छेत्तुमर्हस्यशेषतः ।  
+त्वदन्यः संशयस्यास्य च्छेत्ता नह्युपपद्यते ॥ ४१ ॥
+
+प्. १५४) कच्चित् इति अभीष्टप्रश्ने । अपि नाम एवं श्रद्दधानः पुरुषः  
+स्वर्गापवर्गलक्षणस्य गतिद्वयस्यापि भ्रंशाभावादेकतरगतिं  
+प्रति आशासम्भवे छिन्नाभ्रमिव पवनविशीर्णो जलदो यथा विनश्यति  
+तद्वत् पुनः सन्धानमापद्यते, उत गतिद्वयोपायनिश्चयाभावात्  
+अप्रतिष्ठः निरवलम्बनः सन् आत्यन्तिकमेव विनाशम् प्राप्नोति  
+अपुनरुत्थानायैव संसारश्वभ्रे पतति, इत्येतमेवंविधं सन्देहं  
+मम विनाशयितुम् अर्हसि यतस्त्वत्तः सर्वसंसारिगतिवेदिनः सर्वज्ञाद्  
+अन्योऽस्य यथोक्तस्य संशयस्य परिहर्ता न सम्भाव्यते । यत उक्तं  
+भगवता -
 </details>
 </details>
 
@@ -216,6 +260,20 @@ Therefore you Yourself should dispel (the doubt). This is the meaning.
 6.39 एतत् this; मे my; संशयम् doubt; कृष्ण O Krishna; छेत्तुम् to dispel; अर्हसि oughtest; अशेषतः completely; त्वत् than Thou; अन्यः
 another; संशयस्य of doubt; अस्य of this; छेत्ता dispeller; न not; हि
 verily; उपपद्यते is fit.Commentary There can be no better teacher than Thee for Thou art the omniscient Lord. Thou alone canst dispel this doubt. A Rishi (seer); a Deva (god); or a Muni (sage) will not be able to destroy this doubt.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This doubt of mine, O Krishna, You should dispel in its entirety, for there is none else but You who can remove this doubt.
+</details>
+
+<details><summary>Telang</summary>
+
+Be pleased, O Krishna! to entirely destroy this doubt of mine, for none else than you can destroy this doubt. [^telang_6_p4_n1] [^telang_6_p4_n2]
+
+[^telang_6_p4_n1]: Cf. p. 73 infra.
+
+[^telang_6_p4_n2]: The path to heaven, and that to final emancipation.
 </details>
 </details>
 

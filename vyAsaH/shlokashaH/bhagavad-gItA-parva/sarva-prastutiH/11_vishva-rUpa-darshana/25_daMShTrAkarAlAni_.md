@@ -42,6 +42,11 @@ title = "25 दंष्ट्राकरालानि च"
 
 11.25 Looking at Your mouths, extremely terrifying and like cosmic fire at the end of the universe, and operating for the destruction of everything, I have lost the sense of recognising the arters of the sky, nor do I feel happy and peaceful. O Abode of all the worlds, O Lord of all the Devas, namely, O Overlord of even gods like Brahma! Be gracious unto me. The meaning is: 'Do act in such a way that I may attain my natural condition. Arjuna's charioteer (Parthasarathi), thus showing that all the worlds depend upon Him for their existence and activities, showed to the son of Prtha (Arjuna) that what He wanted to do, making Arjuna a mere instrument of His, was to lighten the burden of the earth through the destruction of all those who were of Asuric manifestations and who, in the guise of kings, were presenting themselves as the sons of Dhrtarastra and their followers. Many such embodiments of Asuras were present also in the ranks of Yudhisthira's followers. And Arjuna, after having realised with the divine eyes, received through His grace, the complete manifestation of the Lord as the Creator etc., witnessed also the slaughter of the followers of the sons of Dhrtarastra etc., in that Lord Himself, who is the Self of all, even though it (the slaughter) had not happened actually according to human calculations. Arjuna continues:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Beholding Thy Visages terrific with tushes, and flaming like the Fires of Time,footnote{The consuming Fires at cataclysmal periods.} I forget where I am, nor find comfort. Mercy, O God of gods! O Kosmos-Refuge!.'
+</details>
 </details>
 
 </div>
@@ -109,9 +114,27 @@ offers, that too has cleared away, since-'
 त्वद्दर्शनजं सुखं प्राप्नुयामिति शेषः।
 </details>
 
+
 <details><summary>रामरायः - २५</summary>
 
 दंष्ट्रेति। ननु कस्मात् तव धृतिशमयोरप्राप्तिरिति शङ्कायां तव रूपस्य भीषणत्वादेवेत्याह— दंष्ट्रेति। यद्यपि पूर्वश्लोके स्वेनैवोक्तमिदम् , तथाप्यर्जुनोऽव्यवस्थितचित्तत्वात् सम्भ्रमेण उक्तमेव पुनरपि वदतीति बोध्यम्। हे देवेश! जगन्निवास! दंष्ट्राकरालानि कालानलसन्निभानि ते मुखानि दृष्ट्वैव दिशोऽहं न जाने। शर्म च न लभे। तस्मात् प्रसीद। पूर्वापरविवेकेनेति। इयं दिक् पूर्वा, इयं तु पश्चिमेत्येवं विवेकेनेत्यर्थः। दिङ्मात्रज्ञानाभावे ‘दिशो न जाने’ इति वक्तुमेवासङ्गतत्वादिति भावः। दिङ्मूढः दिङ्मोहमापन्नः॥२५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having seen Thy mouths which are fearful with tusks and resemble Time's Fires, I know not the four quarters, nor do I find peace; be Thou gracious, O Lord of Gods and Abode of the Universe!
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दंष्ट्रेति । जगतां निवासो यः स हे जगन्निवास, देवेश अन्यानपेक्षया स्वयमेव दीप्यते प्रकाशत इति देवः । स्वसन्निधानात्सर्वमीष्टे चेष्टयतीति ईशः । दिशो न जाने भयेन चित्तस्वास्थ्यजं शर्म सुखं च न लभे न प्राप्नोमि भीतोऽस्मि । प्रसीद प्रसन्नो भव । शिष्टं स्पष्टम् ।  
+यच्चान्यद्रक्ष्यसीति यदुक्तं स्वजयं परेषां पराजयं च द्रष्टासीति तदप्यत्र दृष्ट्वाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दंष्ट्रेति । हे देवेश ! ते तव दंष्ट्राभिः करालानि विकृतानि प्रलयकाले लोकदाहकत्वेन प्रसिद्धः कालानलो ऽग्निः, तत्सदृशानि मुखानि दृष्ट्रैव पूर्वाग्नेयादिदिशो विदिशश्च न जाने । किं च मनःप्रसादलक्षणं शर्म सुखं न लभे । यत एवमतो जगन्निवास ! प्रसीद प्रसन्नो भव ।  
+अस्माकं जयः परेषां पराजयश्च विस्पष्टमवलोकित इत्याह—अमी इति पञ्चभिः ।
 </details>
 </details>
 
@@ -129,6 +152,11 @@ offers, that too has cleared away, since-'
 
 ॥11.25॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having just seen Thy mouths terrific with fearful teeth, resembling the flames of Pralaya-time. I do not see the directions nor find peace of mind; be merciful, O Ruler of the gods, the abode of the world.
+</details>
 </details>
 
 </div>
@@ -144,6 +172,14 @@ offers, that too has cleared away, since-'
 <details><summary>शङ्करनारायणः</summary>
 
 11.25 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+दंष्ट्राकरालानि च ते मुखानि  
+दृष्ट्वैव कालानलसंनिभानि ।  
+दिशो न जाने न लभे च शर्म  
+प्रसीद देवेश जगन्निवास ॥ २५ ॥
 </details>
 </details>
 
@@ -217,6 +253,16 @@ Have mercy, O Lord of the gods, O abode of the universe.
 दृष्ट्वा having seen; एव even; कालानलसन्निभानि blazing like Pralayafires; दिशः the four arters; न not; जाने know; न not; लभे do (I)
 obtain; च and; शर्म peace; प्रसीद have mercy; देवेश O Lord of the gods;
 जगन्निवास O abode of the universe.Commentary Jagannivasa The substratum of the universe.Kalanala The fires which consume the worlds during the final dissolution of the worlds (Pralaya). Time (Kala) is the consumer of all that is manifest.Diso no jane I do not know the four arters. I cannot distinguish the east from the west; nor the north from the south.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Seeing verily Your mouths fearful with teeth, and blazing like the fire of dissolution, I know not the cardinal points, nor do I find pleasure; O Lord of the gods, O abode of the universe, be merciful.
+</details>
+
+<details><summary>Telang</summary>
+
+And seeing your mouths terrible by the jaws, and resembling the fire of destruction, I cannot recognise the (various) directions, I feel no comfort. Be gracious, O lord of gods! who pervadest the universe.
 </details>
 </details>
 

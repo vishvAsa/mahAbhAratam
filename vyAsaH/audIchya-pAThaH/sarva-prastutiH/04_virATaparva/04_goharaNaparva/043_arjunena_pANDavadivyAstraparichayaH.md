@@ -31,6 +31,11 @@ title_full = "043 बृहन्नलाद्वारा उत्तरक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihannala said, 'That about which thou hath first enquired is Arjuna's bow, of world-wide fame, called Gandiva, capable of devastating hostile hosts. Embellished with gold, this Gandiva, the highest and largest of all weapons belonged to Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्मां पूर्वमिहापृच्छः शत्रुसेनापहारिणम् ।  
@@ -59,6 +64,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alone equal unto a hundred thousand weapons, and always capable of extending the confines of kingdoms, it is with this that Partha vanquisheth in battle both men and celestials. Worshipped ever by the gods, the Danavas and the Gandharvas and variegated with excellent colours, this large and smooth bow is without a knot or stain anywhere. Shiva held it first for a thousand years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +108,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afterwards Prajapati held it for five hundred and three years. After that Sakra, for five and eighty years. And then Soma held it for five hundred years. And after that Varuna held it for a hundred years. And finally Partha, surnamed Swetavahana, hath held it for five and sixty years. Endued with great energy and of high celestial origin, this is the best of all bows. Adored among gods and men, it hath a handsome form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वर्षसहस्रं तु ब्रह्मा पूर्वमधारयत्।  
@@ -134,6 +149,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Partha obtained this beautiful bow from Varuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +197,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This other bow of handsome sides and golden handle is Bhima's with which that son of Pritha, that chastiser of foes, had conquered the whole of the eastern regions. This other excellent bow of beautiful shape, adorned with images of Indragopakas, belongeth, O Virata's son, to king Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रगोपकचित्रं च यदेतच्चारुदर्शनम् ।  
@@ -197,6 +222,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This other weapon with golden suns of blazing splendour shedding a dazzling effulgence around, belongeth to Nakula.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्या यस्मिंस्तु सौवर्णाः प्रकाशन्ते प्रकाशिनः।  
@@ -216,6 +246,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this bow adorned with golden images of insects and set also with gems and stones, belongeth to that son of Madri who is called Sahadeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +277,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These winged arrows, thousand in number, sharp as razors and destructive as the poison of snakes, belong, O Virata's son, to Arjuna. When shooting them in battle against foes, these swift arrows blaze forth more brilliantly and become inexhaustible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +334,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And these long and thick shafts resembling the lunar crescent in shape, keen-edged and capable of thinning the enemy's ranks, belong to Bhima.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चेमे पृथवो दीर्घाश्चन्द्रबिम्बार्धदर्शनाः।  
@@ -321,6 +366,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this quiver bearing five images of tigers, full of yellowish shafts whetted on stone and furnished with golden wings belong to Nakula. This is the quiver of the intelligent son of Madri, with which he had conquered in battle the whole of the western regions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +401,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And these arrows, all effulgent as, the sun, painted all over with various colours, and capable of destroying enemies by thousands are those of Sahadeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्विमे भास्कराकाराः सर्वपारसवाः शराः।  
@@ -376,6 +431,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And these short and well-tempered and thick shafts, furnished with long feathers and golden heads, and consisting of three knots, belong to king Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्विमे निशिताः पीताः पृथवो दीर्घवाससः।  
@@ -395,6 +455,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this sword with blade long and carved with the image of a toad and head shaped as a toad's mouth, strong and irresistible belongeth to Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +501,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cased in a sheath of tiger-skin, of long blade, handsome and irresistible, and terrible to adversaries, this sword belongeth to Bhimasena. Of excellent blade and cased in a well-painted sheath, and furnished with a golden hilt, this handsome sword belongeth to the wise Kaurava--Yudhishthira the just.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुफलश्चित्रकोशश्च हेमत्सरुरनुत्तमः ।  
@@ -455,6 +525,11 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this sword of strong blade, irresistible and intended for various excellent modes of fight and cased in a sheath of goat-skin, belongeth to Nakula.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +561,15 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this huge scimitar, cased in a sheath of cow-skin, strong and irresistible belongeth to Sahadeva.'" [^g4_4_43_1_n1] [^g4_4_43_1_n2]
+
+[^g4_4_43_1_n1]: From the colour of his steeds.
+
+[^g4_4_43_1_n2]: Nilakantha spends much learning and ingenuity in making out that sixty-five years in this connection means thirty-two years of ordinary human computation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

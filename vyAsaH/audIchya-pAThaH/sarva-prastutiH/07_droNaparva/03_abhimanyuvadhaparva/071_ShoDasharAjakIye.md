@@ -29,6 +29,11 @@ title_full = "071 नारदजीका सृंजयके पुत्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'Hearing this sacred history of sixteen kings, capable of enhancing the period of life (of the listener), king Srinjaya remained silent without saying anything.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यमाख्यानमायुष्यं श्रुत्वा षोडशराजकम् ।  
@@ -61,6 +66,11 @@ _व्यासजी कहते हैं—_ राजन्! इन सो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious Rishi Narada then said unto him thus sitting silent, 'O thou of great splendour, hast thou heard those histories recited by me, and hast thou caught their purport?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीत् तथाऽऽसीनं नारदो भगवानृषिः।  
@@ -80,6 +90,13 @@ _व्यासजी कहते हैं—_ राजन्! इन सो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, are all these lost like Sraddha as performed by a person of regenerate classes having a Sudra wife?' Thus addressed, Srinjaya then replied with joined hands, 'O thou that hast wealth of asceticism, having listened to these excellent and praiseworthy histories of ancient royal sages, all of whom had performed great sacrifices with profuse presents unto the Brahmanas, my grief hath all been dispelled by wonder, like the darkness that is dispelled by the rays of the sun. I have now been cleansed of my sins, and I do not feel any pain now. Tell me, what shall I do now?'
+
+"Narada said, 'By good luck it is that thy grief hath been dispelled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +166,11 @@ _व्यासजी कहते हैं—_ राजन्! इन सो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Solicit thou the boon that thou desirest. Thou wilt obtain all thou mayst ask. We never say what is not true.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्‌यापहृतशोकस्त्वं वृणीष्वेह यदिच्छसि ।  
@@ -173,6 +195,11 @@ _नारदजीने कहा—_ राजन्! बड़े सौभ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Srinjaya said, 'I am happy with even this, viz., that thou, O holy one, art gratified with me. He with whom thou, O holy one, art gratified, hath nothing unobtainable here.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +231,11 @@ _सृंजयने कहा—_ मुने! आप मुझपर प्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'I will once more give thee thy son who was fruitlessly slain by the robbers, like an animal, slaughtered in sacrifice, taking him out of terrible hell.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृतं ददानि ते पुत्रं दस्युभिर्निहतं वृथा।  
@@ -228,6 +260,11 @@ _नारदजीने कहा—_ राजन्! लुटेरों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'Then the son of Srinjaya, of wonderful splendour, appeared, that child resembling the son of Kuvera himself, bestowed by the gratified Rishi (on the bereaved father). And king Srinjaya, once more meeting with his son, became highly delighted. And he performed many meritorious sacrifices, giving away profuse sacrificial presents upon completion. Srinjaya's son had not fulfilled the purposes of his being.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +306,11 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He had performed no sacrifice and had no children. Destitute of bravery, he had perished miserably and not in battle. It was for this reason that he could be brought back into life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकृतार्थश्च भीतश्च न च सान्नाहिको हतः।  
@@ -294,6 +336,11 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards Abhimanyu, he was brave and heroic. He hath fulfilled the purposes of life, for the brave son of Subhadra, having blasted his foes by thousands, hath left the world, falling in the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूरो वीरः कृतार्थश्च प्रताप्यारीन् सहस्रशः।  
@@ -313,6 +360,11 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those inaccessible regions that are attainable by Brahmacharya, by knowledge, by acquaintance with the scriptures, by foremost of sacrifices, even, these have been obtained by thy son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +386,11 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men of knowledge always desire heaven by their righteous deeds. They that are living in heaven never prefer this world to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्वांसः कर्मभिः पुण्यैः स्वर्गमीहन्ति नित्यशः।  
@@ -353,6 +410,11 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, it is not easy for any desirable thing that might have been unattained by him to bring back into the world Arjuna's son slain in battle and now residing in heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +443,11 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy son has attained to that eternal goal which is attained by yogins with eyes shut in contemplation or by performers of great sacrifices, or people possessed of great ascetic merit. After death, attaining a new body that hero is shining like a king in his own immortal rays.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां योगिनो ध्यानविविक्तदर्शनाः  
@@ -404,6 +471,11 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Abhimanyu has once more got his own body of lunar essence that is desirable by all regenerate persons. He deserveth not thy grief. Knowing this, be quiet, and slay thy foes. Let fortitude be thine. O sinless one, it is the living that stand in need of our grief, and not they that have attained to heaven. His sins increase, O king, for whom, the living grieve.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +530,11 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, he that is wise, abandoning grief, should strive for (the) benefit (of the dead). The living man should think of the joy, the glory, and the happiness (of the dead). Knowing this, the wise never indulge in grief, for grief is painful. Know this to be true. Rise up! Strive (to achieve thy purpose). Do not grieve. Thou hast heard of the origin of Death, and her unexampled penances, as also the impartiality of her behaviour towards all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +648,11 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast heard that prosperity is unstable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विद्वान् महाराज मा शुचः साधयाम्यहम्।  
@@ -600,6 +682,15 @@ _व्यासजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast heard how the dead son of Srinjaya was revived. O learned king, do not grieve. Peace be to thee, I go!'--Having said this, the holy Vyasa disappeared then and there. Upon the departure of that master of speech, that foremost of intelligent persons, viz., the holy Vyasa, whose colour was like that of the clouded sky, Yudhishthira, having derived consolation in consequence of what he had heard about the sacrificial merit and prosperity of these great monarchs of olden times, possessed of energy equal to that of the great Indra himself and all of whom had acquired wealth by righteous means, mentally applauded those illustrious persons and became freed from grief. Once more, however, with a melancholy heart he asked himself, saying, 'What shall we say unto Dhananjaya?'" [^g7_7_71_5_n1] [^g7_7_71_5_n2]
+
+[^g7_7_71_5_n1]: Sannahikas, i.e., clad in mail.
+
+[^g7_7_71_5_n2]: The Bengal reading Dwijaidhitam is certainly better than the Bombay reading Dwijochitam although Nilakantha explains uchitam as abhimatam.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

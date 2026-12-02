@@ -42,6 +42,11 @@ title = "19 य एनम्"
 
 2.19 With regard to "This" viz., the self, whose nature has been described above, he who thinks of It as the slayer, i.e., as the cause of slaying, and he who thinks 'This' (self) as slain by some cause or other - both of them do not know. As this self is eternal for the reasons mentioned above, no possible cause of destruction can slay It and for the same reason, It cannot be slain. Though the root 'han' (to slay) has the self for its object, it signifies causing the separation of the body from the self and not destruction of the self. Scriptural texts like 'You shall not cause injury to beings' and 'The Brahmana shall not be killed'; (K. Sm. 8.2) indicate unsanctioned actions, causing separation of the body from the self. \[In the above otes, slaughter in an ethical sense is referred to, while the text refers to killing or separating the self from the body in a metaphsyical sense. This is made explicit in the following verse\].
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Both of them lack understanding, he who thinketh this ātmā to be the destroyer and he who thinketh it as the destroyed. For (ātmā) neither killeth nor is killable.footnote{Cp. ‘Hantā chen-manyate hantum, hataschen-manyate hatam, ubhau tan navijānīto nāyaṁ hanti na hanyate. Kat: Up: II-19.}’
+</details>
 </details>
 
 </div>
@@ -203,11 +208,13 @@ second verse is to show how the Self is changeless:
 चेन्मन्यते हन्तुं हतश्चेन्मन्यते हतम् इति पूर्वार्धे श्रौतः पाठः।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 य एनमिति श्लोकमवतारयति— एतस्येति। एतस्य उक्तस्य ‘नित्य आत्मा अविक्रियः’ इत्यस्यार्थस्य साक्षिभूते प्रमाणभूते ‘हन्ता चेन्मन्यते हन्तुं हतश्चेन्मन्यते हतम्’ ‘न जायते म्रियते वा विपश्चिन्नायं कुतश्चिन्न बभूव कश्चिद्’ इति ऋचौ मन्त्रौ भगवान् आनिनाय इहोपनिबबन्धेत्यर्थः। तत्र प्रथममन्त्रस्य सङ्गतिमाह— यत्त्विति। ‘य एनं हन्तारं वेत्ति, यश्चैनं हतं मन्यते, तावुभौ न विजानीतः, अयं न हन्ति न हन्यते’ इति श्लोकस्यान्वयः। यौ देहहनने इदम्प्रत्ययविषयस्य देहस्य हनने सति, अविवेकेन देहात्मनोरविवेकेन हेतुना अहम्प्रत्ययविषयमात्मानं हन्ताऽहमिति हतोऽहमिति जानीतः, तावुभौ न विजानीतः इत्यस्यार्थमाह— आत्मस्वरूपानभिज्ञाविति। तत्र हेतुभूतं श्लोकस्य चरमपादं व्याचष्टे— यस्मादिति। कुत आत्मा हननक्रियायाः कर्ता कर्म च न भवतीत्यत आह— [^१_७२]अविक्रियत्वादिति। हन्तृत्वहतत्वादयो विकारा आत्मनि निर्विकारे कथं स्युरित्यर्थः। शस्त्रपाणिः प्रबलो देह एव दुर्बलमन्यं देहं हन्ति; स दुर्बलदेह एव प्रबलेनान्येन देहेन हन्यत इति देहधर्मावेव हन्तृत्वहतत्वे। अविवेकिभिस्तु ते आत्मन्यारोप्येते, यथा देहधर्मः कार्श्यमात्मन्यारोप्यते व्याधिग्रस्तेन मूढेन पुंसा, तद्वदिति भावः। 
 
 अत्राह रामानुजः—‘एनमुक्तस्वभावमात्मानं प्रति हन्तारं हननहेतुं कमपि यो मन्यते, यश्चैनं केनापि हेतुना हतं मन्यते’ इति, तत्तुच्छम् ; ‘प्रति, कम् ,अपि’ इति पदत्रयाध्याहारदोषात् , स्वरसतः प्रतीयमानसामानाधिकरण्यभङ्गदोषाच्च। हन्तारमिति हन्तेः कर्तरि विहितेन तृच्प्रत्ययेन हेत्वर्थस्यानभिधीयमानत्वात्। हननहेतुमित्यस्य हननकर्तारमित्यर्थवर्णनस्य वक्रत्वात्। तथा केनापि हेतुना हतमित्यप्यसङ्गतम् , हतमिति कर्मणि क्तप्रत्ययेन तावत् कर्तुरेवाकाङ्क्षाया उत्पद्यमानत्वात् तत्परिपूर्तये केनापि कर्त्रेत्येव वक्तव्यात्। कारणफलरूपार्थद्वयवाचिनो हेतुशब्दस्य कर्त्रर्थाश्रयणस्याप्रमाणत्वाच्च। 
+
 
 [^१_७२]: इदं प्रतीकं ७२ पृष्ठस्थं द्र.। 
 
@@ -222,6 +229,23 @@ second verse is to show how the Self is changeless:
 ‘लः कर्मणि च भावे चाकर्मकेभ्यः’ इति पाणिन्यनुशासनविरुद्धश्च। लादेशानां तिबादीनां कर्तरि कर्मणि भावे च शक्तिरिति तदर्थात्। हेत्वर्थे तिबविधानात्। कर्तरि तृन्तृचोर्विहितत्वेन हेतौ तदविधानाच्च। ‘आख्यातस्याश्रयत्वमर्थः’ इति व्युत्पत्तिवादविरुद्धश्च। न हि हेतुत्वमाख्यातस्यार्थ इति तत्रोक्तम्। उपदेशवैयर्थ्यादिना दुष्टश्चेति तुच्छं रामानुजभाष्यम् , तदनुसारिवेदान्तदेशिकतात्पर्यचन्द्रिका च॥१९॥
 
 [[७३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whoever looks upon Him as the slayer, and whoever looks upon Him as the slain, both these know not aright. He slays not, nor is He slain.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+य एनमिति । यस्त्वहमिमं हन्मीत्यहंप्रत्ययार्थमेनं प्रकृतमात्मानं हन्तारं हननक्रियायाः कर्तारं मन्यते, योऽहमनेन हतोऽस्मीत्येनमात्मानं परेण हतं तद्धननक्रियाया विषयभूतं च मन्यते । एवमात्मानं हननक्रियाया आश्रयं विषयं च मन्यमानौ तौ उभौ पुरुषावात्मानं न विजानीतः । यथाभूतमात्मतत्त्वं साक्षान्न विदितवन्तौ । यतोऽयमात्मा न स्वयं यं च कंचन हन्ति येन केनापि न हन्यते । देहेन्द्रियादिषु व्यापृतेषु सत्स्वयमात्मा चलितेऽपि च वृक्षे तदन्तःस्थ आकाश इव कूटस्थासङ्गचिद्रूपेण सर्वत्रोदासीनतया तूष्णीमास्त इत्यर्थः । ‘न तदश्नाति किंचन न तदश्नाति कश्चन’ इति श्रुतेः । आत्मा निष्क्रियत एव भवति निरवयवत्वादाकाशवदित्यादियुक्तिभिः, ‘निष्फलं निष्क्रियं शान्तम्’ इति, ‘साक्षी चेता केवलो निर्गुणश्च’ इत्यादिश्रुतिभिश्चात्मा निष्क्रिय एवेति श्रुत्वा मत्वा च स्वं कर्तारं भोक्तारं सुखिनं च दुःखिनं च यो मनुते नासावात्मतत्त्वं विजानाति, अपितु तस्य श्रवणादिक्रियामृतप्रसवाप्रसवक्रियावच्छ्लैमकफलैवेति सूचितं भवति ।  
+तर्ह्यात्मतत्त्वं कथंभूतमित्याकाङ्क्षायां यास्कपठितजन्मादिषड्भावविकाररहिततया कूटस्थासङ्गचिद्रूपत्वमेवात्मनः स्वाभाविकं तत्त्वमित्यात्मतत्त्वनिर्धारणाय द्वितीयं मन्त्रं पठति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+य इति । यः पुमान् एनम् अस्मत्प्रत्ययालम्बनमात्मानं हननक्रियाकर्तृत्वेन हन्तारं वेत्ति, यश्चैनं प्रकृतमात्मानं हननक्रियाकर्मत्वेन हतं मन्यते, तावुभावपि देहात्मभावारूढत्वेन तद्विलक्षणमात्मानं न विजानीतः ; न जानीत एवेत्यर्थः । यत एवमतो हननक्रियाकर्तृत्वकर्मत्वे आत्मनो न पारमार्थिके, किं त्वविद्याकल्पिते इत्यत्र हेतुमाह—नायमिति । अयमात्मा न परान्हन्ति, परैर्वा स्वयं न हन्यते । अविक्रियत्वादात्मनो हननक्रियाकर्तृत्वं तत्कर्मत्वं वा न संभवतीत्यर्थः ।  
+हननक्रियाकर्तृत्वं तत्कर्मत्वं वा नास्तीति यदुक्तं तन्मृष्यम्, आत्मनः षड्भावविकारास्पदत्वादित्येवं प्राप्ते, द्वितीयो मन्त्र आम्नायते—
 </details>
 </details>
 
@@ -265,6 +289,13 @@ second verse is to show how the Self is changeless:
 पृथगुपाध्यभावाच्च। जीवस्येश्वराधीनक्रियत्वे श्रुतिं चाह
 **ध्यायती**वेति। ईश्वरो जीवं ध्यायतीत्यर्थः। इवशब्दोऽल्पार्थे।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Know that to be the imperishable by which all this is pervaded, &c.
+
+He who thinks this (person) to be the slayer and he who thinks this (person) to be slain—those two do not perceive (the truth); (for) this (person) does not slay; nor is he slain
+</details>
 </details>
 
 </div>
@@ -280,6 +311,31 @@ second verse is to show how the Self is changeless:
 <details><summary>शङ्करनारायणः</summary>
 
 2.19 Ya enam etc. Whosoever veiws This i.e., the Self and the body, to be the slayer and the slain, ignorance is in him. That is why he is in bondage. The same \[point the Lord\] clarifies -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. २९) मन्यसे, तदेतदात्मस्वरूपानभिज्ञत्वजनितमोहविलसितमेव ।  
+यतः
+
+य एनं वेत्ति हन्तारं यश्चैनं मन्यते हतम् ।  
+उभौ तौ न विजानीतो नायं हन्ति न हन्यते ॥ २० ॥
+
+यो  
+मायावशादत्यन्तनिर्विकारपरमार्थसन्तमात्मानमप्रत्यवमृशन्  
+तद्विलक्षणं देहमेव आत्मत्वेन मन्यमानो  
+हननादिदेहधर्माधिरोपणेन एनं सत्यमात्मानं हन्तारं  
+हननक्रियाकर्तारं वेत्ति प्रतिपद्यते; यश्च एनमेव  
+प्रतिपादितलक्षणमविनाशिनमात्मानं  
+विनाशलक्षणदेहधर्माध्यारोपणेन हतं हिंसितं मन्यते; तौ  
+उभौ अपि मोहवशादनात्मनि आत्माभिमानग्रहग्रस्तसम्यग्ज्ञानौ  
+न जानीतः सत्यस्य आत्मनः स्वरूपं न बुद्ध्येते । यतः अयं  
+परमात्मा सर्वमेव इदं परमनिर्विकारचिन्मात्रस्वभावः  
+स्वात्मतया सर्वदा विमृशन् न हन्ति, नच हन्यते हन्तृतानिबन्धनं  
+हननक्रियाकर्तृत्वं न प्रतिपद्यते, नापि हन्तव्यतानिबन्धनं  
+हननक्रियायाः कर्मत्वम् ॥ २० ॥  
+एते हि विकल्पविपर्ययज्ञानात्मकव्यवहाराणां  
+क्षेत्रज्ञानामेव सम्भवन्ति, न परमात्मनः
 </details>
 </details>
 
@@ -354,6 +410,16 @@ is This slain.
 not; विजानीतः know; न not; अयम् this; हन्ति slays; न not; हन्यते is slain.Commentary -- The Self is nondoer (Akarta) and as It is immutable;
 It is neither the agent nor the object of the act of slaying. He who thinks I slay or I am slain with the body or the Ahamkara (ego); he does not really comprehend the true nature of the Self. The Self is indestructible. It exists in the three periods of time. It is Sat
 (Existence). When the body is destroyed; the Self is not destroyed. The body has to undergo change in any case. It is inevitable. But the Self is not at all affected by it. Verses 19; 20; 21; 23 and 24 speak of the immortality of the Self or Atman. (Cf.XVIII.17)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who thinks it (self) to be a slayer and he who thinks it is slain, both are ignorant (of the truth); it (self) neither slays nor is slain.
+</details>
+
+<details><summary>Telang</summary>
+
+He who thinks it to be the killer and he who thinks it to be killed, both know nothing. It kills not, is not killed.
 </details>
 </details>
 

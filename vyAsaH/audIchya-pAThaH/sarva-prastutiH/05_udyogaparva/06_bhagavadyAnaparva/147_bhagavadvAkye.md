@@ -29,6 +29,11 @@ title_full = "147 युधिष्ठिरके पूछनेपर श्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Coming back to Upaplavya from Hastinapura, that chastiser of foes, Kesava, represented unto the Pandavas all that had happened, and conferring with them for a long space of time, and holding repeated consultations, Sauri went to his own quarters for rest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगम्य हास्तिनपुरादुपप्लव्यमरिंदमः ।  
@@ -76,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And dismissing all the kings, with Virata and others at their heads, the five brothers--the Pandavas--when the sun had set, said their evening prayers. And with hearts ever fixed on Krishna they began to think of him. And, at last, bringing Krishna of Dasarha's race into their midst, they began to deliberate again about what they should do.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसृज्य सर्वान् नृपतीन् विराटप्रमुखांस्तदा।  
@@ -102,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Yudhishthira said, 'O thou of eyes like lotus-petals, it behoveth thee to tell us all that thou saidst unto Dhritarashtra's son in the assembly (of the Kurus), having gone to Nagapura.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +148,11 @@ _युधिष्ठिर बोले—_ कमलनयन! आपने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vasudeva said, 'Having gone to Nagapura, I addressed Dhritarashtra's son in the assembly such words as were true, reasonable, and beneficial. That wicked minded fellow did not, however, accept them.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया नागपुरं गत्वा सभायां धृतराष्ट्रजः।  
@@ -163,6 +183,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'When Duryodhana desired to tread along the wrong path, what did the aged Kuru grandsire say, O Hrishikesa, unto that vindictive prince?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नुत्पथमापन्ने कुरुवृद्धः पितामहः ।  
@@ -190,6 +215,11 @@ _युधिष्ठिरने पूछा—_ हृषीकेश! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What also did the highly-blessed preceptor--the son of Bharadwaja, say? And what did his parents Dhritarashtra and Gandhari say?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्यो वा महाभाग भारद्वाजः किमब्रवीत्।  
@@ -210,6 +240,11 @@ _युधिष्ठिरने पूछा—_ हृषीकेश! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What did our junior father Kshattri, who is the foremost of all persons conversant with virtue, and who is always afflicted with sorrow on account of ourselves whom he regards as his sons, say unto Dhritarashtra's son? What also did all the kings who sat in that assembly say?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता यवीयानस्माकं क्षत्ता धर्मविदां वरः।  
@@ -229,6 +264,11 @@ _युधिष्ठिरने पूछा—_ हृषीकेश! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Janardana, say it all unto us, exactly as it happened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +291,11 @@ _युधिष्ठिरने पूछा—_ हृषीकेश! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast already told us all the disagreeable words that the Kuru chiefs (Bhishma and Dhritarashtra) and others in that assembly of the Kurus said unto the wicked Duryodhana who is overwhelmed with lust and covetousness, and who regardeth himself wise. Those words, however, O Kesava, have flitted away from my memory.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +324,11 @@ _युधिष्ठिरने पूछा—_ हृषीकेश! द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Govinda, I desire to hear, O lord, all those words again. Act thou in such a way that the opportunity may not pass away. Thou, O Krishna, art our refuge, thou art our lord, thou art our guide!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +367,11 @@ _युधिष्ठिरने पूछा—_ हृषीकेश! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'Hear, O king, the words that were addressed to king Suyodhana in the midst of the assembly of the Kurus, and, O king of kings, bear them in thy mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् यथा वाक्यमुक्तो राजा सुयोधनः।  
@@ -344,6 +399,11 @@ _श्रीकृष्ण बोले—_ राजेन्द्र! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After my words were ended, Dhritarashtra's son laughed aloud.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया विश्राविते वाक्ये जहास धृतराष्ट्रजः।  
@@ -363,6 +423,11 @@ _श्रीकृष्ण बोले—_ राजेन्द्र! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Highly incensed at this, Bhishma then said, 'Hear, O Duryodhana, what I say for (the preservation of) our race, and having heard it, O tiger among kings, do what is beneficial to thy own house.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +449,11 @@ _श्रीकृष्ण बोले—_ राजेन्द्र! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sire, O king, my father Santanu, was widely known in the world. I was, at first, his only son. A desire sprung up in his heart as to how he might obtain a second son, for the wise say that an only son is no son,--Let not my race be extinct may my fame be spread.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम तात पिता राजन् शान्तनुर्लोकविश्रुतः।  
@@ -403,6 +473,11 @@ _श्रीकृष्ण बोले—_ राजेन्द्र! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this was his desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +501,11 @@ _श्रीकृष्ण बोले—_ राजेन्द्र! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowing this to have been his desire, I procured Kali to become my mother, having myself made a promise highly difficult to observe, for the sake of my father as also for the sake of our race. How, in consequence of that promise I could not be king and have drawn up my vital seed, are, of course, well-known to thee. (I do not grieve for that). Observing that vow of mine, behold, I am living in happiness and joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +537,11 @@ _श्रीकृष्ण बोले—_ राजेन्द्र! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In her, O king, was born my younger brother, that mighty-armed and handsome supporter of Kuru's race, viz., Vichitravirya of virtuous soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां जज्ञे महाबाहुः श्रीमान् कुरुकुलोद्वहः।  
@@ -476,6 +561,13 @@ _श्रीकृष्ण बोले—_ राजेन्द्र! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After my father's ascension to heaven, I installed Vichitravirya as a ruler of the kingdom, that was mine, while I placed myself under him as a servant of his.
+
+O king of kings, I then brought him suitable wives, having vanquished many assembled monarchs. Thou hast heard of it often.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +589,11 @@ _श्रीकृष्ण बोले—_ राजेन्द्र! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sometime after, I was engaged in a single combat with the (great) Rama. From fear of Rama, my brother fled, the more so as his subject deserted him. During this period, he became very much attached to his wives and accordingly had an attack of phthisis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याहं सदृशान् दारान् राजेन्द्र समुपाहरम्।  
@@ -516,6 +613,11 @@ _श्रीकृष्ण बोले—_ राजेन्द्र! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon his death, there was anarchy in the kingdom and the chief of the gods poured not a drop of rain (on the realm).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +645,11 @@ _श्रीकृष्ण बोले—_ राजेन्द्र! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The subjects then, afflicted by fear of hunger, hastened to me and said, 'Thy subjects are on the point of being exterminated. Be thou our king for the sake of our good. Dispel this drought.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारेष्वप्यतिसक्तश्च यक्ष्माणं समपद्यत ।  
@@ -568,6 +675,11 @@ _श्रीकृष्ण बोले—_ राजेन्द्र! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blessed be thou, O perpetuator of Santanu's race. Thy subjects are being greatly afflicted by severe and frightful maladies. Very few of them are still alive.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -599,6 +711,11 @@ _प्रजा बोली—_ शान्तनुके कुलकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee, O son of Ganga, to save them. Dispel these tortures. O hero, cherish thy subjects righteously. When thou art alive, let not the kingdom go to destruction.' Hearing these words of theirs uttered in a weeping voice, my heart was undisturbed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -645,6 +762,11 @@ _प्रजा बोली—_ शान्तनुके कुलकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Remembering the behaviour of good, I desired to maintain my vow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजानां क्रोशतीनां वै नैवाक्षुभ्यत मे मनः।  
@@ -667,6 +789,11 @@ _भीष्म कहते हैं—_ प्रजाओंकी यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O king, the citizens, my auspicious mother Kali herself, our servants, the priests and the preceptors (of our house), and many Brahmanas of great learning, all afflicted with great woe, solicited me to occupy the throne.' And they said, 'When thou art alive, shall the kingdom, ruled by Pratipa (of old), go to ruin?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +838,11 @@ _भीष्म कहते हैं—_ प्रजाओंकी यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of magnanimous heart, be thou the king for our good.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वरेता ह्यराजा च कुलस्यार्थे पुनः पुनः।  
@@ -733,6 +865,11 @@ _भीष्म कहते हैं—_ प्रजाओंकी यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by them, I joined my hands together and, myself filled with grief and greatly afflicted, I represented to them the vow I had made from filial respect. I repeatedly informed them that for the sake of our race, I had vowed to live with vital seed drawn up and foreswearing the throne. It was especially for my mother, again, that I did so. I, therefore, begged them not to put me to the yoke. I again joined my hands and conciliated my mother, saying, 'O mother, begot by Santanu and being a member of Kuru's race, I cannot falsify my promise.' I repeatedly told her this. And, O king, I said further, It is for thee especially, O mother, that I took this vow; I am verily thy servant and slave, O mother, thou that art distinguished for parental affection.' Having begged my mother and the people thus, I then solicited the great sage Vyasa for begetting children upon the wives of my brother. Indeed, O king, both myself and my mother gratified that Rishi. At last, O king, the Rishi granted our prayers in the matter of the children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -767,6 +904,11 @@ _भीष्म कहते हैं—_ प्रजाओंकी यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he begot three sons in all, O best of Bharata's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -821,6 +963,11 @@ _भीष्म कहते हैं—_ प्रजाओंकी यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy father was born blind, and in consequence of this congenital defect of a sense, he could not become king. The high-souled and celebrated Pandu became king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा तस्य ते पुत्राः पितुर्दायाद्यहारिणः।  
@@ -840,6 +987,13 @@ _भीष्म कहते हैं—_ प्रजाओंकी यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when Pandu became king, his sons must obtain their paternal inheritance. O sire, do not quarrel, give them half the kingdom.
+
+When I am alive, what other man is competent to reign? Do not disregard my words. I only wish that there should be peace amongst you.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -861,6 +1015,11 @@ _भीष्म कहते हैं—_ प्रजाओंकी यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sire, O king, I make no distinction between thee and then (but love all of you equally). What I have said unto thee represents also the opinion of thy father, of Gandhari, and also of Vidura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न विशेषोऽस्ति मे पुत्र त्वयि तेषु च पार्थिव।  
@@ -880,6 +1039,11 @@ _भीष्म कहते हैं—_ प्रजाओंकी यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The words of those that are old should always be listened to. Do not disregard these words of mine. Do not destroy all thou hast and the earth also.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -37,6 +37,13 @@ title_full = "130 द्रोणका द्रुपदसे तिरस्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'Then, O king, the mighty son of Bharadyaja presented himself before Drupada, and addressing that monarch, said, 'Know me for thy friend.' Thus addressed by his friend, the son of Bharadwaja, with a joyous heart, the lord of the Panchalas was ill-able to bear that speech.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रुपदमासाद्य भारद्वाजः प्रतापवान्।  
@@ -88,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king, intoxicated with the pride of wealth, contracted his brows in wrath, and with reddened eyes spake these words unto Drona, 'O Brahmana, thy intelligence is scarcely of a high order, inasmuch as thou sayest unto me, all on a sudden, that thou art my friend!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सक्रोधामर्षजिह्मभ्रूः कषायीकृतलोचनः ।  
@@ -117,6 +129,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of dull apprehension, great kings can never be friends with such luckless and indigent wights as thou! It is true there had been friendship between thee and me before, for we were then both equally circumstanced.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +186,11 @@ _द्रुपदने कहा—_ ब्रह्मन्! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Time that impaireth everything in its course, impaireth friendship also. In this world, friendship never endureth for ever in any heart. Time weareth it off and anger destroyeth it too.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +248,11 @@ _द्रुपदने कहा—_ ब्रह्मन्! तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not stick, therefore, to that worn-off friendship.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मैवं जीर्णमुपास्स्व त्वं सख्यं भवत्वपाकृधि।  
@@ -266,6 +293,11 @@ _द्रुपदने कहा—_ ब्रह्मन्! तुम्�
 
 एतदेव विवृणोति । न दरिद्र इत्यादिना । पूर्वं सखा इति सखिपूर्वं जीर्णं सख्यं तत्किमिष्यते अपि तु नैवेति काक्वा योज्यम् ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सखिपूर्वं किमिष्यत इत्यत्र सख्यैर्यत्पूर्वं स्नेहादिकं तत् सखिपूर्वं पूर्वसख्यमिति यावत् । सम्बन्धादिकं किं किं‍प्रयोजनाय इष्यत इत्यर्थः । सङ्गतं सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -275,6 +307,11 @@ _द्रुपदने कहा—_ ब्रह्मन्! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Think not of it any longer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +337,11 @@ _द्रुपदने कहा—_ ब्रह्मन्! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The friendship I had with thee, O first of Brahmanas, was for a particular purpose. Friendship can never subsist between a poor man and a rich man, between a man of letters and an unlettered mind, between a hero and a coward. Why dost thou desire the continuance of our former friendship? There may be friendship or hostility between persons equally situated as to wealth or might. The indigent and the affluent can neither be friends nor quarrel with each other. One of impure birth can never be a friend to one of pure birth; one who is not a car-warrior can never be a friend to one who is so; and one who is not a king never have a king for his friend. Therefore, why dost thou desire the continuance of our former friendship?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +370,15 @@ _द्रुपदने कहा—_ ब्रह्मन्! तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed by Drupada, the mighty son of Bharadwaja became filled with wrath, and reflecting for a moment, made up his mind as to his course of action. Seeing the insolence of the Panchala king, he wished to check it effectually. Hastily leaving the Panchala capital Drona bent his steps towards the capital of the Kurus, named after the elephant.'"
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'Arrived at Hastinapura, that best of Brahmanas, the son of Bharadwaja, continued to live privately in the house of Gautama (Kripa).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदेनैवमुक्तस्तु भारद्वाजः प्रतापवान् ।  
@@ -353,6 +404,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 द्रुपदेनेति पाञ्चाल्यं गर्वितं चिन्तयित्वा तत्पराभवोपायं मनसा विनिश्चित्य प्रतिबुद्धिः प्रतीपबुद्धिः शत्रुबुद्धिस्तद्वान् सन् नागसाह्वयं जगामेति द्वयोः सम्बन्धः ॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यां कर्ता इत्यत्र यां बद्ध्वा नयामीति प्रतिज्ञाम् ।
 </details>
 </details>
 
@@ -411,6 +467,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His mighty son (Aswatthaman) at intervals of Kripa's teaching, used to give the sons of Kunti lessons in the use of arms. But as yet none knew of Aswatthaman's prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स तत्र गूढात्मा कंचित् कालमुवास ह।  
@@ -435,6 +496,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 वीटया यवाकारेण प्रादेशमात्रकाष्ठेन । यत् हस्तमात्रदण्डेन उपर्युपरि कुमाराः प्रक्षिपन्ति । लोहगुलिकयेत्यन्ये ॥१७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्रीडन्तो बीडया तत्र वीराः पर्यचरन् मुदा इत्यत्र बीडा विशेषेण क्षणे क्षणे सत्त्वेन च डलयोरभेदात् इडा इला प्राप्या यया सा बीडा कन्दुक इत्यर्थः ॥
 </details>
 </details>
 
@@ -497,6 +563,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Drona had thus lived privately for some time in the house of Kripa when one day the heroic princes, all in a company, came out of Hastinapura. And coming out of the city, they began to play with a ball and roam about in gladness of heart. And it so happened that the ball with which they had been playing fell into a well. And thereupon the princes strove their best to recover it from the well. But all the efforts the princes made to recover it proved futile. They then began to eye one another bashfully, and not knowing how to recover it, their anxiety became great. Just at this time they beheld a Brahmana near enough unto them, of darkish hue, decrepit and lean, sanctified by the performance of the Agnihotra and who had finished his daily rites of worship. And beholding that illustrious Brahmana, the princes who had despaired of success surrounded him immediately.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -575,6 +646,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drona (for that Brahmana was no other), seeing the princes unsuccessful, and conscious of his own skill, smiled a little, and addressing them said, 'Shame on your Kshatriya might, and shame also on your skill in arms! You have been born in the race of Bharata! How is it that ye cannot recover the ball (from the bottom of this well)? If ye promise me a dinner today, I will, with these blades of grass, bring up not only the ball ye have lost but this ring also that I now throw down!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो वो धिग् बलं क्षात्रं धिगेतां वः कृतास्त्राताम्।  
@@ -626,6 +702,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus saying, Drona that oppressor of foes, taking off his ring, threw it down into the dry well.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा कुमारांस्तान् द्रोणः स्वाङ्गुलिवेष्टनम्।  
@@ -651,6 +732,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Yudhishthira, the son of Kunti, addressing Drona, said, 'O Brahmana (thou askest for a trifle)! Do thou, with Kripa's permission, obtain of us that which would last thee for life!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीत् तदा द्रोणं कुन्तीपुत्रो युधिष्ठिरः।
@@ -674,6 +760,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, Drona with smiles replied unto the Bharata princes, saying, 'This handful of long grass I would invest, by my mantras, with the virtue of weapons. Behold these blades possess virtues that other weapons, have not!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -707,6 +798,11 @@ _युधिष्ठिर बोले—_ ब्रह्मन्! आप �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will, with one of these blades, pierce the ball, and then pierce that blade with another, and that another with a third, and thus shall I, by a chain, bring up the ball.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा मुष्टिरिषीकाणां मयास्त्रेणाभिमन्त्रिता ॥ २७ ॥
@@ -732,6 +828,11 @@ _द्रोण बोले—_ ये मुट्ठीभर सींक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then Drona did exactly what he had said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -780,6 +881,11 @@ _द्रोण बोले—_ ये मुट्ठीभर सींक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the princes were all amazed and their eyes expanded with delight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -831,6 +937,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And regarding what they had witnessed to be very extraordinary, they said, O learned Brahmana, do thou bring up the ring also without loss of time.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुद्रिकामपि विप्रर्षे शीघ्रमेतां समुद्धर।
@@ -857,6 +968,13 @@ _कुमारोंने कहा—_ ब्रह्मर्षे! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then the illustrious Drona, taking a bow with an arrow, pierced the ring with that arrow and brought it up at once. And taking the ring thus brought up from the well still pierced with his arrow, he coolly gave it to the astonished princes. Then the latter, seeing the ring thus recovered, said, 'We bow to thee, O Brahmana! None else owneth such skill. We long to know who thou art and whose son. What also can we do for thee?'
+
+"Thus addressed, Drona replied unto the princes, saying, 'Do ye repair unto Bhishma and describe to him my likeness and skill. The mighty one will recognize me.' The princes then saying, 'So be it,' repaired unto Bhishma and telling him of the purport of that Brahmana's speech, related everything about his (extraordinary) feat. Hearing everything from the princes, Bhishma at once understood that the Brahmana was none else than Drona, and thinking that he would make the best preceptor for the princes, went in person unto him and welcoming him respectfully, brought him over to the place. Then Bhishma, that foremost of all wielders of arms, adroitly asked him the cause of his arrival at Hastinapura. Asked by him, Drona represented everything as it had happened, saying, 'O sir, in times past I went to the great Rishi Agnivesa for obtaining from him his weapons, desirous also of learning the science of arms. Devoted to the service of my preceptor, I lived with him for many years in the humble guise of a Brahmacharin, with matted locks on my head. At that time, actuated by the same motives, the prince of Panchala, the mighty Yajnasena, also lived in the same asylum. He became my friend, always seeking my welfare. I liked him much. Indeed, we lived together for many, many years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -929,6 +1047,11 @@ _कुमार बोले—_ ब्रह्मन्! हम आपको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of Kuru's race, from our earliest years we had studied together and, indeed, he was my friend from boyhood, always speaking and doing what was agreeable to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततो द्रोणः प्रत्युवाच कुमारकान्।
@@ -952,6 +1075,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For gratifying me, O Bhishma, he used to tell me, 'O Drona, I am the favourite child of my illustrious father. When the king installeth me as monarch of the Panchalas, the kingdom shall be thine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1024,6 +1152,11 @@ _वैशम्पायनजी कहते हैं—_ ‘बहुत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O friend, this, indeed, is my solemn promise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युक्तरूपः स हि गुरुरित्येवमनुचिन्त्य च।  
@@ -1083,6 +1216,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My dominion, wealth and happiness, shall all be dependent on thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचारी विनीतात्मा जटिलो बहुलाः समाः।  
@@ -1129,6 +1267,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At last the time came for his departure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मे तत्र सखा चासीदुपकारी प्रियश्च मे।  
@@ -1173,6 +1316,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having finished his studies, he bent his steps towards his country. I offered him my regards at the time, and, indeed, I remembered his words ever afterwards.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1228,6 +1376,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Some time after, in obedience to the injunctions of my father and tempted also by the desire of offspring, I married Kripi of short hair, who gifted with great intelligence, had observed many rigid vows, and was ever engaged in the Agnihotra and other sacrifices and rigid austerities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्च वाक्यमहं नित्यं मनसा धारयंस्तदा।  
@@ -1250,6 +1403,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gautami, in time, gave birth to a son named Aswatthaman of great prowess and equal in splendour unto the Sun himself. Indeed, I was pleased on having obtained Aswatthaman as much as my father had been on obtaining me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलभद् गौतमी पुत्रमश्वत्थामानमौरसम् ।  
@@ -1270,6 +1428,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And it so happened that one day the child Aswatthaman observing some rich men's sons drink milk, began to cry.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1298,6 +1461,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this I was so beside myself that I lost all knowledge of the point of the compass. Instead of asking him who had only a few kine (so that if he gave me one, he would no longer be able to perform his sacrifices and thus sustain a loss of virtue), I was desirous of obtaining a cow from one who had many, and for that I wandered from country to country. But my wanderings proved unsuccessful, for I failed to obtain a milch cow. After I had come back unsuccessful, some of my son's playmates gave him water mixed with powdered rice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1332,6 +1500,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drinking this, the poor boy, was deceived into the belief that he had taken milk, and began to dance in joy, saying, 'O, I have taken milk. I have taken milk!' Beholding him dance with joy amid these playmates smiling at his simplicity, I was exceedingly touched. Hearing also the derisive speeches of busy-bodies who said, 'Fie upon the indigent Drona, who strives not to earn wealth, whose son drinking water mixed with powdered rice mistaketh it for milk and danceth with joy, saying, 'I have taken milk,--I have taken milk!'--I was quite beside myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पिष्टोदकेनैनं लोभयन्ति कुमारकाः।  
@@ -1359,6 +1532,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reproaching myself much, I at last resolved that even if I should have to live cast off and censured by Brahmanas, I would not yet, from desire of wealth, be anybody's servant, which is ever hateful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1389,6 +1567,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus resolved, O Bhishma, I went, for former friendship, unto the king of the Somakas, taking with me my dear child and wife.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति मत्वा प्रियं पुत्रं भीष्मादाय ततो ह्यहम्।  
@@ -1414,6 +1597,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing that he had been installed in the sovereignty (of the Somakas), I regarded myself as blessed beyond compare. Joyfully I went unto that dear friend of mine seated on the throne, remembering my former friendship with him and also his own words to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषिक्तं तु श्रुत्वैव कृतार्थोऽस्मीति चिन्तयन्।  
@@ -1435,6 +1623,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O illustrious one, approaching Drupada, I said, 'O tiger among men, know me for thy friend!'--Saying this, I approached him confidently as a friend should. But Drupada, laughing in derision cast me off as if I were a vulgar fellow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1461,6 +1654,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 
 तत्तस्य वचनं मम राज्यं त्वद्भोग्यं भविष्यतीति ॥६२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सखिपूर्वमहं प्रभो इत्यत्र पूर्वं सखा सखिपूर्वः तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1485,6 +1683,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 निराकारं निरस्तोत्तमरूपं हीनजनमिव । अकृतेत्यादि प्राग्व्याख्यातम् ॥६४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स मां निराकारम् इत्यत्र निराकुर्वद्वचनं निराकारं, आकारपुष्टिरहितं मामिति वा ।
 </details>
 </details>
 
@@ -1521,6 +1724,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Addressing me he said, 'Thy intelligence scarcely seemeth to be of a high order inasmuch as approaching me suddenly, thou sayest thou art my friend!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1562,6 +1770,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Time that impaireth everything, impaireth friendship also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालो वैनं विहरति क्रोधो वैनं हरत्युत।  
@@ -1593,6 +1806,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My former friendship with thee was for a particular purpose.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1657,6 +1875,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One of impure birth can never be a friend of one who is of pure birth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां प्रतिज्ञां प्रतिज्ञाय यां कर्तास्म्यचिरादिव।  
@@ -1678,6 +1901,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One who is not a car-warrior can never be a friend of one who is such. Friendship can only subsist between persons that are of equal rank, but not between those that are unequally situated. Friendship never subsisteth for ever in my heart. Time impaireth friendships, as also anger destroyeth them. Do thou not stick, therefore, to that worn-off friendship between us. Think not of it any longer. The friendship I had with thee, O best of Brahmanas, was for a special purpose. There cannot be friendship between a poor man and a rich man, between an unlettered hind and a man of letters, between a coward and a hero. Why dost thou, therefore, desire, the revival of our former friendship? O thou of simple understanding, great kings can never have friendship with such indigent and luckless wight as thou? One who is not a king can never have a king for his friend. I do not remember ever having promised thee my kingdom. But, O Brahmana, I can now give thee food and shelter for one night.'--Thus addressed by him, I left his presence quickly with my wife, vowing to do that which I will certainly do soon enough. Thus insulted by Drupada, O Bhishma, I have been filled with wrath, I have come to the Kurus, desirous of obtaining intelligent and docile pupils. I come to Hastinapura to gratify thy wishes. O, tell me what I am to do.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यागच्छं कुरून् भीष्म शिष्यैरर्थी गुणान्वितैः।  
@@ -1695,6 +1923,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 अभ्यागच्छं कुरून्भीष्म शिष्यैरर्थी गुणान्वितैः।  
 ततोऽहं भवतः कामं संवर्धयितुमागतः॥७५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अभ्यागच्छं कुरून् भीष्म शिष्यैरर्थी गुणान्वितैः इत्यत्र गुणान्वितैः शिष्यैः अर्थी अर्थवान् प्रयोजनवानित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1708,6 +1941,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed by the son of Bharadwaja, Bhishma said unto him, 'String thy bow, O Brahmana, and make the Kuru princes accomplished in arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1740,6 +1978,11 @@ _वैशम्पायनजी कहते हैं—_ द्रोणा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Worshipped by the Kurus, enjoy with a glad heart to thy fill every comfort in their abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपज्यं क्रियतां चापं साध्वस्त्रं प्रतिपादय।  
@@ -1764,6 +2007,11 @@ _भीष्मजी बोले—_ विप्रवर! अब आप अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art the absolute lord, O Brahmana, of what ever wealth the Kurus have and of their sovereignty and kingdom! The Kurus are thine (from this day). Think that as already accomplished which may be in thy heart. Thou art, O Brahmana, obtained by us as the fruit of our great good luck. Indeed, the favour thou hast conferred upon me by thy arrival is great.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

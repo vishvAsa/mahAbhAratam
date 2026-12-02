@@ -300,6 +300,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Janardana, the chastiser of foes, after his meeting with Vidura, went then in the afternoon to his paternal aunt, Pritha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृपश्च सोमदत्तश्च महाराजश्च बाह्लिकः।  
@@ -425,6 +430,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding Krishna whose countenance beamed with the effulgence of the radiant sun arrived at her abode, she encircled his neck with her arms and began to pour forth her lamentations remembering her sons. And at the sight, after a long time, of Govinda of Vrishni's race, the companion of those mighty children of hers, the tears of Pritha flowed fast. And after Krishna, that foremost of warriors, had taken his seat having first received the rites of hospitality, Pritha, with a woe-begone face and voice choked with tears addressed him, saying.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतातिथ्यस्तु गोविन्दः सर्वान् परिहसन्‌ कुरून्।  
@@ -475,6 +485,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They, who, from their earliest years have always waited with reverence on their superiors; they, who, in friendship are attached to one another; they, who, deprived deceitfully of their kingdom had gone to seclusion, however worthy of living in the midst of friends and attendants,--they, who have subjugated both wrath and joy, are devoted to Brahman's, and truthful in speech,--those children of mine, who, abandoning kingdom and enjoyments and leaving my miserable self behind, had gone to the woods, plucking the very roots of my heart,--those illustrious sons of Pandu, O Kesava, who have suffered woe however undeserving of it,--how, alas, did they live in the deep forest abounding with lions and tigers and elephants?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैः समेत्य यथान्यायं कुरुभिः कुरुसंसदि।  
@@ -514,6 +529,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Deprived in their infancy of their father, they were all tenderly brought up by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +576,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How, also, did they live in the mighty forest, without seeing both their parents?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

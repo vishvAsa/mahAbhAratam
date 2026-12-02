@@ -29,6 +29,11 @@ title_full = "188 चारों युगोंकी वर्ष-संख�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then the virtuous king Yudhishthira in all humility again enquired of the illustrious Markandeya, saying, 'O great Muni, thou hast seen many thousands of ages pass away. In this world there is none so longlived as thou!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पुनरेवाथ मार्कण्डेयं यशस्विनम्।  
@@ -64,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘महामुने! आपने हजार-हजार युगोंके अन्तमें होनेवाले अनेक महाप्रलयके दृश्य देखे हैं। इस संसारमें आपके समान बड़ी आयुवाला दूसरा कोई पुरुष नहीं दिखायी देता॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नैकं युगसहस्रान्ताः इत्यत्र एकं न भवति यथा नैकं बहव इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of those that have attained the knowledge of Supreme Spirit, there is none equal to thee in years except the great-minded Brahma living in the most exalted place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -93,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou, O Brahmana, worshippest Brahma at the time of the great dissolution of the universe, when this world is without sky and without the gods and Danavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +140,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when that cataclysm ceaseth and the Grandsire awaketh, thou alone, O regenerate Rishi, beholdest Brahma duly re-create the four orders of beings after having filled the cardinal points with air and consigned the waters to their proper place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +176,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou, O great Brahmana, hast worshipped in his presence the great Lord and Grandsire of all creatures with soul rapt in meditation and entirely swallowed up in Him!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +285,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Brahmana, thou hast many a time witnessed with thy eyes, the primeval acts of creation, and, plunged in severe ascetic austerities, thou hast also surpassed the Prajapatis themselves! Thou art esteemed as one who is nearest to Narayana, in the next world. Many a time in days of yore hast thou beheld the Supreme Creator of the universe with eyes of spiritual abstraction and renunciation, having first opened thy pure and lotus-like heart--the only place where the multiform Vishnu of universal knowledge may be seen! It is for this, O learned Rishi, by the grace of God neither all-destroying Death, nor dotage that causeth the decay of the body, hath any power over thee! When neither the sun, nor the moon, nor fire, nor earth, nor air, nor sky remains, when all the world being destroyed looketh like one vast ocean, when the Gods and Asuras and the great Uragas are annihilated, and when the great-minded Brahma, the Lord of all creatures, taking his seat on a lotus flower, sleepeth there, then thou alone remainest to worship him!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा नैवं रविर्नाग्निर्न वायुर्न च चन्द्रमाः।  
@@ -323,6 +358,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O best of Brahman as thou hast seen all this that occurred before, with thy own eyes. And thou alone hast witnessed many things by the senses, and never in all the worlds hath there been any thing unknown to thee! Therefore do I long to hear any discourse explaining the causes of things!"
+
+"Markandeya replied, 'Indeed, I shall explain all, after having bowed down to that Self-existent, Primordial Being, who is eternal and undeteriorating and inconceivable, and who is at once vested with and divested of attributes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुभूतं हि बहुशस्त्वयैकेन द्विजोत्तम।  
@@ -332,6 +374,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 विप्रवर! केवल आपने ही अनेक कल्पोंकी श्रेष्ठ रचनाका बहुत बार अनुभव किया है। सम्पूर्ण लोकोंमें कभी कोई ऐसी वस्तु नहीं है, जो आपको ज्ञात न हो’॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्मवैतंसिका जना इत्यत्र ३ऽवैतंसिक: कौटिकश्चऽ इति वचनात् वैतंसिका: कुटिला: ।
 </details>
 </details>
 
@@ -351,6 +398,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O tiger among men, this Janardana attired in yellow robes is the grand Mover and Creator of all, the Soul and Framer of all things, and the lord of all!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +438,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 विकर्ता विविधरूपत्वकर्ता । महत् ब्रह्म ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अन्त्या मध्या भविष्यन्ति इत्यत्र अन्त्या: मध्यस्य उभयभागे विद्यमाना उत्तमाधमाश्च एकवारं मध्या एव भवन्ति । अन्तत: मध्या: मध्यवदाचरमाणास्ते सर्वेऽपि अन्त्या: नीचा भविष्यन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -411,6 +468,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 विश्वं विश्वात्मकमप्यव्ययमपरिणामि । अत एवाक्षयमविनाशि । एष पीतवासाः। कर्तैव न तु क्रियते । एतेन कृष्णमूर्तेर्व्यवहारापेक्षया नित्यत्वमनादित्वं च दर्शितम् । तच्च व्युत्पादितमादिसभापर्वटीकयोः । पौरुषे कारणं चायमेव । तस्मात् प्रार्थनीय इतिः भावः ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धान्यानां कोरदूषका इत्यत्र ४ऽकोरदूषस्तु कोद्रवऽ इत्यभिधानात् । कोरदूषका: कोद्रवाख्यधान्यानि । ऽहारकऽ इत्यपभ्रंशभाषा । भार्यैव मित्रं येषां ते भार्यामित्रा: ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -421,6 +483,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is also called the Great, the Incomprehensible, the Wonderful and the Immaculate. He is without beginning and without end, pervades all the world, is Unchangeable and Undeteriorating. He is the Creator of all, but is himself uncreate and is the Cause of all power. His knowledge is greater than that of all the gods together. O best of kings and pre-eminent of men, after the dissolution of the universe, all this wonderful creation again comes into life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +521,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Four thousand years have been said to constitute the Krita Yuga. Its dawn also, as well as its eve, hath been said to comprise four hundred years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चत्वार्याहुः सहस्राणि वर्षाणां तत् कृतं युगम् ॥ २२ ॥  
@@ -485,6 +557,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Treta-Yuga is said to comprise three thousand years, and its dawn, as well as its eve, is said to comprise three hundred years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रीणि वर्षसहस्राणि त्रेतायुगमिहोच्यते ॥ २३ ॥  
@@ -506,6 +583,12 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 तावच्छती चतुःशती। सन्ध्या - पूर्वस्मिन् युगे उत्तरयुगधर्माणामुपसर्जनतया सङ्क्रमः । सन्ध्यांशस्तूत्तरस्मिन् पूर्वयुगधर्माणाम्। तथाविध उत्तरप्रकारस्त्रिशतीमितोऽयमेव पूर्वयुगापेक्षया सन्ध्यांश उत्तरयुगापेक्षया सन्ध्येति चोच्यते । तथा च कृतत्रेतयोः सन्ध्यासन्धांशौ सप्तशती । त्रेताद्वापरयोः पञ्चशती । द्वापारकल्योस्त्रिशती । कलिकृतयोस्तु पञ्चशतीति विज्ञेयम् । एवं च कृतस्यादौ चतुःशती कल्यपेक्षया सन्ध्यांशोऽपि कृतापेक्षया सन्ध्या। एवं सर्वत्र । तेन सन्ध्यासन्ध्यांशयोस्तुल्यं प्रमाणं भवति ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्य तावच्छती सन्ध्या सन्ध्यांशश्च ततः परम् इत्यत्र तावच्छती चतुःशती सन्ध्या सन्ध्याया मध्यमभागः । ततः सन्ध्यातः परम् उपरि पूर्व च सन्ध्यांशोऽपि तावच्छती पूर्वं द्विशती पश्चात् द्विशती इत्यर्थः ।  
+त्रीणि वर्षसहस्राणि इत्यत्र तावच्छती त्रिशती सन्ध्यांशः, पूर्वं सार्धशतं पश्चात्सार्धशतमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -515,6 +598,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Yuga that comes next is called Dwapara, and it hath been computed to consist of two thousand years. Its dawn, as well as its eve, is said to comprise two hundred years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +620,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 तस्य तावच्छती सन्ध्या सन्ध्यांशश्च ततः परम्।  
 तथा वर्षसहस्त्रे द्वे द्वापरं परिमाणतः॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्यापि द्विशती इत्यत्र पूर्वमेकशतं पश्चादेकशतं सन्ध्यांश इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -542,6 +635,13 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The next Yuga, called Kali, is said to comprise one thousand years and its dawn, as well as eve, is said to comprise one hundred years.
+
+Know, O king, that the duration of the dawn is the same as that of the eve of a Yuga. And after the Kali Yuga is over, the Krita Yuga comes again. A cycle of the Yugas thus comprised a period of twelve thousand years. A full thousand of such cycles would constitute a day of Brahma. O tiger among men, when all this universe is withdrawn and ensconced within its home--the Creator himself--that disappearance of all things is called by the learned to be Universal Destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +661,13 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 सहस्त्रमेकं वर्षाणां ततः कलियुगं स्मृतम्॥२५॥  
 तस्य वर्षशतं सन्धिः सन्ध्यांशश्च ततः परम्।  
 सन्धिसन्ध्यांशयोस्तुल्यं प्रमाणमुपधारय॥२६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्य वर्षशतम् इत्यत्र पूर्वं पञ्चाशत् पश्चात्पञ्चाशत् सन्ध्यांश इत्यर्थः ।
+
+एतत्सहस्रम् इत्यत्र एतत्सहस्रम् एतेषां चतुर्युगाणां सहस्रम् अहः दिवा ।
 </details>
 </details>
 
@@ -587,6 +694,13 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 क्षीणे कलियुगे चैव प्रवर्त्तति कृतं युगम्।  
 एषा द्वादशसाहस्त्री युगाख्या परिकीर्त्तिता॥२७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+निरुद्वेगो बृहद्वादी इत्यत्र उद्वेगो भयं तद्रहितो निरुद्वेगः । बृहत् स्वशौर्यं वदतीति बृहद्वादी ।
+
+सहस्रान्ते कलियुगवर्षसहस्रान्ते ।
 </details>
 </details>
 
@@ -628,6 +742,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull of the Bharata race, towards the end of the last mentioned period of one thousand years, i.e., when the period wanted to complete a cycle is short, men generally become addicted to falsehood in speech. O son of Pritha, then sacrifices and gifts and vows, instead of being performed by principals are suffered to be performed by representatives!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पावशिष्टे तु तदा चुगान्ते भरतर्षभ ॥ २९ ॥  
@@ -653,6 +772,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 कलेर्दोषान् वर्णयति प्रहाणाय यन्त्रासेन मोक्षमार्गे प्रीतिजननाय च सहस्त्रान्त इति । सहस्रस्य चतुर्धाकृतस्यान्तेऽन्तिमपादे ॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यज्ञप्रतिनिधिः इत्यत्र यज्ञप्रतिनिधिः अयज्ञः । एवमुत्तरत्रापि ज्ञातव्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -662,6 +786,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Brahmanas then perform acts that are reserved for the Sudras, and the Sudras betake themselves to the acquisition of wealth. Then Kshatriyas also betake themselves to the practice of religious acts. In the Kali age, the Brahmanas also abstain from sacrifices and the study of the Vedas, are divested of their staff and deer-skin, and in respect of food become omnivorous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +808,13 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 व्रतप्रतिनिधिश्चैव तस्मिन् काले प्रवर्त्तते।  
 ब्राह्मणाः शूद्रकर्माणस्तथा शूद्रा धनार्जकाः॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्कथादानसन्तुष्टा इत्यत्र तेषां कामक्रोधादीनां कथया अदानेन च सन्तुष्टाः ।
+
+सङ्घातयन्त इत्यत्र सङ्घातं समुदायं सम्पादयन्तः सङ्घातयन्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -689,6 +825,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O son, the Brahmanas in that age also abstain from prayers and meditation while the Sudras betake themselves to these! The course of the world looketh contrary, and indeed, these are the signs that foreshadow the Universal Destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +860,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O lord of men, numerous Mleccha kings then rule over the earth! And those sinful monarchs, addicted to false speech, govern their subjects on principles that are false.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपरीते तदा लोके पूर्वरूपं क्षयस्य तत्।  
@@ -740,6 +886,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Andhhas, the Sakas, the Pulindas, the Yavanas, the Kamvojas, the Valhikas and the Abhiras, then become, O best of men, possessed of bravery and the sovereignty of the earth. This, O tiger among men, becometh the state of the world during the eve, O Bharata, of the Kali age! Not a single Brahmana then adhereth to the duties of his order.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +927,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Kshatriyas and the Vaisyas also, O monarch, follow practices contrary to those that are proper for their own orders.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियाश्चापि वैश्याश्च विकर्मस्था नराधिप।  
@@ -798,6 +954,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And men become short-lived, weak in strength, energy, and prowess; and endued with small might and diminutive bodies, they become scarcely truthful in speech. And the human population dwindles away over large tracts of country, and the regions of the earth, North and South, and East and West, become crowded with animals and beasts of prey. And during this period, they also that utter Brahma, do so in vain. The Sudras address Brahmanas, saying, Bho, while the Brahmanas address Sudras, saying Respected Sir.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पसाराल्पदेहाश्च तथा सत्याल्पभाषिणः ।  
@@ -817,6 +978,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 वृथा अनुभवाभावात् ॥३९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हस्ताद्धस्तं परिमुषेत् इयत्र स्वहस्ताच्चौर्यं कृत्वा परहस्तं प्रापयित्वा परिमुषेत् परितो मुष्णीयात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -826,6 +992,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O tiger among men, at the end of the Yuga, animals increase enormously.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -843,6 +1014,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 युगान्तमनुजव्याघ्र भवन्ति बहुजन्तवः।  
 न तथा घ्राणयुक्ताश्च सर्वगन्धा विशाम्पते॥४०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न यथा गन्धयुक्ता इत्यत्र सर्वगन्धाः कस्तूरीकर्पूरादिगन्धाः तथा द्वापरादियुगेष्विव न ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -855,6 +1031,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, odours and perfumes do not then become so agreeable to our sense of scent, and, O tiger among men, the very tastes of things do not then so well accord with our organs of taste as at other periods!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -878,6 +1059,12 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 अट्टशूला इति । 'अट्टमन्नं शिवो वेदो ब्राह्मणाश्च चतुष्पथाः । केशो भगं समाख्यातं शूलन्त्तद्विक्रयं विदुः' इति पूर्वेषां व्याख्यासङ्क्षेपः । अट्टमन्नं तदेव शूलं दुःखदं येषां ते क्षुद्व्याधिग्रस्ता इत्यर्थः । शिवाः सर्वपुरुषप्रार्थनीयतया कल्याणवत्यः । शूलाः पण्यस्त्रियो येषु ते शिवशूलाः । विटवाराङ्गनापूर्णाश्चतुष्पथा इत्यर्थः । स्त्रियः पाणिग्रहणवत्योऽपि केशोपलक्षितं सौभाग्यं लज्जामूलं शीलं शूलमिव दुःखदं त्याज्यं च यासां ताः केशशूलाः । भर्तृद्वेषिण्यस्त्यक्तलज्जाश्च इत्यर्थः । ' अट्टं भक्ते च शुष्के च शूलं स्याद्रोग आयुधे । योगे शूला तु पण्यस्त्री शिवं क्षेमे जले सुखे । चतुष्पथश्चतुर्मार्गे सङ्गमे ब्राह्मणेऽपि च । केशः स्यात् पुंसि वरुणे ह्रीवेरे कुन्तलेऽपि च' इति मेदिनी । ह्रीवेरं लज्जामूलं शीलमित्यर्थः । वेरशब्दः कर्णाटेषु मूले प्रसिद्धः ॥४२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अट्टशूला जनपदा इत्यत्र ‘अट्टमन्नमिति प्रोक्तं शूलो विक्रयणां स्मृतम् । केशो भग इति प्रोक्तो ब्राह्मणास्तु चतुष्पथा’ इति वचनात् अट्टस्य अन्नस्य शूलं विक्रयणं येषां ते अट्टशूलाः, चतुष्पथाः ब्राह्मणाः शिवस्य वेदस्य शूलं विक्रयणं येषां ते शिवशूलाः, द्रव्यकट्टलिकां कृत्वा वेदोपदेष्टार इत्यर्थः । स्त्रियः केशस्य भगस्य शूलं विक्रयणं यासां ताः केशशूलाः, पणे दत्ते तद्भोगार्य स्वभगदात्र्य इत्यर्थः ।  
+एकहार्यं जगत् इत्यत्र एकम् एकप्रकारं हार्यम् आहार्यम् अन्नादिकं यस्य तत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -889,6 +1076,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, women then become mothers of numerous progeny, endued with low statures, and destitute of good behaviour and good manners.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -912,6 +1104,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they also make their very mouths serve the purposes of the organ of procreation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोभमोहपरीताश्च मिथ्याधर्मध्वजावृताः ।  
@@ -927,6 +1124,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 मिथ्याधर्मः कपटधर्मः स एव ध्वज इव ख्यात्यर्थं ज्ञाप्यो येषां ते तथा । चञ्चूर्यन्ते पीड्यन्ते । दिशः दिक्थाः जनाः ॥४५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चञ्चूर्यन्ते द्विजा इत्यत्र इतस्ततो गर्हितं अतिशयेन चरन्ति चञ्चूर्यन्ते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -937,6 +1139,13 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And famine ravages the habitations of men, and the highways are infested by women of ill fame, while females in general, O king, become at such periods hostile to their lords and destitute of modesty! And, O king, the very kine at such periods yield little milk, while the trees, sat over with swarms of crows, do not produce many flowers and fruits. And, O lord of the earth, regenerate classes, tainted with the sin of slaying Brahmanas, accept gifts from monarchs that are addicted to falsehood in speech. And filled with covetousness and ignorance, and bearing on their persons the outward symbols of religion, they set out on eleemosynary rounds, afflicting the people of the Earth. And people leading domestic lives, afraid of the burden of taxes, become deceivers, while Brahmanas, falsely assuming the garb of ascetics, earn wealth by trade, with nails and hair unpared and uncut. And, O tiger among men, many of the twice-born classes become, from avarice of wealth, religious mendicants of the Brahmacharin order.
+
+And, O monarch, men at such periods behave contrary to the modes of life to which they betake themselves, and addicted to intoxicating drinks and capable of violating the beds of their preceptors, their desires are all of this world, pursuing matters ministering to the flesh and the blood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -954,6 +1163,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 करभारभयाद्भीता गृहस्थाः परिमोषकाः।  
 मुनिच्छद्माकृतिच्छन्ना वाणिज्यमुपजीवनः॥४६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+करहारभयात् इत्यत्र पुंसः पुमांसः करहारस्य कररूपद्रव्यापहारस्य भयात् गृहस्थाः जानपदप्रच्छन्नाः परिमो(क्ष)षकाः करस्य परिमो(क्ष)षकाः ।
 </details>
 </details>
 
@@ -990,6 +1204,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 पानपा मद्यपाः ॥४८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इहलौकिकम् इत्यत्र इहलौकिकम् एतल्लोकसम्बन्धि, ऐहिकमात्रफलरूपमित्यर्थः । मांसशोणितवर्धनं यथेष्टान्नपानादिना स्वशरीरमांसशोणितवर्धनम् ईहन्ते कुर्वन्तीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -999,6 +1218,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And O tiger among men, at such period the asylums of ascetics become full of sinful and audacious wretches ever applauding lives of dependence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1019,6 +1243,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the illustrious chastiser of Paka never showers rain according to the seasons and the seeds also that are scattered on earth, do not, O Bharata, all sprout forth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1091,6 +1320,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And men, unholy in deed and thought, take pleasure in envy and malice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयिष्ठं कूटमानैश्च पण्यं विक्रीणते जनाः।  
@@ -1107,6 +1341,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 भूयिष्ठं कूटमानैश्च पण्यं विक्रीडते जनः।  
 वणिजश्च नरव्याघ्र बहुमाया भवन्त्युत॥५३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भूयिष्ठं कूटमानैः इत्यत्र कूटमानैः कपटप्रस्थादिप्रमाणैः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1116,6 +1355,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O sinless one, the earth then becometh full of sin and immorality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1162,6 +1406,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O lord of the earth, he that becometh virtuous at such periods doth not live long. Indeed, the earth becometh reft of virtue in every shape.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नगराणां विहारेषु विधर्माणो युगक्षये।  
@@ -1188,6 +1437,13 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O tiger among men, the merchants and traders then full of guile, sell large quantities of articles with false weights and measures. And they that are virtuous do not prosper; while they that are sinful proper exceedingly. And virtue loseth her strength while sin becometh all powerful. And men that are devoted to virtue become poor and short-lived; while they that are sinful become long-lived and win prosperity. And in such times, people behave sinfully even in places of public amusements in cities and towns. And men always seek the accomplishment of their ends by means that are sinful.
+
+And having earned fortunes that are really small they become intoxicated with the pride of wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1241,6 +1497,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O monarch, many men at such periods strive to rob the wealth that hath from trust been deposited with them in secrecy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तवर्षाष्टवर्षाश्च स्त्रियो गर्भधरा नृप।  
@@ -1285,6 +1546,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And wedded to sinful practices, they shamelessly declare--there is nothing in deposit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1331,6 +1597,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beasts of prey and other animals and fowl may be seen to lie down in places of public amusement in cities and towns, as well as in sacred edifices. And, O king girls of seven or eight years of age do then conceive, while boys of ten or twelve years beget offspring.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीरपत्न्यस्तथा नार्यः संश्रयन्ति नरान् नृप।  
@@ -1350,6 +1621,13 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+An in their sixteenth year, men are overtaken with decrepitude and decay and the period of life itself is soon outrun. And O king, when men become so short-lived, more youths act like the aged; while all that is observable in youth may be noticed in the old. And women given to impropriety of conduct and marked by evil manners, deceive even the best of husbands and forget themselves with menials and slaves and even with animals. And O king, even women that are wives of heroes seek the companionship of other men and forget themselves with these during the life-time of their husbands.
+
+"O king, towards the end of those thousands of years constituting the four Yugas and when the lives of men become so short, a drought occurs extending for many years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1397,6 +1675,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then, O lord of the earth, men and creatures endued with small strength and vitality, becoming hungry die by thousands. And then, O lord of men, seven blazing Suns, appearing in the firmament, drink up all the waters of the Earth that are in rivers or seas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दिनकरैर्दीप्तैः सप्तभिर्मनुजाधिप ।  
@@ -1422,6 +1705,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, then also everything of the nature of wood and grass that is wet to dry, is consumed and reduced to ashes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च काष्ठं तृणं चापि शुष्कं चार्द्रं च भारत।  
@@ -1441,6 +1729,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then, O Bharata, the fire called Samvartaka impelled by the winds appeareth on the earth that hath already been dried to cinders by the seven Suns.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1467,6 +1760,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then that fire, penetrating through the Earth and making its appearance, in the nether regions also, begetteth great terror in the hearts of the gods, the Danavas and the Yakshas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पृथिवीं भित्त्वा प्रविश्य च रसातलम्।  
@@ -1482,6 +1780,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 ततः स वह्निः ॥७०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जालूकचिह्ना पृथिवी इत्यत्र वनजलूकानां समूहो जालूकं तस्य चिह्नं यस्याः सा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1491,6 +1794,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O lord of the earth, consuming the nether regions as also everything upon this Earth that fire destroyeth all things in a moment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1512,6 +1820,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that fire called Samvartaka aided by that inauspicious wind, consumeth this world extending for hundreds and thousands of yojanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो योजनविंशानां सहस्राणि शतानि च।  
@@ -1522,6 +1835,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 इसके बाद वह अमंगलकारी प्रचण्ड वायु और वह संवर्तक अग्नि बाईस हजार योजन तकके लोगोंको भस्म कर डालती है॥७२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततो योजनविंशानां सहस्राणि शतानि च इत्यत्र योजनविंशानां सहस्राणि द्विदशसहस्राणीत्यर्थः । योजनविंशानां शतानि द्वे सहस्रे । मिलित्वा द्वाविंशतिसहस्रयोजनपर्यन्तं ऊर्ध्वं ज्वालाभिर्निर्दहति । ततः तदुपर्यपि वायुवेगादिना सर्गपर्यन्तं दीप्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1531,6 +1849,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that lord of all things, that fire, blazing forth in effulgence consumeth this universe with gods and Asuras and Gandharvas and Yakshas and Snakes and Rakshasas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1551,6 +1874,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there rise in the sky deep masses of clouds, looking like herds of elephants and decked with wreaths of lightning that are wonderful to behold. And some of those clouds are of the hue of the blue lotus; and some are of the hue of the water-lily; and some resemble in tint the filaments of the lotus and some are purple and some are yellow as turmeric and some of the hue of the crows' egg. And some are bright as the petals of the lotus and some red as vermillion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1578,6 +1906,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some resemble palatial cities in shape and some herds of elephants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1641,6 +1974,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 वे सभी बादल विद्युन्मालाओंसे अलंकृत होकर घिर आते हैं। महाराज! भयंकर गर्जना करनेके कारण उनका स्वरूप बड़ा भयानक जान पड़ता है। धीरे-धीरे वे सभी जलधर समूचे आकाशमण्डलको ढक लेते हैं॥७८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कबन्धान्तर्हित इत्यत्र कं जलं बध्नातीति कबन्धो मेघः तेन अन्तर्हितः आच्छादितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1671,6 +2009,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And some are of the form of lizards and some of crocodiles and sharks. And, O king, the clouds that gather in the sky on the occasion are terrible to behold and wreathed with lightnings, roar frightfully. And those vapoury masses, charged with rain, soon cover the entire welkin. And, O king, those masses of vapour then flood with water the whole earth with her mountains and forests and mines. And, O bull among men, urged by the Supreme Lord those clouds roaring frightfully, soon flood over the entire surface of the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते जलदा घोरा राविणः पुरुषर्षभ।  
@@ -1696,6 +2039,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And pouring in a great quantity of water and filling the whole earth, they quench that terrible inauspicious fire (of which I have already spoken to thee).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्षमाणा महत् तोयं पूरयन्तो वसुंधराम्।  
@@ -1716,6 +2064,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And urged by the illustrious Lord those clouds filling the earth with their downpour shower incessantly for twelve years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्वादशवर्षाणि पयोदास्त उपप्लवे।  
@@ -1735,6 +2088,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then, O Bharata, the Ocean oversteps his continents, the mountains sunder in fragments, and the Earth sinks under the increasing flood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1761,6 +2119,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then moved on a sudden by the impetus of the wind, those clouds wander along the entire expanse of the firmament and disappear from the view.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतः सहसा भ्रान्तास्ते पयोदा नभस्तलम्।  
@@ -1780,6 +2143,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then, O ruler of men, the Self-create Lord--the first Cause of everything--having his abode in the lotus, drinketh those terrible winds and goeth to sleep, O Bharata!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1802,6 +2170,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And then when the universe become one dead expanse of water, when all mobile and immobile creatures have been destroyed, when the gods and the Asuras cease to be, when the Yakshas and the Rakshasas are no more, when man is not, when trees and beasts of prey have disappeared, when the firmament itself has ceased to exist, I alone, O lord of the earth, wander in affliction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1857,6 +2230,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O best of kings, wandering over that dreadful expanse of water, my heart becometh afflicted in consequence of my not beholding any creature! And, O king, wandering without cessation, through that flood, I become fatigued, but I obtain no resting place!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुदीर्घं गत्वाहं प्लवमानो नराधिप।  
@@ -1876,6 +2254,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some time after I behold in that expanse of accumulated waters a vast and wide-extending banian tree, O lord of earth!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1899,6 +2282,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And I then behold, O Bharata, seated on a conch, O king, overlaid with a celestial bed and attached to a far-extended bough of that banian, a boy, O great king, of face fair as the lotus or the moon, and of eyes, O ruler of men, large as petals of a full blown lotus! And at this sight, O lord of earth, wonder filled my heart. And I asked myself, 'How doth this boy alone sit here when the world itself hath been destroyed?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाखायां तस्य वृक्षस्य विस्तीर्णायां नराधिप।  
@@ -1918,6 +2306,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 पर्यङ्के पृथिवीपाल दिव्यास्तरणसंस्तुते॥९१॥  
 उपविष्टं महाराज पद्मेन्दुसदृशाननम्।  
 फुल्लपद्मविशालाक्षं बालं पश्यामि भारत॥९२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तथा तिष्यबृहस्पती इत्यत्र तिष्यं पुष्यनक्षत्रम् ।
 </details>
 </details>
 
@@ -1949,6 +2342,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, although I have full knowledge of the Past, the Present, and the Future, still I failed to learn anything of this by means of even ascetic meditation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा चिन्तयंश्चापि तं शिशुं नोपलक्षये।  
@@ -1975,6 +2373,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with the lustre of the Atasi flower, and decked with the mark of Sreevatsa, he seemed to me to be like the abode of Lakshmi, herself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतसीपुष्पवर्णाभः श्रीवत्सकृतभूषणः ।  
@@ -1996,6 +2399,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that boy, of eyes like the petals of the lotus, having the mark of Sreevatsa, and possessed of blazing effulgence, then addressed me in words highly pleasant to the ear, saying, 'O sire, I know thee to be fatigued and desirous of rest. O Markandeya of Bhrigu's race, rest thou here as long as thou wishest. O best of Munis, entering within my body, rest thou there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2027,6 +2435,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That hath been the abode assigned to thee by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यन्तरं शरीरे मे प्रविश्य मुनिसत्तम।  
@@ -2042,6 +2455,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 अभ्यन्तरं शरीरे मे प्रविश्य मुनिसत्तम।  
 आस्व भो विहितो वासः प्रसादस्ते कृतो मया॥९८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रसादमुपनेष्यति इत्यत्र प्रकर्षेण सादम् अवसादनम् ।
 </details>
 </details>
 
@@ -2084,6 +2502,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have been pleased with thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बालेन तेनास्यं सहसा विवृतं कृतम्।  
@@ -2104,6 +2527,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by that boy, a sense of total disregard possessed me in respect both of my long life and state of manhood. Then that boy suddenly opened his mouth, and as fate would have it, I entered his mouth deprived of the power of motion. But O king, having suddenly entered into the stomach of that boy, I behold there the whole earth teeming with cities and kingdoms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रविष्टस्तत्कुक्षिं सहसा मनुजाधिप।  
@@ -2113,6 +2541,12 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! उसमें प्रवेश करते ही मैं सहसा उस बालकके उदरमें जा पहुँचा। वहाँ मुझे समस्त राष्ट्रों और नगरोंसे भरी हुई यह सारी पृथ्वी दिखायी दी॥१०१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सराष्ट्रनगराकारं कृत्स्नां पश्यामि मेदिनीम् इत्यादिग्रन्थस्यायं भावः । मार्कण्डेयेन महाप्रलयो दर्शनीय इति प्रार्थितो भगवान्नारायणस्तात्कालिकस्वाप्नमहीमहीधरादिसृष्टिप्रलयवत् स्वशक्त्या निर्मितं  
+महाप्रलयप्रतिनिधिं कश्चित्प्रलयं मार्कण्डेयाय प्रदर्श्य स्वोदरस्थम्विनष्टमेव सकलं प्रपञ्चं पुन: दर्शयामास । सहजदैनन्दिनप्रलयत्वे ब्रह्मणो निद्रायां मार्कण्डेयस्य प्रबोधायोगादिति ज्ञातव्यम् ।
 </details>
 </details>
 
@@ -2131,6 +2565,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O best of men, while wandering through the stomach of that illustrious one, I behold the Ganga, the Satudru, the Sita, the Yamuna, and the Kausiki; the Charmanwati, the Vetravati; the Chandrabhaga, the Saraswati, the Sindhu, the Vipasa, and the Godavari; the Vaswokasara, the Nalini and the Narmada; the Tamra, and the Venna also of delightful current and sacred waters; the Suvenna, the Krishna-venna, the Irama, and the Mahanadi; the Vitasti, O great king, and that large river, the Cavery; the one also, O tiger among men, the Visalya, and the Kimpuna also. I beheld all these and many other rivers that are on the earth!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2159,6 +2598,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O slayer of foes, I also beheld there the ocean inhabited by alligators and sharks, that mine of gems, that excellent abode of waters. And I beheld there the firmament also, decked with the Sun and the Moon, blazing with effulgence, and possessed of lustre of fire of the Sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2201,6 +2645,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And I beheld there, O king, the earth also, graced with woods and forests.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यामि च महीं राजन् काननैरुपशोभिताम्।  
@@ -2227,6 +2676,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, I beheld there many Brahmanas also, engaged in various sacrifices; and the Kshatriyas engaged in doing good to all the orders; and the Vaisyas employed in pursuits in agriculture; and the Sudras devoted to the service of the regenerate classes. And, O king, while wandering through the stomach of that high-souled one, I also beheld the Himavat and the mountains of Hemakuta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2257,6 +2711,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And I also saw Nishada, and the mountains of Sweta abounding in silver. And, O king, I saw there the mountain Gandhamadana, and, O tiger among men, also Mandara and the huge mountains of Nila. And, O great king, I saw there the golden mountains of Meru and also Mahendra and those excellent mountains called the Vindhyas. And I beheld there the mountains of Malaya and of Paripatra also.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2304,6 +2763,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These and many other mountains that are on earth were all seen by me in his stomach. And all these were decked with jewels and gems.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिव्यां यानि चान्यानि सत्त्वानि जगतीपते।  
@@ -2323,6 +2787,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, while wandering through his stomach, I also beheld lions and tigers and boars and, indeed, all other animals that are on earth, O great king!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2355,6 +2824,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O tiger among men, having entered his stomach, as I wandered around, I also beheld the whole tribe of the gods with their chief Sakra, the Sadhyas, the Rudras, the Adityas, the Guhyakas, the Pitris, the Snakes and the Nagas, the feathery tribes, the Vasus, the Aswins, the Gandharvas, the Apsaras, the Yakshas, the Rishis, the hordes of the Daityas and the Danavas, and the Nagas also. O king, and the sons of Singhika and all the other enemies of the gods; indeed what else of mobile and immobile creatures may be seen on earth, were all seen by me, O monarch, within the stomach of that high-souled one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2394,6 +2868,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O lord, living upon fruits I dwelt within his body for many centuries wandering over the entire universe that is there. Never did I yet, O king, behold the limits of his body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तःशरीरे तस्याहं वर्षाणामधिकं शतम्।  
@@ -2416,6 +2895,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when, O lord of earth, I failed to measure the limits of that high-souled one's body, even though I wandered within him continuously in great anxiety of mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2448,6 +2932,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I then, in thought and deed sought the protection of that boon-giving and pre-eminent Deity, duly acknowledging his superiority. And when I had done this, O king, I was suddenly projected (from within his body) through that high-souled one's open mouth by means, O chief of men, of a gust of wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं सहसा राजन् वायुवेगेन निःसृतः।  
@@ -2469,6 +2958,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, I then beheld seated on the branch of that very banian that same Being of immeasurable energy, in the form of a boy with the mark of Sreevatsa (on his breast) having, O tiger among men, swallowed up the whole universe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2499,6 +2993,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that boy of blazing effulgence and bearing the mark of Sreevatsa and attired in yellow robes, gratified with me, smilingly addressed me, saying, 'O Markandeya, O best of Munis, having dwelt for some time within my body, thou hast been fatigued!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2545,6 +3044,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall however speak unto thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2595,6 +3099,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as he said this to me, at that very moment I acquired a new sight, so to speak, in consequence of which I beheld myself to be possessed of true knowledge and emancipated from the illusions of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा परिमितं तस्य प्रभावममितौजसः ॥ १३३ ॥  
@@ -2644,6 +3153,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O child, having witnessed the inexhaustible power of that Being of immeasurable energy, I then worshipped his revered and well-shaped feet with soles bright as burnished copper and well-decked with toes of mild red hue, having placed them carefully on my head and joining my palms in humility and approaching him with reverence. I beheld that Divine Being who is the soul of all things and whose eyes are like the petals of the lotus. And having bowed unto him with joined hands I addressed him saying, 'I wish to know thee, O Divine Being, as also this high and wonderful illusion of thine! O illustrious one, having entered into thy body through thy mouth, I have beheld the entire universe in thy stomach!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्येनानुप्रविष्टोऽहं शरीरे भगवंस्तव ।  
@@ -2663,6 +3177,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Divine Being, the gods, the Danavas and the Rakshasas, the Yakshas, the Gandharvas, and the Nagas, indeed, the whole universe mobile and immobile, are all within thy body!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2796,6 +3315,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And though I have ceaselessly wandered through thy body at a quick pace, through thy grace, O God, my memory faileth me not. And, O great lord, I have come out of thy body at thy desire but not of mine! O thou of eyes like lotus leaves, I desire to know thee who art free from all faults! Why dost thou stay here in the form of a boy having swallowed up the entire universe? It behoveth thee to explain all this to me. Why, O sinless one, is the entire universe within thy body? How long also, O chastiser of foes, wilt thou stay here? Urged by a curiosity that is not improper for Brahmanas, I desire, O Lord of all the gods, to hear all this from thee, O thou of eyes like lotus leaves, with every detail and exactly as it all happens, for all I have seen, O Lord, is wonderful and inconceivable!' And thus addressed by me, that deity of deities, of blazing effulgence and great beauty, that foremost of all speakers consoling me properly, spoke unto me these words."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

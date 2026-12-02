@@ -32,6 +32,11 @@ title_full = "174 घटोत्कच और जटासुरके पु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Beholding the mighty-armed Ghatotkacha, O king, proceeding towards the car of Suta's son, Karna for slaughtering him in battle, thy son Duryodhana addressing Duhsasana, said these words, 'The Rakshasa, seeing the prowess of Karna in battle, is speedily advancing against him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा घटोत्कचं राजन् सूतपुत्ररथं प्रति।  
@@ -94,6 +99,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Resist that mighty car-warrior.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +183,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surrounded by a mighty force proceed to that spot where the mighty Karna, the son of Vikartana, is contending with the Rakshasa in battle. O giver of honours, surrounded by troops and exerting thyself vigorously, protect Karna in battle. Let not the terrible Rakshasa slay Karna in consequence of our carelessness. Meanwhile, O king, Jatasura's mighty son, that foremost of smiters, approaching Duryodhana, said unto him, 'O Duryodhana, commanded by thee, I desire to slay, with their followers, thy foes of celebrity, viz., the Pandavas, those warriors incapable of being easily defeated in battle. My father was mighty Jatasura, that foremost of Rakshasa. Formerly, having performed some Rakshasa slaying incantations, the despicable sons of Pritha slew him. I desire to worship my dead sire by offering him the blood of his foes, and their flesh, O monarch! it behoveth thee to grant me permission.' The king, thus addressed, became exceedingly delighted and said unto him repeatedly, 'Aided by Drona and Karna and others, I am quite competent to vanquish my foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जटासुरो मम पिता रक्षसां ग्रामणीः पुरा ॥ ७ ॥  
@@ -232,6 +247,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Commanded, however, by me, O Rakshasa, go thou to battle and slay Ghatotkacha in the fight--that Rakshasa of fierce deeds, born of man, ever devoted to the welfare of the Pandavas, and always slaying our elephants and steeds and car-warriors in battle, himself all the while staying in the welkin, O, despatch him to Yama's abode.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीत् ततो राजा प्रीयमाणः पुनः पुनः।  
@@ -274,6 +294,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saying, 'so be it,' and summoning Ghatotkacha to the fight, Jatasura's son shrouded the son of Bhimasena with diverse kinds of weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा महाकायः समाहूय घटोत्कचम्।  
@@ -293,6 +318,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Hidimva, however, alone and unsupported began, to grind Alamvusha and Karna and the vast Kuru host, like the tempest crushing a mass of clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +344,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing then the power of (Ghatotkacha's) illusion, the Rakshasa Alamvusha covered Ghatotkacha with showers of diverse kinds of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मायाबलं दृष्ट्वा रक्षस्तूर्णमलम्बुषः।  
@@ -333,6 +368,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having pierced Bhimasena's son with many shafts, Alamvusha, without losing any time, began to afflict the Pandava host with his arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +394,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus afflicted by him, O Bharata, the Pandava troops, at dead of night, broke and fled away like clouds dispersed by a tempest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन विद्राव्यमाणानि पाण्डुसैन्यानि भारत।  
@@ -373,6 +418,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, thy host also, mingled with the shafts of Ghatotkacha, fled away at dead of night, O king, in thousands, throwing down their torches.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +444,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alamvusha then, excited with great wrath, struck Bhimasena's son in that dreadful battle with many shafts, like a driver striking an elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलम्बुषस्ततः क्रुद्धो भैमसेनिं महामृधे।  
@@ -413,6 +468,13 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Ghatotkacha cut off into minute fragments the car, the driver, and all the weapons of his foe and laughed frightfully.
+
+Then, like the clouds pouring torrents of rain on the mountains of Meru, Ghatotkacha poured showers of arrows on Karna, Alamvusha and all the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +522,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afflicted by the Rakshasa, the Kuru host became exceedingly agitated. The four kinds of forces, of which thy army consisted, began to press and crush one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संचुक्षुभे सैन्यं कुरूणां राक्षसार्दितम्।  
@@ -479,6 +546,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Jatasura's son, carless and driverless, wrathfully struck Ghatotkacha, in that battle, with his fists.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +572,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus struck, Ghatotkacha trembled like a mountain with its trees and creepers and grass at the time of an earthquake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुष्टिनाभ्याहतस्तेन प्रचचाल घटोत्कचः ।  
@@ -519,6 +596,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Bhimasena's son, mad with rage, raising his own foe-slaying arm that resembled a spiked mace, dealt a severe blow on Jatasura's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -540,6 +622,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Crushing him then in rage, Hidimva's son quickly threw him down, and seizing him with his two arms he began to press him with great force upon the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रमथ्य ततः क्रुद्धस्तूर्णं हैडिम्बिराक्षिपत्।  
@@ -559,6 +646,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Jatasura's son freeing himself from Ghatotkacha, rose up and assailed Ghatotkacha with great impetuosity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +672,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alamvusha also, dragging and throwing down the Rakshasa Ghatotkacha, in that battle, began to crush him in rage on the surface of the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलम्बुषोऽपि विक्षिप्य समुत्क्षिप्य च राक्षसम्।  
@@ -599,6 +696,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The battle then that took place between those two roaring and gigantic warriors, viz., Ghatotkacha and Alamvusha, became exceedingly fierce and made the hair stand on end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +722,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endeavouring to prevail over each other by means of their powers of illusion, those two proud warriors, endued with great energy, fought with each other like Indra and Virochana's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषयन्तावन्योन्यं मायाभिरतिमायिनौ ।  
@@ -639,6 +746,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Becoming fire and ocean, and, once more, Garuda and Takshaka, and once again, a cloud and a tempest, and then thunder and a large mountain, and once again, an elephant and then Rahu and the sun, they thus displayed a hundred different kinds of illusion, solicitous of destroying each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +772,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Alamvusha and Ghatotkacha fought most wonderfully, striking each other with spiked clubs and maces and lances and mallets and axes and short clubs and mountain-cliffs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -714,6 +831,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Riding on horseback or on elephants, on foot or on car, those foremost of Rakshasas, both endued with large powers of illusion, fought with each other in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हयाभ्यां च गजाभ्यां च रथाभ्यां च पदातिभिः ॥ ३३ ॥  
@@ -740,6 +862,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Ghatotkacha, O king, desiring to slay Alamvusha, roared aloft in rage and then alighted with great quickness like a hawk.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो घटोत्कचो राजन्नलम्बुषवधेप्सया ॥ ३४ ॥  
@@ -765,6 +892,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seizing then that gigantic prince of Rakshasas, viz., Alamvusha, who thus struggled with him, he pressed him down on the earth, like Vishnu slaying (the Asura) Maya in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -793,6 +925,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking a scimitar of wonderful appearance, Ghatotkacha, of immeasurable prowess, then cut off from his trunk, O king, his fierce and mighty foe's terrible head that was still uttering awful roars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -827,6 +964,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seizing that blood-dyed head by the hair, Ghatotkacha quickly proceeded towards Duryodhana's car. Approaching (the Kuru king), the mighty-armed Rakshasa, smiling the while, threw upon Duryodhana's car that head with frightful face and hair.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिरस्तच्चापि संगृह्य केशेषु रुधिरोक्षितम् ॥ ३८ ॥  
@@ -860,6 +1002,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Uttering then a fierce roar, deep as that of the clouds in the season of rains, he addressed Duryodhana, O king, and said, 'This thy ally is now slain, he, that is, whose prowess thou hadst beheld!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रवीच्च ततो राजन् दुर्योधनमिदं वचः।  
@@ -880,6 +1027,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shalt see the slaughter of Karna again, and then thy own. One that is observant of these three, viz., morality, profit and pleasure, should never see with empty hands a king, a Brahmana, or a woman. Live cheerfully till that time when I slay Karna.' Having said these words, he then, O king, proceeded towards Karna, shooting hundreds of keen arrows upon the head of Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -942,6 +1094,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The battle then that took place between that human warrior and that Rakshasa, was fierce and terrible, O king, and exceedingly wonderful.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

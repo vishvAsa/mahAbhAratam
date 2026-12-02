@@ -39,6 +39,11 @@ _इदं तु ते गृह्यतमं_ 3_ प्रवक्ष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Holy One said, 'Once more still, O mighty-armed one, listen to my supernal words which, from desire of (thy) good, I say unto thee that wouldst be pleased (therewith).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानं विज्ञानसहितं यज्ज्ञात्वा मोक्ष्यसेऽशुभात् ॥ १ ॥
@@ -410,6 +415,11 @@ _मोघाशा_ २_ मोघकर्माणो_ ३_ मोघज्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The hosts of gods know not my origin, nor the great Rishis, since I am, in every way, the source of the gods and the great Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसीमासुरीं चैव प्रकृतिं मोहिनीं श्रिताः ॥ १२ ॥
@@ -507,6 +517,11 @@ _नमस्यन्तश्च मां भक्त्या नित्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that knoweth me as the Supreme Lord of the worlds, without birth and beginning, (he), undeluded among mortals, is free from all sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानयज्ञेन चाप्यन्ये यजन्तो मामुपासते।  
@@ -557,6 +572,11 @@ _मन्त्रोऽहमहमेवाज्यमहमग्निर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Intelligence, knowledge, the absence of delusion, forgiveness, truth, self-restraint, and tranquillity, pleasure, pain, birth, death, fear, and also security, abstention from harm, evenness of mind, contentment, ascetic austerities, gift, fame, infamy, these several attributes of creatures arise from me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -652,6 +672,11 @@ _प्रभवः प्रलयः स्थानं निधानं ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Seven great Rishis, the four Maharishis before (them), and the Manus, partaking of my nature, were born from my mind, of whom in this world are these offsprings. He that knoweth truly this pre-eminence and mystic power of mine, becometh possessed of unswerving devotion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैविद्या मां सोमपाः पूतपापा  
@@ -680,6 +705,11 @@ _प्रभवः प्रलयः स्थानं निधानं ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of this (there is) no doubt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -758,6 +788,11 @@ _येऽप्यन्यदेवता भक्ता यजन्ते �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am the origin of all things, from me all things proceed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम् ॥ २३ ॥
@@ -789,6 +824,11 @@ _येऽप्यन्यदेवता भक्ता यजन्ते �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thinking thus, the wise, endued with my nature, worship me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -899,6 +939,11 @@ _तदहं भक्त्युहृतमश्नामि_ १ २_ प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their hearts on me, their lives devoted to me, instructing one another, and gloryfying me they are ever contented and happy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्‌ करोषि यदश्नासि यज्जुहोषि ददासि यत्।  
@@ -968,6 +1013,11 @@ _संन्यासयोगयुक्तात्मा_ १_ विमु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto them always devoted, and worshipping (me) with love, I give that devotion in the form of knowledge by which they come to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः।  
@@ -1036,6 +1086,11 @@ _अपि_ १_ चेत् सुदुराचारो_ २_ भजते 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of them, for compassion's sake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

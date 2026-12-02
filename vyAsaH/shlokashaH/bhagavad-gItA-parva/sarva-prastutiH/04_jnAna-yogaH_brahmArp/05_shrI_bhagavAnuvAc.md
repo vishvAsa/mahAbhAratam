@@ -43,6 +43,11 @@ title = "05 श्री भगवानुवाच"
 
 4.5 The Lord said By this, the reality of the Lord's birth is declared in the sentence, 'Many births of Mine have passed.' 'So is it with you' is added by way of illustration. The mode of incarnation, the reality of His body and the cause of His birth are explained in the following verse.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Many births have past for Me; for thee also, Arjuna! I remember them all, but not thou Parantapa!'
+</details>
 </details>
 
 </div>
@@ -126,9 +131,27 @@ are the eternal God;' That is beng answered:
 द्वावप्यज्ञानधर्मौ दर्शितौ।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 बहूनीति। यदर्थ इति। मूर्खप्रत्यायनार्थ इत्यर्थः। श्रीकृष्णं भगवन्तं सर्वे मूर्खा अपि जानीयुरिति बुद्ध्या अर्जुनेन पृष्टत्वा- दस्यार्थस्येति भावः। ननु त्वमिवाहमपि जन्ममरणादिमानेव, तत् कुतस्त्वं वेत्थ, नाहं वेद्मि? इत्यत आह— धर्माधर्मेति। जीवाः प्रकृतिपरतन्त्रत्वात् प्रतिबद्धबुद्धयः किञ्चिज्ज्ञाः, ईश्वरस्तु प्रकृत्यवश्यत्वादप्रतिबद्धबुद्धिः सर्वज्ञ इति। नित्यः शाश्वतः, शुद्धो निर्मलः, बुद्धः प्राज्ञः, मुक्तश्च स्वभावो यस्य सः। न विद्यते आवरणं यस्याः सा अनावरणा, \[अनावरणा\] ज्ञानशक्तिर्यस्य सः। एकस्या- प्यात्मनः प्रकृतिकृतोऽस्ति जीवेश्वरभेदो मठाद्युपाधिकृत इवाकाशभेदः। अजस्याप्यात्मनः शरीरसम्बन्धकृतानि सन्ति जन्मानि चेति न काचिदिहानुपपत्तिः॥ ५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Many births of Mine have passed, as well as of thine, O Arjuna; all these I know, thou knowest not, O harasser of foes.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+बहूनीति । मे ममाप्रमेयस्वभावस्यानन्तशक्तेः परमेश्वरस्य देवतिर्यङ्मनुष्येषु जन्मानि व्यतीतान्यतिक्रान्तानि बहून्यसंख्यानि सन्ति । तव चान्येषां च भूतानां तानि गतानि जन्मानि सर्वाण्यहं वेद वेद्मि । ऽनहि विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यतेऽ इति श्रवणादप्रतिहतविज्ञानशक्तित्वादतीतानागतवर्तमानार्थं सर्वं विजानामीत्यर्थः । त्वं तु तानि जन्मानि न वेत्थ पापपुण्‍यरागद्वेषादिदोषैस्तिरोभूतज्ञानशक्तित्वादतीतानागतवर्तमानं न किंचिज्जानासीत्यर्थः ।  
+ननु ऽकर्मणा जायते जन्तुः कर्मणैव प्रलीयतेऽ इतिस्मरणाजन्मदिहेतोः पुण्यपापादेरभावात्तवेश्वरस्य स्वतन्त्रस्य कथं जन्मादिरित्याकाङ्क्षायां माययैव मम जन्मदयो नतु लोकवत्कर्मणेति बोधयितुमाह —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+बहूनीति । हे अर्जुन ! मे मम परमेश्वरस्य तव च बहून्यसंख्याकानि व्यतीतानि व्यतिक्रान्तानि यानि जन्मानि तान्यहं वेद जाने, मम नित्यशुद्धबुद्धापरिच्छिन्नानन्दकवलिताविद्याद्वयतत्कार्यत्वेन निरावृतक्रियाज्ञानेच्छाशक्तिमत्त्वात् । त्वया सह ममानेकजन्मवत्त्वे तुल्ये ऽपि तवेव व्यतीतानि जन्मानि किमिति न प्रतीयन्त इति तत्राह--न त्वमिति । तव तूलाविद्याकबलितक्रियाज्ञानेच्छाशक्तिमत्त्वेन स्वव्यतिरेकेण परान् परिकल्प्य स्वहस्तभूषणगाण्डीवाकर्षणोत्थवातप्रेरितज्वलत्पावकोपमशिलीमुखैः संतपनार्थं प्रवृत्तत्वात् हे परंतप ! अहमिव व्यतिक्रान्तानि जन्मानि न त्वं वेत्थ न जानीष इत्यर्थः ।  
+सर्वेश्वरस्य तवानेकजन्महेतुस्वाज्ञानतत्कार्यकर्मत्रयातीतत्वेन तदवच्छिन्नजीववत्कथं जन्मोचितमिति तत्राह-
 </details>
 </details>
 
@@ -147,6 +170,11 @@ are the eternal God;' That is beng answered:
 ॥4.5॥ अत एव ज्ञाताशयो भगवान्तव च न त्वं वेत्सि इति परिहरति।
 अन्यथाऽनुपयुक्तं तन्न वक्तव्यमेव।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Blessed Lord said: Many are the births in the past both of Mine and of thine, O Arjuna; I know them all; thou knowest not, O Parantapa.
+</details>
 </details>
 
 </div>
@@ -156,12 +184,25 @@ are the eternal God;' That is beng answered:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥4.5 4.9॥ बहूनि इत्यादि अर्जुन इत्यन्तम्। श्रीभगवान् किल पूर्णषाड्गुण्यत्वात् शरीरसंपर्कमात्ररहितोऽपि स्थितिकारित्वात् कारुणिकतया आत्मांशं सृजति। आत्मा पूर्णषाड्गुण्यः अंशः उपकारकत्वेन अप्रधानभूतो +++(N omit अ)+++ यत्र तत् आत्मांशं शरीरं गृह्णाति इत्यर्थः। अत एवास्य जन्म दिव्यम् यत आत्ममायया योगप्रज्ञया स्वस्वातन्त्रयशक्त्या +++(omits स्व)+++ आरब्धम् न कर्मभिः। कर्मापि दिव्यम् फलदानासमर्थत्वात्। यश्चैवमेतत्तत्त्वं वेत्ति आत्मन्यप्येवमेव मन्यते सोऽवश्यं भगवद्वासुदेवतत्त्वं जानाति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 4.5 See Comment under 4.9
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. ९४) अत्र भगवानुत्तरमुवाच
+
+बहूनि मे व्यतीतानि जन्मानि तव चार्जुन ।  
+तान्यहं वेद सर्वाणि न त्वं वेत्थ परन्तप ॥ ५ ॥
+
+सत्यं मम तव च अपरिसंख्येयानि जन्मानि  
+तत्तच्छरीरपरिग्रहेण व्यतीतानि अतिक्रान्तानि । तानि पुनस्तव च  
+आत्मनश्च समस्तान्येव अहं वेद जानामि त्वं तु मम आत्मनश्च  
+तानि न जानासि ॥ ५ ॥
 </details>
 </details>
 
@@ -240,6 +281,17 @@ are the eternal God;' That is beng answered:
 4.5 बहूनि may; मे My; व्यतीतानि have passed away; जन्मानि births; तव
 thy; च and; अर्जुन O Arjuna; तानि them; अहम् I; वेद know; सर्वाणि all; न
 not; त्वम् thou; वेत्थ knowest; परन्तप O Parantapa.Commentary You have no intuitional knowledge. The eye of wisdom has not been opened in you on account of your past actions. So your power of vision is limited and therefore you do not know your previous births. But I know them because I am omniscient.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said : Many lives have I passed through as also yourself; I know them all, but you do not know them, O scorcher of foes.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+I have passed through many births, O Arguna I and you also. I know them all, but you, O terror of (your) foes! do not know them.
 </details>
 </details>
 

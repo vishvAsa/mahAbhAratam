@@ -62,6 +62,11 @@ title = "19 तस्मादसक्तः सततम्"
 
 3.19 Therefore, considering that work has to be performed with detachment, you perform it, considering yourself a non-agent. This will be declared in the words 'with detachment' and 'which ought to be done,' meaning that one attains the Supreme by Karma Yoga itself.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Hence, unconcerned, work as if it were a duty to be discharged. The person so unconcerned, verily reaches the Transcendent.’
+</details>
 </details>
 
 </div>
@@ -126,11 +131,29 @@ duty) for the following reason also:
 स एव सत्पुरुषो नान्य इत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 यत एवं तस्मादिति। यस्मात् त्वमेवं सर्वतःसम्प्लुतोदकस्थानीये सम्यग्दर्शने न वर्तसे, तस्मादित्यर्थः। ज्ञानयोगाधिकारा- भावादिति यावत्। न हि त्वमात्मरतिरात्मतृप्त आत्मतुष्टश्च भवसि, येन तव कार्याभावः स्यादिति भावः। कार्यशब्दस्वारस्यादाह— नित्यमिति। एतेन कर्मिणाऽपि काम्यादिकर्माणि त्याज्यान्येवेति सूचितम्। न हि तानि कर्तुं योग्यानि बन्धकरत्वात्। नित्यानि तु चित्तशुद्धिहेतुत्वात् कर्तुं योग्यानि। परं मोक्षमिति। मोक्षस्यैव सर्वोत्कृष्टब्रह्मरूपत्वादिति भावः। ननु ज्ञानादेव मोक्षस्य सिद्धान्तितत्वेन कथं कर्मणा मोक्षप्राप्तिः? अत आह— सत्त्वशुद्धिद्वारेणेति। 
 
 यत्तु रामानुजः— परं जीवमाप्नोतीति, तदसत्। तन्मते जीवस्याब्रह्मत्वाज्जीवस्य जीवप्राप्तेरफलत्वाच्च॥१९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Therefore, without attachment, constantly perform the action which should be done; for, performing action without attachment, man reaches the Supreme.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तस्मादिति । हि यस्मात्कारणान्मुमुक्षुः पुरुषः स्वयमसक्तः फलाभिसंधिरहितो भूत्वा वैदिकं कर्माचरन् सम्यगनुतिष्ठन्नेव परं परमपुरुषार्थं मोक्षमाप्नोति यथायमात्मरतिरस्मिञ्जन्मनि जन्मान्तरेषु च वैदिकं कर्म कृत्वैव चित्तशुद्धिं प्राप्यात्मज्ञानेन मुक्तिं प्राप्तवान्, तथान्योऽपि कर्मभूमिस्यः कर्म कृत्वैव ज्ञानं प्राप्य मुक्तो भवति नैवान्यथा । तस्मात्त्वमपि मुमुक्षुरसक्तो निष्कामः सन् सततं कार्यं कर्तव्यं वैधं नित्यं नैमित्तिकं च कर्म समाचर । श्रद्धाभक्तिभ्यामीश्वरार्पणबुद्ध्या सम्यक्कुरु । कर्मणैव चित्तशुद्धिं प्राप्य ज्ञानं च मोक्षं च प्राप्स्यसीत्यर्थः । ऽधर्मेण पापमपनुदतिऽ इति, ऽज्ञानमुत्पद्यते पुंसां क्षयात्पापस्य कर्मणःऽ इति, ऽज्ञानादेव तु कैवल्यम्ऽ इत्यादिश्रुतिस्मृतिभिर्धर्मानुष्ठानादेव पापक्षयः, पापक्षयादेव ज्ञानं ज्ञानादेव मोक्ष इति प्रतिपाद्यते ।  
+ततो मुमुक्षोरज्ञातात्मतत्त्वस्यावश्यं कर्मैव कर्तव्यमित्युपदिश्यास्मिन्नर्थे वृद्धाचारं प्रमाणयति श्रीभगवान्-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तस्मादिति । यस्मादकिंचित्कर्तव्यतालक्षणब्रह्मात्मनिष्ठाविकलो ऽसि चित्तशुद्ध्यभावात् कर्मफलासक्तचेतसामनर्थपरंपराया अनिवार्यत्वाच्च, तस्मात्तादृशानर्थनिवृत्तिहेतोरुच्चावचकर्मफलेष्वसक्तस्तदभिलाषविकलः सन् श्रौतस्मार्त्तानुगृहीतं स्वाश्रमोचितं नित्यं नैमित्तिकं च कर्म मया कार्यं कर्तव्यमिति समाचर सम्यगनुष्ठानं कुरु । यावज्जीवमनुष्ठेयं किमिति तत्राह— सततमिति । चित्तशुद्धिपर्यन्तमित्यर्थः । एवं निष्कामकर्मानुष्ठानतः किं स्यादिति तत्राह--परमिति । हि यस्मात्कर्मफलेषु असक्तः पूरुषः पुरुषो निष्कामकर्मानुष्ठाता स्वाश्रमोचितं कर्म समाचरन्सन् चित्तशुद्धिसंजातज्ञानद्वारा ऽविद्याद्वयतत्कार्यपरत्वेन विमानात् परं ब्रह्मात्मस्वरूपावस्थानलक्षणं मोक्षमाप्नोति, ‘ब्रह्मविदाप्नोति परम्꣡’ इति श्रुतेः ।  
+कथं पुनर्निष्कामकर्मानुष्ठानान्मोक्षप्राप्तिरित्यत्र शिष्टाचारं प्रमाणयति—
 </details>
 </details>
 
@@ -153,6 +176,11 @@ duty) for the following reason also:
 परिचोदनायामसम्प्रज्ञातसमाधिस्थविलोपप्रतिबन्दीं मोचयितुं तस्य
 वैलक्षण्यमुक्त्वा तत्फलमिदमुच्यत इति नासङ्गतिः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+be done; for the person who free of attachments fulfils his duty reaches the Supreme.
+</details>
 </details>
 
 </div>
@@ -168,6 +196,47 @@ duty) for the following reason also:
 <details><summary>शङ्करनारायणः</summary>
 
 3.17-19 Yas ca etc. upto purusah. However, for a person who rejoices in the Self and performs action simply as a \[routine\] business of organs of action, there is no difference between (his) action and nonaciton. That is why he inflicts punishment on, or does favour to, every being, not with desire for any gain for himself, but with a conviction that it a is thing that deserves to be performed. Therefore, just unattached, one should perform action that is to be performed.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तस्मादसक्तः सततं कार्यं कर्म समाचर ।  
+असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः ॥ १९ ॥
+
+इह सर्वस्य कस्यचित् जन्तोरप्राप्तं सुखं  
+प्राप्तुमिच्छतस्तत्साधनभूते शब्दादौ विषये रतिः रागोऽभिलाषो  
+जायते, ततः प्रयत्न विशेषेण तस्मिन् प्राप्ते सति तृप्तिः सम्पूर्णोच्छता,  
+ततः सन्तोषोऽभिकांक्षानिवृत्तिरिति एते रतितृप्तिसन्तोषाः सदा सन्निहिते  
+निरुत्तरानन्दनिर्भरे स्वात्मनि एव प्रतिष्ठिताः । तस्य  
+तद्व्यतिरिक्तप्रापणीयवस्त्वन्तरनिरपेक्षणीयस्य  
+अप्राप्तस्वार्थसाधनभूतं कार्यं करणीयं न विद्यते न  
+सम्भवति । यतः सदा कृतकृत्यत्वात् तस्य नैव कश्चिन् कृतेन  
+प्रागकृतत्वादुपादेयतया इदानीं निर्वर्तितेन प्रयोजनं नापि अकृतेन  
+हेयत्वात् परिहृतेन कश्चिन् अर्थः प्रयोजनम् । अत एव अस्य एवंविधस्य  
+स्वात्मप्रतिष्ठितबुद्धेर्योगिनः सर्वभूतेषु समस्तेषु स्थावरेषु  
+जंगमेषु च सत्त्वेषु मध्ये न कश्चिदर्थव्यपाश्रयः अर्थस्य  
+प्राप्यस्य वस्तुनो व्यपाश्रय आलम्बनम् । इदमत्र तात्पर्यम्  
+प्राक्प्रतिपादितस्थिरबुद्धित्वदशामधिरूढस्य योगिनः फललिप्सया  
+ममैवेदमिति असाधारणतया
+
+प्. ७३) कार्यं साध्यं वस्तु न किञ्चन विद्यते,  
+सर्ववर्णाश्रमसाधारणं च शास्त्रचोदितं कार्यं  
+तत्तन्नियतकरणीयं प्रतिपादितविज्ञाननिष्ठस्य विद्यत एव । यत एवं,  
+तस्मात् कारणम् मुमुक्षुः सन् स्वं कार्यं कर्म  
+शास्त्रविहितत्वादवश्यानुष्ठेयं युद्धादितविज्ञाननिष्ठस्य विद्यत  
+एव । यत एवं, तस्मात् कारणात् मुमुक्षुः सन् स्वं कार्यं कर्म  
+शास्त्रविहितत्वादवश्यानुष्ठेयं युद्धादिव्यापारम् असक्तः  
+क्षणिकसुखलवसाधनभूतेषु विषयेषु अनिमग्नचित्त वृत्तिः सन्  
+समाचर सम्यक् यथाप्रतिपादितात्मतत्त्वप्रतिष्ठितबुद्धित्वे मनागपि  
+अप्रमत्ततया आचर अनुतिष्ठ । यस्मात् पुरुषो मुमुक्षुः संसारासक्तो  
+मुक्तसंगः सन् शास्त्रनियंत्रितं कर्म आचरन् कुर्वन् परं  
+प्रकृष्टमपवर्गलक्षणं प्राप्यं वस्तु आप्नोति लभते, नतु  
+कर्मत्यागात् सिद्धिः कस्यचिदस्ति सर्वकर्मत्यागानुपपत्तेः प्रागेव  
+प्रतिपादितत्वात् कस्यचिद्वा कर्मणस्त्यागे  
+सर्वकर्मत्यागाभिमानग्रहात् रागद्वेषादिदोषाविर्भावस्य  
+दुर्निवारत्वात् ॥ १९ ॥
+
+अत्रैव उदाहरणमाह
 </details>
 </details>
 
@@ -251,6 +320,16 @@ attains the Supreme.
 3.19 तस्मात् therefore; असक्तः without attachment; सततम् always; कार्यम्
 which should be done; कर्म action; समाचर perform; असक्तः without attachment; हि because; आचरन् performing; कर्म action; परम् the Supreme;
 आप्नोति attains; पूरुषः man.Commentary If you perform actions without attachment; for the sake of the Lord; you will attain to Selfrealisation through purity of heart. (Cf.II.64IV.19;23XVIII.49).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore always perform action which has to be done, unattached; verily, man attains the highest by performing action unattached.
+</details>
+
+<details><summary>Telang</summary>
+
+He has no interest at all in what is done, and none whatever in what is not done, in this world; nor is any interest of his dependent on any being. Therefore always perform action, which must be performed, without attachment. For a man, performing action without attachment, attains the Supreme.
 </details>
 </details>
 

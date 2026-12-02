@@ -43,6 +43,11 @@ title = "28 अयुक्तः प्राकृतः"
 'indolent' is one who is not inclined to carry out actions undertaken;
 who is 'despondent' is one given to excessive despondency; and one who is 'dilatory', is a person who, while engaged in black magic, etc., pays malevolent attention to produce long-standing evil to others - such a doer is declared to be Tamasika. Thus, has been told the threefold division in terms of the Gunas of the knowledge about the work that ought to be performed, and about the agent of work. Now, Sri Krsna describe s the threefold division of Buddhi and Dhrti (fortitude) on the basis of Gunas. These faculties give the determinate knowledge of all realities in existence and of all ends of human life (Purusarthas).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is called Tāmasa-Actor, who is unqualified, vulgar, inert, wicked, deceitful, remiss, doleful and rancorous.'
+</details>
 </details>
 
 </div>
@@ -124,6 +129,7 @@ ucyate, is said to be; tamasah, possessed of tamas.
 तन्मासेनापि करोति नवेत्येवंशीलश्च; कर्ता तामस उच्यते।
 </details>
 
+
 <details><summary>रामरायः - २८</summary>
 
 अयुक्त इति। बालसम इति। विद्याविहीन इत्यर्थः। स्तब्धः स्तम्ब\[म्भ\]वत्स्थितः। यथा दण्डोऽनम्रः सन्नेवावतिष्ठते तद्वदयमपीत्यर्थः। कस्मैचिदिति। पूज्यायेत्यर्थः। [^१_८८७]माया वञ्चना तस्यां शक्तिः सामर्थ्यम्। तस्या गूहनकारी प्रच्छादकः। स्वयं मायावी सन्नपि अमायावीव नटितुं शीलवानित्यर्थः। ‘गूढविप्रियकृच्छठः’ इति शास्त्रान्तरादिति भावः। विभेदनं मर्मोद्घाटनं हिंसनमेव वा। निकृतिर्निकारोऽपकारस्तया दीव्यतीति नैकृतिकः। विषादोऽस्यास्तीति विषादी। अत इनिः। अवसन्नः खिन्नः। दीर्घप्रसारणो दीर्घा- लोचन इत्येतत्। तदेव विवृणोति—सर्वदेति। मन्दो निरुद्यमः स्वभावो यस्य स मन्दस्वभावः। अत एवाद्य वा श्वो वा कर्तव्यं यत् कर्म तद् मासेनापि न करोति। एतेन ‘सहसा विदधीत न क्रियामविवेकः परमापदां पद’मिति भारविवचनादनालोच्य कर्मकरणमयुक्तमिति कृत्वा कथं दीर्घसूत्रिणमिह तामसत्वेन कथितमिति\[कथयतीति\] शङ्का परास्ता। आलोच्यैव सम्यग् यदा कर्तव्यं तत् तदैव कुर्यात् , न तु दीर्घमालोचयन् कर्तव्यकर्मकालमतिपातयेदिति सिद्धत्वात्॥२८॥
@@ -131,6 +137,23 @@ ucyate, is said to be; tamasah, possessed of tamas.
 [^१_८८७]: ‘मायाशक्तिगूहनकारी’ इति रा.पा. भाति। 
 
 [[८८७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Unsteady, vulgar, unbending, deceptive, wicked, indolent, desponding, and procrastinating, (such) an agent is said to be Tāmasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अयुक्त इति । अयुक्तोऽस्थिरचित्तश्चञ्चल इत्यर्थः । प्राकृतः पामरः कार्याकार्यज्ञानविहीन इत्यर्थः । स्तब्धोऽनम्रः महत्सु विनयशून्य इत्यर्थः । शठो गूढविप्रियकारी सर्ववञ्चक इत्यर्थः । नैकृतिकः निकृतिर्मनोवाक्कायैः परतिरस्करणं तत्प्रवणो नैकृतिकः परावमानीत्यर्थः । अलसो मन्दः कार्येष्ववश्यकर्तव्येष्वपि प्रवृत्तिरहितः श्रद्धाशून्य इत्यर्थः । विषादी क्लिष्टचित्तः इष्टे वस्तुनि लब्धेऽपि तृप्तिरहितत्वादीषदपि संतोषरहित इत्यर्थः । दीर्घसूत्री च सद्यः कर्तव्यमपि कार्यं पक्षेण मासेन वा यः करोति स दीर्घसूत्री चिरकारीत्यर्थः । य एवंलक्षणः कर्मकर्ता स तामसस्तमोदोषेण जडबुद्धित्वात्तामस इत्युच्यते । अयुक्तत्वादिकं तामसस्य लक्षणमिति सूचितं भवति ।  
+कर्तृवत्करणस्यापि त्रैविध्यं सूचयितुं बुद्ध्यादेस्त्रैविध्यं बोधयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अयुक्त इति । श्रुतिस्मृतिविहितस्वाश्रमोचितकर्मण्ययुक्तः, स्वतो विवेकवैकल्यात् प्राकृतः श्रुत्याचार्यासंस्कृतबुद्धित्वात्, स्तब्धः कस्मैचित् दण्डवन्ननमनात्, शठः स्वसामर्थ्यापरिज्ञानात्; कृतिः परोपकृतिः, निर्गता कृतिर्यस्य सः निकृतिकः, निकृतिक एव नैकृतिकः सदा परापकारी, अलसः जामितापरवशत्वात्, विषादी अशोच्यानुद्दिश्य सदा शोचनात्, यदद्य श्वो वा कर्तव्यं तन्मासेनापि न करोतीति दीर्घसूत्री च, यश्चैवंभूतः कर्ता स तामस उच्यते । कर्तुस्त्रैविध्यतो ज्ञातृज्ञेययोस्त्रैविध्यमुक्तमिति ज्ञातव्यमिति भावः ।  
+ज्ञानकर्मकर्तॄणां त्रैविध्यमुक्त्वा ऽथ बुद्धिधृत्योस्त्रैविध्यं प्रतिपादयितुं भूमिकां करोति—
 </details>
 </details>
 
@@ -151,6 +174,11 @@ ucyate, is said to be; tamasah, possessed of tamas.
 ॥18.28॥ दीर्घसूत्रित्वं कथं तामसत्वे हेतुः इत्यतः सप्रमाणकं व्याचष्टे
 -- **परे**ति। दीर्घकालकृतं चिरातीतकालकृतम्। अनुचितं वचनायोग्यं;
 परोपद्रवहेतुत्वात्। दोषान्मात्सर्यादेः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+He who is not engaged (in divine duties), who is without any training (in pious duties), who is haughty, treacherous, capable of base deeds, and indolent, who is despondent and given to insinuating the long past faults in others,—he is called Tâmasa actor.
 </details>
 </details>
 
@@ -247,6 +275,16 @@ cheating; नैष्कृतिकः malicious; अलसः lazy; विष
 दीर्घसूत्री procrastinating; च and; कर्ता agent; तामसः Tamasic (dark);
 उच्यते is said.Commentary Owing to his vulgar nature he is not able to discriminate between proper and improper actions. His heart is filled with vanity. He will never prostrate himself before the deity or a sage.
 He is very stiff and unbending in his demeanour. He is the very embodiment of deceit; the abode of the passion for gambling and all such vices. He is ever ready to do evil actions. When an opportunity for his doing good occurs; he is utterly slothful and inactive; but he is very alert in doing evil.Prakritah Vulgar Quite uncultured in intellect one who is childish.Stabdhah Unbending (like a stick); not bowing down to anybody.Shathah Cheating concealing his real nature.Naishkritikah Creating arrels and disputes among the people.Alasah Lazy Not doing even that which ought to be done.Dirghasutri Postponing duties too long always slothful not performing even in a month what ought to be done today or tomorrow.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+An agent who is unsteady, vulgar, arrogant, deceptive, overbearing, indolent, despondent and procrastinating is said to be Tāmasika.
+</details>
+
+<details><summary>Telang</summary>
+
+That agent is called dark, who is without application, void of discernment, headstrong, crafty, malicious, lazy, melancholy, and slow.
 </details>
 </details>
 

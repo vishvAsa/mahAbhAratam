@@ -40,6 +40,11 @@ title = "33 अक्षराणामकारोऽस्मि"
 
 10.33 Of letters I am the alphabet 'a', which is the base of all letters as established in the Sruti: 'The letter 'a' itself is all speech' (Ai. Ai., 3.2.3). Samasika means collection of compound words. In it, I am the Dvandva compound; it is eminent because the meanings of both constituent terms are important. I am Myself imperishable Time composed of (divisions like) Kala, Muhurta etc. I am the four-faced Hiranyagarbha who is the creator of all.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of the alphabet, I am the letter A; of compound-words, the dvandva.footnote{Compound formations such as Rāma-Lakshmaṇa.} I Myself am the perishless Time. I am the all-faced Dhātṛi.'
+</details>
 </details>
 
 </div>
@@ -133,9 +138,27 @@ with faces everwhere.
 सर्वकर्मफलदातेश्वरोऽहमित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ३३</summary>
 
 अक्षराणामिति। अक्षराणि अचो हलश्च, तेषां मध्ये आद्यक्षरम् अकारोऽहम्। अकारो हि सर्ववर्णादित्वात् प्रणवाद्यवयवत्वात् सर्ववर्णप्रकृतित्वाच्चोत्कृष्टः। अकारस्य सर्ववर्णप्रकृतित्वं च `–` ‘अकारो वै सर्वा वाक्’ इति श्रुतिसिद्धम्। द्वन्द्वस्य स्वघटकोभयपदार्थ- प्रधानत्वात् प्राधान्यम्। पूर्वपदार्थप्रधानोऽव्ययीभावः; उत्तरपदार्थप्रधानस्तत्पुरुषः; अन्यपदार्थप्रधानो बहुव्रीहिः; उभयपदार्थप्रधानो द्वन्द्व इति प्रायोवादः। अक्षीण इति। प्रवाहनित्य इत्यर्थः। अहमेवेत्यादिपादत्रयेण कालादय ईश्वरविभूतय इत्येतावदेवेह विवक्षितम् , न तु निर्धारणम् , षष्ठ्यन्तपदादर्शनात्। न च विभूतिषु निर्धारणषष्ठी प्रकृतेति वाच्यम् ; सत्यां षष्ठ्यां निर्धारणं प्रकृतम् , तदभावे तु कथमिति।  अथवा नित्यानित्यलक्षणकालद्वयमध्येऽक्षयः कालोऽहम्। अनित्यः कालः क्षणादिरूपः, नित्यस्त्वीश्वर एवेति सिद्धान्तात्। तदेवाह— परमेश्वरो वेति। कुतस्तस्य कालत्वम्? अत आह— कालस्यापीति। कलयति परिच्छिनत्ति क्षणादिरूपेण जन्यं कालमिति कालः परमेश्वरः। परमेश्वरेण हि सूर्यगमनादिद्वारा कालः परिच्छिद्यते। यद्वा माहात्म्यपरमिदं वाक्यत्रयम्। तथा च कालस्यापि कालोऽहम् , धाताऽहम् , मृत्युरहमिति भगवान्माहात्म्यकथनम्। सर्वतोमुखत्वं सर्वव्यापित्वं, सर्वद्रष्टृत्वं वा। विश्वतोमुखेन मयैव सर्वस्य जगतः कर्मफलं विधीयत इति भगवन्माहात्म्यकथनमिदम्। सर्वेषां तत्तत्कर्मानुगुण्येन फलविधानसामर्थ्यमीश्वरस्यास्तीति द्योतनाय विश्वतोमुखः इत्युक्तम्।  अत्रापि— ‘धाता धातॄणां भुवनस्य गोप्ता’ इति श्रुतेः धातॄणां मध्ये विश्वतोमुखो धाताऽहमिति निर्धारणं सुवचम्। रथादिनिर्मातारो धातारः, तदपेक्षया कर्मफलविधातुरीश्वरस्योत्कृष्टत्वम्। न चेश्वर एव कथमीश्वरस्य विभूतिरिति वाच्यम् ; धातृत्वरूपेण विभूतित्वात् । एवं कालत्वादिना चेति बोध्यम्। विश्वतोमुखश्चतुर्मुखो धाता हिरण्यगर्भोऽहमेवेति वा। विश्वामित्रादिभ्यः तस्योत्कृष्टत्वादीश्वरविभूतित्वमिति बोध्यम्॥३३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of letters the letter 'A' am I, and dvandva of all compounds; I am, verily, the inexhaustible Time; I am the All-faced Dispenser.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अक्षराणामिति । वर्णानामकारोऽहं सामासिकस्य समासानां समूहः सामासिकस्तत्र द्वन्द्वः समासोहं । विश्वतोमुखः धाता कर्मफलप्रदाताहम् । शिष्टं स्पष्टम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अक्षराणामिति । अक्षराणां वर्णानामाद्यो वर्णो ऽहमस्मीत्याहअकार इति । सर्ववर्णव्यापकत्वात् । ‘अकारो वै सर्वा वाक्, सैषा स्पर्शोष्मभिर्व्यज्यमाना बह्वी नानारूपा भवति’ इत्यादिश्रुतेः । सामासिकस्य च समाससमूहस्य मध्ये रामश्च कृष्णश्च रामकृष्णौ इति समासो ऽहमस्मीत्याह-द्वंद्व इति । उभयप्राधान्येन श्रेष्ठत्वात् । प्रवाहरूपः कालो ऽस्मीत्याह-अक्षय इति । न च कालः कलयतामित्युक्तत्वात् पुनरक्षयः कालः इत्युक्त्या पुनर्वचो मन्तव्यम्, तयोरर्थभेदसंभवात् । पुरोक्तकालशब्दः संवत्सरशतात्मकायुष्यपरः, ‘शतायुः पुरुषः शतेन्द्रियः’ इति श्रुतेः । तादृशायुषि क्षीणे सति कालः क्षीयते । अत्र तु प्रवाहात्मकः काल इति विशेषः । सेवाफलदातॄणां मध्ये कर्माध्यक्षो ऽहमित्याह-धाता  
+ऽहमिति । विश्वतोमुखः सर्वकर्मफलदाता परमेश्वरः, ऽकर्माध्यक्षः सर्वभूताधिवासःऽ इति श्रुतेः ।  
+मृत्युद्भवकीर्त्त्यादयो मद्भूतित्वेन भाव्या इत्याह—
 </details>
 </details>
 
@@ -153,6 +176,11 @@ with faces everwhere.
 
 ॥10.33॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of letters I am the letter (अ) A; I am the Copulative of the classes of compounds; I Myself the undecaying Time; I am the supporter facing every direction;
+</details>
 </details>
 
 </div>
@@ -162,12 +190,18 @@ with faces everwhere.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.33 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अक्षराणामकारोऽस्मि द्वन्द्वः सामासिकस्य च ।  
+अहमेवाक्षयः कालो धाताहं विश्वतोमुखः ॥ ३३ ॥
 </details>
 </details>
 
@@ -251,6 +285,16 @@ facing on all sides.
 द्वन्द्वः the dual; सामासिकस्य among all compounds; च and; अहम् I; एव
 verily; अक्षयः the inexhaustible or everlasting; कालः time; धाता the dispenser; अहम् I; विश्वतोमुखः the Allfaced (or having faces in all directions).Commentary Among the alphabets I am the letter A. Among the various kinds of compounds used in Sanskrit language I am the Dvandva
 (union of the two); the copulative.Time here refers to the moment; the ultimate element of time or to Paramesvara; the Supreme Lord Who is the time of even time; since He is beyond time.As the Supreme Being is allpervading it is said that He has faces in all directions.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of letters I am the letter A and of compounds I am the Dvandva ; I Myself am eternal time, I am the universal dispenser.
+</details>
+
+<details><summary>Telang</summary>
+
+Among letters I am the letter A, and among the group of compounds the copulative compound. I myself am time inexhaustible, and I the creator whose faces are in all directions.
 </details>
 </details>
 

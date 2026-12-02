@@ -31,6 +31,11 @@ title_full = "028 युधिष्ठिरकी महिमा कहते
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Then that grandsire of the Bharatas, Bhishma the son of Sutanu, conversant with the Vedas, acquainted with the proprieties of time and place, and possessing a knowledge of every duty of morality, after the conclusion of Drona's speech, applauded the words of the preceptor and spake unto the Bharatas for their benefit these words consistent with virtue, expressive of his attachment to the virtuous Yudhishthira, rarely spoken by men that are dishonest, and always meeting with the approbation of the honest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शान्तनवो भीष्मो भरतानां पितामहः।  
@@ -79,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the words that Bhishma spake were thoroughly impartial and worshipped by the wise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +145,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the grandsire of the Kurus said, 'The words that the regenerate Drona acquainted with the truth of every affair hath uttered, are approved by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रधर्मरता नित्यं केशवानुगताः सदा।  
@@ -188,6 +203,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have no hesitation in saying so. Endued with every auspicious mark, observant of virtuous vows, possessed of Vedic lore, devoted to religious observances, conversant with various sciences, obedient to the counsels of the aged, adhering to the vow of truth, acquainted with the proprieties of time, observant of the pledge they have given (in respect of their exile), pure in their behaviour, ever adhering to the duties of the Kshatria order, always obedient to Kesava, high-souled, possessed of great strength, and ever-bearing the burthens of the wise, those heroic ones can never wither under misfortune.
+
+Aided by their own energy, sons of Pandu who are now leading a life of concealment in obedience to virtue, will surely never perish. It is even this that my mind surmiseth. Therefore, O Bharata, I am for employing the aid of honest counsel in our behaviour towards the sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र बुद्धिं प्रवक्ष्यामि पाण्डवान् प्रति भारत।  
@@ -237,6 +259,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It would not be the policy of any wise man to cause them to be discovered now by means of spies, what we should do unto the sons of Pandu, I shall say, reflecting with the aid of the intellect. Know that I shall say nothing from ill will to thee. People like me should never give such counsels to him that is dishonest, for only counsels (like those I would give) should be offered unto them that are honest. Counsels, however, that are evil, should under no circumstances be offered. He, O child, that is devoted to truth and obedient to the aged, he, indeed, that is wise, while speaking in the midst of an assembly, should under all circumstances speak the truth, if the acquisition of virtue be an object with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +356,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I should, therefore, say that I think differently from all those people here, in respect of the abode of Yudhishthira the just in this the thirteenth year of his exile. The ruler, O child, of the city or the province where king Yudhishthira resides cannot have any misfortune. Charitable and liberal and humble and modest must the people be of the country where king Yudhishthira resides.
+
+Agreeable in speech, with passions under control, observant of truth, cheerful, healthy, pure in conduct, and skilful in work must the people be of the country where king Yudhishthira resides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तात न तेषां हि राज्ञां भाव्यमसाम्प्रतम् ॥ १४ ॥  
@@ -366,6 +400,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The people of the place, where Yudhishthira is, cannot be envious or malicious, or vain, or proud, but must all adhere to their respective duties. Indeed, in the place where Yudhishthira resides, Vedic hymns will be chanted all around, sacrifices will be performed, the last full libations will always be poured, and gifts to Brahmanas will always be in profusion. There the clouds, without doubt, pour abundant rain, and furnished with good harvest the country will ever be without fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +496,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There the paddy will not be without grain, fruits will not be bereft of juice, floral garlands will not be without fragrance, and the conversation of men will always be full of agreeable words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणवन्ति च धान्यानि रसवन्ति फलानि च।  
@@ -476,6 +520,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There where king Yudhishthira resides, the breezes will be delicious, the meetings of men will always be friendly, and cause of fear there will be none.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +551,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There kine will be plentiful, without any of them being lean-fleshed or weak, and milk and curds and butter will all be savoury and nutritious.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावश्च बहुलास्तत्र न कृशा न च दुर्बलाः।  
@@ -522,6 +576,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There where king Yudhishthira resides, every kind of corn will be full of nutrition and every edible full of flavour. There where king Yudhishthira resides, the objects of all the senses, viz.,--taste, touch, smell, and hearing, will be endued with excellent attributes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणवन्ति च पेयानि भोज्यानि रसवन्ति च।  
@@ -541,6 +600,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There where king Yudhishthira resides, the sights and scenes will be gladdening. And the regenerate ones of that place will be virtuous and steady in observing their respective duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +630,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, in the country where the sons of Pandu may have taken up their abode during this thirteenth year of their exile, the people will be contented and cheerful, pure in conduct and without misery of any kind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +676,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Devoted to gods and guests and the worship of these with their whole soul, they will be fond of giving away, and filled with great energy, they will all be observant of eternal virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतातिथिपूजासु सर्वभावानुरागवान् ।  
@@ -632,6 +706,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There where king Yudhishthira resides, the people, eschewing all that is evil, will be desirous of achieving only what is good. Always observant of sacrifices and pure vows, and hating untruth in speech, the people of the place where king Yudhishthira may reside will always be desirous of obtaining what is good, auspicious and beneficial.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशुभाद्धि शुभप्रेप्सुरिष्टयज्ञः शुभव्रतः ।  
@@ -656,6 +735,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There where Yudhishthira resides, the people will certainly be desirous of achieving what is good, and their hearts will always incline towards virtue, and their vows being agreeable they themselves are ever-engaged in the acquisition of religious merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -716,6 +800,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O child, that son of Pritha in whom are intelligence and charity, the highest tranquillity and undoubted forgiveness, modesty and prosperity, and fame and great energy and a love for all creatures, is incapable of being found out (now that he hath concealed himself) even by Brahmanas, let alone ordinary persons.
+
+The wise Yudhishthira is living in close disguise in regions whose characteristics I have described. Regarding his excellent mode of life, I dare not say anything more.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् तत्र निवासं तु छन्नं यत्नेन धीमतः।  
@@ -747,6 +838,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reflecting well upon all this, do without loss of time what thou mayst think to be beneficial, O prince of the Kuru race, if indeed, thou hast any faith in me.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

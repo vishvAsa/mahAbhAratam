@@ -43,6 +43,11 @@ title = "29 सर्वभूतस्थमात्मानं"
 6.29 (i) On account of the similarity between one self and other selves when They are separated from Prakrti (i.e., the body), all selves are by Themselves only of the nature of knowledge. Inealities pertain only to Prakrti or the bodies they are embodied in. One whose mind is fixed in Yoga has the experience of the sameness of the nature of all the selves as centres of intelligence, the perceived difference being caused only by the body. When separated from the body all are alike because of their being forms of centres of intelligence. An enlightened Yogin therefore sees himself as abiding in all beings and all beings abiding in his self in the sense that he sees the similarity of the selves in himself and in every being. When one self is visualised, all selves become visulaised, because of the similarity of all selves. This is supported by the statements: 'He sees sameness everywhere' (6.29). The same is again referred to in, 'This Yoga of eality which has been declared by you'
 (6.33), and the statement 'The Brahman when uncontaminated is the same everywhere' (5.19).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The meditation-absorbed equal-seer everywhere, perceives ātma abiding in all beings and all beings abiding in ātma.'
+</details>
 </details>
 
 </div>
@@ -335,6 +340,7 @@ The fruit of this realization of the unity of the Self is being stated:
 तस्यान्यथासिद्धत्वादिति कृतमधिकेन।
 </details>
 
+
 <details><summary>रामरायः - २९</summary>
 
 सर्वेति। उत्कृष्टं फलमिति। एतेन पूर्वश्लोकोक्तं सुखं योगस्य न परमं फलम् , किन्त्ववान्तरफलमेवेति सूचितम्। आत्मानन्दानुभवशालिनोऽपि योगिनो ज्ञानाभावे पुनरुत्पत्तिप्रसङ्गात् , स्वानुभूयमानात्मानन्दस्यात्मत्वेन ज्ञानं विना तस्य कृत- कृत्यत्वाभावाच्च। तस्माद् यथा व्यवायस्य तात्कालिकसुखलाभोऽवान्तरफलं, पुत्रोत्पत्तिः प्रधानफलम् , तद्वद् योगस्य तात्कालिक- सुखलाभोऽवान्तरफलं, ज्ञानोत्पत्तिरेव प्रधानफलमिति। कीदृशं ज्ञानं योगस्य फलम्? अत आह— ब्रह्मात्मैकत्वदर्शनमिति। अहं ब्रह्मास्मीति ज्ञानमित्यर्थः। न ह्यस्माज्ज्ञानादन्यं\[न्यः\] सर्वसंसारविच्छेदे हेतुरस्तीत्याह— सर्वेति। अज्ञानकार्यस्य संसारस्य सम्यग्ज्ञानं विना न हि निवृत्तिः। अज्ञानकृतात्मानात्मतादात्म्याध्यासप्रयुक्तः स्थूलोऽहं, काणोऽहं, सुख्यहं, दुःख्यहमित्यादिसंसारः, अज्ञानकृत एव ईश्वराद्भिन्नोऽहं, ममेश्वरः शास्तेत्यादिसंसारश्च , अहं सच्चिदानन्दरूप आत्मा, न तु देहादिसङ्घातरूपः; अहं ब्रह्मैव, न तु तद्भिन्नः; ईश्वरश्च ब्रह्मैव, न तु तद्भिन्नः, चैतन्यरूपत्वात् ; एवं चाहमीश्वरादभिन्न एवेत्याकारकब्रह्मात्मैक्यज्ञानं विना नैव निवर्तते। न हि रज्जावारोपितः सर्पो रज्जुज्ञानं विना निवर्तते, येनात्मन्यारोपितः संसारः आत्मज्ञानं विना निवर्तेत। तस्माद् ब्रह्मात्मैकत्वज्ञानमेव संसारच्छेदकारणम् , न तु कर्मणाऽपि समुच्चयः, कर्मज्ञानयोः समुच्चयानुपपत्तेः, कर्मसंसारयोरविरोधाच्चेत्यसकृदुक्तं प्राक्। पुरुषः इति शेषः। योगयुक्तात्मा सन् , सर्वत्रसमदर्शनो भूत्वा, सर्वभूतस्थमात्मानं सर्वभूतानि आत्मनि च ईक्षते इत्यन्वयः। 
@@ -358,6 +364,23 @@ The fruit of this realization of the unity of the Self is being stated:
 [^१_३४२]: महाप्रलयः। अयमेव प्राकृतप्रलयः इत्युच्यते द्र. वेदान्तपरिभाषा विषयपरिच्छेदः। एतेषु आत्यन्तिकप्रलये एव सर्वभूतानामात्मनि लयः। स एव निरवशेषः। ‘एवमेवास्य परिद्रष्टुरिमाः षोडश कलाः पुरुषायणाः पुरुषं प्राप्यास्तं गच्छन्ति, भिद्येते चासां नामरूपे, पुरुष इत्येवं प्रोच्यते, स एषोऽकलोऽमृतो भवति’ (प्र.उ. ६.५) श्रुतेः, ‘अविभागो वचनात्’ (ब्र.सू. ४-२-१६) इति सूत्राच्च। अन्यत्र तु मायोपहितब्रह्मणि लयः। स च सावशेषः। 
 
 [[३४२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Self abiding in all beings, and all beings (abiding) in the Self, sees he whose self has been made steadfast by Yoga, who everywhere sees the same.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सर्वभूतस्थमिति । पुरुषं परमपुरुषार्थेन योजयति संघटयतीति योगः बहुजन्मकृतं पुण्यपुञ्जपरिपाकजन्यं प्रत्यग्दर्शनम् यस्मिन्सत्येवाप्रतिबन्धेन पुरुषस्य मोक्षस्तेन योगेन सम्यग्दर्शनेनैव युक्तः आत्मा मनो यस्य स योगयुक्तात्मा ब्रह्माकाराकारितान्तःकरणस्तत एव समदर्शनः समं समभावापन्नं विशेषग्रहणनिर्मुक्तं चिरकालयोगाभ्यासवशात्सर्वत्र सन्मात्रग्रहणशीलं दर्शनं यस्य स समदर्शनो ब्रह्मवित्तमः स्वयं सर्वभूतस्थं भवन्तीति भूतानि अधिष्ठानाग्रहणदोषेण ततः पृथक्सत्तावन्तीव प्रतीयमानान्यव्याकृतादीनि ब्रह्मादिस्तम्बान्तानि च यानि तेषु सर्वेषु भूतेषु ब्रह्माण्डे सूर्यवद्देहेषु प्रदीपवद् घटादिष्वाकाशवद्विकारात्मना तिष्ठतीति सर्वभूतस्थमात्मानं यथास्मिन् कार्यकारणसंघाते देहेन्द्रियप्राणमनोबुद्ध्यादीनां तद्धर्मतत्कर्मतदवस्थानां च साक्षित्वे सर्वप्रकाशकत्वेनाहमर्थतया निरभिमानेनाहं तिष्ठामि तथैव सर्वभूतेष्वपि भूततदवस्थातद्धर्मतत्कर्मादीनां साक्षित्वेन प्रकाशत्वेनाहमर्थत्वेनाविकारात्मनाहमेवैकरूपेण चैतन्यात्मना तिष्ठामीत्येवं भूतानुभूत्या स्वस्यैव सर्वत्र तथा स्थितिमनुभावयित्र्या स्वसद्भावं सर्वतो विनिश्चित्य सर्वभूतेषु प्रत्यग्रूपेण वर्तमानमात्मानं स्वमेकमेव समीक्षते सम्यगनुभवति । एवं सर्वभूतेष्वात्मैकत्वं विज्ञाय बाह्यनिर्विकल्पसमाधिनिष्ठानिष्पन्नाधिष्ठानयाथात्म्यविज्ञानबलेनात्मन्येव परिपूर्णे सच्चिदानन्दैकरसे निर्विकल्पे निराकारे निर्विशेषे स्वस्वरूपे सर्वभूतान्यव्याकृतादीनि स्थूलान्तानि सकार्याण्यात्ममात्राण्येव समीक्षते । यथाऽधिष्ठानविवेकविज्ञानेन घटशरावादीनि मृन्मात्राणि यथा जलतरङ्गफेनबुद्बुदादीनि मरुन्मात्राणि, यथा सर्पशिरडरःपृच्छादीनि रज्जुमात्राणि समीक्षते विवेकी पुरुषः, तथा ब्रह्मविदपि योगानुष्ठानसमुत्पन्नाप्रतिबद्धाद्वैतात्मविज्ञानबलेन सर्वाण्यपि च भूतान्यधिष्ठानाज्ञानतः प्रतीतान्यात्ममात्राण्येव समीक्षते । अहमेवेदं सर्वमिति सर्वमात्मानमेव साक्षादनुभवति नतु स्वस्मात्तेषां पृथक् सत्तां पश्यति, एवमाधाराधेयोभयात्मना प्रतीतमात्मानं नित्यशुद्धबुद्धमुक्तस्वभावमेकमेवाद्वितीयं निष्कलं निष्क्रियं शान्तमनन्तमपारसुखं पश्यति सर्वसंसारदुःखनिर्मुक्तमत इदमेव दर्शनं मुक्तेः परमकारणमिति सूचितं भवति । नतु योगः सांख्यं कर्म च स्तोत्रमन्त्रजपादि च । तथाच श्रुतिः- ऽसर्वभूतेषु चात्मानं सर्वभूतानि चात्मनि । संपश्यन् ब्रह्म परमं याति नान्येन हेतुनाऽ इति । एतेन संसारसागरनिमग्नात्मोद्धरणाय मुमुक्षोर्विदेहकैवल्यार्थिनः समाधिरवश्यं कर्तव्य इति सिद्धम् ।  
+उक्तरीत्या स्वात्मनः सर्वभूतस्थत्वं सर्वभूताधारत्वं च पश्यतो ब्रह्मविदश्च स्वस्य च स्वरूपेणैकत्वं बोधयितुं स्वस्यापि सर्वभूतस्थत्वं सर्वभूताधिवासत्वं च सूचयन्नेवमीश्वरस्य स्वस्य च स्वरूपेणैकत्वमेवाप्रतिबद्धवृत्त्या पश्यतो ब्रह्मविद्यतेस्तद्दर्शनस्य फलमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सर्वेति । संप्रज्ञातसमाधियोगेन युक्तः आत्मा ऽन्तःकरणं यस्य सो ऽयं योगयुक्तात्मा योगी स्वाविद्याद्वयविजृम्भितानन्तकोटिपिण्डाण्डोपेतब्रह्माण्डपटलाढ्याविद्यापादे सर्वत्र सर्वदा निम्नोन्नतत्वेन विषमभावं गते ऽपि तस्य त्रिपाद्ब्रह्माव्यतिरिक्तत्वेन समं त्रिपाद्ब्रह्माहमस्मीति दर्शनं ज्ञानं यस्य सोऽयं समदर्शनो भूत्वा स्वमात्मानं सर्वभूतस्थं सर्वेषां भूतानां प्रत्यग्रूपत्वेन ब्रह्मादिस्तम्बान्तहृदयाम्बुजमध्यस्थं पुनर्विनिमयेन ब्रह्मादिस्तम्बान्तभूतानि स्वस्मिन्प्रत्यगभिन्ने परमात्मनि चाभेदेनेक्षते । तदा ऽसंप्रज्ञातसमाधियोगी भवति । निष्कामकर्मयोगानुष्ठानजनितचित्तशुद्धिगम्यप्रत्यगभिन्नब्रह्मज्ञानप्राप्ये मयि सर्वं वसत्यहं सर्वत्र वसामीति प्रबोधबलेनाविद्याद्वयनिवृत्तितो निरतिशयानन्दलक्षणो मोक्षो भवतीत्यर्थः ।  
+एवमात्मैकत्वदर्शनस्य फलमाह-
 </details>
 </details>
 
@@ -384,6 +407,11 @@ The fruit of this realization of the unity of the Self is being stated:
 पुराणसमाख्यानादित्याह **तच्चे**ति। सर्वत्र समदर्शनः इत्यस्योक्तार्थतां
 गीतासम्मत्योपपादयति **सममि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He whose mind is given to contemplation, who equally perceives the Lord in everything, sees the Lord abiding in all beings and all beings abiding in the Lord.
+</details>
 </details>
 
 </div>
@@ -399,6 +427,12 @@ The fruit of this realization of the unity of the Self is being stated:
 <details><summary>शङ्करनारायणः</summary>
 
 6.29 Sarva - etc. Let him consider the Self to be entering into (i.e., inherent in and manifesting as) all beings as a perceiver (or as a subject); again let him unify all beings in the Self through his realisation of the Self as being object \[for them\]. As a result of this, there arises a capacity to observe eally and also arises the Yoga. This is in short what is meant here. The details have been dealt with by myself (Ag.) in \[my\] manual, like the bhedavadavidarana and \[my commentary\], the Devistotra-Vivarana; and hence they may be ascertained there only. The same idea is made clear \[as\] -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि ।  
+ईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः ॥ ३० ॥
 </details>
 </details>
 
@@ -485,6 +519,16 @@ and every-thing in his Self.
 all beings; च and; आत्मनि in the Self;,ईक्षते sees; योगयुक्तात्मा one who is harmonised by Yoga; सर्वत्र everywhere; समदर्शनः one who sees the same everywhere.Commentary The Yogi beholds through the eye of intuition
 (JnanaChakshus or DivyaChakshus) oneness or unity of the Self everywhere. This is a sublime and magnanimous vision indeed. He feels;
 All indeed is Brahman. He beholds that all beings are one with Brahman and that the Self and Brahman are identical.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The man whose mind is absorbed through Yoga and who sees the same (Brahman) everywhere, sees the Self in all beings and all beings in the Self.
+</details>
+
+<details><summary>Telang</summary>
+
+He who has devoted his self to abstraction, by devotion, looking alike on everything, sees the self abiding in all beings, and all beings in the self.
 </details>
 </details>
 

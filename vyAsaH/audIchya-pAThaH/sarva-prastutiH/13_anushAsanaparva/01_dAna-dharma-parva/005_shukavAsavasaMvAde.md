@@ -29,6 +29,11 @@ title_full = "005 स्वामिभक्त एवं दयालु प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O thou that knowest the truths of religion, I wish to hear of the merits of compassion, and of the characteristics of devout men. Do thou, O sire, describe them to me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनृशंस्यस्य धर्मज्ञ गुणान् भक्तजनस्य च।  
@@ -59,6 +64,11 @@ _युधिष्ठिरने कहा—_ धर्मज्ञ पित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, In this connection, this ancient legend, the story of Vasava and the high-minded Suka, is cited as an illustration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -78,6 +88,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the territories of the king of Kasi, a fowler, having poisoned arrows with him went out of his village on a hunting excursion in search of antelopes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +118,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of obtaining, meat, when in a big forest in pursuit of the chase, he discovered a drove of antelopes not far from him, and discharged his arrow at one of them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +174,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The arrows of that folder of irresistible arms, discharged for the destruction of the antelope, missed its aim and pierced a mighty forest-tree. The tree, violently pierced with that arrow tipped with virulent poison, withered away, shedding its leaves and fruits. The tree having thus withered a parrot that had lived in a hollow of its trunk all his life, did not leave his nest out of affection for the lord of the forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तीक्ष्णविषदिग्धेन शरेणातिबलात् क्षतः।  
@@ -199,6 +224,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Motionless and without food silent and sorrowful, that grateful and virtuous parrot also withered away with the tree.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्प्रचारो निराहारो ग्लानः शिथिलवागपि।  
@@ -219,6 +249,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The conqueror of Paka (Indra) was struck with wonder upon finding that high-souled, and generous-hearted bird thus uninfluenced by misery or happiness and possessing extraordinary resolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुदारं महासत्त्वमतिमानुषचेष्टितम् ।  
@@ -238,6 +273,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the thought arose in Sakra's mind,--How could this bird come to possess humane and generous feelings which are impossible in one belonging to the world of lower animals?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +335,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Perchance, there is nothing wonderful in the matter, for all creatures are seen to evince kindly and generous feelings towards others.--Assuming then the shape of a Brahmana, Sakra descended on the Earth and addressing the bird, said,--O Suka, O best of birds, the grand-daughter (Suki) of Daksha has become blessed (by having thee as her offspring).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ब्राह्मणवेषेण मानुषं रूपमास्थितः।  
@@ -314,6 +359,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I ask thee, for what reason dost thou not leave this withered tree?--Thus questioned, the Suka bowed unto him and thus replied:--Welcome to thee O chief of the gods, I have recognised thee by the merit of my austere penances--Well-done, well-done!--exclaimed the thousand-eyed deity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +435,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the latter praised him in his mind, saying,--O, how wonderful is the knowledge which he possesses.--Although the destroyer of Vala knew that parrot to be of a highly virtuous character and meritorious in action, he still enquired of him about the reason of his affection for the tree. This tree is withered and it is without leaves and fruits and is unfit to be the refuge of birds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवं शुभकर्माणं शुकं परमधार्मिकम्।  
@@ -430,6 +485,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why dost thou then cling to it?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्येऽपि बहवो वृक्षाः पत्रसंच्छन्नकोटराः।  
@@ -449,6 +509,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This forest, too, is vast and in this wilderness there are numerous other fine trees whose hollows are covered with leaves and which thou canst choose freely and to thy heart's content. O patient one exercising due discrimination in thy wisdom, do thou forsake this old tree that is dead and useless and shorn of all its leaves and no longer capable of any good.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +539,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'The virtuous Suka, hearing these words of Sakra, heaved a deep sigh and sorrowfully replied unto him, saying--O consort of Sachi, and chief of the gods, the ordinances of the deities are always to be obeyed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +584,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou listen to the reason of the matter in regard to which thou hast questioned me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +641,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here, within this tree, was I born, and here in this tree have I acquired all the good traits of my character, and here in this tree was I protected in my infancy from the assaults of my enemies. O sinless one, why art thou, in thy kindness, tampering with the principle of my conduct in life? I am compassionate, and devoutly intent on virtue, and steadfast in conduct.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुक्रोशो हि साधूनां महद्धर्मस्य लक्षणम्।  
@@ -617,6 +697,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kindliness of feeling is the great test of virtue amongst the good, and this same compassionate and humane feeling is the source of perennial felicity to the virtuous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नार्हसे मां सहस्राक्ष द्रुमं त्याजयितुं चिरात्।  
@@ -642,6 +727,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the gods question thee to remove their doubts in religion, and for this reason, O lord, thou hast been placed in sovereignty over them all. It behoves thee not, O thousand-eyed one, to advise me now to abandon this tree for ever. When it was capable of good, it supported my life. How can I forsake it now?--The virtuous destroyer of Paka, pleased with these well-meant words of the parrot, thus said to him:--I am gratified with thy humane and compassionate disposition.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य वाक्येन सौम्येन हर्षितः पाकशासनः।  
@@ -661,6 +751,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou ask a boon of me.--At this, the compassionate parrot craved this boon of him, saying,--Let this tree revive.--Knowing the great attachment of the parrot to that tree and his high character, Indra, well-pleased, caused the tree to be quickly sprinkled over with nectar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -733,6 +828,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that tree became replenished and attained to exquisite grandeur through the penances of the parrot, and the latter too, O great king, at the close of his life, obtained the companionship of Sakra by virtue of that act of compassion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुकश्च कर्मणा तेन आनृशंस्यकृतेन वै।  
@@ -757,6 +857,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus, O lord of men, by communion and companionship with the pious, people attain all the objects of their desire even as the tree die through its companionship with the parrot.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

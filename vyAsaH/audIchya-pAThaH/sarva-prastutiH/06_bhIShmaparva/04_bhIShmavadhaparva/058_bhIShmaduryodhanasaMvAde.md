@@ -140,6 +140,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Then those kings, excited with rage, beholding Phalguni in battle, surrounded him on all sides with many thousands of cars. And having, O Bharata surrounded him with multitudinous division of cars, they shrouded him from all sides with many thousands of shafts. And bright lances of sharp points, and maces, and clubs endued with spikes, and bearded darts and battle-axes, and mallets and bludgeons they hurled at Phalguni's car, excited with rage. And that shower of weapons approaching (towards him) like a flight of locusts, Pritha's son checked on all sides with his gold-decked arrows. And beholding there on that occasion the superhuman lightness of hand that Vibhatsu possessed, the gods, the Danavas, the Gandharvas, the Pisachas, the Uragas and the Rakshasas eulogised Phalguni, O king, saying,--'Excellent, Excellent.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तल्लाघवं दृष्ट्‌वा बीभत्सोरतिमानुषम् ॥ ५ ॥  
@@ -169,6 +174,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the heroic Gandharvas along with Suvala's son with a large force surrounded Satyaki and Abhimanyu. Then the brave warriors led by Suvala's son from anger, cut into pieces the excellent car of the Vrishni hero, with weapons of diverse kinds. And in course of that fierce conflict, Satyaki, abandoning that car of his, speedily mounted on Abhimanyu's car, O chastiser of foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिश्चाभिमन्युश्च महत्या सेनया वृतौ।  
@@ -194,6 +204,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those two, mounted on the same car, then began to speedily slaughter the army of Suvala's son with straight arrows of sharp points.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +276,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Drona and Bhishma, steadily struggling in battle, began to slaughter the division of king Yudhishthira the just, with sharp shafts furnished with the feathers of the Kanka bird.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणभीष्मौ रणे यत्तौ धर्मराजस्य वाहिनीम्।  
@@ -280,6 +300,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the son of Dharma and two other sons of Pandu by Madri, in the very sight of the whole army, began to grind the division of Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +326,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the battle that took place there was fierce and awful, making the hair stand on end, like the terrible battle that took place between the gods and the Asuras in days of yore.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रासीत् सुमहद् युद्धं तुमुलं लोमहर्षणम्।  
@@ -321,6 +351,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhimasena and Ghatotkacha, both achieved mighty feats. Then Duryodhana, approaching, checked them both. And the prowess we then beheld of Hidimva's son was exceedingly wonderful, insomuch that he fought in battle, O Bharata, transcending his very father. And Bhimasena, the son of Pandu, excited with wrath, pierced the vindictive Duryodhana in the breast, with an arrow, smiling the while. Then king Duryodhana, afflicted by the violence of that blow, sat down on the terrace of his car and swooned away. And his charioteer then, beholding him senseless, speedily bore him away, O king, from battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +403,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then the troops that supported Duryodhana broke and fled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +469,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thereupon Bhima, smiting that Kuru army thus flying away in all directions, with sharp-pointed shafts, pursued it behind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तां कौरवीं सेनां द्रवमाणां समन्ततः।  
@@ -449,6 +494,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Prishata's son (Dhrishtadyumna), that foremost of warriors, and Pandu's son king Yudhishthira, the just, in the very sight, O Bharata, of both Drona and Ganga's son, slew their army with sharp shafts capable of slaying hostile forces. That host of thy son, thus flying away in battle, those mighty car-warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +526,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhishma and Drona were incapable of checking. For though attempted to be checked by Bhishma and the high-souled Drona, that host fled away in the very sight of Drona and Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -530,6 +585,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then when (those) thousand of car-warriors fled away in all directions, Subhadra's son and that bull of Sini's race, both stationed on the same car, began, O chastiser of foes, to slaughter the army of Suvala's son of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथसहस्रेषु विद्रवत्सु ततस्ततः ॥ २३ ॥  
@@ -559,6 +619,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sini's grandson and that bull of Kuru's race looked resplendent like the sun and the moon when together in the firmament after the last lunation of the dark fortnight has passed away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुशुभाते तदा तौ तु शैनेयकुरुपुङ्गवौ।  
@@ -578,6 +643,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then Arjuna also, O king, excited with rage, showered arrows on thy army like the clouds pouring rain in torrents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -599,6 +669,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Kaurava army, thus slaughtered in battle with the shafts of Partha, fled away, trembling in grief and fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यमानं ततस्तत्र शरैः पार्थस्य संयुगे।  
@@ -618,6 +693,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding the army flying away, the mighty Bhishma and Drona, excited with rage and both desirous of Duryodhana's welfare sought to cheek it. Then king Duryodhana himself, comforting the combatants, checked that army, then flying away in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -658,6 +738,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thereupon all the mighty Kshatriya car-warriors stopped, each at the spot where he saw thy son. And then others among the common soldiers, beholding them stop, stopped of their own accord, O king, from shame and desire of displaying their courage unto one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +796,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the impetuosity, O king, of that army thus rallied to the fight resembled that of the surging sea at the moment of the moon's rise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरावर्ततां तेषां वेग आसीद् विशाम्पते।  
@@ -737,6 +827,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And king Duryodhana, beholding that army of his rallied for the fight, quickly repaired to Santanu's son Bhishma and said these words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संनिवृत्तांस्ततस्तांस्तु दृष्ट्‌वा राजा सुयोधनः।  
@@ -758,6 +853,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'O grandsire, listen to what I say, O Bharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -912,6 +1012,11 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When, O son of Kuru, thou art alive, and Drona, that foremost of persons conversant with weapons, along with his son and with all our other friends (is alive), and then that mighty bowman Kripa also is alive, I do not regard it as at all creditable that my army should thus fly away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुशोऽसि मया राजंस्तथ्यमुक्तो हितं वचः।  
@@ -931,6 +1036,13 @@ _संजयने कहा—_ राजन्! तदनन्तर वे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not regard the Pandavas to be, by any means, a match for thee or for Drona, in battle, or for Drona's son, or for Kripa. Without doubt, O grandsire, the sons of Pandu are being favoured by thee, inasmuch as thou forgivest, O hero, this slaughter of my army. Thou shouldst have told me, O king, before this battle took place, that thou wouldst not fight with the Pandavas. Hearing such words from thee, as also from the preceptor, O Bharata, I would then have, with Karna, reflected upon what course I should pursue.
+
+If I do not deserve to be abandoned by you two in battle, then, O bulls among men, do ye fight according to the measure of your prowess. Hearing these words, Bhishma, laughing repeatedly, and turning up his eyes in wrath, said to thy son, 'Many a time, O king, have I said unto thee words worthy of thy acceptance and fraught with thy good. The Pandavas are incapable of being vanquished in battle by the very gods with Vasava amongst them. That, however, which my aged self is capable of doing, I will do to the extent of my power, O best of kings, in this battle. Witness it now with thy kinsmen. Today, in the very sight of all, alone I shall check the sons of Pandu at the head of their troops and with all their kinsfolk.' Thus addressed by Bhishma, thy son, O king, filled with delight, caused conches to be blown and drums to be beaten. And the Pandavas also, O king, hearing that loud uproar, blew their conches, and caused their drums and cymbals to be played upon."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

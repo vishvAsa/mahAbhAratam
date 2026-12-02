@@ -29,6 +29,11 @@ title_full = "011 अर्जुनका पक्षिरूपधारी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'In this connection an old history is cited, viz., the discourse between certain ascetics and Sakra, O bull of Bharata's race! A number of well-born Brahmana youth of little understanding, without the hirsute honours of manhood, abandoning their homes, came to the woods for leading a forest life. Regarding that to be virtue, those youths of abundant resources became desirous of living as Brahmacharins, having abandoned their brothers and sires. It so happened that Indra became compassionate towards them. Assuming the form of a golden bird, the holy Sakra addressed them, saying, 'That which is done by persons that eat the remnants of a sacrifice is the most difficult of acts that men can achieve. Such an act is highly meritorious. The lives of such men are worthy of every praise. Having attained the object of life, those men, devoted to virtue obtain the highest end.' Hearing these words, the Rishis said, 'Lo, this bird applauds those that subsist upon the remnants of sacrifices. He informs us of it, for we live upon such remnants.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रैवोदाहरन्तीममितिहासं पुरातनम् ।  
@@ -169,6 +174,11 @@ _ऋषि बोले—_ अहो! यह पक्षी तो विघ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The bird then said, 'I do not applaud you.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं युष्मान् प्रशंसामि पंकदिग्धान् रजस्वलान्।  
@@ -259,6 +269,11 @@ _पक्षीने कहा—_ यदि आपलोग मुझपर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye are stationed with mire and very impure. Living upon offals, ye are wicked.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणुमस्ते वचस्तात पन्थानो विदितास्तव।  
@@ -289,6 +304,21 @@ _ऋषि बोले—_ तात! हम तुम्हारी बात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye are not persons subsisting upon the remnants of sacrifice.' [^g12_12_11_1_n1]
+
+[^g12_12_11_1_n1]: The meaning is that they who perform sacrifice and partake of the sacrificial food after offering it unto gods and guests, acquire such religious merit that the like of it cannot be acquired by other men. Sacrifice, therefore, is the highest act in life and the most meritorious that man call do.
+
+"The Rishis said, 'We regard this our course of life to be highly blessed. Tell us, O bird, what is for our good. Thy words inspire us with great faith.'
+
+"The bird said, 'If you do not refuse me your faith by arraying yourselves against your better selves, then I shall tell you words that are true and beneficial.'
+
+"The Rishis said, 'We shall listen to thy words, O sire, for the different paths are all known to thee. O thou of righteous soul, we desire also to obey thy commands. Instruct us now.'
+
+"The bird said, 'Among quadrupeds the cow is the foremost.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुष्पदां गौः प्रवरा लोहानां काञ्चनं वरम्।  
@@ -308,6 +338,11 @@ _पक्षीने कहा—_ चौपायोंमें गौ श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of metals, gold is the foremost.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +372,11 @@ _पक्षीने कहा—_ चौपायोंमें गौ श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of words, mantras, and of bipeds, the Brahmanas, are the foremost. These mantras regulate all the rites of a Brahmana's life beginning with those appertaining to birth and the period after it, and ending with those appertaining to death and the crematorium. These Vedic rites are his heaven, path, and foremost of sacrifices. If it were otherwise, how could I find the acts (of persons in quest of heaven) become successful through mantras? He who, in this world, adores his soul, firmly regarding it to be a deity of a particular kind, obtains success consistent with the nature of that particular deity. The seasons measured by half the months lead to the Sun, the Moon, or the Stars. These three kinds of success, depending upon action are desired by every creature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +446,11 @@ _पक्षीने कहा—_ चौपायोंमें गौ श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The domestic mode of life is very superior and sacred and is called the field (for the cultivation) of success. By what path do those men go that censure action?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देववंशान् पितृवंशान् ब्रह्मवंशांश्च शाश्वतान्।  
@@ -430,6 +475,11 @@ _पक्षीने कहा—_ चौपायोंमें गौ श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of little understanding and deprived of wealth, they incur sin. And since those men of little understanding live by abandoning the eternal paths of the gods, the paths of the Rishis, and the paths of Brahma, therefore, they attain to paths disapproved of by the Srutis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -506,6 +556,11 @@ _पक्षीने कहा—_ चौपायोंमें गौ श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is an ordinance in the mantras which says, 'Ye sacrificer, perform the sacrifice represented by gifts of valuable things. I wilt give thee happiness represented by sons, animals, and heaven!'--To live, therefore, in accordance with ordinance is said to be the highest asceticism of the ascetics. Therefore, ye should perform such sacrifices and such penances in the shape of gifts. The due performance of these eternal duties, viz., the worship of the gods, the study of the Vedas, and the gratification of the Pitris, as also regardful services unto the preceptors--these are called the austerest of penances. The gods, by performing such exceedingly difficult penances, have obtained the highest glory and power. I, therefore, tell you to bear the very heavy burthen of the duties of domesticity. Without doubt, penances are the foremost of all things and are the root of all creatures. Asceticism, however, is to be obtained by leading a life of domesticity, upon which depends everything.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपः श्रेष्ठं प्रजानां हि मूलमेतन्न संशयः।  
@@ -530,6 +585,11 @@ _पक्षीने कहा—_ चौपायोंमें गौ श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that eat the remnants of feasts, after duly apportioning the food morning and evening among kinsmen, attain to ends that are exceedingly difficult of attainment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +623,11 @@ _पक्षीने कहा—_ चौपायोंमें गौ श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are called eater of the remnants of feasts who eat after having served guests and gods and Rishis and kinsmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +666,11 @@ _पक्षीने कहा—_ चौपायोंमें गौ श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, those persons that are observant of their own duties, that practise excellent vows and are truthful in speech, become objects of great respect in the world, with their own faith exceedingly strengthened.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् स्वधर्ममास्थाय सुव्रताः सत्यवादिनः।  
@@ -626,6 +696,19 @@ _पक्षीने कहा—_ चौपायोंमें गौ श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Free from pride, those achievers of the most difficult feats attain to heaven and live for unending time in the regions of Sakra.' [^g12_12_11_5_n1] [^g12_12_11_5_n2] [^g12_12_11_5_n3]
+
+[^g12_12_11_5_n1]: The iti after vadi is really eti, the absence of sandhi in the proper form is Arsha. Literally rendered, the line becomes,--According to the manner in which the person of firm conviction approaches the Soul, is the success that he gets here. As the Srutis declare, if one firmly regards oneself to be Siva, the success one attains here and hereafter is after the kind of that deity.
+
+[^g12_12_11_5_n2]: The brevity of such passages is the chief obstacle to their clear comprehension. Fortunately the allusions are very plain. What is meant is that those who die during the lighted fortnights of the summer solstice attain to solar regions of bliss. Those that die during the dark fortnights of the winter solstice, attain to lunar regions. These last have to return after passing their allotted periods of enjoyment and happiness. While those that are freed from attachments, whatever the time of their Death, go to Stellar regions which are equal to that of Brahma.
+
+[^g12_12_11_5_n3]: Without attaining to the companionship of the gods and Pitris, and without obtaining Brahma, they sink in the scale of being and become worms and vermin.
+
+"Arjuna continued, 'Those ascetics then, hearing these words that were beneficial and fraught with righteousness, abandoned the religion of renunciation, saying, 'There is nothing in it,' and betook themselves to a life of domesticity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिदिवं प्राप्य शक्रस्य स्वर्गलोके विमत्सराः।  
@@ -650,6 +733,11 @@ _पक्षीने कहा—_ चौपायोंमें गौ श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O thou that are conversant with righteousness, calling to thy aid that eternal wisdom, rule the wide world, O monarch that is now destitute of foes.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

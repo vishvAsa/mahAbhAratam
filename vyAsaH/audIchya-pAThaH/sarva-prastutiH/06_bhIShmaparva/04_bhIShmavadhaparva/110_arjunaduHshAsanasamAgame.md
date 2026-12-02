@@ -31,6 +31,11 @@ title_full = "110 अर्जुनके प्रोत्साहनसे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Arjuna then, O king, beholding the prowess of Bhishma in battle, addressed Sikhandin saying, 'Proceed towards the grandsire. Thou shouldst not entertain the slightest fear of Bhishma today. Even I will throw him down from his excellent car by means of my sharp shafts'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्तु रणे राजन् दृष्ट्‌वा भीष्मस्य विक्रमम्।  
@@ -58,6 +63,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by Partha, Sikhandin, O bull of Bharata's race, having heard those words, rushed at the son of Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु पार्थेन शिखण्डी भरतर्षभ।  
@@ -78,6 +88,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And so Dhrishtadyumna also, O king, and the mighty car-warrior Abhimanyu, having heard those words of Partha, joyfully rushed at Bhishma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नस्तथा राजन् सौभद्रश्च महारथः।  
@@ -97,6 +112,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And old Virata and Drupada, and Kuntibhoja also, clad in mail, rushed at Bhishma in the very sight of thy son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +145,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Nakula, Sahadeva, and the valiant king Yudhishthira also, and all the rest of the warriors, O monarch, rushed against Bhishma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलः सहदेवश्च धर्मराजश्च वीर्यवान्।  
@@ -152,6 +177,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards thy warriors O king, that rushed, according to the measure of their might and courage, against those mighty car-warriors (of the Pandava army) united together, listen to me as I speak (of them) unto thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्युद्ययुस्तावकाश्च समेतांस्तान् महारथान् ॥ ७ ॥  
@@ -177,6 +207,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like a young tiger attacking a bull, Chitrasena, O king, rushed against Chekitana who in that battle was proceeding for getting at Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +239,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kritavarman, O king, resisted Dhrishtadyumna who had reached the presence of Bhishma and who was exerting himself with great activity and vigour in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नं महाराज भीष्मान्तिकमुपागतम् ॥ ९ ॥  
@@ -229,6 +269,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Somadatta's son, O monarch, with great activity, resisted Bhimasena excited with fury and desirous of slaying Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +301,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly Vikarna, desirous of (protecting) Bhishma's life, resisted the brave Nakula who was scattering innumerable arrows around.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव नकुलं शूरं किरन्तं सायकान् बहून् ॥ ११ ॥  
@@ -281,6 +331,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so, O king, Kripa the son of Saradwat, excited with rage, resisted Sahadeva proceeding towards Bhishma's car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +363,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty Durmukha rushed at that Rakshasa of cruel deeds, viz., the mighty son of Bhishmasena, desirous of Bhishma's slaughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसं क्रूरकर्माणं भैमसेनिं महाबलम् ॥ १३ ॥  
@@ -333,6 +393,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy son Duryodhana himself resisted Satyaki proceeding to battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +425,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sudakshina the ruler of the Kamavojas, O king, resisted Abhimanyu, O monarch, who was proceeding towards Bhishma's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युं महाराज यान्तं भीष्मरथं प्रति।  
@@ -379,6 +449,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Aswatthaman, O king, excited with rage, resisted old Virata and Drupada, those two chastisers of foes united together.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +481,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bharadwaja's son, exerting himself with vigour in battle, resisted the eldest Pandava, that is to say, king Yudhishthira the just, who was desirous of Bhishma's death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा पाण्डुसुतं ज्येष्ठं भीष्मस्य वधकाङ्‌क्षिणम्।  
@@ -426,6 +506,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that great bowman, viz., Dussasana, in that battle, resisted Arjuna who was rushing with great speed, with Sikhandin before him, desirous of coming upon Bhishma, O monarch, and illuminating the ten quarters (with his bright weapons).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +574,13 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And other warriors of thy army resisted in that great battle other mighty car-warriors of the Pandavas proceeding against Bhishma. Dhrishtadyumna, that mighty car-warrior, excited with rage, rushed against Bhishma alone and addressing the troops, repeatedly said in a loud voice, 'There, Arjuna, that delighter of Kuru's race, is proceeding against Bhishma in battle. Rush ye against Ganga's son.
+
+Be not afraid. Bhishma will not be able to attack you in battle. Vasava himself cannot venture to fight with Arjuna in battle. What therefore, need be said of Bhishma who, though possessed of bravery in battle, is feeble and old."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नस्तु सैन्यानि प्राक्रोशत पुनः पुनः ॥ २० ॥  
@@ -523,6 +615,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of their commander, the mighty car-warriors of the Pandava army, filled with joy, rushed towards the car of Ganga's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति सेनापतेः श्रुत्वा पाण्डवानां महारथाः ॥ २३ ॥  
@@ -548,6 +645,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many foremost of men, however, of thy army cheerfully received and resisted those heroes coming towards Bhishma like impetuous mass of living energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +682,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That mighty car-warrior, Dussasana, abandoning all fears, rushed against Dhananjaya, desirous of protecting the life of Bhishma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनो महाराज भयं त्यक्त्वा महारथः ॥ २५ ॥  
@@ -606,6 +713,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And so the heroic Pandavas also, O king, rushed in. battle against thy sons, those mighty car-warriors, stationed about Bhishma's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पाण्डवाः शूरा गाङ्गेयस्य रथं प्रति ॥ २६ ॥  
@@ -631,6 +743,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then, O king we beheld a highly wonderful incident, viz., that Partha, having proceeded as far as Dussasana's car, could not advance further.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -692,6 +809,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the continent resists the surging sea, even so did thy son (Dussasana) resist the angry son of Pandu. Both of them were foremost of car-warriors. Both of them, O Bharata, were invincible. Both of them, in beauty and splendour, O Bharata, resembled the Sun or the Moon. Both of them were excited with wrath. And each of them desired to slay the other. And they encountered each other in dreadful battle like Maya and Sakra in days of old.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ तौ रथिनां श्रेष्ठावुभौ भारत दुर्जयौ ॥ २९ ॥  
@@ -723,6 +845,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Dussasana, O king, in that battle pierced the son of Pandu with three shafts and Vasudeva with twenty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनो महाराज पाण्डवं विशिखैस्त्रिभिः ॥ ३१ ॥  
@@ -748,6 +875,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna, excited with rage upon beholding him of Vrishni's race thus afflicted, pierced Dussasana with a hundred shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -775,6 +907,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These, penetrating through the latter's armour, drank his blood in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तस्य कवचं भित्त्वा पपुः शोणितमाहवे ॥ ३३ ॥  
@@ -801,6 +938,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Dussasana, excited with wrath, pierced Partha with five shafts. And once more, O chief of the Bharatas, he pierced Arjuna in the forehead with three sharp shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनस्त्रिभिः क्रुद्धः पार्थं विव्याध पत्रिभिः।  
@@ -820,6 +962,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with those shafts sticking to his forehead, the son of Pandu looked beautiful in that battle, like Meru, O king with its tall crests.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -841,6 +988,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That great bowman, viz., Partha, then thus deeply pierced by thy son wielding the bow, looked resplendent in that battle like a flowering Kinsuka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽतिविद्धो महेष्वासः पुत्रेण तव धन्विना।  
@@ -860,6 +1012,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Pandu then, excited with rage, afflicted Dussasana, like Rahu inflamed with rage on the fifteenth day of the lighted fortnight afflicting the Moon at full.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -886,6 +1043,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus afflicted by that mighty warrior, thy son, O king, pierced Partha in that battle with many shafts whetted on stone and winged with the features of the Kanka bird.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1005,6 +1167,13 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Partha, cutting off Dussasana's bow and splitting his car with three shafts, sped at him many fierce arrows resembling the darts of Death. Thy son, however, cut off all those shafts of Partha exerting himself with vigour before they could reach him. All this seemed highly wonderful. Then thy son pierced Partha with many shafts of great sharpness.
+
+Then Partha, excited with rage in that battle, placed on his bowstring a number of shafts whetted on stone and furnished with wings of gold and aiming them, sped them all at his foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थं च निशितैर्बाणैरविध्यत् तनयस्तव।  
@@ -1032,6 +1201,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These, O king, penetrated the body of that high-souled warrior, like swans, O monarch, diving into a lake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यमज्जंस्ते महाराज तस्य काये महात्मनः ॥ ४४ ॥  
@@ -1058,6 +1232,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus afflicted by the high-souled son of Pandu, thy son avoiding Partha, quickly proceeded to the car of Bhishma. Indeed, Bhishma then became an island unto him who was thus sinking into fathomless waters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1094,6 +1273,11 @@ _संजय कहते हैं—_ राजन्! रणभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Regaining consciousness then, thy son, O monarch, endued with heroism and prowess, once more began to resist Partha with sharp arrows like Purandara resisting (the Asura) Vritra. Of huge form, thy son began to pierce Arjuna, but the latter was scarcely pained (at all this)."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

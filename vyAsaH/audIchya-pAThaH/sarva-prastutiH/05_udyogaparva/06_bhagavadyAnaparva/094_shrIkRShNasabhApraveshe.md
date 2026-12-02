@@ -56,6 +56,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'In such conversation between those two distinguished persons, both of whom were endued with great intelligence, that night, lit with bright stars, passed away. Indeed, the night passed away against the wishes of the illustrious Vidura, who had been listening to the varied conversation of Krishna fraught with virtue, profit, and desire, and made up of delightful words and syllables of agreeable import; and also those of Krishna himself, of 'immeasurable prowess, listening to discourses equal in style and character.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मार्थकामयुक्ताश्च विचित्रार्थपदाक्षराः ।  
@@ -78,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, at early dawn a band of choristers and bards gifted with melodious voices, awoke Kesava with sweet sounds of conchs and cymbals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु स्वरसम्पन्ना बहवः सूतमागधाः।  
@@ -98,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And rising from bed, Janardana of Dasarha's race, that bull amongst all the Sattwatas, went through all the customary acts of the morning. And having cleansed himself by a bath, recited the sacred Mantras and poured libations of clarified butter on the sacrificial fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्थाय दाशार्ह ऋषभः सर्वसात्वताम्।  
@@ -117,6 +132,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Madhava decked his person and began to worship the rising sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +166,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while the unvanquished Krishna of Dasarha's race was still engaged in his morning devotions, Duryodhana and Suvala's son Sakuni came to him and said, 'Dhritarashtra is seated in his court, with all the Kurus headed by Bhishma and with all the kings of the earth. They are all soliciting thy presence, O Govinda, like the celestials in heaven desiring the presence of Sakra himself,--thus addressed, Govinda greeted them both with sweet and courteous enquiries.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +213,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the sun had risen a little higher, Janardana, that chastiser of foes, summoning a number of Brahmanas, made them presents of gold and robes and kine and steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विमल आदित्ये ब्राह्मणेभ्यो जनार्दनः।  
@@ -209,6 +239,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 12–15)</summary>
+
+And after he had thus given away much wealth and taken his seat, his driver (Daruka) came and saluted that unvanquished hero of Dasarha's race. And Daruka soon returned with his master's large and blazing car furnished with rows of tinkling bells and harnessed with excellent steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +423,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And understanding that his handsome car adorned with every ornament and producing a rattle, deep as the rumbling of the mighty masses of clouds, was ready, the high-souled Janardana, that delighter of all the Yadavas, walking round the sacred fire and a band of Brahmanas, and putting on the gem known by the name of Kaustubha, and blazing with beauty, surrounded by the Kurus, and well-protected by the Vrishnis, mounted on it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुपस्थितमाज्ञाय रथं दिव्यं महामनाः।  
@@ -412,6 +452,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vidura, conversant with all the precepts of religion, followed on his own car that scion of Dasarha's race, that foremost of all living creatures, that first of all persons gifted with intelligence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वारुरोह दाशार्हं विदुरः सर्वधर्मवित्।  
@@ -432,6 +477,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Duryodhana and Suvala's son Sakuni also, on one car followed Krishna, that chastiser of foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनः कृष्णं शकुनिश्चापि सौबलः।  
@@ -451,6 +501,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 18–20)</summary>
+
+And Satyaki and Kritavarman and the other mighty car-warriors of the Vrishni race, all rode behind Krishna on cars and steeds and elephants. And, O king, the handsome cars of those heroes, adorned with gold and drawn by excellent steeds and each producing a loud rattle, as they moved forward, shone brilliantly.
+
+And Kesava, endued with great intelligence, and beaming with beauty, soon came upon a broad street that had previously been swept and watered, and that was fit to be used by the highest of kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +591,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 21–22)</summary>
+
+And when that scion of Dasarha's race set out, cymbals began to play, and conchs began to be blown, and other instruments also to pour forth their music.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रयाते दाशार्हे प्रावाद्यन्तैकपुष्कराः।  
@@ -579,6 +641,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And great number of youthful heroes, foremost in the world for heroism, and possessed of lion-like prowess, proceeded, surrounding Sauri's car. And many thousands of soldiers, attired in a variegated dresses, bearing swords and lances and axes, marched in advance of Kesava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्ये बहुसाहस्रा विचित्राद्भुतवाससः ।  
@@ -599,6 +666,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there were full five hundred elephants, and cars by thousands, that followed that unvanquished hero of Dasarha's race while he proceeded.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजाः पञ्चशतास्तत्र रथाश्चासन् सहस्रशः।  
@@ -618,6 +690,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 25–26)</summary>
+
+And, O chastiser of foes, all the citizens of the capital, of all ages and both sexes, desirous of beholding Janardana came out into the streets.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -659,6 +736,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the terraces and balconies of the houses were so thronged by ladies that the houses were on the point of falling down with the weight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पूज्यमानः कुरुभिः संशृण्वन्‌ मधुराः कथाः।  
@@ -679,6 +761,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And worshipped by the Kurus, and listening to various sweet speeches, and returning the greetings of all as each deserved, Kesava went along the street, casting his eyes on all. And at last, when Kesava reached the Kuru court, his attendants loudly blew their conchs and trumpets and filled the welkin with that blare.
+
+And, thereupon, that whole assembly of kings, of immeasurable prowess, trembled with delight at the expectation of soon setting their eyes on Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सभां समासाद्य केशवस्यानुयायिनः।  
@@ -698,6 +787,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hearing the rattle of his car, that rumbled like the deep roll of rain-charged clouds, the monarchs understood Krishna to be near, and the hair of their bodies stood erect with delight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -722,6 +816,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having reached the gate of the court, Sauri, that bull among the Satwatas, alighting from his car, that resembled the summit of Kailasa, entered the court which looked like a mass of newly-risen clouds, and blazed forth with beauty, and resembled the very abode of the great Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +856,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that illustrious hero entered the court, arm-in-arm with Vidura and Satyaki on either side, and overshadowing with his own the splendour of all the Kurus, like the sun overshadowing the radiance of lesser lights in the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाणौ गृहीत्वा विदुरं सात्यकिं च महायशाः।  
@@ -783,6 +887,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And before Vasudeva sat Karna and Duryodhana, while behind him were seated the Vrishnis with Kritavarman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्रतो वासुदेवस्य कर्णदुर्योधनावुभौ ।  
@@ -802,6 +911,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhishma and Drona, and others with Dhritarashtra were on the point of rising up from their seats for honouring Janardana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -823,6 +937,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, as soon as he, of Dasarha's race, came, the illustrious blind monarch, Drona and Bhishma, all rose up from their seats.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यागच्छति दाशार्हे प्रज्ञाचक्षुर्नरेश्वरः ।  
@@ -842,6 +961,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 37–38)</summary>
+
+And when that mighty ruler of men, king Dhritarashtra, rose up from his seat, those kings by thousands around him all rose up also.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -883,6 +1007,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at Dhritarashtra's command, a seat beautiful all over, and adorned with gold, had been kept there for Krishna, And after taking his seat, Madhava smilingly greeted the king, and Bhishma, and Drona, and all other rulers, each according to his age.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्मयमानस्तु राजानं भीष्मद्रोणौ च माधवः।  
@@ -902,6 +1031,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the kings of the earth, and all the Kurus also, beholding Kesava arrived in that assembly, worshipped him duly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -926,6 +1060,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as that chastiser of foes, that vanquisher of hostile cities, that hero of Dasarha's race, was seated there, he beheld the Rishis whom he had seen while proceeding to Hastinapur, staying in the firmament. And beholding those Rishis with Narada at their head, he of Dasarha's race, slowly addressed Bhishma the son of Santanu, saying, 'O king, the Rishis have come to see this earthly conclave of ours. Invite them with offer of seats and abundant courtesy, for if they are not seated, no one here is capable of taking his seat. Let proper worship, therefore, be speedily offered unto these Rishis with souls under proper control. And beholding the Rishis then at the gate of the palace, Santanu's son quickly ordered the servants to bring seats for them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तिष्ठन् स दाशार्हो राजमध्ये परंतपः।  
@@ -948,6 +1087,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 43–44)</summary>
+
+And soon enough they brought large and beautiful seats embroidered with gold and set with gems.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -997,6 +1141,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after the Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसनान्यथ मृष्टानि महान्ति विपुलानि च ॥ ४५ ॥  
@@ -1022,6 +1171,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, had taken their seats and accepted the Arghyas offered to them, Krishna took his seat, so also all the kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1049,6 +1203,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Dussasana gave an excellent seat to Satyaki, while Vivingsati gave another golden one to Kritavarman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनः सात्यकये ददावासनमुत्तमम् ॥ ४७ ॥  
@@ -1074,6 +1233,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And not far from where Krishna sat, that illustrious and wrathful pair, Karna and Duryodhana, sat together on the same seat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1101,6 +1265,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sakuni, the king of Gandhara, surrounded by the chiefs of his country, sat there, O king, with his son beside him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धारराजः शकुनिर्गान्धारैरभिरक्षितः ॥ ४९ ॥  
@@ -1126,6 +1295,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the high-souled Vidura sat on a begemmed seat covered with a white deer-skin that almost touched Krishna's seat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1153,6 +1327,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all the kings in the assembly, although they gazed at Janardana of Dasarha's race for a long while, were not, however, gratified with their gaze, like drinkers of the Amrita, that are never satiated with quaffing measure after measure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिरस्य दृष्ट्वा दाशार्हं राजानः सर्व एव ते ॥ ५१ ॥  
@@ -1179,6 +1358,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Janardana attired in yellow robes having the complexion of the Atasi flower, sat in the midst of that assembly like a sapphire mounted on gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतसीपुष्पसंकाशः पीतवासा जनार्दनः ॥ ५२ ॥  
@@ -1204,6 +1388,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 54–63)</summary>
+
+And after Govinda had taken his seat, a perfect silence ensued, for none present there spoke a single word.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

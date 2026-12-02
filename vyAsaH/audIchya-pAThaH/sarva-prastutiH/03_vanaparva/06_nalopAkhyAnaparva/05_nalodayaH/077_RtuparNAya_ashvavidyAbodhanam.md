@@ -44,6 +44,15 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 अथेति ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+छन्देन चोदकं तस्य इत्यत्र आवर्जितम् ईषदप्युदकेन वर्जितं पात्रं उदकम् उदकवत् ।  
+॥ इति त्रिसप्ततितमोऽध्यायः ॥  
+॥ अथ पञ्चसप्ततितमोऽध्यायः ॥  
+बृहदश्व उवाच - अथ तां व्युषितो रात्रिं नलो राजा स्वलङ्कृतः । वैदर्भ्या सहितः काल्यं ददर्श वसुधाधिपम् ।  
+काल्यं उषःकालः । ॥ इति पञ्चसप्ततितमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -53,6 +62,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'Having passed that night, king Nala decked in ornaments and with Damayanti by his side, presented himself in due time before the king. And Nala saluted his father-in-law with becoming humility and after him the fair Damayanti paid her respects to her father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -74,6 +88,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the exalted Bhima, with great joy, received him as a son, and honouring him duly along with his devoted wife, comforted them in proper words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +122,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And duly accepting the homage rendered unto him, king Nala offered his father-in-law his services as became him. And seeing Nala arrived, the citizens were in great joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +194,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there arose in the city a loud uproar of delight. And the citizens decorated the city with flags and standards and garlands of flowers. And the streets were watered and decked in floral wreaths and other ornaments. And at their gates citizens piled flowers, and their temples and shrines were all adorned with flowers. And Rituparna heard that Vahuka had already been united with Damayanti. And the king was glad to hear of all this. And calling unto him king Nala, he asked his forgiveness. And the intelligent Nala also asked Rituparna's forgiveness, showing diverse reasons. And that foremost of speakers versed in the truth, king Rituparna, after being thus honoured by Nala, said, with a countenance expressive of wonder, these words unto the ruler of the Nishadhas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्चितानि च सर्वाणि देवतायतनानि च।  
@@ -196,6 +225,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'By good fortune it is that regaining the company of thy own wife, thou hast obtained happiness. O Naishadha, while dwelling in disguise at my house, I hope I did not wrong thee in any way, O lord of the earth! If knowingly I have done thee any wrong, it behoveth thee to forgive me.' Hearing this, Nala replied, 'Thou hast not, O monarch, done me ever so little an injury.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमानाय्य नलं राजा क्षमयामास पार्थिवम् ॥ ९ ॥
@@ -221,6 +255,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And if thou hast, it hath not awakened my ire, for surely thou shouldst be forgiven by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +357,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wert formerly my friend, and, O ruler of men, thou art also related to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मेऽपराधं कृतवांस्त्वं स्वल्पमपि पार्थिव।  
@@ -357,6 +401,11 @@ _नलने कहा—_ ‘राजन्! आपने मेरा कभ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Henceforth I shall find greater delight in thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +456,11 @@ _नलने कहा—_ ‘राजन्! आपने मेरा कभ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, with all my desires gratified, I lived happily in thy abode, in fact more happily there than in my own house. This thy horse-lore is in my keeping. If thou wishest, O king, I will make it over to thee.' Saying this, Naishadha gave unto Rituparna that science and the latter took it with the ordained rites. And, O monarch, the royal son of Bhangasura, having obtained the mysteries of equestrian science and having given unto the ruler of the Naishadhas the mysteries of dice, went to his own city, employing another person for his charioteer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च तां प्रतिजग्राह विधिदृष्टेन कर्मणा।  
@@ -436,6 +490,11 @@ _नलने कहा—_ ‘राजन्! आपने मेरा कभ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, after Rituparna had gone, king Nala did not stay long in the city of Kundina!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

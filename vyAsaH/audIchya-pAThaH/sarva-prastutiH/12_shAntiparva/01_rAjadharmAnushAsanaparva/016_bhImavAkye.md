@@ -29,6 +29,11 @@ title_full = "016 भीमसेनका राजाको भुक्त �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "After the conclusion of Arjuna's speech, Bhimasena of great wrath and energy, mustering all his patience, said these words unto his eldest brother, 'Thou art, O monarch, conversant with all duties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्य वचः श्रुत्वा भीमसेनोऽत्यमर्षणः।  
@@ -79,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is nothing unknown to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वक्ष्यामि न वक्ष्यामीत्येवं मे मनसि स्थितम्।  
@@ -105,6 +115,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We always wish to imitate thy conduct, but, alas, we cannot do it!--"I will not say anything! I will not say anything--! Even this is what I had wished!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवतः सम्प्रमोहेन सर्वं संशयितं कृतम्।  
@@ -126,6 +141,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Impelled, however, by great grief I am constrained to say something. Listen to these words of mine, O ruler of men! Through the stupefaction of thy faculties, everything is endangered, and ourselves are being made cheerless and weak. How is it that thou that art the ruler of the world, thou that art conversant with all branches of knowledge, sufferest thy understanding to be clouded, in consequence of cheerlessness, like a coward?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +174,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The righteous and unrighteous paths of the world are known to thee. There is nothing belonging either to the future or the present that is also unknown to thee, O puissant one! When such is the case, O monarch, I will indicate, O ruler of men, the reasons in favour of your assuming sovereignty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गते महाराज राज्यं प्रति जनाधिप।  
@@ -178,6 +203,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen to me with undivided attention.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +234,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There are two kinds of diseases, viz., physical and mental. Each springs from the other. None of them can be seen existing independently.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शारीराज्जायते व्याधिर्मानसो नात्र संशयः।  
@@ -223,6 +258,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, mental diseases spring from physical ones. Similarly physical diseases spring from mental ones. This is the truth.
+
+He that indulgeth in regrets on account of past physical or mental woes, reapeth woe from woe and suffereth double woe. Cold, heat, and wind,--these three are the attributes of the body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +311,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their existence in harmony is the sign of health. If one of the three prevails over the rest, remedies have been laid down. Cold is checked by heat, and heat is checked by cold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामन्यतमोद्रेके विधानमुपदिश्यते ।  
@@ -294,6 +341,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Goodness, passion, and darkness are the three attributes of the mind. The existence of these three in harmony is the sign of (mental) health. If one of these prevails over the rest, remedies have been prescribed. Grief is checked by joy, and joy is checked by grief. One, living in the present enjoyment of this, wishes to recollect his past woes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वं रजस्तम इति मानसाः स्युस्त्रयो गुणाः।  
@@ -313,6 +365,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Another, living in the present suffering of woe, wishes to recollect his past bliss.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +418,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou, however, wert never sad in grief or glad in bliss. Thou, shouldst not, therefore, use thy memory for becoming sad during times of bliss, or glad during times of woe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं न दुःखी दुःखस्य न सुखी च सुखस्य वा।  
@@ -390,6 +452,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seems that Destiny is all-powerful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा सभागतां कृष्णामेकवस्त्रां रजस्वलाम्।  
@@ -409,6 +476,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, if it be thy nature, in consequence of which thou art thus afflicted, how is it that it does not behove thee to recollect the sight thou sawest before, viz., the scantily-clad Krishna dragged, while in her season, before the assembly. Why does it not behove thee to recollect our expulsion from the (Kuru) city and our exile (into the woods) dressed in deerskins, as also our living in the great forests?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +502,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why hast thou forgotten the woes inflicted by Jatasura, the battle with Chitrasena, and the distress suffered at the hands of the Sindhu king?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जटासुरात् परिक्लेशं चित्रसेनेन चाहवम्।  
@@ -449,6 +526,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why hast thou forgotten the kick received by the princess Draupadi from Kichaka white we were living in concealment?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +597,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A fierce battle, O chastiser of foes, like that which thou hast fought with Bhishma and Drona is now before thee, to be fought (however) with thy mind alone. In deed, that battle is now before thee in which there is no need of arrows, of friends, of relatives and kinsmen, but which will have to be fought with thy mind alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र नास्ति शरैः कार्यं न मित्रैर्न च बन्धुभिः।  
@@ -541,6 +628,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou givest up thy life-breath before conquering in this battle, then, assuming another body, thou shalt have to fight these very foes again.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्ननिर्जिते युद्धे प्राणान् यदि विमोक्ष्यसे।  
@@ -565,6 +657,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, fight that battle this very day, O bull of Bharata's race, disregarding the concerns of thy body, and aided by thy own acts, conquer and identify with thy mind's foe. If thou canst not win that battle, what wilt be thy condition?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +689,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the other hand, by winning it, O monarch, thou shalt have attained the great end of life. Applying thy intellect to this, and ascertaining the right and the wrong paths of creatures, follow thou the course adopted by thy sire before thee and govern properly thy kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +724,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By good luck, O king, the sinful Duryodhana hath been stain with all his followers. By good luck, thou too hast attained to the condition of Draupadi's locks. Perform with due rites and profuse presents the horse-sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या दुर्योधनः पापो निहतः सानुगो युधि।  
@@ -647,6 +754,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We, are thy servants, O son of Pritha, as also Vasudeva of great energy!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

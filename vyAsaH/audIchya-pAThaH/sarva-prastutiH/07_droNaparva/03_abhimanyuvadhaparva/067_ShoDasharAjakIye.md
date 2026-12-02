@@ -31,6 +31,11 @@ title_full = "067 राजा रन्तिदेवकी महत्ता
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Rantideva, the son of Srinjaya, we hear, fell a prey to death. That high-souled king had two hundred thousand cooks to distribute excellent food, raw and cooked, like unto Amrita, unto the Brahmanas, by day and by night, who might come to his house as guests. The king gave away unto the Brahmanas his wealth acquired by righteous means.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांकृतिं रन्तिदेवं च मृतं सृञ्जय शुश्रुम।  
@@ -66,6 +71,11 @@ _नारदजी कहते हैं—_ सृंजय! सुना ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having studied the Vedas, he subjugated his foes in fair fight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +127,11 @@ _नारदजी कहते हैं—_ सृंजय! सुना ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of rigid vows and always engaged in due performance of sacrifices, countless animals, desirous of going to heaven, used to come to him of their own accord. So large was the number of animals sacrificed in the Agnihotra of that king that the secretions flowing from his kitchen from the heaps of skins deposited there caused a veritable river which from this circumstance, came to be called the Charmanwati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेभ्यो ददन्निष्कान् सौवर्णान् स प्रभावतः।  
@@ -137,6 +152,11 @@ _नारदजी कहते हैं—_ सृंजय! सुना ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, incessantly gave away nishkas of bright gold unto the Brahmanas, 'I give thee nishkas.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुभ्यं तुभ्यमिति प्रादान्निष्कान् निष्कान् सहस्रशः।  
@@ -156,6 +176,11 @@ _नारदजी कहते हैं—_ सृंजय! सुना ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'I give thee nishkas,' these were the words incessantly uttered by him. 'I give thee,' 'I give thee' saying these words he gave away thousands of nishkas. And once again, with soft words to the Brahmanas, he gave away nishkas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +228,11 @@ _नारदजी कहते हैं—_ सृंजय! सुना ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having given away, in course of a single day, one crore of such coins, he thought that he had given away very little. And, therefore, he would give away more. Who else is there that would be able to give what he gave? The king gave away wealth, thinking, If I do not give wealth in the hands of Brahmanas, great and eternal grief, without doubt, will be mine.' For a hundred years, every fortnight, he gave unto thousands of Brahmanas a golden bull into each, followed by a century of kine and eight hundred pieces of nishkas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रशश्च सौवर्णान् वृषभान् गोशतानुगान्।  
@@ -227,6 +257,11 @@ _नारदजी कहते हैं—_ सृंजय! सुना ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the articles that were needed for his Agnihotra, and all that were needed for his other sacrifices, he gave away unto the Rishis, including Karukas and water-pots and plates and beds and carpets and vehicles, and mansions and houses, and diverse kinds of trees, and various kinds of viands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +290,11 @@ _नारदजी कहते हैं—_ सृंजय! सुना ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever utensils and articles Rantideva possessed were of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिभ्यः करकान् कुम्भान् स्थालीः पिठरमेव च।  
@@ -281,6 +321,11 @@ _नारदजी कहते हैं—_ सृंजय! सुना ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that are acquainted with the history of ancient times seeing the superhuman affluence of Rantideva, sing this song, viz., 'We have not seen such accumulated treasures even in the abode of Kuvera; what need be said, therefore, of human beings?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +391,11 @@ _नारदजी कहते हैं—_ सृंजय! सुना ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And people wonderingly said, Without doubt, the kingdom of Rantideva is made of gold. On such nights, when guests were assembled in the abode of Rantideva, one and twenty thousand kine were sacrificed (for feeding them).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांकृते रन्तिदेवस्य यां रात्रिमतिथिर्वसेत् ॥ १४ ॥  
@@ -374,6 +424,11 @@ _नारदजी कहते हैं—_ सृंजय! सुना ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And yet the royal cook adorned with begemmed ear-rings, had to cry out, saying, 'Eat as much soup as you like, for, of meat, there is not as much today as in other days.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्म सूदाः क्रोशन्ति  
@@ -396,6 +451,11 @@ _नारदजी कहते हैं—_ सृंजय! सुना ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever gold was left belonging to Rantideva, he gave even that remnant away unto the Brahmanas during the progress of one of his sacrifices. In his very sight the gods used to take the libations of clarified butter poured into the fire for them, and the Pitris the food that was offered to them, in Sraddhas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +486,11 @@ _नारदजी कहते हैं—_ सृंजय! सुना ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all superior Brahmanas used to obtain from him (the means of gratifying) all their desires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षं तस्य हव्यानि प्रतिगृह्णन्ति देवताः ॥ १७ ॥  
@@ -446,6 +511,21 @@ _नारदजी कहते हैं—_ सृंजय! सुना ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he died, O Srinjaya, who was superior to thee in respect of the four cardinal virtues and who, superior to thee was, therefore, much superior to thy son, thou shouldst not, saying, 'Oh, Swaitya, Oh, Swaitya,' grieve for the latter who performed no sacrifice and made no sacrificial present.'" [^g7_7_67_1_n1] [^g7_7_67_1_n2] [^g7_7_67_1_n3] [^g7_7_67_1_n4] [^g7_7_67_1_n5]
+
+[^g7_7_67_1_n1]: The Bengal reading of the second line of the second verse is vicious. At any rate, the Bombay reading is better.
+
+[^g7_7_67_1_n2]: Animals slain in sacrifices are believed to go to heaven.
+
+[^g7_7_67_1_n3]: Identified with the modern Chumbal.
+
+[^g7_7_67_1_n4]: A kind of vessel used by Brahmanas and others for begging.
+
+[^g7_7_67_1_n5]: Vaswoksara means made 'of gold.' It is a feminine adjective. The substantive is omitted. I think the passage may mean--'The city of Rantideva is made of gold.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

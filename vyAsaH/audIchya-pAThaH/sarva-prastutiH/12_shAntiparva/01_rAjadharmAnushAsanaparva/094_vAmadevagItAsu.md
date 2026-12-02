@@ -29,6 +29,11 @@ title_full = "094 वामदेवके उपदेशमें राजा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vamadeva said, 'The king should win victories without battles. Victories achieved by battles are not spoken of highly. O monarch, by the wise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयुद्धेनैव विजयं वर्धयेद् वसुधाधिपः।  
@@ -60,6 +65,11 @@ _वामदेवजी कहते हैं—_ नरेश्वर! र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the sovereign's own power has not been confirmed, he should not seek to make new acquisitions. It is not proper that a king whose power has not been consolidated should seek to make such acquisitions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +127,11 @@ _वामदेवजी कहते हैं—_ नरेश्वर! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The power of that king whose dominions are wide and abound with wealth, whose subjects are loyal and contented, and who has a large number of officers, is said to be confirmed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य योधाः सुसंतुष्टाः सान्त्विताः सूपधास्थिताः।  
@@ -162,6 +177,11 @@ _वामदेवजी कहते हैं—_ नरेश्वर! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king whose soldiery are contented, gratified (with pay and prize), and competent to deceive foes can with even a small force subjugate the whole earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयाणां विफलं कर्म यदा पश्येत भूमिपः।  
@@ -201,6 +221,11 @@ _वामदेवजी कहते हैं—_ नरेश्वर! र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The power of that king whose subjects, whether belonging to the cities or the provinces, have compassion for all creatures, and possessed of wealth and grain, is said to be confirmed. When the king thinks that his power is greater than that of a foe, he should then, aided by his intelligence, seek to acquire the latter's territories and wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +271,11 @@ _वामदेवजी कहते हैं—_ नरेश्वर! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A king whose resources are increasing, who is compassionate unto all creatures, who never loses any time by procrastination, and who is careful in protecting, his own self, succeeds in earning advancement.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतापकालमधिकं यदा मन्येत चात्मनः।  
@@ -270,6 +300,11 @@ _वामदेवजी कहते हैं—_ नरेश्वर! र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king who behaves deceitfully towards his own people that have not been guilty of any fault, shears his own self like a person cutting down a forest with an axe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +346,11 @@ _वामदेवजी कहते हैं—_ नरेश्वर! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the king does not always attend to the task of slaying his foes, the latter do not diminish. That king, again, who knows how to kill his own temper finds no enemies. If the king be possessed of wisdom, he would never do any act that is disapproved by good men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव द्विषन्तो हीयन्ते राज्ञो नित्यमनिघ्नतः।  
@@ -330,6 +370,11 @@ _वामदेवजी कहते हैं—_ नरेश्वर! र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He would, on the other hand, always engage himself in such acts as would lead to his own benefit and that of others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +427,11 @@ _वामदेवजी कहते हैं—_ नरेश्वर! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who, having accomplished all his duties, becomes happy in the approbation of his own conscience, has never to incur the reproach of others and indulge in regrets.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं वृत्तं मनुष्येषु वर्तते यो महीपतिः।  
@@ -406,6 +456,13 @@ _वामदेवजी कहते हैं—_ नरेश्वर! र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king who observes such conduct towards men succeeds in subjugating both the worlds and enjoy the fruits of victory.'
+
+"Bhishma continued, 'Thus addressed by Vamadeva, king Vasumana did as he was directed. Without doubt, thyself also, following these counsels, shalt succeed in conquering both the worlds.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

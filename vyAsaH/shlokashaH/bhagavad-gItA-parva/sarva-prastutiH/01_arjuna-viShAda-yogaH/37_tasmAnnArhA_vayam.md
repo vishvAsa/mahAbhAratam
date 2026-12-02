@@ -40,6 +40,11 @@ title = "37 तस्मान्नार्हा वयम्"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Hence 'tis not meet for us to despatch the party of Dhṛitarāshtra along with our kinsmen. How, Mādhava!footnote{See note 1, p-13.} can we be happy by slaying our own people?
+</details>
 </details>
 
 </div>
@@ -107,9 +112,27 @@ starts from 2.10.
 संबन्धः।
 </details>
 
+
 <details><summary>रामरायः - ३७</summary>
 
 तस्मादिति। तस्मात् सबान्धवान् धार्तराष्ट्रान् हन्तुं वयं नार्हाः, हे माधव! स्वजनं हत्वा कथं वा सुखिनः स्याम भवेम?॥३७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+We had then better not slay our own kinsmen, the sons of Dhritarâshtra; for, how can we be happy, O Mâdhava, after slaying our own people?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तस्मादिति । यस्माद्धार्तराष्ट्राणां वधेन कुलनाशनदोष एव प्रसज्यते तस्मात्स्वबान्धवान् धार्तराष्ट्रान् हन्तुं वयं नार्हा न योग्याः । नेच्छाम इत्यर्थः । स्वसुखार्थमेतेषां वधः कर्तव्य एवेत्यत आह—स्वजनमिति । स्वजनसुखार्थं खलु पुंसः प्रवृत्तिः, वयं तु स्वजनं हत्वा कथं नु सुखिनः स्याम ।  
+उभयसाधारणः खल्वयं विचारः कथं त्वयैव क्रियत इत्यत आह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+स्वजनमिति । हे माधव ! स्वजनं हत्वा कथं सुखिनः स्याम, न सुखिनो भवेमेत्यर्थः । ऐहिकस्यापि सुखाभावस्य द्योतको हिशब्दः ॥ -३७ ॥  
+उभयोर्बन्धुवधदोषे समाने ऽपि धार्तराष्ट्रा यथा तमङ्गीकृत्य युद्धे प्रवृत्ताः तथा त्वमपि प्रवर्त्तेथाः; किमनेन विषादेनेति तत्राह—यद्यपीति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -138,12 +161,18 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.35 1.44॥ निहत्येत्यादि। आततायिनां हनने पापमेव कर्तृ। अतोऽयमर्थः पापेन तावदेतेऽस्मच्छत्रवो हताः परतन्त्रीकृताः। तांश्च निहत्यास्मानपि पापमाश्रयेत् +++(S omits पापम्)+++। पापमत्र लोभादिवशात् +++(S लोभवशात्)+++ कुलक्षयादिदोषादर्शनम् +++(S दोषदर्शनम्)+++। अत एव कुलादिधर्माणामुपक्षेपं +++(K कुलक्षयादि N क्षेपकम्)+++ करोति स्वजनं हि कथमित्यादिना।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 1.35 1.44 Nihatya etc. upto anususruma. Sin alone is the agent in the act of slaying these desperadoes. Therefore here the idea is this : These ememies of ours have been slain, i.e., have been take possession of, by sin. Sin would come to us also after slaying them. Sin in this context is the disregard, on account of greed etc., to the injurious conseences like the ruination of the family and the like. That is why Arjuna makes a specific mention of the \[ruin of the\] family etc., and of its duties in the passage 'How by slaying my own kinsmen etc'. The act of slaying, undertaken with an individualizing idea about its result, and with a particularizing idea about the person to be slain, is a great sin. To say this very thing precisely and to indicate the intensity of his own agony, Arjuna says only to himself \[see next sloka\]:
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+स्वजनं हि कथं हत्वा सुखिनः स्याम माधव ।  
+यद्यप्येते न पश्यन्ति लोभोपहतचेतसः ॥ ३८ ॥
 </details>
 </details>
 
@@ -223,6 +252,16 @@ the sons of Dhritarashtra; for, my Lord, how can we be happy of we kill our kins
 1.37 तस्मात् therefore; न (are) not; अर्हाः justified; वयम् we; हन्तुम्
 to kill; धार्तराष्ट्रान् the sons of Dhritarashtra; स्वबान्धवान् our relatives; स्वजनम् kinsmen; हि indeed; कथम् how; हत्वा having killed;
 सुखिनः happy; स्याम may (we) be; माधव O Madhava.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore we ought not to kill these sons of Dhritarāshtra, our kinsmen; how can we indeed be happy, O Mādhava (Sri Krishna), by killing our own people?
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore it is not proper for us to kill our own kinsmen, the sons of Dhritarâshtra. For how, O Mâdhava! shall we be happy after killing our own relatives?
 </details>
 </details>
 

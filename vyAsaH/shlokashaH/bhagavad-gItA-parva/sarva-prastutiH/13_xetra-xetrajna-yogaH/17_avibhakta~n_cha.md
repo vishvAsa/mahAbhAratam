@@ -78,6 +78,11 @@ title = "17 अविभक्तञ् च"
 'man' etc. Though the self can be contemplated by way of co-ordinate predication as one with the body in such significations as, 'I am divinity, I am a man,' It can be known as being different from the body,
 because of Its being a knower. That is why it has already been pointed out at the beginning: 'He who knows It; (13.1). Now Sri Krsna says that It can be known as different also on other grounds - as the 'supporter of elements' etc. Because It supports the earth and other elements combined in the shape of the body, the self can be known as being different from the elements supported. The sense is that It can be known as a separate entity. Likewise, It is that which 'devours', namely, the consumer of physical food etc. Because, It 'devours' the food, It can be known as an entity different from the elements. It causes 'generation' - It is the cause of transformation of consumed food etc., into other forms like blood etc. As eating, generating etc., are not seen in a corpse, it is settled that the body, an aggregate of elements, cannot be the cause of devouring food, generating of species and supporting them.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'It is the light even of lights and is said to be beyond darkness (tamas); wisdom-knowable; wisdom-gainable; centred in every heart.'
+</details>
 </details>
 
 </div>
@@ -177,6 +182,7 @@ then;
 ब्रह्म तदेव क्षेत्रज्ञं प्रतिदेहमेकं ज्ञेयं न ततोऽन्यदित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १७</summary>
 
 अविभक्तमिति। अविभक्तं विभागरहितम्। किम्प्रयुक्तोऽस्य विभागः? अत आह— प्रतिदेहमिति। देहे देहे प्रतिदेहम्। देहभेदेऽपि नात्मभेद इत्यर्थः। तत्र दृष्टान्तमाह— व्योमवदिति। यथा व्योम प्रतिघटं न भिद्यते, तथाऽयमात्मा प्रतिदेहं न भिद्यत इत्यर्थः। अत एव तद् ब्रह्मैकम्। एवं स्वतोऽविभक्तत्वेऽप्यज्ञानाद् विभक्तमिव भातीत्याह— भूतेष्विति। ननु सर्वव्यापिनः कथं भूतेष्वेव स्थितिरुच्यते? अत आह— देहेष्विति। विभाव्यमानत्वाद् उपलभ्यमानत्वात्। अन्तर्मुखानां विदुषां देह एवात्मसाक्षात्कारसम्भवाद् देहेषु स्थितमित्युच्यत इति भावः। विभक्तमिवेति इवशब्दान्न वस्तुतोऽस्य परिपूर्णस्य विभागसम्भव इति सूच्यते। बिभर्ति धरति। प्रकर्षेण बहुधा भवनं प्रभवनं ‘तदैक्षत बहु स्यां प्रजायेय’ इति श्रुतिसिद्धबहुभवनमित्यर्थः। भूतानां सर्वेषां सृष्टिस्थितिलयकारणमिति पदत्रयार्थः, ‘यतो वा इमानि भूतानि जायन्ते, येन जातानि जीवन्ति, यत्प्रयन्त्यभिसंविशन्ती’ति श्रुतेरिति भावः। आत्मन्येवाविद्या- कल्पितं भूतजातं तत्रैव वर्तते, तत्रैव लीयते चेति परमार्थः। तत्र दृष्टान्तमाह— यथेति। मिथ्याकल्पितस्य सर्पादेः रज्ज्वादिर्यथा स्थित्यादिहेतुस्तद्वदित्यर्थः। रज्जावज्ञानात् सर्पो जायते, तत्रैव वर्तते, पुनस्तत्रैव लीयते; एवं शुक्तिकायां रजतं जायते, वर्तते, लीयते च यथा, तद्वदिति भावः। एतेन जगतः सृष्टिस्थितिलयहेतुः क्षेत्रज्ञादन्यः कश्चनेश्वर इत्यपास्तम्। 
@@ -186,6 +192,23 @@ then;
 न च ‘न त्वेवाहं जातु नासं न त्वं नेमे जनाधिपाः’ इतीश्वरेणैवोक्तत्वात् प्रमैवेति वाच्यम् ; लोकदृष्ट्या तथोक्तत्वात्। यदुक्तमात्मा शरीरं बिभर्तीति तदयुक्तम् , प्राणादीनामेव शरीरभर्तृत्वात्। एवं ग्रसनादिकमपि प्राणादिधर्म एव नात्मधर्मः। अन्यथा सविकारत्वप्रसङ्गादात्मनः। न ह्यात्मा किञ्चिद् ग्रसितुं क्षमतेऽन्नादिकं, करणरहितत्वात्। किन्तु प्राणाधिष्ठितं शरीरमेव मुखेन गिलति। शरीरमेव च तदन्नादेः रक्ताद्यात्मना परिणामहेतुश्च। न च मृतशरीरं किमपि न ग्रसेदिति वाच्यम् ; प्राणाधिष्ठितं शरीरमित्युक्तत्वात्। न च जीवापेतस्य शरीरस्य ग्रसनाद्यदर्शनाज्जीवधर्मा एव ग्रसनादय इति वाच्यम् ; जीवस्य क्षेत्रज्ञलक्षणस्य परिपूर्णत्वेनापगमासम्भवात्। यस्तु शरीरादपैति स लिङ्गशरीरावच्छिन्नः प्रमातैव। तस्य च न स्वतो ग्रसनकर्तृत्वम् , शरीरस्यैव स्थूलस्य भोगायतनत्वेन तं विना ग्रसनासम्भवात्। नापि केवलशरीरस्य तदस्ति, सुषुप्तिमूर्छादौ तददर्शनात्। किं तर्हि लिङ्गशरीरस्थूलशरीरोभयावच्छिन्नस्यैव प्रमातुः शरीरावयवद्वारा अन्नादिग्रसनं, मनोद्वारा सुखाद्युपभोगश्चेति कृत्वा प्रमात्रधिष्ठितशरीरस्यैवान्नग्रसनादिकं, न तु क्षेत्रज्ञस्यात्मनः। तस्य शरीरात् प्रमातुश्च विलक्षणत्वादिति॥१६॥
 
 [[६८१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The Light even of lights, That is said to be beyond darkness. Knowledge, the Knowable, the Goal of knowledge, (It) is implanted in the heart of every one.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अविभक्तमिति । विभक्तेषु नामरूपगुणक्रियाजातिस्वभावविशेषैः परस्परं भिन्नेषु ब्रह्मादिस्तम्बान्तेषु प्राणिष्वहमहमित्यहंपदार्थत्वेन प्रतीयमानत्वात्तैर्विभक्तैः प्राणिशरीरैर्विभक्तमिव स्थितं च भवति । तेनैव सांख्या आत्मनोऽसङ्गचिद्रूपत्वं परस्परभिन्नत्वमनेकत्वं च मन्यन्ते । तदसत् । श्रुतिन्यायविरोधात् । भ्रान्तानां घटादिभिराकाशवत्परिच्छिन्नमिव प्रतीयमानमपि तद्ब्रह्म स्वयं स्वरूपेणाविभक्तमेव नतु भूतैर्विभक्तुं शक्यते निरवयवत्वादतिसूक्ष्मत्वादविषयत्वाच्च । तैर्विभक्तत्वे सावयवत्वानित्यत्वादिदोषप्रसङ्गात् । सर्वप्रपञ्चस्फूर्त्यभावप्रसङ्गाच्च । श्रुतिविरोधश्च प्रसज्यते । यतः ‘एको देवः सर्वभूतेषु गूढः’ ‘आकाशवत्सर्वगतश्च नित्यः’ ‘पूर्णं पुरुषेण सर्वं’ ‘तदेतद्ब्रह्मापूर्वम्’ इत्यादिश्रुतयो ब्रह्मण एकत्वं सर्वगतत्वं नित्यत्वमद्वितीयत्वं च नियमेन प्रतिपादयन्त्यतोऽविभक्तमेव, सर्वप्रकाशकत्वेनाप्यविभक्तमेव भवति । सौरालोकेनाविभक्तेनैव खलु विभक्तं घटपटादिभास्यं सर्वं व्याप्य ब्रह्माण्डं प्रकाश्यते नतु विभक्तेन । तथात्वे सर्वत्र सर्वेषां सर्वपदार्थस्फुरणासंभवात् । तद्वद्ब्रह्मणाप्यविभक्तेनैव बहिरन्तश्च सर्वतो व्याप्तेन स्थूलं सूक्ष्मं चाव्यक्तमहदादिदृश्यं सर्वं प्रकाश्यते । परिच्छिन्नत्वे बाह्यपदार्थभानाभावप्रसङ्गात् भाति हि सर्वत्र सर्वं सर्वस्य ‘तस्य भासा सर्वमिदं विभाति’ इति श्रुतेः । तत एवं विभक्तमिव च स्थितमित्युक्तं भगवतापि । तेन ब्रह्मापरिच्छिन्नमेवेति सिद्धम् । तत एव ब्रह्मणोऽपरिच्छिन्नत्वाद्वितीयत्वसिद्धये जगतो ब्रह्मविवर्तत्वं सूचयति—प्रभविष्णुचेति । अज्ञानदशायां तदेव ज्ञेयं ब्रह्माध्यात्मदिरूपेण प्रभवितुं रज्जुरिवारोपिताकारेण प्रत्येतुं शीलमस्यास्तीति प्रभविष्णु भ्रान्तानां प्रपञ्चाकारेण ब्रह्मैव भातीत्यर्थः । ऽसत्यं चानृतं च सत्यमभवत्ऽ इति श्रुतेः । भूतभर्तृ च तदेव ब्रह्म स्वस्मिन्नारोपितानां व्योमादिभूतानां सत्तास्फूर्तिप्रदानेन भरणं करोतीति भूतभर्तृ च भवति । स्वस्मिन्नारोपितं सर्वं मूढव्यवहारार्थं बिभर्तीत्यर्थः । ऽव्यक्ताव्यक्तं भरते विश्वमीशःऽ इति श्रुतेः । तदेव ब्रह्म ग्रसिष्णु च प्रबोधदशायामधिष्ठानयाथात्म्यसंदर्शनकाले त्वारोपितं सर्वं स्वात्मना ग्रसितुं स्वस्मिन्नेव तिरोभावयितुं शीलमस्यास्तीति ग्रसिष्णु च भवति । ऽपरेऽव्यये सर्व एकीभवन्तिऽ ऽसर्व वेदा यत्रैकं भवन्तिऽ इति श्रवणाद्रज्जुरिवारोपितं सर्वं स्वात्मनोपसंहृत्य विपरीतभावमुत्सृज्य बोधमयीमविकारिणीं केवलामद्वैतां स्वसत्तां भजतीत्यर्थः ।  
+प्रभविष्णुत्वादेर्ब्रह्मलक्षणस्य प्रकृतेरप्यव्याकृतस्य संभवात्तस्या अपि ब्रह्मत्वे प्राप्ते परत्वादिविशेषणैः परिहरन् ब्रह्मणोऽवगत्यर्थं स्वरूपं तत्प्राप्तिनियतसाधनं तदुपलब्धिस्थानं च बोधयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अविभक्तमिति । चेतनाचेतनात्मकबोर्देरेषु भूतेष्वविभक्तं कारणात्मनैकत्वात् कार्यात्मना विभक्तं प्रतिशरीरं भिन्नमिव स्थितम् । इवशब्दास्वारस्यादात्मभेदकल्पने घटादेरिवानात्मत्वं स्यात्, घटाद्यवच्छिन्नव्योमवदात्मैकत्वं द्योत्यते । यदेवंप्रकारेण स्थितं भाति तदेतज्ज्ञेयम् । स्थितिकाले भूतानि बिभर्तीति भूतभर्तृ च विष्णुरूपेण तत्पालकत्वात्, प्रलयकाले च सर्वं ग्रसति इति ग्रसिष्णु रुद्रात्मना ग्रसनशीलत्वात्, सृष्टिकाले कार्यात्मना प्रभवतीति प्रभविष्णु च चतुराननात्मना प्रभवनशीलत्वात् । न च कार्यकारणयोर्भेदात् नाद्वैतसिद्धिरिति वाच्यम् । कार्यमात्रस्य कारणविवर्त्तत्वात् यथा ऽनुवृत्तरज्जौ व्यावृत्तसर्पादिकमनुवृत्तरज्जुव्यतिरेकेण निरूपयितुमशक्यम्, तथैवानुवृत्तब्रह्मातिरेकेण व्यावृत्तकार्यजातस्य निरूपयितुमशक्यत्वात् नाद्वैतत्त्वव्याहृतिरित्यर्थः ।  
+इतश्च क्षेत्रज्ञस्य सर्वावभासकत्वेन तमसः परत्वेन ज्ञेयत्वं स्फुटयति—
 </details>
 </details>
 
@@ -203,6 +226,11 @@ then;
 
 ॥13.17॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+It is also called the light of lights; one that is beyond Tamas, wisdom, the known, the goal of knowledge, and it is seated in the heart of all.
+</details>
 </details>
 
 </div>
@@ -212,12 +240,18 @@ then;
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥13.13 -- 13.18॥ एतेन ज्ञानेन यत् ज्ञेयं तदुच्यते -- ज्ञेयमित्यादि विष्ठितमित्यन्तम्। अनादिमत् परं ब्रह्म इत्यादिभिर्विशेषणैः ब्रह्मस्वरूपाक्षेपानुग्राहकं,+++(S -- स्वरूपापेक्षानु -- )+++ सर्वप्रवादाभिहितविज्ञानापृथग्भावं कथयति +++(S;;N सर्वप्रवादान्तराभिहितपृथग्भावकमुच्यते)+++। एतानि च विशेषणानि पूर्वमेव व्याख्यातानि इति किं निष्फलया,पुनरुक्त्या।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 13.17 See Comment under 13.18
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अविभक्तं विभक्तेषु विभक्तमिव संस्थितम् ।  
+भूतभर्तृ च तज्ज्ञेयं ग्रसिष्णु प्रभविष्णु च ॥ १६ ॥
 </details>
 </details>
 
@@ -317,6 +351,16 @@ as if; च and; स्थितम् existing; भूतभर्तृ the sup
 generating; च and.Commentary Brahman must be regarded as That which supports; swallows up and also creates all beings; in the three forms of Brahma who creates the world of names anf forms; Vishnu who preserves or sustains; and Rudra who destroys. It is undivided in the various bodies.
 It is like ether. It is allpervding like space (Akasa). It is indivisible and the One; but It seems to divide Itself in forms and appears as all the separate existing things and beings. It is essentially unbroken. Yet; It is; as it were; divided among all beings.It devours this world during the cosmic dissolution. It generates it at the time of the origin of the next age. It supports all beings during the period of sustenance of this world.Just as fire is hidden in the wood; so also Brahman is hidden in all bodies. Just as the one space appears to be different through the limiting adjuncts (pot; house; etc.)
 so also the one indivisible Brahman appears to be different through the limiting adjuncts (the body; etc.). (Cf.XVIII.20)An objector says The knowable Brahman; the Knower of the field; is allpervading. It exists everywhere and yet It is not perceived. Therefore It must be of the nature of darkness or Tamas.The answer is No. It cannot be.What; then It is the Light of Lights.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+It is the Light of lights and is said to be beyond all darkness, It is knowledge, the knowable and accessible through knowledge, and is implanted in the heart of all beings.
+</details>
+
+<details><summary>Telang</summary>
+
+Not different in (different) things, but standing as though different, it should be known to be the supporter of (all) things, and that which absorbs and creates (them).
 </details>
 </details>
 

@@ -116,6 +116,13 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Rajya-labha Parva continued)
+
+"Narada continued, 'Then the celestial Rishis, the Siddhas, and the high-souled Rishis possessing the attributes of tranquillity and self-restraint, beholding that act of universal slaughter, were afflicted with great grief. With passions and senses and souls under complete control, they then went to the abode of the Grandsire, moved by compassion for the universe. Arrived there, they beheld the Grandsire seated with gods, Siddhas, and Brahmarshis around him. There were present that God of gods, viz., Mahadeva, and Agni, accompanied by Vayu, and Soma and Surya and Sakra, and Rishis devoted to the contemplation of Brahma, and the Vaikhanasas, the Valakhilyas, the Vanaprasthas, the Marichipas, the Ajas, the Avimudas, and other ascetics of great energy. All those Rishis were sitting with the Grandsire, when the celestial and other Rishis, approaching Brahman with sorrowful hearts, represented unto him all the acts of Sunda and Upasunda. And they told the Grandsire in detail everything that the Asura brothers had done, and how they had done it, and in what order. Then all the celestials and the great Rishis pressed the matter before the Grandsire. The Grandsire, hearing everything they said, reflected for a moment and settled in his mind what he should do. Resolving to compass the destruction of the Asura brothers, he summoned Viswakarman (the celestial architect). Seeing Viswakarman before him, the Grandsire possessed of supreme ascetic merit commanded him, saying, 'Create thou a damsel capable of captivating all hearts.' Bowing down unto the Grandsire and receiving his command with reverence, the great artificer of the universe created a celestial maiden with careful attention.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र देवो महादेवस्तत्राग्निर्वायुना सह।  
@@ -156,6 +163,13 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 मुहूर्तमिव सञ्चिन्त्य कर्तव्यस्य च निश्चयम्।  
 तयोर्वधं समुद्दिश्य विश्वकर्माणमाह्वयत्॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यथाकृतं यथाचेष्टम् इत्यत्र यथाकृतं कृतमनतिक्रम्य, यथाचेष्टं ऋष्यादिषु कृतचेष्टामनतिक्रम्य सर्वं सर्वशः शशंसिर इति पूर्वेणान्वयः । तयोः कृतं कर्म येन क्रमेण येन केनापि क्रमेण यदा प्रतिषेद्धारो न, तदा निरुद्विग्नौ भयरहितौ, यथा अमरौ तथा विजह्राते इति योजना ।
+
+तत्र जिष्णुर्महादेव इत्यत्र जिष्णुः इन्द्रः । ऽजिष्णुर्लेखर्षभः शक्रऽ इत्यमरः । परमेष्ठी तथा बुध इत्यत्र परमेष्ठी भाविब्रह्मा मुख्यवायुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -165,6 +179,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Viswakrit first collected all handsome features upon the body of the damsel he created.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +200,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 
 दृष्ट्वा च विश्वकर्माणं व्यादिदेश पितामहः।  
 सृज्यतां प्रार्थनीयैका प्रमदेति महातपाः॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दृष्ट्वा च विश्वकर्माणम् इत्यत्र पितामहः विश्वकर्माणं दृष्ट्वा उपविशति व्यादिदेश । अथ प्रार्थनीयेन रूपेण स्त्री सृज्यतामित्यब्रवीत् ।
 </details>
 </details>
 
@@ -222,6 +246,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 
 तीनों लोकोंमें जो कुछ भी चर और अचर दर्शनीय पदार्थ था, सर्वज्ञ विश्वकर्माने उन सबके सारांशका उस सुन्दरीके शरीरमें संग्रह किया॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रिषु लोकेषु यत्किञ्चित् इत्यत्र त्रिषु लोकेषु यत्किञ्चित् दर्शनीयं स्थावरजङ्गमं भूतम् उत्पन्नम् अस्ति, तत्तन्निष्ठं लावण्यं ततस्ततः यत्नात् समानयत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -231,6 +260,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the celestial maiden that he created was almost a mass of gems.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +292,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And created with great care by Viswakarman, the damsel, in beauty, became unrivalled among the women of the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा प्रयत्नेन महता निर्मिता विश्वकर्मणा।  
@@ -278,6 +317,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was not even a minute part of her body which by its wealth of beauty could not attract the gaze of beholders.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तस्याः सूक्ष्ममप्यस्ति यद् गात्रे रूपसम्पदा।  
@@ -293,6 +337,14 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 
 एकादशाधिकद्विशततमोऽध्यायः तस्या गात्रे सूक्ष्ममपि तदङ्गं नास्ति । यच्छब्दस्तदर्थे । रूपसम्पदाहेतुभूतया यत्र नियुक्ता निरीक्षतां दृष्टिर्न सज्जतीति सम्बन्धः ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न तस्याः सूक्ष्ममप्यस्ति इत्यत्र तस्याः गात्रे सूक्ष्ममपि अङ्गं यत् यस्मात् रूपसम्पदा रहितं नास्ति । ‘निन्दितम्’ इति पाठे निन्दितं नास्ति, तस्मात् कारणात् सर्वगात्रेष्वपि यत्र दृष्टिर्न सज्जते, तादृशं गात्रं नास्तीति योग्यपदाध्याहारेण योजना ।
+
+कालेनैव इत्यत्र कालेन मृत्युना ।  
+प्रीतो भूत्वा इत्यत्र तां दृष्ट्वा प्रीतो भूत्वा तस्यै सर्वभूतानां सकाशादनुत्तमं वपुः, स्वश्रिया स्वसन्निधानागतश्रिया, ‘व्रीह्यादिभ्यश्च’ इति सूत्रात् कान्तित्वं कान्तिमत्त्वं च वरं ददौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -302,6 +354,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And like unto the embodied Sri herself, that damsel of extraordinary beauty captivated the eyes and hearts of every creature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +389,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उत्तम रत्नोंका तिल-तिलभर अंश लेकर उसके अंगोंका निर्माण हुआ था, इसलिये ब्रह्माजीने उसका नाम ‘तिलोत्तमा’ रख दिया॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+राजर्षिभिरदृश्यद्भिः इत्यत्र अदृश्यद्भिः अदृश्यमानैः शून्यमासीदिति पूर्वेणान्वयः ।
 </details>
 </details>
 
@@ -367,6 +429,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And because she had been created with portions of every gem taken in minute measures, the Grandsire bestowed upon her the name of Tilottama. And as soon as he started it into life, the damsel bowed to Brahman and with joined palms said, 'Lord of every created thing, what task am I to accomplish and what have I been created for?' The Grandsire answered, 'Go, O Tilottama, unto the Asuras, Sunda and Upasunda. O amiable one, tempt them with thy captivating beauty. And, O damsel, conduct thyself there in such a way that the Asura brothers may, in consequence of the wealth of thy beauty, quarrel with each other as soon as they cast their eyes upon thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +496,11 @@ _ब्रह्माजीने कहा—_ भद्रे तिलोत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada continued, 'Bowing unto the Grandsire and saying, 'So be it,'--the damsel walked round the celestial conclave.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तथेति प्रतिज्ञाय नमस्कृत्य पितामहम्।  
@@ -453,6 +525,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The illustrious Brahman was then sitting with face turned eastwards, and Mahadeva with face also towards the east, and all the celestials with faces northwards, and the Rishis with faces towards all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +572,12 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 कुर्वन्त्या तु तदा तत्र मण्डलं तत्प्रदक्षिणम्।  
 इन्द्रः स्थाणुश्च भगवान्धैर्येण तु प्रत्यवस्थितौ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अस्थिकङ्कालसङ्कीर्णा इत्यत्र अस्थ्ना शिरःपृष्ठाद्यस्थ्ना कङ्कालेन शरीरास्थ्ना चेत्यर्थः । ऽशरीरास्थि तु कङ्कालःऽ इत्यमरः । ॥ इत्येकोनसप्तत्यधिकशततमोऽध्यायः ॥  
+॥ अथ सप्तत्यधिकशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -519,6 +602,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 द्रष्टुकामस्य स्थाणोः ॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्रष्टुकामस्य चात्यर्थम् इत्यत्र पार्श्वतः दक्षिणपार्श्वतः तस्यां तिलोत्तमायां गतायां सत्याम् अत्यर्थं सम्यक् तां द्रष्टुकामस्य स्थाणोः अञ्चितपद्माक्षं अन्यद्दक्षिणमुखं निस्सृतम् । एवमुत्तरत्रापि योजना ।
 </details>
 </details>
 
@@ -590,6 +678,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While Tilottama walked round the conclave of the celestials, Indra and the illustrious Sthanu (Mahadeva) were the only ones that succeeded in preserving their tranquillity of mind. But exceedingly desirous as Mahadeva was (of beholding Tilottama) when the damsel (in her progress round the celestial conclave) was at his side, another face like a full-blown lotus appeared on the southern side of his body. And when she was behind him, another face appeared on the west. And when the damsel was on the northern side of the great god, a fourth face appeared on the northern side of his body. Mahadeva (who was eager to behold the damsel) came also to have a thousand eyes, each large and slightly reddish, before, behind and on his flanks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा देवनिकायानां महर्षीणां च सर्वशः।  
@@ -625,6 +718,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 
 उस समय देवाधिदेव ब्रह्माजीको छोड़कर शेष सभी महानुभावोंकी दृष्टि तिलोत्तमाके शरीरपर बार-बार पड़ने लगी॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वेषामेव भूयिष्ठं इत्यत्र भूयिष्ठम् अत्यन्तम् । ॥ इति सप्तत्यधिकशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -634,6 +732,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was thus that Sthanu the great god came to have four faces, and the slayer of Vala, a thousand eyes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -659,6 +762,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as regards the mass of the celestials and the Rishis, they turned their faces towards all directions as Tilottama walked round them. Except the divine Grandsire himself, the glances of those illustrious personages, even of all of them fell upon Tilottama's body. And when Tilottama set out (for the city of the Asuras) with the wealth of her beauty, all regarded the task as already accomplished. After Tilottama had gone away, the great god who was the First Cause of the Universe, dismissed all the celestials and the Rishis.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -34,6 +34,15 @@ title_full = "083 देवयानी और शर्मिष्ठाका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'Yayati, then, overcome with decrepitude, returned to his capital and summoning his eldest son Yadu who was also the most accomplished, addressed him thus, 'Dear child, from the curse of Kavya called also Usanas, decrepitude and wrinkles and whiteness of hair have come over me. But I have not been gratified yet with the enjoyment of youth. Do thou, O Yadu, take this my weakness along with my decrepitude. I shall enjoy with thy youth. And when a full thousand years will have elapsed, returning to thee thy youth, I shall take back my weakness with this decrepitude!'
+
+"Yadu replied, 'There are innumerable inconveniences in decrepitude, in respect of drinking and eating. Therefore, O king, I shall not take thy decrepitude.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा कुमारं जातं तु देवयानी शुचिस्मिता।  
@@ -254,6 +263,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is, indeed, my determination.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिर्देवयान्यां तु पुत्रावजनयन्नृपः ।  
@@ -273,6 +287,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+White hair on the head, cheerlessness and relaxation of the nerves, wrinkles all over the body, deformities, weakness of the limbs, emaciation, incapacity to work, defeat at the hands of friends and companions--these are the consequences of decrepitude.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +441,11 @@ _देवयानीने पूछा—_ बच्चो! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O king, I desire not to take it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (एवमुक्ताः कुमारास्ते देवयान्या सुमध्यमा।)  
@@ -458,6 +482,11 @@ _देवयानीने पूछा—_ बच्चो! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, thou hast many sons some of whom are dearer to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +539,11 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art acquainted with the precepts of virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा तु तेषां बालानां प्रणयं पार्थिवं प्रति।  
@@ -543,6 +577,15 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ask some other son of thine to take thy decrepitude.
+
+"Yayati replied, 'Thou art sprung from my heart, O son, but thou givest me not thy youth. Therefore, thy children shall never be kings.' And he continued, addressing another son of his, 'O Turvasu, take thou this weakness of mine along with my decrepitude. With thy youth, O son, I like to enjoy the pleasure of life. After the lapse of a full thousand years I shall give back to thee thy youth, and take back from thee my weakness and decrepitude.'
+
+"Turvasu replied, 'I do not like decrepitude, O father, it takes away all appetites and enjoyments, strength and beauty of person, intellect, and even life.' Yayati said to him, 'Thou art sprung from my heart, O son! But thou givest me not thy youth! Therefore, O Turvasu, thy race shall be extinct.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +621,11 @@ _देवयानी बोली—_ भामिनि! तुम तो क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wretch, thou shall be the king of those whose practices and precepts are impure, amongst whom men of inferior blood procreate children upon women of blue blood, who live on meat, who are mean, who hesitate not to appropriate the wives of their superiors, whose practices are those of birds and beasts, who are sinful, and non-Aryan.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -777,6 +825,11 @@ _देवयानीने कहा—_ पिताजी! अधर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Yayati, having thus cursed his son Turvasu, then, addressed Sarmishtha's son Drahyu thus, 'O Drahyu, take thou for a thousand years my decrepitude destructive of complexion and personal beauty and give me thy youth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयोऽस्यां जनिताः पुत्रा राज्ञानेन ययातिना।  
@@ -893,6 +946,11 @@ _ययाति बोले—_ भगवन्! दानवराजकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When a thousand years have passed away, I shall return thee thy youth and take back my own weakness, and decrepitude.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (यद्‌ यद्‌ याचति मां कश्चित्‌ तत्‌ तद्‌ देयमिति व्रतम्।  
@@ -962,6 +1020,11 @@ _शुक्राचार्यने कहा—_ राजन्! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To this Drahyu replied, 'O king, one that is decrepit can never enjoy elephants and cars and horses and women.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रुद्धेनोशनसा शप्तो ययातिर्नाहुषस्तदा ।  
@@ -1011,6 +1074,11 @@ _ययाति बोले—_ भृगुश्रेष्ठ! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even his voice becometh hoarse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1070,6 +1138,11 @@ _ययाति बोले—_ ब्रह्मन्! मेरा जो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, I do not desire (to take) thy decrepitude.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

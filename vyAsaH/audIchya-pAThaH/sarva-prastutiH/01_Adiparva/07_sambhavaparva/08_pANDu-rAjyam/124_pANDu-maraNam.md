@@ -33,6 +33,11 @@ title_full = "124 राजा पाण्डुकी मृत्यु औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शनीयांस्ततः पुत्रान् पाण्डुः पञ्च महावने।  
@@ -62,6 +67,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, "Beholding his five handsome sons growing up before him in that great forest on the charming mountain slope, Pandu felt the last might of his arms revive once more. One day in the season of spring which maddens every creature the king accompanied by his wife (Madri), began to rove in the woods where every tree had put forth new blossoms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +111,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He beheld all around Palasas and Tilakas and Mangoes and Champakas and Parihadrakas and Karnikaras, Asokas and Kesaras and Atimuktas and Kuruvakas with swarms of maddened bees sweetly humming about. And there were flowers of blossoming Parijatas with the Kokilas pouring forth their melodies from under every twig echoing with the sweet hums of the black bees.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पलाशैस्तिलकैश्चूतैश्चम्पकैः पारिभद्रकैः ।  
@@ -132,6 +147,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे मनमें हर्षोल्लास भरकर देवताकी भाँति वहाँ विचर रहे थे। उस समय माद्री सुन्दर वस्त्र पहने अकेली उनके पीछे-पीछे जा रही थी॥५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मम जातो वनस्थाया इत्यत्र वनस्थाया मम अवरत्वात् दुर्वाससो वररहितत्वात् कथञ्चन विगुणोऽपि सन्तानो मे जातो नास्तीति योजना ।
 </details>
 </details>
 
@@ -174,6 +194,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he beheld also various other kinds of trees bent down with the weight of their flowers and fruits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रहस्येकां तु तां दृष्ट्वा राजा राजीवलोचनाम्।  
@@ -193,6 +218,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there were also many fine pools of water overgrown with hundreds of fragrant lotuses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +273,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding all these, Pandu felt the soft influence of desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य कामात्मनो बुद्धिः साक्षात् कालेन मोहिता।  
@@ -267,6 +302,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Roving like a celestial with a light heart amidst such scenery, Pandu was alone with his wife Madri in semi-transparent attire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +353,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding the youthful Madri thus attired, the king's desire flamed up like a forest-fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सह पुत्रैस्ततः कुन्ती माद्रीपुत्रौ च पाण्डवौ।  
@@ -353,6 +398,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And ill-able to suppress his desire thus kindled at the sight of his wife of eyes like lotus-petals, he was completely overpowered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वचनं तस्यास्तत्रैवाधाय दारकान्।  
@@ -379,6 +429,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king then seized her against her will, but Madri trembling in fear resisted him to the best of her might.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा पाण्डुं च माद्रीं च शयानौ धरणीतले।  
@@ -398,6 +453,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Consumed by desire, he forgot everything about his misfortune.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +483,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O thou of Kuru's race unrestrained by the fear of (the Rishi's) curse and impelled by fate, the monarch, overpowered by passion, forcibly sought the embraces of Madri, as if he wished to put an end to his own life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +539,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His reason, thus beguiled by the great Destroyer himself by intoxicating his senses, was itself lost with his life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्या त्वमसि बाह्लीकि मत्तो भाग्यतरा तथा।  
@@ -483,6 +553,17 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘बाह्लीकराजकुमारी! तुम धन्य हो, मुझसे बड़भागिनी हो; क्योंकि तुमने हर्षोल्लाससे भरे हुए महाराजके मुखचन्द्रका दर्शन किया है’॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यदि त्वपत्यसन्तानम् इत्यत्र अपत्यसन्तानं पुमपत्यसन्तानं, अपत्यस्य सम्यग्विस्तारं वा ।  
+सिंहदर्पा महेष्वासाः सिंहविक्रान्तगामिनः । सिंहक्षीबा मनुष्येन्द्रा ववृधुर्देवविक्रमाः ।  
+३२ ॥ सिंहक्षीबा मनुष्येन्द्रा इत्यत्र सिंहवत् क्षीबाः मत्ताः २ऽमत्ते शौण्डोत्कटक्षीबाऽ इत्यमरः ।  
+॥ इति षट्षष्टितमोऽध्यायः ॥  
+॥ अथ अष्टषष्टितमोऽध्यायः ॥ धन्या त्वमसि ४बाहीके मत्सभाग्यतरा भुवि । दृष्ट्वत्यसि यद्वक्त्रं प्रहृष्टस्य महीपतेः ।  
+३५ ॥ धन्या त्वमसि बाहीके मत्सभाग्यतरा भुवि इत्यत्र हे बाहीके  
+बाहीकविषयजाते । मद्रदेशस्य बाहीकविषय इत्यपि नाम । मत् मत्तः त्वं सभाग्यतरा असीति योजना ।
 </details>
 </details>
 
@@ -619,6 +700,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _कुन्ती बोली—_ हा! महाराज! आप हम दोनोंको किसे सौंपकर स्वर्गलोकमें जा रहे हैं। हाय! मैं कितनी भाग्यहीना हूँ। मेरे राजा! आप किसलिये अकेली माद्रीसे मिलकर सहसा कालके गालमें चले गये। मेरा भाग्य नष्ट हो जानेके कारण ही आज यह दिन देखना पड़ा है। प्रजानाथ! युधिष्ठिर, भीमसेन, अर्जुन तथा नकुल-सहदेव—इन प्यारे पुत्रोंको किसके जिम्मे छोड़कर आप चले गये? भारत! निश्चय ही देवता आपका अभिनन्दन करते होंगे; क्योंकि आपने ब्राह्मणोंकी मण्डलीमें रहकर कठोर तपस्या की है। अजमीढकुलनन्दन! आपके पूर्वजोंने पुण्य-कर्मोंद्वारा जिस गतिको प्राप्त किया है, उसी शुभ स्वर्गीय गतिको आप हम दोनों पत्नियोंके साथ प्राप्त करेंगे।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हा राजन् कस्य नौ हित्वा इत्यत्र कस्य हेतोरित्यर्थः ।
 </details>
 </details>
 
@@ -832,6 +918,17 @@ _माद्री बोली—_ रणभूमिसे कभी पी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Kuru king Pandu, of virtuous soul, thus succumbed to the inevitable influence of Time, while united in intercourse with his wife.
+
+"Then Madri, clasping the body of her senseless lord, began to weep aloud. And Kunti with her sons and the twins of Madri, hearing those cries of grief, came to the spot where the king lay in that state. Then, O king, Madri addressing Kunti in a piteous voice, said, 'Come hither alone, O Kunti, and let the children stay there.' Hearing these words, Kunti, bidding the children stay, ran with speed, exclaiming, 'Woe to me!' And beholding both Pandu and Madri lying prostrate on the ground she went in grief and affliction, saying, 'Of passions under complete control, this hero, O Madri, had all along been watched by me with care. How did he then forgetting the Rishi's curse, approach thee with enkindled desire? O Madri, this foremost of men should have been protected by thee. Why didst thou tempt him into solitude? Always melancholy at the thought of the Rishi's curse, how came he to be merry with thee in solitude? O princess of Valhika, more fortunate than myself, thou art really to be envied, for thou hast seen the face of our lord suffused with gladness and joy.'
+
+"Madri then replied, saying, 'Revered sister, with tears in my eyes, I resisted the king, but he could not control himself, bent on, as it were making the Rishi's curse true.'
+
+"Kunti then said, 'I am the older of his wedded wives; the chief religious merit must be mine. Therefore, O Madri, prevent me not from achieving that which must be achieved. I must follow our lord to the region of the dead. Rise up, O Madri, and yield me his body. Rear thou these children.' Madri replied, saying, 'I do clasp our lord yet, and have not allowed him to depart; therefore, I shall follow him. My appetite hath not been appeased. Thou art my older sister, O let me have thy sanction. This foremost one of the Bharata princes had approached me, desiring to have intercourse. His appetite unsatiated, shall I not follow him in the region of Yama to gratify him?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (ऋषयस्तान् समाश्वास्य पाण्डवान् सत्यविक्रमान्।  
@@ -861,6 +958,15 @@ _माद्री बोली—_ रणभूमिसे कभी पी�
 
 _वैशम्पायनजी कहते हैं—_ तदनन्तर तपस्वी ऋषियोंने सत्यपराक्रमी पाण्डवोंको धीरज बँधाकर कुन्ती और माद्रीको भी आश्वासन देते हुए कहा—‘सुभगे! तुम दोनोंके पुत्र अभी बालक हैं, अतः तुम्हें किसी प्रकार देह-त्याग नहीं करना चाहिये। हमलोग शत्रुदमन पाण्डवोंको कौरव राष्ट्रकी राजधानीमें पहुँचा देंगे। राजा धृतराष्ट्र अधर्ममय धनके लिये लोभ रखता है, अतः वह कभी पाण्डवोंके साथ यथायोग्य बर्ताव नहीं कर सकता। कुन्तीके रक्षक एवं सहायक वृष्णिवंशी और राजा कुन्तिभोज हैं तथा माद्रीके बलवानोंमें श्रेष्ठ महारथी शल्य उसके भाई हैं। इसमें संदेह नहीं कि पतिके साथ मृत्यु स्वीकार करना पत्नीके लिये महान् फलदायक होता है; तथापि तुम दोनोंके लिये यह कार्य अत्यन्त कठोर है, यह बात सभी श्रेष्ठ ब्राह्मण कहते हैं। जो स्त्री साध्वी होती है, वह अपने पतिकी मृत्यु हो जानेके बाद ब्रह्मचर्यके पालनमें अविचलभावसे लगी रहती है, यम और नियमोंके पालनका क्लेश सहन करती है और मन, वाणी एवं शरीरद्वारा किये जानेवाले शुभ कर्मों तथा कृच्छ्रचान्द्रायणादि व्रत, उपवास और नियमोंका अनुष्ठान करती है। वह क्षार (पापड़ आदि) और लवणका त्याग करके एक बार ही भोजन करती और भूमिपर शयन करती है। वह जिस किसी प्रकारसे अपने शरीरको सुखानेके प्रयत्नमें लगी रहती है। किंतु विषयोंके द्वारा नष्ट हुई बुद्धिवाली जो नारी देहको पुष्ट करनेमें ही लगी रहती है, वह तो इस (दुर्लभ मनुष्य-) शरीरको व्यर्थ ही नष्ट करके निःसंदेह महान् नरकको प्राप्त होती है। अतः साध्वी स्त्रीको उचित है कि वह अपने शरीरको सुखाये, जिससे सम्पूर्ण विषय-कामनाएँ नष्ट हो जायँ। इस प्रकार उपर्युक्त धर्मका पालन करनेवाली जो शुभलक्षणा नारी अपने पतिदेवका चिन्तन करती रहती है, वह अपने पतिका भी उद्धार कर देती है। इस तरह वह स्वयं अपनेको, अपने पतिको एवं पुत्रको भी संसारसे तार देती है। अतः हमलोग तो यही अच्छा मानते हैं कि तुम दोनों जीवन धारण करो’।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+बान्धवानामजातत्वात् इत्यत्र जाता न भवन्तीति अजाताः तेषां भावात् अजातत्वात् बान्धवानां धार्तराष्ट्रादीनां अजातत्वात् तेषामप्रियत्वादिति यावत् ।
+
+कर्तव्यं न प्रसीदताम् इत्यत्र प्रकर्षेण सीदतां क्लेशमनुभवतां अस्माकं कर्तव्यं न न दृश्यते । ऽनः कर्तव्यम्ऽ इति पाठे कर्तव्यं प्रति भगवान् प्रसीदतामिति वा ।
+
+भर्तारं निस्तरेच्छुभा इत्यत्र निस्तरेत् निस्तारयेत् । ‘अन्तर्णीतो णिच्’ ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -877,6 +983,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O revered one, if I survive thee, it is certain I shall not be able to rear thy children as if they were mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -945,6 +1056,11 @@ _माद्रीने कहा—_ कुन्तीदेवी सभी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Will not sin touch me on that account?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महाराज मद्रराजसुता शुभा।  
@@ -976,6 +1092,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, thou, O Kunti, shall be able to bring my sons up as if they were thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्ती माता अहं धात्री युष्माकं तु पिता मृतः।  
@@ -988,6 +1109,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _माद्री बोली—_ बच्चो! कुन्तीदेवी ही तुम सबोंकी असली माता हैं, मैं तो केवल दूध पिलानेवाली धाय थी। तुम्हारे पिता तो मर गये। अब बड़े भैया युधिष्ठिर ही धर्मतः तुम चारों भाइयोंके पिता हैं। तुम सब बड़े-बूढ़ों—गुरुजनोंकी सेवामें संलग्न रहना और सत्य एवं धर्मके पालनसे कभी मुँह न मोड़ना। ऐसा करनेवाले लोग कभी नष्ट नहीं होते और न कभी उनकी पराजय ही होती है। अतः तुम सब भाई आलस्य छोड़कर गुरुजनोंकी सेवामें तत्पर रहना।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुन्ती माता त्वहं धात्री युवाऽऽभ्यां च पिता मृत इत्यत्र युवां भवतां पिता आभ्यां आवाभ्यां निमित्ताभ्यां मृतः । कुन्ती व्यापारान्तरासक्ता, अहं तु सङ्गानुमूला इति हेतोरावाभ्यां मृत इति भावः ।
 </details>
 </details>
 
@@ -1013,6 +1139,11 @@ _माद्री बोली—_ बच्चो! कुन्तीदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king, in seeking me wishfully, hath gone to the region of spirits; therefore, my body should be burnt with his. O revered sister, withhold not thy sanction to this which is agreeable to me. Thou wilt certainly bring up the children carefully. That indeed, would be very agreeable to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1110,6 +1241,11 @@ _वैशम्पायनजीने कहा—_ राजन्! तत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have no other direction to give!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा तं चिताग्निस्थं धर्मपत्नी नरर्षभम्।  
@@ -1132,6 +1268,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having said this, the daughter of the king of Madras, the wedded wife of Pandu, ascended the funeral pyre of her lord, that bull among men.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

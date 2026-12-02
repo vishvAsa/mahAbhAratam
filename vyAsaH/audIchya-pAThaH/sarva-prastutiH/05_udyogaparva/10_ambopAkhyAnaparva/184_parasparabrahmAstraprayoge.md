@@ -29,6 +29,11 @@ title_full = "184 भीष्म तथा परशुरामजीका �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'After the night had passed away, I awoke, O Bharata, and thinking of my dream I was filled with great joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रात्रौ व्यतीतायां प्रतिबुद्धोऽस्मि भारत।  
@@ -54,6 +59,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O Bharata, the combat began between him and me--a combat that was fierce and unrivalled and that made the hairs of all creatures stand on their ends.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समभवद् युद्धं मम तस्य च भारत।  
@@ -73,6 +83,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhargava poured on me an arrowy shower which I baffled with an arrowy shower of mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +129,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then filled with wrath at what he had seen the day before and what he saw that day, Rama hurled at me a dart, hard as Indra's thunderbolt and possessed of effulgence, resembling the Yama's mace!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्राशनिसमस्पर्शां यमदण्डसमप्रभाम् ।  
@@ -133,6 +153,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It came towards me like a blazing flame of fire and drinking up, as it were, all the quarters of that field of battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +183,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O tiger among the Kurus, it fell, O perpetuator of Kuru's line, upon my shoulder, like the lightning's flame that ranges the sky. Wounded thus by Rama, O thou of red eyes, my blood, O mighty-armed one, began to flow copiously like streams of red earth from a mountain (after a shower)!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +219,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with great wrath, I then shot at Jamadagni's son a deadly shaft, fatal as the poison of a snake. That heroic and best of Brahmanas, struck therewith at the forehead, O monarch, then appeared as beautiful as a crested hill!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +265,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Extremely angry, that hero then, changing his position and drawing the bow-string with great strength, aimed at me a terrible shaft resembling all-destructive Death himself, and capable of grinding all foes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स संरब्धः समावृत्य शरं कालान्तकोपमम्।  
@@ -255,6 +295,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That fierce arrow fell upon my breast, hissing (through the air) like a snake. Covered with blood, I fell down on the earth, O king, thus struck.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वक्षसि पपातोग्रः शरो व्याल इव श्वसन्।  
@@ -274,6 +319,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Regaining consciousness, I hurled at Jamadagni's son a frightful dart, effulgent as the thunderbolt. That dart fell upon the bosom of that foremost of Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +351,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deprived of his senses at this, Rama began to tremble all over.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तस्य द्विजमुख्यस्य निपपात भुजान्तरे।  
@@ -321,6 +376,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That great ascetic then, viz., his friend, the regenerate Akritavrana, embraced him and with diverse words of comfort soothed him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत एनं परिष्वज्य सखा विप्रो महातपाः।  
@@ -340,6 +400,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reassured thus, Rama of high vows was then filled with wrath and vindictiveness. He invoked the great Brahma weapon. For baffling it I also used the same excellent weapon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +432,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Clashing against each other, the two weapons began to blaze forth brightly, showing what happens at the end of the Yuga!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत्प्रतिघातार्थं ब्राह्ममेवास्त्रमुत्तमम् ।  
@@ -386,6 +456,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without being able to reach either myself or Rama, those two weapons, O best of the Bharatas, met each other in the mid-air.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +482,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the whole welkin seemed to be ablaze, and all creatures, O monarch, became highly distressed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो व्योम्नि प्रादुरभूत् तेज एव हि केवलम्।  
@@ -426,6 +506,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Afflicted by the energy of those weapons, the Rishis, the Gandharvas, and the gods were all greatly pained. Then earth, with her mountains and seas and trees began to tremble, and all creatures, heated with the energy of the weapons, were greatly afflicted. The firmament, O king, became ablaze and the ten points of the horizon became filled with smoke.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +558,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Creatures, therefore, that range the welkin were unable to stay in their element.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजज्वाल नभो राजन् धूमायन्ते दिशो दश।  
@@ -494,6 +584,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When, at all this, the whole world with the gods, the Asuras and the Rakshasas began to utter exclamations of woe.--This is the time--thought I and became desirous, O Bharata, of speedily shooting the Praswapa weapon at the command of those utterers of Brahma (that had appeared to me in my dream)! The Mantras also for invoking excellent weapon suddenly came to my mind!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

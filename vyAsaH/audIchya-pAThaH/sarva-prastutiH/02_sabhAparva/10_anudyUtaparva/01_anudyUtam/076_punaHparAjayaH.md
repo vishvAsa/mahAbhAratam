@@ -55,6 +55,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 तत इति ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततो व्यध्वगतम् इत्यत्र विशेषेणाध्वगतं व्यध्वगतं बहुदूरगतमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -64,6 +69,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--'The royal messenger, agreeably to the commands of the intelligent king Dhritarashtra, coming upon Yudhishthira, the son of Pritha who had by that time gone a great way, addressed the monarch and said,--'Even these are the words of thy father-like uncle, O Bharata, spoken unto thee, 'The assembly is ready. O son of Pandu, O king Yudhisthira, come and cast the dice.'
+
+Yudhishthira said,--'Creatures obtain fruits good and ill according to the dispensation of the Ordainer of the creation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those fruits are inevitable whether I play or not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +360,11 @@ _शकुनिने कहा—_ राजन्! भरतश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is a summons to dice; it is, besides the command of the old king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन व्यवसायेन सहास्माभिर्युधिष्ठिर ।  
@@ -367,6 +389,11 @@ _शकुनिने कहा—_ राजन्! भरतश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Although I know that it will prove destructive to me, yet I cannot refuse.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +425,11 @@ _शकुनिने कहा—_ राजन्! भरतश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Although (a living) animal made of gold was an impossibility, yet Rama suffered himself to be tempted by a (golden) deer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो धिग् बान्धवा नैनं बोधयन्ति महद् भयम्।  
@@ -419,6 +451,11 @@ _सभासद् बोले—_ अहो धिक्कार है! य
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 एनं दुर्योधनं हे भरतर्षभ हे धृतराष्ट्र ॥१७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अहो धिगबान्धवान् इत्यत्र महद्भयं यथा भवति तथा, एतान् पाण्डवान् बुद्ध्या कुबुद्ध्या बोधयन्ति धिक् । भरतर्षभा वयं च बुध्यन्ते कुबुद्धेरवसाने अबुध्यन्त तैरज्ञायन्त । वयं सर्वे एतेषां दुर्जनानां दृष्टिगोचरा जाताः । न तु पूर्वमिति भावः । यद्वा एतद्दुर्वाक्यफलं एते दुर्योधनादयः प्राक् अवबुध्यन्त अजानन्, अन्वभवन्नित्यर्थः । उपरि बुध्यन्ते अनुभविष्यन्ति । भरतर्षभा वयं च बुध्यामहे परिपाकसमये द्रक्ष्याम इत्यर्थः ।
 </details>
 </details>
 
@@ -467,6 +504,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the minds of men over whom calamities hang, became deranged and out of order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानन्नपि महाबुद्धिः पुनर्द्यूतमवर्तयत् ।  
@@ -508,6 +550,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 _युधिष्ठिर बोले—_ शकुने! स्वधर्मपालनमें संलग्न रहनेवाला मेरे-जैसा राजा जूएके लिये बुलाये जानेपर कैसे पीछे हट सकता था, अतः मैं तुम्हारे साथ खेलता हूँ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एष वै ग्लह एवैक इत्यत्र एषः गजाश्वादीनां त्याग एको ग्लहः । एकः वनवासाय गमनम् । एकेन सर्वक्षयेण एकेन वनवासाय गमनेन चेति पणद्वयेन दीव्यावेति पूर्वेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +575,11 @@ _युधिष्ठिर बोले—_ शकुने! स्वधर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira, therefore, having said these words, retraced his steps along with his brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दैवबलाविष्टो धर्मराजो युधिष्ठिरः।  
@@ -542,6 +594,13 @@ _युधिष्ठिर बोले—_ शकुने! स्वधर�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! उस समय धर्मराज युधिष्ठिर प्रारब्धके वशीभूत हो गये थे। महाराज! उन्हें भीष्म, द्रोण और बुद्धिमान् विदुरजी दुबारा जूआ खेलनेसे रोक रहे थे। युयुत्सु, कृपाचार्य तथा संजय भी मना कर रहे थे। गान्धारी, कुन्ती, भीम, अर्जुन, नकुल, सहदेव, वीर विकर्ण, द्रौपदी, अश्वत्थामा, सोमदत्त तथा बुद्धिमान् बाह्लीक भी बारंबार रोक रहे थे तो भी राजा युधिष्ठिर भावीके वश होनेके कारण जूएसे नहीं हटे।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भीष्मद्रोणौ वार्यमाण इत्यत्र यौ भीष्मद्रोणौ ताभ्यां वार्यमाणः ।
+
+वार्यतेऽतीव सततम् इत्यत्र पूर्वोक्तैर्विदुरादिभिः धर्मराजः अतीव वार्यते । हितकाम्यया एवं संवार्यमाणोऽपि कौन्तेयो राजा देवकार्यार्थसिद्धयर्थं न नियच्छति द्यूतगतं मनो न नियमयति । वनवासाय दीव्यते शकुनये तत् वनवासाय गमनमेव पार्थः प्रतिजग्राह । तदा शकुनिः ग्लहं ग्लाह्यते अनेनेति ग्लहमक्षं जग्राह ।
 </details>
 </details>
 
@@ -635,6 +694,23 @@ _शकुनिने कहा—_ राजन्! हमलोगोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And knowing full well the deception practised by Sakuni, the son of Pritha came back to sit at dice with him again. These mighty warriors again entered that assembly, afflicting the hearts of all their friends. And compelled by Fate they once more sat down at ease for gambling for the destruction of themselves."
+
+"Sakuni then said,--'The old king hath given ye back all your wealth. That is well. But, O bull of the Bharata race, listen to me, there is a stake of great value. Either defeated by ye at dice, dressed in deer skins we shall enter the great forest and live there for twelve years passing the whole of the thirteenth year in some inhabited region, unrecognised, and if recognised return to an exile of another twelve years; or vanquished by us, dressed in deer skins ye shall, with Krishna, live for twelve years in the woods passing the whole of the thirteenth year unrecognised, in some inhabited region. If recognised, an exile of another twelve years is to be the consequence. On the expiry of the thirteenth year, each is to have his kingdom surrendered by the other. O Yudhishthira, with this resolution, play with us, O Bharata, casting the dice.'
+
+"At these words, they that were in that assembly, raising up their arms said in great anxiety of mind, and from the strength of their feelings these words,--'Alas, fie on the friends of Duryodhana that they do not apprise him of his great danger. Whether he, O bull among the Bharatas, (Dhritarashtra) understandeth or not, of his own sense, it is thy duty to tell him plainly."
+
+"Vaisampayana continued,--King Yudhishthira, even hearing these various remarks, from shame and a sense of virtue again sat at dice. And though possessed of great intelligence and fully knowing the consequences, he again began to play, as if knowing that the destruction of the Kurus was at hand.
+
+"And Yudhishthira said,--'How can, O Sakuni, a king like me, always observant of the uses of his own order, refuse, when summoned to dice? Therefore I play with thee."
+
+"Sakuni answered,--'We have many kine and horses, and milch cows, and an infinite number of goats and sheep; and elephants and treasures and gold and slaves both male and female. All these were staked by us before but now let this be our one stake, viz., exile into the woods,--being defeated either ye or we will dwell in the woods (for twelve years) and the thirteenth year, unrecognised, in some inhabited place. Ye bulls among men, with this determination, will we play."
+
+"O Bharata, this proposal about a stay in the woods was uttered but once. The son of Pritha, however, accepted it and Sakuni took up the dice. And casting them he said unto Yudhishthira,--'Lo, I have won."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

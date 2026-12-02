@@ -29,6 +29,11 @@ title_full = "162 कुबेरका युधिष्ठिर आदिक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The lord of treasures said, 'O Yudhishthira, patience, ability, (appropriate) time and place and prowess--these five lead to success in human affairs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर धृतिर्दाक्ष्यं देशकालपराक्रमाः ।  
@@ -54,6 +59,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, in the Krita Yuga, men were patient and able in their respective occupations and they knew how to display prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतिमन्तश्च दक्षाश्च स्वे स्वे कर्मणि भारत।  
@@ -78,6 +88,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O foremost of the Kshatriyas, a Kshatriya that is endued with patience and understandeth the propriety regarding place and time and is versed in all mortal regulations, can alone govern the world for a long time,--nay, in all transactions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +121,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that behaveth thus, acquireth, O hero, fame in this world and excellent state in the next. And by having displayed his prowess at the proper place and time, Sakra with the Vasus hath obtained the dominion of heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एवं वर्तते पार्थ पुरुषः सर्वकर्मसु।  
@@ -132,6 +152,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that from anger cannot see his fall and he that being naturally wicked and evilminded followeth evil and he that knoweth not the propriety relative to acts, meet with destruction both in this world and the next.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +203,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The exertions of that stupid person become fruitless, who is not conversant with the expediency regarding time and acts, and he meeteth with destruction both in this world and the next. And the object of that wicked and deceitful persons is vicious, who, aiming at mastery of every kind, committeth some rash act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृथाऽऽचारसमारम्भः प्रेत्य चेह विनश्यति।  
@@ -203,6 +233,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of men, Bhimasena is fearless, and ignorant of duties, and haughty, and of the sense of a child, and unforbearing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +271,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, check him. Repairing again to the hermitage of the pious sage Arshtisena, do thou reside there during the dark fortnight, without fear or anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्ष्टिषेणस्य राजर्षेः प्राप्य भूयस्त्वमाश्रमम् ॥ १० ॥  
@@ -262,6 +302,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lord of men, deputed by me, all the Gandharvas residing at Alaka, as also those dwelling in this mountain, will, O mighty-armed one, protect thee, and these best of the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +343,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, O chief among virtuous men, knowing that Vrikodara hath come hither out of rashness, do thou check him. Henceforth, O monarch, beings living in the forest will meet you, wait upon you and always protect you all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +400,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, ye foremost of men, my servants will always procure for you various meats and drinks of delicious flavour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव चान्नपानानि स्वादूनि च बहूनि च।  
@@ -371,6 +426,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O son, Yudhishthira, even as by reason of your being the progeny of spiritual intercourse, Jishnu is entitled to the protection of Mahendra, and Vrikodara, of the Wind-god, and thou, of Dharma, and the twins possessed of strength, of the Aswins,--so ye all are entitled to my protection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +467,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That one next by birth to Bhimasena, Phalguna, versed in the science of profit and all mortal regulations, is well in heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थतत्त्वविधानज्ञः सर्वधर्मविधानवित् ।  
@@ -431,6 +496,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O child, those perfections that are recognised in the world as leading to heaven, are established in Dhananjaya even from his very birth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +527,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And self-restraint, and charity, and strength, and intelligence, and modesty, and fortitude, and excellent energy--even all these are established in that majestic one of magnificent soul. And, O Pandava, Jishnu never committed any shameful act through poverty of spirit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमो दानं बलं बुद्धिर्ह्रीर्धृतिस्तेज उत्तमम्।  
@@ -482,6 +557,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in the world, none ever say that Partha hath uttered an untruth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मोहात् कुरुते जिष्णुः कर्म पाण्डव गर्हितम्।  
@@ -501,6 +581,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, honoured by the gods, pitris, and the Gandharvas, that enhancer of the glory of the Kurus is learning the science of weapons in Sakra's abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +614,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Partha, in heaven he that with justice had brought under his subjection all the rulers of the earth, even that exceedingly powerful and highly energetic monarch, the grandsire of thy father, Santanu himself, is well-pleased with the behaviour of that wielder of the Gandiva--the foremost of his race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽसौ सर्वान् महीपालान् धर्मेण वशमानयत्।  
@@ -552,6 +642,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, abiding in Indra's regions, he who on the banks of the Yamuna had worshipped the gods, the pitris, and the Brahmanas, by celebrating seven grand horse sacrifices, that great grandsire of thine, the emperor Santanu of severe austerities, who hath attained heaven, hath enquired of thy welfare.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -586,6 +681,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Having heard these words of the dispenser of wealth, the Pandavas were well-pleased with them. Then lowering his club and mace and sword and bow, that foremost of the Bharatas bowed down unto Kuvera.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -648,6 +748,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that giver of protection, the lord of treasures, seeing him prostrate, said, 'Be thou the destroyer of the pride of foes, and the enhancer of the delight of friends. And ye oppressors of enemies, do ye live in our romantic region. The Yakshas will not cross your desires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वेषु वेश्मसु रम्येषु वसतामित्रतापनाः।  
@@ -673,6 +778,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gudakesa, after having acquired mastery over weapons, will come back soon. Bidden adieu by Maghavat himself, Dhananjaya will join you.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीघ्रमेव गुडाकेशः कृतास्त्रः पुनरेष्यति।  
@@ -697,6 +807,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Having thus instructed Yudhishthira of excellent deeds, the lord of the Guhyakas, vanished from that best of mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,6 +844,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thousands upon thousands of Yakshas, and Rakshasas followed him in vehicles spread over with checkered cushions, and decorated with various jewels.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं परिस्तोमसंकीर्णैर्नानारत्नविभूषितैः ।  
@@ -753,6 +873,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as the horses proceeded towards the abode of Kuvera, a noise arose as of birds flying in the air.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +904,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the chargers of the lord of treasures speedily coursed through the sky as if drawing forward the firmament, and devouring the air.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते जग्मुस्तूर्णमाकाशं धनाधिपतिवाजिनः ।  
@@ -798,6 +928,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then at the command of the lord of wealth, the dead bodies of the Rakshasas were removed from the summit of the mountain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -831,6 +966,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As the intelligent Agastya had fixed this period as the limit of (the duration of) his curse, so being slain in conflict, the Rakshasas were freed from the imprecation. And being honoured by the Rakshasas, the Pandavas for several nights dwelt pleasantly in those habitations."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -59,6 +59,17 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'If Brahmanas that are in the observance of a vow (viz., fast) eat, at the invitation of a Brahmana, the Havi (offered at a Sraddha), can they be charged with the transgression or a violation of their vow, or should they refuse the invitation of a Brahmana when such invitation is received by them? Tell me this, O grandsire!'
+
+"Bhishma said, 'Let those Brahmanas eat, impelled by desire, who are observant of such vows as are not indicated in the Vedas. As regards those Brahmanas, however, that are observant of such vows are indicated in the Vedas, they are regarded as guilty of a breach of their vow, O Yudhishthira, by eating the Havi of a Sraddha at the request of him who performs the Sraddha.'
+
+"Yudhishthira said, 'Some people say that fast is a penance. Is penance really identifiable with fast or is it not so? Tell me this, O grandsire!'
+
+"Bhishma said, 'People do regard a regular fast for a month or a half month as a penance. The truth, however, is that one who mortifies one's own body is not to be regarded either as an ascetic or as one conversant with duty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवेदोक्तव्रताश्चैव भुञ्जानाः कामकारणे ।  
@@ -109,6 +120,11 @@ _युधिष्ठिरने पूछा—_ पितामह! सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Renunciation, however, is regarded as the best of penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मासार्धमासोपवासाद् यत् तपो मन्यते जनः।  
@@ -134,6 +150,11 @@ _भीष्मजीने कहा—_ राजन्! जो लोग प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A Brahmana should always be an abstainer from food, and observe the vow called Brahmacharya. A Brahmana should always practise self-denial restraining even speech, and recite the Vedas. The Brahmana should marry and surround himself with children and relatives, from desire of achieving righteousness. He should never sleep. He should abstain from meat. He should always read the Vedas and the scriptures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +185,11 @@ _भीष्मजीने कहा—_ राजन्! जो लोग प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He should always speak the truth, and practise self-denial.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +233,11 @@ _भीष्मजीने कहा—_ राजन्! जो लोग प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He should eat Vighasa (viz., what remains after serving the deities and guests).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +284,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, he should be hospitable towards all that come to his abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्यां गच्छन् ब्रह्मचारी ऋतौ भवति चैव ह।  
@@ -273,6 +309,15 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should always eat Amrita (viz., the food that remains in the house after all the family, including guests and servants have eaten) He should duly observe all rites and perform sacrifices.'" [^g13_13_93_4_n1] [^g13_13_93_4_n2]
+
+[^g13_13_93_4_n1]: i.e., that fast which mortifies the body is not to be regarded as equivalent to penance. True penance is something else. An observer of such a fast is not to be regarded as an ascetic. Such fasts, again, are sinful instead of being meritorious.
+
+[^g13_13_93_4_n2]: By Upavasa in the second line is meant abstention from food between the two prescribed hours for eating, and not that fast which mortifies the body. One may, again, eat the most luxurious food without being attached to it. One also, by repining at one's abstinence, may come to be regarded as actually enjoying the most luxurious food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभक्षयन् वृथा मांसममांसाशी भवत्युत।  
@@ -292,6 +337,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, "How may one come to be regarded as always observant of fasts?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +365,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How may one become observant of vows?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभुक्तवत्सु नाश्नाति ब्राह्मणेषु तु यो नरः।  
@@ -336,6 +391,15 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How, O king, may one come to be an eater of Vighasa? By doing what may one be said to be found of guest?'"
+
+"Bhishma said, 'He who takes food only morning and evening at the prescribed hours and abstains from all food during the interval between, is said to be an abstainer from food. He who has congress with only his wedded wife and that only at her season, is said to be observant of the vow of Brahmacharya. By always making gifts, one comes to be regarded as truthful in speech. By abstaining from all meat obtained from animals slaughtered for nothing, one becomes an abstainer from meat. By making gifts one becomes cleansed of all sins, and by abstaining from sleep during daytime one comes to be regarded as always awake. He who always eats what remains after serving the needs of guests and servants is said to always eat Amrita. He who abstains from eating till Brahmanas have eaten (of that food), is regarded as conquering heaven by such abstention. He who eats what remains after serving the deities, the Pitris, and relatives and dependants, is said to eat Vighasa. Such men acquire many regions of felicity in the abode of Brahman himself. There, O king, they dwell in the company of Apsaras and Gandharvas. Indeed, they sport and enjoy all sports of delight in those regions, with the deities and guests and the Pitris in their company, and surrounded by their own children and grandchildren. Even such becomes their high end.'" [^g13_13_93_6_n1]
+
+[^g13_13_93_6_n1]: Meat of animals slaughtered in sacrifices is allowable. By taking such meat, one does not become an eater of meat. In fact, one may etc.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +427,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'People are seen to make diverse kinds of gifts unto the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +483,13 @@ _युधिष्ठिरने पूछा—_ पितामह! लो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What, however, is the difference, O grandsire, between the giver and the receiver?'"
+
+"Bhishma said, 'The Brahmana accepts gifts from him that is righteous, and from him that is unrighteous. If the giver happens to be righteous, the receiver incurs little fault. If on the other hand, the giver happens to be unrighteous the receiver sinks in hell.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साधोर्यः प्रतिगृह्णीयात् तथैवासाधुतो द्विजः।  
@@ -433,6 +509,11 @@ _भीष्मजीने कहा—_ राजन्! जो ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this connection is cited an old history of the conversation between Vrishadarbhi and the seven Rishis, O Bharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +538,11 @@ _भीष्मजीने कहा—_ राजन्! जो ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kasyapa and Atri and Vasishtha and Bharadwaja and Gautama and Viswamitra and Jamadagni, and the chaste Arundhati (the wife of Vasishtha), all had a common maidservant whose name was Ganda. A Sudra of the name of Pasusakha married Ganda and became her husband. Kasyapa and others, in days of old, observed the austerest penances and roved over the world, desirous of attaining to the eternal region of Brahman by the aid of Yoga-meditation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +585,11 @@ _भीष्मजीने कहा—_ राजन्! जो ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+About that time, O delighter of the Kurus, there occurred a severe drought. Afflicted by hunger, the whole world of living creatures became exceedingly weak.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाभवदनावृष्टिर्महती कुरुनन्दन ।  
@@ -518,6 +609,11 @@ _भीष्मजीने कहा—_ राजन्! जो ब्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At a sacrifice which had been performed in former times by Sivi's son he had given away unto the Ritwiks a son of his as the sacrificial present.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +717,11 @@ _भीष्मजीने कहा—_ राजन्! जो ब्रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+About this time, unendued with longevity as the prince was, he died of starvation. The Rishis named, afflicted with hunger, approached the dead prince and sat surrounding him. Indeed, those foremost of Rishis, beholding the son of him at whose sacrifice they had officiated, O Bharata, thus dead of starvation, began to cook the body in a vessel, impelled by the pangs of hunger. All food having disappeared from the world of men, those ascetics, desirous of saving their lives, had recourse, for purposes of sustenance, to such a miserable shift. While they were thus employed. Vrishadarbha's son, viz., king Saivya, in course of his roving, came upon those Rishis. Indeed, he met them on his way, engaged in cooking the dead body, impelled by the pangs of hunger.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (प्रतिग्रहो ब्राह्मणानां सृष्टा वृत्तिरनिन्दिता।)  
@@ -650,6 +751,11 @@ _तब वृषादर्भि बोले—_ प्रतिग्रह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The son of Vrishadarbha said, 'The acceptance of a gift (from me) will immediately relieve you all. Do you, therefore, accept a gift for the support of your bodies! Ye ascetics endued with wealth of penances, listen to me as I declare what wealth I have! That Brahmana who solicits me (for gifts) is ever dear to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -681,6 +787,11 @@ _तब वृषादर्भि बोले—_ प्रतिग्रह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily, I shall give unto you a thousand mules. Unto each of you I shall give a thousand kine of white hair, foremost in speed, each accompanied by a bull, and each having a well-born calf, and, therefore, yielding milk. I shall also give unto you a thousand bulls of white complexion and of the best breed and capable of bearing heavy burdens.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलंभराननडुहः शतं शतान्  
@@ -711,6 +822,15 @@ _तब वृषादर्भि बोले—_ प्रतिग्रह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall also give you a large number of kine, of good disposition, the foremost of their kind, all fat, and each of which, having brought forth her first calf, is quick with her second. Tell me what else I shall give of foremost villages, of grain, of barley, and of even the rarer and costly jewels. Do not seek to eat this food that is inedible. Tell me what I should give unto you for the support of your bodies!' [^g13_13_93_9_n1]
+
+[^g13_13_93_9_n1]: Prashthauhi means a cow pregnant with her second calf. Grishti means a cow that has brought forth only her first calf.
+
+"The Rishis said, 'O king, an acceptance of gifts from a monarch is very sweet at first but it is poison in the end. Knowing this well, why do you, O king, tempt us then with these offers? The body of the Brahmana is the field of the deities. By penance, it is purified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरान् ग्रामान् व्रीहिरसं यवांश्च  
@@ -737,6 +857,11 @@ _तब वृषादर्भि बोले—_ प्रतिग्रह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then again, by gratifying the Brahmana, one gratifies the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -777,6 +902,11 @@ _ऋषि बोले—_ राजन्! राजाका दिया ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If a Brahmana accepts the gifts made to him by the king, he loses, by such acceptance, the merit that he would otherwise acquire by his penances that day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -844,6 +974,11 @@ _ऋषि बोले—_ राजन्! राजाका दिया ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, such acceptance consumes that merit even as a blazing conflagration consumes a forest. Let happiness be thine, O king, as the result of the gifts thou makest to those that solicit thee!' Saying these words unto them, they left the spot, proceeding by another way. The flesh those high-souled ones had intended to cook remained uncooked. Indeed, abandoning that flesh, they went away, and entered the woods in search of food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रचोदिता राज्ञा वनं गत्वास्य मन्त्रिणः।  
@@ -863,6 +998,11 @@ _ऋषि बोले—_ राजन्! राजाका दिया ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After this, the ministers of the king, urged by their master, entered those woods and plucking certain figs endeavoured to give them away unto those Rishis. The officers of the king filled some of those figs with gold and mixing them with others sought to induce those ascetics to accept them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -886,6 +1026,27 @@ _ऋषि बोले—_ राजन्! राजाका दिया ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Atri took up some of those figs, and finding them heavy refused to take them. He said, 'We are not destitute of knowledge. We are not fools! We know that there is gold within these figs. We have our senses about us. Indeed, we are awake instead of being asleep. If accepted in this world, those will produce bitter consequence hereafter. He who seeks happiness both here and hereafter should never accept these.'"
+
+"Vasishtha said, 'If we accept even one gold coin, it will be counted as a hundred or even a thousand (in assigning the demerit that attaches to acceptance). If, therefore, we accept many coins, we shall surely attain to an unhappy end hereafter!'"
+
+Kasyapa said, 'All the paddy and barley on earth, all the gold and animals and women that occur in the world, are incapable of gratifying the desire of a single person. Hence, one possessed of wisdom should dispelling cupidity, adopt tranquillity!'"
+
+"Bharadwaja said, 'The horns of a Ruru, after their first appearance, begin to grow with the growth of the animal. The cupidity of man is even like this. It has no measure!'"
+
+"Gautama said, 'All the objects that exist in the world are incapable of gratifying even a single person. Man is even like the ocean, for he can never be filled (even as the ocean can never be filled by all the waters that are discharged into it by the rivers).'"
+
+"Viswamitra said, 'When one desire cherished by a person becomes gratified, there springs up immediately another whose gratification is sought and which pierces him like a shaft.'"
+
+"Jamadagni said, 'Abstention from accepting guts supports penances as their foundation. Acceptance, however, destroys that wealth (viz., the merit of penances).'"
+
+"Arundhati said, 'Some people are of opinion that things of the world may be stored with a view to spend them upon the acquisition of righteousness (by gifts and sacrifices). I think, however, that the acquisition of righteousness is better than that of worldly wealth.'"
+
+"Ganda said, 'When these my lords, who are endued with great energy, are so very much afraid of this which seems to be a great terror a weak man as I am fear it the more.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1080,11 @@ _ऋषि बोले—_ राजन्! राजाका दिया ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Pasusakha said, 'The wealth there is in righteousness is very superior. There is nothing superior to it. That wealth is known to the Brahmans.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -956,6 +1122,13 @@ _वसिष्ठ बोले—_ एक निष्क (स्वर्ण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I wait upon them as their servant, only for learning to value that wealth.'"
+
+"The Rishis (all together) said, 'Let happiness be his, as the result of the gifts he makes, who is the king of the people of this land.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1211,6 +1384,11 @@ _पशुसखने कहा—_ धर्मका पालन करन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let his gift be successful who has sent these fruits to us, enclosing gold within them.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुशलं सह दानेन तस्मै यस्य प्रजा इमाः।  
@@ -1235,6 +1413,13 @@ _ऋषियोंने कहा—_ जिसकी प्रजा ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Having said these words, those Rishis of steadfast vows, abandoning the figs having gold within them, left that spot and proceeded to whatever destination they liked.'"
+
+"The ministers said, 'O king, coming to know of the existence of gold within the figs, the Rishis have gone away!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1261,6 +1446,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let this be known to thee!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपधिं शंकमानास्ते हित्वा तानि फलानि वै।  
@@ -1280,6 +1470,11 @@ _तब मन्त्रियोंने शैव्यके पास ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Thus addressed by his ministers, king Vrishadarbhi became filled with wrath against all those Rishis. Indeed, to take vengeance upon them, the monarch entered his own chamber.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1301,6 +1496,11 @@ _तब मन्त्रियोंने शैव्यके पास ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Observing the austerest of penances, he poured on his sacred fire libations of ghee, accompanying each with Mantras uttered by him. From that fire there then arose as the result of the incantation, a form capable of striking every one with fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा हवनीयेऽग्नौ तीव्रं नियममास्थितः।  
@@ -1321,6 +1521,11 @@ _तब मन्त्रियोंने शैव्यके पास ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vrishadarbhi named her as Yatudhani. That form which had been from the incantations of the king, looking as terrible as the Last Night, appeared with joined hands before the monarch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादग्नेः समुत्तस्थौ कृत्या लोकभयंकरी।  
@@ -1340,6 +1545,11 @@ _तब मन्त्रियोंने शैव्यके पास ज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Addressing king Vrishadarbhi, she said, 'What shall I accomplish?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1368,6 +1578,13 @@ _तब मन्त्रियोंने शैव्यके पास ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrishadarbhi said, 'Go and follow the seven Rishis, as also Arundhati, and the husband of their maid-servant, and the maid-servant herself, and comprehend what the meanings are of their names. Having ascertained their names, do thou slay all of them. After slaying them thou mayst go whatever destination thou likest.'" [^g13_13_93_24_n1]
+
+[^g13_13_93_24_n1]: 'The commentator explains that the direction about ascertaining the names of the Rishis and the meanings of those names proceed from the kings' desire of cautioning the Rakshasi lest in going to destroy them she might herself meet with destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषीणां गच्छ सप्तानामरुन्धत्यास्तथैव च।  
@@ -1389,6 +1606,11 @@ _वृषादर्भिने कहा—_ यातुधानी! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Saying, 'So be it! the Rakshasi who had been named Yatudhani, in her proper form, proceeded to that forest in which the great Rishis wandered in search of food.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1414,6 +1636,15 @@ _वृषादर्भिने कहा—_ यातुधानी! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O king, those great Rishis, with Atri among them, roved within the forest, subsisting upon fruits and roots. In course of their wanderings they saw a mendicant of broad shoulders, and plump arms and legs and well-nourished face and abdomen. Of limbs that were all adipose, he was wandering with a dog in his company. Beholding that mendicant whose limbs were all well-developed and handsome, Arundhati exclaimed, addressing the Rishis, 'None of you will ever be able to show such well-developed features!'"
+
+"Vasishtha said, 'The sacred fire of this person is not like ours for while he is able to pour libations on it, morning and evening, none of us are able to do the same. It is for this reason that we see both him and his dog so well-developed.''
+
+"Atri said, 'This man does not, like us, feel the pangs of hunger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1455,6 +1686,15 @@ _भीष्मजी कहते हैं—_ राजन्! उन दि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His energy has not sustained, like ours, any diminution. Acquired with the greatest difficulty, his Vedas have not, like ours, disappeared. Hence, it is that we see both him and his dog so well-developed.' [^g13_13_93_27_n1]
+
+[^g13_13_93_27_n1]: In other words, Vasishtha attributes the leanness or emaciation of himself and his companions to the failure to discharge their daily rites of religious practice.
+
+"Viswamitra said, 'This man is not, like us, unable to observe the eternal duties inculcated in the scriptures. I have become idle. I feel the pangs of hunger. I have lost the knowledge I had acquired. This man is not like us in this respect. Hence I see both him and his dog so well-developed.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरुन्धती तु तं दृष्ट्‌वा सर्वांगोपचितं शुभम्।  
@@ -1479,6 +1719,11 @@ _भीष्मजी कहते हैं—_ राजन्! उन दि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+''Jamadagni said, 'This man has not to think of storing his annual grain and fuel as we are compelled to, do.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1505,6 +1750,13 @@ _वसिष्ठजीने कहा—_ हमलोगोंकी तर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence I see both him and his dog so well-developed!'
+
+"Kasyapa said, 'This man has not, like us, four brothers of the whole blood who are begging from house to house, uttering the words, 'Give--Give!' Hence it is that I see him and his dog so well-developed.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतस्येह यथास्माकं क्षुधा वीर्यं समाहतम्।  
@@ -1529,6 +1781,11 @@ _अत्रि बोले—_ हमलोगोंकी तरह भू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bharadwaja said, 'This man hath no regret like ours for having condemned and cursed his spouse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1599,6 +1856,13 @@ _जमदग्नि बोले—_ हमारी तरह इसके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He hath not acted so wickedly and senselessly. Hence I see both him and his dog so well-developed!'
+
+"Gautama said, 'This man bath not like us only three pieces of covering made of Kusa grass, and a single Ranku-skin, each of which again, is three years old. Hence it is that I see both him and his dog so well-developed!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतस्येह यथास्माकं चत्वारश्च सहोदराः।  
@@ -1623,6 +1887,11 @@ _कश्यपने कहा—_ हमलोगोंके चार भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'The wandering mendicant, beholding those great Rishis, approach them, and accosted them all by touching their hand according to the custom. Conversing then with each other about the difficulty of obtaining sustenance in that forest and the consequent necessity of bearing the pangs of hunger, all of them left that spot. Indeed, they wandered through that wilderness, all bent upon a common purpose, viz., the plucking of fruits and the extraction of roots for sustenance. One day, as they were wandering they beheld a beautiful lake overgrown with lotuses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1649,6 +1918,11 @@ _भरद्वाज बोले—_ इस विवेकशून्य �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Its banks were covered with trees that stood thickly near one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतस्येह यथास्माकं त्रिकौशेयं च रांकवम्।  
@@ -1674,6 +1948,11 @@ _गौतम बोले—_ हमलोगोंकी तरह इसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The waters of the lake were pure and transparent. Indeed, the lotuses that adorned the lake were all of the hue of the morning sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दृष्ट्वा परिव्राट्‌ स तान् महर्षीन्‌ शुना सह।  
@@ -1693,6 +1972,11 @@ _भीष्मजी कहते हैं—_ राजन्! कुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The leaves that floated on the water were of the colour of lapis lazuli. Diverse kinds of aquatic fowls were sporting on its bosom. There was but one path leading to it. The banks were not miry and the access to the water was easy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1805,6 +2089,11 @@ _भीष्मजी कहते हैं—_ राजन्! कुत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Urged by Vrishadarbhi, the Rakshasi of frightful mien who had sprung from his incantations and who had been named Yatudhani, guarded the lake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृषादर्भिप्रयुक्ता तु कृत्या विकृतदर्शना।  
@@ -1824,6 +2113,11 @@ _भीष्मजी कहते हैं—_ राजन्! कुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those foremost of Rishis, with Pasusakha in their company, proceeded towards the lake, which was thus guarded by Yatudhani for the object of gathering some lotus stalks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1850,6 +2144,11 @@ _भीष्मजी कहते हैं—_ राजन्! कुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Yatudhani, of frightful aspect standing on the banks of the lake, those great Rishis addressed her, saying, 'Who art thou that thus standest alone in these solitary woods?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1895,6 +2194,11 @@ _भीष्मजी कहते हैं—_ राजन्! कुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For whom dost thou wait here? What, indeed, is thy purpose?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1946,6 +2250,13 @@ _ऋषि बोले—_ भद्रे! इस समय हमलोग �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What dost thou do here on the banks of this lake adorned with lotuses?'" [^g13_13_93_33_n1]
+
+[^g13_13_93_33_n1]: Lotus-stalks are eaten in India and are mentioned by Charaka as heavy food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समयेन बिसानीतो गृह्णीध्वं कामकारतः।  
@@ -1970,6 +2281,25 @@ _यातुधानीने कहा—_ ऋषियो! एक शर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yatudhani said, 'It matters not who I am. I deserve not to be questioned (respecting my name and race and purposes). Ye that are possessed of ascetic wealth, know that I am the guard set to watch this lake.'"
+
+'The Rishis said, 'All of us are hungry. We have nothing else to eat. With thy permission we would gather some lotus-stalks!'"
+
+"Yatudhani said, 'Agreeably with a compact, do ye take the lotus-stalks as ye please. Ye must, one by one, give me your names. Ye may then, without delay, take the stalks!'"
+
+"Bhishma continued, 'Ascertaining that her name was, Yatudhani and that she stood there for slaying them (after knowing, from the meanings their names, what the extent was of their power), Atri, who was famishing with hunger, addressed her, and said these words.'"
+
+"Atri said, 'I am called Atri because I cleanse the world from sin. For, again, thrice studying the Vedas every day, I have made days of my nights. That, again, is no night in which I have not studied the Vedas. For these reasons also I am called Atri, O beautiful lady!'"
+
+"Yatudhani said, 'O thou of great effulgence, the explanation thou hast given me of thy name is incapable of being comprehended by me. Do thou, therefore, go and plunge into this tank filled with lotuses!'"
+
+"Vasishtha said, 'I am endued with the wealth (that consists of the Yoga attributes of puissance, etc.) I lead, again, a domestic mode of life, and am regarded as the foremost of all persons that lead such a mode of life. In consequence of being endued with (such) wealth, of my living as a householder, and of my being regarded as the foremost of all householders, I am called Vasishtha.'
+
+"Yatudhani said, 'The etymological explanation of thy name is perfectly incomprehensible to me, in as much as the inflections which the original roots have undergone are unintelligible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2076,6 +2406,11 @@ _वसिष्ठ बोले—_ मेरा नाम वसिष्ठ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rio and plunge into this lake of lotuses!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नामनैरुक्तमेतत् ते दुःखव्याभाषिताक्षरम् ।  
@@ -2101,6 +2436,11 @@ _यातुधानी बोली—_ मुने! आपने जो अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Kasyapa said, 'I always protect my body, and in consequence of my penances I have become endued with effulgence. For thus protecting the body and for this effulgence that is due to my penances, I have come to be called by the name of Kasyapa!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलं कुलं च कुवमः कुवमः कश्यपो द्विजः।  
@@ -2125,6 +2465,11 @@ _कश्यपने कहा—_ यातुधानी! कश्य न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yatudhani said, 'O thou of great effulgence, the etymological explanation thou hast given of thy name is incapable of being comprehended by me. Go and plunge into this lake filled with lotuses!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2177,6 +2522,11 @@ _यातुधानी बोली—_ महर्षे! आपके न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bharadwaja said, 'I always support my sons, my disciples, the deities, the Brahmanas, and my wife. In consequence of thus supporting all with ease, I am called Bharadwaja!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2250,6 +2600,15 @@ _यातुधानी बोली—_ मुनिवर! आपके न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yatudhani said, 'The etymological explanation thou hast given me of thy name is perfectly incomprehensible to me, in consequence of the many inflections the root has undergone. Go and plunge into this lake filled with lotuses!'"
+
+"Gotama said, 'I have conquered heaven and earth by the aid of self-restraint. In consequence of my looking upon all creatures and objects with an equal eye, I am like a smokeless fire. Hence I am incapable of being subjugated by thee. When, again, I was born, the effulgence of my body dispelled the surrounding darkness. For these reasons I am called Gotama!'
+
+"Yatudhani said, 'The explanation thou hast given me of thy name, O great ascetic, is incapable of being understood by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोदमो दमतोऽधूमोऽदमस्ते समदर्शनात् ।  
@@ -2274,6 +2633,11 @@ _गौतमने कहा—_ कृत्ये! मैंने गो न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Go and plunge into this lake of lotuses!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2324,6 +2688,13 @@ _यातुधानी बोली—_ महामुने! आपके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Viswamitra said, 'The deities of the universe are my friends. I am also the friend of the universe. Hence, O Yatudhani, know that I am called Viswamitra!'
+
+"Yatudhani said, 'The explanation thou hast given of thy name is incomprehensible to me in consequence of the inflections the root has undergone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वे देवाश्च मे मित्रं मित्रमस्मि गवां तथा।  
@@ -2348,6 +2719,11 @@ _विश्वामित्रने कहा—_ यातुधानी!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Go and plunge into this lake of lotuses!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2390,6 +2766,11 @@ _यातुधानी बोली—_ महर्षे! आपके न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Jamadagni said, 'I have sprung from the sacrificial fire of the deities. Hence am I called Jamadagni, O thou of beautiful features!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2462,6 +2843,19 @@ _यातुधानी बोली—_ महामुने! आपने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yatudhani said, 'The etymological explanation thou hast given me, O great ascetic, of thy name, is incomprehensible to me (in consequence of the diverse inflections the root has undergone) Do thou go and plunge into this lake of lotuses!'"
+
+"Arundhati said, 'I always stay by the side of my husband, and hold the earth jointly with him. I always incline my husband's heart towards me. I am, for these reasons called Arundhati!'
+
+"Yatudhani said, The explanation thou hast given me of thy name is perfectly incomprehensible to me in consequence of the inflections the roots have undergone. Go and plunge into this lake of lotuses!'
+
+"Ganda said, 'The Ganda means a portion of the cheek. As I have that portion a little elevated above the others, I am, O thou that hast sprung from the sacrificial fire of Saivya, called by the name of Ganda!'"
+
+"Yatudhani said, 'The explanation which thou hast given me of thy name is perfectly incomprehensible to me in consequence of the inflections which the root has undergone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2555,6 +2949,11 @@ _गण्डाने कहा—_ अग्निसे उत्पन्न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go and plunge into this lake of lotuses!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नामनैरुक्तमेतत् ते दुःखव्याभाषिताक्षरम् ।  
@@ -2608,6 +3007,11 @@ _यातुधानी बोली—_ तुम्हारे नामक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Pasusakha said, 'I protect and tend all animals that I see, and I am always a friend to all animals. Hence am I called Pasusakha, O thou that hast sprung from the (sacrificial) fire (of king Vrishadarbhi).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2706,6 +3110,21 @@ _यातुधानी बोली—_ तुमने जो अपने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yatudhani said, 'The explanation thou hast given me of thy name is perfectly incomprehensible to me in consequence of the inflections which the roots have undergone. Go and plunge into this lake of lotuses!'"
+
+"Sunahsakha said, 'I am incapable of explaining the etymology of my name after the manner of these ascetics. But know, O Yatudhani, that I am called by the name of Sunahsakha!' [^g13_13_93_58_n1]
+
+[^g13_13_93_58_n1]: Sunahsakha implies a friend of dogs. The newcomer who had joined the roving Rishis had a dog with him. Hence, he is called by the name of Sunahsakha.
+
+"Yatudhani said, 'Thou hast mentioned thy name only once. The explanation thou hast offered I have not able to catch. Do thou, therefore, mention it again, O regenerate one!'"
+
+"Sunahsakha said, 'Since thou hast been unable to catch my name in consequence of my having mentioned it only once, I shall strike thee with my triple stick! Struck with it, be thou consumed into ashes without delay!'"
+
+"Bhishma continued, 'Struck then, on the head, by the Sannyasin, with his triple stick which resembled the chastisement inflicted by a Brahmana, the Rakshasi who had sprung from the incantations of king. Vrishadarbhi fell down on the earth and became reduced to ashes. Having thus destroyed the mighty Rakshasi, Sunahsakha thrust his stick into the earth and sat himself down on a grassy plot of land.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एभिरुक्तं यथा नाम नाहं वक्तुमिहोत्सहे।  
@@ -2783,6 +3202,11 @@ _शुनःसखने कहा—_ मैंने एक बार अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishis then, having, as they liked, plucked a number of lotuses and taken up a number of lotus-stalks, came up from the lake, filled with joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा ब्रह्मदण्डकल्पेन तेन मूर्ध्नि हता तदा।  
@@ -2802,6 +3226,11 @@ _शुनःसखने कहा—_ मैंने एक बार अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Throwing on the ground the heap of lotuses which they had gathered with much toil, they plunged once more into it for offering oblations of water to the Pitris.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2829,6 +3258,15 @@ _शुनःसखने कहा—_ मैंने एक बार अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Coming up, they proceeded to that part of the bank where they had deposited the lotus-stalks. Reaching that spot, those foremost of men found that the stalks were nowhere to be seen.'" [^g13_13_93_61_n1]
+
+[^g13_13_93_61_n1]: Brahma-danda literally means the stick in the hand of a Brahmana. Figuratively, it implies the chastisement inflicted by a Brahmana in the form of a curse. As such it is more effective than the thunderbolt in the hands of Indra himself, for the thunderbolt blasts only those objects that lie within its immediate range. The Brahmana's curse, however, blasts even those that are unborn.
+
+"The Rishis said, 'What sinful and hard-hearted man has stolen away the lotus-stalks gathered by our hungry selves from desire of eating?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते मुनयः सर्वे पुष्कराणि बिसानि च।  
@@ -2848,6 +3286,13 @@ _शुनःसखने कहा—_ मैंने एक बार अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Those foremost of regenerate persons, suspecting one another, O crusher of foes, said, 'We shall each have to swear to our innocence! All those ascetics then, famishing with hunger and worn out with exertion, agreeing to the proposal, took these oaths.'
+
+"Atri said, 'Let him who has stolen the lotus-stalk touch kine with his foot, make water facing the sun, and study the Vedas on excluded days!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2914,6 +3359,11 @@ _तब वे ऋषि एक दूसरेसे कहने लगे—_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasishtha said, 'Let him who has stolen the lotus-stalks abstain from studying the Vedas, or leash hounds, or be a wandering mendicant unrestrained by the ordinances laid down for that mode of life, or be a slayer of persons that seek his protection, or live upon the proceeds of the sale of his daughter, or solicit wealth from those that are low and vile!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते शंकमानास्त्वन्योन्यं पप्रच्छुर्द्विजसत्तमाः ।  
@@ -2958,6 +3408,11 @@ _तब वे ऋषि एक दूसरेसे कहने लगे—_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Kasyapa, said, 'Let him who has stolen the lotus-stalks utter all kinds of words in all places, give false evidence in a court of law, eat the flesh of animals not slain in sacrifices, make gifts to undeserving persons or to deserving persons at unseasonable times, and have sexual congress with women during daytime!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3022,6 +3477,11 @@ _वसिष्ठ बोले—_ जिसने मृणाल चुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bharadwaja said, 'Let him who has stolen the lotus-stalks be cruel and unrighteous in his conduct towards women and kinsmen and kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वत्र सर्वं लपतु न्यासलोपं करोतु च।  
@@ -3067,6 +3527,11 @@ _कश्यपने कहा—_ जिसने मृणालोंकी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let him humiliate Brahmanas, in disputations, by displaying his superior knowledge and skill.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृशंसस्त्यक्तधर्मास्तु स्त्रीषु ज्ञातिषु गोषु च।  
@@ -3086,6 +3551,13 @@ _भरद्वाज बोले—_ जिसने मृणाल चु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let him study the Riks and the Yajuses, disregarding his preceptor! Let him pour libations upon fires made with dry grass or straw!" [^g13_13_93_67_n1]
+
+[^g13_13_93_67_n1]: Libations should always be poured upon a blazing fire. Fire made with dry grass or straw blaze up quickly and become soon extinguished. By pouring libations, therefore, upon such fires, one practically pours them upon ashes and gains no merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3118,6 +3590,11 @@ _भरद्वाज बोले—_ जिसने मृणाल चु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Jamadagni said, 'Let him who has stolen the lotus-stalks be guilty of throwing filth and dirt on water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरीषमुत्सृजत्वप्सु हन्तु गां चैव द्रुह्यतु।  
@@ -3137,6 +3614,17 @@ _जमदग्नि बोले—_ जिसने मृणालोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let him be inspired with animosity towards kine. Let him be guilty of having sexual congress with women at times other than their season. Let him incur the aversion of all persons. Let him derive his maintenance from the earnings of his wife! Let him have no friends and let him have many foes! Let him be another's guest for receiving in return those acts of hospitality which he has done to that other! '" [^g13_13_93_68_n1]
+
+[^g13_13_93_68_n1]: To derive the means of sustenance from a wife was always viewed with feelings of aversion in this country. It seems, therefore, that the custom of domesticating sons-in-law was not unknown in ancient times. To receive acts of hospitality in return for those rendered was regarded as not only meanness but also destructive of merit.
+
+"Gotama said, 'Let him who has stolen the lotus-stalks be guilty of throwing away the Vedas after having studied them! Let him cast off the three sacred fires! Let him be a seller of the Soma (plant or juice)! Let him live with that Brahmana who resides in a village which has only one well from which water is drawn by all classes and who has married a Sudra woman!'"
+
+"Viswamitra said, 'Let him who has stolen the lotus-stalks be fated to see his preceptors and seniors and his servants maintained by others during his own life-time. Let him not have a good end. Let him be the father of many children! Let him be always impure and a wretch among Brahmanas! Let him be proud of his possessions! Let him be a tiller of the soil and let him be filled with malice!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3162,6 +3650,17 @@ _जमदग्नि बोले—_ जिसने मृणालोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let him wander in the season of rains. Let him be a paid servant! Let him be the priest of the king! Let him assist at the sacrifices of such impure persons as do not deserve to be assisted at their sacrifices!'"
+
+"Arundhati said, 'Let her who has stolen the lotus-stalks always humiliate her mother-in-law! Let her be always vexed with her husband! Let her eat whatever good things come to her house without sharing them with others! Disregarding the kinsmen of her lord, let her live in her husband's house and eat, at the day's close, the flour of fried barely! Let her come to be regarded as unenjoyable (in consequence of the stains that would tarnish her)! Let her be the mother of a heroic son! '" [^g13_13_93_71_n1]
+
+[^g13_13_93_71_n1]: Jnatinam is an instance of the genitive in what is called Anadara. The meaning, therefore, is disregarded them. For a Brahmana woman to bring forth a son devoted to heroic deeds is a reproach.
+
+"Ganda said, 'Let her who has stolen, the lotus-stalks be always a speaker of falsehoods! Let her always quarrel with her kinsmen! Let her bestow her daughter in marriage for a pecuniary consideration! Let her eat the food which she has cooked, alone and without sharing it with anybody!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3189,6 +3688,13 @@ _गौतम बोले—_ जिसने मृणाल चुराय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let her pass her whole life in slavery! Indeed, let her who has stolen the lotus-stalks be quick with child in consequence of sexual congress under circumstances of guilt.'"
+
+"Pasusakha said, 'Let him who has stolen the lotus-stalks be born of a slave-mother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3332,6 +3838,11 @@ _अरुन्धती बोलीं—_ जो स्त्री मृ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let him have many children all of whom are worthless!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनृतं भाषतु सदा बन्धुभिश्च विरुध्यतु।  
@@ -3377,6 +3888,11 @@ _गण्डा बोली—_ जिस स्त्रीने मृण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And let him never bow to the deities.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दास एव प्रजायेतामप्रसूतिरकिंचनः ।  
@@ -3404,6 +3920,13 @@ _पशुसख बोला—_ जिसने मृणालोंकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sunahsakha said, 'Let him who has removed the lotus-stalks obtain the merit of bestowing his daughter in marriage upon a Brahmana, who has studied all the Samans and the Yajuses and who has carefully observed the vow of Brahmacharya, Let him perform the final ablutions after having studied all the Atharvans!'"
+
+"All the Rishis said, 'The oath thou hast taken is no oath at all, for all the acts which thou hast mentioned are very desirable for the Brahmanas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्वर्यवे दुहितरं वा ददातु  
@@ -3430,6 +3953,13 @@ _शुनःसखने कहा—_ जिसने मृणालोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is evident, O Sunahsakha, that thou hast appropriated our lotus-stalks!'"
+
+"Sunahsakha said, 'The lotus stalks deposited by you not being seen, what you say is perfectly true, for it is I who have actually stolen them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3483,6 +4013,11 @@ _शुनःसखने कहा—_ मुनिवरो! आपका क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the very sight of all of you I have caused the disappearance of those stalks!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया ह्यन्तर्हितानीह बिसानीमानि पश्यत।  
@@ -3502,6 +4037,11 @@ _शुनःसखने कहा—_ मुनिवरो! आपका क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye sinless ones, the act was done by me from desire of testing you! I came hither for protecting you. That woman who lies slain there was called Yatudhani. She was of a fierce disposition.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3525,6 +4065,11 @@ _शुनःसखने कहा—_ मुनिवरो! आपका क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sprung from the incantations of king Vrishadarbhi, she had come here from the desire of slaying all of you! You ascetics endued with wealth of penances, egged on by that king, she had come, but I have slain her. That wicked and sinful creature, sprung from the sacrificial fire, would otherwise have taken your lives. It was for killing her and saving you that I came here, ye learned Brahmanas! Know that I am Vasava! Ye have completely freed yourselves from the influence of cupidity. In consequence of this, ye have won many eternal regions fraught with the fruition of every wish as soon as it rises in the heart! Do ye rise, without delay, from this place and repair to those regions of beatitude, ye regenerate ones, that are reserved for you!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3553,6 +4098,11 @@ _शुनःसखने कहा—_ मुनिवरो! आपका क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'The great Rishis, highly gratified at this, replied unto Purandara, saying, 'So be it!' They then ascended to heaven in company of Indra himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3602,6 +4152,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even thus, those high-souled persons, though famishing with hunger and though tempted at such a time with the offer of diverse kinds of enjoyable articles, refrained from yielding to temptation. As the result of such self-denial, they attained to heaven. It seems, therefore, that one should, under all circumstances, cast off cupidity from oneself. Even this, O king, is the highest duty. Cupidity should be cast off.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात्‌ सर्वास्ववस्थासु नरो लोभं विवर्जयेत्।  
@@ -3648,6 +4203,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man who recites this account (of the deeds of the righteous Rishis) in assemblies of men, succeeds in acquiring wealth. Such a man has never to attain to a distressful end. The Pitris, the Rishis, and the deities become all pleased with him. Hereafter, again, he becomes endued with fame and religious merit and wealth!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

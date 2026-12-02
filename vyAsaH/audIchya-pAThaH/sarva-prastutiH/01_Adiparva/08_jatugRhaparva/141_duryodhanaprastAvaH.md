@@ -37,6 +37,15 @@ title_full = "141 दुर्योधनका धृतराष्ट्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Jatugriha Parva continued)
+
+"Vaisampayana continued, "King Dhritarashtra whose knowledge only was his eyes, on hearing these words of his son and recollecting everything that Kanika had, said unto him, became afflicted with sorrow, and his mind also thereupon began to waver. Then Duryodhana and Karna, and Sakuni, the son of Suvala, and Duhsasana as their fourth, held a consultation together. Prince Duryodhana said unto Dhritarashtra, 'Send, O father, by some clever contrivance, the Pandavas to the town of Varanavata. We shall then have no fear of them.' Dhritarashtra, on hearing these words uttered by his son, reflected for a moment and replied unto Duryodhana, saying, 'Pandu, ever devoted to virtue, always behaved dutifully towards all his relatives but particularly towards me. He cared very little for the enjoyments of the world, but devotedly gave everything unto me, even the kingdom. His son is as much devoted to virtue as he, and is possessed of every accomplishment. Of world-wide fame, he is again the favourite of the people. He is possessed of allies; how can we by force exile him from his ancestral kingdom? The counsellors and soldiers (of the state) and their sons and grandsons have all been cherished and maintained by Pandu. Thus benefited of old by Pandu, shall not, O child, the citizens slay us with all our friends and relatives now on account of Yudhishthira?"
+
+"Duryodhana replied, 'What thou sayest, O father, is perfectly true. But in view of the evil that is looming on the future as regards thyself, if we conciliate the people with wealth and honours, they would assuredly side with us for these proofs of our power. The treasury and the ministers of state, O king, are at this moment under our control.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं श्रुत्वा तु पुत्रस्य प्रज्ञाचक्षुर्नराधिपः।  
@@ -66,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, it behoveth thee now to banish, by some gentle means, the Pandavas to the town of Varanavata; O king, when the sovereignty shall have been vested in me, then, O Bharata, may Kunti with her children come back from that place.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवेभ्यो भयं न स्यात् तान् विवासयतां भवान्।  
@@ -91,6 +105,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra replied, 'This, O Duryodhana, is the very thought existing in my mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +175,11 @@ _धृतराष्ट्रने कहा—_ बेटा! पाण्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But from its sinfulness I have never given expression to it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +252,11 @@ _धृतराष्ट्रने कहा—_ बेटा! पाण्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Neither Bhishma, nor Drona, nor Kshattri, nor Gautama (Kripa) will ever sanction the exile of the Pandavas. In their eyes, O dear son, amongst the Kurus ourselves and the Pandavas are equal. Those wise and virtuous persons will make no difference between us. If therefore, we behave so towards the Pandavas, shall we not, O son, deserve death at the hands of the Kurus, of these illustrious personages, and of the whole world?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +378,11 @@ _दुर्योधन बोला—_ पिताजी! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana answered, 'Bhishma hath no excess of affection for either side, and will, therefore, be neutral (in case of dispute).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन ममाप्येतद् हृदि सम्परिवर्तते।  
@@ -375,6 +409,11 @@ _धृतराष्ट्र बोले—_ दुर्योधन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Drona (Aswatthaman) is on my side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +480,11 @@ _धृतराष्ट्र बोले—_ दुर्योधन! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no doubt that where the son is, there the father will be.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्यस्थः सततं भीष्मो द्रोणपुत्रो मयि स्थितः।  
@@ -460,6 +504,11 @@ _दुर्योधन बोला—_ पिताजी! भीष्म �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kripa, the son of Saradwat, must be on the side on which Drona and Aswatthaman are. He will never abandon Drona and his sister's son (Aswatthaman).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +530,11 @@ _दुर्योधन बोला—_ पिताजी! भीष्म �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kshattri (Vidura) is dependent on us for his means of life, though he is secretly with the foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्तार्थबद्धस्त्वस्माकं प्रच्छन्नं संयतः परैः।  
@@ -500,6 +554,11 @@ _दुर्योधन बोला—_ पिताजी! भीष्म �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It he sides the Pandavas, he alone can do us no injury, Therefore, exile thou the Pandavas to Varanavata without any fear. And take such steps that they may go thither this very day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -531,6 +590,11 @@ _दुर्योधन बोला—_ पिताजी! भीष्म �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By this act, O father, extinguish the grief that consumeth me like a blazing fire, that robbeth me of sleep, and that pierces my heart even like a terrible dart.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

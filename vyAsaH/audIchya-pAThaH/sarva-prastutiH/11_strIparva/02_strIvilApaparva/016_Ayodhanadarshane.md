@@ -30,6 +30,13 @@ title_full = "016 वेदव्यासजीके वरदानसे द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Stri-vilapa-parva)
+
+Vaishampayana said, "Having said these words, Gandhari, though staying on that spot which was distant from the field of battle, beheld, with her spiritual eye, the slaughter of the Kurus. Devoted to her lord, that highly blessed lady had always practised high vows. Undergoing the severest penances, she was always truthful in her speech. In consequence of the gift of the boon by the great rishi Vyasa of sanctified deeds, she became possessed of spiritual knowledge and power. Piteous were the lamentations in which that dame then indulged. Endued with great intelligence, the Kuru dame saw, from a distance, but as if from a near point, that field of battle, terrible to behold and full of wonderful sights, of those foremost of fighters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु गान्धारी कुरूणामवकर्तनम्।  
@@ -75,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Scattered all over with bones and hair, and covered with streams of blood, that field was strewn with thousands upon thousands of dead bodies on every side.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरदानेन कृष्णस्य महर्षेः पुण्यकर्मणः।  
@@ -94,6 +106,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Covered with the blood of elephants and horses and car-warriors and combatants of other kinds, it teemed with headless trunks and trunkless heads.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -161,6 +178,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it resounded with the cries of elephants and steeds and men and women and abounded with jackals and cranes and ravens and kankas and crows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजाश्वनरनारीणां निःस्वनैरभिसंवृतम् ।  
@@ -187,6 +209,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was the sporting ground of rakshasas subsisting on human flesh.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षसां पुरुषादानां मोदनं कुरराकुलम्।  
@@ -207,6 +234,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it swarmed with ospreys and vultures and resounded with the inauspicious howls of jackals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो व्यासाभ्यनुज्ञातो धृतराष्ट्रो महीपतिः।  
@@ -226,6 +258,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Dhritarashtra, at the command of Vyasa, and all the sons of Pandu with Yudhishthira at their head, with Vasudeva and all the Kuru ladies, proceeded to the field of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +292,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those ladies, bereaved of their lords, having reached Kurukshetra, beheld their slain brothers and sons and sires and husbands lying on the ground, and in course of being devoured by beasts of prey and wolves and ravens and crows and ghosts and pishacas and rakshasas and diverse other wanderers of the night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समासाद्य कुरुक्षेत्रं ताः स्त्रियो निहतेश्वराः।  
@@ -277,6 +319,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that carnage which resembled the sights seen on the sporting ground of Rudra, the ladies uttered loud shrieks and quickly alighted from their costly vehicles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्राक्रीडनिभं दृष्ट्वा तदा विशसनं स्त्रियः।  
@@ -296,6 +343,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Witnessing sights the like of which they had never before witnessed, the Bharata ladies felt their limbs to be deprived of strength and fell down on the ground. Others became so stupefied that they lost all their senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +374,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the Pancala and the Kuru ladies were plunged into unutterable distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +432,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that dreadful field of battle resounding on every direction with the cries of those grief-stricken ladies, the daughter of Subala, acquainted with every duty, addressed the lotus-eyed Keshava, that foremost of all men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यैताः पुण्डरीकाक्ष स्नुषा मे निहतेश्वराः।  
@@ -401,6 +463,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Witnessing that universal slaughter of the Kurus and filled with grief at the sight, she said these words: ‘Behold, O lotus-eyed Madhava, these daughters-in-law of mine! Deprived of their lords, they are uttering, with dishevelled hair, piteous cries of woe like a flight of she-ospreys.
+
+Meeting with those dead bodies, they are calling back to their memories the great Bharata chiefs. They are running hither and thither in large bands towards their sons and brothers and sires and husbands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमूस्त्वभिसमागम्य स्मरन्त्यो भर्तृजान् गुणान्।  
@@ -420,6 +489,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, O mighty-armed one, the field is covered with mothers of heroes, all of whom, however, have been bereaved of children. There, those portions again are covered with spouses of heroes, who have, however, been bereaved of their spouses!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +521,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, the field of battle is adorned with those tigers among men, Bhishma and Karna and Abhimanyu and Drona and Drupada and Shalya, as if with blazing fires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोभितं पुरुषव्याघ्रैः कर्णभीष्माभिमन्युभिः ।  
@@ -466,6 +545,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, it is adorned also with the golden coats of mail, and with the costly gems, of high-souled warriors, and with their angadas, and keyuras and garlands. Behold, it is strewn with darts and spiked clubs hurled by heroic hands, and swords and diverse kinds of keen shafts and bows. Beasts of prey, assembled together, are standing or sporting or lying down as it likes them! Behold, O puissant hero, the field of battle is even such.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +580,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this sight, O Janardana, I am burning with grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -531,6 +620,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the destruction of the Pancalas and the Kurus, O slayer of Madhu, I think, the five elements (of which everything is made) have been destroyed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चालानां कुरूणां च विनाशे मधुसूदन।  
@@ -562,6 +656,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fierce vultures and other birds, in thousands, are dragging those blood-dyed bodies, and seizing them by their armour, are devouring them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् सुपर्णाश्च गृध्राश्च कर्षयन्त्यसृगुक्षिताः।  
@@ -582,6 +681,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is there that could think of the death of such heroes as Jayadratha and Karna and Drona and Bhishma and Abhimanyu? Alas, though incapable of being slain, they have yet been slain, O destroyer of Madhu!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयद्रथस्य कर्णस्य तथैव द्रोणभीष्मयोः।  
@@ -601,6 +705,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, vultures and kankas and ravens and hawks and dogs and jackals are feasting upon them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +736,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, those tigers among men, that fought on Duryodhana’s side, and took the field in wrath, are now lying like extinguished fires.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +793,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them are worthy of sleeping on soft and clean beds. But, alas, plunged into distress, they are sleeping today on the bare ground. Bards reciting their praises used to delight them before at proper times. They are now listening to the fierce and inauspicious cries of jackals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बन्दिभिः सततं काले स्तुवद्भिरभिनन्दिताः।  
@@ -699,6 +818,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those illustrious heroes who used formerly to sleep on costly beds with their limbs smeared with sandal paste and powdered aloe, alas, now sleep on the dust! These vultures and wolves and ravens have now become their ornaments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये पुरा शेरते वीराः शयनेषु यशस्विनः।  
@@ -718,6 +842,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Repeatedly uttering inauspicious and fierce cries those creatures are now dragging their bodies. Delighting in battle, those heroes, looking cheerful, have still beside them their keen shafts, well-tempered swords, and bright maces, as if life has not yet departed from them. Many foremost of heroes, possessed of beauty and fair complexions and adorned with garlands of gold, are sleeping on the ground. Behold, beasts of prey are dragging and tearing them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -745,6 +874,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others, with massive arms, are sleeping with maces in their embrace, as if those were beloved wives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाणान् विनिशितान् पीतान् निस्त्रिंशान् विमला गदाः।  
@@ -764,6 +898,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Others, still cased in armour, are holding in their hands their bright weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -810,6 +949,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beasts of prey are not mangling them, O Janardana, regarding them to be still alive.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -903,6 +1047,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The beautiful garlands of pure gold on the necks of other illustrious heroes, as the latter are being dragged by carnivorous creatures, are scattered about on every side. There, those fierce wolves, numbering in thousands, are dragging the golden chains round the necks of many illustrious heroes stilled by death. Many, whom bards well-trained to their work formerly used, with their hymns and eulogies of grave import, to delight every morning, are now surrounded by fair ladies stricken with grief and weeping and crying around them in woe, O tiger of Vrishni’s race! The faces of those beautiful ladies, O Keshava, though pale, look resplendent still, like an assemblage of red lotuses!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्तोत्पलवनानीव विभान्ति रुचिराणि च।  
@@ -949,6 +1098,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those Kuru ladies have ceased to weep, with their respective followers and companions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान्यादित्यवर्णानि तपनीयनिभानि च ।  
@@ -994,6 +1148,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are all filled with anxiety.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1066,6 +1225,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Overwhelmed with sorrow, they are running hither and thither. The faces of those fair ones have, with weeping and anger, become resplendent as the morning sun or gold or burnished copper.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिरोभिः पतितैर्हस्तैः सर्वाङ्गैर्यूथशः कृतैः।  
@@ -1112,6 +1276,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing each other’s lamentations of incomplete sense, those ladies, in consequence of the loud wails of woe bursting from every side, are unable to catch each other’s meaning.
+
+Some amongst them, drawing long sighs and indulging in repeated lamentations, are stupefied by grief and are abondoning their life-breaths. Many of them, beholding the bodies (of their sons, husbands, or sires), are weeping and setting up loud wails. Others are striking their heads with their own soft hands. The earth, strewn with severed heads and hands and other limbs mingled together and gathered in large heaps, looks resplendent with these signs of havoc!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिरः कायेन संधाय प्रेक्षमाणा विचेतसः।  
@@ -1131,6 +1302,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding many headless trunks of great beauty, and many heads without trunks, those fair ones have been lying senseless on the ground for a long while.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1189,6 +1365,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Uniting particular heads with particular trunks, those ladies, senseless with grief, are again discovering their mistakes and saying, "This is not this one’s," and are weeping more bitterly!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाणिभिश्चापरा घ्नन्ति शिरांसि मधुसूदन।  
@@ -1209,6 +1390,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others, uniting arms and thighs and feet, cut off with shafts, are giving way to grief and losing their senses repeatedly (at the sight of the restored forms).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहुभिश्च सखड्‌गैश्च शिरोभिश्च सकुण्डलैः।  
@@ -1228,6 +1414,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some amongst the Bharata ladies, beholding the bodies of their lords,--bodies that have been mangled by animals and birds and severed of their heads,--are not succeeding in recognising them. Others, beholding their brothers, sires, sons, and husbands slain by foes, are, O destroyer of Madhu, striking their heads with their own hands. Miry with flesh and blood, the Earth has become impassable with arms still holding swords in their grasp, and with heads adorned with earrings.
+
+Beholding the field strewn with their brothers and sires, and sons, those faultless ladies, who had never before suffered the least distress, are now plunged into unutterable woe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1255,6 +1448,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, O Janardana, those numerous bevies of Dhritarashtra’s daughters-in-law, resembling successive multitudes of handsome fillies adorned with excellent manes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यूथानीव किशोरीणां सुकेशीनां जनार्दन।  
@@ -1280,6 +1478,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What, O Keshava, can be a sadder spectacle for me to behold than that presented by those ladies of fair forms who have assumed such an aspect? Without doubt, I must have perpetrated great sins in my former lives, since I am beholding, O Keshava, my sons and grandsons and brothers all slain by foes.’
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1332,6 +1535,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While indulging in such lamentations in grief, Gandhari’s eyes fell upon her son (Duryodhana)."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

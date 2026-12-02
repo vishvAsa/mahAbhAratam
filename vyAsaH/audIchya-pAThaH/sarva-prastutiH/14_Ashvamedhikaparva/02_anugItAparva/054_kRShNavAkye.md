@@ -29,6 +29,11 @@ title_full = "054 भगवान् श्रीकृष्णका उत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Utanka said, 'Do thou, O Kesava, tell me that faultless Adhyatma. Having heard thy discourse I shall ordain what is for thy good or denounce a curse to thee, O Janarddana.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूहि केशव तत्त्वेन त्वमध्यात्ममनिन्दितम्।  
@@ -59,6 +64,11 @@ _उत्तंकने कहा—_ केशव! जनार्दन! त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'Know that the three qualities of Darkness and Passion and Goodness exist, depending on me as their refuge. So also, O regenerate one, know that the Rudras and the Vasus have sprung from me. In me are all creatures, and in all creatures do I exist; know this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमो रजश्च सत्त्वं च विद्धि भावान् मदाश्रयान्।  
@@ -86,6 +96,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let no doubt arise in thy mind respecting this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयि सर्वाणि भूतानि सर्वभूतेषु चाप्यहम्।  
@@ -105,6 +120,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So also, O regenerate one, know that all the tribes of the Daityas, all the Yakshas, Gandharvas, Rakshasas, Nagas. Apsaras, have sprung from me. Whatever has been called existent and non-existent, whatever is manifest and not-manifest, whatever is destructible and indestructible, all have me for their soul. Those fourfold courses of duty which, O ascetic, are known to attach to the (four) modes of life, and all the Vedic duties, have me for their soul. Whatever is non-existent, whatever is existent and non-existent, and whatever transcends that which is existent and non-existent,--all these which constitute the universe--are from me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +146,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is nothing higher (or beyond) me who am the eternal god of gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदसच्चैव यत् प्राहुरव्यक्तं व्यक्तमेव च।  
@@ -145,6 +170,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O perpetuator of Bhrigu's race, know that all the Vedas beginning with (the original syllable) Om are identical with me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +223,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know, O son of Bhrigu's race, that I am the sacrificial stake; I am the Soma (drunk in sacrifices); I am the Charu (cooked in sacrifices for being offered to the deities); I am the Homa (that is performed); I am those acts which sacrificers perform for gratifying the deities; I am even the pourer of the sacrificial libation: and I am the Havi or libation that is poured. I am the Adharyu. I am the Kalpaka; and I am the highly sanctified sacrificial Havi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओङ्कारप्रमुखान् वेदान् विद्धि मां त्वं भृगूद्वह।  
@@ -217,6 +252,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is me whom the Udgatri, in the great sacrifice, hymns by the sound of his songs. In all rites of expiation, O Brahmana, the utterers of auspicious Mantras and benedictions fraught with peace hymn my praises who am the artificer, O foremost of regenerate ones, of the universe. Know, O best of regenerate person, that Dharma is my eldest-born offspring, sprung from my mind, O learned Brahmana, whose essence is compassion for all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +291,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Constantly transforming myself, I take birth in diverse wombs, O best of men, for upholding that son of mine, with the aid of men now existing in or departed from the world. Indeed, I do this for protecting Righteousness and for establishing it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राहं वर्तमानैश्च निवृत्तैश्चैव मानवैः ॥ १२ ॥  
@@ -281,6 +326,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In those forms that I assume for the purpose, I am known, O son of Bhrigu's race, in the three worlds as Vishnu and Brahman and Sakra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं विष्णुरहं ब्रह्मा शक्रोऽथ प्रभवाप्ययः ॥ १४ ॥  
@@ -307,6 +357,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am the origin and I am the destruction of all things. I am the creator of all existent objects and I am their destroyer. Knowing no change myself, I am the destroyer of all those creatures that live in sinfulness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +392,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In every Yuga I have to repair the causeway of Righteousness, entering into diverse kinds of wombs from desire of doing good to my creatures. When, O son of Bhrigu's race, I live in the order of the deities, I then verily act in every respect as a deity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा त्वहं देवयोनौ वर्तामि भृगुनन्दन।  
@@ -357,6 +417,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I live in the order of the Gandharvas, I then, O son of Bhrigu's race, act in every respect as a Gandharva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा गन्धर्वयोनौ वा वर्तामि भृगुनन्दन।  
@@ -376,6 +441,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I live in the order of the Nagas, I then act as a Naga, and when I live in the order of Yakshas or that of Rakshasas, I act after the manner of that order.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +472,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Born now in the order of humanity, I must act as a human being.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +506,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I appealed to them (the Kauravas) most piteously. But stupefied as they were and deprived of their senses, they refused to accept my words. I frightened them, filled with wrath, referring to some great fear (as the consequence of their slighting my message). But once more I showed themselves my usual (human) form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भयं च महदुद्दिश्य त्रासिताः कुरवो मया।  
@@ -457,6 +537,13 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed as they were of unrighteousness, and assailed by the virtue of Time, all of them have been righteously slain in battle, and have, without doubt, gone to Heaven. The Pandavas also, O best of Brahmanas, have acquired great fame. I have thus told thee all that thou hadst asked me.'" [^g14_14_54_2_n1]
+
+[^g14_14_54_2_n1]: The first asat or non-existent refers to such objects as the horns of the hare. The second, viz., sadasat, or existent and non-existent refers to such objects as exist and meet with destruction. Sadasat param or that which transcends the existent and non-existent, refers to the unmanifest. The universe consists of these three. All this is from Vasudeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

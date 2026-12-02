@@ -53,6 +53,13 @@ title = "44 पूर्वाभ्यासेन तेनैव"
 
 6.43 - 6.44 There, in that existence, he regains the mental disposition for Yoga that he had in the previous birth. Like one awakened from sleep, he strives again from where he had left before attaining complete success. He strives so as not to be defeated by impediments. This person who has fallen away from Yoga is borne on towards Yoga alone by his previous practice, i.e., by the older practice with regard to Yoga. This power of Yoga is well known. Even a person, who has not engaged in Yoga but has only been desirous of knowing Yoga, i.e., has failed to follow it up, acries once again the same desire to practise Yoga. He then practises Yoga, of which the first stage is Karma Yoga, and transcends Sabda-brahman (or Brahman which is denotable by words). The Sabda-brahman is the Brahman capable of manifesting as gods, men, earth, sky, heaven etc., namely, Prakrti. The meaning is that having been liberated from the bonds of Prakrti, he attains the self which is incapable of being named by such words as gods, men etc., and which comprises solely of knowledge and beatitude. After thus describing the glory of Yoga the verse says:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+43½. 'By the previous habit alone, is he attracted into it (yoga), even involuntarily.'
+
+'Even he who has the (mere) desire to know Yoga passes beyond the name-greatfootnote{Name-great or the infinite matter-expanse, the greatness of which consists in having names and forms. The Nameless-Great is the Omnipresent Spirit, in contrast with the name-great (matter-stuff)} (ṣabda-brahma).'
+</details>
 </details>
 
 </div>
@@ -188,6 +195,7 @@ is the state of Yoga higher;
 द्रष्टव्यम्। समुच्चये हि ज्ञानिनोऽपि कर्मकाण्डातिक्रमाभावात्।
 </details>
 
+
 <details><summary>रामरायः - ४४</summary>
 
 पूर्वेति। अवशोऽपि सः तेनैव पूर्वाभ्यासेन ह्रियते। योगस्य जिज्ञासुरपि शब्दब्रह्मातिवर्तते। सः दरिद्रयोगिकुले जात इत्यर्थः। इदमेवाह— योगभ्रष्ट इति। पूर्वाभ्यासेन ह्रियत इति सामान्यत उक्तांशे विशेषमाह—तेनेति। योगभ्रष्टेनेत्यर्थः। तेन कर्म न कृतं चेदित्यन्वयः। कीदृशं कर्मेत्यत आह— बलवत्तरमिति। किमपेक्षयेत्यत आह— योगाभ्यासेति। किंलक्षणं कर्म, अत आह— अधर्मादीति। आदिपदाद् धर्मग्रहणम्। धर्माधर्मापेक्षया योगसंस्कारो बलवत्तरः स्याच्चेदित्यर्थः। तदेति। तर्हीत्यर्थः। ह्रियत इति योगाभ्यासं प्रति नीयत इत्यर्थः। पुनर्योगमार्गे प्रवर्त्यत इति यावत्। विपक्षे किं भवेदित्यत आह— अधर्मश्चेदिति। धर्मस्याप्युपलक्षणमिदम्। अधर्मादिलक्षणं योगसंस्कारापेक्षया बलवत्तरं कर्म तेन कृतं चेत् तर्हि तेन कर्मणा योगजोऽपि संस्कारोऽभिभूयत एव। न च अधर्मेण बलवत्तरेण योगसंस्कारस्याभिभवोऽस्तु नाम, कुतः पुनर्धर्मेणेति वाच्यम् , अधर्मवद् धर्मस्यापि योगप्रतिबन्धकत्वाभ्युपगमात्। अधर्मजन्यद्वन्द्वरोगादेरिव धर्मजन्यबलसम्पदादेरपि चित्तविक्षेपहेतुत्वेन योगप्रतिबन्धकत्वमिति। न च योगसंस्कारोऽपि धर्मसंस्कार एव, योगस्य धर्मत्वादिति वाच्यम् , ‘अशुक्लकृष्णं कर्म योगिनः, त्रिविधमितरेषाम्’ इति सूत्राच्छुक्ल- कृष्णमिश्रपदवाच्यधर्माधर्मतदुभयात्मककर्मभिन्नमेव योगिनः कर्मादृष्टाख्यमशुक्लकृष्णमिति धर्माधर्मसंस्कारभिन्न एव योगसंस्कारः। ननु अधर्मादिलक्षणकर्मणा योगसंस्कारस्याभिभव इति किम् , नाश इत्येव वक्तव्यम् , अत आह— नेति। दीर्घकालस्थस्यापि तस्य योगसंस्कारस्य नाशो नास्तीत्यन्वयः। कालान्तरेणापि योगसंस्कारः स्वकार्यं योगलक्षणमारभत एव, न तु सर्वात्मना नश्यतीत्यर्थः। तस्मान्न सर्वथा योगसंस्कारस्य वैफल्यमिति भावः। अत इति। सर्वथा योगसंस्कारस्य नाशाभावादित्यर्थः। जिज्ञासुरपीति। न तु ज्ञातयोगस्वरूपोऽपीत्यपेरर्थः। किमुत ज्ञातयोगस्वरूप इति यावत्। शब्दब्रह्म शब्दो वेदः, तद्रूपं ब्रह्म शब्दब्रह्म। लक्षणया वेदोक्तकर्मानुष्ठानफलमित्यर्थः। अतिक्रम्य वर्तते अतिवर्तते। फलितार्थमाह— अपाकरिष्यतीति। निरसिष्यतीत्यर्थः। वेदोक्तकर्मा- नुष्ठानजन्यं फलं तुच्छीकृत्य तद् विहाय महत्तरमेव फलं प्राप्स्यतीति भावः। तन्निष्ठः योगनिष्ठः। जिज्ञासुरपीत्यपिशब्दार्थं स्वयमेव स्फुटीकरोति— किमुतेत्यादिना।  
@@ -205,6 +213,23 @@ is the state of Yoga higher;
 एवं विज्ञानानन्दमयकोशयोरान्तरस्य ज्ञानानन्दरूपस्यात्मनो न परमात्मशेषत्वम् , अनन्यशेषत्वादात्मनः, सर्वं प्रति शेषित्वाच्च। आत्मभिन्नत्वे तु ईश्वरस्याप्यात्मशेषत्वापत्तेः, प्रपञ्चवत्। न हि ज्ञानानन्दरूपादात्मनो भिन्न ईश्वरो ज्ञानानन्दरूपो भवितुमर्हति। तथा सति भेदायोगात्। न च घटाद् घटस्येव मृन्मयान्मृन्मयस्य, ज्ञानानन्दरूपादात्मनो ज्ञानानन्दरूप ईश्वरो भिन्न इति वाच्यम् , घटयोर्भेदं प्रत्याकारभेदस्य प्रयोजकस्य सत्त्वात्। जीवेश्वरयोस्तु ज्ञानैकाकारत्वेन भेदप्रयोजकाकारान्तरासत्त्वात्। न च - स्वरूपतो भेदाभावोऽपि धर्मतः सोऽस्ति; आत्मनः किञ्चिज्ज्ञत्वात् परमात्मनश्च सर्वज्ञत्वादिति - वाच्यम् , किञ्चिज्ज्ञत्वसर्वज्ञत्वयो- रुपाधिधर्मत्वेनात्मधर्मत्वाभावात् , औपाधिकभेदस्य चातात्त्विकत्वात्। तस्मान्नास्त्यात्मनः परमात्माऽन्यः शेषी, किन्त्वात्मैव सर्वस्य शेषी॥४४॥
 
 [[३५६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+By that very former practice is he borne on, though unwilling. Even he who merely wishes to know of Yoga rises superior to the Word-Brahman.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+पूर्वाभ्यासेनेति । हि यस्मात्कारणात्पूर्वाभ्यासेन पूर्वस्मिञ्जन्मनि श्रद्धया तीव्रमोक्षेच्छया अत्यन्तवैराग्येण च चिरकालं नित्यं निरन्तरं च नियमेन कृतो योऽभ्यासः संततसमाध्यावृत्तिस्तेनैव संस्कारात्मना बुद्धिस्थेनाभ्यासवेगेन सर्वाणि कर्माणि विधिना त्याजयित्वा स योगभ्रष्टो यतिः स्वयमवशोऽप्यनिच्छन्नपि ह्रियते बलात्कारेण योगनिष्ठायामेव स्थाप्यते नतु कर्मनिष्ठायां नैव विषयभोगनिष्ठायां च । तस्मादेव संसिद्धिनिमित्तं भूयः पूर्वस्मादधिकतरं यतते चेति पूर्वेणान्वयः । ननु ‘अहरहः संध्यामुपासीत’ ‘उदिते सूर्ये प्रातर्जुहोति’ ‘दर्शपूर्णमासाभ्यां यजेत’ ‘यावज्जीवमग्निहोत्रं जुहोति’ ‘श्रौतं चापि तथा स्मार्तं कर्माऽलम्ब्य वसेद्विजः । तद्विहीनः पतत्येव ह्यालम्वरहितान्धवत्’ इत्यादिश्रुतिस्मृत्युपदेशमनादृत्यैव ब्राह्मणः सन्, श्रौतं स्मार्तं च कर्म सर्वं संन्यस्यायं कथं योगनिष्ठायामेव प्रवर्तत इत्याशङ्कायां ‘जन्मान्तरसहस्रेषु बुद्धिर्या भावितां पुरा । तामेव भजते जन्तुरुपदेशो निरर्थकः ॥ ’ इति न्यायेन जन्मान्तरे कर्मी चेत्कर्मरतो धर्मी चेद्धर्मरतः पापी चेत्पापरतो भक्तश्चेद्भक्तिरतो ज्ञानी चेज्ज्ञानरतो योगी चेद्योगरतः भवति स्वस्य संस्कारानुरूपेण । नैवोपदेशतत्परो भवति विना संस्कारेण जनस्तथैवायमपि वेदशास्त्रादिकं सर्वमधीत्य तदर्थं च विचार्य ‘न कर्मणा न प्रजया’ इत्यादिश्रुतिवाक्यैः कर्मणो मोक्षसाधनत्वं निश्चित्य प्राक्तनज्ञानयोगाभ्याससंस्कारवेगात्कर्म वैदिकं च सर्वं संन्यस्य ब्रह्मनिष्ठायामेव तिष्ठतीति किमु वक्तव्यम् । मुमुक्षुरपि सर्वं कर्म संन्यस्य श्रवणादावेव वर्तत इत्याह—जिज्ञासुरिति । योगस्य श्रवणादिसंजातविज्ञानवन्तं योगिनं स्वभावं ब्रह्मभावं योजयति गमयतीति योगो निर्विशेषः परमात्मा परं ब्रह्म तस्य योगस्य जिज्ञासुस्तत्स्वरूपं ज्ञातुमिच्छुर्जिज्ञासुर्मुमुक्षुरपि मोक्षैककामनया शब्दब्रह्म वेदस्तं तदुपदेशं तत्प्रतिपाद्यं कर्म चातिवर्तते । ‘एतमेव प्रव्राजिनो लोकमिच्छन्तः प्रव्रजन्ति’ ‘वेदानिमं लोकममुं च परित्यज्यात्मानमन्विच्छेत्’ इत्यादिश्रुतिस्मृतिबलाज्जिज्ञासुरपि वेदं वेदोक्तं कर्म च सर्वं संन्यस्य श्रवणादावेव प्रवर्तत इत्यर्थः ।  
+योगविषये तीव्रमोक्षेच्छावैराग्याभ्यां कृताधिकतरप्रयत्नस्य यतेः फलमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पूर्वेति । स योगभ्रष्टः पूर्वजन्मकृतो ऽभ्यासस्तेन पूर्वाभ्यासेन बलवता अवशो ऽपि ज्ञानेच्छारहितो ऽपि पूर्वजन्माभ्यस्तध्यानादियोगं प्रति ह्रियत आकृष्टो भवति । योगाभ्याससहकृताधर्मो बलवत्तरो यदि तदा तेन योगजसंस्कारो ऽप्यभिभूयते भोगमात्रतो बलवत्तराधर्मक्षये सति पुनर्योगजसंस्कारः स्वयमेव कार्यमारभते । दीर्घकालतिरोहितयोगस्य नाशो नास्त्येव । यत एवमतो योगाभ्यासः श्रेष्ठ इत्यत्र हेत्वन्तरमाह-जिज्ञासुरिति । श्रवणादिद्वारा योगस्वरूपं जिज्ञासुरपि योगभ्रष्टः शब्दब्रह्म वेदस्तदुक्तकर्मफलं पशुपुत्रस्वर्गादिकमतिवर्तते वेदोक्तकर्मफलमतिक्रम्य ब्रह्मज्ञानयत्नवान् भवतीत्यर्थः । जिज्ञासुरपि शब्दब्रह्मातिवर्तत इत्युक्त्या बुद्धिपूर्वकं योगाभ्यासं कुर्वञ्शब्दब्रह्मातिवर्तत इति किमु वक्तव्यमिति द्योतयत इति भावः ।  
+क्वाकर्थं विशदयति—
 </details>
 </details>
 
@@ -234,6 +259,11 @@ is the state of Yoga higher;
 शब्दब्रह्मशब्देन वैदिकविधिनिषेधावत्रोच्येते। तदतिवर्तनं
 परंब्रह्मप्राप्तस्यैवेत्यत एवमुक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+By the same practice of the former life, in spite of himself, he is indeed drawn (towards it); he may be merely seeking to know of Yoga; even he passes beyond Sabda-Brahma.
+</details>
 </details>
 
 </div>
@@ -242,12 +272,19 @@ is the state of Yoga higher;
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/purANam_vaiShNavam/mahAbhAratam/06-bhIShma-parva/02-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/mUlam/06_Atma-saMyama-yogaH_a/44_pUrvAbhyAsena_ten.md"></div>
+
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.44 See Comment under 6.45
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+पूर्वाभ्यासेन तेनैव ह्रियते ह्यवशोऽपि सन् ।  
+जिज्ञासुरपि योगस्य शब्दब्रह्मातिवर्तते ॥ ४६ ॥
 </details>
 </details>
 
@@ -337,6 +374,16 @@ Even he who merely wishes to know Yoga goes beyond the Brahmic word.
 6.44 पूर्वाभ्यासेन former practice; तेन by that; एव verily; ह्रियते is borne; हि indeed; अवशः helpless; अपि even; सः he; जिज्ञासुः he who wishes to know Yoga; अपि even; योगस्य of Yoga; शब्दब्रह्म wordBrahman;
 अतिवर्तते goes beyond.Commentary The man who fell from Yoga is carried to the goal which he intended to reach in his previous birth; by the force of the Samskaras of the practice of Yoga though he may not be conscious of them and even if he may not be willing to adopt the course of Yogic discipline on account of the force of some evil Karma. If he had not done any great evil action which could overwhelm his Yogic tendencies he will certainly continue his Yogic practices in this birth very vigorously through the force of the Yogic Samskaras created by his Yogic practices in his previous birth. If the force of the evil action is stronger; the Yogic tendencies will be overpowered or suppressed for some time. As soon as the fruits of the evil actions are exhausted; the force of the Yogic Samskaras will begin to manifest itself. He will start his Yogic practices vigorously and attain the final beatitude of life.Even an enirer in whom a desire for information about Yoga is kindled goes beyond the Brahmic word; i.e.; the Vedas. He rises superior to the performer of the Vedic rituals and ceremonies. He is beyond the entanglement of forms and ceremonies. He is not satisfied with mere ritualism. He thirsts for a satisfaction higher than that given by the sensual objects. He who simply wishes to know the nature of the principles of Yoga frees himself from the SabdaBrahma; i.e.; from the effects of the Vedic rituals and ceremonies. If this be the case of a simple enirer; how much more exalted should be the condition of a real practitioner or knower of Yoga or of one who is established in Nirvikalpa Samadhi He will be absolutely free from the effects of the Vedic rituals and ceremonies. He will enjoy the eternal bliss and the everlasting peace of the Eternal.An aspirant who is desirous of obtaining Moksha alone is not affected by the sin of nonperformance of action even if he renounces all the obligatory and optional or occasional duties. He goes beyond the word of Brahman (the scripture or the Vedas).When such is the case of an aspirant who is without any spiritual inclinations or Samskaras of the previous birth; how much more exalted will be the state of that student who has done Yogic practices in his previous birth; who has fallen from Yoga in his previous birth;
 and who has taken up Yoga in this birth; renouncing all the worldly activitiesImpelled by the strong desire for liberation he practises rigorous Sadhana in this birth. He is constrained; as it were; by the force of the good Samskaras of his previous birth to take to Yogic practices in spite of himself.In this verse the Lord lays stress on the fact that no effort in the practice of Yoga goes in vain. Even the smallest effor will have its effect sooner or later in this birth or another. Therefore there is no cause for disappointment even for the dullest type of spiritual aspirant.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+By that very previous practice he is irresistibly carried away. Even a mere inquirer after Yoga transcends the Vedas.
+</details>
+
+<details><summary>Telang</summary>
+
+For even though reluctant, he is led away by the self-same former practice, and although he only wishes to learn devotion, he rises above the (fruits of action laid down in the) divine word.
 </details>
 </details>
 

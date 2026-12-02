@@ -29,6 +29,11 @@ title_full = "028 महर्षि व्यासका धृतराष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After the high-souled Pandavas had all been seated, Satyavati's son Vyasa said,--O Dhritarashtra of mighty arms, hast thou been able to achieve penances?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समुपविष्टेषु पाण्डवेषु महात्मसु।  
@@ -48,6 +53,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Is thy mind, O king, pleased with thy residence in the woods? Has the grief that was thine, born of the slaughter of thy sons in battle, disappeared from thy heart? Are all thy perceptions, O sinless one, now clear?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dost thou practise the ordinances of forest life after having made thy heart firm?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् हृदि न ते शोको राजन् पुत्रविनाशजः।  
@@ -88,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Does my daughter-in-law, Gandhari, allow herself to be overwhelmed by grief? She is possessed of great wisdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +129,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with intelligence, that queen understands both Religion and Wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाप्रज्ञा बुद्धिमती देवी धर्मार्थदर्शिनी।  
@@ -128,6 +153,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+She is well conversant with the truths that relate to both prosperity and adversity. Does she still grieve? Does Kunti, O king, who in consequence of her devotion to the service of her seniors, left her children, attend to thy wants and serve thee with all humility?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +179,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Have the high-minded and high-souled king, Yudhishthira, the son of Dharma and Bhima and Arjuna and the twins been sufficiently comforted? Dost thou feet delight at seeing them?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् धर्मसुतो राजा त्वया प्रत्यभिनन्दितः।  
@@ -168,6 +203,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Has thy mind become freed from every stain? Has thy disposition, O king, become pure in consequence of the increase of thy knowledge?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +229,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This aggregate of three, O king, is the foremost of all concerns, O Bharata, viz., abstension from injury to any creature, truth, and freedom from anger. Does thy forest life any longer prove painful to thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद्धि त्रितयं श्रेष्ठं सर्वभूतेषु भारत।  
@@ -208,6 +253,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Art thou able to earn with thy own exertions the products of the wilderness for thy food? Do fasts give thee any pain now?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +279,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hast thou learnt, O king, how the high-souled Vidura, who was Dharma's self, left this world?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितं चापि राजेन्द्र विदुरस्य महात्मनः।  
@@ -248,6 +303,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through the curse of Mandavya, the deity of Righteousness became born as Vidura. He was possessed of great intelligence. Endued with high penances, he was high-souled and high-minded.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +329,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even Vrihaspati among the celestials, and Sukra among the Asuras, was not possessed of such intelligence as that foremost of persons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतिर्वा देवेषु शुक्रो वाप्यसुरेषु च।  
@@ -288,6 +353,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The eternal deity of Righteousness was stupefied by the Rishi Mandavya with an expenditure of his penances earned for a long time with great care.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +379,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At the command of the Grandsire, and through my own energy, Vidura of great intelligence was procreated by me upon a soil owned by Vichitraviryya. A deity of deities, and eternal, he was, O king, thy brother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नियोगाद् ब्रह्मणः पूर्वं मया स्वेन बलेन च।  
@@ -328,6 +403,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The learned know him to be Dharma in consequence of his practices of Dharana and Dhyana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +429,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He grows with (the growth of) truth, self-restraint, tranquillity of heart, compassion, and gifts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्येन संवर्धयति यो दमेन शमेन च।  
@@ -368,6 +453,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is always engaged in penances, and is eternal. From that deity of Righteousness, through Yoga-puissance, the Kuru king Yudhishthira also took his birth. Yudhishthira, therefore, O king, is Dharma of great wisdom and immeasurable intelligence. Dharma exists both here and hereafter, and is like fire or wind or water or earth or space.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +479,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is, O king of kings, capable of going everywhere and exists, pervading the whole universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वह्निर्यथा वायुर्यथाऽऽपः पृथिवी यथा।  
@@ -408,6 +503,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is capable of being beheld by only those that are the foremost of the deities and those that are cleansed of every sin and crowned with ascetic success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +529,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that is Dharma is Vidura; and he that is Vidura is the (eldest) son of Pandu. That son of Pandu. O king, is capable of being perceived by thee. He stays before thee as thy servitor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि धर्मः स विदुरो विदुरो यः स पाण्डवः।  
@@ -449,6 +554,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great Yoga-puissance, thy high-souled brother, that foremost of intelligent men, seeing the high-souled Yudhishthira, the son of Kunti, has entered into his person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविष्टः स महात्मानं भ्राता ते बुद्धिसत्तमः।  
@@ -468,6 +578,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These also, O chief of Bharata's race, I shall unite with great benefit. Know, O son, that I am come here for dispelling thy doubts. Some feat that has never been accomplished before by any of the great Rishis, some wonderful effect of my penances,--I shall show thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +623,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What object is that, O king, whose accomplishment thou desirest from me? Tell me what is that which thou wishest to see or ask or hear? O sinless one, I shall accomplish it.' [^g15_15_28_1_n1] [^g15_15_28_1_n2]
+
+[^g15_15_28_1_n1]: Whenever a Brahmana cursed another, his penances underwent a diminution. Forgiveness was the highest virtue of the Brahmana. His power lay in forgiveness. Hence, when Mandavya cursed Dharma, he had to spend a portion of his hard-earned penances. Previously, the plea of minority or non-age could not be urged in the court of Dharma. Mandavya forced Dharma to admit that plea in the matter of punishment for offences.
+
+[^g15_15_28_1_n2]: Both Dharana and Dhyana are processes or, rather, stages of Yoga. The former implies the fixing of the mind on one thing; the latter is the abstraction of the mind from surrounding objects.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

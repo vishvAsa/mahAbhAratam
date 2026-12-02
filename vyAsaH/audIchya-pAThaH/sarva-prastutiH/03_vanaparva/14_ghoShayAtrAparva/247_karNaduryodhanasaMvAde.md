@@ -35,6 +35,11 @@ title_full = "247 सेनासहित दुर्योधनका मा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "After his defeat and capture by the foe and his subsequent liberation by the illustrious sons of Pandu by force of arms, it seemeth to me that the entry into Hastinapura of the proud, wicked, boastful, vicious, insolent, and wretched Duryodhana, engaged in insulting the sons of Pandu and bragging of his own superiority, must have been exceedingly difficult. Describe to me in detail, O Vaisampayana, the entry into the capital, of that prince overwhelmed with shame and unmanned by grief!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रुभिर्जितबद्धस्य पाण्डवैश्च महात्मभिः ।  
@@ -74,6 +79,11 @@ _जनमेजय बोले—_ मुने! दुर्योधनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Dismissed by the king Yudhishthira the just, Dhritarashtra's son Suyodhana, bending his head down in shame and afflicted with grief and melancholy, set out slowly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +126,11 @@ _वैशम्पायनजी बोले—_ राजन्! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king, accompanied by his four kinds of forces, proceeded towards his city, his heart rent in grief and filled with thoughts of his defeat along the way in a region that abounded in grass and water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुच्य पथि यानानि देशे सुयवसोदके।  
@@ -143,6 +158,11 @@ _वैशम्पायनजी बोले—_ राजन्! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king encamped on a delightful piece of ground as pleased him best, with his elephants and cars and cavalry and infantry stationed all around.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपविष्टं राजानं पर्यङ्के ज्वलनप्रभे ॥ ८ ॥  
@@ -169,6 +189,11 @@ _वैशम्पायनजी बोले—_ राजन्! धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as the king Duryodhana was seated on an elevated bedstead endued with the effulgence of fire, himself looking like the moon under an eclipse, towards the small hours of the morning Karna, approaching him, said, 'Fortunate it is, O son of Gandhari, that thou art alive! Fortunate it is, that we have once more met! By good luck it is that thou hast vanquished the Gandharvas capable of assuming any form at will.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +224,11 @@ _वैशम्पायनजी बोले—_ राजन्! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O son of the Kuru race, it is by good luck alone, that I am enabled to see thy brothers-- mighty warriors all--come off victorious from that encounter, having subjugated their foes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या समग्रान् पश्यामि भ्रातॄंस्ते कुरुनन्दन।  
@@ -218,6 +248,11 @@ _वैशम्पायनजी बोले—_ राजन्! धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards myself, assailed by all the Gandharvas, I fled before thy eyes, unable to rally our flying host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +276,11 @@ _वैशम्पायनजी बोले—_ राजन्! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Assailed by the foe with all his might, my body mangled with their arrows, I sought safety in flight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरक्षताङ्गश्च भृशं व्यपयातोऽभिपीडितः ।  
@@ -262,6 +302,11 @@ _वैशम्पायनजी बोले—_ राजन्! धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This however, O Bharata, seemed to me to be a great marvel that I behold you all come safe and sound in body, with your wives, troops, and vehicles, out of that super-human encounter. O Bharata, there is another man in this world who can achieve what thou, O king, hast achieved in battle to-day with thy brothers."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +338,11 @@ _वैशम्पायनजी बोले—_ राजन्! धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Thus addressed by Karna, king Duryodhana replied unto the ruler of the Angas in a voice choked with tears."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

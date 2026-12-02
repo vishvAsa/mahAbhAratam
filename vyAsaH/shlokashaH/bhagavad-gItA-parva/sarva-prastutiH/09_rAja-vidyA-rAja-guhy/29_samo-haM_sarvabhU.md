@@ -40,6 +40,11 @@ title = "29 समोऽहं सर्वभूतेषु"
 
 9.29 Being a refuge for all, I am the same to all creation, be they gods, animals, men or immovables, who exist differentiated from the highest to the lowest according to their birth, form, nature and knowledge. With regard to those seeking refuge, none is hateful because of inferiority in status by birth, form, nature, knowledge etc. No one is discarded as an object of odium. Likewise, it is not that one who has resorted to Me is dear to Me on account of any consideration like birth, status etc. That he has taken refuge in Me is the only consideration. The meaning is no one is accepted as a refuge for reasons like birth. But those who worship Me as their sole objective I like, because I am exceedingly dear to them, and because they find it impossible to sustain themselves without My worship. So they abide in Me, irrespective of whether they are exalted or humble by birth etc. They abide in Me, as if they possess alities eal to Mine. I also abide in them, as if they are My superiors. Moreover:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'To all beings I am the same; to Me is there neither foe nor friend. But whoso worship Me in love, they are indeed in Me, and I also (am) in them.'
+</details>
 </details>
 
 </div>
@@ -148,6 +153,7 @@ to Me:'
 कार्यस्यापर्यनुयोज्यत्वात् वह्निवत्कल्पतरुवच्चावैषम्यं व्याख्येयम्।
 </details>
 
+
 <details><summary>रामरायः - २९</summary>
 
 सम इति। रागद्वेषवानिति। भक्तेषु रागः, अभक्तेषु द्वेषः। तावस्य स्त इति रागद्वेषवान्। प्राकृतराजादिवदिति भावः। तन्न भगवतो रागद्वेषवत्त्वं न। सम इति। सर्वभूतेष्वात्मन एकरूपत्वेन; सर्वघटेष्वाकाशस्येव स्थितत्वादिति भावः। एवं सर्वत्रैकरूपत्वाद- विक्रियत्वाच्चात्मनो न कश्चिद् द्वेष्यः, न कश्चित् प्रियश्चास्ति। प्रीतिद्वेषयोर्निर्धर्मके आत्मन्ययोगादिति भावः। अस्य सर्वसमत्वे दृष्टान्तमाह— अग्निवदिति। दृष्टान्तं विवृणोति— यथेति। अग्नेः शीतापनयनं स्वभावः, स चाग्निः स्वसमीपं प्राप्तानां सर्वेषामपि अविशेषेणैव शीतमपनयति; स्वसमीपमगतानां तु न; नैतावताऽग्नेः रागद्वेषरूपः पक्षपातः; किन्त्वग्निसमीपाप्राप्तिः पुरुषस्यैवापराधः। यदि समीपं प्राप्तानां मध्ये केषाञ्चिच्छीतमपनीय केषाञ्चिन्नापनयेत् तर्हि स दोषः स्यादग्नेः, न त्वेतदस्ति। तस्माद् अग्निर्यथा सर्वसमः तथा परमेश्वरोऽपि स्वमाश्रिताननुगृह्णाति, नेतरानिति कृत्वा भगवदनाश्रयणं पुरुषस्यैव दोषः, न तु भगवतः इति। 
@@ -165,6 +171,18 @@ to Me:'
 यत्तु वेदान्तदेशिकः - अहं च ते च अन्योन्यं पित्रादिष्विव न्यस्तभरा इति पिण्डितार्थ इति। तत्तुच्छम् , ईश्वरे जीवानां न्यस्त- भरत्वेऽपि जीवेष्वीश्वरस्य न्यस्तभरत्वानुपपत्तेः। ईश्वरो हि स्वतन्त्रः सर्वरक्षकश्चेति नास्येतरकर्तृकरक्षापेक्षा, ययेश्वरः स्वरक्षाभरं जीवे न्यसेत्। जीवस्तु परतन्त्रः आत्मानं रक्षितुमक्षमश्चेति स्वरक्षाभरमीश्वरे विन्यसेत्। अत एव हि जीवानामीश्वरशरणागतिः, न तु जीव- शरणागतिरीश्वरस्य। अन्यथा ईश्वरस्येश्वरत्वमेव नश्येदिति॥२९॥
 
 [[४८८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The same I am to all beings ; to Me there is none hateful or dear ; but whoso worship Me with devotion, they are in Me, and I am also in them.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+समोऽहमिति । सर्वभूतेषु सर्वेषु ब्रह्मादिस्तम्बपर्यन्तेषु प्राणिष्वहं परमात्मा परिपूर्णो निर्विशेषः स्वयं घटमठादिष्वाकाशवत्समस्तुल्यस्वभाव एवास्मि न वाय्वादिवद्विषमस्तत एव मम न कश्चिदपि प्रियोऽस्ति नापि द्वेष्योऽप्रियोऽप्यस्ति । ‘अप्राणो ह्यमनाः शुभ्रः’ इति श्रवणादमनस्कस्य प्रियाप्रियत्वभावनायोगात् । ननु प्रियाप्रियत्वभावनाभावे कथं तर्हि केषांचिन्मुक्तिः केषांचिदमुक्तिरित्याशङ्कायां । न । तत्पुरुषतंत्रं नतु मत्तन्त्रमित्याह-ये भजन्तीति । स्वप्रयत्नेन तीव्रमोक्षेच्छया च शुभान्येव कर्माणि बहुजन्मभिः कृत्वा तत्परिपाकाच्छुद्धात्मानः सन्तः सर्वं संन्यस्य सद्गुरुप्रसादात् श्रवणादिना परतत्त्वं ज्ञात्वा ये पुरुषधौरेया भक्त्याऽखण्डवृत्त्या मां भजन्ति । ब्रह्मैवाहमिति स्वमेव पूर्णात्मना स्थितं पश्यन्तीत्यर्थः । ते यतयो ब्रह्मनिष्ठाः स्वच्छस्वभावत्वात्सर्वदा मध्यानन्दात्मनि ब्रह्मणि स्वयं वर्तन्ते । मयि मद्रूपेण तिष्ठन्तीत्यर्थः । अहं च निर्विशेषः परिपूर्णोऽपि तेषु ब्रह्मवित्सु तद्वृत्ते सर्वदा चक्षुषो रूपवद्विषयीभूय तिष्ठामि । यथा सर्वव्यापकः सर्वसमोऽप्याकाशः स्वच्छेषु जलदर्पणादिषु प्रतिबिम्बितेन नतु कुड्यादिषु तद्वदहमपि सत्सु भामि नत्वसत्सु । ‘तरति शोकमात्मवित्’ इति श्रवणाद्ये मां विदुस्ते मुक्ता ये न विदुस्ते बद्धा भवन्त्यतो मद्वेदनमेव पुंप्रयत्नलभ्यं मुक्तिकारणं तदभावो बन्धकारणं नत्वहं न च गुरुर्नापि च शास्त्रं ततो न मम सर्वसमत्वव्याघात इति भावः । एतेन शीतनिवृत्तिः पुरुषप्रयत्नसाध्या यथा तथा भवमुक्तिरपि पुरुषप्रयत्नसाध्या नतु स्वयमेव सिध्यति । तस्मान्मुमुक्षुभिर्मुक्त्यै प्रयतितव्यमिति सूचितं भवति ।  
+राजविद्येति विशेषणेन सूचितं ब्रह्मविद्याव्यतिरिक्तविद्यानां सकलवेदशास्त्राध्ययनसमुत्पन्नानां बन्धकत्वं ‘मोघाशा’ इति ‘त्रैविद्या माम्’  
+इत्यादौ प्रतिपाद्य ब्रह्मविद्यायाश्च मोक्षप्रदत्वं ‘महात्मानस्तु’ इति ‘यान्ति मद्याजिनोऽपि माम्’ इत्यादौ प्रतिपाद्याधुना ‘पवित्रमिदमुत्तमम्’ इति ज्ञानस्य यत्पावकतमत्वं प्रतिज्ञातं तद्विशदयति—
 </details>
 </details>
 
@@ -203,6 +221,18 @@ to Me:'
 भजनाभावेऽपि तद्वशत्वस्वाभाव्यादित्यत आह **तदि**ति। यद्यपीति शेषः। अत्र
 दृष्टान्तं प्रमाणं चाह -- **उद्धवादिवदि**ति। अबुद्धिपूर्वं यो वशः सः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Equal am I in all beings; for Me none is hateful, none beloved; but they who worship Me with devotion—they are in Me and in them also am I.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" नास्य भक्तोऽपि यो द्वेष्यो न चाभक्तोऽपि यः प्रियः .  
+किन्तु भक्त्य नुसारेण फलदोऽतः समो हरिः .. "  
+इति पाद्मे . प्रीत्या मयि ते .. २९-३१ ..
+</details>
 </details>
 
 </div>
@@ -212,12 +242,29 @@ to Me:'
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥9.29 -- 9.31॥ सम इत्यादि प्रणश्यतीत्यन्तम्। प्रतिजाने इति। युक्तियुक्तोऽयमर्थो भगवत्प्रतिज्ञातत्वात् सुष्ठुतमां दृढो भवति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 9.29 See Comment under 9.31
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः ।  
+ये भजन्ति तु मां भक्त्या मयि ते तेषु चाप्यहम् ॥ ३० ॥
+
+प्. २१५) सर्वभूतेषु चतुर्दशविधेन प्रपञ्चेन प्रसृतेषु  
+परमार्थतस्तत्त्वस्य एकत्वात् परतत्त्वात्मकः अहं समः  
+निर्विशेषवृत्तिः; अतो व्यतिरिक्तत्वाभावात् न मे कश्चित् द्वेष्यो  
+द्वेषदोषहेतुः, नापि प्रियः रागदोषहेतुः संभवति । एतौ  
+भेददर्शिनामेव अनुषक्तौ । ततश्च ये पुनर्महात्मानो मदिच्छयैव  
+विद्याशक्त्यनुग्रहादेकतत्त्वदर्शिनः सन्तो मां यथोक्तस्वरूपं  
+यथोक्तया भक्त्या भजन्ति सेवन्त् यथोक्तया भावनया उपासते ते मयि  
+तिष्ठन्ति तेषु चाहम् अभेद एव तिष्ठामि मत्तस्तेषां  
+दुर्भेदभेदप्रत्ययसेतुविदलनात् ब्रह्मामृतसागरसमरसीभूतत्वात्  
+तत्तद्भेदस्य ॥ ३० ॥
 </details>
 </details>
 
@@ -310,6 +357,16 @@ but those who worship Me with devotion are in Me and I am also in them.
 none has He favoured. He is the enemy of none. He is the partial lover of none. He does not favour some and frown on others. The egoistic man only has created a wide gulf between himself and the Supreme Being by his wrong attitude. The Lord is closer to him that his own breath;
 nearer than his hands and feet.I am like fire. Just as fire removes cold from those who draw near it but does not remove the cold from those who keep away from it; even so I bestow My grace on My devotees; but not owing to any sort of attachment on My part. Just as the light of the sun; though pervading everywhere; is reflected only in a clean mirror but not in a pot; so also I; the Supreme Lord; present everywhere;
 manifest Myself only in those persons from whose minds all kinds of impurities (which have accumulated there on account of ignorance) have been removed by their devotion.The sun has neither attachment for the mirror nor hatred for the pot. The Kalpavriksha has neither hatred nor love for people. It bestows the desired objects only on those who go near it. (Cf.VII.17XII.14and20)Now hear the glory of devotion to Me.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am the same to all beings; there is no one hateful or dear to Me; but they who worship Me with devotion, are in Me, and I am also in them.
+</details>
+
+<details><summary>Telang</summary>
+
+I am alike to all beings; to me none is hateful, none dear. But those who worship me with devotion (dwell) in me, and I too in them.
 </details>
 </details>
 

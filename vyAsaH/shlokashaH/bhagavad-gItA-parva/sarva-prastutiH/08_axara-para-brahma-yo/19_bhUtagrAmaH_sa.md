@@ -44,6 +44,11 @@ title = "19 भूतग्रामः स"
 (Su. U., 2). The process of involution ends, after passing through all the other stages of dissolution, with the Avyakta, Akasa and Tamas.
 Therefore, for every other entity except Myself, origination and annihilation are unavoidable. So for those who seek Aisvarya (prosperity and power) birth and dissolution according to the above mentioned time arrangement are unavoidable. But in the case of those who attain to Me, there is no return again to Samsara. \[The immense duration of time, according to ancient thinkers, is as follows: Catur-yuga, or a unit of the four yugas of Krta, Treta, Dvapara and Kali, has a cumulative duration of 4,320,000 human years. A thousand such periods constitute a day time of Brahma and a similar period his night. Periodic creation and dissolution of the universe take place in these two periods respectively. One year of Brahma consists of 360 such diurnal period. A Brahma has a life-span of 100 such years - i.e., 311, 040, 000,000,000 human years. At the end of it, there is a Mahapralaya, and a new Brahma comes into being. Time thus goes on endlessly\]. Now Sri Krsna teaches that there is no return to Samsara even for those who have attained Kaivalya (isolation of the self).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The self-same bonded multitude of things repeatedly become, disappearing with approach of Night, and appearing with approach of Day.'
+</details>
 </details>
 
 </div>
@@ -155,6 +160,7 @@ said-that It is to be reached through this path of yoga:
 पार्थ स्पष्टमितरत्।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 भूतेति। ननु अव्यक्तात्प्रभूता व्यक्तयः पुनरव्यक्तं प्रविष्टाः प्रलये। प्रलयावसाने तु पुनरन्या एव व्यक्तयः प्रभवन्ति। ततश्च पूर्वकल्पस्था व्यक्तयः स्वकृतं कर्म साकल्येनानुपभुज्यैव प्रकृतौ लीना इति कृतहानदोष एकः। प्रलयावसाने पुनरव्यक्तादुद्भूता व्यक्तयः अकृतकर्मफलं भुञ्जत इत्यकृताभ्यागमदोषो द्वितीयः। न हीमाः पूर्वकल्पे कर्म कृतवत्यः, किन्तु पूर्वकल्पस्थाभ्यो ह्यतिरिक्ता एवैता इति विनैव शास्त्राचार्योपदेशादिकं प्रलये अक्लेशेनैव सर्वे जीवा मुच्यन्त इति सर्वमुक्तिरूपो दोषस्तृतीयः, विहितानुष्ठातारो निषिद्धानुष्ठातारश्च स्वर्गिणो नारकिणश्च सर्वेऽप्यविशेषेण प्रलयेऽव्यक्ते लीयन्त इति विधिनिषेधशास्त्रवैयर्थ्यदोषश्चतुर्थः। एतद्दोषचतुष्टयपरिहारार्थ उत्तर- श्लोक इत्याह भाष्यकारः—अकृतेति। फलान्तरमाह— अविद्यादीति। आदिपदाद् रागद्वेषादयः। अविद्यादीनां क्लेशानां मूलभूतं कर्म जीवादृष्टम् । तद्युक्त आशयोऽन्तःकरणं, तद्वशात्। अविद्यादिक्लेशकर्माशयैरपरामृष्टस्त्वीश्वर एक एवेति भावः। 
@@ -168,6 +174,23 @@ said-that It is to be reached through this path of yoga:
 [[४४०]]
 
 तत्तद्व्यष्टिशरीरे तत्तज्जीव इव ब्रह्मशरीरे सर्वजीवानां सत्त्वमित्यप्ययुक्तम् , तथा सति ब्रह्मशरीरे सर्वेषां स्वीयत्वाभिमानस्य भवितव्यत्वात्। निद्रावस्थायामभिमानाभावेऽपि प्रलयावसानोत्तरक्षणे तत्सद्भावात्। न चोत्तरक्षण एव तत आविर्भवन्तीत्यदोष इति वाच्यम् , उत्तरक्षण एव सर्वस्थूलशरीरसृष्ट्यभावाद्, येन तत उत्तिष्ठेरन् , प्रजापत्यादिक्रमेण चिरकालाय हि प्रपञ्चसृष्टिः। न च तत्रैवाज्ञाने निलीय वर्तन्त इति वाच्यम् , तथा सति लाघवादज्ञानमेवाव्यक्तमिति वक्तव्यत्वात् , किम्पुनर्ब्रह्मशरीरपरिग्रहेण॥१९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+This same multitude of beings, having come into being again and again, is dissolved at the coming on of night, not of their will, O son of Prithâ, and comes forth at the coming on of day.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+भूतग्राम इति । पूर्वकल्पेषु यो भूतग्रामः प्राणिवर्गो जातः सोऽयमेवावशोऽस्वतन्त्रः स्वयमविद्ययाऽस्मिताऽभिनिवेशपूर्वकं रागद्वेषाभ्यां कृतपुण्यापुण्यकर्माधीनः सन् तत्तत्कर्मफलानुभूत्यै कल्पे कल्पे भूत्वा भूत्वा तत्तत्फलमनुभूयानुभूय पुनः कृत्वाहरागमे प्रभवति रात्र्यागमे प्रलीयते नश्यति च । एवं घटीयन्त्रवत्पुण्यापुण्यकर्मवेगेन पुनः पुनर्जायते म्रियते चाध्यात्मिकादिदुःखेन व्यथते तपति च न कदाचिज्जन्ममरणप्रवाहपारं गच्छतीत्यर्थः ।  
+यस्मादेवं विषयसुखमोहग्रहग्रस्तानां दुःखपरम्परा तस्मात् विवेकिभिर्यथा मत्प्राप्तिः स्यात्तथा प्रयतितव्यमिति सूचयन्स्वस्याव्यक्ततत्कार्यलेशसंबन्धराहित्यं नित्यत्वं च प्रतिपादयति । स्वं प्राप्तवतां संसारदुःखं पुनरावृत्तिश्च नास्तीति ज्ञापयितुम्—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+भूतग्राम इति । हे पार्थ ! यः प्राणिनिचयः पूर्वकल्पे स्थितः सो ऽयं भूतग्राम एव ब्रह्मणः पितामहस्याहरागमे भूत्वा भूत्वा पुनस्तद्रात्र्यागमे प्रलीयते । पुनरहरागमे ऽवशः अस्वाधीनः सन् प्रभवति उत्पद्यते । एवं प्रत्यवान्तरकल्पादौ भूतग्रामस्यैकत्वात् नोक्तदोषपटलावकाशो नापि काण्डत्रयवैयर्थ्यमिति भावः ।  
+एवं ब्रह्मलोकादीनामनित्यत्वं प्रतिपाद्य तद्विपरीतत्वेन ब्रह्मात्मलोकस्य स्वस्य परमार्थनित्यत्वं प्रकटयति—पर इति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -207,6 +230,11 @@ said-that It is to be reached through this path of yoga:
 इति। न ह्यवान्तरप्रलये सर्वेषामाकाशादीनां भूतानां नाशः नापि विरिञ्चस्य
 पञ्चभूतनाशेऽपि अविनाशित्वमिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The same multitude of beings, (as we observe), is born again and again, and at the coming of night, under the power of the Lord, goes to dissolution, O Partha; and it is again originated at the coming of day.
+</details>
 </details>
 
 </div>
@@ -222,6 +250,40 @@ said-that It is to be reached through this path of yoga:
 <details><summary>शङ्करनारायणः</summary>
 
 8.17-19 Sahasra-etc., upto aharagama. Those who could see afar (great seers), see \[actually\] the night and day even in the case of Brahma as being marked \[respectively\] by the destruction and creation \[of the world\]. Accordingly, having risen from sleep, the same \[Selves\] continue their own respective activities every day; they theyselves, putting an end to their activities every night, remain exclusively in the form of Energy \[of the Absolute\]. In this manner they come to be again and again at the time of creation and of dissolution. No new, but only the self-same personal Souls are let loose. Their mutual difference in the form of the idea of the long and short lives is based only on the concept of time. This delimitation is unavoidable even in the case of the Prajapatis. Hence it is established that they too are cetainly of the nature of having evolution and dissolution. \[The Lord\] clarifies His \[own\] statement : 'People do return from each and every world; but having attained Me, the Supreme Lord, they do not do so.'
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते ।  
+रात्र्यागमेऽवशः पार्थ प्रभवत्यहरागमे ॥ १९ ॥
+
+अव्यक्तात् ईश्वरोद्भावितजगत्कारणभावात् गुणसाम्यात्मनः  
+प्रधानापराभिधानात् पदार्थात्  
+युगसहस्रपरिमाणब्रह्मदिवसाविर्भावे सति सर्वा व्यक्तयः  
+सर्वभावानां सर्वे विशेषाः प्रभवन्ति प्रादुर्भवन्ति । यथा  
+सूर्योदयात् प्रवृत्ते दिवसे सर्वप्राणिनां सर्वक्रियाविशेषाः  
+प्रभवन्ति, तथैव युगसहस्रपरिमाणे ब्रह्मनिशागमे तत्रैव  
+यथोक्तेऽव्यक्तसंज्ञतत्त्वे प्रलीयन्ते व्यक्तरूपतां परित्यज्य  
+शक्तिमात्रत्वेन अवतिष्ठन्ते यथा इह सर्वप्राणभृतां  
+सूर्यास्तमयात् संजाते निशागमे सर्वेन्द्रियप्रवृत्तयोऽन्तरेव  
+प्रलीयन्ते । किमत्र तात्पर्यम् इह उदयास्तमययोः सर्गप्रलययोश्च  
+पर्यायेण प्रवहतोरनित्यत्वे नास्ति कश्चित् भेदः, केवलं  
+कलेवरादिविनश्वरभावार्हाभावसंकलितनिसर्गनिरवच्छेदसंवि-  
+दां मायाशक्तिमोहितानां ह्रासदैर्घ्यकल्पनाकृतो  
+विशेषविभ्रमः, न तदा यथोक्तज्ञाननिष्णाततया कालानवच्छिन्ने  
+सत्ये स्वात्मनि अहंप्रतिपत्तिर्विवेकिभिर्दृढीकार्येति । एतदेव निगमयति  
+भूतग्रामः स एवायम् इति । स एव अयं चतुर्दशविधेन प्रपञ्चेन  
+प्रविभक्तो भूतग्रामः चराचरप्राणिवर्गो यथोक्तेन क्रमेण  
+सर्गादौ भूत्वा
+
+प्. १८८) भूत्वा पुनः पुनरभिव्यक्तिमासाद्य रात्र्यागमे  
+ब्रह्मरात्रिसंज्ञे प्रलयकाले प्रलीयते न्यग्भवति, अहरागमे सर्गादौ  
+प्रभवति व्यक्तिमासादयतीति ॥ १९ ॥
+
+एवम् आ ब्रह्मभुवनाल्लोकाः पुनरावर्तन्ते  
+इत्येतदर्थप्रतिपादनप्रसङ्गेन सर्गप्रलयस्वरूपं प्रतिपाद्य  
+इदानीं मत्प्रतिपन्ना येन कारणेन न पुनरावर्तन्ते, तत्  
+प्रतिपादयितुमाह -
 </details>
 </details>
 
@@ -294,6 +356,20 @@ all are dissolved as the night of the universe approaches, to issue forth anew w
 रात्र्यागमे at the coming of night; अवशः helpless; पार्थ O Partha;
 प्रभवति comes forth; अहरागमे at the coming of day.Commentary Avidya
 (ignorance); Kama (desire) and Karma (action) are the three knots that bind the individual to Samsara. Desire is born of Avidya. Man exerts to attain and enjoy the objects of his desires. During this activity he favours some and injures others through the force of RagaDvesha (love and hatred or attraction and repulsion). Therefore he is caught in the wheel of Samsara or transmigration. He has to take birth again and again to reap the fruits of his own actions. He repeatedly comes forths and dissolves through the force of his own Karma.The individual souls have lost their independence as they are bound by ignorance; desire and activity. Therefore they are subject to the sorrows; miseries and pains of this Samsara. In order to create dispassion in their minds and a longing for liberation in their hearts; and to remove the fallacious belief that a man reaps the fruits of what he has not done or that he does not reap the fruits of what he has done; the Lord has said that all creatures involuntarily come into being again and again at the coming of the day and dissolve at the coming of the night (on account of the actions or Karmas caused by desire born of ignorance).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That very multitude of beings, being born again and again, is absorbed at the approach of night, O Pārtha, and at the approach of day is born again in spite of itself.
+
+of day, is absorbed again and again at the approach of night, and is born again at the approach of day in spite of itself, being subject to its past actions (Karma), etc.
+</details>
+
+<details><summary>Telang</summary>
+
+This same assemblage of entities, being produced again and again, dissolves on the advent of night, and, O son of Prithâ!
+
+issues forth on the advent of day, without a will of its own.
 </details>
 </details>
 

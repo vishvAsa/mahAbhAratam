@@ -54,6 +54,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Having got back the kingdom, king Yudhishthira of great wisdom and purity, after the ceremony of installation had been over, joining his hands together, addressed the lotus-eyed Krishna of Dasarha's race, saying, 'Through thy grace, O Krishna, through thy policy and might and intelligence and prowess, O tiger among the Yadus, I have got back this ancestral kingdom of mine. O thou of eyes like lotus leaves, I repeatedly bow to thee, O chastiser of foes! Thou hast been called the One only Being. Thou hast been said to be the refuge of all worshippers. The regenerate ones adore thee under innumerable names. Salutations to thee, O Creator of the Universe! Thou art the soul of the Universe and the Universe hath sprung from thee. Thou art Vishnu, thou art Jishnu, thou art Hari, thou art Krishna, thou art Vaikuntha, and thou art the foremost of all beings. Thou hast, as said in the Puranas, taken thy birth seven times in the womb of Aditi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा भीमं भीमपराक्रमम्।  
@@ -94,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was thou that tookest birth in the womb of Prishni. The learned say that thou art the three Yugas. All thy achievements are sacred. Thou art the lord of our senses. Thou art the great Lord worshipped in sacrifices. Thou art called the great swan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरण्ये दुःखवसतीर्मत्कृते भरतर्षभाः ।  
@@ -113,6 +123,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art three-eyed Sambhu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +157,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art One, though known as Vibhu and Damodara. Thou art the great Boar, thou art Fire, thou art the Sun, thou hast the bull for the device on thy banner, and thou hast Garuda also as thy device. Thou art the grinder of hostile hosts, thou art the Being that pervadest every form in the universe and thou art of irresistible prowess. Thou art the foremost of all things, thou art fierce, thou art the generalissimo in battle, thou art the Truth, thou art the giver of food, and thou art Guha (the celestial generalissimo); Thyself unfading, thou causest thy foes to fade and waste. Thou art the Brahmana of pure blood, and thou art those that have sprung from intermixture. Thou art great.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनगृहं प्रासादैरुपशोभितम् ।  
@@ -166,6 +186,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou walkest on high, thou art the mountains, and thou art called Vrishadarbha and Vrishakapi. Thou art the Ocean, thou art without attributes, thou hast three humps, thou hast three abodes, and thou takest human forms on earth, descending from heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा दुर्योधनगृहं तथा दुःशासनस्य तु।  
@@ -187,6 +212,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art Emperor, thou art Virat, and thou art Swarat. Thou art the Chief of the celestials, and thou art the cause whence the Universe has sprung. Thou art Almighty, thou art existence in every form, thou art without form, thou art Krishna, and thou art fire. Thou art the Creator, thou art the sire of the celestial physicians, thou art (the sage) Kapila, and thou art the Dwarf. Thou art Sacrifice embodied, thou art Dhruva, thou art Garuda, and thou art called Yajnasena. Thou art Sikhandin, thou art Nahusha, and thou art Vabhru. Thou art the constellation Punarvasu extended in the firmament, Thou art exceedingly tawny in hue, thou art the sacrifice known by the name of Uktha, thou art Sushena, thou art the drum (that sends forth its sound on every side).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +266,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The track of thy car-wheels is light. Thou art the lotus of Prosperity, thou art the cloud called Pushkara, and thou art decked with floral wreaths. Thou art affluent, thou art puissant, thou art the most subtle, and it is thou whom the Vedas describe. Thou art the great receptacle of waters, thou art Brahman, thou art the sacred refuge, and thou knowest the abodes of all. Thou art called Hiranyagarbha, thou art the sacred mantras swadha and swaha, thou art Kesava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्मुखस्य च वेश्माग्र्यं श्रीमत् कनकभूषणम्।  
@@ -258,6 +293,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the cause whence all this hath sprung, and thou art its dissolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युयुत्सुर्विदुरश्चैव संजयश्च विशाम्पते ।  
@@ -278,6 +318,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the beginning it is thou that createst the universe. This universe is under thy control, O Creator of the universe! Salutations to thee, O wielder of Sarnga, discus and sword!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सह सात्यकिना शौरिरर्जुनस्य निवेशनम्।  
@@ -297,6 +342,23 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus hymned by king Yudhishthira the just in the midst of the court, the lotus-eyed Krishna became pleased. That foremost one of the Yadavas then began to gladden the eldest son of Pandu with many agreeable speeches." [^g12_12_44_1_n1] [^g12_12_44_1_n2] [^g12_12_44_1_n3] [^g12_12_44_1_n4] [^g12_12_44_1_n5] [^g12_12_44_1_n6]
+
+[^g12_12_44_1_n1]: The literal meaning of Purusha, as applied to the Supreme Being, is 'One that pervades all forms in the Universe.'
+
+[^g12_12_44_1_n2]: i.e., Aditi and of Aditi's self as born in different shapes at different times.
+
+[^g12_12_44_1_n3]: Yugas may mean either the three ages Krita, Treta and Dwapara, or, the three pairs such as Virtue and Knowledge, Renunciation and Lordship, and Prosperity and Fame.
+
+[^g12_12_44_1_n4]: Virat is one superior to an Emperor and Swarat is one superior to a Virat.
+
+[^g12_12_44_1_n5]: Vishnu, assuming the form of a dwarf, deluded the Asura Vali into giving away unto him three worlds which he forthwith restored to Indra.
+
+[^g12_12_44_1_n6]: The son of Uttanapada, who in the Krita age had adored Vishnu at a very early age and obtained the most valuable boons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -35,6 +35,13 @@ title_full = "032 गरुडका देवताओंके साथ य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'O foremost of Brahmanas, the gods having prepared for battle in that way, Garuda, the king of birds, soon came upon those wise ones. And the gods beholding him of excessive strength began to quake with fear, and strike one another with all their weapons. And amongst those that guarded the Soma was Brahmana (the celestial architect), of measureless might, effulgent as the electric fire and of great energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् द्विजश्रेष्ठ समुदीर्णे तथाविधे।  
@@ -79,6 +86,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 भौमनः विश्वकर्मा ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भौवनः सुमहावीर्य इत्यत्र भौवनः विश्वकर्मा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -88,6 +100,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after a terrific encounter lasting only a moment, managed by the lord of birds with his talons, beak, and wings, he lay as dead on the fields.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +120,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 विनिहतो मृतकल्पः कृतः ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृत्वा विनिहतो युधि इत्यत्र विनिहतः विशेषेण ताडितः ।
 </details>
 </details>
 
@@ -134,6 +156,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the ranger of the skies making the worlds dark with the dust raised by the hurricane of his wings, overwhelmed the celestials with it. And the latter, overwhelmed with that dust, swooned away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनावकीर्णा रजसा देवा मोहमुपागमन्।  
@@ -154,6 +181,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the immortals who guarded the amrita, blinded by that dust, could no longer see Garuda. Even thus did Garuda agitate the region of the heavens. And even thus he mangled the gods with the wounds inflicted by his wings and beak.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संलोडयामास गरुडस्त्रिदिवालयम् ।  
@@ -169,6 +201,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 संलोडयामास आकुलीञ्चकार ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+देवान् स विरराद ह इत्यत्र ऽरद् विलेखनेऽ इति धातोः विरराद विदारयामासेत्यर्थः । ऽविददारऽ इति पाठे स्पष्टोऽर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,6 +215,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then the god of a thousand eyes commanded Vayu (the god of wind), saying, 'Dispel thou this shower of dust soon. O Maruta, this is indeed, thy task.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +240,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mighty Vayu soon drove away that dust.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +377,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the darkness had disappeared, the celestials attacked Garuda. And as he of great might was attacked by the gods, he began to roar aloud, like the great cloud that appeareth in the sky at the end of the Yuga, frightening every creature. And that king of birds, of great energy, that slayer of hostile heroes, then rose on his wings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते विक्षिप्तास्ततो देवा दुद्रुवुर्गरुडार्दिताः।  
@@ -350,6 +402,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the wise ones (the celestials) with Indra amongst them armed with double-edged broad swords, iron maces furnished with sharp spikes, pointed lances, maces, bright arrows, and many a discus of the form of the sun, saw him over head. And the king of birds, attacked them on all sides with showers of various weapons and fought exceedingly hard without wavering for a moment. And the son of Vinata, of great prowess blazing in the sky, attacked the gods on all sides with his wings and breast. And blood began to flow copiously from the bodies of the gods mangled by the talons and the beak of Garuda. Overcome by the lord of birds, the Sadhyas with the Gandharvas fled eastwards, the Vasus with the Rudras towards the south, the Adityas towards the west, and the twin Aswins towards the north.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साध्याः प्राचीं सगन्धर्वा वसवो दक्षिणां दिशम्।  
@@ -369,6 +426,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Gifted with great energy, they retreated fighting, looking back every moment on their enemy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +460,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And Garuda had encounters with the Yakshas, Aswakranda of great courage, Rainuka, the bold Krathanaka, Tapana, Uluka, Swasanaka, Nimesha, Praruja, and Pulina.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वक्रन्देन वीरेण रेणुकेन च पक्षिराट्।  
@@ -415,6 +482,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 अश्वक्रन्दादयो नवयक्षाः ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अश्वक्रन्देन वीरेण इत्यत्र अश्वक्रन्दादयः प्रलिहान्ताः पक्षिणः देवानाममृतरक्षिणः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -424,6 +496,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Vinata mangled them with his wings, talons, and beak, like Siva himself, that chastiser of enemies, and the holder of Pinaka in rage at the end of the Yuga. And those Yakshas of great might and courage, mangled all over by that ranger of the skies, looked like masses of black clouds dropping thick showers of blood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +528,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And Garuda, depriving them of life, and then went to where the amrita was. And he saw that it was surrounded on all sides by fire. And the terrible flames of that fire covered the entire sky. And moved by violent winds, they seemed bent on burning the Sun himself. The illustrious Garuda then assumed ninety times ninety mouths and quickly drinking the waters of many rivers with those mouths and returning with great speed, that chastiser of enemies, having wings for his vehicle extinguished that fire with that water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाबला महोत्साहास्तेन ते बहुधा क्षताः।  
@@ -470,6 +552,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And extinguishing that fire, he assumed a very small form, desirous of entering into (the place where the Soma was).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +582,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So ends the thirty-second section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,6 +654,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 नवत्याः 'नवती: शताधिकाष्टसाहस्री । नवतीरिति बहुवचनात्साप्यनेकगुणा । ततश्चानन्तर्मुखैरित्यर्थः । नवत्यो नवतीरिति पाठे ङितामाडभाव आर्षः ॥२४॥
 
 समास्तरत् आच्छादितवान् शामितवान् । अग्निमभिप्रशाम्य प्रवेष्टुकामः । सोमसमीपमिति शेषः॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततो नवत्या नवतिं मुखानाम् इत्यत्र मुखानां नवतिं कृत्वा तया नवत्या नदीः समापीयेति सम्बन्धः ॥ इति पञ्चदशोऽध्यायः ॥
 </details>
 </details>
 

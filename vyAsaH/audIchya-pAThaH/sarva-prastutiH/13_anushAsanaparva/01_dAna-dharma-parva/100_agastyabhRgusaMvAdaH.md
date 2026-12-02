@@ -29,6 +29,11 @@ title_full = "100 नहुषका पतन, शतक्रतुका इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'How was Nahusha plunged into distress? How was he hurled down on the earth? How, indeed, was he deprived of the sovereignty of the gods? It behoveth thee to recite everything to me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं वै स विपन्नश्च कथं वै पातितो भुवि।  
@@ -59,6 +64,11 @@ _युधिष्ठिरने पूछा—_ पितामह! रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Even thus did those two Rishis, viz., Bhrigu and Agastya, converse with each other. I have already told thee how Nahusha, when he first became the chief of the gods, acted in a becoming way. Verily, all acts of human and celestial nature flowed from that high souled royal sage!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तयोः संवदतोः क्रियास्तस्य महात्मनः।  
@@ -80,6 +90,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The offering of light, and all other rites of a similar kind, the due presentation of Valis, and all rites as are performed on especially sacred days,--all these were properly observed by the high-souled Nahusha who had become the sovereign of the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +151,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pious acts are always observed by those that are possessed of wisdom, in both the world of men and that of the deities. Verily, O foremost of kings, if such acts are observed, householders always succeed in acquiring prosperity and advancement. Even such is the effect of the gift of lamps and of incense, as also of bows and prostrations, to the deities. When food is cooked, the first portion thereof should be offered to a Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा सिद्धस्य चान्नस्य ग्रहायाग्रं प्रदीयते।  
@@ -160,6 +180,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The particular offerings called Vali should also be presented to the household deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +228,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The deities become gratified with such gifts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नानेनाद्भिश्च यत् कर्म क्रियते वै विपश्चिता।  
@@ -224,6 +254,13 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is also well-known that the measure of gratification which the deities derive from such offerings is a hundred times as great as that which the householder himself derives from making them. Persons endued with piety and wisdom make offerings of incense and lights, accompanying them with bows and prostrations.
+
+Such acts are always fraught with advancement and prosperity to those that do them. Those rites which the learned go through in course of their ablutions, and with the aid of waters, accompanied with bows unto the gods, always contribute to the gratification of the gods. When worshipped with proper rites, the highly blessed Pitris, Rishis possessed of wealth of asceticism, and the household deities, all become gratified. Filled with such ideas, Nahusha, that great king, when he obtained the sovereignty of the deities, observed all these rites and duties fraught with great glory.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +288,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some time after the good fortune of Nahusha waned, and as the consequence thereof, he disregarded all these observances and began to act in defiance of all restraints in the manner I have already adverted to.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यचित् त्वथ कालस्य भाग्यक्षय उपस्थिते।  
@@ -270,6 +312,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The chief of the deities, in consequence of his abstention from observing the ordinances about the offers of incense and light, began to decline in energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +339,13 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His sacrificial rites and presents were obstructed by Rakshasas. It was at this time that Nahusha yoked that foremost of Rishis, viz., Agastya, to his car. Endued with great strength, Nahusha, smiling the while, set that great Rishi quickly to the task, commanding him to bear the vehicle from the banks of the Saraswati (to the place he would indicate).
+
+At this time, Bhrigu, endued with great energy, addressed the son of Mitravaruna, saying, 'Do thou close thy eyes till I enter into the matted locks on thy head.' Having said this, Bhrigu of unfading glory and mighty energy entered into the matted locks of Agastya who stood still like a wooden post for hurling king Nahusha from the throne of Heaven. Soon after Nahusha saw Agastya approach him for bearing his vehicle. Beholding the lord of the deities Agastya addressed him, saying, 'Do thou yoke me to thy vehicle without delay.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +395,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To what region shall I bear thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽगस्त्यः सुरपतिं वाक्यमाह विशाम्पते।  
@@ -383,6 +442,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O lord of the deities, I shall bear thee to the spot which thou mayst be pleased to direct.' Thus addressed by him, Nahusha caused the ascetic to be yoked to his vehicle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरदानप्रभावज्ञो नहुषस्य महात्मनः ।  
@@ -403,6 +467,13 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhrigu, who was staying within the matted locks of Agastya, became highly pleased at this act of Nahusha. He took care not to cast his eyes upon Nahusha. Fully acquainted with the energy which the illustrious Nahusha had acquired in consequence of the boon which Brahman had granted him, Bhrigu conducted himself in this way. Agastya also, though treated by Nahusha in this way, did not give way to wrath. Then, O Bharata, king Nahusha urged Agastya on with, his goad. The righteous-souled Rishi did not still give way to anger. The lord of the deities, himself giving way to anger, then struck Agastya on the head with his left foot.
+
+When the Rishi was thus struck on the head, Bhrigu, who was staying within Agastya's matted locks, became incensed and cursed Nahusha of sinful soul, saying, 'Since thou hast struck with thy foot on the head of this great Rishi, do thou, therefore, fall down on the earth, transformed into a snake, O wretch of wicked understanding!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +504,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus cursed by Bhrigu who had not been seen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् शिरस्यभिहते स जटान्तर्गतो भृगुः ॥ २३ ॥  
@@ -462,6 +538,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nahusha immediately became transformed into a snake and fell down on the earth, O chief of Bharata's race!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +597,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If O monarch, Nahusha had seen Bhrigu, the latter would not then have succeeded, by his energy, in hurling the former down on the earth. In consequence of the various gifts that Nahusha had made, as also his penances and religious observances though hurled down on the earth, O king, he succeeded in retaining his memory. He then began to propitiate Bhrigu with a view to the working out of the course.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु तैस्तैः प्रदानैश्च तपोभिर्नियमैस्तथा ॥ २७ ॥  
@@ -545,6 +631,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Agastya also, filled with compassion, joined Nahusha in pacifying Bhrigu for bringing about an end of the course. At last Bhrigu felt compassion for Nahusha and provided' for the working out of the course.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽगस्त्यः कृपाविष्टः प्रासादयत तं भृगुम्।  
@@ -569,6 +660,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Bhrigu said, 'There will appear a king (on earth) of the name of Yudhishthira, the foremost of his race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +706,11 @@ _भृगुने कहा—_ राजन्! तुम्हारे क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He will rescue thee from this curse.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषोऽपि त्वया राजंस्तस्माच्छापात्‌ समुद्‌धृतः।  
@@ -629,6 +730,11 @@ _भृगुने कहा—_ राजन्! तुम्हारे क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said this, the Rishi vanished in the very sight of Nahusha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +756,11 @@ _भृगुने कहा—_ राजन्! तुम्हारे क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Agastya also, of mighty energy, having thus accomplished the business of the true Indra, that performer of a hundred sacrifices, returned to his own asylum, worshipped by all members of the regenerate order. Thou hast, O king, rescued Nahusha from Bhrigu's curse. Verily, rescued by thee, he ascended to the region of Brahman in thy sight. As regards Bhrigu, having hurled Nahusha on the earth, he went to the region of Brahman and informed the Grandsire of it. The Grandsire, having called Indra back, addressed the deities, saying. 'Ye deities, through the boon I had granted him, Nahusha had obtained the sovereignty of heaven. Deprived, however, of that sovereignty by the enraged Agastya, he has been hurled on the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -704,6 +815,11 @@ _भृगुने कहा—_ राजन्! तुम्हारे क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye deities, ye will not succeed in living without a chief. Do ye, therefore, once more install Indra in the sovereignty of Heaven.' Unto the Grandsire, O son of Pritha, who said so unto them, the deities filled with joy, replied, saying, 'So be it!' The divine Brahman then, O best of monarchs, installed Indra in the sovereignty of heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्भाषमाणं तु देवाः पार्थ पितामहम् ॥ ३६ ॥  
@@ -729,6 +845,11 @@ _भृगुने कहा—_ राजन्! तुम्हारे क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Made once more the chief' of the deities, Vasava began to shine in beauty and resplendence. Even this is what occurred in days of yore through the transgression of Nahusha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -782,6 +903,11 @@ _भृगुने कहा—_ राजन्! तुम्हारे क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence, however, of the merits he had acquired through acts of the kind I have mentioned Nahusha succeeded in once more regaining his lost position. Hence, when evening comes, persons leading the domestic mode of life should give lights. The giver of lights is sure to acquire celestial sight after death. Verily, givers of light become as resplendent as the full moon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् दीपाः प्रदातव्याः सायं वै गृहमेधिभिः ॥ ३९ ॥  
@@ -808,6 +934,13 @@ _भृगुने कहा—_ राजन्! तुम्हारे क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The giver of lights becomes endued with beauty of form and strength for as many years as correspond with the number of twinkles for which the lights given by him burn or blaze.'" [^g13_13_100_3_n1]
+
+[^g13_13_100_3_n1]: 'Jwalante' has 'dwipah' for its nominative understood. A twinkle occupies an instant of time. What is said here is that the giver of lights becomes endued with beauty and strength for as many years as the number of instants for which the lights given by him are seen to burn.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

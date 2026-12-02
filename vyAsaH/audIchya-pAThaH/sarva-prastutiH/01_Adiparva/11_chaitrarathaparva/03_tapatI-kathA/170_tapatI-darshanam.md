@@ -33,6 +33,13 @@ title_full = "170 सूर्यकन्या तपतीको देखक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+
+"Arjuna said, 'Thou hast addressed me (more than once) as Tapatya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तापत्य इति यद् वाक्यमुक्तवानसि मामिह।  
@@ -58,6 +65,11 @@ _अर्जुनने कहा—_ गन्धर्व! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I therefore wish to know what the precise significance of this word is, O virtuous Gandharva, being sons of Kunti, we are, indeed, Kaunteyas. But who is Tapati that we should be called Tapatyas?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपती नाम का चैषा तापत्या यत्कृते वयम्।  
@@ -82,6 +94,13 @@ _अर्जुनने कहा—_ गन्धर्व! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed, the Gandharva related to Dhananjaya, the son of Kunti, the (following) story well-known in the three worlds.'
+
+"The Gandharva said, 'O son of Pritha, O foremost of all intelligent men, I will duly recite to you in full this charming narrative.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +154,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O, listen with attention to what I say in explanation of why I have addressed thee as Tapatya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तवानस्मि येन त्वां तापत्य इति यद् वचः।  
@@ -156,6 +180,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That one in heaven who pervadeth by his light the whole firmament had a daughter named Tapati equal unto himself. Tapati, the daughter of the god Vivaswat, was the younger sister of Savitri, and she was celebrated throughout the three worlds and devoted to ascetic penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +213,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was no woman amongst the celestials, the Asuras, the Yakshas, the Rakshasas, the Apsaras, and the Gandharvas, who was equal to her in beauty. Of perfect, symmetrical and faultless features, of black and large eyes, and in beautiful attire, the girl was chaste and of perfect conduct.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न देवी नासुरी चैव न यक्षी न च राक्षसी।  
@@ -205,6 +239,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, seeing her Savitri (the sun) thought that there was none in the three worlds who, for his beauty, accomplishments, behaviour, and learning, deserved to be her husband.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +275,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding her attain the age of puberty and, therefore, worthy of being bestowed on a husband, her father knew no peace of mind, always thinking of the person he should select.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्राप्तयौवनां पश्यन् देयां दुहितरं तु ताम्।  
@@ -255,6 +299,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At that time, O son of Kunti, Riksha's son, that bull amongst the Kurus, the mighty king Samvarana, was duly worshipping Surya with offerings of Arghya and flower-garlands and scents, and with vows and fasts and ascetic penances of various kinds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +362,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Samvarana was worshipping Surya constantly in all his glory, with devotion and humility and piety. And beholding Samvarana conversant with all rules of virtue and unequalled on earth for beauty, Surya regarded him as the fit husband for his daughter, Tapati. And, O thou of Kuru's race, Vivaswat then resolved to bestow his daughter on that best of kings, viz., Samvarana, the scion of a race of world-wide fame. As Surya himself in the heavens filleth the firmament with his splendour, so did king Samvarana on earth fill every region with the splendour of his good achievements.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +434,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all men, O Partha, except Brahmanas, worshipped Samvarana. Blest with good luck, king Samvarana excelled Soma in soothing the hearts of friends and Surya in scorching the hearts of foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथार्चयन्ति चादित्यमुद्यन्तं ब्रह्मवादिनः ।  
@@ -421,6 +480,13 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 
 सुहृदां दुर्हृदामपि मध्ये श्रीमान् ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स सोममतिकान्तत्वात् इत्यत्र कान्तत्वात् कान्त्याख्यगुणवत्त्वात् सोमम् अति अतिक्रम्य वर्तते ।
+
+श्रीमानुरुयशा भुज इत्यत्र ऽअर्श आदिभ्योऽच्ऽ इति वचनात् भुजः प्रशस्तभुजवान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -430,6 +496,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Kaurava, Tapana (Surya) himself was resolved upon bestowing his daughter Tapati upon king Samvarana, who was possessed of such virtues and accomplishments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -450,6 +521,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Once on a time, O Partha, king Samvarana, endued with beauty (of person) and immeasurable prowess, went on a hunting expedition to the under-woods on the mountain-breast.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +548,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While wandering in quest of deer, the excellent steed the king rode, overcome, O Partha, with hunger, thirst and fatigue, died on the mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +596,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Abandoning the steed, the king, O Arjuna, began to wander about upon the mountain-breast on foot and in course of his wandering the monarch saw a maiden of large eyes and unrivalled beauty, That grinder of hostile host--that tiger among kings--himself without a companion, beholding there that maiden without a companion, stood motionless gazing at her steadfastly. For her beauty, the monarch for some moment believed her to be (the goddess) Sri herself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि तां तर्कयामास रूपतो नृपतिः श्रियम्।  
@@ -534,6 +620,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Next he regarded her to be the embodiment of the rays emanating from Surya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -575,6 +666,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In splendour of her person she resembled a flame of fire, though in benignity and loveliness she resembled a spotless digit of the moon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या रूपेण स गिरिर्वेषेण च विशेषतः।  
@@ -590,6 +686,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 
 क्षुपः गुल्मः ’ह्रस्वशाखा शिफः क्षुपः’ इत्यमरः ॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ससवृक्षलतागुल्महिरण्मय इवाभवत् इत्यत्र सवृक्षलतागुल्मैः सह हिरण्मये गिरिप्रस्थे स्थितेवाभवदिति योजना । सुवर्णोपमतदङ्गकान्त्या वृक्षलतादिकमपि सुवर्णोपममासीदिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -599,6 +700,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And standing on the mountain-breast, the black-eyed maiden appeared like a bright statue of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +752,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mountain itself with its creepers and plants, because of the beauty and attire of that damsel, seemed to be converted into gold. The sight of that maiden inspired the monarch with a contempt for all women that he had seen before. By beholding her, the king regarded his eye-sight truly blessed. Nothing the king had seen from the day of his birth could equal, he thought, the beauty of that girl. The king's heart and eyes were captivated by that damsel, as if they were bound with a cord and he remained rooted to that spot, deprived of his senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तया बद्धमनश्चक्षुः पाशैर्गुणमयैस्तदा ।  
@@ -665,6 +776,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The monarch thought that the artificer of so much beauty had created it only after churning the whole world of gods Asuras and human beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +882,13 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Entertaining these various thoughts, king Samvarana regarded that maiden as unrivalled in the three worlds for wealth of beauty.
+
+"And the monarch of pure descent, beholding the beautiful maiden, was pierced with Kama's (Cupid's) shafts and lost his peace of mind. Burnt with the strong flame of desire the king asked that charming maiden, still innocent, though in her full youth, saying, 'Who art thou and whose? Why also dost thou stay here? O thou of sweet smiles, why dost thou wander alone in these solitary woods? Of every feature perfectly faultless, and decked with every ornament, thou seemest to be the coveted ornament of these ornaments themselves!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि सर्वानवद्याङ्गी सर्वाभरणभूषिता।  
@@ -786,6 +909,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou seemest not to be of celestial or Asura or Yaksha or Rakshasa or Naga or Gandharva or human origin. O excellent lady, the best of women that I have ever seen or heard of would not compare with thee in beauty! O thou of handsome face, at sight of thee lovelier than the moon and graced with eyes like lotus-petals, the god of desire is grinding me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न देवीं नासुरीं चैव न यक्षीं न च राक्षसीम्।  
@@ -802,6 +930,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 न देवीं नासुरीं चैव न यक्षीं न च राक्षसीम्।  
 न च भोगवतीं मन्ये न गन्धवीं न मानुषीम्॥३८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न च भोगवतीं मन्य इत्यत्र भोगवतीं देवैः सह भोगवतीम् अप्सरस्त्रियम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -811,6 +944,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"King Samvarana thus addressed that damsel in the forest, who however, spoke not a word unto the monarch burning with desire. Instead, like lightning in the clouds, that large-eyed maiden quickly disappeared in the very sight of the monarch. The king then wandered through the whole forest, like one out of his senses, in search of that girl of eyes like lotus-petals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -842,6 +980,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Failing to find her, that best of monarchs indulged in copious lamentations and for a time stood motionless with grief.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

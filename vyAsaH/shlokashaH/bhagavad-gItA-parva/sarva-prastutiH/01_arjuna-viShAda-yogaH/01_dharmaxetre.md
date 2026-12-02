@@ -143,12 +143,18 @@ title = "01 धर्मक्षेत्रे"
 
 अथ    ‘त्वां शीलरूप’ इत्यादिक्रमेणानन्यसाधारणशील रूपचरितपरमसत्त्वप्रबलशास्त्रदेवता पारमार्थ्यवेदिशान्तनवसञ्जयादिवचनैरप्यासुरप्रकृतीनां यथावदवगन्तुमशक्यतां प्रदर्शयन्, गीतोपनिषत्प्रस्तावनार्थ प्रथमश्लोकमवतारयति- एवमिति; श्रियः पतिरित्यादिना पूर्वोक्तप्रकारेणेत्यर्थः। सर्वात्मनेति–न केवलं चक्षुषा, परत्रेह च हितमजानता मनसापीत्यर्थः । एवंविधमान्ध्यं सुयोधनविजयाभिलाषेण    प्रश्ने हेतुः ।    अत्र ‘मामकाः’ इति प्रथमोक्त्या ममकारेण,  ‘यत्र योगेश्वरः’ इत्यादि – प्रतिवचनप्रक्रियया च, सूचितं प्रष्टुरभिप्रायं दर्शयितुं सुयोधन इत्यादिकमुक्तम् । सञ्जयमिति–व्यासप्रसादलब्धसकलभारतसमरवृत्तान्तसाक्षात्कारं    ‘शुद्धभावं गतो भवत्या शास्त्राद्वेद्मि जनार्दनम् । इत्यादिवादिनम्; एवं यथार्थदर्शित्वयथादृष्टार्थवादित्वाभ्यामाप्ततमतया निर्णीतमिति भावः। पप्रच्छ, समरवृत्तान्तमिति शेषः ।।
 
+
 ॥1.1॥ **धर्मक्षेत्रे** धर्मस्य स्थानभूते समराध्वरसमुचिते इति भावः। **कुरुक्षेत्रे** पाण्डवधार्तराष्ट्राणां स्वकूटस्थनामोपलक्षितत्वेन बहुमानविषय इति भावः। **युयुत्सवः समवेताः** मिथः प्रत्यनीकरूपेण व्यूढा इत्यर्थः। च एव इत्यव्यय-द्व्यम् अनतिरिक्तार्थम्। यद्वा समस्त-भूमण्डल-वर्तिनां राज्ञां तत्र समाहारेऽपि तादर्थ्याद् वर्ग-द्वयम् एव तथाऽभूद् इत्य् एव-काराभिप्रायः। **अकुर्वत** इत्यात्मनेपदेन कर्त्रभिप्रायक्रियाफलविषयेण स्वार्थतोक्ता।
 </details>
 
 <details><summary>आदिदेवानन्दः</summary>
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
+</details>
+
+<details><summary>Govindacharya</summary>
+
+Dhṛitarāshṭra asked:—"O Sañjaya! what did my people and the Pāṇḍavās do, assembled on the plains of Kurukshetra,footnote{A tract of land to the east of the Jamna (yamuna) river, in the upper part of the Doab near Dehli. Hastināpura was its capital.}—the land of Dharma (righteousness),—to carry on war?"
 </details>
 </details>
 
@@ -301,6 +307,7 @@ starts from 2.10.
 तद्द्रोहमभिव्यनक्ति।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 अन्धो धृतराष्ट्रः स्वस्य (स्व)भारत-युद्ध-वृत्तान्त-कथनार्थं व्यासेन नियुक्तेन तद्दत्तशक्तिना च सञ्जयेन साकं प्रश्नोत्तरिकया व्यवहृतवान् इति कृत्वाह भगवान् व्यासः — **धृतराष्ट्र उवाचेति**। धृतं राष्ट्रं जगद् रूपं येन स धृतराष्ट्रेश्वर इति भगवत्-स्मरणात्मक-मङ्गलं व्यञ्जना-वृत्त्या भगवता बादरायणेन ग्रन्थादौ ग्रथितम्। यद्वा भारत-ग्रन्थान्तर्गतत्वात् तद् आदौ यन् मङ्गलं कृतं तद् एव गीता-शास्त्रस्यापि निर्विघ्न-परिसमाप्तये ऽलम् इति न पृथङ् मङ्गलं कृतम्। वस्तुतस्तु गीता-शास्त्रस्य “अशोच्यानित्य्”-आदित्वात् तद् आदौ “भगवान् उवाच” इति मङ्गलं ग्रथितम् एवेति बोध्यम्। **उवाचेति**। पप्रच्छेत्य् अर्थः। सञ्जयम् इति शेषः। 
@@ -310,6 +317,28 @@ starts from 2.10.
 [^१_१६]: “सनाशंसभिक्ष उः” (पा.सू. ३.२.१६८) इति सूत्रेणेति शेषः।
 
 [[१६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+What did Pându's sons and mine do when they assembled together on the sacred plain of Kurukshetra eager for battle, O Samjaya ?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ॐ नमः श्रीगोपालकृष्णाय । सत्यं ज्ञानमनन्तं यन्निष्कलं निष्क्रियं परम् । अद्वितीयं निर्विशेषं ब्रह्म तत्समुपास्महे ।  
+गूढत्वादुर्विज्ञेयत्वाच्च तदर्थाधिगमाशक्तानां सत्पुरुषाणां धर्मादिसर्वपुरुषार्थसिद्धये ‘भारतं पञ्चमो वेदः’ इति पञ्चमवेदत्वेन प्रसिद्धां धर्मादिसर्वपुरुषार्थतत् साधनप्रकाशनपरां भारतीं शतसाहस्रीं संहितां प्रवर्त्तयांचकार । तस्या एतस्या एव संहिताया मध्ये केवलं मुमुक्षूणामनाद्यविद्यातत्कार्यनिवृत्तिद्वारा विदेहकैवल्यफलसिद्धये ब्रह्मात्मैकत्वप्रतिपादनपरां कृष्णार्जुनसंवादरूपामद्वैतामृतवर्षिणीं गीतोपनिषन्नाम्नीं ब्रह्मविद्यां श्लोकानां सप्तशत्या अन्तरे च नक्षत्रमालायाश्चन्द्रमण्डलमिव स्थापयामास । तस्या एतस्यास्त्वध्ययने तदर्थग्रहणे तच्छ्रुतिजन्यज्ञाने तत्फलावाप्तौ चाधिकारी सदसद्विवेक्‍त्यधर्मभीरुश्चैहिकामुष्मिकसुखविमुखः शमादिषट्‌संपन्नो मुमुक्षुरेवेति निर्धारयितुं ब्रह्मविद्याश्रोतर्यर्जुने सदसद्विवेचनमधर्मभीरुत्वमैहिकामुष्मिकसुखवैमुख्यं शमदमादिसंपत्तिं च प्रदर्शयितुं प्रथमाध्याय आरभ्यते—तत्रादौ पाण्डवानां धार्तराष्ट्राणां च युद्धाय संनद्धानां प्रवृत्तिं श्रोतुकामो धृतराष्ट्र उवाच—
+
+धर्मक्षेत्र इति । धर्मप्रधानत्वाद्वर्मप्रदत्वाद्व्रा धर्मक्षयात्रायत इति वा धर्मक्षेत्रं तस्मिन्धर्मक्षेत्रे वासमात्रेण धर्मतत्फलप्रदे कुरुक्षेत्रे । युयुत्सवो युद्धं चिकीर्षवोऽतएव समवेताः समवायं प्राप्ताः संनद्धाः । मामकाः दुर्योधनादयः पाण्डवाश्च । किमकुर्वत किं कार्यं कृतवन्तः संजय, तद्ब्रूहीत्यर्थः । नन्वत्र युयुत्सव इति विशेषणबलेन समवेतानां तेषां कर्तव्यं कार्यं युद्धमेवेति युद्धस्यैव कर्तव्यत्वे प्रतीयमाने कथं युद्धं प्रवृत्तमिति प्रश्नमुत्सृज्य किमकुर्वत संजयेति धृतराष्ट्रप्रश्नोऽनुपपन्न इति न शङ्कनीयम् । धर्मक्षेत्र इत्युक्तत्वात्तत्क्षेत्रमहिम्ना स्वयमेव धर्मपरो भूत्वा दुर्योधनस्तत्पित्र्यं धर्म्यमर्धराज्यं तेषां दत्तवान्वा, उत तस्यैव महिम्ना प्रवृद्धधर्मा सन् धर्मपुत्रः स्वजनवधो नरकायेति नरकभयाद्युद्धादुपरतो वा, सर्वे युद्धमेव कृतवन्तो वा, यत्तत्र प्रवृत्तं तद्वदेत्युपपन्नतरः प्रश्न इत्यर्थः ।  
+पक्षस्तृतीय एव सिद्ध इति संजय उवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+‘या स्वयं पद्मनाभस्य मुखपद्माद्विनिःसृता । सैव श्रीभगवद्गीता निष्ठायुग्मप्रकाशिनी ॥ ’ इति स्मृत्यनुरोधेन भगवन्मुखविनिःसृता एव प्रायशः श्लोकाः; तेषां संगतये किंचित्किंचिद्रचयामासेत्यर्थः । तदिदमुपायोपेयभूतं निष्ठाद्वयमधिकृत्य प्रवृत्तं गीताशास्त्रं भक्तकोटिनमस्कृतं जयति । तत्कालीनानां प्राचां विशुद्धचित्तत्वेन सकृत्तदर्थानुसंधानतस्ते कृतकृत्या अभवन् । तदिदं गीताशास्त्रं कामसंकल्पकुण्ठितचित्तैरिदानींतनैः कैश्चिद् भगवदाशयप्रतिकूलतया स्वस्वबुद्ध्यनुसारेण व्याख्यातम् । तद्व्याख्यापूगस्य स्वाशयप्रतिकूलत्वेन स्वभक्तानां पुरुषार्थो न भवेदिति परमदयालुरतिकृपया पुनः स्वयमेव शंकरभगवत्पादाचार्यरूपेणाविर्भूय स्वाशयप्रतिकूलव्याख्याखण्डनपूर्वकं भाष्यरूपेण स्वाशयं प्रकटीचकार । ततस्तद्भाष्यलब्धविवेकाः कृतकृत्या भवेयुस्तराम्, तदवलोकनासर्थानां मुमुक्षूणां गीताशास्त्रार्थावगतये व्याख्योपक्रम इति पुरस्तादेवोक्तत्वात् । ‘धर्मक्षेत्रे’ इत्यारभ्य ‘न योत्स्य इति गोविन्दम्’ इत्यन्तस्य ग्रन्थस्य द्वितीयाध्यायैकदेशत्वेनोपोद्घातत्वात् तदर्थ उच्यते । प्रज्ञालोचनस्य धृतराष्ट्रस्य स्वकीयपरकीयजयापजयदर्शनाक्षमत्वेन व्यासप्रसादलब्धदिव्यदृष्टिं स्वहितोपदेष्टारं संजयं प्रति धृतराष्ट्र उवाच—
+
+धर्मक्षेत्र इति । हे संजय ! धर्मवृद्धिहेतुत्वाद्धर्मक्षेत्रम् । कौरवैरधिष्ठितत्वात्कुरुक्षेत्रम् । तस्मिन् धर्मक्षेत्राभिधे कुरुक्षेत्रे योद्धुमिच्छवो युयुत्सवः मामकाः पाण्डवाश्चैव मिथः समवेताः मिलिताः सन्तः किमकुर्वत किं कृतवन्तः । तत्सर्वं वदेति शेषः ।  
+विख्यातपौरुषैर्भीष्मादिभी रक्षितमस्मदीयं बलं दृष्ट्वा पाण्डवा भीता न वा, अहिंसाशास्त्रमवष्टभ्य पक्षद्वयं युद्धादुपरतं न वेति पुत्रस्नेहाभिनिविष्टहृदयेन धृतराष्ट्रेण कृतस्य प्रश्नस्योत्तरं संजय उवाच — दृष्ट्वेत्यादिना ।
 </details>
 </details>
 
@@ -329,6 +358,11 @@ starts from 2.11.
 ॥1.1॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Dhritarashtra said:—On the field of Kurus, which promotes righteousness, what did they, O Sanjaya, my people (my sons) and the Pandavas who eager for battle had (there) met together.
+</details>
 </details>
 
 </div>
@@ -338,17 +372,35 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.1॥ धर्मक्षेत्र इति। अत्र केचित् व्याख्या-विकल्पम् आहुः -  
+॥1.1॥ धर्मक्षेत्र इति।  
+अत्र केचित् व्याख्या-विकल्पम् आहुः -  
 **कुरूणां** करणानां यत् **क्षेत्रम्** अनुग्राहकं - अत एव सांसारिक-धर्माणां +++(S सांसारिकत्वधर्माणां)+++ सर्वेषां क्षेत्रम् - उत्पत्ति-निमित्तत्वात्।+++(5)+++ 
 
-अयं स परमो धर्मो यद् योगेनात्मदर्शनम् (या. स्मृ. I 8) इत्य् अस्य च **धर्मस्य क्षेत्रम्** समस्त-धर्माणां क्षयात् अपवर्ग-प्राप्त्या त्राणभूतं तद्-अधिकारि-शरीरम्। 
+> अयं स परमो धर्मो  
+> यद् योगेनात्मदर्शनम्  
+> (या. स्मृ. I 8) 
 
-सर्व-क्षत्राणां - क्षदेः हिंसार्थत्वात् - परस्-परं वध्य-घातक-भावेन +++(S परस्पर-वध्य)+++ वर्तमानानां राग-वैराग्य-क्रोध-क्षमा-प्रभृतीनां समागमो यत्र, तस्मिन् स्थिता ये **मामका** अविद्या-पुरुषोचिता अविद्या-मयाः संकल्पाः, **पाण्डवाः** शुद्ध-विद्या-पुरुषोचिता विद्यात्मानः, **ते किमकुर्वत** कैः खलु के जिताः इति। **मामकः** अविद्या-पुरुषः **पाण्डुः** शुद्धः।
+इत्य् अस्य च **धर्मस्य क्षेत्रम्**  
+समस्त-धर्माणां क्षयात् अपवर्ग-प्राप्त्या त्राणभूतं  
+तद्-अधिकारि-शरीरम्।  
+सर्व-क्षत्राणां - क्षदेः हिंसार्थत्वात् - परस्-परं वध्य-घातक-भावेन +++(S परस्पर-वध्य)+++ वर्तमानानां राग-वैराग्य-क्रोध-क्षमा-प्रभृतीनां समागमो यत्र,  
+तस्मिन् स्थिता ये **मामका** अविद्या-पुरुषोचिता अविद्या-मयाः संकल्पाः,  
+**पाण्डवाः** शुद्ध-विद्या-पुरुषोचिता विद्यात्मानः,  
+**ते किमकुर्वत** कैः खलु के जिताः इति।  
+**मामकः** अविद्या-पुरुषः **पाण्डुः** शुद्धः।
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 1.1 Dharmaksetre etc. Here some \[authors\] offer a different explanation as1 :-Kuruksetra : the man's body is the ksetra i.e., the facilitator, of the kurus, i.e., the sense-organs. 2 The same is the field of all wordly duties, since it is the cuse of their birth; which is also the field of the righteous act that has been described as : 'This is the highest righteous act viz., to realise the Self by means of the Yogas'; and which is the protector4 \[of the embodied Self\] by achieving emancipation \[by means of this\], through the destruction of all duties. It is the location where there is the confrontation among all ksatras, the murderous ones-because the root ksad means 'to kill' - viz, passion and asceticism, wrath and forbearance, and others that stand in the mutual relationship of the slayer and the slain. Those that exist in it are the mamakas,-i.e., the intentions that are worthy of man of ignorance and are the products of ignorance-and those that are born of Pandu: i.e., the intentions, of which the soul is the very knowledge itself5 and which are worthy of persons of pure knowledge. What did they do; In other words, which were vanished by what; Mamaka : a man of ignorance as he utters \[always\] 'mine'6. Pandu : the pure one.7
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+धृतराष्ट्र उवाच
+
+धर्मक्षेत्रे कुरुक्षेत्रे सर्वक्षत्रसमागमे ।  
+मामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय ॥ १ ॥
 </details>
 </details>
 
@@ -450,6 +502,17 @@ assembled together; युयुत्सवः desirous to fight; मामक�
 Commentary Dharmakshetra -- that place which protects Dharma is Dharmakshetra. Because it was in the land of the Kurus; it was called Kurukshetra.  
   
 Sanjaya is one who has conered likes and dislikes and who is impartial.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Dhritarāshtra said : Gathered on the holy plain of Kurukshetra, O Sanjaya, what did my sons and the sons of Pāndu, eager to fight, do ?
+</details>
+
+<details><summary>Telang</summary>
+
+Dhritarâshtra said:
+What did my (people) and the Pândavas do, O Sañgaya! when they assembled together on the holy field of Kurukshetra, desirous to do battle?
 </details>
 </details>
 

@@ -35,6 +35,15 @@ title_full = "231 शार्ङ्गकोंके स्तवनसे प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Khandava-daha Parva continued)
+
+"Jaritari said, 'The person that is wise remaineth wakeful in view of death. Accordingly, when the hour of death approacheth, he feeleth no pangs. But the person of perplexed soul, who remaineth not awake, when the hour of death comes, feeleth the pangs of death and never attaineth salvation.'
+
+"The second brother Sarisrikka, said, 'Thou art patient and intelligent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरतः कृच्छ्रकालस्य धीमाञ्जागर्ति पूरुषः।  
@@ -50,6 +59,11 @@ _जरितारि बोला—_ बुद्धिमान् पुर
 
 द्वात्रिंशदधिकद्विशततमोऽध्यायः पुरत इति । अत्र संसाराटव्यां महामोहानलव्याप्तायां मातापि न त्रातुं समर्था किं तु सर्वे स्वार्थकामा एवेति संसूच्य ब्रह्मिष्ठ एव सर्वांस्त्रातुं समर्थ इत्यस्मिन्नध्याये सूच्यते कथापक्षे तु स्पष्ट एवार्थः । तत्र जरितारिर्नाशितकामादिशत्रुगण आह पुरत इति । मरणात् प्रागेव ज्ञानार्थं यतितव्यं ततश्च मरणव्यथां ज्ञानी न प्राप्नोति । 'न तस्य प्राणा उत्क्रामन्त्यत्रैव समवनीयन्ते' इति श्रुतेरित्याद्यश्लोकतत्त्वं कृच्छ्रकालो मरण कालः । व्यथां प्राणोत्क्रमणपीडाम् ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुरतः कृच्छ्रकालस्य इत्यत्र यः धीमान् कृच्छ्रकालस्य सङ्कटप्राप्तिकालात् पुरतः पूर्वमेव जागर्ति तत्प्रशमोपायं विचार्य तिष्ठति, स इति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -59,6 +73,11 @@ _जरितारि बोला—_ बुद्धिमान् पुर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The time is come when our lives are threatened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +108,13 @@ _जरितारि बोला—_ बुद्धिमान् पुर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, one only amongst many becometh wise and brave.'
+
+"The third brother, Stamvamitra, said, 'The eldest brother is called the protector. It is the eldest brother that rescueth (the younger ones) from danger. If the eldest himself faileth to rescue them, what can the younger ones do?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +153,11 @@ _सारिसृक्कने कहा—_ भैया! तुम धी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The fourth and the youngest brother, Drona said, 'The cruel god of fire, with seven tongues and seven mouths quickly cometh towards our habitation, blazing forth in splendour and licking up everything in his path.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठस्तातो भवति वै ज्येष्ठो मुञ्चति कृच्छ्रतः।  
@@ -148,6 +179,11 @@ _स्तम्बमित्र बोला—_ बड़ा भाई प�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 त्वदनुग्रहं विना नास्ति तरणोपाय इत्याह ज्येष्ठ इति ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ज्येष्ठस्तात इत्यत्र मुञ्चति मोचयति ।
 </details>
 </details>
 
@@ -201,6 +237,11 @@ _द्रोणने कहा—_ यह जाज्वल्यमान �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having addressed one another thus, the sons of Mandapala then each devotedly addressed an eulogistic hymn to Agni.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्भाष्य तेऽन्योन्यं मन्दपालस्य पुत्रकाः।  
@@ -241,6 +282,11 @@ _जरितारिने कहा—_ अग्निदेव! आप व�
 
 एवमधिकारिणमुत्थाप्य अग्निस्तुतिव्याजेन तत्त्वमुपदिशति । ब्रह्मैतद्व्याहृतं त्वयेत्युसम्पहारेऽग्निवाक्यात् । तत्र मुख्यब्रह्मविद्याधिकारार्थं समष्ट्युपासनां जरितारिराहात्मासीति द्वाभ्यां वायोः सूत्रात्मनः 'वायुर्वै गौतम तत्सूत्रं वायुरेव व्यष्टिर्वायुः समष्टिः' इति श्रुतेः । आत्मा स्त्ररूपमसि शरीरमसि वीरुधामिति विराडात्मत्वमुक्तम् । वीरुधां योनिः पृथ्वी आपश्च ते तव शुक्रं बीजं त्वदुत्पन्नम् । 'अग्नेरापः अद्भ्यः पृथिवी' इति च श्रुतेः । आपस्ते शुक्रमित्यस्य व्याख्या योनिस्त्वमसि चाम्भस इति । यद्वा वायोरात्मा अन्तरिक्षं मरीचिशब्दितं वीरुधां योनिः पृथ्वीमरशद्विता यत्पृथिव्या अधस्तात्तदापः यद्दिव उपरिष्टात्तदम्भः । तथा च लोकसृष्टिरुक्ता भवति । 'अदोम्भः परेण दिवं द्यौः प्रतिष्ठान्तरिक्षं मरीचयः पृथिवीमरोया अधस्तात्ता आपः इत्यैतरेये श्रुता लोक्सृष्टिरुक्ता भवति । स इमान् लोकानसृजताम्भो मरीचिर्मरमाप इति उपक्रम्यात्र लोकात्मत्वेन स्तुतिर्न लोककर्तृत्वेनेत्यतः समष्ट्युपासनायामेव तात्पर्यम् ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आत्मा स वायुः इत्यत्र हे पवन पावन शुक्ल पावक! आत्मा परमात्मा, सः प्रसिद्धो वायुः, शरीरं, उत वीरुधः, आपश्च ते योनिः कारणम् । आत्मनः सर्वस्रष्टृत्वात्, फुत्कारवायुना अग्न्युत्पत्तेः, शरीरात् जाठराग्न्युत्पत्तेः लताकाष्ठादिभ्योप्यग्न्युत्पत्तेः योनित्वम् । ऽअद्द्भ्योऽग्निर्ब्रह्मतः क्षत्रमात्मनो लोहमुत्थितम्ऽ इति वचनात् प्रलयकाले अपां चाग्नियोनित्वमिति द्रष्टव्यम् । ऽअग्नेरापऽ इति श्रुतेः योनित्वमसि चाम्भस इति तु प्रसिद्धम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +296,11 @@ _जरितारिने कहा—_ अग्निदेव! आप व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen now, O monarch, to those hymns as I recite them.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +335,11 @@ _जरितारिने कहा—_ अग्निदेव! आप व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Jaritari said, 'Thou art, O fire, the soul of air!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माता प्रणष्टा पितरं न विद्मः  
@@ -308,6 +364,11 @@ _सारिसृक्क बोला—_ धूममयी ध्वजा
 
 अन्नानाधिकारी सारिणी सृक्के सृक्किणी गल्लगर्भौ यस्य सः सारिसृक्को बाह्यभोगासक्तो व्यष्टिरूपमेवाग्निं प्रार्थयते मातेति । प्रणष्टा अदर्शनं गता ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+माता प्रपन्ना इत्यत्र प्रपन्ना दूरं गता । ऽपद गतौऽ इति धातुः । परिधत्स्वैकवीर इत्यत्र परिधत्स्व धारय । ऽडुधाञ् धारणपोषणयोःऽ इति धातुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -317,6 +378,11 @@ _सारिसृक्क बोला—_ धूममयी ध्वजा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art the body of the Earth's vegetation!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +417,13 @@ _सारिसृक्क बोला—_ धूममयी ध्वजा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Sukra, water is thy parent as thou art the parent of water! O thou of great energy, thy flames, like the rays of the sun, extend themselves above, below, behind, and on each side.'
+
+"Sarisrikka said, 'O smoke-bannered god, our mother is not to be seen, and we know not our father! Our feathers have not grown as yet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेवैकस्तपसे जातवेदो  
@@ -374,6 +447,11 @@ _सारिसृक्क बोला—_ धूममयी ध्वजा
 
 गोषु रविरश्मिषु रविरपि त्वमेवेत्यर्थः । परेणास्मान् अस्मत्तो दूरे प्रेहि । परणेत्येनवन्तम् ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वमेवैक इत्यत्र तपसां तपनशक्त्या त्वमेव एकः प्रधानम् । गोषु किरणेषु तप्ता तापकर्ता अन्यः न ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -388,6 +466,11 @@ _सारिसृक्क बोला—_ धूममयी ध्वजा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We have none to protect us save thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +496,13 @@ _स्तम्बमित्रने कहा—_ अग्ने! एक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Agni, infants that we are protect us! O Agni, as we are distressed, protect us with that auspicious form thou hast and with those seven flames of thine! We seek protection at thy hands. Thou alone, O Agni, art the giver of heat (in the universe). O lord, there is none else (save thee) that giveth heat to the rays of the sun. O, protect us who are young and who are Rishis. O Havyavaha (carrier of sacrificial butter), be pleased to go hence by some other route.'
+
+"Stamvamitra said, 'Thou alone, O Agni, art everything! This whole universe is established in thee! Thou sustainest every creature, and thou supportest the universe! Thou art the carrier of the sacrificial butter, and thou art the excellent sacrificial butter itself! The wise know thee to be one (as cause) and many (as effects)!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +530,11 @@ _स्तम्बमित्रने कहा—_ अग्ने! एक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having created the three worlds, thou, O Havyavaha, again destroyest them when the time cometh, swelling thyself forth!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +568,13 @@ _स्तम्बमित्रने कहा—_ अग्ने! एक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the productive cause of the whole universe, and thou also art the essence in which the universe dissolveth itself!'
+
+"Drona said, 'O lord of the universe, growing in strength and remaining within their bodies, thou causest the food that living creatures eat to be digested. Everything therefore, is established in thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमन्नं प्राणिभिर्भुक्तमन्तर्भूतो जगत्पते ।  
@@ -499,6 +601,11 @@ _द्रोण बोला—_ जगत्पते! आप ही शरी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Sukra, O thou from whose mouth the Vedas have sprung, it is thou who assumests the form of the sun, and sucking up the waters of the earth and every liquid juice that the earth yields, givest them back in time in the form of rain and causest everything to grow!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +634,11 @@ _द्रोण बोला—_ जगत्पते! आप ही शरी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From thee, O Sukra, are these plants and creepers with green foliage! From thee have sprung these tanks and pools, and the great ocean also that is ever blessed!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्त एताः पुनः शुक्र वीरुधों हरितच्छदाः।  
@@ -548,6 +660,11 @@ _द्रोण बोला—_ जगत्पते! आप ही शरी
 
 एताः रसस्य ब्रह्मसत्ताया आश्रयत्वेन दृश्यमानाः सत्सदितिप्रत्ययविषयभूता वीरुदादयो जडपदार्था अपि त्वत्त एवोत्पन्ना इत्यर्थः । तेन प्रधानादेः कारणत्वं निरस्तम् । सुभद्रश्चेत्यत्र समुद्रश्चेति पाठे महोदधिशब्देन महान्ति ब्रह्माण्डाद्बहिः स्थितानि उदकानि धीयन्तेस्मिन्निति व्युत्पत्यानेऽकब्रह्माण्डशुक्तिसम्पुटाश्रयभूतो जलावरणरूपः समुद्रो ग्राह्यः । तच्चावरणान्तराणामप्युपलक्षणम् ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हरितच्छदा इत्यत्र हरिताः हरिद्वर्णानि च्छदाः पत्राणि । १ऽदलं पर्णं छदः पुमान्ऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -557,6 +674,11 @@ _द्रोण बोला—_ जगत्पते! आप ही शरी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of fierce rays, this our (human) body dependeth on Varuna (the water-god)!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +705,11 @@ _द्रोण बोला—_ जगत्पते! आप ही शरी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We are unable to bear thy heat. Be thou, therefore, our auspicious protector! O, destroy us not!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिङ्गाक्ष लोहितग्रीव कृष्णवर्त्मन् हुताशन।  
@@ -597,6 +724,11 @@ _द्रोण बोला—_ जगत्पते! आप ही शरी
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सागरस्य गृहान् नदीप्रवाहानिव अनभिभाव्यान् स्वाभिभावकांश्च ज्ञात्वा मुञ्च ॥१९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सागरस्य ग्रहानिव इत्यत्र बडबाग्निरूपेण दहन्नपि सगरस्य ग्रहान् प्रसिद्धमकरानिव अस्मान्मुञ्चेति योजना ।
 </details>
 </details>
 
@@ -643,6 +775,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of copper-hued eyes, O thou of red neck, O thou whose path is marked by a black colour, save us by going along any remote route, as indeed, the ocean saveth the house on its banks!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिर्द्रोणस्त्वमसि वै ब्रह्म तद् व्याहृतं त्वया।  
@@ -670,6 +807,11 @@ _अग्नि बोले—_ जान पड़ता है, तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed by Drona--that utterer of Brahma--Agni, well-pleased at what he heard, and remembering also the promise he had made to Mandapala, replied unto him, saying, 'Thou art a Rishi, O Drona! For what thou hast said is Brahma (Vedic truth). I shall do your pleasure. Fear not! Indeed, Mandapala had spoken to me of you to the effect that I should spare his sons, while consuming the forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्दपालेन वै यूयं मम पूर्वं निवेदिताः।  
@@ -695,6 +837,11 @@ _अग्नि बोले—_ जान पड़ता है, तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The words he spoke and thy speech also are entitled to great weight to me. Say what I am to do. O best of Brahmanas, I have been greatly pleased with thy hymn. Blest be thou, O Brahmana!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -722,6 +869,11 @@ _अग्नि बोले—_ जान पड़ता है, तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Drona said, 'O Sukra, these cats trouble us every day. O Hutasana; consume them with their friends and relatives.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमे मार्जारकाः शुक्र नित्यमुद्वेजयन्ति नः।  
@@ -731,6 +883,11 @@ _अग्नि बोले—_ जान पड़ता है, तुम �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _द्रोणने कहा—_ शुक्लस्वरूप अग्ने! ये बिलाव हमें प्रतिदिन उद्विग्न करते रहते हैं। हुताशन! आप इन्हें बन्धु-बान्धवोंसहित भस्म कर डालिये॥२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आर्तिसम्भवान् इत्यत्र आर्तेः सम्भवो येभ्यस्तान् एतान् मार्जारानिति सम्बन्धः ।
 </details>
 </details>
 
@@ -746,6 +903,11 @@ _द्रोणने कहा—_ शुक्लस्वरूप अग्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then Agni did what the Sarngakas; asked him to do, telling them of his intentions. And, O Janamejaya, growing in strength, he began then to consume the forest of Khandava.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

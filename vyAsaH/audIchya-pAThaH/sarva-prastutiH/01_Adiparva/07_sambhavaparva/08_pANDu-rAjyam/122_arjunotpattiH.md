@@ -35,6 +35,11 @@ title_full = "122 युधिष्ठिर, भीम और अर्जु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'O Janamejaya, when Gandhari's conception had been a full year old, it was then that Kunti summoned the eternal god of justice to obtain offspring from him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवत्सरधृते गर्भे गान्धार्या जनमेजय।  
@@ -59,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she offered without loss of time, sacrifices unto the god and began to duly repeat the formula that Durvasa had imparted to her some time before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +132,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the god, overpowered by her incantations, arrived at the spot where Kunti was seated in his car resplendent as the Sun. Smiling, he asked, 'O Kunti, what am I to give thee?' And Kunti too smiling in her turn, replied, 'Thou must even give me offspring.' Then the handsome Kunti was united (in intercourse) with the god of justice in his spiritual form and obtained from him a son devoted to the good of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहस्य तां ततो ब्रूयाः कुन्ति किं ते ददाम्यहम्।  
@@ -169,6 +184,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she brought his excellent child, who lived to acquire a great fame, at the eighth Muhurta called Abhijit, of the hour of noon of that very auspicious day of the seventh month (Kartika), viz., the fifth of the lighted fortnight, when the star Jyeshtha in conjunction with the moon was ascendant. And as soon as the child was born, an incorporeal voice (from the skies) said, 'This child shall be the best of men, the foremost of those that are virtuous. Endued with great prowess and truthful in speech, he shall certainly be the ruler of the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐन्द्रे चन्द्रसमायुक्ते मुहूर्तेऽभिजितेऽष्टमे ।  
@@ -198,6 +218,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this first child of Pandu shall be known by the name of Yudhishthira. Possessed of prowess and honesty of disposition, he shall be a famous king, known throughout the three worlds.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +259,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Pandu, having obtained that virtuous son, again addressed his wife and said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्मिकं तं सुतं लब्ध्वा पाण्डुस्तां पुनरब्रवीत् ॥ १० ॥
@@ -263,6 +293,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'The wise have declared that a Kshatriya must be endued with physical strength, otherwise he is no Kshatriya.' Therefore, ask thou for an offspring of superior strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +331,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus commanded by her lord, Kunti then invoked Vayu. And the mighty god of wind, thus invoked, came unto her, riding upon a deer, and said, 'What, O Kunti, am I to give thee? Tell me what is in thy heart" Smiling in modesty, she said to him, 'Give me, O best of celestials, a child endued with great strength and largeness of limbs and capable of humbling the pride of every body.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तामागतो वायुर्मृगारूढो महाबलः ।  
@@ -315,6 +355,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The god of wind thereupon begat upon her the child afterwards known as Bhima of mighty arms and fierce prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +398,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And upon the birth of that child endued with extraordinary strength, an incorporeal voice, O Bharata, as before, said, 'This child shall be the foremost of all endued with strength.' I must tell you, O Bharata, of another wonderful event that occurred alter the birth of Vrikodara (Bhima). While he fell from the lap of his mother upon the mountain breast, the violence of the fall broke into fragments the stone upon which he fell without his infant body being injured in the least. And he fell from his mother's lap because Kunti, frightened by a tiger, had risen up suddenly, unconscious of the child that lay asleep on her lap. And as she had risen, the infant, of body hard as the thunderbolt, falling down upon the mountain breast, broke into a hundred fragments the rocky mass upon which he fell. And beholding this, Pandu wondered much. And it so happened that that very day on which Vrikodara was born, was also, O best of Bharatas, the birthday of Duryodhana who afterwards became the ruler of the whole earth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +451,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"After the birth of Vrikodara, Pandu again began to think, 'How am I to obtain a very superior son who shall achieve world-wide fame? Every, thing in the world dependeth on destiny and exertion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्वबुध्यत संसुप्तमुत्सङ्गे स्वे वृकोदरम्।  
@@ -425,6 +480,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But destiny can never be successful except by timely exertion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +514,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We have heard it said that Indra is the chief of the gods. Indeed, he is endued with immeasurable might and energy and prowess and glory. Gratifying him with my asceticism, I shall obtain from him a son of great strength. Indeed, the son he giveth me must be superior to all and capable of vanquishing in battle all men and creatures other than men. I shall, therefore, practise the severest austerities, with heart, deed and speech.'
+
+"After this, the Kuru king Pandu, taking counsel with the great Rishis commanded Kunti to observe an auspicious vow for one full year, while he himself commenced, O Bharata, to stand upon one leg from morning to evening, and practise other severe austerities with mind rapt in meditation, for gratifying the lord of the celestials.
+
+"It was after a long time that Indra (gratified with such devotion) approached Pandu and, addressing him, said, 'I shall give thee, O king, a son who will be celebrated all over the three worlds and who will promote the welfare of Brahmanas, kine and all honest men. The son I shall give thee will be the smiter of the wicked and the delight of friends and relatives. Foremost of all men, he will be an irresistible slayer of all foes.' Thus addressed by Vasava (the king of the celestials), the virtuous king of the Kuru race, well-recollecting those words, said unto Kunti, 'O fortunate one, thy vow hath become successful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -503,6 +572,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The lord of the celestials hath been gratified, and is willing to give thee a son such as thou desirest, of superhuman achievements and great fame.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,6 +636,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He will be the oppressor of all enemies and possessed of great wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पाण्डुर्महाराजो मन्त्रयित्वा महर्षिभिः।  
@@ -612,6 +691,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 समाधिना ध्यानेन परमेणानन्यवृत्तिना सूर्येण सह उदयादस्तमयावधि ॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सूर्येण सह धर्मात्मा इत्यत्र सूर्याभिमुख्येन तपः कुर्वन् सूर्ये प्राचीं दिशं गते स्वयं प्राङ्मुखोऽभवत् । अपरस्यां दिशि परिवर्तमाने सति स्वयमपि पर्यवर्तत । पश्चिमाभिमुखोऽभूदिति भावः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -625,6 +709,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with a great soul, in splendour equal unto the Sun, invincible in battles, and of great achievements, he will also be extremely handsome.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -685,6 +774,11 @@ _इन्द्रने कहा—_ राजन्! मैं तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of fair hips and sweet smiles, the lord of the celestials hath become gracious to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः कौरवो राजा वासवेन महात्मना ॥ ३० ॥  
@@ -722,6 +816,11 @@ _इन्द्रने कहा—_ राजन्! मैं तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Invoking him, bring thou forth a child who will be the very home of all Kshatriya virtues.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रं जनय सुश्रोणि धाम क्षत्रियतेजसाम्।  
@@ -746,6 +845,11 @@ _इन्द्रने कहा—_ राजन्! मैं तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The celebrated Kunti, thus addressed by her lord, invoked Sakra (the king of the gods) who thereupon came unto her and begat him that was afterwards called Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +880,12 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह फाल्गुन मासमें दिनके समय पूर्वाफाल्गुनी और उत्तराफाल्गुनी नक्षत्रोंके संधिकालमें उत्पन्न हुआ। फाल्गुनमास और फाल्गुनी नक्षत्रमें जन्म लेनेके कारण उस बालकका नाम ‘फाल्गुन’ हुआ।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उत्तराभ्यां तु पूर्वाभ्यां फल्गुनीभ्यां ततो दिवा । जातस्तु फाल्गुने मासि तेनासौ फल्गुनः स्मृत इत्यत्र फाल्गुने मासि उत्तराभ्यां द्वितारात्मकोत्तरानक्षत्रताराभ्यां पूर्वाभ्यां ततः पूर्वं विद्यमानाभ्यां फल्गुनीभ्यां फल्गुनीशब्दवाच्यद्वितारात्मकपूर्वानक्षत्रताराभ्यां च योगे सति दिवा अह्रि मध्याह्नपर्यन्तं पूर्वानक्षत्रयोगे अपराह्नप्रारम्भसमये च उत्तरानक्षत्रयोगे सति तदुभयसन्धौ फाल्गुनमासे पौर्णमास्यां फल्गुनो जात इत्यर्थः ।  
+महान् पितामह इत्यत्र पितामहः शन्तनुः । रजसा रक्तेन । ॥ इति पञ्चषष्टितमोऽध्यायः ॥
 </details>
 </details>
 
@@ -818,6 +928,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as soon as this child was born, an incorporeal voice, loud and deep as that of the clouds and filling the whole welkin, distinctly said, addressing Kunti in the hearing of every creature dwelling in that asylum, 'This child of thine, O Kunti, will be equal unto Kartavirya in energy and Siva in prowess. Invincible like Sakra himself he will spread thy fame far and wide. As Vishnu (the youngest of Aditi's sons) had enhanced Aditi's joy, so shall this child enhance thy joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्तवीर्यसमः कुन्ति शिवतुल्यपराक्रमः ।  
@@ -839,6 +954,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Subjugating the Madras, the Kurus along with the Somakas, and the people of Chedi, Kasi and Karusha, he will maintain the prosperity of the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -866,6 +986,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Surfeited with libations at the sacrifice of king Swetaketu), Agni will derive great gratification from the fat of all creatures dwelling in the Khandava woods (to be burnt down) by the might of this one's arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -895,6 +1020,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This mighty hero, vanquishing all the effeminate monarchs of the earth, will, with his brothers perform three great sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रामणीश्च महीपालानेष जित्वा महाबलः।  
@@ -920,6 +1050,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In prowess, O Kunti, he will be even as Jamadagnya or Vishnu. The foremost of all men endued with prowess, he will achieve great fame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जामदग्न्यसमः कुन्ति विष्णुतुल्यपराक्रमः ।  
@@ -941,6 +1076,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He will gratify in battle (by his heroism) Sankara, the god of gods (Mahadeva), and will receive from him the great weapon named Pasupata. This thy son of mighty arms will also slay, at the command of Indra, those Daityas called the Nivatakavachas who are the enemies of the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -964,6 +1104,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He will also acquire all kinds of celestial weapons, and this bull among men will also retrieve the fortunes of his race.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा दिव्यानि चास्त्राणि निखिलेनाहरिष्यति।  
@@ -985,6 +1130,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Kunti heard these extraordinary words, while lying in the room. And hearing those words uttered so loudly, the ascetics dwelling on the mountain of a hundred peaks, and the celestials with Indra sitting in their cars, became exceedingly glad. The sounds of the (invisible) drum filled the entire welkin. There were shouts of joy, and the whole region was covered with flowers showered down by invisible agents. The various tribes of celestials assembled together, began to offer their respectful adorations to the son of Pritha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1046,6 +1196,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sons of Kadru (Nagas), the son of Vinata, the Gandharvas, the lords of the creation, and the seven great Rishis, viz., Bharadwaja, Kasyapa, Gautama, Viswamitra, Jamadagni, Vasishtha, and the illustrious Atri who illumined the world of old when the Sun was lost, all came there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समवेत्य च देवानां गणाः पार्थमपूजयन्।  
@@ -1071,6 +1226,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Marichi, Angiras, Pulastya, Pulaha, Kratu, Daksha the lord of creation, the Gandharvas, and Apsaras, came there also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरीचिरङ्गिराश्चैव पुलस्त्यः पुलहः क्रतुः।  
@@ -1091,6 +1251,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The various tribes of Apsaras, decked with celestial garlands and every ornament, and attired in fine robes, came there and danced in joy, chanting the praises of Vibhatsu (Arjuna). All around, the great Rishis began to utter propitiatory formulas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यमाल्याम्बरधराः सर्वालंकारभूषिताः ।  
@@ -1110,6 +1275,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Tumvuru accompanied by the Gandharvas began to sing in charming notes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1139,6 +1309,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhimasena and Ugrasena, Urnayus and Anagha. Gopati and Dhritarashtra and Suryavarchas the eighth, Yugapa and Trinapa, Karshni, Nandi, and Chitraratha, Salisirah the thirteenth, Parjanya the fourteenth, Kali the fifteenth, and Narada the sixteenth in this list, Vrihatta, Vrihaka, Karala of great soul, Brahmacharin, Vahuguna, Suvarna of great fame, Viswavasu, Bhumanyu, Suchandra, Sam and the celebrated tribes of Haha and Huhu gifted with wonderful melody of voice,--these celestial Gandharvas, O king, all went there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनोग्रसेनौ च ऊर्णायुरनघस्तथा ।  
@@ -1157,6 +1332,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 भीमसेन तथा उग्रसेन, ऊर्णायु और अनघ, गोपति एवं धृतराष्ट्र, सूर्यवर्चा तथा आठवें युगप, तृणप, कार्ष्णि, नन्दि एवं चित्ररथ, तेरहवें शालिशिरा और चौदहवें पर्जन्य, पंद्रहवें कलि और सोलहवें नारद, ऋत्वा और बृहत्त्वा, बृहक एवं महामना कराल, ब्रह्मचारी तथा विख्यात गुणवान् सुवर्ण, विश्वावसु एवं भुमन्यु, सुचन्द्र और शरु तथा गीतमाधुर्यसे सम्पन्न सुविख्यात हाहा और हूहू—राजन्! ये सब देवगन्धर्व वहाँ पधारे थे॥५५—५९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऐन्द्रे चन्द्रमसा युक्त इत्यत्र ऐन्द्रे ज्येष्ठानक्षत्रे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1166,6 +1346,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many illustrious Apsaras also of large eyes, decked with every ornament came there to dance and sing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1195,6 +1380,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Anuchana and Anavadya, Gunamukhya and Gunavara, Adrika and Soma, Misrakesi and Alambusha, Marichi and Suchika, Vidyutparna and Tilottama and Ambika, Lakshmana, Kshema Devi, Rambha, Manorama, Asita, Suvahu, Supriya, Suvapuh, Pundarika, Sugandha, Surasa, Pramathini, Kamya and Saradwati, all danced there together. And Menaka, Sahajanya, Karnika, Punjikasthala, Ritusthala, Ghritachi, Viswachi, Purvachiti, the celebrated Umlocha, Pramlocha the tenth and Urvasi the eleventh,--these large-eyed dancing girls of heaven,--came there and sang in chorus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनूचानानवद्या च गुणमुख्या गुणावरा।  
@@ -1213,6 +1403,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 उनके नाम इस प्रकार हैं—अनूचाना और अनवद्या, गुणमुख्या एवं गुणावरा, अद्रिका तथा सोमा, मिश्रकेशी और अलम्बुषा, मरीचि और शुचिका, विद्युत्पर्णा, तिलोत्तमा, अम्बिका, लक्षणा, क्षेमा, देवी, रम्भा, मनोरमा, असिता और सुबाहु, सुप्रिया एवं वपु, पुण्डरीका एवं सुगन्धा, सुरसा और प्रमाथिनी, काम्या तथा शारद्वती आदि। ये झुंड-की-झुंड अप्सराएँ नाचने लगीं। इनमें मेनका, सहजन्या, कर्णिका और पुंजिकस्थला, ऋतुस्थला एवं घृताची, विश्वाची और पूर्वचित्ति, उम्लोचा और प्रम्लोचा—ये दस विख्यात हैं॥६१—६५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततो जज्ञे मांसपेशी साष्ठीला जनमेजय इत्यत्र मांसपेशी चतुरस्राकारमांसपिण्डिका । ‘चतुरश्रा स्मृता पेशी वृत्ततः पिण्डो घनः स्मृतः’ इति निघण्टुः । अष्ठीलया जरायुणा सहिता साष्ठीला गर्भावरकमांसचीलविशेषो जरायुः । ॥ इति द्विषष्टितमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1225,6 +1420,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Dharti and Aryaman and Mitra and Varuna, Bhaga and Indra, Vivaswat, Pushan, Tvastri and Parjanya or Vishnu, these twelve Adityas came there to glorify Pandu's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1262,6 +1462,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, Mrigavyadha, Sarpa, the celebrated Niriti, Ajaikapada, Ahivradhna, Pinakin, Dahana, Iswara, Kapalin, Sthanu and the illustrious Bhaga--these eleven Rudras,--also came there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगव्याधश्च सर्पश्च निर्ऋतिश्च महायशाः।  
@@ -1283,6 +1488,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the twin Aswins, the eight Vasus, the mighty Maruts, the Viswedevas, and the Sadhyas, also came there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1306,6 +1516,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Karkotaka, Vasuki, Kachchhapa, Kunda and the great Naga Takshaka,--these mighty and wrathful snakes possessed of high ascetic merit also came there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्कोटकोऽथ सर्पश्च वासुकिश्च भुजङ्गमः।  
@@ -1327,6 +1542,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Tarkshya, Arishtanemi, Garuda, Asitadvaja,--these and many other Nagas, came there, so also Aruna and Aruni of Vinata's race also came there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1368,6 +1588,13 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And only great Rishis crowned with ascetic success and not others saw those celestials and other beings seated in their cars or waiting on the mountain peaks. Those best of Munis beholding that wonderful sight, became amazed, and their love and affection for the children of Pandu was in consequence enhanced.
+
+"The celebrated Pandu, tempted by the desire of having more children wished to speak again unto his wedded wife (for invoking some other god).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् दृष्ट्वा महदाश्चर्यं विस्मिता मुनिसत्तमाः।  
@@ -1394,6 +1621,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But Kunti addressed him, saying, 'The wise do not sanction a fourth delivery even in a season of distress.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुस्तु पुनरेवैनां पुत्रलोभान्महायशाः ।  
@@ -1413,6 +1645,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The woman having intercourse with four different men is called a Swairini (heanton), while she having intercourse with five becometh a harlot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1439,6 +1676,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O learned one, as thou art well-acquainted with the scripture on this subject, why dost thou, beguiled by desire of offspring, tell me so in seeming forgetfulness of the ordinance?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

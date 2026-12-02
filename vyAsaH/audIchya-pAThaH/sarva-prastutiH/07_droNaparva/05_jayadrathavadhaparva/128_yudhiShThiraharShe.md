@@ -29,6 +29,11 @@ title_full = "128 भीमसेनका द्रोणाचार्य औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'After the son of Pandu had crossed that car-force, the preceptor Drona, smiling the while, covered him with showers of arrows, desirous of checking his course.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुत्तीर्णं रथानीकं पाण्डवं विहसन् रणे।  
@@ -53,6 +58,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Stupefying thy force then with his powers of illusion, and drinking, as it were, those shafts shot from the bow of Drona, Bhimasena rushed against those brothers (viz., thy sons).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then many kings, that were all great bowmen, urged by thy sons, rushing impetuously, began to surround him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं मृधे वेगमास्थाय नृपाः परमधन्विनः।  
@@ -99,6 +114,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Encompassed by them, O Bharata, Bhima smiling the while and uttering a leonine roar, took up and hurled at them with great force a fierce mace destructive of hostile ranks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +147,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That mace of adamantine strength, hurled like Indra's thunder by Indra himself, crushed, O king, thy soldiers in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्राशनिरिवेन्द्रेण प्रविद्धा संहतात्मना ।  
@@ -153,6 +178,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it seemed to fill, O king, the whole earth with loud noise. And blazing forth in splendour, that fierce mace inspired thy sons with fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +223,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that mace of impetuous course and endued with lightning flashes, coursing towards them, thy warriors fled away, uttering frightful cries.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +275,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at the unbearable sound, O sire, of that fierce mace, many men fell down where they stood, and many car-warriors also fell down from their cars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तान् विद्राव्य कौन्तेयः संख्येऽमित्रान् दुरासदान्।  
@@ -259,6 +299,13 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slaughtered by Bhimasena armed with the mace, thy warriors fled away in fear from battle, like the deer attacked by a tiger. The son of Kunti, routing in battle those valorous foes of his, impetuously crossed that force like Garuda of beautiful feathers.
+
+"While Bhimasena, that leader of leaders of car-divisions, was engaged in such carnage, Bharadwaja's son, O king, rushed at him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +327,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Drona, checking Bhima by means of his arrowy showers, suddenly uttered a leonine roar that inspired the Pandavas with fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमं तु समरे द्रोणो वारयित्वा शरोर्मिभिः।  
@@ -299,6 +351,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The battle that took place between Drona and the high-souled Bhima was, O king, furious and terrible and resembled the encounter between the gods and the Asuras of old.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +387,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Heroic warriors by hundreds and thousands in that battle slain by the keen shafts shot from the bow of Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तु विशिखैस्तीक्ष्णैर्द्रोणचापविनिःसृतैः ।  
@@ -353,6 +415,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Pandu then, jumping down from his car shut his eyes, O king, and rushed on foot with great speed towards the car of Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +460,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, as a bovine bull easily bears a heavy shower of rain, even so that tiger among men, viz., Bhima, bore that arrowy downpour from Drona's bow. Struck in that battle, o sire, by Drona, the mighty Bhima, seizing Drona's car by the shaft, threw it down with great force.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +524,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus thrown down in battle, O king, Drona, however, quickly mounting another car, proceeded towards the gate of the array, his driver urging his steeds at that time with great speed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यदृश्यत निमेषेण पुनः स्वरथमास्थितः।  
@@ -471,6 +548,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That feat, O thou of Kuru's race, achieved by Bhimasena, seemed exceedingly wonderful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +580,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty Bhima, then, mounting upon his own car, rushed impetuously towards the army of thy son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्वरथमास्थाय भीमसेनो महाबलः।  
@@ -517,6 +604,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he crushed the Kshatriyas in battle, like a tempest crushing rows of trees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +636,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, Bhima proceeded, resisting the hostile warriors like the mountain resisting the surging sea.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भोजानीकं समासाद्य हार्दिक्येनाभिरक्षितम् ।  
@@ -563,6 +660,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Coming then upon the Bhoja-troops that were protected by the son of Hridika, Bhimasena, O king, ground it greatly, and passed through it. Frightening the hostile soldiers with the sound of his palms, O sire, Bhima vanquished them all like a tiger vanquishing a herd of bovine bulls.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +687,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Passing through the Bhoja division and that of the Kamvojas also, and countless tribes of Mlecchas too, who were all accomplished in fight, and beholding that mighty car-warriors, Satyaki, engaged in fight, Bhimasena, the son of Kunti, O monarch proceeded resolutely and with great speed, desirous of having a sight of Dhananjaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +734,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Transgressing all thy warriors in that battle, the son of Pandu then sighted the mighty car-warrior Arjuna engaged in the fight. The valiant Bhima, that tiger among men, beholding Arjuna putting forth his prowess for the slaughter of the ruler of the Sindhus, uttered a loud shout, like, O monarch, the clouds roaring in the season of rains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -674,6 +786,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those terrible shouts of the roaring Bhimasena were, O thou of Kuru's race, heard by both Arjuna and Vasudeva in the midst of the battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तस्य निनदं घोरं पार्थः शुश्राव नर्दतः।  
@@ -693,6 +810,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both those heroes, simultaneously hearing that shout of the mighty Bhima, repeatedly shouted from desire of beholding Vrikodara Then Arjuna uttering loud roar, and Madhava also doing the same, careered in battle like a couple of roaring bulls.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -734,6 +856,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing then that roar of Bhimasena, as also that of Phalguna armed with the bow, Yudhishthira, the son of Dharma, O king, became highly gratified. And king Yudhishthira, hearing those sounds of Bhima and Arjuna, had his grief dispelled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनरवं श्रुत्वा फाल्गुनस्य च धन्विनः।  
@@ -753,6 +880,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the lord Yudhishthira repeatedly wished success to Dhananjaya in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +906,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"While the fierce Bhima was thus roaring, the mighty-armed Yudhishthira, the son of Dharma, that foremost of virtuous men, smilingly reflected a while and thus worded the thoughts that inspired his heart, 'O Bhima, thou hast truly sent me the message. Thou hast truly obeyed the commands of thy superior. They, O son of Pandu, can never have victory that have thee for their foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -802,6 +939,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By good luck it is that Dhananjaya, capable of shooting the bow with (even) his left hand, still liveth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -832,6 +974,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By good luck, the heroic Satyaki also, of prowess incapable of being baffled, is safe and sound. By good luck, it is that I hear both Vasudeva and Dhananjaya uttering these roars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या च कुशली वीरः सात्यकिः सत्यविक्रमः।  
@@ -851,6 +998,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who having vanquished Sakra himself in battle, had gratified the bearer of sacrificial libations, that slayer of foes, viz., Phalguna, by good luck, still liveth in this battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -878,6 +1030,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, relying upon the might of whose arms all of us are alive, that slayer of hostile armies, Phalguna, by good luck, liveth still.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य बाहुबलं सर्वे वयमाश्रित्य जीविताः।  
@@ -897,6 +1054,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He by whom with the aid of a single bow the Nivatakavachas were vanquished, those Danavas, that is, that were incapable of being defeated by the very gods, he, viz., Partha, by good luck, liveth still.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -924,6 +1086,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who had vanquished in Matsya's city all the Kauravas assembled together for seizing Virata's kine, that Partha, by good luck, liveth still.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौरवान् सहितान्‌ सर्वान् गोग्रहार्थे समागतान्।  
@@ -943,6 +1110,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who, by the might of his arms, slew fourteen thousands of Kalakeyas, that Partha, by good luck, liveth still.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -964,6 +1136,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who, for Duryodhana's sake, had vanquished, by the energy of his weapons, the mighty king of the Gandharvas, that Partha, by good luck, liveth still.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वराजं बलिनं दुर्योधनकृते च वै।  
@@ -983,6 +1160,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Decked with diadem and garlands (of gold), endued with great strength, having white steeds (yoked to his car) and Krishna himself for his charioteer, that Phalguna, always dear to me, by good luck, liveth still.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1012,6 +1194,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Burning with grief on account of the death of his son, endeavouring to achieve a most difficult feat, and even now seeking to slaughter Jayadratha, alas, he that hath made that vow, viz., Dhananjaya, will he succeed in slaying the ruler of the Sindhus in battle? After he, protected by Vasudeva, will have accomplished that vow of his, shall I behold that Arjuna again, before the sun sets?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1043,6 +1230,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Shall the ruler of the Sindhus who is devoted to Duryodhana's welfare, slain by Phalguna, gladden his foes? Shall king Duryodhana, beholding the ruler of the Sindhus slain in battle make peace with us? Beholding his brother slain in battle by Bhimasena shall the wicked Duryodhana make peace with us? Beholding other great warriors lying prostrate on the surface of the earth, shall wicked Duryodhana give way to remorse?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1123,6 +1315,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Shall not our hostilities cease with the single sacrifice of Bhishma?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा चान्यान् महायोधान् पातितान् धरणीतले।  
@@ -1142,6 +1339,11 @@ _संजय कहते हैं—_ महाराज! रथसेना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Shall that Suyodhana, make peace with us for saving the remnant (of what is still left to him and us)? Diverse reflections of this kind passed through the mind of king Yudhishthira who was overwhelmed with compassion. Meanwhile, the battle (between the Pandavas and the Kauravas) raged furiously.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

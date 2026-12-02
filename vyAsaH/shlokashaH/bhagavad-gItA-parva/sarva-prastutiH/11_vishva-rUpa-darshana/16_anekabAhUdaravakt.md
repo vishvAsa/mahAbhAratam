@@ -42,6 +42,11 @@ title = "16 अनेकबाहूदरवक्त्रनेत्रम�
 
 11.16 I behold Your infinite form on all sides with many arms, stomachs, mouths and eyes. O Lord of the universe, namely, the controller of the universe, O Universal Form having the universe as Your body! As You are infinite, therefore, I see no end, no middle and no beginning for You.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'I see Thee on every side countless-armed—(countless-) breasted, (countless-) faced and (countless-) eyed, and of Form limitless. Yea! Kosmic King! Yea! Kosmic Figure! I see not the end or the middle, or even a beginning for Thee'.
+</details>
 </details>
 
 </div>
@@ -111,9 +116,32 @@ again the beginning, of You who are God! Furthermore,
 हे विश्वरूप। संबोधनद्वयमतिसंभ्रमात्।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 अनेकेति। अनेकबाहूदरवक्त्रनेत्रम् अनन्तरूपं त्वा सर्वतः पश्यामि। हे विश्वेश्वर ! विश्वरूप ! तव पुनरन्तं न पश्यामि; मध्यं न पश्यामि; आदिं न पश्यामि। त्वामेव सर्वत्र पश्यामि, न तु तवादिमध्यावसानानीति परमार्थः। द्वयोः कोट्योः आद्यन्तयोरित्यर्थः ॥१६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I see Thee of boundless form on every side with multitudinous arms, stomachs, mouths and eyes; neither Thy end nor the middle nor the beginning do I see, O Lord of the Universe, O Universal Form.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तत इति । स्पष्टम् ।  
+‘पश्य मे पार्थ रूपाणि’ ‘पश्यादित्यान्वसून’ इति त्वया यथोक्तं तथैव पश्यामीत्याहार्जुनः—
+
+पश्यामीति । हे देव, तव देहे भूतविशेषसङ्घान् भूतविशेषा देवतिर्यगादिविभेदभिन्नाः प्राणिविशेषास्तेषां सङ्घान् । तानेव विशेषयति— देवानिति । तत्रापि विशेषयति—ब्रह्माणमिति । ईशं सर्वप्राणिनां नियन्तारं कमलासनस्थं ब्रह्माणं चतुर्मुखं ऋषीन् नारदसनकादीन् दिव्यानुरगान् शेषवासुक्यादीन्पश्यामीत्यर्थः ।  
+किंच अनेकेति । अनेकबाहूदरवक्त्रनेत्रमनन्तरूपं अनन्तानि रूपाणि यस्य तं त्वां सर्वतः पश्यामि । हे विश्वेश्वर विश्वरूप, तव नान्तं न मध्यं पुनरादिं च न पश्यामि ।  
+किंच किरीटिनमिति । तेजोराशिं तेजःपुञ्जमतएव सर्वतो दीप्तिमन्तं प्रकाशयुक्तमतएव दीप्तानलार्कद्युतिं जाज्वल्यमानसूर्यानल्सन्निभमतएवाप्रमेयं परिच्छेदरहितं चक्षुःप्रमाणागोचरमतएव समन्तात्सर्वतो दुर्निरीक्ष्यं दुःखेन द्रष्टुं शक्यं पश्यामि । शिष्टं स्पष्टम् ।  
+१७ ॥ त्वदीयैतन्महामायायोगसंभाविताद्भुतस्वरूपमहत्त्वदर्शनेनैव त्वामेवमहं मन्य इत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अनेकेति । हे विश्वरूप ! अनेके बाहव उदराणि वक्त्राणि नेत्राणि च यस्य तमनेकबाहूदरवक्त्रनेत्रम् । सर्वतः सर्वत्रान्तो ऽवसानं न विद्यते इत्यनन्तानि रूपाणि यस्य तमनन्तरूपम् । त्वा त्वां पश्यामि । हे विश्वेश्वर ! तव रूपस्यादिं मूलं मध्यमन्तमवसानं वा न पुनः पश्यामि । तवेश्वरस्योत्पत्तिस्थितिभङ्गवैकल्येन त्रिविधपरिच्छेदशून्यत्वात् ।  
+पुनः प्रकारान्तरेण प्रत्याययति—
 </details>
 </details>
 
@@ -241,6 +269,11 @@ again the beginning, of You who are God! Furthermore,
 रूपं स्वरूपमस्येति प्रतीतिं सप्रमाणकं निवायरति -- **विश्वरूप इति**।
 एतच्चाभ्यासरूपमिति मन्तव्यम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I behold Thee with countless arms, breasts, faces and eyes, I see Thee everywhere to be of infinite forms; neither the end nor the middle nor the beginning do I see, of Thee, O the Lord of all, of perfect form.
+</details>
 </details>
 
 </div>
@@ -256,6 +289,20 @@ again the beginning, of You who are God! Furthermore,
 <details><summary>शङ्करनारायणः</summary>
 
 11.16 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. २४७) एवं त्वद्वपुषि लीनं भुवनत्रयं पश्यामि, इति स्वानुभवं  
+प्रतिपादितवानिति ॥ १५ ॥
+
+एवं देवादिविविधभूताधिष्ठितभुवनत्रयदर्शनेऽपि  
+त्वामेव एकं सर्वाश्रयं पश्यामीत्याह -
+
+अनेकबाहूदरवक्त्रनेत्रं  
+पश्यामि त्वां सर्वतोऽनन्तरूपम् ।  
+नान्तं न मध्यं न पुनस्तवादिं  
+पश्यामि विश्वेश्वर विश्वरूप ॥ १६ ॥
 </details>
 </details>
 
@@ -328,6 +375,16 @@ stomachs, mouths and eyes: neither the end nor the middle nor also the beginning
 11.16 अनेकबाहूदरवक्त्रनेत्रम् with manifold arms; stomachs; mouths and eyes; पश्यामि (I) see; त्वाम् Thee; सर्वतः on every side; अनन्तरूपम् of boundless form; न not; अनत्म् end; न not; मध्यम् middle; न not;
 पुनः,again; तव Thy; आदिम् origin; पश्यामि (I) see; विश्वेश्वर O Lord of the universe; विश्वरूप O Cosmic Form.Commentary A thing that is limited by space and time has a begining; a middle and an end; but the Lord is omnipresent and eternal. He exists in the three periods of time -- past;
 present and future; but is not limited by time and space. Therefore He has neither a beginning nor middle nor end.Arjuna could have this divine vision only with the help of the divine eye bestowed upon him by the Lord. He who has supreme devotion to the Lord and on whom the Lord showers His grace can enjoy this wondrous vision.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I see You with many hands, bellies, mouths and eyes, possessing infinite forms on every side; O Lord of the universe, O You of universal form, I see, however, neither Your end, nor middle nor Your beginning.
+</details>
+
+<details><summary>Telang</summary>
+
+I see you, who are of countless forms, possessed of many arms, stomachs, mouths, and eyes on all sides. And, O lord of the universe! O you of all forms! I do not see your end or middle or beginning.
 </details>
 </details>
 

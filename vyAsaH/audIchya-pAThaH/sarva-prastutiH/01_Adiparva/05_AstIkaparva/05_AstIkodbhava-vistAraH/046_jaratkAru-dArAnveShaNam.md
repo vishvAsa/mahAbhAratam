@@ -37,6 +37,13 @@ title_full = "046 जरत्कारुका शर्तके साथ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said. 'Jaratkaru, hearing all this, became excessively dejected. And from sorrow he spoke unto those Pitris in words obstructed by tears.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा जरत्कारुर्भृशं शोकपरायणः ।  
@@ -75,6 +82,15 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Jaratkaru said, 'Ye are even my fathers and grand-fathers gone before. Therefore, tell me what I must do for your welfare. I am that sinful son of yours, Jaratkaru! Punish me for my sinful deeds, a wretch that I am.'
+
+"The Pitris replied, saying, 'O son, by good luck hast thou arrived at this spot in course of thy rambles. O Brahmana, why hast thou not taken a wife?'
+
+"Jaratkaru said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -167,6 +183,13 @@ _जरत्कारुने कहा—_ पितृगण! मेरे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Ye Pitris, this desire hath always existed in my heart that I would, with vital seed drawn up, carry this body to the other world. My mind hath been possessed with the idea that I would not take a wife. But ye grandsires, having seen you hanging like birds, I have diverted my mind from the Brahmacharya mode of life. I will truly do what you like. I will certainly marry, if ever I meet with a maiden of my own name. I shall accept her who, bestowing herself of her own accord, will be as aims unto me, and whom I shall not have to maintain. I shall marry if I get such a one; otherwise, I shall not. This is the truth, ye grandsires! And the offspring that will be begot upon her shall be your salvation. And ye Pitris of mine, ye shall live for ever in blessedness and without fear.'
+
+'Sauti continued, 'The Muni, having said so unto the Pitris, wandered over the earth again.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दारान् वै करिष्येऽहमिति मे भावितं मनः।  
@@ -257,6 +280,11 @@ _जरत्कारुने कहा—_ पितृगण! मेरे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Saunaka, being old, he obtained no wife.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु स पितॄंश्चचार पृथिवीं मुनिः।  
@@ -310,6 +338,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he grieved much that he was not successful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वरण्यगतः प्राज्ञः पितॄणां हितकाम्यया।  
@@ -354,6 +387,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But directed (as before) by his ancestors, he continued the search.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +439,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And going into the forest, he wept loudly in great grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य कन्यास्ति भूतस्य ये मयेह प्रकीर्तिताः।  
@@ -421,6 +464,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having gone into the forest, the wise one, moved by the desire of doing good to his ancestors, said, 'I will ask for a bride,' distinctly repeating these words thrice. And he said, 'Whatever creatures are here, mobile and immobile, so whoever there be that are invisible, O, hear my words! My ancestors, afflicted with grief, have directed me that am engaged in the most severe penances, saying, 'Marry thou for (the acquisition of) a son.' 'O ye, being directed by my ancestors, I am roaming in poverty and sorrow, over the wide world for wedding a maiden that I may obtain as alms. Let that creature, amongst those I have addressed, who hath a daughter, bestow on me that am roaming far and near. Such a bride as is of same name with me, to be bestowed on me as alms, and whom, besides, I shall not maintain, O bestow on me!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम कन्या सनाम्नी या भैक्ष्यवच्चोदिता भवेत्।  
@@ -440,6 +488,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those snakes that had been set upon Jaratkaru track, ascertaining his inclination, gave information to Vasuki.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +519,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king of the snakes, hearing their words, took with him that maiden decked with ornaments, and went into the forest unto that Rishi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां श्रुत्वा स नागेन्द्रस्तां कन्यां समलंकृताम्।  
@@ -485,6 +543,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Brahmana, Vasuki, the king of the snakes, having gone there, offered that maiden as alms unto that high-souled Rishi. But the Rishi did not at once accept her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +570,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Rishi, thinking her not to be of the same name with himself, and seeing that the question of her maintenance also was unsettled, reflected for a few moments, hesitating to accept her. And then, O son of Bhrigu, he asked Vasuki the maiden's name, and also said unto him, 'I shall not maintain her.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "195 कौरव-सेनाका रणके लिये प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Next morning, under a cloudless sky, all the kings, urged by Dhritarashtra's son, Duryodhana,--set out against the Pandavas. And all of them had purified themselves by baths, were decked in garlands, and attired in white robes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रभाते विमले धार्तराष्ट्रेण चोदिताः।  
@@ -79,6 +84,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having poured libations on fire, caused Brahmanas to utter benedictions on them, they took up their weapons and raised their (respective) standards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे ब्रह्मविदः शूराः सर्वे सुचरितव्रताः।  
@@ -104,6 +114,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all of them were conversant with the Vedas, and endued with great bravery, and had practised excellent vows. And all of them were grantors of (other people's) wishes, and all were skilled in battle. Endued with great strength, they set out, reposing confidence on one another, and with singleness of purpose desiring to win in battle the highest regions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +146,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And first Vinda and Anuvinda, both of Avanti, and Kekayas, and the Vahlikas, all set out with Bharadwaja's son at their head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विन्दानुविन्दावावन्त्यौ केकया बाह्लिकैः सह।  
@@ -154,6 +174,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then came Aswatthaman, and Santanu's son (Bhishma), and Jayadratha of the country of the Sindhu, and the kings of the southern and the western countries and of the hilly regions, and Sakuni, the ruler of the Gandharas, and all the chiefs of the eastern and the northern regions, and the Sakas, the Kiratas, and Yavanas, the Sivis and the Vasatis with their Maharathas at the heads of their respective divisions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +215,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All these great car-warriors marched in the second division. Then came Kritavarman at the head of his troops, and that mighty car-warrior, viz., the ruler of the Trigartas, and the king Duryodhana surrounded by his brothers, and Sala, and Bhurisravas, and Salya, and Vrihadratha, the ruler of the Kosalas. These all marched in the rear, with Dhritarashtra's sons at their head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +273,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all these Dhartarashtras endued with great might, uniting together in proper order, and all clad in mail, took up their position at the other end of Kurukshetra, and, O Bharata, Duryodhana caused his encampment to be so adorned as to make it look like a second Hastinapura. Indeed, O king, even those that were clever among the citizens of Hastinapura could not distinguish their city from the encampment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्तु शिबिरं कारयामास भारत।  
@@ -265,6 +300,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Kuru king caused inaccessible pavilions, similar to his own, to be erected by hundreds and thousands for the (other) kings (in his army).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तादृशान्येव दुर्गाणि राज्ञामपि महीपतिः।  
@@ -284,6 +324,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those tents, O king, for the accommodation of the troops were well-planted on an area measuring full five yojanas of that field of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +376,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And into those tents by thousands that were full of provisions, the rulers of the earth entered, each according to his courage according to the strength he possessed. And king Duryodhana ordered excellent provisions to be supplied for all those high-souled kings with their troops consisting of infantry, elephants, and horses, and with all their followers. And as regards all those that subsisted upon mechanical arts and all the bards, singers, and panegyrists devoted to his cause, and vendors and traders, and prostitutes, and spies, and persons who had come to witness the battle, the Kuru king made due provision for all of them.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

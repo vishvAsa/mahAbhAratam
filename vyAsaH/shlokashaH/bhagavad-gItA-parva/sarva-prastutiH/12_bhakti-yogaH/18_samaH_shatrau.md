@@ -42,6 +42,11 @@ title = "18 समः शत्रौ"
 
 12.18 - 12.19 The absence of hate etc., towards foes, friends etc., has already been taught in the stanza beginning with, 'He who never hates any being' (11.13). What is now taught is that eanimity to be practised even when such persons mentioned above are present before one who is superior to those having a general eanimous temperament referred to earlier. Who has no 'home', namely, who is not attached to home, etc., as he possesses firmness of mind with regard to the self. Because of this, he is 'same even in honour and dishonour.' He who is devoted to Me and who is like this - he is dear to Me. Showing the superiority of Bhakti-Nistha over Atma-nistha, Sri Krsna now concludes in accordance with what is stated at the beginning of this chapter in Verse 2.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Unto friend and foe, equal; likewise to glory and shame; to heat and cold, pleasure and pain, equal; from attachment, exempt;'
+</details>
 </details>
 
 </div>
@@ -101,9 +106,29 @@ attachment to everything; Moreover,
 स्पष्टमन्यत्।
 </details>
 
+
 <details><summary>रामरायः - १८</summary>
 
 सम इति। कर्मविघातुकेषु शत्रुषु कर्मिणो द्वेषात् , तदुपकारिषु मित्रेषु प्रीतेश्च, न शत्रुमित्रसमत्वं भवितुमर्हति। प्राज्ञस्य तु शत्रुमित्रयोरेकात्मबुद्ध्या समत्वम्। मानावमानयोर्देहादिगोचरतया आत्मविषयत्वाभावं यः पश्यति, स ज्ञानी मानावमानयोः समः। यस्तु अहं ब्राह्मणः सोमयाजीत्यभिमन्यते, स हि कर्मी मानं गृह्णाति, अवमानं न सहत इति बोध्यम्। शीतोष्णयोः सुखदुःखयोश्च समोऽविकृतचित्तः। शीतोष्णयोर्देहधर्मत्वं, सुखदुःखयोर्मनोधर्मत्वं च पश्यन् ज्ञानी न तत्र विक्रियते। कर्मी तु देहाद्यभिमाना- च्छीतादिप्राप्तौ विक्रियत इति भावः। सर्वत्रेति। देहे तदनुबन्धिषु दारापत्यपशुमित्रगृहधनधान्यादिषु च सङ्गो नास्ति संन्यासिनः, त्यक्तसङ्गत्वात् तस्य। सर्वं परित्यज्य हि स गतः। देहस्तु तत्राहंममाभिमानाभावात् त्यक्तप्राय एव। कर्मी तु ससङ्ग एव, असङ्गत्वे कर्मण एवासिद्धेः॥१८॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who is the same to foe and friend, and also in honor and dishonor; who is the same in cold and heat, in pleasure and pain; who is free from attachment; to whom censure and praise are equal; who is silent, content with anything, homeless, steady-minded, full of devotion; that man is dear to Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सम इति द्वाभ्याम् । लोके त्वपकर्ता शत्रुरुपकर्ता तु मित्रं लोकदृष्टिमनुसृत्य तन्न्यायमात्राह नतु विद्वद्दृष्टिम् । अहमेवेदं सर्वमिति सर्वात्मदर्शिनो विदुषः शत्रुमित्रादिभेदप्रत्ययासंभवात्प्रारब्धवशाद्देहस्य कश्चिदपकारी भवति कश्चिदुपकारी भवति । तत्र शत्रौ मित्रे च स्वयं विद्वान् समः समदर्शनस्तथा तत्कृतयोर्मानापमानयोः पूजातिरस्कारयोः संतोपविषादहेत्वोरपि समो निर्विकार एव भवतीत्यर्थः । तथैव शीतोष्णसुखदुःखेषु प्राप्तेषु समः समदर्श्र्य्येव भवति । किंच तुल्यनिन्दास्तुतिः निन्दा विद्यमानानामविद्यमानानां वा दोषाणां प्रत्यक्षेण वर्णनं, स्तुतिस्तु तथाविधगुणानां प्रत्यक्षेण कीर्तनम् । निन्दा च स्तुतिश्च निन्दास्तुती अनात्मगोचरे तुल्ये समे यस्य स तुल्यनिन्दास्तुतिस्तयोः समो निर्विकार इत्यर्थः । मानापमानयोः शीतोष्णादिषु च समदर्शनसिद्धेर्हेतुमाह- सङ्गविवर्जित इति । मानापमानशीतोष्णादीनामनुभविता साभासोऽहंकारस्तत्तादात्म्याध्यास एव सङ्गस्तेन विवर्जितः पिंज्ञानात्मविषयकमानावमानादेरविषये परे ब्रह्मण्यत्मभावापन्नतया स्वयं तत्संबन्धरहित एव सन् सर्वत्र समदर्श्र्य्येव भवतीत्यर्थः । तत एव मौनी वाच्यमो वाच्याभावात् । नहि सर्वं ब्रह्मैव पश्यतो विदुषो वाच्यमस्ति तदभावादेव विद्वान्मौनी । ऽविजानन्विद्वान् भवते नातिवादीऽ इति श्रुतेः । प्रारब्धवशात्प्राप्तेन येन केन शिष्टेन वाऽशिष्टेन वा सदसत्त्वभावनानियुक्तेन भैक्षेण वस्तुनाल्पेन महता वा संतुष्टः संतृप्तः । संप्राप्तालंप्रत्यय इत्यर्थः । ऽयेन केनचिदाशितःऽ इति स्मृतेः । अनिकेतः निकेतो निवासो नियतो न विद्यते यस्य यतेः सोऽनिकेतः ग्रामैकरात्र इत्यर्थः । ऽअष्टौ मास्वेकाकी यतिश्चरेत्ऽ इति श्रुतेः । स्थिरमतिः विपरीतभावनाजनकेषु मानापमानशीतोष्णादिषु सुखदुःखादिषु प्राप्तेष्वपि सर्वमिदमहं च ब्रह्मैवेति सर्वदा सर्वत्र ब्रह्माकारापन्नैकवृत्त्या स्थिरा निश्चला मतिर्मननशीला चित्तवृत्तिर्यस्य स स्थिरमतिः । स्थिरप्रज्ञ इत्यर्थः । दृढनिश्चय इति ज्ञानस्य मानान्तरबाधराहित्यं स्थिरमतिरिति वृत्तिनैश्चल्यमिति तयोर्भेदः । भक्तिमान् ऽएकान्तभक्तिर्गोविन्दे यत्सर्वत्र तदीक्षणम् । अहैतुक्यव्यवहिता या भक्तिः पुरुषोत्तमे । लक्षणं भक्तियोगस्य निर्गुणस्य उदाहृतम्ऽ । अस्यार्थः-अहैतुकी निमित्तरहिता विपरीतप्रत्ययनिवृत्त्यादिप्रयोजनवर्जिता ब्रह्मविदां स्वभावसिद्धा चाव्यवहिताऽविच्छिन्ना च वृत्त्यन्तरवर्जिता पुरुषोत्तमे प्रत्यगभिन्ने परमात्मनि या भक्तिरखण्डाकारवृत्तिस्तदेव निर्गुणस्य निर्गुणविषयस्य भक्तियोगस्य भक्तेर्लक्षणं स्वरूपं महद्भिरुदाहृतमुक्तमित्यर्थः । निरुक्तलक्षणा मुख्या भक्तिरस्यास्तीति भक्तिमान् ब्रह्मनिष्ठो यो नरः स्वनिष्ठया स्वं ब्रह्मैव नारयति प्रापयति नतु योन्यन्तरं लोकान्तरं चेति नरो ब्रह्मविद्यतिः स मे प्रिय इत्युक्त एवार्थः ।  
+अद्वेष्टा सर्वभूतानामित्यारभ्यात्र यदुक्तं ब्रह्मनिष्ठस्य ब्रह्मविदो लक्षणजातं तत्सर्वं मोक्षककामैः सर्वतो विरक्तैः साधकैर्यतिभिः श्रवणमननाभ्यां समुत्पन्नज्ञानस्य परिपाकैकसाधनमवश्यं संपादनीयमिति बोधयितुं तत्संपादननिष्ठान् साधकान् प्रस्तुवन्नध्यायमुपसंहरति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सम इति । शत्रुरापत्काले ऽपकारी तस्मिन् शत्रौ, मित्रमापत्काले प्राप्ते यथाबलमापन्मोचकः तस्मिन्मित्रे च समः विषमबुद्धिविकलत्वात् । मानं सभायां सन्मतिः, अवमानं तत्रैवावमतिः, तयोर्मानावमानयोः, तथा शीतोष्णसुखदुःखेषु च समः । तत्र हेतुः सर्वत्र सङ्गविवर्जितः । निन्दा च स्तुतिश्च निन्दास्तुती, ते तुल्ये यस्य स तुल्यनिन्दास्तुतिः । मौनमस्यास्तीति मौनी नियतवाग्व्यापारत्वात् । येन केनचित् शरीरस्थितिमात्रप्रयोजनेन संतुष्टः । तथा च स्मृतिः—  
+‘येन केनचिदाच्छन्नो येन केनचिदाशितः । यत्र क्वचन शायी स्यात्तं देवा ब्राह्मणं विदुः ॥ ’  
+इति । निकेत आश्रयो निवासो गृहादिर्यस्य संन्यासिनो नियतो न विद्यते सो ऽनिकेतः । ‘ग्राम एकरात्रं नगरे पञ्चरात्रं क्षेत्रे सप्तरात्रं तदुपरि न वसेत्’ इति श्रुतेः । ब्रह्मैवाहमहमेव ब्रह्मेति स्थिरा मतिर्यस्य स स्थिरमतिः स्थितप्रज्ञ इत्यर्थः । यः स्वात्मातिरिक्तवस्तुनि जात्वपि न रमत इति नरो ज्ञानी । स हि मे प्रियो भक्तिमान् ।  
+निष्कलब्रह्मभक्तिनिष्ठानां संन्यासिनामद्वेष्टेत्यादिना धर्मपूगो यः प्रपञ्चितस्तमुपसंहरति—
 </details>
 </details>
 
@@ -121,6 +146,11 @@ attachment to everything; Moreover,
 
 ॥12.18॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Equal to the friend and foe, also in honour and dishonour, the same under heat and cold, pleasure and pain, destitute of attachment;
+</details>
 </details>
 
 </div>
@@ -130,14 +160,18 @@ attachment to everything; Moreover,
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥12.15 -- 12.20॥ यस्मादित्यादि मे प्रिया इत्यन्तम्। अनिकेतः -- इदमेव मया कर्तव्यम् इति यस्य नास्ति प्रतिज्ञा। यथाप्राप्तहेवाकितया सुखदुःखादिकमुपभुञ्ज्ञानः परमेश्वरविषयसमावेशितहृदयः सुखेनैव प्राप्नोति परमकैवल्यम् इति।  
-  
-॥ शिवम्॥
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 12.18 See Comment under 12.20
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+समः शत्रौ च मित्रे च तथा मानावमानयोः ।  
+शीतोष्णसुखदुःखेषु समः सङ्गविवर्जितः ॥ १८ ॥
 </details>
 </details>
 
@@ -212,6 +246,16 @@ who is free from attachment.
 12.18 समः (he who is) the same; शत्रौ to foe; च and; मित्रे to friend; च
 and; तथा also; मानापमानयोः in honour and dishonour; शीतोष्णसुखदुःखेषु in cold and heat; in pleasure and pain; समः the same; सङ्गविवर्जितः free from attachment.Commentary The ordinary man of the world is ruled by the pairs of opposites; honour and dishonour; cold and heat and pleasure and pain but a Yogi or a sage or a devotee (Bhagavata) has a balanced mind.
 He has poise or eanimity. He is not at all swayed by the blind forces of attraction and repulsion.He who does wrong to others is a foe. He who does good to others is a friend.The devotee or the sage has no attachment for objects of any kind.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Alike to foe and friend, in honour and dishonour, in heat and cold, happiness and misery, free from attachment, alike in praise and censure, reticent, satisfied with anything, without a home, steady in mind—such a devoted person is dear to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+He who is alike to friend and foe, as also in honour and dishonour, who is alike in cold and heat, pleasure and pain, who is free from attachments, to whom praise and blame are alike, who is taciturn, and contented with anything whatever (that comes), who is homeless, and of a steady mind, and full of devotion, that man is dear to me.
 </details>
 </details>
 

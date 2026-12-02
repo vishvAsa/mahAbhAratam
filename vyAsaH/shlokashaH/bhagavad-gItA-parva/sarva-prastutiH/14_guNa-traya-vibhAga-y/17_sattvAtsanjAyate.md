@@ -50,6 +50,11 @@ title = "17 सत्त्वात्सञ्जायते"
 
 14.17 From the increase of Sattva, knowledge i.e., 'true and direct knowledge' of the self arises. From Rajas develops likewise 'intense desire' for heaven etc. From Tamas similarly develops 'negligence' leading to evil deeds; and from this, delusion, i.e., erroneous knowledge; and from that still more Tamas; and thence ignorance, namely absence of knowledge.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'From Satvam springs forth wisdom; from Rajas avidity itself; inattention and infatuation come from Tamas, as well as unwisdom.'
+</details>
 </details>
 
 </div>
@@ -116,9 +121,27 @@ discrimination.\]; eva ca, to be sure. Further,
 चाज्ञानमप्रकाशः प्रमादो मोहश्चाप्रकाशोऽप्रवृत्तिश्चेत्यत्र व्याख्यातौ।
 </details>
 
+
 <details><summary>रामरायः - १७</summary>
 
 सत्त्वादिति। सत्वाज्ज्ञानं सञ्जायते, रजसो लोभ एव सञ्जायते च, तमसः प्रमादमोहौ भवतः, अज्ञानमेव भवति च। प्रवृद्धेभ्य एव सत्त्वादिभ्य उक्तकार्यसम्भव इत्यभिप्रेत्याह`—`लब्धात्मकादिति। रजस्तमोभिभवपूर्वकं प्राप्तप्रतिष्ठादित्यर्थः। एवं लब्धात्मकाद् रजसो, लब्धात्मकात् तमसश्चेत्यपि बोध्यम्। अज्ञानं निद्रादिरूपं मूलाज्ञानम्। ज्ञानाभाव इति रामानुजः। अभावस्य जनिलक्षणभाव- विकारायोगात् तदुक्तमुपेक्ष्यम्॥१७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+From Sattva arises wisdom, and greed from Rajas; heedlessness and error arise from Tamas, and also ignorance.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सत्त्वादिति । सत्त्वात्सत्त्वगुणाविर्भूतेर्ज्ञानं कार्याकार्यविवेकज्ञानं संजायते समुत्पद्यते । रजसो रजोगुणाविर्भूतेर्लोभः पदार्थादितृष्णा संजायते । तमसः तमोगुणाविर्भूतेः प्रमादमोहौ भवतः । अज्ञानं बुद्धिजाड्यमितिकर्तव्यतानभिज्ञत्वं च संजायत इत्यर्थः ।  
+गुणानां ज्ञानादिकार्यमुक्त्वा सत्त्वादिगुणनिष्ठानां गतिमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सत्त्वादिति । सत्त्वात् सत्त्वगुणोद्रकप्रभवात्कर्मणः आत्मानात्मविवेकज्ञानं जायते । तस्य निरतिशयसुखं फलं भवति । रजसो दुःखहेतुत्वात् तत्पूर्वकस्य कर्मणः दुःखमेव फलं भवति । तमसस्तमौद्रिक्तकर्मणः प्रमादमोहौ फलं भवतः अज्ञानमेव च ।  
+सत्त्वादिप्रवृत्तिप्रधानानां फलभेदं प्रत्याययति—
 </details>
 </details>
 
@@ -136,6 +159,11 @@ discrimination.\]; eva ca, to be sure. Further,
 
 ॥14.17॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+From Satva knowledge is produced; and from Rajas is produced only desire; heedlessness and delusion are from Tamas, as also ignorance.
+</details>
 </details>
 
 </div>
@@ -145,12 +173,18 @@ discrimination.\]; eva ca, to be sure. Further,
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥14.16 -- 14.20॥ कर्मण इत्यादि अश्नुते इत्यन्तम्। अत्र केचिदसंबद्धाः श्लोकाः कल्पिताः; पुनरुक्तत्वात् ( पुनरुक्तार्थत्वात्) ते त्याज्या एव। एतद्गुणातीतवृत्तिस्तु +++(N गुणातीतश्रुतिस्तु)+++ मोक्षायैव कल्पते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 14.17 See Comment under 14.20
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सत्त्वात् संजायते ज्ञानं रजसो लोभ एव च ।  
+प्रमादमोहौ जायेते तमसोऽज्ञानमेव च ॥ १७ ॥
 </details>
 </details>
 
@@ -228,6 +262,16 @@ from activity; लोभः greed; एव even; च and; प्रमादम�
 and.Commentary From Sattva When Sattva becomes predominant. Sattva awakesn knowledge just as the sun causes daylight. Sattva enlightens the intellect.Greed is insatiable like fire. Greed brings misery and pain.
 Greed is born of Rajas. Rajas creates insatiable desire. Rajas makes one blind to the interests and the feelings of others. A Rajasic man treats others as tools to be utilised for his own selfadvancement or selfaggrandisement.Tamas produces shortsightedness; torpor and ignorance. A Tamasic man does not think a bit of the future conseences.
 He completely identifies himself with the body and begins to fight with people if they injure his body or speak ill of him. He is ready to do any sinful act in retaliation. He has no sense of proportion and no sense of balance or poise.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+From Sattva results knowledge, from Rajas only greed, and from Tamas nothing but inadvertence, delusion and ignorance.
+</details>
+
+<details><summary>Telang</summary>
+
+From goodness is produced knowledge, from passion avarice, and from darkness heedlessness and delusion and ignorance also.
 </details>
 </details>
 

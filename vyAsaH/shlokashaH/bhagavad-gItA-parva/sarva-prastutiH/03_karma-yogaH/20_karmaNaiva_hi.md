@@ -27,10 +27,12 @@ title = "20 कर्मणैव हि"
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः - मूलम्</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.20॥ कर्मयोगस्य ज्यायस्त्वं शिष्टानुष्ठानेनोदाह्रियते — "कर्मणैव" इति।  
 </details>
+
 
 ॥3.20॥
 
@@ -63,6 +65,7 @@ title = "20 कर्मणैव हि"
 पूर्व-प्रसक्त-ज्ञानयोग-नैरपेक्ष्य-परम् अवधारणम् अप्य् उपपन्नं भवति।  
 </details>
 
+
 एवं प्रथमं 
 
 > मुमुक्षोर् ज्ञान-योगानर्हतया कर्म-योगाधिकारिणः कर्म-योग एव कार्य इत्य् 
@@ -78,6 +81,7 @@ title = "20 कर्मणैव हि"
 उत्तर-सङ्गत्यर्थम् उक्तं सङ्ग्रहेणोद्गृह्णाति — "एवम्" इति।
 </details>
 
+
 इदानीं शिष्टतया व्यपदेश्यस्य  
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -90,6 +94,7 @@ title = "20 कर्मणैव हि"
 इत्य् अन्तम् अविच्छिन्नम्। 
 </details>
 
+
 सर्वथा कर्मयोग एव कार्य इत्य् उच्यते-
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -100,6 +105,7 @@ title = "20 कर्मणैव हि"
 उभय-भ्रष्टत्व-परिहारार्थं चेत्य् अर्थः।  
 </details>
 
+
 > लोक-सङ्ग्रहं पश्यन् अपि  
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -108,6 +114,7 @@ title = "20 कर्मणैव हि"
 "पश्यन्न् अपि" इत्य् उक्ते तु  
 कर्म-कर्तव्यतायां पूर्वोक्त-हेतुभ्यो लोक-सङ्ग्रहस्याधिक्यं द्योत्येतेत्य् अयम् अन्वय उक्तः।
 </details>
+
 
 > कर्मैव कर्तुम् अर्हसि।
 
@@ -137,6 +144,13 @@ title = "20 कर्मणैव हि"
 <details><summary>आदिदेवानन्दः</summary>
 
 3.20 It is also declared that Karma Yoga alone Janaka and others reached perfection. Because, Karma Yoga is the best means for securing the vision of the self even for a person who is alified for Jnana Yoga, royal sages like Janaka and others, who are foremost among the Jnanins, preferred Karma Yoga as the means for attaining perfection. Thus, having first declared previously that Karma Yoga must be practised by an aspirant for release who is alified for Karma Yoga alone, as he is unfit for Jnana Yoga, it was next stated with reasons that, even for one who is alified for Jnana Yoga, Karma Yoga is better than Jnana Yoga Now it is going to be declared (in verses 20-26) that Karma Yoga must be performed in every way by one who is virtuous. At least for the guidance of the world, you should do work even if there is no need of it for yourself.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+19½. 'By action alone, did Janakafootnote{See Chh: Up for Janaka's account. Also Brih: Up.} and others reach the supreme perfection.'
+
+'Thou hast, besides, need to work, seeing that benefit accrues to the world'; (for) :—
 </details>
 </details>
 
@@ -281,6 +295,7 @@ follows:loka-samgrahah kimartham kartavyam iti ucyate.-Tr.\]
 द्रष्टव्यम्।
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 कर्मणेति। ‘असक्तो ह्याचरन् कर्म परमाप्नोति पूरुषः’ इत्युक्तम्। तत्र किं प्रमाणमिति शङ्कायां जनकादय एवेह प्रमाणमित्याह भगवान्— कर्मणैवेति। जनकादयः कर्मणैव संसिद्धिमास्थिता हि। कर्मणैव जनकादयो मोक्षं प्राप्ता इत्यर्थः। सत्त्वशुद्धिद्वारेणेति भावः। एवकारान्न त्वकरणेनेत्यर्थः। इत्येकोऽर्थः। जनकादयः कर्मणा सहैव संसिद्धिं गन्तुमास्थिता हि। ‘कर्मणा सहैवे’त्यस्यार्थमाह— असंन्यस्यैवेति। ननु कर्मयोगाज्ज्ञानयोगः, ततो मुक्तिरिति क्रमे सति कथं कर्मणा सहैव जनकादीनां मुक्तिप्राप्तिप्रवृत्तिः? इत्यत आह— प्राप्तसम्यग्दर्शना इति। जन्मान्तरानुष्ठितज्ञानयोगमाहात्म्येनेति भावः। 
@@ -296,6 +311,24 @@ follows:loka-samgrahah kimartham kartavyam iti ucyate.-Tr.\]
 ननु जनकादयः प्राप्तसम्यग्दर्शनाः इत्यत्र नास्ति बलवत् प्रमाणम् ; जनकयाज्ञवल्क्ययोरुक्तिप्रत्युक्त्यादिकं तु परोक्षज्ञान- साधनतयोपक्षीणम्। अप्राप्तसम्यग्ज्ञानाः इत्यत्र तु बलवल्लिङ्गमस्ति कर्मानुष्ठानरूपम् , अविद्वद्विषयत्वात् कर्मानुष्ठानस्य। अहं तु इतः प्रागप्राप्तज्ञानोऽपीदानीं त्वदुपदेशमाहात्म्यात् प्राप्तसम्यग्दर्शन एव भवामि। ततो नाहं युद्धाख्यमन्यद्वा कर्म कुर्यामिति मतमर्जुनस्या- शङ्क्याह भगवान् लोकसङ्ग्रहमित्युत्तरार्धम् इत्याह भाष्यकारः— अथ मन्यस इति। पूर्वैरप्यजानद्भिरप्राप्तसम्यग्दर्शनैरेव जनकादिभिः कर्तव्यं कर्म कृतम्। सम्यग्दर्शनवता, अत एव कृतार्थेनान्येन मादृशेन तु तदवश्यं न कर्तव्यमित्यथ मन्यसे, मन्यसे यदीत्यर्थः। पूर्वैरपीत्यपिशब्दस्तु पूर्वेषां ज्ञानादिसामग्र्यतिशयं द्योतयति। कृतार्थपदं तु कृतकृत्यत्वबोधकम्। तच्च अकृतकृत्यः कृत्यं करोतु नाम, कृतकृत्यः कथं कृत्यं कुर्यात् , तदानीमेव कृतभोजनो भोजनमिवेति सूचयति— प्रारब्धेति। प्रारब्धकर्मणोऽनतिक्रमणीयत्वादिति भावः। एतेन तवास्ति युद्धहेतुप्रारब्धकर्मेति भगवता सूचितमर्जुनाय सर्वज्ञेन। उन्मार्गः अधर्ममार्गः। सम्पश्यन् सम्यग्जानन्॥२०॥
 
 [[१७९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+By action only, indeed, did Janaka and others try to attain perfection. Even with a view to the protection of the masses thou shouldst perform (action).
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कर्मणैवेति । जनकादयः जनको वैदेह आदिर्येषां ते जनकादयः अश्वपतिभगीरथादयः क्षत्रियाः कर्मणैव श्रौतस्मार्तकर्मानुष्ठानेनैव चित्तशुद्धिं प्राप्य ज्ञानेन संसिद्धिमास्थिता मुक्तिं प्राप्य कृतार्था जाता इत्यतस्त्वमपि कर्मैव कृत्वा तदुत्पन्नचित्तशुद्ध्या ज्ञानं प्राप्य मुक्तो भूत्वा सुखेन तिष्ठेत्यर्थः । यद्वा जनकादयो ज्ञानयोगनिष्ठानिरूढतया संसिद्धिं मुक्तिं प्राप्यापि लोकहितार्थं कर्मणैव सह स्थिताः स्वयं कृतार्था अपि मूढतारणार्थं कर्म कुर्वन्त एव स्थिता इत्यर्थः आरूढानामेव एवं सति किमुतानात्मज्ञेनारुरुक्षुणा त्वया मोक्षार्थं कर्म कर्तव्यमिति एवं मुमुक्षोरनात्मज्ञस्यारुरुक्षोर्मोक्षार्थमवश्यं कर्म कर्तव्यमेवेति निर्धार्थ इदानीं मुक्तेनाप्याधिकारिकेण लोकहितार्थं कर्म कर्तव्यमेवेति बोधयितुं तत्र दृष्टान्तत्वेन जनकादीनां ज्ञानवृद्धानां प्रवृत्तिमुदाहृत्य तवाप्येतादृशोऽधिकारो यद्यस्ति तिष्ठतु तथापि जनकादिवत्त्वया लोकहितार्थमपि कर्मावश्यं कर्तव्यमेव । महापुरुषप्रवृत्त्या खलु शास्त्रस्य प्रामाण्यं कर्मणः प्राशस्त्यमज्ञतरणं च पारम्पर्येणाचारप्रचयोपि च सिध्यति, अतो मुक्तेनाप्यवश्यं महता कर्म कर्तव्यमित्याशयेनाह—लोकसंग्रहमिति । लोकः पामरजनस्तस्य संग्रहः सत्कर्ममार्गप्रदर्शनेन तारणमुन्मार्गान्निवारणं वा तमिमं लोकसंग्रहमेवार्थं संपश्यन् मया क्रियमाणं कर्म लोकोपकाराय भवतीति पश्यन्नपि कर्म कर्तुं त्वमर्हसीत्यर्थः ।  
+मत्कर्तृकं कर्म कथं लोकस्योपकाराय भवतीति चेदुच्यते—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कर्मणेति । ईश्वराराधनलक्षणेन चित्तशुद्धिपर्यवसायिना स्वाश्रमोचितेन निष्कामकर्मणैव पूर्वे त्वादृशा विद्वांसः क्षत्रियाः संसिद्धिं प्रत्यगभिन्नब्रह्मस्वरूपावस्थानलक्षणां मुक्तिम् आस्थिताः प्राप्तुमुद्यताः । के ते ? स्वयमनुष्ठाय जनैरपि निष्कामकर्म कारयतीति जनकः, औरसानाभिव प्रजानां परिपालकत्वाद्वा जनकः, ‘जनको जनक इति वा उ जना धावन्ति꣢’ इति श्रुतेः । यद्वा स्वाज्ञानोत्थे जगति स्वज्ञानतो नष्टे ऽथ कः पुमान्  
+शिष्यते इति तद्भावापन्नो जनकः । एवंरूपो जनक आदिर्येषां ते जनकादयः । आदिशब्देन अश्वपतिप्रभृतयो गृह्यन्ते । तेषां प्रसिद्धियोतको हिशब्दः । ते जनकादयः संप्राप्तसम्यग्दर्शना उत तत्पदमारोढुमिच्छवः? संप्राप्तसम्यग्दर्शना यदि ते क्षत्रियाणां कर्मसंन्यासाभावप्रमाणतः कर्मसामान्यमसंन्यस्य मिथ्या प्रारब्धायत इव लोकस्योन्मार्गनिवृत्तये कर्म कुर्वन्तः सन्तः संसिद्धिमास्थिताः मुक्तिं प्राप्ताः । यदि ते सम्यग्ज्ञानपदमारोढुमिच्छवस्तदा निष्कामकर्मानुष्ठानजनितचित्तशुद्धिहेतुकसम्यग्ज्ञानद्वारा क्रमेण संसिद्धिमास्थिताः, इदानीं चित्तशुद्धिसाधने प्रवृत्ता इत्यर्थः । कर्मयाथात्म्यमजानद्भिः जनकादिभिः कृतमिति तद्याथात्म्यविदामथापि करणीयं किमिति तत्राहकर्तुमहर्सीति । कर्मयाथात्म्यं ते न जानन्त्यहमेव जानामीति यदि मन्यसे कृतकृत्यानां जनकादीनामिव तादृशं ज्ञानं न तवास्ति, प्रारब्धकर्मायत्तत्वात्; यदि स्यात् तथा ऽपि लोकस्य स्वेच्छाऽऽचारनिवारणं लोकसंग्रहः, तमेवापि प्रयोजनं पश्यन् जनकादय इव कर्मकर्तुमर्हसि, न त्यक्तुमित्यर्थः ।  
+कर्मयाथात्म्यविदा लोकसंग्रहार्थं किंचिदपि कर्म न करणीयमित्यत्र श्रुताध्ययनसंपन्नतत्वेन यद्यप्यभिमतस्त्वं तथा ऽपि लोकस्योन्मार्गनिरसनादीश्वरप्रसादेन झटिति सम्यग्ज्ञानमुदेति इति निश्चित्य नित्यकर्म करोषि चेत् त्वामनुसृत्य सर्वे ऽपि प्रवर्तन्त इत्याह-
 </details>
 </details>
 
@@ -374,6 +407,19 @@ follows:loka-samgrahah kimartham kartavyam iti ucyate.-Tr.\]
 सङ्ग्रहः। पूर्ववदर्थः। अज्ञानां सम्यग्ज्ञानायोग्यानाम्। उपसंहरति **अत**
 इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Only with the performance of duties also, Janaka and others, it is well-known, attained to the wished-for end; besides, properly looking at the least to the guidance of the world, it is fit that thou dost thy duty.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+"सहैव कर्मणा सिद्धिमास्थिता जनकादयः .  
+ज्ञाननिष्ठा अपि ततः कार्यं वर्णाश्रमोचितम् .." इति च .  
+"अज्ञानां ज्ञानदं कर्म ज्ञानिनां लोकसङ्ग्रहात् .  
+अद्धैव तुष्टिदं मह्यं सा मुक्तानन्दपूर्तिदा .. २० .. २१ ..
+</details>
 </details>
 
 </div>
@@ -389,6 +435,17 @@ follows:loka-samgrahah kimartham kartavyam iti ucyate.-Tr.\]
 <details><summary>शङ्करनारायणः</summary>
 
 3.20 Karman=aiva etc. Therefore, janaka and others are examples for the fact that emancipation is even for those who perform action.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कर्मणैव हि संसिद्धिमास्थिता जनकादयः ।
+
+इह लोके जनकादयः राजर्षयः  
+श्रुतिस्मृतीतिहासपुराणादिप्रसिद्धाः कर्मणैव  
+स्ववर्णाश्रमनियतेन क्रियाविशेषेण प्रजापालनादिना संसिद्धिं  
+निरुत्तरपुरुषार्थप्राप्तिलक्षणं फलम् आस्थिताः स्वीकृतवन्तः ।  
+तथाच मोक्षधर्मेषु
 </details>
 </details>
 
@@ -467,6 +524,16 @@ Even for the sake of enlightening the world, it is thy duty to act;
 3.20 कर्मणा by action; एव only; हि verily; संसिद्धिम् perfection;
 आस्थिताः attained; जनकादयः Janaka and others; लोकसंग्रहम् protection of the masses; एवापि only; संपश्यन् having in view; कर्तुम् to perform;
 अर्हसि thou shouldst.Commentary Samsiddhi is Moksha (perfection or liberation). Janaka; (Asvapati) and others had perfect knowledge of the Self; and yet they performed actions in order to set an example to the masses. They worked for the guidance of men.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+By action alone Janaka and others realized perfection. Even considering the incentive to people you should perform action.
+</details>
+
+<details><summary>Telang</summary>
+
+By action alone, did Ganaka and the rest work for perfection. And having regard also to the keeping of people (to their duties) you should perform action.
 </details>
 </details>
 

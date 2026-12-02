@@ -81,6 +81,11 @@ title = "29 प्रकृतेर्गुणसम्मूढाः"
 
 3.29 Those who 'do not know the whole truth' are those persons who are trying for the vision of the self but are deluded about the nature of the self, not knowing, on account of their involvement in Prakrti, that actions proceed from the Gunas of Prakrti. They are therefore attached to the actions of the Gunas - i.e., only to actions forming part of Karma Yoga. They are alified only for Karma Yoga. One who knows the complete truth should not, by himself remaining a practitioner of Jnana Yoga, unsettle those persons who are ignorant and who do not know the complete truth. Those, the ignorant, who tend to follow the behaviour of a great man, when they see him transcend Karma Yoga, will have their minds shaken from Karma Yoga. Thus, the great man, should himself remain established in Karma Yoga, while having the full knowledge of the true nature of the self and contemplating on the self as not being the agent. Thus he should demonstrate that Karma Yoga by itself is an autonomous means for the vision of the self. He should create in those who do not know the complete truth the love of Karma Yoga. The superiority of this Karma Yoga over Jnana Yoga even for those who are alified for Jnana Yoga has already been stated. Therefore one who is a respected person of note should follow this Karma Yoga alone for the good of the world. The method of performing actions after attributing agency to the Gunas by discerning the nature of the self as different from Prakrti, has been taught. The agency of the self is not produced by the inherent nature of the self, but by its contact with the Gunas. Hence by discriminating between what is obtained by contact and not obtained when there is no contact, it has to be understood that this agency is due to the Gunas or Prakrti. Now it is said that the agency of works, first attributed to Gunas, ultimately go to the Supreme Person who is the Self of all. It is done by discerning that the nature of the individual self is one of subservience to the Supreme Person, as they constitute His body:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Deluded by matter's guṇas,footnote{See note 1, p. 67.} they find employment in the workings of the guṇas.footnote{See note 1, p. 67.} The all-informed wise man shall not disturb the ill-informed ignorant.’
+</details>
 </details>
 
 </div>
@@ -185,6 +190,7 @@ after Liberation who is not enlightened, who is alified for actions
 श्लोकद्वयार्थः।
 </details>
 
+
 <details><summary>रामरायः - २९</summary>
 
 प्रकृतेरिति। गुणैः सत्त्वादिभिः। ‘तत्र सत्त्वं निर्मलत्वात्प्रकाशकमनामयम्। सुखसङ्गेन बध्नाति ज्ञानसङ्गेन चानघ॥ रजो रागात्मकं विद्धि तृष्णासङ्गसमुद्भवम्। तन्निबध्नाति कौन्तेय कर्मसङ्गेन देहिनम्॥ तमस्त्वज्ञानजं विद्धि मोहनं सर्वदेहिनाम्। प्रमादालस्यनिद्राभिस्तन्निबध्नाति भारत॥’ इति वक्ष्यमाणविधया गुणानां मोहकत्वं बोध्यम्। 
@@ -192,6 +198,23 @@ after Liberation who is not enlightened, who is alified for actions
 गुणानां सत्त्वादीनां कर्मसु यज्ञादिषु सज्जन्ते। सङ्गप्रकारं दर्शयति— वयमिति। फलार्थं वयं कर्माणि कुर्मः इति सज्जन्त इत्यर्थः। फलाभिसन्धिपूर्वककर्तृत्वाभिमान एव सङ्ग इति भावः। 
 
 कृत्स्नं सर्वं ब्रह्मेति यावत् , ‘सर्वं खल्विदं ब्रह्मे’ति श्रुतेः। यद्वा कृत्स्नमशेषं, ब्रह्मेति यावत् , ‘निषेधशेषो जयतादशेषः’ इति भागवतात्। तदभिन्नत्वादात्मन आह— आत्मविदिति॥२९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Those deluded by the energies of Nature are attached to the functions of the energies. He who knows the All should not unsettle the unwise who know not the All.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+प्रकृतेरिति । कर्मिणां विद्वद्वैलक्षण्यं दर्शयति—प्रकृतेर्गुणसंमूढा इति । प्रकृतेरुक्तलक्षणाया गुणेषु कार्येषु देहेन्द्रियादिष्वहंबुद्ध्य‍आ संमूढास्तदात्मतामापन्नाः पामराः स्वयं गुणकर्मसु गुणैः श्रवणादिभिर्वागादिभिः क्रियमाणेषु कर्मसु श्रवणदर्शनवचनादानभोजनादिष्वहमेव श्रोता द्रष्टा वक्ता दाता कर्ता भोक्तेति सज्जन्तेऽभिनिवेशं कुर्वन्ति । एतान् कर्मिणोऽकृत्स्नविदोऽब्रह्मविदोऽज्ञान् कृत्स्नवित्पूर्वोक्तलक्षणो ब्रह्मविन्न विचालयेत् । कामनया कर्म न कर्तव्यमिति वा, कर्मफलमसदिति वा, कर्त्रादिमिथ्येति वा, त्वं ब्रह्मैव तव न किंचित्कर्तव्यमस्तीति वा न विक्षेपयेत् किंतु कर्मस्तुत्या कर्मस्वेव प्रवर्तयेदित्यर्थः ।  
+एवं ज्ञानिनामप्याधिकारिकाणां लोकसंग्रहार्थमवश्यं कर्म कर्तव्यमिति लोकसंग्रहकारिणेत्येवं वर्तितव्यमिति चोपदिग्रेय्श्याधुना लोकसंग्रहदृष्ट्यापि स्वधर्मं कुर्वेत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+प्रकृतेरिति । ये ऽनात्मविदो गुणसाम्यावस्थायाः प्रकृतेरुद्रिक्तैः सत्त्वादिभिस्त्रिभिर्गुणैः संमूढाः सम्यक् गाढमावृताः सन्तो गुणकर्मसु इन्द्रियेन्द्रियार्थेष्वहम्त्वात्मीयत्वाभिमानदोषतः सज्जन्ते संसक्ता भवन्ति । कर्मफलाभिलाषावृतदृष्टीनां कर्मतत्फलातिरिक्तज्ञानाभावात् सत्कुलप्रसूतैरस्माभिः कर्मैव कर्तव्यम्, तत्फलमवश्यं भोक्तव्यमिति येषां ब्रह्मात्मभावो दुर्लभः यस्मिन्ननुवृत्ते त्रिविधपरिच्छेदशून्यविभवे प्रत्यगभिन्ने ब्रह्मणि तदङ्गदृष्टिहेतुमायया क्रियत इति कृत्स्नमविद्याद्वयतत्कार्यजातं व्यावृत्तमभिधीयते ; अनुवृत्तरज्ज्वादिसत्ताऽतिरेकेण तद्व्यावृत्तसर्पाभाववदनुवृत्तब्रह्मातिरेकेण व्यावृत्तकृत्स्नाभावात् । कृत्स्नं प्रत्यगभिन्नं ब्रह्म तद्विपरीतमकृत्स्नं तद्विदन्तीत्यकृत्स्नविदः तानकृत्स्नविदः परिच्छिन्नदृष्टीनत एव मन्दप्रज्ञान् तद्विपरीतब्रह्मात्मभावारूढः कृत्स्नवित् सर्वज्ञो विद्वान् न विचालयेत्, तद्बुद्धिभेदं न कुर्यादित्यर्थः ।  
+अकृत्स्नविद्बुद्धिचालनाभावाय कृत्स्नविदा ऽपि स्वचित्तद्वयव्यावृत्तिः यावत्तावच्छ्रौतस्मार्तानुगृहीतस्वाश्रमोचितं नित्यादि कर्म कर्तव्यम् । न त्वं कृत्स्नवित् सर्वत्रात्मत्वात्मीयत्वाभिमानदर्शनात् ऽबहुविदचित्तो भवतिऽ इति श्रुत्यनुरोधेन कृत्स्नवित्पदारोहाय त्वया मदुक्तप्रकारेण स्वाश्रमोचितं कर्मैव कर्तव्यमिति निर्दिशति-
 </details>
 </details>
 
@@ -230,6 +253,11 @@ after Liberation who is not enlightened, who is alified for actions
 भावः। तदात्मकानामिन्द्रियादीनामुपलक्षणे सति वृथा प्रयासः।
 अनयैवानुपपत्त्याऽनेकार्थग्रहणोपपत्तेः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those deluded by the qualities of Prakriti and mistaken with regard to them become strongly attached to the qualities and their own activities; he who has perfect understanding should not unsettle those dull beings of little understanding.
+</details>
 </details>
 
 </div>
@@ -245,6 +273,37 @@ after Liberation who is not enlightened, who is alified for actions
 <details><summary>शङ्करनारायणः</summary>
 
 3.29 Prakrteh etc. The deluded persons, under the influence of the Strands, Sattva etc., are attached to the actions performed by the Sattva etc., which are the Strands belonging to the Prakrti. In the same context (III, 26) it has been said : 'Therefore being a master of Yoga, let \[the wise\] fulfil actions'. How to do that ; \[The Lord\] clarifies :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इति । तत्त्वमपि एतयोर्गुणकर्मविभागयोरेतद्व्याख्यानेनैव  
+व्याख्यातम् ॥ २८ ॥  
+एवं प्रबुद्धाप्रबुद्धयोस्तुल्येषु कर्मसु क्रियमाणेषु  
+मोक्षसंसारबन्धलक्षणं फलभेदमुपपाद्य, इदानीं  
+प्रबुद्धस्य  
+यथाप्रतिपादितज्ञानकर्मसमुच्चयानुष्ठानपरिनिश्चितबुद्धेर्लोकवि.  
+सयमात्मविषयं च व्यवहारं नियमयितुमाह
+
+प्रकृतेर्गुणसम्मूढाः सज्जन्ते गुणकर्मसु ।  
+तानकृत्स्नविदो मन्दान् कृत्स्नविन्न विचालयेत् ॥ २९ ॥
+
+प्रकृतेः उक्तलक्षणायाः सम्बन्धिभिर्गुणैः  
+सत्त्वादिभिरनादिसम्बन्धपरिचितत्वात् वासनारूपतया  
+शरीराद्यारम्भकतया च व्यतिरिक्तत्वेन अवस्थितैः  
+सम्मूढास्तादृशगुणमया एव शरीरादावात्मप्रत्ययलक्षणं  
+संमोहमापन्नाः संसारिणो गुणमयेषु एव कर्मसु  
+स्वर्गिमर्त्यभावतिर्यक्त्वादिफलहेतुषुसज्जन्तेविवेकजज्ञानाभावात्  
+तान्येव परत्वेन मन्यमानास्तेषु निमज्जन्ति । अतः तान्कृत्स्नविदः
+
+प्. ८१) गुणपरिस्पन्दपरिमितीकृतज्ञानत्वात् सर्वं हेयोपादेयरूपं  
+ज्ञेयजातमजानानान्, अत एव मन्दान् अल्पधियः कृत्स्नवित्  
+समस्तज्ञेयतत्त्ववेदी न विचालयेत् यत्रैव गुणात्मके कर्मणि फले च  
+आसक्ताः, ततो न प्रच्यावयेत् तेषां बुद्धिद्वैधपरिहाराय सर्वं  
+विहितं कर्म अनुतिष्ठेदिति ॥ २९ ॥  
+लोकसंग्रहापेक्षया अनुष्ठीयमानमपि कर्म योगिनो यथा  
+कैवल्याय पर्यवस्यति, तथा तस्य प्रगुक्तमपि ज्ञाननिष्ठत्वेन  
+कर्मानुष्ठानमर्जुनमुखेन निश्चिन्वन्नाह
 </details>
 </details>
 
@@ -323,6 +382,16 @@ those; अकृत्स्नविदः of imperfect knowledge; मन्द
 dullwitted); कृत्स्नवित् man of perfect knowledge; न not; विचालयेत्
 should unsettle.Commentary The ignorant people do action with the expectation of fruits. The wise people who have the knowledge of the Self should not distract the faith or conviction or belief of such ignorant persons. If they unsettle their minds they will give up actions and become victims of inertia. They will lead an idle life. They should be encouraged by the wise to do actions of the Sakama type (actions for the sake of their fruits) in the beginning. The wise ones should turn the minds of the ignorant by giving them gradual instructions on Karma Yoga (Yoga of selfless; desireless action) and its benefits; viz.;
 purification of the heart that leads to the attainment of Selfrealisation.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Being deluded by the constituents of Prakriti (Nature), people get attached to the senses and their functions. He who knows everything should not unsettle these people who are dull-witted and imperfect in knowledge.
+</details>
+
+<details><summary>Telang</summary>
+
+But those who are deluded by the qualities of nature form attachments to the actions of the qualities. A man of perfect knowledge should not shake these men of imperfect knowledge (in their convictions).
 </details>
 </details>
 

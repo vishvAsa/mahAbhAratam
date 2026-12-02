@@ -42,6 +42,11 @@ title = "26 तत्रापश्यत्स्थितान्पार�
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Pārthafootnote{Arjuna, see note 1, p. 15.} saw there his sires and grandsires, preceptors, maternal uncles and brothers, sons and grand-sons; and comrades as well.
+</details>
 </details>
 
 </div>
@@ -119,9 +124,20 @@ starts from 2.10.
 सगद्गदकण्ठताश्रुपातादि विषादकार्यमुक्तिकाले द्योतयति।
 </details>
 
+
 <details><summary>रामरायः - २६</summary>
 
 तत्रेति। अथ पार्थः तत्र युद्धभुवि उभयोः सेनयोरपि स्थितान् - पितॄन् , पितामहान् , आचार्यान् , मातुलान् , भ्रातॄन् , पुत्रान् पौत्रान् , सखीन् , तथा तद्वत् श्वशुरान् , सुहृदश्चापि अपश्यत्॥२६ १/२ ॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Then the son of Prithâ saw arrayed there in both the armies fathers and grandfathers, teachers, maternal uncles, brothers, sons, grandsons and comrades, fathers-in-law and friends.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तत्रेति । अथ भगवदुक्तेरनन्तरं पार्थः पृथा कुन्ती तदपत्यं पार्थोर्जुनो यत्र रथः स्थापितस्तत्र स्थित्वा । सेनयोरुभयोरपि स्थितान् पितॄन् पितृव्यान् सखीन् सवयस्काः सखायस्तान् श्वशुरान् सुहृदो मित्राणि चैवं सर्वानपि स्वीयानेवापश्यत् नतु तदतिरिक्तानित्यर्थः । एवं तान्दृष्टवतोऽर्जुनस्य तद्दर्शनकार्यमाह—तानिति । स दर्शनकर्मणि प्रवृत्तः कौन्तेयः कुन्त्या अपत्यं कौन्तेयोऽर्जुनः बन्धून्बन्धुत्वधर्मविशिष्टानेव तानवस्थितान् युद्धसन्नद्धान्सर्वान्समीक्ष्य । ग्रीवामुन्नम्य सम्यग्दृष्ट्वेति द्वयोरर्थः ।
 </details>
 </details>
 
@@ -141,6 +157,11 @@ starts from 2.11.
 ॥1.26॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+There standing up in both the armies, Partha saw fathers (uncles) and grandfathers, teachers and mother's brothers, brothers (cousins), sons and grandsons, comrades, fathers-in-law, and benefactors; seeing all these kinsmen standing arrayed that Kunti's son was deeply moved to pity and in sadness spoke this (as follows).
+</details>
 </details>
 
 </div>
@@ -156,6 +177,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+आचार्यान्मातुलान्भ्रातृन्पुत्रान्पौत्रान्सखींस्तथा ।  
+श्वशुरान्सुहृदश्चैव सेनयोरुभयोरपि ॥ २७ ॥
 </details>
 </details>
 
@@ -234,6 +261,16 @@ fathers; अथ also; पितामहान्
   
 grandfathers; आचार्यान् teachers; मातुलान् maternal uncles; भ्रातॄन्
 brothers; पुत्रान् sons; पौत्रान् grandsons; सखीन् friends; तथा too.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There, situated in both the armies, Pārtha (Arjuna) saw fathers, as also grandsires, preceptors, maternal uncles, brothers, sons, grandsons, associates, fathers-in-law, and well-wishers.
+</details>
+
+<details><summary>Telang</summary>
+
+There the son of Prithâ saw in both armies, fathers and grandfathers, preceptors, maternal uncles, brothers, sons, grandsons, companions, fathers-in-law, as well as friends.
 </details>
 </details>
 

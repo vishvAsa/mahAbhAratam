@@ -40,6 +40,11 @@ title = "02 एवम् परम्पराप्राप्तमिमम�
 
 4.1 - 4.2 The Lord said This Karma Yoga declared to you should not be considered as having been taught now merely, for creating encouragement in you for war. I Myself had taught this Yoga to Vivasvan at the commencement of Manu's age as a means for all beings to attain release, which is man's supreme end. Vivasvan taught it to Manu, and Manu to Iksvaku. The royal sages of old knew this Yoga transmitted by tradition. Because of long lapse of time and because of the dullness of the intellect of those who heard it, it has been almost lost.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'So handed down successively, the Royal Sages (Rājarshis) came to know it; but by (long lapse of) time, O Parantapafootnote{Meaning 'Harasser of foes' = (Arjuna).}!, the Yoga declined.'
+</details>
 </details>
 
 </div>
@@ -124,9 +129,27 @@ associated with goals that do not lead to Liberation,
 जितेन्द्रियत्वादत्राधिकारिति सूचयति।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 एवमिति। परम्परा गुरुशिष्यसम्प्रदायः। नष्ट इति। सम्प्रदायविच्छेदाददर्शनं गत इत्यर्थः। तेजोभिः प्रतापैः॥२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+This, handed down thus in succession, the King-sages learnt. This Yoga, by long lapse of time, has been lost here, O harasser of foes.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एवमिति । ब्रह्मनिष्ठया परं शत्रुं कामक्रोधादिलक्षणं तापयति विनाशयतीति परंतपेति संबुद्धिः । एवमुक्तरीत्या विवस्वदादिविशिष्टजनपरम्पराप्राप्तं ज्ञानयोगमिममर्वाचीना राजर्षयो जनकादयो विदुउरेवमेव विदुरितिवा । राजानश्च ते ऋषयश्च राजर्षयः । इदं ब्राह्मणादीनामुपलक्षणम् । राजानश्च ऋषयश्च विदुरिति वा । ननु राजभिरृषिभिर्महापुरुषैः परिगृहीतत्वे सर्वत्र प्रसिद्धत्वात्किं त्वयोपदिश्यत इत्यत आह— स इति । पूर्वं विवस्वदादिषु मया प्रवर्तितो यो योगः स इदानीं महता कालेन कालदेशविपर्यासेन प्रवर्त्यप्रवर्तकजनाभावादिहास्मिꣳल्लोके नष्टः । संप्रदायविच्छित्तिं प्राप्त इत्यर्थः ।  
+विनष्टसंप्रदायः स योगः किमर्थं पुनरिदानीं त्वया प्रवर्तित इत्याकाङ्क्षायां कूटस्थासङ्गचिद्रूप एवात्मन्यविक्रियेऽविषयेऽनात्मतद्धर्मकर्माण्यध्यस्य कर्ताहं भोक्ताहं सुखी दुःखीति मोमुह्यमानं दोधूयमानं लोकमिममालोक्य कृपया तं संसारसागरादुद्दिधीर्षया मया त्वां निमित्तीकृत्य प्रवर्तित इत्याशयेनाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एवमिति । हे परंतप ! एवं क्षत्रियपरंपराप्राप्तमिमं निष्कामकर्मयोगोपायप्राप्यं ज्ञानयोगमैश्वर्यवन्तो राजानश्च ते सूक्ष्मार्थदर्शनक्षमा ऋषयश्चेति राजर्षयो विदुः, इदानींतना न विदुरित्यत्र हेतुमाह - नष्ट इति । इहास्मिन् लोके स योगो महता दीर्घकालेनाजितेन्द्रियानुपलभ्य नष्टः ; संप्रदायविच्छेदादित्यर्थः ।  
+पूर्वोक्तस्य योगस्याजितेन्द्रियपुरुषकामादिवृत्तिकबलितत्वेन नष्टत्वान्मदर्थमिदानीं नवीनो योगो भगवतोपदिश्यत इति तत्राह—
 </details>
 </details>
 
@@ -162,6 +185,11 @@ associated with goals that do not lead to Liberation,
 इत्येवोक्तमिह **त्वयं धर्म** इति। लोकेऽस्मिन्द्विविधा 3।3
 इत्यत्रोक्तस्यकर्मणैव इत्युदाहरणमुक्तमिति तत्रापि न दोषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thus handed on down the line, this the kings and sages (the royal sages, Nimi and others, or the forefathers of Ikshvaku, &c.,) knew; long ages rolling away, it was lost to the world, O Parantapa.
+</details>
 </details>
 
 </div>
@@ -171,12 +199,18 @@ associated with goals that do not lead to Liberation,
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥4.1 4.3॥ एवमित्यादि उत्तमम् इत्यन्तम्। एतच्च गुरुपरम्पराप्राप्तमपि +++(S परम्परायातमपि K परम्परया प्राप्तमपि)+++ अद्यत्वे नष्टमित्यनेन +++(S N अद्यत्वे तन्नष्ट)+++ भगवान् अस्य ज्ञानस्य दुर्लभतां गौरवं च प्रदर्शयति। भक्तोऽसि मे सखा चेति। त्वं भक्तः मत्परमः सखा च। चशब्देन अन्वाचय उच्यते। तेन यथा भिक्षाटने भिक्षायां प्राधान्यं गवानयने त्वप्राधान्यम् एवं भक्तिरत्र गुरुं प्रति प्रधानं न सखित्वमपीति तात्पर्यार्थं।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 4.2 See Comment under 4.3
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवं परम्पराख्यातमिमं राजर्षयो विदुः ।  
+स कालेनैव महता योगो नष्टः परन्तपः ॥ २ ॥
 </details>
 </details>
 
@@ -265,6 +299,16 @@ This Yoga, by long lapse of time, has been lost here, O Parantapa
 4.2 एवम् thus; परम्पराप्राप्तम् handed down in regular succession; इमम्
 this; राजर्षयः the royal sages; विदुः knew; सः this; कालेन by lapse of time; इह here; महता by long; योगः Yoga; नष्टः destroyed; परन्तप O Parantapa.Commentary The royal sages Men who were kings and at the same time sages also; learnt this Yoga.Arjuna could burn or harass his foes;
 like the sun; by the heat of his valour and power. Hence the name Parantapa.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This (Yoga), thus traditionally handed down, the royal sages knew. Through the great lapse of time this Yoga is lost in this world, O scorcher of foes.
+</details>
+
+<details><summary>Telang</summary>
+
+Coming thus by steps, it became known to royal sages. But, O terror of (your) foes! that devotion was lost to the world by long (lapse of) time.
 </details>
 </details>
 

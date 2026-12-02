@@ -41,6 +41,11 @@ title = "28 युञ्जन्नेवं सदाऽऽत्मानम�
 6.28 Thus, in the above - said manner, devoting himself to the Yoga of the self and by that means expelling all old impurities, the Yogin attains 'perfect', i.e., boundless felicity at all times easily, without stress and strain. The felicity is born of the contact with the Brahman
 (Atman), meaning the joy of experience of the Brahman. Now Sri Krsna says that the mature stage of Yoga consists of four degrees, as stated in the succeeding verses from 29th to 32nd.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Ever thusfootnote{'Thus' or in the manner described in verse 10, ff.} vowed to ātma, the yogī is cleansed of sin, and, with ease, tasteth the endless bliss of contact (or communion) with brahma.'
+</details>
 </details>
 
 </div>
@@ -171,6 +176,7 @@ cessation of sorrows, and attainment of unsurpassable Bliss.\]
 जातं तं प्रत्येवैतद्वचनं सुखेनेति। अन्यथा मनःप्रशमानुपपत्तेः।
 </details>
 
+
 <details><summary>रामरायः - २८</summary>
 
 युञ्जन्निति। योगी एवं सदा आत्मानं युञ्जन् विगतकल्मषःसन् , सुखेन ब्रह्मसंस्पर्शमत्यन्तं सुखमश्नुते। आत्मानं मनः युञ्जन् ब्रह्मणि समादधानः; आत्मानं कूटस्थं युञ्जन् पश्यन्निति वा। योगोऽस्यास्तीति योगी। योगान्तरायसत्त्वे कथं योगसत्त्वमित्यभि- प्रेत्याह— योगान्तरायवर्जित इति। अन्तरायाः विघ्नाः। यद्वा आत्मानं युञ्जन्नित्यनेनैव योगिलाभाद् योगिपदं व्यर्थमित्यभिप्रेत्याह— योगी योगान्तरायवर्जित इति। सदेति ।विघ्नाभावात् सर्वदा विगतपाप इति। पुण्यस्यापि पापत्वाद् विगतपुण्यपाप इत्यर्थः। 
@@ -180,6 +186,23 @@ cessation of sorrows, and attainment of unsurpassable Bliss.\]
 पूर्वश्लोके सुखं योगिनमुपैतीत्युक्तम्। इदानीं तु योगी सुखमुपैतीति। अतः पूर्वश्लोकार्थस्यैव भङ्ग्यन्तरेण कथनमिदम् , न त्वन्यार्थस्य। यद्वा पूर्वश्लोके जीवन्मुक्तिदशानुभाव्यसुखलाभ उक्तः, इह तु विदेहमुक्तिदशानुभाव्यसुखलाभ इति विवेकः। अथवा पूर्वश्लोके योगदशानुभाव्य आत्मानन्द उक्तः, इह तु ब्रह्मानन्द इति। न च कथं ध्यानयोगान्मोक्षसुखलाभ इति वाच्यम् ; ध्यानयोगाज्ज्ञानलाभद्वारा मोक्षसुखलाभात् , ज्ञानलाभस्य चोत्तरश्लोके वक्ष्यमाणत्वात्। श्लोकद्वयमपीदं जीवन्मुक्तिसुखपरमेवेति पक्षे तु नैतच्चोद्यस्यावकाशः, संसारोपरमरूपजीवन्मुक्तिसुखस्य ज्ञानिन इव योगिनोऽपि योगदशायामनुभाव्यत्वात्॥२८॥
 
 [[३४१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thus always keeping the self steadfast, the Yogin, freed from sins, attains with ease to the infinite bliss of contact with the (Supreme) Brahman.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+युञ्जन्निति । दृश्यं सर्वं मिथ्यैवेति दृश्यमिथ्यात्वं दृढं निश्चित्य सर्वत्र कामसंकल्पपरित्यागपूर्वकं सर्वेन्द्रियाणि निगृह्य बहिरङ्गान्तरङ्गसाधनसंपन्नो भूत्वा योगी समाधिनिष्ठायां प्रवृत्तो यतिरेवं यथाशास्त्रं यथालक्षणं सदा नित्यमात्मानं चिदानन्दैकरसं परिपूर्णमद्वितीयं परं ब्रह्म युञ्जन्ननुसंदधानः सर्वमिदमहं च ब्रह्मैवेत्यखण्डवृत्त्या सर्वं ब्रह्मैव पश्यन् विगतकल्मषः विशिष्य गतं विगतं निःशेषविनष्टं कल्मषं वासनाकृतभेददर्शनलक्षणं यस्य स विगतकल्मषः सन् सुखेनैवाप्रयत्नेन सिद्धं साधननिरपेक्षमकृत्रिमं ब्रह्मसंस्पर्शं ब्रह्मणा ब्रह्मात्मना संस्पृश्यतेऽवगम्यत इति ब्रह्मसंस्पर्शं ब्रह्माभिन्नं चिदेकरसमित्यर्थः । यद्वा संस्पृशते गृह्यतेऽनेनेति संस्पर्शः स्वरूपं ब्रह्मैव संस्पर्शो यस्य-तद्ब्रह्मसंस्पर्शं ब्रह्मात्मकमेत एवात्यन्तमन्तं परिमाणमतीत्य तिष्ठतीत्यत्यन्तमपारमक्षयं नित्यं शाश्वतं ब्राह्मं सुखमश्नुते । जीवन्नेव मुक्तः सन्मुक्तिसुखमनुभुङ्क्ते इत्यर्थः ।  
+योगस्य फलमप्रतिबद्धमात्मैकत्वदर्शनमात्मानन्दानुभूतिश्च । तत्र क्रममविवक्षित्वा द्वयोरध्यैकैवात्मानन्दानुभूतिर्दर्शिता । अधुना द्वितीयमात्मैकत्वदर्शनं सर्वसंसारदुःखनिर्मूलनकारणं प्रतिपाद्यते--
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+युञ्जन्निति । विगतः कल्मषो यस्मात् विगतकल्मषो योगी प्रक्षीणाशेषपापपुण्यकल्मषत्वात् ऽतस्य सुकृतदुष्कृते धूनुतेऽ इति श्रुतेः । एवमुक्तप्रकारेणासंप्रज्ञातसमाधियोगे मनो युञ्जन् योजयन्सन् सुखेनैवानायासेन प्रत्यगभिन्नब्रह्मणः संस्पर्शः स्वाविद्याद्वयतत्कार्यनिवर्तकब्रह्मात्मसाक्षात्कारः, तं ब्रह्मसंस्पर्शं वैषयिकसुखस्य क्षणिकत्वात् अन्तं ब्रह्मसुखस्य तदतीतत्वेन वर्तमानत्वादत्यन्तं सर्वोत्कृष्टानन्तसुखमश्नुते ; अपरिमितनन्दसमुद्रो भवतीत्यर्थः ।  
+सातिशयाविद्याद्वयदुःखनिवृत्तिद्वारा निरतिशयानन्दाविर्भावलक्षणो मोक्षः सिध्यतीत्याह-
 </details>
 </details>
 
@@ -197,6 +220,11 @@ cessation of sorrows, and attainment of unsurpassable Bliss.\]
 
 ॥6.28॥ प्रशान्तमनसं इत्युक्तमेव पुनः कस्मादुच्यत इत्यत आह **पूर्वेति**।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Yogi who becomes free from evil (by) thus contemplating Atman, always attains with ease the final state of blessedness of being in contact with Brahman.
+</details>
 </details>
 
 </div>
@@ -212,6 +240,42 @@ cessation of sorrows, and attainment of unsurpassable Bliss.\]
 <details><summary>शङ्करनारायणः</summary>
 
 6.26-28 Yatah etc. upto adhigacchati. From whatever objects the mind returns, immediately after its return, let him ieten it on the Self. Otherwise, being not firmly established \[in the Self\], the mind would again take hold of nothing but the sense-objects. But the Bliss, assuming the roll of an agent (or subject, kartv-bhuta) comes to the object (karmabhuta), viz., the man-of-Yoga, whose mind remains ite in the Self. By this way alone the men-of-Yoga attain the Brahman easily and not by \[any\] difficult Yoga etc. This is the idea \[here\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इति । पूर्वं किं कृत्वा उपरमेत् । मनसैव परेण  
+मोक्षविषयेणैव चेतसा प्राक् स्थावरसंज्ञया उक्तेन  
+संकल्पप्रभवान् विषयग्रहणव्यग्रजङ्गममनःसमुत्थान् सर्वान्  
+दृष्टानुश्रविकभेदेन समस्तान् तथा  
+प्रत्येकमशेषानविद्यमानसंस्कारमात्रान् कामान् भोगान् त्यक्त्वा  
+परिहृत्य तथा तेनैव मनसा, नतु विषयविषयेण इन्द्रियग्रामं  
+करणवर्गं समन्ततः सर्वेभ्यो विहितेभ्योऽपि शब्दादिभ्यो विनियम्य  
+रागादिदोषपरिहारात्मना विशेषेण विगृह्य, इत्यनेन  
+प्रस्तुतसमुच्चयानुष्ठानसाध्यकर्मयोगविषयं कामत्यागस्य  
+इन्द्रियनियमस्य च पूर्वोक्तं क्रममेव स्मारयति । एवमनेन क्रमेण  
+आत्मसंस्थं मुख्ये आत्मनि ब्रह्मापरनाम्नि सम्यक् स्थितं  
+लब्धविश्रान्ति मनः अन्तःकरणं कृत्वा सम्पाद्य तद्वतिरिक्तं  
+व्स्त्वन्तरं न किञ्चिद ध्यायेत् । तदानीं हि सर्वं ब्रह्मरूपतयैव  
+प्रकाशते । एवं विधेन अभ्यासक्रमेण यतो यतो यस्मात् यस्मात्  
+कुतश्चिद्बन्धनभूतात् आभ्यन्तराद् बाह्याच्च मनः चेतो निश्चरति  
+निर्गच्छति, ततस्ततः तस्मात् तस्मात् नियम्य प्रतिषिध्य आत्मनि  
+परमकारण एव वशं नयेत् तत्रैव निबध्नीयात् । यतः स्वभावत एतत्  
+चञ्चलं चपलं तथा प्रार्थितेऽपि विषये न चिरमवतिष्ठते इति अस्थिरम्  
+यस्मात् तस्मिन्नात्मवशं नीते सति एनं योगिनं प्रशान्तमनसं  
+विषयसुखौन्मुख्यक्षोभविरतिनिर्वृतचेतसं सन्तं स्वयमेव उत्तमं  
+नित्यनिरवद्यस्वभावत्वादुत्कृष्टं सुखं सहज आनन्दः उपैति
+
+प्. १४९) उपगच्छति । कीदृशं योगिनम् । शान्तरजसं शान्तं विलीनं  
+रजो विषयप्रवृत्तिहेतुर्गुणो यस्य, अत एव ब्रह्मभूतं  
+परमात्मसमापन्नं यस्मात् अकल्मषम्  
+अविद्यमानाज्ञानलक्षणकिल्विषकलङ्कम् । एवमनेन यथोक्तेन  
+क्रमेण पूर्वमेव प्रबन्धप्रतिपादितेन नियतमानसः  
+सम्प्रयतान्तःकरणो योगी सदा सर्वासु अवस्थासु पश्यन् शृण्वन् (५ । ८)  
+इत्यादिना प्रतिपादितासु आत्मानं युञ्जन् समादधानः सुखेन  
+आसनप्राणायामप्रत्याहारध्यानधारणादिक्लेशाभावादनायासे  
+न ब्रह्मणा परमात्मना संयोगं अभेदम् अत्यन्तं नित्यमेव  
+अधिगच्छति प्राप्नोति ॥ २५-२९ ॥
 </details>
 </details>
 
@@ -295,6 +359,16 @@ freed from sins, easily enjoys the Infinite Bliss of contact with Brahman (the E
 caused by contact with Brahman; अत्यन्तम् infinite; सुखम् bliss; अश्नुते
 enjoys.Commentary By Yogic practices such as the withdrawal of the senses; concentration and meditation he loses contact with the objects of the senses and comes into contact with Brahman or the immortal Self within and thus enjoys the Infinite Bliss of Brahman.Sensual pleasures are transitory or fleeting but the bliss of Brahman is uninterrupted;
 undecaying and everlasting. That is the reason why one should attempt to realise the Self within.The Yogi removes the obstacles that stand in the way of obtaining union with the Lord and thus always keeps the mind steady in the Self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Yogi entirely free from taint, constantly controlling the mind thus, attains easily the infinite bliss of union with Brahman.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus constantly devoting his self to abstraction, a devotee, freed from sin, easily obtains that supreme happiness--contact with the Brahman.
 </details>
 </details>
 

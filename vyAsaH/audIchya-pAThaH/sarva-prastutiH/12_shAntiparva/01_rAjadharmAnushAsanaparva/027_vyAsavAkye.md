@@ -33,6 +33,11 @@ title_full = "027 युधिष्ठिरको शोकवश शरीर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'In consequence of the fall Abhimanyu of tender years, of the sons of Draupadi, of Dhrishtadyumna, of Virata, of king Drupada, of Vasusena conversant with every duty, of the royal Dhrishtaketu, and of diverse other kings hailing from diverse regions, in battle, grief does not forsake my wretched self that am a slayer of kinsmen. Indeed, I am inordinately covetous of kingdom and am an exterminator of my own race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्यौ हते बाले द्रौपद्यास्तनयेषु च।  
@@ -64,6 +69,11 @@ _युधिष्ठिरने व्यासजीसे कहा—_ म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He upon whose breast and limbs I used to roll in sport, alas, that Ganga's son has been slain by me in battle through lust of sovereignty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्यांके क्रीडमानेन मया वै परिवर्तितम्।  
@@ -85,6 +95,11 @@ _युधिष्ठिरने व्यासजीसे कहा—_ म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When I beheld that lion among men, viz., our grandsire, assailed by Sikhandin and trembling and reeling in consequence of Partha's shafts that resembled thunder-bolts in energy, when I beheld his tall form pierced all over with blazing arrows and himself become weak like an aged lion, my heart was deeply pained.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +152,13 @@ _युधिष्ठिरने व्यासजीसे कहा—_ म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I beheld that afflictor of hostile cars reel like a mountain summit and fall down strengthless on the terrace of his own vehicle with his face turned towards the east, my senses were stupefied.
+
+That scion of Kuru's race who with bow and shaft in hand had contended in fierce battle for many days with Rama himself of Bhrigu's line on the field sanctified by Kuru, that son of Ganga, that hero, who, at Baranasi, for the sake of brides, had, on a single car, challenged to battle the assembled Kshatriyas of the world, he who had burnt by the energy of his weapons that irresistible and foremost of kings, viz., Ugrayudha, alas, that hero has been caused by me to be slain in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स बाणधनुष्पाणिर्योधयामास भार्गवम्।  
@@ -161,6 +183,11 @@ _युधिष्ठिरने व्यासजीसे कहा—_ म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowing full well that Sikhandin the prince of Panchala was his destroyer, that hero still refrained from slaying the prince with his shafts. Alas, such a magnanimous warrior was slain by Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयं मृत्युं रक्षमाणः पाञ्चाल्यं यः शिखण्डिनम्।  
@@ -180,6 +207,11 @@ _युधिष्ठिरने व्यासजीसे कहा—_ म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of sages, at that moment when I beheld the grandsire stretched on the earth and covered with blood, a violent fever afflicted my heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +233,11 @@ _युधिष्ठिरने व्यासजीसे कहा—_ म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who had protected and reared us when we were children, alas, he was caused to be slain by my sinful self that am covetous of kingdom, that am a slayer of reverend seniors, and a perfect fool, for the sake of sovereignty that would last but a few days.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +293,11 @@ _युधिष्ठिरने व्यासजीसे कहा—_ म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Our preceptor, the great archer Drona, adored by all the kings, was approached by me and addressed falsely in respect of his son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +359,13 @@ _युधिष्ठिरने व्यासजीसे कहा—_ म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The memory of that act of mine is burning all my limbs. The preceptor said unto me, 'Tell me truly, O king, whether my son liveth still. Expecting truth from me, the Brahmana asked me of all others. By silently uttering the word elephant, I behaved falsely towards him.
+
+Sinful that I am exceedingly covetous of kingdom, and a slayer of my reverend seniors, I behaved even thus towards my preceptor in battle, throwing off the garb of truth (which I was believed to wear), for I said unto him that Aswatthaman had been killed when, in fact, an elephant of that name had been slain. To what regions shall I go (thereafter), having perpetrated such infamous deeds?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यकञ्चुकमुन्मुच्य मया स गुरुराहवे।  
@@ -343,6 +392,11 @@ _युधिष्ठिरने व्यासजीसे कहा—_ म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I caused also my eldest brother Karna to be slain, that terrible warrior who never retreated from battle. Who is there more sinful than I?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +425,11 @@ _युधिष्ठिरने व्यासजीसे कहा—_ म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through covetousness I caused Abhimanyu of tender years, that hero who resembled a lion born in the hills, to penetrate into the array that was protected by Drona himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +654,11 @@ _व्यासजी बोले—_ महाराज! तुम बहु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am like one guilty of infanticide. Sinful as I am, I have not since then, been able to look Arjuna or the lotus-eyed Krishna in the face. I grieve also few Draupadi who is bereft of her five sons like the Earth bereft of her five mountains. I am a great offender, a great sinner, and a destroyer of the earth! Without rising from this seat that I now occupy, I will weaken my body (by starvation) and meet with death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संयोगा विप्रयोगान्ता जातानां प्राणिनां ध्रुवम् ॥ २९ ॥  
@@ -614,6 +678,17 @@ _व्यासजी बोले—_ महाराज! तुम बहु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know me who am the slayer of my preceptor as one that has sat down here in the observance of the Praya vow. An exterminator of my race, I must do so in order that I may not he reborn in any of other orders of beings! I shall forgo all food and drink, and without moving from this place, O great ascetic, shall dry up my life-breaths that are so dear.
+
+I pray you with humility, grant me permission in this and go whithersoever you please. Let every one grant me permission. I shall cast off this body of mine.'
+
+Vaisampayana continued, "Restraining Pritha's son who, stupefied by sorrow on account of his kinsmen, uttered such words, Vyasa, that best of ascetics, spoke as follows, first telling him, 'This can not be!'
+
+"Vyasa said, 'It behoveth thee not, O monarch, to indulge in such poignant grief. I shall repeat what I have once said. All this is Destiny, O puissant one! Without doubt, all creatures that are born display at first a union (of diverse materials and forces). Dissolution. however, overtakes them at the end. Like bubbles in the water they rise and disappear. All things massed together are sure to crumble away and all things that rise must fall down. Union ends in dissolution and life ends in death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +735,11 @@ _व्यासजी बोले—_ महाराज! तुम बहु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Idleness, though temporarily agreeable, ends in misery, and labour with skill, though temporarily painful, ends in happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नालं सुखाय सुहृदो नालं दुःखाय शत्रवः।  
@@ -679,6 +759,11 @@ _व्यासजी बोले—_ महाराज! तुम बहु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Affluence, Prosperity, Modesty, Contentment, and Fame dwell in labour and skill but not in idleness. Friends are not competent to bestow happiness, nor foes competent to inflict misery. Similarly wisdom does not bring wealth nor does wealth bring happiness. Since, O son of Kunti, thou hast been created by the Maker to engage thyself in Work. Success springs from Work. Thou art not fit, O king, to avoid Work.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

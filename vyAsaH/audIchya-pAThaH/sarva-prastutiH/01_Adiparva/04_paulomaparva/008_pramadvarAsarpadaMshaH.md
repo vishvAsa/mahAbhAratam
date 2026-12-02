@@ -35,6 +35,13 @@ title_full = "008 प्रमद्वराका जन्म, रुरु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Pauloma Parva continued)
+
+"Sauti said, 'O Brahmana, Chyavana, the son of Bhrigu, begot a son in the womb of his wife Sukanya. And that son was the illustrious Pramati of resplendent energy. And Pramati begot in the womb of Ghritachi a son called Ruru. And Ruru begot on his wife Pramadvara a son called Sunaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चापि च्यवनो ब्रह्मन् भार्गवोऽजनयत् सुतम्।  
@@ -72,6 +79,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And I shall relate to you in detail, O Brahmana, the entire history of Ruru of abundant energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (शौनकस्तु महाभाग शुनकस्य सुतो भवान्।)  
@@ -99,6 +111,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O listen to it then in full!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य ब्रह्मन् रुरोः सर्वं चरितं भूरितेजसः।  
@@ -118,6 +135,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Formerly there was a great Rishi called Sthulakesa possessed of ascetic power and learning and kindly disposed towards all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +161,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At that time, O Brahmana sage, Viswavasu, the King of the Gandharvas, it is said, had intimacy with Menaka, the celestial dancing-girl.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु मेनकायां प्रजज्ञिवान्।  
@@ -154,6 +181,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 प्रजज्ञिवानुत्पादितवान् ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गन्धर्वराजो विप्रर्षे इत्यत्र विश्वावस्रुरिति यः श्रुतः तस्माद्गन्धर्वराजः ऽराजा राट् पार्थिवो नृपःऽ इत्यभिधानात् गन्धर्वाणां राजः श्रेष्ठात् मेनकायां गर्भः प्रजज्ञिवानिति सम्बन्धः । यद्वा गन्धर्वराजः प्रजज्ञिवान् जनयामासेति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -163,6 +195,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Apsara, Menaka, O thou of the Bhrigu race, when her time was come, brought forth an infant near the hermitage of Sthulakesa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +220,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And dropping the newborn infant on the banks of the river, O Brahmana, Menaka, the Apsara, being destitute of pity and shame, went away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +249,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Rishi, Sthulakesa, of great ascetic power, discovered the infant lying forsaken in a lonely part of the river-side. And he perceived that it was a female child, bright as the offspring of an Immortal and blazing, as it were, with beauty: And the great Brahmana, Sthulakesa, the first of Munis, seeing that female child, and filled with compassion, took it up and reared it. And the lovely child grew up in his holy habitation, the noble-minded and blessed Rishi Sthulakesa performing in due succession all the ceremonies beginning with that at birth as ordained by the divine law. And because she surpassed all of her sex in goodness, beauty, and every quality, the great Rishi called her by the name of Pramadvara. And the pious Ruru having seen Pramadvara in the hermitage of Sthulakesa became one whose heart was pierced by the god of love.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +319,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Ruru by means of his companions made his father Pramati, the son of Bhrigu, acquainted with his passion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामाश्रमपदे तस्य रुरुर्दृष्ट्वा प्रमद्वराम्।  
@@ -292,6 +344,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Pramati demanded her of the far-famed Sthulakesa for his son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितरं सखिभिः सोऽथ श्रावयामास भार्गवम्।  
@@ -311,6 +368,13 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And her foster-father betrothed the virgin Pramadvara to Ruru, fixing the nuptials for the day when the star Varga-Daivata (Purva-phalguni) would be ascendant.
+
+"Then within a few days of the time fixed for the nuptials, the beautiful virgin while at play with companions of her own sex, her time having come, impelled by fate, trod upon a serpent which she did not perceive as it lay in coil. And the reptile, urged to execute the will of Fate, violently darted its envenomed fangs into the body of the heedless maiden. And stung by that serpent, she instantly dropped senseless on the ground, her colour faded and all the graces of her person went off.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +426,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with dishevelled hair she became a spectacle of woe to her companions and friends.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापश्यत् सम्प्रसुप्तं वै भुजङ्गं तिर्यगायतम्।  
@@ -409,6 +478,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she who was so agreeable to behold became on her death what was too painful to look at.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा दष्टा तेन सर्पेण पपात सहसा भुवि।  
@@ -446,6 +520,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 वह सर्पके विषसे पीड़ित होकर गाढ़ निद्रामें सोयी हुईकी भाँति भूमिपर पड़ी थी। उसके शरीरका मध्यभाग अत्यन्त कृश था। वह उस अचेतनावस्थामें भी अत्यन्त मनोहारिणी जान पड़ती थी॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भूयोऽमनोहरतमा इत्यत्र अमनोहरतमेति पदच्छेदः । ॥ इति अष्टमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,6 +534,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the girl of slender waist lying on the ground like one asleep--being overcome with the poison of the snake-once more became more beautiful than in life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +562,13 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And her foster-father and the other holy ascetics who were there, all saw her lying motionless upon the ground with the splendour of a lotus. And then there came many noted Brahmanas filled with compassion, and they sat around her. And Swastyatreya, Mahajana, Kushika, Sankhamekhala, Uddalaka, Katha, and Sweta of great renown, Bharadwaja, Kaunakutsya, Arshtishena, Gautama, Pramati, and Pramati's son Ruru, and other inhabitants of the forest, came there. And when they saw that maiden lying dead on the ground overcome with the poison of the reptile that had bitten her, they all wept filled with compassion. But Ruru, mortified beyond measure, retired from the scene.'"
+
+So ends the eighth section of the Pauloma Parva of the Adi Parva of the blessed Mahabharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

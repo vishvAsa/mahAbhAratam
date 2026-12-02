@@ -29,6 +29,11 @@ title_full = "103 दुर्योधन और अर्जुनका य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Saying these words, king Duryodhana pierced Arjuna with three shafts of great impetuosity and capable of penetrating into the very vitals. And with four others he pierced the four steeds of his foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वार्जुनं राजा त्रिभिर्मर्मातिगैः शरैः।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! अर्जुनस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he pierced Vasudeva in the centre of the chest with ten shafts, and cutting off, with a broad-headed arrow, the whip in the latter's hands, he felled it on the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवं च दशभिः प्रत्यविध्यत् स्तनान्तरे।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ राजन्! अर्जुनस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Partha, coolly and without losing a moment, shot at him four and ten shafts whetted on stone and equipped with beautiful feathers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +215,13 @@ _संजय कहते हैं—_ राजन्! अर्जुनस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All those shafts, however, were repelled by Duryodhana's armour. Beholding their fruitlessness, Partha once more sped at him nine and five arrows of keen points. But these too were repelled by Duryodhana's armour. Seeing eight and twenty arrows of his become abortive, that slayer of hostile heroes, viz., Krishna said unto Arjuna, these words: 'I see a sight never before witnessed by me, like the movements of the hills. Shafts sped by thee, O Partha, are becoming abortive. O bull of Bharata's race, hath thy Gandiva decayed in power? Have the might of thy grasp and the power of thy arms become less than what they were. Is not this to be thy last meeting with Duryodhana? Tell me, O Partha, for I ask thee. Great hath been my amazement, O Partha, upon seeing all these shafts of thine fall towards Duryodhana's car, without producing the slightest effect. Alas, what misfortune is this that these terrible shafts of thine that are endued with the might of the thunder and that always pierce the bodies of foes, fail in producing any effect.'
+
+"Arjuna said, 'I think, O Krishna, that this armour hath been put on Duryodhana's body by Drona. This armour, tied as it hath been, is impenetrable to my weapons. In this armour, O Krishna, inhereth the might of the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्मयो मे महान् पार्थ तव दृष्ट्वा शरानिमान्।  
@@ -245,6 +267,11 @@ _संजय कहते हैं—_ राजन्! अर्जुनस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Only Drona knoweth it, and from that best of men I also have learnt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणेनैषा मतिः कृष्ण धार्तराष्ट्रे निवेशिता।  
@@ -272,6 +299,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! मेरा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This armour is not capable of being pierced by my weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्नन्तर्हितं कृष्ण त्रैलोक्यमपि वर्मणि।  
@@ -291,6 +323,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! मेरा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Maghavat himself, O Govinda, cannot pierce it with his thunder. Knowing it all, O Krishna, why seekest thou to confound me?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +351,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! मेरा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That which occurred in the three worlds, that which, O Kesava, exists now, and which is in the womb of futurity, are all known to thee. Indeed, O slayer of Madhu, no one else knoweth this better than thou dost.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानंस्त्वमपि वै कृष्ण मां विमोहयसे कथम्।  
@@ -336,6 +378,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! मेरा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This Duryodhana, O Krishna, cased by Drona in this armours, is staying fearlessly in battle, wearing this coat of mail.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष दुर्योधनः कृष्ण द्रोणेन विहितामिमाम्।  
@@ -355,6 +402,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! मेरा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That however, which one wearing such armour should do, is not known to him, O Madhava! He weareth it only like a woman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +433,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! मेरा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold now, O Janardana, the might of my arms and that of my bow too. Though protected by such a coat of mail, I will still vanquish the Kuru prince.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य बाह्वोश्च मे वीर्यं धनुषश्च जनार्दन।  
@@ -400,6 +457,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! मेरा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The chief of the celestials gave this effulgent armour to Angiras. From the latter it was obtained by Vrihaspati. And from Vrihaspati it was got by Purandara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +520,11 @@ _अर्जुन बोले—_ श्रीकृष्ण! मेरा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Lord of the celestials once more gave it to me with the mantras to be uttered in wearing it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -564,6 +631,13 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even if this armour were divine, if it were created by Brahma himself, still the wretch, Duryodhana, struck with my arrows, shall not be protected by it.'
+
+"Sanjaya continued, 'Having said these words, Arjuna inspired some arrows with mantras, and began to draw them on the bow-string. And while he was thus drawing them on the bow-string, the son of Drona cut them off with a weapon that was capable of baffling every weapon. Beholding those shafts of his thus frustrated from a distance by that utterer of Brahma (Aswatthaman), Arjuna, owning white steeds, filled with amazement represented unto Kesava, saying, 'I cannot, Janardana, twice use this weapon, for if do so, it will slay my own self and my own troops. Meanwhile, Duryodhana, O king, pierced each of the Krishnas in that battle with nine shafts resembling snakes of virulent poison.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनः कृष्णौ नवभिर्नवभिः शरैः ॥ २५ ॥  
@@ -590,6 +664,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And once more the Kuru king showered his shafts on Krishna and the son of Pandu. Beholding these showers of arrows (shot by their king), thy warriors were filled with joy. They beat their musical instrument and uttered leonine roar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +698,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Partha, excited with rage in that battle, licked the corners of his mouth. Casting his eyes on his enemy's body, he saw not any part that was not well-covered with that impenetrable armour. With some sharp-pointed shafts then, well-shot from his bow, and each of which resembled Death himself, Arjuna slew his antagonist's steeds and then his two Parshni charioteers. And soon also the valiant Partha cut off Duryodhana's bow and the leathern fence of his fingers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -671,6 +755,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, Savyasachin commenced to cut off his enemy's car in fragments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुरस्याच्छिनत् तूर्णं हस्तावापं च वीर्यवान्।  
@@ -690,6 +779,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with a couple of keen arrows he made Duryodhana carless. And then Arjuna pierced both the palms of the Kuru king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -742,6 +836,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that great bowman afflicted with the shafts of Dhananjaya and fallen into great distress, many warriors rushed to the spot, desirous of rescuing him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं कृच्छ्रामापदं प्राप्तं दृष्ट्‌वा परमधन्विनः।  
@@ -781,6 +880,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These, with many thousands of cars, well-equipped elephants and horses, as also with large bodies of foot-soldiers, excited with wrath, encompassed by large bodies of men, neither that car of theirs nor of Arjuna and Govinda could any longer be seen. Then Arjuna, by the might of his weapons, began to slaughter that host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -853,6 +957,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And car-warriors and elephants, by hundreds, deprived of limbs, fell fast on the field. Slain, or in the act of being slain, those failed to reach the excellent car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनं वृष्णिवीरस्त्वरितो वाक्यमब्रवीत् ।  
@@ -873,6 +982,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the car on which Arjuna rode, stood motionless full two miles from the besieging force on every side. Then the Vrishni hero (Krishna), without taking any time, said unto Arjuna these words: Draw thy bow quickly and with great force, for I will blow my conch.' Thus addressed, Arjuna drawing his bow Gandiva with great force, began to slaughter the foe, shooting dense showers of shafts and making a loud noise by stretching the bowstring with his fingers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विस्फार्य बलवद् गाण्डीवं जघ्निवान् रिपून्।  
@@ -892,6 +1006,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kesava meanwhile forcibly and very loudly blew his conch Panchajanya, his face covered with dust.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -923,6 +1042,13 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of the blare of that conch and of the twang of Gandiva, the Kuru warriors, strong or weak, all fell down on the ground.
+
+The car of Arjuna then freed from that press, looked resplendent like a cloud driven by the wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (तेनाच्युतोष्ठयुगपूरितमारुतेन  
@@ -953,6 +1079,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Beholding Arjuna) the protectors of Jayadratha, with their followers, became filled with rage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैर्विमुक्तो रथो रेजे वाय्वीरित इवाम्बुदः।  
@@ -972,6 +1103,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, those mighty bowmen, the protectors of the ruler of Sindhus, suddenly beholding Partha, uttered loud shouts, filling the earth with that noise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1013,6 +1149,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whiz of their arrows were mingled with other fierce noises and the loud blare of their conchs. Those high-souled warriors uttered leonine shouts. Hearing that awful uproar raised by thy troops, Vasudeva and Dhananjaya blew their conchs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं श्रुत्वा निनदं घोरं तावकानां समुत्थितम्।  
@@ -1032,6 +1173,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With their loud blare (of their conchs), the whole earth, with her mountains and seas and islands and the nether regions, O monarch, seemed to be filled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1053,6 +1199,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, that blare, O best of Bharatas, filled all the points of the compass, and was echoed back by both the armies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शब्दो भरतश्रेष्ठ व्याप्य सर्वा दिशो दश।  
@@ -1072,6 +1223,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then thy car-warriors, beholding Krishna and Dhananjaya, became very much frightened. Soon, however, they recovered and put forth their activity. Indeed, the great car-warriors of thy host, beholding the two Krishnas, those highly blessed persons, cased in mail rushed towards. The sight thus presented became a wonderful one.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

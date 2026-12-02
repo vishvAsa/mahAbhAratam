@@ -41,6 +41,11 @@ title_full = "053 दुर्योधनद्वारा युधिष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duryodhana said,--"Those king that are revered over all the world, who are devoted to truth and who are pledged to the observance of rigid vows, who are possessed of great learning and eloquence, who are fully conversant with the Vedas and their branches as also with sacrifices, who have piety and modesty, whose souls are devoted to virtue, who possess fame, and who have enjoyed the grand rites of coronation, all wait upon and worship Yudhishthira. And, O king, I beheld there many thousands of wild kine with as many vessels of white copper for milking them, brought thither by the kings of the earth as sacrificial presents to be given away by Yudhishthira unto the Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्यास्तु ये वै राजानः सत्यसंधा महाव्रताः।  
@@ -84,6 +89,11 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, for bathing Yudhishthira at the conclusion of the sacrifice, many kings with the greatest alacrity, themselves brought there in a state of purity many excellent jars (containing water). And king Vahlika brought there a car decked with pure gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजह्रुस्तत्र सत्कृत्य स्वयमुद्यम्य भारत।  
@@ -119,6 +129,13 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And king Sudakshina himself yoked thereto four white horses of Kamboja breed, and Sunitha of great might fitted the lower pole and the ruler of Chedi with his own hands took up and fitted the flag-staff. And the king of the Southern country stood ready with the coat of mail; the ruler of Magadha, with garlands of flowers and the head-gear; the great warrior Vasudana with a sixty years old elephant, the king of Matsya, with the side-fittings of the car, all encased in gold; king Ekalavya, with the shoes;
+
+the king of Avanti, with diverse kinds of water for the final bath; king Chekitana, with the quiver; the king of Kasi, with the bow; and Salya; with a sword whose hilt and straps were adorned with gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +174,11 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 
 उपासङ्गं निषङ्गम् । सुत्सरुं शोभनमुष्टिम् असिं खड्गं शैक्यं शिक्यधृतं पात्रम् ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चेकितान उपासङ्गम् इत्यत्र ‘तूणोपासङ्गतूणीरनिषङ्गाः’ इत्यभिधानात् उपासङ्गं तूणीरं, ‘त्सरुः खड्गादिमुष्टौ स्यात्’ इत्यभिधानात् त्सरुः खड्गमुष्टिः सन् त्सरुः मुष्टिग्रहणप्रदेशो यस्य तं, दधिदुग्धादिपात्रस्थापनार्थं कृतो रज्जुविशेषः शिक्या, शिक्यानां समूहः शैक्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -166,6 +188,11 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Dhaumya and Vyasa, of great ascetic merit, with Narada and Asita's son Devala, standing before performed the ceremony of sprinkling the sacred water over the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +240,11 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the great Rishis with cheerful hearts sat where the sprinkling ceremony was performed. And other illustrious Rishis conversant with the Vedas, with Jamadagni's son among them, approached Yudhishthira, the giver of large sacrificial presents, uttering mantras all the while, like the seven Rishis, approaching the great India in heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिजग्मुर्महात्मानो मन्त्रवद् भूरिदक्षिणम् ।  
@@ -239,6 +271,11 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Satyaki of unbaffled prowess held the umbrella (over the king's head). And Dhananjaya and Bhima were engaged in tanning the king; while the twins held a couple of chamaras in their hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधारयच्छत्रमस्य सात्यकिः सत्यविक्रमः ।  
@@ -261,6 +298,11 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Ocean himself brought in a sling that big conch of Varuna which the celestial artificer Viswakarman had constructed with a thousand Nishkas of gold, and which Prajapati had in a former Kalpa, presented unto India.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +329,11 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 वारुणं शङ्खं कलशोदधिः समुद्रः निष्कसहस्रेण सुवर्णेन सुकृतम् आलिप्तं शङ्खम् ॥१५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कलशोदधिः क्षीरसमुद्रः ।
 </details>
 </details>
 
@@ -329,6 +376,11 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was with that conch that Krishna bathed Yudhishthira after the conclusion of the sacrifice, and beholding it, I swooned away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरं तु न गच्छन्ति विना तात पतत्त्रिभिः।  
@@ -359,6 +411,13 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+People go to the Eastern or the Western seas and also to the Southern one. But, O father, none except birds can ever go to the Northern sea.
+
+But the Pandavas have spread their dominion even there, for I heard hundreds of conches that had been brought thence blown (in the sacrificial mansion) indicative of auspicious rejoicing. And while those conches blew simultaneously, my hair stood on end. And those among the kings, who were weak in strength fell down. And Dhrishtadyumna and Satyaki and the sons of Pandu and Kesava,--those eight, endued with strength and prowess and handsome in person, beholding the kings deprived of consciousness and myself in that plight, laughed outright.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नः पाण्डवाश्च सात्यकिः केशवोऽष्टमः।  
@@ -388,6 +447,11 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vibhatsu (Arjuna) with a cheerful heart gave, O Bharata, unto the principal Brahmanas five hundred bullocks with horns plated with gold. And king Yudhishthira, the son of Kunti, having completed the Rajasuya sacrifice, obtained like the exalted Harishchandra such prosperity that neither Rantideva nor Nabhaga, nor Jauvanaswa, nor Manu, nor king Prithu the son of Vena, nor Bhagiratha, Yayati, nor Nahusha, had obtained its like.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +502,11 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding, O exalted one, such prosperity, in the son of Pritha which is even like that which Harishchandra had, I do not see the least good in continuing to live, O Bharata!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतां दृष्ट्वा श्रियं पार्थे हरिश्चन्द्रे यथा विभो।  
@@ -457,6 +526,11 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O ruler of men, a yoke that is tied (to the bullock's shoulders) by a blind man becomes loosened. Even such is the case with us. The younger ones are growing while the elder ones are decaying.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +559,13 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding all this, O chief of the Kurus, I cannot enjoy peace even with the aid of reflection.
+
+And it is for this, O king, that I am plunged into grief and becoming pale and emaciated."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दृष्ट्वा नाभिविन्दामि शर्म  
@@ -506,6 +587,11 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 <details><summary>अनुवाद (हिन्दी - समाप्ति) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार श्रीमहाभारत सभापर्वके अन्तर्गत द्यूतपर्वमें दुर्योधनसंतापविषयक तिरपनवाँ अध्याय पूरा हुआ॥५३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पराक्षमाण इत्यत्र परा सम्यक्, क्षम्यत इति क्षमाणः स न भवतीति अक्षमाणः असहमान इत्यर्थः ।
 </details>
 </details>
 

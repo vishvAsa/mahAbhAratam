@@ -43,6 +43,11 @@ title = "22 वासांसि जीर्णानि"
 
 2.22 That those who give up their bodies in a righteous war get more beauteous bodies than before, is known through the scriptures. Casting off worn-out garments and taking new and beautiful ones, can be only a cause of joy, as seen here in the world in the case of new garments. Once again Sri Krsna emphasises for easy understanding the indestructibility of the self, taught before: 'Know that to be indestructible by which all this is pervaded' (II.17) and confirms it thus:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'As, casting off worn out garments, man puts on other new ones, so doth the dweller of the body eschew worn out bodies and migrate to new ones.
+</details>
 </details>
 
 </div>
@@ -164,11 +169,30 @@ samyati, unites with; anyani, other; navani, new ones. This is meaning.
 व्याख्यानमतिस्पष्टम्।
 </details>
 
+
 <details><summary>रामरायः - २२</summary>
 
 ‘वासांसी’ति श्लोकमवतारयति— तत्रेत्यादिना। तत्र ‘न जायते’ इति श्लोके इत्यर्थः। ‘अविनाशि तु तद्विद्धि’ इति श्लोके इति वा। तदविनाशित्वं किमिवेति शङ्कायामुच्यते— वासांसीति। यथा नरः जीर्णानि वासांसि विहाय अपराणि नवानि वासांसि गृह्णाति, तथा देही जीर्णानि शरीराणि विहाय अन्यानि नवानि शरीराणि संयातीत्यन्वयः। श्लोकस्थक्रमेण पदानामर्थमाह— वासांसि वस्त्राणीत्यादिना। पुरुषः मनुष्य इत्यर्थः। यथा जीर्णवस्त्रत्यागात् , नूतनवस्त्रधारणाच्च देहस्य न काऽपि वृद्धिक्षयादिलक्षणा जन्मनाश- लक्षणा च विक्रिया, तद्वज्जीर्णदेहत्यागात् , नूतनदेहस्वीकाराच्च न काऽपि विक्रिया देहिनः इत्यर्थः॥२२॥
 
 [[८८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Just as a man casts off worn-out clothes and puts on others which are new, so the embodied (Self) casts off worn-out bodies and enters others which are new.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+वासांसीति । नरः पुरुषो जीर्णानि वासांसि विहायापराणि नाम- रूपलक्षणैः पूर्वविपरीतानि नवानि वासांसि स्वयमविक्रियः सन्नेव यथा गृह्णाति तथा देही देहेऽहमित्युपलभ्यमान आत्मा स्वयमविकारात्मना  
+स्थितः सन्नेव जीर्णानि कालकर्मवशात्त्याज्यतां प्राप्तानि शरीराणि विहाय अन्यानि नामरूपजातिगुणविशेषैः पूर्वविलक्षणानि संयाति प्राप्नोति नतु स्वयं विक्रियते । यथा वस्त्राणामेवागमनिर्गमौ नामरूपवैचित्र्यं शैथिल्यं च नतु पुरुषस्य, तथा शरीराणामेवागमापायाववान्तरविकारश्च नत्वात्मनो निरवयवस्येति देहेन्द्रियादिभ्यो भिन्नत्वमविक्रियत्वं नित्यत्वं चात्मनः सूचितं भवति ।  
+ननु घटजलनाशात्तत्रस्थप्रतिबिम्बस्येव शस्त्रादिना देहविनाशे सत्यात्मनोऽपि तत्रोपलभ्यमानस्य चरमविकारः स्यादेवातोऽविक्रियत्वमसिद्धमित्यत आह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+वासांसीति । यथा कथंचिल्लौकिको नरो जीर्णानि वासांसि विहाय नवानि सुदृढानि वासांसि गृह्णाति, पुरातनवस्त्रपरित्यागे नूतनवस्त्रस्वीकारे च विकाराभावत एकरूपेणावतिष्ठते, तथैव देही जीर्णानि वयोहानिं गतानि शरीराणि विहाय नवानि शरीराणि संयाति गृह्णाति, पुरातनदेहपरित्यागे नूतनदेहस्वीकारे चात्मा अविक्रिय एवावतिष्ठत इत्येवं जानतो विद्वत्तायाः संभवात् । अतः सर्वकर्मसंन्यासाधिकारो विदुषो निरङ्कुशः स्यादित्यर्थः ।  
+यदुक्तमात्मनो ऽविक्रियत्वं तन्न संभवति, पृथिव्यादिभूतचतुष्टयप्रयुक्तविकाराणामनिवार्यत्वादिति, तत्राह--
 </details>
 </details>
 
@@ -191,6 +215,11 @@ samyati, unites with; anyani, other; navani, new ones. This is meaning.
 पूर्वोक्ताद्विलक्षणमिति शेषः। दृष्टान्तमित्युपलक्षणं दार्ष्टान्तिकस्यापि
 कथितत्वात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Just as a person having cast off the worn out clothes gets other and fresh ones, so also the dweller of the body casts off the worn out bodies and goes on to other and fresh ones.
+</details>
 </details>
 
 </div>
@@ -207,6 +236,21 @@ samyati, unites with; anyani, other; navani, new ones. This is meaning.
 <details><summary>शङ्करनारायणः</summary>
 
 2.22 Vasamsi etc. just as a well - dressed person, on the destruction of his garment, gets himself dressed in another more suitable garment, and he does not perish on that account, in the same way the Self, dressed with different bodies \[behaves\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+वासांसि जीर्णानि यथा विहाय  
+नवानि गृह्णाति नरोऽपराणि ।  
+तथा शरीराणि विहाय जीर्णा-  
+न्यन्यानि संयाति नवानि देही ॥ २३ ॥
+
+यथा कश्चित् पुरुषो जीर्णानि उपभुक्तानि वस्त्राणि त्यक्त्वा स एव  
+सन् अन्यानि नवानि उपभोगक्षमानि गृह्णाति उपादत्ते इत्यनेन  
+जन्मादिविविधविकाराक्रान्तनानाशरीरसंयोगवियोगवशात् न अस्य  
+तत्संवेदितृत्वमात्रैकलक्षणवियोग इति ॥ २३ ॥
+
+नित्य एव अयमनित्यैः शरीरधर्मैर्मनागपि असंस्पृष्टः, यतः
 </details>
 </details>
 
@@ -284,6 +328,16 @@ rightly proceeds to other new ones.
 नवानि new; गृह्णाति takes; नरः man; अपराणि others; तथा so; शरीराणि
 bodies; विहाय having cast away; जीर्णानि wornout; अन्यानि others; संयाति
 enters; नवानि new; देही the embodied (one).No commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Just as a person gives up worn out clothes and puts on other new ones, even so does the embodied self give up decrepit bodies and enter other new ones.
+</details>
+
+<details><summary>Telang</summary>
+
+As a man, casting off old clothes, puts on others and new ones, so the embodied (self) casting off old bodies, goes to others and new ones.
 </details>
 </details>
 

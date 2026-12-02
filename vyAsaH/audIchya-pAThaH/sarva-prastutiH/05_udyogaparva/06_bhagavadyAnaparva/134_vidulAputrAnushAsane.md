@@ -29,6 +29,13 @@ title_full = "134 विदुलाका अपने पुत्रको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O son, display thy prowess, or obtain that end which is inevitable. Why, Indeed, dost thou live, disregarding the duties of thy order? All thy religious rites, O eunuch, and all thy achievements are gone. The every root of all thy enjoyments is cut off. What for then dost thou live?
+
+If fall and sink one must, he should seize the foe by the hips (and thus fall with the foe). Even if one's roots are cut off, he should not yet give way to despair. Horse of high mettle put forth all their prowess for dragging or bearing heavy weights. Remembering their behaviour, muster, all thy strength and sense of honour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैतस्यामवस्थायां पौरुषं हातुमिच्छसि ।  
@@ -54,6 +61,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know also in what thy manliness consists. Exert thyself in raising that race which hath sunk, in consequence of thee. He that hath not achieved a great feat forming the subject of men's conversation, only increaseth the number of population. He is neither man nor woman. He whose fame is not founded in respect of charity, asceticism, truth, learning and acquisition of wealth, is only his mother's excreta. On the other hand, he that surpasseth others in learning, asceticism, wealth, prowess, and deeds, is (truly) a man.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि तेजो यथाशक्ति न दर्शयति विक्रमात्।  
@@ -73,6 +85,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee not to adopt the idle, wretched, infamous, and miserable profession of mendicancy that is worthy only of a coward.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +116,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Friends never derive any happiness on obtaining that weak person for a friend, at whose sight foes are delighted, who is despised by men, who is without seats and robes, who is gratified with small acquisitions, who is destitute, and who hath no courage, and is low.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +257,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, exiled from our kingdom, driven from home, deprived of all means of enjoyment and pleasure, and destitute, of resources, we shall have to perish from want of the very means of life!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य ह्यर्थाभिनिर्वृत्तौ भवन्त्याप्यायिताः परे।  
@@ -259,6 +286,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Misbehaving in the midst of those that are good, and the destroyer of thy race and family, by bringing thee forth, O Sanjaya, I have brought forth Kali himself in the shape of a son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +348,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh, let no woman bring forth such a son (as thou) that art without wrath, without exertion, without energy, and that art the joy of foes. Do not smoulder. Blaze thou up, effectively displaying thy prowess. Slay thy foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिपुत्रवधादेतत् परमं दुःखमब्रवीत् ।  
@@ -361,6 +398,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For but a moment, for ever so small a space of time, blaze thou up on the heads of thy enemies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महार्हमाल्याभरणां सुमृष्टाम्बरवाससम् ।  
@@ -400,6 +442,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is a man who cherisheth wrath and forgiveth not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +498,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, on the other hand, who is forgiving and without wrath, is neither a man nor woman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेति चेद् ब्राह्मणं ब्रूयां दीर्येत हृदयं मम।  
@@ -470,6 +522,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Contentment and softness of heart and these two, viz., want of exertion and fear, are destructive of prosperity. He that is without exertion never winneth what is great.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +558,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O son, free thyself, by thy own exertions, from these faults that lead to defeat and downfall.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +618,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Steel thy heart and seek to recover thy own.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकशत्रुवधेनैव शूरो गच्छति विश्रुतिम् ॥ २३ ॥  
@@ -594,6 +661,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A man is called Purusha because he is competent to trouble his foe (param).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाम विश्राव्य वै संख्ये शत्रूनाहूय दंशितान्।  
@@ -623,6 +695,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, therefore, who liveth like a woman is misnamed Purusha (man). A brave king of mighty strength, and who moveth like a lion, may go the way of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +750,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The subjects, however, that reside in his dominions do not yet become unhappy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -730,6 +812,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king, who, disregarding his own happiness and pleasures, seeketh the prosperity of his kingdom, succeedeth soon in gladdening his counsellors and friends.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मदीयैश्च शोचद्भिर्नदद्भिश्च परैर्वृतम् ।  
@@ -781,6 +868,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Hearing these words, the son said, 'If thou dost not behold me, of what use would the whole earth be to thee, of what use thy ornaments, of what use all the means of pleasure and even life itself?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -845,6 +937,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mother said, 'Let those regions be obtained by our foes which belong to those that are low.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्मिन् जातु कुले जातो गच्छेद् योऽन्यस्य पृष्ठतः ॥ ३५ ॥  
@@ -871,6 +968,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let those again that are friends go to those regions which are obtainable by persons whose souls are held in respect. Do not adopt the course of life that is followed by those wretched persons, who, destitute of strength, and without servants and attendants (to do their bidding) live upon the food supplied by others. Like the creatures of the earth that depend on the clouds, or the gods depending on Indra, let the Brahmanas and thy friends all depend on thee for their sustenance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -958,6 +1060,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His life, O Sanjaya, is not vain on whom all creatures depend for their sustenance, like birds repairing to a tree abounding with ripe fruits. The life of that brave man is, indeed, praiseworthy, through whose prowess friends derive happiness, like the gods deriving happiness through the prowess of Sakra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातङ्गो मत्त इव च परीयात् सुमहामनाः।  
@@ -988,6 +1095,11 @@ _विदुला बोली—_ संजय! यदि तू इस द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man who liveth in greatness depending on the prowess of his own arms, succeedeth in winning fame in this world and blessed state in the next!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

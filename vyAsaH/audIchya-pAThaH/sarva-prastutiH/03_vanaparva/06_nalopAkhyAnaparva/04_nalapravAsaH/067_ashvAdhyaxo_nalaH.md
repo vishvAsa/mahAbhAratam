@@ -29,6 +29,11 @@ title_full = "067 राजा नलका ऋतुपर्णके यह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'After the snake had vanquished, Nala, the ruler of the Nishadhas, proceeded, and on the tenth day entered the city of Rituparna. And he approached the king, saying, 'My name is Vahuka. There is no one in this world equal to me in managing steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नन्तर्हिते नागे प्रययौ नैषधो नलः।  
@@ -81,6 +86,11 @@ _बृहदश्व मुनि कहते हैं—_ कर्को�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My counsel also should be sought in matters of difficulty and in all affairs of skill. I also surpass others in the art of cooking.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थकृच्छ्रेषु चैवाहं प्रष्टव्यो नैपुणेषु च।  
@@ -100,6 +110,11 @@ _बृहदश्व मुनि कहते हैं—_ कर्को�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In all those arts that exists in this world, and also in every thing difficult of accomplishment, I will strive to attain success, O Rituparna, do thou maintain me.' And Rituparna replied, 'O Vahuka, stay with me! May good happen to thee. Thou wilt even perform all this. I have always particularly desired to be driven fast.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +140,11 @@ _बृहदश्व मुनि कहते हैं—_ कर्को�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou concert such measures that my steeds may become fleet. I appoint thee the superintendent of my stables.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +197,11 @@ _ऋतुपर्णने कहा—_ बाहुक! तुम्हा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy pay shall be ten thousand (coins).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वामुपस्थास्यतश्चैव नित्यं वार्ष्णेयजीवलौ ।  
@@ -201,6 +226,13 @@ _ऋतुपर्णने कहा—_ बाहुक! तुम्हा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both Varshneya and Jivala shall always be under thy direction. Thou wilt live pleasantly in their company. Therefore, O Vahuka, stay thou with me.'"
+
+"Vrihadaswa continued, 'Thus addressed by the king, Nala began to dwell in the city of Rituparna, treated with respect and with Varshneya and Jivala as his companions. And residing there, the king (Nala), remembering the princess of Vidarbha, recited every evening the following sloka: 'Where lieth that helpless one afflicted with hunger and thirst and worn with toil, thinking of that wretch? And upon whom also doth she now wait?' And once as the king was reciting this in the night, Jivala asked him saying, 'O Vahuka, whom dost thou lament thus daily? I am curious to hear it. O thou blest with length of days, whose spouse is she whom thus lamentest?' Thus questioned, king Nala answered him, saying, 'A certain person devoid of sense had a wife well-known to many.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +299,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That wretch was false in his promises.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवन्तं राजानं निशायां जीवलोऽब्रवीत्।  
@@ -316,6 +353,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For some reason that wicked person was separated from her. Separated from her, that wretch wandered about oppressed with woe, and burning with grief he resteth not by day or night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विप्रयुक्तः स मन्दात्मा भ्रमत्यसुखपीडितः।  
@@ -336,6 +378,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at night, remembering her, he singeth this sloka. Having wandered over the entire world, he hath at last found a refuge, and undeserving of the distress that hath befallen him, passeth his days, thus remembering his wife. When calamity had overtaken this man, his wife followed him into the woods. Deserted by that man of little virtue, her life itself is in danger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +411,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alone, without knowledge of ways, ill able to bear distress, and fainting with hunger and thirst, the girl can hardly protect her life. And, O friend, she hath been deserted by that man of small fortune and having little sense, with the wide and terrible forest, ever abounding in beasts of prey'--
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +448,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus remembering Damayanti, the king of the Nishadhas continued to live unknown in the abode of that monarch!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

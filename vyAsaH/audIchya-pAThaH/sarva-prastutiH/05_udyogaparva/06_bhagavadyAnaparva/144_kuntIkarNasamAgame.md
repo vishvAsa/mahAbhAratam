@@ -54,6 +54,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Upon the failure of Krishna's solicitations (for peace), and after he had started for the Pandavas from the Kurus, Kshatri approached Pritha and said these words slowly in grief, 'O mother of living children, thou knowest that my inclination is always for peace, and although I cry myself hoarse, yet Suyodhana doth not accept my words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानासि मे जीवपुत्रि भावं नित्यमविग्रहे।  
@@ -78,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Yudhishthira, having the Chedis, the Panchalas, and the Kekayas, Bhima and Arjuna, Krishna, Yuyudhana, and the twins for his allies, stayeth yet at Upaplavya, and from affection for kinsmen, looketh up to righteousness only, like a weak man, though he is possessed of great strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Dhritarashtra here, though old in years, doth not effect peace, and intoxicated with pride of children, treadeth a sinful path.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा तु धृतराष्ट्रोऽयं वयोवृद्धो न शाम्यति।  
@@ -149,6 +164,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of the wickedness of Jayadratha and Karna and Dussasana and Suvala's son, intestine dissensions will break out.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयद्रथस्य कर्णस्य तथा दुःशासनस्य च।  
@@ -168,6 +188,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that behave unrighteously towards him that is righteous, verily that sin of theirs soon produceth its consequences.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +219,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is there that will not be filled with sorrow at the sight of the Kurus persecuting righteousness in this way? When Kesava returneth without being able to bring about peace, the Pandavas will certainly address themselves for battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रियमाणे बलाद् धर्मे कुरुभिः को न संज्वरेत्।  
@@ -219,6 +249,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, the sin of the Kurus will lead to a destruction of heroes. Reflecting on all this, I do not get sleep by day or by night.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुरूणामनयो भविता वीरनाशनः।  
@@ -238,6 +273,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Hearing these words uttered by Vidura, who always wished her sons the accomplishment of their objects, Kunti began to sigh heavily, afflicted with grief, and began to think within herself, 'Fie to wealth, for the sake of which this great slaughter of kinsmen is about to take place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +304,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, in this war, they that are friends will sustain defeat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिगस्त्वर्थं यत्कृतेऽयं महान् ज्ञातिवधः कृतः।  
@@ -289,6 +334,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What can be a greater grief than this that the Pandavas, the Chedis, the Panchalas, and the Yadavas, assembled together, will fight with the Bharatas? Verily, I behold demerit in war. (On the other hand) if we do not fight, poverty and humiliation would be ours. As regards the person that is poor, even death is beneficial (to him). (On the other band) the extermination of one's kinsmen is not victory. As I reflect on this, my heart swelleth with sorrow. The grandsire (Bhishma), the son of Santanu, the preceptor (Drona), who is the foremost of warriors, and Karna, having embraced Duryodhana's side, enhance my fears. The preceptor Drona, it seemeth to me, will never fight willingly against his pupils. As regards the Grandsire, why will he not show some affection for the Pandavas?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवाश्चेदिपञ्चाला यादवाश्च समागताः ।  
@@ -308,6 +358,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is only this sinful Karna then, of deluded understanding and ever following the deluded lead of the wicked Duryodhana, that hateth the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +443,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Obstinately pursuing that which injureth the Pandavas, this Karna is, again, very powerful. It is this which burneth me at present.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं त्वेको वृथादृष्टिर्धार्तराष्ट्रस्य दुर्मतेः ॥ १६ ॥  
@@ -415,6 +475,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Proceeding to gratify him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +513,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will today disclose the truth and seek to draw his heart towards the Pandavas. Pleased with me, while I was living in the inner apartments of the palace of my father, Kuntibhoja, the holy Durvasa gave me a boon in the form of an invocation consisting of mantras. Long reflecting with a trembling heart on the strength or weakness of those mantras and the power also of the Brahmana's words, and in consequence also of my disposition as a woman, and my nature as a girl of unripe years, deliberating repeatedly and while guarded by a confidential nurse and surrounded by my waiting-maids, and thinking also of how not to incur any reproach, how to maintain the honour of my father, and how I myself might have an accession of good fortune without being guilty of any transgression, I, at last, remembered that Brahmana and bowed to him, and having obtained that mantras from excess of curiosity and from folly, I summoned, during my maidenhood, the god Surya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -548,6 +618,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, therefore, who was held in my womb during my maidenhood,--why should he not obey my words that are certainly acceptable and beneficial to his brothers?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽसौ कानीनगर्भो मे पुत्रवत् परिरक्षितः।  
@@ -567,6 +642,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And reflecting in this strain, Kunti formed an excellent resolution. And having formed that resolution, she went to the sacred stream called after Bhagiratha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +672,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having reached the banks of Ganga, Pritha heard the chanting of the Vedic hymns by her son, endued with great kindness and firmly devoted to truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +772,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as Karna stood with face directed to the east and arms upraised, then helpless Kunti, for the sake of her interest stayed behind him, waiting the completion of prayers. And the lady of Vrishni's race, that wife of Kuru's house, afflicted by the heat of the sun began to look like a faded garland of lotuses. And, at last, she stood in the shade afforded by the upper garments of Karna. And Karna, of regulated vows, said his prayers until his back became heated by the rays of the sun. Then turning behind, he behold Kunti and was filled with surprise. And saluting him in proper form and with joined palms that foremost of virtuous persons, endued with great energy and pride, viz., Vrisha, the son of Vikartana, bowed to her and said (the following words)."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

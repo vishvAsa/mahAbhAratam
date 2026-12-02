@@ -40,6 +40,11 @@ title = "24 योऽन्तःसुखोऽन्तरारामस्�
 
 5.24 He who, renouncing all the experiences of outside objects, 'finds joy within,' i.e., finds his sole joy in experiencing the self; 'who has his pleasure within,' i.e., whose pleasure-garden is the self; and with regard to whom the self increases his happiness by Its own alities like bliss, knowledge, sinlessness, etc.; 'whose light is within,' i.e., who lives, directing his knowledge solely on the self - a person of such a description is the Yogin, who 'having become the Brahman (the self), attains the bliss of the Brahman' i.e., the bliss of experiencing the self.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Who finds joy within, enjoyment within, and similarly light within alone, he, the brahma-like yogī, attains brahma-bliss.’
+</details>
 </details>
 
 </div>
@@ -142,9 +147,27 @@ Brahman-gets Liberation. Besides,
 काशकृत्स्नः इति न्यायाच्च।
 </details>
 
+
 <details><summary>रामरायः - २४</summary>
 
 य इति। आक्रीडा विहारः इति यावत्। ज्योतिः दृष्टिरिति यावत्। अन्तरेवेत्येवकारान्न बहिर्विषयेष्वित्यर्थः। ब्रह्मनिर्वाणं ब्रह्मानन्दम्। ब्रह्मभूतः ब्रह्मतुल्य इति नार्थः, किन्तु ब्रह्मैव भवन् इत्यर्थः। आत्मन एव ब्रह्मत्वादिति भावः। अत्र योगीत्यनेन कर्मयोगीति न भ्रमितव्यम् , तस्यात्मरत्याद्यभावात्। किं त्वात्मनि चित्तसमाधानवान् संन्यास्येवेह योगी ॥२४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whoso has his joy within and his pastime within, and whoso has his light within only, that Yogin attains Brahman's bliss, himself becoming Brahman.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+योऽन्तरिति । योगी श्रवणमननाभ्यां समुत्पन्नात्मज्ञानपरियाकाय समाधिनिष्ठायां प्रवृत्तो यो ब्रह्मविद्यतिः स सदान्तर्ज्योतिरेव भवेत् । एवशब्दः सर्वत्र संबध्यते । ऽसर्वस्मादन्तरतरं यदद्यमात्माऽ इति श्रवणादन्तःशब्देनात्र सर्वान्तरत्वादात्मैत्युच्यते । मनोज्योतिरिति श्रवणाज्ज्योतिःशब्देन मन उच्यते । अन्तरात्मन्येव ज्योतिर्मनो यस्य सोऽन्तर्ज्योतिरेव भवेन्न क्वचिद्बाह्यज्योतिः सदा सर्वत्रात्मानमेव पश्येन्न तु बाह्यमित्यर्थः । अन्तरारामः अन्तरात्मन्येवारमणमहंबुद्धेः क्रीडनं यस्य सोऽन्तरारामो न क्वचिदनात्मारामः सदात्मन्येवाहंबुद्धिमान् भवेन्न क्वचिदप्यनात्मनीत्यर्थः । योऽन्तःसुखः सदात्मन्येव साधनानपेक्षं सुखमात्मीयं यस्य सोन्तःसुखः सदात्मनैव संतुष्येदित्यर्थः । स योगी स्वयमेव निरन्तरब्रह्मनिष्ठया ब्रह्मभूतः निःशेषतया देहात्मभावं परित्यज्य ब्रह्मण्येवात्मभावं गतः सन् ब्रह्मनिर्वाणं विदेहकैवल्यसुखं गच्छति । उक्तलक्षणसंपन्न एव विदेहमुक्तिं प्राप्नोतीत्यर्थः ।  
+ब्रक्षीणकल्मषत्वच्छिन्नद्वैधत्वयतात्मत्वादिविशिष्टा भूत्वा सदात्मन्येव ये रमन्ते त एव विदेहमुक्तिं गच्छन्तीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+य इति । स्वभास्यकामादिवृत्तिकलितविषयसुखवैमुख्येनान्तः प्रत्यगात्मन्येव सुखं यस्य स यो ऽयमन्तःसुखः स्वानन्दकबलितवैषयिकसुखत्वात् तथा तूलाविचारचितवनिताऽऽदिरतिं विना ऽन्तः प्रत्यगात्मन्येव रमणं यस्य स यो ऽयमन्तरारामः स्वात्मारतिकबलितललनाऽऽदिरतित्वात् तथा बाह्यनृत्तगीतश्रवणदर्शनं विना ऽन्तः प्रत्यगात्मन्येव ज्योतिर्दृष्टिः दर्शनं यस्य स यो ऽयमन्तर्ज्योतिः प्रत्यग्दृष्टिकबलितपराग्वृष्टित्वात् अन्तःसुखान्तरामान्तर्ज्योतिषामन्तर्मुखः क इत्यपेक्षायां यो ऽन्तःसुखः सो ऽन्तरारामो यो ऽन्तरारामः सो ऽन्तर्ज्योतिर्यो ऽन्तर्ज्योतिः सो ऽन्तर्मुखो योगी प्रत्यगभिन्नत्वेन भूतं सिद्धं ब्रह्माहमस्मीति ब्रह्मभूतः सन् जीवन्नेव ब्रह्मात्मरूपेणावस्थानं ब्रह्मनिर्वाणं निरतिशयानन्दलक्षणविदेहकैवल्यमधिगच्छति, कृतकृत्यो भवतीत्यर्थः ।  
+लोके तावत्के ऽपि ब्रह्मनिर्वाणं न लभन्ते तदुचितसाधनवैकल्यादित्यपेक्षायामुपात्तदुरितक्षयद्वारा चित्तशुद्धिहेतुनिष्कामकर्मानुष्ठानपरिपाकतः संन्यस्य वेदान्तश्रवणादिसिद्धज्ञानविज्ञानादिसाधनपौष्कल्यवतां मुक्तिरयत्नसिद्धा स्यादित्यत्राह—
 </details>
 </details>
 
@@ -206,6 +229,11 @@ Brahman-gets Liberation. Besides,
 भूतत्वं यस्य कारणं तद्वानेवंलक्षणक इत्येवं सङ्गतिसूचनार्थोऽयमनुवाद इति
 भावः। एवं चअधिगच्छति इत्यस्य जानातीत्यर्थो ज्ञातव्यः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who has happiness (is happy) within, who has delight (is rejoiced) within, and who has the Light only within,—he, the Yogi, having taken his stand on Brahman goes to Brahman that has no body.
+</details>
 </details>
 
 </div>
@@ -221,6 +249,21 @@ Brahman-gets Liberation. Besides,
 <details><summary>शङ्करनारायणः</summary>
 
 5.24 Yo'ntah etc : Within : For him there is happiness nowhere but within and it does not depend on any external object ; there alone he rejoices; his lustre is there only. But, there is an apparent ignorance \[of him\] in his worldly dealings. That has been said as - '\[A man of realisation\] would wander, like a fool, with no inclination for discussion.' (PS, 71)
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेव यः ।  
+स पार्थ परमं योगं ब्रह्मभूतोऽधिगच्छति ॥ २३ ॥
+
+सुखं तत्तत्क्रियाफलभूता निर्वृतिः, आरम्यतेऽस्मिन्निति  
+आरामः सुखानुभवाधिकरणं, ज्योतिस्तदुभयव्यक्तिहेतुः  
+प्रकाशः, तत् त्रितयमपि अन्तरात्मनि एव यस्य स तादृशः सर्वत्र  
+संवेद्यमाने वस्तुनि विगलितानात्मप्रत्ययोऽत एव ब्रह्मभूतो  
+ब्रह्मपरमात्मस्वरूपं प्राप्तः परमं योगं निरुत्तरं  
+समाधिम् अधिगच्छति प्राप्नोति ॥ २३ ॥
+
+यस्मात् -
 </details>
 </details>
 
@@ -295,6 +338,16 @@ Brahman-gets Liberation. Besides,
 5.24 यः who; अन्तःसुखः one whose happiness is within; अन्तरारामः one who rejoices within; तथा also; अन्तर्ज्योतिः one who is illuminated within;
 एव even; यः who; सः that; योगी Yogi; ब्रह्मनिर्वाणम् absolute freedom or Moksha; ब्रह्मभूतः becoming Brahman; अधिगच्छति attains.Commentary Within meansin the Self. He attains Brahmanirvanam or liberation while living.
 He becomes a Jivanmukta.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He whose happinesss is within, whose rejoicing is within and whose light is within, that Yogi, established in Brahman, attains mergence in Brahman.
+</details>
+
+<details><summary>Telang</summary>
+
+The devotee whose happiness is within (himself), whose recreation is within (himself), and whose light (of knowledge) also is within (himself), becoming (one with) the Brahman, obtain the Brahmic bliss.
 </details>
 </details>
 

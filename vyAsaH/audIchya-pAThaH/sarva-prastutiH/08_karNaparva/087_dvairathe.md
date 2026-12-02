@@ -29,6 +29,11 @@ title_full = "087 कर्ण और अर्जुनका द्वैर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Beholding Vrishasena slain, Karna, filled with grief and rage, shed tears from his eyes for the death of his son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृषसेनं हतं दृष्ट्वा शोकामर्षसमन्वितः।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great energy, with eyes red as copper from rage, Karna proceeded in the face of his foe, having summoned Dhananjaya to battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथेन कर्णस्तेजस्वी जगामाभिमुखो रिपुम्।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those two cars, both possessed of solar effulgence and covered with tiger-skins, when they came together, looked like two suns close to each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both having white steeds and both crushers of foes, those two great bowmen, those two warriors possessed of solar effulgence, looked resplendent like the sun and the moon in the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेताश्वौ पुरुषौ दिव्यावास्थितावरिमर्दनौ ।  
@@ -113,6 +133,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding those two warriors that resembled Indra and Virochana's son (Vali) carefully preparing for battle for the conquest of the three worlds, all creatures were filled with wonder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +160,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing those two warriors rushing towards each other with the clatter of car-wheels the twang of bows, the sound of palms, the whizz of arrows, and leonine shouts, and seeing also their standards, viz., that of Karna bearing the elephant's rope and that of Partha bearing the ape, approach each other, all the lords of the earth became filled with wonder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +196,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing those two car-warriors engaged with each other, O Bharata, all the kings uttered leonine shouts and cheered them repeatedly with applause.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ रथौ सम्प्रसक्तौ तु दृष्ट्वा भारत पार्थिवाः।  
@@ -185,6 +220,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that single combat between Partha and Karna, thousands of combatants there slapped their armpits and waved their garments on the air.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +252,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kauravas beat their musical instruments and blew their numerous conchs for gladdening Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजघ्नुः कुरवस्तत्र वादित्राणि समन्ततः।  
@@ -232,6 +277,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, all the Pandavas, for gladdening Dhananjaya, caused every point of the compass to resound with the blasts of their trumpets and conchs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पाण्डवाः सर्वे हर्षयन्तो धनंजयम्।  
@@ -251,6 +301,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With those leonine shouts and slaps on armpits and other loud cries and roars of brave warriors, tremendous became the noise there on the occasion of that encounter between Karna and Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +351,13 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+People beheld those two tigers among men, those two foremost of car-warriors, stationed on their cars, each armed with his formidable bow, each equipped with arrows and darts, and each owning a lofty standard. Both were clad in mail, both had scimitars tied to their belts, both had white steeds, and both were adorned with excellent conchs. One had Krishna for driver on his car, and the other had Shalya. Both of them were great car-warriors and both looked alike. Both possessed of leonine necks and long arms, the eyes of both were red, and both were adorned with garlands of gold. Both were armed with bows that seemed to flash like lightning, and both were adorned with wealth of weapons. Both had yak-tails for being fanned therewith, and both were decked with white umbrellas held over them. Both had excellent quivers and both looked exceedingly handsome. The limbs of both were smeared with red sandal-paste and both looked like infuriated bulls. Both were broad-necked like the lion, both were broad-chested, and both endued with great strength.
+
+Challenging each other, O king, each desired to slay the other. And they rushed against each other like two mighty bulls in a cow-pen. They were like a couple of infuriated elephants or of angry mountains or of infant snakes of virulent poison or of all-destroying Yamas. Enraged with each other like Indra and Vritra, they looked like the sun and the moon in splendour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +423,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Filled with wrath, they resembled two mighty planets risen for the destruction of the world at the end of the Yuga. Both of them born of celestial fathers, and both resembling gods in beauty, they were of godlike energy. Indeed, they looked like the sun and the moon come of their own accord on the field of battle. Both of them endued with great might, both filled with pride in battle, they were armed with diverse weapons. Beholding those two tigers among men, those two heroes endued with the impetuosity of tigers, thy troops, O monarch, were filled with great joy. Seeing those two tigers amongst men, viz., Karna and Dhananjaya, engaged in battle, a doubt entered the hearts of all as to which of them would be victorious.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संशयः सर्वभूतानां विजये समपद्यत।  
@@ -380,6 +447,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both armed with superior weapons, and both well-practised in battle, both made the welkin resound with the slaps on their armpits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +473,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both possessed of great celebrity in consequence of prowess and might, they resembled the Asura Samvara and the chief of the celestials in respect of their skill in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ विश्रुतकर्माणौ पौरुषेण बलेन च।  
@@ -420,6 +497,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both equal to Kartavirya or Dasaratha's son in battle, both resembled Vishnu himself in energy or Bhava himself in fight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +523,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both had white steeds, O king, and both were borne on foremost of cars. Both of them, again, had foremost of drivers in that great battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ श्वेतहयौ राजन् रथप्रवरवाहिनौ।  
@@ -460,6 +547,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding, O monarch, those two great car-warriors looking resplendent on their cars, the bands of Siddhas and Charanas that came there became filled with wonder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +573,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Dhartarashtras then, O bull of Bharata's race, with their troops, encompassed the high-souled Karna, that ornament of battle, without losing any time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव पुत्रास्ततः कर्णं सबला भरतर्षभ।  
@@ -500,6 +597,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly the Pandavas headed by Dhrishtadyumna, filled with joy, encompassed that high-souled Partha who was unrivalled in battle. Karna became the stake, O monarch, of thy army in that battle, while Partha became the stake of the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +649,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The soldiers of both sides were as members of that assembly and became the spectators of that game.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तावकाः सर्वे यत्ताः सेनाप्रहारिणः।  
@@ -566,6 +673,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, as regards the parties engaged in that game of battle, either victory or defeat was certain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -633,6 +745,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those two then, Karna and Arjuna, for victory or the reverse, began the match between ourselves and the Pandavas both standing on the field of battle. Skilled in fight, the two heroes, O monarch, in that encounter, became highly enraged with each other and wished to slay each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तु स्थितौ महाराज समरे युद्धशालिनौ।  
@@ -652,6 +769,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desiring to take each other's life, like Indra and Vritra, O lord, they faced each other like two mighty comets of terrible form.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +801,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then in the sky, differences and disputes, accompanied with revilings, arose among the creatures there, O bull of Bharata's race, on the subject of Karna and Arjuna. All the inhabitants of the world, O sire, were heard to differ amongst themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्तरिक्षे साक्षेपा विवादा भरतर्षभ।  
@@ -699,6 +826,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods, the Danavas, the Gandharvas, the Pishacas, the Snakes, the Rakshasas, adopted opposite sides in that encounter between Karna and Arjuna. The welkin, O monarch, with all the stars, became anxious on Karna's account, while the wide earth became so on Partha's account, like the mother for her son. The rivers, the seas, the mountains, O best of men, the trees, the deciduous plants and herbs, took the side of the diadem-decked Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +911,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Asuras, Yatudhanas, the Guhyakas, O scorcher of foes, and ravens and other rangers of the sky, sided with Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुरा यातुधानाश्च गुह्यकाश्च परंतप ॥ ४० ॥  
@@ -810,6 +947,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the gems and precious jewels, the four Vedas with the histories as the fifth, the Upavedas, the Upanishads, with all their mysteries, and the compilations, and Vasuki, and Citrasena, and Takshaka, and Upatakshaka, and all the mountains, and all the offspring of Kadru with their children, all the great snakes endued with poison, and the Nagas, took the side of Arjuna. Airavata and his children, the offspring of Surabhi, the offspring of Vaisali, and the Bhogins sided with Arjuna. The smaller snakes all sided with Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -849,6 +991,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wolves and wild stags and all kinds of auspicious animals and birds were, O king, for victory to Partha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईहामृगा व्यालमृगा माङ्गल्याश्च मृगद्विजाः ॥ ४५ ॥  
@@ -882,6 +1029,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Vasus, the Maruts, the Sadhyas, the Rudras, the Vishvedevas and the Ashvinis, and Agni and Indra and Soma and Pavana, and the ten points of the compass, became the partisans of Dhananjaya, while all the Adityas sided with Karna. The vaishyas, the shudras, the Sutas, and those castes that were of a mixed origin, all, O king, adopted the side of Radha's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -917,6 +1069,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The celestials, however, with the pitris, and with all that were numbered with them as also with their followers, and Yama and Vaishravana and Varuna were on the side of Arjuna. The brahmanas, the kshatriyas, the sacrifices, and those gifts called dakshinas, were for Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवास्तु पितृभिः सार्धं सगणाः सपदानुगाः।  
@@ -944,6 +1101,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The pretas, and pishacas, many carnivorous animals and birds, the rakshasas with all the monsters of the sea, the dogs, and the jackals were for Karna. The diverse tribes of celestial and regenerate and royal rishis were for the son of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेताश्चैव पिशाचाश्च क्रव्यादाश्च मृगाण्डजाः ॥ ५० ॥  
@@ -970,6 +1132,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gandharvas headed by Tumvuru, O king, were on the side of Arjuna. With the offspring of Pradha and Mauni, the several classes of gandharvas and apsaras, and many wise sages, having for their vehicles wolves and stags and elephants and steeds and cars and foot, and clouds and the wind, came there for witnessing the encounter between Karna and Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1142,6 +1309,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods, the danavas, the gandharvas, the nagas, the yakshas, the birds, the great rishis versed in the Vedas, the pitris that subsist upon the gifts called svadha, and asceticism and the sciences, and the (celestial) herbs with diverse virtues, came, O monarch, and took up their stations in the welkin, making a great noise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवगन्धर्वा नागयक्षाः पतत्त्रिणः ॥ ५४ ॥  
@@ -1172,6 +1344,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Brahman, with the regenerate rishis and the Lords of creatures, and Bhava himself on his car, came to that part of the welkin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मा ब्रह्मर्षिभिः सार्धं प्रजापतिभिरेव च ॥ ५६ ॥  
@@ -1197,6 +1374,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding those two high-souled ones, Karna and Dhananjaya, about to encounter each other, Shakra himself said, "Let Arjuna vanquish Karna."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1224,6 +1406,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Surya, however, said, "Let Karna vanquish Arjuna. Indeed, let my son Karna, slaying Arjuna, gain the victory in this battle. Let my son, slaying Karna, win victory."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1255,6 +1442,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even thus did Surya and Vasava, those two foremost of personages, who were there and had adopted opposite sides, dispute with each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति सूर्यस्य चैवासीद् विवादो वासवस्य च।  
@@ -1276,6 +1468,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding those two high-souled ones, Karna and Dhananjaya, about to engage themselves in battle, the gods and the asuras adopted opposite sides. The three worlds with the celestial rishis and all the gods and all other creatures, trembled at the sight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेतौ तौ महात्मानौ दृष्ट्वा कर्णधनंजयौ।  
@@ -1295,6 +1492,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods were on the side of Partha, while the asuras were on that of Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1336,6 +1538,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus all creatures were interested in that encounter, siding with this or that leader of car-warriors, the Kuru or the Pandava hero.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोऽनयोर्विजयी देव कुरुपाण्डवयोधयोः ।  
@@ -1356,6 +1563,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the Self-born Lord of Creation (viz., Brahman), the gods urged him, saying, "Let, O god, the success of these two lions among men be equal. Let not the vast universe be destroyed in consequence of this encounter between Karna and Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1384,6 +1596,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Selfborn one, say but the word, let the success of these two be equal."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदुपश्रुत्य मघवा प्रणिपत्य पितामहम् ॥ ६६ ॥  
@@ -1409,6 +1626,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words, Maghavat, bowing down unto the Grandsire, represented this unto that god of gods, that foremost one of all intelligent beings, saying, "Formerly it was said by thy holy self that the two Krishnas are always sure to win victory. Let it be (now) as thou then saidest. Be gratified with me, O holy one!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1437,6 +1659,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this, Brahman and Isana replied unto the chief of the celestials, saying, 'The victory of the high-souled Vijaya is certain, of that Savyasaci who gratified the eater of sacrificial libations in the forest of Khandava and who, coming to heaven, rendered assistance to thee, O Sakra!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1469,6 +1696,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Karna is on the side of the Danavas. It is proper, therefore, that he should meet with defeat. By this, without doubt, the purposes of the gods will be achieved. One's own business, O chief of the celestials, should always be important.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णश्च दानवः पक्ष अतः कार्यः पराजयः ॥ ७० ॥  
@@ -1497,6 +1729,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The high-souled Phalguna, again, is devoted to truth and to morality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1538,6 +1775,13 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He must always be victorious, without doubt.
+
+He by whom the high-souled and holy god having the bull on his standard was gratified, why should not he, O thou of a hundred eyes, be victorious,--he, that is, who hath for the driver of his car that Lord of the universe, Vishnu himself?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य चक्रे स्वयं विष्णुः सारथ्यं जगतः प्रभुः।  
@@ -1557,6 +1801,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of great energy of mind and great strength, Partha is a hero, accomplished in arms and endued with ascetic merit. Possessed also of great energy of body, he beareth the entire science of weapons. Indeed, Partha hath every accomplishment. He ought to be victorious, since that would accomplish the purposes of the gods. In consequence of his greatness, Partha transgresses destiny itself, whether favourable or unfavourable, and when he does so, a great destruction of creatures takes place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1598,6 +1847,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the two Krishnas are excited with wrath, they show regard for nothing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिक्रमेच्च माहात्म्याद् दिष्टमप्यर्थपर्ययम् ।  
@@ -1622,6 +1876,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These two bulls among beings are the Creators of all real and unreal things.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1648,6 +1907,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These two are Nara and Narayana, the two ancient and best of Rishis. There is none to rule over them. They are rulers over all, perfectly fearless, they are scorchers of all foes. In heaven or among human beings, there is none equal to either of them. The three worlds with the celestial Rishis and the Charanas are behind these two.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरनारायणावेतौ पुराणावृषिसत्तमौ ।  
@@ -1669,6 +1933,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the gods and all creatures walk behind them. The entire universe exists in consequence of the power of these two. Let Karna, that bull among men, obtain these foremost of regions of bliss here. Let him obtain identity with the Vasus or the Maruts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1692,6 +1961,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let him, with Drona and Bhishma, be worshipped in heaven, for Vikartana's son is brave and is a hero.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णो लोकानयं मुख्यानाप्नोतु पुरुषर्षभः।  
@@ -1711,6 +1985,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the victory, however, belong to the two Krishnas."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1732,6 +2011,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After those two foremost ones among the gods (Brahman and Isana), said so, the deity of a 1,000 eyes, worshipping those words of Brahman and Isana and saluting all creatures himself said, "Ye have heard what has been said by the two gods for the benefit of the universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो देवदेवाभ्यां सहस्राक्षोऽब्रवीद् वचः।  
@@ -1751,6 +2035,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It will be even so and not otherwise. Stay ye then, with cheerful hearts."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1774,6 +2063,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of Indra, all creatures, O sire, became filled with wonder and applauded, O king, that deity. The celestials then showered diverse kinds of fragrant flowers and blew their trumpets.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति श्रुत्वेन्द्रवचनं सर्वभूतानि मारिष।  
@@ -1796,6 +2090,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the gods, the Danavas and the Gandharvas all waited there for witnessing that matchless single combat between those two lions among men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिदृक्षवश्चाप्रतिमं द्वैरथं नरसिंहयोः ।  
@@ -1815,6 +2114,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The two cars, O king, upon which Karna and Arjuna were stationed, had white steeds yoked unto them both.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1842,6 +2146,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And both had excellent standards, and both produced a loud rattle. Many foremost of heroes, approaching the brave Vasudeva and Arjuna as also Shalya and Karna, began each to blow his conch. The battle then commenced (between the two warriors), overwhelming all timid persons with fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समागता लोकवीराः शंखान् दध्मुः पृथक् पृथक्।  
@@ -1861,6 +2170,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fiercely they challenged each other like Sakra and Samvara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1902,6 +2216,13 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The standards of the two heroes, perfectly bright, looked exceedingly beautiful on their cars, like the planets Rahu and Ketu risen in the firmament at the time of the universal dissolution.
+
+The elephant's rope on Karna's banner, looking like a snake of virulent poison and made of jewels and gems and exceedingly strong and resembling the bow of Indra, looked resplendent (as it waved in the air).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णस्याशीविषनिभा रत्नसारमयी दृढा ।  
@@ -1928,6 +2249,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That foremost of apes, again, belonging to Partha, with jaws wide open and terrible, and difficult of being gazed at, like the sun himself, inspired fear by his formidable teeth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कपिश्रेष्ठस्तु पार्थस्य व्यादितास्य इवान्तकः।  
@@ -1949,6 +2275,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The impetuous Ape on the standard of the wielder of Gandiva, becoming desirous of battle, rushed from his station and fell upon Karna's standard. Endued with great impetuosity, the Ape, darting forward, struck the elephant's rope with his nails and teeth, like Garuda falling upon a snake. Decked with rows of little bells, hard as iron, and resembling the fatal noose (in the hands of Yama or Varuna), the elephant's rope, filled with wrath, closed with the Ape. Thus in that fierce single combat between those two heroes, which was the result of what had been settled at the time of the match at dice, their standards first battled with each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1992,6 +2323,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile the steeds of the one neighed at the steeds of the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्घोरतरे युद्धे द्वैरथे द्यूत आहिते।  
@@ -2018,6 +2354,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The lotus-eyed Keshava pierced Shalya with his keen glances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हया हयानभ्यहेषन् स्पर्धमानाः परस्परम्।  
@@ -2037,6 +2378,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The latter also cast similar glances at the former.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2059,6 +2405,13 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vasudeva, however, vanquished Shalya with those glances of his, while Dhananjaya, the son of Kunti, vanquished Karna with his glances.
+
+Then the Suta's son, smilingly addressing Shalya, said, "If Partha by any means slays me in battle today, tell me truly, O friend, what thou wilt do after that." Shalya answered, saying, "If thou art slain, I myself will slay both Krishna and Dhananjaya."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2112,6 +2465,13 @@ _शल्यने कहा—_ कर्ण! यदि श्वेतवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Once more the ruler of the Madras said, "If, O Karna, the white steeded Arjuna slays thee in battle today, I myself, on a single car, will slay both Madhava and Phalguna.'"
+
+"Sanjaya continued, 'Arjuna also asked Govinda a similar question. Krishna, however, smiling, said unto Partha these words of grave import, "The Sun himself may fall down from his place, the Earth herself may split into a 1,000 fragments; fire itself may become cold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव तु गोविन्दमर्जुनः प्रत्यभाषत।  
@@ -2131,6 +2491,11 @@ _संजय कहते हैं—_ राजन्! इसी प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Still Karna will not be able to slay thee, O Dhananjaya!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2172,6 +2537,11 @@ _संजय कहते हैं—_ राजन्! इसी प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, however, any such occurrence takes place, know then that the destruction of the universe will be at hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति कृष्णवचः श्रुत्वा प्रहसन् कपिकेतनः।  
@@ -2193,6 +2563,11 @@ _संजय कहते हैं—_ राजन्! इसी प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards myself, I will, using my bare arms, slay both Karna and Shalya in battle." Hearing these words of Krishna, the ape-bannered Arjuna, smiling, replied unto Krishna who was never fatigued with exertion, saying, "Shalya and Karna, united together, are not a match for myself alone, O Janardana! Thou shalt today, O Krishna, behold Karna with his standard and banners with Shalya and his car and steeds, with his umbrella and armour and darts and shafts and bow, cut in pieces with my shafts in battle. Thou shalt today behold him with his car and steeds and darts and armour and weapons, reduced to dust like a tree in the forest crushed by a tusker. Today the widowhood of the wives of Radha's son is at hand. Verily, they must have in their (last night's) dreams seen signs of approaching evil, O Mahadeva! Verily, thou shalt today see the wives of Karna become widows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2258,6 +2633,11 @@ _संजय कहते हैं—_ राजन्! इसी प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I cannot restrain my wrath at what was done before now by this fool of little foresight when he beheld Krishna dragged to the assembly and when laughing at us he abused us repeatedly in vile words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रष्टासि ध्रुवमद्यैव विधवाः कर्णयोषितः।  
@@ -2288,6 +2668,11 @@ _संजय कहते हैं—_ राजन्! इसी प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Today, O Govinda, thou shalt behold Karna crushed by me like a tree with its load of flowers crushed by an infuriated elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य द्रष्टासि गोविन्द कर्णमुन्मथितं मया।  
@@ -2307,6 +2692,11 @@ _संजय कहते हैं—_ राजन्! इसी प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Today, O slayer of Madhu, thou shalt, after Karna's fall, hear those sweet words, 'By good luck, O thou of Vrishni's race, victory hath been thine!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2328,6 +2718,11 @@ _संजय कहते हैं—_ राजन्! इसी प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shalt today comfort the mother of Abhimanyu with a lighter heart for having paid thy debt to the foe. Today thou shalt, filled with joy, comfort thy paternal aunt Kunti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्याभिमन्युजननीं प्रहृष्टः सान्त्वयिष्यसि ।  
@@ -2347,6 +2742,11 @@ _संजय कहते हैं—_ राजन्! इसी प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Today thou shalt, O Madhava, comfort Krishna of tearful face and king Yudhishthira the just with words sweet as nectar."'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

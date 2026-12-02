@@ -96,6 +96,13 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'The snake-sacrifice then commenced according to due form. And the sacrificial priests, competent in their respective duties according to the ordinance, clad in black garments and their eyes red from contact with smoke, poured clarified butter into the blazing fire, uttering the appropriate mantras. And causing the hearts of all the snakes to tremble with fear, they poured clarified butter into the mouth of Agni uttering the names of the snakes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कम्पयन्तश्च सर्वेषामुरगाणां मनांसि च।  
@@ -127,6 +134,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the snakes thereupon began to fall into the blazing fire, benumbed and piteously calling upon one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्पाः समापेतुः प्रदीप्ते हव्यवाहने।  
@@ -146,6 +158,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And swollen and breathing hard, and twining each other with their heads and tails, they came in large numbers and fell into the fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -167,6 +184,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The white, the black, the blue, the old and the young--all fell alike into the fire, uttering various cries.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेताः कृष्णाश्च नीलाश्च स्थविराः शिशवस्तथा।  
@@ -186,6 +208,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those measuring a krosa, and those measuring a yojana, and those of the measure of a gokarna, fell continuously with great violence into that first of all fires. And hundreds and thousands and tens of thousands of snakes, deprived of all control over their limbs, perished on that occasion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +258,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And amongst those that perished, there were some that were like horses, other like trunks of elephants, and others of huge bodies and strength like maddened elephants Of various colours and virulent poison, terrible and looking like maces furnished with iron-spikes, of great strength, ever inclined to bite, the snakes, afflicted with their mother's curse, fell into the fire.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

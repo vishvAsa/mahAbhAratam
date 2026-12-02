@@ -40,6 +40,11 @@ title = "67 इन्द्रियाणां हि"
 
 2.67 That mind, which is allowed by a person to be submissive to, i.e., allowed to go after the senses which go on operating, i.e., experiencing sense-objects, such a mind loses its inclination towards the pure self. The meaning is that it gets inclined towards sense-objects. Just as a contrary wind forcibly carries away a ship moving on the waters, in the name manner wisdon also is carried away from such a mind. \[The idea is that the pursuit of sense pleasures dulls one's spiritual inclination, and the mind ultimately succumbs to them unresisting.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whose mind is permitted to rove after the rambling senses, that mind verily steals him of his intelligence (or wisdom), like the wind, the ship in the waters.'
+</details>
 </details>
 
 </div>
@@ -144,9 +149,27 @@ Lord concludes thus:
 मनःस्थैर्य इति सूचितम्।
 </details>
 
+
 <details><summary>रामरायः - ६७</summary>
 
 इन्द्रियाणामिति। इन्द्रियाणां स्वविषयेषु चरतां सतां, यद्वा चरतामिन्द्रियाणामिति कर्मणि षष्ठी। चरन्ति इन्द्रियाणीत्यर्थः। यदिति मनसो विशेषणम्। सांयात्रिकाः पोतवणिजः। विषयविषयां शब्दादिविषयां प्रज्ञाम्॥६७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+For, the mind which yields to the roving senses carries away his knowledge, as the wind (carries away) a ship on water.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इन्द्रियाणामिति । हि यस्मात्कारणादिन्द्रियाणां श्रोत्रादीनां वागादीनां च स्वस्वविषयेषु चरतां सतां लोकशास्त्रविषयकर्मवासनाभिरावष्टं यन्मनोऽनुविधीयते विदुषा तत्तदिच्छावता स्वेच्छानुरूपं प्रवर्त्यते तदेव मनः अम्भसि नदीजले वायुर्नावमिवान्य स्ववासनानुरूपं प्रवर्तमानस्यान्य विदुषः प्रज्ञां आत्मानात्मविवेकबुद्धिं हरति संहरति । अत्रायमभिप्रायः । नद्याः परपारं गच्छन्तीं नौकां प्रतिकूलो वायुर्गृहीत्वा महाऽऽवर्ते तां पातयति, जलेनार्या वा मजयति, महापाषाणेनाभिहत्य भङ्गयति, पुनरपारं वा विषमस्थानं वा गमयति, सर्वथाऽनर्थवतीमेव करोति यथा, तथा विदुषोऽपि प्रज्ञां विवेकबुद्धिमनावृत्तिवासनाभिरुच्चावचाभिराकृष्टं मनो विषये वा कर्मणि वा योगे वाप्युपास्तौ वा व्यवहारे वान्यत्र वा नानयित्वा वायुर्नावमिव विध्वंसयतीत्यर्थः ।  
+यस्माद्रागद्वेषलोभमोहादिदोषैरवेन्द्रियप्रवृत्तिस्तया समाध्यभावस्तेन ज्ञानाभावस्तेनैव ब्रह्मणि स्वात्मन्यहंभावाभावस्तस्मात् मुक्त्यभावस्ततः सुखाभावश्चैवमनर्थव्रातापातो रागद्वेषादिभिरिन्द्रियनिग्रहमकृत्वा बहिःप्रवृत्तस्य ज्ञानिनोऽपि तस्मादिन्द्रियग्रामं रागादिभिर्वियोज्य सम्यङ् निगृह्य च मुमुक्षोर्यतेर्विदेहमुक्त्यै समाधिरवश्यं कर्तव्य इति सूचयितुमाह--
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इन्द्रियाणामिति । स्वार्थेषु निरङ्कुशं चरतां चक्षुरादीनां सर्वेषामिन्द्रियाणां यन्मनो ऽन्तःकरणमनुविधीयते, इन्द्रियवशं प्राप्य तदनुकूलतया प्रवर्तत इत्यर्थः । अस्य मुमुक्ष्वाभासस्य तन्मनः श्रुत्याचार्यप्रसादात्तात्मानात्मविवेकजां प्रज्ञां वायुरम्भसि समुद्रे ऽकुशलकर्णधाराधिष्ठितां नावमिव हरति । हि यस्मादेवं तस्माद्विक्षिप्तचित्तस्य ब्रह्मात्मबुद्धिभावनाशान्तिसुखानि न सिध्यन्तीत्यर्थः ।  
+यततो ह्यपीत्यारभ्योपपादितमर्थमुपसंहरति—
 </details>
 </details>
 
@@ -178,6 +201,11 @@ Lord concludes thus:
 **उत्पन्नस्यापी**ति। चित्तनिरोधरहितश्रवणमनने अपि न ध्यानोपयोगिनौ
 तत्त्वनिश्चयवेदार्थनियमौ कुरुत इति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That the mind is made to follow the wandering senses sends his understanding adrift, even as the wind does the vessel upon the waters.
+</details>
 </details>
 
 </div>
@@ -187,12 +215,18 @@ Lord concludes thus:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.66 2.70॥ रागद्वेषेत्यादि प्रतिष्ठितेत्यन्तम्। यस्तु मनसो नियामकः स विषयान् सेवमानोऽपि न क्रोधादिकल्लोलैरभिभूयते इति स एव स्थितप्रज्ञो योगीति तात्पर्यम्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.67 See Comment under 2.68
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इन्द्रियाणां हि चरतां यन्मनोऽनुविधीयते ।  
+तदस्य हरति प्रज्ञां वायुर्नावमिवाम्भसि ॥ ६९ ॥
 </details>
 </details>
 
@@ -274,6 +308,16 @@ carries away his discrimination, as the wind (carries away) a boat on the waters
 2.67 इन्द्रियाणाम् senses; हि for; चरताम् wandering; यत् which; मनः
 mind; अनुविधीयते follows; तत् that; अस्य his; हरति carries away;
 प्रज्ञाम् discrimination; वायुः the wind; नावम् boat; इव like; अम्भसि in the water.Commentary The mind which constantly dwells on the sensual objects and moves in company with the senses destroys altogether the discrimination of the man. Just as the wind carries away a boat from its course; so also the mind carries away the aspirant from his spiritual path and turns,him towards the objects of the senses.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whichever of the wandering senses the mind follows, that one carries away his wisdom as the wind a ship on the sea.
+</details>
+
+<details><summary>Telang</summary>
+
+For the heart which follows the rambling senses leads away his judgment, as the wind leads a boat astray upon the waters.
 </details>
 </details>
 

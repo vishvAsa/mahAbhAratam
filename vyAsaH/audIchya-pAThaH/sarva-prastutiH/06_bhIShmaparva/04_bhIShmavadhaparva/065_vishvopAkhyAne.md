@@ -54,6 +54,11 @@ _धृतराष्ट्र बोले—_ संजय! पाण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said, 'Hearing of those feats of the sons of Pandu which are incapable of being achieved by the gods themselves, my heart, O Sanjaya, is filled with fear and wonder. Hearing also of the humiliation of my sons in every way, great hath been my anxiety as to the consequence that will ensue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्राणां च पराभावं श्रुत्वा संजय सर्वशः।  
@@ -73,6 +78,11 @@ _धृतराष्ट्र बोले—_ संजय! पाण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The words uttered by Vidura will, no doubt, consume my heart. Everything that hath happened seemeth to be due to Destiny, O Sanjaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _धृतराष्ट्र बोले—_ संजय! पाण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The combatants of the Pandava army are encountering and smiting those best of warriors having Bhishma for their head, those heroes conversant with every weapon. What ascetic penances have been performed by the high-souled and mighty sons of Pandu, what boon hath they obtained, O son, or what science is known to them, in consequence of which, like the stars in the firmament, they are undergoing no diminution?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र भीष्ममुखान्‌ सर्वान् शस्त्रज्ञान्‌ योधसत्तमान्।  
@@ -113,6 +128,11 @@ _धृतराष्ट्र बोले—_ संजय! पाण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I cannot bear it that my army should be repeatedly slaughtered by the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +154,11 @@ _धृतराष्ट्र बोले—_ संजय! पाण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The divine chastisement, highly severe, both fallen on me alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन क्षयं न गच्छन्ति दिवि तारागणा इव।  
@@ -154,6 +179,11 @@ _धृतराष्ट्र बोले—_ संजय! पाण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me everything truly, O Sanjaya, about that for which the sons of Pandu have become unslayable and mine slayable. I do not see the other shore of this (sea of) distress. I am like a man desirous of crossing the vastly deep ocean with my two arms alone. I certainly think that a great calamity hath overtaken my sons. Without doubt, Bhima will slay all my sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +238,11 @@ _धृतराष्ट्र बोले—_ संजय! पाण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not see that hero who is able to protect my sons in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्राणां व्यसनं मन्ये ध्रुवं प्राप्तं सुदारुणम् ॥ ९ ॥  
@@ -234,6 +269,11 @@ _धृतराष्ट्र बोले—_ संजय! पाण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The death of my sons in this battle, O Sanjaya, is certain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि पश्यामि तं वीरं यो मे रक्षेत् सुतान् रणे॥१०॥  
@@ -259,6 +299,11 @@ _धृतराष्ट्र बोले—_ संजय! पाण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee, therefore, O Suta, to tell me, who asketh thee, everything about the true cause of all these.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +337,15 @@ _धृतराष्ट्र बोले—_ संजय! पाण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding his own troops retreating from battle, what did Duryodhana do? And what old Bhishma and Drona, and Kripa, and Suvala's son, and Jayadratha, and that mighty bowman, viz., Drona's son and Vikarna of great strength do? When also, O thou of great wisdom, my sons turned back from the fight, what O Sanjaya, became the resolve of those high-souled warriors?" [^g6_6_65_1_n1]
+
+[^g6_6_65_1_n1]: The Bengal reading parantapa is a mistake for kathanchana.
+
+Sanjaya said, "Listen, O king, with attention, and having listened, let it go to thy heart. Nothing (in this) is the result of incantation, nothing the result of illusion of any king. Nor have the sons of Pandu created any new terrors. They are endued with might; and they are fighting by fair means in this battle. Desirous of high fame, the sons of Pritha always do every act, including even the support of their lives, agreeably to the way of morality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +405,11 @@ _संजयने कहा—_ महाराज! सावधान हो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with every kind of prosperity, and possessed of great strength, they never desist from battle, keeping their eyes on righteousness. And victory is there where righteousness is. It is for this, O king, that the sons of Pritha are unslayable in battle and always victorious. Thy sons are of wicked souls and are addicted to sinfulness. They are cruel and wedded to mean acts. It is for this that they are being weakened in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वै विभीषिकां कांचिद् राजन् कुर्वन्ति पाण्डवाः।  
@@ -391,6 +450,11 @@ _संजयने कहा—_ महाराज! सावधान हो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy sons, O king, like despicable men, did many cruel and deceitful acts to the sons of Pandu. Disregarding, however, all those offences of thy sons, the sons of Pandu always concealed those acts, O elder brother of Pandu. Thy sons also, O king, on numerous occasions humiliated the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते युद्धान्निवर्तन्ते धर्मोपेता महाबलाः।  
@@ -411,6 +475,11 @@ _संजयने कहा—_ महाराज! सावधान हो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let them now reap the terrible fruit, like poison, of that persistent course of sinfulness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +510,11 @@ _संजयने कहा—_ महाराज! सावधान हो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That fruit should be enjoyed by thee also, O king, with thy sons and kinsmen, since thou, O king, could not be awakened even though counselled by thy well-wishers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,6 +600,11 @@ _संजयने कहा—_ महाराज! सावधान हो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Repeatedly forbidden by Vidura, by Bhishma, by the high-souled Drona, and by myself also thou didst not understand, rejecting our words intended for thy good and worthy of thy acceptance, like a sick man rejecting the medicine prescribed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरेणाथ भीष्मेण द्रोणेन च महात्मना।  
@@ -552,6 +631,11 @@ _संजयने कहा—_ महाराज! सावधान हो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Accepting the views of thy sons thou hadst regarded the Pandavas as already vanquished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाक्यं हितं च पथ्यं च मर्त्याः पथ्यमिवौषधम्।  
@@ -577,6 +661,11 @@ _संजयने कहा—_ महाराज! सावधान हो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen again, O king, to what thou hast asked me, viz., the true cause, O chief of the Bharatas, of the victory of the Pandavas. I will tell thee whit I have heard, O chastiser of foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +696,13 @@ _संजयने कहा—_ महाराज! सावधान हो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana had asked the grandsire this very question. Beholding his brothers, all mighty car-warriors, vanquished in battle, thy son Duryodhana, O Kaurava, with heart confounded with grief, repairing with humility during the night to the grandsire possessed of great wisdom, asked him this question. Listen to me, O monarch, about it all. [^g6_6_65_2_n1]
+
+[^g6_6_65_2_n1]: 'Kimpaca' is a species of cucurbitaceous plant. To avoid periphrasis I render it poison.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -647,6 +743,11 @@ _संजयने कहा—_ महाराज! सावधान हो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Duryodhana said, 'Drona and thou, and Salya, and Kripa, and Drona's son, and Kritavarman the son of Hridika, and Sudakshina the ruler of the Kamvojas, and Bhurisravas, and Vikarna, and Bhagadatta of exceeding prowess, are all regarded as mighty car-warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +800,11 @@ _दुर्योधनने पूछा—_ पितामह! आप, द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of these, again, are high-born, and prepared to throw away their lives in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र मे संशयो जातस्तन्ममाचक्ष्व पृच्छतः।  
@@ -749,6 +855,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is my opinion that these are a match for even the three worlds (united together).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रियतां पाण्डवैः सार्धं शमो भरतसत्तम।  
@@ -768,6 +879,13 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even all the warriors of the Pandava army (united together) cannot bear your prowess. A doubt has arisen in my mind. Explain it to me who enquireth of thee. Who it is, relying on whom the Pandavas are vanquishing us repeatedly.'
+
+"Bhishma said, 'Listen, O king, to the words that I will speak unto thee, O thou of Kuru's race. Frequently wert thou addressed by me to the same effect but thou didst not do what I said. Let peace be made with the Pandavas, O best of the Bharatas. I regard this to be beneficial both to the world and thee, O lord. Enjoy this earth, O king, with thy brothers and be happy, gratifying all thy well-wishers and delighting thy kinsfolk. Although I cried myself hoarse before this, thou didst not yet listen to me, O sire. Thou hadst always disregarded the sons of Pandu. The effect of all that hath now overtaken thee. Listen also, O king, from me as I speak of it, O Lord, to the reason why the Pandavas, whose achievements tire them not, are unslayable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -815,6 +933,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is not, was not, will not be, the being in all the worlds who would or will be able to vanquish the sons of Pandu who are all protected by the wielder of Saranga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्च हेतुरवध्यत्वे तेषामक्लिष्टकर्मणाम् ।  
@@ -835,6 +958,13 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen truly, O thou that art conversant with morality, to that ancient history which was recited to me by sages of souls under control. In days of yore, all the celestials and the Rishis, united together, waited reverentially on the Grandsire upon the mountains of Gandhamadana. And the Lord of all creatures, seated at his case in their midst, beheld an excellent car stationed in the firmament, blazing with effulgence.
+
+Having ascertained (everything about it) by meditation, joining his hands with restrained heart, Brahman, with delighted soul, made his salutations to the highest Divine Being. And the Rishis and the celestials, beholding in the firmament (the form thus) displayed, all stood up with joined hands, their eyes fixed on that wonder of wonders.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +992,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Worshipping him duly, Brahma, the foremost of all conversant with Brahman, the Creator of the universe, acquainted with the highest morality, uttered these high words: Thou art the Glory of the Universe for thy form. Thou art the Lord of the Universe. O thou whose protection extendeth through the whole Universe, O thou that hath the Universe for thy work, O thou that hath thy soul under control, Thou art the Supreme Master of the Universe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -985,6 +1120,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art Vasudeva. Therefore, I seek refuge in Thee that art the soul of Yoga and the highest Divinity. Victory to Thee that art the Supreme God of the Universe. Victory to Thee that art ever employed in the good of the worlds. Victory to Thee that art the Lord of Yoga. Thee that art all-powerful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वावसुर्विश्वमूर्तिर्विश्वेशो  
@@ -1006,6 +1146,13 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Victory to Thee that art prior, and subsequent to Yoga. Having the lotus springing from thy navel, and having large expansive eyes, victory to Thee that art Lord of Lords of the Universe. O Lord of the Past, the Present, and the Future, victory to Thee that art the embodiment of gentleness. Thee that art the sun of suns.
+
+O thou that art the receptacle of untold attributes, victory to Thee that art the refuge of all things.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1029,6 +1176,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art Narayana, thou art incapable of being understood, victory to Thee that art the wielder of the bow called Saranga. Victory to Thee that art endued with every attribute, O thou that hast the Universe for thy form, O thou that art ever hale.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पद्मगर्भ विशालाक्ष जय लोकेश्वरेश्वर।  
@@ -1050,6 +1202,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Lord of the Universe, O thou of mighty arms, victory to Thee that art always ready for benefitting the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1091,6 +1248,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O great Snake, O huge Boar, O first Cause, O thou of tawny locks, victory to Thee that art Almighty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यक्ताव्यक्तामितस्थान नियतेन्द्रिय सत्क्रिय ।  
@@ -1130,6 +1292,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of yellow robes, O Lord of the cardinal and the subsidiary points of the compass, O thou that hast the Universe for thy abode, O thou that art Infinite, O thou that hast no decay, O thou that art the Manifest, O thou that art the Unmanifest, O thou that art the immeasurable Space, O thou that hast all thy senses under control, O thou that always achievest what is good, O thou that art immeasurable, O thou that alone knowest thy own nature, victory to Thee that art deep, O thou that art the giver of all wishes, O thou that art without end, O thou that art known as Brahma, O thou that art Eternal, O thou that art the Creator of all creatures, O thou that art ever successful, O thou whose acts always display wisdom, O thou that art conversant with morality, O thou that givest victory, O thou of mysterious Self, O thou that art the Soul of all Yoga, O thou that art the Cause of everything that hath sprung into existence, O thou that art the knowledge of the selves of all beings, O Lord of the worlds, victory to thee that art the Creator of all beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1183,6 +1350,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou that hath thyself for thy origin, O thou that art highly blessed, O thou that art the Destroyer of everything, O thou that art the inspirer of all mental thoughts, victory to Thee that art dear to all conversant with Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निसर्गसर्गनिरत कामेश परमेश्वर ।  
@@ -1223,6 +1395,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou that art busy in creation and destruction, O controller of all wishes, O Supreme Lord, O thou that art the Cause of Amrita, O thou that art All-existent, O thou that art the first that appears at the end of the Yuga, O thou that art the giver of victory, O Divine Lord of the Lord of all creatures, O thou that hast the lotus springing from thy navel, O thou of mighty strength, O thou that art sprung from Thyself, O thou that art the great elements in their primeval state, O thou that art the soul of all (religious) rites, victory to Thee that givest all. The goddess Earth represents thy two feet, the cardinal and the subsidiary directions thy arms, and the heavens thy head. I am thy form, the celestials constitute thy limbs, and the Sun, the moon are thy two eyes. Ascetic austerities and Truth born of morality and (religious) rites, constitute thy strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पादौ तव धरा देवी दिशो बाहू दिवं शिरः।  
@@ -1242,6 +1419,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fire is thy energy, the wind is thy breath, and the waters have sprung from thy sweat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1263,6 +1445,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The twins Aswins constitute thy ears, and the goddess Saraswati is thy tongue. The Vedas are thy Knowledge, and upon thee resteth this Universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्विनौ श्रवणौ नित्यं देवी जिह्वा सरस्वती।  
@@ -1282,6 +1469,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Lord of Yoga and Yogins, we do not know thy extent, thy measure, thy energy, thy prowess, thy might, thy origin. O God, O Vishnu, filled with devotion in thee, and depending upon thee with vows and observances, we ever worship Thee as the highest Lord, the God of gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1305,6 +1497,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Rishis, the gods, Gandharvas, the Yakshas, the Rakshasas, the Pannagas, the Pisachas, human beings, beasts, birds, reptiles,--all these were created by me on Earth through Thy grace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1367,6 +1564,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou having the lotus springing from thy navel, O thou of large expansive eyes, O Krishna, O Dispeller of all woe, Thou art the Refuge of all creatures, and Thou art their Guide. Thou hast the Universe for thy mouth. Through thy grace, O Lord of the gods, the gods are ever happy. Through thy grace the Earth hath always been freed from terrors. Therefore, O thou of large eyes, take birth in the race of Yadu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवी निर्भया देव त्वत्प्रसादात् सदाभवत्।  
@@ -1387,6 +1589,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For the sake of establishing righteousness, for slaying the sons of Diti, and for upholding the Universe, do what I have said, O Lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मसंस्थापनार्थाय दैत्यानां च वधाय च।  
@@ -1406,6 +1613,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Vasudeva, that which is thy supreme mystery, that, O Lord hath been sung by me through Thy grace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1433,6 +1645,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having created the divine Sankarshana out of thy own Self by Thyself, thou didst then, O Krishna, create Thyself as Pradyumna born of thyself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सृष्ट्वा संकर्षणं देवं स्वयमात्मानमात्मना।  
@@ -1459,6 +1676,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From Pradyumna thou didst then create Aniruddha who is known as the eternal Vishnu. And it was Aniruddha who created me as Brahma, the upholder of the Universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रद्युम्नादनिरुद्धं त्वं यं विदुर्विष्णुमव्ययम्।  
@@ -1479,6 +1701,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Created out of Vasudeva's essence I have, therefore, been created by thee. Dividing Thyself into portions, take birth, O Lord, among human beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1507,6 +1734,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And slaughtering the Asuras there for happiness of all the worlds, and establishing righteousness, and winning renown, Thou wilt again truly attain to Yoga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रासुरवधं कृत्वा सर्वलोकसुखाय वै।  
@@ -1526,6 +1758,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The regenerate Rishis on Earth and the gods, O thou of infinite prowess, devoted to thee, sing of thy wonderous Self under those names that belong to thee. O thou of excellent arms, all classes of creatures rest on thee, having taken refuge in Thee, thou giver of boons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1548,6 +1785,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! नर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The regenerate ones sing Thee as the world's bridge, having no beginning, middle and end, and as possessed of unlimited Yoga.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

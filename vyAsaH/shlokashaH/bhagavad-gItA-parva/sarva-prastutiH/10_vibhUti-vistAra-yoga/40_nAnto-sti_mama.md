@@ -40,6 +40,11 @@ title = "40 नान्तोऽस्ति मम"
 
 10.40 There is no limit to the divine and auspicious manifestations of My will to rule. But it has been described to some extent by Me in brief by means of a few illustrations.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'There is no end, Parantapa! of My Glories, Divine. As for this account of My Glories, I have but given (thee) a summary.footnote{Vide Bh: Gī: VII-8-9.}
+</details>
 </details>
 
 </div>
@@ -101,11 +106,29 @@ illustration, partially.
 प्रोक्तो विभूतेर्विस्तरो विस्तारो मया।
 </details>
 
+
 <details><summary>रामरायः - ४०</summary>
 
 नेति। अन्तः अवधिः, इयत्तेति यावत्। घटोऽहं पटोऽहम् अश्माऽहं मृत्तिकाऽहमित्येवं मम विभूतिः सर्वां वक्तुमहमपि न शक्नोमि, अनन्तत्वाद् विभूतीनाम्। परन्तु सर्वाः अहं जानामि, सर्वज्ञत्वात्। अन्ये तु ज्ञातुमपि न शक्नुवन्ति, किञ्चिज्ज्ञत्वादिति भावः। एकदेशेनेति। कासाञ्चित् प्रधानविभूतीनां ग्रहणेनेति भावः। विभूतेरिति जात्येकवचनम्। विभूतीनामित्यर्थः॥४०॥
 
 [[५२०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+There is no end of My heavenly Glories, O harasser of thy foes; but the details of My Glory have been declared only by way of instance.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नान्तोऽस्तीति । निर्विशेषे परे ब्रह्मणि स्वविकारैर्महदादिभिः साकमाविर्भावतिरोभावाभ्यां दीव्यति क्रीडतीति दिव्या त्रिगुणात्मिका माया ततो जाता दिव्या विभूतयस्तासां दिव्यानां मम ब्रह्मणो विभूतीनामन्तो नास्ति मन्मायाशक्तीनां तद्विकाराणां चानन्तत्वान्मम विभूतयोऽनन्तास्तत्तस्तासामन्त इयत्ता नास्तीत्यर्थः । ननु ऽआदित्यानामहं विष्णुःऽ इत्यादिना कथमुक्तमित्यत आह— एष इति । य इदानीं ते विभूतेर्विस्तरो मया प्रोक्तः स एष तूद्देशतस्त्वामुद्दिश्य संक्षेपेण प्रोक्तो नतु विस्तरेण । मम ब्रह्मणो विभूतिः साकल्येन शतकोटिकल्पैरपि वक्तुं ज्ञातुं च न शक्यत इत्यर्थः ।  
+नन्वेवं चेत्तर्हि तव विभूतिविशेषः सर्वत्र कथं ज्ञातव्य इत्याकाङ्क्षायां वक्ष्यमाणलक्षणैर्ज्ञातव्य इत्याशयेनाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नान्त इति । हे परंतप ! ममेश्वरस्य दिव्यानां विभूतीनामप्राकृतानाम् अन्तः इयत्तेति परिमितिः परिच्छेदो नास्ति, अनन्तत्वेन साकल्यतो वक्तुमशक्यत्वात् । तर्हि स्वविभूतेः विस्तरः कथं प्रपञ्चित इति तत्राह—एष इति । विभूतेरुद्देशतः एष विस्तरस्तु संक्षिप्य मया प्रोक्तः ।  
+अनुक्ता अपि विभूतीः साकल्येन कथयति—यद्यदिति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -123,6 +146,11 @@ illustration, partially.
 
 ॥10.40॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+There is no limit to My wonderful glories, O Parantapa; this has been declared but by way of instances; and this (the following) extensive description is also given by Me.
+</details>
 </details>
 
 </div>
@@ -132,12 +160,26 @@ illustration, partially.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.40 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. २३९) नान्तोऽस्ति मम दिव्यानां विभूतीनां परन्तप ।  
+एष तूद्देशतः प्रोक्तो विभूतेर्विस्तरो मया ॥ ४० ॥
+
+मम संबन्धिनीनां दिवो  
+मद्धृदयाकाशादुद्भूतानामपर्यन्तसर्वपदार्थव्यवस्थितानां  
+विभूतीनां निजशक्तिविजृम्भमाणानाम् अन्तः अवधिर्न विद्यते । एष तु  
+इह प्रकरणे उद्देशतः कस्यचित् धर्मस्य कीर्तनात् विभूतेः  
+स्वविभवस्य विस्तरः प्रसरः कथितः ॥ ४० ॥
+
+संग्रहतस्तु इदं स्वविभूतिविज्ञानाय ब्रवीमि -
 </details>
 </details>
 
@@ -213,6 +255,16 @@ illustration, partially.
 particulars; मया by Me.Commentary It is impossible for anyone to describe or know the exact extent of the divine gloreis of the Lord.
 There is no limit to His powers or glories. What could be expressed of Him is nothing when compared to His infinte glories.Parantapa Scorcher of foes -- he who burns the internal enemies; lust; anger; greed;
 deluion; etc.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O tormentor of foes, there is no end to My divine glories; these details of My glories I have only stated in brief.
+</details>
+
+<details><summary>Telang</summary>
+
+O terror of your foes! there is no end to my divine emanations.
 </details>
 </details>
 

@@ -74,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Disregarding these words of grave import, spoken by his mother, Duryodhana went away, in anger, from that place to the presence of wicked persons. And wending away from the court, the Kuru prince began to consult with Suvala's royal son, Sakuni, most clever in dice. And this was the resolution which Duryodhana and Karna and Suvala's son Sakuni, with Dussasana as their fourth, arrived at, 'This Janardana, quick in action, seeketh, with the king Dhritarashtra and Santanu's son, to seize us first.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्य कर्णस्य शकुनेः सौबलस्य च।  
@@ -95,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We, however, shall forcibly seize this tiger among men, Hrishikesa, first, like Indra forcibly seizing Virochana's son (Vali).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing that this one of Vrishni's race hath been seized, the Pandavas will lose their heart and become incapable of exertion, like snakes whose fangs have been broken. This mighty-armed one is, indeed, the refuge and protection of them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा गृहीतं वार्ष्णेयं पाण्डवा हतचेतसः।  
@@ -143,6 +158,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If this grantor of wishes, this bull of all the Satwatas, be confined, the Pandavas with the Somakas will become depressed and incapable of any exertion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +190,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, disregarding Dhritarashtra's cries, we will seize even here this Kesava, who is quick in action, and then fight with the foe.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +226,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After those sinful men of wicked souls had come to this sinful resolution, highly intelligent Satyaki, capable of reading the heart by signs, soon came to know of it. And because of that knowledge, he soon issued out of the court, accompanied by Hridika's son (Kritavarman).
+
+And Satyaki addressed Kritavarman, saying, 'Array the troops soon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +289,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And accoutred in mail and with thy troops arrayed for battle, wait thou at the entrance of the court, till I represent this matter unto Krishna, unwearied by exertion.' Saying this, that hero re-entered the court, like a lion entering a mountain-cave.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावदाख्याम्यहं चैतत्‌ कृष्णायाक्लिष्टकारिणे ।
@@ -276,6 +313,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he (first) informed the high-souled Kesava and then Dhritarashtra, and then Vidura of that conspiracy. And having informed them of that resolution, he laughingly said, 'These wicked men intended to commit an act here, that is disapproved by the good from consideration of virtue, profit, and desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +381,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They will, however, never be able to actually achieve it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा विकुर्वते मूढाः पापात्मानः समागताः ॥ १५ ॥  
@@ -370,6 +417,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These fools of sinful souls assembled together, these wretches overwhelmed by lust, anger and yielding themselves up to wrath and covetousness, are about to perpetrate a highly unbecoming deed. Those wretches of little understanding and desirous of seizing the lotus-eyed, are like idiots and children desiring to seize a blazing fire by means of their garments.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं हि पुण्डरीकाक्षं जिघृक्षन्त्यल्पचेतसः ॥ १६ ॥  
@@ -397,6 +449,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of Satyaki, Vidura, endued with great foresight, said these words unto the mighty-armed Dhritarashtra in the midst of the Kurus, 'O king, O chastiser of foes, the hour of all thy sons is come, for they are endeavouring to perpetrate a highly infamous act, however incapable they may be of actually accomplishing it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +486,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, united together they desire to vanquish this younger brother of Vasava, and seize this lotus-eyed one.
+
+Indeed, encountering this tiger among men, this invincible and irresistible one, they will all perish like insects in a blazing fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +530,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If Janardana wisheth, he can send all of them, even if they fight in a body, unto the abode of Yama, like an enraged lion dispatching a herd of elephants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +637,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He will, however, never do any such sinful and censurable act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्य निर्मोचने पाशान् षट् सहस्रांस्तरस्विनः।  
@@ -609,6 +683,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This best of persons, of unfading glory, will never deviate from virtue.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +733,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After Vidura had said these words, Kesava, casting his eyes on Dhritarashtra, said in the midst of those well-meaning persons, who listen to others' words, 'O king, if these (men) desire to chastise me by using violence, permit them to chastise me. O monarch, as regards my chastising them, for I dare chastise all of them together that are so excited with rage, I will not, however, perpetrate any sinful and censurable act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरेणैवमुक्ते तु केशवो वाक्यमब्रवीत् ॥ २३ ॥  
@@ -684,6 +768,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Coveting the possessions of the Pandavas, thy sons will lose their own.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान् हि सर्वान् संरब्धान् नियन्तुमहमुत्सहे ॥ २५ ॥  
@@ -709,6 +798,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If they desire to perpetrate such a deed, Yudhishthira's object will then be (easily) accomplished, for, this very day, O Bharata, seizing these with all that follow them, I can make them over to the sons of Pritha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -741,6 +835,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What is there that is difficult of attainment by me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यैव ह्यहमेनांश्च ये चैनाननु भारत ॥ २७ ॥  
@@ -766,6 +865,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will not, however, O Bharata, commit in thy presence, O great monarch, any such censurable deed, that can proceed only from wrath and a sinful understanding.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +966,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let it be, O king, as this Duryodhana desireth. I give permission, O monarch, to all thy sons to do it.'
+
+"Hearing these words (of Kesava), Dhritarashtra addressed Vidura saying, 'Quickly bring hither sinful Duryodhana, who is so covetous of sovereignty, with his friends, counsellors, brothers, and followers. I shall see if indeed, making one more effort I can bring him to the right path.
+
+'Thus addressed by Dhritarashtra, Kshattri once more caused unwilling Duryodhana to enter the court with his brothers, and surrounded by the kings (that followed him).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनं क्षत्ता पुनः प्रावेशयत् सभाम्।  
@@ -881,6 +994,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Dhritarashtra then addressed Duryodhana, surrounded by Karna and Dussasana and all those kings, saying, 'O wretch of accumulated sins, having for thy allies men of despicable acts, infamous is the deed that thou, uniting with sinful friends, seekest to do.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -968,6 +1086,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of little understanding, thou, infamy of thy race, one like thee alone can seek to do an act so infamous and disapproved by the good, however impossible it may be of being actually achieved. Uniting with sinful allies, wishest thou to chastise this invincible and irresistible one of eyes like lotus-leaves? Like a child wishing to have the moon, seekest thou, O fool, to do what cannot be done by the very gods, headed by Vasava with all their strength?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो न शक्यो बलात् कर्तुं देवैरपि सवासवैः।  
@@ -987,6 +1110,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowest thou not, that Kesava is incapable of being withstood in battle by gods and men and Gandharvas and Asuras and Uragas? Like the wind which none can seize of being seized with his hands, like the moon which no hand can reach, like the Earth which none can support on his head, Kesava is incapable by force.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1034,6 +1162,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"After Dhritarashtra had said these words, Vidura (casting) his eyes on Duryodhana, addressed that vindictive son of Dhritarashtra, saying, 'O Duryodhana, listen now to these words of mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ते धृतराष्ट्रेण क्षत्तापि विदुरोऽब्रवीत्।  
@@ -1059,6 +1192,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the gates of Saubha, that foremost of monkeys, known by the name of Dwivida, covered Kesava with a mighty shower of stones. Desirous of seizing Madhava by putting forth all his prowess and exertion, he did not yet succeed in seizing him. Seekest thou to apprehend that Kesava by force?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1115,6 +1253,11 @@ _विदुर बोले—_ दुर्योधन! इस समय म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Sauri went to Pragjyotisha, Naraka with all the Danavas succeeded not in seizing him there. Seekest thou to seize him by force?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राग्ज्योतिषगतं शौरिं नरकः सह दानवैः।  
@@ -1135,6 +1278,11 @@ _विदुर बोले—_ दुर्योधन! इस समय म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slaying that Naraka in battle, he brought away (from his city) a thousand damsels and married them all, according to the ordinance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेकयुगवर्षायुर्निहत्य नरकं मृधे ।  
@@ -1154,6 +1302,11 @@ _विदुर बोले—_ दुर्योधन! इस समय म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the city of Nirmochana, six thousand mighty Asuras failed to seize him with their nooses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1186,6 +1339,11 @@ _विदुर बोले—_ दुर्योधन! इस समय म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seekest thou to seize that Kesava by force? While only a child, he slew Putana and two Asuras assuming the shape of birds, and O bull of Bharata's race, he held up the mountains of Govardhana (on his little finger) for protecting the kine (from a continuous rain).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन हि हता बाल्ये पूतना शकुनी तथा।  
@@ -1206,6 +1364,11 @@ _विदुर बोले—_ दुर्योधन! इस समय म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He hath also slain Aristha, and Dhenuka and Chanura of great strength, and Aswaraja, and Kansa, the doer of evil.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरिष्टो धेनुकश्चैव चाणूरश्च महाबलः।  
@@ -1225,6 +1388,11 @@ _विदुर बोले—_ दुर्योधन! इस समय म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He hath slain Jarasandha, and Vakra, and Sisupala of mighty energy, and Vana in battle, and numerous other kings also have been slain by him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1252,6 +1420,11 @@ _विदुर बोले—_ दुर्योधन! इस समय म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of immeasurable might, he vanquished king Varuna and also Pavaka (Agni), and on the occasion of bringing (down from the celestial regions) the (heavenly flower called) Parijata, he defeated the lord of Sachi himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरुणो निर्जितो राजा पावकश्चामितौजसा।  
@@ -1271,6 +1444,11 @@ _विदुर बोले—_ दुर्योधन! इस समय म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While floating on the vast deep, he slew Madhu and Kaitabha, and in another birth he slew Hayagriva (Horse-necked). He is the maker of everything but is himself made by none.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1292,6 +1470,11 @@ _विदुर बोले—_ दुर्योधन! इस समय म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is the Cause of all power. Whatever Sauri wisheth, he accomplisheth without any effort.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं कर्ता न क्रियते कारणं चापि पौरुषे।  
@@ -1312,6 +1495,11 @@ _विदुर बोले—_ दुर्योधन! इस समय म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowest thou not sinless Govinda, of terrible prowess and incapable of deterioration? This one, resembling an angry snake of virulent poison, is the never-ending source of energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं न बुद्ध्यसि गोविन्दं घोरविक्रममच्युतम्।  
@@ -1331,6 +1519,11 @@ _विदुर बोले—_ दुर्योधन! इस समय म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In seeking to use violence towards Krishna, endued with mighty arms and unwearied by exertion, thou wilt, with all thy followers, perish like an insect failing into fire.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

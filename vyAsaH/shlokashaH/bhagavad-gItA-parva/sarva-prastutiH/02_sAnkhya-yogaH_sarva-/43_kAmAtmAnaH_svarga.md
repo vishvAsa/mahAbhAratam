@@ -44,6 +44,11 @@ title = "43 कामात्मानः स्वर्गपरा"
 
 2.42 - 2.44 The ignorant, whose knowledge is little, and who have as their sole aim the attainment of enjoyment and power, speak the flowery language i.e., having its flowers (show) only as fruits, which look apparently beautiful at first sight. They rejoice in the letter of the Vedas i.e., they are attached to heaven and such other results (promised in the Karma-kanda of the Vedas). They say that there is nothing else, owing to their intense attachment to these results. They say that there is no fruit superior to heaven etc. They are full of worldly desires and their minds are highly attached to secular desires. They hanker for heaven, i.e. think of the enjoyment of the felicities of heaven, after which one can again have rirth which offers again the opportunity to perform varied rites devoid of true knowledge and leads towards the attainment of enjoyments and power once again. With regard to those who cling to pleasure and power and whose understanding is contaminated by that flowery speech relating to pleasure and lordly powers, the aforesaid mental disposition characterised by resolution, will not arise in their Samadhi. Samadhi here means the mind. The knowledge of the self will not arise in such minds. In the minds of these persons, there cannot arise the mental disposition that looks on all Vedic rituals as means for liberation based on the determined conviction about the real form of the self. Hence, in an aspirant for liberation, there should be no attachment to rituals out of the conviction that they are meant for the acisition of objects of desire only. It may be estioned why the Vedas, which have more of love for Jivas than thousands of parents, and which are endeavouring to save the Jivas, should prescribe in this way rites whose fruits are infinitesimal and which produce only new births. It can also be asked if it is proper to abandon what is given in the Vedas. Sri Krsna replies to these estions.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+(Who), hearts full of lusts, Svarga-minded, talk of the laborious varieties of rites which would bring pelf and power, and produce such effects as would end in re-births.’
+</details>
 </details>
 
 </div>
@@ -227,9 +232,22 @@ transmigration. This is the idea.
 फलवैलक्षण्यम्। विस्तरेण चैतदग्रे प्रतिपादयिष्यते।
 </details>
 
+
 <details><summary>रामरायः - ४३</summary>
 
 (पूर्वतने व्याख्यातम्।)
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कामात्मान इति । स्वर्गपराः स्वर्ग एव परो निरतिशयः पुरुषार्थ इति निश्चयो येषां ते स्वर्गपराः, तत एव भोगैश्वर्यगतिं प्रति भुज्यन्त इति भोगाः दिव्याः स्रक्चन्दनवनितादयस्तेषां समग्रभोगायैश्वर्यमीश्वरत्वं स्वामित्वं तस्य गतिः प्राप्तिस्तां प्रत्येव काम इच्छावेग आत्मनि बुद्धौ येषां ते कामात्मानः विषयभोगलम्पटा मीमांसकाः कामिनः । क्रियाविशेषबहुलां क्रियाविशेषा अग्निष्टोमातिरात्रादयः फलविशेषहेतवो बहुला बहवो यया प्रतिपाद्यन्ते सा क्रियाविशेषबहुला तां तत एव जन्मकर्मफलप्रदां । जन्मपदेन मृत्युजरारोगास्तद्दुःखानि च लक्ष्यन्ते । जन्मादय एव स्वप्रतिपादितकर्मणां फलानि जन्मकर्मफलान्यनुष्ठातृभ्यः प्रददातीति जन्मकर्मफलप्रदा, नानायोनिषु जन्मानि कर्मफलानि सुखादीनि च स्वप्रकाशितकर्मकर्तृभ्यो यच्छतीति वा तां जन्मकर्मफलप्रदां वाचं प्रवदन्तीति पूर्वेणान्वयः ।  
+यत एवंलक्षणास्ततस्तेषां योगबुद्धिस्तत्फलं च न सिध्यतीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कामात्मान इति । स्वर्गपशुवित्तादिविषयकः कामो ऽभिलाष आत्मा स्वभावो येषां ते कामात्मानः । तृतीयपुरुषार्थावृतदृष्टित्वात्स्वर्ग एव परः परमपुरुषार्थः येषां ते स्वर्गपराः । कृत्स्नवेदवेदान्ततात्पर्यविकलत्वात् भोगः स्रक्चन्दनादिः, ऐश्वर्यं राज्यधनपशुपुत्रादि, भोगश्चैश्वर्यं च भोगैश्वर्ये, तयोः प्राप्तिरेव गतिः, तां भोगैश्वर्यगतिं प्रति । कर्मणः फलं कर्मफलम्, जन्मैव कर्मफलं तत्प्रददातीति जन्मकर्मफलप्रदा, ताम् । अत एव यागदानहोमात्मकक्रियाणां विशेषाः स्वर्गपशुपुत्रादिसाधनीभूता ज्योतिष्टोमादयः बाहुल्येन यया वाचा प्रकाश्यन्ते सा क्रियाविशेषबहुला, तां वाचं ये कामात्मानः स्वर्गपरा मूढा वदन्ति, तेषां व्यवसायात्मिका बुद्धिः स्वप्ने ऽपि नास्तीत्यर्थः ।  
+केषां पुनः व्यवसायात्मिका बुद्धिर्नास्तीति, उच्यते—
 </details>
 </details>
 
@@ -265,6 +283,12 @@ transmigration. This is the idea.
 <details><summary>शङ्करनारायणः</summary>
 
 2.43 See Comment under 2.44
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. ४१) कामात्मानः स्वर्गपरा जन्मकर्मफलेप्सवः ।  
+क्रियाविशेषबहुला भोगैश्वर्यगतीः प्रति ॥ ४४ ॥
 </details>
 </details>
 

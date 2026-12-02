@@ -46,6 +46,11 @@ title = "32 श्री भगवानुवाच"
 11.32 The Lord said Kala (Time) is the calculator which calculates
 (Kalayati). Calculating the end of the lives of all those under the leadership of Dhrtarastra's sons, I am causing their destruction. Fully manifesting Myself with this fierce form, I have begun to destroy the hosts of kings. Therefore, by My will, even without you, namely, even without your effort, all these hostile warriors under the leadership of Dhrtarastra's sons, shall cease to be, i.e., will be destroyed.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘I am Time, the world-Effacer, come to do the work of destroying the worlds. Even without thee, none of the warriors in the hostile ranks shall be.’
+</details>
 </details>
 
 </div>
@@ -128,6 +133,7 @@ bhavisyanti, will cease to exist. Since this is so-
 सर्वेऽपि मया हतत्वादेव नभविष्यन्ति। तत्र तव व्यापारोऽकिंचित्कर इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ३२</summary>
 
 काल इति। लोकान् समाहर्तुमिह प्रवृत्तो लोकक्षयकृत् प्रवृद्धः कालोऽहमस्मि। प्रत्यनीकेषु ये योधाः अवस्थितास्ते सर्वे त्वा ऋतेऽपि न भविष्यन्त्येव। मया त्वत्प्रार्थनामनुसृत्य विश्वरूपमेव दर्शितम्। तद्धि विश्वरूपम् अनेकवक्त्रनयनत्वादिना स्वत एव घोरम्। तत्र च भूभूर\[भार\]सञ्जिहीर्षयेश्वरस्य ममाधुना लयव्यग्रत्वाद् मम चेदं रूपमतिघोरं व्यात्ताननत्वदशनान्तरविलग्नयोधत्वदंष्ट्राकराल- त्वादिभिः। तस्मादेवं घोररूपोऽहमीश्वरः काल एव। किं कालो यमस्त्वम्? नेत्याह— लोकक्षयकृदिति। सर्वेषां लोकपाललोकस्थजन- सहितानां भूरादिलोकानां क्षयकृत् नाशकारी। यमस्यापि यमोऽहमीश्वर एव, न तु यम इति भावः। 
@@ -137,6 +143,17 @@ bhavisyanti, will cease to exist. Since this is so-
 [[५३७]]
 
 नन्वेवं प्रतिकूलान्यनीकानि प्रत्यनीकानीति न भाषितमाचार्यैरिति चेत् , तर्हि वीप्सायामेव प्रतिरस्तु। सर्वसैन्येष्वित्यर्थः। इमानि च सर्वसैन्यानि शात्रवाण्येवेत्याह— प्रतिपक्षभूतेष्विति॥३२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I am the mighty world-destroying Time, now engaged in destroying the worlds. Even without thee, none of the warriors arrayed in hostile armies shall live.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+काल इति । लोकानां क्षयं करोतीति लोकक्षयकृत् प्रवृद्धो वृद्धिं गतः कालः अकुण्ठितक्रियाशक्त्युपहितः परमेश्वरो ऽस्मि । यदर्थं प्रवृत्तो ऽसीति तत्राह—समाहर्तुमिति । इहास्मिन् लोके लोकान् समाहर्तुं संहारं कर्तुं प्रवृत्तः उद्युक्तो ऽस्मि । लोकसंहारार्थं त्वयि प्रवृत्ते ऽपि मत्प्रवृत्तिं विना भीष्मादीनां संहर्तुमशक्यत्वात् त्वत्प्रवृत्तिरनर्थवतीत्याशङ्क्याह—ऋते ऽपीति । प्रत्यनीकेषु प्रतिपक्षेषु ये ऽवस्थिताः भीष्मद्रोणादयः, ते सर्वे त्वामृते विना ऽपि न भविष्यन्ति न जीविष्यन्ति, मत्प्रातिकूल्यात् तवौदासीन्यमकिंचित्करमित्यर्थः ।  
+भीष्मादयो मयैव हता अपि निमित्तमात्रं त्वं भवेत्याह—
 </details>
 </details>
 
@@ -203,6 +220,11 @@ bhavisyanti, will cease to exist. Since this is so-
 प्रत्यनीकेष्विति बहुवचनं कथं इत्यत आह -- **अक्षौहिणीति**। भेदेन
 बहुत्वेन।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: I am Kâla, the destroyer of the world, perfect and all-pervading; to destroy these people I have come here; except thee all these will cease to be, viz., the warriors who are arrayed in the opposing armies.
+</details>
 </details>
 
 </div>
@@ -218,6 +240,24 @@ bhavisyanti, will cease to exist. Since this is so-
 <details><summary>शङ्करनारायणः</summary>
 
 11.32 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कालोऽस्मि लोकक्षयकृत् प्रवृद्धां-  
+ल्लोकान् समाहर्तुमिह प्रवृत्तः ।  
+ऋतेऽपि त्वां न भविष्यन्ति सर्वे  
+येऽवस्थिताः प्रत्यनीकेषु योधाः ॥ ३३ ॥
+
+कालोऽस्मि निरुपप्लवस्वरूपाप्रच्युतस्यैव  
+विजृम्भमाणशान्तोग्रघोररूपसमग्रशक्तेः कालाख्या घोरा मम  
+इयं शक्तिरित्यर्थः । शक्तेश्च शक्तिमदभेदादहमेव काल इति उक्तम् ।  
+कीदृशः कालः । सकललोकसंहारैकव्यापारः । अधुना तु इह  
+पृथिव्यां प्रवृद्धान् मदोद्रिक्तान् पृथिवीभारभूतान् लोकान् इमान्  
+समाहर्तुं क्षयं नेतुं प्रवृत्तः प्रसृतः । ततः ऋतेऽपि त्वां विनापि  
+परिपूर्णपापात्मकत्वात् सर्व एते न भविष्यन्ति त्वयि अयोत्स्यमानेऽपि  
+विनङ्क्ष्यन्त्येव । के ते । योधाः संप्रहारिणः प्रत्यनीकेषु  
+प्रतिपक्षसैन्येषु येऽवस्थिताः ॥ ३३ ॥
 </details>
 </details>
 
@@ -312,6 +352,16 @@ now engaged in destroying the worlds. Even without thee, none of the warriors ar
 fullgrown; लोकान् the worlds; समाहर्तुम् to destroy; इह here; प्रवृत्तः
 engaged; ऋते without; अपि also; त्वाम् thee; न not; भविष्यन्ति shall live; सर्वे all; ये these; अवस्थिताः arrayed; प्रत्यनीकेषु in hostile armies; योधाः warriors.Commentary Even without thee Even if thou; O Arjuna; wouldst not fight; these warriors are doomed to die under My dispensation. I am the alldestroying Time. I have already slain them.
 You have seen them dying. Therefore thy instrumentality is not of much importance.Such being the case; therefore; stand up and obtain fame.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said : I am the terrible Time, the destroyer of people, and am here proceeding to destroy them; even without you, all these warriors in every division shall cease to be.
+</details>
+
+<details><summary>Telang</summary>
+
+Even without you, the warriors standing in the adverse hosts, shall all cease to be.
 </details>
 </details>
 

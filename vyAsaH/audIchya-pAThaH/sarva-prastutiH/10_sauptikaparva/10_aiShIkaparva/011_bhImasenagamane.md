@@ -29,6 +29,11 @@ title_full = "011 युधिष्ठिरका शोकमें व्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Beholding his sons, grandsons, and friends all slain in battle, the king's soul became overwhelmed with great grief, O Janamejaya! Recollecting those sons and grandsons and brothers and allies, a deep sorrow took possession of the illustrious monarch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्ट्वा निहतान् संख्ये पुत्रान्‌ पौत्रान्‌ सखींस्तथा।  
@@ -74,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Senseless and trembling, his eyes were bathed in tears. His friends then, themselves filled with anxiety, began to comfort him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमश्रुपरिपूर्णाक्षं वेपमानमचेतसम् ।  
@@ -94,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At that time, Nakula, skilled in executing errands, arrived there on his car of solar effulgence, accompanied by the princess Krishna in great affliction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् क्षणे कल्पो रथेनादित्यवर्चसा।  
@@ -113,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+She had been residing at Upaplavya. Having received that heartrending intelligence about the slaughter of all her sons, she became exceedingly agitated. Trembling like a plantain tree shaken by the wind, the princess Krishna, arrived at the presence of Yudhishthira, fell down, afflicted by grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +174,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Her face, adorned with eyes resembling a couple of full-blown lotuses, seemed to be darkened by grief like the Sun himself when enveloped in darkness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभूव वदनं तस्याः सहसा शोककर्षितम्।  
@@ -174,6 +199,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding her prostrate on the earth, the wrathful Vrikodara, of prowess incapable of being baffled, advancing hastily, raised her up and clasped her with his arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +232,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The beautiful lady, comforted by Bhimasena, began to weep, and addressing the eldest son of Pandu with his brothers, said, "By good luck, O monarch, having obtained the whole earth, thou shalt enjoy her after the slaughter of thy brave sons in the observance of kshatriya duties. By good luck, O son of Pritha, thou art happy at the thought of having obtained the whole earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +272,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By good luck, thy thoughts do not dwell on Subhadra's son whose tread resembled that of an infuriated elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या त्वं कुशली पार्थ मत्तमातङ्गगामिनीम्।  
@@ -256,6 +296,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By good luck, thou dost not, like myself while residing at Upaplavya, recollect thy heroic sons slaughtered in the observance of kshatriya duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +327,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Pritha, hearing of the slaughter of those sleeping heroes by Drona's son of sinful deeds, grief burns me as if I were in the midst of a fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +361,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If Drona's son be not made to reap the fruit of that sinful deed of his, if, putting forth your prowess in battle, thou dost not take the life of that wretch of sinful deeds, along with the lives of all his followers, then listen to me, ye Pandavas, I shall sit here in praya!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पापकृतो द्रौणेर्न चेदद्य त्वया रणे।  
@@ -333,6 +388,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words, the helpless Krishna, the daughter of Yajnasena, sat by the side of the eldest son of Pandu, king Yudhishthira the just. The royal sage, Yudhishthira, of righteous soul, seeing his dear queen sit in praya, addressed her, saying, "O auspicious lady, O thou that art conversant with morality, all thy sons and brothers have righteously met with a noble death. It behoveth thee not to grieve for them. As regards Drona's son, he hath gone to a distant forest, O beautiful princess! How shall thou O lady, make thyself sure of his fall in battle?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततः कृष्णा पाण्डवं प्रत्युपाविशत्।  
@@ -352,6 +412,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Draupadi answered, "I have heard that Drona's son hath a gem on his head, born with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +458,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall see that gem brought to me after the slaughter of that wretch in battle, Placing that gem on thy head, O king, I shall endure to live.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कल्याणि वनं दुर्गं दूरं द्रौणिरितो गतः।  
@@ -418,6 +488,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this is my resolve."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +523,11 @@ _द्रौपदी बोली—_ महाराज! मैंने स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words unto the royal son of Pandu, the beautiful Krishna approached Bhimasena and said these words of high purpose unto him: "Remembering the duties of a kshatriya, O Bhima, it behoveth thee to come to my rescue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा पाण्डवं कृष्णा राजानं चारुदर्शना ॥ २१ ॥  
@@ -477,6 +557,11 @@ _द्रौपदी बोली—_ महाराज! मैंने स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slay that man of sinful deeds like Maghavat slaying Samvara. There is no one in this world who is equal to thee in prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जहि तं पापकर्माणं शम्बरं मघवानिव।  
@@ -496,6 +581,11 @@ _द्रौपदी बोली—_ महाराज! मैंने स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is known throughout the world how on an occasion of great calamity thou becamest at the town Varanavata the refuge of all the Parthas. When again we were seen by Hidimba, it was thou that becamest our refuge in the same way.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,6 +607,11 @@ _द्रौपदी बोली—_ महाराज! मैंने स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like Maghavat rescuing (his spouse) the daughter of Puloma, thou didst rescue my afflicted self, in Virata's city, from a great calamity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +640,11 @@ _द्रौपदी बोली—_ महाराज! मैंने स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like those great feats, O Partha, that thou didst achieve in former days, slay now, O slayer of foes, the son of Drona and be thou happy!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैतान्यकृथाः पार्थ महाकर्माणि वै पुरा ॥ २६ ॥  
@@ -570,6 +670,11 @@ _द्रौपदी बोली—_ महाराज! मैंने स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these and other piteous lamentations of the princess, Kunti's son, Bhimasena, of great might, could not endure them. He mounted upon his great car adorned with gold and took his beautiful bow with arrow placed on the string.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +703,11 @@ _द्रौपदी बोली—_ महाराज! मैंने स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Making Nakula his charioteer, and resolved upon slaying the son of Drona, he began to stretch his bow and caused his steeds to be urged without delay. Those steeds, fleet as the wind, thus urged, O tiger among men, proceeded with great speed. Possessed of great valour and unfading energy, Bhima set out from the Pandava camp and proceeded with great celerity along the track of Ashvatthama's vehicle."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

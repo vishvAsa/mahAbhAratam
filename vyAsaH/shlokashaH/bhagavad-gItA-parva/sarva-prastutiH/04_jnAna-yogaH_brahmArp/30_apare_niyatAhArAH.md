@@ -42,6 +42,11 @@ title = "30 अपरे नियताहाराः"
 (Panca-Maha-Yajna), as alluded to in 'Creating men along with the sacrifices' (3.10). Because of this only, their sins are done away with.
 Those who are engaged in Karma Yoga by sustaining their bodies only by the ambrosia of sacrificial remains will go to the eternal Brahman. 'Go to Brahman' here means realise the self which has Brahman for Its soul.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'All these are yajña-knowers, the yajña effacing their sins.'
+</details>
 </details>
 
 </div>
@@ -154,11 +159,29 @@ mentioned above. After accomplishing the above-mentioned sacrifices,
 ब्रह्म सनातनम्। नित्यं संसारान्मुच्यन्त इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ३०</summary>
 
 अपरे इति। कथं प्राणानां प्राणेष्वेव होमः? इत्यत आह— यस्य यस्येति। पञ्चानां वायूनां मध्ये यो यो वायुर्जितः स्वाधीनो भवति, तस्मिंस्तस्मिन्नितरेषां वायूनां प्रवेशनमेव होम इत्युच्यत इत्यर्थः। एते ‘दैवमेवे’त्यारभ्योक्ता इत्यर्थः॥३०॥
 
 [[२४५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Others, with regulated food, offer life-breaths in life-breaths. All these are knowers of sacrifice, whose sins are destroyed by sacrifice.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच—अपर इति । अपरे केचन मुमुक्षवः नियताहाराः स्वल्पाहाराः क्षीराद्यल्पाहारेणान्तर्वायूनां वशत्वसंपादनाय प्राणान्तरवायून् प्राणेषु तेषु वायुभेदेषु जुह्वति । बस्तिधौत्यादिक्रिययाऽन्तःशोधनं कुर्वन्तीत्यर्थः । एवं दैवादियज्ञान्नियमेन कुर्वतां तत्तद्यज्ञानुष्ठानस्य फलमाह—सर्वेऽपीति । यज्ञविदः यज्ञान् विदन्त्यनुतिष्ठन्तीति यज्ञविदो दैवादियज्ञानुष्ठायिन एते निरुक्ताः सर्वेऽपि यज्ञशिष्टामृतभुजः यज्ञानुष्ठानान्तरभावित्वादेतेषामन्नं यज्ञशिष्टं यज्ञशिष्टत्वादेवामृतं तद्भुञ्जत इति यज्ञशिष्टामृतभुजः । यद्वा यज्ञानुष्ठानेन शिष्टो यज्ञशिष्टः नित्यत्वादमृतः कालः । भोजनसंबद्धत्वादमृतशब्देन काल उच्यते । यज्ञशिष्टो योऽमृतः कालस्तस्मिन् भुञ्जत इति यज्ञशिष्टामृतभुजः सन्तो यज्ञक्षपितकल्मषाः यज्ञैर्नियमेनानुष्ठितैः क्षपितो नाशितः कल्मषो येषां ते यज्ञक्षपितकल्मषाः । यज्ञानुष्ठाननिःशेषविनष्टज्ञानप्रतिबन्धका भूत्वा सकृदुपदेशेनैव सद्गुरोरात्मज्ञानं प्राप्य सनातनं नित्यं ब्रह्म सच्चिदानन्दैकरसं यान्ति । ज्ञानानुत्पत्तौ क्रमान्मुक्ता भवन्तीत्यभिप्रायः । उक्तेषु यज्ञेष्वन्यतरं यज्ञमकुर्वतो दुःशीलस्य दुर्भगस्यानुष्ठानफलमाह—नायमिति । अयज्ञस्य यस्य न विद्यते यज्ञेषूक्तेष्वेकोऽपि यज्ञो मोक्षसाधनः सोऽयमयज्ञस्तस्य मोक्षधर्मशून्यस्य दुर्बुद्धेरयं लोकः लोक्यत इति लोको देहो मुक्तिसंपादनयोग्यो मानव एव नास्ति । इतोन्यो दैवो वा ब्राह्मो वा शैवो वा कुतः कस्माद्धेतोरधर्मनिष्ठस्यासाधारणकारणसाध्यः सिध्यतीति द्वयोरर्थः ।  
+त्वत्कल्पिता एवैते यज्ञा नतु शास्त्रीया इत्याशङ्कायां । न । ते वैदैकमूला इत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अपर इति । अपरे केचन योगिनः आद्रियत इत्याहारो ऽन्नपानादिः नियत: परिमितो येषां ते नियताहाराः सन्तः स्वयमेव जीर्यमाणान्प्राणान् इन्द्रियाणि प्राणेषु तत्तदिन्द्रियाधिष्ठानदेवताविशेषेषु जुह्वति प्रविलापयन्तीत्यर्थः । यद्वा प्राणान् स्वेनाजितवायुभेदान् प्राणेषु स्वजितवायुधारणाधारभ्रमध्यादिस्थलेषु जुह्वति । केवलकुम्भकाभ्यासतो वायुनिरोधं कुर्वन्तीत्यर्थः । अथ वा, प्रत्यगभिन्नब्रह्माज्ञानात् स्थूलसूक्ष्मकारणेषु आत्मात्मीयाभिमानिनो विश्वतैजसप्राज्ञाः प्राणा उच्यन्ते । तान् त्वंपदवाच्यान् स्वाज्ञानप्रभवेषु कारणोपाधिषु विराड्ढिरण्यगर्भेश्वरेषु जुह्वति । त्वंपदवाच्यं तत्पदवाच्यावशेषतया भावयन्तीत्यर्थः । आहोस्वित्प्राणोपलक्षिततूलाविद्यातत्कार्योपाधिभावाभावप्रकाशकत्वेन तदध्यारोपापवाददोषास्पृष्टं त्वंपद्लक्ष्यं प्राणशब्देनोच्यते । तदेतत्त्वंपदलक्ष्यं प्राणोपलक्षितमूलाविद्यातत्कार्यभावाभावप्रकाशकत्वेन तदध्यारोपापवाददोषास्पृष्टत्वेन च विराड्ढिरण्यगर्भेशादिविभागशून्ये महाप्राणरूपे तत्पदलक्ष्ये ब्रह्मणि जुह्वति । प्रत्यक्परचिदैक्यज्ञाननिष्ठा भवन्ति । प्राणान्प्राणेष्वित्यत्र स्वाज्ञदृष्टिविकल्पितवाच्यार्थवैचित्र्यात् बहुवचनं न स्वतः, तल्लक्ष्ययोरेकत्वात्, ऽतत्त्वमसिऽ ऽअहं ब्रह्मास्मिऽ इत्यादिश्रुतेः । पूर्वोक्तयज्ञानुपसंहरति—सर्व इति । सर्वे द्रव्ययज्ञाद्यनुष्ठातारो यज्ञान् विदन्तीति यज्ञविदः स्वानुष्ठितयज्ञैः क्षपितो नाशितः कल्मषो येषां ते यज्ञक्षपितकल्मषाः निष्पापा भवन्तीत्यर्थः ।  
+पूर्वोक्तयज्ञानुष्ठातॄणां फलमाचष्टे—
 </details>
 </details>
 
@@ -187,6 +210,11 @@ mentioned above. After accomplishing the above-mentioned sacrifices,
 इति पृथक् यज्ञो ज्ञातव्यः। इदमेवास्तु व्याख्यानं श्रौतत्वात्किं
 पूर्वेणेत्यत आह **अन्यदपी**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Others having regulated their food sacrifice the senses into the senses. All these without exception have known Yagna, have their sins reduced by Yagna.
+</details>
 </details>
 
 </div>
@@ -202,6 +230,34 @@ mentioned above. After accomplishing the above-mentioned sacrifices,
 <details><summary>शङ्करनारायणः</summary>
 
 4.29-30 Apane etc. Apare etc. Prana (1st) : the arising one i.e., the nada which has, as its end, that one where the first syllabic instance of Pranava dissolves. Into the apana : into what sets down, and is of the nature of entering inot the Svananda. They offer : Thus is the svadhyaya of the nature of the firmness of the body is described. What sets down, some \[sages\] established on what rises up, so that the pupil's self (mind) may learn the processes of sending out and drawing in \[the vital airs\]. By \[thus\] uniting these two, they bestow emanciaption on their own Self and on the Self of the pupils; and they, on that account, remain with their mind firmly established on the svadhyaya-sacrifice full of Svananda (i.e., Nijananda) and Parananda - a svadhyaya of the nature of examining, enlightening, entering and uniting \[the prana nad apana\] in their own Self and in the Self of the pupils. That is why the process of filling \[the vital air\] in has been first mentioned; and the process of emptying the same out at the last. Further, the process of the inward turning of the act of enjoying objects, is suggested by the first arter of the verse (29), and by the second arter the act of coming out for enjoying the objects through the process of having the supreme state-of-bodylessness. Therefore, the performers of the sacrifice of wisdom are not different from the performers of the svadhyaya-sacrifice. The same sages have the desries of their own and of their pupils fulfilled on account of their thorough practice of the said activity; control both the said paths, restrict their food viz., enjoyment of objects; and offer pranas into the pranas, i.e, they offer, by means of the ietude at the stage of stopping \[the vital air\], the rising of all the mental modifications into the splendour of rising waves of Parananda and Nirananda. All these persons know the truth (or nature) of hte sacrifices, starting from the material-sacrifice upto the wisdom-sacrifice; only by that means they have eradicated their sins; that is to say, they have uprooted the mighty delusion with its roots, made of mental impressions of duality.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवमनुष्ठातृभेदेन यज्ञभेदान् प्रतिपाद्य  
+सर्वेषामपवर्गफलत्वं यथाभवति, तथा प्रतिपादयितुमाह
+
+सर्वेऽप्येते यज्ञविदो यज्ञक्षपितकल्मषाः ॥ ३० ॥  
+यज्ञशिष्टामृतभुजो यान्ति ब्रह्म सनातनम् ।
+
+एते यथोक्तविविधयज्ञानुष्ठातारः सर्वेऽपि समस्ता एव  
+निर्विशेषतया सनातनं नित्यमक्षयं ब्रह्म परमात्मतत्त्वं यान्ति  
+गच्छन्ति तदेव सम्पद्यन्ते इत्यर्थः । कीदृशाः । यज्ञविदः सन्तो यदि  
+यथाप्रतिपादितब्रह्मार्पणविधानक्रमेण यज्ञं यथोक्तं  
+नानारूपं यागं जानन्ति निर्विकल्पतया प्रतिपद्यन्ते,  
+ततस्तथाभूतेन यज्ञविधिना क्षपितकल्मषाः  
+विनाशिताज्ञानलक्षणमुख्यमहापातकाः सन्तः, तथा अनुष्ठितात्  
+यज्ञात् शिष्टं तादृग्यागविधानानन्तरमाहरणीयं यत्, तदेव  
+ब्रह्मार्पणविधानदृष्ट्या  
+ब्रह्ममयत्वादमृतमनुत्तरानन्दास्वादसुन्दरं सुधारसं  
+भुञ्जते परसंविन्मयस्वात्मपरिपोषय चर्वयन्ति ये, तथाविधाः  
+सन्तो यथोक्तं ब्रह्मलक्षणं
+
+प्. ११०) पदं प्राप्नुवन्तीत्यर्थः । ब्रह्मार्पणज्ञानव्यतिरेकेण एतान्  
+यागविशेषाननुतिष्ठन्तस्तेभ्यस्तत्तत् नानारूपं परिमितं फलं  
+प्राप्नुवन्तीति अर्थात् प्रतिपादितं भवति ॥  
+यस्तु केवलेन क्रियामात्रेण ज्ञानक्रियासमुच्चयेन वा  
+अनयोरेकतमेन अपि विधिना यज्ञं न कञ्चिदनुतिष्ठति, तस्य
 </details>
 </details>
 
@@ -297,6 +353,16 @@ All these are knowers of sacrifice, whose sins are destroyed by sacrifice.
 4.30 अपरे other persons; नियताहाराः of regulated food; प्राणान्
 lifreaths; प्राणेषु in the lifreaths; जुह्वति sacrifice; सर्वे all; अपि
 also; एते these; यज्ञविदः knowers of sacrifice; यज्ञक्षपितकल्मषाः whose sins are destroyed by sacrifice.Commentary Niyataharah means persons of regulated or limited food. They take moderate food. By rigid dieting they control the passions and appetites by weakening the functions of the organs of action.Yogis pour the lifreaths as sacrifice in the controlled lifreath. The former becomes merged in the latter.Performance of the above sacrifice leads to the purification of the mind and destruction of sins.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All these indeed are knowers of the sacrifices, purified of their sins through sacrifices.
+</details>
+
+<details><summary>Telang</summary>
+
+Others, who (take) limited food, offer up the life-breaths into the life-breaths. All of these, conversant with the sacrifice, have their sins destroyed by the sacrifice.
 </details>
 </details>
 

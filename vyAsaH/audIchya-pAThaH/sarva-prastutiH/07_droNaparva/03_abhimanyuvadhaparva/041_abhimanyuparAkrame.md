@@ -54,6 +54,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Then the younger brother of Karna, uttering loud roars, bow in hand, and repeatedly stretching the bow-string, quickly placed himself between those two illustrious warriors. And Karna's brother, with ten shafts, pierced invincible Abhimanyu and his umbrella and standard and charioteer and steeds, smiling the while. Beholding Abhimanyu thus afflicted with those arrows, although he had achieved those superhuman feats in the manner of his sire and grandsire, the warriors of thy army were filled with delight. Then Abhimanyu, forcibly bending the bow and smiling the while, with one winged arrow cut off his antagonist's head. That head, severed from the trunk, fell down on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽविध्यद् दशभिर्बाणैरभिमन्युं दुरासदम् ।  
@@ -73,6 +78,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding his brother slain and overthrown, like a Karnikara tree shaken and thrown down by the wind from the mountain top, Karna, O monarch, was filled with pain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +110,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, the son of Subhadra, causing Karna by means of his arrows to turn away from the field, quickly rushed against the other great bowmen. Then Abhimanyu of fierce energy and great fame, filled with wrath, broke that host of diverse forces abounding with elephants and steeds and cars and infantry. As regards Karna, afflicted by Abhimanyu with countless shafts, he fled away from the field borne by swift steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +173,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kaurava array then broke.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तद् विततं सैन्यं हस्त्यश्वरथपत्तिमत्।  
@@ -183,6 +203,13 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the welkin was covered with Abhimanyu's shafts, like flights of locusts or thick showers of rain, nothing, O monarch, could be distinguished.
+
+Amongst thy warriors thus slaughtered by Abhimanyu with sharp shafts, none, O monarch, stayed any longer on the field of battle except the ruler of the Sindhus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +271,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that bull among men, viz., the son of Subhadra, blowing his conch, speedily, fell upon the Bharata host, O bull of Bharata's race!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौभद्रस्तु ततः शङ्खं प्रध्माप्य पुरुषर्षभः।  
@@ -263,6 +295,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like a burning brand thrown into the midst of dry grass, Arjuna's son began to consume his foes, quickly careering through the Kaurava army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +327,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having pierced through their array, he mangled cars and elephants and steeds and human beings by means of his sharp shafts and caused the field of battle teem with headless trunks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथनागाश्वमनुजानर्दयन् निशितैः शरैः ।  
@@ -309,6 +351,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cut off by means of excellent arrows shot from the bow of Subhadra's son, the Kaurava warriors fled away, slaying, as they fled, their own comrades before them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +377,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those fierce arrows, of terrible effect whetted on stone and, countless in number, slaying car-warriors and elephants, steeds, fell fast on the field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते घोरा रौद्रकर्माणो विपाठा बहवः शिताः।  
@@ -349,6 +401,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arms, decked with Angadas and other ornaments of gold, cut off and hands cased in leathern covers, and arrows, and bows, and bodies and heads decked with car-rings and floral wreaths, lay in thousands on the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +451,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Obstructed with Upashkaras and Adhishthanas and long poles also with crushed Akshas and broken wheels and yokes, numbering thousands, With darts and bows and swords and fallen standards, and with shields and bows lying all about, with the bodies, O monarch, of slain Kshatriyas and steeds and elephants, the field of battle, looking exceedingly fierce, soon became impassable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोपस्करैरधिष्ठानैरीषादण्डैश्च बन्धुरैः ।  
@@ -418,6 +480,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The noise made by the princes, as they called upon One another while slaughtered by Abhimanyu, became deafening and enhanced the fears of the timid.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यतां राजपुत्राणां क्रन्दतामितरेतरम् ।  
@@ -437,6 +504,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That noise, O chief of the Bharatas, filled all the points of the compass. The son of Subhadra, rushed against the (Kaurava) troops, slaying foremost of car-warriors and steeds and elephants, Quickly consuming his foes, like a fire playing in the midst of a heap of dry grass, the son of Arjuna was seen careering through the midst of the Bharata army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +530,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Encompassed as he was by our troops and covered with dust, none of us could obtain a sight of that warrior when, O Bharata, he was careening over the field in all directions, cardinal and subsidiary.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कक्षमग्निरिवोत्सृष्टो निर्दहंस्तरसा रिपून् ।  
@@ -477,6 +554,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he took the lives of steeds and elephants and human warriors, O Bharata, almost incessantly. And soon after we saw him (come out of the press). Indeed, O monarch, we beheld him then scorching his foes like the meridian sun (scorching everything with his rays).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +583,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Equal to Vasava himself in battle, that son of Vasava's son viz., Abhimanyu, looked resplendent in the midst of the (hostile) army.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

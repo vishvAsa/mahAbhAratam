@@ -50,6 +50,11 @@ title = "11 अयनेषु च"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Do all of ye (then), each, posted to his division, in the army, forsooth fortify Bhīshma,”.
+</details>
 </details>
 
 </div>
@@ -118,9 +123,27 @@ starts from 2.10.
 भविष्यतीत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 **अयनेष्व् इति**। हि तस्मात् **सर्व एव** सर्वे च भवन्तः सर्वेषु **अयनेषु** स्थानेषु यथा-भागम् अवस्थिताः सन्तः भीष्मम् एव अभिरक्षन्तु। भीष्मस्य सेना-पतित्वात् तस्मिन् रक्षिते सर्व-सेना रक्षिता स्याद् इति भावः ॥११॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"And therefore do ye all, occupying your respective positions in the several divisions of the army, support Bhîshma only."
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अयनेष्विति । हि यस्माद्भीष्माधीनो मम जयस्तस्माद्भवन्तो योद्धार एव निरुक्ताः सर्वे अयनेषु चक्रादिव्यूहमार्गेषु यथाभागं विभक्तं स्वं स्वं स्थानं यथा तथा स्थिताः सन्तो भीष्ममेवाभिरक्षन्तु सेनामुखे युध्यन्तं भीष्ममभितो रक्षन्तु । भीष्मस्य परेभ्य उपद्रवो यथा न स्यात्तथा परिवेष्ट्य रक्षणं कुर्वन्तः सन्त एव यूयं युद्धं कुरुतेत्यर्थः ।  
+एवमुक्तवति राज्ञि किमभवदिति धृतराष्ट्रप्रश्ने संजय आह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अयनेष्विति । सर्वेष्वयनेषु व्यूहप्रवेशमार्गेषु च सर्वे भवन्तो विकर्णादयो यूयं रणभुवमनतिक्रम्य यथाभागं व्यवस्थिताः सन्तः भीष्ममेवाभितो रक्षन्तु । तद्रक्षणेनास्मदीयं बलं रक्षितं स्यादिति भावः ।  
+बहुमानयुक्तराजवचनश्रवणतो भीष्मो यदकरोत्तदाह—
 </details>
 </details>
 
@@ -140,6 +163,22 @@ starts from 2.11.
 ॥1.11॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"Therefore, all ye standing in your respective divisions (places) in the different ranks should chiefly guard Bhishma."
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+सर्वशाखान्ते भेदोक्तेश्चैतदेव युक्तम् . "नासंवत्सरवासिने प्रब्रूयात्१ नाप्रवक्त्र इत्याचार्या आचार्याः ." "अहं विश्वं भुवनमभ्यभवाम् ." "अनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठतीति ब्रह्मविदो विदुः ." "नमो विष्णवे महते करोमि ." पश्यन्त्यात्मन्यवस्थितम् ." इत्यादि .  
+न चेश्वरस्तद्भेदो वा प्रत्यक्षादिसिद्धः .  
+तत्पक्षे त्वैक्यादेरपि मिथ्यात्वात् स्वरूपस्य च सिद्धत्वाद्व्यर्थैव श्रुतिः .  
+लक्षितस्वरूपस्यापि न स्वरूपाद्विशेषः . निर्विशेषत्वोक्तेः . मिथ्याविशेषोक्तौ चाप्रामाण्यं श्रुतेः .  
+मिथ्यात्वं च मिथ्यैव तेषाम् . अतः सत्यत्वं सत्यं स्यात् .  
+उपाधिकृतभेदेऽप्युपाधेर्मिथ्यात्वे त्वप्रप्तमेवोपाधिभेदं प्रापयित्वा पुनर्निषिध्यत इति स एव दोषः . सत्योपाधिपक्षेऽपि हस्तपादाद्युपाधिभेदेऽपि भोक्तुरेकत्वदृष्टेरेकेनैवेश्वरेण सर्वोपाधिगतं सुखं दुःखं भुज्येते१त्येवमादयो दोषाः समा एव .  
+अचेतनानामनुभवाभावान्न तत्साम्यम् . अतो जीवेश्वरयोर्भेद एवेति सिद्धम् .. १८ ..
+</details>
 </details>
 
 </div>
@@ -155,6 +194,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.11 Ayanesu etc. Paths : rows.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+भीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि ।  
+तस्य संजनयन्हर्षं कुरुवृद्धः पितामहः ॥ १२ ॥
 </details>
 </details>
 
@@ -231,6 +276,20 @@ according to battalions; and all you generals about Bheeshma.
 1.11 अयनेषु in the arrays (of the army); च and; सर्वेषु in all; यथाभागम्
 according to division; अवस्थिताः being stationed; भीष्मम् Bhishma; एव
 alone; अभिरक्षन्तु protect; भवन्तः ye; सर्वे all; एव even; हि indeed.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"(Therefore) do you all, keeping to your respective stations, at all approaches to the army, protect Bhishma alone on all sides.
+</details>
+
+<details><summary>Telang</summary>
+
+And therefore do ye all, occupying respectively the positions assigned to you, protect Bhîshma only.' [^telang_1_p3_n1] [^telang_1_p3_n2]
+
+[^telang_1_p3_n1]: The original word means, according to Srîdhara, 'the ways of entrance into a Vyûha or phalanx.'
+
+[^telang_1_p3_n2]: Who, as generalissimo, remained in the centre of the army.
 </details>
 </details>
 

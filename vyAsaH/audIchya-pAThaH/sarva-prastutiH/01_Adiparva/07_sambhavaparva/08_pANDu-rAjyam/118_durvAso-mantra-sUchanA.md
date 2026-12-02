@@ -37,6 +37,11 @@ title_full = "118 पाण्डुका अनुताप, संन्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं व्यतीतमतिक्रम्य राजा स्वमिव बान्धवम्।  
@@ -119,6 +124,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After the death of that deer, king Pandu with his wives was deeply afflicted and wept bitterly. And he exclaimed, 'The wicked, even if born in virtuous families, deluded by their own passions, become overwhelmed with misery as the fruit of their own deeds. I have heard that my father, though begotten by Santanu of virtuous soul, was cut off while still a youth, only because he had become a slave to his lust. In the soil of that lustful king, the illustrious Rishi Krishna-Dwaipayana himself, of truthful speech, begot me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य कामात्मनः क्षेत्रे राज्ञः संयतवागृषिः।  
@@ -164,6 +174,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A son though I am of such a being, with my wicked heart wedded to vice, I am yet leading a wandering life in the woods in the chase of the deer. Oh, the very gods have forsaken me! I shall seek salvation now. The great impediments to salvation are the desire to beget children, and other concerns of the world. I shall now adopt the Brahmacharya mode of life and follow in the imperishable wake of my father. I shall certainly bring my passions under complete control by severe ascetic penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोक्षमेव व्यवस्यामि बन्धो हि व्यसनं महत्।  
@@ -179,6 +194,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 
 मोक्षं मोक्षमार्गं व्यवस्यामि निश्चिनोमि श्रेयस्करत्वेन । तत्र हि पुत्राद्यनपेक्षा दृष्टा 'किं प्रजायाकरिष्यामो । येषां नोऽयमात्मायं लोक' इति । इष्टमेवैतज्जातमित्याह । बन्धो हीति । बन्धः पुत्रैषणादिः । सुवृत्तिं ब्रह्मचर्याख्यां वृत्तिम् । पितुर्व्यासस्य ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सद्वृत्तिमनुवर्तिष्ये तामहं पितुरव्ययाम् इत्यत्र पितुः ज्येष्ठपितुर्भीष्मस्य उत्पादकपितुर्व्यासस्य वा सद्वृत्तिमनुवर्तिष्य इति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -190,6 +210,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Forsaking my wives and other relatives and shaving my head, alone shall I wander over the earth, begging for my subsistence from each of these trees standing here. Forsaking every object of affection and aversion, and covering my body with dust, I shall make the shelter of trees or deserted houses my home.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +242,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 तपसा श्रवणमननात्मकेनालोचनेन । आत्मानं चित्तं योजयिष्यामि समाधातुमिच्छामि । तत्र साधनान्याह। तस्मादिति । एकः स्त्रीहीनः एकाकी शिष्यादिभिः सहायैर्हीनः ॥७॥
 
 इमान्वानप्रस्थाश्रमान्सन्निहितान् । पांसुनेति भूमिशायित्वमुक्तम् ॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्मादेकाहमेकोऽहम् इत्यत्र तस्माद् बन्धस्य व्यसनत्वात् एकः एकाकी अहं एकाहं एकस्य एकाकिनः संन्यासिनः योग्यं कर्म यथा भवति तथा । मुण्डः मुण्डितमूर्धजः, ‘मुनिर्भूत्वा’ इति पाठे स्पष्टोऽर्थः । संन्यासी सन् भिक्षां चरन् इमां महीं सञ्चरिष्यामि । अथवा एकः एकाकी सत्योश्च भार्ययोः तत्सङ्गरहित इत्यर्थः । मुनिः वानप्रस्थधर्म्मनिरसन् अस्मिन्नेव तपोवने चरिष्यामीति योजना ।
 </details>
 </details>
 
@@ -248,6 +278,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall never yield to influence of sorrow or joy, and I shall regard slander and eulogy in the same light. I shall not seek benedictions or bows. I shall be at peace with all, and shall not accept gifts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निराशीर्निर्नमस्कारो निर्द्वन्द्वो निष्परिग्रहः ।  
@@ -278,6 +313,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall not mock anybody, nor shall I knit my brows at any one, but shall be ever cheerful and devoted to the good of all creatures. I shall not harm any of the four orders of life gifted with power of locomotion or otherwise, viz., oviparous and viviparous creatures and worms and vegetables.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +399,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 
 लोभादन्यानि दशाधिकानि चरन् । अलाभे अपूर्तौ ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अल्पमल्पमथो भोज्यम् इत्यत्र पूर्वलोभात् पूर्वदिने भुक्तपरमान्नादौ रागात् परदिने जातुचिदपि न, तन्नाकाङ्क्षेदित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -370,6 +415,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But on the contrary, preserve an equality of behaviour towards all, as if they were, my own children. Once a day shall I beg of five or ten families at the most, and if I do not succeed in obtaining alms, I shall then go without food. I shall rather stint myself than beg more than once of the same person. If I do not obtain anything after completing my round of seven or ten houses, moved by covetousness, I shall not enlarge my round. Whether I obtain or fail to obtain alms. I shall be equally unmoved like a great ascetic. One lopping off an arm of mine with a hatchet, and one smearing another arm with sandal-paste, shall be regarded by me equally.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +438,12 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 
 वास्यावास्येन काष्ठतक्षणेन । सुपोडादेश आर्षःविभक्तिलोपो वा ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वास्यैकं तक्षतो बाहुं चन्दनेनैकमुक्षत इत्यत्र एकं बाहुं दक्षबाहुं उक्षतः, उपलक्षणं चैतत् । चन्दनादिषोडशोपचारैः हरिं सम्पूज्य तक्षतः तक्ष (सार्वविभक्तिकस्तसिः) संसारश्रमाल्पीकरणे पावनिर्भर्त्सन  
+वा ‘तक्षू तनूकरणनिर्मर्त्सनयोः’ इति धातुः । वास्य स्थापयित्वा एकं बाहुं वामबाहुं उक्षतः उक्षणे भूमोक्षणलेपनादौ वास्य स्थापयित्वा चरिष्यामि । अथवा एकं बाहुं दक्षबाहुस्थानीयां ज्येष्ठपत्नीं कुन्तीं चन्दनेन तक्षतः, तक्षणे चन्दनकाष्ठस्याल्पीकरणे, हरिपूजासाधनगन्धादिकरण इति यावत् । वास्य स्थापयित्वा एकं बाहुं वामबाहुस्थानीयां सूक्ष्मपत्नीं माद्रीं उक्षतः उक्षणं भूमोक्षणलेपननैवेद्यादिकरणे वास्य स्थापयित्वा चरिष्यामीति पूर्वेणान्वयः । यत्याश्रमे पूर्वयोजना । वानप्रस्थाश्रमे द्वितीययोजना । ‘नह्यैकम्’ इति पाठे ‘णह बन्धने’ इति धातोः नह्य बद्ध्वा दृढतया स्थापयित्वेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -399,6 +455,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall not wish prosperity to the one or misery to the other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +488,13 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 
 अनवस्थासु अनित्यफलासु । सम्परित्यक्तो धर्मसाध्योऽर्थो ब्रह्मलोकान्तो येन सः । सुनिर्णिक्तात्मकल्मषः यस्मात् धर्मेण सम्यक् क्षालितं चित्तकल्मषं रागादि तस्मात् । तेन कृतार्थेन नातः परं कार्यमस्तीत्यर्थः ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+याः काश्चिज्जीवता शक्याः कर्तुं नित्याक्षताः क्रियाः । तास्सर्वाः समतिक्रम्य निमेषादिष्ववस्थितः ॥ न जिजीविषुवत् किञ्चिन्न मुमूर्षुवदाचरन् इत्यत्र जीवता कर्तुं शक्याः नित्याक्षताः नित्यं अक्षताः अङ्गवैकल्यादिक्षयरहिताः क्रियाः यज्ञभूरक्षणादि क्रियाः समतिक्रम्य निमेषादिषु सर्वथा त्यक्तुमशक्यचक्षुरुन्मेषणश्वासधारणकन्दमूलफलाहारादिष्ववस्थितः सन्नित्यर्थः । जिजीविषुवत् जीवितुमिच्छुवत् किञ्चिदङ्गपोषणादिकर्म नाचरन् मुमूर्षुवत् अत्यायासे सति मर्तुमिच्छुवत् बलादग्निप्रवेशादिकर्म नाचरन्नित्यर्थः ।
+
+सुनिर्र्णीक्तात्मकिल्बिषः सुष्ठु प्रक्षालितात्मपापः । ऽनिर्णीक्तं शोधितं शुद्धम्ऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -452,6 +520,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 
 रागादिक्षयोऽपि तन्मूलभूतपापक्षयादेवेत्याह । निर्मुक्त इति । वागुरा इव वागुराः बन्धनानि अविद्याकामकर्माणि । सधर्मा असङ्गः ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्ववागुराः समस्तमृगबन्धनजालानि । ऽवागुरा मृगबन्धिनीऽ इत्यमरः । व्यतीतः अतिक्रम्य वर्तमानस्सन् मातरिश्वनः सधर्मा वायुतुल्यसञ्चरणशील इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -461,6 +534,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall not be pleased with life or displeased with death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +592,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 
 बाह्यसाधनाधीने सुकृपणे मार्गे कर्ममार्गे । यो वा हतदक्षर गार्ग्यविदित्वास्मिन् लोके यजति ददाति तपस्तप्यतेपि बहूनि वर्षसहस्राण्यं तव देवास्य तद्भवति यो वा एतदक्षरं गार्ग्यविदित्वास्माल्लोकात्प्रैति स कृपण इति श्रुतिनिन्दिते । स्ववीर्यक्षयशोचिते स्वस्य प्रत्यनात्मनो वीर्यं सर्वस्य वशी सर्वस्येशानः सर्वस्याधिपतिरित्यादिश्रु इतिप्रसिद्धं वशित्वादि तस्य क्षयो विषयसङ्गकृतो हासस्तेन शोचिते शोच्ये । ननु न्यायागतधनस्तत्त्वज्ञाननिष्ठोतिथिप्रियः । श्राद्धकृत्सत्यवादी च गृहस्थोऽपि विमुच्यते इति स्मृतेर्गृह एव मोक्षसिद्धौ किं सन्न्यासेनेत्याशङ्क्याह । सधर्मा इति । 'जाया मेस्यादथ प्रजायेय’ इति श्रुतेःप्रजोत्पादनमेव गृहस्थधर्मः ततोऽपेते गार्हस्थ्ये किमवस्थानेनेति आशयः । वीर्यवर्जितोऽपत्योत्पादन सामर्थ्यरहितः॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नाहं श्वाचरिते मार्ग इत्यत्र आचरिते दीनैराचरिते मार्गे याचनादिमार्गे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -523,6 +606,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall neither desire to live nor to die.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +678,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Washing my heart of all sins, I shall certainly transcend those sacred rites productive of happiness, that men perform in auspicious moments, days, and periods. I shall also abstain from all acts of religion and profit and also those that lead to the gratification of the senses. Freed from all sins and snares of the world, I shall be like the wind subject to none. Following the path of fearlessness and bearing myself in this way I shall at last lay down my life. Destitute of the power of begetting children, firmly adhering to the line of duty I shall not certainly deviate therefrom in order to tread in the vile path of the world that is so full of misery. Whether respected or disrespected in the world that man who from covetousness casteth on others a begging look, certainly behaveth like a dog. (Destitute as I am of the power of procreation, I should not certainly, from desire of offspring, solicit others to give me children).'
+
+"Vaisampayana continued, 'The king, having thus wept in sorrow, with a sigh looked at his two wives Kunti and Madri, and addressing them said, 'Let the princess of Kosala (my mother), Vidura, the king with our friends, the venerable Satyavati, Bhishma, the priests of our family, illustrious Soma-drinking Brahmanas of rigid vows and all elderly citizens depending on us be informed, after being prepared for it, that Pandu hath retired into the woods to lead a life of asceticism.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौसल्या विदुरः क्षत्ता राजा च सह बन्धुभिः।  
@@ -626,6 +721,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of their lord who had set his heart on a life of asceticism in the woods, both Kunti and Madri addressed him in these proper words, 'O bull of Bharata's race, there are many other modes of life which thou canst adopt and in which thou canst undergo the severest penances along with us, thy wedded wives--in which for the salvation of thy body (freedom from re-birth), thou mayest obtain heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +778,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We also, in the company of our lord, and for his benefit, controlling our passions and bidding adieu to all luxuries, shall subject ourselves to the severest austerities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरस्यापि मोक्षाय स्वर्ग्यं प्राप्य महाफलम्।  
@@ -693,6 +798,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 शरीरस्यापि मोक्षाय धर्मं प्राप्य महाफलम्।  
 त्वमेव भविता भर्ता स्वर्गस्यापि न संशयः॥२८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आवाभ्यां धर्मपत्नीभ्याम् इत्यत्र अस्य तपसः अर्थं फलं त्वमेव स्वर्गे भविता ‘भू प्राप्तौ’ इति धातोः प्राप्ता भविष्यसीत्यर्थः । भर्तृलोकं भर्तुर्लोको यस्मात्तत् भर्तृलोकं तप इति सम्बन्धः ।
 </details>
 </details>
 
@@ -729,6 +839,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, O thou of great wisdom, if thou abandonest us, we shall then this very day truly depart from this world.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -775,6 +890,11 @@ _पाण्डुने कहा—_ देवियो! यदि तुम 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Pandu replied, 'If, indeed, this your resolve springeth from virtue, then with you both I shall follow the imperishable path of my fathers. Abandoning the luxuries of cities and towns, clad in barks of trees, and living on fruits and roots, I shall wander in deep woods, practising the severest penances. Bathing morning and evening, I shall perform the homa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यक्त्वा ग्राम्यसुखाहारं तप्यमानो महत् तपः।  
@@ -794,6 +914,11 @@ _पाण्डुने कहा—_ देवियो! यदि तुम 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall reduce my body by eating very sparingly and shall wear rags and skins and knotted locks on my head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -842,6 +967,11 @@ _पाण्डुने कहा—_ देवियो! यदि तुम 
 
 विमृशन् हिंसादिदोषम् । पक्कापक्केन पक्कं फलादि अपक्कं कन्दादि । पक्षापक्षेणेति पाठे पक्षान्तकर्म इष्ट्यादिकं पक्षस्तदन्यदग्निहोत्रादिकमपक्षः ॥३५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पक्वापक्वेन पक्वं फलादि, अपक्वं कन्दादि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -851,6 +981,11 @@ _पाण्डुने कहा—_ देवियो! यदि तुम 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Exposing myself to heat and cold and disregarding hunger and thirst, I shall reduce my body by severe ascetic penances, I shall live in solitude and I shall give myself up to contemplation; I shall eat fruit, ripe or green, that I may find. I shall offer oblations to the Pitris (manes) and the gods with speech, water and the fruits of the wilderness. I shall not see, far less harm, any of the denizens of the woods, or any of my relatives, or any of the residents of cities and towns. Until I lay down this body, I shall thus practise the severe ordinances of the Vanaprastha scriptures, always searching for severer ones that they may contain.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1072,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The Kuru king, having said this unto his wives, gave away to Brahmanas the big jewel in his diadem, his necklace of precious gold, his bracelets, his large ear-rings, his valuable robes and all the ornaments of his wives. Then summoning his attendants, he commended them, saying, 'Return ye to Hastinapura and proclaim unto all that Pandu with his wives hath gone into the woods, foregoing wealth, desire, happiness, and even sexual appetite.' Then those followers and attendants, hearing these and other soft words of the king, set up a loud wail, uttering, 'Oh, we are undone!' Then with hot tears trickling down their cheeks they left the monarch and returned to Hastinapura with speed carrying that wealth with them (that was to be distributed in charity).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गत्वा नागपुरं वाच्यं पाण्डुः प्रव्रजितो वनम्।  
@@ -970,6 +1110,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Dhritarashtra, that first of men, hearing from them everything that had happened in the woods, wept for his brother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्यानुयातारस्ते चैव परिचारकाः ॥ ४१ ॥  
@@ -988,6 +1133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 ततस्तस्यानुयातारस्ते चैव परिचारकाः॥ ४१॥  
 श्रुत्वा भरतसिंहस्य विधिधाः करुणा गिरः।  
 भीममार्तस्वरं कृत्वा हाहेति परिचुक्रुशुः॥४२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनुयात्राणि अनु यात्रा येषां तानि यौधादिकटकानि ।
 </details>
 </details>
 
@@ -1059,6 +1209,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He brooded over his affliction continually, little relishing the comfort of beds and seats and dishes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शय्यासनभोगेषु रतिं विन्दति कर्हिचित्।  
@@ -1079,6 +1234,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Meanwhile, the Kuru prince Pandu (after sending away his attendants) accompanied by his two wives and eating fruits and roots went to the mountains of Nagasata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजपुत्रस्तु कौरव्य पाण्डुर्मूलफलाशनः ।  
@@ -1098,6 +1258,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He next went to Chaitraratha, and then crossed the Kalakuta, and finally, crossing the Himavat, he arrived at Gandhamadana. Protected by Mahabhutas, Siddhas, and great Rishis, Pandu lived, O king, sometimes on level ground and sometimes on mountain slopes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1120,6 +1285,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then journeyed on to the lake of Indradyumna, whence crossing the mountains of Hansakuta, he went to the mountain of hundred peaks (Sata-sringa) and there continued to practise ascetic austerities.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

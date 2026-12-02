@@ -40,6 +40,11 @@ title = "43 तत्र तम्"
 
 6.43 - 6.44 There, in that existence, he regains the mental disposition for Yoga that he had in the previous birth. Like one awakened from sleep, he strives again from where he had left before attaining complete success. He strives so as not to be defeated by impediments. This person who has fallen away from Yoga is borne on towards Yoga alone by his previous practice, i.e., by the older practice with regard to Yoga. This power of Yoga is well known. Even a person, who has not engaged in Yoga but has only been desirous of knowing Yoga, i.e., has failed to follow it up, acries once again the same desire to practise Yoga. He then practises Yoga, of which the first stage is Karma Yoga, and transcends Sabda-brahman (or Brahman which is denotable by words). The Sabda-brahman is the Brahman capable of manifesting as gods, men, earth, sky, heaven etc., namely, Prakrti. The meaning is that having been liberated from the bonds of Prakrti, he attains the self which is incapable of being named by such words as gods, men etc., and which comprises solely of knowledge and beatitude. After thus describing the glory of Yoga the verse says:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Here picketh he up, the memory-link connected with his previous body; thence again, O Son of Kuru! doth he strive towards (yoga)-perfection.'
+</details>
 </details>
 
 </div>
@@ -145,6 +150,7 @@ acired in the previous body; That is being answered:
 कृत्वोक्त एव। स्पष्टमन्यत्।
 </details>
 
+
 <details><summary>रामरायः - ४३</summary>
 
 तत्रेति। दरिद्रयोगिकुलजन्मनः कुतः प्राशस्त्यं श्रीमच्छुचिकुलजन्मापेक्षयेत्यत आह— तत्रेति। 
@@ -156,6 +162,24 @@ acired in the previous body; That is being answered:
 [^१_३५४]: आत्मनेपदं चिन्त्यम्। 
 
 [[३५४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+There he gains touch with the knowledge that was acquired in the former body and strives more than before for perfection, O son of the Kurus.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तत्रेति । तत्र ज्ञानवतां योगिनां कुले जन्म लब्ध्वा स योगी पौर्वदेहिकं पूर्वस्मिन् देहे भवं पौर्वदेहिकं पूर्वजन्मन्यनुष्ठितश्रवणादिसंभवं ज्ञानिना योगवता च पित्रादिनोपदिष्टं तं बुद्धिसंयोगं यद्धर्मवान् पिता भवति तमेव धर्मं पुत्रायोपदिशति प्रायेण तदिदं लोकप्रसिद्धम् । यः प्राग्जन्मन्यनुष्ठितत्वादग्निवदन्तर्लीनात्मना स्थितः ब्रह्मविदा पित्रा वेदान्तवाक्यैर्व्यक्तीकृतस्तं बुद्धिसंयोगं बुद्धिर्ज्ञानं परावरैकत्वप्रवेदनलक्षणं तदेव समीचीनो योगो मुक्तिसिद्धौ परमोपायस्तं बुद्धिसंयोगं ज्ञानयोगं लभते । प्राग्जन्मन्येवानुभूतत्वात्स्वल्पोपदेशेनैवाल्पकालेन प्राप्नोतीत्यर्थः । एतावन्मात्रेण पुमान् कृतार्थो न भवति, ज्ञानस्य सम्यक्त्वसंपादनेन विना ततो मुमुक्षोस्तदवश्यं संपादनीयमिति सूचयितुमाह-यतत इति । ततः पित्रादेर्ज्ञानयोगलब्ध्यनन्तरं संसिद्धौ ज्ञानस्य सम्यक्त्वसिद्धिनिमित्तं भूयः पुनरस्मिन्जन्मन्यपि यतते च प्रयत्नमपि करोति । यद्वा ततस्तस्मादेव संस्कारवेगादेव भूयोऽधिकतरं यतते च ज्ञानस्याप्रतिब-  
+द्धत्वसिद्धये पूर्वनिइयमेन गुरूपदिष्टरीत्या नित्यं निरन्तरं च समाधिं करोतीत्यर्थः ।  
+निरन्तरं समाध्यनुष्ठाने कारणमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तत्रेति । हे कुरुनन्दन ! तत्र ब्रह्मज्ञानिजनशुश्रूषाऽधिकारजन्मनि पूर्वदेहानुष्ठितो यो योगः तं पौर्वदेहिकं प्रत्यक्परैक्यभावारूढाखण्डाकारबुद्धिसंयोगं लभते । ततः पूर्वजन्मकृतश्रवणादिसंस्कारात् भूयः पुनरधिकतरं संसिद्धौ ब्रह्मस्वरूपावस्थानलक्षणायां मुक्तौ यतते यत्नं करोतीत्यर्थः ।  
+पूर्वाभ्यासबलादयत्नाद्योगप्रवृत्तिः स्यादित्याह-
 </details>
 </details>
 
@@ -173,6 +197,11 @@ acired in the previous body; That is being answered:
 
 ॥6.43॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Then he obtains that mental relation (contemplation of the Lord) which he had formed in the previous life; and now he endeavours for still further accomplishment, O the delight of Kurus.
+</details>
 </details>
 
 </div>
@@ -181,12 +210,19 @@ acired in the previous body; That is being answered:
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/purANam_vaiShNavam/mahAbhAratam/06-bhIShma-parva/02-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/mUlam/06_Atma-saMyama-yogaH_a/44_pUrvAbhyAsena_ten.md"></div>
+
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.43 See Comment under 6.45
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तत्र तं बुद्धिसंयोगं लभते पौर्वदैहिकम् ।  
+ततो भूयोऽपि यतते संसिद्धौ कुरुनन्दन ॥ ४५ ॥
 </details>
 </details>
 
@@ -258,6 +294,16 @@ acired in the previous body; That is being answered:
 6.43 तत्र there; तम् that; बुद्धिसंयोगम् union with knowledge; लभते
 obtains; पौर्वदेहिकम् acired in his fomer body; यतते strives; च and; ततः
 than that; भूयः more; संसिद्धौ for perfection; कुरुनन्दन O son of the Kurus.Commentary When he takes a human body again in this world his previous exertions and practice in the path of Yoga are not wasted. They bear full fruit now; and hasten his moral and spiritual evolution.Our thoughts and actions are left in our subconscious minds in the form of subtle Samskaras or impressions. Our experiences in the shape of Samskaras; habits and tendencies are also stored up in our subconscious mind. These Samskaras of the past birth are revivified and reenergised in the next birth. The Samskaras of Yogic practices and meditation and the Yogic tendencies will compel the spiritual aspirant to strive with greater vigour than that with which he attempted in the former birth. He will endeavour more strenuously to get more spiritual experiences and to attain to higher planes of realisation than those acired in his previous birth.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There he comes in contact with knowledge acquired in the previous birth, and strives harder than before for perfection, O descendant of Kuru (Arjuna).
+</details>
+
+<details><summary>Telang</summary>
+
+There he comes into contact with the knowledge which belonged to him in his former body, and then again, O descendant of Kuru! he works for perfection.
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "228 स्कन्दके पार्षदोंका वर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Now hear of those terrible and curious-looking followers of Skanda. A number of male children came into being when Skanda was struck with the thunder-bolt,--those terrific creatures that steal (spirit away) little children, whether born, or in the womb and a number of female children too of great strength were born to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्कन्दपारिषदान् घोराञ्शृणुष्वाद्भुतदर्शनान् ।  
@@ -76,6 +81,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those children adopted Visakha as their father. That adorable and dexterous Bhadrasakha, having a face like that of a goat was at the time (of the battle), surrounded by all his sons and daughters whom he guarded carefully in the presence of the great mothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुमारास्ते विशाखं च पितृत्वे समकल्पयन्।  
@@ -106,6 +116,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And for this reason the inhabitants of this earth call Skanda the father of Kumaras (little children). Those persons who desire to have sons born to them, worship in their places the powerful Rudra in the form of the Fire-god, and Uma in the form of Swaha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +180,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And by that means they are blessed with sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवेम सर्वलोकस्य मातरो वयमुत्तमाः ॥ ७ ॥  
@@ -192,6 +212,11 @@ _कुमारियाँ बोलीं—_ हम सब लोग सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The daughters begotten by the Fire-god, Tapa, went over to Skanda, who said to them, 'What can I do for you?' Those girls replied, 'Do us this favour; by thy blessing, may we become the good and respected mothers of all the world!' He replied, 'Be it so.' And that liberal-minded being repeated again and again, 'Ye shall be divided into Siva and Asiva.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +247,11 @@ _कुमारियाँ बोलीं—_ हम सब लोग सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mothers then departed, having first established Skanda's sonship, Kaki, Halima, Malini, Vrinhila, Arya, Palala and Vaimitra, these were the seven mothers of Sisu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काकी च हलिमा चैव मालिनी बृंहता तथा।  
@@ -232,6 +262,11 @@ _कुमारियाँ बोलीं—_ हम सब लोग सम�
 
 काकी, हलिमा, मालिनी, बृंहता, आर्या, पलाला और वैमित्रा—ये सातों शिशुकी माताएँ हैं॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सप्तैताः शिशुमातर इत्यत्र शिशुनामकस्कन्दप्रसादजपुत्रमातरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -241,6 +276,11 @@ _कुमारियाँ बोलीं—_ हम सब लोग सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They had a powerful, red-eyed, terrific, and very turbulent son named Sisu born by the blessing of Skanda.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +308,11 @@ _कुमारियाँ बोलीं—_ हम सब लोग सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He was reputed as the eighth hero, born of the mothers of Skanda. But he is also known as the ninth, when that being with the face of a goat, is included.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष वीराष्टकः प्रोक्तः स्कन्दमातृगणोद्भवः।  
@@ -288,6 +333,11 @@ _कुमारियाँ बोलीं—_ हम सब लोग सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know that the sixth face of Skanda was like that of a goat. That face, O king, is situated in the middle of the six, and is regarded constantly by the mother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्ठं छागमयं वक्त्रं स्कन्दस्यैवेति विद्धि तत्।  
@@ -298,6 +348,13 @@ _कुमारियाँ बोलीं—_ हम सब लोग सम�
 
 युधिष्ठिर! स्कन्दका ही छठा मुख छागमय है, यह जान लो। राजन्! वह छः सिरोंके बीचमें स्थित है और मातृकाएँ सदा उसकी पूजा करती हैं॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एष वीरोऽष्टक इत्यत्र वीरः शूरः एषः शिशुः स्कन्दस्य मातृगणान् सप्तमातृः उद्वहतीति स तथोक्तः । अत एवाष्टकः तासामष्टमः छागवक्त्रेण विशाखेन । षड्भिः आननैः । येन शीर्ष्णा ।
+
+रुद्रमग्निं प्रजाः प्राहुः इत्यत्र रुद्रमपि अग्निमित्याहुः कालाग्निरुद्रत्वात् । अतः रुद्रपुत्रत्वेऽपि अग्निपुत्रत्वं सम्भवतीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -307,6 +364,13 @@ _कुमारियाँ बोलीं—_ हम सब लोग सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That head by which Bhadrasakha created the divine energy, is reputed to be the best of all his heads O ruler of men, these virtuous wonderful events happened on the fifth day of the bright half of the lunar month, and on the sixth, a very fierce and terrific battle was fought at that place." [^g3_3_227_1_n1]
+
+[^g3_3_227_1_n1]: i.e., good and evil spirits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

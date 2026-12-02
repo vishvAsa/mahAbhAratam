@@ -41,6 +41,11 @@ title = "02 भवाप्ययौ हि"
 11.2 Likewise, beginning from the seventh, and ending with the tenth discourse, the origination and dissolution of all beings other than You, as issuing from You, the Supreme Self, have been heard at length by me. Your unlimited greatness, immutable and eternal, Your principalship
 (Sesitva) over all sentient and non-sentient things, Your supreme greatness consisting of the host of auspicious attributes like knowledge, strength etc., Your being the supporter of all things and actuator of all activities like thinking, blinking etc., have also been heard. Here the term, 'hi' (verily) expresses the desire to have the vision which is going to be revealed.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘In detail, verily, from Thee, O Lotus-eyed! have been heard by me, (the Whence of) the ingress and egress of beings, as also (Thy) eternal Majesty.’
+</details>
 </details>
 
 </div>
@@ -115,9 +120,27 @@ too;-has been heard-(these last words) remain understood.
 सोपाधिकं निरुपाधिकमपि चाव्ययमक्षयं मया श्रुतमिति परिणतमनुवर्तते चकारात्।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 भवेति। हे कमलपत्राक्ष ! मया त्वत्तो भूतानां भवाप्ययौ विस्तरशः श्रुतौ। अव्ययं माहात्म्यं च श्रुतम्॥२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The origin and the dissolution of beings, verily, have been heard by me in detail from Thee, O Lotus-eyed, as also Thy inexhaustible greatness.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+भवाप्ययाविति । कं ब्रह्मसुखं स्वरूपानन्दस्तमलति प्रकाशयतीति कमलमात्मज्ञानं यत्तदेव पतनात्त्रायत इति पत्रं कमलं च तत्पत्रं च कमलपत्रं तेनाऽक्ष्यते प्राप्यत इति हे कमलपत्राक्ष, ज्ञानैकगम्य परमात्मन्, हि यस्मात्कारणात् ‘अहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा’ ‘प्रकृतिं स्वामवष्टभ्य’ ‘अहं सर्वस्य प्रभवः’ इति त्वत्तः ईश्वरादेव भूतानामाकाशादीनां तत्कार्याणां च सर्वेषां भवाप्ययौ उत्पत्तिप्रलयौ विस्तरशो बहुशो मया त्वत्सकाशाच्छुतौ । किंच । ऽअहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव चऽ ऽसर्वभूतमहेश्वरंऽ ऽमत्तः सर्वं प्रवर्ततेऽ इति माहात्म्यं महान् सर्वव्यापक आत्मा स्वरूपं यस्य स महात्मा तस्य भावो माहात्म्यं सर्वात्म्यमपि चकारात्सर्वेश्वरत्वं च बहुशो मया त्वत्तः श्रुतमित्यर्थः ।  
+तस्मात्तत्सर्वं सत्यमेवेत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+भवाप्ययाविति । कमलस्य पत्रे इव प्रसन्ने अक्षिणी यस्य तव स त्वं हे कमलपत्राक्ष ! ‘अहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा’ ‘मत्तः परतरं नान्यत्किंचिदस्ति धनंजय’ इत्यादिना ब्रह्मादिस्तम्बान्तभूतानां भव आविर्भावश्चाप्ययस्तिरोभावश्च, तावेव भवाप्ययौ विस्तरशो न संक्षेपतो मया श्रुतौ । कस्मात्सकाशात् ? त्वत्तः सर्वज्ञेश्वरादेव । किं च महाऽऽत्मनस्तव भावो माहाऽऽत्म्यमपि चाव्ययमक्षयमकुण्ठतचारित्र्यं श्रुतम् । अपिचशब्दाभ्यां जगदाविर्भावतिरोभावकारणत्वे ऽपि तद्गतदोषास्पृष्टत्वं द्योत्यते । ‘अव्यक्तं व्यक्तिमापन्नं मन्यन्ते मामबुद्धयः’ । ‘मया ततमिदं सर्वं जगदव्यक्तमूर्तिना’, ‘न च मां तानि कर्माणि निबध्नन्ति धनंजय’, ‘समो ऽहं सर्वभूतेषु’ इत्यादिना तव सोपाधिकं निरुपाधिकं च रूपं त्वत्तः पुनः पुनः श्रुतमित्यर्थः ।  
+मदुक्ते ऽर्थे विश्वासाभावात् कुतस्तद्विक्षेति तत्राह—
 </details>
 </details>
 
@@ -135,6 +158,11 @@ too;-has been heard-(these last words) remain understood.
 
 ॥11.2॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In fact, from Thee, the origination and dissolution of beings have been heard at length by me, O One that has eyes broad as the lotus leaf; also Thine undiminishing glory.
+</details>
 </details>
 
 </div>
@@ -150,6 +178,20 @@ too;-has been heard-(these last words) remain understood.
 <details><summary>शङ्करनारायणः</summary>
 
 11.2 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तत्र हेतुमाह -
+
+भवाप्ययौ हि भूतानां श्रुतौ विस्तरतो मया ।  
+त्वत्तः कमलपत्राक्ष माहात्म्यमपि चाव्ययम् ॥ २ ॥
+
+यस्मात् त्वत्तः परमकारणादेकस्मात् समस्तानां  
+स्थावरजङ्गमानां भूतानां भवाप्ययौ उत्पत्तिलयौ विस्तरतः  
+वैतत्येन मया श्रुतौ श्रुतिमात्रेण प्रतिपादितौ, नतु अवधारितौ । अपिच  
+अव्ययं नित्यं माहात्म्यं निरतिशयैश्वर्यलक्षणं महत्त्वं  
+श्रुतम् ।
 </details>
 </details>
 
@@ -229,6 +271,16 @@ inexhaustible greatness.
 11.2 भवाप्ययौ the origin and the dissolution; हि indeed; भूतानाम् of beings; श्रुतौ hav been heard; विस्तरशः in detail; मया by me; त्वत्तः
 from Thee; कमलपत्राक्ष O lotuseyed; माहात्म्यम् greatness; अपि also; च
 and; अव्ययम् inexhaustible.Commentary Kamalapatraksha Lotuseyed or having eyes like lotuspetals. Kamalapatra also means knowledge of the Self. He who can be obtained by knowledge of the Self is Kamalapatraksha.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Verily, about the origin and dissolution of beings I have heard from You in detail, as also, O lotus-eyed one, about Your inexhaustible greatness.
+</details>
+
+<details><summary>Telang</summary>
+
+O you whose eyes are like lotus leaves! I have heard from you at large about the production and dissolution of things, and also about your inexhaustible greatness.
 </details>
 </details>
 

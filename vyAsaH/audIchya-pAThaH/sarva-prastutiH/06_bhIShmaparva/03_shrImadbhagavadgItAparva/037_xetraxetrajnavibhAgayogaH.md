@@ -39,6 +39,11 @@ title_full = "037 (श्रीमद्भगवद्\u200cगीताया�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Holy One said, 'This body, O son of Kunti, is called Kshetra. Him who knoweth it, the learned call Kshetrajna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं शरीरं कौन्तेय क्षेत्रमित्यभिधीयते।  
@@ -71,6 +76,11 @@ No Bhashya ॥१॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know me, O Bharata, to be Kshetras. The knowledge of Kshetra and Kshetrajna I regard to be (true) knowledge. What that Kshetra (is), and what (it is) like, and what changes it undergoes, and whence (it comes), what is he (viz., Kshetrajna), and what his powers are, hear from me in brief. All this hath in many ways been sung separately, by Rishis in various verses, in well-settled texts fraught with reason and giving indications of Brahman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +183,11 @@ _इन्द्रियाणिद शैकं च पञ्च चेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 6–24)</summary>
+
+The great elements, egoism, intellect, the unmanifest (viz., Prakriti), also the ten senses, the one (manas), the five objects of sense, desire, aversion, pleasure, pain, body consciousness, courage,--all this in brief hath been declared to be Kshetra in its modified form.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +376,11 @@ _विविक्तदेशसेवित्वमरतिर्जनस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Absence of vanity, absence of ostentation, abstention from injury, forgiveness, uprightness, devotion to preceptor, purity, constancy, self-restraint, indifference to objects of sense, absence of egoism, perception of the misery and evil of birth, death, decrepitude and disease, freedom from attachment, absence of sympathy for son, wife, home, and the rest, and constant equanimity of heart on attainment of good and evil, unswerving devotion to me without meditation on anything else, frequenting of lonely places, distaste for concourse of men, constancy in the knowledge of the relation of the individual self to the supreme, perception of the object of the knowledge of truth,--all this is called Knowledge; all that which is contrary to this is Ignorance. That which is the object of knowledge I will (now) declare (to thee), knowing which one obtaineth immortality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम् ।  
@@ -416,6 +436,11 @@ _अनादिमत् परं ब्रह्म_ ४_ न सत् त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+[It is] the Supreme Brahma having no beginning, who is said to be neither existent nor non-existent;
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +504,11 @@ _सर्वतःश्रुतिमल्लोके सर्वमाव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+whose hands and feet are on all sides, whose eyes, heads and faces are on all sides, who dwells pervading everything in the world, who is possessed of all the qualities of the senses (though) devoid of the senses, without attachment (yet) sustaining all things, without attributes (yet) enjoying (a) all attributes, without and within all creatures, immobile and mobile, not knowable because of (his) subtlety, remote yet near, undistributed in all beings, (yet) remaining as if distributed, who is the sustainer of (all) beings, the absorber and the creator (of all); who is the light of all luminous bodies, who is said to be beyond all darkness; who is knowledge, the Object of knowledge, the End of knowledge and seated in the hearts of all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -565,6 +595,11 @@ _ज्ञानं ज्ञेयं_ ४_ ज्ञानगम्यं ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus Kshetra, and Knowledge, and the Object of Knowledge, have been declared (to thee) in brief. My devotee, knowing (all) this, becomes one in spirit with me. Know that Nature and Spirit are both without beginning (and) know (also) that all modifications and all qualities spring from Nature. Nature is said to be the source of the capacity of enjoying pleasures and pains. For Spirit, dwelling in nature enjoyeth the qualities born of Nature. The cause of its births in good or evil wombs is (its) connection with the qualities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तं समासतः।  
@@ -593,6 +628,11 @@ _ज्ञानं ज्ञेयं_ ४_ ज्ञानगम्यं ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Supreme Purusha in this body is said to be surveyor, approver, supporter, enjoyer, the mighty lord, and also the Supreme Soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +700,11 @@ _विकारांश्च गुणांश्चैव_ १_ विद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 21–23)</summary>
+
+He who thus knows Spirit, and Nature, with the qualities, in whatever state he may be, is never born again.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +795,11 @@ _विकारांश्च गुणांश्चैव_ १_ विद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some by meditation behold the self in the self by the self; others by devotion according to the Sankhya system; and others (again), by devotion through works. Others yet not knowing this, worship, hearing of it from others. Even these, devoted to what is heard, cross over death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्यानेनात्मनि पश्यन्ति केचिदात्मानमात्मना ।  
@@ -805,6 +855,11 @@ _तेऽपि चातितरन्त्येव_ ५_ मृत्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 26–27)</summary>
+
+Whatever entity, immobile or mobile, cometh into existence, know that, O bull of Bharata's race, to be from the connection of Kshetra and Kshetrajna (matter and spirit). He seeth the Supreme Lord dwelling alike in all beings, the Imperishable in the Perishable. For seeing the Lord dwelling alike everywhere, one doth not destroy himself by himself, and then reacheth the highest goal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत् संजायते किंचित् सत्त्वं स्थावरजङ्गमम्।  
@@ -851,6 +906,11 @@ _तेऽपि चातितरन्त्येव_ ५_ मृत्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 28–29)</summary>
+
+He seeth (truly) who seeth all actions to be wrought by nature alone in every way and the self likewise to be not the doer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +966,11 @@ _तेऽपि चातितरन्त्येव_ ५_ मृत्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 30–31)</summary>
+
+When one seeth the diversity of entities as existing in one, and the issue (everything) from that (One), then is one said to attain to Brahma. This inexhaustible Supreme Self, O son of Kunti, being without beginning and without attributes, doth not act, nor is stained even when stationed in the body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -974,6 +1039,11 @@ _अनादित्वान्निर्गुणत्वात् पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As space, which is ubiquitous, is never, in consequence of its subtlety tainted, so the soul, stationed in every body, is never tainted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा सर्वगतं सौक्ष्म्यादाकाशं नोपलिप्यते।  
@@ -1002,6 +1072,11 @@ _अनादित्वान्निर्गुणत्वात् पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the single Sun lights up the entire world, so the Spirit, O Bharata, lights up the entire (sphere of) matters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा प्रकाशयत्येकः कृत्स्नं लोकमिमं रविः।  
@@ -1029,6 +1104,11 @@ _अनादित्वान्निर्गुणत्वात् पर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 34–46)</summary>
+
+They that, by the eye of knowledge, know the distinction between matter and spirit, and the deliverance from the nature of all entities, attain to the Supreme.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

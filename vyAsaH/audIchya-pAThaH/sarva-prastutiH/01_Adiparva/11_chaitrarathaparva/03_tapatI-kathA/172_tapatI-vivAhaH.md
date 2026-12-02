@@ -35,6 +35,11 @@ title_full = "172 वसिष्ठजीकी सहायतासे रा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–2)</summary>
+
+The monarch who was burning with the flame of desire then addressed that black-eyed damsel in accents, weak with emotion, and said, 'Blest be thou O excellent woman of black eyes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततस्तूर्णं जगामोर्ध्वमनिन्दिता ।  
@@ -87,6 +92,11 @@ _गन्धर्व कहता है—_ अर्जुन! यों क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As I am burning with desire and paying thee court, O, accept me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षितौ निपतितं काले शक्रध्वजमिवोच्छ्रितम्।  
@@ -117,6 +127,11 @@ _गन्धर्व कहता है—_ अर्जुन! यों क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 5–8)</summary>
+
+My life is ebbing away. O thou of large eyes, for thy sake it is, O thou of the splendour of the filaments of the lotus, that Kama is incessantly piercing me with his keen shafts without stopping for a moment!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +201,11 @@ _गन्धर्व कहता है—_ अर्जुन! यों क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 9–10)</summary>
+
+O amiable and cheerful girl, I have been bitten by Kama who is even like a venomous viper. O thou of swelling and large hips, have mercy on me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वारिणा च सुशीतेन शिरस्तस्याभ्यषेचयत्।  
@@ -242,6 +262,11 @@ _गन्धर्व कहता है—_ अर्जुन! यों क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 11–12)</summary>
+
+O thou of handsome and faultless features, O thou of face like unto the lotus-petal or the moon, O thou of voice sweet as that of singing Kinnaras, my life now depends on thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्याज्ञया राज्ञो विप्रतस्थे महद् बलम्।  
@@ -287,6 +312,11 @@ _गन्धर्व कहता है—_ अर्जुन! यों क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without thee, O timid one, I am unable to live!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगाम मनसा चैव वसिष्ठमृषिसत्तमम्।  
@@ -312,6 +342,11 @@ _गन्धर्व कहता है—_ अर्जुन! यों क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–15)</summary>
+
+O thou of eyes like lotus-petals, Kama is piercing me incessantly!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +404,11 @@ _गन्धर्व कहता है—_ अर्जुन! यों क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 16–17)</summary>
+
+O large-eyed girl, be merciful unto me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु नियतात्मानं तं नृपं मुनिसत्तमः।  
@@ -414,6 +454,11 @@ _गन्धर्व कहता है—_ अर्जुन! यों क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It becometh thee not, O black-eyed maid, to cast me off; O handsome girl, it behoveth thee to relieve me from such affliction by giving me thy love!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रांशुं ततो विप्रः कृताञ्जलिरुपस्थितः।  
@@ -448,6 +493,11 @@ _गन्धर्व कहता है—_ अर्जुन! यों क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At first sight thou hast attracted my heart. My mind wandereth! Beholding thee I like not to cast my eyes on any other woman! Be merciful! I am thy obedient slave--thy adorer! O, accept me! O beautiful lady, O large-eyed girl at the sight of thee, the god of desire hath entered my heart, and is piercing me with his shafts! O thou of lotus-eyes, the flame of desire burneth within me! O, extinguish that flame with the water of thy love poured on it!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -599,6 +649,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 
 विहङ्गम हे खेचर ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दुहितुस्ते विहङ्गम इत्यत्र विहायसि गच्छतीति विहङ्गमः सूर्यः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -655,6 +710,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 किमन्यत् श्रेष्ठम् । अपवर्जनात् दानात् ॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किमन्यत्रापसर्जनात् इत्यत्र अपसर्जनात् दानात् ।
 </details>
 </details>
 
@@ -771,6 +831,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 
 कृच्छ्रात् क्लेशात् द्वादशरात्रसाध्ये समाहिते समाधौ नियमे समाप्ते सति ॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृच्छ्राद्द्वादशरात्रेषु तस्य राज्ञः समाहित इत्यत्र द्वादशरात्रेषु गतेषु सत्सु तस्य राज्ञः समाहिते समाधानाय । तादर्थ्ये सप्तमी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -780,6 +845,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O beautiful lady, by becoming mine, pacify thou the irrepressible god of desire that hath appeared here armed with his deadly bow and arrows and that is piercing me incessantly with those keen shafts of his!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -805,6 +875,13 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 33–34)</summary>
+
+O thou of the fairest complexion, wed me according to the Gandharva form, for, O thou of tapering hips, of all forms of marriage the Gandharva hath been said to be the best.'
+
+"The Gandharva continued, 'Hearing those words of the monarch, Tapati made answer, 'O king, I am not the mistress of my own self!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -846,6 +923,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 35–36)</summary>
+
+Be it known that I am a maiden under the control of my father.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुरे च राष्ट्रे च वनेषूपवनेषु च।  
@@ -886,6 +968,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou really entertainest an affection for me, demand me of my father. Thou sayest, O king, that thy heart hath been robbed by me. But thou also hast, at first sight, robbed me of my heart; I am not the mistress of my body, and therefore, O best of kings, I do not approach thee; women are never independent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्वादश वर्षाणि काननेषु वनेषु च।  
@@ -911,6 +998,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 38–40)</summary>
+
+What girl is there in the three worlds that would not desire thee for her husband, as thou art kind unto all thy dependents and as thou art born in a pure race?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -982,6 +1074,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 41–47)</summary>
+
+Therefore, when the opportunity comes, ask my father Aditya for my hand with worship, ascetic penances, and vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विभ्रान्तमनसो जनाः क्षुद्भयपीडिताः।  
@@ -1029,6 +1126,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 
 तत् तदा शवभूतैः मृतसदृशैः ॥४३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्क्षुधार्तैर्निदिरानन्दैः इत्यत्र तत् पुरमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1071,6 +1173,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 
 साथ ही वे नृपश्रेष्ठ संवरणको, जो बहुत वर्षोंसे प्रवासी हो रहे थे, तपतीके साथ नगरमें ले आये। उनके आनेपर दैत्यहन्ता देवराज इन्द्र वहाँ पूर्ववत् वर्षा करने लगे॥४५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततः पहृष्टस्तत्रासीद्यथाकालं सुरारिहा इत्यत्र ततः राज्ञः पुरप्रवेशात् प्रहृष्टः सुरारिहा इन्द्रः तत्र राष्ट्रे । यथाकालं कालमनतिक्रम्य आसीत् । यस्मिन् काले वृष्टिर्देया तस्मिन्नेव काले ददाविति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1111,6 +1218,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 
 तबसे शुद्ध अन्तःकरणवाले नृपश्रेष्ठ संवरणके द्वारा पालित सब लोग प्रसन्न रहने लगे। उस राज्य और नगरमें बड़ा आनन्द छा गया॥४७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततस्तु राष्ट्रं मुमुद इत्यत्र ततः तस्माद्राज्ञ इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1120,6 +1232,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If my father bestoweth me upon thee, then, O king, I shall ever be thy obedient wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1145,6 +1262,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 49–65)</summary>
+
+My name is Tapati and I am the younger sister of Savitri, and the daughter, O bull amongst Kshatriyas of Savitri, of (Sun) the illuminator of the universe.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -42,6 +42,11 @@ title = "45 अदृष्टपूर्वं हृषितोऽस्म�
 
 11.45 Seeing Your form, never seen before, extremely marvellous and awe-inspiring, I am delighted, transported with love. But my mind is also troubled with awe. Hence reveal to me only Your most gracious form. Be gracious, O Lord of all gods! O Abode of the universe! Show me that form, O gracious Lord of all the gods headed by Brahma, and the foundation of the entire universe!
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Sighting what never before was sighted, I am glad (in heart), but troubled in mind. Thy other Form, show Me, Lord!; O Lord of lords! have mercy, O world's Asylum!.'
+</details>
 </details>
 
 </div>
@@ -112,9 +117,27 @@ prasida, be gracious!
 प्राग्रूपदर्शनरूपं प्रसादं मे कुरु।
 </details>
 
+
 <details><summary>रामरायः - ४५</summary>
 
 अदृष्टेति। हृषितो हृष्टः॥४५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I am delighted, having seen what was unseen before; and (yet) my mind is confounded with fear. Show me that form only, O God; have mercy, O God of Gods, O Abode of the Universe.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अदृष्टपूर्वमिति । अदृष्टपूर्वं कदाचिदप्यदृष्टं विश्वरूपं दृष्ट्वा हृषितो हृष्टः संतुष्टोस्मि तथापि बहूदरवक्रादिभिर्भिकृतत्वाद्भयेन मे मनो व्यथितं व्याकुलं च भवति हे देव, प्रसीद प्रसन्नो भव । तदेव प्राक्तनमेव सौम्यं कार्ष्णं रूपं मे मह्यं दर्शय । दृष्टिविषयं कुर्वित्यर्थः ।  
+तदेवेत्युक्त्वाप्यनिर्धारित्वात् द्रष्टव्यं रूपं विशेषणैर्विशिनष्टि—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अदृष्टेति । हे देवेश ! कदाचिदपि मया मदन्यैर्वा दृष्टपूर्वं न भवतीत्यदृष्टपूर्वं तवेदं विश्वरूपं दृष्ट्वा हृषितः तुष्टो ऽस्मि । तवैतद्विकृतरूपदर्शनजन्यभयेन च मे मम मनः प्रव्यथितं विक्षिप्तम् । मद्विक्षेपप्रशान्तये हे जगन्निवास ! तदेव तावकं पूर्वरूपं मे दर्शय । इतः त्वद्विश्वरूपं द्रष्टुं न शक्नोमि, क्षिप्रं प्रसीद ।  
+किं तन्मे रूपमित्यपेक्षायामाह —
 </details>
 </details>
 
@@ -132,6 +155,11 @@ prasida, be gracious!
 
 ॥11.45॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I am rejoiced at having seen what was never seen before and my heart too shakes with fear, the very same form of Thine, O sportful Lord, show unto me; be pleased with me, O God of gods, the support of the universe.
+</details>
 </details>
 
 </div>
@@ -147,6 +175,14 @@ prasida, be gracious!
 <details><summary>शङ्करनारायणः</summary>
 
 11.45 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अदृष्टपूर्वं हृषितोऽस्मि दृष्ट्वा  
+भयेन च प्रव्यथितं मनो मे ।  
+तदेव मे दर्शय देवरूपं  
+प्रसीद देवेश जगन्निवास ॥ ५० ॥
 </details>
 </details>
 
@@ -232,6 +268,16 @@ O God; have mercy, O God of gods, O Abode of the universe.
 (I) am; दृष्ट्वा having seen; भयेन with fear; च and; प्रव्यथितम् is distressed; मनः mind; मे my; तत् that; एव only; मे to me; दर्शय show;
 देव O God; रूपम् form; प्रसीद have mercy; देवेश O Lord of the gods;
 जगन्निवास O Aboe of the universe.Commentary For an ordinary man the Cosmic Form (Vision) is overwhelming and terrifying but for a Yogi it is encouraging; strengthening and soulelevating.Arjuna says The Cosmic Form was never before seen by me. Show me only that form which Thou wearest as my friend.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O Lord, seeing what has never been seen before I am overjoyed, but my mind is extremely agitated through fear; show me that very (old) form; O God of gods, O abode of the universe, be gracious.
+</details>
+
+<details><summary>Telang</summary>
+
+I am delighted at seeing what I had never seen before, and my heart is also alarmed by fear. Show me that same form, O god! Be gracious, O lord of gods! O you pervading the universe!
 </details>
 </details>
 

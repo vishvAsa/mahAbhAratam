@@ -40,6 +40,11 @@ title = "41 तस्मात्त्वमिन्द्रियाण्�
 
 3.41 For whatever reason a person engaged in Jnana Yoga, which is of the nature of abandoning the activities of all the senses, should control this enemy in the shape of desire which turns him away from the self through creating infatuation for objects of the senses - for the same reason, you, who are yoked to the activities of the senses by reason of being in conjunction with the Prakrti, should, in the beginning itself, i.e., at the very beginning of the practice of the means for release, control the senses by the practice of Karma Yoga, which provides for the regulation of the working of the senses. And then you must destroy, i.e., slay this sinful enemy, which is in the shape of desire and which destroys knowledge and discrimination, i.e., knowledge relating to the nature of the self and of the discriminative power, which is the means to gain this knowledge. Sri Krsna speaks of that which is most important among the adversaries:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘By first constrainingfootnote{Constraint is here used in preference to restraint or repression, to mean that the senses are to be ‘restrained’ from material pursuits, and ‘constrained’ to employ themselves in the performance of Śāstra-enjoined duties.} the senses therefore, O Bharatarshabha!,footnote{Epithet of Arjuna, meaning the Bull (or Lion) of the Bharata race.} do thou vanquish this sinner (lust), the destroyer of jñānafootnote{The beginnings of ātma-knowledge, or wisdom collectively.} and vijñāna.footnote{The thorough, complete or discriminative ātma-knowledge or wisdom, in a distributive sense.}
+</details>
 </details>
 
 </div>
@@ -144,9 +149,27 @@ This is being answered:
 श्रेयःप्राप्तिहेत्वोर्नाशनम्।
 </details>
 
+
 <details><summary>रामरायः - ४१</summary>
 
 तस्मादिति। यत एवमिति। यस्मादेवमिन्द्रियादीनधिष्ठाय कामः पुरुषस्य ज्ञानमाच्छादयति, तस्मादिति तस्माच्छब्दार्थः। हे भरतर्षभ, त्वमादौ इन्द्रियाणि नियम्य ज्ञानविज्ञाननाशनं पाप्मानमेनं प्रजहिहि। इन्द्रियाणीति। समनस्कानीत्यर्थः। अन्यथा मनसोऽ- निग्रहे मिथ्याचारप्राप्तिः स्यादिति भावः। आत्मनः स्वस्य ज्ञानविज्ञानयोर्नाशनमित्यन्वयः॥४१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Therefore, O lord of the Bharatas, restrain the senses first, do thou cast off this sinful thing which is destructive of knowledge and wisdom.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तस्मादिति । हि यस्मान्मनोबुद्धीन्द्रियव्यापारैकबलः कामो मुमुक्षोस्तव नित्यशत्रुस्तस्मात्त्वमादाविन्द्रियाण्यनन्तरं मनो बुद्धिं च नियम्य विषयग्रहविमुखानि कृत्वा इन्द्रियाण्यादावित्युक्तिर्मनोबुद्धयोर्नियमनं सूचयति । नियमविधावादिपदस्यानन्तरकृत्यद्योतकत्वात्, सत्यामन्तर्विषयचिन्तायामिन्द्रियनिग्रहस्य विफलत्वात्, ऽमनस्तु पूर्वमादद्यात्कुमीनमिव मत्स्यहाऽ इतिवचनाद्वस्तुदर्शने मनस एव करणत्वाच्च, अत इन्द्रियनियमानन्तरमेव मनोबुद्धयोरपि निग्रहः कर्तव्य एव । एवं कामाधिष्ठाननिरोधं कृत्वा ज्ञानविज्ञाननाशनं—ज्ञानं श्रुतियुक्तिभिः पर्वते वह्निरस्तीतिवत्परोक्षको वस्तुनिश्चयः सर्वं ब्रह्मैवेति, विज्ञानं तु विषयव्यावृत्तवृत्तिजन्यं महानसाग्निज्ञानवदिदमेवाहमिति, एवंरूपयोर्मोक्षैकप्रयोजनयोश्चन्द्रसूर्ययोर्विवाऽविशेषविशेषस्फुरणयोर्ज्ञानविज्ञानयोर्नाशनं विध्वंसकम् । अत एव स्ववैरिणं पाप्मानं पापिष्ठमेनं कामं प्रजहि । निःशेषं विध्वंसयेत्यर्थः ।  
+ननु कामो दुर्जयो दुर्जयस्य जये बलवदाश्रयोऽपेक्ष्यते मुमुक्षुः कमाश्रित्य कस्य महिम्ना कामं जयेदित्याकाङ्क्षायां ऽरसवर्जं रसोऽप्यस्य परं दृष्ट्वा निवर्ततेऽ इति न्यायेन परमात्मानं सर्वान्तरं सर्वगमवगम्य तदाश्रयेण त्वं कामं जहीति बोधयितुमात्माधिगमप्रकारमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तस्मादिति । भरता नाम कौरवाः, तेषां श्रेष्ठत्वात् हे भरतर्षभ ! यस्मात् स्वरूपज्ञानावारकत्वेन स्वाज्ञानतत्कार्यसंसारे पातयित्वा विमोहकत्वेन च तव काम एव रिपुः ; तस्मात् त्वमादौ सर्वानर्थमूलकामनिकृन्तनाय मनोबुद्धिसहितानीन्द्रियाणि नियम्य कामं प्रजहि । स्वरिपुत्वद्योतको हिशब्दः । तेन मे को ऽपराधः कृतो येन तं हन्मीति तत्राह—ज्ञानेति । श्रुत्याचार्योपलब्धं ज्ञानम् । तदेव स्वानुभूतिरूढं चेद्विज्ञानमुच्यते । ज्ञानं च विज्ञानं च ज्ञानविज्ञाने निःश्रेयसावाप्तिसाधने, तयोर्नाशकरत्वात् ज्ञानविज्ञाननाशनः, तम् । अत एवायं पाप्मा स्वाश्रितानां नरकप्रापकत्वेन निर्घृणत्वात् तस्माद्यथोक्तविशेषणविशिष्टं स्वापकारिणं निर्दयं कामं निर्मूलयेत्यर्थः ।  
+केन हेतुना कामो जेतुं शक्य इति तत्राह—इन्द्रियाणीति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -172,6 +195,11 @@ This is being answered:
 प्राधान्यज्ञापनार्थम्। तस्मात्त्वमितीन्द्रियाणां निग्रहः
 कामहननायोपदिश्यते। तदुपपादयति **हृते**ति। नश्यति नाशयितुं शक्यो भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Therefore, O Best of the Bharatas, having first restrained the senses, do thou slay him out, the evil thing; for, he is destructive of both knowledge and wisdom.
+</details>
 </details>
 
 </div>
@@ -187,6 +215,23 @@ This is being answered:
 <details><summary>शङ्करनारायणः</summary>
 
 3.41 Or the passage jnana-vijnana-nasana may be an adverb \[modifying the verb 'must avoid'\] meaning 'by destroying it i.e., by keeping it off by means of knowledge (thought) i.e., by means of the mind and by means of superior knowledge (superior thought) i.e., by means of the intellect.' The intention is this : One must not allow, in the fancy, \[the wrath\] risen in the sense-organs, and must not make any resolve about \[the foe\], fancied. The logic in this regard (in the above means) \[ the Lords \] explains in a couple of verses:
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तस्मात्त्वमिन्द्रियाण्यादौ नियम्य भरतर्षभ ।  
+पाप्मानं प्रजहीह्येनं ज्ञानविज्ञाननाशिनम् ॥ ४६ ॥
+
+यत एवंविधोऽसौ, ततोऽस्य अधिष्ठानभूतानि  
+मनोबुद्धिसहितानि बुद्धीन्द्रियकर्मेन्द्रियाणि सर्वाण्येव प्रथमं  
+नियम्य यथोक्तसत्यात्मस्वरूपप्रतिष्ठात्मप्रत्ययतया  
+रागद्वेषादिदोषोन्मेषनिषेधेन निगृह्य एनं पाप्मानम्  
+अज्ञानमयं महाकिल्विषवपुषम्, अत एव ज्ञानस्य शास्त्रादिद्वारेण  
+परमार्थबोधस्य तथा विज्ञानस्य स्वात्मसाक्षात्कारलक्षणस्य  
+विशिष्टस्य ज्ञानस्य नाशिनं तिरस्कारिणं परमं वैरिणं  
+प्रजहीहि तिरस्कुरु ॥ ४६ ॥  
+एष च परमसूक्ष्मत्वात् परेण उद्योगेन अप्रमादादिना च  
+पराजय्यः शत्रुरिति अस्य तां सूक्ष्मतां प्रतिपादयितुमाह
 </details>
 </details>
 
@@ -265,6 +310,16 @@ for it is full of sin, and is the destroyer of knowledge and of wisdom.
 पाप्मानम् the sinful; प्रजहि kill; हि surely; एनम् this;
 ज्ञानविज्ञाननाशनम् the destroyer of knowledge and realisation
 (wisdom).Commentary Jnana is knowledge obtained through the study of scriptures. This is indirect knowledge or Paroksha Jnana. Vijnana is direct knowledge or personal experience or Anubhava through Selfrealisation or Aparoksha Jnana. Control the senses first and then kill desire.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore, controlling the senses at the very outset, O best of the Bharatas (Arjuna), kill this sinful thing which destroys realization and knowledge.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore, O chief of the descendants of Bharata! first restrain your senses, then cast off this sinful thing which destroys knowledge and experience.
 </details>
 </details>
 

@@ -63,6 +63,11 @@ title = "41 व्यवसायात्मिका"
 (Kamya-karmas) also should be performed according to one's own capacity,
 after abandoning all desire for fruits and with the conviction that they also, when performed in that way, form the means for attainment of release. They should be looked upon as eal to obligatory and occasional rites suited to one's own station and stage in life. Sri Krsna condemns those who perform acts for the attainment of objects of desire:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'O Kuru-nandana!,footnote{Arjuna, = Scion of the Kuru dynasty.} there is but one certain conviction of mind in this (to the cultured). But to the unsettled (or uncultured) the minds are many-branched and endless.'
+</details>
 </details>
 
 </div>
@@ -207,6 +212,7 @@ arising from the right source of knowledg.
 काम्यकर्मापेक्षया महद्वैलक्षण्यं शुद्ध्यर्थकर्मणामित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - ४१</summary>
 
 व्यवसायेति। हे कुरुनन्दन! इह व्यवसायात्मिका एकैव बुद्धिरस्ति। अव्यवसायिनां बुद्धयः बहुशाखाः अनन्ताश्च भवन्ति हि। का सा व्यवसायात्मिका बुद्धिः? अत आह— येयमिति। सांख्यविषया योगविषया चेत्यर्थः। 
@@ -222,6 +228,23 @@ arising from the right source of knowledg.
 [^२_१०५]: अत्र विविदिषोद्देशेन वेदनोद्देशेन वा कर्मविधानेऽपि चित्तशुद्धिद्वारैव तत्संभवात् चित्तशुद्ध्यर्थत्वं कर्मणामभिप्रेतम्। ‘इदं मेऽनेनाङ्गं संस्क्रियते’ इत्यादिश्रुतिस्मृतिभ्यश्च। 
 
 [[१०५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Here, O son of Kuru, there is one thought of a resolute nature. Many-branched and endless are the thoughts of the irresolute.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+व्यवसायात्मिकेति । ‘मनो हि द्विविधं प्रोक्तं शुद्धं चाशुद्धमेव च । अशुद्धं कामसंकल्पं शुद्धं कामविवर्जितम् ॥ ’ इति श्रवणात्कामसंकल्पादिकषायरहिततया शुद्धत्वेनेश्वर एवास्माकं परा गतिरिति व्यवस्थितो व्यवसायो निश्चयो यस्यां सा व्यवसायात्मिका । वस्तुतत्त्वनिश्चयवतीश्वराश्रया बुद्धिरिह मोक्षैकप्रयोजने कर्मयोगे प्रवृत्तस्य व्यवसायिनो मुमुक्षोरेकैव बहिरन्तः सदैकरूपैव भवति । ‘यो वा एतदक्षरं गार्ग्यविदित्वास्मिꣳल्लोके जुहोति यजते तपस्तप्यते अन्तवदेवास्य तद्भवति’ इति व्यतिरेकमुखेन विदित्वा जुह्वतो यजतस्तप्यतश्च सर्वं कर्म वैदिकमनन्तवदेव भवतीति वदच्छ्रुतिप्रमाणजनितत्वादेकरूपेणैव तिष्ठति न कदाचिद्विद्यते । अव्यवसायिनां विवेकबुद्धिरहितानां व्यवस्थाशून्यानामेव कामिनां बुद्धयो बहुशाखा बहुप्रकाराः ‘आशास्तेयं यजमानोऽसौ’ इत्युक्तप्रकारेण बह्वर्थविषयत्वाद्बहुधा भिद्यन्ते । अतएवानन्ताः काम्यानामनन्तत्वात्, एवं बुद्धीनामनन्तत्वे तद्वतां संसारोऽप्यनन्त एव भवति न कदाप्युपशाम्यतीत्यर्थः ।  
+नन्वव्यवसायिनामपि योगबुद्धिरस्त्वित्याकाङ्क्षायां कामपराणां तेषामेषा नान्तःकरणमारोहतीति बोधयितुं तेषां स्वभावं वर्णयति त्रिभिः—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+व्यवसायात्मिकेति । सत्कर्म कुर्वन्तीति कुरवः; तद्वंशे जनित्वा स्वयमपि सत्कर्म कुर्वंस्तेषामानन्दकरत्वात् हे कुरुनन्दन ! इह श्रेयोमार्गे कुबुद्धिकल्पितकाणादादिशास्त्रप्रसिद्धद्वैतसिद्धान्तगोचरशाखास्थानीय - वृत्तिसहस्रजुष्टबुद्धिपटलग्रासात्सर्ववेदान्तसिद्धं प्रत्यगभिन्नं ब्रह्मैवास्मीति व्यवसायात्मिका बुद्धिरेकैव । न च सांख्यबुद्ध्यतिरिक्तयोगबुद्धिसत्त्वात्कथमकैवेति वाच्यम्, योगबुद्धेस्तदुपायत्वात् । सांख्यबुद्ध्युपायभूतनिष्कामकर्मानुष्ठानसहकृतभगवद्भक्त्यैव तरिष्यामीति वा निश्चयात्मिका बुद्धिरेकैव, उपायोपेययोरेकत्वान्नैकत्वव्याघात इत्यर्थः । एवं व्यवसायिनां बुद्धेरेकत्वमुक्त्वा तद्विपरीतानामव्यवसायिनां बुद्धेरनेकत्वं प्रपञ्चयति-बहुशाखा इति । कामिनामव्यवसायिनां या विपरीता बुद्धयः तासां बहुशाखास्थानीयवृत्तिपटलभेदप्रचारवशात्तद्विजृम्भितः संसारो ऽनन्तो ऽनुपरतो भवति । पुनः पूर्वोक्तव्यवसायात्मकबुद्ध्या ऽनन्तभेदबुद्धिकल्पितः संसारो ऽप्युपरमते । वृक्षवद्बुद्धेः कुतो बहुशाखत्वमिति चेत्; एकैकां बुद्धिं प्रति शाखाभेदो ऽवान्तरवृत्तिविशेषः । ता इमा बुद्धयो बहुशाखास्थानीया वृत्तयो यासां ताः । बहुशाखाश्च प्रतिशाखाभेदेनानन्ताश्च भवन्ति । कामिबुद्धीनां शाखाभेदेनानन्त्यद्योतको हिशब्दः । सम्यग्ज्ञानमन्तरेण निवृत्तिराहित्यं बुद्धेरानन्त्यं सम्यग्ज्ञाने सत्यन्तवत्त्वादित्यर्थः ।  
+अव्यवसायिगोचरबुद्धिपटलसकाशात्सांख्ययोगबुद्धिः प्रामाणिकी चेद्व्यवसायिनो ऽपि स्वाधिष्ठेयां बुद्धिं विहाय तामेव किमिति न भजन्तीति तत्राह-
 </details>
 </details>
 
@@ -256,6 +279,11 @@ arising from the right source of knowledg.
 कदाचिद्विप्रतिपत्तिः यतस्तवैकत्र निष्ठाभावः अप्रामाणिकेषु विद्यमानाऽपि
 विप्रतिपत्तिः किं करिष्यति इति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The teaching which forms the true conclusion is here but one, O delight of the Kurus; (whereas) the teachings of those who have not come to the true conclusion are many-branched and endless.
+</details>
 </details>
 
 </div>
@@ -271,6 +299,25 @@ arising from the right source of knowledg.
 <details><summary>शङ्करनारायणः</summary>
 
 2.41 Vyavasayatmika etc. The knowledge in the form of determination is just one and natural in the case of everyone; but it suffers manifoldedness according to the objects to be determined. Therefore -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+व्यवसायात्मिका बुद्धिरेकैव कुरुनन्दन ।  
+बहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम् ॥ ४२ ॥
+
+व्यवसायो निश्चयः, स आत्मा स्वरूपं यस्याः, सा तथारूपा  
+स्वभावतो बुद्धिरेकलक्षणैव । निश्चयः आत्मादिसदर्थविषयोऽपि  
+संभवति, देहाद्यसदर्थविषयोऽपि संभवति । तत्र  
+योऽसदर्थत्रिषयः, स निश्चयाभासो निश्चय एव न संभवति । अतः  
+सदर्थविषयमुख्यव्यवसायरहितानाम् अव्यवसायिनां बुद्ध्यो  
+बहुशाखाः एकस्मिन्नपि अर्थे नानाविकल्पजालाकुला अपर्यवसिताश्च ।  
+यतः सर्वाभिकांक्षापरिक्षयैकहेतौ परमार्थसत्यात्मनि  
+अलब्धबुद्धिप्रतिष्ठा इदं प्राप्तमिदं प्राप्यमिति अनित्यमर्थं  
+प्राप्यतया आलम्बमाना न कचित् विश्रान्तिं लभन्ते इति ॥ ४२ ॥  
+एवंविधानां पुरुषाणां स्वर्गादिभोगमात्रपरत्वेन  
+प्रतिपन्नानां या बुद्धिः, सा वक्तुं प्रक्रान्ते परस्मिन् धर्मे न  
+नियुज्यते इत्याह
 </details>
 </details>
 
@@ -357,6 +404,16 @@ the minds of the irresolute are many-branched and endless.
 2.41 व्यवसायात्मिका onepointed; बुद्धिः determination; एका single; इह
 here; कुरुनन्दन O joy of the Kurus; बहुशाखाः manybranched; हि indeed;
 अनन्ताः endless; च and; बुद्धयः thoughts; अव्यवसायिनाम् of the irresoulte.Commentary Here; in this path to Bliss there is only one thought of a resolute nature there is singleminded determination. This single thought arises from the right source of knowledge. The student of Yoga collects all the dissipated rays of the mind. He gathers all of them through discrimination; dispassion and concentration. He is free from wavering or vacillation of the mind.The worldlyminded man who is suck in the mire of Samsara has no singleminded determination. He entertains countless thoughts. His mind is always unsteady and vacillating.If thoughts cease; Samsara also ceases. Mind generates endless thoughts and this world comes into being. Thoughts; and names and forms are inseparable. If the thoughts are controlled; the mind is controlled and the Yogi is liberated.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+In this, O descendant of Kuru, there is a single one-pointed determination. The thoughts of the irresolute are many-branched and infinite.
+</details>
+
+<details><summary>Telang</summary>
+
+There is here, O descendant of Kuru! but one state of mind consisting in firm understanding. But the states of mind of those who have no firm understanding are many-branched and endless.
 </details>
 </details>
 

@@ -33,6 +33,13 @@ title_full = "106 महर्षि माण्डव्यका शूली
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Janamejaya said, 'What did the god of justice do for which he was cursed? And who was the Brahmana ascetic from whose curse the god had to be born in the Sudra caste?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं कृतं कर्म धर्मेण येन शापमुपेयिवान्।  
@@ -113,6 +120,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 उस कठोर तपस्यामें लगे हुए महर्षिके बहुत दिन व्यतीत हो गये। एक दिन उनके आश्रमपर चोरीका माल लिये हुए बहुत-से लुटेरे आये॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दस्यवो लोप्त्रहारिण इत्यत्र लोप्तं चौरैरपहृतं द्रव्यम् । ऽचौरैरपहृतं द्रव्यं लोप्त्रमित्यभिधीयतेऽ इति हलः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -128,6 +140,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'There was a Brahmana known by the name of Mandavya. He was conversant with all duties and was devoted to religion, truth and asceticism. The great ascetic used to sit at the entrance of his hermitage at the foot of a tree, with his arms upraised in the observance of the vow of silence. And as he sat there for years together, one day there came into his asylum a number of robbers laden with spoil. And, O bull in Bharata's race, those robbers were then being pursued by a superior body as guardians of the peace. The thieves, on entering that asylum, hid their booty there, and in fear concealed themselves thereabout before the guards came. But scarcely had they thus concealed themselves when the constables in pursuit came to the spot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +208,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The latter, observing the Rishi sitting under the tree, questioned him, O king, saying, 'O best of Brahmanas, which way have the thieves taken? Point it out to us so that we may follow it without loss of time.' Thus questioned by the guardians of peace the ascetic, O king, said not a word, good or otherwise, in reply. The officers of the king, however, on searching that asylum soon discovered the thieves concealed thereabout together with the plunder. Upon this, their suspicion fell upon the Muni, and accordingly they seized him with the thieves and brought him before the king. The king sentenced him to be executed along with his supposed associates. And the officers, acting in ignorance, carried out the sentence by impaling the celebrated Rishi. And having impaled him, they went to the king with the booty they had recovered. But the virtuous Rishi, though impaled and kept without food, remained in that state for a long time without dying.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +281,13 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 तं राजा सह तैश्चोरैरन्वशाद्वध्यतामिति।  
 स रक्षिभिस्तैरज्ञातः शूले प्रोतो महातपाः॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स वध्यघातैः इत्यत्र आज्ञप्तः छिद्यतामिति राज्ञा आज्ञप्तः वध्यघातैः, वध्यान् वधयोग्यान् अपराधानुसारिशिरश्छेदादिशिक्षायोग्यान् घातयन्ति शिक्षयन्तीति वध्यघाताः चौरशिक्षाधिकारिणो यामिकाः तैः शूले प्रोत इति योजना ।  
+काचित्पतिव्रता स्वपतिं वेश्यागृहं प्रति शिरसि ऊढ्वा पतिप्रीत्यै नयन्ती स्वपतिपादेन शूलस्थमाण्डव्यस्य स्पर्शे सति तापमकरोत् किल । तेन तापेन दुःखितः स माण्डव्यः सूर्योदये सति तव पतिर्नश्यत्विति शापमददात् किल । सा च पतिव्रता तादृशः सूर्योदय एव माऽस्त्विति प्रतिशापमकरोत् । तदा कश्चित्कालं सूर्याभावे सति सर्वे ब्राह्मणाः तं माण्डव्यं तां पतिव्रतां च प्रसाद्य शापद्वयमपि मोचया-  
+शक्ररिति पौराणिकी कथा । तां सूचयितुमाह- काचित् पतिव्रता इत्यादिना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -268,6 +297,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Rishi by his ascetic power not only preserved his life but summoned other Rishi to the scene.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +346,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they came there in the night in the forms of birds, and beholding him engaged in ascetic meditation though fixed on that stake, became plunged into grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धारयामास च प्राणानृषींश्च समुपानयत्।  
@@ -350,6 +389,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And telling that best of Brahmanas who they were, they asked him saying, 'O Brahmana, we desire to know what hath been thy sin for which thou hast thus been made to suffer the tortures of impalement!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -33,6 +33,13 @@ title_full = "109 राजा धृतराष्ट्रका विवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Bhishma said, 'This our celebrated race, resplendent with every virtue and accomplishment, hath all along sovereignty over all other monarchs on earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणैः समुदितं सम्यगिदं नः प्रथितं कुलम्।  
@@ -78,6 +85,11 @@ _भीष्मजीने कहा—_ बेटा विदुर! हम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Its glory maintained and itself perpetuated by many virtuous and illustrious monarchs of old, the illustrious Krishna (Dwaipayana) and Satyavati and myself have raised you (three) up, in order that it may not be extinct. It behoveth myself and thee also to take such steps that this our dynasty may expand again as the sea.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया च सत्यवत्या च कृष्णेन च महात्मना।  
@@ -98,6 +110,11 @@ _भीष्मजीने कहा—_ बेटा विदुर! हम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been heard by me that there are three maidens worthy of being allied to our race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्चैतद् वर्धते भूयः कुलं सागरवद् यथा।  
@@ -117,6 +134,11 @@ _भीष्मजीने कहा—_ बेटा विदुर! हम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One is the daughter of (Surasena of) the Yadava race; the other is the daughter of Suvala; and the third is the princess of Madra. O son, all these maidens are of course of blue blood. Possessed of beauty and pure blood, they are eminently fit for an alliance with our family. O thou foremost of intelligent men, I think we should choose them for the growth of our race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +165,11 @@ _भीष्मजीने कहा—_ बेटा विदुर! हम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me what thou thinkest.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलीना रूपवत्यश्च ताः कन्याः पुत्र सर्वशः।  
@@ -162,6 +189,11 @@ _भीष्मजीने कहा—_ बेटा विदुर! हम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, Vidura replied, 'Thou art our father and thou art our mother, too. Thou art our respected spiritual instructor. Therefore, do thou what may be best for us in thy eyes.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +256,11 @@ _विदुर बोले—_ प्रभो! आप हमारे पि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Soon after Bhishma heard from the Brahmanas that Gandhari, the amiable daughter of Suvala, having worshipped Hara (Siva) had obtained from the deity the boon that she should have a century of sons. Bhishma, the grandfather of the Kurus, having heard this, sent messengers unto the king of Gandhara. King Suvala at first hesitated on account of the blindness of the bridegroom, but taking into consideration the blood of the Kurus, their fame and behaviour, he gave his virtuous daughter unto Dhritarashtra and the chaste Gandhari hearing that Dhritarashtra was blind and that her parents had consented to marry her to him, from love and respect for her future husband, blindfolded her own eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शुश्राव विप्रेभ्यो गान्धारीं सुबलात्मजाम्।  
@@ -285,6 +322,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sakuni, the son of Suvala, bringing unto the Kurus his sister endued with youth and beauty, formally gave her away unto Dhritarashtra. And Gandhari was received with great respect and the nuptials were celebrated with great pomp under Bhishma's directions. And the heroic Sakuni, after having bestowed his sister along with many valuable robes, and having received Bhishma's adorations, returned to his own city. And, O thou of Bharata's race, the beautiful Gandhari gratified all the Kurus by her behaviour and respectful attentions. And Gandhari, ever devoted to her husband, gratified her superiors by her good conduct; and as she was chaste, she never referred even by words to men other than her husband or such superiors.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

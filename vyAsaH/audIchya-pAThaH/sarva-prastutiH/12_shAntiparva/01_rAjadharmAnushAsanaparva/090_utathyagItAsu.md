@@ -29,6 +29,13 @@ title_full = "090 उतथ्यका मान्धाताको उपद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'That foremost of all persons conversant with the Vedas, viz., Utathya of Angirasa's race, discoursed cheerfully (on former occasion) unto Yuvanaswa's son Mandhatri. I shall now, O Yudhishthira, recite to thee everything that Utathya, that foremost of all persons conversant with the Vedas, had said unto that king.'
+
+"Utathya said, 'One becomes a king for acting in the interests of righteousness and not for conducting himself capriciously. Know this, O Mandhatri; the king is, indeed, the protector of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानङ्गिराः क्षत्रधर्मानुतथ्यो ब्रह्मवित्तमः ।  
@@ -74,6 +81,11 @@ _भीष्मजी कहते हैं—_ राजन्! ब्रह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the king acts righteously, he attains to the position of a god.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्माय राजा भवति न कामकरणाय तु।  
@@ -94,6 +106,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the other hand, if fie acts unrighteously, he sinks into hell. All creatures rest upon righteousness. Righteousness, in its turn, rests upon the king. That king, therefore, who upholds righteousness, is truly a king. That king who is endued with a righteous soul and with every kind of grace is said to be an embodiment of virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा चरति चेद् धर्मं देवत्वायैव कल्पते।  
@@ -113,6 +130,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If a king fails to chastise unrighteousness, the gods desert his mansion and he incurs obloquy among men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +181,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The efforts of men who are observant of their own duties are always crowned with success. For this reason all men seek to obey the dictates of righteousness which are productive of prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वधर्मे वर्तमानानामर्थसिद्धिः प्रदृश्यते ।  
@@ -178,6 +205,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When sinfulness is not restrained, righteous behaviour comes to an end and unrighteous behaviour increases greatly. When sinfulness is not restrained, no one can, according to the rights of property as laid down in the scriptures, say, 'This thing is mine and this is not mine.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +251,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When sinfulness prevails in the world, men cannot own and enjoy their own wives and animals and fields and houses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव भार्या न पशवो न क्षेत्रं न निवेशनम्।  
@@ -238,6 +275,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The deities receive no worship, the Pitris no offerings in Sraddhas, and guests no hospitality, when sinfulness is not restrained.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +307,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The regenerate classes do not study the Vedas, or observe high vows, or spread out sacrifices, when sinfulness is not restrained.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वेदानधिगच्छन्ति व्रतवन्तो द्विजातयः।  
@@ -290,6 +337,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The minds of men, O king, become weak and confounded like those of persons wounded with weapons, when sinfulness is not restrained. Casting their eyes on both the worlds, the Rishis made the king, that superior being, intending that he should be the embodiment of righteousness on earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृद्धानामिव सत्त्वानां मनो भवति विह्वलम्।  
@@ -309,6 +361,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is called Rajan in whom righteousness shines.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +398,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king, again in whom there is no righteousness, is called a Vrishala. The divine Dharma (righteousness) has another name, viz., Vrisha. He who weakens Vrisha is called by the name of Vrishala. A king should, therefore, advance the cause of righteousness. All creatures grow in the growth of righteousness, and decay with its decay.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +456,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Righteousness, therefore, should never be permitted to decay.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मे वर्धति वर्धन्ति सर्वभूतानि सर्वदा।  
@@ -413,6 +480,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Righteousness is called Dharma because it aids the acquisition and preservation of wealth (Dhana). The sages, O king, have declared that Dharma restrains and set bounds to all evil acts of men. The self-born (Brahman) created Dharma for the advancement and growth of creatures. For this reason, a king should act according to the dictates of Dharma for benefiting his subjects. For this reason also, O tiger among kings, Dharma has been said to be the foremost of all things. That foremost of men who rules his subjects righteously is called a king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +531,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Disregarding lust and wrath, observe thou the dictates of righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद्धि राजशार्दूल धर्मः श्रेष्ठतरः स्मृतः।  
@@ -478,6 +555,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Among all things, O chief of Bharata's race, that conduce to the prosperity of kings, righteousness is the foremost. Dharma, again, has sprung from the Brahmana. For this reason, the Brahmana should always be worshipped.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +581,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shouldst, O Mandhatri, gratify with humility the wishes of Brahmanas. By neglecting to gratify the wishes of Brahmanas, the king brings danger on himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मस्य ब्राह्मणो योनिस्तस्मात्‌ तान् पूजयेत्‌ सदा।  
@@ -518,6 +605,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence of such neglect, he fails to obtain any accession of friends while his foes increase in number.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +636,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of malice towards the Brahmanas springing from his folly, the goddess of prosperity who had formerly dwelt with him became enraged and deserted the Asura Vali, the son of Virochana. Deserting the Asura she repaired to Indra, the chief of the deities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां सदासूयाद् बाल्याद् वैरोचनो बलिः।  
@@ -569,6 +666,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the goddess living with Purandara, Vali indulged in many vain regrets. This, O puissant one, is the results of malice and pride.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मादपाक्रम्य सागच्छत् पाकशासनम् ।  
@@ -588,6 +690,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Be thou awakened, O Mandhatri, so that the goddess of prosperity may not in wrath desert thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +717,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Srutis declare that Unrighteousness begat a son named Pride upon the goddess of prosperity. This Pride, O king, led many among the gods and the Asuras to ruin. Many royal sages also have suffered destruction on his account. Do thou, therefore, awaken, O king! He who succeeds in conquering him becomes a king. He, on the other hand, who suffers himself to be conquered by him, becomes a slave.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +752,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O Mandhatri, thou wishest for an eternal life (of felicity), live as a king should that does not indulge in these two, viz., Pride and Unrighteousness! Abstain from companionship with him that is intoxicated (with pride), him that is heedless (of the dictates of honesty), him that is scoffer of religion, him that is insensate, and forbear to pay court to all of them when united.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स यथा दर्पसहितमधर्मं नानुसेवते।  
@@ -659,6 +776,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Keep thy self aloof from the company of ministers whom thou hast once punished and especially of women, as also from mountains and uneven lands and inaccessible fastnesses and elephants and horses and (noxious) reptiles.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +809,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shouldst also give up wandering in the night, and avoid the faults of stinginess and vanity and boastfulness and wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निगृहीतादमात्याच्च स्त्रीभ्यश्चैव विशेषतः ।  
@@ -714,6 +841,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shouldst never have intercourse with unknown women, or those of equivocal sex, or those that are lewd, or those that are the wives of other men, or those that are virgins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविज्ञातासु च स्त्रीषु क्लीबासु स्वैरिणीषु च।  
@@ -735,6 +867,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the king does not restrain vice, a confusion of castes follows, and sinful Rakshasas, and persons of neutral sex, and children destitute of limbs or possessed of thick tongues, and idiots, begin to take birth in even respectable families. Therefore, the king should take particular care to act righteously, for the benefit of his subjects. If a king acts heedlessly, a great evil becomes the consequence. Unrighteousness increases causing a confusion of castes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -791,6 +928,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cold sets in during the summer months, and disappears when its proper season comes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशीते विद्यते शीतं शीते शीतं न विद्यते।  
@@ -810,6 +952,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drought and flood and pestilence afflict the people. Ominous stars arise and awful comets appear on such occasions. Diverse other portents, indicating destruction of the kingdom, make their appearance. If the king does not take measures for his own safety and does not protect his subjects, the latter first meet with destruction and then destruction seizes the king himself. Two persons combining together snatch the wealth of one, and many acting in concert rob the two. Maidens are deflowered. Such a state of things is said to arise from the king's faults.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -855,6 +1002,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All rights of property come to an end among men, when the king, abandoning righteousness, acts heedlessly.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

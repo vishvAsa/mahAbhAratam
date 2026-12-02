@@ -41,6 +41,11 @@ title = "16 तत्रैवं सति"
 18.16 In fact, the agency of the individual self is subject to the consent of Supreme Self; such being the case, if the 'individual self regards Itself as the agent,' It is of wicked or perverse mind. For, It does not perceive the agent as It really is, since It possesses an
 'uncultivated understanding,' namely, an understanding which does not reveal the real state of affairs.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'It being so, whoso looketh on his mere self as the actor, is one of warped will. He seeth not, since enlightenment hath not dawned (on him as yet).'
+</details>
 </details>
 
 </div>
@@ -195,6 +200,7 @@ man of right intellect who perceives correctly; This is being answered:
 दुर्मतित्वहेतुत्वेनेत्यदोषः।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 तत्रेति। एवं सति तत्र केवलमात्मानम् अकृतबुद्धित्वाद् यः कर्तारं पश्यति, दुर्मतिः स न पश्यति। कर्मणि निर्वर्त्ये सती- त्यन्वयः। दुर्मतित्वस्य हेतुत्वेनेति। आत्मनि कर्तृत्वदर्शनं दुर्मतित्वम्। दुष्टबुद्धिर्हि अकर्तर्यात्मनि कर्तृत्वदर्शनम्। एवंविधदर्शनस्य दुष्टत्वं प्रति हेतुस्तु अधिष्ठानादिपञ्चकस्य कर्तृत्वमेव। ‘अधिष्ठानादिपञ्चकं कर्तृ’ इत्यविद्वान् हि ‘कर्ताऽहम्’ इति पश्यति। तस्मादधिष्ठानादि- पञ्चके कर्तरि सति तत् तथा अगृहीत्वा य आत्मानं कर्तारं पश्यति, स दुर्मतिरेवेति दुर्मतित्वस्य हेतुभूतम् ‘एवं सती’ति वाक् यम्। 
@@ -229,6 +235,26 @@ man of right intellect who perceives correctly; This is being answered:
 
 [[८६९]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Now, such being the case, verily, he who, as untrained in understanding, looks on the pure Self as the agent, that man of perverted intelligence sees not.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+पुनरपि सतां मुमुक्षूणामात्मनि कर्तृत्वभ्रमविच्छित्त्यै जाग्रत्स्वप्नयोर्देहे चान्यत्राहंममेत्यभिमानवतो विज्ञानात्मन एव साभासस्य कर्तृत्वं भोक्तृत्वं च जाग्रत्स्वप्नयोः खल्वहंममेत्यभिमानी विज्ञानात्मा सर्वाणि कर्माणि करोति, उभयत्रापि तस्यैव कर्तृत्वं विद्वत्प्रत्यक्षं सुषुप्तौ तदभावात्कर्तृत्वधर्मप्रतीत्यभावस्ततोऽन्वयव्यतिरेकाभ्यां विज्ञानात्मन एव कर्तृत्वं, यस्मादिदमहं करोमीत्यभिमानेन सामान्यं विशेषं च कर्म करोति । तथाच श्रुतिः ऽविज्ञानं यज्ञं तनुते कर्माणि तनुतेपि चऽ इति ऽमन्ता बोद्धा कर्ता विज्ञानात्मा पुरुषःऽ इति सर्वप्रमाणैर्विज्ञानात्मन एव कर्तृत्वावधारणान्न त्वात्मा कर्ता भोक्तेति सिद्धम् । ऽशरीरमास्थाय करोति सर्वंऽ इत्यत्र मायापरिमोहितात्मेति लिङ्गान्माययाऽन्यदिव ऽस एष आत्माऽ इति, ऽध्यायतीव लेलायतीवऽ इति च श्रवणाद्गजारूढे राजनि राजायं गच्छतीति गमनक्रियाकर्तृत्वं यथारोपितं तथा माययाऽविद्ययाऽस्मूढैरात्मन्यारोपितं कर्म करोतीवेत्यनुवदति करोति सर्वमिति श्रुतिर्नतु सत्यमिति ब्रूते । तत्सत्यत्वे संसारित्वादात्मनो मोक्षाभावप्रसङ्गात्स्ववचनव्याघातप्रसङ्गाच्च । यतः स्वयमेव मोक्षं वक्ति ऽविमुक्तश्च विमुच्यतेऽ इति तस्मादात्मनो न कर्तृत्वमिति व्यवस्थितम् । ऽननु तत्रैवं सति कर्तारमात्मानं केवलं तुऽ इति तुशब्दप्रयोगात्केवलशब्दस्वारस्याच्चात्मनः केवलस्य तु कर्तृत्वाभावेऽप्युपाधिविशिष्टस्य कर्तृत्वमस्त्येवेति चेद्भवानत्र प्रष्टव्यः । आत्मन उपाधिवैशिष्ट्यसिद्धेः संवन्धः संयोग उच्यते उत समवायो वा । आद्ये संयोगः सर्वत उच्यते किमेकदेशेन वा । न द्वितीयः ।
+
+निरवयवस्य देशकल्पनायोगात् । नाद्यः । परिच्छिन्नस्योपाधेः पूर्णेन सह सर्वतः संयोगायोगान्निरवयवसावयवयोः संयोगासंभवाच्च । सत्यपि सर्वतः संयोगसंवन्धे त्वात्मनोऽपि जडत्वं जगदान्ध्यं च स्यात् । न द्वितीयः । समवायसमवायिनोर्द्वयोः संवन्धसिद्धौ समवायान्तरापेक्षायामनवस्थाप्रसङ्गात्तयोरयुतसिद्धत्वाभावाच्च न समवायः सिध्यति । कर्मानुगान्यनुक्रमेण देहीत्यात्मनो देहित्वश्रवणादुभयोर्देहदेहिनोरवयवावयविभावसंभवादस्त्येवायुतसिद्धत्वमिति चेन्न । यत्रावयवी तत्रावयव इतिवद्यत्रात्मा तत्र देह इति व्याप्त्यभावादयुतसिद्धत्वासिद्धेः । तर्हि देहीति कथमिति चेदविद्यादशायामध्याससंबन्धेनात्मनो देहित्वसंभवाद्देहीत्युक्तिराध्यासिकी नतु वास्तवी । संयोगसमवाययोरन्यतरसंवन्धाङ्गीकारेपि ऽविशेषणनाशाद्विशिष्टस्यापि नाशःऽ इति न्यायेनोपाधिनाशांदात्मनोपि नाशप्रसङ्गादस्य नित्यत्वप्रतिपादक श्रुतिविरोधप्रसङ्गाच्च । संसारित्वमोक्षरहितत्वाद्यनर्थप्रसङ्गाच्च । ‘न तदश्नाति किंचन’ ‘असङ्गो ह्ययं पुरुषः’ इति श्रवणादसङ्गस्य निरवयवस्यात्मनो निर्विशेषस्योपाधिना तद्धर्मेण तत्कर्मभिर्वा संबन्धः कल्पयितुं केनापि न शक्यते । तस्मादात्मनः क्रिया वा क्रियाश्रयत्वं वा क्रियाविषयत्वं वा क्वचित्कदाचित्किंचिदपि न संभवति । तत एवोच्यते भगवताऽविद्यां तत्कार्यं च मोचयित्वा भक्तान् रक्षितुमिच्छता सर्वज्ञेनात्मानं केवलं त्विति । तुशब्द आत्मन उपाधिभिन्नत्वदृढीकरणार्थः । सावयवं सक्रियमुपाधिं कर्तारं भोक्तारं च पश्यतु ।
+
+नतु केवलं निष्कलं निष्क्रियमात्मानं प्रमादेनापि कर्तारं पश्येत् निरवयवस्यासङ्गस्यात्मनः क्रियाश्रयत्वादेरसंभवाद्य एवंलक्षणमात्मतत्त्वं सद्गुरोर्मुहुः श्रुत्वा मत्वा चात्मानं पुण्यपापक्रियाकर्तारं भोक्तारं वा पश्यति स एव दुर्मतिरविवेकी नत्वज्ञाविपाल इत्यर्थः । एवमनात्मकर्तृके कर्मण्यकर्तारमेवात्मानं मयेदं कृतमिति यः कर्तारं पश्यति स शतधा श्रुतश्रावितवेदान्तोऽप्यविदितात्मस्वरूपत्वेन दुर्गतिरिति प्रतिपाद्य, यस्तु श्रुत्याचार्येश्वरप्रसादसंपन्नः सततश्रवणमनननिदिध्यासाविसमुत्पन्नज्ञानेनात्मयाथात्म्यदर्शी विद्वाननात्मकर्तृके दुष्टे शिष्टे वा कर्मण्यात्मानमकर्तारमेव पश्यति स एव सुमतिः पण्डितोत्तमः शरीरयात्रादिलक्षणं वान्यद्वा कर्म दुष्टमदुष्टं कृत्वापि स्वयमकर्तैव भवति न किंचिदप्युपाधिकृतेन कर्मणा लिप्यत इत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तत्रेति । तत्र प्रकृते कर्मणि यथोक्तैः पञ्चभिर्हेतुभिरेवं निर्वर्त्ये सति केवलमशेषविशेषशून्यमकर्तारमप्यात्मानं कर्तारं यः पश्यति, कस्मात् श्रुत्याचार्योपदेशन्यायैरकृतबुद्धित्वादसंस्कृतबुद्धित्वादाम्नः तत्त्वं कर्मणो वा याथाऽऽत्म्यं न पश्यति । यत एवमतो दुष्टा कुत्सिता जन्मादिविकृतिहेतुभूता मतिरस्येति दुर्मतिः पश्यन्नपि स न पश्यतीत्यर्थः ।  
+कः सुमतिः स्वात्मकर्मणोस्तत्त्वं पश्यन्विमुच्यत इत्यपेक्षायामाह—
+</details>
 </details>
 
 </div>
@@ -250,6 +276,11 @@ man of right intellect who perceives correctly; This is being answered:
 केवलशब्द एकाकिवचनः; किन्तु निष्क्रियत्ववाची तदुक्तिश्च
 निन्दोपपादनार्थेति भावः। केवलशब्दस्य निष्क्रियार्थत्वं कुतः इत्यत आह --
 **एनमि**ति। तत्रैवायास्यश्रुतावेवोक्तम्।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+That being so, he who, having received no training for his Buddhi, only sees himself to be the actor,—he of perverted intelligence does not see the truth.
 </details>
 </details>
 
@@ -344,6 +375,16 @@ pure; selfluminous Self.The ignorant man of untrained understanding identifies h
 Therefore; he is a man of perverted intelligence. His intellect works or moves in the wrong direction. His intellect moves in the sensual grooves or avenues. It runs like the vicious horse and leads to birth and death.
 The technie of Buddhi Yoga taught in the Gita enables one effectively to prevent this.He does not perceive or cognise the Truth though he has eyes. Though he sees; he sees the external; gross; illusory;
 everchanging; perishable objects only. He does not behold the one immortal; unchanging; allblissful essence; which is the basis or substratum of everything. He is like the man with jaundiced eyes; who sees all objects tinged with yellow colur; or like the man suffering from diplopia who beholds many moons; or like the man who thinks that the moon moves when the clouds move; or like the man who; seated in a train; imagines that the trees are moving when it is the train that is really moving. (Cf.V.15XIII.30)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Such being the case, he who owing to his unrefined understanding looks upon the Absolute Self as the agent, is foolish, and does not see.
+</details>
+
+<details><summary>Telang</summary>
+
+That being so, the undiscerning man, who being of an unrefined understanding, sees the agent in the immaculate self, sees not (rightly).
 </details>
 </details>
 

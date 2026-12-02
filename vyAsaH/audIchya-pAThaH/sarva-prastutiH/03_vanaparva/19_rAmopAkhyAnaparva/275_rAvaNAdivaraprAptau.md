@@ -29,6 +29,11 @@ title_full = "275 रावण, कुम्भकर्ण, विभीषण,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Markandeya said, "The Muni named Visrava, who was begotten of half the soul of Pulastya, in a fit of passion, began to look upon Vaisravana with great anger.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुलस्त्यस्य तु यः क्रोधादर्धदेहोऽभवन्मुनिः।  
@@ -48,6 +53,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O monarch, Kuvera, the king of the Rakshasas, knowing that his father was angry with him, always sought to please him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -73,6 +83,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O best of Bharata's race, that king of kings living in Lanka, and borne upon the shoulders of men, sent three Rakshasa women to wait upon his father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +129,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their names, O king, were Pushpotkata, Raka and Malini.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्पोत्कटा च राका च मालिनी च विशाम्पते।  
@@ -133,6 +153,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they were skilled in singing and dancing and were always assiduous in their attentions on that high-souled Rishi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +179,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those slender-waisted ladies vied with one another, O king, in gratifying the Rishi. And that high-souled and adorable being was pleased with them and granted them boons. And to every one of them he gave princely sons according to their desire. Two sons--those foremost of Rakshasas named Kumvakarna and the Ten-headed Ravana,--both unequalled on earth in prowess, were born to Pushpotkata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्पोत्कटायां जज्ञाते द्वौ पुत्रौ राक्षसेश्वरौ।  
@@ -173,6 +203,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Malini had a son named Vibhishana, and Raka had twin children named Khara and Surpanakha. And Vibhishana surpassed them all in beauty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +229,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that excellent person was very pious and assiduously performed all religious rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभीषणस्तु रूपेण सर्वेभ्योऽभ्यधिकोऽभवत् ।  
@@ -213,6 +253,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But that foremost of Rakshasas, with ten heads, was the eldest to them all. And he was religious, and energetic and possessed of great strength and prowess. And the Rakshasa Kumvakarna was the most powerful in battle, for he was fierce and terrible and a thorough master of the arts of illusion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +279,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Khara was proficient in archery, and hostile to the Brahmanas, subsisting as he did on flesh.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुम्भकर्णो बलेनासीत् सर्वेभ्योऽभ्यधिको युधि।  
@@ -253,6 +303,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the fierce Surpanakha was constant source of trouble to the ascetics.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +335,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the warriors, learned in the Vedas and diligent in ceremonial rites, all lived with their father in the Gandhamadana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे वेदविदः शूराः सर्वे सुचरितव्रताः।  
@@ -304,6 +364,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there they beheld Vaisravana seated with their father, possessed of riches and borne on the shoulders of men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +409,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seized with jealousy, they resolved upon performing penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +465,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with ascetic penances of the most severe kind, they gratified Brahma. And the Ten-headed Ravana, supporting life by means of air alone and surrounded by the five sacred fires and absorbed in meditation, remained standing on one leg for a thousand years. And Kumvakarna with head downwards, and with restricted diet, was constant in austerities. And the wise and magnanimous Vibhishana, observing fasts and subsisting only on dry leaves and engaged in meditation, practised severe austerities for a long period.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपवासरतिर्धीमान् सदा जप्यपरायणः ।  
@@ -415,6 +490,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Khara and Surpanakha, with cheerful hearts, protected and attended on them while they were performing those austerities. And at the close of a thousand years, the invincible Ten-headed One, cutting off his own heads, offered them as offering to the sacred fire. And at this act of his, the Lord of the Universe was pleased with him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खरः शूर्पणखा चैव तेषां वै तप्यतां तपः।  
@@ -434,6 +514,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then Brahma, personally appearing to them, bade them desist from those austerities and promised to grant boons unto every one of them. And the adorable Brahma said, I am pleased with you, my sons!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +571,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cease now from these austerities and ask boons of me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतोऽस्मि वो निवर्तध्वं वरान् वृणुत पुत्रकाः।  
@@ -505,6 +595,11 @@ _ब्रह्माजी बोले—_ पुत्रो! मैं त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever your desires may be, they, with the single exception of that of immortality, will be fulfilled! As thou hast offered thy heads to the fire from great ambition, they will again adorn thy body as before, according to thy desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -531,6 +626,11 @@ _ब्रह्माजी बोले—_ पुत्रो! मैं त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thy body will not be disfigured and thou shall be able to assume any form according to thy desire and become the conqueror of thy foes in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैरूप्यं च न ते देहे कामरूपधरस्तथा।  
@@ -555,6 +655,11 @@ _ब्रह्माजी बोले—_ पुत्रो! मैं त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is no doubt of this!' thereupon Ravana said, 'May I never experience defeat at the hands of Gandharvas, Celestials, Kinnaras, Asuras, Yakshas, Rakshasas, Serpents and all other creatures!' Brahma said, 'From those that hast named, thou shalt never have cause of fear; except from men (thou shalt have no occasion for fear).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +686,11 @@ _रावण बोला—_ भगवन्! गन्धर्व, देव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Good betide thee! So hath it been ordained by me!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एते कीर्तिताः सर्वे न तेभ्योऽस्ति भयं तव।  
@@ -606,6 +716,11 @@ _ब्रह्माजीने कहा—_ तुमने जिन ल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'Thus addressed, the Ten-headed (Ravana) was highly gratified, for on account of his perverted understanding, the man-eating one slightened human beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो दशग्रीवस्तुष्टः समभवत् तदा।  
@@ -625,6 +740,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the great Grandsire addressed Kumbhakarna as before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -682,6 +802,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His reason being clouded by darkness, he asked for long-lasting sleep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परमापद्‌गतस्यापि नाधर्मे मे मतिर्भवेत्।  
@@ -706,6 +831,11 @@ _विभीषण बोले—_ भगवन्! बहुत बड़ा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying, 'It shall be so' 'Brahma then addressed Vibhishana, 'O my son, I am much pleased with thee! Ask any boon thou pleasest!' Thereupon, Vibhishana replied, 'Even in great danger, may I never swerve from the path of righteousness, and though ignorant, may I, O adorable Sire, be illumined with the light of divine knowledge!' And Brahma replied, 'O scourge of thy enemies, as thy soul inclines not to unrighteousness although born in the Rakshasa race, I grant thee immortality!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -732,6 +862,11 @@ _ब्रह्माजीने कहा—_ शत्रुनाशन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Having obtained this boon, the Ten-headed Rakshasa defeated Kuvera in battle and obtained from him the sovereignty of Lanka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसस्तु वरं लब्ध्वा दशग्रीवो विशाम्पते।  
@@ -751,6 +886,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That adorable Being, leaving Lanka and followed by Gandharvas, Yakshas, Rakshas, and Kinnaras, went to live on mount Gandhamadana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +919,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Ravana forcibly took from him the celestial chariot Pushpaka. And upon this Vaisravana cursed him, saying, 'This chariot shall never carry thee; it shall bear him who will slay thee in battle! And as thou hast insulted me, thy elder brother, thou shalt soon die!'
+
+"The pious Vibhishana, O King, treading in the path followed by the virtuous and possessed of great glory, followed Kuvera. That adorable Lord of wealth, highly pleased with his younger brothers, invested him with the command of the Yaksha and Raksha hosts. On the other hand, the powerful and man-eating Rakshasas and Pisachas, having assembled together, invested the Ten-headed Ravana with their sovereignty. And Ravana, capable of assuming any form at will and terrible in prowess, and capable also of passing through the air, attacked the gods and the Daityas and wrested from them all their valuable possessions. And as he had terrified all creatures, he was called Ravana. And Ravana, capable of mustering any measure of might inspired the very gods with terror."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

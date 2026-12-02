@@ -29,6 +29,11 @@ title_full = "302 सूर्य-कर्ण-संवाद, सूर्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Karna said, 'As thou, O lord of splendour, knowest me for thy worshipper, so also thou knowest that there is nothing which I cannot give away in charity, O thou of fiery rays!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन्तमहं भक्तो यथा मां वेत्थ गोपते।  
@@ -43,6 +48,11 @@ _कर्णने कहा—_ सूर्यदेव! मैं आपक�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 भगवन्तमिति ॥१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भगवन्तमहम् इत्यत्र नान्यं देवं कथञ्चन इत्यत्र च उद्दिश्य इति योग्यपदाध्याहारः ।
 </details>
 </details>
 
@@ -80,6 +90,11 @@ _कर्णने कहा—_ सूर्यदेव! मैं आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither my wives, nor my sons, nor my own self, nor my friends, are so dear to me as thou, on account of the veneration I feel for thee, O lord of splendour! Thou knowest, O maker of light, that high-souled persons bear a loving regard for their dear worshippers. Karna revereth me and is dear to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टानां च महात्मानो भक्तानां च न संशयः।  
@@ -99,6 +114,11 @@ _कर्णने कहा—_ सूर्यदेव! मैं आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He knoweth no other deity in heaven,--thinking this thou hast, O lord, said unto me what is for my benefit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +140,11 @@ _कर्णने कहा—_ सूर्यदेव! मैं आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yet, O thou of bright rays, again do I beseech thee with bended head, again do I place myself in thy hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयश्च शिरसा याचे प्रसाद्य च पुनः पुनः।  
@@ -140,6 +165,11 @@ _कर्णने कहा—_ सूर्यदेव! मैं आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will repeat the answer I have already given. It behoveth thee to forgive me! Death itself is not fraught with such terrors for me as untruth! As regards especially the Brahmanas, again, I do not hesitate to yield up my life even for them!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +199,11 @@ _कर्णने कहा—_ सूर्यदेव! मैं आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O divine one, respecting what thou hast said unto me of Phalguna, the son of Pandu, let thy grief born of thy anxiety of heart, O lord of splendour, be dispelled touching him and myself; for I shall surely conquer Arjuna in battle!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च मामात्थ देव त्वं पाण्डवं फाल्गुनं प्रति ॥ ७ ॥  
@@ -188,6 +223,11 @@ _कर्णने कहा—_ सूर्यदेव! मैं आपक�
 व्येतु सन्तापजं दुःखं तव भास्कर मानसम्।  
 अर्जुनं प्रति मां चैव विजेष्यामि रणेऽर्जुनम्॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अर्जुनप्रतिमं च इत्यत्र कार्तवीर्यार्जुनप्रतिममित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -197,6 +237,11 @@ _कर्णने कहा—_ सूर्यदेव! मैं आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou knowest, O deity, that I have great strength of weapons obtained from Jamadagnya and the high-souled Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +301,13 @@ _कर्णने कहा—_ सूर्यदेव! मैं आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Permit me now, O foremost of celestials, to observe my vow, so that unto him of the thunderbolt coming to beg of me, I may give away even my life!'
+
+"Surya said, 'If O son, thou givest away thy ear-rings to the wielder of the thunder-bolt, O thou of mighty strength, thou shouldst also, for the purpose of securing victory, speak unto him, saying,--O thou of a hundred sacrifices, I shall give thee ear-rings under a condition.--Furnished with the ear-rings, thou art certainly incapable of being slain by any being.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि तात ददास्येते वज्रिणे कुण्डले शुभे।  
@@ -285,6 +337,11 @@ _सूर्य बोले—_ तात! यदि तुम इन्द्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, it is, O son, that desirous of beholding thee slain in battle by Arjuna, the destroyer of the Danavas desireth to deprive thee of thy ear-rings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवध्यो ह्यसि भूतानां कुण्डलाभ्यां समन्वितः ॥ १२ ॥  
@@ -313,6 +370,11 @@ _सूर्य बोले—_ तात! यदि तुम इन्द्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Repeatedly adoring with truthful words that lord of the celestials, viz., Purandara armed with weapons incapable of being frustrated, do thou also beseech him, saying, 'Give me an infallible dart capable of slaying all foes, and I will, O thousand-eyed deity, give the ear-rings with the excellent coat of mail!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +421,11 @@ _सूर्य बोले—_ तात! यदि तुम इन्द्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On this condition shouldst thou give the ear-rings unto Sakra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +502,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With that dart, O Karna, thou wilt slay foes in battle: for, O mighty-armed one, that dart of the chief of the celestials doth not return to the hand that hurleth it, without slaying enemies by hundreds and by thousands!'"
+
+Vaisampayana continued, "Having said this, the thousand-rayed deity suddenly vanished away. The next day, after having told his prayers, Karna related his dream unto the Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (कर्णस्तु बुबुधे राजन् स्वप्नान्ते प्रवदन्निव।  
@@ -462,6 +536,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vrisha related unto him the vision he had seen, and all that had passed between them in the night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सूर्याय जप्यान्ते कर्णः स्वप्नं न्यवेदयत् ॥ १८ ॥  
@@ -487,6 +566,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अस्मै सूर्याय वृषः कर्णः ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शशंसास्मै वृषस्तदा इत्यत्र सूर्यं प्रति कर्णेन प्रेषितः कर्णपुत्रः । ॥ इति द्विनवत्यधिकद्विशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -496,6 +580,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, having heard everything, that enemy of Swarbhanu, that lord, the resplendent and divine Surya, said unto him with a smile, 'It is even so!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -521,6 +610,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Radha's son, that slayer of hostile heroes, knowing all about the matter, and desirous of obtaining the dart, remained in expectation of Vasava."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

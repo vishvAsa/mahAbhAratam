@@ -30,6 +30,11 @@ title_full = "026 प्राप्त अनुस्मृतिविद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The holy one said, ‘Arise, arise, O Gandhari, do not set thy heart on grief! Through thy fault, this vast carnage has taken place!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठोत्तिष्ठ गान्धारि मा च शोके मनः कृथाः।  
@@ -56,6 +61,11 @@ _श्रीभगवान् बोले—_ गान्धारी! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy son Duryodhana was wicked-souled, envious, and exceedingly arrogant. Applauding his wicked acts, thou regardest them to be good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +95,11 @@ _श्रीभगवान् बोले—_ गान्धारी! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Exceedingly cruel, he was the embodiment of hostilities, and disobedient to the injunctions of the old. Why dost thou wish to ascribe thy own faults to me? Dead or lost, the person that grieves for what has already occurred, obtaineth more grief. By indulging in grief, one increases it two-fold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +133,11 @@ _श्रीभगवान् बोले—_ गान्धारी! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A woman of the regenerate class bears children for the practice of austerities; the cow brings forth offspring for bearing burdens; the mare brings forth her young for acquiring speed of motion; the Shudra woman bears a child for adding to the number of servitors; the Vaishya woman for adding to the number of keepers of cattle. A princess, however, like thee, brings forth sons for being slaughtered!’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +177,11 @@ _श्रीभगवान् बोले—_ गान्धारी! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Hearing these words of Vasudeva that were disagreeable to her, Gandhari, with heart exceedingly agitated by grief, remained silent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वासुदेवस्य पुनरुक्तं वचोऽप्रियम्।  
@@ -182,6 +207,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The royal sage Dhritarashtra, however, restraining the grief that arises from folly, enquired of Yudhishthira the just, saying, ‘If, O son of Pandu, thou knowest it, tell me the number of those that have fallen in this battle, as also of those that have escaped with life!’
+
+"Yudhishthira answered, ‘One billion 660 million and 20,000 men have fallen in this battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +286,13 @@ _युधिष्ठिर बोले—_ राजन्! इस युद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of the heroes that have escaped, the number is 240,165.’
+
+"Dhritarashtra said, ‘Tell me, O mighty-armed one, for thou art conversant with everything, what ends have those foremost of men attained.’
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलक्षितानां वीराणां सहस्राणि चतुर्दश।  
@@ -278,6 +317,11 @@ _युधिष्ठिर बोले—_ राजन्! इस युद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, ‘Those warriors of true prowess that have cheerfully cast off their bodies in fierce battle have all attained regions like those of Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +374,11 @@ _युधिष्ठिरने कहा—_ जिन लोगोंने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowing death to be inevitable, they that have encountered it cheerlessly have attained the companionship of the gandharvas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्वहृष्टेन मनसा मर्तव्यमिति भारत।  
@@ -349,6 +398,11 @@ _युधिष्ठिरने कहा—_ जिन लोगोंने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those warriors that have fallen at the edge of weapons, while turning away from the field or begging for quarter, have attained the world of the guhyakas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +425,17 @@ _युधिष्ठिरने कहा—_ जिन लोगोंने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those high-souled warriors who, observant of the duties of kshatriya-hood and regarding flight from battle to be shameful, have fallen, mangled with keen weapons, while advancing unarmed against fighting foes, have all assumed bright forms and attained the regions of Brahman. The remaining warriors, that have in anyhow met with death on the precincts of the field of battle, have attained the region of the Uttara-Kurus.’"
+
+"Dhritarashtra said, ‘By the power of what knowledge, O son, thou seest these things like one crowned with ascetic success? Tell me this, O mighty-armed one, if thou thinkest that I can listen to it without impropriety!’
+
+"Yudhishthira said, ‘While at thy command I wandered in the forest, I obtained this boon on the occasion of sojourning to the sacred places. I met with the celestial rishi Lomasa and obtained from him the boon of spiritual vision. Thus on a former occasion I obtained second sight through the power of knowledge!’
+
+"Dhritarashtra said, ‘It is necessary that our people should burn, with due rites, the bodies of both the friendless and the friended slain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +492,11 @@ _युधिष्ठिरने कहा—_ जिन लोगोंने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What shall we do with those that have none to look after them and that have no sacred fires?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन ज्ञानबलेनैवं पुत्र पश्यसि सिद्धवत्।  
@@ -471,6 +541,11 @@ _युधिष्ठिर बोले—_ महाराज! पहले �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The duties that await us are many.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +598,11 @@ _धृतराष्ट्रने पूछा—_ भारत! यहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who are those whose (last) rites we should perform?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न येषामस्ति संस्कर्ता न च येऽत्राहिताग्नयः।  
@@ -548,6 +628,11 @@ _धृतराष्ट्रने पूछा—_ भारत! यहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Yudhishthira, will they obtain regions of blessedness by the merit of their acts, they whose bodies are now being torn and dragged by vultures and other birds?’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +662,11 @@ _धृतराष्ट्रने पूछा—_ भारत! यहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaishampayana continued, "Thus addressed, Kunti’s son Yudhishthira of great wisdom commanded Sudharma (the priest of the Kauravas) and Dhaumya, and Sanjaya of the suta order, and Vidura of great wisdom, and Yuyutsu of Kuru’s race, and all his servants headed by Indrasena, and all the other sutas that were with him, saying, ‘Cause the funeral rites of the slain, numbering by thousands, to be duly performed, so that nobody may perish for want of persons to take care of them!’ At this command of king Yudhishthira the just, Vidura and Sanjaya and Sudharma and Dhaumya and Indrasena and others, procuring sandal, aloe and other kinds of wood used on such occasions, as also clarified butter and oil and perfumes and costly silken robes and other kinds of cloth, and large heaps of dry wood, and broken cars and diverse kinds of weapons, caused funeral pyres to be duly made and lighted and then without haste burnt, with due rites the slain kings in proper order.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +755,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They properly burned upon those fires that blazed forth with libations of clarified butter in torrents over them, the bodies of Duryodhana and his hundred brothers, of Shalya, and king Bhurishrava; of king Jayadratha and Abhimanyu, O Bharata; of Duhshasana’s son and Lakshmana and king Dhrishtaketu; of Vrihanta and Somadatta and the hundreds of Srinjayas; of king Kshemadhanva and Virata and Drupada; of Shikhandi the prince of Pancalas, and Dhrishtadyumna of Prishata’s race; of the valiant Yudhamanyu and Uttamauja; of the ruler of the Kosalas, the sons of Draupadi, and Shakuni the son of Subala; of Acala and Vrishaka, and king Bhagadatta; of Karna and his son of great wrath; of those great bowmen, the Kekaya princes, and those mighty car-warriors, the Trigartas; of Ghatotkaca the prince of rakshasas, and the brother of Vaka, of Alambusha, the foremost of rakshasas, and king Jalasandha; and of hundreds and thousands of other kings. The pitri-medha rites in honour of some of the illustrious dead were performed there, while some sang Samas, and some uttered lamentations for the dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनं च राजानं भ्रातॄंश्चास्य महारथान्।  
@@ -719,6 +814,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With the loud noise of Samas and Riks, and the lamentations of the women, all creatures became stupefied that night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृमेधाश्च केषांचित् प्रावर्तन्त महात्मनाम्।  
@@ -759,6 +859,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The funeral fires, smokeless and blazing brightly (amid the surrounding darkness), looked like luminous planets in the firmament enveloped by clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते विधूमाः प्रदीप्ताश्च दीप्यमानाश्च पावकाः।  
@@ -780,6 +885,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those among the dead that had come from diverse realms and were utterly friendless were piled together in thousands of heaps and, at the command of Yudhishthira, were caused to be burnt by Vidura through a large number of persons acting coolly and influenced by good-will and affection, on pyres made of dry wood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -807,6 +917,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having caused their last rites to be performed, the Kuru king Yudhishthira, placing Dhritarashtra at his head, proceeded towards the river Ganga."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

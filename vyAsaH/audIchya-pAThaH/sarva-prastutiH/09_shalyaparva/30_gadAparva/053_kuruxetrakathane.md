@@ -31,6 +31,11 @@ title_full = "053 ऋषियोंद्वारा कुरुक्षे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Rishis said, 'O Rama, this Samantapanchaka is said to be the eternal northern altar of Brahman, the Lord of all creatures. There the denizens of heaven, those givers of great boons, performed in days of yore a great sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजापतेरुत्तरवेदिरुच्यते  
@@ -59,6 +64,11 @@ _ऋषियोंने कहा—_ बलरामजी! समन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That foremost of royal sages, the high-souled Kuru, of great intelligence and immeasurable energy, had cultivated this field for many years. Hence it came to be Kurukshetra (the field of Kuru)!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +128,13 @@ _बलरामजीने पूछा—_ तपोधनो! महात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Rama said, 'For what reason did the high-souled Kuru cultivate this field? I desire to have this narrated by you, ye Rishis possessed of wealth of penances!'
+
+"The Rishis said, 'In days of yore, O Rama, Kuru was engaged in perseveringly tilling the soil of this field. Shakra, coming down from heaven, asked him the reason, saying, "Why O king, art thou employed (in this task) with such perseverance? What is thy purpose, O royal sage, for the accomplishment of which thou art tilling the soil?" Kuru thereupon replied, saying, "O thou of a hundred sacrifices, they that will die upon this plain shall proceed to regions of blessedness after being cleansed of their sins!" The lord Shakra, ridiculing this, went back to heaven. The royal sage Kuru, however, without being at all depressed, continued to till the soil. Shakra repeatedly came to him and repeatedly receiving the same reply went away ridiculing him. Kuru, however, did not, on that account, feel depressed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +260,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing the king till the soil with unflagging perseverance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तु तपसोग्रेण चकर्ष वसुधां नृपः।  
@@ -262,6 +284,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Shakra summoned the celestials and informed them of the monarch's occupation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +333,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing Indra's words, the celestials said unto their chief of a 1,000 eyes, "Stop the royal sage, O Shakra by granting him a boon, if thou canst! If men, by only dying there were to come to heaven, without having performed sacrifices to us, our very existence will be endangered!" Thus exhorted, Shakra then came back to that royal sage and said, "Do not toil any more! Act according to my words! Those men that will die here, having abstained from food with all their senses awake, and those that will perish here in battle, shall, O king, come to heaven! They, O thou of great soul, shall enjoy the blessings of heaven, O monarch!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगम्य च ततः शक्रस्तदा राजर्षिमब्रवीत्।  
@@ -338,6 +370,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, king Kuru answered Shakra, saying, "So be it!" Taking Kuru's leave, the slayer of Vala, Shakra, then, with a joyful heart, quickly went back to heaven. Even thus, O foremost one of Yadu's race, that royal sage had, in days of yore, tilled this plain and Shakra had promised great merit unto those that would cast off their bodies here. Indeed, it was sanctioned by all the foremost ones, headed by Brahman, among the gods, and by the sacred Rishis, that on earth there should be no more sacred spot than this! Those men that perform austere penances here would all after casting off their bodies go to Brahman's abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथास्त्विति ततो राजा कुरुः शक्रमुवाच ह ॥ १४ ॥  
@@ -367,6 +404,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those meritorious men, again, that would give away their wealth here would soon have their wealth doubled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतद् यदुश्रेष्ठ कृष्टं राजर्षिणा पुरा।  
@@ -393,6 +435,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They, again, that will, in expectation of good, reside constantly here, will never have to visit the region of Yama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +525,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those kings that will perform great sacrifices here will reside as long in heaven as Earth herself will last.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यक्ष्यन्ति ये च क्रतुभिर्महद्भिर्मनुजेश्वराः ॥ २० ॥  
@@ -503,6 +555,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The chief of the celestials, Shakra, himself composed a verse here and sang it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +616,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen to it, O Baladeva!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरर्षभा ब्राह्मणसत्तमाश्च  
@@ -588,6 +650,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The very dust of Kurukshetra, borne away by the wind, shall cleanse persons of wicked acts and bear them to heaven!" The foremost ones amongst the gods, as also those amongst the Brahmanas, and many foremost ones among the kings of the Earth such as Nriga and others, having performed costly sacrifices here, after abandoning their bodies, proceeded to heaven. The space between the Tarantuka and the Arantuka and the lakes of Rama and Shamachakra, is known as Kurukshetra. Samantapanchaka is called the northern (sacrificial) altar of Brahman, the Lord of all creatures. Auspicious and highly sacred and much regarded by the denizens of heaven is this spot that possesses all attributes. It is for this that Kshatriyas slain in battle here obtain sacred regions of eternal blessedness. Even this was said by Shakra himself about the high blessedness of Kurukshetra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +706,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All that Shakra said was again approved and sanctioned by Brahman, by Vishnu, and by Maheshvara.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

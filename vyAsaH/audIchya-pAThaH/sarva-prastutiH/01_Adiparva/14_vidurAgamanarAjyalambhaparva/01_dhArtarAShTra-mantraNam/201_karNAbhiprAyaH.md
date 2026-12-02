@@ -37,6 +37,13 @@ title_full = "201 पाण्डवोंको पराक्रमसे द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Viduragamana Parva continued)
+
+"Vaisampayana said, 'Thus addressed by Duryodhana, Karna said, 'It doth not seem to me, O Duryodhana, that thy reasoning is well-founded. O perpetuator of the Kuru race, no method will succeed against the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन तव प्रज्ञा न सम्यगिति मे मतिः।  
@@ -51,6 +58,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 द्व्यधिकद्विशततमोऽध्यायः दुर्योधनेति ॥१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न ह्युपायेन शक्यास्त इत्यत्र शक्याः जेतुं शक्याः ।
 </details>
 </details>
 
@@ -136,6 +148,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O brave prince, thou hast before, by various subtle means, striven to carry out thy wishes. But ever hast thou failed to slay thy foes. They were then living near thee, O king!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परस्परेण भेदश्च नाधातुं तेषु शक्यते।  
@@ -177,6 +194,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 
 परिघूनान् शोच्यान् भिक्षाभोजित्वादिना मृजावतः सुवेषान् ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परिन्यूनान्वृतवति इत्यत्र परिन्यूनान् परिजनैन्यूनान् भिक्षुकानित्यर्थः । प्रजावृतः सेवकजनवृतः । ॥ इति षष्ट्यधिकशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -186,6 +208,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They were then unfledged and of tender years, but thou couldst not injure them then.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +254,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are now living at a distance, grown up, full-fledged. The sons of Kunti, O thou of firm resolution, cannot now be injured by any subtle contrivances of thine. This is my opinion. As they are aided by the very Fates, and as they are desirous of regaining their ancestral kingdom, we can never succeed in injuring them by any means in our power. It is impossible to create disunion amongst them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथास्य पुत्रो गुणवाननुरक्तश्च पाण्डवान्।  
@@ -256,6 +288,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They can never be disunited who have all taken to a common wife.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं त्वद्य क्षमं कर्तुमस्माकं पुरुषर्षभ।  
@@ -284,6 +321,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nor can we succeed in estranging Krishna from the Pandavas by any spies of ours. She chose them as her lords when they were in adversity. Will she abandon them now that they are in prosperity? Besides women always like to have many husbands, Krishna hath obtained her wish. She can never be estranged from the Pandavas. The king of Panchala is honest and virtuous; he is not avaricious. Even if we offer him our whole kingdom he will not abandon the Pandavas. Drupada's son also possesseth every accomplishment, and is attached to the Pandavas. Therefore, I do not think that the Pandavas can now be injured by any subtle means in thy power. But, O bull amongst men, this is what is good and advisable for us now, viz., to attack and smite them till they are exterminated. Let this course recommend itself to thee. As long as our party is strong and that of the king of the Panchalas is weak, so long strike them without any scruple. O son of Gandhari, as long as their innumerable vehicles and animals, friends, and friendly tribes are not mustered together, continue, O king, to exhibit thy prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाहनानि प्रभूतानि मित्राणि च कुलानि च।  
@@ -304,6 +346,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As long as the king of the Panchalas together with his sons gifted with great prowess, setteth not his heart upon fighting with us, so long, O king, exhibit thy prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावच्च राजा पाञ्चाल्यो नोद्यमे कुरुते मनः।  
@@ -323,6 +370,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, exert thy prowess before he of the Vrishni race (Krishna) cometh with the Yadava host into the city of Drupada, carrying everything before him, to restore the Pandavas to their paternal kingdom. Wealth, every article of enjoyment, kingdom, there is nothing that Krishna may not sacrifice for the sake of the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +416,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious Bharata had acquired the whole earth by his prowess alone. Indra hath acquired sovereignty of the three worlds by prowess alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विक्रमेण मही प्राप्ता भरतेन महात्मना।  
@@ -384,6 +441,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, prowess is always applauded by the Kshatriyas. O bull amongst Kshatriyas, prowess is the cardinal virtue of the brave.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विक्रमं च प्रशंसन्ति क्षत्रियस्य विशाम्पते।  
@@ -403,6 +465,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let us, therefore, O monarch, with our large army consisting of four kinds of forces, grind Drupada without loss of time, and bring hither the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +496,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the Pandavas are incapable of being discomfited by any policy of conciliation, of gift, of wealth and bribery, or of disunion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि साम्ना न दानेन न भेदेन च पाण्डवाः।  
@@ -454,6 +526,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vanquish them, therefore, by thy prowess. And vanquishing them by thy prowess, rule thou this wide earth. O monarch, I see not any other means by which we may accomplish our end.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +563,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words of Radheya, Dhritarashtra, endued with great strength, applauded him highly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु राधेयवचो धृतराष्ट्रः प्रतापवान्।  
@@ -505,6 +587,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The monarch then addressed him and said, 'Thou, O son of a Suta, art gifted with great wisdom and accomplished in arms. This speech, therefore, favouring the exhibition of prowess suiteth thee well.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,6 +613,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But let Bhishma, and Drona, and Vidura, and you two, take counsel together and adopt that proposal which may lead to our benefit.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूय एव तु भीष्मश्च द्रोणो विदुर एव च।  
@@ -545,6 +637,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "'Then king Dhritarashtra called unto him, all those celebrated ministers and took counsel with them.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

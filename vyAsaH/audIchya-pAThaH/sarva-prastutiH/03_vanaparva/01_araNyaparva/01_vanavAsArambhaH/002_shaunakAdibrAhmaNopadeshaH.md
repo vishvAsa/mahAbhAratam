@@ -49,6 +49,11 @@ title_full = "002 धनके दोष, अतिथि-सत्कारक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'When that night passed away and day broke in, those Brahmamas who supported themselves by mendicancy, stood before the Pandavas of exalted deeds, who were about to enter the forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभातायां तु शर्वर्यां तेषामक्लिष्टकर्मणाम्।  
@@ -75,6 +80,19 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Yudhishthira, the son of Kunti, addressed them, saying, "Robbed of our prosperity and kingdom, robbed of everything, we are about to enter the deep woods in sorrow, depending for our food on fruits and roots, and the produce of the chase. The forest too is full of dangers, and abounds with reptiles and beasts of prey. It appeareth to me that ye will certainly have to suffer much privation and misery there. The sufferings of the Brahmanas might overpower even the gods. That they would overwhelm me is too certain. Therefore, O Brahmana, go ye back whithersoever ye list!'
+
+"The Brahmanas replied, 'O king, our path is even that on which ye are for setting out! It behoveth thee not, therefore, to forsake us who are thy devoted admirers practising the true religion! The very gods have compassion upon their worshippers,--specially upon Brahmanas of regulated lives!'
+
+"Yudhishthira said, 'We regenerate ones, I too am devoted to the Brahmanas! But this destitution that hath overtaken me overwhelmed me with confusion! These my brothers that are to procure fruits and roots and the deer (of the forest) are stupefied with grief arising from their afflictions and on account of the distress of Draupadi and the loss of our kingdom! Alas, as they are distressed, I cannot employ them in painful tasks!'
+
+"The Brahmanas said, 'Let no anxiety, O king, in respect of our maintenance, find a place in thy heart! Ourselves providing our own food, we shall follow thee, and by meditation and saying our prayers we shall compass thy welfare while by pleasant converse we shall entertain thee and be cheered ourselves.'
+
+"Yudhishthira said, 'Without doubt, it must be as ye say, for I am ever pleased with the company of the regenerate ones!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +216,11 @@ _ब्राह्मणोंने कहा—_ राजन्! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But my fallen condition maketh me behold in myself an object of reproach!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममापि परमा भक्तिर्ब्राह्मणेषु सदा द्विजाः।  
@@ -219,6 +242,11 @@ _युधिष्ठिर बोले—_ विप्रगण! मेर�
 आहरेयुरिमे येऽपि फलमूलमृगांस्तथा।  
 त इमे शोकजैर्दुःखैर्भ्रातरो मे विमोहिताः॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सहायविपरिभ्रंश इत्यत्र सहायभूतधनधान्यादिद्रव्याभावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -228,6 +256,11 @@ _युधिष्ठिर बोले—_ विप्रगण! मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How shall I behold you all, that do not deserve to bear trouble, out of love for me painfully subsisting upon food procured by your own toil?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +352,11 @@ _युधिष्ठिरने कहा—_ महात्माओ! आ�
 
 प्रत्यादेशं धिक्कारम्॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न्यूनभावात्तु पश्यामि इत्यत्र न्यूनभावात् द्रव्यन्यूनत्वात् वक्ष्यमाणं वः स्वयमाहृत्य भोजनं आत्मनः मम प्रत्यादेशमिव १ऽप्रत्यादिष्टो निरस्तः स्यात्ऽ इति वचनात् निरसनमिव सङ्कटमिव पश्यामि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -328,6 +366,13 @@ _युधिष्ठिरने कहा—_ महात्माओ! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh, fie upon the wicked sons of Dhritarashtra!'
+
+"Vaisampayana continued. 'Saying this, the weeping king sat himself down upon the ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +405,11 @@ _युधिष्ठिरने कहा—_ महात्माओ! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then a learned Brahmana, Saunaka by name versed in self-knowledge and skilled in the Sankhya system of yoga, addressed the king, saying, 'Causes of grief by thousands, and causes of fear by hundreds, day after day, overwhelm the ignorant but not the wise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +472,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surely, sensible men like thee never suffer themselves to be deluded by acts that are opposed to true knowledge, fraught with every kind of evil, and destructive of salvation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि ज्ञानविरुद्धेषु बहुदोषेषु कर्मसु।  
@@ -437,6 +492,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 ननु धर्मे सामर्थ्याभावादेव मम शोकभये न तु राज्यच्युतिवनवासकृते इत्याशङ्क्याह न हीति । प्रवृत्तिरूपो यज्ञदानादिधर्मो ज्ञानविरोधी ज्ञाने हि “यत्र त्वस्य सर्वमात्मैवाभूत्तत्केन कं पश्येत्’ इति द्वैतोपमर्दः श्रूयते। कर्माणि तु द्वैतोपजीवनानि अतस्तयोर्विरोधः प्रसिद्ध इति हि शब्दो द्योतयति। पशुबीजवधादिसाध्यत्वाद्दोषबहुलश्चात एव श्रेयोघाती मोक्षविरोधी। तत्र न सज्जन्ते नात्यन्तमभिनिवेशिनो भवन्ति॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न हि ज्ञाननिरुद्धेषु इत्यत्र ज्ञाननिरुद्धेषु ज्ञानं निरुद्धं यैस्तानि तथोक्तानि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -446,6 +506,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, in thee dwelleth that understanding furnished with the eight attributes which is said to be capable of providing against all evils and which resulteth from a study of the Sruti (Vedas) and scriptures!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +527,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 एवं कर्मनिष्ठां निन्दित्वा योगनिष्ठां ग्राहयति अष्टाङ्गमिति “यमनियमासनप्राणायामप्रत्याहारधारणाध्यानसमाधयोऽष्टावाङ्गानि' इति योगसूत्रोक्तानि सङ्कल्पसम्बाधादीनि वा वक्ष्यमाणानि अष्टौ अङ्गानि यस्याः सा बुद्धिस्तत्त्वमस्यादिवाक्यजा प्रज्ञा । यां सर्वं कृत्स्नम् अश्रेयो मूलाज्ञानं तदभिघातिनीं श्रुतिस्मृतिभ्यां समायुक्तां सम्यक् दृढीकृताम् । सा त्वयि अवस्थिताऽस्मत्सन्निधानादिति भावः ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अष्टाङ्गं बुद्धिमाहुः हि इत्यत्र ‘शुश्रूषा श्रवणं चैव ग्रहणं धारणं तथा । ऊहोऽपोहोऽर्थविज्ञानं तत्वज्ञानं च धीगुणा’ इति कामन्दीये प्रोक्तान्यष्टाङ्गानि । ग्रहणं मननं, धारणं ध्यानं, ऊहा उत्प्रेक्षा, अपोहः मिथ्याज्ञाननिरसनं, अर्थविज्ञानं अर्थानां विशेषेण ज्ञानं, तत्वज्ञानं सामान्यज्ञानमिति विवेकः । सर्वश्रेयोविघातिनीं सर्वश्रेयसां अविघातिनीम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -471,6 +541,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And men like unto thee are never stupefied, on the accession of poverty or an affliction overtaking their friends, through bodily or mental uneasiness!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +562,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 अर्थकृच्छ्रेषु धननाशेषु । अशनवसनाद्यभावात् दुर्गेषु दुस्तरेषु शारीरदुःखेषु विपरीतास्वापत्सु स्त्रीकर्षणादिषु मनोदुःखेषु च उपस्थितेषु तैः सन्तो नावसीदन्ति । शारीरं दुःखं तितिक्षया मानसं विवेकेन च नाशयितुं समर्था इत्यर्थः ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+व्यापत्सु विविधापत्सु ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -496,6 +576,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen, I shall tell the slokas which were chanted of old by the illustrious Janaka touching the subject of controlling the self! This world is afflicted with both bodily and mental suffering.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +638,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen now to the means of allaying it as I indicate them both briefly and in detail. Disease, contact with painful things, toil and want of objects desired.--these are the four causes that induce bodily suffering.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याधेरनिष्टसंस्पर्शाच्छ्रमादिष्टविवर्जनात् ।  
@@ -577,6 +667,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as regards disease, it may be allayed by the application of medicine, while mental ailments are cured by seeking to forget them yoga-meditation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +698,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this reason, sensible physicians first seek to allay the mental sufferings of their patients by agreeable converse and the offer of desirable objects And as a hot iron bar thrust into a jar maketh the water therein hot, even so doth mental grief bring on bodily agony. And as water quencheth fire, so doth true knowledge allay mental disquietude. And the mind attaining ease, the body findeth ease also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मतिमन्तो ह्यतो वैद्याः शमं प्रागेव कुर्वते।  
@@ -617,6 +717,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 मतीति । अतः वक्ष्यमाणाद्धेतोः वैद्याः विद्यावन्तः। प्रागेव मानसस्य शमं कुर्वते। प्रियाख्यानैः अनुकूलवचनैः। बहुलाभदर्शनैर्धनहान्यादिजम् । सम्भोगोपनयैः स्त्र्यादिसमर्पणैः कामादिजम्॥२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तदाशुप्रतिकारात् इत्यत्र अतः कारणात् मतिमन्तो वैद्याः विदाख्यवैद्यः तस्य दुःखस्य आशुप्रतिकारात् परिहाररूपात् सततं चिन्तनात् कर्मसाक्षिणः श्रीहरेः चिन्तनात् फलेन क्रियायोगसन्तुष्टहरिप्रसादाख्यफलेन च आधिव्याधिप्रशमनं क्रियायोगं हर्येर्पणबुद्ध्या क्रियमाणनित्य नैमित्तिककर्मकौशलं प्रायेण शमं शमयतीति शमः प्रागुक्तशरीरदुःखश मनौषधं कुर्वते । मानसस्य चित्तस्य, प्रियया सह आख्यानं सल्लापः सम्भोगाश्च सहभोजनक्रीडाविलासाद्याः तेषाम् उपनये समागमे सतीत्यर्थः ।
 </details>
 </details>
 
@@ -653,6 +758,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seemeth that affection is the root of all mental sorrow. It is affection that maketh every creature miserable and bringeth on every kind of woe. Verily affection is the root of all misery and of all fear, of joy and grief of every kind of pain. From affection spring all purposes, and it is from affection that spring the love of worldly goods!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानसं शमयेत् तस्माज्ज्ञानेनाग्निमिवाम्बुना ।  
@@ -662,6 +772,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘इसलिये जलसे अग्निको शान्त करनेकी भाँति ज्ञानके द्वारा मानसिक दुःखको शान्त करना चाहिये। मनका दुःख मिट जानेपर मनुष्यके शरीरका दुःख भी दूर हो जाता है॥२६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यत् मानसं मनस्सम्बन्धि दुःखं तेन ज्ञानेन ज्ञानयोगेन । क्रियायोगेन शरीरं दुःखं, ज्ञानयोगेन मानसं दुःखं शमयेदिति भावः ।
 </details>
 </details>
 
@@ -700,6 +815,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both of these (latter) are sources of evil, though the first (our purposes) is worse than the second. And as (a small portion of) fire thrust into the hollow of a tree consumeth the tree itself to its roots, even so affection, ever so little, destroyeth both virtue and profit. He cannot be regarded to have renounced the world who hath merely withdrawn from worldly possessions. He, however, who though in actual contact with the world regardeth its faults, may be said to have truly renounced the world. Freed from every evil passion, soul dependent on nothing with such a one hath truly renounced the world. Therefore, should no one seek to place his affections on either friends or the wealth he hath earned.
+
+And so should affection for one's own person be extinguished by knowledge. Like the lotus-leaf that is never drenched by water, the souls of men capable of distinguishing between the ephemeral and the everlasting, of men devoted to the pursuit of the eternal, conversant with the scriptures and purified by knowledge, can never be moved by affection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नेहमूलानि दुःखानि स्नेहजानि भयानि च।  
@@ -729,6 +851,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man that is influenced by affection is tortured by desire; and from the desire that springeth up in his heart his thirst for worldly possessions increaseth. Verily, this thirst is sinful and is regarded as the source of all anxieties. It is this terrible thirst, fraught with sin that leaneth unto unrighteous acts. Those find happiness that can renounce this thirst, which can never be renounced by the wicked, which decayeth not with the decay of the body, and which is truly a fatal disease!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोटराग्निर्यथाशेषं समूलं पादपं दहेत्।  
@@ -743,6 +870,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कोटरेति । राग एव दोषः ॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रागसहितो द्वेषः रागद्वेषः ।
 </details>
 </details>
 
@@ -775,6 +907,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 विप्रयोगे विषयेण सह वियोगे त्यागी न किं तु सत्यपि समागमे यो विषयदोषदर्शी स एव त्यागी । स एव च विरागं भजते । निर्वैरश्च द्वेषाभावान्निरवग्रहः प्रतिबन्धशून्यः॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विप्रयोगेन विषयवियोगेन त्यागी दोषत्यागी समागमात् विषयसमागमात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -784,6 +921,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It hath neither beginning nor end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +967,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 ज्ञानान्वितेषु नित्यानित्यविवेकवत्सु । युक्तेषु नित्यवस्तुप्राप्तये उद्युक्तेषु तत एव शास्त्रज्ञेषु कृतात्मसु ध्यानेन संस्कृतचित्तेषु तेषु प्रसिद्धेषु स्नेहो रागो न सज्जते न सङ्गं प्राप्नोति ॥३३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ज्ञानान्वितेषु दुःखेषु इत्यत्र दुःखेषु जातेषु सत्सु ज्ञानान्वितेष्विति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -836,6 +983,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dwelling within the heart, it destroyeth creatures, like a fire of incorporeal origin. And as a faggot of wood is consumed by the fire that is fed by itself, even so doth a person of impure soul find destruction from the covetousness born of his heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -854,6 +1006,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 रागः रम्यवस्तुदर्शने चित्तस्योत्फुल्लता कामस्तल्लिप्सा । इच्छालब्धे तस्मिन् रुच्यतिशयात्पुनस्तदभिलाषः पुनःपुनस्तल्लाभेप्यतृप्तिस्तृष्णा ॥३४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रागाभिभूतः पुरुष इत्यत्र रागो विषयेषु स्नेहः, कामः स्त्रीसम्भोगासक्तिः, इच्छा अशनायापिपासादिरूपा, तृष्णा अलम्बुद्धिरहिता ‘यत्पृथिव्यां व्रीहियवं हिरण्यं पंशवः स्त्रियः । नालमेकस्य तत्सर्वम्’ इति वाक्योक्तप्रकारेण अर्थाकाङ्क्षा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -863,6 +1020,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as creatures endued with life have ever a dread of death, so men of wealth are in constant apprehension of the king and the thief, of water and fire and even of their relatives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,6 +1076,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as a morsel of meat, if in air, may be devoured by birds; if on ground by beasts of prey; and if in water by the fishes;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैधः स्वसमुत्थेन वह्निना नाशमृच्छति।  
@@ -959,6 +1126,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+even so is the man of wealth exposed to dangers wherever he may be.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा ह्यामिषमाकाशे पक्षिभिः श्वापदैर्भुवि।  
@@ -1000,6 +1172,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 केषाञ्चित् मूढानां धीमतामप्यर्थो न आत्यन्तिकश्रेयस्कर इत्याह अर्थश्रेयसि अर्थसाध्ये श्रेयसि ज्योतिष्टोमादौ ॥४१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अर्थश्रेयसि द्रव्यरूपे श्रेयसि पुरुषार्थे, श्रेयः मोक्षम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1013,6 +1190,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To many the wealth they own is their bane, and he that beholding happiness in wealth becometh wedded to it, knoweth not true happiness. And hence accession of wealth is viewed as that which increaseth covetousness and folly. Wealth alone is the root of niggardliness and boastfulness, pride and fear and anxiety!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1047,6 +1229,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 सहन्ति सहन्ते ॥४४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अर्था दुःखं परित्यक्तुः इत्यत्र परित्यक्तुः पुरुषस्य अर्थाः दुःखं दिशन्तीति योग्यक्रियाध्याहारः । अतः कारणात् विवित्सायाः ‘विदꣳ लाभे’ इति धातोः धनलाभेच्छायाः सुखं नास्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1056,6 +1243,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These are the miseries of men that the wise see in riches! Men undergo infinite miseries in the acquisition and retention of wealth. Its expenditure also is fraught with grief. Nay, sometimes, life itself is lost for the sake of wealth! The abandonment of wealth produces misery, and even they that are cherished by one's wealth become enemies for the sake of that wealth! When, therefore, the possession of wealth is fraught with such misery, one should not mind its loss. It is the ignorant alone who are discontented. The wise, however, are always content.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1082,6 +1274,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The thirst of wealth can never be assuaged.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तो नास्ति पिपासायाः संतोषः परमं सुखम्।  
@@ -1106,6 +1303,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Contentment is the highest happiness; therefore, it is, that the wise regard contentment as the highest object of pursuit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1133,6 +1335,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wise knowing the instability of youth and beauty, of life and treasure-hoards, of prosperity and the company of the loved ones, never covet them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यजेत संचयांस्तस्मात्तज्जान् क्लेशान् सहेत च।  
@@ -1159,6 +1366,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, one should refrain from the acquisition of wealth, bearing the pain incident to it. None that is rich free from trouble, and it is for this that the virtuous applaud them that are free from the desire of wealth.
+
+And as regards those that pursue wealth for purposes of virtue, it is better for them to refrain altogether from such pursuit, for, surely, it is better not to touch mire at all than to wash it off after having been besmeared with it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मार्थं यस्य वित्तेहा वरं तस्य निरीहता।  
@@ -1184,6 +1398,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Yudhishthira, it behoveth thee not to covet anything! And if thou wouldst have virtue, emancipate thyself from desire of worldly possessions!'
+
+"Yudhishthira said, 'O Brahmana, this my desire of wealth is not for enjoying it when obtained.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरैवं सर्वेषु न स्पृहां कर्तुमर्हसि।  
@@ -1199,6 +1420,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 एवं सर्वेषु अर्थवत् यौवनादिषु अर्थतः धनात् ॥५०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विमुक्तेप्सुः ‘भावे क्तः’ इति वचनात् विमुक्तं विमोक्षं प्राप्तुमिच्छुः विमुक्तेप्सुः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1213,6 +1439,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is only for the support of the Brahmanas that I desire it and not because I am actuated by avarice!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1265,6 +1496,11 @@ _युधिष्ठिरने कहा—_ ब्रह्मन्! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For what purpose, O Brahmana, doth one like us lead a domestic life, if he cannot cherish and support those that follow him?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संविभागो हि भूतानां सर्वेषामेव दृश्यते।  
@@ -1289,6 +1525,11 @@ _युधिष्ठिरने कहा—_ ब्रह्मन्! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All creatures are seen to divide the food (they procure) amongst those that depend on them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1330,6 +1571,11 @@ _युधिष्ठिरने कहा—_ ब्रह्मन्! म�
 
 स्थितश्रान्तस्य स्थितः ऊर्ध्वं स्थितः तत्सहितस्य श्रान्तस्य च आसनं तृणमयं दद्यादतिथये इति शेषः ॥५५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सति श्रान्तस्य इत्यत्र सति देयवस्तुनि विद्यमाने सति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1340,6 +1586,11 @@ _युधिष्ठिरने कहा—_ ब्रह्मन्! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So should a person leading a domestic life give a share of his food to Yatis and Brahmacharins that have renounced cooking for themselves. The houses of the good men can never be in want of grass (for seat), space (for rest), water (to wash and assuage thirst), and fourthly, sweet words. To the weary a bed,--to one fatigued with standing, a seat,--to the thirsty, water,--and to the hungry, food should ever be given. To a guest are due pleasant looks and a cheerful heart and sweet words. The host, rising up, should advance towards the guest, offer him a seat, and duly worship him. Even this is eternal morality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1367,6 +1618,11 @@ _युधिष्ठिरने कहा—_ ब्रह्मन्! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that perform not the Agnihotra not wait upon bulls, nor cherish their kinsmen and guests and friends and sons and wives and servants, are consumed with sin for such neglect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निहोत्रमनड्‌वांश्च ज्ञातयोऽतिथिबान्धवाः ।  
@@ -1377,6 +1633,11 @@ _युधिष्ठिरने कहा—_ ब्रह्मन्! म�
 
 यदि गृहस्थ मनुष्य अग्निहोत्र, साँड, जाति-भाई, अतिथि-अभ्यागत, बन्धु-बान्धव, स्त्री-पुत्र तथा भृत्यजनोंका आदर-सत्कार न करे तो वे अपनी क्रोधाग्निसे उसे जला सकते हैं॥५७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अग्निहोत्रमनड्वांश्च इत्यत्र योऽनद्वान् ये ज्ञातयः तान् । अतिथिबान्धवा इत्यत्र अतिथिः पूर्वेद्युः पूजितः, अपूजिता अतिथयः निर्दहेयुरिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1386,6 +1647,11 @@ _युधिष्ठिरने कहा—_ ब्रह्मन्! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+None should cook his food for himself alone and none should slay an animal without dedicating it to the gods, the pitris, and guests. Nor should one eat of that food which hath not been duly dedicated to the gods and pitris.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1402,6 +1668,11 @@ _युधिष्ठिरने कहा—_ ब्रह्मन्! म�
 
 वृथा श्राद्धयज्ञादिनिमित्तं विना । 'देवान्पितॄन्समभ्यर्च्य खादन्मांसं न दोषभाक्' इति स्मृतेः यत् अन्नं न निर्वपेत् न दद्यात् देवपितृभूतमनुष्येभ्य इति शेषः ॥५८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विधिवत् यन्न निर्वपेत् न जुहुयात् तच्च नाश्नीयात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1411,6 +1682,11 @@ _युधिष्ठिरने कहा—_ ब्रह्मन्! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By scattering food on the earth, morning and evening, for (the behoof of) dogs and Chandalas and birds, should a person perform the Viswedeva sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1437,6 +1713,11 @@ _युधिष्ठिरने कहा—_ ब्रह्मन्! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that eateth the Vighasa, is regarded as eating ambrosia. What remaineth in a sacrifice after dedication to the gods and the pitris is regarded as ambrosia; and what remaineth after feeding the guest is called Vighasa and is equivalent to ambrosia itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विघसाशी भवेत् तस्मान्नित्यं चामृतभोजनः।  
@@ -1456,6 +1737,11 @@ _युधिष्ठिरने कहा—_ ब्रह्मन्! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Feeding a guest is equivalent to a sacrifice, and the pleasant looks the host casteth upon the guest, the attention he devoteth to him, the sweet words in which he addresseth him, the respect he payeth by following him, and the food and drink with which he treateth him, are the five Dakshinas in that sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1557,6 +1843,21 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who giveth without stint food to a fatigued wayfarer never seen before, obtaineth merit that is great, and he who leading a domestic life, followeth such practices, acquireth religious merit that is said to be very great. O Brahmana, what is thy opinion on this?" [^g3_3_2_7_n1] [^g3_3_2_7_n2] [^g3_3_2_7_n3] [^g3_3_2_7_n4]
+
+[^g3_3_2_7_n1]: This seems to be the obvious. There is a different reading however. For Drie--cyate-seen, some texts have Sasyate--applauded. Nilakantha imagines that the meaning is "As distribution (of food) amongst the various classes of beings like the gods, the Pitris, &c., is applauded &c., &c."
+
+[^g3_3_2_7_n2]: A form of sacrifice which consists in pouring oblations of clarified butter with prayers into a blazing fire. It is obligatory on Brahmanas and Kshatriyas, except those that accept certain vows of great austerity.
+
+[^g3_3_2_7_n3]: The Viswedeva sacrifice is the offer of food to all creatures of the earth (by scattering a portion).
+
+[^g3_3_2_7_n4]: A gift. It may be of various kinds. The fees paid to Brahmanas assisting at sacrifices and religious rites, such as offering oblations to the dead, are Dakshinas, as also gifts to Brahmanas on other occasions particularly when they are fed, it bring to this day the custom never to feed a Brahmana without paying him a pecuniary fee. There can be no sacrifice, no religious rite, without Dakshina.
+
+"Saunaka said, 'Alas, this world is full of contradictions!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिश्नोदरकृतेऽप्राज्ञः करोति विघसं बहु।  
@@ -1572,6 +1873,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 
 अप्राज्ञ इति छेदः प्रकर्षेण अज्ञ प्राज्ञ इति वा शिश्नोदरकृते इति दिव्याङ्गनाभोगलिप्सया दिव्यरूपादिभोगलिप्सया च विघसं देवताद्युपयुक्तशेषं कामुको बहु करोति मोह आत्माज्ञानं रागस्तज्जे प्रपञ्चे प्रीतिः वशम् इच्छा ऐश्वर्यं वा तैः आक्रान्तः 'वशमिच्छाप्रभुत्वयोः' इति विश्वः । इन्द्रियार्थाः शब्दादययस्तेषां वश अयत्तता तदनुगः तदर्थी ॥६५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शिश्रोदरकृते चाज्ञ इत्यत्र विघसं यथेष्टमन्नं भृत्यानां दिने दिने दत्त्वा अवशिष्टं यथा भवति तथा । वैराग्यादिमहाभाग्यं त्यक्त्वा अन्यायार्जितवित्तेन भृत्यान् पुष्णांस्तिष्ठतीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1581,6 +1887,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That which shameth the good, gratifieth the wicked! Alas, moved by ignorance and passion and slaves of their own senses, even fools perform many acts of (apparent merit) to gratify in after-life their appetites!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1607,6 +1918,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With eyes open are these men led astray by their seducing senses, even as a charioteer, who hath lost his senses, by restive and wicked steeds!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षडिन्द्रियाणि विषयं समागच्छन्ति वै यदा।  
@@ -1631,6 +1947,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When any of the six senses findeth its particular object, the desire springeth up in the heart to enjoy that particular object.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1682,6 +2003,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thus when one's heart proceedeth to enjoy the objects of any particular sense a wish is entertained which in its turn giveth birth to a resolve.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विहारैराहारैर्मोहितश्च यथेप्सया ।  
@@ -1732,6 +2058,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And finally, like unto an insect falling into a flame from love of light, the man falleth into the fire of temptation, pierced by the shafts of the object of enjoyment discharged by the desire constituting the seed of the resolve!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मादिषु तृणान्तेषु भूतेषु परिवर्तते।  
@@ -1751,6 +2082,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thenceforth blinded by sensual pleasure which he seeketh without stint, and steeped in dark ignorance and folly which he mistaketh for a state of happiness, he knoweth not himself!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1792,6 +2128,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 
 तदिदमिति । 'कुर्वन्नेवेह कर्माणि जिजीविषेत् शतं समाः' इति । 'त्यजतैव हि तज्ज्ञेयं त्यक्तुः प्रत्यक्परं पदम्' इति च द्विविधा अपि श्रुतयः सन्ति तत्र येऽभिभानात्कर्म कुर्वते ते पूर्वोक्तरीत्यान्धं तमो विशन्ति । ये च शुद्धाः सन्न्यासिनस्ते कृतकृत्या एव भवन्ति तव तु मध्यमस्य गतिरियमित्याह तस्मादिति । तथा च वक्ष्यति । 'एतान्यपि तु कर्माणि सङ्गं त्यक्त्वा फलानि च। कर्तव्यानीति मे पार्थ निश्चितं मतमुत्तमम्' इति ॥७४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुरु कर्म त्यजेति च इत्यत्र निवृत्तिकर्म कुरु, प्रवृत्तिकर्म त्यज इति वेदवचनमिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1812,6 +2153,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 
 यज्ञ, अध्ययन, दान, तप, सत्य, क्षमा, मन और इन्द्रियोंका संयम तथा लोभका परित्याग—ये धर्मके आठ मार्ग हैं॥७५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सत्यं यथार्थविज्ञानम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1821,6 +2167,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And like unto a wheel that is incessantly rolling, every creature, from ignorance and deed and desire, falleth into various states in this world, wandering from one birth to another, and rangeth the entire circle of existences from a Brahma to the point of a blade of grass, now in water, now on land, and now against in the air!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1846,6 +2197,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'This then is the career of those that are without knowledge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1874,6 +2230,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen now to the course of the wise they that are intent on profitable virtue, and are desirous of emancipation! The Vedas enjoin act but renounce (interest in) action. Therefore, shouldst thou act, renouncing Abhimana, performance of sacrifices, study (of the Vedas), gifts, penance, truth (in both speech and act), forgiveness, subduing the senses, and renunciation of desire,--these have been declared to be the eight (cardinal) duties constituting the true path. Of these, the four first pave the way to the world of the pitris. And these should be practised without Abhimana. The four last are always observed by the pious, to attain the heaven of the gods. And the pure in spirit should ever follow these eight paths. Those who wish to subdue the world for purpose of salvation, should ever act fully renouncing motives, effectually subduing their senses, rigidly observing particular vows, devotedly serving their preceptors, austerely regulating their fare, diligently studying the Vedas, renouncing action as mean and restraining their hearts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्यक्संकल्पसंबन्धात्‌ सम्यक् चेन्द्रियनिग्रहात् ।  
@@ -1893,6 +2254,13 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 
 आहारो हितमितमेध्याशनं तस्य योगात् कर्मणां विधिवत् त्यागः ततश्चित्तनिरोधनात् ॥७९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सम्यक् चेन्द्रियगोचरात् इत्यत्र सम्यक् इन्द्रियाणां गोषु विद्यासु चरात् सञ्चारणादित्यर्थः ।
+
+सम्यक् कर्मोपसन्नासात् इत्यत्र कर्मणां हरिपादारविन्दे उपसन्न्यासात् समर्पणात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1902,6 +2270,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By renouncing desire and aversion the gods have attained prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1923,6 +2296,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is by virtue of their wealth of yoga that the Rudras, and the Sadhyas, and the Adityas and the Vasus, and the twin Aswins, rule the creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्राः साध्यास्तथाऽऽदित्या वसवोऽथ तथाश्विनौ।  
@@ -1933,6 +2311,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 
 रुद्र, साध्य, आदित्य, वसु तथा दोनों अश्विनीकुमार योगजनित ऐश्वर्यसे युक्त होकर इन प्रजाजनोंका धारण-पोषण करते हैं॥८१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऐश्वर्यवशतां ऐश्वर्तं वशं स्वाधीनं येषां तेषां भावस्ताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1942,6 +2325,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O son of Kunti, like unto them, do thou, O Bharata, entirely refraining from action with motive, strive to attain success in yoga and by ascetic austerities. Thou hast already achieved such success so far as thy debts to thy ancestors, both male and female concerned, and that success also which is derived from action (sacrifices).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1984,6 +2372,11 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 
 कर्ममयी यज्ञयुद्धादिकर्मरूपसाधनप्रधानासिद्धिः । पितृमातृमयी 'द्यौः पिता पृथिवी माता' इति श्रुतेः। परलोकइहलोकफलप्रधाना सा त्वया प्राप्तैव । चकार एव शब्दार्थः। तपसा देवताध्यानजपादिना या सिद्धिस्ताम् ॥८३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पितृमातृमयी सिद्धिः समीचीनपितृमातृसम्पत्तिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1993,6 +2386,15 @@ _शौनकजीने कहा—_ अहो! बहुत दुःखक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, for serving the regenerate ones endeavour to attain success in penances. Those that are crowned with ascetic success, can, by virtue of that success, do whatever they list; do thou, therefore, practising asceticism realise all thy wishes." [^g3_3_2_9_n1] [^g3_3_2_9_n2]
+
+[^g3_3_2_9_n1]: Reference to self, i.e. without the motive of bettering one's own self, or without any motive at all. (This contains the germ of the doctrine preached more elaborately in the Bhagavad gita).
+
+[^g3_3_2_9_n2]: This Yoga consists, in their case, of a combination of attributes by negation of the contrary ones, i.e. by renunciation of motives in all they do.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

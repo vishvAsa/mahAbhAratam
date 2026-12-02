@@ -126,6 +126,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Giving to the sons of Pritha half the kingdom, win thou great prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्वलितां त्वमिमां लक्ष्मीं भारतीं सर्वराजसु।  
@@ -145,6 +150,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Making peace with the Pandavas and acting according to the counsels of thy friends, and rejoicing with them, thou art sure to obtain what is for thy good for ever and ever.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

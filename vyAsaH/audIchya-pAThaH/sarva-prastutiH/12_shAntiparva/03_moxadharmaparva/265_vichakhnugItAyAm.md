@@ -29,6 +29,11 @@ title_full = "265 राजा विचख्नुके द्वारा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited an old narrative of what was recited by king Vichakhy through compassion for all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -56,6 +61,11 @@ _भीष्मजीने कहा—_ राजन्! प्राची�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the mangled body of a bull, and hearing the exceedingly painful groans of the kine in a cow-slaying sacrifice, and observing the cruel Brahmanas that gathered there for assisting at the ceremonies, that king uttered these words, 'Prosperity to all the kine in the world.' When the slaughter had commenced, these words expressive of a blessing (to those helpless animals) were pronounced.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छिन्नस्थूणं वृषं दृष्ट्‌वा विलापं च गवां भृशम्।  
@@ -75,6 +85,11 @@ _भीष्मजीने कहा—_ राजन्! प्राची�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the monarch further said, 'Only those that are transgressors of defined limits, that are destitute of intelligence, that are atheists and sceptics, and that desire the acquisition of celebrity through sacrifices and religious rites speak highly of the slaughter of animals in sacrifices. The righteous-souled Manu has applauded (the observance of) harmlessness in all (religious) acts. Indeed, men slaughter animals in sacrifices, urged by only the desire of fruit. Hence, guided by authority (in respect of slaughter and abstention from slaughter or harmlessness) one conversant (with the scriptures) should practise the true course of duty which is exceedingly subtile. Harmlessness to all creatures is the highest of all duties. Living in the vicinity of an inhabited place and injuring oneself to the observance of rigid vows, and disregarding the fruits indicated of Vedic acts, one should give up domesticity, adopting a life of Renunciation. Only they that are mean are urged by the desire of fruit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +157,11 @@ _भीष्मजीने कहा—_ राजन्! प्राची�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Reverentially mentioning sacrifices and trees and sacrificial stakes, men do not eat tainted meat. This practice, however, is not worthy of applause.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् प्रमाणतः कार्यो धर्मः सूक्ष्मो विजानता।  
@@ -161,6 +181,11 @@ _भीष्मजीने कहा—_ राजन्! प्राची�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wine, fish, honey, meat, alcohol, and preparations of rice and sesame seeds, have been introduced by knaves. The use of these (in sacrifices) is not laid down in the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +227,11 @@ _भीष्मजीने कहा—_ राजन्! प्राची�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The hankering after these arises from pride, error of judgment, and cupidity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरा मत्स्या मधु मांसमासवं कृसरौदनम्।  
@@ -227,6 +257,11 @@ _भीष्मजीने कहा—_ राजन्! प्राची�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that are true Brahmanas realise the presence of Vishnu in every sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानान्मोहाच्च लोभाच्च लौल्यमेतत्प्रकल्पितम् ।
@@ -245,6 +280,21 @@ _भीष्मजीने कहा—_ राजन्! प्राची�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His worship, it has been laid down, should be made with agreeable Payasa. (The leaves and flowers of) such trees as have been indicated in the Vedas, whatever act is regarded as worthy and whatever else is held as pure by persons of pure hearts and cleansed natures and those eminent for knowledge and holiness, are all worthy of being offered to the Supreme Deity and not unworthy of His acceptance.' [^g12_12_265_1_n1] [^g12_12_265_1_n2] [^g12_12_265_1_n3] [^g12_12_265_1_n4] [^g12_12_265_1_n5]
+
+[^g12_12_265_1_n1]: Gograhe is explained by the commentator as 'a sacrifice in which kine are stain.' Yajnavatasya is an instance of the genitive for the accusative. It means Yajnavatsthan nirdayan Brahmanan. The expression may also mean 'in the cow-pen within the sacrificial enclosure.'
+
+[^g12_12_265_1_n2]: Avyaktaih is explained by the commentator as Yajnadi-dwaraiva khyatimichchhadbhih.
+
+[^g12_12_265_1_n3]: Kamakara may also mean recklessness, Vahirvedyam is 'on the outer Vedi or altar.' The actual slaughter takes place on this vedi. The Burdwan translator misunderstands the word.
+
+[^g12_12_265_1_n4]: Upasya, is explained by the commentator as 'living near an inhabited place.' Vedakritah Srutih are the fruits indicated in the Vedas of the acts laid, down in them. Acharah has reference to the duties of the domestic mode of life. Acharah should be made anacharah, i.e., should not be followed. The Sannyasa mode of life is thus recommended.
+
+[^g12_12_265_1_n5]: The meaning is this: ordinary men abstain from tainted meat, regarding all meat as tainted which is obtained from animals that are not killed in sacrifices and in course of religious acts. The speaker, however, holds that this practise is not worthy of applause, for all meat is tainted, including that of animals slain in sacrifices. K.P. Singha gives the sense correctly though his rendering is not literal. The Burdwan translator, misunderstanding text and commentary, jumbles them together and gives an incorrect rendering.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +357,15 @@ _भीष्मजीने कहा—_ राजन्! प्राची�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g12_12_265_1_n6]
+
+[^g12_12_265_1_n6]: Hence there is no need for sacrifices with slaughter of animals, and alcohol, etc.
+
+"Yudhishthira said, 'The body and all sorts of dangers and calamities are continually at war with each other. How, therefore, will a person who is totally free from the desire of harming and who on this account will not be able to act, succeed in keeping up his body?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरमापदश्चापि विवदन्त्यविहिंसतः ।  
@@ -331,6 +390,17 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+[^g12_12_265_2_n1]
+
+[^g12_12_265_2_n1]: The sense is this: dangers are always seeking to destroy the body. The body is always seeking to destroy those destroyers. This perpetual war or struggle implies the desire to injure. How then, asks Yudhishthira, is it possible for any man to lead a perfectly harmless life, harm being implied in the very fact of continued existence?
+
+"Bhishma said, 'One should, when able, acquire merit and act in such a way that one's body may not languish and suffer pain, and that death may not come.'" [^g12_12_265_3_n1]
+
+[^g12_12_265_3_n1]: The sense, of course, is that one should acquire religious merit without wasting one's body; one should not, that is, cause one's body to be destroyed for the sake of earning merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

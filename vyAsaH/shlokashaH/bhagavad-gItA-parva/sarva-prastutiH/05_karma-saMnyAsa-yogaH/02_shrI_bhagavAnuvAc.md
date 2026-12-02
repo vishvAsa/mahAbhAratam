@@ -43,6 +43,11 @@ title = "02 श्री भगवानुवाच"
 
 5.2 The Lord said Even while granting that some persons are competent for the practice of Jnana Yoga exclusively, it has to be conceded that renunciation, i.e., Jnana Yoga, and Karma Yoga can be practised as independent of each other in the pursuit of the highest excellence. Still, of these two, Karma Yoga excels over the renunciation of actions, i.e., Jnana Yoga. Sri Krsna explains why this is so.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Renunciation' and Karma-Yoga, both conduct to bliss. Of these two however, Karma-Yoga is declared better than Karma-renouncal.'
+</details>
 </details>
 
 </div>
@@ -112,6 +117,7 @@ that is not based on Knowledge.\] Why; In answer the Lord says:
 कर्मसंन्यासादनधिकारिकृतात्कर्मयोगो विशिष्यते श्रेयानधिकारसंपादकत्वेन।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 संन्यास इति। [^१_२७२]केवलादिति। ज्ञानसहितस्य संन्यासस्य साक्षान्मोक्षहेतुत्वेन कर्मयोगादुत्कृष्टत्वादिति भावः। विशिष्यते उत्कृष्टो भवति॥२॥
@@ -119,6 +125,28 @@ that is not based on Knowledge.\] Why; In answer the Lord says:
 [^१_२७२]: ज्ञानरहितादित्यर्थः। 
 
 [[२७२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Renunciation and Yoga through action both lead to the highest bliss; but, of the two, Yoga through action is esteemed more than renunciation of action.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+संन्यास इति । ब्रह्मणि नितरामासः संन्यासः बाह्यप्रवणताराहित्येन चित्तस्य ब्रह्मणि ब्रह्मात्मनावस्थानलक्षणो निर्विकल्पकसमाधिः, प्रत्यग्दृष्ट्याऽनात्मप्रत्ययनिरासः संन्यासः सविकल्पकसमाधिः । द्वावप्येतौ संन्यासौ प्रधानौ एतयोः श्रवणमननयोश्चाङ्गभूतस्तत्प्रतिकूलानां सर्वेषां च कर्मणां परित्यागलक्षणः संन्यास इत्येवं संन्यासशब्दार्थस्त्रेधा भिद्यते । अत्र प्रधानभूतौ संन्यासौ न विवक्षितौ किन्त्वङ्गभूत एव सर्वकर्मसंन्यासः श्रवणादिजन्यज्ञानद्वारा मोक्षहेतुः । यस्त्वविद्वत्कर्तृकः सच स्वानुष्ठानप्राप्तचित्तशुद्धिजन्यज्ञानद्वारा मोक्षहेतुः, यस्त्वविद्वत्कर्तृकः कर्मयोगः सच तावुभावपि निःश्रेयस्करौ यद्यपि मोक्षस्य साधने एव भवतस्तथाप्यविदुषः समकाले कर्तव्यत्वेन प्राप्तयोस्तयोस्तु गुणदोषविचारे क्रियमाणे सदसद्विवेकजन्यतीव्रवैराग्यतीव्रमोक्षेच्छायमनियमशमदमाद्यन्तरङ्गसाधनपौष्कल्यशून्यात्केवलप्रैषमात्रोच्चारणरूपात्संन्यासात् कर्मयोगः श्रद्धया समनुष्ठीयमानो विशिष्यते स्वानुष्ठानभवैर्गुणैर्विशेषत्वाय कल्पते । श्रौतस्मार्तादिलक्षणं कर्मैव परमेश्वरप्रीतये श्रद्धया समनुतिष्ठतोऽविदुष ऋणत्रयनिवृत्तिस्तज्जन्य इन्द्रादिदेवताप्रसाद ईश्वरप्रसादे इन्द्रियप्रसादस्ततश्चित्तशुद्धिरेवमादिज्ञानसाधनसंपत्तिः सिध्यति, अस्माद्धेतोः कर्मयोग उक्तलक्षणात्संन्यासाद्विशिष्टतरो भवति, अतः साधनशून्येनऽविदुषा सहसा संन्यासो न कर्तव्यः कर्मैवेश्वरार्पणबुद्ध्या सम्यक्कर्तव्यमिति सिद्धम् । ननु ऽन्यासमेषां तपसामतिरिक्तमाहुःऽ इति संन्यासस्यैवोत्कृष्टत्वं श्रूयते, ततो भगवतः संन्यासन्द्यकारपूर्वकं कर्मयोगस्योत्कृष्टत्ववर्णनमयुक्तमिति चेन्न । सर्वलोकानुग्रहहेतुत्वाद्वगवत्प्रवृत्तेः पूर्वं ऽन जायते म्रियते वाऽ इत्यादिवाक्यैरमूढानामात्मतत्त्वं तत्साधनं सर्वकर्मसंन्यासं चोपविश्य, इदानीं स्वीयां विद्यां प्रज्ञां प्रकृतिं च परपारगमनशक्तिं चाविज्ञायाऽज्ञानात्कुतश्चिन्निमित्तात्सहसा संन्यस्य मूढाः पतिष्यन्तीति तानुद्धर्तुमन्त्राऽप्रकृतमपि प्रकृत्य कर्मयोगं तेषां कर्मण्येव प्रवृत्तिसिद्धये कर्मयोगं स्तौति ऽकर्मयोगो विशिष्यतेऽ इति नतु संन्यासं निराकरोति । संन्यासस्य स्वरूपत्वात्सर्वोत्तमत्वाच्च । ऽन्यास इति ब्रह्मा ब्रह्मा हि पर इति न्यास एवात्यरेचयत्ऽ इति संन्यासस्यैव ब्रह्मत्वसर्वश्रेष्ठत्वश्रवणात्ततः कर्मयोगस्तुतिपरमेवैतद्वचनमिति निश्चेतव्यम् ।  
+तत एव कर्मयोगिनं स्तौति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कर्मत्यागात्कर्मयोगः श्रेयान्विशुद्धे सचेतसि । सम्यग्ज्ञानाय संन्यासं कर्मणामाह केशवः ॥
+
+‘कर्मण्यकर्म यः पश्येत्’ इत्यारभ्य ‘योगसंन्यस्तकर्माणम्’ इत्यन्तैः ग्रन्थैः सर्वकर्मसंन्यासलक्षणा ज्ञाननिष्ठा प्रतिपादिता । ‘पुनर्योगमातिष्ठोत्तिष्ठ’ इत्यनेन स्वाश्रमाचारलक्षणा कर्मनिष्ठा चोदिता खलु ; तयोः परस्परविरोधेन युगपदेकेन पुरुषेणानुष्ठातुमशक्यत्वात्तयोरन्यतरकर्तव्यतायां सिद्धायां तयोर्यत्प्रशस्यतरं तत्कर्तव्यं नेतरदिति तद्विशेषं बुभुत्सुरर्जुन उवाच—
+
+संन्यासमिति । हे कृष्ण ! ‘यस्त्वात्मरतिरेव स्यात्तस्य कार्यं न विद्यते’, ‘कर्मण्यकर्म यः पश्येदकर्मणि च कर्म यः’, ‘ज्ञानाग्निदग्धकर्माणं तमाहुः पण्डितं बुधाः’, ‘शारीरं केवलं कर्म कुर्वन्नाप्नोति किल्बिषम्’, ‘समः सिद्धावसिद्धौ च कृत्वा ऽपि न निबध्यते’, ‘ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम्’, ‘सर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यते’, ‘ज्ञानाग्निः सर्वकर्माणि भस्मसात्कुरुते तथा’, ‘योगसंन्यस्तकर्माणं ज्ञानसंछिन्नसंशयम्ऽ इत्यादिभिर्वचनैः शास्त्रीयानुष्ठानलक्षणसर्वकर्मणां संन्यासं शंससि । ऽछित्त्वैनं संशयं योगमातिष्ठोत्तिष्ठऽ इति वचनात् पुनः कर्मानुष्ठानलक्षणयोगं च शंससि । एतयोः कर्मसंन्यासकर्मानुष्ठानयोः मध्ये यदेकं प्रशस्यतरं मया अर्जुनेनानुष्ठातुं शक्यमिति सुनिश्चितं त्वदभिमतं तन्मे ब्रूहि कृपयापदिशेत्यर्थः ।
+
+संन्यास इति । ऽयस्त्वात्मरतिरेव स्यात्तस्य कार्यं न विद्यतेऽ इत्यादिना सांख्यबुद्धिनिष्ठानां कर्मभिः प्रयोजनाभावात् सर्वकर्मसंन्यासो यः प्रतिपादितः, ऽयज्ञार्थात्कर्मणो ऽन्यत्र लोको ऽयं कर्मबन्धनः । तदर्थं कर्म कौन्तेय मुक्तसङ्गः समाचर ॥ ऽ इत्यादिना मुमुक्षुत्वे ऽपि सांख्यपद्मारोढुमशक्तानां तत्पदारोहाय मदाराधनलक्षणनिष्कामकर्मयोगो यः प्रतिपादितः, तावुभावपि निःश्रेयसकरौ स्याताम् । तयोरुपायोपेयभेदेन निःश्रेयसहेत्वोः मध्ये तव सांख्यपदारोहाशक्तत्वेन यथोक्तज्ञानरहितकेवलकर्मसंन्यासात् कर्मयोगः कर्मानुष्ठानं विशिष्यते । सकामानां स्वर्गादिहेतुत्वात्तद्विपरीतानां चित्तशुद्धिद्वारा सांख्यपदप्रापकत्वादित्यर्थः ।
 </details>
 </details>
 
@@ -168,6 +196,18 @@ that is not based on Knowledge.\] Why; In answer the Lord says:
 कर्मेत्याश्रमान्तरम्। यदुक्तंनायं इत्यादि तदुपसंहरति **अत** इति। अत्र
 परिहारवाक्ये।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Blessed Lord said: Renunciation and Performance of duties both yield Heaven; but of these two, Performance of duties excels Renunciation in respect of duties.
+
+formance is of course the better part of it, to which the aforesaid Renunciation is helpful.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+एकपुंयोग्यावेतौ, तयोर्मध्ये१ योग एव विशिष्ट इति परिहाराभिप्रायः . उभौ समुच्चितौ . "संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः" इइति वक्ष्यमाणत्वात् .. २ ..
+</details>
 </details>
 
 </div>
@@ -183,6 +223,24 @@ that is not based on Knowledge.\] Why; In answer the Lord says:
 <details><summary>शङ्करनारायणः</summary>
 
 5.2 Samnyasah etc. Renunciation and the Yoga of action-not only one, but two-are mentioned here. Happily joining together they yield salvation. (However), the superiority of the Yoga \[over the renunciation\] is due to the fact that but for the Yoga, renunciation does not exist.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+संन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ ।  
+तयोस्तु कर्मसंन्यासात्कर्मयोगो विशिष्यते ॥ २ ॥
+
+सत्यं द्वावपि एतौ कर्मणां संन्यासयोगौ त्यागस्वीकारौ  
+भिन्नानुष्ठातृपुरुषानुष्ठीयमानापवर्गलक्षणाभ्युदयसंपाद्  
+अकौ भवतः । यथः
+
+प्. ११७) केवलज्ञानवादिनः सर्वात्मना कर्मणां त्यागेन  
+अपवर्गमिच्छन्ति, समुच्चयवादिनस्तु कर्मणामत्यागेन अनुष्ठानेनेति  
+द्वयोरपि फलश्रुतिरस्ति; किन्तु तयोः संन्यासयोगयोर्मध्यात्  
+संन्यासात् त्यागात् तमपेक्ष्य कर्मयोगो विहितकर्माचरणं विशिष्यते  
+उक्तवक्ष्यमाणहेतुपर्यालोचनया प्रकृष्यते ॥ २ ॥
+
+यथा विशिष्यते, तथा आह -
 </details>
 </details>
 
@@ -267,6 +325,11 @@ leading to the highest bliss; उभौ both; तयोः of these two; तु 
 कर्मसंन्यासात् than renunciation of action; कर्मयोगः Yoga of action;
 विशिष्यते is superior.Commentary Sannyasa (renunciation of action) and Karma Yoga (performance of action) both lead to Moksha or liberation or the highest bliss. Though both lead to Moksha; yet of the two means of attaining to Moksha; Karma Yoga is better than mere Karma Sannyasa
 (renunciation of action) without the knowledge of the Self.But renunciation of actions with the knowledge of the Self is decidedly superior to Karma Yoga.Moreover; Karma Yoga is easy and is therefore suitable to all. (Cf.III.3V.5VI.46)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Renunciation and the performance of (selfless) action both lead to Liberation; but of the two the performance of (selfless) action is superior to the renunciation of action.
 </details>
 </details>
 

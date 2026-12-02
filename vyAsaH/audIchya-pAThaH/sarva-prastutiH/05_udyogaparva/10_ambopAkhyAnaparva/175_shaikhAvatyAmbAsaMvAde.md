@@ -30,6 +30,11 @@ title_full = "175 अम्बाका शाल्वके यहाँ ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'I then placed the matter before (my mother) Kali, otherwise called Gandhavati, as also all our counsellors, and also before our special and ordinary priests and then permitted, O king, the eldest of those maidens, Amva, to depart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं समनुज्ञाप्य कालीं गन्धवतीं तदा।  
@@ -65,6 +70,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Permitted by me, that maiden then went to the city of the ruler of the Salwas. And she had for her escort a number of old Brahmanas and was also accompanied by her own nurse. And having travelled the whole distance (between Hastinapura and Salwa's city), she approached king Salwa and said these words, 'I come, O thou of mighty arms, expectant of thee, O high-souled one! Unto her, however, O king, the lord of the Salwas said with a laughter, 'O thou of the fairest complexion, I no longer desire to make a wife of thee who wast to be wedded to another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +115,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O blessed one, go back thither unto Bhishma's presence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (अभिनन्दस्व मां राजन् सदा प्रियहिते रताम्।  
@@ -125,6 +140,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 5–6)</summary>
+
+I no longer desire thee that was forcibly ravished by Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +185,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 7–9)</summary>
+
+Indeed, when Bhishma, having vanquished the kings, took thee away, thou didst go with him cheerfully.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +242,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When having humiliated and vanquished all the kings of the earth, Bhishma took thee away, I no longer desire thee, O thou of the fairest complexion, for a wife,--thee that was to have been wedded to another! How can a king like myself, who is acquainted with all branches of knowledge and who lays down laws for the guidance of others, admit (into his abode) a woman who was to have been wedded to another? O blessed lady, go whithersoever thou wishest, without spending thy time in vain!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अम्बा तमब्रवीद् राजन्ननङ्गशरपीडिता ।  
@@ -239,6 +269,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of his, Amva then, O king, afflicted with the arrows of the god of love, addressed Salwa, saying, 'Say not so, O lord of the earth, for it is not so! O grinder of foes, cheerful I was not when taken away by Bhishma! He took me away by force, having routed all the kings, and I was weeping all the while. An innocent girl that I am and attached to thee, accept me, O lord of the Salwas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भजस्व मां शाल्वपते भक्तां बालामनागसम्।  
@@ -258,6 +293,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 13–14)</summary>
+
+The abandonment (by one) of those that are attached (to him) is never applauded in the scriptures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +339,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having solicited Ganga's son who never retreats from battle, and having at last obtained his permission, I come to thee! Indeed, the mighty-armed Bhishma, O king, desireth me not! It hath been heard by me that his action (in this matter) hath been for the sake of his brother. My two sisters Amvika and Amvalika, who were abducted with me at the same time, have, O king, been bestowed by Ganga's son on his younger brother Vichitravirya!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगिन्यौ मम ये नीते अम्बिकाम्बालिके नृप।  
@@ -318,6 +363,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 16–17)</summary>
+
+O lord of the Salwas, I swear, O tiger among men, by touching my own head that I have never thought of any other husband than thee! I do not, O great king, come to thee as one who was to have been wedded to another! I tell thee the truth, O Salwa, truly swearing by my soul!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +409,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Take me, O thou of large eyes, me--a maiden come to thee of her own accord--one unbetrothed to another, one desirous of thy grace!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भजस्व मां विशालाक्ष स्वयं कन्यामुपस्थिताम्।  
@@ -384,6 +439,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 19–20)</summary>
+
+Although she spoke in this strain, Salwa, however, O chief of the Bharatas, rejected that daughter of the ruler of Kasi, like a snake casting off his slough. Indeed, although that king was earnestly solicited with diverse expressions such as these, the lord of the Salwas still did not, O bull of the Bharata race, manifest any inclination for accepting the girl.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +484,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 21–22)</summary>
+
+Then the eldest daughter of the ruler of Kasi, filled with anger, and her eyes bathed in tears, said these words with a voice choked with tears and grief, 'Cast off, O king, by thee, whithersoever I may go, the righteous will be my protectors, for truth is indestructible!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,6 +535,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"It thus, O thou of Kuru's race, that the lord of the Salwas rejected that maiden who addressed him in language such as this and who was sobbing in grief so tenderly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तां भाषमाणां तु कन्यां शाल्वपतिस्तदा।  
@@ -494,6 +564,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 24–26)</summary>
+
+Go, go,--were the words that Salwa said unto her repeatedly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -565,6 +640,11 @@ _भीष्मजी कहते हैं—_ राजन्! नगरस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am in terror of Bhishma, O thou of fair hips, thou art Bhishma's capture!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बन्धुभिर्विप्रहीणास्मि शाल्वेन च निराकृता।  
@@ -589,6 +669,11 @@ _भीष्मजी कहते हैं—_ राजन्! नगरस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 28–45)</summary>
+
+Thus addressed by Salwa destitute of foresight, that maiden issued out of his city sorrowfully and wailing like a she-osprey.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

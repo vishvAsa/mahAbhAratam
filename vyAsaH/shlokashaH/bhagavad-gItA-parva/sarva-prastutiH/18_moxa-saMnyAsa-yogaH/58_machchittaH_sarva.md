@@ -40,6 +40,11 @@ title = "58 मच्चित्तः सर्वदुर्गाणि"
 
 18.58 Thus, focusing your thought on Me, if you can perform all acts, you will, by My grace, cross over all difficulties of Samsara. If, however, out of 'self-conceit,' i.e., out of the feeling, 'I know well what is to be done and what is not to be done' - out of such a feeling, if you do not heed My words, you shall perish. Except Myself, there is none who knows what ought and what ought not to be done by all living beings; there is also none other than Myself who is in the position of a law-giver to them.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But if from egotism thou wilt not heed (Me) thou wilt perish.'
+</details>
 </details>
 
 </div>
@@ -104,11 +109,29 @@ another's bidding;'
 भविष्यसि कामकारेण संन्यासाद्याचरन्।
 </details>
 
+
 <details><summary>रामरायः - ५८</summary>
 
 मच्चित्त इति। मच्चित्तः सततं भवेत्युक्तम् , किं तथा भवनेनेत्यत आह—मच्चित्त इति। त्वं मच्चित्तःसन् मत्प्रसादात् सर्वदुर्गाणि तरिष्यसि। अथ त्वमहङ्कारान्मदुक्तमिति शेषः। न श्रोष्यसि चेत् , तर्हि विनङ्क्ष्यसि। कीदृशोऽहङ्कारः? अत आह—पण्डितोऽहमिति। पण्डितस्य मम किं परोक्तश्रवणेनेत्यहङ्कारादिति भावः। न ग्रहीष्यसीति। मदुक्तमनतिक्रम्य नाचरिष्यसि चेदित्यर्थः। न तु केवलश्रवणरूपग्रहणार्थोऽयं श्रोष्यसीति शब्दः। श्रोत्रेन्द्रियवत्त्वेन शब्दश्रवणस्य जातत्वान्न श्रोष्यसीति वचनस्य व्यर्थत्वापत्तेः। विनाशं नरकादिरूपम्। तस्मान्मदुक्तविधया मदाराधनात्मकं स्वधर्मं युद्धं कुरु इति भावः। ‘नियतं कुरु कर्म त्व’मित्येवं पूर्वमुक्तत्वात् ॥५८॥
 
 [[९४३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Fixing thy heart in Me, thou shalt, by My Grace, cross over all difficulties; but if from egotism thou wilt not hear (Me), thou shalt perish.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मच्चित्त इति । मच्चित्तः सर्वदा ध्येयत्वेन सर्वत्र विषयत्वेन ऽवाऽहमेव परमात्मा चित्ते यस्य सःऽ । यद्वा सर्वात्मनि मय्येव चित्तं यस्य स मच्चित्तः सदा मदेकचित्तः सन् त्वं मत्प्रसादान्मदनुग्रहप्राप्तात्मविज्ञानात्सर्वदुर्गाणि सर्वाणि दुर्गाणि दुःखैनातिगन्तुमशक्यानि दुर्गाणि दुस्तराण्यविद्याकामकर्माणि । यद्वा सत्त्वरजस्तमांसि सकार्याणि जन्मजरामृत्युदुःखप्रवाहकारणानि तरिष्यसि । तानि तीर्त्वा विदेहमुक्तिसुखं प्राप्स्यसीत्यर्थः । एतेनेश्वरार्थं कर्म कुर्वाण एव तरति न त्वकुर्वाण इति सूचितं भवति । ननु कर्मणां द्रव्यसाध्यत्वेन हिंसाप्रधानत्वात्साधूनां हिंसाप्रधानकं कर्म कर्तुं न शक्यते । तत्रापि स्वजनवधलक्षणं युद्धं तु सुतरां कर्तुं न शक्यत एवेति सांख्यमतमनुसृत्याहंकारेण स्वधर्मवैमुख्यं न कर्तव्यमिति मुमुक्षोः स्वधर्मप्रवृत्तिमेव दृढीकर्तुमाक्षेपपूर्वकं स्वधर्मनिष्ठामेवार्जुनमङ्गीकारयति सार्धद्वयेन—अथेति । अथशब्दः पक्षान्तरारम्भार्थः । त्वमहंकाराच्छास्त्रान्तरज्ञानकृताभिनिवेशाच्चेतसा सर्वकर्माणीत्युक्तं मद्वचनं न श्रोष्यसि चेद्विधिमुल्लङ्घ्य यदि कर्म न करिष्यसीत्यर्थः । ततो विनङ्‌क्ष्यसि विनाशमेष्यसि । ऽअकृत्वा वैदिकं कर्म द्विजः पतनमृच्छतिऽ इति न्यायेन स्वधर्मत्यागात्पातित्यं प्राप्स्यसि । विध्युल्लङ्घनमेको दोषः स्वधर्मत्यागो द्वितीयः परधर्माश्रयस्तुतीयः पुरुषार्थभ्रंशश्चतुर्थः एवमनर्थपरम्परा स्यादित्यर्थः ।  
+तथापि नाहं योत्स्य इति चेन्न । तव संकल्पो व्यर्थ एव भविष्यति, स्वभावादपि कर्म कर्तव्यमेव स्यादिति स्वयमपि सांख्यमतावष्टम्भेन कर्मणोऽवश्यकर्तव्यतां प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मच्चित इति । मच्चित्तश्चेत् त्वं मत्प्रसादात् ज्ञानीतरैः सर्वैरपि दुस्तरत्वात् संसारस्य सर्वदुर्गाणि यद्वा सर्वाण्यपि सांसारिकाणि दुर्गाणि दुःखानि तरिष्यसि । विपर्यये विपरीतफलमाह—अथेति । अथ मच्चित्तत्वविपरीतपक्षे यदि त्वमहंकारात्पण्डितो ऽहमिति मदुक्तं न श्रोष्यसि तदा विनङ्क्ष्यसि पुरुषार्थात् भ्रश्यसे ।  
+विनङ्क्ष्यामि चेदपि बन्धुभिर्युद्धं न करोमीति मन्यमानमालक्ष्याह—
 </details>
 </details>
 
@@ -125,6 +148,11 @@ another's bidding;'
 <details><summary>जयतीर्थः</summary>
 
 ॥18.58॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+With thy mind fixed in Me thou shalt through My grace, get over all difficulties; or if from Ahankara thou wilt not listen to Me, thou shalt perish.
 </details>
 </details>
 
@@ -220,6 +248,18 @@ then indeed thou shalt be lost.
 मत्प्रसादात् by My grace; तरिष्यसि (thou) shalt overcome; अथ now; चेत्
 if; त्वम् thou; अहङ्कारात् from egoism; न not; श्रोष्यसि (thou) wilt hear; विनङ्क्ष्यसि (thou) shalt perish.Commentary When thy mind; O Arjuna; through onepointed devoion is fixed on Me; thou shalt by My grace cross over all difficulties and obstacles. But shouldst thou not take My teaching to heart and through pride disregard it; thou shalt be ruined.Difficulties Obstacles; snares; pitfalls; temptations on the spiritual path and various sorts of other difficulties of Samsara;
 diseases; etc.Egosim The idea that thou art a learned man. Thou shouldst not think I am independent. I know everything. I am a wise man. Why should I take the advice of another
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Fixing your mind on Me, you will overcome all difficulties through My grace. But if from self-conceit you do not listen to Me, you will perish.
+</details>
+
+<details><summary>Telang</summary>
+
+(Placing) your thoughts on me, you will cross over all difficulties by my favour.
+
+But if you will not listen through egotism, you will be ruined.
 </details>
 </details>
 

@@ -38,6 +38,13 @@ title_full = "218 रैवतक पर्वतके उत्सवमें
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Arjuna-vanavasa Parva continued)
+
+"Vaisampayana said, 'Then Arjuna of immeasurable prowess saw, one after another, all the sacred waters and other holy places that were on the shores of the western ocean. Vibhatsu reached the sacred spot called Prabhasa. When the invisible Arjuna arrived at that sacred and delightful region, the slayer of Madhu (Krishna) heard of it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कतिपयाहस्य तस्मिन् रैवतके गिरौ।  
@@ -88,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Madhava soon went there to see his friend, the son of Kunti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रासादै रत्नचित्रैश्च गिरेस्तस्य समन्ततः।  
@@ -134,6 +146,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Krishna and Arjuna met together and embracing each other enquired after each other's welfare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलंकृताः कुमाराश्च वृष्णीनां सुमहौजसाम्।  
@@ -161,6 +178,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those dear friends, who were none else than the Rishis Nara and Narayana of old, sat down. Vasudeva asked Arjuna about his travels, saying, 'Why, O Pandava art thou wandering over the earth, beholding all the sacred waters and other holy places?' Then Arjuna told him everything that had happened.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौराश्च पादचारेण यानैरुच्चावचैस्तथा ।  
@@ -185,6 +207,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 क्षीबो मधुमत्तः ॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततो हलधरः क्षीब इत्यत्र क्षीबः मत्त‌ः । ऽमत्ते शौण्डोत्कटक्षीबाऽ इत्यमरः ।
 </details>
 </details>
 
@@ -216,6 +243,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing everything, that mighty hero of Vrishni's race said, 'This is as it should be.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रौक्मिणेयश्च साम्बश्च क्षीबौ समरदुर्मदौ।  
@@ -240,6 +272,15 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Krishna and Arjuna having sported as they liked, for some time at Prabhasa, went to the Raivataka mountain to pass some days there. Before they arrived at Raivataka, that mountain had, at the command of Krishna been well-adorned by many artificers. Much food also had, at Krishna's command, been collected there. Enjoying everything that had been collected there for him, Arjuna sat with Vasudeva to see the performances of the actors and the dancers. Then the high-souled Pandava, dismissing them all with proper respect, laid himself down on a well-adorned and excellent bed. As the strong-armed one lay on that excellent bed, he described unto Krishna everything about the sacred waters, the lakes and the mountains, the rivers and the forests he had seen. While he was speaking of these, stretched upon that celestial bed, sleep, O Janamejaya, stole upon him. He rose in the morning, awakened, by sweet songs and melodious notes of the Vina (guitar) and the panegyrics and benedictions of the bards. After he had gone through the necessary acts and ceremonies, he was affectionately accosted by him of the Vrishni race. Riding upon a golden car, the hero then set out for Dwaraka, the capital of the Yadavas. And, O Janamejaya, for honouring the son of Kunti, the city of Dwaraka, was well-adorned, even all the gardens and houses within it. The citizens of Dwaraka, desirous of beholding the son of Kunti, began to pour eagerly into the public thoroughfares by hundreds of thousands. In the public squares and thoroughfares, hundreds and thousands of women, mixing with the men, swelled the great crowd of the Bhojas, the Vrishnis, and the Andhakas, that had collected there. Arjuna was welcomed with respect by all the sons of Bhojas, the Vrishnis, and the Andhakas. And he, in his turn, worshipped those that deserved his worship, receiving their blessings. The hero was welcomed with affectionate reception by all the young men of the Yadava tribe. He repeatedly embraced all that were equal to him in age. Wending then to the delightful mansion of Krishna that was filled with gems and every article of enjoyment, he took up his abode there with Krishna for many days.'"
+
+(Subhadra-harana Parva)
+
+"Vaisampayana said, 'O best of monarchs, within a few days after this, there commenced on the Raivataka mountain, a grand festival of the Vrishnis and the Andhakas. At the mountain-festival of the Bhojas, the Vrishnis and the Andhakas, the heroes of those tribes began to give away much wealth unto Brahmanas by thousands. The region around that hill, O king was adorned with many a mansion decked with gems and many an artificial tree of gaudy hue. The musicians struck up in concert and the dancers began to dance and the vocalists to sing. And the youth of the Vrishni race, endued with great energy, adorned with every ornament, and riding in their gold-decked cars, looked extremely handsome. The citizens, some on foot and some in excellent cars, with their wives and followers were there by hundreds and thousands. And there was the lord Haladhara (Valarama), roving at will, hilarious with drink, accompanied by (his wife) Revati, and followed by many musicians and vocalists. There came Ugrasena also, the powerful king of he Vrishni race, accompanied by his thousand wives and followed by sweet singers. And Raukmineya and Shamva also, ever furious in battle, roved there, excited with drink and adorned with floral wreaths of great beauty and with costly attires, and disported themselves like a pair of celestials. And Akrura and Sarana and Gada, and Vabhru, and Nisatha, and Charudeshna, and Prithu, Viprithu, and Satyaka, and Satyaki, and Bhangakara, and Maharava, and Hardikya, and Uddhava, and many others whose names are not given, accompanied by their wives that followed by bands of singers, adorned that mountain-festival.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्रूरः सारणश्चैव गदो बभ्रुर्विदूरथः।  
@@ -254,6 +295,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 अक्रूर, सारण, गद, बभ्रु, विदूरथ, निशठ, चारुदेष्ण, पृथु, विपृथु, सत्यक, सात्यकि, भंगकार, महारव, हृदिकपुत्र कृतवर्मा, उद्धव और जिनका नाम यहाँ नहीं लिया गया है, ऐसे अन्य यदुवंशी भी सब-के-सब अलग-अलग स्त्रियों और गन्धर्वोंसे घिरे हुए रैवतक पर्वतके उस उत्सवकी शोभा बढ़ा रहे थे॥१०—१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गन्धर्वैश्च पृथक् पृथक् इत्यत्र गन्धर्वैः अश्वैः । ऽअर्वा गन्धर्वोऽश्वऽ इति हलः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -263,6 +309,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When that delightful festival of immense grandeur commenced, Vasudeva and Partha went about, together, beholding everything around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +335,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While wandering there, they saw the handsome daughter of Vasudeva, Bhadra by name, decked with every ornament, in the midst of her maids.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र चङ्‌क्रममाणौ तौ वसुदेवसुतां शुभाम्।  
@@ -303,6 +359,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As soon as Arjuna beheld her he was possessed by the god of desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +385,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O Bharata, that tiger among men, Krishna, observing Partha contemplate her with absorbed attention, said with a smile, 'How is this? Can the heart of one that rangeth the woods be agitated by the god of desire?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रवीत् पुरुषव्याघ्रः प्रहसन्निव भारत।  
@@ -344,6 +410,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is my sister, O Partha, and the uterine sister of Sarana. Blest be thou, her name is Bhadra and she is the favourite daughter of my father. Tell me if thy heart is fixed upon her, for I shall then speak to my father myself.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +449,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna answered, 'She is Vasudeva's daughter and Vasudeva's (Krishna) sister; endued with so much beauty, whom can she not fascinate? If this thy sister, this maid of the Vrishni race, becometh my wife, truly may I win prosperity in everything.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुहिता वसुदेवस्य वासुदेवस्य च स्वसा।  
@@ -408,6 +484,11 @@ _अर्जुनने कहा—_ यह वसुदेवजीकी �
 
 सखे! यदि यह वृष्णिकुलकी कुमारी और आपकी बहिन सुभद्रा मेरी रानी हो सके तो निश्चय ही मेरा समस्त कल्याणमय मनोरथ पूर्ण हो जाय॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृतमेव तु कल्याणम् इत्यत्र यदि अस्याः कल्याणमेव कृतं तर्हि ममसर्वमभीष्टं भवेत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -417,6 +498,11 @@ _अर्जुनने कहा—_ यह वसुदेवजीकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me, O Janardana, by what means I may obtain her. To get her I will achieve anything that is achievable by man.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +540,11 @@ _अर्जुनने कहा—_ यह वसुदेवजीकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva answered, 'O bull amongst men, self-choice hath been ordained for the marriage of Kshatriyas. But that is doubtful (in its consequences), O Partha, as we do not know this girl's temper and disposition.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयंवरः क्षत्रियाणां विवाहः पुरुषर्षभ।  
@@ -469,6 +560,11 @@ _भगवान् श्रीकृष्ण बोले—_ नरश्र
 
 स्वभावस्यानिमित्ततः स्त्रीचित्तस्य शौर्यपाण्डित्याद्यनपेक्षत्वात् । स्त्रियो ह्यपरीक्षितेपि पुंसि आपाततो रमणीये सद्यः सकामा भवन्तीति भावः ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वभावस्य निमित्तत इत्यत्र स्वभावस्य सन्न्यासस्वभावस्य निमित्ततः कारणात् स च स्वयंवरः संशयितः संशयं प्राप्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -478,6 +574,11 @@ _भगवान् श्रीकृष्ण बोले—_ नरश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the case of Kshatriyas that are brave, a forcible abduction for purposes of marriage is applauded, as the learned have said.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +599,11 @@ _भगवान् श्रीकृष्ण बोले—_ नरश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore O Arjuna, carry away this my beautiful sister by force, for who knows what she may do at a self-choice.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +626,11 @@ _भगवान् श्रीकृष्ण बोले—_ नरश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Krishna and Arjuna, having thus settled as to what should be done sent some speedy messengers unto Yudhishthira at Indraprastha, informing him of everything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +657,11 @@ _भगवान् श्रीकृष्ण बोले—_ नरश्र
 
 अनुज्ञातवान् ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विनिश्चित्येतिकृत्यताम् इत्यत्र इतिकृत्यतां प्रतिकर्तव्यताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -555,6 +671,11 @@ _भगवान् श्रीकृष्ण बोले—_ नरश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The strong-armed Yudhishthira, as soon as he heard it, gave his assent to it.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +701,11 @@ _भगवान् श्रीकृष्ण बोले—_ नरश्र
 <details><summary>सूचना (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 (दाक्षिणात्य अधिक पाठका १ श्लोक मिलाकर कुल २६ श्लोक हैं)
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृतकृत्याः स्म शक्यत इत्यत्र वयं कृतकृत्याः स्म । अर्जुनः कर्त्तैवं, २ इदं कार्यं तेन कर्तुं शक्यते इति अनुजैः सार्धमुक्त्वा प्रीतिमुपेयिवानिति योजना ॥
 </details>
 </details>
 

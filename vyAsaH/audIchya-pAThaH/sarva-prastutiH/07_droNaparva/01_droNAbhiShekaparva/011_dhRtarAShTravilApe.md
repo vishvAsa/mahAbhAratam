@@ -29,6 +29,11 @@ title_full = "011 धृतराष्ट्रका भगवान् श्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Hear, O Sanjaya, the celestial feats of Vasudeva, feats that Govinda achieved and the like of which no other person hath ever been able to achieve.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु दिव्यानि कर्माणि वासुदेवस्य संजय।  
@@ -54,6 +59,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whilst being brought up, O Sanjaya, in the family of the cowherd (Nanda), that high-souled one, while yet a boy, made the might of his arms known to the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवर्धता गोपकुले बालेनैव महात्मना।  
@@ -73,6 +83,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even then he slew Hayaraja, living in the woods (on the shores) of the Yamuna, who was equal to (the celestial steed) Uchchaisravas in strength and the wind itself in speed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In childhood, he also slew with his two bare arms, the Danava, in the form of a bull, of terrible deeds, and risen like Death himself unto all the kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानवं घोरकर्माणं गवां मृत्युमिवोत्थितम्।  
@@ -118,6 +138,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of eyes like the lotus petals, he also slew the mighty Asuras named Pralamva, and Naraka, and Jambha, and Pitha, as also Mura, that terror of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +170,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And so also Kansa of mighty energy, who was, besides, protected by Jarasandha, was, with all his followers, slain in battle by Krishna aided by his prowess alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा कंसो महातेजा जरासंधेन पालितः।  
@@ -171,6 +201,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With Valadeva as his second, that slayer of foes, viz., Krishna, consumed in battle, with all his troops, the king of the Surasenas, viz., Sunaman, of great activity and prowess in battle, the lord of a full Akshauhini, and the valiant second brother of Kansa, the king of the Bhojas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +251,13 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The highly wrathful regenerate Rishi (gratified with the adoration) gave him boons.
+
+Of eyes like the lotus petals, and endued with great bravery, Krishna, vanquishing all the kings at a self-choice, bore away the daughter of the king of the Gandharas. Those angry kings, as if they were horses by birth, were yoked unto his nuptial car and were lacerated with the whip.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा गान्धारराजस्य सुतां वीरः स्वयंवरे।  
@@ -237,6 +279,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty-armed Janardana also caused Jarasandha, the lord of a full Akshauhini of troops, to be slain through the instrumentality of another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +309,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty Krishna also slew the valiant king of Chedis, that leader of kings, as if he were some animal, on the occasion of the latter's disputing about the Arghya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +341,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Putting forth his prowess, Madhava hurled unto the sea the Daitya city called Saubha, (moving) in the skies, protected by Salwa, and regarded as impregnable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौभं दैत्यपुरं खस्थं शाल्वगुप्तं दुरासदम्।  
@@ -315,6 +372,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Angas, the Vangas, the Kalingas, the Magadhas, the Kasis, the Kosalas, the Vatsyas, the Gargyas, the Karushas and the Paundras,--all these he vanquished in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गान् वङ्गान् कलिङ्गांश्च मागधान् काशिकोसलान्।  
@@ -338,6 +400,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Avantis, the Southerners, the Mountaineers, the Daserakas, the Kasmirakas, the Aurasikas, the Pisachas, the Samudgalas, the Kamvojas, the Vatadhanas, the Cholas, the Pandyas, O Sanjaya, the Trigartas, the Malavas, the Daradas difficult of being vanquished, the Khasas arrived from diverse realms, as also the Sakas, and the Yavanas with followers, were all vanquished by him of eyes like lotus-petals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +440,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In days of old, penetrating into the very sea, he vanquished in battle Varuna himself in those watery depths, surrounded by all kinds of aquatic animals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविश्य मकरावासं यादोगणनिषेवितम् ।  
@@ -392,6 +464,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slaying in battle (the Danava named) Panchajanya living in the depths of Patala, Hrishikesa obtained the celestial conch called Panchajanya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +490,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty Kesava, accompanied by Partha, having gratified Agni at Khandava, obtained his invincible weapon of fire, viz., his discus (called Sudarsana).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खाण्डवे पार्थसहितस्तोषयित्वा हुताशनम् ।  
@@ -433,6 +515,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Riding on Vinata's son and frightening (the denizens of) Amaravati, the heroic Krishna brought from Mahendra himself (the celestial flower called) Parijata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैनतेयं समारुह्य त्रासयित्वामरावतीम् ।  
@@ -452,6 +539,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowing Krishna's prowess, Sakra quietly bore that act.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +585,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We have never heard that there is any one among the kings who has not been vanquished by Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च भक्त्या प्रसन्नोऽहमद्राक्षं कृष्णमीश्वरम्।  
@@ -518,6 +615,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That exceedingly wonderful feat also, O Sanjaya, which the lotus-eyed one performed in my court, who else is capable of performing it? And since, humbled by devotion, I was suffered to behold Krishna as the Supreme Lord; everything (about that feat) is well-known to me, myself having witnessed it with my own eyes, O Sanjaya, the end can never be seen of the (infinite) achievements of Hrishikesa. of great energy and great intelligence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +647,13 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gada, and Samva, and Pradyumna, and Viduratha, and Charudeshna, and Sarana, and Ulmukha, and Nisatha, and the valiant Jhilivabhru, and Prithu, and Viprithu, and Samika, and Arimejaya,--these and other mighty Vrishni heroes, accomplished in smiting, will, standing on the field of battle, take up their position in the Pandava host, when summoned by that Vrishni hero, viz., the high-souled Kesava. Everything (on my side) will then be in great danger.
+
+Even this is what I think.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा गदश्च साम्बश्च प्रद्युम्नोऽथ विदूरथः।  
@@ -571,6 +680,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there where Janardana is, there will be the heroic Rama, equal in strength to ten thousand elephants, resembling the Kailasa peak, decked with garlands of wild flowers, and armed with the plough.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागायुतबलो वीरः कैलासशिखरोपमः ।  
@@ -590,6 +704,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Vasudeva, O Sanjaya, whom all the regenerate ones describe as the Father of all, will that Vasudeva fight for the sake of the Pandavas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,6 +730,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son, O Sanjaya, if he puts on his armour for the sake of the Pandavas, there is none amongst us who can be his antagonist.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स यदा तात संनह्येत् पाण्डवार्थाय संजय।  
@@ -630,6 +754,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the Kauravas happen to vanquish the Pandavas, he, of the Vrishni race, will then, for the sake of the latter, take up his mighty weapon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +780,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that tiger among men, that mighty-armed one, slaying then all the kings in battle as also the Kauravas, will give away the whole earth to Kunti's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वान् नरव्याघ्रो हत्वा नरपतीन् रणे।  
@@ -670,6 +804,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What car will advance in battle against that car which has Hrishikesa for its driver and Dhananjaya for its warrior?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -691,6 +830,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kurus cannot, by any means, gain victory. Tell me, then everything about how the battle took place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न केनचिदुपायेन कुरूणां दृश्यते जयः।  
@@ -711,6 +855,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arjuna is Kesava's life and Krishna is always victory; in Krishna is always fame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनः केशवस्यात्मा कृष्णोऽप्यात्मा किरीटिनः।  
@@ -730,6 +879,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In all the worlds, Vibhatsu is invincible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +911,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In Kesava are infinite merits in excess. The foolish Duryodhana, who doth not know Krishna or Kesava, seems, through Destiny, to have Death's noose before him. Alas, Duryodhana knows not Krishna of Dasarha's race and Arjuna the son of Pandu. These high-souled ones are ancient gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोहाद् दुर्योधनः कृष्णं यो न वेत्तीह केशवम्।  
@@ -776,6 +935,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are even Nara and Narayana. On earth they are seen by men as;
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -797,6 +961,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+two separate forms, though in reality they are both possessed but by one soul. With the mind alone, that invincible pair, of world-wide fame, can, if only they wish it, destroy this host. Only, in consequence of their humanity they do not wish it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +994,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a change of the Yuga, the death of Bhishma, O child, and the slaughter of the high-souled Drona, overturn the senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगस्येव विपर्यासो लोकानामिव मोहनम् ॥ ४३ ॥  
@@ -851,6 +1025,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, neither by Brahmacharya, nor by the study of the Vedas, nor by (religious) rites, nor by weapons, can any one prevent death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्येव ब्रह्मचर्येण न वेदाध्ययनेन च ॥ ४४ ॥  
@@ -876,6 +1055,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing of the slaughter of Bhishma and Drona, those heroes accomplished in weapons, respected by all the worlds, and invincible in battle, why O Sanjaya, do I yet live? In consequence of the death of Bhishma and Drona, O Sanjaya, we will henceforth have to live as dependants on that prosperity beholding which in Yudhishthira we had before been so jealous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -929,6 +1113,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, this destruction of the Kurus hath come in consequence only of my acts. O Suta, in killing these that are ripe for destruction, the very straw becomes thunderbolt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्कृते चाप्यनुप्राप्तः कुरूणामेष संक्षयः ॥ ४७ ॥  
@@ -954,6 +1143,11 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That prosperity is without end in this; world which Yudhishthira is about to obtain--Yudhishthira through whose wrath both Bhishma and Drona have fallen. In consequence of his very disposition, hath Righteousness gone over to the side of Yudhishthira, while it is hostile to my son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1006,6 +1200,13 @@ _धृतराष्ट्र बोले—_ संजय! वसुदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, time, so cruel, that hath now come for the destruction of all, cannot be overcome.
+
+Things calculated in one way, O son, even by men of intelligence, become otherwise through Destiny. This is what I think. Therefore, tell me everything that has taken place during the progress of this unavoidable and dreadful calamity productive of the most sorrowful reflection incapable of being crossed over (by us).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

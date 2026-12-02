@@ -31,6 +31,11 @@ title_full = "133 अष्टावक्रका द्वारपाल त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Ashtavakra said, 'When no Brahmana is met with on the way, the way belongeth to the blind, the deaf, the women, carriers of burden, and the king respectively. But when a Brahmana is met with on the way, it belongeth to him alone.' Thereupon the king said, 'I give the privilege to enter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्धस्य पन्था बधिरस्य पन्थाः  
@@ -65,6 +70,11 @@ _अष्टावक्र बोले—_ राजन्! जबतक ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, go in by whatever way thou likest. No fire ever so small is to be slighted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पन्था अयं तेऽद्य मयातिदिष्टो  
@@ -94,6 +104,11 @@ _राजाने कहा—_ ब्राह्मणकुमार! ल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even Indra himself boweth unto the Brahmanas.' At this Ashtavakra said, 'We have come, O ruler of men, to witness thy sacrificial ceremony and our curiosity, O king, is very great. And we have come here as guests. We want the permission of thy order (to enter).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तौ स्व यज्ञं नृप संदिदृक्षू  
@@ -118,6 +133,11 @@ _अष्टावक्र बोले—_ राजन्! हम दोन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O son of Indradyumna, we have come, desirous of seeing the sacrifice, and to meet king Janaka and speak to him. But thy warder obstructs us and for this our anger burneth us like fever.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐन्द्रद्युम्ने यज्ञदृशाविहावां  
@@ -135,6 +155,11 @@ _अष्टावक्र बोले—_ राजन्! हम दोन�
 
 ऐन्द्रद्युम्ने हे जनक ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न तैः क्रोधाद्व्याधिना चोत्तमेन इत्यत्र विशेषेण आधिः मनस्सन्तापो व्याधिः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +176,11 @@ _अष्टावक्र बोले—_ राजन्! हम दोन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The warder said, 'We carry out the orders of Vandin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +249,11 @@ _अष्टावक्र बोले—_ द्वारपाल! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen to what I have to say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुश्रूषवश्चापि जितेन्द्रियाश्च  
@@ -276,6 +311,11 @@ _द्वारपालने कहा—_ ब्राह्मणकुम�
 
 वेद जानीते यदि तर्हि ईरय। जुष्टां मुनिसेविताम् । एकमेव अक्षरं ब्रह्म प्रतिपाद्यं यस्यां ताम् एकाक्षरां बहुरूपां मन्त्रार्थवादादिरूपाम् । विराजं विशेषेण कर्मकाण्डादाधिक्येन राजमानाम् । अङ्गेति सम्बोधने ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सरस्वतीमीरय इत्यत्र सरस्वतीं ओंकाररूपामिति भावः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +332,11 @@ _द्वारपालने कहा—_ ब्राह्मणकुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Lads are not permitted to enter here and it is only the learned old Brahmanas that are allowed to enter.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +355,11 @@ _अष्टावक्र बोले—_ द्वारपाल! के�
 
 शाल्मलेरष्ठीलाशाल्मलिफलान्तर्गतग्रन्थिः । स हि केवलतूलमयत्वान्निःसारः। अतो देहवृद्धिर्व्यर्था । अल्पकायः कृशः ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शाल्मली सम्प्रवृद्धा इत्यत्र शाल्मलि इति कण्टकितः स्थूलो वृक्ष विशेषः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +376,13 @@ _अष्टावक्र बोले—_ द्वारपाल! के�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ashtavakra said. 'If this be the condition, O warder, that the door is open to those only that are old, then we have a right to enter. We are old and we have observed sacred vows and are in possession of energy proceeding from the Vedic lore. And we have served our superiors and subdued our passions--and have also won proficiency in knowledge.
+
+It is said that even boys are not to be slighted,--for a fire, small though it be, burneth on being touched.' The warder replied, 'O young Brahmana, I consider you a boy, and therefore recite, if you know, the verse demonstrating the existence of the Supreme Being, and adored by the divine sages, and which, although composed of one letter, is yet multifarious. Make no vain boast. Learned men are really very rare.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +411,11 @@ _द्वारपालने कहा—_ बालक बड़े-बू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ashtavakra said, 'True growth cannot be inferred from the mere development of the body, as the growth of the knots of the Salmali tree cannot signify its age. That tree is called full-grown which although slender and short, beareth fruits. But that which doth not bear fruits, is not considered as grown.' The warder said, 'Boys receive instruction from the old and they also in time grow old. Knowledge certainly is not attainable in a short time. "Wherefore then being a child, dost thou talk like an old man?' Then Ashtavakra said, 'One is not old because his head is gray.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तेन स्थविरो भवति येनास्य पलितं शिरः।  
@@ -373,6 +435,11 @@ _अष्टावक्र बोले—_ अमुक व्यक्ति
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the gods regard him as old who, although a child in years, is yet possessed of knowledge. The sages have not laid down that a man's merit consists in years, or gray hair, or wealth, or friends.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +466,11 @@ _अष्टावक्र बोले—_ अमुक व्यक्ति
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To us he is great who is versed in the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिदृक्षुरस्मि सम्प्राप्तो बन्दिनं राजसंसदि।  
@@ -424,6 +496,13 @@ _अष्टावक्र बोले—_ अमुक व्यक्ति
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have come here, O porter, desirous of seeing Vandin in the court. Go and inform king Janaka, who hath a garland of lotuses on his neck, that I am here. Thou shalt to-day see me enter into a dispute with the learned men, and defeat Vandin in a controversy.
+
+And when others have been silenced, the Brahmanas of matured learning and the king also with his principal priests, bear witness to the superior or the inferior quality of my attainments.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रष्टास्यद्य वदतोऽस्मान् द्वारपाल मनीषिभिः।  
@@ -445,6 +524,11 @@ _अष्टावक्र बोले—_ अमुक व्यक्ति
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The warder said, 'How canst thou, who art but in thy tenth year, hope to enter into this sacrifice, into which learned and educated men only are admitted?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,6 +559,11 @@ _अष्टावक्र बोले—_ अमुक व्यक्ति
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, however, try some means for thy admittance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं यज्ञं दशवर्षो विशेस्त्वं  
@@ -503,6 +592,11 @@ _द्वारपालने कहा—_ जहाँ सुशिक्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou also try thyself'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +627,11 @@ _द्वारपालने कहा—_ जहाँ सुशिक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ashtavakra then addressing the king said, 'O king, O foremost of Janaka's race, thou art the paramount sovereign and all power reposeth in thee. In times of old, king Yayati was the celebrator of sacrifices. And in the present age, thou it is that art performer thereof.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भो भो राजञ्जनकानां वरिष्ठ  
@@ -562,6 +661,11 @@ _अष्टावक्र बोले—_ राजन्! आप जनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We have heard that the learned Vandin, after defeating (in controversy) men expert in discussion, causeth them to be drowned by faithful servants employed by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृद्धान् बन्दी वादविदो निगृह्य  
@@ -585,6 +689,11 @@ _अष्टावक्र बोले—_ राजन्! आप जनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing this, I have come before these Brahmanas, to expound the doctrine of the unity of the Supreme Being.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -626,6 +735,11 @@ _अष्टावक्र बोले—_ राजन्! आप जनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Where is now Vandin? Tell me so that I may approach him, and destroy him, even as the sun destroyeth the stars. Thereupon the king said, 'Thou hopest, O Brahmana, to defeat Vandin, not knowing his power of speech. Can those who are familiar with his power, speak as thou dost? He hath been sounded by Brahmanas versed in the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशंससे बन्दिनं वै विजेतु-  
@@ -649,6 +763,11 @@ _राजा बोले—_ ब्राह्मणकुमार! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hopest to defeat Vandin, only because thou knowest not his powers (of speech).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +798,17 @@ _राजा बोले—_ ब्राह्मणकुमार! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many a Brahmana hath waned before him, even as the stars before the sun.
+
+Desirous of defeating him, people proud of their learning, have lost their glory on appearing before him, and have retired from his presence, without even venturing to speak with the members of the assembly.' Ashtavakra said, 'Vandin hath never entered into disputation with a man like myself, and it is for this only that he looketh upon himself as a lion, and goeth about roaring like one. But to-day meeting me he will lie down dead, even like a cart on the highway, of which the wheels have been deranged.' The king said, 'He alone is a truly learned man who understandeth the significance of the thing that hath thirty divisions, twelve parts twentyfour joints, and three hundred and sixty spokes.' Ashtavakra said, 'May that ever-moving wheel that hath twentyfour joints, six naves, twelve peripheries, and sixty spokes protect thee! ' The king said, 'Who amongst the gods beareth those two which go together like two mares (yoked to a car), and sweep like a hawk, and to what also do they give birth?' Ashtavakra said, 'May God, O king, forfend the presence of these two in thy house; aye, even in the house of thine enemies. He who appeareth, having for his charioteer the wind, begetteth them, and they also produce him.' Thereupon the king said, 'What is that doth not close its eyes even while sleeping; what is it that doth not move, even when born; what is it that hath no heart;
+
+and what doth increase even in its own speed?' Ashtavakra said, 'It is a fish that doth not close its eye-lids, while sleeping; and it is an a egg that doth not move when produced; it is stone that hath no heart; and it is a river that increase in its own speed.'
+
+"The king said, 'It seemeth, O possessor of divine energy, that thou art no human being. I consider thee not a boy, but a matured man; there is no other man who can compare with thee in the art of speech. I therefore give thee admittance. There is Vandin.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -731,6 +861,11 @@ _अष्टावक्र बोले—_ महाराज! अभी ब�
 
 निहतः निर्जितः शेष्यते प्रसुप्तपुरुषवज्जडो भविष्यति ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शेष्यतेऽद्य मया इयत्र शेष्यते शयनं करिष्यति ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -760,6 +895,11 @@ _तब राजाने परीक्षा लेनेके लिये
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ब्रह्माद्वैतं कथयितुमागतोऽस्मीति प्रतिजानानमष्टावक्रं प्रति पृच्छति राजा त्रिंशकेति । उभयतस्तीक्ष्णाग्राभिः षड्भिः शलाकाभिरेकस्मिन् शङ्कौ प्रोतमध्याभिः पृथगन्ताभिर्द्वादशारं षण्नाभिचक्रं जायते । तत्र द्वादशराशयः अराः राशिद्वयात्मानः षडृतवो नाभयः एकैकस्मिन् राशौ त्रिंशस्त्रिंशदंशाः तदेतद्भचक्रं षष्ट्या नाडीभिः परिवर्तते । अस्य षष्ट्यधिकशतत्रयपरिवर्तैः सावनः संवत्सरो भवति । अस्मिंश्चक्रे कुलालचक्रवत् प्रदक्षिणमावर्तमाने पिपीलिकापङ्क्तिवत् प्रतीपं सूर्यादयः परिभ्रमन्ति । तत्र चन्द्रस्य सप्तविंशत्यहोरात्रैर्भगणभोगः । सूर्यस्य सपादपञ्चषष्ट्यधिकेनाह्नां शतत्रयेण स एव सौरः संवत्सरः । अस्मिन् चक्रे स्वस्वगत्या गच्छतोः सूर्यचन्द्रयोर्यदात्यन्तं विप्रकर्षस्तदा पौर्णमासी । यदात्यन्तं सन्निकर्षस्तदा दर्शः ते द्वे पर्वणी । एवं चतुर्विंशत्या पर्वभिः चतुःपञ्चादशदधिकेनाह्नां शतत्रयेण चान्द्रः संवसरः तत्रायं पृच्छति त्रयाणामपि पृथक्कर्मसु विनियोगात् । तथा चोक्तं माधवे 'अब्दः पञ्चविधश्चान्द्रो व्रतादौ तिलकादिके । सुजन्मादिव्रते सौरो गोसत्रादिषु सावनः' इति । त्रिंशकद्वादशांशस्य त्रिंशतो गणस्त्रिंशकः ते एव द्वादशसङ्ख्याका अंशा यस्येति सौरसंवत्सरप्रश्नः । चतुर्विंशतिपर्वण इति चान्द्रस्य । त्रीणि षष्ट्या सहितानि शतान्यरा यस्येति सावनस्य । त्रिविधस्यास्य कालचक्रस्य योऽर्थं प्रयोजनं वेद स परः कविः उत्कृष्टः क्रान्तदर्शी ॥२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+षण्णाभेर्द्वादशा(क्ष)रस्य इति श्लोकस्यायमर्थः षण्णाभेः षडृत्वाख्यनाभेः, द्वादशा(क्ष)रस्य द्वादशमासाख्या(क्ष)रसहितस्य, द्वादशामावास्याः द्वादश पौर्णमास्यश्चेति चतुर्विंशतिपर्वणः, त्रिषष्टिशतारस्य षष्टिसहितत्रिशतदिवसाख्यारसहितस्य कालचक्रस्येत्यर्थः ।
 </details>
 </details>
 
@@ -791,6 +931,11 @@ _अष्टावक्र बोले—_ राजन्! जिसमे�
 
 इति पृष्टोऽपर आह उत्तरं षण्नाभीति । विशेषार्थोक्त्या विद्वत्ताप्रकाशः शेषोऽनुवादः। प्रधयो मासाः राशयो वा । तेषु हि त्रिंशदहोरात्रा अंशा वा प्रत्येकं प्रत्येकं प्रधीयन्ते । चक्रं पातु अस्मिन् काले यथाकालं विहितो धर्मस्त्वां पात्वित्यर्थः । एतेन धर्मस्य श्रेयः साधनत्वं विधीयते। केवलकालज्ञानस्यापुरुषार्थत्वात् । मानान्तरानवगतं प्रयोजनवदर्थं प्रतिपादयद्धि शास्त्रं भवति । अन्यथा शास्त्रत्वव्याघातः । एवमन्यत्रापि विधानं द्रष्टव्यम्। 'राशिस्त्रिंशल्लवस्तान् द्विषडनुपततार्केण सौरोब्द इष्टः सोमेष्विष्टौ तु चान्द्री शरदपि च चतुर्विंशकात्पर्वणां स्यात् । गोसत्रे सावनोऽब्दो गगनरसगुणै रात्र्यहैराशियुग्मादृत्वाख्यश्चर्तुयाजां स्वसमयविहिताः श्रेयसे स्युर्मखाग्य्राः’॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सदागति सदा परिभ्रमणवत् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -821,6 +966,11 @@ _राजाने पूछा—_ जो दो घोड़ियोंक�
 
 रथसंयुक्ते अश्वे इव सहचारिण्यौ श्येनपाते श्येनवदकस्मात् पतनशीले ये उभे वर्तते । दिवौकसां देवानां मध्ये तयोः सम्बन्धिनं गर्भं को धत्ते । कस्य गर्भे ते उत्पद्येते कं च जनयत इत्यर्थः॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+बडवे इव सम्पृक्त इत्यत्र शैन्ये उत्तरायणदक्षिणायनाख्ये दिवौकसां पाते सन्निपते स्तः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -850,6 +1000,11 @@ _अष्टावक्र बोले—_ राजन्! वे दोन�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 उत्तरं तयोर्नामाप्यमङ्गलमिति मत्वापरोक्षेण निर्दिशति । ते उभे अधिदैवं विद्युदशनी । अध्यात्मं दुःखमृत्यू । विद्युदर्चिरशनिरङ्गारा इति पञ्चाग्निविद्यायां तयोर्भेदेन व्यपदेशात् । क्रमादाकाशेन देहेन च रथेन वडवे इव नित्यसंयुक्ते श्येनपाते च ते तव गृहे मा स्म स्यातां राजन् तव शात्रवाणामपि गृहे मा स्म स्यातामित्यत्यन्तामङ्गलत्वं तयोर्दर्शितम् । वातसारथिर्मेघो मनश्च आगन्ता-आकाशाद्वृष्ट्यर्थं सुषुप्त्याख्यात्कारणात् कर्मफलभोगार्थम् उदेष्यन् ते उभे पूर्वोक्ते विद्युदशनी दुःखमृत्यू च गर्भे धत्त इत्येकमुत्तरम् । ते च तमेव वातसारथिं वैद्युतमग्निं मनश्च सुषुचतुरित्यपरम् । यथा धूमज्योतिरादिसन्निपातरूपत्वादग्निरूपो मेघोऽग्निमेव विद्युदादिद्वारा सूते । एवं मनःप्रभवौ दुःखमृत्यू स्ववासनारूपेण मनसः कारणे भवतः । तथा च बीजाङ्कुरवन्मनसः दुःखादेश्च हेतुहेतुमद्भावान्मनसो लयो दुःखाभावार्थमभ्यसनीय इत्यर्थः । एतेन 'अश्ना पिनद्धं मधुपर्यपश्यन्मत्स्यं न दीन उदनिक्षियन्तम्' इति मन्त्रवर्ण उपबृंहितः । अश्ना अशनवता जलं शोषयता मेघेन विषयान् भुञ्जानेन मनसा वा मधुसलिलं तद्वदेकरसं ब्रह्म वा पिनद्धमाच्छादितम्। मनसो दुःखहेतुत्वं दृष्टान्तमुखेनाह मत्स्यमिति । नेत्युपमार्थो निपातः । दीनेऽल्पे उदनि उदके क्षियन्तं निवसन्तं मत्स्यं न मीनमिवाकुलमित्यर्थः । क्षियन्तमित्यस्यैव वा क्लिश्यमानमित्यर्थः। 'हृन्मेघो दुःखमृत्यू तडिदशनिसमे श्येनवच्छीघ्रपाते नित्योद्बद्धे रथेश्वे इव करणसुराधीश्वरः प्राज्ञ खोत्थः । स्वे गर्भे धत्त एनं सुषुवतुरितरे वासनातन्तुजन्यां चेतः शाटीं निरुन्ध्यादसुपवनवशां विश्वाचित्रां मुमुक्षुः’ ॥२७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मा स्म भूः स्वगृह इत्यत्र हे राजन् स्वगृह एव मा स्म भूः । किन्तु शात्रवाणामपि संहर्ताऽभूः इति राज्नः स्तुतिः । उत्तरमाह- वातसारथिः निदाघकालीनोऽग्निः आहर्ता गर्भाहर्ता । उत्तरायणनिदाघकाले सूर्यकिरणैः जलानां निदाधान्तर्निवेशनादिति भावः । उभे मिलित्वा कं वर्षधारारूपं जलं सुषुवतुः ।
 </details>
 </details>
 
@@ -888,6 +1043,11 @@ _राजाने पूछा—_ सोते समय कौन नेत�
 
 स्वप्नङिति स्वपितृषोर्नजिङिति । जकरान्तस्य स्वप्नजशब्दस्य स्वप्नावस्थावद्वाचित्वम् । सुषुप्त्यवस्थां प्राप्तं किं न निमिषति लुप्तदृङ् न भवतीति प्रश्नार्थः ॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+किंस्वित्सुप्तम् इत्यत्र अण्डजातं पक्षिकुलीनम् उत्पति ऊर्ध्वं पतनवत् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -917,6 +1077,11 @@ _अष्टावक्र बोले—_ मछली सोते सम�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तद्यथा महान्मत्स्य उभे कूले अनुसञ्चरतीत्यादिश्रुत्या मत्स्योपमितश्चिद्रूपः पुरुषो जाग्रत्स्वप्नयोरिह परलोकयोश्च सञ्चरणेन श्रान्तः मत्स्य इव कूलद्वयसञ्चारेण सुप्तिप्रलययोः कार्यकारणसङ्घातस्य निखिलप्राणनादिशक्त्युपरमेऽनुपरतदृक्शक्तिरेक एवास्ते । न हि द्रष्टुर्दृष्टेर्विपरिलोपो विद्यते विनाशित्वादिति श्रुतेः । तदुपरमाभ्युपगमे कृतहानादिदोषप्राप्तिः सुखमहमेतावन्तं कालमस्वाप्समिति परामर्शानुपपत्तिश्च अस्य अविनाशित्वादजातत्वम् । यत्तु जातमण्डं ब्रह्माण्डं भूतभौतिकात्मकं तत् न चोपति चुपमन्दायां गतौ । न चेष्टते किं त्वयमेव तच्चेष्टयते इत्यर्थः । अश्मनोऽशरीरस्य हृदयं शोकायतनं नास्ति । श्मशरीरमिति यास्कः अशरीरं वा वसन्तं न प्रियाप्रिये स्पृशतः। 'तीर्णो हि तदा सर्वान् शोकान् हृदयस्य भवति' इति श्रुत्योस्तद्दृष्टेर्देहाद्यसङ्गे योगी निर्मनस्को जीवन्मुक्तो भवतीत्यर्थः । नदी चित्तनदी योगिनो व्युत्थितस्य वेगेन सद्यः कृत्स्नप्रपञ्चरूपेण वर्धते । योगिदृष्ट्या स्वाप्नवद्व्यावहारिकोऽपि प्रपञ्चो दृष्टिसमसमयोत्पत्तिक इत्यर्थः । एवं दृगलोपो दृश्यस्य जाड्यं देहासङ्गिनो मुक्तिः संसारस्य मनोमात्रत्वं चात्र दर्शितम् । 'पुम्मीनो निर्निमेषः स्वपिति भवनदीचारखिन्नः स्वरूपे । जातं ब्रह्माण्डपिण्डं जडमपि जवते येन लोहाश्मनीत्या । यस्याकायस्य नास्ति क्वचिदपि हृदयं शोकनीडं समाधौ। यत्स्था मायानदीयं द्रुतमहमिदमाद्यात्मनोदेति सोऽस्मि ॥२९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मत्स्यः सुप्त इत्यत्र अण्डजातम् अण्डाकारेण विद्यमानम् ।
 </details>
 </details>
 

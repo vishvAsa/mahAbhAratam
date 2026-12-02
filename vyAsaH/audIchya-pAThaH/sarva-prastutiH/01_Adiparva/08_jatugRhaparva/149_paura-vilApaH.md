@@ -62,6 +62,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Jatugriha Parva continued)
+
+"Vaisampayana said, 'Then, when the night had passed away, a large concourse of the townspeople came there in haste to see the sons of Pandu. After extinguishing the fire, they saw that the house just burnt down had been built of lac in materials and that (Duryodhana's) counsellor Purochana had been burnt to death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्वापयन्तो ज्वलनं ते जना ददृशुस्ततः।  
@@ -81,6 +88,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the people began to bewail aloud saying, 'Indeed, this had been contrived by the sinful Duryodhana for the destruction of the Pandavas. There is little doubt that Duryodhana hath, with Dhritarashtra's knowledge, burnt to death the heirs of Pandu, else the prince would have been prevented by his father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is little doubt that even Bhishma, the son of Santanu, and Drona and Vidura and Kripa and other Kauravas have not, any of them, followed the dictates of duty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं शांतनवोऽपीह न धर्ममनुवर्तते।  
@@ -147,6 +164,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let us now send to Dhritarashtra to say, 'Thy great desire hath been achieved! Thou hast burnt to death the Pandavas!'
+
+"They then began to extinguish the members to obtain some trace of the Pandavas, and they saw the innocent Nishada woman with her five sons burnt to death. Then the miner sent by Vidura, while removing the ashes, covered the hole he had dug with those ashes in such a way that it remained unnoticed by all who had gone there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +243,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The citizens then sent to Dhritarashtra to inform him that the Pandavas along with (Duryodhana's) counsellor Purochana had been burnt to death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते ज्ञापयामासुर्धृतराष्ट्रस्य नागराः ।  
@@ -245,6 +274,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Dhritarashtra, on hearing the evil news of the death of the Pandavas, wept in great sorrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु धृतराष्ट्रस्तद् राजा सुमहदप्रियम्।  
@@ -264,6 +298,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he said, 'King Pandu, my brother of great fame, hath, indeed, died today when those heroic sons of his together with their mother have been burnt to death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +324,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye men, repair quickly to Varanavata and cause the funeral rites to be performed of those heroes and of the daughter of Kuntiraj!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छन्तु पुरुषाः शीघ्रं नगरं वारणावतम्।  
@@ -304,6 +348,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let also the bones of the deceased be sanctified with the usual rites, and let all the beneficial and great acts (usual on such occasions) be performed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +387,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the friends and relatives of those that have been burnt to death repair thither. Let also all other beneficial acts that ought, under the circumstances, to be performed by us for the Pandavas and Kunti be accomplished by wealth.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गते मया शक्यं यद् यत् कारयितुं हितम्।  
@@ -362,6 +416,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Having said this, Dhritarashtra, the son of Ambika, surrounded by his relatives, offered oblations of water to the sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (समेतास्तु ततः सर्वे भीष्मेण सह कौरवाः।  
@@ -384,6 +443,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all of them, afflicted with excessive sorrow, bewailed aloud, exclaiming, 'O Yudhishthira!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुरुदुः सहिताः सर्वे भृशं शोकपरायणाः।  
@@ -403,6 +467,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh prince of the Kuru race!'--While others cried aloud, 'Oh, Bhima!--O Phalguna!'--while some again,--'Oh, the twins!--Oh, Kunti!'--Thus did they sorrow for the Pandavas and offer oblations of water unto them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +498,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The citizens also wept for the Pandavas but Vidura did not weep much, because he knew the truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +569,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Meanwhile the Pandavas endued with great strength with their mother forming a company of six going out of the town of Varanavata arrived at the banks of the Ganga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +664,11 @@ _वैशम्पायनजी कहते हैं—_ जलांजल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They then speedily reached the opposite bank aided by the strength of the boatmen's arms, the rapidity of the river's current, and a favourable wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं ते तात जीवन्ति पाण्डोः पुत्रा महारथाः।  
@@ -647,6 +731,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Leaving the boat, they proceeded in the southern direction finding their way in the dark by the light of the stars. After much suffering they at last reached, O king, a dense forest. They were then tired and thirsty; sleep was closing their eyes every moment. Then Yudhishthira, addressing Bhima endued with great energy, said, 'What can be more painful than this?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्य शकुने राज्ञो दुर्योधनस्य च।  
@@ -697,6 +786,11 @@ _विदुर बोले—_ धृतराष्ट्र, शकुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We are now in the deep woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दाशानां भुजवेगेन नद्याः स्रोतोजवेन च।  
@@ -746,6 +840,11 @@ _विदुर बोले—_ धृतराष्ट्र, शकुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We know not which side is which, nor can we proceed much further.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतमाना वनं राजन् गहनं प्रतिपेदिरे।  
@@ -778,6 +877,11 @@ _विदुर बोले—_ धृतराष्ट्र, शकुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We do not know whether that wretch Purochana hath or hath not been burnt to death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं च पापं न जानीमो यदि दग्धः पुरोचनः।  
@@ -798,6 +902,11 @@ _विदुर बोले—_ धृतराष्ट्र, शकुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How shall we escape from these dangers unseen by others? O Bharata, taking us on thyself, proceed thou as before. Thou alone amongst us art strong and swift as the wind.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरस्मानुपादाय तथैव व्रज भारत।  
@@ -817,6 +926,11 @@ _विदुर बोले—_ धृतराष्ट्र, शकुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus addressed by Yudhishthira the just, the mighty Bhimasena, taking up on his body Kunti and his brothers, began to proceed with great celerity.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

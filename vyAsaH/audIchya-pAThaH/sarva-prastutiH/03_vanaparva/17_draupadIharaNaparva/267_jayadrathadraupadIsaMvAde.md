@@ -29,6 +29,11 @@ title_full = "267 जयद्रथ और द्रौपदीका सं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "O Bharata, Kotikakhya related to those princes who had been waiting, all that had passed between him and Krishna. And hearing Kotikakhya's words, Jayadratha said to that scion of the race of Sivi, 'Having listened only to her speech, my heart has been lovingly inclined towards that ornament of womankind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथाऽऽसीनेषु सर्वेषु तेषु राजसु भारत।  
@@ -58,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why therefore, hast thou returned (thus unsuccessful)? I tell thee truly, O thou of mighty arms, that having once seen this lady, other women now seem to me like so many monkeys. I having looked at her, she has captivated my heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +118,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do tell me, O Saivya, if that excellent lady is of the human kind.' Kotika replied, 'This lady is the famous princess Krishna, the daughter of Drupada, and the celebrated wife of the five sons of Pandu. She is the much esteemed and beloved and chaste wife of the sons of Pritha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा वै द्रौपदी कृष्णा राजपुत्री यशस्विनी ॥ ५ ॥  
@@ -143,6 +158,13 @@ _कोटिक बोला—_ सौवीरनरेश! यह यशस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking her with thee, do thou proceed towards Sauvira!'"
+
+Vaisampayana continued, 'Thus addressed, the evil-minded Jayadratha, the king of Sindhu, Sauvira and other countries, said, 'I must see Draupadi.' And with six other men he entered that solitary hermitage, like a wolf entering the den of a lion. And he said unto Krishna, 'Hail to thee, excellent lady! Are thy husbands well and those, besides, whose prosperity thou always wishest.' Draupadi replied, 'Kunti's son king Yudhishthira of the race of Kuru, his brothers, myself, and all those of whom thou hast enquired of, are well. Is everything right with thy kingdom, thy government, exchequer, and thy army? Art thou, as sole ruler, governing with justice the rich countries of Saivya, Sivi, Sindhu and others that thou hast brought under thy sway? Do thou, O prince, accept this water for washing thy feet. Do thou also take this seat. I offer thee fifty animals for thy train's breakfast. Besides these, Yudhishthira himself, the son of Kunti, will give thee porcine deer and Nanku deer, and does, and antelopes, and Sarabhas, and rabbits, and Ruru deer, and bears, and Samvara deer and gayals and many other animals, besides wild boars and buffaloes and other animals of the quadruped tribe.' Hearing this Jayadratha replied, saying, 'All is well with me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +237,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By offering to provide our breakfast, thou hast in a manner actually done it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +346,11 @@ _द्रौपदी बोली—_ राजन्! तुम स्वय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Come now and ride my chariot and be completely happy. For it becomes not thee to have any regard for the miserable sons of Pritha who are living in the woods, whose energies have been paralysed, whose kingdom hath been snatched and whose fortunes are at the lowest ebb. A woman of sense like thee doth not attach herself to a husband that is poor. She should follow her lord when he is in prosperity but abandon him when in adversity. The sons of Pandu have for ever fallen away from their high state, and have lost their kingdom for all time to come. Thou hast no need, therefore, to partake of their misery from any regard for them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एहि मे रथमारोह सुखमाप्नुहि केवलम् ॥ १३ ॥  
@@ -382,6 +414,11 @@ _जयद्रथने कहा—_ आओ चलो, मेरे रथप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O thou of beautiful hips, forsaking the sons of Pandu, be happy by becoming my wife, and share thou with me the kingdoms of Sindhu and Sauvira.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +485,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Hearing these frightful words of the king of Sindhu, Krishna retired from that place, her face furrowed into a frown owing to the contraction of her eye-brows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा काङ्‌क्षमाणा भर्तॄणामुपयातमनिन्दिता ।  
@@ -503,6 +545,11 @@ _द्रौपदी बोली—_ महाबाहो! ऐसी पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But disregarding his words from supreme contempt, the slender-waisted Krishna reproving said unto the king of Sindhu, 'Speak not thus again!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः सिन्धुराजोऽथ वाक्यमुत्तरमब्रवीत् ।
@@ -526,6 +573,11 @@ _वैशम्पायनजी कहते हैं—_ द्रौपद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Art thou not ashamed? Be on thy guard!' And that lady of irreproachable character anxiously expecting the return of her husband, began, with long speeches, to beguile him completely."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

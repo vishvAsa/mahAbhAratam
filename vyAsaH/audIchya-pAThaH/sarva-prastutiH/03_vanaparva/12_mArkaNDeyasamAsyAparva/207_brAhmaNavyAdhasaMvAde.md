@@ -95,6 +95,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 4–14)</summary>
+
+"Markandeya said, 'There was, O Bharata, a virtuous ascetic of the name of Kausika and endued with wealth of asceticism and devoted to the study of the Vedas, he was a very superior Brahmana and that best of Brahmanas studied all the Vedas with the Angas and the Upanishadas and one day he was reciting the Vedas at the foot of a tree and at that time there sat on the top of that tree a female crane and that she-crane happened at that time to befoul the Brahmana's body and beholding that crane the Brahmana became very angry and thought of doing her an injury and as the Brahmana cast his angry glances upon the crane and thought also of doing her an injury, she fell down on the ground and beholding the crane thus fallen from the tree and insensible in death, the Brahmana was much moved by pity and the regenerate one began to lament for the dead crane saying, 'Alas, I have done a bad deed, urged by anger and malice!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति संचित्य मनसा श्रद्दधानः स्त्रिया वचः।  
@@ -204,6 +209,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 सूना वधस्थानं तन्मध्ये ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सूनामध्ये व्यवस्थितम् इत्यत्र परेण हिंसितमहिषादिमांसानां विक्रयाय शस्त्रेण च्छेदः सूना तस्याः मध्ये ।
+
+आकुलत्वात्तु सेतूनाम् इत्यत्र सेतूनां धर्मसेतुनां ज्ञाने आकुलत्वात् व्याकुलचित्तत्वात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -279,6 +291,11 @@ _व्याध बोला—_ भगवन्! मैं आपके चर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 15–16)</summary>
+
+"Markandeya continued, 'Having repeated these words many times, that learned Brahmana entered a village for procuring alms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा च तस्य तद् वाक्यं स विप्रो भृशविस्मितः।  
@@ -335,6 +352,11 @@ _व्याध बोला—_ भगवन्! मैं आपके चर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 17–18)</summary>
+
+And, O bull of the Bharata race, in course of his eleemosynary round among the houses of persons of good lineage, the Brahmana entered one such house that he knew from before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाढमित्येव तं विप्रो हृष्टो वचनमब्रवीत्।  
@@ -382,6 +404,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 19–20)</summary>
+
+And as he entered the house, he said, 'Give'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुखोपविष्टस्तं व्याधं वचनमब्रवीत्।  
@@ -427,6 +454,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 21–27)</summary>
+
+And he was answered by a female with the word, 'Stay'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +632,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while the housewife was engaged, O king, in cleaning the vessel from which alms are given, her husband, O thou best of the Bharatas, suddenly entered the house, very much afflicted with hunger. The chaste housewife beheld her husband and disregarding the Brahmana, gave her lord water to wash his feet and face and also a seat and after that the black-eyed lady, placing before her lord savoury food and drink, humbly stood beside him desirous of attending to all his wants. And, O Yudhishthira, that obedient wife used every day to eat the orts of her husband's plate and, always conducting herself in obedience to the wishes of the lord, that lady ever regarded her husband, and all her heart's affections inclined towards her lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनकस्येह विप्रर्षे विकर्मस्थो न विद्यते।  
@@ -619,6 +656,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 29–30)</summary>
+
+Of various and holy behaviour and skilful in all domestic duties and attentive to all her relatives, she always did what was agreeable and beneficial to her husband and she also, with rapt senses attended to the worship of the gods and the wants of guests and servants and her mother-in-law and father-in-law.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +707,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 31–32)</summary>
+
+"And while the lady of handsome eyes was still engaged in waiting upon her lord, she beheld that Brahmana waiting for alms and beholding him, she remembered that she had asked him to wait.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानो हि स्वधर्मेण श्रियमिच्छन्ति भूयसीम्।  
@@ -705,6 +752,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And remembering all this, she felt abashed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भक्षयामि मांसानि ऋतुगामी तथा ह्यहम्।  
@@ -724,6 +776,13 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then that chaste woman possessed of great fame, took something for alms and went out, O thou foremost of the Bharatas, for giving it unto that Brahmana. And when she came before him, the Brahmana said, 'O best of women, O blessed one, I am surprised at thy conduct! Having requested me to wait saying, 'Stay' thou didst not dismiss me!'
+
+"Markandeya continued, 'O lord of men beholding that Brahmana filled with wrath and blazing with his energy, that chaste woman began to conciliate him and said, 'O learned one, it behoveth thee to forgive me. My husband is my supreme god. He came hungry and tired and was being served and waited upon by me.' Hearing this, the Brahmana said, 'With thee Brahmanas are not worthy of superior regard. Exaltest thou thy husband above them? Leading a domestic life, dost thou disregard Brahmanas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +809,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 35–37)</summary>
+
+Indra himself boweth down unto them, what shall I say of men on earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -797,6 +861,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 भेरुण्डाः भयानकाः ॥३६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुरुण्डा वामना इत्यत्र कुरुण्डाः कुत्सितमस्तकाः । लम्बचूचुका इत्यत्र ऽचूचुकं तु कुचाग्रं स्यान्न ना क्रोडं भुजान्तरम्ऽ इत्यभिधानात् लम्बमानं चूचुकं येषां ते तथोक्ताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -829,6 +898,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proud woman, dost thou not know it, hast thou never heard it, that the Brahmanas are like fire and may consume the entire earth?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुगृह्णत् प्रजाः सर्वा स्वधर्मनिरताः सदा।  
@@ -847,6 +921,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 अनुगृह्णन् प्रजाः सर्वाः स्वधर्मनिरताः सदा।  
 ये चैव मां प्रशंसन्ति ये च निन्दन्ति मानवाः॥३८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वासु परिणीतेन इत्यत्र सर्वासु अवस्थासु परितः नीतेन नीति-युक्तेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -856,6 +935,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 39–41)</summary>
+
+At these words of that Brahmana the woman answered, 'I am no she-crane, O regenerate Rishi!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -918,6 +1002,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 42–43)</summary>
+
+O thou that art endued with the wealth of asceticism, cast off this anger of thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृषा वादं परिहरेत् कुर्यात् प्रियमयाचितः।  
@@ -969,6 +1058,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Engaged as thou are, what canst thou do to me with these angry glances of thine?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्म चेत्किंचिदन्यत् स्यादितरन्न तदाचरेत्।  
@@ -984,6 +1078,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 अन्यत् विपरीतं स्यात् इतरत् तादृशं द्वितीयं कल्याणमेवात्मनः परस्य चाभिध्यायेत् जानीयात् ॥४४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कर्म चेत्किञ्चित् इत्यत्र अन्यदपि कर्म पुण्यं कर्म, चेत् अस्ति चेत्, स्यात् तदपि स्यात् । इतरत् पुण्यादितरत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -993,6 +1092,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not disregard Brahmanas. Endued with great energy of soul, they are like unto the gods themselves. But, O sinless one, this fault of mine it behoveth thee to forgive.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1021,6 +1125,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 46–52)</summary>
+
+I know the energy and high dignity of Brahmanas that are possessed of wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्म चैतदसाधूनां वृजिनानामसाधुवत् ।  
@@ -1039,6 +1148,15 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 वृजिनानां व्यसनवताम् । असाधुश्चोरादिस्तद्वत् ॥४६॥
 
 दृतिर्भस्त्रा आध्मातः सन्नसारोऽपि पुष्टो भवेत् ॥४७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कर्म चैतदसाधूनाम् इत्यत्र असाधूनां वृजिनं नाम यत्कर्म एतदपि साधुवदेव सत्कर्मवदेव ।
+
+अश्रद्दधन्तो धर्मस्य इत्यत्र ऽधर्मस्यऽ इति पाठे धर्मस्य अश्रद्धां कुर्वन्तः ।
+
+महाधृतिरिवाध्मातुः इत्यत्र आध्मातुः युद्धे शङ्खनिनादं कुर्वतः वीरभटस्य महाधृतिर्यथा वर्धते, तथा पापः पापिष्ठोऽपि स्वकृतकर्मश्लाघया नित्यदा भवति अभिवृद्धो भवति, अहङ्कारी भवतीत्यर्थः । सन्नतिः अवमानः मानः सन्मानः, तत्र सर्वत्र भवति समो भवति ।
 </details>
 </details>
 
@@ -1073,6 +1191,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 तद्वन्मूढानां भावितं चिन्तितम् । अन्तरात्मैव तं मूढं दर्शयति मूढस्य मौढ्यमेव स्वरूपज्ञापकम् ॥४८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दर्शयन्त्यन्तरात्मानम् इत्यत्र अन्तरात्मानम् अन्तस्थितस्वदुस्स्वभावम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1103,6 +1226,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 मृजा हीनः मलिनदेहः। श्रियेति पाठान्तरे स्पष्टोऽर्थः ॥४९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपि चेह प्रजाहीन इत्यत्र प्रजाहीनः स्तोतृजनहीनोऽपि ।
 </details>
 </details>
 
@@ -1160,6 +1288,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 पापात् प्राक् कृतात् द्वितीयात् करिष्यमाणात् ॥५१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विकर्मणा इत्यत्र विकर्मणा कृतेन कारणेन तप्यमानः पश्चात्तापं कुर्वाणः । द्वितीयात्परिमुच्यत इत्यत्र द्वितीयात् उपरि क्रियमाणपापात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1185,6 +1318,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 कर्मणेति । येन तेनेति जपतपस्तीर्थाद्यन्यतमेन येन केनचिदपि पापात् 'परिमुच्यत इत्यनुषज्यते । 'स ब्राह्मणः केन स्याद्येन स्यात्तेनेदृश एव स्यात्' इति श्रुतिर्हि धर्मेषु धर्मोत्पत्तिविषया । ज्ञानोत्पत्तौ त्वेक एव श्रवणादिमार्गो 'नान्यः पन्था विद्यतेऽयनाय' इति श्रूयते ॥५२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कर्मणा येन केन इत्यत्र कर्मणा दुष्कर्मणा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1196,6 +1334,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 53–54)</summary>
+
+The waters of the ocean have been made brackish and undrinkable by the wrath of the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1245,6 +1388,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 55–58)</summary>
+
+I know also the energy of Munis of souls under complete control and endued with blazing ascetic merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिकीर्षेदेव कल्याणं श्रद्दधानोऽनसूयकः ।  
@@ -1291,6 +1439,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सः कल्याणं मोक्षोपायं कर्तुमिच्छेदेव । साधुसेवनजात् पुष्यान्मुमुक्षा उदेतीत्यर्थः ॥५६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पापं चेत्पुरुष इत्यत्र कल्याणं पुण्यम् ।
 </details>
 </details>
 
@@ -1354,6 +1507,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 59–60)</summary>
+
+The fire of their wrath to this day hath not been extinguished in the forest of Dandaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मा धर्मरूपेण तृणैः कूपा इवावृताः।  
@@ -1405,6 +1563,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was for his having disregarded the Brahmanas that the great Asura--the wicked and evil-minded Vatapi was digested when he came in contact with Agastya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदिच्छामि भद्रं ते श्रोतुं धर्मभृतां वर।  
@@ -1430,6 +1593,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 62–63)</summary>
+
+It hath been heard by us that the powers and merits of high-souled Brahmanas are great. But, O Brahmana, as regenerate ones of high souls are great in wrath, so are they equally great in forgiveness. Therefore, O sinless one, it behoveth thee to forgive me in the matter of this my offence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञो दानं तपो वेदाः सत्यं च द्विजसत्तम।  
@@ -1444,6 +1612,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 शिष्टाचारमाह यज्ञ इति ॥६२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+येषां पञ्च पवित्राणि इत्यत्र पञ्च, यज्ञो दानं तपो वेदाः सत्यं चेति पञ्च धर्मसंश्रिताः पवित्राणि पवित्रीभूताः । प्रलापाः ऽप्रलापोऽनर्थकं वचऽ इत्यभिधानात् सदसि (ड)दम्भार्थं वचनानि । तेषु सर्वं जनवञ्चनात्राप्तं धनकनकादिकम् ।
 </details>
 </details>
 
@@ -1486,6 +1659,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Brahmana, my heart inclineth to that merit which springeth from the service of my husband, for I regard my husband as the highest among all the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तेषां विद्यतेऽवृत्तं यज्ञस्वाध्यायशीलिनाम्।  
@@ -1510,6 +1688,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 65–67)</summary>
+
+O best of Brahmanas, I practise that virtue which consists in serving my husband whom I regard as the highest Deity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1571,6 +1754,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 वेदस्येति । उपनिषद्रहस्यं सत्यं ब्रह्म तदज्ञाने वेदो निष्फल इत्यर्थः। एवं दमाभावे सत्यं नास्ति। त्यागाभावे दमोऽपि नास्तीत्यर्थः ॥६७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वेदस्योपनिषत् इत्यत्र उपनिषत् रहस्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1580,6 +1768,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 68–72)</summary>
+
+Behold, O regenerate one, the merit that attaches to the service of one's husband!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1702,6 +1895,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know that thou hast burnt a she-crane with thy wrath! But, O best of regenerate ones, the anger that a person cherishes is the greatest of foes which that person hath. The gods know him for a Brahmana who hath cast off anger and passion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रमेण संचितो धर्मो बुद्धियोगमयो महान्।  
@@ -1734,6 +1932,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods know him for a Brahmana who always speaketh the truth here, who always gratifieth his preceptor, and who, though injured himself, never returneth the injury. The gods know him for a Brahmana who hath his senses under control, who is virtuous and pure and devoted to the study of the Vedas, and who hath mastery over anger and lust.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंसा सत्यवचनं सर्वभूतहितं परम्।  
@@ -1757,6 +1960,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 अहिंसां सत्यं च स्तौति अहिंसेति । प्रतिष्ठां स्थैर्यम् ॥७४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अहिंसा परमो धर्म इत्यत्र उक्तत्रयाणां मध्ये अहिंसा परमो धर्मः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1767,6 +1975,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 75–76)</summary>
+
+The gods know him for a Brahmana who, cognisant of morals and endued with mental energy, is catholic in religion and looketh upon all equal unto himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यमेव गरीयस्तु शिष्टाचारनिषेवितम् ।  
@@ -1776,6 +1989,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः शिष्ट पुरुषोंके आचारमें गृहीत सत्य ही सबसे अधिक गौरवकी वस्तु है। सदाचार ही श्रेष्ठ पुरुषोंका धर्म है। सदाचारसे ही संतोंकी पहचान होती है॥७५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आचार एव लक्षणं येषां ते आचारलक्षणाः ।
 </details>
 </details>
 
@@ -1802,6 +2020,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 यो यथेत्यर्द्धं व्याचष्टे पापात्मेत्यादिना । अनात्मवान् अजितचित्तः ॥७६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यो यथाप्रकृतिः इत्यत्र प्रकृतिः उत्तमा मध्यमा अधमा चेति त्रिविधा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1811,6 +2034,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 77–80)</summary>
+
+The gods know him for a Brahmana who studieth himself and teacheth others, who performeth sacrifices himself and officiateth at the sacrifices of others, and who giveth away to the best of his means.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1913,6 +2141,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods know that bull among the regenerate ones for a Brahmana who, endued with liberality of soul, practiseth the Brahmacharya vow and is devoted to study,--in fact who is vigilantly devoted to the study of the Vedas. Whatever conduceth to the happiness of the Brahmanas is always recited before these. Ever taking pleasure in truth, the hearts of such men never find joy in untruth. O thou best of regenerate ones, it hath been said that the study of the Vedas, tranquillity of soul, simplicity of behaviour, and repression of the senses, constitute the eternal duties of the Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं सदाचारमाश्चर्यं पुराणं शाश्वतं ध्रुवम्।  
@@ -1944,6 +2177,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those cognisant with virtue and morals have said that truth and honesty are the highest virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्तिका मानहीनाश्च द्विजातिजनपूजकाः ।  
@@ -1963,6 +2201,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 77–86)</summary>
+
+Virtue that is eternal is difficult of being understood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2100,6 +2343,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But whatever it is, it is based on truth. The ancients have declared that virtue dependeth on sruti. But, O foremost of regenerate ones, virtue as exposed in sruti appears to be of various kinds. It is, therefore, too subtle of comprehension.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दातारः संविभक्तारो दीनानुग्रहकारिणः ॥ ८७ ॥  
@@ -2138,6 +2386,13 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou, O holy one, art cognisant of virtue, pure, and devoted to the study of the Vedas.
+
+I think, however, O holy one, that thou dost not know what virtue in reality is. Repairing to the city of Mithila, enquire thou of a virtuous fowler there, if indeed, O regenerate one, thou art not really acquainted with what constitutes the highest virtue. There liveth in Mithila a fowler who is truthful and devoted to the service of his parents and who hath senses under complete control. Even he will discourse to thee on virtue. Blessed be thou, O best of regenerate ones, if thou likest, repair thither. O faultless one, it behoveth thee to forgive me, if what I have said be unpalatable, for they that are desirous of acquiring virtue are incapable of injuring women!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानशिष्टाः सुखाल्ँलोकानाप्नुवन्तीह च श्रियम्।  
@@ -2170,6 +2425,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"At these words of the chaste woman, the Brahmana replied, saying, 'I am gratified with thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2209,6 +2469,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Blessed be thou; my anger hath subsided, O beautiful one!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रीण्येव तु पदान्याहुः सतां व्रतमनुत्तमम् ॥ ९३ ॥  
@@ -2240,6 +2505,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 94–96)</summary>
+
+The reproofs uttered by thee will be of the highest advantage to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2305,6 +2575,13 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 97–99)</summary>
+
+Blessed be thou, I shall now go and accomplish what is so conducive, O handsome one, to my benefit!'
+
+"Markandeya continued, 'Dismissed by her, Kausika, that best of regenerate ones, left her house, and, reproaching himself, returned to his own abode.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्टाचारं निषेवन्ते नित्यं धर्ममनुव्रताः ॥ ९७ ॥  
@@ -2331,6 +2608,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 कर्म च कर्मैव । कर्मणेति गौडपाठे कर्मणा श्रुतेन च सम्पन्नमित्यर्थः ॥९७॥
 
 प्रज्ञा ऋतम्भराख्या वस्तुयाथात्म्यविषयं ज्ञानं तदेव उच्चत्वात् प्रासादं भयात् संसारात् लोकानां वृत्तानि अतीतानागतादीनि ॥९८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अतिपुण्यान्नदानानि तानि इत्यत्र तानि पूर्वोक्तपुण्यानि अतिपुण्यान्नदानानि अतिपुण्यमन्नदानं येषां तानि भवेयुरिति सम्बन्धः ।
 </details>
 </details>
 

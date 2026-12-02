@@ -40,6 +40,11 @@ title = "46 यतः प्रवृत्तिर्भूतानाम्"
 
 18.46 He from whom arise all activities as origination of all beings and by whom all this is pervaded, by worshipping Him, i.e., Myself, who abide in Indra and other divinites as the Inner Ruler, man attains perfection, consisting in the attainment of Myself by My grace. It has been told before that everything originates from Me and all this is pervaded by Me, in texts like the following: 'I am the origin and dissolution of the whole universe' (7.6), 'There is nothing higher than Myself, O Arjuna' (7.7), 'This entire universe is pervaded by Me in an unmanifest form' (9.4), 'Under My supervision, the Prakrti gives birth to all mobile and immobile entities' (9.10) and 'I am the origin of all; from Me proceed everything' (10.8).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whence all beings evolve,footnote{'Activity' may also be used to translate pravṛitti or 'Potecy' mean-sing 'power for action' as contrasted with latency,} by Whom all this is pervaded, Him doth man, worshipping by his acts, attain.'
+</details>
 </details>
 
 </div>
@@ -126,11 +131,29 @@ this world. Since this is so, therefore,
 विन्दति मानवो; देवादिस्तूपासनामात्रेणेति भावः।
 </details>
 
+
 <details><summary>रामरायः - ४६</summary>
 
 यत इति। श्लोकमवतारयति। किमिति। ननु ज्ञाननिष्ठायोग्यत्वलक्षणसंसिद्धिरपि स्वकर्मानुष्ठानमात्रादेव भवति किमिति पृच्छति— किं स्वकर्मेति। लभत इति, पुरुष इति च शेषः। परिहरति—नेति। न लभत इत्यर्थः। तर्हि कथं लभत इति पृच्छति—कथं तर्हीति। स्वस्वविहितकर्मानुष्ठानमात्रादेव न संसिद्धिलाभः पुरुषस्य, किन्त्वीश्वराराधनबुद्ध्या स्वस्वविहितकर्मानुष्ठानात् संसिद्धिलाभ इत्याह—यत इति। ‘यतो वा इमानि भूतानि जायन्ते’ इति श्रुत्याऽऽह—प्रवृत्तिरुत्पत्तिरिति। भवन्तीति भूतानि कार्याणि पृथिव्यादीनि, भौतिकानि च चेतनाचेतनानि सर्वाण्यपीत्यर्थः। प्रवृत्तिशब्दस्योत्पत्त्यर्थवर्णनं नातीव युक्तमित्यर्थान्तरमाह—चेष्टेति। अस्मिन् पक्षे भूतशब्दो ब्रह्मादिस्तम्बपर्यन्तप्राणिपरः इत्याह—प्राणिनामिति। अन्तः भूतानां हृदि स्थित्वा प्रत्यग्रूपेण यमयतीत्यन्तर्यामी। ‘सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च’ इत्युक्तत्वात्। ‘ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति। भ्रामयन् सर्वभूतानि यन्त्रा- रूढानि मायया॥’ इति वक्ष्यमाणत्वाच्च। ‘यो विज्ञाने तिष्ठन्नि’त्याद्यन्तर्यामिब्राह्मणाच्च। ईश्वरप्रेरणवशादेव भूतानि तथा तथा प्रवर्तन्त इत्यर्थः। व्याप्तमिति। अन्तः पुरुषरूपेण बहिः परमात्मरूपेण चेश्वरेण व्याप्तं समस्तं जगदित्यर्थः। ‘अन्तर्बहिश्च तत् सर्वं व्याप्य नारायणः स्थितः’ इति श्रुतेः। यद्वा चैतन्यरूपेण येन व्याप्तमित्यर्थः। सर्वव्यापित्वाच्चैतन्यस्य सद्रूपस्य। एतद् व्याप्तिशब्दादेव हि सर्वस्य अस्तिभातिव्यवहारः। प्रतिवर्णं वर्णो वर्णः ब्राह्मणादिचातुर्वर्ण्यमित्यर्थः। यद्वा वर्णेवर्णे प्रतिवर्णमिति पूर्वोक्तेनेत्यनेन सम्बन्धोऽस्य। प्रतिवर्णं विहितेनेत्यर्थः। शमदमादिलक्षणेन स्वस्ववर्णविहितकर्मणेति यावत्। ईश्वरमभ्यर्च्येति। ईश्वराज्ञां ब्राह्मणादिभिरिमानीमानि कर्माणि कर्तव्यानीत्येवंरूपां श्रुतिस्मृत्यात्मिकामनतिक्रम्य तदुक्तविधया फलाभिसन्धिं विहाय कर्तव्यानीत्येवं केवलं मत्वा स्वस्व- कर्मानुष्ठानमेवेश्वरार्चनमिति बोध्यम्। लोकेऽपि राजाज्ञापरिपालनमेव राजार्चनमिति दृष्टत्वात्। अथवा स्वानुष्ठितकर्मफलस्य— ॐ तत्सद्ब्रह्मार्पणमस्तु – इति परमेश्वराय समर्पणमेव स्वकर्मणा परमेश्वराराधनमिति बोध्यम्। मानवो मनुष्यः कर्माधिकारित्वात् तस्येति भावः॥४६॥
 
 [[८९९]]  [[९००]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Him from whom is the evolution of (all) beings, by whom all this is pervaded,—by worshipping Him with his proper duty, man attains perfection.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यत इति । ऽजन्माद्यस्य यतःऽ ऽयतो वा इमानि भूतानि जायन्तेऽ इत्युक्तप्रकारेण यतो यस्मान्मायोपाधिकाद्ब्रह्मणः सकाशाद्भूतानामाकाशादीनां तत्कार्याणां च प्रवृत्तिरुत्पत्तिर्मृत्सकाशाद्घटादिवद्यस्मादिदं सर्वं समुत्पन्नमित्यर्थः । किंच येनं कारणभूतेन ब्रह्मणा तत्कार्यमिदं जगत्सर्वं ततं व्याप्तं मृदा घटवद्बहिरन्तश्च पूर्णं भवति तं सर्वात्मकं परमात्मानं शुक्स्रुवाग्निहोत्रमन्त्रतन्त्रादिषु सर्वत्र ब्रह्मदृष्टिर्भूत्वा मानवोऽधिकारी विद्वान् स्वकर्मणा श्रौतस्मार्तादिना सात्त्विकेनाभ्यर्च्य श्रद्धाभक्तिभ्यां नियमेनेष्ट्वा सर्वत्र ब्रह्मदृष्टिं च कृत्वा सिद्धिं सत्त्वशुद्धिलक्षणां विन्दति । सत्त्वशुद्धिं तत्फलभूतां ज्ञानसिद्धिं च प्राप्नोतीत्यर्थः । यतः प्रवृत्तिर्येन सर्वमिति विशेषणद्वयं सर्वत्र ब्रह्मदृष्टिकर्तव्यताबोधनार्थमेवेत्यवगम्यते । अधिकारिणां मध्यमादिभेदे तु ऽयः सर्वेषु भूतेषु तिष्ठन्सर्वेभ्यो भूतेभ्योन्तरःऽ इत्यादिश्रुत्युक्तरीत्या यतो यस्माद्भूतानां ब्रह्मादिस्तम्बान्तानां प्रवृत्तिश्चेष्टा सिध्यति । यः सर्वं प्रवर्तयतीत्यर्थः । सर्वं जगदिदं येन ततं व्याप्तं यः सर्वात्मक इत्यर्थः । तमग्नीन्द्रादित्यादिदेवतारूपेण वर्तमानं सर्वनियन्तारं परमेश्वरं स्वकर्मणाभ्यर्च्य श्रद्धाभक्तिभ्यामग्न्यादिदेवान्सर्वान्परमेश्वरबुद्ध्या इष्ट्वा तदनुग्रहेण मानवो मुमुक्षुरधिकारी ब्राह्मणादिः सिद्धिं सत्त्वशुद्धिं तत्फलभूतां ज्ञानसिद्धिं च क्रमेण विन्दतीत्यर्थः ।  
+ननु ब्राह्मणस्य भिक्षणे निमित्तमाचार्यो यज्ञो विवाह इति मुमुक्षोश्चित्तशुद्धिं तत्फलं वाप्तुमिच्छतोर्यज्ञादेः प्रतिग्रहद्रव्यैकसाध्यत्वात्प्रतिग्रहस्यैव पापहेतुत्वात् प्रतिगृहीतद्रव्येण क्रियमाणयागापेक्षया ब्रह्मचारिवदप्रतिगृह्य शुद्धवृत्त्यावस्थानमेव तस्य शोधकं निष्पापकं च भवति । तथा हिंसाप्रधानत्वायुद्धस्य तत्साध्येन द्रव्येण क्रियमाणराजसूयादियागाद्यनुष्ठानापेक्षया शुद्धिकामस्य क्षत्रियस्य प्रतिग्रहभीरुब्राह्मणवच्छुद्धवृत्त्यावस्थानमेव शोधकं निष्पापं च भवतीत्याशङ्कायामाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यत इति । यतः परमेश्वरात् ब्रह्मादिस्तम्बान्तभूतानां स्वस्वकर्मप्रवृत्तिरुत्पत्तिर्वा जायते येन परमेश्वरेण चराचरात्मकं सर्वं जगत्ततम्, मानवो निष्कामी पूर्वोक्तेन स्वकर्मणा तमीश्वरमभ्यर्च्यीय चित्तशुद्धिद्वारा ज्ञाननिष्ठालक्षणां सिद्धिं विन्दति प्रत्यगभिन्नब्रह्मात्मनिष्ठो भवतीत्यर्थः ।  
+स्वकर्मणेति विशेषणस्य फलमाह—
 </details>
 </details>
 
@@ -147,6 +170,11 @@ this world. Since this is so, therefore,
 <details><summary>जयतीर्थः</summary>
 
 ॥18.46॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Him from whom beings derive their activity, by whom all this is pervaded, having worshipped Him, the wise man obtains Moksha.
 </details>
 </details>
 
@@ -239,6 +267,16 @@ this world. Since this is so, therefore,
 येन by whom; सर्वम् all; इदम् this; ततम् is pervaded; स्वकर्मणा with his own duty; तम् Him; अभ्यर्च्य worshipping; सिद्धिम् perfection; विन्दति
 attains; मानवः man.Commentary The performance by a man of his own duty is simply carrying into effect the intention of the Supreme from Whom the whole of the creation emanates. When a man worships Him; the Supreme Being; with the flowers of his action; then He is immensely pleased and being thus gratified by such worship He confers on Him; as a boon;
 dispassion and discrimination.Pravritti Evolution or activity it proceeds from the Lord; the Antaryamin; the Inner Ruler.Bhutanam Beings living creatures.Svakarmana With his own duty each according to his caste as described above.Man attains perfection by worshipping the Lord by performing his own duty; i.e.; he becomes alified for the dawn of Selfknowledge (for Jnana Yoga).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+From whom proceeds the activity of all beings, and by whom all this is prevaded—worshipping Him through his own duty a man attains perfection.
+</details>
+
+<details><summary>Telang</summary>
+
+Worshipping, by (the performance of) his own duty, him from whom all things proceed, and by whom all this is permeated, a man obtains perfection.
 </details>
 </details>
 

@@ -66,6 +66,7 @@ Based on other factors (eg. karma), results can be logistically, linearly, quadr
 
 फलितः। कर्ममात्राधिकारे फलानधिकारे च बुद्धिस्थक्रमेण हेतुद्वयमाह सफलस्येति। न हि मोक्षमिच्छतो बन्धरूपफलाभिलाष उपपन्नः न च तद्धेतुपरित्याग उचित इति भावः। केवलस्येत्येतन्न फलराहित्यमात्रपरम्फलरहितस्येत्युक्तत्वात्। अपि तर्हि स्वरूपत एव प्रयोजनत्वपरम्। तत्र हेतुः मदाराधनरूपस्येति। कर्मफलयोरिति। पुनरुक्तिप्रसञ्जकषष्ठीसमासादपि उभयपदार्थप्रधानो द्वन्द्व एवोचितः। वक्ष्यमाणाकर्तृत्वानुसन्धानसङ्ग्रहश्चात्र युक्त इति भावः।
 
+
 कर्मण्येवाधिकारस्ते ৷৷. मा ते सङ्गोऽस्त्वकर्मणि इति पूर्वोत्तरवचनाभ्यामयं कर्महेतुत्वनिषेधो व्याहन्येतेत्यत्राह त्वयेति। नात्र वस्तुतो हेतुत्वं निषिध्यते अपितु हेतुत्वानुसन्धानमित्यर्थः। ननु फलहेतुत्वनिषेधः पुनरुक्तःमा फलेषु कदाचन इत्युक्तत्वात् यदि तु भोजनादिसाध्यक्षुन्निवृत्त्यादिफलनिषेधः तदा तदुपायरागस्यापि निवृत्तेः शरीरधारणादेरप्यभावप्रसङ्गेन उपायानुष्ठानस्यैव लोपः स्यादित्यत्राह फलस्यापीति। क्षुन्निवृत्त्यादेरित्यनेन पौनरुक्त्यं परिहृतम्। न त्वं हेतुरित्यनुसन्धेयमिति। नात्र क्षुन्निवृत्त्यादिस्वरूपं निषिध्यते। अपित्वात्मनस्तद्धेतुत्वानुसन्धानमिति भावः। ननु कथं कर्मफलयोर्हेतुः सन्नहेतुरित्यनुसन्धीयेत। एवं च चार्वाकादिवत् अनयोर्निर्हेतुकत्वमनुसन्धेयं स्यात् ततश्चोपायानुष्ठानमेव हीयेत। अहेतुकतया बुध्यमाने प्रयासायोगादित्यत्राह तदुभयमिति। उभयं कर्महेतुत्वं फलहेतुत्वं च। उत्तरत्रेति। अयमेव तृतीयाध्यायप्रधानार्थः। तथा हि सङ्ग्रहः असक्त्या लोकरक्षायै गुणेष्वारोप्य कर्तृताम्। सर्वेश्वरे वा न्यस्योक्ता तृतीये कर्मकार्यता गी.सं.7 इति। एवमहेतुकत्वचोद्यं तावत्परिहृतम्। तथाप्यात्महेतुकत्वानुसन्धाननिषेधेन अननुष्ठानप्रसङ्गस्तदवस्थ इति चेत् मैवं नह्यत्रानुष्ठानस्याननुष्ठानतया भ्रान्तिरुच्यते नाप्यनुष्ठातृत्वस्य सतोऽप्यप्रतिपत्तिर्विधीयते येन विरोधः स्यात् किन्त्वनेकहेतुके कस्मिंश्चिदेकस्यैव हेतुत्वं त्रैगुण्याद्युपाधिके स्वरूपप्रयुक्तत्वं च भ्रान्तिसिद्धमिति तदुभयं निषिद्ध्यते। वक्ष्यते हिशरीरवाङ्मनोभिः 18।15 इत्यादौ तृतीयाध्याये च। किञ्च साक्षात्कर्तृत्वाननुसन्धानविधावपि नाकर्तृत्वानुसन्धानकर्तृत्वप्रतिपत्तिनिषेधयोरप्यननुष्ठानप्रसङ्गः। स हि कुर्वन्नेव स्वकृतोपकारनिगूहनवदाहार्यबोधेन तथा प्रतिपद्यते। अन्यत्र वा कर्मणि क्रियमाण इति न कश्चिद्दोषः। सर्वेश्वरे इति निर्देशस्तस्मिन् कर्तृत्वाद्ध्यवसायौचित्यार्थः। जीवस्यापि हि कर्तृत्वं तत्त्वतः परमात्मायत्तमितिपरात्तु तच्छ्रुतेः ब्र.सू.2।3।45 इत्यधिकरणे स्थापितम्।  
 पूर्वोत्तरवाक्याद्यविरोधाय कर्मस्वरूपपरित्यागं परिहरति एवमिति। गुणेश्वराधीनत्वबुद्धावपि किं मे परित्यक्तफलेन दुःखस्वरूपेण भोजनादिकर्मणा इति त्वया नोदासितव्यमिति भावः। अननुष्ठान इति। अकर्मणीत्यत्र कर्मशब्दः क्रियावाची नञत्र तदभावपर इति भावः। अननुष्ठानस्य प्रतिषेधार्थं प्रसङ्गं स्मारयति न योत्स्यामीति। अकर्मसङ्गनिषेधफलितमन्यत्र सङ्गमाह उक्तेनेति।
 </details>
@@ -75,6 +76,11 @@ Based on other factors (eg. karma), results can be logistically, linearly, quadr
 2.47 As for obligatory, occasional and desiderative acts taught in the Vedas and associated with some result or other, you, an aspirant established in Sattva, have the right only to perform them: You have no right to the fruits known to be derived from such acts. Acts done with a desire for fruit bring about bondage. But acts done without an eye on fruits form My worship and become a means for release. Do not become an agent of acts with the idea of being the reaper of their fruits. Even when you, who are established in pure Sattva and are desrious of release, perform acts, you should not look upon yourself as the agent.
 
 Likewise, it is necessary to contemplate yourself as not being the cause of even appeasing hunger and such other bodily necessities. Later on it will be said that both of these, agency of action and desire for fruits, should be considered as belonging to Gunas, or in the alternative to Me who am the Lord of all. Thinking thus, do work. With regard to inaction, i.e., abstaining from performance of duties, as when you said, 'I will not fight,' let there be no attachment to such inaction in you. The meaning is let your interest be only in the discharge of such obligatory duties like this war in the manner described above.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+‘But to work, hast thou the right, not to the fruits thereof. Become not the cause of works’ fruit, nor have interest in desisting from work.’
 </details>
 </details>
 
@@ -86,6 +92,7 @@ Likewise, it is necessary to contemplate yourself as not being the cause of even
 <details><summary>शङ्करः - मूलम्</summary>
 
 ॥2.47॥  
+
 
 तव च **कर्मण्य् एव अधिकारः** न ज्ञान-निष्ठायां **ते** तव। तत्र च कर्म कुर्वतः **मा फलेषु** अधिकारः अस्तु - कर्मफलतृष्णा मा भूत् **कदाचन** कस्याञ्चिद् अप्य् अवस्थायाम् इत्य् अर्थः। यदा कर्म-फले तृष्णा ते स्यात् तदा कर्म-फल-प्राप्तेः हेतुः स्याः - एवं **मा कर्मफलहेतुः** भूः। यदा हि कर्म-फल-तृष्णा-प्रयुक्तः कर्मणि प्रवर्तते तदा कर्मफलस्यैव जन्मनो हेतुर् भवेत्। 
 
@@ -186,6 +193,7 @@ pain;'
 प्रीतिर्माभूत्।
 </details>
 
+
 <details><summary>रामरायः - ४७</summary>
 
 कर्मणीति। एवकारार्थमाह— न ज्ञाननिष्ठायामिति। ते तवेति। क्षत्रियस्येत्यर्थः। ब्राह्मणस्यैव संन्यासाधिकारात् , ‘ब्राह्मणो निर्वेदमायाद्’ ‘ब्राह्मणः प्रव्रजेदि’त्यादिश्रुतिभ्यः। यद्वा विवेकवैराग्यादिरहितस्येत्यर्थः। विवेकादिशालिन एव संन्यासेऽधिकारात्। ज्ञाननिष्ठा हि सर्वकर्मसंन्यासः, [^१_११४]तत्पूर्विकेति वा। तृष्णा स्पृहा। कस्यांचिदपीति ।स्वप्नाद्यवस्थास्वपीत्यर्थः। 
@@ -197,6 +205,24 @@ pain;'
 यच्चोक्तम् - वेदान्तदेशिकेन कर्तृत्वानभिसन्धानमेव कर्माहेतुत्वमिति; तच्चायुक्तम् ; कर्तृत्वानभिसन्धानस्य फलाहेतुत्वात्। यः ‘कर्ताऽहम्’ इति मन्यते, स एव हि फलमभिसन्धत्ते; कर्माहेतुत्वे तु कर्मैव न स्यात् ; यथा फलाहेतुत्वे फलस्य स्वरूपानिष्पत्तिः, तथा कर्माहेतुत्वे किमिति कर्मणः स्वरूपानिष्पत्तिर्न भवेत्?॥४७॥
 
 [^१_११४]: सर्वकर्मसंन्यासपूर्विका ज्ञाननिष्ठा इत्यर्थः।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thy concern is with action alone, never with results. Let not the fruit of action be thy motive, nor let thy attachment be for inaction.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कर्मणीति । मुमुक्षोस्तव श्रुतिस्मृतिभ्यां विहिते काम्यवर्जिते नित्ये नैमित्तिके च कर्मण्येवाधिकारो योग्यता नान्यत्र ज्ञाननिष्ठायां संन्यासे वेत्यन्ययोगव्यवच्छेदार्थ एवकारस्तत्रापि कर्मफलेषु ऽयज्ञो दानं तपश्चैव पावनानिऽ इति, ऽधर्मेण पापमपनुदतिऽ इति नित्यानामपि फलश्रवणात्तत्फलेषु मा ते अधिकारः नास्ति योग्यता । कदाचिदपि कर्मफलेष्वपेक्षा न कर्तव्येत्यर्थः । कर्मफलेष्वपेक्षितेषु सत्सु बीजे सत्यङ्कुरवत्पुनर्जन्मादयो दुःखभूमयः स्वयमेव स्युस्तस्मान्मा कर्मफलहेतुर्भूः यथा स्वर्गकामी स्वर्गफलहेतुस्तथा त्वमेतत्कर्मफलहेतुर्माभूः । कर्मफलेष्वपेक्षावान्मा भवेत्यर्थः । ननु फलशून्यं तत्रापि क्लेशप्रधानं कर्म कर्तुं न शक्यते तदपेक्षया तत्त्यागः सुखावह इत्याकाङ्क्षायामारुरुक्षोः कर्मत्यागो न युक्त इत्याशयेनाहमा त इति । अकर्म कर्मव्यतिरेकः क्रियात्याग इति यावत् । तस्मिन्नकर्मणि ते सङ्गो मनःसक्तिर्मास्तु । अकरणे प्रत्यवायस्तं न नरको दुर्यानिश्च स्यात् । अतो मुमुक्षोः कर्मसंन्यासो न युक्त इत्यर्थः । एतेन कर्मफलानपेक्षया श्रद्धया चेश्वरप्रीत्यर्थं भक्त्या कर्म कुर्वत एव मोक्षो नान्यथेति सूचितं भवति ।  
+जन्मदिदुःखनिःशेषनिवृत्त्यपेक्षैव तवास्ति चेत्तर्हि त्वं कर्मैव कुर्व्वेत्युपदिशति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कर्मणीति । प्रथमपादेनाविदितपरमार्थतत्त्वस्य कर्मण्यधिकारं स्थापयति—कर्मणीति । ते तव नित्यादिकर्मण्येवाधिकारः । अवधारणतो ज्ञाननिष्ठायामधिकाराभावो द्योत्यते । कर्म कुर्वतस्तत्फलस्पृहा स्यादित्यपेक्षायां द्वितीयपादेन तत्कर्मफलकामनां निराकरोति--मेति । परमेश्वराराधनबुद्ध्या कर्म कुर्वतः तव कदाचन कदाचिदपि कर्मानुष्ठानात्प्राक् तत्काले तदनन्तरमपि श्रुतिस्मृत्युक्तस्वाश्रमोचितदेहेन्द्रियचेष्टारूपकर्मणां फल्गुतया लीयन्त इति फलानि तेष्वधिकारो ऽभिलाषो मा ऽस्तु । कर्मफलाभिलाषस्य बन्धहेतुत्वात् ; यथा भोजने कृते तत्फलभूता तृप्तिः स्यात् , तथा कर्मणि कृते तत्फलं स्यादेवेत्यत्र तृतीयपादेन तत्फलप्राप्तिविभ्रमं मार्जयति—मेति ।  
+भोजनं विना प्राणधारणासंभवात्प्राणधारणस्यापि ज्ञानहेतुत्वेन तदर्थं भोजनं विहितम् । तन्न तृप्त्यर्थम् , तेनैव तृप्तस्य विषयव्यापारोपरतिर्न स्यात् । यत एवमतो ज्ञानसाधनीभूतदेहधारणार्थमेव भोजनम् । कर्मफलस्पृहाऽभावे ऽपि प्राणधारणस्य संभवात् , कर्मफलं जन्म, तद्धेतुः अतस्मिन् तद्भावः यदा ते कर्मफलसङ्गः स्यात् तदा कर्मफलप्रापकाज्ञानावृतो भवसि । काम्यकर्मणां जन्महेतुत्वात् मा कर्मफलहेतुर्भूः कर्मफलतृष्णाहैत्वज्ञानावृतो मा भवेत्यर्थः । करिष्यमाणस्य कर्मणः फलाभावे तदकरणमेव श्रेयः स्यादित्यपेक्षायां चतुर्थपादेन तद्करणे दोषं प्रकटयति — मेति । निष्फलात्मकानि कर्माणीति मोहवशादकर्मणि कर्माकरणे सङ्गः प्रीतिः यत्नो मा ऽस्तु । चित्तशुद्धयर्थमनुष्ठितानां निष्कामकर्मणां ज्ञानद्वारा मुक्तिहेतुत्वात्तदकरणे प्रत्यवायश्रवणादिति भावः ।  
+यत एवमतो वक्ष्यमाणोपायमवष्टभ्य क्लेशात्मकान्यपि कर्माणि विहितत्वात्कर्तव्यानीत्याह —
 </details>
 </details>
 
@@ -359,6 +385,11 @@ pain;'
 विचारस्योपलक्षकः सत्यम् तथापि तत्पूर्वको विचारो लक्ष्यते अन्यथा
 सम्बन्धाभावात् लोकसिद्धन्यायात् लोकसिद्धव्याप्तिकानुमानात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Only in respect of action there is eligibility in thee, never in respect of its fruits; (so) do not make the fruit a motive for thy action, nor let there be on thy part any attachment to inaction.
+</details>
 </details>
 
 </div>
@@ -375,6 +406,12 @@ pain;'
 <details><summary>शङ्करनारायणः</summary>
 
 2.47 Karmani etc. You should be concerned in the action alone, but not in the fruits of actions. But, if an action has been performed, then will not its fruit just inevitably befall \[to the performer\] ; No. It is not so. For, in that case, if you are covered with the dirt of desire for fruits, then you become a cuase for the fruit of action. What is prayed for is known to be the fruit; and it does not befall him who does not desire it. Thus, what attachment a person entertains with regard to the negation of action, that alone is like a firm seizure, and is of the nature of false conception, and hence it must be abandoned. Then what ;-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कर्मण्यस्त्वधिकारस्ते मा फलेषु कदाचन ।  
+मा कर्मफलहेतुर्भूर्मा ते संगोऽस्त्वकर्मणि ॥ ४८ ॥
 </details>
 </details>
 
@@ -458,6 +495,16 @@ pain;'
 2.47 कर्मणि in work; एव only; अधिकारः right; ते thy; मा not; फलेषु in the fruits; कदाचन at any time; मा not; कर्मफलहेतुः भूः let not the fruits of action be thy motive; मा not; ते thy; सङ्गः attachment; अस्तु
 let (there) be; अकर्मणि in inaction.Commentary When you perform actions have no desire for the fruits thereof under any circumstances. If you thirst for the fruits of your actions; you will have to take birth again and again to enjoy them. Action done with expectation of fruits
 (rewards) brings bondage. If you do not thirst for them; you get purification of heart and you will get knowledge of the Self through purity of heart and through the knowledge of the Self you will be freed from the round of births and deaths.Neither let thy attachment be towards inaction thinking what is the use of doing actions when I cannot get any reward for themIn a broad sense Karma means action. It also means duty which one has to perform according to his caste or station of life. According to the followers of the Karma Kanda of the Vedas (the Mimamsakas) Karma means the rituals and sacrifices prescribed in the Vedas. It has a deep meaning also. It signifies the destiny or the storehouse of tendencies of a man which give rise to his future birth.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+To work alone you have the right, but never claim its results. Let not the results of actions be your motive, nor be attached to inaction.
+</details>
+
+<details><summary>Telang</summary>
+
+Your business is with action alone; not by any means with fruit. Let not the fruit of action be your motive (to action). Let not your attachment be (fixed) on inaction.
 </details>
 </details>
 

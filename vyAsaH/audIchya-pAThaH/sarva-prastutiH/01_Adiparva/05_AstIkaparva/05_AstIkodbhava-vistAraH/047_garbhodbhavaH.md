@@ -42,6 +42,15 @@ title_full = "047 जरत्कारु मुनिका नागकन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'Then Vasuki spake unto the Rishi Jaratkaru these words, 'O best of Brahmanas, this maiden is of the same name with thee. She is my sister and hath ascetic merit. I will maintain thy wife; accept her. O thou of ascetic wealth, I shall protect her with all my ability. And, O foremost of the great Munis, she hath been reared by me for thee.' And the Rishi replied, 'This is agreed between us that I shall not maintain her; and she shall not do aught that I do not like. If she do, I leave her!'
+
+"Sauti continued, 'When the snake had promised, saying, 'I shall maintain my sister,' Jaratkaru then went to the snake's house.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुकिस्त्वब्रवीद् वाक्यं जरत्कारुमृषिं तदा।  
@@ -71,6 +80,13 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! उ�
 सप्तचत्वारिंशः अध्यायः वासुकिरिति ॥१॥
 
 प्रतीच्छ प्रतिगृहाण ॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यत्रसायंगृहो मुनिः इत्यत्र यत्र स्थले सायं सायंङ्कालो भवति तदेव गृहं यस्य स यत्रसायंगृहः ।
+
+पुत्रः स्यात्ते ततो यदि इत्यत्र ततः त्वद्भर्तुः ।
 </details>
 </details>
 
@@ -139,6 +155,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that first of mantra-knowing Brahmanas, observing rigid vows, that virtuous and veteran ascetic, took her hand presented to him according to shastric rites. And taking his bride with him, adored by the great Rishi, he entered the delightful chamber set apart for him by the king of the snakes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र मन्त्रविदां श्रेष्ठस्तपोवृद्धो महाव्रतः।  
@@ -158,6 +179,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in that chamber was a bed-stead covered with very valuable coverlets.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +211,15 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Jaratkaru lived there with his wife. And the excellent Rishi made an agreement with his wife, saying, 'Nothing must ever be done or said by thee that is against my liking. And in case of thy doing any such thing, I will leave thee and no longer continue to stay in thy house. Bear in mind these words that have been spoken by me.'
+
+"And then the sister of the king of the snakes in great anxiety and grieving exceedingly, spoke unto him, saying, 'Be it so.' And moved by the desire of doing good to her relatives, that damsel, of unsullied reputation, began to attend upon her lord with the wakefulness of a dog, the timidity of a deer, and knowledge of signs possessed by the crow. And one day, after the menstrual period, the sister of Vasuki, having purified herself by a bath according to custom, approached her lord the great Muni; And thereupon she conceived. And the embryo was like unto a flame of fire, possessed of great energy, and resplendent as fire itself. And it grew like the moon in the bright fortnight.
+
+"And one day, within a short time, Jaratkaru of great fame, placing his head on the lap of his wife, slept, looking like one fatigued.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शयनं तत्र संक्लृप्तं स्पर्ध्यास्तरणसंवृतम्।  
@@ -205,6 +240,13 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 स्पर्द्ध्यं बहुमूल्यं तूलिकाद्यास्तरणं तेन संयुतम् ॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वीरणस्तम्बमाश्रितान् इत्यत्र वीरणस्तम्बं कटतृणगुल्मम् औशीरं वा ।
+
+दुर्वासतां विदित्वा च इत्यत्र दुःखेन एकत्र वासो यस्य सः दुर्वासः तस्य भावः दुर्वासता ताम् ।
 </details>
 </details>
 
@@ -251,6 +293,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 विप्रिये कृते त्वां तव गृहे वासं च त्यजेयम् ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्यजेयमप्रिये हित्वा कृते वासं च ते गृह इत्यत्र अप्रिये कृते सति ते गृहे वासं हित्वा त्यजेयमिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -281,6 +328,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as he was sleeping, the sun entered his chambers in the Western mountain and was about to set.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव सा च भर्तारं दुःखशीलमुपाचरत्।  
@@ -304,6 +356,12 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 दुःखशोलं दुःखप्रदस्वभावम् । श्वेतकाकीयैः श्वा च एतश्च काकश्च तेषामिमे श्वेतकाकीयास्तैः । नित्यजागरूकत्वभयचकितत्वेङ्गितत्वज्ञैः । उपाचरत् आराधितवती । एतः कर्बुर आगते इति मेदिनीकोशाद्वर्णवाच्यपि एत शब्दस्तद्वति मृगे वर्तते शोणादिपदवत् । श्वेत इत्यत्र 'ओमाङोश्च' इति पररूपम् । अन्ये तु श्वेतकाको बकस्तदीयैः । तं हि वर्षासु नीडस्थं बक्येव पुष्णाति तद्वदिति ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दुःखशीलमुपाचरत् इत्यत्र दुःखकरं शीलं यस्येति मध्यमपदलोपी समासः । उपायैः श्वेतकाकीयैः इत्यत्र श्वेतकाकीयैः अनुकूलैः उपायैः भाषितचेष्टिताद्युपायैः । तथाऽऽह वागुरिः ‘वदन्ति काकतालीयं देवात् संप्राप्तमेव यत् । तथा च श्वेतकाकीयं अनुकूलार्थवाचकम्’ इति ।  
+स्वैरेष्वपि ततो नाहम् इत्यत्र स्वैरेषु स्वेच्छानुसारेण मया सह विलासेष्वपि ततः तेन मुनीश्वरेण उक्तपूर्वं मन्मनोरञ्जनाय पूर्वमुक्तं वितथं अनृतं वाक्यं न स्मरामि । साम्पराये मम मोक्षणकाले वितथं वाक्यं कुतो वा वक्ष्यति । गमनकाले मयि प्रेमाभावः, मत्प्रियायोक्तत्वादपीदं वाक्यमनृतं नेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -313,6 +371,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Brahmana, as the day was fading, she, the excellent sister of Vasuki, became thoughtful, fearing the loss of her husband's virtue. And she thought, 'What should I now do? Shall I wake my husband or not? He is exacting and punctilious in his religious duties. How can I act as not to offend him?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +397,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The alternatives are his anger and the loss of virtue of a virtuous man. The loss of virtue, I ween, is the greater of the two evils. Again, if I wake him, he will be angry. But if twilight passeth away without his prayers being said, he shall certainly sustain loss of virtue.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तस्याः समभवद् गर्भो ज्वलनसंनिभः।  
@@ -343,6 +411,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वहाँ उसे गर्भ रह गया, जो प्रज्वलित अग्निके समान अत्यन्त तेजस्वी तथा तपःशक्तिसे सम्पन्न था। उसकी अंगकान्ति अग्निके तुल्य थी॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सान्त्वमानार्थदानैश्च इत्यत्र सान्त्वं सामवचनं, मानः सन्मानः ।
 </details>
 </details>
 
@@ -355,6 +428,13 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'And having resolved at last, the sweet-speeched Jaratkaru, the sister of Vasuki, spake softly unto that Rishi resplendent with ascetic penances, and lying prostrate like a flame of fire, 'O thou of great good fortune, awake, the sun is setting. O thou of rigid vows, O illustrious one, do your evening prayer after purifying yourself with water and uttering the name of Vishnu. The time for the evening sacrifice hath come. Twilight, O lord, is even now gently covering the western side.'
+
+"The illustrious Jaratkaru of great ascetic merit, thus addressed, spake unto his wife these words, his upper lip quivering in anger, 'O amiable one of the Naga race, thou hast insulted me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +502,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall no longer abide with thee, but shall go where I came from.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोपो वा धर्मशीलस्य धर्मलोपोऽथवा पुनः।  
@@ -474,6 +559,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of beautiful thighs, I believe in my heart that the sun hath no power to set in the usual time, if I am asleep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संध्यामुपास्स्व भगवन्नपः स्पृष्ट्वा यतव्रतः।  
@@ -495,6 +585,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रादुष्कृतः अग्निहोत्रो वह्निर्यस्मिन्स प्रादुष्कृताग्निहोत्रः । 'अग्निहोत्रोऽग्निहविषोः' इति मेदिनी । रम्यो धर्मसाधनत्वात् । दारुणो भूतादिप्रचारात् ॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मुहूर्तो रम्यदारुण इत्यत्र अग्निहोत्रकरणे रम्यः अकरणे दारुण इति रम्यदारुणः ।
 </details>
 </details>
 
@@ -539,6 +634,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+An insulted person should never live where he hath met with the insult, far less should I, a virtuous person, or those that are like me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समीपे ते न वत्स्यामि गमिष्यामि यथागतम्।  
@@ -565,6 +665,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 विभावसोः सूर्यस्य ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न चाह्यवमतस्येह इत्यत्र अंहिरियमाहा तस्याः सम्बुद्धिः हे आहि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -579,6 +684,13 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Jaratkaru, the sister of Vasuki, thus addressed by her lord, began to quake with terror, and she spake unto him, saying, 'O Brahmana, I have not waked thee from desire of insult; but I have done it so that thy virtue may not sustain any loss.'
+
+"The Rishi Jaratkaru, great in ascetic merit, possessed with anger and desirous of forsaking his spouse, thus addressed, spake unto his wife, saying, O thou fair one, never have I spoken a falsehood. Therefore, go I shall. This was also settled between ourselves. O amiable one, I have passed the time happily with thee. And, O fair one, tell thy brother, when I am gone, that I have left thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +731,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And upon my going away, it behoveth thee not to grieve for me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समयो ह्येष मे पूर्वं त्वया सह मिथः कृतः।  
@@ -655,6 +772,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus addressed Jaratkaru, the fair sister of Vasuki, of faultless features, filled with anxiety and sorrow, having mustered sufficient courage and patience, though her heart was still quaking, then spake unto Rishi Jaratkaru. Her words were obstructed with tears and her face was pale with fear. And the palms of her hands were joined together, and her eyes were bathed in tears. And she said, 'It behoveth thee not to leave me without a fault. Thou treadest over the path of virtue. I too have been in the same path, with heart fixed on the good of my relatives. O best of Brahmanas, the object for which I was bestowed on thee hath not been accomplished yet. Unfortunate that I am, what shall Vasuki say unto me? O excellent one, the offspring desired of by my relatives afflicted by a mother's curse, do not yet appear! The welfare of my relatives dependeth on the acquisition of offspring from thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -738,6 +860,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in order that my connection with thee may not be fruitless, O illustrious Brahmana, moved by the desire of doing good to my race do I entreat thee. O excellent one, high-souled thou art; so why shall thou leave me who am faultless? This is what is not just clear to me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इममव्यक्तरूपं मे गर्भमाधाय सत्तम।  
@@ -758,6 +885,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Thus addressed, the Muni of great ascetic merit spake unto his wife Jaratkaru these words that were proper and suitable to the occasion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु स मुनिर्भार्यां वचनमब्रवीत्।  
@@ -768,6 +900,13 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 
 यह सुनकर उन तपोधन महर्षिने अपनी पत्नी जरत्कारुसे उचित तथा अवसरके अनुरूप बात कही—॥४१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यद्युक्तमनुरूपञ्च इत्यत्र यद्वाक्यं युक्तं तस्याः प्रकृतोपयुक्तं, अनुरूपं स्वस्य गमनानुकूलं च तदब्रवीदिति सम्बन्धः ।  
+॥ इति त्रिंशोऽध्यायः ॥  
+॥ अथ एकत्रिंशोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -777,6 +916,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he said, 'O fortunate one, the being thou hast conceived, even like unto Agni himself is a Rishi of soul highly virtuous, and a master of the Vedas and their branches.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -797,6 +941,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Having said so, the great Rishi, Jaratkaru of virtuous soul, went away, his heart firmly fixed on practising again the severest penances.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

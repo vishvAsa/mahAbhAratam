@@ -34,6 +34,13 @@ title_full = "020 युधिष्ठिरके अनुमोदन कर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Jarasandhta-badha Parva)
+
+"Krishna said,--both Hansa and Dimvaka have fallen; Kansa also with all his followers has been slain. The time hath, therefore come for the destruction of Jarasandha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतितौ हंसडिम्भकौ कंसश्च सगणो हतः।  
@@ -56,6 +63,11 @@ _श्रीकृष्ण कहते हैं—_ धर्मराज! �
 
 पतिताविति ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पतितौ इत्यत्र पतितौ दुर्मार्गवर्तिनौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -65,6 +77,11 @@ _श्रीकृष्ण कहते हैं—_ धर्मराज! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is incapable of being vanquished in battle even by all the celestials and the Asuras (fighting together). We think, however, that he should be vanquished in a personal struggle with bare arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -92,6 +109,11 @@ _श्रीकृष्ण कहते हैं—_ धर्मराज! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In me is policy, in Bhima is strength and in Arjuna is triumph; and therefore, as prelude to performing the Rajasuya, we will certainly achieve the destruction of the ruler of Magadha. When we three approach that monarch in secret, and he will, without doubt, be engaged in an encounter with one of us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयि नीतिर्बलं भीमे रक्षिता चावयोर्जयः।  
@@ -106,6 +128,11 @@ _श्रीकृष्ण कहते हैं—_ धर्मराज! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 जयोर्जुनः ॥३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रक्षिता चावयोर्जय इत्यत्र जयः विजयः पार्थः ।
 </details>
 </details>
 
@@ -131,6 +158,11 @@ _श्रीकृष्ण कहते हैं—_ धर्मराज! �
 
 जब हम तीनों एकान्तमें राजा जरासंधसे मिलेंगे, तब वह हम तीनोंमेंसे किसी एकके साथ द्वन्द्वयुद्ध करना स्वीकार कर लेगा; इसमें संदेह नहीं है। अपमानके भयसे, बड़े योद्धा भीमसेनके साथ लड़नेके लोभसे तथा अपने बाहुबलसे घमंडमें चूर होनेसे जरासंध निश्चय ही भीमसेनके साथ युद्ध करनेको उद्यत होगा॥४-५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रिभिरासादित इत्यत्र आसादितः युद्धाय प्रापितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -140,6 +172,11 @@ _श्रीकृष्ण कहते हैं—_ धर्मराज! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From fear of disgrace, from covetousness, and from pride of strength he will certainly summon Bhima to the encounter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -161,6 +198,11 @@ _श्रीकृष्ण कहते हैं—_ धर्मराज! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like death himself that slays a person however swollen with pride, the long-armed and mighty Bhimasena will effect the destruction of the king. If thou knowest my heart, if thou hast any faith in me, then make over to me, as a pledge, Bhima and Arjuna without loss of time!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि मे हृदयं वेत्सि यदि ते प्रत्ययो मयि।  
@@ -170,6 +212,13 @@ _श्रीकृष्ण कहते हैं—_ धर्मराज! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! यदि आप मेरे हृदयको जानते हैं और यदि आपका मुझपर विश्वास है तो भीमसेन और अर्जुनको शीघ्र ही धरोहरके रूपमें मुझे दे दीजिये॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+व्यायाआत् विशेषेणायामादुन्नतेः ।
+
+भीमसेनार्जुनौ इत्यत्र न्यासभूतौ मद्दृशे न्यस्तुं योग्यौ ।
 </details>
 </details>
 
@@ -185,6 +234,11 @@ _श्रीकृष्ण कहते हैं—_ धर्मराज! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued,--Thus addressed by the exalted one, Yudhishthira, beholding both Bhima and Arjuna standing with cheerful faces, replied, saying--'O Achyuta, O Achyuta, thou slayer of all enemies, say not so. Thou art the lord of the Pandavas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +264,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We are dependent on thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +297,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What thou sayest, O Govinda, is consistent with wise counsels. Thou never leadest those upon whom Prosperity hath turned her back.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वदसि गोविन्द सर्वं तदुपपद्यते।  
@@ -248,6 +312,12 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 
 गोविन्द! आप जैसा कहते हैं, वह सब ठीक है। जिनकी राज्यलक्ष्मी विमुख हो चुकी है, उनके सम्मुख आप आते ही नहीं हैं॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न हि त्वदग्र इत्यत्र त्वदग्रतः स्थितिर्न हि ।  
+स पारिहार्य इत्यत्र स मागधो देशः मणेः कृते मेध्यानां ऋष्यादीनां पारिहार्यः हारो विहारः परितो विहारयोग्यः ४ । मणेः चिन्तामणित्वेन तन्निकटे दारिद्र्यादिदोषाभावादिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -257,6 +327,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I who stay under thy command regard that Jarasandha is already slain, that the monarchs confined by him have already been set free, that the Rajasuya hath already been accomplished by me. O lord of the universe, O thou best of persons, watchfully act thou so that this task may be accomplished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +357,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without ye then I dare not live, like a sorrowful man afflicted with disease, and bereft of the three attributes of morality, pleasure and wealth. Partha cannot live without Sauri (Krishna), nor can Sauri live without Partha. Nor is there anything in the world that is unconquerable by these two, viz., Krishna and Arjuna. This handsome Bhima also is the foremost of all persons endued with might. Of great renown, what can he not achieve when with ye two? Troops, when properly led, always do excellent service.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षिप्रमेव यथा त्वेतत् कार्यं समुपपद्यते।  
@@ -296,6 +376,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 
 जगन्नाथ! पुरुषोत्तम! आप सावधान होकर वही उपाय कीजिये, जिससे यह कार्य शीघ्र ही पूरा हो जाय। जैसे धर्म, काम और अर्थसे रहित रोगातुर मनुष्य अत्यन्त दुःखी हो जीवनसे हाथ धो बैठता है, उसी प्रकार मैं भी आप तीनोंके बिना जीवित नहीं रह सकता। श्रीकृष्णके बिना अर्जुन और पाण्डुपुत्र अर्जुनके बिना श्रीकृष्ण नहीं रह सकते। इन दोनों कृष्णनामधारी वीरोंके लिये लोकमें कोई भी अजेय नहीं है; ऐसा मेरा विश्वास है॥१२—१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दुर्गत इत्यत्र दुःखं गतः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -305,6 +390,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A force without a leader hath been called inert by the wise. Forces, therefore, should always be led by experienced commanders. Into places that are low, the wise always conduct the water. Even fishermen cause the water (of tank) to run out through holes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +437,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 
 बलौघः सेनाप्रवाहः विचक्षणैः प्रणेतव्यः अन्यथा अन्धजडवदाकचित्कंर बलमित्यर्थः ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सुप्रणीतबल इत्यत्र सुष्ठु अवसरं ज्ञात्वा प्रणीतं प्रयुक्तं बलं येन स तथोक्तः । देशकालादिकं ज्ञात्वा बलं प्रयुञ्जान इत्यर्थः । अविचक्षणैः प्रणीतं यत्र क्वापि प्रयुक्तं बलं अन्धं जडं चाहुः । अन्धवज्घडवच्च कार्यकारीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -356,6 +451,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Experienced leaders always lead their forces noting the loopholes and assailable points of the foe).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +472,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 
 एतदेव सदृष्टान्तमाह यत इति । धीवराः वरधियः यतो यस्मिन् देशे निम्नम् अयत्नत आक्रमणीयं स्थानं भवति तं हि ततः द्वितीयार्थे तसिः इष्टं निरुपद्रवं देशं प्रति जडं सैन्यं नयन्ति न तु मृत्युमुखे महावीरस्याग्रे पातयान्ति अत्र दृष्टान्तः यथा धीवराः नदीजलजीविनः यतश्छिद्रं कुल्यारूपं ततः तेनैव मार्गेण जलं वारि इष्टं केदारादिप्रदेशं नयन्ति तद्वत् ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यतश्छिद्रम् इति यतः यस्मिन् पुरुषे ततः बलात् छिद्रं ‘छिदिर् द्वैधीकरणे’ इति धातोः अङ्गविच्छेद्यो भवति ततस्तत्र ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -381,6 +486,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We shall, therefore, strive to accomplish our purpose following the leadership of Govinda conversant with the science of politics, that personage whose fame hath spread all over the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +517,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For the successful accomplishment of one's purposes one should ever place Krishna in the van, that foremost of personages whose strength consists in wisdom and policy and who possesseth a knowledge of both method and means.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रज्ञानयबलं क्रियोपायसमन्वितम् ।  
@@ -423,6 +538,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 एवं प्रज्ञानयबलं क्रियोपायसमन्वितम्।  
 पुरस्कृर्वीत कार्येषु कृष्णं कार्यार्थसिद्धये॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृष्ण कार्यार्थसिद्धय इत्यत्र हे कृष्णेति सम्बुद्धिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -433,6 +553,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For the accomplishment of one's purpose let, therefore, Arjuna, the son of Pritha, follow Krishna the foremost of the Yadavas and let Bhima follow Arjuna. Policy and good fortune and might will (then) bring about success in a matter requiring valour.' Vaisampayana said,--'Thus addressed by Yudhishthira, the trio Krishna, Arjuna and Bhima, all possessed of great energy, set out for Magadha attired in the garb of Snataka Brahmanas of resplendent bodies, and blessed by the agreeable speeches of friends and relatives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +577,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 अर्जुनः कृष्णमन्वेतु भीमोऽन्वेतु धनञ्जयम्।  
 नयो जयो बलं चैव विक्रमे सिद्धिमेष्यति॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नयो जयो बलं चैव इत्यत्र नयः नीतिः, जयः परवशीकरणाख्यजयः, बलं अन्ते स्वसत्वप्रदर्शनं चेति त्रयं विक्रमात् विशिष्टक्रमात् नयः पूर्वं, जयो मध्ये, बलं पश्चादिति क्रमात्प्रयुक्तं चेत् वृद्धिमेष्यति अन्तिमं बलमतिवृद्धं भवतीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +596,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of superior energy and of bodies already like the Sun, the Moon, and the Fire, inflamed with wrath at the sad lot of their relative kings, those bodies of theirs became much more blazing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +643,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 परिच्छदम् अजिनं दण्डकमण्डलुकाषायादिरूपां सामग्रीम् आच्छाद्य स्वीकृत्य तया स्वं वेषं तिरोधाय वा ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यत्र मापादवृषभम् इत्यत्र वृषभरूपी माषादनामकोऽसुरो माषादवृषभः तं माषादं हत्वा मापनालाञ् शृङ्गद्वयकण्ठना लाख्यान् त्रीन्नालान् तेन चर्मणा आनह्य बद्ध्वा तिस्रो भेर्यः यथा भवन्ति तथा चकार । भेर्यः त्रिभिरेतैस्ताडितास्तिस्रो भेर्यः प्राणदन् ।
+
+वर्षास्विनाम् इत्यत्र वर्षेषु बहुवर्षेषु आसनवन्तो वर्षास्विनः वृद्धास्तेषां, स्नातकानां व्रतस्थानां परिच्छदैरलङ्कारैः४ आच्छाद्य स्वस्वरूपमाच्छाद्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -519,6 +661,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the people, beholding Krishna and Arjuna, both of whom had never before been vanquished in battle, with Bhima in the van, all ready to achieve the same task, regarded Jarasandha as already slain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +686,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 रविसोमाग्निवपुषां दीप्तमासीत्तदा वपुः॥२३॥  
 इतं मेने जरासन्धं दृष्ट्वा भीमपुरोगमौ।  
 एककार्यसमुद्यन्तौ कृष्णौ युद्धेऽपराजितौ॥२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भीमपुरोगमौ इत्यत्र भीमपुरोगमौ भीमस्य पुरोगमौ ।
 </details>
 </details>
 
@@ -565,6 +717,16 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ईशो नरनारायणौ सर्वाणि कार्याणि निमेषोन्मेषादिमहाप्रलयान्तानि वर्तयितुं शीलं ययोस्तौ नियन्तारावित्यर्थः ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्मार्थौ इत्यत्र काममोक्षाणां कामात् मोक्षः धर्मार्थयोः मोचनं येषां तानि कार्याणि स्त्रीसम्भोगादीनि तेषां निग्रहे सति धर्मार्थाविव तौ कृष्णार्जुनौ ईशौ हि ।  
+॥ इति एकविंशोऽध्यायः ॥  
+॥ अथ द्वाविंशोऽध्यायः ॥  
+मागधानां सुरुचिरम् इत्यत्र ऽचैत्यकं बद्धमूलं स्यात्ऽ इत्यभिधानात् चैत्यं बद्धमूलं द्रुमं, जरासन्धजिघांसवः ते कृष्णाद्याः शिरसि जरासन्धशिरसि जिघासन्त इव घातं कुर्वन्त इव द्रुमं गिरिं च विपुलैर्बाहुभिरभि(ह)त्य अभ्यपातयन्निति सम्बन्धः । माल्यदामैः माल्यानां मालायोग्यपुष्पाणां दामैर्दामभिः माल्यदामभिः ।
+
+दृष्ट्वा इत्यत्र दुर्निमित्तं दुःखकारणं दुर्निमित्तात्मकं च तं शृङ्गद्रुमयोः पातम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,6 +738,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For the illustrious pair (Krishna and Arjuna) were masters that directed every operation (in the universe), as also all acts relating to the morality, wealth, and pleasure of every being. Having set out from the country of the Kurus, they passed through Kuru-jangala and arrived at the charming lake of lotuses. Passing over the hills of Kalakuta, they then went on crossing the Gandaki, the Sadanira (Karatoya), and the Sarkaravarta and the other rivers taking their rise in the same mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +764,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 गण्डकीं च महाशोणं सदानीरां तथैव च।  
 एकपर्वतके नद्यः क्रमेणैत्याव्रजन्त ते॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पर्यग्नि कुर्वन् इत्यत्र परितः अग्निः नीराजनरूपोऽग्निः यथा भवति तथा कुर्वन् अकुर्वन् । मङ्गलारत्या सत्कृतवन्त इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -608,6 +780,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They then crossed the delightful Sarayu and saw the country of Eastern Kosala. Passing over that country they went to Mithila and then crossing the Mala and Charamanwati, the three heroes crossed the Ganges and the Sone and went on towards the east. At last those heroes of unfaded glory arrived at Magadha in the heart of (the country of) Kushamva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -629,6 +806,19 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 अतीत्य गङ्गां शोणं च त्रयस्ते प्राङ्मुखास्तदा।  
 कुशचीरच्छदा जग्मुर्मागधं क्षेत्रमच्युताः॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कर्पूरशृङ्गम् इत्यत्र शृङ्गं गोशृङ्गमध्याद्धृतं गोरोचनम् ।
+
+तस्य ह्येतद् इत्यत्र एतत् एतेषां कृष्णभीमार्जुनानां आपणादिषु विचरित्रम् ।
+
+अस्मदागम इत्यत्र अस्मदागमे अस्मान् प्रत्यागमे ।
+
+क्षत्रियो बाहुवीर्य इत्यत्र तस्य क्षत्रियस्य । तस्मात् क्षत्रियाणामप्रगल्भवचनत्वात् हे बार्हद्रथ तव ईरितमपि अप्रगल्भमिति पूर्वपदावृत्त्या योजना ।  
+॥ इति द्वाविंशोऽध्यायः ॥  
+॥ अथ त्रयोविंशोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -638,6 +828,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reaching then the hills of Goratha, they saw the city of Magadha that was always filled with kine and wealth and water and rendered handsome with the innumerable trees standing there.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

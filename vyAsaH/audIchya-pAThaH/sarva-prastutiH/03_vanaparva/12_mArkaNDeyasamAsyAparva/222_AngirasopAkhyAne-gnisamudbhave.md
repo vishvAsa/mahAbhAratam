@@ -29,6 +29,11 @@ title_full = "222 सह नामक अग्निका जलमें प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Markandeya continued, "Mudita, the favourite wife of the fire Swaha, used to live in water. And Swaha who was the regent of the earth and sky beget in that wife of his a highly sacred fire called Advanta. There is a tradition amongst learned Brahmanas that this fire is the ruler and inner soul of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपस्य मुदिता भार्या सहस्य परमा प्रिया।  
@@ -87,6 +92,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is worshipful, resplendent and the lord of all the great Bhutas here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महतां चैव भूतानां सर्वेषामिह यः पतिः।  
@@ -112,6 +122,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that fire, under the name of Grihapati, is ever worshipped at all sacrifices and conveys all the oblations that are made in this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निर्गृहपतिर्नाम नित्यं यज्ञेषु पूज्यते।  
@@ -136,6 +151,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That great son of Swaha--the great Adbhuta fire is the soul of the waters and the prince and regent of the sky and the lord of everything great.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +188,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His (son), the Bharata fire, consumes the dead bodies of all creatures. His first Kratu is known as Niyata at the performance of the Agnishtoma sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दहन् मृतानि भूतानि तस्याग्निर्भरतोऽभवत्।  
@@ -183,6 +208,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 अस्य सहस्य अपां प्रवेशे कारणमाह दहन्निति । अधिभूतं भरतश्चिताग्निः सहस्य पौत्र अद्भुतपुत्रः । अध्यात्मं महतः पुत्रोऽहङ्कारः । भरति बिभर्तीति मृतानि अचेतनानि खादीनि देहाकाराणि धारयतीति भरतो नाम । तस्यैव भूतसंहारस्थानत्वं दहन्निति दार्शतम् । भरस्य भरतस्य । तकारलोप आर्षः । क्रतुर्नाम अध्यात्मम् ऋतुः सङ्कल्पात्मकं मनः। अग्निष्टोमशब्देन 'तस्यैवं विदुषो यज्ञस्यात्मा यजमानः श्रद्धा पत्नी शरीरमिध्ममुरो वेदिर्लोमानि बर्हिः' इत्यादिना तैत्तिरीयके समाम्नातो देहतत्सन्बन्धिक्रियाकलापात्मको मरणरूपावभृथान्तः संसार उच्यते नियतो नित्यः ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अग्निष्टोमे तु नियत इत्यत्र नियतः नियतनामकोऽग्निः । आयान्तं देहदाहकभरतनामकाग्निं दृष्ट्वा नियतः नियतनामकोऽग्निः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -192,6 +222,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That powerful prime fire (Swaha) is always missed by the gods, because when he sees Niyata approaching him he hides himself in the sea from fear of contamination.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +252,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Searching for him in every direction, the gods could not (once) find him out and on beholding Atharvan the fire said to him, 'O valiant being, do thou carry the oblations for the gods! I am disabled from want of strength. Attaining the state of the red-eyed fire, do thou condescend to do me this favour!' Having thus advised Atharvan, the fire went away to some other place. But his place of concealment was divulged by the finny tribe. Upon them the fire pronounced this curse in anger, 'You shall be the food of all creatures in various ways.' And then that carrier of oblations spoke unto Atharvan (as before). Though entreated by the gods, he did not agree to continue carrying their oblations.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +298,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 मध्वक्षं पिङ्गाक्षमग्निं भावप्रधानो निर्देशः । 'द्व्येकयोर्द्विवचनैकवचने' इतिवत् । अन्यथा द्वेकेष्विति स्यात् । द्वित्वैकत्वयोरितिव्यख्यानानुपपत्तिश्च । तेनैकस्त्वमेवाग्नित्वं गच्छेत्यर्थः। तथा च 'निक्षिपाम्यहमग्नित्वं त्वमग्निः प्रथमो भव' इत्युपक्रमस्योपसंहारेण सहैकवाक्यता भवति ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अथर्वन् गच्छ मध्वक्ष इत्यत्र हे अथर्वन् अथर्वाग्ने मध्वक्ष मधुवर्णनयन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -268,6 +313,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then became insensible and instantly gave up the ghost. And leaving his material body, he entered into the bowels of the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +381,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Coming into contact with the earth, he created the different metals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तच्छरीरं संत्यज्य प्रविवेश धरां तदा।  
@@ -352,6 +407,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 देहत्यागप्रकारमाह स इति । तत् स्थूलं शरीरं सन्त्यज्य धरां धारणात् धराल्यस्थानं लिङ्गशरीरं प्रविश्य तत्रापि सङ्कल्पोपनतान् भूम्यादीनस्रजत् । भूमिं स्पृष्ट्वा उपाधौ आवेशं कृत्वा । अत्र धातून् नीलपीतादीन् तानिव वासनामयानि नाडीरूपाणि दृश्यन्ते योगमार्गे । तथा च श्रुतिः 'तस्मिन् शुक्लमुत नीलमाहुः पिङ्गलं हरितं लोहितं च । एष पन्था ब्रह्मणा हानुवित्तस्तेनैति ब्रह्मवित् पुण्यकृत्तैजसश्च' इति तैजसो लिङ्गदेहाभिमानी । पक्षान्तरे तु धातून् मनःशीलादीन् ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भूमिं स्पृष्ट्वाऽसृजद्धातुम् इत्यत्र स्वदेहस्थास्थिश्लेष्मपित्तादिभ्यः भूमौ नानाविधपदार्थान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -361,6 +421,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Force and scent arose from his pus; the Deodar pine from his bones; glass from his phlegm; the Marakata jewel from his bile; and the black iron from his liver. And all the world has been embellished with these three substances (wood, stone and iron). The clouds were made from his nails, and corals from his veins. And, O king, various other metals were produced from his body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +472,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus leaving his material body, he remained absorbed in (spiritual) meditation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीराद्‌ विविधाश्चान्ये धातवोऽस्याभवन् नृप।  
@@ -431,6 +501,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He was roused by the penance of Bhrigu and Angiras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +533,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The powerful fire thus gratified with penance, blazed forth intensely.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा ऋषिं भयाच्चापि प्रविवेश महार्णवम्।  
@@ -473,6 +553,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ऋषिमथर्वाङ्गिरसम् । भयं पूर्वोक्तमेव । सार्धः श्लोकः ॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दृष्ट्वा ऋषिभयाच्चापि इत्यत्र ऋषिभयात् ऋषिभूताथर्वाग्निभयात् ।
 </details>
 </details>
 
@@ -509,6 +594,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But on beholding the Rishi (Atharvan), he again sought his watery refuse. At this extinction of the fire, the whole world was frightened, and sought the protection of Atharvan, and the gods and others began to worship him. Atharvan rummaged the whole sea in the presence of all those beings eager with expectation, and finding out the fire, himself began the work of creation. Thus in olden times the fire was destroyed and called back to life by the adorable Atharvan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमग्निर्भगवता नष्टः पूर्वमथर्वणा ।  
@@ -544,6 +634,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 एवं त्विति । अग्नेरङ्गिरास्ततो बृहस्पतिस्ततः शंय्वादिक्रमेण वेदोक्तान् धिष्ण्यान् नाना स्थानानि अजनयत् । अध्यात्मपक्षे तु समाधेः सकाशाद्व्युत्थितोऽहङ्कारं पुरस्कृत्य वृत्तिनदीषु चिदात्मा सञ्चरतीति ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एष त्वजनयद्धिष्ण्यान् इत्यत्र ऽधिष्ण्यमेको निवसनम्ऽ इति वचनात् ऋषीणां निवासभूतानाश्रमान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -560,6 +655,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But now he invariably carries the oblations of all creatures. Living in the sea and travelling about various countries, he produced the various fires mentioned in the Vedas.
+
+The river Indus, the five rivers (of the Punjab), the Sone, the Devika, the Saraswati, the Ganga, the Satakumbha, the Sarayu, the Gandaki, the Charmanwati, the Mahi, the Medha, the Medhatithi, the three rivers Tamravati, the Vetravati, and the Kausiki; the Tamasa, the Narmada, the Godavari, the Vena, the Upavena, the Bhima, the Vadawa, the Bharati, the Suprayoga, the Kaveri, the Murmura, the Tungavenna, the Krishnavenna and the Kapila, these rivers, O Bharata, are said to be the mothers of the fires!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -606,6 +708,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fire called Adbhuta had a wife of the name of Priya, and Vibhu was the eldest of his sons by her. There are as many different kinds of Soma sacrifices as the number of fires mentioned before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्भुतस्य प्रिया भार्या तस्य पुत्रो विभूरसिः ॥ २६ ॥  
@@ -629,6 +736,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 अद्भुतस्येति । विभूरसिरितिश्रुतेरनुकरणं तेन विभूरसि प्रवाहणो वह्निरसि हव्यवाहन इत्यनुवाकोक्ता । अन्ये च धिष्ण्या अग्नयो दर्शितास्तेषां ज्येष्ठो विभूरित्यर्थः । यावन्तः पावका धिष्ण्याः सन्ति तावन्तः सोमाः सोमयागाः । एतच्च याज्ञिकेष्वेव प्रसिद्धम् ॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सोमास्तावन्त एव च इत्यत्र सोमाः सोमलताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -638,6 +750,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All this race of fires, first-born of the spirit of Brahma, sprang also from the race of Atri. Atri in his own mind conceived these sons, desirous of extending the creation. By this act, the fires came out of his own Brahmic frame. I have thus narrated to thee the history of the origin of these fires.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -659,6 +776,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तानेवाग्नीनेवात्मनि चित्तेऽधारयत् । अग्निं ध्यायतोऽग्निरेव प्रजारूपेणाविर्बभूवेत्यर्थः। एवं च ऋष्यन्तराणामप्युपलक्षणम् । तथा च सर्वं कर्माग्निदैवत्यं सर्वं ब्राह्मणा अग्निसन्ततिरित्युक्तं भवति॥२८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अग्निपुत्रान् इत्यत्र स्रष्टुकामः ब्रह्मा एतावतामग्निपुत्राणां सञ्चारे जगद्दाहभिया एतानग्निपुत्रान् आत्मनि स्वदेहे अधारयत् अस्तम्भयत् ।
+
+निर्हरन्ति हुताशना इत्यत्र कार्ये सति निर्हरन्ति निर्गच्छन्ति चेत्यर्थः ।
 </details>
 </details>
 
@@ -701,6 +825,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are great, resplendent, and unrivalled in power, and they are the destroyers of darkness. Know that the powers of those fires are the same as those of the Adbhuta fire as related in the Vedas. For all these fires are one and same. This adorable being, the first born fire, must be considered as one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्भुतस्य तु माहात्म्यं यथा वेदेषु कीर्तितम् ॥ ३० ॥  
@@ -727,6 +856,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For like the Jyotishtoma sacrifice he came out of Angiras body in various forms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एक एवैष भगवान् विज्ञेयः प्रथमोऽङ्गिराः ॥ ३१ ॥  
@@ -752,6 +886,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have thus described to thee the history of the great race of Agni (fires) who when duly worshipped with the various hymns, carry the oblations of all creatures to the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

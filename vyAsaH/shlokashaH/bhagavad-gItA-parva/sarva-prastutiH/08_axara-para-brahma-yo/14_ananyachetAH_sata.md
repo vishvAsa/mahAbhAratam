@@ -30,7 +30,7 @@ title = "14 अनन्यचेताः सततम्"
 
 ॥8.14॥**नित्यशो माम्** उद्योगप्रभृति **सततं** सर्वकालम् **अनन्यचेता यः स्मरति** अत्यर्थं मत्प्रियत्वेन मत्स्मृत्या विना आत्मधारणम् अलभमानो निरतिशयप्रियां स्मृतिं यः करोति **तस्य नित्ययुक्तस्य** नित्ययोगं काङ्क्षमाणस्य योगिनः **अहं सुलभः** अहम् एव प्राप्यः न मद्भाव ऐश्वर्यादिकः।  
         
-सुप्रापश्च तद्वियोगम् असहमानो ऽहम् एव तं वृणे मत्प्राप्त्यनुगुणोपासनविपाकं तद्विरोधिनिरसनम् अत्यर्थं मत्प्रियत्वादिकं च अहम् एव ददामि इत्यर्थः। यमेवैष वृणुते तेन लभ्यः (मु॰ 3।2।3) इति हि श्रूयते वक्ष्यते च। तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम्। ददामि बुद्धियोगं तं येन मामुपयान्ति ते॥ तेषामेवानुकम्पार्थमहमज्ञानजं तमः। नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता॥ (गीता 10।1011) इति। अतः परम् अध्यायशेषेण ज्ञानिनः कैवल्यार्थिनश्च अपुनरावृत्तिम् ऐश्वर्यार्थिनः पुनरावृत्तिं च आह --
+सुप्रापश्च तद्वियोगम् असहमानो ऽहम् एव तं वृणे मत्प्राप्त्यनुगुणोपासनविपाकं तद्विरोधिनिरसनम् अत्यर्थं मत्प्रियत्वादिकं च अहम् एव ददामि इत्यर्थः। यमेवैष वृणुते तेन लभ्यः (मु॰ 3।2।3) इति हि श्रूयते वक्ष्यते च। तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम्। ददामि बुद्धियोगं तं येन मामुपयान्ति ते॥ तेषामेवानुकम्पार्थमहमज्ञानजं तमः। नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता॥ (गीता 10।1011) इति।  
 </details>
 
 <details><summary>वेदान्तदेशिकः</summary>
@@ -45,6 +45,11 @@ title = "14 अनन्यचेताः सततम्"
 8.14 I am easy to access to that Yogin who is 'ever integrated with Me,' i.e., who wants constant contact with Me, who recollects Me; and whose mind is not in 'anything else without break' (Nityasah), i.e., at the time of meditation and also during all other times (Satatam). As I am exceedingly dear to him, he is unable to sustain himself without remembering Me and cherishing My memory which is incomparably dear to him. I am the only object he wants to attain and not any mode of My being like sovereignty, etc. I Myself grant him the capacity to attain full maturity in devotional practice necessary for attaining Me - namely, the annulment of all obstacles and the establishment of the state of mind that renders Me exceedingly dear to oneself. The Sruti also says: 'He whom this (Self) chooses, by him He can be obtained'
 (Mun. U., 3.2.3 and Ka. U., 2.22). And Sri Krsna Himself will teach: "To those, ceaselessly united, who worship Me, I bestow that discernment by which they come to Me. Out of mercy for them, I, abiding in their heart,
 dispel the darkness born of ignorance, by the brilliant lamp of knowledge" (10.10;11). In the remaining part of this chapter, He teaches that the Jnanis and the aspirants after Kaivalya do not deturn, and that the seekers after power and prosperity return.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso, with undivided mind, and constantly, ever ponders on Myself, to such a Yogī, Pārtha! ambitious of eternal union (with Me,) I am easyfootnote{Sulabhaḥ=I am easy, or I am easily accessible. This is the 823rd name of god. The easy accessibility is further proved by verse IX-26: 'Patram phushpam phalam toyam &c.'}
 </details>
 </details>
 
@@ -135,6 +140,7 @@ being answered: 'Hear what follows from My being easy of attainment.'
 स्वेच्छया प्राणोत्क्रमणं भवतु न वेति नातीवाग्रहः।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 अनन्येति। अन्यस्मिन् विषये चेतो यस्य सोऽन्यचेताः, स न भवतीत्यनन्यचेताः; विषयानासक्तचित्त इत्यर्थः। नित्यशः इत्यनेन षण्मासान् संवत्सरं वेति दीर्घकालत्वं नोच्यत इत्यन्वयः। यत एवमिति। यस्मादेवं नित्यशो मां स्मर्तुर्मदेकतानचित्तस्य योगिनः सुलभोऽहम् अतः तस्मादित्यर्थः। अनन्यचेता विषयानासक्तचित्तः। समाहितो मदेकतानचित्तः भवेन्मुमुक्षुरिति शेषः। एतच्छ्लोकोक्तमीश्वरस्मरणं यद्यहं ब्रह्मास्मीत्याकारकं, तर्हि साक्षान्मुक्तिरेव स्मर्तुः; यदि तु परोक्षेश्वरस्मरणं तर्हि क्रममुक्तिरिति बोध्यम्।  
@@ -177,6 +183,31 @@ being answered: 'Hear what follows from My being easy of attainment.'
 
 अपि च अक्षरं प्राप्ताः अमी जीवाः प्रकृतिवियुक्ताःसन्तः परमात्मानमप्राप्य कथं वर्तेरन्? पूर्णो हि परमात्मा सर्वेषामाधारः। न हि गगनमप्राप्य घटो वर्तेत। यद्यमी परमात्मन्येव स्थितास्तर्हि प्राप्त एव परमात्मेति को भेदो ज्ञानिकैवल्यार्थिनोः? यदि तु ज्ञानिनोऽपि वैकुण्ठलोकप्राप्तिस्तर्हि ऐश्वर्यार्थिकैवल्यार्थिनोरेकत्वमिति नात्राधिकारित्रयकल्पनोचिता रामानुजीया॥१४॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whoso constantly thinks of Me and long, to him I am easily accessible, O son of Pṛithà, to the ever-devout Yogin.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अनन्यचेता इति । अनन्यचेताः न विद्यते अन्यो ब्रह्मातिरिक्तो विषयो यस्य तदनन्यं विषयान्तरस्पृष्टं चेतो यस्य सोऽनन्यचेताः ब्रह्मण्येव समाहितचित्तः सन् यो ब्रह्मविन्मां नित्यशो नित्यं यावज्जीवं तत्रापि सततमविरामं सर्वदा मामेव परं ब्रह्म स्मरति ब्रह्मैवाहमिति स्वात्मानुसंधत्ते तस्यैव नित्ययुक्तस्य सर्वदा मामेवानुसंदधतो योगिनो ब्रह्मनिष्ठस्य यतेरहं सुलभः सुतरामानायासेन लब्धुं शक्यः सुलभः । अप्रयत्नेन प्राप्य इत्यर्थः । यस्मादस्य योगिन इव न प्राणायामाभ्यासक्लेशो नेन्द्रियनिग्रहश्रमो नापि मनोनिरोधायासो नापि च सुषुम्नयोर्ध्वगमनदुःखं नैव च शीर्षकपालभूम्याद्यावरणभेदव्यथा चास्तीषदपि, किंन्वेत्रैव तिष्ठतः प्रारब्धपरिक्षये स्वत एव प्राणेन्द्रियमनोबुद्ध्यादीनां सुषुप्ताविव ब्रह्मणि विलये सत्यप्रयत्नेन जीवः प्राज्ञमिव ब्रह्मविन्मां निर्विशेषं निष्कलं निष्क्रियं शान्तमनन्तमपूर्वमनपरमवाह्यमानन्दघनं परं ब्रह्म प्राप्नोति । तस्माद्ब्रह्मविदो यतेर्ब्रह्मनिष्ठस्य मत्प्राप्तेः सुलभत्वादहं सुलभ इत्युच्यते । सुलभो नाम सुखप्राप्यस्ततस्त्वमनन्यचेताः सन् मां सर्वदा संस्मरेत्यर्थः ।  
+सर्वं कर्म संन्यस्यैकाकी मौनी भैक्ष्यजीवी भूयो यत्रकुत्राप्युपविश्य सर्वमिदमहं च ब्रह्मैवेत्यध्यात्मदृष्ट्या सर्वदा सर्वं ब्रह्मैव यः पश्यति तस्य योगिनो ब्रह्मनिष्ठस्य यतेरहं सुलभ इति स्वप्राप्तिसुलभत्वं प्रतिपाद्येदानीं स्वं प्राप्तवतां फलमाह—
+
+मामिति । मां सच्चिदानन्दैकरसं परं ब्रह्मोपेत्य मदेकरसतां प्राप्य तत एव परमामनुत्तमां केवलानन्दमयीं संसिद्धिं मदात्मना स्थितिलक्षणां विदेहमुक्तिं गता महात्मानो महानुभावा यतयः । यद्वा महात्मानः महान्नित्यनिरन्तरब्रह्मनिष्ठया निःशेषविनष्टरजस्तमोगुणकार्यत्वादतिस्वच्छतरत्वेन प्रकृष्टः केवलः शुद्धसत्त्वभावापन्न आत्मा मनो येषां ते महात्मानः सुप्रसन्नान्तःकरणाः ततएव परमामनुत्तमफलप्रदानोन्मुखीं संसिद्धिं सुखानुभूतौ दुःखानुभूतौ च वृत्तेर्ब्रह्मात्मना संस्थितिरेव संसिद्धिस्तां बहुजन्माभ्यस्तां सर्वास्वप्यवस्थास्वप्रतिबद्धातेर्मिनल्खंडाकारवृत्तिलक्षणां गताः प्राप्ता यतयो ब्रह्मनिष्ठा मां कार्यकारणभावविकलं मायातत्कार्यलेशसंबन्धशून्यं सद्धनं चिद्धनमानन्दघनं परं ब्रह्मोपेत्य मद्भावं प्राप्य घटाकाशो महाकाशतामिव स्वयं ब्रह्मैकतां प्राप्य अशाश्वतं शाश्वतो ब्रह्मभावस्ततो विलक्षणत्वादशाश्वतं नश्वरं तत्रापि दुःखालयमाध्यात्मिकादिदुःखाश्रयं जन्म । अत्र जन्मना विकारेण विकारि जनिमच्छरीरं गृह्यते । विदेहमुक्तिं प्राप्ता ब्रह्मविदः पुनर्नित्यं दुःखभूयिष्ठं शरीरं दैवं प्राजापत्यं वा गान्धर्वं वा मानुषं वान्यद्वा नाप्नुवन्ति । कारणाभावादविद्याकामकर्माणि खलु शरीरप्राप्तिकारणं तेषां सर्वेषां सम्यग्ज्ञानमहाग्निज्वालाभिर्भस्मीभूतत्वात् मुक्ता न पुनरावर्तन्ते । ‘नच पुनरावर्तते नच पुनरावर्ततेऽ इति श्रुतेः । अभ्यासः संशयं विच्छिनत्तीत्यर्थः ।  
+एवं ब्रह्मभावापन्नानां ब्रह्मविदां पुनरावृत्त्यभावं प्रतिपाद्य तदितरेषां श्रुतिशून्यानां तद्गतामप्यसम्यग्दर्शनवतां स्वेतरप्राप्तिमतां पुनरावृत्तिरस्त्येवेति सूचयन्नुक्तमेवार्थं पुनर्हढीकरोति, ब्रह्मविदां मुक्तिसिद्धावसंशयसिद्ध्यर्थं यतीनां सम्यग्दर्शनसिद्धौ प्रयत्नसूचनार्थं च-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अनन्येति । हे पार्थ! मद्यतिरिक्तस्यान्यस्य दुर्लभत्वेन यो मद्भक्तः ब्रह्मैवाहमहमेव ब्रह्मेत्यनवरतानुसंधानादनन्यभावमापन्नं चेतो यस्य सो ऽयमनन्यचेताः सन् प्रत्यगभेदेन मां परमात्मानं स्मरति । किं दिनमेकमेवं स्मर्तव्यमिति तत्राह- नित्यश इति । प्रतिदिनं यावज्जीवं स्मर्तव्यमित्यर्थः । यावज्जीवं प्रतिदिनं किं घटिकामात्रं स्मर्तव्यम् ? तत्राह- सततमिति । सततं  
+निरन्तरम्, सुप्तेरुत्थाय सुप्त्यन्तमित्यर्थः । ‘सुप्तेरुत्थाय सुप्त्यन्तं ब्रह्मैकं प्रविचिन्त्यताम्’ इति श्रुतेः । एवं मां यः स्मरति तस्यैवं मद्भावारूढत्वेन नित्ययुक्तस्य प्रत्यगभिन्नब्रह्मज्ञानिनो वासुदेवो ऽहं सुलभः वायुधारणां विना ऽपि तदात्मत्वेनानायासतो लभ्य इत्यर्थः ।  
+‘सकृदेव प्रपन्नाय तवास्मीति च याचते । अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ॥ ’  
+इत्येवं परममुलभत्वेन प्रख्यातबिरुदं त्वामनुप्राप्य त्वद्भावारूढा योगिनः किं त्वय्येवावतिष्ठन्ते उत धूमादिमार्गतश्चन्द्रलोकादिगन्तृपुरुषवत् पुनरावर्तन्ते ? तथा चेत् किं तव सौलभ्येनेत्याकाङ्क्षायामाह—
+
+मामिति । यत एवमुक्तलक्षणा मद्भावारूढत्वेन महानात्मा ऽन्तःकरणं येषां ते महाऽऽत्मानो मद्भक्ताः स्वाविद्यापदतत्कार्यकलनासहसत्तासामान्यस्वरूपावस्थानलक्षणविदेहकैवल्यरूपं मामुपेत्याध्यात्मिकादिदुःखानि आलीयन्ते ऽस्मिन्निति दुःखालयं पुनर्जन्म नाप्नुवन्ति । तत्किं शाश्वतम् ? तत्राह— अशाश्वतमिति । अनवस्थितस्वरूपत्वेन क्षणभङ्गुरत्वात् ‘तमेवं ज्ञात्वा ऽति मृत्युमेति’ ‘तरति शोकमात्मवित्’ ‘गुहाग्रन्थिभ्यो विमुक्तो ऽमृतो भवति’ इत्यादिश्रुतेः । अतस्ते सम्यग्ज्ञानफलात्मकत्वेन परमां सर्वोत्कृष्टं सिद्धिं मत्स्वरूपावस्थानलक्षणां मुक्तिं गताः प्राप्ताः, नान्यथेत्यर्थः ।  
+‘न च पुनरावर्तते१’ इति श्रुत्या ब्रह्मलोकगामिनामप्यपुनरावृत्तिदर्शनात् त्वत्प्राप्तेरपि तत्तुल्यत्वात् तयोः को विशेष इत्येवं प्राप्ते, तत्रोच्यते—
+</details>
 </details>
 
 </div>
@@ -193,6 +224,11 @@ being answered: 'Hear what follows from My being easy of attainment.'
 
 ॥8.14॥ नित्ययुक्तस्य योगिन इत्येतयोरेकार्थतानिरासार्थमाह --
 **नित्ये**ति। नित्योपायवत्त्वेन सम्पूर्णयोगस्येत्यर्थः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+He who with his mind not given to other things daily and constantly thinketh upon Me,—to him who daily practising the course becomes Yogin, i.e., accomplished of the means, I am easily accessible, O Partha.
 </details>
 </details>
 
@@ -217,6 +253,25 @@ being answered: 'Hear what follows from My being easy of attainment.'
 <details><summary>शङ्करनारायणः</summary>
 
 8.12-14 Sarvadvarani etc., upto Yoginah. The gates : the sense organs, like the eyes and not the place of excrement etc. Restraining the mind in the heart : By this, only the absence of attachment towards the objects, and not any seat, is stated. One's own Prana : the driver of one's own Self (the vital air). So, the meaning is 'Fixing this Prana in the head i.e., the very Self with the Power-of-Will, lying beyond all categories. Thus the controlling of body \[has been prescribed\]. Reciting Om : This denotes the act of controlling the sense of speech. Meditating on Me : It signifies the non-wandering of the mind over other objects. Whosoever travels well : Whosoever travels day after day not to return back (i.e., for final emancipation). Therefore casting away the body i.e., longing 'How to avoid taking once again the body, a repository of all troubles', whosoever remembers Me always with his mind, that thinks nothingelse-he reaches Me i.e., he realises My state. Really the Sage (Vyasa) does not favour \[the idea of\] upward flight \[of the Soul from the body\] that may go against the pronounced intention of \[attaining\] total identity with the Absolute Brahman that admits no duality. Therefore it has been said : 'If the Siva-existence (the Absolute State) is Omnipresent, then the upward flight serves no purpose indeed. On the othe hand, if Siva (the Absolute) is not Omnipresent then the upward flight cannot yield Siva (the Auspicious one, the Absolute)'. Alternately \[the Gita passage may be interpreted as :\] If some persons have not undergone the process of constant practice, yet at the time of death there arises \[in them\] - due to some undefinable reason, like the Free Will of the Lord and the like-a condition, similar to the one mentioned above, then \[in the case of those persons\] this condition itself - characterised as 'the flight from the body' (getting oneself disassociated from the body) - is stated \[by the Sage\] as a means obstructing all the other potential mental impressions. That is why in the passage starting 'That unchanging one which the Veda-knowers speek of' and ending 'I shall tell you that', \[the Sage\] has made a solemn declaration in order to explain the astonishing nature of the reflection on the Bhagavat - even though it lasts only a moment - marked by the destruction of all the \[other\] potential mental impressions. Hence the great teachers also say : 'O Sambhu ! If You could set Your foot, atleast for the duration of a single winking of the eye, in \[my\] blemishless mind, what else would You not accomplish \[for me\]'. That is why, with a view to satisfy those who raise the estion 'But the breaking \[of body of the wise\] has been found without remembrance \[of the Lord\] at the time of departure', here it is said 'He who \[remembers Me\] constantly with the mind, not attached to any other thing.' The meaning of it is : 'He whose mind is not attached to any other result to be achieved.' For him I am easy to attain : For him there is no need to undertake the trouble of searching for a suitable time for departure; making pilgrimage to sacred places; \[waiting for\] the time of the summer solastice; taking shelter in the temples; augmenting the \[Strand\] Sattva; remaining absorbed in the thought \[of the Lord\]; \[expecting\] the auspicious moment of einox and of the day \[time\]; selecting a locality that is naturally pure; having body free from dirt of attachment (or unguent); wearing clean cloth; and similar other ones. Hence it has been stated earlier \[under VIII, 5-7 above\] 'Either in a sacred place or in the house of a dog-cooker' etc. But it has been declared that 'He attains My State.' Will there he rirth for him even after attaining that State ; Considering this doubt \[the Lord\] says :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अनन्यचेताः सततं यो मां समरति नित्यशः ।  
+तस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः ॥ १४ ॥
+
+तस्य नित्ययुक्तस्य अविच्छिन्नसमाधेः योगिनोऽहं नित्यशः  
+सर्वासु अवस्थासु सुखात्मिकासु दुःखात्मिकासु वा सुलभः सुप्रापः ।  
+कस्य । यः सततम् अव्यवधानेन मां यथोक्तयोगाभ्यस्तरूपतया  
+एकं तत्त्वं परमात्मानम् अनन्यचेताः अन्यतोमद्व्यत्तिरिक्तात् वस्तुनो  
+निवृत्तान्तःकरणः स्मरति आत्मत्वेन प्रत्यवमृशति ।
+
+यं यं भावं स्मरन्वापि -------------------- । (८ । ६)
+
+इत्यादिना उक्तोपपत्त्या  
+सर्वात्मकमत्स्वरूपप्रत्यवमर्शाभ्याससुदृढसंस्कारस्य  
+योगिनस्तस्यामवस्थायामहमात्मभूतत्वात् कथं दुष्प्राप इति  
+तात्पर्यम् ॥ १४ ॥
 </details>
 </details>
 
@@ -291,6 +346,16 @@ I am easy of attainment.
 8.14 अनन्यचेताः with the mind not thinking of any other object; सततम्
 constantly; यः who; माम् Me; स्मरति remembers; नित्यशः daily; तस्य of him; अहम् I; सुलभः easily attainable; पार्थ O Partha; नित्ययुक्तस्य
 eversteadfast; योगिनः of Yogi.Commentary I am easily attainable by that eversteadfast Yogi who constantly and daily remembers Me (for a long time); not thinking of anything else (with a single mind or onepointed mind); O Partha (Arjuna).Commentary Constantly remembering the Lord throughout the life is the most easy way of attaining Him.Ananyachetah He has no attachment for any other object. He will not think of any other object save his IshtaDevata or tutelary deity.Nityasah For a long time; i.e.; till the end of life.He who remembers the Lord by fits and starts or he who remembers Him for six montsh and then leaves the practice and then again remembers Him for six months and so on cannot attain Him. (Cf.IX.22;34)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+To the ever-restrained Yogi who constantly remembers Me every day with his mind on nothing else, O Pārtha, I am easily accessible.
+</details>
+
+<details><summary>Telang</summary>
+
+To the devotee who constantly practises abstraction, O son of Prithâ! and who with a mind not (turned) to anything else, is ever and constantly meditating on me, I am easy of access.
 </details>
 </details>
 

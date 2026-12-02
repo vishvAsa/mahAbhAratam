@@ -29,6 +29,11 @@ title_full = "093 अर्जुनद्वारा श्रुतायु,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Upon the fall of Sudakshina and of the heroic Srutayudha, O monarch, thy warriors, filled with wrath, rushed with speed at Partha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हते सुदक्षिणे राजन् वीरे चैव श्रुतायुधे।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Abhishahas, the Surasenas, the Sivis, the Vasatis began, O king, to scatter their arrowy showers on Dhananjaya. The son of Pandu then consumed by means of his arrows six hundred of them at once.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीषाहाः शूरसेनाः शिबयोऽथ वसातयः।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, those warriors, terrified, fled away like smaller animals from a tiger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rallying, they once more surrounded Partha, who was slaying his foes and vanquishing them in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते निवृत्ताः पुनः पार्थं सर्वतः पर्यवारयन्।  
@@ -114,6 +134,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhananjaya then, with shafts sped from Gandiva, speedily felled the heads and arms of the combatants thus rushing upon him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामापततां तूर्णं गाण्डीवप्रेषितैः शरैः।  
@@ -133,6 +158,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Not an inch of the field of battle was unstrewn with fallen heads, and the flights of crows and vultures and ravens that hovered over the field seemed to form a cloudy canopy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +189,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing their men thus exterminated, Srutayus and Achyutayus were both filled with wrath. And they continued to contend vigorously with Dhananjaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +235,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great might, proud, heroic, of noble lineage, and possessed of strength of arms, those two bowmen, O king, solicitous of winning great fame and desirous, for the sake of thy son, to compass the destruction of Arjuna, quickly showered upon the latter their arrowy downpours at once from his right and left.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वरायुक्तौ महाराज प्रार्थयानौ महद् यशः।  
@@ -219,6 +259,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those angry heroes, with a thousand straight shafts, covered Arjuna like two masses of clouds filling a lake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +285,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that foremost of car-warriors viz., Srutayus filled with wrath, struck Dhananjaya with a well-tempered lance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतायुश्च ततः क्रुद्धस्तोमरेण धनंजयम्।  
@@ -260,6 +310,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That crusher of foes viz., Arjuna, then, deeply pierced by his mighty foe, swooned away in that battle, stupefying Kesava also (by that act).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽतिविद्धो बलवता शत्रुणा शत्रुकर्शनः।  
@@ -279,6 +334,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, the mighty car-warrior Achyutayus forcibly struck the son of Pandu with a keen-pointed spear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +380,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By the act he seemed to pour an acid upon the wound of the high-souled son of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वस्य सैन्यस्य तावकस्य विशाम्पते।  
@@ -339,6 +404,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Deeply pierced therewith, Partha supported himself by seizing the flag-staff. Then a leonine shout was sent forth by all the troops, O monarch, in the belief that Dhananjaya was deprived of life. And Krishna also was scorched with grief upon beholding Partha senseless. Then Kesava comforted Dhananjaya with soothing words..
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +437,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those foremost of car-warriors, (viz., Srutayus and Achyutayus), of true aim, pouring their arrowy showers on all sides, in that battle, made Dhananjaya and Vasudeva of Vrishni's race invisible with their car and car-wheels and Kuvaras, their steeds and flagstaff and banner. And all this seemed wonderful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +473,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile, O Bharata, Vibhatsu slowly regained his senses, like one come back from the very abode of the king of the dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्याश्वस्तस्तु बीभत्सुः शनकैरिव भारत।  
@@ -419,6 +499,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding his car with Kesava overwhelmed with arrows and seeing also those two antagonists of his staying before him like two blazing fires, the mighty car-warriors Partha then invoked into existence the weapon named after Sakra. From that weapon flowed thousands of straight shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +592,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those shafts struck Srutayus and Achyutayus, those mighty bowmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतायुषश्च निधनं वधश्चैवाच्युतायुषः ।  
@@ -526,6 +616,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the arrows shot by the latter, pierced by those of Partha, coursed through the welkin. And the son of Pandu quickly baffling those arrows by the force of his own arrows, began to career over the field, encountering mighty car-warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +644,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile Srutayus and Achyutayus were, by Arjuna's arrowy showers, deprived of their arms and heads. And they fell down on the earth, like a couple of tall trees broken by the wind. And the death of Srutayus and slaughter of Achyutayus created surprise equal to what men would feel at the sight of the ocean becoming dry. Then slaying fifty car-warriors amongst the followers of those two princes, Partha proceeded against the Bharata army, slaying many foremost of warriors. Beholding both Srutayus and Achyutayus slain, their sons, those foremost of men, viz., Niyatayus and Dirghayus, O Bharata, both filled with rage, rushed against the son of Kunti, scattering shafts of diverse kinds, and much pained by the calamity that had happened to their sires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतायुषं च निहतं प्रेक्ष्य चैवाच्युतायुषम्।  
@@ -571,6 +671,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arjuna, excited with rage, in a moment despatched them both towards Yama's abode, by means of straight shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावर्जुनो मुहूर्तेन शरैः संनतपर्वभिः।  
@@ -590,6 +695,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those bulls among Kshatriyas (that were in the Kuru army) were unable to resist Partha who agitated the Dhartarashtra ranks, like an elephant agitating the waters of a lake filled with lotuses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,6 +721,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then thousands of trained elephant-riders amongst the Angas, O monarch, filled with rage, surrounded the son of Pandu with their elephant-force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गास्तु गजवारेण पाण्डवं पर्यवारयन्।  
@@ -630,6 +745,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Urged by Duryodhana, many kings also of the west and the south, and many others headed by the ruler of the Kalingas, also surrounded Arjuna, with their elephants huge as hills.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +771,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Partha however, with shafts sped from Gandiva, quickly cut off the heads and arms, decked with ornaments, of those advancing combatants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामापततां शीघ्रं गाण्डीवप्रेषितैः शरैः।  
@@ -670,6 +795,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The field of battle, strewn with those heads and arms decked with Angadas, looked like golden stones entwined by snakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -717,6 +847,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the arms of warriors cut off therewith, while failing down, looked like birds dropping down from trees.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरैः सहस्रशो विद्धा द्विपाः प्रसृतशोणिताः।  
@@ -757,6 +892,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the elephants, pierced with thousands of arrows and shedding blood (from their wounds), looked like hills in the season of rains with liquefied red chalk streaming down their sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानावेषधरा राजन् नानाशस्त्रौघसंवृताः ।  
@@ -776,6 +916,13 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Others, slain by Partha with sharp shafts, lay prostrate on the field. And many Mlecchas on the backs of elephants, of diverse kinds of ugly forms, robed in diverse attires, O king, and armed with diverse kinds of weapons, and bathed in blood, looked resplendent as they lay on the field, deprived of life by means of diverse kinds of arrows. And thousands of elephants along with their riders and those on foot that urged them forward, struck with Partha's shafts, vomited blood, or uttered shrieks of agony, or fell down, or ran ungovernably in all directions.
+
+And many, exceedingly frightened, trod down and crushed their own men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -797,6 +944,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many which were kept as reserves and which were fierce as snakes of virulent poison, did the same.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -826,6 +978,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And many terrible Yavanas and Paradas and Sakas and Valhikas, and Mlecchas born of the cow (belonging to Vasishtha), of fierce eyes, accomplished in smiting looking like messengers of Death, and all conversant with the deceptive powers of the Asuras and many Darvabhisaras and Daradas and Pundras numbering by thousands, of bands, and together forming a force that was countless, began to shower their sharp shafts upon the son of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदन्त्यसुरमायां ये सुघोरा घोरचक्षुषः ॥ ४१ ॥  
@@ -854,6 +1011,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accomplished in various modes of warfare, those Mlecchas covered Arjuna with their arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -926,6 +1088,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon them, Dhananjaya also quickly poured his arrows. And those arrows, shot from Gandiva, looked like flights of locusts, as they coursed through the welkin. Indeed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामपि ससर्जाशु शरवृष्टिं धनंजयः।  
@@ -951,6 +1118,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhananjaya, having by his arrows caused a shade over the troops like that of the clouds, slew, by the force of his weapons, all the Mlecchas, with heads completely shaved or half-shaved or covered with matted locks, impure in habits, and of crooked faces.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -984,6 +1156,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those dwellers of hills, pierced with arrows, those denizens of mountain-caves, fled away in fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरैश्च शतशो विद्धास्ते संघा गिरिचारिणः।  
@@ -1010,6 +1187,13 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And ravens and Kankas and wolves, with great glee, drank the blood of those elephants and steeds and their Mleccha-riders overthrown on the field by Partha with his sharp shafts. Indeed, Arjuna caused a fierce river to flow there whose current consisted of blood.
+
+(Slain) foot-soldiers and steeds and cars and elephants constituted its embankments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1046,6 +1230,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The showers of shafts poured constituted its rafts and the hairs of the combatants formed its moss and weeds. And the fingers cut off from the arms of warriors, formed its little fishes. And that river was as awful as Death itself at the end of the Yuga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1084,6 +1273,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that river of blood flowed towards the region of Yama, and the bodies of stain elephants floating on it, obstructed its current.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथास्थलं च निम्नं च न स्याद् वर्षति वासवे॥५२॥  
@@ -1109,6 +1303,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the earth was covered all over with the blood of Kshatriyas and of elephants and steeds and their riders, and became one bloody expanse like to what is seen when Indra showers a heavy down-pour covering uplands and lowlands alike. And that bull among Kshatriyas despatched six thousand horsemen and again a thousand foremost of Kshatriyas in that battle into the jaws of death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1141,6 +1340,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thousands of well-equipped elephants, pierced with arrows, lay prostrate on the field, like hills struck down by thunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरैः सहस्रशो विद्धा विधिवत्कल्पिता द्विपाः ॥ ५४ ॥  
@@ -1166,6 +1370,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arjuna careered over the field, slaying steeds and car-warriors and elephants, like an elephant of rent temples crushing a forest a reeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1194,6 +1403,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As a conflagration, urged by the wind, consumes a dense forest of trees and creepers and plants and dry wood and grass, even so did that fire, viz., Pandu's son Dhananjaya, having shafts for its flames and urged on by the Krishna-wind, angrily consume the forest of thy warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1225,6 +1439,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Making the terraces of cars empty, and causing the earth to be strewn, with human bodies, Dhananjaya seemed to dance bow in hand, in the midst of those vast masses of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शून्यान्‌ कुर्वन् रथोपस्थान् मानवैः संस्तरन् महीम् ॥ ५८ ॥  
@@ -1251,6 +1470,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Deluging the earth with blood by means of his shafts, endued with the strength of the thunder, Dhananjaya, excited with wrath, penetrated into the Bharata host. While thus proceeding, Srutayus, the ruler of the Amvashthas, resisted him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1281,6 +1505,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arjuna then, O sire, speedily felled with keen shafts equipped with Kanka feathers, the steeds of Srutayus struggling in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यार्जुनः शरैस्तीक्ष्णैः कङ्कपत्रपरिच्छदैः ।  
@@ -1301,6 +1530,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And cutting off with other shafts, the bow also of his antagonist, Partha careered over the field. The ruler of the Amvashthas, then with eyes troubled in wrath, took up a mace and approached the mighty car-warrior Partha and Kesava also in that battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1355,6 +1589,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that hero, uplifting his mace, stopped the (progress of Arjuna's) car by its strokes, and struck Kesava also therewith. Then that slayer of hostile heroes, viz., Arjuna, beholding Kesava struck with that mace, became filled with wrath. And, then, O Bharata, that hero, with his shafts, equipped with wings of gold, covered the ruler of the Amvashthas, that foremost or car-warriors, armed with mace, like clouds covering the risen sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदया ताडितं दृष्ट्‌वा केशवं परवीरहा ॥ ६४ ॥  
@@ -1407,6 +1646,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With other shafts, Partha then cut off the mace of that high-souled warrior in fragments, reducing it almost to dust. And all this seemed highly wonderful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापरैः शरैश्चापि गदां तस्य महात्मनः ॥ ६६ ॥  
@@ -1432,6 +1676,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that mace of his cut off in fragments, the ruler of the Amvashthas took up another huge mace, and repeatedly struck both Arjuna and Kesava therewith.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1459,6 +1708,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, Arjuna with a couple of sharp broad-faced arrows, cut off the uplifted arms of Srutayus which held the mace, those arms that looked like a couple of Indra's standard, and with another winged arrow, he cut off the head of that warrior.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यार्जुनः क्षुरप्राभ्यां सगदावुद्यतौ भुजौ ॥ ६८ ॥  
@@ -1485,6 +1739,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus slain, Srutayus fell down, O king, filling the earth with a loud noise, like a tall standard of Indra when the strings, tying it to the engine on which it is set, are cut off.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पपात हतो राजन् वसुधामनुनादयन् ॥ ६९ ॥  
@@ -1510,6 +1769,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Surrounded then on all sides by rounds of cars and by hundreds upon hundreds of elephants and cars, Partha became invisible like the sun covered with clouds.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

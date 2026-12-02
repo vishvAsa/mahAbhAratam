@@ -29,6 +29,11 @@ title_full = "022 युधिष्ठिरकी रणयात्रा, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said,--"Then, O bull of Bharata's race, king Yudhishthira, disposing his own troops in counter array against the divisions of Bhishma, urged them on, saying,--'The Pandavas have now disposed their forces in counter array agreeably to what is laid down (in the scriptures).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा स्वां सेनां समनोदयत्।  
@@ -74,6 +79,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! तद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye sinless ones, fight fairly, desirous of (entering) the highest heaven'.--In the centre (of the Pandava army) was Sikhandin and his troops, protected by Arjuna. And Dhristadyumna moved in the van, protected by Bhima.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्ये शिखण्डिनोऽनीकं रक्षितं सव्यसाचिना।  
@@ -93,6 +103,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! तद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The southern division (of the Pandava army) was protected. O king, by that mighty bowman, the handsome Yuyudhana, that foremost combatant of the Satwata race, resembling Indra himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +130,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! तद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhisthira was stationed on a car that was worthy of bearing Mahendra himself, adorned with an excellent standard, variegated with gold and gems, and furnished with golden traces (for the steeds), in the midst of his elephant divisions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +165,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! तद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His pure white umbrella with ivory handle, raised over his head, looked exceedingly beautiful; and many great Rishis walked around the king uttering words in his praise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुच्छ्रितं दन्तशलाकमस्य  
@@ -168,6 +193,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! तद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many priests, and regenerate Rishis and Siddhas, uttering hymns in his praise wished him, as they walked around, the destructions of his enemies, by the aid of Japas, and Mantras, efficacious drugs, and diverse propitiatory ceremonies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +223,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! तद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That high-souled chief of the Kurus, then giving away unto the Brahmanas kine and fruits and flowers and golden coins along with cloths proceeded like Sakra, the chief of the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स वस्त्राणि तथैव गाश्च  
@@ -216,6 +251,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! तद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The car of Arjuna, furnished with a hundred bells, decked with Jamvunada gold of the best kind, endued with excellent wheels, possessed of the effulgence of fire, and unto which were yoked white steeds, looked exceedingly brilliant like a thousand suns.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +291,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! तद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on that ape-bannered car the reins of which were held by Kesava, stood Arjuna with Gandiva and arrows in hand--a bowman whose peer exists not on earth, nor ever will.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +355,23 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! तद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For crushing thy sons' troops he who assumeth the most awful form,--who, divested of weapons, with only his bare hands, poundeth to dust men, horses, and elephants,--that strong-armed Bhimasena, otherwise called Vrikodara, accompanied by the twins, became the protector of the heroic car-warriors (of the Pandava) army. Like unto a furious prince of lions of sportive gait, or like the great Indra himself with (earthly) body on the Earth, beholding that invincible Vrikodara, like unto a proud leader of an elephantine herd, stationed in the van (of the army), the warriors on thy side, their strength weakened by fear, began to tremble like elephants sunk in mire. [^g6_6_22_1_n1] [^g6_6_22_1_n2] [^g6_6_22_1_n3] [^g6_6_22_1_n4] [^g6_6_22_1_n5] [^g6_6_22_1_n6]
+
+[^g6_6_22_1_n1]: The Bengal texts read Kanchana-bhanda-yuktam. The Bombay reading is much better, being Kanchanabhanda-yoktam; again, for Nagakulasya the Bombay edition reads Nagapurasya, Nilakantha notices the latter reading.
+
+[^g6_6_22_1_n2]: The Bengal reading is Mahindram (king of earth, or king); the Bombay reading is Mahendram (the great Indra). Without iva any word to that effect, Mahendram would be ungrammatical.
+
+[^g6_6_22_1_n3]: The Bengal texts read, and as I think, correctly, Stutavanta enam. The Bombay reading is Srutavanta enam. In the case of regenerate Rishis and Siddhas it is scarcely necessary to say that they are conversant with the Srutis.
+
+[^g6_6_22_1_n4]: The Bengal reading Sahasrani for Savastrani is correct. I adopt the latter,
+
+[^g6_6_22_1_n5]: This is how I understand this verse, and I am supported by the Burdwan Pundits. Nilakantha, it seems, thinks that the car had a thousand wheels resembling a thousand suns.
+
+[^g6_6_22_1_n6]: Verse 15 is read variously. As the last word of the first line, I read Achakarsha for raraksha, and accordingly I take that as a genitive and not an ablative particle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भीमसेनः सहितो यमाभ्यां  
@@ -344,6 +406,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! तद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Unto that invincible prince Gudakesa staying in the midst of his troops, Janardana, O chief of Bharata's race, said--He, who scorching us with his wrath, stayeth in the midst of his forces, he, who will attack our troops like a lion, he, who performed three hundred horse-sacrifices,--that banner of Kuru's race, that Bhishma,--stayeth yonder!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनीकमध्ये तिष्ठन्तं राजपुत्रं दुरासदम्।  
@@ -370,6 +437,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! तद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yon ranks around him on all sides great warriors like the clouds shrouding the bright luminary.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +478,11 @@ _भगवान् वासुदेव बोले—_ धनंजय! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of men, slaying yon troops, seek battle with yonder bull of Bharata's race."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

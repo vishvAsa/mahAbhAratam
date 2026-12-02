@@ -29,6 +29,11 @@ title_full = "190 हिरण्यवर्माके आक्रमणक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Drupada, O chastiser of foes, bestowed great attention on everything in connection with that daughter of his, teaching her writing and painting and all the arts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्य दूतेन द्रुपदस्य तदा नृप।  
@@ -74,6 +79,11 @@ _भीष्मजी कहते हैं—_ राजन्! दूतक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in arrows and weapons that child became a disciple of Drona. And the child's mother, of superior complexion, then urged the king (her husband) to find, O monarch, a wife for her, as if she were a son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा भूय एवाथ ज्ञात्वा तत्त्वमथागमत्।  
@@ -118,6 +128,11 @@ _भीष्मजी कहते हैं—_ राजन्! दूतक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Prishata, beholding that daughter of his to have attained the full development of youth and assured of her sex began to consult with his queen. And Drupada said, 'This daughter of mine that so enhanceth my woe, hath attained her youth. Concealed, however, she hath hitherto been by me at the words of the trident-bearing deity!' The queen replied, 'That, O great king, can never be untrue! Why, indeed, would the Lord of the three worlds say that would not occur? If it pleases thee, O king, I will speak, and listen to my words, and, O son of Prishata's race, having listened to me, follow thy own inclination!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +181,11 @@ _भीष्मजी कहते हैं—_ राजन्! दूतक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the wedding of this child with a wife be caused to be performed carefully. The words of that god will be true.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +241,11 @@ _भीष्मजी कहते हैं—_ राजन्! दूतक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is my certain belief!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि प्रकृत्या वै भीतः किल्विषी च नराधिपः।  
@@ -247,6 +272,11 @@ _भीष्म कहते हैं—_ राजा द्रुपद उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that royal couple, having settled their resolution of that affair, chose the daughter of the king of the Dasarnakas as their son's wife. After this, the royal Drupada, that lion among kings, having enquired about the purity of descent, of all the rulers of the earth, selected the daughter of the king of Dasarnakas for wife to Sikhandin. He, who was called the king of the Dasarnakas was named Hiranyavarman; and he gave away his daughter to Sikhandin. And Hiranyavarman, the king of the Dasarnakas, was a powerful monarch, incapable of being easily vanquished. Incapable of being resisted, that high-souled monarch possessed a large army. And sometimes after the wedding, the daughter of Hiranyavarman, O best of monarchs, attained her youth while the daughter of Drupada also had attained hers. And Sikhandin, after marriage, came back to Kampilya. And the former soon came to know that the latter was a woman like herself. And the daughter of Hiranyavarman, having ascertained that Sikhandin was really a woman, bashfully represented unto her nurses and companions everything about the so-called son of the king of the Panchalas. Then, O tiger among kings, those nurses of the Dasarnakas country were filled with great grief and sent emissaries unto their king. And those emissaries represented unto the king of the Dasarnakas everything about the imposture that had taken place. And, thereupon, the king of the Dasarnakas was filled with wrath. Indeed, O bull of the Bharata race, Hiranyavarman, hearing the news after the expiry of a few days was much afflicted with wrath. The ruler of the Dasarnakas then, filled with fierce wrath, sent a messenger to Drupada's abode. And the messenger of king Hiranyavarman, having alone approached Drupada, took him aside and said unto him in private, 'The king of the Dasarnakas, O monarch, deceived by thee and enraged, O sinless one, at the insult thou hast offered him, hath said these words unto thee,--Thou hast humiliated me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +388,11 @@ _भीष्म कहते हैं—_ राजा द्रुपद उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt it was not wisely done by thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि संशयं प्राप्तो बाला चेयं शिखण्डिनी।  
@@ -397,6 +432,11 @@ _भीष्म कहते हैं—_ राजा द्रुपद उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hadst, from folly, solicited my daughter for thy daughter!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +487,11 @@ _भीष्म कहते हैं—_ राजा द्रुपद उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O wicked one, reap now the consequence of that act of deception' I will now slay thee with all thy relatives and advisers! Wait a little!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

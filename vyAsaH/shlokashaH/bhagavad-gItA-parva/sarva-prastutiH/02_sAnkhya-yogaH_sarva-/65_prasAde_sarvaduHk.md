@@ -40,6 +40,11 @@ title = "65 प्रसादे सर्वदुःखानाम्"
 
 2.65 When the mind of this person gets serene, he gets rid of all sorrows originating from contact with matter. For, in respect of the peson whose mind is serene, i.e., is free from the evil which is antagonistic to the vision of the self, the Buddhi, having the pure self for its object, becomes established immediately. Thus, when the mind is serene, the loss of all sorrow surely arises.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Peacefootnote{Prasāda is 'the serene and blessed mood' of the poet. Serene contentment or benignant tranquillity.} (or purity) of mind attained, all afflictions to him are at an end. To the pure-minded, soon indeed comes wisdomfootnote{'Wisdom' is the transcendent consciousness with reference to ātmā (ātma-darśana).}'
+</details>
 </details>
 
 </div>
@@ -138,11 +143,17 @@ hatred. That same serenity is being eulogized:
 सर्वदुःखहानिकरत्वकथनमिति न विरोधः।
 </details>
 
+
 <details><summary>रामरायः - ६५</summary>
 
 प्रसाद इति। बुद्धिरन्तःकरणं निश्चयात्मकम् , चेतस्तु संशयात्मकमिति विवेकः। समाचरेत् आसीत, वर्तेतेति यावत्। ज्ञाननिष्ठामभ्यसेदिति वा। ‘बुद्धिः पर्यवतिष्ठती’त्यत्र बुद्धिशब्दस्य ज्ञानार्थाश्रयणे ‘तस्य प्रज्ञा प्रतिष्ठिते’त्यनेनैकार्थश्च प्रतिभाति। 
 
 ननु आत्मस्वरूपेणैव निश्चला भवतीत्यस्य अर्थानुपपत्तिः, अन्तःकरणात्मिकाया बुद्धेः, ‘अहं ब्रह्म’ इति बुद्धिवृत्तेर्वा सच्चिदानन्दलक्षणात्मस्वरूपा\[पत्वा\]योगादिति चेत्? उच्यते— सच्चिदानन्दलक्षणात्मतादात्म्याध्यासादन्तःकरणस्यात्मस्वरूप\[त्व\]- लाभ इति। यथा निरन्तरविष्णुमूर्तिध्यानवशान्मनसस्तद्रूपत्वलाभः। बुद्धिवृत्तेस्तु आत्मस्वरूपविषयत्वेन नैश्चल्यं विवक्षितमित्यदोषः ॥६५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+In peace there is an end of all his miseries ; for, the reason of the tranquil-minded soon becomes steady.
 </details>
 </details>
 
@@ -175,6 +186,11 @@ hatred. That same serenity is being eulogized:
 **प्रसाद** इति। अत्र विवक्षितेति शेषः। स्वतोऽपि प्रयत्नं विनाऽपि
 विषयागतिर्विषयान्प्रत्यप्रवृत्तिः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Serenity rising, the extinction of all his miseries comes about; for, the perception of him who is of a serene mind soon becomes steadied.
+</details>
 </details>
 
 </div>
@@ -184,12 +200,18 @@ hatred. That same serenity is being eulogized:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.66 2.70॥ रागद्वेषेत्यादि प्रतिष्ठितेत्यन्तम्। यस्तु मनसो नियामकः स विषयान् सेवमानोऽपि न क्रोधादिकल्लोलैरभिभूयते इति स एव स्थितप्रज्ञो योगीति तात्पर्यम्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.65 See Comment under 2.68
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्रसादे सर्वदुःखानां हानिरस्योपजायते ।  
+प्रसन्नचेतसो ह्याशु बुद्धिः पर्यवतिष्ठते ॥ ६७ ॥
 </details>
 </details>
 
@@ -264,6 +286,16 @@ hatred. That same serenity is being eulogized:
 2.65 प्रसादे in peace; सर्वदुःखानाम् (of) all pains; हानिः destruction;
 अस्य of him; उपजायते arises (or happens); प्रसन्नचेतसः of the tranilminded; हि because; आशु soon; बुद्धिः intellect (or reason);
 पर्यवतिष्ठते becomes steady.Commentary When the mental peace is attained; there is no hankering after senseobjects. The Yogi has perfect mastery over his reason. The intellect abides in the Self. It is ite steady. The miseries of the body and the mind come to an end.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When this serenity is attained there results the destruction of all his misery. Verily, the wisdom of the serene-minded one gets steady soon.
+</details>
+
+<details><summary>Telang</summary>
+
+When there is tranquillity, all his miseries are destroyed, for the mind of him whose heart is tranquil soon becomes steady.
 </details>
 </details>
 

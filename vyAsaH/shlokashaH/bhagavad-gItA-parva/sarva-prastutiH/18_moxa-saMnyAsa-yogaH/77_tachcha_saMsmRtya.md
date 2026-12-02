@@ -40,6 +40,11 @@ title = "77 तच्च संस्मृत्य"
 
 18.77 Great amazement is caused in me, stirred by joy born of the repeated remembrance of that most marvellous and sovereign form of the Lord revealed to Arjuna and directly witnessed by me. I rejoice again and again. Why say more;
 </details>
+
+<details><summary>Govindacharya</summary>
+
+And that,—Hari's most Miraculous Figurefootnote{The Form displayed to Arjuna in the manner described in Book XI.}—strikes me, Great King! with astonishment, the more I recall (it); and again and again do I exult.
+</details>
 </details>
 
 </div>
@@ -113,11 +118,28 @@ And hrsyami, I rejoice; punah punah, again and again.
 महान्विस्मयोऽतएव हृष्यामि चाहं स्पष्टमन्यत्।
 </details>
 
+
 <details><summary>रामरायः - ७७</summary>
 
 तच्चेति। हे राजन् ! तच्चात्यद्भुतं हरेः रूपं संस्मृत्य संस्मृत्य मे महान् विस्मयो भवति; पुनःपुनः हृष्यामि च॥७७॥
 
 [[१०१७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And remembering every moment the most wonderful Form of Hari, great is my wonder, O king; and I rejoice again and again.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तच्चेति । हरेः स्वसाक्षात्कारमात्रेणाविद्यां तत्कार्यं च हरति स्वस्मिन्नेव तिरोभावयतीति हरिः सच्चिदानन्दस्वरूपः परमेश्वरस्तस्यानन्तबाहुं शशिसूर्यनेत्रमित्युक्तलक्षणं तच्च रूपं विश्वरूपमपि अत्यद्भुतं महाश्चर्यकरं पुनःपुनश्च संस्मृत्य संस्मृत्य स्मृत्वा स्मृत्वा हृष्यामि । धन्योऽहं धन्योऽहं कृतकृत्योऽहमिति संतोषसागरे मज्जामीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तच्चेति । हे राजन् ! हरेरत्यद्भुतं तच्च विश्वरूपं संस्मृत्य संस्मृत्य मे महान् विस्मयः प्रादुर्भूतः । तेनैवाहं पुनः पुनः हृष्यामि ।  
+एवं‌भूते भगवति प्रसन्ने सति पाण्डवानां पराजयशङ्का कुत इत्याह—
 </details>
 </details>
 
@@ -134,6 +156,11 @@ And hrsyami, I rejoice; punah punah, again and again.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.77॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+And remembering, remembering that most marvellous form of Hari, great is my astonishment, O King, and I am more and more rejoiced.
 </details>
 </details>
 
@@ -279,6 +306,16 @@ And hrsyami, I rejoice; punah punah, again and again.
 18.77 तत् that; च and; संस्मृत्य having remembered; संस्मृत्य having remembered; रूपम् the form; अत्यद्भुतम् the most wonderful; हरेः of Hari; विस्मयः wonder; मे my; महान् great; राजन् O King; हृष्यामि (I)
 rejoice; च and; पुनः again; पुनः again.Commentary Form The Cosmic Form.
 (Cf.XI)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And as I repeatedly recall that most wonderful form of Hari, great is my wonder, O king, and I rejoice again and again.
+</details>
+
+<details><summary>Telang</summary>
+
+And remembering and (again) remembering that excessively wonderful form of Hari also, great is my amazement, O king! and I rejoice over and over again.
 </details>
 </details>
 

@@ -35,6 +35,7 @@ title = "20 कामैस्तैस्तैर्हृतज्ञान�
 
 ॥7.20॥ कामैस्तैस्तैः इत्यादेःसर्गे यान्ति परन्तप 7।27 इत्यन्तस्य प्रकृतसङ्गतिमाह तस्येति। देवतान्तरफलान्तरसङ्गादिकं प्रतिबन्धकमिति भावः। बहुवचनासङ्कोचंसर्वभूतानि सम्मोहम् 7।27 इति वक्ष्यमाणं चानुसन्धायोक्तंसर्व एव हीति। स्वयेति प्राचीनस्वकीयानुभवजनितया प्रत्यात्मनियतया तदेकनिष्ठफलप्रसाधिकयेत्यर्थः। वासनाया नियतविषयेच्छाजनकत्वायोक्तङ्गुणमयभावविषययेति। एतेन स्वभावपर्यायः प्रकृतिशब्दोऽत्रकामैस्तैस्तैः इत्यादिसमभिव्याहारात् तत्तदिच्छाहेतुभूतसहजवासनाविषय इत्यपि निर्व्यूढम्। नियतत्वं नामादृष्टव्यभिचारः सम्बन्ध इत्यभिप्रायेणोक्तन्नित्यान्विता इति। वीप्साभिप्रेतमाहस्ववासनानुरूपैरिति। लभते च ततः कामान् 7।22 इत्यनन्तराभिधीयमानैकार्थ्यात् कामशब्दोऽत्र कर्मणि व्युत्पन्नः। हृतज्ञानाः इत्यत्र ज्ञानशब्देन पूर्वप्रसक्तमेव ज्ञानं विवक्षितमिति प्रदर्शयितुंहृतमत्स्वरूपविषयज्ञाना इत्युक्तम्। तदेव चान्यदेवताभजनकारणम्। फलकारणयोः स्वरूपेण निर्दिष्टयोरपि साद्ध्यसाधनभावोऽर्थसिद्ध इति दर्शयितुन्तत्तत्कामसिद्ध्यर्थमित्युक्तम्। तैस्तैस्तत्तद्देवताभिर्दातुं शक्यैरित्यर्थः। इन्द्रादिदेवतानामपि भगवत्पर्यन्तानुसन्धाने तत्तद्विशेषणविशिष्टस्य भगवत एव तत्तद्देवतात्वादन्यदेवतात्वं तथाविधानुसन्धानराहित्यनिबन्धनमिति ज्ञापनायोक्तम्मद्व्यतिरिक्ताः केवलेन्द्रादिदेवता इति। एतेनकामैस्तैस्तैः इत्यादिकमितरभक्तत्रयविषयमिति परोक्तं निरस्तम्। तत्तत्कामार्थमपि निपुणैर्भगवानेव प्रपदनीयः अत एव हि सङ्गृहीतम्ऐकान्त्यं भगवत्येषां समानमधिकारिणां गी.सं.28 इति। अन्यथा
 
+
 > (वासुदेवं परित्यज्य  
 > योऽन्यं देवम् उपासते।)  
 > तृषितो जाह्नवीतीरे  
@@ -48,6 +49,11 @@ title = "20 कामैस्तैस्तैर्हृतज्ञान�
 7.20 All men of this world are 'controlled', i.e., constantly accompanied by their own nature consisting in the Vasanas (subtle impressions) resulting from relation with the objects formed of the Gunas. Their knowledge about My essential nature is robbed by various Karmas, i.e., by objects of desire corresponding to their Vasanas
 (subtle impressions) born of their Karmas and constituted of Gunas. In order to fulfil these various kinds of desires they take refuge in,
 i.e., seek and worship, other divinities who are regarded as different from Me, such as Indra and others, observing various disciplines, i.e., practising rituals which are specially meant to propitiate only these divinities.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Deprived of knowledge by various desires, and impelled by nature,footnote{These are tendencies, or natural instincts derived from habits cultivated in prior lives. These old reminiscences influence man.} men take to worship other divinities (devatās), imposing on themselves appropriate obligations therefor.'footnote{Obligations are the course of conduct one will have to adopt in order to propitiate, and ingratiate oneself into the graces of any of the lowers gods of his choice.}
 </details>
 </details>
 
@@ -150,6 +156,7 @@ that are well known for the adoration of the concerned deities.
 असाधारणया पूर्वाभ्यासवासनया वशीकृताः सन्तः।
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 कामैरिति। ननु सर्वोऽपि ‘आत्मैव वासुदेवः सर्व’मिति कुतो न प्रतिपद्यत इत्याक्षिपति— आत्मैवेति। ‘वासुदेव आत्मैव सर्व’मित्येवम् अप्रतिपत्तौ प्रतिपत्त्यभावे, सर्वस्येति शेषः।अन्यदेवता इति। किमपेक्षयाऽन्यत्वम्? अत आह—आत्मनो वासुदेवादिति। देवता इत्येवालम् , मनुष्यपश्वादिवद् देवतानामप्यनात्मत्वात् , देवत्वादेः शरीरधर्मत्वात्। अन्यशब्दस्तु स्पष्टार्थः। आत्मनः सकाशाद् अनात्मानो देवा \[देवताः\] अन्या इति देवतानामनात्मतां स्फुटयितुमन्यशब्दप्रयोग इति भावः। यो यो यां यां देवतां जन्मान्तरे आराधितवान् तत्संस्कारवशादिह जन्मनि स स तां तां भजत इत्याह— प्रकृत्या नियताः स्वयेति। 
@@ -167,6 +174,22 @@ that are well known for the adoration of the concerned deities.
 न च - ‘मोक्षमिच्छेज्जनार्दनाद्’ इति स्मरणाद् विष्णूपासनं मोक्षप्रदमिति - वाच्यम् , तत्र जनार्दनशब्दस्यात्मवाचित्वात्। अथवा चित्तशुद्धिद्वारा विष्णूपासनं ज्ञानप्रदत्वान्मोक्षप्रदमिति। एवं ‘ज्ञानं महेश्वरादिच्छेद्’इति महेश्वरोपासनस्यापि ज्ञानप्रदत्वमुक्तमेव। 
 
 किं बहुना? निष्कामःसन् यं कमपि देवं सर्वेश्वरत्वेनोपास्ते चेत् तेन चित्तशुद्धिर्भवेदेव, न तु विष्णुमेवेत्यादिर्नियमः, निर्गुणब्रह्मणि कल्पितानां सर्वासां व्यक्तीनां सगुणब्रह्मत्वेन व्यपदेशात् , मायया शरीरेन्द्रियादियुक्तं ब्रह्म हि सगुणब्रह्म। इदं सगुणब्रह्मत्वं पाषाणदार्वादिष्वप्यस्ति। कथमन्यथा श्रीरङ्गनायकजगन्नाथस्वाम्यादीनां सगुणब्रह्मत्वम्? परन्त्वज्ञाः पाषाणादिकं सगुण- ब्रह्मेति न जानन्ति, किन्तु पाषाणत्वादिरूपेणैव प्रतिपद्यन्ते। अत एव ‘वासुदेवः सर्वमिति स महात्मा सुदुर्लभः’ इत्युक्तम्। न च निर्गुणब्रह्मविदेव महात्मेति वाच्यम् , निर्गुणब्रह्मविदेव सगुणब्रह्मविच्च। न हि निर्गुणत्वसगुणत्वयोर्भेदेऽपि ब्रह्मभेदः। निर्गुणमेकमेव ब्रह्म सर्वजगद्रूपेण सगुणं सत् परिणतं माययेति यो वेद स एव हि ब्रह्मवित्। स एव महात्मा। तस्मादिन्द्रादिदेववद् विष्णुदेवोऽप्यनात्मैव। अथवा विष्णुदेववदिन्द्रादिदेवोऽपि सगुणब्रह्मैवेति न रुद्रादिदेवोपासनापेक्षया विष्णुदेवोपासनस्य प्राशस्त्यम् , किन्तु सर्वदेवभजनापेक्षया आत्मभजनमेव प्रशस्तमिति स्थितम्॥२०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Those whose wisdom has been led away by this or that desire resort to other Gods, engaged in this or that rite, constrained by their own nature.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कामैरिति चतुर्भिः । ऽपश्यति पुत्रं पश्यति पौत्रंऽ ऽएतैरायुष्काम आयुराशास्ते राष्ट्रकामः पशुकामो ब्रह्मवर्चसकामःऽ इत्यादिश्रुत्युक्तैः, ऽविष्णुलोकं स गच्छतिऽ ऽशिवेन सह मोदतेऽ इत्यादिपुराणवचनोक्तैस्तैस्तैः पुत्रपौत्रपशुस्वर्गविष्ण्वादिलोकविषयैस्तत्तद्देवतामहत्त्वप्रतिपादकवाक्यश्रवणसमुत्पन्नैः कामैर्मम मायालक्षणैर्हतज्ञानाः हृतं तिरोभावितं ज्ञानं नित्यानित्यपदार्थविवेचने नित्यपदार्थवेदने तदनुसंधाने तत्फलसंपादनेऽशक्तं विवेकज्ञानं येषां ते हृतज्ञानाः सन्तो मीमांसकास्तार्किकाः शैवाः शाक्ता वैष्णवाश्चान्ये सर्वे जनाः स्वया स्वकीयया स्वान्तःकरणस्थया प्रकृत्या तत्तद्देवताराधने भजने तत्फलसंपादने च कृतिकारिण्या वासनया नियताः प्रेरिता भूत्वा तं तं तत्तत्कर्मानुष्ठाने तत्तद्देवताभजने च यो यो नियमस्तत्तच्छास्त्रोक्तो वैदिकः स्मार्तः पौराणिकस्तान्त्रिकश्च कर्मानुष्ठानजपहोमदानस्तोत्रपाठादिविषयो विध्यनतिक्रमस्तं तं नियममास्थायाश्रित्यान्यदेवताः अन्याः स्वात्मतत्त्वव्यतिरिक्ताः परस्य ब्रह्मणोऽभिन्ना देवताः सविशेषान् सोपाधिकान् ब्रह्मेन्द्रविष्ण्वादिवेवान्प्रपद्यन्ते । तदुपास्त्या लभ्येषु फलेष्वनित्येषु. तुच्छेषु नित्यत्वरम्यत्वेष्टत्वबुद्ध्या मोहितास्तत्सिद्धयैऽ इन्द्रादीन्भजन्त इत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कामैरिति । ये मदतिरिक्तबुद्ध्या क्षुद्रदेवतायाजिनः पुरुषा दारपुत्रवित्तपशुस्वर्गादिगोचरा ये ये कामाः तैस्तैः कामैः हृतमपहृतं शास्त्राचार्यप्रसादजन्यमपि ज्ञानं येषां ते हृतज्ञानास्तूलाविद्याकबलितविवेका भूत्वा स्वया स्वात्मीयया प्रकृत्या पूर्वजन्मवासनारूपया नियताः नियोजिताः सन्तः तत्तत्कामानुगुणं जपोपवासादिकं तं तं नियमं यथाविध्यास्थाय मदन्यबुद्ध्या क्षुद्रदेवताः प्रपद्यन्ते क्षुद्रदेवतारूपेणापि ते मामेव भजन्ति मद्व्यतिरिक्तोपास्याभावादित्यर्थः ।  
+मद्व्यतिरेकेण क्षुद्रदेवतायाजिनामपि तत्तद्देवताविषये श्रद्धाभक्ती जनयित्वा तत्तत्कामपूरणमहमेव करोमीत्याह—
 </details>
 </details>
 
@@ -186,6 +209,11 @@ that are well known for the adoration of the concerned deities.
 ॥7.20॥ ननु मूलप्रकृतेः सर्वत्रैकत्वात्कथं स्वयेति प्रातिस्विकत्वमुच्यते
 इत्यत आह **प्रकृत्ये**ति। स्वभाव एवेत्येवशब्दसम्बन्धः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+By their many and different desires, deprived of understanding practising the various vows and being governed by their own nature, they go to the other gods.
+</details>
 </details>
 
 </div>
@@ -194,12 +222,19 @@ that are well known for the adoration of the concerned deities.
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/purANam_vaiShNavam/mahAbhAratam/06-bhIShma-parva/02-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/mUlam/07_jnAna-vijnAna-yogaH/23_antavattu_phalam.md"></div>
+
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 7.20 See Comment under 7.23
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कामैस्तैस्तैर्हृतज्ञानाः प्रपद्यन्तेऽन्यदेवताः ।  
+तं तं नियममास्थाय प्रकृत्या नियताः स्वया ॥ २० ॥
 </details>
 </details>
 
@@ -280,6 +315,16 @@ that are well known for the adoration of the concerned deities.
 
 7.20 कामैः by desires; तैः तैः by this or that; हृतज्ञानाः those whose wisdom has been rent away; प्रपद्यन्ते approach; अन्यदेवताः other gods;
 तम् तम् this or that; नियमम् rite; आस्थाय having followed; प्रकृत्या by nature; नियताः led; स्वया by ones own.Commentary Those who desire wealth; children; the (small) Siddhis; etc.; are deprived of discrimination. They devote themselves to other minor gods such as Indra; Mitra; Varuna; etc.; impelled or driven by their own nature or Samskaras acired in their previous births. They perform some kinds of rites to propitiate these lower deities. (Cf.IX.23)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Deprived of discrimination by particular desires, they worship other deities observing particular rites, being swayed by their own nature.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who are deprived of knowledge by various desires approach other divinities, observing various regulations, and controlled by their own natures.
 </details>
 </details>
 

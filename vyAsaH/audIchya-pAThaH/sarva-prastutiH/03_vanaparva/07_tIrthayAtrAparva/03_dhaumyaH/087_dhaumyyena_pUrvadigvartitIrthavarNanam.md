@@ -31,6 +31,11 @@ title_full = "087 धौम्यद्वारा पूर्वदिशा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Beholding the Pandavas afflicted with anxiety and depressed in spirits, Dhaumya, who resembled Vrihaspati, spake thus, comforting them, 'O bull of the Bharata race, O sinless one, listen to me as I mention certain sacred asylums and regions and tirthas and mountains that are approved of by Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान्‌ सर्वानुत्सुकान्‌ दृष्ट्वा पाण्डवान्‌ दीनचेतसः।  
@@ -93,6 +98,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, listen to me as I speak, thyself with the daughter of Drupada and thy brothers, wilt, O lord of men, be relieved from grief. And, O son of Pandu, by hearing only of these places, thou wilt acquire merit. And by visiting them thou wilt obtain merit a hundred times greater, O best of men!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रवणाच्चैव तेषां त्वं पुण्यमाप्स्यसि पाण्डव।  
@@ -113,6 +123,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+First, O king, I will, so far as I recollect, speak of the beautiful eastern country, much regarded, O Yudhishthira, by royal Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वं प्राचीं दिशं राजन् राजर्षिगणसेविताम्।  
@@ -132,6 +147,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that direction, O Bharata is a place called Naimisha which is regarded by the celestials. There in that region are several sacred tirthas belonging to the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +179,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There also is the sacred and beautiful Gomati which is adored by celestial Rishis and there also in [possibly 'is'?--JBH] the sacrificial region of the gods and the sacrificial stake of Surya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र सा गोमती पुण्या रम्या देवर्षिसेविता।  
@@ -183,6 +208,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that quarter also is that best of hills called Gaya, which is sacred and much regarded by royal ascetics. There on that hill, is the auspicious lake called Brahmasara which is adored by celestial Rishis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +241,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this that the ancients say that one should wish for many sons, so that even one among them may visit Gaya, celebrate the horse-sacrifice or give away a nila bull, and thereby deliver ten generations of his race up and down.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदर्थे पुरुषव्याघ्र कीर्तयन्ति पुरातनाः।  
@@ -235,6 +270,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There, O monarch, is a great river, and spot called Gayasira. In Gayasira is a banian, which is called by the Brahmanas the Eternal banian, for the food that is offered there to the Pitris becometh eternal, O exalted one!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानदी च तत्रैव तथा गयशिरो नृप।  
@@ -256,6 +296,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The great river that floweth by the place is known by the name of Phalgu, and its waters are all sacred. And, O bull among the Bharatas, there also, in that place, is the Kausiki, whose basin abounds in various fruit and roots, and where Viswamitra endued with wealth of asceticism acquired Brahmanahood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +332,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Towards that direction also is the sacred Ganga, on whose banks Bhagiratha celebrated many sacrifices with profuse gifts (to Brahmanas).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गा यत्र नदी पुण्या यस्यास्तीरे भगीरथः।  
@@ -306,6 +356,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They say that in the country of Panchala, there is a wood called Utpala, where Viswamitra of Kusika's race had performed sacrifices with his son, and where beholding the relics of Viswamitra's superhuman power, Rama, the son of Jamadagni, recited the praises of his ancestry.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +408,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At Kamyaka, Kusika's son had quaffed the Soma juice with Indra. Then abandoning the Kshatriya order, he began to say, I am a Brahmana.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कान्यकुब्जेऽपिबत् सोममिन्द्रेण सह कौशिकः।  
@@ -372,6 +432,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that quarter, O hero is the sacred confluence of Ganga and Yamuna which is celebrated over the world. Holy and sin-destroying, that tirtha is much regarded by the Rishis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +463,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is there that the soul of all things, the Grandsire, had, in olden days, performed his sacrifice, and it is for this, O chief of the Bharata race, that the place hath come to be called Prayaga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्रायजत भूतात्मा पूर्वमेव पितामहः।  
@@ -417,6 +487,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this direction, O foremost of kings, lieth the excellent asylum of Agastya, O monarch, and the forest called Tapasa, decked by many ascetics.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +513,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there also is the great tirtha called Hiranyavinda on the Kalanjara hills, and that best of mountains called Agastya, which is beautiful, sacred and auspicious.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यबिन्दुः कथितो गिरौ कालञ्जरे महान्।  
@@ -457,6 +537,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that quarter, O descendant of the Kuru race, is the mountain called Mahendra, sacred to the illustrious Rama of the Bhrigu race. There, O son of Kunti, the Grandsire performed sacrifices of yore.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +563,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, O Yudhishthira, the sacred Bhagiratha entereth a lake and there also, O king, is that sacred river known by the name of the merit-bestowing Brahmasara, whose banks are inhabited by persons whose sins have been washed away, and whose sight alone produceth merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +602,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that direction also lieth the high-souled Matanga's excellent asylum, called Kedara which is sacred and auspicious and celebrated over the world. And there also is the mountain called Kundoda, which is so delightful and abounding in fruits and roots and waters, and where the king of the Nishadhas (Nala) had slaked his thirst and rested for a while.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +645,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In that quarter also is the delightful Deva-vana which is graced by ascetics. There also are the rivers Vahuda and Nanda on the mountain's crest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र देववनं पुण्यं तापसैरुपशोभितम् ॥ २६ ॥  
@@ -582,6 +682,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O mighty king, I have described unto thee all the tirthas and sacred spots in the Eastern quarter. Do thou now hear of the sacred tirthas, and rivers and mountains and holy spots in the other three quarters!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

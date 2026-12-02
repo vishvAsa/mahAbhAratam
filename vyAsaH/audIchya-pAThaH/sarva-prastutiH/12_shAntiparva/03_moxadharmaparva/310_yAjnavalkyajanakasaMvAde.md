@@ -58,6 +58,11 @@ _युधिष्ठिरने कहा—_ पितामह! जो ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Once on a time a king of Janaka's race, while ranging the uninhabited forests in pursuit of deer, saw a superior Brahmana or Rishi of Bhrigu's race. Bowing with his head unto the Rishi who was seated at his ease, king Vasuman took his seat near him and obtaining his permission put to him this question: O holy one, what is productive of the highest benefit, both here and hereafter, to man who is endued with an unstable body and who is the slave of his desires? Properly honoured by the king, and thus questioned, that high-souled Rishi possessed of ascetic merit then said these words unto him that were highly beneficial.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि इतिहासं पुरातनम्।  
@@ -105,6 +110,11 @@ _भीष्मजी बोले—_ भरतनन्दन! इस वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Rishi said, If thou desirest both here and hereafter what is agreeable to thy mind, do thou then, with restrained senses, abstain from doing what is disagreeable to all creatures. Righteousness is beneficial unto them that are good. Righteousness is the refuge of those that are good. From Righteousness have flowed the three worlds with their mobile and immobile creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कतीन्द्रियाणि विप्रर्षे कति प्रकृतयः स्मृताः।  
@@ -126,6 +136,11 @@ _जनक बोले—_ ब्रह्मर्षे! इन्द्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou that art eagerly desirous of enjoying all agreeable objects, how is it that thou art not yet satiated with objects of desire? Thou seest the honey, O thou of little understanding, but art blind to the fall. As one desirous of earning the fruits of knowledge should set oneself to the acquisition of knowledge, even so one desirous of earning the fruits of Righteousness should set oneself to the acquisition of Righteousness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +187,11 @@ _याज्ञवल्क्यजीने कहा—_ भूपाल! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If a wicked man from desire of virtue, strives to accomplish an act that is pure and stainless, the fulfilment of his desire becomes impossible. If, on the other hand, a good man, impelled by the desire of earning virtue, strives to accomplish an act that is even difficult, its accomplishment becomes easy for him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तवाविदितं किंचिन्मां तु जिज्ञासते भवान्।  
@@ -193,6 +213,13 @@ _याज्ञवल्क्यजीने कहा—_ भूपाल! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, while residing in the woods, one acts in such a way as to enjoy all the pleasures of a residence amidst men in towns, one comes to be looked upon not as a forest recluse but as a denizen of towns.
+
+Similarly, if one, while residing in towns, acts in such a way as to enjoy the felicity that attaches to the life of a forest recluse, once comes to be looked upon not as a denizen of towns but as a forest recluse. Ascertaining the merits of the religion of Acts and that of Abstention from acts, do thou, with concentrated senses, be devoted to the practices of righteousness that appertain to thought, words, and deed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +287,11 @@ _याज्ञवल्क्यजीने कहा—_ भूपाल! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Judging of the propriety of time and place, purified by the observance of vows and other cleansing rites, and solicited (by them), do thou, without malice, make large gifts unto them that are good. Acquiring wealth by righteous means, one should give it away unto those that are deserving. One should make gifts, casting off anger; and having made gifts one should never give way to sorrow nor proclaim those gifts with one's own mouth. The Brahmana who is full of compassion, who is observant of candour, and whose birth is pure, has been regarded as a person deserving of gifts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनः षोडशकं प्राहुरध्यात्मगतिचिन्तकाः ।  
@@ -306,6 +338,11 @@ _याज्ञवल्क्यजीने कहा—_ भूपाल! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A person is said to be pure in birth when he is born of mother that has only one husband and that belongs to the same order to which her husband belongs. Indeed, such a Brahmana, conversant with the three Vedas, viz., Rich, Yajush, and Saman, possessed of learning, duly observant of the six duties (of sacrificing on his own account, officiating at the sacrifices of others, learning, teaching, making gifts, and receiving gifts), has been regarded as deserving of gifts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महतश्चाप्यहङ्कार उत्पन्नो हि नराधिप।  
@@ -326,6 +363,11 @@ _याज्ञवल्क्यजीने कहा—_ भूपाल! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Righteousness becomes unrighteousness, and unrighteousness becomes righteousness, according to the character of the doer, of time, and of place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहङ्काराच्च सम्भूतं मनो भूतगुणात्मकम्।  
@@ -345,6 +387,11 @@ _याज्ञवल्क्यजीने कहा—_ भूपाल! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sin is cast off like the filth on one's body,--a little with a little exertion and a greater quantity when the exertion is greater. A person, after purging his bowels, should take ghee, which operates most beneficially on his system (as a healthy tonic). After the same manner, when one has cleansed oneself of all faults and sets oneself to the acquisition of righteousness, that righteousness, in the next world, proves to be productive of the highest happiness. Good and evil thoughts exist in the minds of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +433,11 @@ _याज्ञवल्क्यजीने कहा—_ भूपाल! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Withdrawing the mind from evil thoughts, it should always be directed towards good thoughts. One should always reverence the practices of one's own order. Do thou strive, therefore, to act in such a way that thou mayst have faith in the practices of thy own order. O thou that art endued with an impatient soul, betake thyself to the practice of patience. O thou that art of a foolish understanding, seek thou to be possessed of intelligence! Destitute of tranquillity, seek thou to be tranquil, and bereft of wisdom as thou art, do thou seek to act wisely! He who moves in the companionship of the righteous succeeds, by his own energy, in acquiring the means of accomplishing what is beneficial for him both in this and the next world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोत्रं त्वक् चैव चक्षुश्च जिह्वा घ्राणं च पञ्चमम्।  
@@ -426,6 +478,11 @@ _याज्ञवल्क्यजीने कहा—_ भूपाल! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily, the root of the benefit (which thus becomes his here and hereafter) is unwavering firmness. The royal sage Mahabhisha, through want of this firmness, fell from heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वं स्रोतस्तथा तिर्यगुत्पद्यपि नराधिप।  
@@ -451,6 +508,11 @@ _याज्ञवल्क्यजीने कहा—_ भूपाल! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yayati, also, though his merits had become exhausted (in consequence of his boastfulness and thought was hurled down from heaven) succeeded in regaining regions of felicity through his firmness. Thou art sure to attain to great intelligence, as also to what is for thy highest good, by paying court to virtuous and learned persons possessed of ascetic merit.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +559,11 @@ _याज्ञवल्क्यजीने कहा—_ भूपाल! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Hearing these words of the sage, king Vasuman, possessed of a good disposition, withdrawing his mind from the pursuits of desire, set it upon the acquisition of Righteousness.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

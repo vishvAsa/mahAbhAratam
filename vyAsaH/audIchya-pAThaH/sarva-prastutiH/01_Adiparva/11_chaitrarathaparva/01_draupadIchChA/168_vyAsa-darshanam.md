@@ -66,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमागतमभिप्रेक्ष्य प्रत्युद्‌गम्य परंतपाः ।  
@@ -207,6 +212,11 @@ _व्यासजीने कहा—_ पहलेकी बात है, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After Vyasa had gone away, those bulls among men, the Pandavas, saluted the Brahmana and bade him farewell, and proceeded (towards Panchala) with joyous hearts and with their mother walking before them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तप्तुमथारेभे पत्यर्थमसुखा ततः ।  
@@ -256,6 +266,11 @@ _व्यासजीने कहा—_ पहलेकी बात है, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those slayers of all foes, in order to reach their destination, proceeded in a due northerly direction, walking day and night till they reached a sacred shrine of Siva with the crescent mark on his brow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

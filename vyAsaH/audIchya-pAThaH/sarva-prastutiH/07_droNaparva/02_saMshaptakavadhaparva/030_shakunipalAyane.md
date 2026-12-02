@@ -29,6 +29,11 @@ title_full = "030 अर्जुनके द्वारा वृषक औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, Having slain Bhagadatta who was ever the favourite and I friend of Indra and who was possessed of great energy, Partha circumambulated him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियमिन्द्रस्य सततं सखायममितौजसम् ।  
@@ -53,6 +58,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the two sons of the king of Gandhara viz., the brothers Vrishaka and Achala, those subjugators of hostile towns, began to afflict Arjuna in battle. Those two heroic bowmen, uniting together, began to deeply pierce Arjuna from the front and from behind with whetted shafts of great impetuosity. Arjuna then with sharp shafts cut off the steeds and driver and bow and umbrella and standard and car of Vrishaka, the son of Suvala, into atoms. With clouds of arrows and diverse other weapons, Arjuna then once more severely afflicted the Gandhara troops headed by Suvala's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +144,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Dhananjaya, filled with rage, despatched to Yama's abode, with his shafts, five hundred heroic Gandharas with upraised weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पञ्चशतान् वीरान् गान्धारानुद्यतायुधान्।  
@@ -153,6 +168,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty-armed hero then, quickly alighting from that car whose steeds had been slain, mounted upon the car of his brother and took up another bow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +194,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those two brothers, viz., Vrishaka and Achala, both mounted on the same car, began incessantly to pierce Vibhatsu with showers of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावेकरथमारूढौ भ्रातरौ वृषकाचलौ ।  
@@ -193,6 +218,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, those high-souled princes, those relatives of thine by marriage, viz., Vrishaka and Achala, struck Partha very severely, like Vritra or Vala striking Indra of old.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +249,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of unfailing aim, these two princes of Gandhara, themselves unhurt, began once more to strike the son of Pandu, like the two months of summer afflicting the world with sweat-producing rays.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +285,15 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna slew those princes and tigers among men, viz., Vrishaka and Achala, staying on one car side by side, with, O monarch, a single arrow. Then those mighty-armed heroes, with red eyes and looking like lions, those uterine brothers having similar features, together fell down from that car. And their bodies, dear to friends, falling down upon the earth, lay there, spreading sacred fame all around. [^g7_7_28_1_n1]
+
+[^g7_7_28_1_n1]: The Bengal texts read the second line differently. Lokam (accusative). For Gharmancubhis the Bengal reading is Gharmamvubhis. Nilakantha explains that varsha (whence varshika) means season. Hence Nigadavarshikau masau would mean the two months of summer. If the Bengal reading were adopted, the meaning would be "like summer and the rainy seasons afflicting the world with sweat and rain."
+
+"Beholding their brave and unretreating maternal uncles thus slain by Arjuna, thy sons, O monarch, rained many weapons upon him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +387,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sakuni also, conversant with a hundred different kinds of illusions, seeing his brothers slain, created illusions for confounding the two Krishnas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहतौ भ्रातरौ दृष्ट्वा मायाशतविशारदः।  
@@ -366,6 +415,15 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then clubs, and iron balls, and rocks and Sataghnis and darts, and maces, and spiked bludgeons, and scimitars, and lances, mallets, axes, and Kampanas, and swords, and nails, and short clubs, and battle-axes, and razors, and arrows with sharp broad heads, and Nalikas, and calf-tooth headed shafts, and arrows having bony heads and discs and snake-headed shafts, and spears, and diverse other kinds of weapons, fell upon Arjuna from all sides. And asses, and camels, and buffaloes, and tigers, and lions, and deer, and leopards, and bears, and wolves and vultures, and monkeys, and various reptiles, and diverse cannibals, and swarms of crows, all hungry, and excited with rage, ran towards Arjuna. Then Dhananjaya, the son of Kunti, that hero conversant with celestial weapons, shooting clouds of arrows, assailed them all. And assailed by that hero with those excellent and strong shafts, they uttered loud cries and fell down deprived of life. Then a thick darkness appeared and covered Arjuna's car, and from within that gloom harsh voices rebuked Arjuna. The latter, however, by means of the weapons called Jyotishka, dispelled that thick and awful darkness.
+
+When that darkness was dispelled frightful waves of water appeared. For drying up those waters, Arjuna applied the weapon called Aditya. And in consequence of that weapon, the waters were almost dried up. These diverse illusions, repeatedly created by Sauvala, Arjuna destroyed speedily by means of the force of his weapons, laughing the while. Upon all his illusions being destroyed, afflicted with Arjuna's shafts and unmanned by fear, Sakuni fled away, aided by his fleet, steeds, like a vulgar wretch. Then Arjuna, acquainted with all weapons, showing his enemies the exceeding lightness of his hands, showered upon the Kaurava host clouds of arrows. That host of thy son, thus slaughtered by Partha, became divided into two streams like the current of Ganga when impeded by a mountain. And one of those streams, O bull among men, proceeded towards Drona, and the other with loud cries, proceeded towards Duryodhana. Then a thick dust arose and covered all the troops. We could not then see Arjuna. Only the twang of Gandivas was heard by us from off the field. Indeed, the twang of Gandiva was heard, rising above the blare of conchs and the beat of drums and the noise of other instruments. Then on the southern part of the field took place a fierce battle between many foremost warriors on the one side and Arjuna on the other. I, however, followed Drona. The various divisions of Yudhishthira's force smote the foe on every part of the field.
+
+The diverse divisions of thy son, O Bharata, Arjuna smote, even as the wind in the summer season destroys masses of clouds in the welkin. Indeed, as Arjuna came, scattering clouds of arrows, like Vasava pouring thick showers of rain, there was none in thy army who could resist that great fierce bowman, that tiger among men. Struck by Partha, thy warriors were in great pain. They fled away, and in flying killed many among their own number.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +458,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The arrows shot by Arjuna, winged Kanka feathers and capable of penetrating into every body, fell covering all sides, like flights of locusts. Piercing steeds and car-warriors and elephants and foot-soldiers, O sire, like snakes through ant-hills, those shafts entered the earth. Arjuna never shot arrows, at any elephant, steed or man.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खरोष्ट्रमहिषाः सिंहा व्याघ्राः सृमरचित्रकाः।  
@@ -426,6 +489,15 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Struck with only one arrow, each of these, severely afflicted, fell down deprived of life. With slain men and elephant and shaft-struck steeds lying all about, and echoing with yells of dogs and jackals, the field of battle presented a variegated and awful sight. Pained with arrows, sire forsook son, and friend forsook friend and son forsook sire. Indeed, every one was intent upon protecting his own self. Struck with Partha's shafts, many warriors abandoned the very animals that bore them.'"
+
+"Dhritarashtra said, 'When those divisions (of mine), O Sanjaya, were broken and routed, and all of you retreated quickly from the field, what became the state of your minds? The rallying of ranks when broken and flying away without beholding a spot whereon to stand, is always exceedingly difficult. Tell me all about it, O Sanjaya!'
+
+"Sanjaya said, [Although thy troops were broken], yet, O monarch, many foremost of heroes in the world, inspired by the desire of doing good to thy son and of maintaining their own reputation, followed Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +613,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In that dreadful pass, they fearlessly followed their commander, achieving meritorious feats against the Pandava troops with weapons upraised, and Yudhishthira within accessible distance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधा मायाः सौबलस्य कृताः कृताः ॥ २६ ॥  
@@ -592,6 +669,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking advantage of an error of Bhimasena of great energy and of heroic Satyaki and Dhrishtadyumna, O monarch, the Kuru leaders fell upon the Pandava Army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -645,6 +727,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Panchalas urged their troops, saying, 'Drona, Drona!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणमेवान्वपद्यन्त केचित् तत्र नरर्षभाः ॥ ३० ॥  
@@ -670,6 +757,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy sons, however, urged all the Kurus, saying, 'Let not Drona be slain. Let not Drona be slain!' One side saying, 'Slay Drona', 'Slay Drona,' and the other saying, 'Let not Drona be slain, 'Let not Drona be slain,' the Kurus and the Pandavas seemed to gamble, making Drona their stake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -701,6 +793,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhrishtadyumna, the prince of the Panchalas, proceeded to the side of all those Panchala car-warriors whom Drona sought to crush.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -755,6 +852,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus no rule was observed as to the antagonist one night select for battling with him. The strife became dreadful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यौधिष्ठिराभ्यनीकानि प्रहरन्ति ततस्ततः ॥ ३४ ॥  
@@ -783,6 +885,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Heroes encountered heroes, uttering loud shouts Their foes could not make the Pandavas tremble. On the other hand, recollecting all their woes, the latter made the ranks of their enemies tremble. Though possessed of modesty, yet excited with rage and vindictiveness, and urged by energy and might, they approached that dreadful battle, reckless of their very lives for slaying Drona. That encounter of heroes of immeasurable energy, sporting in fierce battle making life itself the stake, resembled the collision of iron against adamant. The oldest men even could not recollect whether they had seen or heard of a battle as fierce as that which took place on this occasion. The earth in that encounter, marked with great carnage and afflicted with the weight of that vast host, began to tremble. The awful noise made by the Kuru army agitated and tossed by the foe, paralysing the very welkin, penetrated into the midst of even the Pandava host. Then Drona, coming upon the Pandava divisions by thousands, and careering over the field, broke them by means of his whetted shafts. When these were being thus crushed by Drona of wonderful achievements, Dhrishtadyumna, the generalissimo of the Pandava host, filled with rage himself checked Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -829,6 +936,11 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The encounter that we beheld between Drona and the prince of the Panchalas was highly wonderful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -892,6 +1004,17 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is my firm conviction that it has no parallel. [^g7_7_29_2_n1] [^g7_7_29_2_n2]
+
+[^g7_7_29_2_n1]: The Bengal reading Samprapte is vicious. The Bombay reading Sambhrante is evidently correct.
+
+[^g7_7_29_2_n2]: I render 5 a little freely, and expand it slightly to make the sense clear.
+
+"Then Nila, resembling a veritable fire, his arrows constituting its sparks and his bow its flame, began to consume the Kuru ranks, like a conflagration consuming heaps of dry grass. The valiant son of Drona, who from before had been desirous of an encounter with him, smilingly addressed Nila as the latter came consuming the troops, and said unto him these polite words, 'O Nila, what dost thou gain by consuming so many common soldiers with thy arrowy flames? Fight with my unaided self, and filled with rage, strike me.' Thus addressed, Nila, the brightness of whose face resembled the splendour of a full-blown lotus, pierced Aswatthaman, whose body resembled an assemblage of lotuses and whose eyes were like lotus-petals with his shafts. Deeply and suddenly pierced by Nila, Drona's son with three broad-headed arrows, cut off his antagonist's bow and standard and umbrella. Quickly jumping down from his car, Nila, then, with a shield and an excellent sword, desired to sever from Aswatthaman's trunk his head like a bird (bearing away its prey in its talons). Drona's son, however, O sinless one, by means of a bearded arrow, cut off, from his antagonist's trunk, his head graced with a beautiful nose and decked with excellent ear-rings, and which rested on elevated shoulders.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतैर्मनुष्यैर्द्विरदैश्च सर्वतः  
@@ -920,6 +1043,13 @@ _संजय कहते हैं—_ राजन्! जो सदा इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That hero, then, the brightness of whose face resembled the splendour of the full moon and whose eyes were like lotus-petals, whose stature was tall, and complexion like that of the lotus, thus slain, fell down on the earth. The Pandava host then, filled with great grief, began to tremble, when the Preceptor's son thus slew Nila of blazing energy. The great car-warriors of the Pandavas, O sire, all thought, 'Alas, how would Indra's son (Arjuna) be able to rescue us from the foe, when that mighty warrior is engaged on the southern part of the field in slaughtering the remnant of the Samsaptakas and the Narayana force?'" [^g7_7_29_3_n1]
+
+[^g7_7_29_3_n1]: The Bengal reading Purvabhilashi is better than Purvabhilbhashi. Between Nila and Aswatthaman existed a rivalry since some time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

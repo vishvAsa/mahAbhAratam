@@ -31,6 +31,11 @@ title_full = "047 अभिमन्युका पराक्रम, छः �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'While the youthful and invincible son of Subhadra, never retreating from battle, was, after penetrating into our array, engaged in achieving feats worthy of his lineage, borne by his three-year old steeds of great might and of the best breed, and apparently trotting in the welkin, what heroes of my army encompassed him?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा प्रविष्टं तरुणं सौभद्रमपराजितम्।  
@@ -72,6 +77,11 @@ _धृतराष्ट्र बोले—_ संजय! कभी पर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Having penetrated into our array, Abhimanyu of Pandu's race, by means of his sharp shafts, made all the kings turn away from the fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युः प्रविश्यैतांस्तावकान् निशितैः शरैः।  
@@ -91,6 +101,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Drona, and Kripa, and Karna, and Drona's son, and Vrihadvala and Kritavarman, the son of Hridika,--these six car-warriors,--encompassed him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +133,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards the other combatants of thy army, beholding that Jayadratha had taken upon himself the heavy duty (of keeping off the Pandavas), they supported him, O king, by rushing against Yudhishthira. Many amongst them, endued with great strength, drawing their bows full six cubits long, showered on the heroic son of Subhadra arrowy downpours like torrents of rain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा तु सैन्धवे भारमतिमात्रं समाहितम्।  
@@ -137,6 +157,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Subhadra's son, however, that slayer of hostile heroes, paralysed by his shafts all those great bowmen, conversant with every branch of learning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +205,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he pierced Drona with fifty arrows and Vrihadvala with twenty. And piercing Kritavarman with eighty shafts, he pierced Kripa with sixty. And the son of Arjuna pierced Aswatthaman with ten arrows equipped with golden wings, endued with great speed and shot from his bow drawn to its fullest stretch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणं पञ्चाशताविध्यद् विंशत्या च बृहद्बलम्।  
@@ -202,6 +232,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son of Phalguni pierced Karna, in the midst of his foes, in one of his cars, with a bright, well-tempered, and bearded arrow of great force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कर्णं कर्णिना कर्णे पीतेन च शितेन च।  
@@ -222,6 +257,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Felling the steeds yoked to Kripa's car, as also both his Parshni charioteers, Abhimanyu pierced Kripa himself in the centre of the chest with ten arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पातयित्वा कृपस्याश्वांस्तथोभौ पार्ष्णिसारथी ।  
@@ -241,6 +281,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty Abhimanyu, then, in the very sight of thy heroic sons, slew the brave Vrindaraka, that enhancer of the fame of the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +327,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While Abhimanyu was thus engaged in fearlessly slaying one after another the foremost warriors among his enemies, Drona's son Aswatthaman pierced him with five and twenty small arrows. The son of Arjuna, however, in the very sight of all the Dhartarashtras quickly pierced Aswatthaman in return, O sire, with many whetted shafts. Drona's son, however, in return, piercing Abhimanyu. with sixty fierce arrows of great impetuosity and keen sharpness, failed to make him tremble, for the latter, pierced by Aswatthaman, stood immovable like the Mainaka mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु बाणैः शितैस्तूर्णं प्रत्यविध्यत मारिष।  
@@ -301,6 +351,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with great energy, the mighty Abhimanyu then pierced his antagonist with three and seventy straight arrows, equipped with wings of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +377,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drona then, desirous of rescuing his son, pierced Abhimanyu with a hundred arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु द्रौणिं त्रिसप्तत्या हेमपुङ्खैरजिह्मगैः।  
@@ -341,6 +401,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Aswatthaman pierced him with sixty arrows, desirous of rescuing his father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +427,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Karna struck him with two and twenty broad-headed arrows and Kritavarman struck him with four and ten. And Vrihadvala pierced him with fifty such shafts, and Saradwata's son, Kripa, with ten.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णो द्वाविंशतिं भल्लान् कृतवर्मा च विंशतिम्।  
@@ -382,6 +452,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Abhimanyu, however, pierced each of these in return with ten shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तु प्रत्यवधीत् सर्वान् दशभिर्दशभिः शरैः।  
@@ -401,6 +476,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ruler of the Kosala struck Abhimanyu, in the chest with a barbed arrow. Abhimanyu, however, quickly felled on the earth his antagonist's steeds and standard and bow and charioteer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +508,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The ruler of the Kosalas, then, thus deprived of his car, took up a sword and wished to sever from Abhimanyu's trunk his beautiful head, decked with ear-rings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कोसलराजस्तु विरथः खड्‌गचर्मभृत्।  
@@ -447,6 +532,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Abhimanyu then pierced king Vrihadvala, the ruler of the Kosalas, in the chest, with a strong arrow. The latter then, with riven heart, fell down.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +558,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding this, ten thousand illustrious kings broke and fled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभञ्ज च सहस्राणि दश राज्ञां महात्मनाम्।  
@@ -487,6 +582,17 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those kings, armed with swords and bows, fled away, uttering words inimical (to king Duryodhana's Interest). Having slain Vrihadvala thus, the son of Subhadra careered it battle, paralysing thy warriors,---those great bowmen,--by means of arrowy downpours, thick as rain.'" [^g7_7_45_2_n1] [^g7_7_45_2_n2] [^g7_7_45_2_n3]
+
+[^g7_7_45_2_n1]: I follow the numbering of the Bengal texts. 23 consists of three lines.
+
+[^g7_7_45_2_n2]: I expand the 5th a little to make the sense clear.
+
+[^g7_7_45_2_n3]: I expand the 5th a little to make the sense clear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

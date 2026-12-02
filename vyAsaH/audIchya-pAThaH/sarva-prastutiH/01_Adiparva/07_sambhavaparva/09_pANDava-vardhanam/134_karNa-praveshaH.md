@@ -41,6 +41,13 @@ title_full = "134 भीमसेन, दुर्योधन तथा अर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana continued, 'Upon the Kuru king and Bhima, the foremost of all endued with strength, having entered the arena, the spectators were divided into two parties in consequence of the partiality swaying their affections.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरुराजे हि रङ्गस्थे भीमे च बलिनां वरे।  
@@ -65,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some cried, 'Behold the heroic king of the Kurus!'--some--'Behold Bhima!'--And on account of these cries, there was, all on a sudden, a loud uproar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing the place become like a troubled ocean, the intelligent Bharadwaja said unto his dear son, Aswatthaman, 'Restrain both these mighty warriors so proficient in arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्षुब्धार्णवनिभं रंगमालोक्य बुद्धिमान्।  
@@ -121,6 +138,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let not the ire of the assembly be provoked by this combat of Bhima and Duryodhana.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +176,11 @@ _द्रोण बोले—_ वत्स! ये दोनों महा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then the son of the preceptor of the princes restrained those combatants with their maces uplifted and resembling two swollen oceans agitated by the winds that blow at the universal dissolution.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +232,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Drona himself entering the yard of the arena commanded the musicians to stop, and with a voice deep as that of the clouds addressed these words, 'Behold ye now that Partha who is dearer to me than my own son, the master of all arms, the son of Indra himself, and like unto the younger brother of Indra, (Vishnu)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो मे पुत्रात् प्रियतरः सर्वशस्त्रविशारदः।  
@@ -231,6 +263,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having performed the propitiatory rites, the youthful Phalguna, equipped with the finger protector (gauntlet) and his quiver full of shafts and bow in hand, donning his golden mail, appeared in the lists even like an evening cloud reflecting the rays of the setting sun and illumined by the hues of the rainbow and flashes of lightning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +306,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"On seeing Arjuna, the whole assembly were delighted and conchs began to be blown all around with other musical instruments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वस्य रङ्गस्य समुत्पिञ्जलकोऽभवत्।  
@@ -303,6 +345,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there arose a great uproar in consequence of the spectators' exclaiming,--'This is the graceful son of Kunti!'--'This is the middle (third) Pandava!'--'This is the son of the mighty Indra!'--'This is the protector of the Kurus'--'This is the foremost of those versed in arms!'--'This is the foremost of all cherishers of virtue!'--'This is the foremost of the persons of correct behaviour, the great repository of the knowledge of manners!' At those exclamations, the tears of Kunti, mixing with the milk of her breast, wetted her bosom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +389,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And his ears being filled with that uproar, that first of men, Dhritarashtra, asked Vidura in delight, 'O Kshatri, what is this great uproar for, like unto that of the troubled ocean, arising all on a sudden and rending the very heavens?' Vidura replied, 'O mighty monarch, the son of Pandu and Pritha, Phalguna, clad in mail hath entered the lists.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +472,11 @@ _विदुरने कहा—_ महाराज! ये पाण्ड�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hence this uproar!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्योऽस्म्यनुगृहीतोऽस्मि रक्षितोऽस्मि महामते ।  
@@ -446,6 +503,13 @@ _धृतराष्ट्र बोले—_ महामते! कुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said, 'O thou of soul so great, by the three fires sprung from Pritha who is even like the sacred fuel, I have, indeed, been blessed, favoured and protected!'
+
+"Vaisampayana continued, 'When the spectators, excited with delight, had somewhat regained their equanimity, Vibhatsu began to display his lightness in the use of weapons. By the Agneya weapon, he created fire, and by the Varuna weapon he created water, by the Vayavya weapon, he created air, and by the Parjanya weapon he created clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +541,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And by the Bhauma weapon, he created land, and by the Parvatya weapon, he brought mountains into being. By the Antardhana weapon all these were made to disappear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +598,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Now the beloved one of his preceptor (Arjuna) appeared tall and now short; now he was seen on the yoke of his car, and now on the car itself; and the next moment he was on the ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +661,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the hero favoured by his practised dexterity, hit with his various butts--some tender, some fine and some of thick composition.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गव्ये विषाणकोषे च चले रज्ज्ववलम्बिनि।  
@@ -640,6 +719,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And like one shaft, he let fly at a time into the mouth of a moving iron-boar five shafts together from his bow-string.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समाप्तभूयिष्ठे तस्मिन् कर्मणि भारत।  
@@ -662,6 +746,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that hero of mighty energy discharged one and twenty arrows into the hollow of a cow's horn hung up on a rope swaying to and fro. In this manner, O sinless one, Arjuna showed his profound skill in the use of sword, bow, and mace, walking over the lists in circles.
+
+"And, O Bharata, when the exhibition had well-nigh ended, the excitement of the spectators had cooled, and the sounds of instruments had died out there was heard proceeding from the gate, the slapping of arms, betokening might and strength, and even like unto the roar of the thunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्यन्ते किं नु गिरयः किंस्विद् भूमिर्विदीर्यते।  
@@ -682,6 +773,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, as soon as this sound was heard, the assembled multitude instantly thought, 'Are the mountains splitting or is the earth itself rending asunder, or is the welkin resounding with the roar of gathering clouds?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रङ्गस्यैवं मतिरभूत् क्षणेन वसुधाधिप।  
@@ -701,6 +797,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then all the spectators turned their eyes towards the gate. And Drona stood, surrounded by the five brothers, the sons of Pritha, and looked like the moon in conjunction with the five-starred constellation Hasta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +837,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Duryodhana, that slayer of foes, stood up in haste and was surrounded by his century of haughty brothers with Aswatthaman amongst them. And that prince, mace in hand, thus surrounded by his hundred brothers with uplifted weapons appeared like Purandara in days of yore, encircled by the celestial host on the occasion of the battle with the Danavas.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

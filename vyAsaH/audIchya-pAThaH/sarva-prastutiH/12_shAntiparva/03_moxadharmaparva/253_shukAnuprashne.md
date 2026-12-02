@@ -51,6 +51,11 @@ _व्यासजी कहते हैं—_ पुत्र! योगश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'Those that are conversant with the scriptures behold, with the aid of acts laid down in the scriptures, the Soul which is clothed in a subtile body and is exceedingly subtile and which is dissociated from the gross body in which it resides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा मरीच्यः सहिताश्चरन्ति  
@@ -93,6 +98,11 @@ _व्यासजी कहते हैं—_ पुत्र! योगश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the rays of the Sun that course in dense masses through every part of the firmament are incapable of being seen by the naked eye though their existence is capable of being inferred by reason, after the same manner, existent beings freed from gross bodies and wandering in the universe are beyond the ken of human vision.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानि सूक्ष्माणि सत्त्वानि विमुक्तानि शरीरतः।  
@@ -120,6 +130,11 @@ _व्यासजी कहते हैं—_ पुत्र! योगश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As the effulgent disc of the Sun is beheld in the water in a counter-image, after the same manner the Yogin beholds within gross bodies the existent self in its counter-image. All those souls again that are encased in subtile forms after being freed from the gross bodies in which they resided, are perceptible to Yogins who have subjugated their senses and who are endued with knowledge of the soul. Indeed, aided by their own souls, Yogins behold those invisible beings. Whether asleep or awake, during the day as in the night, and during the night as in day time, they who apply themselves to Yoga after casting off all the creations of the understanding and the Rajas born of acts, as also the very puissance that Yoga begets, succeed in keeping their linga form under complete control. The Jiva that dwells in such Yogins, always endued with the seven subtile entities (viz., Mahat, consciousness, and the five tanmatras of the five elemental entities), roves in all regions of bliss, freed from decrepitude and death. I say 'always', and 'freed from death' only in accordance with the common form of speech, for in reality, that linga form is terminable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +186,11 @@ _व्यासजी कहते हैं—_ पुत्र! योगश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man, however, who (without having been able to transcend them) is under the influence of his mind and understanding, discriminates, even in his dreams, his own body from that of another and experiences (even then) both pleasure and pain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनोबुद्धिपराभूतः स्वदेहपरदेहवित् ।  
@@ -190,6 +210,11 @@ _व्यासजी कहते हैं—_ पुत्र! योगश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yes, in even his dreams he enjoys happiness and suffers misery; and yielding to wrath and cupidity, meets with calamities of various kinds. In his dreams he acquires great wealth and feels highly gratified: accomplishes meritorious acts, and (sees and hears, etc.) as he does in his wakeful hours.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +242,11 @@ _व्यासजी कहते हैं—_ पुत्र! योगश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wonderful it is to note that jiva, which has to lie within the uterus and amid much internal heat, and which has to pass a period of full ten months in that place, is not digested and reduced to destruction like food within the stomach. Men overwhelmed by the qualities of Rajas and Tamas never succeed in beholding within the gross body: the Jiva-soul which is a portion of the Supreme Soul of transcendent effulgence and which lies within the heart of every creature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीणितश्चापि भवति महतोऽर्थानवाप्य हि।  
@@ -236,6 +266,11 @@ _व्यासजी कहते हैं—_ पुत्र! योगश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who betake themselves to the science of Yoga for the purpose of obtaining (a knowledge) of that Soul transcending the inanimate and gross body, the imperceptible linga body, and the karana body that is not destroyed on the occasion of even the universal destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +312,11 @@ _व्यासजी कहते हैं—_ पुत्र! योगश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst the duties that have been laid down for the different modes of life including the fourth mode (or Sannyasa), these to which I have adverted, which have yoga for their foremost, and which imply a cessation of every operation of the Mind and the understanding, have been laid down by Sandilya (in the Chandogya Upanishad).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगशास्त्रपरा भूत्वा तमात्मानं परीप्सवः।  
@@ -316,6 +356,23 @@ _व्यासजी कहते हैं—_ पुत्र! योगश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having comprehended the seven subtile entities (viz., the senses, the objects of the mind, Mind, Understanding, Mahat, Unmanifest or Prakriti, and Purusha), having comprehended also the Supreme cause of the universe with the six attributes (viz., omniscience, contentment, unlimited comprehension, independence, eternal wakefulness, and omnipotence), and lastly having understood that the universe is only a modification of Avidya endued with the three qualities, one succeeds in beholding (guided by the scriptures), high Brahma.'" [^g12_12_253_1_n1] [^g12_12_253_1_n2] [^g12_12_253_1_n3] [^g12_12_253_1_n4] [^g12_12_253_1_n5] [^g12_12_253_1_n6]
+
+[^g12_12_253_1_n1]: 'Conversant with the scriptures,' i.e., Yogin; 'acts laid down in the scriptures' are the practices connected with Yoga. Saririnam, the commentator takes, implies the Soul as invested with a subtile body; of course, Saririn as distinguished from Sariram generally means the Soul or the owner of the Sariram without reference to the body. Hence, the word cannot be taken as referring to the Soul as uninvested with the lingasarira.
+
+[^g12_12_253_1_n2]: I follow the commentator in his exposition of this verse. Sahitah is nividah; drisyamanah is explained as 'though unseen by the eye is yet realised through instruction and by the aid of reason.'
+
+[^g12_12_253_1_n3]: Tapah is rasmi-mandalam. Prati-rupam is pratyupa-dhi. Sattwam is sattwapradhanalingam. The sense, in simple words, seems to be that the Yogin beholds within his own body and those of others the Souls or Chits residing there as invested in subtile forms.
+
+[^g12_12_253_1_n4]: Both atmachintitam and karmajam rajas are governed by Jahatam. The first means all that is: 'kalpitah in self' i.e., the creations of the understanding or the mind, implying, of course, the objects of the senses or the external world. The second means kamadi vyasanam, i.e., the calamities constituted by desire, etc. Pradhanadwaidhamuktah is one who is freed from identity with Pradhana or the Universal cause; hence, the puissance that Yoga brings about. Such Yogins have their subtile forms under complete control under all conditions and at all times. They can enter at will into other forms. Sattwatma is linga-dehah.
+
+[^g12_12_253_1_n5]: Satatam qualifies anwitah. Nityam qualifies charishnuh. Sadanityah is explained by the commentator as in reality terminable, though the words always etc., have been used. The plain meaning of the verse is that Yogins, in their linga body, rove everywhere, not excluding the most blissful regions in heaven itself.
+
+[^g12_12_253_1_n6]: The meaning is this: like Yogins, ordinary men even have the linga-sariram. In dreams, the gross body is inactive. Only the subtile body acts and feels. The Burdwan translator misunderstands this verse completely.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

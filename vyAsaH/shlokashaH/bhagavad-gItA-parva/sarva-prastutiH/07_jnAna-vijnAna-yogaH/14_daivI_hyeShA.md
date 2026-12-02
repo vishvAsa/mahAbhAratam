@@ -34,6 +34,7 @@ title = "14 दैवी ह्येषा"
 अत्यन्तनिहीनेषु गुणमयेष्व् अस्थिरेषु भावेषु  
 सर्वस्य भोक्तृ-वर्गस्य भोग्यत्व-बुद्धिर् उपजायते इत्यत्र आह -
 
+
 ॥7.14॥**मम एषा गुणमयी** सत्त्वरजस्तमोमयी **माया** यस्माद् **दैवी** देवेन क्रीडाप्रवृत्तेन मया एव निर्मिता तस्मात्सर्वैः **दुरत्यया** दुरतिक्रमा।  
         
 अस्या मायाशब्दवाच्यत्वम् आसुरराक्षसास्त्रादीनाम् इव विचित्रकार्यकरत्वेन यथा चततो भगवता तस्य रक्षार्थं चक्रमुत्तमम्। आजगाम समाज्ञप्तं ज्वालामालि सुदर्शनम्॥ तेन मायासहस्रं तच्छम्बरस्याशुगामिना। बालस्य रक्षता देहमेकैकांशेन सूदितम्॥ (वि॰ पु॰ 1।19।1920) इत्यादौ। अतो मायाशब्दो न मिथ्यार्थवाची। ऐन्द्रजालिकादिष्व् अपि केनचिद् मन्त्रौषधादिना मिथ्यार्थविषयायाः पारमार्थिक्या एव बुद्धेर् उत्पादकत्वेन मायावी इति प्रयोगः। तथा मन्त्रौषधादिर् एव च तत्र माया सर्वप्रयोगेष्व् अनुगतस्य एकस्य एव शब्दार्थत्वात्। तत्र मिथ्यार्थेषु मायाशब्दप्रयोगो मायाकार्यबुद्धिविषयत्वेन औपचारिकःमञ्चाः क्रोशन्ति इतिवत्।  
@@ -51,6 +52,13 @@ title = "14 दैवी ह्येषा"
 <details><summary>आदिदेवानन्दः</summary>
 
 7.14 (a) This Maya of Mine consists of the three Gunas, Sattva, Rajas and Tamas. Because it is created by Me, the Divine, for purpose of sport, it is divine in its power and therefore difficult to overcome. The word Maya is used for the effects of the three Gunas, because it has got the power of generating wonderful effects as in the case of the magic of Asuras and Raksasas. See the passages: 'Then the excellent discus, the flaming Sudarsana, was despatched by the Lord to defend the boy. The thousand Mayas or wonderfully created weapons of the evil-designed Sambara were foiled one after another, by that ickly moving discus, for protecting the body of the boy' (V. P., 1.19. 19-20). Here the term Maya does not signify the sense of 'false'. Even with regard to magicians, when the term, Mayavin (one who possesses Maya) is used, there is origination of real impressions with the aid of certain incantations, herbs etc., though the objects created are illusory things. Accordingly the term Maya denotes the incantations, herbs etc., which have got the power of creating real impressions. Inasmuch as the sense of the term should be invariable, following the usage in all cases, the term Maya can be applied to the illusory objects, only in a secondary sense, while its primary sense in regard to the real impressions generated in the mind. It is just like in the statement 'The cots cry.' The Maya of the Lord, which is absolutely real and which consists of the Gunas, is alone taught in the texts like, 'Know then Maya to be the Prakrti and the possessor of the Maya to be the great Lord' (Sve. U., 4.10). It not only obscures the essential nature of the Lord but also creates the condition of the mind that sees its objects as enjoyable. Therefore, the entire universe, deluded by the Lord's Maya, does not know the Lord who is of the nature of boundless beatitude. (On the other hand they feel objects set forth by Maya as enjoyable). Sri Krsna teaches the way of deliverance from Maya: (b) But those who take refuge in Me alone - Me whose resolves are always true, who has supreme compassion, and who is the refuge of all beings without exception and without consideration of their particular status - such persons shall pass beyond this Maya of Mine consisting of the three Gunas. The meaning is that they worship Me alone, renouncing the Maya. Why, then do all not take recourse to refuge in the Lord which is conducive to the worship of the Lord;
+</details>
+
+<details><summary>Govindacharya</summary>
+
+13½. 'Verily is this, My divine guṇa-imbued māyā, hard to surmount.'
+
+'Those alone who resort to Me as their Refuge overcross this māyā.'
 </details>
 </details>
 
@@ -447,6 +455,7 @@ not all take refuge in You alone;' This is being answered:
 प्रमाणीकर्तव्याः।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 दैवीति। सत्त्वादिगुणमयरागद्वेषादिमोहितमपि जगन्मायामोहितमेव मायागुणत्वात् सत्त्वादीनामित्यभिप्रेत्याह भाष्यकारः— कथं पुनरिति। देवस्येयं दैवी ताम् ; कोऽसौ देवः? अत आह`—`वैष्णवीमिति। केयं विष्णुदेवसम्बन्धिनीत्यत आह`—`मायामिति। काऽसौ मायेत्यत आह`—`त्रिगुणात्मिकामिति। सत्त्वादिगुणत्रयस्वरूपाम्। कुत्रोक्तेयमत आह`—`एतामिति। पूर्वश्लोकोक्तामित्यर्थः। अतिक्रामतीति जगदिति कर्तृशेषः। इति शङ्कायामुच्यते— दैवीति। दीव्यति स्वयं प्रकाशत इति देवः, ईष्टे शक्नोतीतीश्वरः, वेवेष्टि व्याप्नोतीति विष्णुः। कोऽसौ देवः ईश्वरो विष्णुश्चेत्यत आह`—`ममेति। आत्मन इत्यर्थः। स्वभावः जगन्मोहकत्वजगज्जन्मादि- हेतुत्वादिः। गुणाः सत्त्वादयः [^१_३८१]प्रकृतमुच्यन्ते यस्यां सा गुणमयी, त्रिगुणात्मिकेत्यर्थः। सत्त्वादिगुणत्रयस्वरूपेति यावत्। दुःखेनात्येतुं शक्या दुरत्यया, अत्येतुमशक्येत्यर्थः। [^२_३८१]तत्रेत्यध्याहारः। तदर्थमाह`—`एवं सतीति। मायाया दुरत्ययत्वे सतीत्यर्थः। ‘सर्वधर्मान् परित्यज्य मामेकं शरणं व्रज’ इति वक्ष्यमाणत्वादाह`—`सर्वधर्मान् परित्यज्येति। मामेवेति। यस्य मायया मोहिताः तं मायावन्तं मामेवेत्यर्थः। कस्त्वमत आह`—`स्वात्मभूतमिति। स्वेषां भजमानानाम् आत्मभूतम् आत्मानमित्यर्थः। सर्वात्मना सर्वभावेन प्रपद्यन्ते भजन्ते, साक्षात्कुर्वन्तीति यावत्। 
@@ -484,6 +493,23 @@ not all take refuge in You alone;' This is being answered:
 [^२_३८२]:अत्र मायाजीवेश्वरस्वरूपतद्भेदा- दिनिरूपणं प्रतिबिम्बवादरीत्या मधुसूदन्याम् , अवच्छेदवादरीत्या भाष्योत्कर्षदीपिकायां च विस्तरेण कृतं द्रष्टव्यम्। 
 
 [^३_३८२]: स्वाभिमतामात्मप्रपत्तिमाह—आत्मेति।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Verily this Divine Illusion of Mine, made up of guṇas, is hard to surmount. Whoever seek Me alone, they cross over this Illusion.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दैवीति । कालत्रयेऽप्यन्यानपेक्षया स्वयमेव दीव्यते प्रकाशत इति देवः परमात्मा निर्विशेषस्तस्मिन्नात्मन्याकाशे नीलिमवदाभासरूपेण मयि तिष्ठतीति दैवी । यद्वा ऽतथाहि प्राज्ञे सैषा विद्याऽ इति श्रवणाद्देवे प्राज्ञे तिष्ठतीति दैवी गुणमयी गुणात्मिका माया मम स्वरूपस्य जलस्य शैवालमिवावरणीभूय तिष्ठति सैषा माया पुंसां दुरत्यया दुःखेनैलत्ययोऽतिक्रमणं यस्याः सा दुरत्यया । दृष्टादृष्टविषयसुखतत्साधनसर्वस्वपरित्यागमनियमादिदुःखेनैवाल्येतुं शक्यते नान्येन, अतएव दुरत्यया दुर्जया हि खलु । मायाया दुर्जयत्वं लोकशास्त्रप्रसिद्धम् । एवं मायाजये प्रयत्नाधिक्यं बोधयित्वा तत्तग्णोपायं च स्वयमेवाह—मामेवेति । निष्कामनेयेश्वरार्पणबुद्ध्या बहुजन्मस्वनुष्ठितपुण्यकर्मविशेषैः शुद्धात्मानः सन्तो विवेकवैराग्याभ्यां सर्वं संन्यस्य ब्रह्मविद्वरोः सन्निधौ श्रद्धया तीव्रममोक्षेच्छया प्राप्तदेकनिष्ठया श्रवणं मननं च कृत्वा षष्ठेनोक्तरीत्या मामेव निर्गुणमद्वयत्वानाव्मत्वादिंलक्षणं चिदेकरसं परं ब्रह्म नित्यनिरन्तरनिर्विकल्पकसमाधिनिष्ठया क्रियान्तरानवकाशप्रदयैव ये यतयः प्रपद्यन्ते विपरीतप्रत्ययराहित्येन सर्वदा स्वात्मानुसंदधते त एव गुर्वात्मेश्वरप्रसादातिशयात्सम्पगुत्पन्नाऽप्रतिबद्धपरावरैकत्वविज्ञानेनैवैतामावरणविक्षेपात्मिकां सर्वानर्थकारणभूतां सत्त्वरजस्तमोगुणमयीं मायां तत्कार्यं च विपरीतदर्शनलक्षणं तरन्ति । सर्वमिदमहं च ब्रह्मैवेत्यप्रतिबद्धब्रह्मैकत्वप्रत्ययेन विध्वंसयन्ति । नित्यनिरन्तरब्रह्मनिष्ठया रजोगुणान्रागादीन् तमोगुणान्विपरीतभावादीन् सत्त्वगुणाञ्छमादींश्च तत्कार्याणि च प्रवृत्तिनिवृत्त्यहंममेत्यादीनि सर्वाण्यतीत्य इहैव संसारान्मुक्ता भूत्वा विदेहमुक्तिसुखमखण्डमात्मीयं प्राप्नुवन्ति नान्ये श्रवणमात्रेणात्मानं कृतार्थं मन्यमाना इत्यर्थः । अत्र ऽमामेव ये प्रपद्यन्तेऽ इत्यस्मच्छब्देन सगुणवस्तु न विवक्षितम् । तथात्वे तदुपास्त्या गुणमय्या मायाया अतिक्रमासंभवात् । नहि गुणवदुपास्त्या सत्त्वादिगुणातिक्रमणं भेददर्शननिवृत्तिश्च सिध्यति विषसेवयाऽमृतत्वसिद्धिवत् । अमृतसेवयावामृतत्वसिद्धिर्दुःसाध्या कथं सा विषसेवया सिद्ध्येत् । तद्धन्निर्गुणोपास्या मायायास्तत्कार्यस्य निःशेषनिवृत्त्यसंभवेऽनर्थकया सगुणोपास्या कथं तन्निवृत्तिः संभवेत् । तत एव ‘यदा ह्येवैष एतस्मिन्नुदरमन्तरं कुरुते अथ तस्य भयं भवति’ इति निर्विशेषोपासिनः कचिदीषद्भेदं पश्यतो विदुषोऽपि तद्भेददर्शनस्य संसारलक्षणं भयं श्रूयते । किमुत सर्वदाभेदैकनिबन्धनां सगुणोपास्तिं कुर्वतः । उपास्यनुरूपत्वात्फलसिद्धेः । नह्युपास्तिभेदे फलभेदोऽस्ति । नहि पिचुमन्दसेवावत आम्रसेवाफलमस्ति तद्वत् । तथाच श्रुतिः—‘यथाक्रतुरस्मिꣳल्लोके पुरुषो भवति तथेतः प्रेत्य भवति तं यथायथोपास्ते तथैव भवति’ ‘असन्नेव स भवति असद्ब्रह्मेति वेद चेत्’ इत्यादिः । तथा स्मृतिश्च ‘ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम्’ इति माया खलु ब्रह्मात्मनोर्ब्रह्मजगतोश्च भेददर्शनहेतुस्तस्या एव प्रवर्धकमत्यन्तभेददर्शनलक्षणमयममुपास्यो ममाहेमेनमुपासे इत्यहंममपदप्रत्ययार्थभेदाश्रयं द्वैतोपासनमेव कुर्वतो यदि मायान्निवृत्तिः स्यात्तदा प्राचीं दिशं गच्छतः कैलासप्राप्तिः स्यात् । यस्मादेवं तस्मादत्रास्मच्छब्दार्थो निर्गुणमेव परं ब्रह्म तस्यैवोपास्तिं कुर्वत एव मायात्यय इति सिद्धम् ।  
+ननु त्वदुपास्या सर्वानर्थकरीं मायां यदि तरन्ति तर्हि मीमांसकंतार्किकादयो महापण्डिताः सर्वे कस्मात्त्वां नोपासत इत्याकाङ्क्षायामाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दैवीति । देवस्य मे विष्णोः सत्तातिरिक्तसत्ताशून्या दैवी । त्वमिव किं सा ऽपि स्वतन्त्रेति तत्राह—एषेति । त्वंकारयोग्यत्वात्तुच्छैषा मत्परतन्त्रा । तस्याः स्वातन्त्र्याभावद्योतको हिशब्दः । सा किं त्वमिव निर्गुणेति तत्राह—गुणमयीति । गुणत्रयोद्रेकवैधुर्यलक्षणगुणसाम्यरूपा ऽपि भाव्यनर्थस्वकार्यद्वारा त्रिगुणात्मिकेत्यर्थः । सा कस्य स्वाधीनेति तत्राह—ममेति । प्रत्यगभिन्नब्रह्मरूपस्य दासीव परिचारिणीत्यर्थः । तस्या नाम किमिति तत्राह—मायेति । प्रत्यगभिन्नब्रह्मस्वरूपातिरेकेण या मा प्रमादृष्टिनिर्मूलत्वात् सा मायेत्युच्यते । न चाहमज्ञ इत्यनुभवात् कथं मायाया मिथ्यात्वमिति वाच्यम् ; तस्याः स्वविचारावधित्वात् । यथा प्रदीपनुगृहीतदृष्टेश्चिरकालस्थाय्यपि गुहासंतमसो न दृश्यते, तथा परमेश्वराराधनलक्षणनिष्कामकर्मानुष्ठानजनितचित्तशुद्धिगम्यप्रत्यगभिन्नब्रह्मसम्यग्ज्ञानप्रचण्डमार्तण्डानुगृहीतदृष्टेः स्वाज्ञानकालमारभ्यानुभूता ऽपि न दृश्यते, मिथ्याभूतत्वादित्यर्थः । ‘ अविद्यमानैवाविद्या वस्तुतत्त्वविचारिणाम् । अविचारेण मूढानां वज्रादपि दृढा यतः ॥ ’ इति वार्त्तिककारोक्तेः । तथा चेत्तिरस्कर्तुं शक्येति तत्राह—दुरत्ययेति । मद्भावविधुरैः पुरुषैः दुःखेनत्ययो ऽतिक्रमणं यस्याः सा दुरत्यया, दुष्प्रतरेयमित्यर्थः । तथाविधां मायां के ऽपि न तरेयुरिति तत्राह—तरन्तीति । ये महाऽनुभावा मायाविनं मायातत्कार्यसंबन्धास्पृष्टं सर्वप्रत्यगभिन्नब्रह्मरूपं मां प्रपद्यन्ते ते मद्भक्ता एवैतां त्रिगुणात्मिकां मद्भावपराङ्मुखमहामोहकारिणीं तरन्त्यतिक्रामन्ति । मामेवेत्यवधारणतो मत्प्रापकसम्यग्ज्ञानेतरसाधनकोटिभिः माया दुरत्ययेति द्योत्यते । यत एवमतो मत्प्रापकोपायोपेयभूतनिष्ठाद्वयप्रतिपादकशास्त्रस्य सफलत्वात् नाकिंचित्करताऽवकाश इति भावः ।  
+त्वत्प्रपत्तेर्मायाऽतिक्रमणहेतुत्वेन तेन दुस्तरामपि मायां तीर्त्वा त्वां सर्वे किं न प्रतिपद्यन्त इति तत्राह—
 </details>
 </details>
 
@@ -547,6 +573,11 @@ not all take refuge in You alone;' This is being answered:
 मत्प्रतिमात्वेन। चैत्यं चित्स्थम्। स्वगतिं स्वज्ञानम्। व्यनङ्क्षि
 व्यञ्जयसि।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Indeed, this divine (i.e.,) My Maya is of the qualities is hard to get over; (but) those who resort to Me alone get over this Maya.
+</details>
 </details>
 
 </div>
@@ -562,6 +593,38 @@ not all take refuge in You alone;' This is being answered:
 <details><summary>शङ्करनारायणः</summary>
 
 7.14 Daivi etc. Deva means 'one who plays'. What is born of (or exists in) him is daivi 'play'. Hence, the meaning is : 'This is My play'. Due to this \[play-trick\], the \[Strands\] Sattva etc., even though they are not really different from the Supreme Brahman, the Pure Consciousness, manifest as different from That. This \[differentiation\] itself accounts for their secondary nature i.e., the nature of being an object of enjoyment i.e., being dependent on the existence of the enjoyer. This peculiarity of dual-nature is inexplicable for the persons of mundane life. Hence to them it is a trick-of-Illusion. Therefore, those who have realised the light of the Brahman, the Supreme Reality, and find the universe as not distinct from that \[Brahman\], they \[alone\] cross over the trick-off-Illusion which is of the nature of manifesting in duality and is in the form of the dependent status of the Strands, Sattva etc. This is the idea indicated by 'alone' in 'Me alone'. On the other hand those who would find just the manifestation of duality as they \[appear to\] exist - they do not across over the trick-of-Illusion. Thus it is rightly said 'I am not in them (in the beings of the Sattva etc.) etc.'
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+दैवी हेय्षा गुणमयी मम माया दुरत्यया ।  
+मामेव ये प्रपद्यन्ते मायामतितरन्ति ते ॥ १४ ॥
+
+यत् ब्रवीषि क एते गुणा नाम । एषा हि गुणमयी दैवी माया  
+इत्थं देवनात् क्रीडनात् देवस्य सतो मम संबन्धिनी असती अपि  
+सत्यवदाभासयन्ती मदीया शक्तिः । मम किल पारमार्थिकी परा  
+शक्तिरेकैव, सा अहमिति यथोक्तं मम स्वरूपं परामृशन्ती
+
+प्. १६६) विद्येति उच्यते, इदमिति तु परामृशन्ती मम माया इति व्यवह्रियते ।  
+इदमिति तु परामर्शो व्यतिरिक्तवेद्यार्थोद्भावनेन स्वरूपं लभते ।  
+तच्च वेद्यं जडचेतनभेदेन संग्रहतो द्विप्रकारकमेव,  
+अवान्तरभेदपरिकल्पनया अनन्तमपि सुखदुःखमोहभेदात्  
+त्रिविधप्रत्ययरूपतया वेद्यत्वेन पर्यवस्यत्  
+सत्त्वादिगुणत्रयात्मकतया सर्वं संगृहीतम्, अतो विश्वभावमयी  
+गुणमयी मम मायेत्युक्तम् । अतः क्रीडैकप्रयोजनस्य अपि मम इच्छैव  
+गुणमयत्वेन विजृम्भमाणा न केनचित् परेण अतिक्रमितुं शक्येति  
+दुरत्यया इत्युक्ता । ननु यद्येवमेषा न केनचिदन्यथाकर्तुं पार्यते,  
+तत् सर्वथा संसारविभ्रमानुपरमे प्रसक्ते निरर्थक एव  
+अयमपवर्गमार्गाप्युपायोपदेश इति । अत्र आह मामेव एकं  
+यथोक्तस्वरूपं परमेश्वरं परमात्मानं  
+मदनुग्रहेच्छाबोधिताः सन्तो ये प्रपद्यन्ते मदभेदपर्यवसायिना  
+यथोक्तेन ज्ञानेन समाश्रयन्ते, ते एनां अतितान्ति अतिक्रामन्ति । अहमेव  
+एकः सततविकस्वरप्रकाशात्मा प्रभाकर इव तमिस्रया अनया न  
+कदाचित् संस्प्रष्टुं शक्यः, ततो मत्स्वरूपसमापन्नत्वात्  
+गलितदेहाद्यहंप्रत्ययतया अहमेव संपन्न एतां  
+परमार्थनिःस्वभावभावभेदाभाससंतमसमयीं  
+मायामतिलङ्घयितुमलम्, नतु तस्यास्तदितरे  
+मोहनिद्रानिमीलितनिजदुष्टयः स्वरूपमपि संवेदितुं शक्ताः ॥ १४ ॥
 </details>
 </details>
 
@@ -668,6 +731,16 @@ illusion; दुरत्यया difficult to cross over; माम् to Me; 
 ते they.Commentary Maya is the Upadhi or the causal body (Karana Sarira)
 of Isvara. It is the material cause of this universe. It is inherent in the Lord. It is constituted of the three alities; viz.; Sattva; Rajas and Tamas. Those who completely devote themselves to the Lord alone after renouncing all formal religion (Dharma) cross over this illusion which deludes all beings. They attain liberation or Moksha.Isvara is the Lord of Maya (illusion). He has perfect control over it. Avidya is the Upadhi (limiting adjunct) of the Jiva (individual soul). The Jiva is a slave of this ignorance. Ignorance is the veil that has screened the Jiva from Satchidananda Brahman or the ExistenceKnowledgeBliss Absolute.
 When the veil is removed by the dawn of knowledge of the Self the Jiva loses his characteras a Jiva or an individual soul and becomes identical with Brahman. (Cf.XV.3and4)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This divine illusion of Mine, constituted of the Gunas, is indeed hard to surmount; those who take refuge in Me alone, get over this illusion.
+</details>
+
+<details><summary>Telang</summary>
+
+Those cross beyond this delusion who resort to me alone.
 </details>
 </details>
 

@@ -29,6 +29,7 @@ title = "24 उत्सीदेयुरिमे लोका"
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः - मूलम्</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.24॥ शास्त्रम् एवानुसृत्य तवाकरणं नाद्रियेरन्न्  
@@ -37,6 +38,7 @@ title = "24 उत्सीदेयुरिमे लोका"
 
 ॥3.24॥ **अहं** कुलोचितं **कर्म** **न** चेत् **कुर्याम्**  
 एवम् एव सर्वे शिष्ट-**लोका** मद्-आचारायत्त-धर्म-निश्चया  
+
 
 <details><summary>वेङ्कटनाथः</summary>
 
@@ -56,6 +58,8 @@ title = "24 उत्सीदेयुरिमे लोका"
 "असन्न् एव" (तै.आ.6) इत्य्-आदिवद् एतत्।  
 </details>
 
+
+
 शास्त्रीयाचाराणाम् अपालनात्  
 सर्वेषां शिष्ट-कुलानां  
 **सङ्करस्य च कर्ता स्याम्**।  
@@ -74,6 +78,7 @@ title = "24 उत्सीदेयुरिमे लोका"
 **उपहतिः** - पश्चाद् अपि कर्माऽनर्हता।  
 </details>
 
+
 एवम् एव त्वम् अपि  
 शिष्ट-जनाग्रेसर-पाण्डु-तनयः, युधिष्ठिरानुजो ऽर्जुनः सन्  
 
@@ -90,6 +95,7 @@ title = "24 उत्सीदेयुरिमे लोका"
 इत्य् अभिप्रायेणाह **अर्जुनः सन्न्** इति। 
 </details>
 
+
 शिष्टतया यदि ज्ञान-निष्ठायाम् अधिकरोषि,  
 ततस् त्वद्-आचारानुवर्तिनो ऽकृत्स्न-विदः शिष्टाश् च मुमुक्षवः  
 स्वाधिकारम् अजानन्तः  
@@ -105,6 +111,7 @@ title = "24 उत्सीदेयुरिमे लोका"
 **स्वाधिकारम् अजानन्त** इति।  
 तद् अनधिकारिणां तत्रानुप्रवेशेनोभय-भ्रष्टता स्याद् इति भावः।+++(5)+++  
 </details>
+
 
 अतो व्यपदेश्येन विदुषा  
 कर्मैव कर्तव्यम्।
@@ -123,6 +130,11 @@ title = "24 उत्सीदेयुरिमे लोका"
 <details><summary>आदिदेवानन्दः</summary>
 
 3.24 If I do not do the work suitable to My station in life, likewise all the virtuous men also, neglecting their duties by following My example, would be destroyed on account of not performing their duties. That is, they will become lost. Thus I would be bringing about chaos among all virtuous men on account of My failure to conduct Myself as prescribed in the scriptures. Therefore I would be destroying all these people. Even so, if you, Arjuna, a son of Pandu and a brother of Yudhisthira and the foremost of the virtuous, claim to be qualified for Jnana Yoga, then the virtuous aspirants, who do not know everything and who follow your way, without knowing their own competency, would give up practising Karma Yoga and will be lost. Therefore work should be done by one who is recognised as learned and worthy.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Did I not Myself perform work, all these worldsfootnote{The "three worlds" is a world-conception. Richard Garbe in his address before the Philological Congress at Chicago, 1893, says: "It may be here remarked, by the way, that the Pythagoreans, and Ocellus in particular, distinguish as parts of the world, the heaven, the earth, and the interval between them, which they term, lofty and aërial." . . . . . "Pythagoras, as after him Ocellus, peoples the middle or aërial region with demons, as heaven with Gods, and the earth with men. Here again they agree precisely with the Hindus, who place the Gods above, man beneath, and spiritual creatures flitting unseen, in the intermediate regions."} would go to ruin. I would be creating disorder (saṅkara) and working the downfall of all those creatures.'
 </details>
 </details>
 
@@ -228,9 +240,28 @@ there be no obligation on his own part.'
 इत्याकाङ्क्षायां न मे पार्थेत्यादिभिस्त्रिभिः श्लोकैस्तत्प्रदर्शनमिति।
 </details>
 
+
 <details><summary>रामरायः - २४</summary>
 
 उत्सीदेयुरिति। अहं कर्म न कुर्यां चेद् इमे लोका उत्सीदेयुः विनश्येयुरिति, नरकप्राप्त्यादिलक्षणं नाशं प्राप्नुयुरित्यर्थः। सङ्कर- स्येति। याजनयुद्धगोरक्षणसेवादिवर्णधर्माः गुरुकुलवासवैश्वदेववनवासभिक्षाटनाद्याश्रमधर्माश्च पृथगसङ्कीर्णा वर्णाश्रमविभागबोधकाः यदि लुप्येरन् , तर्हि वर्णाश्रमसङ्करः स्यादित्यर्थः। तेनेति। साङ्कर्यकरणेनेत्यर्थः। उपहन्यां नाशयेयम् , नरकदुःखप्राप्या\[प्त्या\]दिनाशं जनयेयमित्यर्थः। ‘सङ्करो नरकायैव’ इत्यर्जुनेनैवोक्तत्वादिति भावः। तस्माद् यथाहं परमात्मा सर्वज्ञ आत्मविदपि क्षत्रियजातिगृहस्था- श्रमोचितानि कर्माणि लोकसङ्ग्रहार्थं करोमि, तद्वत् त्वमपि कुर्ववश्यमित्यर्थः॥२४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+These worlds would be ruined if I should not perform action; I should be the cause of confusion of castes, and should destroy these creatures.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+उत्सीदेयुरिति । सर्वैः कर्मणि परित्यक्ते ऽअन्नाद्भवन्ति भूतानिऽ इत्युक्तरीत्या हविर्भागाभावाद्देवाः प्रक्षीणा भवेयुः । दृष्ट्याद्यभावान्मुष्यादीनामनुत्पत्तिरुत्पन्नानां च विनाशः स्यात् । एतावानेवानर्थो न भवति किंतु वर्णसांकर्यमपि च स्यादित्याह—संकरस्येति । कृतकृत्यत्वाभिमानेनाहं लोकस्थितिकारणं वैदिकं कर्म त्याजयित्वा संकरस्य च कर्ता स्याम् । तत्तद्वर्णजातिभेदव्यवस्थापककर्माभावे सर्वेषामेकरूप्यापत्तौ वर्णाः संकीर्यन्ते सोऽपि वर्णसंकरी मत्कर्तृक एव स्यात् । एवं सांकर्यसंपादनेनाहं सर्वाः प्रजा उपहन्यां सर्वासां प्रजानामुपहर्तिकर्ता च स्याम् । उपहर्तिर्दुर्गतिप्राप्तिः । सद्गतिहेतोः सत्कर्मानुष्ठानस्याभावात्सर्वे नरकभाजो भवेयुरित्यर्थः । यत एषानर्थपरम्परापत्तिस्ततः कृतकृत्यस्यापि मम तव चाप्यात्मविदोऽन्यस्य च लोकहितार्थं कर्म कर्तव्यमेवेति सिद्धम् ।  
+तर्हि .लोकहितार्थं कर्मणि प्रवृत्तेन विदुषा कथं कर्म कर्तव्यमित्याकाङ्क्षायामाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+उत्सीदेयुरिति । सर्वज्ञ ईश्वरो ऽहं नित्यादि कर्म न कुर्यां चेदपीश्वरस्य मम तत्करणाकरणाभ्यामभ्युदयप्रत्यवायाभावे ऽपि ऽयान्यस्माकं सुचरितानि, तानि त्वयोपास्यानि, नो इतराणि꣡ऽ इत्यादिमन्निःश्वासभूतश्रुत्यर्थबहिर्मुखाणामनुग्रहाय जगच्चक्रनिर्वाहकं नित्यादि कर्म न कुर्यां चेदहं त इमे परमेश्वरानुष्ठानमवलोक्य तथाकारिणो लोका उत्सीदेयुः पतिता भवेयुः मद्भावविधुरत्वात् । तथा ऽपि त्वया सर्वेश्वरेण कर्म न कर्तव्यमिति तत्राह—  
+संकरस्येति । कर्म यदि न कुर्यां संकरस्य तत्तद्वर्णानुष्ठेयधर्मलोपस्य चशब्दात् तत्तदाश्रमोचितधर्मानुष्ठानाभावस्य अहमेव कर्ता स्याम् । तेन तव किमिति तत्राह—उपहन्यामिति । प्रत्यगभिन्नब्रह्माज्ञानतो जायन्त इति सर्वाः प्रजाः,, ताः अहमेवोपहन्यां स्वाविद्याविजृम्भिते जननममरणात्मके संसारे प्रवर्तको ऽहमेव स्याम् । एवं प्रजोपहत्या तव किं स्यादिति चेत् मम लोकानां स्वपदप्राप्तिहेतुत्वेनोपायोपेयभूतनिष्ठाद्वयप्रवर्तकत्वात् तद्वैपरीत्येन प्रजोपहतिरनुपपन्नेत्यर्थः ।  
+यस्मात्सर्वज्ञः परमेश्वरो ऽप्यहं लोकसंग्रहार्थं कर्मणि प्रवृत्तः, तस्मात् मयेव त्वया ऽन्येन वा ऽप्यज्ञानुकम्पया कर्म कार्यमित्याह—
 </details>
 </details>
 
@@ -248,6 +279,11 @@ there be no obligation on his own part.'
 
 ॥3.24॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+These worlds would perish, if I should not perform Karma; then I would be the author of confusion of castes, and I would be destroying these creatures.
+</details>
 </details>
 
 </div>
@@ -257,12 +293,36 @@ there be no obligation on his own part.'
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥3.23 3.25॥ यदीत्यादि लोकसंग्रहमित्यन्तम्। किं च विदितवेद्यः कर्म चेत् त्यजेत् तत् लोकानां दुर्भेद एव एकप्रसिद्धपक्षशिथिलितास्थाबन्धत्वेनाप्ररूढिलक्षणो जायेत +++(S K जायते)+++। यतः +++(S omits यतः)+++ कर्मवासनां च न मोक्तुं शक्नुवन्ति ज्ञानधारां च नाश्रयितुम् अथ च शिथिलीभवन्ति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 3.24 See Comment under 3.25
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+उत्सीदेयुरिमे लोका न कुर्यां कर्म चेदहम् ।  
+संकरस्य च कर्ता स्यामुपहन्यामिमाः प्रजाः ॥ २४ ॥
+
+यदि अहं लोकवत् शास्त्रचोदितं कर्म न आचरेयम्, तदमी लोकाः  
+समस्तानि भुवनानि  
+संसारिपुरुषोचिततत्तत्स्वकर्मफलोपभोगाधिकरणभूतानि उत्सीदेयुः  
+उत्सादं विनाशं भजेयुः । कर्मनिबन्दना हि लोकानां स्थितिः । किंच  
+तथाविधं कर्म अकुर्वन् संकरस्य वर्णविभागमिश्रीमावस्य कर्ता  
+प्रवर्तको भवेयम् । सर्वे हि पुरुषा मां शास्त्रीयं कर्म  
+अकुर्वाणमनुवर्तमानाः स्वं स्वं तत्तज्जातिविहितं कर्म  
+यथेष्टमन्यजातिविहितत्वादिना विरोधेन अपि आचरन्तः  
+संकीर्णवर्णतामाप्नुयुः । अतोऽहमेव वर्णसंकरदोषस्य कर्ता  
+स्याम् । किंच अतः इमाः प्रजाः एतान् कर्मभूमिजन्मनः  
+शास्त्रचोदितकर्माधिकृतान् सर्वान् संसारिणः पुरुषान् उपहन्याम्  
+उपघातेन विनाशेन योजयेयम् । एता हि प्रजाः यथाविहितं कर्म  
+अनाचरन्त्यः स्वर्गादिप्राप्तेरपेता निसर्गतस्तत्त्वज्ञानशून्यत्वात्  
+कैवल्यलक्षणादुत्तमात् पुरुषार्थात् दूरबहिष्कृता  
+नर्यकतिर्यग्भावप्राप्तिलक्षणं विनाशमाप्नुयुः । तदित्थं  
+परमेश्वरेच्छापरिकल्पितजगत्क्रीडानियमव्युत्थापकत्वं मयैव  
+आचरितं भवेत् ॥ २४ ॥
 </details>
 </details>
 
@@ -341,6 +401,16 @@ would do; कर्म action; चेत् if; अहम् I; सङ्कर�
 च and; कर्ता author; स्याम् would be; उपहन्याम् would destroy; इमाः  
   
 these; प्रजाः beings.Commentary If I did not engage in action; people would also be inactive. They would not do their duties according to the Varnasrama Dharma (code of morals governing their own order and stage of life). Hence confusion of castes would arise. I would have to destroy these beings.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If I cease doing work, these worlds would be ruined, and I should be causing an admixture of castes and destroying these beings.
+</details>
+
+<details><summary>Telang</summary>
+
+If I did not perform actions, these worlds would be destroyed, I should be the cause of caste interminglings; and I should be ruining these people.
 </details>
 </details>
 

@@ -42,6 +42,11 @@ title = "23 तं विद्याद्"
 (Atman)' by 'the mind (Atman)' one is delighted by the self and indifferent to all other objects; and where, through Yoga, one 'knows',
 i.e., experiences that infinite happiness which can be grasped only by the 'intellect' contemplating on the self, but is beyond the grasp of the senses; where, remaining in that Yoga, one does not 'swerve from that state,' because of the overwhelming happiness that state confers; having gained which, he desires for it alone, even when he is awakened from Yoga, and does not hold anything else as a gain; where one is not moved even by 'the heaviest sorrow' caused by any berevaement like that of a virtuous son - let him know that disunion from all union with pain, i.e., which forms the opposite of union with pain, is called by the term Yoga. This Yoga must be practised with the determination of its nature as such from the beginning with a mind free from despondency, i.e., with zestful exaltation.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Know, that is called meditation (yoga),—the disunion from union with pain; that, into which one, with misery-less mind, shall positively penetrate.'
+</details>
 </details>
 
 </div>
@@ -200,6 +205,7 @@ depression. This is the meaning. Again,
 तस्याभिमतं सिध्यतीति भावः।
 </details>
 
+
 <details><summary>रामरायः - २३</summary>
 
 तमिति। तं दुःखसंयोगवियोगं योगसंज्ञितं विद्यात्। स योगः अनिर्विण्णचेतसा निश्चयेन योक्तव्यः। दुःखसंयोगवियोगः दुःखसंयोगाभावः, दुःखासंयोग इति यावत्। ननु वियोगस्य कथं योगसंज्ञेत्यत आह— विपरीतलक्षणेनेति। विरुद्धलक्षणयेत्यर्थः।यद्वा योगेऽप्यस्मिन् दुःखसंयोगाभावरूपविपरीतलक्षणसत्त्वाद् योगमेवामुं दुःखसंयोगवियोगं विद्यात्। अस्मिंश्च पक्षे योगसंज्ञितं तं दुःखसंयोगवियोगं विद्यादित्यन्वयः।  
@@ -219,6 +225,23 @@ depression. This is the meaning. Again,
 [^१_३३६]: सूत्रितमित्यर्थः। 
 
 [[३३६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+This severance from union with pain, be it known, is called union (Yoga). That Yoga must be practised with determination and with undepressed heart.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तं विद्यादिति । बाह्योपरतत्त्वादिचित्तपरिपाकभेदविशिष्टो योऽन्तःकरणावस्थाविशेषस्तमेव योगसंज्ञितं विद्यात् । योग इति संज्ञितं संज्ञा यस्य स योगसंज्ञितस्तमुक्तलक्षणमन्तःकरणावस्थाविशेषमेव योगं विजानीयात्पण्डित इत्यर्थः । योगस्योक्तमेव लक्षणं विस्पष्टत्वार्थं पुनरप्याह-दुःखसंयोगवियोगमिति । अत्र दुःखशब्देन तदनुबन्धि वैषयिकं सुखं च गृह्यते । दुःखानामाध्यात्मिकादीनां सुखानां च संयोगः संसर्गस्तेन वियोगो यस्य स दुःखसंयोगवियोगः अप्रकाशितबाह्यसुखदुःखप्रत्ययो योऽन्तःकरणस्थितिविशेषस्तं योगं विद्यादित्यर्थः । एवं योगलक्षणं योगं चात्मनि पश्यन् तुष्यतीति योगफलमपि प्रतिपाद्य संसारनिमग्नस्यात्मन उद्धरणं योगेन विना नान्येन सिद्ध्यतो विज्ञातात्मतत्त्वस्य यतेर्विदेहमुक्त्यै समाधिरवश्यं कर्तव्य इति सूचयितुं पुनः समाधेः कर्तव्यतामाह--स इति । आत्मसमुद्धरणे परमसाधनमयमुक्तलक्षणो योगोऽनेनैवात्मा समुद्ध्रियते एतच्छास्त्रप्रसिद्धं विद्वत्प्रत्यक्षं चेति निश्चयेन चित्तदार्ढ्येनाव्यनिर्विण्णचेतसा नासाग्रदर्शनमिन्द्रियनिरोधनं साम्येन कायस्थापनं मनोनिग्रहश्च क्लेशाय भवति नाहं कर्तुं शक्नोमीति समाधिकरणे यदलसत्वं तेन दोषेण युक्तं चित्तं निर्विण्णं तीव्रममोक्षेच्छया तद्रहितमनिर्विण्णं तेनानिर्विण्णेन चेतसा मुमुक्षोर्यतेः स उक्तलक्षणो योगः समाधिर्योक्तव्यः प्रयोक्तव्यः । विदेहमुक्त्यै सम्यक्कर्तव्य इत्यर्थः ।  
+समाधेः कर्तव्यप्रकारमेवाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तमिति । आध्यात्मिकादिनानाविधदुःखैः संयोगो दुःखसंयोगः, तेन दुःखसंयोगेन वियोगो दुःखसंयोगवियोगः पूर्वश्लोकत्रयोक्तब्रह्मात्मैक्याखण्डानन्दस्वरूपावस्थानलक्षणः, तमसंप्रज्ञातसमाधियोगसंज्ञितं कदाचित्कुत्रचित् क्वचिदपि विकल्पासहसत्तासामान्यस्वरूपमेवासंप्रज्ञातसमाधियोगशब्दार्थं विद्यादित्यर्थः । एवमसंप्रज्ञातसमाधिपदमारोढुं प्रवृत्तस्य तत्सिद्धेरनुदये ऽप्यविक्षिप्तचेतसा तदभ्यास एव कर्तव्य इत्याह—स इति । एतज्जन्मनि जन्मान्तरे वा स समाधियोगः सिध्यतीति निश्चयेनाध्यवसायेनानिर्विण्णमप्रक्षुभितं चेतो यस्य तेनानिर्विण्णचेतसा अप्रमादाभ्यासिना सो ऽयमसंप्रज्ञातसमाधियोगोपायः संप्रज्ञातसमाधियोगो योक्तव्यः कर्तव्य इत्यर्थः ।  
+स योगः केन प्रकारेण कर्तव्य इति तत्राह—संकल्पेति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -244,6 +267,11 @@ depression. This is the meaning. Again,
 सन्देहात् प्रवृत्त्यभावेननिश्चयेन इत्यस्य वैयर्थ्यादित्यत आह
 **निश्चयेने**ति। अयोगव्यवच्छेदे निश्चयशब्द इत्यर्थः। कुत्रायोगो
 व्यवच्छिद्यत इत्यत उक्तं **बुभूषुणे**ति मुमुक्षुणेत्यर्थः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+That state know thou to be what is called Yoga, whence results redemption from coming into misery; such Yoga is surely to be practised by one with a mind that has felt disgust (for finite objects).
 </details>
 </details>
 
@@ -272,6 +300,46 @@ depression. This is the meaning. Again,
 <details><summary>शङ्करनारायणः</summary>
 
 6.20-23 Yatra etc. upto anirvinna-cetasa. Where the mind well restrained remains iet : i.e., on its own accord. Where he realises the limitless Bliss : Becuase the dirts created by the sense-objects are absent. Any other gain : the gain obtained through the close contacts with wealth. wives, childeren etc. The idea is : With regard to other objects, the notion of their being sources of pleasure disappears; and it is the nature of the thing in estion. Not shaken much : not shaken to a great extent; \[hence\] there is yet \[a little\] shaking in him, purely due to \[former\] mental impression; and it lasts only for a moment due to his compassion \[towards all creatures\], and not due to the wrong notions like 'Alas ! I am undone ! What is to done by me.' and so on. That, due to which the cessation of contact with misery results-that must be yoked i.e., practised (concentrated upon) by all means, with determination i.e., with faith, born of the belief \[in the Self\]. Of undepressed mind. i.e., because the goal has been reached. Or of depressed mind : i.e., depressed that the birth-and-death-cycle is very firm and is full of misery. The means for abandoning desire is to abandon intention. This (the Lord) says :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. १४६) तं विद्याद् दुःखसंयोगवियोगं योगसंज्ञितम् ।  
+स निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा ॥ २४ ॥
+
+तं योगसंज्ञितं समाध्याख्यमर्थं विद्यात् जानीयात् ।  
+कं तम् । यत्र यस्मिन् निरुद्धं निवृत्तबहिष्प्रचारतया नियमितं यत्  
+चित्तं योगसेवया योगस्य समाधेः प्राप्यस्य अन्यस्य सेवया  
+सेवनादाश्रयणादुपलब्धपरमोपेयत्वात् तत्रैव विश्रान्तं सत्  
+योगान्तरविषयं प्रयत्नमुत्सृजति, तस्यैव योगस्य निरुत्तरत्वात् । अत एव  
+तस्यामवस्थायां योगी यत्र आत्मनैवात्मानं पश्यन्  
+स्वसंवेदनेन स्वरूपमनुभवन् आत्मनि स्वभावे एव  
+अधिकरणभूते तुष्यति परां प्रीतिं प्रतिपद्यते, तं योगं विद्यादिति  
+सम्बन्धः । तदानीं हि निवृत्तसकलबाह्योपरागं  
+चित्तमात्मसमापन्नं सत् शुद्धसंवेदनलक्षणतद्धर्मत्वेन  
+अवतिष्ठते । तथा यत्र आत्यन्तिकम् अनन्तं  
+निरुपमस्वरूपानुभवचमत्कारमयं सुखं सहज  
+आनन्दोऽभिव्यज्यते । कीदृशं सुखम् । अतीन्द्रियं श्रोत्रादीनि  
+बाह्येन्द्रियाणि अतीतमतिक्रान्तम्, अत एव बुद्धिग्राह्यं बुद्ध्या  
+तात्कालिक्या बोधलक्षणया, आत्मनः स्वशक्त्यैव ग्राह्यं संवेद्यम्  
+अयं योगी वेत्ति जानाति, तं योगं विद्यात् । तथा यत्र स्थितः यस्मिन्  
+लब्धविश्रान्तिरयं योगी तत्त्वतः परमात्मरूपात् परमार्थात् न  
+च्यवते न वियुज्यते । तथा यं योगमासाद्य ततोऽधिकं  
+तस्मादुत्कृष्टम् अपरम् अन्यं लाभम् इष्टप्राप्तिं योगी न मन्यते न  
+बुद्ध्यते । अत एव प्रागुक्तं यत्र स्थितस्तत्त्वतो न च्यवत इति । अत एव  
+यस्मिन् स्थितः संरूढो निवृत्तेतरव्यापृतिः सन् योगी गुरुणापि  
+प्रबलेनापि केनचिन् मानसेन शारीरेण वा दुःखेन न विचाल्यते न ततो  
+व्युत्थाप्यते, तं योगसंज्ञितमर्थं विद्यात् । कीदृशम् ।  
+दुःखसंयोगवियोगं दुःखं विषयेषु इन्द्रियप्रवृत्तिजनितो
+
+प्. १४७) राजसः क्लेशः, तेन संयोगः संसारिदशायां सम्बन्धः,  
+तस्मात् वियोगो विरहस्तं, हेयवस्तुप्रार्थनाजन्मना दुःखेन  
+सम्बन्धाभाव एव वियोग इत्यर्थः । स एवंलक्षणो योगः परः  
+समाधिर्नरुत्तरानन्दलाभलक्षणमहाबलहेतुः निश्चयेन  
+निःसन्देहत्वेन अनिर्विण्णचेतसा अनुद्विग्नमनसा योक्तव्यः  
+समाधातव्यः । अलब्धभूमिकस्य हि योगिनः प्रथमं सन्देहः,  
+आरुरुक्षतश्च अभ्यासदशायां क्लेशः सम्भाव्यते इति निश्चयेन  
+अनिर्विण्णचेतसा स योक्तव्य इति उक्तम् ॥ २१-२४ ॥
 </details>
 </details>
 
@@ -355,6 +423,11 @@ It should be practised with determination and with a heart which refuses to be d
 6.23 तम् that; विद्यात् let (him) know; दुःखसंयोगवियोगम् a state of severnace from union with pain; योगसंज्ञितम् called by the name of Yoga;
 सः that; निश्चयेन with determination; योक्तव्यः should be practised;
 योगः Yoga; अनिर्विण्णचेतसा with undesponding mind.Commentary In verses 20; 21 and 22 the Lord describes the benefits of Yoga; viz.; perfect satisfaction by resting in the Self; infinite unending bliss; freedom from sorrow and pain; etc. He further adds that this Yoga should be practised with a firm conviction and iron determination and with nondepression of heart. A spiritual aspirant with a wavering mind will not able to attain success in Yoga. He will leave the practice when he meets with some obstacles on the path. The practitioner must also be bold; cheerful and selfreliant.
+</details>
+
+<details><summary>Telang</summary>
+
+That devotion should be practised with steadiness and with an undesponding heart.
 </details>
 </details>
 

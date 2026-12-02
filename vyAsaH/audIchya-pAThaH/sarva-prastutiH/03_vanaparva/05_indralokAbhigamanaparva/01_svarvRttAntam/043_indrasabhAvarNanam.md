@@ -37,6 +37,11 @@ title_full = "043 अर्जुनद्वारा देवराज इन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "And the city of Indra which Arjuna saw was delightful and was the resort of Siddhas and Charanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श स पुरीं रम्यां सिद्धचारणसेविताम्।  
@@ -62,6 +67,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was adorned with the flowers of every season, and with sacred trees of all kinds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र सौगन्धिकानां च पुष्पाणां पुण्यगन्धिनाम्।  
@@ -86,6 +96,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he beheld also celestial gardens called Nandana--the favourite resort of Apsaras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +152,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And fanned by the fragrant breezes charged with the farina of sweet-scented flowers, the trees with their lord of celestial blossoms seemed to welcome him amongst them. And the region was such that none could behold it who had not gone through ascetic austerities, or who had not poured libations on fire. It was a region for the virtuous alone, and not for those who had turned their back on the field of battle. And none were competent to see it who had not performed sacrifices or observed rigid vows, or who were without a knowledge of the Vedas, or who had not bathed in sacred waters, or who were not distinguished for sacrifices and gifts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायज्वभिर्नाव्रतिकैर्न वेदश्रुतिवर्जितैः ।  
@@ -156,6 +176,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And none were competent to see it who were disturbers of sacrifices, or who were low, or who drank intoxicating liquors, or who were violators of their preceptors' bed, or who were eaters of (unsanctified) meat, or who were wicked.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +206,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having beheld those celestial gardens resounding with celestial music, the strong-armed son of Pandu entered the favourite city of Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +239,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he beheld there celestial cars by thousands, capable of going everywhere at will, stationed in proper places. And he saw tens of thousands of such cars moving in every direction.
+
+And fanned by pleasant breezes charged with the perfumes of flowers, the son of Pandu was praised by Apsaras and Gandharvas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +282,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the celestials then, accompanied by the Gandharvas and Siddhas and great Rishis, cheerfully reverenced Pritha's son of white deeds. Benedictions were poured upon him, accompanied by the sounds of celestial music. The strong-armed son of Pritha then heard around him the music of conchs and drums.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवाः सगन्धर्वाः सिद्धाश्च परमर्षयः।  
@@ -266,6 +308,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And praised all around, the son of Pritha then went, at the command of Indra, to that large and extensive starry way called by the name of Suravithi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +337,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There he met with the Sadhyas, the Viswas, the Marutas, the twin Aswins, the Adityas, the Vasus, the Rudras, the Brahmarshis of the great splendour, and numerous royal sages with Dilipa at their head, and Tumvura and Narada, and that couple of Gandharvas known by the names of Haha and Huhu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +373,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Kuru prince--that chastiser of foes--having met and duly saluted them, last of all beheld the chief of the celestials--the god of a hundred sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् स सर्वान् समागम्य विधिवत् कुरुनन्दनः।  
@@ -340,6 +397,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the strong-armed son of Pritha, alighting from the car approached the lord himself of the gods--his father--that chastiser of Paka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +428,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And a beautiful white umbrella furnished with a golden staff was held over the chief of the celestials. And he was fanned with a Chamara perfumed with celestial scents.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुरेणातपत्रेण हेमदण्डेन चारुणा ।  
@@ -385,6 +452,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he was eulogised by many Gandharvas headed by Viswavasu and others, by bards and singers, and by foremost Brahmanas chanting Rik and Yajus hymns.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +529,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty son of Kunti, approaching Indra, saluted him by bending his head to the ground. And Indra thereupon embraced him with his round and plump arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूर्ध्नि चैनमुपाघ्राय देवेन्द्रः परवीरहा।  
@@ -482,6 +559,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And taking his hand, Sakra made him sit by him on a portion of his own seat, that sacred seat which was worshipped by gods and Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्राक्षनियोगात् स पार्थः शक्रासनं गतः।  
@@ -501,6 +583,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the lord of the celestials-that slayer of hostile heroes--smelt the head of Arjuna bending in humility, and even took him upon his lap. Seated on Sakra's seat at the command of that god of a thousand eyes, Pritha's son of immeasurable energy began to blaze in splendour like a second Indra. And moved by affection, the slayer of Vritra, consoling Arjuna, touched his beautiful face with his own perfumed hands. And the wielder of the thunderbolt, patting and rubbing gently again and again with his own hands which bore the marks of the thunderbolt the handsome and huge arms of Arjuna which resembled a couple of golden columns and which were hard in consequence of drawing the bowstring and son enhanced the beauty of the assembly, like the sun and moon god of a thousand eyes--eyeing his son of curly locks smilingly and with eyes expanded with delight, seemed scarcely to be gratified.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +634,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The more he gazed, the more he liked to gaze on.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +697,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seated on one seat, the father and son enhanced the beauty of the assembly, like the sun and moon beautifying the firmament together on the fourteenth day of the dark fortnight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकासनोपविष्टौ तौ शोभयांचक्रतुः सभाम्।  
@@ -630,6 +727,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And a band of Gandharvas headed by Tumvuru skilled in music sacred and profane, sang many verses in melodious notes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्म गाथा गायन्ति साम्ना परमवल्गुना।  
@@ -644,6 +746,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 साम्ना प्रीत्या । वल्गुना रम्येण । गीतानि अमन्त्रोपरिगानं साममन्त्रोपरिगानम् ॥२८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+साम्ना परमफल्गुना इत्यत्र परं केवलं अफल्गुना श्रेष्ठेन साम्नैव गाथा गायन्ति, तुम्बुरुः श्रेष्ठो येषां ते ।
 </details>
 </details>
 
@@ -660,6 +767,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Ghritachi and Menaka and Rambha and Purvachitti and Swayamprabha and Urvasi and Misrakesi and Dandagauri and Varuthini and Gopali and Sahajanya and Kumbhayoni and Prajagara and Chitrasena and Chitralekha and Saha and Madhuraswana, these and others by thousands, possessed of eyes like lotus leaves, who were employed in enticing the hearts of persons practising rigid austerities, danced there. And possessing slim waists and fair large hips, they began to perform various evolutions, shaking their deep bosoms, and casting their glances around, and exhibiting other attractive attitude capable of stealing the hearts and resolutions and minds of the spectators."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

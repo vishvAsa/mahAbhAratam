@@ -40,6 +40,11 @@ title = "03 ज्ञेयः स"
 
 5.3 That Karma Yogin, who, being satisfied with the experience of the self implied in Karma Yoga, does not desire anything different therefrom and conseently does not hate anything, and who, because of this, resignedly endures the pairs of opposites - he should be understood as ever given to renunciation, i.e., even devoted to Jnana Yoga. Such a one therefore is freed from bondage because of his being firmly devoted to Karma Yoga which is easy to practise. The independence of Jnana Yoga and Karma Yoga from each other as means for attainment of the self is now declared.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'He is to be known as ever sannyāsi,footnote{This term is applied to an ascetic or one who retires from the world. It means one who surceases from world's activities, as well as Vedic ceremonies.} who neither hates nor craves. He who is above the 'pairs,'footnote{See note 3, p: 42.} Mahā-bāho!footnote{A war-name of Arjuna, lit: the 'strong-armed,'} easily escapes from bondage.'
+</details>
 </details>
 
 </div>
@@ -156,9 +161,27 @@ Liberation. When such a estion arises, this is the answer stated:
 नित्यानित्यवस्तुविवेकादिप्रकर्षेण मुक्तोभवति।
 </details>
 
+
 <details><summary>रामरायः - ३</summary>
 
 ज्ञेय इति। यो दुःखं तद्धेतुं वा न द्वेष्टि, सुखं तद्धेतुं वा न काङ्क्षति, स नित्यसंन्यासीति ज्ञेयः। हे महाबाहो! हि निर्द्वन्द्वः पुरुषः सुखं बन्धात् प्रमुच्यते। नित्यं सदा संन्यासोऽस्यास्तीति नित्यसंन्यासी। प्रसिद्धस्तु न सर्वदा संन्यासी, किन्त्वाश्रमस्वीकारानन्तरमेवेति भावः। एवं कर्मयोगिनो नित्यसंन्यासित्वादेव संन्यासाद् योगो विशिष्यते इत्युक्तम्। एतेन कर्मयोगिनाऽपि संन्यासिनेव रागद्वेषादि- द्वन्द्ववर्जितेन भाव्यमित्युपदेशः सूचितः। किं च सुखमित्यनेन च कर्मयोगस्य संन्यासाद् वैशिष्ट्यं सूचितम्। संन्यासे यमादीनां दुष्करत्वेन तस्य क्लेशावहत्वात्। प्रमुच्यत इति। परम्परयेति शेषः। ज्ञानोत्पत्तिद्वारेति यावत्॥३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He should be known as a perpetual renouncer who neither hates nor desires; for, free from the pairs of opposites, O mighty-armed, he is easily set free from bondage.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ज्ञेय इति । यस्त्वकुशलं कर्म न द्वेष्टि तत्राप्रीतिं न करोति किंतु कुशलमकुशलमपि कर्मैवेति बुद्ध्या करोति । यद्वा न द्वेष्टि द्वेषोऽप्रीतिस्तां यस्मैकस्मैचिदपि प्राणिने न करोति । न काङ्क्षति यत्किंचिदपि कर्मजं फलं न काङ्क्षति । यद्वा प्राप्तस्यानर्थस्य निवृत्तिमप्राप्तस्यार्थस्य प्राप्तिं न काङ्क्षति । निर्द्वन्द्वः द्वन्द्वानि शीतोष्णसुखदुःखालाभालाभादीनि तेभ्यः समबुद्ध्या निर्गतो निर्द्वन्द्वो य एवंलक्षणः स एव नित्यसंन्यासी नित्यं संन्यासोऽस्त्येवेति पण्डितैर्ज्ञेयो ज्ञातव्यः । हि यस्माद्रागादिदोषरहितः परिपक्वचित्तः समबुद्ध्यादिगुणयुक्तस्तस्मादयं गृही कर्मनिष्ठोऽपि सुखं परिग्रहत्यागशीतवाताद्युपद्रवभिक्षाटनादिदुःखराहित्यं यथा तथाऽनायासेन बन्धात्संसारात्प्रमुच्यते । यथोक्तकर्मानुष्ठानेन चित्तशुद्धिं ज्ञानं च प्राप्य कालान्तरे मुक्तो भवति नत्वपक्वचित्तो यतिरपीत्यर्थः । एतेन कर्मोपासनाभ्यां परिपक्वचित्तस्यैव संन्यासाधिकार इति सूचितं भवति ।  
+ननु ‘कर्मणा पितृलोकः’ इति कर्मिणां पितृलोकप्राप्तिः श्रूयते कथं कर्मिणः ‘सुखं बन्धात्प्रमुच्यते’ इति कर्मफलं भवबन्धमोक्षणं शास्त्रविरुद्धमुच्यत इत्याशङ्कायां न । कामिनामेव कर्मफलं पित्रादिलोको नतु निष्कामानामिति विरुद्धफलवादिमतन्यक्कारपूर्वकं संन्यासकर्मयोगयोः फलमेकमेवेति निश्चिय तयोरेकस्याश्रयणेनोभयोर्यत्फलं तदाप्नोतीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ज्ञेय इति । हे महाबाहो ! यः कर्मानुष्ठाने प्रवर्तमानो ऽपि न किंचिद्वस्तुजातं द्वेष्टि न विषयसुखं वा काङ्क्षति । कुत्रापि रागद्वेषाभावात्सो ऽयमीश्वराराधनलक्षणनिष्कामकर्मानुष्ठाता सांख्यनिष्ठाऽऽरोहात्पूर्वमपि नित्यसंन्यासी सर्वदा संन्यासीति ज्ञेयः, विद्वद्भिरिति शेषः । हि यस्मात् निर्गतरागद्वेषादिद्वंद्वतापद्भाग्भवति, तस्मात् सुखमनायासेन सम्यग्ज्ञानद्वारा तूलाविद्याविजृम्भितसंसारबन्धात् प्रमुच्यते मुक्तो भवतीत्यर्थः ।  
+कर्मसंन्यासकर्मयोगयोर्विरुद्धफलकत्वेन समुच्चयानुपपत्त्या भिन्नपुरुषानुष्ठेयत्वात् तुल्यमुक्तिप्रदत्वं कथमिति तत्राह—
 </details>
 </details>
 
@@ -188,6 +211,16 @@ Liberation. When such a estion arises, this is the answer stated:
 **ज्ञेय** इतीति। ज्ञेयः स्मर्तव्य इत्यनेनोक्तमित्यर्थः। योगस्य तु
 निश्श्रेयसकरत्वमुत्तरवाक्य एव सेत्स्यति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He is to be understood to be always a sanyâsin who neither hates nor loves; indeed he who is free from the pairs of opposites, O Mighty-armed, is easily released from bondage.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+द्वेषादिवर्जनमेव संन्यासशब्दार्थो१ न यत्याश्रमोऽत्राभिप्रेत इत्याह-ज्ञेय इति . न च "काम्यानां कर्मणां न्यासं" इत्यनेन विरोधः . तेनापि सहितस्य न्यासत्वात् . न च त्यागस्य पृथग्वचनाद्विरोधः . कुरुपाण्‍डववत्१ न्यासावान्तरभेदत्वात्त्यागस्य .. ३ ..
+</details>
 </details>
 
 </div>
@@ -203,6 +236,30 @@ Liberation. When such a estion arises, this is the answer stated:
 <details><summary>शङ्करनारायणः</summary>
 
 5.3 Jneyah etc. Therefore he alone is all the time man-of-renunciation, by whom both desire and hatred have been renounced from his mind. Because his intellect has come out of the pairs of anger, delusion and others, he is released just easily.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ज्ञेयः स नित्यसंन्यासी यो न द्वेष्टि न काङ्क्षति ।  
+निर्द्वन्द्वो हि महाबाहो सुखं बन्धाद्विमुच्यते ॥ ३ ॥
+
+समुच्चयानुष्ठाता कुर्वन्नपि कर्माणि नित्यं संन्यासी  
+सदात्यक्तकर्मा बोद्धव्यः । कोऽसौ । यो न किञ्चित् द्वेष्टि न किञ्चित्  
+काङ्क्षति । कस्मात् स नित्यसंन्यासीत्याह यस्मात् निर्द्वन्द्वः  
+द्वेषाकाङ्क्षाशब्दप्रतिपादितात् द्वेषरागलक्षणात् द्वन्द्वात्  
+निष्क्रान्तः कर्माण्यपि कुर्वन् सुखम् अक्लेशं बन्धात्  
+संसारलक्षणात् दुर्गात् मुच्यते स्वयमेव मोक्षामाप्नोति । तदिदमत्र  
+तात्पर्यम् - संसारकाराकुहरस्थानां रागद्वेषावेव दुरुच्छेदौ  
+बन्धनपाशौ; तावेव यथोक्तात्मज्ञानासिना येन च्छिनौ, तस्य  
+क्रियमाणान्यपि कर्माणि अकृतकल्पानि, - इत्यसौ नित्यसंन्यासीति उक्तः,  
+यस्तु परिहरन्नपि कर्माणि रागद्वेषौ च्छेत्तुं न प्रभवति, स  
+संन्यस्तकर्मा अपि कर्मदृदेव तत्कृतस्य तत्फलस्य बन्धस्य अविरामात्  
+। यथाच सर्वकर्मणां परित्यागानुपपत्तिः केषांचन वा परित्यागे  
+बन्धकारणभूतरागद्वेषानुपरमस्तथा प्रागेव प्रतिपादितं,  
+प्रतिपादयिष्यते च ॥ ३ ॥  
+इत्थं च समुच्चिते ज्ञानकर्मणी प्राक्  
+सङ्ख्ययोगशब्दाभ्यां ये प्रतिपादिते, त एव  
+संन्यासयोगशब्दाभ्यामुक्ते । ततः किं ते संशयकारणमित्याह -
 </details>
 </details>
 
@@ -284,6 +341,16 @@ he is easily set free from bondage.
 who; न not; द्वेष्टि hates; न not; काङ्क्षति desires; निर्द्वन्द्वः one free from the pairs of opposites; हि verily; महाबाहो O mightyarmed;
 सुखम् easily; बन्धात् from bondage; प्रमुच्यते is set free.Commentary A man does not become a Sannyasi by merely giving up actions because of laziness or ignorance or some family arrel or calamity or unemployment.
 A true Sannyasi is not a hypocritical coward.The Karma Yogi who neither hates pain and the objects which give him pain; nor desires pleasure and the objects that give him pleasure; who has neither attachment nor aversion to any senseobject and who has risen above the pairs of heat and cold; joy and sorrow; success and failure; victory and defeat; gain and loss; praise and censure; honour and dishonour; should be known as a perpetual Sannyasi though he is ever engaged in action.One need not have taken Sannyasa formally but if he has the above mental attitutde; he is a perpetual Sannyasi. Mere ochrecoloured robe cannot make one a Sannyasi. What is wanted is a pure heart with true renunciation of egoism and desires. Physical renunciation of objects is no renunciation at all. (Cf.VI.1)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who neither dislikes nor desires should be known as a perpetual renouncer of action; for, O mighty-armed one, one who is free from the dual throng is easily freed from bondage.
+</details>
+
+<details><summary>Telang</summary>
+
+He should be understood to be always an ascetic, who has no aversion and no desire. For, O you of mighty arms! he who is free from the pairs of opposites is easily released from (all) bonds.
 </details>
 </details>
 

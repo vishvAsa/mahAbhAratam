@@ -40,6 +40,11 @@ title = "04 निश्चयं श्रृणु"
 
 18.4 Regarding contradictory versions on Tyaga among disputants, listen from Me My decision. Tyaga has been described by Me in respect of actions prescribed by the scriptures from three points of view: (1) as referring to fruits, (2) as referring to acts themselves and, (3) as referring to agency. It is contained in the statement, 'Surrendering all your actions to Me with a mind focussed on the self,' and 'Free from desire and selfishness and cured of fever - fight' (3.30). The renunciation of fruits consists in the following manner. 'Heaven and such other results arising from acts do not belong to Me.' Renunciation of acts is complete abandonment of the sense of possession in regard to one's acts. This sense of possession is of the following nature: 'Those acts are mine on account of their being the means for fruits which are to be mine.' Renunciation referring to agency is the renunciation of agency of oneself by ascribing the agency to the Lord of all.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Hear from Me, O Bharata-Best! the truth about this Tyāga. Verily Tyāga, O Tiger of men! is distinguished as threefold.’
+</details>
 </details>
 
 </div>
@@ -162,6 +167,7 @@ reply the Lord says:
 योग्यतातिशयसूचनायोक्तः।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 निश्चयमिति। यदि केचिदज्ञानां कर्मत्याग उचित इति ब्रुवन्ति, परे फलत्याग उचित इति, तर्हि तत्र कः पक्षस्तवेश्वरस्याभि- मत इत्यत आह—निश्चयमिति। एतेष्विति। उक्तानुक्तसर्वविकल्पापेक्षया बहुत्वम्। किमज्ञानां नित्यकर्मत्यागः श्रेयान्? उत नैमित्तिक- त्यागः? यद्वा काम्यत्यागः? आहोस्वित् सर्वकर्मत्यागः? यद्वा सर्वकर्मफलत्यागः? इत्यादयो विकल्पा ऊह्याः। सर्वेऽप्यमी विकल्पा दर्शितकर्मत्यागफलत्यागरूपविकल्पद्वय एवान्तर्भवन्तीति बोध्यम्। यद्वा तत्रेति त्यागविशेषणम्`—`तस्मिन् त्याग इति। त्यागशब्दस्य च त्यागसंन्यासविकल्पोऽर्थः, तस्यैव प्रकृतत्वात्। परित्यागमात्रांशसाम्यादुभयोरपि त्यागशब्देन निर्देशः। तत्रशब्दार्थमाह—यथा- दर्शित इति। पूर्वश्लोकेनोक्त इत्यर्थः। विकल्पेन कर्मविषयः फलविषयश्च यस्त्यागः पूर्वश्लोकेन दर्शितस्तस्मिंस्त्यागे विषय इति यावत्। हि यस्मात् त्यागस्त्रिविधः सम्प्रकीर्तितः, तस्मात् तत्र त्यागे निश्चयं मे मम वाक् याच्छृणु जानीहि। तामसादिप्रकारैरिति। वक्ष्यमाण- तामसराजससात्त्विकप्रकारैरित्यर्थः। परित्यागमात्रार्थकस्त्यागस्त्रिविधः तामसो राजसः सात्त्विकश्चेत्यर्थः। तिस्रो विधाः प्रकारा यस्य स त्रिविधः। क्व प्रकीर्तितः? अत आह—शास्त्रेष्विति। यस्मादयमर्थो दुर्विज्ञानस्तस्मादत्र तत्त्वं नान्यो मत्तो वक्तुं समर्थ इत्यन्वयः। त्यागसंन्यासशब्दवाच्योऽर्थ इति। परित्यागरूप इत्यर्थः। नेति। परमार्थदर्शिनः कर्मसंन्यास एव मुख्येऽधिकारान्न तस्य तामसादिभेदभिन्नत्रिविधत्यागविषयत्वमिति भावः। अत्रेति। अज्ञकर्मिविषयत्याग इत्यर्थः। तत्त्वं याथार्थ्यम्। अन्य इति। मत्तः सर्वेश्वरादपर इत्यर्थः। न समर्थ इति। असर्वज्ञत्वादिति भावः। तस्मादिति। ममैव त्यागतत्त्वकथनसमर्थत्वादित्यर्थः। परमार्थशास्त्रं मोक्षशास्त्रं, तदर्थस्त्यागसंन्यासादिः, तद्विषयं तद्गोचरम् , ऐश्वरमीश्वरस्य ममेदमैश्वरं मदीयं निश्चयं मत्त एव सकाशाच्छृणु। निश्चय- शब्दार्थमाह—अध्यवसायमिति। 
@@ -183,6 +189,17 @@ reply the Lord says:
 [^३_८५२]: ‘आरोपयितव्यम्’ इति पठितुं युक्तम्। भाष्यार्कप्रकाशः तमेव भगवतो निश्चयं विशेषतो निर्धारयितुं प्रश्नपूर्वकमनन्तरश्लोकप्रवृत्तिं दर्शयति—कः पुनरिति। यज्ञादीनां कर्तव्यत्वे कः पुनरसौ निश्चयः इत्याह— यज्ञेति। यज्ञो दानं तप इत्येतत् त्रिविधं कर्म न त्याज्यं न त्यक्तव्यम् , कार्यं यज्ञदानतपःकर्म न त्याज्यं कार्यमेव तत्। 
 
 [[८५२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Learn from Me the truth about this abandonment, O best of the Bharatas; abandonment, verily, O best of men, has been declared to be of three kinds.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+निश्चयमिति । हे भरतसत्तम ! तत्र विप्रतिपन्ने त्यागे त्यागसंन्यासविकल्पे मे मम निश्चयं शृणु । हे पुरुषव्याघ्र ! त्यागसंन्यासयोरैक्यद्योतको हिशब्दः । सो ऽयं त्यागः तामसादिभेदेन त्रिविधः शास्त्रेषु सम्यक्प्रकीर्तितः । यतः संन्यासत्यागाधिकारिणो ऽविद्वांसः न परमार्थतत्त्वज्ञाः सांख्याः संन्यासिनः, अतो ऽयमर्थो दुर्विज्ञेयः । यस्मान्न तत्तत्त्वमन्यो वक्तुं पारयति तस्मादैश्वरं मतमवधारयेति भावः ।  
+कः पुनरसौ त्वदीयो निश्चय इत्यपेक्षायामाह—यज्ञेति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -220,6 +237,11 @@ reply the Lord says:
 यज्ञादिकर्तव्यतासम्पादनेनेदमपि परास्तम्। यत्केनचिदुक्तम्
 --,अज्ञान्कर्मण्यधिकारिणोऽधिकृत्य एतत्प्रकरणं प्रवृत्तं; न
 परमहंसपरिव्राजकानिति।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The conclusion, listen from Me, as to that Tyàga, O Best of the Bharatas, indeed the Tyàga, O Tiger among men, is declared to be threefold.
 </details>
 </details>
 
@@ -322,6 +344,16 @@ has been declared to be of three kinds.
 18.4 निश्चयम् conclusion or the final truth; श्रृणु hear; मे My; तत्र
 there; त्यागे about abandonment; भरतसत्तम O best of the Bharatas; त्यागः
 abandonment; हि verily; पुरुषव्याघ्र O best of men; त्रिविधः of three kinds; संप्रकीर्तितः has been declared (to be).Commentary Now the Lord gives His own decisive opinion. It is declared in the scriptures that renunciation is of three kinds; viz.; Sattvic; Rajasic and Tamasic. The Lord alone can teach the truth about the subject. Whoever wants to be liberated from the miseries of this world must understand the real nature of renunciation.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Hear from Me the final truth about this relinquishment, O best of the Bharatas; for relinquishment is truly declared to be of three kinds, O best of men.
+</details>
+
+<details><summary>Telang</summary>
+
+As to that abandonment, O best of the descendants of Bharata! listen to my decision; for abandonment, O bravest of men! is described (to be) threefold.
 </details>
 </details>
 

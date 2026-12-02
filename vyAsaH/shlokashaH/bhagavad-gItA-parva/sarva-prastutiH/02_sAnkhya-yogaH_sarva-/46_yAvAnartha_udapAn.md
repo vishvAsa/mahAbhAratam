@@ -49,6 +49,11 @@ title = "46 यावानर्थ उदपाने"
 
 2.46 Whatever use, a thirsty person has for a reservoir, which is flooded with water on all sides and which has been constructed for all kinds of purposes like irrigation, only to that extent of it, i.e., enough to drink will be of use to the thirsty person and not all the water. Likewise, whatever in all the Vedas from the means for release to a knowing Brahmana, i.e., one who is established in the study of the Vedas and who aspires for release only to that extent is it to be accepted by him and not anything else. Sri Krsna now says that this much alone is to be accepted by an aspirant, established in Sattva:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+As, from a reservoir overflowing with water, a little only (of water) is one's requirement, so much only (is the requirement) of the wise Brāhmaṇafootnote{See Commentary for an explanation of this term, and note 1, p. 69 post.} from out of the numerous Vedas.
+</details>
 </details>
 
 </div>
@@ -224,9 +229,12 @@ by one who is fit for rites and duties.
 दार्ष्टान्तिके द्रष्टव्यः।
 </details>
 
+
 <details><summary>रामरायः - ४६</summary>
 
 ‘यावान्’ इति श्लोकमवतारयति— सर्वेष्विति। फलाभावाद् योगमार्गो व्यर्थ इति प्रष्टुराशयः। आक्षेपसमाधानं प्रतिजानीते— उच्यते तदिति। तच्छब्दस्य योगानुष्ठानस्य फलमित्यर्थः। [^१_१०९]किमर्थमिति फलस्यैवाक्षिप्तत्वादिति भावः। श्रोतुः सावधानत्वापादनायाह — शृण्विति। वाक् यार्थः कर्म। यावानिति। यावत्तावदर्थशब्दानामावृत्तिः। ‘उदपाने यावानर्थः, सर्वतःसम्प्लुतोदके तावानर्थः, सर्वेषु वेदेषु यावानर्थः, विजानतो ब्राह्मणस्य तावानर्थः’ इत्यन्वयः। 
+
+
 
 [^१_१०९]: किमर्थम् = कस्मै फलायेत्यर्थः। 
 
@@ -288,6 +296,23 @@ by one who is fit for rites and duties.
 
 [[११३]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+What utility there is in a reservoir (as compared) with an all-spreading flood of water, the same (utility) there is in all Vedas for an enlightened Brâhmaṇa.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यावानिति । उदमुदकं पिबन्त्यस्मिन्नित्युदपानं जलाशयः । जातावेकवचनम् । तस्मिन्नुदपाने भूमौ सर्वत्र विद्यमानवापीकूपतटाकपुष्करिणीनदनद्यादौ पुण्यतीर्थे स्नानदानार्चनादिक्रियया साध्यमानोऽर्थः पुण्यलक्षणो यावान् यावत्परिमाणकः सिध्यति । सर्वतःसंप्लुतोदके सर्वत्र संप्लुतं परिपूर्णमुदकं यस्य स सर्वतःसंप्लुतोदकः समुद्रस्तस्मिन्नेव स्नानदानार्चनादिक्रियया लभ्यमानः पुण्यरूपोऽर्थस्तावन्नेव । गङ्गादिपुण्यतीर्थेषु तत्र तत्र पृथक्पृथक् क्रियमाणस्नानदानादिक्रियालभ्यमानपुण्यविशेषैः समानपरिमाण एव सिध्यति न ततो न्यूनायते । शते पञ्चाशन्त्यायेन परिच्छिन्नजलानां गङ्गादीनां समुद्रेऽन्तर्भावात् । एवमेव सर्वेषु वेदेषु ऋगादिषु प्रसिद्धैः कर्मभिर्यागयज्ञदानाध्ययनव्रततपोयोगादिभिरन्यैश्च पुण्यविशेषैः संपाद्यमानः श्रुत्युक्त आनन्दः सार्वभौमादिब्रह्मान्तः पुनः पुनः शतगुणितो यावान् भवति तावानानन्दो विजानतः सर्वमिदमहं च ब्रह्मैवेति जगत्सर्वं स्वं च सच्चिदानन्दं ब्रह्मैव पश्यतो ब्राह्मणस्य ब्रह्मविद्वत्तेर्ब्रह्मानुभूत्या सिध्यति । ततो ब्रह्मविन्नित्यानन्द एव भवति । ऽस मोदते मोदनीयं हि लब्ध्वाऽ इति श्रुतेः । यद्वा उदपाने भूमौ सर्वत्र विद्यमानवापीकूपतटाकनदनद्यादौ जलप्रदेशे विद्यमानो जलरूपोऽर्थो यावान् तिष्ठति तावान् स जलरूपोऽर्थः सर्वतःसंप्लुतोदके समुद्रे एककोणस्थितजलस्यांशांशो भवति यथा । तथा वेदेषु शब्दादिविषयजातं विदन्ति जानन्तीति वेदाः । विदधातोः कर्तर्र्यच् । ब्रह्मादिपिपीलिकान्ताः सर्वे प्राणिनस्तेषु वेदेषु सर्वेषु प्राणिषु पुण्यकर्मपरिपाकवशादिष्टार्थसान्निध्ये प्रतीयमान आनन्दरूपोऽर्थः यावान् तावान् आनन्दरूपोऽर्थः सर्वतःसंप्लुतोदकस्थानीये ब्रह्मणि स्थितानन्दस्य लेशांशोभवति । ऽएतस्यैवानन्दस्यान्यानि भूतानि मात्रामुपजीवन्तिऽ इति श्रुतेः । एवं स्वप्रतिबिम्बलेशांशमात्रेण ब्रह्मादिपिपीलिकान्तप्राणिजातस्य तत्तत्पुण्यविशेषतारतम्येन सुखतारतम्यप्रदं सर्वतःसंप्लुतोदकस्थानीयमद्वितीयं सत्यज्ञानानन्दघनं परं ब्रह्म विजानतः एतदेवाह्ममिति स्वस्वरूपत्वेन साक्षात्कृतवतो ब्राह्मणस्य ब्रह्मविदोऽखण्डाकारवृत्त्या सर्वदाऽनुभूयमानोऽनन्तो बिम्बानन्द एवंलक्षण एतावानिति वक्तुं न केनापि शक्यत इत्यर्थः ।  
+यद्यप्येवंलक्षणसंपन्नस्यैव ब्रह्मवित्तमस्य सर्वकर्मसंन्यासेऽधिकारस्तथापि शोकमोहाविष्टत्वादिविचार्यतां नैतल्लक्षणं त्वयि दृश्यते । ततस्तव कर्मण्येवाधिकारो नतु ज्ञाने नापि च संन्यासे इति वदन् शतधा कृतश्रवणानामप्यनुदितात्मज्ञानानां मुमुक्षूणां स्वधर्मानुष्ठानमवश्यं कर्तव्यं न क्वचिदपि त्यक्तव्यमिति निष्कर्षमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यावानिति । उदकं पीयते ऽस्मिन्निति उदपानं वापीकूप्रादि ; तस्मिन्नुदपाने स्वल्पोदके । एकत्र स्नानपानादेरसंभवात्तत्र तत्र परिश्रमणेनैकत्र स्नानमेकत्र पानमन्यत्रान्यदिति विभागशो यावान् स्नानपानादिरूपो ऽर्थः प्रयोजनं भवति ; तावान् सर्वो ऽप्यर्थः स्नानपानादिरेकत्र शुद्धोदसमुद्रे यथा ऽन्तर्भवति, परिच्छिन्नोदकानामपरिच्छिन्नोदकान्तर्भावात् ; तथा सर्वेषु वेदेषु वेदोक्तकर्मसु यावान्स्वर्गपशुपुत्रसंबन्धप्रयुक्तः सुखविशेषो भवति, तावान्ब्रह्मात्मकत्वेन विजानतो ब्राह्मणस्य सर्वकर्मसंन्यासलक्षणब्रह्मनिष्ठामारूढस्य सुखे ऽन्तर्भवति । परिच्छिन्नानन्दानामपरिच्छिन्नानन्दान्तर्भूतत्वात् ऽसर्वं तदभिसमेति यत्किंचित् प्रजाः साधु कुर्वन्ति१ऽ, ऽएतस्यैवानन्दस्यान्यानि भूतानि मात्रामुपजीवन्ति२ऽ, ऽसर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यतेऽ इत्यादिश्रुतिस्मृतिभ्यः ईश्वराराधनलक्षणनिष्कामकर्मणामपरिच्छिन्नानन्दप्राप्तावुपायत्वात्प्रत्यगभिन्नब्रह्मनिष्ठायाः प्राक्कर्मण्यधिकृतेन पुरुषेण तन्निष्ठाऽऽरोहाय कूपतटाकादिस्थानीयमपि कर्म कर्तव्यत्वप्रमाणात् नाकिंचित्करमिति भावः ।  
+चित्तशुद्धिद्वारा ज्ञानसाधनं कर्म विना तदुपैयभूतप्रत्यगभिन्नब्रह्मज्ञानमेवोपदेष्टव्यम्, तस्मै मदीयं मनः स्पृहयतीति तत्राह—
+</details>
 </details>
 
 </div>
@@ -330,6 +355,13 @@ by one who is fit for rites and duties.
 चाल्पास्थिरकर्मनिन्दया महानन्तफलज्ञानसाधने योगे प्रेरणं युक्तमेवेति
 भावः। अपव्याख्यानं तूक्तवक्ष्यमाणन्यायनिरस्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+What purpose is realised in a wide expanse of water on all sides, that purpose (to that extent) is (realised) in a well ; (in the same manner), what purpose is realised through all the Vedas, that purpose to that extent is realised by the learned man who sees Brahman.
+
+What purpose has to be realised in the most exalted Lord of Lords who actuates everything and who stands on the overwhelming expanse of waters, that purpose is realised by the votary of Brahman that has a clear insight into all the Vedas.
+</details>
 </details>
 
 </div>
@@ -345,6 +377,32 @@ by one who is fit for rites and duties.
 <details><summary>शङ्करनारायणः</summary>
 
 2.46 Yavan etc. He, according to whom the importance lies in his own duty alone or in the knowledge - for him the purpose is served even from a limited portion of the Vedic teaching Therefore-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. ४४) कुले वेदशास्त्रे सर्वमनुष्ठेयतया अवगन्तव्यम्, किंतु यावता  
+परमार्थबोधलक्षणस्वाभिप्रेतार्थक्रियासिद्धिर्भवति, तावदेव  
+ततः प्रतिपत्तव्यमुपादेयतया बुधेनेत्याह
+
+यावानर्थ उदपाने सर्वतः संप्लुतोदके ।  
+तावान्सर्वेषु वेदेषु ब्राह्मणस्य विजानतः ॥ ४७ ॥
+
+सर्वतः सर्वासु दिक्षु संप्लुतोदके समृद्धसलिले उदपाने  
+ह्रदप्रस्रवणादावर्थिनो यावानर्थः यावन्मात्रमेकदेशात्  
+तृष्णाप्रशमनाद्यर्थक्रियासमर्थसलिललवोपयोगमात्रं  
+प्रयोजनं, तावान् एव विजानतो विज्ञानवतो ब्राह्मणस्य ब्रह्मवेदिनः  
+सर्वेषु निखिलेषु सरहस्येषु वेदेषु अर्थः प्रयोजनम् । यावता  
+शास्त्रैकदेशेन परमार्थोपलब्धिलक्षणार्थक्रियानिर्वृत्तिर्भवति,  
+तावदेव तेन ततो विधिसहस्रसंकुलादपि उपादातव्यम् । किमुक्तं  
+भवति । यथा तृषितेन अर्थिना सुसंपूर्णात् समुद्रकल्पादपि  
+जलाशयात् स्वार्थक्रियासंपत्तिमात्रक्षममुदकं स्तोकं  
+समुपादीयते, न सर्वो जलाशयः । एवं  
+ज्ञानक्रियाविषयविविधार्थसार्थसंपूर्णादपि वेदशास्त्रात्  
+तत्त्वजिज्ञासुना तदवगममात्रोपयोगी एव अर्थः उपादातव्यः, नतु  
+सर्वमेव वेदशास्त्रमिति ॥ ४७ ॥  
+अथ विजानता सर्वशास्त्रेभ्यो यदुपादेयं, तदर्जुनं पुरस्कृत्य  
+उपदेष्टुमाह
 </details>
 </details>
 
@@ -427,6 +485,16 @@ by one who is fit for rites and duties.
 
 2.46 यावान् as much; अर्थः use; उदपाने in a reservoir; सर्वतः
 everywhere; संप्लुतोदके being flooded; तावान्,so much (use); सर्वेषु in all; वेदेषु in the Vedas; ब्राह्मणस्य of the Brahmana; विजानतः of the knowing.Commentary Only for a sage who has realised the Self; the Vedas are of no use; because he is in possession of the infinite knowledge of the Self. This does not; however; mean that the Vedas are useless. They are useful for the neophytes or the aspirants who have just started on the spiritual path.All the transient pleasures derivable from the proper performance of all actions enjoined in the Vedas are comprehended in the infinite bliss of Selfknowledge.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All the purpose that small reservoirs serve, is served by a vast lake entirely filled with water. Similarly the purpose that all the Vedas serve is attained by a man of realization.
+</details>
+
+<details><summary>Telang</summary>
+
+To the instructed Brâhmana, there is in all the Vedas as much utility as in a reservoir of water into which waters flow from all sides.
 </details>
 </details>
 

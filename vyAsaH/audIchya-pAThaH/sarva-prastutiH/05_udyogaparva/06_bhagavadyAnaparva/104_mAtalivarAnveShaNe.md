@@ -28,6 +28,11 @@ title_full = "104 नारदजीका नागराज आर्यकक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada then said, 'This one is the charioteer of the name of Matali.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातलेर्वचनं श्रुत्वा नारदो मुनिसत्तमः।
@@ -57,6 +62,11 @@ _कण्व मुनि कहते हैं—_ कुरुनन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is besides a dear friend of Sakra. Pure in conduct, he hath an excellent disposition and possesses numerous virtues. Endued with strength of mind, he hath great energy and great might. He is the friend, counsellor, and charioteer of Sakra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतोऽयं मातलिर्नाम शक्रस्य दयितः सुहृत्।  
@@ -82,6 +92,11 @@ _नारदजी बोले—_ नागराज! ये इन्द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It has been seen in every battle that small is the difference that exists between him and Vasava as regards prowess and strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रस्यायं सखा चैव मन्त्री सारथिरेव च।  
@@ -101,6 +116,11 @@ _नारदजी बोले—_ नागराज! ये इन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In all the battles between the gods and Asuras, it is this Matali that driveth, by his mind alone, that ever-victorious and best of cars belonging to Indra, which is drawn by thousand steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +142,11 @@ _नारदजी बोले—_ नागराज! ये इन्द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vanquished by his management of the steeds, the enemies of the gods are subjugated by Vasava by the use of his hands. Defeated before-hand by Matali, the Asuras are subsequently slain by Indra. Matali hath an excellent daughter, who in beauty is unrivalled in the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन विजितानश्वैर्दोर्भ्यां जयति वासवः।  
@@ -141,6 +166,11 @@ _नारदजी बोले—_ नागराज! ये इन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Truthful and possessed of every accomplishment, she is known by the name of Gunakesi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +192,11 @@ _नारदजी बोले—_ नागराज! ये इन्द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He was searching the three worlds for an eligible bridegroom. O thou that art possessed of the splendour of a celestial, thy grandson, Sumukha, hath become acceptable to him as a husband for his daughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यास्य यत्नाच्चरतस्त्रैलोक्यममरद्युते ।  
@@ -181,6 +216,11 @@ _नारदजी बोले—_ नागराज! ये इन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If O best of serpents, his proposal be acceptable to thee, quickly make up thy mind, O Aryaka, to take his daughter in gift for thy grandson.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +242,11 @@ _नारदजी बोले—_ नागराज! ये इन्द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As Lakshmi in Vishnu's house, or Swaha in that of Agni so let the slender-waisted Gunakesi be a wife in thy race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा विष्णुकुले लक्ष्मीर्यथा स्वाहा विभावसोः।  
@@ -221,6 +266,11 @@ _नारदजी बोले—_ नागराज! ये इन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let Gunakesi, therefore be accepted by thee for thy grandson, like Sachi for Vasava who deserveth her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +292,11 @@ _नारदजी बोले—_ नागराज! ये इन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Although this youth hath lost his father, yet we choose him for his virtues, and for the respectability of Airavata and thy own.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +324,11 @@ _नारदजी बोले—_ नागराज! ये इन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, it is in consequence of Sumukha's merits, his disposition, purity, self-restraint and other qualifications that Matali hath become himself desirous of giving away his daughter unto him. It behoveth thee, therefore, to honour Matali.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +359,11 @@ _नारदजी बोले—_ नागराज! ये इन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Kanwa continued, 'Thus addressed by Narada, Aryaka beholding his grandson elected as a bridegroom and remembering the death of his son was filled with delight and sorrow at the same time. And he then addressed Narada and said, 'How, O celestial Rishi, can I desire Gunakesi for a daughter-in-law'!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +415,11 @@ _आर्यक पुनः बोले—_ ‘देवर्षे! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It cannot be, O great Rishi, that thy words are not highly honoured by me, for who is there that would not desire an alliance with the friend of Indra? I hesitate, however, O great Muni, in consequence of the instability of the very cause that would not make that alliance lasting.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे नैतद् बहुमतं महर्षे वचनं तव।  
@@ -382,6 +452,11 @@ _आर्यक पुनः बोले—_ ‘देवर्षे! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of great effulgence, the author of this youth, viz., my son, hath been devoured by Garuda. We are afflicted with sorrow on that account.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारणस्य तु दौर्बल्याच्चिन्तयामि महामुने।  
@@ -412,6 +487,11 @@ _आर्यक पुनः बोले—_ ‘देवर्षे! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But worse still, O lord, Vinata's son, at the time of leaving these regions, said, 'After a month I will devour this Sumukha also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातलिस्त्वब्रवीदेनं बुद्धिरत्र कृता मया।  
@@ -432,6 +512,11 @@ _कण्व मुनि कहते हैं—_ राजन्! तब �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surely, it will happen as he hath said, for we know with whom we have to deal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽयं मया च सहितो नारदेन च पन्नगः।  
@@ -451,6 +536,11 @@ _कण्व मुनि कहते हैं—_ राजन्! तब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At these words, therefore, of Suparna we have become cheerless!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +602,11 @@ _कण्व मुनि कहते हैं—_ राजन्! तब �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Kanwa continued, 'Matali then said unto Aryaka, 'I have formed a plan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संगत्या तत्र भगवान् विष्णुरासीच्चतुर्भुजः।  
@@ -537,6 +632,11 @@ _कण्व मुनि कहते हैं—_ राजन्! तब �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This thy grandson is elected by me as my son-in-law.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुरंदरं विष्णुरुवाच भुवनेश्वरम्।  
@@ -557,6 +657,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let this Naga then, proceeding with me and Narada, come to the Lord of heaven the chief of the celestials, O best of Nagas. I shall then endeavour to place obstacles in the way of Suparna, and as a last resource, we will ascertain the period of life that hath been vouchsafed to Sumukha. Blessed be thou, O Naga, let Sumukha, therefore, come with me to the presence of the Lord of the celestials.' Saying this, they took Sumukha with them, and all the four, endued with great splendour, coming to heaven beheld Sakra the chief of the gods seated in all his glory. And it so happened that the illustrious Vishnu of four arms was also present there. Narada then represented the whole story about Matali and his choice.'
+
+"Kanwa continued, 'Hearing all that Narada said, Vishnu directed Purandara, the Lord of the universe, saying, 'Let Amrita be given to this youth, and let him be made immortal like gods themselves. Let Matali, and Narada, and Sumukha, O Vasava, all attain their cherished wish through thy grace.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातलिर्नारदश्चैव सुमुखश्चैव वासव ।  
@@ -576,6 +683,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Purandara, however, reflecting on the prowess of Vinata's son, said unto Vishnu, 'Let Amrita be given unto him by thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +714,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, Vishnu said, 'Thou art the Lord of all mobile and immobile creatures. Who is there, O lord, that would refuse a gift that may be made by thee'?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईशस्त्वं सर्वलोकानां चराणामचराश्च ये।  
@@ -621,6 +738,11 @@ _भगवान् विष्णु बोले—_ प्रभो! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At these words Sakra gave unto that Naga length of days. The slayer of Vala and Vritra did not make him a drinker of Amrita.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -642,6 +764,11 @@ _भगवान् विष्णु बोले—_ प्रभो! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sumukha, having obtained that boon, became Sumukha (in reality) for his face was suffused with marks of joy. And having married Matali's daughter, he cheerfully returned home.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्ध्वा वरं तु सुमुखः सुमुखः सम्बभूव ह।  
@@ -661,6 +788,13 @@ _भगवान् विष्णु बोले—_ प्रभो! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Narada and Aryaka also filled with delight at the success of their object, went away, after having worshipped the glorious chief of the celestials.'" [^g5_5_104_4_n1]
+
+[^g5_5_104_4_n1]: Literally, one that hath a beautiful or excellent face.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

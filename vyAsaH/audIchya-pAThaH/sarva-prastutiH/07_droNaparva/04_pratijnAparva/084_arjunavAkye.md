@@ -29,6 +29,11 @@ title_full = "084 युधिष्ठिरका अर्जुनको आ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'While Yudhishthira, Vasudeva, and others were thus conversing, Dhananjaya came there, desirous of beholding that foremost one of Bharata's race, viz., the king, as also his friends and well-wishers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु वदतां तेषां प्रादुरासीद् धनंजयः।  
@@ -61,6 +66,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After he had entered that auspicious chamber and having saluted him duly, had taken its stand before the king, that bull among the Pandavas, (viz., king Yudhishthira), rising up from his seat, embraced Arjuna with great affection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं निविष्टं शुभां कक्ष्यामभिवन्द्याग्रतः स्थितम्।  
@@ -80,6 +90,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Smelling his head and embracing him with his arms, the king blessed him heartily.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +116,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And addressing him smilingly, he said, 'It is evident, O Arjuna, that complete victory certainly awaits thee in battle, judging from thy countenance (bright and cheerful as it is), and by the fact that Janardana is well-pleased with thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यक्तमर्जुन संग्रामे ध्रुवस्ते विजयो महान्।  
@@ -121,6 +141,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Jishnu related unto him that highly wonderful incident, saying, 'Blessed be thou, O monarch, I have, through Kesava's grace, beheld something exceedingly wonderful.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीत् ततो जिष्णुर्महदाश्चर्यमुत्तमम् ।  
@@ -140,6 +165,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Dhananjaya related everything he had seen, about his meeting with the Three-eyed god, for assuring his friends. Then all the hearers, filled with wonder, bent their heads to the ground. And bowing unto the god having the bull for his mark, they said, 'Excellent, Excellent!' Then all the friends and well-wishers (of the Pandavas), commanded by the son of Dharma, quickly and carefully proceeded to battle, their hearts filled with rage (against the foe).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +231,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saluting the king, Yuyudhana and Kesava and Arjuna, cheerfully set out from Yudhishthira's abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्य तु राजानं युयुधानाच्युतार्जुनाः।  
@@ -220,6 +255,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those two invincible warriors, those two heroes, viz., Yuyudhana, and Janardana, together proceeded on the same car to Arjuna's pavilion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +287,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arrived there, Hrishikesa, like a charioteer (by profession), began to equip that car bearing the mark of the prince of apes and belonging to that foremost of car-warriors (viz., Arjuna).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गत्वा हृषीकेशः कल्पयामास सूतवत्।  
@@ -266,6 +311,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that foremost of cars, of the effulgence of heated gold, and of rattle resembling the deep roar of the clouds, equipped (by Krishna), shone brightly like the morning sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +342,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that tiger among men, (viz., Vasudeva), clad in mail informed Partha, who had finished his morning prayers, of the fact that 'his car had been properly equipped.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुरुषशार्दूलः सज्जं सज्जपुरःसरः।  
@@ -311,6 +366,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that foremost of men in this world, viz., the diadem-decked (Arjuna), clad in golden armour, with his bow and arrows in hand, circumambulated that car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +412,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And adored and blessed with benedictions about victory by Brahmanas, old in ascetic penances and knowledge and years, ever engaged in the performance of religious rites and sacrifices, and having their passions under control, Arjuna then ascended that great car, that excellent vehicle, which had previously been sanctified with mantras capable of giving victory in battle, like Surya of blazing rays ascending the eastern mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जैत्रैः सांग्रामिकैर्मन्त्रैः पूर्वमेव रथोत्तमम्।  
@@ -371,6 +436,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that foremost of car-warriors decked with gold, in consequence or those golden ornaments of his, on his car like Surya of blazing splendour on the breast of Meru.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +467,13 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After Partha, Yuyudhana.
+
+and Janardana mounted on that car, like the twin Aswins riding the same car with Indra while coming to the sacrifice of Saryati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वारुरुहतुः पार्थं युयुधानजनार्दनौ ।  
@@ -416,6 +493,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Govinda, that foremost of charioteers, took the reins (of the steeds), like Matali taking the reins of Indra's steeds, while the latter went to battle for slaying Vritra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +545,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Mounted on that best of cars with those two friends, that slayer of large bodies of foes, viz., Partha, proceeded for achieving the slaughter of the ruler of the Sindhus, like Soma rising (in the firmament) with Budha and Sukra, for destroying the gloom of night, or like Indra proceeding with Varuna and Surya to the great battle (with the Asuras) occasioned by the abduction of Taraka (the wife of Vrihaspati).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्धवस्य वधं प्रेप्सुः प्रयातः शत्रुपूगहा।  
@@ -482,6 +569,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The bards and musicians gratified the heroic Arjuna, as he proceeded, with the sound of musical instruments and auspicious hymns of good omen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +600,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the voices of the panegyrists and the bards uttering benedictions of victory and wishing good day, mingling with the sounds of musical instruments, became gratifying to those heroes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +636,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And an auspicious breeze, fraught with fragrance, blew from behind Partha, gladdening him and sucking up the energies of his foes. And at that hour, O king, many auspicious omens of various kinds appeared to view, indicating victory to the Pandavas and defeat to thy warriors, O sire!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +697,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding those indications of victory, Arjuna, addressing the great bowman Yuyudhana on his right, said these words: O Yuyudhana!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वार्जुनो निमित्तानि विजयाय प्रदक्षिणम्।  
@@ -620,6 +727,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+in today's battle my victory seems to be certain, since O bull of Sini's race, all these (auspicious) omens are seen. I shall, therefore, go thither where the ruler of the Sindhus waiteth for (the display of) my energy and in expectation of repairing to the regions of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युयुधानाद्य युद्धे मे दृश्यते विजयो ध्रुवः।  
@@ -639,6 +751,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, as the slaughter of the ruler of the Sindhus is one of my most imperative duties, even so is the protection of king Yudhishthira the just another of my most imperative obligations.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -680,6 +797,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, be thou today the king's protector. Thou wilt protect him even as I myself protect him. I do not behold the person in the world who would be able to vanquish thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वमद्य महाबाहो राजानं परिपालय।  
@@ -699,6 +821,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art, in battle, equal to Vasudeva himself. The chief of the celestials himself is unable to vanquish thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -720,6 +847,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Reposing this burden on thee, or on that mighty car-warrior Pradyumna, I can, O bull among men, without anxiety slay the ruler of the Sindhus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयि चाहं पराश्वस्तः प्रद्युम्ने वा महारथे।  
@@ -739,6 +871,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of the Satwata race, no anxiety need be entertained on my account. With thy whole heart must thou protect the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -765,6 +902,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There where the mighty-armed Vasudeva stayeth, and where I myself stay, without doubt, the slightest danger to him or me can never befall.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि यत्र महाबाहुर्वासुदेवो व्यवस्थितः।  
@@ -784,6 +926,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Partha, Satyaki, that slayer of hostile heroes, replied saying, 'So be it.' And then the latter proceeded to the spot where king Yudhishthira was.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -43,6 +43,11 @@ title = "25 ध्यानेनात्मनि पश्यन्ति"
 with mind rendered fit for Yoga, by Sankhya Yoga, namely, Jnana Yoga,
 (3) Still others, (a) unalified to practise Jnana Yoga, and (b alified but preferring an easier method, and (c) also distinguished persons like Janaka - all these perceive the self after being alified for Yoga by Karma Yoga which contains within itself knowledge (Jnana).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But others who, knowing not thus, (merely) contemplate after hearing from others, do verily (also) overcross death; also those of (simple-) faith in hearing (what is told them.')
+</details>
 </details>
 
 </div>
@@ -182,6 +187,7 @@ lowest for Karma-yoga.\]
 श्रवणमननध्यानोत्पत्तिद्वारेणेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २५</summary>
 
 ध्यानेनेति। आत्मदर्शनमात्मसाक्षात्कारः। तस्मिन् विषये। विषयेभ्यः प्रत्याहृत्येति शेषः। उपसंहृत्येति। निर्व्यापारीकृत्ये- त्यर्थः। मनोव्यापारपूर्वकत्वाच्छ्रोत्रादिव्यापारस्य श्रोत्रादीनां मनस्युपसंहार उक्तः। चेतयति स्वाभासेन बुद्ध्यादिकं देहान्तं चेतनीकरो- तीति चेतयिता आत्मा, प्रत्यक् चेतयिता प्रत्यगात्मा, तस्मिन् मनश्चोपसंहृत्य मनोऽपि निर्व्यापारीकृत्वेत्यर्थः। यच्चिन्तनं तद् ध्यानमि- त्युच्यते। चिन्तने करणं तु संस्कृतमन्तःकरणमेव, तद्धर्मत्वाद् ध्यानस्य। एवमेकाग्रात्मचिन्तनस्य ध्यानत्वे प्रमाणमाह— ध्यायतीवेति। निर्व्यापारेषु बकादिषु ध्यायतीवेति ध्यातृसादृश्यप्रतिपादनान्न हि बकादीनां वस्तुतो ध्यानप्रसक्तिः, बकस्य मत्स्यग्रहणप्रवणस्य प्रत्यक्ि चन्तनासम्भवात् , पृथिवीपर्वतयोरचेतनत्वाच्च; किन्तु यथा निर्विकल्पसमाधिस्था योगिनः प्रत्यगात्मानं ध्यायन्ति तथेमे बकादयोऽपि ध्यायन्त इव निर्व्यापारतया वर्तन्त इति। तस्मात् कार्यकरणानां निर्व्यापारत्वे सति यदेकाग्रं चिन्तनं तद् ध्यानम्। एवं निर्विकल्पसमाधेर्ध्यानत्वं प्रदर्श्य सविकल्पसमाधेस्तत् प्रदर्शयति— तैलधारावदिति। सन्ततोऽविच्छिन्नश्च यः प्रत्ययोऽहम्ब्रह्मेति बुद्धिवृत्तिस्तद् ध्यानम्। तेन निर्विकल्पेन सविकल्पेनापि द्विविधेन ध्यानेनेत्यर्थः। आत्मनि बुद्धावधिष्ठाने। आत्मस्वरूपाभिव्यक्तिस्थानत्वं बुद्धेरिति भावः। केन पश्यन्तीत्यत आह— ध्यानेनेति। ध्यानेन संस्कृतेन निश्चलीकृतेनान्तःकरणेन ‘मनसैवानुद्रष्टव्यम्’ इति श्रुतेरिति भावः। के ते केचिद्? अत आह— योगिन इति। 
@@ -197,6 +203,23 @@ lowest for Karma-yoga.\]
 [^१_७११]: तद्वदसंभवीति भावः। 
 
 [[७११]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Yet others, not knowing thus, worship, having heard from others; they, too, cross beyond death, adhering to what they heard.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ध्यानेनेति द्वाभ्याम् । केचिदुत्तमाधिकारिणो यतयः ऽविविक्तदेशे च सुखासनस्थः शुचिः समग्रीवशिरश्शरीरःऽ इत्यादिना । ऽएकान्ते सुखमास्यतां परतरे चेतः समाधीयताम्ऽ इत्युक्तरीत्या तीव्रमोक्षेच्छावैराग्याभ्यां, सर्वेभ्यो विषयेभ्य इन्द्रियाण्युपसंहृत्य मनसः प्रत्यगात्मन्येकाग्रतामापाद्य । ध्यानेन श्रवणादिसंस्कारजन्यज्ञानसाध्येन ध्यानेन विजातीयप्रत्ययानन्तरितसजातीयप्रत्ययप्रवाहीकरणलक्षणेनात्मनि बुद्धावेव सर्वदृश्यप्रकाशकतया स्थितं निर्विशेषं निराकारमाकाशवत्परिपूर्णं चिदेकरसमात्मानं परमात्मानं स्वात्मना स्वस्वरूपत्वेन पश्यन्ति भेदवासनानिवृत्तये श्रवणादिना ज्ञातं ब्रह्मैवाहमहमेव ब्रह्मेत्यात्मानं सर्वदा ब्रह्मैव भावयन्तीत्यर्थः । यद्वा ऽसौम्येमाः सर्वाः प्रजाः सदायतनाः सत्प्रतिष्ठाःऽ इति मायाकार्यस्य सर्वस्य सदासत्पदत्वश्रवणात् भ्रान्त्या कल्पितं सर्वमव्यक्तादिस्थूलान्तमात्मनि परमात्मनि सर्वाधिष्ठाने प्रातिलोम्येन प्रविलाप्य । तेन प्रत्यस्तमिताशेषविशेषं सद्धनं चिद्धनमानन्दघनमात्मानं परमात्मानं परं ब्रह्म, ध्यानेन ब्रह्माकाराकारितान्तःकरणवृत्त्या तैलधारावदविच्छिन्नया वृत्त्यन्तरनिर्मुक्तया ब्रह्मैवाहमित्यात्मना स्वस्वरूपत्वेन पश्यन्ति । स्वमेव ब्रह्म सर्वदा भावयन्तीत्यर्थः । अन्ये मध्यमाधिकारिणो निरुक्तध्यानयोगाक्षमाः यतयः सांख्येन सांख्यं नाम बुद्धेः सर्वास्रप्यवस्थास्वहं नित्यकूटस्थासङ्गचिद्रूप एवास्मि । न कदापि चले न कुर्वे न भुञ्ज इति स्वस्य चैतन्याकारमात्रस्य प्रत्यग्वृत्त्या सर्वदा प्रकृतितद्गुणतद्विकारतद्धर्मतत्कर्मतदवस्थासंबन्धराहित्यदर्शनमेव । संसारमोक्षस्योपायत्वेन सांख्यमेव योगस्तेन सांख्येन योगेनात्मनि बुद्ध्वावात्मानं पश्यन्ति । स्वमकर्त्तारमभोक्तारं निष्क्रियमेव सर्वदा भावयन्तीत्यर्थः । अपरे च ध्यानसांख्ययोगयोः सदसद्विवेकवैराग्यसंन्यासैकसाधनयोरनधिकारिणो गृहिणोपि कर्मयोगेन ‘मत्कर्मकृन्मत्परमः’ इत्युक्तरीत्या परमेश्वरार्थे सकलकर्मानुष्ठानं कर्मयोगः मोक्षोपायत्वात्कर्मैव योगः कर्मयोगस्तेन चित्तशुद्धिसंपादनकारणेनाराधयन्तः सन्तः आत्मानं परमात्मानं विश्वरूपमात्मनि बुद्धौ पश्यन्ति । वासुदेवः सर्वमिति बुद्ध्या सर्वे विष्णुं भावयन्ति । यद्वा परमेश्वरार्पणबुद्ध्या श्रद्धाभक्तिभ्यां समनुष्ठितेन कर्मयोगेन चित्तशुद्धिं प्राप्य तत्संपादितश्रवणादिजन्यज्ञानेनात्मनि बुद्ध्वावात्मानमात्मना पश्यन्ति क्रमेणेत्यर्थः ।  
+इत्थं ध्यानसांख्ययोगयोः कर्मयोगे चाप्यधिकारिणां यतीनां गृहस्थानां च ब्राह्मणादीनां यथाधिकारं मोक्षसाधनमुपदिश्य, परमदयालुतया श्रीभगवान् कर्मस्वप्यनधिकारिणां मुक्तिसाधनमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ध्यानेनेति । केचिदुत्तमाधिकारिणः क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यविदः आत्मना प्रत्यगभिन्नब्रह्मभावापन्नमनसा प्रत्यगात्मनि परमात्मानं पश्यन्ति । केनेति तत्राह—ध्यानेनेति । ध्यानं नाम इन्द्रियद्वयार्थादिन्द्रियद्वयं संनिरुध्य ब्रह्मैवाहमहमेव ब्रह्मेति तैलधारावत् दीर्घघण्टानिनाद्वच्चाविच्छिन्नप्रत्ययप्रवाहः । तेनोपायेन पश्यन्तीत्यर्थः । ‘ध्यायतीव पृथिवी ध्यायतीवान्तरिक्षं ध्यायतीव द्यौः’ इत्यादिश्रुतेः । मध्यमाधिकारिणं निर्दिशति— अन्य इति । अन्ये शास्त्रार्थज्ञानिनः शास्त्रार्थपर्यालोचनया त्रिगुणात्मकं क्षेत्रं तद्विलक्षणत्वेन तद्भावाभावप्रकाशकः क्षेत्रज्ञ इत्यनुचिन्तनं सांख्ययोगः, तेन सांख्येन योगेनात्मना ऽऽत्मानं पश्यन्तीत्यनुषज्यते । मन्दाधिकारिणो दर्शयति—अपर इति । अपरे योगिनः परमेश्वरार्पणधिया ऽनुष्ठीयमानं कर्मैव योगः, तेन कर्मयोगेन चित्तशुद्धिगम्यज्ञानद्वारा आत्मन्यात्मना आत्मानं पश्यन्तीति पूर्ववदनुषज्यते ।  
+अधमतराधिकारिणां मोक्षमार्गप्रवृत्तिं प्रत्याययति—
 </details>
 </details>
 
@@ -231,6 +254,11 @@ lowest for Karma-yoga.\]
 साक्षादशक्तानामपिं तत्तदुपायज्ञानादिप्रदर्शनार्थमवस्थाभेदमाश्रित्यान्य
 इत्याद्युक्तमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But the rest (men) who cannot thus know, hear (learn) from others and contemplate, and even those devoted to learning and the knowledge by study surely cross over death (Samsâra.)
+</details>
 </details>
 
 </div>
@@ -240,12 +268,18 @@ lowest for Karma-yoga.\]
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥13.25 -- 13.26॥ ध्यानेनेति। अन्य इति। ईदृशं च ज्ञानं प्रधानम्। कैश्चित् \[आत्मा\] आत्मतया उपास्यते अन्यैः प्रागुक्तेन साङ्ख्यनयेन अपरैः कर्मणा इतरैरपि स्वयमीदृशं +++(;N ईदृग्)+++ ज्ञानमजानद्भिरपि श्रवणप्रवणैः यथाश्रुतमेवोपास्यते। तेऽपि मृत्युं संसारं तरन्ति। येन केनचिदुपायेन भगवत्तत्त्वमुपास्यमानमुत्तारयति। अतः सर्वथा एवमासीतेत्युक्तम्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 13.25 See Comment under 13.26
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ध्यानेनात्मनि पश्यन्ति केचिदात्मानमात्मना ।  
+अन्ये सांख्येन योगेन कर्मयोगेन चापरे ॥ २४ ॥
 </details>
 </details>
 
@@ -324,6 +358,16 @@ perceive the Self as the Self in the self (the heart etc.); others by the knowle
 some; आत्मानम् the Self; आत्मना by the self; अन्ये others; साङ्ख्येन
 योगेन by the Yoga of knowledge (by the Sankhya Yoga); कर्मयोगेन by Karma Yoga; च and; अपरे others.Commentary There are severla paths to reach the knowledge of the Self according to the nature or temperament and capacity of the individual. The first path is the Yoga of meditation taught by Maharshi Patanjali. The Raja Yogins behold the Supreme Self in the self (Buddhi) by the self (purified mind). Meditation is a continous and unbroken flow of thought of the Self like the flow of oil from one vessel to another. Through concentration hearing and the other senses are withdrawn into the mind. The senses are not allowed to run towards their respective sensual objects. They are kept under proper check and control through the process of abstraction. Then the mind itself is made to abide in the Self through constant meditation on the Self. The mind is refined or purified by meditation. The mind that is rendered pure will naturally move towards the Self. It is not attracted by nor is it attached to the sensual objects.Sankhya Yoga is Jnana Yoga. The aspirant does Vichara (analysis; reflection) and separates himself from the three alities of Nature; the three bodies and the five sheaths and identifies himself with the witness (Self). He thinks and feels; I am distinct from the three alities. I am the silent witness. I am unattached. I am nondoer. I am nonenjoyer. I am immortal; eternal; selfexistent;
 selfluminous; indivisible; unborn and unchanging.The Karma Yogi surrenders his actions and their fruits to the Lord. He has Isvarapana Buddhi (intelligence that offers everything to God). This produces purity of mind which gives rise to knowledge of the Self. Karma Yoga brings about concentration of the mind through the purification of the mind. It leads to Yoga through the purification of the mind and so it is spoken of as Yoga itself.Those who practise Sankhya Yoga are the highest class of spiritual aspirants. Those who practise the Yoga of meditation are aspirants of the middling class. Those who practise Karma Yoga are the lowest class of spiritual aspirants. The aspirants of the middling and lowest class soon become aspirants of the highest class through rigorous Sadhana or spiritual practices. (Cf.V.5VI.46)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Others (again), not knowing thus, worship by hearing from others; verily, they also, being devoted to hearing, go beyond death.
+</details>
+
+<details><summary>Telang</summary>
+
+Some by concentration see the self in the self by the self; others by the Sânkya-yoga; and others still by the Karma-yoga; others yet, not knowing this, practise concentration, after hearing from others.
 </details>
 </details>
 

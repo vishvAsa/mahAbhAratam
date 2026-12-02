@@ -91,6 +91,11 @@ _धृतराष्ट्रने पूछा—_ संजय! द्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 4–25)</summary>
+
+"Dhritarashtra said, 'When the Pandavas were broken by Bharadwaja's son in hat dreadful battle, and the Panchalas also, was there anybody that approached Drona for battle? Alas, beholding Drona stationed in battle, like a, awning tiger, or an elephant with rent temples, ready to lay down his life in battle, well-armed, conversant with all modes of fight, that great bowman, that tiger among men, that enhancer of the fear of foes, grateful, devoted to truth, ever desirous of benefiting Duryodhana,--alas, beholding him at the head of his troops, was there no man that could approach him, with a laudable determination for battle a determination that enhances the renown of Kshatriyas, that mean-spirited persons can never form, and that is distinctive only of the foremost of persons? Tell me, O Sanjaya, who were those heroes that approached the son of Bharadwaja, beholding him at the head of his forces?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जृम्भमाणमिव व्याघ्रं प्रभिन्नमिव कुञ्जरम्।  
@@ -496,6 +501,11 @@ _कर्ण बोला—_ राजन्! यह महाबाहु भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 21–28)</summary>
+
+"Sanjaya said, 'Beholding the Panchalas, the Pandavas, the Matsyas, the Srinjayas, the Chedis, the Kalikeyas, thus routed after being broken in battle by Drona with his shafts, beholding them thus driven from the field by those showers of fleet arrows shot from Drona's, bow, like vessels sent adrift by the awful waves of the tempest-tossed ocean, the Kauravas with many leonine shouts and with the noise of diverse instruments, began to assail the cars and elephants and foot-soldiers (of that hostile host) from all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (समरेषु तु निर्दिष्टाः पाण्डवाः कृष्णबान्धवाः।  
@@ -593,6 +603,13 @@ _कर्ण बोला—_ राजन्! यह महाबाहु भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding those (fleeting soldiers of the Pandavas) king Duryodhana, stationed in the midst of his own forces and encompassed by his own relatives and kinsmen, filled with joy, and laughing as he spoke, said these words unto Karna.'
+
+"Duryodhana said, 'Behold, O Radha's son, the Panchalas broken by that firm bowman (Drona) with his shafts, like a herd of the wild deer frightened by a lion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

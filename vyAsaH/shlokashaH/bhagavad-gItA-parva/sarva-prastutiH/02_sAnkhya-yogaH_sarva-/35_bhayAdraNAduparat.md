@@ -41,6 +41,11 @@ title = "35 भयाद्रणादुपरतम्"
 
 2.35 Great warriors like Karna, Duryodhana, etc., hitherto held you in high esteem as a heroic enemy. Now by refraining from battle when it has begun, you will appear to them as despicable and easily defeatable. These great warriors will think of you as withdrawing from battle out of fear. Because turning away from battle does not happen in the case of brave enemies through affection etc., for relatives. It can happen only through fear of enemies. Moreover
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘The Great-carredfootnote{The Great-carred, thy equals,} will think thee retired from the battle-field from fear. Having been before honored by them, thou shalt then be slighted.’
+</details>
 </details>
 
 </div>
@@ -111,9 +116,27 @@ many alities.
 प्राग्बहुमतोऽभूस्तेषामेव तादृशो भूत्वा लाघवं यास्यसीति वा।
 </details>
 
+
 <details><summary>रामरायः - ३५</summary>
 
 ननु स्वजने स्नेहकारुण्यादिना युद्धान्निवृत्तस्य मम कथमपकीर्तिः? अत आह— भयादिति। भयहे(तु)त्वाकाङ्क्षां पूरयति— कर्णादिभ्य इति। काकोलूकयोरिव कर्णार्जुनयोर्निसर्गवैरित्वात् कर्णशब्दश्रवणेनार्जुनस्य कोपोद्दीपनं स्यादिति कर्णग्रहणम्। ‘महारथास्ते कर्णादिभ्यो भयाद्धेतोः त्वां रणादुपरतं मन्यन्ते’ इत्यन्वयः॥३५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The great car-warriors will think thou hast withdrawn from the battle through fear; and, having been (hitherto) highly esteemed by them, thou wilt incur their contempt.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+भयादिति । महारथाः बाह्लीकभगदत्तसौमदत्तिद्रुपदादयः शूराः एवं दययोपरतं त्वां भीष्मेण द्रोणेन कर्णेन चान्यैर्वीरैर्योद्धुमशक्ततया तद्भयेन रणादुपरतोऽर्जुनो नतु दययेति मंस्यन्ते निश्चेष्यन्ति । पूर्वं येषां त्वं बहुमतः शौर्यधैर्ययुद्धचातुर्यादिगुणैरुत्कृष्ट इति बहुमानं गमितः सं त्वमिदानीं तेभ्य एव लाघवं रणभयात्पलायत इति लघुत्वमवमतिं यास्यसि । अकीर्तिः पारोक्षिकी तिरस्कृतिः, अवमतिर्लघुश्रुतिः आपरोक्षिकीति तयोर्भेदः ।  
+विद्याकुलशीलधर्मकर्मभिः प्रतिष्ठां गतस्याकीर्तिर्दुःखं ततोऽप्यधिकं दुःखमवमतिस्ततोऽप्यधिकतरं दुःखं प्रत्यक्षदूषणमिदमित्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+भयादिति । येषां दुर्योधनादीनां शूरो ऽयमनेकगुणवानर्जुनः इति बहुमतो भूत्वा पुनस्त्वं लाघवं यास्यसि, महारथाः कर्णादयः त्वां भयात् रणादुपरतं मंस्यन्ते, न दययोपरतं चिन्तयिष्यन्तीत्यर्थः ।  
+न केवलमेवं चिन्तयिष्यन्ति, त्वत्समक्षमवाच्यवादानपि वदिष्यन्तीत्याह--
 </details>
 </details>
 
@@ -131,6 +154,11 @@ many alities.
 
 ॥2.35॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Maharathas (great warriors) will think thee as having withdrawn thyself from the battle only through fear, and amongst those warriors by whom thou hast been esteemed, thou wilt come to be slighted.
+</details>
 </details>
 
 </div>
@@ -140,13 +168,18 @@ many alities.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.34 2.38॥ यद्भयाच्च भवान् युद्धात् निवर्तते +++(K निवर्तेत)+++ तदेव शतशाखमुपनिपतिष्यति भवत इत्याह  
-अथ चेत्यादि। श्लोकपञ्चकमिदम् अभ्युपगम्यवादरूपमुच्यते +++(N उपगम्य)+++ यदि लौकिकेन व्यवहारेणास्ते भवान् तथाप्यवश्यानुष्ठेयमेतत्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.35 See Comment under 2.37
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+भयाद्रणादुपरतं मंस्यन्ते त्वां महारथाः ।  
+येषां च त्वं बहुमतो भूत्वा यास्यसि लाघवम् ॥ ३६ ॥
 </details>
 </details>
 
@@ -220,6 +253,16 @@ many alities.
 will think; त्वाम् thee; महारथाः the great carwarriors; येषाम् of whom;
 च and; त्वम् thou; बहुमतः much thought of; भूत्वा having been; यास्यसि
 will receive; लाघवम् lightness.Commentary Duryodhana and others will certainly think that you have fled from the battle from fear of Karna and others; but not through compassion and reverence for elders and teachers. Duryodhana and others who have shown great esteem to you on account of your chivalry; bravery and other noble alities; will think very lightly of you and treat you with contempt.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+(These) mighty warriors will think that you have retired from battle through fear. Having been highly esteemed by them, you will (now) fall into disgrace.
+</details>
+
+<details><summary>Telang</summary>
+
+(Warriors who are) masters of great cars will think that you abstained from the battle through fear, and having been highly thought of by them, you will fall down to littleness.
 </details>
 </details>
 

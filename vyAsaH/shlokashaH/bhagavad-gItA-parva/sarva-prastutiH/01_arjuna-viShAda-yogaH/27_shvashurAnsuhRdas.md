@@ -41,6 +41,11 @@ title = "27 श्वशुरान्सुहृदश्चैव"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Also fathers-in-law, and friends and kinsmen, distributed in both the armies.
+</details>
 </details>
 
 </div>
@@ -147,6 +152,12 @@ starts from 2.11.
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
 </details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान् ।  
+कृपया परयाविष्टः सीदमानोऽब्रवीदिदम् ॥ २८ ॥
+</details>
 </details>
 
 </div>
@@ -223,6 +234,20 @@ spoke this, sorrowfully filled with deep pity.
 he; कौन्तेयः Kaunteya; सर्वान् all; बन्धून् relatives; अवस्थितान्
 standing (arrayed); कृपया by pity; परया deep; आविष्टः filled; विषीदन्
 sorrowfully; इदम् this; अब्रवीत् said.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Seeing all these kinsmen gathered together, the son of Kunti, overcome with great compassion, spoke thus in grief.
+</details>
+
+<details><summary>Telang</summary>
+
+And seeing all those kinsmen standing (there), the son of Kuntî was overcome by excessive pity, and spake thus despondingly. [^telang_1_p6_n1] [^telang_1_p6_n2]
+
+[^telang_1_p6_n1]: Generally interpreted 'lord of sleep,' i. e. not indolent. Nîlakantha also suggests, that it may mean 'of thick hair.'
+
+[^telang_1_p6_n2]: The son of Dushyanta and Sakuntalâ, after whom India is called 'Bhâratavarsha,' and from whom both Pândavas and Kauravas were descended.
 </details>
 </details>
 

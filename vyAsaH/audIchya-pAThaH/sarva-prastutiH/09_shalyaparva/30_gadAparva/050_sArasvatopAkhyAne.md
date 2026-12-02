@@ -29,6 +29,11 @@ title_full = "050 आदित्यतीर्थकी महिमाके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "In that tirtha lived in days of yore a Rishi of virtuous soul, named Asita-Devala, observant of the duties of Domesticity. Devoted to virtue, he led a life of purity and self-restraint. Possessed of great ascetic merit, he was compassionate unto all creatures and never injured anyone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नेव तु धर्मात्मा वसति स्म तपोधनः।  
@@ -81,6 +86,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In word, deed, and thought, he maintained an equal behaviour towards all creatures. Without wrath, O monarch, censure and praise were equal to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्रोधनो महाराज तुल्यनिन्दात्मसंस्तुतिः ।  
@@ -100,6 +110,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of equal attitude towards the agreeable and the disagreeable, he was, like Yama himself, thoroughly impartial. The great ascetic looked with an equal eye upon gold and a heap of pebbles. He daily worshipped the gods and guests, and Brahmanas (that came to him).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +136,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ever devoted to righteousness, he always practised the vow of brahmacarya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +168,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once upon a time, an intelligent ascetic, O monarch, of the name of Jaigishavya, devoted to Yoga and rapt in meditation and leading the life of a mendicant, came to Devala's asylum. Possessed of great splendour, that great ascetic, ever devoted to Yoga, O monarch, while residing in Devala's asylum, became crowned with ascetic success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +236,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, while the great Muni Jaigishavya resided there, Devala kept his eyes on him, never neglecting him at any time. Thus, O monarch, a long time was passed by the two in days of yore. On one occasion, Devala lost sight of Jaigishavya, that foremost of ascetics.
+
+At the hour, however, of dinner, O Janamejaya, the intelligent and righteous ascetic, leading a life of mendicancy, approached Devala for soliciting alms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जैगीषव्यं मुनिवरं न ददर्शाथ देवलः।  
@@ -239,6 +271,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that great ascetic re-appear in the guise of a mendicant, Devala showed him great honour and expressed much gratification. And Devala worshipped his guest, O Bharata, according to the measure of his abilities, after the rites laid down by the Rishis and with great attention for many years. One day, however, O king, in the sight of that great Muni, a deep anxiety perturbed the heart of the highsouled Devala. The latter thought within himself, 'Many years have I passed in worshipping this ascetic.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +333,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This idle mendicant, however, hath not yet spoken to me a single word!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समास्तु समतिक्रान्ता बह्व्यः पूजयतो मम ॥ १३ ॥  
@@ -321,6 +363,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having thought of this, the blessed Devala proceeded to the shores of the ocean, journeying through the welkin and bearing his earthen jug with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +395,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arrived at the coast of the Ocean, that lord of rivers, O Bharata, the righteous-souled Devala saw Jaigishavya arrived there before him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छन्नेव स धर्मात्मा समुद्रं सरितां पतिम् ॥ १५ ॥  
@@ -374,6 +426,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The lord Asita, at this sight, became filled with wonder and thought within himself, 'How could the mendicant come to the ocean and perform his ablutions even before my arrival?' Thus thought the great Rishi Asita.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +580,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duly performing his ablutions there and purifying himself thereby, he then began to silently recite the sacred mantras.
+
+Having finished his ablutions and silent prayers, the blessed Devala returned to his asylum, O Janamejaya, bearing with him his earthen vessel filled with water. As the ascetic, however, entered his own asylum, he saw Jaigishavya seated there. The great ascetic Jaigishavya never spoke a word to Devala, but lived in the latter's asylum as if he were a piece of wood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विगणयन्नेव स मुनिर्मन्त्रपारगः ॥ २४ ॥  
@@ -552,6 +616,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having beheld that ascetic, who was an ocean of austerities, plunged in the waters of the sea (before his own arrival there), Asita now saw him returned to his hermitage before his own return.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽन्तरिक्षचरान् सिद्धान् समपश्यत्‌ समाहितान्।  
@@ -571,6 +640,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Witnessing this power, derived through Yoga, of Jaigishavya's penances, Asita Devala, O king, endued with great intelligence, began to reflect upon the matter. Indeed that best of ascetics, O monarch, wondered much, saying, 'How could this one be seen in the ocean and again in my hermitage?' While absorbed in such thoughts, the ascetic Devala, conversant with mantras, then soared aloft, O monarch, from his hermitage into the sky, for ascertaining who Jaigishavya, wedded to a life of mendicancy, really was. Devala saw crowds of sky-ranging Siddhas rapt in meditation, and he saw Jaigishavya reverentially worshipped by those Siddhas. Firm in the observance of his vows and persevering (in his efforts), Devala became filled with wrath at the sight. He then saw Jaigishavya set out for heaven. He next beheld him proceed to the region of the Pitris. Devala saw him then proceed to the region of Yama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -612,6 +686,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From Yama's region the great ascetic Jaigishavya was then seen to soar aloft and proceed to the abode of Soma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादपि समुत्पत्य सोमलोकमभिप्लुतम् ।  
@@ -632,6 +711,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He was then seen to proceed to the blessed regions (one after another) of the performers of certain rigid sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकान् समुत्पतन्तं तु शुभानेकान्तयाजिनाम्।  
@@ -651,6 +735,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thence he proceeded to the regions of the Agnihotris and thence to the region of those ascetics that perform the Darsa and the Paurnamasa sacrifices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +788,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The intelligent Devala then saw him proceed from those regions of persons performing sacrifices by killing animals to that pure region which is worshipped by the very gods. Devala next saw the mendicant proceed to the place of those ascetics that perform the sacrifice called Chaturmasya and diverse others of the same kind. Thence he proceeded to the region belonging to the performers of the Agnishtoma sacrifice. Devala then saw his guest repair to the place of those ascetics that perform the sacrifice called Agnishutta.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां स्थानं ततो यातं तथाग्निष्टोमयाजिनाम्।  
@@ -726,6 +820,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, Devala next saw him in the regions of those highly wise men that perform the foremost of sacrifices, Vajapeya, and that other sacrifice in which a profusion of gold is necessary.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाजपेयं क्रतुवरं तथा बहुसुवर्णकम् ॥ ३४ ॥  
@@ -751,6 +850,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then he saw Jaigishavya in the region of those that perform the Rajasuya and the Pundarika.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -778,6 +882,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then saw him in the regions of those foremost of men that perform the horse-sacrifice and the sacrifice in which human beings are slaughtered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वमेधं क्रतुवरं नरमेधं तथैव च ॥ ३६ ॥  
@@ -803,6 +912,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Devala saw Jaigishavya in the regions also of those that perform the sacrifice called Sautramani and that other in which the flesh, so difficult to procure, of all living animals, is required.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -830,6 +944,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Jaigishavya was then seen in the regions of those that perform the sacrifice called Dadasaha and diverse others of similar character.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वादशाहैश्च सत्रैश्च यजन्ते विविधैर्नृप ॥ ३८ ॥  
@@ -855,6 +974,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Asita next saw his guest sojourning in the region of Mitravaruna and then in that of the Adityas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -882,6 +1006,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Asita then saw his guest pass through the regions of the Rudras, the Vasus and Brihaspati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्राणां च वसूनां च स्थानं यच्च बृहस्पतेः ॥ ४० ॥  
@@ -907,6 +1036,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having soared next into the blessed region called Goloka, Jaigishavya was next seen to pass into these of the Brahmasatris.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -934,6 +1068,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having by his energy passed through three other regions, he was seen to proceed to those regions that are reserved for women that are chaste and devoted to their husbands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रील्ँलोकानपरान् विप्रमुत्पतन्तं स्वतेजसा ॥ ४२ ॥  
@@ -960,6 +1099,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Asita, however, at this point, O chastiser of foes, lost sight of Jaigishavya, that foremost of ascetics, who, rapt in yoga, vanished from his sight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुनिवरं भूयो जैगीषव्यमथासितः ॥ ४३ ॥  
@@ -985,6 +1129,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The highly blessed Devala then reflected upon the power of Jaigishavya and the excellence of his vows as also upon the unrivalled success of his yoga. Then the self-restrained Asita, with joined hands and in a reverential spirit, enquired of those foremost of Siddhas in the regions of the Brahmasatris, saying, 'I do not see Jaigishavya! Tell me where that ascetic of great energy is. I desire to hear this, for great is my curiosity.'
+
+"The Siddhis said, 'Listen, O Devala of rigid vows, as we speak to thee the truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1013,6 +1164,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Jaigishavya hath gone to the eternal region of Brahman.'"
+
+Vaishampayana continued, "Hearing these words of those Siddhas residing in the regions of the Brahmasatris, Asita endeavoured to soar aloft but he soon fell down.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1048,6 +1206,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Siddhas then, once more addressing Devala, said unto him, 'Thou, O Devala, art not competent to proceed thither, to the abode of Brahman, whither Jaigishavya hath gone!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1086,6 +1249,11 @@ _सिद्धोंने कहा—_ दृढ़तापूर्वक 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaishampayana continued, "Hearing those words of the Siddhas, Devala came down, descending from one region to another in due order.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1147,6 +1315,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, he repaired to his own sacred asylum very quickly, like a winged insect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तद् वचनं श्रुत्वा सिद्धानां देवलः पुनः।  
@@ -1166,6 +1339,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As soon as he entered his abode he beheld Jaigishavya seated there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1193,6 +1371,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Devala, beholding the power derived through Yoga of Jaigishavya's penances, reflected upon it with his righteous understanding and approaching that great ascetic, O king, with humility, addressed the high-souled Jaigishavya, saying, 'I desire, O adorable one, to adopt the religion of Moksha (Emancipation)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बुद्ध्या व्यगणयद् देवलो धर्मयुक्तया।  
@@ -1218,6 +1401,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of his, Jaigishavya gave him lessons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीन्महात्मानं जैगीषव्यं स देवलः।  
@@ -1240,6 +1428,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he also taught him the ordinances of Yoga and the supreme and eternal duties and their reverse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1272,6 +1465,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great ascetic, seeing him firmly resolved, performed all the acts (for his admission into that religion) according to the rites ordained for that end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संन्यासकृतबुद्धिं तं भूतानि पितृभिः सह ॥ ५७ ॥  
@@ -1303,6 +1501,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then all creatures, with the Pitris, beholding Devala resolved to adopt the religion of Moksha, began to weep, saying, 'Alas, who will henceforth give us food!' Hearing these lamentations of all creatures that resounded through the ten points, Devala set his heart upon renouncing the religion of Moksha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवलस्तु वचः श्रुत्वा भूतानां करुणं तथा ॥ ५८ ॥  
@@ -1330,6 +1533,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all kinds of sacred fruits and roots, O Bharata, and flowers and deciduous herbs, in thousands, began to weep, saying, 'The wicked-hearted and mean Devala will, without doubt, once more pluck and cut us! Alas, having once assured all creatures of his perfect harmlessness, he sees not the wrong that he meditates to do!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1392,6 +1600,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this, that best of ascetics began to reflect with the aid of his understanding, saying, 'Which amongst these two, the religion of Moksha or that of Domesticity, will be the better for me? Reflecting upon this, Devala, O best of kings, abandoned the religion of Domesticity and adopted that of Moksha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति निश्चित्य मनसा देवलो राजसत्तम ॥ ६२ ॥  
@@ -1417,6 +1630,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having indulged in those reflections, Devala, in consequence of that resolve obtained the highest success, O Bharata, and the highest Yoga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1444,6 +1662,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The celestials then, headed by Brihaspati, applauded Jaigishavya and the penances of that ascetic.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवाः समागम्य बृहस्पतिपुरोगमाः ॥ ६४ ॥  
@@ -1469,6 +1692,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that foremost of ascetics, Narada, addressing the gods, said, 'There is no ascetic penance in Jaigishavya since he filled Asita with wonder!' The denizens of heaven then, addressing Narada who said such frightful words, said, 'Do not say so about the great ascetic Jaigishavya!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1497,6 +1725,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is no one superior or even equal to this high-souled one in force of energy and penance and Yoga!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1533,6 +1766,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even such was the power of Jaigishavya as also of Asita. This is the place of those two, and this the tirtha of those two high-souled persons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रभावो धर्मात्मा जैगीषव्यस्तथासितः।  
@@ -1566,6 +1804,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bathing there and giving away wealth unto the Brahmanas, the high-souled wielder of the plough, of noble deeds, earned great merit and then proceeded to the tirtha of Soma."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

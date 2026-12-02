@@ -41,6 +41,11 @@ title = "26 अन्ये त्वेवमजानन्तः"
 13.26 But some, namely, those who are not alified for Karma Yoga etc., for realising the self, listen to Jnanins who know the truth, and meditate on the self through Karma Yoga, etc. - they too pass beyond death. It means that those who are devoted to what they hear only, even they, intent on hearing and devoid of evils, begin in due course, the practice of Karma Yoga etc., and pass beyond death. By the term 'too'
 (api), the difference in levels is made out. Now, in order to teach the contemplation on the distinctness of the self conjoined with the Prakrti, he says that all entities, movables and immovables, are the product of combination between the conscient and the non-conscient:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whatsoever a thing, mobile or immobile springs up into existence, know that, O Best of Bharatas, (to be) from union of kshetrā-kshetrajña.
+</details>
 </details>
 
 </div>
@@ -148,6 +153,7 @@ out that reason the (next) verse is begun:
 वक्तव्यमित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २६</summary>
 
 अन्ये त्विति। एवमजानन्तः अन्ये तु अन्येभ्यः श्रुत्वा उपासते। श्रुतिपरायणास्ते चापि मृत्युमतितरन्त्येव। एतेषु पूर्वोक्तेषु विकल्पेषु ध्यानयोगज्ञानयोगकर्मयोगाख्येषूपायविकल्पेषु अन्यतमेन। बहूनां निर्धारणे डतमच्। येन केनापि योगेनात्मानमजानन्तो ज्ञातुमसमर्था इत्यर्थः। अहं ब्रह्मास्मीत्युपदेशं श्रुत्वा। फलितार्थमाह— इदमेव चिन्तयतेत्युक्ता इति। आचार्यैरिति शेषः। आत्मानं ब्रह्मत्वेन न जानन्ति। किन्तु अहं ब्रह्मास्मीतीदं त्वं सर्वदा चिन्तय [^१_७१२](सततमविच्छिन्नं यथा तथा आवर्तय) इति गुरुभिरुपदिष्टाः सन्तः श्रद्धया ये यथोपदिष्टमुपासते तेऽपि मोक्षं यास्यन्तीत्यर्थः। श्रुतिपरायणा इत्यस्य फलितार्थमाह— केवलमिति। परोपदेश एव प्रमाणं येषां ते परोपदेशप्रमाणकाः। विवेकः आत्मानात्मविवेकः। तेऽपीत्यपिशब्दसूचितामर्थापत्तिमाह— किम्विति। प्रमाणं शास्त्रं प्रति स्वतन्त्राः शास्त्रार्थपरिज्ञानक्षमाः इत्यर्थः। अतिक्रामन्तीति किमु वक्तव्यमित्यन्वयः। 
@@ -155,6 +161,23 @@ out that reason the (next) verse is begun:
 यत्तु रामानुजः - येऽन्येभ्यः श्रुत्वा कर्मयोगादिकमुपासते ते, ये च श्रुतिपरायणास्ते च मृत्युमतितरन्तीत्यवदत् , तत्तुच्छम् - यत्तच्छब्दद्वयाध्याहारपूर्वकवाक्यभेदकल्पनस्यायुक्तत्वात्। न च श्रुत्वेत्यस्य श्रुतिपरायणा इत्यस्य च पौनरुक्त्यदोषनिरासाय वाक्यभेद आवश्यक इति वाच्यम् ; श्रुतिपरायणत्वादेव श्रुत्वोपासत इति हेतुहेतुमद्भावेनापौनरुक्त्यात्॥२५॥
 
 [^१_७१२]: अयं पाठः कुण्डलित एव दृष्टः मुद्रितपुस्तके।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whatever being is born, the unmoving or the moving, know thou, O best of the Bharatas, that to be owing to the union of Kshetra and Kshetrajña.[*]
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अन्ये त्विति । कर्माधिकारिभ्यस्त्रैवर्णिकेभ्यो ब्राह्मणादिभ्योऽन्ये तु कर्मस्वनधिकारिणः केवलपामराः स्त्रीशूद्रादयः किंचिदप्येवमुक्तेषु साधनेष्वेकमपि साधनमजानन्तः शास्त्राध्ययनतदर्थज्ञानयोग्यताभावादुक्तसाधनान्यतरं यथावत् ज्ञातुं कर्तुं चासमर्थाः सन्तः स्वयमन्येभ्यो ब्राह्मणादिभ्यो गुरुभ्यस्त्वमिदमेवं कुरु इदमेवमनुसंधेहीति श्रुत्वा श्रद्धया भक्त्या च श्रुतिपरायणाः श्रूयत इति श्रुतिः श्रुतोऽर्थस्तत्परायणास्तदेकप्रवणाः सन्त उपासते श्रुतमर्थं सम्यगनुतिष्ठन्ति तेऽपि परोपदेशानुवर्तिनः ईश्वरप्रसादचित्तशुद्धितत्फलसिद्ध्यादिक्रमेण मृत्युं मृत्युदुःखप्रधानं संसारमतितरन्त्यतिक्रामन्ति । क्रमेण मुक्तिं गच्छन्तीत्यर्थः ।  
+ऽएतद्योनीनि भूतानिऽ इति यदुक्तं भूतानां संसारस्य क्षेत्रक्षेत्रज्ञलक्षणप्रकृतिद्वयसंबन्धकारणत्वं तदिदानीं विशदयति—मोक्षैककामैः पण्डितैः प्रकृतिद्वयसंबन्धः प्रयत्नेन परिहर्तव्य इति सूचयितुम्—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अन्ये त्विति । अन्ये तु अत्यन्तं मन्दाधिकारिणः एवमुक्तप्रकारेणोपद्रष्टृत्वादिविशेषणविशिष्टं प्रत्यगभिन्नं परमात्मानं ध्यानाद्युक्तसाधनतः स्वातन्त्र्येणाजानन्तः सन्तः अन्येभ्य आचार्येभ्य इदमेव त्वयैवं चिन्तनीयमिति श्रुत्वा तद्वाक्यावष्टम्भेन तदेवोपासते स्वतो विवेकाभावे ऽपि परोपदेशज्ञाने श्रद्दधानाः तदेव चिन्तयन्तीत्यर्थः । तेषां स्वतो विवेकविकलत्वात् परोपदेशप्रवृत्तिः नार्थवतीति तत्राह—ते ऽपीति । ते स्वतो विवेकविकला अपि मोक्षमार्गप्रवृत्तौ श्रुतिः श्रवणं परमयनं साधनं येषां ते श्रुतिपरायणाः सन्तः मृत्युं मृत्युयुक्तं संसारमतितरन्त्यतिक्रामन्त्येव । अपिशब्दात् प्रमाणज्ञानकुशला मृत्युमतिक्रामन्तीति किमु वक्तव्यमिति द्योत्यते ।  
+‘यज्ज्ञात्वा मोक्ष्यसे ऽशुभात्’ इति क्षेत्रज्ञयाथात्म्यज्ञानं मोक्षसाधनमित्युक्तम्; तन्निवर्त्यः संसारः कस्मात् संभूत इत्याकाङ्क्षायां क्षेत्रक्षेत्रज्ञयाथात्म्याज्ञानादित्याचष्टे-
 </details>
 </details>
 
@@ -189,6 +212,11 @@ out that reason the (next) verse is begun:
 साक्षादशक्तानामपिं तत्तदुपायज्ञानादिप्रदर्शनार्थमवस्थाभेदमाश्रित्यान्य
 इत्याद्युक्तमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whatever being, moving or unmoving, is born, know thou, O Chief of Bharatas, it is from the combination of Kshetra and Kshetragna, (the intelligent Prakriti and the Supreme Lord).
+</details>
 </details>
 
 </div>
@@ -204,6 +232,12 @@ out that reason the (next) verse is begun:
 <details><summary>शङ्करनारायणः</summary>
 
 13.25-26 Dhyanena etc., Anye etc. A knowledge of this sort is the main. \[For this end\] some practise religious meditation of the Self as Self; others \[try\] by means of the Sankhya (knowledge) mentioned already (Ch. V, 5ff), while still others \[strive\] through action. Still others, bent upon hearing \[from the preceptors etc.\] practise the religious meditation as they have heard, even though they do not themselves know, (have) the knowledge of this kind. They too cross over the death, i.e., the cycyle of birth and death. What is conveyed here is this : The category Bhagavat, if mentally reflected upon by one means or the other, does transport across \[the ocean of death circle\]. Therefore , let one remain in this fashion by all means.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अन्ये त्वेवमजानन्तः श्रुत्वान्येभ्य उपासते ।  
+तेऽपि चातितरन्त्येव मृत्युं श्रुतिपरायणाः ॥ २५ ॥
 </details>
 </details>
 
@@ -282,6 +316,16 @@ cross the sea of death.
 having heard; अन्येभ्यः from others; उपासते worship; ते they; अपि also;
 च and; अतितरन्ति cross beyond; एव even; मृत्युम् death; श्रुतिपरायणाः
 regarding what they have heard as the Supreme refuge.Commentary The three paths; viz.; the Yoga of meditation; the Yoga of knowledge; and the Yoga of action to attain the knowledge of the Self were described in the previous verse. In this verse the Yoga of worship is described.Some who are ignorant of the methods described in the previous verse listen to the teachings of the spiritual preceptors regarding this great Truth or the Self with intense and unshakable faith; solely depending upon the authority of others instructions; and through constant remembrance and contemplation of them attain immortality. They are devoted to their preceptor. Some study the books written by realised seers; stick with great faith to the teachings contained therein and live according to them. They also overcome death. Whichever path one follows; one eventually attains the knowledge of the Self and final liberation from birth and death; -- salvation (Moksha). There are several paths to suit aspirants of different temperaments and eipments.Freeing oneself from ignorance with its effects through the knowledge of the Self; is crossing the Samsara or attaining immortality or overcoming death or obtaining release or salvation.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever being is born, moving or unmoving (animate or inanimate), know that, O best of Bharatas, to come from the mixing of the Kshetra and the Ksheトラjna.
+</details>
+
+<details><summary>Telang</summary>
+
+They, too, being (thus) devoted to hearing (instruction) cross beyond death.
 </details>
 </details>
 

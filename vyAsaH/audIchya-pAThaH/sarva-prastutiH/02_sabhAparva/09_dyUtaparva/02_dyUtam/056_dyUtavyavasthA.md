@@ -37,6 +37,11 @@ title_full = "056 धृतराष्ट्र और दुर्योधन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sakuni said,--O thou foremost of victorious persons, I will snatch (for thee) this prosperity of Yudhishthira, the son of Pandu, at the sight of which thou grievest so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां त्वमेतां श्रियं दृष्ट्वा पाण्डुपुत्रे युधिष्ठिरे।  
@@ -64,6 +69,13 @@ _शकुनि बोला—_ विजयी वीरोंमें श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O king, let Yudhishthira the son of Kunti be summoned. By throwing dice a skilful man, himself uninjured, may vanquish one that hath no skill. Know, O Bharata, that betting is my bow, the dice are my arrows, the marks on them my bow-string, and the dice-board my car.
+
+"Duryodhana said,--'This Sukuni skilled at dice, is ready, O king, to snatch the prosperity of the son of Pandu by means of dice. It behoveth thee to give him permission.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहूयतां परं राजन् कुन्तीपुत्रो युधिष्ठिरः।  
@@ -81,6 +93,11 @@ _शकुनि बोला—_ विजयी वीरोंमें श�
 
 ग्लहान् पणान् ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अक्षतः अक्षेषु विद्वान् इति सम्बन्धः । ऽपणोऽक्षेषु ग्लहेऽ इत्यभिधानात् ग्लहः पणबन्धनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -89,6 +106,11 @@ _शकुनि बोला—_ विजयी वीरोंमें श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said,--'I am obedient to the counsels of my brother, the illustrious Vidura.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +146,11 @@ _शकुनि बोला—_ विजयी वीरोंमें श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Consulting with him, I shall tell what should be done in this matter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमुत्सहते राजञ्छ्रियमाहर्तुमक्षवित् ।  
@@ -156,6 +183,11 @@ _दुर्योधन बोला—_ राजन्! ये मामा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana said,--'Vidura is always engaged in doing good to the sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थितोऽस्मि शासने भ्रातुर्विदुरस्य महात्मनः।  
@@ -165,6 +197,11 @@ _दुर्योधन बोला—_ राजन्! ये मामा�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _धृतराष्ट्र बोले—_ बेटा! मैं अपने भाई महात्मा विदुरकी सम्मतिके अनुसार चलता हूँ। उनसे मिलकर यह जान सकूँगा कि इस कार्यके विषयमें क्या निश्चय करना चाहिये?॥६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जयश्च धर्मतपन इत्यत्र जयः युद्धेन शत्रूणां जयः धर्मतपनः, धर्मं अहिंसारूष्यधर्मं तापयति नाशयतीति स तथोक्तः; तथैव तद्वदेव धर्मश्च जयतपनः, तस्मात् कारणाद्विरोधिनौ तावुभौ धर्मजयौ, विनयतः विनयेन प्रवर्तनात् जेता भवेत् । विनयेन अक्षशीलायां कृतायां तत्सम्पादाहरणव्यजयोऽपि भविष्यति, तेषां हिंसा च न भविष्यतीति भावः ।
 </details>
 </details>
 
@@ -180,6 +217,11 @@ _धृतराष्ट्र बोले—_ बेटा! मैं अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Kaurava, his feelings towards us are otherwise. He will, therefore, without doubt, withdraw thy heart from the proposed act.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +242,11 @@ _दुर्योधन बोला—_ पिताजी! विदुर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No man should set himself to any task depending upon the counsels of another, for, O son of Kuru's race, the minds of two persons seldom agree in any particular act.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +294,11 @@ _दुर्योधन बोला—_ पिताजी! विदुर �
 
 भयं भयशङ्काहेतुं द्यूतादिकं परिहरन् ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भयं परिहरन् मत्त इत्यत्र मत्त इत्यस्मच्छब्दात् तसिलन्तपञ्चमी, मदाख्यनिमित्तात् । भयं लोकापवादभयं परिहरन् दुर्योधन एव दुष्टः धृतराष्ट्रः किं करिष्यतीति बहिष्कुर्वन् । आत्मानं विनयेन परिरक्षन्, अत एव वर्षासु क्लिन्नवटवत् तिष्ठन् भवान् नावसीदति । यथा वटः निदाघसमये आपाततः जलासेकरहित इव तिष्ठति, मूलेन जलं पिबति च, तथैवेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -287,6 +339,13 @@ _दुर्योधन बोला—_ पिताजी! विदुर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fool that liveth shunning all causes of fear wasteth himself like an insect in the rainy season. Neither sickness nor Yama waiteth till one is in prosperity. So long, therefore, as there is life and health, one should (without waiting for prosperity) accomplish his purpose.'
+
+"Dhritarashtra said,--'O son, hostility with those that are strong, is what never recommendeth itself to me. Hostility bringeth about a change of feelings, and that itself is a weapon though not made of steel. Thou regardest, O Prince, as a great blessing what will bring in its train the terrible consequences of war. What is really fraught with mischief. If once it beginneth, it will create sharp swords and pointed arrows.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथा पुत्र बलिभिर्विग्रहो मे न रोचते।  
@@ -309,6 +368,11 @@ _धृतराष्ट्रने कहा—_ बेटा! मुझे �
 
 विकारं पूर्वापस्थाच्युतिम् अनायसम् अलोहजम् ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वैंरं विकोशे सृजति इत्यत्र विकोशं विगतकोशस्थधनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -320,6 +384,11 @@ _धृतराष्ट्रने कहा—_ बेटा! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Duryodhana replied,--'Men of the most ancient times invented the use of dice. There is no destruction in it, nor is there any striking with, weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +429,13 @@ _धृतराष्ट्रने कहा—_ बेटा! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the words of Sakuni, therefore, be acceptable to thee, and let thy command be issued for the speedy construction of the assembly house. The door of heaven, leading us to such happiness, will be opened to us by gambling. Indeed, they that betake to gambling (with such aid) deserve such good fortune. The Pandavas then will become thy equals (instead of, as now, superiors); therefore, gamble thou with the Pandavas.
+
+"Dhritarashtra said.--'The words uttered by thee do not recommend themselves to me. Do what may be agreeable to thee, O ruler of men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +483,11 @@ _दुर्योधन बोला—_ पिताजी! पुरान�
 
 स्वर्गद्वारं सुखद्वारम् । शत्रूणामभिभवो धनलाभश्च सुखं तच्च न केवलेन धनेन यज्ञादिद्वारा वा । अत एव विशिष्टं श्रेष्ठम् । दुरोदरं द्यूतम् ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दुरोदरं पाण्डवैः इत्यत्र दुरोदरं द्यूतं कुरुष्व कारयस्व ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +504,11 @@ _दुर्योधन बोला—_ पिताजी! पुरान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But thou shall have to repent for acting according to these words; for, words that are fraught with such immorality can never bring prosperity in the future.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +539,11 @@ _धृतराष्ट्रने कहा—_ बेटा! तुमन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this was foreseen by the learned Vidura ever treading the path of truth and wisdom. Even the great calamity, destructive of the lives of the Kshatriyas, cometh as destined by fate.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्टं ह्येतद् विदुरेणैव सर्वं  
@@ -469,6 +560,11 @@ _धृतराष्ट्रने कहा—_ बेटा! तुमन�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 दृष्टं ज्ञातम् । बुद्धिविद्यानुगेन । बुद्धिः ऊहापोहकौशलम् । विद्या शास्त्राध्ययनं दिव्यं ज्ञानं वा ॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तदैवैतद् इत्यत्र हे अयशस्य इति दुर्योधनं प्रति सम्बुद्धिः ।
 </details>
 </details>
 
@@ -490,6 +586,11 @@ _धृतराष्ट्रने कहा—_ बेटा! तुमन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued--"Having said this, the weak-minded Dhritarashtra regarded fate as supreme and unavoidable. And the king deprived of reason by Fate, and obedient to the counsels of his son, commanded his men in loud voice, saying--'Carefully construct, without loss of time, an assembly house of the most beautiful description, to be called the crystal-arched palace with a thousand columns, decked with gold and lapis lazuli, furnished with a hundred gates, and full two miles in length and in breadth the same.' Hearing those words of his, thousands of artificers endued with intelligence and skill soon erected the palace with the greatest alacrity, and having erected it brought thither every kind of article.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +660,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And soon after they cheerfully represented unto the king that the palace had been finished, and that it as delightful and handsome and furnished with every kind of gems and covered with many-coloured carpets inlaid with gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालेनाल्पेनाथ निष्ठां गतां तां  
@@ -587,6 +693,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Dhritarashtra, possessed of learning, summoning Vidura the chief of his ministers, said:--'Repairing, (to Khandavaprastha), bring prince Yudhishthira here without loss of time. Let him come hither with his brothers, and behold his handsome assembly house of mine, furnished with countless jewels and gems, and costly beds and carpets, and let a friendly match at dice commence here.'"
+
+Vaisampayana said,--"King Dhritarashtra, ascertaining the inclinations of his son and knowing that Fate is inevitable, did what I have said. Vidura, however, that foremost of intelligent men, approved not his brother's words and spoke thus, 'I approve not, O king, of this command of thine. Do not act so. I fear, this will bring about the destruction of our race. When thy sons lose their unity, dissension will certainly ensue amongst them. This I apprehend, O king, from this match at dice.'
+
+"Dhritarashtra said,--'If Fate be not hostile, this quarrel will not certainly grieve me. The whole universe moveth at the will of its Creator, under the controlling influence of Fate. It is not free. Therefore, O Vidura, going unto king Yudhishthira at my command, bring thou soon that invincible son of Kunti.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

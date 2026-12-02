@@ -30,6 +30,11 @@ title_full = "015 वेदव्यासजीकी आज्ञासे अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "At the very sight, O tiger among men, of those two rishis possessed of splendour like that of fire, Dhananjaya quickly resolved to withdraw his celestial shaft.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वैव नरशार्दूल तावग्निसमतेजसौ ।  
@@ -65,6 +70,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Joining his hands, he addressed those rishis, saying, ‘I used this weapon, saying, "Let it neutralise the (enemy's) weapon!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच भरतश्रेष्ठ तावृषी प्राञ्जलिस्तदा।  
@@ -87,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If I withdraw this high weapon, Drona's son of sinful deeds will then, without doubt, consume us all with the energy of his weapon. Ye two are like gods!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदत्र हितमस्माकं लोकानां चैव सर्वथा।  
@@ -108,6 +123,13 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth you to devise some means by which our welfare as also that of the three worlds may be secured!'
+
+Having said these words Dhananjaya withdrew his weapon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +206,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The withdrawal of that weapon by the gods themselves in battle is exceedingly difficult.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचारी व्रती चापि दुरवापमवाप्य तत्।  
@@ -203,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Not excepting the great Indra himself, there was nobody save the son of Pandu, who was capable of withdrawing that high weapon after it had once been let off. That weapon was born of Brahma energy. No person of uncleansed soul can bring it back after it is once let off. Only one that leads the life of a brahmacari can do it. If one who has not practised the vow of brahmacarya seeks to bring it back after having shot it, it strikes off his own head and destroys him with all his equipments. Arjuna was a brahmacari and an observer of vows. Having obtained that almost unobtainable weapon, he had never used it even when plunged into situations of the greatest danger. Observant of the vow of truth, possessed of great heroism, leading the life of a brahmacari, the son of Pandu was submissive and obedient to all his superiors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +276,13 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was for this that he succeeded in withdrawing his weapon.
+
+Drona's son, beholding those two rishis standing before him, could not by his energy withdraw his own terrible weapon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशक्तः प्रतिसंहारे परमास्त्रस्य संयुगे।  
@@ -263,6 +302,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unable to withdraw the high weapon in battle, Drona's son, O king, with a cheerless heart, said unto the island-born rishi these words, ‘Threatened by a great danger, and desirous of protecting my life, I let off this weapon, through fear of Bhimasena, O sage! This Bhimasena of false behaviour, acted sinfully, O holy one, while slaying the son of Dhritarashtra in battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +354,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this, O regenerate one, that of uncleansed soul as I am I let off this weapon. I dare not, however, withdraw it now. Having inspired this irresistible and celestial weapon with the energy of fire, I let it off for the destruction of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः सृष्टमिदं ब्रह्मन् मयास्त्रमकृतात्मना।  
@@ -329,6 +378,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Contrived for the destruction of the Pandavas, that weapon, therefore, will take away the lives of all the sons of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +429,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O regenerate one, I have, in wrath, done this sinful deed. I invoked this weapon in battle for the destruction of the Pandavas.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतं पापमिदं ब्रह्मन् रोषाविष्टेन चेतसा।  
@@ -400,6 +459,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vyasa said, "Pritha's son Dhananjaya, O child, was acquainted with the weapon called brahmashira. Neither from wrath, nor for thy destruction in battle, did he shoot this weapon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रं ब्रह्मशिरस्तात विद्वान् पार्थो धनंजयः।  
@@ -419,6 +483,11 @@ _व्यासजीने कहा—_ तात! कुन्तीपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arjuna, on the other hand, used it for baffling thy weapon. He has again withdrawn it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +509,11 @@ _व्यासजीने कहा—_ तात! कुन्तीपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having obtained even the brahmastra through thy sire's instructions, the mighty-armed Dhananjaya did not fall off from a kshatriya's duties. Arjuna is possessed of such patience, and such honesty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मास्त्रमप्यवाप्यैतदुपदेशात् पितुस्तव ।  
@@ -459,6 +533,11 @@ _व्यासजीने कहा—_ तात! कुन्तीपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is, besides, conversant with every weapon, Why dost thou seek to compass the destruction of such a person with all his brothers? That region where the weapon called brahmashira is baffled by another high weapon suffers a drought for twelve years, for the clouds do not pour a drop of water there for this period. For this reason, the mighty-armed son of Pandu, although he had the power, would not, from desire of doing good to living creatures, baffle thy weapon with his. The Pandavas should be protected; thy own self should be protected; the kingdom also should be protected. Therefore, O thou of mighty arms, withdraw this celestial weapon of thine. Dispel this wrath from thy heart and let the Pandavas be safe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -480,6 +559,11 @@ _व्यासजीने कहा—_ तात! कुन्तीपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The royal sage Yudhishthira never desires to win victory by perpetrating any sinful act. Give unto these that gem which is on thy head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रं ब्रह्मशिरो यत्र परमास्त्रेण वध्यते।  
@@ -499,6 +583,11 @@ _व्यासजीने कहा—_ तात! कुन्तीपु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking that, the Pandavas will in return grant thee thy life!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +635,11 @@ _व्यासजीने कहा—_ तात! कुन्तीपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drona's son said, "This my gem is more valuable than all the wealth that has ever been earned by the Pandavas and the Kauravas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरोषस्तव चैवास्तु पार्थाः सन्तु निरामयाः।  
@@ -591,6 +685,11 @@ _व्यासजीने कहा—_ तात! कुन्तीपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If this gem is worn, the wearer ceases to have any fear from weapons or disease or hunger!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवैर्यानि रत्नानि यच्चान्यत् कौरवैर्धनम्।  
@@ -611,6 +710,11 @@ _अश्वत्थामा बोला—_ पाण्डवोंने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He ceases to have any fear of gods and danavas and nagas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमाबध्य भयं नास्ति शस्त्रव्याधिक्षुधाश्रयम्।  
@@ -630,6 +734,11 @@ _अश्वत्थामा बोला—_ पाण्डवोंने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His apprehensions from rakshasas as also from robbers will cease. Even these are the virtues of this gem of mine. I cannot, by any means, part with it. That, however, O holy one, which thou sayest, should be done by me. Here is this gem.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -653,6 +762,11 @@ _अश्वत्थामा बोला—_ पाण्डवोंने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here is myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्तु मे भगवानाह तन्मे कार्यमनन्तरम्।  
@@ -674,6 +788,13 @@ _अश्वत्थामा बोला—_ पाण्डवोंने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This blade of grass (inspired into a fatal weapon) will, however, fall into the wombs of the Pandava women, for this weapon is high and mighty, and incapable of being frustrated. O regenerate one, I am unable to withdraw it, having once let it off. I will now throw this weapon into the wombs of the Pandava women. As regards thy commands in other respects, O holy one, I shall certainly obey them."
+
+Vyasa said, "Do then this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -700,6 +821,11 @@ _अश्वत्थामा बोला—_ पाण्डवोंने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not, however, entertain any other purpose, O sinless one! Throwing this weapon into the wombs of the Pandava women, stop thyself."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कुरु न चान्या तु बुद्धिः कार्या त्वयानघ।  
@@ -724,6 +850,11 @@ _व्यासजीने कहा—_ अनघ! अच्छा, ऐसा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaishampayana continued, "The son of Drona, having heard these words of the island-born, threw that uplifted weapon into the wombs of the Pandava women."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

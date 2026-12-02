@@ -29,6 +29,11 @@ title_full = "007 कौरवपक्षके जीवित योद्ध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'When all the foremost of my warriors, O Sanjaya have perished, I do not think that the remnant of my army will not perish!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मामकस्यास्य सैन्यस्य हृतोत्सेकस्य संजय।  
@@ -54,6 +59,11 @@ _धृतराष्ट्रने कहा—_ संजय! प्रध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When those two heroes, those two mighty bowmen, those two foremost of the Kurus, Bhishma and Drona, have been slain, what use can I any longer have with life? I cannot also brook the death of Radha's son, that ornament of battle, the might of whose arms was as great as that of 10,000 elephants!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ हि वीरौ महेष्वासौ मदर्थे कुरुसत्तमौ।  
@@ -78,6 +88,11 @@ _धृतराष्ट्रने कहा—_ संजय! प्रध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of speakers, tell me now, O Suta, who are yet alive in my army after the death of all the foremost heroes! Thou hast told me the names of those that have fallen. It seems, however, to me that those who are still alive are almost all dead!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +124,11 @@ _धृतराष्ट्रने कहा—_ संजय! प्रध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'That hero O king, to whom Drona, that foremost of brahmanas, imparted many blazing, celestial, and mighty weapons of the four kinds, that mighty car-warrior, possessed of skill and lightness of hands, that hero of firm grasp, strong weapons, and powerful shafts, that high-souled son of Drona, capable of shooting to a great distance, is still on the field, desirous of battling for thy sake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +227,11 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That dweller of the Anarta country, that son of Hridika, that mighty car-warrior, that foremost one among the Satwatas, that chief of the Bhojas, Kritavarma, accomplished in arms, is on the field, desirous of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनर्तवासी हृदिकात्मजोऽसौ  
@@ -234,6 +259,11 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Artayana's son, dauntless in battle, that first of warriors, that foremost of all yet on thy side, he, that abandoned his own sister's sons, the Pandavas, for making his own words true, that hero endued with great activity who promised in the presence of Yudhishthira that he would in battle depress the proud spirit of Karna, that invincible Shalya, who is equal unto Sakra himself in energy, is still on the field, desirous of battling for thy sake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +298,11 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Accompanied by his own force consisting of Ajaneyas, Saindhavas, mountaineers, dwellers of riparian regions, Kambojas, and Vanayus, the king of the Gandharas stayeth on the field, desirous of battling for thy sake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजानेयैः सैन्धवैः पर्वतीयै-  
@@ -297,6 +332,11 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sharadvata's son called Gautama, O king, endued with mighty arms and capable of fighting with diverse weapons in diverse beautiful ways, taking up a beautiful and large bow capable of bearing great strain, stayeth on the field, desirous of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +386,11 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That mighty car-warrior, the son of the ruler of the Kaikeyas, riding on a goodly car equipped with standard and goodly steeds, stayeth on the field, O chief of Kuru's race, for battling for thy sake. Thy son also, that foremost of heroes in Kuru's race, Purumitra, O king, riding on his car possessed of the effulgence of fire or the Sun, stayeth on the field, like the Sun himself shining brilliantly in the cloudless firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा सुतस्ते ज्वलनार्कवर्णं  
@@ -369,6 +414,11 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana also, endued with great energy, in the midst of an elephant force and accompanied by many foremost of combatants, stayeth on his car adorned with gold, desirous of engaging in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +444,11 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the midst of many kings, that foremost of men, possessed of the splendour of a lotus, looked resplendent in his beautiful armour of gold like a fire with little smoke or the Sun emerged from the clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजमध्ये पुरुषप्रवीरो  
@@ -417,6 +472,11 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So also thy sons Sushena, armed with sword and shield, and the heroic Satyasena, are staying with Citrasena, their hearts full of joy and themselves desirous of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +509,11 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with modesty, the Bharata princes Citrayudha, Srutavarman, and Jaya, Dala, and Satyavrata, and Dussala, all of whom are possessed of great might, stay on the field, desirous of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +552,11 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The ruler of the Kaitavyas, that prince proud of his courage, and capable of fearlessly careering in battle and slaying his foes, possessing foot-soldiers and cavalry, and elephants and cars, stayeth on the field, desirous of battling for thy sake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैतव्यानामधिपः शूरमानी  
@@ -516,6 +586,11 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The heroic Srutayu and Srutayudha, and Citrangada and Citravarman, those foremost of men, those proud warriors capable of smiting effectually and possessed of sureness of aim, stay on the field, desirous of battle. The high-souled Satyasandha, the son of Karna, stayeth on the field, desirous of battle. Two other sons of Karna, possessing a knowledge of high weapons and endued with great lightness of hands, are both staying, O king, at the head of forces that are large and incapable of being pierced by warriors of little energy, desirous of battling for thy sake.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +628,13 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accompanied by these heroes and by many other foremost of warriors, O king, that are possessed of immeasurable might, the Kuru king (Duryodhana) is staying like a second Indra in the midst of his elephant division in expectation of victory!'
+
+"Dhritarashtra said, 'Thou hast told me duly all that are alive both amongst us and the foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -615,6 +697,11 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From this I plainly see on which side the victory will be. Indeed, it may be inferred from the facts.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आख्याता जीवमाना येऽपरे सैन्या यथायथम्।  
@@ -646,6 +733,11 @@ _धृतराष्ट्रने कहा—_ संजय! अपने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana continued, "While saying this, Dhritarashtra the son of Ambika, having learnt that only a small portion of his army was alive, for all his foremost of warriors had died, felt his heart to be exceedingly agitated by grief. The king swooned away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवन्नेव तदा धृतराष्ट्रोऽम्बिकासुतः।  
@@ -674,6 +766,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Partially restored to his senses, he addressed Sanjaya, saying, 'Wait for a moment!' And the king said, 'O son, having heard of this dire calamity, my heart is greatly agitated. My senses are being stupefied, and my limbs are about to be paralysed!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -708,6 +805,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words, Dhritarashtra the son of Ambika, that lord of earth, lost his senses and fell down on the earth."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

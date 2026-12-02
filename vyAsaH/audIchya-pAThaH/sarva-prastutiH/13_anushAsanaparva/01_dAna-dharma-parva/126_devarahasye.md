@@ -79,6 +79,13 @@ _भगवान् विष्णु बोले—_ इन्द्र! ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'The chief of the deities, Indra, after the Pitri has ceased to speak, addressed the puissant Hari, saying, 'O Lord, what are those acts by which thou becomest gratified? How, indeed, do men succeed in gratifying thee?'
+
+"Vishnu said, "That which I greatly hate is the detraction of Brahmanas; without doubt, if the Brahmanas are worshipped, I regard myself worshipped. All superior Brahmanas should always be saluted with reverence, after feeding them with hospitality. One should reverence one's own feet also (in the evening). I am gratified with men who act in this way, as also with those who worship and make offerings to the whirl that is noticeable on cowdung (when it first drops from the cow).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्याभिवाद्या विप्रेन्द्रा भुक्त्वा पादौ तथात्मनः।  
@@ -99,6 +106,11 @@ _भगवान् विष्णु बोले—_ इन्द्र! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who behold a Brahmana that is a dwarf in stature, or a boar that has just risen from water and that bears on his head a quantity of mud taken up from the bank, have never to meet with any evil. They become freed from every sin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +141,11 @@ _भगवान् विष्णु बोले—_ इन्द्र! ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man who worships every day the Aswattha (Ficus religiosa) and the substance called Gorochana and the cow, is regarded as worshipping the whole universe with the deities and Asuras and human beings. Verily, staying within these, I accept, in my own form, the worship that is offered to them. The worship that is offered to these is the worship offered to me. This has been so as long as the worlds have been created. Those men of little understanding that worship me in a different way worship me in vain, for the worship of that kind I never accept.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थं रोचनां गां च पूजयेद् यो नरः सदा॥५॥  
@@ -154,6 +171,15 @@ _भगवान् विष्णु बोले—_ इन्द्र! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, the worship of other kinds is not at all gratifying to me.' [^g13_13_126_2_n1]
+
+[^g13_13_126_2_n1]: The commentator explains that when evening comes, one should respectfully salute one's own feet. This custom has certainly died out in Bengal. A whirl is certainly observable on cowdung when it first drops from the cow; but the practice of making offering to it has also died out.
+
+"Indra said, 'Why dost thou applaud the circular marks on cowdung, the feet, the boar, the Brahmana that is a dwarf in stature, and mud raised up from the soil? It is thou who createst and it is thou who destroyest them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +286,11 @@ _इन्द्रने पूछा—_ भगवन्! आप चक्र,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the eternal nature of all mortal or transitory things:'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रहस्य ततो विष्णुरिदं वचनमब्रवीत्।  
@@ -281,6 +312,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Hearing these words of Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +364,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vishnu smiled a little and then said, 'It was with my circular disc that the Daityas were slain. It was with my two feet that the world was covered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐन्द्रीं संध्यामुपासित्वा आदित्याभिमुखः स्थितः।  
@@ -347,6 +388,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Assuming the form of a boar I slew Hiranyaksha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +419,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Assuming the form of a dwarf I conquered (the Asura) king Vali.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयतां परमं गुह्यं मानुषाणां सुखावहम्।  
@@ -393,6 +444,17 @@ _बलदेवजीने कहा—_ जो मनुष्योंको
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those high-souled men who worship these gratify me. Verily, they who worship me in these forms never meet with discomfiture. If one beholding a Brahmana leading the Brahmacharya mode of life arrived at one's house, offers unto him the first portion of one's food that belongs as of right to a Brahmana, and eats what remains thereafter, one is regarded as eating Amrita. If one, after adoring the morning twilight, stands with face directed towards the sun, one reaps the merit that attaches to the performance of ablutions in all tirthas and becomes cleansed of all sins. Ye Rishis possessed of wealth of penances, I have told you in details what constitutes a great mystery. On what else shall I discourse unto you? Tell me your doubts.'
+
+"Baladeva said, 'Listen now to another great mystery that is fraught with happiness to men. Ignorant persons, unacquainted with it, meet with much distress at the hands of other creatures. That man who, rising at early dawn, touches a cow, ghee, and curds, as also mustard seeds and the larger variety thereof called Priyangu, becomes cleansed of all sins. As regards Rishis possessed of wealth of penances, they always avoid all creatures both before and behind, as also all that is impure while performing Sraddhas. [^g13_13_126_5_n1]
+
+[^g13_13_126_5_n1]: The second line seems to be unintelligible The reading I take is Sraddheshu and not Schidreshu.
+
+"The deities said, 'If a person, taking a vessel of copper, filling it with water, and facing the east, resolves upon a fast or the observance of a particular vow, the deities become gratified with him and all his wishes become crowned with success. By observing fasts, or vows in any other way, men of little understandings gain nothing. In uttering the resolution about the observance of fasts and in making offerings to the deities, the use of a vessel of copper is preferable. In presenting the offerings to the deities, in (giving and accepting) alms, in presenting the ingredients of the Arghya and in offering oblations of water mixed with sesame seeds to the Pitris, a vessel of copper should be used. By doing these acts in any other way, one acquires little merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कल्य उत्थाय यो मर्त्यः स्पृशेद् गां वै घृतं दधि।  
@@ -412,6 +474,11 @@ _बलदेवजीने कहा—_ जो मनुष्योंको
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even these mysteries have been laid down relating to how the deities are gratified.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +532,13 @@ _देवता बोले—_ मनुष्य जलसे भरा ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g13_13_126_6_n1]
+
+[^g13_13_126_6_n1]: Vows and fasts, &c., should be observed after the Sankalpa or Resolution to that effect has been formally enunciated. Even a plunge in a piece of sacred water cannel be productive of merit unless the Sankalpa has been formally enunciated. The Sankalpa is the enunciation of the purpose for which the act is performed as also of the act that is intended to be performed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतास्तस्य तुष्यन्ति कामिकं चापि सिध्यति।  
@@ -486,6 +560,11 @@ _देवता बोले—_ मनुष्य जलसे भरा ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dharma said, 'The offerings made in all rites in honour of the deities and in those in honour of the Pitris should never be given away to a Brahmana that has accepted service under the king, or that rings the bell or attends to subsidiary duties in acts of worship or at Sraddhas, or that keeps kine, or that is engaged in trade, or that follows some art as a profession, or that is an actor, or that quarrels with friends or that is destitute of Vedic studies, or that marries a Sudra woman. The performer of the Sraddha who gives away such offerings unto such a Brahmana falls away from prosperity and multiplies not his race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +595,15 @@ _देवता बोले—_ मनुष्य जलसे भरा ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He fails, again, to gratify his Pitris by doing such an act. From the house of that person whence a guest returns unsatisfied, the Pitris, the deities, and the sacred fires, all return disappointed in consequence of such treatment of the guest. That man who does not discharge the duties of hospitality towards the guest arrived at his abode, comes to be regarded as equally sinful with those that are slayers of women or of kine, that are ungrateful towards benefactors, that are slayers of Brahmanas, or that are violators of the beds of their preceptors.' [^g13_13_126_7_n1]
+
+[^g13_13_126_7_n1]: Vrishalipati literally means the husband of a Sudra woman. By actually marrying a woman of the lowest order, by marrying before the elder brother, by marrying a girl that has attained to puberty, and by certain other acts, a Brahmana comes to be regarded as a Vrishalipati.
+
+"Agni said, 'Listen ye with concentrated attention. I shall recite the demerits of that man of wicked understanding who lifts up his feet for striking therewith a cow or a highly blessed Brahmana or a blazing fire. The infamy of such a man spreads throughout the world and touches the confines of heaven itself. His Pitris become filled with fear. The deities also become highly dissatisfied on his account.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +667,11 @@ _धर्मने कहा—_ ब्राह्मण यदि राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great energy, Fire refuses to accept the libations poured by him. For a hundred lives he has to rot in hell. He is never rescued at any time. One should, therefore, never touch a cow with one's feet, or a Brahmana of high energy, or a blazing fire, if one is endued with faith and desires one's own good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीघ्नैर्गोघ्नैः कृतघ्नैश्च ब्रह्मघ्नैर्गुरुतल्पगैः ।  
@@ -640,6 +733,11 @@ _अग्नि बोले—_ जो दुर्बुद्धि मन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These are the demerits declared by me of one who lifts up one's feet towards these three.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवं स्पृशत्यशब्दोऽस्य त्रस्यन्ति पितरश्च वै ॥ ३० ॥  
@@ -669,6 +767,11 @@ _अग्नि बोले—_ जो दुर्बुद्धि मन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Viswamitra said, 'Listen to a high mystery that is unknown to the generality of men and that is connected with religion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजन्मनां शतं चैव नरके पच्यते तु सः।  
@@ -690,6 +793,15 @@ _अग्नि बोले—_ जो दुर्बुद्धि मन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who offers the Pitris rice boiled in sugared milk, sitting with face directed to the south at noontide in the shade caused by an elephant's body, in the month of Bhadrapada, under the constellation Magha, acquires great merits. Listen to what those merits are. The man who makes such an offering to the Pitris under such circumstances, is regarded as performing a great Sraddha each year for thirteen years in succession.' [^g13_13_126_9_n1]
+
+[^g13_13_126_9_n1]: Kutapa is the hour about noontide. The shade of the elephant's body implies a particular instant of time that is regarded as very favourable for the Sraddha. The man that performs such a Sraddha is regarded as acquiring the merits attaching to Sraddhas regularly performed for thirteen years.
+
+"The kine said, 'That man becomes cleansed of all his sins who adores a cow with these Mantras, viz., 'O Vahula, O Samanga, O thou that art fearless everywhere, O thou that art forgiving and full of auspiciousness, O friend, O source of all plenty, in the region of Brahman, in days of yore, thou wert present with thy calf in the sacrifice of Indra, the wielder of the thunderbolt. Thou tookest thy station in the firmament and in the path of Agni.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -768,6 +880,11 @@ _विश्वामित्र बोले—_ देवताओ! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The deities with Narada among them adored thee on that occasion by calling thee Sarvamsaha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुले समंगे ह्यकुतोऽभये च  
@@ -804,6 +921,11 @@ _गौओंने कहा—_ पूर्वकालमें ब्रह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such man attains to the region of Purandara. He acquires, besides, the merits that attach to kine, and the splendour of Chandramas also. Such a man becomes freed from every sin, every fear, every grief. At the end, he obtains residence in the happy region of the Thousand-eyed Indra!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -883,6 +1005,13 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'After this, the highly blessed and celebrated seven Rishis, with Vasishtha at their head, rose and circumambulating the Lotus-born Brahman, stood around him with hands joined in reverence. Vasishtha, that foremost of all persons conversant with Brahma, became their spokesman and asked this question that is beneficial to every creature, but especially so to Brahmanas and Kshatriyas, 'By doing what acts may men of righteous conduct who are, however, destitute of the good of this world, succeed in acquiring merits attaching to sacrifices?' Hearing this question of theirs, the Grandsire Brahman began to say what follows.'
+
+"Brahman said, 'Excellent is this question, ye highly blessed ones! It is at once auspicious and high and fraught with a mystery. This question that ye have put is subtil and is fraught with high benefit to mankind. Ye Rishis possessed of wealth of penances, I shall recite everything to you in detail.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -972,6 +1101,11 @@ _ब्रह्माजी बोले—_ महान् भाग्यश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do ye listen with attention to what I say as to how men acquire the merits attaching to sacrifices (even when they are unable to perform them through poverty.) In the lighted fortnight of the month of Pausha, when the constellation Rohini is in conjunction, if one, purifying oneself by a bath, lies under the cope of heaven, clad in a single piece of raiment, with faith and concentrated attention, and drinks the rays of the moon, one acquires the merits that attach to the performance of great sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयतां सर्वमाख्यास्ये निखिलेन तपोधनाः।  
@@ -1021,6 +1155,11 @@ _ब्रह्माजी बोले—_ महान् भाग्यश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye foremost of regenerate persons, this is a high mystery that I declare unto you in reply to your questions, ye that are possessed of insight into the subtil truths of all topics of enquiry.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

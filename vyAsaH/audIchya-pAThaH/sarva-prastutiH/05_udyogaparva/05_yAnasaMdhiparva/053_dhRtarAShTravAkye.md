@@ -30,6 +30,11 @@ title_full = "053 कौरवसभामें धृतराष्ट्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Endued with great prowess and eager for victory, even as the sons themselves of Pandu are, so are their followers, who are all resolved to sacrifice their lives and determined to win victory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव पाण्डवाः सर्वे पराक्रान्ता जिगीषवः।  
@@ -55,6 +60,11 @@ _धृतराष्ट्र बोले—_ संजय! जैसे स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even thou, O son, hast told me of my mighty enemies, viz., the kings of the Panchalas, the Kekayas, the Matsyas, and the Magadhas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेव हि पराक्रान्तानाचक्षीथाः परान् मम।  
@@ -74,6 +84,11 @@ _धृतराष्ट्र बोले—_ संजय! जैसे स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, again, who at his will can bring under his subjection all the three worlds with Indra at their head, even that Creator of the universe, the mighty Krishna is bent on giving victory upon the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +121,11 @@ _धृतराष्ट्र बोले—_ संजय! जैसे स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards Satyaki, he acquired in no time the whole science of arms from Arjuna. That scion of Sini's race will stand on the battle-field, shooting his shafts like husbandmen sowing seeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समस्तामर्जुनाद् विद्यां सात्यकिः क्षिप्रमाप्तवान्।  
@@ -132,6 +152,11 @@ _धृतराष्ट्र बोले—_ संजय! जैसे स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The prince of Panchala, Dhristadyumna, that mighty car-warrior of merciless deeds, acquainted with all superior weapons, will fight with my host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नश्च पाञ्चाल्यः क्रूरकर्मा महारथः।  
@@ -153,6 +178,11 @@ _धृतराष्ट्र बोले—_ संजय! जैसे स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Great is my fear, O child from the wrath of Yudhishthira, from the prowess of Arjuna, and from the Twins and Bhimasena. When those lords of men will, in the midst of my army, spread their superhuman net of arrows, I fear my troops will not come out of it. It is for this, O Sanjaya, that I weep. That son of Pandu, Yudhishthira, is handsome, endued with great energy, highly blessed, possessed of Brahma force, intelligent, of great wisdom, and virtuous soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +218,11 @@ _धृतराष्ट्र बोले—_ संजय! जैसे स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having allies and counsellors, united with persons ready for battle, and possessing brothers and father-in-law who are all heroes and mighty car-warriors, that tiger among men, the son of Pandu, is also endued with patience, capable of keeping his counsels, compassionate, modest, of powers incapable of being baffled, possessed of great learning, with soul under proper control, ever waiting upon the aged, and subdued senses; possessed thus of every accomplishment, he is like unto a blazing fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +261,11 @@ _धृतराष्ट्र बोले—_ संजय! जैसे स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What fool, doomed to destruction and deprived of sense, will jump, moth-like, into that blazing and irresistible Pandava fire! Alas, I have behaved deceitfully towards him. The king, like unto a fire of long flames, will destroy all my foolish sons in battle without leaving any alive. I, therefore, think that it is not proper to fight with them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तनुरुद्धः शिखी राजा मिथ्योपचरितो मया।  
@@ -259,6 +299,11 @@ _धृतराष्ट्र बोले—_ संजय! जैसे स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye Kauravas, be ye of the same mind. Without doubt, the whole race of Kuru will be destroyed, in case of hostilities being waged. This appears to me very clearly, and if we act accordingly, my mind may have peace. If war with them doth not seem beneficial to you, then we will strive to bring about peace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैरयुद्धं साधु मन्ये कुरवस्तन्निबोधत।  
@@ -280,6 +325,11 @@ _धृतराष्ट्र बोले—_ संजय! जैसे स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira will never be indifferent when he sees us distressed, for he censures me only as the cause of this unjust war.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -30,6 +30,11 @@ title_full = "211 संसारचक्र और जीवात्माक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'All immobile and mobile beings, distributed into four classes, have been said to be of unmanifest birth and unmanifest death. Existing only in the unmanifest Soul, the Mind is said to possess the attributes of the unmanifest. As a vast tree is ensconced within a small unblown Aswattha flower and becomes observable only when it comes out, even so birth takes place from what is unmanifest. A piece of iron, which is inanimate, runs towards a piece of loadstone. Similarly, inclinations and propensities due to natural instincts, and all else, run towards the Soul in a new life. Indeed, even as those propensities and possessions born of Ignorance and Delusion, and inanimate in respect of their nature, are united with Soul when reborn, after the same manner, those other propensities and aspirations of the Soul that have their gaze directed towards Brahma become united with it, coming to it directly from Brahma itself. Neither earth, nor sky, nor heaven, nor things, nor the vital breaths, nor virtue and vice, nor anything else, existed before, save the Chit-Soul. Nor have they any necessary connection with even the Chit-Soul defiled by Ignorance. The Soul is eternal. It is indestructible. It occurs in every creature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्विधानि भूतानि स्थावराणि चराणि च।  
@@ -99,6 +104,11 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is the cause of the Mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्वदव्यक्तजा भावाः कर्तुः कारणलक्षणाः।  
@@ -145,6 +155,11 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is without attributes, This universe that we perceive hath been declared (in the Vedas) to be due to Ignorance or Delusion. The Soul's apprehensions of form, etc., are due to past desires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वं नित्यं सर्वगतं मनोहेतुमलक्षणम्।  
@@ -165,6 +180,11 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Soul, when it becomes endued with those causes (viz., desire), is led to the state of its being engaged in acts. In consequence of that condition (for those acts again produce desires to end in acts anew and so on),--this vast wheel to existence revolves, without beginning and without end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्कारणैर्हि संयुक्तं कार्यसंग्रहकारकम् ।  
@@ -184,6 +204,11 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Unmanifest, viz., the Understanding (with the desires), is the nave of that wheel. The Manifest (i.e., the body with the senses) constitutes its assemblage of spokes, the perceptions and acts from its circumference. Propelled by the quality of Rajas (Passion), the Soul presides over it (witnessing its revolutions).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +256,11 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like oilmen pressing oilseeds in their machine, the consequences born of Ignorance, assailing the universe (of creatures) which is moistened by Rajas, press or grind it in that wheel. In that succession of existences, the living creature, seized by the idea of Self in consequence of desire, engages itself in acts. In the union of cause and effect, those acts again become (new causes). Effects do not enter into causes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्म तत् कुरुते तर्षादहंकारपरिग्रहात्।  
@@ -250,6 +280,11 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nor do causes enter into effects. In the production of effects, Time is the Cause. The primordial essences (eight in number as mentioned before), and their modifications six-(teen in number), fraught with causes, exists in a state of union, in consequence of their being always presided over by the Soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +338,11 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like dust following the wind that moves it, the creature-Soul, divested of body, but endued still with inclinations born of Passion and Darkness and with principles of causes constituted by the acts of the life that is over, moves on, following the direction that the Supreme Soul gives it. The Soul, however, is never touched by those inclinations and propensities. Nor are these touched by the Soul that is superior to them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजसैस्तामसैर्भावैर्युतो हेतुबलान्वितः ।  
@@ -329,6 +369,11 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wind, which is naturally pure, is never stained by the dust it bears away. As the wind is truly separate from the dust it bears away, even so, the man of wisdom should know, is the connection between that which is called existence or life and the Soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तैः स्पृश्यते भावैर्न ते तेन महात्मना।  
@@ -348,6 +393,11 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No one should take it that the Soul, in consequence of its apparent union with the body and the senses and the other propensities and beliefs and unbeliefs, is really endued therewith as its necessary and absolute qualities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +419,11 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the other hand, the Soul should be taken as existing in its own nature. Thus did the divine Rishi solve the doubt that had taken possession of his disciple's mind. Notwithstanding all this, people depend upon means consisting of acts and scriptural rites for casting off misery and winning happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संदेहमेतमुत्पन्नमच्छिनद् भगवानृषिः ।  
@@ -388,6 +443,11 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeds that are scorched by fire do not put forth sprouts. After the same manner, if everything that contributes to misery be consumed by the fire of true knowledge, the Soul escapes the obligation of rebirth in the world.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

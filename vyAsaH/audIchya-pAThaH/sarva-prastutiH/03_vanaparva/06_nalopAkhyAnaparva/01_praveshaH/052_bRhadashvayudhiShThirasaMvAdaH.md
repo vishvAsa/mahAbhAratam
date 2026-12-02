@@ -94,6 +94,15 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Nalopakhyana Parva)
+
+Janamejaya said, "When the high-souled Partha went to Indra's region for obtaining weapons, what did Yudhishthira and the other sons of Pandu do?"
+
+Vaisampayana said, "When the high-souled Partha went to Indra's region for obtaining weapons, those bulls of the Bharata race continued to dwell with Krishna in (the woods of) Kamyaka. One day, those foremost of the Bharatas, afflicted with grief, were seated with Krishna on a clean and solitary sward.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिदेकान्ते विविक्त इव शाद्वले।  
@@ -128,6 +137,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Grieving for Dhananjaya, overwhelmed with sorrow, their voices were choked with weeping. Tortured by Dhananjaya's absence, grief afflicted them equally.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +188,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And filled with sorrow at their separation from Arjuna and at the loss of their kingdom, the mighty-armed Bhima among them addressed Yudhishthira, saying, "That Bull of the Bharata race, Arjuna, O great king, on whom depend the lives of Pandu's sons, and on whose death the Panchalas as also ourselves with our sons and Satyaki and Vasudeva are sure to die, hath gone away at thy behest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् विनष्टे पाञ्चालाः सह पुत्रैस्तथा वयम्।  
@@ -193,6 +212,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What can be sadder than this that the virtuous Vibhatsu hath gone away at thy command, thinking of his many griefs?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +238,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Depending upon the might of that illustrious hero's arms, regard our foes as already vanquished in battle, and the whole earth itself as already acquired by us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य बाहू समाश्रित्य वयं सर्वे महात्मनः।  
@@ -233,6 +262,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was for the sake of that mighty warrior that I refrained from sending to the other world all the Dhartarashtras along with the Suvalas, in the midst of the assembly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +289,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 अमुं लोकं परलोकम् ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यस्य प्रभावान्न मय इत्यत्र प्रभावात् सामवचनसामर्थ्यात् अमुं लोकं परलोकम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -264,6 +303,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Gifted with might of arms, and supported by Vasudeva, we have to suppress the wrath that hath been roused in us, because thou art the root of that wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +319,12 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 ‘हम सब लोग बाहुबलसे सम्पन्न हैं और भगवान् वासुदेव हमारे रक्षक हैं तो भी हम आपके कारण अपने उठे हुए क्रोधको चुपचाप सह लेते हैं॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शैक्यया वीरघातिन्या इत्यत्र शैक्यया शिक्यसम्बन्धिन्या शिक्योपरि बद्ध्वा स्थापितेत्यर्थः । ऽभारयष्टिस्तदालम्बः शिक्यं काचऽ इत्यभिधानात् ।  
+सहामहे भवन्मूलम् इत्यत्र भवन्मूलं भवानेव मूलं यथा भवति तथा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -284,6 +334,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, with Krishna's help, slaying our foes headed by Karna, we are able to rule the entire earth (thus) conquered by our own arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +360,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with manliness, we are yet overwhelmed with calamities, in consequence of thy gambling vice, while the foolish null of Dhritarashtra are growing stronger with the tributes (gathered from dependent kings).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवतो द्यूतदोषेण सर्वे वयमुपप्लुताः।  
@@ -320,6 +380,14 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 अहीनपौरुषा अपि वयम् उपप्लुताः कृताः । ये बाला मूर्खाः दुर्योधनादयस्ते बलिभिः सामन्तदत्तैर्धनैर्बलवत्तराः कृताः ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अवप्लुताः अधः पातिताः ।
+
+समभावयदच्युत इत्यत्र समभावयत् सम्भावयामास ।  
+मास्मन् विनशनः पथ इत्यत्र विनशनः विशेषेण नशनं नाशो यस्मात् स विनशनः मा भूरिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -329,6 +397,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O mighty monarch, it behoveth thee to keep in view the duties of the Kshatriya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +429,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O great king, it is not the duty of a Khsatriya to live in the woods. The wise are of the opinion that to rule is the foremost duty of a Kshatriya. O king, thou art conversant with Kshatriya morality. Do not, therefore, deviate from the path of duty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्यमेव परं धर्मं क्षत्रियस्य विदुर्बुधाः।  
@@ -381,6 +459,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Turning away from the woods, let us, summoning Partha and Janardana, slay, O king, the sons of Dhritarashtra, even before the twelve years are complete.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राग् द्वादशसमा राजन् धार्तराष्ट्रान् निहन्महि।  
@@ -402,6 +485,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O illustrious monarch O king of kings, even if these Dhartarashtras be surrounded by soldiers in array of battle, I shall send them to the other world by dint of might alone. I shall slay all the sons of Dhritarashtra along with the Sauvalas, indeed, Duryodhana, Karna, and any one else that will fight with me. And after I shall have slain all our foes, thou mayst come back unto the woods. By acting thus, O king, no fault will be thine. (Or if any sin be thine), O represser of foes, O mighty monarch, washing it off, O sire, by various sacrifices, we may ascend to a superior heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +521,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such a consummation may come to pass, if our king proveth not unwise or procrastinating. Thou art, however, virtuous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया प्रशमिते पश्चात् त्वमेष्यसि वनात् पुनः।  
@@ -458,6 +551,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily the deceitful should be destroyed by deceit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +592,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 बालिशः बालवद्वृथाहठी दीर्घसूत्रः चिरकारी ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऽदीर्घसूत्रश्चिरक्रियऽ इत्यभिधानात् दीर्घसूत्रः चिरेण कार्यकारी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -503,6 +606,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To slay the deceitful by deceit, is not regarded as sinful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +632,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, it is, also said by those versed in morality that one day and night is, O great prince, equal unto a full year.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा भारत धर्मेषु धर्मज्ञैरिह दृश्यते।  
@@ -543,6 +656,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Veda text also, exalted one, is often heard, signifying that a year is equivalent to a day when passed in the observance of certain difficult vows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +687,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of unfading glory, if the Vedas are an authority with thee, regard thou the period of a day and something more as the equivalent of thirteen years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वेदाः प्रमाणास्ते दिवसादूर्ध्वमच्युत।  
@@ -588,6 +711,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O represser of foes, this is the time to slay Duryodhana with his adherents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -642,6 +770,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Else, O king, he will beforehand bring the whole earth obedient to his will.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तं देशं प्रपश्यामि यत्र सोऽस्मान् सुदुर्जनः।  
@@ -683,6 +816,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of monarchs, all this is the result of thy addiction to gambling.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,6 +867,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We are on the verge of destruction already, in consequence of thy promise of living one year undiscovered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यस्मान् सुमहाराज कृपणान् कर्तुमर्हसि।  
@@ -750,6 +893,13 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not find the country where, if we live, the wicked-minded Suyodhana may not be able to trace us by his spies. And finding us out, that wretch will again deceitfully send us into such exile in the woods. Or if that sinful one beholdeth us emerge, after the expiry of the pledged period of non-discovery, he will again invite thee, O great king, to dice, and the play will once more begin. Summoned once more, thou wilt again efface thyself at dice.
+
+Thou art not skilled at dice, and when summoned at play, thou wilt be deprived of thy senses. Therefore, O mighty monarch thou wilt have to lead a life in the woods again.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -783,6 +933,11 @@ _वैशम्पायनजीने कहा—_ राजन्! अस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O mighty king, it behoveth thee not to make us wretched for life, observe thou fully the ordinance of the Vedas, (which inculcateth that) verily the deceitful ought to be slain by deceit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवाणं भीमं तु धर्मराजो युधिष्ठिरः।  
@@ -803,6 +958,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If I but have thy command I would go (to Hastinapura) and, even as fire falling upon a heap of grass consumeth it, would slay Duryodhana, putting forth my utmost might. It behoveth thee, therefore, to grant me the permission.'"
+
+Vaisampayana continued, "Thus addressed by Bhima, king Yudhishthira the just, smelt the crown of that son of Pandu, and pacifying him said, 'O mighty-armed one, without doubt, thou wilt, assisted by the wielder of the Gandiva, slay Suyodhana at the expiry of the thirteenth year.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं महाबाहो हनिष्यसि सुयोधनम्।  
@@ -822,6 +984,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O son of Pritha, as for thy assertion, 'O Lord, the time is complete', I cannot dare tell an untruth, for untruth is not in me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -848,6 +1015,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Kunti, without the help of fraud, wilt thou kill the wicked and irrepressible Duryodhana, with his allies.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरेणापि कौन्तेय निकृतिं पापनिश्चयम्।  
@@ -868,6 +1040,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"While Yudhishthira the just, was speaking unto Bhima thus, there came the great and illustrious Rishi Vrihadaswa before them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवति भीमं तु धर्मराजे युधिष्ठिरे।  
@@ -887,6 +1064,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding that virtuous ascetic before him, the righteous king worshipped him according to the ordinance, with the offering of Madhuparka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -917,6 +1099,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जब वे आसनपर बैठकर थकावटसे निवृत्त हो चुके अर्थात् विश्राम कर चुके, तब महाबाहु युधिष्ठिर उनके पास ही बैठकर उन्हींकी ओर देखते हुए अत्यन्त दीनतापूर्ण वचन बोले—॥४२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृपणं बहुभाषत इत्यत्र कृपणं यथा भवति तथा ।
 </details>
 </details>
 
@@ -1059,6 +1246,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the ascetic was seated and refreshed, the mighty-armed Yudhishthira sat by him, and looking up at the former, addressed him thus in exceedingly piteous accents:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति राजा मया कश्चिदल्पभाग्यतरो भुवि।  
@@ -1113,6 +1305,13 @@ _बृहदश्व बोले—_ महाराज पाण्डुन
 अत्र ते वर्णयिष्यामि यदि शुश्रूषसेऽनघ।  
 यस्त्वत्तो दुःखिततरो राजासीत्पृथिवीपते॥५२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+केसरिणः कोपादुन्नम्रेकेसरवतः सिंहानित्यर्थः ।
+
+नास्ति राजा मया कश्चित् इत्यत्र मया समः अल्पभाग्यतरः कश्चिन्नास्तीति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1152,6 +1351,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'O holy one, summoned by cunning gamblers skilled at dice, I have been deprived of wealth and kingdom through gambling.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1199,6 +1403,11 @@ _बृहदश्वने कहा—_ राजन्! अपने धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am not an adept at dice, and am unacquainted with deceit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1256,6 +1465,11 @@ _बृहदश्वने कहा—_ राजन्! अपने धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sinful men, by unfair means, vanquished me at play.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवान् हि संवृतो वीरैर्भ्रातृभिर्देवसम्मितैः।  
@@ -1280,6 +1494,11 @@ _बृहदश्वने कहा—_ राजन्! अपने धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They even brought into the public assembly my wife dearer unto me than life itself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

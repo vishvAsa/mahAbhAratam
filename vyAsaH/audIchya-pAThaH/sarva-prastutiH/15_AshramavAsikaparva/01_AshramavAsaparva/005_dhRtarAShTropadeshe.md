@@ -29,6 +29,11 @@ title_full = "005 धृतराष्ट्रके द्वारा यु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'O best of kings, thou shouldst also reflect properly on war and peace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राज्ञाभ्यनुज्ञातो धृतराष्ट्रः प्रतापवान्।  
@@ -48,6 +53,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 2–3)</summary>
+
+Each is of two kinds. The means are various, and the circumstances also, under which war or peace may be made, are various, O Yudhishthira.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of Kuru's race, thou shouldst, with coolness, reflect on the two (viz., thy strength and weakness) with regard to thyself. Thou shouldst not suddenly march against a foe that is possessed of contented and healthy soldiers, and that is endued with intelligence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स प्रविश्य गृहं राजन् कृतपूर्वाह्णिकक्रियः।  
@@ -109,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the other hand, thou shouldst think carefully of the means of vanquishing him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धारी चैव धर्मज्ञा कुन्त्या सह मनस्विनी।  
@@ -128,6 +148,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 6–7)</summary>
+
+Thou shouldst march against a foe that is not provided with contented and healthy combatants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +194,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 8–9)</summary>
+
+When everything is favourable, the foe may be beaten.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रमादस्त्वया कार्यः सर्वथा कुरुनन्दन।  
@@ -209,6 +239,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After that, however, the victor should retire (and stay in a strong position).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्यावृद्धान् सदैव त्वमुपासीथा युधिष्ठिर।  
@@ -229,6 +264,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should next cause the foe to be plunged into various calamities, and sow dissensions among his allies. He should afflict the foe and inspire terror in his heart, and attacking him weaken his forces. The king, conversant with the scriptures that marches against a foe, should think of the three kinds of strength, and, indeed, reflect on his own strength and of his foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रातरुत्थाय तान् राजन् पूजयित्वा यथाविधि।  
@@ -248,6 +288,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 12–14)</summary>
+
+Only that king, O Bharata, who is endued with alacrity, discipline, and strength of counsels, should march against a foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +354,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 15–16)</summary>
+
+When his position is otherwise, he should avoid defensive operations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चारयेथाश्च सततं चारैरविदितः परैः।  
@@ -348,6 +398,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 17–18)</summary>
+
+The king should provide himself with power of wealth, power of allies, power of foresters, power of paid soldiery, and power of the mechanical and trading classes, O puissant one.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +445,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Among all these, power of allies and power of wealth are superior to the rest. The power of classes and that of the standing army are equal. The power of spies is regarded by the king as equal in efficacy to either of the above, on many occasions, when the time comes for applying each.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहाराहारकालेषु माल्यशय्यासनेषु च ।  
@@ -411,6 +471,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 20–25)</summary>
+
+Calamity, O king, as it overtakes rulers should be regarded as of many forms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +579,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 26–32)</summary>
+
+Listen, O thou of Kuru's race, as to what those diverge forms are.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +691,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 33–36)</summary>
+
+Verily of various kinds are calamities, O son of Pandu. Thou shouldst always count them, distinguishing their forms, O king, and strive to meet them by applying the well-known ways of conciliation and the rest (without concealing them through idleness). The king should, when equipt with a good force, march (out against a foe), O scorcher of enemies. He should attend also to the considerations of time and place, while preparing to march, as also to the forces he has collected and his own merits (in other respects). That king who is attentive to his own growth and advancement should not march unless equipt with cheerful and healthy warriors. When strong, O son of Pandu, he may march in even an unfavourable season.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्येथाश्च ततो योधान् सदा त्वं प्रतिहर्षयन्।  
@@ -703,6 +778,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 37–39)</summary>
+
+The king should make a river having quivers for its stones, steeds and cars for its current, and standards for the trees that cover its banks, and which is miry with foot-soldiers and elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चारैर्विदित्वा शत्रूंश्च ये राज्ञामन्तरैषिणः ॥ ३७ ॥  
@@ -762,6 +842,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 40–43)</summary>
+
+Even such a river should the king apply for the destruction of his foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

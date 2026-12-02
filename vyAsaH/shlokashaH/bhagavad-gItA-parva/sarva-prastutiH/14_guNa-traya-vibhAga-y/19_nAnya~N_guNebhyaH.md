@@ -45,6 +45,11 @@ title = "19 नान्यङ् गुणेभ्यः"
 
 14.19 The seer has in the first place to totally subdue his Rajas and Tamas and stay in pure Sattva. This is accomplished through nourishment by Sattvika food and the performance of disinterested actions for the propitiation of the Lord. He then perceives 'no agent of action other than the Gunas' i.e., sees that the Gunas are themselves the agents according to their nature. Further he perceives what is 'other than the Gunas,' i.e., perceives the Gunas which are agents and the self who is not an agent of action. Such a seer attains to 'My state,' i.e., gains likeness with Me in transcending the three Gunas etc. The purport is this: The self, pure in nature by Itself, gains agency through varius actions by contact with the Gunas springing from past Karmas. When one perceives the self in this way, namely, that the self by Itself is no agent of actions and is of the nature of infinite knowledge, then It attains to My likeness. It is stated that one attains to the likeness of the Lord after perceiving the self as a non-agent and as other than the Gunas. What is meant by the state of likeness to the Lord; Sri Krsna now describes it:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'When the Seer cognizes no agent other than the qualities and knows what is beyond the qualities, then doth he reach to My state.'
+</details>
 </details>
 
 </div>
@@ -139,6 +144,7 @@ being stated:
 सर्वत्र समं क्षेत्रज्ञमेकं वेत्ति मद्भावं मद्रूपतां स द्रष्टाधिगच्छति।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 नेति। वर्तिष्यमाणसङ्गतये वृत्तं कीर्तयति— पुरुषस्येत्यादिना। पुरुषस्य गुणेषु यः सङ्गः, तत् संसारस्य कारणमिति समासेन पूर्वाध्याये यदुक्तं तदिह विस्तरेणोक्त्वा इति वृत्तानुकथनम्। कीदृशस्य पुरुषस्य? मिथ्याज्ञानेन युक्तस्य। किं तन्मिथ्याज्ञानम्? प्रकृति- सत्त्वरूपं प्रकृतिरस्तीत्येवंरूपं कालत्रयेऽप्यविद्यमानायां प्रकृतौ यदस्तित्वज्ञानं तन्मिथ्याज्ञानम्। यथा मरुमरीचिकास्वविद्यमाने जलेऽस्तित्वज्ञानम् , एवं प्रकृतावस्तित्वभ्रमो भवतीति भावः। 
@@ -163,6 +169,23 @@ being stated:
 
 यत्तु रामानुजः— सत्त्वस्थानामूर्ध्वगमनप्रकार एवानेन श्लोकेनोच्यत इति, तत्तुच्छम् , सत्त्वस्थानां ज्ञान्यहं सुख्यहमिति सत्त्वकार्यज्ञानादेरात्मन्यध्यासात्। कथमन्यथा तेषां सत्त्वस्थत्वं स्यात्? ये तु नाहं सुखीत्यादिप्रकारेणानुसन्दधते, ते गुणातीता एव। उक्तं हि ‘निस्त्रैगुण्यो भवार्जुन’ इति। तस्माज्ज्ञानिविषयमेवेदम्। न च पूर्वं सात्त्विका एवेदानीं ज्ञानिनो जाता इति ज्ञानिविषयमपीदं सात्त्विकविषयमेवेति वाच्यम्। पूर्वं गृहिण एवेदानीं संन्यासिनो जाता इति संन्यासिविषया दण्डकमण्डलुशिखायज्ञोपवीतत्यागादयः किं गृहिविषया भवन्ति? तस्मात् सात्त्विकेभ्योऽन्य एवैते ज्ञानिन इति स्थितम्॥१९॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When the seer beholds not an agent other than the guṇas and knows Him who is higher than the guṇas, he attains to My being.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नान्यमिति द्वाभ्याम् । ऽचक्षुषो द्रष्टा श्रोत्रस्य द्रष्टा वाचो द्रष्टा मनसो द्रष्टा बुद्धेर्द्रष्टा प्राणस्य द्रष्टा तमसो द्रष्टा सर्वस्य द्रष्टाऽ इति, ऽसाक्षी चेता केवलो निर्गुणश्चऽ इति, ऽअप्राणो ह्यमनाः शुभ्रःऽ इत्यादिश्रुतिभिः आत्मा देहेन्द्रियमनोबुद्ध्यादिभ्यो भिन्नः द्रष्टृत्वाद्धटद्रष्टृवदित्यादियुक्तिभिश्च देहेन्द्रियादिभ्यो भिन्नत्वेन स्वात्मना च सम्यग्विज्ञातात्मस्वरूपः स्वस्याविक्रियत्वद्रष्टा यतिर्यदा यस्मिन् काले समाधिना ज्ञानपरिपाकद्शायां गुणेभ्यो गुणकार्यभूतदेहेन्द्रियादिभ्यस्त्वन्यं व्यतिरिक्तं कर्तारं नानुपश्यति कायिकवाचिकमानंसिकानां विहितानां प्रतिषिद्धानां सामान्यानां च सर्वेषामपि कर्मणां कर्तारं देहेन्द्रियातिरिक्तं नानुपश्यति, तत्तत्कर्मनिष्पत्त्युत्तरक्षण एव तत्तत्कर्मकर्तारं देहेन्द्रियादिकमेवावगच्छति चक्षुरेव पश्यति श्रोत्रमेव शृणोति मन एव मनुते बुद्धिरेव विजानाति वागेव वदति नाहमनिन्द्रिय इत्यात्मानमकर्तारमेव पश्यति, गजारूढो गजस्यैव गमनं पश्यति नात्मनो यथा तथा ब्रह्मवित्स्वयं स्वतो भिन्नतया गृह्यमाणदेहेन्द्रियादीनामेव कर्तृत्वं, सत्त्वादिगुणकार्याणामविद्याकामादीनां कारयितृत्वं, विज्ञानात्मन एव तत्फलभोक्तृत्वं च पश्यति नतु स्वस्य , यानारूढो यथा तद्वत् । यदैवं ब्रह्मविद्यतिरात्मानात्मविवेकविज्ञानेन स्वान्यस्यैव देहेन्द्रियादेः कर्तृत्वं भोक्तृत्वं चानुपश्यति तदैव गुणेभ्यो गुणकार्येभ्योऽहंकारादिभ्यश्च परं विलक्षणमकर्तारमभोक्तारमगन्तारममन्तारमबोद्धारमविकारमविक्रयं क्षेत्रतद्धर्मतत्कर्मास्पृष्टारमात्मानं वेत्ति निष्कलं निष्क्रियं शान्तमाकाशवत्परिपूर्णं पश्यति एवं देहेन्द्रियादेरेव कर्तृत्वमात्मनश्चाकर्तृत्वं यः स्वयं साक्षात्पश्यति स विद्वान्मद्भावं मम निर्विशेषस्य परस्य ब्रह्मणो भावो मद्भावः मत्स्वरूपतां परिपूर्णत्वमधिगच्छति । नित्यनिरन्तरसमाध्यासादितसम्यग्ज्ञानेन सर्वमिदमहं च ब्रह्मैवेति सर्वस्य स्वस्य च ब्रह्ममात्रत्वमेव पश्यन् गुणतत्कार्यलक्षणमनर्थव्रातमतीत्य जीवन्नेव ब्रह्मात्मना तिष्ठति । मुक्तो भवतीत्यर्थः ।  
+कर्तृत्वभोक्तृत्वादिधर्मवद्भ्यो देहेन्द्रियादिभ्यो भिन्नमेवात्मानमविक्रयं विदित्वा ब्रह्मविद्यतिरजस्रं स्वानुभूत्या गुणत्रयातिक्रमणं कृत्वैव मुक्तो भवति नान्यथेति बोधयितुमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नान्यमिति । द्रष्टा तत्त्वंपदलक्ष्यैक्यदर्शी विद्वान् यदा यस्मिन् काले देहेन्द्रियादिविषयाकारपरिणतेभ्यः सत्त्वादिगुणेभ्यो ऽन्यं व्यतिरिक्तं कर्तारं नानुपश्यति । ब्रह्मात्मज्ञानानन्तर्यद्योतको ऽनुशब्दः । अपि तु सत्त्वादिगुणा एव पुण्यपापकर्मणां कर्तार इति पश्यति । य एवं पश्यन् सत्त्वादिगुणेभ्यस्तत्कार्यदेहेन्द्रियादिभ्यः परं तद्भावाभावप्रकाशकं प्रत्यक्तत्त्वं चशब्दात्तदभेदेन परतत्त्वमपि वेत्ति । तदैव स विद्वान् वासुदेवः सर्वमिति मद्भावं प्रत्यगभिन्नब्रह्मस्वरूपावस्थानलक्षणं कैवल्यमधिगच्छति, सद्योमुक्तिमुपैतीत्यर्थः ।  
+कथं पुनर्गुणतत्कार्यविजृम्भितद्वैतभ्रान्तिमुन्मूल्य तद्विपरीतमद्वैतब्रह्मात्मभावमुपैतीत्यत आह—
+</details>
 </details>
 
 </div>
@@ -186,6 +209,11 @@ being stated:
 कर्तृत्वाभावे। मोक्षधर्मे परमेश्वरस्य कर्तृत्वमुक्तं तद्विरोधश्चेति
 वाक्यशेषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+When the seer (Jiva) clearly perceives that nothing else than the Trigunas is the modifying cause and also that (i.e., Myself) which is the cause higher than the Trigunas, he attains to the state of being in Me.
+</details>
 </details>
 
 </div>
@@ -195,12 +223,18 @@ being stated:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥14.16 -- 14.20॥ कर्मण इत्यादि अश्नुते इत्यन्तम्। अत्र केचिदसंबद्धाः श्लोकाः कल्पिताः; पुनरुक्तत्वात् ( पुनरुक्तार्थत्वात्) ते त्याज्या एव। एतद्गुणातीतवृत्तिस्तु +++(N गुणातीतश्रुतिस्तु)+++ मोक्षायैव कल्पते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 14.19 See Comment under 14.20
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नान्यं गुणेभ्यः कर्तारं यदा द्रष्टानुपश्यति ।  
+गुणेभ्यश्च परं वेत्ति मद्भावं सोऽधिगच्छति ॥ १९ ॥
 </details>
 </details>
 
@@ -289,6 +323,16 @@ and; परम् higher; वेत्ति knows; मद्भावम् My 
 अधिगच्छति,attains to.Commentary The Supreme Self is in no way contaminated by the alities. The liberated sage exclaims I am the witness of the alities. I am neither the enjoyer nor the doer. The alities form the motive power of all actions. I am beyond the Gunas. The Gunas alone are responsible for all actions. I am entirely distinct from the alities. I am pure consciousness. I cannot be touched by the alities. I am like the ether.When a man gets illumination or attains knowledge of the Self; when he realises that there is no agent except the Gunas which are themselves modified as the bodies; the senses and their objects; when he knows that it is the Gunas only that become the agent in all transformations; in all states and in all actions; and when he realises the Supreme Self Who is distinct from the Gunas; Who is the silent witness of the Gunas and their functions; he attains to My state
 (liberation); i.e.; becomes identical with Me. He becomes a Gunatita;
 i.e.; one who has transcended the three Gunas.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When the seer beholds no (active) agent other then Gunas, and knows that which is beyond the Gunas, he attains My being.
+</details>
+
+<details><summary>Telang</summary>
+
+When a right-seeing person sees none but the qualities (to be) the doers (of all action), and knows what is above the qualities, he enters into my essence.
 </details>
 </details>
 

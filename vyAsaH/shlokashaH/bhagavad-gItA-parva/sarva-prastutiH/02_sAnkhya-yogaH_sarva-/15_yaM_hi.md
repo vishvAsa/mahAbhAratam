@@ -41,6 +41,11 @@ title = "15 यं हि"
 
 2.15 That person endowed with courage, who considers pain as inevitable as pleasure, and who performs war and such other acts suited to his station in life without attachment to the results and only as a means of attaining immortality - one whom the impact of weapons in war etc., which involve soft or harsh contacts, do not trouble, that person only attains immortality, not a person like you, who cannnot bear grief. As the selves are immortal, what is to be done here, is this much only. This is the meaning. Because of the immortality of the selves and the natural destructibility of the bodies, there is no cause for grief. It was told (previously): 'The wise grieve neither for the dead nor for the living' (2. 11). Now the Lord elucidates the same view.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+That boldfootnote{Bold means sagacious, wise.} man, O man-chief! who looks on pain as equal with pleasure, and whom, these ('colds and heats') cannot molest, is verily made for immortalityfootnote{Such a man of trained will is 'dear to me,' says Kṛishṇa (Vide XII-18-19.)}!
+</details>
 </details>
 
 </div>
@@ -247,6 +252,7 @@ Liberation.
 पुरुषबहुत्वाभ्युपगमात्।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 यमिति। न व्यथयन्तीति। ‘व्यथ भयचलनयो’रिति धातुः। चलनस्यापादानमाह— नित्यात्मदर्शनादिति। एतेन - शीतोष्णा- दिद्वन्द्वसहनमात्रान्नामृतत्वम् , किन्तु नित्यात्मदर्शनभ्रंशाभावादेव, अन्यथा शीतोष्णादिसहनशालिनो मूर्खाः [^१_५२]शूद्रादयोऽपि प्राप्नुयुः अमृतत्वम् - इति सिद्धम्। स्थिरधीरेव नित्यात्मदर्शननिष्ठो भवति। द्वन्द्वासहनेन तु सुखदुःखाभ्यां बुद्धौ चरितायां \[चलितायां \] सत्याम् आत्मदर्शननिष्ठा दुर्लभा पुरुषस्येति भवति। हे पुरुषर्षभेति सम्बोधनेन च पुरुषश्रेष्ठस्य तव पुरुषाधमस्येव नित्यात्म- दर्शननिष्ठातो भ्रंशः, द्वन्द्वसहनाभावश्चानुचित इति द्योत्यते। 
@@ -256,6 +262,23 @@ Liberation.
 [^१_५२]: शूद्रादयः इत्यविवक्षितम् , नित्यात्मदर्शनराहित्ये तात्पर्यम्।  
 
 [[५२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That wise man whom, verily, these afflict not, O chief of men, to whom pleasure and pain are same, he for immortality is fit.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यं हीति । सर्वदुःखसहनपूर्वकं निरन्तरब्रह्मनिष्ठया यः कैवल्यं संपादयति स एव पुरुषोत्तम इति सूचयितुमिदं संबोधनम् । हे पुरुषर्षभार्जुन, धीरं विषयग्रहणेभ्यो धियं राति निगृह्णातीति धीरः सदात्मनिष्ठस्तम् । अतएव समदुःखसुखं समे दुःखसुखे यस्य तं सुखदुःखयोः प्राप्तयोरविकारात्मना तिष्ठन्तम् । यद्वा समे समभावं ब्रह्मभावं गमिते दुःखसुखे यस्य तं यं पुरुषं ब्रह्मविदमेते शीतोष्णादयो न व्यथयन्ति न बाधन्ते निष्ठातो न चालयन्ति स एवामृतत्वाय यदज्ञानात् मृतं मरणं जन्म च पुंसस्तद्मृतं ब्रह्म ऽएतदमृतमभयमेतद्ब्रह्मऽ इति श्रवणात्तद्भावायामृतत्वाय कल्पते । मुक्तो भवतीत्यर्थः । ऽशान्तो दान्त उपरतस्तितिक्षुः समाहितो भूत्वात्मन्येवात्मानं पश्यति सर्वमात्मानं पश्यतिऽ ऽअभयं वै ब्रह्मऽ ऽअभयं हि वै ब्रह्म भवतिऽ इत्येतत् श्रुतिप्रसिद्धिद्योतनार्थो हिशब्दः ।  
+ननु सर्वत्र विद्यमानानां शब्दादीनामनुसंधिं सुतरां त्यक्त्वा सदा ब्रह्मैवानुसंधातुं न शक्यत इत्याकाङ्क्षायां ब्रह्मातिरिक्तस्य वस्तुनोऽभावाद्ब्रह्मण एव पूर्णत्वान्निरन्तरत्वाच्च मुमुक्षोः सदा तदेवानुसंधातव्यमिति सूचयितुं ब्रह्मण एव सत्तां तदन्यस्य त्वसत्तां च प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यं हीति । पौरुषान्विताः पुरुषाः क्षत्रियश्रेष्ठाः क्षमावन्तश्च, तेषाम् ऋषभः श्रेष्ठो ऽयमिति हे पुरुषर्षभ ! समे दुःखसुखे यस्य तं समदुःखसुखमित्यादिसाधनचतुष्टयसंपत्त्या कबलितसुखदुःखप्रयुक्तहर्षविषादधीः धीरः । यद्वा स्वव्यावृत्तकार्यजातानुवृत्तब्रह्मात्ममात्रावशेषकृद्धीरः । तं धीरं पूर्णब्रह्मभावारूढं यं पुरुषम् एते पूर्वोक्ता मात्रास्पर्शप्रभवाः शीतोष्णादयो न व्यथयन्ति न चालयन्ति । स्वभावकबलितशीतोष्णादिद्वंद्वो विद्वान् सो ऽमृतत्वाय कैवल्याय कल्पते हि योग्यो भवतीत्यर्थः ।  
+सदसदात्मकद्वैतस्य सत्त्वेनाद्वैतस्वरूपावस्थानलक्षणकैवल्यस्य मृग्यत्वात् सदसद्विवेकस्यापि दुरवग्रहत्वात् द्वंद्वसहनप्रयोजनाभावाच्च कथं विद्वानमृतत्वाय कल्पत इति तत्राह—
 </details>
 </details>
 
@@ -295,6 +318,11 @@ Liberation.
 दुःखे च प्राप्ते सति तत्कार्ययोरुत्सेकविषादयोः स्तम्भकेन
 प्रयत्नेनेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+O Bull among men, whomsoever these (contacts) indeed do not agitate, that Purusha, who unperturbed regards equally pleasure and pain, becomes fit for immortality.
+</details>
 </details>
 
 </div>
@@ -311,11 +339,35 @@ Liberation.
 अथ सत एवात्मलाभ उत्पत्तिः तदा +++(S तदलब्ध जात्वप्यभावा )+++ लब्धात्मनोऽस्य जात्वप्यनभावान्नित्यतैव इति आगमे का शोच्यता एवमपायोऽति सतः असतो वा असत्तावदसदेव। सत्स्वभावस्यापि कथमसत्तास्वभावः द्वितीये क्षणेऽसौ असत्स्वभाव इति चेत् आद्येऽपि तथा स्यादिति न कश्चिद्भावः स्यात्। स्वभावस्यात्यागात्। अथ मुद्गरपातादिना +++(S K मुद्गरादिना)+++ अस्य नाशः क्रियते। स यदि व्यतिरिक्तः भावस्य किं वृत्तम् न दृश्यते इति चेत्। मा नाम दर्शि भावः न त्वन्यथाभूतः पटावृत इव।  
   
 अव्यतिरिक्तस्तु नासौ इत्युक्तम्।
+
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.15 But, because all these different situations are of the nature of coming and going, on that account itself are they not to be lamented on ; It is not so. As for instance : What is this which is termed 'coming' ; If it is 'birth', what is that 'birth' itself ; It is wrong to say that is the same as gaining the self by what is non-existent. For, to be of the nature of non-existence, is indeed to be devoid of every inherent nature and to be devoid of the very self. If a thing is devoid of the self and devoid of every nature, how is it possible to convert it into what has an intrinsic nature ; Surely, it is impossible to convert the non-blue into blue. For, it is faulty and undesirable to covert the non-blue into blue. For, it is faulty and undesirable to conclude that a thing with certain in nature changes to be of a different nature. Hence the scritpure goes - 'The intrinsic nature of beings would not cease to exist, e.g., the heat of the sun'. On the other hand, if the 'birth' signifies the gaining of self just by what \[really\] exists, even then, why the lamentability on its coming ; For, what has gained a self, could never be non-existent and conseently it would be eternal. Likewise, is the act of 'going' also meant for the existent or the non-existent ; What is non-existent is just non-existent \[for ever.\] How can there be a non-existence-nature even in the case of that which is of the existence-nature ; If it is said that it is of the non-existence-nature in the second moment; \[since its birth\], then it should be so even in the first moment; and so nothing would be existent. For, the intrinsic nature \[ever\] remains unabandoned. But is it not that the destruction of it (i.e., of a given thing, like a pot) is brought about by the stroke of a hammer etc.; Yet, if that destruction is altogether different \[from the existent one i.e. the pot\], then what does it matter for what is existent ; But, it is not be seen \[at that time\] ; Yet, what is actually existent (pot) may not be seen just as when it is covered with a cloth; but it has not turned to be altogether different. In fact, it has been said \[in the scriptures\] that this is not different \[from the existent\]. Summarising all these, \[the Lord\] says -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यं हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ ।  
+समदुःखसुखं धीरं सोऽमृतत्वाय कल्पते ॥ १६ ॥
+
+यं पुरुषम् उक्तलक्षणं ज्ञानैकताननिर्विकल्पकप्रज्ञतया  
+मुमुक्ष्ववस्थायां वर्तमानम्, अत एव धीरं  
+परिज्ञातसदसत्पदार्थपरमार्थम्, अत एवच समदुःखसुखं समे  
+मनोवेद्यत्वमात्रेण एकेन रूपेण स्पृश्यमाने तुल्ये दुःखसुखे यस्य  
+तथाविधं घटादिवत् वेद्यत्वमात्राविशिष्टरूपैः  
+सुखादिभिरन्तरनुपजनितविकारं सन्तम् एते  
+जन्मविनाशधर्मयोगादनित्याः सुखितोऽहम्  
+इत्यादिविपर्ययप्रत्ययहेतवः स्पर्शशब्दाभिहिता विषयाः शब्दादयो  
+न
+
+प्. २७) व्यथयन्ति तद्विविक्तवेदकैकस्वभावात् सत्यादात्मनो न  
+प्रच्यावयन्ति, सः अमृतत्वाय परमात्मसमापत्तिवशादविनाशत्वाय  
+कल्पते सम्पद्यते मुक्तो भवतीत्यर्थः ॥ १६ ॥  
+अथ उपपत्त्युपन्यासपूर्वमात्मनो वेदकैकस्वभावस्य  
+पारमार्थिकीं सत्तां, तथा तत्प्रमेयस्वरूपस्य देहादेश्च  
+जन्मविनाशवतस्तदभावं प्रतिपादयितुमाह
 </details>
 </details>
 
@@ -394,6 +446,16 @@ man; पुरुषर्षभ chief among men; समदुःखसुखम
 धीरम् firm man; सः he; अमृतत्वाय for immortality; कल्पते is fit.Commentary -- Dehadhyasa or identification of the Self with the body is the cause of pleasure and pain. The more you are able to identify yourself with the immortal; allpervading Self; the less will you be affected by the pairs of opposites (Dvandvas; pleasure and pain;
 etc.)Titiksha or the power of endurance develops the willpower. Calm endurance in pleasure and pain; and heat and cold is one of the alifications of an aspirant on the path of Jnana Yoga. It is one of the Shatsampat or sixfold virtues. It is a condition of right knowledge.
 Titiksha by itself cannot give you Moksha or liberation; but still; when coupled with discrimination and dispassion; it becomes a means to the attainment of Immortality or knowledge of the Self. (Cf.XVII.53)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O best of men, that wise person whom these do not afflict, who is equanimous in pleasure and pain, is fit for immortality.
+</details>
+
+<details><summary>Telang</summary>
+
+For, O chief of men! that sensible man whom they (pain and pleasure being alike to him) afflict not, he merits immortality.
 </details>
 </details>
 

@@ -37,6 +37,13 @@ title_full = "055 आस्तीकके द्वारा यजमान, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Astika said, 'Soma and Varuna and Prajapati performed sacrifices of old in Prayaga. But thy sacrifice, O foremost one of Bharata's race, O son of Parikshit, is not inferior to any of those. Let those dear unto us be blessed!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोमस्य यज्ञो वरुणस्य यज्ञः  
@@ -65,6 +72,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sakra performed a hundred sacrifices. But this sacrifice of thine, O foremost one of Bharata's race, O son of Parikshit, is fully equal to ten thousand sacrifices of Sakra. Let those dear unto us be blessed!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +115,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like the sacrifice of Yama, of Harimedha, or of king Rantideva, is the sacrifice of thine, O foremost one of Bharata's race, O son of Parikshit. Let those dear unto us be blessed!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमस्य यज्ञो हरिमेधसश्च  
@@ -126,6 +143,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the sacrifice of Maya, of king Sasavindu, or of king Vaisravana, is this sacrifice of thine, O foremost one of Bharata's race, O son of Satyavati, in which he himself was the chief priest, is this sacrifice of Nriga, of Ajamida, of the son of Dasaratha, is this sacrifice of thine, O foremost one of Bharata's race, O son of Parikshit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +173,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let those dear unto us be blessed!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृगस्य यज्ञस्त्वजमीढस्य चासीद्  
@@ -174,6 +201,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the sacrifice of king Yudhishthira, the son of a god and belonging to Ajamida race, heard of (even) in the heavens, is this sacrifice of thine. O foremost one of Bharata's race, O son of Parikshit, let those dear unto us be blessed!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +236,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like the sacrifice of Krishna (Dwaipayana), the son of Satyavati, in which he himself was the chief priest, is this sacrifice of thine, O foremost one of Bharata's race, O son of Parikshit Let those dear unto us be blessed!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णस्य यज्ञः सत्यवत्याः सुतस्य  
@@ -215,6 +252,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरताग्रगण्य जनमेजय! सत्यवतीनन्दन व्यासजीका यज्ञ जिसमें उन्होंने स्वयं सब कार्य सम्पन्न किया था, जैसा हो पाया था, वैसा ही तुम्हारा यह यज्ञ भी है। हमारे प्रियजनोंका कल्याण हो॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वयं स्वकर्म प्रचचार यत्र इत्यत्र यत्र यज्ञे स्वकर्म स्वपूजात्मकं यज्ञकर्म स्वयमेव प्र प्रचयाय चचार कृतवान् । अनेन लोकशिक्षार्थं यज्ञकरणात् यज्ञभोक्तृत्वाच्च व्यासो न ऋषिमात्रं, किन्तु साक्षान्नारायण इति सूचितम् ।
 </details>
 </details>
 
@@ -245,6 +287,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 
 नैषामिति । ज्ञानज्ञद्वः कर्मव्युत्पन्नो ज्ञेयवचनः । अद्य सम्प्रति ज्ञातुं ज्ञेयं न विद्यते सर्वस्य ज्ञातत्वादित्यर्थः । अत एव तेभ्यो दत्तं साक्षब्रह्मण्येवार्पितमतस्तस्य कदाचिदपि दानजपुण्यस्य नाशो नास्तीत्यर्थः ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नैषां यज्ञो १ विद्यत इत्यत्र एषां यो २ यज्ञो विद्यते, सोऽपि अन्तरायादिना न प्रणश्येत् । एभ्यः ३ ज्ञानमत्यादानम् अपरोक्षपरोक्षज्ञानयोरादानं च न प्रणश्येदिति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -256,6 +303,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These (Ritwiks and Sadasyas) that are here engaged in making thy sacrifice, like unto that of the slayer of Vritra, are of splendour equal to that of the sun. There now remains nothing for them to know, and gifts made to them become inexhaustible (in merit). It is my conviction that there is no Ritwik in all the worlds who is equal to thy Ritwik, Dwaipayana. His disciples, becoming Ritwiks, competent for their duties, travel over the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +346,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The high-souled bearer of libation (viz., Agni), called also Vibhavasu and Chitrabhanu, having gold for his vital seed and having his path, marked by black smoke, blazing up with flames inclined to the right, beareth these thy libations of clarified butter to the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभावसुश्चित्रभानुर्महात्मा  
@@ -322,6 +379,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this world of men there is no other monarch equal to thee in the protection of subjects. I am ever well-pleased with thy abstinence. Indeed, thou art either Varuna, or Yama, the god of Justice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +414,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like Sakra himself, thunderbolt in hand, thou art, in this world, the protector of all creatures. In this earth there is no man so great as thou and no monarch who is thy equal in sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रः साक्षाद् वज्रपाणिर्यथेह  
@@ -381,6 +448,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art like Khatwanga, Nabhaga, and Dilipa. In prowess thou art like Yayati and Mandhatri. In splendour equal to the sun, and of excellent vows, thou art O monarch, like Bhishma! Like Valmiki thou art of energy concealed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खट्वाङ्गनाभागदिलीपकल्प  
@@ -404,6 +476,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like Vasishtha thou hast controlled thy wrath. Like Indra is thy lordship. Thy splendour also shines like that of Narayana. Like Yama art thou conversant with the dispensation of justice. Thou art like Krishna adorned with every virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +511,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the home of the good fortune that belongs to the Vasus. Thou art also the refuge of the sacrifices. In strength thou art equal to Damvodbhava. Like Rama (the son of Jamadagni) thou art conversant with the scriptures and arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमो यथा धर्मविनिश्चयज्ञः  
@@ -463,6 +545,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In energy thou art equal to Aurva and Trita. Thou inspirest terror by thy looks like Bhagiratha.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दम्भोद्भवेनासि समो बलेन  
@@ -488,6 +575,14 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 
 रामो भार्गवः और्वत्रितावृषी ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+और्वात्रिजाभ्यामसि तुल्यतेजा दुष्प्रेक्षणीयोऽसि ४ भगीरथेन इत्यत्र भगीरथेन तुल्यतेजास्त्वं, भगी भाग्यवान्, ‘रथा गतौ’ इति धातोः दूरादागतेन मया दुष्प्रेक्षणीयोऽसीति योजना ।  
+॥ इति सप्तत्रिंशोऽध्यायः ॥  
+॥ अथ अष्टत्रिंशोऽध्यायः ॥  
+सदस्या ऊचुः – ५ बालोऽपि विप्रो मान्य एवेह राज्ञा यश्चाविद्वान्पश्च विद्वान्यथावत् । प्रसादयैनं त्वरितो नरेन्द्र द्विजातिवर्यं सकलार्थसिद्धये ॥
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -504,6 +599,11 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'Astika, having thus adored them, gratified them all, viz., the king, the Sadasyas, the Ritwiks and the sacrificial fire. And king Janamejaya beholding the signs and indications manifested all around, addressed them as follows.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

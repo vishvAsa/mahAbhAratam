@@ -32,6 +32,11 @@ title_full = "099 अर्जुनके द्वारा तीव्र �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'When the sun turned in his downward course towards the summit of the Asta hills, when the welkin was covered with dust, when the heat of the solar rays abated, the day began to fade fast. As regards the soldiers, some rested, some fought on, some returned to the encounter, desirous of victory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (वर्तमाने तदा युद्धे द्रोणस्य सह पाण्डुभिः॥)  
@@ -69,6 +74,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while the troops, inspired with hope of victory, were thus engaged, Arjuna and Vasudeva proceeded towards the place where the ruler of the Sindhus was. The son of Kunti, by means of his shafts, made (through the hostile soldiers) a way sufficiently wide for his car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तेषु विषक्तेषु सैन्येषु जयगृद्धिषु।  
@@ -88,6 +98,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was in this way that Janardana proceeded, (guiding the car).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +130,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thither where the car of the high-souled son of Pandu proceeded, thither thy troops, O monarch, broke and yielded a way.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र यत्र रथो याति पाण्डवस्य महात्मनः।  
@@ -134,6 +154,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he of Dasarha's race, endued with great energy, displayed his skill in driving car by showing diverse kinds of circling motions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +217,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the shafts of Arjuna, engraved with his name, well-tempered, resembling the Yuga-fire, tied round with catgut, of straight joints, thick, far-reaching, and mace either of (cleft) bamboo (or their branches) or wholly of iron, taking the lives of diverse foes, drank in that battle, with the birds (of prey assembled there), the blood of living creatures. Standing on his car, as Arjuna shot his shafts full two miles ahead, those shafts pierced and despatched his foes just as that car itself came up to the spot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथस्थितोऽग्रतः क्रोशं यानस्यत्यर्जुनः शरान्।  
@@ -217,6 +247,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hrishikesa proceeded, borne by those yoke-bearing steeds endued with the speed of Garuda or the wind, with such speed that he caused the whole universe to wonder at it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तार्क्ष्यमारुतरंहोभिर्वाजिभिः साधुवाहिभिः ।  
@@ -236,6 +271,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O king, the car of Surya himself, or that of Rudra or that of Vaisravana, never goeth so fast.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +297,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nobody else's car had ever before moved with such speed in battle as Arjuna's car, moving with the celerity of a wish cherished in the mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्यस्य समरे राजन् गतपूर्वस्तथा रथः।  
@@ -276,6 +321,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Kesava, O king, that slayer of hostile heroes, having taken the car of battle quickly urged the steeds, O Bharata, through the (hostile) troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +447,15 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arrived in the midst of that throng of cars, those excellent steeds bore Arjuna's car with difficulty, suffering as they did from hunger, thirst, and toil, and mangled as they had been with the weapons of many heroes delighting in battle. They frequently, however, described beautiful circles as they moved, proceeding over the bodies of slain steeds and men, over broken cars, and the bodies of dead elephants, looking like hills by thousands. [^g7_7_98_1_n1]
+
+[^g7_7_98_1_n1]: In other words. Arjuna's car shot as quickly through the enemy as the arrows themselves sped from it.
+
+"Meanwhile O king, the two heroic brothers of Avanti, (viz., Vinda and Anuvinda), at the head of their forces, beholding the steeds of Arjuna to be tired, encountered him. Filled with joy, they pierced Arjuna with four and sixty shafts, and Janardana with seventy, and the four steeds (of Arjuna's car) with a hundred arrows. Then Arjuna, O king, filled with wrath, and having a knowledge of the vital parts of the body, struck them both in the battle, with nine straight shafts, every one of which was capable of penetrating into the very vitals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावर्जुनं चतुःषष्ट्या सप्तत्या च जनार्दनम्।  
@@ -436,6 +495,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, the two brothers, filled with rage, covered Vibhatsu and Kesava with showers of shafts and uttered leonine roars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +633,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Partha of white steeds, with a couple of broad-headed shafts, quickly cut off in that battle the beautiful bows of the two brothers and then their two standards, bright as gold. Vinda and Anuvinda then, O king, taking up to other bows and becoming infuriated with anger, began to grind the son of Pandu with their arrows. Then Dhananjaya, the son of Pandu, exceedingly enraged, once more, with a couple of shafts quickly cut off those two bows also of his foes. And with a few other arrows whetted on stone and equipped with wings of gold, Arjuna then slew their steeds, their charioteers, and the two combatants that protected their rear, with those that followed the latter. And with another broad-headed arrow, sharp as a razor, he cut off the head of the eldest brother, who fell down on the earth, deprived of life, like a tree broken by the wind. The mighty Anuvinda then endued with great prowess, beholding Vinda slain left his steedless car, having taken up a mace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विन्दं तु निहतं दृष्ट्वा ह्यनुविन्दः प्रतापवान्।  
@@ -596,6 +665,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that foremost of car-warriors, viz., the brother of Vinda, apparently dancing as he advanced with that mace in his arms, proceeded in that battle for avenging the slaughter of his elder brother. Filled with rage, Anuvinda struck Vasudeva on the forehead with that mace. The latter, however, trembled not, but stood still like the mountain Mainaka. Then Arjuna with six arrows, cut off his neck and two legs and two arms and head. Thus cut off (into fragments, the limbs of) Anuvinda fell down like so many hills. Beholding them both stain, their followers, O king, filled with rage rushed (towards Arjuna), scattering hundreds of arrows. Slaying them soon, O bull of Bharata's race, Arjuna looked resplendent like a fire consuming a forest on the expiry of winter. Passing over those troops with some difficulty, Dhananjaya then shone brightly like the risen sun, transgressing the clouds under which it was hid. Beholding him, the Kauravas were filled with fright. But recovering soon enough, they rejoiced once more and rushed at him from all sides. O bull of Bharata's race! Understanding that he was tired and that the ruler of the Sindhus was yet at a distance, they surrounded him, uttering leonine roars. Beholding them, tilled with wrath, Arjuna, that bull among men, smilingly, addressed him of Dasarha's race in soft words, and said, 'Our steeds are afflicted with arrows and tired. The ruler of the Sindhus is still at a distance. What do you think to be the best that should be done now? Tell me, O Krishna, truly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +725,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art always the wisest of persons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ निहतौ दृष्ट्‌वा तयो राजन् पदानुगाः।  
@@ -670,6 +749,13 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Pandavas having thee for their eyes, will vanquish their foes in battle. That which seems to me should be done next, truly shall I say unto thee. Unyoking the steeds to their case, pluck off their arrows, O Madhava!' Thus addressed by Partha, Kesava replied unto him, 'I am, also O Partha, of the opinion which thou hast expressed.'
+
+"Arjuna then said, 'I will hold in check the whole army, O Kesava! Do thou properly perform that which should be done next.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -691,6 +777,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Alighting then from the terrace of his car, Dhananjaya, taking up his bow, Gandiva, fearlessly stood there like an immovable hill. Beholding Dhananjaya standing on the ground, and regarding it a good opportunity, the Kshatriyas, desirous of victory and uttering loud shouts, rushed towards him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः सेनामतिक्राम्य कृच्छ्रादिव धनंजयः।  
@@ -710,6 +801,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Him standing along, they surrounded with a large throng of cars, all stretching their bows and showering their shafts on him. Filled with wrath, they displayed diverse kinds of weapons and entirely shrouded Partha with their shafts like the clouds shrouding the sun. And the great Kshatriya warriors impetuously rushed against that bull among Kshatriyas, that lion among men, like infuriated elephants rushing towards a lion. The might then that we beheld, of Partha's arms was exceedingly great, since, filled with rage, alone, he succeeded in resisting those countless warriors. The puissant Partha, baffling with his own weapons those of the foes, quickly covered all of them with countless shafts. In that part of the welkin, O monarch, in consequence of the clash Of those dense showers of shafts, a fire was generated emitting incessant sparks. There, in consequence of hostile heroes, countless in number, all filled with wrath, and all great bowmen united together for a common Purpose, seeking victory in battle, aided by steeds, covered with blood and breathing hard, and by infuriated and foe-grinding elephants, uttering loud shrieks, the atmosphere became exceedingly hot. That uncrossable, wide, and limitless ocean of cars, incapable of being agitated, had arrows for its current, standards for its eddies, elephants for its crocodiles, foot-soldiers for its countless fishes, the blare of conchs and the beat of drums for its roar, cars for its surging waves, head-gears of combatants for its tortoises, umbrellas and banners for its froth, and the bodies of slain elephants for its (submarine) rocks: Partha resisted with his arrows, the approach of the sea like a continent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +853,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, in course of that battle, the mighty-armed Janardana, fearlessly addressing that dear friend of his, that foremost of men, viz., Arjuna, said unto him. 'There is no well here in the field of battle, O Arjuna, for the steeds to drink from. The steeds want water for drink, but not for a bath.' Thus addressed by Vasudeva, Arjuna cheerfully said, 'Here it is!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तु दृष्ट्‌वा सुसंरब्धानुत्स्मयन् पुरुषर्षभः।  
@@ -796,6 +897,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so saying, he pierced the earth with a weapon and made an excellent lake from which the steeds could drink.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -837,6 +943,15 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that lake abounded in swans and ducks, and was adorned with Chakravakas. And it was wide and full of transparent water, and abounded in full-blown lotuses of the finest species. And it teemed with diverse kinds of fish. And fathomless in depth, it was the resort of many a Rishi. And the celestial Rishi, Narada, came to have a look at that lake created there in a moment. And Partha, capable of achieving wonderful works like (the celestial artificer) Tvashtri himself, also constructed there an arrowy hall, having arrows for its beams and rafters, arrows for its pillars, and arrows for its roof. Then Govinda smiling in joy, said, 'Excellent, Excellent,' upon seeing the high-souled Partha create that arrowy hall.'"
+
+"Sanjaya said, 'After the high-souled son of Kunti had created that water, after he had commenced to hold in cheek the hostile army, and after he had built also that arrowy hall, Vasudeva of great splendour, alighting from the car, unyoked the steeds pierced and mangled with arrows. Beholding that sight never seen before, loud uproars of applause were heard there, uttered by the Siddhas and the Charanas and by all the warriors. Mighty car-warriors (assembled together) were unable to resist the son of Kunti, even when he fought on foot. All this seemed highly wonderful. Although throngs upon throngs of cars, and myriads of elephants and steeds, rushed towards him, yet Partha felt no fear but fought on, prevailing upon all his foes. And the (hostile) kings shot showers of shafts at the son of Pandu. That slayer of hostile heroes, however, viz., the son of Vasava, of virtuous soul, felt no anxiety whatever. Indeed, the valiant Partha received hundreds of arrowy showers and maces and lances coming towards him as the ocean receives hundreds upon hundreds of rivers flowing towards it. With the impetuous might of his own weapons and strength of his arms, Partha received the foremost of shafts shot at him by those foremost of kings. Although staying on the ground, and alone, he succeeded yet in baffling all those kings on their cars, like that one fault, avarice, destroying a host of accomplishments.
+
+The Kauravas, O king, applauded the highly wonderful prowess of Partha as also of Vasudeva, saying, 'What more wonderful incident hath ever taken place in this world, or will ever take place than this, viz., that Partha and Govinda, in course of battle, have unyoked their steeds? Displaying fierce energy on the field of battle and the greatest assurance, those best of men have inspired us with great thoughts.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु पार्थेन केशवः प्रत्युवाच तम्।  
@@ -861,6 +976,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Hrishikesa, of eyes like lotus-petals, smiling with the coolest assurance, as if, O Bharata, he was in the midst of an assembly of women (and not armed foes), after Arjuna had created in the field of battle that hall, made of arrows, led the steeds into it, in the very sight. O monarch, of all thy troops. And Krishna, who was well-skilled in grooming horses, then removed their fatigue, pain, froth, trembling and wounds. Then plucking out their arrows and rubbing those steeds with his own hands, and making them trot duly, he caused them to drink. Having caused them to drink, and removed their fatigue and pain, he once more carefully yoked them to that foremost of cars. Then, that foremost one among all wielders of weapons, viz., Sauri, of great energy, mounting on that car with Arjuna, proceeded with great speed. Beholding the car of that foremost of car-warriors once more equipped with these steeds, whose thirst had been slaked, the foremost ones among the Kuru army once more became cheerless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -887,6 +1007,11 @@ _अर्जुन बोले—_ केशव! मैं इन समस्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They began to sigh, O king, like snakes whose fangs had been pulled out.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽवतीर्य रथोपस्थादसम्भ्रान्तो धनंजयः ।  
@@ -906,6 +1031,11 @@ _संजय कहते हैं—_ राजन्! अर्जुन ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they said, 'Oh, fie, fie on us! Both Partha and Krishna have gone, in the very sight of all the Kshatriyas, riding on the same car, and clad in mail, and slaughtering our troops with as much ease as boys sporting with a toy. Indeed, those scorchers of foes have gone away in the very sight of all the kings displaying the prowess and unimpeded by our shouting and struggling combatants.' Seeing them gone away, other warriors said, 'Ye Kauravas, speed ye for the slaughter of Krishna and the diadem-decked (Arjuna). Yoking his steeds unto his car in the very sight of all (our) bowmen, he of Dasarha's race is proceeding towards Jayadratha, slaughtering us in battle.' And some lords of earth there, O king, amongst themselves, having seen that highly wonderful incident in battle never seen before said, 'Alas, through Duryodhana's fault, these warriors of king Dhritarashtra, the Kshatriyas, and the whole earth, fallen into great distress, are being destroyed. King Duryodhana understands it not.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -966,6 +1096,11 @@ _संजय कहते हैं—_ राजन्! अर्जुन ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus spoke many Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1086,6 +1221,11 @@ _संजय कहते हैं—_ राजन्! अर्जुन ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others, O Bharata, said, 'The ruler of the Sindhus hath already been despatched to Yama's abode. Of narrow sight and unacquainted with means, let Duryodhana now do what should be done for that king. Meanwhile, the son of Pandu, seeing the sun coursing towards the Western hills, proceeded with greater speed towards the ruler of the Sindhus, on his steeds, whose thirst had been slaked.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरोर्मिणं ध्वजावर्तं नागनक्रं दुरत्ययम्।  
@@ -1134,6 +1274,11 @@ _संजय कहते हैं—_ राजन्! अर्जुन ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The (Kuru) warriors were unable to resist that mighty-armed hero, that foremost of all wielders of weapons, as he proceeded like the Destroyer himself in wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुने धरणीं प्राप्ते हयहस्ते च केशवे।  
@@ -1159,6 +1304,11 @@ _धृतराष्ट्रने पूछा—_ संजय! जब अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That scorcher of foes, viz., the son of Pandu, routing the warriors (before him), agitated that army, like a lion agitating a herd of deer, as he proceeded for getting at Jayadratha. Penetrating into the hostile army, he, of Dasarha's race, urged the steeds with great speeds, and blew his conch, Panchajanya, which was of the hue of the clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सद्यः पार्थिव पार्थेन निरुद्धाः सर्वपार्थिवाः।  
@@ -1179,6 +1329,11 @@ _संजयने कहा—_ महाराज! उस समय पार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The shafts shot before by the son of Kunti began to fall behind him, so swiftly did those steeds, endued with the speed of the wind, drew that car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पार्थः पार्थिवान्‌ सर्वान् भूमिस्थोऽपि रथस्थितान्।  
@@ -1198,6 +1353,11 @@ _संजयने कहा—_ महाराज! उस समय पार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then many kings, filled with rage, and many other Kshatriyas surrounded Dhananjaya who was desirous of slaying Jayadratha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1249,6 +1409,11 @@ _संजयने कहा—_ महाराज! उस समय पार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the (Kuru) warriors thus proceeded towards that bull, among men (viz., Arjuna) who had stopped for a moment, Duryodhana, proceeding quickly, followed Partha in that great battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1344,6 +1509,11 @@ _संजयने कहा—_ महाराज! उस समय पार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many warriors, beholding the car whose rattle resembled the roar of clouds, and which was equipped with that terrible standard bearing the ape and whose banner floated upon the wind, became exceedingly cheerless. Then when the sun was almost completely shrouded by the dust (raised by the combatants), the (Kuru) warriors, afflicted with shafts, became incapable of even gazing, in that battle, at the two Krishnas.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -36,6 +36,13 @@ title_full = "001 भीष्मजीके धराशायी होने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Dronabhisheka Parva)
+
+OM! HAVING BOWED down unto Narayan, and unto that most exalted of male beings, viz., Nara, and unto the goddess Saraswati also, must the word Jaya be uttered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणं नमस्कृत्य नरं चैव नरोत्तमम्।  
@@ -62,6 +69,11 @@ title_full = "001 भीष्मजीके धराशायी होने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'Hearing that his sire Devavrata of unrivalled vigour and sturdiness, and might, energy and prowess, had been slain by Sikhandin, the prince of the Panchalas, what, indeed, O regenerate Rishi, did the powerful king Dhritarashtra with eyes bathed in tears do?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +128,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! अनु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O illustrious one, his son (Duryodhana) wished for sovereignty after vanquishing those mighty bowmen, viz., the sons of Panda, through Bhishma and Drona and other great car-warriors. Tell me, O thou that hast wealth of asceticism, all that he, of Kura's race, did after that chief of all bowmen had been slain.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् हते तु भगवन् केतौ सर्वधनुष्मताम्।  
@@ -146,6 +163,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! अनु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Hearing that his sire had been slain, king Dhritarashtra of Kura's race filled with anxiety and grief, obtained no peace of mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहतं पितरं श्रुत्वा धृतराष्ट्रो जनाधिपः।  
@@ -171,6 +193,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while he, of Kura's race, was thus continually brooding over that sorrow, Gavalgana's son of pure soul once more came to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चिन्तयतो दुःखमनिशं पार्थिवस्य तत्।  
@@ -195,6 +222,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O monarch, Dhritarashtra, the son of Amvika, addressed Sanjaya, who had that night come back from the camp to the city called after the elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +278,13 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With a heart rendered exceedingly cheerless in consequence of his having heard of Bhishma's fall, and desirous of the victory of his sons, he indulged in these lamentations in great distress.'
+
+"Dhritarashtra said, 'After having wept for the high-souled Bhishma of terrible prowess, what, O son, did the Kauravas, urged by fate, next do?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संशोच्य तु महात्मानं भीष्मं भीमपराक्रमम्।  
@@ -266,6 +305,11 @@ _धृतराष्ट्रने पूछा—_ तात! संजय! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, when that high-souled and invincible hero was slain, what did the Kauravas do, sunk as they were in an ocean of grief?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् विनिहते शूरे दुराधर्षे महात्मनि।  
@@ -285,6 +329,11 @@ _धृतराष्ट्रने पूछा—_ तात! संजय! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, that swelling and highly efficient host of the high-souled Pandavas, would, O Sanjaya, excite the keenest fears of even the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +375,15 @@ _धृतराष्ट्रने पूछा—_ तात! संजय! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me, therefore, O Sanjaya, what the (assembled) kings did after Devavrata, that bull of Kura's race, had fallen.'
+
+"Sanjaya said, 'Listen, O king, with undivided attention, to me as I recite what thy sons did after Devavrata had been killed in battle. When Bhishma, O monarch, of prowess incapable of being baffled, was slain, thy warriors as also the Pandavas both reflected by themselves (on the situation). Reflecting on the duties of the Kshatriya order, they were filled with wonder and joy; but acting according to those duties of their own order, they all bowed to that high-souled warrior. Then those tigers among men contrived for Bhishma of immeasurable prowess a bed with a pillow made of straight shafts. And having made arrangements for Bhishma's protection, they addressed one another (in pleasant converse). Then bidding Ganga's son their farewell and walking round him, and looking at one another with eyes red in anger, those Kshatriyas, urged by fate, once more went out against one another for battle. Then by the blare of trumpets and the beat of drums, the divisions of thy army as also those of the foe, marched out. After the fall of Ganga's son, O king, when the best part of the day had passed away, yielding to the influence of wrath, with hearts afflicted by fate, and disregarding the words, worthy of acceptance, of the high-souled Bhishma, those foremost ones of Bharata's race went out with great speed, armed with weapons. In consequence of thy folly and of thy son's and of the slaughter of Santanu's son, the Kauravas with all the kings seemed to be summoned by Death himself.
+
+The Kurus, deprived of Devavrata, were filled with great anxiety, and resembled a herd of goats and sheep without a herdsman, in a forest abounding with beasts of prey. Indeed, after the fall of that foremost one of Bharata's race, the Kuru host looked like the firmament divested of stars, or like the sky without the atmosphere, or like the earth with blasted crops, or like an oration disfigured by bad grammar, or like the Asura host of old after Vali had been smitten down, or like a beautiful damsel deprived of husband, or like a river whose waters have been dried up, or like a roe deprived of her mate and encompassed in the woods by wolves; or like a spacious mountain cave with its lion killed by a Sarabha. Indeed, O chief of the Bharatas, the Bharata host, on the fall of Ganga's son, became like a frail boat on the bosom of the ocean, tossed by a tempest blowing from every side. Exceedingly afflicted by the mighty and heroic Pandavas of sure aim, the Kaurava host, with its steeds, car-warriors and elephants much troubled, became exceedingly distressed, helpless, and panic-stricken. And the frightened kings and the common soldiers, no longer relying upon one another, of that army, deprived of Devavrata, seemed to sink into the nethermost region of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवव्रते तु निहते कुरूणामृषभे तदा।  
@@ -350,6 +408,13 @@ _धृतराष्ट्रने पूछा—_ तात! संजय! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the Kauravas remembered Karna, who indeed, was equal to Devavrata himself.
+
+All hearts turned to that foremost of all wielders of arms, that one resembling a guest resplendent (with learning and ascetic austerities).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +444,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all hearts turned to him, as the heart of a man in distress turneth to a friend capable of relieving that distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -416,6 +486,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, the kings then cried out saying, Karna! Karna! The son of Radha, our friend, the son of a Suta, that one who is ever prepared to lay down his life in battle! Endued with great fame, Karna, with his followers and friends, did not fight for these ten days.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -732,6 +807,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O, summon him soon!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राधेयं हितमस्माकं सूतपुत्रं तनुत्यजम्।  
@@ -759,6 +839,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty-armed hero, in the presence of all the Kshatriyas, during the mention of valiant and mighty car-warriors, was by Bhishma classed as an Ardha-ratha, although that bull among men is equal to two Maharathas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -789,6 +874,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even thus was he classed during the counting of Rathas and Atirathas, he that is the foremost (of all Rathas and Atirathas), he that is respected by all heroes, he that would venture to fight even with Yama, Kuvera, Varuna, and Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथातिरथसंख्यायां योऽग्रणीः शूरसम्मतः ।  
@@ -810,6 +900,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through anger caused by this, O king, he had said unto Ganga's son these words: 'As long as thou livest, O thou of Kuru's race, I will never fight! if thou, however, succeedest in slaying the sons of Pandu in great battle, I shall, O Kaurava, with Duryodhana's permission, retire into the woods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -853,6 +948,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, on the other hand, thou, O Bhishma, slain by the Pandavas, attainest to heaven, I shall then, on a single car, slay all of them, whom thou regardest as great car-warriors.' Having said this, mighty-armed Karna of great fame, with thy son's approval, did not fight for the first ten days.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महाबाहुर्दशाहानि महायशाः ।  
@@ -873,6 +973,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhishma, of great prowess in battle and of immeasurable might, slew, O Bharata, a very large number of warriors belonging to Yudhishthira's army.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मः समरविक्रान्तः पाण्डवेयस्य भारत।  
@@ -892,6 +997,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When, however, that hero of sure aim and great energy was slain, thy sons thought of Karna, like persons desirous of crossing a river thinking, of a boat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -938,6 +1048,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy warriors and thy sons, together with all the kings, cried out, saying, Karna! And they all said, 'Even this is the time for the display of his prowess.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते स्म हि राधेयं सूतपुत्रं तनुत्यजम्।  
@@ -957,6 +1072,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Our hearts are turned to that Karna who derived his knowledge of weapons from Jamadagni's son, and whose prowess is incapable of being resisted!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -982,6 +1102,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, indeed, O king, is competent to save us from great dangers, like Govinda always saving the celestials from great dangers.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1014,6 +1139,11 @@ _संजयने कहा—_ राजन्! उस युद्धमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Unto Sanjaya who was thus repeatedly applauding Karna, Dhritarashtra sighing like a snake, said those words.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु संजयं कर्णं कीर्तयन्तं पुनः पुनः।  
@@ -1039,6 +1169,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, '[I understand] that the hearts of all of you are turned towards Vikartana's son Karna, and that all of you, saw that son of Radha, that hero of the Suta caste, ever prepared to lay down his life in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तद्वैकर्तनं कर्णमगमद् वो मनस्तदा।  
@@ -1063,6 +1198,11 @@ _धृतराष्ट्रने कहा—_ संजय! जब तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I hope that hero of prowess incapable of being baffled, did not falsify the expectations of Duryodhana and his brothers, all of whom were then afflicted with grief and fear, and desirous of being relieved from their danger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1094,6 +1234,11 @@ _धृतराष्ट्रने कहा—_ संजय! जब तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Bhishma, that refuge of Kauravas, was slain, could Karna, that foremost of bowmen, succeed in filling up the gap caused?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1145,6 +1290,11 @@ _धृतराष्ट्रने कहा—_ संजय! जब तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filling up that gap, could Karna fill the foe with fear? Could he also crown with fruit the hopes, entertained by my sons, of victory?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

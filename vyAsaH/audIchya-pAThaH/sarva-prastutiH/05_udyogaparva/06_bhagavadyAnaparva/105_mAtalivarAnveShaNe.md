@@ -29,6 +29,11 @@ title_full = "105 भगवान् विष्णुके द्वारा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Kanwa said, 'Meanwhile, O Bharata, the mighty Garuda heard what had happened, viz., the bestowal by Sakra of length of days on the Naga Sumukha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गरुडस्तत्र शुश्राव यथावृत्तं महाबलः।  
@@ -53,6 +58,11 @@ _कण्व मुनि कहते हैं—_ भारत! महाब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And inflamed with great anger, that ranger of the firmament, Suparna, smiting the three worlds by the hurricane caused by the flappings of his wings, quickly came to Vasava. And Garuda said, 'O illustrious one, disregarding me why hast thou interfered with my sustenance. Having granted me a boon of thy own will, why dost thou now withdraw it?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +109,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Supreme Lord of all creatures hath, from the beginning, ordained what my food is to be.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निसर्गात् सर्वभूतानां सर्वभूतेश्वरेण मे।  
@@ -119,6 +134,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why dost thou then stand in the way of that divine decree?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृतश्चैष महानागः स्थापितः समयश्च मे।  
@@ -138,6 +158,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I had selected this great Naga and had fixed time, for O god, I had intended to offer the meat of his body, as sustenance to my numerous progeny. When he, therefore, hath obtained a boon from thee and hath become indestructible by me, how can I henceforth dare kill another of his species?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +190,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dost thou sport thus, O Vasava, as thou listest? I, however, shall have to die, as also the members of my family' and the servants whom I have engaged in my house. That will, I think, gratify thee, O Vasava!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं प्राणान् विमोक्ष्यामि तथा परिजनो मम।  
@@ -184,6 +214,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O slayer of Vala and Vritra, I deserve all this, nay more, since being the lord of the three worlds in might. I yet consented to become the servant of another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +240,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O monarch of the three worlds, Vishnu, however, is not the only cause of my inferiority, for though, O Vasava, I am quite thy equal, yet the sovereignty of the three worlds resteth on thee, O chief of the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयि तिष्ठति देवेश न विष्णुः कारणं मम।  
@@ -224,6 +264,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like thee, I also have a daughter of Daksha for my mother and Kasyapa for my father. Like thee, I also can, without any fatigue, bear the weight of the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +290,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have strength that is immeasurable and incapable of being resisted by any creature. In the war with the Daityas I also achieved grand feats.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असह्यं सर्वभूतानां ममापि विपुलं बलम्।  
@@ -264,6 +314,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Srutasri and Srutasena and Vivaswat, and Rochanamukha, and Prasrura, and Kalakaksha amongst the sons of Diti were slain by me. Perching yet on the flag-staff of thy younger brother's car I carefully protect it in battle, and sometimes also I bear that brother of thine on my back.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +360,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is, perhaps, for this that thou disregardest me. Who else in the universe is there that is capable of bearing such heavy burthens? Who is there that is stronger than myself? Superior though I am, I yet bear on my back this younger brother of thine with all his friends.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोऽन्यो भार सहो ह्यस्ति कोऽन्योऽस्ति बलवत्तरः।  
@@ -324,6 +384,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When, however, disregarding me thou hast interfered with my foods, thou hast, O Vasava, inflicted disgrace on me, like this younger brother of thine that had hitherto been disgracing me by making me bear him on my back.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +410,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards thyself, O Vishnu, amongst all those endued with prowess and strength that have been born of Aditi's womb, thou art superior in strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदित्यां य इमे जाता बलविक्रमशालिनः।  
@@ -364,6 +434,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yet thee I bear without any fatigue, with only one of my feathers. Think coolly then, O brother, who amongst us is stronger?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +466,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Kanwa continued, 'Hearing the proud words of that bird foreshadowing danger the bearer of the discus, provoking Tarkshya still more, said unto him, 'Though so very weak, why dost thou, O Garuda, yet regard thyself strong, O oviparous creature, it ill behoveth thee to vaunt thus in our presence. The three worlds united together cannot bear the weight of my body. I myself bear my own weight and thine also. Come now, bear thou the weight of this one right arm of mine. If thou canst bear even this, thy boast would be regarded as reasonable. Saying this, the holy one placed his arms on Garuda's shoulders. Thereupon the latter fell down, afflicted with its weight, confounded, and deprived of his senses. And Garuda, felt that the weight of that one arm of Vishnu was as great as that of the entire Earth with her mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +554,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with might infinitely greater, Vishnu, however, did not afflict him much.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावान्‌ हि भारः कृत्स्नायाः पृथिव्याः पर्वतैः सह।  
@@ -493,6 +578,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Achyuta did not take his life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +604,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That ranger of the sky, afflicted then by that immense weight, gasped for breath, and began to cast off his feathers. With every limb weakened, and utterly confounded, Garuda was almost deprived of his senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यात्तास्यः स्रस्तकायश्च विचेता विह्वलः खगः।  
@@ -533,6 +628,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The winged offspring of Vinata then, thus confounded and almost deprived of his senses, and rendered utterly helpless, bowing unto Vishnu with bent bead, feebly addressed him, saying, 'O illustrious Lord, the essence of that strength which sustains the universe dwelleth in this body of thine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +680,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What wonder, therefore, that I should be crushed down to the earth by a single arm of thine, stretched out at thy pleasure. It behoveth thee, O divine Lord, to forgive this winged creature that perches on thy flag-staff--this fool intoxicated with pride of strength, but now rendered utterly helpless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षन्तुमर्हसि मे देव विह्वलस्याल्पचेतसः।  
@@ -599,6 +704,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy great strength, O divine Lord, was never known to me before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -626,6 +736,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was for this that I regarded my own might to be unequalled.' Thus addressed, the illustrious Vishnu became gratified, and addressing Garuda with affection, said, 'Let not thy behaviour be such again.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्चक्रे स भगवान् प्रसादं वै गरुत्मतः।  
@@ -652,6 +767,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And saying this, Upendra threw Sumukha with the toe of his foot upon Garuda's breast. And from that time, O king, Garuda hath ever lived in friendship with that snake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पादाङ्‌गुष्ठेन चिक्षेप सुमुखं गरुडोरसि।  
@@ -671,6 +791,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was thus, O king, that mighty and illustrious Garuda, the son of Vinata, afflicted by the might of Vishnu, was cured of his pride.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -697,6 +822,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Kanwa continued, 'In the same way, O son of Gandhari, thou livest, O son, as long as thou approachest not the heroic sons of Pandu in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा त्वमपि गान्धारे यावत् पाण्डुसुतान् रणे।  
@@ -716,6 +846,11 @@ _कण्व मुनि कहते हैं—_ गान्धारी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who is there whom Bhima, that foremost of smiters, that mighty son of Vayu and Dhananjaya, the son of Indra, cannot slay in battle?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -737,6 +872,11 @@ _कण्व मुनि कहते हैं—_ गान्धारी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vishnu himself, and Vayu and Dharma, and the Aswins,--these gods are thy enemies. Let alone an encounter with them, thou art not competent even to look at them on the field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुर्वायुश्च शक्रश्च धर्मस्तौ चाश्विनावुभौ।  
@@ -757,6 +897,11 @@ _कण्व मुनि कहते हैं—_ गान्धारी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O prince, do not set thy heart upon war; let peace be made through the agency of Vasudeva. It behoveth thee to save thy race thus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदलं ते विरोधेन शमं गच्छ नृपात्मज।  
@@ -776,6 +921,11 @@ _कण्व मुनि कहते हैं—_ गान्धारी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This great ascetic Narada witnessed with his own eyes the incident (I have related to thee) which shows the greatness of Vishnu, and know that this Krishna is that bearer of the discus and the mace!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +951,11 @@ _कण्व मुनि कहते हैं—_ गान्धारी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words of the Rishi, Duryodhana contracted his eye-brows and began to breathe heavily. And casting his eyes then on Radha's son, he burst out into a loud laughter. And setting at naught those words of the Rishi, that wicked wretch began to slap his thigh that resembled the trunk of an elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -841,6 +996,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And addressing the Rishi, he said, 'I am, O great Rishi, precisely what the Creator hath made me. What is to be, must be. What also hath been ordained in my case must happen, I cannot act otherwise. What can these senseless declamations, therefore, avail?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "239 कर्ण आदिके द्वारा द्वै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "They then all saw king Dhritarashtra, O Janamejaya, and having seen him, enquired after his welfare, and were, in return, asked about their welfare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रं ततः सर्वे ददृशुर्जनमेजय।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then a cow-herd named Samanga, who had been instructed beforehand by them, approaching the king, spoke unto him of the cattle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तैर्विहितः पूर्वं समङ्गो नाम बल्लवः।  
@@ -74,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the son of Radha and Sakuni, O king, addressing Dhritarashtra, that foremost of monarchs, said, 'O Kaurava, our cattle-stations are now in a delightful place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्तरं च राधेयः शकुनिश्च विशाम्पते।  
@@ -93,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The time for their tale as also for marking the calves hath come. And, O monarch, this also is an excellent season for thy son to go ahunting!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +138,13 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee, therefore, to grant permission to Duryodhana to go thither.'
+
+"Dhritarashtra replied, 'The chase of the deer, as also the examination of cattle is very proper, O child!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +203,11 @@ _धृतराष्ट्र बोले—_ तात! हिंसक प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think, indeed, that the herdsmen are not to be trusted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु तत्र नरव्याघ्राः समीप इति नः श्रुतम्।  
@@ -200,6 +232,11 @@ _धृतराष्ट्र बोले—_ तात! हिंसक प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But we have heard that those tigers among men, the Pandavas, are now staying in the vicinity of those cattle stations. I think, therefore, ye should not go thither yourselves! Defeated by deceitful means they are now living in the deep forest in great suffering. O Radheya, they are mighty warriors and naturally able, they are now devoted to ascetic austerities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +263,11 @@ _धृतराष्ट्र बोले—_ तात! हिंसक प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Yudhishthira will not suffer his wrath to be awakened, but Bhimasena is naturally passionate. The daughter of Yajnasena is energy's self.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +299,11 @@ _धृतराष्ट्र बोले—_ तात! हिंसक प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Full of pride and folly, ye are certain to give offence. Endued with ascetic merit she will certainly consume you, or perhaps, those heroes, armed with swords and weapons!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +345,11 @@ _धृतराष्ट्र बोले—_ तात! हिंसक प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nor, if from force of numbers, ye seek to injure them in any respect, that will be a highly improper act, although, as I think, ye will never be able to succeed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ यूयं बहुत्वात् तानभियात कथंचन।  
@@ -317,6 +369,11 @@ _धृतराष्ट्र बोले—_ तात! हिंसक प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty-armed Dhananjaya hath returned thence to the forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +400,11 @@ _धृतराष्ट्र बोले—_ तात! हिंसक प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While unaccomplished in arms, Vivatsu had subjugated the whole earth before. A mighty warrior as he is and accomplished in arms now, will he not be able to slay you all?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकृतास्त्रेण पृथिवी जिता बीभत्सुना पुरा।  
@@ -362,6 +424,11 @@ _धृतराष्ट्र बोले—_ तात! हिंसक प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, if in obedience to my words, ye behave carefully having repaired thither, ye will not be able to live happily there in consequence of the anxiety ye will feel owing to a state of continued trustlessness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +455,11 @@ _धृतराष्ट्र बोले—_ तात! हिंसक प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, some soldier of yours may do some injury to Yudhishthira, and that unpremeditated act will be ascribed to your fault. Therefore, let some faithful men proceed there for the work of tale.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा सैनिकाः केचिदपकुर्युर्युधिष्ठिरम् ।  
@@ -412,6 +484,13 @@ _धृतराष्ट्र बोले—_ तात! हिंसक प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not think it is proper for thee, Bharata, to go thither thyself."
+
+"Sakuni said, 'The eldest of the sons of Pandu is cognisant of morality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +517,11 @@ _धृतराष्ट्र बोले—_ तात! हिंसक प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He pledged in the midst of the assembly, O Bharata, that he would live for twelve years in the forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मज्ञः पाण्डवो ज्येष्ठः प्रतिज्ञातं च संसदि।  
@@ -462,6 +546,11 @@ _शकुनि बोला—_ भारत! ज्येष्ठ पाण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The other sons of Pandu are all virtuous and obedient to Yudhishthira. And Yudhishthira himself, the son of Kunti, will never be angry with us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +578,11 @@ _शकुनि बोला—_ भारत! ज्येष्ठ पाण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, we desire very much to go on a hunting expedition, and will avail of that opportunity for supervising the tale of our cattle. We have no mind to see the sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगयां चैव नो गन्तुमिच्छा संवर्तते भृशम्।  
@@ -508,6 +602,11 @@ _शकुनि बोला—_ भारत! ज्येष्ठ पाण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We will not go to that spot where the Pandavas have taken up their residence, and consequently no exhibition of misconduct can possibly arise on our part.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +633,11 @@ _शकुनि बोला—_ भारत! ज्येष्ठ पाण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Thus addressed by Sakuni, that lord of men, Dhritarashtra, granted permission, but not very willingly, to Duryodhana and his counsellors to go to the place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः शकुनिना धृतराष्ट्रो जनेश्वरः।  
@@ -553,6 +657,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And permitted by the monarch the Bharata prince born of Gandhari started, accompanied by Karna and surrounded by a large host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -574,6 +683,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he was also accompanied by Dussasana and Suvala's son of great intelligence and by many other brothers of his and by ladies in thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनेन च तथा सौबलेन च धीमता।  
@@ -593,6 +707,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as the mighty-armed prince started for beholding the lake that was known by the name of Dwaitavana, the citizens (of Hastina), also accompanied by their wives began to follow him to that forest. Eight thousand cars, thirty thousand elephants, nine thousand horses, and many thousands of foot-soldiers, and shops and pavilions and traders, bards and men trained in the chase by hundreds and thousands followed the prince.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -671,6 +790,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as the king started, followed by this large concourse of people, the uproar that was caused there resembled, O king, the deep tumult of the ranging winds in the rainy season.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रयाणे नृपतेः सुमहानभवत् स्वनः।  
@@ -690,6 +814,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And reaching the lake Dwaitavana with all his followers and vehicles, king Duryodhana took up his quarters at the distance of four miles from it."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "182 भीष्म और परशुरामका युद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Next morning, O king, when the sun rose brightly, the combat between myself and him of Bhrigu's race, again, commenced.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रभाते राजेन्द्र सूर्ये विमलतां गते।  
@@ -53,6 +58,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Rama, that foremost of smiters, stationed on his quickly-moving car, rained on me a thick downpour of arrows like the clouds on the mountain-breast. My beloved charioteer then, afflicted by that arrowy shower, swerved from his place in the car, filling me with grief on his account. A total unconsciousness then came over him. And thus wounded by that arrowy downpour he fell down upon the earth in a swoon. And afflicted as he had been by Rama's shafts, he soon gave up his life. Then, O great king, fear entered my heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +108,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when, on the death of my charioteer, I was still lamenting for him with heart unhinged by sorrow, Rama began to shoot at me many death-dealing shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +166,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, even when endangered at the death of my charioteer I was lamenting for him, he of Bhrigu's race, drawing the bow with strength, pierced me deep with an arrow!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सूते हते तस्मिन् क्षिपतस्तस्य मे शरान्।  
@@ -191,6 +211,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, that blood-drinking shaft, falling upon my breast, pierced me through and fell simultaneously with my person upon the earth!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मे भुजान्तरे राजन् निपत्य रुधिराशनः।  
@@ -210,6 +235,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O bull of Bharata's race, thinking I was dead, Rama repeatedly roared aloud like the clouds and rejoiced exceedingly!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +288,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+indeed, O king, when thus I fell down on the earth, Rama, filled with joy, sent forth loud shouts along with his followers, while all the Kauravas who stood beside me and all those who came there to witness the combat were afflicted with great woe on seeing me fall. While lying prostrate, O lion among kings, I beheld eight Brahmanas endued with the effulgence of the sun or the fire. They stood surrounding me on that field of battle and supporting me on their arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम तत्राभवन् ये तु कुरवः पार्श्वतः स्थिताः।  
@@ -280,6 +315,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, borne up by those Brahmanas I had not to touch the ground. Like friends they supported me in mid-air while I was breathing heavily.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +354,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they were sprinkling me with drops of water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्ष्यमाणश्च तैर्विप्रैर्नाहं भूमिमुपास्पृशम् ।  
@@ -333,6 +378,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And bearing me up as they stood, they then, O king, repeatedly said unto me, 'Do not fear!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +404,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let prosperity be thine!' Comforted then by those words of theirs, I quickly rose up. I then beheld my mother Ganga--that foremost of the rivers, stationed on my car. Indeed, O king of the Kurus, it was that great river-goddess who had controlled my steeds in the combat (after my charioteer's fall)! Worshipping then the feet of my mother and of the spirits of my ancestors, I ascended my car. My mother then protected my car, steeds, and all the implements of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +462,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With joined bands I entreated her to go away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ररक्ष सा मां सरथं हयांश्चोपस्कराणि च।  
@@ -427,6 +487,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having dismissed her, I myself restrained those steeds endued with the speed of the wind, and fought with Jamadagni's son, O Bharata, till the close of the day!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं स्वयमुद्यम्य हयांस्तान् वातरंहसः।  
@@ -446,6 +511,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O chief of the Bharatas, in course of that combat, I shot at Rama a powerful and heart-piercing arrow endued with great speed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +557,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afflicted with that shaft, Rama then, his bow loosened from his grasp, fell down upon the earth on his knees, reft of consciousness!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् निपतिते रामे भूरिसहस्रदे।  
@@ -512,6 +587,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when Rama, that giver of many thousands (of golden coins) fell, masses of clouds covered the firmament, pouring a copious shower of blood! And meteors by hundreds fell, and thunder-rolls were heard, causing everything to tremble! And suddenly Rahu enveloped the blazing sun, and rough winds began to blow! And the earth itself began to tremble. And vultures and crows and cranes began to alight in joy! And the points of the horizon seemed to be ablaze and jackals began repeatedly to yell fiercely! And drums, unstruck (by human hands), began to produce harsh sound! Indeed, when the high-souled Rama embraced the earth, reft of consciousness, all these frightful and alarming omens of evil were seen!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उल्काश्च शतशः पेतुः सनिर्घाताः सकम्पनाः।  
@@ -536,6 +616,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all on a sudden rising up, Rama approached me once more, O Kaurava, for battle, forgetting everything and deprived of his senses by anger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +666,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that mighty-armed one took up his bow endued with great strength and also a deadly arrow. I, however, resisted him successfully. The great Rishis then (that stood there) were filled with pity at the sight, while he, however, of Bhrigu's race, was filled with great wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -634,6 +724,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I then took up a shaft, resembling the blazing fire that appears at the end of the Yuga, but Rama of immeasurable soul baffled that weapon of mine. Then covered by clouds of dust, the splendour of the solar disc was dimmed, and the sun went to the western mount. And night came with its delicious and cool breezes, and then both of us desisted from the fight. In this way, O king, when evening came the fierce battle ceased, and (next day) with the re-appearance of the sun it commenced again.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -708,6 +803,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it lasted for three and twenty days together.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

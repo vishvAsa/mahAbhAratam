@@ -40,6 +40,11 @@ title = "16 अहङ् क्रतुरहम्"
 
 9.16 I am the Kratu, namely, I am Jyotistoma and other Vedic sacrifices. I alone am the Great Sacrifice (the fivefold sacrifices). I am the Svadha, the libation offered to nourish the hosts of manes. I am the herb, namely, oblation. I am the Mantra. I alone am the clarified butter. This implies other illustrations also. I alone am the oblation of Soma etc. Such is the meaning. I am the fire such as Ahavaniya etc. I am the act of offering into fire.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'I am the kratu, I the yajña, I the svadhā, I the aushadha, I the mantra', I Myself the buttter, I the fire, and I the hutam.'*
+</details>
 </details>
 
 </div>
@@ -125,9 +130,26 @@ offering. Besides,
 समुदायार्थः।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 अहमिति। ननु तव परब्रह्मत्वाद् एकत्वेनोपासकानां त्वदुपासकत्वमस्तु नाम, कथं पुनरादित्यचन्द्रादिदेवतान्तरोपासकानां विश्वरूपोपासकानां च त्वदुपासकत्वमित्याक्षेपसङ्गतिं पूर्वोत्तरश्लोकयोर्दर्शयति— यदिति। सर्वस्यापि जगतो मयि कल्पितत्वात् कल्पितस्याधिष्ठानानतिरेकात् ‘सर्वं खल्विदं ब्रह्मे’ति श्रुतेश्च सर्वमप्यहमेव। यत्त्वादित्यादिदेवताशरीरावच्छिन्नं चैतन्यं तस्य मद्रूपत्वाद् आदित्यादयोऽप्यहमेव। ततश्चेश्वरबुद्ध्या आदित्याद्युपासने विश्वोपासने वा ईश्वरोपासनमेव कृतं भवतीति भावः समाधानस्य। अहं क्रतुः भवामीति शेषः। एवमुत्तरत्रापि। ओषध्यः फलपाकान्ताः व्रीह्यादयः, तासामिदम् औषधमन्नम्। हुतं हवनाख्यं कर्म क्रिया ॥१६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I am kratu, I am yajna, I am svadhâ, I am aushadha, I am mantra, Myself the butter, I am fire, I the act of offering.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अहमिति चतुर्भिः । यः क्रतुराधानाद्यश्वमेधान्तो यागः श्रुत्युक्तः सोऽहमेव । अद्वितीय़ार्थे एवकारः सर्वत्रान्वेति । यज्ञ औपासनादीशआनबल्यन्तः स्मार्तोऽहमेव । ऋतुयज्ञयोरङ्गिनोर्ब्रह्मत्वे तदङ्गानां देवतायजमानादीनां ब्रह्मत्वमेव बोद्धव्यम् । स्वधाशब्देन पितृभ्यो यत्क्रियते पार्वणश्राद्धादि तत्स्वधाशब्दितमहमेव । यत्प्राणिभिर्भुज्यते व्रीह्याद्योषधिभ्यः समुत्पन्नमन्नं तदौषधमहमेव । भोज्यस्य ब्रह्मत्वे भोक्त्रादीनां ब्रह्मत्वमेव सिद्धं । येन देवताभ्यः पितृभ्यश्च स्वाहास्वधान्तेन हविर्दीयते स मन्त्रोऽहमेव । आज्यं चरुपुरोडाशाद्यहमेव । अग्निरप्यहमेव । हुतं हवनक्रिया चाप्यहमेव ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अहमिति । अग्निष्टोमादि श्रौतं कर्माहमेवेत्याह—क्रतुरिति । स्मृत्युक्तं पञ्चयज्ञादिकं कर्माहमेवेत्याह—यज्ञ इति । श्राद्धादिकं कर्माहमेवेत्याह—स्वधेति । ओषधिभवमन्नं भेषजं वा ऽहमेवेत्याह—औषधमिति । पितृदेवतोद्देशेन येन हविर्दीयते स याज्यापुरोऽनुवाक्यावहमेवेत्याह— मन्त्र इति । मन्तारं त्रायत इति मन्त्रः, मनोव्यापाराधीनत्वात् । होमसाधनद्रव्यमहमित्याह—आज्यमिति । आहवनीयादिरहमिति विशिनष्टि— अग्निरिति । हवनक्रिया ऽप्यहमित्यादिशति—हुतमिति । क्रियाकारकफलादिकं मदतिरिक्तं नास्तीत्यर्थः ।  
+इतश्च सर्वात्मकत्वं स्फोरयति—
 </details>
 </details>
 
@@ -151,6 +173,11 @@ offering. Besides,
 इत्यादेरिव द्रष्टव्यम्। क्रतवः इति क्रतुयज्ञशब्दयोरर्थभेदमाह।
 सामान्यविशेषभावेन भेद इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I, the Kratu ; I, the Yagna ; Swadha am I ; I am the herb ; I, the sacred text ; I, also the butter ; I am the fire ; I, the offering.
+</details>
 </details>
 
 </div>
@@ -160,16 +187,33 @@ offering. Besides,
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥9.16 -- 9.19॥ ननु कर्म तावत् कारककलापव्याप्तभेदोद्रेकि कथमभिन्नं भगवत्पदं प्रापयतीति उच्यते -- अहं क्रतुरिति अर्जुनेत्यनन्तम्। एकस्यैव निर्भागस्य ब्रह्मतत्त्वस्य परिकल्पित \[भेदवत्\] साधनाधीनं कर्म पुनरेकत्वं निर्वर्तयति क्रियायाः सर्वकारकात्मसाक्षात्कारेणावस्थाने भगवत्पदप्राप्तिं प्रत्यविदूरत्वात्। उक्तं च -- सेयं क्रियात्मिका शक्तिः शिवस्य पशुवर्तिनी।  
-  
-बन्धयित्री स्वमार्गस्था ज्ञाता सिद्ध्युपपादिका॥ +++(Spk; III; 16)+++इति मयाप्युक्तम् -- उपक्रमे यैव बुद्धिर्भावाभावानुयायिनी।  
-  
-उपसंहृतिकाले सा भावाभावानुयायिनी॥ इति। तत्र तत्र वितत्य विचारितचरमेतत् इतीहोपरम्यते +++(S omits इति)+++। तपाम्यहमित्यादि अद्वैतकथाप्रसङ्गेनोक्तम्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 9.16 See Comment under 9.19
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अहं क्रतुरहं यज्ञः स्वधाहमहमौषधम् ।  
+मन्त्रोऽहमहमेवाज्यमहमग्निरहं हुतम् ॥ १७ ॥
+
+क्रतुयज्ञयोर्यद्यपि पर्यायत्वेन व्यवहारः, तथापि  
+यज्ञशब्दसन्निधाने पशुसोमादिसाधनविशिष्ट एव यज्ञः  
+क्रतुशब्देन अत्र
+
+प्. २०८) उक्तः । यज्ञशबेन पाकयज्ञानां ग्रहणं, ततो  
+यथाप्रतिपादितब्रह्माद्वैतस्थित्या सर्वो  
+यागविधिर्नानादेवतासंप्रदानः अहम् एव । तथा स्वधा  
+पितृतर्पणमन्त्रोऽपि अहम् एव । तथा नानौषधिविकारात्मकम्  
+औषधं यागोपकरणद्रव्यम् अहम् एव । तथा  
+संप्रदानभूतदेवतासंमुखीकारादिविविधार्थवाचकशब्द-  
+विशेषरूपः मन्त्रः यज्ञोपकरणविशेषोऽपि अहम् । तथा आज्यं  
+घृतं तर्पणद्रव्यम् । तथा अग्निः आहवनीयादिर्यागविध्यधिकरणम्  
+। तथा हुतं हवनं होमकर्म, इति यज्ञादिरूपतया  
+ब्रह्मार्पणविधिन्यायेन अहम् एव स्थितः, इति अत्र तात्पर्यम् ॥ १७ ॥
 </details>
 </details>
 
@@ -259,6 +303,16 @@ and I am the Act of offering.
 9.16 अहम् I; क्रतुः sacrifice; अहम् I; यज्ञः the sacrifice; स्वधा the offering to Pitris or ancestors; अहम् I; अहम् I; औषधम् the medicinal herbs and all plants; मन्त्रः sacred syllable; अहम् I; अहम् I; एव also;
 आज्यम् ghee or clarified butter; अहम् I; अग्निः the fire; अहम् I; हुतम्
 the offering.Commentary Kratu is a kind of Vedic sacrifice.Yajna is the worship enjoined in the Smriti or the holy books laying down lay and the code of conduct.I am the Mantra; the chant with which the oblation is offered to the manes or ancestors; and the shining ones (the Devatas or gods). Hutam also means the act of offering. Aushadham All plants including rice and barley or medicine that can cure diseases. (Cf.IV.24)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am Kratu, I am Yajna, I am the oblation to the Manes, I am the product of annuals, I am the Mantra, I alone am the clarified butter, I am the (sacrificial) fire and the offering in the fire.
+</details>
+
+<details><summary>Telang</summary>
+
+I am the Kratu, I am the Yagña, I am the Svadhâ, I the product of the herbs. I am the sacred verse. I too am the sacrificial butter, and I the fire, I the offering.
 </details>
 </details>
 

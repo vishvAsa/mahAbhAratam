@@ -29,6 +29,11 @@ title_full = "233 ब्राह्मप्रलय एवं महाप्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'I shall now tell thee, how, when his day is gone and his night comes, he withdraws all things unto himself, or how the Supreme Lord, making this gross universe exceedingly subtile, merges everything into his Soul. When the time comes for universal dissolution, a dozen Suns, and Agni with his seven flames, begin to burn.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्याहारं तु वक्ष्यामि शर्वर्यादौ गतेऽहनि।  
@@ -75,6 +80,11 @@ _व्यासजी कहते हैं—_ बेटा! अब मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole universe, wrapt by those flames, begins to blaze forth in a vast conflagration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिव्यां यानि भूतानि जङ्गमानि ध्रुवाणि च।  
@@ -94,6 +104,11 @@ _व्यासजी कहते हैं—_ बेटा! अब मैं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All things mobile and immobile that are on the earth first disappear and merge into the substance of which this planet is composed. After all mobile and immobile objects have thus disappeared, the earth, shorn of trees and herbs, looks naked like a tortoise shell. Then water takes up the attribute of earth, viz., scent. When earth becomes shorn of its principal attribute, that element is on the eve of dissolution.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +130,11 @@ _व्यासजी कहते हैं—_ बेटा! अब मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Water then prevails. Surging into mighty billows and producing awful roars, only water fills this space and moves about or remains still.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमेरपि गुणं गन्धमाप आददते यदा।  
@@ -134,6 +154,11 @@ _व्यासजी कहते हैं—_ बेटा! अब मैं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the attribute of water is taken by Heat, and losing its own attribute, water finds rest in that element. Dazzling flames of fire, ablaze all around, conceal the Sun that is in the centre of space.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +206,11 @@ _व्यासजी कहते हैं—_ बेटा! अब मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, then, space itself, full of those fiery flames, burns in a vast conflagration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाऽऽदित्यं स्थितं मध्ये गूहन्ति शिखिनोऽर्चिषः।  
@@ -201,6 +231,11 @@ _व्यासजी कहते हैं—_ बेटा! अब मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Wind comes and takes the attribute, viz., form of Heat or Light, which thereupon becomes extinguished, yielding to Wind, which, possessed of great might, begins to be awfully agitated. The Wind, obtaining its own attribute, viz., sound, begins to traverse upwards and downwards and transversely along all the ten points. Then Space takes the attribute, viz., sound of Wind, upon which the latter becomes extinguished and enters into a phase of existence resembling that of unheard or unuttered sound.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्योतिषोऽपि गुणं रूपं वायुराददते यदा।  
@@ -220,6 +255,11 @@ _व्यासजी कहते हैं—_ बेटा! अब मैं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Space is all that remains, that element whose attribute, viz., sound dwells in all the other elements, divested of the attributes of form, and taste, and touch, and scent, and without shape of any kind, like sound in its unmanifest state of existence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +301,11 @@ _व्यासजी कहते हैं—_ बेटा! अब मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then sound, which is the attribute of space, is swallowed up by Mind which is the essence of all things that are manifest. Thus Mind which in itself is unmanifest withdraws all that is manifested by Mind. This withdrawal of Mind as displayed into Mind as undisplayed or subtile, is called the destruction of the vast external universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरूपमरसस्पर्शमगन्धं न च मूर्तिमत्।  
@@ -301,6 +346,11 @@ _व्यासजी कहते हैं—_ बेटा! अब मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Chandrama's having made Mind (thus) withdraw its attribute into itself, swallows it up. When Mind, ceasing to exist, thus enters into Chandramas, the other attributes that are owned by Iswara are all that remain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदात्मगुणमाविश्य मनो ग्रसति चन्द्रमाः।  
@@ -320,6 +370,11 @@ _व्यासजी कहते हैं—_ बेटा! अब मैं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This Chandramas, which is called also Sankalpa, is then, after a very long time, brought under Iswara's sway, then reason being that that Sankalpa has to perform a very difficult act, viz., the destruction of Chitta or the faculties that are employed in the process called judgment. When this has been effected, the condition reached is said to be of high Knowledge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +401,11 @@ _व्यासजी कहते हैं—_ बेटा! अब मैं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Time swallows up this Knowledge, and as the Sruti declares, Time itself, in its turn, is swallowed up by Might, or Energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +462,11 @@ _व्यासजी कहते हैं—_ बेटा! अब मैं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Might or energy, however, is (again) swallowed up by Time, which last is then brought under her sway by Vidya. Possessed of Vidya, Iswara then swallows up non-existence itself into his Soul. That is Unmanifest and Supreme Brahma. That is Eternal, and that is the Highest of the High. Thus all existent creatures are withdrawn into Brahma. Truly hath this, which should be conceived (with the aid of the scriptures) and which is a topic of Science, been thus declared by Yogins possessed of Supreme Souls, after actual experience.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथावत् कीर्तितं सम्यगेवमेतदसंशयम् ।  
@@ -421,6 +486,15 @@ _व्यासजी कहते हैं—_ बेटा! अब मैं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even thus doth the Unmanifest Brahma repeatedly undergo the processes of Elaboration and Withdrawal (i.e., Creation and Destruction), and even thus Brahman's Day and Night each consist of a thousand yugas.'" [^g12_12_233_1_n1] [^g12_12_233_1_n2]
+
+[^g12_12_233_1_n1]: From what has been said in the previous Sections, the reader will have no difficulty in understanding what is meant by abhivyaktatmakam manah. It is mind that is the essence of all that is abhivyakta or manifest. That mind swallows up the attribute of Space. Hence it is avyaktam, that swallows up the manaso vyaktam. This swallowing up is Brahmah sampratisancharah or destruction of the outward universe in its manifest vastness. The commentator gives the substance of the verse in these words: manahkalpito virat manasi eva liyate. From the verses that follow it would seem that the object of this section is to describe the yogin's pratyahara and not the actual dissolution of the universe.
+
+[^g12_12_233_1_n2]: Verses 16 and 17 are exceedingly difficult. The commentator has shown great learning in expounding them. Unfortunately, the subject is a yoga mystery, and the explanation and illustrations of the commentator refer to things beyond the reach of ordinary experience and intelligence. The words Chandramas, Kala, and Valam, and Akasa also and Ghosa (in verse 17), are technical terms of yoga. I referred the passage to more than one learned Pundit. My referees are of opinion that a yoga mystery is here expounded, which yogins alone can understand. European scholars will probably smile at the statement that there is a hidden meaning in these words. Most readers will take the verses for nonsense. Reflection, however, has convinced me that yoga is not nonsense. One who has not studied the elements of Geometry or Algebra, cannot, however intelligent, hope to understand at once a Proposition of the Principia or the theorem of De Moivre. Failing to give the actual sense, I have contented myself with giving a verbal translation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

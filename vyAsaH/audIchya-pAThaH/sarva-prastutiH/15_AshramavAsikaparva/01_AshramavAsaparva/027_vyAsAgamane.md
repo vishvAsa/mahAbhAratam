@@ -49,6 +49,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'They passed that night which was characterised by auspicious constellations even thus, O king, in that retreat of righteous ascetics. The conversation that occurred was characterised by many reflections on morality and wealth. Consisting of delightful and sweet words, it was graced with diverse citations from the Srutis. The Pandavas, O king, leaving costly beds, laid themselves down, near their mother, on the bare ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत्र कथाश्चासंस्तेषां धर्मार्थलक्षणाः ।  
@@ -88,6 +93,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, those heroes passed that night, having eaten the food which was the food of the high-souled king Dhritarashtra. After the night had passed away, king Yudhishthira, having gone through his morning acts, proceeded to survey that retreat in the company of his brothers. With the ladies of his household the servants, and his priest, the king roved about the retreat in all directions, as he pleased, at the command of Dhritarashtra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +145,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He beheld many sacrificial altars with sacred fires blazing on them and with many ascetics seated on them, that had performed their oblations and poured libations in honour of the deities. Those altars were overspread with fruits and roots of the forest, and with heaps of flowers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श तत्र वेदीश्च संप्रज्वलितपावकाः।  
@@ -157,6 +172,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The smoke of clarified butter curled upwards from them. They were graced, besides, with many ascetics possessed of bodies that looked like the embodied Vedas and with many that belonged to the lay brotherhood. Herds of deer were grazing, or resting here and there, freed from every fear.
+
+Innumerable birds also were there, engaged in uttering their melodious notes, O king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगयूथैरनुद्विग्नैस्तत्र तत्र समाश्रितैः ।  
@@ -178,6 +200,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The whole forest seemed to resound with the notes of peacocks and Datyuhas and Kokilas and the sweet songs of other warblers. Some spots echoed with the chant of Vedic hymns recited by learned Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +256,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some were adorned with large heaps of fruits and roots gathered from the wilderness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स राजा धर्मात्मा परीत्याश्रममण्डलम्।  
@@ -250,6 +282,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Yudhishthira then gave those ascetics jars made of gold or copper which he had brought for them, and many deer-skins and blankets and sacrificial ladles made of wood, and Kamandalus and wooden platters, and pots and pans, O Bharata. Diverse kinds of vessels, made of iron, and smaller vessels and cups of various sizes, were also given away by the king, the ascetics taking them away, each as many as he liked. King Yudhishthira of righteous soul, having thus roved through the woods and beheld the diverse retreats of ascetics and made many gifts, returned to the place where his uncle was. He saw king Dhritarashtra, that lord of Earth, at his ease, with Gandhari beside him, after having finished his morning rites. The righteous-souled monarch saw also his mother, Kunti, seated not much remote from that place, like a disciple with bent head, endued with humility. He saluted the old king, proclaiming his name. 'Sit down' were the words the old king said. Receiving Dhritarashtra's permission, Yudhishthira sat himself down on a mat of Kusa grass.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the other sons of Pandu with Bhima among them, O thou of Bharata's race, saluted the king and touched his feet and sat themselves down, receiving his permission. The old Kuru king, surrounded by them, looked exceedingly beautiful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनादयश्चैव पाण्डवा भरतर्षभ ।  
@@ -312,6 +354,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, he blazed with a Vedic splendour like Vrihaspati in the midst of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +380,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After they had sat themselves down, many great Rishis, viz., Satayupa and others, who were denizens of Kurukshetra, came there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तेषूपविष्टेषु समाजग्मुर्महर्षयः ।  
@@ -352,6 +404,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The illustrious and learned Vyasa, possessed of great energy, and reverenced by even the celestial Rishis, showed himself, at the head of his numerous disciples, unto Yudhishthira.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +430,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kuru king Dhritarashtra, Kunti's son Yudhishthira of great energy, and Bhimasena and others, stood up and advancing a few steps, saluted those guests.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजा कौरव्यः कुन्तीपुत्रश्च वीर्यवान्।  
@@ -393,6 +455,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Approaching near, Vyasa, surrounded by Satayupa and others, addressed king Dhritarashtra, saying,--'Be thou seated.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समागतस्ततो व्यासः शतयूपादिभिर्वृतः ।  
@@ -412,6 +479,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The illustrious Vyasa then took an excellent seat made of Kusa grass placed upon a black deer-skin and covered with a piece of silken cloth. They had reserved that seat for him. After Vyasa had been seated, all those foremost of regenerate persons, endued with abundant energy, sat themselves down, having received the permission of the Island-born sage."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

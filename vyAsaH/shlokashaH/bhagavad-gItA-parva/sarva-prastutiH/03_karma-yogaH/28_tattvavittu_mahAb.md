@@ -41,6 +41,7 @@ title = "28 तत्त्ववित्तु महाबाहो"
 विभाग-शब्दो द्वन्द्वात् परत्वात् प्रत्येकम् अन्वितः।  
 </details>
 
+
 **तत्त्ववित्**  
 **गुणाः** सत्त्वादयः  
 **स्व-गुणेषु** स्वेषु कार्येषु **वर्तन्ते इति मत्वा**  
@@ -69,6 +70,11 @@ title = "28 तत्त्ववित्तु महाबाहो"
 <details><summary>आदिदेवानन्दः</summary>
 
 3.28 But he who knows the truth about the divisions of the Gunas and their actions - namely, about the division among Sattva etc., on the one hand, and the divisions among their respective functionings on the other hand - it is he who, realising that Gunas, i.e., Sattva etc., are operating on their own products, is not attached to the actions of the Gunas, being convinced, 'I am not the doer.'
+</details>
+
+<details><summary>Govindacharya</summary>
+
+Whereas the truth-knower, O mighty-armed! of the nature and work of the guṇas,footnote{Guṇās=qualities of matter, see note 1, p. 79. See also XIII-20 and 29.} knowing that guṇasfootnote{Guṇās=qualities of matter, see note 1, p. 79. See also XIII-20 and 29.} rest in guṇas,footnote{Guṇās=qualities of matter, see note 1, p. 79. See also XIII-20 and 29.} giveth up attachment.’
 </details>
 </details>
 
@@ -212,11 +218,29 @@ of the organs.'
 चिन्त्यम्।
 </details>
 
+
 <details><summary>रामरायः - २८</summary>
 
 तत्त्वविदिति। तुशब्दस्य पूर्वोक्तवैलक्षण्यद्योतकत्वादाह— यः पुनर्विद्वानिति। हे महाबाहो! गुणकर्मविभागयोस्तत्त्ववित्तु गुणा गुणेषु वर्तन्त इति मत्वा न सज्जते। तत्त्वं याथार्थ्यं वेत्ति जानातीति तत्त्ववित्। ‘द्वन्द्वान्ते श्रूयमाणं प्रत्येकं सम्बध्यते’ इति न्यायादाह— गुणविभागस्य कर्मविभागस्य चेति। गुणकर्मणोर्विभागौ गुणकर्मविभागौ तयोरिति समासः। वक्ष्यति भगवांश्चतुर्थाध्याये स्वयमेव गुणकर्मविभागद्वयम्— ‘सत्त्वात् संजायते ज्ञानं रजसो लोभ एव च। प्रमादमोहौ तमसो भवतोऽज्ञानमेव च॥’ इत्यादि। सति तु गुणकर्मविभागज्ञाने— ‘नान्यं गुणेभ्यः कर्तारं यदा द्रष्टाऽनुपश्यति। गुणेभ्यश्च परं वेत्ति मद्भावं सोऽधिगच्छति॥’ इति तत्रैव वक्ष्यमाणरीत्या गुणा एव कर्मकर्तारो नाहमिति मन्यते। ततश्च मुक्तो भवति। इदमेवात्राप्युच्यते— ‘गुणा गुणेषु वर्तन्त इति मत्वा न सज्जते’ इति। करणात्मका इति। इन्द्रियरूपेण परिणताः सत्त्वादिगुणा इत्यर्थः। विषयात्मकेषु शब्दादिविषयरूपेण परिणतेषु सत्त्वादिगुणेष्वित्यर्थः। सर्वस्यापि जगतः सत्त्वादिगुणकार्यत्वादिति भावः। गुणानां गुणेषु वृत्त्युक्त्या फलितमाह— नात्मेति। आत्मा न गुणेषु वर्तत इत्यर्थः। न सज्जत इति। गुणकर्मस्विति भावः। यद्वा ‘गुणस्त्वावृत्तिशब्दादिज्येन्द्रियामुख्यतन्तुषु’ इति कोशाद् गुणाः इन्द्रियाणि, कर्माणि तद्व्यापाराः, तद्विभागवित् अस्येन्द्रियस्येदं कर्मेति वेत्तेत्यर्थः। अन्यत्तुल्यम्। गुणेभ्यः \[सकाशात् , कर्मभ्यः\] सकाशाच्चात्मनो विभागौ गुणकर्मविभागाविति श्रीधरः॥२८॥
 
 [[१८३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But he who knows the truth, O mighty-armed, about the divisions of the energies and (their) functions, is not attached, thinking that the energies act upon the energies.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तत्त्वविदिति । गुणकर्मविभागयोः गुणाश्चक्षुरादयो वागादयो बुद्धिर्मनश्च । तत्र चक्षुःश्रोत्रादीनामेव दर्शनश्रवणादिक्रिया, वाक्पाण्यादीनामेव वचनादानादिक्रिया, बुद्धेरेवाहंकरणक्रिया, मनस एव संकल्पनक्रिया, आत्मनस्तु कूटस्थासङ्गचिद्रूपेणावस्थानमात्रं, एवं गुणविभागः कर्मविभागश्च तयोर्गुणकर्मविभागयोरात्मनश्च तत्त्वं याथात्म्यं सम्यग्वेत्तीति तत्त्वविद्विद्वान् । तुशब्दोऽविद्वद्व्यावृत्त्यर्थः । सर्वकर्मसु गुणाश्चक्षुरादय एव गुणेषु रूपादिषु वर्तन्ते, वागादय एव वचनादिषु वर्तन्ते, बुद्धिरेव तेषां कर्मस्वहंकर्तेत्यहंकरोति, अहं तु न शृणोमि, न पश्यामि, न वदामि, न करोमि, न गच्छामि किंतु-कूटस्थासङ्गचिदात्मना सर्वदा तूष्णीमेवासमीति मत्वा निश्चित्य तेषां कर्मसु न सज्जते । तत्राहंममेति प्रत्ययं न करोतीत्यर्थः ।  
+एवं देहेन्द्रियादिभिः क्रियमाणेषु कर्मसु स्वस्याकर्तृत्वदृष्ट्या विद्वान् स्वविलक्षणानज्ञान् कर्मिणः प्रमादेनापि न विचालयेदिति पुनरुक्तमेवार्थं द्रढयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तत्त्वविदिति । नाहं सत्त्वावित्रिगुणवान् निर्गुणत्वात्, नाहं कर्म न मे कर्माविक्रियत्वेनाहंकारममकाराभावादिति गुणकर्मविभागौ, तयोः गुणकर्मविभागयोः तत्त्वं याथाऽऽत्म्यं स्वाविद्याविजृम्भितत्वेन मिथ्यात्वज्ञानं तद्विपरीतत्वेन गुणकर्मविभागास्पृष्टं ब्रह्मैवाहम् अहमेव ब्रह्मेति प्रत्यगभिन्नं ब्रह्म च वेत्तीति तत्त्ववित् । अतत्त्वविद्विलक्षणत्वद्योतकः तुशब्दः । हे महाबाहो ! एवंभूतो ब्रह्मनिष्ठः संन्यासी गुणा गुणकार्याणि इन्द्रियाणि गुणेषु तत्कार्येषु शब्दादिविषयेषु स्वभावतो वर्तन्ते ब्रह्मात्मनः सकलविकारास्पृष्टत्वेन तदास्पदत्वेन च स्वभिन्नेन्द्रियेन्द्रियार्थवर्गाभावात् न मे प्रवृत्तिः निवृत्तिर्वा कदाचित् कुत्रचिदप्यस्तीति मत्वा कर्तृत्वाद्यभिमानवैकल्येन न सज्जते, आकाशवदसङ्गत्वान् , ‘असङ्गो न हि सज्जते꣡’ इति श्रुतेः ।  
+‘न बुद्धिभेदं जनयेत्’ इति श्लोकोक्तमर्थमुपसंहरति—
 </details>
 </details>
 
@@ -249,6 +273,11 @@ of the organs.'
 विवक्षितो ग्रन्थान्तरादवगन्तव्यः। गुणा गुणेष्विति पदद्वयस्य
 विवक्षितमर्थमाह **गुणा** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whereas he, O mighty-armed, who sees the truth, of the divisions of qualities and functions, understands that qualities are in qualities and, therefore, (he) forms no attachment.
+</details>
 </details>
 
 </div>
@@ -264,6 +293,12 @@ of the organs.'
 <details><summary>शङ्करनारायणः</summary>
 
 3.28 Tattvavit tu etc. On the other hand, the knower of the real nature of divisions of the Strands and of their actions, sets himself free by viewing 'The Prakrti acts; what comes to men ;' The ignorant men have been described as being attached to action (above III, 26). That attachment \[of theirs, the Lord\] demonstrates :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तत्त्ववित्तु महाबाहो गुणकर्मविभागयोः ।  
+गुणा गुणार्थे वर्तन्ते इति मत्वा न सज्जते ॥ २८ ॥
 </details>
 </details>
 
@@ -351,6 +386,16 @@ realises : 'The Strands are at their \[respective\] purposes' And hence he is no
 गुणकर्मविभागयोः of the divisions of alities and functions; गुणाः the alities (in the shape of senses); गुणेषु amidst the alities (in the shape of objects); वर्तन्ते remain; इति thus; मत्वा knowing; न not;
 सज्जते is attached.Commentary He who knows the truth that the Self is entirely distinct from the three Gunas and actions does not become attached to the actions. He who knows the truth about the classification of the Gunas and their respective functions understands that the alities as senseorgans move amidst the alities as senseobjects. Therefore he is not attached to the actions. He knows; I am Akarta -- I am not the doer.
 (Cf.XIV.23).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But he who knows, O mighty-armed one, the truth as to the differentiation of the senses (Gunas) and their functions (from the Self)—he knowing that the Gunas or senses, rest in the Gunas or sense-objects, is not attached.
+</details>
+
+<details><summary>Telang</summary>
+
+But he, O you of mighty arms! who knows the truth about the difference from qualities and the difference from actions, forms no attachments, believing that qualities deal with qualities.
 </details>
 </details>
 

@@ -33,6 +33,11 @@ title_full = "196 व्यासजीका द्रुपदको पाण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Vaivahika Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा वै नैमिषारण्ये देवाः सत्रमुपासते।  
@@ -93,6 +98,11 @@ _व्यासजीने कहा—_ पांचालनरेश! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Then all the Pandavas and the illustrious king of the Panchalas and all others there present stood up and saluted with reverence the illustrious Rishi Krishna (Dwaipayana). The high-souled Rishi, saluting them in return and enquiring after their welfare, sat down on a carpet of gold. And commanded by Krishna (Dwaipayana) of immeasurable energy, those foremost of men all sat down on costly seats.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोमश्च शक्रो वरुणः कुबेरः  
@@ -137,6 +147,13 @@ _व्यासजीने कहा—_ पांचालनरेश! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A little after, O monarch, the son of Prishata in sweet accents asked the illustrious Rishi about the wedding of his daughter. And he said, 'How, O illustrious one, can one woman become the wife of many men without being defiled by sin? O, tell me truly all about this.' Hearing these words Vyasa replied, 'This practice, O king, being opposed to usage and the Vedas, hath become obsolete. I desire, however, to hear what the opinion of each of you is upon this matter.'
+
+"Hearing these words of the Rishi, Drupada spoke first, saying, 'The practice is sinful in my opinion, being opposed to both usage and the Vedas. O best of Brahmanas, nowhere have I seen many men having one wife. The illustrious ones also of former ages never had such a usage amongst them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं वो भयं मानुषेभ्यो यूयं सर्वे यदामराः।  
@@ -161,6 +178,13 @@ _ब्रह्माजीने कहा—_ तुम्हें मनु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wise should never commit a sin. I, therefore, can never make up mind to act in this way. This practice always appeareth to me to be of doubtful morality.
+
+"After Drupada had ceased, Dhrishtadyumna spoke, saying 'O bull amongst Brahmanas, O thou of ascetic wealth, how can, O Brahmana, the elder brother, if he is of a good disposition, approach the wife of his younger brother? The ways of morality are ever subtle, and, therefore, we know them not. We cannot, therefore, say what is conformable to morality and what not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +249,18 @@ _भगवान् ब्रह्माजीने कहा—_ सूर्
 
 अतः वैवस्वतस्यैव तनुः प्रवृद्धा योगबलेन विपुला विभक्ता द्वैधीभावं गता सती । सा एषाम् अन्तो विनाशो भविता वीर्यं देवतासाम्यम् ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इन्द्रसेनेति विख्याता इत्यत्र पुरा पूर्वजन्मनि पूर्वोक्तप्रकारेण नालायनीति विश्रुता । पश्चात् सैव इन्द्रसेनेति विख्याता जाता । पूर्वजन्मनि नालायनीति विश्रुता, नलपुत्रीत्वात् सैव नालायनी नलनन्दिनीति च विश्रुता । तस्याः मुद्गलः पतिः । द्वितीये जन्मनीन्द्रसेना । तस्याः मौद्गल्यः मुद्गलपुत्रः पतिः ।
+
+ईर्ष्युम् ईर्ष्याशीलम् ।
+
+व्यापृतः व्यापारवान् कृतः ।
+
+वैवस्वतस्यैव तनुर्विभूत्वा इत्यत्र विभूत्वा विशेषेण भूत्वा सामर्थ्यवती भूत्वेत्यर्थः । अन्तः अन्तकः ।  
+पूर्वजदेववाक्यम् इत्यत्र पूर्वजदेवो ब्रह्मा ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +277,13 @@ _भगवान् ब्रह्माजीने कहा—_ सूर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We cannot do such a deed, therefore, with a safe conscience. Indeed, O Brahmana, I cannot say, 'Let Draupadi become the common wife of five brothers.'
+
+"Yudhishthira then spoke, saying, 'My tongue never uttereth an untruth and my heart never inclineth to what is sinful. When my heart approveth of it, it can never be sinful. I have heard in the Purana that a lady of name Jatila, the foremost of all virtuous women belonging to the race of Gotama had married seven Rishis. So also an ascetic's daughter, born of a tree, had in former times united herself in marriage with ten brothers all bearing the same name of Prachetas and who were all of souls exalted by asceticism.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +321,11 @@ _व्यासजी कहते हैं—_ राजन्! तब वे
 
 उसे देखकर वे सब देवता चकित हो गये। उनमें सबसे प्रधान और शूरवीर इन्द्र उस कमलका पता लगानेके लिये गंगाजीके मूल-स्थानकी ओर गये। गंगोत्तरीके पास, जहाँ गंगादेवीका जल सदा अविच्छिन्नरूपसे झरता रहता है, पहुँचकर इन्द्रने एक अग्निके समान तेजस्विनी युवती देखी॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनुवर्तमानार्त्वाआदित्यम् इत्यत्र आदित्यं अनु अनुसृत्य वर्तमाना, आदित्याभिमुखतया तपस्तपन्तीति यावत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -289,6 +337,13 @@ _व्यासजी कहते हैं—_ राजन्! तब वे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of all that are acquainted with the rules of morality, it is said that obedience to superior is ever meritorious. Amongst all superiors, it is well-known that the mother is the foremost. Even she hath commanded us to enjoy Draupadi as we do anything obtained as alms. It is for this, O best of Brahmanas, that I regard the (proposed) act as virtuous.'
+
+"Kunti then said, 'The act is even so as the virtuous Yudhishthira hath said. I greatly fear, O Brahmana, lest my speech should become untrue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +373,13 @@ _व्यासजी कहते हैं—_ राजन्! तब वे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How shall I be saved from untruth?'
+
+"When they had all finished speaking, Vyasa said, 'O amiable one, how shall thou be saved from the consequence of untruth? Even this is eternal virtue!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +415,13 @@ _व्यासजी कहते हैं—_ राजन्! तब वे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will not, O king of the Panchalas, discourse on this before you all. But thou alone shalt listen to me when I disclose how this practice hath been established and why it is to be regarded as old and eternal. There is no doubt that what Yudhishthira hath said is quite conformable to virtue.'
+
+"Vaisampayana continued, 'Then the illustrious Vyasa--the master Dwaipayana--rose, and taking hold of Drupada's hand led him to a private apartment. The Pandavas and Kunti and Dhrishtadyumna of Prishata's race sat there, waiting for the return of Vyasa and Drupada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं वेत्स्यसे मामिह यास्मि शक्र  
@@ -381,6 +450,15 @@ _युवती बोली—_ देवराज इन्द्र! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, Dwaipayana began his discourse with illustrious monarch for explaining how the practice of polyandry could not be regarded as sinful.'"
+
+(Vaivahika Parva continued)
+
+"Vaisampayana said, 'Vyasa continued, 'In days of yore, the celestials had once commenced a grand sacrifice in the forest of Naimisha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +531,11 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At that sacrifice, O king, Yama, the son of Vivaswat, became the slayer of the devoted animals. Yama, thus employed in that sacrifice, did not (during that period), O king, kill a single human being. Death being suspended in the world, the number of human beings increased very greatly. Then Soma and Sakra and Varuna and Kuvera, the Sadhyas, the Rudras, the Vasus, the twin Aswins,--these and other celestials went unto Prajapati, the Creator of the universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रुद्धं च शक्रं प्रसमीक्ष्य देवो  
@@ -475,6 +558,11 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 संस्तम्भितः वज्रं मोक्तुम् उद्यतः सन् अत एव स्थाणुवि ॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वधामृतसमाहार इत्यत्र स्वधायाः पित्रन्नस्य, अमृतस्य देवान्नस्य समः आहारो यस्य ।
 </details>
 </details>
 
@@ -505,6 +593,11 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 
 क्रीडया पर्याप्तं क्रीडा समाप्ता ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आनीयतामेष यत इत्यत्र एष इन्द्रः यतः यत्र प्रदेशे तिष्ठति ततः अक्षम् अक्षक्रीडाम् आरात् समीपे आनीयतां त्वया हस्तं गृहीत्वा आनीयताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -516,6 +609,11 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Struck with fear for the increase of the human population of the world they addressed the Master of creation and said, 'Alarmed, O lord, at the increase of human beings on earth, we come to thee for relief. Indeed, we crave thy protection.' Hearing those words the Grandsire said, 'Ye have little cause to be frightened at this increase of human beings. Ye all are immortal. It behoveth you not to take fright at human beings.' The celestials replied, 'The mortals have all become immortal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +639,11 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no distinction now between us and them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवर्तयैनं च महाद्रिराजं  
@@ -558,6 +661,15 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 
 एनं बिलद्वाररोधिनम् । अद्रिराजं निवर्तय दूरीकुरु यथा बलादिकं तवाप्रमेयं तथा निवर्तय ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महेन्द्रसेनया इत्यत्र महेन्द्रसेनया महेन्द्रस्य चम्चा; तया नालायन्या सह ।  
+बहुपत्नीकृतः पुंस इत्यत्र बहुपत्नीः करोतीति बहुपत्नीकृत् तस्य पुंस इति सम्बन्धः ।
+
+धर्मभृतां भर्तुः इत्यत्र धर्मभृतां मध्ये ।  
+विवर्तयैनं च महाद्रिराजम् इत्यत्र विवर्तय शृ(स)ङ्गमुत्क्षिप्य विवृतद्वारं कुरु । अस्य गिरेः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -569,6 +681,13 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vexed at the disappearance of all distinction, we have come to thee in order that thou mayest distinguish us from them.' The Creator then said, 'The son of Vivaswat is even now engaged in the grand sacrifice. It is for this that men are not dying. But when Yama's work in connection with the sacrifice terminates, men will again begin to die as before. Strengthened by your respective energies, Yama will, when that time comes, sweep away by thousands the inhabitants on earth who will scarcely have then any energy left in them.'
+
+"Vyasa continued, 'Hearing these words of the first-born deity, the celestials returned to the spot where the grand sacrifice was being performed. And the mighty one sitting by the side of the Bhagirathi saw a (golden) lotus being carried along by the current. And beholding that (golden) lotus, they wondered much. And amongst them, that foremost of celestials, viz., Indra, desirous of ascertaining whence it came, proceeded up along the course of the Bhagirathi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +742,11 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And reaching that spot whence the goddess Ganga issues perennially, Indra beheld a woman possessing the splendour of fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तस्त्वेवं विभुना देवराजः  
@@ -634,6 +758,11 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस पर्वत-शिखरपर भगवान् रुद्रके यों कहनेपर देवराज इन्द्र पराभवकी आशंकासे अत्यन्त दुःखी हो गये, उनके सारे अंग शिथिल पड़ गये और हवासे हिलनेवाले पीपलके पत्तेकी तरह वे थर-थर काँपने लगे॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनिलेन नुन्नम् इत्यत्र गिरिराजमूर्ध्नि अनिलेन नुन्नं अश्वत्थपत्रं अश्वत्थपत्रमिव अभिषङ्गाद् भयात् स्रस्तैरङ्गैः दरीं प्रवेशमानः ।
 </details>
 </details>
 
@@ -670,6 +799,12 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 
 एवं दरीं प्रविशेत्युक्तः उवाच हे भव अद्य त्वम् अशेषस्य भुवनस्य आद्यः पतिरसि । अद्येत्यनेन मां जित्वैव न त्वन्यथेति सूचितम् ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सकृदुक्तं त्वया नैतत् इत्यत्र एतत् पतिं देहीति वाक्यं सकृदुक्तं न । किन्तु पञ्चधोक्तम् । अतस्ते अधर्मो न भविष्यति । त्वमेकाकिनी चेत् एकमेव प्रार्थनमलम् । बहुधा प्रार्थनं तु त्वय्यपि बहुनारीसद्भाव सूचकम् । अत एकस्मिन् देहेऽपि स्वस्वपतिना तत्तत्तत्न्या रमणे सति पञ्चपतित्वेऽपि नाधर्म इति भावः । अन्यथा पञ्चवारं जारप्रार्थनेऽपि दोषाभावप्रसङ्गात् गूढाभिसन्धेः शिवस्य इदमेव हृदयम् ।  
+प्राञ्जलिः सन् विनतेन इत्यत्र विनतेन विनम्रेण आनतेन प्रवेपमानः अभिषङ्गाद् भयात् प्रवेपमानश्च सहसैव मुक्तः प्रवेशान्मुक्तः बहुरूपं उग्रं शेषं शेषरूपिणं देवं दृष्ट्वा हे भगवन् त्वं अद्य नः भवेत्युवाचेति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -699,6 +834,12 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 
 शेषं प्रसादम् 'शेषः सङ्कर्षणे वधे अनन्ते ना प्रसादे च' इति मेदिनी ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वरानिच्छामि इत्यत्र तैः पतिभिः सह, परस्परं स्त्रियाः पतीनां चेत्यर्थः । वरान् त्वत्तः इच्छामि ।  
+एवंविधाः कृतकिल्बिषाः शेषं शेषरूपिणं मां नाप्नुवन्ति । भक्तिमार्गीभूतः शेषोऽहं निर्दोषाणामेव लभ्य इति भावः । विष्णोरतिप्रियशेषपदवीयोग्यं मां माऽवमंस्था इति सूचनाय शेषरूपं दर्शितवानिति ज्ञेयम् । अनेन रुद्रस्यैव शेषपदवी भविष्यतीति यन्मन्दिनोक्तं त्वं स्पष्टीकृतमिति ज्ञेयम् । पुरस्तात् पूर्वं यस्मात् एते चत्वारः एवं त्वद्वत् इन्द्रपदवीप्राप्त्या अहङ्कारिणः, तस्मात् एतां दरीं प्रविष्टाः । अतः परं भवन्तः सर्वे भवितारः भूलोके भवितारः । श्वो वा परश्वो वा अवतरिष्यन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -714,6 +855,11 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The woman who had come there to take water was washing herself in the stream, weeping all the while.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -731,6 +877,15 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 
 ‘वहाँ भविष्यमें निश्चय ही तुमलोग ऐसे ही होनेवाले हो—तुम सबको मनुष्ययोनिमें प्रवेश करना पड़ेगा। उस जन्ममें तुम अनेक दुःसह कर्म करके बहुतोंको मौतके घाट उतारकर पुनः अपने शुभ कर्मोंद्वारा पहलेसे ही उपार्जित पुण्यात्माओंके निवासयोग्य इन्द्रलोकमें आ जाओगे। मैंने जो कुछ कहा है, वह सब कुछ तुम्हें करना होगा। इसके सिवा और भी नाना प्रकारके प्रयोजनोंसे युक्त कार्य तुम्हारे द्वारा सम्पन्न होंगे’॥२५-२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दमयन्त्याश्च मातुः इत्यत्र मातुः दमयन्त्याः ।  
+एषा देवी च वः भविता भार्या भविष्यति । अतः यूयं मानुषीं योनिं आविशध्वमिति योजना ।
+
+रतिश्च भद्रे सिद्धिश्च इत्यत्र हे भद्रे रतिः सदारमणं सिद्धिः पुण्यसिद्धिः यौवनसिद्धिश्च परस्परं न भजेते न घटेते । दुर्भगा एकपतित्वाक्यपुण्यहीना क्रमेण ह्रसितयौवना च सिद्धिं स्वमनोभीष्टसम्भोगसिद्धिं लप्स्यते; न तु पुण्यसिद्धिम् । योगेन सदारमणं विहाय एकपतित्वादिरूपतपसा, यौवनसौन्दर्यादीनां रक्षणोपायेन च महत्त्वतां महत्त्वस्वभावं, पुण्येन महत्त्वं सौन्दर्यादिगुणेन महत्त्वं च लप्स्यते ।  
+बहुपतित्वे रैतावेवाशाया (च) पुण्यसौन्दर्यादावाशा न कर्तव्येति लोकधर्मसंरक्षणार्थं शिवेनोक्तम् ॥
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -746,6 +901,13 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The tear-drops she shed, falling on the stream, were being transformed into golden lotuses. The wielder of the thunderbolt, beholding that wonderful sight, approached the woman and asked her, 'Who art thou, amiable lady? Why dost thou weep? I desire to know the truth. O, tell me everything.'
+
+"Vyasa continued, 'The woman thereupon answered, 'O Sakra, thou mayest know who I am and why, unfortunate that I am, I weep, if only, O chief of the celestials, thou comest with me as I lead the way.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गमिष्यामो मानुषं देवलोकाद्  
@@ -755,6 +917,16 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 <details><summary>सूचना (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पाण्डव, द्रुपद और व्यासजीमें बातचीत
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्रौपद्यास्तु सदारमणं, सौन्दर्यादिगुणं, पञ्चपतीनां करणेऽपि पापाभावं घटयन्नाह - अन्यदेहान्तरे त्वं च रूपभाग्यगुणान्विता । पञ्चभिः प्राप्य कौमारं महाभागा भविष्यसि इत्यत्र अन्यदेहान्तरे इतीति तव विद्यमानदेहादन्यो यो देहो द्रौपदीदेहः तस्य अन्तरे मध्यन्तरे अन्तर्हृदीति यावत् । पञ्चभिः त्वया सह पञ्चभिर्देवीभिः सहिता कौमारं कुमारीभावं कन्यात्वमिति यावत् । प्राप्य रूपभाग्यगुणान्विता सती महाभागा भविष्यसि । देहान्तः पञ्चानां कन्यात्वप्रापणं द्रौपदीनामेव शोभते । न तु बाह्यभर्तृपञ्चकस्य । अतो न कुचोद्यावकाशः । महाभागा महान् भागो यस्याः सा । भाग्यस्य रूपभाग्यगुणान्विता इत्यनेनैवोक्तत्वात् अत्र भागः अंश एव । देहस्थ इतरस्त्रीणामपि महांशवती भविष्यसि । एकस्मिन्नेव देहे एकया त्वयैव पञ्चभिर्भर्तृभिः सह रमणे क्रियमाणे पातिव्रत्याख्यगुणः, महत्त्वरूपं भाग्यं, अतिविषयासक्त्या रूपं लावण्यं च गमिष्यति । त्वया धर्मादीनां पत्नीसङ्गेण ऽकृष्णानुरूपा पार्वत्यनिन्दिताऽ इति वचनात् पार्वत्या च सह पञ्चस्त्रीभिः एकदेहान्तःप्रवेशे कृते एकैकस्मिन् दिने एकैकेन सह एकैकस्या भोग इति भागे च कृते त्वया सह वायोः, श्यामलया धर्मस्य, भारत्या इन्द्रस्य, उषया अश्विनोश्च नियमेन भागे तत्साक्षितया  
+पार्वत्याश्च सत्त्वात्, पञ्चपाण्डवानां स्वस्वपत्नीभिः पूर्णत्वेन पार्वत्यनपेक्षत्वाच्च नैकस्या अपि पातिव्रत्याख्यगुणहानिः । नापि महत्त्वारव्यभाग्यहानिः । एकस्या एव पञ्चभिः सह सदाभोगाभावेन अतिविषयासक्तेरभावाद्रूपयौवनयोश्च न हानिः । इतरासां दिनेऽपि तव ईषत् सन्निधानसत्त्वेन तत्तद्धर्त्तन्तर्गतवायुना सह परकीयदेहेनैव भोग्यस्य च सत्त्वेन तव सदारमणं, तस्मिन् तस्मिन् दिने कृताभिमानया देव्या नवीकृत्य रक्षिते देहे सौन्दर्य अहानिः, तद्भागादपि उक्तविधया तवैवाधिकभागवत्त्वेन महाभागवत्त्वं चेति सर्वमवदातमिति भावः । एवं अव्याख्याने पूर्वश्लोकोक्तपातिव्रत्याख्यगुणहानेरपरिहारेण अत्रोच्यमानं रूपभाग्यगुणान्वितत्वं च विरुद्धं स्यादित्यपि ज्ञेयम् । एवञ्च वक्ष्यमाणमिन्द्रसेनारोदनं वस्तुस्थित्या दोषाभावेऽपि अज्ञलोकापवादभयादेव; न तु शोकात् । शोकजत्वे उष्णस्य तस्य अश्रुशः शोषकत्वेन वक्ष्यमाणजगद्विस्मापनजनकपद्मोदयहेतुत्वविरोधात् । अत एव साऽपि कथा प्रस्ताव‍इतेति ज्ञेयम् ॥  
+॥ इति पञ्चाशदधिकशततमोऽध्यायः ॥  
+॥ अथ एकपञ्चाशदधिकशततमोऽध्यायः ॥  
+शामित्रमकरोत्तदा इत्यत्र शमितुः शान्तस्य भावः शामित्रं शान्तत्वमित्यर्थः ।  
+दुरावरो विहितो यत्र मोक्ष इत्यत्र आ सम्यग्वरयितुमशक्यः दुरावरः मोक्षः यत्र भूलोके श्रवणमननादिना साध्यतया विहितः ।
 </details>
 </details>
 
@@ -767,6 +939,11 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shall then see what it is I weep for."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -793,6 +970,11 @@ _पहलेके चारों इन्द्र बोले—_ भग�
 
 दुराधरो दुष्प्रापः ॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्मिंस्तस्या मनः सक्तम् इत्यत्र पुरा तस्याः नालायन्याः मनः तस्मिन् कुष्ठव्याधियुक्ते मुद्गले सक्तं कामेनासक्तं न नाभूत् । किन्तु तया पतिसेवया निमित्तेन प्रणिहितस्तस्या आत्मा देहः तस्मिन् द्विजोत्तमे शशाक पतिरिति कृत्वा तस्य दुरवस्थां सोढ्वा पतिं सिषेवे । एवञ्च जुगुप्सितदेहेऽपि पतौ स्वव्रतमत्यजन्ती अत्र सुतरां पातिव्रत्यं न त्यजति । किन्तु पञ्चद्रौपदीत्वमात्मनि सन्निधाप्य स्वस्वपतिनैव स्वयं रंस्यत इति भावः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -811,6 +993,13 @@ _पहलेके चारों इन्द्र बोले—_ भग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of the lady, Indra followed her as she led the way. And soon he saw, not far off from where he was, a handsome youth with a young lady seated on a throne placed on one of the peaks of Himavat and playing at dice. Beholding that youth, the thief of the celestials said, 'Know, intelligent youth, that this universe is under my sway.' Seeing, however, that the person addressed was so engrossed in dice that he took no notice of what he said, Indra was possessed by anger and repeated, 'I am the lord of the universe. The youth who was none else than the god Mahadeva (the god of the gods), seeing Indra filled with wrath, only smiled, having cast a glance at him. At that glance, however, the chief of the celestials was at once paralysed and stood there like a stake. When the game at dice was over, Isana addressing the weeping woman said, 'Bring Sakra hither, for I shall soon so deal with him that pride may not again enter his heart.' As soon as Sakra was touched by that woman, the chief of the celestials with limbs paralysed by that touch, fell down on the earth. The illustrious Isana of fierce energy then said unto him, 'Act not, O Sakra, ever again in this way. Remove this huge stone, for thy strength and energy are immeasurable, and enter the hole (it will disclose) where await some others possessing the splendour of the sun and who are all like unto thee.' Indra, then, on removing that stone, beheld a cave in the breast of that king of mountains, within which were four others resembling himself. Beholding their plight, Sakra became seized with grief and exclaimed, 'Shall I be even like these?' Then the god Girisha, looking full at Indra with expanded eyes, said in anger, 'O thou of a hundred sacrifices, enter this cave without loss of time, for thou hast from folly insulted me.' Thus addressed by the lord Isana, the chief of the celestials, in consequence of that terrible imprecation, was deeply pained, and with limbs weakened by fear trembled like the wind-shaken leaf of a Himalayan fig. And cursed unexpectedly by the god owning a bull for his vehicle, Indra, with joined hands and shaking from head to foot, addressed that fierce god of multi-form manifestations, saving, 'Thou art, O Bhava, the over-looker of the infinite Universe!' Hearing these words the god of fiery energy smiled and said, 'Those that are of disposition like thine never obtain my grace. These others (within the cave) had at one time been like thee. Enter thou this cave, therefore, and lie there for some time. The fate of you all shall certainly be the same. All of you shall have to take your birth in the world of men, where, having achieved many difficult feats and slaying a large number of men, ye shall again by the merits of your respective deeds, regain the valued region of Indra. Ye shall accomplish all I have said and much more besides, of other kinds of work.' Then those Indras, of their shorn glory said, 'We shall go from our celestial regions even unto the region of men where salvation is ordained to be difficult of acquisition. But let the gods Dharma, Vayu, Maghavat, and the twin Aswins beget us upon our would-be mother. Fighting with men by means of both celestial and human weapons, we shall again come back into the region of Indra.'
+
+"Vyasa continued, 'Hearing these words of the former Indras, the wielder of the thunderbolt once more addressed that foremost of gods, saying, 'Instead of going myself, I shall, with a portion of my energy, create from myself a person for the accomplishment of the task (thou assignest) to form the fifth among these!' Vishwabhuk, Bhutadhaman, Sivi of great energy, Santi the fourth, and Tejaswin, these it is said were the five Indras of old. And the illustrious god of the formidable bow, from his kindness, granted unto the five Indras the desire they cherished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -845,6 +1034,11 @@ _व्यासजी कहते हैं—_ राजन्! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he also appointed that woman of extraordinary beauty, who was none else than celestial Sri (goddess of grace) herself, to be their common wife in the world of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां कामं भगवानुग्रधन्वा  
@@ -862,6 +1056,11 @@ _व्यासजी कहते हैं—_ राजन्! पूर्�
 
 सन्निसर्गात्सुस्वभावात् । श्रियमिति । द्रौपदी स्वर्गश्रीः ताम् ॥३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+श्रियं देवलोकस्य श्रीरूपां भार्या भर्तुं योग्यां व्यदधा इति इन्द्ररूप अर्जुनेनैव प्राक् लब्धत्वात् इन्द्रं प्रत्येव वचनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -873,6 +1072,11 @@ _व्यासजी कहते हैं—_ राजन्! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accompanied by all those Indras, the god Isana then went unto Narayana of immeasurable energy, the Infinite, the Immaterial, the Uncreate, the Old, the Eternal, and the Spirit of these universes without limits. Narayana approved of everything. Those Indras then were born in the world of men. And Hari (Narayana) took up two hairs from his body, one of which hairs was black and the other white.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -926,6 +1130,11 @@ _व्यासजी कहते हैं—_ राजन्! पूर्�
 
 व्यदधात् विहितवान् आज्ञप्तवानित्यर्थः । उद्वबर्ह उद्धृतवान् ॥३२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स हरिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -939,6 +1148,11 @@ _व्यासजी कहते हैं—_ राजन्! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those two hairs entered the wombs of two of the Yadu race, by name Devaki and Rohini. And one of these hairs viz., that which was white, became Valadeva. And the hair that was black was born as Kesava's self, Krishna. And those Indras of old who had been confined in the cave on the Himavat are none else than the sons of Pandu, endued with great energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -973,6 +1187,11 @@ _व्यासजी कहते हैं—_ राजन्! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Arjuna amongst the Pandavas, called also Savyasachin (using both hands with equal dexterity) is a portion of Sakra.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये ते पूर्वं शक्ररूपा निबद्धा-  
@@ -1001,6 +1220,11 @@ _व्यासजी कहते हैं—_ राजन्! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa continued, 'Thus, O king, they who have been born as the Pandavas are none else than those Indras of old. And the celestial Sri herself who had been appointed as their wife is this Draupadi of extraordinary beauty. How could she whose effulgence is like that of the sun or the moon, whose fragrance spreads for two miles around, take her birth in any other than an extraordinary way, viz., from within the earth, by virtue of the sacrificial rites? Unto thee, O king, I cheerfully grant this other boon in the form of spiritual sight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेते पाण्डवाः सम्बभूवु-  
@@ -1025,6 +1249,11 @@ _व्यासजी कहते हैं—_ राजन्! पूर्�
 कथं हि स्त्री कर्मणा ते महीतलात् समुत्तिष्ठेदन्यतो दैवयोगात्।  
 यस्या रूपं सोमसूर्यप्रकाशं गन्धश्चास्याः कोशमात्रात्प्रवाति॥३६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लक्ष्मीः सल्लक्षणवती ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1036,6 +1265,11 @@ _व्यासजी कहते हैं—_ राजन्! पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold now the sons of Kunti endued with their sacred and celestial bodies of old!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1071,6 +1305,11 @@ _व्यासजी कहते हैं—_ राजन्! पूर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Saying this, that sacred Brahmana Vyasa of generous deeds, by means of his ascetic power, granted celestial sight unto the king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो व्यासः परमोदारकर्मा  
@@ -1100,6 +1339,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon the king beheld all the Pandavas endued with their former bodies. And the king saw them possessed of celestial bodies, with golden crowns and celestial garlands, and each resembling Indra himself, with complexions radiant as fire or the sun, and decked with every ornament, and handsome, and youthful, with broad chests and statures measuring about five cubits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दिव्यान् हेमकिरीटमालिनः  
@@ -1128,6 +1372,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with every accomplishment, and decked with celestial robes of great beauty and fragrant garlands of excellent making the king beheld them as so many three-eyed gods (Mahadeva), or Vasus, or Rudras, or Adityas themselves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1159,6 +1408,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And observing the Pandavas in the forms of those Indras of old, and Arjuna also in the form of Indra sprung from Sakra himself, king Drupada was highly pleased.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् पूर्वेन्द्रानभिवीक्ष्याभिरूपान्  
@@ -1183,6 +1437,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the monarch wondered much on beholding that manifestation of celestial power under deep disguise. The king looking at his daughter, that foremost of women endued with great beauty, like unto a celestial damsel and possessed of the splendour of fire or the moon, regarded her as the worthy wife of those celestial beings, for her beauty, splendour and fame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां चैवाग्र्यां स्त्रियमतिरूपयुक्तां  
@@ -1206,6 +1465,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding that wonderful sight, the monarch touched the feet of Satyavati's son, exclaiming, 'O great Rishi, nothing is miraculous in thee!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1274,6 +1538,11 @@ _व्यासजीने कहा—_ राजन्! (अपनी पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishi then cheerfully continued, 'In a certain hermitage there was an illustrious Rishi's daughter, who, though handsome and chaste, obtained not a husband.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैवमुक्ताब्रवीत् कन्या देवं वरदमीश्वरम्।  
@@ -1300,6 +1569,11 @@ _व्यासजीने कहा—_ राजन्! (अपनी पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The maiden gratified, by severe ascetic penances, the god Sankara (Mahadeva).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददौ तस्यै स देवेशस्तं वरं प्रीतमानसः।  
@@ -1319,6 +1593,11 @@ _व्यासजीने कहा—_ राजन्! (अपनी पु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The lord Sankara, gratified at her penances, told her himself. 'Ask thou the boon thou desirest' Thus addressed, the maiden repeatedly said unto the boon-giving Supreme Lord, 'I desire to obtain a husband possessed of every accomplishment. Sankara, the chief of the gods, gratified with her, gave her the boon she asked, saying, 'Thou shall have, amiable maiden, five husbands.' The maiden, who had succeeded in gratifying the god, said again, 'O Sankara, I desire to have from thee only one husband possessed of every virtue?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1364,6 +1643,13 @@ _व्यासजीने कहा—_ राजन्! (अपनी पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The god of gods, well-pleased with her, spake again, saying, 'Thou hast, O maiden, addressed me five full times, repeating, 'Give me a husband.' Therefore, O amiable one, it shall even be as thou hast asked. Blessed be thou. All this, however, will happen in a future life of thine!'
+
+"Vyasa continued, 'O Drupada, this thy daughter of celestial beauty is that maiden.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदैषा हि सा जज्ञे सुता वै देवरूपिणी।  
@@ -1383,6 +1669,11 @@ _व्यासजीने कहा—_ राजन्! (अपनी पु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the faultless Krishna sprung from Prishata's race hath been pre-ordained to become the common wife of five husbands. The celestial Sri, having undergone severe ascetic penances, hath, for the sake of the Pandavas, had her birth as thy daughter, in the course of thy grand sacrifice. That handsome goddess, waited upon by all the celestials, as a consequence of her own acts becomes the (common) wife of five husbands. It is for this that the self-create had created her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1405,6 +1696,11 @@ _व्यासजीने कहा—_ राजन्! (अपनी पु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having listened to all this, O king Drupada, do what thou desirest.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

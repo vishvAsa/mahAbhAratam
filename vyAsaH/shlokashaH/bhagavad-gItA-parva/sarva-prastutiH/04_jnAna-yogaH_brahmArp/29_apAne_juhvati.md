@@ -42,6 +42,11 @@ title = "29 अपाने जुह्वति"
 (Panca-Maha-Yajna), as alluded to in 'Creating men along with the sacrifices' (3.10). Because of this only, their sins are done away with.
 Those who are engaged in Karma Yoga by sustaining their bodies only by the ambrosia of sacrificial remains will go to the eternal Brahman. 'Go to Brahman' here means realise the self which has Brahman for Its soul.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+29½. 'Others, the practicers of prāṇāyāma,footnote{The controlling and regulation of breath. See Yoga Sūtra I-34, and Haṭha-yoga-pradīpika and other works on Yoga. Prāṇa is not mere breath, but life-breath, or vital energy having intimate relation with mind, nerve-force and all forces which direct organic processes. It is called by various names, animal magnetism, aura, odic force etc).} observing food-restrictions, sacrifice prāṇa in apāna, apāna in prāṇa, and restraining both the currents, prāṇa and apāna, sacrifice prāṇa in prāṇa.'
+</details>
 </details>
 
 </div>
@@ -182,9 +187,26 @@ Puraka.\]
 श्लोकेन दर्शितः।
 </details>
 
+
 <details><summary>रामरायः - २९</summary>
 
 अपान इति। केचिदपाने प्राणं जुह्वति, तथा अपरे प्राणे अपानं जुह्वति। अन्ये इति शेषः। प्राणापानगती रुद् ध्वा प्राणायामपरायणा भवन्ति। न चास्य श्लोकस्य योगयज्ञेन गतार्थता शङ्क्या, प्राणायामप्रत्याहाराद्यष्टाङ्गयुक्तो योगस्तत्रोक्तः। अत्र तु पूरकस्य रेचकस्य कुम्भकस्य च प्रत्येकं यज्ञत्वमिति भेदात्॥२९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Others offer prâna (outgoing breath) in apâna (incoming breath), and apâna in prâna, restraining the passages of prâna and apâna, absorbed in prânâyâma (restraint of breath).
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अपान इति । केचन मुमुक्षवः अपाने अपानवृत्तौ वायुप्रवेशनाड्यां प्राणं प्राणवृत्तिं जुह्वति । नासिकाद्वये तत्तत्कालं ज्ञात्वा पूरकाख्यं प्राणायामं कुर्वन्तीत्यर्थः । तथा केचन प्राणे प्राणवृत्तौ वायुनिर्गमनाड्यामपानमपानवृत्तिं जुह्वति । रेचकमेव प्राणायामं कुर्वन्तीत्यर्थः । केचन प्राणापानगती रुद्ध्वा मुखनासिकाभ्यां बहिर्वायोर्गमनं प्राणस्य गतिस्ताभ्यां वायोरन्तः प्रवेशोऽपानगतिरेते प्राणापानगती रुद्ध्वा प्राणायामनिरताः केवलं कुम्भकाख्यं प्राणायामं कुर्वन्तीत्यर्थः । यद्वा अपरे केचन प्राणायामपरायणाः मुमुक्षवः प्राणापानयोर्गती मुखनासिकाभ्यां वायोर्निर्गमप्रवेशौ त्रिकूटे निरुध्य ततो हृदये प्राणेऽपानं तथाऽपाने प्राणं च जुह्वति । प्राणेनापानमपानेन प्राणं च योजयन्त्येकीकुर्वन्ति तेन सर्वनाडीषु स्थितं पापं सर्वे भस्मीभवतीत्यर्थः । प्राणेऽपानं जुह्वति पूरकं कुर्वन्ति । ततः प्राणापानगती रुद्ध्वा कुम्भकं कृत्वा तथाऽपाने प्राणं जुह्वति रेचकं कुर्वन्तीति वा योजना ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अपान इति । अपरे हठयोगिनः अधोवृत्तावपाने प्राणमूर्ध्ववृत्तिं जुह्वति । पूरककाले प्राणमपानेनैकीकुर्वन्तीत्यर्थः । तथा ऊर्ध्ववृत्त्यात्मके प्राणे अधोवृत्त्यात्मकमपानं जुह्वति । रेचककाले प्राणेनापानं योजयन्तीत्यर्थः । आस्यनासिकाभ्यां बहिर्निर्गमनं प्राणगतिः । तद्विपर्ययेणाधोगमनमपानगतिः । ते प्राणापानगती रुद्ध्वा रेचकपूरकावकृत्वा प्राणायामपरायणाः सन्तः केवलकुम्भकमेव यज्ञबुद्ध्या कुर्वन्तीत्यर्थः ।  
+आहारसंकोचाभ्यासिनः किं कुर्वन्तीति तत्राह—
 </details>
 </details>
 
@@ -207,6 +229,11 @@ Puraka.\]
 इति। परायणाः इत्यतः परंप्राणापानगती रुद्धा इति द्रष्टव्यम्। अभिप्रायमाह
 **कुम्भकस्था एवे**ति। एवशब्देनापव्याख्यानं व्यावर्तयति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Some others again who are devoted to controlling the breath, having checked the courses of Prana and Apana, make Prana enter into Apana and Apana into Prana.
+</details>
 </details>
 
 </div>
@@ -216,12 +243,52 @@ Puraka.\]
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥4.29 4.30॥ एवं द्रव्ययज्ञः तपोयज्ञो योगयज्ञश्चोक्तलक्षणाः। स्वाध्यायज्ञानयज्ञाश्च ये ते संप्रति लक्ष्यन्ते अपाने इति। अपरे इति। प्राणम् उदयमानं +++(N उदीयमानम्)+++ नादं +++(S omit नादम्)+++ प्रणवादिमात्रालयान्तम् अपाने अस्तं याति स्वानन्दान्तः प्रवेशात्मनि जुह्वति इति पिण्डस्थैर्यात्मा स्वाध्यायः। शिष्यात्मना च नयानयग्रहणाय केचिदस्तं यान्तम् उदी(द) यमाने संवेश्य तदेकीकारेण अपवर्गदानात्+++(S अपवर्गात्)+++ आत्मनि शिष्यात्मनि च शोधनबोधनप्रवेशनयोजनरूपे स्वाध्याययज्ञे +++(S N स्वाध्यायज्ञाने)+++ स्वपरानन्दमये प्रतिष्ठितमनसः। अत एव पूरकः प्रथममुक्तः चरमं रेचकः। प्रथमेन च पादेन +++(N भागेन)+++ विषयभोगान्तर्मुखीकरणं द्वितीयेन महाविदेहधारणाक्रमाद्विषयग्रहणाय निस्सरणं +++(N विसारणम्)+++ ध्वन्यते। अतश्च स्वाध्याययज्ञेभ्यो न अन्ये ज्ञानयज्ञाः। एत एवोक्तव्यापारपरिशीलनावशपरिपूरितस्वात्मशिष्यात्ममनोरथाः द्वे अप्येते गती निरुध्य आहारं विषयभोगात्मकं नियम्य प्राणान् सकलचित्तवृत्त्युदयान् प्राणेषु परनिरानन्दोल्लासेषु जुह्वति कुंभकप्रशान्त्या अर्पयन्ति +++(S omits अर्पयन्ति)+++। सर्वे चैते द्रव्ययज्ञात् प्रभृति ज्ञानयज्ञान्तं यज्ञस्य तत्त्वज्ञाः तेनैव च क्षपितकल्मषाः समूलोन्मूलितभेदवासनामयमहामोहाः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 4.29 See Comment under 4.30
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इति । नच अतिशयोक्तिमात्रमेतत् यतो मुनिनैव मोक्षधर्मेषु  
+पिंगलासुलभाद्याः स्त्रियः, तुलाधराद्याश्च वैश्याः,  
+धर्मव्याधादयः शूद्रा आविर्भूततत्त्वज्ञानास्तत्र तत्र  
+उदाहृताः । तदनेन ज्ञानयज्ञेन पूर्वोक्ता यज्ञभेदा  
+ज्ञानयज्ञतामाप्नुवन्तीति उक्तं भवति संशितव्रताः इति विशेषणं  
+स्वाध्याययज्ञानामत्यन्तनियमपरत्वात् ज्ञानयज्ञानां च  
+परमार्थनिष्ठत्वात् मुख्ययतिलक्षणयोगात् वेदितव्यम् । अथ  
+प्राणायामयज्ञस्य साधारण्यात् पृथक् स्वरूपं  
+प्रतिपादयन्नाह- अपरे केचित् योगिनः अपाने पूरकवृत्तिव्यवस्थिते  
+शारीरे मरुति प्राणं रेचकवृत्तिव्यवस्थितवायुं जुह्वति प्राणाख्यं  
+वायुं हविर्भावेन कल्पयित्वा अपानं च अग्नित्वेन  
+यागविधिमनुतिष्ठन्तीत्यर्थः । रेचितः प्राणो यदा अपानवृत्त्यात्मना  
+परावर्तमानः स्वरूपं जहाति, तदा असावपाने हुतो भवतीति कृत्वा  
+अपाने जुह्वति प्राणम् इति उक्तम् । अनेनैव क्रमेण प्राणे अग्निभावेन  
+परिकल्पिते अपानं हविर्भूतमन्ये जुह्वति इति । रेचकवृत्तिपूर्वकत्वेन  
+पूरकवृत्तिविश्रान्तिरूपतया पूरकवृत्तिपूर्वकत्वेन च  
+रेचकवृत्तिविश्रान्तिरूपं प्राणायामक्रमद्वयं प्रतिपाद्य  
+कुम्भकवृत्तिरूपं क्रमं प्रतिपादयितुमाह अपरे अन्ये  
+प्राणापानयोर्द्वयोरपि गती व्यापारौ रुद्ध्वा स्तम्भयित्वा  
+यावच्छक्ति प्राणायामपरायणाः तथाविधानां रुद्धानां  
+प्राणानामायामश्चिरकालावस्थानात् दीर्घीकरणं परायणं  
+निष्ठा येषां, ते तादृशाः प्राणायामपरायणाः । अनेन  
+रेचकपूरकवृत्त्योरपि प्राणानामायाम
+
+प्. १०९) एव उक्तो वेदितव्यः । ते च एवंविधा नियताहाराः  
+मात्राकालावच्छिन्नहितपवित्राशिनः सन्तः प्राणान्  
+नानानाडीवाहिनो वायूनाज्यभूतान् मध्यमेषु प्राणेषु  
+अग्निभूतेषु जुह्वति तत्र लीनान् कुर्वते  
+मध्यमप्राणवृत्त्यवलम्बिनस्तिष्ठन्ति । अयं प्राणयज्ञक्रमः  
+प्रतिपादितः । एषोऽपि पूर्वोक्तज्ञाननिष्ठतया अनुष्ठीयमानो  
+ज्ञानयज्ञत्वमापद्यते यतः पूर्वयोर्द्वयोः प्रकारयोः  
+प्राणोदयास्तमयसन्धिसमाहितत्वेन  
+परमात्मसमापत्तिहेतुतामापद्यमानयोर्विज्ञानयज्ञता जायते ।  
+तृतीयेऽपि क्रमे मध्यमप्राणपरिणतचित्ततया असौ जायते । अस्य च  
+प्राणायमक्रमस्य योगांगत्वेन व्यवस्थितस्य अपि पुनर्वचनं  
+केवलस्यैव यज्ञविशेषप्रतिपादनार्थं वेदितव्यम् ॥ २९ ॥
 </details>
 </details>
 
@@ -295,6 +362,16 @@ Some sacrifice the inward breath in the outward breath. Similarly others sacrifi
 अपरे others; प्राणापानगती courses of the outgoing and incoming breaths;
 रुद्ध्वा restraining; प्राणायामपरायणाः solely absorbed in the restraint of breath.Commentary Some Yogis practise Puraka (inhalation); some Yogis practise Rechaka (exhalation);,and some Yogis practise Kumbhaka
 (retention of breath).The five subPranas and the other Pranas are merged in the chief Prana (MukhyaPrana) by the practice of Pranayama. When the Prana is controlled; the mind also stops its wanderings and becomes steady the senses are also thinned out and merged in the Prana. It is through the vibration of Prana that the activities of the mind and the senses are kept up. If the Prana is controlled; the mind; the intellect and the senses cease to function.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+(Still) others, devoted to the control of the vital force (Prānāyāma), offer as a sacrifice the outgoing breath (Prāna) in the incoming (Apāna), as also the incoming breath in the outgoing, after restraining the activity of the incoming and the outgoing breath. Others again, who regulate their food, offer as a sacrifice the functions of the senses in the senses.
+</details>
+
+<details><summary>Telang</summary>
+
+Some offer up the upward life-breath into the downward life-breath, and the downward life-breath into the upper life-breath, and stopping up the motions of the upward and downward life-breaths, devote themselves to the restraint of the life-breaths.
 </details>
 </details>
 

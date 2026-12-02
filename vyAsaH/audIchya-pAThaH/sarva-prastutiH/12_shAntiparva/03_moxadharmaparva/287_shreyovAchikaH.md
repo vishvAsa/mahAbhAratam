@@ -54,6 +54,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Living creatures always stand in fear of sorrow and death. Tell me, O grandsire, how the occurrence of these two may be prevented.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुपूजा च सततं वृद्धानां पर्युपासनम्।  
@@ -73,6 +78,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection, O Bharata, is cited the old narrative of the discourse between Narada and Samanga.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Narada said, '(While others salute their superiors by only a bend of the head) thou salutest thy superiors by prostrating thyself on the ground till thy chest comes into contact with the ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +157,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou seemest to be engaged in crossing (the river of life) with thy hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवानेवंविधोऽस्माकं संशयं छेत्तुमर्हति ।  
@@ -182,6 +202,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou seemest to be always free from sorrow and exceedingly cheerful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन्नाश्रमाः सर्वे पृथगाचारदर्शिनः ।  
@@ -201,6 +226,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not see that thou hast the least anxiety.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +271,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art always content and happy and thou seemest to sport (in felicity) like a child.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +322,13 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g12_12_287_3_n1]
+
+[^g12_12_287_3_n1]: i.e., in even thy direst distress thou dependest on thyself. To cross the fearful river of life without a raft and with the aid of only one's bare arms implies great self-dependence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तेषां यथा हि त्वमाश्रमाणां ततस्ततः।  
@@ -313,6 +355,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Samanga said, 'O giver of honours, I know the truth about the Past, the Present, and the Future. Hence I never become cheerless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न यान्ति चैव ते सम्यगभिप्रेतमसंशयम्।  
@@ -333,6 +380,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I know also what the beginning of acts is in this world, what the accession of their fruits, and how varied are those fruits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +441,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence I never yield to sorrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्दवं सर्वभूतेषु व्यवहारेषु चार्जवम्।  
@@ -414,6 +471,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, the illiterate, the destitute, the prosperous, O Narada, the blind, idiots and madmen, and ourselves also, all live.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -467,6 +529,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These live by virtue of their acts of past lives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहंकारस्य च त्यागः प्रमादस्य च निग्रहः।  
@@ -493,6 +560,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The very deities, who exist freed from diseases, exist (in that state) by virtue of their past acts. The strong and the weak, all, live by virtue of past acts. It is fitting, therefore, that thou shouldst hold us in esteem.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मेण वेदाध्ययनं वेदान्तानां तथैव च।  
@@ -512,6 +584,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The owners of thousands live.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,6 +639,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The owners of hundreds also live.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मोत्कर्षं न मार्गेत परेषां परिनिन्दया।  
@@ -604,6 +686,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that are overwhelmed with sorrow live.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रुवन् कस्यचिन्निन्दामात्मपूजामवर्णयन् ।  
@@ -623,6 +710,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold, we too are living! When we, O Narada, do not give way to grief, what can the practice of the duties (of religion) or the observance of (religious) acts do to us? And since all joys and sorrows also are not unending, they are, therefore, unable to agitate us at all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,6 +836,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That for which men are said to be wise, indeed, the very root of wisdom, is the freedom of the senses from error. It is the senses that yield to error and grief. One whose senses are subject to error can never be said to have attained wisdom. That pride which is indulged in by a man subject to error is only a form of the error to which he is subject. As regards the man of error, he has neither this world nor the next. It should be remembered that griefs do not last for ever and that happiness cannot be had always. Worldly life with all its vicissitudes and painful incidents, one like me would never adopt. Such a one would not care for desirable objects of enjoyments, and would not think at all of the happiness their possession may bring about, or, indeed, of the griefs that present themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापृष्टः कस्यचिद् ब्रूयान्नाप्यन्यायेन पृच्छतः।  
@@ -764,6 +861,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One capable of resting on one's own self would never covet the possessions of others; would not think of gains unacquired, would not feel delighted at the acquisition of even immense wealth; and would not yield to sorrow at the loss of wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वासं परीक्षेत धर्मनित्येषु साधुषु।  
@@ -783,6 +885,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Neither friends, nor wealth, nor high birth, nor scriptural learning, nor mantras, nor energy, can succeed in rescuing one from sorrow in the next world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -910,6 +1017,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is only by conduct that one can attain to felicity there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकाशस्था ध्रुवं यत्र दोषं ब्रूयुर्विपश्चिताम्।  
@@ -929,6 +1041,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Understanding of the man unconversant with Yoga can never be directed towards Emancipation. One unconversant with Yoga can never have happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1010,6 +1127,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Patience and the resolution to cast off sorrow, these two indicate the advent of happiness. Anything agreeable leads to pleasure. Pleasure induces pride. Pride, again, is productive of sorrow. For these reasons, I avoid all these.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन खट्‌वां समारूढः कर्मणानुशयी भवेत्।  
@@ -1049,6 +1171,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Grief, Fear, Pride,--these that stupefy the heart,--and also Pleasure and Pain, I behold as (an unconcerned) witness since my body is endued with life and moves about.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1090,6 +1217,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Casting off both wealth and pleasure, and thirst and error, I wander over the earth, freed from grief and every kind of anxiety of heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशुचीन्‌ यत्र पश्येत ब्राह्मणान् वृत्तिकर्शितान्।  
@@ -1130,6 +1262,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like one that has drunk nectar I have no fear, here or hereafter, of death, or iniquity, or cupidity, or anything of that kind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डो यत्राविनीतेषु सत्कारश्च कृतात्मसु।  
@@ -1155,6 +1292,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have acquired this knowledge, O Brahmana, as the result of my severe and indestructible penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1216,6 +1358,23 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for this reason, O Narada, that grief, even when it comes to me, does not succeed in afflicting me.'" [^g12_12_287_4_n1] [^g12_12_287_4_n2] [^g12_12_287_4_n3] [^g12_12_287_4_n4] [^g12_12_287_4_n5] [^g12_12_287_4_n6]
+
+[^g12_12_287_4_n1]: That which did not exist and will not exist, exists not at the present moment. Everything, therefore, which is of the nature of asat is non-existent. Our sorrows are connected with the asat. Knowing this, I have cast off all sorrows.
+
+[^g12_12_287_4_n2]: I have understood that acts are for sorrow; that the fruits also of acts are for sorrow in spite of the apparent character of some; and that the fruits of acts are varied, sometimes other fruits appearing than those expected. Hence, I do not indulge in sorrow, for I avoid acts and do not grieve for not obtaining the fruits of acts or for the accession of fruits other than those apparently agreeable.
+
+[^g12_12_287_4_n3]: The sense is that we who avoid acts, are not dead; in fact, we live quite as others do; and those others, how unequally circumstanced! The Burdwan translator makes nonsense of the first line simple though it is.
+
+[^g12_12_287_4_n4]: Ignorance lies at the root of sorrow. By casting off ignorance, we have avoided sorrow. Hence, neither religion or religious acts such as Sacrifices, etc., can do us any good or harm. As regards happiness and misery again, these two cannot agitate us at all, since we know their value, both being ephemeral in comparison with the period for which we are to exist.
+
+[^g12_12_287_4_n5]: Hence, no one should indulge in pride, saying, 'I am happy,' nor yield to sorrow, saying, 'I am miserable.' Both happiness and misery are transitory. The man of wisdom should never suffer himself to be agitated by these transitory states of his mind.
+
+[^g12_12_287_4_n6]: The first word is read either as bhavatmakam or bhavatmakam. The first means samsararupam; the second, drisyatmakam.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृच्छतस्ते मया तात श्रेय एतदुदाहृतम्।  
@@ -1235,6 +1394,13 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+[^g12_12_287_4_n7]
+
+[^g12_12_287_4_n7]: I am obliged to behold them because I am a living being having a body, but then I behold them as an unconcerned witness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

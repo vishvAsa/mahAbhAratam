@@ -29,6 +29,11 @@ title_full = "139 पाण्डवोंकी उत्तराखण्ड-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'O descendant of Bharata, O king, now hast thou left behind the mountains Usiravija, Mainaka and Sweta, as well as the Kala hills, O son of Kunti, O bull among the descendants of Bharata, here flow before thee the seven Gangas. This spot is pure and holy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उशीरबीजं मैनाकं गिरिं श्वेतं च भारत।  
@@ -53,6 +58,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here Agni blazeth forth without intermission. No son of Manu is able to obtain a sight of this wonder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O son of Pandu, concentrate your mind in order that he may intently behold these tirthas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वै मानुषेणाद्य न शक्यं द्रष्टुमद्भुतम्।  
@@ -100,6 +115,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Now wilt thou see the play-ground of the gods, marked with their footprints, as we have passed the mountain Kala. We shall now ascend that white rock--the mountain Mandara, inhabited by the Yakshas, Manibhadra and Kuvera, king of the Yakshas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +144,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, at this place eighty thousand fleet Gandharvas, and four times as many Kimpurushas and Yakshas of various shapes and forms, holding various weapons, attend upon Manibhadra, king of the Yakshas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -155,6 +180,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In these regions their power is very great. And in speed they are even as the wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामृद्धिरतीवात्र गतौ वायुसमाश्च ते।  
@@ -174,6 +204,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They can, without doubt, displace even the lord of the celestials from his seat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +230,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Protected by them, and also watched over by the Rakshasas, these mountains have been rendered inaccessible. Therefore, O son of Pritha, do thou concentrate thy thoughts. Besides these, O son of Kunti, here are fierce ministers of Kuvera and his Rakshasa kindred. We shall have to meet them, and, therefore, O Kunti's son, gather up thy energies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुबेरसचिवाश्चान्ये रौद्रा मैत्राश्च राक्षसाः।  
@@ -214,6 +254,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king the mountain Kailasa is six yojanas in height. It contains a gigantic jujube tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +291,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O son of Kunti, numberless gods and Yakshas and Rakshasas and Kinnaras and Nagas and Suparnas and Gandharvas pass this way, in going towards Kuvera's palace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंख्येयास्तु कौन्तेय यक्षराक्षसकिन्नराः ।  
@@ -265,6 +315,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, protected by me, as well as by the might of Bhimasena, and also in virtue of thy own asceticism and self-command, do thou to-day mix with them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +341,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+May king Varuna and Yama, conqueror of battles, and Ganga, and Yamuna, and this mountain, and the Maruts and the twin Aswins, and all rivers and lakes, vouchsafe thy safety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्ति ते वरुणो राजा यमश्च समितिंजयः।  
@@ -305,6 +365,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O effulgent one, mayst thou have safety from all the celestials and the Asuras, and the Vasus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -327,6 +392,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Goddess Ganga, I hear thy roar from this golden mountain, sacred to Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +467,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Goddess of high fortune, in these mountainous regions, protect the king, worshipped by all of the Ajamidha race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपूर्वोऽयं सम्भ्रमो लोमशस्य  
@@ -431,6 +506,17 @@ _युधिष्ठिर बोले—_ बन्धुओ! आज मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O daughter of the mountain (Himalaya), this king is about to enter into these mountainous regions. Do thou, therefore, confer protection upon him.'
+
+"Having thus addressed the river, Lomasa bade Yudhishthira, saying, 'Be thou careful.'"
+
+"Yudhishthira said, This confusion of Lomasa is unprecedented. Therefore, protect ye Krishna, and be not careless. Lomasa knows this place to be certainly difficult of access. Therefore, do ye practise here the utmost cleanliness."
+
+"Vaisampayana said, "He next addressed his brother Bhima of vast prowess, saying, 'O Bhimasena, do thou protect Krishna carefully. Whether Arjuna be near or away, Krishna in times of danger ever seeketh protection from thee alone.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीद् भीममुदारवीर्यं  
@@ -454,6 +540,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then the high-souled monarch approached the twins, Nakula and Sahadeva, and after smelling their heads, and rubbing their persons, with tears said unto them, 'Do not fear. Proceed, however, with caution."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

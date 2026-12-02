@@ -44,6 +44,11 @@ title = "55 श्री भगवानुवाच"
 
 2.55 The Lord said When a person is satisfied in himself with himself, i.e. when his mind depends on the self within himself; and being content with that, expels all the desires of the mind which are different from that state of mind - then he is said to be a man of firm wisdom. This is the highest form of devotion of knowledge. Then, the lower state, not far below it, of one established in firm wisdom, is described:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Then is he called 'sthita-prajñaḥ,' Pārtha! when he shall have fully discarded all desires rooted in the heart, and when his mind shall have become solely Ātmā-satisfied.'footnote{This stage is called Vaṣīkāra-Samjñā.}
+</details>
 </details>
 
 </div>
@@ -217,6 +222,7 @@ Self and disports in the Self.
 प्रथमप्रश्नस्योत्तरम्।
 </details>
 
+
 <details><summary>रामरायः - ५५</summary>
 
 ‘प्रजहाती’ति श्लोकमवतारयति— प्रजहातीति। आ अध्यायपरिसमाप्तेरिति छेदः। समासे त्वाध्यायपरिसमाप्तीति स्यात्। यावदध्यायपरिसमाप्तीत्यर्थः। साधनं चेति। ननु लक्षणस्यैव पृष्टत्वात् किमिति साधनोपदेशः? इत्यत आह— सर्वत्रेति। अध्यात्मशास्त्रे वेदान्तशास्त्रे। कृतार्थः स्थितप्रज्ञः, तस्यैव कृतकृत्यत्वात्। कृतकृत्यस्य यानि लक्षणानि, तान्येव कृतकृत्यत्वस्य साधनानीति उपदिश्यन्ते उच्यन्ते। तत्र हेतुमाह— यत्नसाध्यत्वादिति। कृतार्थे पुरुषे वर्तमानानि यानि कृतार्थत्वसूचकानि चिह्नानि कामपरित्यागात्मतुष्टिसुखस्वभावादीनि, तान्येव कृतार्थत्वसाधकानि, मनःसंयमरूपयत्नसाध्यत्वात् तेषामित्यर्थः। 
@@ -238,6 +244,23 @@ Self and disports in the Self.
 [^१_१२४]: ‘तस्य कर्मणि कर्मप्रयोजने च निवृत्तेऽपि लोकसंग्रहार्थं पूर्वं यथा प्रवृत्तस्तथैव कर्मणि प्रवृत्तस्य यत् प्रवृत्तिरूपं दृश्यते, न तत् कर्म, येन बुद्धेः समुच्चयः स्यात्। यथा भगवतो वासुदेवस्य क्षत्रधर्मचेष्टितं न ज्ञानेन समुच्चीयते पुरुषार्थसिद्धये, तद्वत् तत्फलाभिसन्ध्यहङ्काराभावस्य तुल्यत्वाद् विदुषः।’ (द्र. पृ. ४०) इति भाष्यमिहानुसंधेयम्। 
 
 [[१२४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When a man, satisfied in the Self alone by himself, completely casts off all the desires of the mind, then is he said to be one of steady knowledge.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+प्रजहातीति । श्रवणादिना सम्यग्विज्ञातात्मतत्त्वो मुमुक्षुः समाधौ वर्तमानो मनोगतान्, ऽमनसैवानुद्रष्टव्यम्ऽ इति श्रवणादात्मस्वरूपप्रकाशनैककारणे मनस्येव स्थितान्विषयान् । कामयन्तीति कामाः विषयभोगेच्छास्तान् सर्वान्यदा यस्मिन् काले समाधिसिद्धिदशायां । प्रजहाति निःशेषं परित्यजति । विषयाशानां निःशेषपरित्यागे हेतुमाह-आत्मनीति । स्वतःसिद्धे नित्यकूटस्थासङ्गचिद्रूपे चक्षुषो रूपवत्सर्वत्रोपलभ्यमान आनन्दैकरस आत्मनि स्वस्वरूपे क्रीडन् रममाणो ब्रह्मविदात्मना स्वस्वरूपेणैवोक्तलक्षणेन तुष्टः स्वात्मानन्दरसानुभूत्यैव संतोषं तृप्तिं च प्राप्यामृतरसपायी लवणाम्बुवत्तुच्छं विषयसुखं नापेक्षते । तत एव तद्विषयान् कामान् सर्वान् प्रजहाति । यदैवंलक्षणो भवति तदा स्थितप्रज्ञोऽयमिति पण्डितैरुच्यत इत्यर्थः । ऽयदा सर्वे प्रमुच्यन्ते कामा येऽस्यऽ इति श्रुतेरर्थोऽनेन प्रतिपादितो भवति । ननु विषयेषु कामोदयकारणेषु सत्सु दृष्टेषु च विदुषोऽपि तदनुभूतौ कामो जायत एव न निःशेषेण कामपरित्यागः संभवतीति चेद्भवानत्र प्रष्टव्यः । विषयेषु कामोदयो विषयस्वभावो वा किं पुरुषस्वभावो वा । नाद्यः । दृष्टे तृणपर्णादौ भोक्तुं पुंसः कामानुदयात् । न द्वितीयः । कान्तासन्निधौ बालस्य कामादर्शनात् । तर्हि कथं कामोदय इति चेदुच्यते । ऽकाम जानामि ते मूलं संकल्पात्किल जायसेऽ इति स्मरणात्कामः संकल्पमूलकः संकल्पो वासनामूलकः । नहि वासनया विना वस्तुनि समीचीनत्वबुद्धिरुदेति समीचीनत्वबुद्धिं विना कामोऽपि न घटते । ततः कामोत्पत्तेः कारणं विषयेषु भोग्यत्ववासनैव । वासना नाम भोगजन्यसंस्कारः भोग्यत्ववासनाबलादेव विषयेषु कामः प्रवृत्तिश्च जन्तूनां । तदिदं लोकशास्त्रप्रसिद्धं विदुषस्तु नित्यं निरन्तरं समाधिनिष्ठायामेव तिष्ठतः सदा सर्वत्र ब्रह्मैव पश्यतो विषयग्रहणं न संभवति, मृदात्मना पश्यतो घटाग्रहणं यथा तथा सर्वं ब्रह्मात्मना पश्यतस्तदभावे विषयवासनाः स्वयमेव क्षीयन्ते । तासां क्षये कामाः स्वयमेव नश्यन्ति, स्वयमेव विनश्यतां कामानां नाशो विदुषि ह्युपचर्यते प्रजहाति यदेति । प्रभया नश्यतस्तमसो नाशनं सूर्यः करोतीतिवद्यत एवं ततस्तत्सिद्धं निर्वासनत्वं विदुषो लक्षणमिति । तदिदं निर्वासनत्वं समाधिना साधकस्य संपादनीयमित्यवसितं च ।  
+इदं मुमुक्षोरवश्यं साधनीयं साधनमिति सूचयितुं सिद्धस्य लक्षणन्तरमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+प्रजहातीति । हे पार्थ ! परमसुखस्वरूपे परमात्मन्येवात्मना प्रत्यग्रूपेण स्वेनैव बाह्यलाभनिरपेक्षतया तुष्टः प्रत्यगानन्दाभिन्नपरमानन्दरसलाभतः सर्वत्रालंप्रत्ययवानात्मारामो मुनिः यदा यस्मिन्काले स्वान्तर्बाह्यविभागहेतुवृत्तिद्वयपरिणते मनसि गतान्मनोगतान् सर्वान् कामानन्तर्बहिर्विलसितनानाविधाभिलाषान्प्रकर्षेण जहाति परित्यजति, तदा तत्त्यागकाले यथोक्तलक्षणे ब्रह्मणि स्थिता प्रज्ञा अखण्डाकारा वृत्तिर्यस्य संन्यासिनः सो ऽयं स्थितप्रज्ञ इत्युच्यते । ऽते देवाः पुत्रैषणायाश्च वित्तैषणायाश्च लोकैषणायाश्च ससाधनाभ्यो व्युत्थाय निरागारा निष्परिग्रहा अशिखा अयज्ञोपवीता अन्धा बधिरा मुग्धाः क्लीबा मूका उन्मत्ता इव परिवर्तमानाः शान्ता दान्ता उपरतास्तितिक्षवः समाहिता आत्मरतय आत्मक्रीडा आत्ममिथुना आत्मानन्दाः प्रणवमेव परं ब्रह्मात्मप्रकाशं शून्यं जानन्तस्तत्रैव परिसमाप्ताः꣡ऽ इत्यादिश्रुतेः ।  
+एवंभावापन्नस्य स्थितप्रज्ञस्यापि कदाचित्समाधितो व्युत्थानसमये सुखदुःखरागद्वेषभयक्रोधादिवृत्तिसंभवात्तेन तदानीमस्थितप्रज्ञत्वात् स्थितप्रज्ञता कथमिति तत्राह—
 </details>
 </details>
 
@@ -335,6 +358,11 @@ Self and disports in the Self.
 परमात्मपरिग्रहे सम्भवति नान्यथेत्यर्थः। कुतः इत्यत आह **विषया**निति।
 ततः किम् इत्यत आह **अत** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Blessed Lord said:—When a man eschews, O Partha, all the desires in the heart, and, being confirmed in the Lord, finds satisfaction by the Lord, then is he called one of steady wisdom.
+</details>
 </details>
 
 </div>
@@ -350,6 +378,19 @@ Self and disports in the Self.
 <details><summary>शङ्करनारायणः</summary>
 
 2.55 Prajahati etc. \[The expression 'a man-of-stabilized-intellect' denotes\] a man whose intellect has stabilized, i.e., has grown roots. Growing roots is growing roots permanently on the Self. For, if that is achieved, the agitation in the form of desire born of the distraction by sense-objects comes to an end. Therefore, the nomenclature 'a man-of-stabilized-intellect' applied to a man-of-Yoga, has an etymological sense and it is appropriate in this way. In this manner one estion has been answered.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. ५१) इत्यादौ बुद्धिमच्छब्देन उक्तस्य स्थितप्रज्ञस्य  
+स्वरूपमुक्तप्रायमपि दुरधिगमत्वात् सम्यगनवधारितम्, इदानीं  
+केनापि अंशेन विशेष्य पुनरुच्यमानमवधारयेति अर्जुनं  
+बोधयितुं
+
+भगवानुवाच
+
+प्रजहाति यदा कामान्सर्वान्पार्थ मनोगतान् ।  
+आत्मन्येवात्मना तुष्टः स्थितप्रज्ञस्तदोच्यते ॥ ५७ ॥
 </details>
 </details>
 
@@ -433,6 +474,17 @@ then is he said to be one of steady wisdom.
 
 2.55 प्रजहाति casts off; यदा when; कामान् desires; सर्वान् all; पार्थ O Partha; मनोगतान् of the mind; आत्मनि in the Self; एव only; आत्मना by the Self; तुष्टः satisfied; स्थितप्रज्ञः of steady wisdom; तदा then; उच्यते
 (he) is called.Commentary In this verse Lord Krishna gives His answer to the first part of Arjunas estion.If anyone gets sugarcandy will he crave for blacksugar Certainly not. If anyone can attain the supreme bliss of the Self; will he thirst for the sensual pleasures No; not at all. The sumtotal of all the pleasures of the world will seem worthless for the sage of steady wisdom who is satisfied in the Self. (Cf.III.17VI.7;8).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: When a man gives up all desires of the mind, O Pārtha, and himself delights in his Self, then he is said to be a 'man of steady wisdom'.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+When a man, O son of Prithâ! abandons all the desires of his heart, and is pleased in his self only and by his self, he is then called one of steady mind.
 </details>
 </details>
 

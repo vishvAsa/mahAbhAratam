@@ -29,6 +29,11 @@ title_full = "055 बलरामजीकी सलाहसे सबका �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Even thus, O Janamejaya, did that terrible battle take place. King Dhritarashtra, in great sorrow, said these words with reference to it:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तदभवद् युद्धं तुमुलं जनमेजय।  
@@ -59,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Beholding Rama approach that spot when the mace-fight was about to happen, how, O Sanjaya, did my son fight Bhima?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामं संनिहितं दृष्ट्वा गदायुद्ध उपस्थिते।  
@@ -84,6 +94,11 @@ _धृतराष्ट्र बोले—_ संजय! गदायु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Beholding the presence of Rama, thy valiant son, Duryodhana of mighty arms, desirous of battle, became full of joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामसांनिध्यमासाद्य पुत्रो दुर्योधनस्तव ।  
@@ -104,6 +119,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing the hero of the plough, king Yudhishthira, O Bharata, stood up and duly honoured him, feeling great joy the while.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +152,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He gave him a seat and enquired about his welfare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरं रामो वाक्यमेतदुवाच ह ॥ ५ ॥  
@@ -158,6 +183,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rama then answered Yudhishthira in these sweet and righteous words that were highly beneficial to heroes, "I have heard it said by the Rishis, O best of kings, that Kurukshetra is a highly sacred and sin-cleansing spot, equal to heaven itself, adored by gods and Rishis and high-souled Brahmanas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +218,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those men that cast off their bodies while engaged in battle on this field, are sure to reside, O sire, in heaven with Shakra himself!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र वै योत्स्यमाना ये देहं त्यक्ष्यन्ति मानवाः।  
@@ -209,6 +244,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall, for this, O king, speedily proceed to Samantapanchaka. In the world of gods that spot is known as the northern (sacrificial) altar of Brahman, the Lord of all creatures! He that dies in battle on that eternal and most sacred of spots in the three worlds, is sure to obtain heaven!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +273,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying, "So be it," O monarch, Kunti's brave son, the lord Yudhishthira, proceeded towards Samantapanchaka. King Duryodhana also, taking up his gigantic mace, wrathfully proceeded on foot with the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +309,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While proceeding thus, armed with mace and clad in armour, the celestials in the welkin applauded him, saying, "Excellent, Excellent!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथाऽऽयान्तं गदाहस्तं वर्मणा चापि दंशितम्।  
@@ -284,6 +334,13 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Charanas fleet as air, seeing the Kuru king, became filled with delight.
+
+Surrounded by the Pandavas, thy son, the Kuru king, proceeded, assuming the tread of an infuriated elephant. All the points of the compass were filled with the blare of conchs and the loud peals of drums and the leonine roars of heroes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +374,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proceeding with face westwards to the appointed spot, with thy son (in their midst), they scattered themselves on every side when they reached it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शङ्खनिनादेन भेरीणां च महास्वनैः ॥ १५ ॥  
@@ -344,6 +406,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That was an excellent tirtha on the southern side of the Sarasvati. The ground there was not sandy and was, therefore, selected for the encounter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +446,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Clad in armour, and armed with his mace of gigantic thickness, Bhima, O monarch, assumed the form of the mighty Garuda.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +535,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With head-gear fastened on his head, and wearing an armour made of gold, licking the corners of his mouth, O monarch, with eyes red in wrath, and breathing hard, thy son, on that field, O king, looked resplendent like the golden Sumeru.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रणमण्डलमध्यस्थौ भ्रातरौ तौ नरर्षभौ ॥ २१ ॥  
@@ -517,6 +594,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Taking up his mace, king Duryodhana of great energy, casting his glances on Bhimasena, challenged him to the encounter like an elephant challenging a rival elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रहृष्टमना राजन् गदामादाय कौरवः ॥ २३ ॥  
@@ -547,6 +629,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, the valiant Bhima, taking up his adamantine mace, challenged the king like a lion challenging a lion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्रिसारमयीं भीमस्तथैवादाय वीर्यवान् ॥ २५ ॥  
@@ -572,6 +659,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana and Bhima, with uplifted maces, looked in that bottle like two mountains with tall summits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +722,13 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both of them were exceedingly angry; both were possessed of awful prowess; in encounters with the mace both were disciples of Rohini's intelligent son, both resembled each other in their feats and looked like Maya and Vasava.
+
+Both were endued with great strength, both resembled Varuna in achievements. Each resembling Vasudeva, or Rama, or Visravana's son (Ravana), they looked, O monarch, like Madhu and Kaitabha. Each like the other in feats, they looked like Sunda and Upasunda, or Rama and Ravana, or Vali and Sugriva. Those two scorchers of foes looked like Kala and Mrityu. They then ran towards each other like two infuriated elephants, swelling with pride and mad with passion in the season of autumn and longing for the companionship of a she-elephant in her time. Each seemed to vomit upon the other the poison of his wrath like two fiery snakes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ सदृशकर्माणौ यमवासवयोरिव ॥ २८ ॥  
@@ -669,6 +768,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those two chastisers of foes cast the angriest of glances upon each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यमभिधावन्तौ मत्ताविव महाद्विपौ ।  
@@ -696,6 +800,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both were tigers of Bharata's race, and each was possessed of great prowess. In encounters with the mace, those two scorchers of foes were invincible like lions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ भरतशार्दूलौ विक्रमेण समन्वितौ।  
@@ -716,6 +825,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O bull of Bharata's race, inspired with desire of victory, they looked like two infuriated elephants. Those heroes were unbearable, like two tigers accoutred with teeth and claws. They were like two uncrossable oceans lashed into fury and bent upon the destruction of creatures, or like two angry Suns risen for consuming everything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +857,13 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those two mighty car-warriors looked like an Eastern and a Western cloud agitated by the wind, roaring awfully and pouring torrents of rain in the rainy season.
+
+Those two high-souled and mighty heroes, both possessed of great splendour and effulgence, looked like two Suns risen at the hour of the universal dissolution. Looking like two enraged tigers or like two roaring masses of clouds, they became as glad as two maned lions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +922,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like two angry elephants or two blazing fires, those two high-souled ones appeared like two mountains with tall summits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याघ्राविव सुसंरब्धौ गर्जन्ताविव तोयदौ ॥ ३८ ॥  
@@ -858,6 +984,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With lips swelling with rage and casting keen glances upon each other, those two high-souled and best of men, armed with maces, encountered each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रोषात् प्रस्फुरमाणोष्ठौ निरीक्षन्तौ परस्परम् ॥ ४० ॥  
@@ -885,6 +1016,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both were filled with joy, and each regarded the other as a worthy opponent, and Vrikodara then resembled two goodly steeds neighing at each other, or two elephants trumpeting at each other. Those two foremost of men then looked resplendent like a couple of Daityas swelling with might.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -917,6 +1053,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Duryodhana, O monarch, said these proud words unto Yudhishthira in the midst of his brothers and of the high-souled Krishna and Rama of immeasurable energy, 'Protected by the Kaikeyas and the Srinjayas and the high-souled Pancalas, behold ye with all those foremost of kings, seated together, this battle that is about to take place between me and Bhima!' Hearing these words of Duryodhana, they did as requested.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -953,6 +1094,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that large concourse of kings sat down and was seen to look resplendent like a conclave of celestials in heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं व्यवसितं युद्धं मम भीमस्य चोभयोः ॥ ४५ ॥  
@@ -983,6 +1129,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the midst of that concourse the mighty-armed and handsome elder brother of Keshava, O monarch, as he sat down, was worshipped by all around him. In the midst of those kings, Valadeva clad in blue robes and possessed of a fair complexion, looked beautiful like the moon at full surrounded in the night by thousands of stars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1021,6 +1172,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile those two heroes, O monarch, both armed with maces and both unbearable by foes, stood there, goading each other with fierce speeches.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तथा तु महाराज गदाहस्तौ सुदुःसहौ।  
@@ -1040,6 +1196,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having addressed each other in disagreeable and bitter words, those two foremost of heroes of Kuru's race stood, casting angry glances upon each other, like Shakra and Vritra in fight."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

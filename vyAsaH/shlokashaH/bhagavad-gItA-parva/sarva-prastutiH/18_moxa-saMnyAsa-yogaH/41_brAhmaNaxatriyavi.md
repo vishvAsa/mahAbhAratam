@@ -42,6 +42,11 @@ title = "41 ब्राह्मणक्षत्रियविशां"
 
 18.41 The nature of Brahmanas, Ksatriyas, Vaisyas, and Sudras are due to their respective inherent dispositions. The meaning is that their past Karma has been the cause of determining births as Brahmanas etc. The Sattva and other Gunas are the result of such Karma. The Sattva-guna is born from the inherent nature of the Brahmana becoming dominant by suppressing the alities of Rajas and Tamas. The ality of Rajas originates from the inherent nature of the Ksatriyas becoming dominant by suppressing alities of Sattva and Tamas. Tamoguna arises from the inherent nature of the Vaisya, becoming dominant in a little way by suppressing Sattva and Rajas. The duties and works assigned to them according to the Gunas constituting their inherent nature, are expounded and allotted by the Sastras in the order described. For the Sastras analyse that the Brahmanas etc., possess such and such attributes and such and such are their duties and occupations.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘The duties, O Foe-harasser! of Brāhmaṇas, Kshatriyas, Vaiṣyas and Sūdras, are assigned according to the qualities born of (their) nature.’
+</details>
 </details>
 
 </div>
@@ -305,6 +310,7 @@ duties; They are being spoken of:
 इति। एवं चतुर्णामपि वर्णानां गुणभेदेन कर्माणि प्रविभक्तानि।
 </details>
 
+
 <details><summary>रामरायः - ४१</summary>
 
 ब्राह्मणेति। अनर्थः सर्वः संसार उक्तः। वृक्षरूपकल्पनया च ‘ऊर्ध्वमूल’मित्यादिना संसार उक्तः। पञ्चदशाध्याय इति शेषः। तत्र चेति। एवं सतीत्यर्थः। सर्वस्येति। सर्वस्य जगतस्त्रिगुणात्मकत्वात् संसारस्यापि त्रिगुणात्मकत्वात् संसारकारणस्य गुणत्रयस्य तदात्मकाज्ञानस्य वा निवृत्तिः कथं स्यात्? न कथमपीत्यर्थः। न च ज्ञानादिना स्यादिति वाच्यम् ; तस्यापि त्रिगुणात्मकत्वात्। न हि त्रिगुणात्मकं ज्ञानादिकं त्रिगुणात्मकं संसारं निवर्तयेदिति भावः। तन्निवृत्तिः तदनुपपत्तिनिवृत्तिः। तद्वक्तव्यं तथा वक्तव्यमित्यर्थः। यथा येन कारणेन तन्निवृत्तिः संसारनिवृत्तिः स्यात् तत्कारणं वक्तव्यमिति वा। तद्वक्तव्यमित्येवमर्थम् , सर्वश्च गीताशास्त्रार्थ उपसंहर्तव्य इत्येवमर्थम् , पुरुषार्थमिच्छद्भिरनुष्ठेय एतावानेव सर्ववेदस्मृत्यर्थ इत्येवमर्थं च ‘ब्राह्मणक्षत्रियविशा’मित्यादिर्ग्रन्थ आरभ्यते भगवतेति शेषः। हे परन्तप ! ब्राह्मणक्षत्रियविशां शूद्राणां च कर्माणि स्वभावप्रभवैर्गुणैः प्रविभक्तानि। विशो वैश्याः। ननु ब्राह्मणक्षत्रिय- विट् छूद्राणामिति समासः कुतो न कृतः, चत्वारो हि मनुष्यजातीयाः? अत आह—शूद्राणामिति। ब्राह्मणक्षत्रियविशो हि द्विजत्वाद् वेदाधिकारिणः, शूद्रास्तु न तथेत्यतः शूद्राणां समासात् पृथक्करणमित्यर्थः। एकजातित्वे सतीति वेदाधिकाराभावे हेतुः। ‘जन्मना जायते शूद्रः कर्मणा जायते द्विजः’ इति स्मरणाच्छूद्रस्यैकजातित्वम्। एकं जन्मैव जातिर्येषां त एकजातयः। द्वे जन्मकर्मणी जाती येषां ते द्विजातयः। तथा चैकजातेः शूद्रस्योपनयनादिसंस्कारकृतकर्मरूपजन्माभावान्न वेदाधिकारः। उपनयनादिना संस्कृतो हि वेदेऽधिकरोति। अत एव स्त्रीणामपि न वेदाधिकारः, उपनयनादिसंस्काराभावात्। अत एव स्मर्यते `–` ‘स्त्रीशूद्रद्विजबन्धूनां त्रयी न श्रुतिगोचरा’ इति। द्विजबन्धवः तन्तुमात्रधरा रथकारादयः। इतरेतरविभागेनेति। परस्परासाङ्कर्येणेत्यर्थः। शमादीनीत्यादिपदाच्छौर्य- कृषिसेवाग्रहणम्। यद्वा ‘शमो दमः’ इत्यादिश्लोकत्रयोक्तानां दमादीनां ग्रहणम्। ‘ब्राह्मणादीना’मित्यादिपदात् क्षत्रियविट् छूद्रग्रहणम्। सत्त्वादिगुणवशाद् ब्राह्मणादीनां शमादिकर्माणि पृथगवस्थितानीत्यर्थः। ननु गुणानां प्रकृतिप्रभवत्वकथनं व्यर्थं, प्रसिद्धत्वाद्, अत आह—अथवेति। स्वभावानां प्रभवाः कारणानि स्वभावप्रभवाः। ब्राह्मणादीनां चतुर्णां ये परस्परविलक्षणाश्चत्वारः स्वभावाः। तद्धेतु- भूता इत्यर्थः। ननु त्रयाणां गुणानां कथं स्वभावचतुष्टयहेतुत्वम्? अत आह—ब्राह्मणेत्यादि। सत्त्वगुणाद् ब्राह्मणस्वभावो जायते, सत्त्वोपसर्जनाद् रजोगुणात् क्षत्रियस्वभावः, तमोगुणोपसर्जनाद् रजोगुणाद् वैश्यस्वभावः, रजोगुणोपसर्जनात् तमोगुणाच्छूद्रस्वभाव इत्यर्थः। सत्त्वमुपसर्जनमप्रधानं यस्य तत् सत्त्वोपसर्जनम्। स्वो भावः स्वभावः। स्वासाधारणो धर्मः। स्वभावानेव दर्शयति— प्रशान्तीति। प्रशान्तिस्वभावो ब्राह्मणस्य। ऐश्वर्यस्वभावः क्षत्रियस्य। ईहास्वभावो वैश्यस्य। मूढस्वभावः शूद्रस्य इति विवेकः। ईहा धनार्जनप्रवृत्तिः। ननु ब्राह्मणादीनां गुणैः कर्माणि व्यवस्थापितानीत्यनेनैव तत्तत्स्वभावहेतुत्वस्य गुणानां सिद्धत्वाद् व्यर्थमेव स्वभाव- प्रभवत्वविशेषणमित्यतः पक्षान्तरमाह—अथवेति। प्रारब्धं कर्मेह स्वभावशब्दार्थः। ब्राह्मणादीनां स्वस्वप्रारब्धकर्मवशात् सत्त्वादयो गुणाः प्रादुर्भवन्ति, तैश्च गुणैस्तत्तच्छमादिकर्माणि प्रविभक्तानीत्यर्थः। प्राणिनां जन्मान्तरकृतसंस्कारो वर्तमानजन्मनि स्वकार्याभि- मुखत्वेनाभिव्यक्तःसन् स्वभाव इत्युच्यते। सञ्चितकर्मव्यावृत्त्यर्थं सन्नन्तम्। क्रियमाणस्य कर्मणः समाप्त्यनन्तरमेव नाशात् संस्कार इत्युक्तम्। जन्मान्तरीययज्ञादिकर्मजन्यधर्मादिसंस्कार इत्यर्थः। ननु गुणानां स्वभावप्रभवत्वं कुतो ज्ञायते? अत आह—गुणेति। प्रादुर्भाव उत्पत्तिः। न हि कारणं विना गुणप्रादुर्भावो भवतीत्यर्थः। ब्राह्मणानां सत्त्वगुणप्रादुर्भावे, क्षत्रियादीनां रजआदिप्रादुर्भावे च नियामकः स्वभावविशेष एव। कथमन्यथा शूद्राणामपि सत्त्वगुणो नोदीयादिति भावः। ननु गुणैः कर्माणि प्रविभक्तानीत्येवालम् , किमिति स्वभावप्रभवत्वनिर्देशेनेत्यत आह—स्वभावः कारणमिति। ब्राह्मणादीनां गुणैः शमादिकर्मप्रविभागे को हेतुरिति कारण- शङ्कायाः समाधानार्थं स्वभावप्रभवैरित्युक्तमिति भावः। यद्वा तादृशा गुणाः कुतः प्रादुर्भूता इत्यत उक्तम्—स्वभावप्रभवैरिति। स्वकारणानुरूप्येणेति। स्वकारणभूतस्वव्यापारानुसारेणेत्यर्थः। 
@@ -316,6 +322,22 @@ duties; They are being spoken of:
 गुणैः सह कर्माणि शास्त्रैः प्रविभक्तानीति रामानुजः, तन्मन्दम् ; शास्त्रैरिति मूलाद्बहिः कल्पनस्यायुक्तत्वात्। कर्म- प्रविभाजकमुख्यकर्तृभूतगुणानाम्[^१_८९७] अप्रधाने तृतीयाकल्पनस्य चायुक्तत्वात्॥४१॥
 
 [^१_८९७]: गुणैः कर्माणि प्रविभक्तानि इत्यत्र गुणैरिति कर्तरि तृतीया। गुणैः सह शास्त्रैः इत्यर्थवर्णने तु ‘सहयुक्तेऽप्रधाने’ इति सहयोगे तृतीयेति भावः।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of Brâhmaṇas and Kshatriyas and Vaisyas, as also of Sûdras, O Parantapa, the duties are divided according to the qualities born of nature.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ब्राह्मणेति । ब्राह्मणाश्च क्षत्रियाश्च विशश्च तेषां ब्राह्मणक्षत्रियविशामित्यत्र जात्या विषमत्वेऽपि उपनयनाध्ययनयजनादिकर्मभिराश्रमेण च समत्वाद्वर्मतः समानानां समासकरणमविरुद्धम् । शूद्राणां चेति पृथक्करणं जात्या धर्मेण क्रियया च विषमत्वान्न विरुद्धम् । एवं तेषां ब्राह्मणादीनां शूद्राणां च नियमेन कर्तव्यानि कर्माणि स्वभावप्रभवैः स्वभावः प्रकृतिस्तत्प्रभवैर्गुणैः सत्त्वादिभिः प्रविभक्तानि प्रकर्षेण विभक्तानि गुणवतां गुणभेदेन कर्माण्यपि भिन्नानि गुणैरसंकीर्णत्वेन व्यवस्थापितानि भवन्तीत्यर्थः । यद्वा स्वभावप्रभवैः ब्राह्मणस्वभावः केवलसत्वगुणप्रभवः, क्षत्रियस्वभावः सत्वमिश्रितरजःप्रभवः, वैश्यस्वभावः रजोमिश्रिततमःप्रभवः, शूद्रस्वभावः केवलतमःप्रभवः, एवं सत्त्वादिगुणभेदेन तत्तद्गुणवतां ब्राह्मणादीनां शूद्राणां च कर्तव्यानि कर्माण्यपि भिद्यन्त इत्यर्थः । यद्वा ऽब्राह्मणोस्य मुखमासीत्ऽ इति श्रत्युक्तप्रकारेण चत्वारो वर्णाः ब्राह्मणक्षत्रियवैश्यशूद्रास्तेषां पूर्वः पूर्वो जन्मतः श्रेयानिति न्यायेन च भव एव भावो जननं स्वः स्वकीयो भावः स्वभावः । यद्वा स्वेषां भावः स्वभावः मुखबाह्वादिभ्यो जननं प्रभवः कारणं येषां तैः स्वभावप्रभवैः स्वजन्मनिमित्तकैर्गुणैरुत्तमत्वमध्यमत्वनिकृष्टत्वातिनिकृष्टत्वैरुपलक्षितानां ब्राह्मणक्षत्रियवैश्यशूद्राणां नियमेन कर्तव्यानि यानि कर्माणि तानि जन्मत उत्कृष्टत्वादिभेदेन विभक्तानि शास्त्रेण विभज्य विहितानीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ब्राह्मणेति । हे परंतप ! ब्राह्मणाश्च क्षत्रियाश्च विशश्च तेषां ब्राह्मणक्षत्रियविशां सजातीयत्वे ऽपि वेदानधिकारात् त्रैवर्णिकात् पृथग्ग्रहणं शूद्राणामिति । ब्रह्मक्षत्रविट्शूद्राणां च स्वभावस्त्रिगुणात्मिका पारमेश्वरी माया प्रभवो येषां सत्त्वादिगुणानां तैः स्वभावप्रभवैः । यद्वा अनन्तकोटिजन्मनिदानभूता वासना वर्तमानजन्मनि स्वकार्याभिमुखीकरणस्वभावः, स प्रभवो येषां तैः स्वभावप्रभवैः । अथ वा सत्त्वगुणप्रभवो ब्राह्मणस्वभावः, सत्त्वोपसर्जनरजःप्रभवः क्षत्रियस्वभावः, तमौपसर्जनरजःप्रभवो वैश्यस्वभावः, रजौपसर्जनतमःप्रभवः शूद्रस्वभाव इति तेषां स्वस्वभावप्रभवैः सत्त्वादिभिर्गुणैः शमदमादिकर्माणीतरेतरासंस्पृष्टतया प्रविभक्तानि व्यवस्थापितानि भवन्तीत्यर्थः ।  
+तत्र ब्राह्मणस्वाभाविककर्माण्र्याह—
 </details>
 </details>
 
@@ -332,6 +354,11 @@ duties; They are being spoken of:
 <details><summary>जयतीर्थः</summary>
 
 ॥18.41॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Of Brahmanas, Kshatriyas, and Vaisyas, and of Sudras, O Parantapa, the acts or duties are greatly differenced by the gunas, which accord with their nature.
 </details>
 </details>
 
@@ -447,6 +474,16 @@ the duties are distributed according to the alities born of their own nature.
 गुणैः by alities.Commentary Brahmanas; Kshatriyas and Vaisyas are alified to practise the Vedic rites. The members of the fourth class; O Arjuna; have no claim to these rites; for their profession is to serve the members of the first three. They are not allowed to study the Vedas or perform Yajnas. There is organisation of mankind into the four castes and each mans life is divided into four stages; according to the nature of the Gunas and the degree of the growth or evolution. I will now explain the specific duties of these castes according to the alities by means of which; freeing themselves from the grip of birth and death;
 they can attain Selfrealisation or knowledge of the Self. Passion
 (Rajas) slightly mingled with Tamas causes the growth of the merchant caste (the Vaisya). Rajas mixed with Tamas is the cause of the appearance of the Sudra.The one human race has been divided into four castes based upon the three alities. The duties are allotted to each according to the alities born of Nature.Nature (Svabhava) is Isvaras Prakriti (Maya) constituted of the three alities -- Sattva; Rajas and Tamas.The Brahmanas nature is Sattva. So he is serene. The nature of the Kshatriya is Rajas and Sattva. Sattva in his case is subordinate to Rajas. Rajas predominates. Therefore he possesses lordliness. The nature of the Vaisya is Rajas and Tamas. Tamas is subordinate to Rajas. So he does various sorts of activities or business to earn money. The nature of the Sudra is Tamas; with subordinate Rajas. He is dull.Karma is action arising from and fashioned by past thoughts and desires. The Gunas cannot manifest themselves without a cause. Nature is the tendency; Samskara or Vasana in living beings. This is acired by them in the past births. This manifests itself in the present birth and produces its effects. This nature is the source of the Gunas. Every man or woman is born with his or her own Svabhava (nature). The Gunas operate according to the respective natural tendencies of man which impel him to perform his own duties as their natural effects. The duties are allottted to the four classes or castes in accordance with the Gunas of individuals. (Cf.IV.13)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The duties of the Brāhmanas, Kshatriyas and Vaishyas, as also of the Sudras, are clearly divided, O scorcher of foes, according to the dispositions born of their own nature.
+</details>
+
+<details><summary>Telang</summary>
+
+The duties of Brâhmanas, Kshatriyas, and Vaisyas, and of Sûdras, too, O terror of your foes! are distinguished according to the qualities born of nature.
 </details>
 </details>
 

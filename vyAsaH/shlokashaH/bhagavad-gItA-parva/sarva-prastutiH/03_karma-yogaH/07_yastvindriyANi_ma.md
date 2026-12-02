@@ -27,6 +27,7 @@ title = "07 यस्त्विन्द्रियाणि मनसा"
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः - मूलम्</summary>
+
 <details><summary>वेङ्कटनाथः</summary>
 
 ॥3.7॥ प्रथमम् एव ज्ञान-योगम् आरुरुक्षुम् अपोद्य  
@@ -100,6 +101,11 @@ title = "07 यस्त्विन्द्रियाणि मनसा"
 <details><summary>आदिदेवानन्दः</summary>
 
 3.7 Conseently, he who, with aspiration to have the vision of the self, directs his senses to action according to the scriptures, such action being of the same class as those which he practised earlier, and who then begins to practise Karma Yoga, after renouncing attachment, with the senses which are naturally inclined to action - he, by reason of there being no chance of errors, excels a man following Jnana Yoga, because there is no fear of a fall in his case.
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso Arjuna! curbing the senses by the mind, disinterestedly practises Karma-Yoga with the organs of action, he is great.'
 </details>
 </details>
 
@@ -176,6 +182,7 @@ therefore,
 व्यापारयन्परमपुरुषार्थभाग्भवतीति।
 </details>
 
+
 <details><summary>रामरायः - ७</summary>
 
 यस्त्विति। हे अर्जुन! यस्तु मनसा इन्द्रियाणि नियम्य असक्तःसन् कर्मेन्द्रियैः कर्मयोगमारभते स विशिष्यते। तुशब्दार्थमाह— पुनरिति। यच्छब्दार्थमाह— कर्मण्यधिकृतोऽज्ञ इति। प्राज्ञस्य कर्माधिकाराभावादुक्तम् अज्ञ इति। 
@@ -197,6 +204,23 @@ therefore,
 [^१_१६६]: योगयोरन्यतरस्येत्यर्थः। 
 
 [[१६६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But whoso, restraining the senses by mind, O Arjuna, engages in Karma-Yoga, unattached, with organs of action, he is esteemed.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यस्त्विति । तुशब्दः पूर्वस्मादस्य श्रेष्ठत्वद्योतनार्थः । यस्त्वनात्मज्ञो मुमुक्षुर्विचक्षणः कर्मसंन्यासम्कृत्वैव चक्षुरादीनीन्द्रियाणि रागद्वेषादिदोषाणां गोचराणि न भवेयुर्यथा तथान्तर्नियम्य स्वयमसक्तः फलाभिसंधिरहितो भूत्वेश्वरार्पणबुद्ध्या कर्मेन्द्रियैर्वागादिभिः कर्मयोगं श्रौतं स्मार्तं वारभते श्रद्धया चित्तशुद्ध्यै करोति स विशिष्यते मोक्षसाधनीभूतकर्मयोगनिष्ठत्वात्कर्मयोगी पूर्वोक्तदाम्भिककर्मसंन्यासापेक्षया श्रेष्ठ इत्यर्थः ।  
+मुमुक्षोर्नैष्कर्म्यसिद्धये मिथ्याचारत्वादौ निवृत्तये चावश्यं कर्म कर्तव्यमिति सूचयितुमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यस्त्विति । हे अर्जुन ! तुशब्दो निष्कामकर्मोधिकारिताप्रदर्शनार्थः । यः कर्माधिकारी मनसा शब्दादिविषयेभ्यः श्रोत्रादिज्ञानेन्द्रियाणि संयम्य वागादिभिः कर्मेन्द्रियैः कर्मयोगम् असक्तः कर्मफलाभिलाषरहितः सन् आरभते स पुरुषो मिथ्याऽऽचारात् विशिष्यते ; उत्कृष्ट इत्यर्थः ।  
+ज्ञानतद्धेतुचित्तशुद्धिविकलानां कर्मसंन्यासापेक्षया कर्तव्यं कर्म भोक्तव्यं तत्फलमिति फलाभिसंधिपूर्वकं वा कर्मकरणमेव श्रेय इत्याह-
 </details>
 </details>
 
@@ -233,6 +257,11 @@ therefore,
 पूर्वंज्ञानयोगेन साङ्ख्यानां 3।3 इति यत्याश्रमकर्मणः पृथगुक्तत्वात्
 सामान्यशब्दोऽपि विशेषो व्यवस्थापितः। न चात्र तथाविधं किञ्चिदस्तीति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But he excels, O Arjuna, who having controlled the senses by the mind begins without any attachment to tread the path of action with the organs of action.
+</details>
 </details>
 
 </div>
@@ -248,6 +277,12 @@ therefore,
 <details><summary>शङ्करनारायणः</summary>
 
 3.7 Yas tu etc. When actions are being performed \[by him\], there is no loss of his knowledge. For, when the mind does not function, he does his work like a machine-man. Therefore -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन ।  
+कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते ॥ ७ ॥
 </details>
 </details>
 
@@ -324,6 +359,16 @@ controlling; आरभते commences; अर्जुन O Arjuna; कर्�
 विशिष्यते excels.Commentary If anyone performs actions with his organs of action (viz.; hands; feet; organ of speech; etc.) controlling the organs of knowledge by the mind; and without expectation of the fruits of the actions and without egoism; he is certainly more worthy than the other who is a hypocrite or a man of false conduct.
 (Cf.II.64;68IV.21).The five organs of knowledge are the eyes; the ears;
 the nose; the skin and the sense of taste (tongue).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But he, O Arjuna, who controlling the organs by the mind, performs Karma-Yoga with the organs of action, being unattached—he excels.
+</details>
+
+<details><summary>Telang</summary>
+
+But he, O Arguna! who restraining his senses by his mind. and being free from attachments, engages in devotion (in the shape) of action, with the organs of action, is far superior.
 </details>
 </details>
 

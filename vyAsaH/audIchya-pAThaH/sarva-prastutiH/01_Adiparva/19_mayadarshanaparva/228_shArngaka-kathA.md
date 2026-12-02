@@ -37,6 +37,13 @@ title_full = "228 शार्ङ्गकोपाख्यान—मन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Khandava-daha Parva continued)
+
+"Janamejaya said, 'O Brahmana, tell me why and when that forest burnt in that way, Agni consumed not the birds called Sarngakas?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं शार्ङ्गकानग्निर्न ददाह तथागते।  
@@ -61,6 +68,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! इस प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast, O Brahmana, recited (to us) the cause of Aswasena and the Danava Maya not having been consumed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +131,13 @@ _जनमेजयने पूछा—_ ब्रह्मन्! इस प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But thou hast not as yet said what the cause was of the escape of the Sarngakas? The escape of those birds, O Brahmana, appeareth to me to be wonderful. Tell us why they were not destroyed in that dreadful conflagration.'
+
+"Vaisampayana said, 'O slayer of all foes, I shall tell thee all as to why Agni did not burn up those birds during the conflagration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदर्थं शार्ङ्गकानग्निर्न ददाह तथागते।  
@@ -139,6 +158,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was, O king, a great Rishi known by the name of Mandapala, conversant with all the shastras, of rigid vows, devoted to asceticism, and the foremost of all virtuous persons. Following in the wake of Rishis that had drawn up their virile fluid, that ascetic, O monarch, with every sense under complete control, devoted himself to study and virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मज्ञानां मुख्यतमस्तपस्वी संशितव्रतः ।  
@@ -158,6 +182,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having reached the opposite shores of asceticism, O Bharata, he left his human form and went to the region of the Pitris. But going thither he failed to obtain the (expected) fruit of his acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +228,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He asked the celestials that sat around the king of the dead as to the cause of his treatment, saying, 'Why have these regions become unattainable by me,--regions that I had thought had been acquired by me by my ascetic devotions? Have I not performed those acts whose fruits are these regions?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स लोकानफलान् दृष्ट्‌वा तपसा निर्जितानपि।  
@@ -223,6 +257,13 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye inhabitants of heaven, tell me why these regions are shut against me! I will do that which will give me the fruit of my ascetic penances.'
+
+"The celestials answered, 'Hear, O Brahmana, of those acts and things on account of which men are born debtors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +317,11 @@ _मन्दपाल बोले—_ देवताओ! मेरी तप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, it is for religious rites, studies according to the ordinance, and progeny, that men are born debtors. These debts are all discharged by sacrifices, asceticism, and offspring. Thou art an ascetic and hast also performed sacrifices; but thou hast no offspring. These regions are shut against thee only for want of children. Beget children, therefore!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋणिनो मानवा ब्रह्मन् जायन्ते येन तच्छृणु।  
@@ -323,6 +369,11 @@ _देवताओंने कहा—_ ब्रह्मन्! मनु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shalt then enjoy multifarious regions of felicity. The Vedas declared that the son rescueth the father from a hell called Put. Then, O best of Brahmanas, strive to beget offspring.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुंनाम्नो नरकात् पुत्रस्त्रायते पितरं श्रुतिः।  
@@ -353,6 +404,11 @@ _देवताओंने कहा—_ ब्रह्मन्! मनु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Mandapala, having heard these words of the dwellers in heaven, reflected how best he could obtain the largest number of offspring within the shortest period of time. The Rishi, after reflection, understood that of all creatures birds alone were blest with fecundity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा मन्दपालस्तु वचस्तेषां दिवौकसाम्।  
@@ -372,6 +428,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Assuming the form of a Sarngaka the Rishi had connection with a female bird of the same species called by the name of Jarita. And he begat upon her four sons who were all reciters of the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +455,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 जरितां नाम भार्याम् ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+४शार्ङ्गिकां शा(ङ्ग)र्को भूत्वा इत्यत्र जात्या शार्ङ्गकां, नाम्ना जरिताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,6 +470,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Leaving all those sons of his with their mother in that forest, while they were still within eggs, the ascetic went to (another wife called by the name of) Lapita.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +498,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 लपितां नामापरां भार्याम् ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जगाम लपिताम् इत्यत्र लपिताख्या अपरा तज्जातिस्था तस्यैव स्त्री । तदन्तिकं जगामेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -436,6 +512,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, when the exalted sage went away for the company of Lapita, moved by affection for her offspring, Jarita became very thoughtful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +550,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though forsaken by their father in the forest of Khandava, Jarita, anxious in her affection for them, could not forsake her offspring, those infant Rishis encased in eggs. Moved by parental affection, she brought up these children born of her, herself following the pursuits proper to her own species.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन त्यक्तानसंत्याज्यानृषीनण्डगतान् वने ॥ १९ ॥  
@@ -488,6 +574,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 न जहौ पुत्रशोकार्ता जरिता खाण्डवे सुतान्।  
 बभार चैतान्सञ्जातान्स्ववृत्त्या स्नेहविप्लवा॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तेन त्यक्तान् इत्यत्र असन्त्याज्यान् त्यागानर्हान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -497,6 +588,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some time after, the Rishi, in wandering over that forest in the company of Lapita, saw Agni coming towards Khandava to burn it down. Then the Brahmana Mandapala, knowing the intention of Agni and remembering also that his children were all young moved by fear, gratified the god, of the burning element, that regent of the universe, endued with great energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +632,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 तं सङ्कल्पं विदित्वाग्नेर्ज्ञात्वा पुत्रांश्च बालकान्।  
 सोऽभितुष्टाव विप्रर्षिब्रार्ह्मणो जातवेदसम्॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विदित्वाऽस्य इत्यत्र अस्य अग्नेः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -549,6 +650,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he did this, desiring to put in a word for his unfledged offspring.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +702,11 @@ _मन्दपालने कहा—_ अग्निदेव! आप स�
 
 गूढ इति ब्रह्मरूपेणागोचरत्वम् । त्रिविधं दिव्यं भौममादर्यं च ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वामेकमाहुः इत्यत्र त्रिविधं त्रेताग्निरूपतया त्रिविधम् । अष्टधा अणिमाद्यष्टैश्वर्यवत्तया ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -605,6 +716,11 @@ _मन्दपालने कहा—_ अग्निदेव! आप स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Addressing Agni, the Rishi said, 'Thou art, O Agni, the mouth of all the worlds!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +747,11 @@ _मन्दपालने कहा—_ अग्निदेव! आप स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art the carrier of the sacrificial butter! O purifier (of all sins), thou movest invisible with the frame of every creature! The learned have spoken of thee as an One, and again as possessed of triple nature. The wise perform their sacrifices before thee, taking thee as consisting of eight (mouths). The great Rishis declare that this universe hath been created by thee. O thou that feedest on sacrificial butter, without thee this whole universe would be destroyed in a single day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -663,6 +784,11 @@ _मन्दपालने कहा—_ अग्निदेव! आप स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bowing to thee, the Brahmanas, accompanied by their wives and children, go to eternal regions won by them by help of their own deeds. O Agni, the learned represent thee as the clouds in the heavens charged with lightning. O Agni, the flames put forth by thee consume every creature. O thou of great splendour, this universe hath been created by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वामग्ने जलदानाहुः खे विषक्तान् सविद्युतः ॥ २७ ॥
@@ -693,6 +819,11 @@ _मन्दपालने कहा—_ अग्निदेव! आप स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Vedas are thy word.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दहन्ति सर्वभूतानि त्वत्तो निष्क्रम्य हेतयः।  
@@ -708,6 +839,11 @@ _मन्दपालने कहा—_ अग्निदेव! आप स�
 
 हेतयः ज्वालाः । जगत्सृष्टिस्त्वत्त एवेत्याह जातवेद इति ॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वत्तो निष्क्रम्य हायना इत्यत्र हायनाः ‘हय गतौ’ इति धातोः दिशि दिशि सञ्चरन्त इति जलदानां विशेषणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -717,6 +853,11 @@ _मन्दपालने कहा—_ अग्निदेव! आप स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All creatures, mobile and immobile, depend upon thee. Water primarily dependeth on thee, so also the whole of this universe. All offerings of clarified butter and oblations of food to the pitris have been established in thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +884,11 @@ _मन्दपालने कहा—_ अग्निदेव! आप स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O god, thou art the consumer, and thou art the creator and thou art Vrihaspati himself (in intelligence). Thou art the twin Aswins; thou art Surya; thou art Soma; thou art Vayu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -802,6 +948,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 तुतोष तस्य नृपते मुनेरमिततेजसः।  
 उवाच चैनं प्रीतात्मा किमिष्टं करवाणि ते॥३२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हव्यवाहस्तु इत्यत्र तस्य अमिततेजसः मुनेः मन्दपालस्य हव्यं वहतीति हव्यवाहः इति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -811,6 +962,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'O monarch, thus praised by Mandapala, Agni was gratified with that Rishi of immeasurable energy; and the god, well-pleased, replied, 'What good can I do to thee?' Then Mandapala with joined palms said unto the carrier of clarified butter, 'While thou burnest the forest of Khandava, spare my children.' The illustrious bearer of clarified butter replied, 'So be it.' It was, therefore, O monarch, that he blazed not forth, while consuming the forest of Khandava, for the destruction of Mandapala's children.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

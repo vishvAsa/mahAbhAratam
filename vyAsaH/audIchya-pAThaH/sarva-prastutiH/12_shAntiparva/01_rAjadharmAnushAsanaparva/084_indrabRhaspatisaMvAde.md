@@ -29,6 +29,15 @@ title_full = "084 इन्द्र और बृहस्पतिके स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Bhishma said, 'In this connection, O Yudhishthira, the old account of a conversation between Vrihaspati and Sakra is cited.'
+
+"Sakra said, 'What is that one act, O regenerate one, by accomplishing which with care, a person may become the object of regard with all creatures and acquire great celebrity?'
+
+"Vrihaspati said, 'Agreeableness of speech, O Sakra, is the one thing by practising which a person may become an object of regard with all creatures and acquire great celebrity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -89,6 +98,11 @@ _इन्द्रने पूछा—_ ब्रह्मन्! वह क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is the one thing, O Sakra, which gives happiness to all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सान्त्वमेकपदं शक्र पुरुषः सम्यगाचरन्।  
@@ -134,6 +148,11 @@ _बृहस्पतिजीने कहा—_ इन्द्र! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By practising it, one may always obtain the love of all creatures. The person who does not speak a word and whose face is always furrowed with frowns, becomes an object of hatred with all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि नाभाषते किंचित् सर्वदा भ्रुकुटीमुखः।  
@@ -158,6 +177,11 @@ _बृहस्पतिजीने कहा—_ इन्द्र! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Abstention from agreeable speeches makes him so. That person who, upon beholding others, addresses them first and does so with smiles succeeds in making everyone gratified with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +208,11 @@ _बृहस्पतिजीने कहा—_ इन्द्र! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even gifts, if not made with agreeable speeches, do not delight the recipients, like rice without curry.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानमेव हि सर्वत्र सान्त्वेनानभिजल्पितम्।  
@@ -208,6 +237,11 @@ _बृहस्पतिजीने कहा—_ इन्द्र! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If even the possessions of men, O Sakra, be taken away with sweet speeches, such sweetness of behaviour succeeds in reconciling the robbed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +268,11 @@ _बृहस्पतिजीने कहा—_ इन्द्र! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A king, therefore, that is desirous of even inflicting chastisement should utter sweet words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सान्त्वं प्रयोक्तव्यं दण्डमाधित्सतोऽपि हि।  
@@ -253,6 +292,11 @@ _बृहस्पतिजीने कहा—_ इन्द्र! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sweetness of speech never fails of its purpose, while, at the same time it never pains any heart. A person of good acts and good, agreeable, and sweet speeches, has no equal.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +322,11 @@ _बृहस्पतिजीने कहा—_ इन्द्र! जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Thus addressed by his priest, Sakra began to act according to those instructions. Do thou also, O son of Kunti, practise this virtue."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

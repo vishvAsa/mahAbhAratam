@@ -43,6 +43,11 @@ title_full = "004 धौम्यका पाण्डवोंको राज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said, "Ye have already said what offices ye will respectively perform. I also, according to the measure of my sense, have said what office I will perform.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्माण्युक्तानि युष्माभिर्यानि यानि करिष्यथ।  
@@ -69,6 +74,11 @@ _युधिष्ठिर बोले—_ विराटके यहाँ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let our priest, accompanied by charioteers and cooks, repair to the abode of Drupada, and there maintain our Agnihotra fires. And let Indrasena and the others, taking with then the empty cars, speedily proceeded to Dwaravati. Even this is my wish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +107,11 @@ _युधिष्ठिर बोले—_ विराटके यहाँ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And let all these maid-servants of Draupadi go to the Panchalas, with our charioteers and cooks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमाश्च नार्यो द्रौपद्याः सर्वाश्च परिचारिकाः।  
@@ -122,6 +137,11 @@ _युधिष्ठिर बोले—_ विराटके यहाँ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And let all of them say,--We do not know where the Pandavas have gone leaving us at the lake of Dwaitavana."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +173,11 @@ _युधिष्ठिर बोले—_ विराटके यहाँ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Having thus taken counsel of one another and told one another the offices they would discharge, the Pandavas sought Dhaumya's advice. And Dhaumya also gave them advice in the following words, saying, Ye sons of Pandu, the arrangements ye have made regarding the Brahmanas, yours friends, cars, weapons, and the (sacred) fires, are excellent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तेऽन्योन्यमामन्त्र्य कर्माण्युक्त्वा पृथक् पृथक्।  
@@ -179,6 +204,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But it behoveth thee, O Yudhishthira, and Arjuna specially, to make provision for the protection of Draupadi. Ye king, ye are well-acquainted with the characters of men. Yet whatever may be your knowledge, friends may from affection be permitted to repeat what is already known.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +285,13 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 दुर्वसं दुःखेन वस्तुं शक्यम् ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हन्तेमां राजवसतिम् इत्यत्र राजवसतिं राज्ञो निकटे निवसनप्रकारम् । राजकुलं राज्ञां निकटम् ।
+
+दुर्वसन्नेव कौरव्याजानता राजवेश्मनि इत्यत्र राजवेश्मनि तेन राज्ञा अजानता सता दुर्वसन् दुःखेन वासं कुर्वन्नेव भवेत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -264,6 +301,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this is subservient to the eternal interests of virtue, pleasure, and profit. I shall, therefore speak to you something. Mark ye. To dwell with a king is, alas, difficult. I shall tell you, ye princes, how ye may reside in the royal household, avoiding every fault. Ye Kauravas, honourably or otherwise, ye will have to pass this year in the king's palace, undiscovered by those that know you.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +348,19 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 दृष्टद्वारः प्रतीहारद्वारा निवेद्यैव राजानं द्रष्टुमिच्छेन्न त्वननुज्ञात इत्यर्थः । दिष्टेत्यपि पाठः । पाठान्तरे रहस्येषु मन्त्रकार्येषु न विश्वसेत् सम्मतोऽस्मीति बुद्ध्या तत्र न गच्छेत् । पुत्रादिष्वप्यविश्वस्ता राजानो मन्त्रविप्लवभयात् सद्यो मारयेयुरिति भावः । तदवेति । परेण सह वैरं मा भूदिति परासनं नान्विच्छेत् ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दृष्टद्वारो लभेत् इत्यत्र दृष्टद्वारः द्वारे दृष्टः सन् द्रष्टुं राजानं द्रष्टुं लभेत् गच्छेत् ।
+
+न चानुशिष्येत् इत्यत्र अनुशिष्येत् ऽएवं कुरुऽ इति अनुशिक्षणं कुर्यात् ।  
+लुब्धान् ब्रुवाणा इत्यत्र लुब्धान् मृगयून् ब्रुवाणाः स्वान् ब्रुवाणाः ।  
+शार्दूलः पृषतीमिव इत्यत्र ‘गोकर्णपृषतैणर्श्यरोहिताश्चमरो मृगाः’१ इत्यमरः । पृषती मृगी ।
+
+यत्र नाभिषजेत्परं इत्यत्र यत्र परः नाभिषजेत् अभिषङ्गं सम्बन्धं न प्राप्नुयात्, ममेदमासनमिति कलहं न कुर्यादिति भावः ।
+
+शङ्केरन् दृष्टचारिण इत्यत्र दृष्टचारिणः दृष्टे एतद्दर्शनविषये अन्तःपुरे चारिणः दासीदारादिजनाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -315,6 +370,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then in the fourteenth year, ye will live happy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +391,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 यानं परकीयमिति शेषः ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यो नयानयपर्यङ्कम् इत्यत्र इतस्ततः नीयते, आनीयत इति नयानयः स चासौ पर्यङ्कश्च तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -340,6 +405,13 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Pandu, in this world, that cherisher and protector of all beings, the king, who is a deity in an embodied form, is as a great fire sanctified with all the mantras. One should present himself before the king, after having obtained his permission at the gate. No one should keep contact with royal secrets. Nor should one desire a seat which another may covet.
+
+He who doth not, regarding himself to be a favourite, occupy (the king's) car, or coach, or seat, or vehicle, or elephant, is alone worthy of dwelling in a royal household. He that sits not upon a seat the occupation of which is calculated raise alarm in the minds of malicious people, is alone worthy of dwelling in a royal household. No one should, unasked offer counsel (to a king). Paying homage in season unto the king, one should silently and respectfully sit beside the king, for kings take umbrage at babblers, and disgrace laying counsellors. A wise person should not contact friendship with the king's wife, nor with the inmates of the inner apartments, nor with those that are objects of royal displeasure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +463,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One about the king should do even the most unimportant acts and with the king's knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असूयन्ति हि राजानो जनाननृतवादिनः।  
@@ -431,6 +508,15 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 येऽन्तःपुराचरा यांश्च राजा द्वेष्टि ये च राज्ञोऽहिता द्वेष्टारस्तैः सर्वैः सह मैत्रीं न कुर्यात् ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्वेष्टि यानहिताश्च त इत्यत्र यान् अन्तःपुरचरेषु दासीजनेषु दारेषु च मैत्रीं कुर्वतः ।  
+यस्य भर्ताऽनुयुञ्जीत इत्यत्र भर्ता राजा यस्य पुरुषस्य ।  
+समर्थनासु सर्वासु इत्यत्र समर्थनासु यत्किञ्चित् कार्यसमर्थनसमयेषु ।
+
+नातिगाढं प्रहृष्येत इत्यत्र प्रहृष्येत प्रहर्षेण अट्टहासं कुर्वीत । संविन्दति हि राजानम् इत्यत्र राजानं राजानमेव विन्दति सेवते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -440,6 +526,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behaving thus with a sovereign, one doth not come by harm.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +582,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even if an individual attain the highest office, he should, as long as he is not asked or commanded, consider himself as born-blind, having regard to the king's dignity, for O repressers of foes, the rulers of men do not forgive even their sons and grandsons and brothers when they happen to tamper with their dignity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि पुत्रं न नप्तारं न भ्रातरमरिंदमाः।  
@@ -516,6 +612,13 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kings should be served with regardful care, even as Agni and other god; and he that is disloyal to his sovereign, is certainly destroyed by him. Renouncing anger, and pride, and negligence, it behoveth a man to follow the course directed by the monarch.
+
+After carefully deliberating on all things, a person should set forth before the king those topics that are both profitable and pleasant; but should a subject be profitable without being pleasant, he should still communicate it, despite its disagreeableness. It behoveth a man to be well-disposed towards the king in all his interests, and not to indulge in speech that is alike unpleasant and profitless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्नाच्चोपचरेदेनमग्निवद् देववत् त्विह ।  
@@ -540,6 +643,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Always thinking--I am not liked by the king--one should banish negligence, and be intent on bringing about what is agreeable and advantageous to him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +724,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that swerveth not from his place, he that is not friendly to those that are hostile to the king, he that striveth not to do wrong to the king, is alone worthy to dwell in a royal household.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहमस्य प्रियोऽस्मीति मत्वा सेवेत पण्डितः।  
@@ -666,6 +779,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A learned man should sit either on the king's right or the left; he should not sit behind him for that is the place appointed for armed guards, and to sit before him is always interdicted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षिणं वाथ वामं वा पार्श्वमासीत पण्डितः।  
@@ -712,6 +830,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 शूरेण पण्डितेन वा पुरस्तात् आसनमुपवेशनं न कर्तव्यमित्यर्थः । राज्ञां सन्दर्शने समक्षं प्रवृत्तमपि भक्तवेतनादिदानमहम्पूर्विकयानाकारितः सन् न सञ्जयेत् स्वीकुर्यात् ॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न च सन्दर्शने किञ्चित्प्रवृद्धम् इत्यत्र किञ्चित्प्रवृद्धम् अल्पबहुकालम् । अपि ह्येतद्दरिद्राणाम् इत्यत्र एतत् दर्शनानन्तरमपि आभिमुख्येन बहुकालावस्थानं दरिद्राणामपि व्यलीकस्थानं ऽव्यलीकं त्वप्रियेऽनृतम्ऽ इत्यभिधानात् अप्रियस्थानम् किमु राज्ञामिति भावः । ॥ इति चतुर्थोऽध्यायः ॥ ॥ अथ पञ्चमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -721,6 +844,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let none, when the king is engaged in doing anything (in respect of his servants) come forward pressing himself zealously before others, for even if the aggrieved be very poor, such conduct would still be inexcusable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +874,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth no man to reveal to others any lie the king may have told inasmuch as the king bears ill will to those that report his falsehoods. Kings also always disregard persons that regard themselves as learned.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -797,6 +930,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No man should be proud thinking--I am brave, or, I am intelligent, but a person obtains the good graces of a king and enjoys the good things of life, by behaving agreeably to the wishes of the king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐश्वर्यं प्राप्य दुष्प्रापं प्रियं प्राप्य च राजतः।  
@@ -816,6 +954,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, obtaining things agreeable, and wealth also which is so hard to acquire, a person should always do what is profitable as well as pleasant to the king. What man that is respected by the wise can even think of doing mischief to one whose ire is great impediment and whose favour is productive of mighty fruits?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -863,6 +1006,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No one should move his lips, arms and thighs, before the king. A person should speak and spit before the king only mildly. In the presence of even laughable objects, a man should not break out into loud laughter, like a maniac; nor should one show (unreasonable) gravity by containing himself, to the utmost. One should smile modestly, to show his interest (in what is before him). He that is ever mindful of the king's welfare, and is neither exhilarated by reward nor depressed by disgrace, is alone worthy of dwelling in a royal household. That learned courtier who always pleaseth the king and his son with agreeable speeches, succeedeth in dwelling in a royal household as a favourite.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -962,6 +1110,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The favourite courtier who, having lost the royal favour for just reason, does not speak evil of the king, regains prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमात्यो हि बलाद् भोक्तुं राजानं प्रार्थयेत यः।  
@@ -1043,6 +1196,13 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man who serveth the king or liveth in his domains, if sagacious, should speak in praise of the king, both in his presence and absence.
+
+The courtier who attempts to obtain his end by employing force on the king, cannot keep his place long and incurs also the risk of death. None should, for the purpose of self-interest, open communications with the king's enemies. Nor should one distinguish himself above the king in matters requiring ability and talents. He that is always cheerful and strong, brave and truthful, and mild, and of subdued senses, and who followeth his master like his shadow, is alone worthy to dwell in a royal household. He that on being entrusted with a work, cometh forward, saying,--I will do this--is alone worthy of living in a royal household. He that on being entrusted with a task, either within the king's dominion or out of it, never feareth to undertake it, is alone fit to reside in a royal household. He that living away from his home, doth no remember his dear ones, and who undergoeth (present) misery in expectation of (future) happiness, is alone worthy of dwelling in a royal household. One should not dress like the king, nor should one indulge, in laughter in the king's presence nor should one disclose royal secrets.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यस्मिन् प्रेष्यमाणे तु पुरस्ताद् यः समुत्पतेत्।  
@@ -1093,6 +1253,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By acting thus one may win royal favour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो वै गृहेभ्यः प्रवसन् प्रियाणां नानुसंस्मरेत्।  
@@ -1142,6 +1307,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Commissioned to a task, one should not touch bribes for by such appropriation one becometh liable to fetters or death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1194,6 +1364,15 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The robes, ornaments, cars, and other things which the king may be pleased to bestow should always be used, for by this, one winneth the royal favour.
+
+Ye children, controlling your minds, do ye spend this year, ye sons of Pandu, behaving in this way. Regaining your own kingdom, ye may live as ye please."
+
+Yudhishthira said, "We have been well taught by thee. Blessed be thou.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संयम्य चित्तानि यत्नतः पाण्डुनन्दनाः।  
@@ -1225,6 +1404,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is none that could say so to us, save our mother Kunti and Vidura of great wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुशिष्टाः स्म भद्रं ते नैतद् वक्तास्ति कश्चन।  
@@ -1244,6 +1428,11 @@ _युधिष्ठिर बोले—_ ब्रह्मन्! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee to do all that is necessary now for our departure, and for enabling us to come safely through this woe, as well as for our victory over the foe."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1295,6 +1484,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Thus addressed by Yudhishthira, Dhaumya, that best of Brahmanas, performed according to the ordinance the rites ordained in respect of departure. And lighting up their fires, he offered, with mantras, oblations on them for the prosperity and success of the Pandavas, as for their reconquest of the whole world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां समिध्य तानग्नीन् मन्त्रवच्च जुहाव सः।  
@@ -1319,6 +1513,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And walking round those fires and round the Brahmanas of ascetic wealth, the six set out, placing Yajnaseni in their front.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1345,6 +1544,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when those heroes had departed, Dhaumya, that best of ascetics, taking their sacred fires, set out for the Panchalas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतेषु तेषु वीरेषु धौम्योऽथ जपतां वरः।  
@@ -1364,6 +1568,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Indrasena, and others already mentioned, went to the Yadavas, and looking after the horses and the cars of the Pandavas passed their time happily and in privacy."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

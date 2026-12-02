@@ -37,6 +37,13 @@ title_full = "184 पाण्डवोंका द्रुपदकी रा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Swayamvara Parva continued)
+
+"Vaisampayana said, 'Thus addressed by the Brahmanas, the Pandavas, O Janamejaya, proceeded towards the country of the southern Panchalas ruled over by the king Drupada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ताः प्रयातास्ते पाण्डवा जनमेजय।  
@@ -69,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on their way those heroes beheld the illustrious Dwaipayana--that Muni of pure soul, and perfectly sinless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते सुमहात्मानं शुद्धात्मानमकल्मषम् ।  
@@ -95,6 +107,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And duly saluting the Rishi and saluted by him, after their conversation was over, commanded by him they proceeded to Drupada's abode. And those mighty chariot-fighters proceeded by slow stages staying for some time within those beautiful woods and by fine lakes that they beheld along their way. Devoted to study, pure in their practices, amiable, and sweet-speeched, the Pandavas at last entered the country of the Panchalas. And beholding the capital, as also the fort, they took up their quarters in the house of a potter, Adopting the Brahmanical profession, they began to lead an eleemosynary life. And no men recognised those heroes during their stay in Drupada's capital.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै यथावत् सत्कारं कृत्वा तेन च सत्कृताः।  
@@ -104,6 +121,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवोंने उनका यथावत् सत्कार किया और उन्होंने पाण्डवोंका। फिर उनमें आवश्यक बातचीत हुई। वार्तालाप समाप्त होनेपर व्यासजीकी आज्ञा ले पाण्डव पुनः द्रुपदकी राजधानीकी ओर चल दिये॥३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्रुपदक्षयं ‘निवेशः शरणं क्षय’ इत्यभिधानात् क्षयं गृहम् ।
 </details>
 </details>
 
@@ -182,6 +204,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 स्कन्धावारं राजगृहप्राकारं लोकसमूहस्थानं वा । ‘स्कन्धः स्यान्नृपतावंसे साम्परायसमूहयो:' इति मेदिनी ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्कन्धावारं च पाण्डवा इत्यत्र स्कन्धावारं चित्रकम्बलपटकुड्यादिभिर्विरचितं राज्ञां सेनासन्नाहम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -217,6 +244,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yajnasena always cherished the desire of bestowing his daughter on Kiriti (Arjuna), the son of Pandu. But he never spoke of it to anybody.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञसेनस्य कामस्तु पाण्डवाय किरीटिने।  
@@ -242,6 +274,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Janamejaya, the king of Panchala thinking of Arjuna caused a very stiff bow to be made that was incapable of being bent by any except Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +332,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 वैहायसम् अन्तरिक्षगतम् । यन्त्रं तीव्रवेगवत्तया भ्रमणेन लक्ष्यमार्गसङ्कोचकमन्तराबद्धं समितं यन्त्रच्छिद्रद्वारा उपलक्षितम् । लक्ष्यमपि वैहायसमित्यर्थः । अस्त्रशिक्षायाम् एकेनार्जुनेनैव चललक्ष्यपातनं कृतमतः स एव चलयन्त्रद्वारा लक्ष्यं भेत्स्येति नान्य इति । तदन्वेषणायायं यत्नो द्रुपदेन कृतः । यद्यपि कर्णस्याप्येतत्सुकरं तथापि हीनकुलत्वात्स सुपरिहर इति भावः ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनायम्यम् आ सम्यक् ईषदपि वा यमयितुं नम्रीकर्तुमशक्यं अनायम्यम् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -347,6 +389,13 @@ _द्रुपदने घोषणा की—_ जो वीर इस ध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Causing some machinery to be erected in the sky, the king set up a mark attached to that machinery. And Drupada said, 'He that will string this bow and with these well-adorned arrows shoot the mark above the machine shall obtain my daughter.'
+
+"Vaisampayana continued, 'With these words king Drupada proclaimed the Swayamvara. On hearing of them, O Bharata, the kings of other lands came to his capital. And there came also many illustrious Rishis desirous of beholding the Swayamvara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति स द्रुपदो राजा स्वयंवरमघोषयत्।  
@@ -366,6 +415,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there came also, O king, Duryodhana and the Kurus accompanied by Kama. There also came many superior Brahmanas from every country.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +442,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the monarchs who came there were all received with reverence by the illustrious Drupada. Desirous of beholding the Swayamvara, the citizens, roaring like the sea, all took their seats on the platforms that were erected around the amphitheatre. The monarch entered the grand amphitheatre by the north-eastern gate. And the amphitheatre which itself had been erected on an auspicious and level plain to the north-east of Drupada's capital, was surrounded by beautiful mansions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +471,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 उपोपविष्टाः पादपूरणार्था उपेत्यस्यावृत्तिः ‘प्रसमुपोदःपादपूरणे’ इति ॥१५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वैहायसं आकाशे रचितं काञ्चनं ऽअश्नु गतिपूजनयोःऽ इति धातोः के जले अश्नुति गच्छतीति काञ्चनं मत्स्यम् । गत्यर्थानां च ज्ञानार्थत्वात् के उदके अञ्चनम् अवगतिर्यस्येति काञ्चनमित्यर्थः ।
 </details>
 </details>
 
@@ -440,6 +504,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 शिशुमारो जलजन्तुः तदाकारस्तारासमूहात्मको विष्णुः तस्य शिरः प्रदेशे ऐशान्यां दिशि । अत एव सा अपराजिता दिकू । तां दिशं प्राप्य न्यविशन् । तामेव दिशमाह प्रागिति । प्रागुत्तरेण प्रागुदीच्योरन्तराले नगरात्समीपे ।'एनबन्यतरस्यामदूरे पञ्चम्या' इत्येनबन्तमिदम् ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समाजवाटः शुशुभे इत्यत्र समाजस्य स्वयंवरद्रष्टृराजसमुदायस्य वाटः स्थानम् । ऽअस्त्री वितानमुल्लोचःऽ इत्यभिधानात् वितानेन उल्लोचेन उपरिकृतपटालङ्कारेणेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -449,6 +518,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was enclosed on all sides with high walls and a moat with arched doorways here and there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +570,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The vast amphitheatre was also shaded by a canopy of various colours. And resounding with the notes of thousands of trumpets, it was scented with black aloes and sprinkled all over with water mixed with sandal-paste and decorated with garlands of flowers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैलासशिखरप्रख्यैर्नभस्तलविलेखिभिः ।  
@@ -521,6 +600,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was surrounded with high mansions perfectly white and resembling the cloud-kissing peaks of Kailasa. The windows of those mansions were covered with net works of gold; the walls were set with diamonds and precious costly carpets and cloths. All those mansions adorned with wreaths and garlands of flowers and rendered fragrant with excellent aloes, were all white and spotless, like unto the necks of swans.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -548,6 +632,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the fragrance therefrom could be perceived from the distance of a Yojana (eight miles).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्रग्दामसमवच्छन्नैरगुरूत्तमवासितैः ।  
@@ -557,6 +646,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अनेक प्रकारकी मालाएँ और हार उन भवनोंकी शोभा बढ़ा रहे थे। अगुरुकी सुगन्ध छा रही थी। वे हंस और चन्द्रमाकी किरणोंके समान श्वेत दिखायी देते थे। उनके भीतरसे निकली हुई धूपकी सुगन्ध चारों ओर एक योजनतक फैल रही थी॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अग्राम्यसमवच्छन्नैः इत्यत्र ग्राम्याः स्त्रीलम्पटाः ते न भवन्ति इति अग्राम्याः तैः सम्यगवच्छन्नैः आच्छादितैः पूर्णैरित्यर्थः ।
 </details>
 </details>
 
@@ -578,6 +672,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 उन महलोंमें सैकड़ों दरवाजे थे। उनके भीतर आने-जानेके लिये बिलकुल रोक-टोक नहीं थी और वे भाँति-भाँतिकी शय्याओं तथा आसनोंसे सुशोभित थे। उनकी दीवारोंको अनेक प्रकारकी धातुओंके रंगोंसे रँगा गया था। अतः वे राजमहल हिमालयके बहुरंगे शिखरोंके समान सुशोभित हो रहे थे॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ससम्बाधपथद्वारैः इत्यत्र गन्त्रागन्तृगजतुरगादिभिः सम्बाधसहिता मार्गा द्वाराणि च येषां ते तथोक्ताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -587,6 +686,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they were each furnished with a hundred doors wide enough to admit a crowd of persons; they were adorned with costly beds and carpets, and beautified with various metals; they resembled the peaks of the Himavat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +720,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in those seven-storied houses of various sizes dwelt the monarchs invited by Drupada whose persons were adorned with every ornament and who were possessed with the desire of excelling one another. And the inhabitants of the city and the country who had come to behold Krishna and taken their seats on the excellent platforms erected around, beheld seated within those mansions those lions among kings who were all endued with the energy of great souls. And those exalted sovereigns were all adorned with the fragrant paste of the black aloe. Of great liberality, they were all devoted to Brahma and they protected their kingdoms against all foes. And for their own good deeds they were loved by the whole world.
+
+"The Pandavas, too, entering that amphitheatre, sat with the Brahmanas and beheld the unequalled affluence of the king of the Panchalas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +761,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that concourse of princes, Brahmanas, and others, looking gay at the performances of actors and dancers (large presents of every kind of wealth being constantly made), began to swell day by day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +815,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it lasted, O king, several days, till on the sixteenth day when it was at its full, the daughter of Drupada, O thou bull of the Bharata race, having washed herself clean entered the amphitheatre, richly attired and adorned with every ornament and bearing in her hand a dish of gold (whereon were the usual offerings of Arghya) and a garland of flowers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्तमाने समाजे तु रमणीयेऽह्नि षोडशे।  
@@ -711,6 +832,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 सोलहवें दिन अत्यन्त मनोहर समाज जुटा। भरतश्रेष्ठ! उसी दिन स्नान करके सुन्दर वस्त्र और सब प्रकारके आभूषणोंसे विभूषित हो हाथोंमें सोनेकी बनी हुई कामदार जयमाला लिये द्रुपदराजकुमारी उस रंग-भूमिमें उतरी॥२९-३०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वीरकांस्यमुपादाय इत्यत्र काञ्चनं सुवर्णमयं वीरकांस्यं, वीरा एव वीरकाः अध्यवसितान्तगामिनः, स्वयंवरकृतलक्षवेधिन इति यावत् । तेषामंसस्य योग्यं माल्यं वीरकांस्यं उपादाय कराभ्यां गृहीत्वा ।
+
+खगमैः इत्यत्र खं आकाशं गच्छन्तीति खगमाः शराः तैः दशार्धैः पञ्चभिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -720,6 +848,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the priest of the lunar race--a holy Brahmana conversant with all mantras--ignited the sacrificial fire and poured on it with due rites libations of clarified butter. And gratifying Agni by these libations and making the Brahmanas utter the auspicious formula of benediction, stopped the musical instruments that were playing all around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -745,6 +878,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when that vast amphitheatre, O monarch, became perfectly still, Dhrishtadyumna possessed of a voice deep as the sound of the kettledrum or the clouds, taking hold of his sister's arm, stood in the midst of that concourse, and said, with a voice loud and deep as the roar of the clouds, these charming words of excellent import, 'Hear ye assembled kings, this is the bow, that is the mark, and these are the arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -788,6 +926,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 रङ्गमध्यं गतस्तत्र मेघगम्भीरया गिरा।  
 वाक्यमुच्चैर्जगादेदं श्लक्ष्णमर्थवदुत्तमम्॥३४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कर्म सुदुष्करं य इत्यत्र सुखेन कर्तुमशक्यं सुदुष्कृत् कर्म अत्र राज्ञां मध्ये यः कर्तेति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -799,6 +942,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Shoot the mark through the orifice of the machine with these five sharpened arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -829,6 +977,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Truly do I say that, possessed of lineage, beauty of persons, and strength whoever achieveth this great feat shall obtain today this my sister, Krishna for his wife.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतन्महत् कर्म करोति यो वै  
@@ -852,6 +1005,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having thus spoken unto the assembled monarchs Drupada's son then addressed his sister, reciting unto her the names and lineages and achievements of those assembled lords of the earth.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

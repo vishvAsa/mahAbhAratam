@@ -29,6 +29,11 @@ title_full = "080 अर्जुनका स्वप्नमें भगव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Kunti's son, Dhananjaya, of inconceivable prowess thinking of how to accomplish his vow, recollected the mantras (given to him by Vyasa). And soon he was lulled in the arms of sleep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीपुत्रस्तु तं मन्त्रं स्मरन्नेव धनंजयः।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto that ape-bannered hero, burning with grief and immersed in thought Kesava, having Garuda on his banner, appeared in a dream.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु शोकेन संतप्तं स्वप्ने कपिवरध्वजम्।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhananjaya of righteous soul, inconsequence of his love and veneration for Kesava, never omitted under any circumstances to stand up and advance a few steps for receiving Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rising up, therefore, now (in his dream), he gave unto Govinda a seat. He himself, however, at that time, did not set his heart upon taking his seat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्युत्थाय च गोविन्दं स तस्मा आसनं ददौ।  
@@ -113,6 +133,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Krishna, of mighty energy, knowing the resolution of Partha, said, while seated, unto the son of Kunti, these words while the latter was standing: 'Do not set thy heart, O Partha, on grief. Time is unconquerable. Time forceth all creatures into the inevitable course. O foremost of men what for is this grief of thine? Grief should not be indulged in, O foremost of learned persons! Grief is an impediment to action.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +184,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Accomplish that act which should be accomplished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं च विषादस्ते तद् ब्रूहि द्विपदां वर।  
@@ -183,6 +213,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The grief that maketh a person forgo all efforts is, indeed, O Dhananjaya, an enemy of that person. A person, by indulging in grief, gladdens his foes and saddens his friends, while the person is himself weakened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +264,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, it behoveth thee not to grieve.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो वासुदेवेन बीभत्सुरपराजितः ।  
@@ -248,6 +288,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Vasudeva, the unvanquished Vibhatsu of great learning then said these words of grave import: 'Grave is the vow that I have made about the slaughter of Jayadratha. Even tomorrow I shall slay that wicked wretch, that slayer of my son. Even this hath been my vow, O Kesava! For frustrating my vow, Jayadratha, protected by all the mighty car-warriors, will be kept in their rear by the Dhartarashtras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +336,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their force, number, consists, O Madhava, of remnant, after slaughter, of eleven Akshauhinis of troops, difficult of being vanquished. Surrounded in battle as he will be by all of them and by all the great car-warriors, how shall he obtain a sight, O Krishna, of the wicked rule of the Sindhus?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दश चैका च ताः कृष्ण अक्षौहिण्यः सुदुर्जयाः।  
@@ -312,6 +362,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My vow will not be accomplished, O Kesava! How can a person like me live, having failed to accomplish his vow? O hero, the non-accomplishment is evident of this (my vow which to me is a) source of great grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +393,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(At this season of the year), I tell thee that the sun setteth quickly.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +426,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The bird-bannered Krishna hearing this cause of Partha's grief, touched water and sat with face turned to the east.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोकस्थानं तु तच्छ्रुत्वा पार्थस्य द्विजकेतनः।  
@@ -388,6 +453,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then that hero, of eyes like lotus leaves, and possessed of great energy, said these words for the benefit of Pandu's son who had resolved upon the slaughter of the ruler of the Sindhus, 'O Partha, there is an indestructible, supreme weapon of the name of Pasupata. With it the god Maheswara slew in battle all the Daityas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थ पाशुपतं नाम परमास्त्रं सनातनम्।  
@@ -409,6 +479,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou rememberest it now, thou shalt then be able to slay Jayadratha tomorrow. If it is unknown to thee (now), adore within thy heart the god having the bull for his mark. Thinking of that god in thy mind, remember him, O Dhananjaya! Thou art his devotee. Through his grace thou shalt obtain that rich possession.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +515,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of Krishna, Dhananjaya, having touched water, sat on the earth with concentrated mind and thought of the god Bhava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णवचः श्रुत्वा संस्पृश्याम्भो धनंजयः।  
@@ -459,6 +539,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After he had thus sat with rapt mind at that hour called Brahma of auspicious indications, Arjuna saw himself journeying through the sky with Kesava. And Partha, possessed of the speed of the mind, seemed to reach, with Kesava, the sacred foot of Himavat and the Manimat mountain abounding in many brilliant gems and frequented by Siddhas and Charanas. And the lord Kesava seemed to have caught hold of his left arm. And he seemed to see many wonderful sights as he reached (those place). And Arjuna of righteous soul then seemed to arrive at the White mountain on the north.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +636,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then he beheld, in the pleasure-gardens of Kuvera the beautiful lake decked with lotuses. And he also saw that foremost of rivers, viz., the Ganga full of water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुबेरस्य विहारे च नलिनीं पद्मभूषिताम्।  
@@ -591,6 +681,13 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then he arrived at the regions about the Mandara mountains. Those regions were covered with trees that always bore blossoms and fruits. And they abounded with stones lying scattered about, that were all transparent crystal.
+
+And they were inhabited by lions and tigers and abounded with animals of diverse kinds. And they were adorned with many beautiful retreats of ascetics, echoing with the sweet notes of delightful warblers. And they resounded also with the songs of Kinnaras. Graced with many golden and silver peaks, they were illumined with diverse herbs and plants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्याश्रमवतीं रम्यां मनोज्ञाण्डजसेविताम् ।  
@@ -610,6 +707,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many Mandara trees with their pretty loads of flowers, adorned them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -636,6 +738,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then Arjuna reached the mountains called Kala that looked like a mound of antimony.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +772,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then he reached the summit called Brahmatunga, and then many rivers, and then many inhabited provinces. And he arrived at Satasinga, and the woods known by the name of Sharyati. And then he beheld the sacred spot known as the Horse-head, and then the region of Atharvana. And then he beheld that prince of mountains called Vrishadansa, and the great Mandara, abounding in Apsaras, and graced with the presence of the Kinnaras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तुङ्गं शतशृङ्गं च शर्यातिवनमेव च।  
@@ -693,6 +805,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And roaming on that mountain, Partha, with Krishna, beheld a spot of earth adorned with excellent fountains, decked with golden mineral, and possessed of the splendour of the lunar rays, and having many cities and towns. And he also beheld many seas of wonderful forms and diverse mines of wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् शैले व्रजन् पार्थः सकृष्णः समवैक्षत।  
@@ -720,6 +837,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus going through the sky and firmament and the earth, he reached the spot called Vishnupada. And wandering, with Krishna in his company, he came down with great velocity, like a shaft shot (from a bow).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +876,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And soon Partha beheld a blazing mountain whose splendour equalled that of the planets, the constellations, or fire. And arrived at that mountain, he beheld on its top, the high-souled god having the bull for his mark, and ever engaged in ascetic penances, like a thousand suns collected together, and blazing with his own effulgence. Trident in hand, matted locks on the head, of snow-white colour, he was robed in bark and skin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -795,6 +922,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great energy, his body seemed to be flaming with a thousand eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रमिव सूर्याणां दीप्यमानं स्वतेजसा।  
@@ -814,6 +946,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he was seated with Parvati and many creatures of brilliant forms (around him). And his attendants were engaged in singing and playing upon musical instruments, in laughing and dancing, in moving and stretching their hands, and In uttering loud shouts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,6 +1009,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the place was perfumed with fragrant odours, and Rishis that worshipped Brahma adored with excellent hymns of unfading glory, that God who was the protector of all creatures, and wielded the (great) bow (called Pinaka).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तूयमानं स्तवैर्दिव्यैर्ऋषिभिर्ब्रह्मवादिभिः ।  
@@ -891,6 +1033,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him, Vasudeva of righteous soul, with Partha, touched the earth with his head, uttering the eternal words of the Veda.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -917,6 +1064,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Krishna adored, with speech, mind, understanding, and acts, that God who is the first source of the universe, himself uncreate, the supreme lord of unfading glory: who is the highest cause of the mind, who is space and the wind, who is the cause of all the luminous bodies (in the firmament), who is the creator of the rain, and the supreme, primordial substance of the earth, who is the object of adoration, with the gods, the Danavas, the Yakshas, and human beings; who is the supreme Brahma that is seen by Yogins and the refuge of those acquainted with Shastras, who is the creator of all mobile and immobile creatures, and their destroyer also; who is the Wrath that burns everything at the end of the Yuga; who is the supreme soul; who is the Sakra and Surya, and the origin of all attributes. And Krishna sought the protection of that Bhava, whom men of knowledge, desirous of attaining to that which is called the subtle and the spiritual, behold; that uncreate one is the soul of all causes. And Arjuna repeatedly adored that Deity, knowing that he was the origin of all creatures and the cause of the past, the future, and the present. Beholding those two, viz., Nara and Narayana arrived, Bhava of cheerful soul, smilingly said unto them, 'Welcome are ye, ye foremost of men! Rise up and let the fatigue of your journey be over.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -966,6 +1118,13 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What, O heroes, is the desire in your heart? Let it be uttered quickly. What is the business that has brought you hither?
+
+I will accomplish it and do what would benefit you. I will grant everything ye may desire., Hearing those words of the god, they both rose.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1073,6 +1232,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then with joined hands, the faultless Vasudeva and Arjuna, both of great wisdom, began to gratify that high-souled deity with an excellent hymn. And Krishna and Arjuna said, 'We bow to Bhava, to Sarva, to Rudra, to the boon-giving deity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तद् वचनं श्रुत्वा प्रत्युत्थाय कृताञ्जली।  
@@ -1110,6 +1274,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We bow to the lord of all creatures endued with life, to the god who is always fierce, to him who is called Kapardin!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमो भवाय शर्वाय रुद्राय वरदाय च।  
@@ -1139,6 +1308,11 @@ _श्रीकृष्ण और अर्जुन बोले—_ भव (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We bow to Mahadeva, to Bhima, to the Three-eyed, to him who is peace and contentment. We bow to Isana, to him who is the destroyer of (Daksha's) sacrifice. Let salutations be to the slayer of Andhaka, to the father of Kumara, to him who is of blue throat, to him who is the creator.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महादेवाय भीमाय त्र्यम्बकाय च शान्तये।  
@@ -1165,6 +1339,11 @@ _श्रीकृष्ण और अर्जुन बोले—_ भव (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let salutation be to the wielder of Pinaka, to one worthy of the offer of libations of clarified butter, to him who is truth, to him who is all-pervading. To him who is unvanquished! To him who is always of blue locks, to him who is armed with the trident, to him who is of celestial vision! To him who is Hotri, to him who protects all, to, him who is of three eyes, to him who is disease, to him whose vital seed fell on fire!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1204,6 +1383,13 @@ _श्रीकृष्ण और अर्जुन बोले—_ भव (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To him who is inconceivable, to him who is the lord of Amvika, to him who is adored by all the gods! To him who hath the bull for his mark, to him who is bold, to him who is of matted lock, to him who is a Brahmacharin!
+
+To him who standeth as an ascetic in the water, to him who is devoted to Brahma, to him who hath never been conquered! To him who is the soul of the universe, to him who is the creator of the universe, to him who liveth pervading the whole universe! We bow to thee that art, the object of the reverence of all, to thee that art the original cause of all creatures!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1255,6 +1441,11 @@ _श्रीकृष्ण और अर्जुन बोले—_ भव (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To thee that art called Brahmachakra, to thee that art called Sarva, Sankara, and Siva! We bow to thee that art the lord of all great beings!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1318,6 +1509,11 @@ _श्रीकृष्ण और अर्जुन बोले—_ भव (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We bow to thee that hast a thousand heads, to thee that hast a thousand arms, to thee that art called Death! To thee that hast a thousand eyes, a thousand legs? To thee whose acts are innumerable! We bow to thee whose complexion is that of gold, to thee that art cased in golden mail, to thee that art ever compassionate to thy devotees! O lord, let our wish be accomplished.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1409,6 +1605,11 @@ Finally we also suggest that the term brahma-vaktra is not so much a reference t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Having adored Mahadeva in these terms, Vasudeva with Arjuna then began to gratify him for obtaining (the great) weapon (called Pasupata).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

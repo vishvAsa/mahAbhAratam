@@ -29,6 +29,11 @@ title_full = "170 गौतमका राजधर्माद्वारा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Hearing these sweet words, Gautama became filled with wonder. Feeling at the same time a great curiosity, he eyed Rajadharman without being able to withdraw his gaze from him.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गिरं तां मधुरां श्रुत्वा गौतमो विस्मितस्तदा।  
@@ -59,6 +64,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Rajadharman said, 'O Brahmana, I am the son of Kasyapa by one of the daughters of (the sage) Daksha. Possessed of great merits, thou art my guest today. Thou art welcome, O foremost of Brahmanas!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भोः कश्यपस्य पुत्रोऽहं माता दाक्षायणी च मे।  
@@ -84,6 +94,11 @@ _राजधर्मा बोला—_ द्विजश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Having offered him hospitality according to the rites laid down in the scriptures, the crane made an excellent bed of the Sala flowers that lay all around.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै दत्त्वा स सत्कारं विधिदृष्टेन कर्मणा।  
@@ -103,6 +118,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He also offered him several large fishes caught from the deep waters of the Bhagirathi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +144,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the son of Kasyapa offered, for the acceptance of his guest Gautama a blazing fire and certain large fishes. After the Brahmana had eaten and became gratified, the bird possessing wealth of penances began to fan him with his wings for driving off his fatigue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वह्निं चापि सुसंदीप्तं मीनांश्चापि सुपीवरान्।  
@@ -143,6 +168,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing his guest seated at his case, he asked him about his pedigree. The man answered, saying, 'I am a Brahmana known by the name of Gautama,' and then remained silent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +194,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The bird gave his guest a soft bed made of leaves and perfumed with many fragrant flowers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विश्रान्तमासीनं गोत्रप्रश्नमपृच्छत ।  
@@ -184,6 +219,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gautama laid himself down on it, and felt great happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै पर्णमयं दिव्यं दिव्यपुष्पाधिवासितम्।  
@@ -203,6 +243,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Gautama had laid himself down, the eloquent son of Kasyapa, who resembled Yama himself in his knowledge of duties, asked him a bout the cause of his arrival there. Gautama answered him, saying, 'I am, O large-souled one, very poor. For earning wealth I am desirous of going to the sea.' The son of Kasyapa cheerfully told him: 'It behoveth thee not to feel any anxiety.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +289,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shalt succeed, O foremost of Brahmanas, and shalt return home with properly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं काश्यपोऽब्रवीत् प्रीतो नोत्कण्ठां कर्तुमर्हसि।  
@@ -270,6 +320,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sage Vrihaspati hath spoken of four kinds of means for the acquisition of wealth, viz., inheritance, sudden accession due to luck or the favour of the gods, acquisition by labour, and acquisition through the aid or kindness of friends. I have become thy friend. I cherish good feelings towards thee. I shall, therefore, exert myself in such a way that thou mayst succeed in acquiring wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्विधा ह्यर्थसिद्धिर्बृहस्पतिमतं यथा ।  
@@ -289,6 +344,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The night passed away and morning came. Seeing his guest rise cheerfully from bed, the bird addressed him, saying, 'Go, O amiable one, along this very route and thou art sure to succeed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +372,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At the distance of about three Yojanas from this place, there is a mighty king of the Rakshasas. Possessed of great strength, his name is Virupaksha, and he is a friend of mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रभातसमये सुखं दृष्ट्वाब्रवीदिदम्।  
@@ -333,6 +398,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Go to him, O foremost of Brahmanas! That chief, induced by my request, will, without doubt, give thee as much wealth as thou desirest.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +426,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, O king, Gautama cheerfully set out from that place, eating on the way, to his fill, fruits sweet as ambrosia. Beholding the sandal and aloe and birch trees that stood along the road, and enjoying their refreshing shade, the Brahmana proceeded quickly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्रययौ राजन् गौतमो विगतक्लमः।  
@@ -378,6 +453,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then reached the city known by the name of Meruvraja. It had large porches made of stone, and high walls of the same material.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मेरुव्रजं नाम नगरं शैलतोरणम्।  
@@ -398,6 +478,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was also surrounded on every side with a trench, and large pieces of rock and engines of many kinds were kept ready on the ramparts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितश्चाभवत् तस्य राक्षसेन्द्रस्य धीमतः।  
@@ -417,6 +502,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He soon became known to the Rakshasa chief of great intelligence, O king, as a dear guest sent unto him by the chief's friend (the crane). The chief received Gautama very gladly. The king of the Rakshasas then, O Yudhishthira, commanded his attendants, saying, 'Let Gautama be soon brought hither from the gate.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +559,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At the command of the king, certain persons, quick as hawks, issued from the splendid palace of their ruler, and proceeding to the gate accosted Gautama. The royal messengers, O monarch, said unto that Brahmana, 'Come quickly, the king desires to see thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तमूचुर्महाराज राजप्रेष्यास्तदा द्विजम्।  
@@ -488,6 +583,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou mayst have heard of the king of the Rakshasas, Virupaksha, by name, possessed of great courage. Even he is impatient of seeing thee. Come quickly and tarry not.' Thus addressed, the Brahmana, forgetting his toil in his surprise, ran with the messengers. Beholding the great affluence of the city, he became filled with wonder. Soon he entered the king's palace in the company of the messengers solicitous of obtaining a sight of the king of the Rakshasas.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +634,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+[^g12_12_170_3_n1]
+
+[^g12_12_170_3_n1]: Literally, 'for obtaining goods'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

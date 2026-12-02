@@ -29,6 +29,11 @@ title_full = "073 युधिष्ठिरके मुखसे अभिम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said,--O mighty-armed one, after thou hadst gone towards the army of the Samsaptakas, the preceptor Drona made fierce endeavours for seizing me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयि याते महाबाहो संशप्तकबलं प्रति।  
@@ -54,6 +59,11 @@ _युधिष्ठिर बोले—_ महाबाहो! जब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We succeeded, however, in resisting Drona at the head of the array at all points, having in that battle, disposed our vigorously contending car-divisions in counter-array.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढानीका वयं द्रोणं वारयामः स्म सर्वशः।  
@@ -73,6 +83,11 @@ _युधिष्ठिर बोले—_ महाबाहो! जब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Held in check by a large number of warriors, and myself also having been well protected, Drona began to smite us with great activity, afflicting us with his whetted shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -113,6 +128,11 @@ _युधिष्ठिर बोले—_ महाबाहो! जब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus afflicted by him, we could not then even gaze at his army, far less face it in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +220,11 @@ _युधिष्ठिर बोले—_ महाबाहो! जब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of us then, addressing thy son by Subhadra, who was equal to thyself, O lord, in prowess said unto him, [O son, pierce this array of Drona!]--That valorous hero thus urged by us, then sought, like a good horse, to take that burden on himself, however unbearable it might have been for him. Endued as he was with thy energy, aided by that knowledge of weapons which he derived from thee, that child then penetrated unto that array, like Garuda penetrating into the ocean. As regards ourselves, we followed that hero, that son of Subhadra, desirous in that battle, of penetrating (into the Dhritarashtra army) by the same path by which Abhimanyu had entered it. Then, O sire, the wretched king of the Sindhus, viz., Jayadratha, in consequence of the boon granted to him by Rudra, checked all of us!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सैन्धवको राजा क्षुद्रस्तात जयद्रथः।  
@@ -219,6 +244,11 @@ _युधिष्ठिर बोले—_ महाबाहो! जब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Drona, Kripa and Karna and Drona's son, and the king of the Kosalas, and Kritavarman, these six car-warriors surrounded the son of Subhadra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +295,11 @@ _युधिष्ठिर बोले—_ महाबाहो! जब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having surrounded that child all those great car-warriors--too many for him although he was contending to the utmost of his power, deprived him of his car. After he had been deprived of his car, Dussasana's son, though he himself had a hair-breadth escape, succeeded, as chance would have it, in making Abhimanyu, meet with his end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दौःशासनिः क्षिप्रं तथा तैर्विरथीकृतम्।  
@@ -287,6 +322,11 @@ _युधिष्ठिर बोले—_ महाबाहो! जब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards Abhimanyu, he, having slain many thousands of men and steeds and elephants, and eight thousand cars, and once more nine hundred elephants, two thousand princes, and a large number of heroic warriors unknown to fame, and despatching in that battle king Vrihadvala also to heaven, at last, through ill luck, met with his own death. Thus hath occurred this event that so enhances our grief!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +385,11 @@ _युधिष्ठिर बोले—_ महाबाहो! जब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That tiger among men hath even thus ascended to heaven!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदेव निर्वृत्तमस्माकं शोकवर्धनम् ॥ १५ ॥  
@@ -371,6 +416,11 @@ _युधिष्ठिर बोले—_ महाबाहो! जब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words uttered by king Yudhishthira, Arjuna, saying--Oh son!--and breathing a deep sigh, fell down on the earth in great pain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनो वचः श्रुत्वा धर्मराजेन भाषितम् ॥ १६ ॥  
@@ -396,6 +446,11 @@ _युधिष्ठिर बोले—_ महाबाहो! जब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all the warriors of the Pandavas, surrounding Dhananjaya with cheerless faces began, filled with grief, to look at one another with winkless eyes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +479,11 @@ _युधिष्ठिर बोले—_ महाबाहो! जब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Recovering consciousness then, Vasava's son became furious with rage. He seemed to be in a feverish tremor, and sighed frequently. Squeezing his hands, drawing deep breaths, with eyes bathed in tears, and casting his glances like a mad man, he said these words.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +522,11 @@ _युधिष्ठिर बोले—_ महाबाहो! जब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said,---'Truly do I swear that tomorrow I will slay Jayadratha! If from fear of death, he doth not forsake the Dhritarashtras, or implore our protection, or the protection of Krishna that foremost of men or of thine, O king, I shall assuredly slay him tomorrow!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं वः प्रतिजानामि श्वोऽस्मि हन्ता जयद्रथम्।  
@@ -493,6 +558,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Forgetting his friendship for me, engaged in doing what is agreeable to Dhritarashtra's son, that wretch is the cause of the child's slaughter! Tomorrow I will slay him! Whoever they may be that will encounter me in battle tomorrow for protecting him, be it Drona, or Kripa, O king, I will cover them all with my arrow!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +604,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye bulls among men, if I do not achieve even this in (tomorrow's) battle, let me not attain the region., reserved for the righteous, ye foremost of heroes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येतदेवं संग्रामे न कुर्यां पुरुषर्षभाः।  
@@ -560,6 +635,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those regions that are for them that slay their mothers, or for them that slay their fathers, or them that violate their preceptor's beds, or them that are vile and wicked, or them that cherish envy against the righteous, or them that speak ill of others or them that appropriate the wealth confidingly deposited with them by others, or them that are betrayers of trusts, or them that speak ill of wives enjoyed by them before, or them that have slain Brahmanas, or them that have killed kine, or them that eat sugared milk and rice, or food prepared of barley, or pot-herbs, or dishes prepared of milk, sesamum, and rice, or thin cakes of powdered barley fried in clarified butter or other kinds of cakes, or meat, without having dedicated the same to the gods,--even those regions shall speedily be mine if I do not slay Jayadratha!--Those regions to which they go that offer insults to Brahmanas devoted to the study of the Vedas, or otherwise worthy of respect, or to those that are their preceptors, (those regions shall speedily be mine if I do not slay Jayadratha!)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +688,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That end which becomes theirs who touch Brahmanas or fire with the feet, that end which becomes theirs who throw phlegm and excreta and eject urine into water, even that miserable end shall be mine, if I do not slay Jayadratha!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाध्यायिनमत्यर्थं संशितं वा द्विजोत्तमम् ॥ २९ ॥  
@@ -644,6 +729,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That end which is his who bathes (in water) in a state of nudity, or his who does not hospitably entertain a guest, that end which is theirs who receive bribes, speak falsehood, and deceive and cheat others, that end which is theirs who offend against their own souls, or who falsely utter praises (of others), or of those low wretches who eat sweetmeats in the sight of servants and sons and wives and dependents without sharing the same with those, that awful end shall be mine if I do not slay Jayadratha!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -764,6 +854,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That end which overtakes the wretch of ruthless soul who without supporting a righteous and obedient protégé casts him off, or him who, without giving unto a deserving neighbour the offerings in Sraddhas, giveth them away unto those that deserve them not, that end which is his who drinks wine, or his who insults those that are worthy of respect, or his who is ungrateful, or his who speaketh ill of his brothers, that end shall soon be mine if I do not stay Jayadratha!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीतभीताश्च ये विप्रा रणभीताश्च क्षत्रियाः ॥ ३९ ॥  
@@ -810,6 +905,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The end of all those sinful persons whom I have not mentioned, as also of those whom I have mentioned, shall soon be attained by me, if after this night passes away, I do not slay Jayadratha tomorrow:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मादपेता ये चान्ये मया नात्रानुकीर्तिताः।  
@@ -837,6 +937,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"--Listen now to another oath of mine! If tomorrow's sun set without my slaying that wretch, then even here I shall enter the blazing fire!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -868,6 +973,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye Asuras and gods and men. Ye birds and snakes, ye Pitris and all wanderers of the night, ye regenerate Rishis and celestial Rishis, ye mobile and immobile creatures, ye all that I have not mentioned, ye will not succeed in protecting my foe from me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -903,6 +1013,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If he enters the abode of the nether region, or ascends the firmament, or repairs to the celestials, or the realms of the Daityas, I shall still, with a hundred arrows, assuredly cut off, on the expiration of this night, the head of Abhimanyu's foe!--'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -962,6 +1077,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued,--'Having uttered these words, Arjuna began to stretch Gandiva with both his arms. Transcending Arjuna's voice the sound of that bow rose and touched the very heavens. After Arjuna had taken that oath, Janarddana, filled with wrath, blew his conch, Panchajanya. And Phalguna blew Devadatta. The great conch Panchajanya, well filled with the wind from Krishna's mouth, produced a loud blare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेन प्रतिज्ञाते पाञ्चजन्यं जनार्दनः।  
@@ -983,6 +1103,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that blare made the regents of the cardinal and the subsidiary points, the nether regions, and the whole universe, to shake, as it happens at the end of the Yuga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1030,6 +1155,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed after the high-souled Arjuna had taken the oath, the sound of thousands of musical instruments and loud leonine roars arose from the Pandava camp.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

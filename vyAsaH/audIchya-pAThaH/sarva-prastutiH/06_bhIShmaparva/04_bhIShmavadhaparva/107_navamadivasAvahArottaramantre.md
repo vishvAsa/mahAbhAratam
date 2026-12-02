@@ -67,6 +67,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "While they were battling, the Sun set, O Bharata, aid there came the dreadful hour of twilight and the battle could no longer be seen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा संध्यां संदृश्य भारत।  
@@ -102,6 +107,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Yudhishthira, seeing that twilight had come and that his own troops, slaughtered by Bhishma, had thrown aside their weapons, and that stricken with fear, and turned off the field, they were seeking to flee away, and beholding Bhishma also, that mighty car-warrior, excited with wrath and afflicting everybody in fight, and noticing that the mighty car-warriors of the Somakas, having been vanquished, had all become cheerless, reflected a little, and then ordered the troops to be withdrawn. Then king Yudhishthira withdrew his forces. And similarly, the withdrawal of thy forces also took place at the same time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +153,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those mighty car-warriors, O chief of the Kurus, having withdrawn their forces, entered their tents, themselves mangled in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽवहारं सैन्यानां कृत्वा तत्र महारथाः।  
@@ -162,6 +177,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Afflicted by the shafts of Bhishma and reflecting upon that hero's feats in battle, the Pandavas obtained no peace of mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +203,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhishma also, having vanquished the Pandavas and the Srinjayas in battle, was worshipped by thy sons and glorified by them, O Bharata. Accompanied by the rejoicing Kurus, he then entered his tent. Night then set in, that deprives all creatures of their senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +236,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then in that fierce hour of night, the Pandavas, the Vrishnis and the invincible Srinjayas sat down for a consultation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +271,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All those mighty persons, skilled in arriving at conclusions in council, coolly deliberated about that which was beneficial for them in view of their immediate circumstances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनिःश्रेयसं सर्वे प्राप्तकालं महाबलाः।  
@@ -261,6 +296,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Yudhishthira, having reflected for a long while, said these words, casting his eyes on Vasudeva, 'Behold, O Krishna, the high-souled Bhishma of fierce prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +328,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He crusheth my troops like an elephant crushing a forest of reeds. We dare not even look at that high-souled warrior.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +380,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a raging conflagration he licketh up my troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैवैनं महात्मानमुत्सहामो निरीक्षितुम्।  
@@ -355,6 +405,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The valiant Bhishma of keen weapons, when excited with wrath in battle and bow in hand shooting his shafts, becometh as fierce as the mighty Naga Takshaka of virulent poison. Indeed, the angry Yama is capable of being vanquished, or even the chief of the celestials armed with the thunder, or Varuna himself, noose in hand, or the Lord of the Yakshas armed with mace. But Bhishma, excited with wrath, is incapable of being vanquished in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -383,6 +438,13 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When this is the case, O Krishna, I am, through the weakness of my understanding, plunged in an ocean of grief having got Bhishma (as a foe) in battle. I will retire into the woods, O invincible one. My exile there would be for my benefit. Battle, O Krishna, I no longer desire. Bhishma slayeth us always. As an insect, by rushing into a blazing fire meeteth only with death, even so do I rush upon Bhishma. In putting forth prowess, O thou of Vrishni's race, for the sake of my kingdom, I am, alas, led to destruction.
+
+My brave brothers have all been exceedingly afflicted with arrows. In consequence of the affection they bear to myself their (eldest) brother they had to go into the woods, deprived of kingdom. For myself alone, O slayer of Madhu, hath Krishna been sunk into such distress. I regard life to be of high value. Indeed, even life now seemeth to be difficult of being saved. (If I can save that life), its latter remnant will I pass in the practice of excellent virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +611,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, with my brothers, O Kesava, I am worthy of thy favour, tell me, O Krishna, what is for my benefit, without contravening the duties of my order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि तेऽहमनुग्राह्यो भ्रातृभिः सह केशव।  
@@ -568,6 +635,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of his, and (describing the situation) in detail, Krishna, from compassion, said these words in reply for comforting Yudhishthira, 'O son of Dharma, O thou that art firm in truth, do thou not indulge in sorrow, thou that hast these invincible heroes, these slayers of foes, for thy brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -609,6 +681,13 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arjuna and Bhimasena are each endued with the energy of the Wind and the Fire. The twin sons of Madri also are each as valiant as the Chief of the celestials himself. From the good understanding that exists between us, do thou set me also to this task. Even I, O son of Pandu, will fight with Bhishma. Directed by thee, O great king, what is there that I may not do in great battle. Challenging that bull among men, viz., Bhishma, I will slay him in battle, in the very sight of the Dhartarashtras, if Phalguni doth not wish to slay him.
+
+If, O son of Pandu, thou seest victory to be certain on the slaughter of the heroic Bhishma, even, I, on a single car, will slay that aged grandsire of the Kurus. Behold, O king, my prowess, equal to that of the great Indra in battle. I will overthrow from his car that warrior who always shooteth mighty weapons. He that is an enemy of the sons of Pandu, without doubt, is my enemy also. They, that are yours, are mine, and so they, that are mine, are yours. Thy brother (Arjuna) is my friend, relative, and disciple. I will, O king, cut off my own flesh and give it away for the sake of Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनो भीमसेनश्च वाय्वग्निसमतेजसौ ।  
@@ -629,6 +708,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And this tiger among men also can lay down his life for my sake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां वा नियुङ्‌क्ष्व सौहार्दाद् योत्स्ये भीष्मेण पाण्डव।  
@@ -648,6 +732,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sire, even this is our understanding, viz., that we will protect each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,6 +818,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, command me, O king, in what way I am to fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव भ्राता मम सखा सम्बन्धी शिष्य एव च।  
@@ -771,6 +865,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Formerly, at Upaplavya, Partha had, in the presence of many persons, vowed, saying, 'I will slay the son of Ganga.' These words of the intelligent Partha should be observed (in practice). Indeed, if Partha requests me without doubt I will fulfill that vow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मां नियुङ्‌क्ष्व राजेन्द्र यथा योद्धा भवाम्यहम्।  
@@ -792,6 +891,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, let it be the task of Phalguni himself in battle. It is not heavy for him. He will slay Bhishma, that subjugator of hostile cities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -819,6 +923,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If excited in battle, Partha can achieve feats that are incapable of being achieved by others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हनिष्यति संग्रामे भीष्मं परपुरञ्जयम्।  
@@ -838,6 +947,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arjuna can slay in battle the very gods exerting themselves actively, along with the Daityas and the Danavas. What need be said of Bhishma, therefore, O king?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -864,6 +978,13 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with great energy, Bhishma, the son of Santanu, is now of perverted judgment, of intelligence decayed, and of little sense, without doubt, he knoweth not what he should do.'
+
+"Hearing these words of Krishna, Yudhishthira said, 'It is even so, O thou of mighty arms, even as thou sayest, O thou of Madhu's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -895,6 +1016,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All these together are not competent to bear thy force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाबाहो यथा वदसि माधव।  
@@ -914,6 +1040,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! मा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am sure of always having whatever I desire, when, O tiger among men, I have thyself staying on my side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -935,6 +1066,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! मा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O foremost of victorious persons, I would conquer the very gods with Indra at their head, when, O Govinda, I have thee for my protector. What need I say, therefore, of Bhishma, though he is a mighty car-warrior? But, O Krishna, I dare not, for my own glorification, falsify thy words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेन्द्रानपि रणे देवाञ्जयेयं जयतां वर।  
@@ -954,6 +1090,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! मा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Madhava, as promised before by thee, render me aid without fighting for me. In this battle an agreement was made by me with Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -975,6 +1116,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! मा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He said,--I will give thee counsel, but fight I shall never for thee, since I shall have to fight for Duryodhana's sake. Know this for truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1003,6 +1149,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! मा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Lord, Bhishma may give me sovereignty by giving me good counsel, O Madhava. Therefore, O slayer of Madhu, all of us accompanied by thee, will once more repair unto Devavrata, for asking him about the means of his own death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1033,6 +1184,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! मा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of us then, O best of persons, together going to Bhishma without delay, will speedily ask him of Kuru's race his advice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् वयं सहिता गत्वा भीष्ममाशु नरोत्तमम्।  
@@ -1052,6 +1208,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! मा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Janardana, he will truly give us beneficial counsel; and O Krishna, I will do in battle what he will say. Of austere vows, he will give us counsel, as also victory. We were children and orphans.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1073,6 +1234,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! मा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By him were we reared.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नो जयस्य दाता स्यान्मन्त्रस्य च दृढव्रतः।  
@@ -1092,6 +1258,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! मा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Madhava, him, our aged grandsire, I wish to day,--him, the sire of our sire. Oh, fie upon the profession of a Kshatriyas.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1118,6 +1289,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! मा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya continued, "Hearing these words, O king, he of Vrishni's race said unto Yudhishthira, 'O thou of great wisdom, these words of thine, O king, are to my taste.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीन्महाराज वार्ष्णेयः कुरुनन्दनम् ।  
@@ -1137,6 +1313,11 @@ _संजय कहते हैं—_ महाराज! तब भगवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhishma, otherwise called Devavrata, is skilled in weapons. With only his glances he can consume the foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1159,6 +1340,11 @@ _संजय कहते हैं—_ महाराज! तब भगवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Repair unto that son of the Ocean-going (Ganga), for asking him about the means of his death. Asked by thee, in particular, he will certainly say the truth. We will, therefore, proceed for questioning the Kuru grandsire. Repairing unto the reverend son of Santanu, we will, O Bharata, ask him his advice and according to the advice that he will give us we will fight with the foe.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1189,6 +1375,11 @@ _संजय कहते हैं—_ महाराज! तब भगवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having thus deliberated, O elder brother of Pandu, the heroic sons of Pandu, and the valiant Vasudeva, all proceeded together towards the abode of Bhishma, casting aside their coats of mail and weapons and entering then his tent, they all bowed to him, bending their heads.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1230,6 +1421,11 @@ _संजय कहते हैं—_ महाराज! तब भगवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the sons of Pandu, O king, worshipping that bull of Bharata's race, and bowing unto him with their heads, sought his protection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजयन्तो महाराज पाण्डवा भरतर्षभम्।  
@@ -1253,6 +1449,11 @@ _संजय कहते हैं—_ महाराज! तब भगवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Kuru grandsire, the mighty-armed Bhishma, then addressed them, saying, 'Welcome art thou, O thou of Vrishni's race. Welcome art thou, O Dhananjaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1356,6 +1557,11 @@ _संजय कहते हैं—_ महाराज! तब भगवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Welcome to thee, O king Yudhishthira the just, Ad to thee, O Bhima. Welcome to you also, ye twins. What am I to do now for enhancing your joy? Even if it be exceedingly difficult of achievement, I will yet do it with all my soul. Unto the son of Ganga who thus repeatedly spoke unto them with such affection, king Yudhishthira, with a cheerful heart, lovingly said, these words, 'O thou that art conversant with everything, how shall we obtain victory, and how shall we acquire sovereignty? How also may this destruction of creatures be stopped? Say all these unto me, O lord. Tell us the means of thy own death. How, O hero, shall we be able to bear thee in battle? O grandsire of the Kurus, thou givest not thy foes even a minute hole to pick in thee. Thou art seen in battle with thy bow ever drawn to a circle. When thou takest thy shafts, when aimest them, and when drawest the bow (for letting them off), no one is able to mark.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्तं समरे वीर विषहेम कथं वयम्।  
@@ -1376,6 +1582,11 @@ _संजय कहते हैं—_ महाराज! तब भगवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of hostile heroes, constantly smiting (as thou dost) cars and steeds and men and elephants, we behold thee on thy car, O mighty-armed one, to resemble a second Sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1403,6 +1614,11 @@ _संजय कहते हैं—_ महाराज! तब भगवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What man is there, O bull of Bharata's race, who can venture to vanquish thee, scattering showers of arrows in battle, and causing a great destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1456,6 +1672,11 @@ _संजय कहते हैं—_ महाराज! तब भगवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me, O grandsire, the means by which we may vanquish thee in battle, by which sovereignty may be ours, and lastly, by which my army may not have to undergo such destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा युधि जयेम त्वां यथा राज्यं भृशं मम॥६८॥  
@@ -1484,6 +1705,11 @@ _संजय कहते हैं—_ महाराज! तब भगवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words, Santanu's son, O elder brother of Pandu, said unto the son of Pandu, 'As long as I am alive, O son of Kunti, victory cannot be yours in battle, O thou of great wisdom. Truly do I say this unto thee. After, however, I am vanquished in fight, ye may have victory in battle, ye sons of Pandu. If, therefore, ye desire victory in the battle, smite me down without delay.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1533,6 +1759,11 @@ _संजय कहते हैं—_ महाराज! तब भगवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I give you permission, ye sons of Pritha, strike me as ye please.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुजानामि वः पार्थाः प्रहरध्वं यथासुखम्।  
@@ -1565,6 +1796,15 @@ _संजय कहते हैं—_ महाराज! तब भगवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am thus known to you in what I regard to be a fortunate circumstance. After I am slain, all the rest will be slain. Therefore, do as I bid'. [^g6_6_108_3_n1]
+
+[^g6_6_108_3_n1]: That you know me to be invincible is a fortunate circumstance, for if you had not known this, you would have fought on for days together and thus caused a tremendous destruction of creatures. By your coming to know, that destruction may be stopped.
+
+"Yudhishthira said, 'Tell us the means by which we may vanquish thee in battle, thee that art, when excited with wrath in the fight, like unto the Destroyer himself armed with mace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूहि तस्मादुपायं नो यथा युद्धे जयेमहि ॥ ७३ ॥  
@@ -1590,6 +1830,13 @@ _युधिष्ठिरने कहा—_ पितामह! हमल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wielder of the thunder-bolt may be vanquished or Varuna, or Yama. Thou, however, art incapable of being defeated in battle by even the gods and Asuras united together, with Indra at their head.'
+
+"Bhishma said, 'That, O son of Pandu, is true, which thou sayest. O thou, of mighty arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1622,6 +1869,11 @@ _युधिष्ठिरने कहा—_ पितामह! हमल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When with weapons and my large bow in hand I contend carefully in battle, I am incapable of being defeated by the very gods and the Asuras with Indra at their head. If, however, I lay aside my weapons, even these car-warriors can slay me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1686,6 +1938,11 @@ _भीष्मने कहा—_ महाबाहो! पाण्डु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One that hath thrown away his weapons, one that hath fallen down, one whose armour hath slipped off, one whose standard is down, one who is flying away, one who is frightened, one who says--I am thine--one who is a female, one who beareth the name of a female, one no longer capable of taking care of one's self, one who hath only a single son, or one who is a vulgar fellows,--with these I do not like to battle. Hear also, O king, about my resolve formed before. Beholding any inauspicious omen I would never fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं मे शृणु राजेन्द्र संकल्पं पूर्वचिन्तितम् ॥ ७९ ॥  
@@ -1712,6 +1969,11 @@ _भीष्मने कहा—_ महाबाहो! पाण्डु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That mighty car-warrior, the son of Drupada, O king, whom thou hast in thy army, who is known by the name of Sikhandin, who is wrathful in battle, brave, and ever victorious, was a female before but subsequently obtained manhood. How all this took place, ye all know it truly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1743,6 +2005,11 @@ _भीष्मने कहा—_ महाबाहो! पाण्डु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Brave in battle and clad in mail, let Arjuna, keeping Sikhandin before him, attack me with his sharp shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानन्ति च भवन्तोऽपि सर्वमेतद् यथातथम्।  
@@ -1770,6 +2037,11 @@ _भीष्मने कहा—_ महाबाहो! पाण्डु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When that inauspicious omen will be there, especially in the form of one that was a female before, I will never seek, though armed with bow and arrow, to strike him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमङ्गल्यध्वजे तस्मिन् स्त्रीपूर्वे च विशेषतः ॥ ८३ ॥  
@@ -1795,6 +2067,11 @@ _भीष्मने कहा—_ महाबाहो! पाण्डु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Obtaining that opportunity, let Dhananjaya the son of Pandu quickly pierce me on every side with his shafts, O bull of Bharata's race. Except the highly blessed Krishna, and Dhananjaya the son of Pandu, I do not behold the person in the three worlds who is able to slay me while exerting myself in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1849,6 +2126,11 @@ _भीष्मने कहा—_ महाबाहो! पाण्डु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let Vibhatsu, therefore, armed with weapons, struggling carefully in battle, with his excellent bow in hand, placing (Sikhandin or) something else before, throw, me down (from my car). Then the victory will be certain. Do this, O great king, even this that I have said unto thee, O thou of excellent vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष तस्मात् पुरोधाय कञ्चिदन्यं ममाग्रतः ॥ ८६ ॥  
@@ -1878,6 +2160,11 @@ _भीष्मने कहा—_ महाबाहो! पाण्डु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wilt then be able to slay all Dhartarashtras assembled together in battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् कुरुष्व कौन्तेय यथोक्तं मम सुव्रत।  
@@ -1903,6 +2190,11 @@ _भीष्मने कहा—_ महाबाहो! पाण्डु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya continued, "The Parthas then, having ascertained all this went back to their tents, saluting the Kuru grandsire, viz., the high-souled Bhishma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु ज्ञात्वा ततः पार्था जग्मुः स्वशिबिरं प्रति।  
@@ -1922,6 +2214,11 @@ _संजय कहते हैं—_ राजन्! यह सब जा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After Ganga's son, prepared to go to the other world, had said this, Arjuna. burning with grief and his face suffused in shame, said these words, 'How, O Madhava, shall I fight in battle with the grandsire who is my senior in years, who is possessed of wisdom and intelligence, and who is the oldest member of our race?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1969,6 +2266,11 @@ _संजय कहते हैं—_ राजन्! यह सब जा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While sporting in days of childhood, O Vasudeva, I used to smear the body of this high-souled and illustrious one with dust by climbing on his lap with my own filthy body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रीडता हि मया बाल्ये वासुदेव महामनाः।  
@@ -1995,6 +2297,11 @@ _संजय कहते हैं—_ राजन्! यह सब जा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O elder brother of Gada, he is the sire of my sire Pandu. While a child, climbing on the lap of this high-souled one I once called him father, I am not thy father but thy father's father, O Bharata!--even this is what he said to me (in reply) in my childhood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2038,6 +2345,11 @@ _संजय कहते हैं—_ राजन्! यह सब जा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who said so, Oh, how can he be slain by me. O, let my army perish. Whether, it is victory or death that I obtain I will never fight that high-souled person. (Even this is what I think).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (कथमस्मद्विधः कृष्ण जानन् धर्मं सनातनम्।  
@@ -2063,6 +2375,11 @@ _संजय कहते हैं—_ राजन्! यह सब जा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What dost thou think, O Krishna!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिज्ञाय वधं जिष्णो पुरा भीष्मस्य संयुगे।  
@@ -2082,6 +2399,11 @@ _भगवान् श्रीकृष्ण बोले—_ विजयी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'Having vowed the slaughter of Bhishma before, O Jishnu, how canst thou abstain from slaying him, agreeably to the duties of a Kshatriya? Throw down from his car, O Partha, that Kshatriya who is invincible in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2108,6 +2430,11 @@ _भगवान् श्रीकृष्ण बोले—_ विजयी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Victory can never be yours without slaying Ganga's son. Even thus shall he go to the abode of Yama. This hath been settled before by the gods. That which hath been destined before, O Partha, must happen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्टमेतत् पुरा देवैर्गमिष्यति यमक्षयम्।  
@@ -2133,6 +2460,11 @@ _भगवान् श्रीकृष्ण बोले—_ विजयी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It cannot be otherwise. None save thee, O invincible one, not even the wielder of the thunder-bolt himself, would be capable of fighting with Bhishma, who is like the Destroyer with wide-open mouth. Slay Bhishma, without any anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि भीष्मं दुराधर्षं व्यात्ताननमिवान्तकम्।  
@@ -2152,6 +2484,11 @@ _भगवान् श्रीकृष्ण बोले—_ विजयी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen also to these words of mine that are what Vrihaspati of great intelligence had said unto Sakra in days of old.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2198,6 +2535,11 @@ _भगवान् श्रीकृष्ण बोले—_ विजयी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should slay even an aged person endued with every merit and worthy of reverence if he cometh as a foe, or, indeed any other who approacheth for destroying one's self--O Dhananjaya, this is the eternal duty sanctioned for the Kshatriya, viz., that they should fight, protect subjects, and perform sacrifices, all without malice.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाश्वतोऽयं स्थितो धर्मः क्षत्रियाणां धनंजय।  
@@ -2222,6 +2564,11 @@ _भगवान् श्रीकृष्ण बोले—_ विजयी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'Sikhandin, O Krishna, will certainly be the cause of Bhishma's death, for Bhishma, as soon as he beholds the prince of the Panchalas, abstains from striking.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2248,6 +2595,11 @@ _अर्जुनने कहा—_ श्रीकृष्ण! शिख�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, keeping Sikhandin before him and at our head, we will, by that means, overthrow the son of Ganga. Even this is what I think. I will hold in check other great bowmen with my shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं प्रमुखे तस्य पुरस्कृत्य शिखण्डिनम्।  
@@ -2268,6 +2620,11 @@ _अर्जुनने कहा—_ श्रीकृष्ण! शिख�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards Sikhandin, he will fight with Bhishma alone, that foremost of all warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमन्यान् महेष्वासान् वारयिष्यामि सायकैः।  
@@ -2287,6 +2644,11 @@ _अर्जुनने कहा—_ श्रीकृष्ण! शिख�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have heard from that chief of the Kurus that he would not strike Sikhandin, for having been born before as a woman he subsequently became a male person.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2328,6 +2690,11 @@ _अर्जुनने कहा—_ श्रीकृष्ण! शिख�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sanjaya continued, "Having settled this with Bhishma's permission, the Pandavas, along with Madhava, went away with rejoicing hearts. And then those bulls among men retired to their respective beds."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

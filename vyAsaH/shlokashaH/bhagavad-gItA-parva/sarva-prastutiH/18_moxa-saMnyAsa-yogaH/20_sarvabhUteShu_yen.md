@@ -40,6 +40,11 @@ title = "20 सर्वभूतेषु येनैकम्"
 
 18.20 The self (Atman), which is of the form of knowledge, is alike and uniform, though distinct, in all beings, even though they may externally, and from the point of view of duty, be distinguished as Brahmanas, Ksatriyas, householders, celibates, fair, tall etc. The immutable selves in all these perishing forms or bodies are unaffected by the fruits of actions. Such knowledge of the immutability of the self in all changing beings, is Sattvika.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That knowledge, know, is Sātvika, by which one seeth the one indestructible reality in all beings, —the indivisible in the divisible.'
+</details>
 </details>
 
 </div>
@@ -133,6 +138,7 @@ themselves adeate for the eradication of worldly existence.
 सात्त्विकमित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 सर्वेति। विभक्तेषु सर्वभूतेष्वविभक्तमव्ययमेकं भावं येनेक्षते, विद्वानिति शेषः, तद् ज्ञानं सात्त्विकं विद्धि। अव्यक्तादीति। अव्यक्तमत्र हिरण्यगर्भशरीरम् , न तु माया, तस्या एकत्वेन विभक्तत्वासम्भवात्। ब्रह्मादिस्तम्बपर्यन्तेष्विति सर्वशब्दार्थः। भूतशब्दार्थ- माह—देहभेदेष्विति। देहेष्वित्यर्थः। विभक्तत्वविशेषणार्थमपि सङ्गृह्योक्तम्—देहभेदेष्विति। कथं विभक्तेषु? अत आह—प्रतिदेहमिति। परस्परं विलक्षणेष्वित्यर्थः। देहानां परस्परवैलक्षण्यस्य सर्वानुभवसिद्धत्वादिति भावः। तदेवं गुणतः कार्यतः आकारतः कालतो देश- तश्च परस्परं भिन्नेषु ब्रह्मादिस्तम्बपर्यन्तेषु चराचरात्मकेषु देहेष्विति ‘विभक्तेषु सर्वभूतेषु’ इत्यस्यार्थः सिद्धः। अत्राव्यक्तशब्दस्य माया- परत्वाग्रहे तु अव्यक्तमादिः कारणं येषां तेषु अव्यक्तादिषु मायाकार्येष्वित्यर्थः। ब्रह्मादिष्विति तु शेषः। यद्वा अव्यक्तमादिर्येषामित्य- तद्गुणसंविज्ञानबहुव्रीहिः। ततश्च नाव्यक्तस्य भूतानुप्रवेशः। किन्तु तज्जन्यानां ब्रह्मादिदेहानामेवेति। 
@@ -144,6 +150,23 @@ themselves adeate for the eradication of worldly existence.
 [[८८०]]
 
 यत्तु रामानुजः—ब्राह्मणक्षत्रियगृहस्थब्रह्मचार्यादिरूपेण विभक्तेषु सर्वेषु भूतेषु कर्माधिकारिषु येन ज्ञानेनैकमात्माख्यं भावं तत्राप्यविभक्तं ब्राह्मणत्वाद्यनेकाकारेष्वपि भूतेषु सितदीर्घादिविभागवत्सु ज्ञानाकार आत्मनि विभागरहितमव्ययं ब्राह्मणादिशरीरेषु व्ययस्वभावेष्वप्यविकृतं फलादिसङ्गानर्हं च कर्माधिकारवेलायामीक्षते, तज्ज्ञानं सात्त्विकं विद्धीति, तत्तुच्छम् ; सर्वशब्दस्य कर्माधि- कारिपरतया सङ्कोचस्यान्याय्यत्वात् ; सर्वविधविभागराहित्यप्रतिपादकाविभक्तशब्दस्य सितदीर्घादिविभागराहित्यपरतया सङ्कोचनस्या- प्ययुक्तत्वात्। न ह्यविभक्तस्य विभक्तत्वमुचितम्। अद्वितीयत्वप्रतिपादकस्यैकशब्दस्य च ज्ञानैकाकारमित्यर्थवर्णनमयुक्तम् , लाक्षणिक- त्वादिदोषात्। न च जात्येकत्वमुक्तमिति वाच्यम् ; आत्मनि जात्यभावात्। कर्माधिकारवेलायामिति मूलाद्बहिःकल्पनं चाप्रमाणम्। असङ्गतं च। न हि ब्राह्मणत्वादिजात्यभिमानाद् यज्ञादिकर्मणि प्रसक्तः पुरुष एकं भावमीक्षितुं क्षमते, विरोधात्। नापि ज्ञानैकाकारा- व्ययासङ्गात्मदर्शी ‘ब्राह्मणोऽहं कर्ते’ति कर्मणि प्रवर्तते। तस्माद् ‘विभक्तेषु भूतेषु’ इति बहुवचनप्रयोगाद् , ‘अविभक्तम् एकम्’ इति एकवचनप्रयोगाच्च देहभेद एव नात्मभेद इति स्थितम्। अयमेवार्थः`–` ‘न त्वेवाहं जातु नासम्’ इति श्लोकेनाप्यभिप्रेतो भगवतेति तद्भाष्ये भाषितमाचार्यैः—‘देहभेदानुवृत्त्या बहुवचनम् , नात्मभेदाभिप्रायेण’ इति। यदि भगवतस्तत्र सोऽभिप्रायो न स्यात् , तर्हीहाप्यात्म- भेदमेव ब्रूयात्। मध्ये च तत्र तत्रात्माभेद एवोक्त इत्युपक्रमोपसंहारैक् याभ्यासादिभिः ‘एक एवात्मा’ इति गीताशास्त्रस्य निश्चितोऽर्थ इति स्थितम्॥२०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That by which a man sees the one Indestructible Reality in all beings, inseparate in the separated,—that knowledge know thou as Sâttvic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सर्वभूतेष्विति । विभक्तेषु नामरूपजातिगुणक्रियाविशेषैराविद्यकैः परस्परभिन्नेषु सर्वभूतेषु सर्वेष्वव्यक्तादिस्थूलान्तेषु भूतेषु शरीरेषु स्थावरेषु जङ्गमेषु च सर्वत्र घटमठादिष्वाकाशवदविभक्तं निरवयवत्वान्निर्विशेषत्वाच्च विभागवर्जितमखण्डात्मना सर्वतः परिपूर्णमत एकमेकरूपं तदीयधर्मकर्मादिभिरस्पृष्टमत्यन्तविशुद्धं चिदेकरसमव्ययं भूतेषु नश्यत्सु सत्सु स्वयमविनश्यन्तम्, भूतानामाविर्भावतिरोभावांगमनिर्गमादिषु स्वयमाविर्भावतिरोभावागमनिर्गमादिधर्मनिर्मुक्तमविक्रियात्मनैकरूपेण सर्वदा तिष्ठन्तं नित्यं शाश्वतमित्यर्थः । एवंलक्षणं भावं नामरूपादिकं सर्वं भाव्यते यत्र येन वा स भावः प्रत्यगात्मा तं सच्चिदानन्दैकरसमात्मानं स्वं येन शुद्धसत्त्वसंभावितेन ‘दिव्यो ह्यमूर्तः पुरुषः’ इति, ‘अशरीरं शरीरेषु’ इत्यादिश्रुतिवाक्यार्थश्रवणमन्त्रात्समुत्पन्नेन ज्ञानेनाखण्डाकारवृत्त्या कृतबुद्धिर्विद्वानीक्षते पश्यति सर्वमिदमहं च ब्रह्मैवेति स्वं च सर्वं च ब्रह्मैवेति पश्यति । तज्ज्ञानमद्वैतात्मविषयकं द्वैतभ्रमविध्वंसकं सात्त्विकं बहुजन्मार्जितपुण्यपुञ्जपरिपाकसंमुदितशुद्धसत्त्वसमुत्पन्नत्वात्सात्त्विकं विद्धि । तदेव विदेहमुक्तिकारणमिति विजानीहीत्यर्थः ।  
+येनात्मनामनेकत्वं पश्यति तद्राजसमित्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सर्वभूतेष्विति । सर्वेषु ब्रह्मादिस्तम्बान्तभूतेषु स्वात्तोपाधितो मिथो विभक्तेषु व्यावृत्तेषु सर्वत्र स्वतः परतो वा न व्येतीत्यव्ययमविभक्तं परमाद्वैतं निर्विकारं भावं प्रत्यगभिन्नब्रह्मतत्त्वं येन ज्ञानेनेक्षते पश्यति तत्तु परमाद्वैतप्रत्यगभिन्नब्रह्मज्ञानं सात्त्विकमिति विद्धि जानीहीत्यर्थः ।  
+सात्त्विकज्ञानमुक्त्वा राजसज्ञानमाह—
 </details>
 </details>
 
@@ -161,6 +184,11 @@ themselves adeate for the eradication of worldly existence.
 
 ॥18.20॥ एकं भावमिति सामान्येनोक्तम् कोऽसावेको भावः इत्याकाङ्क्षायामाह
 -- **एकमि**ति।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Know that knowledge to be Satvika by which he perceives, in all beings (animate and inanimate) of great variety, the one supreme unvarying, undivided, undecaying, eternal existence.
 </details>
 </details>
 
@@ -257,6 +285,16 @@ the One Indivisible in all separate lives, may be truly called Pure Knowledge.
 विभक्तेषु in the separated; तत् that; ज्ञानम् knowledge; विद्धि know;
 सात्त्विकम् Sattvic (pure).Commentary That knowledge that sees no difference in all objects that are perceived; is pure. The seer beholds the one allpervading imperishable substance or essence behind the seeming diversity of the objects. He beholds unity in diversity; one in many; all in one. He sees that all the diverse objects are rooted in the One.Bhavam Reality The One Self.Sarvabhuteshu In all beings From the Unmanifested down to the insentient and unmoving objects.Avyayam Indestructible inexhaustible unchangeable that which cannot be exhausted either in itself or in its properties immutable.Just as the ether is indivisible; so also the Self is indivisible. The Self is the same in all bodies. It is the common consciousness in all bodies. It is not different in different bodies. It is one homogeneous indivisible essence or substance in all bodies; in all beings. Know thou; O Arjuna; this direct and right perception of the nondual Self as Sattvic (pure).
 (Cf.IV.35VI.29XIII.16;28XVIII.30)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The knowledge by which one sees the one undivided, imperishable substance in all beings, which are divided, should be known to be Sāttvika.
+</details>
+
+<details><summary>Telang</summary>
+
+Know that knowledge to be good, by which (a man) sees one entity, inexhaustible, and not different in all things (apparently) different (from one another).
 </details>
 </details>
 

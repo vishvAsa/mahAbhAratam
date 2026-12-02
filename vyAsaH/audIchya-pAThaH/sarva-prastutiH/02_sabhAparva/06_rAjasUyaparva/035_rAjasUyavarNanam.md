@@ -37,6 +37,13 @@ title_full = "035 राजसूययज्ञका वर्णन"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"then, O king, Yudhishthira, having approached and worshipped his grandfather and his preceptor, addressed Bhishma and Drona and Kripa and the son of Drona and Duryyodhana and Vivingsati, and said,--'Help me ye all in the mater of this sacrifice. This large treasure that is here is yours. Consult ye with one another and guide me as ye desire.
+
+"The eldest of the sons of Pandu, who had been installed at the sacrifice, having said this unto all, appointed every one of them to suitable offices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहं गुरुं चैव प्रत्युद्‌गम्य युधिष्ठिरः।  
@@ -124,6 +131,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He appointed Dussasana to superintend the department of food and other enjoyable articles. Aswatthama was asked to attend on the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्ष्यभोज्याधिकारेषु दुःशासनमयोजयत् ।  
@@ -143,6 +155,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sanjaya was appointed to offer return-worship unto the kings. Bhishma and Drona, both endued with great intelligence, were appointed to see what was done and what was left undone. And the king appointed Kripa to look after the diamonds and gold and the pearls and gems, as also after the distribution of gifts to Brahmanas. And so other tigers among men were appointed to similar offices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +190,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Valhika and Dhritarashtra and Somadatta and Jayadratha, brought thither by Nakula, went about, enjoying themselves as lords of the sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यस्य सुवर्णस्य रत्नानां चान्ववेक्षणे।  
@@ -202,6 +224,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vidura otherwise called Kshatta, conversant with every rule of morality, became the disburser. Duryyodhana became the receiver of the tributes that were brought by the kings. Krishna who was himself the centre of all worlds and round whom moved every creature, desirous of acquiring excellent fruits, was engaged at his own will in washing the feet of the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +280,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And desirous of beholding that sacrificial mansion, as also king Yudhishthira the just, none came there with tribute less than a thousand (in number, weight or measure). Everyone honoured the king Yudhishthira the just with large presents of jewels. And each of the kings made a present of his wealth, flattering himself with the proud belief that the jewels he gave would enable the Kuru king Yudhisthira to complete his sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रष्टुकामाः सभां चैव धर्मराजं युधिष्ठिरम्।  
@@ -280,6 +312,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O monarch, the sacrificial compound of the illustrious son of Kunti looked extremely handsome--with the multitude of palaces built so as to last for ever and crowded with guards and warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रत्नैश्च बहुभिस्तत्र धर्मराजमवर्धयत् ।  
@@ -297,6 +334,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 रत्नैश्च बहुभिस्तत्र धर्मराजमवर्धयत्।  
 कथं तु मम कौरव्यो रत्नदानैः समाप्नुयात्॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सञ्ज्ञे राजकर्मणा इत्यत्र राजकर्मणा राजाज्ञया ।
+
+कथं तु मम इत्यत्र स्पर्धमाना राजानः ऽकौरव्यः मम रत्नदानैर्यज्ञं कथं समाप्नुयात्, न कथञ्चित्ऽ इत्युक्त्वा ददुः । बहुधनसाध्ये यज्ञे ममाल्पधनं कुत्रोपयुज्यत इति विनयमुक्त्वा ददुरित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -310,6 +354,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These were so high that their tops touched the cars of the gods that came to behold that sacrifice; as also with the cars themselves of the celestials, and with the dwelling of the Brahmanas and the mansions made there for the kings resembling the cars of the celestials and adorned with gems and filled with every kind of wealth, and lastly with crowds of the kings that came there all endued with beauty and wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +404,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhisthira, as though vying with Varuna himself in wealth, commenced the sacrifice (of Rajasuya) distinguished by six fires and large gifts to Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋद्ध्या तु वरुणं देवं स्पर्धमानो युधिष्ठिरः।  
@@ -372,6 +426,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ऋध्द्या तु वरुणं देवमित्यादेरध्यायशेषस्य तात्पर्यं सर्वाङ्गसम्पूर्णोऽयं यश इत्यर्थे । षडग्निना षट् अग्नयः आरभ्मणीयः क्षत्रः धृतिः व्युष्टिः द्विरात्रः दशपेयः इति ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+षडग्निनाथ यज्ञेन इत्यत्र गार्हपत्याहवनीयदक्षिणाग्निसभ्यावसथ्यवैवाहिकाह्वयाः षडग्नयः । वैवाहिको नाम औपासनाग्निः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -382,6 +441,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The King gratified everybody with presents of great value and indeed with every kind of object that one could desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +463,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 रत्नोपहारसम्पन्नः इत्यत्र रक्षोपहारकर्मण्यम् इति पाठे रक्षसां नाशे साधुना कर्मणा युक्तः॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भुक्तवज्जनसंवृत इत्यत्र भुक्तवन्तश्च ते जनाश्च भुक्तवज्जनाः । रत्नोपहारकर्मण्यः रत्नोपहाराख्यकर्मवान् ।  
+॥ इति द्विचत्वारिंंशोऽध्यायः ॥ ॥ राजसूयपर्व समाप्तम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -408,6 +478,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With abundance of rice and of every kind of food, as also with a mass of jewels brought as tribute, that vast concourse consisted of persons every one of whom was fed to the full. The gods also were gratified at the sacrifice by the Ida, clarified butter, Homa and libations poured by the great Rishis versed in mantras and pronunciation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +509,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like the gods, the Brahmanas also were gratified with the sacrificial gifts and food and great wealth. And all the other orders of men also were gratified at that sacrifice and filled with joy."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा देवास्तथा विप्रा दक्षिणान्नमहाधनैः।  
@@ -453,6 +533,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी - समाप्ति) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार श्रीमहाभारत सभापर्वके अन्तर्गत राजसूयपर्वमें यज्ञकरणविषयक पैंतीसवाँ अध्याय पूरा हुआ॥३५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धनञ्जयानाम् इत्यत्र धनञ्जयानां यज्ञकुशलत्वात् दक्षिणारूपधनं जयन्ति प्राप्नुवन्तीति धनञ्जयाः याजकाः तेषामृषभः ।  
+॥ इति एकोनचत्वारिंशोऽध्यायः ॥  
+॥ अथ चत्वारिंशोऽध्यायः ॥
 </details>
 </details>
 

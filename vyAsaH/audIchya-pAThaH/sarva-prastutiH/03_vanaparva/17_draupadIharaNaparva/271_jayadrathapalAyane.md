@@ -29,6 +29,11 @@ title_full = "271 पाण्डवोंद्वारा जयद्रथ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Meanwhile, the king of Sindhu was giving orders to those princes, saying, 'Halt, strike, march, quick', and like.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संतिष्ठत प्रहरत तूर्णं विपरिधावत।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on seeing Bhima, Arjuna and the twin brothers with Yudhishthira, the soldiers sent up a loud shout on the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो घोरतमः शब्दो रणे समभवत् तदा।  
@@ -64,6 +74,12 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 उस समय रणभूमिमें युधिष्ठिर, भीमसेन, अर्जुन, नकुल और सहदेवको देखकर जयद्रथके सैनिकोंमें बड़ा भयंकर कोलाहल मच गया॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भानुमतीं यतौजा इत्यत्र भानुमतीं स्वभर्तॄन् दृष्ट्वा कान्तिमतीम् ।  
+परावरं पाण्डवानां रथस्थम् इत्यत्र पाण्डवानां मध्ये रथस्थं परावरं ज्येष्ठं कनिष्ठं च नः ख्यापयेति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -73,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the warriors of the Sivi, Sauvira and Sindhu tribes, at the sight of those powerful heroes looking like fierce tigers, lost heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +115,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhimasena, armed with a mace entirely of Saikya iron and embossed with gold, rushed towards the Saindhava monarch doomed to death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेमचित्रसमुत्सेधां सर्वशैक्यायसीं गदाम् ।  
@@ -113,6 +139,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Kotikakhya, speedily surrounding Vrikodara with an array of mighty charioteers, interposed between and separated the combatants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +190,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhima, though assailed with numberless spears and clubs and iron arrows hurled at him by the strong arms of hostile heroes, did not waver for one moment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजं तु सगजारोहं पदातींश्च चतुर्दश।  
@@ -169,6 +205,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 उन्होंने जयद्रथकी सेनाके मुहानेपर जाकर अपनी गदाकी चोटसे सवारसहित एक हाथी और चौदह पैदलोंको मार डाला॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पदातींश्च चतुर्दश इत्यत्र एकैकगजरक्षकान् चतुर्दश चतुर्दश पदातीन् ।
+
+आजानेया बलिन इत्यत्र ऽआजानेयाः कुलीनाः स्युःऽ इत्यभिधानात् आजानेयाः कुलीनाः सदश्वाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,6 +221,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the other hand, he killed, with his mace, an elephant with its driver and fourteen foot-soldiers fighting in the front of Jayadratha's car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +253,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Arjuna also, desirous of capturing the Sauvira king, slew five hundred brave mountaineers fighting in the van of the Sindhu army. And in that encounter, the king himself slew in the twinkling of an eye, a hundred of the best warriors of the Sauviras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा स्वयं सुवीराणां प्रवराणां प्रहारिणाम्।  
@@ -224,6 +277,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Nakula too, sword in hand, jumping out of his chariot, scattered in a moment, like a tiller sowing seeds, the heads of the combatants fighting in the rear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +303,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sahadeva from his chariot began to fell with his iron shafts, many warriors fighting on elephants, like birds dropped from the boughs of a tree.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्तु संयाय रथेन गजयोधिनः।  
@@ -264,6 +327,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the king of Trigartas, bow in hand descending from his great chariot, killed the four steeds of the king with his mace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +353,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But Kunti's son, king Yudhishthira the just, seeing the foe approach so near, and fighting on foot, pierced his breast with a crescent-shaped arrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमभ्याशगतं राजा पदातिं कुन्तिनन्दनः।  
@@ -304,6 +377,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that hero, thus wounded in the breast began to vomit blood, and fell down upon the ground besides Pritha's son, like an uprooted tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +403,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And king Yudhishthira the just, whose steeds had been slain taking this opportunity, descended with Indrasena from his chariot and mounted that of Sahadeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रसेनद्वितीयस्तु रथात् प्रस्कन्द्य धर्मराट्।  
@@ -344,6 +427,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the two warriors, Kshemankara and Mahamuksha, singling out Nakula, began to pour on him from both sides a perfect shower of keen-edged arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +453,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Madri, however, succeeded in slaying, with a couple of long shafts, both those warriors who had been pouring on him an arrowy shower--like clouds in the rainy season.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तोमरैरभिवर्षन्तौ जीमूताविव वार्षिकौ ।  
@@ -375,6 +468,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 उस समय तोमरोंकी वर्षा करते हुए वे दोनों योद्धा वर्षाऋतुके दो बादलोंके समान जान पड़ते थे। परंतु माद्रीनन्दन नकुलने एक-एक विपाठ नामक बाण मारकर उन दोनोंको धराशायी कर दिया॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विपाठेन शरेण ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -384,6 +482,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Suratha, the king of Trigartas, well-versed in elephant-charges, approaching the front of Nakula's chariot, caused it to be dragged by the elephant he rode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +507,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Nakula, little daunted at this, leaped out of his chariot, and securing a point of vantage, stood shield and sword in hand, immovable as a hill.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +539,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon Suratha, wishing to slay Nakula at once, urged towards him his huge and infuriate elephant with trunk upraised.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरथस्तं गजवरं वधाय नकुलस्य तु।  
@@ -450,6 +563,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But when the beast came near, Nakula with his sword severed from his head both trunk and tusks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +594,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that mail-clad elephant, uttering a frightful roar, fell headlong upon the ground, crushing its riders by the fall.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विनद्य महानादं गजः किङ्किणिभूषणः।  
@@ -496,6 +619,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having achieved this daring feat, heroic son of Madri, getting up on Bhimasena's car, obtained a little rest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत् कर्म महत् कृत्वा शूरो माद्रवतीसुतः।  
@@ -515,6 +643,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhima too, seeing prince Kotikakhya rush to the encounter, cut off the head of his charioteer with a horse-shoe arrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,6 +695,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That prince did not even perceive that his driver was killed by his strong-armed adversary, and his horses, no longer restrained by a driver, ran about on the battle-field in all directions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुखं हतसूतं तं भीमः प्रहरतां वरः।  
@@ -587,6 +725,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing that prince without a driver turn his back, that foremost of smiters, Bhima the son of Pandu, went up to him and slew him with a bearded dart. And Dhananjaya also cut off with his sharp crescent-shaped arrows, the heads, as well as the bows of all the twelve Sauvira heroes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वादशानां तु सर्वेषां सौवीराणां धनंजयः।  
@@ -607,6 +750,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the great warrior killed in battle, with the arrow, the leaders of the Ikshwakus and the hosts of Sivis and Trigartas and Saindhavas. And a great many elephants with their colours, and chariots with standards, were seen to fall by the hand of Arjuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिबीनिक्ष्वाकुमुख्यांश्च त्रिगर्तान् सैन्धवानपि ।  
@@ -626,6 +774,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And heads without trunks, and trunks without heads, lay covering the entire field of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -667,6 +820,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And dogs, and herons and ravens, and crows, and falcons, and jackals, and vultures, feasted on the flesh and blood of warriors slain on that field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वगृध्रकङ्ककाकोलभासगोमायुवायसाः ।  
@@ -686,6 +844,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when Jayadratha, the king of Sindhu, saw that his warriors were slain, he became terrified and anxious to run away leaving Krishna behind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -713,6 +876,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in that general confusion, the wretch, setting down Draupadi there, fled for his life, pursuing the same forest path by which he had come.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्मिन् संकुले सैन्ये द्रौपदीमवतार्य ताम्।  
@@ -732,6 +900,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And king Yudhishthira the just, seeing Draupadi with Dhaumya walking before, caused her to be taken up on a chariot by the heroic Sahadeva, the son of Madri.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -778,6 +951,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when Jayadratha had fled away Bhima began to mow down with his iron-arrows such of his followers as were running away striking each trooper down after naming him. But Arjuna perceiving that Jayadratha had run away exhorted his brother to refrain from slaughtering the remnant of the Saindhava host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सव्यसाची तु तं दृष्ट्‌वा पलायन्तं जयद्रथम्।  
@@ -808,6 +986,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Arjuna said, 'I do not find on the field of battle Jayadratha through whose fault alone we have experienced this bitter misfortune! Seek him out first and may success crown thy effort! What is the good of thy slaughtering these troopers?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्यापचारात् प्राप्तोऽयमस्मान् क्लेशो दुरासदः।  
@@ -833,6 +1016,11 @@ _अर्जुन बोले—_ जिसके अत्याचारस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why art thou bent upon this unprofitable business?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवान्विष भद्रं ते किं ते योधैर्निपातितैः।  
@@ -848,6 +1036,11 @@ _अर्जुन बोले—_ जिसके अत्याचारस
 
 अन्विष अन्विच्छ ॥३८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनामिषमिदं कर्म इत्यत्र अनामिषं हननादिना अस्माकं तृप्तिकरत्वात् आमिषस्थानीयजयद्रथरहितम् इदं कर्म योधहननाख्यं कर्म ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -862,6 +1055,11 @@ _अर्जुन बोले—_ जिसके अत्याचारस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Bhimasena, thus exhorted by Arjuna of great wisdom, turning to Yudhishthira, replied, saying, 'As a great many of the enemy's warriors have been slain and as they are flying in all directions, do thou, O king, now return home, taking with thee Draupadi and the twin brothers and high-souled Dhaumya, and console the princess after getting back to our asylum!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -902,6 +1100,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That foolish king of Sindhu I shall not let alone as long as he lives, even if he find a shelter in the internal regions or is backed by Indra himself!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -948,6 +1151,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Yudhishthira replied, saying, 'O thou of mighty arms remembering (our sister) Dussala and the celebrated Gandhari, thou shouldst not slay the king of Sindhu even though he is so wicked!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हन्तव्यो महाबाहो दुरात्मापि स सैन्धवः।  
@@ -978,6 +1186,11 @@ _युधिष्ठिर बोले—_ महाबाहो! सिन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Hearing these words, Draupadi was greatly excited. And that highly intelligent lady in her excitement said to her two husbands, Bhima and Arjuna with indignation mixed with modesty, 'If you care to do what is agreeable to me, you must slay that mean and despicable wretch, that sinful, foolish, infamous and contemptible chief of the Saindhava clan! That foe who forcibly carries away a wife, and he that wrests a kingdom, should never be forgiven on the battle-field, even though he should supplicate for mercy!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा द्रौपदी भीममुवाच व्याकुलेन्द्रिया।  
@@ -997,6 +1210,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus admonished, those two valiant warriors went in search of the Saindhava chief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1028,6 +1246,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘जो अपनी पत्नीका अपहरण करनेवाला तथा राज्यको हड़प लेनेवाला हो, ऐसे शत्रुको युद्धमें पाकर वह प्राणोंकी भीख माँगे तो भी किसी तरह जीवित नहीं छोड़ना चाहिये’॥४६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भार्याभिमर्त्ता निर्वैर इत्यत्र भार्याभिमर्त्ता यश्च राज्यापहारकः, स निर्वैरः सङ्ग्रामे याचमानोऽपि जीवितुं नार्हति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1037,6 +1260,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king taking Krishna with him returned home, accompanied by his spiritual adviser.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1057,6 +1285,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on entering the hermitage, he found it was laid over with seats for the ascetics and crowded with their disciples and graced with the presence of Markandeya and other Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1089,6 +1322,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while those Brahmanas were gravely bewailing the lot of Draupadi, Yudhishthira endued with great wisdom joined their company, with his brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदीमनुशोचद्भिर्ब्राह्मणैस्तैः समाहितैः ।  
@@ -1109,6 +1347,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding the king thus come back after having defeated the Saindhava and the Sauvira host and recovered Draupadi, they were all elated with joy! And the king took his seat in their midst.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते स्म तं मुदिता दृष्ट्‌वा पुनः प्रत्यागतं नृपम्।  
@@ -1125,6 +1368,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 ते स्म तं मुदिता दृष्ट्वा पुनः प्रत्यागतं नृपम्।  
 जित्वा तान् सिन्धुसौवीरान् द्रौपदीं चाहतां पुनः॥५०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ते स्म तं मुदिता दृष्ट्वा इत्यत्र दृष्ट्वा मुदिता इति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1134,6 +1382,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the excellent princess Krishna entered the hermitage with the two brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1154,6 +1407,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Meanwhile Bhima and Arjuna, learning the enemy was full two miles ahead of them urged their horses to greater speed in pursuit of him. And the mighty Arjuna performed a wonderful deed, killing the horse of Jayadratha although they were full two miles ahead of them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1176,6 +1434,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Armed with celestial weapons undaunted by difficulties he achieved this difficult feat with arrows inspired with Mantras. And then the two warriors, Bhima and Arjuna, rushed towards the terrified king of Sindhu whose horses had been slain and who was alone and perplexed in mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1207,6 +1470,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the latter was greatly grieved on seeing his steeds slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभ्यधावतां वीरावुभौ भीमधनंजयौ ।  
@@ -1227,6 +1495,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding Dhananjaya do such a daring deed, and intent on running away, he followed the same forest track by which he had come.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्धवस्तु हतान्‌ दृष्ट्वा तथाश्वान् स्वान् सुदुःखितः।  
@@ -1242,6 +1515,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अतिविक्रमयुक्तानि कर्माणि ॥५६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दृष्ट्वा विव्लवकर्माणि इत्यत्र विव्लवो भीतः तस्य कर्माणि स्खलनपतनादीनि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1252,6 +1530,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Falguna, seeing the Saindhava chief so active in his fright, overtook him and addressed him saying, 'Possessed of so little manliness, how couldst thou dare to take away a lady by force? Turn round, O prince;
+
+it is not meet that thou shouldst run away!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1280,6 +1565,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How canst thou act so, leaving thy followers in the midst of thy foes?' Although addressed by the sons of Pritha thus, the monarch of Sindhu did not even once turn round.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1310,6 +1600,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then bidding him to what he chose the mighty Bhima overtook him in an instant, but the kind Arjuna entreated him not to kill that wretch."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

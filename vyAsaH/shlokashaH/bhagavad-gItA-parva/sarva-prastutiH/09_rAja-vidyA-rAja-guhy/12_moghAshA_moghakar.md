@@ -40,6 +40,11 @@ title = "12 मोघाशा मोघकर्माणो"
 
 9.12 Men yielding to the deluding nature characteristics of Asuras and Raksas and not aware of My higher nature like compassion etc. When I am in a human form, are possessed of vain hopes, i.e, their hopes remain fruitless, and their knowledge also is vain, i.e., is fruitless. They are so because of their erroneous understanding which fails to know that all things, mobile and immobile, belong to Me. They are ignorant on account of their being devoid of knowledge of truth everywhere. Whatever they do regarding Me, the Lord of all, is done with an attitude that I am an ordinary mortal. So their efforts go in vain. All this springs from their partaking of the nature of Raksasas and Asuras.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Wedded to the deceitful fiendish and demoniac nature, they are of vain hopes, vain acts, vain knowledge, and of perverted minds'.
+</details>
 </details>
 
 </div>
@@ -156,9 +161,29 @@ darkness)' (Is. 3).
 इत्युक्तनरकद्वारभागितया नरकयातनामेव ते सततमनुभवन्तीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 मोघाशा इति। अवज्ञाभावनं तिरस्कारकरणम्। वराका नीचाः। भगवदनुग्रहाभावे जन्तूनामाशीःप्राप्तिरेव तावन्न भवेत्, कथञ्चित् तत्प्राप्तावपि वैयर्थ्यमेव तासां स्यादित्याह— मोघाशा इति। भगवत्परिभवादिति पदं स्वयमेव व्याख्याति— स्वात्मभूतस्य चावज्ञानादिति। भगवतः स्वात्मभूतस्येश्वरस्य परिभवादवज्ञानादिति। ज्ञानं शास्त्रार्थपाण्डित्यम्। न त्वात्मानात्मविवेकः। विचेतस इति विवेकाभावस्य वक्ष्यमाणत्वात्। राजसतामसभेदेन राक्षसासुरप्रकृत्योर्भेदः। यद्वा एकैव प्रकृती राक्षसानसुरांश्चाश्रित्य वर्तत इति तदर्थमुभयग्रहणम्। प्रकृतिमेव दर्शयति— छिन्धीत्यादिना। छिन्धि, भिन्धि, प्राणिनश्छेदय, भेदय, पिब मदिरामिति रक्तमिति वा शेषः। खाद भक्षय मांसमिति शेषः। परस्वं परकीयं धनम्। वदनं भाषणं शीलं स्वभावः येषां ते वदनशीलाः। क्रूराणि लोकद्रोहकारीणि कर्माणि येषां ते क्रूरकर्माणः। एतेन राक्षसासुरप्रकृतिसम्मूढानामेव जन्तूनां भगवत्परिभव इति सिद्धम्। भगवदवज्ञाकराः प्राणिनः मोघाशाः, मोघकर्माणः, मोघज्ञानाः, विचेतसश्च भवन्ति। राक्षसीमासुरीं च प्रकृतिं श्रिता भवन्त्येवेत्यन्वयः॥१२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of vain hopes, of vain actions, of vain knowledge, devoid of discrimination, partaking only of the delusive nature of Râkshasas and Asuras.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ऽअसुर्या नाम ते लोकाःऽ इत्यादिश्रुत्यर्थं प्रकाशयितुमात्मज्ञानविमुखानामात्मनः सर्वदा विपरीतभावमेव संपादयतां मूढानां स्वभावं वर्णयित्वा तेषामात्मज्ञानवैमुख्यस्य फलं श्रुत्युक्तमेव प्रतिपादयति—
+
+मोघाशा इति । ये तु मूढा मत्तत्त्वमविज्ञायात्मानं मामवजानन्ति ते मोघाशाः, मोघा वितथा आशा मनोरथा येषां ते मोघाशाः । ऽअक्षय्यं ह वै चातुर्मास्ययाजिनः सुकृतं भवतिऽ इति प्ररोचनोक्त्या स्वर्गे शतकोटिकल्पपर्यन्तं वत्स्याम इति चातुर्मास्यं कृतवतां कामिनामाशायाः ऽश्वोभावा मर्त्यस्य यदन्तकैतत्ऽ इतिन्यायेन स्वल्पकालिकत्वात्तेषां वितथाशत्वं युक्तमेव । किंच मोघकर्माणः मोघानि निष्फलानि श्रौतानि स्मार्तानि च. कर्माणि येषां ते मोघकर्माणः । बहुतरश्रमसंपादितानां श्रौतादिपुण्यकर्मणां क्षणिकतुच्छजिह्वोपस्थसुखैकप्रयोजनत्वात् मोघकर्मत्वं युक्तम् । किंच मोघज्ञानाः मोघमनर्थसाधकमसद्गोचरं ज्ञानं सकलवेदशास्त्राध्ययनजन्यं येषां ते मोघज्ञानाः ऽब्रह्मचारिवासोष्टाचत्वारिंशद्वर्षाणिऽ इति स्मरणात् बहुकालिकसकलवेदशास्त्राध्ययनतदर्थविचारजनितं ज्ञानं सर्वं बन्धायैव जातं नतु मोक्षायातो युक्तं मोघज्ञानत्वम् । यतो मोघज्ञानास्तत एव विचेतसो विपरीतबुद्धयः सर्वदा देहमात्रात्मदर्शिनो भूत्वा राक्षसीं ऽअग्निहोत्रं च वेदाश्च राक्षसानां गृहे गृहे । दया सत्यं च शौचं च राक्षसानां न विद्यते ॥ ऽ इत्येवंलक्षणा राक्षसास्तेषां संबन्धिनीं दया सत्यं शौचं क्षमा ह्रीर्दानमित्यादिसद्धर्मशून्यां क्रौर्यहिंसादम्भदर्पादिदुर्गुणैकप्रधानां राक्षसीं योनिं चाप्यासुर्रीं ऽइदमद्य मया लब्धम्ऽ इत्यादिनोक्तलक्षणवन्त आसुरास्तेषां स्वभावप्रचुरामासुरीं च मोहिनीमुपर्युपरि मूढत्वातिशयसंपादिनीमेव प्रकृतिं योनिं श्रिताः प्राप्ता भवन्ति । भूयोभूयः पुनःपुनरित्यर्थः । यद्वा ये त्वात्ममोक्षणे प्रयत्तमकृत्वा राक्षसीं वासुरीं वा मोहिनीमेव प्रकृतिं संपत्तिमार्शिता भवन्ति ते जन्मनि जन्मनि मोघाशा मोघकर्माणो मोघज्ञाना विचेतस एव भवन्ति । अर्थस्तूक्त एव ।  
+एवमासुरसंपत्तिमतामविदुषां गतिं प्रतिपाद्याधुना दैवसंपत्तिमतां विदुषां स्थितिं प्रतिपादयितुं तत्रोत्तममध्यमाद्यधिकारिभेदेन ब्रह्मोपास्तेरपि भेदमाह त्रिभिः । तत्र दैवसंपत्तिमत्सूत्तमानाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मोघेति । मद्भिन्नदेवता क्षिप्रफलं दास्यति इत्येवं मोघा आशा आशिषो येषां ते मोघाशा भवन्ति, परमार्थफलबहिष्कृतत्वात् । त्वां परिभवं कुर्वतामपि नित्यनैमित्तिककर्मानुष्ठानादमोघाशाः स्युरिति तत्राह — मोघेति । मदवज्ञादोषतो मोघानि नित्यनैमित्तिककर्माणि येषां ते मोघकर्माणः मद्भावविकलकर्मणां बन्धहेतुत्वात् । मोघकर्माणो ऽपि शास्त्रार्थपरिज्ञानात् सफलाशाः स्युरिति तत्राह — मोघेति । तथा मदवज्ञादोषेण मोघं व्यर्थं शास्त्रार्थपरिज्ञानं येषां ते मोघज्ञानाः कुतर्कतो विपरीतभावनादोषदुष्टत्वात् कुतर्कबलेन तेषामाशा सफला भवेदिति तत्राह — विचेतस इति । पुरुषार्थान्तरे ऽपि विक्षिप्तं चेतो येषां ते विचेतसः । मद्भावविकलानीं विक्षेपस्य ध्रौव्यात् न केवलमुक्तदोषः तेषाम्, किं तु वर्तमानदेहपातानन्तरं निकृष्टयोनिप्राप्तिः निरङ्कुशेत्याह — श्रिता इति । छिन्द्धि भिन्द्धि पिब खादेति रक्षसामियं राक्षसी परस्वं परदारानपहरेत्याद्यसुराणामियमासुरी, तामेवंरूपां मोहिनीं महामोहकरीं प्रकृतिं स्वभावमाश्रिता भवन्ति । कदा ऽपि ते मां न भजन्तीत्यर्थः ।  
+के त्वामुक्तलक्षणं भजन्तीत्याकाङ्क्षायां श्रद्दधाना मद्भक्ता इत्याह — महाऽऽत्मान इति द्वाभ्याम् —
 </details>
 </details>
 
@@ -273,6 +298,11 @@ darkness)' (Is. 3).
 इत्याशङ्कानिवृत्त्यर्थमिति शेषः। अन्येषामविद्यमानं मौढ्यमेव तेषां कुतः
 इत्याशङ्कानिरासार्थमिति वा। अत्र कारणमिति मूलकारणम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+They are of empty hopes; of empty deeds; of empty knowledge; of perverse understanding; and they have come to be of the deceitful nature of Rakshasas and Asuras.
+</details>
 </details>
 
 </div>
@@ -288,6 +318,30 @@ darkness)' (Is. 3).
 <details><summary>शङ्करनारायणः</summary>
 
 9.12 Mogha-etc. Their action, knowledge and aspirations are all futile, as these are concerned with the unreal. The demoniac and devilish nature etc. They are of the nature of excessive desire and ignorance.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मोघाशा मोघकर्माणो मोघज्ञाना विचेतसः ।  
+आसुरीं राक्षसीं चैव प्रकृतिं मोहिनीं श्रिताः ॥ १३ ॥
+
+मोहिनीं स्वभावाज्ञानकारिणीं प्रकृतिं गुणमयं  
+स्वभावं श्रिताः देहात्मकाहङ्कारनिबन्धनस्थितयः । अत एव  
+कीदृशीं प्रकृतिम् । आसुरीं रजोलेशानुगततमः प्रधानां, तथा  
+राक्षसीं केवलतमःप्रधानाम्, उत्तमाधमासुरसर्गभेदत्वेन  
+प्राक् प्रस्तावनायां प्रतिपादितस्वरूपाम् । यत एवंविधां प्रकृतिं  
+श्रितास्ततो मोघाशाः मोघाः फलशून्या आशा येषां ते  
+तथाविधाः । ते हि आसुरराक्षसप्रकृतित्वात् रजस्तमोमयत्वे सति  
+कामात्मानो भोगविषयं संकल्पमेव कुर्वन्ति, नतु  
+तत्फलप्राप्तिहेतुं शास्त्रोदितं
+
+प्. २०५) कर्म आरभन्ते, ततो मोघाशा इति उक्तम् । तथा मोघकर्माणः  
+यदपि कर्म आरभन्ते, तत् शास्त्रीयोपायनियमाभावात् मोघं  
+निष्फलं येषां, ते तथाविधाः । वक्ष्यति हि राजसतामसयोः  
+कर्मणोर्लक्षणम् । तद्यथा
+
+यत्तु कामेप्सुना कर्म साहङ्कारेण वा पुनः ।  
+क्रियते क्लेशबहुलं तद्राजसमिति स्मृतम् ॥
 </details>
 </details>
 
@@ -375,6 +429,16 @@ they verily are possessed of the deceitful nature of demons and undivine beings.
 च and; एव verily; प्रकृतिम् nature; मोहिनीम् deceitful; श्रिताः (are)
 possessed of.Commentary They entertain vain hopes; for there can be no hope in perishable forms. It is vain hope because they run after transient objects and miss the Eternal. It is vain action; because it is not performed by them as sacrifice unto the Lord. The Agnihotra (a ritual) and other actions performed by them are fruitless; because they insult the Lord. They are senseless. They have no,discrimination. They have no idea of the eternal Self. They worship their body only. They behold no self beyond the body. They neglect their own Self. They do atrocious crimes and cruel actions. They rob others property and murder people. They partake of the nature of the demons and the undivine beings.The Rakshasa are Tamasic and the Asuras are Rajasic.Prakriti means here Svabhava (ones own nature).They see the external human body only. They have no knowledge of the Self that dwells within the body.
 They do not behold God in the universe. They life for eating and drinking only.He who entertains hope of getting the rewards of actions through mere Karma alone; without the grace of the Lord is one of empty hope and empty deed. Karmas are insentient. They cannot give rewards independently. The omniscient Lord Who knows the relationship between Karmas and their fruits can dispense them. He who has obtained knowledge from books which do not admit of the existence of the Self and which do not speak of the Self is one of empty knowledge. This will not give any reward. That knowledge obtained through the study of spiritual books which treat of Brahman alone can give the reward. (Cf.VII.15XVI.6;20)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of vain hopes, of vain efforts, of vain knowledge, thoughtless and taking to footnote{Being deluded by this human form, people think Me to be an ordinary man and deride Me.} the deceptive demoniac and fiendish nature (they deride Me).
+</details>
+
+<details><summary>Telang</summary>
+
+Deluded people of vain hopes, vain acts, vain knowledge, whose minds are disordered, and who are inclined to the delusive nature of Asuras and Râkshasas, not knowing my highest nature as great lord of all entities, disregard me as I have assumed a human body.
 </details>
 </details>
 

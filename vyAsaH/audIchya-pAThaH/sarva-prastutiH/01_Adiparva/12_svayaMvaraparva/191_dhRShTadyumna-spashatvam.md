@@ -35,6 +35,13 @@ title_full = "191 धृष्टद्युम्नका गुप्तर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Swayamvara Parva continued)
+
+"Vaisampayana said, 'When the Kuru princes (Bhima and Arjuna) were wending towards the abode of the potter, Dhrishtadyumna, the Panchala prince followed them. And sending away all his attendants, he concealed himself in some part of the potter's house, unknown to the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नस्तु पाञ्चाल्यः पृष्ठतः कुरुनन्दनौ।  
@@ -87,6 +94,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhima, that grinder of all foes, and Jishnu, and the illustrious twins, on returning from their eleemosynary round in the evening, cheerfully gave everything unto Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सायं च भीमस्तु रिपुप्रमाथी  
@@ -117,6 +129,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the kind-hearted Kunti addressing the daughter of Drupada said, 'O amiable one, take thou first a portion from this and devote it to the gods and give it away to Brahmanas, and feed those that desire to eat and give unto those who have become our guests. Divide the rest into two halves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु कुन्ती द्रुपदात्मजां ता-  
@@ -134,6 +151,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अग्रं प्रथममादाय बलिं कुरुष्व भिक्षां च देहि ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अतोऽग्रमादाय इत्यत्र अतः भिक्षान्नात् अग्र्यम् अग्र्यभागं आदाय बलिं श्वचण्डालपतितभूतवायसादीनां बलिं कुरुष्व । विप्राय भिक्षां च देहीति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -145,6 +167,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Give one of these unto Bhima, O amiable one, for this strong youth of fair complexion--equal unto a king of elephants--this hero always eateth much. And divide the other half into six parts, four for these youths, one for myself, and one for thee.' Then the princess hearing those instructive words of her mother-in-law cheerfully did all that she had been directed to do. And those heroes then all ate of the food prepared by Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 परिश्रिताः अन्येऽन्नोपजीविनः । चतुर्धा मम चात्मनश्चेत्यर्धं षोढाऽर्धं भीमायेत्यर्थः ॥५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततस्तु शेषम् इत्यत्र शेषमन्नं अर्धं समस्तान्नादर्धं चतुर्णां चतुर्धा;
 </details>
 </details>
 
@@ -197,6 +229,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 संहननोपपन्नो दृढः पुष्टश्च ॥६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+व्यायच्छमाना इत्यत्र व्यायच्छमानाः विशेषेण आ समन्ताद्यमानाः । ॥ इति अष्टत्रिंशदधिकशततमोऽध्यायः ॥
 </details>
 </details>
 
@@ -245,6 +282,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Sahadeva, the son of Madri, endued with great activity, spread on the ground a bed of kusa grass. Then those heroes, each spreading thereon his deer-skin, laid themselves down to sleep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुशैस्तु भूमौ शयनं चकार  
@@ -263,6 +305,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 कुशैस्तु भूमौ शयनं चकार माद्रीपुत्रः सहदेवस्तपस्वी।  
 यथा स्वकीयान्यजिनानि सर्वे संस्तीर्य वीराः सुषुपुर्धरण्याम्॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+निहितं यद्गुहायाम् इत्यत्र गुहायां हृदयगुहायां निहितं यद्वस्तु नारायणाख्यं तस्माद्भद्रं वः अस्त्वित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -278,6 +325,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those foremost of the Kuru princes lay down with heads towards the south. And Kunti laid herself down along the line of their heads, and Krishna along that of their feet. And Krishna though she lay with the sons of Pandu on that bed of kusa grass along the line of their feet as if she were their nether pillow, grieved not in her heart nor thought disrespectfully of those bulls amongst the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +362,17 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 पादोपधानीव सर्वेषां पादस्पर्शं लभमाना । कुशेषु कुशासनेषु ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अगस्त्यकान्तां अभितो दिशं तु इत्यत्र दिशं दक्षिणां दिशमित्यर्थः । कुन्ती निद्रार्थिनी बभूव । सा पाण्डुपुत्रैः सह पुरस्तात् तेषां दक्षभागे अशेत शयनं कृतवती । तत्रैव या कृष्णा बभूव साऽपि पादोपधानेव तेषां पादा एव उपधानमुपबर्हणं यस्याः सा । पादोपर्य्येव शिरो न कृतवती । किन्तु तत्समीप इति सूचनाय इवशव्दः । कुशेषु कृता कृतास्पदा सती अशेत । गार्हस्थ्यधर्मशिक्षणार्थमिदमुक्तमिति ज्ञेयम् । न तत्र दुःखं च समाससाद इत्यत्र स्वगृहे राजान्नभोजनपर्यङ्कशयनादिना हृष्टाऽपि
+
+हर्षस्य नान्तं परिवस्यते ह इत्यत्र हर्षस्यान्तं न परिवस्यते न पर्यवस्यते, न निश्चिनोतीत्यर्थः । ऽवष्टि वागुरिरल्लोपमवाप्योरुपसर्गयोःऽ इति वचनात् अत्राप्यकारलोपः ।
+
+तस्यैष कामो दुहिता ममेयम् इत्यत्र इयं दुहिता यदि तस्य कौरवस्य स्नुषा स्यात्तर्हि इयं दुहितैव, एष मम कामः । सङ्कल्पोऽपि काम एव । अन्यथा उभयमपि व्यर्थमिति भावः ।
+
+भीमस्तथा च कृतवान् इत्यत्र हे ब्राह्मण त्वं पूजां गृहाण गृह्णीष्व इत्युक्त्वा तां पूजां तथा ज्येष्ठोक्तप्रकारेण कृतवांश्चेति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -321,6 +384,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those heroes began to converse with one another. And the conversations of those princes, each worthy to lead an army, was exceedingly interesting they being upon celestial cars and weapons and elephants, and swords and arrows, and battle-axes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +407,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 पृतनाधिकाराः सेनाधीशयोग्याः ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पाञ्चालराजेन इत्यत्र स्वधर्मदृष्टेन स्वधर्मतया पूर्वजैरदृष्टेन स्वयंवरणेन यथानुक़ामं यथेच्छं सुता द्रौपदी निसृष्टा लक्ष्यवेधिना पुरुषेण नेतव्येत्याज्ञप्तेत्यर्थः ।  
+प्रदिष्टशुल्का इत्यत्र प्रदिष्टं दत्तं शुल्कं द्रुपदोक्तलक्षवेधात्मकं द्रव्यं यस्याः सा । ऽनिर्दिष्टं वस्तु शुल्कं स्यात्ऽ इति हलः । तेन वीरेण लक्ष्यवेधिना वीरेण तथा यथोक्तं राज्ञा तथा कृत्वा अनुवृत्ता स्वात्मानमनुसृत्य वर्तमाना कृता ।
+
+तत्र स्वयंवरनिरूपणसमये वर्णेषु ब्राह्मणादिवर्णेषु विवक्षा क्षत्रिय एव भवेदिति वक्तुमिच्छा न कृता । जीवशिल्पे लक्ष्यवेधिना जीवेन कर्तव्ये कार्यान्तरे विवक्षा न कृता । कुले च न कृता । गोत्रे च न कृता इति सम्बन्धः ।  
+यत्र कृष्णा प्रतिष्ठिता इत्यत्र यत्र येषु कृष्णा प्रतिष्ठिता ते वयमिमे इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -350,6 +427,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of the Panchala king listened (from his place of concealment) unto all they said. And all those who were with him beheld Krishna in that state.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +451,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 तेषां कथास्ताः परिकीर्त्यमानाः पाञ्चालराजस्य सुतस्तदानीम्।  
 सुश्राव कृष्णां च तदा निषण्णां ते चापि सर्वे ददृशुर्मनुष्याः॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वेषामानुपूर्व्येण यातं तैरनुयामहे इत्यत्र सर्वेषां पूर्वेषां आनुपूर्व्येण आनुकूल्येन तैः पूर्वैः यातं प्रवर्तितं मार्गं अनुयामहे इत्यन्वयः । ॥ इति अष्टचत्वारिंशदधिकशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -380,6 +467,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"When morning came, the prince Dhristadyumna set out from his place of concealment with great haste in order to report to Drupada in detail all that had happened at the potter's abode and all that he had heard those heroes speak amongst themselves during the night.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +496,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king of Panchala had been sad because he knew not the Pandavas as those who had taken away his daughter. And the illustrious monarch asked Dhristadyumna on his return, 'Oh, where hath Krishna gone? Who hath taken her away?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +530,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hath any Sudra or anybody of mean descent, or hath a tribute-paying Vaisya by taking my daughter away, placed his dirty foot on my head?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +594,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son, hath that wreath of flowers been thrown away on a grave-yard?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्न तप्स्ये परमप्रतीतः  
@@ -520,6 +627,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hath any Kshatriya of high birth, or any one of the superior order (Brahmana) obtained my daughter? Hath any one of mean descent, by having won Krishna, placed his left foot on my head? I would not, O son, grieve but feel greatly happy, if my daughter hath been united with Partha that foremost of men! O thou exalted one, tell me truly who hath won my daughter today? O, are the sons of that foremost of Kurus, Vichitravirya's son alive? Was it Partha (Arjuna) that took up the bow and shot the mark?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -58,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अरालपक्ष्मा वक्राक्षिपक्ष्मा शतह्रदा विद्युत् ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रदक्षिणावर्ततनुः शिखण्डिनी इत्यत्र शिखण्डम् ऊर्ध्वं निबद्धशिखा तद्वती शिखण्डिनी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -69,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Thus despatched by her elder brother, the far-famed daughter of king Matsya, adorned with a golden necklace, ever obedient to her brother and possessed of a waist slender as that of the wasp, endued with the splendour of Lakshmi herself, decked with the plumes of the peacock of slender make and graceful limbs, her hips encircled by a zone of pearls, her eye-lashes slightly curved, and her form endued with every grace, hastily repaired to the dancing-hall like a flash of lightning rushing towards a mass of dark clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -93,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the faultless and auspicious daughter of Virata, of fine teeth and slender-waist, of thighs close unto each other and each like the trunk of an elephant, her person embellished with an excellent garland, sought the son of Pritha like a she-elephant seeking her mate. And like unto a precious gem or the very embodiment of prosperity of Indra, of exceeding beauty and large eyes, that charming and adored and celebrated damsel saluted Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +139,17 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And saluted by her, Partha asked that maiden of close thighs and golden complexion, saying 'What brings thee hither, a damsel decked in a necklace of gold? Why art thou in such a hurry, O gazelle-eyed maiden? Why is thy face, O beauteous lady, so cheerless? Tell me all this without delay!' [^g4_4_37_1_n1] [^g4_4_37_1_n2] [^g4_4_37_1_n3]
+
+[^g4_4_37_1_n1]: Vedi-Vilagna madhya--Vedi in this connection means a wasp and not, as explained by Mallinatha in his commentary of the Kumarasambhava, a sacrificial platform. I would remark in passing that many of the most poetic and striking adjectives in both the Raghu and the Kumarasambhava of Kalidasa are borrowed unblushingly from the Ramayana and the Mahabharata.
+
+[^g4_4_37_1_n2]: Padma patrabha-nibha may also mean 'of the splendour of the gem called Marakata.' Nilakantha, however, shows that this would militate against the adjective Kankojwalatwacham below.
+
+[^g4_4_37_1_n3]: The princess being of the complexion of burnished gold and Arjuna dark as a mass of clouds, the comparison is exceedingly appropriate. The Vaishnava poets of Bengal never tire of this simile in speaking of Radha and Krishna in the groves of Vrindavana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +189,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Beholding, O king, his friend, the princess of large-eyes (in that plight), her friend (Arjuna) cheerfully enquired of her (in these words) the cause of her arrival there and then.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तां दृष्ट्‌वा विशालाक्षीं राजपुत्रीं सखीं तथा।  
@@ -182,6 +213,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 प्रणयं विनयं भावयन्ती दर्शयन्ती ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अत्रोत्तरः पारशवम् इत्यत्र ‘तीक्ष्णमयः पारशवम्’ ३ इत्यभिधानात् पारशवं तीक्ष्णायोमयं वर्म ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -191,6 +227,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having approached that bull among men, the princess, standing in the midst of her female attendants, the displaying proper modesty, addressed him, saying, 'The kine of this realm, O Vrihannala, are being driven away by the Kurus, and it is to conquer them that my brother will set out bow in hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +253,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Not long ago his own charioteer was slain in battle, and there is none equal unto the one slain that can act as my brother's charioteer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाचिरं निहतस्तस्य संग्रामे रथसारथिः।  
@@ -231,6 +277,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And unto him striving to obtain a charioteer, Sairindhri, [^g4_4_37_2_n1]
+
+[^g4_4_37_2_n1]: The words in the original is pranayam, lit., love. Nilakantha, however, explains it as meaning modesty, humility. I think, Nilakantha is right. The relations between Arjuna and the princess were like those between father and daughter.
+
+O Vrihannala, hath spoken about thy skill in the management of steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +307,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wert formerly the favourite charioteer of Arjuna, and it was with thee that that bull among the sons of Pandu had alone subjugated the whole earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्य किलासीस्त्वं सारथिर्दयितः पुरा।  
@@ -271,6 +331,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, O Vrihannala, act as the charioteer of my brother. (By this time) our kine have surely been driven away by the Kurus to a great distance. Requested by me if thou dost not act up to my words, I who am asking this service of thee out of affection, will give up my life!' Thus addressed by this friend of graceful hips, that oppressor of foes, endued with immeasurable prowess, went into the prince's presence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +367,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And like unto a she-elephant running after her young one, the princess possessed of large eyes followed that hero advancing with hasty steps like unto an elephant with rent temples.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +427,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding him from a distance, the prince himself said, 'With thee as his charioteer, Dhananjaya the son of Kunti had gratified Agni at the Khandava forest and subjugated the whole world! The Sairindhri hath spoken of thee to me. She knoweth the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दूरादेव तु तां प्रेक्ष्य राजपुत्रोऽभ्यभाषत।  
@@ -387,6 +462,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, O Vrihannala, hold, as thou didst, the reins of my steeds, desirous as I am of righting with the Kurus and rescuing my bovine wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संयच्छ मामकानश्वांस्तथैव त्वं बृहन्नले।  
@@ -406,6 +486,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou wert formerly the beloved charioteer of Arjuna and it was with thee that that bull among the sons of Pandu had alone subjugated the whole earth!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +512,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, Vrihannala replied unto the prince, saying, 'What ability have I to act as a charioteer in the field of battle?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता प्रत्युवाच राजपुत्रं बृहन्नला।  
@@ -436,6 +526,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उसके ऐसा कहनेपर बृहन्नला राजकुमारसे बोली—‘भला, मेरी क्या शक्ति है कि मैं युद्धके मुहानेपर सारथिका काम सँभाल सकूँ?॥२०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सा कर्तुकामेव इत्यत्र कर्तुकामेव सारथ्यं कर्तुकामेव ।
+
+स तत्र नर्मसंयुक्तम् इत्यत्र ‘अग्राम्यः परिहासोक्तिर्नर्म इत्यभिधीयते’ इति वचनात् परिहाससंयुक्तम् ।
 </details>
 </details>
 
@@ -497,6 +594,11 @@ _उत्तर बोला—_ बृहन्नले! तुम पुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If it is song or dance of musical instruments or such other things, I can entertain thee therewith, but where is my skill for becoming a charioteer?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र नर्मसंयुक्तमकरोत् पाण्डवो बहु।  
@@ -506,6 +608,15 @@ _उत्तर बोला—_ बृहन्नले! तुम पुन�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! शत्रुओंका दमन करनेवाले पाण्डुनन्दन अर्जुनने सब कुछ जानते हुए भी उत्तराके सामने हँसीके लिये बहुत-से अनभिज्ञतासूचक कार्य किये॥२३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पर्यभवद्वनञ्जयम् इत्यत्र पर्यभवत् परिभवमकरोत् ।
+
+समनह्ययत् सम्यक् बद्धमकारयत् । ऽनह बन्धनेऽ इति धातुः । सहस्रराजिना रत्नसहस्रराजिना ।
+
+सुवर्णजालान्तरयोक्त्रभूषणम् इत्यत्र सुवर्णजालस्य अन्तरे मध्ये मध्ये योक्त्रं योगः स एव भूषणं यस्य तम् ।
 </details>
 </details>
 
@@ -543,6 +654,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Uttara said, 'O Vrihannala, be thou a singer or a dancer, hold thou (for the present), without loss of time, the reins of my excellent steeds, mounting upon my car!'
+
+"Vaisampayana continued, 'Although that oppressor of foes, the son of Pandu, was acquainted with everything, yet in the presence of Uttara, he began to make many mistakes for the sake of fun. And when he sought to put the coat of mail on his body by raising it upwards, the large-eyed maidens, beholding it, burst out into a loud laughter. And seeing him quite ignorant of putting on armour, Uttara himself equipped Vrihannala with a costly coat of mail.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु दृष्ट्वा विमुह्यन्तं स्वयमेवोत्तरस्ततः।  
@@ -563,6 +681,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And casing his own person in an excellent armour of solar effulgence, and hoisting his standard bearing the figure of a lion, the prince caused Vrihannala to become his charioteer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बिभ्रत् कवचं चाग्र्यं स्वयमप्यंशुमत्प्रभम्।  
@@ -582,6 +705,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with Vrihannala to hold his reins, the hero set out, taking with him many costly bows and a large number of beautiful arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +733,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And his friend, Uttara and her maidens then said unto Vrihannala, 'Do thou, O Vrihannala, bring for our dolls (when thou comest back) various kinds of good and fine cloths after vanquishing the Kurus assembled for battle of whom Bhishma and Drona are foremost!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोत्तरा च कन्याश्च सख्यस्तामब्रुवंस्तदा।  
@@ -622,6 +755,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 पाञ्चालिकार्थं ‘पाञ्चालिका पुत्तिका स्याद्वस्त्रदन्तादिभिः कृता’ इत्यमरः ॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पालितार्थानि सूक्ष्माणि इत्यत्र पालितः अर्थो द्रव्यं यैस्तानि बहुद्रव्याणीत्यर्थः ।
+
+अथोत्तरो वर्म इत्यत्र वर्म प्रगृह्य उपादाय इत्युत्तरपदावृत्त्या योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -631,6 +771,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, Partha the son of Pandu, in a voice deep as the roar of the clouds, smilingly said unto that bevy of fair maidens.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +802,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, thus 'Uttara can vanquish those mighty warriors in battle, I will certainly bring excellent and beautiful cloths.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्युत्तरोऽयं संग्रामे विजेष्यति महारथान्।  
@@ -682,6 +832,11 @@ _बृहन्नला बोली—_ यदि ये राजकुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having said these words, the heroic Arjuna urged the steeds towards the Kuru army over which floated innumerable flags.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु बीभत्सुस्ततः प्राचोदयद्धयान्।  
@@ -703,6 +858,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Just, however, as they were starting elderly dames and maidens, and Brahmanas of rigid vows, beholding Uttara seated on his excellent car with Vrihannala as charioteer and under that great banner hoisted on high, walked round the car to bless the hero.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +887,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the women said, 'Let the victory that Arjuna treading like a bull had achieved of old on the occasion of burning the forest of Khandava, be thine, O Vrihannala, when thou encounterest the Kurus today with prince Uttara.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

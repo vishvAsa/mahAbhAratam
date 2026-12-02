@@ -40,6 +40,11 @@ title = "38 दण्डो दमयतामस्मि"
 
 10.38 I am the power of punishment of those who punish, if law is transgressed. In regard to those who seek victory I am policy which is the means of getting victory. Of factors associated with secrecy. I am silence. I am the wisdon of those who are wise.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of punishers, I am the Punishment (or the Rod); of aspirants for success, I am Polity; and of secrets, I am Taciturnity; and of the wise, Wisdom.'
+</details>
 </details>
 
 </div>
@@ -99,11 +104,29 @@ men of knowledge.
 सर्वाज्ञानविरोधि ज्ञानं तदहमस्मि।
 </details>
 
+
 <details><summary>रामरायः - ३८</summary>
 
 दण्ड इति। दमयतां धर्मेषु वादिप्रतिवादिवाक्यश्रवणसाक्षिविचारणादिषु शिक्षणरूपो यो दण्डः सोऽहमस्मि। कुतस्तस्य श्रेष्ठत्वम्? अत आह— अदान्तानामिति। अदान्तानामपि दमेन दान्तत्वं भवतीति दमस्योत्कृष्टत्वम्। यद्वा दमयतां राजगुर्वादीनां दमयितव्येषु भृत्यशिष्यादिषु कर्तव्या ये भावा नयभयदयादयः, तेषां मध्ये दम एवोत्कृष्टः। दमादेव भृत्यादीनां दान्तीभूतत्वादिति। निर्धारणानाग्रहे तु दमयतां यः प्रधानो दण्डः सोऽहमस्मीति बोध्यम्। एवमुत्तरत्रापि। जिगीषतां ये शौर्यधैर्यादयो गुणास्तेषां मध्ये नीतिरस्मि, नीतिपूर्वकत्वाज्जयलाभस्य। गुह्यानां गोप्यानां धनकनकौषधादीनां गोपनाः ये वस्त्रपेटिकादयः, तेषां मध्ये मौनमुत्कृष्ट- महमस्मि। तथा च गुह्यशब्दोऽत्र लक्षणया गुह्यगोपनपरः। वस्त्रादिभिर्गोपितमपि वस्तु सुवर्णादिकं मौनाभावे विवृतमेव स्यात्। मद्वस्त्रग्रन्थौ रूपिकाऽस्तीति वाचैव गोप्यवस्तुनः स्फुटीकृतत्वसम्भवात्। तथा पेटिकादिभिर्गोपयितुमशक्यमपि रहस्यं वाङ्मौनेन गोपयितुं शक्यत एव। तस्मान्मौनस्य गोपनेषूत्कृष्टत्वम्। ज्ञानवतां ये ज्ञानशमदमसुखादयो गुणास्तेषां मध्ये ज्ञानमहमस्मि। ज्ञानवतां यत् प्रधानं ज्ञानं तदहमस्मीति वा॥३८॥
 
 [[५१९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of punishers I am the sceptre, of those who seek to conquer I am the polity, and of things secret I am also silence, the knowledge of knowers am I.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दण्ड इति । दमयतां दुष्टशिक्षां कुर्वतां दण्डो दण्डनक्रियाहमस्मि । जिगीषतां जेतुमिच्छतां नीतिर्न्यायो धर्ममार्गः शास्त्रीयो यः सोऽहमस्मि । गुह्यानां गोपनीयानां मध्ये मौनं मननशीलत्वं यत्तदहमस्मि । ज्ञानवतां यज्ज्ञानं ब्रह्मात्मैक्यविषयं मुक्तिसाधनं तदहमस्मि ।  
+एवं विभूतिविशेषमुक्त्वा तदुपक्रान्तमुपसंहर्तुं कार्यं सर्वं कारणमात्रमेवेति न्यायमनुसृत्य सामान्येन सर्वमहमेवेत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दण्ड इति । दमयतां दुर्मार्गान् सन्मार्गे प्रवर्तयितॄणां संबन्धी दण्डो ऽस्मीत्याह—दण्ड इति । उत्पथप्रवृत्तितो निवृत्तिहेतुत्वात् । जिगीषतां जेतुमिच्छतां संबन्धिनी नीतिरस्मीत्याह—नीतिरिति । जयोपायप्रकाशकत्वात् । गुह्यानां वाङ्नियमनमह मस्मीत्याह—मौनमिति । तदतिरिक्तगोप्याभावात् । ज्ञानवतां तुर्याश्रमप्रवृत्तिहेतुवेदान्तश्रवणादिजनितविज्ञानानां चरमसाक्षात्कारहेतुः सम्यग्ज्ञानं तत्प्रतिफलितप्रत्यक्चैतन्यं वा ऽहमस्मीत्याह—ज्ञानमिति ।  
+सर्वभूतकारणं न मत्तो ऽन्यदित्याचष्टे—
 </details>
 </details>
 
@@ -121,6 +144,11 @@ men of knowledge.
 
 ॥10.38॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I am the punishment of the rulers; statesmanship am I of those that seek victory; I am also the silence of secrets; wisdom of the wise am I.
+</details>
 </details>
 
 </div>
@@ -130,12 +158,18 @@ men of knowledge.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.38 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+दण्डो दमयतामस्मि नीतिरस्मि जिगीषताम् ।  
+मौनं चैवास्मि गुह्यानां ज्ञानं ज्ञानवतामहम् ॥ ३८ ॥
 </details>
 </details>
 
@@ -209,6 +243,16 @@ knowledge among knowers I am.
 statesmanship; अस्मि (I) am; जिगीषताम् among thoese who seek victory;
 मौनम् silence; च and; एव also; अस्मि (I) am; गुह्यानाम् among secrets;
 ज्ञानम् the knowledge; ज्ञानवताम् among the knowers; अहम् I.Commentary Niti Diplomacy; polity.Maunam The silence produced by constant meditation on Brahman or the Self.Jnanam Knowledge of the Self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of punishers I am the rod, of those desirous of victory I am policy, of secrets also I am silence, I am the knowledge of the wise.
+</details>
+
+<details><summary>Telang</summary>
+
+I am the rod of those that restrain, and the policy of those that desire victory. I am silence respecting secrets. I am the knowledge of those that have knowledge And, O Arguna!
 </details>
 </details>
 

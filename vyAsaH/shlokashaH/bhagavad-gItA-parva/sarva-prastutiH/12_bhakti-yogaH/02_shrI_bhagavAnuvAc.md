@@ -51,6 +51,11 @@ title = "02 श्री भगवानुवाच"
 (i.e., among those striving for realisation) - them who worship Me focusing their minds upon Me as one exceedingly dear to them, who are endowed with supreme faith, and who are ever 'integrated' with Me,
 namely ever desirous of constant union with Me. Those who thus worship Me, focusing their minds on Me as their supreme goal, attain Me soon and easily. Such is the meaning.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Those who worship Me with minds fixed on Me, with intense faith imbued, and ever longing for communion, are those whom I count as My best-devoted.'
+</details>
 </details>
 
 </div>
@@ -171,6 +176,7 @@ has to be said as regards them:'
 अतस्त एव युक्ततमा मता अभिमताः।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 मयीति। ये परया श्रद्धयोपेता मयि मन आवेश्य नित्ययुक्ताः सन्तो मामुपासते, ते युक्ततमा मे मताः। उक्तश्लोकेति। ‘मत्कर्मकृन्मत्परमो मद्भक्तः सङ्गवर्जितः। निर्वैरः सर्वभूतेषु’ इति न्यायेनेत्यर्थः। अतिशयेन युक्ताः युक्ततमाः। युक्ताः समाहिताः। कुतोऽमीषां भक्तानां युक्ततमत्वम्? अत आह— नैरन्तर्येणेति। अतिवाहयन्ति गमयन्ति। 
@@ -191,6 +197,22 @@ has to be said as regards them:'
 
 तस्मादत्र ज्ञान्यपेक्षया भक्ता युक्ततमत्वादुत्तमा इति, भक्ता मोक्षं शीघ्रं गच्छन्तीति च रामानुजव्याख्यानं नादर्तव्यम्। भक्तानां परम्परया मोक्ष इति, ज्ञानिनां साक्षान्मोक्ष इति च सिद्धान्तितत्वेन ज्ञानिनामेव शीघ्रं मोक्षलाभात्। ‘ब्रह्मविद् ब्रह्मैव भवति, तस्य तावदेव चिरं यावन्न विमोक्ष्ये’ इत्यादिश्रुतिभ्यः। तस्माद् भक्ता भगवतो युक्ततमत्वेनाभिमताः। ज्ञानिनस्तु साक्षादात्मत्वेनाभिमता इति ज्ञानिन एवोत्तमाः॥२॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Those who, fixing their thought on Me, contemplate Me, always devout, endued with supreme faith, those in my opinion are the best Yogins.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मय्यीति । मोक्षस्वरूपे मयि मनः सम्यगावेश्य । मोक्षमेव वाञ्छन्तः सन्त इत्यर्थः । यद्वा मयि मत्सवरूपे दृष्टं स्पृष्टं श्रुतं मतं च सर्वं ब्रह्मैवेति सर्वस्य मन्मात्रत्वग्रहण एव मन आवेश्य सम्यग्विधाय । यद्वा मयि मद्ध्यान एव नतु विषयचिन्तने मन आवेश्य नित्ययुक्ता मत्कर्मकृत्त्वादिधर्मेषु नित्यमजस्रं युक्ता नियता भूत्वा परया निश्चलया श्रद्धया उक्तसाधनैः परमेश्वरोपास्तौ कृतायां चित्तशुद्धिस्ततो ज्ञानं च तेन मोक्षोपि सिध्यति वा न वेत्यादिसंशयनिर्मुक्तयाऽऽस्तिक्यबुद्ध्या समुपैताः सन्तः स्वधर्मं स्वाश्रमं स्वजनं स्वलक्षणं चापरित्यज्यैवातिभक्त्या ये मां विश्वरूपं सर्वज्ञं सर्वात्मकं परमेश्वरमुपासते सदा सर्वत्र सर्वे मामेव भावयन्ति त एव युक्ततमा योगिश्रेष्ठा इति मे मताः । मया निश्चिता इत्यर्थः । गृह एव वर्तमाना मोक्षैककामनया मत्कर्मकृत्त्वादिमोक्षसाधनपरिनिष्ठिता भूत्वा सदा सर्व मामेव भावयन्तः सन्तो ये कालं नयन्ति तेषामेव युक्तं योगिवरिष्ठत्वमित्यभिप्रायः । एतेन स्वाधिकारानुरूपं सगुणोपासनमेवारुरुक्षोर्मुमुक्षोः सुकरं स्वार्थदं साधनमिति सूचितं भवति ।  
+मुमुक्षूणां मन्दप्रज्ञानां सगुणोपास्तौ प्रवृत्तिसिद्धये ‘ते मे युक्ततमाः’ इति कर्मयोगिनः स्तुत्वाऽधुना परस्य ब्रह्मणः स्वरूपं साधकानां साधनसंपत्तिं च प्रतिपादयन्निर्गुणोपासकानां युक्ततमत्वं तदुपास्तेः साक्षान्मोक्षैकसाधनत्वं च फलप्रकाशनेन स्वयमेव सिध्यतीति ब्रह्मविदां ब्रह्मोपास्तेः फलमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मयीति । ये मद्भक्ताः विश्वरूपधरे सर्वज्ञत्वादिगुणविशिष्टे मयि मनो ऽन्तःकरणमावेश्य मदाराधनलक्षणनिष्कामकर्मानुष्ठाने नित्ययुक्ता भूत्वा परया प्रकृष्टया श्रद्धया भगवान्नेव स्वाविद्याविजृम्भितसंसारादुद्धरिष्यतीत्यास्तिक्यबुद्ध्योपेताः सन्तः सोपाधिकं भगवन्तं मामुपासते । ते मे मम परमेश्वरस्य युक्ततमा इति मता अभिप्रेताः । सुप्तेरुत्थाय पुनः सुप्त्यन्तं यतस्ते मच्चरणा अभवन् ततो युक्ततमा इति वक्तुं युक्तमित्यर्थः ।
+</details>
 </details>
 
 </div>
@@ -207,6 +229,11 @@ has to be said as regards them:'
 
 ॥12.2॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: They who wholly fixing their mind upon Me, worship Me ever practising Yoga, with perfect faith,—they are considered by Me the foremost among those that are endowed with Yoga.
+</details>
 </details>
 
 </div>
@@ -222,6 +249,25 @@ has to be said as regards them:'
 <details><summary>शङ्करनारायणः</summary>
 
 12.2 Mayi etc. Those are considered by Me to be the best among the masters of Yoga, whose act of entering into (fixing the mind in) the Supreme Lordship is a spontaneous (unartificial) act of becoming one with Him. By this \[statement\] a solemn declaration is made \[by the Lord\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवं विज्ञप्त एकतरपक्षप्राधान्यप्रतिपादनार्थं  
+भगवानुवाच -
+
+मय्यावेश्य मनो ये मां नित्ययुक्ता उपासते ।  
+श्रद्धया परयोपेतास्ते मे युक्ततमा मताः ॥ २ ॥
+
+ते एवंविधा योगिनो युक्ततमाः निरतिशयसमाधिभाजो मम  
+मताः अभिप्रेताः । तानहं परमयोगिनो मन्ये, न अन्यानित्यर्थः । के ते  
+। ये मयि सकलवस्तुप्रकाशकानन्यप्रकाश्यचित्प्रकाशैकस्वभावे  
+मनः अन्तःकरणं आवेश्य तत्समापन्नं कृत्वा परया  
+समस्तसंशयादिविकल्पविच्छेदादत्युत्कृष्टया श्रद्धया  
+यथोक्तफलसंभावनया उपेताः समन्विताः सन्तो नित्ययुक्ताः  
+नित्यं स्थूलसूक्ष्मसर्वभावानुभवमयीषु तासु तासु अवस्थासु  
+यथोक्तसमाध्यवस्थिताः समुपासते स्वरूपप्रत्यवमर्शलक्षणया  
+निरुत्तरया भक्त्या सेवन्ते ॥ २ ॥
 </details>
 </details>
 
@@ -301,6 +347,17 @@ who worship Me always with unwavering faith and concentration; these are the ver
 12.2 मयि on Me; आवेश्य fixing; मनः the mind; ये who; माम् Me;
 नित्ययुक्ताः ever steadfast; उपासते worship; श्रद्धया with faith; परया
 supreme; उपेताः endowed; ते those; मे of Me; युक्ततमाः the best versed in Yoga; मताः (in My) opinion.Commentary Those devotees who fix their minds on Me in the Cosmi Form; the Supreme Lord and worship Me; ever harmonised and with intense and supreme faith; regarding Me as the Lord of all the masters of Yoga; who are free from attachment and other evil passions -- these; in My opinion; are the best versed in Yoga.They spend their days and nights in worshipping Me. They have no other thoughts except those,of Myself. They live for Me only. Therefore it is indeed proper to say that they are the best Yogins.Are not the others; those who contemplate the imperishable; formless; attributeless; alityless Supreme Brahman; the best of Yogins Listen now to what I have to say regarding them.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: Those who worship Me fixing their mind on Me, ever devoted, and endowed with supreme faith—them I regard as the best Yogins.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+Those who being constantly devoted, and possessed of the highest faith, worship me with a mind fixed on me, are deemed by me to be the most devoted.
 </details>
 </details>
 

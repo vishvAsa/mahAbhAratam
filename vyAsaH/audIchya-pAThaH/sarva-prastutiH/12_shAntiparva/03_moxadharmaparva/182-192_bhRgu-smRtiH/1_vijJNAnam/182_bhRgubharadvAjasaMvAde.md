@@ -29,6 +29,11 @@ title_full = "182 भरद्वाज और भृगुके संवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Whence has this universe consisting of mobile and immobile creatures been created? Whom does it go to when destruction sets in? Tell me this, O grandsire!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुतः सृष्टम् इदं विश्वं  
@@ -72,6 +77,11 @@ Where does it go when destroyed, tell me this O grandsire.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, by whom has this universe with its oceans, its firmament, its mountains, its clouds, its lands, its fire, and its wind, been created.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +159,11 @@ How did the elements come into being and how did the distinction into various ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How were all objects created?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीदृशो जीवतां जीवः क्व वा गच्छन्ति ये मृताः।  
@@ -191,6 +206,15 @@ Bhīṣma said:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whence this division into separate orders of existence? Whence are their purity and impurity, and the ordinances about virtue and vice? Of what kind is the life of living creatures? Where also do they go who die. Tell us everything about this and the other world.'
+
+"Bhishma said, 'In this connection is cited the old narrative of the sacred words that Bhrigu said in reply to the questions of Bharadwaja. Beholding the great Rishi Bhrigu blazing with energy and splendour, seated on the Kailasa summit, Bharadwaja addressed him in the following words.'
+
+"Bharadwaja said, 'By whom was this world with its ocean, its firmament, its mountains, its clouds, its lands, its fire, and its wind, created? How were all creatures first created? Whence this distinction of castes? Whence the purity and the impurity of (behaviour), and whence the ordinances about virtue and vice, for living creatures? Of what kind is the life of living creatures? Where do they go who die? It behoveth thee to tell me everything about this and the other world.' Thus addressed about his doubts by Bharadwaja, the illustrious and regenerate Rishi Bhrigu who resembled Brahma itself, replied unto him, saying these words.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -222,6 +246,11 @@ Now in this connection is cited an old narrative of the famed words of Bhṛgu w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhrigu said, 'There is a Primeval Being, known to the great Rishis, of the name of Manasa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +306,11 @@ How has the universe, with all its oceans, its firmament, its mountains, its clo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is without beginning and without end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं सृष्टानि भूतानि कथं वर्णविभक्तयः।  
@@ -303,6 +337,11 @@ How did the elements come into being and how did the distinction into various ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Divine Being is incapable of being penetrated by weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +414,11 @@ Thus, the great one was questioned by Bharadvāja regarding his doubts; the grea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is without decay and is Immortal. He is said to be Unmanifest. He is Eternal, Undecaying, and Unchangeable. Through Him are creatures born and through Him they die. He first created a Divine Being known by the name of Mahat. Mahat created Consciousness. That Divine Being created Space. That puissant Being is the holder of all created objects. From Space was born Water, and from Water were born Fire and Wind. Through the union of Fire and Wind was born the Earth. Self-born Manasa then created a divine Lotus pregnant with Energy. From that Lotus sprang Brahman, that Ocean of Veda. The Srutis say that as soon as born, that divine Being uttered the words, 'I am He!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +500,11 @@ It is said to be unmanifest, eternal, undecaying and unchanging. From it the ele
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this He came to be called by the name of Consciousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽसृजत् प्रथमं देवो महान्तं नाम नामतः।  
@@ -531,6 +580,11 @@ This concept is development of what is expressed in the Taittirīya āraṇyaka,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He has all created things for his body and He is their Creator. These five elements that we see are that Brahman of great energy. The mountains are his bones. The earth is his fat and flesh. The oceans are his blood. Space is his stomach. The Wind is his breath. Fire is his energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तेजोमयं दिव्यं पद्मं सृष्टं स्वयम्भुवा।  
@@ -600,6 +654,11 @@ Ahañkāra: translated as individuality. This is a peculiar term used in Hindu o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The rivers are his arteries and veins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैलास्तस्यास्थिसंज्ञास्तु मेदो मांसं च मेदिनी।  
@@ -637,6 +696,11 @@ The mountains are its bones[7], its fat and flesh is the soil, the oceans are it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Agni and Soma, otherwise called the Sun and the Moon, are called his eyes. The firmament above is his head. The earth is his two feet. The cardinal and subsidiary points of the horizon are his arms. Without doubt, He is incapable of being known and His Soul is inconceivable by even persons crowned with ascetic success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -696,6 +760,19 @@ The nebulous heights are its head, the earth its feet, and the directions the ar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Divine Being, who pervades the whole universe, is also known by the name of Ananta (Infinite). He lives in Consciousness, and is incapable of being known by persons of uncleansed souls. Asked by thee I have now told thee of Him who created Consciousness for evoking into existence all created objects, and from whom this universe has sprung.' [^g12_12_182_4_n1] [^g12_12_182_4_n2] [^g12_12_182_4_n3]
+
+[^g12_12_182_4_n1]: Manasa means 'appertaining to the mind,' or rather, the Will. Mahat literally means great.
+
+[^g12_12_182_4_n2]: Veda is here used in the sense of Knowledge and Power.
+
+[^g12_12_182_4_n3]: Sarvabhutatmakrit is explained by Nilakantha thus. He who is Sarvabhutatman is again bhutakrit. On the authority of the Srutis the commentator adds,--ye ete pancha akasadayodhatavo-dharana-karmanah sa eva Brahma.
+
+"Bharadwaja said, 'What is the extent of the firmament, of the points of the horizon, of the surface of this earth, and of the Wind?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +848,13 @@ Bharadvāja asked:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By telling me the truth, solve my doubts.'
+
+"Bhrigu said, 'The sky thou seest above is Infinite. It is the abode of persons crowned with ascetic success and of divine beings. It is delightful, and consists of various regions. Its limits cannot be ascertained. The Sun and the Moon cannot see, above or below, beyond the range of their own rays. There where the rays of the Sun and the Moon cannot reach are luminaries which are self-effulgent and which possess splendour like that of the Sun or the fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गगनस्य दिशां चैव भूतलस्यानिलस्य वा।  
@@ -845,6 +929,11 @@ This sky is limitless, served by siddhas and Caraṇas, it is delightful and con
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know this, O giver of honours, that possessed of far-famed splendour, even these last do not behold the limits of the firmament in consequence of the inaccessibility and infinity of those limits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वं गतेरधस्तात्तु चन्द्रादित्यौ न दृश्यतः।  
@@ -914,6 +1003,11 @@ Even the above [celestial bodies] of great luminosity do not illuminate the limi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This Space which the very gods cannot measure is fall of many blazing and self-luminous worlds each above the other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1006,6 +1100,11 @@ Beyond the nether-most region there is the water, and at the end of the watery w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beyond the limits of land are oceans of water. Beyond water is darkness. Beyond darkness is water again, and beyond the last is fire. Downwards, beyond the nether regions, is water. Beyond water is the region belonging to the great snakes. Beyond that is sky once more, and beyond the sky is water again. Even thus there is water and sky alternately without end. Even such are the limits of the Divinity represented by water. The very gods are unable to ascertain limits of fire and wind and water. The nature of fire, wind, water, and land, is like that of space. They are distinguished through want of true Knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमन्तं भगवतः प्रमाणं सलिलस्य च।  
@@ -1037,6 +1136,11 @@ Thus are the limits of the great substance of water. The celestial find it diffi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sages read in diverse scriptures the limits that have been declared of the three worlds and the ocean.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1071,6 +1175,11 @@ The nature of heat, gas, liquid and solid is actually like that of space, with t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who is there, however, that would set limits to what cannot be grasped by vision and what is inaccessible (in all its parts)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1112,6 +1221,11 @@ Sages read in diverse Śāstras about the limits that have have been proposed fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If even it becomes possible to ascertain the limits of the firmament which is the track of the gods and beings crowned with ascetic success, it can never be possible to set limits to that which is limitless and known by the name of the Infinite, to that which correspond with the name by which it is known, viz., what has been called the high-souled Manasa? When again His form is sometimes contracted and sometimes expanded, how can any one else except one that is equal to Him, be able to comprehend His limits?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1194,6 +1308,13 @@ When again its great form is sometimes contracted and sometimes expanded, how ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From the Lotus (of which I have already spoken) was first created the Omniscient lord, Brahman, endued with form, of essence comprised of Righteousness, and the Creator of all mobile and immobile things. [^g12_12_182_6_n1]
+
+[^g12_12_182_6_n1]: The word Devah here is evidently used in the sense of luminous or shining ones and not in that of gods or deities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुष्करतः सृष्टः सर्वज्ञो मूर्तिमान् प्रभुः।  
@@ -1236,6 +1357,13 @@ From that lotus-like form[8] emerged the all-knowing primal being- Brahmā the e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bharadwaja said, 'If Brahman sprang from the Lotus, then it is the Lotus that should be regarded as the First-born and not Brahman. Why, however, is Brahma said to be the first? Do thou remove that doubt of mine.'
+
+"Bhrigu said, 'The Earth it is that is called the Lotus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्कराद् यदि सम्भूतो ज्येष्ठं भवति पुष्करम्।  
@@ -1273,6 +1401,11 @@ Bharadvāja asked: “If the lotus-like form emerged first, then that become pri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was created for giving a seat unto that form of Manasa which became Brahman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानसस्येह या मूर्तिर्ब्रह्मत्वं समुपागता।  
@@ -1304,6 +1437,11 @@ A form of Mānasa became Brahmā. The lotus like form is the solid element which
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reaching up to heaven itself, the Sumeru became the pericarp of the Lotus. Remaining within it, the puissant Lord of the Universe created all the worlds.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

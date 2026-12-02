@@ -53,6 +53,11 @@ title = "26 अमी च"
 
 11.26 11.27 All these sons of Dhrtarastra like Duryodhana and others like Bhisma, Drona, and Suta's son Karna together with the hosts of monarchs on their side and also the leading warriors on our side, are hastening to their destruction; they enter Your fearful mouths with terrible fangs; some, caught between the teeth are seen with their heads crushed to powder.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'All these scions of Dhṛitarāshtra, along with the bands who rule earth, Bhīshma and Droṇa and the yon Driver's son Karṇa, as well our warrior-chiefs,
+</details>
 </details>
 
 </div>
@@ -123,11 +128,28 @@ Moreover,
 धृष्टद्युम्नप्रभृतिर्योधमुख्यैस्त्वां विशन्तीत्यन्वयः।
 </details>
 
+
 <details><summary>रामरायः - २६</summary>
 
 अमी चेति। अमी सर्वे च धृतराष्ट्रस्य पुत्राः अवनिपालसङ्घैः सहैव दंष्ट्राकरालानि भयानकानि ते वक्त्राणि त्वरमाणाःसन्त एव विशन्ति। तथा असौ भीष्मो द्रोणः सूतपुत्रश्चैते अस्मदीयैरपि योधमुख्यैः सह दंष्ट्राकरालानि भयानकानि ते वक्त्राणि त्वरमाणा विशन्ति॥२६॥
 
 [[५३४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And all these sons of Dhṛitarâshṭra, with hosts of princes, Bhîshma, Droṇa and that son (Karṇa) of a charioteer, with the warrior chiefs of ours, enter hurrying into Thy mouth, terrible with tusks and fearful to behold. Some are found sticking in the gaps betwixt the teeth with their heads crushed to powder.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अमी चेति चतुर्भिः । चकारस्य सर्वपदेन संबन्धः । अमी पुरोदृश्यमाना धृतराष्ट्रस्य पुत्रा दुर्योधनादयः सर्वे चावनिपालसङ्घैः सहैव त्वा त्वां विशन्ति । विशधातोश्त्रापि संबन्धः । भीष्मो द्रोणस्तथासौ सूतपुत्रः कर्णश्चास्मदीयैरपि योधमुख्यैः द्रुपदधृष्टद्युम्नादिभिः सह ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अमी इति । अवनिं पालयन्तीत्यवनिपालाः जयद्रथादयः, तेषां संघैः सहामी च धृतराष्ट्रस्य पुत्रा दुर्योधनादयः सर्वे, तथा भीष्मो द्रोणश्च सूतपुत्रः कर्णश्च शिखण्डिधृष्टद्युम्नप्रभृतिभिः अस्मदीयैः सहैव तव वक्त्राणि विशन्तीत्युत्तरेणान्वयः ।  
+भगवद्रूपस्य पश्यद्भयंकरत्वे हेत्वन्तरमाह—
 </details>
 </details>
 
@@ -145,6 +167,11 @@ Moreover,
 
 ॥11.26॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And these sons of Dhritarashtra, all with the multitudes of princes of earth, Bhishma, Drona and this Karna also along with the foremost warriors on our side too
+</details>
 </details>
 
 </div>
@@ -160,6 +187,14 @@ Moreover,
 <details><summary>शङ्करनारायणः</summary>
 
 11.26 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अमी सर्वे धृतराष्ट्रस्य पुत्राः  
+सर्वैः सहैवावनिपालसंघैः ।  
+भीष्मो द्रोणः सूतपुत्रस्तथासौ  
+सहास्मदीयैरपि योधमुख्यैः ॥ २६ ॥
 </details>
 </details>
 
@@ -240,6 +275,16 @@ together with the chief warriors of ours too;
 भीष्मः Bhishma; द्रोणः Drona; सूतपुत्रः Karana; तथा also; असौ this; सह
 with; अस्मदीयैः with (those) of ours; अपि also; योधमुख्यैः (with)
 warrior chiefs.Commentary Karna; though he was the son of Kunti; the mother of the Pandavas; was brought up by a charioteer and hence came to be regarded as his son.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All those sons of Dhritarāshtra along with hosts of kings, Bhishma, Drona, as also that charioteer's son (Karna) together with the principal warriors on our side, are entering in a rush into Your terrible jaws fearful with teeth; some are seen sticking in the interstices of the teeth with their heads smashed.
+</details>
+
+<details><summary>Telang</summary>
+
+And all these sons of Dhritarâshtra, together with all the bands of kings, and Bhîshma and Drona, and this charioteer's son likewise, together with our principal warriors also, are rapidly entering your mouths, fearful and horrific by (reason of your) jaws.
 </details>
 </details>
 

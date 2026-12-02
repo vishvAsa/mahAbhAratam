@@ -31,6 +31,11 @@ title_full = "153 क्रोधवश नामक राक्षसोंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Having reached that spot, Bhimasena saw in the vicinity of the Kailasa cliff, that beautiful lotus lake surrounded by lovely woods, and guarded by the Rakshasas. And it sprang from the cascades contiguous to the abode of Kuvera.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा नलिनीं रम्यां राक्षसैरभिरक्षिताम्।  
@@ -92,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was beautiful to behold, and was furnished with a wide-spreading shade and abounded in various trees and creepers and was covered with green lilies. And this unearthly lake was filled with golden lotuses, and swarmed with diverse species of birds. And its banks were beautiful and devoid of mud. And situated on the rocky elevation this expanse of excellent water was exceedingly fair. And it was the wonder of the world and healthful and of romantic sight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीवरम्यां सुजलां जातां पर्वतसानुषु।  
@@ -111,6 +121,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that lake the son of Kunti saw, the water of ambrosial taste and cool and light and clear and fresh; and the Pandava drank of it profusely.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +153,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that unearthly receptacle of waters was covered with celestial Saugandhika lotuses, and was also spread over with beautiful variegated golden lotuses of excellent fragrance having graceful stalks of lapis lazulis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And swayed by swans and Karandavas, these lotuses were scattering fresh farina. And this lake was the sporting region of the high-souled Kuvera, the king of the Yakshas. And it was held in high regard by the Gandharvas the Apsaras and the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आक्रीडं राजराजस्य कुबेरस्य महात्मनः।  
@@ -200,6 +225,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was frequented by the celestial sages and the Yakshas and the Kimpurushas and the Rakshasas and the Kinnaras; and it was well-protected by Kuvera.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेवितामृषिभिर्दिव्यैर्यक्षैः किम्पुरुषैस्तथा ।  
@@ -220,6 +250,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as soon as he beheld that river and that unearthly lake, Kunti's son, Bhimasena of mighty strength became exceedingly delighted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां च दृष्ट्वैव कौन्तेयो भीमसेनो महाबलः।  
@@ -239,6 +274,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And agreeably to the mandate of their king, hundreds and thousands of Rakshasas, named Krodhavasas, were guarding that lake, wearing uniforms and armed with various weapons. And as that repressor of foes, Kunti's son, the heroic Bhima of dreadful prowess, clad in deer-skins and wearing golden armlets and equipped with weapons and girding his sword on, was fearlessly proceeding, with the view of gathering the lotus, those (Rakshasas) saw him and immediately began to address each other, shouting forth, 'It behoveth you to enquire for the errand on which this foremost of men, clad in deer skins, and equipped with arms, hath come.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +344,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then they all approached the effulgent Vrikodara of mighty arms and asked, 'Who art thou? Thou shouldst answer our questions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वे महाबाहुं समासाद्य वृकोदरम्।  
@@ -323,6 +368,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We see thee in the guise of an ascetic and yet armed with weapons. O thou of mighty intelligence, do thou unfold unto us the object with which thou hast come (hither)."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

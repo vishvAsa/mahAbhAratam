@@ -37,6 +37,13 @@ title_full = "214 अर्जुनका पूर्वदिशाके त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Arjuna-vanavasa Parva continued)
+
+"Vaisampayana said, 'Then the son of the wielder of the thunderbolt narrated everything unto those Brahmanas (residing with him there), set out for the breast of Himavat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथयित्वा च तत् सर्वं ब्राह्मणेभ्यः स भारत।  
@@ -62,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arriving at the spot called Agastyavata, he next went to Vasishtha's peak. Thence the son of Kunti proceeded to the peak of Bhrigu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगस्त्यवटमासाद्य वसिष्ठस्य च पर्वतम्।  
@@ -83,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 भृगुतुङ्गे तुङ्गनाथ इति प्रसिद्धे ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृतवाञ्छौचमात्मन इत्यत्र शुचिरग्निः तत्सम्बन्धि कर्म शौचं यज्ञमिति यावत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Purifying himself with ablutions and other rites there, that foremost of the Kurus gave away unto Brahmanas many thousands of cows and many houses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +139,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thence that best of men proceeded to the sacred asylum called Hiranyavindu. Performing his ablutions there, that foremost of the sons of Pandu saw many holy regions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +171,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Descending from those heights that chief of men, O Bharata, accompanied by the Brahmanas, journeyed towards the east, desiring to behold the regions that lay in that direction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवतीर्य नरश्रेष्ठो ब्राह्मणैः सह भारत।  
@@ -165,6 +197,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That foremost one of Kuru's race saw many regions of sacred waters one after another. And beholding in the forest of Naimisha the delightful river Utpalini (full of lotuses) and the Nanda and the Apara Nanda, the far-famed Kausiki, and the mighty rivers Gaya and Ganga, and all the regions of sacred water, he purified himself, O Bharata, (with the usual rites), and gave away many cows unto Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +250,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever regions of sacred waters and whatever other holy palaces there were in Vanga and Kalinga, Arjuna visited all of them. Seeing them all and performing proper ceremonies, he gave away much wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गवङ्गकलिङ्गेषु यानि तीर्थानि कानिचित्।  
@@ -233,6 +275,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O Bharata, all those Brahmanas following the son of Pandu, bade him farewell at the gate of the kingdom of Kalinga and desisted from proceeding with him any further.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +307,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The brave Dhananjaya, the son of Kunti, obtaining their leave, went towards the ocean, accompanied by only a few attendants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु तैरभ्यनुज्ञातः कुन्तीपुत्रो धनंजयः।  
@@ -280,6 +332,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Crossing the country of the Kalingas, the mighty one proceeded, seeing on his way diverse countries and sacred spots and diverse delightful mansions and houses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कलिङ्गानतिक्रम्य देशानायतनानि च।  
@@ -299,6 +356,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the Mahendra mountain adorned with the ascetics (residing there), he went to Manipura, proceeding slowly along the sea-shore.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +402,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding all the sacred waters and other holy places in that province, the strong-armed son of Pandu at last went, O king, to the virtuous Chitravahana, the ruler of Manipura. The king of Manipura had a daughter of great beauty named Chitrangada. And it so happened that Arjuna beheld her in her father's palace roving at pleasure. Beholding the handsome daughter of Chitravahana, Arjuna desired to possess her. Going unto the king (her father), he represented unto him what he sought.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मणिपूरेश्वरं राजन् धर्मज्ञं चित्रवाहनम्।  
@@ -366,6 +433,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He said. 'Give away unto me thy daughter, O king!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां ददर्श पुरे तस्मिन् विचरन्तीं यदृच्छया।  
@@ -391,6 +463,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am an illustrious Kshatriya's son.' Hearing this, the king asked him, 'Whose son art thou?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिगम्य च राजानमवदत् स्वं प्रयोजनम्।  
@@ -411,6 +488,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arjuna replied, 'I am Dhananjaya, the son of Pandu and Kunti.' The king, hearing this, spoke unto him these words in sweet accents, 'There was in our race a king of the name of Prabhanjana, who was childless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा त्वब्रवीद् राजा कस्य पुत्रोऽसि नाम किम्।  
@@ -430,6 +512,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To obtain a child, he underwent severe ascetic penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +540,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By his severe asceticism, O Partha, he gratified that god of gods, Mahadeva, the husband of Uma, that supreme Lord holding (the mighty bow called) Pinaka. The illustrious Lord granted him the boon that each successive descendant of his race should have one child only. In consequence of that boon only one child is born unto every successive descendant of this race. All my ancestors (one after another) had each a male child. I, however, have only a daughter to perpetuate my race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपुत्रः प्रसवेनार्थी तपस्तेपे स उत्तमम्।  
@@ -473,6 +565,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 ईश्वरस्तोषितः पार्थ देवदेवः उमापतिः।  
 स तस्मै भघवान्प्रादादेकैकं प्रसवं कुले॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रसवेनार्थी इत्यत्र प्रसवेन सन्तानेन अर्थी प्रयोजनवान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -484,6 +581,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O bull amongst men, I ever look upon this daughter of mine as my son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +599,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘इस कारण हमारे इस कुलमें सदासे एक-एक संतान ही होती चली आ रही है। मेरे अन्य सभी पूर्वजोंके तो पुत्र होते आये हैं, परंतु मेरे यह एक कन्या ही हुई है। यही इस कुलकी परम्पराको चलानेवाली है। अतः भरतश्रेष्ठ! इसके प्रति मेरी यही भावना रहती है कि ‘यह मेरा पुत्र है’॥२२-२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एकप्रसवजं कुल इत्यत्र एकः प्रसवः सन्तानः जः जायमानो यस्मात् तदिति वरस्य विशेषणम् । एकप्रसवजं २एकप्रसवोत्पादकमित्यर्थः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -508,6 +615,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull of Bharata's race, I have duly made her a Putrika. Therefore, one amongst the sons that may be begotten upon her by thee, O Bharata, shall be the perpetuator of my race. That son is the dower for which I may give away my daughter. O son of Pandu, if them choosest, thou canst take her upon this understanding.' Hearing these words of the king, Arjuna accepted them all, saying, 'So be it.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +640,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 शुल्कं मौल्यम् । अद्यापि पुत्रिकापुत्रस्यैव राज्यमिति दक्षिणकेरलेष्वाचारो दृश्यते ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुत्रिका हेति विधिना इत्यत्र ‘पुत्रिका ह पुत्र’ इति श्रुत्युक्तन्यायेनेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -537,6 +654,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Taking Chitravahana's daughter (as his wife), the son of Kunti resided in that city for three years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,6 +684,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Chitrangada at last gave birth to a son, Arjuna embraced that handsome princess affectionately. And taking leave of the king (her father), he set out on his wanderings again.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

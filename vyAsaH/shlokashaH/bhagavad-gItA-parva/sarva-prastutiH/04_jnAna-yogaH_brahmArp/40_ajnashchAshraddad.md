@@ -40,6 +40,11 @@ title = "40 अज्ञश्चाश्रद्दधानश्च"
 
 4.40 'The ignorant,' i.e., one devoid of knowledge received through instruction, 'the faithless' or one who has no faith in developing this knowledge taught to him, i.e., who does not strive to progress ickly, and 'the doubting one,' i.e., one who is full of doubts in regard to the knowledge taught - such persons perish, are lost. When this knowledge taught to him about the real nature of the self is doubted, then he loses this material world as also the next world. The meaning is that the ends of man, such as Dharma, Artha and Karma which constitute the material ends or fulfilments, are not achieved by such a doubting one. How then can man's supreme end, release be achieved by such a doubting one; For all the ends of human life can be achieved through the actions which are prescribed by the Sastras, but their performance reires the firm conviction that the self is different from the body. Therefore, even a little happiness does not come to the person who has a doubting mind concerning the self.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The ignorant, non-earnest, skeptic-minded, perishes. To the skeptic-minded, this world is not, nor the other, nor happiness.'
+</details>
 </details>
 
 </div>
@@ -134,6 +139,7 @@ Therefore one should not entertain doubt. Why;
 पापीयानित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ४०</summary>
 
 अज्ञ इति। चकारादज्ञत्वादीनां त्रयाणां पृथक्पृथग् विनाशहेतुत्वं सिद्धम्। यः सुतरामात्मानं न वेत्ति सः अज्ञः, यस्तु गुरुणा तत्त्वे उक्ते सत्यपि न तत्र विश्वासवान् सः अश्रद्धधानः। सच्चिदानन्द आत्मेति गुरुणोच्यते, नैतद् युक्तम् , मम दुःखित्वादेरनुभव- सिद्धत्वादिति मन्यतेऽयमश्रद्धधानः। एवं गुरुवाक्यमिव शास्त्रमपि नायं विश्वसिति, किं त्वप्रमाणमेव मन्यते। अथ संशयात्मा तु— किमात्मा गुरुवेदान्तोक्तविधया सच्चिदानन्दब्रह्माभिन्नः? किं वा तर्काद्युक्तरीत्या ईश्वराद्भिन्नः? किं वा बौद्धाद्युक्तरीत्या देहादिरेवात्मा? इत्याद्याकारकसंशयवान्। अयं हि अज्ञाश्रद्धधानाभ्यामप्यतीव पापिष्ठ इत्याह— सर्वेषामिति। सर्वेषां मध्ये इत्यर्थः। संशयात्मनः यथा आत्मनि संशयः तथा सर्वत्रापि संशय एव, तस्य संशयैकस्वभावत्वात्। तथा च पुत्रेष्ट्यादिना पुत्रादयः सिद्ध्येयुर्वा न वा इति सन्दिहानः पुरुषः पुत्रेष्ट्यादिकं नैव करोतीति न तस्य मनुष्यलोकफलसिद्धिः। एवं ज्योतिष्टोमेन स्वर्गो भवेद्वा न वेति सन्दिहानः ज्योतिष्टोमं नैव करोतीति न तस्य परलोकफलसिद्धिः। एवं स्रक्चन्दनादिधारणेन मम सुखं स्याद्वा न वेति सन्दिहानः स्रक्चन्दनादिधारणं नैव करोतीति न तस्य सुखसिद्धिः। 
@@ -141,6 +147,23 @@ Therefore one should not entertain doubt. Why;
 यद्वा इहलोकोऽस्ति वा न वा? परलोकोऽस्ति वा न वा? सुखमस्ति वा न वेत्येवं सन्दिहानस्य नेहलोकादयः सिद्ध्यन्ति, निश्चयपूर्वकत्वात् सिद्धेः। न चेहलोकास्तित्वसंशयः कथमुदेतुमर्हतीति वाच्यम् , शून्यवादिमते प्रपञ्चस्य स्वरूपापलापदर्शनात् , अन्यत्र तत्सत्यत्वदर्शनाच्च तत्रापि संशयोत्पत्तिसम्भवात्॥४०॥
 
 [[२५६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The ignorant, the faithless, and one of doubting self, is ruined. There is neither this world, nor the other, nor happiness, for one of doubting self.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अज्ञश्चेति । यस्तु सर्वाणि कर्माणि मोक्षार्थं संन्यस्य मोक्षकारणे श्रवणादौ तत्कारणे गुरुशुश्रूषाशमदमतितिक्षातत्परत्वादौ च प्रयत्नमकृत्यात्मज्ञानं न संपादयति स एवात्र मोक्षशास्त्रे अज्ञ इत्युच्यते । सच यस्य तु संन्यासे वेदान्तश्रवणादौ गुरौ च मोक्षे च ज्ञानान्मोक्ष इत्यस्मिन्नर्थे चाविश्वासो भवति सोऽश्रद्दधानः श्रद्धाशून्यश्च संशयात्मा च ‘अपाम सोमममृता अभूम’, ‘दक्षिणावन्तो ऽमृतं भजन्ते’ इत्यादिवाक्यैः कर्मणो मुक्तिहेतुत्वं प्रतिपाद्यते । ‘तरति शोकमात्मवित्’, ‘ज्ञानादेव तु कैवल्यन्’, ‘कर्मणा बध्यते जन्तुर्विद्यया तु विमुच्यते’ इत्यादिश्रुतिस्मृतिवाक्यैर्ज्ञानेन मुक्तिरिति प्रतिपाद्यते । ततः कर्मणा वा ज्ञानेन वा मुक्तिरिति संशय आत्मनि चित्ते यस्य स संशयात्मा सम्यगधीतशास्त्रोऽपि यः संशयग्रहग्रस्तः स चापि विनश्यति ज्ञानफलाद्द्रश्यति न कदापि मुक्तिं प्राप्नोतीत्यर्थः । एवं त्रयाणामपि ज्ञानशून्यानां मुक्त्यभावं प्रतिपाद्य तत्र दोषाधिक्यात्संशयालुं विशेषयति—नायमिति । संशयात्मनः पापिष्ठस्य मुक्तिरेव नास्तीति न किंतु भाविजन्मन्ययं लोको मानुषोऽपि नास्ति, न परः स्वर्गोपिच नास्ति, पुंसः संशय एव महापापसमुद्भवः सर्वानर्थस्य च बीजम्, तत इदमवश्यं कर्तव्यमनेन तरिष्यामीति कर्मणि वैदिके सर्वत्र च श्रद्धाऽसंभवात् श्रद्धावैधुर्येण कृतानां कर्मणां स्वफलदानसामर्थ्यासम्भवात्तत्तल्लोकप्राप्त्यभावोपपत्तेः । नच विषयसुखमप्यस्ति तादृशस्य त्वाहारादावपि संशयसंभवात्ततः संशयात्मा नरलोकपरलोकयोस्तत्सुखस्य च दूरीभवतीत्यर्थः । एतेन मुमुक्षोर्यतः प्रयत्नेनात्मज्ञत्वं संन्यासगुरुवेदान्तश्रवणादिषु श्रद्धावत्त्वं सर्वत्र निःसंशयवत्त्वं च संपादनीयमिति सूचितं भवति ।  
+तर्ह्येवमनर्थहेतोः संशयस्य निःशेषनिवृत्तिः कथं सिद्ध्यतीत्याकाङ्क्षायां श्रुतियुक्तिसमुत्पन्नब्रह्मात्मैकत्वविज्ञानेनैव तस्य विच्छित्तिर्नान्यथेति सूचयितुं परावरैकत्वविज्ञानविच्छिन्नसर्वसंशयत्वादेव ब्रह्मवित्कर्मभिर्न निबध्यत इति प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अज्ञ इति । श्रुत्याचार्यमुखतः शास्त्रार्थं न जानातीत्यज्ञः, स च, श्रुत्याचार्यमुखतः शास्त्रार्थज्ञाने जाते ऽपि तत्पुरुषार्थोपयोगीत्यास्तिक्यबुद्ध्यभावादश्रद्दधानश्च, प्रमादतः श्रद्धायां जातायामपि तत्फलं कैवल्यं सिध्येद्वा न वेति संशयपदं प्राप्त आत्मा ऽन्तःकरणं यस्य संशयात्मा च, विनश्यति पुरुषार्थात् च्यवत इत्यर्थः । अज्ञाश्रद्दधानयोः तुल्यः संशयात्मेति तत्राह— नेति । अज्ञाश्रद्दधानयोरामुष्मिकसुखाभावे ऽप्यैहिकसुखसंभवात् न तयोः तुल्यः संशयात्मा, यतः संशयात्मनो नायं लोको ऽस्ति धनार्जनतो विवाहाद्यसिद्धेः, तथा न परलोकः तत्साधनीभूतधर्मानिष्पत्तेः । सर्वत्र संशयितृत्वेन न हि तस्यैहिकामुष्मिकसुखगन्धो ऽप्यस्ति । अतस्तेभ्यः संशयात्मैव पापिष्ठतम इत्यर्थः ।  
+अध्यायद्वयोक्तनिष्ठाद्वयमुपसंहरति—
 </details>
 </details>
 
@@ -158,6 +181,11 @@ Therefore one should not entertain doubt. Why;
 
 ॥4.40॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He perishes who is ignorant and is destitute of faith and full of doubt; for him who is doubting, there is neither this world nor the other, nor happiness.
+</details>
 </details>
 
 </div>
@@ -173,6 +201,23 @@ Therefore one should not entertain doubt. Why;
 <details><summary>शङ्करनारायणः</summary>
 
 4.39-40 Sraddhavan etc. Ajnah etc. Here the idea of the passage is this : The incoming of faith and the performance of activities intending this \[knowledge\], both spring up soon no doubt, if one, being a believer, entertains no doubt. Therefore, one should remain being favoured by the preceptors and the scriptures, and not entertaining any doubt. For, the doubt is a destroyer of everything \[good\]. Indeed a person with doubt knows nothing, because he does not have faith. Hence one should remain without doubt. The subject matter that has been elaborated in this entire chapter is now summarised by a pair of the \[following\] verses :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अज्ञश्चाश्रद्दधानश्च संशयात्मा विनस्यति ।  
+नायं लोकोऽस्ति न परो न सुखं संशयात्मनः ॥ ४० ॥
+
+अज्ञः ज्ञानरहितो नश्यति परापरफलप्राप्त्यभावात् संसार  
+एव निमज्जति । कीदृशः स विनश्यति । अश्रद्दधानः यः  
+परमेश्वरानुग्रहाद्विना न किञ्चित् श्रद्दधाति सम्भावयति यतः  
+श्रद्धाविरहात् संशयात्मा सर्वत्र निश्चयप्रतिपत्त्यभावात्  
+सन्देहमयबुद्धिः । अतश्च तहाविधस्य सर्वत्र सन्दिग्धबुद्धेः  
+नायं दृष्ट एव लोकोऽस्ति, नच परः स्वर्गापवर्गलक्षणोऽदृष्टः ।  
+ततश्च सुखमपि तस्य नास्ति । संशयितस्य हि वैद्यादिना आप्तेन उक्ते  
+व्याध्यादिप्रतीकारहेतौ भेषजादौ  
+सन्दिह्यमानमतेर्व्याध्यादिनाशाभावादयमेव लोको नास्ति, कुतः  
+परः, सुखं वा लोकद्वयोपभोग्यमिष्टफलं भविष्यति ॥ ४० ॥
 </details>
 </details>
 
@@ -255,6 +300,16 @@ there is neither this world nor the other, nor happiness for the doubting.
 संशयात्मा the doubting self; विनश्यति goes to destruction; न not; अयम्
 this; लोकः world; अस्ति is; न not; परः the next; न not; सुखम् happiness;
 संशयात्मनः for the doubting self.Commentary The ignorant one who has no knowledge of the Self. The man without faith one who has no faith in his own self; in the scriptures and the teachings of his Guru.A man of doubting mind is the most sinful of all. His condition is very deplorable. He is full of doubts as regards the next world. He does not rejoice in this world also; as he is very suspicious. He has no happiness.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who is ignorant, wanting in faith, and of a doubting mind is ruined; for the doubting man there is neither this nor the other world, nor happiness.
+</details>
+
+<details><summary>Telang</summary>
+
+He who is ignorant and devoid of faith, and whose self is full of misgivings, is ruined. Not this world, not the next, nor happiness, is for him whose self is full of misgivings.
 </details>
 </details>
 

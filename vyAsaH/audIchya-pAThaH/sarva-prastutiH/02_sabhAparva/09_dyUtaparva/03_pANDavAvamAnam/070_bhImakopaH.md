@@ -99,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And every one present in that assembly became curious to hear what Arjuna, the son of Pandu never defeated in battle, and what Bhimasena, and what the twins also would say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिष्ठत्वयं प्रश्न उदारसत्त्वे  
@@ -130,6 +135,11 @@ _दुर्योधन बोला—_ द्रौपदी! तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 4–5)</summary>
+
+And when that busy hum of many voices became still, Bhimasena, waving his strong and well-formed arms smeared with sandalpaste spake these words,--'If this high-souled king Yudhishthira the just, who is our eldest brother, had not been our lord, we would never have forgiven the Kuru race (for all this).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनीश्वरं विब्रुवन्त्वार्यमध्ये  
@@ -141,6 +151,11 @@ _दुर्योधन बोला—_ द्रौपदी! तुम्�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पांचालि! इन श्रेष्ठ राजाओंके बीच ये लोग यह स्पष्ट कह दें कि युधिष्ठिरको तुम्हें दाँवपर रखनेका कोई अधिकार नहीं था। सभी पाण्डव मिलकर धर्मराज युधिष्ठिरको झूठा ठहरा दें। फिर पांचालि! तुम दास्यभावसे मुक्त कर दी जाओगी॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनीश्वरम् इत्यत्र राज्यस्य ईश्वरो न भवतीत्यनीश्वरः तम् ।
 </details>
 </details>
 
@@ -178,6 +193,11 @@ _दुर्योधन बोला—_ द्रौपदी! तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is the lord of all our religious and ascetic merits, the lord of even our lives. If he regardeth himself as won, we too have all been won.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे हीमे कौरवेयाः सभायां  
@@ -213,6 +233,11 @@ _दुर्योधन बोला—_ द्रौपदी! तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If this were not so, who is there amongst creatures touching the earth with their feet and mortal, that would escape from me with his life after having touched those locks of the princess of Panchala? Behold these mighty, well-formed arms of mine, even like maces of iron.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सभ्याः कुरुराजस्य तस्य  
@@ -241,6 +266,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 8–15)</summary>
+
+Having once come within them, even he of a hundred sacrifices is incapable of effecting an escape.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +420,12 @@ _भीमसेनने कहा—_ यदि ये महामना ध�
 
 नन्वजितेनापि त्वया किं स्यात्तत्राह न हीत्यादि ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न हि मुच्येत सञ्जीवन् इत्यत्र पाञ्चाल्याः इमान् मूर्धजान् उपस्पृशन् अयं दुःशासनः मे पदा पादेन भूमिमुपस्पृशन् पादघातेन भूमौ निपातित इत्यर्थः । जीवन्न मुच्यते हि । सत्यधर्मान् परामृश्य मुच्येत ।  
+एवमुक्त्वा इत्यत्र विस्फुरन्तं ओष्ठविस्फुरणं कुर्वन्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -399,6 +435,11 @@ _भीमसेनने कहा—_ यदि ये महामना ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bound by the ties of virtue and the reverence that is due to our eldest brother, and repeatedly urged by Arjuna to remain silent, I am not doing anything terrible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +472,11 @@ _भीमसेनने कहा—_ यदि ये महामना ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If however, I am once commanded by king Yudhishthira the just, I would slay these wretched sons of Dhritarashtra, making slaps do the work of swords, like a lion slaying a number of little animals."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजनिसृष्टस्तु सिंहः क्षुद्रमृगानिव ।  
@@ -460,6 +506,11 @@ _भीमसेनने कहा—_ यदि ये महामना ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Unto Bhima who had spoken these words Bhishma and Drona and Vidura said, 'Forbear, O Bhima. Everything is possible with thee.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

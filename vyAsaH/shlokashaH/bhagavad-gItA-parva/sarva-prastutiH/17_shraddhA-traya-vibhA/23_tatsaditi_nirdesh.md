@@ -42,6 +42,11 @@ title = "23 तत्सदिति निर्देशो"
 
 17.23 Here Brahman means the Veda. It is the secondary meaning of the expression, especially of the ritualistic portion of the Veda. The three-fold expression Om Tat Sat is connected with the Brahman or the Veda. Sacrifices and similar rituals are prescribed in the Vedas. These expressions Om Tat Sat are used in these Vedic rites. The connection of Om is that it should be invariably used at the commencement of the recitation of Vedic hymns. The syllable Tat and Sat indicate that these rituals are worthy of honour. The Brahmanas are those who are to preserve Vedic study as also the Vedas and the sacrificial rites ordained in them. All these were created by Me in the past. Sri Krsna elaborates in the next verses the nature of the connection of these syllables with the Vedic rituals, beginning first with Om.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Brahm's denomination is declared as triple: 'OM, TAT (and) SAT.' Conjoined with it were, of old, Brāhmaṇas, Vedas and Yajñas created.'
+</details>
 </details>
 
 </div>
@@ -139,6 +144,7 @@ Prajapati.\]-this is said by way of eulogizing the designation.
 निर्देश इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २३</summary>
 
 ओमिति। साद्गुण्यं सद्गुणत्वं, गुणवत्तातिशय इति यावत्। ब्रह्मणः ‘ॐ तत् सदि’ति त्रिविधो निर्देशः स्मृतः। पुरा तेन ब्राह्मणा वेदाश्च यज्ञाश्च विहिताः। निर्देशो नाम। यद्वा निर्दिशनम्। कस्य निर्देशः? अत आह— नामनिर्देश इति। त्रिविधो नामनिर्देशः ब्रह्मणः स्मृत इति। ब्रह्मणस्त्रिविधं नाम निर्दिष्टमित्यर्थः। क्वेत्यत आह— वेदान्तेष्विति। कैरित्यत आह— ब्रह्मविद्भिरिति। ब्रह्मणः परमात्मनः, ओमिति, तदिति, सदिति च नामत्रयनिर्देशः शास्त्रप्रसिद्ध इत्यर्थः। ‘ओमित्येकाक्षरं ब्रह्म’ ‘तत्त्वमसि’ ‘सच्चिदानन्दं ब्रह्म’ इत्यादिशास्त्रादिति भावः। 
@@ -146,6 +152,23 @@ Prajapati.\]-this is said by way of eulogizing the designation.
 यद्यपि चिदानन्दात्मादिनिर्देशान्तराण्यपि ब्रह्मणः सन्ति। तथापि प्रकृतोपयोगात् प्रधानत्वाच्च नामत्रयनिर्देश एवेह गृहीत इति बोध्यम्। प्रकृतोपयोगित्वं चानुपदमेव दर्शयिष्यति। नामत्रयनिर्देशस्य नामरूपादिविहीनस्यापि ब्रह्मणः कल्पितमिदं नामनिर्देश- त्रयमिति बोध्यम्। ब्राह्मणा इति। ननु ब्रह्मणैव सृष्टा ब्राह्मणादयः, न तु निर्देशेनेति चेत्? सत्यम्। ब्रह्मणा हि मायाविनेश्वरेण ॐ तत्सदिति निर्देशपूर्वकं ब्राह्मणादीनां सृष्टत्वात् तथोक्तिरिति। 
 
 यत्तु रामानुजः— ब्रह्मणो वेदस्येति वैदिककर्मण इत्यर्थ इति, तेन निर्देशेन युक्ता ब्राह्मणादयो मया पुरा विहिता इति च। तदयुक्तम् , परब्रह्मवाचिनो ब्रह्मशब्दस्य वेदपरत्वासम्भवात् तस्य च वैदिककर्मपरत्वस्य लाक्षणिकत्वेनायुक्तत्वाच्च। ॐ तत्सदिति त्रिविध-शब्दाभिलप्यत्वाभावाच्च वेदवैदिककर्मणोः। न च - ॐ तत् सदिति त्रिविधः शब्दो वैदिककर्मान्वयी भवतीति - वाच्यम् ; अन्वयीति मूलाद्बहिः पदकल्पनस्याप्रमाणत्वात्। किञ्च ब्राह्मणानां वेदानां यज्ञानां च वैदिककर्मणां त्रयाणामपि तन्निर्देशयुक्तत्वस्य ब्राह्मणास्तेनेति वाक् येन प्रोक्तत्वे सति वैदिकं कर्म तन्निर्देशयुक्तमिति पूर्ववाक् येन कथनं व्यर्थं पौनरुक्त्यावहं च। तेन विहिता इति साक्षाच्छ्रूयमाणं तच्छब्दनिष्ठं कर्तृत्वं परित्यज्य तच्छब्दार्थस्याप्राधान्यं कल्पयित्वा मयैवेति कर्त्रन्तराध्याहारोऽप्ययुक्त एव। श्रुतहानाश्रुतकल्पनयोर्दुष्टत्वात्॥२३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"OM, TAT, SAT": this has been taught to be the triple designation of Brahmanfootnote{When a sacrificial rite or the like is found defective, it will be perfected on the utterance of one of the three designations.—A.}. By that were created of oldfootnote{At the beginning of creation by the Prajâpati.—A.} the brâhmaṇas and the Vedas and the sacrifices.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ओमिति । ‘ओमिति ब्रह्म’ इति ‘तत्त्वमसि’ इति ‘सदेव सोम्य’ इति च श्रवणात् । ओमिति तदिति सदिति च परस्य ब्रह्मणो निर्देशः निर्दिश्यते वस्त्वनेनेति निर्देशो नाम त्रिविधस्त्रिप्रकारः स्मृतो वेदान्तविद्भिरुद्दालकादिभिः । ओंतत्सदित्येतानि त्रीणि ब्रह्मणो नामान्युक्तानीत्यर्थः । एवं नामनिर्देशं कृत्वा नाम्नां महत्त्वमाह-ब्राह्मणा इति । पुरा सर्गादौ तेनोक्तेन नामत्रितयेन ब्राह्मणा ऋगादयो वेदाः श्रौतस्मार्ताश्च सर्वे यज्ञा विहिता निर्मिताः । तेभ्यः समुत्पन्ना इत्यर्थः । एतेन पावनानां वेदादीनां जनिहेतुत्वात्तेषां त्रयाणामपि नाम्नां पवित्रत्वस्येयत्ता नास्तीति सूचितम् । ततस्तदुच्चारणं सर्वपापप्रायश्चित्ततममिति सिद्धम् ।  
+इममेवार्थं प्रतिपादयन्नादौ प्रणवस्य विनियोगमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ॐ तत्सदितीति । ‘ओमित्येतदक्षरमिदं सर्वम्’<सुप् १</सुप् इत्यादिश्रुतेः ओमिति, ‘तत्त्वमसि’ इति प्रत्यक्परचिदैक्यप्रतिपादकश्रुतेः तदिति, ‘सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम्’<सुप् २</सुप् इति श्रुतेः सदिति च निर्दिश्यते ऽनेनेति ब्रह्मणः ॐ तत्सदिति त्रिविधो नामनिर्देशो वेदान्तेषु ब्रह्मविद्भिः स्मृतश्चिन्तितः । त्रितयोच्चारणेनान्यतमोच्चारणेन वा रजस्तमोदोषप्रयुक्तं वैगुण्यमपि यज्ञादिकस्य साङ्गुण्यं भवेदित्यर्थः । पुरा सर्गादौ विधात्रा तेन निर्देशत्रयेण ब्राह्मणा वेदाश्च यज्ञाश्च विहिता निर्मिताः ।  
+ओंकारादीनां प्राशस्त्यं प्रकटयति—
 </details>
 </details>
 
@@ -201,6 +224,11 @@ Prajapati.\]-this is said by way of eulogizing the designation.
 लोकविरोधात्। न चोच्चारक एव नियोक्ता मामुपासीतेत्यादावव्यवस्थापातात्।
 तस्मात्स्वतन्त्रेण वक्त्रा भाव्यम्। न चैवं पौरुषेयत्वापत्तिः;
 अनादिसिद्धेनैव शब्दार्थसम्बन्धेन तस्य नियोक्तृत्वाभ्युपगमादिति।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+AUM, TAT, SAT,—thus triple is the name of Brahman known to be; by Him were created of old Brâhmaṇâs and Vedâs and Sacrifices.
 </details>
 </details>
 
@@ -341,6 +369,16 @@ Brahmanas; तेन by that; वेदाः Vedas; च and; यज्ञाः
 विहिताः created; पुरा formerly.Commentary Om Tat Sat is the root of the entire universe. Om is the Akshara Brahman. Tat means Thath; the indefinable. Sat means Reality.Para Brahman; that Supreme Being; the abiding place of all that lives and moves; is beyond name and class. The Vedas have ventured to give a name to Him. A new born child has no name but no,receiving one he will answer to it. Men who are troubled by the afflictions of this world run to the Deity for refuge and call Him by the name. When Brahman is invoked through the name that which is hidden is revealed to the aspirant.These three words have a divine power of their own. The vibrations that they produce in one are such as to arouse the latent divinity and also to secure the necessary response from the Cosmic Being Whom they connote.When a sacrificial rite or the like is found defective; it will be rendered perfect by the utterance of the powerful Mantra Om Tat Sat or one of the three designations in the end.
 With Om or Om Tat Sat all acts of sacrifice; study of sacred scriptures;
 spiritual discipline and meditation are commenced. If the doer of sacrifices remembers either of these Mantras all obstacles that stand in the way of success of the sacrifices are removed.Om Tat Sat has been declared to be the triple designation of Brahman in the Vedanta by the knowers of Brahman. The power of creation that lies in the Creator emanates from this Mantra. When He meditated inwardly on the meaning of this Mantra and repeated the threefold word; He acired the power to create. Then He created the Brahmanas; gave them the Vedas to be their guide and directed them to perform sacrifices and other rites.Puraa Of old At the beginning of creation by the Prajapati.Brahman here means the Veda.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+'Om Tat Sat'—this is considered to be the threefold designation of Brahman. By that were fashioned, of old, the Brāhmaṇas, the Vedas and sacrifices.
+</details>
+
+<details><summary>Telang</summary>
+
+Om, Tad, and Sat, this is said (to be) the threefold designation of the Brahman. By that, the Brâhmanas and the Vedas and sacrifices were created in olden times.
 </details>
 </details>
 

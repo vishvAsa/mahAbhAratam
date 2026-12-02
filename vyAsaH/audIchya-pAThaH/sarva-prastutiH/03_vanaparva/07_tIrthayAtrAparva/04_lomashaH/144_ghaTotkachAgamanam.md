@@ -31,6 +31,11 @@ title_full = "144 द्रौपदीकी मूर्छा, पाण्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "When the high-souled sons of Pandu had proceeded only two miles, Draupadi unaccustomed to travel on foot, sank down. Weary and afflicted as she was, the poor daughter of Panchala became faint, on account of the hailstorm and also of her extreme delicacy. And trembling with faintness, the black-eyed one supported herself on her thighs with her plump arms, becoming (her graceful form). And thus resting for support on her thighs resembling the trunk of an elephant, and which were in contract with each other, she suddenly dropped upon the ground, trembling like a plantain tree.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोशमात्रं प्रयातेषु पाण्डवेषु महात्मसु।  
@@ -80,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And finding that the beautiful one was falling down like a twisted creeper, Nakula ran forward and supported, her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आलम्बमाना सहितावूरू गजकरोपमौ ।  
@@ -106,6 +116,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he said, 'O king, this black-eyed daughter of Panchala, being weary, hath fallen down upon the ground. Do thou, therefore, tend her, O son of Bharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +167,11 @@ _तत्पश्चात् नकुलने कहा—_ भरतकु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Undeserving as she is of misery, this lady of slow pace hath been subject to great hardships, and she is also worn out with the fatigues of the journey. O mighty king, do thou therefore, comfort her.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा तु वचनात् तस्य भृशं दुःखसमन्वितः।  
@@ -171,6 +191,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Having heard these words of Nakula, the king as also Bhima and Sahadeva, became sorely afflicted, and hastily ran towards her. And finding her weak, and her countenance pale, the pious son of Kunti began to lament in grief, taking her on his lap.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +221,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira said. 'Accustomed to ease, and deserving to sleep in wellprotected rooms, on beds spread over with fine sheets, how doth this beautiful one sleep prostrate on the ground! Alas! On my account (alone), the delicate feet and the lotus-like face of this one deserving of all excellent things, have contracted a dark-blue hue. O what have I done!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +267,11 @@ _युधिष्ठिर बोले—_ अहो! जो सुरक्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fool that I am, having been addicted to dice, I have been wandering in the forest full of wild beasts, taking Krishna in my company.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिदं द्यूतकामेन मया कृतमबुद्धिना।  
@@ -258,6 +293,11 @@ _युधिष्ठिर बोले—_ अहो! जो सुरक्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This large-eyed one had been bestowed by her father, the king of the Drupadas, in the hope that the blessed girl would be happy, by obtaining the sons of Pandu for her lords.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +326,13 @@ _युधिष्ठिर बोले—_ अहो! जो सुरक्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is on account of my wretched self, that without obtaining anything hoped for, she sleepeth prostrate on the ground, tired with hardships, sorrow and travel!"
+
+Vaisampayana said, "While king Yudhishthira the just was lamenting thus, Dhaumya with all the other principal Brahmanas came to the spot. And they began to console him and to honour him with blessings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा लालप्यमाने तु धर्मराजे युधिष्ठिरे।  
@@ -306,6 +353,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they recited mantras capable of dispelling Rakshasas and (to that end) also performed rites. And on the mantras being recited by the great ascetics, in order to the restoration of (Panchali's) health, Panchali frequently touched by the Pandavas with their soothing palms and fanned by cool breezes surcharged with particles of water, felt ease, and gradually regained her senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समाश्वासयामासुराशीर्भिश्चाप्यपूजयन् ।  
@@ -325,6 +377,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And finding that exhausted poor lady restored to her senses, the sons of Pritha, placing her on deer-skin, caused her to take rest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +425,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And taking her feet of red soles, bearing auspicious marks, the twins began to press them gently with their hands, scarred by the bow-string.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिगृह्य च तां दीनां कृष्णामजिनसंस्तरे।  
@@ -390,6 +452,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Yudhishthira the just, the foremost of the Kurus, also comforted her and addressed Bhima in the following words: 'O Bhima, there yet remain many mountains (before us), rugged, and inaccessible because of snow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्याश्वासयदप्येनां धर्मराजो युधिष्ठिरः ।  
@@ -409,6 +476,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How, long-armed one, will Krishna pass over them?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +507,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon Bhima said, 'O king, I myself shall carry thee, together with this princess and these bulls among men, the twins; therefore, O king of kings, resign not thy mind unto despair.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वां राजन् राजपुत्रीं च यमौ च पुरुषर्षभ।  
@@ -454,6 +531,11 @@ _भीमसेनने कहा—_ पुरुषरत्न! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, at thy bidding, O sinless one, Hidimava's son, the mighty Ghatotkacha, who is capable of ranging the skies and who is like unto me in strength, will carry us all.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -490,6 +572,11 @@ _भीमसेनने कहा—_ पुरुषरत्न! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Then with Yudhishthira's permission, Bhima thought of his Rakshasa son. And no sooner was he thought of by his father, than the pious Ghatotkacha made his appearance and, saluting the Pandavas and the Brahmanas, stood with joined hands. And they also caressed him of mighty arms. He then addressed his father, Bhimasena of dreadful prowess, saying, 'Having been thought of by thee I have come here with speed, in order to serve thee. Do thou, O longarmed one, command me. I shall certainly be able to perform whatever thou bidst.' Hearing this, Bhimasena hugged the Rakshasa to his breast."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

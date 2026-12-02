@@ -35,6 +35,19 @@ title_full = "039 ब्रह्माजीकी आज्ञासे वा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'O best of regenerate ones, hearing these words of Elapatra, all the serpents, in great delight, exclaimed, 'Well said, well said!' And from that time Vasuki set about carefully bringing up that maiden, viz., his sister Jaratkaru. And he took great delight in rearing her.
+
+"And much time did not elapse from this, when the gods and the Asuras, assembling together, churned the abode of Varuna. And Vasuki, the foremost of all gifted with strength, became the churning-cord. And directly the work was over, the king of the snakes presented himself before the Grandsire. And the gods, accompanied by Vasuki, addressed the Grandsire, saying, 'O lord, Vasuki is suffering great affliction from fear of (his mother's curse). It behoveth thee to root out the sorrow, begotten of the curse of his mother, that hath pierced the heart of Vasuki desirous of the weal of his race. The king of the snakes is ever our friend and benefactor. O Lord of the gods, be gracious unto him and assuage his mind's fever.'
+
+"Brahman replied, 'O ye immortals, I have thought, in my mind, of what ye have said. Let the king of the snakes do that which hath been communicated to him before by Elapatra. The time hath arrived. Those only shall be destroyed that are wicked, not those that are virtuous. Jaratkaru hath been born, and that Brahmana is engaged in hard ascetic penances. Let Vasuki, at the proper time, bestow on him his sister. Ye gods, what hath been spoken by the snake Elapatra for the weal of the snakes is true and not otherwise.'
+
+"Sauti continued, 'Then the king of the snakes, Vasuki, afflicted with the curse of his mother, hearing these words of the Grandsire, and intending to bestow his sister of the Rishi Jaratkaru, commanded all the serpents, a large numbers of whom were ever attentive to their duties, to watch the Rishi Jaratkaru, saying, 'When the lord Jaratkaru will ask for a wife, come immediately and inform me of it. The weal of our race depends upon it.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एलापत्रवचः श्रुत्वा ते नागा द्विजसत्तम।  
@@ -187,6 +200,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 _ब्रह्माजीने कहा—_ ‘देवताओ! एलापत्र नागने वासुकिके समक्ष पहले जो बात कही थी, वह मैंने ही मानसिक संकल्पद्वारा उसे दी थी (मेरी ही प्रेरणासे एलापत्रने वे बातें वासुकि आदि नागोंके सम्मुख कही थीं)॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मयैव तद्वितीर्णं वै इत्यत्र तत् भयं बितीर्णं विशेषेण तारितं अत्र सर्पभयमोचने पुरा एलापत्रेण वासुकेः पुरस्तात् यद्वचनमभिहितं तन्मम वचनं काले जरत्कारोर्भार्याभिक्षाकाले प्राप्ते तदा तदैव तद्वचः करोतु इति सम्बन्धः । तदा ये पापाः ते विनशिष्यन्ति, ये धर्मचारिणः ते न विनशिष्यन्तीत्युत्तरत्र वा सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,6 +298,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 जरत्कारौ जरत्कारुनिमित्तं तदन्वेषणायेत्यर्थः। समादधत् सम्यक् नियोजितवान्॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नित्ययुक्तः समादधात् इत्यत्र जरत्कारोरर्थे समादधात् तत्र तत्र सम्यगादधात् तं मुनिं दृष्ट्वा वक्तुं स्थापितवानित्यर्थः ।
 </details>
 </details>
 

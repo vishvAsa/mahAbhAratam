@@ -29,6 +29,11 @@ title_full = "251 शकुनिके समझानेपर भी दु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Beholding king Duryodhana, incapable of putting up with an insult, seated with the resolution of giving up life by forgoing food, Sakuni, the son of Suvala, said these words to comfort him. Sakuni said, O son of the Kuru race, you have just heard what Kama hath said. His words are, indeed fraught with wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रायोपविष्टं राजानं दुर्योधनममर्षणम् ।  
@@ -93,6 +98,11 @@ _शकुनि बोला—_ कुरुनन्दन! कर्णन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why wouldst thou abandoning from foolishness the high prosperity that I won for thee, cast off thy life today, O king, yielding to silliness?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमल्पबुद्ध्या नृपते प्राणानुत्स्रष्टुमर्हसि ।  
@@ -144,6 +154,11 @@ _शकुनि बोला—_ कुरुनन्दन! कर्णन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seemeth to me to-day that thou hast never waited upon the old.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिभीरुमतिक्लीबं दीर्घसूत्रं प्रमादिनम् ।  
@@ -168,6 +183,11 @@ _शकुनि बोला—_ कुरुनन्दन! कर्णन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that cannot control sudden accession of joy or grief, is lost even though he may have obtained prosperity, like an unburnt earthen vessel in water. That king who is entirely destitute of courage, who hath no spark of manliness, who is the slave of procrastination, who always acts with indiscretion, who is addicted to sensual pleasures, is seldom respected by his subjects. Benefited as thou has been, whence is this unreasonable grief of thine?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +219,11 @@ _शकुनि बोला—_ कुरुनन्दन! कर्णन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not undo this graceful act done by the sons of Pritha, by indulging in such grief. When thou shouldst joy and reward the Pandavas, thou art grieving, O king? Indeed, this behaviour of thine is inconsistent. Be cheerful, do not cast away thy life; but remember with a pleased heart the good they have done thee. Give back unto the sons of Pritha their kingdom, and win thou both virtue and renown by such conduct.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +305,13 @@ _शकुनि बोला—_ कुरुनन्दन! कर्णन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By acting in this way, thou mayst be grateful. Establish brotherly relations with the Pandavas by being friends, and give them their paternal kingdom, for then thou wilt be happy!'"
+
+Vaisampayana continued, "Hearing these words of Sakuni, and seeing the brave Dussasana lying prostrate before him unmanned by fraternal love, the king raised Dussasana and, clasping him in his well round arms, smelt his head from affection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकुनेस्तु वचः श्रुत्वा दुःशासनमवेक्ष्य च ॥ १० ॥  
@@ -317,6 +349,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing these words of Karna and Sauvala, king Duryodhana lost heart more than ever, and he was overwhelmed with shame and utter despair overtook his soul. And hearing all that his friends said, he answered with sorrow, 'I have nothing more to do with virtue, wealth, friendship, affluence, sovereignty, and enjoyments. Do not obstruct my purpose, but leave me all of you. I am firmly resolved to cast away my life by forgoing food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णसौबलयोश्चापि संश्रुत्य वचनान्यसौ ॥ १२ ॥  
@@ -353,6 +390,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Return to the city, and treat my superiors there respectfully.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +435,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Thus addressed by him, they replied unto that royal grinder of foes, saying, 'O monarch, the course that is thine, is also ours, O Bharata. How can we enter the city without thee?'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त एवमुक्ताः प्रत्यूचू राजानमरिमर्दनम् ॥ १६ ॥  
@@ -432,6 +479,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Though addressed in all manner of ways by his friends and counsellors and brothers and relatives, the king wavered not from his purpose.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सुहृद्‌भिरमात्यैश्च भ्रातृभिः स्वजनेन च।  
@@ -459,6 +511,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Dhritarashtra in accordance with his purpose spread Kusa grass on the earth, and purifying himself by touching water, sat down upon that spot. And clad in rags and Kusa grass he set himself to observe the highest vow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +557,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And stopping all speech, that tiger among kings, moved by the desire of going to heaven, began to pray and worship internally suspending all external intercourse.
+
+"Meanwhile the fierce Daityas and the Danavas who had been defeated of old by the celestials and had been dwelling in the nether regions having ascertained Duryodhana's purpose and knowing that if the king died their party would be weakened, commenced a sacrifice with fire for summoning Duryodhana to their presence. And mantra knowing persons then commenced with the help of formulae declared by Brihaspati and Usanas, those rites that are indicated in the Atharva Veda and the Upanishads and which are capable of being achieved by mantras and prayers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +610,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Brahmins of rigid vows, well-versed in the Vedas and the branches, began, with rapt soul, to pour libations of clarified butter and milk into the fire, uttering mantras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +667,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after those rites were ended, a strange goddess, O king, with mouth wide open, arose (from the sacrificial fire), saying, 'What am I to do?' And the Daityas with well-pleased hearts, commanded her, saying, 'Bring thou hither the royal son of Dhritarashtra, who is even now observing the vow of starvation for getting rid of his life.' Thus commanded, she went away saying, 'So be it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहुर्दैत्याश्च तां तत्र सुप्रीतेनान्तरात्मना।  
@@ -617,6 +691,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she went in the twinkling of an eye to that spot where Suyodhana was.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +719,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And taking up the king back to the nether regions, and having brought him thus in a moment, she apprised the Danavas of it. And the Danavas beholding the king brought into their midst in the night, united together, and all of them with well-pleased hearts and eyes expanded in delight addressed these flattering words to Duryodhana."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

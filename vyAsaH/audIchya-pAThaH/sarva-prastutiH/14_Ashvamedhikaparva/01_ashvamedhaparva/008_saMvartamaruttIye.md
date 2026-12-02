@@ -29,6 +29,11 @@ title_full = "008 संवर्तका मरुत्तको सुवर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Samvarta said, "There is a peak named Munjaban on the summits of the Himalaya mountains, where the adorable Lord of Uma (Mahadeva) is constantly engaged in austere devotional exercises.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गिरेर्हिमवतः पृष्ठे मुञ्चवान् नाम पर्वतः।  
@@ -63,6 +68,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There the mighty and worshipful god of great puissance, accompanied by his consort Uma, and armed with his trident, surrounded by wild goblins of many sorts, pursuing his random wish or fancy, constantly resides in the shade of giant forest trees, or in the caves, or on the rugged peaks of the great mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनस्पतीनां मूलेषु शृङ्गेषु विषमेषु च।  
@@ -89,6 +99,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there the Rudras, the Saddhyas, Viswedevas, the Vasus, Yama, Varuna, and Kuvera with all his attendants, and the spirits and goblins, and the two Aswins, the Gandharvas, the Apsaras, the Yakshas, as also the celestial sages, the Sun-gods, as well as the gods presiding over the winds, and evil spirits of all sorts, worship the high-souled lord of Uma, possessed of diverse characteristics.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र रुद्राश्च साध्याश्च विश्वेऽथ वसवस्तथा।  
@@ -112,6 +127,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 7–8)</summary>
+
+And there, O king, the adorable god sports with the wild and playful followers of Kuvera, possessed of weird and ghostly appearances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +180,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 9–11)</summary>
+
+Glowing with its own splendour, that mountain looks resplendent as the morning sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +244,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And no creature with his natural eyes made of flesh, can ever ascertain its shape or configuration, and neither heat nor cold prevails there, nor doth the sun shine nor do the winds blow. And, O king, neither doth senility nor hunger, nor thirst, nor death, nor fear afflict any one at that place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (तत्र गत्वा त्वमन्वास्य महायोगेश्वरं शिवम्।  
@@ -238,6 +268,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O foremost of conquerors, on all sides of that mountain, there exist mines of gold, resplendent as the rays of the sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +325,15 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And O king, the attendants of Kuvera, desirous of doing good to him, protect these mines of gold from intruders, with uplifted arms.
+
+Hie thee thither, and appease that adorable god who is known by the names of Sarva, Bedha, Rudra, Sitikantha, Surapa, Suvarcha, Kapardi, Karala, Haryyaksha, Varada, Tryaksha, Pushnodantabhid, Vamana, Siva, Yamya, Avyaktarupa, Sadvritta, Sankara, Kshemya, Harikesa, Sthanu, Purusha, Harinetra, Munda, Krishna, Uttarana, Bhaskara, Sutirtha, Devadeva, Ranha, Ushnishi, Suvaktra, Sahasraksha, Midhvan, Girisa, Prasanta, Yata, Chiravasa, Vilwadanda, Siddha, Sarvadandadhara, Mriga, Vyadha, Mahan, Dhanesa, Bhava, Vara, Somavaktra, Siddhamantra, Chakshu, Hiranyavahu, Ugra, Dikpati, Lelihana, Goshtha, Shiddhamantra, Vrishnu, Pasupati, Bhutapati, Vrisha, Matribhakta, Senani, Madhyama, Sruvahasta, Yati, Dhanwi, Bhargava, Aja, Krishnanetra, Virupaksha, Tikshnadanshtra, Tikshna, Vaiswanaramukha, Mahadyuti, Ananga, Sarva, Dikpati, Bilohita, Dipta, Diptaksha, Mahauja, Vasuretas, Suvapu, Prithu, Kritivasa, Kapalmali, Suvarnamukuta, Mahadeva, Krishna, Tryamvaka, Anagha, Krodhana, Nrisansa, Mridu, Vahusali, Dandi, Taptatapa, Akrurakarma, Sahasrasira, Sahasra-charana, Swadha-swarupa, Vahurupa, Danshtri, Pinaki, Mahadeva, Mahayogi, Avyaya, Trisulahasta, Varada, Tryamvaka, Bhuvaneswara, Tripuraghna, Trinayana, Trilokesa, Mahanja, Sarvabhuta-prabhava, Sarvabhuta-dharana, Dharanidhara, Isana, Sankara, Sarva, Siva, Visveswara, Bhava, Umapati, Pasupati, Viswarupa, Maheswara, Virupaksha, Dasabhuja, Vrishavadhwaja, Ugra, Sthanu, Siva, Rudra, Sarva, Girisa, Iswara, Sitakantha, Aja, Sukra, Prithu, Prithuhara, Vara, Viswarupa, Virupaksha, Vahurupa, Umapati, Anangangahara, Hara, Saranya, Mahadeva, Chaturmukha.
+
+There bowing unto that deity, must thou crave his protection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +422,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 27–33)</summary>
+
+And thus, O prince, making thy submission to that high-souled Mahadeva of great energy, shalt thou acquire that gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +605,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the men who go there thus, succeed in obtaining the gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (लभन्ते गाणपत्यं च तदेकाग्रा हि मानवाः।  
@@ -576,6 +630,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus instructed, Marutta, the son of Karandhama, did as he was advised.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +657,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And made superhuman arrangements for the performance of his sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (गङ्गाधरं नमस्कृत्य लब्धवान् धनमुत्तमम्।  
@@ -619,6 +683,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And artisans manufactured vessels of gold for that sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽतिमानुषं सर्वं चक्रे यज्ञस्य संविधिम्।  
@@ -638,6 +707,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 36–37)</summary>
+
+And Vrihaspati too, hearing of the prosperity of Marutta, eclipsing that of the gods, became greatly grieved at heart, and distressed at the thought that his rival Samvarta should become prosperous, became sick at heart, and the glow of his complexion left him, and his frame became emaciated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +758,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the lord of the gods came to know that Vrihaspati was much aggrieved, he went to him attended by the Immortals and addressed him thus."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

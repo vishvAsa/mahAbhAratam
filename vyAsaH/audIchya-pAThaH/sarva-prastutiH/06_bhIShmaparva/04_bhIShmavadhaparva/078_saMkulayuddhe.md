@@ -250,6 +250,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Then Abhimanyu, accompanied by Bhimasena pursuing thy sons, afflicted them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संस्थाप्य समरे तान्यनीकानि सर्वशः।  
@@ -318,6 +323,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the mighty car-warriors of thy army, including Duryodhana and others, beholding Abhimanyu and Bhimasena united with Prishata's son in the midst of the (Kauravas) troops, took up their bows, and borne by their fleet steeds rushed to the spot where those warriors were.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाभिमन्युं समरे भीमसेनेन संगतम्।  
@@ -340,6 +350,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on that afternoon, O king, a dreadful conflict took place between the mighty combatants of thy army and those of the foe, O Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपराह्णे महाराज प्रावर्तत महारणः।  
@@ -359,6 +374,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Abhimanyu, having, in that fierce battle, slain the steeds of Vikarna, pierced the latter with five and twenty small arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +406,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that mighty car-warrior, Vikarna, abandoning that car whose steeds had been slain, mounted on the resplendent car, O king, of Chitrasena.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हताश्वं रथमुत्सृज्य विकर्णस्तु महारथः।  
@@ -405,6 +430,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then thus stationed on the same car, viz., those two brothers of Kuru's race, the son of Arjuna covered, O Bharata, with showers of arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +456,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Durjaya and Vikarna pierced Abhimanyu with five shafts made wholly of iron. Abhimanyu however, shook not in the least but stood firm like the mountain Meru.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रसेनो विकर्णश्च कार्ष्णिं पञ्चभिरायसैः।  
@@ -446,6 +481,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dussasana in that battle, O sire, fought with the five Kekaya brothers. All these, O great king, seemed exceedingly wonderful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनस्तु समरे केकयान् पञ्च मारिष।  
@@ -465,6 +505,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sons of Draupadi, excited with rage, resisted Duryodhana in that battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +550,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And each of them, O king, pierced thy son with three shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +602,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy son also, invincible in battle, pierced each of the sons of Draupadi, O monarch, with sharp shafts. And pierced by them (in return) and bathed in blood, he shone like a hill with rillets of water mixed with red-chalk (gliding down its breast). And the mighty Bhishma also, in that battle, O king, afflicted the Pandava army like a herdsman belabouring his herd. Then, O monarch, the twang of Gandiva was heard, of Partha, who was engaged in slaughtering the foe on the right of the army.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गाण्डीवनिर्घोषः प्रादुरासीद् विशाम्पते।  
@@ -571,6 +626,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in that part of the field headless trunks stood up by thousands, amongst the troops, O Bharata, of both the Kauravas and the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +692,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the field of battle resembled an ocean whose water was blood, and whose eddies were the shafts (shot by the combatants). And the elephants constituted the islands of that ocean, and the steeds its waves. And cars constituted the boats by which brave men crossed it. And many brave combatants, with arms cut off, divested of armour, and hideously mutilated, were seen lying there in hundreds and thousands. And with the bodies of infuriate elephants deprived of life and bathed in blood, the field of battle. O Bharata, looked as if strewn with hills.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहतैर्मत्तमातङ्गैः शोणितौघपरिप्लुतैः ।  
@@ -652,6 +717,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the wonderful sight we saw there, O Bharata, was that neither in their army nor in thine was a single person that was unwilling to fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राद्भुतमपश्याम तव तेषां च भारत।  
@@ -671,6 +741,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus, O monarch, did those brave warriors, of both thy army and the Pandavas, fight, seeking glory and desirous of victory."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

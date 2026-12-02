@@ -61,6 +61,11 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 
 7.13 Now, in this way, the whole universe, consisting of animate and inanimate entities belonging to Me, evolves from time to time from Me only, is absorbed in Me, and abides in Me alone. It constitutes My body and has Me for its self. Whether in the causal state or in the state of effect, it is I who have all these entities as My modes, because all entities form My body. Thus, in regard to all these modes, I am superior to them, as I am their cause, principal, and as I possess a complex of countless auspicious attributes like knowledge, strength etc. In every way I remain as the highest being. There exists none higher than Myself. Such being the case, I am superior to these entities composed of the alities of Sattva, Rajas and Tamas - superior to them by My extraordinary attributes and by having these various modes for My enjoyment. I am the highest and immutable, i.e., I form a unity in Myself. This world constituted of gods, men, animals and immovables, and deluded by the three Gunas of Prakrti and its evolutes are inferior and transient. The forms of bodies, senses and objects of enjoyment comprising the world are there in accordance with their past Karmas. No one in the world knows Me. How is it possible that all experiencing beings think as enjoyable objects which are inferior, constituted of the Gunas and are transient, while You exist - You who are of the nature of unbounded and abundant bliss, who has an eternal unchanging form and who is the source of the enjoyableness of even the objects of the world; Sri Krsna replies:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Beguiled is the world by things possessed of these three qualities. That I am the Exhaustless, Superior to these, it knoweth not.’
+</details>
 </details>
 
 </div>
@@ -143,6 +148,7 @@ constituted by the three gunas; That is being stated:
 दर्शयति भगवान्।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 त्रिभिरिति श्लोकमवतारयति— एवमिति। एवं पूर्वोक्तरूपेण भूतं स्थितम् एवम्भूतं पूर्वोक्तविधमित्यर्थः। परमश्चासावीश्वरश्च परमेश्वरस्तं ब्रह्मविष्णुरुद्रेन्द्रादीश्वराणामीश्वरमित्यर्थः। निरुपाधिकेश्वरमिति वा। नित्यो विनाशरहितः; शुद्धो निरवद्यः; बुद्धः सर्वज्ञः; मुक्तः संसाररहितः; स्वः स्वासाधारणः भावो धर्मो यस्य तं तथोक्तम् ; नित्यं शुद्धं बुद्धं मुक्तं चेत्यर्थः। नित्यत्वादिधर्मवन्त- मित्यक्षरार्थः। निर्धर्मकेऽप्यात्मनि नित्यत्वादयो धर्माः कल्पिता व्यवहारार्थमिति बोध्यम्। तच्च कल्पनमनित्याशुद्धजडबद्ध- जगद्वैलक्षण्यार्थम्। यद्वा नित्यादिपदान्यनित्यवैलक्षण्याद्यर्थबोधकानि लक्षणया। तथा चानित्यत्वादिधर्मानात्मनि निरस्यन्ति नित्यादिपदानि; न तु नित्यत्वादिधर्मान् कल्पयन्तीति न कश्चिद् दोषः। 
@@ -154,6 +160,23 @@ constituted by the three gunas; That is being stated:
 इदं सर्वं जगत् एभिर्गुणमयैस्त्रिभिर्भावैःमोहितं सत् एभ्यः परमव्ययं मां नाभिजानाति। त्रिभिर्गुणमयैरिति। त्रिगुणमयैरित्यर्थः। सत्त्वादिगुणत्रयपरिणामभूतैरिति यावत्। रागद्वेषमोहादिप्रकारैः तदादिरूपैरित्यर्थः। रागः सात्त्विको राजसश्च, द्वेषो राजसः, मोहस्तु तामस इति विवेकः। आदिपदात्सुखदुःखादिग्रहणम्। अचेतनस्य मृदादेर्मोहासम्भवादाह`—` प्राणिजातमिति। देवमनुष्यादि चेतनवर्गः इत्यर्थः। अविवेकतां विवेकराहित्यं, विवेक आत्मानात्मविवेकः, स न विद्यते येषां ते अविवेकाः, तेषां भावं, आपादितं प्रापितं, व्यति- रिक्तमन्यं, गुणविलक्षणं चेति। गुणगतलक्षणभिन्नलक्षणवन्तमित्यर्थः। चकारात् स्वरूपतः स्वभावतश्च गुणेभ्योऽत्यन्तभिन्नमित्यर्थः। तत्र स्वरूपतो भेदाय परमिति, स्वभावतो भेदाय गुणविलक्षणमिति च पदद्वयनिर्देशः।न व्येति विकारमापद्यत इत्यव्ययः। व्ययो विकारः, न तु परिक्षयमात्रम्। प्राणिनां रागद्वेषमोहादिभिरन्तःकरणस्यात्मानात्मविवेचनसामर्थ्ये नष्टे सति देहादिविलक्षणात्मज्ञानं न सम्भवतीति परमार्थः॥१३॥
 
 [[३८०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Deluded by these three (sorts of) things composed of guṇas, all this world knows not Me as distinct from them and immutable.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+त्रिभिर्गुणमयैरिति । गुणमयैः सत्त्वादिगुणपरिणामैस्त्रिभिस्त्रिप्रकारैः सात्त्विकै राजसैस्तामसैश्च भावैर्भोग्यपदार्थैरै तैरनुभूयमानैः शब्दादिविषयैर्बन्धकैस्तत्प्रवृत्तिकारणे रागद्वेषादिभिश्च मोहितम् । मोहः सदसद्विवेकाभावस्तं प्रापितम् । ‘इन्द्रियाभ्यामजय्याभ्यां द्वाभ्यामेव हतं जगत् । अहो उपस्थजिह्वाभ्यां ब्रह्मादिमशकावधि ॥ ’ इति न्यायेनानाद्यविद्यया विषयभोगलाम्पट्यमेवानुगमितमिदं जगज्जंगमप्राणिजातं सर्वं च एभ्यः सत्त्वादिगुणेभ्यो गुणकार्येभ्यश्चाकाशादिभूतेभ्यः सर्वेभ्यो दृश्येभ्यः परं भिन्नम् । नित्यत्वेन निर्गुणत्वेन शुद्धत्वेन बोधैकरसत्वेनानन्दघनत्वेन विलक्षणं चाव्ययमविक्रियं शाश्वतं परिपूर्णमद्वितीयं मां परं ब्रह्म नाभिजानाति । तत्र कश्चिच्छ्रुत्वा मत्वापि ब्रह्म परोक्षमेव जानाति न त्विदमेवाहमित्याभिमुख्येन स्वात्मना वेत्तीत्यर्थः । यद्वा गुणमयैः सत्त्वादिगुणविकारैर्मनोमयो विज्ञानमयश्च ज्ञानेन्द्रियाण्यग्न्यादिदेवाश्च सत्वविकाराः, प्राणादयः कर्मेन्द्रियाणि च रजोविकाराः, आनन्दमयश्चान्नमयश्च तमोविकारौ, एवं सत्त्वादिगुणमयैस्त्रिविधैर्भावैरात्मन उपाधित्वेन भाव्यन्ते इति भावाः स्थूलसूक्ष्मकारणदेहास्तैः । इत्थंभावे तृतीया । देहत्रितयात्मना स्थितमिदं जगत् प्राणिजातं सर्वं मोहितं पञ्चकोशात्मकमिदं शरीरमेवाहमित्यनाद्यविद्यया आवरणात्मिकया वासनात्मिकया च त्रिगुणमय्या देह एवात्मबुद्धिं प्रापितं सत् स्वयमेभ्यः स्थूलसूक्ष्मकारणदेहेभ्यः परं नित्यत्वशुद्धत्वसूक्ष्मत्वान्तरत्वकूटस्थत्वासङ्गत्वचिद्रूपत्वानन्दैकरसत्वसर्वज्ञत्वसर्वसाक्षित्वसर्वप्रकाशकत्वादिविधर्मैर्विलक्षणमनावृततया सर्वदा प्रकाशमानमहमर्थतया प्रत्यक्षेण सुषुप्तावपि प्रतीयमानमेकात्मकमेकरूपं निर्विशेषं मां प्रत्यग्रूपं परं ब्रह्म नाभिजानाति । अयमेवाहमिति क्षुद्ररोगवदारोग्यवद्भोजनादिसुखवद्देहेन्द्रियादिभ्यो भिन्नतया स्वात्मना न कोऽपि साक्षात्करोति, अहो इदमेवात्यद्भुततरमिति मन्यते श्रीभगवान् ।  
+नन्वनाद्यविद्यया माययाऽनात्मन्येवात्मत्वभ्रमेण मोहितानां संसारदुःखाग्निना संतप्यमानानां प्राणिनां कथं तरणं सिध्यतीत्याकाङ्क्षायां तत्तरणोपायं विवक्षुरीश्वर आदौ तत्तरणे महान् प्रयत्नः कर्तव्य इति बोधयितुं तस्या दुर्जयत्वमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+त्रिभिरिति । त्रिभिः गुणमयैः सत्त्वादित्रिगुणविकारैः कामक्रोधरागद्वेषादिभावैः एभिः सर्वमिदं चेतनाचेतनात्मकं जगदावृतं सन्मोहितम् । यत एवमत एभ्यः सत्त्वादिगुणतत्कार्यभ्यः परं व्यतिरिक्तं षड्भावविकाररहितत्वादव्ययं सर्वात्मानं नित्यशुद्धबुद्धपरमानन्दब्रह्मरूपं मां न जानाति कृत्स्नस्य जगतो मन्मायामोहितत्वात् ।  
+जगतो मायामोहितत्वेन मायाशक्तेः दुरतिक्रमत्वेन च यस्य कस्य वा जन्तोस्त्वद्भावापत्तेः वैरल्यात् तत्प्रतिपादकशास्त्रस्याप्यकिंचित्करता ऽनिवार्यतापदमेवार्हतीति तत्राह—
 </details>
 </details>
 
@@ -209,6 +232,11 @@ constituted by the three gunas; That is being stated:
 प्रमिते तदर्थोऽयं श्रमः सफलः स्यात्। तदेव कुतः इत्यत आह
 **गुणेभ्यश्चे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+All this world deluded by these things consisting of qualities, three (in number) does not well perceive Me to be different from these (and to be) undecaying.
+</details>
 </details>
 
 </div>
@@ -224,6 +252,26 @@ constituted by the three gunas; That is being stated:
 <details><summary>शङ्करनारायणः</summary>
 
 7.12-13 Ye ca etc. Tribhih etc. The \[Strands\] Sattva etc., are derived from Me, and not I from them. That is why he who has achieved his identity with the Bhagavat (the Absolute), properly realises all \[objects\] as being the Bhagavat \[Himself\]. On the other hand, the person who is established in the knowledge of objects of umpteen varieties does not understand the reality of the Bhagavat. This krama (traditional order) pleases the mind of all. With this idea only the Lord is going to declare presently 'Vasudeva is all'. There the meaning is this : He, whose internal organ is favoured by the descent of the Supreme Energy or grace (Sakti-pata) that arises after \[teaching the stage of\] eableness of effects of actions (karma-samata) that is brought about by the enjoyment \[of effects\] through many births; and who realises the reality of Bhagavat, with conviction 'verily all is Vasudeva' - that person is the great Soul and he is difficult to find. But, not knowing in this manner and, on the contrary, being duluded by the Strands, Sattva etc., this world, fails to perceive the reality of Vasudeva, transcending the Strands. \[The Lord\] declares why the persons established exclusively in the Sattva etc. (Strands), are not conscious of the real nature of the Bhagavat :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+त्रिभिर्गुणमयैर्भावैरेभिः सर्वमिदं जगत् ।  
+मोहितं नाभिजानाति मामेभ्यः परमव्ययम् ॥ १३ ॥
+
+सर्वं जगत् सकलो जीवलोकः एभिः सात्त्विकादिभिः पूर्वं  
+प्रतिपादितैः गुणमयैः सुखदुःखमोहपर्यवसायिप्रतिपत्तिभिः  
+भावैः संवेद्यैः  
+पदार्थैर्यथास्थितस्वभावप्रत्यवमर्शव्यवधायकतया मोहितं  
+जनितान्योन्यभिन्नदेहाद्यात्मप्रत्ययलक्षणाज्ञानतिमिरं एभ्यः  
+सर्वेभ्यो भावेभ्यो वेद्यैकस्वरूपपत्वादनित्येभ्यः परं  
+व्यतिरिक्तस्वभावं, अत एव अव्ययं  
+अविद्यमानयथाप्रतिपादितस्वरूपप्रच्युतिलक्षणक्षयं मां  
+परतत्त्वं नाभिजानाति न प्रतिपद्यते ॥ १३ ॥
+
+ननु प्रबन्धतो यथाप्रतिपादितेन प्रकारेण त्वमेव  
+परमेश्वरः परमात्मा एकं तत्त्वं विजृम्भसे, तत् क एते गुणा नाम  
+यन्मयैर्भावैर्मोहितं जगत् मां न जानातीत्युक्तम् । अत्र आह -
 </details>
 </details>
 
@@ -327,6 +375,16 @@ by these; सर्वम् all; इदम् this; जगत् world; मो�
 immutable.Commentary Persons of this world are deluded by the three alities of Nature or Maya. Affection; attachment and infatuated love are all modifications of these alities. On account of delusion created by these three alities they are not able to break the worldly ties and to turn the mind towards the Supreme Soul; the Lord of the three alities.Avyayam Immutable or unchangeable or inexhaustible or imperishable. The Self is of one homogeneous essence. It has not got the six changes or modifications (Shad Bhava Vikaras) which the body has;
 viz.; existence; birth; growth; modification; decay and death.
 (Cf.VII.25)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All this world, deluded by these three states composed of the Gunas, does not know Me, who am beyond these and immutable.
+</details>
+
+<details><summary>Telang</summary>
+
+The whole universe deluded by these three states of mind, developed from the qualities, does not know me, who am beyond them and inexhaustible; for this delusion of mine, developed from the qualities, is divine and difficult to transcend.
 </details>
 </details>
 

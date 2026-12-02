@@ -40,6 +40,11 @@ title = "19 यथा दीपो"
 
 6.19 As a lamp does not flicker in a windless place, i.e., does not move, but remains steady with its illumination - this is the simile used to illustrate the nature of the self of the Yogin who has subdued his mind, who has got rid of all other kinds of mental activity and who is practising Yoga concerning the self. The meaning is that the self remains with its steadily illumining light of knowledge because all other activities of the mind have ceased, just as a lamp kept in a windless place has an unflickering flame.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'To like unto the flame flickering not,' when screened from wind, they compare the ātma, with which communes the yogī of restrained mind.'
+</details>
 </details>
 
 </div>
@@ -138,6 +143,7 @@ then-
 निर्देशः कर्मधारयो वा। यतस्य चित्तस्येत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 यथेति। निवातस्थो दीपो यथा नेङ्गते, सा यतचित्तस्यात्मनो योगं युञ्जतो योगिनः उपमा स्मृता। उपमोच्यते उपमानमुच्यत इत्यर्थः। यथेति। यः इत्यर्थः। सेति विधेयप्राधान्यात् स्त्रीत्वम् , स इत्यर्थः। दीप इति यावत्। यो दीपो निवातस्थो नेङ्गते स दीपो योगिनः उपमा स्मृता, निवातस्थो निश्चलदीपो योगिनः उपमानभूतः इत्यर्थः। कैः स्मृतेत्यत आह— योगज्ञैरिति। योगिन एव स्वानुभवानुसारेण स्वस्योपमानं निवातस्थदीपमुक्तवन्तः इत्यर्थः। ‘योगं युञ्जतः’ इति पाकं पचति, वाचं वदतीत्यादिवन्निर्देशः। यद्वा योगशब्दसान्निध्यबलाद् युञ्जत इत्यस्य अनुष्ठानसामान्यमेवार्थः, न तु योगानुष्ठानविशेषः, पौनरुक्त्यात्। अत एवाह—अनुतिष्ठत इति। आत्मनो योगं युञ्जतः आत्मनः समाधिमनुतिष्ठत इत्यर्थः। 
@@ -164,6 +170,11 @@ then-
 
 [[३३३]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+'As a lamp in a sheltered spot does not flicker,'—this has been thought as the simile of a Yogin of subdued thought, practising Yoga in the Self.
+</details>
 </details>
 
 </div>
@@ -182,6 +193,11 @@ then-
 **आत्मन** इति। योगिन आत्मनः इति अन्वयनिरासाय योगमित्युक्तम् अन्यथा
 वैयर्थ्यात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+'Just as the light in a windless place does not move,'—this is known to be the simile in the case of the Yogi who has the restraint of mind and practises yoga (contemplation) of Atman.
+</details>
 </details>
 
 </div>
@@ -199,6 +215,26 @@ then-
 6.19 Yatha etc. Just as a lamp existing in the windless palce does not shake, so is the man of Yoga. Shaking in his case is the efforts like aciring sense objects and so on. Now, the characteristic of this Brahman
 - Itself being Its own nature - is described indirectly with a good
 number of adjectives. This is different from the characteristics assumed in other systems -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तस्य आत्मध्याननिष्ठस्य योगिचित्तस्यैव योगशब्दवाच्यस्य  
+उपमानमाह -
+
+यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता ।  
+योगिनो यतचित्तस्य युञ्जतो योगमात्मनि ॥ २० ॥
+
+आत्मनि रिरुत्तरे ध्येये योगं समाधिं युञ्जानस्य योगिनः  
+सर्वतः प्रत्याहृतत्वात् यतं निगृहीतं चित्तं येन तादृशस्य, सा  
+उपमा तदुपमानं तत्त्वज्ञैः स्मृता । यथा दीपः प्रद्योतको  
+निवृत्तवातदेशे स्थितः सन् नेङ्गते न प्रकम्पते, तथैव आत्मालम्बने  
+समाधौ स्थितं योगिचित्तं न प्रकम्पते इति  
+उपमेयवाक्यमध्याहार्यम् । अनेन दीपोपमानेन  
+प्रत्यासन्नप्रबलविपक्षत्वात् यत्नसंरक्षणीयत्वं योगिचित्तस्य  
+प्रतिपादितम् ॥ २० ॥
+
+अथास्य परस्य योगस्य लक्षणमाह -
 </details>
 </details>
 
@@ -274,6 +310,16 @@ practising the Yoga in the Self.
 6.19 यथा as; दीपः lamp; निवातस्थः placed in a windless place; न not;
 इङ्गते flicker; सा that; उपमा simile; स्मृता is thought; योगिनः of the Yogi; यतचित्तस्य of one with controlled mind; युञ्जतः of the practising;
 योगम् the Yoga; आत्मनः of the Self.Commentary This is a beautiful simile. Yogins ote this simile very often when they talk of concentration or steadiness or onepointedness of the mind. A steady mind will serve as a powerful searchlight to find out the hidden spiritual treasures of the Self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even as a lamp placed in a place free from any breeze does not flicker—this is the simile for a Yogi of controlled mind, practising concentration on the Self.
+</details>
+
+<details><summary>Telang</summary>
+
+As a light standing in a windless (place) flickers not, that is declared to be the parallel for a devotee, whose mind is restrained, and who devotes his self to abstraction.
 </details>
 </details>
 

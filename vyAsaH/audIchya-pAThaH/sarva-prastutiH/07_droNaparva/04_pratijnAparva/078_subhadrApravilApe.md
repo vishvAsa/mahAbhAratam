@@ -29,6 +29,11 @@ title_full = "078 सुभद्राका विलाप और श्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–3)</summary>
+
+Wretched as I am, it is evident that I shall have to go to Yama's abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा वचस्तस्य केशवस्य महात्मनः।  
@@ -101,6 +106,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 4–11)</summary>
+
+When again shall I cast my eyes on that face of thine, adorned, with large eyes and beautiful locks that smooth face without pimples, from which sweet words and exquisite fragrance constantly issued?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +266,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fie on the strength of Bhimasena, on the bowmanship of Partha, on the prowess of the Vrishni heroes, and the might of the Panchalas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिग् बलं भीमसेनस्य धिक् पार्थस्य धनुष्मताम्।  
@@ -275,6 +290,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fie on the Kaikeyas, the Chedis, the Matsyas, and the Srinjayas, they that could not protect thee, O hero, while engaged in battle! I behold the earth today to be vacant and cheerless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +316,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without seeing my Abhimanyu, my eyes are troubled with affliction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य पश्यामि पृथिवीं शून्यामिव हतत्विषम्।  
@@ -316,6 +341,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wast the sister's son of Vasudeva, the son of the wielder of Gandiva, and thyself, a hero and an Atiratha. Alas, how shall I behold the slain! Alas, O hero, thou hast been to me like a treasure in a dream that is seen and lost.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्रीयं वासुदेवस्य पुत्रं गाण्डीवधन्वनः।  
@@ -335,6 +365,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 16–41)</summary>
+
+Oh, every thing human is as transitory as a bubble of water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +457,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This thy young wife is overwhelmed with grief on account of the evil that hath befallen thee. Alas, how shall I comfort her who is even like a cow without her calf! Alas, O son, thou hast prematurely fled from me at a time when thou wast about to bear fruit of greatness, although I am longing for a sight of thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो ह्यकाले प्रस्थानं कृतवानसि पुत्रक।  
@@ -441,6 +481,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without, doubt, the conduct of the Destroyer cannot be understood even by the wise, since although thou hast Kesava for thy protector, thou wast yet slain, as if thou wast perfectly helpless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +508,13 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 21–23)</summary>
+
+O son, let that end be thine which is theirs that perform sacrifices and theirs that are Brahmanas of purified soul, and theirs that have practised Brahmacharya, and theirs that have bathed in sacred waters, and theirs that are grateful and charitable and devoted to the service of their preceptors, and theirs that have made sacrificial presents in profusion. That end which is theirs that are brave and unretreating while engaged in battle, or theirs that have fallen in battle, having slain their foes, let that end be thine. That auspicious end which is theirs that have given away a thousand kine, or theirs that have given away in sacrifices, or theirs that give away houses and mansions agreeable to the recipients, that end which is theirs that give away gems and jewels to deserving Brahmanas, or theirs that are punishers of crime, O, let that end be thine. That end which is attained by Munis of rigid vows by Brahmacharya, or that which is attained by those women that adhere to but one husband, O son, let that end be thine.
+
+That eternal end which is attained by kings by means of good behaviour, or by those persons that have cleansed themselves by leading, one after another, all the four modes of life, and through due observance of their duties, that end which is theirs that are compassionate to the poor and the distressed, or theirs that equitably divide sweets amongst themselves and their dependants, or theirs that are never addicted to deceit and wickedness, O son, let that end be thine!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +557,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 24–25)</summary>
+
+That end which is theirs that are observant of vows, or theirs that are virtuous, or theirs that are devoted to the service of preceptors, or theirs that have never sent away a guest unentertained, O son, let that end be thine. That end which is theirs that succeed in distress and the most difficult straits in preserving the equanimity of their souls, however much scorched they might be by the fire of grief, O son, let that end be thine. O son, let that end be thine which is theirs that are always devoted to the service of their fathers and mothers, or theirs that are devoted to their own wives only.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +613,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son, let that end be thine which is attained by those wise men who, restraining themselves from the wives of others, seek the companionship of only their own wives in season.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचर्येण यां यान्ति मुनयः संशितव्रताः।  
@@ -582,6 +644,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 27–29)</summary>
+
+O son, let that end be thine which is theirs that look upon all creatures with an eye of peace, or theirs that never give pain to others, or theirs that always forgive.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +692,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son, let that end be thine which is theirs that abstain from honey, meat, wine, pride and untruth, or theirs that have refrained from giving pain to others. Let that goal be thine which they attain that are modest, acquainted with all the scriptures, content with knowledge, and have their passions under control.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृच्छ्रेषु या धारयतामात्मानं व्यसनेषु च।  
@@ -644,6 +716,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 31–32)</summary>
+
+"And while cheerless Subhadra, afflicted with grief, was indulging in such lamentations, the princess of Panchala (Draupadi), accompanied by Virata's daughter (Uttara), came to her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -685,6 +762,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 33–34)</summary>
+
+All of them, in great grief, wept copiously and indulged in heart-rending lamentations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साम्ना ये सर्वभूतानि पश्यन्ति गतमत्सराः।  
@@ -725,6 +807,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And like persons reft of reason by sorrow, they fainted away and fell down on the earth. Then Krishna, who stood, ready with water, deeply afflicted, sprinkled it over his weeping, unconscious and trembling sister, pierced in her very heart, and comforting her, said what should be said on such an occasion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रीमन्तः सर्वशास्त्रज्ञा ज्ञानतृप्ता जितेन्द्रियाः।  
@@ -750,6 +837,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 36–39)</summary>
+
+And the lotus-eyed one said, 'Grieve not, O Subhadra! O Panchali, console Uttara!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -821,6 +913,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 40–41)</summary>
+
+Abhimanyu, that bull among Kshatriyas, hath obtained the most laudable goal. O thou of beautiful face, let all the other men yet alive in our race obtain that goal which Abhimanyu of great fame hath obtained.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुभद्रे मा शुचः पुत्रं पाञ्चाल्याश्वासयोत्तराम्।  
@@ -867,6 +964,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ourselves with all our friends, wish to achieve, in this battle, that feat, the like of which, O lady, thy son, that mighty car-warrior, hath achieved without any assistance.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुर्याम तद् वयं कर्म क्रियासु सुहृदश्च नः।  
@@ -886,6 +988,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having consoled his sister and Draupadi and Uttara thus, that chastiser of foes, viz., the mighty-armed (Krishna), returned to Partha's side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -912,6 +1019,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Krishna, saluting the kings, friends and Arjuna, entered the inner apartments of the (latter's) tent while those kings also repaired to respective abodes.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

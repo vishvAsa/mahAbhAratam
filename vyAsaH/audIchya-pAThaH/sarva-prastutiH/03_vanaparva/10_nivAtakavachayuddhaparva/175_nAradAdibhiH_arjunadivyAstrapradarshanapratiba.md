@@ -29,6 +29,11 @@ title_full = "175 नारद आदिका अर्जुनको दि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "And when the night had passed, Yudhishthira the just, arose and together with his brothers, performed the necessary duties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां रात्र्यां व्यतीतायां धर्मराजो युधिष्ठिरः  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then spake unto Arjuna, that delight of his mother, saying, 'O Kaunteya, do thou show (me) those weapons with which thou vanquished the Danavas.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -113,6 +123,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereat, O king, the exceedingly powerful Dhananjaya, the son of Pandu, duly practising extreme purity, showed those weapons, O Bharata, which had been given unto him by the celestials. Dhananjaya seated on the earth, as his chariot, which had the mountain for its pole, the base of the axle and the cluster of beautiful-looking bamboo trees for its socket-pole, looked resplendent with that celestial armour of great lustre, took his bow Gandiva and the conch-shell given to him by the gods, commenced to exhibit those celestial weapons in order. And as those celestial weapons had been set, the Earth being oppressed with the feet (of Arjuna), began to tremble with (its) trees; and the rivers and the mighty main became vexed; and the rocks were riven; and the air was hushed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +213,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the sun did not shine; and fire did not flame; and by no means did the Vedas of the twice-born once shine. And, O Janamejaya, the creatures peopling the interior of the earth, on being afflicted, rose and surrounded the Pandava, trembling with joined hands and contorted countenances. And being burnt by those weapons, they besought Dhananjaya (for their lives). Then the Brahmarshis, and the Siddhas, and the Maharshis and the mobile beings--all these appeared (on the scene). And the foremost Devarshis, and the celestials and the Yakshas and the Rakshasas and the Gandharvas and the feathered tribes and the (other) sky-ranging beings--all these appeared (on the scene).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वेदाः प्रतिभान्ति स्म द्विजातीनां कथंचन  
@@ -226,6 +246,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Great-sire and all the Lokapalas and the divine Mahadeva, came thither, together with their followers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पितामहश्चैव लोकपालाश्च सर्वशः  
@@ -245,6 +270,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O great king, bearing unearthly variegated blossoms Vayu (the Wind-god) fell to strewing them around the Pandava.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +302,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And sent by the celestials, the Gandharvas chanted various ballads; and, O monarch, hosts of the Apsaras danced (there).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगुश्च गाथा विविधा गन्धर्वाः सुरचोदिताः  
@@ -293,6 +328,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At such a moment, O king, sent by the celestials, Narada arrived (there) and addressed Partha in these sweet words, 'O Arjuna, Arjuna, do thou not discharge the celestial weapons. These should never be discharged when there is no object (fit).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +361,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when there is an object (present), they should also by no means be hurled, unless one is sore pressed; for, O son of the Kurus, to discharge the weapons (without occasion), is fraught with great evil.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिष्ठाने न वाऽनार्तः प्रयुञ्जीत कदाचन  
@@ -346,6 +391,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Dhananjaya, being duly kept as thou hast been instructed to these powerful weapons will doubtless conduce to thy strength and happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतानि रक्ष्यमाणानि धनंजय यथागमम्  
@@ -367,6 +417,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But if they are not properly kept, they, O Pandava, will become the instrument for the destruction of the three worlds. So thou shouldst not act in this way again. O Ajatasatru, thou too wilt behold even these weapons, when Partha will use them for grinding (thy) enemies in battle.'"
+
+Vaisampayana continued, "Having prevented Partha the immortals with others that had come there, went to each his place, O foremost of men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +451,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Kaurava, after they had all gone, the Pandavas began to dwell pleasantly in the same forest, together with Krishna."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

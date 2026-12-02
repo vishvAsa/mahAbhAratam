@@ -35,6 +35,11 @@ title_full = "019 देवताओंका अमृतपान, देव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथावरणमुख्यानि नानाप्रहरणानि च ।  
@@ -62,6 +67,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'Then the Daityas and the Danauas equipped with first-class armours and various weapons attacked the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदमृतं देवो विष्णुरादाय वीर्यवान्।  
@@ -78,6 +88,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सम्भ्रमे उभयेषाममृतादरे सति ॥३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जगाम दानवेन्द्रेभ्यो नरेण सहितः प्रभुः इत्यत्र स्वस्य नारायणीरूपतया स्त्रीरूपत्वादैत्यभीषणाय तदैव गृहीतेन नरेण पुंरूपेण सहित इत्यर्थः । ‘एवं सुतुमुले युद्धे वर्तमाने भयङ्करे । नरनारायणौ देवौ समाजग्मतुराहवम्’ इति उपर्येव वक्ष्यमाणत्वादत्रोक्त एवार्थः ।
 </details>
 </details>
 
@@ -109,6 +124,13 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the meantime the valiant Lord Vishnu in the form of an enchantress accompanied by Nara deceived the mighty Danavas and took away the Amrita from their hands.
+
+"And all the gods at that time of great fright drank the Amrita with delight, receiving it from Vishnu. And while the gods were partaking of it, after which they had so much hankered, a Danava named Rahu was also drinking it among them in the guise of a god. And when the Amrita had reached Rahu's throat only, Surya and Soma (recognised him and) intimated the fact to the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य कण्ठमनुप्राप्ते दानवस्यामृते तदा।  
@@ -139,6 +161,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 
 तब चक्रधारी भगवान् श्रीहरिने अमृत पीनेवाले उस दानवका मुकुटमण्डित मस्तक चक्रद्वारा बलपूर्वक काट दिया॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततो भगवता तस्य इत्यत्र भगवता तत्कालधृतपुंरूपेण भगवता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -148,6 +175,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Narayana instantly cut off with his discus the well-adorned head of the Danava who was drinking the Amrita without permission. And the huge head of the Danava, cut off by the discus and resembling a mountain peak, then rose up to the sky and began to utter dreadful cries. And the Danava's headless trunk, falling upon the ground and rolling thereon, made the Earth tremble with her mountains, forests and islands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +221,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from that time there is a long-standing quarrel between Rahu's head and Surya and Soma. And to this day it swalloweth Surya and Soma (during solar and lunar eclipses).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वैरविनिर्बन्धः कृतो राहुमुखेन वै।  
@@ -199,6 +236,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 
 तभीसे राहुके मुखने चन्द्रमा और सूर्यके साथ भारी एवं स्थायी वैर बाँध लिया; इसीलिये वह आज भी दोनोंपर ग्रहण लगाता है॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततो वैरविनिर्बन्ध इत्यत्र चन्द्रसूर्याभ्यां सह यतो वैरविनिर्बन्धः कृतः ततो राहुः मुखेन तौ ग्रसति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -208,6 +250,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then Narayana quitting his enchanting female form and hurling many terrible weapons at the Danavas, made them tremble.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +275,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus on the shores of the salt-water sea, commenced the dreadful battle of the gods and the Asuras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +328,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And sharp-pointed javelins and lances and various weapons by thousands began to be discharged on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽसुराश्चक्रभिन्ना वमन्तो रुधिरं बहु।  
@@ -305,6 +362,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And mangled with the discus and wounded with swords, darts and maces, the Asuras in large numbers vomited blood and lay prostrate on the earth. Cut off from the trunks with sharp double-edged swords, heads adorned with bright gold, fell continually on the field of battle. Their bodies drenched in gore, the great Asuras lay dead everywhere. It seemed as if red-dyed mountain peaks lay scattered all around. And when the Sun rose in his splendour, thousands of warriors struck one another with weapons. And cries of distress were heard everywhere.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुधिरेणानुलिप्ताङ्गा निहताश्च महासुराः ।  
@@ -324,6 +386,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The warriors fighting at a distance from one another brought one another down by sharp iron missiles, and those fighting at close quarters slew one another with blows of their fists. And the air was filled with shrieks of distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +437,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Everywhere were heard the alarming sounds,--'cut', 'pierce', 'at them', 'hurl down', 'advance'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छिन्धि भिन्धि प्रधाव त्वं पातयाभिसरेति च।  
@@ -396,6 +468,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'And when the battle was raging fiercely, Nara and Narayana entered the field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सुतुमुले युद्धे वर्तमाने महाभये।  
@@ -415,6 +492,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Narayana seeing the celestial bow in the hand of Nara, called to mind his own weapon, the Danava-destroying discus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +519,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And lo! the discus, Sudarsana, destroyer of enemies, like to Agni in effulgence and dreadful in battle, came from the sky as soon as thought of.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -467,6 +554,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when it came, Narayana of fierce energy, possessing arms like the trunk of an elephant, hurled with great force that weapon of extraordinary lustre, effulgent as blazing fire, dreadful and capable of destroying hostile towns.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदागतं ज्वलितहुताशनप्रभं  
@@ -490,6 +582,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that discus blazing like the fire that consumeth all things at the end of Yuga, hurled with force from the hands of Narayana, and falling constantly everywhere, destroyed the Daityas and the Danavas by thousands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +636,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sometimes it blazed like fire and consumed them all; sometimes it struck them down as it coursed through the sky; and sometimes, falling on the earth, it drank their life-blood like a goblin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथासुरा गिरिभिरदीनचेतसो  
@@ -567,6 +669,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"On the other hand, the Danavas, white as the clouds from which the rain hath dropped, possessing great strength and bold hearts, ascended the sky, and by hurling down thousands of mountains, continually harassed the gods. And those dreadful mountains, like masses of clouds, with their trees and flat tops, falling from the sky, collided with one another and produced a tremendous roar.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +704,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when thousands of warriors shouted without intermission in the field of battle and mountains with the woods thereon began to fall around, the earth with her forests trembled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मही प्रविचलिता सकानना  
@@ -620,6 +732,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the divine Nara appeared at the scene of the dreadful conflict between the Asuras and the Ganas (the followers of Rudra), and reducing to dust those rocks by means of his gold-headed arrows, he covered the heavens with dust.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +811,15 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus discomfited by the gods, and seeing the furious discus scouring the fields of heaven like a blazing flame, the mighty Danavas entered the bowels of the earth, while others plunged into the sea of salt-waters.
+
+"And having gained the victory, the gods offered due respect to Mandara and placed him again on his own base. And the nectar-bearing gods made the heavens resound with their shouts, and went to their own abodes. And the gods, on returning to the heavens, rejoiced greatly, and Indra and the other deities made over to Narayana the vessel of Amrita for careful keeping.'"
+
+And so ends the nineteenth section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

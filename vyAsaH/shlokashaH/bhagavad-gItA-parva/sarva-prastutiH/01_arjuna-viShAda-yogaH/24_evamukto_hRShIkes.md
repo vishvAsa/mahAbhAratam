@@ -141,9 +141,20 @@ starts from 2.10.
 वाक्यम् अन्यथा रथं सेनयोर्मध्ये स्थापयामासेत्येतावन्मात्रं ब्रूयात्।
 </details>
 
+
 <details><summary>रामरायः - २४,२५</summary>
 
 एवमिति, भीष्मेति च। एवं गुडाकेशेन अर्जुनेनोक्तो हृषीकेशः, हे भारत धृतराष्ट्र ! उभयोः सेनयोर्मध्ये भीष्मद्रोणप्रमुखतः भीष्मद्रोणयोरग्रे । सार्वविभक्तिकस्तसिः। सर्वेषां महीक्षितां राज्ञां च प्रमुखतः रथोत्तमं स्थापयित्वा ‘हे पार्थ! एतान् समवेतान् कुरून् कुरुवंशजान् दुर्योधनादीन् पश्य’ इत्युवाच॥२४,२५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+O descendant of Bharata, Hrishîkesa (Krishna) thus addressed by Gudâkesa (Arjuna) stationed that excellent car between the two armies in front of Bhîshma and Drona and all the rulers of earth, and said: "O son of Prithâ, look at these assembled Kauravas."
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एवमिति । गुडाकेशः ‘अङ्गुष्ठतर्जनीयोगो गुडानाम्नी तु मुद्रिका’ इति वचनादङ्गुष्ठतर्जनीयोगो गुडेत्युच्यते । तत्परिमाणा अग्रकेशा यस्य स गुडाकेशः । यद्वा ‘गुडो गोलेक्षुपाकयोः’ इत्यभिधानाद्गुडो गोलः । ब्रह्माण्डगोलस्तं तप्तायःपिण्डमग्निरिवान्तर्बहिश्चाक्रति व्याप्नोतीति गुडाकः शिवः । ‘विश्वस्यैकं परिवेष्टितारं ज्ञात्वा शिवम्’ इति श्रुतेः । यद्वा गुडवन्मधुरः सन्भक्तानक्रति प्राप्नोतीति गुडाकः शिवः ‘स्वादुष्किलायं मधुमाꣳउतायन्’ इति श्रुतेः । स शिव ईशो यस्य स गुडाकेशोऽर्जुनस्तेन, हृषीकेशः हृषीकाणामिन्द्रियाणामीशो हृषीकेशः श्रीकृष्णएवमुक्तः सन् रथोत्तमं रथिकसारथिम्यामश्वविशेषैर्ध्वजप्रभावेन चोत्कृष्टत्वेन तद्रथस्योत्तमत्वम् । तं रथोत्तमं सेनयोरुभयोर्मध्ये स्थापयित्वा ।
 </details>
 </details>
 
@@ -163,6 +174,11 @@ starts from 2.11.
 ॥1.24॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Sanjaya said:—Thus spoken to by Gudakesa (one that has overcome sleep), O Bharata, Hrishikesa drove the best of chariots to the middle of the two armies;
+</details>
 </details>
 
 </div>
@@ -178,6 +194,16 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+संजय उवाच
+
+एवमुक्तो हृषीकेशो गुडाकेशेन भारत ॥ २४ ॥
+
+सेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम् ।  
+भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम् ॥ २५ ॥
 </details>
 </details>
 
@@ -251,6 +277,17 @@ Hrsikesa, being told so by Gudakesa (Arjuna), placed the excellent chariot betwe
 
 1.24 एवम् thus; उक्तः addressed; हृषीकेशः Hrishikesha; गुडाकेशेन by Gudakesha (the coneror of sleep; Arjuna); भारत O Bharata (descendant of king Bharata; Dhritarashtra); सेनयोः of the armies; उभयोः of both; मध्ये
 in the middle; स्थापयित्वा having stationed; रथोत्तमम् best of chariots.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sanjaya said : O descendant of Bharata, (Dhritarāshtra) thus spoken to by Gudākesha (Arjuna), Hrishikesha (Sri Krishna), placing that excellent chariot between the two armies, in front of Bhishma, Drona, and all the kings, said, “ See, O son of Prithā (Arjuna), these assembled Kurus.”
+</details>
+
+<details><summary>Telang</summary>
+
+Sañgaya said:
+Thus addressed by Gudâkesa, O descendant of Bharata! Hrishîkesa stationed that excellent chariot between the two armies, in front of Bhîshma and Drona and of all the kings of the earth, and said O son of Prithâ! look at these assembled Kauravas.'
 </details>
 </details>
 

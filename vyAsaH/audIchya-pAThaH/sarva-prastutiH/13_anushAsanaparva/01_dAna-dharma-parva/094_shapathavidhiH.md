@@ -29,6 +29,11 @@ title_full = "094 ब्रह्मसर तीर्थमें अगस्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, "In this connection is cited the old history of the oaths (taken by many Rishis one after another) on the occasion of a sojourn to the sacred waters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रैवोदाहरन्तीममितिहासं पुरातनम् ।  
@@ -48,6 +53,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of the Bharatas, the act of theft had been done by Indra, and the oaths were taken by many royal and regenerate Rishis. Once on a time, the Rishis, having assembled together, proceeded to the western Prabhasa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -82,6 +92,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They held a consultation there which resulted in a resolve on their part to visit all the sacred waters on earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयः समेताः पश्चिमे वै प्रभासे  
@@ -113,6 +128,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There were Sakra and Angiras and Kavi of great learning and Agastya and Narada and Pravata; and Bhrigu and Vasishtha and Kasyapa and Gautama and Viswamitra and Jamadagni, O king! There were also the Rishi Galava, and Ashtaka and Bharadwaja and Arundhati and the Valakhilyas; and Sivi and Dilipa and Nahusha and Amvarisha and the royal Yayati and Dhundhumara and Puru. These foremost of men, placing the high-souled Satakratu, the slayer of Vritra, at their head, went to all the sacred waters one after another, and at last reached the highly sacred Kausiki on the day of the full moon in the month of Magha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +176,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having cleansed themselves of all sins by ablutions performed in all the sacred waters, they at last proceeded to the very sacred Brahmasara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषु तीर्थेष्ववधूतपापा  
@@ -179,6 +204,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bathing in that lake, those Rishis endued with energy like that of fire began to gather and eat the stalks of the lotus. Amongst those Brahmanas, some had extracted the stalks of the lotus and some the stalks of the Nymphoea stellata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +234,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon they found that the stalks extracted by Agastya (and deposited on the bank) had been taken away by somebody. The foremost of Rishis, Agastya, addressing them all, said, 'Who has taken away the good stalks which I had extracted and deposited here?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानाह सर्वानृषिमुख्यानगस्त्यः  
@@ -228,6 +263,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I suspect some one amongst you must have done the act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणोमि कालो हिंसते धर्मवीर्यं  
@@ -251,6 +291,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let him who has taken them away give them back to me. It behoves you not thus to misappropriate my stalks! It is heard that Time assails the energy of Righteousness. That Time has come upon us. Hence, Righteousness is afflicted. It is meet that I should go to heaven for good, before unrighteousness assails the world and establishes itself here! Before the time comes when Brahmanas, loudly uttering the fully Vedas, within the precincts of villages and inhabited places, cause the Sudras to hear them, before the time comes when kings often against the rules of Righteousness from motives of policy, I shall go to heaven for good!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +345,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Before men cease to regard the distinctions between the lower, the middle, and the higher classes, I shall go to heaven for good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा प्रपश्यामि परेण मर्त्यान्  
@@ -324,6 +374,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Before Ignorance assails the world and envelops all things in darkness, I shall go to heaven for good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमाहुरार्ता ऋषयो महर्षिं  
@@ -347,6 +402,29 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Before the time comes when the strong begin to lord it over the weak and treat them as slaves, I shall go to heaven for good. Indeed, I dare not remain on earth for witnessing these things.' The Rishis, much concerned at what he said, addressed that great ascetic and said, 'We have not stolen thy stalks! Thou shouldst not harbour these suspicions against us. O great Rishi, we shall take the most frightful oaths!' Having said these words, conscious of their own innocence, and desirous of upholding the cause of righteousness, those Rishis and sages of royal descent then began to swear, one after another, the following oaths.'" [^g13_13_94_1_n1] [^g13_13_94_1_n2]
+
+[^g13_13_94_1_n1]: The scriptures declare that Righteousness loses its strength as Time advances. In the Krita age, it exists in entirety. In the Treta, it loses a quarter. In the Dwapara, another quarter is lost. In the Kali age, full three quarters are lost and only a quarter is all that remains.
+
+[^g13_13_94_1_n2]: The Rishis think that the distinctions between the lower, the middling, and the higher classes of society are eternal, and nothing can be a greater calamity than the effacement of those distinctions. Equality of men, in their eyes, is an unmitigated evil.
+
+"Bhrigu said, 'Let him who has stolen thy stalks censure when censured, assail when assailed, and eat the flesh that is attached to the back-bone of animals (slaughtered in sacrifice)!'" [^g13_13_94_2_n1]
+
+[^g13_13_94_2_n1]: Forgiveness is the duty of the Brahmana. To fall off from forgiveness is to fall off from duty. To censure when censured and assail the assailer, are grave transgressions in the case of a Brahmana. The idea of retaliation should never enter the Brahmana's heart; for the Brahmana is the friend of the universe. His behaviour to friend and foe should be equal. To eat the flesh that attaches itself to the back-bone of a slaughtered animal is also a grave transgression.
+
+"Vasishtha said, 'Let him who has stolen thy stalks neglect his Vedic studies, leash hounds, and having, taken himself to the mendicant order live in a city or town!' [^g13_13_94_3_n1]
+
+[^g13_13_94_3_n1]: A religious mendicant should always wander over the Earth, sleeping where night overtakes him. For such a man to reside in a city or town is sinful.
+
+"Kasyapa said, 'Let him who has stolen thy stalks sell all things in all places, misappropriate deposits, and give false evidence!'
+
+"Gautama said, 'Let him who has stolen thy stalks live, displaying pride in all things, with an understanding that does not see all creatures with an equal eye, and always yielding himself to the influence of desire and wrath! Let him be a cultivator of the soil, and let him be inspired by malice!' [^g13_13_94_5_n1]
+
+[^g13_13_94_5_n1]: To till the soil is a transgression for a Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +477,11 @@ _भृगु बोले—_ मुने! जिसने आपके कम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Angiras said, 'Let him who has stolen thy stalks be always impure!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +608,11 @@ _धुन्धुमारने कहा—_ जिसने आपके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let him be a censurable Brahmana (for his misdeeds). Let him leash hounds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिकित्सायां प्रचरतु भार्यया चैव पुष्यतु।  
@@ -575,6 +663,11 @@ _दिलीप बोले—_ जो आपका कमल चुराक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let him be guilty of Brahmanicide.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृथामांसं समश्नातु दिवा गच्छतु मैथुनम्।  
@@ -599,6 +692,25 @@ _शुक्रने कहा—_ जो आपका कमल चुरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let him be averse to expiations after having committed transgressions!'"
+
+"Dhundhumara said, 'Let him who has stolen thy stalks be ungrateful to his friends! Let him take birth in a Sudra woman! Let him eat alone any good food (coming to the house), without sharing it with others!'" [^g13_13_94_7_n1]
+
+[^g13_13_94_7_n1]: Good food should never be taken alone. It should always be shared with children and servants.
+
+"Dilipa said, 'Let him who has stolen thy stalks descend to those regions of misery and infamy which are reserved for that Brahmana who re-sides in a village having but one well and who has sexual congress with a Sudra woman!'" [^g13_13_94_8_n1]
+
+[^g13_13_94_8_n1]: A village having only one well should be abandoned by a Brahmana, for he should not draw water from such a well which is used by all classes of the population.
+
+"Puru said, 'Let him who has stolen thy stalks adopt the occupation of a physician! Let him be supported by the earnings of his wife! Let him draw his sustenance from his father-in-law!'"
+
+"Sukra said, 'Let him who has stolen thy stalks eat the flesh of animals not slain in sacrifices! Let him have sexual congress at day-time! Let him be a servant of the king!'"
+
+"Jamadagni said, 'Let him who has stolen thy stalks study the Vedas on forbidden days or occasions. Let him feed friends at Sraddhas performed by him! Let him eat at the Sraddha of a Sudra!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +744,11 @@ _जमदग्नि बोले—_ जिसने आपके कमल �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sivi said, 'Let him who has stolen thy stalks die without having established a fire (for daily worship)! Let him be guilty of obstructing the performance of sacrifices by others! Let him quarrel with those that are observant of penances!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाहिताग्निर्म्रियतां यज्ञे विघ्नं करोतु च।  
@@ -657,6 +774,11 @@ _शिबिने कहा—_ जो आपका कमल चुरा ल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yayati said, 'Let him who has stolen thy stalks be guilty of having sexual congress with his wife when she is not in her season and when he is himself in the observance of a vow and bears matted locks on his head! Let him also disregard the Vedas!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनृतौ च व्रती चैव भार्यायां स प्रजायतु।  
@@ -681,6 +803,11 @@ _ययातिने कहा—_ जिसने आपके कमलो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Nahusha said, 'Let him who has stolen thy stalks live in domesticity after having betaken himself to the vow of mendicancy! Let him act in whatever way he pleases (and without restraint of any kind), after having undergone the initiatory rites in view of a sacrifice or some solemn observance!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -714,6 +841,19 @@ _नहुष बोले—_ जिसने आपके कमलोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let him take pecuniary gratification for prelections to disciples (on any branch of knowledge that the latter come to learn)!'
+
+"Amvarisha said, 'Let him who has stolen thy stalks be cruel and unrighteous in his behaviour towards women and kinsmen and kine! Let him be guilty also of Brahmanicide!'"
+
+"Narada said, 'Let him who has stolen thy stalks be one that identifies the body with the soul! Let him study the scriptures with a preceptor that is censurable! Let him chant the Vedas, offending at each step against the rules of orthoepy! Let him disregard all his seniors!'"
+
+"Nabhaga said, 'Let him who has stolen thy stalks always speak false-hoods and quarrel with those that are righteous! Let him bestow his daughter in marriage after accepting a pecuniary gratification offered by his son-in-law!'"
+
+"Kavi said, 'Let him who has stolen thy stalks he guilty of striking a cow with his foot. Let him make water, facing the sun! Let him cast off the person that seeks shelter at his hands!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृशंसस्त्यक्तधर्मोऽस्तु स्त्रीषु ज्ञातिषु गोषु च।  
@@ -738,6 +878,11 @@ _अम्बरीषने कहा—_ जो आपका कमल ले 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Viswamitra said, 'Let him who has stolen thy stalks become a servant that behaves with deceit towards his master! Let him be the priest of a king! Let him be the Ritwik of one that should not be assisted at his sacrifices!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -874,6 +1019,11 @@ _पर्वतने कहा—_ जो आपका कमल ले गय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Parvata said, 'Let him who has stolen thy stalks be the chief of a village!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वपापसमादानं नृशंसे चानृते च यत्।  
@@ -898,6 +1048,11 @@ _भरद्वाजने कहा—_ जिसने आपके कम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let him make journeys on asses!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -956,6 +1111,11 @@ _गालव बोले—_ जो आपका कमल चुरा ले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let him leash hounds for a living!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वश्र्वापवादं मदतु भर्तुर्भवतु दुर्मनाः।  
@@ -987,6 +1147,11 @@ _अरुन्धती बोलीं—_ जिस स्त्रीने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bharadwaja said, 'Let him who has stolen thy stalks be guilty of all the demerits that become his who is cruel in his behaviour and untruthful in speech!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1065,6 +1230,11 @@ _सुरभि बोली—_ जो गाय आपका कमल ले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Ashtaka said, 'Let him who has stolen thy stalks be a king destitute of wisdom capricious and sinful in his behaviour, and disposed to rule the Earth unrighteously!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु तैः शपथैः शप्यमानै-  
@@ -1095,6 +1265,11 @@ _भीष्मजी कहते हैं—_ कौरवेन्द्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Galava said, 'Let him who has stolen thy stalks be more infamous than a sinful man! Let him be sinful in his acts towards his kinsmen and relatives! Let him proclaim the gifts he makes to others!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीन्मघवा प्रत्ययं स्वं  
@@ -1124,6 +1299,25 @@ _भीष्मजी कहते हैं—_ कौरवेन्द्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arundhati said, 'Let her who has stolen thy stalks speak ill of her mother-in-law! Let her feel disgust for her lord. Let her eat alone any good food that comes to her house!'"
+
+"The Valakhilyas said, 'Let him who has stolen thy stalks stand on one foot at the entrance of a village (for earning his subsistence)! Let him. while knowing all duties, be guilty of every breach!'" [^g13_13_94_25_n1]
+
+[^g13_13_94_25_n1]: The penance that is involved in standing on one foot should be practised, like all other penances, in the woods. To practise a penance on the way leading to a village so that people may be induced to make gifts, is a transgression of a grave kind.
+
+"Sunahsakha said, 'Let him who has stolen thy stalks be a Brahmana that sleeps in happiness, having disregarded his daily Homa! Let him, after becoming a religious mendicant, behave in whatever way he pleases, without observing any restraint!'"
+
+"Surabhi said, 'Let her who has stolen thy stalks be milked, with her (hind) legs bound with a rope of human hair, and with the aid of a calf not her own, and, while milked, let her milk be held in a vessel of white brass!' [^g13_13_94_27_n1]
+
+[^g13_13_94_27_n1]: Some kine that are vicious have their hind legs tied with a rope while they are milked. If the rope be made of human hair, the pain felt is supposed to be very great. To obtain the aid of a calf belonging to another cow is regarded as sinful. To the cow also, the process of sucking cannot be agreeable. If the milk is held in a vessel of white brass, it becomes unfit for gods and guests.
+
+"Bhishma continued, 'After the Rishis and the royal sages had sworn these diverse oaths, O Kuru king, the thousand-eyed chief of the deities, filled with joy, cast his looks on the angered Rishi Agastya. Addressing the Rishi who was very angry at the disappearance of his lotus-stalks, Maghavat thus declared what was passing in his mind. Hear, O king, what the words were that Indra spoke in the midst of those regenerate and celestial Rishis and royal sages.'"
+
+"Sakra said, 'Let him who has stolen thy stalks be possessed of the merit of him who bestows his daughter in marriage upon a Brahmana that has duly observed the vow of Brahmacharya or that has duly studied the Samans and the Yajuses! Let him also have the merit of one that undergoes the final bath after completing one's study of the Atharva Veda!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्वर्यवे दुहितरं ददातु  
@@ -1145,6 +1339,11 @@ _इन्द्र बोले—_ ब्रह्मन्! जो आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let him who has stolen thy stalks have the merit of having studied all the Vedas. Let him be observant of all duties and righteous in his behaviour! Indeed, let him go to the region of Brahman!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1171,6 +1370,11 @@ _इन्द्र बोले—_ ब्रह्मन्! जो आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Agastya said, 'Thou hast, O slayer of Vala, uttered a benediction instead of a curse!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीर्वादस्त्वया प्रोक्तः शपथो बलसूदन।  
@@ -1195,6 +1399,13 @@ _अगस्त्यने कहा—_ बलसूदन! आपने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(It is evident), thou hast taken my stalks!" Give them to me, for that is the eternal duty!'"
+
+"Indra said, 'O holy one, I did not remove thy stalks, led by cupidity! Indeed, I removed them from desire of hearing this conclave recite what the duties are that we should observe. It behoveth thee not to give way to anger!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1221,6 +1432,11 @@ _इन्द्र बोले—_ भगवन्! मैंने लोभ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duties are the foremost of Srutis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1262,6 +1478,11 @@ _इन्द्र बोले—_ भगवन्! मैंने लोभ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duties constitute the eternal path (for crossing the sea of the world)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स महेन्द्रेण तपस्वी कोपनो भृशम्।  
@@ -1302,6 +1523,15 @@ _इन्द्र बोले—_ भगवन्! मैंने लोभ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have listened to this discourse of the Rishis (on duties) that is eternal and immutable, and that transcends all change! Do thou then, O foremost of learned Brahmanas, take back these stalks of thine! O holy one, it behoves thee to forgive my transgression, O thou that art free from every fault!'" [^g13_13_94_31_n1]
+
+[^g13_13_94_31_n1]: The discourse is called eternal and immutable because of its subject being so. Duties are eternal truths.
+
+"Bhishma continued, 'Thus addressed by the chief of the deities, the ascetic, viz., Agastya, who had been very angry, took back his stalks. Endued with great intelligence, the Rishi became cheerful. After this, those denizens of the woods proceeded to diverse other sacred waters. Indeed, repairing to those sacred waters they performed their ablutions everywhere. The man who reads this narrative with close attention on every Parva day, will not have to become the progenitor of an ignorant and wicked son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आख्यानं य इदं युक्तः पठेत् पर्वणि पर्वणि।  
@@ -1322,6 +1552,11 @@ _इन्द्र बोले—_ भगवन्! मैंने लोभ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He will never be destitute of learning. No calamity will ever touch him. He will, besides, be free from every kind of sorrow. Decrepitude and decay will never be his. Freed from stains and evil of every kind, and endued with merit, he is sure to attain to Heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तमापत्‌ स्पृशेत्‌ काचिद् विज्वरो नजरावहः।  
@@ -1341,6 +1576,13 @@ _इन्द्र बोले—_ भगवन्! मैंने लोभ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who studies this Sastra observed by the Rishis, is sure, O prince of men, to attain to the eternal region of Brahman that is full of felicity!'" [^g13_13_94_32_n1]
+
+[^g13_13_94_32_n1]: This discourse on duties delivered by the Rishis is called a Sastra. Literally, anything that governs men, i.e., regulates their behaviour, is called a Sastra. As such, the enumeration of duties occurring in this Lesson, although it has been made by a reference to their breaches, is therefore, a Sastra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

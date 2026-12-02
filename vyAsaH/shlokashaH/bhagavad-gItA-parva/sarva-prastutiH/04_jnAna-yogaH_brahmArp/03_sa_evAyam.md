@@ -40,6 +40,11 @@ title = "03 स एवायम्"
 
 4.3 It is the same ancient, unchanged Yoga which is now taught to you, who out of friendship and overwhelming devotion have resorted to Me whole-heartedly. The meaning is that it has been taught to you fully with all its accessories. Because it is the most mysterious knowledge declared in the Vedanta, it cannot be known or taught by anyone other than Myself. In this connection, in order to know the truth about the Lord's descent correctly, Arjuna asked:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'This self-same ancient Yoga is what is now propounded by Me to thee,—mysterious and best—, as thou art My devotee, My friend.
+</details>
 </details>
 
 </div>
@@ -116,11 +121,29 @@ has said something contradictory, therefore, in order to prevent that
 यस्मादेतज्ज्ञानमुत्तमं रहस्यं अतिगोप्यम्।
 </details>
 
+
 <details><summary>रामरायः - ३</summary>
 
 स इति। दुर्बलान् अजितेन्द्रियान् प्राप्य नष्टं योगमुपलभ्य ज्ञात्वा अपुरुषार्थसम्बन्धिनं पुरुषार्थविधुरं लोकं च उपलभ्य, स एवायं पुरातनो योगोऽद्य मया ते प्रोक्तः। ननु किमिति मह्यमेवोक्तवानसीत्यत आह`—`भक्तोऽसि म इति। ननु भक्ता अपि बहवः सन्त्येवेत्यत आह`—`सखा चेति। ननु कुतो भक्ताय सख्य एवैतद् वक्तव्यम्? अत आह— रहस्यमिति। एतदिति क्लीबत्वादाह— योगो ज्ञानमिति। अतीव रहस्यत्वादमुं योगं नाभक्ताय ब्रूयात् , नाप्यसखायेत्यर्थः॥३॥
 
 [[१९८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That same ancient Yoga has been today taught to thee by Me, seeing that thou art My devotee and friend; for, this is the Supreme Secret.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+स एवायमिति । पूर्वं विवस्वते संप्रदायप्रवृत्तये पुरातनः अनादिश्रुतिमूलकत्वात्सनातनो यो योगः प्रोक्तः संसारध्वान्तविध्वंसकः स एवायं योगो मयाद्य कर्तृत्वभोक्तृत्वभ्रमेण मुह्यमानाय ते तुभ्यं प्रोक्तः । बुद्धिमोहविच्छित्तये उपदिष्ट इत्यर्थः । अर्जुनस्य ज्ञानोपदेशयोग्यतां दर्शयति-भक्त इत्यादिना । ऽयथा शिवमयो विष्णुरेवं विष्णुमयः शिवःऽ इति शिवकेशवयोरभेदश्रवणाच्चिच्चद्रूपं मामेव बहिरन्तरमायया श्रद्धया भजस्यतो मे भक्तोऽसि सदा मद्भजनशीलोऽसि । सखा सखा चासि स्निग्धः, सख्युः स्मरणश्रवणादिभिर्द्रवीभूयमानचित्तः स्निग्धश्चासि । ममायं भक्तः स्निग्धश्चेति हेतोरेव स योगस्त उपदिष्ट इत्यर्थः । किमेवं पात्रपरिशीलनं योगोपदेशायेत्यत आह-रहस्यमिति । गृहस्थानामकार्मिणां उत्तमं सर्वोत्तमं परं ब्रह्म तत्प्राप्तिहेतुत्वादुत्तमसाधनं मुक्तेरत एव रहस्यमत एव न कस्मैचिद्वक्तव्यमित्यर्थः ।  
+राजसाधारणोऽयं कृष्णः वसुदेवपुत्रत्वादनेनोक्तमिदं शास्त्रमप्रमाणमित्यत्र गीतायां सर्वेषामविश्वासः स्यात्तद्वक्तुर्भगवत ईश्वरत्वे विज्ञाते श्रद्धाभक्तिभ्यां प्रवृत्तिः संपद्येत तया सर्वे कृतार्थाः स्युरिति श्रीकृष्णस्य परमेश्वरत्वं तन्मुखेनैव प्रथयितव्यमित्याशयेनार्जुन उवाच —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+स एवेति । यो ऽयं योगो विवस्वते प्रतिपादितः चिरंतनवेदमूलकत्वात् पुरातनः । स एवायं ज्ञानयोगो ऽद्य गुरुशिष्यपरंपराऽध्ययनाभावेन तिरोहितो ऽपि पुनः प्रकटयितुं मे मम भगवतो निष्ठाद्वयात्मकसूक्तिलोलुपता भक्तिः, यतः तद्वान् त्वमतो भक्तो ऽसीति स्निग्धबन्धुत्वात् सखा चेति च मुख्याधिकारिणं प्रति ज्ञानयोगो वक्तव्य इति परमेश्वरेण मया प्रोक्तः । कस्मादन्यस्मै न प्रोक्तवानिति तत्राह—रहस्यमिति । हि यस्मात् प्रत्यगभिन्नब्रह्मज्ञानस्यानधिकारिणे ऽवक्तव्यत्वात् तदेतज्ज्ञानमतिरहस्यम्; किमतिदुर्लभमिति तत्राह—उत्तममिति । रहस्यानामपि रहस्यत्वादुत्तमम् । तस्मादनधिकारिणे त्वया ऽन्येन वा ऽपि न दातव्यम् । न चैतदिति योगः कथं विशेष्यत इति वाच्यम्; स्वोक्तयोगज्ञानयोः पर्यायत्वविवक्षया योग एव ज्ञानमिति भगवतोक्तत्वात्तद्भेदो लिङ्गनिष्ठो मन्तव्य इत्यर्थः ।  
+अज्ञलोकस्य भगवत्यनीश्वरत्वशङ्कामुन्मूलयितुं भगवदुक्तावसंभवं मन्यमान इवार्जुन उवाच—
 </details>
 </details>
 
@@ -156,6 +179,11 @@ has said something contradictory, therefore, in order to prevent that
 इत्येवोक्तमिह **त्वयं धर्म** इति। लोकेऽस्मिन्द्विविधा 3।3
 इत्यत्रोक्तस्यकर्मणैव इत्युदाहरणमुक्तमिति तत्रापि न दोषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That very Yoga of ancient times is now taught to thee by Me; for thou art My devotee and My friend; indeed, this is the supreme secret.
+</details>
 </details>
 
 </div>
@@ -171,6 +199,48 @@ has said something contradictory, therefore, in order to prevent that
 <details><summary>शङ्करनारायणः</summary>
 
 4.1-3 Evam etc. upto uttamam. Eventhough it has come down by regular succession of teacher, it is lost now. By this \[statement\] the Bhagavat indicates the rarity (or difficulty) and respectability of this knowledge. You are My devotee and friend too : You are a devotee having nothing but Me as your final goal and you are a friend too. This 'too' indicates the secondary importance \[of the friendship\]. Hence, just as in the sentence 'wander begging food \[etc\]', the importance lies in the act of begging food, but unimportance in the act of bringing the cow; in the same way, in the present case it is devotion towards the teacher that is important and not the friendship also. This is the idea intended here.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+स एवायं मया तेऽद्य योगः प्रोक्तः पुरातनः ।  
+भक्तोऽसि मे सखा चेति रहस्यं ह्येतदुत्तमम् ॥ ३ ॥
+
+एवम् अनेन प्रकारेणैव यथा तुभ्यं प्रोक्तो यो योगस्तथैव  
+विवस्वते महायोगीश्वराय सवित्रे योगम् एनम् अहं परमेश्वर एव  
+कस्मिंश्चित् काले  
+निजयोगैश्वर्यपरिकल्पितनिरतिशयप्रभावमयविग्रहः प्रोक्तवान्  
+उपदिष्टवान् । कीदृशं योगम् । अव्ययं परमकारणवत् न कदाचित्  
+व्येति क्षीयते यः । स हि जगत्सर्गादिलक्षणं कर्म अनुतिष्ठन्नपि  
+परमेश्वरः  
+प्राक्प्रतिपादिताद्वयचिन्मात्रैकलक्षणस्वभावविमर्शैकनिष्ठतया  
+ज्ञानकर्मसमुच्चयानुष्ठानात्मकस्य अस्य योगस्य  
+प्रथमोऽनुष्ठाता, इति तद्वत् योगस्य प्राधान्येन सम्बन्धमुक्त्वा  
+क्रमेण अनुष्ठानसम्प्रदायतया तमेव सम्बन्धं विवृणोति  
+विवस्वान्मनवे प्राह इति स विवस्वान् पुत्राय मनुसंज्ञाय आदिराजाय  
+प्राह प्रोवाच । प्राहेति लिटश्छान्दस आहादेशः । सोऽपि  
+मनुरिक्ष्वाकुसंज्ञाय पुत्रायैव अव्रवीत् । एवं
+
+प्. ९३) परमेश्वरादेव प्रभृति परम्परया  
+योग्यपुत्रादिशिष्यरूपप्रबन्धप्रवृत्त्या ख्यातं लोके प्रथितं  
+सन्तमन्ये जनकप्रभृतयो राजर्षयो राज्यलक्षणं कर्म कुर्वाणा अपि  
+यथोक्तज्ञाननिष्ठत्वादृषयो मुनयः इमं यथोक्तं विदुः  
+विदांचक्रुरिति अस्मिन्नर्थे च्छान्दसः प्रयोगः । महता कालेन  
+युगसहस्रादिसंख्येन लोकस्य  
+क्रमापचीयमानप्रज्ञादिसर्वगुणत्वात् योग्यप्रतिपत्त्रभावात् नष्टः  
+अन्तर्धानमागतः परमकारणे एव व्यवस्थितः इत्यर्थः । स एव  
+अभ्रष्टस्वरूपः अद्य अस्मिन् काले मया परमेश्वरेणैव  
+जगदुपकाराय यादवकुलावतीर्णेन ते तुभ्यं पुरातनो नित्यो योगः  
+प्रोक्तः यतो मम भक्तोऽसि शुश्रूषुस्त्वं तथा सखा सुहृत् । अतो  
+भक्तिसौहार्दलक्षणमुख्यशिष्यगुणसम्पन्नाय मया  
+तुभ्यपदिष्टम् । यत उत्तमं सर्वरहस्यानां प्रकृष्टमेतद्रहस्यम् ॥  
+३ ॥  
+एवमनेन अस्य शास्त्रस्य सम्बन्धविषयावपि प्रतिपादितौ ।  
+निरुत्तरविज्ञानमयदिव्यचक्षुर्दानेन  
+पुरस्तात्प्रत्यक्षीकरिष्यमाणपारमार्थिकस्वरूपस्य अर्जुनस्य  
+स्वात्मनि यदुकुलोद्भूतमनुष्यमात्रप्रतिपत्तिनिराकरणद्वारेण  
+भगवता पारमैश्वर्यमात्मनः कथयितुं च प्रस्तुतम् । अत एव  
+संजातसंशयोऽर्जुन उवाच
 </details>
 </details>
 
@@ -258,6 +328,20 @@ has said something contradictory, therefore, in order to prevent that
 4.3 सः that; एव even; अयम् this; मया by Me; ते to thee; अद्य today; योगः
 Yoga; प्रोक्तः has been taught; पुरातनः ancient; भक्तः devotee; असि thou art; मे My; सखा friend; च and; इति thus; रहस्यम् secret; हि for; एतत्
 this; उत्तमम् best.Commentary This Yoga contains profound and subtle teachings. Hence it is the supreme secret which is revealed by the Lord.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That very ancient Yoga has been taught by Me to you this day, since you are My devotee and friend; for this is a supreme secret.
+</details>
+
+<details><summary>Telang</summary>
+
+That same primeval devotion I have declared to you to-day, seeing. that you are my devotee and friend, for it is the highest mystery. [^telang_4_p1_n1] [^telang_4_p1_n2]
+
+[^telang_4_p1_n1]: Because its fruit is imperishable, viz. final emancipation.
+
+[^telang_4_p1_n2]: In the Khândogya-upanishad, Manu is the channel of communication for some doctrine taught by Pragâpati, which Manu teaches the 'people,' interpreted by Sankara to mean Ikshvâku, &c. (p. 178; see too p. 625).
 </details>
 </details>
 

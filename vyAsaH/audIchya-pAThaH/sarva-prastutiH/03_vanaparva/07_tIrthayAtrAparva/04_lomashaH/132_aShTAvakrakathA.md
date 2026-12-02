@@ -31,6 +31,11 @@ title_full = "132 अष्टावक्रके जन्मका वृत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'See here, O lord of men, the sacred hermitage of Swetaketu, son of Uddalaka, whose fame as an expert in the sacred mantras is so widely spread on earth. This hermitage is graced with cocoanut trees.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः कथ्यते मन्त्रविदग्धबुद्धि-  
@@ -60,6 +65,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here Swetaketu beheld the goddess Saraswati in her human shape, and spake unto her, saying, 'May I be endowed with the gift of speech!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साक्षादत्र श्वेतकेतुर्ददर्श  
@@ -83,6 +93,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that yuga, Swetaketu, the son of Uddalaka, and Ashtavakra, the son of Kahoda, who stood to each other in the relation of uncle and nephew, were the best of those conversant with the sacred lore.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +160,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those two Brahmanas, of matchless energy, who bore unto each other the relationship of uncle and nephew, went into the sacrificial ground of king Janaka and there defeated Vandin in a controversy. Worship, O son of Kunti, with thy brothers, the sacred hermitage of him who had for his grandson Ashtavakra, who, even when a mere child, had caused Vandin to be drowned in a river, after having defeated him in a (literary) contest.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपास्स्व कौन्तेय सहानुजस्त्वं  
@@ -176,6 +196,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, Tell me, O Lomasa, all about the power of this man, who had in that way defeated Vandin. Why was he born as Ashtavakra (crooked in eight parts in his body)?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथंप्रभावः स बभूव विप्र-  
@@ -204,6 +229,11 @@ _युधिष्ठिरने पूछा—_ लोमशजी! उन �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Lomasa said, The sage Uddalaka had a disciple named Kahoda of subdued passions, and entirely devoted to the service of his preceptor and who had continued his studies long.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +266,11 @@ _लोमशजीने कहा—_ राजन्! महर्षि उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmana had served his tutor long, and his preceptor, recognising his service, gave him his own daughter, Sujata, in marriage, as well as a mastery over the Shastras. And she became with child, radiant as fire. And the embryo addressed his father while employed in reading, 'O father, thou hast been reading the whole night, but (of all that) thy reading doth not seem to me correct.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वै विप्रः पर्यचरत् सशिष्य-  
@@ -258,6 +293,11 @@ _लोमशजीने कहा—_ राजन्! महर्षि उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even in my fetal state I have, by thy favour, become versed in the Shastras and the Vedas with their several branches.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +335,11 @@ _नेदं पितः सम्यगिवोपवर्तते ॥ १
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I say, O father, that what proceeds from thy mouth, is not correct.' Thus insulted in the presence of his disciples, the great sage in anger cursed his child in the womb, saying, 'Because thou speakest thus even while in the womb, therefore thou shalt be crooked in eight parts of the body.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपालब्धः शिष्यमध्ये महर्षिः  
@@ -324,6 +369,11 @@ _नेदं पितः सम्यगिवोपवर्तते ॥ १
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The child was accordingly born crooked, and the great sage was ever after known by the name of Ashtavakra. Now, he had an uncle named Swetaketu who was the same age with himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वै तथा वक्र एवाभ्यजाय-  
@@ -348,6 +398,11 @@ _नेदं पितः सम्यगिवोपवर्तते ॥ १
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afflicted by the growth of the child in the womb, Sujata, desirous of riches, conciliating her husband who had no wealth told him in private: 'How shall I manage, O great sage, the tenth month of my pregnancy having come?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्पीड्यमाना तु तदा सुजाता  
@@ -371,6 +426,11 @@ _नेदं पितः सम्यगिवोपवर्तते ॥ १
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast no substance whereby I may extricate myself from the exigencies, after I have been delivered."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +460,11 @@ _नेदं पितः सम्यगिवोपवर्तते ॥ १
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by his wife, Kahoda went unto king Janaka for riches. He was there defeated in a controversy by Vandin, well versed in the science of arguments, and (in consequence) was immersed into water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +496,11 @@ _नेदं पितः सम्यगिवोपवर्तते ॥ १
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing that his son-in-law had been defeated in a controversy by Vandin and caused to be drowned by him, Uddalaka spake unto his daughter Sujata, saying, 'Thou shall keep it a secret from Ashtavakra.' She accordingly kept her counsel--so that Ashtavakra, when born, had heard nothing about the matter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्दालकस्तं तु तदा निशम्य  
@@ -454,6 +524,11 @@ _नेदं पितः सम्यगिवोपवर्तते ॥ १
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he regarded Uddalaka as his father and Swetaketu as his brother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +554,11 @@ _नेदं पितः सम्यगिवोपवर्तते ॥ १
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when Ashtavakra was in his twelfth year, Swetaketu one day saw the former seated on his father's lap. And thereat he pulled him by the hand, and on Ashtavakra's beginning to cry, he told him, 'It is not the lap of thy father.' This cruel communication went direct into Ashtavakra's heart and it pained him sorely.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वर्षे द्वादशे श्वेतकेतु-  
@@ -502,6 +582,11 @@ _नेदं पितः सम्यगिवोपवर्तते ॥ १
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he went home and asked his mother saying, 'Where is my father?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -531,6 +616,11 @@ _नेदं पितः सम्यगिवोपवर्तते ॥ १
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon Sujata who was greatly afflicted (by his question), and apprehending a curse told him all that had happened. And having heard all, the Brahmana at night said unto his uncle Swetaketu, 'Let us go unto the sacrifice of king Janaka, wherein many wonderful things are to be seen. There we shall listen to the controversy between the Brahmanas and shall partake of excellent food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुजाता परमार्तरूपा  
@@ -557,6 +647,11 @@ _नेदं पितः सम्यगिवोपवर्तते ॥ १
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Our knowledge also will increase. The recitation of the sacred Vedas is sweet to hear and is fraught with blessings.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचक्षणत्वं च भविष्यते नौ  
@@ -578,6 +673,11 @@ _नेदं पितः सम्यगिवोपवर्तते ॥ १
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then they both--uncle and nephew--went unto the splendid sacrifice of king Janaka. And on being driven from the entrance, Ashtavakra met the king and addressed him in the following words."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

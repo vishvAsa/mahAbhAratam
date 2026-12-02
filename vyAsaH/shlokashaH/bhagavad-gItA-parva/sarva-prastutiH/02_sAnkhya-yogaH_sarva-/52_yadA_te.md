@@ -42,6 +42,11 @@ title = "52 यदा ते"
 
 2.52 If you act in this manner and get freed from impurities, your intellect will pass beyond the tangle of delusion. The dense impurity of sin is the nature of that delusion which generates attachment to infinitesimal results, of which you have already heard much from us and will hear more later on. You will then immediately feel, of your own accord, renunciation or feeling of disgust for them all. Sri Krsna now teaches the goal called self-realisation (Yoga) which results from the performance of duty as taught in the passage beginning with 'Now, listen to this with regard to Karma Yoga' (2.39) which is based on the knowledge of the real nature of the self gained through the refinement of the mind.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'When thy understanding well soareth beyond the maze of (world-) bewilderment, then from what has been heard, and what shall be heard (from Me), thou shalt get to indifference (or disgust for saṁsāra).'
+</details>
 </details>
 
 </div>
@@ -164,11 +169,30 @@ becomes apparent.\] becomes fruitless.
 फलेनान्तःकरणशुद्धिं ज्ञास्यसीत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - ५२</summary>
 
 यदेति। यदा ते बुद्धिः मोहकलिलं व्यतितरिष्यति, तदा श्रोतव्यस्य श्रुतस्य च निर्वेदं गन्तासि। कालुष्यमेव कार्यद्वारा दर्शयति— येनेति। आत्मानात्मविवेकरूपो बोधो ज्ञानं, तं कलुषीकृत्य अपहृत्य, विषयं शब्दादिकं प्रति अन्तःकरणं येन प्रवर्त्यते तत् कालुष्यमित्यन्वयः। विवेकजलकलुषीकरणादविवेकस्य रजस इव कलिलशब्दव्यवहार इति भावः। श्रुतेन किम्? श्रोतव्येन किम्? इति श्रुतश्रोतव्यविषयं निर्वेदं प्राप्स्यसीत्यर्थः। श्रुतं श्रोतव्यञ्चेति। आत्मनोऽन्यत् सर्वं धर्मशास्त्रादिकमित्यर्थः। आत्मनस्तु यावत्साक्षात्कारं सर्वदाऽपि श्रोतव्यत्वान्न तत्र निर्वेद उचितः - ‘आत्मा वा अरे द्रष्टव्यः श्रोतव्यः’ इति श्रुतेः ‘आसुप्तेरामृतेः कालं नयेद् वेदान्तचिन्तया’ इति स्मृतेश्च॥५२॥
 
 [[११९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When thy mind shall cross beyond the mire of delusion, then wilt thou attain to a disgust of what is yet to be heard and what has been heard.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यदेति । सदसद्विवेकशून्यतयान्तःकरणमसत्स्वेव विषयेषु रम्यमरम्यमिष्टमनिष्टं ग्राह्यमग्राह्यमिति येन रागद्वेषग्रस्तं सत्सर्वदा प्रवर्तते तदेव मोहकलिलं मोहो विचित्तता विषयजातमेतत्सर्वमसन्मायिकं तुच्छमिति विवेकाभावः पदार्थापरिज्ञानं तदेव कलिलं कालुष्यं दर्पणस्य धूलिपटलवद्विवेकबुद्धेरावरणमेवंलक्षणं मोहकलिलं ते बुद्धिर्यदा व्यतितरिष्यति ‘यदिदं मनसा वाचा चक्षुर्भ्यां श्रवणादिभिः । नश्वरं गृह्यमाणं च विद्धि मायामनोमयम् ॥ ऽ इत्यादिवचनार्थस्य सम्यग्ग्रहणजन्येएन शिवप्रसादमूलकेन दृश्यमानं सर्वं मिथ्यैवेति निश्चयेन यदा त्यक्ष्यति तदा श्रोतव्यस्य श्रुतस्य च, द्रष्टव्यस्य दृष्टस्य च, ज्ञातव्यस्य ज्ञातस्य च, गृहीतस्य ग्राह्यस्य च वस्तुनो मिथ्यात्वमेव विज्ञाय निर्वेदं वैराग्यं सर्वत्रासंबुद्धिलक्षणं गन्तासि प्राप्स्यसि । व्यवहार्यस्य मिथ्यात्वाद्व्यवहारस्य मिथ्यार्थगोचरत्वान्निष्फलेनानेन मम किमिति सर्वस्माद्व्यवहार्याद्व्यवहाराच्चोपरतो भविष्यसीत्यर्थः ।  
+एवं मुमुक्षोर्ज्ञानयोगसिद्धेर साधारणकारणं बाह्योपरमणं निरूप्याथ ज्ञानयोगसिद्धिप्रकारमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदेति । यदा यस्मिन्काले ज्ञानपरिपाकवतः ते तव बुद्धिरन्तःकरणं देहेन्द्रियादावहंममाभिमानरूपं मोहकलिलमतस्मिंस्तद्भावारूढमूलं  
+कालुष्यं व्यतितरिष्यति अतिक्रमिष्यति, कामादिवृत्तिकलिता धीर्न भविष्यतीत्यर्थः । तदा तस्मिन्काले अध्यात्मशास्त्रातिरिक्तस्य श्रोतव्यस्य श्रुतस्य च निर्वेदं वैराग्यं गन्तासि । तयोरनुपादेयत्वेन तद्व्यवसायं न करिष्यसीत्यर्थः ।  
+अतद्भावविरागतः तद्भावः कदा मे भविष्यतीति तत्राह—
 </details>
 </details>
 
@@ -276,6 +300,11 @@ becomes apparent.\] becomes fruitless.
 असच्छास्त्रादिव्युदासाय सङ्कोचः कार्य एवेत्याह **महद्भि**रिति।
 अयोग्यतयैव तन्निरासः प्रकरणाद्वेति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+When thy mind shall get over the evil of misapprehension, then shalt thou attain to the full benefit of what has been heard and should be heard.
+</details>
 </details>
 
 </div>
@@ -285,12 +314,18 @@ becomes apparent.\] becomes fruitless.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥2.54 2.55॥ यदा ते इति। श्रुतीति। तत्र च योगबुद्धिप्राप्त्यबसरे तव स्फुटमेवेदमभिज्ञानम् श्रोतव्यस्य +++(S omits श्रोतव्यस्य)+++ श्रुतस्य अभिलष्यमाणस्य च +++(N वा instead of च)+++ आगमस्य उभस्यापि निर्वेदभावत्वम् +++(SK भाक्त्वम्)+++। अनेन चेदमुक्तम् अविद्यापद +++(N अविद्यमद)+++ निपतितप्रमात्रनुग्राहकशास्त्रश्रवणसंस्कारविप्रलम्भमहिमा अयं यत् तवास्थाने कुलक्षयादिदोषदर्शनम्। तत्तु तथाशासनबहुमानविगलने विगलिष्यति इति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 2.52 See Comment under 2.53
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यदास्य मोहकलिलं बुद्ध्या व्यतितरिष्यसि ।  
+तदा गन्तासि निर्वेदं श्रोतव्यस्य श्रुतस्य च ॥ ५४ ॥
 </details>
 </details>
 
@@ -376,6 +411,16 @@ regarding what has to be heard and what has been heard.
 व्यतितरिष्यति crosses beyond; तदा then; गन्तासि thou shalt attain;
 निर्वेदम् to indifference; श्रोतव्यस्य of what has to be heard; श्रुतस्य
 what has been heard; च and.Commentary The mire of delusion is the identification of the Self with the notself. The sense of discrimination between the Self and the notSelf is confounded by the mire of delusion and the mind runs towards the sensual objects and the body is takes as the pure Self. When you attain purity of mind; you will attain to indifference regarding things heard and yet to be heard. They will appear to you to be of no use. You will not care a bit for them. You will entertain disgust for them. (Cf.XVI.24).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When your understanding will get beyond the maze of delusion, then you will have attained indifference to what is to be heard and what is heard.
+</details>
+
+<details><summary>Telang</summary>
+
+When your mind shall have crossed beyond the taint of delusion, then will you become indifferent to all that you have heard or will heard.
 </details>
 </details>
 

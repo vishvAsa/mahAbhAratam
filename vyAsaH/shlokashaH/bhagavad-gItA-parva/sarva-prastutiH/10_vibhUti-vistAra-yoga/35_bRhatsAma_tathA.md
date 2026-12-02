@@ -40,6 +40,11 @@ title = "35 बृहत्साम तथा"
 
 10.35 Of Saman hymns, I am the Brhatsaman. Of meters, I am the Gayatri. Of seasons, I am the season of flowers (spring).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Similarly, of Sāma-chants, I am the Bṛihat-Sāma; of poetic metres, I am Gāyatrī; of months, I am Mārgaśīrsha;footnote{November-December, called the Agrahāyaṇa, or the month with which the year commenced at one time.} of seasons, I am the Flowery.footnote{April-May (Vasanta).}
+</details>
 </details>
 
 </div>
@@ -120,6 +125,7 @@ November-December). Rtunam, of the seasons; kusumakarah, spring.
 एवाभ्यारभेत;वसन्तो वै ब्राह्मणस्यर्तुः इत्यादिशास्त्रप्रसिद्धोऽहमस्मि।
 </details>
 
+
 <details><summary>रामरायः - ३५</summary>
 
 बृहदिति। साम्नां मध्ये उत्कृष्टं बृहत्सामाख्यं साम, ‘बृहच्च वा इदमग्रे रथन्तरं चे’ति श्रुतेः। ‘त्वामिद्धि हवामहे’ इत्यस्यामृचि गीयमानं साम बृहत्साम। छन्दसाम् उष्णिगनुष्टुपत्रिष्टुप्प्रमुखानां मध्ये गायत्रीछन्दोऽहमिति व्याख्याने गायत्रीछन्दस उत्कर्षे हेतुर्नास्तीत्यभिप्रेत्याह— ऋचामिति। पादबद्धो वेदभाग ऋगित्युच्यते। गायत्री ऋक् गायत्रीछन्दोविशिष्टा ऋक्। गायत्रीछन्दस्तु षडक्षरपादबद्धम्। यथा— ‘मारायुधभूता बाला शफराक्षी। कान्तं हरिमागाल्लक्ष्मीस्तनुमध्या॥’ इति श्लोकः। एवं षडक्षरैश्चतुर्भिः पादैः बद्धा ऋक् गायत्रीछन्दोविशिष्टा। 
@@ -152,6 +158,22 @@ November-December). Rtunam, of the seasons; kusumakarah, spring.
 
 मार्गशीर्षस्य सस्यादिसम्पत्तिहेतुत्वात् , व्रताद्युचितकालत्वाद्वा उत्कृष्टत्वम्। वसन्तस्य तु ‘वसन्ते वसन्ते ज्योतिषा यजेते’ति ज्योतिष्टोमकालत्वात् , पुष्पसमृद्धिमत्त्वेन प्राणिसुखकरत्वादिति वा उत्कृष्टत्वम्॥३५॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of Sâmans also I am the Brihat-Sâman, of metres Gâyatrî am I, of months I am Mârgasîrsha, of seasons the flowery season.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+बृहत्सामेति । सामवेदे यानि सामानि रथन्तरादीनि तेषां मध्ये बृहत्साम्नामहम् । छन्दसां गायत्र्यादिच्छन्दोयुक्तानां मन्त्राणां मध्ये चतुर्विंशत्यक्षरा गायत्री अहम् । मासानां चैत्रादीनां मध्ये मार्गशीर्षोऽहम् । ऋतूनां शिशिरादीनां मध्ये कुसुमाकरो वसन्तोऽहम् । शिष्टं स्पष्टम् ३५
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+बृहदिति । वेदानां सामवेदो ऽस्मीत्युक्तत्वात् बृहत्सामेति पृथग्ग्रहणं किमर्थमित्याशङ्कचावान्तरविशेषख्यापनार्थमित्याह—बृहदिति । ऽत्वामिद्धि हवामहेऽ इत्यादिनेन्द्रस्य सर्वेश्वरत्वेन स्तूयमानत्वात् । छन्दोविशिष्टानामृगादिमन्त्राणां मध्ये गायत्रीमन्त्रो ऽहमित्याह-गायत्रीति । ब्राह्मण्यहेतुत्वात् । मृगशीर्षेण युक्ता पौर्णमास्यस्मिन्निति मार्गशीर्षो मासो ऽहमित्याह—मासानामिति । पक्वसस्याढ्यत्वात् । षण्णामृतूनां मध्ये वसन्तो ऽस्मीत्याह—कुसुमाकर इति । रमणीयत्वात् ।  
+द्यूततेजोजयव्यवसायसत्त्वानि मद्भूतित्वेन मन्तव्यानीत्याह-
+</details>
 </details>
 
 </div>
@@ -168,6 +190,11 @@ November-December). Rtunam, of the seasons; kusumakarah, spring.
 
 ॥10.35॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of the Sama hymns also, Brihat saman; Gayatri, of metres am I; of months I am Margasirsha; of seasons, that of flowers (Kusumakara);
+</details>
 </details>
 
 </div>
@@ -177,12 +204,18 @@ November-December). Rtunam, of the seasons; kusumakarah, spring.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N --,विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.35 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+बृहत्साम तथा साम्नां गायत्री च्छन्दसामहम् ।  
+मासानां मार्गशीर्षोऽहमृतूनां कुसुमाकरः ॥ ३५ ॥
 </details>
 </details>
 
@@ -261,6 +294,16 @@ Gayatri. Of the months I am Marga-sirsa, and of the seasons, spring.
 10.35 बृहत्साम Brihatsaman; तथा also; साम्नाम् among Sama hymns; गायत्री
 Gayatri; छन्दसाम् among metres; अहम् I; मासानाम् among months;
 मार्गशीर्षः Margasirsha; अहम् I; ऋतूनाम् among seasons; कुसुमाकरः the flowery season (spring).Commentary Brihatsaman is the chief of the hymns of the SamaVeda. Brihat means big.Margasirsha From the middle of December to the middle of January. This has a temperate climate. In olden days it was usual to start with this month in counting the months of the year. The first place was given to this month.Kusumakara The beautiful flowery season; the spring.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of the Vedic lyrics also I am the Brihat Sāma, of metres I am the Gāyatri, of months I am the Agrahāyana, of seasons I am the spring.
+</details>
+
+<details><summary>Telang</summary>
+
+Likewise among Sâman hymns, I am the Brihat-sâman, and I the Gâyatrî among metres. I am Mârgasîrsha among the months, the spring among the seasons; of cheats, I am the game of dice; I am the glory of the glorious, I am victory, I am industry, I am the goodness of the good.
 </details>
 </details>
 

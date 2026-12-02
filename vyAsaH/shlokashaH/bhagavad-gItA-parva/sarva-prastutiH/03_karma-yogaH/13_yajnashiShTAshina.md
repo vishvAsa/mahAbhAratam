@@ -55,6 +55,11 @@ title = "13 यज्ञशिष्टाशिनः सन्तो"
 
 3.13 Those persons who acire food materials solely for propitiating the Supreme Person abiding as the Self of Indra and other deities, and who, after cooking them, propitiate, through them, the Supreme Person as He is, and then sustain themselves on the remnants of oblations (made for such propitiation), they alone will be free of impurities which have resulted from beginningless evil and which are inimical to the vision of the self. But they are evil-minded, who acire for selfish use the things which the Supreme Being, abiding as the Self of Indra and other deities, has granted them for worshipping Him with, and use it all on the other hand for feeding themselves - they eat only sin. Turning away from the vision of the self, they cook only for being led to Naraka (for the expiation of the sin incurred thery). Sri Krsna says that, from the standpoint of the world as well as that of the scriptures, everything has its origin in sacrifice; and He speaks of the need for the performance of the sacrifices and of the blemish in not performing the same:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The partakers of Yajña-consecrated food are delivered from all evils. But those who cook for self-enjoyment,—sinners,—incur sin.'
+</details>
 </details>
 
 </div>
@@ -173,6 +178,7 @@ answered:
 प्रजापतिवनार्थः।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 यज्ञेति। यज्ञशब्दोऽत्र ब्रह्मयज्ञदेवयज्ञपितृयज्ञमनुष्ययज्ञभूतयज्ञाख्यपञ्चयज्ञपरः। सर्वशब्दस्वारस्यादाह— प्रमादेति। कुट्टनीति। गृहस्थस्य कुट्टन्यादयः पञ्च सूनाः पञ्च हिंसाः सन्ति। ताभिर्हेतुभिः गृहस्थः स्वर्गं न गच्छति। कुट्टनी— उलूखले धान्यं निक्षिप्य मुसलेनावहननसमये कीटादिनाशसम्भवात् तज्जन्या सूना कुट्टनीत्युच्यते। घरट्टोपलाभ्यां धान्यस्य पेषणसमये जाता सूना पेषणीत्युच्यते। चुल्ली— चुल्ल्यां काष्ठानि निक्षिप्य तत्राग्निं संयोज्य ओदनादिपचनसमये कीटादिनाशजन्या सूना चुल्ली। उदकुम्भी— कुम्भेन जलाहरणसमये जाता सूना जले पादप्रवेशादिना कुम्भनिक्षेपेण च क्षुद्रजन्तुनाशसम्भवात्। मार्जनी— मार्जन्या गृहभूमेर्मार्जनसमये जाता कीटादिनाशात् सूना मार्जनीत्युच्यते। 
@@ -188,6 +194,25 @@ answered:
 कुक्षिपूरणं येन केनाप्यन्नेन जायत एव, यज्ञशिष्टान्नेन तु पापनिवृत्तिः; अयज्ञशिष्टेन स्वार्थं पक्वेनान्नेन तु पापसञ्चयनमित्येता- वानेव भेदः। ततश्चैहिकं कुक्षिपूरणं आमुष्मिकं पुण्यं च यस्माद् भवति तदेव यज्ञशिष्टान्नं द्विजैः पापभीरुभिर्भोक्तव्यमित्यवश्यं कर्तव्यं यज्ञाख्यं कर्म॥१३॥
 
 [[१७१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The righteous, who eat the remnant of the sacrifice, are freed from all sins; but sin do the impious eat who cook for their own sakes.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यज्ञशिष्टाशिन इति । ब्राह्मणा यज्ञशिष्टाशिनः सन्तो ऽदेवयज्ञः पितृयज्ञःऽ इति श्रुत्युक्तपञ्चमहायज्ञाननुष्ठाय तच्छेषान्नभोजिनो भूत्वा सर्वकिल्बिषैः ऽकण्डनी पेषणी चुल्ली चोदकुम्भी च मार्जनी । पञ्च सूना गृहस्थस्य पञ्चयज्ञात्प्रणश्यतिऽ इति स्मृत्युक्तानि यानि बुद्धिपूर्वकं पाणिपादपातोत्पन्नानि यान्यवशेन प्राप्तानि तैरेतैः सर्वैः किल्बिषैर्मुच्यन्ते । तेषां मोक्षाच्चित्तशुद्धिस्तया ज्ञानं मुक्तिं च विन्दतीत्यर्थः । पञ्चमहायज्ञानकुर्वाणाः पापा ये ब्राह्मणा आत्मकारणात्स्वोदरपूर्तिहेतोरेव पचन्ति शूद्रवन्न देवार्थं वैश्वदेवार्थं पचन्ति देवेभ्यः पितृभ्यो ब्राह्मणेभ्यश्चादत्त्वा स्वयमेव भुञ्जते च ते तु पापमेवान्नरूपेण स्थितं भुञ्जते नत्वन्नम् । स्वदृष्ट्या तदन्नमिव भाति शास्त्रदृष्ट्या देवतादृष्ट्या च पापमेव भवति त एव पापिष्ठतमा इत्यर्थः । तथाच श्रुतिः ऽमोघमन्नं विन्दते अप्रचेताःऽ ऽकेवलाघो भवति केवलादीऽ इति ऽएका क्रिया द्व्यर्थकरी बभूवऽ इति न्यायेन मुमुक्षुणा श्रोत्रियेण क्रियमाणं कर्म सत्त्वशुद्धिद्वारा स्वस्य मोक्षहेतुर्भवति वृष्ट्यादिद्वारा जगत्स्थितिहेतुश्च भवत्यत उभयथापि कर्म कर्तव्यमेव ।  
+ऽमुच्यन्ते सर्वकिल्विषैःऽ इति ऽनैष्कर्म्यं पुरुषोऽश्नुतेऽ इति कर्मणो मोक्षहेतुत्वं प्रतिपादितम्, जगत्स्थितिहेतुत्वमिदानीं निरूप्यते-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यज्ञेति । ये कर्मण्यधिकृताः पुरुषाः देवपितृभूतमनुष्यब्रह्मयज्ञशिष्टमशनमशितुं शीलं येषां कर्मठानां ते यज्ञशिष्टाशिनः सन्तः पञ्चसूनासंभवैः सर्वैः किल्बिषैः पापैः मुच्यन्ते ।  
+ऽखण्डिनी पेषिणी चुल्ली चोदकुम्भी च मार्जनी । पञ्चसूना गृहस्थस्य पञ्चयज्ञात्प्रणश्यति ॥ ऽ  
+इति स्मृतेः । यज्ञशिष्टाशिविपरीतानुदरंभरिणो दूषयति--भुञ्जते ते त्वघमिति । भोज्यवर्गं ये पचन्ति, किमर्थम् ? आत्मनः स्वशरीरस्य कारणात् पोषणार्थमुदरंभरित्वात् ते तु कर्मठाः पापा दुराचाराः सन्तो ऽघं पापं भुञ्जते रौरवादिनरकमनुभवन्तीत्यर्थः ।  
+इतश्च कर्मणो जगच्चक्रप्रवृत्तिहेतुत्वादप्यधिकृतेन कर्मैव कर्तव्यमित्याह--अन्नादिति त्रिभिः ।
 </details>
 </details>
 
@@ -205,6 +230,11 @@ answered:
 
 ॥3.13॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+“The righteous who eat what is left after sacrifice are freed from all sins; but those impious (beings) only eat sin who dress food for their own sakes.”
+</details>
 </details>
 
 </div>
@@ -220,6 +250,22 @@ answered:
 <details><summary>शङ्करनारायणः</summary>
 
 3.13 Yajnasista-etc. Those who enjoy the pleasures of obects that have come to them on the authority of laws enjoining what is to be necessarily performed; and who enjoy them viewing \[the enjoyment\] only as a secondary (or intermediate) action and conseently as a subsidiary having no separate purpose; and again those who enjoy the remnant of the necessary action in the form of gratifying the group of the devas of the snese-organs-that residue of food marked with bliss in being firmly established in their own Self - that is to say, those who have mounted upon the Self and are desirous of enjoying objects only as a means to achieve this end - they are freed from all faults of good and bad. Those, who for their own selves etc. : On the other hand, those who believe, under the influence of ignorance, the sheer superficial enjoyment of objects as their final goal, and act with the notion 'We perform this \[act\] for the sake of ourselves' - those persons alone gain the sin in the form of good and bad.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्विषैः ।  
+भुञ्जते ते त्वधं पापा ये पचन्त्यात्मकारणात् ॥ १३ ॥
+
+इत्थं प्रजापतिनियममनतिक्रमन्तो यथोक्तात् यज्ञादनुष्ठितात्  
+शिष्टं विघससंज्ञमन्नमश्नन्तो भुञ्जानाः सर्वैः  
+समस्तैर्नित्यादियज्ञाननुष्ठानसम्भवैः किल्विषैः पापैः मुच्यन्ते  
+त्यज्यन्ते न ते स्तेना भवन्तीत्यर्थः । ते पुनः पापाः पापिनः अघं  
+पापमेव भुञ्जते ये आत्मकारणात् स्वहेतोर्नतु देवाद्यर्थं पचन्ति  
+पक्तिं साधयन्ति, ते त्यक्तशास्त्रीयक्रियाः सन्तो निरयमेव  
+प्राप्नुवन्तीत्यर्थः ॥ १३ ॥  
+यस्मात् सर्वमेतदक्षरसंज्ञात् परस्मात् ब्रह्मणः प्रवृत्तम्,  
+तस्मादनतिक्रमणीयमेवेति क्रममाह
 </details>
 </details>
 
@@ -301,6 +347,16 @@ cook; आत्मकारणात् for their own sake.Commentary Those who;
 the fireplace; (4) the place where the waterpot is kept; and (5) the broom. These are the five places where injury to life is daily committed. The sins are washed away by the performance of the five MahaYajnas or great sacrifices which every Dvija  
   
 (twicorn or the people belonging to the first three castes in Hindu society; especially the Brahmin) ought to perform1. DevaYajna Offering sacrifices to the gods which will satisfy them;2. BrahmaYajna or RishiYajna Teaching and reciting the scriptures which will satisfy Brahman and the Rishis;3. PitriYajna Offering libations of water to ones ancestors which will satisfy the manes;4. NriYajna The feeding of the hungry and the guests; and;5. BhutaYajna The feeding of the subhuman species; such as animals; birds; etc.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"The good who partake of the remnants of a sacrifice are freed from all sins; but those sinful persons who cook for their own sake, partake of sin."
+</details>
+
+<details><summary>Telang</summary>
+
+The good, who eat the leavings of a sacrifice, are released from all sins. But the unrighteous ones, who prepare food for themselves only, incur sin.
 </details>
 </details>
 

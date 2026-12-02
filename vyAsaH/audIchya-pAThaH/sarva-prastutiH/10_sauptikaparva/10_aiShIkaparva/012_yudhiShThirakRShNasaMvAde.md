@@ -29,6 +29,11 @@ title_full = "012 श्रीकृष्णका अश्वत्थाम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "After the irresistible Bhimasena had set out, that bull of Yadu's race, possessed of eyes like lotus-petals, addressed Kuru's son Yudhishthira, saying, ‘O son of Pandu, this brother of thine, overwhelmed with grief at the slaughter of his sons, proceedeth alone to battle, from desire of slaying the son of Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् प्रयाते दुर्धर्षे यदूनामृषभस्ततः।  
@@ -85,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull of Bharata's race, of all thy brothers, Bhima is thy dearest! Beholding him fallen into a great danger why dost thou not stir thyself?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमः प्रियस्ते सर्वेभ्यो भ्रातृभ्यो भरतर्षभ।  
@@ -104,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The weapon called brahmashira, which that subjugator of hostile towns, Drona, communicated to his son, is capable of consuming the whole world. The illustrious and highly blessed preceptor, that foremost of all wielders of bows, delighted with Dhananjaya, had given him that very weapon. Unable to endure it, his only son then begged it of him. Unwillingly he imparted the knowledge of that weapon to Ashvatthama. The illustrious Drona knew the restlessness of his son. Acquainted with all duties, the preceptor laid this command on him, saying, "Even when overtaken by the greatest danger, O child in the midst of battle, thou shouldst never use this weapon, particularly against human beings." Even thus the preceptor Drona spoke unto his son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +140,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A little while after he again spoke, saying, "O bull among men, thou wilt not, it seems, walk in the path of the righteous."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्महात्मा महाभागः केतुः सर्वधनुष्मताम्।  
@@ -144,6 +164,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing those bitter words of his sire, the wicked-souled Ashvatthama, in despair of obtaining every kind of prosperity, began in grief to wander over the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +275,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O chief of the Kurus, while you were living in the woods, O Bharata, he came to Dvaraka and took up his abode there, worshipped by the Vrishnis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदा कुरुश्रेष्ठ वनस्थे त्वयि भारत।  
@@ -293,6 +323,15 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One day, after he had taken up his abode in Dvaraka, he came to me, without a companion and when I myself was without anybody by my side, on the seacoast, and there smilingly addressing me said, "O Krishna, that weapon, called brahmashira, worshipped by gods and gandharvas, which my sire, the preceptor of the Bharatas, of prowess incapable of being baffled, and obtained from Agastya after performing the austerest penances, is now with me, O Dasharha, as much as it is with my sire. O foremost one of Yadu's race, in exchange for that celestial weapon, give me thy discus which is capable of slaying all foes in battle."
+
+While he with joined palms and great importunity thus begged of me my discus, myself, O bull of Bharata's race, from desire of gladdening him, told him these words: "Gods, danavas, gandharvas, men, birds and snakes, assembled together, are not equal to even a hundredth part of my energy. I have this bow, this dart, this discus, and this mace. I will give thee whichever amongst these thou desirest to have from me. Without giving me the weapon thou wishest to give, take from among these weapons of mine whichever thou mayest be able to wield and use in battle."
+
+Thus addressed, the illustrious son of Drona, as if challenging me, solicited at my hands my discus of excellent nave and hard as thunder, possessed of a 1,000 spokes, and made of iron "Take it." I said unto him. Thus addressed, he rose suddenly and seized the discus with his left hand. He failed, however, to even move the weapon from the spot on which it lay. He then made preparations for seizing it with his right hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +427,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having seized it then very firmly and having put forth all his strength, he still failed to either wield or move it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्छक्नोषि समुद्यन्तुं प्रयोक्तुमपि वा रणे।  
@@ -433,6 +477,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this, Drona's son became filled with sorrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहाण चक्रमित्युक्तो मया तु तदनन्तरम्।  
@@ -474,6 +523,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After he was tired with the exertions he made, he ceased, O Bharata!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +583,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When he withdrew his heart from that purpose, I addressed the anxious and senseless Ashvatthama and said, "He who is always regarded as the foremost of all human beings, that wielder of gandiva, that warrior having white steeds yoked unto his car, that hero owning the prince of apes for the device on his standard, that hero who, desirous of vanquishing in a wrestling encounter the god of gods, the blue-throated lord of Uma, gratified the great Shankara himself, that Phalguna than whom I have no dearer friend on earth, that friend to whom there is nothing that I cannot give including my very wives and children, that dear friend Partha of unstained acts, never said unto me, O brahmana, such words as these which thou hast uttered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः सदैव मनुष्येषु प्रमाणं परमं गतः।  
@@ -571,6 +630,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That son whom I obtained through ascetic penances and observances of austere brahmacarya for twelve years on the breast of Himavati whither I had gone for the purpose, that son of mine, Pradyumna, of great energy and a portion of Sanat-kumara himself, begotten by me upon my wife Rukmini who had practised vows as austere as mine, that hero even never solicited this best of objects, this unrivalled discus, which thou of little understanding had solicited!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचर्यं महद् घोरं तीर्त्वा द्वादशवार्षिकम्।  
@@ -595,6 +659,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rama of great might never said such words to me! Neither Gada nor Samba has ever asked that of me which thou hast asked!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामेणातिबलेनैतन्नोक्तपूर्वं कदाचन ।  
@@ -615,6 +684,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No one among the other great car-warriors of the Vrishni and the Andhaka race residing in Dvaraka has ever asked this of me which thou hast asked!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वारकावासिभिश्चान्यैर्वृष्ण्यन्धकमहारथैः ।  
@@ -634,6 +708,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art the son of the preceptor of the Bharatas, thou art held in high respect by all the Yadavas. Let me ask thee, O foremost of car-warriors, with whom wouldst thou fight using this weapon?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +736,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by me, Drona's son replied, saying, "After offering worship to thee, O Krishna, it was my intention to fight thee, O thou of unfading glory! It was for this, O Krishna that I solicited thee for thy discus which is adored by gods and danavas. If I had got it I would then become invincible in the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो मया द्रौणिर्मामिदं प्रत्युवाच ह।  
@@ -678,6 +762,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having failed, O Keshava, in obtaining my almost unattainable wish, I am about to leave thee, O Govinda!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -725,6 +814,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Address me in fair words now. This terrible weapon is held by thee that art the foremost of all terrible persons. Unrivalled art thou for this weapon!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा द्रौणिर्मां युग्यानश्वान् धनानि च।  
@@ -744,6 +838,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is none else in this world capable of possessing it."
+
+Having said these words unto me, the son of Drona, taking many couples of steeds and much wealth and diverse kinds of gems, left Dvaraka. He is wrathful, wicked-souled, restless, and very cruel. He knows the weapon called brahmashira. Vrikodara should be protected from him!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

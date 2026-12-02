@@ -56,6 +56,11 @@ Those who know the Vedas and those who know the self declare the great-minded Kr
 (Ma. Bha. Sabha., 38.23). And you yourself say so in the passage beginning with 'Earth, water, fire, ether, mind, intellect and Ahankara
 - this Prakrti, which is divided eightfold, is Mine' (7.4) and ending with 'I am the origin of all; from Me proceed everything' (10.8).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+So do declare Thee, all the Rishis, and Devarshi Nārada, Asita, Devala, Vyāsa (etc). Thyself hast (so) declared to Me.’
+</details>
 </details>
 
 </div>
@@ -126,11 +131,18 @@ svayam, You Yourself; eva, verily; bravisi, tell; me, me (so).
 ऋषित्वेऽपि साक्षाद्वक्तॄणां नारदादीनामतिविशिष्टत्वात्पृथग्ग्रहणम्।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 अत्र सर्वे ऋषयः त्वां शाश्वतत्वादिविशेषणविशिष्टमाहुः। देवर्षिर्नारदस्तथाऽऽह। असितो देवलोऽप्येवमाह। व्यासश्चैवमाह इत्यप्यन्वयो भाष्याभिमत इति बोध्यम्। 
 
 भवानित्यस्य त्वामित्यस्य च श्रीकृष्णशरीरावच्छिन्नं चैतन्यमर्थः। तस्यैव परब्रह्मत्वादिविशेषणविशिष्टत्वात्। यद्यप्यर्जुन- शरीरावच्छिन्नं चैतन्यमप्येवंविधमेव। तथापि नार्जुनस्यैतावताऽप्यात्मनीश्वरप्रत्ययः आसीदिति बोध्यम्। अथवा भवानित्यस्य त्वामित्यस्य च चिन्मय आत्मेत्येवार्थः॥१३॥
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+आहुरिति । यस्मात्पुरुषमित्याद्युक्तविशेषणविशिष्टं त्वां सर्वे वसिष्ठादय ऋषय आहुः ; तथा देवश्चासौ ऋषिश्चेति देवर्षिः नारदः, असितो देवलस्य पिता, तथा देवलो व्यासश्च तदन्ये चाप्याहुः ; स्वयं चापि मे मह्यं ब्रवीषि ; तस्मात्परं ब्रह्मेत्यादि मदुक्तं युक्तमित्यर्थः । ऋषयः सर्व इति गृहीतानां नारदादीनां पृथग्ग्रहणं विशिष्टत्वादुपपद्यत इत्यर्थः ।  
+ऋषिभिस्त्वया चोक्तत्वात् त्वद्विभूतावसंभावना निवृत्तेत्याह—
 </details>
 </details>
 
@@ -175,6 +187,12 @@ svayam, You Yourself; eva, verily; bravisi, tell; me, me (so).
 <details><summary>शङ्करनारायणः</summary>
 
 10.13 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. २२७) आहुस्त्वामृषयः सर्वे देवर्षिर्नारदस्तथा ।  
+असितो देवलो व्यासः स्वयं चैव ब्रवीषि माम् ॥ १३ ॥
 </details>
 </details>
 
@@ -268,6 +286,12 @@ all-manifesting First-God. You too say so to me.
 देवर्षिः Devarshi; नारदः Narada; तथा also; असितः Asita; देवलः Devala;
 व्यासः Vyasa; स्वयम् Thyself; च and; एव even; ब्रवीषि (Thou) sayest; मे
 to me.Commentary Rishi is a holy sage of disciplined mind and senses.Devarshi A divine sage more highly evolved than a Rishi.
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+You are the supreme Brahman, the supreme goal, the holiest of the holy. All sages, as well as the divine sage Nârada, Asita, Devala, and Vyâsa, call you the eternal being, divine, the first god, the unborn, the all-pervading.
 </details>
 </details>
 

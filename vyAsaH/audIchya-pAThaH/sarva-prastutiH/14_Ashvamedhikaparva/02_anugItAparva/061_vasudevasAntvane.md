@@ -33,6 +33,11 @@ title_full = "061 श्रीकृष्णका सुभद्राके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After the high-souled Vasudeva of great prowess had finished his narration of the great battle of the Bharatas before his sire, it was plain that that hero had passed over the slaughter of Abhimanyu. The motive of the high-souled one was that his sire might not hear what was highly unpleasant to him. Indeed, the intelligent Krishna did not wish that his sire Vasudeva should, on hearing the dreadful intelligence of the death of his daughter's son, be afflicted with sorrow and grief. (His sister) Subhadra, noticing that the slaughter of her son had not been mentioned, addressed her brother, saying,--Do thou narrate the death of my son, O Krishna--and fell down on the earth (in a swoon). Vasudeva beheld his daughter fallen on the ground. As soon as he saw this, he also fell down, deprived of his senses by grief. (Regaining his senses) Vasudeva, afflicted with grief at the death of his daughter's son, O king, addressed Krishna, saying, 'O lotus-eyed one, thou art famed on Earth for being truthful in speech. Why, however, O slayer of foes, dost thou not tell me today of the death of my daughter's son? O puissant one, tell me in detail of the slaughter of thy sister's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथयन्नेव तु तदा वासुदेवः प्रतापवान्।  
@@ -98,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of eyes resembling thine, alas, how was he slain in battle by foes?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामपश्यन्निपतितां वसुदेवः क्षितौ तदा।  
@@ -150,6 +160,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Since my heart does not from grief break into a hundred pieces, it seems, O thou of the Vrishni's race, that it does not die with men when its hour does not come.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +225,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh, at the time of his fall, what words did he utter; apostrophising his mother? O lotus-eyed one what did that darling of mine, possessed of restless eyes, say unto me? I hope he has not been slain by foes while retreating from battle with his back towards them? I hope, O Govinda, that, his face did not become cheerless while fighting?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमब्रवीत् त्वां संग्रामे सुभद्रां मातरं प्रति ॥ १० ॥  
@@ -268,6 +288,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He was possessed, O Krishna, of mighty energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्न निकृतो बालो द्रोणकर्णकृपादिभिः ॥ १३ ॥  
@@ -297,6 +322,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From a spirit of boyishness, that puissant hero, boasting (of his prowess) in my presence, used to speak of his skill (in battle). I hope that boy does not lie on the field, slain deceitfully by Drona and Karna and Kripa and others? Do thou tell me this. That son of my daughter always used to challenge Bhishma and that foremost of all mighty warriors, viz., Karna, in battle.' Unto his sire who, from excess of grief, indulged in such lamentations, Govinda, more afflicted than he answered in these words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +380,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'His face did not become cheerless as he fought in the van of battle. Fierce though that battle was, he did not turn his back upon it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्य पृथिवीपालान् सहस्रशतसंघशः ॥ १७ ॥  
@@ -375,6 +410,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having slain hundreds and thousands of kings of Earth, he was brought to grief by Drona and Karna and at last succumbed to the son of Dussasana. If, O lord, he had been encountered, one to one, without intermission, he was incapable of being slain in battle by even the wielder of the thunderbolt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +442,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When his sire Arjuna was withdrawn from the main body by the Samsaptakas (who challenged to fight him separately), Abhimanyu was surrounded by the enraged Kaurava heroes headed by Drona in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाहृते च संग्रामात् पार्थे संशप्तकैस्तदा ॥ १९ ॥  
@@ -427,6 +472,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O sire, after he had slaughtered a very large number of foes in battle, thy daughter's son at last succumbed to the son of Dussasana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +529,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, he has gone to Heaven. Kill this grief of thine, O thou of great intelligence. They that are of cleansed understandings never languish when they meet with any calamity. He by whom Drona and Karna and others were checked in battle,--heroes that were equal to Indra himself in might--why would not he ascend to Heaven?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +588,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O irresistible one, do thou kill this grief of thine. Do not suffer thyself to be swayed by wrath. That conqueror of hostile cities has attained in that sanctified goal which depends upon death at the edge of weapons. After the fall of that hero, this my sister Subhadra stricken with grief, indulged in loud lamentations, when she saw Kunti, like a female ospray. When she met Draupadi, she asked her in grief,--O reverend lady, where are all our sons?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -591,6 +651,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to behold them. Hearing her lamentations, all the Kaurava ladies embraced her and wept sitting around her. Beholding (her daughter-in-law) Uttara, she said,--'O blessed girl, where has thy husband gone?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरां चाब्रवीद् भद्रे भर्ता स क्व नु ते गतः।  
@@ -610,6 +675,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he comes back, do thou, without losing a moment, apprise me of it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +701,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, O daughter of Virata, as soon he heard my voice, he used to come out of his chamber without the loss of a moment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्यो कुशलिनो मातुलास्ते महारथाः।  
@@ -650,6 +725,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why does not thy husband come out today?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +759,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, O Abhimanyu, thy maternal uncles--mighty car-warriors--are all hale. They used to bless thee when they saw thee come here prepared to go out for battle. Do thou tell me the incidents of battle today as before, O chastiser of foes. Oh. why dost thou not answer me today--me who am weeping so bitterly?'--Hearing these lamentations of this daughter of the Vrishni race, Pritha, deeply afflicted with grief, addressed her and slowly said,--'O Subhadra, though protected by Vasudeva and Satyaki and by his own sire, thy youthful son has yet been slain. That slaughter is due to the influence of Time!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमादि तु वार्ष्णेय्यास्तस्यास्तत्परिदेवितम् ।  
@@ -700,6 +785,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O daughter of Yadu's race, mortal thy son was. Do not grieve. Irresistible in battle, thy son has, without doubt, attained to the highest goal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +817,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art born in a high race of high-souled Kshatriyas. Do not grieve, O thou of restless glances, O girl of eyes like lotus-petals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुले महति जातासि क्षत्रियाणां महात्मनाम्।  
@@ -746,6 +841,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou cast thy eyes on Uttara who is quick with child. O blessed lady, do not yield to sorrow. This auspicious girl will soon bring forth a son to that hero.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -773,6 +873,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having comforted her in this way, Kunti, conversant with every duty, O perpetuator of Yadu's race, casting off her grief, O irresistible one, made arrangements for Abhimanyu's obsequial rites, with the acquiescence of king Yudhishthira and Bhima, and the twins (viz., Nakula and Sahadeva) who in prowess resembled Yama himself. She also made many presents unto the Brahmanas, and bestowed upon them many kine, O perpetuator of Yadu's race, Then the Vrishni dame (Kunti), comforted a little, addressed the daughter of Virata, saying,--O faultless daughter of Virata, thou shouldst not indulge in grief. For the sake of thy husband, O thou of rotund hips, protect the child in thy womb.--Having said these words, O thou of great splendour, Kunti ceased.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाश्वासयित्वैनां कुन्ती यदुकुलोद्वह ।  
@@ -799,6 +904,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With her permission I have brought Subhadra here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समनुज्ञाप्य धर्मज्ञं राजानं भीममेव च।  
@@ -819,6 +929,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was even thus, O giver of honours, that thy daughter's son met with his death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रदाय बह्वीर्गा ब्राह्मणाय यदूद्वह।  
@@ -838,6 +953,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cast off thy burning grief, O irresistible one. Indeed, do not set thy heart on sorrow.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

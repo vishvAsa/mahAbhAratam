@@ -29,6 +29,11 @@ title_full = "089 कौरव-पाण्डव-सेनाका घमा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said, "Beholding my sons, so many in number, O Sanjaya, slain by a single person, what did Bhishma and Drona and Kripa do in battle? Day after day, O Sanjaya, my sons are being slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा मे निहतान् पुत्रान् बहूनेकेन संजय।  
@@ -54,6 +59,11 @@ _धृतराष्ट्र बोले—_ संजय! एकमात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think, O Suta, that they are completely overtaken by evil destiny, inasmuch as my sons never conquer but are always vanquished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहन्यहनि मे पुत्राः क्षयं गच्छन्ति संजय।  
@@ -77,6 +87,11 @@ _धृतराष्ट्र बोले—_ संजय! एकमात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When my sons staying in the midst of those unretreating heroes, viz., Drona and Bhishma, and the high-souled Kripa, and Somadatta's heroic son and Bhagadatta, and Aswatthaman also, O son, and other brave warriors, are being still slain in battle, what can it be said save the result of fate?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +120,17 @@ _धृतराष्ट्र बोले—_ संजय! एकमात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wicked Duryodhana did not comprehend (our) words before, though admonished by me, O son, and by Bhishma and Vidura. (Though forbidden) always by Gandhari, too, from motives of doing him good, Duryodhana of wicked understanding awoke not before from folly. That (conduct) hath now borne fruit, inasmuch as Bhimasena, excited with wrath, despatcheth, day after day in battle, my insensate sons to the abode of Yama." [^g6_6_90_1_n1] [^g6_6_90_1_n2] [^g6_6_90_1_n3]
+
+[^g6_6_90_1_n1]: The last word of this verse in the Bengal text is Sanjaya; in the Bombay text, it is Samyuge. The latter seems to be the true reading, for after Sanjaya in the first line, its repetition in the second is useless.
+
+[^g6_6_90_1_n2]: The last word of the 4th verse is anivartinam. In the Bengal texts it is sumahatmanam.
+
+[^g6_6_90_1_n3]: The last word of the first line of 8 is Vichetasa and not (as in the Bengal texts, including the Burdwan edition) Viseshatas which would scarcely have any meaning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -187,6 +213,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Those excellent words of Vidura, uttered for thy good, but which thou didst not then understand, have now come to be realised. Vidura had said, 'Restrain thy sons from the dice.' Like a man whose hour is come refusing the proper medicine, thou didst not then listen to the words of well-wishing friends counselling thee (for thy good). Those words uttered by the righteous have now been realised before thee. Indeed, the Kauravas are now being destroyed for having rejected those words, deserving of acceptance, of Vidura and Drona and Bhishma and thy other well-wishers. These very consequences happened even then when thou declinedst to listen to those counsels. Hear now, however, to my narration of the battle exactly as it has happened.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरद्रोणभीष्माणां तथान्येषां हितैषिणाम् ।  
@@ -247,6 +278,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At midday the battle became exceedingly awful and fraught with great carnage. Listen to me, O king, as I describe it. Then all the troops (of the Pandava army), excited with rage, rushed, at the command of Dharma's son, against Bhishma alone from desire of slaying him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वाणि सैन्यानि धर्मपुत्रस्य शासनात्।  
@@ -266,6 +302,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhrishtadyumna and Sikhandin, and the mighty car-warrior Satyaki, accompanied, O king, by their forces, proceeded against Bhishma alone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +328,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those mighty car-warriors, viz., Virata and Drupada, with all the Somakas, rushed in battle against Bhishma alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटो द्रुपदश्चैव सहिताः सर्वसोमकैः।  
@@ -306,6 +352,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Kaikeyas, and Dhrishtaketu, and Kuntibhoja, equipped in mail and supported by their forces, rushed, O king, against Bhishma alone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -327,6 +378,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Arjuna, and the sons of Draupadi, and Chekitana of great prowess, proceeded against all the kings under the command of Duryodhana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनो द्रौपदेयाश्च चेकितानश्च वीर्यवान्।  
@@ -347,6 +403,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the heroic Abhimanyu, and that mighty car-warrior, viz., the son of Hidimva, and Bhimasena excited with wrath, rushed against the (other) Kauravas. (Thus) the Pandavas, divided into three bodies began to slaughter the Kauravas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युस्तथा शूरो हैडिम्बश्च महारथः।  
@@ -366,6 +427,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And similarly the Kauravas also, O king, began to slaughter their foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +473,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That foremost of car-warriors, viz., Drona excited with wrath, rushed against the Somakas and the Srinjayas, desirous of sending them to the abode of Yama. Thereupon loud cries of woe arose among the brave Srinjayas while they were being slaughtered. O king, by Bharadwaja's son bow in hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राक्रन्दो महानासीत् सृंजयानां महात्मनाम्।  
@@ -426,6 +497,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Large numbers of Kshatriyas, struck down by Drona, were seen to all convulsing like persons writhing in the agony of disease.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +548,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All over the field were continuously heard moans and shrieks and groans resembling those of persons afflicted with hunger.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव कौरवेयाणां भीमसेनो महाबलः।  
@@ -492,6 +573,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And so the mighty Bhimasena, excited with wrath, and like unto a second Yama, caused a terrible carnage amongst the Kaurava troops. There in that dreadful battle, in consequence of the warriors slaying one another, a terrible river began to flow whose billowy current consisted of blood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यतां तत्र सैन्यानामन्योन्येन महारणे।  
@@ -511,6 +597,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that battle, O king, between the Kurus and the Pandavas, becoming fierce and awful, began to swell the population of Yama's kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +643,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then in that battle Bhima excited with wrath, fell with great impetuosity upon the elephant division (of the Kauravas) and began to send many to the regions of Death. Then, O Bharata, struck with Bhima's shafts, some of those beasts fell down, some were paralysed, some shrieked (in pain), and some ran away in all directions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र भारत भीमेन नाराचाभिहता गजाः।  
@@ -571,6 +667,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Huge elephants, their trunks cut off and limbs mangled, screaming like cranes, began, O king, to fall down on the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +693,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nakula and Sahadeva fell upon the (Kaurava) cavalry. Many steeds with garlands of gold on their heads and with their necks and breasts adorned with ornaments of gold, were seen to be slain in hundreds and thousands. The earth, O king, was strewn with fallen steeds. And some were deprived of their tongues; and some breathed hard; and some uttered low moans, and some were void of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +726,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The earth looked beautiful, O chief of men, with those steeds of such diverse kinds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +761,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At the same time, O Bharata, she looked fiercely resplendent, O monarch, with a large number of kings slain by Arjuna in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेन हतैः संख्ये तथा भारत राजभिः।  
@@ -673,6 +789,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And strewn with broken cars and rent banners and brilliant umbrellas, with torn chamaras and fans, and mighty weapons broken into fragments, with garlands and necklaces of gold, with bracelets, with heads decked with ear-rings, with head-gears loosened (from off heads), with standards, with beautiful bottoms of cars, O king, and with traces and reins, the earth shone as brightly as she does in spring when strewn with flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +827,11 @@ _संजयने कहा—_ प्रभो! उस समय आपने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was thus, O Bharata, that the Pandava host suffered destruction when Bhishma the son of Santanu, and Drona that foremost of car-warriors, and Aswatthaman, and Kripa, and Kritavarman, were inflamed with wrath. And similarly thy army also suffered the same kind of destruction when the other side, viz., the Pandava heroes were excited with rage."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

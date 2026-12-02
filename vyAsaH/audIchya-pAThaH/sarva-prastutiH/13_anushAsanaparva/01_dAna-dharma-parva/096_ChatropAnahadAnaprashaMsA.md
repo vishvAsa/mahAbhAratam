@@ -29,6 +29,11 @@ title_full = "096 छत्र और उपानहकी उत्पत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'What did that foremost of ascetics, viz., Jamadagni endued with great energy, do when thus besought by the maker of day?'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रयाचति तथा भास्करे मुनिसत्तमः।  
@@ -59,6 +64,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 2–4)</summary>
+
+"Bhishma said, 'O descendant of Kuru, despite all the supplications of Surya, the sage Jamadagni, endued with the effulgence of fire, continued to cherish his anger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +135,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! सू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थिरं चापि चलं चापि जाने त्वां ज्ञानचक्षुषा।  
@@ -152,6 +167,11 @@ _जमदग्नि बोले—_ हमारा लक्ष्य च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, Surya, in the guise of a Brahmana, bowed his head unto him and addressed him, with folded hands, in these soft words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्याह्ने वै निमेषार्धं तिष्ठसि त्वं दिवाकर।  
@@ -176,6 +196,11 @@ _जमदग्नि बोले—_ हमारा लक्ष्य च�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'O regenerate Rishi, the sun is always in motion! How shalt thou pierce the Lord of day who is continually moving forward?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +234,11 @@ _सूर्य बोले—_ धनुर्धरोंमें श्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Jamadagni said, With the eye of knowledge I know thee to be both moving and motionless!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रहस्य भगवान् जमदग्निरुवाच तम्।  
@@ -236,6 +266,11 @@ _भीष्मजी कहते हैं—_ राजन्! सूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 9–14)</summary>
+
+I shall surely read thee a lesson this day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +392,11 @@ _सूर्यदेवने कहा—_ महर्षे! यह छत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At midday thou seemest to stay in the heavens for a moment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यप्रभृति चैवेह लोके सम्प्रचरिष्यति।  
@@ -381,6 +421,11 @@ _सूर्यदेवने कहा—_ महर्षे! यह छत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 16–37)</summary>
+
+It is then, O Surya, that I shall pierce thee with my arrows!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -897,6 +942,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 38–45)</summary>
+
+There is no swerving from this my resolution!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शौचार्थमुपतिष्ठंस्तु मृद्‌भाजनपुरस्कृतः ।  
@@ -1056,6 +1106,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 46–52)</summary>
+
+"Surya said 'O regenerate Rishi, without doubt, thou knowest me, O best of archers!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधिनानेन शौचं तु नित्यं कुर्यादतन्द्रितः॥  
@@ -1196,6 +1251,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 53–62)</summary>
+
+But, O holy one, though I have offended, behold, I am a suppliant for thy protection!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1402,6 +1462,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 63–68)</summary>
+
+"Bhishma continued, 'At this, the adorable Jamadagni smilingly addressed the maker of day, saying, 'O Surya, when thou hast sought my protection, thou hast nothing to fear!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतोऽन्यथा तु कुर्वाणः श्रेयो नाप्नोति मानवः।  
@@ -1535,6 +1600,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 69–80)</summary>
+
+He would transcend the simplicity that exists in Brahmanas, the stability that exists in the Earth, the mildness existing in the Moon, the gravity existing in Varuna, the effulgence existing in Agni, the brightness of Meru, and the heat of the sun, who would slay a suppliant for protection!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1793,6 +1863,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 81–82)</summary>
+
+The man that can slay a suppliant is capable of violating the bed of his preceptor, of slaying a Brahmana, and of drinking alcohol.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् प्रयत्नतः सेव्या भिक्षवो नियतात्मना।
@@ -1832,6 +1907,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, think of some remedy for this evil, by which people may be relieved when heated by the rays!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्भाजिनान्यवेक्षेत भैक्षभाजनमेव च ॥  
@@ -1852,6 +1932,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 84–87)</summary>
+
+"Bhishma continued, 'So saying, that excellent descendant of Bhrigu remained silent for a while, and Surya forthwith made over to him an umbrella and a pair of sandals.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1933,6 +2018,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 88–91)</summary>
+
+"Surya said, 'Do thou, O great Rishi, take this umbrella wherewith the head may be protected and my rays warded off.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2016,6 +2106,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 92–94)</summary>
+
+This pair of sandals is made of leather for the protection of the feet.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापराध्येत भिक्षोस्तु न चैवमवधीरयेत्॥  
@@ -2075,6 +2170,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From this day forth the gift of these articles in all religious rites shall be established as an inflexible usage!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोपिनं तु न याचेत ज्ञानविद्वेषकारितः॥  
@@ -2098,6 +2198,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'This custom of giving umbrellas and shoes was introduced by Surya!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यतीर्थानुसेवी च नदीनां पुलिनाश्रयः।  
@@ -2119,6 +2224,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 97–98)</summary>
+
+O descendant of Bharata, these gifts are considered meritorious in the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2159,6 +2269,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 99–127)</summary>
+
+Do thou, therefore, give away umbrellas and shoes to Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2760,6 +2875,11 @@ _पराशरने कहा—_ मनुष्यको चाहिये
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 128–131)</summary>
+
+I have no doubt that thou shalt then acquire great religious merit by the act.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्संनिकर्षे परिवर्तितव्यं  
@@ -2868,6 +2988,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 132–150)</summary>
+
+O foremost one of Bharata's race, he who gives away a white umbrella with a hundred ribs to a Brahmana, attains to eternal felicity after death and resides in the region of Indra, respected by Brahmanas, Apsaras, and Devas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3282,6 +3407,11 @@ _भीष्मजीने कहा—_ राजन्! जो ताला�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 151–162)</summary>
+
+O puissant one, he who gives shoes to Snataka Brahmanas as also to Brahmanas practising the rites of religion whose feet have become sore with the heat of the sun, attains to regions coveted by the very deities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात्तांस्ते प्रवक्ष्यामि तटाके ये गुणाः स्मृताः।  
@@ -3528,6 +3658,11 @@ _भीष्मजीने कहा—_ राजन्! जो ताला�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 163–169)</summary>
+
+Such a man, O Bharata, dwells in happiness in the highest Heaven after his death. O foremost one of Bharata's race, I have thus recited to thee in full, the merits of giving away shoes and umbrellas at religious ceremonies!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

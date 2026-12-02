@@ -44,6 +44,11 @@ title = "11 यदक्षरं वेदविदो"
 
 8.11 I shall show you briefly that goal which the knowers of the Veda call 'the imperishable,' i.e., as endowed with attributes like non-grossness etc., - that imperishable which 'the ascetics freed from passion enter'; that imperishable 'desiring to attain which men practise continence'. What is attained by the mind as its goal is called 'pada'. I shall tell you briefly My essential nature which is beyond all description and which is explained in the whole of Vedanta and which is to be meditated upon. Such is the meaning.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+That Way will I now briefly declare to thee, which the Veda-wise declare as that of Aksharafootnote{‘Sāhovācha-itad vai tad Aksharam Gārgi! brāhmaṇā abhivadanty-asthūlam anaṇv-ahrasvam &c.,} (imperishable); which, the desire-weaned Yatis enter; which to tread, aspirants lead the life of Brahma-charya.footnote{Chastity or continence. See Note 2, p. 256. Those who would find their soul, should strictly lead an ascetic life. Unless vital energies are conserved and re-absorbed into the system, Self-illumination is not easily accomplished. Even the atomic philosopher Democritus did not approve of a man’s marrying and getting children. He used to say also, that the pleasure of love was a slight}
+</details>
 </details>
 
 </div>
@@ -219,11 +224,26 @@ purpose the following text is begun:
 ततोऽपुनरावृत्तिस्तन्मार्गश्चेत्यर्थजातमुच्यते यावदध्यायसमाप्ति।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 यदिति। वक्ष्यमाणेनेति। सर्वद्वाराणीति श्लोकद्वये इति भावः। प्रतिपत्तुमिष्टं प्रतिपित्सितम्। तस्य विशेष्यस्य ब्रह्मणोऽभि- धानमिति सम्बन्धः। विशेष्यस्य विशिष्टस्येत्यर्थः। अभिधानं नाम ओमित्येतदिति भावः। वेदविदां वदनं वचनम् , आदिशब्दाद् यतिविशन-ब्रह्मचर्यचरणयोर्ग्रहणम्। ‘स्थाणुरयं भारवाहः किलाभूदधीत्य वेदं न विजानाति योऽर्थम्’ इति श्रुतेः अध्ययनविधेः फलवदर्थावबोधपर्यन्तत्वादाह— वेदार्थज्ञा इति। ‘सर्वे वेदा यत्पदमामनन्ती’ति श्रुतेर्वेदार्थो ब्रह्म; तज्ज्ञाः ब्रह्मविद इति यावत्। हे गार्गि ! तत् प्रसिद्धमक्षरम् एतत् पूर्वोक्तं ब्रह्मैवेति ब्राह्मणाः ब्रह्मवेत्तारोऽभिवदन्ति अभितो वदन्तीति श्रुत्यर्थः। सर्वेभ्यो विशेषेभ्यो निवृत्तं निर्गतं, सर्वे विशेषा निवृत्ता यस्मात् तदिति वा सर्वविशेषनिवृत्तं, तत्त्वेन निर्विशेषत्वेनेत्यर्थः। निर्विशेषत्वे ब्रह्मणः श्रुतिं प्रमाणयति—अस्थूलमिति। स्थौल्यसौक्ष्म्यह्रस्वत्वदीर्घत्वादिरहितमित्यर्थः। प्रविशन्ति सायुज्यं प्राप्नुवन्तीत्यर्थः। कदेत्यत आह— सम्यग्दर्शनप्राप्ताविति। ब्रहात्मसाक्षात्कारे सतीत्यर्थः। मोक्षाय यतनशीलत्वमिहामुत्रार्थफलभोगविरक्तानामेव सम्भवति, न त्वविरक्तानाम्। ते च विरक्ताः संन्यासिन एवेत्यभिप्रेत्याह— संन्यासिन इति। रागो दृष्टश्रुतविषयासक्तिः। वाक्यशेष इति। यदक्षरमिच्छन्त इति वाक्ये ज्ञातुमिति शेष इत्यर्थः। ब्रह्मचर्यं वेदाध्ययनादिकं गुरौ गुरुसन्निधावित्यर्थः। चरन्ति अर्थाद् ब्रह्मचारिणः; यद्वा ब्रह्म जिज्ञासवः। पदनीयं प्राप्यं ब्रह्मेति यावत्। तस्यैवापुनरावृत्तित्वेन मुमुक्षुभिः प्राप्यत्वात्। ‘प्रवक्ष्ये’ इत्युत्तमपुरुष- निर्देशादहमित्यस्याक्षेपः। कथयिष्यामीति। ‘परः’ इत्यादिश्लोकद्वयेनेति भावः। वेदविदो यदक्षरं वदन्ति, वीतरागाः यतयो यद् विशन्ति, यदिच्छन्तः कुशला ब्रह्मचर्यं चरन्ति, तत् पदं ते संग्रहेण प्रवक्ष्ये इत्यन्वयः॥११॥
 
 [[४२७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That Imperishable Goal which the knowers of the Veda declare, which the self-controlled and the passion-free enter, which desiring they lead the godly life, — That Goal will I declare to thee with brevity.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदिइति । केनाप्यविषये प्रत्यगभिन्नब्रह्मणि वेदार्थविदां मुक्तिः कथं प्रवर्तत इत्यपेक्षायां ब्रह्मात्मनिष्ठाविषयतामत्यक्त्वैव प्रवृत्तेत्याह— वदन्तीति । ‘अन्यत्र धर्मात्’ इत्युपक्रम्य ‘ब्रह्म प्राप्तो विरजो ऽभूद्विमृत्युः꣢’ इत्यन्तेन ‘एतद्वै सत्यकाम परं चापरं च ब्रह्म यदोंकारः꣣’ इत्युप-  
+क्रम्य ऽपरात्परं पुरिशयं पुरुषमीक्षते꣡ऽ इत्यन्तेन ऽओमित्येतदक्षरमिदं सर्वम्꣢ऽ इत्युपक्रम्य ऽआत्मना ऽऽत्मानं य एवं वेदऽ इत्यन्तेन ऽएतस्य वा अक्षरस्य प्रशासने गार्गिऽ इत्युपक्रम्य ऽअस्थूलमण्वह्रस्वम्꣣ऽ इत्याद्यन्तेन च वेदविदो वेदार्थविदो ब्रह्मात्मनिष्ठा मुनयो महासत्तास्वरूपतो न क्षरतीत्यक्षरं यद्ब्रह्म वदन्ति तस्य ब्रह्मणः सर्वात्मरूपत्वेन सर्वैरपि प्राप्तुं शक्यत्वान्मुक्तोपसृप्यत्वव्यपदेशो निरर्थक इति तत्राह—विशन्तीति । किं तत् ? यदक्षरं निष्कलं ब्रह्म । के तद्विशन्तीति तत्राह—यतय इति । सम्यग्ज्ञाननिष्ठामारुह्य चरमसाक्षात्कारार्थं यतन्त इति यतयः संन्यासिनः, तेषां चरमसाक्षात्कारानुरागित्वात् । तत्पदार्हता कथमिति तत्राह—वीतरागा इति । स्वेतरवस्तुशून्यधिया चरमसाक्षात्कारे तत्फले वा वीतो रागो येषां ते वीतरागाः यत्पदं विशन्ति विदेहमुक्ता भवन्तीत्यर्थः । यदेतन्मुक्तोपसृप्यं तत्प्राप्तिसाधनानुष्ठानं न के ऽपि चरन्तीति तत्राह—चरन्तीति । मुमुक्षवो ब्रह्मचारिणो यदक्षरं ज्ञातुमिच्छन्तः सन्तो गुरुकुले द्विविधब्रह्मचर्यव्रतमाचरन्ति । बाह्यमान्तरं चेति द्विविधं हि ब्रह्मचर्यम् । अष्टाङ्गमैथुनास्पृष्टत्वं बाह्यं ब्रह्मचर्यमुच्यते । ब्रह्माकारमनःपरिणतिरन्तरं ब्रह्मचर्यम् । तज्जीवन्मुक्तैरनुष्ठेयमित्यर्थः ।  
+ऽदर्शनं स्पर्शनं केलिः कीर्तनं गुह्यभाषणम् । संकल्पो ऽध्यवसायश्च क्रियानिर्वृत्तिरेव च ॥ एतन्मैथुनमष्टाङ्गं प्रवदन्ति मनीषिणः । विपरीतं ब्रह्मचर्यमनुष्ठेयं मुमुक्षुभिः ॥ ब्रह्मभावे मनश्चारो ब्रह्मचर्यं विदुर्बुधाः । ऽ  
+इत्यादिश्रुतेः । तादृशं चेद्ब्रह्म कथं मया ज्ञातुं शक्यमित्याशङ्कमानमर्जुनमालक्ष्याह-तत्ते पदं प्रवक्ष्य इति । तदक्षराख्यं ब्रह्म जीवन्मुक्तपूगैः पद्यते गम्यत इति पदं सर्वप्रत्यगभिन्नं मत्स्वरूपं विदेहकैवल्यम्, तत्प्रापकं यज्ज्ञानं तत्ते तुभ्यं प्रवक्ष्ये । किं विस्तरेण वदसि ? नेत्याह-संग्रहेणेति । यथा ते तद्विषयको बोधो भवेत् तथा संक्षेपतः कथयिष्यामीत्यर्थः ।  
+तत्ते पदं संग्रहेण प्रवक्ष्य इति प्रतिज्ञातोपायं व्यनक्ति-सर्वद्वाराणीति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -248,6 +268,11 @@ purpose the following text is begun:
 विष्णोरित्यत आह -- **प्राप्यत** इति। कर्मण्यकारप्रत्ययः। पदं स्वरूपमिति
 प्रयोगप्रदर्शनम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The goal which is absolutely indestructible, those versed in the Vedas declare, which the ascetics free from passions enter, desiring which they practise Bramacharya, that goal I shall briefly describe to thee.
+</details>
 </details>
 
 </div>
@@ -263,6 +288,28 @@ purpose the following text is begun:
 <details><summary>शङ्करनारायणः</summary>
 
 8.11 Yad aksaram etc. A means is called sangraha because by using this, the end is grasped i.e., determined. That Goal, together with means I shall tell you : Let me tell you now the means for \[your\] constant practice.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यदक्षरं वेदविदो वदन्ति विशन्ति यद्यतयो वीतरागाः ।  
+यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेणाभिधास्ये ॥ ११ ॥
+
+तत् पदं योगिभिः प्राप्यं धाम संग्रहेण संक्षेपेण ते  
+तुभ्यम् अभिधास्ये कथयिष्यामि । किं तत् धाम । यद् वेदविदः  
+वेदार्थविशारदाः अक्षरं नित्यं विद्वांसो वदन्ति प्रवचनेन  
+प्रतिपादयन्ति । यत् च यतयः ज्ञानैकनिष्ठाः विशन्ति समापद्यन्ते ।  
+यत् च इच्छन्तः प्राप्तुकामाः ब्रह्मचर्यं ब्रह्मणो वेदस्य  
+अध्ययनश्रवणादिना चर्यमाचारं चरन्ति गच्छन्ति समाश्रयन्ते ।  
+केचित् विदन्ति इति पाठं पठन्तः एवमेतत् व्याचक्षते यथा  
+वेदविद्ग्रहणेन गृहस्थवानप्रस्थाः प्रतिपादिता यतस्ते  
+शास्त्रोक्तक्रियानुष्ठाननिष्णाताः सन्तस्तत् पदं विदन्ति जानन्ति
+
+प्. १८३) प्राप्यतया अध्यवस्यन्ति, यतयस्तु कृतकृत्यत्वात् विशन्ति  
+तादात्म्यमाप्नुवन्ति, ब्रह्मचारिणस्तु तत्प्राप्तुकामाः  
+स्वाध्यायशास्त्रार्थबोधादिनिष्ठा व्रतविशेषं भजन्ते इति ॥ ११ ॥
+
+यथाप्रतिज्ञातमभिधातुमाह -
 </details>
 </details>
 
@@ -352,6 +399,16 @@ Satyakama the son of Sibi estioned Pippalada; O Bhagavan; if some one among men 
 (Prasnopanishad)Pranava or Om is considered either as an expression of the Supreme Self or Its symbol like an  
   
 idol (Pratika). It serves persons of dull and middling intellects as a means for realising the Supreme Self.Chant Om three times at the commencement of your meditation you will find concentration of mind easier.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That imperishable Principle which the knowers of the Vedas describe, into which aspirants bereft of all desires enter, desiring which one lives the abstinent life of a student—that goal I shall tell you in brief.
+</details>
+
+<details><summary>Telang</summary>
+
+I will tell you briefly about the seat, which those who know the Vedas declare to be indestructible; which entered by ascetics from whom all desires have departed; and wishing for which, people pursue the mode of life of Brahmakârins.
 </details>
 </details>
 

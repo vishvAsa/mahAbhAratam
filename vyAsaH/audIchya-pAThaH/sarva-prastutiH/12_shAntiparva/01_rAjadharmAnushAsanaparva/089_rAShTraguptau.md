@@ -29,6 +29,11 @@ title_full = "089 राजाके कर्तव्यका वर्णन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Let not such trees as yield edible fruits be cut down in thy dominions. Fruits and roots constitute the property of the Brahmanas. The sages have declared this to be an ordinance of religion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनस्पतीन् भक्ष्यफलात् न च्छिन्द्युर्विषये तव।  
@@ -60,6 +65,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The surplus, after supporting the Brahmanas, should go to the support of other people. Nobody should take anything by doing an injury to the Brahmanas. If a Brahmana, afflicted for want of support, desires to abandon a kingdom for obtaining livelihood (elsewhere), the king, O monarch, should, with affection and respect, assign unto him the means of sustenance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +121,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If he does not still abstain (from leaving the kingdom), the king should repair to an assembly of Brahmanas and say, 'Such a Brahmana is leaving the kingdom. In whom shall my people then find an authority for guiding them?' If after this, he does not give up his intention of leaving, and says anything, the king should say unto him, 'Forget the past.' This, O son of Kunti, is the eternal way of royal duty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेन्नोपनिवर्तेत वाच्यो ब्राह्मणसंसदि।  
@@ -160,6 +175,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king should further say unto him, 'Indeed, O Brahmana, people say that that only should be assigned to a Brahmana which would be just sufficient for maintaining him. I, however, do not accept that opinion. On the other hand, I think that if a Brahmana seeks to leave a kingdom for the king's neglect in providing him with means of support, such means should be assigned to him, and, further, if he intends to take that step for procuring the means of luxury, he should still be requested to stay and supplied with ever those means.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +236,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Agriculture, cattle-rearing, and trade, provide all men with the means of living. A knowledge of the Vedas, however, provide them with the means of obtaining heaven. They, therefore, that obstruct the study of the Vedas and the cause of Vedic practices, are to be regarded as enemies of society. It is for the extermination of these that Brahman created Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +308,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Subdue thy foes, protect thy subjects, worship the deities in sacrifices, and fight battles with courage, O delighter of the Kurus! A king should protect those that deserve protection. The king who does this is the best of rulers. Those kings that do not exercise the duty of protection live a vain life. For the benefit of all his subjects the king should always seek to ascertain the acts and thoughts of all, O Yudhishthira; and for that reason fie should set spies and secret agents.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदैव राज्ञा योद्धव्यं सर्वलोकाद् युधिष्ठिर।  
@@ -333,6 +363,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Protecting others from thy own, and thy own from others, as also others from others, and thy own from thy own, do thou always cherish thy people. Protecting his own self first from every one, the king should protect the earth. Men of knowledge have said that everything has its root in self.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानं सर्वतो रक्षन् राजन् रक्षस्व मेदिनीम्।  
@@ -357,6 +392,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king should always reflect upon these, viz., What are his laches, to what evil habits he is addicted, what are the sources of his weakness, and what are the sources of his faults. The king should cause secret and trusted agents to wander through the kingdom for ascertaining whether his conduct as displayed on the previous day has or has not met with the approbation of the people.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +443,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, he should ascertain whether his conduct is or is not generally praised, or, is or is not acceptable to the people of the provinces, and whether he has or has not succeeded in earning a good name in his kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानीयुर्यदि ते वृत्तं प्रशंसन्ति न वा पुनः।  
@@ -425,6 +470,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Amongst those that are virtuous and possessed of wisdom, those that never retreat from battle, and those that do not reside in thy kingdom, those that are dependent on thee, and those that are thy ministers, as well as those that are independent of party, they that praise or blame thee should never be objects of disregard with thee, O Yudhishthira! No man, O sire, can succeed in earning the good opinion of all persons in the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +506,25 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All persons have friends, foes, and neutrals, O Bharata!' [^g12_12_89_1_n1] [^g12_12_89_1_n2] [^g12_12_89_1_n3] [^g12_12_89_1_n4] [^g12_12_89_1_n5] [^g12_12_89_1_n6] [^g12_12_89_1_n7]
+
+[^g12_12_89_1_n1]: i.e., before the Brahmanas get their fill.
+
+[^g12_12_89_1_n2]: The Brahmanas are authorities for guiding other men. When, therefore, a particular Brahmana leaves the kingdom, the people lose in him a friend, teacher, and guide.
+
+[^g12_12_89_1_n3]: The king should dissuade in the manner indicated in verse 4. If that does not suffice, and if the person intending to leave refers to the king's previous neglect, the king should ask forgiveness and, of course, assign to him the means of maintenance.
+
+[^g12_12_89_1_n4]: The original is elliptical in construction. The etat of the first line has been supplied in the translation. In rendering the second line, the second half should come first. The Burdwan version, as usual, is erroneous. K.P. Singh's also is incomplete and inaccurate.
+
+[^g12_12_89_1_n5]: The word used is Dasyus, literally, robbers; here, enemies of society and order.
+
+[^g12_12_89_1_n6]: Some texts read Yoddhyavyam for Boddhyavyam, and bhunjita for yunjita.
+
+[^g12_12_89_1_n7]: i.e., thou shouldst care for such opinion, without being angry with those that censure or blame thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +613,13 @@ _भीष्मजीने कहा—_ राजन्! जैसे क्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Among persons all of whom are equal in might of arms and accomplishments, whence does one acquire superiority over all the rest, and whence does that one succeed in ruling over them?'
+
+"Bhishma said, 'Creatures that are mobile devour things that are immobile; animals again that have teeth devour those that have no teeth; wrathful snakes of virulent poison devour smaller ones of their own species. (Upon this principle), among human beings also, the king, who is strong, preys upon those that are weak. The king, O Yudhishthira, should always be heedful of his subjects as also of his foes. If he becomes heedless, they fall upon him like vultures (on carrion).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेभ्यश्चाप्रमत्तः स्यात् सदा शत्रोर्युधिष्ठिर।  
@@ -589,6 +665,11 @@ _भीष्मजीने कहा—_ राजन्! जैसे क्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Take care, O king, that the traders in thy kingdom who purchase articles at prices high and low (for sale), and who in course of their journeys have to sleep or take rest in forest and inaccessible regions, be not afflicted by the imposition of heavy taxes. Let not the agriculturists in thy kingdom leave it through oppression; they, who bear the burthens of the king, support the other residents also of the kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् कृषिकरा राष्ट्रं न जहत्यतिपीडिताः।  
@@ -609,6 +690,11 @@ _भीष्मजीने कहा—_ राजन्! जैसे क्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gifts made by thee in this world support the gods, Pitris, men, Nagas, Rakshasas, birds, and animals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतो दत्तेन जीवन्ति देवाः पितृगणास्तथा।  
@@ -628,6 +714,15 @@ _भीष्मजीने कहा—_ राजन्! जैसे क्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These, O Bharata, are the means of governing a kingdom and protecting its rulers. I shall again discourse to thee on the subject, O son of Pandu!'" [^g12_12_89_3_n1] [^g12_12_89_3_n2]
+
+[^g12_12_89_3_n1]: i.e., they who have to undergo such privations in carrying on their useful occupation should not be taxed heavily.
+
+[^g12_12_89_3_n2]: The correct reading is bharanti. Taranti also may give the same meaning. K. P. Singh has erroneously rendered the second line.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

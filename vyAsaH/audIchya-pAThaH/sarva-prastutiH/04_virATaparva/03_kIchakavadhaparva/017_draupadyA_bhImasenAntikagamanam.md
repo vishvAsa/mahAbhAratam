@@ -31,6 +31,11 @@ title_full = "017 द्रौपदीका भीमसेनके समी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Thus insulted by the Suta's son, that illustrious princess, the beautiful Krishna, eagerly wishing for the destruction of Virata's general, went to her quarters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा हता सूतपुत्रेण राजपत्नी यशस्विनी।  
@@ -57,6 +62,13 @@ _वैशम्पायनजी कहते हैं_ —राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Drupada's daughter of dark hue and slender waist then performed her ablutions. And washing her body and cloths with water Krishna began to ponder weepingly on the means of dispelling her grief. And she reflected, saying, 'What am I to do? Whither shall I go? How can my purpose be effected?' And while she was thinking thus, she remembered Bhima and said to herself, 'There is none else, save Bhima, that can today accomplish the purpose on which my heart is set!' And afflicted with great grief, the large-eyed and intelligent Krishna possessed of powerful protectors then rose up at night, and leaving her bed speedily proceeded towards the quarters of Bhimasena, desirous of beholding her lord. And possessed of great intelligence, the daughter of Drupada entered her husband's quarters, saying, 'How canst thou sleep while that wretched commander of Virata's forces, who is my foe, yet liveth, having perpetrated today that (foul act)?'
+
+"Vaisampayana continued, 'Then the chamber where Bhima slept, breathing hard like a lion, being filled with the beauty of Drupada's daughter and of the high-souled Bhima, blazed forth in splendour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +218,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Krishna of sweet smiles, finding Bhimasena in the cooking apartments, approached him with the eagerness of a three-year old cow brought up in the woods, approaching a powerful bull, in her first season, or of a she-crane living by the water-side approaching her mate in the pairing season.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या रूपेण सा शाला भीमस्य च महात्मनः ॥ ९ ॥  
@@ -246,6 +263,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Princess of Panchala then embraced the second son of Pandu, even as a creeper embraces a huge and mighty Sala on the banks of the Gomati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा लतेव महाशालं फुल्लं गोमतितीरजम्।  
@@ -273,6 +295,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And embracing him with her arms, Krishna of faultless features awaked him as a lioness awaketh a sleeping lion in a trackless forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहुभ्यां परिरभ्यैनं प्राबोधयदनिन्दिता ।  
@@ -293,6 +320,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And embracing Bhimasena even as a she-elephant embraceth her mighty mate, the faultless Panchali addressed him in voice sweet as the sound of a stringed instrument emitting Gandhara note.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +351,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she said, 'Arise, arise! Why dost thou, O Bhimasena, lie down as one dead? Surely, he that is not dead, never suffereth a wicked wretch that hath disgraced his wife, to live.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +422,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And awakened by the princess, Bhima of mighty arms, then rose up, and sat upon his couch overlaid with a rich bed. And he of the Kuru race then addressed the princess--his beloved wife, saying, 'For what purpose hast thou come hither in such a hurry? Thy colour is gone and thou lookest lean and pale. Tell me everything in detail.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखं वा यदि वा दुःखं द्वेष्यं वा यदि वा प्रियम्।  
@@ -410,6 +452,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I must know the truth. Whether it be pleasurable or painful, agreeable, or disagreeable, tell me all. Having heard everything, I shall apply the remedy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमेव हि ते कृष्णे विश्वास्यः सर्वकर्मसु।  
@@ -429,6 +476,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I alone, O Krishna, am entitled to thy confidence in all things, for it is I who deliver thee from perils again and again! Tell me quickly what is thy wish, and what is the purpose that is in thy view, and return thou to thy bed before others awake.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

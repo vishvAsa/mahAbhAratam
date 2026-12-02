@@ -29,6 +29,11 @@ title_full = "005 कर्णका दुर्योधनके समक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Beholding that tiger among men, viz., Karna, mounted on his car, Duryodhana, O king, filled with joy, said these words, 'This host, protected by thee, hath now, I think, got a proper leader.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथस्थं पुरुषव्याघ्रं दृष्ट्वा कर्णमवस्थितम्।  
@@ -111,6 +116,11 @@ _कर्णने कहा—_ पुरुषसिंह नरेश्व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let that, however, be settled now which is proper and within our power.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते स्म सर्वे तव वचः श्रोतुकामा नरेश्वर।  
@@ -166,6 +176,13 @@ _दुर्योधनने कहा—_ कर्ण! पहले आय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Karna said, 'Tell us thyself, O tiger among men, for thou art the wisest of kings. Another can never see so well what should be done as one seeth it whose concern it is. Those kings are all desirous of listening to what thou mayst have to say. I am sure that no improper words will be uttered by thee.'
+
+"Duryodhana, said, 'Bhishma was our commander possessed (as he was) of years, prowess, and learning and supported by all our warriors. That high-souled one, O Karna, achieving great glory and slaying large numbers of my enemies protected us by fair fight for ten days. He achieved the most difficult of feats. But now that he is about to ascend to heaven, whom, O Karna, dost thou think fit to our commander after him?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नसुकरं कर्म कृतवत्यास्थिते दिवम्।  
@@ -185,6 +202,11 @@ _दुर्योधनने कहा—_ कर्ण! पहले आय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without a leader, an army cannot stay in battle for even a short while. Thou art foremost in battle, like a boat without a helmsman in the waters. Indeed, as a boat without a helmsman, or a car without a driver, would go anywhere, so would the plight be of a host that is without a leader.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +253,11 @@ _दुर्योधनने कहा—_ कर्ण! पहले आय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a merchant who falleth into every kind of distress when he is unacquainted with the ways of the country he visits, an army that is without a leader is exposed to every kind of distress.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदेशिको यथा सार्थः सर्वः कृच्छ्रं समृच्छति।  
@@ -256,6 +283,11 @@ _दुर्योधनने कहा—_ कर्ण! पहले आय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Look thou, therefore, among all the high-souled warriors of our army and find out a proper leader who may succeed the son of Santanu. Him whom thou wouldst regard as a fit leader in battle, him, all of us, without doubt, will together make our leader.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् वीक्ष्य सर्वेषु मामकेषु महात्मसु।  
@@ -275,6 +307,11 @@ _दुर्योधनने कहा—_ कर्ण! पहले आय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Karna said, 'All these foremost of men are high-souled persons. Every one of them deserveth to be our leader. There is no need of any minute examination.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +337,11 @@ _दुर्योधनने कहा—_ कर्ण! पहले आय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of them are conversant with noble genealogies and with the art of smiting; all of them are endued with prowess and intelligence, all of them are attentive and acquainted with the scriptures, possessed of wisdom, and unretreating from battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +388,11 @@ _कर्णने कहा—_ राजन्! ये सभी महाम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All, however, cannot be leaders at the same time. Only one should be selected as leader, in whom are special merits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगपन्न तु ते शक्याः कर्तुं सर्वे पुरःसराः।  
@@ -365,6 +412,11 @@ _कर्णने कहा—_ राजन्! ये सभी महाम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of these regard one another as equals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +438,11 @@ _कर्णने कहा—_ राजन्! ये सभी महाम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If one amongst them, therefore, be honoured, others will be dissatisfied, and, it is evident, will no longer fight for thee from a desire of benefiting thee. This one, however, is the Preceptor (in arms) of all these warriors; is venerable in years, and worthy of respect. Therefore, Drona, this foremost of all wielders of weapons, should be made the leader.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं च सर्वयोधानामाचार्यः स्थविरो गुरुः।  
@@ -405,6 +462,11 @@ _कर्णने कहा—_ राजन्! ये सभी महाम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who is there worthy of becoming a leader, when the invincible Drona, that foremost of persons conversant with Brahma, is here, that one who is equal to Sukra or Vrihaspati himself?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +492,11 @@ _कर्णने कहा—_ राजन्! ये सभी महाम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Amongst all the kings in thy army, O Bharata, there is not a single warrior who will not follow Drona when the latter goeth to battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +524,11 @@ _कर्णने कहा—_ राजन्! ये सभी महाम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This Drona is the foremost of all leaders of forces, the foremost of all wielders of weapons, and the foremost of all intelligent persons. He is, besides, O king, thy preceptor (in arms).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष सेनाप्रणेतॄणामेष शस्त्रभृतामपि ।  
@@ -476,6 +548,15 @@ _कर्णने कहा—_ राजन्! ये सभी महाम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Duryodhana, make this one the leader of thy forces without delay, as the celestials made Kartikeya their leader in battle for vanquishing the Asuras.'" [^g7_7_5_4_n1] [^g7_7_5_4_n2]
+
+[^g7_7_5_4_n1]: Kula-samhanana-jnana, i.e., 'knowledge of Kula, as also of samhanana, which latter, as Nilakantha explains, means the body. A knowledge of the body, of vital and other limbs, was possessed by every accomplished warrior who wanted to smite effectually.
+
+[^g7_7_5_4_n2]: i.e., who will feel it humiliating for him to walk behind Drona?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

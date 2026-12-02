@@ -29,6 +29,11 @@ title_full = "110 नन्दा तथा कौशिकीका माह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "O chief of the Bharata race! then the son of Kunti went at a slow pace to the two rivers Nanda and Aparananda, which had the virtue of destroying the dread of sin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रयातः कौन्तेयः क्रमेण भरतर्षभ।  
@@ -108,6 +113,13 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the protector of men having reached the healthy hill Hemakuta, beheld there very many strange and inconceivable sights. There the very utterance of words caused the gathering of clouds, and a thousand volleys of stones. And people at its sight, were struck sad, and were unable to ascend the hill. There the winds blew for aye, and the heavens always poured down rains; and likewise the sounds of the recitation of the sacred writ were heard, yet nobody was seen. In the evening and in the morning would be seen the blessed fire that carries offerings to the gods and there flies would bite and interrupt the practice of austerities. And there a sadness would overtake the soul, and people would become sick. The son of Pandu, having observed very many strange circumstances of this character again addressed his questions to Lomasa with reference to these wonderful things.
+
+"Lomasa said, 'O slayer of foes! O king! I am going to tell thee as we heard it before; do thou attend to the same with intent mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +208,11 @@ _तब लोमशजीने कहा—_ शत्रुसूदन! ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this peak of Rishava, there was once a saint known by that name. And his life had lasted for many hundred years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्नृषभकूटेऽभूदृषभो नाम तापसः ।  
@@ -225,6 +242,11 @@ _तब लोमशजीने कहा—_ शत्रुसूदन! ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he was devoted to penances and was greatly wrathful. And he, forsooth, for having been spoken to by others, from wrath addressed the hill thus, 'Whoever should utter any words here, thou must throw stones at him, and thou must call up the winds to prevent him from making any noise.' This was what the saint said. And so at this place, as soon as a man utters any words, he is forbidden by a roaring cloud. O king! thus these deeds were performed by that great saint, and from wrath he also forbade other acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वै सम्भाष्यमाणोऽन्यैः कोपाद् गिरिमुवाच ह।  
@@ -244,6 +266,15 @@ _तब लोमशजीने कहा—_ शत्रुसूदन! ह�
 
 मा शब्दं कुरु इति शेषः ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मा शब्दमित्युवाच स तापस इत्यत्र शब्दं मा कुरु ।
+
+कृतानि कानिचित् इत्यत्र स्वतपोविघ्नकृतां निवारणाय कानिचित् अग्निवायेमेघादीनि कृतानि अङ्गीकृतानि । कानिचित् मेघवाग्वादीनां गर्जनादीनि प्रतिषिद्धानीति विवेकः ।
+
+निमित्तान्तरं चाह– नन्दाम् इत्यादिना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -253,6 +284,11 @@ _तब लोमशजीने कहा—_ शत्रुसूदन! ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king! tradition says that when the gods of yore had come to the Nanda, suddenly came over (there) a number of men to look at the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +345,11 @@ _तब लोमशजीने कहा—_ शत्रुसूदन! ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those same gods at whose head stood Indra did not, however, like to be seen; and so they rendered this spot inaccessible, by raising obstructions in the form of hills.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +416,11 @@ _तब लोमशजीने कहा—_ शत्रुसूदन! ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from that day forward, O Kunti's son! men could not cast their eyes at any time on what looked like a hill, far less could they ascend the same. This big mountain is incapable of being seen by one who hath not led an austere life, nor can such a one ascend it. Therefore, O son of Kunti! keep thou thy tongue under control. Here at that time all those gods performed the best sacrificial rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुशाकारेव दूर्वेयं संस्तीर्णेव च भूरियम्।  
@@ -401,6 +447,11 @@ _तब लोमशजीने कहा—_ शत्रुसूदन! ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata's son! Even up to this day these marks thereof may be seen. This grass here hath the form of the sacred kusa grass: the ground here seemeth to be overspread with the sacred grass; and. O lord of men! many of these trees here look like the spots for tying the sacrificial beasts. O Bharata's son! still the Gods and saints have residence here; and their sacred fire is observed in the morning and in the evening. Here if one bathes, his sin is forthwith destroyed, O Kunti's son!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवाश्च ऋषयश्चैव वसन्त्यद्यापि भारत।  
@@ -420,6 +471,11 @@ _तब लोमशजीने कहा—_ शत्रुसूदन! ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O most praiseworthy of the race of Kuru! do thou, therefore, perform thy ablutions, together with thy younger brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +508,11 @@ _तब लोमशजीने कहा—_ शत्रुसूदन! ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then after having washed thyself in the Nanda, thou wilt repair to the river Kausiki, the spot where the most excellent and severest form of penances was practised by Viswamitra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नन्दाप्लुताङ्गस्त्वं कौशिकीमभियास्यसि ।  
@@ -476,6 +537,13 @@ _तब लोमशजीने कहा—_ शत्रुसूदन! ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the king with his attendants, having washed his body there, proceeded to the river Kausiki, which was pure and delightful and pleasant with cool water.'
+
+"Lomasa said, 'This is the pure divine river by name Kausiki.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +570,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O chief of Bharata's race! and this is the delightful hermitage of Viswamitra, conspicuous here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा देवनदी पुण्या कौशिकी भरतर्षभ।  
@@ -523,6 +596,11 @@ _वहाँ लोमशजीने कहा—_ भरतश्रेष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this is a hermitage, with a holy name, belonging to Kasyapa of mighty soul; whose son was Rishyasringa, devoted to penances, and of passions under control. He by force of his penances caused Indra to rain; and that god, the slayer of the demons Vala and Vritra, dreading him, poured down rain during a drought. That powerful and mighty son of Kasyapa was born of a hind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +637,11 @@ _वहाँ लोमशजीने कहा—_ भरतश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He worked a great marvel in the territory of Lomapada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृग्यां जातः स तेजस्वी काश्यपस्य सुतः प्रभुः।  
@@ -578,6 +661,11 @@ _वहाँ लोमशजीने कहा—_ भरतश्रेष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the crops had been restored, king Lomapada gave his daughter Santa in marriage to him, as the sun gave in marriage his daughter Savitri.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +693,11 @@ _वहाँ लोमशजीने कहा—_ भरतश्रेष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'How was the son of Kasyapa, Rishyasringa, born of a hind? And how was he endowed with holiness, being the issue of a reprehensible sexual connexion? And for what reason was Indra, the slayer of the demons Vala and Vritra, afraid of that same sagacious boy, and poured down rain during a period of drought?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +732,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! कश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And how beautiful was that princess Santa, pure in life, she who allured the heart of him when he had turned himself into a stag? And since the royal saint Lomapada is said to have been of a virtuous disposition, why was it that in his territory, Indra, the chastiser of the demon Paka, had withheld rain?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथंरूपा च सा शान्ता राजपुत्री यतव्रता।  
@@ -660,6 +758,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! कश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O holy saint! all this in detail, exactly as it happened, thou wilt be pleased to narrate to me, for I am desirous of hearing the deeds of Rishyasringa's life.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +802,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! कश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'Hear how Rishyasringa, of dreaded name, was born as a son to Vibhandaka, who was a saint of the Brahmana caste, who had cultured his soul by means of religious austerities, whose seed never failed in causing generation, and who was learned and bright like the Lord of beings. And the father was highly honoured, and the son was possessed of a mighty spirit, and, though a boy, was respected by aged man.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभाण्डकस्य विप्रर्षेस्तपसा भावितात्मनः ।  
@@ -735,6 +843,11 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that son of Kasyapa, Vibhandaka, having proceeded to a big lake, devoted himself to the practice of penances. And that same saint, comparable to a god, laboured for a long period.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाह्रद समासाद्य काश्यपस्तपसि स्थितः।  
@@ -766,6 +879,11 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And once while he was washing his mouth in the waters, he beheld the celestial nymph Urvasi--whereupon came out his seminal fluid. And, O king! a hind at that time lapped it up along with the water that she was drinking, being athirst; and from this cause she became with child. That same hind had really been a daughter of the gods, and had been told of yore by the holy Brahma, the creator of the worlds, 'Thou shall be a hind; and when in that form, thou shall give birth to a saint; thou shalt then be freed.' As Destiny would have it, and as the word of the creator would not be untrue, in that same hind was born his (Vibhandaka's) son a mighty saint. And Rishyasringa, devoted to penances, always passed his days in the forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -812,6 +930,11 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king! there was a horn on the head of that magnanimous saint and for this reason did he come to be known at the time by the name of Rishyasringa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यर्षेः शृङ्गं शिरसि राजन्नासीन्महात्मनः।  
@@ -838,6 +961,11 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And barring his father, not a man had ever before been seen by him; therefore his mind, O protector of men! was entirely devoted to the duties of a continent life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तेन दृष्टपूर्वोऽन्यः पितुरन्यत्र मानुषः।  
@@ -857,6 +985,13 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this very period there was a ruler of the land of Anga known by the name of Lomapada who was a friend of Dasaratha. We have heard that he from love of pleasure had been guilty of a falsehood towards a Brahmana. And that same ruler of the world had at that time been shunned by all persons of the priestly class. And he was without a ministering priest (to assist him in his religious rites). And the god of a thousand eyes (Indra) suddenly abstained from giving rain in his territory; so that his people began to suffer and O lord of the earth! he questioned a number of Brahmanas, devoted to penances, of cultivated minds, and possessed of capabilities with reference to the matter of rain being granted by the lord of gods, saying, 'How may the heavens grant us the rain? Think of an expedient (for this purpose).' And those same cultured men, being thus questioned, gave expression to their respective views. And one among them--the best of saints--spake to that same king, saying, 'O lord of kings! the Brahmanas are angry with thee. Do some act (therefore) for appeasing them. O ruler of the earth! send for Rishyasringa, the son of a saint, resident of the forest knowing nothing of the female sex, and always taking delight in simplicity. O king!
+
+if he, great in the practice of penances, should show himself in thy territory, forthwith rain would be granted by the heavens, herein I have no doubt at all.' And, O king! having heard these words Lomapada made atonement for his sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -903,6 +1038,11 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 तेन कामात् बुद्धिपूर्वम् । ब्राह्मणस्य प्रतिश्रुत्येति शेषः । मिथ्या कृतं मया तुभ्यं दातुं किमपि न प्रतिश्रुतमित्यपलापं कृतवानित्यर्थः ॥४२॥
 
 तत्र हेतुः पुरोहितस्य अपचारो दोषः सोऽपि यदृच्छया ब्राह्मणापराधाभावेऽपि स्वेच्छया कृतः ॥४३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तेन कामात् इत्यत्र कामात् अर्थलोभात् ।
 </details>
 </details>
 
@@ -954,6 +1094,11 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he went away; and when the Brahmanas had been appeased, he returned again, and seeing the king returned, the people were again glad at heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र त्वेको मुनिवरस्तं राजानमुवाच ह।  
@@ -980,6 +1125,11 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the king of Anga convened a meeting of his ministers, proficient in giving counsel. And he took great pains in order to settle some plan for securing a visit from Rishyasringa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1042,6 +1192,11 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O unswerving (prince)! with those ministers, who were versed in all branches of knowledge, and exceedingly proficient in worldly matters, and had a thorough training in practical affairs, he at last settled a plan (for gaining his object). And then he sent for a number of courtesans, women of the town, clever in everything. And when they came, that same ruler of the earth spake to them, saying, 'Ye lovely women! Ye must find some means to allure, and obtain the confidence of the son of the saint--Rishyasringa, whom ye must bring over to my territory.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानमागतं श्रुत्वा प्रतिसंजहृषुः प्रजाः।  
@@ -1075,6 +1230,11 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 
 सर्वत्र परवञ्चनादौ । निष्णाताः कुशलाः ॥५३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चारमुख्यान्महीपतिः इत्यत्र चारमुख्यान् चारश्रेष्ठान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1086,6 +1246,13 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those same women, on the one hand afraid of the anger of the king and on the other, dreading a curse from the saint, became sad and confounded, and declared the business to be beyond their power. One, however, among them--a hoary woman, thus spake to the king, 'O great king! him whose wealth solely consists in penances, I shall try to bring over here.
+
+Thou wilt, however, have to procure for me certain things, in connection with the plan.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1124,6 +1291,11 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In that case, I may be able to bring over the son of the saint--Rishyasringa.' Thereupon the king gave an order that all that she might ask for should be procured.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयतिष्ये महाराज तमानेतुं तपोधनम्।  
@@ -1159,6 +1331,11 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he also gave a good deal of wealth and jewels of various kinds. And then, O Lord of the earth, she took with herself a number of women endowed with beauty and youth, and went to the forest without delay."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

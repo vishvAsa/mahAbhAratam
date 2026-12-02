@@ -29,6 +29,13 @@ title_full = "263 जाजलिको तुलाधारका आत्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Jajali said, 'This course of duty that thou, O holder of scales, preachest, closes the door of heaven against all creatures and puts a stop to the very means of their subsistence. From agriculture comes food. That food offers subsistence even to thee. With the aid of animals and of crops and herbs, human beings, O trader, are enabled to support their existence. From animals and food sacrifices flow. Thy doctrines smack of atheism. This world will come to an end if the means by which life is supported have to be abandoned.'
+
+"Tuladhara said, 'I shall now speak on the object of the means of sustenance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं प्रवर्तितो धर्मस्तुलां धारयता त्वया।  
@@ -75,6 +82,11 @@ _जाजलिने कहा—_ वणिक् महोदय! तुम 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am not, O Brahmana, an atheist. I do not blame Sacrifices. The man, however, is very rare that is truly conversant with Sacrifice. I bow to that Sacrifice which is ordained for Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो यज्ञः प्रभवति नास्तिक्यमपि जल्पसि।  
@@ -100,6 +112,11 @@ _जाजलिने कहा—_ वणिक् महोदय! तुम 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I bow also to them that are conversant with that Sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वक्ष्यामि जाजले वृत्तिं नास्मि ब्राह्मण नास्तिकः।  
@@ -119,6 +136,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, the Brahmanas, having given up the Sacrifice that is ordained for them, have betaken themselves to the performance of Sacrifices that are for Kshatriyas. Many persons of faith, O regenerate one, that are covetous and fond of wealth, without having understood the true meaning of the declarations of the Srutis, and proclaiming things that are really false but that have the show of truth, have introduced many kinds of Sacrifices, saying, 'This should be given away in this Sacrifice. This other thing should be given away in this other Sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +162,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The first of this is very laudable.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लुब्धैर्वित्तपरैर्ब्रह्मन् नास्तिकैः सम्प्रवर्तितम् ।  
@@ -159,6 +186,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The consequence, however, of all this, O Jajali, is that theft and many evil acts spring up. It should be known that only that sacrificial offering which was acquired by righteous means can gratify the gods. There are abundant indications in the scriptures that the worship of the deities may be accomplished with vows, with libations poured on the fire, with recitations or chanting of the Vedas, and with plants and herbs. From their religious acts unrighteous persons get wicked offspring.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +212,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From covetous men are born children that are covetous, and from those that are contented spring children that are contented. If the sacrificer and the priest suffer themselves to be moved by desire of fruit (in respect of the Sacrifices they perform or assist in), their children take the stain. If, on the other hand, they do not yield to desire of fruit, the children born to them become of the same kind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +243,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From Sacrifices spring progeny like clear water from the firmament. The libations poured on the sacrificial fire rise up to the Sun. From the Sun springs rain. From rain springs food. From food are born living creatures. In former days, men righteously devoted to Sacrifices used to obtain therefrom the fruition of all their wishes. The earth yielded crops without tillage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +302,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The blessing uttered by the Rishis produced herbs and plants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञात् प्रजा प्रभवति नभसोऽम्भ इवामलम्।  
@@ -287,6 +334,13 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The men of former times never performed Sacrifices from desire of fruits and never regarded themselves as called upon to enjoy those fruits. Those who somehow perform sacrifices, doubting the while their efficacy take birth in their next lives as dishonest, wily, and greedy men exceedingly covetous of wealth. That man who by the aid of false reasoning holds up all the authoritative scriptures as fraught with evil, is certain to go, for such sinful act of his, into the regions of the sinful. Such a man is certainly possessed of a sinful soul, O foremost of Brahmanas, and always remains here, bereft of wisdom.
+
+That man who regards those acts obligatory which have been laid down in the Vedas and directed to be accomplished every day, who is penetrated with fear if he fails to accomplish them any day, who takes all the essentials of Sacrifice as identical with Brahma, and who never regards himself as the actor, is truly a Brahmana. If the acts of such a person become incomplete, or if their completion be obstructed by all unclean animals, even then those acts are, as heard by us, of superior efficacy. If, however, those acts are done from desire of fruit (and their completion be obstructed by such impediments), then expiation would become necessary.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात्‌ सुनिष्ठिताः पूर्वे सर्वान्‌ कामांश्च लेभिरे ॥ १२ ॥  
@@ -307,6 +361,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who covet the acquisition of the highest object of life (viz., Emancipation), who are bereft of cupidity in respect of all kinds of worldly wealth, who discard all provision for the future, and who are freed from envy, betake themselves to practice of truth and self-restraint as their Sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +396,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that are conversant with the distinction between body and soul, that are devoted to Yoga, and that meditate on the Pranava, always succeed in gratifying others. The universal Brahma (viz., Pranava), which is the soul of the deities, dwells in him who is conversant with Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +509,13 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When, therefore, such a man eats and is gratified, all the deities, O Jajali, become gratified and are contented.
+
+As one who is gratified with all kinds of taste feels no desire for any particular taste, after the same manner one who is gratified with knowledge hath everlasting gratification which to him is a source of perfect bliss. Those wise men who are the refuge of righteousness and whose delight is in righteousness, are persons that have certain knowledge of what is to be done and what should not be done. One possessed of such wisdom always regards all things in the universe to have sprung from his own Self. Some that are endued with knowledge, that strive to reach the other shore (of this ocean of life), and that are possessed of faith, succeed in attaining to the region of Brahman, which is productive of great blessings, highly sacred, and inhabited by righteous persons,--a region which is freed from sorrow, whence there is no return, and where there is no kind of agitation or pain. Such men do not covet heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अखिलं दैवतं सर्वं ब्रह्म ब्रह्मणि संश्रितम् ॥ २० ॥  
@@ -490,6 +561,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They do not adore Brahma in costly sacrifices. They walk along the path of the righteous. The Sacrifices they perform are performed without injury to any creature. These men know trees and herbs and fruits and roots as the only sacrificial offerings. Covetous priests, for they are desirous of wealth, never officiate at the sacrifices of these (poor) men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +626,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These regenerate men, although all their acts have been completed, still perform sacrifices from desire of doing good to all creatures and constituting their own selves as sacrificial offerings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु तद् ब्रह्मणः स्थानं प्राप्नुवन्तीह सात्त्विकाः।  
@@ -581,6 +662,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this reason, grasping priests officiate at the Sacrifices of only those misguided persons who, without endeavouring to attain to Emancipation, seek for heaven. As regards those, however, that are really good, they always seek, by accomplishing their own duties, to cause others to ascend to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वमेव चार्थं कुर्वाणा यज्ञं चक्रुः पुनर्द्विजाः ॥ २७ ॥  
@@ -608,6 +694,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Looking at both these kinds of behaviour, O Jajali, I have (abstained from injuring any creature in the world and have) come to regard all creatures with an equal heart. Endued with wisdom, many foremost of Brahmanas perform Sacrifices (which with respect to their fruits are of two kinds, for some of them lead to Emancipation whence there is no return, and others lead to regions of bliss whence there is return). By performing those Sacrifices, they proceed, O great ascetic, along paths trodden by the gods. Of one class of Sacrificers (viz., they who sacrifice from desire of fruit) there is return (from the region which they reach).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात्‌ तानृत्विजो लुब्धा याजयन्त्यशुभान्‌ नरान् ॥ २८ ॥  
@@ -629,6 +720,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of those, however, that are truly wise (viz., those who sacrifice without being urged thereto by desire of fruit), there is no return.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानि यज्ञेष्विहेज्यन्ति सदा प्राज्ञा द्विजर्षभाः।  
@@ -649,6 +745,13 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Although both classes of sacrificers, O Jajali, proceed along the path trodden by the deities (in consequence of the sacrifices they perform), yet such is the difference between their ultimate ends.
+
+In consequence of the success that attends the purposes formed in the mind of such men, bulls, without being forced thereto, willingly set their shoulders to the plough for assisting at tillage and to the yoke for dragging their cars, and kine pour forth milk from udders untouched by human hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवृत्तिस्तस्य चैकस्य नास्त्यावृत्तिर्मनीषिणः ।  
@@ -668,6 +771,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Creating sacrificial stakes (and other necessaries of Sacrifice) by simple flats of the will, they perform many kinds of Sacrifice well-completed with abundant presents. One who is of such a cleansed soul may slaughter a cow (as an offering in Sacrifice). They, therefore, that are not of that kind should perform Sacrifices with herbs and plants (and not animals). Since Renunciation hath such merit, it is for that reason that I have kept it before my eyes in speaking to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +802,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods know him for a Brahmana who has given up all desire of fruit, who hath no exertion in respect of worldly acts, who never bows down his head unto any one, who never utters the praises of others, and who is endued with strength though his acts have all been weakened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -756,6 +869,13 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What, O Jajali, will be the end of him who doth not recite the Vedas, unto others, who doth not perform Sacrifices (properly), who doth not make gifts unto (deserving) Brahmanas, and who followeth an avocation in which every kind of desire is indulged? By properly reverencing, however, the duties that appertain to Renunciation, one is sure of attaining to Brahma.'
+
+"Jajali said, 'We had never before, O son of a trader, heard of these recondite doctrines of ascetics that perform only mental Sacrifices. These doctrines are exceedingly difficult of comprehension. It is for this reason that I ask thee (about them). The sages of olden days were not followers of those doctrines of Yoga. Hence, the sages that have succeeded them have not propounded them (for general acceptance). If thou sayest that only men of brutish minds fail to achieve sacrifices in the soil of the Soul, then, O son of a trader, by what acts would they succeed in accomplishing their happiness?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न श्रावयन् न च यजन् न ददद् ब्राह्मणेषु च।  
@@ -806,6 +926,17 @@ _जाजलिने पूछा—_ वैश्यप्रवर! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me this, O thou of great wisdom! Great is my faith in thy words.' [^g12_12_263_3_n1] [^g12_12_263_3_n2]
+
+[^g12_12_263_3_n1]: The Munis referred to in the first line are those mentioned in verse 31 above. They are the atmayajins or mental sacrificers. Kashtam is gahanam. Asya in the second line refers to the particular Yoga of those Munis. Lest the Yoga propounded by Tuladhara be regarded as altogether new, a circumstance that would detract from their merit, the commentator explains the words natah as preceded by Avekshamana api understood.
+
+[^g12_12_263_3_n2]: Yasmin here is equivalent to Yadi, it being, as the commentator explains, Vibhaktipratirupakam avyayam. Eva is equivalent to Evam, meaning Twaduktaprakarena; atmatirtha means atmaiva tirtham or Yajnabhumistatra. Prapnuyat in the second line stands for prapnuyuh. The use of the singular for the plural is arsha.
+
+"Tuladhara said, 'Sometimes sacrifices performed by some persons do not become sacrifices (in consequence of the absence of faith of those that perform them). These men, it should be said, are not worthy of performing any sacrifice (internal or external). As regards the faithful, however, only one thing, viz., the cow, is fit for upholding all sacrifices by means of full libations of clarified butter, milk, and curds, the hair at end of her tail, her horns, and her hoofs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -870,6 +1001,11 @@ _तुलाधारने कहा—_ ब्रह्मन्! जिन �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(The Vedas declare that sacrifices cannot be performed by an unmarried man). In performing sacrifices, however, according to the mode I have pointed out (viz., by abstaining from slaughter of animals and dedicating only clarified butter, etc.), one may make Faith one's wedded wife, for dedicating such (innocent) offerings to the deities. By duly reverencing such sacrifices, one is sure to attain to Brahma. To the exclusion of all animals (which are certainly unclean as offering in sacrifices), the rice-ball is a worthy offering in sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पत्नीं चानेन विधिना प्रकरोति नियोजयन्।  
@@ -895,6 +1031,11 @@ _तुलाधारने कहा—_ ब्रह्मन्! जिन �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All rivers are as sacred as the Saraswati, and all mountains are sacred.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -923,6 +1064,17 @@ _तुलाधारने कहा—_ ब्रह्मन्! जिन �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Jajali, the Soul is itself a Tirtha. Do not wander about on the earth for visiting sacred places. A person, by observing these duties (that I have spoken of and that do not involve injury to other creatures), and by seeking the acquisition of merit agreeably to his own ability, certainly succeeds in obtaining blessed regions hereafter.' [^g12_12_263_4_n1] [^g12_12_263_4_n2] [^g12_12_263_4_n3]
+
+[^g12_12_263_4_n1]: What is said here is this: the sacrifices of some men become lost through absence of faith. These men, it is plain, are not worthy of performing any kind of sacrifice internal or external. The performance of sacrifice, however, is easy. The cow and her products can minister to all sacrifices. In the case of those that are able, full libations of clarified butter, of milk, and of curds, are sufficient to enable them to perform whatever sacrifice they wish. As regards those that are poor, the dust of a cow's hoof and the water in which a cow's tail and horns have been washed, are quite sufficient to enable them to perform their sacrifices. Purnahuti should not, I think, be taken as different from clarified butter, etc.
+
+[^g12_12_263_4_n2]: All these verses are exceedingly terse. Anena vidhina is the mode which the speaker himself advocates, viz., the performance of sacrifices without slaughter of animals. Niyojayan is an instance hetau satri. After prakaroti Sraddham is understood. Ishtam here means Yagam. Yajunam (as in verse 35 above) is Brahma.
+
+[^g12_12_263_4_n3]: The soul is itself a tirtha. A tirtha, of course, is a spot containing sacred water. One should seek the acquisition of merit in the soul instead of going to places called sacred and lying in different parts of the earth. 'According to his own ability' means 'according to the best of his power.' If one can perform a sacrifice with clarified butter, one should not do it with the dust of a cow's hoofs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जाजले तीर्थमात्मैव मा स्म देशातिथिर्भव।  
@@ -948,6 +1100,11 @@ _तुलाधारने कहा—_ ब्रह्मन्! जिन �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'These are the duties, O Yudhishthira, which Tuladhara applauded,--duties that are consistent with reason, and that are always observed by those that are good and wise.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

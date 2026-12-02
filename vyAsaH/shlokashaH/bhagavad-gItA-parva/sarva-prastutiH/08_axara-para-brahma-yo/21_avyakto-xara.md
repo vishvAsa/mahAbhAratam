@@ -47,6 +47,11 @@ of a kind different from this, but also called Avyakta. It has only knowledge-fo
 (12.3) and 'The imperishable is called the unchanging' (15.16) - that being the self. It has been called the unmanifest (Avyakta) and imperishable (Aksara); when all material elements like ether, etc., with their causes and effects are annihilated, the self is not annihilated in spite of It being found alone with all the elements. \[The elements are what constitute the bodies of beings.\] The knowers of the Vedas declare It as the highest end. The meaning is that the imperishable entity which has been denoted by the term 'highest goal' in the passage, 'Whosoever abandons the body and departs (in the manner described) reaches the highest state (Dhama)' (8.13), is the self (Atman) abiding in Its essential nature free from the contact with the Prakrti. This self,
 which abides thus in Its essential nature, by attaining which It does not return, - this is My 'highest abode,' i.e., is the highest object of My control. The inanimate Prakrti is one object of My control. The animate Prakrti associated with this inanimate Prakrti is the second object of My control. The pristine nature of the freed self, free from contact with inanimate matter, is the highest object of My rule. Such is the meaning. This state is also one of non-return to Samsara. Or the term 'dhama' may signify 'luminosity'. And luminosity connotes knowledge. The essential nature of the freed self is boundless knowledge, or supreme light, which stands in contrast to the shrunken knowledge of the self, when involved in Prakrti. \[The description given above is that of Kaivalya, the state of self-luminous existence as the pure self\]. Sri Krsna now teaches that the object of attainment for the Jnanin, is totally different from this:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'It was called Avyakta, and Akshara. They say this is an exalted goal, a goal of glory, reaching which, they return not (to re-birth).'
+</details>
 </details>
 
 </div>
@@ -124,6 +129,7 @@ gaining That is being stated:
 इतिवद्भेदकल्पनया षष्ठी। अतोऽहमेव परमा गतिरित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २१</summary>
 
 अव्यक्त इति। तमेवाक्षरसंज्ञकं भावं परमां गतिमाहुरित्यन्वयः। भावः परब्रह्म। गम्यत इति गतिः प्राप्यस्थानम् , पदमिति यावत्। कस्मादव्यक्तस्य प्रकृष्टगतित्वम्? अत आह— यं प्राप्य न निवर्तन्त इति। अपुनरावर्तित्वादव्यक्तोऽयमात्मा परमं पदम् । अन्यत् सर्वं पुनरावर्तित्वात् परमं पदं न भवति स्वर्गादिकमिति भावः। संसाराय संसारमनुभवितुमित्यर्थः। तदिति विधेयप्राधान्यात् क्लीबत्वम्। तन्मम विष्णोः परमं धामेत्यन्वयः। धामशब्दार्थमाह— स्थानमिति। यावदर्थमाह— पदमिति। स्वरूपमिति फलितार्थः। न हि सर्वव्यापिनो विष्णोः किञ्चित् स्थानं भवितुमर्हति। न वा विष्णोरक्षरस्य स्थानमक्षर एव भवितुमर्हति। एतेनाक्षरस्य स्वरूपं निरुक्तमव्यक्तात् परत्वं तदन्यत्वं सनातनत्वमव्यक्तत्वमविनाशित्वं सर्वभूतविनाशसाक्षित्वं ‘तद्विष्णोः परमं पद’मिति श्रुत्युक्तपरमपदत्वमपुनरावर्तित्वं भावत्वं चेत्येवंरूपम्। ततश्च सच्चिदानन्दरूपत्वं सिद्धम्। न चानन्दरूपत्वमसिद्धमिति वाच्यम् , अव्यक्तस्य दुःखात्मत्वेन तद्विलक्षणत्वेन तत्सिद्धेः। 
@@ -131,6 +137,23 @@ gaining That is being stated:
 यत्तु रामानुजः—अचेतनप्रकृतिरेकं नियमनस्थानं, जीवप्रकृतिर्द्वितीयं, मुक्तस्वरूपं तु परं नियमनस्थानमिति, तदल्पम् , मुक्तात्मस्वरूपस्य स्वाभिन्नत्वेन स्वनियाम्यत्वाभावात्। यदि मुक्तस्यापि नियमनं तर्हि मुक्तत्वस्यैवासिद्धिः, नियमनस्य दुःखहेतुत्वात्। न हि मुक्तौ लेशतोऽपि दुःखसद्भावः। सत्यप्यनात्मन्यन्तःकरणे तत्तादात्म्याध्यासस्याभावमात्रेण सुषुप्तावेव नास्ति किञ्चिदपि नियमनं जीवस्येति स्थिते कथं पुनःसर्वोपाधिनाशेऽपि जीवस्य नियमनं भवेत्? तस्माज्जीववास्तवस्वरूपापरिज्ञानमूलकमिदं रामानुजभाष्यम्। 
 
 यत्तु धाम तेज इत्यस्यैव व्याख्यानान्तरम् , तद्युक्तमेव, परन्तु विष्णुशेषत्वमक्षरस्यायुक्तम् , अक्षरस्यैवात्मत्वेन सर्वशेषित्वा- दात्मन एव व्यापकत्वेन विष्णुत्वाच्च। प्रकृतिवियुक्तज्ञानैकाकारयोरात्मपरमात्मनोः शेषशेषिभावकल्पनाऽयोगाच्च। मुक्तस्याप्यपरि- च्छिन्नज्ञानरूपत्वेन विष्णोस्तद्वैलक्षण्यायोगाच्च। अपरिच्छिन्नज्ञाने परिच्छेदकाभावेन जीवेश्वरभेदानवकाशाच्च। परिच्छेदकसत्त्वेऽपरि- च्छिन्नज्ञानरूपालाभाच्च। ज्ञानबहुत्वे एकस्य ज्ञानस्य ज्ञानान्तरेणैव परिच्छेदलाभेनापरिच्छिन्नत्वासम्भवाच्च॥२१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+What is called the Unmanifested and the Imperishable, That, they say, is the highest goal; which having reached none return. That is My highest place.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अव्यक्त इति । यः परत्वसनातनत्वाविनाशित्वादिधर्मैरविद्याख्यादव्यक्तादन्यो व्यक्तोऽक्षर इत्युक्तस्तमेवाक्षरं ऽमहतः परमव्यक्तमव्यक्तात्पुरुषः परः । पुरुषान्न परं किंचित्सा काष्ठा सा परा गतिः ॥ ऽ इत्यादिश्रुतयः परमां नित्यनिरतिशयाद्वितीयाखण्डचिदानन्दैकरसत्वादनुत्तमां गतिं ज्ञानेनैकेन गम्यत इति गतिस्तां परं तत्त्वमित्याहुर्वदन्ति, अतोऽक्षर एक नित्यशुद्धबुद्धमुक्तसत्यपरमानन्दमद्वितीयं परं ब्रह्मेत्यर्थः । नन्वक्षर एवोक्तलक्षणं परं ब्रह्मास्तु तेन तव मम च किमित्याकाङ्क्षायाम् । स एव परमात्मा तं प्राप्तवतां न पुनरावृत्तिरस्तीति भावसिद्धये त्वादृशैः कृतिभिर्यत्यतामिति सूचयितुं त्वस्य याथात्म्यं च बोधयितुमाह- यमिति । बहुजन्मसंचितपुण्यपुञ्जपरिपाकसं प्राप्तचित्तप्रसादमत्प्रसादपात्रीभूताः शमदमाद्युत्तमसाधनसंपन्ना धन्याः संन्यासिनः संततसमाधिनिष्ठाः संपादितसंसिद्धयः सन्तो यमक्षरं परं ब्रह्म प्राप्य पुनः संसाराय न निवर्तन्ते देहवन्तः पुनर्न भवन्ति, तदेवाक्षरं परं ब्रह्म मायोपाधिकस्य ममेश्वरस्य धाम अप्राकृतमबाधितमनाद्यन्तं प्रकाशात्मकं स्वरूपं नैजमित्यर्थः ।  
+परस्तस्मात्त्वित्यादिश्लोकद्वयेन स्वस्य परस्य ब्रह्मणः स्वरूपं तत्प्राप्तानामपुनरावृत्तिं च प्रतिपाद्याधुना कथं तत्प्राप्स्यामः केन वा साधनेन नियतेनेत्याकाङ्क्षवतां परिशुद्धात्मनां मोक्षैककामानां तत्प्राप्तौ परमसाधनमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अव्यक्त इति । ‘न चक्षुषा गृह्यते नापि वाचा नान्यैर्देवैस्तपसा कर्मणा वा’ इत्यादिश्रुत्या करणग्रामाग्राह्यत्वेन ‘अव्यक्तो ऽयमचिन्त्यो ऽयमविकार्यो ऽयमुच्यते’ इत्यादिना च यो ऽव्यक्तः परमात्मा निर्दिष्टः पुनः स एव ‘येनाक्षरं पुरुषं वेद सत्यं तथा ऽक्षरात्संभवतीह विश्वम्’ इत्यादिश्रुत्या परमाक्षर इत्युक्तः । परमाक्षरात् परमा गतिरन्येति तत्राह-परमेति । यो मद्भावो ऽव्यक्तो ऽक्षर इत्युक्तः तमेवाव्यक्ताक्षरशब्दार्थं परमात्मानं मुक्तपूगप्राप्यत्वेन परमामुत्कृष्टां गतिं विदेहमुक्तिमाहुः, ब्रह्मात्मनिष्ठा इति शेषः । ‘पुरुषात्न परं किंचित्सा काष्ठा सा परा गतिः’ इति श्रुतेः । कथं पुनस्ते परगतित्वमित्यत्र सूरिवृन्दप्राप्यत्वात्तदुपपद्यत इत्याह-यमिति । ‘स यश्चायं पुरुषे, यश्चासावादित्ये, स एकः’ ‘त्वं ब्रह्मासि’ ‘अहं ब्रह्मास्मि’ ‘आवयोरन्तरं न विद्यते’ ‘त्वमेवाहमहमेव त्वम्’ इत्यादिश्रुत्यनुरोधेन सूर्यादौ प्रौढप्रकाशत्वेन यन्निष्कलं चैतन्यं वर्तते तदेवाह महमेव ब्रह्मेति ये पश्यन्ति ते सूरयो यं प्रत्यगभेदेन प्राप्य न निवर्तन्ते न पुनर्जन्म लभन्ते स्वभेदेन पुनर्जन्मादिहेतुस्वाज्ञानाभावात् तदेव मम विष्णोः परममुत्कृष्टं धाम स्वरूपत्वात् । यत एवमतो ऽहमेव सूरीणां परमा गतिरित्यर्थः । ‘तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः । दिवीव चक्षुराततम् । तद्विप्रासो विपन्धवो जागृवांसः समिन्धते । विष्णोर्यत्परमं पदम् । ’ इति श्रुतेः ।  
+सर्वोप्येत्यत्वेन सूरिपटलप्राप्तावुपायः क इत्यपेक्षायां यथोक्ता ऽनन्यभक्तिरेवाकुण्ठित उपाय इत्याचष्टे—
 </details>
 </details>
 
@@ -155,6 +178,11 @@ gaining That is being stated:
 भगवति नीयते। किन्तु वाचकस्य तस्येत्याह -- **अव्यक्तमि**ति। कथं तर्हि
 भगवता व्यक्तस्य स्वस्थानत्वमुच्यते इत्यत आह -- **धामे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Unmanifest is (therefore) called the Akshara (the Imperishable). They declare it the highest goal; (for), those who reach it return not. That is My Supreme essence (nature).
+</details>
 </details>
 
 </div>
@@ -164,12 +192,46 @@ gaining That is being stated:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥8.20 -- 8.22॥ सर्वतो लोकेभ्यः पुनरावत्तिः न तु मां परमेश्वरं +++(S K omit परमेश्वरम्)+++ प्राप्य इति स्फुटयति -- पर इत्यादि प्रतिष्ठितमित्यन्तम्। उक्तप्रकारं कालसंकलनाविवर्जितं तु वासुदेवतत्त्वम्। व्यक्तम् सर्वानुगतम् तत्त्वेऽपि अव्यक्तम् दुष्प्रापत्वात्। तच्च भक्तिलभ्यमित्यावेदितं प्राक्। तत्रस्थं च एतद्विश्वं यत्खलु अविनाशिरूपं ( स्वरूपम्) सदा तथाभूतम्। तत्र कः पुनःशब्दस्य आवृत्तिशब्दस्य चार्थः स हि मध्ये तत्स्वभावविच्छेदापेक्षः। न च सदातनविश्वोत्तीर्णविश्वाव्यतिरिक्त -- विश्वप्रतिष्ठात्मक +++(SNK [n] विश्वनिष्ठात्मक -- )+++ परबोधस्वातन्त्र्यस्वभावस्य श्रीपरमेश्वरस्य तद्भावप्राप्तिः +++(N -- प्राप्तस्य)+++ \[ संभवति \] येन स्वभावविच्छेदः कोऽपि कदाप्यस्ति \[इति कल्प्येत\]। अतो युक्तमुक्ततम् मामुपेत्य तु +++(VIII 16)+++ इति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 8.21 See Comment under 8.22
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अव्यक्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् ।  
+यं प्राप्य न निवर्तन्ते तद्धाम परमं मम ॥ २१ ॥
+
+तस्मात् अव्यक्तसंज्ञात् जगत्कारणत्वेन अवभासितात् पदार्थात्  
+प्रधानाख्यात् परः पुनरन्यो विलक्षणः भावः परमार्थः  
+सत्पदार्थो विद्यते इति शेषः । कीदृशः । व्यक्ताव्यक्तः व्यक्तं  
+कारणत्वेन प्रधा(नता)नापन्नमव्यक्तं प्रधानात्मकं वस्तु  
+यस्मात्, तथाविधः, विवक्षितेश्वरलक्षणभाववशात् किल  
+अव्यक्तव्यवहारोऽयं प्रतीयते; यदिवा व्यक्तश्च अव्यक्तश्चेति  
+विशेषणसमासाश्रयणेन व्याख्येयमेतत्पदम् । स हि भावो  
+नित्योदितप्रकाशात्मकतयैव सर्वमिदं प्रकाशयन् व्यक्त एव,  
+मायावशात् तु सर्वस्य तथाप्रतिपत्त्यभावादव्यक्तः । तथा  
+सनातनः सदा सर्वकालं भवतीति सनातनो नित्यः । कीदृशोऽसौ ।  
+समस्तेषु जडचेतनभेदेन द्विप्रकारेषु  
+अवान्तरभेदादपर्यन्तप्रपञ्चेषु भूतेषु प्राणिषु नश्यत्सु उक्तेन  
+प्रकारेण प्रधाने प्रलयमनुभवत्सु न विनश्यति  
+नित्योदिताद्वैतचित्प्रकाशात्मकत्वात् प्रलीनत्वादिव्यपदेशं न याति,  
+कुतोऽत्यन्ताभावता । तत् कस्मात् न उपलभ्यते इत्याह  
+अचिन्त्यस्वमायाशक्तिमोहितान् प्रति यथास्थितेन नित्येन
+
+प्. १८९) रूपेण अप्रथमानत्वात् अव्यक्तः परमार्थतः पुनः अक्षरः  
+न क्षरति स्वस्मात् स्वरूपात् न संचलति । यश्च एवं विधो भावस्तं  
+परमां गतिम् अनुत्तरां प्राप्तिं आहुः तत्त्वविदः । अत एव कीदृशं  
+तम् । यं प्राप्य आसाद्य आत्मत्वेन प्रतिपद्य  
+प्रशान्तप्राप्यान्तरस्पृहा यथोक्ता योगिनो न निवर्तन्ते  
+संसारसरणिं न अवतरन्ति यतस्तथाविधो यो भावः तत् मम परस्य  
+ब्रह्मणः परमकारणस्य परमेश्वरस्य धाम नित्योदितप्रकाशो  
+निरुत्तरस्थानं वा । तदेवंविधं मां ये प्रपन्नास्ते न  
+पुनरावर्तन्ते इति तथा विधानां योगिनामपुनरावृत्तिकारणं  
+प्रतिपादितम् ॥ २१ ॥
 </details>
 </details>
 
@@ -255,6 +317,16 @@ That is My highest abode (place or state).
 तम् That; आहुः (they) say; परमाम् the highest; गतिम् goal (path); यम्
 which; प्राप्य having reached; न not; निवर्तन्ते return; तत् that; धाम
 abode (place or state); परमम् highest; मम My.Commentary Para Brahman is called the Unmanifested because It cannot be perceived by the senses. It is called the Imperishable also. It is allpervading; allpermeating and interpenetrating. Para Brahman is the highest Goal. There is nothing higher than It. This is the true nondual state free from all sorts of limiting adjuncts. The attainment of Brahmaloka (the region of the Creator) etc.; is inferior to this. Only by realising the Self is one liberated from Samsara. (Cf.XII.3;XV.6)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That Unmanifest which is called the Imperishable is said to be the supreme Goal, attaining which they return not; that is My supreme abode (state).
+</details>
+
+<details><summary>Telang</summary>
+
+It is called the unperceived, the indestructible; they call it the highest goal. Attaining to it, none returns. That is my supreme abode.
 </details>
 </details>
 

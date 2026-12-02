@@ -60,6 +60,11 @@ _जनमेजय बोले—_ ब्रह्मन्! दिग्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 2–6)</summary>
+
+Vaisampayana continued,--thus addressed, Dhananjaya replied unto Bhagadatta, saying,--'If thou wilt give thy promise to do this, thou hast done all I desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयस्य वक्ष्यामि विजयं पूर्वमेव ते।  
@@ -159,6 +164,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 7–15)</summary>
+
+And having thus subjugated the king of Pragjyotisha, Dhananjaya of long arms, the son of Kunti, then marched towards the north--the direction presided over by the lord of treasures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +363,11 @@ _अर्जुन बोले—_ महाराज! धर्मज्ञ �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That bull amongst men, that son of Kunti, then conquered the mountainous tracts and their outskirts, as also the hilly regions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

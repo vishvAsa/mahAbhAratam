@@ -42,6 +42,11 @@ title = "12 अध्यात्मज्ञाननित्यत्वन�
 
 13.12 'Adhyatma-jnana' is the knowledge that pertains to the self. Reflection for the attainment of knowledge of the truth, namely, being always intent in the thought having for its object the knowledge of the truth. 'Knowledge' is that by which the self is realised. The meaning is that it is the means for the knowledge of the self. The group of attributes mentioned before, beginning with modesty etc., are those that are favourable for the knowledge of the self in association with the body. All the evolutes of Ksetra, which are different from those mentioned above, constitute ignorance, as they are antagonistic to the knowledge of the self. Now, the nature of Ksetrajna, characterised as the knower in the stanza, 'He who knows it' (13.1), is examined:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That will I declare which is to be known, knowing which one tastes immortality; (that which is) the beginningless; having Me for the Highest; the brahma; called neither 'ens' nor 'nonens.'
+</details>
 </details>
 
 </div>
@@ -175,6 +180,7 @@ causes of Knowledge.
 ज्ञानमेवोपादेयमिति भावः।
 </details>
 
+
 <details><summary>रामरायः - १२</summary>
 
 अध्यात्मेति। आत्मनि अध्यात्मम् , आत्मविषयमित्यर्थः। आत्मशब्दस्योपलक्षणत्वमभिप्रेत्याह—आत्मादिविषयमिति। यद्वा आत्मानं देहमधिकृत्य वर्तमानं सर्वमध्यात्ममित्युच्यते, तस्याध्यात्मस्यात्मादेर्ज्ञानम्[^१_६५९]। आदिपदादनात्मनां परमात्मनो वा ग्रहणं पूर्ववत्। अध्यात्मज्ञानम् , तस्मिन् नित्यत्वं नित्यमपि स्थितिरित्यर्थः। सर्वदाऽप्यात्मादिभावनेत्यर्थः। न त्वध्यात्मज्ञाने नित्यत्वबुद्धिः। आत्मान्यस्यानित्यत्वेन तद्बुद्धेरप्रमात्वादनुपयुक्तत्वाच्चेति भावः। भावनायाः परिपाकस्य निमित्तं कारणमित्यध्यात्मज्ञाननित्यत्वस्य विशेषणम्। अध्यात्मज्ञाननित्यत्वादमानित्वादिभावनापरिपाको भवतीत्यर्थः। तस्मात् तत्परिपाकार्थमध्यात्मज्ञाननित्यत्वमावश्यकं मुमुक्षोरिति भावः। तत्त्वज्ञानमात्मसाक्षात्कारः। तस्यार्थः फलं मोक्षः। मोक्षशब्दार्थमाह— संसारोपरम इति। बन्धाभावस्य मोक्षत्वा- दिति भावः। आलोचनमिति। तत्त्वज्ञानादेव मोक्षो भवति नान्यस्मादित्येवंरूपमिति भावः। तत्साधनेति। तत्त्वज्ञानसाधनेत्यर्थः। यथा कर्मफलस्वर्गाद्यालोचनं विना कर्मण्यप्रवृत्तिस्तथेति भावः। एतत् पूर्वोक्तं तदेवाह— अमानित्वादीति। अमानित्वमादिर्यस्य तदमानित्वादि। तत्त्वज्ञानार्थदर्शनमन्तो यस्य तत् तत्त्वज्ञानार्थदर्शनान्तं गुणबृन्दमिति विशेष्यशेषः। 
@@ -192,6 +198,23 @@ causes of Knowledge.
 [^२_६६०]: ‘सङ्घातश्चेतना धृतिः’ इत्ययमेव गीतापाठः अद्यत्वे सर्वत्रोपलभ्यते।  
 
 [[६६०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That which has to be known I shall describe; knowing which one attains the Immortal. Beginningless is the Supreme Brahman. It is not said to be 'sat' or 'asat.'
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अध्यात्मेति । ऽआत्मा वा इदमेक एवाग्र आसीत्ऽ ऽआत्मैवेदमग्र आसीत् पुरुषविधःऽ ऽआत्मा वा अरे द्रष्टव्यःऽ इत्यादिना आत्मानमधिकृत्य प्रवृत्तमध्यात्मं ज्ञायते आत्मतत्त्वमनेनेति ज्ञानमध्यात्मं च तज्ज्ञानं चाध्यात्मज्ञानं वेदान्तशास्त्रं तत्र नित्यत्वं निरतत्वं तदेकप्रावण्यमेव ज्ञानोत्पत्तेर्मुख्यं साधनं तत एव ज्ञानमित्युक्तम् । तत्त्वज्ञानार्थदर्शनं तत्त्वज्ञानस्यार्थः फलरूपो मोक्षस्तस्य दर्शनं तत्सिद्धिप्रक्रियालोचनं च । मोक्षः खलु ब्रह्मात्मनावस्थानं । स श्रवणेन श्रावणेन वा मननेन वा निदिध्यासया वा समाधिना वा सर्वकामप्रमोकेन वान्यथा वा सिध्यतीति युक्त्या स्वानुभूत्या च ज्ञानपौष्कल्यसिद्धिसाधनसंपत्तिमालोच्य स्वाधिकारानुरूपं तत्साधनं क्रमेण समनुतिष्ठेदिति बोधयति तत्त्वज्ञानार्थदर्शनमिति भगवान् । ततो मोक्षककामस्य यतेरमानित्वादिज्ञानसाधनं प्रयत्नेन संपादनीयम् । यत्सिद्ध्या ज्ञानं सिद्ध्यति ज्ञानसिद्धयैव मोक्षो यतः निरुक्तमन्तरङ्गसाधनं ज्ञानस्योपसंहरति—एतदिति । अमानित्वमारभ्य तत्त्वज्ञानार्थदर्शनान्तं यदुक्तं तदेतद्विंशतिसंख्याकं ज्ञानसाधनं ज्ञानोत्पत्तिकारणत्वात् ज्ञानमिति महर्षिभिः प्रोक्तम् । अत एतस्मादमानित्वादिलक्षणाज्ज्ञानसाधनादन्यथा यदन्यद्विपरीतं मानित्वदम्भित्वहिंसाऽक्षान्त्यनार्जवादिकं रजस्तमोगुणजातं सर्वमज्ञानमज्ञानवृद्धिसाधनं संसारकारणं ज्ञानप्रतिबन्धकं च । ततोऽमानित्वादिकं सम्यग्ज्ञातव्यं ज्ञात्वा मुमुक्षुभि स्सम्यक् परिहरणीयमित्यर्थः ।  
+एवं ज्ञानोत्पत्तिसहकारिकारणसामग्रीममानित्वादिलक्षणां निरूप्य निरुक्तसाधनसंपत्त्या कृतेन श्रवणादिना समुत्पन्नज्ञानस्य यतेर्येऽज्ञातव्यं वस्तु तन्निरूपयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अध्यात्मेति । ब्रह्मात्मैक्यमधिकृत्य वर्तमानं ज्ञानमध्यात्मज्ञानम् , तस्मिन् अध्यात्मज्ञाने नित्यत्वेन निष्ठावत्त्वं ज्ञानसाधनमित्यादिशति— अध्यात्मेति । तत्त्वंपदलक्ष्यैकनिष्ठत्वमित्यर्थः, अमानित्वादिसाधनानां प्रत्यक्परैक्यज्ञाननिमित्तत्वात् । तद्धि तत्त्वज्ञानमुपायोपेययोरेकत्वात् । तस्य तत्त्वज्ञानस्यार्थो मोक्षः स्वाविद्यातत्कार्यनिवृत्तिलक्षणत्वात् । तस्य सर्वोत्कृष्टत्वदर्शनं ज्ञानमिति व्यपदिशति—तत्त्वेति । तत्त्वज्ञानार्थपर्यालोचनया हि तत्साधनानुष्ठानप्रवृत्तिः संभवति । अमानित्वादितत्त्वज्ञानार्थदर्शनान्तं विंशतिसंख्याकं साधनं यदुक्तं तदेतज्ज्ञानार्थत्वात् ज्ञानमिति प्रोक्तमित्याचष्टे— एतदिति । यत् अत एतस्माद्यथोक्तज्ञानसाधनादन्यथा तद्विपर्ययं मानित्वदम्भित्वाद्यज्ञानमिति च प्रोक्तं वसिष्ठादिभिरित्यर्थः अनित्यसंसारहेतुत्वात् , तत्परिहर्तव्यम् ।  
+अमानित्वादीनां ज्ञानसाधनत्वेन ज्ञानत्वमभिधाय तेन यज्ज्ञातव्यं क्षेत्रज्ञयाथाऽऽत्म्यस्वरूपं तद्विशदयति—ज्ञेयमिति षड्भिः ।
 </details>
 </details>
 
@@ -211,6 +234,11 @@ causes of Knowledge.
 ज्ञानसाधनेषूच्यते इत्यत आह -- **तत्त्वे**ति। शास्त्रदर्शनं
 तात्पर्यालोचनम्। अत्र शास्त्रस्येत्यध्याहृत्य व्याख्यानमिति ज्ञातव्यम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+What I shall declare as the thing to be known, having known which one attains Moksha (immortality), is the perfect Brahman, destitute of all that has a beginning; it is called neither Sat nor Asat.
+</details>
 </details>
 
 </div>
@@ -219,12 +247,23 @@ causes of Knowledge.
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/purANam/mahAbhAratam/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/mUlam/13_xetra-xetrajna-yogaH/08_amAnitvamadambhit.md"></div>
+
+॥13.8 -- 13.12॥ एवं क्षेत्रं व्याख्यातम्; क्षेत्रज्ञश्च।  
+इदानीं ज्ञानम् उच्यते --  
+अमानित्वम्-इत्यादि अन्यथा इत्यन्तम्। 
+
+अनन्य-योगेनेति -- परमात्मनो महेश्वारत् अन्यत् अपरं न किंचिदस्ति इत्यनन्यरूपो यो निश्चयः; स एव योगः तेन निश्चयेन मयि भक्तिः। अत एव सा न कदाचित् व्यभिचरति; व्यभिचारहेतुत्वाभिमतानां +++(S;;N -- त्वाभिगतानाम्)+++ कामनानामभावात्; तासामपि वा चित्तवृत्त्यन्तररूपाणां तदेकमयत्त्वात्। एवं सर्वत्रानुसन्धेयम्। एतद्विपरीतम् अज्ञानम् यथा मानित्वादीनि।
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 13.8-12 Amanitvam etc. upto anyatha. \[Devotion\] with me Yoga of non-difference etc. : a conviction, 'There exists nothing else different from the Mighty Lord, the Supreme Soul,' - a conviction, which allows no difference and is itself a Yoga, i.e. a devotion in the form of this conviction. Hence this never fails. For, either the desires that are considered to be causes for failure are absent, or those desires which are of the form of mind-modifications, are completely absorbed in Him alone. The above may be borne in mind in all \[other\] cases too. What is opposed to this is \[conducive to\] wrong knowledge : such as pride and others. That which is to be known by this knowledge is described \[as\] -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम् ।  
+एतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा ॥ ११ ॥
 </details>
 </details>
 
@@ -307,6 +346,11 @@ this; ज्ञानम् knowledge; इति thus; प्रोक्तम�
 ignorance; यत् which; अतः from it; अन्यथा opposed.Commentary The liberated sage has constant awareness of the Self. He knows that knowledge of the Self alone is permanent and all other learning relating to this world is ignorance. He knows that the knowledge which leads to the realisation of the Self is the only truth.These attributes beginning with humility are declared to be knowledge; because they are conducive to knowledge they are the means to knowledge. They are secondary or auxiliary causes of knowledge. The fruit of this knowledge of the Self is deliverance from the round of births and deaths. The spiritual aspirant should always keep the end of knowledge in view. Only then will he attempt to develop the various virtues which are conducive to the attainment of knowledge of the Self. What is opposed to knowledge; viz.;
 lust; anger; greed; pride; hypocrisy; attachment; cunningness;
 diplomacy; injuring others; is ignorance. These evil traits which are the products of ignorance bind a man to Samsara. If you wish to attain the knowledge of the Self you will have to eradicate these evil traits which stand as stumbling blocks on the path of salvation. If you cultivate the opposite virtues; the evil traits will die by themselves just as the plants which are deprived of water in a garden die by themselves. It is difficult to eradicate the evil traits by fighting against them.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I shall tell you that which has to be known, knowing which one attains immortality; it is the beginningless, supreme Brahman, which is said to be neither being nor non-being.
 </details>
 </details>
 

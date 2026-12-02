@@ -29,6 +29,11 @@ title_full = "189 धृष्टद्युम्नका दुःशास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'During that fearful carnage of men and steeds and elephants, Duhsasana, O king, encountered Dhrishtadyumna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तथा वर्तमाने गजाश्वनरसंक्षये ।  
@@ -60,6 +65,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Mounted upon hi, golden car and exceedingly afflicted with the shafts of Duhsasana, the Panchala prince wrathfully showered his shafts upon thy son's steeds. Covered with the shafts of Prishata's son, O king, Duhsasana's car, with standard and driver, soon became invisible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +117,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afflicted with those showers of arrows, Duhsasana, O monarch, became unable to stay before the illustrious prince of the Panchalas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनस्तु राजेन्द्र पाञ्चाल्यस्य महात्मनः।  
@@ -126,6 +141,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Forcing, by means of his shafts, Duhsasana to turn back Pritha's son, scattering his arrows, proceeded against Drona in that battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +172,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the time Hridika's son, Kritavarman, with three of his uterine brothers, appeared on the scene and attempted to oppose Dhrishtadyumna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +223,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those bulls among men, however, viz., the twins, Nakula and Sahadeva following in the wake of Dhrishtadyumna who was thus proceeding like a blazing fire towards Drona, began to protect him. Then, all those great car-warriors, endued with might and excited with rage, began to strike one another, making death their goal. Of pure souls and pure conduct, O king, and keeping heaven in view, they fought according to righteous methods, desirous of vanquishing one another. Of stainless lineage and stainless acts, and endued with great intelligence, those rulers of men, keeping heaven in view, fought fair battles with another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रहारमकुर्वंस्ते सर्वे च सुमहारथाः।  
@@ -238,6 +268,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was nothing unfair in that fight and no weapon was used that was regarded as unfair.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्लाभिजनकर्माणो मतिमन्तो जनाधिप ।  
@@ -262,6 +297,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No barbed arrows, nor those called nalikas, nor those that are poisoned, nor those with heads, made of horns, nor those equipped with many pointed heads, nor those made of the bones of bulls and elephants, nor those having two heads, nor those having rusty heads, nor those that are not straight going, were used by any of them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +355,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them used simple and fair weapons and desired to win both fame and region of great blessedness by fighting fairly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋजून्येव विशुद्धानि सर्वे शस्त्राण्यधारयन्।  
@@ -361,6 +406,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Between those four warriors of thy army and those three of the Pandava side, the battle that took place was exceedingly dreadful but divested of everything unfair. Then Dhrishtadyumna, exceedingly quick in the use of weapons, beholding those brave and mighty car warriors of thy army checked by the twins (Nakula and Sahadeva), proceeded towards Drona. Checked by those two lions among men, those four heroic warriors encountered the former like the wind assailing a couple of mountains (standing on their way).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नस्तु तान्‌ दृष्ट्‌वा तव राजन् रथर्षभान्।  
@@ -386,6 +436,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Each of the twins--those great car-warriors--was engaged with a couple of arrows against Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +483,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the invincible prince of the Panchalas proceeding against Drona, and those four heroes (of his own army) engaged with the twins, Duryodhana, O monarch, rushed to that spot, scattering showers of blood-drinking arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा द्रोणाय पाञ्चाल्यं व्रजन्तं युद्धदुर्मदम्।  
@@ -455,6 +515,13 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing this, Satyaki quickly approached the Kuru king.
+
+Those two tigers among men, viz., the two descendants of Kuru and Madhu, approaching each other, became desirous of striking each other in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +552,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Recalling to mind their behaviour towards each other in childhood and reflecting with pleasure on the same, they gazed at each other and smiled repeatedly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाल्यवृत्तानि सर्वाणि प्रीयमाणौ विचिन्त्य तौ।  
@@ -505,6 +577,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Then king Duryodhana (mentally), blaming his own conduct, addressed his ever dear friend Satyaki, and said, 'Fie on wrath, O friend, and fie on vindictiveness!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दुर्योधनो राजा सात्यकिं समभाषत।  
@@ -524,6 +601,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fie on Kshatriya usage, and fie on might and prowess, since thou aimest thy weapons at me, and I too am aiming at thee, O bull of Sini's race! In those days thou wert dearer to me than life itself, and I also was such to thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +653,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, all those acts of childhood that I remember, of both thyself and mine, became quite insignificant in the field of battle!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्मरामि तानि सर्वाणि बाल्यवृत्तानि यानि नौ।  
@@ -591,6 +678,11 @@ _संजय कहते हैं—_ महाराज! इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, moved by wrath and convetousness, we are here to-day for fighting against each other, O thou of the Satwata race!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -767,6 +859,11 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto him who said those words, O king, Satyaki, conversant with high weapons, taking up some keen arrows, smilingly replied, 'This is no assembly, O prince, nor the abode of our preceptor, where in former days we sported together.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं व्यक्तमाभाष्य प्रतिभाष्य च सात्यकिः ॥ ३३ ॥  
@@ -845,6 +942,11 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duryodhana answered, 'Where have those sports of our childhood gone, O bull of Sini's race, and, alas, how has this battle now come upon us?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पूर्णायतोत्सृष्टैः सात्वतं युद्धदुर्मदम् ॥ ३६ ॥  
@@ -896,6 +998,11 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It seems that the influence of Time is irresistible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1059,6 +1166,15 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Urged though we are) by desire of wealth, what use, however, have we of wealth that, assembled together, we are now engaged in battle, moved by the avarice of wealth.'
+
+"Sanjaya said, 'Unto king Duryodhana who said so, Satyaki replied, 'This has always been the usage of the Kshatriyas that they have to fight even against their preceptors. If I am dear to thee, O king, then slay me without any delay. Through thee, O bull of Bharata's race, I shall then enter the region of the righteous. Exhibit, without delay, all thy might and prowess. I do not desire to witness this great calamity of friends.' Having replied and reasoned thus, Satyaki, O monarch, fearlessly and in utter disregard of life, quickly advanced against Duryodhana. Beholding him advance, thy son received him; indeed, O king, thy son poured on him of Sini's race a perfect shower of arrows. Then commenced a terrible battle between those lions of Kuru's and Madhu's races, resembling an encounter between an elephant and a lion. Then Duryodhana, filled with wrath, pierced the invincible Satyaki with many keen arrows, shot from his bow drawn to its fullest stretch. Satyaki quickly pierced the Kuru prince in return with fifty keen shafts in that battle and once more with twenty, and again with ten shafts. Then, in that encounter, O king, thy son, smiling the while, pierced Satyaki in return with thirty arrows shot from his bowstring drawn to his ear. Shooting then a razor-headed arrow, he cut off in twain the bow, with arrow fixed thereon, of Satyaki. Endued with great lightness of hand, the latter then, taking up a tougher bow, shot showers of shafts at thy son.
+
+As those lines of arrows advanced for compassing the death of Duryodhana, the latter, O king, cut them in pieces, at which the troops shouted loudly. With great swiftness, the Kuru king afflicted Satyaki with three and seventy shafts, equipped with wings of gold and steeped in oil and shot from his bow drawn to its fullest stretch. All those arrows of Duryodhana, as also his bow, with arrow fixed thereon, Satyaki quickly cut off. The Satwata hero then poured showers of shafts on his antagonist. Deeply pierced by Satyaki and feeling great pain, Duryodhana, O king, in great distress, sought shelter in another car. Having rested awhile and refreshed himself, thy son once more advanced against Satyaki, shooting showers of shafts at the latter's car. Smilingly, O king, Satyaki ceaselessly shot multitudes of shafts at Duryodhana's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव सात्यकिर्बाणान् दुर्योधनरथं प्रति।  
@@ -1104,6 +1220,11 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The shafts of both mingled with one another in the welkin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1151,6 +1272,11 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of those arrows thus shot by both, falling fast on every side, loud sounds, like those of a raging fire consuming a mighty forest, arose there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु तं मर्षयामास भीमसेनो महाबलः।  
@@ -1197,6 +1323,11 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With thousands of arrows shot by both, the earth was densely covered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तु संक्रुद्धो गदामादाय पाण्डवः।  
@@ -1236,6 +1367,11 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The welkin also became filled therewith.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1284,6 +1420,13 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding then that foremost of car-warriors, viz., that hero of Madhu's race, to be mightier than Duryodhana, Karna rushed to that spot, desirous of rescuing thy son. Mighty Bhimasena, however, could not brook that attempt of Karna. He, therefore, quickly proceeded against Karna, shooting innumerable shafts.
+
+Cutting off all those shafts of Bhima with the greatest ease, Karna cut off Bhima's bow, arrows and driver also, with his own shafts. Then, Pandu's son, Bhima, filled with rage, took up a mace and crushed the bow, standard, and driver of his antagonist in that encounter. The mighty Bhima also broke one of the wheels of Karna's car. Karna, however, stood on that car of his, which had one of his wheels broken, immovable as (Meru), the king of mountains. That beautiful car of his which had now only one wheel, was borne by his steeds, like the single wheeled car of Surya, drawn by the seven celestial steeds. Incapable of brooking the feats of Bhimasena, Karna continued to fight with the latter, using diverse kinds of shafts in profusion and diverse kinds of other weapons in that encounter. Bhimasena also filled with wrath, continued to fight with the Suta's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तु संक्रुद्धः सूतपुत्रमयोधयत् ।  
@@ -1311,6 +1454,11 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the engagement became general ant confused, (Yudhishthira) the son of Dharma, addressing all the foremost of warriors among the Panchalas and the Matsyas, said, 'They that are our life, they that are our heads, they amongst us that are endued with great strength, those bulls among men are all engaged with the Dhartarashtras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1368,6 +1516,11 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why do ye then stand thus, as if stupefied and deprived of your senses?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयन्तो वध्यमानाश्च गतिमिष्टां गमिष्यथ।  
@@ -1395,6 +1548,13 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proceed thither where those car-warriors of my army are fighting. Driving away your fears and keeping in view the duties of Kshatriyas (engage in fight), for then conquering or slain ye will gain desirable goals.
+
+If you prove victors, you may perform diverse sacrifices with profuse gifts to Brahmanas. If, on the other hand, you are slain, becoming then equals of the celestials, you will win many regions of blessedness. Thus urged by the king, those heroic and mighty car-warriors engaged in battle, observant of Kshatriya duties, quickly proceeded against Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते राज्ञा चोदिता वीरा योत्स्यमाना महारथाः ॥ ६१ ॥  
@@ -1420,6 +1580,11 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Panchalas then, from one side, assailed Drona with innumerable arrows, while others headed by Bhimasena began to resist him from another side. The Pandavas had three crooked-minded mighty car-warriors amongst them. They were Bhimasena and the twins (Nakula and Sahadeva).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1447,6 +1612,11 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These addressed Dhananjaya loudly and said, 'Rush, O Arjuna, with speed and drive away the Kurus from Drona's vicinity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1477,6 +1647,11 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the preceptor can be derived of his protectors, the Panchalas may then slay him easily.' Thus addressed, Partha suddenly rushed against the Kauravas, while Drona rushed against the Panchalas headed by Dhrishtadyumna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत एनं हनिष्यन्ति पञ्चाला हतरक्षिणम्।  
@@ -1496,6 +1671,11 @@ _संजय कहते हैं—_ महाराज! ऐसी बात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, on that the fifth day (of Drona's command) those heroic combatants, O Bharata, were grounded and crushed with great-celerity (by Bharadwaja's son.)"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

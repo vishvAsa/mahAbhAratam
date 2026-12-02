@@ -30,6 +30,13 @@ title_full = "011 शाकद्वीपका वर्णन"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Bhumi Parva)
+
+"Dhritarashtra said,--'Thou hast, O Sanjaya, duly described Jamvukhanda to me. Tell me now its dimensions and extent truly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जम्बूखण्डस्त्वया प्रोक्तो यथावदिह संजय।  
@@ -54,6 +61,13 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me also, O Sanjaya, of the extent of the ocean of Sakadwipa, and Kusadwipa, of Salmalidwipa and Kraunchadwipa, truly and without leaving anything and tell me also, O son of Gavalgani, of Rahu and Soma and Surya.'
+
+"Sanjaya said,--'There are, O king, many islands, over which the Earth extended.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +114,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will describe to thee, however, only seven islands, and the moon, and the sun, and the planet (Rahu), also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् सुबहवो द्वीपा यैरिदं संततं जगत्।  
@@ -128,6 +147,11 @@ _संजय बोले—_ राजन्! बहुत-से द्वी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Jamvu mountain, O king, extends over full eighteen thousand and six hundred Yojanas. The extent of the salt ocean is said to be twice this. That ocean is covered with many kingdoms, and is adorned with gems and corals. It is, besides, decked with many mountains that are variegated with metals of diverse kinds. Thickly peopled by Siddhas and Charanas, the ocean is circular in form.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +184,11 @@ _संजय बोले—_ राजन्! बहुत-से द्वी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"I will now tell thee truly of Sakadwipa, O Bharata. Listen to me, O son of Kuru's race, as I describe it to thee duly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाकद्वीपं च वक्ष्यामि यथावदिह पार्थिव।  
@@ -179,6 +208,11 @@ _संजय बोले—_ राजन्! बहुत-से द्वी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That island, O ruler of men, is of twice the extent of Jamvudwipa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +234,11 @@ _संजय बोले—_ राजन्! बहुत-से द्वी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the ocean also, O great king, is of twice the extent of that island.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीरोदो भरतश्रेष्ठ येन सम्परिवारितः।  
@@ -220,6 +259,13 @@ _संजय बोले—_ राजन्! बहुत-से द्वी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O best of the Bharatas, Sakadwipa is surrounded on all sides by the ocean. The kingdoms there are full of righteousness, and the men there never die. How can famine take place there? The people are all endued with forgiveness and great energy. I have now, O bull of Bharata's race, given thee duly a brief description of Sakadwipa. What else, O king, dost thou wish to hear?'" [^g6_6_11_4_n1]
+
+[^g6_6_11_4_n1]: The Bombay text reads Kimanyat Kathayami te. The Bengal reading is Kimanyat srotumicchasi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +299,13 @@ _संजय बोले—_ राजन्! बहुत-से द्वी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said,--'Thou hast given me, O Sanjaya, a description of Sakadwipa in brief. O thou that art possessed of great wisdom, tell me now everything in detail truly.'
+
+"Sanjaya said,--'In that island, O king, there are seven mountains that are decked with jewels and that are mines of gems, precious stones.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाकद्वीपस्य संक्षेपो यथावदिह संजय ॥ १२ ॥  
@@ -285,6 +338,11 @@ _धृतराष्ट्र बोले—_ महाबुद्धिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There are many rivers also in that island. Listen to me as I recount their names. Everything there, O king, is excellent and delightful, The first of these mountains is called Meru.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पर्वता राजन् सप्तात्र मणिभूषिताः ॥ १३ ॥  
@@ -312,6 +370,11 @@ _संजय बोले—_ राजन्! शाकद्वीपमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is the abode of the gods, Rishis, and Gandharvas. The next mountain, O king, is called Malaya stretching towards the east. It is there that the clouds are generated and it is thence that they disperse on all sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +405,11 @@ _संजय बोले—_ राजन्! शाकद्वीपमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The next, O thou of Kuru's race, is the large mountain called Jaladhara. Thence Indra daily taketh water of the best quality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मेघाः प्रवर्तन्ते प्रभवन्ति च सर्वशः।  
@@ -362,6 +430,11 @@ _संजय बोले—_ राजन्! शाकद्वीपमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is from that water that we get showers in the season of rains, O ruler of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नित्यमुपादत्ते वासवः परमं जलम्।  
@@ -381,6 +454,11 @@ _संजय बोले—_ राजन्! शाकद्वीपमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Next cometh the high mountain called Raivataka, over which, in the firmament, hath been permanently placed the constellation called Revati. This arrangement hath been made by the Grandsire himself. On the north of this, O great king, is the large mountain called Syama. It hath the splendour of newly-risen clouds, is very high, beautiful and of bright body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +504,13 @@ _संजय बोले—_ राजन्! शाकद्वीपमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And since the hue of those mountains is dark, the people residing there are all dark in complexion, O king.' [^g6_6_11_6_n1]
+
+[^g6_6_11_6_n1]: The Bombay text reads Tatas parena; the Bengal reading is Tatas purvena. I adopt the former.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतः श्यामत्वमापन्नाः प्रजा जनपदेश्वर।
@@ -449,6 +534,13 @@ _संजय बोले—_ राजन्! शाकद्वीपमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said,--'A great doubt ariseth in my mind, O Sanjaya, from what thou hast said. Why, O Suta's son, would the people there be of dark complexion?'
+
+"Sanjaya said,--'O great king, in all islands, O son of Kuru's race, men may be found that are fair, and those that are dark, and those also that are produced by a union of the fair and the dark races.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +575,11 @@ _धृतराष्ट्र बोले—_ सूतपुत्र सं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But because the people there are all dark, therefore is that mountain called the Dark Mountain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +617,11 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After this, O chief of the Kurus, is the large mountain called Durgasaila. And then cometh the mountain called Kesari. The breezes that blow from that mountain are all charged with (odoriferous) effluvia. The measure of each of these mountains is double that of the one mentioned immediately before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परं कौरवेन्द्र दुर्गशैलो महोदयः।  
@@ -539,6 +641,11 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of Kuru's race, it hath been said by the wise that there are seven Varshas in that island.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -560,6 +667,11 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Varsha of Meru is called Mahakasa; that of the water-giving (Malaya) is called Kumudottara. The Varsha of Jaladhara is called Sukumara: while that of Raivatak is called Kaumara; and of Syama, Manikanchana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महामेरुर्महाकाशो जलदः कुमुदोत्तरः ।  
@@ -579,6 +691,11 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Varsha of Kesara is called Mandaki, and that called after the next mountain is called Mahapuman. In the midst of that island is a large tree called Saka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +724,11 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In height and breadth the measure of that tree is equal to that of the Jamvu tree in Jamvudwipa. And the people there always adore that tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -637,6 +759,11 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There in that island are, many delightful provinces where Siva is worshipped, and thither repair the Siddhas, the Charanas, and the celestials. The people there, O king, are virtuous, and all the four orders, O Bharata, are devoted to their respective occupation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +805,11 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No instance of theft can be seen there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजास्तत्र विवर्धन्ते वर्षास्विव समुद्रगाः।  
@@ -699,6 +831,11 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Freed from decrepitude and death and gifted with long life, the people there, O king, grow like rivers during the season of rains. The rivers there are full of sacred water, and Ganga herself, distributed as she hath been into various currents, is there, Sukumari, and Kumari, and Seta, and Keveraka, and Mahanadi, O Kauravya, and the river Manijala, and Chakshus, and the river Vardhanika, O thou best of the Bharatas,--these and many other rivers by thousands and hundreds, all full of sacred water, are there, O perpetuator of Kuru's race, from which Vasava draweth water for showering it as rain. It is impossible to recount the names and lengths of rivers. All of them are foremost of rivers and sin-cleansing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +891,11 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As heard by all men there, in that island of Saka, are four sacred provinces. They are the Mrigas, the Masakas, the Manasas, and the Mandagas. The Mrigas for the most part are Brahmanas devoted to the occupations of their order. Amongst the Masakas are virtuous Kshatriyas granting (unto Brahmanas) every wish (entertained by them).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मङ्गाश्च मशकाश्चैव मानसा मन्दगास्तथा।  
@@ -774,6 +916,11 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Manasas, O king, live by following the duties of the Vaisya order. Having every wish of theirs gratified, they are also brave and firmly devoted to virtue and profit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +948,11 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Mandagas are all brave Sudras of virtuous behaviour. In these provinces, O monarch, there is no king, no punishment, no person that deserves to be punished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रास्तु मन्दगा नित्यं पुरुषा धर्मशीलिनः ॥ ३८ ॥
@@ -825,6 +977,11 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Conversant with the dictates of duty they are all engaged in the practice of their respective duties and protect one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -851,6 +1008,13 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This much is capable of being said of the island called Saka. This much also should be listened to about that island endued with great energy." [^g6_6_11_8_n1]
+
+[^g6_6_11_8_n1]: Probably this mythical account of Sakadwipa embodies some vague tradition current in ancient India of some republic in Eastern Asia or Oceanic Asia (further east in the Pacific). Accustomed as the Hindus were to kingly form of government, a government without a king, would strike them exactly in the way described in the last two slokas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

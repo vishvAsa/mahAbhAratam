@@ -48,6 +48,13 @@ title_full = "220 द्वारकामें अर्जुन और स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Haranaharana Parva)
+
+"Vaisampayana said, 'When the heroes of the Vrishni race began to speak repeatedly in this strain, Vasudeva uttered these words pregnant with deep import and consistent with true morality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तवन्तो यथा वीर्यमसकृत् सर्ववृष्णयः।  
@@ -73,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gudakesa (the conqueror of sleep or he of the curly hair), by what he hath done, hath not insulted our family. He hath without doubt, rather enhanced our respect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नावमानं कुलस्यास्य गुडाकेशः प्रयुक्तवान्।  
@@ -92,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Partha knoweth that we of the Satwata race are never mercenary. The son of Pandu also regardeth a self-choice as doubtful in its results. Who also would approve of accepting a bride in gift as if she were an animal?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +160,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What man again is there on earth that would sell his offspring? I think Arjuna, seeing these faults in all the other methods took the maiden away by force, according to the ordinance. This alliance is very proper.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान् दोषांस्तु कौन्तेयो दृष्टवानिति मे मतिः।  
@@ -162,6 +184,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Subhadra is a renowned girl. Partha too possesseth renown.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +215,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Perhaps, thinking of all this, Arjuna hath taken her away by force. Who is there that would not desire to have Arjuna for a friend, who is born in the race of Bharata and the renowned Santanu, and the son also of the daughter of Kuntibhoja?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +252,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not see, in all the worlds with Indra and the Rudras, the person that can by force vanquish Partha in battle, except the three-eyed god Mahadeva. His car is well-known. Yoked thereunto are those steeds of mine. Partha as a warrior is well-known; and his lightness of hand is well-known. Who shall be equal to him?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +292,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this is my opinion: go ye cheerfully after Dhananjaya and by conciliation stop him and bring him back. If Partha goes to his city after having vanquished us by force, our fame will be gone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च नाम रथस्तादृङ्‌मदीयास्ते च वाजिनः ॥ ९ ॥  
@@ -285,6 +327,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no disgrace, however, in conciliation.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि निर्जित्य वः पार्थो बलाद् गच्छेत् स्वकं पुरम्॥११॥  
@@ -310,6 +357,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing, O monarch, those words of Vasudeva, they did as he directed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वासुदेवस्य तथा चक्रुर्जनाधिप ॥ १२ ॥
@@ -334,6 +386,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Stopped by them, Arjuna returned to Dwaraka and was united in marriage with Subhadra. Worshipped by the sons of Vrishni's race, Arjuna, sporting there as he pleased, passed a whole year in Dwaraka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +423,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The last year of his exile the exalted one passed at the sacred region of Pushkara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहृत्य च यथाकामं पूजितो वृष्णिनन्दनैः।  
@@ -397,6 +459,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the twelve years were complete he came back to Khandavaprastha. He approached the king first and then worshipped the Brahmanas with respectful attention.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णे तु द्वादशे वर्षे खाण्डवप्रस्थमागतः।  
@@ -418,6 +485,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At last the hero went unto Draupadi. Draupadi, from jealousy, spoke unto him, saying, 'Why tarriest thou here, O son of Kunti?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +520,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go where the daughter of the Satwata race is! A second tie always relaxeth the first one upon a faggot!' And Krishna lamented much in this strain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं द्रौपदी प्रत्युवाच प्रणयात् कुरुनन्दनम् ॥ १६ ॥  
@@ -472,6 +549,18 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 श्लथायते दृढतरे बन्धान्तरेऽसति ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+राजा विपृथुः इत्यत्र हे सखे इति पौराणामन्योन्यं सम्बुद्धिः । पुरस्तात् सङ्कर्षणभये सति पित्रा वसुदेवेन पुरुषेन्द्रेण कृष्णेन च राजा विपृथुरक्रूरश्च अभिमानितः सुभद्राविवाहे अभिमानवान् कृत इति प्रत्येकं सम्बन्धः ।
+
+वृष्ण्यन्धकमहामात्रैः इत्यत्र ऽमहामात्रः प्रधानः स्याद्धस्त्यारोहः  
+क्वचिद्भवेत्ऽ इति वचनात् वृष्ण्यन्धकप्रधानैरित्यर्थः ।
+
+अनावृष्टिर्महाबाहुः इत्यत्र न विद्यते आ समन्ताद्धृष्टिर्धर्षणं बलात्कारेण हरणं यस्य स तथोक्तः ।
+
+व्यालाजिनपुरस्कृतान् इत्यत्र व्यालाजिनं गजचर्म । ऽव्यालो दुष्टगजः प्रोक्तःऽ इति हलः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -481,6 +570,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Dhananjaya pacified her repeatedly and asked for her forgiveness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +595,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And returning soon unto where Subhadra, attired in red silk, was staying, Arjuna, sent her into the inner apartments dressed not as a queen but in the simple garb of a cowherd woman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +627,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But arrived at the palace, the renowned Subhadra looked handsomer in that dress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -565,6 +669,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The celebrated Bhadra of large and slightly red eyes first worshipped Pritha. Kunti from excess of affection smelt the head of that girl of perfectly faultless features, and pronounced infinite blessing upon her. Then that girl of face like the full moon hastily went unto Draupadi and worshipped her, saying, 'I am thy maid!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीत्या परमया युक्ता आशीर्भिर्युञ्जतातुलाम्।  
@@ -598,6 +707,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Krishna rose hastily and embraced the sister of Madhava from affection, and said, 'Let thy husband be without a foe!' Bhadra then, with a delighted heart, said unto Draupadi, 'So be it!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्युत्थाय तदा कृष्णा स्वसारं माधवस्य च ॥ २३ ॥  
@@ -630,6 +744,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From that time, O Janamejaya, those great warriors, the Pandavas, began to live happily, and Kunti also became very happy.'
+
+"Vaisampayana continued, 'When that scorcher of foes, viz., Kesava of pure soul and eyes, like lotus-petals, heard that the foremost of the Pandavas, viz., Arjuna, had reached his own excellent city of Indraprastha, he came thither accompanied by Rama and the other heroes and great warriors of the Vrishni and the Andhaka tribes, and by his brothers and sons and many other brave warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,6 +791,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Saurin came accompanied by a large army that protected him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातृभिश्च कुमारैश्च योधैश्च बहुभिर्वृतः।  
@@ -695,6 +821,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there came with Saurin, that oppressor of foes, viz., the exceedingly liberal Akrura of great intelligence and renown, the generalissimo of the brave Vrishni host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +858,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there also came Anadhrishti of great prowess, and Uddhava of great renown, of great intelligence, of great soul, and a disciple of Vrihaspati himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाधृष्टिर्महातेजा उद्धवश्च महायशाः ।  
@@ -750,6 +886,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there also came Satyaka and Salyaka and Kritavarman and Satwata; and Pradyumna and Samva and Nisatha and Sanku; and Charudeshna, and Jhilli of great prowess, and Viprithu also and Sarana of mighty arms and Gada, the foremost of learned men. These and many other Vrishnis and Bhojas, and Andhakas came to Indraprastha, bringing with them many nuptial presents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -790,6 +931,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Yudhishthira, hearing that Madhava had arrived, sent the twins out to receive him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा श्रुत्वा माधवमागतम्।  
@@ -814,6 +960,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Received by them, the Vrishni host of great prosperity entered Khandavaprastha well-adorned with flags and ensigns. The streets were well-swept and watered and decked with floral wreaths and bunches.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -841,6 +992,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These were, again, sprinkled over with sandalwood water that was fragrant and cooling. Every part of the town was filled with the sweet scent of burning aloes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्मृष्टसिक्तपन्थानं पुष्पप्रकरशोभितम् ।  
@@ -861,6 +1017,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the city was full of joyous and healthy people and adorned with merchants and traders.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दह्यतागुरुणा चैव देशे देशे सुगन्धिना।  
@@ -880,6 +1041,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That best of men, viz., Kesava of mighty arms, accompanied by Rama and many of the Vrishnis, Andhakas and Bhojas, having entered the town, was worshipped by the citizens and Brahmanas by thousands. At last Kesava entered the palace of the king which was like unto the mansion of Indra himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -926,6 +1092,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Rama, Yudhishthira received him with due ceremonies. The king smelt the head of Kesava and embraced him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्तु रामेण समागच्छद् यथाविधि।  
@@ -952,6 +1123,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Govinda, gratified with the reception, humbly worshipped Yudhishthira. He also paid homage unto Bhima, that tiger among men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रीयमाणो गोविन्दो विनयेनाभिपूजयन्।  
@@ -971,6 +1147,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira the son of Kunti then received the other principal men of the Vrishni and the Andhaka tribes with due ceremonies. Yudhishthira reverentially worshipped some as his superiors, and welcomed others as equals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -992,6 +1173,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And some he received with affection and by some he was worshipped with reverence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुवत् पूजयामास कांश्चित् कांश्चिद् वयस्यवत्।  
@@ -1011,6 +1197,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Hrishikesa of great renown gave unto the party of the bridegroom much wealth. And unto Subhadra he gave the nuptial presents that had been given to her by her relatives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1067,6 +1258,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Krishna gave unto the Pandavas a thousand cars of gold furnished with rows of bells, and unto each of which were put four steeds driven by well-trained charioteers.
+
+He also gave unto them ten thousand cows belonging to the country of Mathura, and yielding much milk and all of excellent colour. Well-pleased, Janardana also gave them a thousand mares with gold harnesses and of colour white as the beams of the moon. He also gave them a thousand mules, all well-trained and possessing the speed of the wind, of white colour with black manes. And he of eyes like lotus-petals also gave unto them a thousand damsels well-skilled in assisting at bathing and at drinking, young in years and virgins all before their first-season, well-attired and of excellent complexion, each wearing a hundred pieces of gold around her neck, of skins perfectly polished, decked with every ornament, and well-skilled in every kind of personal service. Janardana also gave unto them hundreds of thousands of draft horses from the country of the Valhikas as Subhadra's excellent dower.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1140,6 +1338,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 सुवर्णशतं सुवर्णमणिशतं कण्ठे यासां तासाम् । अरोमाणाम् अनुद्भिन्नरोमावलीनां स्वलङ्कृतां सुतरामलङ्कृतानाम् ॥५०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्त्रीणां सहस्रं गौरीणाम् इत्यत्र ऽद्वाविंशद्वार्षिका गौरी श्यामा यौवनमध्यगाऽ इत्यभिधानात् गौरीणां द्वाविंशद्वयस्कानाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1181,6 +1384,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That foremost one of Dasarha's race also gave unto Subhadra as her peculium ten carrier-loads of first class gold possessing the splendour of fire, some purified and some in a state of ore.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृताकृतस्य मुख्यस्थ कनकस्याग्निवर्चसः ।  
@@ -1202,6 +1410,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 कृताकृतस्य कृतम् आकरजं धमनादिना साधितम् अकृतं जाम्बूनन्द स्वतःसिद्धं तस्य ॥५२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृताकृतस्य मुख्यस्य इत्यत्र ऽहेमरूप्ये कृताकृतेऽ इत्यभिधानात्  
+कृताकृतस्य हेमरूप्यात्मकस्य वित्तस्य । कृताकृतं कृतं केवलसौवर्णं, अकृतं मौक्तिकवत्तादिकं, कृताकृतं रत्नखचितसौवर्णाभरणं तस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1215,6 +1429,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Rama having the plough for his weapon and always loving bravery gave unto Arjuna, as a nuptial present, a thousand elephants with secretions flowing in three streams from the three parts of their bodies (the temple, the ears, and the anus) each large as a mountain summit, irresistible in battle, decked with coverlets and bells, well-adorned with other golden ornaments, and equipped with excellent thrones on their backs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1245,6 +1464,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 प्रभिन्नानां मत्तानाम् । त्रिधा गण्डगुह्यकर्णमूलैः ॥५३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रामं पादग्रहानीकम् इत्यत्र पादग्रहाः पादसेवाकारिणः तेषामनीकम् ।
+
+न्यासेति द्रौपदीम् इत्यत्र नूतनतया परिग्रहे मातृपक्षीयैर्विन्यस्यमाना कन्या न्यासेत्युच्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1256,6 +1482,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that large wave of wealth and gems that the Yadavas presented, together with the cloths and blankets that represented its foam, and the elephants its alligators and sharks, and the flags its floating weeds swelling into large proportions, mingled with the Pandu ocean and filled it to the brim, to the great sorrow of all foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1294,6 +1525,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira accepted all those presents and worshipped all those great warriors of the Vrishni and the Andhaka races.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिजग्राह तत् सर्वं धर्मराजो युधिष्ठिरः।  
@@ -1320,6 +1556,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those illustrious heroes of the Kuru, the Vrishni, and the Andhaka races passed their days in pleasure and merriment there like virtuous men (after death) in the celestial regions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समेता महात्मानः कुरुवृष्ण्यन्धकोत्तमाः।  
@@ -1339,6 +1580,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Kurus and the Vrishnis with joyous hearts amused themselves there, setting up at times loud shouts mingled with clappings of the hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1365,6 +1611,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Spending many days in sports and merriment there, and worshipped by the Kurus all the while, the Vrishni heroes endued with great energy then returned to the city of Dwaravati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुत्तमवीर्यास्ते विहृत्य दिवसान् बहून्।  
@@ -1384,6 +1635,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the great warriors of the Vrishni and the Andhaka races set out with Rama in the van, carrying with them those gems of the purest rays that had been given them by those foremost ones of Kuru's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1405,6 +1661,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, the high-souled Vasudeva remained there with Arjuna in the delightful city of Indraprastha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवस्तु पार्थेन तत्रैव सह भारत।  
@@ -1424,6 +1685,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the illustrious one wandered over the banks of the Yamuna in search of deer. And he sported with Arjuna piercing with his shafts deer and wild boars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1445,6 +1711,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Subhadra, the favourite sister of Kesava, gave birth to an illustrious son, like Puloma's daughter, (the queen of heaven) bringing forth Jayanta.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुभद्रा सौभद्रं केशवस्य प्रिया स्वसा।  
@@ -1465,6 +1736,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son that Subhadra brought forth was of long arms, broad chest, and eyes as large as those of a bull.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्घबाहुं महोरस्कं वृषभाक्षमरिंदमम् ।  
@@ -1484,6 +1760,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That hero and oppressor of foes came to be called Abhimanyu. And the son of Arjuna, that grinder of foes and bull among men, was called Abhimanyu because he was fearless and wrathful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1516,6 +1797,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that great warrior was begotten upon the daughter of the Satwata race by Dhananjaya, like fire produced in a sacrifice from within the sami wood by the process of rubbing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सात्वत्यामतिरथः सम्बभूव धनंजयात्।  
@@ -1537,6 +1823,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 शमीगर्भात् शमीगर्भे जातादश्वत्थात् । निर्मथनेन अधरारण्यां सङ्घर्षणेन । अत्राश्वत्थवदर्जुनः ’तस्यार्धो वा एष आत्मनो यत्पत्नी' इति श्रुतेरधःस्थार्धदेहेरूपत्वादधरारणीवत्सुभद्रा अग्निवदभिमन्युरिति साम्यम् ॥६८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मखे निर्मथ्यमानाद्वा शमीगर्भाद्धुताशन इत्यत्र ३वा विकल्पोपमानयोः’ इत्यभिधानात् हुताशनो वा हुताशन इव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1546,6 +1837,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon the birth of this child, Yudhishthira, the powerful son of Kunti, gave away unto Brahmanas ten thousand cows and coins of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1578,6 +1874,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The child from his earliest years became the favourite of Vasudeva and of his father and uncles, like the moon of all the people of the world. Upon his birth, Krishna performed the usual rites of infancy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दयितो वासुदेवस्य बाल्यात् प्रभृति चाभवत्।  
@@ -1597,6 +1898,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The child began to grow up like the Moon of the bright fortnight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1622,6 +1928,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That grinder of foes soon became conversant with the Vedas and acquired from his father the science of weapon both celestial and human, consisting of four branches and ten divisions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1671,6 +1982,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 चतुष्पादमिति । 'मन्त्रमुक्तं पाणिमुक्तं मुक्तामुक्तं तथैव च । अमुक्तं च धनुर्वेदे चतुष्पाच्छस्त्रमीरितम्' यस्य प्रयोग एवास्ति नतूपसंहारस्तदाद्यम् बाणादि द्वितीयम् प्रयोगोपसंहाराभ्यां युक्तं तृतीयम् । चतुर्थं मन्त्रसाधितं ध्वजा दियद्दर्शनादेव शत्रवः पलायन्ते । यद्वा सूत्रशिक्षाप्रयोगरहस्यानीति चत्वारो ग्रन्थपादाः । दशविधं ग्रन्थार्थानुष्ठानं यथा । 'आदानमथ सन्धानं मोक्षणं विनिवर्तनम् । स्थानं मुष्टिः प्रयोगथ प्रायश्चित्तानि मण्डलम् । रहस्यं चेति दशधा धनुर्वेदाङ्गमिष्यते । 'आदानं बाणस्य निषङ्गात् । सन्धानं मौर्व्या योगः । मोक्षणं लक्ष्ये निपातनम् । विनिवर्तनं हीनशक्तौ लक्ष्ये पातितस्यास्त्रस्य प्रत्यावर्तनम् । स्थानं मध्यम् उपमध्यं वा धनुषो ज्यायाश्च धारणे शरसन्धाने च । मुष्टिस्त्र्यङ्गुलिचतुरङ्गुलिर्वा । प्रयोगस्तर्जनीमध्यमयोर्मध्यमाङ्गुष्ठयोर्वा मध्येन बाणसंयोजनम् । प्रायश्चित्तानि स्वतः परतो वा प्राप्तस्य प्राप्स्यमानस्य वा ज्याघातशरघातादभिघातार्थास्तलत्राणप्रत्यस्त्रादिविधयः । मण्डलानि चक्रवत् भ्रमता रथेन भ्राम्यमाणस्य लक्ष्यस्य वेधः । रहस्यं शब्दादिवेधो युगपदनेकेषु लक्ष्येषु शरपात इत्यादि । दिव्यं ब्रह्मास्त्रादि । मानुषं खङ्गदि ॥७२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चतुष्पादं दशविधं धनुर्वेदंमरिन्दम । अर्जुनाद्वेद वेदज्ञात्सकलं दिव्यमानुषम् इत्यत्र ‘विधिपादौ मन्त्रपादः पूजापादस्तथैव च । रहस्यपाद इत्येतदुक्तं पादचतुष्टयम् । शिष्टाविधिः प्रयोगश्च मुष्टिर्लक्षनिपातनम् । अस्त्रमस्त्रतपश्चर्या प्रमोक्षौ दिव्यमानुषौ । मुक्तानामुपसंहारश्चैतद्दशविधं स्मृतम्’ इति वचनात् चतुष्पादं दशविधं धनुर्वेदं ऋगादिवेदज्ञादर्जुनात् वेद ‘विद्लृ लाभे’ इति धातोः लब्ध्वानित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1711,6 +2027,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Endued with great strength, the child also acquired the knowledge of counteracting the weapons hurled at him by others, and great lightness of hand and fleetness of motion forward and backward and transverse and wheeling. Abhimanyu became like unto his father in knowledge of the scriptures and rites of religion. And Dhananjaya, beholding his son, became filled with joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1841,6 +2162,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like Maghavat beholding Arjuna, the latter beheld his son Abhimanyu and became exceedingly happy. Abhimanyu possessed the power of slaying every foe and bore on his person every auspicious mark. He was invisible in battle and broad-shouldered as the bull. Possessing a broad face as (the hood of) the snake, he was proud like the lion. Wielding a large bow, his prowess was like that of an elephant in rut. Possessed of a face handsome as the full-moon, and of a voice deep as the sound of the drum or the clouds, he was equal unto Krishna in bravery and energy, in beauty and in features. The auspicious Panchali also, from her five husbands, obtained five sons all of whom were heroes of the foremost rank and immovable in battle like the hills. Prativindhya by Yudhishthira, Sutasoma by Vrikodara, Srutakarman by Arjuna, Satanika by Nakula, and Srutasena by Sahadeva,--these were the five heroes and great warriors that Panchali brought forth, like Aditi bringing forth the Adityas. And the Brahmanas, from their foreknowledge, said unto Yudhishthira that as the son of his would be capable of bearing like the Vindhya mountains the weapons of the foe, he should be called Prativindhya. And because the child that Draupadi bore to Bhimasena was born after Bhima had performed a thousand Soma sacrifices, he came to be called Sutasoma. And because Arjuna's son was born upon his return from exile during which he had achieved many celebrated feats, that child came to be called Srutakarman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरात् प्रतिविन्ध्यं सुतसोमं वृकोदरात्।  
@@ -1886,6 +2212,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 परप्रहारणज्ञाने शत्रुकृतप्रहारवेदनायां विन्ध्य इव निविज्ञान इति प्रतिविन्ध्यः स्पष्टार्थमन्यत् ॥८१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शास्त्रतः प्रतिविन्ध्यं तम् इत्यत्र विप्राः युधिष्ठिरं युधि युद्धे स्थिरं तं कुमारं शास्त्रतः ज्योतिश्शास्त्रात् अधिगम्य प्रतिविन्ध्यं विन्ध्याचलस्य प्रतिभूतं स्थैर्ये विन्ध्याचलोपममिति यावत् । प्रतिभटान् शस्त्रेण विविध्यतीति वा प्रतिविन्ध्यं ऊचुः । निरुक्तत्वात् बिन्दोरागमः । परप्रहरणज्ञाने परेषां प्रहरणं प्रहारः तस्य ज्ञाने स्वयं स्वयमेव दिनेदिने स्वाभ्यामकौशलेनेति यावत् । प्रतिभटे वेधनसमर्थत्वाद्धिन्ध्याचलवत् प्रतिभटप्रहाराभीरुत्वाच्च प्रतिविन्ध्योऽभवत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1912,6 +2243,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 सुते सोमसहस्त्रे तु सोमार्कसमतेजसम्।  
 सुतसोमं महेष्वासं सुषुवे भीमसेनतः ॥८२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सुतसोमसहस्र इत्यत्र ‘षुञ् अभिषवे’ इति धातोः सुतः प्रस्रुतः  
+सोमः यैस्ते यजमाना राजानः तेषां सहस्रे सोमार्कसमतेजसं चन्द्रसूर्याविव शोभमानमित्यर्थः । श्रुतसोमोपमत्वाच्छ्रुतसोम इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1932,6 +2269,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 किरीटधारी अर्जुनने महान् एवं विख्यात कर्म करनेके पश्चात् लौटकर द्रौपदीसे पुत्र उत्पन्न किया था, इसलिये उनके पुत्रका नाम श्रुतकर्मा हुआ॥८३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+श्रुतं कर्म महत्कृत्वा इत्यत्र महत्कर्म पुण्यं कर्म कृत्वा निवृत्तेन किरीटिना, तथा तव पुण्यकर्मानुसारेण पुत्रो जात इति यतः श्रुतः; ततः कर्मपरिपाके श्रुतत्वात् श्रुतकर्मा अभवदिति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1941,6 +2283,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While Nakula named his son Satanika after a royal sage of that name, in the illustrious race of Kuru.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1952,6 +2299,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 कौरवकुलके महामना राजर्षि शतानीकके नामपर नकुलने अपने कीर्तिवर्धक पुत्रका नाम शतानीक रख दिया॥८४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शतानीकस्येति पद्यं स्पष्टम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1961,6 +2313,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Again the son that Draupadi bore to Sahadeva was born under the constellation called Vahni-daivata (Krittika), therefore was he called after the generalissimo of the celestial host, Srutasena (Kartikeya).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1978,6 +2335,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 ततस्त्वजीजनत्कृष्णा नक्षत्रे वह्निदैवते।  
 सहदेवात्सुतं तस्माच्छतसेनेति यं विदुः ॥ ८५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततस्त्वजीजनत्कृष्णा इत्यत्र ततः शतानीकोत्पत्त्यनन्तरं वह्निदैवतनक्षत्रे कृत्तिकानक्षत्रे यतः अजीजनत्, तस्मात् कृत्तिकानक्षत्रोत्पन्नत्वात्तं सहदेवसुतं कृत्तिकानक्षत्रोत्पन्नससेनानीसाम्याय श्रुतसेन इति तं विदुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1987,6 +2349,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sons of Draupadi were born, each at the interval of one year, and all of them became renowned and much attached to one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2008,6 +2375,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O monarch, all their rites of infancy and childhood, such as Chudakarana and Upanayana (first shave of the head and investiture with the sacred threads) were performed by Dhaumya according to the ordinance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातकर्माण्यानुपूर्व्याच्चूडोपनयनानि च ।  
@@ -2027,6 +2399,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of them, of excellent behaviour and vows, after having studied the Vedas, acquired from Arjuna a knowledge of all the weapons, celestial and human. And, O tiger among kings, the Pandavas, having obtained sons all of whom were equal unto the children of the celestials and endued with broad chests, and all of whom became great warriors, were filled with joy.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

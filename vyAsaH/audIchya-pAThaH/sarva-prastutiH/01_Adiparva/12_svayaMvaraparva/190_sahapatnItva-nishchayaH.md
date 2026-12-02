@@ -35,6 +35,13 @@ title_full = "190 कुन्ती, अर्जुन और युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Swayamvara Parva continued)
+
+"Vaisampayana said, 'Then those illustrious sons of Pritha, on returning to the potter's abode, approached their mother. And those first of men represented Yajnaseni unto their mother as the alms they had obtained that day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गत्वा तु तां भार्गवकर्मशालां  
@@ -64,6 +71,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Kunti who was there within the room and saw not her sons, replied, saying, 'Enjoy ye all (what ye have obtained).' The moment after, she beheld Krishna and then she said, 'Oh, what have I said?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुटीगता सा त्वनवेक्ष्य पुत्रौ  
@@ -87,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And anxious from fear of sin, and reflecting how every one could be extricated from the situation, she took the cheerful Yajnaseni by the hand, and approaching Yudhishthira said, 'The daughter of king Yajnasena upon being represented to me by thy younger brothers as the alms they had obtained, from ignorance, O king, I said what was proper, viz., 'Enjoy ye all what hath been obtained.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +170,11 @@ _कुन्तीने कहा—_ बेटा! यह राजा द्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou bull of the Kuru race, tell me how my speech may not become untrue; how sin may not touch the daughter of the king of Panchala, and how also she may not become uneasy.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया कथं नानृतमुक्तमद्य  
@@ -193,6 +215,11 @@ _कुन्तीने कहा—_ बेटा! यह राजा द्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed by his mother that hero among men, that foremost scion of the Kuru race, the intelligent king (Yudhishthira), reflecting for a moment, consoled Kunti, and addressing Dhananjaya, said, 'By thee, O Phalguna, hath Yajnaseni been won.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तो मतिमान् नृवीरो  
@@ -216,6 +243,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is proper, therefore, that thou shouldst wed her. O thou withstander of all foes, igniting the sacred fire, take thou her hand with due rites.'
+
+"Arjuna, hearing this, replied, 'O king, do not make me a participator in sin. Thy behest is not conformable to virtue. That is the path followed by the sinful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +284,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shouldst wed first, then the strong-armed Bhima of inconceivable feats, then myself, then Nakula, and last of all, Sahadeva endued with great activity. Both Vrikodara and myself, and the twins and this maiden also, all await, O monarch, thy commands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा मां नरेन्द्र त्वमधर्मभाजं  
@@ -282,6 +321,13 @@ _अर्जुन बोले—_ नरेन्द्र! आप मुझ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When such is the state of things, do that, after reflection, which would be proper, and conformable virtue, and productive of fame, and beneficial unto the king of Panchala. All of us are obedient to thee. O, command us as thou likest.'
+
+"Vaisampayana continued, 'Hearing these words of Jishnu, so full of respect and affection, the Pandavas all cast their eyes upon the princess of Panchala. And the princess of Panchala also looked at them all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +380,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And casting their glances on the illustrious Krishna, those princes looked at one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा ते तत्र पश्यन्तीं सर्वे कृष्णां यशस्विनीम्।  
@@ -355,6 +406,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And taking their seats, they began to think of Draupadi alone. Indeed, after those princes of immeasurable energy had looked at Draupadi, the God of Desire invaded their hearts and continued to crush all their senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +434,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the lavishing beauty of Panchali who had been modelled by the Creator himself, was superior to that of all other women on earth, it could captivate the heart of every creature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काम्यं हि रूपं पाञ्चाल्या विधात्रा विहितं स्वयम्।  
@@ -400,6 +461,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Yudhishthira, the son of Kunti, beholding his younger brothers, understood what was passing in their minds. And that bull among men immediately recollected the words of Krishna-Dwaipayana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामाकारभावज्ञः कुन्तीपुत्रो युधिष्ठिरः ।  
@@ -421,6 +487,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king, then, from fear of a division amongst the brothers, addressing all of them, said, 'The auspicious Draupadi shall be the common wife of us all.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +525,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The sons of Pandu, then, hearing those words of their eldest brother, began to revolve them in their minds in great cheerfulness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातुर्वचस्तत् प्रसमीक्ष्य सर्वे  
@@ -477,6 +553,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The hero of the Vrishni race (Krishna suspecting the five persons he had seen at the Swayamvara to be none else than the heroes of the Kuru race), came accompanied by the son of Rohini (Valadeva), to the house of the potter where those foremost of men had taken up their quarters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +588,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On arriving there, Krishna and Valadeva beheld seated in that potter's house Ajatasanu (Yudhishthira) of well developed and long arms, and his younger brothers passing the splendour of fire sitting around him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रोपविष्टं पृथुदीर्घबाहुं  
@@ -530,6 +616,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vasudeva approaching that foremost of virtuous men--the son of Kunti--and touching the feet of that prince of the Ajamida race, said, 'I am Krishna.' And the son of Rohini (Valadeva) also approaching Yudhishthira, did the same. And the Pandavas, beholding Krishna and Valadeva, began to express great delight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -555,6 +646,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O thou foremost of the Bharata race, those heroes of the Yadu race thereafter touched also the feet of Kunti, their father's sister.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तस्याप्यनु रौहिणेय-  
@@ -578,6 +674,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Ajatasatru, that foremost of the Kuru race, beholding Krishna, enquired after his well-being and asked, 'How, O Vasudeva, hast thou been able to trace us, as we are living in disguise?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +704,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vasudeva, smilingly answered, 'O king, fire, even if it is covered, can be known. Who else among men than the Pandavas could exhibit such might? Ye resisters of all foes, ye sons of Pandu, by sheer good fortune have ye escaped from that fierce fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीद् वासुदेवः प्रहस्य  
@@ -626,6 +732,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it is by sheer good fortune alone that the wicked son of Dhritarashtra and his counsellors have not succeeded in accomplishing their wishes. Blest be ye! And grow ye in prosperity like a fire in a cave gradually growing and spreading itself all around. And lest any of the monarchs recognise ye, let us return to our tent.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +768,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, obtaining Yudhishthira's leave, Krishna of prosperity knowing no decrease, accompanied by Valadeva, hastily went away from the potter's abode.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

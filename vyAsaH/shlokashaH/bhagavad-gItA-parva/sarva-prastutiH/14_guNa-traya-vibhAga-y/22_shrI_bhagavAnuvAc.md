@@ -43,6 +43,11 @@ title = "22 श्री भगवानुवाच"
 
 14.22 The Lord said He does not hate the effects of Sattva, Rajas and Tamas known as illumination, activity and delusion respectively, when they are prevailing in regard to undesired things other than the self; nor longs for them when they cease, i.e., when desired things other than the self become unavailable. Hating things not conducive to the realisations of the self and longing for things conducive thereof, do not come under this law stated in the Verse.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'He (the man who has crossed the qualities) is one, Pāṇḍava! who is exempt from hate, when lucidity, activity and folly prevail; who, when they prevail not, desireth them not.'
+</details>
 </details>
 
 </div>
@@ -175,6 +180,7 @@ who has gone beyond the alities;':
 परः प्रत्येतुमर्हति।
 </details>
 
+
 <details><summary>रामरायः - २२</summary>
 
 प्रकाशमिति। प्रश्नद्वयार्थमिति। प्रश्नद्वयस्येत्यर्थः। तावदादौ कैर्लिङ्गैर्युक्तो गुणातीतो भवतीति यत्पृष्टं तच्छृणु तस्योत्तरं शृणु इत्यर्थः। सम्प्रवृत्तानि प्रकाशं च प्रवृत्तिं च मोहमेव चेत्येतानि न द्वेष्टि जीवन्मुक्त इति शेषः। गुणातीत इति वा। निवृत्तानि च तानि न काङ्क्षति। प्रकाशो ज्ञानम् , प्रवृत्तिः कर्मसु प्रवर्तनम् , मोहोऽविवेकः। न द्वेष्टि तेष्वप्रीतिं न करोतीत्यर्थः। ‘द्विष अप्रीतौ’ इति धातु- पाठात्। सम्यक्प्रवृत्तानि सम्प्रवृत्तानि। सम्यक्छब्दार्थमाह— विषयभावेनेति। विषयत्वेन, गोचरत्वेनेति यावत्। प्रवृत्तशब्दार्थ-माह— उद्भूतानीति। विषयभूतानीति यावत्। घटनिरूपणाद्धि घटाभावो ज्ञातुं शक्यते। एवं द्वेषाभावप्रदर्शनाय गुणकार्येषु द्वेषप्रकारं तावद् दर्शयति—ममेत्यादिना। मम तामसस्तमोगुणजन्यः प्रत्ययोऽविवेको जातो हिंसादिबुद्धिर्जातेति वा। तेन प्रत्ययेन, प्रत्यय-जन्मनेति वा। अहं मूढ आसम् , भवामीति वा। राजसी दुःखात्मिका कर्मसु प्रवृत्तिर्ममोत्पन्ना, तेन रजसा प्रवर्तितोऽहं स्वरूपात् प्रच्यावितः। हा! कष्टं मम वर्तते। किं तत् कष्टम्? अत आह`—`योऽयमिति। योऽयं स्वरूपावस्थानाद् भ्रंशः स्वरूपस्थितेः प्रच्युतिः तदिदं महत् कष्टमित्यर्थः। 
@@ -186,6 +192,22 @@ who has gone beyond the alities;':
 यत्तु रामानुजः— सम्प्रवृत्तान्यनिष्टानि न द्वेष्टि, निवृत्तानीष्टानि न काङ्क्षतीति, तदयुक्तम्— इष्टानिष्टपदाभावान्मूले। यानि प्रकाशादिकार्याणीष्टत्वेनाभिमतान्यज्ञानां तेषु प्राज्ञस्येष्टप्रत्ययाभावात्। बन्धहेतुत्वात् तान्यप्यनिष्टान्येव हि प्राज्ञस्य। न हि कस्यापि मोह इष्टः स्यात्। येन निवृत्तमिष्टं मोहमज्ञोऽपि काङ्क्षेत्। न ह्यप्रसक्तस्य निषेध उचित इति॥२२॥
 
 [[७६०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Light and activity and delusion present, O Pâṇḍava, he hates not, nor longs for them absent.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+प्रकाशमिति । गुणानां गुणकार्याणां च स्वयमविषयीभूय तदुभयं च चिद्वृत्त्या समतिक्रम्य ब्रह्मण्येव सदा तदात्मना यस्तिष्ठति स गुणातीतो ब्रह्मविद्यतिः । प्रकाशं च प्रकाशः सत्त्वविकारः विषयसुखज्ञानयोरासञ्जकश्चित्तेन्द्रियप्रसादः रसास्वादलक्षणः समाधेरन्तरायस्तं प्रकाशं च, प्रवृत्तिं च प्रवृत्तिः रजःकार्यं रागमूलकं मनसश्चेन्द्रियाणां च बहिःप्रावण्यं विक्षेपलक्षणः समाधेरन्तरायस्तामिन्द्रियाणां विषयप्रवृत्तिं च । मोहमेव च । एवशब्दोऽप्यर्थः । मोहस्तमोविकारः निद्रालस्यप्रमादासञ्जकः लयः कषाय इत्येवंलक्षणः समाधेरन्तरायस्तं मोहमपि च तान्येतानि सत्त्वरजस्तमःकार्याणि संप्रवृत्तानि सम्यक् प्रसक्तानि न द्वेष्टि । प्राप्तेषु प्रकाशादिषु प्रतिकूलत्वबुद्ध्या द्वेषबुद्धिं न करोति, चिदाभासविषयत्वात्तेषां स्वस्य च संबन्धाभावान्न किंचिद्विक्षेपं प्राप्नोति यथा साधको निदिध्यासुः रसास्वादविक्षेपलयकषायरूपाणि प्रकाशादीनि समाधेर्विघ्नभूतानि सत्त्वादिगुणकार्याणि संप्रवृत्तानि द्वेष्टि । ममैते समाधिविघ्नाः प्राप्ता इति विक्षिपति, निवृत्तानि काङ्क्षति च तेषां निवृत्त्यै दृश्यनिन्दादिप्रतिक्रियां च करोतीत्यर्थः । न तथायं गुणातीतः संसिद्धः प्रकाशादीनि संप्रवृत्तानि द्वेष्टि न निवृत्तानि काङ्क्षति च । तेषां चिद्विलसितत्वेन ब्रह्मदृष्टावन्तर्भूतत्वात् निवृत्तिमपि नापेक्षत इत्यर्थः । सत्यध्यासतोऽप्यनात्मतादात्म्ये रागद्वेषादयः संभवेयुः । नित्यनिरन्तरनिर्विकल्पकसमाध्यग्निंनिर्दग्धाहंममाध्यासबन्धत्वाद्विदुषो रागद्वेषाद्यनात्मगुणाविर्भावाभावो युक्त इति भावः । एतेन विक्षेपकेषु गुणकार्येषु प्राप्तेष्वपि द्वेषाद्यभावो गुणातीतस्य लिङ्गमन्तरं स्वप्रत्यक्षमिति सूचितं भवति २२ ननु गुणातीतो विद्वान् सत्त्वादिगुणकार्येषु संप्रवृत्तेषु सत्सु यदि द्वेषं न करोति तन्निवृत्तिं च न काङ्क्षति तर्हि सर्वं मिथ्येति तत्तद्गुणवृत्त्यनुरूपेण किं यथेष्टं वर्तत इत्याशङ्क्य । न । तस्य प्रवृत्तिहेतोरविद्याया वासनाख्यायाः सकार्याया निर्विकल्पकसमाध्यग्निआनिर्दग्धत्वाद्वैदिके लौकिके चान्यत्रापि प्रवृत्तिर्न संभवति किंतु स्वानन्दानुभूत्या स्वस्मिन्निश्चल एव तिष्ठति. न किंचिद्विक्रियत इत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+प्रकाशमिति । हे पाण्डव ! सर्वद्वारेषु देहे ऽस्मिन् इति पूर्वोक्तं सत्त्वकार्यं प्रकाशं च, लोभः प्रवृत्तिरारम्भः इत्युक्तं रजःकार्यं प्रवृत्तिं च, अप्रका हरोल्द् ऽप्रवृत्तिश्चेत्युक्तं तमःकार्यं मोहमेव च, इत्येवं प्रवृत्तानि ममेदानीं सत्त्वप्रत्ययो जातः तेनाहं स्वरूपसुखभ्रंशितः स्याम्, ममेदानीं दुःखात्मिका राजसी वृत्तिरुत्पन्ना तया ऽहं स्वरूपस्फूर्त्याः प्रचलितः सन् घोरे कर्मणि प्रवर्तितः, इदानीं मम सर्वानर्थकरस्तामसः प्रत्यय उद्भूतः तेनाहं स्वरूपसत्ताभ्रंशमुपेत्य संमूढो भवामीति न द्वेष्टि । सात्त्विकादिकार्याण्यात्मानं प्रत्युपलभ्य निवृत्तानि भूयो न काङ्क्षति । स्वात्मार्थमेव तल्लक्षणं स्वात्मप्रत्यक्षत्वात् न हि स्वात्मविषयं द्वेषमाकाङ्क्षां वा परः पश्यति सो ऽयं गुणातीत उच्यत इति चतुर्थेनान्वयः ।  
+एवं स्वसंवेद्यं गुणातीतलक्षणमुक्त्त्वेदानीं गुणातीतः किमाचारः इति द्वितीयप्रश्नप्रतिवचनमुपलम्भयति—उदासीनवदिति त्रिभिः ।
 </details>
 </details>
 
@@ -224,6 +246,13 @@ who has gone beyond the alities;':
 पुरुषं गच्छेन्निष्क्रियः पञ्चविंशकः॥ इति सूक्ष्मसत्त्वप्रकरणात्।
 मोक्षार्थनिश्चितः,मोक्षलक्षणे पुरुषार्थे निश्चितः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said : He does not hate light, activity and delusion, O Pandava, which have proceeded from them, nor does he desire those that have been lost.
+
+He does not envy the virtues in another person nor does he covet the delusion and other evils in another. That is to say, he does not wish that another should lose what is good in him and suffer evil.
+</details>
 </details>
 
 </div>
@@ -239,6 +268,14 @@ who has gone beyond the alities;':
 <details><summary>शङ्करनारायणः</summary>
 
 14.22 Prakasam etc. Of course the illumination etc., do exist in all as their respective attributive marks. Yet, the men of Yoga do not rejoices in these illumination etc. Nor do they have any hatred \[for them\]. On the other hand, contemplating 'These exist as attributes merely of the body; and they are not capable of disturbing me.', these persons transcend the Strands. Hence \[the Bhagavat\] says -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्रश्नत्रयनिर्णयार्थमुत्तरं भगवानुवाच -
+
+प्रकाशं च प्रव्.व्र्त्तिं च मोहमेव च पाण्डव ।  
+न द्वेष्टि संप्रवृत्तानि न निवृत्तानि काङ्क्षति ॥ २२ ॥
 </details>
 </details>
 
@@ -328,6 +365,11 @@ delusion; एव even; च and; पाण्डव O Arjuna; न not; द्व�
 काङ्क्षति longs.Commentary This is the answer to Arjunas first estion.
 Light is the effect of Sattva; activity of Rajas and delusion of Tamas.
 The liberated sage does not hate them when they are present. When Sattva shines he is not carried away by pride. He does not think; I am a vey learned man. When the impulse for action is awakened in the body or when there is a divine call for him to do work for the solidarity of the world (Lokasangraha) he does not hate any action and he does not regret it after the action is accomplished. He feels no remorse while performing actions. The work is like the play of a child. While inertia increases in him; he is not deluded by infatuation.Only an ignorant man thinks Tamas has entered into me. I am deluded. I am under the influence of heedlessness; torpor; sloth; laziness and indolence. Now I am under the influence of Rajas. I am forced to do activities. This is painful. I have fallen from my true nature. This gives me a lot of pain. Now Sattva predominates in me. I am attached to happiness and knowledge. I am proud of my learning and better status.The liberated sage who has transcended the Gunas does not thus hate them when they are present.A man of Sattva or Rajas or Tamas longs for light; action or inertia which first manifested themselves and disappeared. But a liberated sage or one who has gone beyond the three alities does not at all long for these states which have vanished. This mark or characteristic is an internal mental state. It cannot be perceived or detected by others. It can be felt by ones own self alone. If one is endowed with clairvoyant vision or the inner eye of intuition; he can directly behold the longins that arise in the mind of another man.In the following three verses the Lord gives His answer to Arjunas second estion What is the conduct of the sage who has crossed over the Gunas
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who does not hate when the light (of knowledge), activity and delusion arise, O son of Pāṇdu, nor desires them when they cease;
 </details>
 </details>
 

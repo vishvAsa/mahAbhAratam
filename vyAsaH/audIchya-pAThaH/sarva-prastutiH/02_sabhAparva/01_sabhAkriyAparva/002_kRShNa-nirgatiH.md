@@ -37,6 +37,11 @@ title_full = "002 श्रीकृष्णकी द्वारकाया�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said,--"Janardana deserving the worship of all, having lived happily at Khandavaprastha for some time, and having been treated all the while with respectful love and affection by the sons of Pritha, became desirous one day of leaving Khandavaprastha to behold his father. That possessor of large eyes, unto whom was due the obeisance of the universe, then saluted both Yudhishthira and Pritha and made obeisance with his head unto the feet of Kunti, his father's sister.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उषित्वा खाण्डवप्रस्थे सुखवासं जनार्दनः।  
@@ -82,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus revered by Kesava, Pritha smelt his head and embraced him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ववन्दे चरणौ मूर्ध्ना जगद्वन्द्यः पितृष्वसुः।  
@@ -102,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious Hrishikesa approached his own sister Subhadra affectionately, with his eyes filled with tears, and spoke unto her words of excellent import and truth, terse proper, unanswerable and fraught with good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्शानन्तरं कृष्णो भगिनीं स्वां महायशाः।  
@@ -121,6 +136,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sweet-speeched Subhadra also, saluting him in return and worshipping him repeatedly with bent head, told him all that she wished to be conveyed to her relatives on the paternal side.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +219,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And bidding her farewell and uttering benedictions on his handsome sister, he of the Vrishni race, next saw Draupadi and Dhaumya. That best of men duly made obeisance unto Dhaumya, and consoling Draupadi obtained leave from her. Then the learned and mighty Krishna, accompanied by Partha, went to his cousins. And surrounded by the five brothers, Krishna shone like Sakra in the midst of the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ववन्दे च यथान्यायं धौम्यं पुरुषसत्तमः।  
@@ -228,6 +253,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He whose banner bore the figure of Garuda, desirous of performing the rites preparatory to the commencement of a journey, purified himself by a bath and adorned his person with ornaments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यात्राकालस्य योग्यानि कर्माणि गरुडध्वजः।  
@@ -248,6 +278,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The bull of the Yadu race then worshipped the gods and Brahmanas with floral wreaths, mantras, bows of the head, and excellent perfumes. Having finished all these rites, that foremost of steady and virtuous persons then thought of setting out.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्चयामास देवांश्च द्विजांश्च यदुपुङ्गवः।  
@@ -267,6 +302,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The chief of the Yadu race then came out of the inner to the outer apartment, and issuing thence he made unto Brahmanas, deserving of worship, offerings of vessel-fulls of curd and fruits, and parched-grain and caused them to pronounce benedictions upon him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +339,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And making unto them presents also of wealth, he went round them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्तिवाच्यार्हतो विप्रान् दधिपात्रफलाक्षतैः ।  
@@ -320,6 +365,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then ascending his excellent car of gold endued with great speed and adorned with banner bearing the figure of Tarkhya (Garuda) and furnished also with mace, discus, sword, his bow Sharnga and other weapons, and yoking thereunto his horses Saivya and Sugriva, he of eyes like lotuses set out at an excellent moment of a lunar day of auspicious stellar conjunction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +401,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Yudhishthira, the king of the Kurus, from affection, ascended the chariot after Krishna, and causing that best charioteer Daruka to stand aside, himself took the reins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वारुरोह चाप्येनं प्रेम्णा राजा युधिष्ठिरः।  
@@ -371,6 +426,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arjuna also, of long arms, riding on that car, walked round Krishna and fanned him with a white chamara furnished with a handle of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +471,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty Bhimasena accompanied by the twin brothers Nakula and Sahadeva and the priests and citizens all followed Krishna from behind. And Kesava, that slayer of hostile heroes, followed by all the brothers, shone like a preceptor followed by his favourite pupils.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव भीमसेनोऽपि यमाभ्यां सहितो बली ॥ १८ ॥  
@@ -447,6 +512,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Govinda spoke unto Arjuna and clasped him firmly, and worshipping Yudhisthira and Bhima, embraced the twins. And embraced in return by the three elder Pandavas, he was reverentially saluted by the twins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थमामन्त्र्य गोविन्दः परिष्वज्य सुपीडितम् ॥ २० ॥  
@@ -481,6 +551,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After having gone about half a Yojana (two miles), Krishna, that subjugator of hostile towns, respectfully addressed Yudhishthira and requested him, O Bharata, to stop following him further.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योजनार्धमथो गत्वा कृष्णः परपुरंजयः।  
@@ -502,6 +577,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Govinda, conversant with every duty, then reverentially saluted Yudhishthira and took hold of his feet. But Yudhishthira soon raised Kesava and smelt his head. King Yudhishthira the just, the son of Pandu, having raised Krishna endued with eyes like lotus-petals and the foremost of the Yadava race, gave him leave, saying,--'Good bye!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,6 +606,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the slayer of Madhu, making an appointment with them (about his return) in words that were proper, and preventing with difficulty the Pandavas from following him further on foot, gladly proceeded towards his own city, like Indra going towards Amravati. Out of the love and affection they bore him, the Pandavas gazed on Krishna as long as he was within sight, and their minds also followed him when he got out of sight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -557,6 +642,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Kesava of agreeable person soon disappeared from their sight, unsatiated though their minds were with looking at him. Those bulls among men, the sons of Pritha, with minds fixed on Govinda, desisted (from following him further) and unwillingly returned to their own city in haste.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +683,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Krishna in his car soon reached Dwaraka followed by that hero Satyaki.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्योपययुस्तर्णं स्वं पुरं पुरुषर्षभाः।  
@@ -624,6 +719,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Sauri, the son of Devaki, accompanied by his charioteer Daruka reached Dwaraka with the speed of Garuda."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -702,6 +802,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Meanwhile king Yudhishthira of unfading glory, accompanied by his brothers and surrounded by friends, entered his excellent capital. And that tiger among men, dismissing all his relatives, brothers, and sons, sought to make himself happy in the company of Draupadi. And Kesava also, worshipped by the principal Yadavas including Ugrasena, entered with a happy heart his own excellent city.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशवोऽपि मुदा युक्तः प्रविवेश पुरोत्तमम्।  
@@ -721,6 +826,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And worshipping his old father and his illustrious mother, and saluting (his brother) Valadeva, he of eyes like lotus-petals took his seat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -742,6 +852,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Embracing Pradyumna, Shamva, Nishatha, Charudeshna, Gada, Aniruddha and Bhanu, and obtaining the leave of all the elderly men, Janardana entered the apartments of Rukmini."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

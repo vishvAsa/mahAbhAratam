@@ -121,6 +121,13 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Uluka Dutagamana Parva)
+
+"Sanjaya said, 'After the high-souled Pandavas, O king, had encamped by the side of the Hiranwati, the Kauravas also fixed their camps. And king Duryodhana having strongly posted his troops and paid homage to all the kings (on his side) and planted outposts and bodies of soldiers for the protection of warriors, summoned those rulers of men, viz., Karna and Dussasana and Sakuni, the son of Suvala, and began O Bharata, to consult with them. And king Duryodhana, O Bharata, having (first) consulted with Karna, and (next), O monarch, with Karna and his (own) brother Dussasana, and Suvala's son all together, then summoned, O bull among men, Uluka and bringing him into his presence in private, told him, O king, these words, 'O Uluka, O son of an adept at dice, repair thou unto the Pandavas and the Somakas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र दुर्योधनो राजा कर्णेन सह भारत ॥ ४ ॥  
@@ -153,6 +160,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And repairing thither, repeat these my words (unto Yudhishthira) in the hearing of Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूक गच्छ कैतव्य पाण्डवान् सहसोमकान् ॥ ६ ॥  
@@ -184,6 +196,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That terrible battle between the Kurus and the Pandavas which had been expected from a long time back has, at last come. Those boastful words which Sanjaya brought to me, in the midst of the Kurus and which thou hadst, with Vasudeva and thy younger brothers, uttered in deep roar,--the time, O son of Kunti, hath at last come for making them good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +236,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do ye achieve, therefore, all which ye have pledged yourselves to achieve.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठं तथैव कौन्तेयं ब्रूयास्त्वं वचनान्मम ॥ १० ॥
@@ -243,6 +265,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto the eldest son of Kunti thou must say, as my words, the following, 'Virtuous as thou art, how canst then, with all thy brothers, with the Somakas, and the Kekayas, set thy heart upon unrighteousness?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +296,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How canst thou wish the destruction of the universe, when, as I think thou shouldst be the dispeller of the fears of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इच्छसि जगत् सर्वं नश्यमानं नृशंसवत्।  
@@ -293,6 +325,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull of Bharata's race, this sloka sung of old by Prahlada when his kingdom had been wrested from him by the gods, hath been heard by us,--Ye gods, that person whose standard of righteousness is always up, but whose sins are always concealed is said to adopt the behaviour of the cat (in the story).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +382,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will here repeat to thee, O king, this excellent story recited by Narada to my father.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि आख्यानमिदमुत्तमम्।  
@@ -365,6 +407,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A wicked cat, O king, once on a time took up his abode on the banks of the Ganges, abandoning all work and with his hands upraised (after the manner of a devotee). Pretending to have purified his heart, he said unto all creatures these words, for inspiring confidence in them, viz.,--I am now practising virtue. After a long time, all oviparous creatures reposed trust in him, and coming unto him all together, O monarch, they all applauded that cat. And worshipped by all feathery creatures, that devourer of feathery creatures, regarded his purpose already accomplished, as also the purpose of his austerities. And after some more time, the mice went to that place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्जारः किल दुष्टात्मा निश्चेष्टः सर्वकर्मसु।  
@@ -384,6 +431,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And these also all beheld him to be a virtuous person engaged in the observance of vows, and proudly exerting himself in a grand act.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +487,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having arrived at that settled conviction, they entertained the following wish, O king,--'Many foes we have.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूज्यमानस्तु तैः सर्वैः पक्षिभिः पक्षिभोजनः।  
@@ -474,6 +531,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let this one, therefore, become our maternal uncle, and let him always protect all the old and young ones of our race. And going at last to the cat, all of them said, 'Through thy grace we desire to roam in happiness. Thou art our gracious shelter, thou art our great friend. For this, all of us place ourselves under thy protection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +584,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art always devoted to virtue, thou art always engaged in the acquisition of virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपगम्य तु ते सर्वे बिडालमिदमब्रुवन्।  
@@ -566,6 +633,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of great wisdom, protect us, therefore, like the wielder of the thunderbolt protecting the celestials.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु तैः सर्वैर्मूषिकैः स विशाम्पते।  
@@ -589,6 +661,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, O king, by all the mice, the cat answered them, saying, 'I do not see the consistency of these two, viz., my ascetic pursuits and this protection (that I am called upon to grant). I cannot avoid, however, doing good to you agreeably to your request. You all, at the same time, should always obey my words.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +696,13 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Staying as I am in the observance of a severe vow, I am weakened by my ascetic practices. I do not, therefore, see the means of my moving from place to place. Ye all should, therefore, bear me hence every day to the river-side.' Saying, 'So be it,' the mice then, O bull of Bharata's race, made over all their old and young ones to that cat.
+
+Then that sinful creature of wicked soul, feeding on mice, gradually became fat and of good complexion and strong in his limbs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -659,6 +743,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus while the mice began to be reduced in number, the cat began to grow in vigour and strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -702,6 +791,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then all the mice, coming together, said unto one another, 'Our uncle is daily growing stout, while we are being daily reduced (in number)!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्राज्ञतमः कश्चिड्डिण्डिको नाम मूषिकः।  
@@ -744,6 +838,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then a certain mouse endued with wisdom, named Dindika, said, O king these words unto the large swarm of mice gathered there, 'Go all of ye to the river-side together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविज्ञानात्‌ ततः सोऽथ डिण्डिकं ह्युपभुक्तवान्।  
@@ -783,6 +882,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will follow ye, accompanying our uncle.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -834,6 +938,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Excellent, Excellent,' they said, and applauded that one of their number.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा वचः सर्वे मूषिका विप्रदुद्रुवुः।  
@@ -874,6 +983,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they all did just as those words of grave import spoken by Dindika seemed to indicate. The cat, however, not knowing all this, ate up Dindika that day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यथा किल ते वाक्यमन्यथा कर्म दृश्यते।  
@@ -893,6 +1007,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the mice then, without losing much time, began to take counsel of one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1038,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then a very old mouse, named Kilika, said these just words, O king, in the presence of all his kinsfolk, 'Our uncle is not really desirous of earning virtue. He hath, like a hypocrite, become our friend when in reality he is our enemy. Indeed, the excreta of a creature that liveth only upon fruits and roots never containeth hair of fur. Then again, while his limbs are growing, our number is decaying. Besides, Dindika cannot be seen for these eight days.' Hearing these words, the mice ran away in all directions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहुवीर्येण पृथिवीं लब्ध्वा भरतसत्तम।  
@@ -938,6 +1062,13 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that cat also of wicked soul returned to whence he came.
+
+O thou of wicked soul, thou too art a practiser of such feline behaviour. Thou behavest towards thy kinsmen after the manner of the cat (in the story) towards the mice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -963,6 +1094,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy speech is of one kind, and thy conduct is of another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1006,6 +1142,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy (devotion to) scripture and thy peacefulness of behaviour are only for display before men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च कृष्णमवोचस्त्वमायान्तं कुरुसंसदि ।  
@@ -1028,6 +1169,13 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Giving up this hypocrisy, O king, adopt the practices of a Kshatriya and do all that one should do as such. Art thou not virtuous, O bull among men? Acquiring the earth by means of the prowess of thy arms, make gifts, O best of the Bharatas, unto the Brahmanas and to the means of thy deceased ancestors as one should. Seeking the good of that mother of thine who hath been afflicted with distress for a series of years, dry up her tears, and confer honours on her by vanquishing (thy foes) in battle. Thou hadst with great abjectness, solicited only five villages. Even that was rejected by us, for how could we bring about a battle, how could we succeed in angering the Pandavas, was all that we sought. Remembering that it was for thee that the wicked Vidura was driven (by us) and that we had tried to burn you all in the house of lac, be a man now; at the time of Krishna's setting out (from Upaplavya) for the Kuru court, thou hadst through him communicated this message (to us), viz.,--Hear, O king, I am prepared for either war or peace! Know, O monarch, that the hour hath come for battle. O Yudhishthira, I have made all these preparations in view of that.
+
+What doth a Kshatriya regard as a more estimable accession (of good fortune) than battle? Born thou hast beer in the Kshatriya order. Known also thou art in the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु युद्धात् परं लाभं क्षत्रियो बहु मन्यते।  
@@ -1048,6 +1196,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having obtained weapons again from Drona and Kripa, why, O bull of the Bharata race, dost thou rely on Vasudeva who belongeth to the same order of life as thyself and who is, not superior to thee in might.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणादस्त्राणि संप्राप्य कृपाच्च भरतर्षभ।  
@@ -1067,6 +1220,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Thou must also say unto Vasudeva in the presence of the Pandavas these words,--For thy own sake, as also for the sake of the Pandavas, withstand me in battle to the best of thy power!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1094,6 +1252,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Assuming once more that form which thou hadst assumed before in the Kuru court, rush thou with Arjuna against me (on the field)! A conjuror's tricks or illusions may (sometimes) inspire fright. But as regards the person that stands armed for fight, such deceptions (instead of inspiring fight) only provoke anger!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सभामध्ये च यद् रूपं मायया कृतवानसि।  
@@ -1113,6 +1276,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We also are competent, by our powers of illusion, to ascend to heaven or the firmament, or penetrate into the nether region, or the city of Indra! We also can display various forms in our own body!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1165,6 +1333,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great Ordainer bringeth all creatures to subjection by a flat of His will (and never by such conjuror's tricks)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शयेम च रूपाणि स्वशरीरे बहून्यपि।  
@@ -1191,6 +1364,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou always sayest, O thou of Vrishni's race, these words, viz.,--Causing the sons of Dhritarashtra to be slain in battle, I will confer undisputed sovereignty on the sons of Pritha!--These words of thine were brought to me by Sanjaya. Thou hadst also said, 'Know, ye Kauravas that it is with Arjuna, having me for his second, ye have provoked hostilities!' Truthfully adhering to that pledge, put forth thy energy for the Pandavas and fight now in battle to the best of thy power! Show us that thou canst be a man! He is said to be truly alive, who, having ascertained (the wight of his) foes inspireth grief in them by resorting to true manliness!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1220,6 +1398,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without any reason, O Krishna, great hath been thy fame spread in the world!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1269,6 +1452,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It will, however, presently be known that there are many persons, in the world that are really eunuchs though possessed of the signs of manhood.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकस्माच्चैव ते कृष्ण ख्यातं लोके महद् यशः ॥ ६२ ॥  
@@ -1294,6 +1482,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A slave of Kansa, especially as thou art, a monarch like me should not cover himself in mail against thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1327,6 +1520,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Say (next) repeatedly, from me, O Uluka, unto that stupid, ignorant, gluttonous Bhimasena, who is even like a bull though divested of horns, these words, viz.,--O son of Pritha, a cook thou hadst become, known by the name of Vallabha, in the city of Virata! All this is evidence of thy manliness! Let not the vow thou hadst made before in the midst of the Kuru court be falsified!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1363,6 +1561,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let Dussasana's blood be drunk if thou art able!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिज्ञातं भामध्ये न तन्मिथ्या त्वया पुरा ॥ ६६ ॥  
@@ -1388,6 +1591,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Kunti, thou often sayest,--Speedily shall I slay Dhritarashtra's sons in battle!--The time for accomplishing it hath now come!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1415,6 +1623,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, thou deservest to be rewarded in cookery! The difference, however, is very great between dressing food and fighting! Fight now, be a man! Indeed, thou shalt have to lie down, deprived of life, on the earth, embracing thy mace, O Bharata!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि भाज्ये पुरस्कार्यो भक्ष्ये पेये च भारत॥६८॥  
@@ -1440,6 +1653,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The boast in which thou hadst indulged in the midst of thy assembly is all vain, O Vrikodara!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1468,6 +1686,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Say, O Uluka, unto Nakula, from me, these words, viz.,--Fight now, O Bharata, patiently! We desire, O Bharata, to behold thy manliness, thy reverence for Yudhishthira, and thy hatred of myself! Recall to mind the sufferings in their entirety that Krishna had suffered!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1500,6 +1723,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Next, thou must say these words of mine unto Sahadeva in the presence of the (assembled) monarchs,--Fight in battle now, to the best of thy power! Remember all your woes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूयास्त्वं सहदेवं च राजमध्ये वचो मम।  
@@ -1521,6 +1749,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Say next, from me, unto both Virata and Drupada, these words, viz.,--Since the beginning of the creation, slaves, endued even with great accomplishments, have never been able to fully understand their masters. Nor have affluent kings been always able to understand their slaves! This king deserveth no praise,--possibly, under such a belief, ye have come against me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1551,6 +1784,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+United together, fight ye, therefore, against me for achieving my death, and accomplish the objects ye have in view, as also those that the Pandavas have!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते यूयं संहता भूत्वा तद्वधार्थं ममापि च।  
@@ -1576,6 +1814,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Say also, from me, unto Dhrishtadyumna, the prince of Panchalas, these words, viz.,--The hour hath now come for thee, and thou also hast come for thy hour! Approaching Drona in battle thou wilt know what is best for thee! Achieve thou the business of thy friend!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नं च पाञ्चाल्यं ब्रूयास्त्वं वचनान्मम।  
@@ -1595,6 +1838,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accomplish that feat which is difficult of accomplishment!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1622,6 +1870,13 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Tell, next, repeatedly from me, O Uluka, unto Sikhandin, these words, viz.,--The mighty-armed Kaurava, foremost of all bowmen, Ganga's son (Bhishma), will not slay thee, knowing thee to be only a female! Fight now without any fear! Achieve in battle what canst to the best of thy power! We desire to behold thy prowess!'
+
+"Vaisampayana continued, 'Having said this, king Duryodhana laughed aloud.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1652,6 +1907,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And addressing Uluka again, he said, 'Say once more unto Dhananjaya in the bearing of Vasudeva these words, viz.,--O hero, either vanquishing us rule thou this world, or vanquished by us lie thou down on the field (deprived of life)!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1693,6 +1953,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Recalling to thy mind the sufferings occasioned by your banishment from the kingdom, the woes of your sojourn in the woods, and 'he affliction of Krishna, be a man, O son of Pandu!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राष्ट्रान्निर्वासनक्लेशं वनवासं च पाण्डव।  
@@ -1719,6 +1984,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That for which a Kshatriya lady bringeth forth a son is now arrived! Displaying, therefore, in battle, thy might, energy, courage, manliness, and great dexterity and speed in the use of weapons, appease thy wrath! Afflicted with woe, and dispirited and exiled (from home) for a long time, and driven from his kingdom, who is there whose heart would not break? Who is there, well-born, and brave, and uncovetous of other's wealth, that would not have his wrath excited when his kingdom descending from generation to generation is attacked?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1774,6 +2044,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Realise in deeds those high words that thou hadst said! One that only boasts without being able to do anything is regarded as a worthless man by those that are good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुले जातस्य शूरस्य परवित्तेष्वगृध्यतः।  
@@ -1824,6 +2099,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Recover thy kingdom and those possessions that are now owned by thy foes!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमित्राणां वशे स्थानं राज्यं च पुनरुद्धर।  
@@ -1849,6 +2129,13 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even these two are the purposes which a person desirous of war hath in view. Exert, therefore, thy manliness! Thou wert won (as a slave) at dice! Krishna was caused by us to be brought into the assembly!
+
+One that regardeth himself a man should certainly display his wrath at this!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पराजितोऽसि द्यूतेन कृष्णा चानायिता सभाम्।  
@@ -1868,6 +2155,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For twelve long years hadst thou been exiled from home into the woods, and one whole year hadst thou passed in Virata's service!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1939,6 +2231,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Remembering the pangs of banishment from the kingdom and of thy sojourn in the woods, as also those which Krishna had suffered, be thou a man! Display thy wrath towards those that repeatedly utter harsh words at thee and thy brothers! indeed, wrath (such as that) would consist in manliness! Let thy anger, thy might and prowess, and knowledge, and thy lightness of hand in the use of weapons, be exhibited? Fight, O son of Pritha, and prove to be a man! The incantations in respect of all thy weapons have been performed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधो बलं तथा वीर्यं ज्ञानयोगोऽस्त्रलाघवम्।  
@@ -1958,6 +2255,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The field of Kurukshetra is free from mire. Thy steeds are hale and strong. Thy soldiers have received their pay. With Kesava, therefore, as (thy) second, fight (with us)! Without encountering Bhishma as yet, why dost thou indulge in such boasts?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1984,6 +2286,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like a fool, who, without having ascended the Gandhamadana mountains, boasts (of his would-be feat), thou, O son of Kunti, art indulging in a similar bragging, be a man!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2012,6 +2319,13 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without having vanquished in battle the invincible Karna of the Suta race, or Salya, that foremost of persons, or Drona, the first of all mighty warriors and equal unto the lord of Sachi in battle, how canst thou, O Partha, covet for thy kingdom?
+
+He that is a preceptor of both Vedic lore and bowmanship, he that hath crossed both those branches of learning, he that is foremost in battle and imperturbable (as a tower), he whose might knoweth no diminution, that commander of armies, Drona of great effulgence,--him, O Partha, thou wishest in vain to conquer!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2044,6 +2358,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is never heard that the Sumeru peak hath been crushed by the wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मे धनुषि चाचार्यं वेदयोरन्तगं द्वयोः।  
@@ -2070,6 +2389,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yet even the wind will bear away Sumeru, heaven itself will fall down on the earth, the very Yugas will be altered in respect of their course, if what thou hast said unto me becometh true!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2153,6 +2477,13 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What man is there, desirous of life, be it Partha or any body else, who having approached that grinder of foes, would be able to return home with sound body? What person is there, treading upon the earth with his feet, who, encountered by Drona and Bhishma and struck with their arrows, would escape from the battle with life?
+
+Like a frog having its abode in a well, why art thou not able to realise the might of this vast army of the assembled monarchs, invincible, looking like the very celestial host, and protected by these lords of men, as the heavenly host by the gods themselves,--protected that is, by the kings of the East, the West, the South and the North, by the Kamvojas, the Sakas, the Khasas, the Salwas, the Matsyas, the Kurus of the middle country, the Mlechchhas, the Pulindas, the Dravidas, the Andhras, and the Kanchis,--this host of many nations, ready for battle, and resembling the uncrossable current of the Ganga. O thou of little understanding, how canst thou, O fool, venture to fight with me when stationed in the midst of my elephant-host?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं दर्दुरः कूपशयो यथेमां  
@@ -2221,6 +2552,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy inexhaustible quivers, thy car given thee by Agni, and thy celestial banner, O Partha, will all, O Bharata, be tested by us in battle!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षय्याविषुधी चैव अग्निदत्तं च ते रथम्।  
@@ -2240,6 +2576,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fight, O Arjuna, without bragging! Why dost thou indulge in too much boast! Success in battle resulteth from the method in which it is fought. A battle is never gained by bragging.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2272,6 +2613,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O Dhananjaya, acts in this world succeeded in consequence of vauntings, all persons would then have succeeded in their objects, for who is there that is not competent to brag?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदीदं कत्थनाल्लोके सिध्येत् कर्म धनंजय।  
@@ -2293,6 +2639,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I know that thou hast Vasudeva for thy ally. I know that thy Gandiva is full six cubits long.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2341,6 +2692,13 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know that there is no warrior equal to thee. Knowing all this, I retain thy kingdom yet! A man never winneth success in consequence of the attributes of lineage.
+
+It is the Supreme Ordainer alone who by his fiat of will maketh things (hostile) friendly subservient. For these thirteen years, I have enjoyed sovereignty while ye were weeping. I shall continue to rule in the same way, slaying thee with thy kinsmen. Where was thy Gandiva then, when thou wert made slave won at stake?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयोदश समा भुक्तं राज्यं विलपतस्तव।  
@@ -2360,6 +2718,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Where, O Falguni, was Bhima's might then?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2391,6 +2754,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Your deliverance then came neither from Bhimasena, armed with mace, nor from you armed with Gandiva, but from the faultless Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2443,6 +2811,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was she, the daughter to Prishata's house, that delivered you all, sunk in slavery, engaged in occupations worthy only of the low, and working as servitors. I characterised you all as sesame seeds without kernel. That is true. For, did not Partha (some time after) bear a braid when living in Virata's city?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवोचं यत् षण्ढतिलानहं वस्तथ्यमेव तत्।  
@@ -2463,6 +2836,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the cooking apartments of Virata, Bhimasena was fatigued with doing the work of a cook. Even this, O son of Pritha, is (evidence of) my manliness! Flying from an encounter with hips and braids and waist-bands, thyself binding thy hair, wert engaged in teaching the girls to dance?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूदकर्मणि विश्रान्तं विराटस्य महानसे।  
@@ -2482,6 +2860,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is thus that Kshatriyas always inflict punishment on Kshatriyas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2508,6 +2891,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From fear of Vasudeva, or from fear of thyself, O Falguni, I will not give up the kingdom! Fight with Kesava as thy ally! Neither deception, nor conjuror's tricks, nor jugglery, can terrify the armed man addressed for fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भयाद् वासुदेवस्य न चापि तव फाल्गुन।  
@@ -2527,6 +2915,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the other hand, these provoke only his wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2552,6 +2945,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A thousand Vasudevas, a hundred Falgunis, approaching me whose arms and weapons never go for nothing, will surely fly away in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2597,6 +2995,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Encounter Bhishma in combat, or strike the hill with thy head, or cross with the aid of thy two arms alone the vast and deep main!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2644,6 +3047,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards my army, it is a veritable main with Saradwat's son as its large fish, Vivingsati as its huge snake, Bhishma as its current of immeasurable might, Drona as its unconquerable alligator, Karna and Salwa and Salya its fishes and whirlpools, the ruler of the Kamvojas its equine head emitting fire, Vrihadvala its fierce waves, Somadatta's son its whale, Yuyutsu and Durmarshana its waters, Bhagadatta its gale, Srutayus and Hridika's son its gulfs and bays, Dussasana its current, Sushena and Chitrayuda its water-elephants (hippopotamus) and crocodile, Jayadratha its (submarine) rock, Purumitra its depth, and Sakuni its shores! When having plunged into this surging ocean with its inexhaustible waves of weapons, thou wilt, from fatigue, be deprived of senses and have all thy relatives and friends slain, then will repentance possess thy heart!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2697,6 +3105,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then also will thy heart turn away from the thought of ruling the earth, like the heart of a person of impure deeds turning away from (hope of) heaven. Indeed, for thee to win a kingdom to rule is as impossible as for one not possessed of ascetic merit to obtain heaven!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

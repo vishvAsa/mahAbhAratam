@@ -54,6 +54,13 @@ _धृतराष्ट्रने पूछा—_ संजय! शत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Gada-yuddha Parva)
+
+"Dhritarashtra said, 'Thus admonished (by his foes), how, indeed, did that scorcher of enemies, my heroic and royal son, who was wrathful by nature, then behave? He had never before listened to admonitions such as these! He had, again, been treated by all with the respect due to a king!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि संतर्जना तेन श्रुतपूर्वा कथञ्चन।  
@@ -73,6 +80,11 @@ _धृतराष्ट्रने पूछा—_ संजय! शत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, who had formerly grieved to stand in the shade of an umbrella, thinking he had taken another's shelter, he, who could not endure the very effulgence of the sun in consequence of his sensitive pride, how could he endure these words of his foes?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +110,11 @@ _धृतराष्ट्रने पूछा—_ संजय! शत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast, with thy own eyes, O Sanjaya, seen the whole earth, with even her Mlecchas and nomad tribes, depend upon his grace! Rebuked thus at that spot by the sons of Pandu in particular, while lying concealed in such a solitary place after having been deprived of his followers and attendants, alas, what answer did he make unto the Pandavas upon hearing such bitter and repeated taunts from his victorious enemies?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +143,13 @@ _धृतराष्ट्रने पूछा—_ संजय! शत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me everything, O Sanjaya, about it!'
+
+"Sanjaya continued, 'Thus rebuked, O monarch, by Yudhishthira and his brothers, thy royal son, lying within those waters, O king of kings, heard those bitter words and became very miserable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +213,11 @@ _संजयने कहा—_ राजाधिराज! राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Breathing hot and long sighs repeatedly, the king waved his arms again and again, and setting his heart on battle, thus answered, from within the waters, the royal son of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +312,11 @@ _संजयने कहा—_ राजाधिराज! राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Duryodhana said, "Ye Parthas, all of you are possessed of friends, of cars, and of animals! I, however, am alone, cheerless, without a car, and without an animal! Being alone and destitute of weapons, how can I venture to fight on foot, against numerous foes all well-armed and possessed of cars? Do you, however, O Yudhishthira, fight me one at a time! It is not proper that one should in battle fight many endued with courage, especially when that one is without armour, fatigued, afflicted with calamity, exceedingly mangled in his limbs, and destitute of both animals and troops! I do not entertain the least fear, O monarch, of either thee, or Vrikodara, the son of Pritha, or Phalguna, or Vasudeva, or all the Pancalas, or the twins, or Yuyudhana, or all the other troops thou hast!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे त्वत्तो भयं राजन् न च पार्थाद् वृकोदरात्।  
@@ -304,6 +338,11 @@ _संजयने कहा—_ राजाधिराज! राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Standing in battle, alone as I am, I shall resist all of you! The fame, O king, of all righteous men hath righteousness for its basis!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +370,11 @@ _संजयने कहा—_ राजाधिराज! राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I say all this to you, observant of both righteousness and fame! Rising (from this lake), I shall fight all of you in battle!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमुत्थाय सर्वान् वै प्रतियोत्स्यामि संयुगे।  
@@ -351,6 +395,11 @@ _संजयने कहा—_ राजाधिराज! राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the year that gradually meets all the seasons, I shall meet all of you in fight!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +433,11 @@ _संजयने कहा—_ राजाधिराज! राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wait, ye Pandavas! Like the sun destroying by his energy the light of all stars at dawn, I shall today, though weaponless and carless, destroy all of you possessed of cars and steeds! Today I shall free myself from the debt I owe to the many illustrious Kshatriyas (that have fallen for me), to Bahlika and Drona and Bhishma and the high-souled Karna, to the heroic Jayadratha and Bhagadatta, to Shalya the ruler of the Madras and Bhurishrava, to my sons, O chief of Bharata's race, and Shakuni the son of Subala, to all my friends and well-wishers and kinsmen! Today I shall free myself from that debt by slaying thee with thy brothers!" With these words, the (Kuru) king ceased speaking.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +482,11 @@ _संजयने कहा—_ राजाधिराज! राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"'Yudhishthira said, "By good luck, O Suyodhana, thou knowest the duties of a Kshatriya! By good luck, O thou of mighty arms, thy heart inclineth to battle! By good luck, thou art a hero, O thou of Kuru's race, and, by good luck, thou art conversant with battle, since, single-handed, thou wishest to meet all of us in battle! Fight any one of us, taking whatever weapon thou likest!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +545,11 @@ _युधिष्ठिर बोले—_ सुयोधन! सौभा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of us will stand as spectators here!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +614,11 @@ _दुर्योधन बोला—_ राजन्! यदि ऐसी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I grant thee also, O hero, this (other) wish of thy heart, that if thou slayest any of us, thou shalt then become king!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्तैकं भवतामेकः शक्यं मां योऽभिमन्यते ॥ २८ ॥  
@@ -575,6 +644,11 @@ _दुर्योधन बोला—_ राजन्! यदि ऐसी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Otherwise, slain by us, go to heaven!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +676,11 @@ _दुर्योधन बोला—_ राजन्! यदि ऐसी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Duryodhana said, "A brave man as thou art, if thou grantest me the option of fighting only one of you, this mace that I hold in my hand is the weapon that I select! Let any one amongst you who thinks that he will be my match come forward and fight with me on foot, armed with mace! Many wonderful single combats have occurred on cars! Let this one great and wonderful combat with the mace happen today! Men (while fighting) desire to change weapons. Let the manner of the fight be changed today, with thy permission!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्राणामपि पर्यायं कर्तुमिच्छन्ति मानवाः ॥ ३० ॥  
@@ -628,6 +707,11 @@ _दुर्योधन बोला—_ राजन्! यदि ऐसी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, I shall, with my mace, vanquish thee today with all thy younger brothers, as also all the Pancalas and the Srinjayas and all the other troops thou still hast! I do not cherish the least fear, O Yudhishthira, of even Shakra himself!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -664,6 +748,11 @@ _दुर्योधन बोला—_ राजन्! यदि ऐसी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"'Yudhishthira said, "Rise, rise, O son of Gandhari, and fight me, Suyodhana! Alone as thou art, fight us, encountering one at a time, thou of great might, armed with thy mace! Be a man, O son of Gandhari, and fight with good care! Today thou shalt have to lay down thy life even if Indra becomes thy ally!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +801,11 @@ _संजय कहते हैं—_ राजन्! युधिष्ठ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'That tiger among men, thy son, could not bear these words of Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथासौ वाक्प्रतोदेन तुद्यमानः पुनः पुनः।  
@@ -759,6 +853,11 @@ _संजय कहते हैं—_ राजन्! युधिष्ठ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He breathed long and heavy sighs from within the water like a mighty snake from within its hole. Struck repeatedly with such wordy goads, he could not endure it at all, like a horse of high breed that cannot endure the whip.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -812,6 +911,11 @@ _संजय कहते हैं—_ राजन्! युधिष्ठ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Agitating the waters with great force, that valiant warrior rose like a prince of elephants from within the lake, breathing heavily in rage, and armed with his heavy mace that was endued with the strength of adamant and decked with gold. Piercing the solidified waters, thy son rose, shouldering his mace of iron, like the sun himself scorching everything with his rays. Endued with great strength, thy son, possessed of great intelligence, began to handle his heavy mace made of iron and equipped with a sling.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदाहस्तं तु तं दृष्ट्वा सशृङ्गमिव पर्वतम् ॥ ४० ॥  
@@ -838,6 +942,11 @@ _संजय कहते हैं—_ राजन्! युधिष्ठ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him armed with mace and resembling a crested mountain or the trident-wielding Rudra himself casting angry glances on living creatures, they observed that Bharata chief shedding an effulgence around like the scorching sun himself in the sky. Indeed, all creatures then regarded that mighty-armed chastiser of foes, as he stood shouldering his mace after rising from the waters, looking like the Destroyer himself armed with his bludgeon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -868,6 +977,11 @@ _संजय कहते हैं—_ राजन्! युधिष्ठ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, all the Pancalas then saw thy royal son to look like the thunder-wielding Shakra or the trident-bearing Hara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वज्रहस्तं यथा शक्रं शूलहस्तं यथा हरम्।  
@@ -893,6 +1007,11 @@ _संजय कहते हैं—_ राजन्! युधिष्ठ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing him, however, rise from within the waters, all the Pancalas and the Pandavas began to rejoice and seize each other's hands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -920,6 +1039,11 @@ _संजय कहते हैं—_ राजन्! युधिष्ठ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy son Duryodhana regarded that action of the spectators to be an insult directed towards him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवहासं तु तं मत्वा पुत्रो दुर्योधनस्तव।  
@@ -946,6 +1070,11 @@ _संजय कहते हैं—_ राजन्! युधिष्ठ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rolling his eyes in wrath, and as if burning the Pandavas with his glances, and contracting his brow into three furrows, and repeatedly biting his nether lip, he addressed the Pandavas with Keshava in their midst, saying, "You Pandavas, you shall have to bear the fruit of these taunts!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिशिखां भ्रुकुटीं कृत्वा संदष्टदशनच्छदः।  
@@ -970,6 +1099,11 @@ _संजय कहते हैं—_ राजन्! युधिष्ठ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slain by me today, you shall, with the Pancalas, have to repair to the abode of Yama!"'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -996,6 +1130,13 @@ _दुर्योधन बोला—_ पांचालो और पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Rising from the water, thy son Duryodhana stood there, armed with mace, and with limbs bathed in blood. Covered with blood and drenched with water, his body then looked like a mountain shedding water from within. As he stood armed with mace, the Pandavas regarded him to be the angry son of Surya himself armed with the bludgeon called Kinkara. With voice deep as that of the clouds or of a bull roaring in joy, Duryodhana then, of great prowess, armed with his mace, summoned the Parthas to battle.'
+
+"'Duryodhana said, "You will have, O Yudhishthira, to encounter me one at a time!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थितश्च जलात् तस्मात् पुत्रो दुर्योधनस्तव।  
@@ -1016,6 +1157,11 @@ _संजय कहते हैं—_ राजन्! आपका पुत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is not proper, that one hero should fight with many at the same time, especially when that single warrior is divested of armour, fatigued with exertion, covered with water, exceedingly mangled in limbs, and without cars, animals and troops!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य शोणितदिग्धस्य सलिलेन समुक्षितम्।  
@@ -1035,6 +1181,11 @@ _संजय कहते हैं—_ राजन्! आपका पुत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the gods in heaven behold me fight single-handed destitute of all equipment and deprived of even armour and weapons!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1087,6 +1238,11 @@ _संजय कहते हैं—_ राजन्! आपका पुत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall certainly fight all of you!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकैकेन च मां यूयामासीदत युधिष्ठिर।  
@@ -1134,6 +1290,11 @@ _दुर्योधन बोला—_ युधिष्ठिर! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shalt be judge, as thou hast the necessary qualifications, of the propriety and impropriety of everything!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवश्यमेव योद्धव्यं सर्वैरेव मया सह।  
@@ -1159,6 +1320,11 @@ _दुर्योधन बोला—_ युधिष्ठिर! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Yudhishthira said, "How is it, O Duryodhana, that thou hadst not this knowledge when many great car-warriors, uniting together, slew Abhimanyu in battle?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा भूदियं तव प्रज्ञा कथमेवं सुयोधन।  
@@ -1179,6 +1345,11 @@ _युधिष्ठिरने कहा—_ सुयोधन! जब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kshatriya duties are exceedingly cruel, unmindful of all considerations, and without the least compassion! Otherwise, how could you slay Abhimanyu under those circumstances? All of you were acquainted with righteousness! All of you were heroes! All of you were prepared to lay down your lives in battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1213,6 +1384,11 @@ _युधिष्ठिरने कहा—_ सुयोधन! जब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The high end declared for those that fight righteously is the attainment of the regions of Shakra! If this be your duty, that one should never be slain by many, why is it then that Abhimanyu was slain by many, acting in accord with thy counsels?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यायेन युध्यतां प्रोक्ता शक्रलोकगतिः परा ॥ ५७ ॥  
@@ -1242,6 +1418,11 @@ _युधिष्ठिरने कहा—_ सुयोधन! जब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All creatures, when in difficulty forget considerations of virtue. They then view the gates of the other world to be closed. Put on armour, O hero, and bind thy locks!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वो विमृशते जन्तुः कृच्छ्रस्थो धर्मदर्शनम्।  
@@ -1261,6 +1442,11 @@ _युधिष्ठिरने कहा—_ सुयोधन! जब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Take everything else, O Bharata, of which thou standest in need!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1365,6 +1551,13 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This another wish of thine, O hero, I grant thee in addition, that if thou canst slay him amongst the five Pandavas with whom thou wishest an encounter, thou shalt then be king! Otherwise, slain (by him), thou shalt proceed to heaven! Except thy life, O hero, tell us what boon we may grant thee."
+
+"Sanjaya continued, 'Then thy son, O king, cased his body with armour made of gold, and put on a beautiful head-gear adorned with pure gold. Clad in bright armour of gold, he put on that head-gear. Indeed, O king, thy son then looked resplendent like a golden cliff. Clad in mail, armed with mace, and accoutred with other equipments, thy son Duryodhana then, O king, standing on the field of battle, addressed all the Pandavas, saying, 'Amongst you (five) brothers, let any one fight me, armed with mace!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संनद्धः सगदो राजन् सज्जः संग्राममूर्धनि।  
@@ -1385,6 +1578,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards myself, I am willing to fight either Sahadeva, or Bhima, or Nakula, or Phalguna, or thee today, O bull of Bharata's race!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1413,6 +1611,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accorded an encounter, I will fight any one amongst you and will certainly gain the victory on the field!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1443,6 +1646,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Today I will reach the end of these hostilities that is difficult to reach, with the aid, O tiger among men, of my mace wrapped with cloth of gold. I think, there is none to be my match in an encounter with the mace! With my mace I shall slay all of you one after another! Amongst all of you there is no one who is competent to fight fairly with me! It is not proper for me to speak such words of pride with respect to my own self!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदायुद्धे न मे कश्चित् सदृशोऽस्तीति चिन्तये।  
@@ -1463,6 +1671,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall, however, make these words of mine true in your presence! Within this very hour, these words will become either true or false! Let him amongst you take up the mace that will fight with me!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

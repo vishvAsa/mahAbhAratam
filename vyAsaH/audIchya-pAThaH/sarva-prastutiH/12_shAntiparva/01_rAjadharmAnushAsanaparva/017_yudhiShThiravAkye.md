@@ -31,6 +31,11 @@ title_full = "017 युधिष्ठिरद्वारा भीमकी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Discontent, heedless attachment to earthly goods, the absence of tranquillity, might, folly, vanity, and anxiety,--affected by these sins, O Bhima, thou covetest sovereignty. Freed from desire, prevailing over joy and grief and attaining to tranquillity, strive thou to be happy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंतोषः प्रमादश्च मदो रागोऽप्रशान्तता।  
@@ -89,6 +94,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That peerless monarch who will govern this unbounded earth, will have but one stomach. Why dost thou then applaud this course of life?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाह्ना पूरयितुं शक्यां न मासैर्भरतर्षभ।  
@@ -108,6 +118,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One's desires, O bull of Bharata's race, are incapable of being filled in a day, or in many months.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +180,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desire, which is incapable of gratification, cannot, indeed, be fitted in course of one's whole life. Fire, when fed with fuel, blazeth forth; when not so fed, it is extinguished. Do thou, therefore, extinguish with little food the fire in thy stomach when it appears. He that is bereft of wisdom seeks much food for his stomach. Conquer thy stomach first. (Thou shalt then be able to conquer the Earth). The earth being conquered, that which is for thy permanent good will then be won by thee. Thou applaudest desires and enjoyments and prosperity. They, however, that have renounced all enjoyments and reduced their bodies by penances, attain to regions of beatitude.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानुषान् कामभोगांस्त्वमैश्वर्यं च प्रशंससि।  
@@ -189,6 +209,13 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The acquisition and preservation of kingdom is attended with both righteousness and unrighteousness. The desire for them exists in thee. Free thyself, however, from thy great burthens, and adopt renunciation. The tiger, for filling one stomach of his, slaughters many animals.
+
+Other animals destitute of strength and moved by covetousness live upon the tiger's prey.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +267,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If kings, accepting earthly possessions, practise renunciation, they can never have contentment. Behold the loss of understanding that is noticeable in them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषयान् प्रतिसंगृह्य संन्यासं कुरुते यतिः।  
@@ -270,6 +302,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As a matter of fact, however, they who subsist on leaves of trees, or use two stones only or their teeth alone for husking their grain, or live upon water only or air alone, succeed in conquering hell. That king who rules this wide unbounded earth, and that person who regards gold and pebbles equally, amongst these two, the latter is said to have attained the object of his life and not the former.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +353,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Depending, therefore, upon that which is the eternal refuge of joy both here and hereafter, cease thou to act and hope with respect to thy wishes and cease to bear attachment to them. They that have given up desire and enjoyment have never to grieve. Thou, however, grievest for enjoyments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संकल्पेषु निरारम्भो निराशो निर्ममो भव।  
@@ -361,6 +403,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Discarding desire and enjoyment, thou mayst succeed in liberating thyself from false speech. There are two well-known paths (for us), viz., the path of the Pitris and the path of the gods. They that perform sacrifices go by the Pitri-path, while they that are for salvation, go by the god-path.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पन्थानौ पितृयानश्च देवयानश्च विश्रुतौ।  
@@ -386,6 +433,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By penances, by Brahmacharya, by study (of the Vedas), the great Rishis, casting off their bodies, proceeded to regions that are above the power of Death. Worldly enjoyments have been styled as bonds, They have also been called Action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा ब्रह्मचर्येण स्वाध्यायेन महर्षयः।  
@@ -405,6 +457,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Liberated from those two sins (viz., bonds and action), one attains to the highest end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +487,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Mention is made of a verse sung (of old) by Janaka who was freed from the pairs of opposites, liberated from desire and enjoyments, and observant of the religion of Moksha. That verse runs thus: 'My treasures are immense, yet I have nothing!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +524,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If again the whole of Mithila were burnt and reduced to ashes, nothing of mine will be burnt!' As a person on the hill-top looketh down upon men on the plain below, so he that has got up on the top of the mansion of knowledge, seeth people grieving for things that do not call for grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्तं बत मे वित्तं यस्य मे नास्ति किंचन।  
@@ -481,6 +548,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, however, that is of foolish understanding, does not see this. He who, casting his eyes on visible things, really seeth them, is said to have eyes and understanding. The faculty called understanding is so called because of the knowledge and comprehension it gives of unknown and incomprehensible things.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +585,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who is acquainted with the words of persons that are learned, that are of cleansed souls, and that have attained to a state of Brahma, succeeds in obtaining great honours.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृश्यं पश्यति यः पश्यन् स चक्षुष्मान्‌ स बुद्धिमान्।  
@@ -544,6 +621,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When one seeth creatures of infinite diversity to be all one and the same and to be but diversified emanations from the same essence, one is then said to have attained Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु वाचं विजानाति बहुमानमियात् स वै।  
@@ -569,6 +651,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those who reach this high state of culture attain to that supreme and blissful end, and not they who are without knowledge, or they who are of little and narrow souls, or they who are bereft of understanding, or they who are without penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा भूतपृथग्भावमेकस्थमनुपश्यति ।  
@@ -593,6 +680,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, everything rests on the (cultivated) understanding!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "156 दुर्योधनके द्वारा भीष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, Dhritarashtra's son, accompanied by all the kings, then addressed Bhishma, son of Santanu, and with joined hands said these words, 'Without a commander, even a mighty army is routed in battle like a swarm of ants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शान्तनवं भीष्मं प्राञ्जलिर्धृतराष्ट्रजः।  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The intelligence of two persons can never agree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Different commanders, again, are jealous of one another as regards their prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयते च महाप्राज्ञ हैहयानमितौजसः।  
@@ -120,6 +135,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of great wisdom, it is heard (by us) that (once on a time) the Brahmanas, raising a standard of Kusa grass, encountered in battle the Kshatriyas of the Haihaya clan endued with immeasurable energy. O grandsire, the Vaisyas and the Sudras followed the Brahmanas, so that all the three orders were on one side, while those bulls among the Kshatriyas were alone on the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानभ्ययुस्तदा वैश्याः शूद्राश्चैव पितामह।  
@@ -139,6 +159,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the battles, however, that ensued, the three orders repeatedly broke, while the Kshatriyas, though alone, vanquished large army that was opposed to them. Then those best of Brahmanas enquired of the Kshatriyas themselves (as to the cause of this).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O grandsire, those that were virtuous among the Kshatriyas returned the true answer to the enquirers, saying, 'In battle we obey the orders of one person endued with great intelligence, while ye are disunited from one another and act according to your individual understanding.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते क्षत्रियानेव पप्रच्छुर्द्विजसत्तमाः ।  
@@ -179,6 +209,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmanas then appointed one amongst themselves as their commander, who was brave and conversant with the ways of policy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +235,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they then succeeded in vanquishing the Kshatriyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते ब्राह्मणाश्चक्रुरेकं सेनापतिं द्विजम्।  
@@ -220,6 +260,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus people always conquer their foes in battle who appoint a skilled, brave, and sinless commander, observing the good of the forces under him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ये कुशलं शूरं हितेप्सितमकल्मषम्।  
@@ -239,6 +284,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards thee, thou art equal to Usanas himself, and always seekest my good. Incapable of being slain, thou art, again devoted to virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +317,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Be thou, therefore, our commander. Like the sun among all luminaries, like the moon unto all delicious herbs, like Kuvera among the Yakshas, like Vasava among the gods, like Meru among mountains, Suparna among the birds, Kumara among the gods, Havyavaha among Vasus, thou art amongst ourselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रश्मिवतामिवादित्यो वीरुधामिव चन्द्रमाः ।  
@@ -294,6 +349,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like the gods protected by Sakra, ourselves, protected by thee, will assuredly become invincible by the very gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवता हि वंय गुप्ताः शक्रेणेव दिवौकसः।  
@@ -319,6 +379,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like Agni's son (Kumara) at the head of the gods, march thou at our head, and let us follow thee like calves following the lead of a mighty bull.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +415,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'O mighty-armed one, it is even so, 'O Bharata, as thou sayest. But the Pandavas are as dear to me as ye yourselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाबाहो यथा वदसि भारत।  
@@ -369,6 +439,11 @@ _भीष्मने कहा—_ भारत! तुम जैसा कह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O king, I should certainly seek their good as well, although I shall certainly fight for thee, having given thee a pledge (before) to that effect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +465,11 @@ _भीष्मने कहा—_ भारत! तुम जैसा कह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not see the warrior on earth that is equal to me, except that tiger among men, Dhananjaya, the son of Kunti. Endued with great intelligence, he is conversant with innumerable celestial weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु पश्यामि योद्धारमात्मनः सदृशं भुवि।  
@@ -409,6 +489,11 @@ _भीष्मने कहा—_ भारत! तुम जैसा कह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That son of Pandu, however, will never fight with me openly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +519,11 @@ _भीष्मने कहा—_ भारत! तुम जैसा कह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With the power of my weapons, I can, in a trice, destroy this universe consisting of gods, Asuras, Rakshasas, and human beings. The sons of Pandu, however, O king, are incapable of being exterminated by me. I shall, therefore, slay every day ten thousand warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +574,11 @@ _भीष्मने कहा—_ भारत! तुम जैसा कह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, indeed, they do not slay me in battle first, I will continue to slaughter their forces thus. There is another understanding on which I may willingly become the commander of thy forces. It behoveth thee to listen to that. O lord of earth, either Karna should fight first, or I will fight first.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेनापतिस्त्वहं राजन् समये नापरेण ते।  
@@ -503,6 +598,11 @@ _भीष्मने कहा—_ भारत! तुम जैसा कह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Suta's son always boasts of his prowess in battle, comparing it with mine.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +629,11 @@ _भीष्मने कहा—_ भारत! तुम जैसा कह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Karna said, 'As long as Ganga's son liveth, O king, I shall never fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं जीवति गाङ्गेये राजन् योत्स्ये कथंचन।  
@@ -554,6 +659,13 @@ _कर्ण बोला—_ राजन्! मैं गंगानन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After Bhishma is slain, I shall fight with the wielder of Gandiva.'
+
+"Vaisampayana continued, 'After this, Dhritarashtra's son duly made Bhishma the commander of his force, distributing large presents. And after, his installation in the command, he blazed forth with beauty. And at the king's behest, musicians cheerfully played upon drums and blew conchs by hundreds and thousands. And numerous leonine roars were sent forth and all the animals in the camp uttered their cries together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सेनापतिं चक्रे विधिवद् भूरिदक्षिणम्।  
@@ -573,6 +685,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And although the sky was cloudless, a bloody shower fell and made the ground miry.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,6 +731,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And fierce whirl-winds, and earthquakes, and roars of elephants, occurring, depressed the hearts of all the warriors. Incorporeal voices and flashes of meteoric falls were heard and seen in the welkin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्घाताः पृथिवीकम्पा गजबृंहितनिःस्वनाः ।  
@@ -639,6 +761,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And jackals, howling fiercely, foreboded great calamity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाचश्चाप्यशरीरिण्यो दिवश्चोल्काः प्रपेदिरे ।  
@@ -658,6 +785,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, these and a hundred other kinds of fierce portents made their appearance when the king installed Ganga's son in the command of his troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,6 +820,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after making Bhishma--that grinder of hostile hosts--his general, and having also caused by abundant gifts of kine and gold to the Brahmanas to pronounce benedictions on him, and glorified by those benedictions, and surrounded by his troops, and with Ganga's son in the van, and accompanied by his brothers, Duryodhana marched to Kurukshetra with his large host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सेनापतिं कृत्वा भीष्मं परबलार्दनम्।  
@@ -711,6 +848,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Kuru king, going over the plain with Karna in his company, caused his camp to be measured out on a level part, O monarch, of that plain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिक्रम्य कुरुक्षेत्रं कर्णेन सह कौरवः।  
@@ -730,6 +872,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the camp, pitched on a delightful and fertile spot abounding with grass and fuel, shone like Hastinapura itself.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

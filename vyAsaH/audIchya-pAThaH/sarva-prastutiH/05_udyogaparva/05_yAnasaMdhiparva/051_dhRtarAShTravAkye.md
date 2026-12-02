@@ -79,6 +79,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'All these named by thee are, indeed, endued with great courage, but all of them together are equal to Bhima singly. My fear, O child, from the wrathful Bhima is, indeed, very great, like that of fat deer from an enraged tiger. I pass all my nights in sleeplessness, breathing deep and hot sighs afraid of Vrikodara, O child, like an animal of any other species afraid of the lion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जागर्मि रात्रयः सर्वा दीर्घमुष्णं च निःश्वसन्।  
@@ -98,6 +103,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of mighty arms, and in energy equal unto Sakra himself, I see not in this whole army even one that can withstand him in battle. Exceedingly wrathful and determined in animosity, that son of Kunti and Pandu smileth not even in jest, is mad with rage, casteth his glances obliquely, and speaketh in a voice of thunder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +154,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of great impetuosity and great courage, of long arms and great might, he will not, in battle, leave even one of my foolish sons alive.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महावेगो महोत्साहो महाबाहुर्महाबलः ।  
@@ -163,6 +178,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Vrikodara, that bull among the Kurus, whirling his mace in battle, will, like a second Yama mace in hand slay all my sons who are afflicted by a heavy calamity. Even now I see that terrible mace of his, with eight sides made of steel, and adorned with gold, uplifted like a Brahmana's curse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +214,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As a lion of mighty strength among a flock of deer, Bhima will range among my troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +285,13 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He only (amongst his brothers) always displayed his strength cruelly towards my sons. Eating voraciously, and endued with great impetuosity, from his very childhood he hath been behaving inimically towards my children.
+
+My heart trembleth (to remember) that even in their childhood, Duryodhana and other sons of mine, while fighting with him (sportively) were always ground down by the elephant-like Bhima. Alas, my sons have always been oppressed by his might, and it is that Bhima of terrible prowess that hath been the cause of this rupture.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्वेपते मे हृदयं ये मे दुर्योधनादयः।  
@@ -300,6 +332,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even now I behold Bhima, mad with rage, fighting in the very van, and devouring the whole of my host consisting of men, elephants, and steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रसमानमनीकानि नरवारणवाजिनाम् ।  
@@ -326,6 +363,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Equal unto Drona and Arjuna in weapons, his speed equal unto the velocity of the wind, and in wrath like unto Maheswara himself, who is there, O Sanjaya, that would slay that wrathful and terrible hero in battle?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रे द्रोणार्जुनसमं वायुवेगसमं जवे।  
@@ -346,6 +388,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I think it to be a great gain that my sons were not even then slain by that slayer of enemies who is endued with such energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +421,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How can a human being withstand the impetuosity of that warrior in battle who slew Yakshas and Rakshasas of terrible might before?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन भीमबला यक्षा राक्षसाश्च पुरा हताः ॥ १६ ॥  
@@ -400,6 +452,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Sanjaya, even in his childhood he was never completely under my control. Injured by my wicked sons, how can that son of Pandu come under my control now? Cruel and extremely wrathful, he would break but not bend.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स जातु वशे तस्थौ मम बाल्येऽपि संजय॥१७॥  
@@ -425,6 +482,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of oblique glances and contracted eye-brows, how can he be induced to remain quiet?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +519,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with heroism, of incomparable might and fair complexion, tall like a palmyra tree, and in height taller than Arjuna by the span of the thumb, the second son of Pandu surpasseth the very steeds in swiftness, and elephants in strength, speaketh in indistinct accents, and possesseth eyes having the hue of honey.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +564,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards form and might, even such was he in his very boyhood, as I truly heard long before from the lips of Vyasa!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +621,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Terrible and possessed of cruel might, when angry he will destroy in battle with his iron-mace cars and elephants and men and horses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षी नित्यसंरब्धो भीमः प्रहरतां वरः।  
@@ -568,6 +645,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By acting against his wishes, that foremost of smiters who is ever wrathful and furious, hath before been, O child, insulted by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +702,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, how will my sons bear that mace of his which is straight, made of steel, thick, of beautiful sides, adorned with gold, capable of slaying a hundred, and producing a terrible sound when hurled at the foe? Alas, O child, my foolish sons are desirous of crossing that inaccessible ocean constituted by Bhima, which is really shoreless, without a raft on it, immeasurable in depth, and full of currents impetuous as the course of arrows. Fools in reality though boasting of their wisdom, alas, my children do not listen to me even though I cry out. Beholding only the honey they do not see the terrible fall that is before them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोशतो मे न शृण्वन्ति बालाः पण्डितमानिनः।  
@@ -660,6 +747,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that will rush to battle with Death himself in that human shape, are certainly doomed to destruction by the Supreme Ordainer, like animals within the lion's view.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैक्यां तात चतुष्किष्कुं षडस्रिममितौजसम्।  
@@ -689,6 +781,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Full four cubits in length, endued with six sides and great might, and having also a deadly touch, when he will hurl his mace from' the sting, how shall my sons, O child, bear its impetus?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदां भ्रामयतस्तस्य भिन्दतो हस्तिमस्तकान्।  
@@ -712,6 +809,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whirling his mace and breaking therewith the heads of (hostile) elephants, licking with his tongue the corners of his mouth and drawing long breaths, when he will rush with loud roars against mighty elephants, returning the yells of those infuriated beasts that might rush against him, and when entering the close array of cars he will slay, after taking proper aim, the chief warriors before him, what mortal of my party will escape from him looking like a blazing flame? Crushing my forces and cutting a passage through them, that mighty armed hero, dancing with mace in hand, will exhibit the scene, witnessed during the universal Dissolution at the end of a Yuga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -738,6 +840,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like an infuriated elephant crushing trees adorned with flowers, Vrikodara, in battle will, furiously penetrate the ranks of my sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभिन्न इव मातङ्गः प्रभञ्जन् पुष्पितान् द्रुमान्।  
@@ -759,6 +866,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Depriving my warriors of their cars, drivers, steeds, and flag-staff, and afflicting all warriors fighting from cars and the backs of elephants, that tiger among men will, O Sanjaya, like the impetuous current of Ganga throwing down diverse trees standing on its banks, crush in battle the troops of my sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -787,6 +899,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, O Sanjaya, afflicted by the fear of Bhimasena, my sons and their dependents and all the allied kings will fly in different directions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिशो नूनं गमिष्यन्ति भीमसेनभयार्दिताः।  
@@ -808,6 +925,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was this Bhima who, having entered of old, with Vasudeva's aid, the innermost apartments of Jarasandha, overthrew that king endued with great energy; that lord of Magadha, the mighty Jarasandha, having fully brought under his subjection the goddess Earth, oppressed her by his energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -831,6 +953,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That the Kauravas in consequence of Bhishma's prowess, and the Andhakas and the Vrishnis in consequence of their policy, could not be subjugated by him was due only to their good fortune.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मप्रतापात् कुरवो नयेनान्धकवृष्णयः ।  
@@ -850,6 +977,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What could be more wonderful than that the heroic son of Pandu, of mighty arms and without any weapons, having approached that king, slew him in a trice?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -871,6 +1003,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a venomous snake, whose poison hath accumulated for years, Bhima will, O Sanjaya, vomit in battle the poison of his wrath upon my sons!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्घकालसमासक्तं विषमाशीविषो यथा ।  
@@ -890,6 +1027,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the foremost of the celestials, the great Indra, smiting the Danavas with his thunderbolt, Bhimasena will, mace in hand, slay all my sons!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -911,6 +1053,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Incapable of being withstood or resisted, of fierce impetus and powers, and with eyes of a coppery hue, I behold even now that Vrikodara failing upon my sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविषह्यमनावार्यं तीव्रवेगपराक्रमम् ।  
@@ -930,6 +1077,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without mace or bow, without car or coat of mail, fighting with his bare arms only, what man is there that can stand before him?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -955,6 +1107,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhishma, that regenerate Drona, and Kripa the son of Saradwat,--these are as much acquainted as I myself with the energy of the intelligent Bhima.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1000,6 +1157,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Acquainted with the practice of those that are noble, and desirous of death in battle, these bulls among men will take their stand in the van of our army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1071,6 +1233,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Destiny is everywhere powerful, especially in the case of a male person, for beholding the victory of the Pandavas in battle, I do not yet restrain my sons. These mighty bowmen of mine, desirous of treading in that ancient track leading up to heaven, will lay down their lives in battle, taking care, however, of earthly fame. O child, my sons are the same to these mighty bowmen as the Pandavas are to them, for all of them are grandsons of Bhishma and disciples of Drona and Kripa. O Sanjaya, the little acceptable services that we have been able to do unto these three venerable ones, will certainly be repaid by them owing to their own noble dispositions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदस्मदाश्रयं किंचिद् दत्तमिष्टं च संजय।  
@@ -1102,6 +1269,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is said that death in battle of a Kshatriya, who hath taken up arms and desireth to observe Kshatriya practices is, indeed, both good and meritorious. I weep, however, for all those that will fight against the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आददानस्य शस्त्रं हि क्षत्रधर्मं परीप्सतः।  
@@ -1121,6 +1293,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That very danger hath now come which was foreseen by Vidura at the outset.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1146,6 +1323,13 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It seems, O Sanjaya, that wisdom is incapable of dispelling woe; on the other hand, it is overwhelming woe that dispelleth wisdom.
+
+When the very sages, that are emancipated from all worldly concerns and that behold, standing aloof, all the affairs of the universe, are affected by prosperity and adversity, what wonder is there that I should grieve, I who have my affections fixed on a thousand things such as sons, kingdom, wives, grandsons, and relatives?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1197,6 +1381,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What good can possibly be in store for me on the accession of such a frightful danger?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं पुनर्मोहमासक्तस्तत्र तत्र सहस्रधा।  
@@ -1216,6 +1405,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reflecting on every circumstance, I see the certain destruction of the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1242,6 +1436,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That match at dice seems to be the cause of this great danger of the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्यूतप्रमुखमाभाति कुरूणां व्यसनं महत्।  
@@ -1261,6 +1460,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, this sin was committed from temptation by foolish Duryodhana, desirous of wealth; I believe all this to be the untoward effect of ever-fleeting Time that bringeth on everything. Tied to the wheel of Time, like its periphery, I am not capable of flying away from it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1287,6 +1491,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me, O Sanjaya, where shall I go? What shall I do, and, how shall I do it? These foolish Kauravas will all be destroyed, their Time having come.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंनु कुर्यां कथं कुर्यां क्व नु गच्छामि संजय।  
@@ -1306,6 +1515,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Helplessly I shall have to hear the wailing of women when my hundred sons will all be slain. Oh, how may death come upon me?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1328,6 +1542,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As a blazing fire in the summer season., when urged by the wind, consumeth dry grass, so will Bhima, mace in hand, and united with Arjuna, slay all on my side!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -88,6 +88,11 @@ _युधिष्ठिरने कहा—_ शकुने! तुमन�
 
 साष्टपलशतं सुवर्णानां निष्कः भाण्डिन्यो मञ्जूषाः कुण्डिन्य इति पाठे कुण्डिन्यः पात्रविशेषाः । भरिताः पूरिताः । हिरण्यं धनम् । जातरूपम् अकुप्यं स्वर्णरौप्यात्मकम् ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इमे निष्कसहस्रस्य इत्यत्र भरितं अयुतं यथा भवति तथा निष्कसहस्रस्य कुम्भिनः निष्कसहस्रक्रयार्हकुम्भवन्तः इमे अर्थाः । अयुतायुतद्रव्यपरिपूर्णबहुसङ्ख्याकसौवर्णकुम्भान्तःस्थापिताः इति यावत् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +162,11 @@ _युधिष्ठिरने कहा—_ यह जो परमान�
 
 कुररः पक्षिविशेषस्तेनतुल्यप्रभाः कुररच्छायाः । कुमुदछाया इतिपाठान्तरम् । एषां पदात् भूमौ न्यस्तात् भूमिमुपस्पृशन् भूचरः न मुच्येत अतिदूरस्थोऽपि भूचर एषां पादाक्रान्त एव भवतीत्यर्थः । येन मुच्यन्ते पदाभूमिमुपस्पृशन्निति पाठे उपस्पृशन्नित्येकत्वमार्षं भूचराः येन मुच्यन्ते अतिक्रम्यन्ते इत्यर्थः ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वहन्ति नैषा मुच्येत इत्यत्र एते हयाः यदा भूमिं रणभूमिं पदा उपास्पृशन्, तदा एषा भूमिः पदात् न मुच्येत । रणभूमिं परित्यज्य पलायनं न कुर्वन्तीति भावः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +181,17 @@ _युधिष्ठिरने कहा—_ यह जो परमान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira said,--"Thou hast won this stake of me by unfair means. But be not so proud, O Sakuni. Let us play staking thousands upon thousands. I have many beautiful jars each full of a thousand Nishkas in my treasury, inexhaustible gold, and much silver and other minerals. This, O king, is the wealth with which I will stake with thee!'"
+
+Vaisampayana continued,--"Thus addressed, Sakuni said unto the chief of the perpetuators of the Kuru race, the eldest of the sons of Pandu, king Yudhishthira, of glory incapable of sustaining any diminution. 'Lo, I have won!'"
+
+Yudhishthira said,--'This my sacred and victorious and royal car which gladdeneth the heart and hath carried us hither, which is equal unto a thousand cars, which is of symmetrical proportions and covered with tiger-skin, and furnished with excellent wheels and flag-staffs which is handsome, and decked with strings of little bells, whose clatter is even like the roar of the clouds or of the ocean, and which is drawn by eight noble steeds known all over the kingdom and which are white as the moon-beam and from whose hoofs no terrestrial creature can escape--this, O king, is my wealth with which I will stake with thee!'"
+
+Vaisampayana continued,--"Hearing these words, Sakuni ready with the dice, and adopting unfair means, said unto Yudhishthira, 'Lo, I have won!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +223,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said,--'I have a hundred thousand serving-girls, all young, and decked with golden bracelets on their wrists and upper arms, and with nishkas round their necks and other ornaments, adorned with costly garlands and attired in rich robes, daubed with the sandal paste, wearing jewels and gold, and well-skilled in the four and sixty elegant arts, especially versed in dancing and singing, and who wait upon and serve at my command the celestials, the Snataka Brahmanas, and kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं दासीसहस्राणि तरुण्यो हेमभद्रिकाः।  
@@ -225,6 +251,11 @@ _युधिष्ठिरने कहा—_ मेरे पास एक �
 चतुःषष्टिषु कलासु विशारदाः कलानामानि तु श्रीमद्भागवतदशमस्कन्धटीकायां श्रीधरस्वामिभिर्दर्शितानि ॥९॥
 
 स्नातकादीनाम् अनुसेवां पादप्रक्षालनादिरूपां सेवामनुपश्चात् चरन्ति परिचरन्ति साम गीतिः प्रीत्युत्पादनं वा ॥१०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कम्बुकेयूर इत्यत्र कम्बुः कञ्चुकः ।
 </details>
 </details>
 
@@ -288,6 +319,11 @@ _युधिष्ठिरने कहा—_ दासियोंकी त
 
 प्रावारवसनाः पट्टाम्बराच्छादनाः ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रदक्षिणानुलोमा इत्यत्र प्रदक्षिणानुलोमाः प्रकृष्टानि दक्षिणानि दक्षिणावर्तान्यनुकूललोमान्येषां ते, लक्षणवन्त इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -298,6 +334,11 @@ _युधिष्ठिरने कहा—_ दासियोंकी त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With this wealth, O king, I will stake with thee!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +365,11 @@ _युधिष्ठिरने कहा—_ दासियोंकी त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--'Hearing these words, Sakuni ready with the dice, adopting unfair means, said unto Yudhishthira.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +403,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Lo, I have won!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रसंख्या नागा मे मत्तास्तिष्ठन्ति सौबल।  
@@ -379,6 +430,11 @@ _युधिष्ठिरने कहा—_ सुबलकुमार! �
 
 नागा गजाः हेमकक्षाः सुवर्णगजरज्जवः कृतापीडाः कृतभूषणाः पद्मिनः गलगण्डस्थलादिषु पद्मचिह्निताः हेममालिनः स्वर्णमालावन्तः ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हेमकक्ष्या इत्यत्र हेमकक्ष्याः सुवर्णोदरन्धनोपेताः । कृतापीडाः कृतशिरोलङ्काराः । ३ऽइभस्तम्बेरमः पद्मीऽ ४ इत्यभिधानात् पद्मिनो गजाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -388,6 +444,11 @@ _युधिष्ठिरने कहा—_ सुबलकुमार! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira said,--"I have thousands of serving-men, skilled in waiting upon guests, always attired in silken robes, endued with wisdom and intelligence, their senses under control though young, and decked with ear-rings, and who serve all guests night and day with plates and dishes in hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +465,11 @@ _युधिष्ठिरने कहा—_ सुबलकुमार! �
 
 ईषा लाङ्गलदण्डः अष्टकरेणवः अष्टहस्तिनीकाः ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इष्टाः करेणवः येषां ते तथोक्ताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -413,6 +479,11 @@ _युधिष्ठिरने कहा—_ सुबलकुमार! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With this wealth, O king, I will stake with thee!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +509,15 @@ _युधिष्ठिरने कहा—_ सुबलकुमार! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Hearing these words, Sakuni, ready with the dice, adopting unfair means said unto Yudhishthira, 'Lo, I have won!'
+
+"Yudhishthira said,--'I have, O son of Suvala, one thousand musty elephants with golden girdles, decked with ornaments, with the mark of the lotus on their temples and necks and other parts, adorned with golden garlands, with fine white tusks long and thick as plough-shafts, worthy of carrying kings on their backs, capable of bearing every kind of noise on the field of battle, with huge bodies, capable of battering down the walls of hostile towns, of the colour of new-formed clouds, and each possessing eight she-elephants. With this wealth, O king, I will stake with thee.'"
+
+Vaisampayana continued,--"Unto Yudhishthira who had said so, Sakuni, the son of Suvala, laughingly said, 'Lo, I have won it!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +567,13 @@ _युधिष्ठिरने कहा—_ मेरे पास उत�
 
 भृतिं वेतनम् । तच्च मासकालिकं न त्वाह्निकं वार्षिकं चेति वक्तुं पुनर्वेतनग्रहणम् ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हेमभाण्डाः सुवर्णोपकरणानि ।
+
+एकैकः रथी सहस्रपरमां सहस्रादुपरितनां भृतिं भरणाय कल्पितद्रव्यम् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -501,6 +588,13 @@ _युधिष्ठिरने कहा—_ मेरे पास उत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira said,--'I have as many cars as elephants, all furnished with golden poles and flag-staffs and well-trained horses and warriors that fight wonderfully and each of whom receiveth a thousand coins as his monthly pay whether he fighteth or not. With this wealth, O king, I will stake with thee!'"
+
+Vaisampayana continued,--"When these words had been spoken, the wretch Sakuni, pledged to enmity, said unto Yudhishthira, 'Lo, I have won it.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +628,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said.--'The steeds of the Tittiri, Kalmasha, and Gandharva breeds, decked with ornaments, which Chitraratha having been vanquished in battle and subdued cheerfully gave unto Arjuna, the wielder of the Gandiva. With this wealth, O king, I will stake with thee."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वांस्तित्तिरिकल्माषान् गान्धर्वान् हेममालिनः ।  
@@ -561,6 +660,13 @@ _युधिष्ठिरने कहा—_ मेरे यहाँ त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Hearing this, Sakuni, ready at dice, adopting unfair means, said unto Yudhishthira: 'Lo, I have won!'
+
+Yudhishthira said,--'I have ten thousand cars and vehicles unto which are yoked draught animals of the foremost breed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा व्यवसितो निकृतिं समुपाश्रितः।  
@@ -585,6 +691,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And I have also sixty thousand warriors picked from each order by thousands, who are all brave and endued with prowess like heroes, who drink milk and eat good rice, and all of whom have broad chests.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +727,11 @@ _युधिष्ठिरने कहा—_ मेरे पास दस �
 
 इसी प्रकार प्रत्येक वर्णके हजारों चुने हुए योद्धा मेरे यहाँ एक साथ रहते हैं। वे सब-के-सब वीरोचित पराक्रमसे सम्पन्न एवं शूरवीर हैं॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एवं वर्णस्य वर्णस्य इत्यत्र क्षत्रवैश्यादिवर्णस्य समुच्चयसहस्रशः समुच्चयस्य समुदायस्य सहस्रशः सहस्राणि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -626,6 +742,11 @@ _युधिष्ठिरने कहा—_ मेरे पास दस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With this wealth, O king, I will stake with thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -652,6 +773,13 @@ _युधिष्ठिरने कहा—_ मेरे पास दस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Hearing this, Sakuni ready at dice, adopting unfair means said unto Yudhishthira, 'Lo, I have won!'
+
+Yudhishthira said,--'I have four hundred Nidis (jewels of great value) encased in sheets of copper and iron.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +815,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Each one of them is equal to five draunikas of the costliest and purest leaf gold of the Jatarupa kind. With this wealth, O king, I will stake with thee.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताम्रलोहैः परिवृता निधयो ये चतुःशताः।  
@@ -718,6 +851,11 @@ _युधिष्ठिरने कहा—_ मेरे पास ता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Hearing this, Sakuni ready at dice, adopting foul means, said unto Yudhishthira, 'Lo, I have won it!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

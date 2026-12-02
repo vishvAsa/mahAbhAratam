@@ -29,6 +29,11 @@ title_full = "149 दुर्योधनके प्रति धृतरा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'After Gandhari had said this, that ruler of men, Dhritarashtra, then said these words to Duryodhana in the midst of the (assembled) monarchs, 'O Duryodhana, listen, O son, to what I say, and blessed be thou; do that if thou hast any respect for thy father.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते तु गान्धार्या धृतराष्ट्रो जनेश्वरः।  
@@ -54,6 +59,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The lord of creatures, Soma, was the original progenitor of the Kuru race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन निबोधेदं यत् त्वां वक्ष्यामि पुत्रक।  
@@ -73,6 +83,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sixth in descent from Soma, was Yayati, the son of Nahusha. Yayati had five best of royal sages as his sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -96,6 +111,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst them, lord Yadu of mighty energy was the eldest-born. Younger to Yadu was Puru, who, as our progenitor, brought forth by Sarmistha the daughter of Vrishaparvan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पुत्रा बभूवुर्हि पञ्च राजर्षिसत्तमाः।  
@@ -118,6 +138,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yadu, O best of the Bharatas, was born of Devayani and, therefore, O sire, was the daughter's son of Sukra, otherwise called Kavya, of immeasurable energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदुश्च भरतश्रेष्ठ देवयान्याः सुतोऽभवत्।  
@@ -137,6 +162,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with great strength and prowess, that progenitor of the Yadavas, filled with pride and possessed of wicked understanding, humiliated all the Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +188,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Intoxicated with pride of strength, he obeyed not the injunctions of his father. Invincible in battle, he insulted his father and brother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चातिष्ठत् पितुः शास्त्रे बलदर्पविमोहितः।  
@@ -177,6 +212,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On this earth girt on four sides by the sea, Yadu became all-powerful, and reducing all to subjection, he established himself in this city called after the elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +238,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His father Yayati, the son of Nahusha, enraged with him, cursed that son of his, and, O son of Gandhari, even expelled him from the kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पिता परमक्रुद्धो ययातिर्नहुषात्मजः।  
@@ -217,6 +262,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Angry Yayati also cursed those brothers of Yadu who were obedient to that eldest brother of theirs, who was so proud of his strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +288,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having cursed his these sons, that best of kings placed on his throne his youngest son Puru who was docile and obedient to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यवीयांसं ततः पूरुं पुत्रं स्ववशवर्तिनम्।  
@@ -257,6 +312,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus even the eldest son may be passed over and deprived of the kingdom, and younger sons may, in consequence of their respectful behaviour to the aged, obtain the kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +343,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+So also, conversant with every virtue there was my father's grandfather, king Pratipa, who was celebrated over the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव सर्वधर्मज्ञः पितुर्मम पितामहः।  
@@ -303,6 +368,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto that lion among kings, who ruled his kingdom virtuously were born three sons of great fame and resembling three gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पार्थिवसिंहस्य राज्यं धर्मेण शासतः।  
@@ -322,6 +392,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of them, Devapi was the eldest, Vahlika the next and Santanu of great intelligence, who, O sire, was my grandfather, was the youngest. Devapi, endued with great energy, was virtuous, truthful in speech, and ever engaged in waiting upon his father. But that best of kings had a skin-disease. Popular with both the citizens and the subjects of the provinces, respected by the good, and dearly loved by the young and the old, Devapi was liberal firmly adhering to truth, engaged in the good of all creatures, and obedient to the instructions of his father as also of the Brahmanas. He was dearly loved by his brother Vahlika as also the high-souled Santanu. Great, indeed, was the brotherly love that prevailed between him and his high-souled brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +419,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In course of time, the old and best of kings, Pratipa, caused all preparations to be made according to the scriptures for the installation of Devapi (on the throne).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +592,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the lord Pratipa caused every auspicious preparation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हीनाङ्गं पृथिवीपालं नाभिनन्दन्ति देवताः।  
@@ -531,6 +616,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The installation of Devapi, however, was forbidden by the Brahmanas and all aged persons amongst the citizens and the inhabitants of the provinces. Hearing that the installation of his son was forbidden, the voice of the old king became choked with tears and he began to grieve for his son. Thus, though Devapi was liberal, virtuous, devoted to truth, and loved by the subjects, yet in consequence of his skin-disease, he was excluded from his inheritance. The gods do not approve of a king that is defective of a limb. Thinking of this, those bulls among Brahmanas forbade king Pratipa to install his eldest son. Devapi then, who was defective of one limb, beholding the king (his father) prevented (from installing him on the throne) and filled with sorrow on his account, retired into the woods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +667,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards Vahlika, abandoning his (paternal) kingdom he dwelt with his maternal uncle. Abandoning his father and brother, he obtained the highly wealthy kingdom of his maternal grandfather. With Vahlika's permission, O prince, Santanu of world-wide fame, on the death of his father (Pratipa), became king and ruled the kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्लीकेन त्वनुज्ञातः शान्तनुर्लोकविश्रुतः ।  
@@ -601,6 +696,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this way also, O Bharata, though I am the eldest, yet being defective of a limb, I was excluded from the kingdom by intelligent Pandu, no doubt, after much reflection. And Pandu himself, though younger to me in age, obtained the kingdom and became king. At his death, O chastiser of foes, that kingdom must pass to his sons. When I could not obtain the kingdom, how canst thou covet it?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -642,6 +742,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art not the son of a king, and, therefore, hast no right to this kingdom. Thou, however, desirest to appropriate the property of others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मय्यभागिनि राज्याय कथं त्वं राज्यमिच्छसि।  
@@ -663,6 +768,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+High-souled Yudhishthira is the son of a king. This kingdom is lawfully his. Of magnanimous soul, even he is the ruler and lord of this race of Kuru. He is devoted to truth, of clear perception, obedient to the counsels of friends, honest, loved by the subjects, kind to all well-wishers, master of his passions, and the chastiser of all that are not good. Forgiveness, renunciation, self-control, knowledge of the scriptures, mercy to all creatures, competence to rule according to the dictates of virtue, of all these attributes of royalty exist in Yudhishthira.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -693,6 +803,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art not the son of a king, and art always sinfully inclined towards thy relatives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -747,6 +862,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O wretch, how canst thou succeed in appropriating this kingdom that lawfully belongeth to others?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अराजपुत्रस्त्वमनार्यवृत्तो  
@@ -770,6 +890,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dispelling this delusion, give half the kingdom with (a share of the) animals and other possessions. Then, O king, mayest thou hope to live for some time with thy younger brothers.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "156 सोमदत्त और सात्यकिका य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'After his son (Bhurisravas) had been slain by Satyaki while the former was sitting in Praya, Somadatta, filled with rage, said unto Satyaki these words, 'Why, O Satwata, 'having abandoned those Kshatriya duties ordained by the high-souled gods, hast thou betaken thyself to the practices of robbers?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रायोपविष्टे तु हते पुत्रे सात्यकिना तदा।  
@@ -74,6 +79,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why would one that is observant of Kshatriya duties and possessed of wisdom, strike in battle a person that is turning away from the fight, or one that has become helpless, or one that has laid aside his weapons, or one that beggeth for quarters?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पराङ्‌मुखाय दीनाय न्यस्तशस्त्राय सात्यके।  
@@ -100,6 +110,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Two persons, indeed, among the Vrishnis are reputed to be the foremost of great car-warriors, viz., Pradyumna of mighty energy and thou also, O Satyaki!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वावेव किल वृष्णीनां तत्र ख्यातौ महारथौ।  
@@ -119,6 +134,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why then didst thou behave so cruelly and sinfully towards one that had sat on Praya and that had his arms cut off by Partha? Take now in battle the consequence of that act of thine, O thou of wicked behaviour!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +165,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall today, O wretch, putting forth my prowess, cut off thy. head with a winged arrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणस्तस्य दुर्वृत्त फलं प्राप्नुहि संयुगे।  
@@ -166,6 +191,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I swear, O Satwata, by my two sons, by what is dear to me, and by all my meritorious acts, that, if before this night passes away, I do not slay thee, that art so proud of thy heroism, with thy sons and younger brothers, provided Jishnu, the son of Pritha, does not protect thee, then let me sink into terrible hell, O wretch of Vrishni's race!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +243,13 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words, the mighty Somadatta, filled with rage, blew his conch loudly and uttered a leonine roar.
+
+Then Satyaki, of eyes like lotus-petals and teeth like those of a lion, possessed of great strength, and filled with rage, said these words unto Somadatta, 'O thou of Kuru's race, whether battling with thee or with others, I do not in my heart ever experience the slightest fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +311,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, protected by all the troops, thou fightest with me, I would not, even then experience on thy account, any pain, O thou of Kuru's race! I am ever observant of Kshatriya practices. Thou canst not, therefore, frighten me with only words smacking of battle or with speeches that insult the good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धसारेण वाक्येन असतां सम्मतेन च।  
@@ -294,6 +336,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O king, thou wishest to fight with me today, be cruel and strike me with keen shafts and I will also strike thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि तेऽस्ति युयुत्साद्य मया सह नराधिप।  
@@ -313,6 +360,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy son, the mighty car-warrior Bhurisravas, O king, had been slain. Sala also, and Vrishasena, have been crushed by me. Thee also today I shall slay, with thy soils and kinsmen. Stay with resolution in battle, for thou, O Katirava, art endued with great strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +408,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art already slain in consequence of the energy of that drum-bannered king Yudhishthira in whom are always charity, and self-restraint, and purity of heart, compassion, and modesty, and intelligence, and forgiveness, and all else that is indestructible. Thou shalt meet with destruction along with Karna and Suvala's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् दानं दमः शौचमहिंसा ह्रीर्धृतिः क्षमा।  
@@ -390,6 +447,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I swear by Krishna's feet and by all my good acts that, filled with rage, I shall, with my shafts, slay thee with thy sons in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +506,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou fliest away from battle, then mayst thou have safety.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथसहस्रेण नागानामयुतेन च ॥ २१ ॥  
@@ -470,6 +537,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having thus addressed each other, with eyes red in wrath, those foremost of men began to shoot their shafts at each other. Then with a thousand cars and ten thousand horses, Duryodhana took his station, encompassing Somadatta, Sakuni also, filled with rage, and armed with every weapon and surrounded by his sons and grandsons as also by his brothers, that were equal to Indra himself in prowess (did the same). Thy brother-in-law, O king, young in years and of body hard as the thunder-bolt and possessed of wisdom, had a hundred thousand horses of the foremost valour with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +571,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With these he encompassed the mighty bowman Somadatta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +650,13 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Protected by those mighty warriors, Somadatta covered Satyaki (with clouds of shafts). Beholding Satyaki thus covered with clouds of straight shafts, Dhrishtadyumna proceeded towards him in rage and accompanied by a mighty force. Then, O king, the sound that arose there of those two large hosts striking each other, resembled that of many oceans lashed into fury by frightful hurricanes. Then Somadatta pierced Satyaki, with nine arrows. Satyaki, in return, struck that foremost of Kuru warriors with nine arrows.
+
+Deeply pierced in that battle by the mighty and firm bowman (Satyaki), Somadatta sat down on the terrace of his car and lost his senses in a swoon, Beholding him deprived of his senses, his driver, with great speed, bore away from the battle that great car-warrior, viz., the heroic Somadatta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -652,6 +736,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing that Somadatta, afflicted with Yuyudhana's shafts, had lost his senses Drona rushed with speed, desiring to slay the Yadu hero.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विसंज्ञं समालक्ष्य युयुधानशरार्दितम् ॥ ३० ॥  
@@ -678,6 +767,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding the Preceptor advance, many Pandava warriors headed by Yudhishthira surrounded that illustrious perpetuator of Yadu's race from desire of rescuing him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमायान्तमभिप्रेक्ष्य युधिष्ठिरपुरोगमाः ॥ ३१ ॥  
@@ -703,6 +797,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then commenced a battle between Drona and the Pandavas, resembling that between Vali and the celestials for acquiring sovereignty oft the three worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -735,6 +834,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bharadwaja's son of great energy shrouded the Pandava host with clouds of arrows and pierced Yudhishthira also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सायकजालेन पाण्डवानीकमावृणोत् ॥ ३३ ॥  
@@ -765,6 +869,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Drona pierced Satyaki with ten arrows, and the son of Prishata with twenty. And he pierced Bhimasena with nine arrows and Nakula with five, and Sahadeva with eight, and Sikhandin with a hundred. And the mighty-armed hero pierced each of the (five) sons of Draupadi with five arrows. And he pierced Virata with eight arrows and Drupada with ten. And he pierced Yudhamanyu with three arrows and Uttamaujas with six in that encounter. And piercing many other combatants, he rushed towards Yudhishthira. The troops of Pandu's son, slaughtered by Drona, ran away in all directions, from fear, O king, with loud wails.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -803,6 +912,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that host slaughtered by Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वध्यमाना द्रोणेन पाण्डुपुत्रस्य सैनिकाः।  
@@ -822,6 +936,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Phalguna, the son of Pritha, with wrath excited a little, quickly proceeded towards the preceptor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -870,6 +989,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding then that Drona was also proceeding towards Arjuna in that battle, that host of Yudhishthira, O king, once more rallied.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युद्धमभूद् भूयो भारद्वाजस्य पाण्डवैः।  
@@ -898,6 +1022,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then once more occurred a battle between Drona and the Pandavas. Drona, surrounded, O king, on all sides, by thy sons, began to consume the Pandava host, like fire consuming a heap of cotton. Beholding him radiant like the sun and endued with the splendour of a blazing fire, and fiercely and continually, O king, emitting his ray-like arrows, with bow incessantly drawn to a circle and scorching everything around like the sun himself, and consuming his foes, there was none in that army that could check him. The shafts of Drona cutting off the head of all those that ventured to approach him in the face, penetrated into the earth. Thus slaughtered by that illustrious warrior, the Pandava host, once more fled away in fear in the very sight of Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -981,6 +1110,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that force, O Bharata, thus routed on that night by Drona, Jishnu asked Govinda to proceed towards Drona's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रभग्नं बलं दृष्ट्वा द्रोणेन निशि भारत ॥ ४६ ॥  
@@ -1006,6 +1140,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then he of Dasarha's race urged those steeds, white as silver or milk or the Kunda flower, or the moon, towards the car of Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1033,6 +1172,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhimasena also, beholding Phalguna proceed towards Drona, commanded his own charioteer, saying, 'Bear me towards Drona's division.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनोऽपि तं दृष्ट्वा यान्तं द्रोणाय फाल्गुनम् ॥ ४८ ॥  
@@ -1058,6 +1202,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing those words of Bhima, his driver Visoka urged his steeds, following in the wake, O chief of the Bharatas, of Jishnu, of sure aim.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1085,6 +1234,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the two brothers resolutely proceeding towards Drona's division, the mighty car-warriors among the Panchalas, the Srinjayas, the Matsyas, the Chedis, the Karushas, the Kosalas, and the Kaikeyas, O king, all followed them. Then, O monarch, took place a terrible battle that made the hair stand on end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1116,6 +1270,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With two mighty throngs of cars, Vibhatsu and Vrikodara attacked thy host; the former on the right and the latter in the front.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजन्नभूद् घोरः संग्रामो लोमहर्षणः।  
@@ -1143,6 +1302,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing those tigers among men, viz., Bhimasena and Dhananjaya (thus engaged), Dhrishtadyumna, O monarch, and Satyaki of great strength, rushed behind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ दृष्ट्वा पुरुषव्याघ्रौ भीमसेनधनंजयौ ॥ ५३ ॥  
@@ -1168,6 +1332,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O king, an uproar arose there in consequence of the two hosts striking each other, that resembled the noise made by many seas lashed into fury by a tempest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1195,6 +1364,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Satyaki in battle, Aswatthaman, filled with rage at the slaughter of Somadatta's son, rushed furiously against that Satwata hero at the van of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौमदत्तिवधात् क्रुद्धो दृष्ट्वा सात्यकिमाहवे ॥ ५५ ॥  
@@ -1220,6 +1394,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing him rush in that battle against the car of Sini's grandson, Bhimasena's son, the gigantic Rakshasa, Ghatotkacha, endued with great strength, rushed at him, riding on a huge and terrible car made of black iron covered with bear-skins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1251,6 +1430,13 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Both the height and the width of that large car measured thirty nalwas.
+
+Equipped with machines set in proper places it was; its rattle resembled that of a mighty mass of clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1326,6 +1512,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No steeds or elephants were yoked unto it, but, instead, beings that looked like elephants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुद्यतमहाचापं निशम्य व्यथिता नृपाः ॥ ६२ ॥  
@@ -1358,6 +1549,13 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On its tall standard perched a prince of vultures with outstretched wings and feet, with eyes wide-expanded, and shrieking awfully. And it was equipped with red flags and decked with the entrails of various animals. And that huge vehicle was furnished with eight wheels. Riding on it, Ghatotkacha was surrounded by a full Akshauhini of fierce-looking Rakshasas armed with lances and heavy clubs and rocks and trees. Seeing him advance with uplifted bow, resembling the mace-armed Destroyer himself in the hour of universal dissolution, the hostile kings were struck with fear. At sight of that prince of Rakshasas, viz., Ghatotkacha, looking like a mountain summit of terrible aspect, frightful, possessed of terrible teeth and fierce face, with arrow-like ears and high cheek-bones, with stiff hair rising upwards, awful eyes, sunken belly, blazing mouth, wide as a chasm, and diadem on his head, capable of striking every creature with fear, possessing jaws wide-open like those of the Destroyer, endued with great splendour and capable of agitating all foes, advancing towards them, thy son's host, afflicted with fear, became highly agitated like the current of the Ganga agitated into fierce eddies by (the action of) the wind.
+
+Terrified by the leonine roar uttered by Ghatotkacha, elephants began to eject urine and the kings began to tremble. Then, thrown by the Rakshasas who had become more powerful in consequence of the night, there began to fall on the field of battle a thick shower of stones.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1440,6 +1638,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And a ceaseless shower of iron wheels and Bhundis and darts and lances and spears and Sataghnis and axes also fell there. Beholding that fierce and awful battle, the kings, thy sons, and Karna, also exceedingly pained, fled away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयसानि च चक्राणि भुशुण्ड्यः प्रासतोमराः।  
@@ -1480,6 +1683,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Only the proud son of Drona, ever boastful of his might in arms, stood fearlessly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैकोऽस्त्रबलश्लाघी दौणिर्मानी न विव्यथे।  
@@ -1505,6 +1713,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he soon dispelled that illusion that had been created by Ghatotkacha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1554,6 +1767,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the destruction of his illusion, Ghatotkacha in rage sped fierce shafts (Aswatthaman). These pierced the son of Drona, like angry snakes speedily piercing through an ant-hill. Those arrows, having pierced through the body of Aswatthaman, dyed with blood and quickly entered the earth like snakes into an ant-hill. The light-handed Aswatthaman, however, of great prowess, filled with wrath, pierced Ghatotkacha with ten arrows. Ghatotkacha, deeply pierced in his vital parts by Drona's son, and feeling great pain, took up a wheel having a thousand spokes. Its edge was sharp as a razor, and it was resplendent as the rising sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थामा तु संक्रुद्धो लघुहस्तः प्रतापवान् ॥ ७५ ॥  
@@ -1580,6 +1798,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it was decked with diverse gems and diamonds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1611,6 +1834,13 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desirous of slaying him, the son of Bhimasena hurled that wheel at Aswatthaman.
+
+And as that wheel coursed swiftly towards Drona's son, the latter cut it into fragments by means of his shafts. Baffled, it fell down on the earth, like the hope cherished by an unfortunate man.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थाम्नि च चिक्षेप भैमसेनिर्जिघांसया।  
@@ -1637,6 +1867,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding his wheel baffled, Ghatotkacha quickly covered the son of Drona with his shafts, like Rahu swallowing the sun. Meanwhile, Ghatotkacha's son endued with great splendour and looking like a mass of antimony, checked the advancing son of Drona like the king of mountain (Meru) checking the (course of the) wind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1716,6 +1951,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afflicted with showers of shafts by Bhimasena's grandson, viz., the brave Anjanaparvan, Aswatthaman looked like the mountain Meru bearing a torrent of rain from a mighty cloud. Then Aswatthaman, equal unto Rudra or Upendra in prowess, became filled with rage. With one shaft he cut off the standard of Anjanaparvan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थामा त्वसम्भ्रान्तो रुद्रोपेन्द्रेन्द्रविक्रमः ॥ ८२ ॥  
@@ -1741,6 +1981,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With two others, his two drivers, and with three others, his Trivenuka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1820,6 +2065,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he cut off the Rakshasa's bow with one arrow, and his four steeds with four other arrows, Made carless, Anjanaparvan took up a scimitar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्तरिक्षमुत्प्लुत्य कालमेघ इवोन्नदन् ॥ ८६ ॥  
@@ -1872,6 +2122,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With another keen shaft, Aswatthaman cut off in two fragments that scimitar, decked with golden stars, in the Rakshasa's hand. The grandson of Hidimva then, O king, whirling a gold adorned mace, quickly hurled it at Aswatthaman. Drona's son, however, striking it with his shafts, caused it to fall down on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽवतीर्य पुरस्तस्थौ रथे हेमविभूषिते ॥ ८८ ॥  
@@ -1897,6 +2152,13 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Soaring up then into the sky, Anjanaparvan began to roar like a cloud. And from the welkin he showered trees upon his foe.
+
+Like the sun piercing a mass of clouds with his rays, Aswatthaman then began to pierce with his shafts the son of Ghatotkacha, that receptacle of illusions, in the welkin. Gifted with great energy, the Rakshasa once more came down on his gold decked car. He then looked like a high and beautiful hill of antimony on the surface of the earth. The son of Drona then slew that son of Bhima's son, viz., Anjanaparvan, cased in an iron coat of mail, even as Mahadeva had slain in days of yore the Asura Andhaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1925,6 +2187,15 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding his mighty son slain by Aswatthaman, Ghatotkacha, coming unto the son of Drona, fearlessly addressed the heroic son of Saradwata's daughter, who was then consuming the Pandava troops like a raging forest-conflagration, in these words:
+
+"Ghatotkacha said, 'Wait, Wait, O son of Drona! Thou shalt not escape me with life! I shall slay thee today like Agni's son slaying Krauncha.'
+
+"Aswatthaman said, 'Go, O son, and fight with others, O thou that hast the prowess of a celestial. It is not proper, O son of Hidimva, that sire should battle with son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1960,6 +2231,11 @@ _संजय कहते हैं—_ राजन्! आमरण उपव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not cherish any grudge against thee, O son of Hidimva!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2025,6 +2301,13 @@ _अश्वत्थामाने कहा—_ देवताओंके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When, however, one's ire is excited, one may kill one's own self.' [^g7_7_155_3_n1]
+
+[^g7_7_155_3_n1]: Aswatthaman and the Pandavas were like brothers, for both were disciples of Drona Ghatotkacha, therefore, having been Bhima's son was Aswatthaman's brother's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं खलु न रोषो मे हैडिम्बे विद्यते त्वयि॥९४॥  
@@ -2055,6 +2338,11 @@ _अश्वत्थामाने कहा—_ देवताओंके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Having heard these words, Ghatotkacha, filled with grief on account of the fall of his son, and with eyes red as copper in wrath, approached Aswatthaman and said, 'Am I a dastard in battle, O son of Drona, like a vulgar person, that thou dost frighten me thus with words?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2088,6 +2376,11 @@ _संजय कहते हैं—_ राजन्! पुत्रशो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy words are improper.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमहं कातरो द्रौणे पृथग्जन इवाहवे ॥ ९६ ॥  
@@ -2119,6 +2412,11 @@ _संजय कहते हैं—_ राजन्! पुत्रशो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, I have been begotten by Bhima in the celebrated race of the Kurus. I am a son of the Pandavas, those heroes that never retreat from battle. I am the king of the Rakshasas, equal to the Ten-necked (Ravana) in might.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2281,6 +2579,11 @@ _संजय कहते हैं—_ राजन्! पुत्रशो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wait, wait, O son of Drona!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभवद् गिरिरत्युच्चः शिखरैस्तरुसंकटैः ।  
@@ -2427,6 +2730,11 @@ _संजय कहते हैं—_ राजन्! पुत्रशो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shalt not escape me with life. I shall today, on the field of battle, dispel thy desire for fight.' Having thus replied unto Aswatthaman, that mighty Rakshasa with eyes red as copper in rage, rushed furiously against the son of Drona, like a lion against a prince of elephants. And Ghatotkacha began to shower upon that bull among car-warriors, viz., Drona's son, shafts of the measure of Aksha of battle car, like a cloud pouring torrents of rain. Drona's son however, with his own shafts, checked that arrowy shower before it could reach him. At that time, it seemed that another encounter was taking place in the welkin between shafts (as the combatants). The welkin, then, during the night, shone resplendent with the sparks caused by the clash of those weapons, as if with (myriads of) flies. Observing that his illusion was dispelled by Drona's son, proud of his prowess in battle, Ghatotkacha, once more making himself invisible, created an illusion. He assumed the form of a high mountain, crowded with cliffs and trees, and possessing fountains from which ceaselessly flowed spears and lances and swords and heavy clubs. Beholding that mountain-like mass of antimony, with countless weapons falling from it, Drona's son was not at all moved. The latter invoked into existence the Vajra weapon. The prince of mountains, then, struck with that weapon, was quickly destroyed. Then the Rakshasa, becoming a mass of blue clouds in the firmament, decked with rainbow, began furiously to shower upon Drona's son in that battle a downpour of stones and rocks. Then that foremost of all persons acquainted with weapons, viz., Aswatthaman, aiming the Vayavya weapon, destroyed that blue cloud which had risen on the firmament. Drona's son, that foremost of men, covering then all the points of the compass with his shafts, slew a hundred thousand car-warriors. He then beheld Ghatotkacha fearlessly coming towards him with bent bow and accompanied by a large number of Rakshasas that resembled lions or infuriated elephants of great strength, some riding on elephants, some on cars, and some on steeds. The son of Hidimva was accompanied by those fierce followers of his, with frightful faces and heads and necks. Those Rakshasas consisted of both Paulastyas and Yatudhanas. Their prowess was equal to that of Indra himself. They were armed with diverse kinds of weapons and were cased in diverse kinds of armour. Of terrible visage, they swelled with rage. Ghatotkacha came to battle, accompanied by those Rakshasas, who were, indeed, incapable of being easily defeated in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्ट्वा पुनरायान्तं रथेनायातकार्मुकम्।  
@@ -2468,6 +2776,17 @@ _संजय कहते हैं—_ राजन्! पुत्रशो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding them, thy son, Duryodhana, became exceedingly cheerless. Unto him the son of Drona said, 'Wait, O Duryodhana! Thou needst have no fear. Stand aside with these thy heroic brothers and these lords of earth, endued with the prowess of Indra. I will slay thy foes. Defeat thou shalt not have. I tell thee truly. Meanwhile, assure thy troops.' [^g7_7_155_4_n1] [^g7_7_155_4_n2]
+
+[^g7_7_155_4_n1]: i.e., the weapon endued with the force of the thunder.
+
+[^g7_7_155_4_n2]: Different species of Rakshasas.
+
+"Duryodhana said, 'I do not regard what thou sayest to be at all wonderful, since thy heart is large.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2520,6 +2839,11 @@ _संजय कहते हैं—_ राजन्! पुत्रशो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Gautama's daughter, thy regard for us is great.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वेतदद्भुतं मन्ये यत् ते महदिदं मनः।  
@@ -2571,6 +2895,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, Having said those words unto Aswatthaman, he then addressed the son of Suvala, saying, 'Dhananjaya is engaged in battle surrounded by a hundred thousand car-warriors of great valour. Go thou against him, with sixty thousand cars. Karna also, and Vrishasena and Kripa, and Nila, and the Northerners, and Kritavarman, and the sons of Purumitra, and Duhsasana, and Nikumbha, and Kundabhedin, and Puranjaya and Dridharatha, and Hemakampana, and Salya, and Aruni, and Indrasena, and Sanjaya, and Vijaya, and Jaya, and Purakrathin, and Jayavarman, and Sudarsana, these will follow thee, with sixty thousand foot-soldiers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्ट्या रथसहस्रैश्च प्रयाहि त्वं धनंजयम्।  
@@ -2609,6 +2938,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O uncle, slay Bhima and the twins and king Yudhishthira the Just, like the chief of the celestials slaying the Asuras. My hope of victory is in thee. Already pierced by Drona's son with shafts, all their limbs have been exceedingly mangled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जहि भीमं यमौ चोभौ धर्मराजं च मातुल।  
@@ -2628,6 +2962,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slay the sons of Kunti, O uncle, like Kartikeya slaying the Asuras.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2649,6 +2988,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by thy son, Sakuni proceeded quickly to destroy the Pandavas, filling thy son's heart, O king, with delight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो ययौ शीघ्रं पुत्रेण तव सौबलः।  
@@ -2668,6 +3012,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Meanwhile, O king, the battle that took place between the Rakshasas and the son of Drona on that night was exceedingly terrible like that between Sakra and Prahlada (in days of old).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2741,6 +3090,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ghatotkacha, filled with rage, struck Drona's son in the chest with ten powerful shafts fierce as poison or fire. Deeply pierced with those shafts by the son of Bhimasena, Aswatthaman trembled on the terrace of his car like a tall tree shaken by the tempest. Once more Ghatotkacha, with a broad-headed shaft, quickly cut off the bright bow that was in the hands of Drona's son. The latter, then, taking up another bow capable of bearing of great strain, showered keen arrows (upon his foe) like a cloud pouring torrents of rain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयश्चाञ्जलिकेनाथ मार्गणेन महाप्रभम् ।  
@@ -2787,6 +3141,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the son of Saradwat's daughter, O Bharata, sped many sky-ranging and foe-slaying arrows, winged with gold, towards the sky-ranging Rakshasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शारद्वतीपुत्रः प्रेषयामास भारत।  
@@ -2827,6 +3186,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Afflicted with those shafts of Aswatthaman, that vast force of broad-chested Rakshasas looked like a herd of infuriated elephants afflicted by lions. Consuming with his arrows those Rakshasas with their steeds, drivers, and elephants, he blazed forth like the adorable Agni while consuming creatures at the end of the Yuga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधम्य राक्षसान् बाणैः साश्वसूरथद्विपान्।  
@@ -2853,6 +3217,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having burnt with his shafts a full Akshauhini of Rakshasa troops, Aswatthaman shone resplendent like the divine Maheswara in heaven after the burning of the triple city.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दग्ध्वाक्षौहिणीं बाणैर्नैर्ऋतीं रुरुचे नृप।  
@@ -2872,6 +3241,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That foremost of victors, viz., Drona's son, having burnt thy foes, shone brilliantly like the blazing Yuga-fire after having burnt all creatures at the end of the Yuga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2898,6 +3272,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Ghatotkacha, filled with rage, urged that vast Rakshasa force on, saying, 'Slay the son of Drona!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो घटोत्कचः क्रुद्धो रक्षसां भीमकर्मणाम्।  
@@ -2920,6 +3299,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That command of Ghatotkacha was obeyed by those terrible Rakshasa of bright teeth, large faces, frightful aspects, gaping mouths, long tongues and eyes blazing with wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2956,6 +3340,13 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Causing the earth to be filled with their loud leonine roars, and armed with diverse kinds of weapons, they rushed against the son of Drona for slaying him. Endued with fierce prowess, those Rakshasas, with eyes red in wrath, fearlessly hurled at Aswatthaman's head hundreds and thousands of darts, and Sataghnis, and spiked maces, and Asanis and long lances, and axes, and scimitars, and maces, and short arrows and heavy clubs, and battle-axes, and spears, and swords, and lances, and polished Kampanas and Kunapas, and Hulas, and rockets, and stones, and vessels of (hot) treacle, and thunas made of black iron, and mallets, all of terrible forms and capable of destroying foes. Beholding that thick shower of weapons falling upon the head of Drona's son, thy warriors were much pained. The son of Drona, however, fearlessly destroyed with his whetted shafts endued with the force of the thunder that frightful shower of weapons looking like a risen cloud.
+
+Then the high-souled son of Drona, with other weapons, equipped with golden wings and inspired with mantras speedily slew many Rakshasas. Afflicted with those shafts, that vast force of broad-chested Rakshasas looked like a herd of infuriated elephants afflicted by lions. Then those mighty Rakshasas, thus afflicted Drona's son, became filled with fury and rushed against the former.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3033,6 +3424,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The prowess that the son of Drona then showed was exceedingly wonderful, for the feat he achieved is incapable of being achieved by any other being among living creatures, since, alone and unsupported, that warrior acquainted with high and mighty weapons burnt that Rakshasa force with his blazing shafts in the very sight of that prince of Rakshasas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3146,6 +3542,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whilst consuming that Rakshasa force, Drona's son in that battle shone resplendent like the Samvartaka fire, while burning all creatures at the end of the Yuga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हत्वा राक्षसानीकं रराज द्रौणिराहवे।  
@@ -3167,6 +3568,13 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, amongst those thousands of kings and those Pandavas, O Bharata, there was none, except that mighty prince of the Rakshasa, viz., the heroic Ghatotkacha, capable of even looking at the son of Drona in that battle, who was thus employed in consuming their ranks with his shafts, resembling snakes of virulent poison.
+
+The Rakshasa, O chief of the Bharatas, with eyes rolling in wrath, striking his palms, and biting his (nether) lip, addressed his own driver, saying, 'Bear me towards the son of Drona.' Riding on that formidable car equipped with triumphal banners, that slayer of foes once more proceeded against Drona's son, desirous of a single combat with the latter. Endued with terrible prowess, the Rakshasa, uttering a loud leonine roar, hurled in that encounter at Drona's son, having whirled it (previously), a terrible Asani of celestial workmanship, and equipped with eight bells. Drona's son, however, jumping down from his car, having left his bow thereon, seized it and hurled it back at Ghatotkacha himself. Ghatotkacha, meanwhile, had quickly alighted from his car. That formidable Asani, of dazzling effulgence, having reduced to ashes the Rakshasa's vehicle with steeds and drivers and standard, entered the earth, having pierced her through.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3255,6 +3663,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that feat of Drona's son, viz., his having jumped down and seized that terrible Asani of celestial workmanship, all creatures applauded it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3352,6 +3765,13 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proceeding then, O king, to Dhrishtadyumna's car, Bhimasena's son, taking up a terrible bow that resembled the large bow of Indra himself, once more shot many keen shafts at the illustrious son of Drona. Dhrishtadyumna also fearlessly shot at Aswatthaman's chest many foremost of shafts, equipped with wings of gold and resembling snakes of virulent poison.
+
+Then Drona's son shot arrows and long shafts by thousands. These two heroes, however, viz., Ghatotkacha and Dhrishtadyumna, struck and baffled Aswatthaman's shafts by means of their own shafts whose touch resembled that of fire. The battle then that took place between those two lions among men (Ghatotkacha on the one side) and the son of Drona (on the other) became fierce in the extreme and gladdened all the combatants, O bull of Bharata's race! Then, accompanied by a thousand cars, three hundred elephants, and six thousand horses, Bhimasena arrived at that spot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नरथं गत्वा भैमसेनिस्ततो मृष।  
@@ -3400,6 +3820,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The virtuous son of Drona, however, endued as he was with prowess that knew no fatigue, continued to fight with the heroic son of Bhima and with Dhrishtadyumna supported by his followers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुमोच नाराचान् द्रौणिस्तांश्च सहस्रशः।  
@@ -3419,6 +3844,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The prowess then that Drona's son displayed on that occasion was exceedingly wonderful, in as much as, O Bharata, none else amongst all creatures is capable of accomplishing such feats.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3532,6 +3962,13 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Within the twinkling of an eye, he destroyed, by means of his sharp shafts, a full Akshauhini of Rakshasa troops with steeds, drivers, cars, and elephants, in the very sight of Bhimasena and Hidimva's son and Prishata's son and the twins and Dharma's son and Vijaya and Achyuta. Deeply struck with the straight-going shafts (of Aswatthaman), elephants fell down on elephants on the earth like crestless mountains.
+
+Strewn all around with the lopped off trunks of elephants, that moved still in convulsions, the earth looked as if overspread with moving snakes. And the earth looked resplendent with golden staves and royal umbrellas, like the firmament at the end of the Yuga, bespangled with planets and stars and many moons and suns.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मिषतो भीमसेनस्य हैडिम्बेः पार्षतस्य च।  
@@ -3551,6 +3988,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Drona's son caused a bloody river of impetuous current to flow there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3622,6 +4064,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The blood of elephants and steeds and combatants formed its water; tall standards its frogs; drums formed its large tortoises; umbrellas, its rows of swans, yak-tails in profusion, Kankas and vultures, its crocodiles; weapons its fishes; large elephants the stones and rocks on its banks; elephants and steeds, its sharks; cars, its unstable and broad banks; and banners, its beautiful rows of trees. Having shafts for its (smaller) fishes, that frightful river had lances and darts and swords for snakes; marrow and flesh for its mire, and trunkless bodies floating on it for its rafts. And it was choked with the hair (of men and animals) for its moss. And it inspired the timid with cheerlessness and fear. And bloody waves were seen on its surface. Rendered frightful by means of the foot-soldiers with which it teemed, Yama's abode, was the ocean towards which it flowed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवृद्धध्वजमण्डूकां भेरीविस्तीर्णकच्छपाम् ।  
@@ -3654,6 +4101,13 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having slain the Rakshasas, Drona's son then began to afflict the son of Hidimva with arrows.
+
+Filled once more with rage, the puissant son of Drona having pierced those mighty car-warriors, viz., the Parthas including Vrikodara and the sons of Prishata, slew Suratha, one of the sons of Drupada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्य राक्षसान् बाणैर्द्रौणिर्हैडिम्बिमार्दयत् ।  
@@ -3675,6 +4129,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then he slew in that battle Suratha's younger brother named Satrunjaya. And then he slew Valanika and Jayanika, and Jaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3704,6 +4163,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And once more, with a keen shaft, Drona's son' uttering a leonine roar, slew Prishdhra, and then proud Chandrasena. And then he slew with ten arrows the ten sons of Kuntibhoja. Then, O king, Drona's son despatched Srutayus to the abode of Yama. With three other keen shafts, equipped with beautiful wings and red eyes, he despatched the mighty Satrunjaya to the region of Sakra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुताह्वयं च राजानं द्रौणिर्निन्ये यमक्षयम्।  
@@ -3726,6 +4190,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Aswatthaman, filled with rage, fixed on his bowstring a fierce and straight arrow. Drawing the string to his ear, he quickly shot that fierce and excellent arrow resembling the rod of Death himself, aiming at Ghatotkacha. That mighty shaft, equipped with beautiful wings, passing through the chest of that Rakshasa, O lord of the earth, entered the earth, piercing through it, Ghatotkacha thereupon fell down on the car. Beholding him fallen down and believing him to be dead, the mighty car-warrior Dhrishtadyumna took him away from the presence of Drona's son and caused him to be placed upon another car. Thus, O king, that car-force of Yudhishthira turned away from the fight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3807,6 +4276,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The heroic son of Drona having vanquished his foes, uttered a loud roar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पराङ्‌मुखनृपं सैन्यं यौधिष्ठिरं नृप ॥ १८७ ॥  
@@ -3838,6 +4312,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he was worshipped by all men and all thy sons, O sire.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शरशतभिन्नकृत्तदेहै-  
@@ -3861,6 +4340,11 @@ _संजय कहते हैं—_ राजन्! अश्वत्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The earth, strewn all around with the fallen bodies of dead Rakshasas, pierced and mangled with hundreds of arrows, became fierce looking and impassable, as if strewn with mountain summits. The Siddhas and Gandharvas and Pisachas, and Nagas, and birds, and Pitris and ravens and large numbers of cannibals and ghosts, and Apsaras and celestials, all combined in highly applauding the son of Drona.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

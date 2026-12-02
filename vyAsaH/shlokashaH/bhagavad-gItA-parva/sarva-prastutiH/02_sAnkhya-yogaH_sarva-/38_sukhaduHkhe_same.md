@@ -41,6 +41,11 @@ title = "38 सुखदुःखे समे"
 
 2.38 Thus, knowing the self to be eternal, different from the body and untouched by all corporeal alities, remaining unaffected by pleasure and pain resulting from the weapon-strokes etc., inevitable in a war, as also by gain and loss of wealth, victory and defeat, and keeping yourself free from attachment to heaven and such other frutis, begin the battle considering it merely as your own duty. Thus, you will incur no sin. Here sin means transmigratory existence which is misery. The purport is that you will be liberarted from the bondage of transmigratory existence. Thus, after teaching the knowledge of the real nature of the self, Sri Krsna begins to expound the Yoga of work, which, when preceded by it (i.e., knowledge of the self), constitutes the means for liberation.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Making joy and grief equal, (so) gain and loss, victory and defeat, then engage in war. Thus shalt thou incur no sin.'
+</details>
 </details>
 
 </div>
@@ -176,11 +181,29 @@ says:
 भवति।
 </details>
 
+
 <details><summary>रामरायः - ३८</summary>
 
 सुखेति। सुखदुःखसमीकरणफलितार्थमाह— रागद्वेषावकृत्वेति। सुखे रागमकृत्वा, दुःखे द्वेषमकृत्वा चेत्यर्थः। एवं लाभजययोः अलाभाजययोश्च ऊह्यम्। एवं युद्धं कुर्वन् त्वं पापं नावाप्स्यसीत्यन्वयः॥३८॥
 
 [[१००]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Then, treating alike pleasure and pain, gain and loss, success and defeat, prepare for the battle, and thus wilt thou not incur sin.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सुखदुःखे इति । लाभालाभौ जयाजयौ च तत्फलभूते सुखदुःखे च समे कृत्वा । समबुद्धिर्भूत्वा लाभादीनां सिद्ध्यसिद्ध्योर्हर्षविषादावकृत्वेत्यर्थः । मदुक्त्या विधिविधेयो भूत्वा ततो विध्युक्ताय युद्धाय स्वधर्मानुष्ठानाय युज्यस्व यतस्व । एवं विध्युक्तं यत्तदीश्वरार्पणबुद्ध्या करिष्यामीत्येवं निश्चयेन युद्धं कुर्वन् पापं नावाप्स्यसि । ‘ब्रह्मणे ब्राह्मणमालभेत’ इति श्रुत्युक्ते नरमेधे ब्राह्मणमालभ्य कर्ता यथा पापं नाप्नोति तथा ‘ये युध्यन्ते प्रधनेषु’ इति श्रुत्युक्ते स्वधर्मे युद्धे गुर्वादॄन् हत्वा गुर्वादिवधजं पापं नरमेधिवन्नावाप्स्यसीत्यर्थः ।  
+ननु वेदाविनाशिनं नित्यमित्यादिना ब्रह्मविदो न किंचित्कर्तव्यमस्तीत्युपपाद्येदानीं स्वधर्ममपि चेत्यादिना कर्म कर्तव्यमिति त्वया पुनः कर्म विधीयते । दुःखभूयिष्ठस्य कर्मणः करणापेक्षया कर्ता करणं कार्यं च सर्वं मिथ्यैवेति कर्म सर्वं संन्यस्य तूष्णीमवस्थानमेव सुखमिति चेत्सत्यम्, एवंविधज्ञानमेवाहंममेत्यादिसंसारभ्रमविध्वंसकं भवति, तथापि तदारूढविषयं न त्वारुरुक्षुविषयमिति मुमुक्षूणां कर्म तत् संन्यासमार्गपरिज्ञानाय कर्मसंन्यासकर्मयोगयोर्विषयविभागं सूचयितुं कर्मानुष्ठानप्रकारं च बोधयितुमिदमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सुखेति । इष्टविषयलाभजं सुखम् । अनिष्टविषयलाभजं दुःखम् । सुखं च दुःखं च सुखदुःखे समे कृत्वा तयोः कारणभूतौ शत्रूकोशादिप्राप्तिः लाभश्च अलाभस्तद्विपर्ययश्च लाभालाभौ रागद्वेषनिमित्तौ, तथा तयोः कारणभूतौ स्वेन परपरिभवो जयश्चाजयः तद्विपर्ययश्च जयाजयौ समौ कृत्वेत्यर्थः । एतेषां कारणं सर्वत्र हर्षविषादराहित्येन समत्वम् । ततः सर्वत्र समबुद्धितो युद्धाय युज्यस्व । यथा स्वधर्मपरित्यागपूर्वकं परधर्मानुष्ठानात्पापमवाप्स्यसि, तथैवं फलेच्छां विहा स्wइत्छ्... विहायेश्वरार्पणबुद्ध्या युद्धकर्म करोषि चेत् पापं नावाप्स्यसि । किं तु स्वधर्मानुष्ठानतः शुद्धान्तःकरणो भूत्वा ज्ञानद्वारा मोक्षमवाप्स्यसीति भावः ।  
+पूर्वोक्तोपेयभूतप्रत्यक्परैक्यज्ञानयोगमुपसंहरंस्तदुपायभूतं कर्मयोगं प्रस्तौति--
 </details>
 </details>
 
@@ -198,6 +221,11 @@ says:
 
 ॥2.38॥ Sri Jayatirtha did not comment on this sloka৷৷
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Considering as equal pleasure and pain, gain and loss, victory and defeat, prepare thyself for battle; thereby thou shalt not at all incur sin.
+</details>
 </details>
 
 </div>
@@ -213,6 +241,32 @@ says:
 <details><summary>शङ्करनारायणः</summary>
 
 2.38 Sukha-duhkhe etc. For you, performing actions as your own duty, never there is any connection with sin.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ ।  
+ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥ ३९ ॥
+
+एवम् अनेन प्रकारेण वर्तमानः पापं ज्ञातिवधादितः  
+सम्भाव्यमानं किल्विषं न अवाप्स्यसि न लप्स्यसे । कथं वर्तमानः  
+। प्रथमं तावत्  
+यथोपदिष्टार्थनिःसंशयप्रतिपत्तिप्ररूढनिष्प्रकम्पप्रज्ञाप्रत्यब्  
+हिज्ञातसमस्तप्राणभृत्सर्वावस्थाव्यापकसामान्यसंविन्मात्रस्व  
+भावे नित्यनिरुत्तरानन्दनिर्भरतया  
+स्वरूपव्यतिरिक्तप्राप्यपदार्थान्तरप्रेप्साविरहिते सत्ये स्वामिनि  
+अकृत्रिमात्माभिमानमास्थाय  
+मायाव्यामोहजनितदेहाद्यनात्मभूतभावात्मप्रत्ययलक्षणविपर्  
+ययज्ञानैः सर्वप्राणिभिरुपादेयतया हेयतया च परिकल्पितभेदे  
+प्रतिक्षणविनश्वरे सुखदुःखे हर्षविषादौ समे द्रष्टरि आत्मनि  
+दृश्यतामात्रेण सम्बद्धत्वादनुपजनितविशेषात्मकविकारतया  
+निर्विशेषे कृत्वा सम्यक् प्रतिपत्त्या सम्पाद्य, एवमेव तद्धेतुभूतौ  
+राज्यादिलिप्सितार्थलाभालाभौ, तयोरपि हेतुभूतौ जयपराजयौ तथैव  
+समौ निर्विशेषौ सम्पाद्य तत्त्वतो यथावस्थितेन रूपेण  
+निश्चित्येत्यर्थः । एते हि सुखदुःखादयो वेद्यत्वमात्रेण संबद्धा  
+वेदकस्य आत्मनो न कंचित् विकारलेशमर्पयितुं क्षमाः । यथा  
+नीलपीतादयः प्रकाश्यत्वमात्रेण सम्बद्धाः प्रकाशकस्य  
+आलोकस्य
 </details>
 </details>
 
@@ -290,6 +344,16 @@ Make ready for the combat, and thou shalt commit no sin.
 2.38 सुखदुःखे pleasure and pain; समे same; कृत्वा having made; लाभालाभौ
 gain and loss; जयाजयौ victory and defeat; ततः then; युद्धाय for battle;
 युज्यस्व engage thou; न not; एवम् thus; पापम् sin; अवाप्स्यसि shalt incur.Commentary This is the Yoga of eanimity or the doctrine of poise in action. If anyone does any action with the above mental attitude or balanced state of mind he will not reap the fruits of his action. Such an action will lead to the purification of his heart and freedom from birth and death. One has to develop such a balanced state of mind through continous struggle and vigilant efforts.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Regarding pleasure and pain, gain and loss, victory and defeat, as alike, prepare yourself then for battle; you will not thus incur sin.
+</details>
+
+<details><summary>Telang</summary>
+
+Looking alike on pleasure and pain, on gain and loss, on victory and defeat, then prepare for battle, and thus you will not incur sin.
 </details>
 </details>
 

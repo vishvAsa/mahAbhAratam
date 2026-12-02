@@ -40,6 +40,11 @@ title = "14 देवद्विजगुरुप्राज्ञपूज�
 
 17.14 The worship of the gods, the twice-born, preceptors and enlightened ones; purity, viz., by ablutions in sacred water; uprightness, viz., bodily action in accordance with the mind; continence, viz., absence of looking at women etc., considering them as objcts of pleasure; non-injury, viz., not hurting any being - these constitute the austerity of the body.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is called Bodily Austerity (tapas) which consists in the worship of the Devas, the Twice-born, the Teachers and wise men; in cleanliness, rectitude, chastity and harmlessness'.
+</details>
 </details>
 
 </div>
@@ -125,9 +130,26 @@ five are its causes' (18.15).
 केवलेन शरीरेण। पञ्चैते तस्य हेतव इति हि वक्ष्यतीत्थं शारीरं तप उच्यते।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 देवेति। तपस्तावत् त्रिविधम्— शारीरवाचिकमानसिकभेदात्। पुनस्त्रिविधम्— सात्त्विकराजसतामसभेदात्। तत्र प्राथमिक- भेदत्रयं दर्शयति श्लोकत्रयेण। देवाः आदित्यचन्द्रादयः। द्विजाः अतिथ्यादयः। गुरवः पितृविद्यामन्त्रोपदेष्टारः। ‘जनिता चोपनेता च यश्च विद्यां प्रयच्छति। श्वशुरश्चाग्रजो भ्राता पञ्चैते गुरवः स्मृताः॥’ इत्युक्ता वा। प्राज्ञाः पण्डिताः। ब्रह्मचर्यं स्त्रीसम्भाषणाद्यभावः। निर्वर्त्यं साध्यम्। ननु शरीरेण जडेन कथं निर्वर्त्यते? अत आह— शरीरप्रधानैरिति। शरीरं प्रधानं येषां तैः शरीरप्रधानैः। कर्त्रादिभिरिति। कर्ताऽहङ्कारः। आदिपदात् करणानां ग्रहणम्। कर्ता शरीरतादात्म्याध्यासमापन्नः सन् शरीरतादात्म्याध्यासवद्भिरेवे- न्द्रियैर्देवादिपूजां कुर्वन् सन् , ‘ब्राह्मणोऽहमादित्यं हस्ताभ्यां नमस्करोमि, रुद्रं हस्तेन वारिणा अभिषिञ्चामी’त्येवं मन्यत इत्यस्य तपसः शारीरत्वमुक्तमिति भावः। ननु क्वोक्तं शरीरस्य कर्मसाधनत्वम्? अत आह— पञ्चेति। ‘अधिष्ठानं तथा कर्ते’ति श्लोकेनेति भावः। यद्वा कर्त्रादिभिरित्यादिपदाद् ‘अधिष्ठान’मिति श्लोकोक्तकरणादिग्रहणम्। तथा च पञ्चभिः कर्तृकरणशरीरचेष्टादैवैः क्रियमाणमपि देवद्विजा- दिपूजनादिकं शरीरेणैव कृतमिति शारीरमित्युच्यते। कुतः? प्रकृततपसि शरीरस्यैव प्रधानत्वात्। इन्द्रियाद्यधिष्ठितदेहव्यापारो हि पूजादिः॥१४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Worshipping the Gods, the twice-born, teachers and wise men,—purity, straightforwardness, continence, and abstinence from injury are termed the bodily austerity.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+देवेति त्रिभिः । देवा अग्न्यादयः द्विजाः श्रोत्रियाः गुरवः पित्राचार्योपाध्यायाद्याः, प्राज्ञाः ब्रह्मविदः । प्राज्ञा इति द्विजातिभ्यः पृथग्ग्रहणं प्राज्ञत्वमीश्वरप्रसादातिशयेन शतकोटिजन्मार्जितपुण्यविशेषातिशयलब्धेन जात्यन्तरीयाणामपि संभवति । धर्मव्याधादिषु तद्दर्शनात्ततो जात्यन्तरीयाणामपि तेषां भक्त्या समाराध्यत्वबोधनार्थं तेषां पूजनं प्रणामशुश्रूषान्नादिभिराराधनम् । शौचं बाह्याभ्यन्तरशुद्धिः । आर्जवं कर्तव्ये कर्मणि साधुषु च सर्वत्र मनोवाक्कायकर्मणामेकरूपता । ब्रह्मचर्यमनिषिद्धकालरतिः । अहिंसा प्राण्यपीडनम् । चशब्दः समुच्चयार्थः । तदेतत्सर्वं शरीरनिर्वर्त्यत्वाच्छारीरं तप उच्यते ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+देवेति । देवा इन्द्रादयः द्विजाः श्रुताध्ययनसंपन्नाः गुरवो देशिकाः प्राज्ञा गुरुतुल्याः, तेषां पूजनं बाह्यशौचमार्जवमृजुत्वं ब्रह्मचर्यं गुरुकुलवासः अहिंसा च प्राणिमात्रापीडनम् । एतत्सर्वं शरीरेण निर्वर्त्यत्वात् शारीरं तप उच्यते ।  
+शारीरं तप उक्त्वा वाचिकं तप उदाहरति--
 </details>
 </details>
 
@@ -144,6 +166,11 @@ five are its causes' (18.15).
 <details><summary>जयतीर्थः</summary>
 
 ॥17.14॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The worship of Devas (the deities), Brahmanas, preceptors, and men of wisdom, purity, uprightness, Brahmacharya (celibacy) and harmlessness, constitute the Tapas relating to the body.
 </details>
 </details>
 
@@ -242,6 +269,16 @@ The mind also will be thinned out. Suppressed sexdesire will attack you again an
 (in the order of the sixfold virtues. The senses cannot operate without the help of the mind. So the effective remedy for lust and the best aid to celibacy is to control the mind first and then the senses.Intense musing on the objects of the senses does more harm to the inner spiritual life than actual sensegratification. If the mind is not rendered pure by Sadhana; mere mortification of the external senses will not produce the desired effect. Although the external senses are mortified; their internal counterparts which are still energetic and vigorous; revenge upon the mind; and produce intense mental disturbance and wild imagination.To control the mind is diffcult for neophytes or the beginners. It will be extremely difficult to control the mind first when the senses are allowed to run riot. That is the reason why Lord Krishna says Therefore; O Arjuna; mastering first the senses; do thou slay this thing of sin (desire); destructive of wisdom and knowledge.
 (Cf.III.41)The theory or doctrine that the mind should be controlled first is ite correct. This practice is intended for the firstclass type of spiritual aspirants. The middling type of students should control the senses first. The senses always have an outgoing tendency. The mind operates through the senses. Control of the one goes hand in hand with control of the other. Control of the senses is also control of the mind;
 because the mind is a bundle of senses only there is no mind without the senses.Just as an enemy can be easily conered if you have a twopronged attack; so also the mind can be controlled easily if you attack it on two fronts simultaneously -- an external attack on the senses and an internal attack on the mind itself by the eradication of the desires.To say; Control the mind first; you can control the senses (which is one point of view) or Control the senses first; you can control the mind easily (which is another point of view) is simply arguing in a vicious circle like Which came first -- the tree or the seed or You will get the knowledge of the Self if you control all desires -- and you can control all the desires only if you have knowledge of the Self.You need not worry yourself over this seeming paradox. Try to do either of the practices; viz.; control of the mind or control of the senses; according to your liking; capacity; taste and temperament. You can yourself find out by actual practice which is better. As you advance in your practice your doubtwill gradually disapperar and you will enjoy supreme peace and joy.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Worship of the gods, the twice-born, the preceptor and the wise, purity, straightforwardness, continence and non-injury, are said to be physical austerity.
+</details>
+
+<details><summary>Telang</summary>
+
+Paying reverence to gods, Brâhmanas, preceptors, and men of knowledge; purity, straightforwardness, life as Brahmakârin, and harmlessness, (this) is called the penance bodily.
 </details>
 </details>
 

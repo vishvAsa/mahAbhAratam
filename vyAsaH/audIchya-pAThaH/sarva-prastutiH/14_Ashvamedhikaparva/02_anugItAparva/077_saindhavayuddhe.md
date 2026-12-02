@@ -31,6 +31,11 @@ title_full = "077 अर्जुनका सैन्धवोंके सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'There occurred a great battle between the diadem-decked Arjuna and the hundreds of Saindhavas who still lived after the slaughter of their clan (on the field of Kurukshetra).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (जित्वा प्रसाद्य राजानं भगदत्तसुतं तदा।  
@@ -65,6 +70,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing that he of white steeds had entered their territories, those Kshatriyas came out against him, unable to bear that foremost one of Pandu's race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽवतीर्णमुपश्रुत्य विषयं श्वेतवाहनम् ।  
@@ -84,6 +94,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those warriors who were as terrible as virulent poison, finding the horse within their dominion, seized it without being inspired with any fear of Partha who was the younger brother of Bhimasena.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +120,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Advancing against Vibhatsu who waited on foot, armed with his bow, upon the sacrificial steed, they assailed him from a near point.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽविदूराद् धनुष्पाणिं यज्ञियस्य हयस्य च।  
@@ -125,6 +145,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Defeated in battle before, those Kshatriyas of mighty energy, impelled by the desire of victory, surrounded that foremost of men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते तं महावीर्या राजानः पर्यवारयन्।  
@@ -144,6 +169,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Proclaiming their names and families and their diverse feats, they showered their arrows on Partha. Pouring showers of arrows of such fierce energy as were capable of impeding the course of hostile elephants, those heroes surrounded the son of Kunti, desirous of vanquishing him in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +215,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Themselves seated on cars, they fought Arjuna of fierce feats who was, on foot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समीक्ष्य च तं कृष्णमुग्रकर्माणमाहवे।  
@@ -204,6 +239,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From every side they began to strike that hero, that slayer of the Nivatakavachas, that destroyer of the Samasaptakas, that killer of the king of the Sindhus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +265,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surrounding him on every side as within a cage by means of a thousand cars and ten thousand horses, those brave warriors expressed their exaltation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथसहस्रेण हयानामयुतेन च।  
@@ -244,6 +289,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Recollecting the slaughter by Dhananjaya of Jayadratha in battle, O thou of Kuru's race, they poured heavy showers of arrows on that hero like a mass of clouds showering a heavy downpour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +315,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Over-whelmed with that arrowy shower, Arjuna looked like the sun covered by a cloud.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पर्जन्यवत् सर्वे शरवृष्टीरवासृजन्।  
@@ -284,6 +339,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That foremost son of Pandu, in the midst of that cloud of arrows, resembled a bird in the midst of an iron cage, O Bharata. Seeing the son of Kunti thus afflicted with shafts, cries of Oh and Alas were uttered by the three worlds and the Sun himself became shorn of his splendour. Then, O king, a terrible wind began to blow, and Rahu swallowed up both the Sun and the Moon at the same time. Many meteors struck the solar disc and then shot in different directions. The prince of mountains, viz., Kailasa, began to tremble.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +390,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The seven (celestial) Rishis, as also the other Rishis of Heaven, penetrated with fear, and afflicted with grief and sorrow, breathed hot sighs. Piercing through the welkin, those meteors fell on the lunar disc as well. All the points of the compass became filled with smoke and assumed a strange aspect. Reddish clouds, with flashes of lightning playing in their midst and the bow of Indra measuring them from side to side, suddenly covered the welkin and poured flesh and bloods on the Earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +486,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even such was the aspect which all nature assumed when that hero was overwhelmed with showers of shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रासभारुणसंकाशा धनुष्मन्तः सविद्युतः ।  
@@ -445,6 +515,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, when Phalguna, that foremost one among the Bharatas, was thus afflicted, those marvels were seen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +566,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Overwhelmed by that dense cloud of arrows, Arjuna became stupefied.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् मोहमनुप्राप्ते शरजालं महत् तदा।  
@@ -510,6 +590,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His bow, Gandiva, fell down from his relaxed grip and his leathern fence also slipped down. When Dhananjaya became stupefied, the Saindhava warriors once more shot at that senseless warrior, without loss of time, innumerable other shafts. Understanding that the son of Pritha was deprived of consciousness, the deities, with hearts penetrated by fear, began to seek his welfare by uttering diverse benedictions. Then the celestial Rishis, the seven Rishis, and the regenerate Rishis, became engaged in silent recitations from desire of giving victory to Pritha's son of great intelligence. When at last the energy of Partha blazed forth through those acts of the denizens of Heaven, that hero, who was conversant with celestial weapons of high efficacy, stood immovable like a hill.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +636,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The delighter of the Kurus then drew his celestial bow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रदीपिते देवैः पार्थतेजसि पार्थिव।  
@@ -570,6 +660,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as he repeatedly stretched the bowstring, the twang that followed resembled the loud sound of some mighty machine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -591,6 +686,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like Purandara pouring rain, the puissant Arjuna then, with that bow of his, poured incessant showers of shafts on his foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स शरवर्षाणि प्रत्यमित्रान् प्रति प्रभुः।  
@@ -610,6 +710,13 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Pierced by those shafts the Saindhava warriors with their chiefs became invisible like trees when covered with locusts. They were frightened at the very sound of Gandiva, and afflicted by fear they fled away.
+
+In grief of heart they shed tears and uttered loud lamentations.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +758,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty warrior moved amidst that host of foes with the celerity of a fiery wheel, all the time piercing those warriors with his arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तु सर्वान् नरव्याघ्रःसैन्धवान् व्यचरद् बली।  
@@ -677,6 +789,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like the great Indra, the wielder of the thunder-bolt, that slayer of foes, viz., Arjuna, shot from his bow in every direction that shower of arrows which resembled a sight produced by magic (instead of any human agency).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिन्द्रजालप्रतिमं बाणजालममित्रहा ।  
@@ -696,6 +813,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Kaurava hero, piercing the hostile host with showers of arrows, looked resplendent like the autumnal Sun when he disperses the clouds with his powerful rays.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

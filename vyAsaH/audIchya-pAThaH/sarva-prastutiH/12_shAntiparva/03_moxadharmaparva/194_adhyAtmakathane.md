@@ -29,6 +29,11 @@ title_full = "194 अध्यात्मज्ञानका निरूप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Tell me, O grandsire, what and of what nature is that which is called by the name of Adhyatma and which is laid down for every person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्यात्मं नाम यदिदं पुरुषस्येह चिन्त्यते।  
@@ -53,6 +58,15 @@ _युधिष्ठिरने पूछा—_ पितामह! शा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou that art acquainted with Brahma, whence has this universe consisting of mobile and immobile things, been created? When universal destruction sets in, to whom does it go? It behoveth thee to discourse to me upon this topic.' [^g12_12_194_1_n1] [^g12_12_194_1_n2]
+
+[^g12_12_194_1_n1]: Adhyatma is anything that depends on the mind. Here it is, as explained by the commentator, used for yoga-dharma as depending upon or as an attribute of the mind. Generally speaking, all speculations on the character of the mind and its relations with external objects are included in the word Adhyatma.
+
+[^g12_12_194_1_n2]: After Bhrigu's discourse to Bharadwaja this question may seem to be a repetition. The commentator explains that it arises from the declaration of Bhishma that Righteousness is a property of the mind, and is, besides, the root of everything. (V 31, sec. 193, ante). Hence the enquiry about Adhyatma as also about the origin of all things.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -83,6 +97,11 @@ _युधिष्ठिरने पूछा—_ पितामह! शा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said 'This, Adhyatma, O son of Pritha, that thou askest me about, I will presently discourse upon. It is highly agreeable and productive of great felicity. Great teachers have (before this) show the truths about Creation and the Destruction (of the universe). Knowing those truths, a person may obtain, even in this world, great satisfaction and felicity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +155,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such knowledge may lead also to the acquisition of great fruits, and it is highly beneficial to all creatures. Earth, air, space, water, and light numbered as the fifth, are regarded as Great Creatures. These constitute both the origin and the destruction of all created objects.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवी वायुराकाशमापो ज्योतिश्च पञ्चमम्।  
@@ -186,6 +210,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto him from whom these great primal elements take their origin, they return repeatedly, severing themselves from all creatures (into whose compositions they enter), even like the waves of the ocean (subsiding into that from which they seem to take their rise). As the tortoise stretches its limbs and withdraws them again, even so the Supreme Soul creates all objects and again withdraws into Himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसार्य च यथाङ्गानि कूर्मः संहरते पुनः।  
@@ -217,6 +246,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Creator places the five primal elements in all created objects in different proportions. The living creature, however, does not see it (through ignorance). Sound, the organs of hearing, and all holes,--these three,--spring from Space as their progenitor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभूतानि पञ्चैव सर्वभूतेषु भूतकृत्।  
@@ -241,6 +275,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Touch, action, and skin are the triple attributes of the Wind. Form, eye, and digestion are the triple attributes of Fire or Energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +306,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Taste, all liquid secretions, and the tongue represent the three attributes of Water. Scents, the nose, and the body are the triple properties of Earth. The great (primal) elements are five.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपं चक्षुस्तथा पाकस्त्रिविधं तेज उच्यते।  
@@ -292,6 +336,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mind is the sixth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घ्रेयं घ्राणं शरीरं च एते भूमिगुणास्त्रयः।  
@@ -316,6 +365,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The senses and the mind, O Bharata, are (the sources of all) the perceptions of a living creature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +452,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The seventh is called the understanding; and the eighth is the soul. The senses are for perceiving; the mind (unable to deal with those perceptions) produces uncertainty. The understanding reduces all perceptions to certainty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरुषैरिन्द्रियाणीह वेदितव्यानि कृत्स्नशः ।  
@@ -422,6 +481,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Soul exists as a witness (without acting).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +543,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All that is above the two feet, all that is behind, and all that is above, are seen by the Soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तन्मयमेवैतत् सर्वं स्थावरजङ्गमम्।  
@@ -529,6 +598,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know that the Soul pervades the entire being without any space being left unoccupied.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वचा स्पर्शयते स्पर्शं बुद्धिर्विक्रियतेऽसकृत्।  
@@ -553,6 +627,15 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All men should know the senses, the mind, and the understanding fully. The three states or qualities called Darkness, Passion, and Goodness, exist, dependent on the senses, the mind, and the understanding. Man, by apprehending with the aid of his intelligence, the manner in which creatures come and leave the world, is sure to gradually attain to steadfast tranquillity. The three qualities (already mentioned, viz., Darkness, Passion, and Goodness), lead the understanding (to worldly attachments). In this respect, the Understanding (or Intelligence) is identical with the Senses and the Mind. The Understanding, therefore, is identical with the six (the five senses and the mind), and also with the objects comprehended by it.
+
+When, however, the Understanding is destroyed, the three qualities (of Darkness, Passion, and Goodness) are incapable of leading to action. This universe of immobile and mobile things consists of that intelligence. It is from that Intelligence that everything arises and it is into it that everything subsides. For this reason, the scriptures indicate that everything is a manifestation of Intelligence. That by which one hears is the ear. That by which one smells is called the organ of smell, and that by which one distinguishes the tastes is called the tongue. By the coat that covers the body one acquires perception of touch. That which is called the Intelligence undergoes modifications. When the Intelligence desires anything it comes to be called Mind. The foundations upon which the Intelligence rests are five in number, each serving a different purpose. They are called the senses. The invisible principle, viz., Intelligence rests on them. The Intelligence that exists in a living creature concerns itself with the three states (called Passion, Darkness, and Goodness). Sometimes it obtains joy and sometimes misery. Sometimes it becomes divested of both joy and misery. Even thus the Intelligence exists in the minds of all men. Sometimes the Intelligence which is made up of the triple states (already mentioned), transcends those three states (by yoga), like the lord of rivers, viz., the Ocean, with his surges, transgressing his high continents.
+
+That Intelligence which transcends the three qualities exist in the mind in a pure state of (unmodified) existence: alone. The quality of Darkness, however, that impels to action, soon pursues it. At that time, the Intelligence sets all the senses to action. The properties of the three are even thus: joy dwells in Goodness; sorrow in Passion; delusion in Darkness. All the states that exist (of the mind) are included in the three (that have been named). I have now, O Bharata, told thee about the course of the Understanding. An intelligent man should subdue all his senses.. The three qualities of Goodness, Passion, and Darkness, are always attached to living creatures. Three kinds of intelligence also are noticeable in every creature, viz., that which depends upon Goodness, that upon Passion, and that upon Darkness, O Bharata. The quality of Goodness brings happiness; the quality of Passion produces sorrow; and if these two combine with the quality of Darkness, then neither happiness nor sorrow is produced (but, instead, only delusion or error).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +662,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Every state of happiness that appears in the body or the mind is said to be due to the quality of Goodness. A state of sorrow, disagreeable to oneself', that comes, is due to nothing but the quality of Passion. One should never think of it with fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -652,6 +740,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That state, again, which is allied with delusion and error, and in consequence of which one knows not what to do, which is unascertainable and unknown, should be regarded as belonging to the quality of Darkness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिभावगता बुद्धिर्भावे मनसि वर्तते।  
@@ -676,6 +769,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Gladness, satisfaction, delight, happiness, tranquillity of heart, these are the properties of the state of Goodness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +825,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Man sometimes obtains a measure of them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति बुद्धिगतिः सर्वा व्याख्याता तव भारत।  
@@ -752,6 +855,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Discontent, heart-burning, grief, cupidity, vindictiveness are all indications of the state of Passion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -785,6 +893,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are seen with or without adequate causes for producing them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखस्पर्शः सत्त्वगुणो दुःखस्पर्शो रजोगुणः।  
@@ -816,6 +929,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Disgrace, delusion, error, sleep and stupefaction, that overtake one through excess of ill-luck, are the various properties of the state of Darkness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +980,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That person whose mind is far-reaching, capable of extending in all directions, mistrustful in respect of winning the objects it desires, and well-restrained, is happy both here and hereafter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ यन्मोहसंयुक्तमव्यक्तविषयं भवेत् ।  
@@ -907,6 +1030,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Mark the distinction between these two subtile things, viz., Intelligence and Soul. One of these (viz., intelligence), puts forth the qualities. The other (viz., the Soul), does nothing of the kind. A gnat and a fig may be seen to be united with each other. Though united, each however is distinct from the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतुष्टिः परितापश्च शोको लोभस्तथाक्षमा।  
@@ -931,6 +1059,13 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, Intelligence and Soul, though distinguished from each other, by their respective natures, yet they may always be seen to exist in a state of union. A fish and water exist in a state of union, Each, however, is different from the other. The same is the case with Intelligence and Soul.
+
+The qualities do not know the Soul, but the Soul knows them all. The Soul is the spectator of the qualities and regards them all as proceeding from itself. The soul, acting through the senses, the mind, and the understanding numbering as the seventh, all of which are inactive and have no self-consciousness, discovers the objects (amid which it exists) like a (covered) lamp showing all objects around it by shedding its rays through an aperture in the covering. The understanding or Intelligence creates all the qualities. The Soul only beholds them (as a witness). Even such is certainly the connection between the intelligence and the Soul. There is no refuge on which either Intelligence or Soul depends. The Understanding creates the mind, but never the qualities. When the soul, by means of the mind, sufficiently restrains the rays that emanate from the senses, it is then that it becomes manifest (to the Understanding) like a lamp burning within a vessel that covers it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1038,6 +1173,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That person who renounces all ordinary acts, practises penances, devotes himself to study the Soul, taking a delight therein, and regards himself as the Soul of all creatures, acquires a high end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथग्भूतौ प्रकृत्या तौ सम्प्रयुक्तौ च सर्वदा।  
@@ -1094,6 +1234,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As an aquatic fowl, while moving over the waters, is never drenched in that element, even thus does a person of wisdom move (in the world) among creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियैस्तु प्रदीपार्थं कुरुते बुद्धिसप्तमैः।  
@@ -1144,6 +1289,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By the aid of one's intelligence one should act in the world after this fashion, without grief, without joy, with an equal eye for all, and destitute of malice and envy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रयो नास्ति सत्त्वस्य क्षेत्रज्ञस्य च कश्चन।  
@@ -1168,6 +1318,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One living in this way succeeds in creating the qualities (instead of being oneself affected by them), like a spider creating threads. The qualities should, indeed, be regarded as the threads of the spider. Some say that the qualities in respect of such men are not lost.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1219,6 +1374,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some say that they are all lost.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वारिचरः पक्षी सलिलेन न लिप्यते।  
@@ -1269,6 +1429,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those who say that they are not lost rely upon the revealed scriptures (viz., the Srutis), which do not contain any declaration to the contrary.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावयुक्त्या युक्तस्तु स नित्यं सृजते गुणान्।  
@@ -1302,6 +1467,13 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They, on the other hand, who say that the qualities are all lost rely on the Smritis. Reflecting upon both these opinions, one should judge oneself as to which of them is right. One should thus get over this hard and knotty question which is capable c f disturbing the understanding by doubt, and thereby win happiness. When that doubt will be removed, one will no longer have to indulge in sorrow of any kind. Men of filthy hearts may by knowledge obtain success like persons plunging in a well-filled stream purifying themselves of all filth. One who has to cross a broad river does not feel happy at only seeing the other shore. If the case were otherwise (i.e., if by only beholding the other shore one could reach it by a boat), then might one become happy. The matter is otherwise with one acquainted with the Truth. The mere knowledge of Truth will bring him happiness.
+
+As soon as such knowledge begins to bear fruits, the person may be regarded to have reached the other shore. They who thus know the Soul as freed from all worldly objects and is but the One, are said to obtain high and excellent knowledge. A person by knowing the origin and the end of all creatures, which is even such, and by reflecting upon the matter, gradually obtains infinite happiness. He that has understood the triple aggregate (viz., that it is liable to destruction instead of being eternal), and reflecting upon it, casts it away, succeeds by yoga to behold the Truth and obtain perfect felicity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रध्वस्ता न निवर्तन्ते निवृत्तिर्नोपलभ्यते।  
@@ -1330,6 +1502,13 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Soul is incapable of being seen unless the senses, which are employed on diverse objects and are difficult of being controlled, be all duly restrained. He that knows this is really wise. What other indication is there of a wise man? Acquiring this knowledge, men possessed of intelligence regard themselves to be crowned with success. That which inspires the ignorant with fear can never inspire fear in persons of Knowledge. There is no higher end for anybody (than Emancipation). In consequence, however, of the excess or otherwise of good qualities, the sages say that differences are observable in respect of the degree of Emancipation. A person by acting without expectation of fruits succeeds (by those acts) in annihilating his sinful acts of a former period.
+
+To one possessed of wisdom, the acts of a former period (thus washed off) and those of this life also (which are accomplished without expectation of fruit), do not become productive of any disagreeable consequence (such as immurement in hell). But how can acts, if he continues to be engaged in accomplishing acts, bring about what is agreeable (viz., Emancipation)? People censure a person that is afflicted (with lust, envy, and other evil passions). Those vices hurl the person in his next life into diverse kinds of inferior orders.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1386,6 +1565,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Mark with close attention the vicious in this world who grieve exceedingly for the loss of their possessions (such as sons and wives, etc.).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1497,6 +1681,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold also those that are gifted with judgment and who never grieve when thrown into similar circumstances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् बुद्‌ध्वा भवेद् बुद्धः किमन्यद्‌ बुद्धलक्षणम्।  
@@ -1523,6 +1712,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those that are conversant with both (i.e., with gradual Emancipation and immediate Emancipation), deserve to be called truly wise.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

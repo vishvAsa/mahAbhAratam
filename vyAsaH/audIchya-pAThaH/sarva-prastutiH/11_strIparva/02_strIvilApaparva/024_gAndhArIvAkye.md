@@ -29,6 +29,11 @@ title_full = "024 भूरिश्रवाके पास उसकी प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Gandhari said, ‘Behold the son of Somadatta, who was slain by Yuyudhana, pecked at and torn by a large number of birds!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोमदत्तसुतं पश्य युयुधानेन पातितम्।  
@@ -53,6 +58,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Burning with grief at the death of his son, Somadatta, O Janardana, (as he lies there) seems to censure the great bowman Yuyudhana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There the mother of Bhurishrava, that faultless lady, overcome with grief, is addressing her lord Somadatta, saying, "By good luck, O king, thou seest not this terrible carnage of the Bharatas, this extermination of the Kurus, this sight that resembles the scenes occurring at the end of the yuga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +135,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By good luck, thou seest not thy heroic son, who bore the device of the sacrificial stake on his banner and who performed numerous sacrifices with profuse presents to all, slain on the field of battle. By good luck, thou hearest not those frightful wails of woe uttered amidst this carnage by thy daughters-in-law like the screams of a flight of cranes on the bosom of the sea.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या यूपध्वजं पुत्रं वीरं भूरिसहस्रदम्।  
@@ -160,6 +180,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy daughters-in-law, bereaved of both husbands and sons, are running hither and thither, each clad in a single piece of raiment and each with her black tresses all dishevelled.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकवस्त्रार्धसंवीताः प्रकीर्णासितमूर्धजाः ।  
@@ -188,6 +213,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By good luck, thou seest not thy son, that tiger among men, deprived of one of his arms, overthrown by Arjuna, and even now in course of being devoured by beasts of prey. By good luck, thou seest not today thy son slain in battle, and Bhurishrava deprived of life, and thy widowed daughters-in-law plunged into grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वापदैर्भक्ष्यमाणं त्वमहो दिष्ट्या न पश्यसि।  
@@ -209,6 +239,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By good luck, thou seest not the golden umbrella of that illustrious warrior who had the sacrificial stake for the device on his banner, torn and broken on the terrace of his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +270,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There the black-eyed wives of Bhurishrava are indulging in piteous lamentations, surrounding their lord slain by Satyaki. Afflicted with grief on account of the slaughter of their lords, those ladies, indulging in copious lamentations, are falling down on the earth with their faces towards the ground, and slowly approaching thee, O Keshava! Alas, why did Arjuna of pure deeds perpetrate such a censurable act, since he struck off the arm of a heedless warrior who was brave and devoted to the performance of sacrifices. Alas, Satyaki did an act that was still more sinful, for he took the life of a person of restrained soul while sitting in the observance of the praya vow. Alas, O righteous one, thou liest on the ground, slain unfairly by two foes." Even thus, O Madhava, those wives of Bhurishrava are crying aloud in woe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +341,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There, those wives of that warrior, all possessed of slender waists, are placing upon their laps the lopped off arm of their lord and weeping bitterly!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पापतरं कर्म कृतवानपि सात्यकिः।  
@@ -353,6 +398,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Here is that arm which used to invade the girdles, grind the deep bosoms, and touch the navel, the thighs, and the hips, of fair women, and loosen the ties of the drawers worn by them!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्या यूपध्वजस्यैषा करसम्मितमध्यमा ।  
@@ -372,6 +422,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here is that arm which slew foes and dispelled the fears of friends, which gave thousands of kine and exterminated Kshatriyas in battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +468,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the presence of Vasudeva himself, Arjuna of unstained deeds, lopped it off thy heedless self while thou wert engaged with another in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवस्य सांनिध्ये पार्थेनाक्लिष्टकर्मणा ।  
@@ -432,6 +492,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What, indeed, wilt thou, O Janardana, say of this great feat of Arjuna while speaking of it in the midst of assemblies. What also will the diadem-decked Arjuna himself say of it?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +518,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Censuring thee in this way, that foremost of ladies hath stopped at last. The co-wives of that lady are piteously lamenting with her as if she were their daughter-in-law!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं गर्हयित्वैषा तूष्णीमास्ते वराङ्गना।  
@@ -472,6 +542,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"‘There the mighty Shakuni, the chief of gandharvas, of prowess incapable of being baffled, hath been slain by Sahadeva, the maternal uncle by the sister’s son! Formerly, he used to be fanned with a couple of gold-handed fans!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +588,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, now, his prostrate form is being fanned by birds with their wings! He used to assume hundreds and thousands of forms. All the illusions, however, of that individual possessed of great deceptive powers, have been burnt by the energy of the son of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स्वरूपाणि कुरुते शतशोऽथ सहस्रशः।  
@@ -533,6 +613,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+An expert in guile, he had vanquished Yudhishthira in the assembly by his powers of deception and won from him his vast kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मायया निकृतिप्रज्ञो जितवान् यो युधिष्ठिरम्।  
@@ -552,6 +637,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Pandu, however, hath now won Shakuni’s life-breaths. Behold, O Krishna, a large number of birds is now sitting around Shakuni. An expert in dice, alas, he had acquired that skill for the destruction of my sons. This fire of hostility with the Pandavas had been ignited by Shakuni for the destruction of my children as also of himself and his followers and kinsmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +682,11 @@ _गान्धारी बोलीं—_ माधव! देखो, सा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like those acquired by my sons, O puissant one, by the use of weapons, this one too, however wicked-souled, has acquired many regions of bliss by the use of weapons. My fear, O slayer of Madhu, is that that crooked person may not succeed in fomenting dissensions even (there, the region attained by them) between my children, all of whom are confiding and possessed of candour!’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -28,6 +28,10 @@ title = "15 मामुपेत्य पुनर्जन्म"
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः - मूलम्</summary>
 
+अतः परम् अध्यायशेषेण  
+ज्ञानिनः कैवल्यार्थिनश् चापुनरावृत्तिम्  
+ऐश्वर्यार्थिनः पुनरावृत्तिं चाह --
+
 ॥8.15॥**मां** प्राप्य **पुनः** निखिल**दुःखालयम्** अस्थिरं **जन्म न प्राप्नुवन्ति** यत एते **महात्मानः** महामनसो यथावस्थितमत्स्वरूपज्ञाना अत्यर्थमत्प्रियत्वेन मया विना आत्मधारणम् अलभमाना मय्य् आसक्तमनसो मदाश्रया माम् उपास्य परमसंसिद्धिरूपं मां प्राप्ताः। ऐश्वर्यगतिं प्राप्तानां भगवन्तं प्राप्तानां च पुनरावृत्तौ अपुनरावृत्तौ च हेतुम् अनन्तरम् आह --
 </details>
 
@@ -39,6 +43,11 @@ title = "15 मामुपेत्य पुनर्जन्म"
 <details><summary>आदिदेवानन्दः</summary>
 
 8.15 Having attained Me, they are not subject to rirth, which leads to a condition that is transient and an abode of sorrow. These great souls, i.e., men of noble minds, worship and attains Me as the sorrow object of attainment; because they possess knowledge of My essential nature as it really is; they are unable to maintain or sustain themselves without Me, as I am exceedingly dear to them. With their minds deeply attached to Me and completely dependent on Me, they reach Me as the supreme goal. Sri Krsna next teaches the reason for the return to Samsara of those aspirants for Aisvarya (prosperity) and for the non-return to Samsara of those who have reached the Lord:
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'By attaining Me, the noble souls, who have reached supreme perfection, shall not go back to re-birth—the home of woe,—and transient.'
 </details>
 </details>
 
@@ -142,9 +151,10 @@ return;' This is being answered:
 प्राप्य सिद्धिं गता इति वदतोपासकानां क्रममुक्तिर्दर्शिता।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
-मामिति। ‘तस्याहं सुलभः पार्थ’ इत्यत्राक्षिपति—तवेति। किं फलं स्यात्? मद्भावं मत्सायुज्यमिति यावत्। आदिपदाद् आधिदैविकाधिभौतिकग्रहणम्। [^१_४३३]दुःखालयमित्यस्यार्थान्तरमाह— आलयमिति। आलयं लयपर्यन्तं तस्मिन् पुनर्जन्मनि दुःखानि सन्तीत्यर्थः। दुःखान्यालयं यस्मिन् तद्दुःखालयमिति समासः। अनवस्थितं नैकरूपं स्वरूपं यस्य तत्। देवमनुष्याद्यनेकाकारत्वा- ज्जन्मन इति भावः। एतेन ब्रह्मणोऽदुःखालयत्वं शाश्वतत्वं च सूच्यते। मोक्षाख्यां सिद्धमिति शेषः[^२_४३३](../../../../../../../static/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/15_mAmupetya_punarja.md/?)। गतमिति वा। मामुपेत्य न प्राप्नुवन्तीत्यनेन सिद्धमर्थमाह— ये पुनरिति। पुनरावर्तन्ते पुनर्जन्म प्राप्नुवन्तीत्यर्थः। महात्मानः परमां संसिद्धिं गताः, अत एव मामुपेत्य अशाश्वतं दुःखालयं पुनर्जन्म नाप्नुवन्ति। 
+मामिति। ‘तस्याहं सुलभः पार्थ’ इत्यत्राक्षिपति—तवेति। किं फलं स्यात्? मद्भावं मत्सायुज्यमिति यावत्। आदिपदाद् आधिदैविकाधिभौतिकग्रहणम्। [^१_४३३]दुःखालयमित्यस्यार्थान्तरमाह— आलयमिति। आलयं लयपर्यन्तं तस्मिन् पुनर्जन्मनि दुःखानि सन्तीत्यर्थः। दुःखान्यालयं यस्मिन् तद्दुःखालयमिति समासः। अनवस्थितं नैकरूपं स्वरूपं यस्य तत्। देवमनुष्याद्यनेकाकारत्वा- ज्जन्मन इति भावः। एतेन ब्रह्मणोऽदुःखालयत्वं शाश्वतत्वं च सूच्यते। मोक्षाख्यां सिद्धमिति शेषः[^२_४३३](../../../../06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/08_axara-para-brahma-yo/?)। गतमिति वा। मामुपेत्य न प्राप्नुवन्तीत्यनेन सिद्धमर्थमाह— ये पुनरिति। पुनरावर्तन्ते पुनर्जन्म प्राप्नुवन्तीत्यर्थः। महात्मानः परमां संसिद्धिं गताः, अत एव मामुपेत्य अशाश्वतं दुःखालयं पुनर्जन्म नाप्नुवन्ति। 
 
 [^१_४३३]: भाष्ये— ‘आलयं तस्मिन् दुःखानि’ इति रा.पा. भाति। 
 
@@ -159,6 +169,11 @@ return;' This is being answered:
 न च कान्तां प्राप्येत्यत्रेव मामुपेत्येत्यत्रापि जीवेश्वरयोः संयोगोऽर्थ इति वाच्यम् , सावयवद्रव्ययोरवयवसंयोगद्वारा संयोग- संभवेऽपि निरवयवयोः संयोगासंभवात्। जीवेश्वरयोः निरवयवत्वं च संप्रतिपन्नम्। अत एवेश्वरस्य चिद्वैशिष्ट्यासंभवात् चिदचिद्विशिष्ट ईश्वर इति वादोऽस्यात्यन्तमयुक्तः। न च लक्ष्मीवदनन्तवद् वा जीवः सशरीरः सशरीरमीश्वरं संश्लिष्याऽऽस्ते इति वाच्यम्। औपाधिकस्य तादृशसंश्लेषस्यानित्यत्वाद् विश्लेषस्यापि सम्भवाद् मामुपेत्य न पुनरावर्तत इति वक्तुमयुक्तत्वात्। लक्ष्म्या अपि विष्णुं विहाय क्षीरसमुद्रे पुनर्जातत्वात्। सशरीराणामनन्तानां जीवानां मुक्तानां परिच्छिन्नविष्णुशरीरसंश्लेषस्याप्यसम्भवात्। गरुड- विष्वक्सेनादीनां विश्लेषेणैव सत्त्वात्। एवंविधसशरीरेश्वरस्यैव रामकृष्णादिरूपेण पुनरावृत्तौ तद्भक्तानां पुनरावृत्तेः पुनः कैमुतिकन्याय- सिद्धत्वात्।  
 
 तस्मादशरीर एवेश्वरः, न तु विशिष्टः। जीवश्चाविद्यया सशरीरोऽपि विद्यया शरीरबन्धान्निर्मुक्त ईश्वरभावमशरीरत्वं मोक्षमापद्यते, न पुनरावर्तत इति स्थितम्॥१५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having attained to Me, they do not again attain birth, which is the seat of pain and is not eternal, they having reached highest perfection.
 </details>
 </details>
 
@@ -184,6 +199,11 @@ return;' This is being answered:
 तत्र स्वयम्प्राप्तानां जन्माभावे हेतुरयमुच्यते। न तु भगवत्प्राप्तेरन्या
 परमसंसिद्धिप्राप्तिरित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Mahatmas that have achieved the highest accomplishment, having (once) reached Me do not again obtain birth, the abode of misery, the impermanent state.
+</details>
 </details>
 
 </div>
@@ -199,6 +219,27 @@ return;' This is being answered:
 <details><summary>शङ्करनारायणः</summary>
 
 8.15 Mam upetya etc. In the next verse it is going to be asserted that from all others (other goals) one has to return back. But \[in the present verse it is declared that \] 'having attained Me, the Yogins do not again suffer from fear of rirth etc.'
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।  
+नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः ॥ १५ ॥
+
+महात्मानः यथोक्तज्ञानपरिशीलनभावात् महान्  
+सर्वातिशायी परमेश्वर एव आत्मा येषां, ते तथा, अत एव मां  
+यथोक्तया भक्त्या उपेत्य समाश्रित्य परमां संसिद्धिम्  
+अभेदसमापत्तिलक्षणां परमां फलसंपत्तिमितः संसारात्  
+गताः सन्तः
+
+प्. १८५) पुनः भूयो जन्म देहान्तरप्राप्तिं नाप्नुवन्ति न लभन्ते ।  
+कीदृशं जन्म । दुःखानामाध्यात्मिकादीनां संग्रहात्  
+त्रिप्रकाराणां विस्तारतोऽनन्तभेदानामालयमास्पदम्, तथा  
+अशाश्वतम् अवश्यमनुषक्तशरीरेन्द्रियादिसर्वस्वविनाशम् । अनात्मनि  
+आत्मप्रत्ययनिबन्धना सर्वदुःखयोगिता  
+जन्मविनाशादिविकारसंबद्धता च जीवानां सामान्यं  
+परमकारणमेकमात्मानं मामहन्तया प्रतिपन्नानां पुनर्न  
+संभवतीति तात्पर्यम् ॥ १५ ॥
 </details>
 </details>
 
@@ -270,6 +311,16 @@ which is the place of pain and is non-eternal: they have reached the highest per
 Mahatmas or the great souls; संसिद्धिम् to perfection; परमाम् highest;
 गताः having reached.Commentary Birth is the home of pain or seat of sorrow arising from the body. Study the Garbhopanishad. There the nature of pain; i.e.; how the child is confined in the womb; and how it is pressed during its passage along the vaginal canal and the neck of the womb or uterus; is described. Further it is much affected by the PrasutiVayu (the vital air which is responsible for the delivery of the child).Mahatmas (great souls) are free from Rajas and Tamas.Having attained Me This denotes KramaMukti or gradual liberation. The devotees who pass along the Devayana through the force of their Upasana; attain to Brahmaloka (the world of Brahma the Creator) or Satyaloka (the world of truth; the highest of the seven worlds) and there enjoy all the divine wealth and glory of the Lord and then attain to Kaivalya Moksha
 (final liberation) through the knowledge of Brahman; along with Brahma during the cosmic dissolution.Mahatmas or great souls who have attained Moksha do not come again to birth. Those who have not attained Me; take birth again in this world.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The great-souled ones, having attained Me, have no more birth, which is the abode of misery and non-eternal, for they have attained the highest perfection.
+</details>
+
+<details><summary>Telang</summary>
+
+The high-souled ones, who achieve the highest perfection, attaining to me, do not again come to life, which is transient, a home of woes.
 </details>
 </details>
 

@@ -159,6 +159,11 @@ title_full = "038 युधिष्ठिरका शिशुपालको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–2)</summary>
+
+"Vaisampayana said,--Then the king Yudhishthira hastily ran after Sisupala and spoke unto him sweetly and in a conciliating tone the following words,--'O lord of earth, what thou hast said is scarcely proper for thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा शिशुपालमुपाद्रवत्।  
@@ -209,6 +214,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, it is highly sinful and needlessly cruel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि धर्मं परं जातु नावबुध्येत पार्थिवः।  
@@ -233,6 +243,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Insult not Bhishma, O king, by saying that he doth not know what virtue is.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +274,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 5–22)</summary>
+
+Behold, these many kings, older than thou art, all approve of the worship offered unto Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -709,6 +729,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 23–27)</summary>
+
+It behoveth thee to bear it patiently like them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्ण एव हि लोकानामुत्पत्तिरपि चाप्ययः।  
@@ -900,6 +925,11 @@ _युधिष्ठिर बोले—_ पितामह! मैं इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O ruler of Chedi, Bhishma knoweth Krishna truly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तदा भीष्मः प्रोवाच भरतर्षभम्।  
@@ -924,6 +954,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 29–50)</summary>
+
+Thou knowest him not so well as this one of the Kuru race.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1381,6 +1416,11 @@ _भीष्म बोले—_ राजा युधिष्ठिर! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 51–58)</summary>
+
+"Bhishma also, after this, said,--He that approveth not the worship offered unto Krishna, the oldest one in the universe, deserveth neither soft words nor conciliation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुप्त्वा युगसहस्रं स प्रादुर्भवति कार्यवान्।  
@@ -1547,6 +1587,11 @@ _भीष्म बोले—_ राजा युधिष्ठिर! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 59–64)</summary>
+
+The chief of warriors of the Kshatriya rare who having overcome a Kshatriya in battle and brought him under his power, setteth him free, becometh the guru (preceptor or master) of the vanquished one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ पुराथ दिवं सर्वां प्राप्तौ राजन् महासुरौ।  
@@ -1689,6 +1734,11 @@ _भीष्म बोले—_ राजा युधिष्ठिर! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 65–84)</summary>
+
+I do not behold in this assembly of kings even one ruler of men who hath not been vanquished in battle by the energy of this son of the Satwata race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2130,6 +2180,11 @@ _भीष्मजी कहते हैं—_ कुरुनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This one (meaning Krishna) here, of undefiled glory, deserveth to be worshipped not by ourselves alone, but being of mighty arms, he deserveth to be worshipped by the three worlds also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्वयम्भूर्भगवान् स्वयमागम्य भूपते।  
@@ -2154,6 +2209,11 @@ _भीष्मजी कहते हैं—_ कुरुनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Innumerable warriors among Kshatriyas have been vanquished in battle by Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यैर्वसुभिः साध्यैः मरुद्भिर्दैवतैः सह।  
@@ -2177,6 +2237,11 @@ _भीष्मजी कहते हैं—_ कुरुनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 87–113)</summary>
+
+The whole universe without limit is established in him of the Vrishni race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2793,6 +2858,11 @@ _ब्रह्माजी बोले—_ देवताओ! सुनो, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 114–115)</summary>
+
+Therefore do we worship Krishna amongst the best and the oldest, and not others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममापि स तु युष्माकं व्यसने परमा गतिः॥  
@@ -2844,6 +2914,11 @@ _ब्रह्माजी बोले—_ देवताओ! सुनो, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 116–117)</summary>
+
+It behoveth thee not to say so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहवचः श्रुत्वा सर्वे ते भरतर्षभ।  
@@ -2891,6 +2966,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 118–121)</summary>
+
+Let thy understanding be never so.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2990,6 +3070,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 122–150)</summary>
+
+I have, O king, waited upon many persons that are old in knowledge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3500,6 +3585,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 बलिसे वह भूमि पाकर भगवान् विष्णु बड़े वेगसे बढ़ने लगे। राजन्! वे पहले तो बालक-जैसे लगते थे; किंतु उन्होंने बढ़कर तीन ही पगोंमें स्वर्ग, आकाश और पृथ्वी—सबको माप लिया। इस प्रकार बलवान् राजा बलिके यज्ञमें जब महाबली भगवान् विष्णुने केवल तीन पगोंद्वारा त्रिलोकीको नाप लिया, तब किसीसे भी क्षुब्ध न किये जा सकनेवाले महान् असुर क्षुब्ध हो उठे।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रामराम इत्यत्र अभिक्रुष्टैः अभितः क्रुष्टं आक्रोशनं येषां ते तथोक्ताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3566,6 +3656,12 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 भगवान्‌ने महाभयंकर रूप धारण करके उन सब दैत्योंको लातों-थप्पड़ोंसे मारकर भूमण्डलका सारा राज्य उनसे शीघ्र छीन लिया। उनका एक पैर आकाशमें पहुँचकर आदित्य-मण्डलमें स्थित हो गया। भूतात्मा भगवान् श्रीहरि उस समय अपने तेजसे सूर्यकी अपेक्षा बहुत बढ़-चढ़कर प्रकाशित हो रहे थे।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महदादिसमेदिनीम् इत्यत्र महदादिलोकैः सहितमेदिनी ।  
+जीवञ्जीवनिभस्य च इत्यत्र ऽजीवञ्जीवश्चकोरकऽ इति वचनात् रक्तवर्णकोराख्यपक्षिसदृशस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3631,6 +3727,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 151–162)</summary>
+
+I have heard from all those wise men, while talking; of the numerous much-regarded attributes of the accomplished Sauri. I have also heard many times all the acts recited by people that Krishna of great intelligence hath performed since his birth.
+
+And, O king of Chedi, we do not from caprice, or keeping in view our relationship or the benefits he may confer on us, worship Janarddana who is worshipped by the good on earth and who is the source of the happiness of every creature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जहार मेदिनीं सर्वां हत्वा दानवपुङ्गवान्।  
@@ -3645,6 +3748,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भगवान् श्रीहरिने बड़े-बड़े दानवोंको मारकर सारी पृथ्वी उनके अधिकारसे छीन ली और तीनों लोकोंके साथ सारी आसुरी-सम्पदाका अपहरण करके उन असुरोंको स्त्री-पुत्रोंसहित पातालमें भेज दिया। नमुचि, शम्बर और महामना प्रह्लाद भगवान्‌के चरणोंके स्पर्शसे पवित्र हो गये। भगवान्‌ने उनको भी पातालमें भेज दिया। राजन्! भूतात्मा भगवान् श्रीहरिने अपने श्रीअंगोंमें विशेषरूपसे पंचमहाभूतों तथा भूत, भविष्य और वर्तमान—सभी कालोंका दर्शन कराया।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्याग्रेण इत्यत्र तस्य भूप्रदानस्य अग्रेण अवसानकालेन । भूमिं विपांसुलां विगताः पांसुलाः पापिष्ठा यस्यां सा ताम् ।
 </details>
 </details>
 
@@ -3912,6 +4020,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 163–167)</summary>
+
+We have offered unto him the first worship because of his fame, his heroism, his success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवीमखिलां जित्वा द्वीपांश्चापि समुद्रिणः।  
@@ -4028,6 +4141,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is none here of even tender years whom we have not taken into consideration.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स स्मारण्ये मनुष्याणां राजा क्षेत्राणि रक्षति।  
@@ -4049,6 +4167,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 169–172)</summary>
+
+Passing over many persons that are foremost for their virtues, we have regarded Hari as deserving of the first worship.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4149,6 +4272,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 173–175)</summary>
+
+Amongst the Brahmanas one that is superior in knowledge, amongst the Kshatriyas one that is superior in strength, amongst the Vaisyas one that is superior in possessions and wealth, and amongst the Sudras one that is superior in years, deserveth to be worshipped. In the matter of the worship offered unto Govinda, there are two reason, viz., knowledge of the Vedas and their branches, and also excess of strength. Who else is there in the world of men save Kesava that is so distinguished? Indeed, liberality, cleverness, knowledge of the Vedas, bravery, modesty, achievements, excellent intelligence, humility, beauty, firmness, contentment and prosperity--all dwell for ever in Achyuta.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जम्भस्य मूर्ध्नि भेत्ता च हन्ता च शतदुन्दुभेः।  
@@ -4224,6 +4352,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 176–189)</summary>
+
+Therefore, ye kings; it behoveth ye to approve of the worship that hath been offered unto Krishna who is of great accomplishments, who as the preceptor, the father, the guru, is worthy of the Arghya and deserving of (everybody's) worship.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काश्मीरान् दरदान् कुन्तीन् क्षुद्रकान् मालवाञ्छकान्।  
@@ -4258,6 +4391,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 मेरु और मन्दर पर्वत जिसके आभूषण हैं, वह पृथ्वी करोड़ों क्षत्रियोंकी लाशोंसे पट गयी। एक-दो बार नहीं, इक्कीस बार परशुरामने यह पृथ्वी क्षत्रियोंसे सूनी कर दी।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वेदिमष्टादशोत्सन्धाम् इत्यत्र अष्टादशोत्सन्धां सप्तद्वीपाः सप्तसमुद्राः मेरुः काञ्चनभूमिः वज्रलेपः लोकालोकश्चेति अष्टादशोत्सन्धाः उत्कृष्टाः सन्धयो यस्याः सा तां अतिपौरुषीं बहुशः क्षत्रियाणां संवृतत्वात्, हिरण्यस्य क्षत्रियकुलादार्जितनानासुवर्णराशेः सम्बन्धिनीं वेदिं ऽवेदिः परिष्कृता भूमिःऽ इति वचनात् अलङ्कृतभूमिं कश्यपाय ददौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4285,6 +4423,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 तदनन्तर महाबाहु परशुरामने प्रचुर दक्षिणावाले यज्ञोंका अनुष्ठान करके सौ वर्षोंतक सौभ नामक विमानपर बैठे हुए राजा शाल्वके साथ युद्ध किया। भरतश्रेष्ठ युधिष्ठिर! तदनन्तर सुन्दर रथपर बैठकर सौभ विमानके साथ युद्ध करनेवाले शक्तिशाली वीर भृगुश्रेष्ठ परशुरामने गीत गाती हुई नग्निका[*] कुमारियोंके मुखसे यह सुना—
 
 [*]: जिनमें ऋतुधर्म (रजस्वलावस्था)-का प्रादुर्भाव न हुआ हो, उन्हें नग्निका कहते हैं।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नग्निकानां कुमारीणाम् इत्यत्र ऽनग्निकाऽनागतार्तवाऽ इत्यभिधानात् नग्निकानां रजोदर्शनरहितानाम् ।
 </details>
 </details>
 
@@ -4382,6 +4525,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 आदिकालमें जिसकी प्रवृत्ति हुई थी, उस कालका विभाग करके भगवान् परशुरामने कुमारियोंकी बातपर श्रद्धा होनेके कारण ही सौभ विमानका नाश नहीं किया, असमर्थताके कारण नहीं। जमदग्निनन्दन परशुरामके नामसे विख्यात वे महर्षि, जो विश्वविदित ऐश्वर्यशाली महर्षि हैं, वे इन्हीं श्रीकृष्णके अंश हैं, जो इस समय तपस्या कर रहे हैं। राजन्! अब महात्मा भगवान् विष्णुके साक्षात् स्वरूप श्रीरामके अवतारका वर्णन सुनो, जो विश्वामित्र मुनिको आगे करके चलनेवाले थे।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आदिकाल इत्यत्र कालं कश्चित्कालपर्यन्तं प्रकृष्टतप आदिसत्कर्माणि विभजन् विशेषेण भजन् श्रद्धया कुमारीणां वाक्येषु श्रद्धया ।
+
+सोऽस्य भाग इत्यत्र अस्य कृष्णस्य भागः स्वरूपांशभूतः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4401,6 +4551,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 चैत्रमासके शुक्लपक्षकी नवमी तिथिको अविनाशी भगवान् महाबाहु विष्णुने अपने-आपको चार स्वरूपोंमें विभक्त करके महाराज दशरथके सकाशसे अवतार ग्रहण किया था।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तिथौ नावमिक इत्यत्र नावमिके नवमीसम्बन्धिनि ।
 </details>
 </details>
 
@@ -4423,6 +4578,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे भगवान् सूर्यके समान तेजस्वी राजकुमार लोकमें श्रीरामके नामसे विख्यात हुए। कुन्तीनन्दन युधिष्ठिर! जगत्‌को प्रसन्न करने तथा धर्मकी स्थापनाके लिये ही महायशस्वी सनातन भगवान् विष्णु वहाँ प्रकट हुए थे।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कर्मार्थमेव इत्यत्र कर्मार्थमेव राक्षसहननाख्यकर्मार्थमेव ।
 </details>
 </details>
 
@@ -4490,6 +4650,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 उन्हीं दिनों महात्मा जनकके यहाँ धनुषयज्ञ हो रहा था, उसमें श्रीरामने भगवान् शंकरके महान् धनुषको खेल-खेलमें ही तोड़ डाला। तदनन्तर सीताजीके साथ विवाह करके रघुनाथजी अयोध्यापुरीमें लौट आये और वहाँ सीताजीके साथ आनन्दपूर्वक रहने लगे।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भग्नं माहेश्वरम् इत्यत्र ‘हेला लीलेत्यमी (हा) भावाः क्रियाः शृङ्गारभावजाः’ ४इत्यभिधानात् आ ईषत् लीला शृङ्गाररसजातमन्दहासक्रुषिमुखनिरीक्षणादिलीला यस्यां सा तया क्रीडया ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4547,6 +4712,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 190–192)</summary>
+
+Hrishikesa is the sacrificial priest, the guru, worthy of being solicited to accept one's daughter in marriage, the Snataka, the king, the friend: therefore hath Achyuta been worshipped by us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वोचितत्वात् सा लक्ष्मीर्भर्तारमनुगच्छति ।  
@@ -4559,6 +4729,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अवतारके पहले श्रीविष्णुरूपमें रहते समय भगवान्‌के साथ उनकी जो योग्यतमा भार्या लक्ष्मी रहा करती हैं, उन्होंने ही उपयुक्त होनेके कारण श्रीरामावतारके समय सीताके रूपमें अवतीर्ण हो अपने पतिदेवका अनुसरण किया था। भगवान् श्रीराम जनस्थानमें रहकर देवताओंके कार्य सिद्ध करते थे। धर्मात्मा श्रीरामने प्रजाजनोंके हितकी कामनासे भयानक कर्म करनेवाले चौदह हजार राक्षसोंका वध किया। जिनमें मारीच, खर-दूषण और त्रिशिरा आदि प्रधान थे।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भर्तारमनुशोचती इत्यत्र लोकविडम्बकं भर्तारमनुसृत्य शिलाकण्टकादिषु गमने सति शोचन्ती शोकं दर्शयन्ती ।
 </details>
 </details>
 
@@ -4616,6 +4791,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 193–243)</summary>
+
+Krishna is the origin of the universe and that in which the universe is to dissolve. Indeed, this universe of mobile and immobile creatures hath sprung into existence from Krishna only.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4769,6 +4949,15 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन्होंने दस अश्वमेध यज्ञोंका अनुष्ठान किया और सरयूतटके जारुधिप्रदेशको विघ्न-बाधाओंसे रहित कर दिया। श्रीरामचन्द्रजीके शासनकालमें कभी कोई अमंगल-की बात नहीं सुनी गयी। उस समय प्राणियोंकी अकालमृत्यु नहीं होती थी और किसीको भी धनकी रक्षा आदिके निमित्त भय नहीं प्राप्त होता था। संसारके जीवोंको जल और अग्नि आदिसे भी भय नहीं होता था। विधवाओंका करुण क्रन्दन नहीं सुना जाता था तथा स्त्रियाँ अनाथ नहीं होती थीं।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दशाश्वमेधान् इत्यत्र जारुधिर्नाम सरयूतीरदेशविशेषः । निरर्गलान् निष्प्रत्यूहान् ।  
+पर्यदेवम् इत्यत्र परितः अदेवं देवरहितगृहं न ।  
+नाकृष्टाकरक इत्यत्र अकृष्टे अकर्षणे सति आ समन्तात् करः प्रदानं यस्य सः अकृष्टाकरकः तादृशो जनो न नास्ति ।  
+नासीत् इत्यत्र योगे योगाभ्यासे अपगता कृषिः प्रयत्नः यस्य स तथोक्तः ।  
+तपः धर्मश्चाभवतामिति सम्बन्धः ।
 </details>
 </details>
 
@@ -5750,6 +5939,11 @@ _भीष्मजी कहते हैं—_ ऐसा कहकर स्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 244–252)</summary>
+
+He is the unmanifest primal cause (Avyakta Prakriti), the creator, the eternal, and beyond the ken of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीलपीताम्बरधरौ पतिश्वेतानुलेपनौ ।  
@@ -5953,6 +6147,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 253–255)</summary>
+
+Therefore doth he of unfading glory deserve highest worship.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रज्जुयज्ञोपवीती स पीताम्बरधरो युवा।  
@@ -6022,6 +6221,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 256–292)</summary>
+
+The intellect, the seat of sensibility, the five elements, air, heat, water, ether, earth, and the four species of beings (oviparous, viviparous, born of filthy damp and vegetal) are all established in Krishna. The sun, the moon, the constellations, the planets, all the principal directions, the intermediate directions, are all established in Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6785,6 +6989,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 293–326)</summary>
+
+As the Agnihotra is the foremost among all Vedic sacrifices, as the Gayatri is the foremost among metres, as the king is the foremost among men, as the ocean is the foremost among all rivers, as the moon is the foremost among all constellations, as the sun is the foremost among all luminous bodies, as the Meru is the foremost among all mountains, as Garuda is the foremost among all birds, so as long as the upward, downward, and sideway course of the universe lasteth, Kesava is the foremost in all the worlds including the regions of the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदापरिघयुद्धेषु सर्वास्त्रेषु च केशवः॥  
@@ -7500,6 +7709,11 @@ _भीष्मजी कहते हैं—_ भारत! इस प्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 327–350)</summary>
+
+This Sisupala is a mere boy and hence he knoweth not Krishna, and ever and everywhere speaketh of Krishna thus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं मही सुषुवे देवी यस्य प्राग्ज्योतिषं पुरम्।  
@@ -8006,6 +8220,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This ruler of Chedi will never see virtue in that light in which one that is desirous of acquiring high merit will see it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्राग्ज्योतिषं नाम दीप्यमानमिव श्रिया॥  
@@ -8025,6 +8244,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 352–358)</summary>
+
+Who is there among the old and the young or among these illustrious lords of earth that doth not regard Krishna as deserving of worship or that doth not worship Krishna?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8174,6 +8398,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 359–370)</summary>
+
+If Sisupala regardeth this worship as undeserved, it behoveth him to do what is proper in this matter.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8455,6 +8684,11 @@ _इन्द्र बोले—_ जनार्दन! ये जो ना
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 371–373)</summary>
+
+"Vaisampayana said,--The mighty Bhishma ceased, having said this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवगन्धर्वरत्नानि दैतेयासुरजानि च ।  
@@ -8517,6 +8751,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 374–375)</summary>
+
+Sahadeva then answered (Sisupala) in words of grave import, saying,--'If amongst ye there be any king that cannot bear to see Kesava of dark hue, the slayer of Kesi, the possessor of immeasurable energy, worshipped by me, this my foot is placed on the heads of all mighty ones (like him).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातस्तु रामेण वासवेन च केशवः।  
@@ -8557,6 +8796,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I say this, let that one give me an adequate reply.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रग्रथितमेघाभः प्रबभौ मणिपर्वतः ।  
@@ -8578,6 +8822,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 377–393)</summary>
+
+And let those kings that possess intelligence approve the worship of Krishna who is the preceptor, the father, the guru, and deserveth the Arghya and the worship (already offered unto him).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8956,6 +9205,11 @@ _श्रीभगवान् बोले—_ विशाल नेत्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 394–425)</summary>
+
+"When Sahadeva thus showed his foot, no one among those intelligent and wise and proud and mighty monarchs said anything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -9652,6 +9906,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 426–440)</summary>
+
+And a shower of flowers fell on Sahadeva's head, and an incorporeal voice said--'Excellent, excellent.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टौ रथसहस्राणि प्राकारे किङ्किणीकिनः।  
@@ -9957,6 +10216,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 441–461)</summary>
+
+Then Narada clad in black deer-skin, speaking of both the future and the past, that dispeller of all doubts, fully acquainted with all the worlds, said in the midst of innumerable creatures, these words of the clearest import,--'Those men that will not worship the lotus-eyed Krishna should be regarded as dead though moving, and should never be talked to on any occasion.'"
+
+"Vaisampayana continued,--Then that god among men, Sahadeva cognisant of the distinction between a Brahmana and a Kshatriya, having worshipped those that deserved worship, completed that ceremony.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -10410,6 +10676,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But upon Krishna having received the first worship, Sunitha (Sisupala) that mower of foes--with eyes red as copper from anger, addressed those rulers of men and said,--'When I am here to head ye all, what are ye thinking of now?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्तपीतारुणप्रख्याः सितपुष्पाश्च पादपाः ।  
@@ -10448,6 +10719,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 463–502)</summary>
+
+Arrayed let us stand in battle against the assembled Vrishnis and the Pandavas?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रपत्रपद्माश्च मन्दराश्च सहस्रशः ।  
@@ -10475,6 +10751,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सहस्रदल कमल, सहस्रों मन्दार, अशोक, कर्णिकार, तिलक, नागमल्लिका, कुरव (कटसरैया), नागपुष्प, चम्पक, तृण, गुल्म, सप्तपर्ण (छितवन), कदम्ब, नीप, कुरबक, केतकी, केसर, हिंताल, तल, ताटक, ताल, प्रियंगु, वकुल (मौलसिरी), पिण्डिका, बीजपूर (बिजौरा), दाख, आँवला, खजूर, मुनक्का, जामुन, आम, कटहल, अंकोल, तिल, तिन्दुक, लिकुच (लीची), आमड़ा, क्षीरिका (काकोली नामकी जड़ी या पिंडखजूर), करटकी (बेर), नारियल, इंगुद (हिंगोट), उत्क्रोशकवन, कदलीवन, जाति (चमेली), मल्लिका (मोतिया), पाटल, भल्लातक, कपित्थ, तैतभ, बन्धुजीव (दुपहरिया), प्रवाल, अशोक और काश्मरी (गाँभारी) आदि सब प्रकारके प्राचीन वृक्ष, प्रियंगुलता, बेर, जौ, स्पन्दन, चन्दन, शमी, बिल्व, पलाश, पाटला, बड़, पीपल, गूलर, द्विदल, पालाश, पारिभद्रक, इन्द्रवृक्ष, अर्जुनवृक्ष, अश्वत्थ, चिरिबिल्व, सौभंजन, भल्लट, अश्वपुष्प, सर्ज, ताम्बूललता, लवंग, सुपारी तथा नाना प्रकारके बाँस—ये सब द्वारकापुरीमें श्रीकृष्णभवनके चारों ओर लगाये हैं।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शक्रोऽर्जुन इत्यत्र स्थानानि प्रतिस्थानानि ।
 </details>
 </details>
 
@@ -11290,6 +11571,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 503–508)</summary>
+
+And the bull of the Chedis, having thus stirred the kings up, began to consult with them how to obstruct the completion of the sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हैमयन्त्रमहाकक्ष्यं हिरण्मयविषाणिनम् ।  
@@ -11415,6 +11701,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 509–532)</summary>
+
+All the invited monarchs who had come to the sacrifice, with Sunitha as their chief, looked angry and their faces became pale.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -11926,6 +12217,11 @@ _भीष्मजी कहते हैं—_ महाराज युध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 533–536)</summary>
+
+They all said, 'We must so act that the final sacrificial rite performed by Yudhishthira and the worship of Krishna may not be regarded as having been acquiesced in by us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ बाणो महातेजास्तदा तत्र युधिष्ठिर॥  
@@ -12021,6 +12317,11 @@ _नारदजीने कहा—_ महाबाहु श्रीकृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 537–539)</summary>
+
+And impelled by a belief in their power and great assurance, the kings, deprived of reason through anger, began to say this. And being moved by self-confidence and smarting under the insult offered unto them, the monarchs repeatedly exclaimed thus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा सुरर्षिर्वै बाणस्याथ पुरं ययौ॥  
@@ -12083,6 +12384,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऐसा क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though their friends sought to appease them, their faces glowed with anger like those of roaring lions driven away from their preys.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेमप्रासादसम्बाधां मुक्तामणिविचित्रताम् ॥  
@@ -12103,6 +12409,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऐसा क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Krishna then understood that the vast sea of monarchs with its countless waves of troops was preparing for a terrific rush."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "133 कुन्तीके द्वारा विदुलो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Kunti said, 'In this connection, O chastiser of foes, is cited an old story of the conversation between Vidula and her son. It behoveth thee to say unto Yudhishthira anything that can be gathered from this or anything more beneficial than that.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -57,6 +62,11 @@ _कुन्ती बोली—_ शत्रुओंको संताप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'There was a high-born dame of great foresight, named Vidula. She was famous, slightly wrathful, of crooked disposition, and devoted to Kshatriya virtues. Well-educated, she was known to all the kings of the earth. Of great learning, she had listened to the speeches and instructions of diverse mien. And the princess Vidula, one day, rebuked her own son, who, after his defeat by the king of the Sindhus, lay prostrate with heart depressed by despair.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +143,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she said, 'Thou art not my son, O enhancer of the joys of foes. Begotten thou hast not been by myself and thy father! Whence hast thou come? Without wrath as thou art, thou canst not be counted as a man. Thy features betray thee to be a eunuch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मन्युश्चाप्यसंख्येयः पुरुषः क्लीबसाधनः ।  
@@ -164,6 +179,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sinkest thou in despair as long as thou livest?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +362,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou art desirous of thy own welfare, bear thou the burthen (of thy affairs on thy shoulders), Do not disgrace thy soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलातं तिन्दुकस्येव मुहूर्तमपि विज्वल।  
@@ -454,6 +479,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not suffer it to be gratified with a little.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्भावयस्व वीर्यं वा तां वा गच्छ ध्रुवां गतिम्।  
@@ -478,6 +508,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Set thy heart on thy welfare, and be not afraid.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +572,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Abandon thy fears.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरु सत्त्वं च मानं च विद्धि पौरुषमात्मनः ॥ २१ ॥  
@@ -567,6 +607,13 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rise, O coward. Do not lie down thus, after thy defeat, delighting all thy foes and grieving the friends, and reft of all sense of honour. Little streams are filled up with only a quantity of water. The palms of a mouse are filled with only a small quantity. A coward is soon gratified, with acquisitions that are small. Rather perish in plucking the fangs of a snake than die miserable like a dog. Put forth thy prowess even at the risk of thy life.
+
+Like a hawk that fearlessly rangeth the sky, do thou also wander fearlessly or put forth thy prowess, or silently watch thy foes for an opportunity. Why dost thou lie down like a carcass or like one smitten by thunder? Rise, O coward, do not slumber after having been vanquished by the foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +677,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not disappear from the sight of all so miserably.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतेन तपसा वापि श्रिया वा विक्रमेण वा ॥ २४ ॥  
@@ -660,6 +712,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Make thyself known by thy deeds. Never occupy the intermediate, the low, or the lowest station. Blaze up (like a well-fed fire).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -731,6 +788,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a brand of Tinduka wood, blaze up even for a moment, but never smoulder from desire, like a flameless fire of paddy chaff. It is better to blaze up for a moment than smoke for ever and ever.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवृत्त्यैव विपत्स्यामो वयं राष्ट्रात् प्रवासिताः ॥ २८ ॥  
@@ -793,6 +855,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let no son be born in a royal race, who is either exceedingly fierce or exceedingly mild.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निरमर्षं निरुत्साहं निर्वीर्यमरिनन्दनम् ॥ ३० ॥  
@@ -823,6 +890,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Repairing to the field of battle and achieving every great feat that is possible for man to achieve, a brave man is freed from the debt he oweth to the duties of the Kshatriya order.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -875,6 +947,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such a person never disgraceth his own self.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -938,6 +1015,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whether he gaineth his object or not, he that is possessed of sense never indulgeth in grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परं विषहते यस्मात् तस्मात् पुरुष उच्यते ॥ ३५ ॥  
@@ -968,6 +1050,11 @@ _विदुला बोली—_ अरे, तू मेरे गर्भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the other hand, such a person accomplisheth what should be next done, without caring for even his life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

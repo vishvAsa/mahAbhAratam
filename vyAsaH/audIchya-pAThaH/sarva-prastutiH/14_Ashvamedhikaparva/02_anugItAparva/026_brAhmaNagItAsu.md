@@ -31,6 +31,11 @@ title_full = "026 अन्तर्यामीकी प्रधानता"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'There is one Ruler. There is no second beside him. He that is Ruler resides in the heart. I shall speak now of him. Impelled by Him, I move as directed, like water along an inclined plane.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकः शास्ता न द्वितीयोऽस्ति शास्ता  
@@ -59,6 +64,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is one Preceptor. There is no second beside him. He resides in the heart, and of him I shall now speak. Be instructed by that preceptor; they who are always endued with feelings of animosity are like snakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +105,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is one kinsman. There is no second beside him. He resides in the heart of him I shall now speak.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको बन्धुर्नास्ति ततो द्वितीयो  
@@ -124,6 +139,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Instructed by him, kinsmen become possessed of kinsmen, and the seven Rishis, O son of Pritha, shine in the firmament. There is one dispeller. There is no second beside him. He resides in the heart. Of him I shall now speak. Having lived with that instructor under the proper mode of living, Sakra attained to the sovereignty of all the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +180,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is one enemy. There is no second beside him. He resides in the heart. Of him I shall now speak.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको द्वेष्टा नास्ति ततो द्वितीयो  
@@ -182,6 +207,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Instructed by that preceptor all snakes in the world are always endued with feelings of animosity. In this connection is cited the ancient story of the instruction of the snakes, the deities, and the Rishis by the Lord of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -201,6 +231,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The deities and the Rishis, the snakes, and the Asuras, seated around the Lord of all creatures, asked him, saying,--Let that which is highly beneficial for us be declared.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +261,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto them that enquired about what is highly beneficial, the holy one uttered only the word Om, which is Brahman in one syllable. Hearing this, they ran away in various directions. Amongst them that thus ran in all directions from desire of self-instruction, the disposition first arose in snakes of biting.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +299,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of the Asuras, the disposition, born of their nature for ostentations, pride arose. The deities betook themselves to gifts, and the great Rishis to self-restraint.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +341,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having repaired to one teacher, and having been instructed (refined) by one word, the snakes, the deities, the Rishis, and the Danavas, all betook themselves to diverse different dispositions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +404,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is that one who hears himself when speaking, and apprehends it duly. Once, again, is that heard from him when he speaks. There is no second preceptor. It is in obedience to his counsels that action afterwards flows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चानुमते कर्म ततः पश्चात् प्रवर्तते।  
@@ -378,6 +433,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The instructor, the apprehender, the hearer, and the enemy, are pleased within the heart. By acting sinfully in the world it is he that becomes a person of sinful deeds. By acting auspiciously in the world, it is he who becomes a person of auspicious deeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +465,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is he who becomes a person of unrestrained conduct by becoming addicted to the pleasures of sense, impelled by desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामचारी तु कामेन य इन्द्रियसुखे रतः।  
@@ -424,6 +489,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is he who becomes a Brahmacharin by always devoting himself to the subjugation of his senses. It is he, again, that casts off vows and actions and takes refuge on Brahman alone. By moving in the world, identifying himself the while with Brahman, he becomes a Brahmacharin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -450,6 +520,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Brahman. is his fuel; Brahman is his fire; Brahman is his origin; Brahman is his water; Brahman is his preceptor: he is rapt in Brahman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +556,17 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Brahmacharyya is even so subtle, as understood by the wise. Having understood it, they betook themselves to it, instructed by the Kshetrajna!'" [^g14_14_26_1_n1] [^g14_14_26_1_n2] [^g14_14_26_1_n3]
+
+[^g14_14_26_1_n1]: Srota here means preceptor or dispeller of doubts. Amaratwam is the status of the immortal head of all.
+
+[^g14_14_26_1_n2]: I think Telang is not correct in his rendering of this verse. What is stated here is plain, viz., that it is He who is the preceptor and the disciple. Ayam srinoti,--'prochyamanam grihnati,--'tat prichcchatah ato bhuyas anye srinanti is the grammar of the construction. The conclusion then comes--'gururanyo na vidyate'.
+
+[^g14_14_26_1_n3]: One who understands the truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

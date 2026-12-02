@@ -73,6 +73,15 @@ _जनमेजयने कहा—_ ब्राह्मणो! यह ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+Janamejaya said, 'Though this one is but a boy, he speaks yet like a wise old man. He is not a boy but one wise and old. I think, I desire to bestow on him a boon. Therefore, ye Brahmanas, give me the necessary permission.'
+
+"The Sadasyas said, 'A Brahmana, though a boy, deserves the respect of kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालोऽपि विप्रो मान्य एवेह राज्ञां  
@@ -90,6 +99,11 @@ _सदस्योंने कहा—_ ब्राह्मण यदि �
 
 एति शीघ्रं प्राग्वरदानादिति तथा कर्तव्यमिति भावः ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वान् कामांस्त्वत्त एवार्हतेऽद्य इत्यत्र तक्षकः यथा शीघ्रं एति आयाति तथा सर्वान् कामान् अर्हते । तक्षकानागमनमपि अस्मै वरं न देहीति भावः । अथवा तक्षकः यथा एति गच्छति तथा सर्वान् कामानर्हते तुष्टेन राज्ञा विप्राय किं न देयम् । अतस्तक्षकमोक्षणमपि दिशसि चेद्दिशेति भावः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -106,6 +120,11 @@ _सदस्योंने कहा—_ ब्राह्मण यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The learned ones do more so.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +160,15 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This boy deserves every desire of his being fulfilled by thee, but not before Takshaka comes with speed.'
+
+"Sauti continued, 'The king, being inclined to grant the Brahmana a boon, said 'Ask thou a boon.' The Hotri, however, being rather displeased, said, 'Takshaka hath not come as yet into this sacrifice.'
+
+"Janamejaya replied, 'Exert ye to the best of your might, so that this sacrifice of mine may attain completion, and Takshaka also may soon come here. He is my enemy.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चेदं कर्म समाप्यते मे  
@@ -172,6 +200,11 @@ _जनमेजयने कहा—_ ब्राह्मणो! जैस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Ritwiks replied, 'As the scriptures declare unto us, and as the fire also saith, O monarch, (it seems that) Takshaka is now staying in the abode of Indra, afflicted with fear.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +240,11 @@ _ऋत्विज बोले—_ राजन्! हमारे शास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'The illustrious Suta named Lohitaksha also, conversant with the Puranas, had said so before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा सूतो लोहिताक्षो महात्मा  
@@ -231,6 +269,11 @@ _ऋत्विज बोले—_ राजन्! हमारे शास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Asked by the king on the present occasion he again told the monarch, 'Sire, it is even so as the Brahmanas have said--Knowing the Puranas, I say, O monarch, that Indra hath granted him this boon, saying, 'Dwell with me in concealment, and Agni shall not burn thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुराणमागम्य ततो ब्रवीम्यहं  
@@ -248,6 +291,11 @@ _ऋत्विज बोले—_ राजन्! हमारे शास�
 
 पुराणं पूर्वकल्पीयवृत्तान्तम् । आगम्य ज्ञात्वा तेनास्मिन्नपि कल्पे तथैव भवितेति भावः ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुराणमागम्य ततो ब्रवीम्यहम् इत्यत्र पुराणि नानापत्तनानि अणति तत्रत्यवार्तां वेत्तुं १ गच्छतीति पुराणः अमरावतीवार्तां ज्ञात्वा आगतः चारः तम् आगम्य प्राप्य ततः तन्मुखात् पुराणं पूर्वेद्युर्जातं प्रमेयम् आगम्य अवगम्य अहं ब्रवीमीत्यर्थः । अत एव प्राचीनवार्तायाः पुराणमिति लो(क)के प्रवादः । महापुराणमपि प्राचीनवार्तारूपत्वादेव हि पुराणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -263,6 +311,11 @@ _ऋत्विज बोले—_ राजन्! हमारे शास�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Sauti continued, 'Hearing this, the king installed in the sacrifice became very sorry and urged the Hotri to do his duty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +357,11 @@ _ऋत्विज बोले—_ राजन्! हमारे शास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as the Hotri, with mantras, began to pour clarified butter into the fire Indra himself appeared on the scene.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्योत्तरीये निहितः स नागो  
@@ -330,6 +388,11 @@ _ऋत्विज बोले—_ राजन्! हमारे शास�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the illustrious one came in his car, adorned by all the gods standing around, followed by masses of clouds, celestial singers, and the several bevies of celestial dancing girls. And Takshaka anxious with fear, hid himself in the upper garment of Indra and was not visible. Then the king in his anger again said unto his mantra-knowing Brahmanas these words, bent upon the destruction of Takshaka, 'If the snake Takshaka be in the abode of Indra, cast him into the fire with Indra himself.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +424,11 @@ _जनमेजयने कहा—_ विप्रगण! यदि तक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Sauti continued, 'Urged thus by the king Janamejaya about Takshaka, the Hotri poured libations, naming that snake then staying there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनमेजयेन राज्ञा तु नोदितस्तक्षकं प्रति।  
@@ -381,6 +449,11 @@ _उग्रश्रवाजी कहते हैं—_ राजा ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And even as the libations were poured, Takshaka, with Purandara himself, anxious and afflicted, became visible in a moment in the skies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हूयमाने तथा चैव तक्षकः सपुरन्दरः।  
@@ -391,6 +464,11 @@ _उग्रश्रवाजी कहते हैं—_ राजा ज�
 
 इस प्रकार आहुति दी जानेपर क्षणभरमें इन्द्रसहित तक्षक नाग आकाशमें दिखायी दिया। उस समय उसे बड़ी पीड़ा हो रही थी॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हूयमाने तथा चैव इत्यत्र हूयमाने ऽआजुहावऽ इति प्रागुक्तत्वादाहूयमाने इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -400,6 +478,11 @@ _उग्रश्रवाजी कहते हैं—_ राजा ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Purandara, seeing that sacrifice, became much alarmed, and quickly casting Takshaka off, went back to his own abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -416,6 +499,11 @@ _उग्रश्रवाजी कहते हैं—_ राजा ज�
 
 भयम् आविशत्प्राप्तवान् ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तं यज्ञं दृष्ट्वा तु भयमाविशत् इत्यत्र भयमाविशत् इत्यस्य भयाब्धौ मग्न इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -425,6 +513,13 @@ _उग्रश्रवाजी कहते हैं—_ राजा ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After Indra had gone away, Takshaka, the prince of snakes, insensible with fear, was by virtue of the mantras, brought near enough the flames of the sacrificial fire.'
+
+"The Ritwiks then said, 'O king of kings, the sacrifice of thine is being performed duly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +551,13 @@ _उग्रश्रवाजी कहते हैं—_ राजा ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee, O Lord, to grant a boon now to this first of Brahmanas.'
+
+"Janamejaya then said, 'Thou immeasurable one of such handsome and child-like features, I desire to grant thee a worthy boon. Therefore, ask thou that which thou desirest in thy heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +591,11 @@ _ऋत्विजोंने कहा—_ राजेन्द्र! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I promise thee, that I will grant it even if it be ungrantable.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालाभिरूपस्य तवाप्रमेय  
@@ -521,6 +628,11 @@ _जनमेजयने कहा—_ ब्राह्मणबालक! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'The Ritwiks said, 'O monarch, behold, Takshaka is soon coming under thy control! His terrible cries, and loud roar is being heard. Assuredly, the snake hath been forsaken by the wielder of thunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमायाति तूर्णं स तक्षकस्ते वशं नृप।  
@@ -542,6 +654,11 @@ _ऋत्विज बोले—_ राजन्! यह तक्षक न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His body being disabled by your mantras, he is falling from heaven. Even now, rolling in the skies, and deprived of consciousness, the prince of snakes cometh, breathing loudly.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +699,11 @@ _ऋत्विज बोले—_ राजन्! यह तक्षक न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Sauti continued, 'While Takshaka, the prince of snakes was about to fall into the sacrificial fire, during those few moments Astika spoke as follows, 'O Janamejaya, if thou wouldst grant me a boon, let this sacrifice of thine come to an end and let no more snakes fall into the fire.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +757,11 @@ _आस्तीकने कहा—_ राजा जनमेजय! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'O Brahmana, the son of Parikshit, being thus addressed by Astika, became exceedingly sorry and replied unto Astika thus, 'O illustrious one, gold, silver, kine, whatever other possessions thou desirest I shall give unto thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तदा तेन ब्रह्मन् पारिक्षितस्तु सः।  
@@ -680,6 +807,11 @@ _आस्तीकने कहा—_ राजा जनमेजय! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But let not my sacrifice come to an end.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णं रजतं गाश्च न त्वां राजन् वृणोम्यहम्।  
@@ -706,6 +838,13 @@ _आस्तीकने कहा—_ राजन्! मैं तुमस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Astika thereupon replied, 'Gold, silver or kine, I do not ask of thee, O monarch! But let thy sacrifice be ended so that my maternal relations be relieved.'
+
+"Sauti continued, 'The son of Parikshit, being thus addressed by Astika, repeatedly said this unto that foremost of speakers, 'Best of the Brahmanas, ask some other boon. O, blessed be thou!' But, O thou of Bhrigu's race, he did not beg any other boon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -737,6 +876,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all the Sadasyas conversant with the Vedas told the king in one voice, 'Let the Brahmana receive his boon!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

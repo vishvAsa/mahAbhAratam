@@ -31,6 +31,11 @@ title_full = "201 उत्तंककी तपस्यासे प्रस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Having, O great king, heard from the illustrious Markandeya the history of the attainment of heaven by the royal sage Indradyumna, Yudhishthira, that bull of the Bharata race, once more asked that sinless Muni endued with great ascetic merit and long life, saying, 'Thou knowest, O virtuous one, the entire host of the gods, the Danavas, and the Rakshasas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु राजा राजर्षेरिन्द्रद्युम्नस्य तत् तथा।  
@@ -58,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art acquainted also with various royal genealogies and many eternal lines of Rishis! O best of Brahmanas, there is nothing in this world that thou dost not know!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितास्तव धर्मज्ञ देवदानवराक्षसाः ।  
@@ -78,6 +88,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou knowest also, O Muni, many delightful stories about men, Snakes and Rakshasas; about gods, Gandharvas, and Yakshas, and about Kinnaras and Apsaras!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +121,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire now to hear from thee, O best of Brahmanas, as to why Kuvalaswa--that unvanquished king of Ikshavaku's race changed his name, assuming another, viz., Dhundhumara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +156,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou best of Bhrigu's line, I desire to know in detail why the name of Kuvalaswa of great intelligence underwent such a change!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदिच्छामि तत्त्वेन ज्ञातुं भार्गवसत्तम।  
@@ -161,6 +186,13 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Thus addressed by Yudhishthira, the great Muni Markandeya, O Bharata, then began the history of Dhundhumara!"
+
+Markandeya said, 'O royal Yudhishthira, listen to me, I will tell thee all!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरेणैवमुक्तो मार्कण्डेयो महामुनिः ।  
@@ -185,6 +217,11 @@ _वैशम्पायनजीने कहा—_ भारत! धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The story of Dhundhumara is a moral one. Listen to it then!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +250,11 @@ _मार्कण्डेयजी बोले—_ राजा युधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen now, O king, to the story of how the royal Kuvalaswa of Ikshvaku's race came to be known as Dhundhumara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा स राजा इक्ष्वाकुः कुवलाश्वो महीपतिः।  
@@ -238,6 +280,11 @@ _मार्कण्डेयजी बोले—_ राजा युधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son, O Bharata, there was a celebrated Rishi of the name of Utanka and, O thou of the Kuru race, Utanka had his hermitage in a delightful wilderness. And, O great king, the Rishi Utanka underwent ascetic austerities of the severest kind and the lord Utanka underwent those penances for numberless years with the object of obtaining the favours of Vishnu, and gratified with his penances that illustrious Lord presented himself before Utanka. And beholding the Deity, the Rishi in all humility began to gratify him with many hymns, and Utanka said, 'O thou of great effulgence all creatures with the gods, Asuras and human beings, all things that are mobile or immobile, even Brahma himself, the Vedas, and all things that are capable of being known, have, O lord, been created by thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +331,11 @@ _मार्कण्डेयजी बोले—_ राजा युधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The firmament is thy head, O god, and the sun and the moon are thy eyes!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +392,11 @@ _उत्तङ्क बोले—_ देव! देवता, असुर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Unfading One, the winds are thy breath and fire thy energy! The directions of the horizon constitute thy arms and the great ocean thy stomach! And, O god, the hills and mountains constitute thy thigh and the sky thy hips, O slayer of Madhu! The earth constitutes thy feet, and the plants the bristles on thy body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म वेदाश्च वेद्यं च त्वया सृष्टं महाद्युते।  
@@ -373,6 +430,11 @@ _उत्तङ्क बोले—_ देव! देवता, असुर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O lord, Indra and Soma and Agni and Varuna, indeed all the gods, the Asuras and the great Snakes all wait upon thee with humility, adoring thee with various hymns! O Lord of the Universe, created things are pervaded by thee. The great Rishis of high energy and ever plunged in ascetic meditation, always adore thee. When thou art gratified, the universe is in peace. And when thou art angry, terror pervadeth every soul. Thou art, O Lord, the great dispeller of all terrors and thou art the One Supreme Male Being! Thou art the cause of happiness of both gods and human beings! And, O Lord, by three steps of thine thou didst cover the three worlds! And it was by thee that the Asuras in the height of their power were destroyed! It is owing to thy prowess, O God, that the celestials obtained peace and happiness and, O thou of great effulgence, it was the anger that destroyed hundred great Daitya chiefs. Thou art the Creator and destroyer of all creatures in the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +549,11 @@ _उत्तङ्क बोले—_ देव! देवता, असुर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is by adoring thee that the gods have obtained happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पराभूताश्च दैत्येन्द्रास्त्वयि क्रुद्धे महाद्युते।  
@@ -513,6 +580,13 @@ _उत्तङ्क बोले—_ देव! देवता, असुर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was thus, O Yudhishthira, that the high-souled Utanka praised the Lord of the senses. And Vishnu, therefore, said unto Utanka, 'I am gratified with thee.
+
+Ask thou the boon that thou desirest.' And Utanka said, 'This indeed hath, been a great boon to me, in that I have been able to behold Hari, that eternal Being, that divine Creator, that Lord of the universe!" Thus addressed Vishnu said, 'I am gratified with this absence of all desires on thy pail and with thy devotion, O thou best of men!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +651,11 @@ _उत्तङ्कने कहा—_ भगवन्! समस्त स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O Brahmanas, O regenerate one, thou shouldst of a certainty accept some boon from me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतस्तेऽहमलौल्येन भक्त्या तव च सत्तम ॥ २६ ॥  
@@ -608,6 +687,11 @@ _भगवान् विष्णु बोले—_ सज्जनशिर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus requested by Hari to accept a boon Utanka then, O thou best of Bharatas, with joined hands begged a boon saying, 'O illustrious one, O thou of eyes like lotus leaves, if thou hast been gratified with me, then let my heart always rest on virtue, truth, and self-content. And, O Lord, let my heart always turn to thee in devotion.' And hearing these words of Utanka, the holy one said, 'O regenerate one, all this shall happen to thee through my grace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -671,6 +755,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतश्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there will also appear in thee a yoga power endued with which thou shalt achieve a great thing for the dwellers of Heaven, as also for the triple world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमेतद्धि भविता मत्प्रसादात् तव द्विज।  
@@ -699,6 +788,11 @@ _श्रीभगवान् बोले—_ ब्रह्मन्! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even now a great Asura of the name of Dhundhu is undergoing ascetic penances of fierce austerity with the object of destroying the triple world. Hear now as to who will slay that Asura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सादनार्थं लोकानां धुन्धुर्नाम महासुरः ॥ ३१ ॥  
@@ -725,6 +819,11 @@ _श्रीभगवान् बोले—_ ब्रह्मन्! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son, there will appear a king of invincible energy and great prowess and he will be born in the race of Ikshvaku and will be known by the name of Vrihadaswa who will have a son of the name of Kuvalaswa endued with great holiness and self-control and celebrity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -755,6 +854,11 @@ _श्रीभगवान् बोले—_ ब्रह्मन्! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that best of kings will be furnished with yoga power springing from me and urged and commended by thee, O regenerate Rishi, that king will be the slayer of the Asura Dhundhu.' And having said these words unto that Brahmana, Vishnu disappeared there and then."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

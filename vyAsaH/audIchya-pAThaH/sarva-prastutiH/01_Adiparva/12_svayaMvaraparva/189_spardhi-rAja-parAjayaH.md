@@ -41,6 +41,13 @@ title_full = "189 अर्जुन और भीमसेनके द्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Swayamvara Parva continued)
+
+"Vaisampayana said, 'Then those bulls among Brahmanas shaking their deer-skins and water-pots made of cocoanut-shells exclaimed, 'Fear not, we will fight the foe!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजिनानि विधुन्वन्तः करकांश्च द्विजर्षभाः।  
@@ -62,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 नवत्यधिकशाततमोऽध्यायः अजिनानीति ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+करकान् मृण्मयकमण्डलून् । ऽकमण्डलौ च करकःऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -71,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arjuna smilingly addressing those Brahmanas exclaiming thus, said, 'Stand ye aside as spectators (of the fray) Showering hundreds of arrows furnished with straight points even I shall check, like snakes with mantras, all those angry monarchs.' Having said this, the mighty Arjuna taking up the bow he had obtained as dower accompanied by his brother Bhima stood immovable as a mountain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +150,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 शुल्कावाप्तं पणप्राप्तम् ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शुल्कावाप्तमहारथ इत्यत्र शुल्केन वीर्यशुल्केन अवाप्तः आनीय दत्तो महारथो यस्य स तथोक्तः । यद्वा लक्षवेधस्य समये कृतवीर्यशुल्केन अवाप्ताः प्रतिभटत्वेनागताः महारथाः राजानो यस्य स तथा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +164,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding those Kshatriyas who were ever furious in battle with Karna ahead, the heroic brothers rushed fearlessly at them like two elephants rushing against a hostile elephant. Then those monarchs eager for the fight fiercely exclaimed, 'The slaughter in battle of one desiring to fight is permitted.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +189,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And saying this, the monarchs suddenly rushed against the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +235,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Karna endued with great energy rushed against Jishnu for fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धार्थी वासिताहेतोर्गजः प्रतिगजं यथा।  
@@ -213,6 +250,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ठीक उसी तरह, जैसे हथिनीके लिये लड़नेकी इच्छा रखकर एक हाथी अपने प्रतिद्वन्द्वी दूसरे हाथीसे भिड़नेके लिये जा रहा हो, महाबली मद्रराज शल्य भीमसेनसे जा भिड़े॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वासिताहेतोः इत्यत्र प्रथमर्तुमती करिणी वासिता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +264,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Salya the mighty king of Madra rushed against Bhima like an elephant rushing against another for the sake of a she-elephant in heat; while Duryodhana and others engaged with the Brahmanas, skirmished with them lightly and carelessly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +290,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the illustrious Arjuna beholding Karna, the son of Vikartana (Surya), advancing towards him, drew his tough bow and pieced him with his sharp arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनः प्रत्यविध्यदापतन्तं शितैः शरैः।  
@@ -262,6 +314,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the impetus of those whetted arrows furnished with fierce energy made Radheya (Karna) faint.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +380,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 शराणाम् अर्थवद्भिर्वचनैः शूरार्थवचनैः ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कृते प्रतिकृतं पश्य इत्यत्र कृते त्वया कृते कर्मणि मया तत्प्रतिकृतं कर्म पश्येत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -332,6 +394,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Recovering consciousness Karna attacked Arjuna with greater care than before. Then Karna and Arjuna, both foremost of victorious warriors, desirous of vanquishing each other, fought madly on. And such was the lightness of hand they both displayed that (each enveloped by the other's shower of arrows) they both became invisible (unto the spectators of their encounter). 'Behold the strength of my arms.'--'Mark, how I have counteracted that feat,'--those were the words--intelligible to heroes alone--in which they addressed each other. And incensed at finding the strength and energy of Arjuna's arms unequalled on the earth, Karna, the son of Surya, fought with greater vigour. And parrying all those impetuous arrows shot at him by Arjuna, Karna sent up a loud shout. And this feat of his was applauded by all the warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +420,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then addressing his antagonist, Karna said, 'O thou foremost of Brahmanas, I am gratified to observe the energy of thy arms that knoweth no relaxation in battle and thy weapons themselves fit for achieving victory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेन प्रयुक्तांस्तान् बाणान् वेगवतस्तदा।  
@@ -367,6 +439,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रतिहन्य प्रतिहत्या वा ल्यपीति पक्षेऽनुनासिकलोपाभावान्न तुक् । तत प्रतिहननम् ॥१५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सैन्यास्तमभिपूजयन् इत्यत्र सेनायां समवेताः सैन्याः ।
 </details>
 </details>
 
@@ -409,6 +486,11 @@ _कर्ण बोला—_ विप्रवर! युद्धमें �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Art thou the embodiment of the science of weapons, or art thou Rama that best of Brahmanas, or Indra himself, or Indra's younger brother Vishnu called also Achyuta, who for disguising himself hath assumed the form of a Brahmana and mustering such energy of arms fighteth with me?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +537,11 @@ _कर्ण बोला—_ विप्रवर! युद्धमें �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No other person except the husband himself of Sachi or Kiriti, the son of Pandu, is capable of fighting with me when I am angry on the field of battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि मामाहवे क्रुद्धमन्यः साक्षाच्छचीपतेः।  
@@ -475,6 +562,11 @@ _कर्ण बोला—_ विप्रवर! युद्धमें �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then hearing those words of his, Phalguna replied, saying, 'O Karna, I am neither the science of arms (personified), nor Rama endued with superhuman powers. I am only a Brahmana who is the foremost of all warriors and all wielders of weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवं वादिनं तत्र फाल्गुनः प्रत्यभाषत।  
@@ -484,6 +576,11 @@ _कर्ण बोला—_ विप्रवर! युद्धमें �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कर्णके ऐसा कहनेपर अर्जुनने उसे इस प्रकार उत्तर दिया—‘कर्ण! न तो मैं धनुर्वेद हूँ और न प्रतापी परशुराम’॥२०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वं धनुर्वेदः किं धनुर्वेद एव मूर्तिमानेवागत इत्यर्थः ।
 </details>
 </details>
 
@@ -495,6 +592,11 @@ _कर्ण बोला—_ विप्रवर! युद्धमें �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By the grace of my preceptor I have become accomplished in the Brahma and the Paurandara weapons. I am here to vanquish thee in battle. Therefore, O hero, wait a little.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +630,11 @@ _कर्ण बोला—_ विप्रवर! युद्धमें �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed (by Arjuna), Karna the adopted son of Radha desisted from the fight, for that mighty chariot-fighter thought that Brahma energy is ever invincible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु राधेयो युद्धात् कर्णो न्यवर्तत ॥ २२ ॥  
@@ -555,6 +662,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile on another part of the field, the mighty heroes Salya and Vrikodara, well-skilled in battle and possessed of great strength and proficiency, challenging each other, engaged in fight like two elephants in rut. And they struck each other with their clenched fists and knees. And sometimes pushing each other forward and sometimes dragging each other near, sometimes throwing each other down; face downward, and sometimes on the sides, they fought on, striking, each other at times with their clenched fists.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -617,6 +729,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And encountering each other with blows hard as the clash of two masses of granite, the lists rang with the sounds of their combat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचकर्षतुरन्योन्यं मुष्टिभिश्चापि जघ्नतुः ।  
@@ -629,6 +746,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 इस प्रकार वे एक-दूसरेको खींचते और मुक्कोंसे मारते थे। उस समय घूँसोंकी मारसे दोनोंके शरीरोंपर अत्यन्त भयंकर ‘चट-चट’ शब्द हो रहा था। वे परस्पर इस प्रकार प्रहार कर रहे थे, मानो पत्थर टकरा रहे हों। लगभग दो घड़ीतक दोनों उस युद्धमें एक-दूसरेको खींचते और ठेलते रहे॥२६-२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अग्राम्यसमवच्छन्नैः इत्यत्र ग्राम्याः स्त्रीलम्पटाः ते न भवन्ति इति अग्राम्याः तैः सम्यगवच्छन्नैः आच्छादितैः पूर्णैरित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -638,6 +760,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fighting with each other thus for a few seconds, Bhima the foremost of the Kuru heroes taking up Salya on his arms hurled him to a distance. And Bhimasena, that bull amongst men, surprised all (by the dexterity of his feat) for though he threw Salya on the ground he did it without hurting him much. And when Salya was thus thrown down and Karna was struck with fear, the other monarchs were all alarmed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +811,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they hastily surrounded Bhima and exclaimed, 'Surely these bulls amongst Brahmanas are excellent (warriors)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पातिते भीमसेनेन शल्ये कर्णे च शङ्किते।  
@@ -703,6 +835,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ascertain in what race they have been born and where they abide.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -724,6 +861,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who can encounter Karna, the son of Radha, in fight, except Rama or Drona, or Kiriti, the son of Pandu?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को हि राधासुतं कर्णं शक्तो योधयितुं रणे।  
@@ -743,6 +885,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who also can encounter Duryodhana in battle except Krishna, the son of Devaki, and Kripa, the son of Saradwan?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +919,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who also can overthrow in battle Salya, that first of mighty warriors, except the hero Valadeva or Vrikodara, the son of Pandu, or the heroic Duryodhana? Let us, therefore, desist from this fight with the Brahmanas. Indeed, Brahmanas, however offending, should yet be ever protected.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव मद्राधिपतिं शल्यं बलवतां वरम्।  
@@ -788,6 +940,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अवहारो युद्धान्निवर्तनम् ॥३५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ससम्बाधपथद्वारैः इत्यत्र गन्त्रागन्तृगजतुरगादिभिः सम्बाधसहिता मार्गा द्वाराणि च येषां ते तथोक्ताः ।
+
+वीरकांस्यमुपादाय इत्यत्र काञ्चनं सुवर्णमयं वीरकांस्यं, वीरा एव वीरकाः अध्यवसितान्तगामिनः, स्वयंवरकृतलक्षवेधिन इति यावत् । तेषामंसस्य योग्यं माल्यं वीरकांस्यं उपादाय कराभ्यां गृहीत्वा ।
 </details>
 </details>
 
@@ -824,6 +983,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And first let us ascertain who these are; for after we have done that we may cheerfully fight with them.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तथावादिनः सर्वान् प्रसमीक्ष्य क्षितीश्वरान्।  
@@ -856,6 +1020,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'And Krishna, having beheld that feat of Bhima, believed them both to be the son of Kunti. And gently addressing the assembled monarchs, saying, 'This maiden hath been justly acquired (by the Brahmana),' he induced them to abandon the fight. Accomplished in battle, those monarchs then desisted from the fight. And those best of monarchs then returned to their respective kingdoms, wondering much. And those who had come there went away saying. 'The festive scene hath terminated in the victory of the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् कर्म भीमस्य समीक्ष्य कृष्णः  
@@ -867,6 +1036,14 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! भीमसेनका वह अद्भुत कार्य देख भगवान् श्रीकृष्णने यह सोचते हुए कि ये दोनों भाई कुन्तीकुमार भीमसेन और अर्जुन ही हैं, उन सब राजाओंको यह समझाकर कि ‘इन्होंने धर्मपूर्वक द्रौपदीको प्राप्त किया है’ अनुनयपूर्वक युद्धसे रोका॥३८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुन्तीसुतौ तौ परिशङ्कमान इत्यत्र परितः शङ्का येषां ते परिशङ्काः तान् जानन् तान् मानः मानयन्, प्रियोक्त्या रञ्जयन्नित्यर्थः ।  
+खगमैः इत्यत्र खं आकाशं गच्छन्तीति खगमाः शराः तैः दशार्धैः पञ्चभिः ।
+
+कर्म सुदुष्करं य इत्यत्र सुखेन कर्तुमशक्यं सुदुष्कृत् कर्म अत्र राज्ञां मध्ये यः कर्तेति सम्बन्धः । ॥ इति षट्त्रिंशदधिकशततमोऽध्यायः ॥
 </details>
 </details>
 
@@ -898,6 +1075,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The princess of Panchala hath become the bride of a Brahmana.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्तो ब्रह्मोत्तरो रङ्गः पाञ्चाली ब्राह्मणैर्वृता।  
@@ -923,6 +1105,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And surrounded by Brahmanas dressed in skins of deer and other wild animals, Bhima and Dhananjaya passed with difficulty out of the throng. And those heroes among men, mangled by the enemy and followed by Krishna, on coming at last out of that throng, looked like the full moon and the sun emerging from the clouds.
+
+"Meanwhile Kunti seeing that her sons were late in returning from their eleemosynary round, was filled with anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणैस्तु प्रतिच्छन्नौ रौरवाजिनवासिभिः ।  
@@ -942,6 +1131,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+She began to think of various evils having overtaken her sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -972,6 +1166,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At one time she thought that the sons of Dhritarashtra having recognised her sons had slain them. Next she feared that some cruel and strong Rakshasas endued with powers of deception had slain them. And she asked herself, 'Could the illustrious Vyasa himself (who had directed my sons to come to Panchala) have been guided by perverse intelligence?' Thus reflected Pritha in consequence of her affection for her offspring. Then in the stillness of the late afternoon, Jishnu, accompanied by a body of Brahmanas, entered the abode of the potter, like the cloud-covered sun appearing on a cloudy day.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

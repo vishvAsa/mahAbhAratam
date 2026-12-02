@@ -29,6 +29,11 @@ title_full = "048 कर्णकी आत्मप्रशंसापूर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Karna said, 'I behold all these blessed ones, looking as if alarmed and panic-struck and unresolved and unwilling to fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वानायुष्मतो भीतान् संत्रस्तानिव लक्षये।  
@@ -54,6 +59,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If he that is come is the king of the Matsyas or Vibhatsu, even I will resist him as the banks resist the swelling sea.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येष राजा मत्स्यानां यदि बीभत्सुरागतः।  
@@ -73,6 +83,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Shot from my bow these straight and flying arrows, like gliding snakes, are all sure of aim.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Discharged by my light hands, these keen-edged arrows furnished with golden wings shall cover Partha all over, like locusts shrouding a tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +145,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Strongly pressed by these winged arrows, the bow-string will cause these my leathern fences to produce sounds that will be heard to resemble those of a couple of kettle-drums.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शराणां पुङ्खसक्तानां मौर्व्याभिहतया दृढम्।  
@@ -150,6 +175,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having been engaged in ascetic austerities for the (last) eight and five years, Vibhatsu will strike me but mildly in this conflict, and the son of Kunti having become a Brahmana endued with good qualities, hath thus become a fit person to quietly receive shafts by thousands shot by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाहितो हि बीभत्सुर्वर्षाण्यष्टौ च पञ्च च।  
@@ -170,6 +200,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This mighty bowman is indeed, celebrated over the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पात्रीभूतश्च कौन्तेयो ब्राह्मणो गुणवानिव।  
@@ -189,6 +224,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I, too, am, by no means, inferior to Arjuna, that foremost of human beings. With golden arrows furnished with vulturine wings shot on all sides, let the firmament seem today to swarm with fire-flies. Slaying Arjuna in battle, I will discharge today that debt, difficult of repayments, but promised of old by me unto Dhritarashtra's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +275,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When man is there, even amongst all the gods and the Asuras, that will endure to stand in the teeth of the straight arrows shot from my bow?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्याहमृणमक्षय्यं पुरा वाचा प्रतिश्रुतम्।  
@@ -266,6 +311,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let my flying arrows, winged and depressed at the middle, present the spectacle of the coursing of the fire-flies through the welkin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तराच्छिद्यमानानां पुङ्खानां व्यतिशीर्यताम् ।  
@@ -290,6 +340,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hard though he be as Indra's thunderbolt and possessed of the energy of the chief of the celestials, I will surely grind Partha, even as one afflicts an elephant by means of burning brands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +372,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A heroic and mighty car-warrior as he is, and the foremost of all wielders of weapons I shall seize the unresisting Partha, even like Garuda seizing a snake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथादतिरथं शूरं सर्वशस्त्रभृतां वरम्।  
@@ -339,6 +399,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Irresistible like fire, and fed by the fuel of swords, darts, and arrows, the blazing Pandava-fire that consumeth foes, will be extinguished even by myself who am like unto a mighty cloud incessantly dropping an arrowy shower,--the multitude of cars (I will lead) constituting its thunder, and the speed of my horses, the wind in advance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमग्निमिव दुर्धर्षमसिशक्तिशरेन्धनम् ।  
@@ -360,6 +425,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Discharged from my bow, my arrows like venomous snakes will pierce Partha's body, like serpent penetrating through an ant-hill. Pierced with well-tempered and straight shafts endued with golden wings and great energy, behold ye today the son of Kunti decked like a hill covered with Karnikara flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +476,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having obtained weapons from that best of ascetics--the son of Jamadagni, I would, relying on their energy, fight with even the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जामदग्न्यान्मया ह्यस्त्रं यत् प्राप्तमृषिसत्तमात्।  
@@ -446,6 +521,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Struck with my javelin, the ape stationed on his banner-top shall fall down today on the ground, uttering terrible cries. The firmament will today be filled with the cries of the (super-human) creatures stationed in the flagstaff of the foe, and afflicted by me, they will fly away in all directions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रोर्मया विपन्नानां भूतानां ध्वजवासिनाम्।  
@@ -470,6 +550,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall today pluck up by the roots the long-existing dart in Duryodhan's heart by throwing Arjuna down from his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +582,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kauravas will today behold Partha with his car broken, his horses killed, his valour gone, and himself sighing like a snake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हताश्वं विरथं पार्थं पौरुषे पर्यवस्थितम्।  
@@ -516,6 +606,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the Kauravas, following their own will go away taking this wealth of kine, or, if they wish, let them stay on their cars and witness my combat.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

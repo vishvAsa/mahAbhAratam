@@ -50,6 +50,11 @@ title = "07 नियतस्य तु"
 
 18.7 Obligatory acts consist of daily, and occasional ceremonies like the five great sacrifices; their abandonment is not proper, for without actions even the sustenance of the body would be impossible, as already stated: 'From no-work, not even the body can be sustained' (3.8). The sustenance of the body by eating the sacrificial remnants produces perfect knowledge. Otherwise, as declared in the statement, 'But the sinful ones eat sin' (3.13). The satisfaction that comes by eating food which is not the remnant of sacrifice and which is therefore of the form of sin, is productive of erroneous knowledge in the mind. For, as declared in the Sruti, 'The mind consists of food' (Cha. U., 6.5.4), the mind is sustained by food. Also, there is the Sruti text, 'When the food is pure, the mind becomes pure; when the mind is pure, remembrance becomes firmly fixed; and when remembrance is acired, there is release from all knots of the heart' (Ibid., 7.26.2). It is therefore proved by the Sruti that knowledge of the form of direct perception of Brahman, is dependent on the purity of food. Hence the great sacrifices and such other obligatory and occasional rites are worthy of adoption till one's death, as they help in the knowledge of the Brahman. The renunciation of these is therefore not proper. Thus, the relinishment of these acts which produce knowledge through the delusion that they bind the self, is rooted in Tamas. Tamasika renunciation has its roots in Tamas. Since such renunciation has its roots in ignorance which is the effect of Tamas, such renunciation is said to have its roots in Tamas. For Tamas is the root of ignorance as has been stated: 'From Tamas arise negligence and delusion, and also, ignorance' (14.17). Ignorance is erroneous knowledge which is antagonistic to right knowledge. So, it will be taught, 'That reason which, enveloped in Tamas, regards wrong as right, and which reverses every value, O Arjuna, is Tamasika' (18.32). It is for this reason that the renunciation of obligatory and occasional actions are said to have their roots in erroneous knowledge.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Abstention from a prescribed duty is not meet. Such abstention out of misconception, is considered as Tāmasa.
+</details>
 </details>
 
 </div>
@@ -198,6 +203,7 @@ Besides,
 तमः।
 </details>
 
+
 <details><summary>रामरायः - ७</summary>
 
 नियतस्येति। अथ ‘त्रिविधः सम्प्रकीर्तितः’ इत्युक्तत्यागत्रैविध्यं दर्शयन् ‘त्याज्यं दोषवदि’ति कर्मसंन्यासपक्षं दूषयति— नियतस्येति। नियतस्य कर्मणः संन्यासस्तु नोपपद्यते। कस्य नियतं कर्मेत्यत आह—अज्ञस्येति। अज्ञोऽपि यः कर्मण्यनधिकृतः शूद्रादिः, यश्च द्विजोऽपि यमाद्यर्थं संन्यस्तवान् न तस्य नियतमित्याह— अधिकृतस्येति। कथमधिकृतोऽज्ञः कर्म नियतं त्यक्तु- मिच्छतीत्याह— मुमुक्षोरिति। कर्मणो बन्धकत्वधिया बन्धान्मुमुक्षुः नियतं कर्म परित्यजेदज्ञानादिति भावः। यस्मात् फलाभिसन्धि- रहितं यज्ञादिकर्म पावनत्वात् कार्यमज्ञस्य तस्मादिति तस्माच्छब्दार्थः। नित्यस्येति नैमित्तिकस्याप्युपलक्षणम्। यज्ञादीनि नित्यकर्माणि ब्राह्मणस्य देवयज्ञपितृयज्ञभूतयज्ञमनुष्ययज्ञब्रह्मयज्ञाख्यपञ्चयज्ञानाम् अहरहः कर्तव्यत्वात्। ‘वसन्ते वसन्ते ज्योतिषा यजेते’ति ज्योतिष्टोमस्तु नैमित्तिकः। इज्याध्ययनदानानि त्रीणि ब्राह्मणस्य स्वधर्मतया विहितानीति दानं च नित्यकर्मैव। अध्ययनं ब्रह्मयज्ञो यज्ञेष्वन्तर्भूतम्। इज्या देवपूजा वैश्वदेवादिर्यज्ञत्वेन प्रसिद्धैव। तपः एकादश्युपवासादिः। तच्च नियतमेव, तदकरणे प्रत्यवायदर्शनात्। ‘एकादश्यां न भुञ्जीत पक्षयोरुभयोरपि’ इत्यादिधर्मशास्त्रात्।  
@@ -207,6 +213,23 @@ Besides,
 [[८५५]]
 
 अज्ञानादिति। नित्यं कर्म फलाभिसन्धिरहितं चेन्न बन्धकम् , त्यक्तं चेन्नरकावहमित्येवंरूपविवेकाभावादित्यर्थः। एतेन आत्मविदामात्मज्ञानान्नियतकर्मत्याग उचित एवेति ज्ञायते। विप्रतिषिद्धं विरुद्धम् , कर्तव्यत्वत्याज्यत्वयोः सामानाधिकरण्यासम्भवात् इति भावः। अत इति। कर्तव्यकर्मत्यागस्य विरुद्धत्वादित्यर्थः। विदुषां संन्यासिनां तु नैव कर्तव्यं कर्मेति तत्त्यागो न विरुद्धः, प्रत्युत तत्करणमेव विरुद्धमिति भावः। मोहनिमित्त इति। मोहो निमित्तं कारणं यस्य स तथोक्तः। न तु विदुषां संन्यासिनामिवात्मज्ञान- निमित्तः इति भावः। तामस इति। तमोगुणप्रवृत्तः। तमःकार्यत्वान्मोहस्येति भावः॥७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Verily, the abandonment of an obligatory duty is not proper; the abandonment thereof from ignorance is declared to be Tàmasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नियतस्येति । नियतस्य श्रुतिस्मृतिविहितस्य संध्योपासनाग्निहोत्रादेः कर्मणः संन्यासः काम्यकर्मवत्परित्यागो मुमुक्षोरशुद्धचित्तस्य नोपपद्यते । नित्यस्य कर्मणः सत्वशोधकत्वादकरणे प्रत्यवायाच्चाज्ञस्य कर्मसंन्यासो न कर्तव्य इत्यर्थः । कर्मणस्तत्त्वमविज्ञायापातदृष्ट्या दोष इति त्यागोऽविवेकेन कृतश्चेत्कथमित्यत आह—मोहादिति । कृत्याकृत्यज्ञानाभावो मोहोऽविवेकस्तस्मान्मोहात्तस्य नियतस्य स्वानुष्ठानजन्यचित्तशुद्धिद्वारा मोक्षहेतुत्वेनोपादेयस्य नित्यस्य कर्मणः परित्यागस्तामसस्तमोगुणकार्यत्वात्तामस इति सद्भिः परिकीर्तितः । तमोगुणादेव मोहो वैचित्यमनिष्टादिकर्मफलाज्ञानं तस्मादेवोपादेयमपि नित्यं कर्म त्यजति त्यक्त्वाऽकारणदोषजं फलं नरकं च प्राप्नोतीत्यर्थः । एतेनाज्ञस्यानिर्विण्णस्य च कर्मत्यागो न कर्तव्य इति सूचितं भवति ।  
+राजसत्यागस्य लक्षणं फलं चाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नियतस्येति । बन्धहेतुत्वात् काम्यस्य कर्मणः संन्यासो युक्तः, नियतस्य नित्यकर्मणस्तु संन्यासः परित्यागो नोपपद्यते, चित्तशुद्धिगम्यज्ञानद्वारा मुक्तिहेतुत्वात् । यतो नियतमवश्यं नियमेन कर्तव्यं नित्यं कर्म त्यज्यते विप्रतिषिद्धमतो मोहनिमित्तस्तत्परित्यागः तामस इति परिकीर्तितः । मोहस्य तमोरूपत्वात् तथात्वमित्यर्थः ।  
+मोहतस्तामसत्यागमुक्त्वा मोहं विना ऽपि राजसत्यागमाह—
 </details>
 </details>
 
@@ -223,6 +246,11 @@ Besides,
 <details><summary>जयतीर्थः</summary>
 
 ॥18.7॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Surely the omission of the enjoined duties is not justified; the omission of them altogether from delusion is declared to be Tâmasa-tyâga.
 </details>
 </details>
 
@@ -317,6 +345,16 @@ and completely relinishing it, out of ignorance is proclaimed, on all sides, as 
 
 18.7 नियतस्य obligatory; तु verily; संन्यासः renunciation; कर्मणः of action; न not; उपपद्यते is proper; मोहात् from delusion; तस्य of the same; परित्यागः abandonment; तामसः Tamasic; परिकीर्तितः is declared.Commentary Renunciation of obligatory action is not proper because it is purifying in the case of an ignorant man. Should a man renounce actions that he should perform as a duty; such renunciation can only be of the ality of darkness. Prescribed duties must not be abandoned and if anyone does so; he is certainly deluded by ignorance.
 Tamas is ignorance.Niyata Prescribed according to ones religion. To hold that a duty is obligatory and then to relinish it is indeed selfcontradictory.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But the renunciation of obligatory work is not proper; abandonment of such work from delusion is declared to be Tāmasika.
+</details>
+
+<details><summary>Telang</summary>
+
+The renunciation of prescribed action is not proper. Its abandonment through delusion is described as of the quality of darkness.
 </details>
 </details>
 

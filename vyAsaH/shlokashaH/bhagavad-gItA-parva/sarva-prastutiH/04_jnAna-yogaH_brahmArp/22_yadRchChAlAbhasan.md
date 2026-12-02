@@ -40,6 +40,11 @@ title = "22 यदृच्छालाभसन्तुष्टो"
 
 4.22 Content with whatever chance may bring for the maintenance of the body; 'rising above the pairs of opposites' means enduring cold, heat and such other experiences until one has completed the practice of Karma Yoga; 'free from ill-will;' i.e., free from ill-will towards others, seeing his own Karma as the cause of his adversity; 'even-minded in success and failure,' i.e., even-minded at success like victory in war, etc., and failure therein - such a person 'is not bound,' i.e., he does not fall into Samsara, though devoted to action without any exclusive practice of Jnana Yoga.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Content with whatever gain may, by chance, befal, above 'pairs',footnote{'Pairs of opposites,' = 'cold-hat's vide, note 3, p: 42.} exempt from malice, equal in success or failure,—though one may act, he is not bound.'
+</details>
 </details>
 
 </div>
@@ -225,6 +230,7 @@ the absence of aciton-
 ज्ञानाग्निना दग्धत्वादिति पूर्वोक्तानुवादः।
 </details>
 
+
 <details><summary>रामरायः - २२</summary>
 
 यदृच्छेति श्लोकमवतारयति— त्यक्तेति। अयाचितमिति। भिक्षाटनार्थमुद्योगात् प्राक्काले केनापि योग्येन निवेदितं भैक्षमित्यर्थः। असंकॢप्तमिति। अनिर्णीतं अभिशस्तं पतितं च वर्जयित्वा सङ्कल्पमन्तरेण पञ्चभ्यः सप्तभ्यो वा गृहेभ्यः समानीतं भैक्षमित्यर्थः। यदृच्छयोपपन्नमिति सिद्धमन्नं भक्तजनैः स्वयमुपनीतमित्यर्थः। 
@@ -232,6 +238,17 @@ the absence of aciton-
 लभ्यत इति लाभः, लब्ध इत्यर्थः। यदृच्छया लाभो यदृच्छालाभः अप्रार्थनया प्राप्त इत्यर्थः। तेन अन्नादिना। हर्षेति। शरीरे आत्माभिमानाभावाच्छरीरधारकान्नादिलाभेन नास्य हर्षः, तदलाभेन न विषाद इत्यर्थः। परिसञ्चक्षाणः परिपश्यन्। सहेतुकस्य साज्ञानस्येत्यर्थः। सवासनस्येति वा॥२२॥  
 
 [[२३३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Satisfied with what comes to him by chance, rising above the pairs of opposites, free from envy, equanimous in success and failure, though acting he is not bound.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यदृच्छेति । द्वन्द्वातीतः द्वन्द्वानि त्वमहमिति इदमद इति इष्टमनिष्टमिति शुद्धमशुद्धमिति द्वैतमद्वैतमित्यादीनि विपरीतज्ञानान्यतीतः सर्वत्र ब्रह्मदृष्ट्या विनष्टविपरीतदर्शनस्तत एव विमत्सरः अहमेवेदं सर्वमिति सर्वस्य स्वात्मत्वेनाधिगतत्वादुत्कृष्टत्वापकृष्टत्वभावनानुपपत्तौ सर्वत्रात्मबुद्धिः । अत एव यदृच्छालाभसंतुष्टः अयत्नप्राप्तो लाभो यदृच्छालाभः प्रारब्धवशात्स्वत एव प्राप्तः साधुना वाऽसाधुना वा दत्तः शुद्धोऽशुद्धो वाल्पोऽनल्पो वान्नादिस्तेनैव संतुष्टः परितृप्तिं प्राप्तः सन्नाहारस्य सिद्धावसिद्धौ च समो ब्रह्मानन्दानुभूत्या स्वयं हर्षविषादवैवर्ण्यादिरहितो भूत्वैवं शरीरयात्रां कृत्वाप्याजगरो ब्रह्मविद्यतिर्न निवध्यते मुक्तेः प्रतिबन्धनं न प्राप्नोति । लोकदृष्ट्या त्वाहारादिवैषम्येण प्रतिबन्धकवद्दोषेण प्रतीयमानोपि विद्वान् सर्वमिदमहं च ब्रह्मैवेति भोक्तृभोग्यदातृदेयादेः सर्वदृश्यस्य ब्रह्ममात्रत्वेन प्रविलापितत्वात्परे ब्रह्मण्यद्वितीये प्रतिबन्धहेतोरन्यस्यासंभवात्पतितेऽस्मिन् विद्वद्देहे विदेहमुक्तिं प्राप्नोतीत्यर्थः ।  
+ननु सर्वमिदमहं च ब्रह्मैवेति सर्वस्यापि स्वस्य च ब्रह्मत्वमेव प्रत्यक्दृष्ट्या सर्वदा पश्यतां ब्रह्मविदां जीवन्मुक्तानां शरीरयात्रामकं कर्म ब्रह्मदृष्ट्या प्रविलापितत्वेन निःसत्ताकतया तेषां मुक्तिप्रतिबन्धकं मास्तु, लोकानुग्रहकाम्यया कर्मणि प्रवृत्तस्याधिकारिकस्यान्यस्य वा विदुषोऽहंकर्ताऽनेनेदं कर्तव्यमिति क्रियाकारकभेददृष्टिमवष्टभ्य क्रियमाणेन कर्मणा मुक्तिः प्रतिबध्यत एव ‘नामुक्तं क्षीयते कर्म कल्पकोटिशतैरपि’ इत्यादिस्मृतिनियमादित्याशङ्कायां । न । ब्रह्मविद्भिर्महापुरुषैः क्रियमाणं क्रियाकारकादिभेदभिन्नमपि कर्म लौकिकं वैदिकं च सर्वं ब्रह्मैवेति सर्वत्र ब्रह्मबुद्धयैव क्रियते नतु मयेदं क्रियत इति भेददृष्ट्या । ततस्तैः क्रियमाणं कर्माकर्मैव सत्स्वयं मुक्तिं तेषां प्रतिबन्धुं न शक्नोतीत्याशयेनाह-
 </details>
 </details>
 
@@ -254,6 +271,11 @@ the absence of aciton-
 इति जिज्ञासायामिति शेषः। व्याख्यानव्याख्येयत्वेन न पुनरुक्तिदोष
 इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who is satisfied with what he gets by chance, who is beyond the pairs of opposites and free from envy; being equal in success and failure, he is not bound though he may perform.
+</details>
 </details>
 
 </div>
@@ -269,6 +291,12 @@ the absence of aciton-
 <details><summary>शङ्करनारायणः</summary>
 
 4.22 Yadrccha-etc. He does not get bound even when he acts : Here nibadhyate 'gets bound' is a usage of transitive verb with its object functioning as the subject. \[Hence\] the meaning is : The Self binds Itself by undertaking the dirt of mental impressions for fruits \[of action\]. Otherwise \[the usage would amount to attribute\] freedom of actions to the insentient in binding \[the Self\] - a proposition which is not a very happy one.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यदृच्छालाभसंतुष्टो द्वन्द्वातीतो विमत्सरः ।  
+समः सिद्धावसिद्धौ च कृत्वापि न निबद्ध्यते ॥ २२ ॥
 </details>
 </details>
 
@@ -348,6 +376,16 @@ acting; अपि even; न not; निबध्यते is bound.Commentary Th
 From his own point of view and; in truth; he is not an agent at all. He really does no action at all. He feels and says; I do nothing at all.
 Nature does or the three alities of Nature do everything.He is not affected by heat and cold; pleasure and pain; success and failure; as he always has a balanced state of mind. He is not attached even to the things which are necessary for the bare maintenance of his body. He experiences neither pleasure nor pain; whether or not he obtains food and the other things which are reired for the maintenance of his body.
 The reason is that he is resting in his essential nature as ExistenceKnowledgeBliss Absolute (SatchidanandaSvarupa) he is swimming in the ocean of bliss. So he does not care for his body and its needs.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Contented with what chance brings, transcending the pair of opposites, free from jealousy, and unperturbed in success and failure, he is not bound even though performing actions.
+</details>
+
+<details><summary>Telang</summary>
+
+Satisfied with earnings coming spontaneously, rising above the pairs of opposites, free from all animosity, and equable on success or ill-success, he is not fettered down, even though he performs (actions).
 </details>
 </details>
 

@@ -42,6 +42,11 @@ title = "15 एवञ् ज्ञात्वा"
 
 4.15 Actions of the kind described above were performed even by the aspirants of old for liberation, who have become free from evil after knowing Me in this way. Therefore, after having got rid of the sins by knowledge of Me in the aforesaid way, perform actions in the same way as they were performed by those ancients like Vivasvan, Manu etc., in olden times, in the way in which their performance was taught by Me even then. I shall declare it again in what follows. Sri Krsna stresses the difficulty of undertaking the type of Karma that is going to be taught now.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'So understanding, did the moksha-seeking ancients do work. Do thou also work, like the ancients, in the ancient way.'
+</details>
 </details>
 
 </div>
@@ -136,11 +141,29 @@ difficult as regards actions.' How;
 कर्मेति दर्शयति।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 एवमिति। एवंशब्दार्थमाह`—`नाहं कर्ता न मे कर्मफले स्पृहेतीति। पूर्वैरित्यस्यार्थमाह— अतिक्रान्तैरिति। प्राचीनैः अतीतैरित्यर्थः। कर्मैवेत्येवकारव्यावर्त्यार्थमाह`—`न तूष्णीमासनम् , नापि संन्यास इति। तूष्णीमासनं तूष्णीं स्थितिः, अकरणमिति यावत्। संन्यासः आश्रमविशेषः। तस्माच्छब्दार्थमाह`—`पूर्वैरप्यनुष्ठितत्वादिति। के ते पूर्वे? अत आह— जनकादिभिरिति। पूर्वतरं पूर्वमेवेत्यर्थः। तरप्प्रत्ययार्थमाह— नाधुना कृतमिति। कृतशब्दार्थमाह— निर्वर्तितमिति। पूर्वैरपि मुमुक्षुभिरेवं ज्ञात्वा कर्म कृतम्। तस्मात् पूर्वैः पूर्वतरं कृतं कर्मैव त्वं कुरु इत्यन्वयः। किमर्थं कर्म कर्तव्यम्? अत आह—\[यद्यज्ञ इति।\] यदि अज्ञः, तर्ह्यात्मशुद्ध्यर्थं चित्तशुद्धये कर्म कुरु, यदि तत्त्ववित् , तर्हि लोकसंग्रहार्थं कर्म कुर्विति॥१५॥
 
 [[२०९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thus knowing, men of old performed action in the hope of liberation; therefore do thou also perform action as did the ancients in the olden time.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एवमिति । एवं ज्ञात्वा अहं बुद्ध्यादिसाक्षी प्रत्यगेवास्मि देहेन्द्रियादिभ्यो भिन्नः सन् देहेन्द्रियकृतैः कर्मभिर्न बद्ध इत्यात्मनो देहेन्द्रियादिभ्यो भिन्नत्वं देहादिकृतकर्मणामबन्धकत्वं चैवमुक्तरीत्या विज्ञाय मुमुक्षुभिर्मुक्तैर्मोचयिषुभिरितीदं गर्भितणिजन्तं रूपम् । अविद्यावन्धेभ्यो मोचयितुमिच्छद्भिर्मुमुक्षुभिः पूर्वैरपि जनकादिभिर्लोकहितार्थं कर्म कृतं भवति यस्मात्तस्मात्त्वं पूर्वैः कृतं ज्ञानवृद्धैः सद्द्भिरनुष्ठितं पूर्वतरमनादिकालप्रवृत्तं कर्मैव लोकहितार्थं कुरु नतु संन्यासमित्यर्थः ।  
+ननु कर्मणां बन्धकत्वमेव सिद्ध्यति ऽकर्मणा बध्यते जन्तुःऽ इति कर्मणां बन्धकत्वस्मरणादितिचेन्न । तत्स्मृतेरविद्वत्कर्तृककर्मविषयत्वात् । ऽतं विदित्वा न लिप्यते कर्मणा पापकेनऽ इति विदुषः कर्मालेपश्रवणात्कर्माकर्मणोस्तत्त्वं सम्यक् ज्ञात्वा विदुषा क्रियमाणं कर्माऽकर्मैव तत् न बन्धाय भवति । अविदुषा कृतमकर्मैव कर्म तदेव बन्धाय भवति । तर्हि कर्माकर्मणोर्लक्षणं किमित्याकाङ्क्षायामाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एवमिति । यस्मात् पूर्वैर्तिक्रान्तैः मुमुक्षुभिः चित्तशुद्ध्यभावे तदर्थं तत्सत्त्वे ऽपि लोकसंग्रहार्थं वा कर्म कर्तव्यमिति श्रुत्याचार्यमुखतो ज्ञात्वा कर्मैव कृतम् , तस्मात्पूर्वैर्प्यनुष्ठितत्वहेतोः पूर्वतरं नाधुनाकृतमर्यादं त्वमपि कर्मैव कुरु । त्वमज्ञो वा तत्त्वविद्वा ? यद्यज्ञो ऽहमित्यात्मानं मन्यसे तदा कर्मानुष्ठानं विना चित्तशुद्ध्यनुदयात् त्वया तदर्थं कर्म कर्तव्यम् । त्वमपि जनकादिवत् तत्त्वविदिति यदि मन्यसे तदा ऽपि लोकसंग्रहार्थं कर्मैव कार्यम् । न त्वया क्षत्रियेण तूष्णीमासनलक्षणकर्मसंन्यासः कार्यः, ब्राह्मणेतराणां कर्मसंन्यासाधिकाराभावात् ।  
+त्वद्वाक्यगौरवात् कर्तव्यं चेत्कर्म तत्त्वविद्भिः सह विचार्य करोमि, न चान्धपरंपरामात्रेणेत्यत आह—
 </details>
 </details>
 
@@ -169,6 +192,11 @@ difficult as regards actions.' How;
 कर्मणः क्षणिकत्वात्कथं तदेव कर्तव्यं इत्यतो वेदमुक्तम्। पूर्वमिव भवतीति
 पूर्वभावि अत एव कर्मेत्यनुवादः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With such knowledge, duty was performed even by the ancients who sought after Moksha. Therefore do thou perform Karma which was observed by the ancients and which is still more ancient.
+</details>
 </details>
 
 </div>
@@ -184,6 +212,19 @@ difficult as regards actions.' How;
 <details><summary>शङ्करनारायणः</summary>
 
 4.15 Evam etc. Therefore being purified by this \[sort of\] conviction you too should perform actions that are to be necessarily performed. But, if it is said that success would result just from the non-performance of action, that is not correct. For -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवं ज्ञात्वा कृतं कर्म पूर्वैरपि मुमुक्षुभिः ।  
+कुरु कर्मैव तस्मात्त्वं पूर्वैः पूर्वतरं कृतम् ॥ १५ ॥
+
+एवं यथाप्रतिपादिते कर्मत्वेऽपि अकर्मत्वपर्यवसायित्वात्  
+तत्त्वं ज्ञात्वा अधिगम्य पूर्वैरपि मन्वादिभिः मुमुक्षुभिः कर्म  
+शास्त्रचोदितं कृतम् अनुष्ठितम् । तस्मात् त्वमपि  
+यथोक्तज्ञाननिष्ठत्वेन कर्मैव स्वजातिविहितं युद्धादिव्यापारमेव  
+अनुतिष्ठ । पूर्वैः अतीतविप्रकृष्टकालजन्मभिस्तैस्तैः पूर्वतरम्  
+आदितरमनुष्ठितम् ॥ १५ ॥
 </details>
 </details>
 
@@ -263,6 +304,16 @@ performed their acts. Act thou also, as did our fathers of old.
 4.15 एवं thus; ज्ञात्वा having known; कृतम् (was) done; कर्म action;
 पूर्वैः by ancients; अपि also; मुमुक्षुभिः seekers after freedom; कुरु
 perform; कर्म action; एव even; तस्मात् therefore; त्वम् thou; पूर्वैः by ancients;,पूर्वतरम् in the olden time; कृतम् done.Commentary Knowing thus that the Self can have no desire for the fruits of actions and cannot be tainted by them; and knowing that no one can be tainted if he works without egoism; attachment and expectation of fruits; do thou perform your duty.If your heart is impure; perform actions for its purification. If you have attained AtmaJnana or the knowledge of the Self; work for the wellbeing of the world. The ancients such as Janaka and others performed actions in the days of yore. So do thou also perform action.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thus knowing, even the ancient seekers of Liberation performed work of yore. Therefore perform work alone done by the ancients.
+</details>
+
+<details><summary>Telang</summary>
+
+Knowing this, the men of old who wished for final emancipation, performed action. Therefore do you, too, perform action as was done by men of old in olden times.
 </details>
 </details>
 

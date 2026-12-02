@@ -29,6 +29,11 @@ title_full = "016 कीचकद्वारा द्रौपदीका अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–2)</summary>
+
+"Kichaka said, 'O thou of tresses ending in beautiful curls, thou art welcome.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वागतं ते सुकेशान्ते सुव्युष्टा रजनी मम।  
@@ -82,6 +87,11 @@ _कीचकने कहा—_ सुन्दर अलकोंवाली
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surely, the night that is gone hath brought me an auspicious day, for I have got thee today as the mistress of my house.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति मे शयनं दिव्यं त्वदर्थमुपकल्पितम्।  
@@ -118,6 +128,11 @@ _कीचकने कहा—_ सुन्दर अलकोंवाली
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 4–5)</summary>
+
+Do what is agreeable to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +174,11 @@ _द्रौपदी बोली—_ दुर्बुद्धे! जै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let golden chains, and conchs and bright ear-rings made of gold, manufactured in various countries, and beautiful rubies and gems, and silken robes and deer-skins, be brought for thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रैषीद् राजपुत्री मां सुराहारीं तवान्तिकम्।  
@@ -195,6 +215,11 @@ _द्रौपदी बोली—_ दुर्बुद्धे! जै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 5–6)</summary>
+
+I have also an excellent bed prepared for thee. Come, sitting upon it do thou drink with me the wine prepared from the honey flower.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +277,13 @@ _द्रौपदी बोली—_ ओ पापी! यदि मैंन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 7–8)</summary>
+
+Hearing these words, Draupadi said, 'I have been sent to thee by the princess for taking away wine. Do thou speedily bring me wine, for she told me that she is exceedingly thirsty.' And this, Kichaka said, 'O gentle lady, others will carry what the princess wants.' And saying this, the Suta's son caught hold of Draupadi's right arm. And at this, Draupadi exclaimed, 'As I have never, from intoxication of the senses, been unfaithful to my husbands even at heart, by that Truth, O wretch, I shall behold thee dragged and lying powerless on the ground.'
+
+"Vaisampayana continued, 'Seeing that large-eyed lady reproving him in that strain, Kichaka suddenly seized her by the end of her upper garment as she attempted to run away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तामभिप्रेक्ष्य विशालनेत्रां  
@@ -298,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seized with violence by Kichaka, the beautiful princess, unable to tolerate it, and with frame trembling with wrath, and breathing quickly, dashed him to the ground. And dashed to the ground thus, the sinful wretch tumbled down like a tree whose roots had been cut. And having thrown Kichaka down on the ground when the latter had seized her, she, trembling all over rushed to the court, where king Yudhishthira was, for protection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा गृहीता विधुन्वाना भूमावाक्षिप्य कीचकम्।  
@@ -323,6 +360,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while she was running with all her speed, Kichaka (who followed her), seizing her by the hair, and bringing her down on the ground, kicked her in the very presence of the king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां कीचकः प्रधावन्तीं केशपाशे परामृशत्।  
@@ -342,6 +384,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 11–15)</summary>
+
+Thereupon, O Bharata, the Rakshasa that had been appointed by Surya to protect Draupadi, gave Kichaka a shove with a force mighty as that of the wind. And overpowered by the force of Rakshasa, Kichaka reeled and fell down senseless on the ground, even like an uprooted tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -416,6 +463,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And both Yudhishthira and Bhimasena who were seated there, beheld with wrathful eyes that outrage on Krishna by Kichaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां चासीनौ ददृशतुर्भीमसेनयुधिष्ठिरौ ।  
@@ -435,6 +487,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–31)</summary>
+
+And desirous of compassing the destruction of the wicked Kichaka, the illustrious Bhima gnashed his teeth in rage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -780,6 +837,11 @@ _द्रौपदीने कहा—_ जों स्वभावसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And his forehead was covered with sweat, and terrible wrinkles appeared thereon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतस्त्वाहमभिक्रन्दे शरणार्थं नराधिप ।  
@@ -799,6 +861,11 @@ _द्रौपदीने कहा—_ जों स्वभावसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 33–37)</summary>
+
+And a smoky exhalation shot forth from his eyes, and his eye-lashes stood on end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -904,6 +971,11 @@ _द्रौपदीने कहा—_ जों स्वभावसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 38–39)</summary>
+
+And that slayer of hostile heroes pressed his forehead with his hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कल्याणकारी कल्याणं पापकारी च पापकम्।  
@@ -944,6 +1016,11 @@ _द्रौपदीने कहा—_ जों स्वभावसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And impelled by rage, he was on the point of starting up with speed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा परं वाक्यं विससर्ज शतक्रतुम्।  
@@ -963,6 +1040,11 @@ _द्रौपदीने कहा—_ जों स्वभावसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 41–42)</summary>
+
+Thereat king Yudhishthira, apprehensive of discovery, squeezed his thumbs and commanded Bhima to forbear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1015,6 +1097,15 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhima who then looked like an infuriate elephant eyeing a large tree, was thus forbidden by his elder brother. And the latter said, 'Lookest thou, O cook, for trees for fuel. If thou art in need of faggots, then go out and fell trees.' And the weeping Draupadi of fair hips, approaching the entrance of the court, and seeing her melancholy lords, desirous yet of keeping up the disguise duty-bound by their pledge, with eyes burning in fire, spoke these words unto the king of the Matsyas, 'Alas, the son of a Suta hath kicked today the proud and beloved wife of those whose foe can never sleep in peace even if four kingdoms intervene between him and them. Alas, the son of a Suta hath kicked today the proud and beloved wife of those truthful personages, who are devoted to Brahmanas and who always give away without asking any thing in gift. Alas! the son of a Suta hath kicked today the proud and beloved wife of those, the sounds of whose kettle-drums and the twangs of whose bow-strings are ceaselessly heard. Alas, the son of a Suta hath kicked today the proud and beloved wife of those who are possessed of abundant energy and might, and who are liberal in gifts and proud of their dignity.
+
+Alas, the son of a Suta hath kicked today the proud and beloved wife of those who, if they had not been fettered by the ties of duty, could destroy this entire world. Where, alas, are those mighty warriors today who, though living in disguise, have always granted protection unto those that solicit it? Oh, why do those heroes today, endued as they are with strength and possessed of immeasurable energy, quietly suffer, like eunuchs, their dear and chaste wife to be thus insulted by a Suta's son? Oh, where is that wrath of theirs, that prowess, and that energy, when they quietly bear their wife to be thus insulted by a wicked wretch? What can I (a weak woman) do when Virata, deficient in virtue, coolly suffereth my innocent self to be thus wronged by a wretch? Thou dost not, O king, act like a king towards this Kichaka. Thy behaviour is like that of a robber, and doth not shine in a court. That I should thus be insulted in thy very presence, O Matsya, is highly improper. Oh, let all the courtiers here look at this violence of Kichaka. Kichaka is ignorant of duty and morality, and Matsya also is equally so. These courtiers also that wait upon such a king are destitute of virtue.'
+
+"Vaisampayana continued, 'With these and other words of the same kind the beautiful Krishna with tearful eyes rebuked the king of the Matsyas. And hearing her, Virata said, 'I do not know what your dispute has been out of our sight. Not knowing the true cause how can I show my discrimination?' Then the courtiers, having learnt every thing, applauded Krishna, and they all exclaimed, 'Well done!' 'Well done!' and censured Kichaka. And the courtiers said, 'That person who owneth this large-eyed lady having every limb of hers endued with beauty for his wife, possesseth what is of exceeding value and hath no occasion to indulge in any grief. Surely, such a damsel of transcendent beauty and limbs perfectly faultless is rare among men. Indeed, it seems to us that she is a goddess.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटराजः सूतं तु सान्त्वेनैव न्यवारयत्।  
@@ -1030,6 +1121,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन्होंने शान्तिपूर्वक समझा-बुझाकर ही सूतको वैसा करनेसे मना किया। यद्यपि कीचकने भारी अपराध किया था, तो भी मत्स्यराजने उसे अपराधके अनुसार दण्ड नहीं दिया; यह देख देवकन्याके समान सुन्दरी एवं व्यवहार-धर्मको जाननेवाली साध्वी द्रौपदी उत्तम धर्मका स्मरण करती हुई राजा विराट तथा समस्त सभासदोंकी ओर देखकर दुःखी हृदयसे इस प्रकार बोली—।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कीचकं कृतकिल्बिषम् इत्यत्र स्मरन्तीत्युत्तरेणान्वयः ।
 </details>
 </details>
 
@@ -1233,6 +1329,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘यहाँका राजा विराट भी धर्मको कलंकित करनेवाला है; जो मुझ निरपराध अबलाको अपने सामने मार खाती देखकर भी सहन किये जाता है। भला, इसके रहते मैं इस अपमानका बदला चुकानेके लिये क्या कर सकती हूँ?॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मा मर्षयति इत्यत्र मा माम् ।
+
+केचिद्देवीं च तां नरा इत्यत्र तां सुदेष्णाम् ।
 </details>
 </details>
 
@@ -1592,6 +1695,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'And while the courtiers, having beheld Krishna (under such circumstances), were applauding her thus, Yudhishthira's forehead, from ire, became covered with sweat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (सा विनिःश्वस्य सुश्रोणी भूमावन्तर्मुखी स्थिता।  
@@ -1602,6 +1710,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 तदनन्तर सुन्दरी द्रौपदी लंबी साँस खींचकर नीचा मुख किये भूमिपर खड़ी हो गयी और राजा युधिष्ठिरको कुछ कहनेके लिये उद्यत देख वह स्वयं मौन रह गयी।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विवक्षन्तं युधिष्ठिरम् इत्यत्र दृष्ट्वेति योग्यपदाध्याहारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1611,6 +1724,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that bull of the Kuru race then addressed that princess, his beloved spouse, saying, 'Stay not here, O Sairindhri; but retire to the apartments of Sudeshna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1637,6 +1755,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wives of heroes bear affliction for the sake of their husbands, and undergoing toil in ministering unto their lords, they at last attain to region where their husbands may go.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्तारमनुरुन्धन्त्यः क्लिश्यन्ते वीरपत्नयः ।  
@@ -1657,6 +1780,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 42–79)</summary>
+
+Thy Gandharva husbands, effulgent as the sun, do not, I imagine, consider this as an occasion for manifesting their wrath, inasmuch as they do not rush to thy aid.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्ये न कालं क्रोधस्य पश्यन्ति पतयस्तव।  
@@ -1666,6 +1794,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘मैं समझता हूँ, तुम्हारे सूर्यके समान तेजस्वी पति गन्धर्वगण अभी क्रोध करनेका अवसर नहीं देखते; इसीलिये तुम्हारे पास दौड़कर नहीं आ रहे हैं॥४२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मन्ये न काल इत्यत्र गन्धर्वाणां प्रायशो दिवा सञ्चाराभावादिति बाह्यो भावः । इदानीमेव कीचकशिक्षायां अज्ञातवासभङ्गः स्यात् । अतो रात्रावेव भविष्यतीत्यान्तरो भावः ।
 </details>
 </details>
 
@@ -1747,6 +1880,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 ‘पतिव्रता स्त्रियाँ नाना प्रकारके क्लेश सहकर तथा शत्रुओंद्वारा अपमानित होकर भी अपने पतियोंपर कभी क्रोध नहीं करतीं।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भर्तुर्भीरु भयादन्या इत्यत्र अन्याः सपत्न्यः न क्रुध्यन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1766,6 +1904,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘इस प्रकार अनन्यभावसे पतिकी शुश्रूषा करनेवाली स्त्रियाँ पुण्यलोकोंको प्राप्त कर लेती हैं। सैरन्ध्री! तुम्हारे पतियोंके कुपित होनेपर तो वृत्रहन्ता इन्द्र भी युद्धमें उनका सामना नहीं कर सकते।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न क्रुद्धे प्रतियायात् इत्यत्र क्रुद्धे कीचके ।
 </details>
 </details>
 
@@ -1844,6 +1987,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Sairindhri, thou art ignorant of the timeliness of things, and it is for this that thou weepest as an actress, besides interrupting the play of dice in Matsya's court.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकालज्ञासि सैरन्ध्रि शैलूषीव विरोदिषि।  
@@ -1868,6 +2016,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 44–90)</summary>
+
+Retire, O Sairindhri; the Gandharvas will do what is agreeable to thee. And they will surely display thy woe and take the life of him that hath wronged thee.' Hearing these words the Sairindhri replied, 'They of whom I am the wedded wife are, I ween, extremely kind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2114,6 +2267,11 @@ _सुदेष्णाने पूछा—_ वरारोहे! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 91–104)</summary>
+
+And as the eldest of them all is addicted to dice, they are liable to be oppressed by all.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीं निःश्वस्याब्रवीत्‌ कृष्णा जानन्ती नाम पृच्छसि।  
@@ -2255,6 +2413,11 @@ _सैरन्ध्री बोली—_ महारानी! उसे �
 
 मेरे पाँच धर्मात्मा पतियोंमेंसे एक अत्यन्त दुःसह एवं अमर्षशील वीर हैं। भूतलपर बलमें उनकी समानता करनेवाला दूसरा कोई नहीं है। वे कुपित होनेपर इस रातमें ही इस संसारको मनुष्योंसे शून्य कर सकते हैं। परंतु इच्छानुसार रूप धारण करनेवाले वे गन्धर्व न जाने क्यों अभीतक क्रोध नहीं कर रहे हैं।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुर्यात्क्रुद्धो निशामिमाम् इत्यत्र निशां यावत्पश्यति तावत् सङ्क्रुध्यत इति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -2387,6 +2550,11 @@ _जनमेजय बोले—_ विप्रवर! संसारक�
 
 परंतु जब दुरात्मा कीचकने उसका तिरस्कार किया और उसे लातसे मारा, उस समय महाभागा कृष्णाने उस दुष्टको शाप क्यों नहीं दे दिया?।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुलं तेन विनश्यति इत्यत्र तेन आत्मापराधेन तस्य कुलं विनश्यति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2445,6 +2613,11 @@ _जनमेजय बोले—_ विप्रवर! संसारक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 105–112)</summary>
+
+"Vaisampayana continued, 'And having said this, the fair-hipped Krishna with dishevelled hair and eyes red in anger, ran towards the apartments of Sudhesna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2606,6 +2779,11 @@ _वैशम्पायनजीने कहा—_ कुरुकुलक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in consequence of having wept long her face looked beautiful like the lunar disc in the firmament, emerged from the clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां विराटस्य मात्स्यस्य केकयः प्रददौ मुदा।  
@@ -2626,6 +2804,11 @@ _वैशम्पायनजीने कहा—_ कुरुकुलक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 114–117)</summary>
+
+And beholding her in that condition, Sudeshna asked, 'Who, O beauteous lady, hath insulted thee?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2712,6 +2895,11 @@ _वैशम्पायनजीने कहा—_ कुरुकुलक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 118–119)</summary>
+
+Why, O amiable damsel, dost thou weep?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्राप्य बलसम्मत्तं विराटः पृथिवीपतिः॥  
@@ -2762,6 +2950,11 @@ _वैशम्पायनजीने कहा—_ कुरुकुलक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 120–121)</summary>
+
+Who, gentle one, hath done thee wrong?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवं वीर्यसम्पन्नं नागायुतबलं रणे।  
@@ -2802,6 +2995,11 @@ _वैशम्पायनजीने कहा—_ कुरुकुलक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whence is this thy grief?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंविधबलोपेताः कीचकास्ते न तद्विधाः।  
@@ -2821,6 +3019,11 @@ _वैशम्पायनजीने कहा—_ कुरुकुलक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 123–126)</summary>
+
+Thus addressed, Draupadi said, 'As I went to bring wine for thee, Kichaka struck me in the court in the very presence of the king, as if in the midst of a solitary wood.' Hearing this, Sudeshna said, 'O thou of tresses ending in beautiful curls, as Kichaka, maddened by lust hath insulted thee that art incapable of being possessed by him, I shall cause him to be slain if thou wishest it.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2907,6 +3110,11 @@ _वैशम्पायनजीने कहा—_ कुरुकुलक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 127–129)</summary>
+
+Thereupon Draupadi answered, 'Even others will slay him,--even they whom he hath wronged, I think it is clear that he will have to go to the abode of Yama this very day!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

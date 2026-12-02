@@ -37,6 +37,13 @@ title_full = "119 पाण्डुका कुन्तीको पुत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'Pandu, possessed of great energy, then devoted himself to asceticism. Within a short time he became the favourite of the whole body of the Siddhas and Charanas residing there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापि तपसि श्रेष्ठे वर्तमानः स वीर्यवान्।  
@@ -61,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, devoted to the service of his spiritual masters, free from vanity, with mind under complete control and the passions fully subdued, the prince, becoming competent to enter heaven by his own energy, attained to great (ascetic) prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -93,6 +105,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some of the Rishis would call him brother, some friend, while others cherished him as their son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केषांचिदभवद् भ्राता केषांचिदभवत् सखा।  
@@ -117,6 +134,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of Bharata's race, having acquired after a long time great ascetic merit coupled with complete singleness, Pandu became even like a Brahmarshi (though he was a Kshatriya by birth).
+
+"On a certain day of the new moon, the great Rishis of rigid vows assembled together, and desirous of beholding Brahman were on the point of starting on their expedition. Seeing them about to start, Pandu asked those ascetics, saying, 'Ye first of eloquent men, where shall we go?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +181,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Rishis answered, 'There will be a great gathering today, in the abode of Brahman, of celestials, Rishis and Pitris.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +238,15 @@ _ऋषि बोले—_ राजन्! आज ब्रह्मलोक�
 देवानां च ऋषीणां च पितॄणां च महात्मनाम्।  
 वयं तत्र गमिष्यामो द्रष्टुकामाः स्वयम्भुवम्॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पितॄणां तु न मुक्तोऽस्मि तच्च तेभ्यो विशिष्यत इत्यत्र इतरेषां त्रयाणां देवर्षिमनुष्याणां ऋणभूतयज्ञतपोयुक्तस्वाध्यायानृशंस्यानां नाशे आत्मा स्वयमेव यज्ञाकरणात् स्वाध्यायापठनात् नृशंसत्वाच्च नश्यति । देवादयस्तु पुरुषान्तरकृतयज्ञादिना जीवन्त्येव । पितॄणामृणाख्यप्रजानाशे, देहनाशे स्वदेहनाशे सति, देहनाशात्पूर्वं स्वस्यैव पिण्डादेर्दातुः सद्भावात् देहनाश इत्युक्तम् । पितॄणां स्वपितृपितामहादीनां पिण्डदातुः कस्याभावात् अन्येषामेतत्पिण्डदाने अप्रसक्तेश्च पितृनाशः । एवं पितॄणां पिण्डदानाख्यऋणनाशात् सप्रजः स्वयं च नाशमृच्छति । स्वपितृवन्नष्टस्य स्वस्य पिण्डदातुरभावादेव स्वनाशः । प्रजायास्तु सन्तत्याख्यमूलनाशादेव नाश इति त्रिविधो नाशो भवति यस्मात् । तस्मात् तत् पितॄणामृणाहं न मुक्तोऽस्मीति सम्बन्धः ।
+
+अनुनीय तु ते सम्यक् महाब्राह्मणसंसदि । ब्राह्मणं गुणवन्तं वै चिन्तयामास धर्मवित् इत्यत्र धर्मवित् पाण्डुः महाब्राह्मणसंसदि ते ऋषीन् अनुनीय श्रेष्ठात् पुत्रोत्पत्तिमनुनीय ब्राह्मणमुखेनापि आपदि अपत्यं प्रजोत्पत्तिं धर्मं वाचितवानिति सूचनाय महाब्राह्मणसंसदीत्युक्तम् । स्वचिकीर्षितस्य ब्राह्मणैरप्यनुकूलितत्वात् ब्राह्मणं जात्येकवचनास्पदम् । ब्राह्मणकुलमित्यर्थः । गुणवन्तं दयादिगुणोपेतं देवोत्पत्तिस्थानन् ब्राह्मणं चिन्तयामासेति योजना ।  
+षडेव बन्धुदायादाः पुत्राः सद्धर्मचारिणः । षडेवाबन्धुदायादा निर्दिष्टा(ष्टां)स्तान् शृणु प्रिये ॥ स्वयञ्जातः क्षेत्रिकश्च परिक्रीतश्च यः सुतः । पौनर्भवैयः कानीनः स्वैरिण्यां यश्च जायते ॥ दत्तः क्रीतो गर्हित(क)श्च उपयच्छेत् स्वयं च यः । सहोढाजातरेताश्च हीनयोनिधृतश्च य इत्यत्र बन्धुदायादाः दायमदन्ति बन्धुत्वयोग्याः (च) ये सत्पुत्राः ते बन्धुदायादाः; ते च षट् । दायमदन्ति, बन्धुत्वयोग्या न भवन्ति ये दुष्पुत्राः ते अबन्धुदायादाः; ते च षट् । एवं द्वादशदायादान् क्रममनपेक्ष्य सङ्कल्य्याह । स्वयञ्जातः स्वपितुरेव तद्धर्मपत्नयां जातः स्वयञ्जातः । क्षेत्रिकः स्वपितुः क्षेत्रे धर्मपत्नयामापदि स्वपतेराज्ञया  
+श्रेष्ठाद्देवाद्वा जातः क्षेत्रिकः । परिक्रीतः मातृपितृस्वस्रादीनामभावे तत्परिजनैर्यैः कैश्चित् क्रयं गृहीत्वा दत्तः परिक्रीतः । दत्तः विधिपूर्वकं स्वपुत्रतया स्वीकृतो दत्तपुत्रः । क्रीतः शुनश्शेपादिवत् स्वपित्रैव क्रयं गृहीत्वा दत्तः क्रीतः । यः स्वयमेव बालः रक्षकस्वजनानामभावादनाथो भूत्वा मां पुत्रीकृत्य त्वमेव रक्षेत्यागतः स एक इति षट् बन्धुदायादाः । पौनर्भवैयः पुनर्भर्तृमरणानन्तरं रण्डायां तत्पत्न्यां यो भवः जन्म तत्सम्बन्धी गोलकः पौनर्भवैयः । कानीनः कन्यकायां जातः । भर्तरि सत्येव जारिण्यां तत्पत्न्यां यो जायते स कुण्ड् १एकः । गर्हितः स्वोदरात् स्वपत्न्यां जातोपि दुष्कर्मणा जातिभ्रष्टः गर्हितः २ । सहोढाजातरेताः, सहोढासु शतसङ्ख्यासु कन्यासु तदैव विवाहमण्टपदाहे सति इतस्ततो गतासु सतीषु पुनस्तैस्तैः पतिभिर्व्यत्यासेन गृहीतासु जातं रेतः परस्योत्पादकं स एकः । हीनयोनिधृतः हीनयोनिषु शूद्रादियोनिषु जातः एक इति षट् अबन्धुदायादा इति विवेकः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -225,6 +263,11 @@ _ऋषि बोले—_ राजन्! आज ब्रह्मलोक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of beholding the Self-create we shall go there today.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +293,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing this, Pandu rose up suddenly, desirous of visiting heaven along with the great Rishis. Accompanied by his two wives, when he was on the point of following the Rishis in the northerly direction from the mountain of hundred peaks, those ascetics addressed him saying, 'In our northward march, while gradually ascending the king of mountains, we have seen on its delightful breast many regions inaccessible to ordinary mortals; retreats also of the gods, and Gandharvas and Apsaras, with palatial mansions by hundreds clustering thick around and resounding with the sweet notes of celestial music, the gardens of Kuvera laid out on even and uneven grounds, banks of mighty rivers, and deep caverns.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्टवन्तो गिरौ रम्ये दुर्गान् देशान् बहून् वयम्।  
@@ -266,6 +314,15 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 विमानशतेन सम्बाधं सङ्कटं यस्यां सा । 'सम्बाधः सङ्कटे भगे' इति मेदिनी ॥१०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पूर्वपूर्वमसम्भावम् इत्यत्र न विद्यते सम्भावः सम्भावना यस्य तं गसम्भावम् । पूर्वपूर्वं असम्भावं मत्वा लिप्से᳙त अपरं लिप्से᳙त; मुख्याभावे अमुख्यं वा पुत्रमिच्छेतेत्यर्थः । ॥ इति षष्टितमोऽध्यायः ॥
+
+इदं वचनमुत्तमम् इत्यत्र वक्तुं योग्यं वचनम् ।
+
+अनावृताः किल पुरा इत्यत्र अनावृताः, आवरणं निवारणं तद्वर्जिताः यथेष्टचारिण्य इति यावत् ।
 </details>
 </details>
 
@@ -287,6 +344,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 ‘इस मार्गमें हमने कई बड़ी-बड़ी नदियोंके दुर्गम तट और कितनी ही पर्वतीय घाटियाँ देखी हैं। यहाँ बहुत-से ऐसे स्थल हैं, जहाँ सदा बर्फ जमी रहती है तथा जहाँ वृक्ष, पशु और पक्षियोंका नाम भी नहीं है॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न निमित्तं कृतं शुभ इत्यत्र निमित्तं दोषनिमित्तम् । नास्त्यनित्यमिति अनित्यं नास्ति, किन्तु नित्यमेवास्तीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -296,6 +358,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There are many regions also on those heights that are covered with perpetual snow and are utterly destitute of vegetable and animal existence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +384,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In some places the downpour of rain is so heavy that they are perfectly inaccessible and incapable of being utilised for habitation. Not to speak of other animals, even winged creatures cannot cross them. The only thing that can go there is air, and the only beings, Siddhas and great Rishis. How shall these princesses ascend those heights of the king of mountains? Unaccustomed to pain, shall they not droop in affliction? Therefore, come not with us, O bull of Bharata's race!'
+
+"Pandu replied, 'Ye fortunate ones, it is said that for the sonless there is no admittance into heaven. I am sonless! I In affliction I speak' unto you!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +430,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am afflicted because I have not been able to discharge the debt I owe to my ancestors. It is certain that with the dissolution of this my body my ancestors perish! Men are born on this earth with four debts, viz. those due unto the (deceased) ancestors, the gods, the Rishis, and other men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रजस्य महाभागा न द्वारं परिचक्षते ॥ १५ ॥  
@@ -381,6 +460,15 @@ _पाण्डुने कहा—_ महाभाग महर्षिग
 
 तमेवं मुनीनामाशयं बुद्ध्वा पाण्डुरुवाच । अप्रजस्येति । न परिचक्षते परितः सर्वथा न पश्यन्ति ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पूर्वमेव कृतः स्त्रिय इत्यत्र स्त्रिया निमित्तात् पित्र्यादृणादनिर्मुक्तः कृतः । स्त्रीपरिग्रहाभावात् ऋणं न मुक्तमिति भावः ।
+
+समक्षं मातरं पितुः इत्यत्र पितुः उद्दालकस्य समक्षम् ।
+
+प्राणदानेन ते ब्रह्मन् इत्यत्र ते शापाकरणात् प्राणदानेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -390,6 +478,11 @@ _पाण्डुने कहा—_ महाभाग महर्षिग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In justice these must be discharged. The wise have declared that no regions of bliss exist for them that neglect to pay these debts in due time. The gods are paid (gratified) by sacrifices, the Rishis, by study, meditation, and asceticism, the (deceased) ancestors, by begetting children and offering the funeral cake, and, lastly other men, by leading a humane and inoffensive life. I have justly discharged my obligations to the Rishis, the gods, and other men. But those others than these three are sure to perish with the dissolution of my body! Ye ascetics, I am not yet freed from the debt I owe to my (deceased) ancestors. The best of men are born in this world to beget children for discharging that debt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +549,11 @@ _पाण्डुने कहा—_ महाभाग महर्षिग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I would ask you, should children be begotten in my soil (upon my wives) as I myself was begotten in the soil of my father by the eminent Rishi?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रैः श्राद्धैः पितॄंश्चापि आनृशंस्येन मानवान्।  
@@ -494,6 +592,11 @@ _पाण्डुने कहा—_ महाभाग महर्षिग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Rishis said, 'O king of virtuous soul, there is progeny in store for thee, that is sinless and blest with good fortune and like unto the gods. We behold it all with our prophetic eyes. Therefore, O tiger among men, accomplish by your own acts that which destiny pointeth at. Men of intelligence, acting with deliberation, always obtain good fruits; it behoveth thee, therefore, O king, to exert thyself. The fruits thou wouldst obtain are distinctly visible. Thou wouldst really obtain accomplished and agreeable progeny.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह तस्मात् प्रजाहेतोः प्रजायन्ते नरोत्तमाः।  
@@ -526,6 +629,11 @@ _पाण्डुने कहा—_ महाभाग महर्षिग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words of the ascetics, Pandu, remembering the loss of his procreative powers owing to the curse of the deer, began to reflect deeply.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +739,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And calling his wedded wife the excellent Kunti, unto him, he told her in private, 'Strive thou to raise offspring at this time of distress. The wise expounders of the eternal religion declare that a son, O Kunti, is the cause of virtuous fame in the three worlds. It is said that sacrifices, charitable gifts, ascetic penances, and vows observed most carefully, do not confer religious merit on a sonless man. O thou of sweet smiles, knowing all this, I am certain that as I am sonless, I shall not obtain regions of true felicity. O timid one, wretch that I was and addicted to cruel deeds, as a consequence of the polluted life I led, my power of procreation hath been destroyed by the curse of the deer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनो मृगशापेन जानन्नुपहतां क्रियाम्।  
@@ -676,6 +789,17 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 धर्मसंहिता धर्ममयी ॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्वे स्वे वर्णे तथा प्रजा इत्यत्र गावः यथा स्वे स्वे वर्णे स्वस्वजातौ अनियमेन स्थिताः महिषादौ न गच्छन्ति । गोषु यथेच्छं सञ्चरन्तीत्यर्थः । कुटुम्बेषु न प्रापद्यन्त नियमं न प्रापद्यन्त ।
+
+व्युच्चरन्त्याः पतिं नार्या; पतिं प्रति व्युचरन्त्याः विरुद्धतया चरन्त्याः पत्यन्तरपरिग्रहं कुर्वन्त्या इत्यर्थः ।
+
+अद्याप्यनुविधीयन्त इत्यत्र अनु स्वेच्छानुसारेण विधीयन्ते भर्तारः ।
+
+अधर्मः सुमहान् इत्यत्र प्रसाद्यः प्रसादनयोग्यो भर्ता स्त्रियं प्रसादयत इति यत् एष स्त्रीणामधर्मः । ॥ इति एकषष्टितमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -685,6 +809,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The religious institutes mention six kinds of sons that are heirs and kinsmen, and six other kinds that are not heirs but kinsmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -737,6 +866,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall speak of them presently.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमे वै बन्धुदायादाः षट् पुत्रा धर्मदर्शने।  
@@ -769,6 +903,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Pritha, listen to me. They are: 1st, the son begotten by one's own self upon his wedded wife; 2nd, the son begotten upon one's wife by an accomplished person from motives of kindness; 3rd, the son begotten upon one's wife by a person for pecuniary consideration; 4th, the son begotten upon the wife after the husband's death; 5th, the maiden-born son; 6th, the son born of an unchaste wife; 7th, the son given; 8th, the son bought for a consideration; 9th, the son self-given; 10th, the son received with a pregnant bride; 11th, the brother's son; and 12th, the son begotten upon a wife of lower caste. On failure of offspring of a prior class, the mother should desire to have offspring of the next class. In times of distress, men solicit offspring from accomplished younger brothers. The self-born Manu hath said that men failing to have legitimate offspring of their own may have offspring begotten upon their wives by others, for sons confer the highest religious merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +964,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O Kunti, being destitute myself of the power of procreation, I command thee to raise good offspring through some person who is either equal or superior to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वपूर्वतमाभावं मत्वा लिप्सेत वै सुतम्।  
@@ -856,6 +1000,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Kunti, listen to the history of the daughter of Saradandayana who was appointed by her lord to raise offspring. That warrior-dame, when her monthly season arrived, bathed duly and in the night went out and waited on a spot where four roads met. She did not wait long when a Brahmana crowned with ascetic success came there. The daughter of Saradandayana solicited him for offspring.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपत्यं धर्मफलदं श्रेष्ठं विन्दन्ति मानवाः।  
@@ -886,6 +1035,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After pouring libations of clarified butter on the fire (in the performance of the sacrifice known by the name of Punsavana) she brought forth three sons that were mighty car-warriors and of whom Durjaya was the eldest, begotten upon her by that Brahmana. O thou of good fortune, do thou follow that warrior-dame's example at my command, and speedily raise offspring out of the seed of some Brahmana of high ascetic merit.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

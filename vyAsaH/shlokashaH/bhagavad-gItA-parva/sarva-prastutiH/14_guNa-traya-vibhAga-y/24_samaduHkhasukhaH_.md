@@ -42,6 +42,11 @@ title = "24 समदुःखसुखः स्वस्थः"
 'intelligent,' namely, proficient in discrimination between the Prakrti and the self; who, therefore, regards blame and praise as alike, namely,
 who treats with eality praise and blame looking upon good and evil alities as born of identification with bodies such as those of men etc., and as such unconnected with his real self; who is the 'same in honour and dishonour' because these are feelings based on the misconception that the body is the self, and as a conseence of such discrimination between the body and the self, 'looks alike on friend and foe,' because he understands that ther is no connection between them and himself; and who has thus abandoned all entrprises in which embodied beings are involved - he who is like this, is said to have risen above the Gunas. Now Sri Krsna states the main method (technie) for transcending such Gunas:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Equal in grief and joy; self-centred; looking on clod, stone and gold alike; the same in likes and dislikes; equal to blame and praise; wise;
+</details>
 </details>
 
 </div>
@@ -121,9 +126,28 @@ to which monk, censure and his own praise are the same-.
 यस्य स गुणातीत उच्यत इति द्वितीयगतेनान्वयः।
 </details>
 
+
 <details><summary>रामरायः - २४</summary>
 
 समेति। यः इति शेषः। समदुःखसुखः स्वस्थः समलोष्टाश्मकाञ्चनः तुल्यप्रियाप्रियः धीरः तुल्यनिन्दात्मसंस्तुतिः मानाव- मानयोस्तुल्यो मित्रारिपक्षयोस्तुल्यः सर्वारम्भपरित्यागी च भवति स गुणातीतः इत्युच्यत इति श्लोकद्वयान्वयः। दुःखसुखयोः साम्यं नाम यथा सुखमन्तःकरणधर्मस्तथा दुःखमपीत्यनुसन्धानेन स्वस्य निर्विकारत्वम्। स्वस्थः आत्मानुसन्धानतत्परः। अर्थान्तरमाह— प्रसन्न इति। क्षोभरहित इत्यर्थः। समानि लोष्टमश्मा काञ्चनं चेत्येतानि यस्य स तथोक्तः। लोष्टादौ न त्याज्यताबुद्धिः, काञ्चने नोपादेयताबुद्धिश्चास्येति भावः। प्रियमिष्टं स्रक् चन्दनादिकमप्रियमनिष्टं दुर्गन्धादिकं तदुभयमपि पूर्वोक्तरीत्या तुल्यमस्य। प्रियमिति स्रक् चन्दनादिकं न गृह्णाति, अप्रियमिति दुर्गन्धादिकं न परित्यजतीति भावः। धीमान् पण्डितः। निन्दा आत्मदूषणम् , आत्मसंस्तुतिः स्वभूषणम्। तयोस्तुल्यत्वं च निन्दास्तुती देहादिगोचर एव, न त्वात्मगोचर इत्यनुसन्धानान्निन्दायां द्वेषबुद्धेः, स्तुतौ प्रीतेश्चाकरणम् ॥२४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He to whom pain and pleasure are alike, who dwells in the Self, to whom a clod of earth and stone and gold are alike, to whom the dear and the undear are alike, who is a man of wisdom, to whom censure and praise are same;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+समेति द्वाभ्याम् । यत्र शोभनानि दृष्टानि खानि भवन्ति तत्सुखं यत्र दुष्टानि खानि भवन्ति तद्दुःखम् । समे दुःखसुखे यस्य स समदुःखसुखः समचित्तः । सुखदुःखयोः समत्वं नाम चित्तस्येष्टानिष्टभावनाविधुर्यमेव तदेव समचित्तत्वं । परे इव तद्भोक्तर्यहमित्यध्याससंबन्धरहित इत्यर्थः । तत एव स्वस्थः सर्वावस्थासु सर्वदा स्वस्मिन्नेव परे ब्रह्मणि तदात्मना तिष्ठतीति ब्रह्मविदेकएव स्वस्थ इत्युच्यते । तत एव जन्मादिदुःखैराध्यात्मिकादिदुःखैश्च नाभिभूयते । तदन्ये त्वस्वस्था एव भवन्ति बहिर्मुखास्तत एव जन्मादिदुःखैराध्यात्मिकदुःखैश्चानात्मधर्मैरन्यैश्चाधिभौतिकादिभिरभिभूयन्ते । सति विक्षेपे ब्रह्मात्मना स्थितवृत्तेरप्रच्युतत्वमेव स्वस्थत्वं नतु धैर्येण तत्सहिष्णुत्वम् । तत एव तुल्यप्रियाप्रियः प्रियमिष्टमप्रियमनिष्टं तुल्ये प्रियाप्रिये यस्य स तुल्यप्रियाप्रियः । उभयत्र सम इत्यर्थः । ननु प्रियाप्रिययोः सुखदुःखयोश्च विदुषोः समत्वं न संभवति, अत्यन्तमधुरमतिकटु च द्रव्यं भुञ्जतश्चण्डातापाऽनातपयोस्तिष्ठतश्च विदुषोऽपीष्टानिष्टत्वोपलब्धेर्दुर्वारत्वात्तदनुभूया विषमबुद्धिः स्यादेवेति चेत्सत्यम् । सुखदुःखयोः प्रियाप्रिययोः प्राप्तयोः सतोर्विदुषोऽपि विषमबुद्धिः स्यादेव । ग्राह्यभेदाद्ग्रहणभेदोपपत्तेस्तथापि ब्रह्मनिष्ठस्य विषमबुद्धिर्न संभवति । कारणाभावाद्विषमबुद्धेः खलु कारणं बुद्धेर्विषमपदार्थसंयोगः सत्येवैतस्मिन्निष्टानिष्टत्वज्ञानं संपद्यते । सत्येवेष्टानिष्टत्वज्ञाने विषमबुद्धिः स्यान्नासति । नहि चिरकाल नित्यनिरन्तरसमाध्यभ्यासवलेन ब्रह्माकारतामापद्य बुद्धिवृत्तौ सर्वदा ब्रह्मण्येव निश्चलतया संस्थितायां बुद्धेर्विषयैर्विषमैः संयोगः संभवति । तदसंभवे त्विष्टानिष्टत्वज्ञानं संभावयितुं न शक्यते । तदभावे विदुषो ब्रह्मनिष्ठस्य विषमबुद्धिश्च न संभवति । ततः सुखदुःखयोः प्रियाप्रिययोश्च विदुषः समत्वं न विरुद्धम् । ननु बलवति विक्षेपकारणे प्रसक्तेऽपि बुद्धेर्ब्रह्मात्मनावस्थितिः कथमुपपद्यत इति चेदभ्यासातिशय एव तत्र कारणमिति ब्रूमः । नत्वौषधं नापि मन्त्रो न च लययोगश्च । अनभ्यासवशादेव सतामपि बहिर्मुखत्वं न त्वविवेकतः । ऽअभ्यासेन तु कौन्तेयऽ इत्युक्तत्वाच्छ्रद्धाभक्तिपूर्वकं समाध्यभ्यासेन बाह्यानालम्बिनी ब्रह्मनिष्ठा सिध्यति । सर्वत्राप्यभ्यास एव बलवत्कारणम् ऽअभ्यासात्पक्वविज्ञानः कैवल्यं लभते नरःऽ इति स्मृतेः । यदुक्तं ऽतुल्यप्रियाप्रियःऽ इति प्रियाप्रिययोः समत्वं तद्विस्पष्टयति—समलोष्टाश्मकाञ्चन इति । समानि प्रीत्यप्रीत्योरविषयाणि लोष्टाश्मकाञ्चनानि यस्य सः समलोष्टाश्मकाञ्चनः । यद्वा समानि प्रत्यग्दृष्ट्या समभावं गतानि ब्रह्मात्मना दृष्टानि लोष्टाश्मकाञ्चनानि यस्य समलोष्टाश्मकाञ्चनः । सर्वत्र ब्रह्मबुद्धिरित्यर्थः । विदुषः सुखदुःखप्रियाप्रियादिषु सर्वत्र समदर्शनसिद्धौ हेतुमाह— धीर इति । आभासवासनया बहिर्मुखायमानां धियं राति निगृह्णाति स्वाकारेणैव स्थापयतीति धीरः । स्वनिष्ठाऽव्यभिचरितबुद्धिवृत्तिरित्यर्थः । अत एव तुल्यनिन्दात्मसंस्तुतिः । निन्दा दूषणमात्मनो देहादेर्गुणकीर्तनं स्तुतिरात्मसंस्तुतिः तुल्ये अनात्मगोचरे निन्दात्मसंस्तुती यस्य स तुल्यनिन्दात्मसंस्तुतिः । अनात्मैकगोचरयोर्निन्दास्तुत्योर्विषयीभूतस्वरूप इत्यर्थः । सुखदुःखप्रियाप्रियादिषु समत्वं विदुषो जीवन्मुक्तत्वे परप्रत्यक्षं लिङ्गमिति सूचितं भवति ।  
+गुणातीतोयमिति विदुषो गुणातीतत्वविज्ञानाय लिङ्गान्तरं किमाचार इति प्रश्नस्योत्तरं च वदन् जीवन्मुक्तलक्षणमुपसंहरति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+समेति । समे दुःखसुखे यस्य स समदुःखसुखः साम्यब्रह्मात्मभावकबलितसुखदुःखवैषम्यत्वात् , अत एव स्वस्थः स्वे महिम्नि स्थितत्वात् । समानि लोष्टाश्मकाञ्चनानि यस्य स समलोष्टाश्मकाञ्चनः स्वातिरिक्तहेयोपादेयविकलत्वात् , तुल्ये सुखामुखमूले प्रियाप्रिये यस्य स तुल्यप्रियाप्रियः । अशरीरब्रह्मभावापन्नत्वात् , ‘अशरीरं वा व सन्तं न प्रियाप्रिये . स्पृशतः꣡’ इति श्रुतेः । स्वात्मनो निन्दा स्तुतिश्च यस्य तुल्या सो ऽयं तुल्यनिन्दाऽऽत्मसंस्तुतिः निन्दाऽऽद्यविषयत्वात् ।  
+एवंविशेषणविशिष्टा धीः यस्य स धीरो ब्रह्मात्मनिष्ठः, स गुणातीत उच्यत इत्यन्वयः ।  
+इतश्च गुणातीतत्वे हेत्वन्तरमाह—
 </details>
 </details>
 
@@ -144,6 +168,11 @@ to which monk, censure and his own praise are the same-.
 तुल्यत्ववाचिनः शब्दस्यार्थ इत्यर्थः। प्रायः सर्वानित्याद्युक्तरीत्येति
 भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He is one to whom pleasure and pain are the same, who is unchanged, to whom a lump of earth, a piece of stone and gold are all alike, the unloved is equivalent to the loved, to whom praise of self is equivalent to censure, and who is a Dhira (full of courage).
+</details>
 </details>
 
 </div>
@@ -153,12 +182,21 @@ to which monk, censure and his own praise are the same-.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥14.23 -- 14.25॥ अत एवाह -- उदासीनवदित्यादि उच्यते इत्यन्तम्। यः अज्ञो निर्विवेकस्तिष्ठति स एव ज्ञः; सम्यग्ज्ञानात्। तथा हि नेङ्गते न स्वरूपात् च्यवते। अत्र चोपायः शरीरेन्द्रियादिस्वभाव +++(S;;N चोपायः सर्वेषामारंभाणां शरीरारंभकेन्द्रियादि -- )+++ एषः; यत् प्रवर्तनम् +++(N प्रवर्तते)+++ ; न तु फलं किंचिदहमभिसन्दधे इति स्थिरा बुद्धिः +++(N स्थिरबुद्धिः)+++।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 14.24 See Comment under 14.25
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+समदुःखसुखस्वप्नः समलोष्टाश्मकाञ्चनः ।  
+तुल्यप्रियाप्रियो धीरस्तुल्यनिन्दात्मसंस्तुतिः ॥ २४ ॥
+
+मानावमानयोस्तुल्यस्तुल्यो मित्रारिपक्षयोः ।  
+सर्वारम्भफलत्यागी गुणातीतः स उच्यते ॥ २५ ॥
 </details>
 </details>
 
@@ -238,6 +276,17 @@ to whom a piece of clay or stone or gold are the same, who neither likes nor dis
 तुल्यनिन्दात्मसंस्तुतिः the same in censure and praise. Commentary Night and day have no meaning to a post fixed in the ground. Even so pleasure and pain have no meaning to a sage who dwells in his own Self. He is above the pairs of opposites. In his eyes cowdung or gold; a jewel or a stone; are of eal value. He is free from the idea of,giving and taking.
 His mind is not perturbed by anything pleasant or unpleasant. He is the same towards agreeable and disagreeable things. Praise and censure cannot affect him. He stands adamant. He abides in his own essential state as ExistenceKnowledgeBliss Absolute. He is ever calm and serene.
 (Cf.V.18)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Alike in pleasure and pain, Self-abiding, regarding a clod of earth, a stone and gold as of equal worth, the same towards agreeable and disagreeable objects, calm, and the same to praise and blame bestowed on him;
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+He is said to have transcended the qualities, O son of Pându! who is not averse to light and activity and delusion (when they) prevail, and who does not desire (them when they) cease; who sitting like one unconcerned is never perturbed by the qualities; who remains steady and moves not, (thinking) merely that the qualities exist; who is self-contained; to whom pain and pleasure are alike; to whom a sod and a stone and gold are alike; to whom what is agreeable and what is disagreeable are alike; who has discernment; to whom censure and praise of himself are alike; who is alike in honour and dishonour; who is alike towards the sides of friends and foes; and who abandons all action.
 </details>
 </details>
 

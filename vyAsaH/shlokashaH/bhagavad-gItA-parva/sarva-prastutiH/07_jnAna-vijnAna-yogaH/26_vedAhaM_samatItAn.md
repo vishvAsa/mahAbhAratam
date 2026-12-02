@@ -40,6 +40,11 @@ title = "26 वेदाहं समतीतानि"
 
 7.26 I know all being that have passed away, those that live now and those that will hereafter. But no one knows Me. Among the beings existing in the three-fold divisions of time whom I look after, no one understands Me as of the nature described and as Vasudeva incarnated to be a refuge for all. So no one resorts to Me. Therefore, the one who knows Me really (Jnanin) is extremely difficult to be found. Such is the meaning. So also:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'All beings that were, are, and will be, I know, Arjuna!. But Me, not one knows.'footnote{Cp. VI-5. Bh: Gī:}
+</details>
 </details>
 
 </div>
@@ -125,6 +130,7 @@ such a estion, the Lord says this:
 मत्तत्त्ववेदनाभावादेव प्रायेण प्राणिनो मां न भजन्त इत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २६</summary>
 
 वेदेति। यत इति। यस्मादेवं पूर्वोक्तरीत्या परमेश्वरस्य ज्ञानं माययाऽप्रतिबद्धम् ; लोकस्य ज्ञानं तु मायया प्रतिबद्धम् , अतः एवं ममामायावृतत्वाल्लोकस्य च मायावृतत्वादित्यर्थः।  
@@ -203,6 +209,23 @@ such a estion, the Lord says this:
 
 [[४०५]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I know, O Arjuna, the past and the present and the future beings, but Me nobody knows.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+वेदेति । भोक्तुर्भोगाथं मत्त एव भवन्तीति भूतानि मनोबुद्ध्यादीनि तत्प्रवर्तनानि च समतीतानि गतानि वर्तमानानि च भविष्याणि चाहं वेद । जाग्रदाद्यवस्थासु तेषां सत्तां स्फूर्ति प्रवर्तनशक्तिं च प्रयच्छन् सर्वदा प्रकाशमानः सन् प्रत्यग्रूपोऽहं विजानामि । देहेन्द्रियादीनां प्रवृत्तिं निवृत्तिं चावस्थाभेदेन सत्तामसत्तां च साक्षादहं जानामीत्यर्थः । मायानृतत्वे प्राणिनां ज्ञानाभावः प्रवृत्त्यभावश्च ममापि वेदनाभावश्च प्रसज्येत । तत्तदिष्टपत्तिरेवेति चेन्न प्रत्यक्षविरोधप्रसङ्गात्प्राणिन इष्टमनिष्टं च जानन्ति प्रवर्तन्ते च, तदिदं सर्वप्रत्यक्षं ततः प्राणिप्रवृत्त्या ‘जाग्रत्स्वप्नसुषुप्त्यादिप्रपञ्चं यत्प्रकाशते इत्यादि स्मृत्या चात्मनो ममाविद्यावरणाभावः सिद्धस्तत एवाहं सर्वास्ववस्थासु सर्वदा सर्वं जानामि । मां तु दृश्यत्वादनित्यत्वाज्जडत्वाच्च देहेन्द्रियग्रामः प्राणो वा मनो वा बुद्धिर्वाप्यन्यो वा कश्चन न वेद । किंचिन्न जानातीत्यर्थः । ऽअहं विजानामि विविक्तरूपो न चास्ति वेत्ता मम चित्सदाहम्ऽ इति श्रुतेः । तत एवाजत्वाव्ययत्वानुत्तमत्वादिविशेषणानि सार्थकानि । यद्वा सर्वप्रकाशकत्वेन सर्वास्ववस्थास्वहमर्थतया देदीप्यमानं बुद्ध्यादिसर्वपदार्थतद्धर्मतत्कर्मणां च ज्ञातारं मां कश्चन पण्डितोऽपि न वेद न जानातीत्यर्थः । यद्वा प्रत्यगभिन्नः परमात्माहं समतीतान्यतिक्रान्तानि वर्तमानानि च भविष्याणि च भूतानि सर्वप्राणिजातानि वेद वेद्मि । मां तु प्रत्यग्लक्षणमात्मभूतमप्यहमर्थं कश्चन कोऽपि न वेद न शृणोति न मनुते न विजानाति न भजति चेत्यर्थः ।  
+पूर्वं ऽकामैस्तैस्तैर्हृतज्ञानाःऽ इति कामस्य ज्ञानप्रतिबन्धकत्वं यद्यप्युक्तं, तथापीदानीं कामादीनां प्रतिबन्धकत्वं प्रवृत्तिदशायां वा उत पूर्वमेवेत्याकाङ्क्षायां पुरुषः प्राचीनपापकर्मवशात्कामरागादिकृतमोहविशिष्टः सन्नेव जायत इत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+वेदेति । हे अर्जुन ! परमेश्वरो ऽहं समतीतानि अतिक्रान्तानि वर्तमानानि भविष्याणि च चेतनाचेतनात्मकानि सर्वभूतानि वेद जाने । निरावृतत्वेनाकुण्ठितक्रियाज्ञानेच्छाशक्तिमत्त्वात् । कश्चन जन्तुः प्रत्यगभिन्नब्रह्मरूपं मां तु न वेद न जानाति । मज्ज्ञानप्रतिबन्धकतूलाविद्याऽऽवृतक्रियाज्ञानेच्छाशक्तिमत्त्वात् मद्भावारूढो मद्रूपेण सर्वं वेदेति तुशब्दार्थः ।  
+अविद्याद्वयातीतत्वेन सर्ववेदान्तप्रसिद्धप्रत्यगभिन्नब्रह्मज्ञानप्रतिबन्ध - कमाह-
+</details>
 </details>
 
 </div>
@@ -225,6 +248,11 @@ such a estion, the Lord says this:
 ब्रह्मादिर्ज्ञास्यतीति शङ्कानिरासार्थमेतदुक्तम्। कश्चनेति विशेषणादिति
 भावः। तर्हिज्ञानी च भरतर्षभ 7।16 इत्यादिविरोध इत्यत उक्तम् **स्वे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I know, O Arjuna, the beings that are past and present as well as those of the future; but nobody knows Me.
+</details>
 </details>
 
 </div>
@@ -240,6 +268,19 @@ such a estion, the Lord says this:
 <details><summary>शङ्करनारायणः</summary>
 
 7.25-26 Naham etc. Vadaham etc. I am not perceivable to all. But the actions themselves, if performed, would beget emancipation at the time of dissolution \[of the world\]. otherwise, how does the total dissolution come to be there ; When this doubt arises, \[the Bhagavat\] commences \[to answer\] as :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+वेदाहं समतीतानि वर्तमानानि चार्जुन ।  
+भविष्यन्ति च भूतानि मां तु वेद न कश्चन ॥ २६ ॥
+
+शरीराणि अनित्यप्रकृतिपरिणामपर्यवसिताहंप्रत्ययत्वात्  
+सर्वतोऽवच्छेदवतीं वेद्यदशामापन्नानि, अत एव  
+अतीतवर्तमानभविष्यत्पदविशेष्याणि भूतानि सर्वशरीरिणः अहं  
+परमार्थ वेदकस्वभाव एक एव वेद जानामि । मां पुनर्नित्यत्वात्  
+कालकलनाद्यवच्छेदविरहितमहिमानं न कश्चित् शरीरी वेद जानातीति  
+। अनेन अनन्यसाधारणवेदकैकस्वभावत्वं परस्य कारणस्य
 </details>
 </details>
 
@@ -321,6 +362,16 @@ such a estion, the Lord says this:
 7.26 वेद know; अहम् I; समतीतानि the past; वर्तमानानि the present; च and;
 अर्जुन O Arjuna; भविष्याणि the future; च and; भूतानि beings; माम् Me; तु
 verily; वेद knows; न not; कश्चन any one.Commentary Persons who are deluded by the three alities of Nature do not know the Lord. As they lack in the knowledge of His real nature; they do not adore Hi. But the Lord knows through His omniscience the beings of the past; the present and the future. He who worships the Lord with singleminded devotion knows Him in essence. He has knowledge of His real nature.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I know, O Arjuna, all beings past, present and future, but nobody knows Me.
+</details>
+
+<details><summary>Telang</summary>
+
+I know, O Arguna! the things which have been, those which are, and those which are to be. But me nobody knows.
 </details>
 </details>
 

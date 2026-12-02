@@ -42,6 +42,11 @@ title = "06 न चैतद्विद्मः"
 
 2.6 - 2.8 If you say, 'After beginning the war, if we withdraw from the battle, the sons of Dhrtarastra will slay us all forcibly', be it so. I think that even to be killed by them, who do not know the difference between righteousness and unrighteousness, is better for us than gaining unrighteous victory by killing them. After saying so, Arjuna surrendered himself at the feet of the Lord, overcome with dejection, saying. 'Teach me, your disciple, who has taken refuge in you, what is good for me.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Those same hosts of Dhṛitarāshtra, by killing whom we desire not to live, are confronting us. We do not know whether we may conquer them, or they us. Which then is better for us? (begged food or blood-bought food?)
+</details>
 </details>
 
 </div>
@@ -128,11 +133,23 @@ starts from 2.10.
 भैक्षमपि इत्यत्र भिक्षाचर्योपलक्षितः सन्यासः प्रतिपादितः।
 </details>
 
+
 <details><summary>रामरायः - ६</summary>
 
 न चेति। नः अस्माकम् , कतरत् उक्तमतद्वये किं वा मतं गरीयः श्रेष्ठतरम् , एतद् वयं नैव विद्मः जानीमः। जयोऽप्यस्माकं न नियतः इत्याह— यद्वेति। यद्वा पक्षे जयेम, वयं शत्रूनिति शेषः। यदि वा यद्वा पक्षान्तरे नः अस्मान् शत्रवो जयेयुः। जयो भवतु वा मा वा, युद्धमेव तावद् दुष्करमित्याह— यानिति। वयं यान् हत्वा न जिजीविषामः जीवितुं नेच्छामः, त एव धार्तराष्ट्राः प्रमुखे अग्रे अवस्थिताः॥६॥
 
 [[३०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And we know not whichfootnote{Which of the two—living upon alms without slaying others, or fighting the enemy which is our duty.—(A)} is the better alternative for us; nor do we know whether we shall conquer them or they will conquer us. Even the sons of Dhritarâshtra, after killing whom we do not wish to live, stand arrayed against us.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न चेति । हिंसाशून्यत्वाद् भैक्षम्, स्वधर्मत्वायुद्धम् ; भैक्षयुद्धयोः कतर् अन्यतरत् नो ऽस्माकं गरीयः श्रेयस्करमिति न विद्मो न विजानीम इत्यर्थः । परधर्मापेक्षया स्वधर्मः श्रेयानिति तत्राह—यद्द्वेति । उभयोः जयादिस्थितेः संदिग्धत्वात् किमुभयेषां तत्साम्यम् । यद्वा परपक्षान् वयं जयेम जेष्यामः, यदि वा धार्तराष्ट्राः नो ऽस्मान् जयेयुः जेष्यन्ति । यद्यप्यस्माकमेव त्वत्प्रभावतो जयो भवतु नाम ; तथा ऽपि न स फलवान् , यस्मात् यान् बन्धून् हत्वा नैव जिजीविषामः जीवितुं नेच्छामः, प्रमुखे अस्मत्पुरोभागे ते धार्तराष्ट्राः खलु अवस्थिताः । तस्मात् युद्धात् क्षत्रियगर्हितमपि भैक्षमेव श्रेयःसाधनमित्यर्थः ।  
+एवं विदितसंसारदोषस्य मुमुक्षोरेव ब्रह्मात्मैक्योपदेशग्रहणाधिकारं व्यक्तीकुर्वन्नर्जुनो भगवन्तमाचार्यत्वेन वृण्वन् निःश्रेयससाधनमुपदिशेति प्रार्थयते—
 </details>
 </details>
 
@@ -152,6 +169,11 @@ starts from 2.11.
 ॥2.6॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Nor do we know which is more probable, that we conquer them or that they conquer us; those very sons of Dhritarashtra stand before us, whom having slain we might not wish to live.
+</details>
 </details>
 
 </div>
@@ -168,6 +190,27 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 2.4-6 Katham etc. upto Dhartarastrah. By the portion Bhisma and Drona in war' etc., and by the portion 'I would \[not\] enjoy the objects of pleasure', the Sage indicates that in Arjuna's objection, the intention for a particular act and the intention for a particular result are the points deserving rejection. By the portion 'We do not know this' etc., he speaks of the intention for a particular action. For, without intention no action is possible. Certainly one does not proceed on a war with an intention of getting defeated. '\[In the present war\] even our victory would be surely our misfortune.' This he says by the portion 'It is good even to go about begging without killing the elders'. It is also impossible to conclude 'Whether we desire victory or defeat'; for even in the case of our victory our relatives would perish totally.'
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नैतद्विद्मः करतन्नो गरीयो  
+यद्वा जयेम यदि वा नो जयेयुः ।  
+यानेव हत्वा न जिजीविषाम-  
+स्ते नः स्थिताः प्रमुखे धार्तराष्ट्राः ॥ ६ ॥
+
+एतत् एव न जानीमः द्वयोर्मध्यात् कतरत् वस्तु अस्माकं  
+प्रयोजनवत्तया गरीयो गुरुतरं स्यात् । कयोस्तयोर्वस्तुनोरित्याह यदिवा  
+वयं तान् प्रतिद्वन्द्विनो जयेम तिरस्कुर्वीमहि, यदिवा अस्मान् ते  
+तिरस्कुर्वीरन् । एतयोरर्थयोरेकतरस्य गरीयस्त्वापरिज्ञाने कारणमाह-  
+यस्मात् यान् कुरून् व्यापाद्य वयं बन्धुविरहात् प्राणानेव  
+धारयितुं न इच्छामः ते धृतराष्ट्रपुत्रा भ्रातरोऽस्माकं पुरः  
+स्थिताः । किमुक्तं भवति । यदि तावदस्माभिः कुरवो हताः स्युः,  
+तदस्य पक्षस्य का गरीयस्ता दुःखमात्रफलत्वात् । एवंच  
+अर्थादिदमुक्तं स्यात् यदि तेऽस्मान् जयेयुः, स पक्षो गरीयान् भवेदिति ॥  
+६ ॥  
+अथ समरकर्मानुष्ठानं धर्मसुखबाधकत्वात्  
+परिहार्यतया प्रतिपाद्य अपि,
 </details>
 </details>
 
@@ -248,6 +291,16 @@ whether we shall win, or whether they shall coner us. Those very sons of Dhrtara
 us; जयेयुः they should coner; यान् whom; एव even; हत्वा having slain; न
 not; जिजीविषामः we wish to live; ते those; अवस्थिताः (are) standing;
 प्रमुखे in face; धार्तराष्ट्राः sons of Dhritarashtra.No commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And we do not know which would be the better course for us—whether we should conquer them or they should conquer us. Those very persons, killing whom we should not desire to live, viz., the sons of Dhritarāshtra, are gathered in front.
+</details>
+
+<details><summary>Telang</summary>
+
+Nor do we know which of the two is better for us-whether that we should vanquish them, or that they should vanquish us. Even those, whom having killed, we do not wish to live--even those sons of Dhritarâshtra stand (arrayed) against us.
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "267 द्युमत्सेन और सत्यवान्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'How, indeed, should the king protect his subjects without injuring anybody. I ask thee this, O grandsire, tell me, O foremost of good men!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं राजा प्रजा रक्षेन्न च किंचित् प्रघातयेत्।  
@@ -54,6 +59,15 @@ _युधिष्ठिरने पूछा—_ सत्पुरुषो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old narrative of the conversation between Dyumatsena and king Satyavat. We have heard that upon a certain number of individuals having been brought out for execution at the command of his sire (Dyumatsena), prince Satyavat said certain words that had never before been said by anybody else. 'Sometimes righteousness assumes the form of iniquity, and iniquity assumes the form of righteousness. It can never be possible that the killing of individuals can ever be a righteous act.' [^g12_12_267_2_n1]
+
+[^g12_12_267_2_n1]: i.e., prince Satyavat said that the persons brought out for execution should not be executed. The power of kings did not extend over the lives of their subjects. In other words the prince argued against the propriety of inflicting capital punishment upon even grave offenders.
+
+"Dyumatsena said, 'If the sparing of those that deserve to be slain be righteousness, if robbers be spared, O Satyavat, then all distinctions (between virtue and vice) would disappear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -74,6 +88,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'This is mine',--'This (other) is not his'--ideas like these (with respect to property) will not (if the wicked be not punished) prevail in the Kali age.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्याहृतं व्याजहार सत्यवानिति नः श्रुतम्।  
@@ -93,6 +112,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(If the wicked be not punished) the affairs of the world will come to a deadlock. If thou knowest how the world may go on (without punishing the wicked), then discourse to me upon it.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +143,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Satyavat said, 'The three other orders (viz., the Kshatriyas, Vaisyas, and Sudras) should be placed under the control of the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ चेदवधो धर्मोऽधर्मः को जातु चिद् भवेत्।  
@@ -138,6 +167,11 @@ _द्युमत्सेनने कहा—_ बेटा सत्यव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If those three orders be kept within the bonds of righteousness, then the subsidiary classes (that have sprung from intermixture) will imitate them in their practices. Those amongst them that will transgress (the commands of the Brahmanas) shall be reported to the king.--'This one heeds not my commands,'--upon such a complaint being preferred by a Brahmana, the king shall inflict punishment upon the offender.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +218,11 @@ _सत्यवान् बोले—_ पिताजी! क्षत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without destroying the body of the offender the king should do that unto him which is directed by the scriptures. The king should not act otherwise, neglecting to reflect properly upon the character of the offence and upon the science of morality. By slaying the wicked, the king (practically) slays a large number of individuals that are innocent. Behold, by slaying a single robber, his wife, mother, father and children are all slain (because they become deprived of the means of life).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो यस्तेषामपचरेत् तमाचक्षीत वै द्विजः।  
@@ -203,6 +242,11 @@ _सत्यवान् बोले—_ पिताजी! क्षत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When injured by a wicked person, the king should, therefore, reflect deeply on the question of chastisement. Sometimes a wicked man is seen to imbibe good behaviour from a righteous person. Then again from persons that are wicked, good children may be seen to spring. The wicked, therefore, should not be torn up by the roots. The extermination of the wicked is not consistent with eternal practice. By smiting them gently they may be made to expiate their offences. By depriving them of all their wealth, by chains and immurement in dungeons, by disfiguring them (they may be made to expiate their guilt). Their relatives should not be persecuted by the infliction of capital sentences on them. If in the presence of the Purohita and others, they give themselves up to him from desire of protection, and swear, saying, 'O Brahmana, we shall never again commit any sinful act,' they would then deserve to be let off without any punishment. This is the command of the Creator himself. Even the Brahmana that wears a deer-skin and the wand of (mendicancy) and has his head shaved, should be punished (when he transgresses). If great men transgress, their chastisement should be proportionate to their greatness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +268,11 @@ _सत्यवान् बोले—_ पिताजी! क्षत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards them that offend repeatedly, they do not deserve to be dismissed without punishment as on the occasion of their first offence.' "Dyumatsena said, 'As long as those barriers within which men should be kept are not transgressed, so long are they designated by the name of Righteousness. If they who transgressed those, barriers were not punished with death, those barriers would soon be destroyed. Men of remote and remoter times were capable of being governed with ease. They were very truthful (in speech and conduct). They were little disposed to disputes and quarrels. They seldom gave way to anger, or, if they did, their wrath never became ungovernable. In those days the mere crying of fie on offenders was sufficient punishment. After this came the punishment represented by harsh speeches or censures. Then followed the punishment of fines and forfeitures. In this age, however, the punishment of death has become current.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +455,11 @@ _द्युमत्सेनने कहा—_ बेटा! जहाँ-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The measure of wickedness has increased to such an extent that by slaying one others cannot be restrained.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीदादानदण्डोऽपि वधदण्डोऽद्य वर्तते ।  
@@ -426,6 +480,11 @@ _द्युमत्सेनने कहा—_ बेटा! जहाँ-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The robber has no connection with men, with the deities, with the Gandharvas, and with the Pitris. What is he to whom? He is not anybody to any one. This is the declaration of the Srutis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव दस्युर्मनुष्याणां न देवानामिति श्रुतिः।  
@@ -445,6 +504,11 @@ _द्युमत्सेनने कहा—_ बेटा! जहाँ-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The robber takes away the ornaments of corpses from cemeteries, and swearing apparel from men afflicted by spirits (and, therefore, deprived of senses).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,6 +534,29 @@ _द्युमत्सेनने कहा—_ बेटा! जहाँ-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man is a fool who would make any covenant with those miserable wretches or exact any oath from them (for relying upon it).' [^g12_12_267_4_n1] [^g12_12_267_4_n2] [^g12_12_267_4_n3] [^g12_12_267_4_n4] [^g12_12_267_4_n5] [^g12_12_267_4_n6] [^g12_12_267_4_n7] [^g12_12_267_4_n8]
+
+[^g12_12_267_4_n1]: Verse 10 is a triplet.
+
+[^g12_12_267_4_n2]: The Burdwan translator gives a very incorrect version of this verse. He misunderstands both text and commentary completely. K.P. Singha is correct.
+
+[^g12_12_267_4_n3]: The commentator explains that the object of this line is to show that the very Sannyasin, when he offends, deserves to be chastised. K.P. Singha misunderstands the line completely. The Burdwan version is correct.
+
+[^g12_12_267_4_n4]: Both the vernacular versions of this verse are incorrect. The first half of the first line should be taken independently. The commentator explains that after gariyamsam the words api sasyu should be supplied. Aparadhe tu punah punah, etc., is said of offenders in general, and not eminent offenders only.
+
+[^g12_12_267_4_n5]: i.e., punishments were not necessary in former times, or very light ones were sufficient. The Burdwan version of this verse is thoroughly ridiculous.
+
+[^g12_12_267_4_n6]: Hence extermination is the punishment that has become desirable.
+
+[^g12_12_267_4_n7]: Hence, by slaying them no injury is done to any one in this or the other world.
+
+[^g12_12_267_4_n8]: Padma means, the ornaments of corpses. Grave-stealers that were in every country. Pisachat is Pisachopahatat. Evidently, idiots and mad men were the persons who were regarded to have been possessed by evil spirits. Daiyatam is an accusative which, like, Samayam is governed by the transitive verb Kurvita. Yah kaschit means yah kaschit mudyhah, na tu prajnah. The Burdwan version of this verse shows that the person entrusted with this portion of the Canti was altogether incompetent for the task. K.P. Singha gives the meaning correctly.
+
+"Satyavat said, 'If thou dost not succeed in making honest men of those rogues and in saving them by means unconnected with slaughter, do thou then exterminate them by performing some sacrifice. Kings practise severe austerities for the sake of enabling their subjects go on prosperously in their avocations. When thieves and robbers multiply in their kingdoms they become ashamed.. They, therefore, betake themselves to penances for suppressing thefts and robberies and making their subjects live happily.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -511,6 +598,11 @@ _सत्यवान्‌ने कहा—_ पिताजी! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Subjects can be made honest by being only frightened (by the king). Good kings never slay the wicked from motives of retribution. (On the other hand, if they slay, they slay in sacrifices, when the motive is to do good to the slain), Good kings abundantly succeed in ruling their subjects properly with the aid of good conduct (instead of cruel or punitive inflictions).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वित्रास्यमानाः सुकृतो न कामाद्घ्नन्ति दुष्कृतीन्।  
@@ -536,6 +628,11 @@ _सत्यवान्‌ने कहा—_ पिताजी! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the king acts properly, the superior subjects imitate him. The inferior people, again in their turn, imitate their immediate superiors. Men are so constituted that they imitate those whom they regard as their superiors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +674,11 @@ _सत्यवान्‌ने कहा—_ पिताजी! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who, without restraining himself, seeks to restrain others (from evil ways) becomes an object of laughter with all men in consequence of his being engaged in the enjoyment of all worldly pleasures as a slave of his senses. That man who, through arrogance or error of judgment, offends against the king in any way, should be restrained by every means. It is by this way that he is prevented from committing offences anew.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो राज्ञो दम्भमोहेन किंचित् कुर्यादसाम्प्रतम्।  
@@ -603,6 +705,11 @@ _सत्यवान्‌ने कहा—_ पिताजी! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king should first restrain his own self if he desires to restrain others that offend.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मैवादौ नियन्तव्यो दुष्कृतं संनियच्छता।  
@@ -622,6 +729,11 @@ _सत्यवान्‌ने कहा—_ पिताजी! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He should punish heavily (if necessary) even friends and near relatives. In that kingdom where a vile offender does not meet with heavy afflictions, offences increase and righteousness decreases without doubt. Formerly, a Brahmana. endued with clemency and possessed of learning, taught me this. Verily, to this effect, O sire, I have been instructed by also our grandsire of olden days, who gave such assurances of harmlessness to people, moved by pity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +762,11 @@ _सत्यवान्‌ने कहा—_ पिताजी! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Their words were, 'In the Krita age, kings should rule their subjects by adopting ways that are entirely harmless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -681,6 +798,11 @@ _सत्यवान्‌ने कहा—_ पिताजी! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the Treta age, kings conduct themselves according to ways that conform with righteousness fallen away by a fourth from its full complement. In the Dwapara age, they proceed according to ways conforming with righteousness fallen away by a moiety, and in the age that follows, according to ways conforming with righteousness fallen away by three-fourth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पादोनेनापि धर्मेण गच्छेत् त्रेतायुगे तथा।  
@@ -700,6 +822,11 @@ _सत्यवान्‌ने कहा—_ पिताजी! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the Kati age sets in, through the wickedness of kings and in consequence of the nature of the epoch itself, fifteen parts of even that fourth portion of righteousness disappear, a sixteenth portion thereof being all that then remains of it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +854,11 @@ _सत्यवान्‌ने कहा—_ पिताजी! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O Satyavat, by adopting the method first mentioned (viz., the practice of harmlessness), confusion sets in, the king, considering the period of human life, the strength of human beings, and the nature of the time that has come, should award punishments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ प्रथमकल्पेन सत्यवन् संकरो भवेत्।  
@@ -746,6 +878,19 @@ _सत्यवान्‌ने कहा—_ पिताजी! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Manu, the son of the Self-born, has, through compassion for human beings, indicated the way by means of which men may adhere to knowledge (instead of harmfulness) for the sake of emancipation.'" [^g12_12_267_5_n1] [^g12_12_267_5_n2] [^g12_12_267_5_n3] [^g12_12_267_5_n4]
+
+[^g12_12_267_5_n1]: The commentator supposes that after sadhun the word kartum is understood. The line may also be taken as meaning,--'If thou dost not succeed in rescuing the honest without slaying (the wicked).' Bhuta bhavya is sacrifice. The prince speaks of exterminating the rogues by slaying them as animals in a sacrifice because of the declaration in the Srutis that those killed in sacrifices ascend to heaven, purged of all their sins. Such acts, therefore, seem to be merciful to the prince, compared to death by hanging or on the block.
+
+[^g12_12_267_5_n2]: The world thus improves in conduct and morality through the king only behaving in a proper way. Cruel punishments are scarcely needed to reform the world.
+
+[^g12_12_267_5_n3]: The period of human life decreases proportionately in every succeeding age, as also the strength of human beings. In awarding punishments, the king should be guided by these considerations.
+
+[^g12_12_267_5_n4]: The word satya is used here for Emancipation. Mahaddahrmaphalam is true knowledge, so called because, of its superiority to heaven, etc. The way pointed out by Manu is, of course, the religion of harmlessness. In verse 35, there is an address to prince Satyavat. It seems, as I have pointed out, that verses 32 to 35 represent the words of the grandsire to whom the prince refers in verse 31.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

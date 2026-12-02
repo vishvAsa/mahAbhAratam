@@ -29,6 +29,11 @@ title_full = "246 परमात्माकी श्रेष्ठता, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'The Jiva-soul is endued with all those entities that are modifications of Prakriti. These do not know the Soul but the Soul knows them all. Like a good driver proceeding with the aid of strong, well-broken, and high-mettled steeds along the paths he selects, the Soul acts with the aid of these, called the senses, having the mind for their sixth. The objects of the senses are superior to the senses themselves. The mind is superior to those objects. The understanding is superior to the mind. The Soul, also called Mahat, is superior to the understanding. Superior to Mahat is the Unmanifest (or Prakriti).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृत्यास्तु विकारा ये क्षेत्रज्ञस्तैरधिष्ठितः।  
@@ -76,6 +81,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Superior to the Unmanifest is Brahma. There is nothing Superior to Brahma. That is the highest limit of excellence and the highest goal. The Supreme Soul is concealed in every creature. It is not displayed for ordinary men to behold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियेभ्यः परे ह्यर्था अर्थेभ्यः परमं मनः।  
@@ -122,6 +132,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Only Yogins with subtile vision behold the Supreme Soul with the aid of their keen and subtile understanding.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सर्वेषु भूतेषु गूढोऽऽत्मा न प्रकाशते।  
@@ -143,6 +158,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Merging the senses having the mind for their sixth and all the objects of the senses into the inner Soul by the aid of the Understanding, and reflecting upon the three states of consciousness, viz., the object thought, the act of thinking, and the thinker, and abstaining by contemplation from every kind of enjoyment, equipping his mind with the knowledge that he is Brahma's self, laying aside at the same time all consciousness of puissance, and thereby making his soul perfectly tranquil, the Yogin obtains that to which immortality inheres.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +186,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That person, however, who happens to be the slave of all his senses and whose ideas of right and wrong have been confounded, already liable as he is to death, actually meets with death by such surrender of self to (the passions). Destroying all desires, one should merge the gross Understanding into one's subtile Understanding.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणां तु सर्वेषां वश्यात्मा चलितस्मृतिः।  
@@ -186,6 +211,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having thus merged the gross into the subtile Understanding, one is sure to become a second Kalanjara mountain. By purifying his heart, the Yogin transcends both righteousness and its reverse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहत्य सर्वसंकल्पान् सत्त्वे चित्तं निवेशयेत्।  
@@ -205,6 +235,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By purifying his heart and by living in his own true nature, he attains to the highest happiness. The indication of that purity of heart (of which I speak) is that one who has attained to experiences that state of unconsciousness (with respect of all one's surroundings) which one experiences in dreamless slumber.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +281,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Yogin who has attained to that state lives like the steady flame of a lamp that burns in a place where the atmosphere is perfectly still. Becoming abstemious in diet, and having cleansed his heart, that Yogin who applies his Soul to the Soul succeeds in beholding the Soul in the Soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं पूर्वापरे काले युञ्जन्नात्मानमात्मनि।  
@@ -265,6 +305,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This discourse, O son, intended for thy instruction, is the essence of all the Vedas. The truths herein disclosed are incapable of being understood by the aid of inference alone or by that of mere study of the scriptures. One must understand it oneself by the aid of faith.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +331,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By churning the wealth that is contained in all religious works and in all discourses based on truth, as also the ten thousand Richs, this nectar hath been raised.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्माख्यानेषु सर्वेषु सत्याख्याने च यद् वसु।  
@@ -305,6 +355,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As butter from curds and fire from wood, even hath this been raised for the sake of my son,--this that constituteth the knowledge of all truly wise men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +381,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This discourse, O son, fraught with solid instruction, is intended for delivery unto Snatakas. It should never be imparted to one that is not of tranquil soul, or one that is not self-restrained, or one that hath not undergone penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नातकानामिदं शास्त्रं वाच्यं पुत्रानुशासनम्।  
@@ -346,6 +406,13 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It should not be communicated to one that is not conversant with the Vedas, or one that doth not humbly wait upon one's preceptor, or one that is not free from malice, or one that is not possessed of sincerity and candour, or one that is of reckless behaviour.
+
+It should never be communicated to one whose intellect hath been consumed by the science of disputation, or one that is vile or low. Unto that person, however, who is possessed of fame, or who deserveth applause (for his virtues), or who is of tranquil soul, or possessed of ascetic merit, unto a Brahmana who is such, unto one's son or dutiful disciple, this discourse containing the very essence of duties should be communicated, but on no account should it be communicated to others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +441,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If any person makes a gift of the whole earth with all her treasures, unto one conversant with truth, the latter would still regard the gift of this knowledge to be very much superior to that gift.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,6 +497,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall now discourse to thee on a subject that is a greater mystery than this, a subject that is connected with the Soul, that transcends the ordinary understandings of human beings, that has been beheld by the foremost of Rishis, that has been treated in the Upanishads, and that forms the topic of thy inquiry.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतो गुह्यतरार्थं तदध्यात्ममतिमानुषम् ।  
@@ -454,6 +531,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me what, after this is in thy mind? Tell me in what thou has still any doubt? Listen, for here I am, O son, faces turned towards all directions. The Sun and the Moon are thy two seated before thee! Upon what indeed, shall I once more speak to thee?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

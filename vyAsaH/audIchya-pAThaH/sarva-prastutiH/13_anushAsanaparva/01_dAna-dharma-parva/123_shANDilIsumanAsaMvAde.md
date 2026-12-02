@@ -29,6 +29,13 @@ title_full = "123 शाण्डिली और सुमनाका सं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O thou that art conversant with all duties, I desire to hear, in detail, what the excellent behaviour is of good and chaste women. Do thou, O grandsire, discourse to me on this.'
+
+"Bhishma said, 'Once on a time, in the celestial regions, a lady named Sumana of Kekaya's race addressing Sandili possessed of great energy and conversant with the truth relating to everything and endued with omniscience, said, 'By what conduct, O auspicious lady, by what course of acts, hast thou succeeded in attaining to heaven, purged of every sin?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्स्त्रीणां समुदाचारं सर्वधर्मविदां वर।  
@@ -79,6 +86,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou blazest forth with thy own energy like a flame of fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन वृत्तेन कल्याणि समाचारेण केन वा।  
@@ -119,6 +131,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou seemest to be a daughter of the Lord of stars, come to heaven in thy own effulgence. Thou wearest vestments of pure white, and art quite cheerful and at thy ease. Seated on that celestial chariot, thou shinest, O auspicious dame, with energy multiplied a thousandfold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरजांसि च वस्त्राणि धारयन्ती गतक्लमा।  
@@ -139,6 +156,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast not, I ween, attained to this region of happiness by inconsiderable penances and gifts and vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वमल्पेन तपसा दानेन नियमेन वा।  
@@ -158,6 +180,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou tell me the truth'. Thus questioned sweetly by Sumana, Sandili of sweet smiles, addressing her fair interrogatrix, thus answered her out of the hearing of others, I did not wear yellow robes; nor barks of trees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +226,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I did not shave my head; nor did I keep matted locks on my head. It is not in consequence of these acts that I have attained to the status of a celestial. I never, in heedlessness, addressed any disagreeable or evil speech to my husband.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहितानि च वाक्यानि सर्वाणि परुषाणि च।  
@@ -238,6 +270,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I was always devoted to the worship of the deities, the Pitris, and the Brahmanas. Always heedful I waited upon and served my mother-in-law and father-in-law. Even this was my resolution that I should never behave with deceit. I never used to stay at the door of our house nor did I speak long with anybody.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +316,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I never did any evil act; I never laughed aloud; I never did any injury. I never disclosed any secret. Even thus did I bear myself always. When my husband, having left home upon any business, used to come back, I always served him by giving him a seat, and worshipped him with reverence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्यार्थे निर्गतं चापि भर्तारं गृहमागतम्।  
@@ -319,6 +361,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I never ate food of any kind which was unknown to my husband and at which my husband was not pleased.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुटुम्बार्थे समानीतं यत्किंचित् कार्यमेव तु।  
@@ -343,6 +390,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rising at early dawn I did and caused to be done whatever was brought about and required to be accomplished for the sake of relatives and kinsmen. When my husband leaves home for going to a distant place on any business, I remain at home engaged in diverse kinds of auspicious acts for blessing his enterprise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +446,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily, during the absence of my husband I never use collyrium, or ornaments; I never wash myself properly or use garlands and unguents, or deck my feet with lac-dye, or person with ornaments. When my husband sleeps in peace I never awake him even if important business required his attention.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अञ्जनं रोचनां चैव स्नानं माल्यानुलेपनम्।  
@@ -434,6 +491,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I was happy to sit by him lying asleep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायासयामि भर्तारं कुटुम्बार्थेऽपि सर्वदा।  
@@ -453,6 +515,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I never urged my husband to exert more energetically for earning wealth to support his family and relatives. I always kept secrets without disclosing them to others. I used to keep always our premises clean. That woman who with concentrated attention, adheres to this path of duty, becomes the recipient of considerable honours in heaven like a second Arundhati.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +546,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+''Bhishma continued, 'The illustrious and highly blessed Sandili, of righteous conduct, having said these words unto Sumana on the subject of woman's duties towards her husband, disappeared there and then.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदाख्याय सा देवी सुमनायै तपस्विनी।  
@@ -498,6 +570,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man, O son of Pandu, who reads this narrative at every full moon and new moon, succeeds in attaining to heaven and enjoying great felicity in the woods of Nandana."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

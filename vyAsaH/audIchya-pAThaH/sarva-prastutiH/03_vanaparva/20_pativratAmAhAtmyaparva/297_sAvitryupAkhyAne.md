@@ -29,6 +29,11 @@ title_full = "297 सावित्री और यमका संवाद, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, The powerful Satyavan then, accompanied by his wife, plucked fruits and filled his wallet with them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ भार्यासहायः स फलान्यादाय वीर्यवान्।  
@@ -50,6 +55,12 @@ _मार्कण्डेयजी कहते हैं—_ तदनन्
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अथेति । कठिनं स्थालीं 'कठिनं निष्ठुरे स्थाल्याम्' इति विश्वः ॥१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भाण्डं वैवाहिकम् इत्यत्र भाण्डं द्रव्यम् ।  
+कठिनं पूरयामास इत्यत्र कठिनं परशुं पूरयामास वृक्षान्तः प्रवेशयामास ।
 </details>
 </details>
 
@@ -97,6 +108,11 @@ _मार्कण्डेयजी कहते हैं—_ तदनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he then began to fell branches of trees. And as he was hewing them, he began to perspire. And in consequence of that exercise his head began to ache. And afflicted with toil, he approached his beloved wife, and addressed her, saying, 'O Savitri, owing to this hard exercise my head acheth, and all my limbs and my heart also are afflicted sorely! O thou of restrained speech, I think myself unwell, I feel as if my head is being pierced with numerous darts. Therefore, O auspicious lady, I wish to sleep, for I have not the power to stand.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यायामेन ममानेन जाता शिरसि वेदना ॥ ३ ॥  
@@ -131,6 +147,11 @@ _सत्यवान्‌ने कहा—_ सावित्री! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, Savitri quickly advancing, approached her husband, and sat down upon the ground, placing his head upon her lap.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा समासाद्य सावित्री भर्तारमुपगम्य च।  
@@ -150,6 +171,11 @@ _सत्यवान्‌ने कहा—_ सावित्री! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that helpless lady, thinking of Narada's words, began to calculate the (appointed) division of the day, the hour, and the moment. The next moment she saw a person clad in red attire with his head decked with a diadem. And his body was of large proportions and effulgent as the Sun. And he was of a darkish hue, had red eyes, carried a noose in his hand, and was dreadful to behold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +203,11 @@ _सत्यवान्‌ने कहा—_ सावित्री! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he was standing beside Satyavan and was steadfastly gazing at him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +293,11 @@ _सावित्रीने कहा—_ मैं समझती हू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing him, Savitri gently placed her husband's head on the ground, and rising suddenly, with a trembling heart, spake these words in distressful accents, 'Seeing this thy superhuman form, I take thee to be a deity. If thou will, tell me, O chief of the gods, who thou art and what also thou intendst to do!' Thereat, Yama replied, 'O Savitri, thou art ever devoted to thy husband, and thou art also endued with ascetic merit. It is for this reason that I hold converse with thee. Do thou, O auspicious one, know me for Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिव्रतासि सावित्रि तथैव च तपोऽन्विता।  
@@ -281,6 +317,11 @@ _यमराज बोले—_ सावित्री! तू पतिव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This thy lord Satyavan, the son of a king, hath his days run out. I shall, therefore, take him away binding him in this noose.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +379,11 @@ _सावित्रीने पूछा—_ भगवन्! मैंन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know this to be my errand!' At these words Savitri said, 'I had heard that thy emissaries come to take away mortals, O worshipful one!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः पितृराजस्तां भगवान् स्वचिकीर्षितम्।  
@@ -365,6 +411,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why then, O lord, hast thou come in person?'
+
+"Markandeya continued, 'Thus addressed by her, the illustrious lord of Pitris, with a view to oblige her, began to unfold to her truly all about his intentions. And Yama said, 'This prince is endued with virtues and beauty of person, and is a sea of accomplishments. He deserveth not to be borne away by my emissaries. Therefore is it that I have come personally.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं च धर्मसंयुक्तो रूपवान् गुणसागरः।  
@@ -391,6 +444,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saying this, Yama by main force pulled out of the body of Satyavan, a person of the measure of the thumb, bound in noose and completely under subjection. And when Satyavan's life had thus been taken out, the body, deprived of breath, and shorn of lustre, and destitute of motion, became unsightly to behold. And binding Satyavan's vital essence, Yama proceeded in a southerly direction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सत्यवतः कायात् पाशबद्धं वशं गतम्।  
@@ -400,6 +458,18 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर यमराजने सत्यवान्‌के शरीरसे पाशमें बँधे हुए अंगुष्ठमात्र परिमाणवाले विवश हुए जीवको बलपूर्वक खींचकर निकाला॥१७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तिसृणां वसतीनाम् इत्यत्र तिसृणां वसतीनां उपवासानां स्थानं अनुष्ठानम् ।
+
+व्यवसायश्च कारणम् इत्यत्र व्यवसायः इदं करोमीति निश्चयः कारणं स्वकृतकर्मपूर्तिकारणम् ।
+
+यथा विजानाति सुता ममैव इत्यत्र यथा यथावत् । युज्यति युज्यते । ते समीपम् अधिगतोऽस्मि प्राप्तोऽस्मि ।  
+तिष्ठन्ती साऽपि सावित्री इत्यत्र तिष्ठन्ती तपसि स्थिता । दुःखान्विता या सावित्री, तिष्ठन्त्यास्तस्याः सावित्र्याः व्यत्यवर्तत तद्दिनं गतमासीत् ।
+
+त्वं ममाहं च वै तव इत्यत्र त्वं ममानुरूपोऽसि । अहं च तव अनुरूपोऽस्मि । तस्मादयं संयोगोऽप्यनुरूपो हि । मे सुतां कन्यां सत्यवतस्तव पुत्रस्य भार्या ते स्नुषां प्रतीच्छ ।
 </details>
 </details>
 
@@ -438,6 +508,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, with heart overwhelmed in grief, the exalted Savitri, ever devoted to her lord and crowned with success in respect of her vows, began to follow Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमस्तु तं ततो बद्‌ध्वा प्रयातो दक्षिणामुखः।  
@@ -464,6 +539,19 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at this, Yama said, 'Desist, O Savitri! Go back, and perform the funeral obsequies of thy lord! Thou art freed from all thy obligations to thy lord. Thou hast come as far as it is possible to come'. Savitri replied, 'Whither my husband is being carried, or whither he goeth of his own accord, I will follow him thither. This is the eternal custom. By virtue of my asceticism, of my regard for my superiors, of my affection for my lord, of my observance of vows, as well as of thy favour, my course is unimpeded.
+
+It hath been declared by wise men endued with true knowledge that by walking only seven paces with another, one contracteth a friendship with one's companion. Keeping that friendship (which I have contracted with thee) in view, I shall speak to thee something. Do thou listen to it. They that have not their souls under control, acquire not merit by leading the four successive modes of life, viz.,--celibacy with study, domesticity, retirement into the woods, and renunciation of the world. That which is called religious merit is said to consist of true knowledge. The wise, therefore, have declared religious merit to be the foremost of all things and not the passage through the four successive modes. By practising the duties of even one of these four modes agreeable to the directions of the wise, we have attained to true merit, and, therefore, we do not desire the second or the third mode, viz., celibacy with study or renunciation. It is for this again that the wise have declared religious merit to be the foremost of all things!' Hearing these words of hers, Yama said, 'Do thou desist! I have been pleased with these words of thine couched in proper letters and accents, and based on reason. Do thou ask for a boon!
+
+Except the life of thy husband, O thou of faultless features, I will bestow on thee any boon that thou mayst solicit!' Hearing these words, Savitri said, 'Deprived of his kingdom and bereft also of sight, my father-in-law leadeth a life of retirement in our sylvan asylum. Let that king through thy favour attain his eye-sight, and become strong 'like either fire or the Sun!' Yama said, 'O thou of faultless features, I grant thee this boon! It will even be as thou hast said! It seems that thou art fatigued with thy journey. Do thou desist, therefore, and return! Suffer not thyself to be weary any longer!' Savitri said, 'What weariness can I feel in the presence of my husband? The lot that is my husband's is certainly mine also. Whither thou carriest my husband, thither will I also repair! O chief of the celestials, do thou again listen to me! Even a single interview with the pious is highly desirable; friendship with them is still more so. And intercourse with the virtuous can never be fruitless. Therefore, one should live in the company of the righteous!' Yama said, 'These words that thou hast spoken, so fraught with useful instruction, delight the heart and enhance the wisdom of even the learned. Therefore, O lady, solicit thou a second boon, except the life of Satyavan!' Savitri said, 'Sometime before, my wise and intelligent father-in-law was deprived of his kingdom. May that monarch regain his kingdom. And may that superior of mine never renounce his duties!
+
+Even this is the second boon that I solicit!' Then Yama said,--'The king shall soon regain his kingdom. Nor shall he ever fall off from his duties. Thus, O daughter of a king have I fulfilled thy desire. Do thou now desist! Return! Do not take any future trouble!' Savitri said, 'Thou hast restrained all creatures by thy decrees, and it is by thy decrees that thou takest them away, not according to thy will. Therefore it is, O god, O divine one, that people call thee Yama! Do thou listen to the words that I say! The eternal duty of the good towards all creatures is never to injure them in thought, word, and deed, but to bear them love and give them their due. As regards this world, everything here is like this (husband of mine). Men are destitute of both devotion and skill. The good, however, show mercy to even their foes when these seek their protection. Yama said, 'As water to the thirsty soul, so are these words uttered by thee to me! Therefore, do thou, O fair lady, if thou will, once again ask for any boon except Salyavana's life!' At these words Savitri replied, That lord of earth, my father, is without sons. That he may have a hundred sons begotten of his loins, so that his line may be perpetuated, is the third boon I would ask of thee!' Yama said, Thy sire, O auspicious lady, shall obtain a hundred illustrious sons, who will perpetuate and increase their father's race! Now, O daughter of a king, thou hast obtained thy wish. Do thou desist!
+
+Thou hast come far enough.' Savitri said, 'Staying by the side of my husband, I am not conscious of the length of the way I have walked.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवर्त गच्छ सावित्रि कुरुष्वास्यौर्ध्वदेहिकम्।  
@@ -480,6 +568,11 @@ _यमराज बोले—_ सावित्री! अब तू लौ
 यम उवाच ।  
 निवर्त गच्छ सावित्रि कुरुष्वास्यौर्ध्वदेहिकम्।  
 कृतं भर्तुस्त्वयाऽऽनुण्यं यावद्गम्यं गतं त्वया ॥२०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यावद्गम्यं गतम् इत्यत्र गम्यं गमनयोग्यं स्थानं यावत्, तावत् गतम् आगतम् । अतः परमाकाशमार्गे गन्तुं न शक्यत इति भावः ।
 </details>
 </details>
 
@@ -552,6 +645,11 @@ _सावित्रीने कहा—_ जहाँ मेरे पत�
 प्राहुः साप्तपदं मैत्रं बुधास्तत्वार्थदर्शिनः।  
 मित्रतां च पुरस्कृत्य किञ्चिद्वक्ष्यामि तच्छ्रुणु॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्राहुः सप्तपदं मित्रम् इत्यत्र अनुयात्रारूपं सप्तपदं वा, अभ्युत्थानरूपं सप्तपदं वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,6 +674,12 @@ _सावित्रीने कहा—_ जहाँ मेरे पत�
 
 जिन्होंने अपने मन और इन्द्रियोंको वशमें नहीं किया है, वे वनमें रहकर धर्मपालन, गुरुकुलवास तथा कष्टसहनरूप तपस्या नहीं कर सकते हैं। जितेन्द्रिय पुरुष ही यह सब कुछ करनेमें समर्थ हैं। महात्मालोग विवेक-विचारसे ही धर्म-प्राप्ति बताते हैं, अतः सभी सत्पुरुष धर्मको ही श्रेष्ठ मानते हैं॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+फलाहारो महद्वनम् इत्यत्र फलस्य आहारः आहरणं यस्य स तथोक्तः । अनुज्ञातुम् अनुज्ञामादातुम् ।  
+नानात्मवन्तं च इत्यत्र वने नानात्मवन्तं नानाप्रयत्नवन्तं नियमं च वासं च परिश्रमं च ये चरन्ति, ते सन्तः विजानतः पुरुषस्य धर्ममेव सहायमुदाहरन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -599,6 +703,11 @@ _सावित्रीने कहा—_ जहाँ मेरे पत�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अपने एक ही वर्णके सत्पुरुष-सम्मत धर्मका पालन करनेसे सभी लोग उस विज्ञान-मार्गपर पहुँच जाते हैं, जो सबका लक्ष्य है। अतः दूसरे या तीसरे वर्णकी इच्छा नहीं रखनी चाहिये। इसलिये साधु पुरुष केवल वर्ण-धर्मको ही प्रधानता देते हैं॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एकस्य धर्मस्य सतां मतेन इत्यत्र सतां मतेन अनुमतेन एकस्य मुख्यस्य धर्मस्य मोक्षसाधननिवृत्तिरूपधर्मस्य तं श्रुत्यादौ प्रसिद्धं मार्गं सर्वे अनुप्रपन्नाः स्म वै । द्वितीयं निवृत्तिरूपधर्ममार्गात् द्वितीयं प्रवृत्तिरूपधर्ममार्गं, तृतीयं अर्थमार्गं च प्रपन्ना मा स्म । चतुर्थं काममार्गं च प्रपन्ना मा स्म वै । तस्मात्कारणात् सन्तः धर्मं निवृत्तिरूपधर्मं प्रधानमाहुः ।
 </details>
 </details>
 
@@ -628,6 +737,11 @@ _सावित्रीने कहा—_ जहाँ मेरे पत�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _यमराज बोले—_ अनिन्दिते! तू लौट जा। स्वर, अक्षर, व्यंजन एवं युक्तियोंसे युक्त तेरी इन बातोंसे मैं बहुत प्रसन्न हूँ। तू यहाँ मुझसे कोई वर माँग ले। सत्यवान्‌के जीवनके सिवा मैं और सब कुछ तुझे दे सकता हूँ॥२६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनयाभ्यर्थनायुक्तम् इत्यत्र अनयेन अनीत्या अभ्यर्थनया च युक्तम् ।
 </details>
 </details>
 
@@ -723,6 +837,11 @@ _यमराज बोले—_ अनिन्दिते! मैं तु�
 
 _सावित्री बोली—_ स्वामीके समीप रहते हुए मुझे श्रम हो ही कैसे सकता है। जहाँ मेरे पतिदेव रहेंगे, वहीं मेरी भी गति निश्चित है। आप जहाँ मेरे प्राणनाथको ले जायँगे, वहीं मेरा जाना भी अवश्यम्भावी है। देवेश्वर! आप फिर मेरी बात सुनिये॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सा गतिः परलोकगतिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -734,6 +853,11 @@ _सावित्री बोली—_ स्वामीके समीप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, my mind rusheth to yet a longer way of.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -847,6 +971,17 @@ _यमराज बोले—_ राजा द्युमत्सेन �
 यम उवाच ।  
 स्वमेव राज्यं प्रतिपत्स्यतेऽचिरान्न च स्वधर्मात् परिहास्यते नृपः।  
 कृतेन कामेन मया नृशत्मजे निवर्त गच्छस्व न ते श्रमो भवेत् ॥३३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+काले मुनिवचस्स्मरात् इत्यत्र मुनिवचस्स्मरात् नारदवचस्स्मरणात् । ॥ इति चतुरशीत्यधिकद्विशततमोऽध्यायः ॥  
+॥ अथ पञ्चाशीत्यधिकद्विशततमोऽध्यायः ॥  
+मार्कण्डेय उवाच - अथ भार्यासहायः स फलान्यादाय वीर्यवान् । कठिनं पूरयामास ततः काष्ठान्यपाटयत् ।  
+तस्य पाटयतः काष्ठं स्वेदो वै समजायत । व्यायामेन च तेनास्य जज्ञे शिरसि वेदना ।  
+२ ॥ व्यायामेन बहुदूरगमनेन तेन वृक्षच्छेदेन च ॥  
+ततः सत्यवतः कायात्पाशबद्धं वशंगतम् । अङ्गुष्ठमात्रं पुरुषं निश्चक्राम यमो बलात् ।  
+निष्क्राम यमो बलात् इत्यत्र अन्तर्णीतो णिच्, निष्क्रामयामासेत्यर्थः । तत्त्वाभिमानितया स्वस्यापि बहिर्निर्गमनात् निष्क्रामेति भावः ।
 </details>
 </details>
 
@@ -1035,6 +1170,11 @@ _यमराज बोले—_ शुभे! तेरे पिताके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou again, as thou goest on, listen to the words that I will presently utter!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दूरमेतन्मम भर्तृसंनिधौ  
@@ -1064,6 +1204,11 @@ _सावित्रीने कहा—_ भगवन्! मैं अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the powerful son of Vivaswat. It is for this that thou art called Vaivaswata by the wise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवस्वतस्त्वं तनयः प्रतापवां-  
@@ -1091,6 +1236,11 @@ _सावित्रीने कहा—_ भगवन्! मैं अप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O lord, since thou dealest out equal law unto all created things, thou hast been designated the lord of justice! One reposeth not, even in one's own self, the confidence that one doth in the righteous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मन्यपि न विश्वासस्तथा भवति सत्सु यः।  
@@ -1115,6 +1265,11 @@ _सावित्रीने कहा—_ भगवन्! मैं अप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, every one wisheth particularly for intimacy with the righteous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1176,6 +1331,11 @@ _यमराज बोले—_ कल्याणि! तूने जैस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is goodness of heart alone that inspireth the confidence of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1303,6 +1463,11 @@ _सावित्रीने कहा—_ सत्पुरुषोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it is for this that people rely particularly on the righteous.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्यजुष्टमिदं वृत्तमिति विज्ञाय शाश्वतम्।  
@@ -1370,6 +1535,11 @@ _सावित्रीने कहा—_ सत्पुरुषोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing these words, Yama said, 'The words that thou utterest, O fair lady, I have not heard from any one save thee; I am highly pleased with this speech of thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथा भाषसि धर्मसंहितं  
@@ -1406,6 +1576,11 @@ _यमराज बोले—_ पतिव्रते! जैसे-जै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Except the life of Satyavan, solicit thou, therefore, a fourth boon, and then go thy way!' Savitri then said, 'Both of me and Satyavan's loins, begotten by both of us, let there be a century of sons possessed of strength and prowess and capable of perpetuating our race! Even this is the fourth boon that I would beg of thee!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तेऽपवर्गः सुकृताद् विनाकृत-  
@@ -1422,6 +1597,11 @@ _सावित्रीने कहा—_ मानद! आपने मु�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ते त्वत्तः अपवर्गः पुत्रफलप्राप्तिः सुकृताद्विना समीचीनाद्दाम्पत्ययोगादृते क्षेत्रजादिपुत्रार्पणेन न कृतो निष्पादितो भवति । यथाऽन्येषु वरेषु भर्तृषु मदयन्त्यां वसिष्ठस्येव न तद्वत् । यस्मादेवं तस्माद्वरं वृणे ॥५२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न तेऽपवर्गः सुकृतात् इत्यत्र सुकृतात् पुण्याद्विना यथा अन्येषु वरेषु त्वया कृतः वरः मम न, तथा त्वया कृतः अपवर्गोऽपि मम न । यथामृता ह्येवम् इत्यत्र अहं पतिं विना, अव्ययानामनेकार्थत्वात् यथा यस्मात् मृता हि, एवं तस्मात् भर्तृविनाकृ(ता)तां श्रियमपि न कामये ।
 </details>
 </details>
 
@@ -1464,6 +1644,13 @@ _सावित्रीने कहा—_ मानद! आपने मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of hers, Yama replied, 'Thou shalt, O lady, obtain a century of sons, possessed of strength and prowess, and causing thee great delight, O daughter of a king, let no more weariness be thine!
+
+Do thou desist! Thou hast already come too far!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरातिसर्गः शतपुत्रता मम  
@@ -1475,6 +1662,11 @@ _सावित्रीने कहा—_ मानद! आपने मु�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 आपने ही मुझे सौ पुत्र होनेका वर दिया है और आप ही मेरे पतिको अन्यत्र लिये जा रहे हैं; अतः मैं वही वर माँगती हूँ कि ये सत्यवान् जीवित हो जायँ, इससे आपका ही वचन सत्य होगा॥५४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वरातिसर्गः शतपुत्रता इत्यत्र शतपुत्रता शतपुत्रताख्यः । यदि सह्यं समुत्तिष्ठ इत्यत्र सह्यं सहनयोग्यम् ।
 </details>
 </details>
 
@@ -1490,6 +1682,11 @@ _सावित्रीने कहा—_ मानद! आपने मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, Savitri said, 'They that are righteous always practise eternal morality! And the communion of the pious with the pious is never fruitless! Nor is there any danger to the pious from those that are pious. And verily it is the righteous who by their truth make the Sun move in the heaven. And it is the righteous that support the earth by their austerities! And, O king, it is the righteous upon whom both the past and the future depend! Therefore, they that are righteous, are never cheerless in the company of the righteous. Knowing this to be the eternal practice of the good and righteous, they that are righteous continue to do good to others without expecting any benefit in return. A good office is never thrown away on the good and virtuous. Neither interest nor dignity suffereth any injury by such an act. And since such conduct ever adheres to the righteous, the righteous often become the protectors of all.' Hearing these words of hers, Yama replied, 'The more thou utterest such speeches that are pregnant with great import, full of honeyed phrases, instinct with morality, and agreeable to mind, the more is the respect that I feel for thee! O thou that art so devoted to thy lord, ask for some incomparable boon!' Thus addressed, Savitri said, 'O bestower of honours, the boon thou hast already given me is incapable of accomplishment without union with my husband.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1566,6 +1763,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, among other boons, I ask for this, may this Satyavan be restored to life! Deprived of my husband, I am as one dead! Without my husband, I do not wish for happiness. Without my husband, I do not wish for heaven itself. Without my husband, I do not wish for prosperity. Without my husband, I cannot make up my mind to live! Thou thyself hast bestowed on me the boon, namely, of a century of sons; yet thou takest away my husband! I ask for this boon, 'May Satyavan be restored to life, for by that thy words will be made true.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयि पुत्रशतं चैव सत्यवान् जनयिष्यति।  
@@ -1631,6 +1833,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Thereupon saying,--So be it,--Vivaswat's son, Yama, the dispenser of justice, untied his noose, and with cheerful heart said these words to Savitri, 'Thus, O auspicious and chaste lady, is thy husband freed by me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तस्यै वरं दत्त्वा धर्मराजः प्रतापवान्।  
@@ -1682,6 +1889,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wilt be able to take him back free from disease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा भूमौ प्रेक्ष्य भर्तारमुपसुत्योपगृह्य च।  
@@ -1707,6 +1919,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he will attain to success! And along with thee, he will attain a life of four hundred years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1778,6 +1995,11 @@ _सावित्री बोली—_ नरश्रेष्ठ! आप �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And celebrating sacrifices with due rites, he will achieve great fame in this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्रान्तोऽसि महाभाग विनिद्रश्च नृपात्मज।  
@@ -1804,6 +2026,11 @@ _सावित्री बोली—_ नरश्रेष्ठ! आप �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And upon thee Satyavan will also beget a century of sons. And these Kshatriyas with their sons and grandsons will all be kings, and will always be famous in connection with thy name. And thy father also will beget a hundred sons on thy mother Malavi. And under the name of the Malavas, thy Kshatriya brothers, resembling the celestials, will be widely known along with their sons and daughters!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1887,6 +2114,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having bestowed these boons on Savitri and having thus made her desist, Yama departed for his abode. Savitri, after Yama had gone away, went back to the spot where her husband's ash-coloured corpse lay, and seeing her lord on the ground, she approached him, and taking hold of him, she placed his head on her lap and herself sat down on the ground. Then Satyavan regained his consciousness, and affectionately eyeing Savitri again and again, like one come home after a sojourn in a strange land, he addressed her thus, 'Alas, I have slept long! Wherefore didst thou not awake me? And where is that same sable person that was dragging me away?' At these words of his, Savitri said, 'Thou hast, O bull among men, slept long on my lap! That restrainer of creatures, the worshipful Yama, had gone away. Thou art refreshed, O blessed one, and sleep hath forsaken thee, O son of a king! If thou art able, rise thou up! Behold, the night is deep!'"
+
+"Markandeya continued, 'Having regained consciousness, Satyavan rose up like one who had enjoyed a sweet sleep, and seeing every side covered with woods, said, 'O girl of slender waist, I came with thee for procuring fruits. Then while I was cutting wood I felt a pain in my head. And on account of that intense pain about my head I was unable to stand for any length of time, and, therefore, I lay on thy lap and slept. All this, O auspicious lady, I remember. Then, as thou didst embrace me, sleep stole away my senses. I then saw that it was dark all around. In the midst of it I saw a person of exceeding effulgence. If thou knowest everything, do thou then, O girl of slender waist, tell me whether what I saw was only a dream or a reality!' Thereupon, Savitri addressed him, saying, The night deepens.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाचाथ सावित्री रजनी व्यवगाहते।  
@@ -1933,6 +2167,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, O prince, relate everything unto thee on the morrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नक्तंचराश्चरन्त्येते हृष्टाः क्रूराभिभाषिणः ।  
@@ -1952,6 +2191,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arise, arise, may good betide thee! And, O thou of excellent vows, come and behold thy parents! The sun hath set a long while ago and the night deepens.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1978,6 +2222,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those rangers of the night, having frightful voices, are walking about in glee. And sounds are heard, proceeding from the denizens of the forest treading through the woods. These terrible shrieks of jackals that are issuing from the south and the east make my heart tremble (in fear)!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनं प्रतिभयाकारं घनेन तमसाऽऽवृतम्।  
@@ -2002,6 +2251,11 @@ _सत्यवान् बोले—_ प्रिये! यह वन ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Satyavan then said, 'Covered with deep darkness, the wilderness hath worn a dreadful aspect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2132,6 +2386,11 @@ _सत्यवान्‌ने कहा—_ प्रिये! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wilt, therefore, not be able to discern the tract, and consequently wilt not be able to go!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मात्रा पित्रा च सुभृशं दुःखिताभ्यामहं पुरा।  
@@ -2141,6 +2400,11 @@ _सत्यवान्‌ने कहा—_ प्रिये! मेर�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मेरे माता-पिताने अत्यन्त दुःखी होकर पहले कई बार मुझे उलाहना दिया है कि ‘तु देरसे घर लौटता है’॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मात्रा पित्रा च सुभृशम् इत्यत्र मात्रा पित्रा चेति द्वाभ्यां दुःखिताभ्यामिति योजना ।
 </details>
 </details>
 
@@ -2203,6 +2467,11 @@ _सत्यवान्‌ने कहा—_ प्रिये! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Savitri replied, 'In consequence of a conflagration having taken place in the forest today a withered tree standeth aflame, and the flames being stirred by the wind are discerned now and then.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया हीनौ न जीवाव मुहूर्तमपि पुत्रक।  
@@ -2217,6 +2486,11 @@ _सत्यवान्‌ने कहा—_ प्रिये! मेर�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 नौ आवयोः ॥८८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यावद्धरिष्यसे पुत्र इत्यत्र धरिष्यसे प्राणान् धारयिष्यसि ।
 </details>
 </details>
 
@@ -2247,6 +2521,11 @@ _सत्यवान्‌ने कहा—_ प्रिये! मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall fetch some fire and light these faggots around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2288,6 +2567,11 @@ _सत्यवान्‌ने कहा—_ प्रिये! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou dispel all anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं च संशयं प्राप्तः कृच्छ्रामापदमास्थितः।  
@@ -2307,6 +2591,11 @@ _सत्यवान्‌ने कहा—_ प्रिये! मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I will do all (this) if thou darest not go, for I find thee unwell. Nor wilt thou be able to discover the way through this forest enveloped in darkness. Tomorrow when the woods become visible, we will go hence, if thou please!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2360,6 +2649,11 @@ _सत्यवान्‌ने कहा—_ प्रिये! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O sinless one, it is thy wish, we shall pass this night even here!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्कृतेन हि तावद्य सन्तापं परमेष्यतः।  
@@ -2392,6 +2686,11 @@ _सत्यवान्‌ने कहा—_ प्रिये! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At these words of hers, Satyavan replied, 'The pain in my head is off; and I feel well in my limbs. With thy favour I wish to behold my father and mother. Never before did I return to the hermitage after the proper time had passed away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा स धर्मात्मा गुरुभक्तो गुरुप्रियः ॥ ९६ ॥  
@@ -2420,6 +2719,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even before it is twilight my mother confineth me within the asylum. Even when I come out during the day, my parents become anxious on my account, and my father searcheth for me, together with all the inhabitants of the sylvan asylums. Before this, moved by deep grief, my father and mother had rebuked me many times and often, saying,--Thou comest having tarried long! I am thinking of the pass they have today come to on my account, for, surely, great grief will be theirs when they miss me.
+
+One night before this, the old couple, who love me dearly, wept from deep sorrow and said into me, 'Deprived of thee, O son, we cannot live for even a moment. As long as thou livest, so long, surely, we also will live. Thou art the crutch of these blind ones; on thee doth perpetuity of our race depend. On thee also depend our funeral cake, our fame and our descendants! My mother is old, and my father also is so. I am surely their crutch. If they see me not in the night, what, oh, will be their plight! I hate that slumber of mine for the sake of which my unoffending mother and my father have both been in trouble, and I myself also, am placed in such rending distress! Without my father and mother, I cannot bear to live. It is certain that by this time my blind father, his mind disconsolate with grief, is asking everyone of the inhabitants of the hermitage about me! I do not, O fair girl, grieve so much for myself as I do for my sire, and for my weak mother ever obedient to her lord! Surely, they will be afflicted with extreme anguish on account of me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2482,6 +2788,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hold my life so long as they live.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामये दर्शनं पित्रोर्याहि सावित्रि मा चिरम् ॥ १०० ॥  
@@ -2534,6 +2845,11 @@ _सत्यवान्‌ने कहा—_ सावित्री! च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And I know that they should be maintained by me and that I should do only what is agreeable to them!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि धर्मे च ते बुद्धिर्मां चेज्जीवन्तमिच्छसि।  
@@ -2559,6 +2875,11 @@ _सत्यवान्‌ने कहा—_ सावित्री! च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Having said this, that virtuous youth who loved and revered his parents, afflicted with grief held up his arms and began to lament in accents of woe. And seeing her lord overwhelmed with sorrow the virtuous Savitri wiped away the tears from his eyes and said, 'If I have observed austerities, and have given away in charity, and have performed sacrifice, may this night be for the good of my father-in-law, mother-in-law and husband! I do not remember having told a single falsehood, even in jest. Let my father-in-law and mother-in-law hold their lives by virtue of the truth!' Satyavan said, 'I long for the sight of my father and mother! Therefore, O Savitri, proceed without delay. O beautiful damsel, I swear by my own self that if I find any evil to have befallen my father and mother, I will not live. If thou hast any regard for virtue, if thou wishest me to live, if it is thy duty to do what is agreeable to me, proceed thou to the hermitage!' The beautiful Savitri then rose and tying up her hair, raised her husband in her arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सावित्री तत उत्थाय केशान् संयम्य भाविनी।  
@@ -2578,6 +2899,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Satyavan having risen, rubbed his limbs with his hands. And as he surveyed all around, his eyes fell upon his wallet.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2603,6 +2929,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Savitri said unto him, 'Tomorrow thou mayst gather fruits. And I shall carry thy axe for thy ease.' Then hanging up the wallet upon the bough of a tree, and taking up the axe, she re-approached her husband. And that lady of beautiful thighs, placing her husband's left arm upon her left shoulder, and embracing him with her right arms, proceeded with elephantic gait. Then Satyavan said, 'O timid one, by virtue of habit, the (forest) paths are known to me. And further, by the light of the moon between the trees, I can see them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2695,6 +3026,11 @@ _उस समय सत्यवान्‌ने कहा—_ भीरु! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We have now reached the same path that we took in the morning for gathering fruits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगतौ स्वः पथा येन फलान्यवचितानि च।  
@@ -2715,6 +3051,11 @@ _उस समय सत्यवान्‌ने कहा—_ भीरु! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, O auspicious one, proceed by the way that we had come: thou needst not any longer feel dubious about our path. Near that tract overgrown with Palasa tree, the way diverges into two. Do thou proceed along the path that lies to the north of it. I am now well and have got back my strength. I long to see my father and mother!' Saying this Satyavan hastily proceeded towards the hermitage.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

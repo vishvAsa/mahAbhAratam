@@ -46,6 +46,11 @@ title = "54 स्थितप्रज्ञस्य का"
 
 2.54 Arjuna said What is the speech of a man of firm wisdom who is abiding with the mind controlled; What words can describe his state; What is his nature; This is the meaning of 'How does a man of firm wisdom speak etc.;' His specific conduct is now described as his nature can be inferred therefrom.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'What is the nature, Keṣava!, of the mind-fixt man's concentrated consciousness? What doth the will-concentrated talk? How doth he sit? How doth he move?.'
+</details>
 </details>
 
 </div>
@@ -180,6 +185,7 @@ this verse Arjuna asks for a description of the man of steady wisdom.
 सूचयति।
 </details>
 
+
 <details><summary>रामरायः - ५४</summary>
 
 ‘स्थितप्रज्ञस्ये’ति श्लोकमवतारयति— प्रश्नबीजमिति। ‘समाधौ बुद्धिरचला स्थास्यति’, ‘योगमवाप्स्यसी’ति वाक् यश्रवणात् प्रष्टुमवकाशो जात इत्यर्थः। तदेवाह— लब्धसमाधिप्रज्ञस्येति। लब्धे समाधिप्रज्ञे निर्विकल्पसमाधिविवेकौ येन तस्य। बोद्धुं ज्ञातुमिच्छा बुभुत्सा। प्रतिष्ठितेति। दृढेत्यर्थः। प्रज्ञाया आकारमाह— अहमिति। ‘अहं परं ब्रह्मास्मी’त्यन्वयः। प्रज्ञा बुद्धिवृत्तिरूपं ज्ञानम्। समाधौ आत्मनि निर्विकल्पसमाधाविति वा। किं प्रभाषेतेत्यनेन पौनरुक्त्यादाह— परैर्भाष्यत इति। ‘स्थितप्रज्ञोऽयम्’ इत्यन्यैः कथमुच्यत इत्यर्थः। किं प्रभाषेतेत्यादौ किंशब्दानां कथमित्यर्थो ज्ञेयः - कथं प्रभाषेत? कथमासीत? कथं व्रजेत? इति। ननु स्थितप्रज्ञस्य भाषणादिकमसम्भवि, ब्रह्मात्मनिष्ठत्वादिति किमर्जुनप्रश्नाशयः? इत्यत आह— स्थितप्रज्ञस्येति। भाषणादिकं किंरूपमिति तल्लक्षणं पृच्छ्यत इत्यर्थः। अर्जुनेनेति शेषः। कोऽसौ स्थितप्रज्ञः? अत आह—यो हीति। हिः प्रसिद्धौ, त्वर्थे वा। आदितो ब्रह्मचर्यादेव कर्माणि संन्यस्य \[ज्ञानयोग\]निष्ठायाम् आत्मदर्शननिष्ठायां \[प्रवृत्तः\], यश्च कर्मयोगेन क्रमाज्ज्ञाननिष्ठायां प्रवृत्तः’ इत्यन्वयः। तयोः स्थितप्रज्ञ- शब्दवाच्ययोर्द्वयोरपि लक्षणं पृच्छ्यत इत्यर्थः। 
@@ -189,6 +195,23 @@ this verse Arjuna asks for a description of the man of steady wisdom.
 अत्र स्थितप्रज्ञस्य को वाचकः शब्दः? इति ‘का भाषे’त्यस्यार्थमाह रामानुजः, तन्मन्दम् ; स्थितप्रज्ञशब्दस्यैव तद्वाचकत्वेन वाचकान्तरप्रश्नानर्थक् यात्॥५४॥
 
 [[१२२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+What, O Keśava!, is the description of one of steady knowledge, who is constant in contemplation? How does one of steady knowledge speak, how sit, how move?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+स्थितप्रज्ञस्येति । स्थितप्रज्ञस्य स्थिता ब्रह्माकारेण निश्चला बाह्याऽनवगाहिनी प्रज्ञा बुद्धिर्यस्य स स्थितप्रज्ञ आरूढस्तस्य भाषा भाषणं का कदा सिद्ध्यति । समाधिस्थस्य नित्यं निरन्तरं नियमेन समाधिं कुर्वाणस्य समाधिनिष्ठानिरतो विद्वान् ण्डितैरयं स्थितप्रज्ञ इति कदा भाष्यत इत्यर्थः । स्थितधीः स्थितप्रज्ञः स्वयं किं प्रभाषेत किमासीत किं व्रजेत । कथं तिष्ठति कथं चरति किं वदतीत्यर्थः ।  
+सिद्धस्य लक्षणानि यानि तान्येव साधकस्य साधनानि प्रयत्नेन संपाद्यानि । येषु सिद्धेषु सत्स्वेव विदुषः प्रज्ञास्थैर्यं विदेहकैवल्यं च सिध्यतस्तानी मुमुक्षोर्यत्नेन साधनीयानीति सूचयितुमध्यायपरिसमाप्तेस्तान्येव प्रतिपाद्यन्ते । तत्रादौ प्रथमप्रश्नस्योत्तरमाह श्रीभगवान्—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+स्थितप्रज्ञस्येति । हे केशव ! कबलीकृतबाह्यान्तर्विद्योतविकल्पपूगे समाधौ तिष्ठतीति समाधिस्थः तस्य, अहमेव ब्रह्म ब्रह्मैवाहमिति प्रत्यगभिन्ने ब्रह्मणि स्थिता ऽखण्डाकारवृत्तिलक्षणा प्रज्ञा यस्य तस्य स्थितप्रज्ञस्य अप्रतिबद्धापरोक्षज्ञाननिष्ठस्य । भाष्यते ऽनयेति भाषा का ? किं वचनम् ? कथमसौ ज्ञानी परैः भाष्यते ? केन लक्षणेनायं स्थितप्रज्ञ इत्युच्यत इत्यर्थः । श्रुत्याचार्यप्रसादतः संप्राप्तदृढापरोक्षज्ञानत्वात् ब्रह्मात्मनि स्थितधीः तद्भावारूढबुद्धिः किं प्रभाषेत ? किं वदेत् ? किमासीत केन लक्षणेनायं वर्तेत ? किं व्रजेत ? केन प्रकारेण गच्छति ? आसनं व्रजनं वा कथमित्यर्थः ।  
+अर्जुनप्रश्नानुरोधेन सिद्धसाधकलक्षणं तत्साधनानि च प्रजहातीत्यारभ्य यावदध्यायपरिसमाप्ति वदन् प्रथमप्रश्नोत्तरमादौ श्रीभगवानुवाच - प्रजहातीति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -254,6 +277,11 @@ this verse Arjuna asks for a description of the man of steady wisdom.
 प्रकाशन्ते। न च प्रश्नाकरणे तदुपनिबन्धनं सम्भवतीति भावः।
 एतेनमोहादिस्त्वभिभवादेः इत्येतत्प्रपञ्चितं भवति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: Of him whose wisdom is mature and who is in meditation, what is the description, O Kesava? He whose perception has become steadfast, what should he talk about, what should he sit at, what should he go to?
+</details>
 </details>
 
 </div>
@@ -271,6 +299,27 @@ this verse Arjuna asks for a description of the man of steady wisdom.
 2.54 Sthita-prajnasya etc. By the statement 'When the determing faculty shall stand \[firm in concentration, at that time you shall attain Yoga
 - above II, 55\]' it has been \[virtually\] stated there that the
 appellation sthita-prajna (man-of-stabilized-intellect) is a nomenclature signifying man-of-Yoga who is fixed in concentration. Now, what is the connotation of it, i.e., what is the basis for the usage of this nomenclature ; For, \[connotation is that\] basing on which a particular meaning is connoted by words. Does the appellation sthita-prajna of the man-of-Yoga speak of him through its traditional (or conventional) force of the word or through its force of etymology ; This is the first estion. Of course, regarding the traditional force of the word there is no doubt at all. \[For, it has no such force in it\]. Yet, the present estion is to make the etymological meaning-though it is already available-clear by explaining the basis for definition of special nature. The expression sthira-dhih has for its imports both the expression \[itself\] and its meaning 'the fixed-minded'. Of them, does the expression sthira-dhih denote that meaning alone which is indicated by the force of its components; or else does it denote the ascetic also ; This is the second estion. Again, where would that firm-minded man-of-Yoga abide i.e., what would he practise; or what would his firmness depend on ; This is the third \[estion\]. And what world he achieve by practising ; This is the fourth \[estion\]. These four estions are decided one by one by the Bhagavat \[in the seel\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अर्जुन उवाच
+
+स्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव ।  
+स्थितधीः किं प्रभाषेत किमासीत व्रजेच्च किम् ॥ ५६ ॥
+
+हे भगवन् केशव ! कर्मसु किल कौशलं योग उक्तः,  
+निश्चलप्रज्ञता च स्थितप्रज्ञता । तदेवंविधस्य अस्य स्थितप्रज्ञस्य  
+का भाषा कथमसौ भाषते, किमस्य व्याख्यानं ? विरुद्धमिव अस्य  
+चेष्टितं यतो वाङ्मनःकायैस्त्रिभिर्व्यापारणं कर्म उच्यते  
+तास्तिस्रोऽपि चेष्टा न अस्य उपपद्यन्ते । किम् असौ प्रभाषेत !  
+भाषणक्रियां च अनुतिष्ठेत्, नहि अस्य एकतत्त्वनिश्चलप्रज्ञत्वात्  
+भाषणं वचनकर्म उपपद्यते । किमसौ व्रजेत् गमनक्रियोपलक्षितं  
+कायव्यापारमाचरेत्, सोऽपि अस्य पूर्ववत् न उपपद्यते । किमासीत  
+वाङ्मनसप्रचारपरिहारेण आन्तर्यैव वृत्त्या तिष्ठेत्, सापि अस्य  
+कर्मकौशललक्षणे योगे वर्तमानस्य उभयकर्मवृत्त्यात्मिका न  
+उपपद्यते- इति स्वरूपानवधारणात् का अस्य भाषेति उक्तम् । एतच्च  
+प्रश्नत्रयमविवक्षितकर्मकक्रियामात्रविषयं वेदितव्यम् ॥ ५६ ॥
 </details>
 </details>
 
@@ -350,6 +399,17 @@ How does he sit; How does he move about;
 description; समाधिस्थस्य of the (man) merged in the superconscious state; केशव O Kesava; स्थितधीः the sage of steady wisdom; किम् what
 (how); प्रभाषेत speaks; किम् what (how); आसीत sits; व्रजेत walks; किम्
 what (how).Commentary Arjuna wants to know from Lord Krishna the characteristic marks of one who is established in the Self in Samadhi how he speaks; how he sits; how he moves about.The characteristic marks of the sage of steady wisdom and the means of attaining that steady knowledge of the Self are described in the verses from 55 to 72 of this chapter.Steady wisdom is settled knowledge of ones identity with Brahman attained by direct realisation. (Cf.XIV.21; 27).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said : What is the definition, O Keshava (Krishna), of a man of steady wisdom, absorbed in contemplation ? How does a man of steady wisdom talk, how does he sit and how does he walk ?
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+What are the characteristics, O Kesava! of one whose mind is steady, and who is intent on contemplation? How should one of steady mind speak, how sit, how move?
 </details>
 </details>
 

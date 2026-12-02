@@ -29,6 +29,11 @@ title_full = "229 जैगीषव्यका असित-देवलको
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'By what disposition, what course of duties, what knowledge, and what energy, does one succeed in attaining to Brahma which is immutable and which is beyond the reach of primordial nature.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंशीलः किंसमाचारः किंविद्यः किंपराक्रमः।  
@@ -54,6 +59,15 @@ _युधिष्ठिरने पूछा—_ पितामह! कै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g12_12_229_1_n1]
+
+[^g12_12_229_1_n1]: Everything else liable to be affected by primordial nature. Only the Supreme Soul cannot be affected. Hence, Brahma is often said to be "above Prakriti." Prakriti, here, is of course used in its largest sense.
+
+"Bhishma said, 'One that is engaged in the practice of the religion of nivritti, that eats abstemiously, and that has his senses under complete control, can attain to Brahma which is immutable and which is above primordial nature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोक्षधर्मेषु नियतो लघ्वाहारो जितेन्द्रियः।  
@@ -74,6 +88,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this connection is cited the old narrative, O Bharata, of the discourse between Jaigishavya and Asita.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -93,6 +112,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once on a time Asita-Devala addressed Jaigishavya who was possessed of great wisdom and fully acquainted with the truths of duty and morality.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +213,11 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Devala said, 'Thou art not gladdened when praised.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निन्दत्सु च समा नित्यं प्रशंसत्सु च देवल।  
@@ -249,6 +278,15 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou dost not give way to wrath when blamed or censured. What, indeed, is thy wisdom? Whence hast thou got it? And what, indeed, is the refuge of that wisdom?'
+
+"Bhishma said, 'Thus questioned by Devala, the pure Jaigishavya of austere penances, said those words of high import, fraught with full faith and profound sense.'
+
+"Jaigishavya said, 'O foremost of Rishis, I shall tell thee of that which is the highest end, that which is the supreme goal, that which is tranquillity, in the estimation of all persons of righteous acts. They, O Devala, who behave uniformly towards those that praise them and those that blame them, they who conceal their own vows and good acts, they who never indulge in recriminations, they who never say even what is good when it is calculated to injure (instead of producing any benefit), they who do not desire to return injury for injury received, are said to be men possessed of wisdom. They never grieve for what is yet to come. They are concerned with only what is before them and acts as they should. They never indulge in sorrow for what is past or even call it to their minds. Possessed of power and regulated minds, they do at their pleasure, according to the way in which it should be done, what waits for them to do in respect of all objects, O Devala, if solicited regardfully thereto. Of mature knowledge, of great wisdom, with wrath under complete control, and with their passions kept under sway, they never do an injury to any one in thought, word, or deed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्राप्तानां च पूज्यानां कामादर्थेषु देवल।  
@@ -288,6 +326,11 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Destitute of envy, they never injure others, and possessed of self-control, they are never pained at the sight of other people's prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +372,11 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such men never indulge in exaggerated speeches, or set themselves in praising others, or in speaking ill of them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतश्च प्रशान्ता ये सर्वभूतहिते रताः।  
@@ -355,6 +403,11 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are again never affected by praise and blame uttered by others in respect of them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुच्य हृदयग्रन्थिं चङ्‌क्रमन्ति यथासुखम्।  
@@ -374,6 +427,11 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are tranquil in respect of all their desires, and are engaged in the good of all creatures. They never give way to wrath, or indulge in transports of joy, or injure any creature. Untying all the knots of their hearts, they pass on very happily. They have no friends nor are they the friends of others. They have no foes nor are they the foes of other creatures. Indeed, men that can live in this way can pass their days for ever in happiness. O best of regenerate ones, they who acquire a knowledge of the rules of morality and righteousness, and who observe those rules in practice, succeed in winning joy, while they who fall off from the path of righteousness are afflicted by anxieties and sorrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +479,11 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have now betaken myself to the path of righteousness. Decried by others, why shall I get annoyed with them, or praised by others, why shall I be pleased? Let men obtain whatsoever objects they please from whatsoever pursuits in which they engage themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्थितस्तमहं मार्गमसूयिष्यामि कं कथम्।  
@@ -460,6 +523,11 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(I am indifferent to acquisitions and losses). Praise and blame are unable to contribute to my advancement or the reverse. He that has understood the truths of things becomes gratified with even disregard as if it were ambrosia.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +569,11 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man of wisdom is truly annoyed with regard as if it were poison.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परां गतिं च ये केचित् प्रार्थयन्ति मनीषिणः।  
@@ -527,6 +600,11 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who is freed from all faults sleeps fearlessly both here and hereafter even if insulted by others. On the other hand, he who insults him, suffers destruction. Those men of wisdom who seek to attain to the highest end, succeed in obtaining it by observing conduct such as this. The man who has vanquished all his senses is regarded to have performed all the sacrifices. Such a person attains to the highest rung, viz., that of Brahma, which is eternal and which transcends the reach of primordial nature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतश्च समाहृत्य क्रतून् सर्वान् जितेन्द्रियः।  
@@ -546,6 +624,15 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The very gods, the Gandharvas, the Pisachas, and the Rakshasas, cannot reach the rung which is his who has attained to the highest end.'" [^g12_12_229_5_n1] [^g12_12_229_5_n2]
+
+[^g12_12_229_5_n1]: The second line of verse 8, and the last clause of the first line of verse 9, are wrongly rendered by both the Vernacular translators. K.P. Singha omits certain portions, while the Burdwan translator, as usual, writes nonsense. The verb is nihnuvanti, meaning 'conceal: i.e., 'do not brag of.' The verb vadishyanti is to be repeated after ahite hitam. For hitam ahitam may be read by way of antithesis.
+
+[^g12_12_229_5_n2]: K.P. Singha mistranslates this verse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

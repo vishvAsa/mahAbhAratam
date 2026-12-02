@@ -31,6 +31,15 @@ title_full = "084 मार्गके शुभाशुभ शकुनों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'O smiter of foes, when Devaki's son of mighty arms set out (for Hastinapura), ten mighty car-warriors, capable of slaying hostile heroes, fully armed, followed in his train. And a thousand foot-soldiers, and a thousand horsemen, and attendants by hundreds, also formed his train, carrying, O king, provisions in abundance.'
+
+"Janamejaya said, 'How did the illustrious slayer of Madhu, of Dasarha's race, proceed on his journey? And what omens were seen when that hero set out?'
+
+"Vaisampayana continued, 'Listen to me as I narrate all those natural and unnatural omens that were noticed at the time when the illustrious Krishna departed (for Hastinapura).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयान्तं देवकीपुत्रं परवीररुजो दश।  
@@ -88,6 +97,11 @@ _जनमेजयने पूछा—_ दशार्हकुलतिल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though there were no clouds in the sky, yet the roll of thunder accompanied by flashes of lightning was heard.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य प्रयाणे यान्यासन् निमित्तानि महात्मनः।  
@@ -112,6 +126,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And fleecy clouds in a clear sky rained incessantly in the rear!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +157,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The seven large rivers including the Sindhu (Indus) though flowing eastwards then flowed in opposite directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +265,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The very directions seemed to be reversed and nothing could be distinguished. Fires blazed up everywhere, O monarch, and the earth trembled repeatedly. The contents of wells and water-vessels by hundreds swelled up and ran out. The whole universe was enveloped in darkness. The atmosphere being filled with dust, neither the cardinal nor the subsidiary points of the horizon could, O king, be distinguished. Loud roars were heard in the sky without any being being visible from whom these could emanate. This wonderful phenomenon, O king, was noticed all over the country. A south-westerly wind, with the harsh rattle of the thunder, uprooting trees by the thousands, crushed the city of Hastinapura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रामथ्नाद्धास्तिनपुरं वातो दक्षिणपश्चिमः ।  
@@ -265,6 +294,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In those places, however, O Bharata, through which he of Vrishni's race passed, delicious breezes blew and everything became auspicious.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +365,13 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Showers of lotuses and fragrant flowers fell there. The very road became delightful, being free from prickly grass and thorns.
+
+At those places where he stayed, Brahmanas by thousands glorified that giver of wealth with (laudation) and worshipped him with dishes of curds, ghee, honey, and presents of wealth. The very women, coming out on the road, strewed wild flowers of great fragrance on the person of that illustrious hero, devoted to the welfare of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं किरन्ति महात्मानं वन्यैः पुष्पैः सुगन्धिभिः।  
@@ -350,6 +391,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then came upon a delightful spot called Salibhavana which was filled with every kind of crops, a spot that was delicious and sacred, after having, O bull of the Bharata race, seen various villages abounding in bees, and picturesque to the eye, and delightful to the heart, and after having passed through diverse cities and kingdoms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +444,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Always cheerful and of good hearts, well-protected by the Bharatas and therefore free from all anxieties on account of the designs of invaders, and unacquainted with calamities of any kind, many of the citizens of Upaplavya, coming out of their town, stood together on the way, desirous of beholding Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं हृष्टाः सुमनसो भारतैरभिरक्षिताः।  
@@ -433,6 +484,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding that illustrious one resembling a blazing fire arrived at the spot, they worshipped him who deserved their worship with all the honours of a guest arrived in their abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु सर्वे समायान्तमग्निमिद्धमिव प्रभुम्।  
@@ -454,6 +510,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When at last that slayer of hostile heroes, Kesava, came to Vrikasthala, the sun seemed to redden the sky by his straggling rays of light. Alighting from his car, he duly went through the usual purificatory rites, and ordering the steeds to be unharnessed, he set himself to say his evening prayers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +538,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Daruka also, setting the steeds free, tended them according to the rules of equine science, and taking off the yokes and traces, let them loose.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारुकोऽपि हयान् मुक्त्वा परिचर्य च शास्त्रतः।  
@@ -496,6 +562,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After this was done, the slayer of Madhu said, 'Here must we pass the night for the sake of Yudhishthira's mission.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -557,6 +628,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ascertaining that to be his intention, the attendants soon set a temporary abode and prepared in a trice excellent food and drink. Amongst the Brahmanas, O king, that resided in the village, they that were of noble and high descent, modest, and obedient to the injunctions of the Vedas in their conduct, approached that illustrious chastiser of foes, Hrishikesa, and honoured him with their benedictions and auspicious speeches.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽभिगम्य महात्मानं हृषीकेशमरिंदमम् ।  
@@ -576,6 +652,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having honoured him of Dasarha's race that deserveth honour from every one, they placed at the disposal of that illustrious person their houses, abounding in wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +678,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saying unto them--'Enough'--the illustrious Krishna paid them proper homage, each according to his rank, and wending with them to their house, he returned in their company to his own (tent).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् प्रभुः कृतमित्युक्त्वा सत्कृत्य च यथार्हतः।  
@@ -616,6 +702,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And feeding all the Brahmanas with sweet-meats and himself taking his meals with them, Kesava passed the night happily there.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

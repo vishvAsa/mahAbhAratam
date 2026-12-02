@@ -35,6 +35,11 @@ title_full = "167 कुन्तीकी अपने पुत्रोंस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तु कौन्तेया ब्राह्मणात् संशितव्रतात्।  
@@ -68,6 +73,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then Kunti spoke unto Bhimasena and Arjuna and the twins regarding the journey to Panchala. They all said, 'So be it.' Then, O king, Kunti with her sons saluted the Brahmana (in whose house they had dwelt) and set out for the delightful town of the illustrious Drupada.'
+
+"Vaisampayana said, 'While the illustrious Pandavas were living disguised in the abode of the Brahmana, Vyasa, the son of Satyavati, once went to see them. Those chastisers of foes, beholding him coming rose up and stepped onward to receive him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +115,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saluting him reverentially and worshipping him also the Pandavas stood in silence with joined hands. Thus worshipped by them the sage became gratified. He asked them to be seated, and cheerfully addressing them said, 'Ye slayers of foes, are ye living in the path of virtue and according to the scriptures?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिररात्रोषिताः स्मेह ब्राह्मणस्य निवेशने।  
@@ -124,6 +141,11 @@ _कुन्ती बोली—_ बेटा! हमलोग यहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do ye worship the Brahmanas? Ye are not, I hope, backward in paying homage unto those that deserve your homage?' The illustrious Rishi, after this, spoke many words of virtuous import, and after discoursing upon many topics of great interest, he said, 'An illustrious Rishi, living in a certain hermitage, had a daughter of tender waist, fair lips, and fine eye-brows, and possessing every accomplishment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +191,11 @@ _कुन्ती बोली—_ बेटा! हमलोग यहाँ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As a consequence of her own acts (in a past life) the fair maid became very unfortunate. Though chaste and beautiful, the damsel obtained not a husband.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं साधु पञ्चालान् गच्छाम यदि मन्यसे।  
@@ -190,6 +217,11 @@ _कुन्ती बोली—_ बेटा! हमलोग यहाँ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With a sorrowful heart she thereupon began to practise ascetic penances with the object of obtaining a husband. She soon gratified by her severe asceticism the god Sankara (Mahadeva), who became propitious unto her and said unto that illustrious damsel, 'Ask thou the boon thou desirest! Blest be thou!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +278,11 @@ _कुन्ती बोली—_ बेटा! हमलोग यहाँ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am Sankara prepared to give thee what thou wilt ask.' Desirous of benefiting herself, the maid repeatedly said unto the supreme lord, 'O give me, a husband endued with every accomplishment.' Then Isana (Mahadeva), that foremost of all speakers, replied unto her, saying, 'O blessed one, thou shall have five husbands from among the Bharata princes.' Thus told, the maiden said unto the god who had given her that boon, 'O lord, I desire to have only one husband through thy grace.' The god then addressed her again and said these excellent words, 'Thou hast, O girl, said full five times, 'Give me (a) husband.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवत्या यन्मतं कार्यं तदस्माकं परं हितम्।  
@@ -273,6 +310,11 @@ _युधिष्ठिरने कहा—_ माँ! आप जिस क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shalt, therefore, in another life have five husbands!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुन्ती भीमसेनमर्जुनं यमजौ तथा।  
@@ -294,6 +336,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye princes of Bharata's line, that damsel of celestial beauty hath been born in the line of Drupada. The faultless Krishna of Prishata's line hath been appointed to be the wife of you all. Ye mighty ones, go therefore, to the capital of the Panchalas and dwell ye there. There is no doubt that having obtained her as wife ye shall be very happy.'
+
+"Vaisampayana continued, 'Having said so unto the Pandavas, the illustrious and blessed grandsire then bade them farewell. The great ascetic then left them and went to the place whence he had come.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

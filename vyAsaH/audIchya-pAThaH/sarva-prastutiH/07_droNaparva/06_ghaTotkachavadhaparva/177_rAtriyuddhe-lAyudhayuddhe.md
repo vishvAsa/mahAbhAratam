@@ -29,6 +29,11 @@ title_full = "177 भीमसेन और अलायुधका घोर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Beholding Alayudha of terrible deeds come to battle, all the Kauravas became filled with delight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमागतमभिप्रेक्ष्य भीमकर्माणमाहवे ।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Similarly, thy sons having Duryodhana for their head, (were filled with delight) like raftless men desirous of crossing the ocean when they meet with a raft. Indeed, the Icings in the Kuru army then regarded themselves as persons reborn after death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तव पुत्रास्ते दुर्योधनपुरोगमाः।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They all offered a respectful welcome to Alayudha, During the progress of that terrible and superhuman battle between Karna and the Rakshasa at night,--a battle which though fierce was yet delightful to behold,--the Panchalas, with all the other Kshatriyas, smilingly looked on as spectators.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +110,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, thy soldiers, O king, though protected (by their leaders) all over the field and Drona and Drona's son and Kripa and others, uttered loud wails, saying, 'All is lost!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +144,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, beholding those feats of Hidimva's son on the field of battle, all thy warriors were agitated with fear, and uttering cries of woe became almost deprived of their senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपप्रैक्षन्त पञ्चालाः स्मयमानाः सराजकाः।  
@@ -143,6 +168,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy troops, O king, became hopeless of Karna's life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +218,13 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Duryodhana, beholding Karna fallen into great distress, summoned Alayudha and said unto him, 'Yonder Vikartana's son, Karna, is engaged with the son of Hidimva, and is accomplishing such feats in battle as are worthy of his might and prowess. Behold those brave kings slain by the son of Bhimasena, struck with diverse kinds of weapons (and lying on the field) like trees broken by an elephant.
+
+Amongst all my royal warriors, let this be thy share in battle, allotted by me, with thy permission, O hero, displaying thy prowess, slay thou this Rakshasa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +306,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O crusher of foes, see that this wretch viz., Ghatotkacha, may not, relying on his powers of illusion, slay Karna, the son of Vikarana, before thou finishest him.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा वैकर्तनं कर्णमेष पापो घटोत्कचः।  
@@ -288,6 +330,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the king, that Rakshasa of fierce prowess and mighty arms, saying, 'So be it,' rushed against Ghatotkacha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +396,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhimasena's son, O lord, abandoning Karna, began to grind his advancing foe with arrows. The battle that took place then between those angry Rakshasa princes, resembled that between two infuriated elephants in the forest, fighting for the sake of the same she-elephant in her season. Freed then from the Rakshasa, Karna, that foremost of car-warriors, rushed against Bhimasena, riding on his car of solar effulgence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षसा विप्रमुक्तस्तु कर्णोऽपि रथिनां वरः।  
@@ -370,6 +422,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Ghatotkacha engaged with Alayudha in battle and afflicted like the leader of a bovine herd when engaged with a lion, Bhima, that foremost of smiters, disregarding the advancing Karna, rushed towards Alayudha, riding on his car of solar effulgence and scattering clouds of shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +458,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing Bhima advance, Alayudha, O lord, abandoning Ghatotkacha, proceeded against Bhima himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमायान्तमभिप्रेक्ष्य स तदालायुधः प्रभो।  
@@ -421,6 +483,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhima, that exterminator of Rakshasas, impetuously rushed towards him, O lord, and covered that prince of the Rakshasas with shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं भीमः सहसाभ्येत्य राक्षसान्तकरः प्रभो।  
@@ -440,6 +507,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Similarly, Alayudha, that chastiser of foes, repeatedly covered the son of Kunti with straight shafts whetted on stone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +538,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the other Rakshasas also, of terrible forms and armed with diverse weapons solicitous for the victory of thy sons, rushed against Bhimasena. The mighty Bhimasena, thus assailed by them, pierced each of them with five whetted shafts. Then those Rakshasas of wicked understanding, thus received by Bhimasena, uttered loud wails and fled away on all sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -506,6 +583,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty Rakshasa, beholding his followers frightened by Bhima, rushed impetuously against Bhima and covered him with shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -548,6 +630,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhimasena, in that battle, weakened his foe by means of many keen-pointed arrows. Amongst those arrows sped at him by Bhima, Alayudha speedily cut off some and seized others in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं भीमसेनः समरे तीक्ष्णाग्रैरक्षिणोच्छरैः।  
@@ -574,6 +661,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Bhima of terrible prowess, looking steadily at that prince of the Rakshasas, hurled at him with great force a mace endued with the impetuosity of thunder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +719,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That mace, coursed towards him like a flame of fire, and the cannibal struck it with a mace of his own, where-upon the latter (baffling the former) proceeded towards Bhima.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राक्षसेन्द्रं कौन्तेयः शरवर्षैरवाकिरत् ॥ २९ ॥  
@@ -652,6 +749,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, the son of Kunti covered that prince of Rakshasas, with showers of shafts. The Rakshasa, with his own keen shafts, baffled all those shafts of Bhima. Then all those Rakshasa warriors, of terrible forms, rallying and returning to battle, at the command of their leader, began to slay the elephants (of Bhima's force).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -707,6 +809,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Panchalas and the Srinjayas, the steeds and huge elephants (of Bhima's army), exceedingly afflicted by the Rakshasas, became much agitated. Beholding that terrible battle (fought between Bhima and the Rakshasa), Vasudeva, that foremost of men addressing Dhananjaya, said these words, 'Behold, the mighty-armed Bhima is succumbing to that prince of Rakshasas. Quickly proceed in Bhima's wake, without thinking of anything else, O son of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु दृष्ट्वा महाघोरं वर्तमानं महाहवम् ॥ ३२ ॥  
@@ -737,6 +844,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile, let Dhrishtadyumna and Sikhandin, and Yudhamanyu and Uttamaujas, these mighty car-warriors, uniting with the son of Draupadi, proceed against Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नः शिखण्डी च युधामन्यूत्तमौजसौ ॥ ३४ ॥  
@@ -762,6 +874,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let Nakula and Sahadeva and the valiant Yuyudhana, O son of Pandu, at thy command, slay the other Rakshasas!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -789,6 +906,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards thyself, O mighty armed one, do thou resist this division having Drona at its head. O thou of mighty arms, great is the danger that threatens us now.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमपीमां महाबाहो चमूं द्रोणपुरस्कृताम् ॥ ३६ ॥  
@@ -814,6 +936,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After Krishna had said so, those foremost of car-warriors, as commanded, proceeded against Karna, the son of Vikartana, and against the other Rakshasas (fighting for the Kurus). Then with some shafts resembling snakes of virulent poison and sped from his bow drawn to its fullest stretch, the valiant prince of the Rakshasas cut off Bhima's bow. The mighty cannibal next, in the very sight of Bhima, O Bharata, slew the latter's steeds and driver with some whetted shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -841,6 +968,13 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Steedless and driverless, Bhima, descending from the terrace of his car, uttered a loud roar and hurled a heavy mace at his foe.
+
+That heavy mace, as it coursed impetuously towards him with a terrible sound, the mighty cannibal baffled with a mace of his own. The latter then uttered a loud roar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पूर्णायतोत्सृष्टैः शरैराशीविषोपमैः ॥ ३८ ॥  
@@ -866,6 +1000,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that mighty and terrible feat of that prince of Rakshasas, Bhimasena filled with joy, seized another fierce mace. The battle then that took place between that human warrior and that Rakshasa, became dreadful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1058,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With the clash of their descending maces, the earth trembled violently.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तां भीमनिर्घोषामापतन्तीं महागदाम् ॥ ४१ ॥  
@@ -971,6 +1115,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Casting aside their maces, they once more encountered each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः समभवद् युद्धं तुमुलं नररक्षसोः ॥ ४३ ॥  
@@ -996,6 +1145,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They struck each other with their clenched fists, failing with the sound of thunder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1023,6 +1177,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Excited with rage, they encountered each other with car-wheels, and yokes, and Akshas and Adhishthanas, and Upaskaras, in fact, with anything that came in their way.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथचक्रैर्युगैरक्षैरधिष्ठानैरुपस्करैः ॥ ४५ ॥  
@@ -1049,6 +1208,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Encountering each other thus and both covered with blood, they looked like a couple of infuriated elephants of gigantic size.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ विक्षरन्तौ रुधिरं समासाद्येतरेतरम् ॥ ४६ ॥  
@@ -1074,6 +1238,11 @@ _संजय कहते हैं—_ राजन्! युद्धस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, Hrishikesa, ever devoted to the good of the Pandavas, beholding that combat, despatched Hidimva's son for protecting Bhimasena.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

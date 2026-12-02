@@ -41,6 +41,11 @@ title = "15 यस्मान्नोद्विजते लोको"
 
 12.15 That person who is engaged in Karma Yoga does not become the cause of 'fear to the world'; he does nothing to cause fear to the world. He has no cause to 'fear the world,' i.e., no action on the part of others can cause him fear because of the certainty that he is not inimical to the world. Therefore he is not in the habit of showing favour towards someone and intolerance towards others; he has no fear of some or repulsion for others. Such a person is dear to Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘He from whom the world fears not; he who, by the world, is frightened not; who is quit of joy and wrath, dread and distress; isfootnote{Note the chorus ‘dear to Me’ in all the stanzas from 13 to 20.} also dear to Me.’
+</details>
 </details>
 
 </div>
@@ -121,11 +126,29 @@ who is free from them-, is priyah, dear; me, to Me.
 मे प्रिय इति पूर्ववत्।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 यस्मादिति। उद्वेगः सन्तापः, संक्षोभ इति यावत्। प्रियस्य वस्तुनो लाभे सति जायमानोऽन्तःकरणस्योत्कर्षो हर्ष इत्युच्यते। रोमाञ्चनाश्रुपातादयो हर्षस्य लिङ्गानीत्याह— रोमाञ्चनेति। रोमाञ्चनाश्रुपातादयो लिङ्गानि यस्य स इति बहुव्रीहिः। उद्विग्नः संक्षुब्धः। एवंविधो यः संन्यासी स च मे प्रियः। चकारात् संन्यासिनः पूर्वश्लोकोक्ता एतच्छ्लोकोक्ताश्च गुणा आवश्यका इति सूच्यते समुच्चयार्थात्। एवमुत्तरश्लोकेषु वक्ष्यमाणा अपीति बोध्यम्। कर्मी तु धनधान्याहरणयाचनलतापश्वादिच्छेदनादिना लोकक्षोभकः, नास्तिक- प्रायाल्लोकात् स्वयमप्युद्विजते। कर्मसिद्ध्या हर्षः, स्वाधिककर्मकर्तृषु अमर्षः, प्रायश्चित्तादेर्भयम् , अनशनादिक्लेशादुद्विग्नतेति। नामी कर्मिधर्माः, किन्तु ज्ञानिन एव। अत एव एवंविधो ज्ञानी भगवतः प्रियः। ‘प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः’ इत्युक्तत्वात् ॥१५॥
 
 [[५८३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He by whom the world is not afflicted and who is not afflicted by the world, who is free from joy, envy, fear and sorrow, he is dear to Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यस्मादिति । लोको जनो यस्मान्नोद्विजते उद्वेगं यथा न भजते । यस्य ब्रह्मविद आगमनश्रवणदर्शनादिना प्राणिवर्गो न विक्षिप्यत इत्यर्थः । लोकादुपद्रवकारिणश्चोरसर्पव्याघ्रादेर्यः स्वयं च नोद्विजते । तेषामागमनदर्शनस्पर्शनादिभिरुद्वेगं यथा न प्राप्नोतीत्यर्थः । हर्षामर्षभयोद्वेगैर्मुक्तः इष्टप्राप्तौ हर्षः रोगाद्युपद्रवप्राप्तावमर्षोऽसहिष्णुता चोरसर्पादेः क्रूरजन्तार्दर्शनादिना भयं प्राणहरणहेतोरनर्थस्य प्राप्तावुद्वेगोऽप्यथ सर्वैरेतैश्चित्तविकारैः स्वाज्ञानकृतैर्मुक्तः सन् हर्षादीनां विपरीतधर्मेषु परिनिष्ठितो भूत्वा यो मन्निष्ठायामेव तिष्ठति स मम प्रिय इत्युक्त एवार्थः ।  
+ब्रह्मविदो लक्षणान्तराण्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यस्मादिति । यस्मात् संन्यासिनो लोकः प्राणिपूगो नोद्विजते उद्वेगं क्षोभं न गच्छति, तथा यः संन्यासी लोकात् प्राणिमात्रादपि नोद्विजते न संतप्यते, यश्च परिव्राट् स्वेप्सितविषयाधिगमे रोमाञ्चादिलिङ्गो हर्षश्च तदलाभे परश्रेयस्यसहिष्णुता अमर्षश्च द्वैतदर्शनजं भयं त्रासश्च उद्वेगः सदा विक्षिप्तचित्तता च, तैः हर्षामर्षभयोद्वेगैः मुक्तो भवति, स च ब्रह्मात्मनिष्ठो मे प्रियः ।  
+निरपेक्षत्वादिकमपि ज्ञानिनो लक्षणमित्याह—
 </details>
 </details>
 
@@ -143,6 +166,16 @@ who is free from them-, is priyah, dear; me, to Me.
 
 ॥12.15॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And he of whom the world is not afraid, who is also not afraid of the world, and who is free from joy, anger, fear, and agitation of mind,—he is beloved of Me.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+व्यस्तेन प्रियाः समस्तेनातीव प्रियाः . भक्तिस्तु व्यस्तेऽप्युक्तैव . " यस्मान्नोद्विजते " इत्यत्रापि स चेत्यनेन भक्तिरनुषज्यते१ . धर्मसाधनं धर्म्यं, तदेवामृतसाधनममृतं धर्म्यामृतम् .. २० ..
+</details>
 </details>
 
 </div>
@@ -152,14 +185,18 @@ who is free from them-, is priyah, dear; me, to Me.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥12.15 -- 12.20॥ यस्मादित्यादि मे प्रिया इत्यन्तम्। अनिकेतः -- इदमेव मया कर्तव्यम् इति यस्य नास्ति प्रतिज्ञा। यथाप्राप्तहेवाकितया सुखदुःखादिकमुपभुञ्ज्ञानः परमेश्वरविषयसमावेशितहृदयः सुखेनैव प्राप्नोति परमकैवल्यम् इति।  
-  
-॥ शिवम्॥
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 12.15 See Comment under 12.20
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यस्मान्नोद्विजते लोके लोकान्नोद्विजते च यः ।  
+हर्षामर्षभयक्रोधैर्मुक्तो यः स च मे प्रियः ॥ १५ ॥
 </details>
 </details>
 
@@ -245,6 +282,16 @@ who is not carried away by any impulse of joy, anger or fear, such a one is My b
 freed; यः who; सः he; च and; मे to Me; प्रियः dear.Commentary Harsha Joy; exhilaration of the mind when one obtains an object of desire. This is indicated by hair standing on end; tears flowing down the face;
 etc.Amarsha Anger. Some say that it is a mixture of jealousy and anger.Udvega Anxiety; worry; sorrow; discomfiture.The knower of Brahman or the devotee of the Lord never injures any creature in thought; word and deed. He gives security of life to all creatures. Therefore; no creature is afraid of him. The sage feels that the world is his body;
 his own Self. How can he be afraid of the world then He never hurts others and is not hurt by the words or deeds of others.The mental modifications of joy; envy; fear and anxiety leave the sage or devotee of their own accord; just as the beasts and birds leave the forest when it is on fire.Such a sage or devotee is dear to Me. How can I describe him
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+From whom the world gets no trouble, and who gets no trouble from the world, who is free from elation, jealousy, fear and anxiety—he is dear to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+He through whom the world is not agitated, and who is not agitated by the world, who is free from joy and anger and fear and agitation, he too is dear to me.
 </details>
 </details>
 

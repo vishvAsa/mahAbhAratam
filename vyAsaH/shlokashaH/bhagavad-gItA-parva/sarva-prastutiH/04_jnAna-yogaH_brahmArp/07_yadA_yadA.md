@@ -56,6 +56,11 @@ Sri Krsna now specifies the times of His incarnations.
 
 4.7 There is no restriction as to the time of My birth; whenever the Dharma taught by the Vedas that must be observed according to the arrangements of the four stations and the four stages of life declines, and Adharma, its opposite, increases, then I Myself, by My own will and in the manner stated, incarnate Myself. Sri Krsna gives the purpose of His birth.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whensoever and wheresoever, Bhārata!,footnote{See note 2, p. 42.} virtue wanes and vice waxes, then (and there) do I create Myself.'
+</details>
 </details>
 
 </div>
@@ -133,9 +138,27 @@ manifest; atmanam, Myself, through Maya. Why;
 मायया।
 </details>
 
+
 <details><summary>रामरायः - ७</summary>
 
 यदा यदेति। हे भारत! यदा यदा धर्मस्य ग्लानिर्भवति, अधर्मस्याभ्युत्थानं भवति, तदा तदा आत्मानं सृजामि। आत्मानं मां सृजामि आविर्भावयामि। कथमात्मनोऽजस्य जन्म? इत्यत आह— माययेति॥७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whenever there is a decay of religion, O Bhârata, and an ascendency of irreligion, then I manifest Myself.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यदेति । वर्णाश्रमिणामभ्युदयनिःश्रेयससिद्धेः सम्यगनुष्ठेयस्य धर्मस्य वैदिकस्य ग्लानिर्विघ्नकारिभिर्निर्वेशेषत्रिच्छित्तिर्यदा यदा भवति । हिः पुराणप्रसिद्धद्योतनार्थः । तथैवाधर्मस्य सर्वानर्थहेतोरभ्युत्थानं अभितः सर्वत्राश्रमेषु वर्णेषु चोत्थानं धूमकेतोरिवोत्पत्तिर्भवति तदा तदात्मानं स्वस्य धर्माधर्मयोस्तद्वतां चानुग्रहनिग्रहयोग्यं देहमात्ममायया सर्वनियन्ताहमीश्वरः सृजामीत्यर्थः ।  
+उक्तमर्थं स्पष्टयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदेति । सर्वकर्मसंन्यासलक्षणब्रह्मात्मज्ञाननिष्ठो ऽपि तत्तद्वर्णाश्रमादिविहितस्वाराधनलक्षणनिष्कामकर्मबुद्ध्या ऽनुष्ठेयस्य धर्मस्य ग्लानिर्हानिः तत्तद्वर्णाश्रमादिसांकर्यलक्षणस्याधर्मस्याभ्युत्थानं संभूतिश्च यदा यदा भवति, तदा तदा हे भारत ! आत्मानमुक्तलक्षणं मायया सृजामि । स्वेच्छाशक्त्या अवतरामीत्यर्थः ।  
+एवं महता प्रयत्नेन किमर्थमवतारं करोषीत्यत्राह—
 </details>
 </details>
 
@@ -153,6 +176,11 @@ manifest; atmanam, Myself, through Maya. Why;
 
 ॥4.7॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whenever there is the decay of Dharma, Oh Bharata, and there is the triumph of Adharma, then I come forth (i.e., I appear before men).
+</details>
 </details>
 
 </div>
@@ -162,12 +190,18 @@ manifest; atmanam, Myself, through Maya. Why;
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥4.5 4.9॥ बहूनि इत्यादि अर्जुन इत्यन्तम्। श्रीभगवान् किल पूर्णषाड्गुण्यत्वात् शरीरसंपर्कमात्ररहितोऽपि स्थितिकारित्वात् कारुणिकतया आत्मांशं सृजति। आत्मा पूर्णषाड्गुण्यः अंशः उपकारकत्वेन अप्रधानभूतो +++(N omit अ)+++ यत्र तत् आत्मांशं शरीरं गृह्णाति इत्यर्थः। अत एवास्य जन्म दिव्यम् यत आत्ममायया योगप्रज्ञया स्वस्वातन्त्रयशक्त्या +++(omits स्व)+++ आरब्धम् न कर्मभिः। कर्मापि दिव्यम् फलदानासमर्थत्वात्। यश्चैवमेतत्तत्त्वं वेत्ति आत्मन्यप्येवमेव मन्यते सोऽवश्यं भगवद्वासुदेवतत्त्वं जानाति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 4.7 See Comment under 4.9
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यदा यदा हि धर्मस्य ग्लानिर्भवति भारत ।  
+अभ्युत्थानमधर्मस्य तदात्मांशं सृजाम्यहम् ॥ ७ ॥
 </details>
 </details>
 
@@ -244,6 +278,16 @@ that is which the Self is unimportant.
 4.7 यदा यदा whenever; हि surely; धर्मस्य of righteousness; ग्लानिः
 decline; भवति is; भारत O Bharata; अभ्युत्थानम् rise; अधर्मस्य of unrighteousness; तदा then; आत्मानम् Myself; सृजामि manifest; अहम्
 I.Commentary Dharma is that which sustains and holds together. There is no proper eivalen for this term in the English language. That which helps a man to attain to Moksha or salvation is Dharma. That which makes a man irreligious or unrighteous is Adharma. That which elevates a man and helps him reach the goal of life and attain knowledge is Dharma that which drags him and hurls him down in the abyss of worldliness and ignorance is Adharma.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whenever, O descendant of Bharata, righteousness declines and unrighteousness prevails, I manifest Myself.
+</details>
+
+<details><summary>Telang</summary>
+
+Whensoever, O descendant of Bharata! piety languishes, and impiety is in the ascendant, I create myself.
 </details>
 </details>
 

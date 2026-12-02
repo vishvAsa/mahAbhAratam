@@ -29,6 +29,13 @@ title_full = "056 संजयद्वारा अर्जुनके ध्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana said, 'Having obtained, O Sanjaya, an army numbering seven Akshauhinis, what is Yudhishthira, the son of Kunti, with the other kings in his company, doing in view of the war?'
+
+"Sanjaya said, 'Yudhishthira, O king, is very cheerful in view of the battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिणीः सप्त लब्ध्वा राजभिः सह संजय।  
@@ -59,6 +66,11 @@ _दुर्योधनने पूछा—_ संजय! यह तो ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And so also are Bhimasena and Arjuna. The twins also are perfectly fearless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीव मुदितो राजन् युद्धप्रेप्सुर्युधिष्ठिरः।  
@@ -78,6 +90,11 @@ _संजयने कहा—_ राजन्! युधिष्ठिर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of making an experiment of the mantras (obtained by him). Vibhatsu, the son of Kunti, yoked his celestial car illuminating all the directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +127,11 @@ _संजयने कहा—_ राजन्! युधिष्ठिर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Accoutred in mail, he looked like a mass of clouds charged with lightning.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमपश्याम संनद्धं मेघं विद्युद्युतं यथा।  
@@ -129,6 +151,13 @@ _संजयने कहा—_ राजन्! युधिष्ठिर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After reflecting for a while, he cheerfully addressed me, saying,--Behold, O Sanjaya, these preliminary signs. We will certainly conquer.' Indeed, what Vibhatsu said unto me appeared to me to be true.'
+
+"Duryodhana said, 'Thou rejoicest to applaud those sons of Pritha defeated at dice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +188,13 @@ _संजयने कहा—_ राजन्! युधिष्ठिर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell us now what sort of steeds are yoked unto Arjuna's car and what sort of banners are set up on it?'
+
+"Sanjaya said, 'O great king, the celestial artificer called Tashtri or Bhaumana, aided by Sakra and Dhatri, created forms of diverse kinds and great beauty for Arjuna's car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +246,11 @@ _संजयने कहा—_ प्रजानाथ! विश्वक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And displaying divine illusion they placed on his flagstaff those celestial forms, large and small, of great value.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्वजे हि तस्मिन् रूपाणि चक्रुस्ते देवमायया।  
@@ -235,6 +276,11 @@ _संजयने कहा—_ प्रजानाथ! विश्वक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at Bhimasena's request, Hanumat, the son of the Wind-god, will also place his own image on it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनानुरोधाय हनूमान् मारुतात्मजः ।  
@@ -256,6 +302,11 @@ _संजयने कहा—_ प्रजानाथ! विश्वक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhaumana has, in its creation, had recourse to such illusion that that banner covers, both perpendicularly and laterally, an area of one yojana, and even if trees stand in its way, its course cannot be impeded.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +342,11 @@ _संजयने कहा—_ प्रजानाथ! विश्वक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, even as Sakra's bow of diverse colours is exhibited in the firmament, and nobody knows of what it is made, so hath that banner been contrived by Bhaumana, for its form is varied and ever varying. And as column of smoke mixed with fire riseth up, covering the sky and displaying many bright hues and elegant shapes, so doth that banner contrived by Bhaumana rear its head. Indeed, it hath no weight, nor is it capable of being obstructed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +403,11 @@ _संजयने कहा—_ प्रजानाथ! विश्वक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And unto that car are a century of excellent celestial steeds of white hue and endued with the speed of the mind, all presented by Chitrasena (the king of the Gandharvas). And neither on earth, O king, nor in the sky, nor in heaven, their course can be impeded. And formerly a boon hath been granted to the effect that their number would always remain full how often so ever they might be slain. And unto Yudhishthira's car are yoked large steeds of equal energy and white in colour like ivory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतास्तस्मिन् वातवेगाः सदश्वा  
@@ -378,6 +439,11 @@ _संजयने कहा—_ प्रजानाथ! विश्वक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And unto Bhimasena's car are yoked courses endued with the speed of the wind and the splendour of the seven Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा राज्ञो दन्तवर्णा बृहन्तो  
@@ -407,6 +473,11 @@ _संजयने कहा—_ प्रजानाथ! विश्वक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And steeds of sable bodies and backs variegated like the wings of the Tittri bird, all presented by his gratified brother Falguna, and superior to those of the heroic Falguna himself, cheerfully carry Sahadeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कल्माषाङ्गास्तित्तिरिचित्रपृष्ठा  
@@ -431,6 +502,11 @@ _संजयने कहा—_ प्रजानाथ! विश्वक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Nakula of Ajamida's race, the son of Madri, is borne, like Indra the slayer of Vritra, by excellent steeds, presented by the great Indra himself, all mighty as the wind and endued with great speed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माद्रीपुत्रं नकुलं त्वाजमीढ  
@@ -454,6 +530,11 @@ _संजयने कहा—_ प्रजानाथ! विश्वक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And excellent steed of large size, equal unto those of the Pandavas themselves in years and strength, endued with great swiftness and of handsome make, and all presented by the celestials, carry those youthful princes, the sons of Subhadra and Draupadi.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "139 भीमसेन और कर्णका भयंकर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Then Karna, O king, piercing Bhima with three arrows, poured countless beautiful arrows upon him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्णो महाराज भीमं विद्ध्वा त्रिभिः शरैः।  
@@ -60,6 +65,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty-armed Bhimasena, the son of Pandu, though thus struck by the Suta's son, showed no signs of pain but stood immovable like a hill pierced (with arrows). In return, O sire, in that battle, he deeply pierced Karna in the ear with a barbed arrow, rubbed with oil, of great keenness, and of excellent temper.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +111,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(With that arrow) he felled on the earth the large and beautiful ear-ring of Karna. And it felled down, O monarch, like a blazing luminary of great effulgence from the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कुण्डलं महच्चारु कर्णस्यापातयद् भुवि।  
@@ -120,6 +135,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Excited with wrath, Vrikodara, then, smiling the while, deeply pierced the Suta's son in the centre of the chest with another broad-headed arrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +167,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And once again, O Bharata, the mighty-armed Bhima quickly shot in that battle ten long shafts that looked like snakes of virulent poison just freed from their sloughs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरस्य त्वरन् भीमो नाराचान् दश भारत।  
@@ -166,6 +191,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Shot by Bhima, those shafts, O sire, striking Karna's forehead, entered it like snakes entering an ant-hill.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +222,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With those shafts sticking to his forehead, the Suta's son looked beautiful, as he did before, while his brow had been encircled with a chaplet of blue lotuses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +268,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deeply pierced by the active son of Pandu, Karna, supporting himself on the Kuxara of his car, closed his eyes. Soon, however, regaining consciousness, Karna, that scorcher of foes, with his body bathed in blood, became mad with rage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मुहूर्तात् पुनः संज्ञां लेभे कर्णः परंतपः।  
@@ -259,6 +299,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Infuriated with rage in consequence of his being thus afflicted by that firm bowman Karna, endued with great impetuosity, rushed fiercely towards Bhimasena's car. Then, O king, the mighty and wrathful Karna, maddened with rage, shot at Bhimasena, O Bharata, a hundred shafts winged with vulturine feathers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्रुद्धो रणे कर्णः पीडितो दृढधन्वना।  
@@ -278,6 +323,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Pandu, however, disregarding his foe and setting at nought his energy, began to shoot showers of fierce arrows at him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +437,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Karna, O king, excited with rage, O scorcher of foes, struck the son of Pandu, that embodiment of wrath with nine arrows in the chest. Then both those tigers among men (armed with arrows and, therefore), resembling a couple of tigers with fierce teeth, poured upon each other, in that battle, their arrowy showers, like two mighty masses of clouds. They sought to frighten each other in that battle, with sounds of their palms and with showers of arrows of diverse kinds. Excited with rage, each sought in that battle to counteract the other's feat. Then that slayer of hostile heroes, viz., the mighty-armed Bhima, O Bharata, cutting off, with a razor-faced arrow, the bow of the Suta's son, uttered a loud shout.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीमो महाबाहुः सूतपुत्रस्य भारत ॥ १७ ॥  
@@ -412,6 +467,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Casting off that broken bow, the Suta's son, that mighty car-warrior, took up another bow that was stronger and tougher.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +558,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that slaughter of the Kuru, the Sauvira, and the Sindhu heroes, and marking that the earth was covered with coats of mail and standards and weapons lying about, and also seeing the lifeless forms of elephants, foot-soldiers and horsemen and car-warriors on all sides, the body of the Suta's son, from wrath, blazed up with effulgence. Stretching his formidable bow, decked with gold, Radha's son, O king, eyed Bhima with wrathful glances. Infuriated with rage, the Suta's son, while shooting his arrows, looked resplendent, like the autumnal sun of dazzling rays at mid-day. While employed with his hands in taking up an arrow, fixing it on the bow-string, stretching the string and letting it off, none could notice any interval between those acts. And while Karna was thus engaged in shooting his arrows right and left, his bow incessantly drawn to a circle, like a terrible circle of fire. The keen pointed arrows, equipped with wings of gold, shot from Karna's bow, covered, O king, all the points of the compass, darkening the very light of the sun. Countless flights were seen, in the welkin, of those shafts equipped with wings of gold, shot from Karna's bow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमेषार्धात् ततः कर्णो धनुर्हस्तो व्यतिष्ठत।  
@@ -581,6 +646,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the shafts shot from the bow of Adhiratha's son, looked like rows of cranes in the sky. The arrows that Adhiratha's son shot were all equipped with vulturine feathers, whetted on stone, decked with gold, endued with great impetuosity, and furnished with blazing points.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरीचिविकचस्येव राजन् भानुमतो वपुः ॥ २७ ॥  
@@ -606,6 +676,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Impelled by the force of his bow, those arrows urged by Karna, while coursing in thousands through the welkin looked beautiful like successive flights of locusts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +786,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The arrows shot from the bow of Adhiratha's son, as they coursed through the welkin, looked like one long continuously drawn arrow in the sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाणासनादाधिरथेः प्रभवन्ति स्म सायकाः ॥ ३२ ॥  
@@ -763,6 +843,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a cloud covering a mountain with torrents of rain, Karna in rage, covered Bhima with showers of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु चापबलोद्धूताः शातकुम्भविभूषिताः ॥ ३४ ॥  
@@ -789,6 +874,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then thy sons, O Bharata, with their troops, beheld the might, energy, prowess and perseverance of Bhima, for the latter, disregarding that arrowy downpour, resembling the raging sea, rushed in wrath against Karna, Bhima, O monarch, was armed with a formidable bow, the back of whose staff was decked with gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते व्योम्नि रुक्मविकृता व्यकाशन्त सहस्रशः ॥ ३५ ॥  
@@ -814,6 +904,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He stretched it so quickly that it seemed, like a second bow of Indra, incessantly drawn to a circle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -866,6 +961,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Shafts issued continuously from it seemed to fill the welkin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -920,6 +1020,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With those straight arrows, equipped with wings of gold, shot by Bhima, a continuous line was made in the sky that looked effulgent like a garland of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -976,6 +1081,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then those showers of (Karna's) arrows spread in the welkin, struck by Bhimasena with his shafts, were scattered in portions and fell down on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो व्योम्नि विषक्तानि शरजालानि भागशः।  
@@ -996,6 +1106,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the sky was covered with those showers of gold-winged and swiftly-coursing arrows, of both Karna and Bhimasena, that produced sparks of fire as they clashed against each other. The very sun was then shrouded, and the very wind ceased to blow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1024,6 +1139,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, when the welkin was thus covered with those arrowy showers, nothing could be seen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स्म सूर्यस्तदा भाति न स्म वाति समीरणः॥४५॥  
@@ -1050,6 +1170,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the Suta's son, disregarding the energy of the high-souled Bhima, completely shrouded Bhima with other arrows and endeavoured to prevail over him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भीमं छादयन् बाणैः सूतपुत्रः पृथग्विधैः ॥ ४६ ॥  
@@ -1075,6 +1200,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O sire, those arrowy showers shot by both of them, seemed to clash against each other like two opposite currents of wind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1107,6 +1237,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in consequence of that clash of the arrowy showers of those two lions among men, a conflagration, O chief of the Bharatas, seemed to be generated in the sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यशरसंस्पर्शात् तयोर्मनुजसिंहयोः ॥ ४८ ॥  
@@ -1138,6 +1273,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Karna, desirous of slaying Bhima, shot at him in rage many whetted arrows equipped with wings of gold and polished by the hands of the smith.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा कर्णः शितान् बाणान् कर्मारपरिमार्जितान् ॥ ४९ ॥  
@@ -1163,6 +1303,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhima, however, cut off with his own shafts every one of those arrows into three fragments, and prevailing over the Suta's son, he cried out, 'Wait, Wait.' And the wrathful and mighty son of Pandu, like an all-consuming conflagration, once more shot in rage showers of fierce shafts. And then in consequence of their leathern fences striking against their bow-strings, loud sounds were generated. And loud also became the sound of their palms, and terrible their leonine shouts, and fierce the rattle of their car-wheels and the twang of their bow-strings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1246,6 +1391,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all the combatants, O king, ceased to fight, desirous of beholding the prowess of Karna and of the son of Pandu, each of whom was desirous of slaying the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योधा व्युपारमन् युद्धाद् दिदृक्षन्तः पराक्रमम्।  
@@ -1265,6 +1415,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the celestial Rishis and Siddhas and Gandharvas, applauded them, saying, "Excellent, Excellent!' And the tribes of Vidyadharas rained flowery showers upon them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1286,6 +1441,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the wrathful and mighty-armed Bhima of fierce prowess, baffling with his own weapons the weapons of his foe, pierced the Suta's son with many shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीमो महाबाहुः संरम्भी दृढविक्रमः।  
@@ -1306,6 +1466,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Karna also, endued with great might, baffling the shafts of Bhimasena, sped at him nine long shafts in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णोऽपि भीमसेनस्य निवार्येषून् महाबलः।  
@@ -1325,6 +1490,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhima, however, with as many arrows, cut off those shafts of Suta's son in the welkin and addressed him, saying, 'Wait, Wait!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1351,6 +1521,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the mighty-armed and heroic Bhima, excited with rage, shot at Adhiratha's son an arrow resembling the rod of Yama or Death himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1391,6 +1566,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Radha's son, however, smiling, cut off that arrow, O king, of Pandu's son, however, of great Prowess, with three arrows of his, as it coursed towards him through the welkin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1444,6 +1624,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Pandu then once more shot showers of fierce shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1550,6 +1735,13 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Karna, however, fearlessly received all those arrows of Bhima. Then excited with rage, the Suta's son, Karna, by the power of his weapons, with his straight arrows, cut off in that encounter the couple of quivers and the bow-string of fighting Bhima, as also the traces of his steeds. And then slaying his steeds also, Karna pierced Bhima's charioteer with five shafts. The charioteer, quickly running away, proceeded to Yudhamanyu's car.
+
+Excited with rage, the son of Radha then, whose splendour resembled that of the Yuga-fire, smiling the while, cut off the flag-staff of Bhima and felled his banner. Deprived of his bow, the mighty-armed Bhima then seized a dart, such as car-warriors may use. Excited with wrath, he whirled it in his hand and then hurled it with great force at Karna's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चर्मादत्त कौन्तेयो जातरूपपरिष्कृतम् ॥ ६८ ॥  
@@ -1575,6 +1767,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Adhiratha then, with ten shafts, cut off, as it coursed towards him with the effulgence of a large meteor, the gold-decked dart thus hurled (by Bhima). Thereupon, that dart fell down, cut off into ten fragments by those sharp shafts of the Suta's son, Karna, that warrior conversant with every mode of warfare, then battling for the sake of his friends. Then, the son of Kunti took up a shield decked with gold and a sword, desirous of obtaining either death or victory, Karna, however, O Bharata, smiling the while, cut off that bright shield of Bhima with many fierce shafts. Then, car-less, Bhima, O king, deprived of his shield, became mad with rage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1602,6 +1799,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Quickly, then, he hurled his formidable sword at Karna's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विचर्मा महाराज विरथः क्रोधमूर्च्छितः ॥ ७० ॥  
@@ -1627,6 +1829,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That large sword, cutting off the stringed bow of the Suta's son, fell down on the earth, O king, like an angry snake from the sky.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1655,6 +1862,13 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Adhiratha's son, excited with rage in that battle, smilingly took up another bow destructive of foes, having a stronger string, and tougher than the one he had lost.
+
+Desirous of slaying the son of Kunti, Karna then began to shoot thousands of arrows, O king, equipped with wings of gold and endued with great energy. Struck by those shafts shot from Karna's bow, the mighty Bhima leaped into the sky, filling Karna's heart with anguish. Beholding the conduct of Bhima, in battle desirous of victory, the son of Radha beguiled him by concealing himself in his car. Seeing Karna concealing himself with an agitated heart on the terrace of his car, Bhima catching hold of Karna's flagstaff, waited on the earth. All the Kurus and the Charanas highly applauded that attempt of Bhima of snatching Karna away from his car, like Garuda snatching away a snake. His bow cut off, himself deprived of his car, Bhima, observant of the duties of his order, stood still for battle, keeping his (broken) car behind him. The son of Radha, then, from rage, in that encounter, proceeded against the son of Pandu who was waiting for battle. Then those two mighty warriors, O king, challenging as they approached each other, those two bulls among men, roared at each other, like clouds at the close of summer. And the passage-at-arms that then took place between those two engaged lions among men that could not brook each other in battle resembled that of old between the gods and the Danavas. The son of Kunti, however, whose stock of weapons was exhausted, was (obliged to turn back) pursued by Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1711,6 +1925,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the elephants, huge as hills that had been slain by Arjuna, lying (near), unarmed Bhimasena entered into their midst, for impeding the progress of Karna's car. Approaching that multitude of elephants and getting into the midst of that fastness which was inaccessible to a car, the son of Pandu, desirous of saving his life, refrained from striking the son of Radha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1800,6 +2019,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desirous of shelter, that subjugator of hostile cities viz., the son of Pritha, uplifting an elephant that had been slain by Dhananjaya with his shafts, waited there, like Hanumat uplifting the peak of Gandhamadana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च्छिन्नधन्वा विरथः स्वधर्ममनुपालयन् ॥ ७८ ॥  
@@ -1851,6 +2075,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Karna, however, with his shafts, cut off that elephant held by Bhima. The son of Pandu, thereupon, hurled at Karna the fragments of that elephant's body as also car-wheels and steeds. In fact, all objects that he saw lying there on the field, the son of Pandu, excited with rage, took up and hurled at Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1985,6 +2214,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Karna, however, with his sharp arrows, cut off every one of those objects thus thrown at him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमस्य विशिखैः कर्णो व्यधमत् कुञ्जरं पुनः ॥ ८६ ॥  
@@ -2025,6 +2259,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhima also, raising his fierce fists that were endued with the force of the thunder, desired to slay the Suta's son. Soon, however, he recollected Arjuna's vow. The son of Pandu, therefore, though competent, spared the life of Karna, from desire of not falsifying the vow that Savyasachin had made.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमोऽपि मुष्टिमुद्यम्य वज्रगर्भां सुदारुणाम्।  
@@ -2062,6 +2301,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Suta's son, however, with his sharp shafts, repeatedly caused the distressed Bhima, to lose the sense.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवं व्याकुलं भीमं भूयो भूयः शितैः शरैः।  
@@ -2081,6 +2325,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Karna, recollecting the words of Kunti, took not the life of the unarmed Bhima.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2102,6 +2351,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Approaching quickly Karna touched him with the horn of his bow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुषा स्पृष्टमात्रेण क्रुद्धः सर्प इव श्वसन्।  
@@ -2122,6 +2376,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As soon, however, as Bhimasena was touched with the bow, excited with rage and sighing like a snake, he snatched the bow from Karna and struck him with it on the head. Struck by Bhimasena, the son of Radha, with eyes red in wrath, smiling the while, said unto him repeatedly these words, viz., 'Beardless eunuch, ignorant fool and glutton.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताडितो भीमसेनेन क्रोधादारक्तलोचनः ।  
@@ -2141,6 +2400,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Karna said, 'Without skin in weapons, do not fight with me. Thou art but a child, a laggard in battle!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2167,6 +2431,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There, son of Pandu, where occurs a profusion of eatables and drink, there, O wretch, shouldst thou be but never in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र भोज्यं बहुविधं भक्ष्यं पेयं च पाण्डव।  
@@ -2186,6 +2455,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Subsisting on roots, flowers, and observant of vows and austerities, thou, O Bhima, shouldst pass thy days in the woods for thou art unskilled in battle. Great is the difference between battle and the austere mode of a Muni's life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2211,6 +2485,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Vrikodara, retire into the woods. O child, thou art not fit for being engaged in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2260,6 +2539,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast an aptitude for a life in the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुनिर्भूत्वाथवा भीम फलान्यादत्स्व दुर्मते।  
@@ -2279,6 +2563,13 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Urging cooks and servants and slaves in the house to speed, thou art fit only for reproving them in wrath for the sake of thy dinner, O Vrikodara! O Bhima, O thou of a foolish understanding, betaking thyself to a Muni's mode of life, gather thou fruits (for thy food). Go to the woods, O son of Kunti, for thou art not skilled in battle.
+
+Employed in cutting fruits and roots or in waiting upon guests, thou art unfit, I think, to take a part, O Vrikodara, in any passage-at-arms.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2300,6 +2591,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O monarch, all the wrongs done to him in his younger years, were also reminded by Karna in harsh words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौमारे यानि वृत्तानि विप्रियाणि विशाम्पते।  
@@ -2319,6 +2615,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as he stood there in weakness, Karna once more touched him with the bow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2345,6 +2646,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And laughing loudly, Vrisha once more told Bhima those words, 'Thou shouldst fight with others, O sire, but never with one like me. They that fight with persons like us have to undergo this and else! Go thither where the two Krishnas are!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योद्धव्यं मारिषान्यत्र न योद्धव्यं च मादृशैः।  
@@ -2364,6 +2670,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They will protect thee in battle. Or, O son of Kunti, go home, for, a child as thou art, what business hast thou with battle?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2391,6 +2702,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing those harsh words of Karna, Bhimasena laughed aloud and addressing Karna said unto him these words in the hearing of all, 'O wicked wight, repeatedly hast thou been vanquished by me. How canst thou indulge, then, in such idle boast?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णस्य वचनं श्रुत्वा भीमसेनोऽतिदारुणम्।  
@@ -2410,6 +2726,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this world the ancients witnessed the victory and defeat of the great Indra himself. O thou of ignoble parentage, engage thyself with me in an athletic encounter with bare arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2431,6 +2752,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even as I slew the mighty Kichaka of gigantic frame, I would then slay thee in the very sight of all kings.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2459,6 +2785,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Understanding the motives of Bhima, Karna, that foremost of intelligent men, abstained from that combat in the very sight of all the bowmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमस्य मतमाज्ञाय कर्णो बुद्धिमतां वरः ॥ १०९ ॥  
@@ -2486,6 +2817,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, having made Bhima carless, Karna, O king, reproved him in such boastful language in the sight of that lion among the Vrishnis (viz., Krishna) and of the high-souled Partha. Then the ape-bannered (Arjuna), urged by Kesava, shot at the Suta's son, O king, many shafts whetted on stone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2522,6 +2858,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those arrows adorned with gold, shot by Partha's arms and issuing out of Gandiva, entered Karna's body, like cranes into the Krauncha mountains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्थभुजोत्सृष्टाः शराः कनकभूषणाः ॥ ११२ ॥  
@@ -2547,6 +2888,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With those arrows shot from Gandiva which entered Karna's body like so many snakes, Dhananjaya drove the Suta's son from Bhimasena's vicinity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2574,6 +2920,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His bow cut off by Bhima, and himself afflicted with the arrows of Dhananjaya, Karna quickly fled away from Bhima on his great car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च्छिन्नधन्वा भीमेन धनंजयशराहतः ॥ ११४ ॥  
@@ -2599,6 +2950,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhimasena also, O bull among men, mounting upon Satyaki's car, proceeded in that battle in the wake of his brother Savyasachin, the son of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2626,6 +2982,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Dhananjaya, with eyes red in wrath, aiming at Karna, quickly sped a shaft like the Destroyer urging forward Death's self.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्णं समुद्दिश्य त्वरमाणो धनंजयः ॥ ११६ ॥  
@@ -2651,6 +3012,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That shaft shot from Gandiva, like Garuda in the welkin in quest of a mighty snake, quickly coursed towards Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2678,6 +3044,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Drona, however, that mighty car-warrior, with a winged arrow of his, cut it off in mid-air, desirous of rescuing Karna from fear of Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमन्तरिक्षे नाराचं द्रौणिश्चिच्छेद पत्रिणा ॥ ११८ ॥  
@@ -2703,6 +3074,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Arjuna, excited with wrath, pierced the son of Drona with four and sixty arrows, O king, and addressing him, said, 'Do not fly away, O Aswathaman, but wait a moment.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2730,6 +3106,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drona's son, however, afflicted with the shafts of Dhananjaya, quickly entered a division of the Kaurava army that abounded with infuriated elephants and teemed with cars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु मत्तगजाकीर्णमनीकं रथसंकुलम् ॥ १२० ॥  
@@ -2755,6 +3136,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty son of Kunti, then, with the twang of Gandiva, drowned the noise made in that battle by all other twangings of bows, of shafts decked with gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2782,6 +3168,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, the mighty Dhananjaya followed from behind the son of Drona who had not retreated to a great distance, frightening him all the way with his shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयस्तथा यान्तं पृष्ठतो द्रौणिमभ्यगात् ॥ १२२ ॥  
@@ -2808,6 +3199,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Piercing with his shafts, winged with the feathers of Kankas and peacocks, the bodies of men and elephants and steeds, Arjuna began to grind that force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदार्य देहान् नाराचैर्नरवारणवाजिनाम् ॥ १२३ ॥  
@@ -2833,6 +3229,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O chief of the Bharatas, Partha, the son of Indra, began to exterminate that host teeming with steeds and elephants and men.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

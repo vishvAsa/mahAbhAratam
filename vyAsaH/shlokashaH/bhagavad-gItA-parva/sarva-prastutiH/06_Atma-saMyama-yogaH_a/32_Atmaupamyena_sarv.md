@@ -40,6 +40,11 @@ title = "32 आत्मौपम्येन सर्वत्र"
 
 6.32 (iv) He who - because of the similarity between his own self and other selves, as they are all constituted similarly of uncontracted knowledge in their essential being - views the pleasures in the form of the birth of a son and the sorrows in the form of the death of a son of his own and of others, as eal, on the ground of their eal unrelatedness to such pleasures and pains to him. Viewing his own pleasures and pains of the above description as being not different from those of others of the same kind - tht Yogin is deemed the highest; he is judged as having reached the summit of Yoga. \[The idea is to prevent misconstruing the verse as meaning that one shares the joy and misery of all as his own. It means only that the highest type of yogins understand that the self is unrelated to the pain and pleasures of his own body-mind. He understands also that the same is the case with other selves.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'He is to be known as the superior yogī, Arjuna! who, by reason of ātma-similitude, looketh everywhere, on happiness or misery, as equal.'
+</details>
 </details>
 
 </div>
@@ -263,6 +268,7 @@ attainment, said:
 विषमदृष्टिः स तत्त्वज्ञानवानप्यपरमो योगीति।
 </details>
 
+
 <details><summary>रामरायः - ३२</summary>
 
 आत्मेति। हे अर्जुन! यः आत्मौपम्येन सर्वत्र सुखं वा यदि वा दुःखं समं पश्यति, स योगी परमो मत इत्यन्वयः। ननु यदि विदुषो मोक्षं प्रति न कश्चित् प्रतिबन्धस्तर्हि विद्वान् यथेष्टमाचरेदिति पक्षे विद्वान् हिंसामपि कुर्यादेवेत्यत आह— किञ्चान्यदिति। आत्मा स्वयमेवोपमा उपमानम् आत्मोपमा, तस्या भाव आत्मौपम्यम् ; स्वसादृश्यं तेनात्मौपम्येन; स्वदृष्टान्तेनेति यावत्। सुखं वा सुखं च समं तुल्यं पश्यति, यदि वा यच्च, यद्वेत्यर्थः; दुःखं समं पश्यति। कथं सुखदुःखयोः सर्वत्रात्मौपम्येन समदर्शनम्? अत आह— यथेति। यथा मम सुखमिष्टमनुकूलं तथा सर्वप्राणिनामपि सुखमिष्टम् , यथा वा मम दुःखमनिष्टं प्रतिकूलं तथा सर्वप्राणिनामपि दुःखमनिष्टम् इत्येवमात्मौपम्येन सर्वभूतेषु सुखदुःखे अनुकूलप्रतिकूले तुल्यतया समं पश्यतीत्यन्वयः। सममित्यस्यार्थः तुल्यतयेति। साम्येनेत्यर्थः। किमेतद्दर्शनेन फलम्? अत आह— न कस्यचिदिति। यथा स्वस्य प्रतिकूलं दुःखकरं तथैव सर्वस्यापीति यो वेत्ति, स कथं परस्य प्रतिकूलमाचरेत्? न कथमपीत्यर्थः। तस्यापि फलितार्थमाह— अहिंसक इति। 
@@ -280,6 +286,23 @@ attainment, said:
 [^१_३४७]: ‘भावो विद्वान्’ इत्यमरः। यद्वा आन्ध्रभाषानुरोधेनायं शब्दः प्रयुक्तः स्यात्। 
 
 [^२_३४७]: उपदेशं विनैव सिद्धत्वादिति भावः।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whoso, by comparison with himself, sees the same everywhere, O Arjuna, be it pleasure or pain, he is deemed the highest Yogin.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+आत्मौपम्येनेति । आत्मौपम्येन सर्वप्राणिसुखदुःखवेदनकर्मण्यात्मा स्वयमेवोपमा दृष्टान्तो यस्य स आत्मोपमस्तस्य भाव आत्मौपम्यं तेन स्वसादृश्येन । सर्वत्र सर्वप्राणिषु । वाशब्दश्चार्थः । यदिशब्दोऽप्यर्थः । सर्वत्र सुखं च दुःखं चापि यः समं पश्यति, यथा स्वस्य सुखमिष्टं दुःखमनिष्टं भवति तथैव सर्वप्राणिनामपीति विज्ञाय वाङ्मनःक्रियाभिः परेषां क्वचित्कदाचित्कथंचिदपि विक्षेपं न करोतीत्यर्थः । एवंलक्षणः स योगी यतिः परम उत्कृष्टो मतः संमतः । यद्वा आत्मौपम्येन नित्यमुक्तस्वरूपत्वेन यथाहं देहतद्धर्मकर्मसुखदुःखादिसंबन्धरहितस्तथा सर्वेऽपि च देहिनो देहतद्धर्मतत्कर्मसुखदुःखादिसंबन्धरहितः एवेत्यात्मौपम्येन यद्यपि सर्वेषां च नित्यमुक्तत्वं प्रत्यग्दृष्ट्या विजानाति तथापि बाह्यदृष्ट्या सुखं च दुःखं च समं स्वसमं सर्वत्र सर्वभूतेषु यो ब्रह्मवित्पश्यति । ‘कीटवद्विचरेन्महीम्’ इत्यादिस्मृतिप्रामाण्यान्मुक्तवान्न मे पापलेशोऽस्तीत्यभिमानमुत्सृज्य सर्वत्रात्मबुद्ध्या प्राणिमात्रस्य विक्षेपं यो न करोतीत्यर्थः । एवं सर्वप्राणिषु स्वबुद्ध्या अनुकूलवर्ती स योगी योगनिष्ठो ब्रह्मविद्यतिः परमः ज्ञानिनां सर्वेषामुत्तम इति ममाभिमत इत्यर्थः ।  
+‘आत्मसंस्थं मनः कृत्वा न किंचिदपि चिन्तयेत्’ इति ‘यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता’ इत्यादिना मनस आत्मसंस्थत्वं निवातस्थप्रदीपवन्निश्छलत्वं च योगिभिर्योगसिद्धये संपादनीयमिति श्रुत्वान्तःकरणात्मसंस्थितत्वस्थिरत्वसिद्धेरुपायजिज्ञासयार्जुन उवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+आत्मेति । हे पार्थ ! योगपदमारोढुं यः प्रवृत्तो योगी स्वयमात्मैवोपमा तद्भाव औपम्यम् , तेनात्मौपम्येन यथा मम सुखमिष्टमनिष्टं दुःखम् , तथा सर्वप्राणिनामिति सर्वत्र सर्वभूतेषु यः समं पश्यति सर्वेषां सुखमेव वाञ्छति न कस्यचिद्दुःखं स योगी परमः सर्वोत्कृष्टत्वेन मे मतः संमत इत्यर्थः ।  
+भगवदुक्तसाम्ययोगं विस्पष्टं ज्ञातुमिच्छन्नर्जुन उवाच—यो ऽयमिति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -300,6 +323,11 @@ attainment, said:
 गोनवयादिवद्भवति सम्यग्दर्शनमित्याकाङ्क्षायामेकत्वमास्थित इति स्वयमेव
 व्याख्यातम्। इदानीं तु भगवदनुवर्तिविषयतयाऽपि व्याचष्ट इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who, as it is to bimself, sees it, pleasure or pain, equal to every one, O Arjuna, he the Yogi is considered the most exalted.
+</details>
 </details>
 
 </div>
@@ -315,6 +343,57 @@ attainment, said:
 <details><summary>शङ्करनारायणः</summary>
 
 6.32 Atma-etc. 'That he finds the pleasure and pain of all on analogy of himself'. This is only a statement of characteristic mark \[of the Yogin\]; and it is not an injunction enjoining a new action.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+आत्मौपम्येन सर्वत्र समं पश्यति योर्ऽजुन ।  
+सुखं वा यदि वा दुःखं स योगी परमो मतः ॥ ३३ ॥
+
+यथोक्तेऽस्मिन् कर्मयोगे युक्तात्मा समाहितः सर्वत्र सर्वदा  
+सर्वथा अवहितचित्तो योगी आत्मानम् अद्वयचिन्मात्रैकलक्षणतया  
+उक्तस्वरूपं सर्वभूतेषु परस्परं भिन्नत्वेन अवस्थितेषु चराचरेषु  
+प्राणिषु स्थितं पश्यति, यदात्मनः सामान्यचिन्मात्रं रूपमेकं  
+तदात्मकान्येव भूतानि प्रेक्षते इत्यर्थः । तथोक्तस्वरूपे स्वात्मनि  
+सर्वभूतानि विगलितान्योन्यभेदानि पश्यति, इत्यात्मनः  
+सर्वभूतानां
+
+प्. १५०) चाभेददर्शनं प्रतिपादितमेव ।  
+अभेददर्शनप्रतिपादनपरमेतत् । यथा चैतत् सम्भवति तथा  
+प्रतिपादितमेव प्राक्, तथापि स्मृत्यर्थं पुनरुच्यते । आत्मा नामायं  
+सुखदुःखग्राह्यग्राहकमूढत्वशून्यत्वादिसकलविकल्पविरहविशु  
+द्धसम्वित्प्रकाशैकलक्षणः, तस्य संवेदितृत्वं नामाव्यभिचारी  
+गुणः । तेन यद्यत् संवेत्ति तत्तत् संवेद्यमानमेव तेन तेन रूपेण  
+आत्मानं लभते । संवेद्यमानता च निर्विकल्पावस्थापूर्विका भवति  
+। तेन यतकिञ्चित् यदा यदा यत्र येन येन प्रमात्रा संवेद्यते,  
+तत्तदद्वयानन्तचिन्मात्रस्वरूपमिति आत्मनः संवेदितुर्वेद्यानां च  
+सर्वभूतानां नास्ति वास्तवः कश्चिद्भेदः,  
+देवलमचिन्त्यपरमेश्वर्मायोद्भावितो वेद्यवेदकविकल्पः  
+सर्वमिदमन्योन्यं विभिन्नतया अवभासयति । स च  
+परमेश्वरप्रसादादुन्मिषितया विद्याख्यया दिव्यया दृशा  
+तत्त्वविद्भिस्तादृशो विभाव्यमानो यदा विगलति, तदा  
+भिन्नसेतुसागरसलिलवत् सर्वमिदमात्मतया ऐक्येनावभासते ।  
+ज्ञानकर्मसमुच्चयानुष्ठानात्मनि चास्मिन् महायोगे  
+प्रत्युदितविद्याशक्तिरेवाधिकृता इति । कर्मयोगी सर्वत्र स्थावरे जङ्गमे  
+च भूतग्रामे समदर्शनः अद्वैतात्मतत्त्वैकदर्शी इत्युक्तः । यश्च  
+आत्मा सोऽहमेवं इत्यभेदं भगवान् प्रतिपादयितुमाह- यो योगी  
+सर्वत्र भावजाते मां यथोक्तात्मतत्त्वैकरूपमुक्तया उपपत्त्या  
+पश्यति मयि च सर्वं तथैव पश्यति तस्य तत्त्वदर्शिनः अहं न  
+प्रणश्यामि नादृश्यो भवामि, सोऽपि मे स्वरूपभूतत्वात् न  
+प्रणश्यति नादृश्यत्वमापद्यते, इति कर्मयोगसिद्धस्य योगिनः  
+स्वात्मनश्च अभेदप्रतिपादनपरमेतद् भगवद्वचनम् । किञ्च यो योगी  
+सर्वत्र सर्वस्मिन् देहप्रभृति सुखं दुःखं वा अन्यं वा  
+कंचित्प्राणिधर्ममुक्तया
+
+प्. १५१) उपपत्त्या संवेद्यमानस्य संविदात्मकत्वापत्तिरूपतया  
+समं संविन्मात्रैकस्वभावं पश्यति बुध्यते । कथम् ।  
+आत्मौपम्येन आत्मानमुपमानीकृत्य स्वानुभववदित्यर्थः । स  
+सर्वथा सर्वेण केनचित् साधारणेन प्रकारेण वर्तमानोऽपि मयि  
+वर्तते मदभिन्नोऽहमेवासावित्यर्थः । स एवंविधो योगी सर्वासु  
+अवस्थासु अविलिप्तनिरुत्तरसमाधिफलास्वादो  
+दुर्वारविघ्नवृन्दानुबन्धदुःसाधयोगाङ्गानुष्ठाननिष्ठोपलभ्य्  
+असमाधिफलपूर्वोक्तयोग्यपेक्षया परमो निरुत्तरातिशययुक्तः  
+ईश्वरवत् सर्वसाम्यदशाधिरूढत्वात् जीवन्मुक्त इत्यर्थः ॥ ३०-३३ ॥
 </details>
 </details>
 
@@ -391,6 +470,16 @@ attainment, said:
 and; यदि if; वा or; दुःखम् pain; सः he; योगी Yogi; परमः highest; मतः is regarded.Commentary He sees that whatever is pleasure or pain to himself is also pleasure or pain to all other beings. He does not harm anyone.
 He is ite harmless. He wishes good to all. He is compassionate to all creatures. He has a very soft and large heart. He sees thus eality everywhere as he is endowed with the right knowlede of the Self; as he beholds the Self only everywhere; and as he is established in the unity of the Self. Therefore he is considered as the highest among all Yogis.
 (Cf.VI.47)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who by comparison with himself looks upon the pleasure and pain in all creatures as similar—that Yogi, O Arjuna, is considered the best.
+</details>
+
+<details><summary>Telang</summary>
+
+That devotee, O Arguna! is deemed to be the best, who looks alike on pleasure or pain, whatever it may be, in all (creatures), comparing. all with his own (pleasure or pain).
 </details>
 </details>
 

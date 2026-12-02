@@ -62,6 +62,15 @@ _ब्राह्मणीने कहा—_ पुत्रो! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+
+"The Gandharva said, 'Vasishtha after this, continued the narration saying, 'Hearing these words of the Pitris, Aurva, O child, replied unto them to this effect:
+
+'Ye Pitris, the vow I have made from anger for the destruction of all the worlds, must not go in vain. I cannot consent to be one whose anger and vows are futile. Like fire consuming dry woods, this rage of mine will certainly consume me if I do not accomplish my vow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन चक्षूंषि वस्ताता व्यक्तं कोपान्महात्मना।  
@@ -107,6 +116,11 @@ _ब्राह्मणीने कहा—_ पुत्रो! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man that represseth his wrath that hath been excited by (adequate) cause, becometh incapable of duly compassing the three ends of life (viz., religion, profit and pleasure). The wrath that kings desirous of subjugating the whole earth exhibit, is not without its uses. It serveth to restrain the wicked and to protect the honest. While lying unborn within my mother's thigh, I heard the doleful cries of my mother and other women of the Bhrigu race who were then being exterminated by the Kshatriyas. Ye Pitris, when those wretches of Kshatriyas began to exterminate the Bhrigus together with unborn children of their race, it was then that wrath filled my soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षडङ्गश्चाखिलो वेद इमं गर्भस्थमेव ह।  
@@ -146,6 +160,11 @@ _ब्राह्मणीने कहा—_ पुत्रो! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My mother and the other women of our race, each in an advanced state of pregnancy, and my father, while terribly alarmed, found not in all the worlds a single protector.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +222,11 @@ _वसिष्ठजी कहते हैं—_ पराशर! ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then when the Bhrigu women found not a single protector, my mother held me in one of her thighs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेनैव च विख्यातो नाम्ना लोकेषु सत्तमः।  
@@ -254,6 +278,11 @@ _वसिष्ठजी कहते हैं—_ पराशर! ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If there be a punisher of crimes in the worlds no one in all the worlds would dare commit a crime; if he findeth not a punisher, the number of sinners becometh large.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चक्रे तात लोकानां विनाशाय महामनाः।  
@@ -269,6 +298,11 @@ _वसिष्ठजी कहते हैं—_ पराशर! ब्र�
 
 आत्मनो मनः सर्वेषाम् अपचितिं कर्तुं प्रवणम् उन्मुखम् इच्छन्स्वमनोपचितिं कर्तुं योजयतीत्यर्थः ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मनप्रवणमात्मन इत्यत्र आत्मनः परमात्मनः मने मनने प्रवणं नम्रं ॥ इति पूर्वेणान्वयः । ‘मनु अवबोधने’ इति धातोः पचाद्यचि कृते ॥ मन मननम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -278,6 +312,11 @@ _वसिष्ठजी कहते हैं—_ पराशर! ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man who having the power to prevent or punish sin doth not do so knowing that a sin hath been committed, is himself defiled by that sin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +344,11 @@ _वसिष्ठजी कहते हैं—_ पराशर! ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When kings and others, capable of protecting my fathers, protect them not, postponing that duty preferring the pleasures of life, I have just cause to be enraged with them. I am the lord of the creation, capable of punishing its iniquity. I am incapable of obeying your command.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तापयामास ताल्ँलोकान् सदेवासुरमानुषान् ।  
@@ -331,6 +375,11 @@ _वसिष्ठजी कहते हैं—_ पराशर! ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Capable of punishing this crime, if I abstain from so doing, men will once more have to undergo a similar persecution. The fire of my wrath too that is ready to consume the worlds, if repressed, will certainly consume by its own energy my own self.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं पितरस्तात विज्ञाय कुलनन्दनम्।  
@@ -340,6 +389,11 @@ _वसिष्ठजी कहते हैं—_ पराशर! ब्र�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तात! तदनन्तर सभी पितरोंने अपने कुलका आनन्द बढ़ानेवाले और्व मुनिका वह निश्चय जानकर पितृलोकसे आकर यह बात कही॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+राजभिश्चेतरैश्चैव यदि वै पितरो मम । शक्तैर्न शङ्कितास्त्रातुमिष्टमद्येह जीवितम् इत्यत्र मे पितरः शक्तै राजभिरितरैर्वा त्रातुं यदि न शङ्किताः शङ्काविषया न भवन्ति, किन्तु निश्शङ्कं रक्षिता एव भवन्ति तर्हि इह लोके मम जीवितमिष्टम्; अन्यथा नेष्टमिति भावः ।
 </details>
 </details>
 
@@ -355,6 +409,11 @@ _वसिष्ठजी कहते हैं—_ पराशर! ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye masters, I know that ye ever seek the good of the worlds: direct me, therefore, as to what may benefit both myself and the worlds.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +445,11 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 
 तात! यह न समझना कि जिस समय क्षत्रियलोग हमारी हिंसा कर रहे थे, उस समय शुद्ध अन्तःकरणवाले हम भृगुवंशी ब्राह्मणोंने असमर्थ होनेके कारण अपने कुलके वधको चुपचाप सह लिया॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नानीशैर्हि तदा तात इत्यत्र अनीशाः असमर्थाः न भवन्तीति नानीशाः तैः अतिसमर्थैरित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -395,6 +459,11 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vasishtha continued, 'The Pitris replied saying, O, throw this fire that is born of thy wrath and that desireth to consume the worlds, into the waters. That will do thee good. The worlds, indeed, are all dependent on water (as their elementary cause).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +480,11 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 
 विप्रकृष्टेन अतिदूरगेन बहुना क्षत्रियैर्निमित्तमात्रैः ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आयुषा हि प्रकृष्टेन यदा नः खेद आविशत् । तदाऽस्माभिर्वधो घोरः क्षत्रियैरीप्सितः स्वयम् इत्यत्र यदा प्रकृष्टेन मृत्युना प्रकर्षादा ॥ युषा आयुषा कारणेन नः अस्मान् खेदः धनाभावनिइमित्तकदुःखं ॥ विशत् । आयुःक्षयकाले निराशानामप्यस्माकं धनाभावनिइमित्तकदुःखाशङ्काशा जातेति भावः । तस्मादस्माभिर्निमित्तैः अस्मदर्थमिति ॥ यावत् । क्षत्रियैः स्वयं स्वकरेणैव अत एव घोरः वधः ईप्सितः । सधनान्समूहां हत्वा अस्मद्धनमाहराम इति बुद्धिजर्तिआतेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -420,6 +494,11 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Every juicy substance containeth water, indeed the whole universe is made of water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +515,11 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 
 निखातं यच्च वै वित्तं केनचिद्गृगुवेश्मनि।  
 वैरायैव तदा न्यस्तं क्षत्रियान्कोपयिष्णुभिः॥१७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+निखातं यच्च वै वित्तम् इत्यत्र निखातं सत् चिराय न्यस्तमिति सम्बन्धः ।
 </details>
 </details>
 
@@ -477,6 +561,14 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 
 तात! जब मौत हमें अपने अंकमें न ले सकी, तब हमलोगोंने सर्वसम्मतिसे यह उपाय ढूँढ़ निकाला था॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यदा हि मृत्युरायाति न शक्नोति च सर्वश इत्यत्र यदा मृत्युरायाति तदा सर्वशः सर्वो जनः न शक्नोति मृत्युदत्तां बुद्धिमंत्यतुं न शक्नोतीत्यर्थः ।  
+उपायस्तात धर्मत इत्यत्र धर्मतः मृत्युरुपयमात् तत्प्रेरणयेत्यर्थः । अयमुपायः धननिक्षेपाख्योपायः दृष्टः । अन्यथा ऽआत्महा तु पुनस्तात न लोकान् लभते शुभान्ऽ इत्युत्तरार्धविरोधः ।
+
+न चैव सामरा लोका भविष्यन्ति पराभवम् इत्यत्र ऽभू प्राप्तौऽ इति धातोः पराभवं न भविष्यन्ति न प्राप्स्यन्तीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -486,6 +578,13 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O thou best of Brahmanas, cast thou this fire of thy wrath into the waters. If, therefore, thou desirest it, O Brahmana, let this fire born of thy wrath abide in the great ocean, consuming the waters thereof, for it hath been said that the worlds are made of water. In this way, O thou sinless one, thy word will be rendered true, and the worlds with the gods will not be destroyed.'
+
+"Vasishtha continued, 'Then, O child, Aurva cast the fire of his wrath into the abode of Varuna. And that fire which consumeth the waters of the great ocean, became like unto a large horse's head which persons conversant with the Vedas call by the name of Vadavamukha. And emitting itself from that mouth it consumeth the waters of the mighty ocean. Blest be thou! It behoveth not thee, therefore, to destroy the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +607,12 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 
 आत्महेति । एतेन भृगुपतनादिना मरणं ब्राह्मणेतरविषयं दर्शितम् ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततोऽस्माभिः समीक्ष्यैवमात्मनाऽऽत्मा विनाशित इत्यत्र ततः  
+कारणात् अस्माभिरेव आत्मना स्वप्रयत्नेन आत्मा देहो विनाशितः । एवं इत्थं समीक्ष्य पापान्मनो नियच्छेत्युत्तरेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -517,6 +622,11 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou Parasara, who art acquainted with the higher regions, thou foremost of wise men!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,6 +672,11 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 मावधीरिति । क्षत्रियान् तदनियन्तृत्वेनानपराधिनः । सप्तलोकान् भूरादींश्च मा वधीः किं तु तपःसम्भृतं तेजो दूषयन्तं क्रोधं जहि । पाठान्तरमुपेक्ष्यम् ॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न हि निःक्षत्रिया इत्यत्र निःक्षत्रियाः राजरूपक्षत्रियरहिता इत्यर्थः । दूषयन्ति च नस्तेज इत्यत्र क्षत्रियाभावे चोरराक्षसादिभिराक्रम्यमाणा लोकाः नः तेजः तपस्सामर्थ्यं धिगिति दूषयन्तीति भावः । ॥ इति त्रिंशदधिकशततमोऽध्यायः ॥
 </details>
 </details>
 

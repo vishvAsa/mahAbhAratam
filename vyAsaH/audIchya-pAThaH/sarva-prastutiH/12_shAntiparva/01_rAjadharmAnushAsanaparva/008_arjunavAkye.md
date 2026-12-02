@@ -31,6 +31,11 @@ title_full = "008 अर्जुनका युधिष्ठिरके म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Like a person unwilling to forgive an insult, Arjuna of keen speech and prowess, and possessed of energy, betraying great fierceness and licking the Corners of his mouth, said these words of grave import, smiling the while: 'Oh, how painful, how distressing! I grieve to see this great agitation of thy heart, since having achieved such a superhuman feat, thou art bent upon forsaking this great prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथार्जुन उवाचेदमधिक्षिप्त इवाक्षमी ।  
@@ -72,6 +77,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having slain thy foes, and having acquired the sovereignty of the earth which has been won through observance of the duties of thy own order, why shouldst thou abandon everything through fickleness of heart? Where on earth hath a eunuch or a person of procrastination ever acquired sovereignty?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो दुःखमहो कृच्छ्रमहो वैक्लव्यमुत्तमम्।  
@@ -96,6 +106,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why then didst thou, insensate with rage, slay all the kings of the earth? He that would live by mendicancy, cannot, by any act of his, enjoy the good things of the earth. Divested of prosperity and without resources, he can never win fame on earth or acquire sons and animals. If, O king, abandoning this swelling kingdom, thou livest in the observance of the wretched mode of life led by a mendicant, what will the world say of thee?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +163,13 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why dost thou say that abandoning all the good things of the earth, divested of prosperity, and reft of resources, thou wilt lead a life of mendicancy like a vulgar person? Thou art born in this race of kings.
+
+Having won by conquest the whole earth, wishest thou from folly to live in the woods after abandoning everything of virtue and profit?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो ह्याजिजीविषेद् भैक्ष्यं कर्मणा नैव कस्यचित्।  
@@ -199,6 +221,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou retirest into the woods, in thy absence, dishonest men will destroy sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वारम्भान् समुत्सृज्य हतस्वस्तिरकिंचनः ।  
@@ -244,6 +271,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That sin will certainly pollute thee. King Nahusha, having done many wicked acts in a state of poverty, cried fie on that state and said that poverty is for recluses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदीमानि हवींषीह विमथिष्यन्त्यसाधवः ।  
@@ -274,6 +306,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Making no provision for the morrow is a practice that suits Rishis. Thou knowest this well. That, however, which has been called the religion of royalty depends entirely on wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +362,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One who robs another of wealth, robs him of his religion as well. Who amongst us, therefore, O king, would forgive an act of spoliation that is practised on us?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मं संहरते तस्य धनं हरति यस्य सः।  
@@ -355,6 +397,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is seen that a poor man, even when he stands near, is accused falsely.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +448,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Poverty is a state of sinfulness. It behoveth thee not to applaud poverty, therefore. The man that is fallen, O king, grieveth, as also he that is poor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थेभ्यो हि विवृद्धेभ्यः सम्भृतेभ्यस्ततस्ततः।  
@@ -420,6 +472,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not see the difference between a fallen man and a poor man.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +502,13 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All kinds of meritorious acts flow from the possession of great wealth like a mountain. From wealth spring all religious acts, all pleasures, and heaven itself, O king! Without wealth, a man cannot find the very means of sustaining his life. The acts of a person who, possessed of little intelligence, suffers himself to be divested of wealth, are all dried up like shallow streams in the summer season. He that has wealth has friends. He that has wealth has kinsmen.
+
+He that has wealth is regarded as a true man in the world. He that has wealth is regarded as a learned man. If a person who hath no wealth desires to achieve a particular purpose, he meets with failure. Wealth brings about accessions of wealth, like elephants capturing (wild) elephants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +556,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Religious acts, pleasures, joy, courage, wrath, learning, and sense of dignity, all these proceed from wealth, O king! From wealth one acquires family honour. From wealth, one's religious merit increases. He that is without wealth hath neither this world, nor the next, O best of men! The man that hath no wealth succeeds not in performing religious acts, for these latter spring from wealth, like rivers from a mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधनेनार्थकामेन नार्थः शक्यो विधित्सितुम्।  
@@ -532,6 +601,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that is lean in respect of (his possession of) steeds and kine and servants and guests, is truly lean and not he whose limbs alone are so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनात् कुलं प्रभवति धनाद् धर्मः प्रवर्धते।  
@@ -551,6 +625,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Judge truly, O king, and look at the conduct of the gods and the Danavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +681,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, do the gods ever wish for anything else than the slaughter of their kinsmen (the Asuras)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -667,6 +751,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the appropriation of wealth belonging to others be not regarded as righteous, how, O monarch, will kings practise virtue on this earth?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोहाद् देवैरवाप्तानि दिवि स्थानानि सर्वशः।  
@@ -688,6 +777,13 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Learned men have, in the Vedas, laid down this conclusion. The learned have laid it down that kings should live, reciting every day the three Vedas, seeking to acquire wealth, and carefully performing sacrifices with the wealth thus acquired. The gods, through internecine quarrels, have obtained footing in heaven.
+
+When, the very gods have won their prosperity through internecine quarrels, what fault can there be in such quarrels? The gods, thou seest, act in this way. The eternal precepts of the Vedas also sanction it. To learn, teach, sacrifice, and assist at other's sacrifices,--these are our principal duties. The wealth that kings take from others becomes the means of their prosperity. We never see wealth that has been earned without doing some injury to others. It is even thus that kings conquer this world. Having conquered, they call that wealth theirs, just as sons speak of the wealth of their sires as their own. The royal sages that have gone to heaven have declared this to be the duty of kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +819,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like water flowing on every direction from a swollen ocean, that wealth runs on every direction from the treasuries of kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -784,6 +885,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This earth formerly belonged to king Dilipa, Nahusha, Amvarisha, and Mandhatri. She now belongs to thee! A great sacrifice, therefore, with profuse presents of every kind and requiring a vast heap of the earth's produce, awaits thee. If thou dost not perform that sacrifice, O king, then the sins of this kingdom shall all be thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीदियं दिलीपस्य नृगस्य नहुषस्य च ॥ ३३ ॥  
@@ -813,6 +919,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those subjects whose king performs a horse-sacrifice with profuse presents, become all cleansed and sanctified by beholding the ablutions at the end of the sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -846,6 +957,13 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Mahadeva himself, of universal form, in a great sacrifice requiring libations of all kinds of flesh, poured all creatures as sacrificial libations and then his own self.
+
+Eternal is this auspicious path. Its fruits are never destroyed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वरूपो महादेवः सर्वमेधे महामखे।  
@@ -877,6 +995,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the great path called Dasaratha. Abandoning it, O king, to what other path wouldst thou betake thyself?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

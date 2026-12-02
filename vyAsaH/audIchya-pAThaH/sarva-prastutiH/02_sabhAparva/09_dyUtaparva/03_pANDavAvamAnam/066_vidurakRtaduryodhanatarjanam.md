@@ -35,6 +35,11 @@ title_full = "066 विदुरका दुर्योधनको फटक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duryodhana said,--'Come, Kshatta, bring hither Draupadi the dear and loved wife of the Pandavas. Let her sweep the chambers, force her thereto, and let the unfortunate one stay where our serving-women are.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एहि क्षत्तर्द्रौपदीमानयस्व  
@@ -69,6 +74,11 @@ _दुर्योधन बोला—_ विदुर! यहाँ आओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vidura said,--'Dost thou not know, O wretch, that by uttering such harsh words thou art tying thyself with cords? Dost thou not understand that thou art hanging on the edge of a precipice? Dost thou not know that being a deer thou provokest so many tigers to rage?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्विभाषं भाषितं त्वादृशेन  
@@ -93,6 +103,11 @@ _विदुर बोले—_ ओ मूर्ख! तेरे-जैसे
 
 दुर्विभाषं दुर्विकल्पम् ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दुर्विभाव्यम् इत्यत्र देवमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -102,6 +117,11 @@ _विदुर बोले—_ ओ मूर्ख! तेरे-जैसे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Snakes of deadly venom, provoked to ire, are on thy head! Wretch, do not further provoke them lest thou goest to the region of Yama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +142,11 @@ _विदुर बोले—_ ओ मूर्ख! तेरे-जैसे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In my judgement, slavery does not attach to Krishna, in as much as she was staked by the King after he had lost himself and ceased to be his own master.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +175,11 @@ _विदुर बोले—_ ओ मूर्ख! तेरे-जैसे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the bamboo that beareth fruit only when it is about to die, the son of Dhritarashtra winneth this treasure at play. Intoxicated, he perceiveth nor in these his last moments that dice bring about enmity and frightful terrors. No man should utter harsh speeches and pierce the hearts of the others. No man should subjugate his enemies by dice and such other foul means. No one should utter such words as are disapproved by the Vedas and lead to hell and annoy others. Some one uttereth from his lips words that are harsh. Stung by them another burneth day and night. These words pierce the very heart of another. The learned, therefore, should never utter them, pointing them at others. A goat had once swallowed a hook, and when it was pierced with it, the hunter placing the head of the animal on the ground tore its throat frightfully in drawing it out. Therefore, O Duryodhana, swallow not the wealth of the Pandavas. Make them not thy enemies. The sons of Pritha never use words such as these.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +239,11 @@ _विदुर बोले—_ ओ मूर्ख! तेरे-जैसे
 
 अरुन्तुदः मर्मभेदी । नृशंसवादी परुषवादी। हीनतः नीचेन कर्मणा द्यूतादिना। परं शत्रुम् अभ्याददीतं वशे कुर्वीत । उषतीं दाहिकाम् । रुशतीमिति पाठे अकल्याणीम् । पापलोक्यां नरकावहाम् ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नारन्तुदः स्यात् इत्यत्र १‘अरन्तुदं तु मर्मस्पृक्’ इत्यभिधानात् अरन्तुदो मर्मस्पर्शी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -267,6 +302,11 @@ _विदुर बोले—_ ओ मूर्ख! तेरे-जैसे
 
 अजो हि शस्त्रमगिलत्किलैक इति । इयं कथा वनैकचरप्रसिद्धा । एकोऽजः शस्त्रमगिलत् गिलितुमारब्धस्ततस्तदशक्नुवन् भूमौ आस्यं निपात्य पद्भ्यामुच्चाल्य भोक्तुमारब्धः ततस्तस्मिन्नुच्चलिते सति शिरसा सह स्वस्य कण्ठस्य निकृन्तनं प्राप्य ममार । तद्वत्त्वमपि पाण्डवैर्वैरशस्त्रेण स्वहननं मा कृथा इति प्राञ्चः । कश्चित्किल मत्स्यघाती बडिशं धान्यपिष्ठेनोपलिप्य यावज्जलाशये पातयति तावद्गृहच्छागेन चापलात्तत्सपिष्टमेव गिलितम् । तन्निष्कासने विदीर्णकण्ठच्छागो ममा..याख्यायिकात्र दृष्टान्तार्थमुक्ता । पदयोजना तु एकः अजः घोरं शस्त्रं बडिशम् अगिलत् गिलितवान् । कुतोऽस्य घोरत्वं तत्राह । अस्य अजस्य शिरसा सह भूमौ शस्त्रे विपन्ने विशेषेण प्राप्ते सति स्वस्य कण्ठस्य निकृन्तनं कर्तनं छेदहेतुः यतोऽभवदित्यन्वयः । अजकण्ठस्थं शस्त्रं सूत्रेणाकृष्यमाणं ताच्छरसा सहैव तद्देहाद्विभक्तमभूदित्यर्थः । पद्भिरपास्य भूमिमिति पाठे तु शस्त्रे विपन्ने पद्भिर्भूमिमपास्य कण्ठस्य कृन्तनं छेदनम् आपेत्याध्याहृत्य योज्यम् । अयं भावः । पशुकण्ठान्निष्कास्यमाणे बडिशे पशुरेव अन्तरिक्षस्थोऽभवन्न तु ततो बडिशं वियुज्यते ततश्च पशोर्मरणनिश्चयाद्बडिशार्थी तस्य कण्ठच्छेदं कृतवानिति । एवं बडिशस्थानीयां द्रौपदीं स्पृशन् छाग इव त्वमपि नङ्क्ष्यसीति भावः ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अजो हि शस्त्रम् इत्यत्र अजः परमात्मा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -278,6 +318,11 @@ _विदुर बोले—_ ओ मूर्ख! तेरे-जैसे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is only low men that are like dogs who use harsh words towards all classes of people, viz., those that have retired to the woods, those leading domestic lives, those employed in ascetic devotions and those that are of great learning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +341,11 @@ _विदुर बोले—_ ओ मूर्ख! तेरे-जैसे
 
 पार्थाः न किञ्चिद्वदन्ति । श्वनरास्तु न किञ्चिद्वदन्ति । अन्यद्दुर्वाक्यादिति शेषः । वनेचरं वानप्रस्थम् । भषन्ति हैवं श्वनराः शुनकतुल्याः नराः आपत्सु धीरानुद्दिश्य भषन्ति । धीरास्तु धीरत्वादेव तन्न गणयन्तीत्यपि पाण्डवान्प्रत्यापयतीति ध्वनिः ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भषन्ति ये वै श्वनराः सदैव इत्यत्र ये पापं ईड्यं सदैव भषन्ति, ते श्वनराः श्वानश्च ते नराश्चेति नराकाराः श्वान इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -307,6 +357,11 @@ _विदुर बोले—_ ओ मूर्ख! तेरे-जैसे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas! the son of Dhritarashtra knoweth not that dishonesty is one of the frightful doors of hell. Alas! many of the Kurus with Dussasana amongst them have followed him in the path of dishonesty in the matter of this play at dice. Even gourds may sink and stones may float, and boats also may always sink in water, still this foolish king, the son of Dhritarashtra, listeneth not to my words that are even as regimen unto him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +385,12 @@ _विदुर बोले—_ ओ मूर्ख! तेरे-जैसे
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 द्यूतोदये द्यूतकृते उत्कर्षे ॥१०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तमभ्येत्येतार इत्यत्र तं द्वारसमूहं अभ्येत्येतारः अतिक्रम्य गन्तारः बहवः कुरवः सन्ति ।  
+तेषां कुरूणां सर्वहरः सर्वान् हरतीति सर्वहरः । सुदारुणः विनाशः । अनेन दुर्योधनेन सम्पादित इति योग्यक्रियया सम्बन्धः ।
 </details>
 </details>
 
@@ -371,6 +432,11 @@ _विदुर बोले—_ ओ मूर्ख! तेरे-जैसे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, he will be the cause of the destruction of the Kurus. When the words of wisdom spoken by friends and which are even as fit regimen are not listened to, but on the other hand temptation is on the increase, a frightful and universal destruction is sure to overtake all the Kurus."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

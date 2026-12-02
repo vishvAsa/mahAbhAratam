@@ -42,6 +42,11 @@ title = "27 यावत्सञ्जायते"
 
 13.27 Whatever being is born, whether it be movable or stationary, it is born only from the mutual combination of the Ksetra and Ksetrajna. The sense is that it is born only from this combination, i.e., is born as a compound of the two and never in their separateness.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'He sees, indeed, who sees alike in all beings the abiding lord transcendant; the undecaying amid the decaying.'footnote{Vish: Pur: VI-7-58: 'Pradhānādi viśeshāntam etc.'}
+</details>
 </details>
 
 </div>
@@ -217,6 +222,7 @@ in other words:
 स्वप्नादिवदित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २७</summary>
 
 यावदिति। अत्रेति। अस्मिन्नध्याय इत्यर्थः। ‘क्षेत्रज्ञं चापि मां विद्धी’ति, क्षेत्रज्ञेश्वरैकत्वविषयं ज्ञानं ‘यज्ज्ञात्वाऽमृतमश्नुते’ इति मोक्षसाधनमित्युक्तम्। कस्माद्धेतोस्तज्ज्ञानं मोक्षसाधनमिति शङ्कायां तद्धेतुप्रदर्शनार्थमयं यावदिति श्लोक आरभ्यते। स्थावरजङ्गमं यावत्किञ्चित् सत्त्वं सञ्जायते तत् क्षेत्रक्षेत्रज्ञसंयोगाज्जायत इति विद्धि। यावच्छब्दस्य यदित्यर्थः। किंविशेषेणेति। कीदृशं तद् वस्त्वित्यर्थः। कश्चासौ विशेषः किंविशेषः, तेन युक्तं सत्त्वमित्यक्षरार्थः। स्थावरं तरुगुल्मादिकं, जङ्गमं पशुपक्ष्यादिकं च चेतनजातमित्यर्थः। अचेतनजातं तु मृत्पाषाणादिकं क्षेत्रमेवेति भावः। 
@@ -261,6 +267,23 @@ in other words:
 
 [[७१५]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He sees, who sees the Supreme Lord, remaining the same in all beings, the undying in the dying.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यावदिति । स्थावरजंगमं स्थावररूपं जंगमरूपं यावद्यावत्परिमाणकं यत्किंचित् यद्यत्सत्त्वं प्राणि संजायते त्रिलोक्यां समुत्पद्यते तत्सर्वं क्षेत्रक्षेत्रज्ञसंयोगात् क्षेत्रक्षेत्रज्ञयोः संयोगात्संबन्धादेव संजायते । यत्किंचिदित्यविशेषग्रहणं देवमनुष्यादिषु सर्वत्रापि जनेः साधारणत्वसूचनार्थम् । क्षेत्रक्षेत्रज्ञयोः प्रकृतिपुरुषयोः संबन्धे सत्येव प्राणिजातं सर्वं समुत्पद्यते । जननादिदुःखमपरिच्छिन्नमनुभुङ्क्ते नान्यथेति विद्धि विजानीहि त्वं भरतर्षभ । प्रकृतिपुरुषयोः संबन्धे सत्येवाविद्यास्मितादयो विजृम्भन्ते जन्मादिदुःखहेतवस्ततः कर्माणि च जन्मबीजानि नासत्यतस्तयोः संबन्धः प्रयत्नेन तत्त्वज्ञैर्मोक्षसुखेच्छुभिर्यतिभिः परिहर्तव्य इत्यर्थः । ननु प्रकृतिपुरुषयोः संबन्धः को यस्मिन् सति पुंसः संसारो यदभावे तदभाव इति चेदुच्यते । न तयोः परस्परावयवसंश्लेषकनिबन्धनः संयोगः संभवति सावयवनिरवयवयोः संयोगायोगात् निष्कलं निष्क्रियमिति पुरुषस्यात्मनो निरवयवत्वश्रवणात् । ननु निरवयवस्याप्याकाशस्य विभुत्वसिद्धये सर्वमूर्तद्रव्यसंयोगित्वं विभुत्वमिति सर्वमूर्तद्रव्यैः संयोगोऽङ्गीकृत एवेति चेत्तथात्वे त्वाकाशस्य सावयवत्वं वर्षवाय्वग्न्यादिसंयोगात् छेदशोषप्लोषाद्यनर्थश्च स्यादनित्यत्वं च सूक्ष्मत्वात्स्थूलैर्न संयुज्यत इति चेन्न । जलादीनां सूक्ष्मावयवैः सूक्ष्मस्यापि संयोगश्चोक्तानर्थश्च स्यात्ततो मूर्तद्रव्यसंयोगित्वकल्पनं भ्रम एव । किंतु निरवयवस्याकाशस्य सर्वमूर्तद्रव्यव्यापकत्वस्यैव तत्संयोगित्वव्यपदेशो न तु साक्षादवयवसंश्लेषित्त्वस्य निरवयवत्वेनाकाशस्य तदसम्भवात्तद्वत् क्षेत्रज्ञस्यापि क्षेत्रेण संयोगो न संभवति । नापि समवायश्च । तयोरयुतसिद्धत्वाभावात् । उभयोरप्यसंभवे संबन्धान्तराभावात् । तर्हि कः संबन्ध इत्यत्रोच्यते । युष्मदस्मत्पदप्रत्ययार्थयोर्विषयविषयिणोरन्योन्यविरुद्धस्वभावयोः प्रकृतिपुरुषयोर्विपरीतगृहीतयोरन्योन्यस्मिन्नन्योन्यधर्माध्यासलक्षणस्तद्विवेकज्ञानाभावैकनिबन्धनः संबन्धः । शुक्तिरजतयोरिव संभवत्यनादिसंस्कारजन्यस्तत्स्वरूपाज्ञानमूलको मिथ्याज्ञानलक्षणः सोयमेव पुंसः संसारकारणं तन्निवृत्तिकारणं तयोः स्वरूपविवेचनमेव तदुच्यते । घटतद्द्रष्ट्रोरिव विषयविषयिणोः प्रकृतिपुरुषयोरन्योन्यविलक्षणयोः स्वरूपं ज्ञेयत्वज्ञातृत्वाभ्यां प्रकाश्यप्रकाशकत्वाभ्यां विकारित्वाविकारित्वाभ्यामनित्यत्वनित्यत्वाभ्यां सावयवत्वनिरवयवत्वाभ्यामनेकत्वैकत्वाभ्यां च परस्परविलक्षणमिदं शरीरं क्षेत्रम् । एतद्यो वेत्ति स क्षेत्रज्ञ इति ‘सर्वेन्द्रियगुणाभासं सर्वन्द्रियविवर्जितम्’ इति ‘ज्योतिषामपि तज्ज्योतिः’ इति ‘तमसः परम्’ इति ज्ञानमिति ‘हृदि सर्वस्य धिष्ठितम्’ इत्युक्तरीत्या क्षेत्रज्ञः क्षेत्राद्भिन्नः ज्ञातृत्वादृष्टज्ञातृवदित्यादियुक्तिभिर्विविच्य तिलतन्दुलवद्विभज्य क्षेत्राद्विभक्तं क्षेत्रज्ञं चिदेकरसमयमहमिति स्वात्मना विज्ञाय ततः प्रकृतिं ‘न सत्तन्नासदुच्यते’ इत्युक्तरीत्यात्मनि प्रविलाप्य पुनराभासरूपायाः प्रकृतेस्तद्धर्मतत्कर्मणां चाहारदौ संश्लेषो यथा न स्यात्तथा सदात्मनिष्ठायामेव तिष्ठतो ब्रह्मविद्यतेः पुनरविद्यास्मितादयो दुःखहेतवस्तत्कार्याणि च कर्माण्यपि जन्मबीजानि न संभवन्ति । विदेहमुक्तिश्च करस्था भवत्यतः क्षेत्रक्षेत्रज्ञयोः संयोगो यथा न स्यात्तथा ब्रह्मविद्भिर्ब्रह्मनिष्ठयैव स्थातव्यमिति सूचयितुं क्षेत्रक्षेत्रज्ञयोः संयोग एव विदामप्यविदां च सर्वेषां जन्मादिदुःखकारणमित्युच्यते जगद्गुरुणा । यावत्संजायते किंचिदित्यादिना तस्मात्सर्वदा सदात्मना स्थातव्यमिति सिद्धम् ।  
+कृतमपि क्षेत्रक्षेत्रज्ञयोर्विवेचनं पुनरपि तद्विवेकदार्थ्यार्थं तत्तन्नियतविशेषणैः कुर्वन्नेवं विविक्तमात्मानं यः साक्षाद्विजानाति स यतिरेव जीवन्मुक्त इति सूचयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यावदिति । हे भरतर्षभ ! यावत्स्थावरजङ्गमं यत्किंचित्सत्त्वं प्राणिजातं संजायते उत्पद्यते तत्सर्वं तमःप्रकाशवत् विरुद्धस्वभावयोः क्षेत्रक्षेत्रज्ञयोरितरेतराध्यासरूपसंयोगसंबन्धात् क्षेत्रक्षेत्रज्ञसंयोगात् जातमिति विद्धि । क्षेत्रक्षेत्रज्ञयाथात्म्यापरिज्ञानात् जन्मादिः संसारो ऽविरलतापद्ं भजतीति विजानीहीत्यर्थः ।  
+क्षेत्रक्षेत्रज्ञयाथात्म्याज्ञानप्रभवसंसारनिवर्तकं तद्याथात्म्यज्ञानमुक्तमपि तस्यातिसूक्ष्मत्वेन दुर्विज्ञेयत्वादधिकारिभेदानुग्रहार्थं पुनः शब्दान्तरेण स्फुटयति-
+</details>
 </details>
 
 </div>
@@ -282,6 +305,11 @@ in other words:
 साम्यग्रहणम्; तच्च प्रकृतिपुरुषधर्मकथनं यादृगिति प्रतिज्ञातेऽन्तर्भवति
 ईश्वरधर्मकथनं च यत्प्रभाव इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He sees (the truth) who sees the Supreme Ruler standing in all beings to be the same, and sees Him within the perishing to be unperishing.
+</details>
 </details>
 
 </div>
@@ -297,6 +325,19 @@ in other words:
 <details><summary>शङ्करनारायणः</summary>
 
 13.27 Yavat etc. Whatever is a thing, whether moving or unmoving - all this is born not as something altogether different from the Field and the Field-sensitizer. Therefore -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यावत् संभवति किञ्चित् सत्त्वं स्थावरजङ्गमम् ।  
+क्षेत्रक्षेत्रज्ञसंयोगात् तद्विद्धि भरतर्षभ ॥ २६ ॥
+
+यावत् यत्परिमाणमपरिसंख्येयं किञ्चित् सत्त्वं  
+केनचिद्भेदेन युक्तं प्राणिजातं संभवति विद्यते तत् सर्वं क्षेत्रस्य  
+शरीरभावेन परिणतायाः प्रकृतेस्तथा क्षेत्रज्ञस्य  
+नानाशरीरित्वाभिमानेन व्यवस्थितस्य आत्मनः  
+संयोगादनादिप्रबन्धप्रवृत्तादन्योन्यसंबन्धात् हेतोः विद्धि  
+विजानीहि । किमुक्तं भवति ।
 </details>
 </details>
 
@@ -378,6 +419,16 @@ from the union between the field and the knower of the field; तत् that;
 remember that whatever is born; unmoving or moving; know thou that to be done to the union between the body and the Self.The knower of the field is like the ether without parts. Therefore; there cannot be a union of the field and the knower of the field through contact of each others parts like the contact of the drum and the stick or a rope and a vessel.
 There cannot be the inseparable connection between them like the connection that exists between the head and the neck; or the arm and the shoulder; because the field and its knower are not related to each other as cause and effect.Then; what sort of union is there between the field and its knower It is of the nature of mutual superimposition or illusion. This consists in confounding the one with the other as well as their attributes; like the union of a rope with a snake; and motherofpearl with silver; on account of lack of discrimination of their real nature. The attributes of the Self are transferred to the body and vice versa. The insentient body is mistaken for the sentient Self. The activities of the body or Nature are transferred to the silent;
 actionless Self. This sort of illusion or superimposition will disappear when one attains knowledge of the Self; when he is able to separate the field from the knower like the reed from the Munja grass; when he realises that Brahman which is free from all limiting adjuncts is his own immortal Self; and that the field is a mere appearance like the snake in the rope; silver in motherofpearl; an imaginary city in the sky; and is like an object seen in a dream or like the horses; places and forests projected by ajuggler. A sage who has the knowledge of the Self is not born again.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who sees the supreme Lord abiding equally in all beings, the imperishable amidst the perishable—he sees indeed.
+</details>
+
+<details><summary>Telang</summary>
+
+Whatever thing movable or immovable comes into existence, know that to be from the connexion of Kshetra and Kshetragña, O chief of the descendants of Bharata!
 </details>
 </details>
 

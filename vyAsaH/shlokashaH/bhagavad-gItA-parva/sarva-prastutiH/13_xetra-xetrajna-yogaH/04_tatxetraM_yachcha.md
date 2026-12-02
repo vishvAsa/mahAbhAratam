@@ -42,6 +42,11 @@ title = "04 तत्क्षेत्रं यच्च"
 'like', namely, what things depend on it; what its 'modifications' are,
 namely, what its transformations are; what the 'purpose' is for which it has been originated; 'what it is,' namely, what its true nature is; 'who it is,' namely, who the individual self is and what Its nature is like; what Its 'powers', are, namely, what powers It possesses. All this, briefly learn from Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'What by Rishis is variously sung, and distinctly by various (Veda-) Chants ; also by Brahma-sūtra passages, full of reasoning and certitude.'
+</details>
 </details>
 
 </div>
@@ -142,6 +147,7 @@ is intended to be taught:
 मे मम वचनाच्छृणु। श्रुत्वावधारयेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 तदिति श्लोकमवतारयति— इदमिति। व्याचिख्यासितस्य ह्यर्थस्य संग्रहोपन्यासो न्याय्यः इति हेतोः ‘इदं शरीरं कौन्तेय क्षेत्र- मित्यभिधीयते’ इत्यादिश्लोकोपदिष्टस्य क्षेत्राध्यायार्थस्य ‘तत् क्षेत्रं यच्चे’त्यादिरयं संग्रहश्लोकः उपन्यस्यत इत्यन्वयः। व्याख्यातुमिष्टस्य व्याचिख्यासितस्य वक्ष्यमाणस्येत्यर्थः। संग्रहेण सङ्क्षेपेणोपन्यासः कथनं संग्रहोपन्यासः। न्यायादनपेतो न्याय्यः। इत्यादीत्यादिपदात् `–` ‘एतद्यो वेत्ति तं प्राहुः क्षेत्रज्ञ इति तद्विदः’ इत्यस्य ग्रहणम्। क्षेत्राध्यायार्थस्य प्रकृतक्षेत्रक्षेत्रज्ञविभागयोगाख्यत्रयोदशाध्यायार्थस्ये- त्यर्थः। इत्यादीत्यादिपदात् ‘यादृक् च यद्विकारि यतश्च यत् , स च यो यत्प्रभावश्च तत् समासेन मे शृणु’ इत्यस्य ग्रहणम्। संग्रहश्लोक इति। सङ्गृह्यते सङ्क्षेपेणोच्यतेऽध्यायार्थोऽस्मिन्निति संग्रहः, स चासौ श्लोकः, संग्रहेणाध्यायार्थप्रतिपादकः श्लोक इत्यर्थः। अयमिति। प्रकृत इत्यर्थः। उपन्यस्यते उच्यते। पूर्वश्लोके इदं शरीरमिति यन्निर्दिष्टं तदिह तच्छब्देन परामृश्यत इत्याह— यदिति। यच्चेत्यस्यान्वयमाह— इदंनिर्दिष्टमिति। इदंशब्देन निर्दिष्टमित्यर्थः। इदमित्यनुकरणशब्दः। इदमा निर्दिष्टमिदन्निर्दिष्टमिति समासः। अध्याहारोऽयम्। यच्चेदंनिर्दिष्टं तत् क्षेत्रं यादृक् च यद्विकारि यतश्च यदुत्पद्यते। यः क्षेत्रज्ञ इति निर्दिष्टः स च यत्प्रभावश्च तत् समासेन मे, वाक्यत इति शेषः, शृणु। 
@@ -161,6 +167,23 @@ is intended to be taught:
 [^१_६५०]: प्रथमयच्छब्दो जडाजडद्रव्यविशेषनिर्धारणार्थः इति वेदान्तदेशिकोक्तं निरस्यति— न चेति।
 
 [[६५०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Sung by sages, in many ways and distinctly, in various hymns, as also in the suggestive words about Brahman, full of reasoning and decisive.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तदिति । इदं शरीरमिति यदुक्तं तत्क्षेत्रं स्वयं स्वरूपेण यच्च यत्स्वरूपकं । स्वाभाविकेन रूपेण यादृग्भवति । यद्विकारि च यैर्विकारैर्महदादिलक्षणैः स्वपरिणामात्मकैर्विकार्यवयवि भवति । स्वधर्मैर्यादृक्च यादृशधर्मकं यैर्धर्मैः स्वयं धर्मि भवति । यतश्च यत् यतो यस्मात् क्षेत्रशब्दितात् कारणाद्यच्च कार्यं पुंसः संभवति क्षेत्रज्ञस्योपाधिर्भूत्वा स्वयं यत्कार्यं जनयतीत्यर्थः । तत् क्षेत्रं क्षेत्रज्ञस्य संसारकारणं मुमुक्षुणा सम्यग् ज्ञातव्यं । यस्मिन् ज्ञाते स्वयं संसारी न भवति । किंच एतद्यो वेत्तीत्युक्तः क्षेत्रज्ञः स्वरूपेण यश्च यादृशो भवति । स्वयाथात्म्येन यत्स्वरूपको भवतीत्यर्थः । यत्प्रभावश्च उपाधियोगाद्यादृशस्वभाववान् भवति ततः स विज्ञातव्यः । यस्मिन् विज्ञाते स्वयं मुक्तो भवति तत्तयोः क्षेत्रक्षेत्रज्ञयोः स्वरूपं समासेन संक्षेपेणैव नतु विस्तरत उच्यमानं मे मत्तः शृणु । श्रुत्वा तदर्थं सम्यगवधारय तन्निष्ठो भव । तदेव श्रवणस्य फलं न तूंपेक्षणं विस्मरणं वा ।  
+श्रुतिभिः सूत्रैर्महर्षिभिश्चायमर्थः सुनिश्चित इति विवक्षितार्थस्य सर्वशास्त्रतदर्थज्ञप्रसिद्धत्वमाह श्रोतुः श्रद्धयाऽऽस्थया च प्रवृत्तिसिद्धये-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तदिति । यच्च क्षेत्रं स्वभावतो जडं यादृक् च जन्मादिकर्मवत् यद्विकारि चेन्द्रियादिकृतविकारसहितम् । यच्च स्थावरजङ्गमादिभेदभिन्नवत् चशब्दपञ्चकं त्वितरेतरसमुच्चयार्थम् । तदेतत्क्षेत्रं शरीरं यतो यस्मात् क्षेत्रज्ञेश्वरादाविर्भावं तिरोभावं च पुनः पुनरुपैति यः स्वरूपात्कदाचिदपि न व्यभिचरति स च क्षेत्रज्ञः परमात्मा यत्प्रभावो ये प्रभावाः इन्द्रियद्वयोपाधिकृताः द्रष्टृत्वादिशक्तयो यस्य स यत्प्रभावश्च तदेतद्यथाविशेषितं क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यं समासेन मदुक्तवाक्यतः शृणु । श्रुत्वा सम्यगवधारयेत्यर्थः ।  
+श्रोतृबुद्धिप्ररोचनाय यद्विवक्षितं क्षेत्रक्षेत्रज्ञयाथाऽऽत्म्यं तज्ज्ञानं स्तौति—
 </details>
 </details>
 
@@ -200,6 +223,11 @@ is intended to be taught:
 इति वक्तुं प्रतिज्ञारूपम्। स च यः इति वचनं प्रवर्तकस्य स्वरूपमात्रं
 वक्तुं प्रतिज्ञारूपमित्यर्थभेद इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+By Rishis it is sung in many ways; by the different Vedas also separately and thoroughly proved to be true; by the words of Brahma Sutras full of reasoning.
+</details>
 </details>
 
 </div>
@@ -209,12 +237,18 @@ is intended to be taught:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥13.4 -- 13.5॥ तत्क्षेत्रमिति। ऋषिभिरिति। येन विकारं गच्छति यद्विकारि। समासेनेति अविभागेनैव सर्वान्प्रश्नान् +++(S;;K एतान् (S तान्)+++ प्रश्नान्) साधारणोत्तरेण परिच्छिनत्ति। यद्यपि च ऋषिभिर्बहुधा वेदैश्चोक्तमेतत्। तथापि समासेनाहं व्याचक्षे इति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 13.4 See Comment under 13.5
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तत् क्षेत्रं यच्च यादृक्क यद्विकारि यतश्च यत् ।  
+स च यो यत्स्वभावश्च तत्समासेन मे शृणु ॥ ३ ॥
 </details>
 </details>
 
@@ -305,6 +339,16 @@ what the field is; why the body is called the field; what are its modifications 
 The bulls work unceasingly day and night through the field of the objects of the senses. The mind is the supervisor. The individual soul is the tenant. The five vital airs (Pranas) are the five labourers. The Primordial Nature is the mistress of the field. This field is Her property. She Herself watches over the field vigilantly. She is endowed with the three alities. Rajas sows the seed Sattva guards it Tamas reaps the harvest. On the threshing floor or MahatTattva (the cosmic mind)
 with the help of the ox called time; She -- Primordial Nature --
 thrashes out the corn. If the individual soul does evil actions; it sows the seeds of sin; manures with evil; reaps a crop of sin; and undergoes the pains of Samsara; viz.; birth; decay; old age; sickness; and the three kinds of afflictions. If it does virtuous actions it sows the good seeds of virtue and reaps a crop of happiness.Lord Krishna now speaks very highly in the following verse of the true nature of the field and the knower of the field in order to create interest in the hearer.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+It has been sung differently by the sages (Rishis) and variously in different Vedic hymns, as also in passages indicative and descriptive of Brahman, furnished with reasons and decisive.
+</details>
+
+<details><summary>Telang</summary>
+
+Now hear from me in brief what that Kshetra (is), what (it is) like, what changes (it undergoes), and whence (it comes), and what is he, and what his powers, (all which) is sung in various ways by sages in numerous hymns, distinctly, and in well-settled texts full of argument, giving indications or full instruction about the Brahman.
 </details>
 </details>
 

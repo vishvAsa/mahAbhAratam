@@ -40,6 +40,11 @@ title = "07 सर्वभूतानि कौन्तेय"
 
 9.7 All the mobile and immobile entities enter into My Prakrti at the end of a cycle, namely at the end of Brahma's life in accordance with My will. This Prakrti, constituting My body, is designated by the term Tamas, as it cannot be differentiated into name and form. I again send forth the very same beings at the beginning of a cycle. Manu declares accordingly: 'This universe became Tamas ৷৷. by an act of will. He produced it out of His body' (Manu, 1.5.8). The Srutis also declare thus: 'He whose body is Avyakta' (Su. U., 7); 'The Avyakta merges into Aksara, the Aksara into Tamas' (Ibid., 2); and also 'There was Tamas; the intelligence was concealed by Tamas' (Tai. Br., 1.8.9).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'All beings, Kaunteya!footnote{A matronymic of Arjuna.} enter into My Nature at the end of a Kalpa.footnote{See note 1, p. 135; 1, p: 141.} Again do I emit them at the beginning of a Kalpa.footnote{See note 1, p. 135; 1, p: 141.}
+</details>
 </details>
 
 </div>
@@ -120,6 +125,7 @@ creation.
 प्रकृतावविभागापन्नानि विभागेन व्यनज्मि। अहं सर्वज्ञः सर्वशक्तिरीश्वरः।
 </details>
 
+
 <details><summary>रामरायः - ७</summary>
 
 सर्वेति। प्रकृतिं यान्ति मायायां निलीयन्त इत्यर्थः। हे कौन्तेय ! सर्वभूतानि कल्पक्षये मामिकां प्रकृतिं यान्ति, कल्पादावहं पुनस्तानि विसृजामि। 
@@ -131,6 +137,23 @@ creation.
 न च मायायाः सत्त्वे ब्रह्मणः सद्वितीयत्वापत्तिः, अग्निशक्त्याऽग्नेरिव मायया स्वशक्त्या परमात्मनः सद्वितीयत्वायोगात्। यदि ब्रह्मणः पृथग् निरूपयितुं शक्या स्यान्माया, तर्हि तया सद्वितीयत्वं स्याद् ब्रह्मणः, न तु तदस्ति। न चैवं मायाया एव जगज्जन्मस्थितिलयहेतुत्वे ‘यतो वा इमानि भूतानि जायन्ते’ इति श्रुतिः ब्रह्मलक्षणं \[ब्रह्मलक्षणबोधिका\] न स्यादिति वाच्यम् ; जगदाकारपरिणतमायाऽधिष्ठानत्वेन ब्रह्मणि लक्षणसमन्वयात्। 
 
 एवं मायाद्वारेणैवेश्वरस्य भूताधारत्वम् , न तु स्वत इति कृत्वैव ‘मत्स्थानि भूतानी’ति, ‘न च मत्स्थानि भूतानी’ति च प्रोक्तम्॥७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+All beings, O son of Kuntî, go into My Prakriti at the end of a kalpa. I send them forth again at the beginning of (the next) kalpa.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सर्वभूतानीति । अव्यक्ताद्व्यक्तय इति यत् पूर्वमुक्तं भूतानां प्रलयादिकं तत्तु दैनंदिनमिदानीं प्राकृतप्रलयाद्युच्यते । यानि मत्स्थानि तान्येव सर्वाणि भूतान्याकाशादीनि कल्पक्षये कल्पो ब्रह्मकल्पस्तस्य क्षये सति ब्रह्मप्रलये प्राप्ते सति मामिकां मदीयामपराख्यां प्रकृतिं त्रिगुणात्मिकां मायाम् ऽमायां तु प्रकृतिं विद्यात्ऽ इति श्रुतिप्रसिद्धां यान्ति । स्वोत्पत्तिव्युत्क्रमेण प्रकृतौ प्रलीयन्ते इत्यर्थः । प्रकृतौ यानि लयं गतानि तान्येव भूतानि कल्पादौ ब्रह्मकल्पादौ पुनरप्यहं विसृजामि । स्वप्रकृतिद्वारा यथाक्रमं यथालक्षणं च जगदुत्पादयामीत्यर्थः ।  
+‘य एको वर्णो बहुधा शक्तियोगाद्वर्णाननेकान्निहितार्थो दधाति । विचैति चान्ते विश्वमादौ स देवः स नो बुद्ध्या शुभया संयुनक्तुऽ इति श्रवणात् । स्वयं कूटस्थासङ्गचिद्रूपोऽपि परमात्मा स्वोपाधिधर्मं भूतसृष्ट्यादिकं स्वधर्मत्वेन निर्दिशति । अयमेव जगदुत्पत्तिस्थितिलयकर्ता सर्वविन्मोक्षप्रदाता च एनमाराध्य वयं कृतार्थाः स्याम इति मुमुक्षवः सगुणं समुपासतामिति सूचयितुं केचन जगदनीश्वरं मन्यन्ते तन्मतं निरसयितुं वा—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सर्वेति । हे कौन्तेय ! कल्पक्षये प्रलयकाले सर्वभूतान्याकाशादिभूतभौतिकजातानि मामिकां मदधीनत्वेनास्वतन्त्रां त्रिगुणात्मिकां प्रकृतिं यान्ति, जडप्रकृतौ विलीयन्त इत्यर्थः । कल्पक्षये भूतानि प्रकृतिं यान्ति चेत् कल्पादौ भूतानि स्वयमेव प्रकृतित एवोत्पद्येरन् ; किं स्वप्रकृत्यतिरिक्तकारणताकल्पनेनेत्यत आह—विसृजामीति । कल्पादौ सृष्टिकाले पुनस्तान्याकाशादीनि भूतभौतिकजातानि विशेषेण सृजामि । भूतानां प्रकृतिवशगत्वेन प्रकृतेर्जडत्वेन च तयोराविर्भावतिरोभावकारणमहमेवेत्यर्थः ।  
+प्रकृतेर्जडत्वात् भूतानां चेतनत्वे ऽपि प्रकृतिपरतन्त्रत्वाद्दीश्वरस्यापि स्वेतरवस्तुशून्यत्वेन कार्यकारणताऽनुपपत्तेरित्येवं प्राप्ते, तत्रोच्यते । परमेश्वरस्य स्वेतरवस्तुशून्यत्वे ऽपि प्रकृत्यवष्टम्भतः कार्यत्वं कारणत्वं चोमुपपद्यत इत्याह —
 </details>
 </details>
 
@@ -151,6 +174,11 @@ creation.
 **ज्ञाने**ति। प्रलयादीति तत्कारणत्वम्;प्रकृतिं स्वामवष्टभ्य \[9।8\],इति
 वचनात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+During dissolution, all beings, O Kaunteya, go into Prakriti who is Mine; at the beginning of Kalpa I again bring them out in various forms.
+</details>
 </details>
 
 </div>
@@ -166,6 +194,20 @@ creation.
 <details><summary>शङ्करनारायणः</summary>
 
 9.7 Sarva- etc. Nature : unmanifest form.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सर्वभूतानि कौन्तेय प्रकृतिं यान्ति मामकीम् ।  
+कल्पक्षये पुनस्तानि कल्पादौ विसृजाम्यहम् ॥ ८ ॥
+
+एतानि चेतनाचेतनानि सर्वभूतानि महाकल्पावसाने मदीयां  
+प्रकृतिं स्वभावं यान्ति मदिच्छयैव मयि प्रलीयन्ते इत्यर्थः । तानि च  
+कल्पादौ कल्पान्तरारम्भेऽहमेव विसृजामि चतुर्दशविधेनैव भेदेन  
+अवभासयामि, नतु यानि एव प्रलीनानि तानि एव पुनः सृजामीति अत्र  
+अर्थः । ईश्वरेच्छाया अपर्यनुयोज्यत्वात् स्वातन्त्र्येऽपि  
+चतुर्दशविधमेव भूतसर्गं प्रलयोत्पादावस्थयोः संहरति सृजति  
+च परमेश्वर इति तात्पर्यम् ॥ ८ ॥
 </details>
 </details>
 
@@ -246,6 +288,16 @@ creation.
 तानि them; कल्पादौ at the beginning of the Kalpa; विसृजामि send forth;
 अहम् I.Commentary Prakriti The inferior one or the lower Nature composed of the three alities; Sattva; Rajas and Tamas.Just as the grass grows from the earth and dries up in the earth; just as the ripples and waves rise from the ocean and disappear in the ocean itself; just as the dreams proceed from the mind and melt away in the mind itself when the dreamer comes back to the waking state; so also the beings which arise from Nature merge into it during dissolution or Pralaya.Pralaya is the period of dissolution. MahaUtpatti is the time of creation.
 (Cf.VIII.18;19)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+At the end of a cycle all beings, O son of Kunti, attain My Prakriti; at the beginning of the (next) cycle I again send them forth.
+</details>
+
+<details><summary>Telang</summary>
+
+At the expiration of a Kalpa, O son of Kuntî! all entities enter my nature; and at the beginning of a Kalpa, I again bring them forth.
 </details>
 </details>
 

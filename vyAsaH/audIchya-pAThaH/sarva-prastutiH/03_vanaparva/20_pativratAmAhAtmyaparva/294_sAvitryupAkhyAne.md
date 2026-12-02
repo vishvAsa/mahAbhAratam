@@ -29,6 +29,11 @@ title_full = "294 सावित्रीका सत्यवान्\u200c�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'On one occasion, O Bharata, when that king, the lord of the Madras, was seated with Narada in the midst of his court, engaged in conversation, Savitri, accompanied by the king's counsellors, came to her father's abode after having visited various sacred regions and asylums.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ मद्राधिपो राजा नारदेन समागतः।  
@@ -74,6 +79,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding her father seated with Narada, she worshipped the feet of both by bending down her head. And Narada then said, 'Whither had this thy daughter gone?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदेन सहासीनं सा दृष्ट्वा पितरं शुभा।  
@@ -98,6 +108,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, whence also doth she come?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +171,11 @@ _अश्वपतिने कहा—_ देवर्षे! इसे म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why also dost thou not bestow her on a husband, now that she hath arrived at the age of puberty?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा ब्रूहि विस्तरेणेति पित्रा संचोदिता शुभा।  
@@ -181,6 +201,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Aswapati answered, saying, 'Surely it was on this very business that she had been sent, and she returneth now (from her search). Do thou, O celestial sage, listen, even from her as to the husband she hath chosen herself!'
+
+"Markandeya continued, 'Then the blessed maid, commanded by her father with the words,--Relate everything in detail,--regarded those words of her sire as if they were those of a god, and spoke unto him thus, 'There was, amongst the Salwas, a virtuous Kshatriya king known by the name of Dyumatsena. And it came to pass that in course of time he became blind. And that blind king possessed of wisdom had an only son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीच्छाल्वेषु धर्मात्मा क्षत्रियः पृथिवीपतिः।  
@@ -201,6 +228,11 @@ _सावित्रीने कहा—_ पिताजी! शाल्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it so happened that an old enemy dwelling in the vicinity, taking advantage of the king's mishap, deprived him of his kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनष्टचक्षुषस्तस्य बालपुत्रस्य धीमतः ।  
@@ -216,6 +248,11 @@ _सावित्रीने कहा—_ पिताजी! शाल्�
 
 सामीप्येन समीपवासिना । छिद्रे अन्धत्वे सति ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सामन्तेन हृतम् इत्यत्र सामन्तः प्रधानी । छिद्रम् अन्धत्वम् । पूर्ववैरं जन्मान्तरवैरं वा चक्षुषि सति गृहीतदण्डादिवैरं वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -227,6 +264,11 @@ _सावित्रीने कहा—_ पिताजी! शाल्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thereupon the monarch, accompanied by his wife bearing a child on her breast, went into the woods. And having retired into the forests, he adopted great vows and began to practise ascetic austerities. And his son, born in the city, began to grow in the hermitage. That youth, fit to be my husband, I have accepted in my heart for my lord!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +302,11 @@ _सावित्रीने कहा—_ पिताजी! शाल्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At these words of hers, Narada said, 'Alas, O king, Savitri hath committed a great wrong, since, not knowing, she hath accepted for her lord this Satyavan of excellent qualities! His father speaketh the truth and his mother also is truthful in her speech.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो बत महत् पापं सावित्र्या नृपते कृतम्।  
@@ -270,6 +317,12 @@ _सावित्रीने कहा—_ पिताजी! शाल्�
 
 _(यह सुनकर) नारदजी बोल उठे—_ अहो! यह बड़े खेदकी बात है। राजन्! सावित्रीने बिना जाने ही अपना बड़ा अनिष्ट किया है, जो कि इसने सत्यवान्‌को गुणवान् समझकर वरण कर लिया है॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सावित्र्या राजसत्तम इत्यत्र सावित्र्या गायत्रीमन्त्रेण ।  
+स बालवत्सया सार्धम् इत्यत्र सः द्युमत्सेनः बालेव सा वत्सला बालवत्सला तया ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -279,6 +332,11 @@ _(यह सुनकर) नारदजी बोल उठे—_ अहो! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it is for this that the Brahmanas have named the son Satyavan. In his childhood he took great delight in horses, and used to make horses of clay. And he used also to draw pictures of horses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +357,11 @@ _(यह सुनकर) नारदजी बोल उठे—_ अहो! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And for this that youth is sometimes called by the name of Chitraswa.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +387,11 @@ _(यह सुनकर) नारदजी बोल उठे—_ अहो! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king then asked, 'And is prince Satyavan, who is devoted to his father, endued with energy and intelligence and forgiveness and courage?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +455,11 @@ _नारदजीने कहा—_ वह राजकुमार सू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Narada replied, saying, 'In energy Satyavan is like unto the sun, and in wisdom like unto Vrihaspati! And he is brave like unto the lord of the celestials and forgiving like unto the Earth herself!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि राजात्मजो दाता ब्रह्मण्यश्चापि सत्यवान्।  
@@ -412,6 +485,11 @@ _अश्वपतिने पूछा—_ क्या राजपुत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Aswapati then said, 'And is the prince Satyavan liberal in gifts and devoted to the Brahmanas? Is he handsome and magnanimous and lovely to behold?' Narada said, 'In bestowal of gifts according to his power, the mighty son of Dyumatsena is like unto Sankriti's son Rantideva. In truthfulness of speech and devotion unto Brahmanas, he is like Sivi, the son of Usinara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांकृते रन्तिदेवस्य स्वशक्त्या दानतः समः।  
@@ -427,6 +505,11 @@ _नारदजीने कहा—_ सत्यवान् अपनी �
 
 साङ्कृतेः सङ्कृतिपुत्रस्य ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+साङ्कृते रन्तिदेवस्य इत्यत्र सम्यक्कृतिः सङ्कृतिः सङ्कृतिसम्बन्धी साङ्कृतिः तस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -436,6 +519,11 @@ _नारदजीने कहा—_ सत्यवान् अपनी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he is magnanimous like Yayati, and beautiful like the Moon. And in beauty of person he is like either of the twin Aswins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +564,11 @@ _नारदजीने कहा—_ सत्यवान् अपनी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with senses under control, he is meek, and brave, and truthful! And with passion in subjection he is devoted to his friends, and free from malice and modest and patient. Indeed, briefly speaking, they that are possessed of great ascetic merit and are of exalted character say that he is always correct in his conduct and that honour is firmly seated on his brow.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +620,13 @@ _अश्वपति बोले—_ भगवन्! आप तो उसे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing this, Aswapati said, 'O reverend sage, thou tellest me that he is possessed of every virtue!
+
+Do thou now tell me his defects if, indeed, he hath any!' Narada then said, 'He hath one only defect that hath overwhelmed all his virtues. That defect is incapable of being conquered by even the greatest efforts. He hath only one defect, and no other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एक एवास्य दोषो हि गुणानाक्रम्य तिष्ठति।  
@@ -552,6 +652,11 @@ _नारदजीने कहा—_ दोष तो एक ही है, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Within a year from this day, Satyavan, endued with a short life will cast off his body!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको दोषोऽस्ति नान्योऽस्य सोऽद्यप्रभृति सत्यवान्।  
@@ -576,6 +681,11 @@ _नारदजीने कहा—_ दोष तो एक ही है, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of the sage, the king said, 'Come, O Savitri, go thou and choose another for thy lord, O beautiful damsel! That one great defect (in this youth) existeth, covering all his merits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +713,11 @@ _राजा बोले—_ बेटी सावित्री! यहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The illustrious Narada honoured by even the gods, sayeth, that Satyavan will have to cast off his body within a year, his days being numbered!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +772,11 @@ _सावित्री बोली—_ भाइयोंमें धनक
 
 अंशः काष्ठपाषाणादेः शकलः सकृन्निपतति कृतस्य करणं नास्तीत्यर्थः ॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सकृदम्भो निपतति इत्यत्र अम्भः धारोदकम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -677,6 +797,11 @@ _सावित्री बोली—_ भाइयोंमें धनक
 
 पहले मनसे निश्चय करके फिर वाणीद्वारा कहा जाता है। तत्पश्चात् उसे कार्यरूपमें परिणत किया जाता है, अतः इस विषयमें मेरा मन ही प्रमाण है॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततः सुमनसः शेषा इत्यत्र शेषाः देवपूजाशेषभूताः सुमनसः पुष्पाणि ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -691,6 +816,11 @@ _सावित्री बोली—_ भाइयोंमें धनक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At these words of her father, Savitri said, 'The death can fall but once; a daughter can be given away but one; and once only can a person say, I give away! These three things can take place only once. Indeed, with a life short or long, possessed of virtues or bereft of them, I have, for once, selected my husband. Twice I shall not select. Having first settled a thing mentally, it is expressed in words, and then it is carried out into practice. Of this my mind is an example!' Narada then said, 'O best of men, the heart of thy daughter Savitri wavereth not! It is not possible by any means to make her swerve from this path of virtue!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +842,11 @@ _नारदजी बोले—_ नरश्रेष्ठ! आपकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In no other person are those virtues that dwell in Satyavan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्यस्मिन् पुरुषे सन्ति ये सत्यवति वै गुणाः।  
@@ -721,6 +856,11 @@ _नारदजी बोले—_ नरश्रेष्ठ! आपकी �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सत्यवान्‌में जो गुण हैं, वे दूसरे किसी पुरुषमें हैं भी नहीं। अतः मुझे आपकी पुत्रीका सत्यवान्‌के साथ विवाह कर देना ही ठीक मालूम पड़ता है॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अप्रदाता पिता वाच्य इत्यत्र वाच्यः निन्द्यः । पितुः अनु अनन्तरं अङ्गीकृतभार्यायामुदासीनः ।
 </details>
 </details>
 
@@ -774,6 +914,11 @@ _राजा बोले—_ देवर्षे! आपने जो बा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The bestowal of thy daughter, therefore, is approved by me!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविघ्नमस्तु सावित्र्याः प्रदाने दुहितुस्तव।  
@@ -803,6 +948,13 @@ _नारदजीने कहा—_ राजन्! आपकी पुत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king said, 'What thou hast said, O illustrious one, should never be disobeyed, for thy words are true! And I shall act as thou hast said, since thou art my preceptor!' Narada said, 'May the bestowal of thy daughter Savitri be attended with peace! I shall now depart. Blessed be all of ye!'
+
+"Markandeya continued, 'Having said this, Narada rose up into the sky and went to heaven. On the other hand, the king began to make preparations for his daughter's wedding!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

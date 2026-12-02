@@ -45,6 +45,11 @@ title = "19 श्री भगवानुवाच"
 'Pradhanya' connotes pre-eminence. For it will be said, 'Know Me to be the chief among family priests' (10.24). I shall declare to you those that are prominent in the world. For it would not be possible to tell or listen to them in detail, because there is no limit to them. To be a Vibhuti, the manifestation referred to should be under the control of the Lord; because it is stated: 'He who in truth knows this supernal manifestation and the seat of auspicious attributes' (10.7), after listing the various kinds of mental dispositions like intelligence etc.,
 of all beings. Similarly it has been stated there that 'being the creator etc.,' is meant by the term Yoga, and that their 'being actuated,' meant by the term Vibhuti. Again it is stated: 'I am the origin of all; from me proceed everything; thinking thus, the wise worship Me with all devotion' (10.8). Sri Krsna clearly declares that he rules over all creatures by actuating them from within as their Self. He also declares His being the creator, sustainer and destroyer of everything, as connected by the term Yoga.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'So be it, Kuru-Chief! I will unfold to Thee My blessed glories, in their salient points; (for) there is no end to My Infinity.'
+</details>
 </details>
 
 </div>
@@ -118,9 +123,27 @@ those, now listen to the foremost:'
 विभूतीर्वक्ष्यामीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 हन्तेति। हन्तेत्याश्चर्ये। दिव्या इति। दिवि आकाशतुल्ये ब्रह्मणि भवन्तीति भवाः, ब्रह्मण्यधिष्ठाने मायया कल्पिता इति भावः। यत्र यत्र जातौ या या व्यक्तिः प्रधाना तां तामात्मविभूतिं कथयिष्यामीत्यर्थः। विभूतीनामिति। भगवत्यात्मनि ब्रह्मणि कल्पिता मायया चराचरात्मकाः सर्वे पदार्था विभूतिशब्देनोच्यन्ते। विशेषेण भूतिर्भवनं विभूतिरिति व्युत्पत्तेः। एकरूपेण स्थितो ह्यात्मा मायया बहुरूपो भवति। अन्तोऽवधिः, न तु नाशः, विभूतीनां नश्वरत्वात्॥१९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Now will I tell thee of My heavenly Glories, in their prominence, O best of the Kurus; there is no limit to My extent.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+हन्त ते इति । हन्त वैतद्यं वा मूढबुद्धेः प्रज्ञा हे कुरुश्रेष्ठ, तद्बुद्ध्यनुरूपा मम या दिव्या अप्राकृता विभूतयः स्वरूपविशेषास्तास्ते तुभ्यं कथयिष्यामि प्राधान्यतः प्राधान्येन, येषु येषु मम विभूतिभेदेषु तेजःशक्तिबलपौरुषविद्यामहत्त्वगुणविशेषैर्या या विभूतिः प्रधाना श्रेष्ठा भवति तां तां विभूतिं मूढानां प्रीत्युत्साहश्रद्धाभक्तिजनयित्रीं कथयामीत्यर्थः । ननु विशिष्टा अविशिष्टाश्च सर्वा विभूतयः कथ्यन्तामित्यत आहनास्तीति । मे विभूतीनां मायाऽपरिमितशक्तिविजृम्भितानां विस्तरस्य बहुत्वस्यान्तो नास्ति । गङ्गावालुकानां समुद्रजलकणानां नक्षत्राणां च संख्यापरिसमाप्तिरस्ति नतु मम विभूतिविस्तरस्येत्यर्थः ।  
+मुमुक्षूणां चित्तशुद्धयै उपास्यान्विभूतिविशेषान्वक्ष्यामीत्युक्ते मुख्याधिकारिणामेतदुपास्तेरेव कर्तव्यत्वप्राप्तौ तेषां निर्विशेष एवोपास्यो नतु सविशेष इति ज्ञापयितुमादौ ब्रह्मविदुपास्यं वस्तु निर्दिशति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+हन्तेति । हि यस्मात् विस्तरस्य परमात्मनो मे मम विभूतीनामन्तो ऽवसानं नास्ति, तस्मात् ब्रह्मात्माव्यतिरिक्तत्वेन दिव्या या याः स्वात्मविभूतयः सन्ति तास्ता विभूतीः प्राधान्यतो हन्तेदानीं ते तुभ्यमहं कथयिष्यामि ।  
+स्वरूपतटस्थलक्षणाभ्यामात्मनः स्वरूपमादिशति—
 </details>
 </details>
 
@@ -138,6 +161,11 @@ those, now listen to the foremost:'
 
 ॥10.19॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Gladly I will tell thee; indeed the most excellent are My glories; (I shall tell such as are important, O the foremost of Kurus; there is no limit to the extent of My (glories).
+</details>
 </details>
 
 </div>
@@ -147,12 +175,28 @@ those, now listen to the foremost:'
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.19 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवमभ्यर्थितो भगवानुवाच -
+
+हन्त ते कथमिष्यामि विभूतीरात्मनः शुभाः ।  
+प्राधान्यतः कुरुश्रेष्ठ नास्त्यन्तो विस्तरस्य मे ॥ १९ ॥
+
+हन्त अभ्युपगमे, बाढं यथाशुश्रूषिताः शुभाः  
+स्वविभूतीस्तुभ्यं वक्ष्यामि । किन्तु प्राधान्येन चेतनाचेतनेषु  
+पदार्थेषु अपर्यन्तवर्गभेदविभेदितेषु यत्र यत्र वर्गे या या काचित्  
+प्रधानत्वादतिशायिनी
+
+प्. २३०) विभूतिस्तां तां वक्ष्यामि । यतो मद्विभूतीनां विस्तरस्य  
+विततत्वस्य अन्तः निष्ठा न विद्यते ॥ १९ ॥
 </details>
 </details>
 
@@ -234,6 +278,17 @@ For, there would be no end to My details.
 10.19 हन्त now; very well; ते to thee; कथयिष्यामि (I) will declare;
 दिव्याः divine; हि indeed; आत्मविभूतयः My glories; प्राधान्यतः in their prominence; कुरुश्रेष्ठ O best of the Kurus; न not; अस्ति is; अन्तः end;
 विस्तरस्य of detail; मे of Me.Commentary Now I will tell you of My most prominent divine glories. My glories are illimitable it is not possible to describe all of them.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All right, I shall tell you about My principal divine glories, O best of the Kurus (Arjuna); for there is no end to the details of My glories.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+Well then, O best of Kauravas! I will state to you my own divine emanations; but (only) the chief (ones), for there is no end to the extent of my (emanations).
 </details>
 </details>
 

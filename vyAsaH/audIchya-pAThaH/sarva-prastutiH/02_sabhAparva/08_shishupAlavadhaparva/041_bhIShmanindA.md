@@ -43,6 +43,11 @@ title_full = "041 शिशुपालद्वारा भीष्मकी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O thou who art conversant with the rules of morality, is not this still more wrongful that that great person, viz., Kansa, whose food this one ate, hath been slain by him?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभीषिकाभिर्बह्वीभिर्भीषयन् सर्वपार्थिवान् ।  
@@ -75,6 +80,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou infamous one of the Kuru race, thou art ignorant of the rules of morality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युक्तमेतत् तृतीयायां प्रकृतौ वर्तता त्वया।  
@@ -89,6 +99,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ननु वस्तुतत्त्वमपि उक्तमेवेत्याशङ्क्य यथा ज्ञातं तथा नोक्तमित्याह युक्तमिति । तृतीयायां प्रकृतौ वर्ततां त्वया एतदेव धर्मादपेतार्थं वक्तुं युक्तमित्यन्वयः । द्वे प्रकृती परिणामिन्यौ माया तस्यां चित्प्रतिबिम्बश्च । तृतीया प्रकृतिस्त्वेतदुभयाध्यासाधिष्ठानं निर्विशेषं वस्तु तत्र वर्तमानेन तन्मात्रनिष्ठेन त्वया । धर्मादपेतः मोक्षस्तस्याकर्मसाध्यत्वात्तदर्थम् । धर्मादित्यलुक्समासः । मोक्षार्थम् एतदेव तृतीयप्रकृतिरूपं वक्तुं युक्तं न तु सगुणम् । अस्माकं ब्रह्मलोकान्तस्योपासनाफलस्यानपेक्षितत्वादित्यर्थः । एवं च यथा ज्ञातं तथा नोक्तमित्युक्तं भवति उक्तेर्थे हेतुमाह त्वं हि सर्वकुरूत्तम इति ॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उक्तमेतत् इत्यत्र तृतीयायां तामस्यां प्रकृतौ ।
 </details>
 </details>
 
@@ -131,6 +146,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hast thou not ever heard, from wise men speaking unto thee, what I would now tell thee? The virtuous and the wise always instruct the honest that weapons must never be made to descend upon women and kine and Brahmanas and upon those whose food hath been taken, as also upon those whose shelter hath been enjoyed. It seemeth, O Bhishma, that all these teachings hath been thrown away by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूतनाघातपूर्वाणि कर्माण्यस्य विशेषतः ।  
@@ -155,6 +175,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O infamous one of the Kuru race, desiring to praise Kesava, thou describest him before me as great and superior in knowledge and in age, as if I knew nothing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +221,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 यत्रेति । यत्र सगुणे कुत्सा निन्दा बालतरैः आपातत उपनिषन्मात्राध्येतृभिर्वटुभिः । बालेतरैरिति पाठे वृद्धैरपि । 'यन्मनसा न मनुते येनाहुर्मनो मतं तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते' इत्यब्रह्मत्वे कुत्सा प्रयोक्तव्या । तमिमं गोपयतीति गोपः तं गोपं व्यधिकरणे द्वितीये । तस्य सबलस्य गूहनकर्तारं शुद्धं संस्तोतुं सम्यक् प्रस्तोतुमिच्छसि । प्रार्थनायां पञ्चमो लकारः । स्तोतुम् इच्छां कुर्वित्यर्थः ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यत्र कुत्सा इत्यत्र ‘कुत्सा निन्दा च गर्हणे’ इत्यभिधानात् कुत्सा निन्दा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -227,6 +257,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 अनन्तब्रह्माण्डाधिपे मायाविन्यपि पूतनाघातादिकमत्यन्तं तुच्छमित्याह यद्यनेनेत्यादिना । शकुनिः पूतना । पाठान्तरे शकुनिवत्खेचरस्तृणावर्तः ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शकुनिः बकपक्षी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -236,6 +271,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If at thy word, O Bhishma, one that hath slain women (meaning Putana) and kine be worshipped, then what is to become of this great lesson?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +307,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 आकके पौधोंके बराबर दो अर्जुन वृक्षोंको यदि श्रीकृष्णने गिरा दिया अथवा एक नागको ही मार गिराया तो कौन बड़े आश्चर्यका काम कर डाला?।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अर्कप्रमाणौ इत्यत्र अर्कः अर्कतरुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -276,6 +321,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How can one who is such, deserve praise, O Bhishma?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +386,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 यस्य चेति । यस्य द्रौपद्यादेः अन्नम् अदनीयं शाकलेशादि भुक्तं स च कंसः कामयमानः दुर्वाससः तृप्त्यादिकम् इच्छन् अनेन कृष्णेन हतः गतः अनुसृतः । हन्तेर्गत्यर्थत्वात् तदिष्टं सम्पादितामित्यर्थः । सर्वात्मनि कृष्णे शाकलेशेन तृप्ते विश्वतृप्तिर्जातेत्यपि नाद्भुतमित्यर्थः ॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आत्मानमात्मना इत्यत्र आत्मानं चित्तं आधातुं सन्धातुं । साधु शोभनं कर्म अकामयन्तं तं कृष्णं साध्विति कथं पश्यसि ।
 </details>
 </details>
 
@@ -479,6 +534,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'This one is the foremost of all wise men,--'This one is the lord of the universe'--hearing these words of thine, Janarddana believeth that these are all true. But surely, they are all false. The verses that a chanter sings, even if he sings them often, produce no impression on him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असौ मतिमतां श्रेष्ठो य एष जगतः प्रभुः।  
@@ -505,6 +565,13 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And every creature acts according to his disposition, even like the bird Bhulinga (that picks the particles of flesh from between the lion's teeth, though preaching against rashness).
+
+Assuredly thy disposition is very mean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न गाथागाथिनं शास्ति बहु चेदपि गायति।  
@@ -525,6 +592,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तत्र 'सर्वे ब्रह्म वदिष्यन्ति सम्प्राप्ते तु कलौ युगे । नानुतिष्ठन्ति मैत्रेय शिश्नोदरपरायणाः' इति शब्दमात्रं वदन्ति न शमादिपरा भवन्ति तादृशो भीष्मो न भवतीत्याह द्वाभ्याम् । न गाथेति । भूलिङ्गो नाम भूशायी पक्षी मा साहसमित्यनिशं वदन्नपि सिंहदंष्ट्रान्तरस्थं मांसमादत्ते । स्वयं साहसमतिशयितं करोति । तथा न हिंसादिकं कर्तव्यमिति वदन्नन्यो हिंसामेव करोतीत्यर्थः ॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न गाथा गाथिनम् इत्यत्र गाथा केनचिदुक्ता अबद्धं वा सुबद्धं वा वर्णयन्ती कथा गाथा । गाथिनं गाथावन्तं गाथागायकमित्यर्थः । न शास्ति न शिक्षति । पठति गाथां पठतीति कृत्वा कारणं श्रेष्ठ्यस्य कारणं न । भूतानि प्रकृतिं स्वस्वप्रकृतिं यान्ति यावती प्रकृतिरस्ति तावतीमेव यान्ति । स्तुत्या उच्चाः निन्दया नीचाश्च न भवन्तीत्यर्थः । कुलिङ्गशकुनिः कुलिङ्गाख्यः पक्षी । अस्य कथा उपरि स्पष्टा भविष्यति ।
 </details>
 </details>
 
@@ -567,6 +639,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is not the least doubt about it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषामर्च्यतमः कृष्णस्त्वं च येषां प्रदर्शकः।  
@@ -591,6 +668,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so also, it seemeth, that the sons of Pandu who regard Krishna as deserving of worship and who have thee for their guide, are possessed of a sinful disposition. Possessing a knowledge of virtue, thou hast fallen off from the path of the wise. Therefore thou art sinful. Who, O Bhishma, knowing himself to be virtuous and superior in knowledge, will so act as thou hast done from motives of virtue? If thou knowest the ways of the morality, if thy mind is guided by wisdom, blessed be thou.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +700,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why then, O Bhishma, was that virtuous girl Amva, who had set her heart upon another, carried off by thee, so proud of wisdom and virtue?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेत् त्वं धर्मं विजानासि यदि प्राज्ञा मतिस्तव।  
@@ -644,6 +731,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy brother Vichitravirya conformably to the ways of the honest and the virtuous, knowing that girl's condition, did not marry her though brought by thee. Boasting as thou dost of virtue, in thy very sight, upon the widow of thy brother were sons begotten by another according to the ways of the honest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां त्वयापि हृतां भीष्म कन्यां नैषितवान् यतः।  
@@ -669,6 +761,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Where is thy virtue, O Bhishma?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारयोर्यस्य चान्येन मिषतः प्राज्ञमानिनः।  
@@ -683,6 +780,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अम्बा नाम्न्या प्रार्थ्यमानेनापि त्वया ब्रह्मचर्यं न त्यक्तमित्युक्त्वा धर्मसङ्कटेऽपि त्वया तन्न त्यक्तमित्याह दारयोरिति । यस्य विचित्रवीर्यस्य हे प्राज्ञ तव मिषतः पश्यतः मानिनः मानवतः ॥२४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दारेषु यस्य च इत्यत्र तव मिषतः सतः ।
 </details>
 </details>
 
@@ -715,6 +817,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 को हि धर्म इति । हे भीष्म ते तव निकटे अहिर्वृत्रासुरस्तस्य धर्मो दम्भदर्पादिः कोऽस्ति न कोऽपीत्यर्थः । तव कोऽपि दम्भादिरासुरो धर्मो नास्ति अतः यदिदं धारयसि ब्रह्मचर्यं तद्वृथा । व्यासेनेव त्वयापि भ्रातृक्षेत्रेषु अपत्योत्पादनं कर्तुं युक्तमेवासीदित्यर्थः । वा शब्दौ इवार्थे । ल्यब्लोपे पञ्चम्यौ । मोहं प्राप्येव क्लीबत्वं प्राप्येव मूर्च्छितवत् क्लीबवच्चासम्भावितविप्लवं तव ब्रह्मचर्यमित्यर्थः ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यं धारयसि इत्यत्र मोहात् ऽनापुत्रस्य लोकोऽस्तिऽ इति शास्त्रार्थस्य अज्ञानात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -724,6 +831,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This thy celebacy, which thou leadest either from ignorance or from impotence, is fruitless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +858,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 न त्विति । हे धर्मज्ञ क्वचिदपि साधने शमदमादौ तव उपचयं वृद्धिं न पश्यामि इति न अपि तु पश्याम्येव । हिते हितनिमित्तं त्वया वृद्धाश्च सेविता इत्यपि पश्यामि । तत्र लिङ्गं य एवं धर्ममब्रवीरिति एवं कृष्णस्यैव पूज्यत्वरूपं धर्मम् ॥२६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न हि ते सेविता इत्यत्र ते त्वया ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -755,6 +872,13 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou who art conversant with virtue, I do not behold thy well-being. Thou who expoundest morality in this way dost not seem to have ever waited upon the old. Worship, gift, study,--sacrifices distinguished by large gifts to the Brahmanas,--these all equal not in merit even one-sixteenth part of that which is obtainable by the possession of a son.
+
+The merit, O Bhishma, that is acquired by numberless vows and fasts assuredly becomes fruitless in the case of one that is childless. Thou art childless and old and the expounder of false morality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -780,6 +904,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the swan in the story, thou shalt now die at the hands of thy relatives. Other men possessed of knowledge have said this of old. I will presently recite it fully in thy hearing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -826,6 +955,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"There lived of yore an old swan on the sea-coast.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं हि कथयन्त्यन्ये नरा ज्ञानविदः पुरा।  
@@ -852,6 +986,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ever speaking of morality, but otherwise in his conduct, he used to instruct the feathery tribe. Practise ye virtue and forego sin,--these were the words that other truthful birds, O Bhishma, constantly heard him utter And the other oviparous creatures ranging the sea, it hath been heard by us, O Bhishma use for virtue's sake to bring him food. And, O Bhishma, all those other birds, keeping their eggs, with him, ranged and dived in the waters of the sea. And the sinful old swan, attentive to his own pursuits, used to eat up the eggs of all those birds that foolishly trusted in him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -904,6 +1043,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After a while when the eggs were decreasing in number, a bird of great wisdom had his suspicions roused and he even witnessed (the affair) one day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते च तस्य समभ्याशे निक्षिप्याण्डानि सर्वशः।  
@@ -947,6 +1091,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having witnessed the sinful act of the old swan, that bird in great sorrow spoke unto all the other birds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स कथयामास दृष्ट्वा हंसस्य किल्बिषम्।  
@@ -966,6 +1115,13 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O thou best of the Kurus, all those birds witnessing with their own eyes the act of the old swan, approached that wretch of false conduct and slew him.
+
+"Thy behaviour, O Bhishma, is even like that of the old swan. These lords of earth might slay thee in anger like those creatures of the feathery tribe slaying the old swan.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -995,6 +1151,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Persons conversant with the Puranas recite a proverb, O Bhishma, as regards this occurrence, I shall, O Bharata, repeat it to thee fully. It is even this: O thou that supportest thyself on thy wings, though thy heart is affected (by the passions), thou preachest yet (of virtue); but this thy sinful act of eating up the eggs transgresseth thy speech!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते त्वां हंससधर्माणमपीमे वसुधाधिपाः।  
@@ -1021,6 +1182,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 ते त्वामिति । ते इमे वसुधाधिपाः शरीररूपायाः पृथिव्या अधिपाश्चालकाः प्राण एकादशेन्द्रियाणि च त्वां निहन्युरपि इतरानिव नानायोनिपातेन हिंस्युरपि न तु हिंसितवन्तः । तत्र हनने दृष्टान्तः। सङ्क्रुद्धाः पक्षिणस्तमण्डजमिवेति । अपिः काक्वा हिंसाया अभाव द्योतयति । तत्र हेतुः हंससधर्माणं हंसाः ध्यानभिक्षवः तत्तुल्यं सदाध्यायिनं जितप्राणेन्द्रियगणमित्यर्थः ॥३८॥
 
 शाब्दपाण्डित्यमेव लोके बहुलं न त्वार्थिकमित्यर्थे पूर्वोक्तकथार्थसङ्ग्राहिका गाथा अस्तीत्याह गाथामिति ॥३९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्माधर्म इत्यत्र धर्मेण सहितः अधर्मः धर्माधर्मः ।
 </details>
 </details>
 
@@ -1061,6 +1227,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अभिहते कामादिभिः रौषि वदसि धर्मम् एतत्तव अशुचि अण्डभक्षणकर्म वाचमतीयते उक्तिविरुद्धमित्यर्थः ॥४०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अन्तरात्मनि इत्यत्र अन्तः रौषी, आत्मनि मुखादिदेहे हृद्यः । पत्ररथः पक्षी हंसः । ॥ इति एकसप्ततितमोऽध्यायः ॥
 </details>
 </details>
 

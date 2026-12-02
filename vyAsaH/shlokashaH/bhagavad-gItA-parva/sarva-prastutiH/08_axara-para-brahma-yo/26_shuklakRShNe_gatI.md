@@ -40,6 +40,11 @@ title = "26 शुक्लकृष्णे गती"
 
 8.26 The bright path is characterised by the terms 'starting with light.' The dark path is characterised by the 'terms starting with smoke.' By the bright path a man goes to the plane of no-return, but he who goes by the dark path returns again. In the Sruti both the bright and dark paths are said to be eternal in relation to Jnanis and doers of good actions of many kinds. This is corroborated in the text: 'Those who know this and those who worship with faith do Tapas in the forest etc., they go to the light' (Cha. U., 5.10.1), and 'But those who in the village perform Vedic and secular acts of a meritorious nature and the giving of alms - they pass to the smoke' (ibid., 5.10.3).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Verily are these Paths—the White and the Black—permanently ordained for the Kosmos. By the one, the non-returning (state) is reached, by the other, there is return again.'
+</details>
 </details>
 
 </div>
@@ -118,6 +123,7 @@ avartate, he returns; punah, again.
 कृष्णया पुनरावर्तते सर्वोऽपि।
 </details>
 
+
 <details><summary>रामरायः - २६</summary>
 
 शुक्लेति। देवयानस्य शुक्लत्वे पितृयाणस्य कृष्णत्वे च हेतुमाह— ज्ञानेति। ब्रह्मलोकं प्राप्तानां सम्यग्दर्शनसम्भवाद् ब्रह्मलोक- प्रापकमार्गस्य ज्ञानप्रकाशकत्वमिति भावः। तदभावाद् ज्ञानप्रकाशनाभावात्। शुक्लस्य चन्द्रादितेजसः घटादिपदार्थप्रकाशकत्वं, नीलस्य तमसस्तदप्रकाशकत्वं च प्रसिद्धमिति प्रकाशकत्वगुणयोगाच्छुक्लत्वं देवयानस्य, तदभावात् कृष्णत्वं पितृयाणस्येति तत्त्वम्। 
@@ -131,6 +137,23 @@ avartate, he returns; punah, again.
 ननु [^१_४५३]तैत्तिरीयकश्रुतिप्रामाण्यात् धूमादिमार्गेण पितॄणामेव महिमानं गत्वा चन्द्रलोकं प्राप्तो यो दक्षिणायने मृतो विद्वान् सोऽपि ब्रह्मलोकं गत्वा नावर्तत एवेति कृत्वा कथमुक्तम् ‘अन्ययाऽऽवर्तते’ इति चेत् , नैष दोषः, अविद्वान् चन्द्रलोकं गतः आवर्तत इति तदर्थात्। विदुषश्चन्द्रलोकं गतस्यापि प्रारब्धावसाने देवयानेन पुनर्ब्रह्मलोकप्राप्तिः सम्भवत्येवेति॥२६॥
 
 [^१_४५३]: ‘अथ यो दक्षिणे प्रमीयते पितृणामेव महिमानं गत्वा चन्द्रमसः सायुज्यं सलोकतामाप्नोति’ इति श्रुतिरनुसंधेया।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+These bright and dark Paths of the world are verily deemed eternal ; by the one a man goes to return not, by the other he returns again.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+शुक्लकृष्णे इति । शुक्लकृष्णे ज्ञानप्रकाशाधिकाम्यादिदेवताधिष्ठितत्वाद्दिद्याप्राप्यत्वात् प्रकाशलोकभूयिष्ठत्वाद्ब्रह्मप्राप्तिहेतुत्वेनोत्कृष्टत्वाच्च देवयानलक्षणा गतिः शुक्ला भवति । अनतिप्रकाशदेवताधिष्ठितत्वात् धूमप्राचुर्यात् भूयः संसारहेतुत्वेन निकृष्टत्वाच्च पितृयानलक्षणा गतिः कृष्णा भवति । एवं शुक्लकृष्णे निर्मलमलिनस्वभावे एते पूर्वोक्ते गती मार्गौ जगतो लोकस्य । अत्र जगच्छब्देन ज्ञानकर्माधिकारिणो गृह्यन्ते न त्वन्ये केवलप्राकृतास्तेषां ज्ञानकर्मणोरनधिकारात्ततो ज्ञानकर्मस्वधिकारिणामेव मोक्षार्थं कर्मफलानुभूत्यर्थं च ऽकर्मणा पितृलोको विद्यया देवलोकःऽ इत्यादिश्रुतिप्रसिद्धे एते पदव्यौ शाश्वते मते । जीवानापनादित्त्वान्नित्यत्वादनन्तत्वाच्च तेषां यावत्संसारस्तावत्पर्यन्तं स्वर्गसिद्धयै मोक्षसिद्धये च द्वावप्येतौ मार्गौ नित्यवेव भवत इत्यर्थः । एवं तयोर्नित्यत्वं प्रतिपाद्य चोभयोर्नियतं फलमाह - एकयेति । एतयोर्द्वयोर्गत्योर्मध्ये एकया गत्या शुक्लृया विद्वाननावृत्तिं मुक्तिं याति न तु पुनरावर्तते । ऽनच पुनरावर्ततेऽ इति श्रुतेः । अन्यया गत्या कृष्णयाऽविद्वानावर्तते । ऽप्राप्यान्तं कर्मणस्तस्य यत्किंचेह करोत्ययम् । तस्माल्लोकात्पुनरेत्यस्मै लोकाय कर्मणेऽ इति श्रुतेः पुनर्जन्मादिसंसारायागच्छतीत्यर्थः ।  
+शुक्लाया गतेः फलं मोक्षः कृष्णाया गतेः फलं बन्ध इति द्वयोर्गत्योः स्वरूपं फलं च कारणं च विदितवतो विदुषः प्रमादोऽत्र न कर्तव्य इति सूचयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+शुक्लकृष्णे इति । अर्चिरादिगतिः शुक्ला प्रकाशप्राचुर्यात् , धूमादिगतिः कृष्णा तमःप्राचुर्यात् । एते शुक्लकृष्णे गती अर्चिरादिधूमादिमार्गौ योग्ययोगिजुष्टजगतः शाश्वते अनादी इति मते निश्चिते । न चानादेरन्तवत्त्वं कुत इति वाच्यम् । तद्गतानादित्वस्यापेक्षकत्वात् स्वाज्ञानकालमारभ्य स्वज्ञानावधि संसारस्य विद्यमानवद्भानात्तदनुरोधेनानयोर्गंत्योरप्यनादित्वं स्वज्ञाने सति तद्गतानादित्वानन्तत्वयोर्मृषात्वात् , यत एवमतः स्वाज्ञदृष्टिमवलम्ब्यैव तयोरेकया सकलब्रह्मशरणो ऽनावृत्तिं क्रममुक्तिं याति । अन्यया कृष्णया गत्या वेदोक्तेष्टापूर्तादिकर्मकर्ता त्वावर्तते पुनर्जन्म भजतीत्यर्थः ।  
+एवमुक्तप्रकारेण मार्गद्वययाथात्म्यं यो जानाति स पूर्ववत्तत्र न मुह्यतीत्याह—
 </details>
 </details>
 
@@ -148,6 +171,11 @@ avartate, he returns; punah, again.
 
 ॥8.26॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+These indeed are the bright and dark paths of the world declared eternal ; by the first he attains to the non-returning state; by the other he comes back again.
+</details>
 </details>
 
 </div>
@@ -163,6 +191,24 @@ avartate, he returns; punah, again.
 <details><summary>शङ्करनारायणः</summary>
 
 8.26 Sukla-krsne etc. By the first of these two courses the non-return i.e., the liberation is attained, and by the other, the enjoyment \[of the mundane life\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते ।  
+अनयोर्यात्यनावृत्तिमेकयावर्ततेऽन्यया ॥ २६ ॥
+
+एते यथोक्ते द्वे गती प्राणापानवृत्तिरूपौ  
+देवयानपितृयाणसंज्ञौ द्वौ मार्गौ जगतः सर्वलोकस्य शाश्वते  
+नित्ये । तेन न सर्वः कश्चित् जनः प्राणमार्गाश्रयणेन  
+देहादुत्क्रामति, किन्तु अपानमार्गाश्रयणेन देहान्तरे संक्रामति ।  
+ब्रह्मविदो योगिनश्च अयं विशेषो यत् अनयोः गत्योर्मध्यात् एकया  
+ऊर्ध्ववाहप्राणरूपया शुक्लया गता यथाप्रतिपादितेन प्रकारेण  
+अन्तकाले समाश्रितया ब्रह्मवित् अनावृत्तिं याति ब्रह्म प्राप्नोति । योगी तु  
+तयैव उत्क्रामन् अन्यया अपानरूपया कृष्णया उक्तेन हेतुना आवर्तते  
+विशिष्टदेहान्तरे संक्रामति ॥ २६ ॥
+
+यतः -
 </details>
 </details>
 
@@ -234,6 +280,16 @@ returns.\*
 (he) goes; अनावृत्तिम् to nonreturn; अन्यया by another; आवर्तते (he)
 returns; पुनः again.Commentary The bright path is the path to the gods taken by the devotees. The dark path is of the manes taken by those who perform sacrifices or charitable acts with the expectation of rewards.
 These two paths are not open to the whole world. The bright path is open to the devotees and the dark one to those who are devoted to the rituals. These paths are as eternal as the Samsara.World here means devotees or people devoted to ritual.Pitriloka or Chandraloka is Svarga or heaven.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+These two paths of the world, the bright and the dark, are codsidered to be eternal; by one, one returns not, and by the other, one returns.
+</details>
+
+<details><summary>Telang</summary>
+
+These two paths, bright and dark, are deemed to be eternal in this world. By the one, (a man) goes never to return, by the other he comes back.
 </details>
 </details>
 

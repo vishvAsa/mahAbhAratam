@@ -56,6 +56,11 @@ _ब्रह्माजी बोले—_ महर्षिगण! पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Brahmana said, 'From the unmanifest first sprang Mahat (the Great Soul) endued with great intelligence, the source of all the qualities. That is said to be the first creation. The Great Soul is signified by these synonymous words--the Great Soul, Intelligence, Vishnu, Jishnu, Sambhu of great valour, the Understanding, the means of acquiring knowledge, the means of perception, as also fame, courage, and memory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानात्मा मतिर्विष्णुर्जिष्णुः शम्भुश्च वीर्यवान्।  
@@ -85,6 +90,11 @@ _ब्रह्माजी बोले—_ महर्षिगण! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowing this, a learned Brahmana has never to encounter delusion. It has hands and feet on every side, it has ears on every side. It stands, pervading everything in the universe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +127,11 @@ _ब्रह्माजी बोले—_ महर्षिगण! पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of great power, that Being is stationed in the heart of all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाप्रभावः पुरुषः सर्वस्य हृदि निश्चितः।  
@@ -140,6 +155,11 @@ _ब्रह्माजी बोले—_ महर्षिगण! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Minuteness, Lightness and Affluence, are his. He is the lord of all, and identical with effulgence, and knows not decay. In Him are all those who comprehend the nature of the understanding, all those who are devoted to goodness of disposition, all those who practise meditation, who are always devoted to Yoga, who are firm in truth, who have subdued their senses, who are possessed of knowledge, who are freed from cupidity, who have conquered wrath, who are of cheerful hearts, who are endued with wisdom, who are liberated from ideas of meum (and teum), and who are devoid of egoism.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +220,11 @@ _ब्रह्माजी बोले—_ महर्षिगण! पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All these, freed from every kind of attachment, attain to the status of Greatness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु भूतानि युज्यन्ते महाभूतेषु पञ्चसु।  
@@ -220,6 +245,11 @@ _ब्रह्माजी बोले—_ महर्षिगण! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That person who understands that holy and high goal, viz., the Great Soul, becomes freed from delusion. The self-born Vishnu becomes the Lord in the primary creations. He who thus knows the Lord lying in the cave, the Supreme, Ancient Being, of universal form, the golden one, the highest goal of all persons endued with understanding,--that intelligent man lives, transcending the understanding.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

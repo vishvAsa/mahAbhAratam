@@ -29,6 +29,11 @@ title_full = "213 जीवोत्पत्तिका वर्णन कर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'From the attribute of Passion arises delusion or loss of judgment. From the attribute of Darkness, O bull of Bharata's race, arise wrath and cupidity and fear and pride. When all these are destroyed, one becomes pure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रजसा साध्यते मोहस्तमसा भरतर्षभ।  
@@ -69,6 +74,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By obtaining purity, a person succeeds in arriving at the knowledge of the Supreme Soul which is resplendent with effulgence, incapable of deterioration, without change, pervading all things, having the unmanifest for his refuge, and the foremost of all the deities. Invested in His maya, men fall away from knowledge and become senseless, and in consequence of their knowledge being darkened, yield to wrath. From wrath, they become subject to desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य मायापिनद्धाङ्गा नष्टज्ञाना विचेतसः।  
@@ -88,6 +98,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From desire spring cupidity and delusion and vanity and pride and selfishness. From such selfishness proceeds various kinds of acts. From acts spring diverse bonds of affection and from those bonds of affection spring sorrow or misery and from acts fraught with joy and sorrow proceeds the liability to birth and death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +144,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of the obligation of birth, the liability is incurred of a residence within the womb, due to the union of vital seed and blood. That residence is defiled with excreta and urine and phlegm, and always fouled with blood that is generated there. Overwhelmed by thirst, the Chit-Soul becomes bound by wrath and the rest that have been enumerated above.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जन्मतो गर्भवासं तु शुक्रशोणितसम्भवम्।  
@@ -149,6 +169,13 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seeks, however, to escape those evils.
+
+In respect of this, women must be regarded as instruments which set the stream of Creation agoing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृष्णाभिभूतस्तैर्बद्धस्तानेवाभिपरिप्लवन् ।  
@@ -168,6 +195,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By their nature, women are Kshetra, and men are Kshetrajna in respect of attributes. For this reason, persons of wisdom should not pursue women in especial (among other objects of the world). Indeed, women are like frightful mantra-powers. They stupefy persons reft of wisdom. They are sunk in the attribute of Passion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +226,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are the eternal embodiment of the senses. In consequence of the keen desire that men entertain for women, off-spring proceed from them, due to (the action of) the vital seed. As one casts off from one's body such vermin as take their birth there but as are not on that account any part of oneself, even so should one cast off those vermin of one's body that are called children, who, though regarded as one's own, are not one's own in reality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +274,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From the vital seed as from sweat (and other filth) creatures spring from the body, influenced by the acts of previous lives or in the course of nature. Therefore, one possessed of wisdom should feel no regard for them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्रतो रसतश्चैव देहाज्जायन्ति जन्तवः।  
@@ -257,6 +299,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The attribute of Passion rests on that of Darkness. The attribute of Goodness, again, rests on that of Passion. Darkness which is unmanifest overspreads itself on Knowledge, and causes the phenomena of Intelligence and Consciousness. That knowledge possessing the attributes of Intelligence and Consciousness has been said to be the seed of embodied Souls.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रजस्तमसि पर्यस्तं सत्त्वं च रजसि स्थितम्।  
@@ -276,6 +323,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That, again, which is the seed of such knowledge is called the Jiva (or Chit-Soul). In consequence of acts and the virtue of time, the Soul goes through birth and repeated rounds of rebirth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +369,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As in a dream the Soul sports as if invested with a body which, of course, is due to the action of the mind, after the same manner, it obtains in the mother's womb a body in consequence of attributes and propensities having (past) acts for their origin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा बीजभूतेन चोद्यते यद् यदिन्द्रियम्।  
@@ -337,6 +394,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever senses while it is there, are awakened by past acts as the operating cause, become generated in Consciousness in consequence of the mind co-existing with attachments. In consequence of the past thoughts of sound that are awakened in it, the Soul, subjected to such influences, receives the organ of hearing. Similarly, from attachment to forms, its eye is produced, and from its longing after scent its organ of smelling. From thoughts of touch it acquires the skin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दरागाच्छ्रोत्रमस्य जायते भावितात्मनः ।  
@@ -356,6 +418,13 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the same way the five-fold breaths are acquired by it, viz., Prana, Apana, Vyana, Udana, and Samana, which contribute to keep the body agoing. Encased in body with all limbs fully developed in consequence (as shown above) of past acts, the Soul takes birth, with sorrow, both physical and mental, in the beginning, middle, and end. It should be known that sorrow springs from the very fact of acceptance of body (in the womb). It increases with the idea of Self. From renunciation of these (attachments which are the cause of birth), sorrow meets with an end.
+
+He that is conversant with sorrow's end attains to Emancipation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +466,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both the origin and the destruction of the senses rest in the attribute of Passion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखं विद्यादुपादानादभिमानाच्च वर्धते ।  
@@ -417,6 +491,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man of wisdom should act with proper scrutiny with the aid of the eye constituted by the scriptures. The senses of knowledge, even if they succeed in earning all their objects, never succeed in overwhelming the man that is without thirst.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणां रजस्येव प्रलयप्रभवावुभौ ।  
@@ -436,6 +515,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The embodied Soul, by making its senses weak, escapes the obligation or rebirth.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

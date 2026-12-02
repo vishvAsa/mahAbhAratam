@@ -29,6 +29,11 @@ title_full = "051 भीष्मजीके द्वारा सेनाम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Drona's son observeth well, and Kripa, too observeth rightly. As for Kama, it is only out of regard for the duties of the Kshatriya order that he desireth to fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साधु पश्यति वै द्रौणिः कृपः साध्वनुपश्यति।  
@@ -51,6 +56,11 @@ _भीष्मजी बोले—_ दुर्योधन! अश्व�
 
 साध्विति ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नैव पश्यति नाघ्राति इत्यत्र नाघ्राति अर्जुनकीर्तिसौरभं नाघ्राति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -60,6 +70,11 @@ _भीष्मजी बोले—_ दुर्योधन! अश्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+No man of wisdom can blame the preceptor. I, however, am of opinion that fight we must, considering both the time and the place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +95,11 @@ _भीष्मजी बोले—_ दुर्योधन! अश्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why should not that man be bewildered who hath five adversaries effulgent as five suns, who are heroic combatants and who have just emerged from adversity? Even those conversant with morality are bewildered in respect of their own interests. It is for this, O king, that I tell thee this, whether my words be acceptable to you or not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +126,11 @@ _भीष्मजी बोले—_ दुर्योधन! अश्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What Karna said unto thee was only for raising our (drooping) courage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वार्थे सर्वे विमुह्यन्ति येऽपि धर्मविदो जनाः।  
@@ -125,6 +150,11 @@ _भीष्मजी बोले—_ दुर्योधन! अश्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards thyself, O preceptor's son, forgive everything. The business at hand is very grave.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +181,11 @@ _भीष्मजी बोले—_ दुर्योधन! अश्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the son of Kunti hath come, this is not the time for quarrel. Everything should now be forgiven by thyself and the preceptor Kripa. Like light in the sun, the mastery of all weapons doth reside in you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायं कालो विरोधस्य कौन्तेये समुपस्थिते।  
@@ -170,6 +205,11 @@ _भीष्मजी बोले—_ दुर्योधन! अश्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As beauty is never separated from Chandramas, so are the Vedas and the Brahma weapon both established in you.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +231,11 @@ _भीष्मजी बोले—_ दुर्योधन! अश्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is often seen that the four Vedas dwell in one object and Kshatriya attributes in another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं भवत्सु ब्राह्मण्यं ब्रह्मास्त्रं च प्रतिष्ठितम्।  
@@ -211,6 +256,11 @@ _भीष्मजी बोले—_ दुर्योधन! अश्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We have never heard of these two dwelling together in any other person than the preceptor of the Bharata race and his son. Even this is what I think.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतत् समस्तमुभयं कस्मिंश्चिदनुशुश्रुम ।  
@@ -230,6 +280,11 @@ _भीष्मजी बोले—_ दुर्योधन! अश्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the Vedantas, in the Puranas, and in old histories, who save Jamadagni, O king, would be Drona's superior? A combination of the Brahma weapon with the Vedas,--this is never to be seen anywhere else. O preceptor's son, do thou forgive. This is not the time for disunion. Let all of us, uniting, fight with Indra's son who hath come.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +327,11 @@ _भीष्मजी बोले—_ दुर्योधन! अश्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of all the calamities that may befall an army that have been enumerated by men of wisdom, the worst is disunion among the leaders.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +382,11 @@ _अश्वत्थामाने कहा—_ पुरुषश्रे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Aswatthaman said, 'O bull among men, these thy just observations, need not be uttered in our presence; the preceptor, however, filled with wrath, had spoken of Arjuna's virtues. The virtues of even an enemy should be admitted, while the faults of even one's preceptor may be pointed out; therefore one should, to the best of his power, declare the merits of a son or a disciple.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +455,13 @@ _दुर्योधनने कहा—_ आचार्य! क्षम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana said, 'Let the preceptor grant his forgiveness and let peace be restored. If the preceptor be at one with us, whatever should be done (in view of the present emergency) would seem to have been already done.'
+
+"Vaisampayana continued, 'Then, O Bharata, Duryodhana assisted by Kama and Kripa, and the high-souled Bhishma pacified Drona.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो द्रोणं क्षमयामास भारत।  
@@ -417,6 +489,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Drona said, 'Appeased I have already been at the words first spoken by Bhishma, the son of Santanu. Let such arrangements be made that Partha may not be able to approach Duryodhana in battle. And let such arrangements be made that king Duryodhana may not be captured by the foe, in consequence either of his rashness or want of judgment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेतत् प्रथमं वाक्यं भीष्मः शान्तनवोऽब्रवीत्।  
@@ -434,6 +511,11 @@ _तब द्रोण बोले—_ शान्तनुनन्दन �
 
 प्रथमं मुख्यं भेदो न कार्यः क्षन्तव्यं चेति यदुक्तं तेनैवाहं वाक्येन प्रसन्नोऽस्मि ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पश्यतो हि गुरोः इत्यत्र मत्स्यान् प्रतिभटतया उपस्थितान् मत्स्यान् पश्यतः गुरोः कोपः कारितो येन तत् कोपकारितं कर्णे कोपकरणमित्यर्थः, निवृत्तम् । युद्धार्थं वैरिषु सन्नद्धेषु सत्सु अन्तःकलहस्य नायं काल इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -443,6 +525,11 @@ _तब द्रोण बोले—_ शान्तनुनन्दन �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arjuna hath not, to be sure, revealed himself before the expiry of the term of exile. Nor will he pardon this act (of ours) today, having only recovered the kine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +555,11 @@ _तब द्रोण बोले—_ शान्तनुनन्दन �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let such arrangements, therefore, be made that he may not succeed in attacking Dhritarashtra's son and defeating our troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +592,11 @@ _तब द्रोण बोले—_ शान्तनुनन्दन �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like myself (who am doubtful of the completion of period of exile) Duryodhana also had said so before. Bearing it in mind, it behoveth the son of Ganga to say what is true.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तं दुर्योधनेनापि पुरस्ताद् वाक्यमीदृशम्।  
@@ -524,6 +621,11 @@ _तब द्रोण बोले—_ शान्तनुनन्दन �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 पुरस्ताद्वाक्यमुक्तम् । अज्ञातवासकालः पूर्णो न वेति प्रथमं विचार्यमित्येवंरूपम् ॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुरस्ताद्वाक्यमीदृशम् इत्यत्र ईदृशम् अज्ञातवासकालः पूर्णो नाभूदितीदृशम् ।
 </details>
 </details>
 

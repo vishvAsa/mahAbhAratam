@@ -31,6 +31,11 @@ title_full = "086 कर्णके साथ युद्ध करनेक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Beholding the gigantic and roaring Karna, incapable of being resisted by the very gods, advancing like the surging sea, that bull amongst men, viz., he of Dasharha's race, addressed Arjuna, saying, "That car-warrior having white steeds and owning Shalya for his driver cometh hither with whom thou art to contend in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमायान्तमभिप्रेक्ष्य वेलोद्‌वृत्तमिवार्णवम् ।  
@@ -59,6 +64,11 @@ _संजय कहते हैं—_ राजन्! सीमाको ल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O Dhananjaya, summon all thy coolness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन ते सह योद्धव्यं स्थिरो भव धनंजय।  
@@ -86,6 +96,11 @@ _संजय कहते हैं—_ राजन्! सीमाको ल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold then, O son of Pandu, the well-equipped car of Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +131,11 @@ _संजय कहते हैं—_ राजन्! सीमाको ल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+White steeds are yoked unto it and Radha's son himself is the warrior that stands upon it. Teeming with banners and decked with rows of bells, it looks like a celestial car borne along the welkin by steeds white in hue. Behold also the standard of the high-souled Karna, bearing the device of the elephant's rope, and looking like the bow of Indra himself that divides the firmament by a clear line. Behold Karna as he advanceth from desire of doing what is agreeable to Dhritarashtra's son, shooting showers of shafts like the clouds pouring torrents of rain. There the royal chief of the Madras, stationed on the fore-part of the car, guideth the steeds of Radha's son of immeasurable energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +190,11 @@ _संजय कहते हैं—_ राजन्! सीमाको ल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hear the peal of their drums and the fierce blare of their conchs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु दुन्दुभिनिर्घोषं शङ्खशब्दं च दारुणम् ॥ ८ ॥  
@@ -195,6 +220,11 @@ _संजय कहते हैं—_ राजन्! सीमाको ल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hear, O son of Pandu, the diverse leonine roars coming from every side. Hear the terrible twang, silencing all other loud sounds, of the bow (Vijaya) stretched by Karna of immeasurable energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +252,11 @@ _संजय कहते हैं—_ राजन्! सीमाको ल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There the mighty car-warriors among the Pancalas, with their followers, are breaking like a herd of deer in the great forest at the sight of an angry lion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते दीर्यन्ति सगणाः पञ्चालानां महारथाः ॥ १० ॥  
@@ -248,6 +283,11 @@ _संजय कहते हैं—_ राजन्! सीमाको ल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee, O son of Kunti, to slay the Suta's son with every care. No other person save thee can venture to bear the shafts of Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वयत्नेन कौन्तेय हन्तुमर्हसि सूतजम् ॥ ११ ॥  
@@ -273,6 +313,11 @@ _संजय कहते हैं—_ राजन्! सीमाको ल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is well known to me that thou art competent to vanquish in battle the three worlds with all their mobile and immobile creatures including the very gods and the Gandharvas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +349,13 @@ _संजय कहते हैं—_ राजन्! सीमाको ल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What need be said about battling with that puissant one, when people are incapable of even gazing at him, viz., the fierce and terrible Isana, that great god, the three-eyed Sarva, otherwise called Kapardin? Thou, however, hadst, by battle, gratified that god of gods himself, that Siva who is the source of bliss unto all creatures, that deity called Sthanu. The other deities also have all given thee boons. Through the grace, O Partha, of that god of gods, that deity armed with a trident, slay Karna, O mighty-armed one, like Indra slaying the Asura Namuci. Let prosperity be ever with thee, O Partha, and do thou obtain victory in battle."
+
+"'Arjuna said, "My victory, O Krishna, is, certain. There is no doubt in this, since thou, O slayer of Madhu, that art the master of all the worlds, art pleased with me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +419,11 @@ _अर्जुनने कहा—_ मधुसूदन श्रीकृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Urge the steeds, O Hrishikesha, and my car, O great car-warrior! Today Phalguna will not return from battle without slaying Karna. Behold Karna slain today and cut in pieces with my shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चोदयाश्वान् हृषीकेश रथं मम महारथ।  
@@ -386,6 +443,11 @@ _अर्जुनने कहा—_ मधुसूदन श्रीकृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, O Govinda, thou wilt today behold me slain with (Karna's) arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +469,11 @@ _अर्जुनने कहा—_ मधुसूदन श्रीकृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That terrible battle, capable of stupefying the three words, is at hand. As long as the earth will last, people will speak of it."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपस्थितमिदं घोरं युद्धं त्रैलोक्यमोहनम्।  
@@ -427,6 +494,11 @@ _अर्जुनने कहा—_ मधुसूदन श्रीकृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saying these words unto Krishna who is never tired with exertion, Partha quickly proceeded on his car against Karna like an elephant against a rival elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवंस्तदा पार्थः कृष्णमक्लिष्टकारिणम्।  
@@ -446,6 +518,11 @@ _अर्जुनने कहा—_ मधुसूदन श्रीकृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once more Partha of great energy said unto Krishna, that chastiser of foes, these words, "Urge the steeds, O Hrishikesha, for time passeth." Thus addressed by the high-souled son of Pandu, Keshava wished him victory and urged steeds as fleet as thought.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +553,11 @@ _अर्जुनने कहा—_ मधुसूदन श्रीकृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that car of Pandu's son, possessed of great speed, soon reached the front of Karna's car.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

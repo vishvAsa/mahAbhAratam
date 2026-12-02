@@ -31,6 +31,11 @@ title_full = "131 भगवान् श्रीकृष्णका विश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After Vidura had said this, Kesava, that slayer of hostile divisions, endued with great energy, addressed Dhritarashtra's son, Duryodhana, and said, 'From delusion, O Suyodhana, thou regardest me to be alone, and it is for this, O thou of little understanding, that thou seekest to make me a captive after vanquishing me by violence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरेणैवमुक्तस्तु केशवः शत्रुपूगहा ।  
@@ -58,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here, however, are all the Pandavas and all the Vrishnis and Andhakas. Here are all the Adityas, the Rudras, and the Vasus, with all the great Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहैव पाण्डवाः सर्वे तथैवान्धकवृष्णयः।  
@@ -79,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying this Kesava, that slayer of hostile heroes burst out into a loud laughter. And as the high-souled Sauri laughed, from his body, that resembled a blazing fire, issued myriads of gods, each of lightning effulgence, and not bigger than the thumb. And on his forehead appeared Brahman, and on his breast Rudra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +127,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on his arms appeared the regents of the world, and from his mouth issued Agni, the Adityas, the Sadhyas, the Vasus, the Aswins, the Marutas, with Indra, and the Viswedevas. And myriads of Yakshas, and the Gandharvas, and Rakshasas also, of the same measure and form, issued thence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकपाला भुजेष्वासन्नग्निरास्यादजायत ।  
@@ -142,6 +162,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from his two arms issued Sankarshana and Dhananjaya. And Arjuna stood on his right, bow in hand, and Rama stood on his left, armed with the plough.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रादुरास्तां तथा दोर्भ्यां संकर्षणधनंजयौ।  
@@ -162,6 +187,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And behind him stood Bhima, and Yudhishthira, and the two sons of Madri, and before him were all the Andhakas and the Vrishnis with Pradyumna and other chiefs bearing mighty weapons upraised.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +220,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on his diverse arms were seen the conch, the discus, the mace, the bow called Saranga, the plough, the javelin, the Nandaka, and every other weapon, all shining with effulgence, and upraised for striking.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +255,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And from his eyes and nose and ears and every part of his body, issued fierce sparks of fire mixed with smoke. And from the pores of his body issued sparks of fire like unto the rays of the sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेत्राभ्यां नस्ततश्चैव श्रोत्राभ्यां च समन्ततः।  
@@ -243,6 +283,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding that awful form of the high-souled Kesava, all the kings closed their eyes with affrighted hearts, except Drona, and Bhishma, and Vidura, endued with great intelligence, greatly blessed Sanjaya, and the Rishis, possessed of wealth of asceticism, for the divine Janardana gave unto them this divine sight on the occasion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +383,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding in the (Kuru) court that highly wonderful sight, celestial drums beat (in the sky) and a floral shower fell (upon him).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीन्महाबाहुर्धृतराष्ट्रं जनार्दनः ।  
@@ -383,6 +433,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the whole Earth trembled (at the time) and the oceans were agitated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्धचक्षुषमासीनं धृतराष्ट्रं नराधिपाः ।  
@@ -402,6 +457,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata's race, all the denizens of the earth were filled with great wonder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +489,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that tiger among men, that chastiser of foes, withdrew that divine and highly wonderful, and extremely varied and auspicious form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पुरुषव्याघ्रः संजहार वपुः स्वकम्।  
@@ -448,6 +513,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And arm-in-arm with Satyaki on one side and Hridika's son (Kritavarman) on the other, and obtaining permission of the Rishis, the slayer of Madhu went out.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +539,13 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And during the uproar that then took place, the Rishis, Narada and others vanquished, for repairing to their respective places.
+
+And this also was another wonderful incident that happened.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयोऽन्तर्हिता जग्मुस्ततस्ते नारदादयः ।  
@@ -489,6 +566,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing that tiger among men leave the court, the Kauravas with all the kings followed him, like the gods following Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रस्थितमभिप्रेक्ष्य कौरवाः सह राजभिः।  
@@ -508,6 +590,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sauri, however, of immeasurable soul, without bestowing a single thought on those that followed him, issued from the court, like a blazing fire mixed with smoke.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -530,6 +617,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he beheld (at the gate his charioteer) Daruka waiting with his large white car, furnished with rows of tinkling bells, decked with golden ornaments, and endued with great speed, the clatter of whose wheels resounded like the rumbling of the clouds, and which was covered all over with white tiger-skins, and unto which were harnessed his steeds Saivya (and others).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -558,6 +650,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there also appeared, mounted on his car, that favourite hero of Vrishnis, the mighty car-warrior Kritavarman, the son of Hridika.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव रथमास्थाय कृतवर्मा महारथः।  
@@ -578,6 +675,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that chastiser of foes, Sauri, who had his car ready, was about to depart, king Dhritarashtra addressed him once more and said, 'O grinder of foes, thou hast seen, O Janardana, the power I wield over my sons!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपस्थितरथं शौरिं प्रयास्यन्तमरिंदमम् ।  
@@ -597,6 +699,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast, indeed, witnessed all with thy own eyes. Nothing now is unknown to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +731,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing me endeavour to bring about peace between the Kurus, and the Pandavas, in fact, knowing the state (in which I am), it behoveth thee not to entertain any suspicion regarding me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरूणां शममिच्छन्तं यतमानं च केशव।  
@@ -650,6 +762,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Kesava, I have no sinful feelings towards the Pandavas. Thou knowest what words have been spoken by me to Suyodhana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे पापोऽस्त्यभिप्रायः पाण्डवान् प्रति केशव।  
@@ -669,6 +786,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Kauravas and all the kings of the Earth, also know, O Madhava, that I have made every endeavour to bring about peace.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +816,11 @@ _उस समय धृतराष्ट्रने कहा—_ कमल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The mighty-armed Janardana then addressed Dhritarashtra, Drona, grandsire Bhishma, Kshattri, Vahlika, and Kripa and said, 'Ye have yourselves witnessed all that hath happened in the assembly of the Kurus, viz., how wicked Duryodhana, like an uneducated wretch, left the court from anger, and how king Dhritarashtra also describeth himself to be powerless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +867,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With the permission of you all, I shall now go back to Yudhishthira.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वदत्यनीशमात्मानं धृतराष्ट्रो महीपतिः ।  
@@ -759,6 +891,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saluting them, that bull amongst men, Sauri then mounted his car and set out.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -780,6 +917,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those heroic bulls amongst the Bharatas, those mighty bowmen, viz., Bhishma, Drona, and Kripa, and Kshattri, and Aswatthaman and Vikarna, and that mighty car-warrior Yuyutsu, all began to follow him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मो द्रोणः कृपः क्षत्ता धृतराष्ट्रोऽथ बाह्लिकः।  
@@ -799,6 +941,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Kesava, on his large white car, furnished with rows of tinkling bells, proceeded then, in the very sight of the Kurus, to the abode of his paternal aunt (Kunti).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

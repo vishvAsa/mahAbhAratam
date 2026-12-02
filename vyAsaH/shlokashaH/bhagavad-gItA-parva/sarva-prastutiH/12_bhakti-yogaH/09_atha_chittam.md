@@ -46,6 +46,11 @@ title = "09 अथ चित्तम्"
 (Abhyasa Yoga)'. By the repeated practice of remembrance full of immense love, concentrate your mind on Me the ocean of manifold attributes innate to Me like, beauty, affability, friendliness, affection,
 compassion, sweetness, majesty, magnanimity, heroism, valour, might, omniscience, freedom from wants, unfailing resolves, sovereignty over all, being the cause of all etc., and being antagonistic to all that is evil. All these attributes are of unlimited excellence in the Supreme Person.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'If, to firmly plant in me the mind, thou art unable, then by means of practice, seek, Dhanañjaya! to reach Me.'
+</details>
 </details>
 
 </div>
@@ -126,6 +131,7 @@ concentration of the mind, is abhyasa-yoga.
 तत्त्वज्ञानधनमाहरिष्यसीति न तवाश्चर्यमिति संबोधनार्थः।
 </details>
 
+
 <details><summary>रामरायः - ९</summary>
 
 अथेति। अथ त्वं मयि चित्तं स्थिरं यथा तथा समाधातुं न शक्नोषि चेत् , हे धनञ्जय ! ततो मामभ्यासयोगेनाप्तुमिच्छ। यथाऽवोचमिति। यथाऽहमुक्तवानस्मि तथा मदुक्तप्रकारेण मयि विश्वरूपे। अभ्यासपदार्थमाह— चित्तस्येति। स्वाभिमते सुन्दरे कस्मिंश्चित् पद्मादिवस्तुनि विषयान्तराच्चित्तमानीय स्थापयेत्। तच्चेच्चित्तं सहजचापल्याद् विषयान्तरं गच्छति, तर्हि पुनरपि तदानीय पद्मादिवस्तुनि स्थापयेत्। एवं प्रत्यहं बलादपि चित्तमेकस्मिन् वस्तुनि स्थापयेच्चिरम्। एवङ्करणमभ्यासः। अनेन चाभ्यासेन चित्तसमाधाने पुरुषः शक्तो भवति। चित्तसमाधनं नाम चित्तस्य स्वाभिमतेऽर्थे चिरं स्थापनम्। ततश्च पद्मादाविव विश्वरूपेऽपीश्वरे चित्तसमाधानं स्यादिति भवेत् तस्य विश्वरूपप्राप्तिरिति। मां विश्वरूपं प्राप्तुमिति। विश्वरूपं मां साक्षात्कर्तुमित्यर्थः। विश्वरूपे मनः स्थापयितुमिति यावत्। विश्वरूपात्मना मनः परिणमयितुमिति फलितार्थः। ध्यानेन हि ध्यातुर्ध्येयात्मता स्यादिति। 
@@ -135,6 +141,23 @@ concentration of the mind, is abhyasa-yoga.
 [^१_५६८]: ‘अस गतिदीप्त्यादानेषु’ इति भौवादिकस्य धातोः रूपमिदम् । ‘अभ्यस्यति’ इति तु ‘असु क्षेपणे’ दैवादिकस्येति बोध्यम्।
 
 [[५६८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+If thou art unable to fix thy thought steadily on Me, then by yoga of constant practice do thou seek to reach Me, O Dhananjaya.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अथेति । प्रज्ञाबलेन ज्ञानधनं जयतीति हे धनंजय अथवोक्तरीत्या मयि विश्वरूपे परमात्मनि स्थिरं निश्चलं यथा तथा चित्तं समाधातुं सम्यक् स्थापयितुं यदि न शक्नोषि तर्हि त्वमभ्यासयोगेन विपरीतप्रत्ययान् तिरस्कृत्य सजातीयप्रत्ययावृत्तिरभ्यासः घटपटादिप्रत्ययप्रविलापनपूर्वकं सर्वमिदं भौतिकमेवेति सर्वप्रमाणसिद्धे सर्वस्य भौतिकत्वप्रत्यये चिरकालं नित्यं निरन्तरं तात्पर्येण समभ्यस्यमाने सदा सर्वत्र भौतिकप्रत्ययो विपरीतप्रत्ययानन्तरितो दृढतरः समुदेति । तेन मनश्चलनहेतूनां घटादिप्रत्ययानां सवासनानां संशये सति मनः सुस्थिरं भवति । एवं सर्वस्य भौतिकमात्रत्वप्रत्ययाभ्यासः सगुणब्रह्मोपास्तिसिद्धेरुपायत्वायो᳙ग इत्युच्यते । स चासौ योगश्च तेनाऽभ्यासयोगेन मनसि निश्चले सति ततस्तदनन्तरं विश्वरूपं मां परमेश्वरमाप्तुं सर्वत्र भौतिकत्वप्रत्ययं त्यक्त्वा सर्वं ब्रह्मैवेति सगुणं ब्रह्म मां विश्वरूपं ब्रह्मप्रत्ययैरूपासितुमिच्छ त्वमिच्छां कुरु । सर्वं ब्रह्मैवेति सर्वं मामेव भावयेत्यर्थः ।  
+उक्तलक्षणाभ्यासयोगेनापि ब्रह्मोपासितुमशक्तस्यातिमन्दबुद्धेः साधनान्तरमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अथेति । हे धनंजय ! पूर्वोक्तार्थद्योतको ऽथशब्दः । अथ यथोक्तं तथा मयि चित्तं समाधातुं स्थिरीकर्तुं न शक्नोषि यदि तदा ततः पश्चात् स्थूलप्रतिमाऽऽदौ पौनःपुन्येन मनः प्रत्याहृत्य स्थिरीकरणमभ्यासः, स एव योगः, तेनाभ्यासयोगेन विश्वरूपधरं मामाप्तुमिच्छ प्रार्थयेत्यर्थः ।  
+तत्राप्यशक्तश्चेत् मदर्थं कर्म कुर्वित्याह—
 </details>
 </details>
 
@@ -151,6 +174,11 @@ concentration of the mind, is abhyasa-yoga.
 <details><summary>जयतीर्थः</summary>
 
 ॥12.9॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Or if thou canst not steadily fix thy mind on Me, seek then to reach Me by means of constant practice, O Dhananjaya.
 </details>
 </details>
 
@@ -171,6 +199,12 @@ concentration of the mind, is abhyasa-yoga.
 <details><summary>शङ्करनारायणः</summary>
 
 12.9 Atha etc. to cause the mind \[to enter into the Lord\] is hard to achieve without the descent of the Lord's Grace with greater force, and without the favour of the revered preceptors, pleased \[by services etc.\] for a considerable period of time. Hence, practice \[is prescribed\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथावेशयितुं चित्तं न शक्नोषि मयि स्थिरम् ।  
+अभ्यासयोगेन ततो मामिच्छाप्तुं धनञ्जय ॥ ९ ॥
 </details>
 </details>
 
@@ -246,6 +280,16 @@ then, O Dhananjaya, seek to attain Me through the Yoga of Practice.
 12.9 अथ if; चित्तम् the mind; समाधातुम् to fix; न not; शक्नोषि (thou)
 art able; मयि in Me; स्थिरम् steadily; अभ्यासयोगेन by the Yoga of constant practice; ततः them; माम् Me; इच्छ wish; आप्तुम् to reach;
 धनञ्जय O Arjuna.Commentary Abhyasa Yoga Abhyasa is constant practice to steady the mind and fix it on one point the practice of repeatedly withdrawing the mind from all sorts of sensual objects and fixing it again and again on one particular object or the Self. The constant effort to separate or detach oneself from the illusory five sheaths and identify oneself with the Atman is also Abhyasa. If you are not able to fix your mind and intellect wholly on the Lord all the time; then do it for some time at least. If your mind wanders much; try to fix it on the Lord through the continous practice of remembrance. Resort to the worship of the images of God; feeling His Living Presence in them. This will also help you.Why did Lord Krishna address Arjuna by the name Dhananjaya here Surely there is some significance. Arjuna conered many people and brought immense wealth for the Rajasuya Yajna performed by Yudhishthira. For such a man of great powers and splendour; it is not difficult to coner this mind; and obtain the spiritual wealth of knowledge of the Self. This is what Lord Krishna meant when He addressed Arjuna by the name Dhananjaya.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If, however, you are not able to fix the mind steadily on Me, then through the Yoga of practice seek to attain Me, O Dhanañjaya.
+</details>
+
+<details><summary>Telang</summary>
+
+But if you are unable to fix your mind steadily on me, then, O Dhanañgaya! endeavour to obtain me by the abstraction of mind (resulting) from continuous meditation. If you are unequal even to continuous meditation, then let acts for (propitiating) me be your highest (aim).
 </details>
 </details>
 

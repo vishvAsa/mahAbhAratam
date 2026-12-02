@@ -54,6 +54,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After Kripa had thus been taken away, the invincible Drona of red steeds, taking up his bow to which he had already stringed an arrow, rushed towards Arjuna of white steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु रुक्मरथं दृष्ट्वा गुरुमायान्तमन्तिकात्।  
@@ -112,6 +117,11 @@ _अर्जुनने कहा—_ सारथे! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding at no great distance from him the preceptor advancing on his golden car, Arjuna that foremost of victorious warriors, addressing Uttara, said, 'Blessed be thou, O friend, carry me before that warrior on whose high banner-top is seen a golden altar resembling a long flame of fire and decked with numerous flags placed around, and whose car is drawn by steeds that are red and large, exceedingly handsome and highly-trained, of face pleasant and of quiet mien, and like unto corals in colour and with faces of coppery hue, for that warrior is Drona with whom I desire to fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवाः शोणाः प्रकाशन्ते बृहन्तश्चारुवाहिनः।  
@@ -146,6 +156,11 @@ _अर्जुनने कहा—_ सारथे! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of long arms and endued with mighty energy possessed of strength and beauty of person, celebrated over all the worlds for his prowess, resembling Usanas himself in intelligence and Vrihaspati in knowledge of morality, he is conversant with the four Vedas and devoted to the practice of Brahmacharya virtues.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्ध्या तुल्यो ह्युशनसा बृहस्पतिसमो नये।  
@@ -159,6 +174,16 @@ _अर्जुनने कहा—_ सारथे! तुम्हार�
 ये बुद्धिमें शुक्राचार्य और नीतिमें बृहस्पतिके समान हैं। [*]मारिष! इनमें चारों वेद, ब्रह्मचर्य, संहार-विधिसहित सम्पूर्ण दिव्यास्त्र और समस्त धनुर्वेद सदा प्रतिष्ठित है॥६-७॥
 
 [*]: ‘आर्यस्तु मारिषः’ (अमरकोष)।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अर्जुनेनापरं सह इत्यत्र अर्जुनेन सह अपरम् अन्यं सन्तम् ।
+
+अभिविद्धैः शितैर्बाणैः इत्यत्र अतिशयेन विद्धं वेधो येभ्य-  
+स्तैः, भावे क्तप्रत्यये कृते विद्धमिति वेधो लभ्यते । बाणैः रथानां अश्वादिभ्यः अनन्तरं विद्धं वेधो नासीत्; किन्तु युगपदेव । एवमुत्तरत्रापि योजना ।
+
+न च रुध्येद्गतिः इत्यत्र रोधं प्रतिबन्धं न प्राप्नुयात् ।
 </details>
 </details>
 
@@ -190,6 +215,11 @@ _अर्जुनने कहा—_ सारथे! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O friend, the use of the celestial weapons together with the mysteries of their withdrawal and the entire-science of weapons, always reside in him. Forgiveness, self-control, truth, abstention from injury, rectitude of conduct,--these and countless other virtues always dwell in that regenerate one. I desire to fight with that highly-blessed one on the field. Therefore, take me before the preceptor and carry me thither, O Uttara.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनाहं योद्धुमिच्छामि महाभागेन संयुगे।  
@@ -215,6 +245,11 @@ _अर्जुनने कहा—_ सारथे! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed by Arjuna, Virata's son urged his steeds decked with gold towards the car of Bharadwaja's son. And Drona also rushed towards the impetuously advancing Partha, the son of Pandu,--that foremost of car-warriors,--like an infuriate elephant rushing towards an infuriate compeer. And the son of Bharadwaja then blew his conch whose blare resembled that of a hundred trumpets. And at that sound the whole army become agitated like the sea in a tempest. And beholding those excellent steeds red in hue mingling in battle with Arjuna's steeds of swan-like whiteness endued with the speed of the mind, all the spectators were filled with wonder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेनैवमुक्तस्तु वैराटिर्हेमभूषणान् ।  
@@ -234,6 +269,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing on the field of battle those car-warriors--the preceptor Drona and his disciple Partha--both endued with prowess, both invincible, both well-trained, both possessed of great energy and great strength, engaged with each other, that mighty host of the Bharatas began to tremble frequently. And that mighty car-warrior Partha, possessed of great prowess and filled with joy upon reaching Drona's car on his own, saluted the preceptor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +321,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that slayer of hostile heroes, the mighty armed son of Kunti, then addressed Drona in an humble and sweet tone, saying, 'Having completed our exile in the woods, we are now desirous of avenging our wrongs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शोणान् सदश्वांस्तान् हंसवर्णैर्मनोजवैः।  
@@ -307,6 +352,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even invincible in battle, it doth not behove thee to be angry with us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +407,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 तदनन्तर शत्रुवीरोंका नाश करनेवाले महारथी और महापराक्रमी कुन्तीपुत्र महाबाहु अर्जुन हर्षोल्लासमें भर गये और आचार्य द्रोणके रथसे अपना रथ भिड़ाकर उन्हें प्रणाम करके हँसते हुए-से शान्तिपूर्वक मधुर वाणीमें यों बोले—॥१६-१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रथाङ्गदेशमुत्सृज्य इत्यत्र रथाङ्गदेशं रथचक्रप्रदेशम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -368,6 +423,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sinless one, I will not strike thee unless thou strikest me first.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +487,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this is my intention.
+
+It behoveth thee to act as thou choosest.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शरसहस्रेण रथं पार्थस्य वीर्यवान्।  
@@ -452,6 +519,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed Drona discharged at him more than twenty arrows. But the light-handed Partha cut them off before they could reach him. And at this, the mighty Drona, displaying his lightness of hand in the use of weapons, covered Partha's car with a thousand arrows. And desirous of angering, Partha, that hero of immeasurable soul, then covered his steeds of silvery whiteness with arrows whetted on stone and winged with the feathers of the Kanka bird.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +624,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the battle between Drona and Kiritin thus commenced, both of them discharging in the encounter arrows of blazing splendour, both well-known for their achievements, both equal to the wind itself in speed, both conversant with celestial weapons, and both endued with mighty energy, began shooting clouds of arrows to bewilder the royal Kshatriyas. And all the warriors that were assembled there were filled with wonder at sight of all this. And they all admired Drona who quickly shot clouds of arrows exclaiming,--Well done! Well done! Indeed, who else save Falguna, is worthy of fighting with Drona in battle? Surely the duties of a Kshatriya are stern, for Arjuna fighteth with even his own preceptor!--And it was thus that they who stood on the field of battle said unto one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणं हि समरे कोऽन्यो योद्‌धुमर्हति फाल्गुनात्।  
@@ -599,6 +676,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And inflamed with fire, those mighty-armed heroes standing before other, and each incapable of overcoming the other, covered each other with arrowy showers.
+
+And Bharadwaja's son, waxing worth, drew his large and unconquerable bow plated on the back with gold, and pierced Falguna with his arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्फार्य सुमहच्चापं हेमपृष्ठं दुरासदम्।  
@@ -618,6 +702,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And discharging at Arjuna's car innumerable whetted arrows possessed of solar effulgence, he entirely shrouded the light of the sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -643,6 +732,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that great car-warrior of mighty arms, violently pierced Pritha's son with keen-edged shafts even as the clouds shower upon a mountain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +766,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then taking up that foremost of bows, the Gandiva, destructive of foes and capable of withstanding the greatest strain, the impetuous son of Pandu cheerfully discharged countless shafts of various kinds adorned with gold, and that powerful warrior also baffled in a moment Drona's arrowy shower by means of those shafts shot from his own bow. And at this the spectators wondered greatly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -703,6 +802,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the handsome Dhananjaya, the son of Pritha, ranging on his car, displayed his weapons on all sides at the same time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रथेन चरन् पार्थः प्रेक्षणीयो धनंजयः।  
@@ -715,6 +819,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 रथसे विचरनेवाले कुन्तीपुत्र धनंजय सबके लिये दर्शनीय हो रहे थे। उन्होंने सब दिशाओंमें एक ही साथ अस्त्रोंकी वर्षा दिखायी और आकाशको चारों ओरसे बाणोंद्वारा ढँककर एकमात्र अन्धकारमें निमग्न-सा कर दिया। उस समय आचार्य द्रोण कुहरेसे ढके हुएकी भाँति अदृश्य हो गये॥३३-३४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चक्षुर्नसि विषाणेषु इत्यत्र चक्षुर्नसि चक्षुर्नसोः । प्राण्यङ्गत्वात् द्वन्द्वैकवद्भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -724,6 +833,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the entire welkin covered with his arrows, became one wide expanse of shade.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +888,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at this Drona become invisible like the sun enveloped in mist.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानभूत् ततः शब्दो वंशानामिव दह्यताम् ॥ ३८ ॥
@@ -782,6 +901,12 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय जलते हुए बाँसोंके चटखनेका-सा बड़ा भयंकर शब्द हो रहा था॥३८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+खगयानाभिसंवीतैः इत्यत्र खगानां यानानि गमनसाधनानि पत्राणि यात्यनेनेति व्युत्पत्त्या यानपदस्य निष्पन्नत्वात्, तैः संवीतैः  
+सम्बद्धैरिति शराणां विशेषणम् । संविष्टैः वनं प्रविष्टैः खगमैः पक्षिभिरिव लोहितेषु रक्तेषु प्रवणैः नम्रैः खगैः खे गच्छन्तीति खगाः शराः तैः ।
 </details>
 </details>
 
@@ -812,6 +937,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And shrouded by those excellent arrows on all sides, Drona looked like a mountain on fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -849,6 +979,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 वे सभी पक्षधारी बाण-समुदाय आचार्य द्रोणके धनुषसे प्रकट हुए थे। आकाशमें उन बाणोंका समूह परस्पर सटकर एक ही विशाल बाणके समान दिखायी देता था॥४१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सकृतेऽवकृतं शेकुः इत्यत्र सकृते कृतेन युद्धकर्मणा सहिते पार्थे सति अवकृतं स्वाधोभागे कृतं रथम् अर्जुनरथम् अभ्यसितुम्, अमितो निरसितुं परे न शेकुरिति योजना । तैः अनभ्यस्तः अभितोऽप्यनिराकृतः स रथः अभिपपात शत्रुसेनां प्रत्येव पपात ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -858,6 +993,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding his own car completely enveloped by the arrows of Pritha's son, Drona that ornament of battle, bent his terrible and foremost of bows whose noise was as loud as that of the clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -940,6 +1080,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 विषाणाग्रैः दन्ताग्रैः ॥४५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तच्छरा द्विः शरीरेषु इत्यत्र तच्छराः पार्थशराः शरीरेषु वैरीशरीरेषु यथा द्विः द्विवारं न ससञ्जिरे, तथा बीभत्सोः रथोऽपि अनीकेषु वैरिसेनासु द्विधा न ससज्ज । एकवारं परावृत्य पुनर्वैरिसैनायां न सक्तो भवति । किन्तु पार्थशरवत् अनिवृत्त एव अग्रे अग्रे गच्छतीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1004,6 +1149,15 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And drawing that first of weapons, which was like unto a circle of fire, he discharged a cloud of keen-edged shafts.
+
+And then there were heard on the field loud sounds like the splitting of bamboos set on fire. And that warrior of immeasurable soul, shooting from his bow arrows furnished with golden wings, covered all sides, shrouding the very light of the sun. And those arrows with knots well-peeled off, and furnished with golden wings, looked like flocks of birds in the sky. And the arrows discharged by Drona from his bow, touching one another at the wings, appeared like one endless line in the sky. And those heroes, thus discharging their arrows decked with gold, seemed to cover the sky with showers of meteors. And furnished with feathers of the Kanka bird, those arrows looked like rows of cranes ranging in the autumnal sky. And the fierce and terrible encounter that took place between the illustrious Drona and Arjuna resembled that between Virata and Vasava of old. And discharging arrows at each other from bows drawn at their fullest stretch, they resembled two elephants assailing each other with their tusks. And those wrathful warriors--those ornaments of battle--fighting strictly according to established usage, displayed in that conflict various celestial weapons in due order. Then that foremost of victorious men, Arjuna, by means of his keen shafts resisted the whetted arrows shot by that best of preceptors. And displaying before the spectators various weapons, that hero of terrible prowess covered the sky with various kinds of arrows.
+
+And beholding that tiger among men, Arjuna, endued with fierce energy and intent upon striking him, that foremost of warriors and best of preceptors (from affection) began to fight with him playfully by means of smooth and straight arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शयन् वीक्षमाणानामस्त्रमुग्रपराक्रमः ।  
@@ -1022,6 +1176,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 जिघांसताऽप्यर्जुनेन सह वात्सल्यात् स्वयमक्रीडत् न तु क्रूरोऽभूत् ॥४९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सायकासनमण्डलम् इत्यत्र सायकासनं शरासनं तस्य मण्डलं मण्डलाकारः सततं दृश्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1031,6 +1190,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bharadwaja's son fought on with Falguna, resisting with his own the celestial weapons shot by the former.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1052,6 +1216,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the fight that took place between those enraged lions among men, incapable of bearing each other, was like unto encounter between the gods and the Danavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोरासीत् सम्प्रहारः क्रुद्धयोर्नरसिंहयोः ।  
@@ -1072,6 +1241,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son of Pandu repeatedly baffled with his own, the Aindra, the Vayavya, and the Agneya weapons that were shot by Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐन्द्रं वायव्यमाग्नेयमस्त्रमस्त्रेण पाण्डवः ।  
@@ -1082,6 +1256,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 पाण्डुनन्दन अर्जुन आचार्य द्रोणके छोड़े हुए ऐन्द्र, वायव्य और आग्नेय आदि अस्त्रोंको उसके विरोधी अस्त्रद्वारा बार-बार नष्ट कर देते थे॥५२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कालपक्तिसमन्वयात् इत्यत्र कालपक्तेः समन्वयात् बहुकालसम्बन्धाख्यपरिपाकात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1091,6 +1270,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And discharging keen shafts, those mighty bowmen, by their arrowy showers completely covered the sky and made a wide expanse of shade.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1118,6 +1302,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then the arrows shot by Arjuna, falling on the bodies of hostile warriors, produced the crash of thunderbolt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रार्जुनेन मुक्तानां पततां वै शरीरिषु।  
@@ -1137,6 +1326,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, elephants, cars, and horses, bathed in blood, looked like Kinsuka trees crowned with flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1160,6 +1354,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in that encounter between Drona and Arjuna, beholding the field covered with arms decked with bangles, and gorgeously-attired car-warriors, and coats of mail variegated with gold, and with banners lying scattered all about, and with warriors slain by means of Partha's arrows, the Kuru host became panic-stricken.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहुभिश्च सकेयूरैर्विचित्रैश्च महारथैः ।  
@@ -1172,6 +1371,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 द्रोणाचार्य और अर्जुनके उस युद्धमें पार्थके बाणोंसे पीड़ित हो कितने ही योद्धा मर गये थे। कितनोंकी केयूरभूषित भुजाएँ कटकर गिरी थीं। विचित्र वेष-भूषावाले महारथी धराशायी हो रहे थे। सुवर्णजटित विचित्र कवच और ध्वजाएँ वहाँ बिखरी पड़ी थीं। इन सब कारणोंसे वह सारी सेना उद्भ्रान्त (भयसे अचेत)-सी हो गयी थी॥५६-५७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चकार चार्जुनीकत्वम् इत्यत्र अर्जुनीकत्वम् अत्रार्जुनस्तत्रार्जुन इत्यर्जुनमयत्वमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1181,6 +1385,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And shaking their bows capable of bearing much strain, those combatants began to shroud and weaken each other with their shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1207,6 +1416,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, the encounter that took place between Drona and Kunti's son was dreadful in the extreme and resembled that between Vali and Vasava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः समभवद् युद्धं तुमुलं भरतर्षभ।  
@@ -1217,6 +1431,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 भरतश्रेष्ठ जनमेजय! तदनन्तर द्रोण और कुन्तीपुत्रमें बलि और इन्द्रके संग्राम-सा तुमुल युद्ध होने लगा॥५९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सहतोः शरौघान् इत्यत्र शरवघान् सहतोः सहमानयोः तयोः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1226,6 +1445,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And staking their very lives, they began to pierce each other straight arrows shot from their fully-stretched bow-strings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1248,6 +1472,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And a voice was heard in the sky applauding Drona, and saying, 'Difficult is the feat performed by Drona, inasmuch as he fighteth with Arjuna,--that grinder of foes, that warrior endued with mighty energy, of firm grasp, and invincible in battle,--that conqueror of both celestials and Daityas, that foremost of all car-warriors.' And beholding Partha's infallibility, training, fleetness of hand, and the range also of Arjuna's, arrows, Drona became amazed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1281,6 +1510,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 उस समरभूमिमें अर्जुनका कभी न चूकनेका स्वभाव, अस्त्र-शस्त्रोंकी अद्‌भुत शिक्षा, हाथोंकी फुर्ती और दूरतक बाण मारनेकी शक्ति देखकर आचार्य द्रोणको भी बड़ा विस्मय हुआ॥६३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पार्थेषुमार्गेषु इत्यत्र पार्थस्य इषूणां मार्गेष्वित्यर्थः ।
+
+पूर्वममृष्यमाण इत्यत्र पूर्वं पराभवम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1290,6 +1526,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, lifting up his excellent bow, the Gandiva the unforbearing Partha drew it now with one hand and now with another shot an arrowy shower.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1326,6 +1567,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 आयतिं सन्ततिम् ॥६५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अविक्लवम् इत्यादि क्रियाविशेषणम् । यथा भवति तथा स्थिरो भवेति पूर्वेण सम्बन्धः ।
+
+अद्भुतं मम पश्य च इत्यत्र अद्भुतं वीर्यं च पश्येत्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1336,6 +1584,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding that shower resembling a flight of locusts, the spectators wondering applauded him exclaiming, 'Excellent'! 'Excellent'! And so ceaselessly did he shoot his arrows that the very air was unable to penetrate the thick array. And the spectators could not perceive any interval between the taking up of the arrows and letting them off.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1348,6 +1601,17 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 उनके बाणोंके भीतर वायु भी प्रवेश नहीं कर पाती थी। कुन्तीनन्दन अर्जुन निरन्तर बाणोंको हाथमें लेते, धनुषपर रखते और छोड़ते थे। कोई भी उनकी इन क्रियाओंमें क्षणभरका भी अन्तर नहीं देख पाता था॥६६-६७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपारामनवारां च इत्यत्र ‘पारावारे परार्वाची तीरे पात्रं (त) यदन्तरम्’ २ इत्यमरः । पारः परतीरं ततोऽन्यत्तीरमवारः तदुभयरहितमित्यर्थः ।
+
+एको दीर्घ इवापाङ्गात् इत्यत्र पुङ्खानुपुङ्खतया निरन्तरशरागमनात् दीर्घ एकः शर इव अपाङ्गात् द्रोणकटाक्षमनुसृत्य महाशराः प्रदश्यन्ते इति योजना ।
+
+अस्याददानस्य शरान् इत्यत्र ‘असु निरसने’ इति धातोः अस्य एकं शरं प्रयुज्य पुनः शरानाददानस्येति योजना । ॥ इति सप्तपञ्चाशोऽध्यायः ॥
+
+पार्थस्य पततोऽपि च इत्यत्र पततः दिशि दिशि निपततः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1357,6 +1621,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in that fierce encounter characterised by lightness of hand in the discharge of weapons, Partha began to shoot his arrows more quickly than before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1385,6 +1654,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then all at once hundreds and thousands of straight arrows fell upon Drona's car.
+
+And, O bull of the Bharata race, beholding Drona completely covered by the wielder of the Gandiva with his arrows, the Kuru army set up exclamation of 'Oh'! and 'Alas'!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1416,6 +1692,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Maghavat, together with those Gandharvas and Apsaras that have come there, applauded the fleetness of Partha's hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवस्य तु शीघ्रास्त्रं मघवा प्रत्यपूजयत्।  
@@ -1435,6 +1716,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that mighty car-warrior, the preceptor's son, then resisted the Pandva with a mighty array of cars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1456,6 +1742,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And although enraged with Arjuna, yet Aswatthaman mentally admired that feat of the high-souled son of Pritha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थामा तु तत् कर्म हृदयेन महात्मनः।  
@@ -1475,6 +1766,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And waxing wroth, he rushed towards Partha, and discharged at him an arrowy shower like a heavy down-pour by the cloud. And turning his steeds towards Drona's son, Partha gave Drona an opportunity to leave the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1526,6 +1822,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thereupon the latter, wounded in that terrible encounter, and his mail and banner gone sped away by the aid of swift horses.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -56,6 +56,11 @@ title = "23 यत्र काले"
 
 8.23 - 8.24 Here, the term 'time' denotes a path, having many deities beginning with day and ending with year. The deities preside over divisions of time. The meaning is - I declare to you the path departing in which Yogins do not return and also the path departing in which the doers of good actions return. By the clause, 'Light in the form of fire, the day, bright fortnight, six months of the northern course,' year also is denoted.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'At what time departing, the yogīs (bhaktas), return, and (at what time) return not, that time O Bharata-Chief!footnote{Nom de Guerre and patronymic of Arjuna.} I will tell (thee).'footnote{Vide, Praṣ: Up°: I, 9 to 12.}
+</details>
 </details>
 
 </div>
@@ -175,6 +180,7 @@ that time: \[This is Ast.'s reading.-Tr.\]
 स्यात्। आम्रवणमिति च लौकिकों दृष्टान्तः।
 </details>
 
+
 <details><summary>रामरायः - २३</summary>
 
 यत्रेति। यत्र काले तु प्रयाता योगिन अनावृत्तिमावृत्तिं चैव यान्ति, हे भरतर्षभ! तं कालं वक्ष्यामि। प्रणवावेशितब्रह्मबुद्धीना- मिति। प्रणवे ओङ्कारे आवेशिता आहिता ब्रह्मबुद्धिः ब्रह्मेति दृष्टिर्यैस्तेषां तथोक्तानाम् ; प्रणवं [^१_४४५]ब्रह्मदृष्ट्योपासमानानामित्यर्थः। ‘ओमित्येकाक्षरं ब्रह्म व्याहरन्’ इति श्लोकोक्तरीत्येति भावः। ब्रह्मप्रतिपत्तये हिरण्यगर्भलोकप्राप्तये। ब्रह्मलोकप्राप्तिद्वारा परमात्मप्राप्तय इति वा। उत्तरमार्गोऽर्चिरादिमार्गः। वीक्षितार्थः अपेक्षितार्थः, तत्समर्पणार्थम् उत्तरमार्गो वक्तव्य इत्येतदर्थं ‘यत्र काल’ इत्याद्युच्यत इत्यन्वयः। ननु तर्हि उत्तरमार्ग एवोच्यताम्? अत आह— आवृत्तीति। ज्ञानिस्तुत्यर्थमज्ञानिचरित्रकथनवदिति भावः। 
@@ -253,6 +259,25 @@ that time: \[This is Ast.'s reading.-Tr.\]
 
 [[४४८]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Now, in what time departing, Yogins go to return not, as also to return, that time will I tell thee, O chief of the Bharatas.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तत्रैकेन गतानामपुनरावृत्तिमन्येन मार्गेण गतानां पुनरावृत्तिं च प्रतिपादयति—
+
+यत्रेति । योगिन इत्यत्र योगिनः योगिनः इति जसि सरूपाणामेकशेषे कृते योगिन इति रूपसिद्धिः । तत्रैकेन योगिन इति पदेन संन्यासिन उच्यन्ते, द्वितीयेन तु कर्मिणः । कर्मिणां कर्मफलसंन्यासयोगाद्वौणवृत्त्या योगित्वम् । योगिन उभयविधाः यत्र यस्मिन्काले प्रयाता मृताः सन्तः स्वयमनावृत्तिमावृत्तिं च यान्ति तं कालं वक्ष्यामि शृण्वित्यर्थः ।  
+योगिन इत्युभयविधानां योगिनां सामान्येनैकत्र मृतानामपुनरावृत्तिरन्यत्र मृतानां तु पुनरावृत्तिरित्यनियमेन परलोकप्राप्तौ सत्यामुभयेषां ऽस यथाकामो भवति तत्क्रतुर्भवति यत्क्रतुर्भवति तत्कर्म कुरुते यत्कर्म कुरुते तदभिसंपद्यतेऽ इत्यादिश्रुतिबलात् ऽक्रियाभेदात्फलभेदःऽ इति न्यायेन च नियतमयनविभागं दर्शयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यत्रेति । हे भरतर्षभ ! यत्र कालाभिमानिदेवताऽनुगृहीतकाले तु प्रयाता मृता योगिनो ऽयोगिनश्चानावृत्तिमपुनर्जन्मावृत्तिं पुनर्जन्म च यान्ति, तं कालं कालाभिमानिदेवतासहितं वक्ष्यामि । न च कालशब्देन दक्षिणोत्तरायणकालविशेषो भवेदिति वाच्यम् । दक्षिणोत्तरायणयोर्मृतानामप्युपासनातारतम्यतः फलतारतम्यसंभवात् कालशब्देन कालाभिमानिनीभिरातिवाहिकदेवताभिः प्रापणीयमार्गो भवितुमर्हतीत्यर्थः ।  
+ऽ अनावृत्तिमावृत्तिं प्रयाता यान्तिऽ इत्यत्र मार्गद्वयं निर्दिष्टम् । तत्र यथोक्तज्ञानविकलत्वे ऽपि स्वाश्रमाचारसंपन्नानां यतीनां हठादियोगिनां निष्कामकर्मानुष्ठातृणां च क्रममुक्तिद्वारमर्चिरादिमार्गमाह—
+</details>
 </details>
 
 </div>
@@ -275,6 +300,11 @@ that time: \[This is Ast.'s reading.-Tr.\]
 व्याख्यानं इत्यत आह -- **काल** इति। कुतः इत्यत आह -- **अग्न्यादेरि**ति।
 अग्निर्ज्योतिर्धूमानाम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+That time wherein the Yogis going forth do not return and that wherein they, going forth, surely return,—that time I shall tell thee, O the foremost of the Bharatas.
+</details>
 </details>
 
 </div>
@@ -290,6 +320,18 @@ that time: \[This is Ast.'s reading.-Tr.\]
 <details><summary>शङ्करनारायणः</summary>
 
 8.23 Yatra etc. The non-return : emancipation. The return : i.e., for enjoying \[worldly life\]. (23)
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः ॥ २३ ॥  
+प्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ ।
+
+यत्र यस्मिन् वक्ष्यमाणे काले प्रयाताः संन्यस्तदेहाः सन्तो  
+योगिनोऽनावृत्तिं तथा आवृत्तिं  
+विशिष्टभोगाधिकरणयोग्यशरीरादिसंबन्धं यान्ति स्वातन्त्र्येण  
+भजन्ते, तं तादृशं वक्ष्यमाणक्रमेण योगिनामेव सुलभं  
+कालम् उपदेक्ष्यामि ॥ २३ ॥
 </details>
 </details>
 
@@ -375,6 +417,16 @@ that time: \[This is Ast.'s reading.-Tr.\]
 8.23 यत्र where; काले in time; तु verily; अनावृत्तिम् nonreturn;
 आवृत्तिम् return; च and; एव even; योगिनः Yogis; प्रयाताः departing;
 यान्ति go to; तम् that; कालम् time; वक्ष्यामि (I) will tell; भरतर्षभ O chief of Bharatas.Commentary I shall declare to you; O Prince of the Bharatas; the time at which if the Yogis leave their body they will not be born again and also when if they die they will be born again.To return means to be born again.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The time at which departing (from hence) the Yogis attain non-return or return—that time, O best of Bharatas, I shall tell you.
+</details>
+
+<details><summary>Telang</summary>
+
+I will state the times, O descendant of Bharata! at which devotees departing (from this world) go, never to return, or to return.
 </details>
 </details>
 

@@ -60,6 +60,13 @@ _जनमेजयने पूछा—_ इस प्रकार द्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "What did those tigers among men, the Pandavas, do, after they had suffered such misery in consequence of the ravishment of Draupadi?"
+
+Vaisampayana said, "Having defeated Jayadratha and rescued Krishna, the virtuous king Yudhishthira took his seat by the side of that best of Munis. And among those foremost of ascetics who were expressing their grief upon bearing Draupadi's misfortune, Yudhishthira, the son of Pandu, addressed Markandeya, saying, 'O adorable Sire, amongst the gods and the ascetics, thou art known to have the fullest knowledge of both the past as well as; the future.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कृष्णां मोक्षयित्वा विनिर्जित्य जयद्रथम्।  
@@ -105,6 +112,11 @@ _वैशम्पायनजी बोले—_ जनमेजय! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A doubt existeth in my mind, which I would ask thee to solve!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् देवर्षीणां त्वं ख्यातो भूतभविष्यवित्।  
@@ -125,6 +137,11 @@ _युधिष्ठिर बोले—_ भगवन्! आप भूत,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This lady is the daughter of Drupada; she hath issued from the sacrificial altar and hath not been begotten of the flesh; and she is highly blessed and is also the daughter-in-law of the illustrious Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदस्य सुता ह्येषा वेदिमध्यात् समुत्थिता।  
@@ -144,6 +161,11 @@ _युधिष्ठिर बोले—_ भगवन्! आप भूत,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I incline to think that Time, and human Destiny that dependeth on our acts, and the Inevitable, are irresistible in respect of creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +192,11 @@ _युधिष्ठिर बोले—_ भगवन्! आप भूत,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(If it were not so), how could such a misfortune afflict this wife of ours so faithful and virtuous, like a false accusation of theft against an honest man?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमां हि पत्नीमस्माकं धर्मज्ञां धर्मचारिणीम्।  
@@ -184,6 +211,11 @@ _युधिष्ठिर बोले—_ भगवन्! आप भूत,
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ईदृशो भावः । परेण हरणम् ॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+संस्पृशेदीदृशो भावः शुचिं स्तैन्यमिवानृतम् इत्यत्र अनृतं न विद्यते ऋतं सत्यवचनं यत्र तत्तथोक्तं स्तैन्यं स्तेनस्य भावः तस्करत्वं शुचिं सत्कुलप्रसूतमिव ईदृशो भावः परपुरुषस्पर्शाख्यो भावः द्रौपदीं कथं वा संस्पृशेत् ।
 </details>
 </details>
 
@@ -217,6 +249,11 @@ _युधिष्ठिर बोले—_ भगवन्! आप भूत,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The daughter of Drupada hath never committed any sinful act, nor, hath she done anything that is not commendable: on the contrary, she hath assiduously practised the highest virtues towards Brahmanas. And yet the foolish king Jayadratha had carried her away by force. In consequence of this act of violence on her, that sinful wretch hath his hair shaved off his head and sustained also, with all his allies, defeat in battle. It is true we have rescued her after slaughtering the troops of Sindhu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां जहार बलाद् राजा मूढबुद्धिर्जयद्रथः।  
@@ -229,6 +266,11 @@ _युधिष्ठिर बोले—_ भगवन्! आप भूत,
 
 ऐसी स्त्रीका भी मूढ़बुद्धि पापी राजा जयद्रथने बलपूर्वक अपहरण किया। इस अपहरणके ही कारण उसका सिर मूँड़ा गया, वह अपने सहायकों-सहित युद्धमें पराजित हुआ तथा हमलोग सिन्धु-देशकी सेनाका संहार करके पुनः द्रौपदीको लौटा लाये हैं॥९-१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्याः संहरणात् इत्यत्र संहरणात् सम्यगपहरणात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -238,6 +280,11 @@ _युधिष्ठिर बोले—_ भगवन्! आप भूत,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the disgrace of this ravishment of our wife during our hours of carelessness, hath stained us, to be sure. This life in the wilderness is full of miseries. We subsist by chase; and though dwelling in the woods, we are obliged to slay the denizens thereof that live with us!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +319,11 @@ _युधिष्ठिर बोले—_ भगवन्! आप भूत,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This exile also that we suffer is due to the act of deceitful kinsmen! Is there any one who is more unfortunate than I am? Hath thou ever seen or heard of such a one before?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति नूनं मया कश्चिदल्पभाग्यतरो नरः।  
@@ -296,6 +348,11 @@ _युधिष्ठिर बोले—_ भगवन्! आप भूत,
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 मया सम इति शेषः॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अस्ति कश्चित् इत्यत्र मया विना, मया मत्त इति विभक्तिव्यत्यासो वा ।
 </details>
 </details>
 

@@ -31,6 +31,11 @@ title_full = "227 पराजित होकर शरणमें आये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, The planets with their satellites, the Rishis and the Mothers, Agni and numerous other blazing courtiers and many other dwellers of heaven of terrible mien, waited on Mahasena along with the Mothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रहाः सोपग्रहाश्चैव ऋषयो मातरस्तथा।  
@@ -58,6 +63,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the illustrious sovereign of the gods, desirous of victory but believing success to be doubtful mounted his elephant Airavata and attended by the other gods advanced towards Skanda. That mighty being followed by all the celestials was armed with his thunderbolt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संदिग्धं विजयं दृष्ट्वा विजयेप्सुः सुरेश्वरः।  
@@ -77,6 +87,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with the object of slaying Mahasena, he marched with terrible celestial army of great-splendour, sounding their shrill war-cry and furnished with various sorts of standards, with warriors encased in various armour and armed with numerous bows and riding on various animals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +137,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Mahasena beheld the gloriously decked Sakra, attired in his best clothes, advancing with the determination of slaying him, he (too on his part) advanced to meet that chief of the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनदन् पार्थ देवेशो द्रुतं याति महाबलः।  
@@ -143,6 +163,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Partha, the mighty Vasava, the lord of the celestials, then uttered a loud shout, to encourage his warriors and marching rapidly with the view of killing 'Agnis' son and praised by Tridasas and great Rishis, he at length reached the abode of Kartikeya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +199,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then he shouted out with other gods; and Guha too in response to this, uttered a fearful war-cry resembling the roaring of the sea. On hearing that noise, the celestial army behaved like an agitated sea, and was stunned and fixed to the spot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य शब्देन महता समुद्धूतोदधिप्रभम्।  
@@ -200,6 +230,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that son of Pavaka (the Fire-god) beholding the gods come near to him with the object of killing him, was filled with wrath, and gave out rising flame of fire from within his mouth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जिघांसूनुपसम्प्राप्तान् देवान्‌ दृष्ट्वा स पावकिः।  
@@ -219,6 +254,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And these flames destroyed the celestial forces struggling on the ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +282,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Their heads, their bodies, their arms and riding animals were all burnt in that conflagration and they appeared all on a sudden like stars displaced from their proper spheres. Thus afflicted, the god renounced all allegiance to the thunder bolt, and sought the protection of Pavaka's son; and thus peace was again secured.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रच्युताः सहसा भान्ति व्यस्तास्तारागणा इव।  
@@ -264,6 +309,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When he was thus forsaken by the gods, Sakra hurled his thunder-bolt at Skanda. It pierced him on the right side; and, O great king, it passed through the body of that high-souled being.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्विसृष्टं जघानाशु पार्श्वं स्कन्दस्य दक्षिणम्।  
@@ -283,6 +333,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And from being struck with the thunder-bolt, there arose from Skanda's body another being--a youth with a club in hand, and adorned with a celestial amulet.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +359,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And because he was born on account of the piercing of the thunder-bolt, he was named Visakha. And Indra, when he beheld that another person looking like the fierce destroying Fire-god had come into being was frightened out of his wits and besought the protection of Skanda, with the palms of his hands joined together (as a mark of respect).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +396,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that excellent being Skanda, bade him renounce all fear, with his arm. The gods were then transported with joy, and their hands too struck up." [^g3_3_226_1_n1]
+
+[^g3_3_226_1_n1]: Another name of gods, so named from their having only three stages of life--viz., infancy, childhood, and youth--and being exempt from the fourth--old age.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

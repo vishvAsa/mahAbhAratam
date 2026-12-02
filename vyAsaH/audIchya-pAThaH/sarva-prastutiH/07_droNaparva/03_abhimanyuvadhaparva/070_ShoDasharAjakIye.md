@@ -29,6 +29,11 @@ title_full = "070 परशुरामजीका चरित्र"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Even the great ascetic Rama, the hero worshipped by all heroes, that son of Jamadagni, of great fame, will die, without being contented (with the period of his life).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामो महातपाः शूरो वीरलोकनमस्कृतः।  
@@ -61,6 +66,11 @@ _नारदजी कहते हैं—_ सृंजय! महातप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rooting out all evils from the earth, he caused the primeval Yuga to set in. Having obtained unrivalled prosperity, no fault could be seen in him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स्माद्यमनुपर्येति भूमिं कुर्वन्निमां सुखाम्।  
@@ -92,6 +102,11 @@ _नारदजी कहते हैं—_ सृंजय! महातप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His father having been slain and his calf having been stolen by the Kshatriyas, he without any boast, slew Kartavirya who had never been vanquished before by foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः क्षत्रियैः परामृष्टे वत्से पितरि चाब्रुवन्।  
@@ -116,6 +131,11 @@ _नारदजी कहते हैं—_ सृंजय! महातप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With his bow he slew four and sixty times ten thousand Kshatriyas already within the jaws of death. In that slaughter were included fourteen thousand Brahmana-hating Kshatriyas of the Dantakura country, all of whom he slew. Of the Haihayas, he slew a thousand with his short club, a thousand with his sword, and a thousand by hanging. Heroic warriors, with their cars, steeds, and elephants, lay dead on the field, slain by the wise son of Jamadagni, enraged at the slaughter of his father. And Rama, on that occasion, slew ten thousand Kshatriyas with his axe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +192,11 @@ _नारदजी कहते हैं—_ सृंजय! महातप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He could not quietly bear the furious speeches uttered by those (foes of his).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +311,11 @@ _नारदजी कहते हैं—_ सृंजय! महातप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when many foremost of Brahmans uttered exclamations, mentioning the name of Rama of Bhrigu's race, then the valiant son of Jamadagni, proceeding against the Kashmiras, the Daradas, the Kuntis, the Kshudrakas, the Malavas, the Angas, the Vangas, the Kalingas, the Videhas, the Tamraliptakas, the Rakshovahas, the Vitahotras, the Trigartas, the Martikavatas, counting by thousand, slew them all by means of his whetted shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः काश्मीरदरदान् कुन्तिक्षुद्रकमालवान् ॥ ११ ॥  
@@ -322,6 +352,11 @@ _नारदजी कहते हैं—_ सृंजय! महातप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proceeding from province to province, fie thus slew thousands of crores of Kshatriyas. Creating a deluge of blood and filling many lakes also with blood as red as Indrajopakas or the wild fruit called Vandujiva, and bringing all the eighteen islands (of which the earth is composed) under his subjection, that son of Bhrigu's race performed a hundred sacrifices of great merit, all of which he completed and in all of which the presents he made unto the Brahmanas were profuse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोटीशतसहस्राणि क्षत्रियाणां सहस्रशः ।  
@@ -354,6 +389,11 @@ _नारदजी कहते हैं—_ सृंजय! महातप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sacrificial altar, eighteen nalas high made entirely of gold, and constructed according to the ordinance, full of diverse kinds of jewels and gems, and decked with hundreds of standards, and this earth abounding in domestic and wild animals, were accepted by Kasyapa as sacrificial present made unto him by Rama, the son of Jamadagni.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +431,11 @@ _नारदजी कहते हैं—_ सृंजय! महातप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Rama also gave him many thousand prodigious elephants, all adorned with gold. Indeed, freeing the earth from all robbers, and making her teem with honest and graceful inhabitants, Rama gave her away to Kasyapa at his great Horse-sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शतसहस्राणि द्विपेन्द्रान् हेमभूषणान् ॥ १८ ॥  
@@ -419,6 +464,11 @@ _नारदजी कहते हैं—_ सृंजय! महातप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having divested the earth of Kshatriyas for one and twenty times, and having performed hundreds of sacrifices, the puissant hero gave away the earth to the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -467,6 +517,11 @@ _नारदजी कहते हैं—_ सृंजय! महातप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was Marichi (Kasyapa) who accepted from him the earth with her seven islands. Then Kasyapa said unto Rama, 'Go out of the earth, at my command.' At the word of Kasyapa, the foremost of warriors, desirous of obeying the Brahmana's behest, caused by his arrows the very ocean to stand aside, and repairing to that best of mountains called Mahendra, continued to live there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कश्यपस्य वचनात् प्रोत्सार्य सरितां प्रतिम्।  
@@ -494,6 +549,11 @@ _नारदजी कहते हैं—_ सृंजय! महातप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even that enhancer of the fame of the Bhrigus, possessed of such numberless virtues, that famous son of Jamadagni, of great splendour, will die.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गुणशतैर्युक्तो भृगूणां कीर्तिवर्धनः ॥ २३ ॥  
@@ -520,6 +580,11 @@ _नारदजी कहते हैं—_ सृंजय! महातप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Superior to thy son, (even he will die). Do not, therefore, grieve for thy son who performed no sacrifice and made no sacrificial present.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया चतुर्भद्रतरः पुत्रात् पुण्यतरस्तव ॥ २४ ॥  
@@ -545,6 +610,17 @@ _नारदजी कहते हैं—_ सृंजय! महातप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All these, superior to thee as regards the four cardinal virtues and as regards also a hundred other merits, all these foremost of men, have died, O Srinjaya, and they that are like them will also die.'" [^g7_7_70_1_n1] [^g7_7_70_1_n2] [^g7_7_70_1_n3]
+
+[^g7_7_70_1_n1]: The first line of the verse, I think, has been correctly explained by Nilakantha. The paraphrase is ya imam bhumim sukham kurvan adyam i.e. adyam yugam anuparyeti sma.
+
+[^g7_7_70_1_n2]: The Bombay text adds some verses here which do not occur in the Bengal texts.
+
+[^g7_7_70_1_n3]: K. P. Sinha makes a ludicrous blunder in reading this line.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

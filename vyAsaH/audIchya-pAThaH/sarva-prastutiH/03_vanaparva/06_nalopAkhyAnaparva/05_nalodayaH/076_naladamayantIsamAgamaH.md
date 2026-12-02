@@ -29,6 +29,11 @@ title_full = "076 दमयन्ती और बाहुककी बात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'Beholding the agitation of the virtuous and wise Nala, Kesini returned unto Damayanti and related everything unto her. And thereupon Damayanti with a sorrowful heart and eager to behold Nala, again despatched Kesini to her mother, asking her to say on her behalf: Suspecting Vahuka to be Nala, I have tried him in various ways. My doubt now only relates to his appearance. I intend to examine him myself. O mother, either let him enter the palace, or give me permission to go to him. And arrange this with the knowledge of my father or without it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं विकारं दृष्ट्वा तु पुण्यश्लोकस्य धीमतः।  
@@ -53,6 +58,13 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thus addressed to Damayanti, that lady communicated unto Bhima the intention of his daughter, and upon learning it the king gave his consent. And, O bull of the Bharata race, having obtained the consent both of her father and mother, Damayanti caused Nala to be brought to her apartments. And as soon as he saw Damayanti unexpectedly, king Nala was overwhelmed with grief and sorrow, and bathed in tears. And that best of women, Damayanti, also, upon beholding king Nala in that condition, was sorely afflicted with grief. And, O monarch, herself clad in a piece of red cloth, and wearing matted locks, and covered with dirt and dust, Damayanti then addressed Vahuka, saying, 'O Vahuka, hast thou ever seen any person acquainted with duty, who hath gone away, deserting his sleeping wife in the forest? Who, except the virtuous Nala, could go away, deserting in the woods, his dear and unoffending wife overcome with fatigue?
+
+Of what offence was I guilty in the eyes of that monarch since my early youth that he should go away deserting me in the woods while asleep overcome with fatigue? Why should he whom I formerly chose in preference to the gods themselves abandon his ever-devoted and loving wife who had become the mother also of his children? Before the fire, and in presence also of the celestials, he had taken my hand, vowing, 'Verily I will be thine.' Oh, where was that vow when he deserted me. O represser of foes.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +201,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While Damayanti was saying all this, tears of sorrow began to flow plentifully from her eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः काषायवसना जटिला मलपङ्किनी।  
@@ -228,6 +245,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding her thus afflicted with grief, Nala also, shedding tears, black of those of the gazelle with extremities of reddish hue, said, 'O timid one, neither the loss of my kingdom nor my desertion of thee was my act.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +371,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both were due to Kali.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम राज्यं प्रणष्टं यन्नाहं तत् कृतवान् स्वयम्।  
@@ -370,6 +397,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O foremost of virtuous women, lamenting for me day and night, and overcome with sorrow, thou hadst in the woods cursed Kali, and so he began to dwell in my body, burning in consequence of thy curse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +485,13 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed burning with thy curse, he lived within me like fire within fire. O blessed girl, that our sorrows might terminate, that wretch have I overcome by my observances and austerities. The sinful wretch hath already left me, and it is for this that I have come hither. My presence here, O fair lady, is for thy sake. I have no other object.
+
+But, O timid one, can any other woman, forsaking her loving and devoted husband, ever choose a second lord like thee? At the command of the king, messengers are ranging this entire earth, saying, 'Bhima's daughter will, of her own accord, choose a second husband worthy of her.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दूताश्चरन्ति पृथिवीं कृत्स्नां नृपतिशासनात्।  
@@ -473,6 +512,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Immediately on hearing this, the son of Bhangasura hath arrived here.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वैरवृत्ता यथाकाममनुरूपमिवात्मनः ।  
@@ -492,6 +536,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these lamentations of Nala, Damayanti, frightened and trembling, said with joined hand, 'It behoveth thee not, O blessed one, to suspect any fault in me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,6 +566,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O ruler of the Nishadhas, passing over the celestials themselves, I choose thee as my lord. It was to bring thee hither that the Brahmanas had gone out in all directions, even to all the sides of the horizon, singing my words, in the form of ballads.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -558,6 +612,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At last, O king, a learned Brahmana named Parnada had found thee in Kosala in the palace of Rituparna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्वां ब्राह्मणो विद्वान् पर्णादो नाम पार्थिव।  
@@ -578,6 +637,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When thou hadst returned a fit answer to those words of his, it was then, O Naishadha, that I devised this scheme to recover thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन वाक्ये कृते सम्यक् प्रतिवाक्ये तथाऽऽहृते।  
@@ -597,6 +661,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Except thee, O lord of earth, there is no one in this world, who in one day can clear, O King, a hundred yojanas with horses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -637,6 +706,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O monarch, touching thy feet I can swear truly that I have not, even in thought, committed any sin. May the all-witnessing Air that courseth through this world, take my life, if I have committed any sin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -689,6 +763,13 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+May the Sun that ever courseth through the sky take my life, if I have committed any sin.
+
+May the Moon, that dwelleth within every creature as a witness, take my life, if I have committed any sin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चन्द्रमाः सर्वभूतानामन्तश्चरति साक्षिवत् ।  
@@ -714,6 +795,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the three gods that sustain the triple worlds in their entirety, declare truly, or let them forsake me today.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते देवास्त्रयः कृत्स्नं त्रैलोक्यं धारयन्ति वै।  
@@ -734,6 +820,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thus addressed by her, the Wind-god said from the sky, 'O Nala, I tell thee truly that she hath done no wrong.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तथा वायुरन्तरिक्षादभाषत ।  
@@ -753,6 +844,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, Damayanti, well guarding the honour of thy family, hath enhanced it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -800,6 +896,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of this we are the witnesses, as we have been her protectors for these three years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपन्ना त्वया भैमी त्वं च भैम्या महीपते।  
@@ -820,6 +921,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for thy sky that she hath devised this unrivalled scheme, for, except thee, none on earth is capable of travelling in a single day a hundred yojanas. O monarch, thou hast obtained Bhima's daughter, and she hath also obtained thee. Thou needst not entertain any suspicion but be united with thy partner.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा ब्रुवति वायौ तु पुष्पवृष्टिः पपात ह।  
@@ -839,6 +945,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after the Wind-god had said this, a floral shower fell there and the celestial kettle-drum began to play, and auspicious breezes began to blow. And beholding those wonders, O Bharata, king Nala, the represser of foes, cast away all his doubts in respect of Damayanti.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -880,6 +991,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then that lord of earth, remembering the king of serpents, wore that pure garment and regained his native form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वरूपिणं तु भर्तारं दृष्ट्वा भीमसुता तदा।  
@@ -920,6 +1036,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding her righteous lord in his own form, Bhima's daughter of faultless limbs embraced him, and began to weep aloud.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्वोरसि विन्यस्य वक्त्रं तस्य शुभानना।  
@@ -946,6 +1067,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And king Nala also embraced Bhima's daughter devoted to him, as before, and also his children, and experienced great delight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव मलदिग्धाङ्गीं परिष्वज्य शुचिस्मिताम्।  
@@ -966,6 +1092,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And burying her face in his bosom, the beauteous Damayanti of large eyes began to sigh heavily, remembering her griefs. And overwhelmed with sorrow, that tiger among men stood for some time, clasping the dust-covered Damayanti of sweet smiles. And, O king, the queen-mother then, with a glad heart, told Bhima all that had passed between Nala and Damayanti. And the mighty monarch answered, 'Let Nala pass this day in peace, to-morrow I shall see him after his bath and prayers, with Damayanti by his side.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वं यथावृत्तं दमयन्त्या नलस्य च।  
@@ -985,6 +1116,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, they passed that night pleasantly, in relating to each other the past incidents of their life in the forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1031,6 +1167,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with hearts filled with joy, the princess of Vidarbha and Nala began to pass their days in the palace of king Bhima, intent upon making each other happy. And it was in the fourth year (after the loss of his kingdom) that Nala was re-united with his wife, and all his desires gratified, once more experienced the highest bliss.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहे भीमस्य नृपतेः परस्परसुखैषिणौ।  
@@ -1070,6 +1211,11 @@ _दमयन्तीने कहा—_ कल्याणमय निषध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Damayanti rejoiced exceedingly in having recovered her lord even as fields of tender plants on receiving a shower. And Bhima's daughter, thus recovering her lord, obtained her wish, and blazed forth in beauty, her weariness gone, her anxieties dispelled and herself swelling with joy, ever like a night that is lit by the bright disc of the moon!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

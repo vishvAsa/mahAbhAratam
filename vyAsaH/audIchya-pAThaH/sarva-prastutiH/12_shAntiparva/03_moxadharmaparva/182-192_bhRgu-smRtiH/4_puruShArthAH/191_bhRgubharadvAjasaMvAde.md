@@ -29,6 +29,13 @@ title_full = "191 ब्रह्मचर्य और गार्हस्थ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bharadwaja said, 'What has been said to be the consequence of gift? What of Righteousness? What of conduct? What of Penances well-performed? What of the study and recitation of the Vedas? And what of pouring libations upon the fire?'
+
+'Bhrigu said, 'By pouring libations on the sacred fire, sin is burnt. By study of the Vedas one obtains blessed tranquillity. By gift, one obtains pleasure and articles of enjoyment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानस्य किं फलं प्राहुर्धर्मस्य चरितस्य च।  
@@ -59,6 +66,11 @@ _भरद्वाजने पूछा—_ ब्रह्मन्! आच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By Penances, one acquires blessed heaven. Gift is said to be of two kinds: gifts for the other world, and those for this. Whatever is given to the good attends the giver in the other world. Whatever is given to those that are not good produces consequences enjoyable here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हुतेन शाम्यते पापं स्वाध्यायैः शान्तिरुत्तमा।  
@@ -86,6 +98,11 @@ _भृगुजीने कहा—_ मुने! अग्निहोत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The consequences of gifts are commensurate with the gifts themselves.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानं तु द्विविधं प्राहुः परत्रार्थमिहैव च।  
@@ -112,6 +129,19 @@ _भृगुजीने कहा—_ मुने! अग्निहोत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bharadwaja said, 'What course of duties should be performed by whom? What also are the characteristics of duty? How many kinds of duty are there? It behoveth thee to tell me these.' [^g12_12_191_3_n1]
+
+[^g12_12_191_3_n1]: It is difficult to understand in what senses the word Dharma is used in the three successive questions here.
+
+"Bhrigu said, 'Those wise men who are engaged in practising the duties laid down for them succeed in obtaining heaven as their reward. By doing otherwise people become guilty of folly.'
+
+"Bharadwaja said, 'It behoveth thee to tell me about the four modes of life that were formerly laid down by Brahman, and the practices ordained for each of them.'
+
+"Bhrigu said, 'In days of yore, the divine Brahman, for benefiting the world, and for the protection of righteousness, indicated four modes of life. Amongst them, residence in the abode of the preceptor is mentioned as the first (in order of time).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +172,11 @@ _भरद्वाजने पूछा—_ ब्रह्मन्! कि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who is in this mode of life should have his soul cleansed by purity of conduct, by Vedic rites, and by restraints and vows and humility. He should worship the morning and evening twilights, the Sun, his own sacred fire, and the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +210,11 @@ _भृगुजीने कहा—_ मुने! जो मनीषी प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should cast off procrastination and idleness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेतच्चातुराश्रम्यं ब्रह्मर्षिविहितं पुरा ।  
@@ -204,6 +244,11 @@ _भरद्वाज ऋषिने पूछा—_ भगवन्! ब्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should cleanse his soul by saluting his preceptor, by studying the Vedas, and by listening to his preceptor's instructions. He should perform his ablutions thrice (viz., in the morning, noon, and evening). He should lead a life of celibacy; attend to his sacred fire; dutifully serve his preceptor; daily go out on a round of mendicancy (for supporting himself); and give ungrudgingly unto his preceptor the whole of what is obtained in alms. Willingly accomplishing everything that the commands of his preceptor may indicate, he should be ready to receive such Vedic instruction as his preceptor may give him as a favour. On this subject there is a verse: That Brahmana who obtains his Veda by attending with reverence upon his preceptor, succeeds in attaining to heaven and obtains the fruition of all his desires. The domestic mode of life is called the second (in point of time).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वमेव भगवता ब्रह्मणा लोकहितमनुतिष्ठता धर्मसंरक्षणार्थमाश्रमाश्चत्वारोऽभिनिर्दिष्टाः। तत्र गुरुकुलवासमेव प्रथममाश्रममुदाहरन्ति। सम्यग् यत्र शौचसंस्कारनियमव्रतविनियतात्मा उभे संध्ये भास्कराग्निदैवतान्युपस्थाय विहाय तन्द्र्यालस्ये गुरोरभिवादनवेदाभ्यासश्रवणपवित्रीकृतान्तरात्मा त्रिषवणमुपस्पृश्य ब्रह्मचर्याग्निपरिचरणगुरुशुश्रूषानि-त्यभिक्षाभैक्ष्यादि सर्वनिवेदितान्तरात्मा गुरुवचननि-र्देशानुष्ठानाप्रतिकूलो गुरुप्रसादलब्धस्वाध्यायतत्परः स्यात्॥८॥
@@ -228,6 +273,13 @@ _भृगुजीने कहा—_ मुने! जगत्‌का क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We shall explain to you all the pious acts and indications of that mode.
+
+Those who having completed their residence in the preceptor's abode return home, who are of pious conduct, who desire the fruits of a virtuous course of behaviour with spouses in their company, have this mode of life ordained for them. In it Virtue, Wealth, and Pleasure, may all be obtained.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +312,11 @@ _भृगुजीने कहा—_ मुने! जगत्‌का क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is (thus) suited to the cultivation of the triple aggregate. Acquiring wealth by irreproachable acts, or with wealth of high efficacy which is obtained from recitation of the Vedas, or living upon such means as are utilised by the regenerate Rishis, or with the produce of mountains and mines, or with the wealth represented by the offerings made in sacrifices and on the termination of vows and other observances, and those made unto deities, the householder should lead this mode of life. That mode of life is regarded as the root of all the others. They who are residents in the abodes of preceptors, they who lead lives of mendicancy, and others who live in the observance of vows and restraints to which they are pledged, derive from this mode the means they live upon, the offerings they make unto the Pitris and the deities, and, in short, their entire support. The third mode of life is called the Forest-life. For those that lead it, there is no storing of wealth and articles.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +352,13 @@ _भृगुजीने कहा—_ मुने! जगत्‌का क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Generally, these pious and good men, subsisting upon good food, and engaged in studying the Vedas, roam ever the earth for journeying to tirthas and visiting diverse realms.
+
+Standing up, advancing forward, sweet speeches uttered in sincerity, gifts according to the measure of the giver's competence, offer of seats and beds of the best kind, and presents of excellent food, are some of the means for showing them regard. On this subject there is a verse: If a guest turns away from a house with expectations unfulfilled, he is supposed to take away the merits of the householder and leave the latter all his misdeeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वानप्रस्थानां च द्रव्योपस्कार इति प्रायशः खल्वेते साधवः साधुपथ्यौदनाः स्वाध्यायप्रसङ्गिन-स्तीर्थाभिगमनदेशदर्शनार्थं पृथिवीं पर्यटन्ति। तेषां प्रत्युत्थानाभिगमनाभिवादनानसूयवाक्‌प्रदानसुखश-क्त्यासनसुखशयनाभ्यवहारसत्क्रिया चेति॥११॥
@@ -325,6 +389,11 @@ _भृगुजीने कहा—_ मुने! जगत्‌का क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then again in the domestic mode of life the deities are gratified by sacrifices and other religious rites; the Pitris by the performance of obsequial rites; the Rishis by cultivation of (Vedic) knowledge, by listening to the instructions of preceptors, and by committing to memory the scriptures; and lastly the Creator by begetting children. On this subject there are two verses: One in the observance of this mode of life should speak upon all creatures words breathing affection and agreeable to the ears. To give pain, to inflict mortifications, and harsh words, are all censurable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +498,11 @@ _भृगुजीने कहा—_ मुने! जगत्‌का क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Insult, arrogance, and deceit, also should be avoided. Abstention from injury, truth, and absence of wrath, produce the merit of penances in all the (four) modes of life. In the domestic mode of life these are allowed, viz., the use and enjoyment of floral garlands, ornaments, robes, perfumed oils and unguents; enjoyment of pleasures derived from dancing and music, both vocal and instrumental, and all sights and scenes that are agreeable to the sight;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि चात्र माल्याभरणवस्त्राभ्यङ्गनित्योपभोग-नृत्यगीतवादित्रश्रुतिसुखनयनाभिरामदर्शनानां प्राप्तिर्भ-क्ष्यभोज्यलेह्यपेयचोष्याणामभ्यवहार्याणां विविधाना-मुपभोगः । स्वविहारसंतोषः कामसुखा-वाप्तिरिति ॥ १६ ॥
@@ -452,6 +526,11 @@ _भृगुजीने कहा—_ मुने! जगत्‌का क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+the enjoyment of various kinds of viands and drinks belonging to the principal orders of edibles, viz., those that are swallowed, those that are lapped, those that are quaffed, and those that are sucked; and the enjoyment of pleasures derivable from sports and every kind of amusement and the gratification of desires. That man who in the observance of this mode of life seeks the acquisition of the triple aggregate (viz., Religion, Wealth, and Pleasure), with that of the great end of the three attributes of Goodness and Passion and Darkness, enjoys great happiness here and at last attains to the end that is reserved for persons that are virtuous and good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +556,11 @@ _भृगुजीने कहा—_ मुने! जगत्‌का क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even that householder who observes the duties of his mode of life by following the practice of picking up fallen grains of corn from the cracks of fields and who abandons sensual pleasure and attachment to action, does not find it difficult to obtain heaven.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

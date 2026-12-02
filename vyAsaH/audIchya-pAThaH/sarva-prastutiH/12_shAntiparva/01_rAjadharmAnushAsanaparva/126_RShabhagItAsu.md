@@ -29,6 +29,11 @@ title_full = "126 राजा सुमित्रका मृगकी ख�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'The king, having entered that large forest, came upon an asylum of ascetics. Fatigued with the toil he had undergone, he sat himself down for rest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविश्य स महारण्यं तापसानामथाश्रमम्।  
@@ -60,6 +65,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him armed with bow, worn out with toil, and hungry, the ascetics approached him and honoured him in due form. Accepting the honours offered by the Rishis, the king enquired of them about the progress and advancement of their penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +110,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having duly answered the enquiries of the king, those Rishis endued with wealth of asceticism asked that tiger among rulers about the reason that led his steps to that retreat. And they said, 'Blessed be thou, in pursuit of what delightful object hast thou, O king, come to this asylum, walking on foot and armed with sword and bow and arrows? We wish to hear whence thou art coming, O giver of honours.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +161,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell us also in what race thou art born and what thy name is.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदिच्छामहे श्रीतुं कुतः प्राप्तोऽसि मानद।  
@@ -172,6 +192,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, O bull among men, the king proceeded to duly give unto all those Brahmanas an account of himself, O Bharata, saying, 'I am born in the race of the Haihayas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजा सर्वेभ्यो द्विजेभ्यः पुरुषर्षभ।  
@@ -192,6 +217,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By name I am Sumitra, and I am the son of Mitra. I chase herds of deer, slaying them in thousands with my arrows. Accompanied by a large force and my ministers and the ladies of my household, I came out on a hunting expedition. I pierced a deer with an arrow, but the animal with the shaft sticking to his body ran with great speed. In chasing it I have, without a set purpose, arrived at this forest and find myself in your presence, shorn of splendour, toil-worn, and with hope disappointed. What can be more pitiable than this, viz., that I have arrived at this asylum, spent with fatigue, shorn of the signs of royalty, and disappointed of my hopes. I am not at all sorry, ye ascetics, at my being now shorn of the signs of royalty or at my being now at a distance from my capital. I feel, however, a poignant grief in consequence of my hope having been disappointed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हैहयानां कुले जातः सुमित्रो मित्रनन्दनः।  
@@ -211,6 +241,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The prince of mountains, viz., Himavat, and that vast receptacle of waters, viz., the ocean, cannot, for its vastness, measure the extent of the firmament. Ye ascetics, similarly, I also cannot discern the limit of hope. Ye that are endued with wealth of penances are omniscient.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +286,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is nothing unknown to you.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +338,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+You are also highly blessed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +408,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I therefore, solicit you for resolving my doubt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि गुह्यं न वो नित्यं तदा प्रब्रूत मा चिरम्।  
@@ -384,6 +434,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hope as cherished by man, and the wide firmament, which of these two appears vaster to you? I desire to hear in detail what is so unconquerable to hope. If the topic be one upon which it is not improper for ye to discourse, then tell me all about it without delay. I do not wish, ye foremost of regenerate ones, to hear anything from You that may be a mystery improper to discourse upon. If again the discourse be injurious to your penances, I would not wish you to speak. If the question asked by me be a worthy topic of discourse, I would then wish to hear the cause in detail. Devoted to penances as ye are, do ye all instruct me on the subject.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

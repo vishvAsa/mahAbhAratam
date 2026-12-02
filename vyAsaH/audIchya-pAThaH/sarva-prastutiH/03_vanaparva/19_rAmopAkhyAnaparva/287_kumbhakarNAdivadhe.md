@@ -29,6 +29,11 @@ title_full = "287 कुम्भकर्ण, वज्रवेग और प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–2)</summary>
+
+"Markandeya said, "Then Kumbhakarna set out from the city, accompanied by his followers. And soon he beheld the victorious monkey troops encamped before him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निर्याय स्वपुरात् कुम्भकर्णः सहानुगः।  
@@ -74,6 +79,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And passing them by with the object of seeking out Rama, he beheld the son of Sumitra standing at his post, bow in hand. Then the monkey warriors, speedily advancing towards him, surrounded him on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमभ्येत्याशु हरयः परिवव्रुः समन्ततः।  
@@ -94,6 +104,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then they commenced to strike him with numberless large trees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +137,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And many amongst them fearlessly began to tear his body with their nails. And those monkeys began to fight with him in various ways approved by the laws of warfare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ताड्यमानः प्रहसन् भक्षयामास वानरान् ॥ ५ ॥  
@@ -147,6 +167,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 6–10)</summary>
+
+And they soon overwhelmed that chief of the Rakshasas with a shower of terrible weapons of various kinds. And attacked by them thus, Kumbhakarna only laughed at them and began to eat them up.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +303,15 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 11–21)</summary>
+
+And he devoured those foremost of monkeys known by the name of Chala, and Chandachala, and Vajravahu. And beholding that fearful act of the Rakshasa, other monkeys were frightened and set forth a loud wail of fear. And hearing the screams of those monkey-leaders, Sugriva boldly advanced towards Kumbhakarna. And that high-souled king of the monkeys swiftly approaching the Rakshasa, violently struck him on the head with the trunk of a Sala tree. And though the high-souled Sugriva always prompt in action broke that Sala tree on the head of Kumbhakarna, he failed to make any impression on that Rakshasa.
+
+And then, as if roused from his torpor by that blow, Kumbhakarna stretching forth his arms seized Sugriva by main force. And beholding Sugriva dragged away by the Rakshasa, the heroic son of Sumitra, that delighter of his friends, rushed towards Kumbhakarna. And that slayer of hostile heroes, Lakshmana, advancing towards Kumbhakarna, discharged at him an impetuous and mighty arrow furnished with golden wings. And that arrow, cutting through his coat of mail and penetrating into his body, passed through it outright and struck into the earth, stained with the Rakshasa's blood. Kumbhakarna then, having his breast thus bored through, released the king of monkeys. And taking up a huge mass of stone as his weapon, the mighty warrior Kumbhakarna then rushed towards the son of Sumitra, aiming it at him. And as the Rakshasa rushed towards him, Lakshmana cut off his upraised arms by means of a couple of keen-edged shafts furnished with heads resembling razors. But as soon as the two arms of the Rakshasa were thus cut off, double that number of arms soon appeared on his person. Sumitra's son, however, displaying his skill in weapon, soon by means of similar arrows cut off those arms also, each of which had seized a mass of stone. At this, that Rakshasa assumed a form enormously huge and furnished with numerous heads and legs and arms. Then the son of Sumitra rived, with a Brahma weapon, that warrior looking like an assemblage of hill.
+
+And rent by means of that celestial weapon, that Rakshasa fell on the field of battle like a huge tree with spreading branches suddenly consumed by heaven's thunderbolt. And beholding Kumbhakarna endued with great activity and resembling the Asura Vritra himself, deprived of life and prostrated on the field of battle, the Rakshasa warriors fled in fear. And beholding the Rakshasa warriors running away from the field of battle, the younger brother of Dushana, rallying them, rushed in great wrath upon the son of Sumitra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियमाणं तु सुग्रीवं कुम्भकर्णेन रक्षसा ॥ ११ ॥  
@@ -319,6 +353,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 अवेक्ष्याभ्यद्रवद्वीरः सौमित्रिर्मित्रनन्दनः।  
 सोऽभिपत्य महावेगं रुक्मपुङ्खं महाशरम्॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सोऽभिपत्य महावेगं इत्यत्र कुम्भवात् कर्णौ यस्येति व्युत्पत्त्या कुम्भकर्णपदेन अतिकायः कथ्यते । अत एव ‘बृहत्तनुः कुम्भवदेव कर्णावस्येत्यतो नाम च कुम्भकर्ण’ इत्याहुः । रामं विना लक्ष्मणस्य कुम्भकर्णघातकत्वायोगादयमेवार्थः । कुम्भकर्णपदप्रयोगस्तु रामेण कुम्भकर्णवधोऽपि कृत इति सूचयितुम् ।
 </details>
 </details>
 
@@ -464,6 +503,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 जैसे महान् भयंकर बिजलीके आघातसे शाखाओं और पत्तोंसहित वृक्ष दग्ध हो जाता है, उसी प्रकार लक्ष्मणके दिव्यास्त्रसे आहत होकर महापराक्रमी कुम्भकर्ण रणभूमिमें गिर पड़ा॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अशीतमिव निःश्वस्य इत्यत्र शीतं न भवति यथा तथा अशीतम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -514,6 +558,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sumitra's son, however, with a loud roar, received with his winged shafts both those wrathful warriors, Vajravega and Promathin, rushing towards him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावाद्रवन्तौ संक्रुद्धौ वज्रवेगप्रमाथिनौ ।  
@@ -539,6 +588,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 23–25)</summary>
+
+The battle then, O son of Pritha, that took place between those two younger brothers of Dushana on the one hand and the intelligent Lakshmana on the other, was exceedingly furious and made the bristles of the spectators stand on end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -606,6 +660,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Lakshmana overwhelmed the two Rakshasas with a perfect shower of arrows. And those two Rakshasa heroes, on the other hand, both of them excited with fury, covered Lakshmana with an arrowy hail. And that terrible encounter between Vajravega and Promathin and the mighty-armed Lakshmana lasted for a short while. And Hanumana, the son of Pavana, taking up a mountain peak, rushed towards one of the brothers, and with that weapon took the life of the Rakshasa Vajravega.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाद्रिशृङ्गमादाय हनुमान् मारुतात्मजः ।  
@@ -625,6 +684,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 27–28)</summary>
+
+And that mighty monkey, Nala, also, with a large mass of rock, crushed Promathin, that other younger brother of Dushana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -666,6 +730,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The deadly struggle, however, between the soldiers of Rama and Ravana, rushing against one another, instead of coming to an end even after this, raged on as before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतशो नैर्ऋतान् वन्या जघ्नुर्वन्यांश्च नैर्ऋताः।  
@@ -695,6 +764,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 वन्या वनेचरा वानराः ॥२९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शतशो नैरृता वन्यान् इत्यत्र वन्यान् वनवासिनः कपीन्, नैरृताः राक्षसाः ।
 </details>
 </details>
 

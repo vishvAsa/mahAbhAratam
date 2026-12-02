@@ -83,6 +83,11 @@ title = "04 ततः पदम्"
 'prapadya iyatah pravrttih' (in place of 'prapadyet yatah pravrittih').
 This gives the sense that this discipline of taking refuge in the Supreme Person for dispelling of ignorance has continued from a distant past. The tendencies of ancient persons seeking liberation are also ancient. The purport is this: The ancient liberation-seekers, taking refuge in Me alone, were released from bondage. \[This can be taken to mean that Prapatti or taking refuge in the Lord had originated in the Bhakti tradition of the Sri-Vaisnavites from ancient sages i.e., from the Alvars who preceded Ramanuja by several centuries. It is not a creation of Ramanuja\].
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Let Him the Primal Purusha alone be sought as the Refuge—He from Whom is the old will with derived.'
+</details>
 </details>
 
 </div>
@@ -165,6 +170,7 @@ that State; This is being answered:
 प्रपद्य इत्यन्वयः।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 तत इति। पश्चादिति। संसारनाशाच्चित्ते शुद्धे सतीत्यर्थः। संसारो हि चित्तविक्षेपकः। वैष्णवं पदं विष्णोरात्मनः स्वरूपं सच्चि- दानन्दाख्यं परिमार्गितव्यम् अन्वेष्टव्यम्। ‘सोऽन्वेष्टव्यः स विजिज्ञासितव्यः’ इति श्रुतेरिति भावः। परिमार्गशब्दार्थमाह— अन्वेषणमिति। ज्ञानमिति यावत्। परिमार्गितव्यस्य फलितार्थमाह— ज्ञातव्यमिति। प्रविष्टा इति। यत्सायुज्यं प्राप्ताः इत्यर्थः। न निवर्तन्तीति परस्मैपदमार्षम्। किमर्थं नावर्तन्ते? अत आह— संसारायेति। संसरणायेत्यर्थः। पुनः संसारं न प्राप्नुवन्तीत्यर्थः। यथा स्वर्गादिपदे प्रविष्टाः पुनरावर्तन्ते न तथेति भावः। आदौ सृष्टेः प्रागपि भवति अस्तीति, आदौ भव आद्यः अनादिरित्यर्थः। पुरुषं पूर्णमात्मानं प्रपद्ये स एवाहमस्मीति भजे इत्यनुसन्धानवान् सन् विद्वान् पदं परिमार्गयेदित्याह— इत्येवमिति। एवमहं ब्रह्मास्मीति तत्त्वज्ञानात् परमपदप्राप्तिर्भवेद् विदुष इति भावः। यतः पुराणी प्रवृत्तिः प्रसृता, तमेव चाद्यं पुरुषं प्रपद्य इत्यन्वयः। कस्य प्रवृत्तिरत आह— संसारेति। संसाराख्यमायावृक्षस्य प्रवृत्तिः प्रवर्तनं, प्रसृता जातेति यावत्। अनादिरयं संसारवृक्षो यस्मान्मायिनः परमेश्वरात् प्रवृत्तः सोऽयं परमात्मेह पुरुष इत्युक्त इत्यर्थः। 
@@ -172,6 +178,23 @@ that State; This is being answered:
 प्रपद्येदिति रामानुजीयपाठस्तु पद्यतेः परस्मैपदित्वस्यापाणिनीयत्वादुपेक्ष्यः। यच्चानेन - ‘प्रपद्येयतः’ इति पाठेऽपि प्रपद्य इयत इति छित्वा तमेव चाद्यं पुरुषं प्रपद्य शरणमुपगम्य इयतोऽज्ञाननिवृत्त्यादेः कृत्स्नस्यैतस्य साधनभूता प्रवृत्तिः पुराणी पुरातनी प्रसृता, पुरातनानां मुमुक्षूणां प्रवृत्तिः पुराणी। पुरातना हि मुमुक्षवो मामेव शरणमुपगम्य निर्मुक्तबन्धाः सञ्जाता इत्यर्थः इत्युक्तम् , तच्चासत्। या प्रसृता सा न शरणं प्रपन्ना, किन्तु पुरातना मुमुक्षव एवेति समानकर्तृकत्वाभावेन प्रपद्येति ल्यपोऽनुपपत्तेः। पुराणानामियं प्रवृत्तिः पौराणीति ‘तस्येदम्’ इत्यणि ‘टिढ्ढाणे’ति ङीपा भाव्यत्वेन पुराणीति रूपासिद्धेः। इयतः प्रवृत्तिरित्यस्य इयतः साधनभूता प्रवृत्तिरिति कल्पनं चान्याय्यम् , इयतः इत्यस्याज्ञाननिवृत्त्याद्यर्थश्च स्वकपोलकल्पितत्वादुपेक्ष्यः। न हि इयच्छब्दादभिधया तादृगर्थलाभः सम्भवति। न च शङ्करमतेऽपि प्रपद्य इत्युत्तमपुरुषस्य वाक् यानन्वय इति वाच्यम् ; तं प्रपद्ये इति तत् पदं परिमार्गितव्यमिति वाक् यान्वयलाभात्। यतः पुराणी प्रवृत्तिः प्रसृता तमेव चाद्यं पुरुषं प्रपद्य इति, यस्मिन् गताः भूयो न निवर्तन्ति, तत् पदं ततः परिमार्गितव्यमिति श्लोकस्यान्वयः पर्यवसन्नः॥४॥
 
 [[७८०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Then That Goal should be sought for, whither having gone none return again. "I seek refuge in that Primeval Purusha whence streamed forth the Ancient Current."
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तत इति । ततः ‘संन्यस्य श्रवणं कुर्यात्’ इति न्यायेन सद्गुरोः सन्निधौ पदं परतत्त्वं परिमार्गितव्यम् । श्रुतियुक्तिभिः सम्यग्विचारणीयमित्यर्थः । यद्वा षष्ठ्यर्थेत्तसिः । ततस्तस्य संसारवृक्षस्य यत्पदं प्रवृत्तिमूलकारणं परं ब्रह्म तदेव परिमार्गितव्यं । ब्रह्मवित्सन्निधौ सम्यग्विचार्य विज्ञातव्यमित्यर्थः । तज्ज्ञानस्य फलमाह—यस्मिन्निति । परमेश्वराचार्यप्रसादसंपन्ना यतयो महात्मानः श्रवणमननादिसंजातविज्ञानेन यस्मिन्निर्विशेषे चिदेकरसे ब्रह्मणि गताः स्वात्मभावं गताः ब्रह्मतां प्राप्ताः सन्तो भूयः पुनः संसाराय न निवर्तन्ते, पुनः शरीरत्वाय न कल्पन्त इत्यर्थः । सदसद्विवेकवैराग्याभ्यां मोक्षेच्छया च सर्वं संन्यस्य ज्ञानसिद्धये श्रवणादिकुर्वतो यतेरेवं भवितव्यमित्याह—तमेवेति । यतो यस्माज्जगज्जन्मादिहेतोरीश्वरात्पुराणी चिरंतन्यनादिकालीनेयं संसारवृक्षप्रवृत्तिः प्रसृता सर्वतः प्राणिनां प्रवृत्ता । ह्यर्थश्चकारः । योऽस्य संसारवृक्षस्य बीजभूतः पदशब्देनोक्तस्तमाद्यमादौ भवमाद्यं मायया सृष्ट्यर्थं सगुणभावं प्राप्तं भक्तवत्सलं पुरुषं परमेश्वरमेव हि शरणं प्रपद्ये । हिशब्दस्तत्परत्वावधारणदार्थ्यर्थः । ऽतं ह देवमात्मबुद्धिप्रकाशं मुमुक्षुर्वै शरणमहं प्रपद्येऽ इति श्रवणात्संसारबन्धमोक्षाय परमेश्वरमेव हि शरणं गच्छामीतीश्वरैकशरणेन मुमुक्षुणा श्रवणादि कर्तव्यमित्यर्थः ।  
+एवमविद्याकामकर्मभिः संसारचक्रे भ्राम्यमाणानां ब्राह्मणानां मुमुक्षूणामीश्वरप्रसादसंप्राप्तसदसद्विवेकविज्ञानसंजाततीव्रवैराग्यसंन्यस्तसर्वकर्मतत् साधनानां श्रवणादिजन्यज्ञानेन जगत्कारणं निर्विशेषं परं ब्रह्म स्वात्मना ज्ञातव्यमित्युपदिश्य तेषामेव विज्ञातात्मस्वरूपाणां यतीनां ऽस सर्वविद्भजति माम्ऽ इति वक्ष्यमाणन्यायेन समुत्पन्नज्ञानस्य तत्फलसिद्धेश्च प्रतिबन्धायमानानात्मधर्माध्यासरहितत्वाय सर्वदा ब्रह्मदृष्ट्यैवावस्थातव्यमिति बोधयितुमेवंलक्षणसंपन्ना एव यतयो विदेहमुक्तिं गच्छन्तीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तत इति । ततः संसारविषवृक्षच्छेदनानन्तरं यस्मिन् संसारवृक्षादूर्ध्वपदे गतास्तद्भावापन्ना यतयो न निवर्तन्ति भूयः पुनः संसाराय नावर्तन्ते । यतः पुरुषोत्तमात् तदज्ञानभवसंसारविषवृक्षप्रवृत्तिः ऐन्द्रजालिकरचिता मायेव पुराणी चिरंतनी प्रसृता, यः पद्यत इति पदशब्देनोक्तः, तमाद्यं भवमाद्यं भूमब्रह्मरूपेण सर्वपरिपूर्णात् पुरुषं प्रत्यगभेदेन प्रपद्य इत्येवं तदेतद्वैष्णवं पदं परिमार्गितव्यं परिमार्गणमन्वेषणं कर्तव्यं ज्ञातव्यमित्यर्थः ।  
+के पुनरेवं ज्ञात्वा तत्पदं गच्छन्तीत्यपेक्षायामाह-
 </details>
 </details>
 
@@ -204,6 +227,11 @@ that State; This is being answered:
 केवलमुत्तमपुरुषोऽत्रानुपयुक्तः किन्त्वयुक्तश्चेत्याह -- **न चे**ति। तमेव
 प्रपद्य इत्येवं परिमार्गितव्यमिति सम्बन्धस्त्वयुक्तः; अस्य
 परिमार्गणत्वाभावात्।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Thereafter That should be investigated into, where, having gone, the souls do not come back again. And that first Purusha alone one should resort to, from whom the stream of Samsara has expanded (flowed) of old.
 </details>
 </details>
 
@@ -299,6 +327,11 @@ This is the Primal God from whence this ancient creation has sprung.
 15.4 ततः then; पदम् goal; तत् That; परिमार्गितव्यम् should be sought for; यस्मिन् whither; गताः gone; न not; निवर्तन्ति return; भूयः again;
 तम् that; एव even; च and; आद्यम् primeval; पुरुषम् Purusha; प्रपद्ये I seek refuge; यतः whence; प्रवृत्तिः activity or energy; प्रसृता streamed forth; पुराणी ancient.Commentary That which fills the whole world with the form of ExistenceKnowledgeBliss is Purusha. Or; that which sleeps in this Puri (city) of the body is the Purusha.Singleminded devotion which consists of ceaselessly thinking of or meditating on the Supreme Being is the sure means of attaining Selfrealisation. Taking sole refuge in the Primeval Purusha is the means to know or realise that supreme goal goind whither the wise do not return again to this world of death.The aspirant should know the abode of Vishnu. He should struggle hard to reach it. He should seek it by taking refuge in the Primeval Purusha. If he reaches this immortal abode of Vishnu or the imperishable Brahmic seat of ineffable splendour and glory he will never return to this mortal world.The Primeval Purusha or the pure; Supreme Being Who is ExistenceKnowledgeBliss Absolute is the goal or the supreme abode or the abode of Vishnu. Just as illusory objects like elephants; horses; etc.;
 come forth through the jugglery of the magician; so also this ancient energy or the original divine power or emanation of this tree or illusory Samsara has streamed forth from that Primeval Purusha.What sort of persons reach that goal eternal Listen.
+</details>
+
+<details><summary>Telang</summary>
+
+But having with the firm weapon of unconcern, cut this Asvattha, whose roots are firmly fixed, then should one seek for that seat from which those that go there never return, (thinking) that one rests on that same primal being from whom the ancient course (of worldly life) emanated.
 </details>
 </details>
 

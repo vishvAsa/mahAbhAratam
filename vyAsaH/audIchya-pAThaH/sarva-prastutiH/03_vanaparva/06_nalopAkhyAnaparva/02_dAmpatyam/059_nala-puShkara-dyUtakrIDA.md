@@ -29,6 +29,11 @@ title_full = "059 नलमें कलियुगका प्रवेश �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'When the blazing guardians of the worlds were returning after the daughter of Bhima had chosen Naishadha, on their way they met Dwapara with Kali approaching towards them. And seeing Kali, Sakra the slayer of Vala and Vritra, said, 'O Kali, say whither thou art going with Dwapara.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स समयं कृत्वा द्वापरेण कलिः सह।  
@@ -63,6 +68,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह प्रतिदिन राजा नलका छिद्र देखता हुआ निषधदेशमें दीर्घकालतक टिका रहा। बारह वर्षोंके बाद एक दिन कलिको एक छिद्र दिखायी दिया॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अग्निरात्मभवम् इत्यत्र आत्मनः भवः सत्ता तम् ।
 </details>
 </details>
 
@@ -113,6 +123,16 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सः कलिः नलं समाविश्य रूपान्तरेण पुष्करं चाब्रवीत्। दीव्यं द्यूतं कुरु ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यमस्त्वन्नरसम् इत्यत्र यमः अन्नरसम् अन्नाभावेऽपि अन्नास्वादनाज्जातसत्वम्, रसवदन्नरचनासामर्थ्यं वा ।  
+अपांपतिरपां भावम् इत्यत्र अपां भावं यत्र गिरिगह्वरादौ नैषधः नलः अतितृषावशादुदकं वाञ्छति तत्र अकस्मात् अपाम् उदकानां भावं स्थितिम् ।  
+॥ इति चतुःपञ्चाशोऽध्यायः ॥  
+॥ अथ षट्पञ्चाशोऽध्यायः ॥  
+स समाविश्य च नलं समीपं पुष्करस्य च । एहि दीव्य नलेनेति गवां पुष्करमब्रवीत् ।  
+गवां पुष्करमब्रवीत् इत्यत्र गवाम् अधिपं पुष्करं पुष्कराख्यं द्वापरम् ।
 </details>
 </details>
 
@@ -227,6 +247,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thereupon Kali replied unto Sakra, 'Going to Damayanti's Swayamvara, will I obtain her (for my wife), as my heart is fixed upon that damsel.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यस्य सुवर्णस्य यानयुग्यस्य वाससाम्।  
@@ -261,6 +286,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing this, Indra said with a smile, 'That Swayamvara is already ended.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +384,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In our sight she hath chosen Nala for her husband.' Thus answered by Sakra, Kali, that vilest of the celestials, filled with wrath, addressing all those gods spake, 'Since in the presence of the celestials she hath chosen a mortal for her lord, it is meet that she should undergo a heavy doom.' Upon hearing these words of Kali, the celestials answered, 'It is with our sanction that Damayanti hath chosen Nala. What damsel is there that would not choose king Nala endued with every virtue? Well-versed in all duties, always conducting himself with rectitude, he hath studied the four Vedas together with the Puranas that are regarded as the fifth. Leading a life of harmlessness unto all creatures, he is truth-telling and firm in his vows, and in his house the gods are ever gratified by sacrifices held according to the ordinance. In that tiger among men--that king resembling a Lokapala, is truth, and forbearance, and knowledge, and asceticism, and purity and self-control, and perfect tranquillity of soul. O Kali, the fool that wisheth to curse Nala bearing such a character, curseth himself, and destroyeth himself by his own act. And, O Kali, he that seeketh to curse Nala crowned with such virtues, sinketh into the wide bottomless pit of hell rife with torments.' Having said this to Kali and Dwapara, the gods went to heaven. And when the gods had gone away, Kali said unto Dwapara, 'I am ill able, O Dwapara, to suppress my anger. I shall possess Nala, deprive him of his kingdom, and he shall no more sport with Bhima's daughter. Entering the dice, it behoveth thee to help me.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

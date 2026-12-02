@@ -40,6 +40,11 @@ title = "18 सत्कारमानपूजार्थन् तपो"
 
 17.18 'Respect' means recognition by others. 'Praise' means verbal adulation. 'Reverence' means corporeal actions such as prostration etc. That austerity, practised with expectation of rewards like respect, etc., mentioned above - it is here said to be Rajasa. It is unsteady and impermanent, because of the temporary nature of its rewards like heaven etc.; 'unsteadiness' is the result of the fear of falling. 'Impermanent' means the tendency to perish.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is here called Rājasa-Tapas which is practised for the sake of gaining regard, praise and worship, and for display; (it is) unstable and unenduring.'
+</details>
 </details>
 
 </div>
@@ -114,9 +119,26 @@ transitory.
 लोके फलदं न पारलौकिकं चलमत्यल्पकालस्थायि फलमध्रुवं फलजनकतानियमशून्यम्।
 </details>
 
+
 <details><summary>रामरायः - १८</summary>
 
 सत्कारेति। यत् तपः सत्कारमानपूजार्थं दम्भेन चैव क्रियते नरैरिति शेषः। चलमध्रुवं तत् तप इह राजसमिति शिष्टैः प्रोक्तम्। मया तपसि कृते सति मां जनास्तपस्विनं मत्वा मम सत्कारमानपूजाः कुर्युरिति बुद्ध्या धार्मिकोऽहमिति प्रख्यापनार्थं च यत्तपः क्रियते तद् राजसमित्यर्थः। साधुकारः साधुवादः। तमेव दर्शयति— साधुरिति। तदर्थमिति। तस्मा इदं तदर्थं, तत्फलायेत्यर्थः। अभिवादनं नमस्कारः। आदिपदात् स्तुत्यादिग्रहणम्। पादप्रक्षालनार्चनादीत्यादिपदात् पीठोपवेशनादिग्रहणम्। इह शास्त्रे॥१८॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That austerity which is practised with the object of gaining good reception, honour and worship, and with hypocrisyfootnote{With no sincere belief, for mere show.—A.}, is said to be of thisfootnote{Yielding fruit only in this world—A.} world, to be Râjasic, unstable and uncertain.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सत्कारेति । सत्कारमानपूजार्थं सत्कारार्थं मानार्थं पूजार्थं च । सत्कारः साधुरयं विद्वान् ब्राह्मण इति स्तुत्यर्थं मानो बहुमानस्त्वभ्युत्थानादिस्तत्प्रयोजनार्थं । पूजा गन्धपुष्पदक्षिणाभिः स्वपूजा तदर्थं च । दम्भेन वेषभाषादिप्रकाशनेन दाम्भिकैर्यत्तपः क्रियते तत्तप इहास्मिन् लोके एव फलप्रदं भवति । तच्चाध्रुवं देहमात्रोपयोगित्वादध्रुवं तत्रापि चलं तात्कालिकफलं क्षणिकमेवंलक्षणं यत्तपस्तद्राजसमिति महर्षिभिः प्रोक्तमित्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सत्कारेति । राजसप्रकृतिभिः साधुरयं तपस्वीति परैः श्लाघनं साधुकारः सत्कारश्च प्रत्युत्थानाभिवादनादि माननं मानश्च पादप्रक्षालनधनार्पणादिः पूजा च सत्कारमानपूजाः, तदर्थं केवलं दम्भेन चैव यत् तपः क्रियते तत्तपो राजसमनियतफलत्वाच्चलं क्षणभङ्गुरत्वादध्रुवमिति च प्रोक्तम् ।  
+तामसं तप आह—
 </details>
 </details>
 
@@ -133,6 +155,11 @@ transitory.
 <details><summary>जयतीर्थः</summary>
 
 ॥17.18॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+What Tapas is practised for the sake of gaining respect, honour and attention, or for ostentation, that is here called Râjasa leading to fall and decay.
 </details>
 </details>
 
@@ -220,6 +247,16 @@ transitory.
 17.18 सत्कारमानपूजार्थम् with the object of gaining good reception;
 honour and worship; तपः austerity; दम्भेन with hypocrisy; च and; एव
 even; यत् which; क्रियते is practised; तत् that; इह here; प्रोक्तम् is said; राजसम् Rajasic; चलम् unstable; अध्रुवम् transitory.Commentary Penance that is performed with no sincere belief; for mere show; with a view to increase selfimportance; in order that the world may pay respect to the performer and place him in the seat of honour; and that everyone may sing his praise; is declared to be of a passionate nature.Iha In this world Such penance yields fruit only in this world.Satkara Good reception with such words as; Here is a good Brahmana of great austerities.Mana Honour Rising from ones seat to greet; and saluting with reverence.Chalam Unstable Yielding momentary effect or result.Adhruvam Without Niyama or fixity.Penance that is performed in the hope of gaining fame is worse than useless. It bears no fruit. It is abandoned though incomplete; when it is seen that is can result in no gain.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That austerity which is practised to gain respect, honour and adoration, and that with ostentation, and which is transitory and unstable, is here said to be Rājasika.
+</details>
+
+<details><summary>Telang</summary>
+
+The penance which is done for respect, honour, and reverence, and with ostentatiousness, and which is uncertain and transient, is here called passionate.
 </details>
 </details>
 

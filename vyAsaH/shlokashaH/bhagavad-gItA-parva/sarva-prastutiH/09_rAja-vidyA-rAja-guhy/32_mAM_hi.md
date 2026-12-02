@@ -44,6 +44,7 @@ title = "32 मां हि"
 </details>
 
 <details><summary>वेदान्तदेशिकः</summary>
+
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
 > ऎऩ्ऱु भगवद्-आश्रयण-मात्रं सर्व-साधारणम् आग  
@@ -81,6 +82,11 @@ title = "32 मां हि"
 <details><summary>आदिदेवानन्दः</summary>
 
 9.32 - 9.33 Women, Vaisyas and Sudras, and even those who are of sinful birth, can attain the supreme state by taking refuge in Me. How much more then the well-born Brahmanas and royal sages who are devoted to me! Therefore, roayl sage that you are, do worship Me, as you have come to this transient and joyless world stricken by the threefold afflictions. Sri Krsna now describes the nature of Bhakti:
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Be they the sin-born, women, vaiṣyas or śūdras, yet by trusting Me, even they shall go to the superior state.’
 </details>
 </details>
 
@@ -155,11 +161,29 @@ taking shelter; mam, under Me-by accepting Me as their refuge.
 गतिं। अपिशब्दात्प्रागुक्तदुराचारा अपि।
 </details>
 
+
 <details><summary>रामरायः - ३२</summary>
 
 मामिति। ये पापयोनयः स्युः, ते स्त्रियो वैश्याः शूद्रा अपि हे पार्थ! मां व्यपाश्रित्य परां गतिं यान्ति। हि यस्मादेवं तस्मा- दीश्वरभक्तो न प्रणश्यतीति त्वमेव प्रतिजानीहि। शूद्राणां वेदेषु वैदिकेषु कर्मसु चानधिकारत्वात् पापजन्मत्वम्। वैश्यानां द्विजत्वेन तत्राधिकारेऽपि धान्यादिक्रयविक्रियवृत्त्या पापित्वं तेषाम्। कलौ वैश्यानां शूद्रप्रायत्वादिति वा॥३२॥
 
 [[४८९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+For, finding refuge in Me, they also who, O son of Pṛithâ, may be of a sinful birth—women, vaisyas as well as sûdras,—even they attain to the Supreme Goal.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मां हीति द्वाभ्याम् । स्त्रियो वैश्यास्तथा शूद्रा येऽपि स्युरन्ये पापयोनयो नीचजन्मानो ये नीचकर्माणश्च म्लेच्छपुक्कसादयस्तेऽपि मां परमात्मानं सोपाधिकं निरुपाधिकं वा सद्गुरूपदेशजनितज्ञानेन व्यपाश्रित्य सम्यगुपास्य क्रमेण साक्षाद्वा परां गतिं परमपुरुषार्थं कैवल्यं प्राप्नुवन्तीत्यर्थः । हिशब्दः ऽकिरातहूणान्ध्रपुलिन्दपुल्कसा आभीरकङ्का यवनाः खशादयः । येऽन्ये च पापा यदुपाश्रयाश्रयाः शुध्यन्ति तस्मै प्रभविष्णवे नमःऽ इत्यादिशास्त्रप्रसिद्धियोतनार्थः । एतेन स्त्रीशूद्रादीनामपि शास्त्रप्रज्ञाशून्यानां ज्ञानतत्फलप्राप्तिप्रतिपादनेन ज्ञानस्यातिसुलभत्वं सूचितं भवति ।  
+श्रवणमननाद्ययोग्यानामनक्षरमुखानापि स्त्रीशूद्रादीनां ज्ञानतत्फलसिद्धौ किमुत वेदशास्त्राध्ययननिपुणानां सद्धर्मनिष्ठानां ब्राह्मणादीनां ज्ञानं तत्फलं च सेत्स्यतीति कैमुतिकन्यायेन ज्ञानस्यातिसुलभत्वं सूचयन् शुद्धात्मनः सदसद्विवेकिनो ब्राह्मणादीन् मुमुक्षून् ज्ञानतत्फलसंपादने प्रवर्तयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मां हीति । हे पार्थ ! पापमेव योनिः स्वोत्पत्तौ कारणं येषां ते पापयोनयः निकृष्टजन्मभाज इत्यर्थः । के ते पापयोनय इति तत्राह — स्त्रिय इति । कृषिवाणिज्यादिकर्मकर्तारो वैश्याः वेदाध्ययनाधिकारताहेतूपनयनादिसंस्काररहिताः स्त्रियः तथाविधाः शूद्राः मद्भजनयुक्ताश्चेत् ते ऽपीति अपिशब्दस्वारस्यात् । ततो निकृष्टजन्मानो ऽपि महाभागवतसंसर्गलब्धभक्त्या सकलं निष्कलं वा ब्रह्मरूपं मां व्यपाश्रित्य ब्रह्मैवाहमहमेव ब्रह्मेत्यनन्यभक्तिं कृत्वा परां परमपुरुषार्थरूपां गतिं मुक्तिं यान्ति । भगवद्भक्तेः जातिकुलवैशिष्ट्यनियमाभावद्योतको हिशब्दः ।  
+यतः पापयोनयो ऽपि मामुपाश्रित्य परां गतिं यान्ति, अतः सत्कुलप्रसूताः सदाचारसंपन्नाः परां गतिं यान्तीति किं वक्तव्यमित्याह —
 </details>
 </details>
 
@@ -177,6 +201,24 @@ taking shelter; mam, under Me-by accepting Me as their refuge.
 
 ॥9.32॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Partha, indeed even those who are of sinful birth, viz., women, Vaisyas and Sudras—even they depending upon Me (having devoted themselves to Me) attain to the highest goal.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" पापादिकारिताश्चैव पुंसां स्वाभाविका अपि .  
+विप्रत्वाद्यास्तत्र पुण्याः स्वाभाव्या एव मिक्तिगाः ..  
+यान्ति स्त्रीत्वं पुमांसोऽपि पापातः कामतोऽपि वा .  
+न स्त्रियो यान्ति पुंस्त्वं तु स्वभावादेव याः स्त्रियः ..  
+पुंसा सहैव पुंदेहे स्थितिः स्यद्वरदानतः .  
+तज्जन्मनि वराः पापजाताभ्यो निजसत्स्त्रियः .  
+सर्वेषामपि जीवानामन्त्यदेहो यथा निजः ..  
+मुक्तौ तु निजभावः स्यात्कर्मभोगान्ततोऽपि च . "  
+इति भविष्यत्पर्ववचनात् पापयोनयः पुण्या इति विशेषणम् .. ३२-३३ ..
+</details>
 </details>
 
 </div>
@@ -186,38 +228,7 @@ taking shelter; mam, under Me-by accepting Me as their refuge.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥9.32 -- 9.34॥  
-मां हि इत्यादि  
-मत्परायण इत्यन्तम्। 
-
-पापयोनयः पशुपक्षिसरीसृपादयः।  
-स्त्रिय इति अज्ञाः।  
-वैश्या इति कृष्यादिकर्मान्तररताः।  
-शूद्रा इति कार्त्स्येन वैदिकक्रियानधिकृताः परतन्त्रवृत्तयश्च।  
-तेऽपि मदाश्रिता मामेव यजन्ते। 
-
-केचिद् आचक्षते -
-
-> द्वि-ज--राजन्य-प्रशंसा-परम् एतद् वाक्यम्,  
-न तु स्त्र्य्-आदिषु अपवर्ग-प्राप्ति-तात्पर्येण
-
-इति ।  
-ते हि भगवतः सर्वानुग्राहिको शक्तिं मितविषयतया खण्डयन्तः;  
-तथा परमेश्वरस्य परम-कृपालुत्वम् असहमानाः +++(S omits तथा -- मसहमानाः)+++;  
-'न मे द्वेष्योऽस्ति वा प्रियः',  
-'अपि चेत्सुदुराचारः'  
-इत्य्-आदीन्य् अन्यानि चैवं-प्रकार-स्फुटार्थ-प्रतिपादकानि वाक्यानि विरोधयन्तः;  
-निरतिशय-युक्ति-प्रपञ्च-साधिताद्वैत-भगवत्-तत्त्वे +++(S;;N भगवत्तत्त्वम्)+++  
-भेद-लिङ्गं +++(S; भेदभङ्गम् N भेदभङ्ग -- )+++ बलाद् एवानयन्तः;  
-अन्यांश्च आगम-विरोधान् अचेतयमानाः;  
-'कथमिदं कथमिदम्' इति पर्यनुयोज्यमाना +++(;N पर्यनुयुज्यमानः)+++ यदि,  
-परम् अन्तर्-गर्भी-कृत-जात्य्-आदि-महाग्रहाविष्टान्तः+++(; N
--- ग्रहगृहीताविष्टान्तः -- )+++-करणाः;  
-मात्सर्यावहित्था-लज्जा-चिह्नी-कृतावाङ्-मुख-दृष्टयः;  
-समग्रस्य जनस्य 'असत्-प्रलापिन' इति हास्य-रस-विषय-भावम् +++(S omits -- विषय -- )+++   
-आत्मन्य् आरोपयन्ति ।
-
-यत् पूर्वैव व्याख्या सर्वस्य करोति शिवम् इति ॥ ३३-३५॥
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -228,6 +239,12 @@ The deeds of the exceedingly compassionate Bhagavat, like the one granting liber
 
 Some (commentators\] declare :  
 The present sentence \[of the Lord\] intends to glorify the twice-born and members of the ruling class, and it is not uttered with the intention of speaking of the attainment of liberation in the case of the women etc. Indeed these persons \[aim to\] break into pieces the Graceous-to-all Power of the Bhagavat by foistering upon It, a limited applicability; likwise they do not tolerate the profoundly compassionate nature of the Absolute Lord; they contradict the \[Lord's own\] statements 'To Me none is hateful and none is dear (IX, 30)', 'Even a highly evil-doer etc. (IX, 31)', and other similar statements, very clearly of the same import; with all effort they \[strive to\] bring in something indicative of duality even in the Absolute-being, Whose non-dual nature has been well established firmly by the diversity of the best reasonings; they are not mindful of other contradictions \[that lurk in their theory\] with the revealed literature; when simply estioned 'How is this ;' and 'How is that ;', these persons, having their internal organ totally possessed by the mighty devil of the caste \[considerations\], concealed within, and having their tongue, face and eyes all twisted by their sense of jealously, hypocrisy and shame-they prattle evil for the entire humanity; and thus they put upon themselves the status of being an object of ridicule. Therefore the above explanation \[of ours\] does good to all.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मां हि पार्थ व्यपाश्रित्य येऽपि स्युः पापयोनयः ।  
+स्त्रियो वैश्यास्तथा शूद्रास्तेऽपि यान्ति परां गतिम् ॥ ३३ ॥
 </details>
 </details>
 
@@ -320,6 +337,16 @@ women; वैश्याः Vaisyas; तथा also; शूद्राः Sudr
 यान्ति attain; पराम् the Supreme; गतिम् Goal.Commentary Chandalas or outcastes are of a sinful birth. Women and Sudras are darred by social rules from the study of the Vedas. What is wanted is devotion. There is no need for family traditions. The elephant Gajendra remembered Me with devotion and attained Me in spite of his being an animal. The lowest of the low and the vilest of the vile can attain Me if they have faith and devotion; if they sing and repeat My Name and if they think of Me always and think of no worldy object.Prahlada was a demon and yet by his devotion forced Me to incarnate as Narasimha. Birth is immaterial.
 Devotion is everything. The Gopis attained Me through their devotion.
 Kamsa and Ravana attained Me through fear. Sisupala reached Me through hatred. Narada; Dhruva; Akrura; Suka; Sanatkumara and others attined Me through their devotion. Nandan; a man of low caste but a great devotee of Lord Siva; had direct vision of the Lord in Chidambaram in South India. Raidas; a cobbler; was a great devotee. In the spiritual life or in the Adhyatmic sphere all the external distinctions of caste; colour and creed disappear altogether. Shabari; though a Bhilni (a tribe) by birth; was a great devotee of Lord Rama.Hindu scriptures are full of such instances. Hinduism does not restrict salvation to any one group or section of humanity. All can attain God if they have devotion.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even they who are of sinful birth, women, Vaishyas, as also Sudras, taking refuge in Me, verily attain the highest goal.
+</details>
+
+<details><summary>Telang</summary>
+
+For, O son of Prithâ! even those who are of sinful birth, women, Vaisyas; and Sûdras likewise, resorting to me, attain the supreme goal.
 </details>
 </details>
 

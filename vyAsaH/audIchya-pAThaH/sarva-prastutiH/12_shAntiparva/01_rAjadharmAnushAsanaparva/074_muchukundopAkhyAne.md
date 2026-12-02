@@ -29,6 +29,11 @@ title_full = "074 ब्राह्मण और क्षत्रियके
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'It is said that the preservation and growth of the kingdom rest upon the king. The preservation and growth of the king rest upon the king's priest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगक्षेमो हि राष्ट्रस्य राजन्यायत्त उच्यते।  
@@ -53,6 +58,11 @@ _भीष्मजी कहते हैं—_ राजन्! राष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That kingdom enjoys true felicity where the invisible fears of the subjects are dispelled by the Brahmana and all visible fears are dispelled by the king with the might of his arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _भीष्मजी कहते हैं—_ राजन्! राष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this connection is cited the old narrative of the discourse between king Muchukunda and Vaisravana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -98,6 +113,11 @@ _भीष्मजी कहते हैं—_ राजन्! राष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Muchukunda, having subjugated the whole earth, repaired to the lord of Alaka for testing his strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +144,11 @@ _भीष्मजी कहते हैं—_ राजन्! राष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Vaisravana created (by ascetic power) a large force of Rakshasas. These ground the forces led by Muchukunda. Beholding the slaughter of his army, king Muchukunda, O chastiser of foes, began to rebuke his own learned priest (Vasishtha). Thereupon that foremost of righteous persons viz., Vasishtha, underwent very severe penances and, causing those Rakshasas to be slain, ascertained the true course upon which Muchukunda was bent. When king Vaisravana's troops were being slaughtered, he showed himself unto Muchukunda and said these words.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +201,11 @@ _भीष्मजी कहते हैं—_ राजन्! राष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Lord of treasures said, 'Many kings of old, more powerful than thou art, aided by their priests, had never approached me thus? All of them were skilled in weapons and all of them were possessed of might. Regarding me as the grantor of weal and woe, they approached me for offering worship.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उग्रं तपस्तप्त्वा वसिष्ठो धर्मवित्तमः।  
@@ -226,6 +256,11 @@ _भीष्मजी कहते हैं—_ राजन्! राष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In truth, if thou hast might of arms, it behoves thee to display it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलवन्तस्त्वया पूर्वे राजानः सपुरोहिताः।  
@@ -272,6 +307,11 @@ _कुबेर बोले—_ राजन्! पहले भी तुम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why dost thou act so proudly, aided by Brahmana might?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यस्ति बाहुवीर्यं ते तद् दर्शयितुमर्हसि।  
@@ -291,6 +331,11 @@ _कुबेर बोले—_ राजन्! पहले भी तुम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Enraged at these words, Muchukunda, without pride and fear, said unto the lord of treasures these words fraught with reason and justice, 'The self-born Brahman created the Brahmana and the Kshatriya. They have a common origin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +357,11 @@ _कुबेर बोले—_ राजन्! पहले भी तुम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If they apply their forces separately, they would never be able to uphold the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मक्षत्रमिदं सृष्टमेकयोनि स्वयम्भुवा ।  
@@ -332,6 +382,11 @@ _कुबेर बोले—_ राजन्! पहले भी तुम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The power of penances and mantras was bestowed upon Brahmanas; the might of arms and of weapons was bestowed upon Kshatriyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपो मन्त्रबलं नित्यं ब्राह्मणेषु प्रतिष्ठितम्।  
@@ -351,6 +406,11 @@ _कुबेर बोले—_ राजन्! पहले भी तुम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Aggrandised by both kinds of might, kings should protect their subjects. I am acting in that way. Why dost thou, O lord of Alaka, rebuke me then?' Thus addressed, Vaisravana said unto Muchukunda and his priest, 'I never, without being ordered by the (self-created) bestow sovereignty upon any one. Nor do I ever, without being ordered, take it away from any one. Know this, O king!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +470,11 @@ _कुबेर बोले—_ राजन्! पहले भी तुम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou rule then the whole earth without bounds.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं राज्यं भवद्‌दत्तं भोक्तुमिच्छामि पार्थिव।  
@@ -435,6 +500,13 @@ _मुचुकुन्द बोले—_ राजाधिराज! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, king Muchukunda replied, saying, 'I do not, O king, desire to enjoy sovereignty obtained as gift from thee! I desire to enjoy sovereignty obtained by the might of my own arms.'
+
+"Bhishma continued, 'At these words of Muchukunda, Vaisravana, seeing the king fearless in the observance of Kshatriya duties, became filled with surprise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वैश्रवणो राजा विस्मयं परमं ययौ।  
@@ -454,6 +526,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Muchukunda, devoted to Kshatriya duties, continued to rule the entire earth obtained by the might of his own arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,6 +552,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That virtuous king who rules his kingdom, aided by and yielding precedence to the Brahmana, succeeds in subjugating the whole earth and achieving great fame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं यो धर्मविद् राजा ब्रह्मपूर्वं प्रवर्तते।  
@@ -494,6 +576,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmana should every day perform his religious rites and the Kshatriya should always be armed with weapons. Between them they are the rightful owners of everything in the universe.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

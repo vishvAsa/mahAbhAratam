@@ -42,6 +42,11 @@ title = "27 रागी"
 'greedy' is he who does not spend the wealth reired for the act; the
 'harmful' is one, who while acting, hurts others; the 'impure', is one who lacks the purity reired for the act; who is moved by 'delight and grief' in war etc., is one who is elated or depressed by success or failure in victory (or the opposite) - a doer who fulfils these conditions is declared to be Rajasika.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is Rājasa-Actor who is ambitious, fruit-seeking, niggardly, hurtful, impure, and enslaved by joy and grief.'
+</details>
 </details>
 
 </div>
@@ -117,9 +122,27 @@ rajasah, possessed of rajas.
 सिद्ध्यसिद्ध्योः कर्मफलस्य हर्षशोकान्वितः कर्ता राजसः परिकीर्तितः।
 </details>
 
+
 <details><summary>रामरायः - २७</summary>
 
 रागीति। हिंसात्मक इति। शाकपार्थिवादित्वादुत्तरपदलोपी समास इत्याह—परपीडाकरस्वभाव इति। हिंसाकरः आत्मा यस्य स इति समासः। हिंसा पीडनमेवात्मा स्वभावो यस्य स हिंसात्मक इत्यपि वक्तुं शक् यम्। तथा हिंसायामात्मा मनो यस्य स हिंसात्मक इत्यपि वक्तुं शक् यते। ननु हर्षशोकयोर्वस्त्वन्तरविषयत्ववर्णनं नातीव युक्तम् , अत आह—तस्यैव वेति। तस्यैव आरब्धस्य कर्मणः सम्पत्तिविपत्त्योः सिद्ध्यसिद्ध्योः॥२७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Passionate, desiring to attain the fruit of action, greedy, cruel, impure, subject to joy and sorrow, such an agent is said to be Rājasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+रागीति । रागी कर्मफलापेक्षत्वात्तत्साधनेषु कर्मसु रागोऽस्यास्तीति रागी, यद्वा रागो विषयभोगेच्छा सोऽस्यास्तीति रागी । तत एव कर्मफलप्रेप्सुः कर्मणां फलं पुत्रकलत्रधनादिसंपत्तिं स्वर्गं च प्राप्तुमिच्छुः । स्वेन्द्रियतर्पणशीलत्वाल्लुब्धः परस्वाभिलापी देवपितृयज्ञादौ धनत्यागासहिष्णुर्वा लुब्धः । हिंसात्मकः परपीडनशीलोऽशुचिः शास्त्रोक्तशौचरहितः । कर्मणः सिद्ध्यसिद्ध्योर्लाभालाभयोर्वा हर्षशोकान्वितो यः कर्मणां कर्ता स राजसः । उक्तलक्षणै रजोगुणैर्विशिष्टत्वाद्राजस इति मुनिभिः परिकीर्तित इत्यर्थः । रागित्वादि राजसस्य लक्षणमिति सूचितं भवति ।  
+तामसकर्तारमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+रागीति । दारपुत्रादिषु रागो ऽस्यास्तीति रागी, यथावत्कर्माकरणे ऽपि कर्मफलप्रेप्सुः कर्मफलार्थी, सदा परधनेषु समुत्पन्नतृष्णो लुब्धः देशकालपात्रेषु स्वद्रव्यापरित्यागी वा, प्राणिमात्रहिंसाऽऽत्मकः, अशुचिः विहितबाह्याभ्यन्तरशौचपराङ्मुखः, इष्टानिष्टलाभालाभप्रयुक्तहर्षविषादान्वितः, एवंभूतो यः कर्ता स राजसः परिकीर्तितः ।  
+तामसकर्मकर्तारमाह—
 </details>
 </details>
 
@@ -136,6 +159,11 @@ rajasah, possessed of rajas.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.27॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Passionately seeking the reward for his work, niggardly, troublesome, wanting in purity, overjoyed or aggrieved (at success or failure), the actor is said to be Râjasa.
 </details>
 </details>
 
@@ -229,6 +257,16 @@ cruel, impure, moved by joy and sorrow, such an agent is said to be Rajasic (pas
 etc.)Harshasokanvitah Joy on the attainment of what is desirable;
 pleasant or agreeable sorrow on the attainment of what is not desirable;
 pleasant or agreeable; and on having to part with what is desirable. He will be elated with joy when he attains success he will be overcoming by grief when he fails in his undertaking.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+An agent who is interested, desirous of the fruit of action, greedy, malevolent, unclean and subject to elation and dejection, is declared to be Rājasika.
+</details>
+
+<details><summary>Telang</summary>
+
+That agent is called passionate, who is full of affections, who wishes for the fruit of actions, who is covetous, cruel, and impure, and feels joy and sorrow.
 </details>
 </details>
 

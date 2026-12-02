@@ -40,6 +40,11 @@ title = "15 आढ्योऽभिजनवानस्मि"
 
 16.15 'I am rich by myself. Who else is there in this world like me gaining all glory with his own ability; I myself shall sacrifice, I shall give alms and I shall rejoice' - thus they think deluded by ignorance, viz., deluded by ignorance that they are themselves capable of offering sacrifices, gifts etc., unaided by the grace of God.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+(Say they): "Rich and well-born I am; who else is there like unto me? I will sacrifice, I will give, I will be merry." Thus are they infatuated by ignorance.
+</details>
 </details>
 
 </div>
@@ -109,11 +114,29 @@ various indiscrimination.
 विमोहिता विविधं मोहं भ्रमपरंपरां प्रापिताः।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 आड्य इति। ‘इभ्य आड्यो धनी स्वामी’ इति कोशादाह— धनेनेति। यद्वा आड्यः श्लाघ्यः। केनास्य श्लाघ्यत्वमत आह— धनेनेति। अभिजनः सत्कुलप्रसूतिः। सद्वंश इत्येव वा। कथं वंशस्य सत्त्वमत आह— सप्तेति। यस्य प्राचीनाः पितृपितामहादयः सप्त पुरुषाः श्रोत्रियाः। ‘श्रोत्रियंश्छन्दोऽधीते’ इति निपातनाद् वेदाध्यायिनः। उपलक्षणमिदं वेदार्थानुष्ठानस्य चेति वेदार्थानुष्ठातारश्च। स सप्तपुरुषश्रोत्रियः, तस्य भावस्तत्त्वम्। आदिपदाद् याजनाध्यापनादिग्रहणम्। अथवा मातृवंशशुद्ध्यादिग्रहणम्। तेन सम्पन्नः। एतेन सप्तपुरुषश्रोत्रियत्वादिकमभिजनशब्दार्थ इति सिद्धम्। यक्ष्ये यागं करिष्यामि। ननु दैवविभूतिरेव यागानुष्ठानम् , अत आह— यागेनेति। न चित्तशुद्ध्याद्यर्थममीभिर्यागो विधीयते येनैतद्यागस्य दैवविभूतित्वं स्यात्। किन्तु पराभिभवार्थमेवेति यागोऽयमासुर- विभूतिरेव। एवं यागस्यासुरविभूतित्वं प्रदर्शयितुमेव ‘यागेनाप्यन्यानभिभविष्यामी’त्यर्थो लक्षणया दर्शितो यक्ष्य इति पदस्याचार्यैः। अपिशब्दादभिजनेनाहमन्यानभिभूतवानेवेति गम्यते। दास्यामीति। ननु दानं दैवविभूतौ कथितम् , अत आह— नटादिभ्य इति। पात्रदानमेव दैवविभूतिः, इदमपात्रदानं त्वासुरविभूतिरेवेति भावः। आदिपदाद् विटगायकादिग्रहणम्। इदं च नटादिभ्यो दानं न परलोकापेक्षया अमीभिः क्रियते, किन्तु नटादय एते मां धनिकं दातारं प्रभुं च कीर्तयेयुरिति बुद्ध्यैवेति बोध्यम्। मोदिष्य इति। मोदं हर्षातिशयं प्राप्स्यामि। कीर्तिस्तुत्यादिश्रवणादिति भावः। कामभोगादिनेति वा। इति पूर्वोक्तविधयेत्यर्थः। विविधो मोह एषां सञ्जात इति विमोहिताः। मोहोऽविवेकः। अविवेकभावमिति। विवेकाभावमित्यर्थः। न विद्यते विवेको येषां तेऽविवेकाः, तेषां भावमविवेकभावम् अविवेकत्वमापन्नाः प्राप्ताः॥१५॥
 
 [[८१७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"I am rich and well-born. Who else is equal to me? I will sacrifice, I will give, I will rejoice." Thus deluded by unwisdom,
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच—आढ्य इति । आढ्यो बहुधनसंपन्नः । अभिजनवाननूचानः । यक्ष्ये प्रतिष्ठार्थं धनार्थं जीवनार्थं वा यागं करिष्यामि । दास्यामि स्तावकेभ्यो नटविटादिभ्यो नतु श्रोत्रियेभ्यो बन्धुभ्यश्च । मोदिष्ये दत्त्वा भुक्त्वा संतोषं प्राप्स्यामीत्येवमज्ञानविमोहिताः सदसद्विवेकाभावोऽज्ञानं तेन विविधं मोहिताः मोहं प्राप्ताः ।  
+एवं कामसंकल्पैर्विविधभावापन्नानां कामपराणां तत्प्रवृत्तेः फलमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+आढ्य इति । धनादिसंपत्त्या अहमाढ्यः ; सत्पुरुषश्रोत्रियत्वादिसंपत्त्या अभिजनवानस्मि ; सर्वप्रकारतो मत्सदृशः को ऽपि नास्ति ; यज्ञदानादिकर्तृभ्यो ऽधिकां प्रतिष्ठामारोढुं यक्ष्ये ; अहं नटविटगायकेभ्यो दास्यामि स्वार्जितं धनम् ; एतादृशसंपदा मत्तुल्यो नास्तीति मोदिष्य इत्यज्ञानेन विमोहिताः । वैदिका अप्येवं मुह्यन्तीत्यर्थः ।  
+कृत्याकृत्यविवेकविकलानां परमफलं प्रकटयति—
 </details>
 </details>
 
@@ -130,6 +153,11 @@ various indiscrimination.
 <details><summary>जयतीर्थः</summary>
 
 ॥16.15॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+"I am wealthy and born noble; who else is like unto Me? I shall perform sacrifices, give Dakshinas, and be rejoiced"—thus deluded are they in ignorance.
 </details>
 </details>
 
@@ -219,6 +247,16 @@ deluded by these wrong ideas;
 16.15 आढ्यः rich; अभिजनवान् wellborn; अस्मि (I) am; कः who; अन्यः else;
 अस्ति is; सदृशः eal; मया to me; यक्ष्ये (I) will sacrifice; दास्यामि (I)
 will give; मोदिष्ये (I) will rejoice; इति thus; अज्ञानविमोहिताः deluded by ignorance.Commentary Kubera (the god of wealth) may be wealthy; but he cannot be compared with me. Even Vishnu Himself does not possess the wealth that I possess. In comparison with my illustrious family and the extent of my relations even Brahma is indeed of inferior descent. They are as nothing when compared with me. Who then is there in the whole world eal to meWellborn Born in a family learned in the scriptures for seven generations. None is eal to me in this respect. I will do may sacrificial rites to get name and fame. None is eal to me in this respect also. I will give money and presents to those who entertain me with dance; music and songs in praise of me. None is eal to me in charity (giving) also. I will indulge in eating; drinking and women.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"I am rich and of noble birth; who else is equal to me? I will sacrifice, I will make gifts, I will rejoice" Thus deluded by ignorance,
+</details>
+
+<details><summary>Telang</summary>
+
+I will sacrifice; I will make gifts; I will rejoice.'
 </details>
 </details>
 

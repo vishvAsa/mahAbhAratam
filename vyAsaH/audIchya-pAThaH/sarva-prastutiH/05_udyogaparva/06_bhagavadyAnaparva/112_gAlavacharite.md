@@ -90,6 +90,13 @@ _गालवने कहा—_ गरुत्मन्! भुजगरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Galava said, 'O Garuda, O slayer of foremost snakes, O thou of beautiful feathers, O son of Vinata, carry me, O Tarkhya, to the east where the two eyes of Dharma are first opened. O, take me to the east which thou hast first described, and whither, thou hast said, the gods are always present. Thou hast said that thither both truth and virtue reside. I desire to meet all the gods. Therefore, O younger brother of Aruna, take me thither, so that I may behold the gods.'
+
+"Narada continued, 'Thus addressed, the son of Vinata replied unto that Brahmana saying, 'Mount thou on my back.' And thereupon, the Muni Galava rode on the back of Garuda. And Galava said, 'Thy beauty, O devourer of snakes, as thou proceedest, seemeth to be like that of the sun himself in the morning, that maker of the day endued with a thousand rays.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमाह विनतासूनुरारोहस्वेति वै द्विजम्।  
@@ -140,6 +147,11 @@ _गालवने कहा—_ सर्वभोजी गरुड़! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O ranger of the skies, thy speed is so great that the very trees, broken by the storm caused by the flapping of thy wings, seem to pursue thee in the course.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पक्षवातप्रणुन्नानां वृक्षाणामनुगामिनाम् ।  
@@ -160,6 +172,11 @@ _गालवने कहा—_ सर्वभोजी गरुड़! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou seemest, O tenant of the welkin, to drag by the storm caused by the wings, the very Earth with all the waters of her oceans, and with all her mountains, woods and forests.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ससागरवनामुर्वीं सशैलवनकाननाम् ।  
@@ -179,6 +196,11 @@ _गालवने कहा—_ सर्वभोजी गरुड़! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the tempest caused by the motion of thy wings seems to continually raise into mid air the waters of the sea, with all their fishes and snakes and crocodiles.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +226,11 @@ _गालवने कहा—_ सर्वभोजी गरुड़! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I see fishes possessed of similar faces, and Timis and Timingilas and snakes endued with human faces, all crushed by the tempest raised by thy wings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +277,11 @@ _गालवने कहा—_ सर्वभोजी गरुड़! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My ears are deafened by the roar of the deep. So stunned am I that I can neither hear nor see anything. Indeed, I have forgotten my own purpose.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शनैः स तु भवान् यातु ब्रह्मवध्यामनुस्मरन्।  
@@ -295,6 +327,11 @@ _गालवने कहा—_ सर्वभोजी गरुड़! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slacken thy speed, O ranger of the sky, remembering the risk to a Brahmana's life. O sire, neither the sun, nor the cardinal points, nor the welkin itself, is any longer perceptible to me. I see only a thick gloom around me. The body is no longer visible to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरं तु न पश्यामि तव चैवात्मनश्च ह।  
@@ -314,6 +351,11 @@ _गालवने कहा—_ सर्वभोजी गरुड़! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I see only thy two eyes, O oviparous being, resembling two radiant gems. I cannot see either thy body or my own. At every step, I behold sparks of fire emitted from thy frame. Stop without delay these sparks of fire and extinguish the dazzling radiance of thy eyes. O son of Vinata, slacken this exceeding speed of thy course.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +407,11 @@ _गालवने कहा—_ सर्वभोजी गरुड़! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O devourer of snakes, I have no business to go with thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरवे संश्रुतानीह शतान्यष्टौ हि वाजिनाम्।  
@@ -385,6 +432,11 @@ _गालवने कहा—_ सर्वभोजी गरुड़! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desist, O blessed one, I am unable to bear this speed of thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां चैवापवर्गाय मार्गं पश्यामि नाण्डज।  
@@ -404,6 +456,11 @@ _गालवने कहा—_ सर्वभोजी गरुड़! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have promised to give my preceptor eight hundred white steeds of lunar effulgence, each having one ear black in hue. I see no way, O oviparous being, of fulfilling my pledge. There is but one way that I can see, and that is to lay down my own life. I have no wealth of my own, nor any wealthy friend, nor can wealth, however immense, procure the accomplishment of my object.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +486,11 @@ _गालवने कहा—_ सर्वभोजी गरुड़! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Narada continued, 'Unto Galava uttering these and many other words of entreaty and sorrow, the son of Vinata, without slackening his speed, laughingly replied, saying, 'Thou hast little wisdom, O regenerate Rishi, since thou wishest to put an end to thy own life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,6 +537,11 @@ _नारदजी कहते हैं—_ इस प्रकार बह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Death can never be brought about by one's effort. Indeed, Death is God himself. Why didst thou not, before this, inform me of thy purpose? There are excellent means by which all this may be accomplished. Here is this mountain called Rishabha on the seaside.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमहं पूर्वमेवेह भवता नाभिचोदितः।  
@@ -494,6 +561,11 @@ _नारदजी कहते हैं—_ इस प्रकार बह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Resting here for some time and refreshing ourselves with food, I will, O Galava, return.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

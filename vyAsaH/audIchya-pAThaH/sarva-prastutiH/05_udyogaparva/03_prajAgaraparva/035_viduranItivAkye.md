@@ -29,6 +29,11 @@ title_full = "035 विदुरके द्वारा केशिनीक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Tell me what may be done by a person that is sleepless and burning with anxieties, for thou alone amongst us, O child, art versed in both religion and profit. Advise me wisely, O Vidura. O thou of magnanimous heart, tell me what is thou deemest to be beneficial for Ajatasatru and what is productive of good to the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूहि भूयो महाबुद्धे धर्मार्थसहितं वचः।  
@@ -84,6 +89,13 @@ _विदुरजी बोले—_ राजन्! सब तीर्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Apprehending future evils. I look back only on my previous guilt: I ask thee with anxious heart, O learned one, tell me what is exactly in Ajatasatru's mind,'
+
+"Vidura said, 'Even if unasked, one should speak truly, whether his words be good or bad, hateful or pleasing, unto him whose defeat one doth not wish. I shall, therefore, say, O king, what is for the good of the Kurus. I shall say what is both beneficial and consistent with morality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्जवं प्रतिपद्यस्व पुत्रेषु सततं विभो।  
@@ -104,6 +116,11 @@ _विदुरजी बोले—_ राजन्! सब तीर्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत् कीर्तिर्मनुष्यस्य पुण्या लोके प्रगीयते।  
@@ -123,6 +140,11 @@ _विदुरजी बोले—_ राजन्! सब तीर्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not, O Bharata, set the heart upon means of success that are unjust and improper. A man of intelligence must not grieve if any purpose of his doth not succeed, notwithstanding the application of fair and proper means.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +186,11 @@ _विदुरजी बोले—_ राजन्! सब तीर्थ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Before one engageth in an act, one should consider the competence of the agent, the nature of the act itself, and its purpose, for all acts are dependent on these.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरोचनोऽथ दैतेयस्तदा तत्राजगाम ह।  
@@ -188,6 +215,11 @@ _विदुरजी बोले—_ राजन्! सब तीर्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Considering these one should begin an act, and not take it up on a sudden impulse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +275,11 @@ _विरोचनने कहा—_ केशिनी! हम प्रज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that is wise should either do an act or desist from it fully considering his own ability, the nature of the act, and the consequence also of success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +337,13 @@ _विरोचन बोला—_ कल्याणी! तुम जैस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king who knoweth not proportion or measure as regards territory, gain, loss, treasury, population, and punishment, cannot retain his kingdom long. He, on the other hand, who is acquainted with the measures of these as prescribed in treatises, being necessarily possessed of the knowledge of religion and profit, can retain his kingdom. As the stars are affected by the planets, so is this world affected by the senses, when they are directed, uncontrolled, to their respective objects.
+
+Like the moon during the lighted fortnight, calamities increase in respect of him who is vanquished by the five senses in their natural state, which ever lead him towards various acts. He who wisheth to control his counsellors before controlling his own self, or to subdue his adversaries before controlling his counsellors, at last succumbs deprived of strength. He, therefore, who first subdueth his own self regarding it as a foe, never faileth to subdue his counsellors and adversaries at last. Great prosperity waiteth upon him who hath subdued his senses, or controlled his soul, or who is capable of punishing all offenders, or who acteth with judgment or who is blessed with patience. One's body, O king, is one's car; the soul within is the driver; and the senses are its steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीतायां च शर्वर्यामुदिते सूर्यमण्डले।  
@@ -330,6 +374,13 @@ _विदुरजी कहते हैं—_ राजाओंमें �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Drawn by those excellent steeds, when well-trained, he that is wise, pleasantly performeth the journey of life, and awake in peace. The horses that are unbroken and incapable of being controlled, always lead an unskilful driver to destruction in the course of the journey; so one's senses, unsubdued, lead only to destruction. The inexperienced wight, who, led by this unsubdued senses, hopeth to extract evil from good and good from evil, necessarily confoundeth misery with happiness. He, who, forsaking religion and profit, followeth the lead of his senses, loseth without delay prosperity, life, wealth and wife.
+
+He, who is the master of riches but not of his senses, certainly loseth his riches in consequence of his want of mastery over his senses. One should seek to know one's self by means of one's own self, controlling one's mind, intellect, and senses, for one's self is one's friend as, indeed, it is one's own foe. That man, who hath conquered self by means of self, hath his self for a friend, for one's self is ever one's friend or foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +419,11 @@ _विदुरजी कहते हैं—_ राजाओंमें �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desire and anger, O king, break through wisdom, just as a large fish breaks through a net of thin cords.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वालभे हिरण्मयं प्राह्रादे ते वरासनम्।  
@@ -405,6 +461,11 @@ _सुधन्वा बोला—_ प्रह्लादनन्दन!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, who in this world regarding both religion and profit, seeketh to acquire the means of success, winneth happiness, possessing all he had sought. He, who, without subduing his five inner foes of mental origin, wisheth to vanquish other adversaries, is, in fact, overpowered by the latter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तवार्हते तु फलकं कूर्चं वाप्यथवा बृसी।  
@@ -434,6 +495,11 @@ _विरोचनने कहा—_ सुधन्वन्! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is seen that many evil-minded kings, owing to want of mastery over their senses, are ruined by acts of their own, occasioned by the lust of territory. As fuel that is wet burneth with that which is dry, so a sinless man is punished equally with the sinful in consequence of constant association with the latter. Therefore, friendship with the sinful should be avoided. He that, from ignorance, faileth to control his five greedy foes, having five distinct objects, is overwhelmed by calamities. Guilelessness and simplicity, purity and contentment, sweetness of speech and self-restraint, truth and steadiness,--these are never the attributes of the wicked.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +558,11 @@ _सुधन्वाने कहा—_ विरोचन! पिता औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Self-knowledge and steadiness, patience and devotion to virtue, competence to keep counsels and charity,--these,--O Bharata, never exist in inferior men. Fools seek to injure the wise by false reproaches and evil speeches, The consequence is, that by this they take upon themselves the sins of the wise, while the latter, freed from their sins, are forgiven. In malice lieth the strength of the wicked; in criminal code, the strength of kings, in attentions of the weak and of women; and in forgiveness that of the virtuous. To control speech, O king, is said to be most difficult. It is not easy to hold a long conversation uttering words full of meaning and delightful to the hearers. Well-spoken speech is productive of many beneficial results; and ill-spoken speech, O king, is the cause of evils. A forest pierced by arrows, or cut down by hatchets may again grow, but one's heart wounded and censured by ill-spoken words never recovereth. Weapons, such as arrows, bullets, and bearded darts, can be easily extracted from the body, but a wordy dagger plunged deep into the heart is incapable of being taken out. Wordy arrows are shot from the mouth; smitten by them one grieveth day and night. A learned man should not discharge such arrows, for do they not touch the very vitals of others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यं च गवाश्वं च यद् वित्तमसुरेषु नः।  
@@ -521,6 +592,11 @@ _विरोचन बोला—_ सुधन्वन्! हम असु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, to whom the gods ordain defeat, hath his senses taken away, and it is for this that he stoopeth to ignoble deeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +751,11 @@ _प्रह्लादने (मन-ही-मन) कहा—_ जो क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the intellect becometh dim and destruction is nigh, wrong, looking like right., firmly sticketh to the heart. Thou dost not clearly see it, O bull of the Bharata race, that clouded intellect hath now possessed thy sons in consequence of their hostility to the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं वै सहैवं चरथो न पुरा चरथः सह।  
@@ -738,6 +819,11 @@ _विरोचन बोला—_ पिताजी! सुधन्वा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with every auspicious mark and deserving to rule the three worlds, Yudhishthira is obedient to thy commands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदकं मधुपर्कं वाप्यानयन्तु सुधन्वने।  
@@ -775,6 +861,13 @@ _प्रह्लादने कहा—_ सेवको! सुधन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let him, O Dhritarashtra, rule the earth, to the exclusion of all thy sons, Yudhishthira is the foremost of all thy heirs. Endued with energy and wisdom, and acquainted with the truths of religion and profit, Yudhishthira, that foremost of righteous men, hath, O king of kings, suffered much misery out of kindness and sympathy, in order to preserve thy reputation."
+
+"Dhritarashtra said, 'O thou of great intelligence, tell me again words such as these, consistent with religion and profit. My thirst for hearing them is not quenched.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -846,6 +939,11 @@ _प्रह्लाद बोले—_ ब्रह्मन्! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What thou sayst is charming!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गां प्रदद्यास्त्वौरसाय यद्वान्यत् स्यात् प्रियं धनम्।  
@@ -870,6 +968,11 @@ _सुधन्वा बोला—_ मतिमन्! तुम्हा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vidura said, 'Ablution in all the holy places and kindness to all creatures,--these two are equal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -907,6 +1010,11 @@ _प्रह्लादने कहा—_ सुधन्वन्! अब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Perhaps, kindness to all creatures surpasseth the former.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -957,6 +1065,11 @@ _सुधन्वा बोला—_ सौतवाली स्त्री
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O master, show kindness unto all thy sons, for by that winning great fame in this world, thou wilt have heaven hereafter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1013,6 +1126,11 @@ _सुधन्वा बोला—_ सौतवाली स्त्री
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As long as a man's good deeds are spoken of in this world, so long, O tiger among men, is he glorified in heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्तः श्रेयानङ्गिरा वै सुधन्वा त्वद्विरोचन।  
@@ -1044,6 +1162,15 @@ _प्रह्लादने कहा—_ विरोचन! सुधन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this connection is cited an old story about the conversation between Virochana and Sudhanwan, both suitors for Kesini's hand. Once on a time, O king, there was a maiden of the name of Kesini, unrivalled for beauty; moved by the desire of obtaining a good husband, she resolved to choose her lord in Swayamvara. Then one of the sons of Diti, Virochana by name, went to that spot, desirous of obtaining the maiden. Beholding that chief of the Daityas, Kesini addressed him, saying, 'Are Brahmanas superior, O Virochana, or are the sons of Diti superior? And why also should not Sudhanwan sit on the sofa?' Virochana said, 'Sprung from Prajapati himself, we, O Kesini, are the best and at the top of all creatures, and this world is ours without doubt. Who are the gods, and who are the Brahmanas?' Kesini said, 'We will, O Virochana, stay here in this very pavilion. Sudhanwan will come here on the morrow, and let me see both of you sitting together.' Virochana said, 'O amiable and timid girl, I will do what thou sayst. Thou wilt behold Sudhanwan and myself met together in the morning.'
+
+"Vidura continued, 'When the night had passed away and the solar disc had risen, Sudhanwan, O best of kings, came to that place where, O master, Virochana was waiting with Kesini. And Sudhanwan saw there both Prahlada's son and Kesini. And beholding the Brahmana arrived, Kesini, O bull of the Bharata race, rising up from hers, offered him a seat, water to wash his feet, and Arghya. And asked by Virochana (to share his seat) Sudhanwan said, 'O son of Prahlada, I touch thy excellent golden seat. I cannot, however, suffer myself to be regarded as thy equal, and sit on it with thee.' Virochana said, 'A piece of wooden plank, an animal skin, or a mat of grass or straw,--these only, O Sudhanwan, are fit for thee. Thou deservest not, however, the same seat with me.' Sudhanwan said, 'Father and son. Brahmanas of the same age and equal learning, two Kshatriyas, two Vaisyas and two Sudras, can sit together on the same seat, Except these, no other can sit together. Your father used to pay his regards to me, taking a seat lower than that occupied by me. Thou art a child, brought tip in every luxury at home and thou understandest nothing.' Virochana said, 'Staking all the gold, kine, horses, and every other kind of wealth that we have among the Asuras, let us, O Sudhanwan, ask them this question that are able to answer.' Sudhanwan said, 'Let alone your gold, kine, and heroes, O Virochana? Making our lives forfeited, we will ask them this question that are competent.' Virochana said, 'Wagering our lives where shall we go? I will not appear before any of the gods and never before any among men.' Sudhanwan said, 'Having wagered our lives, we will approach thy father, for he, Prahlada, will never say an untruth even for the sake of his son.'
+
+"Vidura continued, 'Having thus laid a wager, Virochana and Sudhanwan, both moved by rage, proceeded to that place where Prahlada was. And beholding them together, Prahlada said, 'These two who had never before been companions, are now seen together coming hither by the same road, like two angry snakes. Have ye now become companions,--ye who were never companions before? I ask thee, O Virochana, has there been friendship between thee and Sudhanwan?' Virochana said, 'There is no friendship between me and Sudhanwan. On the other hand, we have both wagered our lives. O chief of the Asuras, I shall ask thee a question, do not answer it untruly!' Prahlada said, 'Let water, and honey and curds, be brought for Sudhanwan. Thou deservest our worship, O Brahmana. A white and fat cow is ready for thee.' Sudhanwan said, 'Water and honey and curds, have been presented to me on my way hither. I shall ask thee a question. Prahlada, answer it truly! are Brahmanas superior, or is Virochana superior?' Prahlada said, O Brahmana, this one is my only son. Thou also art present here in person. How can one like us answer a question about which ye two have quarrelled? Sudhanwan said, 'Give unto thy son thy kine and other precious wealth that thou mayst have, but, O wise one, thou shouldst declare the truth when we two are disputing about it.' Prahlada said, 'How doth that misuser of his tongue suffer, O Sudhanwan, who answereth not truly but falsely, a question that is put to him? I ask thee this.' Sudhanwan said, 'The person that misuseth his tongue suffers like the deserted wife, who pineth, at night, beholding her husband sleeping in the arms of a co-wife; like a person who hath lost at dice, or who is weighed down with an unbearable load of anxieties. Such a man hath also to stay, starving outside the citygates, into which his admission is barred. Indeed, he that giveth false evidence is destined to always find his foes. He that speaketh a lie on account of an animal, casteth down from heaven five of his sires of the ascending order. He that speaketh a lie on account of a cow casteth down from heaven ten of his ancestors. A lie on account of a horse causeth the downfall of a hundred; and a lie on account of a human being, the downfall of a thousand of one's sires of the ascending order. An untruth on account of gold ruineth the members of one's race both born and unborn, while an untruth for the sake of land ruineth everything. Therefore, never speak an untruth for the sake of land.' Prahlada said, 'Angiras is superior to myself, and Sudhanwan is superior to thee, O Virochana. Mother also of Sudhanwan is superior to thy mother; therefore, thou, O Virochana, hath been defeated by Sudhanwan. This Sudhanwan is now the master of thy life. But, O Sudhanwan, I wish that thou shouldst grant Virochana his life.' Sudhanwan said, 'Since, O Prahlada, thou hast preferred virtue and hast not, from temptation, said an untruth, I grant thy son his life that is dear to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1096,6 +1223,11 @@ _सुधन्वा बोला—_ प्रह्लाद! तुमन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So here is thy son Virochana, O Prahlada, restored by me to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1189,6 +1321,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He shall, however, have to wash my feet in the presence of the maiden Kesini.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथा हि पुरुषः कल्याणे कुरुते मनः।  
@@ -1215,6 +1352,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vidura continued, 'For these reasons, O king of kings, it behoveth thee not to say an untruth for the sake of land. Saying an untruth from affection for thy son, O king, hasten not to destruction, with all thy children and counsellors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1244,6 +1386,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods do not protect men, taking up clubs in their hands after the manner of herdsmen; unto those, however, they wish to protect, they grant intelligence. There is no doubt that one's objects meet with success in proportion to the attention he directs to righteousness and morality. The Vedas never rescue from sin a deceitful person living by falsehood. On the other hand, they forsake him while he is on his death-bed, like newly fledged birds forsaking their nests. Drinking, quarrels, enmity with large numbers of men, all connections with connubial disputes, and severance of relationship between husband and wife, internal dissensions, disloyalty to the king,--these and all paths that are sinful, should, it is said, be avoided.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1309,6 +1456,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A palmist, a thief turned into a merchant, a fowler, a physician, an enemy, a friend, and a minstrel, these seven are incompetent as witness. An Agnihotra performed from motives of pride, abstention from speech, practised from similar motives, study and sacrifice from the same motives,--these four, of themselves innocent, become harmful when practised unduly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानाग्निहोत्रमुत मानमौनं  
@@ -1339,6 +1491,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One that setteth fire to a dwelling house, an administerer of poison, a pander, a vendor of the Soma-juice, a maker of arrows, an astrologer, one that injureth friends, an adulterer, one that causeth abortion, a violater of his preceptor's bed, a Brahmana addicted to drink, one that is sharp-speeched, a raker of old sores, an atheist, a reviler of the Vedas, and taker of bribes, one whose investiture with the sacred thread has been delayed beyond the prescribed age, one that secretly slayeth cattle, and one that slayeth him who prayeth for protection,--these all are reckoned as equal in moral turpitude as the slayers of Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1489,6 +1646,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gold is tested by fire; a well-born person, by his deportment; an honest man, by his conduct.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान् गुणांस्तात महानुभावा-  
@@ -1517,6 +1679,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A brave man is tested during a season of panic; he that is self-controlled, in times of poverty; and friends and foes, in times of calamity and danger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1595,6 +1762,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Decrepitude destroyeth beauty; ambitious hopes, patience; death, life, envy, righteousness, anger, prosperity, companionship with the low, good behaviour; lust, modesty, and pride, everything.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र पूर्वचतुर्वर्गो दम्भार्थमपि सेव्यते।  
@@ -1644,6 +1816,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Prosperity taketh its birth in good deeds, groweth in consequence of activity, driveth its roots deep in consequence of skill, and acquireth stability owing to self-control.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं रूपं श्रुतं विद्या कौल्यं शीलं बलं धनम्।  
@@ -1668,6 +1845,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wisdom, good lineage, self-control, acquaintance with the scriptures, prowess, absence of garrulity, gift to the extent of one's power, and grateful ness,--these eight qualities shed a lustre upon their possessor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1714,6 +1896,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O sire, there is one endowment which alone can cause all these attributes to come together; the fact is, when the king honoureth a particular person, the royal favour can cause all these attributes to shed their lustre (on the favourite).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नष्टप्रज्ञः पापमेव नित्यमारभते नरः।  
@@ -1734,6 +1921,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those eight, O king, in the world of men, are indications of heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1780,6 +1972,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of the eight (mentioned below) four are inseparably connected, with the good, and four others are always followed by the good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1837,6 +2034,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The first four which are inseparably connected with the good, are sacrifice, gift, study and asceticism, while the other four that are always followed by the good, are self-restraint, truth, simplicity, and abstention from injury to all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवसेनैव तत् कुर्याद् येन रात्रौ सुखं वसेत्।  
@@ -1862,6 +2064,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Sacrifice, study, charity, asceticism, truth, forgiveness, mercy, and contentment constitute the eight different paths of righteousness. The first four of these may be practised from motives of pride, but the last four can exist only in those that are truly noble. That is no assembly where there are no old men, and they are not old who do not declare what morality is.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वे वयसि तत् कुर्याद् येन वृद्धः सुखं वसेत्।  
@@ -1881,6 +2088,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That is not morality which is separated from truth, and that is not truth which is fraught with deceit. Truth, beauty, acquaintance with the scriptures, knowledge, high birth, good behaviour, strength, wealth, bravery, and capacity for varied talk,--these ten are of heavenly origin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1913,6 +2125,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A sinful person, by committing sin, is overtaken by evil consequences.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनेनाधर्मलब्धेन यच्छिद्रमपिधीयते ।  
@@ -1937,6 +2154,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A virtuous man, by practising virtue, reapeth great happiness. Therefore, a man, rigidly resolved, should abstain from sin. Sin, repeatedly perpetrated, destroyeth intelligence; and the man who hath lost intelligence, repeatedly committeth sin. Virtue, repeatedly practised, enhanceth intelligence; and the man whose intelligence hath increased, repeatedly practiseth virtue. The virtuous man, by practising virtue, goeth to regions of blessedness. Therefore, a man should, firmly resolved, practise virtue. He that is envious, he that injureth others deeply, he that is cruel, he that constantly quarreleth, he that is deceitful, soon meeteth with great misery for practising these sins. He that is not envious and is possessed of wisdom, by always doing what is good, never meeteth with great misery; on the other hand, he shineth everywhere. He that draweth wisdom from them that are wise is really learned and wise. And he that is wise, by attending to both virtue and profit, succeedeth in attaining to happiness. Do that during the day which may enable thee to pass the night in happiness; and do that during eight months of the year which may enable thee to pass the season of rains happily. Do that during youth which may ensure a happy old age; and do that during thy whole life here which may enable thee to live happily hereafter. The wise prize that food which is easily digested, that wife whose youth hath passed away, that hero who is victorious and that ascetic whose efforts have been crowned with success. The gap that is sought to be filled by wealth acquired wrongfully, remaineth uncovered, while new ones appear in other places. The preceptor controlleth them whose souls are under their own control; the king controlleth persons that are wicked; while they that sin secretly have their controller in Yama, the son of Vivaswat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1963,6 +2185,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The greatness of Rishis, of rivers, of river-banks, of high-souled men, and the cause of woman's wickedness, cannot be ascertained.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषीणां च नदीनां च कुलानां च महात्मनाम्।  
@@ -1987,6 +2214,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, he that is devoted to the worship of the Brahmanas, he that giveth away, he that behaveth righteously towards his relatives, and the Kshatriya that behaveth nobly, rule the earth for ever.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2038,6 +2270,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that is possessed of bravery, he that is possessed of learning, and he that knows how to protect others,--these three are always able to gather flowers of gold from the earth. Of acts, those accomplished by intelligence are first; those accomplished by the arms, second; those by the thighs, and those by bearing weights upon the head, are the very worst.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिश्रेष्ठानि कर्माणि बाहुमध्यानि भारत।  
@@ -2063,6 +2300,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Reposing the care of thy kingdom on Duryodhana, on Sakuni, on foolish Dussasana, and on Karna, how canst thou hope for prosperity?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनेऽथ शकुनौ मूढे दुःशासने तथा।  
@@ -2087,6 +2329,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of every virtue, the Pandavas, O bull of the Bharata race, depend on thee as their father. O, repose thou on them as on thy sons!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

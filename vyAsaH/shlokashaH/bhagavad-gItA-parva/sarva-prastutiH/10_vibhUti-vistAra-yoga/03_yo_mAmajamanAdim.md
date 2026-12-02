@@ -49,6 +49,11 @@ title = "03 यो मामजमनादिम्"
 My nature is incompatible with association with evil which has to be given up. What is called 'delusion' is the wrong knowledge of taking Me as one among other entities of the same kind. To be bereft of this delusion is to be 'undeluded'. Such a person is released from all sins which stand against the rise of Bhakti to Me. The meaning is this: In this world, the king who rules over men is only like all those men. He has become a ruler by some good Karma. Such is not the case with the Lord of the gods (the Supreme Being). Even the lord of the cosmic egg
 (Brahma) is of the same class as other beings in Samsara, because he too is a created being coming within the threefold classification of beings according to the three innate tendencies for growth - namely Karma-bhavana, Brahma-bhavana and Ubhaya-bhavana. These three are described respectively as fitness to practise work alone, fitness to practise meditation alone and fitness to practise both together. Brahma comes under the third group. The Sruti also says, 'He who creates Brahma' (Sve. U., 6.18). The same is the case with all those who have acired the eight superhuman powers like becoming atomic etc. But I, the Supreme Being, is the great Lord of the worlds. He who is not subject to the delusion of regarding Me as of the same order as others, - such a person knows Me as distinct in kind from non-conscient matter in its states as cause and effect, from the self whether bound or free, and from everything else, on account of all of them being subject to My control. I am antagonistic to all that is evil and I am the sole centre of innumerable auspicious attributes, unsurpassed and incomparable. It is also My inherent nature to be the controller of everything. One who understands Me to be all this is released from every sin. Thus, after showing the annihilation, by meditation on His nature, of all evil impeding the rise of Bhakti, and also of the rise of devotion, through implication, by the destruction of such opposing factors, Sri Krsna now explains the way in which Bhakti develops by meditation on His sovereign power and on the multitude of His auspicious attributes:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso knoweth Me as the Birthless, the Beginningless, the Great Kosmic Lord,—he, among mortals, is risen from ignorance, and he is delivered from all sins.'
+</details>
 </details>
 
 </div>
@@ -128,6 +133,7 @@ Lord of the worlds:'
 कारणोच्छेदात्तत्संस्काराभावरूपेण मुच्यते मुक्तो भवति।
 </details>
 
+
 <details><summary>रामरायः - ३</summary>
 
 य इति। ननु देवानां महर्षीणां च त्वमादिर्भवसि, तव पुनः क आदिः? अत आह— य इति। अहमेव सर्वस्य जगत आदिः, न मम कोऽप्यादिः। अन्यथा तस्याप्यन्य आदिरित्यनवस्थादोषापत्तेः। एवमनादित्वादेव अहमजः जन्मरहितः उत्पादकाभावेनोत्पत्त्य- भावात्। एवम् अजत्वेनाकार्यत्वादेव अनन्याधीनस्थितिकोऽहम्। कार्यं हि कारणाधीनस्थितिकम्। ततः स्वतन्त्रत्वाद् अहं सर्वलोक- महेश्वरो यस्यान्य ईश्वरो नास्ति स महेश्वरः, यथा महाराजः। य एवम्भूतं माम् [^१_४९४]असम्मोहः ईश्वरो मत्तोऽन्यः इत्याकारकमोहरहितः सन् वेत्ति स्वात्मत्वेन जानाति, मर्त्येषु मध्ये स एव विद्वान् सर्वपापैः प्रमुच्यते। ज्ञानानन्तरभावित्वात् पापप्रहाणस्याह— प्रमोक्ष्यत इति। पापपदम् उपलक्षणं पुण्यानामपि। तेषामपि बन्धकत्वेन पापत्वात् पापशब्दवाच्यत्वमिति वा। ततश्च संसारान्मोक्ष्यत इत्यर्थः। ‘तद्विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्युपैती’ति श्रुतेः।  
@@ -145,6 +151,17 @@ Lord of the worlds:'
 यत्तु रामानुजः— चेतनान्तरसजातीयो भगवान् इत्याकारकमोहरहितः सन् यो मां चिदचिद्विलक्षणतया निखिलहेय- प्रत्यनीकानन्तकल्याणगुणनिलयं कर्मकृताचित्संसर्गरूपजन्मरहितत्वेन बद्धजीवविलक्षणम् आदिमदजत्ववतो मुक्तात्मनश्च विलक्षणम् अजमनादिमीश्वरं जानाति स सर्वपापैः प्रमुच्यत इति। तत्तुच्छम् ; चिद्रूपस्येश्वरस्य चिद्विलक्षणत्वायोगात्। ‘केवलो निर्गुणश्चे’ति श्रुत्युक्तनिर्गुणस्य गुणनिलयत्वायोगात्। जायमानदेहसंसर्गस्यैव जन्मरूपत्वेन ‘कर्मकृताचित्संसर्गो जन्मे’ति वक्तुमयुक्तत्वात् , तस्य च गौरवत्वात्। ईश्वरस्याप्येतादृशजन्मसद्भावेनाजत्वाभावात् बद्धजीववैलक्षण्यासिद्धेः। आदिमत्त्वाजत्वयोर्विरुद्धधर्मयोः एकत्र सामा- नाधिकरण्यायोगेन मुक्तात्मनामादिमदजत्वासिद्धेः। यज्जायते तद्धि आदिमत् , यथा घटः। यत्तु न जायते, कथं तस्यादिमत्त्वम्? किञ्च मुक्तस्येश्वरसायुज्यमापन्नस्य कथमीश्वराद्भेदः? येन मुक्तवैलक्षण्यमीश्वरस्य स्यात्। न चेश्वरसायुज्ये विवदितव्यम् , ‘ब्रह्मविद् ब्रह्मैव भवती’ति श्रुतेः। अपि च ‘साक्षी चेता’ इति श्रुत्युक्तस्य चेतनस्यैकस्येश्वरस्य कथं चेतनान्तरविसजातीयत्वम्? न हि चेतनान्तरमस्ति येन तद्विसजातीयत्वं स्यादीश्वरस्य। ‘नान्योऽतोऽस्ति द्रष्टा’ इति श्रुत्या हि चेतनान्तरं निषिध्यते इति। उक्तमपीदं पुनःपुनरुच्यते मन्दमत्यनुग्रहार्थम्॥३॥
 
 [[४९५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who knows Me as unborn and beginningless, as the great Lord of the worlds, he among mortals is undeluded, he is liberated from all sins.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+य इति । मर्त्येषु मरणशीलेषु शतकोटिसंख्याकेषु पण्डितेषु यो मुमुक्षया सदसद्विवेकवैराग्याभ्यामसंमूढः संमोहो विषयेष्विष्टताबुद्धिस्तद्रहितोऽसंमूढो विषयाशापिशाच्यवशो भूत्वा सुखसाधनं सर्वं संन्यस्य मत्प्रसादसंपन्नः सन् श्रवणमननादिसमुत्पन्नज्ञानेनाजं जन्मादिरहितम् । जन्माद्यसंभवे कारणमाह- अनादिमिति । ऽन तस्य कश्चिज्जनिता न ऽचाधिपःऽ इति श्रवणादादिर्जन्मादिकारणं निमित्तमुपादानं च न विद्यते यस्य सोऽनादिस्तमत एवाजं नित्यम् । नन्वनादित्वाजत्वयोः शशविषाणस्यापि संभवात्तस्यापि नित्यत्वं स्यादित्यतिव्याप्तौ स्वस्य भावत्वमदृश्यत्वं परममहत्त्वं श्रुत्यनुमानगम्यत्वं च सूचयितुमाह- लोकमहेश्वरमिति । यस्य सन्निधिमात्रेण लोको जगत्सर्वं चेष्टते स ईश्वरः यथा रथो जडो रथिकेन चेष्टते तथा जडं जगत्सर्वचेतनेनैव चेष्टते ततो जगच्चेष्टाक्रियया तद्धेतोश्चेतनस्य सत्त्वभावत्वं परममहत्त्वं चानुमीयते । य ईशः अस्य जगतो नित्यमेवेति श्रूयते च । ततोऽनादिमजं महांश्चासावीश्वरश्च महेश्वरो लोकस्य महेश्वरो लोकमहेश्वरस्तं सर्वप्रपञ्चप्रवर्तकं चकारात्कूटस्थासङ्गचिद्रूपं मां निर्विशेषं परं ब्रह्म वेत्ति यः साक्षादिदमेवाहमस्मीति स्वात्मना विजानाति स ब्रह्मविद्यतिः सर्वपापैः सर्वैर्बुद्धिपूर्वकैरबुद्धिपूर्वकैश्च पापैः पापकार्येर्दुःखदुर्योनिदुर्गतिभिश्च प्रमुच्यते । पापैः पापकार्येऐश्च न किंचित्संबध्यत इत्यर्थः । ब्रह्मविदः सर्वात्मदर्शिनः बुद्धिपूर्वकं पापाचरणं न संभवति तत्सत्त्वे ब्रह्मवित्त्वासंभवात् । पापपुण्यकर्माचरणस्य देहजातिवर्णाश्रमाद्यभिमानैकमूलत्वात्तत्सत्त्वे त्वमुष्य ब्रह्मवित्त्वमेव न संभवति । ब्रह्मवित्त्वं नाम ब्रह्मण्येव सर्वदृश्यविलक्षणे आत्मत्ववेदनं तत्सत्त्वे देहाद्यहंभावाऽभाव एव । तत्सत्त्वे तु ब्रह्मण्यात्मत्वभावनाभावः द्वयोर्विपरीतप्रत्यययोस्तेजस्तिमिरयोरिव युगपत्क्रमाद्वाप्येकाधिकरणत्वं न संभवति । असत्येवानात्मन्यहंभावे तदाश्रितजात्याद्यभिमाने च विदुषः कर्मकर्तृत्वं नास्ति । ततो न बुद्धिपूर्वकं विदुषः पापाचरणं संभवति । ननु देहात्मना पापं कृत्वा मया पापं कृतमिति क्वचित्कर्तृत्वप्रत्ययः पुनरविक्रियब्रह्मात्मना नाहं कर्तास्मीत्यकर्तृत्वप्रत्ययश्चैकस्य क्रमादुपयुज्यत एवेति चेन्न । तथात्वे सर्वात्म्यदर्शनविच्छित्तिप्रसङ्गात्सर्वात्म्यदर्शनं देहाद्यात्मत्वबुद्धिः पापाचरणं च विदुषो न संभवति । अहं ब्रह्मविन्न मे दोषोऽस्तीति प्राणिहिंसां वा यथेष्टाचरणं वा यः करोति स ब्रह्मविदेव न भवति सर्वभूतसुहृच्छान्त इत्यादिब्रह्मविल्लक्षणाभावादतो न बुद्धिपूर्वकं विदुषः पापाचरणं किंत्वबुद्धिपूर्वकं क्वचित्संभवति ज्ञानेन तस्य निवृत्तिस्तथापि ज्ञानस्य माहात्म्यं स्तूयते । द्विविधैरपि पापैः प्रमुच्यत इति । यद्वा अनादिं जन्मादिकारणवर्जितं अतएवाजं जन्मादिसर्वविकारशून्यं लोकमहेश्वरं सर्वेषां लोकानां महान्तमीश्वरं निरतिशयैश्वर्यसंपन्नं निग्रहानुग्रहकर्तारं मोक्षप्रदातारं च मां परमात्मानं यो वेत्ति शास्त्राचार्योपदेशाभ्यां ज्ञात्वा मोक्षेच्छया यो मामुपास्ते स मर्त्येषु मृत्युग्रस्तेष्वयमेवासंमूढः संमूढः सदसद्विवेकशून्यस्तद्विलक्षणत्वादसंमूढः यस्मात्कामाग्निना सर्वेषु दंदह्यमानेषु स्वयं तद्विषयो भूत्वा मोक्षमेवापेक्षमाणः सन् श्रद्धाभक्तिभ्यां मामुपास्ते तस्मादसावसंमूढो मद्भक्तः सर्वपापैर्यानि मनोवाक्कायकृतानि जन्मान्तरीयाण्याधुनिकानि च तैः सर्वैः पापैर्ज्ञानोत्पत्तेः प्रतिबन्धकैर्मदुपास्या प्रमुच्यते प्रकर्षेण निःशेषं मुच्यते प्रमुच्यते । ऽज्ञानमुत्पद्यते पुंसां क्षयात्पापस्य कर्मणःऽ इति स्मरणात् सत्त्वप्रथानया मदुपास्त्या सर्वपापविनिर्मुक्तः सन् ज्ञानं प्राप्य मुक्तो भवतीत्यर्थः ।  
+स्वोपास्त्या सर्वपापविनिर्मुक्तानां मुमुक्षूणां स्वस्मादेव ज्ञानसाधनं च भवतीत्याह—
 </details>
 </details>
 
@@ -167,6 +184,11 @@ Lord of the worlds:'
 मेवम् तज्ज्ञापकविभक्त्याद्यभावात्। गत्यन्तराभावे हि गमनिकैषा। चेष्ट
 कत्वं प्रागनुक्तं कथमनूद्यते इति चेत्; न प्रभावे सर्वस्यान्तर्भावात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who knoweth Me to be the Unborn, the Mover, and the Cause, and the great Lord of the world,—he is the one among mortals that is not deluded, and the one liberated from all sins.
+</details>
 </details>
 
 </div>
@@ -176,12 +198,38 @@ Lord of the worlds:'
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.1 -- 10.5॥ प्राक्तनैर्नवभिरध्यायैर्य एवार्थो लक्षितः; स एव प्रतिपदपाठैरस्मिन्नध्याये प्रतायते। तथा चाह -- भूय एव इति। उक्तमेवार्थं स्फुटीकर्तुं +++(;N;K विस्पष्टीकर्तुं)+++ पुनः कथ्यमानं श्रृण्विति। अर्जुनोऽपि एवमेवाभिधास्यति भूयः कथय +++(X; 18)+++ इति। इत्यध्यायतात्पर्यम्। शिष्टं निगदव्याख्यातमिति ( -- व्याख्यानमिति) किं पुनरुक्तेन सन्दिग्धं तु निर्णेष्यते। भूय इत्यादि पृथग्विधा इत्यन्तम्। असंमोहः उत्साहः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.3 See Comment under 10.5
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यो मामजमनादिं च वेत्ति लोकमहेश्वरम् ।  
+असंमूढः स मर्त्येषु सर्वपापैः प्रमुच्यते ॥ ३ ॥
+
+प्. २२१)	यः कश्चित् विरलो महात्मा मदनुग्रहादेव  
+प्रत्युदितसम्यग्ज्ञानशक्तिः अजं नित्यत्वात् जन्मरहितमत एव अनादिम्  
+अविद्यमानपूर्वपुरुषान्तरम्, तथा लोकमहेश्वरं लोकानां  
+ब्रह्मादीनां लोक्यन्ते दृश्यन्ते वेद्यन्ते इतिं लोकशब्दवाच्यानां  
+जनानां महान्तं  
+सर्गस्थितिप्रलयाद्यवस्थाविधानस्वतन्त्रशक्तित्वादुत्तमं स्वामिनम्;  
+तेषामपि हि ब्रह्मादीनां स्वविषयं यावन्मात्रमैश्वर्यं, तत्र  
+कारणमित्यर्थः । एवंविधं मां यो वेत्ति, आत्मत्वेन प्रतिजानीते स  
+मर्त्येषु मायाक्रोडीकृतत्वात् मरणधर्मसंबद्धेषु देवादिषु  
+सर्वजन्तुषु मध्ये असंमूढः सत्यात्मनि मयि एव  
+प्ररूढात्मप्रत्ययत्वात् विपर्ययलक्षणः संमोहोऽज्ञानं तस्य न  
+विद्यते इत्यर्थः । अत एव सर्वैर्निरवशेषैर्मनोवाक्कायनिर्वर्त्यैः  
+पापैर्नानायोन्यन्तरविशेषहेतुभिः किल्विषैः प्रमुच्यते परिवर्ज्यते ।  
+देहाद्यनित्यवस्तुव्यवस्थिताहङ्कारमात्रं हि  
+सर्वपापानामुत्पत्तिकारणं, सम्यग्ज्ञानवतस्तु तत् नास्तीति स एव  
+असंमूढः इति उक्तः ॥ ३ ॥
+
+सर्वभूतानां सर्वावस्थाहेतुत्वे लोकमहेश्वरत्वं यत्  
+व्याख्यातं, तदेव विवृण्वन्नाह -
 </details>
 </details>
 
@@ -269,6 +317,16 @@ he; मर्त्येषु amongst mortals; सर्वपापैः fro
 Through the removal of ignorance the delusion which is of the form of mutual superimposition between the Self and the notSelf is also removed.
 He is freed from all sins done consciously or unconsciously in the three periods of time.The ignorant man removes his sins through the performance of expiatory acts (Prayaschitta) and enjoyment of the results. But he is not completely freed from all sins because he continues to do sinful actions through the force of evil Samskaras or impressions because he has not eradicated ignorance; the root cause of all sins; and its effect; egoism and superimposition or the feeling of I in the physical body. As he dies; swayed by the forces of evil Samskaras; he engages himself in doing sinful actions in the next birth.
 But the sage of Selfrealisation is completely liberated from,all sins because ignorance; the root cause of all sins; and its effect; viz.; the mistaken notion that the body is the Self on account of mutual superimposition between the Self and the notSelf; is eradicated in toto along with the Samskaras and all the sins. The Samskaras are burnt completely like roasted seeds. Just as burnt seeds cannot germinate; so also the burnt Samskaras cannot generate further actions or future births.For the following reason also; I am the great Lord of the worlds.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He who knows Me, the birthless and beginningless Lord of creatures, is undeluded among men and is freed from all sins.
+</details>
+
+<details><summary>Telang</summary>
+
+Of (all) mortals, he who knows me to be unborn, without beginning, the great lord of the world, being free from delusion, is released from all sins.
 </details>
 </details>
 

@@ -63,6 +63,11 @@ title = "13 पञ्चैतानि महाबाहो"
 
 18.13 'Sankhya' means Buddhi (reasoning). 'Sankhya-krtanta' means that which is determined after due deliberations by the Buddhi in accordance with the Vedas on the nature of the things as they are. Learn them from Me. There are five causes for the accomplishment of all actions. But the understanding according to the Vedas (Vaidiki-buddhi) is that the Supreme Self alone is the agent working through body, senses, Pranas and the individual self, as asserted in the following Srutis: 'He who, dwelling in the self, who rules the self from within your self, the Inner Ruler, immortal' (Br. U. Madh., 3.7.22), and 'He who has penetrated the interior, is the Ruler of all creatures and the Self of all' (Tai. A., 3.11.3). Sri Krsna nows sets forth the five causes:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Learn from Me, O Mighty-armed! these five causes for the fulfilment of all acts, declared in the sāṅkhya-system.'
+</details>
 </details>
 
 </div>
@@ -222,6 +227,7 @@ they; This is being answered:
 तस्माज्ज्ञानशास्त्रस्य कर्मान्तत्वमुपपन्नम्।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 पञ्चेति। हे महाबाहो ! सर्वकर्मणां सिद्धये कारणानि कृतान्ते साङ्ख्ये प्रोक्तान्येतानि पञ्च कारणानि मे वाक् यान्निबोध। साङ्ख्य- शब्दार्थमाह—ज्ञातव्या इति। ज्ञातव्याः पदार्थाः प्रकृतिमहदहङ्कारादयो यस्मिन् सङ्ख्यायन्ते गण्यन्ते तच्छास्त्रं साङ्ख्यमित्युच्यते। कापि- लसाङ्ख्यनिरासायाह—वेदान्त इति। वेदान्तशास्त्रमित्यर्थः। उत्तरमीमांसेति यावत्। कथं कृतस्य साङ्ख्ये परिसमाप्तिः? अत आह— यावानिति। साङ्ख्यशास्त्रोक्तात्मज्ञाने सर्वकर्मसमाप्तिसद्भावाच्छास्त्रमपि कृतान्तमित्युच्यत इत्यर्थः। कर्मसमाप्तिमज्ज्ञानप्रतिपादकत्वात् साङ्ख्यशास्त्रस्य कृतान्तत्वमौपचारिकमिति भावः। \[यद्वा\] कृतस्यान्तः समाप्तिर्ज्ञाने भवतीत्ययमर्थो यत्र प्रतिपाद्यते तत् कृतान्तमित्यु- च्यते। ज्ञाने कर्मणः परिसमाप्तिं प्रतिपादयतीति साङ्ख्यशास्त्रं कृतान्तमित्युच्यत इति भावः। अत इति। ज्ञाने कर्मसमाप्तिप्रतिपादकत्वा- दित्यर्थः। तस्मिन् कृतान्ते साङ्ख्ये वेदान्ते। साङ्ख्यस्य फलितार्थमाह—आत्मज्ञानार्थ इति। साङ्ख्यमात्मज्ञानम् , तत्प्रतिपादकत्वाच्छास्त्र- मपि साङ्ख्यमित्युच्यत इत्यर्थः। आत्मज्ञानमेव अर्थः फलमभिधेयो वा यस्य तदात्मज्ञानार्थम् , तस्मिन्। सिद्धये इति तादर्थ्ये चतुर्थी- त्याह—निष्पत्त्यर्थमिति। सर्वकर्मणां निष्पत्तौ हेतुभूतानि साङ्ख्यशास्त्रप्रसिद्धानि पञ्च कारणानि सन्ति; तान्यहं वक्ष्यामि त्वं सावधानो भवेत्यर्थः। 
@@ -229,6 +235,23 @@ they; This is being answered:
 यत्तु रामानुजः—सङ्ख्या बुद्धिः, तयाऽनुसंहितः साङ्ख्यः, कृतान्तो निर्णयः इति, तदसत् ; साङ्ख्यशब्देनैव वैदिकबुद्ध्यनुसंहित- वेदान्तशास्त्रसिद्धान्तरूपार्थस्य सिद्धत्वेन कृतान्तशब्दवैयर्थ्यप्रसङ्गात्। ‘ज्ञानयोगेन साङ्ख्याना’मिति वेदान्तशास्त्रस्य साङ्ख्यत्वप्रसिद्धेश्च। सेश्वरसाङ्ख्यं हि वेदान्तशास्त्रम्। तन्निष्ठत्वाच्च ज्ञानिनः साङ्ख्याः इत्युच्यन्ते। न च वेदान्तेष्वपि कर्मान्वयस्य स्थापितत्वान्नास्ति कृतान्तत्वं वेदान्तशास्त्रस्येति वाच्यम् ; वेदान्तेषु कर्मान्वयस्याज्ञपरत्वेनैव स्थापितत्वात्। न हि परमार्थसंन्यासिनां सांख्यानां कोऽपि कर्मान्वयः। ‘सर्वारम्भपरित्यागी’त्यादेरुक्तत्वादिहैव। ‘तत्र केन कं पश्येदि’त्यादिश्रुतेश्च। न चान्तशब्दस्य निर्णये रूढिरिति वाच्यम् ; ‘मृताववसिते रम्ये समाप्तावन्त इष्यते’ इति समाप्तावप्यन्तशब्दस्य रूढत्वात्। तस्मान्नात्र कृतान्तशब्दस्य निर्णयार्थवर्णनद्वारा वैयर्थ्यापादनं न्याय्यम्॥१३॥
 
 [[८६३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+These five factors in the accomplishment of all action, know thou from Me, O mighty-armed, as taught in the Sânkhya which is the end of action.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+पञ्चैतानीति द्वाभ्याम् । सांख्ये सम्यक् ख्यायते निरूप्यते आत्मानात्मनोस्तत्त्वं प्रकाश्यतेऽनेनेति सांख्यं वेदान्तशास्त्रं तस्मिन्, सांख्ये कृतान्ते ऽनिष्कलं निष्क्रियंऽ इति ऽउपशान्तोऽयमात्माऽ इति, ऽशिवं शान्तम्ऽ इति, ऽस्वाभाविकी ज्ञानबलक्रिया चऽ इति, ऽनवद्वारे पुरे देही नैव कुर्वन्न कारयन्ऽ इति, ऽनित्यः सर्वगतः स्थाणुःऽ इति, ऽप्रकृत्यैव च कर्माणिऽ इति, ऽप्रकृतेः क्रियमाणानिऽ इति, ऽस्वभावस्तु प्रवर्त्ततेऽ इत्येवं कृतः स्पष्टीकृत आत्मानात्मनोरन्तस्तत्त्वनिश्चयो यत्र तत्कृतान्तम् । यद्वा क्रियत इति कृतं विहितप्रतिषिद्धादिलक्षणं कर्म तस्यान्तः समाप्तिर्येन ऽन तेषां धर्माधर्मौऽ ऽत्यज धर्ममधर्मं चऽ इत्यादिशास्त्रेण तत्कृतान्तम् । यद्वा कृतस्य कर्मणो वैदिकस्य नित्यनैमित्तिकादेः ऽसंन्यस्य श्रवणं कुर्यात्ऽ इत्यन्तः समाप्तिर्यच्छ्रवणनिमित्तं तत्कृतान्तं तस्मिन् कृतान्ते सर्वकर्मसमाप्तिकारणे सांख्ये वेदान्ते सर्वकर्मणां सिद्धये यावन्ति कर्माणि चलनात्मकानि तेषां सर्वेषां कर्मणां निष्पत्तये क्रियामात्रस्य सिद्धये इत्यर्थः । एतानि वक्ष्यमाणानि पञ्च कारणानि प्रोक्तानि क्रियासंभूतिप्रकारविद्भिः ऋषिभिः कथितानि वक्ष्यामि । मे मम वचनान्निबोध अधिष्ठानादिखरूपं क्रियानिष्पत्तिप्रकारमात्मनोऽकर्तृत्वं च पण्डितानामपि दुर्विज्ञेयं मयोच्यमानं नितरां बुध्यस्व । क्रियानिष्पत्तिकारणसामग्रीमवबुध्य कर्मणस्तत्कृतत्वनिश्चयेनात्मनि कर्तृत्वभ्रमं परित्यजेत्यर्थः ।  
+तानि कानीत्याकाङ्क्षायामाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पञ्चेति । हे महाबाहो ! सर्वकर्मणां सिद्धये निष्पत्त्यर्थं ज्ञातव्याः पदार्था यस्मिन् शास्त्रे संख्यायन्ते तत्सांख्यं वेदान्तः, तस्मिन् सांख्ये कृतमिति कर्मोच्यते, तस्यान्तः समाप्तिर्यत्र स कृतान्तः तस्मिन् कृतान्ते ‘सर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यते’ इत्युक्तत्वात् । यानि कृतान्ते कर्मान्ते ज्ञानार्थे प्रोक्तानि कथितानि तान्येतानि कारणानि वक्ष्यमाणलक्षणानि पञ्चप्रकारेण मे मम वचनात् वस्तुवैषम्यद्योतनार्थं चेतःसमाधानार्थं वा निबोध अवधारयेत्यर्थः ।  
+तानि कानीत्यत आह—
 </details>
 </details>
 
@@ -255,6 +278,11 @@ they; This is being answered:
 कश्चिद्व्याख्यातवान्; तदुभयं निवर्तयितुमाह -- **साङ्ख्य** इति।
 ज्ञानार्थः सिद्धान्तो ज्ञानसिद्धान्तः सिद्धान्त इति शास्त्रं लक्ष्यते;
 कापिलतन्त्रस्य निन्दितत्वात् उपनिषत्स्वपि कर्मत्यागाप्रतिपादनात्।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+These five causes, O Mighty-armed, do thou learn of Me, which are declared in the Sankhya Sastra for the accomplishment of all actions.
 </details>
 </details>
 
@@ -377,6 +405,16 @@ according to the final decision of philosophy, must concur before an action can 
 (the Upanishads) puts an end to all actions. This is the reason why the term Kritante (the end of actions) is used here. When the knowledge of the Self arises; all actions terminate. This is taught in chapter II;
 verse 46 To the Brahman who has known the Self al the Vedas are of so much use as is a reservoir of water in a place where there is a flood everywhere. Again; in verse 33 of chapter IV; it is said All actions in their entirety; O Arjuna; culminate in knowledge. Vedanta; therefore;
 which imparts knowledge of the Self; is the end of action. A liberated sage who has attained the knowledge of the Self in accordance with the instructions laid down in the Vedanta becomes a Kritakritya (one who has done everything and has nothing more to do).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Learn from Me, O mighty-armed one, these five causes for the accomplishment of all work, as declared in the wisdom which is the end of all action.
+</details>
+
+<details><summary>Telang</summary>
+
+Learn from me, O you of mighty arms! these five causes of the completion of all actions, declared in the Sânkhya system.
 </details>
 </details>
 

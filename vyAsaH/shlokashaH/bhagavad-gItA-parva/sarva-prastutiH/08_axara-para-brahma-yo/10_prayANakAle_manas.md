@@ -44,6 +44,11 @@ title = "10 प्रयाणकाले मनसाऽचलेन"
 
 8.9 - 8.10 He who focusses his life-breath between the eyrows at the time of death with a mind rendered unswerving through its purification achieved by the strength of Yoga conjoined with Bhakti practised day after day; and he who contemplates on the 'Kavi' i.e., the Omniscient, the 'Primeval', i.e., who existed always, 'the Ruler,' i.e., who governs the universe, 'who is subtler than the subtle,' i.e., who is subtler than the individual self, 'who is the Dhata' of all, i.e., the creator of all, 'whose nature is inconceivable,' i.e., whose nature is other than everything else, 'who is sun-coloured and beyond darkness,' i.e., who possesses a divine form peculiar to Himself - he who concentrates on Him, the Divine Person described above, between the eyrows, attains Him alone. He attains His state and comes to have power and glory similar to His. Such is the meaning. Then He describes the mode of meditation to be adopted by the seeker of Kaivalya or the Jijnasu (i.e., of one who seeks to know his own self or Atman in contrast to one whose object is God-realisation).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'With, at time of departure, unwavering mind united to Bhakti, (God-love) and fortified by Yoga (meditation); and with Prāṇa well drawn in betwixt the brows; (he) reaches that Purusha, Divine.'
+</details>
 </details>
 
 </div>
@@ -177,9 +182,17 @@ characteristics as, 'What is declared by the knowers of the Vedas,'etc.:
 द्योतनात्मकमुपैति प्रतिपद्यते।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 प्रयाणेति। एवं ज्ञानिनोऽन्ते कर्तव्यं प्रदर्श्य योगिनः प्रदर्शयति—प्रयाणेत्यादिना। भजनम् आत्मस्वरूपानुसन्धानम्। पूर्वम् आदौ। ततः पश्चाद् नाड्या सुषुम्नया भूमिजयः, आसनजयः, तत इन्द्रियप्राणमनोजयाः क्रमशब्दार्थः। न केवलयोगिनः परमपुरुष- सायुज्यप्राप्तिरित्याह— विद्वान् योगीति। दीव्यतेर्द्योतनार्थकत्वादाह— दिव्यं द्योतनात्मकमिति। चैतन्यरूपमित्यर्थः। यद्यपि रोगार्तस्य म्रियमाणस्य योगिनो दुर्लभोऽयं योगस्तथापि योगिनो योगाभ्यासेन नीरोगत्वान्मृत्युहेतोः कस्यचिद् रोगस्योत्पत्तेः प्राक् स्वयमेव मरणाय यतेत योगीति बोध्यम्। स्वाधीनमरणत्वाद् योगिनो न रोगोत्पत्तिरिति वा॥१०॥
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+प्रयाणकाल इति । प्रयाणकाले प्राणोत्क्रान्तिवेलायां यो ध्यायी कविमित्यादिविशेषणविशिष्टं तमनुस्मरेत्, सो ऽयं ध्यायी तमेवोपैतीति योजना । कीदृग्रूपेण परमात्मा ध्येय इति तत्राह—पुरुष इति । पुरि शयनात् स्वेन रूपेणाविद्यापदतत्कार्यपूरणाद्वा पुरुषः त्रिविधपरिच्छेदशून्यत्वात् ऽसत्यज्ञानानन्तानन्दपरिपूर्णम्ऽ इति श्रुतेः । परमात्मा स्वरूपेणाविद्यापदपूरकश्चेत् पूर्वपूरकयोरभेदेन पूर्वनिष्ठो विकारः पूरके स्यादिति तत्राह—पर इति । स्वपूर्याविद्यापदतत्कर्यात्परत्वेन विमानात् ऽतत्परः परमात्माऽ इति श्रुतेः । परमात्मनः तत्परत्वे स्वप्रकाश्याविद्यापदाभावेन प्रकाशकत्वानुपपत्त्या ऽप्रकाशो भवेदिति तत्राह—दिव्यमिति । स्वभिन्नप्रकाश्याविद्यापदाभावे ऽपि त्रिपात्स्वरूपेण सर्वदा देदीप्यमानरूपत्वात् दिव्यः ऽदिव्यो ह्यमूर्तः पुरुषः स बाह्याभ्यन्तरो ह्यजः꣡ऽ इति श्रुतेः । एवं विशेषणविशिष्टः परमात्मा किं बाह्यकरणकलापेन ध्येय इति तत्राह— मनसेति । बाह्यकरणमनपेक्ष्यैव केवलमनसा ध्यातुं शक्यत्वात् ऽमनसैवानुद्रष्टव्यम्ऽ इति श्रुतेः । मनसः कामसंकल्पादिवृत्तिमत्त्वेन चञ्चलत्वप्रसिद्धेः तेन परमात्मा कथं स्मर्तव्य इति तत्राह—अचलेनेति । ब्रह्मात्मैक्यानुसंधाने प्रवर्तितं मनो विषयसंकल्पतो बहिर्निर्गतमपि भूयो भूयस्तत्संकल्पादिवृत्तिनिराकरणेन तदनुसंधाने निश्चलतामर्हतीत्यर्थः । ऽअसंकल्पनशस्त्रेण च्छिन्नं चित्तमिदं यदा । सर्वं सर्वगतं शान्तं ब्रह्म संपद्यते तदा ॥ ऽ  
+इति श्रुतेः । तादृशं मनः केन निश्चलं भवेदिति तत्राह—भक्त्येति । ब्रह्मैवाहमहमेव ब्रह्मेति ब्रह्मात्मैक्यानुसंधानरूपं भजनं भक्तिः, ‘स्वस्वरूपानुसंधानं भक्तिरित्यभिधीयते’ इति श्रुतेः । तादृशी भक्तिः केन जायत इति तत्राह—योगेति । ब्रह्मात्मैक्याकारपरिणताखण्डाकारवृत्तियोगः, तस्य बलं तदतिरिक्तपरिणामराहित्यम् , तेन योगबलेन चैव युक्तः स योगी सिद्धासनस्थः सन्दृढभावनया ग्रन्थित्रयोपेतानि षट् चक्राणि विभिद्य सुषुम्णानाड्यन्तर्गतचित्रानाडीद्वारा भ्रुवोर्मध्ये प्राणं प्राणोपलक्षितकरणग्राममावेश्य सहस्रारचक्रस्थं कविं पुराणमित्यादिविशेषणविशिष्टं तुर्यतुर्यमुपेत्य विदेहमुक्तो भवतीत्यर्थः ।  
+एवं साङ्गफलमभ्यासयोगमुक्त्वेदानीं वक्ष्यमाणोपायभूतप्रणवालम्बनत्वेन प्रसिद्धस्य ब्रह्मणो वेदविद्वदनत्वं मुक्तगम्यत्वं ब्रह्मचारिभिरुपास्यत्वं चाह—
 </details>
 </details>
 
@@ -223,6 +236,11 @@ characteristics as, 'What is declared by the knowers of the Vedas,'etc.:
 वासिताः। एतन्मुक्तिलक्षणं फलम्। तेजो नारायणाख्यम्। ईरः समीरः। ध्रुवं
 ब्रह्माप्यते तैः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And at the moment of departure, with the firm mind and devotion, having made Prana enter the middle of the brows, whoever contemplates Him reaches the most exalted divine Person.
+</details>
 </details>
 
 </div>
@@ -232,12 +250,45 @@ characteristics as, 'What is declared by the knowers of the Vedas,'etc.:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥8.9 -- 8.10॥ कविमिति। प्रयाणेति। एवम् अनुस्मरेदिति। आदित्येति। आदित्यवर्णत्वं वासुदेवतत्त्वस्य \[न\] परिच्छेदकम्। आकृतिकल्पनादि +++(N विकल्पनादि)+++ विभ्रान्तिमयमोहतमसः अतीतत्त्वात् रवित्वेनोपमानमित्याशयः। भ्रुवोर्मध्ये इति प्राग्वत्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 8.9-10 Kavim etc. Prayana-etc. He who would meditate in this manner (i.e. as described in the verse) etc. The Sun-coloured. The Sun-colour does not delmit the Absolute (Vasudeva-tattva). However, a comparison with the sun is drawn because the absolute too transcends the darkness of ignorance consisting of the varied wrong notions, like fancying forms etc. This is the idea here. In between the eye-brows : \[This may be understood\] as above.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्रयाणकाले मनसाचलेन भक्त्या युक्तो योगबलेन चैव ।  
+भ्रूवोर्मध्ये प्राणमावेश्य सम्यक् स तं परं पुरुषमुपैति  
+दिव्यम् ॥ १० ॥
+
+स एवंविधो योगी तं दिव्यं दिवि परमव्योम्नि भवम्, अत एव  
+परं सर्वोत्कृष्टं पुरुषम् ईश्वरमात्मानम् उपैति प्राप्नोति । कोऽसौ ।  
+यो भक्त्या भगवदनुग्रहदिवसालोकप्रभातसंध्यया  
+सकलपुरुषार्थसिद्धिबीजभूतया तथा  
+प्रस्तुतस्वरूपनिरूपणसमाधिसामर्थ्येन युक्तः सन्  
+तस्यामवस्थायाम् अचलेन स्थिरसमाधानेन मनसा अन्तःकरणेन  
+सर्वस्य घातारं परमकारणम् अनुस्मरेत् अन्तकालेऽनुचिन्तयेत् ।  
+कथं, कीदृशं च भ्रुवोर्मध्ये अभ्यासस्वतन्त्रीकृतं प्राणम्  
+आन्तरं मारुतं सम्यक् मध्यमेन मार्गेण आवेश्य संधाय  
+आदित्यवर्णं सर्वतेजोव्यतिरिक्तज्योतीरूपम्, अत एव तमसः परस्तात्
+
+प्. १८२) अज्ञानस्य पृथक्तया वर्तमानम् । कीदृशं सर्वस्य  
+घातारमनुस्मरेत् परावस्थायां कविमित्यादिविशेषणाविशिष्टत्वात्  
+अचिन्त्यं पारमार्थिकज्ञातृस्वभावत्वात् चिन्तनक्रियायाः कर्मत्वं  
+नेतुमशक्यम्, यतः पुराणं कविम् अनादिं द्रष्टारं, तथा  
+अनुशासितारं सर्वस्य चराचरस्य सर्गस्य तेन तेन नियमेन नियन्तारम्,  
+अतः सर्वज्ञं सर्वकर्तारं चेत्युक्तं भवति; तथा स्वरूपतोऽणुः  
+सूक्ष्मः क्षेत्रज्ञादिः, तस्मादपि अणीयांसम् अतिशयेन अणुम् ।  
+इदमत्र तात्पर्यम् यः परावस्थायामद्वयज्ञानैकविषयत्वात्  
+स्मरणव्यापाराविषयभूतस्तत्संयोगरूपायामपरावस्थायां  
+नियतदेशत्वेन नियताकारत्वेन च यो योगी यथोक्तेन क्रमेण स्मरति, स  
+तमेव पुरुषमुपैति तत्समीपं गच्छति ॥ १० ॥
+
+योगक्रम एव परमपदप्राप्तिफलो यथा भवति, तथा सम्यक्  
+वक्तुं प्रतिजानीते -
 </details>
 </details>
 

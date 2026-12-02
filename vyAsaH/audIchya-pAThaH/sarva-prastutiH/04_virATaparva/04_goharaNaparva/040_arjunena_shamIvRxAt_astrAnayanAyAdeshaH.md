@@ -29,6 +29,11 @@ title_full = "040 अर्जुनका उत्तरको शमीवृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Having reached that Sami tree, and having ascertained Virata's son to be exceedingly delicate and inexperienced in battle, Partha addressed him, saying, 'Enjoined by me, O Uttara, quickly take down (from this tree) some bows that are there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां शमीमुपसंगम्य पार्थो वैराटिमब्रवीत्।  
@@ -55,6 +60,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For these bows of thine are unable to bear my strength, my heavy weight when I shall grind down horses and elephants, and the stretch of my arms when I seek to vanquish the foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -91,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Bhuminjaya, climb thou up this tree of thick foliage, for in this tree are tied the bows and arrows and banners and excellent coats of mail of the heroic sons of Pandu, viz., Yudhishthira and Bhima and Vibhatsu and the twins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +162,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There also is that bow of great energy, the Gandiva of Arjuna, which singly is equal to many thousands of other bows and which is capable of extending the limits of a kingdom. Large like a palmyra tree, able to bear the greatest stress, the largest of all weapons, capable of obstructing the foe, handsome, and smooth, and broad, without a knot, and adorned with gold, it is stiff and beautiful in make and beareth the heaviest weight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्वजाः शराश्च शूराणां दिव्यानि कवचानि च।  
@@ -176,6 +196,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the other bows also that are there, of Yudhishthira and Bhima and Vibhatsu and the twins, are equally mighty and tough.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

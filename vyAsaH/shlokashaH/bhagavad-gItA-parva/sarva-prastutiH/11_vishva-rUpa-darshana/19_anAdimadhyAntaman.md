@@ -44,6 +44,11 @@ title = "19 अनादिमध्यान्तमनन्तवीर्�
 'The Raksasas flee on all sides in fear, and all the hosts of Siddhas bow down to You' (11.36). Your mouth is emitting fire, namely, the fire appropriate for destroying all things, as the Fire of Time consumes the world at the time of dissolution. With Your own radiance You are warming the universe. By radiance (Tejas) is meant the poweer to vanish others.
 I behold You warming (or governing) the universe with Your own radiance. The meaning is this: 'I directly realise You' as taught before as the Creator of all, as the supporter of everything, as the sovereign over everything, as the destroyer of everything, as the ocean of knowledge and other infinite attributes, as without beginning, middle and end, and as possessing a divine body of this nature. How, in one divine body, can there be many stomachs etc.; This is possible in the following way: From a hip of infinite extent, stomachs etc., as described, branc off upwards. The divine feet etc., branch off downwards. So there is no contradiction in attributing a pair of eyes for each face. 'On perceiving You to be thus, the gods etc., and myself, have become frightened - says Arjuna in the following words:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘I see Thee, beginningless, middle-less and endless; of infinite energy; and of countless arms; having eyes like the moon and the sun; the mouth with burning fire; and Thy glorious light warming up the Kosmos.’
+</details>
 </details>
 
 </div>
@@ -112,11 +117,26 @@ Universe; sva-tejasa, by Your own birlliance.
 संतापयन्तं त्वा त्वां पश्यामि।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 अनादीति। अनादित्वादिविशेषणविशिष्टं त्वां पश्यामीत्यन्वयः॥१९॥
 
 [[५३१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I see Thee without beginning, middle or end, infinite in power, of manifold arms; the sun and the moon being Thy eyes, the burning fire Thy face; heating the whole Universe with Thy radiance.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+त्वमिति । कालत्रये ऽपि न क्षरतीत्यक्षरम् । सर्वस्य क्षरत्वेन विभानात् अक्षरत्वं कुत इति तत्राह—परममिति । स्वांधिष्ठेयक्षरजातात् परत्वेन विभानादक्षरत्वमुपपद्यते । परमाक्षरस्य स्वेतरवस्तुशून्यत्वेन वेदितव्यता कुत इति तत्राह—वेदितव्यमिति । मुमुक्षुकोटिप्रत्यग्भेदेन वेदनीयत्वात् तादृशं परमाक्षरं मुमुक्षुकोटिवेदनीयं त्वमेवासि । परमाक्षरस्य विश्वाश्रयताऽनुपपत्तिमाशङ्क्य स्वज्ञदृष्ट्या तदभावे ऽपि स्वाज्ञदृष्ट्या तत्संभवात् । विश्वाश्रयो ऽपि त्वमेवेत्याह—निधानमिति । सर्वस्यास्य विश्वस्य परं प्रकृष्टं निधीयते ऽस्मिन् सर्वमिति निधानमधिष्ठानं त्वमेवासीत्यर्थः । नश्वरविश्वाधिष्ठानत्वे तथात्वं स्यादिति तत्राह—अव्यय इति । व्यावृत्तानुवृत्तयोः योगाभावेन स्वतः परतो वा न व्येतीत्यव्ययः त्वमसि । यत एवमतः शश्वद्भवः शाश्वतो नित्यो निष्ठाद्वयात्मको धर्मः, तस्य गोप्ता पालयिता ऽपि त्वमसीत्यर्थः । धर्मस्येदानींतनत्वेन तद्गोप्तृत्वे तथात्वं स्यादिति तत्राह—सनातन इति । धर्मस्यापि सनातनप्रभवत्वेन सनातनत्वात् सनातनश्चिरंतनः पुरुषस्त्वमेवासीति मे मम मतो निश्चय इत्यर्थः ।  
+भगवन्तं निष्कलत्वेन स्तुत्वा पुनः सकलत्वेन विशिनष्टि—
+
+अनादीति । आदिमध्यान्ताः संभवस्थितिप्रलया यस्य न विद्यन्ते तमनादिमध्यान्तम् । न विद्यते अन्तः परिमितिः यत्संबन्धिनो वीर्यस्य पराक्रमस्याघटितघटनाचातुर्यस्य वा तमनन्तवीर्यम् । अनन्ता बाहवो यस्य तमनन्तबाहुम् । शशिसूर्यौ नेत्रे यस्य तं चन्द्रादित्यनयनम् । दीप्तश्चासौ हुताशश्च, स एव वक्त्रं यस्य तं दीप्तहुताशवक्त्रम् । स्वस्यापरिमिततेजसा परिदृश्यमानमिदं विश्वं तपन्तं संतापयन्तं त्वा त्वां पश्यामि ।  
+प्रकृतभगवद्रूपस्यापरिच्छिन्नतां प्रपञ्चयति—
 </details>
 </details>
 
@@ -144,6 +164,11 @@ Universe; sva-tejasa, by Your own birlliance.
 गीतायां तु नेत्राश्रयत्वादि; तथाऽन्यत्रदंष्ट्राऽर्यमेन्दू इति; तत्कुतो न
 विरोधः इत्यत आह -- **बह्विति**।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thee destitute of beginning, middle or end, of infinite force, of infinite hands, with the sun and moon for Thine eyes, whose mouth is the blazing fire, who burnest this universe with Thine own splendour—Thee I behold.
+</details>
 </details>
 
 </div>
@@ -159,6 +184,28 @@ Universe; sva-tejasa, by Your own birlliance.
 <details><summary>शङ्करनारायणः</summary>
 
 11.19 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अनादिमह्यान्तमनन्तवीर्य-  
+मनन्तबाहुं शशिसूर्यनेत्रम् ।  
+पश्यामि त्वां दीप्तहुताशवक्त्रं  
+स्वतेजसा विश्वमिदं तपन्तम् ॥ १९ ॥
+
+अनन्तत्वादाद्यन्तमध्यरहितम्, अवच्छेद्यस्य हि वस्तुनः  
+आद्यादिविभागवत्त्वम् । इत्थं जगत्प्रपञ्चविरचनसामर्थ्यं  
+वीर्यमनन्तं
+
+प्. २४९) न कदाचित् निवृत्तं यस्य, तम् । तथा सर्वक्षेत्रज्ञानां  
+तत्तत्क्रियासाधनभूता येऽनन्ता बहवस्ते परमार्थिकस्यैव कर्तुः  
+परमेश्वरस्य संबन्धिन इति अनन्तबाहुत्वम् । तथा क्षेत्रज्ञशरीरे  
+चक्षुर्भ्या नियतविषयप्रकाशनं क्रियते इति शशिसूर्यनेत्रत्वम् ।  
+तथा क्रियाविद्भिर्विविधैर्यज्ञक्रियाविशेषैर्वैश्वानरो विश्वमूर्तिः  
+परमेश्वर एव एकस्तर्प्यते इति तस्यैव दीप्तो हुताशोऽग्निर्वक्त्रमिति उक्तम् ।  
+तथा स्वेन तेजसा संविद्रूपेण ज्योतिषा सर्वमिदं तपति  
+द्योतयतीत्येवंविधं विश्वात्मानं त्वां पश्यामीति संबन्ध इति ॥  
+१९ ॥
 </details>
 </details>
 
@@ -234,6 +281,16 @@ Universe; sva-tejasa, by Your own birlliance.
 11.19 अनादिमध्यान्तम् without beginning; middle or end; अनन्तवीर्यम्
 infinite in power; अनन्तबाहुम् of endless arms; शशिसूर्यनेत्रम् Thy eyes as the sun and the moon; पश्यामि (I) see; त्वाम् Thee;
 दीप्तहुताशवक्त्रम् Thy mouth as the burning fire; स्वतेजसा with Thy radiance; विश्वम् the universe; इदम् this; तपन्तम् heating.Commentary Anantabahu Having endless arms. This denotes that the multiplicity of His limbs are endless.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I see You as one with no beginning, middle, or end, of infinite prowess, with infinite arms, with the sun and moon for Your eyes and the blazing fire in Your mouths, scorching this universe with Your radiance.
+</details>
+
+<details><summary>Telang</summary>
+
+I see you void of beginning, middle, end--of infinite power, of unnumbered arms, having the sun and moon for eyes, having a mouth like a blazing fire, and heating the universe with your radiance.
 </details>
 </details>
 

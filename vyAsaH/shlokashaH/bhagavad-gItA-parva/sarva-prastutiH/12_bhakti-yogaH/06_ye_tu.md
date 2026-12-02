@@ -43,6 +43,11 @@ title = "06 ये तु"
 
 12.6 - 12.7 But those who, with a mind 'focused on Me,' the Supreme Self, and 'intent upon Me,' namely, holding Me as their sole object, dedicating to Me all their actions - i.e., including all worldly actions like eating which are meant for supporting the body, as also Vedic rites like sacrifices, gifts, fire-offerings, austerities etc., generally done by worldly-minded people for other purposes - worship Me and meditate on Me with exclusive devotion, namely, with devotion without any other purpose, adoring Me by all such acts as meditation, worship, prostration, praises and hymns which are by themselves exceedingly dear to them and are eal to the end itself - to these I become soon their saviour from the sea of Samsara which, on account of its being antagonistic to the attainment of Myself, is deadly.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'As for those who consign all their acts to Me, with Me as their Aim, and ever muse on Me with exclusive devotion, and worship;
+</details>
 </details>
 
 </div>
@@ -151,9 +156,22 @@ exclusively'.-Tr.\] (yoga)-. What comes to them;
 नचिरात् क्षिप्रमेव तस्मिन्नेव जन्मनि। हे पार्थेति संबोधनमाश्वासार्थम्।
 </details>
 
+
 <details><summary>रामरायः - ६</summary>
 
 ये त्विति। अयं श्लोको भक्तविषयः इत्याह— अक्षरेति। वर्तनं प्रवृत्तिर्व्यवहरणमिति यावत्। स्थितिरिति वा। उपरिष्टादिति। ‘अद्वेष्टा सर्वभूताना’मिति श्लोकमारभ्येति भावः। इदानीं तु भक्तानां वर्तनं वच्मीति भावः। अहं परः उत्कृष्टः, ईश्वर इति वा येषां ते मत्पराः। मयि परमेश्वरत्वबुद्धिमन्तः इत्यर्थः। योऽयं विश्वरूपः स एव परमेश्वरः इति कृतनिश्चयाः इत्यर्थः। अनन्येनेति। अन्यालम्बनरहितेनेत्यर्थः। विश्वरूपैकालम्बनेनेति यावत्। आलम्बनमिति। मनसः इति भावः॥६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But those who worship Me, renouncing all actions in Me, regarding Me Supreme, meditating on Me with exclusive devotion (yoga); for them whose thought is fixed on Me, I become ere long, O son of Prithâ, the deliverer out of the ocean of the mortal saṃsâra.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ये त्विति । तुशब्दः पूर्वोपासकव्यावृत्त्यर्थः । ये तु सगुणोपासका मद्भक्ताः सर्वाणि वैदिकान्यवैदिकानि च कर्माणि मयि परमेश्वरे संन्यस्य मदर्पितानि कृत्वा मत्पराः मदेकप्रवणाः सन्तः । यद्वा अहमेव विश्वरूपः परमात्मा परः स्वस्मादन्यः श्रोतव्यो द्रष्टव्यः स्प्रष्टव्यो मन्तव्यो  
+ज्ञातव्यश्च पदार्थो येषां ते मत्पराः । स्वव्यतिरिक्ते वस्तुनि सर्वत्र मद्रुद्धय इत्यर्थः । तत एवानन्येन न विद्यते मद्व्यतिरिक्तं बुद्धेरालम्बनं यत्र सोऽनन्यस्तेनैव योगेन समाधिना मां विश्वरूपं सर्वात्मकं परमेश्वरं ध्यायन्त उपासते । मदाकारवृत्त्या सदा मामेव ये भजन्तीत्यर्थः ।  
+एवं सगुणोपास्त्या शुद्धात्मनामक्षरोपास्तिस्तत्फलप्राप्तिश्च सुलभेति सूचयितुं सगुणोपास्तेः फलमाह—
 </details>
 </details>
 
@@ -182,6 +200,11 @@ exclusively'.-Tr.\] (yoga)-. What comes to them;
 अत्र श्रुत्यादिसम्मतिं चाह -- **उक्तं चे**ति। तेषामार्तादीनां मध्ये गतिः
 साधनादिसम्पादकः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But they who reposing all their actions in Me, seeing Me the Supreme, worship Me contemplating, their contemplation not at all turned to another;
+</details>
 </details>
 
 </div>
@@ -191,30 +214,18 @@ exclusively'.-Tr.\] (yoga)-. What comes to them;
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥12.6 -- 12.8॥ येत्वित्यादि आस्थित इत्यन्तम्। प्रागुक्तोपदेशेन +++(S प्रागुपदेशेन)+++ तु ये सर्वं मयि संन्यस्यन्ति; तेषामहं समुद्धर्त्ता सकलविघ्नादिक्लेशेभ्यः। चेतस आवेशनं व्याख्यातम्। तथा च एष एवोत्तमो योगः; अकृत्रिमत्त्वात्। तथा च मम स्तोत्रे -- विशिष्टकरणासनस्थितिसमाधिसंभावना  
-  
-विभाविततया यदा कमपि बोधमुल्लासयेत्।  
-  
-न सा तव सदोदिता स्वरसवाहिनी या चिति  
-  
-र्यतस्त्रितयसन्निधो स्फुटमिहापि संवेद्यते॥ यदा तु विगतेन्धनः स्ववशवर्त्तितां संश्रय  
-  
-न्नकृत्रिमसमुल्लसत्पुलककम्पबाष्पानुगः।  
-  
-शरीरनिरपेक्षतां स्फुटमुपाददानश्चितः  
-  
-स्वयं झगिति बुध्यते युगपदेव बोधानलः।  
-  
-तदैव तव देवि तद्वपुरुपाश्रयैर्वर्जितं ( -- वपुरुपाशयैर्वर्जितं N -- वपुरुपाशयैर्वर्जितं (श्रितैर्वर्जितं)  
-  
-महेशमवबुध्यते विवशपाशसंक्षोभकम्॥  
-  
-इत्यादि।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 12.6 See Comment under 12.8
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ये तु सर्वाणि कर्माणि मयि संन्यस्य मत्पराः ।  
+अनन्येनैव योगेन मां ध्यायन्त उपासते ॥ ६ ॥
 </details>
 </details>
 
@@ -300,6 +311,11 @@ regarding Me as the supreme gaol, meditating on Me with single-minded Yoga.
 renouncing; मत्पराः regarding Me as the supreme goal; अनन्येन
 singleminded; एव even; योगेन with the Yoga; माम् Me; ध्यायन्तः
 meditating; उपासते worship.Commentary Ananya Yoga Unswerving Yoga exclusive; having no other objects of worship or support save the Lord Samadhi.Even in Bhakti Yoga one should not abandon actions. He must perform actions but he will have to dedicate the merits or the fruits to the Lord. (Cf.IX.27)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those, however, who renouncing all actions in Me, and being attached to Me, worship Me with unswerving devotion through meditation—these people, who have fixed their mind on Me, I quickly redeem from this ocean of transmigratory existence beset with death.
 </details>
 </details>
 

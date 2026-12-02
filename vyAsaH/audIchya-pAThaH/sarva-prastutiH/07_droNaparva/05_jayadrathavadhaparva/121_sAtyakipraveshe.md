@@ -29,6 +29,11 @@ title_full = "121 सात्यकिके द्वारा पाषाण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Beholding the grandson of Sini proceeding towards Arjuna, grinding as he went that large force, what, indeed, O Sanjaya, did those shameless sons of mine do?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रमृद्य महत् सैन्यं यान्तं शैनेयमर्जुनम्।  
@@ -54,6 +59,11 @@ _धृतराष्ट्रने पूछा—_ संजय! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Yuyudhana who 'is equal to Savyasachin himself was before them, how, indeed, could those wretches, that were at the point of death, set their hearts upon battle?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं वैषां तदा युद्धे धृतिरासीन्मुमूर्षताम्।  
@@ -74,6 +84,11 @@ _धृतराष्ट्रने पूछा—_ संजय! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What also did all those Kshatriyas, vanquished in battle, then, do? How, indeed, could Satyaki of world-wide renown pass through them in battle?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु वक्ष्यन्ति ते क्षात्रं सैन्यमध्ये पराजिताः।  
@@ -93,6 +108,11 @@ _धृतराष्ट्रने पूछा—_ संजय! मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How also, O Sanjaya, when my sons were alive, could the grandson of Sini go to battle? Tell me all this. This is exceedingly wonderful, O sire, that I have heard from thee, viz., this encounter between one and the many, the latter, again, being all mighty car-warriors. O Suta, I think, Destiny is now unpropitious to my sons, since so many mighty car-warriors have been slain by that one warrior of the Satwata race, Alas, O Sanjaya, my army is no match for even one warrior, viz., Yuyudhana inflamed with wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +159,11 @@ _धृतराष्ट्रने पूछा—_ संजय! मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let all the Pandavas hang up these weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +225,11 @@ _धृतराष्ट्रने पूछा—_ संजय! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vanquishing in battle Drona himself who skilled in weapons and conversant with all modes of warfare, Satyaki will slay my sons, like a lion slaying smaller animals. Numerous heroes, of whom Kritavarman is the first, contending vigorously in battle, could not slay Yuyudhana. The latter, without doubt, will slay my sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतवर्मादिभिः शूरैर्यत्तैर्बहुभिराहवे ।  
@@ -219,6 +249,11 @@ _धृतराष्ट्रने पूछा—_ संजय! मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Phalguna himself fought not in the manner in which the renowned grandson of Sini has fought.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +280,11 @@ _धृतराष्ट्रने पूछा—_ संजय! मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'All this, O king, has been brought about by thy evil counsels and the acts of Duryodhana. Listen attentively to what, O Bharata, I say unto thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव दुर्मन्त्रिते राजन् दुर्योधनकृतेन च।  
@@ -269,6 +309,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the command of thy son, the Samsaptakas, rallying, all resolved upon fighting fiercely.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +348,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Three thousand bowmen headed by Duryodhana, with a number of Sakas and Kamvojas and Valhikas and Yavanas and Paradas, and Kalingas and Tanganas and Amvashtas and Pisachas and Barbaras and mountaineers, O monarch, inflamed with rage and armed with stone, all rushed against the grandson of Sini like insects against a blazing fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +443,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Five hundred other warriors, O king, similarly rushed against Satyaki. And another mighty body consisting of a thousand cars, a hundred great car-warriors, a thousand elephants, two thousand heroes, and countless foot-soldiers, also rushed against the grandson of Sini. Duhsasana, O Bharata, urging all those warriors, saying, 'Slay him, surrounded Satyaki therewith.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांश्च संचोदयन् सर्वान् घ्नतैनमिति भारत ॥ १८ ॥  
@@ -445,6 +500,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Grand and wonderful was the conduct that we then beheld of Sini's grandson, inasmuch as alone he fought fearlessly with those innumerable foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवधीच्च रथानीकं द्विरदानां च तद् बलम् ॥ २० ॥  
@@ -472,6 +532,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he slew that entire body of car-warriors and that elephant force, and all those horsemen and that entire body of robbers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -503,6 +568,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like the autumnal firmament bespangled with stars, the field of battle there became strewn with car-wheels broken and crushed by means of his mighty weapons with innumerable Akshas and beautiful cart-shafts reduced to fragments, with crushed elephants and fallen standards, with coats of mail and shields scattered all about, with garlands and ornaments and robes and Anuskarshas, O sire!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्रग्भिराभरणैर्वस्त्रैरनुकर्षैश्च मारिष ॥ २३ ॥  
@@ -528,6 +598,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many foremost of elephants, huge as hills, and born of the race of Anjana or Vamana, O Bharata, or of other races, many foremost of tuskers, O king, lay there on the ground, deprived of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +667,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Satyaki slew, O monarch, many foremost of steeds of the Vanayu, the mountain, the Kamvoja and the Valhika breeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनायुजान्‌ पर्वतीयान् काम्बोजान् बाह्लिकानपि।  
@@ -638,6 +718,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the grandson of Sini also slew foot-soldiers there, in hundreds and thousands, born in various realms and belonging to various nations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु प्रकाल्यमानेषु दस्यून् दुःशासनोऽब्रवीत्।  
@@ -663,6 +748,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whilst those soldiers were being thus slaughtered, Duhsasana, addressing the robbers said, 'Ye warriors unacquainted with morality, fight! Why do you retreat?' Beholding them run away without paying any heed to his words, thy soil Duhsasana urged on the brave mountaineers, skilled in fighting with stones, saying, 'Ye are accomplished in battling with stones.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +780,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Satyaki is ignorant of this mode of warfare. Stay ye, therefore, that warrior who, though desirous of battle, is ignorant of your mode of fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्मयुद्धेषु कुशला नैतज्जानाति सात्यकिः।  
@@ -716,6 +811,13 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kauravas also are all unacquainted with this mode of battle. Rush ye at Satyaki. Do not fear.
+
+Satyaki will not be able to approach you.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव कुरवः सर्वे नाश्मयुद्धविशारदाः।  
@@ -735,6 +837,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus urged, those Kshatriyas dwelling on the mountains, all acquainted with the method of fighting with stones, rushed towards the grandson of Sini like ministers towards a king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -762,6 +869,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those denizens of the mountain then, with stones huge as elephants' heads uplifted in their hands, stood before Yuyudhana in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गजशिरःप्रख्यैरुपलैः शैलवासिनः ।  
@@ -781,6 +893,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Others, urged by thy son, and desirous of slaying Satwata, encompassed the latter on all sides, armed with missiles.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +923,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, Satyaki, aiming at those warriors rushing at him from desire of fighting with stones, sped at them showers of keen shafts. That bull amongst the Sinis, with those shafts looking like snakes, cut into fragments that dense shower of stones thrown by the mountaineers. The fragments of those stones, looking like a swarm of blazing fire-flies, slew many combatants there, whereupon, O sire, cries of oh and alas arose on the field. Then, again, five hundred brave warriors with huge stones uplifted in their hands, fell down, O king, on the ground, their arms cut off. And once more a full thousand, and again a hundred thousand, amongst others, fell down without being able to approach Satyaki, their arms with stones still in grasp cut off by him. Indeed, Satyaki slew many thousands of those warriors fighting with stones.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -899,6 +1021,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All this seemed exceedingly wonderful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनर्दशशताश्चान्ये शतसाहस्रिणस्तथा ।  
@@ -965,6 +1092,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then many of them, returning to the fight, hurled at Satyaki showers of stones, And armed with swords and lances many Daradas and Tanganas and Khasas and Lampakas and Pulindas, hurled their weapons at him. Satyaki however, well-conversant with the application of weapons, cut off those stones and weapons by means of his shafts. Those stones while being pierced, broken in the welkin by Satyaki's whetted shafts, produced a fierce noise, at which many car-warriors and steeds and elephants fled away from battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुनर्व्यात्तमुखास्तेऽश्मवृष्टीः समन्ततः ।  
@@ -1017,6 +1149,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And struck with the fragments of those stones, men and elephants and steeds, became incapable of staying in battle, for they felt as if they were bit by wasps.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्मचूर्णैरवाकीर्णा मनुष्यगजवाजिनः ।  
@@ -1040,6 +1177,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The small remnant of the elephants (that had attacked Satyaki), covered with blood, their heads, and frontal globes split open, then fled away from, Yuyudhana's car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1091,6 +1233,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then there arose among thy troops, O sire, while they were being thus ground by Madhava a noise like that of the ocean at full tide.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शब्दः समभवत् तव सैन्यस्य मारिष।  
@@ -1112,6 +1259,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing that great uproar, Drona, addressing his charioteer, said, 'O Suta, that great car-warrior of the Satwata race, excited with wrath, is tearing our army into diverse fragments, and careering in battle like the Destroyer himself. Take thou the car to that spot whence this furious uproar is coming.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1135,6 +1287,13 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, Yuyudhana is engaged with the mountaineers who battle with stones, Our car-warriors are seen also to be borne away by their wildly running steeds.
+
+Many amongst them, weaponless and armourless and wounded, are falling down.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाषाणयोधिभिर्नूनं युयुधानः समागतः ।  
@@ -1154,6 +1313,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The charioteers are unable to check their steeds as these are rushing wildly.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1176,6 +1340,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of Bharadwaja's son, the charioteer said unto Drona, that foremost of wielders of weapons, 'Thou blest with length of days, the Katirava troops are flying away. Behold, our warriors, routed (by the foe), are flying in all directions. There, again, those heroes, viz., the Panchalas, and the Pandavas, united together, are rushing from all sides from desire of slaughtering thee, O chastiser of foes, do thou determine which of these tasks should first demand attention.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1219,6 +1388,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Should we stay here (to meet the advancing Pandava), or should we proceed (towards Satyaki)? As regards Satyaki, he is now far ahead of us.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र कार्यं समाधत्स्व प्राप्तकालमरिंदम।  
@@ -1244,6 +1418,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While the charioteer, O sire, was speaking thus unto Bharadwaja's son, the grandson of Sini suddenly appeared to the view, engaged in slaughtering a large number of car-warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1271,6 +1450,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those troops of thine, while being thus slaughtered by Yuyudhana, in battle, fled away from Yuyudhana's car towards where Drona's division was.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वध्यमानाः समरे युयुधानेन तावकाः।  
@@ -1290,6 +1474,11 @@ _संजयने कहा—_ राजन्! आपकी खोटी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those (other) car-warriors also with whom Duhsasana had proceeded, all struck with panic, similarly rushed to the spot where Drona's car was seen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

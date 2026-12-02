@@ -42,6 +42,11 @@ title = "20 न प्रहृष्येत्प्रियम्"
 'Undeluded,' i.e., one must be free from the delusion of identity of the steadfast self with the transient body. And how can this be; He who knows Brahman and abides in Brahman, i.e., by becoming a knower of Brahman by instruction by the teachers - such a person abides steadily,
 engaged in the practices towards winning Brahman. What is said is this: From the instructions received from the sages who know the truth, one should learn what has to be learnt about the self. Endeavouring to actualise the same, one does not consider the body as the sefl and remains fixed in the joyous experience of the vision of the steadfast self. Let him not rejoice and grieve when he experiences pleasant and unpleasant things, as such experiences result from the Prakrti and are transient.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'He shall not exult, attaining the 'agreeable,' nor grieve, encountering the 'disagreeable'. The steady-willed, undeluded, brahma-knower, remains in brahma itself.'
+</details>
 </details>
 
 </div>
@@ -151,6 +156,7 @@ and undesirable objects. Further, the one who is established in Brahman-
 प्रहर्षविषादौ त्याज्यावित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 नेति। स्थिरबुद्धिरसम्मूढो ब्रह्मणि स्थितो ब्रह्मवित् प्रियं प्राप्य न प्रहृष्येत् , अप्रियं प्राप्य नोद्विजेत्। यद्वा ब्रह्मवित् प्रियं प्राप्य न हृष्येत् , अप्रियं प्राप्य नोद्विजेत् , स्थिरबुद्धिरसम्मूढश्च स्यात् , एवंविधो ब्रह्मवित् ब्रह्मणि स्थित इत्युच्यत इत्यन्वयः। 
@@ -158,6 +164,23 @@ and undesirable objects. Further, the one who is established in Brahman-
 असम्भवादिति। ‘अशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः’ इति श्रुतेरिति भावः। निर्विचिकित्सा निःसंशया। सम्मोहः अनात्मस्वात्माभिमानः। ब्रह्मणि स्थितो ब्रह्मनिष्ठः। न तु कर्मनिष्ठ इत्याह— अकर्मकृदिति। कर्मकृन्न भवतीत्यकर्मकृत्। फलितार्थमाह— सर्वकर्मसंन्यासीति॥२०॥
 
 [[२९५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He who knows Brahman can neither rejoice on obtaining the pleasant, nor grieve on obtaining the unpleasant,—steady-minded, undeluded, resting in Brahman.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+न प्रहृष्येदिति । ब्रह्मणि सर्वत्र ब्रह्ममात्रदर्शने समाधौ स्थितः प्रवृत्तो ब्रह्मविद्यतिः स्वयं भिक्षाटनादौ यदृच्छया प्रारब्धवशात्प्राप्तं प्रियमिष्टं वस्तु वचनं वा कर्म वा पूजादिलक्षणं प्राप्य श्रुत्वा दृष्ट्वा स्पृष्ट्वा वा रम्यत्वबुद्ध्येष्टताबुद्ध्या वा न प्रहृष्येत् प्रहर्षं न कुर्यात् । प्रहर्षोऽनात्मधर्मस्तस्मिन् कृते स्वस्यानात्मतादात्म्ये सत्यसदारोपणं स्याद्वस्तुनो नामरूपगुणविशेषविमर्शनं विना समीचीनत्वबुद्धिरिष्टताबुद्धिश्च न जायते, समीचीनत्वादिवुद्धिं विना प्रहर्षोपि नोत्पद्यते, हर्षोत्पत्तिश्च द्रष्टरि भोक्त्रर्यात्मत्वाभिनिवेशं विना न संभवत्येवमनर्थहेतुर्भवति, पदार्थविमर्शनं तत्र रम्यताबुद्धिरिष्टताबुद्धिश्च, ततः प्रत्यग्दृष्टिं परित्यज्य पदार्थविमर्शनं रम्यताबुद्धिमिष्टत्वादिवुद्धिं च प्रहर्षं च ब्रह्मविन्न कुर्यात्किंतु सर्वत्र प्रत्यग्दृष्ट्यैव तिष्ठेदित्यर्थः । किंचाप्रियमनिष्टमाध्यात्मिकमाधिभौतिकमाधिदैविकं ज्वरादिसर्पचोरादिवर्षवाताद्यनर्थकारणं प्राप्य नोद्विजेत् उद्वेगश्चलनमधैर्यं भयं च तन्नावहेत् । हा हतोस्मीत्यौपाधिकमनर्थं स्वं न प्रापयेत् । तदनर्थस्य स्वयं विषयो न भवेदिति यावत् । किंतु भवितव्यं भवत्वेवेति दृढबुद्ध्योपाधिं प्रारब्धाय समर्प्य स्वयं तदविषयीभूतनिर्विशेषे ब्रह्माकारेणैव तिष्ठेत् । स्वदृष्ट्या स्थितवतो मुक्तिर्न विहन्यते, बाह्यदृष्ट्या स्थितस्य तूपाधिविनाशो मुक्तिविनाशश्च स्यात् । ततः प्रत्यग्दृष्टिं परित्यज्य बाह्यग्रहणं तत्रानिष्टताबुद्धिं स्वस्य तदनर्थविषयत्वमुद्वेगं च विद्वान्न कुर्यादित्यर्थः । इष्टानिष्टयोः प्राप्तौ प्रहर्षोद्वेगावकृत्वा कथं स्थातव्यमित्यत आह—असंमूढ इति । संमूढो विपरीतग्राही तद्विलक्षणः समदर्श्येवासंमूढो ब्रह्मण्येवात्मप्रत्ययस्तत्रैव स्थिरबुद्धिः स्थिरा स्वस्य ब्रह्माकारतामत्यजन्ती निश्चला बुद्धिर्यस्य स स्थिरबुद्धिः सन् ब्रह्मन्येव स्थितो भवेत् । स्वस्य सर्वस्य ब्रह्ममात्रदर्शन एव तिष्ठेदित्यर्थः ।  
+‘न प्रहृष्येत्प्रियं प्राप्य’ इत्युक्त्वा विषयसुखं परित्यक्तव्यमिति सूचितं, विषयसुखे परित्यक्ते ब्रह्मविदः सुखाभावानुन्मत्तस्येवामुष्य स्थितिर्निष्फलैवेत्याशङ्कायां न । ‘रसं ह्येवायं लब्ध्वानन्दी भवति’ इति श्रवणान्नित्यनिरन्तरं निरतिशयं ब्रह्मसुखममुष्य ब्रह्मनिष्ठायां तिष्ठतोऽस्तीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नेति । बुद्धेरस्थिरविषयगतायाः स्थिरतावैरल्यात् तद्गतः स्थिरता कथमिति तत्राह—स्थिरेति । सर्वभूतेषूपाधितारतम्यतो विषमेष्वपि तद्विकारास्पृष्टत्वेन साम्यं निर्दोषं प्रत्यगभिन्नं ब्रह्माहमस्मीति स्थिरा बुद्धिर्यस्य सो ऽयं स्थिरबुद्धिः, अखण्डाकारबुद्धिवृत्तिकबलितचलविषयगतबुद्धिवृत्तित्वात् स्वाज्ञानावृतस्य ब्रह्मात्मविषयकस्थिरबुद्धिता वा कथमिति तत्राह—असंमूढ इति । स्वाज्ञानेन संमूढ आवृतो न भवतीत्यसंमूढो निरावृत इत्यर्थः । स्वज्ञानप्रलयकालाग्निप्रचण्डज्वालया स्वावारकाज्ञानसान्द्रपटस्य भस्मीकृतत्वात् स्वभेदेन घटवदसाक्षात्कृतब्रह्मतत्त्वस्यासंमूढता कथमिति तत्राह— ब्रह्मविदिति । स्वभेदेन ब्रह्मविच्चेत् संमूढो भवेत् । तद्विपरीतत्वेनायमसंमूढः सन् स्वाभेदेन ब्रह्मतत्त्वं वेत्तीति ब्रह्मवित् । स कुत्रासनमर्हतीति तत्राह— ब्रह्मणीति । प्रत्यगभिन्ने ब्रह्मणि स्थितः तद्भावमापन्न इत्यर्थः । प्रियाप्रिययोः सतोस्तद्गतहर्षविषादयोः दुस्त्यजत्वेन कथं योगी ब्रह्मभावमेतीति तत्राह— नेति । एवंभूतो ज्ञाननिष्ठः संन्यासी प्रियमिष्टं स्वादुभक्षणं प्राप्य न प्रहृष्येदप्रियमनिष्टमस्वादुभक्षणं प्राप्य प्रदातारं नोद्विजेत् देहाभिमानिनामेव प्रियाप्रिये हर्षविषादौ प्रयच्छतः, तद्विपरीतकेवलात्मदर्शिनः प्रियाप्रियप्राप्तिहेतुदेहाभिमानाभावाद्द्विद्वान्निरङ्कुशं ब्रह्मभावमाप्नोतीत्यर्थः ।  
+बाह्येष्टानिष्टविषयेषु यावद्यावद्रागद्वेषावरणं विशीर्यते तावत्तावन्निरावृतप्रत्यगभिन्नब्रह्मसुखाविर्भावो ऽतिरिच्यत इत्याह—
 </details>
 </details>
 
@@ -180,6 +203,11 @@ and undesirable objects. Further, the one who is established in Brahman-
 प्रपञ्चयतीत्युक्तम्। सन्न्यासस्यादौ ग्रहणेनन प्रहृष्येत् इति
 सन्न्यासप्रपञ्चनमिति सूचितम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With settled thought, free from delusion, knowing Brahman and standing on Brahman, one should not be filled with exultation on coming by what is favourable, nor become agitated on coming by what is unfavourable.
+</details>
 </details>
 
 </div>
@@ -195,6 +223,25 @@ and undesirable objects. Further, the one who is established in Brahman-
 <details><summary>शङ्करनारायणः</summary>
 
 5.20 Na prahrsyet etc. In the case of this person, who habitually looks \[upon all\] alike, the classification of foes and friends is at the level of mundane business alone, and not internally, as he is firmly established in the Brahman.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम् ।  
+स्थिरबुद्धिरसंमूढो ब्रह्मविद्ब्रह्मणि स्थितः ॥ १९ ॥
+
+यो ब्रह्मवित् आगमतो यथोक्तब्रह्मतत्त्ववेदी स्थिरबुद्धिः  
+प्रबलैरपि विकल्पैरप्रकम्प्यमतिरत एव असंमूढः  
+हेयोपादेयवस्तुनोरसन्दिग्धबुद्धिः सन् तस्मिन् शास्त्राधिगते ब्रह्मणि  
+परमात्मनि स्थितं सततपरिशीलनात् विश्रान्तः, स प्रियाप्रियप्राप्त्या  
+प्रहर्षोद्वेगौ विषमदर्शित्वपिशुनौ संसारिपुरुषोचितौ न भजते । ततो  
+ब्राह्मणगवादिषु पण्डिताः समदर्शिन इति उक्तम् ॥ १९ ॥
+
+ईदृशे च ब्रह्मणि स्थितिः सर्वथा बाह्यविषयपरिहारेणैव  
+भवतीति केवलज्ञानवादिनां पक्षः । स पूर्वोक्तोपपत्त्या न  
+संभवति, कथंचित् वा संभवन्नपि सच्छूल इति  
+शास्त्रविहितविषयतयैव ब्रह्मणि स्थित्र्निर्विप्लवेति समुच्चयपक्षमेव  
+निर्वाहयितुमाह -
 </details>
 </details>
 
@@ -273,6 +320,16 @@ and undesirable objects. Further, the one who is established in Brahman-
 
 5.20 न not; प्रहृष्येत् should rejoice; प्रियम् the pleasant; प्राप्य
 having obtained; न not; उद्विजेत् should be troubled; प्राप्य having obtained; च and; अप्रियम् the unpleasant; स्थिरबुद्धिः one with steady intellect; असम्मूढः undeluded; ब्रह्मवित् knower of Brahman; ब्रह्मणि in Brahman; स्थितः established.Commentary This is the state of a Jivanmukta or a liberated sage or a Brahmana who identifies himself with the Self or Atman. He always has a balanced mind. He is never deluded. He has abandoned all actions as he rests in Brahman. He who has an unbalanced mind; who identifies himself with the body and mind feels pleasure and pain; exhilaration of spirits when he gets a pleasant object and grief when he obtains an unpleasant object. (Cf.VI.21;27;28XIII.12XIV.20)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The knower of Brahman who is established in Brahman, poised in mind and undeluded, is not elated on getting what is pleasant nor feels worried on getting what is unpleasant.
+</details>
+
+<details><summary>Telang</summary>
+
+He who knows Brahman, whose mind is steady, who is not deluded, and who rests in Brahman, does not exult on finding anything agreeable, nor does he grieve on finding anything disagreeable.
 </details>
 </details>
 

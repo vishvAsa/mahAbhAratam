@@ -29,6 +29,11 @@ title_full = "044 सब पदार्थोंके आदि-अन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Brahmana said, 'I shall now tell you truly about all that which has a beginning, middle, and end, and which is endued with name and characteristics, together with the means of apprehension. It has been said that the Day was first, Then arose Night. The Months are said to have the lighted fortnights first.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदादिमध्यपर्यन्तं ग्रहणोपायमेव च ।  
@@ -53,6 +58,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The constellations have Sravana for their first; the Seasons have that of dews (viz., Winter) for their first.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +113,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Earth is the source of all smells; and Water of all tastes. The solar light is the source of all colours: the Wind of all sensations of touch. Likewise, of sound the source is space (or Ether). These are the qualities of elements. I shall, after this, declare that which is the first and the highest of all entities. The sun is the first of all lighted bodies. Fire is said to be the first of all the elements. Savitri is the first of all branches of learning. Prajapati is the first of all the deities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः परं प्रवक्ष्यामि भूतानामादिमुत्तमम् ॥ ४ ॥  
@@ -137,6 +152,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The syllable Om is the first of all the Vedas, and the life-wind Prana is the first of all winds. All that is called Savitri which is prescribed in this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओङ्कारः सर्ववेदानां वचसां प्राण एव च।  
@@ -161,6 +181,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Gayatri is the first of all metres; of all (sacrificial) animals the first is the goat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +237,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kine are the first of all quadrupeds. The twiceborn ones are the first of all human beings. The hawk is the first of all birds. Of sacrifices the first is the pouring of clarified butter on the fire. Of all reptiles the first, O foremost of regenerate ones, is the snake. The Krita is the first of all the Yugas; there is no doubt in this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतमादिर्युगानां च सर्वेषां नात्र संशयः।  
@@ -258,6 +288,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gold is the first of all precious things. Barley is the first of all plants. Food is the first of all things to be eaten or swallowed. Of all liquid substances to be drunk, water is the foremost. Of all immobile entities without distinction, Plaksha is said to be the first, that ever holy field of Brahman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थावराणां तु भूतानां सर्वेषामविशेषतः।  
@@ -277,6 +312,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of all the Prajapatis I am the first. There is no doubt in this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +338,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of inconceivable soul, the self-existent Vishnu is said to be my superior. Of all the mountains the great Meru is said to be the first-born.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वतानां महामेरुः सर्वेषामग्रजः स्मृतः।  
@@ -317,6 +362,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of all the cardinal and subsidiary points of the horizon, the eastern is said to be the foremost and first-born. Ganga of three courses is said to be the firstborn of all rivers. Likewise, of all wells and reservoirs of waters, the ocean is said to be the first-born.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +392,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Iswara is the supreme Lord of all the deities and Danavas and ghostly beings and Pisachas, and snakes and Makshasas and human beings and Kinnaras and Yakshas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +443,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great Vishnu, who is full of Brahma, than whom there is no higher being in the three worlds, is the first of all the universe. Of all the modes of life, that of the householder is the first. Of this there is no doubt. The Unmanifest is the source of all the worlds as, indeed, that is the end of every thing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमाणां च सर्वेषां गार्हस्थ्यं नात्र संशयः।  
@@ -407,6 +467,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Days end with the sun's setting and Nights with the sun's rising. The end of pleasure is always sorrow, and the end of sorrow is always pleasure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +493,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All accumulations have exhaustion for their end, and all ascent have falls for their end. All associations have dissociations for their end, and life has death for its end. All action ends in destruction, and all that is born is certain to meet with death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे क्षयान्ता निचयाः पतनान्ताः समुच्छ्रयाः।  
@@ -448,6 +518,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Every mobile and immobile thing in this world is transient.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं कृतं विनाशान्तं जातस्य मरणं ध्रुवम्।  
@@ -467,6 +542,15 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sacrifice, gift, penances, study, vows, observances,--all these have destruction for their end. Of Knowledge, there is no end. Hence, one that is possessed of a tranquil soul, that has subjugated his senses, that is freed from the sense of meum, that is devoid of egoism, is released from all sins by pure knowledge.'" [^g14_14_44_1_n1] [^g14_14_44_1_n2]
+
+[^g14_14_44_1_n1]: As explained by Nilakantha, the word Savitri is used here to imply all forms of worship observed by Brahmanas, etc, and the Mlecchas as well. This turning back to explain a word used before is said to be an instance of "looking back like the lion".
+
+[^g14_14_44_1_n2]: Telang, I think, renders this verse wrongly. In the first line it is said that Brahman is superior to the Prajapatis. In the second it is pointed out that Vishnu is superior to Brahman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

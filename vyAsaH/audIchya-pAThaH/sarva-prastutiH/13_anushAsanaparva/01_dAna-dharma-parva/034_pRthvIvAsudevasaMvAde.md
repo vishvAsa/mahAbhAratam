@@ -29,6 +29,11 @@ title_full = "034 श्रेष्ठ ब्राह्मणोंकी प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'One should always offer the most reverent worship unto the Brahmanas. They have Soma for their king, and they it is who confer happiness and misery upon others. They, O king, should always be cherished and protected as one cherishes and protects one's own sires and grandsires, and should be adored with bows and gifts of food and ornaments and other articles of enjoyment, as also with such things as they may desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानेव सततं भृशं सम्परिपूजयेत्।  
@@ -54,6 +59,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The peace and happiness of the kingdom flow from such respect shown to the Brahmanas even as the peace and happiness of all living creatures flow from Vasava, the chief of the celestials. Let Brahmanas of pure behaviour and Brahma-effulgence be born in a kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -87,6 +97,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kshatriyas also that are splendid car-warriors and that are capable of scorching all foes, should be desired (amongst those that settle in a kingdom).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जायतां ब्रह्मवर्चस्वी राष्ट्रे वै ब्राह्मणः शुचिः ॥ ३ ॥  
@@ -112,6 +127,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This was said unto me by Narada. There is nothing higher, O king, than this, viz., the act of causing a Brahmana possessed of good birth, having a knowledge of morality and righteousness, and steadfast in the observance of excellent vows, to take up his residence in one's mansion. Such an act is productive of every kind of blessing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +185,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sacrificial offerings given unto Brahmanas reach the very deities who accept them. Brahmanas are the sires of all creatures. There is nothing higher than a Brahmana. Aditya, Chandramas, Wind, Water, Earth, Sky and the points of the compass, all enter the body of the Brahmana and take what the Brahmana eats. In that house where Brahmanas do not eat, the Pitris refuse to eat. The deities also never eat in the house of the wretch who hates the Brahmanas. When the Brahmanas are gratified, the Pitris also are gratified. There is no doubt in this. They that give away the sacrificial butter unto the Brahmanas become themselves gratified (in this and the other world).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यश्चन्द्रमा वायुरापो भूरम्बरं दिशः ॥ ६ ॥  
@@ -217,6 +242,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such men never meet with destruction. Verily, they succeed in attaining to high ends. Those particular offerings in sacrifices with which one gratifies the Brahmanas go to gratify both the Pitris and the deities. The Brahmana is the cause of that sacrifice whence all created things have sprung.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेषु तु तुष्टेषु प्रीयन्ते पितरः सदा ॥ ८ ॥  
@@ -242,6 +272,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmana is acquainted with that from which this universe has sprung and unto which, when apparently destroyed, it returns.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +338,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed the Brahmana knows the path that leads to Heaven and the other path that leads to the opposite place. The Brahmana is conversant with what has happened and what will happen. The Brahmana is the foremost of all two-legged beings. The Brahmana, O chief of the Bharatas, is fully conversant with the duties that have been laid down for his order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणादेव तद् भूतं प्रभवन्ति यतः प्रजाः ॥ ११ ॥  
@@ -361,6 +401,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those persons that follow the Brahmanas are never vanquished. Departing from this world, they never meet with destruction. Indeed victory is always theirs. Those high-souled persons,--indeed, those persons that have subdued their souls,--who accept the words that fall from the lips of the Brahmanas, are never vanquished. Victory always becomes theirs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् ब्राह्मणमुखात् प्राप्तं प्रतिगृह्णन्ति वै वचः।  
@@ -386,6 +431,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The energy and might of those Kshatriyas who scorch everything with their energy and might become neutralised when they encounter the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियाणां प्रतपतां तेजसा च बलेन च।  
@@ -405,6 +455,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Bhrigus conquered the Talajanghas. The son of Angiras conquered the Nipas. Bharadwaja conquered the Vitahavyas as also the Ailas. O chief of Bharata's race. Although all these Kshatriyas were capable of using diverse kinds of arms, yet the Brahmanas named, owning only black deer skins for their emblems, succeeded in conquering them effectually.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +506,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bestowing the Earth upon the Brahmanas and illuminating both the worlds by the splendour of such a deed, one should accomplish acts through which one may succeed in attaining to the end of all things. Like fire concealed within wood, everything that is said or heard or read in this world, lies ensconced in the Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् किंचित्‌ कथ्यते लोके श्रूयते पठ्‌यतेऽपि वा।  
@@ -482,6 +542,19 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this connection is cited the old history of the conversation between Vasudeva and the Earth, O chief of Bharata's race!' [^g13_13_34_1_n1] [^g13_13_34_1_n2] [^g13_13_34_1_n3]
+
+[^g13_13_34_1_n1]: The argument, therefore, is that anything given to the Brahmana to eat and that is eaten by him apparently, is really eaten by these deities.
+
+[^g13_13_34_1_n2]: Bhutatmanah is explained by the commentator as Bhuta praptahvasikritahatma yaih.
+
+[^g13_13_34_1_n3]: The second line of verse 18 is a crux. The commentator explains that prakshipya means dattwa; Kun is the Earth. Van is diptim ukrvan, ubhaya-loke iti seshah. Para- This footnote appears to have been truncated, as the last line begins with a hyphenated word.--JBH.
+
+"Vasudeva said, 'O mother of all creatures, O auspicious goddess, I desire to ask thee for a solution of this doubt of mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -506,6 +579,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By what act does a man leading the domestic mode of life succeed in cleansing all his sins?'
+
+"The Earth said, 'One should serve the Brahmanas. This conduct is cleansing and excellent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +613,11 @@ _श्रीकृष्णने पूछा—_ शुभे! तुम स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the impurities destroyed of that man who serves the Brahmanas with reverence. From this (conduct) arises prosperity. From this arises fame. From this springs forth intelligence or knowledge of the soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानेव सेवेत पवित्रं ह्येतदुत्तमम्।  
@@ -558,6 +643,11 @@ _पृथ्वीने कहा—_ भगवन्! इसके लिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A Kshatriya by this conduct, becomes a mighty car-warrior and a scorcher of foes and succeeds in acquiring great fame. Even this is what Narada said unto me, viz., that one should always revere a Brahmana that is well-born, of rigid vows and conversant with the scriptures, if one desires every kind of prosperity. That man really grows in prosperity who is applauded by the Brahmanas, who are higher than those that are regarded superior to all men high or low.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +700,11 @@ _पृथ्वीने कहा—_ भगवन्! इसके लिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man who speaks ill of the Brahmanas soon meets with discomfiture, even as a clod of unbaked earth meets with destruction when cast into the sea. After the same manner, all acts that are hurtful to the Brahmanas are sure to bring about discomfiture and ruin. Behold the dark spots on the Moon and the salt waters of the ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा महार्णवे क्षिप्त आमलोष्टो विनश्यति।  
@@ -642,6 +737,15 @@ _पृथ्वीने कहा—_ भगवन्! इसके लिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The great Indra had at one time been marked all over with a thousand sex-marks. It was through the power of the Brahmanas that those marks became altered into as so many eyes. Behold, O Mahadeva how all those things took place. Desiring fame and prosperity and diverse regions of beautitude in the next world, a person of pure behaviour and soul should, O slayer of Madhu, live in obedience to the dictates of the Brahmanas.' [^g13_13_34_3_n1]
+
+[^g13_13_34_3_n1]: The dark spots on the Moon were due to the curse of Daksha. The waters of the Ocean became saltish owing to the curse of a Rishi.
+
+"Bhishma continued, 'Hearing these words of the goddess Earth, the slayer of Madhu, O thou of Kuru's race, exclaimed,--Excellent, Excellent--and honoured the goddess in due form. Having heard this discourse between the goddess Earth and Madhava, do thou, O son of Pritha, always, with rapt soul, worship all superior Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +798,11 @@ _पृथ्वीने कहा—_ भगवन्! इसके लिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Doing this, thou shalt verily obtain what is highly beneficial for thee!"'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

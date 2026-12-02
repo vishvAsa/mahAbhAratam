@@ -74,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Recollecting the words spoken by Vasudeva, Yudhishthira once more addressed that scion of Vrishni's race, saying, 'How, O Kesava, could wicked Duryodhana say it? O thou of unfading glory, what should we do in view of the occasion that hath come? By acting in what way may we keep on the track of our duty? Thou, O Vasudeva, art acquainted with the views of Duryodhana, Karna, and Sakuni, the son of Suvala. Thou knowest also what views are entertained by myself and my brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्य कर्णस्य शकुनेः सौबलस्य च।  
@@ -93,6 +98,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast heard the words uttered by both Vidura and Bhishma. O thou of great wisdom, thou hast also heard in their entirety the words of wisdom spoken by Kunti.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +144,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Overlooking all these, tell us, O thou of mighty arms, after reflection, and without hesitation, what is for our good.'
+
+"Hearing these words of king Yudhishthira the Just, that were fraught with virtue and profit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वैतद् धर्मराजस्य धर्मार्थसहितं वचः।  
@@ -159,6 +176,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Krishna replied, in a voice deep as that of the clouds or cymbals, saying, 'Responding to his advantage and consistent with both virtue and profit, those words that were uttered by me in the Kuru court found no response in the Kuru prince Duryodhana with whom deceit supplieth the place of wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तवानस्मि यद् वाक्यं धर्मार्थसहितं हितम्।  
@@ -178,6 +200,11 @@ _श्रीकृष्ण बोले—_ मैंने जो धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That wretch of wicked understanding listeneth not in the least to the counsels of Bhishma or Vidura or mine. He transgresseth everybody. He wisheth not to earn virtue, nor doth he wish for fame.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +226,11 @@ _श्रीकृष्ण बोले—_ मैंने जो धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That wicked-souled wight, relying upon Karna, regardeth everything as already won.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैष कामयते धर्मं नैष कामयते यशः।  
@@ -218,6 +250,11 @@ _श्रीकृष्ण बोले—_ मैंने जो धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Suyodhana of wicked heart and sinful in his resolves, even ordered my incarceration but he did not, however, obtain the fruition of that wish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +276,11 @@ _श्रीकृष्ण बोले—_ मैंने जो धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither Bhishma nor Drona said anything on that subject.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च भीष्मो न च द्रोणो युक्तं तत्राहतुर्वचः।  
@@ -258,6 +300,11 @@ _श्रीकृष्ण बोले—_ मैंने जो धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, all of them follow Duryodhana, except Vidura, O thou of unfading glory, Sakuni, the son of Suvala, and Karna, and Dussasana, all equally foolish, gave foolish and vindictive Duryodhana much improper advice regarding thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +351,11 @@ _श्रीकृष्ण बोले—_ मैंने जो धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, what use is there in my repeating to thee all that the Kuru prince hath said? In brief, that wicked-souled wight beareth no good will towards thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवेषु न सर्वेषु य इमे तव सैनिकाः।  
@@ -328,6 +380,11 @@ _श्रीकृष्ण बोले—_ मैंने जो धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Not even in all these kings together, that form thy army, is that measure of sinfulness and wickedness which resideth in Duryodhana alone. As regards ourselves, we do not desire to make peace with the Kauravas by abandoning our property. War, therefore, is that which should now take place.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +416,11 @@ _श्रीकृष्ण बोले—_ मैंने जो धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words uttered by Vasudeva, all the kings (there present), O Bharata, without saying anything, looked at Yudhishthira's face.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा पार्थिवाः सर्वे वासुदेवस्य भाषितम्।  
@@ -378,6 +440,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Yudhishthira, understanding the intention of those monarchs, said, with Bhima and Arjuna and the twins, 'Draw up the troops in battle array.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +491,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the word of command having been passed, a great uproar rose amongst the Pandava army and all the soldiers were filled with joy. King Yudhishthira the Just, however, beholding the (impending) slaughter of those that deserved not to be slain, began to sigh deeply, and addressing Bhimasena and Vijaya, said, 'That for the sake of which I accepted an exile into the woods and for which I suffered so much misery, that great calamity overtaketh us of a set purpose.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवध्यानां वधं पश्यन् धर्मराजो युधिष्ठिरः।  
@@ -469,6 +541,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That for which we strove so much leaveth us as if on account of our very striving. On the other hand, a great distress overtaketh us, although we did nothing to invite it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् यत्नः कृतोऽस्माभिः स नो हीनः प्रयत्नतः।  
@@ -494,6 +571,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How shall we fight with those reverend superiors (of ours) whom we on no account can slay? What kind of victory shall we achieve by slaying our preceptors of venerable age?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं ह्यवध्यैः संग्रामः कार्यः सह भविष्यति।  
@@ -514,6 +596,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing these words of king Yudhishthira the Just, Savyasachin repeated to his elder brother all those words that Vasudeva had said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा धर्मराजस्य सव्यसाची परंतपः।  
@@ -533,6 +620,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And addressing Yudhishthira, Arjuna continued, 'Thou hast, O king, certainly understood all the words spoken by Kunti and Vidura, that were repeated to thee by Devaki's son. I know it for certain that neither Vidura nor Kunti would say anything that is sinful. Besides this, O son of Kunti, we cannot withdraw without engaging in battle.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +670,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Hearing this speech of Savyasachin, Vasudeva also said unto Partha, 'It is even so (as thou hast said). The sons of Pandu then, O great king, made up their minds for war, and passed that night with their soldiers in great happiness.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

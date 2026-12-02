@@ -69,6 +69,11 @@ _नारदजी कहते हैं—_ गरुड़ने जब इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Thus addressed by Suparna in excellent words fraught with truth, that performer of thousand sacrifices, that foremost of givers, that liberal ruler of all the Kasis, the lord Yayati, revolving those words in his mind and reflecting on them coolly, and seeing before him his dear friend, Tarkshya, and that bull among Brahmanas, Galava, and regarding the alms sought as an indication, highly praiseworthy, of (Galava's) ascetic merit, and in view particularly of the fact that those two came to him having passed over all the kings of the Solar race, said, 'Blessed is my life today, and the race also in which I am born, hath, indeed, been blessed today.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा प्रियसखं तार्क्ष्यं गालवं च द्विजर्षभम्।  
@@ -99,6 +104,11 @@ _नारदजी कहते हैं—_ गरुड़ने जब इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This very province also of mine hath equally been blessed by thee, O sinless Tarkshya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +201,11 @@ _नारदजी कहते हैं—_ गरुड़ने जब इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is one thing, however, O friend, that I desire to say unto thee, and that is, I am not so rich now as thou thinkest, for my wealth hath suffered a great diminution. I cannot, however, O ranger of the skies, make thy advent here a fruitless one. Nor can I venture to frustrate the hopes entertained by this regenerate Rishi. I shall, therefore, give him that which will accomplish his purpose. If one having come for alms, returneth disappointed, he may consume the (host's) race. O son of Vinata, it is said that there is no act more sinful than that of saying, 'I have nothing'--and thus destroying the hope of one that cometh, saying, 'Give.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातः परं वैनतेय किंचित् पापिष्ठमुच्यते।  
@@ -231,6 +246,11 @@ _नारदजी कहते हैं—_ गरुड़ने जब इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The disappointed man whose hopes have been killed and his object not accomplished, can destroy the sons and grandsons of the person that faileth to do him good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माच्चतुर्णां वंशानां स्थापयित्री सुता मम।  
@@ -250,6 +270,11 @@ _नारदजी कहते हैं—_ गरुड़ने जब इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O Galava, take thou this daughter of mine, this perpetrator of four families. In beauty, she resembleth a daughter of the celestials. She is capable of prompting every virtue. Indeed, owing to her beauty, she is always solicited (at my hands) by gods and men, and Asuras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +296,11 @@ _नारदजी कहते हैं—_ गरुड़ने जब इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let alone twice four hundred steeds each with a black ear, the kings of the earth will give away their whole kingdoms as her dower.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्याः शुल्कं प्रदास्यन्ति नृपा राज्यमपि ध्रुवम्।  
@@ -290,6 +320,11 @@ _नारदजी कहते हैं—_ गरुड़ने जब इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Take thou, therefore, this daughter of mine, named Madhavi. My sole desire is that I may have a daughter's son by her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +346,11 @@ _नारदजी कहते हैं—_ गरुड़ने जब इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Accepting that daughter in gift, Galava then, with Garuda, went away, saying, 'We will again see thee'. And they took that maiden with them. And Galava's oviparous friend addressed him, saying, 'The means have at last been obtained whereby the steeds may be obtained.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य च तां कन्यां गालवः सह पक्षिणा।  
@@ -330,6 +370,11 @@ _नारदजी कहते हैं—_ गरुड़ने जब इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And saying this, Garuda went away to his own abode, having obtained Galava's permission.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +402,11 @@ _नारदजी कहते हैं—_ गरुड़ने जब इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after the prince of birds had gone, Galava, with that maiden in his company, began to think of going to some one among the kings who would be able to give (fit) dower for the maiden.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते पतगराजे तु गालवः सह कन्यया।  
@@ -377,6 +427,11 @@ _नारदजी कहते हैं—_ गरुड़ने जब इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he first thought of that best of kings, Haryyaswa of Ikshaku's race, who ruled at Ayodhya, was endued with great energy, possessed of a large army consisting of four kinds of forces, had a well-filled treasury and abundance of corn, and who was dearly loved by his subjects, and who loved the Brahmanas well.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽगच्छन्मनसेक्ष्वाकुं हर्यश्वं राजसत्तमम् ।  
@@ -396,6 +451,11 @@ _नारदजी कहते हैं—_ गरुड़ने जब इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of offspring, he was living in quiet and peace, and engaged in excellent austerities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +478,11 @@ _नारदजी कहते हैं—_ गरुड़ने जब इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Brahmana Galava, repairing unto Haryyaswa, said, 'This maiden, O king of kings, will increase the family of her husband by bringing forth offspring. Accept her from me, O Haryyaswa, as thy wife, by giving me a dower. I will tell thee what dower thou shalt have to give. Hearing it, settle what thou shalt do.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

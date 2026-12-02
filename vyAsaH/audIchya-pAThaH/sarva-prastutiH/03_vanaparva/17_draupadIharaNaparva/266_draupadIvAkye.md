@@ -31,6 +31,11 @@ title_full = "266 द्रौपदीका कोटिकास्यको 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "The princess Draupadi, thus questioned by that ornament of Sivi's race, moved her eyes gently, and letting go her hold of the Kadamva blanch and arranging her silken apparel she said, I am aware, O prince, that it is not proper for a person like me to address you thus, but as there is not another man or woman here to speak with thee and as I am alone here just now, let me, therefore, speak.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीद् द्रौपदी राजपुत्री  
@@ -89,6 +94,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know, worthy sir, that being alone in this forest here, I should not speak unto thee, remembering the usages of my sex.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एका ह्यहं सम्प्रति तेन वाचं  
@@ -118,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have learned, O Saivya, that thou art Suratha's son, whom people know by the name of Kotika. Therefore, on my part, I shall now tell thee of my relations and renowned race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानामि च त्वां सुरथस्य पुत्रं  
@@ -141,6 +156,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am the daughter of king Drupada, and people know me by the name of Krishna, and I have accepted as my husbands, five persons of whom you may have heard while they were living at Kahandavaprastha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +190,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those noble persons, viz., Yudhishthira, Bhimasena, Arjuna, and the two sons of Madri, leaving me here and having assigned unto themselves the four points of the horizon, have gone out on a hunting excursion. The king hath gone to the east, Bhimasena towards the south, Arjuna to the west, and the twin brothers towards the north! Therefore, do ye now alight and dismiss your carriages so that ye may depart after receiving a due welcome from them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +249,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The high-souled son of Dharma is fond of guests and will surely be delighted to see you!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्मानिता यास्यथ तैर्यथेष्टं  
@@ -247,6 +277,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having addressed Saivya's son in this way, the daughter of Drupada, with face beautiful as the moon, remembering well her husband's character for hospitality, entered her spacious cottage."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

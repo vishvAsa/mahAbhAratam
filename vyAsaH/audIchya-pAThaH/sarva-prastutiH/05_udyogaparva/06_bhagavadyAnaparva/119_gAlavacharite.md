@@ -29,6 +29,11 @@ title_full = "119 गालवका छः सौ घोड़ोंके स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Seeing Galava, Vinata's son smilingly addressed him, saying, 'By good luck it is, O Brahmana, that I behold thee successful.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गालवं वैनतेयोऽथ प्रहसन्निदमब्रवीत् ।  
@@ -54,6 +59,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Galava, however, hearing the words spoken by Garuda informed him that a fourth part of the task was still un-finished.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गालवस्तु वचः श्रुत्वा वैनतेयेन भाषितम्।  
@@ -74,6 +84,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Garuda then, that foremost of all speakers, said unto Galava, 'Do not make any endeavour (to obtain the remaining two hundred), for it will not succeed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुपर्णस्त्वब्रवीदेनं गालवं वदतां वरः।  
@@ -93,6 +108,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In days of yore, Richika sought at Kanyakuyja Gadhi's daughter, Satyavati, for making her his wife.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +135,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon Gadhi, O Galava, addressing the Rishi, said, 'O holy one, let a thousand steeds of lunar brightness, each with one ear black of hue, be presented to me.' Thus requested, Richika said, 'So be it'. And then wending his way to the great mart of steeds (Aswatirtha) in Varuna's abode, the Rishi obtained what he sought and gave them unto the king. Performing a sacrifice then of the name of Pundarika, that monarch gave away those steeds (as Dakshina) unto the Brahmanas. The three kings to whom thou hadst applied had purchased those horses from the Brahmanas, each to the number of two hundred.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +197,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The remaining four hundred, O best of Brahmanas, while being transported over the river, were taken by the Vitasta.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपराण्यपि चत्वारि शतानि द्विजसत्तम।  
@@ -194,6 +224,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O Galava, thou canst never have that which is not to be had. Do thou then, O virtuous one, present unto Viswamitra this maiden as an equivalent for two hundred steeds, along with the six hundred thou hast already obtained. Thou wilt then, O best of Brahmanas, be freed from thy grief and crowned with success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं न शक्यमप्राप्यं प्राप्तुं गालव कर्हिचित्।  
@@ -215,6 +250,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Galava then, saying, 'So be it,' and taking with him both the maiden and the steeds, went with Garuda in his company unto Viswamitra. And arrived in his presence, Galava said, 'Here are six hundred steeds of the kind demanded by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +296,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And this maiden is offered as an equivalent for the remaining two hundred. Let all these be accepted by thee. Upon this maiden have been begotten three virtuous sons by three royal sages. Let a fourth, foremost of all, be begotten upon her by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यां राजर्षिभिः पुत्रा जाता वै धार्मिकास्त्रयः।  
@@ -276,6 +321,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thus let the number of steeds, eight hundred, be regarded by thee as full, and let me also, being freed from thy debt, go and practise ascetic penances as I list.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णान्येवं शतान्यष्टौ तुरगाणां भवन्तु ते।  
@@ -295,6 +345,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Viswamitra then, beholding Galava in the company of the bird, and that highly beautiful maiden, said, 'Why, O Galava, didst thou not give me this maiden before? Four sons then, sanctifiers of my race, would all have been mine alone. I accept this maiden of thine for begetting upon her one son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +391,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards the steeds, let them graze in my asylum.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्णामि ते कन्यामेकपुत्रफलाय वै।  
@@ -356,6 +416,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saying this, Viswamitra of great effulgence began to pass his time happily with her, And Madhavi bore him a son of the name of Ashtaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तया रममाणोऽथ विश्वामित्रो महाद्युतिः।  
@@ -375,6 +440,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as soon as that son was born, the great Muni Viswamitra addressed him to both virtue and profit, and gave him those six hundred steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,6 +495,11 @@ _नारदजी कहते हैं—_ उस समय विनता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ashtaka then went to a city, bright as the city of Soma. And Kusika's son Viswamitra also having made over the damsel to his disciple, himself went into the Woods. And Galava also, with his friend Suparna, having in this way succeeded in giving his preceptor the fee he had demanded, with a cheerful heart addressed that maiden and said, 'Thou hast borne a son who is exceedingly charitable, and another who is exceedingly brave, and a third who is devoted to truth and righteousness, and yet another who is a performer of great sacrifices. O beautiful maiden, thou hast, by these sons, saved not only thy father, but four kings and myself, also. Go now, O thou of slender waist.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गालवोऽपि सुपर्णेन सह निर्यात्य दक्षिणाम्।  
@@ -448,6 +523,13 @@ _नारदजी कहते हैं—_ उस समय विनता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Saying this, Galava dismissed Garuda that devourer of snakes, and returning the maiden unto her father himself went into the woods.'" [^g5_5_119_1_n1]
+
+[^g5_5_119_1_n1]: The latter half of this Sloka is variously read. The correct reading, I apprehend, is Niyamanani Santare Hritanyasan Vitastaya, i.e., 'while transported across, were taken (down) by the (river) Vitasta'--the latter being one of the five rivers of the Punjab.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

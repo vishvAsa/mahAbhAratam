@@ -29,6 +29,11 @@ title_full = "072 दोनों सेनाओंका परस्पर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Sikhandin with Virata king of the Matsyas speedily approached Bhishma that invincible and mighty bowman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डी सह मत्स्येन विराटेन विशाम्पते।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Dhananjaya encountered Drona and Kripa, and Vikarna and many other kings, brave in battle, all mighty bowmen endued with great strength, as also that mighty bowman the ruler of the Sindhus supported by his friends and kinsmen and many kings of the west and the south also, O bull of Bharata's race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणं कृपं विकर्णं च महेष्वासं महाबलम्।  
@@ -75,6 +85,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhimasena proceeded against that mighty bowman, viz., thy vindictive son Duryodhana, and also against Dussaha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sahadeva proceeded against those invincible warriors, viz., Sakuni and that mighty car-warrior Uluka, those great bowmen, who were sire and son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्तु शकुनिमुलूकं च महारथम्।  
@@ -118,6 +138,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that mighty car-warrior Yudhishthira, deceitfully treated by thy son, proceeded in that battle, O king, against the elephant division (of the Kauravas).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरो महाराज गजानीकं महारथः।  
@@ -137,6 +162,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that son of Pandu and Madri, viz., the heroic Nakula capable of wringing tears from the foe, engaged in battle with the excellent car-warriors of the Trigartas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +193,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those invincible warriors, viz., Satyaki and Chekitana, and the mighty son of Subhadra, proceeded against Salya and the Kaikeyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यवर्तन्त संक्रुद्धाः समरे शाल्वकेकयान्।  
@@ -183,6 +218,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Dhrishtaketu and the Rakshasa Ghatotkacha, both invincible in battle, proceeded against the car-division of thy sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +251,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that mighty car-warrior Dhrishtadyumna, that generalissimo (of the Pandava forces) of immeasurable soul, engaged in battle, O king, with Drona of fierce achievements.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेनापतिरमेयात्मा धृष्टद्युम्नो महाबलः ।  
@@ -231,6 +276,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was thus that those heroic and mighty bowmen of thy army and the Pandavas, engaged in battle, began to strike one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेते महेष्वासास्तावकाः पाण्डवैः सह।  
@@ -250,6 +300,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the sun had reached the meridian and the sky was brilliantly illumined by his rays, the Kauravas and the Pandavas began to slay one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +327,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then cars, furnished with standards from whose tops pennons were afloat, variegated with gold and covered with tiger-skins, looked beautiful as they moved on the field of battle. And the shouts of warriors engaged in battle from desire of vanquishing one another, became as loud as leonine roars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +357,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that encounter which we beheld between the heroic Srinjayas and the Kurus, was fierce in the extreme and highly wonderful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राद्भुतमपश्याम सम्प्रहारं सुदारुणम् ।  
@@ -318,6 +383,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in consequence of the arrows shot all around, we could not, O king, distinguish, O chastiser of foes, the firmament, the sun and the cardinal and the subsidiary points of the compass. And the splendour, like that of the blue lotus, of darts with polished points, of bearded lances hurled (at the foe), of well-tempered sabres and scimitars, of variegated coats of mail and of the ornaments (on the persons of the warriors), illumined the welkin and the cardinal and the subsidiary points with its effulgence. And the field of battle in many places, O king, shone in consequence of the bodies of monarchs whose effulgence resembled that of the moon and the sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +434,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And brave car-warriors, tigers among men shone in that battle, O king, like the planets in the firmament.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वपुर्भिश्च नरेन्द्राणां चन्द्रसूर्यसमप्रभैः ।  
@@ -403,6 +478,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhishma, that foremost of car-warriors, excited with rage, checked the mighty Bhimasena in the very sight of the troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +544,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the impetuous shafts shot by Bhishma, furnished with golden wings, and whetted on stone, and rubbed with oil pierced Bhima in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामापतन्तीं सहसा रुक्मदण्डां दुरासदाम्।  
@@ -483,6 +568,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Bhimasena endued with great strength hurled at him, O Bharata, a dart of fierce impetuosity that resembled a wrathful snake. But Bhishma in that combat cut off with straight shafts that dart with staff made of gold and difficult of being borne, as it coursed impetuously towards him. And with another broad-headed shaft, sharp and well-tempered, he cut off Bhimasena's bow, O Bharata, into two parts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +614,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O king, in that battle, Satyaki, coming quickly towards Bhishma, pierced thy sire with innumerable keen-edged and sharp-pointed shafts of fierce impetuosity shot from his bowstring drawn to the ear. Then Bhishma, aiming an exceedingly fierce shaft, felled the charioteer of the Vrishni hero from his box in the car. And when the charioteer of Satyaki's car was thus slain, his steeds, O king, bolted away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +672,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with the speed of the tempest or the mind, they ran wild over the field. Then cries were uttered by the whole army which became a loud uproar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याश्वाः प्रद्रुता राजन् निहते रथसारथौ ॥ २८ ॥
@@ -601,6 +701,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And exclamation of oh and alas arose from the high-souled warriors of the Pandava army. And those cries-said--Run, seize, check the horses, go in haste.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -629,6 +734,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And this uproar followed Yuyudhana's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हाहाकारश्च संजज्ञे पाण्डवानां महात्मनाम्।  
@@ -656,6 +766,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile, Bhishma the son of Santanu began to slay the Pandava forces like Indra slaying the Danavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु भीष्मः शान्तनवस्तदा ॥ ३१ ॥  
@@ -681,6 +796,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the Panchalas and the Somakas, though slain by Bhishma thus, forming yet a laudable resolution, rushed towards Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -708,6 +828,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And other warriors of the Pandava army, headed by Dhrishtadyumna, and desirous of slaughtering the ranks of thy son, rushed towards Santanu's son in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नमुखाश्चापि पार्थाः शान्तनवं रणे ॥ ३३ ॥  
@@ -733,6 +858,11 @@ _संजय कहते हैं—_ महाराज! मत्स्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so also, O king, the warriors of thy army, headed by Bhishma and Drona, impetuously rushed towards their foes. And thereupon another battle took place."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

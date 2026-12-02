@@ -40,6 +40,11 @@ title = "18 विस्तरेणात्मनो योगम्"
 
 10.18 Speak to me again in full, your association with the alities of being the creator etc., and Your sovereignty, Your rulership, which have been briefly described in 'I am the origin of all; from Me proceed everything' (10.8). For I am not satiated by hearing Your ambrosial words. The meaning is, 'My enthusiasm to know more and more of your ambrosial teachings is known to You.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Recount again in detail, Janārdana! Thy yoga and Thy vibhūti. To Me, the listener to Thy nectar (of words), there is indeed never enough satisfaction.'
+</details>
 </details>
 
 </div>
@@ -123,11 +128,29 @@ mouth; na asti, there is no; trptih, satiety; me, in me.
 माधुर्यातिशयानुभवेनोत्कण्ठातिशयं व्यनक्ति।
 </details>
 
+
 <details><summary>रामरायः - १८</summary>
 
 विस्तरेणेति। हे जनार्दन! आत्मनो योगं विभूतिं च विस्तरेण भूयः कथय। हि अमृतं शृण्वतो मे तृप्तिर्नास्ति। ननूक्त एव मम योगो विस्तर\[विभूति\]श्चेत्यत आह— विस्तरेणेति। संक्षेपेणोक्तात् तस्मान्नास्ति मम तृप्तिरिति भावः। कोऽसौ योगः? अत आह— ऐश्वर्यशक्तिविशेषमिति। विस्तरं समृद्धिम्। केषां विस्तरः? अत आह— ध्येयेति। ध्येयाः चिन्त्याः पदार्था आदित्यादयः। येषु भावेषु भगवांश्चिन्त्यः, तेऽपि भावा भगवदाश्रयत्वेन चिन्त्या एवेति भावः। गतिकर्मण इति। गतिर्गमनं कर्म क्रिया, धात्वर्थ इति यावत् , यस्य तस्य तथोक्तस्य, अर्दतेः ‘अर्द गतियाचनयो’रिति धातोः रूपम् अर्दनः इति। अर्दयति गमयतीत्यर्दनः। जनानामर्दनो जनार्दनः। कान् किं गमयतीत्यत आह— असुराणां नरकादिगमयितृत्वादिति। आदिपदात् पातालादिग्रहणम्। असुराणामिति कर्मणि षष्ठी। देव- प्रतिपक्षत्वादसुरान् नरकादि गमयतीत्याह— देवेति। भगवतो देवपक्षपातित्वाद् , राक्षसान्तकत्वाच्चेति भावः। शमदमदयादिसद्गुण- म्पत्तिमत्सु भगवतः प्रीतिः, तादृशाश्च देवा एवेति बोध्यम्। अर्दतेर्याच्ञार्थत्वाद् व्युत्पत्त्यन्तरमाह— अभ्युदयेति। जनैर्भक्तैरर्द्यते याच्यते अभ्युदयरूपं निःश्रेयसरूपं वा पुरुषार्थनामकं प्रयोजनमिति जनार्दनः। याचतेर्द्विकर्मकत्वाद् अभ्युदयेत्यादिकमुक्तम्। जनाः अभ्युदयादिकम् एनं भगवन्तं याचन्त इत्यर्थः। किं तदमृतम्? अत आह— वाक्यामृतमिति। वाक्यरूपममृतमित्यर्थः॥१८॥
 
 [[५०५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Tell me again in detail, O Janârdana, of Thy power and Glory, for there is no satiety for me in hearing the immortal.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+विस्तरेणेति । जायत इति जनो दृश्यवर्गस्तमन्तर्बहिश्च सर्वतोऽर्दति व्याप्नोतीति जनार्दनस्तस्य संबुद्धिर्हे जनार्दन सर्वव्यापिन् । आत्मनः परमात्मनस्तवेश्वरस्य योगं मायाकृतमैश्वर्यविशेषं विभूतिं च भूयः पुनरपि विस्तरेण नामरूपादिभेदैर्विशेषेण कथय । ननु ऽअक्षरं ब्रह्म परमम्ऽ इति, ऽअहं क्रतुरहं यज्ञःऽ इति, ऽमहर्षयः सप्त पूर्वेऽ इत्यष्टमे नवमे दशमे च समासव्यासाभ्यां विभूतिरुक्ता, पिष्टपेषणन्यायेन पुनरुक्त्या किं साध्यमित्यतं आह—तृप्तिरिति । हि यस्मात्कारणात्तय परमेश्वरस्य वागमृतं शृण्वतः श्रोत्राभ्यां पिबतो मे तृप्तिर्नास्ति तस्मात्पुनः कथय । अत्रायमभिप्रायः-अष्टमे अध्यात्मादिभेदभिन्नं सर्वं ब्रह्मेत्युपास्वेत्युक्तं तत्र सर्वात्मनि नामरूपजात्यादिभेदवासनादोषदूषितान्तःकरणस्य मूढबुद्धेर्भेदबुद्धिं विना अभेदबुद्ध्यनुदयादुपास्तिर्न संभवति नवमेऽप्यहं क्रतुरिति सार्वात्म्यमेव प्रतिपादितं तत्रापि च मनो विशेषालम्बनाभाबान्न प्रविशति । दशमेऽपि सामान्येनैवोक्तं न तत्रापि मनसो विशेषाआल-. म्बनं दृश्यते ततो मूढबुद्धेस्तदुपास्तौ बुद्धिस्थैर्याय विभूतिविशेषो विस्तरेण वक्तव्य इति ।  
+स्वयं सर्वज्ञोऽप्यर्जुनप्रश्नवाक्येन मूढबुद्धेः प्रज्ञामान्यमुद्दिश्य परितपन्निव दयया मन्दप्रज्ञाननुग्रहीतुमिदं श्रीभगवानुवाच —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+विस्तरेणेति । हे जनार्दन ! हि यस्मात् सप्तमनवमाध्याययोरुक्तमपि त्वन्मुखारविन्दनिःसृतममृतोपमं वचः शृण्वतो मम तृप्तिः अलंबुद्धिः नास्ति । तस्मादात्मनः तव योगं सर्वज्ञत्वादिरूपमैश्वर्यं विभूतिं वैभवं च भूयः पुनरपि कथय ।  
+अर्जुनेनैवं प्रार्थितो भगवान् तदनुरोधेन प्रतिवचनमुवाच —
 </details>
 </details>
 
@@ -151,6 +174,11 @@ mouth; na asti, there is no; trptih, satiety; me, in me.
 गमयति। **स ह्यासीदि**ति। भूतः। अनादितः सत्तावानित्यर्थः। स नासीन्न स
 जन्मवान्सोऽर्दयतीति जनार्दनः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thy power and glory, O Janardana, repeatedly tell me in detail; for, to me hearing Thy Amrita-like (speech) there is no satiety.
+</details>
 </details>
 
 </div>
@@ -166,6 +194,22 @@ mouth; na asti, there is no; trptih, satiety; me, in me.
 <details><summary>शङ्करनारायणः</summary>
 
 10.18 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+विस्तरेणात्मनो योगं विभूतिं च जनार्दन ।  
+भूयः कथय तृप्तिर्हि शृण्वतो नास्ति मेऽमृतम् ॥ १८ ॥
+
+हे भगवन् सर्वज्ञत्वादिगुणैकाश्रय तथा महायोगिन्  
+अनन्यसाधारणसमाध्येकनिष्ठ त्वाम् एवंरूपं कथं केन  
+प्रकारेण अहं परिचिन्तयन् अनुस्मरन् विद्यां विजानीयाम् । केषु केषु च  
+भावेषु पदार्थेषु मया चिन्त्योऽसि ध्यातव्योऽसि । अतः  
+प्रागुक्तमैश्वर्यं समाधिं विभूतिं च इत्थं  
+जगदाभासलक्षणां स्वैर्श्वर्यविजृम्भां विस्तरेण वैतत्येन  
+मह्यं भूयः बहुतरं कथय आदिश । यस्मादेतत्  
+स्वरूपप्रतिपादनलक्षणम् अमृतं सुधारसं शृण्वतो मे  
+श्रवणाभ्यां पिवतः तृप्तिः सन्तोषो नास्ति ॥ १७ ॥ १८ ॥
 </details>
 </details>
 
@@ -249,6 +293,22 @@ nectar.Commentary The Lord is called Janardana because all pray to Him for world
 and sovereignty (Aisvarya) and the various things to be meditated upon.
 Tell me again though You have described earlier in the seventh and the ninth chapters succinctly for there is no satiety in hearing Thy ambrosial speech or nectarlike conversation. However much of it I hear;
 I am not satisfied surely it is nectar of immortality for me.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O Janārdana, tell me once more in detail about Your powers and glories; for I am not satiated by listening to Your nectar-like words.
+</details>
+
+<details><summary>Telang</summary>
+
+Again, O Ganârdana! do you yourself declare your powers and emanations; because hearing this nectar, I (still) feel no satiety. [^telang_10_p2_n1] [^telang_10_p2_n2] [^telang_10_p2_n3]
+
+[^telang_10_p2_n1]: Ânandagiri calls Asita father of Devala. See also Davids' Buddhism, p. 185; Müller's Anc. Sansk. Lit., p. 463.
+
+[^telang_10_p2_n2]: Scil. in human form for the good of the gods and the destruction of demons.
+
+[^telang_10_p2_n3]: To know you fully being impossible, what special manifestation of you should we resort to for our meditations?
 </details>
 </details>
 

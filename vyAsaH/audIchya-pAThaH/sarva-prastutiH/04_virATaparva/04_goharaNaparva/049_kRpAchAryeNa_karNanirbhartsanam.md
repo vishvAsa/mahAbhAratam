@@ -29,6 +29,11 @@ title_full = "049 कृपाचार्यका कर्णको फटक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Kripa said, 'O Radheya, thy crooked heart always inclineth to war. Thou knowest not the true nature of things; nor dost thou take into account their after-consequences.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदैव तव राधेय युद्धे क्रूरतरा मतिः।  
@@ -44,6 +49,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 
 सदैवेति । अर्थानां गवादीनां प्रकृतिं प्राप्तकारणमनुबन्धं प्राप्तौ वा फलं न हि द्यूतमर्थप्राप्तेर्मुख्यं कारणं नापि ततः प्राप्तानामर्थानां परिणामे सुखकरत्वं चास्तीत्यभिसन्धिः ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नानुबन्धमवेक्षस इत्यत्र अनुबन्धं युद्धायनुकूलकालसम्बन्धम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -53,6 +63,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There are various kinds of expedients inferrable from the scriptures. Of these, a battle hath been regarded by those acquainted with the past, as the most sinful. It is only when time and place are favourable that military operations can lead to success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -68,6 +83,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 माया इति । येषां शकुन्यादीनां मायाः कपटानि बहवो बह्व्यः सन्ति तेषां दृष्ट्या युद्धं पापिष्ठं नाशकरत्वात् । न हीदानीमर्जुनो द्यूतेनेव मायामात्रेण जेतुं शक्य इति भावः । पाठान्तरे नयाः नीतयः सामाद्यास्तेषां मध्ये युद्धं पापिष्ठम् ॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नया हि बहव इत्यत्र नयाः सामदानाद्याः सन्धिविग्रहाद्याश्च । तेषां नयानां मध्ये युद्धं प्रागेव युद्धं सुपापिष्ठं अतिशयेन पापम् ।
 </details>
 </details>
 
@@ -106,6 +126,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the present instance, however, the time being unfavourable, no good results will be deprived. A display of prowess in proper time and place becometh beneficial. It is by the favourableness or otherwise (of time and place) that the opportuneness of an act is determined. Learned men can never act according to the ideas of a car-maker.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनुकूल्येन कार्याणामन्तरं संविधीयते ।  
@@ -123,6 +148,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 
 देशादेरानुकूल्येन हेतुना कार्याणां युद्धादीनामन्तरं तादर्थ्यं फलवत्त्वमिति यावत् । संविधीयते सम्यक् क्रियते । ‘अन्तरमवकाशावधिपरिधानान्तर्धिभेदतादर्थ्ये’ - इति मेदिनी । मन्त्राणामिति पाठे देशाद्यानुकूल्येन कार्यं विचार्यमित्यर्थः । तत्राभाणकमाह- भारमिति । यथा रथकारेण दिव्योऽयं मया निर्मितो रथः सुदृढाङ्गोऽनेन त्वं देवानपि सर्वथा जेष्यसीत्युक्ते तद्वचसि भारं दत्वा देशकालानुकूल्यमनपेक्ष्यैव पण्डिता न व्यवस्यन्ति योद्धुमिति शेषः । एवं त्वद्वचसि भारं दत्वा देशाद्यानुकूल्यमनवेक्ष्य कथमस्माभिर्योद्धव्यं तव तु वचनं रथकारवचनवदर्थशून्यमिति भावः । ‘सर्वानायुष्मतो भीतान् सन्त्रस्तानिव लक्षय’ इति यत्कर्णेनोक्तं तस्यैतदुत्तरम् ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भारं हि रथकारस्य इत्यत्र ऽतक्षा तु वर्धकिस्त्वष्टा रथकारश्च काष्ठकृत्ऽ इत्यमरः । रथकारस्य कर्मकारस्य भारं मनसि निहितकार्यभारम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -132,6 +162,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Considering all this, an encounter with Partha is not advisible for us. Alone he saved the Kurus (from the Gandharvas), and alone he satiated Agni.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +189,12 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 
 विचारफलमाह - परिचिन्त्येति ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एकः कुरून् इत्यत्र कुरून् दिग्विजयकाले उत्तरकुरून् ।  
+एकः संयमनीम् इत्यत्र संयमनीं यमपुरीम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -163,6 +204,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alone he led the life of a Brahmacharin for five years (on the breast of Himavat). Taking up Subhadra on his car, alone he challenged Krishna to single combat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +229,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alone he fought with Rudra who stood before him as a forester. It was in this very forest that Partha rescued Krishna while she was being taken away (by Jayadratha). It is he alone that hath, for five years, studied the science of weapons under Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +256,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alone vanquishing all foes he hath spread the fame of the Kurus. Alone that chastiser of foes vanquished in battle Chitrasena, the king of the Gandharvas and in a moment his invincible troops also.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +292,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alone he overthrew in battle the fierce Nivatakavachas and the Kalakhanchas, that were both incapable of being slain by the gods themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा निवातकवचाः कालखञ्जाश्च दानवाः।  
@@ -255,6 +316,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What, however, O Kama, hath been achieved by thee single-handed like any of the sons of Pandu, each of whom had alone subjugated many lords of earth?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +342,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even Indra himself is unfit to encounter Partha in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रोऽपि हि न पार्थेन संयुगे योद्‌धुमर्हति।  
@@ -295,6 +366,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, therefore, that desireth to fight with Arjuna should take a sedative. As to thyself, thou desirest to take out the fangs of an angry snake of virulent poison by stretching forth thy right hand and extending thy forefinger. Or, wandering alone in the forest thou desirest to ride an infuriate elephant and go to a boar without a hook in hand. Or, rubbed over with clarified butter and dressed in silken robes, thou desirest to pass through the midst of a blazing fire fed with fat and tallow and clarified butter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +417,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is there that would, binding his own hands and feet and tying a huge stone unto his neck, cross the ocean swimming with his bare arms?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समिद्धं पावकं चैव घृतमेदोवसाहुतम्।  
@@ -372,6 +453,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What manliness is there in such an act?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानं कः समुद्बद्‌ध्य कण्ठे बद्ध्वा महाशिलाम्।  
@@ -388,6 +474,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 आत्मानं कः समुद्वध्य कण्ठे बध्वा महाशिलाम्।  
 समुद्रं तरते दोर्भ्यां तत्र किं नाम पौरुषम् ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समुद्रं प्रतरन् इत्यत्र प्रतरन्निव यस्त्वं वर्तसे हे कर्ण तत्र त्वयि किं पौरुषमस्ति । न किञ्चिदपीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -397,6 +488,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Kama, he is a fool that would, without, skill in weapons and without strength, desire to fight with Partha who is so mighty and skilled in weapons? Dishonestly deceived by us and liberated from thirteen years' exile, will not the illustrious hero annihilate us? Having ignorantly come to a place where Partha lay concealed like fire hidden in a well, we have, indeed, exposed to a great danger. But irresistible though he be in battle, we should fight against him. Let, therefore, our troops, clad in mail, stand here arrayed in ranks and ready to strike.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +528,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 
 हमलोगोंने तेरह वर्षोंतक इन्हें वनमें रखकर इनके साथ कपटपूर्ण बर्ताव किया है। (अब ये प्रतिज्ञाके बन्धनसे मुक्त हो गये हैं;) अतः बन्धनसे छूटे हुए सिंहकी भाँति क्या वे हमारा नाश न कर डालेंगे? कुएँमें छिपी हुई अग्निके समान यहाँ एकान्तमें स्थित कुन्तीपुत्र अर्जुनके पास हम अज्ञानवश आ पहुँचे हैं और भारी भय एवं संकटमें पड़ गये हैं॥१८-१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अस्माभिरेव निकृत इत्यत्र निकृत्या कपटेन जितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -463,6 +564,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let Drona and Duryodhana and Bhishma and thyself and Drona's son and ourselves, all fight with the son of Pritha. Do not O Kama, act so rashly as to fight alone. If we six car-warriors be united, we can then be a match for and fight with that son of Pritha who is resolved to fight and who is as fierce as the wielder of the thunderbolt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +604,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Aided by our troops arrayed in ranks, ourselves--great bowmen--standing carefully will fight with Arjuna even as the Danavas encounter Vasava in battle.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

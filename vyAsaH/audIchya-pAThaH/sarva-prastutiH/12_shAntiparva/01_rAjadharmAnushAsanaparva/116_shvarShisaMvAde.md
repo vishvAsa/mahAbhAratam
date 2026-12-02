@@ -29,6 +29,11 @@ title_full = "116 सज्जनोंके चरित्रके विष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the following history of olden times. That history is regarded as a high precedent amongst good and wise men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (न सन्ति कुलजा यत्र सहायाः पार्थिवस्य तु।  
@@ -53,6 +58,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That history has connection with the present topic.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -86,6 +96,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I heard it in the hermitage of Rama, the son of Jamadagni, recited by many foremost of Rishis. In a certain large forest uninhabited by human beings, there lived an ascetic upon fruit and roots observing rigid vows, and with his senses under control.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यैवार्थस्य सदृशं यच्छ्रुतं मे तपोवने।  
@@ -110,6 +125,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Observant also of stringent regulations and self-restraint, of tranquil and pure soul, always attentive to Vedic recitations, and of heart cleansed by fasts, he adopted a life of goodness towards all creatures. Possessed of great intelligence, as he sat on his seat, the goodness of his behaviour having been known to all the creatures that lived in that forest, they used to approach him with affection. Fierce lions and tigers, infuriated elephants of huge size, leopards, rhinoceroses, bears, and other animals of fierce aspect, subsisting upon blood, used to come to the Rishi and address him the usual questions of polite enquiry. Indeed, all of them behaved towards him like disciples and slaves and always did unto him what was agreeable. Coming to him they addressed the usual enquiries, and then went away to their respective quarters. One domestic animal, however, lived there permanently, never leaving the Muni at any time. He was devoted to the sage and exceedingly attached to him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +241,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Weak and emaciated with fasts, he subsisted upon fruit and roots and water, and was tranquil and Of inoffensive aspect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्त्वा च ते सुखप्रश्नं सर्वे यान्ति यथागतम्।  
@@ -266,6 +291,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Lying at the feet of that high-souled Rishi as the latter sat, the dog, with a heart like that of a human being, became exceedingly attached to him in consequence of the affection with which he was treated. One day a leopard of great strength came there, subsisting upon blood. Of a cruel disposition and always filled with delight at the prospect of prey, the fierce animal looked like a second Yama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +353,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Licking the corners of his mouth With the tongue, and lashing his tail furiously, the leopard came there, hungry and thirsty, with wide open jaws, desirous of seizing the dog as his prey. Beholding that fierce beast coming, O king, the dog, in fear of his life, addressed the Muni in these words. Listen unto them, O monarch! 'O holy one, this leopard is a foe of the dogs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लेलिह्यमानस्तृषितः पुच्छास्फोटनतत्परः ।  
@@ -369,6 +404,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It wishes to slay me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +469,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O great sage, do thou act in such a way that all my fears from this animal may be dispelled through thy grace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भयं द्वीपिनः कार्यं मृत्युतस्ते कथंचन।  
@@ -461,6 +506,13 @@ _मुनिने कहा—_ बेटा! अपने लिये मृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, without doubt thou art possessed of omniscience.' Acquainted with the thoughts of all creatures, the sage felt that the dog had ample cause for fear. Possessed of the six attributes and capable of reading the voices of all animals, the sage said the following words.'
+
+"The sage said, 'Thou shalt have no fear of death from leopards any longer. Let thy natural form disappear and be thou a leopard, O son!' At these words, the dog was transformed into a leopard with skin bright as gold. With stripes on his body and with large teeth, thenceforth he began to live in that forest fearlessly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः श्वा द्वीपितां नीतो जाम्बूनदनिभाकृतिः।  
@@ -486,6 +538,11 @@ _मुनिने कहा—_ बेटा! अपने लिये मृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, the leopard, seeing before him an animal of his own species, immediately forsook all feelings of animosity towards it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +590,11 @@ _मुनिने कहा—_ बेटा! अपने लिये मृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some time after, there came into the hermitage a fierce and hungry tiger with open mouth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याघ्रं दृष्ट्वा क्षुधाभुग्नं दंष्ट्रिणं वनगोचरम्।  
@@ -557,6 +619,11 @@ _मुनिने कहा—_ बेटा! अपने लिये मृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Licking the corners of his mouth with the tongue, and eagerly desirous of drinking blood, that tiger began to approach towards the animal that had been transformed into a leopard. Beholding the hungry tiger of terrible teeth approach that forest, the (transformed) leopard sought the Rishi's protection for saving his life. The sage, who showed great affection for the leopard in consequence of the latter's living in the same place with him, forthwith transformed his leopard into a tiger powerful for all foes. The tiger seeing a beast of his own species did him no injury, O king. The dog, having in course of time been transformed into a powerful tiger subsisting upon flesh and blood, abstained from his former food which had consisted of fruit and roots. Indeed, from that time, O monarch, the transformed tiger lived, subsisting upon the other animals of the forest, like a true king of beasts.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

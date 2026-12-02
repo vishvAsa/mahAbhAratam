@@ -42,6 +42,11 @@ title = "10 न द्वेष्ट्यकुशलम्"
 'having all doubts shattered' - he alone becomes a renouncer of
 attachment to work and the fruits of work. He 'neither hates works productive of harmful effects,' nor 'loves others productive of worldly prosperity.' Disagreeable acts are fraught with undesirable fruits; and agreeable acts bring about desirable results such as heaven, sons, cows, food etc. On account of his renouncing all results other than the Brahman and on account of his renouncing the sense of agency, he shows neither love nor hatred for above-mentioned types of works. Here 'sinful acts having undesirable fruits' are only such acts as are inadvertently performed. For it has been taught in the Srutis that nor turning away from bad conduct is antagonistic to the production of knowledge. 'But one who has not ceased from bad conduct, who is not tranil, is not composed, is not of peaceful mind, cannot obtain Him by knowledge' (Ka. U., 1.2.24). Thus, 'the abandonment' according to the Sastras is renunciation of the sense of agency, attachment and fruits of actions, and not total relinishment of actions as such. He explains this further:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘The Renouncer, Satva-imbued, wise and quit of doubt(s), is neither vexed at evil act, nor is (he) in love with good (act).’
+</details>
 </details>
 
 </div>
@@ -285,6 +290,7 @@ says:
 एवोपादेय इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 नेति। राजसतामसत्यागिनौ निन्दितौ। यस्तु सात्त्विकत्यागी तस्य परमार्थसंन्यासज्ञाननिष्ठाप्राप्तिरनेन श्लोकेनोच्यत इत्याह —तस्येति। तन्निष्ठा आत्मज्ञाननिष्ठा। त्यागी सत्त्वसमाविष्टो मेधावी छिन्नसंशयश्च सन्नकुशलं कर्म न द्वेष्टि, कुशले कर्मणि नानुषज्जते। किं तदकुशलं कर्मेत्यत आह—काम्यमिति। कुतस्तस्याशोभनत्वम्? अत आह—शरीरेति। शरीरारम्भकत्वात् संसारकारणमित्यर्थः। कथं द्वेष्टीत्यत आह—किमनेनेत्येवमिति। अनुषङ्गं न करोतीति। अनुषङ्गप्रकारं दर्शयति—सत्त्वशुद्धीति। संसारकारणमिदमिति काम्ये न द्वेषः, मोक्षकारणमिदमिति नित्ये नापि प्रीतिस्त्यागिन इत्यर्थः। द्विष अप्रीताविति धातोः द्वेषोऽप्रीतिः। कर्तुस्त्यागिन आकाङ्क्षा- माह—कः पुनरसाविति। त्यागेनेति। उपलक्षित इति शेषः। तद्वानिति। त्यागवानित्यर्थः। कोऽसौ त्यागी? अत आह—य इति। नित्यकर्मानुष्ठायीति। नित्यकर्मानुष्ठानशील इत्यर्थः। सत्त्वेन गुणविशेषेण। कीदृशेनेत्यत आह—आत्मेति। आत्मानात्मविवेक- ज्ञानस्य हेतुना कारणभूतेन। ‘सत्त्वात् सञ्जायते ज्ञान’मित्युक्तत्वादिति भावः। नित्यकर्मानुष्ठानेन चित्ते परिशुद्धे सति सत्त्वगुणोद्रेको भवतीत्यर्थः। यद्वा चित्तशुद्धिरेव सत्त्वोत्कर्षः। अत एवेति। सत्त्वनिष्ठत्वादित्यर्थः। मेधा अस्यास्तीति मेधावी, ‘अस्मायामेधा’ इति विनिः। मेधायाः स्वरूपमाह—आत्मज्ञानेति। आत्मज्ञानमिह मेधाशब्दार्थः। छिन्नः संशयो यस्य स छिन्नसंशयः नित्यकर्म बन्धकं वा, न वेत्येवमादिरूपः संशयः। यद्वा आत्मा कर्ता वा उताकर्तेत्येवमादिरूपः। केन कृतोऽयम्? अत आह—अविद्याकृत इति। अज्ञान- जन्य इत्यर्थः। केन छिन्नः? अत आह—निश्चयेनेति। निश्चयज्ञानेनेत्यर्थः। निश्चयस्याकारमाह—आत्मेति। आत्मस्वरूपेणावस्थानम् आत्मज्ञाननिष्ठेति यावत्। एवकारार्थमाह— नान्यत्किञ्चिदिति। अन्यन्नित्यकर्मानुष्ठानादिकमित्यर्थः। 
@@ -294,6 +300,23 @@ says:
 फलितार्थमाह— य इति। यः कर्मण्यधिकृतोऽज्ञः पुरुषः स पूर्वोक्तप्रकारेण कर्मयोगमनुष्ठाय, तेन क्रमात् संस्कृतात्मा शुद्ध- चित्तःसन् जन्मजरामरणादिविक्रियारहितत्वेन हेतुना निष्क्रियमात्मानं प्रत्यञ्चमेवात्मत्वेन संबुद्धो जानन् सन् सर्वकर्माणि मनसा संन्यस्य, किञ्चिदपि कर्म स्वयं नैव कुर्वन्नन्यैरपि न कारयन् तूष्णीमासीनःसन् , नैष्कर्म्यलक्षणां परमार्थसंन्यासस्वरूपां ज्ञाननिष्ठाम् अश्नुते प्राप्नोति इत्येतत् पूर्वश्लोकोक्तकर्मयोगस्य प्रयोजनम् अनेन श्लोकेनोक्तम्। पूर्वश्लोकोक्तो यः सात्त्विकत्यागः स एव कर्मयोगः। यः पूर्वं ‘संन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ’ इत्यादिनोक्तः, तस्य च कर्मयोगस्य चित्तशुद्धिज्ञानप्राप्तिद्वारा मोक्षः फलमिति तत्रै- वोक्तम्। तदेव फलमिह साक्षादनेन श्लोकेनोक्तम्। किमिति? त्यागात् सत्त्वसमावेशः, सत्त्वसमावेशादात्मज्ञानम् , तस्माच्च संशय- निरासः, ततो नित्यकाम्यकर्मप्रीतिद्वेषाभावपूर्वकात्मज्ञाननिष्ठेति। एवं कर्मयोगिनः क्रमेण ज्ञाननिष्ठाप्राप्तौ सत्यां ज्ञाननिष्ठस्य यत् फलं पूर्वमुक्तम्— गुणातीतत्वं विदेहकैवल्यं च, तदुभयमस्य भवतीति। कर्मयोगिनः फलं ज्ञाननिष्ठाप्राप्तिद्वारा मोक्ष एवेति कृत्वा ज्ञाननिष्ठैव कर्मयोगस्य फलम्। तच्चेह प्रतिपादितमिति भावः॥१०॥
 
 [[८५९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He hates not evil action, nor is he attached to a good one,—he who has abandoned, pervaded by Sattva and possessed of wisdom, his doubts cut asunder.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+न द्वेष्टीति । सात्विकत्यागनिष्ठया भक्त्याऽनेकजन्मभिः समाराधितपरमेश्वरप्रसादसंपन्नस्त्यागी सात्विकत्यागनिष्ठः पुरुषः सत्त्वसमाविष्टः सत्वं रजस्तमस्तत्कार्यविनिर्मुक्त आत्मानात्मस्वरूपनिर्धारणसमर्थोऽन्तःकरणपरिपाकविशेषस्तेन समाविष्टः सम्यग्विबोर्देर्: स एव मेधावी ब्रह्मविद्गुरुः सकृदुपदेशमात्रेण ब्रह्मैवाहमिति संप्राप्तात्मतत्त्वविज्ञानस्तत एव छिन्नसंशयः छिन्नः स्वस्य कूटस्थासङ्गचिदात्मत्वविज्ञानेन विच्छिन्नः संशयः संचितागामिवर्तमानकर्मभिर्मम लेपोऽस्ति वा न वा, कर्तृत्वभोक्तृत्वादिलक्षणः संसार आत्मनो वाऽनात्मनो वा, मोक्षकारणं योगो वाप्युपास्तिर्वा कर्म वा ज्ञानं वा तन्निष्ठा वा, मोक्षः सालोक्यादिर्वा निर्विशेषात्मनावस्थानलक्षणो वाऽन्यो वा, इत्येवमादिर्यस्य स च्छिन्नसंशयः, ततः एवाकुशलं न लभ्यते कुशलं निःश्रेयसं येन तदकुशलं शरीरारम्भकत्वेनेदं संसारलक्षणं बन्धकमिति काम्यं कर्म च नरकहेतुत्वेनेदं दुःखकारणमिति निषिद्धमपि किमनेनेति न द्वेष्टि द्वेषोऽप्रीतिस्तामत्र न करोति । तमःकृतमोहाभावाद्विदं दुष्टं बन्धकं न कर्तव्यमिति बुद्धिं न करोतीत्यर्थः । कुशले कुशलसाधने यज्ञदानादौ कर्मणि नित्ये मोक्षकारणमिति नानुषजते । अनुषङ्गः प्रीतिस्तां न करोतीति मुक्तस्य मोक्षेच्छाऽसंभवे साधनापेक्षाभावात्तत्र कर्तव्यत्वबुद्धिं न करोति । किंतु ‘दोषबुद्ध्योभयातीतो निषेधान्न निवर्तते । गुणबुद्ध्या च विहितं न करोति यथार्भकः ॥ ’ इति न्यायेन कुशलमकुशलं च कर्म सर्वं संन्यस्य ब्रह्मात्मना तिष्ठतीत्यर्थः । एतेन सर्वकर्मफलकामनात्यागपूर्वकमीश्वरार्पणबुद्ध्या सम्यगनुष्ठितैरेव यज्ञदानादिभिः सत्त्वशुद्धिः । शुद्धसत्त्वस्यैव सम्यग्ज्ञानं ब्रह्मात्मैकत्वविषयकमप्रतिबद्धसम्यग्ज्ञानवत एव संशयादिविच्छित्तिः सर्वकर्मसंन्यासः सन्निष्ठा च सिध्यतीति बोधितं भवति । ततो ज्ञानकर्मणोः साध्यसाधनभाव इति सिद्धम् । यत्सर्वस्यापि गीताशास्त्रस्य सर्वस्यापि च वेदस्य तात्पर्यं तच्चाप्याविष्कृतं भवतीति वेदितव्यमित्यर्थः ।  
+इदानीं नित्यनैमित्तिककर्मानुष्ठानेष्वधिकृतो देहात्मबुद्धिः पुरुषस्तस्याशेषकर्मपरित्यागस्याशक्यत्वात्कर्मफलत्यागेन कर्मानुष्ठान एवाधिकारो नतु कर्मत्याग इति प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न द्वेष्टीति । मेधया ब्रह्मात्मैक्यज्ञानलक्षणया प्रज्ञया युतत्वान्मेधावी ब्रह्मात्मैक्यज्ञानहेतुना सत्त्वेन समाविष्टो भूत्वा ब्रह्मात्मैक्यानुसंधानजनितनिश्चयज्ञानेन च्छिन्नसंशयः सन् शरीरारम्भकत्वेन संसारकारणमकुशलमशोभनं काम्यं कर्म न द्वेष्टि, कुशले नित्यकर्मणि चित्तशुद्धिगम्यज्ञानद्वारा मोक्षसाधनमिति नानुषज्यते प्रीतिं न करोति, स एव त्यागी जीवन्मुक्त उच्यते । यत्र परकृतपरिभवादि महत् दुःखमपि सोढ्वा स्वर्गादिसुखप्रीतिस्त्यज्यते तत्र तात्कालिकसुखदुःखसहनं कियदिदि भावः ।  
+एवमीश्वराराधनलक्षणनिष्कामकर्मानुष्ठानजनितविशुद्धान्तःकरणो जन्मादिषड्भावविकाररहितमात्मानं परमात्माभेदेन ज्ञात्वा सर्वकर्माणि मनसा संन्यस्य पुनः नैव कुर्वन्न कारयन्नैष्कर्म्यलक्षणां ब्रह्मात्मनिष्ठामर्हतीत्युक्त्वा देहाभिमानिनो ऽबाधितकर्त्रादिज्ञानवतः सकलकर्मसंन्यासस्याशोभनत्वात् कर्मफलसङ्गत्त्यागपूर्वकं कर्मानुष्ठान एवाधिकारः नान्यत्रेति प्रतिपादयति—
 </details>
 </details>
 
@@ -310,6 +333,11 @@ says:
 <details><summary>जयतीर्थः</summary>
 
 ॥18.10॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+He is not averse to the duty that is not agreeable at the time; he does not give his heart to the fruits of past merit; imbued with Satva quality, with intuition of Truth and with doubts cut away, the relinquisher truly does he become.
 </details>
 </details>
 
@@ -422,6 +450,16 @@ Sanchita and Agami) affect me Does this Samsara whose nature is the feelings I d
 (improbability) and Viparitabhavana (perversion); and by the practice of the four means and service of the Guru (who is versed in the scriptures and established in Brahman) and hearing the truths from him.Such a Medhavi will not think that prohibited actions which bind an ignorant man will be unfavourable to him. He will never think that they will bind him if he has to perform them; because he is above good and evil; virtue and vice; right and wrong. He has no idea of agency (Kartritva Abhimana)
 he feels that he is a Kritakritya; one who has accomplished all actions.This does not mean that he will do wrong actions. As his will is one with the cosmic will; whatever action he performs will be in accordance with the scriptures. He will never deviate even a fraction of an inch from the rules of the scriptures. The Lord alone works through his mind and senses as he has no individual will.RagaDvesha (likes and dislikes) are the motives that induce a worldly man to actions. As they are absent in a sage or a Medhavi; he can renounce the fruits of all actions and actions as well.As the ocean remains calm amidst stormy waves; even so a Sattvic man remains calm amidst adverse or stormy conditions of life. He recognises that the happenings of life are inevitable. He acts in a variety of ways but is not disturbed as he has a balanced and disciplined mind.There must be no hatred for unpleasant or disagreeable action that brings physical suffering; danger or unlucky results or untoward conseences; when it is the work that should be done.
 You will have to accept such work also with a willing heart and work with hear and soul. You must have a profound and comprehensive understanding of its need and meaning also. Arjuna failed to understand in the beginning the deep significance and need of the work given by the Lord. He brought in his own foolish philosophy. He failed to do his bounden duty because; due to ignorance; he thought it was an unpleasant or disagreeable action to kill people but in the end when his eyes were opened by the valuable teachings of the Lord; he understood the need and the meaning of the work although it appeared to him as disagreeable and unpleasant in the beginning; and said My illusion is destroyed. I have gained knowledge through Thy grace; O Krishna. I am firm; my doubts are gone. I will act according to Thy instructions.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The relinquisher endued with Sattva and a steady understanding, having his doubts resolved, neither hates disagreeable work nor is attached to agreeable work.
+</details>
+
+<details><summary>Telang</summary>
+
+He who is possessed of abandonment, being full of goodness, and talented, and having, his doubts destroyed, is not averse from unpleasant actions, is not attached to pleasant (ones).
 </details>
 </details>
 

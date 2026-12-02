@@ -29,6 +29,11 @@ title_full = "097 द्रोणाचार्य और धृष्टद्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'When that fierce battle, causing the hair to stand on end, commenced, the Pandavas rushed against the Kauravas who had been divided into three bodies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तस्मिन् प्रवृत्ते तु संग्रामे लोमहर्षणे।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhimasena rushed against the mighty-armed Jalasandha, and Yudhishthira, at the head of his troops rushed, in that battle, against Kritavarman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलसंधं महाबाहुं भीमसेनोऽभ्यवर्तत ।  
@@ -74,6 +84,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Dhrishtadyumna, O king, scattering the shafts, like the sun shooting his rays, rushed against Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किरंस्तु शरवर्षाणि रोचमान इवांशुमान्।  
@@ -93,6 +108,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then commenced that battle between all the bowmen, eager for the encounter, of the Kurus and the Pandavas, excited with wrath.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +136,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And during the progress of that terrible carnage, when all the warriors were battling with one another fearlessly the mighty Drona fought with the mighty prince of the Panchalas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संक्षये तु तथाभूते वर्तमाने महाभये।  
@@ -138,6 +163,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the clouds of arrows he shot in that encounter filled all spectators with wonder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्डरीकवनानीव विध्वस्तानि समन्ततः ।  
@@ -157,6 +187,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Drona and the prince of the Panchalas, cutting off the heads of men by thousands, scattered them on the field of battle, making the latter resemble a forest of lotuses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +233,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In every division, were soon strewn on the ground robes and ornaments and weapons, and standards and coats of mail. And golden coats of mail, dyed with blood, looked like clouds charged with lightning.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुञ्जराश्वनरानन्ये पातयन्ति स्म पत्रिभिः।  
@@ -222,6 +262,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Other mighty car-warriors, drawing their large bows measuring full six cubits long, felled with their shafts, elephants and steeds and men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +308,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In that dreadful encounter of arms between brave and high-souled warriors, swords and shields, bows and heads and coats of mail were seen lying scattered about. Innumerable headless trunks wore seen to rise up, O king, in the midst of that fierce battle. And vultures and Kankas and jackals and swarms of other carnivorous animals, O sire, were seen there, eating the flesh of fallen men and steeds and elephants, of drinking their blood, or dragging them by the hair, or licking or pecking, O king, at their marrow, or dragging their bodies and severed limbs, or rolling their heads on the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृध्राः कङ्का बकाः श्येना वायसा जम्बुकास्तथा।  
@@ -283,6 +333,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Warriors, skilled in battle, accomplished in weapons, and firmly resolved in fight, struggled vigorously in the combat, solicitous only of fame.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्षयन्तश्च मांसानि पिबन्तश्चापि शोणितम्।  
@@ -302,6 +357,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many were the combatants that careered over the field, performing the diverse evolutions, of swordsmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +404,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With sabres and darts and lances and spears and axes, with maces and spiked clubs and other kinds of weapons, and with even bare arms, men who had entered the arena of battle, filled with rage, slew one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +460,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And car-warriors fought with car-warriors, and horsemen with horsemen, and elephants with foremost of elephants, and foot-soldiers with foot-soldiers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीबा इवान्ये चोन्मत्ता रङ्गेष्विव च वारणाः।  
@@ -441,6 +511,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And many infuriated elephants, as if perfectly mad, uttered loud shrieks and slew one another, after the manner they do in sporting arenas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हयाः साध्वशोभन्त मिश्रिता वातरंहसः।  
@@ -481,6 +556,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"During the progress, O king, of that battle in which the combatants fought without any regard for one another, Dhrishtadyumna caused his own steeds to be mixed up with those of Drona. Those steeds endued with the speed of the wind, that were white as pigeons and red as blood, thus mixed with one another in battle, looked exceedingly beautiful. Indeed, they looked resplendent like clouds charged with lightning.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नस्तु सम्प्रेक्ष्य द्रोणमभ्याशमागतम् ।  
@@ -507,6 +587,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that slayer of hostile heroes, viz., heroic Dhrishtadyumna, the son of Prishata, beholding Drona, O Bharata, arrived so near, cast off his bow and took up his sword and shield, for achieving a difficult feat. Seizing the shaft of Drona's car, he entered into it. And he stayed sometimes on the middle of the yoke, and sometimes on its joints and sometimes behind the steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिकीर्षुर्दुष्करं कर्म पार्षतः परवीरहा।  
@@ -526,6 +611,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while he was moving, armed with swords, quickly upon the backs of those red steeds of Drona, the latter could not detect an opportunity for striking him. All this seemed wonderful to us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -557,6 +647,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, like the sweep of a hawk in the woods from desire of food, seemed that sally of Dhrishtadyumna from his own car for the destruction of Drona.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +693,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Drona cut off, with a hundred arrows, the shield, decked with a hundred moons, of Drupada's son, and then his sword, with ten others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शरशतेनास्य शतचन्द्रं समाक्षिपत्।  
@@ -623,6 +723,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And mighty Drona then, with four and sixty arrows, slew the steeds of his antagonist. And with a couple of broad-headed shafts he cut off the latter's standard and umbrella also, and then slew both his Parshni charioteers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +755,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then with great speed drawing his bow-string to his ear, he shot at him a fatal shaft, like the wielder of the thunder hurling the thunder (at a foe).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथास्मै त्वरितो बाणमपरं जीवितान्तकम्।  
@@ -669,6 +779,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But soon Satyaki, with four and ten sharp shafts, cut off that fatal arrow of Drona. And thus the Vrishni hero, O sire, rescued Dhrishtadyumna, who had been seized by that lion among men, the foremost of preceptors, like a deer seized by the king of the forests.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +805,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even thus did that bull amongst the Sinis, the prince of the Panchalas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहेनेव मृगं ग्रस्तं नरसिंहेन मारिष।  
@@ -709,6 +829,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Satyaki to rescue the prince of the Panchalas in the dreadful battle, Drona quickly shot at him six and twenty arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +861,11 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The grandson of Sini then, in return, pierced Drona in the centre of the chest with six and twenty arrows, while the latter was engaged in devouring the Srinjayas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणं शिनेः पौत्रो ग्रसन्तमपि सृञ्जयान्।  
@@ -755,6 +885,13 @@ _संजय कहते हैं—_ राजन्! उस रोमां
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all the Panchala car-warriors, desirous of victory upon the Satwata hero, proceeding against Drona, quickly withdrew Dhrishtadyumna from the battle.'" [^g7_7_96_2_n1]
+
+[^g7_7_96_2_n1]: The words tatsainyanyabhyapujayan seem to be unmeaning in this connection. The Bengali translators, unable to do anything with them, have left them out.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

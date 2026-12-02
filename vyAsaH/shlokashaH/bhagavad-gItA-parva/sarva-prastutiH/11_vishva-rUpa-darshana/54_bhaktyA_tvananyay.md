@@ -44,6 +44,11 @@ title = "54 भक्त्या त्वनन्यया"
 'This Self cannot be obtained by instruction, nor by intellect nor by much hearing. Whomsoever He chooses, by him alone is He obtained. To such a one He reveals His own form' (Ka. U., 2.2.23) and (Mun. U.,
 3.2.3).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+By Bhakti alone, Arjuna!—exclusive—am I possible to be thus—in essence—seen and known and penetrable, Parantapa!.
+</details>
 </details>
 
 </div>
@@ -138,6 +143,7 @@ is being stated by summing it up so that it may be practised:
 सूचयति।
 </details>
 
+
 <details><summary>रामरायः - ५४</summary>
 
 भक्त्येति। हे परन्तप! अर्जुन! एवंविधोऽहं ज्ञातुं द्रष्टुं तत्त्वेन प्रवेष्टुं च, ज्ञातुं तत्त्वेन द्रष्टुं प्रवेष्टुं चेति वा, तत्त्वेन ज्ञातुं द्रष्टुं प्रवेष्टुं चेति वा। अनन्यया भगवदेकपरयेत्यर्थः। भगवद्भक्तानां भगवदनुग्रहाद् भगवद्विश्वरूपपरिज्ञानदर्शने मोक्षश्च इत्येते भवन्ति। न तु वैदिकास्तपस्विनो दातारः सोमयाजिनो वा मद्रूपज्ञानादौ प्रभवन्तीति परमार्थः। तत्त्वेनेति। यथावदित्यर्थः। 
@@ -145,6 +151,23 @@ is being stated by summing it up so that it may be practised:
 [[५५०]]
 
 ननु केऽमी भक्ताः? कीदृशममीभिर्दृश्यं विश्वरूपमिति चेत्? उच्यते— ईश्वरं परोक्षत्वेन ये प्रपद्यन्ते, आत्मत्वेन प्रपद्यन्ते ये, ते च द्विविधा अपि भक्ता इहोच्यन्ते। तत्रात्मतत्त्वविदो ‘मायिकमिदं विश्वरूप’मिति विलासार्थं तत् पश्यन्ति। परोक्षेश्वरज्ञास्तु विश्वरूपमत्यद्भुतं भगवत इति साभिलाषमत्यादरेण पश्यन्तीति विवेकः॥ ५४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But by undistracted devotion can I, of this Form, be known and seen in reality, and entered into, O harasser of thy foes.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+भक्त्येति । तुशब्दोऽन्यस्यासाधनत्वनिर्धारणार्थः । ऽसर्वं खल्विदं ब्रह्मऽ इत्यादिशास्त्रार्थोपदेशजन्यज्ञानसमुत्पन्नयाऽनन्यया श्रुतं दृष्टं स्पृष्टं मतं विज्ञातं च सर्वं ब्रह्मैवेति सर्वस्य स्वस्य च ब्रह्ममात्रत्वावगाहिन्या प्रत्ययान्तरशून्यया भक्त्या त्वनुसंधानेनैव एवंरूपो विश्वात्मकोऽहं परमात्मा सम्यगाराधितः सन् तत्त्वेन यथार्थस्वरूपेण इदमेव परमार्थं वस्त्विति ज्ञातुं निश्चेतुं, द्रष्टुमिदमेवाहमिति स्वात्मना साक्षात्कर्तुमपि, प्रवेष्टुं च विदेहीभूय मदात्मनाऽवस्थातुमपि च शक्योऽस्मि । निर्विशेषब्रह्मात्मना ज्ञानस्य विषयो भवामीत्यर्थः । अत्रायमभिप्रायः-मुमुक्षोर्मुख्याधिकारिणश्चित्तशुद्धये सविशेषविश्वरूपस्य ब्रह्मण उपास्तौ श्रद्धाभक्तिभ्यामजस्रं ब्रह्मैवेदं सर्वमिति कृतायां तया भेदप्रत्ययनाशात्परिशुद्धात्मनो निर्विशेषं परं ब्रह्म ज्ञातुं साक्षात्कर्तुं तदात्मनावस्थानलक्षणां विदेहमुक्तिं च प्राप्तुमपि त्वयमेव विषयो भवतीति ।  
+इत्येवं भक्तेर्ब्रह्मप्राप्तौ कारणत्वमुक्त्वाऽधुना वक्ष्यमाणसाधनपञ्चकसंपत्त्या यो मां भजति तस्यैव चित्तप्रसादः सम्यग्ज्ञानं मोक्षश्च सिध्यतीति सूचयन्नध्यायमुपसंहरति --
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+भक्त्येति । हे अर्जुन ! भक्तिर्भजनम्, तया ऽहमेवंविधो विश्वरूपधरः परमात्मा वासुदेवो निष्कामकर्मानुष्ठानजनितचित्तशुद्ध्युत्तरकालभाव्यवेदान्तविचाराज्ज्ञातुं तदर्थमनननिदिध्यासनतो द्रष्टुं साक्षात्कर्तुं तत्त्वेन तत्त्वतः प्रवेष्टुं च स्वाविद्याकलनामुन्मूल्य स्वविद्यासर्वोत्कृष्टफलं कैवल्यं प्रतिपत्तुं शक्यः । किं जीवपरयोर्भेदरूपया मत्तस्त्वमुत्कृष्टः सेव्यत्वात्त्वत्तो ऽहमपकृष्टः सेवकत्वादित्येवम्भावापन्नया भक्त्या ज्ञातुं द्रष्टुं प्रवेष्टुं च शक्यो ऽसीति तत्राह— अनन्ययेति । वासुदेवो ऽहमहमेव वासुदेव इत्यपृथग्भूतया मद्विज्ञानकबलितसेव्यसेवकभावया ऽनन्यभक्त्या प्रतिपत्तुं योग्य इत्यर्थः । तुशब्दः सर्वकर्मसंन्यास लक्षणमन्निष्ठाद्योतकः । परः सेव्यसेवकभावः, तमनन्यभक्त्या तपतीति हे परंतपेति संबुद्धिरुचितेति भावः ।  
+गीताशास्त्रार्थसर्वस्वं समुच्चित्य कथयति—
 </details>
 </details>
 
@@ -162,6 +185,11 @@ is being stated by summing it up so that it may be practised:
 
 ॥11.54॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But by Bhakti (devotion) unaided and withdrawn from all other things, I as such can be, O Arjuna, truly known and seen and reached, O Parantapa.
+</details>
 </details>
 
 </div>
@@ -171,12 +199,31 @@ is being stated by summing it up so that it may be practised:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥11.54 -- 11.55॥ भक्त्येति। मत्कर्मेति। अविद्यमानान्यज्ञेयरमणीया येषां भक्तिः परिस्फुरति तेषां \[ ज्ञानवान् \] मां प्रपद्यते +++(; N omit मां प्रपद्यते)+++। वासुदेवः सर्वम् +++(Gita VII; 19 )+++ इत्यादिपूर्वाभिहितोपदेशचमत्कारात् विश्वात्मकं वासुदेवतत्त्वम् अयत्नत एव बोधपदवीमवतरति इति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 11.54 See comment under 11.55
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+भक्त्या त्वनन्यया शक्यो ह्यहमेवंविधोऽर्जुन ।  
+ज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परन्तप ॥ ५९ ॥
+
+प्. २६३) भक्त्या मदिच्छयैव परदैवसर्गाभिजातजनसुलभया  
+परिचर्यया, तत्प्रभावादेव आविर्भूतसम्यग्ज्ञानत्वात्  
+अविद्यमानमद्व्यतिरिक्तभजनीयविषयत्वे सति अनन्यया । ज्ञातुं  
+अविसंवादिना अवगमेन बोद्धुं, तथा सम्यग्ज्ञानलक्षणेन  
+उपायेन द्रष्टुं गोचरीकर्तुं, तथा  
+तादृशोपायपरिशीलनाभ्यासातिशयात् प्रवेष्टुं आत्मतया  
+अवगाढुम् एवंविधः यथा त्वया अनुभूतः शक्योऽहम् न  
+अन्यैरुपायैः । त्वं च परस्य अस्य रूपस्य साक्षाद्दर्शनात्  
+प्रवेशपर्यन्तां परां भूमिं समधिरूढस्तेन  
+सुदुस्तरद्वैतमोहसागरादुत्तीर्णः समाश्वसिहि । कुतस्तव  
+इदानीमदृष्टपरमार्थजनोचितैर्भयादिभिर्दोषैः संबन्धः  
+इत्यर्थः ॥ ५९ ॥
 </details>
 </details>
 
@@ -257,6 +304,16 @@ is being stated by summing it up so that it may be practised:
 
 11.54 भक्त्या by devotion; तु indeed; अनन्यया singleminded; शक्यः (am)
 possible; अहम् I; एवंविधः of this form; अर्जुन O Arjuna; ज्ञातुम् to know; दृष्टुम् to see; च and; तत्त्वेन in reality; प्रवेष्टुम् to enter into; च and; परंतप O Parantapa (O scorcher of the foes).Commentary Devotion is the sole means to the realisation of the Cosmic Form.AnanyaBhakti Singleminded devotion. Onepointed unbroken devotion the devotion which does not seek any other object but the Lord alone. In this type of devotion no object other than the Lord is experienced by any of the senses. Egoism and dualism totally vanish.Of this form refers to the Cosmic Form.By singleminded devotion it is possible not only to know Me as declared in the scriptures but also to realise Me; i.e.; to attain liberation. The devotee realises that the Lord is all this and He alone is the ultimate Reality. When he gets this experience of illumination he gets merged in Him. (Cf.VIII.22X.10)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But by undivided devotion, O Arjuna, can I in this form be known and realized in truth and entered into, O scorcher of foes.
+</details>
+
+<details><summary>Telang</summary>
+
+But, O Arguna! by devotion to me exclusively, I can in this form be truly known, seen, and assimilated with, O terror of your foes!
 </details>
 </details>
 

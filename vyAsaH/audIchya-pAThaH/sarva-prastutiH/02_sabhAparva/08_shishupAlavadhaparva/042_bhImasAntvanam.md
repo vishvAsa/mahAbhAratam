@@ -60,6 +60,11 @@ _शिशुपाल बोला—_ महाबली राजा जर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sisupala said,--"That mighty king Jarasandha who desired not to fight with Krishna, saying 'He is a slave,' was worthy of my greatest esteem. Who will regard as praiseworthy the act which was done by Kesava, as also by Bhima and Arjuna, in the matter of Jarasandha's death?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशवेन कृतं कर्म जरासंधवधे तदा।  
@@ -84,6 +89,11 @@ _शिशुपाल बोला—_ महाबली राजा जर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Entering by an improper gate, disguised as a Brahmana, thus Krishna observed the strength of king Jarasandha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +120,11 @@ _शिशुपाल बोला—_ महाबली राजा जर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when that monarch offered at first unto this wretch water to wash his feet, it was then that he denied his Brahmanahood from seeming motives of virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन धर्मात्मनाऽऽत्मानं ब्रह्मण्यमविजानता ।  
@@ -131,6 +146,11 @@ _शिशुपाल बोला—_ महाबली राजा जर�
 
 स्तुतिपक्षे चतुर्थी षठ्यर्थे । दुरात्मनो लोकस्याग्रे अस्मै कृष्णाय पाद्यं दातुं नेषितं तत्स्वरूपगूहनायेति भावः ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+येन धर्मात्मना इत्यत्र दुरात्मने अस्मै दातुमिषितं पाद्यं अनेन इषितं इच्छतम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -140,6 +160,11 @@ _शिशुपाल बोला—_ महाबली राजा जर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when Jarasandha, O thou of the Kuru race, asked Krishna and Bhima and Dhananjaya to eat, it was this Krishna that refused that monarch's request.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +216,11 @@ _शिशुपाल बोला—_ महाबली राजा जर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If this one is the lord of the universe, as this fool representeth him to be, why doth he not regard himself as a Brahmana? This, however, surpriseth me greatly that though thou leadest the Pandavas away from the path of the wise, they yet regard thee as honest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं त्वाश्चर्यभूतं मे यदिमे पाण्डवास्त्वया।  
@@ -222,6 +252,11 @@ _शिशुपाल बोला—_ महाबली राजा जर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, perhaps, this is scarcely a matter of surprise in respect of those that have thee, O Bharata, womanish in disposition and bent down with age, for their counsellor in everything."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ वा नैतदाश्चर्यं येषां त्वमसि भारत।  
@@ -231,6 +266,11 @@ _शिशुपाल बोला—_ महाबली राजा जर�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अथवा भारत! स्त्रीके समान धर्मवाले (नपुंसक) और बूढ़े तुम-जैसे लोग जिनके सभी कार्योंमें पथ-प्रदर्शन करते हैं, उनका ऐसा समझना कोई आश्चर्यकी बात नहीं है॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स्त्रीसधर्मा इत्यत्र स्त्रीसधर्मा स्त्रियाः समानधर्मा स्त्रीसदृश इत्यर्थः ।
 </details>
 </details>
 
@@ -246,6 +286,11 @@ _शिशुपाल बोला—_ महाबली राजा जर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued,--Hearing these words of Sisupala, harsh both in import and sound, that foremost of mighty men, Bhimasena endued with energy became angry.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +317,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And his eyes, naturally large and expanding and like unto lotus leaves became still more extended and red as copper under the influence of that rage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा पद्मप्रतीकाशे स्वभावायतविस्तृते ।  
@@ -292,6 +342,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the assembled monarchs beheld on his forehead three lines of wrinkles like the Ganga of treble currents on the treble-peaked mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिशिखां भ्रुकुटीं चास्य ददृशुः सर्वपार्थिवाः।  
@@ -307,6 +362,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 त्रिशिखां भ्रकुटीं चास्य ददृशुः सर्वपार्थिवाः।  
 ललाटस्थां त्रिकूटस्थां गङ्गां त्रिपथगामिव॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रिशिखाम् इत्यत्र कोपादुद्धूद्धमध्यग्रन्थिरेका शिखा, प्रान्तयोर्द्वे एवं त्रिशिखामित्यर्थः ।
 </details>
 </details>
 
@@ -338,6 +398,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Bhimasena began to grind his teeth in rage, the monarchs beheld his face resembling that of Death himself, at the end of the Yuga, prepared to swallow every creature. And as the hero endued with great energy of mind was about to leap up impetuously, the mighty-armed Bhishma caught him like Mahadeva seizing Mahasena (the celestial generalissimo).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पतन्तं तु वेगेन जग्राहैनं मनस्विनम्।  
@@ -359,6 +424,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 महासेनं कार्तिकेयम् ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महासेनमिव इत्यत्र ऽकार्तिकेयो महासेनऽ इत्यभिधानात् ईश्वरः षण्मुखमिव जग्राह ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -368,6 +438,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, Bhima's wrath was soon appeased by Bhishma, the grand-sire of the Kurus, with various kinds of counsel.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +474,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 शत्रुदमन भीम भीष्मजीकी आज्ञाका उल्लंघन उसी प्रकार न कर सके, जैसे वर्षाके अन्तमें उमड़ा हुआ होनेपर भी महासागर अपनी तटभूमिसे आगे नहीं बढ़ता है॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गुरोर्भीष्मस्य ।
+
+समुद्धूत इत्यत्र वर्षासु समुद्धृतः महोदधिः घनापाये शरदि वेलामिव नातिचक्राम ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -409,6 +491,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhima, that chastiser of foes, could not disobey Bhishma's words, like the ocean that never transgresseth (even when swollen with the waters of the rainy season) its continents. But, O king, even though Bhima was angry, the brave Sisupala depending on his own manhood, did not tremble in fear. And though Bhima was leaping up impetuously every moment, Sisupala bestowed not a single thought on him, like a lion that recks not a little animal in rage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिशुपालस्तु संक्रुद्धे भीमसेने जनाधिप।  
@@ -418,6 +505,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! भीमसेनके कुपित होनेपर भी वीर शिशुपाल भयभीत नहीं हुआ। उसे अपने पुरुषार्थका पूरा भरोसा था॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न स तम् इत्यत्र सः भीमः तं शिशुपालम् ।
+
+कृष्णस्यैव विनिश्चय इत्यत्र विनिश्चयः विपरीतनिश्चयः ⮵ अयं शिशुपालः कृष्णस्यैव वध्य इति योग्यपदाध्याहारः ।
 </details>
 </details>
 
@@ -449,6 +543,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The powerful king of Chedi, beholding Bhima of terrible prowess in such rage, laughingly said,--'Release him, O Bhishma!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहसंश्चाब्रवीद् वाक्यं चेदिराजः प्रतापवान्।  
@@ -468,6 +567,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let all the monarchs behold him scorched by my prowess like an insect in fire.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +598,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of the ruler of the Chedis, Bhishma, that foremost of the Kurus and chief of all intelligent men, spoke unto Bhima these words."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

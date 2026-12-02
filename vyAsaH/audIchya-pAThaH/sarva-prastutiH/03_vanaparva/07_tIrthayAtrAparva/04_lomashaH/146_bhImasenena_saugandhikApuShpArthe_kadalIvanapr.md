@@ -29,6 +29,11 @@ title_full = "146 भीमसेनका सौगन्धिक कमल �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "There observing cleanliness, those tigers among men dwelt for six nights, in expectation of beholding Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ते पुरुषव्याघ्राः परमं शौचमास्थिताः।  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it came to pass that all of a sudden there blew a wind from the north-east and brought a celestial lotus of a thousand petals and effulgent as the sun.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -87,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Panchali saw that pure and charming lotus of unearthly fragrance, brought by the wind and left on the ground. And having obtained that excellent and beautiful lotus, that blessed one became exceedingly delighted, O king, and addressed Bhimasena in the following words, 'Behold, O Bhima, this most beautiful unearthly flower having within it the very source of fragrance. It gladdenth my heart, O represser of foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदवैक्षत पाञ्चाली दिव्यगन्धं मनोरमम्।  
@@ -116,6 +131,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This one shall be presented to Yudhishthira the just.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य दिव्यं सुरुचिरं भीम पुष्पमनुत्तमम्।  
@@ -144,6 +164,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, therefore, procure others for my satisfaction--in order that I may carry them to our hermitage in the Kamyaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +210,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, O Pritha's son, I have found grace with thee, do thou then procure others of this species in large numbers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिप्रायं तु विज्ञाय महिष्याः पुरुषर्षभः।  
@@ -225,6 +255,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I wish to carry them to our hermitage.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुक्मपृष्ठं धनुर्गृह्य शरांश्चाशीविषोपमान् ।  
@@ -257,6 +292,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said this, the blameless lady of beautiful glances approached Yudhishthira the just, taking the flower. And knowing the desire of his beloved queen that bull among men, Bhima of great strength, also set out, in order to gratify her. And intent upon fetching the flowers, he began to proceed at rapid space, facing the wind, in the direction from which the flower had come.
+
+And taking the bow inlaid with gold on the back as also arrows like unto venomous snakes, he proceeded as a lion in anger or an elephant in rut. And all beings gazed at him, holding a mighty bow and arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददृशुः सर्वभूतानि महाबाणधनुर्धरम् ।  
@@ -285,6 +327,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And neither exhaustion, nor langour, neither fear nor confusion, ever possessed the son of Pritha and the offspring of Vayu (wind). And desirous of pleasing Draupadi the mighty one, free from fear or confusion, ascended the peak depending on the strength of his arms. And that slayer of foes began to range that beautiful peak covered with trees, creepers and of black rocky base; and frequented by Kinnaras; and variegated with minerals, plants, beasts, and birds of various hues; and appearing like an upraised arm of the Earth adorned with an entire set of ornaments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +367,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that one of matchless prowess proceeded, fixing his look at the slopes of the Gandhamadana,--beautiful with flowers of every season--and revolving various thoughts in his mind and with his ears, eyes and mind rivetted to the spots resounding with the notes of male kokilas and ringing with the hum of black bees. And like an elephant in rut ranging mad in a forest that one of mighty prowess smelt the rare odour proceeding from the flowers of every season.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +412,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he was fanned by the fresh breeze of the Gandhamadana bearing the perfumes of various blossoms and cooling like unto a father's touch. On his fatigue being removed the down on his body stood on end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजिघ्रन् स महातेजाः सर्वर्तुकुसुमोद्भवम् ॥ १८ ॥  
@@ -398,6 +455,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in this state that represser of foes for the flowers began to survey all the mountain, inhabited by Yakshas and Gandharvas and celestials and Brahmarshis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स यक्षगन्धर्वसुरब्रह्मर्षिगणसेवितम् ।  
@@ -418,6 +480,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And brushed by the leaves of Saptachchada tree, besmeared with fresh red, black and white minerals, he looked as if decorated with lines of holy unguents drawn by fingers. And with clouds stretching at its sides, the mountain seemed dancing with outspread wings. And on account of the trickling waters of springs, it appeared to be decked with necklaces of pearls.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +511,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it contained romantic caverns and groves and cascades and caves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +548,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there were excellent peacocks dancing to the jingling of the bangles of the Apsaras. And its rocky surface was worn away by the end of tusks of the elephants presiding over the cardinal points. And with the waters of rivers falling down, the mountain looked as if its clothes were getting loosened. And that graceful son of the wind-god playfully and cheerfully went on, pushing away by his force countless intertwisted creepers. And stags in curiosity gazed at him, with grass in their mouths.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्सरोनूपुररवैः प्रनृत्तवरबर्हिणम् ।  
@@ -504,6 +581,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And not having experienced fear (ever before), they were unalarmed, and did not flee away. And being engaged in fulfilling the desire of his love, the youthful son of Pandu, stalwart and of splendour like unto the hue of gold; and having a body strong as a lion; and treading like a mad elephant; and possessing the force of a mad elephant; and having coppery eyes like unto those of a mad elephant;
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +663,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+and capable of checking a mad elephant began to range the romantic sides of the Gandhamadana with his beautiful eyes uplifted; and displaying as it were a novel type of beauty. And the wives of Yakshas and Gandharvas sitting invisible by the side of their husbands, stared at him, turning their faces with various motions. Intent upon gratifying Draupadi exiled unto the woods, as he was ranging the beautiful Gandhamadana, he remembered the many and various woes caused by Duryodhana. And he thought, 'Now that Arjuna sojourn in heaven and that I too have come away to procure the flowers, what will our brother Yudhishthira do at present? Surely, from affection and doubting their prowess, that foremost of men, Yudhishthira, will not let Nakula and Sahadeva come in search of us. How, again, can I obtain the flowers soon?' Thinking thus, that tiger among men proceeded in amain like unto the king of birds, his mind and sight fixed on the delightful side of the mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्तवारणताम्राक्षो मत्तवारणवारणः ।  
@@ -642,6 +729,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having for his provisions on the journey the words of Draupadi, the mighty son of Pandu, Vrikodara Bhima, endued with strength and the swiftness of the wind, with his mind and sight fixed on the blooming slopes of the mountain, proceeded speedily, making the earth tremble with his tread, even as doth a hurricane at the equinox;
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -752,6 +844,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+and frightening herds of elephants and grinding lions and tigers and deer and uprooting and smashing large trees and tearing away by force plants and creepers, like unto an elephant ascending higher and higher the summit of a mountain; and roaring fiercely even as a cloud attended with thunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वराहमृगसंघाश्च महिषाश्च वनेचराः ।  
@@ -780,6 +877,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And awakened by that mighty roaring of Bhima, tigers came out of their dens, while other rangers of the forest hid themselves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -812,6 +914,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the coursers of the skies sprang up (on their wing) in fright.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -856,6 +963,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And herds of deer hurriedly ran away. And birds left the trees (and fled). And lions forsook their dens. And the mighty lions were roused from their slumber. And the buffaloes stared. And the elephants in fright, leaving that wood, ran to more extensive forests company with their mates. And the boars and the deer and the lions and the buffaloes and the tigers and the jackals and the gavayas of the wood began to cry in herds. And the ruddy geese, and the gallinules and the ducks and the karandavas and the plavas and the parrots and the male kokilas and the herons in confusion flew in all directions, while some proud elephants urged by their mates, as also some lions and elephants in rage, flew at Bhimasena. And as they were distracted at heart through fear, these fierce animals discharging urine and dung, set up loud yells with gapping mouths.
+
+Thereupon the illustrious and graceful son of the wind-god, the mighty Pandava, depending upon the strength of his arms, began to slay one elephant with another elephant and one lion with another lion while he despatched the others with slaps. And on being struck by Bhima the lions and the tigers and the leopards, in fright gave loud cries and discharged urine and dung. And after having destroyed these the handsome son of Pandu, possessed of mighty strength, entered into the forest, making all sides resound with his shouts. And then the long-armed one saw on the slopes of the Gandhamadana a beautiful plantain tree spreading over many a yojana. And like unto a mad lion, that one of great strength proceeded amain towards that tree breaking down various plants. And that foremost of strong persons--Bhima--uprooting innumerable plantain trunks equal in height to many palm-trees (placed one above another), cast them on all sides with force. And that highly powerful one, haughty like a male lion, sent up shouts. And then he encountered countless beasts of gigantic size, and stags, and monkeys, and lions, and buffaloes, and aquatic animals. And what with the cries of these, and what with the shouts of Bhima, even the beasts and birds that were at distant parts of the wood, became all frightened. And hearing those cries of beasts and birds, myriads of aquatic fowls suddenly rose up on wetted wings.
+
+And seeing these fowls of water, that bull among the Bharatas proceeded in that direction; and saw a vast and romantic lake. And that fathomless lake was, as it were, being fanned by the golden plantain trees on the coast, shaken by the soft breezes. And immediately descending into the lake abounding in lilies and lotuses, he began to sport lustily like unto a mighty maddened elephant. Having thus sported there for a long while, he of immeasurable effulgence ascended, in order to penetrate with speed into that forest filled with trees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -947,6 +1063,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the Pandava winded with all his might his loud-blowing shell.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चनैः कदलीषण्डैर्मन्दमारुतकम्पितैः ।  
@@ -992,6 +1113,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And striking his arms with his hands, the mighty Bhima made all the points of heaven resound.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विक्रीड्य तस्मिन् सुचिरमुत्ततारामितद्युतिः ।  
@@ -1025,6 +1151,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And filled with the sounds of the shell, and with the shouts of Bhimasena, and also with the reports produced by the striking of his arms, the caves of the mountain seemed as if they were roaring.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दध्मौ च शङ्खं स्वनवत् सर्वप्राणेन पाण्डवः।  
@@ -1046,6 +1177,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hearing those loud arm-strokes, like unto the crashing of thunder, the lions that were slumbering in the caves, uttered mighty howls.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1072,6 +1208,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And being terrified by the yelling of the lions, the elephants, O Bharata, sent forth tremendous roars, which filled the mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहनादभयत्रस्तैः कुञ्जरैरपि भारत ।  
@@ -1091,6 +1232,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hearing those sounds emitted, and knowing also Bhimasena to be his brother, the ape Hanuman, the chief of monkeys, with the view of doing good to Bhima, obstructed the path leading to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1113,6 +1259,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thinking that he (Bhima) should not pass that way,(Hanuman) lay across the narrow path, beautified by plantain trees, obstructing it for the sake of the safety of Bhima. With the object that Bhima might not come by curse or defeat, by entering into the plantain wood, the ape Hanuman of huge body lay down amidst the plantain trees, being overcome with drowsiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1146,6 +1297,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he began to yawn, lashing his long tail, raised like unto the pole consecrated to Indra, and sounding like thunder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1213,6 +1369,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on all sides round, the mountains by the mouths of caves emitted those sounds in echo, like a cow lowing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लाङ्गूलास्फोटशब्दाच्च चलितः स महागिरिः।  
@@ -1255,6 +1416,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as it was being shaken by the reports produced by the lashing of the tail, the mountain with its summits tottering, began to crumble all around.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदलीवनमध्यस्थमथ पीने शिलातले ।  
@@ -1274,6 +1440,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And overcoming that roaring of mad elephants, the sounds of his tail spread over the varied slopes of the mountain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1334,6 +1505,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"On those sounds being heard the down of Bhima's body stood on end; and he began to range that plantain wood, in search of those sounds. And that one of mighty arms saw the monkey-chief in the plantain wood, on an elevated rocky base.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रस्वौष्ठं ताम्रजिह्वास्यं रक्तकर्णं चलद्‌भ्रुवम्।  
@@ -1369,6 +1545,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he was hard to be looked at even as the lightning-flash; and of coppery hue like that of the lightning-flash: and endued with the voice of the lightning-flash; and quick moving as the lightning-flash; and having his short flesh neck supported on his shoulders; and with his waist slender in consequence of the fullness of his shoulders.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केसरोत्करसम्मिश्रमशोकानामिवोत्करम् ।  
@@ -1394,6 +1575,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And his tail covered with long hair, and a little bent at the end, was raised like unto a banner. And (Bhima) saw Hanuman's head furnished with small lips, and coppery face and tongue, and red ears, and brisk eyes, and bare white incisors sharpened at the edge.' And his head was like unto the shining moon; adorned with white teeth within the mouth; and with mane scattered over, resembling a heap of asoka flowers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीप्यमानेन वपुषा स्वर्चिष्मन्तमिवानलम् ।  
@@ -1417,6 +1603,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And amidst the golden plantain trees, that one of exceeding effulgence was lying like unto a blazing fire, with his radiant body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1469,6 +1660,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that slayer of foes as casting glances with his eyes reddened with intoxication. And the intelligent Bhima saw that mighty chief of monkeys, of huge body, lying like unto the Himalaya, obstructing the path of heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं सरुजस्तेऽहं सुखसुप्तः प्रबोधितः।  
@@ -1501,6 +1697,11 @@ _हनुमान्‌जी बोले—_ भाई! मैं तो र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing him alone in that mighty forest, the undaunted athletic Bhima, of long arms, approached him with rapid strides, and uttered a loud shout like unto the thunder. And at that shout of Bhima, beasts and birds became all alarmed. The powerful Hanuman, however, opening his eyes partially looked at him (Bhima) with disregard, with eyes reddened with intoxication. And then smilingly addressing him, Hanuman said the following words, 'Ill as I am, I was sleeping sweetly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं धर्मं न जानीमस्तिर्यग्योनिमुपाश्रिताः।  
@@ -1520,6 +1721,11 @@ _हनुमान्‌जी बोले—_ भाई! मैं तो र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why hast thou awakened me? Thou shouldst show kindness to all creatures, as thou hast reason. Belonging to the animal species, we are ignorant of virtue. But being endued with reason, men show kindness towards creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1541,6 +1747,11 @@ _हनुमान्‌जी बोले—_ भाई! मैं तो र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why do then reasonable persons like thee commit themselves to acts contaminating alike body, speech, and heart, and destructive of virtue?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वं धर्मं विजानासि बुधा नोपासितास्त्वया।  
@@ -1560,6 +1771,11 @@ _हनुमान्‌जी बोले—_ भाई! मैं तो र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou knowest not what virtue is, neither hast thou taken council of the wise. And therefore it is that from ignorance, and childishness thou destroyest the lower animals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1601,6 +1817,11 @@ _हनुमान्‌जी बोले—_ भाई! मैं तो र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Say, who art thou, and what for hast thou come to the forest devoid of humanity and human beings? And, O foremost of men, tell thou also, whither thou wilt go to-day. Further it is impossible to proceed. Yonder hills are inaccessible. O hero, save the passage obtained by the practice of asceticism, there is no passage to that place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विना सिद्धगतिं वीर गतिरत्र न विद्यते।  
@@ -1620,6 +1841,11 @@ _हनुमान्‌जी बोले—_ भाई! मैं तो र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the path of the celestials; it is ever impassable by mortals. Out of kindness, O hero, do I dissuade thee. Do thou hearken unto my words. Thou canst not proceed further from this place. Therefore, O lord, do thou desist. O chief of men, to-day in very way thou art welcome to this place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1647,6 +1873,11 @@ _हनुमान्‌जी बोले—_ भाई! मैं तो र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou think it proper to accept my words, do thou then, O best of men, rest here, partaking of fruits and roots, sweet as ambrosia, and do not have thyself destroyed for naught."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

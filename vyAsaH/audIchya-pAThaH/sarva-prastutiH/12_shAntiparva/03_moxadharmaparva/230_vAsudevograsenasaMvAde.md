@@ -29,6 +29,11 @@ title_full = "230 श्रीकृष्ण और उग्रसेनका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'What man is there who is dear to all, who gladdens all persons, and who is endued with every merit and every accomplishment?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियः सर्वस्य लोकस्य सर्वसत्त्वाभिनन्दिता।  
@@ -53,6 +58,13 @@ _युधिष्ठिरने पूछा—_ पितामह! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection I shall recite to thee the words that Kesava, asked by Ugrasena, said unto him on a former occasion.'
+
+"Ugrasena said, 'All persons seem to be very solicitous of speaking of the merits of Narada. I think that celestial Rishi, must really be possessed of every kind of merit. I ask thee, tell me this, O Kesava!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +116,11 @@ _उग्रसेन बोले—_ जनार्दन! सब लोग 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'O chief of the Kukkuras, listen to me as I mention in brief those good qualities of Narada with which I am acquainted, O king! Narada is as learned in the scriptures as he is good and pious in his conduct. And yet, on account of his conduct, he never cherishes pride that makes one's blood so hot. It is for this reason that he is worshipped everywhere. Discontent, wrath, levity, and fear, these do not exist in Narada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुकुराधिप यान् मन्ये शृणु तान् मे विवक्षतः।  
@@ -124,6 +141,11 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is free from procrastination, and possessed of courage. For this he is worshipped everywhere.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चारित्रनिमित्तोऽस्याहंकारो देहतापनः ।  
@@ -143,6 +165,11 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Narada deserves the respectful worship of all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +217,13 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He never falls back from his words through desire or cupidity. For this he is worshipped everywhere. He is fully conversant with the principles that lead to the knowledge of the soul, disposed to peace, possessed of great energy, and a master of his senses. He is free from guile, and truthful in speech. For this he is worshipped with respect everywhere. He is distinguished by energy, by fame, by intelligence, by knowledge, by humility, by birth, by penances, and by years. For these he is everywhere worshipped with respect. He is of good behaviour. He dresses and houses himself well. He eats pure food. He loves all. He is pure in body and mind. He is sweet-speeched. He is free from envy and malice. For this he is everywhere worshipped with respect. He is certainly always employed in doing good to all people. No sin dwells in him. He never rejoices at other people's misfortunes.
+
+For this he is everywhere worshipped with respect. He always seeks to conquer all earthly desires by listening to Vedic recitations and attending to the Puranas. He is a great renouncer and he never disregards any one. For this he is everywhere worshipped with respect. He casts an equal eye on all; and, therefore, he has no one whom he loves and none whom he hates. He always speaks what is agreeable to the hearer. For this he is everywhere worshipped with respect. He is possessed of great learning in the scriptures. His conversation is varied and delightful. His knowledge and wisdom are great. He is free from cupidity. He is free also from deception. He is large-hearted. He has, conquered wrath and cupidity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्यात्मविधितत्त्वज्ञः क्षान्तः शक्तो जितेन्द्रियः।  
@@ -230,6 +264,11 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this he is everywhere worshipped with respect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुशीलः सुखसंवेशः सुभोजः स्वादरः शुचिः।  
@@ -269,6 +308,11 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He has never quarrelled with any one for any subject connected with profit or pleasure. All faults have been torn away by him. For this he is everywhere worshipped with respect. His devotion (to Brahma) is firm. His soul is blameless. He is well-versed in the Srutis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +360,11 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is free from cruelty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुश्रुतश्चित्रकथः पण्डितोऽलालसोऽशठः ।  
@@ -355,6 +404,11 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is beyond the influence of delusion or faults.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +456,11 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this he is worshipped everywhere with respect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाधिर्नास्य कामार्थे नात्मानं स्तौति कर्हिचित्।  
@@ -442,6 +501,13 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is unattached to all such things as are objects of attachment (for others). For all that he seems to be attached to all things. He is never long subject to the influence of any doubt. For this he is everywhere worshipped with respect. He has no yearning for objects connected with profit and pleasure. He never glorifies his own self.
+
+He is free from malice. He is mild in speech. For this he is everywhere worshipped with respect. He observes the hearts, different from one another, of all men, without blaming any of them. He is well-versed in all matters connected with the origin of things. He never disregards or shows hatred for any kind of science. He lives according to his own standard of morality. He never suffers his time to pass away fruitlessly. His soul is under his control For this he is everywhere worshipped with respect. He has toiled in subjects that deserve the application of toil. He has earned knowledge and wisdom. He is never satiated with yoga. He is always attentive and ready for exertion. He is ever heedful. For this he is everywhere worshipped with respect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासूयत्यागमं कंचित् स्वनयेनोपजीवति ।  
@@ -461,6 +527,11 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He has never to feel shame for any deficiency of his. He is very attentive. He is always engaged by others in accomplishing what is for their good. He never divulges the secrets of others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +553,11 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this he is everywhere worshipped with respect. He never yields to transports of joy on occasions of making even valuable acquisitions. He is never pained at losses. His understanding is firm and stable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापत्रपश्च युक्तश्च नियुक्तः श्रेयसे परैः।  
@@ -501,6 +577,13 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His soul is unattached to all things. For this he is everywhere worshipped with respect.
+
+Who, indeed, is there that will not love him who is thus possessed of every merit and accomplishment, who is clever in all things, who is pure in body and mind, who is entirely auspicious, who is well-versed with the course of time and its opportuneness for particular acts, and who is well-acquainted with all agreeable things?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

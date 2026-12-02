@@ -40,6 +40,11 @@ title = "43 दोषैरेतैः कुलघ्नानाम्"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+By the faults of these caste-breakers,—the authors of interminglement,—the ancient race-rules as well as the caste-rules of morality (dharma) are disregarded (and broken).
+</details>
 </details>
 
 </div>
@@ -94,9 +99,25 @@ starts from 2.10.
 स्वाभ्यूहेन कल्पयाम इति पूर्वोक्तस्यैव दृढीकरणम्।
 </details>
 
+
 <details><summary>रामरायः - ४३</summary>
 
 दोषैरिति। कुलघ्नानां वर्णसङ्करकारकैरेतैर्दोषैः शाश्वता जातिधर्माः, कुलधर्माश्च उत्साद्यन्ते नाश्यन्ते॥४३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+By these evil deeds of the destroyers of families which cause the intermingling of castes, the eternal dharmas of castes and families are subverted.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दोषैरिति । कृत्याकृत्यविचारमुत्सृज्य कामक्रोधलोभादिभिः कुलधर्मप्रवर्तकान् ये तु घ्नन्ति ते कुलघ्नास्तेषामेव वर्णसंकरकारकैरेतैरुक्तैरेव दोषैः शाश्वताः श्रुतिमूलकाः स्वर्गापवर्गप्रदाः कुलधर्मा जातिधर्माश्चकारादाश्रमधर्माश्च उत्साद्यन्ते उत्सारिता भवन्ति यतः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दोषैरिति । हे जनार्दन ! एतैः पूर्वोक्तैः वर्णसंकरकारकैः कुलघ्नानां दोषैः शाश्वता जातिधर्माः कुलधर्माश्च उत्साद्यन्ते लुप्यन्ते । उत्सन्नाः विनष्टाः कुलधर्माः जातिधर्माश्च येषां तेषाम् उत्सन्नकुलधर्माणां मनुष्याणां त्रैवर्णिकानीं नरके वासो नियतमवश्यं भवतीति वयमनुशुश्रुम श्रुतवन्त इत्यर्थः ॥ ४३, ४४ ॥ ‘ प्रायश्चित्तमकुर्वाणाः पापेषु निरता नराः । अपश्चात्तापिनः कष्टान्निरयान्यान्ति दारुणान् ॥ ’ इत्यादिवचनतः स्वबन्धुवधप्रयुक्तमहामोहपरवशो ऽर्जुनो भगवन्तमाह—
 </details>
 </details>
 
@@ -125,12 +146,18 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.35 1.44॥ निहत्येत्यादि। आततायिनां हनने पापमेव कर्तृ। अतोऽयमर्थः पापेन तावदेतेऽस्मच्छत्रवो हताः परतन्त्रीकृताः। तांश्च निहत्यास्मानपि पापमाश्रयेत् +++(S omits पापम्)+++। पापमत्र लोभादिवशात् +++(S लोभवशात्)+++ कुलक्षयादिदोषादर्शनम् +++(S दोषदर्शनम्)+++। अत एव कुलादिधर्माणामुपक्षेपं +++(K कुलक्षयादि N क्षेपकम्)+++ करोति स्वजनं हि कथमित्यादिना।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 1.35 1.44 Nihatya etc. upto anususruma. Sin alone is the agent in the act of slaying these desperadoes. Therefore here the idea is this : These ememies of ours have been slain, i.e., have been take possession of, by sin. Sin would come to us also after slaying them. Sin in this context is the disregard, on account of greed etc., to the injurious conseences like the ruination of the family and the like. That is why Arjuna makes a specific mention of the \[ruin of the\] family etc., and of its duties in the passage 'How by slaying my own kinsmen etc'. The act of slaying, undertaken with an individualizing idea about its result, and with a particularizing idea about the person to be slain, is a great sin. To say this very thing precisely and to indicate the intensity of his own agony, Arjuna says only to himself \[see next sloka\]:
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+उत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः ।  
+उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन ॥ ४४ ॥
 </details>
 </details>
 
@@ -190,6 +217,16 @@ ancient class traditions and family purity alike perish.
 1.43 दोषैः by evil deeds; एतैः (by) these; कुलघ्नानाम् of the family destroyers; वर्णसङ्करकारकैः causing intermingling of castes;
 उत्साद्यन्ते are destroyed; जातिधर्माः religious rites of the caste;
 कुलधर्माः family religious rites; च and; शाश्वताः eternal.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+From these sins of the destroyers of the family that lead to a mixture of castes, the long-standing traditions of the caste, the family, etc., are destroyed.
+</details>
+
+<details><summary>Telang</summary>
+
+By these transgressions of the destroyers of families, which occasion interminglings of castes, the eternal rites of castes and rites, of families are subverted.
 </details>
 </details>
 

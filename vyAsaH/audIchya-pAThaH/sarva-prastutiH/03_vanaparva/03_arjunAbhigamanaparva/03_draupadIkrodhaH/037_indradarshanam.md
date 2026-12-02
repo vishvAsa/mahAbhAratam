@@ -47,6 +47,11 @@ title_full = "037 अर्जुनका सब भाई आदिसे म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "After some time, Yudhishthira the just, remembering the command of the Muni (Vyasa) and calling unto himself that bull among men--Arjuna--possessed of great wisdom, addressed him in private. Taking hold of Arjuna's hands, with a smiling face and in gentle accents, that chastiser of foes--the virtuous Yudhishthira--apparently after reflecting for a moment, spake these words in private unto Dhananjaya, 'O Bharata, the whole science of arms dwelleth in Bhishma, and Drona, and Kripa, and Karna, and Drona's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यचित् त्वथ कालस्य धर्मराजो युधिष्ठिरः।  
@@ -94,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They fully know all sorts of Brahma and celestial and human and Vayavya weapons, together with the modes of using and warding them off.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मे द्रोणे कृपे कर्णे द्रोणपुत्रे च भारत।  
@@ -118,6 +128,11 @@ _युधिष्ठिरने कहा—_ भारत! आजकल प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of them are conciliated and honoured and gratified by Dhritarashtra's son who behaveth unto them as one should behave unto his preceptor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +165,11 @@ _युधिष्ठिरने कहा—_ भारत! आजकल प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Towards all his warriors Dhritarashtra's son behaveth with great affection; and all the chiefs honoured and gratified by him, seek his good in return.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सर्वे धृतराष्ट्रस्य पुत्रेण परिसान्त्विताः।  
@@ -165,6 +185,11 @@ _युधिष्ठिरने कहा—_ भारत! आजकल प�
 
 गुरुवत् गुरुष्विव ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गुरुवच्चैपु वर्तत इत्यत्र वर्तते दुर्योधनः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -174,6 +199,11 @@ _युधिष्ठिरने कहा—_ भारत! आजकल प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus honoured by him, they will not fail to put forth their might.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +238,11 @@ _युधिष्ठिरने कहा—_ भारत! आजकल प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole earth, besides, is now under Duryodhana's sway, with all the villages and towns, O son of Pritha, and all the seas and woods and mines! Thou alone art our sole refuge. On thee resteth a great burden. I shall, therefore, O chastiser of all foes, tell thee what thou art to do now.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तिं न हापयिष्यन्ति ते काले प्रतिपूजिताः।  
@@ -225,6 +260,13 @@ _युधिष्ठिरने कहा—_ भारत! आजकल प�
 
 शक्तिं सामर्थ्यं न हापयिष्यन्ति त्याजयिष्यन्ति अपि तु उद्दीपयिष्यन्ति ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वयि व्यपाश्रय इत्यत्र व्यपगतः इतोऽन्यः आश्रयो यस्य स तथोक्तः ।
+
+व्यपेक्षा सर्वभूतेषु इत्यत्र विशेषेण अन्येषामुपकारापेक्षा व्यपेक्षा, अन्येभ्यः विगता तद्धनाद्यपेक्षाऽपि व्यपेक्षा सैव कृपा दानं चेति स्मृतिरस्तीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -234,6 +276,11 @@ _युधिष्ठिरने कहा—_ भारत! आजकल प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have obtained a science from Krishna Dwaipayana. Used by thee, that science will expose the whole universe to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +310,11 @@ _युधिष्ठिरने कहा—_ भारत! आजकल प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O child, attentively receive thou that science from me, and in due time (by its aid) attain thou the grace of the celestials. And, O bull of the Bharata race, devote thyself to fierce asceticism. Armed with the bow and sword, and cased in mail, betake thyself to austerities and good vows, and go thou northwards, O child, without giving way to anybody.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +357,11 @@ _युधिष्ठिरने कहा—_ भारत! आजकल प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Dhananjaya, all celestial weapons are with Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रे ह्यस्त्राणि दिव्यानि समस्तानि धनंजय।  
@@ -330,6 +387,11 @@ _युधिष्ठिरने कहा—_ भारत! आजकल प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The celestials, from fear of Vritra, imparted at the time all their might to Sakra. Gathered together in one place, thou wilt obtain all weapons. Go thou unto Sakra, he will give thee all his weapons. Taking the bow set thou out this very day in order to behold Purandara."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +430,11 @@ _युधिष्ठिरने कहा—_ भारत! आजकल प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Having said this, the exalted Yudhishthira the just, imparted that science unto Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +491,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 धर्मराजकी आज्ञासे देवराज इन्द्रका दर्शन करनेकी इच्छा मनमें रखकर महाबाहु धनंजयने अग्निमें आहुति दी और स्वर्णमुद्राओंकी दक्षिणा देकर ब्राह्मणोंसे स्वस्ति-वाचन कराया तथा गाण्डीव धनुष और दो महान् अक्षय तूणीर साथ ले कवच, तलत्राण (जूते) तथा अंगुलियोंकी रक्षाके लिये गोहके चमड़ेका बना हुआ अंगुलित्र धारण किया। इसके बाद ऊपरकी ओर देख लंबी साँस खींचकर धृतराष्ट्रपुत्रोंके वधके लिये महाबाहु अर्जुन धनुष हाथमें लिये वहाँसे प्रस्थित हुए॥१८—२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मुष्टिग्रहणमादत्स्व इत्यत्र मुष्टौ ग्रहणं यस्य तन्मुष्टिग्रहणं हस्तगतमित्यर्थः ।
+
+इदं दुःखतरं मन्य इत्यत्र विवासनात् इदं यदिदं दुःखं तत् दुःखेभ्यः नानादुःखेभ्योऽपि दुःखतरं मन्य इति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -433,6 +507,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the elder brother having communicated with due rites the knowledge unto his heroic brother, with speech and body and mind under perfect control, commanded him to depart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +566,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And at the command of Yudhishthira, the strong-armed Arjuna, taking up the Gandiva as also his inexhaustible quivers, and accoutred in mail and gauntlets and finger-protectors made of the skin of the guana, and having poured oblations into the fire and made the Brahmanas to utter benedictions after gifts, set out (from Kamyaka) with the objects of beholding Indra. And armed with the bow, the hero, at the time of setting out heaved a sigh and cast a look upwards for achieving the death of Dhritarashtra's sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा प्रस्थितं वीरं शालस्कन्धोरुमर्जुनम् ॥ २३ ॥  
@@ -517,6 +601,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding Kunti's son thus armed and about to set out, the Brahmanas and Siddhas and invisible spirits addressed him, saying, 'O son of Kunti, obtain thou soon what thou wishest.' And the Brahmanas, also uttering benedictions said, 'Achieve thou the object thou hast in view. Let victory be truly thine.' And beholding the heroic Arjuna, of thighs stout as the trunks of the Sala, about to set out taking away with him the hearts of all, Krishna addressed him saying, 'O thou strong-armed one, let all that Kunti had desired at thy birth, and let all that thou desirest, be accomplished, O Dhananjaya!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +639,11 @@ _द्रौपदीने कहा—_ कुन्तीकुमार म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let no one amongst us be ever again born in the order of Kshatriyas. I always bow down unto the Brahmanas whose mode of living is mendicancy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मास्माकं क्षत्रियकुले जन्म कश्चिदवाप्नुयात् ॥ २५ ॥  
@@ -566,6 +660,11 @@ _द्रौपदीने कहा—_ कुन्तीकुमार म
 तत्तेऽस्तु सर्वं कौन्तेय यथा च स्वयमिच्छसि।  
 मास्माकं क्षत्रियकुले जन्म कश्चिदवाप्नुयात्॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुनराभवं इत्यत्र अहं क्षत्रियकुले आ समन्तात् माऽभवमिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -575,6 +674,11 @@ _द्रौपदीने कहा—_ कुन्तीकुमार म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is my great grief that the wretch Duryodhana beholding me in the assembly of princes mockingly called me a cow!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +705,11 @@ _द्रौपदीने कहा—_ कुन्तीकुमार म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Besides this he told me in the midst of that assembly many other hard things. But the grief I experience at parting with thee is far greater than any I felt at those insults. Certainly, in thy absence, thy brothers will while away their waking hours in repeatedly talking of thy heroic deeds! If, however, O son of Pritha, thou stayest away for any length of time, we shall derive no pleasure from our enjoyments or from wealth. Nay, life itself will be distasteful to us. O son of Pritha, our weal, and woe, life and death, our kingdom and prosperity, are all dependent on thee. O Bharata, I bless thee, let success be thine. O sinless one, thy (present) task thou wilt be able to achieve even against powerful enemies. O thou of great strength, go thou to win success with speed. Let dangers be not thine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -681,6 +790,11 @@ _द्रौपदीने कहा—_ कुन्तीकुमार म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I bow to Dhatri and Vidhatri! I bless thee. Let prosperity be thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलवद्‌भिर्विरुद्धं न कार्यमेतत् त्वयानघ।  
@@ -701,6 +815,11 @@ _द्रौपदीने कहा—_ कुन्तीकुमार म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Dhananjaya, let Hri, Sree, Kirti, Dhriti, Pushti, Uma, Lakshmi, Saraswati, all protect thee on thy way, for thou ever worshippest thy elder brother and ever obeyest his commands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +855,11 @@ _द्रौपदीने कहा—_ कुन्तीकुमार म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, I bow to the Vasus, the Rudras and Adityas, the Manilas, the Viswadevas, and the Sadhyas, for procuring thy welfare. And, O Bharata, be thou safe from all spirits of mischief belonging to the sky, the earth, and the heaven, and from such other spirits generally.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठापचायी ज्येष्ठस्य भ्रातुर्वचनकारकः ।  
@@ -761,6 +885,15 @@ _द्रौपदीने कहा—_ कुन्तीकुमार म
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ज्येष्ठापचायी ज्येष्ठपूजनशीलः । ज्येष्ठोपचायीति पाठे ज्येष्ठवृद्धिकरणशीलः ॥३४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ध्वंसिता इत्यत्र ध्वंसिता वयम् । अवतिष्ठते दुर्योधन इति योग्यपदाध्याहारः ।
+
+यत् एतत् भाग्यमाह, तदिति सम्बन्धः ।
+
+सहस्राक्षं त्वाम् अदितिरिवेति सम्बन्धः ।
 </details>
 </details>
 
@@ -822,6 +955,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Krishna, the daughter of Yajnasena, having uttered these benedictions, ceased.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य मार्गादपाक्रामन् सर्वभूतानि गच्छतः।  
@@ -836,6 +974,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 शुष्मिणः बलिनः । शुष्ममिति बलनामेति यास्कः ॥३८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शुष्मिणः वीर्यवतः ।
 </details>
 </details>
 
@@ -867,6 +1010,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The strong-armed son of Pandu then, having walked round his brothers and round Dhaumya also, and taking up his handsome bow, set out.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगच्छत् पर्वतं पुण्यमेकाह्नैव महामनाः।  
@@ -897,6 +1045,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 हिमालय और गन्धमादन पर्वतको लाँघकर उन्होंने आलस्यरहित हो दिन-रात चलते हुए और भी बहुत-से दुर्गम स्थानोंको पार किया॥४१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हिमवन्तमतिक्रम्य इत्यत्र गन्धेन मादयति हर्षयतीति गन्धमादनो हिमवत एव शृङ्गविशेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -906,6 +1059,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all creatures began to leave the way that Arjuna of great energy and prowess, urged by the desire of beholding Indra, took. And that slayer of foes passed over many mountains inhabited by ascetics, and then reached the sacred Himavat, the resort of the celestials. And the high-souled one reached the sacred mountain in one day, for like the winds he was gifted with the speed of the mind, in consequence of his ascetic austerities. And having crossed the Himavat, as also the Gandhamadana, he passed over many uneven and dangerous spots, walking night and day without fatigue. And having reached Indrakila, Dhananjaya stopped for a moment. And then he heard a voice in the skies, saying, 'Stop!' And hearing that voice, the son of Pandu cast his glances all around.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -946,6 +1104,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arjuna, capable of using his left hand with skill equal to that of his right hand, then beheld before him an ascetic under the shade of a tree, blazing with Brahma brilliancy, of a tawny colour, with matted locks, and thin. And the mighty ascetic, beholding Arjuna stop at t at place, addressed him, saying, 'Who art thou, O child, arrived hither with bow and arrows, and cased in mail and accoutred in scabbard and gauntlet, and (evidently) wedded to the customs of the Kshatriya? There is no need of weapons here. This is the abode of peaceful Brahmanas devoted to ascetic austerities without anger or joy. There is no use for the bow here, for there is no dispute in this place of any kind. Therefore throw away, O child, this bow of thine. Thou hast obtained a pure state of life by coming here. O hero, there is no man who is like thee in energy and prowess.' That Brahmana thus addressed Arjuna, with a smiling face, repeatedly. But he succeeded not in moving Arjuna, firmly devoted to his purpose. The regenerate one, glad at heart, smilingly addressed Arjuna once more, saying, 'O slayer of foes, blest be thou!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -991,6 +1154,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 विनीतौ जितौ क्रोधहर्षौ यैः ॥४६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विनीतक्रोधहर्षाणां इत्यत्र विशेषेण नीतौ स्वतोऽन्यत्र प्रापितौ क्रोधहर्षौ येभ्यस्ते विनीतक्रोधहर्षाः तेषाम् ।
 </details>
 </details>
 
@@ -1044,6 +1212,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am Sakra: ask thou the boon thou desirest.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच ततः प्रीतः स द्विजः प्रहसन्निव।  
@@ -1063,6 +1236,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, that perpetuator of the Kuru race, the heroic Dhananjaya bending his head and joining his hands, replied unto him of a thousand eyes, saying, 'Even this is the object of my wishes; grant me this boon, O illustrious one. I desire to learn from thee all the weapons.' The chief of the celestials then, smiling, replied unto him cheerfully, saying, 'O Dhananjaya, when thou hast reached this region, what need is there of weapons?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1089,6 +1267,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast already obtained a pure state of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1121,6 +1304,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ask thou for the regions of bliss that thou desirest.' Thus addressed, Dhananjaya replied unto him o a thousand eyes, saying, 'I desire not regions of bliss, nor objects of enjoyment, nor the state of a celestial; what is this talk about happiness? O chief of the celestials, I do not desire the prosperity of all the gods. Having left my brothers behind me in the forest, and without avenging myself on the foe, shall I incur the opprobrium for all ages of all the world."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1195,6 +1383,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, the slayer of Vritra, worshipped of the worlds, consoling him with gentle words, spare unto the son of Pandu, saying, 'When thou art able to behold the three-eyed trident-bearing Siva, the lord of all creatures, it is then, O child, that I will give thee all the celestial weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा द्रक्ष्यसि भूतेशं त्र्यक्षं शूलधरं शिवम्।  
@@ -1215,6 +1408,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, strive thou to obtain the sight of the highest of the gods; for it is only after thou hast seen him. O son of Kunti, that thou will obtain all thy wishes.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रियतां दर्शने यत्नो देवस्य परमेष्ठिनः।  
@@ -1234,6 +1432,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having spoken thus unto Phalguna, Sakra disappeared then and there, and Arjuna, devoting himself to asceticism, remained at that spot."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

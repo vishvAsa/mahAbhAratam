@@ -60,6 +60,17 @@ _धृतराष्ट्र बोले—_ विदुर! यदि त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sanat-sujata Parva)
+
+"Dhritarashtra said, 'If there is anything still left unsaid by thee, O Vidura, say it then, as I am ready to listen to thee. The discourse is, indeed, charming.'
+
+"Vidura. said, 'O Dhritarashtra, O thou of the Bharata race, that ancient and immortal Rishi Sanat-sujata who, leading a life perpetual celibacy, hath said that there is no Death,--that foremost of all intelligent persons,--will expound to thee all the doubts, in thy mind, both expressed and unexpressed.'
+
+"Dhritarashtra said, 'Dost thou not know what that immortal Rishi will say unto me?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्र कुमारो वै यः पुराणः सनातनः।  
@@ -123,6 +134,13 @@ _विदुरने कहा—_ भरतवंशी धृतराष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Vidura, do thou say it, if indeed, thou hast that degree of wisdom.'
+
+"Vidura said, 'I am born in the Sudra order and, therefore, do not venture to say more than what I have already said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं त्वं न वेद तद् भूयो यन्मे ब्रूयात् सनातनः।  
@@ -172,6 +190,11 @@ _विदुर बोले—_ राजन्! मेरा जन्म श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The understanding, however, of that Rishi leading a life of celibacy, is regarded by me to be infinite. He that is a Brahmana by birth, by discoursing on even the profoundest mysteries, never incureth the censure of the gods. It is for this alone that I do not discourse to thee, upon the subject.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +251,13 @@ _धृतराष्ट्रने कहा—_ विदुर! उन प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Tell me, O Vidura, how with this body of mine I can meet with that ancient and immortal one?'
+
+"Vaisampayana said, 'Then Vidura began to think of that Rishi of rigid vows. And knowing that he was thought of, the Rishi, O Bharata, showed himself there. Vidura then received him with the rites prescribed by ordinance. And when, having rested a while, the Rishi was seated at his ease, Vidura addressed him, saying, 'O illustrious one, there is a doubt in Dhritarashtra's mind which is incapable of being explained away by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तयामास विदुरस्तमृषिं शंसितव्रतम् ।  
@@ -272,6 +302,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee, therefore, to expound it, so that listening to thy discourse, this chief of men may tide over all this sorrows, and to that gain and loss, what is agreeable and what disagreeable, decrepitude and death, fright and jealously, hunger and thirst, pride and prosperity, dislike, sleep, lust and wrath, and decrease and increase may all be borne by him!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

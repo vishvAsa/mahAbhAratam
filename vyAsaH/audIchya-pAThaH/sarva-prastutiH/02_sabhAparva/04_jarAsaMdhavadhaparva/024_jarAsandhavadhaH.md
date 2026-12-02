@@ -92,6 +92,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अनुरोधितुं निरोद्धुं प्राणेन बलेन ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अयं पाप इत्यत्र अनुरोधितुम् अनुकूलं कर्तुम् ।  
+३कर्तव्यम् इत्यत्र कर्तव्यं स्वस्यैव कर्तुं योग्यं कर्म उपशास्य समीपस्थकृष्णार्जुनौ प्रति स्तुत्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -148,6 +154,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--'then that foremost of all speakers, Krishna of the Yadava race, addressing king Jarasandha who was resolved upon fighting, said,--'O king, with whom amongst us three dost thou desire to fight?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (तवैष वध्यो दुर्बुद्धिः जरासंधो महारथः।  
@@ -167,6 +178,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who amongst us shall prepare himself for battle (with thee)?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +224,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, the ruler of Magadha, king Jarasandha of great splendour, expressed his desire for fighting with Bhima. The priest then, bringing with him the yellow pigment obtained from the cow and garlands of flowers and other auspicious articles, as also various excellent medicines for restoring lost consciousness and alleviating pain, approached Jarasandha, panting for battle. The king Jarasandha, on whose behalf propitiatory ceremonies with benedictions were performed by a renowned Brahmana, remembering the duty of a Kshatriya dressed himself for battle. Taking off his crown and binding his hair properly, Jarasandha stood up like an ocean bursting its continents. Then the monarch possessed of terrible prowess, addressing Bhima. said, 'I will fight with thee. It is better to be vanquished by a superior person.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तदा भीमो जरासंधमरिंदमः ।  
@@ -228,6 +249,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And saying this, Jarasandha, that represser of all foes endued, rushed with great energy at Bhimasena like the Asura Vala or old who rushed at the chief of the celestials. And the mighty Bhimasena, on whose behalf the gods had been invoked by Krishna, that cousin of his, having consulted with advanced towards Jarasandha, impelled by the desire of fight.
+
+Then those tigers among men, those heroes of great prowess, with their bare arms as their only weapons, cheerfully engaged themselves in the encounter, each desirous of vanquishing the other. And seizing each other's arms and twining each other's legs, (at times) they slapped their arm-pits, causing the enclosure to tremble at the sound. And frequently seizing each other's necks with their hands and dragging and pushing it with violence, and each pressing every limb of his body against every limb of the other, they continued, O exalted one, to slap their arm-pits (at time). And sometimes stretching their arms and sometimes drawing them close, and now raising them up and now dropping them down, they began to seize each other. And striking neck against neck and forehead against forehead, they caused fiery sparks to come out like flashes of lightning. And grasping each other in various ways by means of their arms, and kicking each other with such violence as to affect the innermost nerves, they struck at each other's breasts with clenched fists. With bare arms as their only weapons roaring like clouds they grasped and struck each other like two mad elephants encountering each other with their trunks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +304,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Incensed at each other's blow, they fought on dragging and pushing each other and fiercely looking at each other like two wrathful lions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करे गृहीत्वा चरणं द्वेधा चक्रे महाबलः ॥ ७ ॥
@@ -298,6 +331,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And each striking every limb of the other with his own and using his arms also against the other, and catching hold of each other's waist, they hurled each other to a distance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +381,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Accomplished in wrestling, the two heroes clasping each other with their arms and each dragging the other unto himself, began to press each other with great violence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुष्कमांसास्थिमेदस्त्वग्‌भिन्नमस्तिष्कपिण्डकः ॥  
@@ -364,6 +407,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The heroes then performed those grandest of all feats in wrestling called Prishtabhanga, which consisted in throwing each other down with face towards the earth and maintaining the one knocked down in that position as long as possible. And employing his arms, each also performed the feats called Sampurna-murchcha and Purna-kumbha. At times they twisted each other's arms and other limbs as if these were vegetable fibres that were to be twisted into chords. And with clenched fists they struck each other at times, pretending to aim at particular limbs while the blows descended upon other parts of the body. It was thus that those heroes fought with each other. The citizens consisting of thousands, of Brahmanas, Kshatriyas and Vaisyas and Sudras, and even women and the aged, O tiger among men, came out and gathered there to behold the fight. And the crowd became so great that it was one solid mass of humanity with no space between body and body.
+
+The sound the wrestlers made by the slapping of their arms, the seizing of each other's necks for bringing each other down, and the grasping of each other's legs for dashing each other to the ground, became so loud that it resembled the roar of thunder or of falling cliffs. Both of them were foremost of mighty men, and both took great delight in such encounter. Desirous of vanquishing the other, each was on the alert for taking advantage of the slightest lapse of the other. And, O monarch, the mighty Bhima and Jarasandha fought terribly on in those lists, driving the crowd at times by the motions of their hands like Vritra and Vasava of old. Thus two heroes, dragging each other forward and pressing each other backward and with sudden jerks throwing each other face downward and sideways, mangled each other dreadfully. And at times they struck each other with their knee-joints. And addressing each other loudly in stinging speeches, they struck each other with clenched fists, the blows descending like a mass of stone upon each other. With broad shoulders and long arms and both well-skilled in wrestling encounters, they struck each other with those long arms of theirs that were like maces of iron. That encounter of the heroes commenced on the first (lunar) day of the month of Kartic (October) and the illustrious heroes fought on without intermission and food, day and night, till the thirteenth lunar day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +437,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was on the night of the fourteenth of the lunar fortnight that the monarch of Magadha desisted from fatigue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु स्याद्धिमवान् भिन्नः किं नु स्विद्‌ दीर्यते मही।  
@@ -406,6 +461,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And O king, Janardana beholding the monarch tired, addressed Bhima of terrible deeds, and as if to stimulate him said,--'O son of Kunti, a foe that is fatigued cannot be pressed for if pressed at such a time he may even die. Therefore, O son of Kunti, this king should not be oppressed by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +491,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the other hand, O bull of the Bharata race, fight with him With thy arms, putting forth as much strength only as thy antagonist hath now left!' Then that slayer of hostile heroes, the son of Pandu, thus addressed by Krishna, understood the plight of Jarasandha and forthwith resolved upon taking his life. And that foremost of all men endued with strength, that prince of the Kuru race, desirous of vanquishing the hitherto unvanquished Jarasandha, mustered all his strength and courage."
+
+Vaisampayana said,--"thus addressed, Bhima firmly resolved upon slaying Jarasandha, replied unto Krishna of the Yadu race, saying,--O tiger of the Yadu race, O Krishna, this wretch that yet stayeth before me with sufficient strength and bent upon fight, should not be forgiven by me. Hearing these words of Vrikodara (Bhima), that tiger among men, Krishna, desiring to encourage that hero to accomplish the death of Jarasandha without any delay, answered,--'O Bhima, exhibit today upon Jarasandha the strength thou hast luckily derived, the might thou hast obtained from (thy father), the god Maruta.' Thus addressed by Krishna, Bhima, that slayer of foes, holding up in the air the powerful Jarasandha, began to whirl him on high. And, O bull of the Bharata race, having so whirled him in the air full hundred times, Bhima pressed his knee against Jarasandha's backbone and broke his body in twain. And having killed him thus, the mighty Vrikodara uttered a terrible roar. And the roar of the Pandava mingling with that death knell of Jarasandha, while he was being broken on Bhima's knee, caused a loud uproar that struck fear into the heart of every creature. And all the citizens of Magadha became dumb with terror and many women were even prematurely delivered. And hearing those roars, the people of Magadha thought that either the Himavat was tumbling down or the earth itself was being rent asunder.
+
+And those oppressors of all foes then, leaving the lifeless body of the king at the palace gate where he lay as one asleep, went out of the town. And Krishna, causing Jarasandha's car furnished with an excellent flagstaff to be made ready and making the brothers (Bhima and Arjuna) ride in it, went in and released his (imprisoned) relatives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +532,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those kings rescued from terrible fate, rich in the possession of jewels, approaching Krishna made presents unto him of jewels and gems.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वै रत्नभुजं कृष्णं रत्नार्हाः पृथिवीश्वराः।  
@@ -484,6 +558,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ते कृष्णं रत्नभुजं चक्रुरित्यन्वयः ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ते वै रत्नभुजम् इत्यत्र ‘भुज पालनाभ्यवहारयोः’ इति धातोः स्वगीवरत्नपालकं कृष्णं रत्नार्हं स्वमौलिरत्नयोग्यपादपीठं पार्थिवं ज्रपां राजानं चक्रुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -493,6 +572,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having vanquished his foe, Krishna furnished with weapons and unwounded and accompanied by the kings (he had released), came out of Girivraja riding in that celestial car (of Jarasandha).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -540,6 +624,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he also who could wield the bow with both hands (Arjuna), who was incapable of being vanquished by any of the monarchs on earth, who was exceedingly handsome in person and well-skilled in the destruction of the foe, accompanied by the possessor of great strength (Bhima), came out of that tort with Krishna driving the car whereon he rode. And that best of cars, incapable of being vanquished by any king, ridden in by those warriors Bhima and Arjuna, and driven by Krishna, looked exceedingly handsome. Indeed, it was upon that car that Indra and Vishnu had fought of old in the battle (with the Asuras) in which Taraka (the wife of Vrihaspati) had become the immediate cause of much slaughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमार्जुनाभ्यां योधाभ्यामास्थितः कृष्णसारथिः ।  
@@ -556,6 +645,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 भीमार्जुनाभ्यां योधाभ्यामास्थितः कृष्णसारथिः।  
 शुशुभे रथवर्योऽसौ दुर्जयः सर्वधन्विभिः॥१६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चेरतुस्तारकामय इत्यत्र शक्रविष्णू इन्द्रोपेन्द्रौ शत्रुनेत्रतारकाणामामयो यस्मात्तस्मिन् देवासुरसङ्ग्रामे येन रथेन चेरतुः तेनेति सम्बन्धः ।
 </details>
 </details>
 
@@ -602,6 +696,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And riding upon that car Krishna now came out of the hill-fort.
+
+Possessed of the splendour of heated gold, and decked with rows of jingling bells and furnished with wheels whose clatter was like the roar of clouds, and ever victorious in battle, and always slaughtering the foe against whom it was driven, it was that very car riding upon which Indra had slain ninety-nine Asuras of old. And those bulls among men (the three cousins) having obtained that car became exceedingly glad.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन शक्रो दानवानां जघान नवतीर्नव।  
@@ -628,6 +729,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The people of Magadha, behold the long-armed Krishna along with the two brothers, seated in that car (of Jarasandha) wondered much.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णं महाबाहुं भ्रातृभ्यां सहितं तदा।  
@@ -648,6 +754,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, that car, whereunto were yoked celestial horses and which possessed the speed of the wind, thus ridden upon by Krishna, looked exceedingly beautiful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हयैर्दिव्यैः समायुक्तो रथो वायुसमो जवे।  
@@ -667,6 +778,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And upon that best of cars was a flag-staff without being visibly attached thereto, and which was the product of celestial skill. And the handsome flag-staff, possessed of the splendour of the rainbow, could be seen from the distance of a yojana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -695,6 +811,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Krishna while, coming out, thought of Garuda. And Garuda, thought of by his master, came thither in no time, like a tree of vast proportions standing in a village worshipped by all. Garuda of immense weight of body and living upon snakes sat upon that excellent car along with the numberless open-mouthed and frightfully-roaring creatures on its flag-staff.
+
+And thereupon that best of cars became still more dazzling with its splendour and was as incapable of being looked at by created being as the midday sun surrounded by a thousand rays.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तयामास कृष्णोऽथ गरुत्मन्तं स चाभ्ययात्।  
@@ -720,6 +843,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 चैत्यवृक्षः ग्रामादिचिह्नभूतो वृक्षः ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्षणे तस्मिन् इत्यत्र चैत्ये बद्धभूमिके यूपे देवालयध्वज इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -731,6 +859,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, such was that best of flag-staffs of celestial make that it never struck against any tree nor could any weapon injure it at all even though visible to men's eyes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -759,6 +892,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Achyuta, that tiger among men, riding with the two sons of Pandu upon that celestial car, the clatter of whose wheels was like the roar of the clouds, came out of Girivraja.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमास्थाय रथं दिव्यं पर्जन्यसमनिःस्वनम्।  
@@ -778,6 +916,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The car upon which Krishna rode had been obtained by king Vasu from Vasava, and from Vasu by Vrihadratha, and from the latter in due course by king Jarasandha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -799,6 +942,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he of long arms and eyes like lotus-petals and possessed of illustrious reputation, coming out of Girivraja, stopped (for some time) on a level plain outside the town. And, O king, all the citizens then, with the Brahmanas at their head, hastened thither to adore him with due religious rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स निर्याय महाबाहुः पुण्डरीकेक्षणस्ततः।  
@@ -818,6 +966,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the kings who had been released from confinement worshipped the slayer of Madhu with reverence, and addressing him with eulogies said,--O thou of long arms, thou hast to-day rescued us, sunk in the deep mire of sorrow in the hand of Jarasandha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -859,6 +1012,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such an act of virtue by thee, O son of Devaki, assisted by the might of Bhima and Arjuna, is most extraordinary.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतच्चित्रं महाबाहो त्वयि देवकिनन्दने।  
@@ -878,6 +1036,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Vishnu, languishing as we all were in the terrible hill-fort of Jarasandha, it was verily from sheer good fortune alone that thou hast rescued us, O son of the Yadu race, and achieved thereby a remarkable reputation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1082,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O tiger among men, we bow down to thee. O, command us what we shall do. However difficult of accomplishment, thy command being made known to us, O lord (Krishna), it will at once be accomplished by us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं कुर्मः पुरुषव्याघ्र शाधि नः प्रणतिस्थितान्।  
@@ -944,6 +1112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the monarchs, the high-souled Hrishikesa gave them every assurance and said,--'Yudhishthira is desirous of performing the sacrifice of Rajasuya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -996,6 +1169,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That monarch, ever guided by virtue, is solicitous of acquiring the imperial dignity. Having known this from me assist ye him in his endeavours. Then, O king, all those monarchs with joyous hearts accepted the words of Krishna, saying,--'So be it!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुप्रीतमनसस्ते नृपा नृपसत्तम।  
@@ -1015,6 +1193,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And saying this, those lords of earth made presents of jewels unto him of the Dasarha race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1041,6 +1224,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Govinda, moved by kindness towards them, took a portion of those presents, "Then the son of Jarasandha, the high-souled Sahadeva, accompanied by his relatives and the principal officers of state, and with his priest in front came thither.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरासंधात्मजश्चैव सहदेवो महामनाः ।  
@@ -1060,6 +1248,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the prince, bending himself low and making large presents of jewels and precious stones, worshipped Vasudeva, that god among men. Then that best of men, Krishna, giving every assurance unto the prince afflicted with fear, accepted those presents of his of great value.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1176,6 +1369,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Krishna joyfully installed the prince there and then in the sovereignty of Magadha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रियतां संस्क्रिया राजन् पितुस्त इति चाब्रुवन्।  
@@ -1272,6 +1470,11 @@ _सहदेवने कहा—_ प्रभो! ये गाय, भै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the strong-armed and illustrious son of Jarasandha, thus installed on the throne by those most exalted of men and having obtained the friendship of Krishna and treated with respect and kindness by the two sons of Pritha, re-entered the city of his father.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यषिञ्चत तत्रैव जरासंधात्मजं मुदा।  
@@ -1292,6 +1495,11 @@ _सहदेवने कहा—_ प्रभो! ये गाय, भै�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 एकत्वं सख्यम्‌ ॥४३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गत्वाऐकत्वम् इत्यत्र एकत्वम् ऐकमत्यम् ।
 </details>
 </details>
 
@@ -1323,6 +1531,11 @@ _सहदेवने कहा—_ प्रभो! ये गाय, भै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that bull amongst men, Krishna, accompanied by the sons of Pritha and graced with great good fortune, left the city of Magadha, laden with numerous jewels.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णस्तु सह पार्थाभ्यां श्रिया परमया युतः।  
@@ -1342,6 +1555,11 @@ _सहदेवने कहा—_ प्रभो! ये गाय, भै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accompanied by the two sons of Pandu, Achyuta (Krishna) arrived at Indraprastha, and approaching Yudhishthira joyfully addressing that monarch said,--'O best of kings, from good fortune, the mighty Jarasandha hath been slain by Bhima, and the kings confined (at Girivraja) have been all set free.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1383,6 +1601,11 @@ _सहदेवने कहा—_ प्रभो! ये गाय, भै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From good fortune also, these two, Bhima and Dhananjaya, are well and arrived, O Bharata, it their own city unwounded.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या कुशलिनौ चेमौ भीमसेनधनंजयौ।  
@@ -1402,6 +1625,11 @@ _सहदेवने कहा—_ प्रभो! ये गाय, भै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Yudhishthira worshipped Krishna as he deserved and embraced Bhima and Arjuna in joy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1506,6 +1734,11 @@ _युधिष्ठिर बोले—_ पुरुषसिंह जन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the monarch who had no enemy, having obtained victory through the agency of his brothers in consequence of the death of Jarasandha, gave himself up to pleasure and merriment with all his brothers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पीतं पृथिव्यां युद्धेन यशस्ते पुरुषोत्तम।  
@@ -1515,6 +1748,11 @@ _युधिष्ठिर बोले—_ पुरुषसिंह जन
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पुरुषोत्तम! इस युद्धसे भूमण्डलमें आपके यशका विस्तार हुआ। जरासंधके वधसे ही आपको प्रचुर सम्पत्ति प्राप्त हुई है।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पीतम् इत्यत्र पृथिव्या भूमण्डलाख्यकुण्डेन कुम्भेन । दिगन्तविश्रान्ता कीर्तिः सम्पादितेति भावः ।
 </details>
 </details>
 
@@ -1532,6 +1770,11 @@ _युधिष्ठिर बोले—_ पुरुषसिंह जन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the oldest son of Pandu (Yudhisthira) together with his brothers approached the kings who had come to Indraprastha and entertaining and worshipping them, each according to his age, dismissed them all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1580,6 +1823,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Commanded by Yudhishthira those kings with joyful hearts, set out for their respective countries without loss of time, riding upon excellent vehicles. Thus, O king, did that tiger among men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिराभ्यनुज्ञातास्ते नृपा हृष्टमानसाः ।  
@@ -1599,6 +1847,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Janardana of great intelligence, caused his foe Jarasandha to be slain through the instrumentality of the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1624,6 +1877,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, that chastiser of all foes having thus caused Jarasandha to be slain, took leave of Yudhishthira and Pritha, and Draupadi and Subhadra, and Bhimasena and Arjuna and the twins Nakula and Sahadeva. After taking leave of Dhananjaya also, he set out for his own city (of Dwarka), riding upon that best of cars of celestial make, possessed of the speed of the mind and given unto him by Yudhishthira, filling the ten points of the horizon with the deep rattle of its wheels.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घातयित्वा जरासंधं बुद्धिपूर्वमरिंदमः ।  
@@ -1648,6 +1906,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, just as Krishna was on the point of setting out, the Pandavas with Yudhishthira at their head walked round that tiger among men who was never fatigued with exertion.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरमुखाः पाण्डवा भरतर्षभ।  
@@ -1669,6 +1932,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And after the illustrious Krishna, the son of Devaki, had departed (from Indraprastha) having acquired that great victory and having also dispelled the fears of the kings, that feat, O Bharata, swelled the fame of the Pandavas. And, O king, the Pandavas passed their days, continuing to gladden the heart of Draupadi. And at that time, whatever was proper and consistent with virtue, pleasure, and profit, continued to be properly executed by king Yudhishthira in the exercise of his duties of protecting his subjects."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

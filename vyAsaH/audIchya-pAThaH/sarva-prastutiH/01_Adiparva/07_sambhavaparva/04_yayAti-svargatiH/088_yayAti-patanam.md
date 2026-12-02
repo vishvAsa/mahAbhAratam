@@ -35,6 +35,13 @@ title_full = "088 ययातिका स्वर्गसे पतन औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'Alter this Indra again asked Yayati, 'Thou didst retire into the woods, O king, after accomplishing all thy duties. O Yayati, son of Nahusha, I would ask thee to whom thou art equal in ascetic austerities.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाणि कर्माणि समाप्य राजन्  
@@ -67,6 +74,11 @@ _इन्द्रने कहा—_ राजन्! तुम सम्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yayati answered, 'O Vasava, I do not, in the matter of ascetic austerities, behold my equal among men, the celestials, the Gandharvas, and the great Rishis.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं देवमनुष्येषु गन्धर्वेषु महर्षिषु।  
@@ -98,6 +110,11 @@ _ययातिने कहा—_ इन्द्र! मैं देवत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indra then said, 'O monarch, because thou disregardest those that are thy superiors, thy equals, and even thy inferiors, without, in fact, knowing their real merits, thy virtues have suffered diminution and thou must fall from heaven.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +150,11 @@ _इन्द्र बोले—_ राजन्! तुमने अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yayati then said, 'O Sakra, if, indeed, my virtues have really sustained diminution and I must on that account fall down from heaven, I desire, O chief of the celestials, that I may at least fall among the virtuous and the honest.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरर्षिगन्धर्वनरावमानात्  
@@ -162,6 +184,11 @@ _ययातिने कहा—_ देवराज इन्द्र! द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indra replied, 'O king, thou shall fall among those that are virtuous and wise, and thou shall acquire also much renown.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सतां सकाशे पतितासि राजं-  
@@ -179,6 +206,11 @@ _इन्द्र बोले—_ राजा ययाति! तुम य
 
 च्युतः प्रतिष्ठां यत्र लब्धासि भूय इति । इन्द्रेण स्वस्य दयालुत्वं दर्शितम् । यत्र पतित्वा प्रतिष्ठां लब्धासि लप्स्यसि ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मा स्म सर्वान् इत्यत्र मा मां सदृशान् श्रेयसश्च न चावमंस्थाः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +227,13 @@ _इन्द्र बोले—_ राजा ययाति! तुम य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after this experience of thine, O Yayati, never again disregard those that are thy superiors or even thy equals.'
+
+"Vaisampayana continued, 'Upon this, Yayati fell from the region of the celestials. And as he was falling, he was beheld by that foremost of royal sages, viz., Ashtaka, the protector of his own religion. Ashtaka beholding him, enquired, 'Who art thou, O youth of a beauty equal to that of Indra, in splendour blazing as the fire, thus falling from on high?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +258,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 वैशम्पायन उवाच।  
 ततः प्रहायामरराजजुष्टान्पुण्याँल्लोकान्पतमानं ययातिम्।  
 सम्प्रेक्ष्य राजर्षिवरोऽष्टकस्तमुवाच सद्धर्मविधानगोप्ता॥६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+राजर्षिवरोऽष्टक इत्यत्र अष्टको नाम ययातेर्दौहित्रः कश्चन राजर्षिः । अत्रेयं वक्ष्यमाणोद्योगपर्वस्थकथाऽनुसन्धेया । माधवी नाम ययातेः कन्या, तस्याः ऽप्रसूत्यन्ते प्रसूत्यन्ते कन्यैव त्वम्ऽ इति वरदानबलात् चतुर्धा विवाहे जाते सति हर्यश्वात् दिवोदासात् उशीनरात् विश्वामित्राच्च वसुमनाः प्रतर्दनः शिबिरष्टक इति चत्वारः पुत्रा जाताः । ते च ययातेर्दौहित्राः । स्वाहङ्कारवशाद्दिवः पतितो ययातिः दौहित्रकृतपुण्यवशात् भुवमस्पृशन्नेव पुनर्द्दिवमारुरोहेति ।
 </details>
 </details>
 
@@ -261,6 +305,11 @@ _अष्टकने पूछा—_ इन्द्रके समान �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Art thou that foremost of sky-ranging bodies--the sun--emerging from, dark masses of clouds? Beholding thee falling from the solar course, possessed of immeasurable energy and the splendour of fire or the sun, every one is curious as to what it is that is so falling, and is, besides, deprived of consciousness!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा च त्वां सूर्यपथात् पतन्तं  
@@ -285,6 +334,11 @@ _अष्टकने पूछा—_ इन्द्रके समान �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding thee in the path of the celestials, possessed of energy like that of Sakra, or Surya, or Vishnu, we have approached thee to ascertain the truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा च त्वां धिष्ठितं देवमार्गे  
@@ -297,6 +351,11 @@ _अष्टकने पूछा—_ इन्द्रके समान �
 
 तुम इन्द्र, सूर्य और विष्णुके समान प्रभावशाली हो। तुम्हें आकाशमें स्थित देखकर हम सब लोग अब यह जाननेके लिये तुम्हारे निकट आये हैं कि तुम्हारे पतनका यथार्थ कारण क्या है?॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विष्ठितं देवमार्ग इत्यत्र विष्ठितं विशेषेण स्थितम् । तत्त्वं पात इत्यत्र तव पाते पतने तत्त्वं यथार्थं कारणं जिज्ञासमाना इति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -308,6 +367,11 @@ _अष्टकने पूछा—_ इन्द्रके समान �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou hast first asked us who we were, we would never have been guilty of the incivility of asking thee first. We now ask thee who thou art and why thou approachest hither. Let thy fears be dispelled; let thy woes and afflictions cease. Thou art now in the presence of the virtuous and the wise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +385,11 @@ _अष्टकने पूछा—_ इन्द्रके समान �
 
 हम पहले तुमसे कुछ पूछनेका साहस नहीं कर सकते और तुम भी हमसे हमारा परिचय नहीं पूछते हो; कि हम कौन हैं? इसलिये मैं ही तुमसे पूछता हूँ। मनोरम रूपवाले महापुरुष! तुम किसके पुत्र हो? और किसलिये यहाँ आये हो?॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धृष्णुमप्रष्टुमग्र इत्यत्र अग्रे तव पुरोभागे स्थिता वयं धृष्णुं धारणशीलं धीरं त्वां अप्रष्टुम् अविचारयितुं न न शक्ताः स्मः । तव मुखसन्दर्शने सति विचारं कुर्म इति मनो जायत इति भावः । ते त्वाम् इत्यत्र ते वयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -332,6 +401,11 @@ _अष्टकने पूछा—_ इन्द्रके समान �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even Sakra himself--the slayer of Vala--cannot here do thee any injury.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +419,11 @@ _अष्टकने पूछा—_ इन्द्रके समान �
 
 इन्द्रके तुल्य शक्तिशाली पुरुष! तुम्हारा भय दूर हो जाना चाहिये। अब तुम्हें विषाद और मोहको भी तुरंत त्याग देना चाहिये। इस समय तुम संतोंके समीप विद्यमान हो। बल दानवका नाश करनेवाले इन्द्र भी अब तुम्हारा तेज सहन करनेमें असमर्थ हैं॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नालं प्रसोढुम् इत्यत्र बलहा बलारख्यदैत्यहन्ता प्रसोढुं बलात्कर्तुं, बलात्पातयितुमिति यावत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -356,6 +435,11 @@ _अष्टकने पूछा—_ इन्द्रके समान �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of the prowess of the chief of the celestials, the wise and the virtuous are the support of their brethren in grief. Here there are none but the wise and virtuous like thee assembled together. Therefore, stay thou here in peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +453,11 @@ _अष्टकने पूछा—_ इन्द्रके समान �
 
 देवेश्वर इन्द्रके समान तेजस्वी महानुभाव! सुखसे वंचित होनेवाले साधु पुरुषोंके लिये सदा संत ही परम आश्रय हैं। वे स्थावर और जंगम सब प्राणियोंपर शासन करनेवाले सत्पुरुष यहाँ एकत्र हुए हैं। तुम अपने समान पुण्यात्मा संतोंके बीचमें स्थित हो॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रतिष्ठा प्रतितिष्ठत्य(नये)नेनेति प्रतिष्ठा आधार इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -378,6 +467,11 @@ _अष्टकने पूछा—_ इन्द्रके समान �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fire alone hath power to give heat. The Earth alone hath power to infuse life into the seed. The sun alone hath power to illuminate everything. So the guest alone hath power to command the virtuous and the wise.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +497,11 @@ _अष्टकने पूछा—_ इन्द्रके समान �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 आवपने सङ्ग्रहे ॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आवपने बीजावापे ।
 </details>
 </details>
 

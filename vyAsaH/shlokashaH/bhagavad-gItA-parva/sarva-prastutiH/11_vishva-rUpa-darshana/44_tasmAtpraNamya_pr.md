@@ -42,6 +42,11 @@ title = "44 तस्मात्प्रणम्य प्रणिधाय"
 
 11.44 Therefore, bowing down and prostrating, I implore You, O adorable Lord, for Your mercy. Just as, when entreated with salutation, a father will show mercy to his son, or a friend to a friend, even if he has been at fault, even so it is meet that You, most compassionate and dear to me, should bear with me, who is dear to You in all respects.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Therefore bowing and with body bent, I ask grace of Thee, Lord and Adorable! As Father to son, as Friend to friend, t'is meet, O Lord! to bear with me, as Lover to the loved.
+</details>
 </details>
 
 </div>
@@ -117,6 +122,7 @@ priyayah, of a beloved.
 सन्धिश्च छान्दसः।
 </details>
 
+
 <details><summary>रामरायः - ४४</summary>
 
 तस्मादिति। यस्मादेवं सर्वोत्कृष्टस्त्वं तस्मादित्यर्थः। तस्मात् प्रणम्य, कायं प्रणिधाय, ईशमीड्यं त्वामहं प्रसादये। हे देव! पुत्रस्यापराधं पितेव, सख्युरपराधं सखेव, प्रियायाः अपराधं प्रिय इव ममापराधं सोढुमर्हसि। 
@@ -130,6 +136,26 @@ priyayah, of a beloved.
 [^१_५४७]: ‘प्रियायार्हसि’ इत्यत्र प्रियायेति चतुर्थ्यन्ततया तन्मते पदच्छेदः। 
 
 [^२_५४७]: ‘पितेव पुत्रस्य सखेव सख्युः प्रियः प्रियस्यार्हसि’ इति हि तथा सति वक्तव्यम्।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Therefore, bowing down, prostrating my body, I implore Thee, adorable Lord, to forgive. It is meet Thou shouldst bear with me as the father with the son, as friend with friend, as the lover with the beloved.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तस्मादिति । यस्मान्निरतिशयमत्त्वसंपन्नः परमेश्वरस्त्वं तस्मात् कायं प्रणिधाय अष्टाभिरङ्गैः संश्लेषो यथा स्यात्तथा भूमौ स्थापयित्वा प्रणम्य ब्रह्मादिभिरीड्यं स्तुत्यमीशं परमेश्वरं त्वां प्रसाद्ये प्रसन्नो भवेति प्रार्थये । हे देव, मया प्रार्थितस्त्वं पुत्रस्यापराधं पितेव । सख्युपराधं सखेव । प्रियायाः प्रेयस्याः स्त्रियोऽपराधं प्रिय इव । ममापराधं सोढुं क्षन्तुमर्हसीत्यर्थः । प्रियायार्हसीत्यत्र संधिरार्षः ।  
+देवेश जगन्निवासेति प्रसादयन् स्तुवन् विश्वरूपोपसंहारं प्रार्थयते-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पितेति । यत्प्रभावस्य प्रतिमोपमा न विद्यत इति हे अप्रतिमप्रभाव ! चेतनाचेतनात्मकलोकस्य पिता जनयिता ऽसि । न केवलं त्वमस्य जगतः पिता, किं तु सर्वैरपि पूजनीयचरणत्वात् पूज्यो गुरुः गरीयान् गुरोरपि गुरुत्वात् गुरुतरः । कथमेवमवगम्यत इति तत्राह—न त्वदिति । लोकत्रयशब्दः स्वाविद्याविजृम्भितानन्तकोटिब्रह्माण्डानामुपलक्षकः । तत्रापि त्वत्तुल्यो ऽन्यो नास्ति । न चेश्वरद्वयं श्रुतिः सोढुं पारयति । यत एवं त्वत्समस्य मृग्यत्वात् त्वत्तो ऽभ्यधिकः कुतो मे लभ्यते ? अतस्ते गुरुतरत्वं युक्तमित्यर्थः ।  
+यतः पित्रादिः पुत्रादिकृतमपराधं सहते प्राकृतो ऽपि, अतस्त्वमप्राकृतपितृत्वादनन्तापराधिनमपि मामनुगृह्णीष्वेत्याह—
+
+तस्मादिति । यस्मादेवंप्रभावो ऽसि, तस्मादीशमीड्यं त्वां प्रणम्य प्रकर्षेण दण्डवत् कायं प्रणिधाय यथा पुनः पुत्रस्यापराधं पिता सख्युरपराधं सखा प्रियाया अपराधं प्रियः क्षमते, तथा त्वमपि मदपराधसहस्रं हे देव ! सोढुमर्हसीति त्वामहं प्रसादये, प्रसीदेत्यर्थः ।  
+एवं भगवन्तं प्रसाद्य विश्वरूपोपसंहारं कुर्विति प्रार्थयते—
 </details>
 </details>
 
@@ -147,6 +173,11 @@ priyayah, of a beloved.
 
 ॥11.44॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Therefore I bow to Thee laying my body prostrate; I pray to Thee, the Ruler, the praiseworthy, for Thy favour; may Thou be pleased to bear with me as father with the son, friend with friend, and lover with the beloved.
+</details>
 </details>
 
 </div>
@@ -162,6 +193,14 @@ priyayah, of a beloved.
 <details><summary>शङ्करनारायणः</summary>
 
 11.44 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तस्मात्प्रणम्य प्रणिधाय कायं  
+प्रसादये त्वामहमीशमीड्यम् ।  
+पितेव पुत्रस्य सखेव सख्युः  
+प्रियः प्रियस्यार्हसि देव सोढुम् ॥ ४६ ॥
 </details>
 </details>
 
@@ -241,6 +280,16 @@ body; प्रसादये crave forgiveness; त्वाम् Thee; अ�
 ईड्यम् adorable; पिता father; प्रियः beloved; प्रियायाः to the beloved;
 अर्हसि (Thou) shouldst; देव O God; सोढुम् to bear.Commentary O Lord;
 take me to Thy bosom as a mother does her child. Forgive me for all tht I have hitherto spoken or done. Forgive my faults. Please overlook my past mistakes. I have done this through ignorance. Now I have come to Thee in submission. I beg Your pardon now.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore prostrating the body and bowing down to You, I entreat You, the adorable Lord, to be gracious; just as a father forgives his son, a friend his friend, and a lover his (beloved one) to please her, even so You should forgive me, O Lord.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore I bow and prostrate myself, and would propitiate you, the praiseworthy lord. Be pleased, O god! to pardon (my guilt) as a father (that of his) son, a friend (that of his) friend, or a husband (that of his) beloved.
 </details>
 </details>
 

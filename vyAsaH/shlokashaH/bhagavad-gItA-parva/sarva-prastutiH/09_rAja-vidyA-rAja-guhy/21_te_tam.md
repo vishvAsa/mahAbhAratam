@@ -42,6 +42,11 @@ title = "21 ते तम्"
 
 9.21 After enjoying the spacious world of heaven, they return to the world of mortals when the meritorious Karma forming the cause of that experience is exhausted. Thus, lacking in the knowledge established in the Vedanta and desiring only the attainment of heaven etc., they who follow the teaching of the three Vedas on sacrificial rites, come and go. After enjoying the trifling and transient pleasures of heaven, they return to Samsara again and again. But the great souls meditating on Me, who am incomparably dear to them, attain boundless and unsurpassed bliss and do not return to Samsara. Sri Krsna desribes their distinguishing features:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'They, after enjoying that spacious world of Svarga, merit (puṇya)-exhausted, enter into the world of mortals. Thus do the addictors to the ways of the three (Vedas),—pursuers of desires,—obtain the transitory (states).'²
+</details>
 </details>
 
 </div>
@@ -126,11 +131,29 @@ that of independence. This is the meaning.
 इत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २१</summary>
 
 त इति। ते स्वर्गे गताः पुरुषाः स्वर्गलोकं भुक्त्वा तल्लोकस्थान् भोगाननुभूयेत्यर्थः। पुण्ये स्वर्लोकभोगप्रदप्रारब्धकर्मविशेषे क्षीणे भोगवशान्नष्टे सति मर्त्यलोकं विशन्ति मुद्गरमुसलप्रहारादिभिः इन्द्रचोदितैराजानिकैर्देवैः निहताः सन्तो देवदेहं विहाय पुनर्मनुष्य- देहं प्रपद्यन्त इत्यर्थः। त्रयीधर्ममनुप्रपन्नाः कामकामा एवं गतागतं लभन्ते। त्रयी वेदत्रयं, तत्प्रतिपादितो धर्मः ज्योतिष्टोमादिकर्मरूपः, तं त्रयीधर्ममेवानुप्रपन्नाः, न तु निवृत्तिधर्मं शमदमादियुक्तसंन्यासमित्याह— केवलमिति। वैदिकं वेदोक्तं कर्म, प्रवृत्तिमार्गमिति भावः। अनुप्रपन्ना अनुसृत्य प्राप्ताः, प्रवृत्तिमार्गनिरतान् पूर्वान् मरीच्यादीननुसृत्य स्वयमपि तत्र प्रवृत्ता इत्यर्थः। पूर्वपूर्वजन्मकृतकर्मवासना- मनुसृत्य तत्रैव प्रवृत्ता इति वा। गतं गमनं स्वर्गं प्रतीति भावः। आगतम् आगमनं मर्त्यलोकं प्रतीति भावः। गतागतयोः समाहारो गतागतं गतागते इत्यर्थः। जन्ममरणलक्षणः संसारस्तेषामवर्जनीय इति भावः। एवकारार्थमाह— न त्विति। क्वचिदपि लोके स्वातन्त्यं स्वतन्त्रेणावस्थानं नैव लभन्ते। अहो! कामकामानां कर्मिणां दुरवस्थेति भावः॥२१॥
 
 [[४८२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+They, having enjoyed that spacious world of Svarga, their merit (puṇya) exhausted, enter the world of the mortals; thus following the Dharma of the Triad, desiring (objects of) desires, they attain to the state of going and returning.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच ते तमिति । ते सोमपाः स्वर्गकामिनः स्वर्गे गताः सन्तः विशालं स्वपुण्याधिक्येन बहुलं स्वर्गीय सुखविशेषं भुक्त्वानुभूय पश्चात्त्त्सुखभोगकारणे स्वपुण्ये क्षीणे सति मर्त्यलोकं विशन्ति । तं देहं त्यक्त्वा पुनरत्र जायन्त इत्यर्थः । एवं त्रयीधर्मं त्रयो वेदास्त्रयी कर्मकाण्डं तेनोक्तो धर्मस्त्रयीधर्मः, ऽत्रिकर्मकृत्तरति जन्ममृत्यूऽ, ऽदक्षिणावन्तो अमृतत्वं भजन्तेऽ इत्याद्यर्थवादपूर्वकं वेदैरुक्तं धर्मं कर्मैवानुप्रपन्नाः श्रुत्युक्तं कर्मैव निःश्रेयसाभ्युदयसिद्धौ परमकारणं न शमो न च दमो नापि च संन्यासो नैव ज्ञानं नैवेश्वरश्चेति निश्चयमनुसृत्य केवलकर्मैकनिष्ठाः कामकामाः काम्यन्त इति कामाः भौमा दिव्याश्च विषयास्तानेव कामयन्त इति कामकामा विषयभोगलम्पटा मीमांसकाः पण्डिता अप्येवमुक्तप्रकारेण गतागतं गतं चागतं च गतागतं गमनागमनमेवानुपरतं कर्मफलं लभन्ते । तत आगत्य जायन्ते जाताः पुनर्मृत्वा स्वर्गे गच्छन्त्येवं जननमरणप्रवाहे कामिनो मज्जन्तीत्यर्थः ।  
+एवमनीश्वरवादिनां कर्मैकशरणानां बाह्यज्ञानवतां कामिनां गतिं प्रतिपाद्याधुना निर्द्वन्द्वानां नित्यसत्त्वस्थानां निर्योगक्षेमाणामात्मवतां निष्कामाणां निरहंकारममकाराणां मदेकशरणानां ब्रह्मविदां योगक्षेममहमेव वहामीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ते तमिति । ते स्वर्गकामाः पशुसदृशबुद्धित्वात् तं स्वकाङ्क्षितं विपुलं स्वर्गलोकं तद्गतसुखस्य विपुलत्वात् विशालं तत्सुखं भुक्त्वा भोगप्रापकपुण्ये क्षीणे सति मृतिपर्यवसायित्वात् मर्त्यलोकं मनुष्यादिलोकं विशन्ति । एवमुक्तरीत्या त्रयाणां वेदत्रयविहितानां हौत्रादिधर्म्माणां समाहारस्त्रिधर्मं तदेव त्रैधर्म्यं त्रिवेदोक्तकर्म्मानुप्रपन्ना आश्रिता भूत्वा कामान् कामयन्त इति कामकामिनः कर्मफलाभिलाषावृतदृष्टित्वात् गतागतं गमनागमनं लभन्ते । ‘प्लवा ह्येता अदृढा यज्ञरूपा अष्टादशोक्तमवरं येषु कर्म । एतच्छ्रेयो ये ऽभिनन्दन्ति मूढा जरामृत्युं ते पुनरेवापि यन्ति꣡ ॥ इष्टापूर्तं मन्यमाना वरिष्ठं नान्यच्छ्रेयो वेदयन्ते प्रमूढाः । नाकस्य पृष्ठे सुकृते ऽनुभूत्वेमं लोकं हीनतरं वा विशन्ति꣢ ॥ ’ इति श्रुतेः ।  
+फलाभिसंधिनां योगक्षेमौ स्यातां तदभिसंधिं विना ज्ञानयज्ञेनैकत्वपृथक्त्वविश्वतोमुखत्वेन निष्कलसकलभावेन त्वामनन्यभक्त्या भजतां कथं योगक्षेमौ स्यातामित्यपेक्षायामाह--
 </details>
 </details>
 
@@ -155,6 +178,11 @@ that of independence. This is the meaning.
 भगवतो भोक्तृत्वेऽपि मद्भजनं भागवतैरनुष्ठितम्; देवतेति पित्राद्युपलक्षणम्
 त्रैविद्याद्यनुष्ठिताद्वरमुत्कृष्टफलम्। इत्यादिना श्लोकत्रयेण।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having enjoyed that vast region of Svarga, their merit getting diminished, they enter (come back to) the mortal world, again thus striking into the same path of the duties of the three Vedas, desiring enjoyments they attain (to the reward of going and coming back.)
+</details>
 </details>
 
 </div>
@@ -170,6 +198,41 @@ that of independence. This is the meaning.
 <details><summary>शङ्करनारायणः</summary>
 
 9.20-21 Traividyah etc. Te tam etc. Of course, they worship Me (Vasudeva) alone. However, the action \[like sacrifice\] is limited (or is known \[to them\]) by their aspiration for heaven only. Hence, on account of the weakness is their own being (sattva), they condition the action solely by the result of the heaven. That is why their religious act leads to rirth and thus they attain the state of going and coming. But \[on that account\] it is not the inherent nature of the sacrifice to beget rirth. For instance :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. २१०) ते तं भुक्त्वा स्वर्गलोकं विशालं  
+क्षीणे पुण्ये मर्त्यलोकं विशन्ति ।  
+एवं त्रयीधर्ममनुप्रपन्ना  
+गतागतं कामकामा लभन्ते ॥ २२ ॥
+
+ज्ञानरहितक्रियामात्रोपदेशपर्यवसितार्था  
+ऋग्यजुःसामलक्षणास्तिस्रो विद्या अधीयते विदन्ति वा त्रैविद्याः  
+मुख्यतया ब्राह्मणादयस्त्रैवर्णिकाः पूतपापाः आनिषेकात्  
+शास्त्रविहितसंस्कारसंपन्नत्वात् हतकल्मषाः, तथा  
+निर्वृत्तयथोक्तब्रह्मचर्याद्याश्रमनियमाः सन्तः सोमपाः  
+नित्यनैमित्तिकस्वकर्मानुष्ठाननिष्ठा इत्यर्थः, तथाविधाः सन्तो  
+देवतान्तरयजनविधिरूपैः यज्ञैः तैस्तैः  
+शास्त्रचोदितैर्यागविशेषैः सम्यग्ज्ञानाभावादविदन्तोऽपि मामेव  
+इष्ट्वा पूजयित्वा स्वर्गतिं देवलोकप्राप्तिं कामात्मानः सन्तः  
+प्रार्थयन्ते उपयाचन्ते, यतस्तैस्तैर्यज्ञविधिभिस्तांस्तान् देवविशेषान्  
+यजन्ते, इति विश्वतोमुखमेकं तत्त्वं मामेव यजन्ते । केवलं संप्रति  
+विद्याशक्त्याननुगृहीताः परं मदीयं भावमविदन्तो  
+भोगमात्रं यज्ञादिक्रियाफलं मन्यमानाः  
+स्वर्गमभिकाङ्क्षन्ति । ते तथाविधास्त्रैविद्या देहान्ते स्वकर्मोपनतं  
+स्वर्गलोकं विशालं विपुलं देवलोकं गत्वा तद्गतान् भोगान् भुक्त्वा  
+उपसेव्य स्वकर्मोपार्जिते पुण्ये तदनुरूपकालातिवाहनात् क्षीणे अन्तं  
+गते मर्त्यलोकं कर्मभूमिमिमां  
+स्वकर्मानुरूपजातिविशेषाश्रयणेन विशन्ति प्रतिपद्यन्ते । एवम् अनेन  
+क्रमेण त्रयीधर्मं वेदोक्तं स्वं स्वमाचारम् अनुप्रपन्नाः  
+समाश्रिताः सन्तः कामकामाः  
+स्वर्गादिभोगाभिकाङ्क्षिणश्चातुर्वर्णिका अपि गतागतं गतं  
+स्वर्गादिभूमौ गमनं, आगतं ततो भूयः  
+कर्मभूमावागमनं लभन्ते प्राप्नुवन्ति संसारबन्धभागिनः  
+पुनः पुनर्भवन्तीत्यर्थः ॥ २१ ॥ २२ ॥
+
+प्. २११) एतदन्तेन ग्रन्थेन ज्ञानमुक्त्वा विज्ञानमाह -
 </details>
 </details>
 
@@ -266,6 +329,16 @@ heavenworld; विशालम् vast; क्षीणे at the exhaustion of
 मर्त्यलोकम् the world of mortals; विशन्ति enter; एवम् thus; त्रयीधर्मम्
 of the three Vedas; अनुप्रपन्नाः abiding by; गतागतम् the state of goind and returning; कामकामाः desiring desires; लभन्ते attain.Commentary When the accumulated merit (the cause of heavenly pleasures) is exhausted;
 they descend to this world. They come and go. They have no independence.The Dharma of the three Mere Vedic ritual; enjoined by the three Vedas. KamaKamah The people whose minds are filled with Vasanas or worldly tendencies.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Having enjoyed the extensive heavenly sphere, when their virtue is exhausted, they enter the mortal world. Thus those who take refuge in the religion of the Vedas, desirous of enjoyments, go and come.
+</details>
+
+<details><summary>Telang</summary>
+
+And having enjoyed that great heavenly world, they enter the mortal world when (their) merit is exhausted. Thus those who wish for objects of desire, and resort to the ordinances of the three (Vedas), obtain (as the fruit) going and coming.
 </details>
 </details>
 

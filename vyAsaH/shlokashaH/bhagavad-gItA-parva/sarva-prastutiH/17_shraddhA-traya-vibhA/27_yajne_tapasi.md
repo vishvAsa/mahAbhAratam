@@ -40,6 +40,11 @@ title = "27 यज्ञे तपसि"
 
 17.27 Therefore, devotion of persons of the first three stations who follow the Vedas in respect of sacrifices, austerities and gifts is called Sat, since it is auspicious. So the Vedas, Vedic acts and the three stations, expressed by the term 'brahmana,' since they are characterised by their connection with the words 'Om Tat Sat,' are to be distinguished from what are not the Vedas and Vedic.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘To be implanted in Yajña, Tapas and Gifts, is called SAT; and all acts on that account are by Sat itself designated.’
+</details>
 </details>
 
 </div>
@@ -118,6 +123,7 @@ therefore-
 निर्देशस्य माहात्म्यमिति संपिण्डितार्थः।
 </details>
 
+
 <details><summary>रामरायः - २७</summary>
 
 यज्ञ इति। यज्ञे तपसि दाने च, पुरुषस्येति शेषः। स्थितिः सदित्युच्यते च। तदर्थीयं कर्म चैव सदित्यभिधीयत एव। स्थितिः निष्ठा, प्रवृत्तिरिति यावत्। यज्ञादिषु प्रवृत्तं पुरुषं दृष्ट्वा सत्स्थितिरयमिति प्रतियन्ति शिष्टाः। अतो यज्ञादिस्थितेः सच्छब्दाभिधेयत्वमिति भावः। यज्ञादिविषयैव स्थितिः सत्स्थितिरित्युच्यते, नान्यविषयेति कृत्वा यज्ञादिस्थितेः सत्स्थितित्वमुचितमित्यभिसन्धिः। नात्र सच्छब्दस्य सद्भावः साधुभावः प्राशस्त्यं वाऽर्थः, किन्तु यज्ञादिकर्मस्थितिरेवेति न पूर्वोक्तार्थसाङ्कर्यम्। न च यज्ञादिकर्मस्थितेरेव सच्छब्दार्थत्वे सत्स्थितिपदयोः पौनरुक्त्यमिति वाच्यम् ; ‘मृत्युञ्जयः शिवः’ इतिवत् ‘सती स्थितिः’ इत्यस्योपपत्तेर्विशेष्यमपि विशेष्यान्तरे सति विशेषणभावे पर्यवस्यति हि। एवं यज्ञादिविषयस्थितिवाच्यपि सच्छब्दः स्थितिशब्दप्रयोगे सति यज्ञादिविषयत्वमात्रे पर्यवस्यतीति। तदर्थीयमिति। तानि यज्ञदानतपांस्येवार्थाः प्रयोजनानि तदर्थाः, तेषामिदं तदर्थीयं तदर्थमित्यर्थः। यज्ञदानतपोनिर्वर्तकं धनार्जनादिकर्मेति भावः। एवं तच्छब्दस्य पूर्वोक्तयज्ञादिपरामर्शित्वमभ्युपेत्य व्याख्याय, अथ प्रकृतपरामर्शित्वमभ्युपेत्य व्याख्याना- न्तरमाह— अथवेति। प्रकृताभिधानत्रयवानीश्वर इह तच्छब्दार्थः। तस्यार्थः प्रयोजनं स्वाज्ञानिर्वर्तनम् , तस्येदं तदर्थीयम्। ईश्वरा- ज्ञानिर्वर्तनमात्रफलकमित्यर्थः। फलाभिसन्ध्यादिरहितमिति यावत्। कर्तव्यमित्येव हि कुशलेन कर्म कार्यमिति प्राग् दर्शितम्। एतस्य चेश्वरार्थस्य कर्मणः सत्त्वं बन्धाहेतुत्वाच्चित्तशुद्धिद्वारा ज्ञानप्राप्तिहेतुत्वादिप्रयुक्तम्। अन्यद्धि बन्धहेतुत्वादिना दुष्टं कर्मासदेव यत्फलाभिसन्ध्यादिमत्। तस्मादीश्वरार्थं कर्म सदित्युच्यते। नेदं प्रशस्तकर्मत्वरूपं सत्कर्मत्वं पौनरुक्त्यात् , किन्तु ईश्वरार्थकर्मत्व- रूपमेव। तस्मादीश्वरार्थे कर्मणि सत्कर्मेति प्रयोगः। श्रद्धापूर्वकं यथा तथेति प्रयोगक्रियाविशेषणम्। अभिधानत्रयम् ॐ तत् सदिति नामत्रयम् , तस्य प्रयोगेण उच्चारणेन। 
@@ -129,6 +135,20 @@ therefore-
 [[८३९]]
 
 सात्त्विकमिति। ॐ तत्सदिति निर्देशेन कर्मण ईश्वरार्थीयत्वस्य जातत्वादिति भावः। अत एव सन्ध्यावन्दनादिकमपि कर्म कृत्वा वृद्धाः ‘ॐ तत्सद्ब्रह्मार्पणमस्तु’ इति ब्रुवन्ति, ॐ तत्सदिति निर्देशेन, ब्रह्मार्पणेन च तत्कर्मणः साद्गुण्यलाभार्थमिति बोध्यम् ॥२७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Devotion to sacrifice, austerity and gift is also spoken of as 'Sat'; and even action in connection with these is called 'Sat.'
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सदिति । पुत्रस्याविद्यमानस्यासतो जन्मनि सद्भावे असाधोः साधुभावे च ब्रह्मणस्तृतीयमभिधानं सदित्येव प्रयुज्यते । यथा सद्भावसाधुभावयोः सच्छब्दः प्रयुक्तः तथा विवाहादौ प्रशस्ते कर्मणि हे पार्थ ! सच्छब्दो युज्यते प्रयुज्यत इत्यर्थः ।  
+विधाऽन्तरेण सच्छब्दस्य विनियोगं विवृणोति—
+
+यज्ञ इति । यज्ञे तपसि दाने च या स्थितिः तात्पर्येणावस्थानं सा सदिति चोच्यते । ब्रह्मवादिभिरिति शेषः । यस्य ब्रह्मणो ऽभिधानत्रयं प्रकृतमों तत्सदिति यज्ञदानतपःक्रियाऽऽदिकं सर्वं तदर्थीयं फलाभिसंधिवैकल्येन यज्ञादिकर्मणामनुष्ठीयमानत्वात् सर्वं सदित्येवाभिधीयते । तदेतद्यज्ञादिकं कर्म रजस्तमोदोषेण विगुणत्वं गतमपि ॐ तत्सदिति ब्रह्मणो ऽभिधानयोगात् सात्त्विकत्वमुपेत्य साद्गुण्यं भजेदित्यर्थः ।  
+यतः श्रद्धापूर्वकमनुष्ठीयमानं कर्म चित्तशुद्धिगम्यज्ञानद्वारा मोक्षहेतुर्भवति, अतो ऽश्रद्धया ऽनुष्ठीयमानं कर्मजातं सर्वमसदेवेत्युपसंहरति—
 </details>
 </details>
 
@@ -146,6 +166,11 @@ therefore-
 
 ॥17.27॥ यज्ञे तपसि ৷৷. कर्म चैव इत्यनेन यज्ञादिषु सच्छब्दो व्याख्यातः।
 तेन ब्रह्मविषयत्वेन निष्ठया चेति लब्धम्।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The presence of the Lord in the sacrificial act, in the act of charity and austerity, is also denoted by Sat. Even the act which is intended for the Lord denoted by SAT is also called Sat.
 </details>
 </details>
 
@@ -259,6 +284,16 @@ and so any act for such purposes is named Sat.
 action; च and; एव also; तदर्थीयम् in connection with these or for the sake of the Supreme; सत् Sat; इति thus; एव even; अभिधीयते is called.Commentary If you perform sacrifice; austerity; gift and all actions in a spirit of total surrender to the Lord or the Eternal Being with purity and sincerity of heart; you will attain the highest goal of life or immortality; freedom and eternal bliss. If you do them in the name and for the sake of Brahman you will attain perfection and supreme peace of the Absolute.If you pin your faith on the glory and power of this name Om or Om Tat Sat; you will be freed from the bondage of birth and death. If you perform any sacrifice; austerity or charity or any action in a selfless and motiveless spirit; surrendering all the actions and their rewards to the Lord and if you utter the word Sat with faith;
 feeling and devotion; you will attain perfection and success in the action.Even the imperfect and nonSattvic acts of sacrifice; austerity and gift will be turned into perfect and Sattvic ones.These Sacrifice;
 austerity and gift.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Steadiness in sacrifice, austerity and gift is also called 'Sat'; as also work even done indirectly for the sake of the Lord is verily called 'Sat'.
+</details>
+
+<details><summary>Telang</summary>
+
+penances, and gifts, is called 'Sat;' and (all) action, too, of which that is the object, is also called 'Sat.'
 </details>
 </details>
 

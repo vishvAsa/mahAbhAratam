@@ -29,6 +29,11 @@ title_full = "118 कीड़ेका क्रमशः क्षत्रि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'It is in consequence of a meritorious act, O worm, that thou, though born in the intermediate order of being, art not stupefied. That act is mine, O worm, in consequence of which thou art not stupefied. In consequence of the puissance of my penances, I am able to rescue a being of demerit by granting him a sight only of my person. There is no stronger might than the might that attaches to penances, I know, O worm, that thou hast taken birth in the order of worms through the evil acts of thy past life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभेन कर्मणा यद्वै तिर्यग्योनौ न मुह्यसे।  
@@ -74,6 +79,11 @@ _व्यासजीने कहा—_ कीट! तुम जिस शु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, however, thou thinkest of attaining to righteousness and merit, thou mayst again attain to it. Deities as well as beings crowned with ascetic success, enjoy or endure the consequence of acts done by them in this field of action. Amongst men also, when acts of merit are performed, they are performed from desire of fruit (and not with disregard for fruit). The very accomplishment that one seeks to acquire are sought from desire of the happiness they will bring.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानामि पापैः स्वकृतैर्गतं त्वां कीट कीटताम्।  
@@ -93,6 +103,11 @@ _व्यासजीने कहा—_ कीट! तुम जिस शु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Learned or ignorant (in a former life) the creature that is, in this life, destitute of speech and understanding and hands and feet, is really destitute of everything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +158,11 @@ _व्यासजीने कहा—_ कीट! तुम जिस शु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that becomes a superior Brahmana adores, while alive, the deities of the sun and the moon, uttering diverse sacred Mantras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +215,11 @@ _व्यासजीने कहा—_ कीट! तुम जिस शु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O worm, thou shalt attain to that state of existence. Attaining to that status, thou wilt enjoy all the elements converted into articles of enjoyment. When thou hast attained to that state, I shall impart to thee Brahma. Or, if thou wishest, I may place thee in any other status!' The worm, agreeing to the words of Vyasa, did not leave the road, but remained on it. Meanwhile, the large vehicle which was coming in that direction came to that spot. Torn to pieces by the assault of the wheels, the worm gave up his life-breath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथेति प्रतिश्रुत्य कीटो वर्त्मन्यतिष्ठत।  
@@ -223,6 +248,21 @@ _व्यासजीने कहा—_ कीट! तुम जिस शु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Born at last in the Kshatriya order through the grace of Vyasa of immeasurable puissance, he proceeded to see the great Rishi. He had, before becoming a Kshatriya, to pass through diverse orders of being, such as hedgehog and Iguana and boar and deer and bird, and Chandala and Sudra and Vaisya. Having given an account of his various transformations unto the truth-telling Rishi, and remembering the Rishi's kindness for him, the worm (now transformed into a Kshatriya) with joined palms fell at the Rishi's feet and touched them with his head.' [^g13_13_118_1_n1] [^g13_13_118_1_n2] [^g13_13_118_1_n3] [^g13_13_118_1_n4]
+
+[^g13_13_118_1_n1]: What the sage says is that the fact of the worm's being able to recollect the incidents of his past life is due to some meritorious act. That meritorious act is the very sight of the sage which the worm has been fortunate to obtain.
+
+[^g13_13_118_1_n2]: The sense is that among human beings also, acts are done with the intention of securing happiness. In other words, human beings also enjoy the fruits of their good acts and endure those of their evil ones.
+
+[^g13_13_118_1_n3]: Literally, the verse runs,--what is that which would forsake a creature that is destitute of etc.,' meaning that such a creature has been already forsaken by everything. Hence, 'the worm that is destitute of speech, etc.' is destitute of everything. Its condition is really fraught with great misery.
+
+[^g13_13_118_1_n4]: Jugupsita smritih jata is the paraphrase.
+
+"The worm said, 'My present status is that high one which is coveted by all and which is attainable by the possession of the ten well-known attributes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +331,11 @@ _व्यासजीने कहा—_ कीट! तुम जिस शु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, I who was formerly a worm have thus attained to the status of a prince. Elephants of great strength, decked with golden chains, bear me on their backs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तदतुलं स्थानमीप्सितं दशभिर्गुणैः।  
@@ -310,6 +355,11 @@ _कीट (क्षत्रिय) ने कहा—_ भगवन्! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto my cars are yoked Kamvoja steeds of high mettle. Numerous vehicles, unto which are attached camels and mules, bear me. With all my relatives and friends I now eat food rich with meat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +401,11 @@ _कीट (क्षत्रिय) ने कहा—_ भगवन्! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Worshipped by all, sleep, O highly blessed one, on costly beds in delightful rooms into which disagreeable winds cannot blow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहेषु स्वनिवासेषु सुखेषु शयनेषु च।  
@@ -377,6 +432,11 @@ _कीट (क्षत्रिय) ने कहा—_ भगवन्! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Towards the small hours of every night, Sutas and Magadhas and encomiasts utter my praises even as the deities utter the agreeable praises of Indra, their chief. Through the grace of thyself that art firm in truth and endued with immeasurable energy, I who was before a worm have now become a person of the royal order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेष्वपररात्रेषु सूमागधबन्दिनः ।  
@@ -402,6 +462,11 @@ _कीट (क्षत्रिय) ने कहा—_ भगवन्! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I bow my head to thee, O thou of great wisdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +513,11 @@ _कीट (क्षत्रिय) ने कहा—_ भगवन्! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou command me as to what I should do now.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्चितोऽहं त्वया राजन् वाग्भिरद्य यदृच्छया।  
@@ -467,6 +537,11 @@ _व्यासजीने कहा—_ राजन्! आज तुमन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ordained by the puissance of thy penances, even this happy status hath now become mine!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +570,11 @@ _व्यासजीने कहा—_ राजन्! आज तुमन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'I have today been worshipped by thee, O king, with diverse words expressive of reverence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम ते दर्शनं प्राप्तं तच्च वै सुकृतं त्वया।  
@@ -522,6 +602,11 @@ _व्यासजीने कहा—_ राजन्! आज तुमन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Transformed into a worm, thy memory had become clouded. That memory has again appeared.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -558,6 +643,11 @@ _व्यासजीने कहा—_ राजन्! आज तुमन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sin thou committed in a former life has not yet been destroyed,--that sin, viz., which was earned by thee while thou wert a Sudra covetous of wealth and cruel in behaviour and hostile to the Brahmanas. Thou wert able to obtain a sight of my person. That was an act of merit to thee while thou wert a worm. In consequence of thy having saluted and worshipped me thou shalt rise higher, for, from the Kshatriya order thou shalt rise to the status of a Brahmana, if only thou castest off thy life-breaths on the field of battle for the sake of kine or Brahmanas. O prince, enjoying much felicity and performing many sacrifices with copious presents, thou shalt attain to heaven and transformed into eternal Brahma, thou wilt have perfect beatitude. Those that take birth in the intermediate order (of animals) become (when they rise) Sudras. The Sudra rises to the status of the Vaisya; and the Vaisya to that of the Kshatriya. The Kshatriya who takes pride in the discharge of the duties of his order, succeeds in attaining to the status of a Brahmana. The Brahmana, by following a righteous conduct, attains to heaven that is fraught with great felicity.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

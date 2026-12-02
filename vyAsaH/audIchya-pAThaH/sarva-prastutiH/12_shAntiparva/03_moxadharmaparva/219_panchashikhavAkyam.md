@@ -29,6 +29,13 @@ title_full = "219 पंचशिखके द्वारा मोक्ष-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Janadeva of the race of Janaka, thus instructed by the great Rishi Panchasikha, once more asked him about the topic of existence or nonexistence after death.'
+
+"Janadeva said, 'O illustrious one, if no person retains any knowledge after departing from this state of being, if, indeed, this is true, where then is the difference between Ignorance and Knowledge?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनको जनदेवस्तु ज्ञापितः परमर्षिणा।  
@@ -61,6 +68,11 @@ _भीष्मजी कहते हैं—_ राजन्! महर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What do we gain then by knowledge and what do we lose by ignorance? Behold, O foremost of regenerate persons, that if Emancipation be: such, then all religious acts and vows end only in annihilation. Of what avail would then the distinction be between heedfulness and heedlessness?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् यदि न प्रेत्य संज्ञा भवति कस्यचित्।  
@@ -81,6 +93,11 @@ _जनकने पूछा—_ भगवन्! यदि मृत्यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If Emancipation means dissociation from all objects of pleasurable enjoyment or an association with objects that are not lasting, for what then would men cherish a desire for action, or, having set themselves to action, continue to devise the necessary means for the accomplishment of desired ends?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमुच्छेदनिष्ठं स्यात् पश्य चैतद् द्विजोत्तम।  
@@ -100,6 +117,11 @@ _जनकने पूछा—_ भगवन्! यदि मृत्यु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What then is the truth (in connection with this topic)?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +148,11 @@ _जनकने पूछा—_ भगवन्! यदि मृत्यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Beholding the king enveloped in thick darkness, stupefied by error, and become helpless, the learned Panchasikha tranquillised him by once more addressing him in the following words, 'In this (Emancipation) the consummation is not Extinction. Nor is that consummation any kind of Existence (that one can readily conceive). This that we see is a union of body, senses, and mind. Existing independently as also controlling one another, these go on acting. The materials that constitute the body are water, space, wind, heat, and earth. These exist together (forming the body) according to their own nature. They disunite again according to their own nature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमसा हि प्रतिच्छन्नं विभ्रान्तमिव चातुरम्।  
@@ -147,6 +174,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Space and wind and heat and water and earth,--these five objects in a state of union constitute the body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्छेदनिष्ठा नेहास्ति भावनिष्ठा न विद्यते।  
@@ -167,6 +199,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The body is not one element.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +231,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Intelligence, stomachic heat, and the vital breaths, called Prana, etc., that are all wind,--these three are said to be organs of action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकाशोवायुरूष्मा च स्नेहो यश्चापि पार्थिवः।  
@@ -214,6 +256,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The senses, the objects of the senses (viz., sound, form, etc.), the power (dwelling in those objects) in consequence of which they become capable of being perceived, the faculties (dwelling in the senses) in consequence of which they succeed in perceiving them, the mind, the vital breaths called Prana, Apana and the rest, and the various juices and humours that are the results of the digestive organs, flow from the three organs already named.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +290,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing, touch, taste, vision, and scent,--these are the five senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रवणं स्पर्शनं जिह्वा दृष्टिर्नासा तथैव च।  
@@ -262,6 +314,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They have derived their attributes from the mind which, indeed, is their cause. The mind, existing as an attribute of Chit has three states, viz., pleasure, pain, and absence of both pleasure and pain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +360,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sound, touch, form, taste, scent, and the objects to which they inhere,--these till the moment of one's death are causes for the production of one's knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु कर्मविसर्गश्च सर्वतत्त्वार्थनिश्चयः ।  
@@ -323,6 +385,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the senses rest all acts (that lead to heaven), as also renunciation (leading to the attainment of Brahma), and also the ascertainment of truth in respect of all topics of enquiry.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं गुणसमाहारमात्मभावेन पश्यतः ।  
@@ -342,6 +409,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The learned say that ascertainment (of truth) is the highest object of existence, and that it is the seed or root of Emancipation; and with respect to Intelligence, they say that leads to Emancipation and Brahma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +461,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That person who regards this union of perishable attributes (called the body and the objects of the senses) as the Soul, feels, in consequence of such imperfection of knowledge, much misery that proves again to be unending.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्याग एव हि सर्वेषां युक्तानामपि कर्मणाम्।  
@@ -429,6 +506,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those persons, on the other hand, who regard all worldly objects as not-Soul, and who on that account cease to have any affection or attachment for them, have never to suffer any sorrow for sorrow, in their case stands in need of some foundation upon which to rest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य मार्गोऽयमद्वैधः सर्वत्यागस्य दर्शितः।  
@@ -449,6 +531,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this connection there exists the unrivalled branch of knowledge which treats of Renunciation. It is called Samyagradha. I shall discourse to thee upon it. Listen to it for the sake of thy Emancipation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चज्ञानेन्द्रियाण्युक्त्वा मनःषष्ठानि चेतसि ।  
@@ -468,6 +555,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Renunciation of acts is (laid down) for all persons who strive earnestly for Emancipation. They, however, who have not been taught correctly (and who on that account think that tranquillity may be attained without renunciation) have to bear a heavy burthen of sorrow. Vedic sacrifices and other rites exist for renunciation of wealth and other possessions. For renunciation of all enjoyments exist vows and fasts of diverse kinds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +587,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For renunciation of pleasure and happiness, exist penances and yoga. Renunciation, however, of everything, is the highest kind of renunciation. This that I shall presently tell thee is the one path pointed out by the learned for that renunciation of everything. They that betake themselves to that path succeed in driving off all sorrow. They, however, that deviate from it reap distress and misery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाक् च शब्दविशेषार्थमिति पञ्चान्वितं विदुः।  
@@ -514,6 +611,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+First speaking of the five organs of knowledge having the mind for the sixth, and all of which dwell in the understanding, I shall tell thee of the five organs of action having strength for their sixth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +637,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The two hands constitute two organs ok action. The two legs are the two organs for moving from one place to another. The sexual organ exists for both pleasure and the continuation of the species. The lower duct, leading from the stomach downwards, is the organ for expulsion of all used-up matter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं पञ्चत्रिका ह्येते गुणास्तदुपलब्धये।  
@@ -554,6 +661,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The organs of utterance exist for the expression of sounds. Know that these five organs of action appertain or belong to the mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +707,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These are the eleven organs of knowledge and of action (counting the mind).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतुष्टिः परितापश्च शोको लोभस्तथाऽक्षमा।  
@@ -614,6 +731,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should quickly cast off the mind with the understanding.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +763,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the act of hearing, three causes must exist together, viz., two ears, sound, and the mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र यत् प्रीतिसंयुक्तं काये मनसि वा भवेत्।  
@@ -660,6 +787,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The same is the case with the perception of touch; the same with that of form; the same with that of taste and smell. These fifteen accidents or attributes are needed for the several kinds of perception indicated. Every man, in consequence of them, becomes conscious of three separate things in respect of those perceptions (viz., a material organ, its particular function, and the mind upon which that function acts). There are again (in respect of all perceptions of the mind) three classes, viz., those that appertain to Goodness, those that appertain to Passion, and those that appertain to Darkness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -681,6 +813,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Into them run, three kinds of consciousness, including all feelings and emotions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ यन्मोहसंयुक्तं काये मनसि वा भवेत्।  
@@ -700,6 +837,13 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Raptures, satisfaction, joy, happiness, and tranquillity, arising in the mind from any Perceptible cause or in the absence of any apparent cause, belong to the attribute of Goodness. Discontent, regret, grief, cupidity, and vindictiveness, causeless or occasioned by any perceptible cause, are the indications of the attribute known as Passion. Wrong judgment, stupefaction, heedlessness, dreams, and sleepiness, however caused, belong to the attribute of Darkness.
+
+Whatever state of consciousness exists, with respect to either the body or the mind, united with joy or satisfaction, should be regarded as due to the quality of Goodness. Whatever state of consciousness exists united with any feeling of discontent or cheerlessness should be regarded as occasioned by an accession of the attribute of Passion into the mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -749,6 +893,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever state, as regards either the body or the mind, exists with error or heedlessness, should be known as indicative of Darkness which is incomprehensible and inexplicable. The organ of hearing rests on space; it is space itself (under limitations); (Sound has that organ for its refuge). (Sound, therefore, is a modification of space). In perceiving sound, one may not immediately acquire a knowledge of the organ of hearing and of space. But when sound is perceived, the organ of hearing and space do not long remain unknown. (By destroying the ear, sound and space, may be destroyed; and, lastly, by destroying the mind all may be destroyed).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वकर्मयुगपद्भावो दशस्वेतेषु तिष्ठति ।  
@@ -768,6 +917,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The same is the case with the skin, the eyes, the tongue, and the nose constituting the fifth. They exist in touch, form, taste, and smell. They constitute the faculty of perception and they are the mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +963,13 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Each employed in its own particular function, all the five organs of action and five others of knowledge exist together, and upon the union, of the ten dwells the mind as the eleventh and upon the mind the understanding as the twelfth.
+
+If it be said that these twelve do not exist together, then the consequence that would result would be death in dreamless slumber. But as there is no death in dreamless slumber, it must be conceded that these twelve exist together as regards themselves but separately from the Soul. The co-existence of those twelve with the Soul that is referred to in common speech is only a common form of speech with the vulgar for ordinary purposes of the world. The dreamer, in consequence of the appearance of past sensual impressions, becomes conscious of his senses in their subtile forms, and endued as he already is with the three attributes (of goodness, passion, and darkness), he regards his senses as existing with their respective objects and, therefore, acts and moves about with an imaginary body after the manner of his own self while awake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तमोपहतं चित्तमाशु संहारमध्रुवम्।  
@@ -849,6 +1010,13 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That dissociation of the Soul from the understanding and i the mind with the senses, which quickly disappears, which has no stability, and which the mind causes to arise only when influenced by darkness, is felicity that partakes, as the learned say, of the nature of darkness and is experienced in this gross body only. (The felicity of Emancipation certainly differs from it).
+
+Over the felicity of Emancipation also, the felicity, viz., which is awakened by the inspired teaching of the Vedas and in which no one sees the slightest tincture of sorrow,--the same indescribable and truth concealing darkness seems to spread itself (but in reality the felicity of Emancipation is unstained by darkness). Like again to what occurs in dreamless slumber, in Emancipation also, subjective and objective existences (from Consciousness to objects of the senses, all included), which have their origin in one's acts, are all discarded. In some, that are overwhelmed by Avidya, these exist, firmly grafted with them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेष प्रसंख्यातः स्वकर्मप्रत्ययो गुणः।  
@@ -868,6 +1036,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto others who have transcended Avidya and have won knowledge, they never come at any time. They that are conversant with speculations about the character of Soul and not-Soul, say that this sum total (of the senses, etc.) is body (kshetra). That existent thing which rests upon the mind is called Soul (kshetrajna).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1045,6 +1218,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When such is the case, and when all creatures, in consequence of the well-known cause (which consists of ignorance, desire, and acts whose beginning cannot be conceived), exist, due also to their primary nature (which is a state of union between Soul and body), (of these two) which then is destructible, and how can that (viz., the Soul), which is said to be eternal, suffer destruction?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोर्णनाभिः परिवर्तमान-  
@@ -1098,6 +1276,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As small rivers falling into larger ones lose their forms and names, and the larger ones (thus enlarged) rolling into the ocean, lose their forms and names too, after the same manner occurs that form of extinction of life called Emancipation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1166,6 +1349,11 @@ _भीष्मजी कहते हैं—_ राजन्! स्वय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This being the case, when jiva which is characterised by attributes, is received into the Universal Soul, and when all its attributes disappear, how can it be the object of mention by differentiation?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं हि यः पठति विमोक्षनिश्चयं  
@@ -1193,6 +1381,11 @@ _भीष्मजी कहते हैं—_ राजन्! स्वय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One who is conversant with that understanding which is directed towards the accomplishment of Emancipation and who heedfully seeks to know the Soul, is never soiled by the evil fruits of his acts even as a lotus leaf though dipped in water is never soaked by it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1234,6 +1427,11 @@ _भीष्मजी कहते हैं—_ राजन्! स्वय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When one becomes freed from the very strong bonds, many in number, occasioned by affection for children and spouses and love for sacrifices and other rites, when one casts off both joy and sorrow and transcends all attachments, one then attains to the highest end and entering into the Universal Soul becomes incapable of differentiation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजन् ददंस्तथा जुह्वन् पालयन् पृथिवीमिमाम्।  
@@ -1256,6 +1454,13 @@ _भीष्मजी कहते हैं—_ राजन्! स्वय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When one has understood the declarations of the Srutis that lead to correct inferences (about Brahma) and has practised those auspicious virtues which the same and other scriptures inculcate, one may lie down at ease, setting at nought the fears of decrepitude and death.
+
+When both merits and sins disappear, and the fruits, in the form of joy and sorrow, arising therefrom, are destroyed, men, unattached to everything, take refuge at first on Brahma invested with personality, and then behold impersonal Brahma in their understandings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1305,6 +1510,11 @@ _जनकने कहा—_ ब्राह्मण! मैं तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Jiva in course of its downward descent under the influence of Avidya lives here (within its cell formed by acts) after the manner of a silk-worm residing within its cell made of threads woven by itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तथा तेन मैथिलेन द्विजोत्तमः।  
@@ -1324,6 +1534,11 @@ _जनकने कहा—_ ब्राह्मण! मैं तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the freed silk-worm again that abandons its cell, jiva also abandons its house generated by its acts. The final result that takes place is that its sorrows are then destroyed like a clump of earth falling with violence upon a rocky mass.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1345,6 +1560,11 @@ _जनकने कहा—_ ब्राह्मण! मैं तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the Ruru casting off its old horns or the snake casting off its slough goes on without attracting any notice, after the same manner a person that is unattached casts off all his sorrows. As a bird deserts a tree that is about to fall down upon a piece of water and thus severing itself from it alights on a (new) resting place, after the same manner the person freed from attachments casts off both joy and sorrow and dissociated even from his subtile and subtiler forms attains to that end which is fraught with the highest prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा प्रययौ विप्रस्तज्जिज्ञासुर्द्विजोत्तमः ।  
@@ -1364,6 +1584,11 @@ _जनकने कहा—_ ब्राह्मण! मैं तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Their own ancestor Janaka, the chief of Mithila, beholding his city burning in a conflagration, himself proclaimed, 'In this conflagration nothing of mine is burning.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1425,6 +1650,11 @@ _जनकने कहा—_ ब्राह्मण! मैं तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Janadeva, having listened to these words capable of yielding immortality and uttered by Panchasikha, and arriving at the truth after carefully reflecting upon everything that the latter had said, cast off his sorrows and lived on in the enjoyment of great felicity. He who reads this discourse, O king, that treat of emancipation and who always reflects upon it, is never pained by any calamity, and freed from sorrow, attains to emancipation like Janadeva, the ruler of Mithila after his meeting with Panchasikha.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

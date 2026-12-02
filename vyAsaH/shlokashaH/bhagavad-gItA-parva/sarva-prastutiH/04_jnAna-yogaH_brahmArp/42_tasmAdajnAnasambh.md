@@ -40,6 +40,11 @@ title = "42 तस्मादज्ञानसम्भूतं"
 
 4.42 Therefore, after sundering this doubt concerning the self, born of beginningless ignorance and present in the heart, by the sword of the knowledge of the self in the manner explained before, practise the Karma Yoga taught by Me. For that, rise up, O Arjuna.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘With the sword of wisdom, then, Bhārata!,footnote{Arjuna, (see note 2, p. 42).} cleaving all this ignorance-born doubt settling in thy heart, arise, and practise (karma) yoga.’
+</details>
 </details>
 
 </div>
@@ -158,11 +163,14 @@ with regard to the Self, it is really one's own.
 कर्मनिष्ठा च हरिणेहोपसंहृता।
 </details>
 
+
 <details><summary>रामरायः - ४२</summary>
 
 तस्मादिति। तस्माच्छब्दार्थमाह— यस्मादित्यादिना। हेतुरेव हेतुकः, अशुद्धिभयादीनां हेतुकः ज्ञानेन सञ्छिन्नश्च संशयो यस्य सः ज्ञानसञ्छिन्नाशुद्धिभयादिहेतुसंशयः इत्यर्थः। तच्च ज्ञानं कस्माज्जायत इत्यत आह— कर्मयोगानुष्ठानादिति। अशुद्धिक्षयहेतुकेति पाठे अशुद्धिक्षयो हेतुर्यस्य तत् तथोक्तमिति ज्ञानविशेषणम्। कुतः कर्मभिर्न निबध्यते? इत्यत आह— ज्ञानाग्नीति। तस्मादित्यस्यार्थान्तरमाह— यस्माच्चेति। ज्ञानं च कर्म च ज्ञानकर्मणी प्रत्येकानुष्ठानविषये इत्यर्थः। तयोः युगपदनुष्ठानासम्भवस्य प्रागेवोक्तत्वात्। [^१_२५८]तयोरनुष्ठानविषये। तस्मादिति। कर्मज्ञानयोगानुष्ठानजन्यज्ञानाग्नेः सर्वकर्मदाहकत्वान्निःसंशयेन ज्ञानकर्मानुष्ठानस्य कर्तव्यत्वाच्चेत्यर्थः। हे भारत! अज्ञानसम्भूतं हृत्स्थमेनम् आत्मनः संशयं ज्ञानासिना छित्त्वा योगमातिष्ठ, उत्तिष्ठ। अविवेकाद् आत्मानात्मविवेकाभावात्। यद्वा यस्माद् विवेको न भवति तदविवेकं भावरूपम् , मायेति यावत्। आत्मन इति विषयविषयिभावरूपे सम्बन्धे शेषे षष्ठीत्याह— आत्मविषयत्वादिति। आत्मविषयमित्यर्थः। अन्यथा यथाश्रुतार्थे दोषमाह— न हीति। संशयं छित्त्वेत्यनेनैव स्वसंशयं छित्त्वेत्यर्थलाभो भवति, परसंशयस्याच्छेत्तव्यत्वेनैव व्यावृत्तेः परसंशयं छित्त्वेत्यर्थाप्रसक्तेः। 
 
 नन्वयमात्मसंशयः कस्य भवतीत्यत आह— स्वस्यैवेति। किमहं नित्य आत्मा उतानित्य इत्यादिरूपस्य स्वस्मिन्नेव संशयस्य सर्वाविद्वदनुभवसिद्धत्वादिति भावः। एनमिति शब्दार्थमाह— स्वविनाशहेतुभूतमिति। संशयात्मा विनश्यतीत्युक्तत्वादिति भावः। [^२_२५८]योगशब्दोऽत्रोपायपरः इत्याह— सम्यगिति। कर्मानुष्ठानं कुर्विति। ज्ञाननिष्ठायां तवानधिकारादिति भावः। 
+
+
 
 [^१_२५८]: तयोः ज्ञानकर्मणोः। 
 
@@ -175,6 +183,26 @@ with regard to the Self, it is really one's own.
 इति बेल्लङ्कोण्डोपनामकरामकविकृतौ श्रीभगवद्गीताभाष्यार्कप्रकाशे चतुर्थोऽध्यायः॥
 
 [[२५९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Therefore with the sword of wisdom cleave asunder this doubt of the Self lying in the heart and born of ignorance, and resort to Yoga. Arise, O Bhârata.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां चतुर्थोऽध्यायः ।  
+तस्मादिति । यस्मात्संशयवान् तद्दोषेणव कर्मज्ञानयोगयोरन्यतरप्रवृत्त्यनुपपत्त्या स्वयमुभयभ्रष्टो भवति तस्मात् हे भारत, त्वमज्ञानसंभूतं स्वस्याविक्रियब्रह्मात्मत्वादर्शनलक्षणं यदज्ञानं तस्मादेव संभूतमात्मनः स्वस्य हृत्स्थं चित्तगतं संशयं मोक्षसाधनं ज्ञानं वाऽन्यद्वा, ज्ञानं च परोक्षं वाऽपरोक्षं वा, ज्ञानेनाविद्यातत्कार्याणां निःशेषनिवृत्तिरस्ति वा नवेत्यादिलक्षणं संदेहं ज्ञानासिना ज्ञानं ब्रह्मैवाहमिति स्वस्य निर्विकारेऽद्वितीये परे ब्रह्मप्येवात्मप्रत्ययोऽप्रतिबद्धस्तदेवासिस्तेनैवं निरुक्तलक्षणं संशयमात्मनाशकं छित्त्वोत्तिष्ठ व्युत्थाय योगं कर्मयोगमातिष्ठ समाचर । युध्यस्वेत्यर्थः ।  
+इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमदानन्दात्मसरस्वती शिष्य श्रीशंकरानन्दसरस्वतीकृतौ गीतातत्पर्यबोधिन्यां चतुर्थोऽध्यायः ।  
+‘कर्मण्यकर्म यः पश्येत्’ इत्यारभ्य कर्मसंन्यासमुपक्रम्य ‘ज्ञानाग्निदग्धकर्माणं’, ‘शारीरं केवलं कर्म’, ‘यदृच्छालाभसंतुष्टः’, ‘सर्वं कर्माखिलं पार्थ’, ‘ज्ञानाग्निः सर्वकर्माणि’, ‘योगसंन्यस्तकर्माणम्’ इत्येतैर्वाक्यैर्ब्रह्मविदो ब्रह्मनिष्ठस्य कर्तव्यः कर्मसंन्यास एवेति प्रतिपाद्येदानीं कर्मसंन्यासकर्मयोगयोरेकैकपुरुषेणाऽननुष्ठेयत्वमुभयोरव्यवहितव्यवहितसाधनभावेनैकार्थोपयोगित्वं, फलैकत्वेऽपि तयोः साध्यसाधनभावेन पूर्वापरभावित्वं, कर्मसाधनसाध्ये ज्ञाने संप्राप्ते ब्रह्मविदः कर्तव्यः सर्वकर्मसंन्यास एवेत्याद्यर्थनिरूपणाय पञ्चमाध्याय आरभ्यते । तत्रादौ ऽलोकसंग्रहमेवापिऽ इति विदुषो लोकहितार्थ कर्म कर्तव्यमिति कर्मयोगमुपक्रम्योपक्रान्ते ऽवर्त एव च कर्मणिऽ इति तत्र स्वदृष्टान्तं विधाय, ऽगुणा गुणेषु वर्तन्तेऽ इति न्यायेनानुष्ठातव्यमित्यनुष्ठानप्रक्रियां सूचयित्वा, एवं ऽपूर्वैः पूर्वन्तरं कृतम्ऽ इति तस्य शिष्टाभ्युपगतत्वं दर्शयित्वा, तस्मिन्नेव कर्मयोगे ऽकुरु कर्मैव तस्मात्त्वम्ऽ इति ऽयोगमातिष्ठोत्तिष्ठऽ इति संन्यासेन सहोपदिष्टे सति, कर्मसंन्यासकर्मानुष्ठानयोरुभयोर्युगपत्कर्तव्यत्वेन प्राप्तयोश्चक्षुरुन्मीलननिमीलनवदन्योन्यविरोधादेकेनैकदा कर्तुमशक्यत्वाद्वयोरन्यतरस्य कर्तव्यत्वे प्राप्ते, तयोर्यच्छ्रेष्ठतरं पुमर्थसाधकं तज्ज्ञात्वैकं कर्तुं शक्यत इति तदन्यतरश्रेष्ठत्वजिज्ञासयार्जुन उवाच । नन्वत्र एतयोः कर्मसंन्यासकर्मयोगयोर्यच्छ्रेष्ठतरं तन्मे ब्रूहीत्यर्जुनस्य प्रश्नः किं विद्वत्कर्तृककर्मसंन्यासकर्मयोगयोर्वा, किमविद्वत्कर्तृककर्मसंन्यासकर्मयोगयोर्वा, उत विद्वदविद्वत्कर्तृकसंन्यासकर्मयोगयोर्वेति चेदुच्यते । नाद्यः । निरन्तरसमाधिसमुत्पन्नसम्यग्ज्ञानेन ब्रह्मैवाहमिति निष्क्रिये परे ब्रह्मण्येवात्मभावमुपेत्य सदा तदात्मनैव तिष्ठतो ब्रह्मविदस्तव्द्वपरीतात्माज्ञानमूलकानात्मतादात्म्यासंभवादहंकारैककारणकः कर्मयोगो न कथंचन सिध्यति, स्वविरोधिनि सम्यग्ज्ञाने विजृम्भमाणे सत्यर्के तमस इवाज्ञानस्य स्थित्यनुपपत्तौ विदुषोऽनात्मतादात्म्यं न संभवत्येव, तदसंभवे तत्कारणकाहंकारासंभवात्तदेकनिबन्धनः कर्मयोगः स्वप्नेऽपि संभावयितुं न शक्यते । नहि जाग्रतः स्वप्नार्थसंबन्धवद्ब्रह्मविद्यायामेव जाग्रतो ब्रह्मविदोऽनात्मतादात्म्यतत्कार्यसंबन्धः संभवति । तत्सत्त्वे कृतकृत्यताभावप्रसङ्गात्तद्ब्रह्माहमस्मीति कृतकृत्यो भवति । नैवास्ति किंचित्कर्तव्यमित्यादिश्रुतिस्मृत्यप्रामाण्यप्रसङ्गात्प्रत्यक्षविरोधाच्च वक्रकोटरत्वादिधर्मसंदर्शिनः स्थाणौ पुनश्चोरत्वबुद्धिः पलायनं च न संभवति यथा, तथा ब्रह्मैवात्मानं विजानतस्तदानन्दमनुभवतः सर्वं ब्रह्मैव पश्यतो ब्रह्मविदोऽनात्मतादात्म्यापत्तिः कर्तृत्वबुद्धिः कामना च कर्मणि प्रवृत्तिश्च न संभवत्येवाऽतो विद्वत्कर्तृककर्मसंन्यासकर्मयोगविषयो न भवति । नापि तृतीयः । विद्वत्ताविद्वत्तयोः परस्परविरोघिन्योरेकाधिकरणत्वानुपपत्तौ प्रश्नासम्भवात् परिशेषादविद्वत्कर्तृकयोरेव कर्मसंन्यासकर्मयोगयोर्द्वयोरेकदैव कर्तव्यत्वप्रसक्तावप्युभयोः परस्परविरुद्धत्वेन सह प्रयोगायोगात्तयोरन्यतरस्य प्रशस्यतरत्वे सिद्धे तत्रैको मुमुक्षुणा कर्तुं शक्यत इति तयोरेकस्य श्रेष्ठत्वजिज्ञासुरर्जुनः पृच्छति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तस्मादिति । हे भारत ! यस्मात् संशयाविष्टचेतसामिहामुत्रसुखच्युतिरनिवार्या स्यात् तस्मात् प्रत्यगभिन्नब्रह्मज्ञानमेवासिः, तेन ज्ञानासिना पापिष्ठमज्ञानसंभूतं हृदि बुद्धौ स्थितमेनमात्मनः स्वस्य संशयं छित्त्वा तादृशज्ञानाभावे ऽपि तदुपायभूतनिष्कामकर्मयोगानुष्ठानं प्रत्यातिष्ठ यत्नं कुरु । तव क्षत्रियत्वेनेदानीमेव युद्धायोत्तिष्ठ । इतिशब्द अध्यायपरिसमाप्त्यर्थः ॥  
+कर्माद्यकर्मादिबोधशान्तकर्मत्रया ह्यजाः । यस्मिन्पर्यवसन्नाः स्युः स हरिर्मे परायणम् ॥  
+इति श्रीमद्भगवद्गीताऽर्थप्रकाशिकायां चतुर्थो ऽध्यायः ।
 </details>
 </details>
 
@@ -192,6 +220,11 @@ with regard to the Self, it is really one's own.
 
 ॥4.42॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Therefore, having cut asunder with the sword of wisdom this doubt that has arisen out of ignorance and abides in the heart, follow the Yoga, do thou stand up, O Bhàrata.
+</details>
 </details>
 
 </div>
@@ -207,6 +240,21 @@ with regard to the Self, it is really one's own.
 <details><summary>शङ्करनारायणः</summary>
 
 4.42 Tasmat etc. Cutting asunder the doubt, you must practise, by the said method, the Yoga, the dexterity in action; and then stand up i.e., perform your activities simply with the idea that they are to be performed.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तस्मादज्ञानसम्भूतं हृत्स्थं ज्ञानासिनात्मनः ।  
+छित्त्वैवं संशयं योगमातिष्ठोत्तिष्ठ भारत ॥ ४२ ॥
+
+तस्मात् प्रबन्धप्रतिपादितात् कारणात् योगं शास्त्रविहितेषु  
+कर्मसु यथोक्तज्ञानसंस्कृतेषु समाधिं यथोक्तम् आतिष्ठ  
+समाचर अत्र उत्तिष्ठ प्रोद्युक्तो भव । किं कृत्वा । एवं  
+सर्वदोषैकहेतुं संशयं यथोक्तेन ज्ञानखड्गेन च्छित्त्वा  
+मूलादेव निपाट्य । कीदृशं संशयम् । हृत्स्थं हृदयगतम्  
+अज्ञानसम्भूतं मोहप्रभवम् । अनेन हृदयगतत्वेन  
+मोहप्रभवत्वेन च अदूरवर्तित्वमसारमूलत्वं च  
+सुच्छेदत्वप्रतिपादनार्थमुक्तमिति ॐ ॥ ४२ ॥
 </details>
 </details>
 
@@ -284,6 +332,44 @@ practise the Yoga ! Stand up ! O descendant of Bharata !
 residing in the heart; ज्ञानासिना by the sword of knowledge; आत्मनः of the Self; छित्त्वा having cut; एनम् this; संशयम् doubt; योगम् Yoga;
 आत्तिष्ठ take refuge; उत्तिष्ठ arise; भारत O Bharata.Commentary Doubt causes a great deal of mental torment. It is most sinful. It is born of ignorance. Kill it ruthlessly with the knowledge of the Self. Now stand up and fight; O Arjuna.(This chapter is known by the names Jnana Yoga;
 Abhyasa Yoga and jnanakarmasannyasa Yoga also.)Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the fourth discourse entitledThe Yoga of the Division of Wisdom. ,
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore, O descendant of Bharata, destroying this doubt born of ignorance of the Self and seated in the heart, with the sword of knowledge, take to Yoga and arise.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore, O descendant of Bharata! destroy, with the sword of knowledge, these misgivings of yours which fill your mind, and which are produced from ignorance. Engage in devotion. Arise! [^telang_4_p4_n1] [^telang_4_p4_n2] [^telang_4_p4_n3] [^telang_4_p4_n4] [^telang_4_p4_n5] [^telang_4_p4_n6] [^telang_4_p4_n7] [^telang_4_p4_n8] [^telang_4_p4_n9] [^telang_4_p4_n10] [^telang_4_p4_n11] [^telang_4_p4_n12] [^telang_4_p4_n13] [^telang_4_p4_n14]
+
+[^telang_4_p4_n1]: This thorough identification with the Brahman explains why the action is 'destroyed' and does not 'fetter' the doer.
+
+[^telang_4_p4_n2]: I. e. all acts, religious and other, offered up to the Brahman in the mode above stated.
+
+[^telang_4_p4_n3]: Practise 'yoga' and other like exercises.
+
+[^telang_4_p4_n4]: Remaining unattached to sensuous enjoyments.
+
+[^telang_4_p4_n5]: Stopping the bodily operations mentioned, and engaging in contemplation.
+
+[^telang_4_p4_n6]: This is called Brahmayagña, Âsvalâyana Grihya-sûtra III, 1, 3.
+
+[^telang_4_p4_n7]: Maitrî-upanishad, p. 129.
+
+[^telang_4_p4_n8]: Supra, p. 53.
+
+[^telang_4_p4_n9]: Operations of mind, senses, &c.; cf. supra, p. 54.
+
+[^telang_4_p4_n10]: I. e. knowledge.
+
+[^telang_4_p4_n11]: Addressed to men of knowledge. Cf. Mundakopanishad, p. 282.
+
+[^telang_4_p4_n12]: The essential unity of the supreme and individual soul and the whole universe. Cf. Îsopanishad, pp. 13, 14.
+
+[^telang_4_p4_n13]: Supra, p. 60.
+
+[^telang_4_p4_n14]: Sutta Nipâta, p. 48.
 </details>
 </details>
 

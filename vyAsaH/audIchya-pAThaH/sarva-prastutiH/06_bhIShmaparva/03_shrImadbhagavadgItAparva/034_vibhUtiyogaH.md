@@ -67,6 +67,23 @@ _न मे विदुः सुरगणाः_ २_ प्रभवं न �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I destroy the darkness born of ignorance, by the brilliant lamp of knowledge, (myself) dwelling in their souls.' [^g6_6_34_1_n1] [^g6_6_34_1_n2] [^g6_6_34_1_n3] [^g6_6_34_1_n4] [^g6_6_34_1_n5] [^g6_6_34_1_n6]
+
+[^g6_6_34_1_n1]: Telang renders Paramam 'excellent'; Mr. John Davies, 'all important'. The meaning is referring to the 'Supreme Soul'.
+
+[^g6_6_34_1_n2]: Both Sankara and Sreedhara explain Sarvassas as "in every way". i.e., as creator, as guide, &c.
+
+[^g6_6_34_1_n3]: Prajas offspring, including, as Sankara says, both mobile, and immobile, therefore, not mankind alone.
+
+[^g6_6_34_1_n4]: Bhava-samanwitas is explained by Sreedhara as "full of love", which K. T. Telang accepts. Sankara explains it as "endued with penetration into the knowledge of the Supreme object."
+
+[^g6_6_34_1_n5]: Tityam, ever, is connected with what follows and not what precedes. Thus Sreedhara. Mr. Davies connects it with Kathayantas.
+
+[^g6_6_34_1_n6]: K. T. Telang renders buddhi-yogam as knowledge; Mr. Davies, as mental devotion and Sankara, "devotion by special insight."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _न मे विदुः सुरगणाः_ २_ प्रभवं न महर्षयः_ ३_।_  
@@ -126,6 +143,11 @@ _अहिंसा_ १_ समता_ २_ तुष्टिस्तपो_ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'Thou art the Supreme Brahma, the Supreme Abode, the Holiest of the Holy, the eternal Male Being Divine, the First of gods Unborn, the Lord.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +378,11 @@ _आहुस्त्वामृषयः_ ५_ सर्वे देवर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the Rishis proclaim thee thus, and also the celestial Rishi Narada; and Asita, Devala, (and) Vyasa; thyself also tellest me (so).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परं ब्रह्म परं धाम पवित्रं परमं भवान्।  
@@ -393,6 +420,11 @@ _अर्जुन बोले—_ आप परम ब्रह्म, पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All this that thou tellest me, O Kesava, I regard as true since, O Holy One, neither the gods nor the Danavas understand thy manifestation. Thou only knowest thyself by thyself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमेतदृतं मन्ये यन्मां वदसि केशव।  
@@ -428,6 +460,11 @@ _अर्जुन बोले—_ आप परम ब्रह्म, पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Best of Male Beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयमेवात्मनाऽऽत्मानं वेत्थ त्वं पुरुषोत्तम।  
@@ -455,6 +492,11 @@ _अर्जुन बोले—_ आप परम ब्रह्म, पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Creator of all things; O Lord of all things, O God of gods, O Lord of the Universe, it behoveth thee to declare without any reservation, those divine perfections of thine by which perfections pervading these worlds thou abidest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वक्तुमर्हस्यशेषेण दिव्या ह्यात्मविभूतयः ।  
@@ -479,6 +521,11 @@ _अर्जुन बोले—_ आप परम ब्रह्म, पर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How shall I, ever meditating, know thee, O thou of mystic powers, in what particular states mayst thou, O Holy One, be meditated upon by me?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +555,13 @@ _अर्जुन बोले—_ आप परम ब्रह्म, पर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou again, O Janardana, copiously declare thy mystic powers and (thy) perfections, for I am never satiated with hearing thy nectar-like words." [^g6_6_34_2_n1]
+
+[^g6_6_34_2_n1]: To know thee fully is impossible. In what particular forms or manifestations, therefore, shall I think of thee? The word Bhava in the second line is rendered "entities" by K. T. Telang, and "form of being" by Mr. Davies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +598,11 @@ _अर्जुन बोले—_ आप परम ब्रह्म, पर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Holy One said,--'Well, unto thee I will declare my divine perfections, by means of the principal ones (among them), O chief of the Kurus, for there is no end to the extent of my (perfections).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते कथयिष्यामि दिव्या ह्यात्मविभूतयः।  
@@ -569,6 +628,11 @@ _अहमात्मा गुडाकेश_ ५_ सर्वभूता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am the soul, O thou of curly hair, seated in the heart of every being, I am the beginning, and the middle, and the end also of all beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +662,11 @@ _अहमात्मा गुडाकेश_ ५_ सर्वभूता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am Vishnu among the Adityas, the resplendent Sun among all luminous bodies; I am Marichi among the Maruts, and the Moon among constellations.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +701,11 @@ _अहमात्मा गुडाकेश_ ५_ सर्वभूता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am the Sama Veda among the Vedas; I am Vasava among the gods; I am the mind among the senses; I am the intellect in (living) beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदानां सामवेदोऽस्मि देवानामस्मि वासवः।  
@@ -658,6 +732,11 @@ _अहमात्मा गुडाकेश_ ५_ सर्वभूता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am Sankara among the Rudras, the Lord of treasures among the Yakshas and the Rakshasas; I am Pavaka among the Vasus, and Meru among the peaked (mountains).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +769,11 @@ _अहमात्मा गुडाकेश_ ५_ सर्वभूता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know me, O son of Pritha, to be Vrihaspati, the chief of household priests. I am Skanda among commanders of forces. I am Ocean among receptacles of water. I am Bhrigu among the great Rishis, I am the One, undestructible (syllable Om) among words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरोधसां च मुख्यं मां विद्धि पार्थ बृहस्पतिम्।  
@@ -717,6 +801,11 @@ _अहमात्मा गुडाकेश_ ५_ सर्वभूता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of sacrifices I am the Japa-sacrifice. Of immobiles I am the Himavat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षीणां भृगुरहं गिरामस्म्येकमक्षरम् ।  
@@ -738,6 +827,11 @@ _अहमात्मा गुडाकेश_ ५_ सर्वभूता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am the figtree among all trees, I am Narada among the celestial Rishis. I am Chitraratha among the Gandharvas and the ascetic Kapila among ascetics crowned with Yoga success.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +860,11 @@ _अहमात्मा गुडाकेश_ ५_ सर्वभूता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know me to be Uchchaisravas among horses, brought forth by (the churning for) nectar, Airavata among princely elephants, and the king among men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्चैःश्रवसमश्वानां विद्धि माममृतोद्भवम् ।  
@@ -791,6 +890,11 @@ _अहमात्मा गुडाकेश_ ५_ सर्वभूता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Among weapons I am the thunderbolt, among cows I am (she called) Kamadhuk. I am Kandarpa the cause of reproduction, I am Vasuki among serpents.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयुधानामहं वज्रं धेनूनामस्मि कामधुक्।  
@@ -815,6 +919,11 @@ _अहमात्मा गुडाकेश_ ५_ सर्वभूता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am Ananta among Nagas, I am Varuna among acquatic beings, I am Aryaman among the Pitris, and Yama among those that judge and punish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -843,6 +952,11 @@ _प्रह्लादश्चास्मि दैत्यानां �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am Prahlada among the Daityas, and Time among things that count. I am the lion among the beasts, and Vinata's son among winged creatures. Of purifiers I am the wind. I am Rama among wielders of weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _प्रह्लादश्चास्मि दैत्यानां कालः_ १०_ कलयतामहम्।_  
@@ -868,6 +982,11 @@ _प्रह्लादश्चास्मि दैत्यानां �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am the Makara among fishes, and I am Jahnavi (Ganga) among streams.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पवनः पवतामस्मि रामः शस्त्रभृतामहम्।  
@@ -892,6 +1011,11 @@ _प्रह्लादश्चास्मि दैत्यानां �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of created things I am the beginning and the end and also the middle, O Arjuna. I am the knowledge of Supreme Spirit among all kinds of knowledge, and the disputation among disputants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1043,11 @@ _प्रह्लादश्चास्मि दैत्यानां �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Among all letters I am the letter A, and (the compound called) Dwanda among all compounds. I am also Time Eternal, and I am the Ordainer with face turned on every side. I am Death that seizeth all, and the source of all, that is to be.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -949,6 +1078,11 @@ _प्रह्लादश्चास्मि दैत्यानां �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Among females, I am Fame, Fortune, Speech, Memory, Intelligence, Constancy, Forgiveness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृत्युः सर्वहरश्चाहमुद्भवश्च भविष्यताम् ।  
@@ -975,6 +1109,11 @@ _प्रह्लादश्चास्मि दैत्यानां �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of the Sama hymns, I am the Vrihat-sama and Gayatri among metres. Of the months, I am Margasirsha, of the seasons (I am) that which is productive of flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1007,6 +1146,11 @@ _प्रह्लादश्चास्मि दैत्यानां �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am the game of dice of them that cheat, and the splendour of those that are splendid. I am Victory, I am Exertion, I am the goodness of the good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्यूतं छलयतामस्मि तेजस्तेजस्विनामहम् ।  
@@ -1033,6 +1177,11 @@ _प्रह्लादश्चास्मि दैत्यानां �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am Vasudeva among the Vrishnis, I am Dhananjaya among the sons of Pandu. I am even Vyasa among the ascetics, and Usanas among seers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1084,6 +1233,11 @@ _मौनं चैवास्मि गुह्यानां ज्ञा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am the Rod of those that chastise, I am the Policy of those that seek victory. I am silence among those that are secret. I am the Knowledge of those that are possessed of Knowledge. That which is the Seed of all things, I am that, O Arjuna. There is nothing mobile or immobile, which can exist without me. There is no end, O chastiser of foes, of my divine perfections.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चापि सर्वभूतानां बीजं तदहमर्जुन।  
@@ -1111,6 +1265,11 @@ _मौनं चैवास्मि गुह्यानां ज्ञा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This recital of the extent of (those) perfections hath been uttered by me by way (only) of instancing them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्तोऽस्ति मम दिव्यानां विभूतीनां परंतप।  
@@ -1137,6 +1296,11 @@ _मौनं चैवास्मि गुह्यानां ज्ञा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whatever of exalted things (there is) or glorious, or strong, understand thou that everything is born of a portion of my energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् यद् विभूतिमत् सत्त्वं श्रीमदूर्जितमेव वा॥  
@@ -1161,6 +1325,11 @@ _मौनं चैवास्मि गुह्यानां ज्ञा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or rather, what hast thou to do, by knowing all this in detail, O Arjuna?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1236,6 +1405,33 @@ _मौनं चैवास्मि गुह्यानां ज्ञा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Supporting this entire universe with only a portion (of myself), I stand. " [^g6_6_34_3_n1] [^g6_6_34_3_n2] [^g6_6_34_3_n3] [^g6_6_34_3_n4] [^g6_6_34_3_n5] [^g6_6_34_3_n6] [^g6_6_34_3_n7] [^g6_6_34_3_n8] [^g6_6_34_3_n9] [^g6_6_34_3_n10] [^g6_6_34_3_n11]
+
+[^g6_6_34_3_n1]: Vistarasya evidently refers (as explained by all the commentators) to Vibhutinam. it is a question of grammar and not of doctrine that there can be any difference of opinion. Mr. Davies, however, renders it "of (my) greatness." This is inaccurate.
+
+[^g6_6_34_3_n2]: The Adityas are the solar deities, twelve in number, corresponding to the twelve months of the year. The Maruts are the wind-gods, whose chief is Marichi.
+
+[^g6_6_34_3_n3]: The Rudras are a class of destructive gods, eleven in number. The Vasus are an inferior class of deities, eight in number. The lord of treasures is Kuvera.
+
+[^g6_6_34_3_n4]: The Japa-sacrifice is the sacrifice by meditation which is superior to all sacrifices.
+
+[^g6_6_34_3_n5]: Kamadhuk, the wish-giving cow called Surabhi. The cause of re-production, i.e., I am not the mere carnal passion, but that passion which procreates or is crowned with fruit.
+
+[^g6_6_34_3_n6]: In 28, Vasuki is called the chief of the Sarpas (serpents); in 29 Ananta is spoken of as the chief of the Nagas. The latter are Sarpas as well, Sreedhara says that the distinction lies in the fact of the Nagas being without poison. This is hardly correct.
+
+[^g6_6_34_3_n7]: Pavatam may also mean "of those that have motion." Rama is Dasaratha's son, the hero of Valmiki's poem. Ganga is called Jahnavi because she was, after having been drunk up, let out by the ascetic Jahnu through his knee.
+
+[^g6_6_34_3_n8]: Mr. Davies renders Vedas 'Pravadatam' as "the speech of those that speak." K. T. Telang renders it "the argument of controversialists."
+
+[^g6_6_34_3_n9]: A, or rather the sound of A as in full, is the initial letter of the Sanskrit alphabet. Of compounds, the Dwanda, or the copulative compound, is enumerated first. In other respects again, the Dwanda is the best kind of compound for the words forming it are co-ordinate, without one being dependent on the other or others.
+
+[^g6_6_34_3_n10]: The Vrihat-saman is said to be the best, because it leads to emancipation at once. Thus Sankara. The Margasirsha is the month from the middle of February to the middle of March. Productive of flowers, i.e., the Spring.
+
+[^g6_6_34_3_n11]: Mr. Davies renders the last line of this verse as "I have established in continuance all this universe by one part myself." This is both obscure and inaccurate.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

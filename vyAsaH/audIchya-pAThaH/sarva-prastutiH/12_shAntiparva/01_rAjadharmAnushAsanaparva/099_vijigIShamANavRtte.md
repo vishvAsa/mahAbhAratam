@@ -29,6 +29,11 @@ title_full = "099 शूरवीरोंको स्वर्ग और क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old story of the battle between Pratardana and the ruler of Mithila.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -53,6 +58,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ruler of Mithila, viz., Janaka, after installation in the sacrifice of battle, gladdened all his troops (on the eve of fight). Listen to me, O as I recite the story.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janaka, the high souled king of Mithila, conversant with the truth of everything, showed both heaven and hell unto his own warriors. He addressed them, saying, 'Behold, these are the regions, endued with great splendour, for those that fight fearlessly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनको मैथिलो राजा महात्मा सर्वतत्त्ववित्।  
@@ -104,6 +119,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Full of Gandharva girls, those regions are eternal and capable of granting every wish. There, on the other side, are the regions of hell, intended for those that fly away from battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीरूणामिमे लोका भास्वन्तो हन्त पश्यत।  
@@ -124,6 +144,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They would have to rot there for eternity in everlasting ingloriousness. Resolved upon casting away your very lives, do ye conquer your foes. Do not fall into inglorious hell. The laying down of life, (in battle) constitutes, in respect of heroes, their happy door of heaven.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमे पलायमानानां नरकाः प्रत्युपस्थिताः।  
@@ -143,6 +168,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by their king, O subjugator of hostile towns, the warriors of Mithila, gladdening their rulers, vanquished their foes in battle. They that are of firm souls should take their stand in the van of battle. The car-warriors should be placed in the midst of elephants. Behind the car-warriors should stand the horsemen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +218,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behind the last should be placed the foot-soldiers all accoutred in mail. That king who forms his array in this manner always succeeds in vanquishing his foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजानां रथिनो मध्ये रथानामनु सादिनः।  
@@ -213,6 +248,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O Yudhishthira, the array of battle should always be thus formed. Filled with rage, heroes desire to will blessedness in heaven by fighting fairly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एवं व्यूहते राजा स नित्यं जयति द्विषः।  
@@ -233,6 +273,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like Makaras agitating the ocean, they agitate the ranks of the foe. Assuring one another, they should gladden those (amongst them) that are cheerless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे स्वर्गतिमिच्छन्ति सुयुद्धेनातिमन्यवः ।  
@@ -252,6 +297,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The victor should protect the land newly conquered (from acts of aggression). He should not cause his troops to pursue too much the routed foe. The onset is irresistible of persons that rally after the rout and that, despairing of safety, assail their pursuers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +353,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For this reason, O king, thou shouldst not cause thy troops to pursue too much the routed roe. Warriors of courage do not wish to strike them that run away with speed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि प्रहर्तुमिच्छन्ति शूराः प्रद्रवतो भृशम्।  
@@ -345,6 +400,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That is another reason why the routed foe should not be pursued hotly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समानपृष्ठोदरपाणिपादाः  
@@ -367,6 +427,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Things that are immobile are devoured by those that are mobile; creatures that are toothless are devoured by those that have teeth; water is drunk by the thirsty; cowards are devoured by heroes. Cowards sustain defeat though they have, like the victors, similar backs and stomachs and arms and legs. They that are afflicted with fear bend their heads and joining their hands stay before those that are possessed of courage. This world rests on the arms of heroes like a son on those of his sire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूरबाहुषु लोकोऽयं लम्बते पुत्रवत् सदा।  
@@ -386,6 +451,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, therefore, that is a hero deserves respect under every circumstance. There is nothing higher in the three worlds than heroism. The hero protects and cherishes all, and all things depend upon the hero.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

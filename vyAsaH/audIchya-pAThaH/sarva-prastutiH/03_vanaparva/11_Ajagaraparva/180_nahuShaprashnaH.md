@@ -56,6 +56,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Yudhishthira, finding his beloved brother coiled by the body of the serpent, said these words: 'O son of Kunti, how hast thou come by this misfortune!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीमातः कथमिमामापदं त्वमवाप्तवान् ।  
@@ -119,6 +124,11 @@ _भीम बोले—_ आर्य! ये वायुभक्षी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And who is this best of serpents having a body like unto a mountain mass?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +228,11 @@ _सर्प बोला—_ राजन्! यह राजकुमार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhimasena said, 'O worshipful one, this mighty being hath caught me for food. He is the royal sage Nahusha living in the form of a serpent.' Yudhishthira said, 'O longlived one, do thou free my brother of immeasurable prowess; we will give thee some other food which will appease thy hunger.' The serpent said, 'I have got for diet even this son of a king, come to my mouth of himself. Do thou go away. Thou shouldst not stay here. (If thou remainest here) thou too shall be my fare to-morrow. O mighty-armed one, this is ordained in respect of me, that he that cometh unto my place, becometh my food and thou too art in my quarter. After a long time have I got thy younger brother as my food; I will not let him off; neither do I like to have any other food.' Thereat Yudhishthira said, 'O serpent, whether thou art a god, or a demon, or an Uraga, do thou tell me truly, it is Yudhishthira that asketh thee, wherefore, O snake, hast thou taken Bhimasena? By obtaining which, or by knowing what wilt thou receive satisfaction, O snake, and what food shall I give thee? And how mayst thou free him.' The serpent said, 'O sinless one, I was thy ancestor, the son of Ayu and fifth in descent from the Moon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवो वा यदि वा दैत्य उरगो वा भवान् यदि।  
@@ -275,6 +290,11 @@ _युधिष्ठिरने कहा—_ सर्प! तुम को�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And I was a king celebrated under the name of Nahusha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषो नाम राजाहमासं पूर्वस्तवानघ।  
@@ -294,6 +314,11 @@ _सर्प बोला—_ निष्पाप नरेश! मैं प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And by sacrifices and asceticism and study of the Vedas and self-restraint and prowess I had acquired a permanent dominion over the three worlds. And when I had obtained such dominion, haughtiness possessed me. And thousands of Brahmanas were engaged in carrying my chair. And intoxicated by supremacy, I insulted those Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +344,11 @@ _सर्प बोला—_ निष्पाप नरेश! मैं प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O lord of the earth, by Agastya have I been reduced to this pass! Yet, O Pandava, to this day the memory (of my former birth) hath not forsaken me! And, O king, even by the favour of that high-souled Agastya, during the sixth division of the day have I got for meal thy younger brother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदैश्वर्यं समासाद्य दर्पो मामगमत् तदा।  
@@ -343,6 +373,11 @@ _सर्प बोला—_ निष्पाप नरेश! मैं प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither will I set him free, nor do I wish for any other food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्ठे काले मयाऽऽहारः प्राप्तोऽयमनुजस्तव।  
@@ -362,6 +397,11 @@ _सर्प बोला—_ निष्पाप नरेश! मैं प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But if to-day thou answerest the questions put by me, then, I shall deliver Vrikodara!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +496,15 @@ _युधिष्ठिरने कहा—_ सर्प! तुम इच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this Yudhishthira said, 'O serpent, ask whatever thou listest! I shall, if I can, answer thy questions with the view of gratifying thee, O snake! Thou knowest fully what should be known by Brahmanas. Therefore, O king of snakes, hearing (thee) I shall answer thy queries!'
+
+The serpent said, 'O Yudhishthira, say--Who is a Brahmana and what should be known? By thy speech I infer thee to be highly intelligent.'
+
+"Yudhishthira said, 'O foremost of serpents, he, it is asserted by the wise, in whom are seen truth, charity, forgiveness, good conduct, benevolence, observance of the rites of his order and mercy is a Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणः को भवेद् राजन् वेद्यं किं च युधिष्ठिर।  
@@ -525,6 +574,11 @@ _युधिष्ठिरने कहा—_ नागराज! जिस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O serpent, that which should be known is even the supreme Brahma, in which is neither happiness nor misery--and attaining which beings are not affected with misery; what is thy opinion?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेद्यं सर्प परं ब्रह्म निर्दुःखमसुखं च यत्।  
@@ -555,6 +609,15 @@ _युधिष्ठिरने कहा—_ नागराज! जिस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The serpent said, 'O Yudhishthira, truth, charity, forgiveness, benevolence, benignity, kindness and the Veda which worketh the benefit of the four orders, which is the authority in matters of religion and which is true, are seen even in the Sudra. As regards the object to be known and which thou allegest is without both happiness and misery, I do not see any such that is devoid of these.' [^g3_3_179_4_n1]
+
+[^g3_3_179_4_n1]: In as much as the rites performed by the Sudras have their origin in the Vedas.
+
+"Yudhishthira said, Those characteristics that are present in a Sudra, do not exist in a Brahmana; nor do those that are in a Brahmana exist in a Sudra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +684,11 @@ _सर्प बोला—_ युधिष्ठिर! सत्य एव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And a Sudra is not a Sudra by birth alone--nor a Brahmana is Brahmana by birth alone. He, it is said by the wise, in whom are seen those virtues is a Brahmana. And people term him a Sudra in whom those qualities do not exist, even though he be a Brahmana by birth. And again, as for thy assertion that the object to be known (as asserted by me) doth not exist, because nothing exists that is devoid of both (happiness and misery), such indeed is the opinion, O serpent, that nothing exists that is without (them) both. But as in cold, heat doth not exist, nor in heat, cold, so there cannot exist an object in which both (happiness and misery) cannot exist?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -710,6 +778,11 @@ _युधिष्ठिरने कहा—_ यदि शूद्रमे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The serpent said, 'O king, if thou recognise him as a Brahmana by characteristics, then, O long-lived one, the distinction of caste becometh futile as long as conduct doth not come into play.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि ते वृत्ततो राजन् ब्राह्मणः प्रसमीक्षितः।  
@@ -740,6 +813,11 @@ _सर्प बोला—_ आयुष्मन् नरेश! यदि 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'In human society, O mighty and highly intelligent serpent, it is difficult to ascertain one's caste, because of promiscuous intercourse among the four orders. This is my opinion. Men belonging to all orders (promiscuously) beget offspring upon women of all the orders. And of men, speech, sexual intercourse, birth and death are common.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातिरत्र महासर्प मनुष्यत्वे महामते।  
@@ -766,6 +844,11 @@ _युधिष्ठिरने कहा—_ महासर्प! मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And to this the Rishis have borne testimony by using as the beginning of a sacrifice such expressions as--of what caste so ever we may be, we celebrate the sacrifice. Therefore, those that are wise have asserted that character is the chief essential requisite.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -796,6 +879,11 @@ _युधिष्ठिरने कहा—_ महासर्प! मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The natal ceremony of a person is performed before division of the umbilical cord. His mother then acts as its Savitri and his father officiates as priest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राङ्‌नाभिवर्धनात् पुंसो जातकर्म विधीयते।  
@@ -822,6 +910,11 @@ _युधिष्ठिरने कहा—_ महासर्प! मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is considered as a Sudra as long as he is not initiated in the Vedas. Doubts having arisen on this point, O prince; of serpents, Swayambhuba Manu has declared, that the mixed castes are to be regarded as better than the (other) classes, if having gone through the ceremonies of purification, the latter do not conform to the rules of good conduct, O excellent snake!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -852,6 +945,11 @@ _युधिष्ठिरने कहा—_ महासर्प! मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whosoever now conforms to the rules of pure and virtuous conduct, him have I, ere now, designated as a Brahmana.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्रेदानीं महासर्प संस्कृतं वृत्तमिष्यते।  
@@ -881,6 +979,11 @@ _युधिष्ठिरने कहा—_ महासर्प! मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The serpent replied, 'O Yudhishthira, thou art acquainted with all that is fit to be known and having listened to thy words, how can I (now) eat up thy brother Vrikodara!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

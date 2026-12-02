@@ -43,6 +43,11 @@ title = "09 एवमुक्त्वा ततो"
 
 11.9 Sanjaya said Having thus spoken, Sri Krsna, who is the great Lord of Yoga, namely, the Lord of supremely wonderful attributes - Sri Krsna who is Narayana, the Supreme Brahman now incarnated as the son of Arjuna's maternal uncle and seated as a charioteer in his chariot - showed Arjuna, the son of Pritha His paternal aunt, that Lordly form uniely His own, which is the ground of the entire universe, which is manifold and wonderful, and which rules over everything. And that form was like this:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+So saying then, O king! Hari,footnote{Hari=The 361st and 656th name of Vishṇu=He who removes obstacles or sins. Also vide Mahā: bhā Śānti-parva III-43-39.} the Great Lord of yoga, disclosed to Pārtha, His Supreme Sovereign spectacle.
+</details>
 </details>
 
 </div>
@@ -115,9 +120,27 @@ form:
 परमं दिव्यं रूपमैश्वरम्।
 </details>
 
+
 <details><summary>रामरायः - ९</summary>
 
 एवमिति। हरति आश्रितानां संसारमिति हरिः परमात्मा। परमं परम् अधिकं मा नास्ति यस्मात् तत् परमम् , सर्वाधिकम् , विश्वमयमिति यावत्॥९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having thus spoken, O King, then, Hari, the great Lord of Yogins, showed to the son of Pṛithâ the Supreme Form as Îśvara.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एवमिति । योगो योगमाया सकार्या तस्याः प्रवृत्तेः कारणत्वादीश्वरः महांश्चासौ योगेश्वरश्च महायोगेश्वरः स्वसाक्षात्कारवतामविद्यां सकार्या हरतीति हरिः परमात्मा । ऐश्वरमीश्वरसंबन्धि परमं निरतिशयं रूपं दर्शयामासेत्यर्थः ।  
+तद्रूपमेव वर्णयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+एवमिति । हे राजन् धृतराष्ट्र ! ‘पश्य मे पार्थ रूपाणि’ इत्याद्येवमुक्तप्रकारेणोक्त्वा ततस्तदनन्तरं महांश्चासौ योगस्याघटितघटनासामर्थ्यस्यास्पदत्वाद्दीश्वरश्चेति महायोगेश्वरो हरिः नारायणः पार्थाय परमं सर्वोत्कृष्टमैश्वरं विश्वरूपं दर्शयामास दर्शितवानित्यर्थः ।  
+तदेव रूपं विशदयति—
 </details>
 </details>
 
@@ -141,6 +164,11 @@ form:
 साकारस्यैवानन्तपूजास्थानेषु स्वरूपेणैव युगपत्सन्निधाने किं वक्तव्यं
 महायोगेश्वरत्वं इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Sanjaya said: Having thus spoken, O monarch, Hari, the Lord of great yogas, then showed to Partha His supreme form as Lord.
+</details>
 </details>
 
 </div>
@@ -156,6 +184,14 @@ form:
 <details><summary>शङ्करनारायणः</summary>
 
 11.9 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+संजय उवाच -
+
+एवमुक्त्वा ततो राजन् महायोगीश्वरो हरिः ।  
+दर्शयामास पार्थाय परमं रूपमैश्वरम् ॥ ९ ॥
 </details>
 </details>
 
@@ -231,6 +267,11 @@ hari (Krishna), showed to Arjuna His supreme form as the Lord.
 महायोगेश्वरः the great Lord of Yoga; हरिः Hari; दर्शयामास showed;
 पार्थाय to Arjuna; परमम् Supreme; रूपम् form; ऐश्वरम्
 Sovereign.Commentary King This verse is addressed by Sanjaya to Dhritarashtra.Supreme Form The Cosmic Form.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sanjaya said: O king, having spoken thus, Hari, the great lord of Yoga, next showed to Pārtha the supreme divine form.
 </details>
 </details>
 

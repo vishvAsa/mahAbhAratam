@@ -40,6 +40,11 @@ title = "32 ये त्वेतदभ्यसूयन्तो"
 
 3.32 But those who do not follow this view of Mine, namely, that the self has Me for Its support, is subservient to Me and is actuated by Me only, i.e., those who do not perform all acts contemplating in this way as also those who have no faith in the meaning of the Sastras and calumniate them - know them to be extremely deluded and devoid of reasoning and knowledge and conseently completely lost. For, the function of the mind is the determination of the real nature of things, and in its absence, those mentioned above are devoid of reason, and therefore apostates in knowledge and extremely deluded in all ways. For one united with the Prakrti (body), the sense of agency results from the preponderance of the Gunas of Prakrti. But this agency really rests with the Supreme Person. Contemplating thus, Karma Yoga alone should be practised by both - those who are competent for Karma Yoga only and those who are competent for Jnana Yoga. The implied superiority of Karma Yoga has the following justifications; it is easy to perform, free from liability to lapse, and independent of anything else; it comprises the knowledge of the self also within its scope. On the other hand Jnana Yoga is difficult to practise, is not free from the liability to lapse, leaves one dependent on actions for the sustenance of the body etc. And for a distinguished perosn, this (i.e., Karma Yoga) is especially what ought to be practised. Next, till the end of this chapter, it is explained how Jnana Yoga, being difficult, is liable to lead to lapses.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But whoso, blaspheming, carry not out this, My edict,—know them to be blind to all knowledge; and, bereft of understanding, (to be) lost.'
+</details>
 </details>
 
 </div>
@@ -110,9 +115,27 @@ from transgressing Your ;ndments; As to that, the Lord says:
 सर्वप्रकारेणायोग्यान्नष्टान् सर्वपुरुषार्थभ्रष्टान्विद्धि जानीहि।
 </details>
 
+
 <details><summary>रामरायः - ३२</summary>
 
 ये त्विति। तद्विपरीताः पूर्वोक्तकर्मयोगिपरीताः, न तु ज्ञानयोगिन इति भ्रमितव्यम् , व्याघातात्। किन्तु ज्ञानयोगिभ्यः कर्म- योगिभ्योऽपि भिन्ना इति बोध्यम्। सर्वज्ञानविमूढान् तानचेतसो नष्टान् विद्धीत्यन्वयः। सर्वज्ञानेषु विमूढाः सर्वज्ञानविषयक- मोहाक्रान्ताः, सर्वविधज्ञानशून्या इत्यर्थः। नाशं नरकप्राप्तिस्थावरादिजन्मप्राप्तिरूपमिति भावः॥३२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But those who, carping at this, My teaching, practise it not,—know them as deluded in all knowledge, as senseless men doomed to destruction.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ये त्विति । ये त्वविवेकिनो ब्राह्मणादयो दुरहंकारा एतदुक्तं ममेश्वरस्य मतं शासनमभ्यसूयन्तोऽत्यन्तं दूषयन्तः सन्तो नानुतिष्ठन्ति दुराग्रहेण मदाज्ञां न कुर्वते सर्वज्ञानविमूढान् सर्वात्मकत्वाद्व्रह्म सर्वमित्युच्यते, तद्विषयकं ज्ञानं सर्वज्ञानं तस्मिन् विषये विशिष्य मूढांस्तान्सर्वज्ञानविमूढान्, अचेतसो विचेतसोऽविवेकिनः, कर्म बहुसाधनसाध्यं क्लेशभूयिष्ठमदृष्टफलं चातस्तत्संन्यास एव परमसुखमित्येवं विपरीतबुद्धयस्तान् संन्यासानर्हानकर्मनिष्ठान् जनान्नष्टान् विनष्टपुण्यलोकान्विद्धि । स्वधर्मं परित्यज्य परधर्मे वर्तमानाः स्वयमेव विपरीतबुद्ध्या विनश्येयुरित्यर्थः ।  
+मम मतमनादृत्य कर्तव्यं कर्म संन्यस्य स्थाणुवत्तूष्णीमास्मह इति ये तु मन्यन्ते तेषां प्रकृत्यधीनानामचलिवा तूष्णीमासनं न घटते । ज्ञानिनामप्यजयायाः प्रकृतेर्मम मायाया निग्रहस्यातिदुष्करत्वादिति । ‘कार्यते ह्यवशः कर्म’ इति वचनार्थमेव पुनर्द्रढयति मूढानां कर्मणि नियमनार्थम्—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ये त्विति । ये तु तद्विपरीताः एतन्मदीयं मतमभ्यसूयन्तः सन्तो नानुतिष्ठन्ति । तदनुष्ठानाभावाविर्भूतस्वबुद्धिदोषात् निर्दोषे मदीये मते ऽपि दोषमारोप्य यतो नानुवर्तन्ते तूलाविद्याऽऽवृतदृष्टित्वात् ; अतः अचेतसः सर्वेषु सगुणनिर्गुणात्मकविराड्ढिरण्यगर्भेशसाक्षिज्ञानेषु विक्षेपद्वयकबलितदृष्टित्वात् विमूढं चित्तं येषां तान् सर्वज्ञानविमूढानत एव नष्टान्विद्धि, नित्यप्रबोधाभावात् ।  
+केवलराजशासनमपि न केनापि लङ्घयितुं शक्यते ; यान्विना क्षणमात्रमपि जगच्चक्रं न चलति ऽभीषा ऽस्माद्वातः पवतेऽ इत्यादि श्रुत्यनुरोधेन तादृशा वातादयो ऽपि महाक्रोधवशंवदप्राणान्तिकदण्डोद्यतकरराजपरिसरवर्तिभृत्या इव नित्यं भीताः सन्तः अद्यापि यच्छासनं शिरसा धृत्वा स्वे स्वे कर्मणि प्रवर्तन्ते । एवं चण्डशासने त्वयि सति सर्वे त्वन्मतानुसारेण निष्कामाः सन्तः सर्वेन्द्रियनिग्रहपूर्वकं स्वधर्मानुष्ठानं विना परधर्मान् कस्मात्कुर्वन्तीति तत्राह—
 </details>
 </details>
 
@@ -149,6 +172,11 @@ from transgressing Your ;ndments; As to that, the Lord says:
 द्वितीयमपि प्रकारमतिदेशेन निराचष्टे **अत एवे**ति। अपरोक्षेशदृष्टिस्तु
 मुक्तौ किञ्चिन्न मार्गते इत्युक्तत्वादेवेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But those who find fault with this teaching of Mine and neglect it, know those to be devoid of discrimination, entirely deluded as to all knowledge and (altogether) lost.
+</details>
 </details>
 
 </div>
@@ -164,6 +192,33 @@ from transgressing Your ;ndments; As to that, the Lord says:
 <details><summary>शङ्करनारायणः</summary>
 
 3.31-32 Ye Me etc. Ye tvetat etc. Taking shelter in this doctrine whosoever performs any action, it does not bind him. On the other hand those, who have no faith is this knowledge, are lost totally; for, they are constantly socked in the fear of birth, death etc.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ये त्वेतदभ्यसूयन्तो नानुवर्तन्ति मे मतम् ।  
+सर्वज्ञानविमूढांस्तान्विद्धि नष्टानचेतसः ॥ ३२ ॥
+
+इत्थं मया उपन्यस्तं मतं मदीयं  
+सर्वशास्त्रसर्वस्वभूतमभिप्रायं नित्यं सर्वकालं ये मानवाः  
+शास्त्राधिकृता मनुष्या अनुवर्तन्ति सम्यगवगम्य अनुतिष्ठन्ति ते  
+सर्वकिल्विषैः  
+अविद्याप्रभवरागद्वेषादिक्लेशमूलैर्घोरसंसारदुःखदायिभिः  
+कुकर्माचरणजनितैः किल्विषैः पापैः मुच्यन्ते न पुनर्वध्यन्ते ।  
+कीदृशाः सन्तः । श्रद्धावन्तः  
+यथाप्रतिपादितमन्मतप्ररूढनिर्विकल्पप्रतिपत्तिजनितयथोक्तफलसम्ब्  
+हावनात्मिकया श्रद्धया युक्ताः, अत एव  
+एतन्मतविषयामसूयामतत्त्वज्ञजनोचितामकुर्वन्तः । ये पुनः एतत्  
+एवंविधं मन्मतमभ्यसूयन्तो मोहतिमिरतिरस्कृतसम्यग्ज्ञानत्वात्  
+दोषाधिरोपणादिना विगर्हन्तो नानुवर्तन्ति न अनुचरन्ति, तान् सर्वेषु  
+समस्तेषु हेयोपादेयनिश्चयविषयेषु ज्ञानेषु शास्त्ररूपेषु  
+विमूढान् विपर्ययप्रत्ययान् विशेषेण मूढान् विचित्तान् विनष्टान्  
+विद्धि भोगापवर्गलक्षणादुभयतोऽपि फलात्, प्रच्युतान् सतो  
+दुर्गतिप्राप्तिलक्षणं विनाशं प्राप्तान् जानीहि यतस्तेषां  
+चेतोऽन्तःकरणसम्यग्दर्शित्वात् सदपि नास्त्येव ॥ ३२ ॥  
+इदानीमुक्तमेव अर्थं सुदृढप्रतिपत्तये विनेयोपकाराय  
+उक्तिभेदैर्नानारूपैः प्रतिपादयन् कर्मणां त्यागानुपपत्तिमेव  
+द्रढयितुमाह
 </details>
 </details>
 
@@ -237,6 +292,16 @@ knowledge and to be lost and brainless.
 
 3.32 ये those who; तु but; एतत् this; अभ्यसूयन्तः carping at; न not;
 अनुतिष्ठन्ति practise; मे My; मतम् teaching; सर्वज्ञानविमूढान् deluded of all knowledge; तान् them; विद्धि know; नष्टान् ruined; अचेतसः devoid of discrimination.Commentary The pigheaded people who are obstinate; who find fault with the teachings of the Lord and who do not practise them are certainly doomed to destruction. They are incorrigible and senseless persons indeed.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But those who carp at this teaching of Mine and do not practise it—know such fools, bereft of all knowledge, to be doomed.
+</details>
+
+<details><summary>Telang</summary>
+
+But those who carp at my opinion and do not act upon it, know them to be devoid of discrimination, deluded as regards all knowledge, and ruined.
 </details>
 </details>
 

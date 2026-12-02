@@ -87,6 +87,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Beholding Duryodhana felled upon the earth like a gigantic Sala uprooted (by the tempest) the Pandavas became filled with joy. The Somakas also beheld, with hair standing on end, the Kuru king felled upon the earth like an infuriated elephant felled by a lion. Having struck Duryodhana down, the valiant Bhimasena, approaching the Kuru chief, addressed him, saying, "O wretch, formerly laughing at the disrobed Draupadi in the midst of the assembly, thou hadst, O fool, addressed us as 'Cow, Cow!' Bear now the fruit of that insult!" Having said these words, he touched the head of his fallen foe with his left foot. Indeed, he struck the head of that lion among kings with his foot. With eyes red in wrath, Bhimasena, that grinder of hostile armies, once more said these words.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनं हत्वा भीमसेनः प्रतापवान्।  
@@ -135,6 +140,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen to them, O monarch!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा स वामेन पदा मौलिमुपास्पृशत् ॥ ५ ॥  
@@ -160,6 +170,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"They that danced at us insultingly, saying, 'Cow, Cow!' we shall now dance at them, uttering the same words, 'Cow, Cow!' We have no guile, no fire, no match, at dice, no deception!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +228,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Depending upon the might of our own arms we resist and check our foes!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्माकं निकृतिर्वह्निर्नाक्षद्यूतं न वञ्चना।  
@@ -242,6 +262,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having attained to the other shores of those fierce hostilities, Vrikodara once more laughingly said these words slowly unto Yudhishthira and Keshava and Srinjaya and Dhananjaya and the two sons of Madri, "They that had dragged Draupadi, while ill, into the assembly and had disrobed her there, behold those Dhartarashtras slain in battle by the Pandavas through the ascetic penances of Yajnasena's daughter!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽवाप्य वैरस्य परस्य पारं  
@@ -265,6 +290,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those wicked-hearted sons of king Dhritarashtra who had called us 'Sesame seeds without kernel,' have all been slain by us with their relatives and followers!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +326,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It matters little whether (as a consequence of those deeds) we go to heaven or fall into hell!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये नः पुरा षण्ढतिलानवोचन्  
@@ -320,6 +355,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Once more, uplifting the mace that lay on his shoulders, he struck with his left foot the head of the monarch who was prostrate on the earth, and addressing the deceitful Duryodhana, said these words. Many of the foremost warriors among the Somakas, who were all of righteous souls, beholding the foot of the rejoicing Bhimasena of narrow heart placed upon the head of that foremost one of Kuru's race, did not at all approve of it. While Vrikodara, after having struck down thy son, was thus bragging and dancing madly, king Yudhishthira addressed him, saying, "Thou hast paid off thy hostility (towards Duryodhana) and accomplished thy vow by a fair or an unfair act! Cease now, O Bhima! Do not crush his head with thy foot! Do not act sinfully! Duryodhana is a king! He is, again, thy kinsman! He is fallen! This conduct of thine, O sinless one, is not proper. Duryodhana was the lord of eleven Akshauhinis of troops.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनश्च राज्ञः पतितस्य भूमौ  
@@ -343,6 +383,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He was the king of the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +430,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not, O Bhima, touch a king and a kinsman with thy foot.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +482,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His kinsmen are slain. His friends and counsellors are gone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकादशचमूनाथं कुरूणामधिपं तथा ।  
@@ -452,6 +507,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His troops have been exterminated. He has been struck down in battle. He is to be pitied in every respect. He deserves not to be insulted, for remember that he is a king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतबन्धुर्हतामात्यो भ्रष्टसैन्यो हतो मृधे।  
@@ -471,6 +531,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is ruined. His friends and kinsmen have been slain. His brothers have been killed. His sons too have been slain. His funeral cake hath been taken away. He is our brother. This that thou doest unto him is not proper.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +563,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Bhimasena is a man of righteous behaviour': people used to say this before of thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्मिको भीमसेनोऽसावित्याहुस्त्वां पुरा जनाः।  
@@ -517,6 +587,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why then, O Bhimasena, dost thou insult the king in this way?" Having said these words unto Bhimasena, Yudhishthira, with voice choked in tears, and afflicted with grief, approached Duryodhana, that chastiser of foes, and said unto him, "O sire, thou shouldst not give way to anger nor grieve for thyself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +613,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt thou bearest the dreadful consequences of thy own former acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तात मन्युर्न ते कार्यो नात्मा शोच्यस्त्वया तथा।  
@@ -558,6 +638,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt this sad and woeful result had been ordained by the Creator himself, that we should injure thee and thou shouldst injure us, O foremost one of Kuru's race!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धात्रोपदिष्टं विषमं नूनं फलमसंस्कृतम्।  
@@ -577,6 +662,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through thy own fault this great calamity has come upon thee, due to avarice and pride and folly, O Bharata! Having caused thy companions and brothers and sires and sons and grandsons and others to be all slain, thou comest now by thy own death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +708,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of thy fault, thy brothers, mighty car-warriors all, and thy kinsmen have been slain by us. I think all this to be the work of irresistible Destiny. Thou art not to be pitied. On the other hand, thy death, O sinless one, is enviable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तवापराधादस्माभिर्भ्रातरस्ते निपातिताः ।  
@@ -644,6 +739,13 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is we that deserve to be pitied in every respect, O Kaurava!
+
+We shall have to drag on a miserable existence, reft of all our dear friends and kinsmen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +774,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, how shall I behold the widows, overwhelmed with grief and deprived of their senses by sorrow, of my brothers and sons and grandsons!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातॄणां चैव पुत्राणां तथा वै शोकविह्वलाः ॥ २८ ॥  
@@ -698,6 +805,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou, O king, departest from this world! Thou art sure to have thy residence in heaven!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेकः सुस्थितो राजन् स्वर्गे ते निलयो ध्रुवः ॥ २९ ॥  
@@ -723,6 +835,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We, on the other hand, shall be reckoned as creatures of hell, and shall continue to suffer the most poignant grief! The grief-afflicted wives of Dhritarashtra's sons and grandsons, those widows crushed with sorrow, will without doubt, curse us all!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -755,6 +872,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words, Dharma's royal son, Yudhishthira, deeply afflicted with grief, began to breathe hard and indulge in lamentations.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

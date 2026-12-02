@@ -29,6 +29,11 @@ title_full = "066 राजा नलके द्वारा दावान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'O monarch, having deserted Damayanti, king Nala saw a mighty conflagration that was raging in that dense forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृज्य दमयन्तीं तु नलो राजा विशाम्पते।  
@@ -56,6 +61,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in the midst of that conflagration, he heard the voice of some creature, repeatedly crying aloud, 'O righteous Nala, come hither.' And answering, 'Fear not,' he entered into the midst of the fire and beheld a mighty Naga lying in coils.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र शुश्राव शब्दं वै मध्ये भूतस्य कस्यचित्।  
@@ -81,6 +91,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Naga with joined hands, and trembling, spake unto Nala, saying, 'O king, that I am a snake, Karkotaka by name. I had deceived the great Rishi Narada of high ascetic merit, and by him have I been cursed in wrath, O king of men, even in words such as these: 'Stay thou here like an immobile thing, until one Nala taketh thee hence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +158,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, indeed, on the spot to which he will carry thee, there shalt thou he freed from my curse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सखा च ते भविष्यामि मत्समो नास्ति पन्नगः।  
@@ -168,6 +188,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is for that curse of his that I am unable to stir one step. I will instruct thee in respect of thy welfare. It behoveth thee to deliver me. I will be thy friend.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा स नागेन्द्रो बभूवाङ्‌गुष्ठमात्रकः।  
@@ -192,6 +217,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is no snake equal to me. I will be light in thy hands. Taking me up, do thou speedily go hence.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +263,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said this, that prince of snakes became as small as the thumb.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संख्यातुमारब्धमदशद् दशमे पदे।  
@@ -258,6 +293,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And taking him up, Nala went to a spot free from fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्ट्वा विस्मितस्तस्थावात्मानं विकृतं नलः।  
@@ -278,6 +318,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having reached an open spot where there was no fire, Nala intended to drop the serpent, upon which Karkotaka again addressed him, saying, 'O king of the Nishadhas, proceed thou yet, counting a few steps of thine; meanwhile, O mighty-armed one, I will do thee great good.' And as Nala began to count his steps, the snake bit him at the tenth step. And, lo! As he was bit, his form speedily underwent a change. And beholding his change of form, Nala was amazed. And the king saw the snake also assume his own form. And the snake Karkotaka, comforting Nala, spake unto him, 'I have deprived thee of thy beauty, so that people may not recognise thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्कोटको नागः सान्त्वयन् नलमब्रवीत्।  
@@ -297,6 +342,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Nala, he by whom thou hast been deceived and cast into distress, shall dwell in thee tortured by my venom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +393,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O monarch, as long as he doth not leave thee, he will have to dwell in pain in thy body with thee every limb filled with my venom. And, O ruler of men I have saved from the hands of him who from anger and hate deceived thee, perfectly innocent though thou art and undeserving of wrong.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनागा येन निकृतस्त्वमनर्हो जनाधिप।  
@@ -367,6 +422,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O tiger among men, through my grace, thou shalt have (no longer) any fear from animals with fangs from enemies, and from Brahmanas also versed in the Vedas, O king! Nor shalt thou, O monarch, feel pain on account of my poison.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +468,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O foremost of kings, thou shalt be ever victorious in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छ राजन्नितः सूतो बाहुकोऽहमिति ब्रुवन्।  
@@ -429,6 +494,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This very day, O prince, O lord of Nishadhas, go to the delightful city of Ayodhya, and present thyself before Rituparna skilled in gambling, saying, 'I am a charioteer, Vahuka by name.' And that king will give thee his skill in dice for thy knowledge of horses. Sprung from the line of Ikswaku, and possessed of prosperity, he will be thy friend.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +526,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When thou wilt be an adept at dice, thou shalt then have prosperity. Thou wilt also meet with thy wife and thy children, and regain thy kingdom. I tell thee this truly. Therefore, let not thy mind be occupied by sorrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +577,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O lord of men, when thou shouldst desire to behold thy proper form, thou shouldst remember me, and wear this garment. Upon wearing this, thou shalt get back thy own form.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन वाससाच्छन्नः स्वं रूपं प्रतिपत्स्यसे।  
@@ -521,6 +601,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And saying this, that Naga then gave unto Nala two pieces of celestial cloth. And, O son of the Kuru race, having thus instructed Nala, and presented him with the attire, the king of snakes, O monarch, made himself invisible there and then!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

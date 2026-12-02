@@ -30,6 +30,7 @@ title = "03 श्री भगवानुवाच"
 
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः - मूलम्</summary>
+
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
 ॥3.3॥ एवम् असङ्कीर्ण-रूपे वाक्ये बुभुत्सिते  
@@ -37,6 +38,7 @@ title = "03 श्री भगवानुवाच"
 श्री-भगवान् उवाच —  
 "लोके ऽस्मिन्" इति।  
 </details>
+
 
 ॥3.3॥ श्रीभगवान् उवाच॥  
 पुरोक्तं च सम्यग् अवधृतं त्वया  
@@ -46,6 +48,7 @@ title = "03 श्री भगवानुवाच"
 "मया प्रोक्ता" इति निर्देशात्  
 काक्वा च फलितम् आह — पूर्वोक्तम् इति।  
 </details>
+
 
 **पुरा** ऽप्य् **अस्मिन् लोके** विचित्राधिकारि-सम्पूर्णे  
 
@@ -57,6 +60,7 @@ title = "03 श्री भगवानुवाच"
 
 </details>
 
+
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्) - अनघ</summary>
 
 **अनघ**-शब्देनाप्य् एतद् एवाभिप्रेतम्।  
@@ -67,6 +71,7 @@ title = "03 श्री भगवानुवाच"
 इति संसार-दाह-ज्वर-चिकित्सकस्य सर्वज्ञस्य भिषजस्  
 तत्-तद्-अवस्थोचितो ऽयम् उपदेशः।  
 </details>
+
 
 **द्विविधा निष्ठा** ज्ञान-कर्मविषया  
 यथाधिकारम् असङ्कीर्णैव **मया उक्ता।**  
@@ -101,6 +106,7 @@ title = "03 श्री भगवानुवाच"
 ज्ञान-कर्म-योगयोर् व्यवस्थेति भावः। 
 </details>
 
+
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
 > नन्व् अशक्तानां  
@@ -110,6 +116,7 @@ title = "03 श्री भगवानुवाच"
 
 इत्य् अत्राह — अनभिसंहितेति।  
 </details>
+
 
 अपि त्व् अनभिसंहित-फलेन  
 केवल-परम-पुरुषाराधन-रूपेण  
@@ -161,6 +168,7 @@ title = "03 श्री भगवानुवाच"
 प्रोक्त-शब्द-निर्दिष्टम् अ-व्यामिश्राभिधानम्, अन्-अभिसंहित-फलत्वोक्तिं च व्यनक्ति — "इहापि" इति। 
 </details>
 
+
 तेन विषय-व्याकुलता-रूप-मोहाद् उत्तीर्ण-बुद्धेः  
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
@@ -182,6 +190,7 @@ title = "03 श्री भगवानुवाच"
 "अतः साङ्ख्यानाम् एव" इति। 
 </details>
 
+
 सङ्ख्या बुद्धिस्,  
 तद्-युक्ताः साङ्ख्या।  
 
@@ -190,6 +199,7 @@ title = "03 श्री भगवानुवाच"
 साङ्ख्य-शब्दस्य अत्र सिद्धान्त-विशेष-निष्ठ-परत्वं व्युदस्यति —  
 "साङ्ख्य-बुद्धिर्" इत्यादिना। 
 </details>
+
 
 आत्मैकविषयया बुद्ध्या युक्ताः साङ्ख्याः।  
 अ-तद्-अर्हाः कर्म-योगाधिकारिणो योगिनः।  
@@ -224,6 +234,11 @@ title = "03 श्री भगवानुवाच"
 <details><summary>आदिदेवानन्दः</summary>
 
 3.3 The Lord said You have not properly understood what I taught you before. In this world, full of people with varying degrees of alifications, I have taught in the days of yore two ways, that of knowledge (Jnana Yoga) and that of works, according to the alifications of aspirants. There is no contradiction in this. It is not possible for all people of the world in whom the desire for release has arisen, to become capable immediately for the practice of Jnana Yoga. But he who performs the worship of the Supreme Person without desire for fruits and thery gets completely rid of inner impurities and keeps his senses unagitated - he becomes competent for the path of knowledge. That all activities are for performing the worship of the Supreme Person will be taught in the Gita verse, 'He from \`whom the activities of all beings arise and by whom all this is pervaded - by worshipping Him with his duty man reaches perfection' (18.46). Earlier also performance of activities without any attachment to the fruits is enjoined by the verse beginning with. 'You have the right to work alone ৷৷.' (2.47). Next for those whose intellect has been redeemed by this kind of discipline, is enjoined Jnana Yoga by the words, 'When a man renounces all the desires ৷৷.' (2.55). Conseently, firm devotion to Jnana Yoga is taught only to the Sankhyas, i.e., those persons who are competent to follow the discipline of the knowledge of the self, and Karma Yoga to Yogins, i.e., to those competent for the path of work. Sankhya means Buddhi and those who are endowed with the Buddhi (intellectual or mental disposition) having only the self for its object, are Sankhyans. Therefore those who are not fit for this are alified for Karma Yoga. Those who are possessed of Buddhi which is agitated by objects of the senses, are the persons alified for Karma Yoga, whereas those whose Buddhi is not thus agitated, are alified for Jnana Yoga. Therefore nothing contradictory and confusing is taught. It is said in the next stanza that Jnana Yoga is difficult to practise all at once, even when the desire for release arises in any worldy person:
+</details>
+
+<details><summary>Govindacharya</summary>
+
+‘Two kinds of Paths, for this world, O Sinless! were proclaimed by Me already, the jñāna-yoga for the Sāṅkhyas, and the karma-yoga for the Yogis."
 </details>
 </details>
 
@@ -476,6 +491,7 @@ else-,the Lord said:
 ज्ञानाधिकारी भविष्यसीति यावदध्यायसमाप्ति वदिष्यति भगवान्।
 </details>
 
+
 <details><summary>रामरायः - ३</summary>
 
 लोके इति। प्रश्नानुरूपमिति। न तु वृत्तिकारादिमतवत्प्रश्नाननुरूपमित्यर्थः। श्रीभगवान् प्रश्नानुरूपमेव प्रतिवचनमुवाच इत्यन्वयः। त्रैवर्णिकाः ब्रह्मक्षत्रियवैश्याः। शूद्राणां तु नास्त्यधिकार इति भावः। युज्यत इति योगः। यद्वा युज्यतेऽनेनेति योग उपायः, पुरुषार्थप्राप्तिसाधनत्वादिति भावः। आत्मानात्मविषयो विवेकः- ‘अयमात्मा, इदमनात्मा’ इति, स एव ज्ञानम् , तद् येषामस्ति तेषां तथोक्तानाम्। साङ्ख्यं ज्ञानं, तदेषामस्तीति साङ्ख्या इति व्युत्पादितत्वादिति भावः। के ते साङ्ख्याः? अत आह— ब्रह्मचर्यादिति। ‘वेदान्तविज्ञानसुनिश्चितार्थाः संन्यासयोगाद् यतयः शुद्धसत्त्वाः’ इति श्रुतिमिहानुक्रामयति—वेदान्तेति। वेदान्तविज्ञानं वेदान्तशास्त्र- श्रवणम् , तेन सुष्ठु निश्चितः अर्थः परमार्थतत्त्वमात्मा यैस्ते वेदान्तविज्ञानसुनिश्चितार्थाः[^१_१६०]। यद्वा वेदान्तैर्जातं यद्विशिष्टं ज्ञानं ‘ब्रह्माहमस्मी’त्याकारकं तेन सुनिश्चितोऽर्थः परमपुरुषार्थो मोक्षः येषां ते तथोक्ताः। ‘ब्रह्मण्येव’ इत्येवकारान्नाविद्याकृतकर्मव्यवहारे इत्यर्थः। हे अनघ ! अस्मिन् लोके पुरा मया साङ्ख्यानां ज्ञानयोगेन, योगिनां कर्मयोगेन च द्विविधा निष्ठा प्रोक्तेत्यन्वयः। 
@@ -489,6 +505,23 @@ else-,the Lord said:
 स्थितमिति। सिद्धान्तितमित्यर्थः। तत्र हेतुमाह— अनिराकरणादिति। न कर्मणो बुद्धिर्ज्यायसीति भगवताऽनिराकृतत्वा- दर्जुनोक्तार्थस्येत्यर्थः। तस्याश्च बुद्धेरित्यर्थः। संन्यासिनैवेति। ‘ज्ञानयोगेन साङ्ख्याना’मित्युक्तत्वादिति भावः। सर्वकर्मसंन्यासरूपज्ञान- निष्ठायाः कर्मिगृहस्थाविषयत्वादिति तत्त्वम्। अनुमतम् अङ्गीकृतं सम्मतमिति यावत्॥३॥
 
 [[१६१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+In this world a twofold path was taught by Me at first, O sinless one : that of the Sânkhyas by devotion to knowledge, and that of the Yogins by devotion to action.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+लोक इति । अस्मिंल्लोके ब्राह्मणादीनां स्वधर्मपराणां मुमुक्षूणां पुरा पूर्वकाले मया वेदरूपिणा सर्वज्ञेन सर्वधर्मोपदेष्ट्रा द्विविधा द्विप्रकारा निष्ठा शास्त्रीयस्यानुष्ठेयस्य धर्मस्यासांकर्यं यथा तथा नियमेन स्थितिर्व्यवस्था प्रोक्ता कृतेत्यर्थः । तत्कथमितिचेदुच्यते—ज्ञानयोगेनेति । वेदान्तैः सर्वैः सम्यक् ख्यायते तात्पर्येण प्रतिपाद्यत इति सांख्यं निर्विशेषं परं ब्रह्म तदेव स्वात्मत्वेन ये विदुस्ते सांख्याः ब्रह्मविदस्तेषां सांख्यानां यतीनां ब्रह्मज्ञानाम् । ज्ञानयोगेन ब्रह्मविद्ब्रह्मणा युज्यत एकीक्रियतेऽनेनेति योगः ज्ञानमेव योगो ज्ञानयोगस्तेन सर्वमिदमहं च ब्रह्मैवेति ब्रह्माकारवृत्त्या निष्ठा नैश्चल्येन स्थितिः प्रोक्ता संदकरीत्या कर्तव्यत्वेन विहिता । ‘तमेवैकं विजानीथ आत्मानमन्या वाचो विमुञ्चथ’, ‘ओमित्येवं ध्यायथ आत्मानं स्वस्ति वः पाराय तमसः परस्तात्’, ‘वेदान्तविज्ञानसुनिश्चिताथाः’, ‘सर्वं खल्विदं ब्रह्म’, ‘तज्जलानिति शान्त उपासीत’, ‘तमेव धीरो विज्ञाय प्रज्ञां कुर्वीत ब्राह्मणः । नानुध्यायाद्बहूञ्छब्दान्वाचो विग्लापनं हि तत्’ इत्यादिवाक्यैरतःप्रवृत्तिं निषिध्य तेषां ब्रह्मनिष्ठैव कर्तव्यत्वेन प्रोक्तेत्यर्थः । योगिनां कर्मयोगिनां गृहिणां कर्मयोगेन युज्यते अभ्युदयोऽनेनेति योगः कर्मैव योगः कर्मयोगस्तेन निष्ठा नियमस्थितिः प्रोक्ता । ‘अहरहः संध्यामुपासीत’ ‘उदिते सूर्ये प्रातर्जुहोति’, ‘वसन्ते ब्राह्मणोऽग्नीनादधीत’, ‘कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः’, ‘तस्मात्स्वाध्यायोऽध्येतव्यः’, ‘ऋतं च स्वाध्यायप्रवचने च सत्यं च स्वाध्यायप्रवचने च अग्नयश्च स्वाध्यायप्रवचने च अग्निहोत्रं च स्वाध्यायप्रवचने च सत्यं वद धर्म चर तानि त्वयोपास्यानि’ इति श्रौतस्मार्तकर्मनिष्ठैव कर्मिणां कर्तव्यत्वेन प्रोक्ता विहिता । एवं निष्ठाद्वयं कर्मिणां गृहस्थानामकर्भिणां संन्यासिनां चासंकीर्णम् । विभज्य प्रदर्शितमित्यर्थः ।  
+नन्वेवंसति ज्ञानकर्मणोरुभयोरपीतरेतरानपेक्षयैव साक्षान्मोक्षहेतुत्वं प्राप्तमितिचेन्न । ‘न कर्मणा न प्रजया’ इत्यादिश्रुतिभिः कर्मणो मोक्षसाधनत्वनिषेधात् ‘ज्ञानादेव तु कैवल्यम्’ इतीतरव्यावृत्तिपूर्वकं ज्ञानस्यैव साक्षान्मोक्षसाधनत्वावधारणाच्च न कर्मणो मोक्षसाधनता संभवति । यद्यपि ज्ञानमेव समुत्पन्नं स्वयमन्यानपेक्षया पुरुषस्य सद्यो मुक्तिसुखं प्रयच्छति तथापि ‘सत्त्वशुद्धौ ध्रुवा स्मृतिः’ इति श्रवणात्सत्त्वशुद्धिं विना ज्ञानं नोदेति । सत्त्वशुद्धिश्च ‘ब्राह्मणा विविदिषन्ति यज्ञेन दानेन’ इति श्रवणाद्यज्ञदानादिसत्कर्मानुष्ठितिं विना न सिध्यति । अतो मुमुक्षोरनुत्पन्नात्मज्ञानस्यावश्यं चित्तशुद्ध्यर्थं कर्म कर्तव्यमन्यथा मोक्षो न सिध्यतीत्याह--
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+लोक इति । सदाचारकबलिताघत्वात् हे अनघ ! पुरा सर्गादौ प्रजाः सृष्ट्वा तासामभ्युदयनिःश्रेयसप्राप्तिसाधनगुरुशिष्यपरंपरा ऽध्ययनरूपसंप्रदायकारिणा सर्वज्ञेन मया अस्मिन् लोके शास्त्रार्थानुष्ठातॄणां त्रैवर्णिकानां द्विधा निष्ठा विस्पष्टं प्रोक्ता । किं तत्प्रकारद्वयमिति तत्राह-ज्ञानेति । प्रत्यगभेदेन ब्रह्म ज्ञायते ऽनेनेति ज्ञानं तदेव योगः, तेन ज्ञानयोगेन वेदान्तविज्ञानसुनिश्चितार्थानां परमहंसपरिव्राजकानां सांख्यानां प्राधान्यतः ऽप्रजहाति यदा कामान्ऽ इत्यारभ्य यावदध्यायपरिसमाप्ति ज्ञाननिष्ठोक्ता । परिव्राजकेतराणां योगिनां तु ऽकर्मण्येवाधिकारस्तेऽ इत्यादिना कर्मनिष्ठा चोक्ता । एवमर्जुनभगवत्प्रश्नप्रतिवचनाभ्यां ज्ञानकर्मसमुच्चयाभावो द्योत्यते । स पुरस्तादेव भगवद्भाष्यकाराभ्यां निराकृत इत्यर्थः ।  
+यतः चित्तशुद्धिज्ञानहेतूपायोपेयभेदेन निष्ठाद्वयमुक्तम् ; अतः चित्तशुद्ध्या ज्ञानोत्पत्तिपर्यन्तं तत्तद्वर्णाश्रमोचितानि कर्माणि मुमुक्षुणा कर्तव्यान्येव ; अन्यथा चित्तशुद्ध्यनुदयेन ज्ञानानुत्पत्त्या कदा ऽपि पुरुषार्थो न सिध्यतीत्याह-
 </details>
 </details>
 
@@ -550,6 +583,11 @@ else-,the Lord said:
 गृहस्थकर्माधिकारो यस्मिन्स तथोक्तः। प्रियव्रतो हि यत्याश्रमं
 स्वीचिकीर्षुराधिकारिकत्वयुक्त्या हिरण्यगर्भेण निवारित इत्यनेनोच्यते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The blessed Lord said: In this world the attainment of eternal nature is of two-fold description, as I before said, O sinless one, by means of knowledge for the Sankhyas, by means of action for the yogis.
+</details>
 </details>
 
 </div>
@@ -565,6 +603,41 @@ else-,the Lord said:
 <details><summary>शङ्करनारायणः</summary>
 
 3.3 Loke etc. In the world, this twofold path is well known. Knowledge is important for men of reflection and action for men of Yoga. But that path has been declared by Me to be only one. For, the Consciousness consists predominantly of knowledg and action. This is the idea here. For this \[the Lord continues\] -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+भगवानुवाच
+
+लोकेऽस्मिन्द्विविधा निष्ठा पुरा प्रोक्ता मयानघ ।  
+ज्ञानयोगेन सांख्यानां कर्मयोगेन योगिनाम् ॥ ३ ॥
+
+संख्या  
+यथाप्रतिपादितलक्षणशरीरिशरीराद्युपादेयहेयपदार्थसंख्यान.  
+म्, तद्विदो मुख्यतया सांख्या उच्यन्ते । योगो  
+यथोक्तसांख्यनिश्चितार्थसाक्षात्कारकरणं क्रियाविशेषः, स  
+विद्यते येषां, तेऽपि मुख्यतया योगिनः, कपिलादयो  
+हैरण्यगर्भादयश्च गौण्या वृत्त्या सांख्या योगिनश्च उच्यन्ते ।  
+यथोक्तलक्षणस्य आत्मादेरर्थस्य तेषामनिश्चयादसाक्षात्काराच्च  
+तदेवंविधानां सांख्यानां योगिनां च पुरा अस्मादध्यायात्  
+पूर्वं द्वितीयेऽध्याये मया एकैव निष्ठा उक्ता निश्चयसिद्धान्तः  
+प्रतिपादितः । कीदृशी निष्ठा । द्विविधा द्वे एकानुष्ठातृपुरुषनिष्ठे  
+युगपत्प्रयोज्ये विधे विधाने प्रकारौ यस्याः, सा तथोक्ता । केन  
+प्रकारेण द्विविधा, इत्याह ज्ञानयोगेन सांख्यानां कर्मयोगेन  
+योगिनाम् इति । यथाप्रतिपादिताद्वयचिन्मात्रस्वरूपस्य आत्मतत्त्वस्य  
+प्रत्यभिज्ञानलक्षणा प्रतिपत्तिरिह ज्ञानमुच्यते, तद्विषयो योगः  
+समाधिः कर्मण्यपि सति यथोक्तस्वरूपाप्रच्युतिलक्षणं  
+प्रणिधानम् । तेन ज्ञानयोगेन यथोक्तानां मुख्यानां  
+सांख्यानां निष्ठा मया उक्ता । ते हि नैष्ठिकाः सांख्या येषां  
+कर्मणि प्रवृत्तानामपि यथोक्तात्मज्ञानविषयः समाधिरविप्लुतः ।  
+कर्म यथावर्णं यथाश्रमं शास्त्रचोदिता सा सा क्रिया, तत्र योगः  
+समाधिर्यथोक्तज्ञानापरित्यागेन तदनुष्ठाननिष्ठता । तेन  
+कर्मयोगेन मुख्यानां योगिनां निष्ठा उक्ता । एवं ज्ञानयोगस्य  
+कर्माविनाभावात् कर्मयोगस्य च ज्ञानाविनाभावादेकैव  
+प्रकारद्वयनिर्वर्त्या
+
+प्. ६३) निष्ठा मया पूर्वमुक्ता । तत्प्रतिपादकश्च ग्रन्थस्तत्र उक्तः  
+कथं विस्मृतो भवतः । तथाच
 </details>
 </details>
 
@@ -656,6 +729,16 @@ else-,the Lord said:
 
 3.3 लोके in world; अस्मिन् in this; द्विविधा twofold; निष्ठा path; पुरा
 previously; प्रोक्ता said; मया by Me; अनघ O sinless one; ज्ञानयोगेन by the path of knowledge; साङ्ख्यानाम् of the Sankhyas; कर्मयोगेन by the path of action; योगिनाम् of the Yogins.Commentary The path of knowledge of the Sankhyas (Jnana Yoga) was described by Lord Krishna in chapter II; verses 11 to 38 the path of action (Karma Yoga) from 40 to 53.Pura Prokta may also mean In the beginning of creation the twofold path was given by Me to this world.Those who are endowed with the four means and who have sharp; subtle intellect and bold understanding are fit for Jnana Yoga. Those who have a tendency or inclination for wok are fit for Karma Yoga. (The four means are discrimination; dispassion; sixfold virutes; and longing for liberation. The sixfold virtues are control of the mind; control of the senses; fortitude (endurance); turning away from the objects of the world; faith and tranillity.)It is not possible for a man to practise the two Yogas simultaneously. Karma Yoga is a means to an end. It purifies the heart and prepares the aspirant for the reception of knowledge. The Karma Yogi should take up Jnana Yoga as soon as his heart is purified. Jnana Yoga takes the aspirant directly to the goal without any extraneous help. (Cf.V.5).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: O sinless one (Arjuna), a twofold faith has been declared by Me earlier for this human race; the way of knowledge for the Sānkhyas, and the way of action for the Yogis.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said: O sinless one! I have already declared, that in this world there is a twofold path --that of the Sânkhyas by devotion in the shape of (true) knowledge; and that of the Yogins by devotion in the shape of action.
 </details>
 </details>
 

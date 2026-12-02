@@ -42,6 +42,11 @@ title = "39 यच्चापि सर्वभूतानाम्"
 'Nothing that moves or does not move exists without Me', it is taught that the Lord exists as the Self, as said in the beginning: 'I am the Self, seated in the hearts of all beings' (10.20). The purport is that the entire host of beings in every state, is united with Me, their Self.
 By this He makes it clear that He, being the Self of all things, is the ground for His being denoted by everything in co-ordinate predication.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'And what the seed of all things is, Arjuna! that itself I am.footnote{Cp. Bh: Gī: XIV-4 and Bhāg: XI-16.} Mutable or immutable, nothing exists that, without Me, can exist.'footnote{Cp. Bh: Gī: VII-6½.}
+</details>
 </details>
 
 </div>
@@ -105,6 +110,7 @@ that everything has Me as its essence.
 सर्वं मत्कार्यमेवेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ३९</summary>
 
 यदिति। बीजानां मध्ये यत् सर्वभूतानां बीजं तदहमस्मि। सर्वभूतबीजं तु प्रकृतिरिति बोध्यम्। एतेन प्रकृतेरपीश्वरविभूतित्वं सिद्धम्। प्रकृतेः सूक्ष्मावस्थापन्नायाः स्थूलावस्थजगद्रूपं प्रति बीजत्वं, यथा बीजस्य वृक्षादिं प्रतीति बोध्यम्। विस्तरेणोक्तां विभूतिं सङ्क्षेपेण वदति— नेति। यच्चराचरं भूतं मया विना स्यात् , तन्नास्ति। चरमचरं वा किमपि भूतं मया विना नास्त्येवेत्यर्थः। मया विनेत्यस्यार्थमाह— मयाऽप्रविष्टमिति। सच्चिदानन्दरूपेण सर्वव्यापिना सर्वस्यात्मभूतेन मयाऽव्याप्तमित्यर्थः। 
@@ -112,6 +118,23 @@ that everything has Me as its essence.
 कल्पितस्याधिष्ठानात्मकत्वात् कार्यस्य च कारणात्मकत्वात् सर्वं जगदीश्वरात्मकमेवेति जगतः स्वरूपम् ईश्वर एव। यथा घटस्य मृत् , यथा वा सर्पस्य रज्जुः। ईश्वरस्य जगत्यप्रवेशे तु जगतः स्वरूपस्यैवाभावाच्छून्यत्वम्। किञ्च सच्चिदानन्देश्वरस्याप्रवेशे जगदस्ति, जगद्भाति, जगत्प्रियमिति व्यवहारो न सिध्येत् , सच्चिदानन्दानामीश्वरधर्मत्वेन जगति तत्सङ्क्रमणं विना तादृशव्यवहारा- सम्भवात्। तथा च शशशृङ्गादिवद् जगन्नास्ति, न भाति, न प्रियमित्येव प्रतीयेतेति शून्यमेव स्याज्जगदिति। 
 
 ननु सर्वव्यापीश्वरस्य कथं जगत्यप्रवेशः सम्भाव्येतेति चेत्? उच्यते— ईश्वरस्य जगतश्च पृथक्करणमेव जगतीश्वरस्या- प्रवेशत्वेन विवक्षितम्। पृथक्करणं च जगति दृश्यमानानां सत्ताजाड्यादिधर्माणां विवेचनम्। अयमीश्वरधर्मः, अयं जगद्धर्म इति बुद्ध्या जगतः सकाशादीश्वरधर्माणां विवेचने कृते सति अनृतमेव जगत् सिध्यति; अनृतस्य च शशशृङ्गादिवच्छून्यत्वमेवेति। एतेन सर्वस्यापि जगत ईश्वरे कल्पितत्वादीश्वरविभूतित्वमिति सिद्धम्॥३९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And what is the seed of all beings, that also am I, O Arjuna. There is no being, whether moving or unmoving, that can exist without me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यच्चेति । यच्च सर्वेषामप्याकाशादीनां बीजं संभूतिकारणमव्याकृताख्यं जगद्योनिस्तदहम् । एतेन कार्यस्य कारणमात्रत्वात्सर्वमहमेवेति सूचितम् । सिद्धमेवार्थं व्यतिरेकमुखेनाह- न तदस्तीति । मया सच्चिदानन्दस्वरूपेणानन्तेन ब्रह्मणा विना भूतं मत्सत्ताऽव्याप्तं मद्विन्नं चरमचरं वा यद्वस्तु स्यात्तज्जगत्त्रयेपि नास्ति । मद्यतिरिक्तं सद्वासद्वा यत्किंचिद्यत्र कुत्रापि येन केनापि संभावयितुं न शक्यमित्यर्थः । एतेन सर्वमेवेति सिद्धम् । ऽब्रह्मैवेदं सर्वम्ऽ इति श्रुतेः ।  
+यस्माज्जगत्सर्वं ममैव विभूतिस्तस्मान्मद्विभूतीनामन्तो नास्तीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यच्चेति । हे अर्जुन ! यदपि सर्वभूतानां बीजं प्ररोहकारणं तदहमस्मीत्याह—यच्चेति । तत्र हेतुमाह—न तदिति । मया परमेश्वरेण विना चराचरात्मकं भूतजातं यत्स्यादिति मन्यसे तत्सर्वं नास्तीति निश्चिन्वित्यर्थः ।  
+स्वविभूतीनां परिमितत्वशङ्कां शातयति—
 </details>
 </details>
 
@@ -134,6 +157,11 @@ that everything has Me as its essence.
 भागा अवतारा यस्यासावनन्तभागः। अनन्तान्पदार्थान् गतः अनन्तगः। अनन्तः
 कालाद्यपरिच्छिन्नः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And whatever is the seed (cause) of all beings that too I am, O Arjuna; naught there is that could be without Me—the moving or unmoving thing.
+</details>
 </details>
 
 </div>
@@ -143,12 +171,30 @@ that everything has Me as its essence.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन --,विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.39 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यच्चापि सर्वभूतानां बीजं तदहमर्जुन ।  
+न तदस्ति विना यत् स्यान्मया भूतं चराचरम् ॥ ३९ ॥
+
+किं बहुना विभूतिविस्तरकथनेन । संग्रहादियं परा मम  
+विभूतिः, यतः सर्वभूतानां प्राक्प्रतिपादितपरापरप्रकृतिभेदेन  
+प्रसृतानां यद्वीजम् उत्पत्तिकारणं, सोऽहम् । न हि बाह्यं कारणं  
+जगतां किञ्चित् संभवति मन्मायाशक्तिमात्रमेकं वर्जयित्वेत्यर्थः  
+। यतः तत् इह वस्तु चेतनमचेतनं वा नास्ति न सत्तां भजते, यत् मया  
+विना उत्पद्यते । अतः सकलकारणाभासव्यतिरेकेण  
+पारमार्थिकमहमेव कारणं सर्वभूतानामिति ॥ ३९ ॥
+
+मया च परमकारणेन सता  
+स्वमायामहिमोद्भावितनानाभावभेदाश्रिता या विभूतयो मम  
+संभवन्ति, तासां -
 </details>
 </details>
 
@@ -220,6 +266,16 @@ there is no being, whether moving or unmoving, that can exist without Me.
 seed; तत् that; अहम् I; अर्जुन O Arjuna; न not; तत् that; अस्ति is; विना
 without; यत् which; स्यात् may be; मया by Me; भूतम् being; चराचरम्
 moving or unmoving.Commentary I am the primeval seed from which all creation has come into existence. I am the seed of everything. I am the Self of everything. Nothing can exist without Me. Everything is of My nature. I am the essence of everything. Without Me all things would be mere void. I am the soul of everything.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am also, O Arjuna, that which is the germ of all beings; there is no being, moving or stationary, which can exist without Me.
+</details>
+
+<details><summary>Telang</summary>
+
+I am also that which is the seed of all things. There is nothing movable or immovable which can exist without me.
 </details>
 </details>
 

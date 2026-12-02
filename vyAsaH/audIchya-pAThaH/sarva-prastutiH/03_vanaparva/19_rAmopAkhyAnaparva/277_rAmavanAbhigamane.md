@@ -31,6 +31,11 @@ title_full = "277 श्रीरामके राज्याभिषेक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O adorable one, thou hast described to me in detail the history of the birth of Rama and others. I wish to learn the cause of their exile. Do thou, O Brahmana, relate why the sons of Dasaratha--the brothers Rama and Lakshmana--went to the forest with famous princess of Mithila.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तं भगवता जन्म रामादीनां पृथक् पृथक्।  
@@ -63,6 +68,11 @@ _युधिष्ठिरने पूछा—_ ब्रह्मन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'The pious king Dasaratha, ever mindful of the old and assiduous in religious ceremonies, was greatly pleased when these sons were born. And his sons gradually grew up in might and they became conversant with the Vedas together with all their mysteries, and with the science of arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातपुत्रो दशरथः प्रीतिमानभवन्नृप ।  
@@ -85,6 +95,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when after having gone through the Brahmacharyya vows the princes were married, king Dasaratha became happy and highly pleased.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रमेण चास्य ते पुत्रा व्यवर्धन्त महौजसः।  
@@ -106,6 +121,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the intelligent Rama, the eldest of them all, became the favourite of his father, and greatly pleased the people with his charming ways.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +152,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then, O Bharata, the wise king, considering himself old in years took counsel with his virtuous ministers and spiritual adviser for installing Rama as regent of the kingdom. And all those great ministers were agreed that it was time to do so.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +193,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O scion of Kuru's race, king Dasaratha was greatly pleased to behold his son,--that enhancer of Kausalya's delight--possessed of eyes that were red, and arms that were sinewy. And his steps were like those of a wild elephant. And he had long arms and high shoulders and black and curly hair. And he was valiant, and glowing with splendour, and not inferior to Indra himself in battle. And he was well-versed in holy writ and was equal to Vrihaspati in wisdom. An object of love with all the people, he was skilled in every science. And with senses under complete control, his very enemies were pleased to behold him. And he was terror of the wicked and the protector of the virtuous. And possessed of intelligence and incapable of being baffled, he was victorious over all and never vanquished by any. And, O descendant of Kurus, beholding his son--that enhancer of Kausalya's joy--king Dasaratha became highly pleased. And reflecting on Rama's virtues, the powerful and mighty king cheerfully addressed the family priest, saying, 'Blessed be thou, O Brahmana!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +253,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This night of the Pushya constellation will bring in a very auspicious conjunction. Let, therefore, materials be collected and let Rama also be invited. This Pushya constellation will last till tomorrow. And Rama, therefore, should be invested by me and my ministers as prince-regent of all my subjects!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तयंश्च महातेजा गुणान् रामस्य वीर्यवान्।  
@@ -250,6 +285,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Meanwhile Manthara (the maid of Kaikeyi), hearing these words of the king, went to her mistress, and spoke unto her as was suited to the occasion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तद् राजवचनं प्रतिश्रुत्याथ मन्थरा।  
@@ -270,6 +310,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she said, 'Thy great ill-luck, O Kaikeyi, hath this day been proclaimed by the king! O unlucky one, mayst thou be bitten by a fierce and enraged snake of virulent poison!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य कैकेयि दौर्भाग्यं राज्ञा ते ख्यापितं महत्।  
@@ -289,6 +334,13 @@ _मार्कण्डेयजीने कहा—_ राजन्! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kausalya, indeed, is fortunate, as it is her son that is going to be installed on the throne. Where, indeed, is thy prosperity, when thy son obtaineth not the kingdom?'
+
+"Hearing these words of her maid, the slender-waisted and beautiful Kaikeyi put on all her ornaments, and sought her husband in a secluded place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +363,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with a joyous heart, and smiling pleasantly, she addressed these words to him with all the blandishments of love, 'O king, thou art always true to thy promises.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +558,13 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou didst promise before to grant me an object of my desire. Do thou fulfil that promise now and save thyself from the sin of unredeemed pledge!' The king replied, saying, 'I will grant thee a boon. Ask thou whatever thou wishest! What man undeserving of death shall be slain today and who that deserves death is to be set at liberty? Upon whom shall I bestow wealth to-day, or whose wealth shall be confiscated? Whatever wealth there is in this world, save what belongeth to Brahmanas, is mine! I am the king of kings in this world, and the protector of all the four classes!
+
+Tell me quickly, O blessed lady, what that object is upon which thou hast set thy heart!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमन्वगच्छल्लक्ष्मीवान् धनुष्माल्ँलक्ष्मणस्तदा ।  
@@ -532,6 +596,11 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of the king, and tying him fast to his pledge, and conscious also of her power over him, she addressed him in these words, 'I desire that Bharata be the recipient of that investiture which thou hast designed for Rama, and let Rama go into exile living in the forest of Dandaka for fourteen years as an ascetic with matted locks on head and robed in rags and deer-skins!' Hearing these disagreeable words of cruel import, the king, O chief of the Bharata race, was sorely afflicted and became utterly speechless! But the mighty and virtuous Rama, learning that his father had been thus solicited, went into the forest so that the king's truth might remain inviolate.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वनं गते रामे राजा दशरथस्तदा।  
@@ -557,6 +626,11 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, blessed be thou, he was followed by the auspicious Lakshmana--that foremost of bowmen and his wife Sita, the princess of Videha and daughter of Janaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामं तु गतमाज्ञाय राजानं च तथागतम्।  
@@ -576,6 +650,13 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after Rama had gone into the forest, king Dasaratha took leave of his body, agreeably to the eternal law of time. And knowing that Rama not near and that the king was dead, queen Kaikeyi, causing Bharata to be brought before her, addressed him in these words, 'Dasaratha hath gone to heaven and both Rama and Lakshmana are in the forest! Take thou this kingdom which is so extensive and whose peace there is no rival to disturb'.
+
+Thereupon the virtuous Bharata replied unto her saying, 'Thou hast done a wicked deed, having slain thy husband and exterminated this family from lust of wealth alone!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +702,11 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Heaping infamy on my head, O accursed woman of our race, thou hast, O mother, attained this, thy object!' And having said these words, the prince wept aloud. And having proved his innocence before all the subjects of that realm he set out in the wake of Rama, desiring to bring him back.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चारित्रं विशोध्याथ सर्वप्रकृतिसंनिधौ।  
@@ -646,6 +732,11 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And placing Kausalya and Sumitra and Kaikeyi in the vehicles at the van of his train, he proceeded with a heavy heart, in company with Satrughna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौसल्यां च सुमित्रां च कैकेयीं च सुदुःखितः।  
@@ -666,6 +757,11 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he was accompanied by Vasishtha and Vamadeva, and other Brahmanas by thousands and by the people of the cities and the provinces, desiring to bring back Rama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसिष्ठवामदेवाभ्यां विप्रैश्चान्यैः सहस्रशः ।  
@@ -685,6 +781,11 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he saw Rama with Lakshmana, living on the mountains of Chitrakuta with bow in hand and decked with the ornaments of ascetics. Bharata, however, was dismissed by Rama, who was determined to act according to the words, of his father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +812,11 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And returning, Bharata ruled at Nandigrama, keeping before him, his brother's wooden sandals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -739,6 +845,11 @@ _उस समय श्रीरामचन्द्रजीने कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Rama fearing a repetition of intrusion by the people of Ayodhya, entered into the great forest towards the asylum of Sarabhanga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामस्तु पुनराशङ्क्य पौरजानपदागमम् ।  
@@ -759,6 +870,11 @@ _उस समय श्रीरामचन्द्रजीने कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having paid his respects to Sarabhanga, he entered the forest of Dandaka and took up his abode on the banks of beautiful river Godavari.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृत्य शरभङ्गं स दण्डकारण्यमाश्रितः।  
@@ -778,6 +894,11 @@ _उस समय श्रीरामचन्द्रजीने कहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while living there, Rama was inveigled into hostilities with Khara, then dwelling in Janasthana, on account of Surpanakha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -800,6 +921,11 @@ _उस समय श्रीरामचन्द्रजीने कहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And for the protection of the ascetics the virtuous scion of Raghu's race slew fourteen thousand Rakshasas on earth, and having slain those mighty Rakshasas, Khara and Dushana, the wise descendant of Raghu once more made that sacred forest free from danger.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -987,6 +1113,11 @@ _उस समय श्रीरामचन्द्रजीने कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And after these Rakshasas had been slain, Surpanakha with mutilated nose and lips, repaired to Lanka--the abode of her brother (Ravana). And when that Rakshasa woman, senseless with grief and with dry blood-stains on her face, appeared before Ravana, she fell down at his feet. And beholding her so horribly mutilated, Ravana became senseless with wrath and grinding his teeth sprung up from his seat. And dismissing his ministers, he enquired of her in private, saying, 'Blessed sister, who hath made thee so, forgetting and disregarding me? Who is he that having got a sharp-pointed spear hath rubbed his body with it? Who is he that sleepeth in happiness and security, after placing a fire close to his head? Who is he that hath trodden upon a revengeful snake of virulent poison? Who indeed, is that person who standeth with his hand thrust into the mouth of the maned lion!' Then flames of wrath burst forth from his body, like those that are emitted at night from the hollows of a tree on fire. His sister then related unto him the prowess of Rama and the defeat of the Rakshasas with Khara and Dushana at their head. Informed of the slaughter of his relatives, Ravana, impelled by Fate, remembered Maricha for slaying Rama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तत् सर्वमाचख्यौ भगिनी रामविक्रमम्।  
@@ -1011,6 +1142,11 @@ _उस समय श्रीरामचन्द्रजीने कहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And resolving upon the course he was to follow and having made arrangements for the government of his capital, he consoled his sister, and set out on an aerial voyage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1037,6 +1173,11 @@ _उस समय श्रीरामचन्द्रजीने कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And crossing the Trikuta and the Kala mountains, he beheld the vast receptacle of deep waters--the abode of the Makaras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिकूटं समतिक्रम्य कालपर्वतमेव च।  
@@ -1062,6 +1203,11 @@ _उस समय श्रीरामचन्द्रजीने कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then crossing the Ocean, the Ten headed Ravana reached Gokarna--the favourite resort of the illustrious god armed with the trident.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमतीत्याथ गोकर्णमभ्यगच्छद् दशाननः ।  
@@ -1081,6 +1227,11 @@ _उस समय श्रीरामचन्द्रजीने कहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there Ravana met with his old friend Maricha who, from fear of Rama himself, had adopted an ascetic mode of life.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -32,6 +32,11 @@ title_full = "033 धृतराष्ट्र-विदुर-संवाद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'King Dhritarashtra endued with great wisdom (then) said to the orderly-in-waiting, 'I desire to see Vidura. Bring him here without delay.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वाःस्थं प्राह महाप्राज्ञो धृतराष्ट्रो महीपतिः।  
@@ -64,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Despatched by Dhritarashtra, the messenger went to Kshatri and said, 'O thou of great wisdom, our lord the mighty king desireth to see thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहितो धृतराष्ट्रेण दूतः क्षत्तारमब्रवीत्।  
@@ -83,6 +93,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 3–4)</summary>
+
+Thus addressed, Vidura (set out and) coming to the palace, spoke unto the orderly, 'Apprise Dhritarashtra of my arrival.' Thereupon the orderly went to Dhritarashtra, and said, O, foremost of kings, Vidura is here at thy command. He wisheth to behold thy feet. Command me as to what he is to do.' Thereupon Dhritarashtra said, 'Let Vidura of great wisdom and foresight enter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +162,11 @@ _द्वारपालने जाकर कहा—_ महाराज! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am never unwilling or unprepared to see Vidura.' The orderly then went out and spoke unto Vidura, 'O Kshatri, enter the inner apartments of the wise king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवेशय महाप्राज्ञं विदुरं दीर्घदर्शिनम्।  
@@ -184,6 +204,11 @@ _धृतराष्ट्रने कहा—_ महाबुद्धि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king says that he is never unwilling to see thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविशान्तःपुरं क्षत्तर्महाराजस्य धीमतः ।  
@@ -209,6 +234,11 @@ _द्वारपाल विदुरके पास आकर बोला
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having entered Dhritarashtra's chamber, Vidura said with joined hands unto that ruler of men who was then plunged in thought, 'O thou of great wisdom, I am Vidura, arrived here at thy command.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रविश्य विदुरो धृतराष्ट्रनिवेशनम्।  
@@ -228,6 +258,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If there is anything to be done, here I am, command me!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +288,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 9–10)</summary>
+
+"Dhritarashtra said, 'O Vidura, Sanjaya hath come back. He hath gone away after rebuking me. Tomorrow he will deliver, in the midst of the court, Ajatasatru's message. I have not been able today to ascertain what the message is of the Kuru hero. Therefore, my body is burning, and that hath produced sleeplessness. Tell us what may be good for a person that is sleepless and burning. Thou art, O child, versed in both religion and profit. Ever since, Sanjaya hath returned from the Pandavas, my heart knoweth no peace. Filled with anxiety about what he may deliver, all my senses have been disordered'.
+
+"Vidura said, 'Sleeplessness overtaketh thief, a lustful person, him that hath lost all his wealth, him that hath failed to achieve success, and him also that is weak and hath been attacked by a strong person.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +347,11 @@ _धृतराष्ट्रने कहा—_ विदुर! बुद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 11–14)</summary>
+
+I hope, O king, that none of these grave calamities have overtaken thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +474,11 @@ _विदुरजी बोले—_ राजन्! जिसका बल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope, thou dost not grieve, coveting the wealth of others.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोतुमिच्छामि ते धर्म्यं परं नैःश्रेयसं वचः।  
@@ -458,6 +510,11 @@ _धृतराष्ट्रने कहा—_ विदुर! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 16–18)</summary>
+
+"Dhritarashtra said, 'I desire to hear from thee words that are beneficial and fraught with high morality. In this race of royal Rishis thou alone art reverenced by the wise.' Vidura replied, 'King (Yudhishthira), graced with every virtue, is worthy of being the sovereign of the three worlds; yet, O Dhritarashtra, however worthy of being kept by thy side, he was exiled by thee. Thou art, however, possessed of qualities which are thy very reverse of those possessed by him. Although virtuous and versed in morality, thou hast yet no right to a share in the kingdom owing to thy loss of sight. In consequence of his inoffensiveness and kindness, his righteousness, love of truth and energy, and his remembering the reverence that is due to thee, Yudhishthira patiently bears innumerable wrongs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +598,11 @@ _विदुरजी बोले—_ महाराज धृतराष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having bestowed on Duryodhana and Suvala's son and Karna, and Dussasana the management of the empire, how canst thou hope for prosperity?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधने सौबले च कर्णे दुःशासने तथा।  
@@ -565,6 +627,11 @@ _विदुरजी बोले—_ महाराज धृतराष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that is not served from the high ends of life by the aid of self-knowledge, exertion, forbearance and steadiness in virtue, is called wise. These again are the marks of a wise man, viz., adherence to acts, worthy of praise and rejection of what is blamable, faith, and reverence. He whom neither anger nor joy, nor pride, nor false modesty, nor stupefaction, nor vanity, can draw away from the high ends of life, is considered as wise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +773,11 @@ _विदुरजी बोले—_ महाराज धृतराष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He whose intended acts, and proposed counsels remain concealed from foes, and whose acts become known only after they have been done, is considered wise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाशक्ति चिकीर्षन्ति यथाशक्ति च कुर्वते।  
@@ -727,6 +799,11 @@ _विदुरजी बोले—_ महाराज धृतराष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He whose proposed actions are never obstructed by heat or cold, fear of attachment, prosperity or adversity, is considered wise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -760,6 +837,11 @@ _विदुरजी बोले—_ महाराज धृतराष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 23–24)</summary>
+
+He whose judgment dissociated from desire, followeth both virtue and profit, and who disregarding pleasure chooseth such ends as are serviceable in both worlds, is considered wise. They that exert to the best of their might, and act also to the best of their might, and disregard nothing as insignificant, are called wise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +888,11 @@ _विदुरजी बोले—_ महाराज धृतराष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that understandeth quickly, listeneth patiently, pursueth his objects with judgment and not from desire and spendeth not his breath on the affairs of others without being asked, is said to possess the foremost mark of wisdom. They that do not strive for objects that are unattainable, that do not grieve for what is lost and gone, that do not suffer their minds to be clouded amid calamities, are regarded to possess intellects endued with wisdom. He who striveth, having commenced anything, till it is completed, who never wasteth his time, and who hath his soul under control, is regarded wise. They that are wise, O bull of the Bharata race, always delight in honest deeds, do what tendeth to their happiness and prosperity, and never sneer at what is good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्यकर्मणि रज्यन्ते भूतिकर्माणि कुर्वते।  
@@ -830,6 +917,11 @@ _विदुरजी बोले—_ महाराज धृतराष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 26–27)</summary>
+
+He who exulteth not at honours, and grieveth not at slights, and remaineth cool and unagitated like a lake in the course of Ganga, is reckoned as wise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -882,6 +974,11 @@ _विदुरजी बोले—_ महाराज धृतराष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 28–29)</summary>
+
+That man who knoweth the nature of all creatures (viz., that everything is subject to destruction), who is cognisant also of the connections of all acts, and who is proficient in the knowledge of the means that men may resort to (for attaining their objects), is reckoned as wise. He who speaketh boldly, can converse on various subjects, knoweth the science of argumentation, possesseth genius, and can interpret the meaning of what is writ in books, is reckoned as wise. He whose studies are regulated by reason, and whose reason followeth the scriptures, and who never abstaineth from paying respect to those that are good, is called a wise man. He, on the other hand, who is ignorant of scripture yet vain, poor yet proud, and who resorteth to unfair means for the acquisition of his objects, is a fool.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवृत्तवाक् चित्रकथ ऊहवान् प्रतिभानवान्।  
@@ -931,6 +1028,11 @@ _विदुरजी बोले—_ महाराज धृतराष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 30–31)</summary>
+
+He who, forsaking his own, concerneth himself with the objects of others, and who practiseth deceitful means for serving his friends, is called a fool.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -982,6 +1084,11 @@ _विदुरजी बोले—_ महाराज धृतराष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who wisheth for those things that should not be desired, and forsaketh those that may legitimately be desired, and who beareth malice to those that are powerful, is regarded to be a foolish soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकामान् कामयति यः कामयानान्‌ परित्यजेत्।  
@@ -1006,6 +1113,11 @@ _विदुरजी बोले—_ महाराज धृतराष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who regardeth his foe as his friend, who hateth and beareth malice to his friend, and who committeth wicked deeds, is said to be a person of foolish soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1032,6 +1144,11 @@ _विदुरजी बोले—_ महाराज धृतराष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull of the Bharata race, he who divulgeth his projects, doubteth in all things, and spendeth a long time in doing what requireth a short time, is a fool.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संसारयति कृत्यानि सर्वत्र विचिकित्सते।  
@@ -1056,6 +1173,11 @@ _विदुरजी बोले—_ महाराज धृतराष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 35–39)</summary>
+
+He who doth not perform the Sraddha for the Pitris, nor worshippeth the deities, nor acquireth noble-minded friends, is said to be a person of foolish soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1182,6 +1304,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That worst of men who entereth a place uninvited, and talketh much without being asked, and reposeth trust on untrustworthy wights, is a fool.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थं महान्तमासाद्य विद्यामैश्वर्यमेव वा।  
@@ -1206,6 +1333,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 41–44)</summary>
+
+That man who being himself guilty casteth the blame on others, and who though impotent giveth vent to anger, is the most foolish of men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1291,6 +1423,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 45–50)</summary>
+
+That man, who, without knowing his own strength and dissociated from both virtue and profit, desireth an object difficult of acquisition, without again adopting adequate means, is said to be destitute of intelligence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1417,6 +1554,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 51–53)</summary>
+
+O king, he who punisheth one that is undeserving of punishment, payeth homage to persons without their knowledge, and waiteth upon misers, is said to be of little sense.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतृणे पतितो वह्निः स्वयमेवोपशाम्यति।  
@@ -1513,6 +1655,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But he that, having attained immense wealth and prosperity or acquired (vast) learning, doth not bear himself haughtily, is reckoned as wise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वे कर्मणी नरः कुर्वन्नस्मिल्ँलोके विरोचते।  
@@ -1543,6 +1690,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 55–59)</summary>
+
+Who, again, is more heartless than he, who, though possessed of affluence, eateth himself and weareth excellent robes himself without distributing his wealth among his dependents?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1675,6 +1827,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 60–61)</summary>
+
+While one person committeth sins, many reap the advantage resulting therefrom; (yet in the end) it is the doer alone to whom the sin attacheth while those that enjoy the fruit escape unhurt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वावम्भसि निवेष्टव्यौ गले बद्‌ध्वा दृढां शिलाम्।  
@@ -1719,6 +1876,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 62–63)</summary>
+
+When a bowman shooteth an arrow, he may or may not succeed in slaying even a single person, but when an intelligent individual applieth his intelligence (viciously); it may destroy an entire kingdom with the king. Discriminating the two by means of the one, bring under thy subjection the three by means of four, and also conquering the five and knowing the six, and abstaining from the seven, be happy. Poison slayeth but one person, and a weapon also but one; wicked counsels, however, destroy an entire kingdom with king and subject. Alone one should not partake of any savoury viand, nor alone reflect on concerns of profit, nor alone go upon a journey, nor alone remain awake among sleeping companions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1776,6 +1938,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 64–65)</summary>
+
+That Being who is One without a second, and whom, O king, thou hast not been able to comprehend, is Truth's self, and the Way to heaven, even like a boat in the ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रय एवाधना राजन् भार्या दासस्तथा सुतः।  
@@ -1826,6 +1993,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is one only defect in forgiving persons, and not another; that defect is that people take a forgiving person to be weak. That defect, however, should not be taken into consideration, for forgiveness is a great power. Forgiveness is a virtue of the weak, and an ornament of the strong.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः।  
@@ -1845,6 +2017,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Forgiveness subdueth (all) in this world; what is there that forgiveness cannot achieve?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1870,6 +2047,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What can a wicked person do unto him who carrieth the sabre of forgiveness in his hand? Fire falling on a grassless ground is extinguished of itself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1904,6 +2086,13 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And unforgiving individual defileth himself with many enormities.
+
+Righteousness is the one highest good; and forgiveness is the one supreme peace; knowledge is one supreme contentment; and benevolence, one sole happiness. Even as a serpent devoureth animals living in holes, the earth devoureth these two, viz., a king who is incompetent to fight, and a Brahmana who doth not sojourn to holy places. A man may attain renown in this world by doing two things, viz., by refraining from harsh speech, and by disregarding those that are wicked. O tiger among men, these two have not a will of their own, viz., those women who covet men simply because the latter are coveted by others of their sex, and that person who worships another simply because the latter is worshipped by others. These two are like sharp thorns afflicting the body, viz., the desires of a poor man, and the anger of the impotent. These two persons never shine because of their incompatible acts, viz., a householder without exertion, and a beggar busied in schemes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चत्वारि राज्ञा तु महाबलेन  
@@ -1932,6 +2121,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 70–71)</summary>
+
+These two, O king, live (as it were) in a region higher than heaven itself, viz., a man of power endued with forgiveness, and poor man that is charitable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1991,6 +2185,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of things honestly got, these two must be looked upon as misuse, viz., making gifts to the unworthy and refusing the worthy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतानां च संकल्पमनुभावं च धीमताम्।  
@@ -2018,6 +2217,13 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These two should be thrown into the water, tightly binding weights to their necks, viz., a wealthy man that doth not give away, and a poor man that is proud.
+
+These two, O tiger among men, can pierce the orb itself of the sun, viz., a mendicant accomplished in yoga, and a warrior that hath fallen in open fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चत्वारि कर्माण्यभयंकराणि  
@@ -2039,6 +2245,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 74–78)</summary>
+
+O bull of the Bharata race, persons versed in the Vedas have said that men's means are good, middling, and bad.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2185,6 +2396,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 79–81)</summary>
+
+Men also, O king, are good, indifferent, and bad.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षडिमान् पुरुषो जह्याद् भिन्नां नावमिवार्णवे।  
@@ -2239,6 +2455,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They should, therefore, be respectively employed in that kind of work for which they may be fit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थागमो नित्यमरोगिता च  
@@ -2260,6 +2481,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 83–85)</summary>
+
+These three, O king, cannot have wealth of their own, viz., the wife, the slave, and the son, and whatever may be earned by them would be his to whom they belong.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2322,6 +2548,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 86–88)</summary>
+
+Great fear springeth from these three crimes, viz., theft of other's property, outrage on other's wives, and breach with friend.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2389,6 +2620,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 89–90)</summary>
+
+These three, besides, being destructive to one's own self, are the gates of hell, viz., lust, anger, and covetousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरोग्यमानृण्यमविप्रवासः  
@@ -2455,6 +2691,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, every one should renounce them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्त दोषाः सदा राज्ञा हातव्या व्यसनोदयाः।  
@@ -2485,6 +2726,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These three should never be forsaken even in imminent danger, viz., a follower, one who seeks protection, saying,--I am thine,--and lastly one who hath come to your abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2530,6 +2776,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 96–104)</summary>
+
+Verily, O Bharata, liberating a foe from distress, alone amounteth in point of merit, to these three taken together, viz., conferring a boon, acquiring a kingdom, and obtaining a son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2697,6 +2948,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 105–108)</summary>
+
+Learned men have declared that a king, although powerful, should never consult with these four, viz., men of small sense, men that are procrastinating, men that are indolent, and men that are flatterers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानाति विश्वासयितुं मनुष्यान्  
@@ -2817,6 +3073,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 109–121)</summary>
+
+O sire, crowned with prosperity and leading the life of a householder, let these four dwell with thee, viz., old consanguineous, relatives, high-born persons fallen into adversity, poor friends, and issueless sisters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3160,6 +3421,11 @@ _अशिष्यं शास्ति यो राजन् यश्च �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 122–123)</summary>
+
+On being asked by the chief of the celestials, Vrihaspati, O mighty king declared four things capable of fructifying or occurring within a single day, viz., the resolve of the gods, the comprehensions of intelligent persons, the humility of learned men, and the destruction of the sinful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

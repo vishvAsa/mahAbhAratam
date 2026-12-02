@@ -40,6 +40,11 @@ title = "07 अस्माकन् तु"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Know, now, Dvija-chief!footnote{Dvija=twice-born, the Brāhmaṇa, and other classes invested with the sacred thread.} the chief men in our ranks. The commanders of my army, let me name to thee.
+</details>
 </details>
 
 </div>
@@ -129,9 +134,26 @@ starts from 2.10.
 इत्यादिविशेषणैः।
 </details>
 
+
 <details><summary>रामरायः - ७</summary>
 
 **अस्माकम् इति**। सेनायाम् इति शेषः। ये **विशिष्टा** उत्कृष्टाः, महारथ-त्वेन गणनीयेत्य् अर्थः। मम सैन्यस्य नायकाः, तान् संज्ञार्थं ते तुभ्यं ब्रवीमि। हे द्विजोत्तम! तान् **निबोध** जानीहि॥७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"But know, O best of the twice-born, who are the most distinguished among us, the leaders of my army; these I name to thee by way of example.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अस्माकं त्विति । अस्माकं ये तु विशिष्टा विद्याबलपौरुषपराक्रमकुलशीलादिभिः प्रसिद्धाः सैन्यस्य नायका नेतारस्तान् ते संज्ञार्थं मम परमाप्तत्वेन परिज्ञानार्थं ब्रवीमि । त्वं निबोध बुध्यस्व । द्विजोत्तम ! ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अस्माकमिति । तुशब्दः स्वभयगोपनप्रदर्शनार्थः । अस्माकम् अस्मत्पक्षे ये विशिष्टाः सर्वोत्कृष्टा राजानः वर्तन्ते मयोच्यमानान् तान् निबोध मद्वचनादवधारय । यद्यपि त्वमेव तान्वेदितुं प्रभवसि तथा ऽपि मम सेनानायका ये वर्तन्ते संज्ञार्थं तानहं ब्रवीमि विज्ञापनं करोमि । द्विजोत्तमेति संबोधनात्तवाज्ञातं न किंचिदस्तीत्यभिप्रायः ।  
+स्वभयमोचनदक्षान्पुरुषधौरेयानाह-भवानित्यादिभ्यां द्वाभ्याम् ।
 </details>
 </details>
 
@@ -151,6 +173,46 @@ starts from 2.11.
 ॥1.7॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"Now on our side also (thou mayest) know those who are the best among the leaders of our army; I name them for your special notice.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+याज्ञवल्क्यः प्रियामाह नाहं मोहं ब्रवीमि ते .  
+भूतजज्ञानलोपः स्यान्निजं ज्ञानं न लुप्यते ..  
+न च ज्ञेयविनाशः स्यादात्मनाशः कुतः पुनः .  
+स्वभावतः पराद्विष्णोर्विश्वं भिन्नमपि स्फुटम् ..  
+अस्वातन्त्र्याद्भिन्नमिव स्थितमेव यदेदृशम् .  
+तदा घ्राणादिभोगः स्यात् स्वरूपज्ञानशक्तितः ..  
+तदाऽऽत्मानुभवोऽपि स्यादीश्वरज्ञानमेव च .  
+यदान्यन्न विजानाति नात्मानं नेश्वरं तथा ..  
+पुरुषार्थता कुतस्तु१ स्यात्तदभावाय को यतेत् .  
+तस्मात्स्वभावज्ञानेन भिन्ना विष्णुसमीपगाः ..  
+भुञ्जते सर्वभोगांश्च मुक्तिरेषा न चान्यथा .  
+यन्न पश्येत् परो विष्णुर्द्वितीयत्वेन स स्वतः ..  
+तद्द्वितीयं न भवति प्रादुर्भावात्मकं वपुः .  
+प्रधानपुरुषाद्यन्यद्यत्तस्माद्भिन्नमीश्वरः ..  
+विभक्तत्वेन नियतं यस्मात्पश्यति सर्वदा .  
+पश्यन्नेव यतो विष्णुस्तदभेहं न पश्यति ..  
+चेतनाचेतनस्यास्य नाभेदोऽस्ति ततोऽमुना .  
+न हि ज्ञानविलोपोऽस्ति सर्वज्ञस्य परेशितुः ..  
+ब्रह्माणि जीवाः सर्वेऽपि परब्रह्माणि मुक्तिगाः .  
+प्रकृतिः परमं ब्रह्म परमं महदच्युतः ..  
+नैव मुक्ता न प्रकृतिः क्वापि तद्विष्णुवैभवम् .  
+प्राप्नुवन्त्यपि तज्ज्ञानान्निजं ब्रह्मित्वमाप्यते ..  
+यद्यस्य परमेशत्वं१ तदा स्याद्दुःखिता कुतः .  
+दुःखी चेत्कुत ईशत्वमनीशो ह्येव दुःखभाक् ..  
+कुतः सर्वविदोऽज्ञत्वं क्व भ्रमोऽप्यज्ञतां विना .  
+तस्मान्नैवेश्वरो जीवस्तत्प्रसादात्तु मुच्यते ..  
+अहेयत्वादहंनामा भगवान् हुरिरव्ययः .  
+ब्रह्माऽसौ गुणपूर्णत्वादस्म्यसावसनान्मितेः ..  
+असनादसिनामाऽसौ तेजस्त्वात्त्वमितीरितः .  
+सर्वैः क्रियापदैश्चैव सर्वैर्द्रव्यपदैरपि .  
+सर्वैर्गुणपदैश्चैव वाच्य एको हरिः स्वयम् .
+</details>
 </details>
 
 </div>
@@ -160,7 +222,13 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.2 1.9॥ किं वा अनेन बहुपरिगणनेन +++(K omits बहु )+++। इदं तावद्वस्तुतत्त्वम् इत्याह ।
+[[अग्रे व्याख्यातम्]]
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अस्माकं तु विशिष्टा ये तान्निबोध द्विजोत्तम ।  
+नायका मम सैन्यस्य संज्ञार्थं तान्ब्रवीमि ते ॥ ७ ॥
 </details>
 </details>
 
@@ -234,6 +302,22 @@ those who are the commanders of my army. I shall name them to refresh your memor
 1.7 अस्माकम् ours; तु also; विशिष्टाः the best; ये who (those); तान्
 those; निबोध know (thou); द्विजोत्तम (O) best among the twicorn ones;
 नायकाः the leaders; मम my; सैन्यस्य of the army; संज्ञार्थम् for information; तान् them; ब्रवीमि speak; ते to thee.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"Know also, O best amongst the twice-born (Brāhmaṇas), those who are distinguished amongst us, the leaders of my army. I shall name them for your information.
+</details>
+
+<details><summary>Telang</summary>
+
+And now, O best of Brâhmanas! [^telang_1_p2_n1] [^telang_1_p2_n2]
+
+[^telang_1_p2_n1]: Several of these modes of array are described in Manu VII, 187, like a staff, like a wain, like a boar, &c. That of the Pândavas, here referred to, appears to have been like the thunderbolt, as to which see Manu VII, 191.
+
+[^telang_1_p2_n2]: This is a literal rendering; the technical meaning is 'a warrior proficient in military science, who can fight single-handed a thousand archers.'
+
+learn who are most distinguished among us, and are leaders of my army. I will name them to you, in order that you may know them well.
 </details>
 </details>
 

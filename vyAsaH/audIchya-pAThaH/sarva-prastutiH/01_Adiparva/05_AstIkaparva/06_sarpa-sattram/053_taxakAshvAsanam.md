@@ -33,6 +33,13 @@ title_full = "053 सर्पयज्ञके ऋत्विजोंकी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Saunaka asked, 'What great Rishis became the Ritwiks at the snake-sacrifice of the wise king Janamejaya of the Pandava line?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्पसत्रे तदा राज्ञः पाण्डवेयस्य धीमतः।  
@@ -58,6 +65,11 @@ _शौनकजीने पूछा—_ सूतनन्दन! पाण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who also became the Sadasyas in that terrible snake-sacrifice, so frightful to the snakes, and begetting such sorrow in them?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के सदस्या बभूवुश्च सर्पसत्रे सुदारुणे।  
@@ -82,6 +94,11 @@ _शौनकजीने पूछा—_ सूतनन्दन! पाण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee to describe all these in detail, so that, O son of Suta, we may know who were acquainted with the rituals of the snake-sacrifice.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +133,11 @@ _शौनकजीने पूछा—_ सूतनन्दन! पाण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti replied, 'I will recite the names of those wise ones who became the monarch's Ritwiks and Sadasyas. The Brahmana Chandabhargava became the Hotri in that sacrifice. He was of great reputation, and was born in the race of Chyavana and was the foremost of those acquainted with the Vedas. The learned old Brahmana, Kautsa, became the Udgatri, the chanter of the Vedic hymns.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +180,11 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Jaimini became the Brahmana, and Sarngarva and Pingala the Adhvaryus, Vyasa with his son and disciples, and Uddalaka, Pramataka, Swetaketu, Pingala, Asita, Devala, Narada, Parvata, Atreya, Kundajathara, the Brahmana Kalaghata, Vatsya, old Srutasravas ever engaged in japa and the study of the Vedas. Kohala Devasarman, Maudgalya, Samasaurava, and many other Brahmanas who had got through the Vedas became the Sadasyas at that sacrifice of the son of Parikshit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदस्यश्चाभवद् व्यासः पुत्रशिष्यसहायवान् ।  
@@ -195,6 +222,11 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"When the Ritwiks in that snake-sacrifice began to pour clarified butter into the fire, terrible snakes, striking fear into every creature, began to fall into it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +268,11 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the fat and the marrow of the snakes thus falling into the fire began to flow in rivers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पततां चैव नागानां धिष्ठितानां तथाम्बरे।  
@@ -261,6 +298,13 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the atmosphere was filled with an insufferable stench owing to the incessant burning of the snakes. And incessant also were the cries of the snakes fallen into the fire and those in the air about to fall into it.
+
+'Meanwhile, Takshaka, that prince of snakes, as soon as he heard that king Janamejaya was engaged in the sacrifice, went to the palace of Purandara (Indra). And that best of snakes, having represented all that had taken place, sought in terror the protection of Indra after having acknowledged his fault. And Indra, gratified, told him, 'O prince of snakes, O Takshaka, here thou hast no fear from that snake-sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तक्षकस्तु स नागेन्द्रः पुरन्दरनिवेशनम्।  
@@ -280,6 +324,11 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Grandsire was pacified by me for thy sake. Therefore, thou hast no fear. Let this fear of thy heart be allayed.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +360,11 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sauti continued, 'Thus encouraged by him, that best of snakes began to dwell in Indra's abode in joy and happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +438,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्द्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But Vasuki, seeing that the snakes were incessantly falling into the fire and that his family was reduced to only a few, became exceedingly sorry.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजस्रं निपतत्स्वग्नौ नागेषु भृशदुःखितः।  
@@ -432,6 +491,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्द्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king of the snakes was afflicted with great grief, and his heart was about to break. And summoning his sister, he spake unto her, saying, 'O amiable one, my limbs are burning and I no longer see the points of the heavens. I am about to fall down from loss of consciousness. My mind is turning, my sight is falling and my heart is breaking. Benumbed, I may fall today into that blazing fire!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दह्यन्त्यङ्गानि मे भद्रे न दिशः प्रतिभान्ति च।  
@@ -462,6 +526,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्द्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This sacrifice of the son of Parikshit is for the extermination of our race. It is evident I also shall have to go to the abode of the king of the dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पारिक्षितस्य यज्ञोऽसौ वर्ततेऽस्मज्जिघांसया ।  
@@ -481,6 +550,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्द्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The time is come, O my sister, on account of which thou wert bestowed by me on Jaratkaru to protect us with our relatives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +582,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्द्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of the women of the snake race, Astika will put an end to the sacrifice that is going on. The Grandsire told me this of old.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्तीकः किल यज्ञं तं वर्तन्तं भुजगोत्तमे।  
@@ -527,6 +606,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्द्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O child, solicit thy dear son who is fully conversant with the Vedas and regarded even by the old, for the protection of myself and also of those dependent on me."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

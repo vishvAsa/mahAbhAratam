@@ -50,6 +50,11 @@ title = "15 पश्यामि देवांस्तव"
 
 11.15 Arjuna said O Lord! I behold in Your body all gods and all classes of living beings as also Brahma, the four-faced ruler of the cosmic egg. So too Siva (Isa) who is seated in the lotus-seated Brahma, meaning that Siva abides by the directions of Brahma. So also all the seers of whom the divine seers are the foremost; and lustrous snakes like Vasuki, Taksaka etc.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'I see, Lord! all the Gods in Thy Frame, and likewise all the diverse hosts of beings; Brahmā, and Īśa who is seated in Brahmā; all the Rishis and all the shining races of serpents'.
+</details>
 </details>
 
 </div>
@@ -135,6 +140,7 @@ serpents-Vasuki and others.
 दिव्यानप्राकृतान्वासुकिप्रभृतीन्पश्यामीति सर्वत्रान्वयः।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 पश्यामीति। हे देव ! तव देहे सर्वान् देवान् पश्यामि; तथा भूतविशेषसङ्घान् पश्यामि; ईशं कमलासनस्थं ब्रह्माणं पश्यामि; सर्वान् ऋषींश्च पश्यामि; दिव्यानुरगांश्च पश्यामि। यद्वा पश्यामीत्येकक्रिययैव सर्वद्वितीयान्तपदानामन्वयः। भूतविशेषसङ्घानिति। नानाविधसंस्थानविशेषविशिष्टचराचरात्मकभूतसमूहानित्यर्थः। संस्थानम् अवयवसन्निवेशः। ईशिता प्रभुः, नियन्तेति यावत्। तत्त- त्कर्मानुगुणं तं तं प्राणिनं नियमयतीति भावः। ननु ब्रह्मणो महात्मनः कथं पद्ममध्यस्थितिर्भृङ्गस्येव क्षुद्रस्येत्यत आह— पृथिवीति। पृथिव्येव पद्मम् , तन्मध्यस्थमेरुरेव कर्णिका; मेरुशिखरे सत्यलोके वर्तनाद् ब्रह्मणः कमलासनस्थत्वमिति भावः। अत एव ‘धाता ऽब्जयोनिर्द्रुहिणो विरिञ्चिः कमलासनः’ इति कमलासनशब्दस्य ब्रह्मदेववाचित्वमुक्तम् अमरादिभिः कोशकारैः। न च श्रीविष्णुमूर्ति- नाभीपद्मप्रभवत्वादस्य कमलासनत्वमिति वाच्यम् ; विष्णोर्जगन्मयविग्रहस्य पादस्थानीयं पातालं, नाभिस्थानीयं भूतलं, शिरःस्थानीयं तु सत्यतलमिति[^१_५२९] प्रसिद्ध्या भूपद्मस्यैव विष्णुनाभीपद्मत्वात्। यद्वा ब्रह्मणश्चतुर्मुखस्य विष्णुनाभीपद्मे विलक्षणे स्थितिः प्रलयकाल एव, न त्वधुनेति कृत्वा अधुना ब्रह्मणः कमलासनं मेरुशिखररूपमेवेति बोध्यम्। न च - पद्माकार आसनविशेषः पद्मासनमित्युच्यते, भद्रासनस्वस्तिकासनाद्यन्तर्गतः, तस्मिन्नासने स्थितत्वात् कमलासनस्थ इति सुवचमिति - वाच्यम् ; विश्वरूपदर्शनक्षुभिताशयस्य चतुर्मुखस्य तदानीं नैश्चल्येन पद्मासने स्थित्ययोगात्। 
@@ -148,6 +154,17 @@ serpents-Vasuki and others.
 ननु ब्रह्मविष्णुरुद्राणां त्रिमूर्तित्वेऽपि विष्णोः साक्षान्नारायणत्वात् तद्देहे ब्रह्मेव शिवोऽप्यस्तीति कमलासनस्थं ब्रह्माणं, तथा ईशं शिवं च पश्यामीति व्याख्येयमिति चेत्? मैवम् ; सर्वान् देवानित्यनेन रुद्रादित्यादिसर्वदेवानां प्रतिपादितत्वाद् , ईश्वरस्य शम्भोश्च रुद्रगणान्तःपातित्वान्न पृथक् कथनावसर इति। कमलासनस्थं कैलासगिरौ पद्मासनसमासीनमीशं शिवं चापश्यदिति व्याख्यानेऽपि नास्माकं काऽपि क्षतिः। विष्णुशिवयोश्चैतन्यात्मना अभेदेऽपि सङ्घातात्मना भेदसद्भावात्। विष्णोरेवावतारविशेषत्वाद् विष्णुशिव- विग्रहयोः। दिवि [^१_५३०]पातालस्वर्गे भवा दिव्यास्तान्॥१५॥
 
 [^१_५३०]: उरगाणां पातालभवत्वप्रसिद्धेः दिव्यानिति व्याचष्टे—पातालेति।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I see all the Gods, O God, in Thy body, as also hosts of various classes of beings: Brahmâ, the Lord, seated on the lotus-seat, and all Ṛishis and heavenly serpents.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पश्यामीति । हे देव ! तव विश्वरूपधरस्य देहे देवान् इन्द्रादीन् तथा भूतानामाकाशादीनां तद्विशेषाणां भौतिकानां चेतनाचेतनानां संघाः, तान् भूतविशेषसंघान् तथा सर्वान् वसिष्ठादिमहर्षीन् तथा दिव्यानुरगान् दिवि भवानादिशेषादीन् । देवशब्देन ब्रह्मणो ऽपि गृहीतत्वे ऽपि पृथग्ग्रहणं तेभ्यो वैशिष्ट्यद्योतनार्थम् । ब्रह्माणं चतुराननं देवानामीशं पृथ्वीकमलमध्यस्थमेरुकर्णिकाऽसनस्थत्वात् कमलासनस्थत्वं नाभिकमलासनस्थमिति वा युगपत्पश्यामि ।  
+यदेकदेशे सर्वमिदं दृष्टं तं देवं वर्णयति—
 </details>
 </details>
 
@@ -165,6 +182,18 @@ serpents-Vasuki and others.
 
 ॥11.15॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+I behold all the gods, O Lord, in Thy body and all the various classes of beings; Brahma the four-faced, and Rudra in Kamalâsana (Brahma); and the Rishis all and serpents the wonderful.;
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+कमलासने ब्रह्मणि स्थितं रुद्रम् .  
+" विष्णु समाश्रितो ब्रह्मा ब्रह्मणोऽङ्‌कगतो हरः .  
+हरस्याङ्गविशेषेषु देवाः सर्वेऽपि संस्थिताः .. " इति पाद्मे .. १५-१८ ..
+</details>
 </details>
 
 </div>
@@ -180,6 +209,27 @@ serpents-Vasuki and others.
 <details><summary>शङ्करनारायणः</summary>
 
 11.15 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+पश्यामि देवांस्तव देव देहे  
+सर्वांस्तथा भूतविशेषसंघान् ।  
+ब्रह्माणमीशं कमलासनस्थ-  
+मृषींश्च सर्वानुरगांश्च दीप्तान् ॥ १५ ॥
+
+हे देव परमेश्वर तव देहे  
+सकलजगद्भावैकाश्रयभूतेऽस्मिन् वपुषि देवान् दिवौकसः, तथा  
+अन्यानपि चराचराणां भूतविशेषाणां प्रण्यन्तराणां  
+सङ्घान् सहस्राणि पश्यामि इति देवादिप्राधान्येनैव हि झगिति  
+समस्तविश्वदर्शनं भगवद्वपुषि पूर्वं प्रतिपाद्य, क्रमेण  
+तद्विशेषदर्शनं प्रतिपादयितुमाह ब्रह्माणं प्रजापतिं ईशं  
+प्रभुं कमलासनस्थं पुण्डरीकविष्टरसंनिविष्टं पश्यामि,  
+इत्यनेन ब्रह्मलोकान्तमूर्ध्वभुवनदर्शनमुक्तवान् । ऋषींश्च  
+सर्वान् पश्यामि इत्यनेन प्राधान्यापेक्षया  
+ऋषिजनोपलक्षितमध्यमलोकदर्शनमुक्तवान् । उरगांश्च दीप्तान्  
+पश्यामि इत्यएन  
+अनन्तवासुकिप्रमुखभुजगेन्द्रोपलक्षितपातालदर्शनमुक्तवान् ।
 </details>
 </details>
 
@@ -259,6 +309,17 @@ hosts of various classes of beings, Brahma, the Lord, seated on the lotus, all t
 divine.Commentary Arjuna describes his own experience of the Cosmic Form in this and the following verses; 15 to 31.Bhutaviseshasanghan Hosts of various classes of beings; both animate and inanimate. These numerous entities are in Thy Cosmic Form; like hairs on the human body.Brahma;
 the fourfaced; the Lord of all creatures; is seated in the centre of the earthlotus on the Meru which forms the thalamus as it were of the earthlotus.Sages; such as Vasishtha. Serpents; such as Vasuki.Moreover
 --
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: In Your body, O Lord, I see the gods, as also all the hosts of various beings, Brahmā, the ruler seated on his lotus-seat, all the heavenly sages and serpents.
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+O god! I see within your body the gods, as also all the groups of various beings; and the lord Brahman seated on (his) lotus seat, and all the sages and celestial snakes.
 </details>
 </details>
 

@@ -56,6 +56,11 @@ title = "14 अन्नाद्भवन्ति भूतानि"
 
 3.14 From food arise all beings; from rain food is produced. These two facts are matters of common experience. 'From sacrifice comes rain' this is known from the scriptures such as, 'The oblations offered in fire reach the sun, and from the sun comes rain' (Manu, 6.76), and sacrifice is born out of activities in the form of collecting materials, etc., by the agent. And activity arises from 'Brahman', the body born of Prakrti.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'From food come all beings ; by rainfootnote{Cp. "Parjanyo varshati" &c, Tait: Nārāyaṇa 50th Anuvāka.} is produced food ; Yajña causes rain ; and result of actions is Yajña.'
+</details>
 </details>
 
 </div>
@@ -147,11 +152,28 @@ karma-samudbhavah; it has action for its origin.
 ऋत्विग्यजमानव्यापारसाध्यः। यज्ञस्य हि अपूर्वस्य विहितं कर्म कारणम्।
 </details>
 
+
 <details><summary>रामरायः - १४</summary>
 
 अन्नादिति। इतश्चेति। जगच्चक्रप्रवृत्तिहेतुत्वात् कर्मण इत्यर्थः। ‘अन्नाद्भूतानि जायन्ते’ इति श्रुतेराह भगवान्— अन्नाद्भवन्ति भूतानीति। ननु पात्रादिस्थादन्नाद् भूतान्युत्पद्यमानानि न दृश्यन्ते, नापि श्रूयन्त इति मूलकर्तुः प्रसक्तमाक्षेपं वारयति भाष्यकर्ता— भुक्तादिति। ननु भुक्तादप्यन्नात् पुरीषादिरूपान्न भूतोदय इति शङ्कायामाह— लोहितरेतःपरिणतादिति। स्त्रीभिर्भुक्तं सल्लोहितरूपेण, पुम्भिर्भुक्तं सद् रेतोरूपेण च यत् परिणतमन्नं तस्मादन्नादित्यर्थः। प्रत्यक्षमिति। स्त्रीपुरुषसंयोगाज्जरायुजाण्डजात्मकभूतोत्पत्तेः प्रत्यक्षत्वादित्यर्थः। प्रत्यक्षं यथा तथेति क्रियाविशेषणम्। भवन्तीति प्रत्यक्षमिति वा अन्वयः। मनुष्येषु पश्वादिषु चेति भावः। भूतानि प्राणिनः, न त्वात्मा तस्याजत्वात् ; देहा इति यावत्। पर्जन्यशब्दो मेघवाची तत्कार्यं वर्षं लक्षयति ‘वृष्टेरन्न’मिति स्मृत्यनुसारादि- त्याह— वृष्टेरिति। व्रीह्यादिमयस्यान्नस्य वृष्टिं विना अनुत्पत्तेरिति भावः। न च नदीजलादन्नसम्भव इति वाच्यम् ; तस्यापि वर्षाधीनत्वात्। न हि ग्रीष्मे नद्यां जलं विद्यते, विद्यमानमप्यल्पमेव हि। प्रास्तेति। निक्षिप्तेत्यर्थः। प्रपूर्वकाद् ‘असु गतिक्षेपणयो’रिति धातोः कर्मणि क्तः। प्रकर्षेणास्ता प्रास्ता। अपूर्वमिति। कर्तृनिष्ठो धर्मः सुकृतपर्यायः, येनैव स्वर्गादिफलप्राप्तिर्यजमानस्य। कथमन्यथा इहैव समाप्तिसमकाल एव नष्टस्य कर्मणो यज्ञस्य जन्मान्तरीयस्वर्गादिफलजनकत्वं स्यात्?। व्यापार इति। होमादिरूपः (लौकिकैः कैश्चिद्) वैदिकैश्च यज्ञत्वेन व्यवह्रियमाण इति भावः॥१४॥
 
 [[१७२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+From food creatures come forth; the production of food is from rain; rain comes forth from sacrifice; sacrifice is born of action; know thou that action comes from Brahman and that Brahman comes from the Imperishable. Therefore, the all-pervading Brahman ever rests in sacrifice.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अन्नादिति त्रयेण । ऽअग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते । आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाःऽ इति स्मृत्युक्तप्रक्रियया यज्ञाच्छ्रोत्रियेण यथाशास्त्रं निर्वर्त्तितात्पर्जन्यो वृष्टिर्भवति । पर्जन्याद्व्रीहियवादिरूपस्यान्नस्य संभव उत्पत्तिर्भवति । अन्नात्स्त्रीपुंसाभ्यां भुक्ताच्छुक्रशोणितरूपेण परिणताद्भूतानि प्राणिनो भवन्ति जायन्ते । जातान्यन्नेनैव जीवन्ति च । एवं वृष्ट्यन्नद्वारा जगज्जीवनहेतुर्यो यज्ञः स तु कर्मसमुद्भवः ऋत्विग्यजमानादिभिः क्रियमाणहोममन्त्रतन्त्रादिक्रिया वैदिकी कर्मेत्युच्यते । तस्मात्सम्यगुद्भवो यस्य स कर्मसमुद्भवोऽपूर्वक्षणो यज्ञः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अन्नादिति । शुक्लशोणितरूपेण परिणतादन्नात् भूतानि शरीराणि भवन्ति । तदन्नं केन जायत इत्यत आह—पर्जन्यादिति । पर्जन्यात् वृष्टेः अन्नस्य संभवः अन्नसंभवः । वृष्टेरन्नोत्पत्तिः स्यादित्यर्थः । स पर्जन्यः केनोद्भूत इति तत्राह—यज्ञादिति । कर्मजन्यापूर्वरूपाद्यज्ञात् पर्जन्यो वृष्टिर्भवति । स यज्ञः केन समुत्पद्यत इत्यत आह—-कर्मेति । पत्नीयजमानर्त्विगादिव्यापाररूपं कर्म यस्योत्पत्तौ हेतुः स यज्ञः कर्मसमुद्भवः तत्तद्देवताध्यानपूर्वकं तत्तद्देवतोद्देशेनाग्नौ हुता ऽऽहुतिरादित्यरश्मिद्वारेणादित्यं प्राप्य पुनस्तद्रश्मिद्वारा वृष्ट्यात्मना धरणीमण्डलं प्रविश्य व्रीह्याद्यन्नभावमुपेत्य संस्कारभेदतः प्राणिजठरं प्रविश्य शुक्लशोणितरूपेण परिणता सती प्रजाभावमुपैतीत्यर्थः । तथा च स्मृतिः— ‘अग्नौ प्रास्ता ऽऽहुतिः सम्यगादित्यमुपतिष्ठते । आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाः ॥ ’ इति ।  
+ऋत्विगादिव्यापाररूपं कर्म केन जायत इत्यत आह—
 </details>
 </details>
 
@@ -208,6 +230,11 @@ karma-samudbhavah; it has action for its origin.
 तत्राह **यज्ञ** इति। इतरक्रिया यज्ञाङ्गभूता। अपूर्वाङ्गीकारे रूढित्यागेन
 लक्षणाश्रयणं स्यात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+A. From food proceed the beings; from Parjanya issues food; from Yagna (sacrifice) comes forth Parjanya; and Yagna is the product of duties.
+</details>
 </details>
 
 </div>
@@ -217,12 +244,18 @@ karma-samudbhavah; it has action for its origin.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥3.14 3.15॥ अन्नादिति। कर्मेति। अन्नात् अविभागभोग्यस्वभावात् कथंचित् मायाविद्याकालाद्यनेकापरपर्यायात् +++(S N विद्याप्रकृतिकाला )+++ भूतानि विचित्राणि भवन्ति। तच्च अन्नं पर्जन्यात् अविच्छिन्नसंवित्स्वभावात् आत्मनः भोक्तृतन्त्रात्मलाभत्वात् भोग्यतायाः। स च पर्जन्यो भोक्ता यज्ञात् भोगक्रियात्मनः भोगक्रियायत्तत्वात् भोक्तृत्वस्य। भोगक्रिया च कर्मणः क्रियाशक्तिस्वातन्त्र्यबलात्। तच्च स्वातन्त्र्यम् अविच्छिन्नमपि +++(S अविच्छन्नमपि अविच्छन्नस्यापि अनवच्छिन्नानन्त )+++ अनवच्छिन्नानन्तस्वातन्त्र्यपूर्णसमुच्चलन्महेश्वरभावपरमात्मब्रह्मणः संस्पर्शवशात् +++(S K ब्रह्मसंस्पर्श )+++। तच्च +++(omits तच्च)+++ उच्चलदच्छानाछादितैश्वर्यं +++(N इच्छादितैश्वर्यम्)+++ ब्रह्म अक्षरात् प्रशान्ताशेषैश्वर्यतरङ्गात् संविन्मात्रात्। इत्येवं सुव्यवस्थितो +++(S स्थितोऽयम् भोगक्रियायाम्)+++ यज्ञः षडरं चक्रं वाहयन् तत्र +++(K omits तत्र S N substitute तत्तु)+++ अरात्रयसंधानादपवर्गम् अरात्रयतन्त्रणात् व्यवहारमासूत्रयति इति विद्याविद्योल्लासतरंगसुभगं ब्रह्म ( तरङ्गं ब्रह्म) यज्ञे एव प्रतिष्ठितम्। अन्ये तु अन्नं तावद्वीर्यलोहितक्रमेण भूतकारणम् अन्नं च वृष्टिद्वारेण पर्जन्यात् सोऽपि अग्नौ प्रास्ताहुतिः सम्यक् +++(S omits सम्यक् K omits the entire quotation )+++ इति आदित्यमेति। ततो वृष्टिर्यज्ञात् यज्ञः क्रियातः सा च ज्ञानपूर्विका ज्ञानमक्षरात् इति। अपरे तु अन्नं अद्यमानं विषयपञ्चकम् तत् आश्रित्य भूतानि इन्द्रियाणि विषयाश्चात्मनः स्फुरितरूपाः। अत आत्मैव विषयोपभोगेन पोष्यते। अतश्च सर्वगतं +++(S अतः सर्वगम्)+++ ब्रह्म कर्मणि प्रतिष्ठितं तन्मयत्वात् तस्य इति ।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 3.14 See Comment under 3.15
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अन्नाद्भवन्ति भूतानि पर्जन्यादन्नसम्भवः ।  
+यज्ञाद्भवति पर्जन्यो यज्ञः कर्मसमुद्भवः ॥ १४ ॥
 </details>
 </details>
 
@@ -302,6 +335,16 @@ rain comes by sacrifice, and sacrifice is the noblest form of action.
 3.14 अन्नात् from food; भवन्ति come forth; भूतानि beings; पर्जन्यात्
 from rain; अन्नसम्भवः production of food; यज्ञात् from sacrifice; भवति
 arises; पर्जन्यः rain; यज्ञः sacrifice; कर्मसमुद्भवः born of action.Commentary Here Yajna means Apurva or the subtle principle or the unseen form which a sacrifice assumes between the time of its performance and the time when its fruits manifest themselves.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Beings are born from food, food is produced from rain, rain comes from a sacrifice, and a sacrifice results from action.
+</details>
+
+<details><summary>Telang</summary>
+
+From food are born (all) creatures; from rain is the production of food; rain is produced by sacrifices; sacrifices are the result of action; know that action has its source in the Vedas; the Vedas come from the Indestructible.
 </details>
 </details>
 

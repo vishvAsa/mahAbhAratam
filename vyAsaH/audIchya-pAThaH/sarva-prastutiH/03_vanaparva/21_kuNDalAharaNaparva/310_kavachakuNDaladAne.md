@@ -29,6 +29,11 @@ title_full = "310 इन्द्रका कर्णको अमोघ श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "And when the king of the celestials presented himself in the guise of a Brahmana, beholding him, Kama said, 'Welcome!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवराजमनुप्राप्तं ब्राह्मणच्छद्मना वृतम् ।  
@@ -61,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And not knowing his intention, Adhiratha's son addressed the Brahmana, saying, 'Of a necklace of gold, and beauteous damsels, and villages with plenty of kine, which shall I give thee?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यकण्ठीः प्रमदा ग्रामान् वा बहुगोकुलान्।  
@@ -86,6 +96,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon the Brahmana replied, 'I ask thee not to give me either a necklace of gold, or fair damsels, or any other agreeable object. To those do thou give them that ask for them. If, O sinless one, thou art sincere in thy vow, then wilt thou, cutting off (from thy person) this coat of mail born with thy body, and these ear-rings also, bestow them on me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यकण्ठ्यः प्रमदा यच्चान्यत् प्रीतिवर्धनम्।  
@@ -105,6 +120,11 @@ _ब्राह्मण बोले—_ वीरवर! तुम्हा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire, O chastiser of foes, that thou mayst speedily give me these; for, this one gain of mine will be considered as superior to every other gain!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +171,11 @@ _ब्राह्मण बोले—_ वीरवर! तुम्हा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, Kama, said, 'O Brahmana, I will give thee homestead land, and fair damsels, and kine, and fields; but my mail and ear-rings I am unable to give thee!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवनिं प्रमदा गाश्च निवापं बहुवार्षिकम्।  
@@ -173,6 +198,11 @@ _कर्णने कहा—_ ब्रह्मन्! यदि आप घ
 
 अवनिं गृहार्थं निवापं न्युप्यते बीजमस्मिन्निति क्षेत्रं बहुवार्षिकं यावज्जीविकवृत्तिरूपम् ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+निर्वापां बहुवार्षिकीम् इत्यत्र निर्वापां बीजावापरहितां बहुवार्षिकीं बहुवर्षमारभ्य फलन्तीं अवनिम् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -187,6 +217,11 @@ _कर्णने कहा—_ ब्रह्मन्! यदि आप घ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Although thus urged with various words by Karna, still, O chief of the Bharata race, that Brahmana did not ask for any other boon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +264,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And although Karna sought to pacify him to the best of his power, and worshipped him duly, yet that best of Brahmanas did not ask for any other boon. And when that foremost of Brahmanas did not ask for any other boon, Radha's son again spake unto him with a smile, 'My mail, O regenerate one, hath been born with my body, and this pair of ear-rings hath arisen from Amrita.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा नान्यं प्रवृणुते वरं वै द्विजसत्तमः।  
@@ -255,6 +295,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for these that I am unslayable in the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +341,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, I cannot part with them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुण्डलाभ्यां विमुक्तोऽहं वर्मणा सहजेन च।  
@@ -326,6 +376,13 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, O bull among Brahmanas, accept from me the entire kingdom of the earth, rid of enemies and full of prosperity! O foremost of regenerate ones, if I am deprived of my ear-rings, and the mail born with my body, I shall be liable to be vanquished by the foes!'
+
+Vaisampayana continued, "When the illustrious slayer of Paka refused to ask for any other boon, Kama with a smile again addressed him, saying, 'O god of gods, even before this, I had recognised thee, O Lord!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदान्यं न वरं वव्रे भगवान् पाकशासनः।  
@@ -343,6 +400,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 यदन्यं न वरं वव्रे भगवान् पाकशासनः।  
 ततः प्रहस्य कर्णस्तं पुनरित्यब्रवीद्वचः॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कर्णिनालीकनाराचान् इत्यत्र आकर्णान्तमाकृष्टाः कर्णिइनः, ‘नालीकं पद्मबाणयोः’ इत्यभिधानात् नालीकाः नाराचाश्च शरविशेषाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -352,6 +414,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Sakra, it is not proper for me to confer on thee any unprofitable boon, for thou art the very lord of the celestials! On the contrary, being as thou art the Creator and lord of all beings, it is thou that shouldst confer boons on me! If, O god, I give thee this coat of mail and ear-rings, then I am sure to meet with destruction, and thou shalt also undergo ridicule! Therefore, O Sakra, take my earrings and excellent mail in exchange for something conferred by thee on me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +446,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Otherwise, I will not bestow them on thee!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि देवेश्वरः साक्षात् त्वया देयो वरो मम।  
@@ -400,6 +472,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon Sakra replied, 'Even before I had come to thee, Surya had known of my purpose and without doubt, it is he that hath unfolded everything unto thee! O Karna, be it as thou wishest!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -450,6 +527,11 @@ _इन्द्र बोले—_ कर्ण! जब मैं तुम्
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 आयानेव आगच्छन्नेव ॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विदितोऽहं रवेः पूर्वमायान् देवस्तवान्तिकम् इत्यत्र तव अन्तिकमायान् आगच्छन् देवः अहं रवेः सकाशात्पूर्वमेव विदित इति योजना ।
 </details>
 </details>
 
@@ -511,6 +593,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son, except the thunder-bolt alone, tell me what it is that thou desirest to have!'"
+
+Vaisampayana continued, "Hearing these words of Indra, Karna was filled with delight and seeing that his purpose was about to be accomplished he approached Vasava, and intent upon obtaining a dart incapable of being baffled, he addressed Indra, saying, 'Do thou, O Vasava, in exchange for my coat of mail and ear-rings, give me a dart incapable of being baffled, and competent to destroy hosts of enemies when arrayed in order of battle!' Thereupon, O ruler of earth, fixing his mind for a moment on the dart (for bringing it there), Vasava thus spake unto Karna, 'Do thou give me thy ear-rings, and the coat of mail born with thy body, and in return take this dart on these terms! When I encounter the Daitya in battle, this dart that is incapable of being baffled, hurled by my hand, destroyeth enemies by hundreds, and cometh back to my hand after achieving its purpose. In thy hand, however, this dart, O son of Suta, will slay only one powerful enemy of thine. And having achieved that feat, it will, roaring and blazing, return to me!' Thereat Karna said, 'I desire to slay in fierce fight even one enemy of mine, who roareth fiercely and is hot as fire, and of whom I am in fear!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्मणा कुण्डलाभ्यां च शक्तिं मे देहि वासव।  
@@ -551,6 +640,11 @@ _कर्ण बोला—_ वासव! मेरे कवच और क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this, Indra said, 'Thou shall slay such a roaring and powerful foe in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुण्डले मे प्रयच्छस्व वर्म चैव शरीरजम्।  
@@ -590,6 +684,11 @@ _कर्ण बोला—_ वासव! मेरे कवच और क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But that one whom thou seekest to slay, is protected by an illustrious personage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -643,6 +742,11 @@ _कर्ण बोला—_ देवेन्द्र! मैं महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even He whom persons versed in the Vedas call 'the invincible Boar,' and 'the incomprehensible Narayana,' even that Krishna himself, is protecting him!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकं हनिष्यसि रिपुं गर्जन्तं बलिनं रणे।  
@@ -689,6 +793,11 @@ _कर्ण बोला—_ भगवन्! ऐसा ही हो। त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon Karna replied, 'Even if this be so, do thou, O illustrious one give me the weapon that will destroy only one powerful foe!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -737,6 +846,11 @@ _इन्द्रने कहा—_ कर्ण! तुम्हारा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, on my part, bestow on thee my mail and ear-rings, cutting them off my person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यादृशस्ते पितुर्वर्णस्तेजश्च वदतां वर।  
@@ -754,6 +868,13 @@ _इन्द्रने कहा—_ कर्ण! तुम्हारा �
 
 कर्णको इन्द्रका शक्ति-दान  
 युधिष्ठिर और बगुलारूपधारी यक्ष
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनुत्तराः सर्ववर्णेषु इत्यत्र न विद्यते उत्तरमुत्तमं येभ्यस्ते तथोक्ताः ।
+
+यद्यमोघामसंशय इत्यत्र असंशये प्राणसंशयरहितकाले ।
 </details>
 </details>
 
@@ -824,6 +945,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou, however, grant that my body, thus wounded, may not be unsightly!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवा मानवा दानवाश्च  
@@ -878,6 +1004,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing this, Indra said, 'As thou, O Karna, art bent upon observing the truth, thy person shall not be unsightly, or shall any scar remain on it. And, O thou best of those that are graced with speech, O Karna, thou shall be possessed of complexion and energy of thy father him self. And if, maddened by wrath, thou hurlest this dart, while there are still other weapons with thee, and when thy life also is not in imminent peril, it will fall even on thyself.' Karna answered, 'As thou directest me, O Sakra, I shall hurl this Vasavi dart only when I am in imminent peril! Truly I tell thee this!'"
+
+Vaisampayana continued, "Thereupon, O king, taking the blazing dart, Karna began to peel off his natural mail. And beholding Karna cutting his own body, the entire host of celestials and men and Danavas set up a leonine roar. And Karna betrayed no contortions of face while peeling his mail. And beholding that hero among men thus cutting his body with an weapon, smiling ever and anon, celestial kettle-drums began to be played upon and celestial flowers began to be showered on him. And Karna cutting off the excellent mail from his person, gave it to Vasava, still dripping. And cutting off his ear-rings also from off his ears, he made them over to Indra. And it is for this fact that he came to be called Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्छित्त्वा कवचं दिव्यमङ्गात्  
@@ -912,6 +1045,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sakra, having thus beguiled Karna that made him famous in the world, thought with a smile that the business of the sons of Pandu had already been completed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -966,6 +1104,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having done all this, he ascended to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्वस्था वीराः पाण्डवास्ते बभूवुः  
@@ -1001,6 +1144,15 @@ _जनमेजयने पूछा—_ भगवन्! वे वीर प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hearing that Karna had been beguiled, all the sons of Dhritarashtra became distressed and shorn of pride. And the sons of Pritha, on the other hand, learning that such plight had befallen the son of the charioteer, were filled with joy."
+
+Janamejaya said, "When were those heroes, the sons of Pandu, at that time? And from whom did they hear this welcome news? And what also did they do, when the twelfth year of their exile passed away? Do thou, O illustrious one, tell me all this!"
+
+Vaisampayana said, "Having defeated the chief of the Saindhavas, and rescued Krishna, and having outlived the entire term of their painful exile in the woods, and having listened to the ancient stories about gods and Rishis recited by Markandeya, those heroes among men returned from their asylum in Kamyaka to the sacred Dwaitavana, with all their cars, and followers, and accompanied by their charioteers, their kine, and the citizens who had followed them."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

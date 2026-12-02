@@ -29,6 +29,11 @@ title_full = "053 मार्गमें श्रीकृष्णसे क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'As he of Vrishni's race was proceeding to Dwaraka, those foremost princes of Bharata's race, those chastisers of foes embraced him and fell back with their attendants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा प्रयान्तं वार्ष्णेयं द्वारकां भरतर्षभाः।  
@@ -61,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Phalguna repeatedly embraced the Vrishni hero, and as long as he was within the range of vision, he repeatedly turned his eyes towards him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनः पुनश्च वार्ष्णेयं पर्यष्वजत फाल्गुनः।  
@@ -80,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With great difficulty, the son of Pritha withdrew his gaze that had fallen on Govinda.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +156,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The unvanquished Krishna also (did the same). The indications that were manifested on the occasion of that high-souled one's departure, I shall now detail. Do thou listen to me. The wind blew with great speed before the car, clearing the path of sand-grains and dust and thorns. Vasava rained pure and fragrant showers and celestial flowers before the wielder of Saranga. As the mighty-armed hero proceeded, he came upon the desert ill supplied with water. There he beheld that foremost of ascetics, named Utanka, of immeasurable energy. The hero of large eyes and great energy worshipped that ascetic. He was then worshipped by the ascetic in return.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ववर्ष वासवश्चैव तोयं शुचि सुगन्धि च।  
@@ -160,6 +180,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vasudeva then enquired after his welfare.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +232,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That foremost of Brahmanas, viz., Utanka, politely accosted by Madhava, honoured him duly and then addressed him in these words.--'O Saurin, having repaired to the mansions of the Kurus and the Pandavas, hast thou succeeded in establishing a durable understanding between them such as should exist between brothers?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पृष्टः कुशलं तेन सम्पूज्य मधुसूदनम्।  
@@ -226,6 +256,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoves thee to tell me everything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +282,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dost thou come, O Kesava, after having united them in peace,--them that are thy relatives and that are ever dear to thee, O foremost one of Vrishni's race?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि संधाय तान् वीरानुपावृत्तोऽसि केशव।  
@@ -267,6 +307,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Will the five sons of Pandu, and the children of Dhritarashtra, O scorcher of foes, sport in the world in joy with thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित्‌ पाण्डुसुताः पञ्च धृतराष्ट्रस्य चात्मजाः।  
@@ -286,6 +331,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Will all the kings enjoy happiness in their respective kingdoms, in consequence of the pacification of the Kauravas brought about by thee?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +383,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Has that trust, O son, which I had always reposed on thee, borne fruit with regard to the Kauravas?'
+
+"The blessed and holy one said, 'I strove my best at first, for bringing about a good understanding, in regard to the Kauravas. When I could not by any means succeed in establishing them on peace, it happened that all of them, with their relatives and kinsmen, met with death. It is impossible to transgress destiny by either intelligence or might. O great Rishi, O sinless one, this also cannot be unknown to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतो यत्नो मया पूर्वं सौशाम्ये कौरवान् प्रति।  
@@ -367,6 +424,11 @@ _श्रीभगवान्‌ने कहा—_ महर्षे! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They (the Kauravas) transgressed the counsels which Bhishma and Vidura gave them referring to me. Encountering one another they then became guests of Yama's abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दिष्टमप्यतिक्रान्तुं शक्यं बुद्ध्या बलेन वा ॥ १६ ॥  
@@ -397,6 +459,11 @@ _श्रीभगवान्‌ने कहा—_ महर्षे! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Only the five Pandavas constitute the remnant of the unslain, all their friends and all their children having been slaughtered. All the sons of Dhritarashtra also with their children and kinsmen, have been slain.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो यमक्षयं जग्मुः समासाद्येतरेतरम्।  
@@ -417,6 +484,15 @@ _श्रीभगवान्‌ने कहा—_ महर्षे! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Krishna had said these words, Utanka, filled with wrath, and with eyes expanded in rage, addressed him in these words. [^g14_14_53_2_n1]
+
+[^g14_14_53_2_n1]: Mahyam is equal to 'mam uddisya' i.e., referring to my divine nature.
+
+"Utanka said,--'Since, though able, O Krishna, thou didst not rescue those foremost ones of Kuru's race, who were thy relatives and, therefore, dear to thee, I shall, without doubt, curse thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +539,11 @@ _उत्तंक बोले—_ श्रीकृष्ण! कौरव �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Since thou didst not forcibly compel them to forbear, therefore, O slayer of Madhu, I shall, filled with wrath, denounce a curse on thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च ते प्रसभं यस्मात् ते निगृह्य निवारिताः।  
@@ -482,6 +563,13 @@ _उत्तंक बोले—_ श्रीकृष्ण! कौरव �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It seems, O Madhava, that though fully able (to save them), thou wert indifferent to these foremost of Kurus who, overwhelmed by insincerity and hypocrisy have all met with destruction.'
+
+"Vasudeva said, 'O scion of Bhrigu's race, listen to what I say in detail. Do thou accept my apologies also. O thou of Bhrigu's race, thou art an ascetic.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,6 +607,11 @@ _उत्तंक बोले—_ श्रीकृष्ण! कौरव �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After having heard my words relating to the soul, thou mayst then utter thy curse. No man is able, by a little ascetic merit, to put me down.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु मे विस्तरेणेदं यद् वक्ष्ये भृगुनन्दन।  
@@ -544,6 +637,11 @@ _श्रीकृष्णने कहा—_ भृगुनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of ascetics, I do not wish to see the destruction of all thy penances. Thou hast a large measure of blazing penances. Thou hast gratified thy preceptors and seniors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +675,13 @@ _श्रीकृष्णने कहा—_ भृगुनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of regenerate ones, I know that thou hast observed the rules of Brahmacharyya from the days of thy infancy. I do not, therefore, desire the loss or diminution of thy penances achieved with so much pain.'" [^g14_14_53_4_n1]
+
+[^g14_14_53_4_n1]: An ascetic loses his penances by cursing another rightly or wrongly. Hence, forgiveness was always practised by the Brahmanas who were ascetics. A Brahmana's strength consisted in forgiveness. The more forgiving he was, the more powerful he became.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

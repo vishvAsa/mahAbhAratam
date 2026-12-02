@@ -29,6 +29,11 @@ title_full = "011 राजा धृतराष्ट्रसे कृपा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Dhritarashtra had not proceeded for more than two miles when he met with those three great car-warriors, Sharadvata’s son Kripa, Drona’s son (Ashvatthama), and Kritavarma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोशमात्रं ततो गत्वा ददृशुस्तान् महारथान्।  
@@ -74,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As soon as the latter obtained a sight of the blind monarch possessed of great power, the three heroes sighed in grief and with voices choked in tears weepingly addressed him, saying, ‘Thy royal son, O king, having achieved the most difficult feats, has, with all his followers, gone to the region of Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रस्तव महाराज कृत्वा कर्म सुदुष्करम्।  
@@ -94,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We are the only three car-warriors of Duryodhana’s army that have escaped with life. All the others, O bull of Bharata’s race, have perished.’
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनबलान्मुक्ता वयमेव त्रयो रथाः।  
@@ -113,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words unto the king, Sharadvata’s son Kripa, addressing the grief-afflicted Gandhari, said these words unto her, ‘Thy sons have fallen while engaged in achieving feats worthy of heroes, while fearlessly fighting in battle and striking down large numbers of foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +174,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, having obtained those bright worlds that are attainable only by the use of weapons, they are sporting there like celestials, having assumed resplendent forms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्रुवं सम्प्राप्य लोकांस्ते निर्मलान्‌ शस्त्रनिर्जितान्।  
@@ -179,6 +204,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Amongst those heroes there was no one that turned back from battle. Every one of them has fallen at the end or edge of weapons. None of them joined his hands, begging for quarter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +236,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Death in battle at the end or edge of weapons has been said by the ancients to be the highest end that a Kshatriya can obtain. It behoveth thee not, therefore, to grieve for any of them. Their foes, O queen, the Pandavas, too, have not been more fortunate.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तां क्षत्रियस्याहुः पुराणाः परमां गतिम्।  
@@ -231,6 +266,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen, what we, headed by Ashvatthama, have done unto them. Learning that thy son had been slain unrighteously by Bhima, we slaughtered the Pandavas after entering their camp buried in sleep.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +311,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the Pancalas have been slain. Indeed, all the sons of Drupada, as also all the sons of Draupadi, have been slaughtered. Having caused this carnage of the sons of our foes, we are flying away since we three are incapable of standing in battle with them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +429,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Our foes, the Pandavas, are all heroes and mighty bowmen. They will soon come up with us, filled with rage, for taking vengeance on us. Hearing the slaughter of their sons, those bulls among men, infuriated with rage, those heroes, O illustrious lady, will speedily pursue our track. Having caused a carnage (in their sleeping camp) we dare not stay. Grant us permission, O queen! It behoveth thee not to set thy heart on sorrow. Grant us thy permission also, O king! Summon all thy fortitude. Do thou also observe the duties of a Kshatriya in their highest form.’
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजंस्त्वमनुजानीहि धैर्यमातिष्ठ चोत्तमम् ।  
@@ -411,6 +461,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words unto the king, and circumambulating him, Kripa and Kritavarma and Drona’s son, O Bharata, without being able to withdraw their eyes from king Dhritarashtra possessed of great wisdom, urged their steeds towards the banks of the Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा राजानं कृत्वा चाभिप्रदक्षिणम्।  
@@ -433,6 +488,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Moving away from that spot, O king, those great car-warriors, with hearts plunged in anxiety, took one another’s leave and separated from one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपक्रम्य तु ते राजन् सर्व एव महारथाः।  
@@ -452,6 +512,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sharadvata’s son, Kripa, went to Hastinapura; Hridika’s son repaired to his own kingdom; while the son of Drona set for the asylum of Vyasa. Even thus those heroes, who had offended the high-souled sons of Pandu, respectively proceeded to the places they selected, afflicted with fear and casting their eyes on one another. Having met the king thus, those brave chastisers of foes, before the sun rose, went away, O monarch, to the places they chose.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +557,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was after this, O king, that the sons of Pandu, those great car-warriors, encountered the son of Drona, and putting forth their prowess, vanquished him, O monarch, (in the way already related)."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

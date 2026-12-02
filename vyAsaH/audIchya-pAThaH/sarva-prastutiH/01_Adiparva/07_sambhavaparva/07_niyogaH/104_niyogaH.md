@@ -35,6 +35,13 @@ title_full = "104 भीष्मकी सम्मतिसे सत्यव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Bhishma, continued, 'Listen, O mother, to me as I indicate the means by which the Bharata line may be perpetuated. Let an accomplished Brahmana be invited by an offer of wealth, and let him raise offspring upon the wives of Vichitravirya.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनर्भरतवंशस्य हेतुं संतानवृद्धये ।  
@@ -69,6 +76,11 @@ _भीष्मजी कहते हैं—_ मातः! भरतवं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Satyavati, then, smiling softly and in voice broken in bashfulness, addressed Bhishma saying, 'O Bharata of mighty arms, what thou sayest is true. From my confidence in thee I shall now indicate the means of perpetuating our line.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सत्यवती भीष्मं वाचा संसज्जमानया।  
@@ -93,6 +105,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou shall not be able to reject it, being conversant, as thou art, with the practices permitted in seasons of distress. In our race, thou art Virtue, and thou art Truth, and thou art, too, our sole refuge. Therefore hearing what I say truly, do what may be proper.
+
+"My father was a virtuous man. For virtue's sake he had kept a (ferry) boat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +167,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One day, in the prime of my youth, I went to ply that boat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मान्निशम्य सत्यं मे कुरुष्व यदनन्तरम्।  
@@ -188,6 +212,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It so happened that the great and wise Rishi Parasara, that foremost of all virtuous men, came, and betook himself to my boat for crossing the Yamuna. As I was rowing him across the river, the Rishi became excited with desire and began to address me in soft words. The fear of my father was uppermost in my mind. But the terror of the Rishi's curse at last prevailed. And having obtained from him a precious boon, I could not refuse his solicitations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा कदाचिदहं तत्र गता प्रथमयौवनम्।  
@@ -211,6 +240,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Rishi by his energy brought me under his complete control, and gratified his desire then and there, having first enveloped the region in a thick fog. Before this there was a revolting fishy odour in my body; but the Rishi dispelled it and gave me my present fragrance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +300,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishi also told me that by bringing forth his child in an island of the river, I would still continue (to be) a virgin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मामाह स मुनिर्गर्भमुत्सृज्य मामकम्।  
@@ -291,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the child of Parasara so born of me in my maidenhood hath become a great Rishi endued with large ascetic powers and known by the name of Dwaipayana (the island-born).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाराशर्यो महायोगी स बभूव महानृषिः।  
@@ -310,6 +354,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That illustrious Rishi having by his ascetic power divided the Vedas into four parts hath come to be called on earth by the name of Vyasa (the divider or arranger), and for his dark colour, Krishna (the dark). Truthful in speech, free from passion, a mighty ascetic who hath burnt all his sins, he went away with his father immediately after his birth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +384,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Appointed by me and thee also, that Rishi of incomparable splendour will certainly beget good children upon the wives of thy brother. He told me when he went away, 'Mother, think of me when thou art in difficulty.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +435,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will now call him up, if thou, O Bhishma of mighty arms so desirest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि मामुक्तवांस्तत्र स्मरेः कृच्छ्रेषु मामिति।  
@@ -400,6 +459,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou art willing, O Bhishma, I am sure that great ascetic will beget children upon Vichitravirya's field.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +546,11 @@ _वैशम्पायनजी कहते हैं—_ महर्षि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Mention being made of the great Rishi, Bhishma with joined palms said, 'That man is truly intelligent who fixes his eyes judiciously on virtue, profit, and pleasure, and who after reflecting with patience, acteth in such a way that virtue may lead to future virtue, profit to future profit and pleasure to future pleasure. Therefore, that which hath been said by thee and which, besides being beneficial to us, is consistent with virtue, is certainly the best advice and hath my full approval.' And when Bhishma had said this, O thou of Kuru's race, Kali (Satyavati) thought of the Muni Dwaipayana and Dwaipayana who was then engaged in interpreting the Vedas, learning that he was being called up by his mother, came instantly unto her without anybody's knowing it. Satayavati then duly greeted her son and embraced him with arms, bathing him in her tears, for the daughter of the fisherman wept bitterly at the sight of her son after so long a time. And her first son, the great Vyasa, beholding her weeping, washed her with cool water, and bowing unto her, said, 'I have come, O mother, to fulfil thy wishes. Therefore, O virtuous one, command me without delay.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् प्रतिज्ञाते भीष्मेण कुरुनन्दन ॥ २३ ॥  
@@ -540,6 +609,11 @@ _वैशम्पायनजी कहते हैं—_ कुरुनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall accomplish thy desire.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवत्या यदभिप्रेतं तदहं कर्तुमागतः।  
@@ -559,6 +633,11 @@ _वैशम्पायनजी कहते हैं—_ कुरुनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The family priest of the Bharatas then worshipped the great Rishi duly, and the latter accepted the offerings of worship, uttering the usual mantras. And gratified with the worship he received, he took his seat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -586,6 +665,11 @@ _वैशम्पायनजी कहते हैं—_ कुरुनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Satyavati, beholding him seated at his ease, after the usual inquiries, addressed him and said, 'O learned one, sons derive their birth both from the father and the mother. They are, therefore, the common property of both parents. There cannot be the least doubt about it that the mother, hath as much power over them as the father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +702,11 @@ _वैशम्पायनजी कहते हैं—_ कुरुनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As thou art, indeed, my eldest son according to the ordinance, O Brahmarshi, so is Vichitravirya my youngest son. And as Bhishma is Vichitravirya's brother on the father's side, so art thou his brother on the same mother's side. I do not know what you may think, but this is what, O son, I think. This Bhishma, the son of Santanu, devoted to truth, doth not, for the sake, of truth, entertain the desire of either begetting children or ruling the kingdom. Therefore, from affection for thy brother Vichitravirya, for the perpetuation of our dynasty, for the sake of this Bhishma's request and my command, for kindness to all creatures, for the protection of the people and from the liberality of thy heart, O sinless one, it behoveth thee to do what I say. Thy younger brother hath left two widows like unto the daughters of the celestials themselves, endued with youth and great beauty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -667,6 +756,11 @@ _वैशम्पायनजी कहते हैं—_ कुरुनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For the sake of virtue and religion, they have become desirous of offspring. Thou art the fittest person to be appointed. Therefore beget upon them children worthy of our race and for the continuance of our line.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -724,6 +818,13 @@ _वैशम्पायनजी कहते हैं—_ कुरुनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa, hearing this, said, 'O Satyavati, thou knowest what virtue is both in respect of this life and the other. O thou of great wisdom, thy affections also are set on virtue. Therefore, at thy command, making virtue my motive, I shall do what thou desirest. Indeed, this practice that is conformable to the true and eternal religion is known to me, I shall give unto my brother children that shall be like unto Mitra and Varuna. Let the ladies then duly observe for one full year the vow I indicate. They shall then be purified. No women shall ever approach me without having observed a rigid vow.'
+
+"Satyavati then said, 'O sinless one, it must be as thou sayest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेत्थ धर्मं सत्यवति परं चापरमेव च ॥ ३९ ॥  
@@ -764,6 +865,11 @@ _व्यासजीने कहा—_ माता सत्यवती! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Take such steps that the ladies may conceive immediately.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रतं चरेतां ते देव्यौ निर्दिष्टमिह यन्मया।  
@@ -799,6 +905,11 @@ _व्यासजीने कहा—_ माता सत्यवती! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In a kingdom where there is no king, the people perish from want of protection; sacrifices and other holy acts are suspended; the clouds send no showers; and the gods disappear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -845,6 +956,11 @@ _सत्यवतीने कहा—_ बेटा! ये दोनों 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How can a kingdom be protected that hath no king? Therefore, see thou that the ladies conceive.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -897,6 +1013,11 @@ _व्यासजी बोले—_ माँ! यदि मुझे सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhishma will watch over the children as long as they are in their mother's wombs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि मे सहते गन्धं रूपं वेषं तथा वपुः।  
@@ -925,6 +1046,13 @@ _व्यासजी बोले—_ माँ! यदि मुझे सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vyasa replied, 'If I am to give unto my brother children so unseasonably, then let the ladies bear my ugliness. That in itself shall, in their case, be the austerest of penances. If the princess of Kosala can bear my strong odour, my ugly and grim visage, my attire and body, she shall then conceive an excellent child.'"
+
+"Vaisampayana continued, 'Having spoken thus unto Satyavati, Vyasa of great energy addressed her and said, 'Let the princess of Kosala clad in clean attire and checked with ornaments wait for me in her bed-chamber.' Saying this, the Rishi disappeared, Satyavati then went to her daughter-in-law and seeing her in private spoke to her these words of beneficial and virtuous import, 'O princess of Kosala, listen to what I say. It is consistent with virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -963,6 +1091,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The dynasty of the Bharatas hath become extinct from my misfortune. Beholding my affliction and the extinction of his paternal line, the wise Bhishma, impelled also by the desire of perpetuating our race, hath made me a suggestion, which suggestion, however, for its accomplishment is dependent on thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरतानां समुच्छेदो व्यक्तं मद्भाग्यसंक्षयात्।  
@@ -990,6 +1123,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accomplish it, O daughter, and restore the lost line of the Bharatas. O thou of fair hips, bring thou forth a child equal in splendour unto the chief of the celestials. He shall bear the onerous burden of this our hereditary kingdom.'
+
+"Satyavati having succeeded with great difficulty in procuring the assent of her virtuous daughter-in-law to her proposal which was not inconsistent with virtue, then fed Brahmanas and Rishis and numberless guests who arrived on die occasion.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

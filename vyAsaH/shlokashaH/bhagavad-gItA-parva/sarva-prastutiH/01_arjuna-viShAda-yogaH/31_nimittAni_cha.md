@@ -40,6 +40,11 @@ title = "31 निमित्तानि च"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Keṣava!footnote{The 23rd and 654th name of God. The etymology is given thus in Harivamṣa:—"Ka iti Brahmaṇo nāma īśozham sarva-dehinām, āvāntavānge sambhūtau, tasmāt Keṣava nāmavān." (Bhārata, Ud. Parva. 69-5).} also do I perceive inauspicious omens; what good can follow from my people's carnage in war?
+</details>
 </details>
 
 </div>
@@ -106,11 +111,33 @@ starts from 2.10.
 एवमनाहववधे श्रेयो नास्तीति सिद्धसाधनवारणायाहव इत्युक्तम्।
 </details>
 
+
 <details><summary>रामरायः - ३१</summary>
 
 निमित्तानीति। हे केशव! विपरीतानि निमित्तानि च पश्यामि। आहवे युद्धे स्वजनं हत्वा श्रेयो नैवानुपश्यामि॥३१॥
 
 [[२२]] [[२३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And, O Kesava, I see omens foreboding evil. Nor do I see any good from killing my kinsmen in battle.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+निमित्तानीति । युद्धप्रवृत्तेरनर्थत्वसूचकानि विपरीतान्येव निमित्तानि च पश्यामि नत्वनुकूलानि । हे केशव, इदानीमेवमस्तु, तथापि पश्चात्तु श्रेयो भविष्यतीत्यत आह—नचेति । इमं पितृपितामहादिकं स्वजनमाहवे युद्धे हत्वा अनु पश्चाद्युद्धानन्तरभावि न किमपि श्रेयश्च पश्यामि । एतेषां वधेन न कमपि पुरुषार्थमेष्यन्तं विजान इत्यर्थः ।  
+अस्त्वेवैतेषां वधेन जयादिलक्षणं श्रेय इत्यत आह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न चेति ॥ कं ब्रह्माणम् ईशं वृषभध्वजं च अवतीति हे केशव, युद्धभूमौ अवस्थातुं चापि न शक्नोमि । कस्मात् ? मे मम मनश्च भ्रमतीव स्थितम् । किमर्थम् ? अनिष्टसूचकानि विपरीतानि वामनेत्रस्फुरणादिरूपाणि निमित्तानि च पश्यामि ॥ -३०, ३०- ॥
+
+न चेति । स्मर्तॄपापानां कर्षणात् निर्मूलीकरणात् हे कृष्ण, आहवे युद्धे स्वजनं हत्वा श्रेयः किंचिदपि न पश्यामि, विजयं राज्यम् ऐहिकसुखानि च न काङ्क्षे ॥ -३१, ३१- ॥ सर्वजनेप्सितं राज्यभोगादिकं किं नेच्छसीति तत्राह—
+
+किमिति । गोभिः गीर्भिः तत्त्वमस्यादिमहावाग्भिः विद्यत उपलभ्यत इति हे गोविन्द तत्त्वमस्यादिमहावाक्यवेद्य ! राज्येन स्रक्चन्दनादिभोगैः जीवितेन वा अस्माकं किं प्रयोजनम् ? न किमपीत्यर्थः ॥ -३२ ॥  
+राज्यादिपरित्यागे हेतुमाह—
 </details>
 </details>
 
@@ -130,6 +157,11 @@ starts from 2.11.
 ॥1.31॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"Nor do I see anything good in slaying my kinsmen in battle; Krishna, I wish not for victory, nor kingdom nor pleasures; what is kingdom to us, O Govinda, what enjoyments or even life? Those for whose sake kingdom is desired as well as (pleasures and their means—all those stand here in battle abandoning life and riches, the preceptors, fathers (uncles), sons, as well as grandfathers, mother's brothers, fathers-in-law, grandsons brothers-in-law and (other) kith and kin; I do not wish to slay these, O Madhusudana, though they (would) kill (me), and though it be for the kingship of the three worlds; how then for earth? In slaying the sons of Dhritarashtra, what pleasure can be ours, O Janardana?
+</details>
 </details>
 
 </div>
@@ -139,12 +171,18 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.30 1.34॥ न च श्रेयोऽनुपश्यामीत्यादि। अमी आचार्यदयः इति विशेषबुद्ध्या +++(N शेषबुद्ध्या)+++ बुद्धौ आरोप्यमाणाः वधकर्मतया अवश्यं पापदायिनः। तथा भोगसुखादिदृष्टार्थमेतद्युद्धं क्रियते इति बुद्ध्या क्रियमाणं युद्धे +++(S युद्धेषु वध्य K युद्धेष्ववध्य )+++ वध्यहननादि तदवश्यं पातककारि इति पूर्वपक्षाभिप्रायः। अत एव स्वधर्ममात्रतयैव कर्माणि अनुतिष्ठ न विशेषधियेति उत्तरं दास्यते।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 1.30 1.34 Na ca sreyah, etc., upto mahikrte. Those who are wrongly conceived as object of slaying, with the individualizing idea that 'these are my teachers etc.'8 would necessarily generate sin. Similarly, the act of slaying even of those deserving to be slain in the battle-if undertaken with the idea that 'This battle is to be fought for the apparent results like pleasures, happiness etc.'- then it generates sin necessarily. This idea lurks in the objection \[of Arjuna\]. That is why a reply is going to be given \[by Bhagavat\] as 'You must undertake actions simply as your own duty, and not with an individualizing idea'.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नच श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे ।  
+न कांक्षे विजयं कृष्ण नच राज्यं सुखानि च ॥ ३२ ॥
 </details>
 </details>
 
@@ -215,6 +253,16 @@ starts from 2.11.
 स्वजनम् our peope; आहवे in battle.  
   
 Commentary Kesava means he who has fine or luxuriant hair.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And I see no good from killing kinsmen in battle. I do not desire victory, O Krishna, nor sovereignty, nor pleasures; of what use is sovereignty to us, O Govinda (Sri Krishna), or enjoyments, or life itself?
+</details>
+
+<details><summary>Telang</summary>
+
+I see adverse omens; and I do not perceive any good (to accrue) after killing (my) kinsmen in the battle.
 </details>
 </details>
 

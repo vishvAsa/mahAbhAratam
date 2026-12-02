@@ -40,6 +40,11 @@ title = "28 येषान् त्वन्तगतम्"
 
 7.28 However, there are some whose sins, accruing from beginningless time, which cause desire or hatred to the pairs of opposites and annual the tendency towards Me, have come to an end, i.e., have become weakened, through the accumulation of good actions in numerous births, They resort to Me, devoid of delusion produced by the Gunas, and worship Me alone in proportion to the excellence of their Karmas previously described. In order to attain deliverance form old age and death and for aciring the supreme consummation of reaching Me, they remain steadfast in their vows. Sri Krsna enumerates what special things are to be known and what ought to be attained by these three classes of votaries of God:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But when sins of men of virtuous deeds have come to an end, then do they have their full dis- footnote{Vide, note 3, p: 42.}
+</details>
 </details>
 
 </div>
@@ -128,6 +133,7 @@ mam, Me, the supreme Self. Why do they worship; This is being answered:
 तस्मात्सत्त्वशोधकपुण्यकर्मसंचयाय सर्वदा यतनीयमिति भावः।
 </details>
 
+
 <details><summary>रामरायः - २८</summary>
 
 येषामिति। पुण्यकर्मणां येषां जनानां तु पापमन्तगतं ते द्वन्द्वमोहनिर्मुक्ता दृढव्रताःसन्तः मां भजन्ते। अन्तं नाशं गतमन्तगतं ‘तद्विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैती’ति श्रुत्या मुक्तिदशायामेव पुण्यपापयोः सर्वात्मना क्षय इत्यभिप्रेत्याह`—` समाप्तप्रायमिति। यद्वा मनुष्यजन्महेतुभूतमिश्रकर्मणः प्रारब्धस्य यावद्देहपातमक्षीणत्वेऽपि तदन्यत् सर्वं पापं क्षीणमित्याह`—`क्षीणं पापमिति। देवपूजादिष्विवात्र व्रताभावात् कथं दृढव्रतत्वम्? अत आह`—`निश्चितविज्ञाना इति। दृढं निश्चितं व्रतं ज्ञानं येषां ते। व्रततेर्गत्यर्थत्वात् ज्ञानार्थत्वम्। ज्ञानस्याकारं दर्शयति— एवमेवेति। सच्चिदानन्दलक्षणमेवेत्यर्थः। परमार्थतत्त्वम् आत्मतत्त्वम्। एवकारार्थमाह`—`नान्यथेति।  
@@ -135,6 +141,24 @@ mam, Me, the supreme Self. Why do they worship; This is being answered:
 जन्मान्तरकृताद् इह जन्मनि कृताद्वा निष्कामकर्मणः यज्ञादिरूपाद् योगादिरूपाद्वा पुण्यशब्दिताच्चित्तशुद्धौ सत्यां रागादिदोषाः चित्ते पदं न लभन्ते; प्रत्युत चित्तादपयान्ति; ततश्चापैति मोहः; नष्टे च मोहे आत्मानात्मविवेको जायते; तत आत्मानं साक्षात्कृत्य तमेव भजन्ते, तत्रैव रमन्ते च जीवा इत्यर्थः॥२८॥
 
 [[४०८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Those mortals of pure deeds whose sin has come to an end, who are freed from the delusion of pairs, they worship Me with a firm resolve.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+येषां त्विति । पुण्यकर्मणामत्यन्तश्रद्धया भक्त्या चेश्वरप्रीत्यै नियमेन बहुजन्मभिः कृतं सर्वकामविनिर्मुक्तमुक्तलक्षणसंपन्नं यज्ञदानतपोरूपं पुण्यं कर्म वैदिकं येषां तेषां पुण्यकर्मणां सत्कर्मैकनिष्ठानां येषां जनानां पापं प्राग्भवीय मन्तगतं ऽधर्मेण पापमपनुदतिऽ इति श्रवणाद्यज्ञादिपुण्यकर्मभिर्येषां पापकर्म निःशेषं विनष्टं भवतीत्यर्थः । त एव पुण्यकर्मभिरीश्वरोपास्त्या च प्रतिबन्धकनिवृत्त्या संप्राप्तचित्तप्रसादमहिम्ना द्वन्द्वमोहनिर्मुक्ताः सदसज्ज्ञानोदयप्रतिबन्धो यो द्वन्द्वमोहस्तस्मान्निर्मुक्ताः निष्क्रान्ताः सन्तः सर्वकर्मतत्त्साधनसंन्यासैकसाधनेन श्रुत्याचार्यप्रसादलब्धेन प्रत्यक्तत्त्वविज्ञानेन दृढव्रताः ऽसर्वमिदमहं च ब्रह्मैवऽ इति दृढमप्रतिहतं व्रतं बुद्धिनिश्चयविशेषलक्षणं येषां ते दृढव्रताः श्रुतिस्मृतियुक्तिकोटिभिर्निर्णीतार्थे सनिश्चया भूत्वा मां निष्कलं निष्क्रियं निर्विशेषं निराकारं निरञ्जनं नित्यशुद्धबुद्धमुक्तस्वभावमानन्दैकरसं प्रत्यगभिन्नं परं ब्रह्माद्वितीयं भजन्ते नित्यनिरन्तरैकनिष्ठयानुसंदधते नान्ये वैषयिकसुखभ्रमभ्रान्ता इत्यर्थः ।  
+ऽमद्भक्ता यान्ति माम्ऽ इत्यत्र सर्वे किं त्वां न प्राप्नुवन्तीत्याकाङ्क्षायां मायात्तत्कार्यदोषेण संवृता मूढा मां न जानन्ति न भजन्ति च न प्राप्नुवन्ति । ये तु प्राचीनपुण्यातिशयेन सर्वपापनिवृत्तौ सत्यां सम्यगुदितचित्तप्रसादेन द्वन्द्वमोहान्निष्क्रम्य निरन्तरसमाधिनिष्ठया मां भजन्ते त एव मद्भक्ता यान्ति मामित्युक्तविदेहमुक्तिरेव चैतेषां समाधिनिष्ठासंपन्नसम्यग्ज्ञानस्य फलमिति ज्ञातव्यं, नतु ऽजरामरणमोक्षायऽ इति वक्ष्यमाणं ऽजरामरणमोक्षाय मामाश्रित्य यतन्ति ये । ते ब्रह्म तद्विदुःऽ इति जरामरणमोक्षमुद्दिश्यैव यत्नं कुर्वतां तन्मोक्षसाधनं सर्वस्य ब्रह्ममात्रत्वदर्शनमुच्यते । तस्मात् ऽतेषां ज्ञानी नित्ययुक्तःऽ इत्यारभ्यैतत्पर्यन्तं ब्रह्मविदां निर्विशेषब्रह्मकनिष्ठानां ऽन तस्य प्राणा उत्क्रामन्तिऽ ऽब्रह्मैव सन्ब्रह्माप्येतिऽ ऽब्रह्म वेद ब्रह्मैव भवतिऽ इत्यादिश्रुत्येकप्रमाणानामत्रैव विदेहमुक्तिं प्रतिपाद्याधुना मन्दप्रज्ञानां सर्वं ब्रह्मैवेति सर्वत्र ब्रह्मबुद्धिकरणलक्षणं सगुणोपासनं संक्षेपेणोपदिशति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+येषामिति । येषां मद्भक्तसङ्गसुकृतलब्धस्वान्तःकरणशुद्धिहेतुनिष्कामकर्मानुष्ठातृणां वेदान्तश्रवणादिप्रतिबन्धकपापमन्तमवसानं गतं निःशेषतो विनष्टमित्यर्थः । ते तु महानुभावा मद्भक्ताग्रगण्याः शीतोष्णसुखदुःखादि-  
+द्वंद्वमोहविनिर्मुक्ता भूत्वा सर्वकर्मसंन्यास लक्षणप्रत्यगभिन्न ब्रह्मनिष्ठायां दृढव्रताः सन्तः मां वासुदेवं प्रत्यगभेदेन भजन्ते ।  
+एवं मद्भजनेन ज्ञातव्यं मां ज्ञात्वा मद्भक्ताः कृतार्था भवन्तीत्याह--
 </details>
 </details>
 
@@ -156,6 +180,11 @@ mam, Me, the supreme Self. Why do they worship; This is being answered:
 यान्ति चेत् लुप्तो मुक्तिमार्ग इत्याशङ्क्याऽत्र द्वन्द्वमोहरहिताश्च
 केचित्सन्तीत्याहेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those men of righteous deeds whose sin is reduced to nothing, become freed from the delusion of the pairs of opposites and, being steadfast in vows, worship Me.
+</details>
 </details>
 
 </div>
@@ -164,12 +193,28 @@ mam, Me, the supreme Self. Why do they worship; This is being answered:
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/purANam_vaiShNavam/mahAbhAratam/06-bhIShma-parva/02-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/mUlam/07_jnAna-vijnAna-yogaH/30_sAdhibhUtAdhidaiv.md"></div>
+
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 7.28 See Comment under 7.30
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+के पुनस्त्वां भजन्ते इत्यत्र आह -
+
+येषां त्वन्तं गतं पापं जनानां पुण्यकर्मणाम् ।  
+ते द्वन्द्वमोहनिर्मुक्ता भजन्ते मां दृढव्रताः ॥ २८ ॥
+
+येषां पुनः जनानां मदनुग्रहादेव  
+प्रत्युदितविद्याशक्तीनाम्, अत एव पुण्यकर्मणां सुकृतिनां पापम्  
+अज्ञानलक्षणं अन्तं गतं विनाशं प्राप्तं; ते यथोक्तात्  
+द्वन्द्वमोहात् निर्मुक्ताः दृढव्रताः स्थिरनियमाः सन्तो माम् एकं  
+दैवतं भजन्ते मदभेदप्रतिपत्तिपर्यन्तया सपर्यया समाश्रयन्ते ॥  
+२८ ॥
 </details>
 </details>
 
@@ -251,6 +296,16 @@ steadfast in their vows.
 7.28 येषाम् of whom; तु but; अन्तगतम् is at the end; पापम् sin; जनानाम्
 of men; पुण्यकर्मणाम् of men of virtuous deeds; ते they;
 द्वन्द्वमोहनिर्मुक्ताः freed from the delusion of the pairs of opposites; भजन्ते worship; माम् Me; दृढव्रताः men steadfast in vows.Commentary By the performance of good deeds the heart is slowly purified Sattva increases Rajas and Tamas are gradually thinned out. The mind becomes serene and calm. The little selfarrogating personality slowly dies. You grow in spirituality. The divine flame becomes brighter and brighter. You become impersonal.Sin To forget ones identity with the Supreme Soul is the greatest sin. To see difference is sin. To take the body as the Self; to believe that this world is real is sin. Selfishness is sin. Egoism is sin. Ignorance is sin.Steadfast in vows The man steadfast in vows entertains a firm resolve I must realise the Self now I will not budge an inch from my seat till I attain Selfrealisation. He has the firm conviction that Brahman is the only Reality. This world is unreal. It is like a mirage. I can attain immortality and eternal bliss if I realise the Self only. There is not an iota of happiness in the sensual objects. Therefore the Lord says; Those persons of pure deeds worship Me steadfast in vows.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But those of virtuous actions whose sins have been at an end, are freed from the delusion of the dualities and worship Me with firmness of vow.
+</details>
+
+<details><summary>Telang</summary>
+
+But the men of meritorious actions, whose sins have terminated, worship me, being released from the delusion (caused) by the pairs of opposites, and being firm in their beliefs.
 </details>
 </details>
 

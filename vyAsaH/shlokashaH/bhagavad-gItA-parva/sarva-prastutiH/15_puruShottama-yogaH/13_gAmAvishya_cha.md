@@ -40,6 +40,13 @@ title = "13 गामाविश्य च"
 
 15.13 Entering the earth I uphold all beings by My strength, namely, by My irresistible power, Likewise, becoming the Soma consisting of the juice of the nectar, I nourish all herbs.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+12½. 'Interpenetrating the earth, do I, by My vigour, support creatures (thereon).'
+
+'And becoming the juicy moon, I do nourish all the plants.'
+</details>
 </details>
 
 </div>
@@ -131,6 +138,7 @@ by infusing its own juice into everything. Besides,
 करोमि।
 </details>
 
+
 <details><summary>रामरायः - १३</summary>
 
 गामिति। अहं गामाविश्य च ओजसा भूतानि धारयामि। अहं रसात्मकः सोमो भूत्वा सर्वाश्चौषधीः पुष्णामि। अहमोजसा गामाविश्य च भूतानि धारयामीति वा। चैतन्यरूपेण सर्वत्र सममवस्थितोऽपीश्वरः तत्तद्विशिष्टशक्तिमत्त्वेन रूपेण पुनः प्रविष्ट इव। तत आह— गामाविश्येति। ओजसा रूपेण गामाविश्येत्यन्वये तु न काऽप्यनुपपत्तिः। किं तदोजः? अत आह— यद्बलमिति। ‘बलं बलवतामस्मि कामरागविवर्जित’मिति पूर्वमुक्तत्वादिति भावः। ऐश्वरं रूपमिति। ईश्वरीयमायाशक्तिविशेष इत्यर्थः। न हि सच्चिदानन्दस्येश्वरस्य बलं रूपं भवितुमर्हतीति भावः। येनेति। बलेनेत्यर्थः। अध इति। समुद्रजल इति भावः। विदीर्यते भिद्यते। येनैश्वरबलरूपेण द्यौरुग्रा पृथिवी च द्वे दृढे भवत इति शेषः। दार्ड्यं च जगद्धारणसामर्थ्यमविदीर्यमाणत्वं च। स पृथिवीमिमां द्यामुत द्यां च दाधार दधार, दीर्घश्छान्दसः। स ईश्वर इत्यर्थः। अत इति। ईश्वरानुप्रवेशेनैव पृथिव्या जगद्धारणादिशक्तिमत्त्वादिति भावः। धारयामि धरामीत्यर्थः। पृथिव्या धारयामीति वा। एतेन पृथिवीनिष्ठत्वेन दृश्यमाना सर्वजगद्धारणशक्तिरीश्वरशक्तिरेवेति सिद्धम्। अहमेव बलस्वरूपेण पृथिव्यां वर्तमानः सन् जगदिदं सर्वं धारयामीति परमार्थः। अनेन च पृथिव्यां बलमहमस्मीति प्रतिपादनेन सर्वेषु वस्तुषु दृश्यमानं यत्किञ्चिद् बलमप्यहमेवेति सिद्धं भवति। 
@@ -140,6 +148,22 @@ by infusing its own juice into everything. Besides,
 रसेति। यो जलस्य गुणः स रसः। चन्द्रस्य च जलमयत्वाद् रसस्वभावत्वम्। सर्वरसानामिति। सर्वेषां व्रीह्यादिगतानां रसानामाकरो निलयः। रसस्यैकत्वेऽप्युपाधिनानात्वात् सर्वरसेत्युक्तिः। स्वात्मरसानिति। स्वगतं रसमित्यर्थः। यद्यपि जलगतरसेनैव वर्धन्ते व्रीह्यादयः, फलन्ति च। तथापि चन्द्र एव तत्पोषकः, ओषधीशत्त्वात् तस्य। चन्द्रकरसम्पर्कद्वारा तद्गतं रसं पीत्वा हि सर्वा ओषधयः परिपुष्टा रसवत्यश्च भवन्ति। न हि चन्द्रकरसम्पर्करहितो व्रीह्यादिर्गृहे जलेन सिक्तोऽपि वर्धते, फलति वा। तस्मात् सोमगता सर्वौषधिपोषणशक्तिरीश्वरशक्तिरेव। ईश्वर एव सोमे रसस्वरूपेण वर्तमानः सन् पुष्णात्योषधीरिति च सिद्धम्। 
 
 एतेन जलादिगतो रसोऽपीश्वरात्मक एवेति सूच्यते। एवं श्लोकद्वयेन तेजोबलरसानां त्रयाणामीश्वरविभूतित्वमिति फलितम्। सोमो भूत्वेत्यनेन तु न केवलं रस एवेश्वरः, किन्तु तदाश्रयः सोमोऽपीश्वर एवेति प्रतिपाद्यते। अनेनैव न्यायेन सूर्याग्निभूमीनामपीश्वर- विभूतित्वं गम्यते। ततश्च सूर्यादयः तद्गततेजआदयः, तद्गतभासकत्वादयश्चेत्येतत् सर्वमपीश्वरविभूतिरेव, कल्पितत्वान्मायया सर्वस्यास्येश्वरे इति फलति॥१३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Penetrating the earth I support all beings by (My) Energy; and having become the watery moon I nourish all herbs.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच गामिति । अहमीश्वर एवौजसाऽपरिमितमायाशक्तिबलेन गां भूमिं जलं स्वस्नेहसंभावितचिकणत्वबलेन भित्तिमिवाविश्य सर्वतो व्याप्य भूतानि स्थावरजङ्गमानि सर्वाणि धारयामि । यथा वायुः स्वशक्त्या मेघमण्डलं प्रविश्य जलानि धारयति तद्वदित्यर्थः । यद्यप्यतीन्द्रियत्वाद्वायुर्मेघमण्डले न दृश्यते तथापि योगिदृष्ट्या युक्त्या च विचार्यमाणे वायुव्यतिरेकेण मेघस्य पृथक्स्वरूपं न विद्यते एवमयोग्यादौ व्याप्यस्य व्यापकेऽन्तर्भाविदर्शनं च तत्तच्छक्तिद्वारा मद्ध्याप्ताया भूमेर्मद्व्यतिरेकेण पृथक्स्वरूपं न विद्यते । ततो भूम्यां सर्वत्र मद्बुद्धिः कर्तव्येत्यर्थः । रसात्मकोऽमृतरसात्मकः पयःस्वरूपो वा यः सोमः स एव भूत्वा चन्द्रस्वरूपेण स्थितः सन्नहं व्रीहियवगोधूमाद्या वृक्षलता तृणगुल्माद्याश्च सर्वाषधीः पुष्णामि । पुष्टिमतीः करोमीत्यर्थः । एतेन चन्द्रोऽपि चन्द्रामृतरसपुष्टाः सर्वा ओषधयोऽपि मम विभूतिस्तत्र मद्बुद्धिः कर्तव्येति सूचितं भवति ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+गामिति । अहमीश्वरो भूदेवतारूपेण गां भूमिमाविश्य च ओजसा कामरागविवर्जितेन पारमेश्वरबलेन चेतनाचेतनात्मकानि भूतानि धारयामि । अत एव हि भूमिः गुरुभारेण विदीर्य नाधः पतति, ‘स दाधार पृथिवीं द्याम्’ इति मन्त्रवर्णात् । सर्वरसानामाकरत्वात् रसात्मको ऽहं सोमो भूत्वा स्वात्मरसानुप्रवेशेन व्रीह्यादिसर्वौषधीः पुष्णामि पुष्टिमतीः स्वादुमतीश्च करोमीत्यर्थः ।  
+इतश्च स्वस्य सर्वात्मकत्वे हेत्वन्तरमाह—
 </details>
 </details>
 
@@ -157,6 +181,11 @@ by infusing its own juice into everything. Besides,
 <details><summary>जयतीर्थः</summary>
 
 ॥15.13 -- 15.14॥ धेनोरावेशो न भूतधारणे कारणमित्यत आह -- **गामि**ति।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Having entered into the earth I support all beings by My own power, and having become Soma, the embodiment of Amrita Rasa, I nourish all plants.
 </details>
 </details>
 
@@ -253,6 +282,16 @@ and; औषधीः the herbs; सर्वाः all; सोमः moon; भ�
 It permeates the earth to support the world. This energy is destitute of passion and attachment. As the vast earth is supported by the energy of the Lord; it does not fall; it is not broken down to pieces and it does not sink into the nether worlds.The Lord penetrates the earth and supports all movable and immovable objects by His energy.Rasatmakah somah The watery moon The moon is regarded as the repository of all savours or,fluids (Rasas). I; becoming the watery moon; nourish all herbs and plants such as rice; wheat; etc.; by infusing sap into them;
 and make them savoury. I feed the vegetable kingdom with My vital juice
 (Ojas) which pervades the soil and generates sweet juice or sap in herbs; plants and trees. The watery or savoury moon nourishes all herbs and plants by infusing sap or savours into them.Moreover --
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Entering the earth with My energy, I support the beings; and I nourish all the herbs, becoming the watery moon.
+</details>
+
+<details><summary>Telang</summary>
+
+Entering the earth, I by my power support all things; and becoming the juicy moon, I nourish all herbs.
 </details>
 </details>
 

@@ -37,6 +37,15 @@ title_full = "128 भीमसेनके न आनेसे कुन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Janamejaya said, 'O Brahmana, it behoveth thee to relate to me everything about the birth of Kripa. How did he spring from a clump of heath? Whence also did he obtain his weapons?'
+
+"Vaisampayana said, 'O king, the great sage Gautama had a son named Saradwat. This Saradwat was born with arrows (in hand).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते कौरवाः सर्वे विना भीमं च पाण्डवाः।  
@@ -93,6 +102,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O oppressor of foes, the son of Gautama exhibited great aptitude for the study of the science of weapons, but none for the other sciences. Saradwat acquired all his weapons by those austerities by which Brahmanas in student life acquire the knowledge of Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्तु धर्मात्मा ह्यविदन् पापमात्मनि।  
@@ -102,6 +116,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजा युधिष्ठिर धर्मात्मा थे, उनके पवित्र हृदयमें दुर्योधनके पापपूर्ण विचारका भानतक न हुआ। वे अपने ही अनुमानसे दूसरेको भी साधु ही देखते और समझते थे॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+युधिष्ठिरस्तु धर्मात्मा चिन्तयन् पापमात्मनि । स्वेनानुमानेन परं तदाऽस्यानुपपश्यति इत्यत्र परं शत्रुं दुर्योधनं प्रति अस्य भीमस्य पापं अपराधं स्वेन अनुमानेन आत्मनि चिन्तयन् अनुपपश्यति नापपश्यतीत्यर्थः । तस्माद्भीमस्यापराधित्वात् तं प्रत्यन्योपि नापराध्यतीति मत्वा तूष्णीं स्थित इति भावः ।
 </details>
 </details>
 
@@ -209,6 +228,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gautama (the son of Gotama) by his aptitude for the science of weapons and by his austerities made Indra himself greatly afraid of him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतः प्रसुप्तं मन्येऽहं भीमं नेति हतस्तु सः।  
@@ -239,6 +263,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O thou of Kuru's race, the chief of the gods summoned a celestial damsel named Janapadi and sent her unto Gautama, saying, 'Do thy best to disturb the austerities of Gautama.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीघ्रमन्वेषणे यत्नं कुरु तस्यानुजैः सह।  
@@ -268,6 +297,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Repairing unto the charming asylum of Saradwat, the damsel began to tempt the ascetic equipped with bow and arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +373,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that Apsara, of figure unrivalled on earth for beauty, alone in those woods and clad in a single piece of cloth, Saradwat's eyes expanded with delight. At the sight of the damsel, his bow and arrows slipped from his hand and his frame shook all over with emotion; but possessed of ascetic fortitude and strength of soul, the sage mustered sufficient patience to bear up against the temptation. The suddenness, however, of his mental agitation, caused an unconscious emission of his vital fluid. Leaving his bow and arrows and deer-skin behind, he went away, flying from the Apsara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मैवं वदस्व कल्याणि शेषसंरक्षणं कुरु।  
@@ -409,6 +448,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His vital fluid, however, having fallen upon a clump of heath, was divided into two parts, whence sprang two children that were twins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽष्टमे तु दिवसे प्रत्यबुध्यत पाण्डवः।  
@@ -428,6 +472,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And it happened that a soldier in attendance upon king Santanu while the monarch was out a-hunting in the woods, came upon the twins. And seeing the bow and arrows and deer-skin on the ground, he thought they might be the offspring of some Brahmana proficient in the science of arms. Deciding thus, he took up the children along with the bow and arrows, and showed what he had to the king. Beholding them the king was moved with pity, and saying, 'Let these become my children,' brought them to his palace. Then that first of men, Santanu, the son of Pratipa having brought Gautama's twins into his house, performed in respect of them the usual rites of religion. And he began to bring them up and called them Kripa and Kripi, in allusion to the fact that he brought them up from motives of pity (Kripa). The son of Gotama having left his former asylum, continued his study of the science of arms in right earnest. By his spiritual insight he learnt that his son and daughter were in the palace of Santanu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +528,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘आज तुम इस दिव्य जलसे स्नान करो और अपने घर लौट जाओ। कुरुश्रेष्ठ! तुम्हारे बिना तुम्हारे सब भाई निरन्तर दुःख और चिन्तामें डूबे रहते हैं’॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सशेषत्वान्न सम्प्राप्तो जले शूलानि पाण्डव इत्यत्र सशेषत्वात् शूलप्रोतजलावशिष्टजलसहितत्वादित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -510,6 +564,18 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 ततो नागस्य भवने कृतकौतुकमङ्गलः॥२४॥  
 ओषधीभिर्विषघ्नीभिः सुरभीभिर्विशेषतः।  
 भुक्तवान्परमान्नं च नागैर्दत्तं महाबलः॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततोऽस्य दश्यमानस्य तद्विषं कालकूटकम् । हतं सर्पविषेणैव स्थावरं जङ्गमेन तु इत्यत्र जङ्गमेन सर्पविषेण स्थावरं तत् दुर्योधनेन प्राक् भोज्ये दत्तं कालकूटकं विषं हतमिति योजना । कण्टकेनैव कण्टकमितिवत् स्वान्तस्स्थितकालकूटविषं सर्पविषेण सह बहिश्चकार । अतो भीमस्य दु(र्मं)र्जरदेहत्वं निर्जराधीश्वरत्वं च किं वर्णनीयमिति भावः ।  
+ओषधीभिर्वनघ्नीभिः इत्यत्र ‘हन हिंसागत्योः’ इति धातोः वनघ्नीभिः वनस्थाभिरित्यर्थः ।
+
+अहन्नरो वै नागेन्द्र इत्यत्र अहन् हिंसितवान् ।
+
+आर्यकौतुकदृष्टस्य प्रयातस्त्वार्यकेण तु । ततो दृष्टश्च तेनापि परिष्वक्तश्च पाण्डव इत्यत्र १ऽआर्यकश्चार्द्रकश्चैव नागौ वासालपोतकौऽ इति आस्तीके नागनामसु पाठात् आर्यकेण आर्यकनाम्ना सर्पेण सह प्रयातः आगतः सः वासुकिः आर्यकौतुकदृष्टः आर्येण कौतुकात् कुतूहलेन दृष्ट आसीत् । ततः वासुकिमुखदर्शनानन्तरं तेनापि आर्येणापि दृष्टः स पाण्डवो भीमः परिष्वक्त इति योजना ।
+
+बलं नागसहस्रस्य इत्यत्र नागसहस्रस्य गजसहस्रस्य बलं बलप्रदम् ।
 </details>
 </details>
 
@@ -628,6 +694,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर महान् बल और पराक्रमसे सम्पन्न भीमसेनने दुर्योधनकी वे सारी कुचेष्टाएँ अपने भाइयोंको बतायीं॥३२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्रैनं बहुलम् इत्यत्र बहुलं बहुपराक्रमवन्तम् ॥
 </details>
 </details>
 
@@ -765,6 +836,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He thereupon went to the monarch and represented everything about his lineage. He then taught Kripa the four branches of the science of arms, and various other branches of knowledge, including all their mysteries and recondite details.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकारं न ह्यजनयत् सुतीक्ष्णमपि तद् विषम्।  
@@ -801,6 +877,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 इस प्रकार दुर्योधन, कर्ण तथा सुबलपुत्र शकुनि अनेक उपायोंद्वारा पाण्डवोंको मार डालना चाहते थे॥४०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पिबत पाण्डव इत्यत्र पिबत अपिबत ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -810,6 +891,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In a short time Kripa became an eminent professor of the science (of arms).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -832,6 +918,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the hundred sons of Dhritarashtra, and the Pandavas along with the Yadavas, and the Vrishnis, and many other princes from various lands, began to receive lessons from him in that science.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

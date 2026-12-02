@@ -37,6 +37,11 @@ title_full = "064 दुर्योधनका विदुरको फटक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duryodhana said,--'O Kshatta, thou art always boasting of the fame of our enemies, deprecating the sons of Dhritarashtra. We know, O Vidura, of whom thou art really fond.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परेषामेव यशसा श्लाघसे त्वं  
@@ -73,6 +78,11 @@ _दुर्योधन बोला—_ विदुर! तुम सदा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou always disregardest us as children, That man standeth confest, who wisheth for success unto those that are near to him and defeat unto those that are not his favourites. His praise and blame are applied accordingly. Thy tongue and mind betray thy heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विज्ञेयः पुरुषोऽन्यत्रकामो  
@@ -96,6 +106,11 @@ _दुर्योधन बोला—_ विदुर! तुम सदा 
 
 स इति अन्यत्र इष्टजयेऽनिष्टपराजये च कामोऽभिलाषो यस्य सः अन्यत्रकामः विज्ञेयः तत्र लिङ्गम् इष्टप्रशंसा अनिष्टनिन्दा चेत्याह निन्देति । ते तव जिह्वा कथं हृदयं हृदिस्थम् अस्मासु द्वेषं व्यनक्ति अवाच्यमपि प्रकटयतीत्यर्थः । 'जिह्वा मनस्ते हृदयं व्यनक्ति । ज्यायोऽन्तरान्मनसः प्रातिकूल्यम्’ इति पाठे जिह्वा वागिन्द्रियं तत्सहितं मनः तत्प्रवर्तकमन्तःकरणं तत् ते तव हृदयं बुद्धिम् आशयं व्यनक्ति यतः अन्तरान्मनसः अपेक्षया बाह्यं वाचः प्रातिकूल्यं ज्यायः । विद्यमानोऽप्यस्मासु द्वेषो लोकलज्जाभयात् त्वया वाचा न वक्तव्य इत्यर्थः ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जिह्वा मनो हृदयम् इत्यत्र निर्णिनेक्ति ‘निजिर् शौचपृथग्भावयोः’ इति धातोः तव जिह्वा मनः हृदयं च पृथग्भावं प्राप्नोति । ‘मनस्यन्यद्वचस्यन्यत्कर्मण्यन्यत्’ इति वाक्यार्थमनुकरोषीति भावः । ज्यायः अतिशयितं तव मनसः प्रातिकूल्यं निरीहं निष्फलं इति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -107,6 +122,11 @@ _दुर्योधन बोला—_ विदुर! तुम सदा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the hostility thou showeth in speech is even greater than what is in thy heart. Thou hast been cherished by us like a serpent on our lap. Like a cat thou wishest evil unto him that cherisheth thee. The wise have said that there is no sin graver than that of injuring one's master.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +157,11 @@ _दुर्योधन बोला—_ विदुर! तुम सदा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How is it, O Kshatta, that thou dost not fear this sin?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जित्वा शत्रून् फलमाप्तं महद् वै  
@@ -165,6 +190,11 @@ _दुर्योधन बोला—_ विदुर! तुम सदा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having vanquished our enemies we have obtained great advantages. Use not harsh words in respect of us. Thou art always willing to make peace with the foes. And it is for this reason that thou hatest us always.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +255,11 @@ _दुर्योधन बोला—_ विदुर! तुम सदा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A man becometh a foe by speaking words that are unpardonable. Then again in praising the enemy, the secrets of one's own party should not be divulged.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं कर्तेति विदुर मा च मंस्था  
@@ -283,6 +318,11 @@ _दुर्योधन बोला—_ विदुर! तुम सदा 
 
 कस्तर्हि कर्तेत्यत आह एक इति। प्रवणात् निम्नात् ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तेनानुशिष्ट इत्यत्र १ऽप्रवणः क्रमनिम्नोर्व्याम्ऽ इत्यभिधानात् क्रमेण निम्नभूप्रदेशात् अम्भ इवेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -293,6 +333,11 @@ _दुर्योधन बोला—_ विदुर! तुम सदा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Thou however, transgressest this rule).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +354,11 @@ _दुर्योधन बोला—_ विदुर! तुम सदा 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 भिनत्ति येन नियुक्तः स्वीयमपि शिरस्ताडयतीत्यर्थः । भोजयते णिचश्चेति तङ् । साक्षान्मृत्युमपि अहिं सर्पं यो रक्षयते इत्यर्थः । एवमनिष्टेऽपि कर्मणि स एव मां प्रेरयतीत्यर्थः । तेन शासनेन । शास्यमेवामित्रं विन्दति प्राप्नोति ॥९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यो बलात् इत्यत्र बलात् भृत्यबलतः विचार्य । तस्य राज्ञः ।
 </details>
 </details>
 
@@ -337,6 +387,11 @@ _दुर्योधन बोला—_ विदुर! तुम सदा 
 
 समुपेक्षेत शासनमिति शेषः । त्वत्पालकत्वेन त्वन्मित्रं मां त्वमेवं मा शाधीत्यर्थः । यदुक्तं वैराग्निं प्रशमयस्वेति तत्राह प्रदीप्येति । प्रकर्षेण दीप्तो दीपनीयोऽग्निर्यस्य सः प्रदीप्ताग्निः कर्पूरः तं प्राक् पूर्वं प्रदीप्य यः शमयितुं चिरं नाभिधावति स तस्य कर्पूरस्य भस्मापि न विन्दति । तथा च एवं पाण्डवान्प्रकोप्य यदि समूलान्नाशयामि तर्हि एते मां निर्मूलमुन्मूलयिष्यन्तीति भावः । अत्र प्रदीप्य प्राक्प्रदीप्ताद्धि प्राप्तुं रत्नानि धावतीति पाठान्तरं निर्मूलम् ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्माच्च न स विन्देत इत्यत्र तस्माद् भटात् सः राजा शिष्टं अशिष्टं कञ्चन पुरुषार्थम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -348,6 +403,13 @@ _दुर्योधन बोला—_ विदुर! तुम सदा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O thou parasite, why dost thou obstruct us so? Thou sayest whatever thou wishest. Insult us not. We know thy mind. Go and learn sitting at the feet of the old. Keen up the reputation that thou hast won. Meddle not with the affairs of other men. Do not imagine that thou art our chief. Tell us not harsh words always, O Vidura. We do not ask thee what is for our good. Cease, irritate not those that have already borne too much at thy hands. There is only one Controller, no second. He controlleth even the child that is in the mother's womb. I am controlled by Him. Like water that always floweth in a downward course, I am acting precisely in the way in which He is directing me. He that breaketh his head against a stone-wall, and he that feedeth a serpent, are guided in those acts of theirs by their own intellect. (Therefore, in this matter I am guided by my own intelligence). He becometh a foe who seeketh to control others by force. When advice, however, is offered in a friendly spirit, the learned bear with it. He again that hath set fire to such a highly inflammable object as camphor, beholdeth not its ashes. If he runneth immediately to extinguish it. One should not give shelter to another who is the friend of his foes, or to another who is ever jealous of his protector or to another who is evil-minded. Therefore, O Vidura, go whither-so-ever thou pleasest. A wife that is unchaste, however well-treated, forsaketh her husband yet.'
+
+"Vidura addressing Dhritarashtra, said, 'O monarch, tell us (impartially) like a witness what thou thinkest of the conduct of those who abandon their serving-men thus for giving instruction to them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +475,11 @@ _विदुरने कहा—_ राजन्! जो इस प्रक
 
 एतावता नीतिशिक्षणेन । साक्षिवत् पुत्रे मयि वा पक्षपातमकुर्वन् ब्रूहि । राजन् हे धृतराष्ट्र राज्ञां हीति । परिप्लुतानि द्वेषेणेति शेषः । तर्हि ते सान्त्वं दत्वा घातयन्ति कोपं प्रच्छादयन्त्येव । अयं तु कोपप्रकाशनान्न राजनीतिविदिति भावः ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परिप्लुतानि परितः प्लवन्ति चञ्चलानीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -424,6 +491,11 @@ _विदुरने कहा—_ राजन्! जो इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The hearts of kings are, indeed, very fickle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +525,11 @@ _विदुरने कहा—_ राजन्! जो इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Granting protection at first, they strike with clubs at last. O prince (Duryodhana), thou regardest thyself as mature in intellect, and, O thou of bad heart, thou regardest me as a child. But consider that he is a child who having first accepted one for a friend, subsequently findeth fault with him. An evil-hearted man can never be brought to the path of rectitude, like an unchaste wife in the house of a well-born person. Assuredly, instruction is not agreeable to this bull of the Bharata race like a husband of sixty years to a damsel that is young.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +572,12 @@ _विदुरने कहा—_ राजन्! जो इस प्रक
 
 राजन्! यदि तुम भले-बुरे सभी कार्योंमें केवल चिकनी-चुपड़ी बातें ही सुनना चाहते हो, तो स्त्रियों, मूर्खों, पंगुओं तथा उसी तरहके अन्य सब मनुष्योंसे सलाह लिया करो॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनुप्रियं चेत् इत्यत्र हिताहितेषु कार्येषु अनुप्रियम् अनुकूलतया प्रियं; हितेऽप्यनुकूलमहितेऽप्यनुकूलमित्यर्थः ।  
+नाप्रियः साधु इत्यत्र अप्रियः यस्य यस्मिन् प्रीतिर्नास्ति सः अप्रियः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -504,6 +587,11 @@ _विदुरने कहा—_ राजन्! जो इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After this, O king, if thou wishest to hear words that are agreeable to thee, in respect of all acts good or bad, ask thou women and idiots and cripples or persons of that description.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -530,6 +618,11 @@ _विदुरने कहा—_ राजन्! जो इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A sinful man speaking words that are agreeable may be had in this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु धर्मपरश्च स्याद्धित्वा भर्तुः प्रियाप्रिये।  
@@ -551,6 +644,11 @@ _विदुरने कहा—_ राजन्! जो इस प्रक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But a speaker of words that are disagreeable though sound as regimen, or a hearer of the same, is very rare. He indeed, is a king's true ally who disregarding what is agreeable or disagreeable to his master beareth himself virtuously and uttereth what may be disagreeable but necessary as regimen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +685,11 @@ _विदुरने कहा—_ राजन्! जो इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O great king, drink thou that which the honest drink and the dishonest shun, even humility, which is like a medicine that is bitter, pungent, burning, unintoxicating, disagreeable, and revolting. And drinking it, O king, regain thou thy sobriety. I always wish Dhritarashtra and his sons affluence and fame. Happen what may unto thee, here I bow to thee (and take my leave). Let the Brahmanas wish me well.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैचित्रवीर्यस्य यशो धनं च  
@@ -614,6 +717,11 @@ _विदुरने कहा—_ राजन्! जो इस प्रक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Kuru, this is the lesson I carefully inculcate, that the wise should never enrage such as adders as have venom in their very glances!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीविषान् नेत्रविषान् कोपयेन्न च पण्डितः।  
@@ -638,6 +746,11 @@ _विदुरने कहा—_ राजन्! जो इस प्रक
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 आशीविषान् दंष्ट्राविषान् । नेत्रविषान् दृष्टिविषान् । शस्त्रेण क्रोधदृष्ट्या च पाण्डवास्त्वां धक्ष्यन्तीति भावः ॥२०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आशीविषान् इत्यत्र अशीविषान् सर्पान्, नेत्रविषान् नेत्रयोः कोपाख्यविषं येषां तान् शूरपुरुषांश्च न कोपयेत् ।
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "255 कर्ण और पुरोहितकी सलाह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "O king, O lord of men, that slayer of hostile heroes, the Suta's son, said these words to Duryodhana, 'O Kaurava Duryodhana, do thou lay unto thy heart the words that I shall tell thee; and, O represser of foes, after having heard my words, it behoveth thee to act accordingly every way.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जित्वा तु पृथिवीं राजन् सूतपुत्रो जनाधिप।  
@@ -59,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Now, O best of monarchs, O hero, hath the earth been rid of foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन निबोधेदं यत् त्वां वक्ष्यामि कौरव।  
@@ -78,6 +88,13 @@ _कर्ण बोला—_ कुरुनन्दन दुर्योध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou rule her even like the mighty-minded Sakra himself, having his foes destroyed."
+
+Vaisampayana continued, "Having been thus addressed by Karna, the king again spake unto him, saying, 'O bull among men, nothing whatever is unattainable to him who hath thee for refuge, and to whom thou art attached and on whose welfare thou art entirely intent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +123,11 @@ _कर्ण बोला—_ कुरुनन्दन दुर्योध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Now, I have a purpose, which do thou truly listen to.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु कर्णेन कर्णं राजाब्रवीत् पुनः।  
@@ -127,6 +149,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having beheld that foremost of sacrifices, the mighty Rajasuya, performed by the Pandavas, a desire hath sprung up in me (to celebrate the same). Do thou, O Suta's son, fulfil this desire of mine.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +177,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, Karna spake thus unto the king, 'Now that all the rulers of the earth have been brought under thy subjection, do thou summon the principal Brahmanas, and, O best of Kurus, duly procure the articles required for the sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततः कर्णो राजानमिदमब्रवीत् ।  
@@ -172,6 +204,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O represser of foes, let Ritwijas as prescribed, and versed in the Vedas, celebrate thy rites according to the ordinance, O king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋत्विजश्च समाहूता यथोक्ता वेदपारगाः।  
@@ -191,6 +228,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, let thy great sacrifice also, abounding in meats and drinks, and grand with parts, commence.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +255,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"O king, having been thus addressed by Karna, Dhritarashtra's son summoned the priest, and spake unto him these words, 'Do thou duly and in proper order celebrate for me that best of sacrifices, the Rajasuya furnished with excellent Dakshinas.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +286,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus accosted, that best of Brahmanas spake unto the king, saying, 'O foremost of the Kauravas, while Yudhishthira is living, that best of sacrifices cannot be performed in thy family, O Prince of kings! Further, O monarch, thy father Dhritarashtra, endued with long life, liveth. For this reason also, O best of kings, this sacrifice cannot be undertaken by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is, O lord, another great sacrifice, resembling the Rajasuya. Do thou, O foremost of kings, celebrate that sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति त्वन्यन्महत् सत्रं राजसूयसमं प्रभो ॥ १५ ॥
@@ -304,6 +361,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen to these words of mine. All these rulers of the earth, who have, O king, become tributary to thee, will pay thee tribute in gold, both pure and impure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +395,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of that gold, do thou, O best of monarchs, now make the (sacrificial) plough, and do thou, O Bharata, plough the sacrificial compound with it. At that spot, let there commence, O foremost of kings, with due rites, and without any disturbance the sacrifice, sanctified with mantras abounding in edibles. The name of that sacrifice worthy of virtuous persons, is Vaishnava. No person save the ancient Vishnu hath performed it before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञवाटस्य ते भूमिः कृष्यतां तेन भारत।  
@@ -360,6 +427,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This mighty sacrifice vies with that best of sacrifices--the Rajasuya itself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +462,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, further, it liketh us--and it is also for thy welfare (to celebrate it).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माकं रोचते चैव श्रेयश्च तव भारत।  
@@ -410,6 +487,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, moreover, it is capable of being celebrated without any disturbance. (By undertaking this), thy desire will be fufilled.'
+
+"Having been thus addressed by those Brahmanas, Dhritarashtra's son, the king, spake these words to Karna, his brothers and the son of Suvala, 'Beyond doubt, the words of the Brahmanas are entirely liked by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +522,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If they are relished by you also, express it without delay.' Thus appealed, they all said unto the king, 'So be it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रोचते मे वचः कृत्स्नं ब्राह्मणानां न संशयः।  
@@ -459,6 +548,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the king one by one appointed persons to their respective tasks; and desired all the artisans to construct the (sacrificial) plough. And, O best of kings, all that had been commanded to be done, was gradually executed."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

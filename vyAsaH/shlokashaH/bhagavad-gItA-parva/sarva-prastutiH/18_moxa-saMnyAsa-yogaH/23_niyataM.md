@@ -40,6 +40,11 @@ title = "23 नियतं"
 
 18.23 'Obligatory act' is that which is appropriate to one's own station and stage of life. Doing it 'without attachment' means devoid of attachment to agency etc., and 'without desire or aversion' means that it is not done through desire to win fame and aversion to win notoriety, i.e., is performed without ostentation - when obligatory works are performed in the above-mentioned way by one who is not after their fruits, they are said to be Sattvika.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+That Act is called Sātvika, which by a non-desirer for fruit, is done as duty, void of attachment and void of love and hate.'
+</details>
 </details>
 
 </div>
@@ -121,9 +126,27 @@ sattvikam, born of sattva.
 कर्त्रा यत्कृतं कर्म यागदानहोमादि तत्सात्त्विकमुच्यते।
 </details>
 
+
 <details><summary>रामरायः - २३</summary>
 
 नियतमिति। अथेति। ज्ञानप्रकरणं समाप्तमिति सूचयितुम् अथशब्दः। अफलप्रेप्सुना अरागद्वेषतःकृतं नियतं सङ्गरहितं यत् कर्म, तत् सात्त्विकमुच्यते। नित्यमिति। ‘अहरहः सन्ध्यामुपासीते’त्यादिश्रुतिसिद्धसन्ध्यावन्दनाग्निहोत्रादिकम् , यस्य चाकरणे प्रत्य- वायः। नैमित्तिकस्याप्यत्रैवान्तर्भावः। अकरणे प्रत्यवायजनकत्वस्य नैमित्तिकेष्वपि श्राद्धादिषु सत्त्वात्। आसक्तिः प्रीतिविशेषः। रागः प्रीतिसामान्यम्। द्वेषोऽप्रीतिः। रागाद् द्वेषतो वा हेतोः कृतं रागद्वेषतःकृतम्। पञ्चम्या अलुगार्षः३। रागद्वेषकृतमित्यर्थः। तन्न भवतीत्यरागद्वेषतःकृतम्। यद्वा रागद्वेषयोरभावोऽरागद्वेषः, तस्मादरागद्वेषतः इति पृथक् पदम् । रागद्वेषाभावाद्धेतोरित्यर्थः। अथवा न विद्यते रागद्वेषौ यस्य सोऽयमरागद्वेषः, तेनारागद्वेषतः इति सार्वविभक्तिकस्तसिः तृतीयायाम्। विशेषणमिदम् अफलप्रेप्सुनेत्यस्य। रागप्रयुक्तेनेत्यादिभाष्यं तु फलितार्थकथनपरम्॥२३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+An action which is ordained, which is free from attachment, which is done without love or hatred by one not desirous of the fruit, that action is declared to be Sâttvic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नियमिति । नियतं श्रुतिस्मृतिभ्यामवश्यकर्तव्यत्वेन विहितं यज्ञतपोदानलक्षणं सङ्गरहितं सङ्गः कर्तृत्वाभिनिवेशोऽहंकारस्तच्छून्यमनहंकारमरागद्वेषतः सुखसाध्यत्वे तत्फलसाधनत्वे वा कर्मणि रागः, दुःखसाध्यत्वे दुःखफलसाधनत्वे वा कर्मणि द्वेषश्च जायते । रागश्च द्वेषश्च रागद्वेषौ न रागद्वेषौ यस्येष्टानिष्टयोः कर्मणोः समबुद्धेर सावरागद्वेषस्तृतीयार्थे तसिस्तेनारागद्वेषेण सात्विकेनाफलप्रेप्सुना निष्कामेन कर्त्रा कृतं यत्तत्कर्म सात्विकं सत्त्वशुद्धिकारणमिति महर्षिभिः प्रोच्यते ।  
+राजसं कर्माह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नियमिति । ऽअहरहः संध्यामुपासीतऽ ऽयावज्जीवमग्निहोत्रं जुहुयात्ऽ इति नित्यतया कर्तव्यं नियतं सङ्गरहितमासक्तिवर्जितं फलं प्राप्तुमिच्छतीति फलप्रेप्सुः, तद्विपरीतो ऽफलप्रेप्सुः तेनाफलप्रेप्सुना कर्त्रा ऽरागद्वेषतो रागद्वेषवैकल्येन यत्कर्म कृतं तत् सात्त्विकमुच्यते ।  
+राजसं कर्माह—
 </details>
 </details>
 
@@ -140,6 +163,11 @@ sattvikam, born of sattva.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.23॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+The enjoined duty which is performed without attachment, without love or hatred, by one who does not desire to gain the fruit thereof, is called Satvika.
 </details>
 </details>
 
@@ -232,6 +260,16 @@ that is said to be born of sattva.
 18.23 नियतम् ordained; सङ्गरहितम् free from attachment; अरागद्वेषतः
 without love or hatred; कृतम् done; अफलप्रेप्सुना by one not desirous of the fruit; कर्म action; यत् which; तत् that; सात्त्विकम् Sattvic (pure);
 ुच्यते is declared.Commentary Niyatam Ordained Obligatory. One is not excited to perform an obligatory action through love or hatred.This is a pure act. The performer of such pure action experiences great joy. He does his duty or any other work wholeheartedly not caring for the reward but offering it willingly at the feet of the Lord. He works in accordancw with the dictates of the scriptures. Now I will explain to thee; O Arjuna; the nature of action which is Rajasic or passionate. Do thou listen to Me with rapt attention.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+An action that is ordained, performed without attachment, free from attraction or repulsion, by one not coveting its fruit, is declared to be Sāttvika.
+</details>
+
+<details><summary>Telang</summary>
+
+That action is called good, which is prescribed, which is devoid of attachment, which is not done from (motives of) affection or aversion, (and which is done) by one not wishing for the fruit. That is described as passionate, which (occasions) much trouble, is performed by one who wishes for objects of desire, or one who is full of egotism.
 </details>
 </details>
 

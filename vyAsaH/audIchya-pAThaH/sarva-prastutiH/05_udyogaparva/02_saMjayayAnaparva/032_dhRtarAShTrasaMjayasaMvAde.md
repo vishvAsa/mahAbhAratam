@@ -65,6 +65,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Dismissed with salutation by the Pandavas, Sanjaya set out for (Hastinapura) having executed all the commands of the illustrious Dhritarashtra. Reaching Hastinapura he quickly entered it, and presented himself at the gate of the inner apartments of the palace. Addressing the porter, he said, 'O gate-keeper, say unto Dhritarashtra that I, Sanjaya, have just arrived, coming from the sons of Pandu. Do not delay. If the king be awake, then only shouldst thou say so, O keeper, for I like to enter having first apprised him of my arrival. In the present instance I have something of very great importance to communicate.' Hearing this, the gate-keeper went to the king and addressed him, saying, 'O lord of earth, I bow to thee. Sanjaya is at thy gates, desirous of seeing thee. He cometh, bearing a message from the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहं शान्तनवं धृतराष्ट्रं च संजय।  
@@ -125,6 +130,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Issue your commands, O king, as to what he should do.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेन समादिष्टस्तथेत्युक्त्वा तु संजयः।  
@@ -144,6 +154,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The king said, 'Tell Sanjaya that I am happy and hale. Let him enter. Welcome to Sanjaya. I am always ready to receive him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +192,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why should he stay outside whose admission is never forbidden?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्राप्य हास्तिनपुरं शीघ्रमेव प्रविश्य च।  
@@ -202,6 +222,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then, with the king's permission, having entered that spacious apartment, the Suta's son, with joined hands, approached the royal son of Vichitravirya who was protected by many wise, valiant, and righteous persons, and who was then seated on his throne. And Sanjaya addressed him, saying, 'I am Sanjaya, O king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +289,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I bow unto thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +372,11 @@ _धृतराष्ट्रने कहा—_ द्वारपाल! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O chief of men, proceeding hence I found the sons of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रविश्यानुमते नृपस्य  
@@ -376,6 +411,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After having paid his salutations to thee, Pandu's son, the intelligent Yudhishthira, enquired of thy welfare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संजयोऽहं भूमिपते नमस्ते  
@@ -399,6 +439,11 @@ _संजय बोला—_ भूपाल! आपको नमस्का�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And well-pleased, he also enquireth after thy sons, and asketh thee whether thou art happy with thy sons and grandsons and friends and counsellors, and, O king, all those that depend upon thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +479,13 @@ _संजय बोला—_ भूपाल! आपको नमस्का�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'O child, giving my blessings to Ajatasatru, I ask thee, O Sanjaya, whether that king of the Kauravas, Pritha's son, is well with his sons and brothers and counsellors.'
+
+"Sanjaya said, 'Pandu's son is well with his counsellors. He desires possessions of that which he formerly had as his own. He seeketh virtue and wealth without doing anything that is censurable, possesseth intelligence and vast learning, and is, besides, far-sighted and of excellent disposition.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिनन्द्य त्वां तात वदामि संजय  
@@ -467,6 +519,11 @@ _धृतराष्ट्रने कहा—_ तात संजय! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With that son of Pandu, abstention from injury is even superior to virtue, and virtue superior to the accumulation of wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -503,6 +560,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His mind, O Bharata, is always inclined to happiness and joy, and to such course of action as are virtuous and conducive to the higher ends of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,6 +624,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even like doll pulled this way and that by threads, man (in this world) moveth, swayed by a force not his own.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं च दृष्ट्‌वा तव कर्मदोषं  
@@ -590,6 +657,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the sufferings of Yudhishthira, I regard the force of destiny to be Superior to the effect of human exertion. Beholding again thy unworthy deeds, which, besides, being highly sinful and unspeakable, are sure to terminate in misery, it seemeth to me that one of thy nature winneth praise only so long as his able foe bideth his time. Renouncing all sin, even as a serpent casteth off its worn out slough which it cannot any longer retain, the heroic Ajatasatru shineth in his natural perfection, leaving his load of sins to be borne by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +692,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Consider, O king, thy own acts which are contrary to both religion and profit, and to the behaviour of those that are righteous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्तात्मनः कर्म निबोध राजन्  
@@ -648,6 +725,13 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast, O king, earned a bad repute in this world, and wilt reap misery in the next.
+
+Obeying the counsels of thy son thou hopest to enjoy this doubtful property, keeping them aloof. This unrighteous deed is loudly bruited about in the world, Therefore, O foremost of the Bharatas, this deed is unworthy of thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +762,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Calamity overtaketh him who is deficient in wisdom, or who is of low birth, or who is cruel, or who cherisheth hostility for a long time, or who is not steady in Kshatriya virtues, or is devoid of energy, or is of a bad disposition, in fact, him who hath such marks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हीनप्रज्ञो दौष्कुलेयो नृशंसो  
@@ -707,6 +796,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is by virtue of luck that a person taketh his birth in good race, or becometh strong, or famous, or versed in various lore, or possesseth the comforts of life, or becometh capable of subduing his senses, or discriminating virtue and vice that are always linked together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुले जातो बलवान् यो यशस्वी  
@@ -735,6 +829,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What person is there, who, attended upon by foremost of counsellors, possessed of intelligence, capable of discriminating between virtue and vice in times of distress, not destitute of the rituals of religion, and retaining the use of all his faculties, would commit cruel deeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -770,6 +869,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These counsellors, ever devoted to thy work, wait here united together. Even this is their firm determination (viz., that the Pandavas are not to get back their share). The destruction of the Kurus, therefore, is certain to be brought about by the force of circumstances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -829,6 +933,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, provoked by the offences, Yudhishthira wisheth for misery to thee, then Kurus will be destroyed prematurely, while, imparting all his sins to thee, the blame of that deed will be thine in this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमन्यत्र विषयादीश्वराणां  
@@ -886,6 +995,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, what else is there save the will of the Gods, for Arjuna, the son of Pritha, leaving this world ascended to the very heavens and was honoured there very greatly. This proves that individual exertion is nothing. There is, no doubt, as to this. Seeing that the attributes of high birth, bravery, etc., depended for their development or otherwise on acts, and beholding also prosperity and adversity and stability and instability (in persons and their possessions), king Vali, in his search after causes, having failed to discover a beginning (in the chain of acts of former lives one before another), regarded the eternal Essence to be the cause of everything. The eye, the ear, the nose, the touch, and the tongue, these are the doors of a person's knowledge. If desire be curbed, these would be gratified by themselves. Therefore, cheerfully and without repining one should control the senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -945,6 +1059,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others there are that think differently. They hold that if a person's acts are well-applied, these must produce the desired result. Thus the child begot by the act of the mother and the father grows when duly tended with food and drink. Men in this world become subject to love and hate, pleasure and pain, praise and blame. A man is praised when he behaves honestly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियाप्रिये सुखदुःखे च राजन्  
@@ -968,6 +1087,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thee I blame, since these dissensions of the Bharatas (whose root thou art) will surely bring about the destruction of innumerable lives. If peace be not concluded, then through thy fault Arjuna will consume the Kurus like a blazing fire consuming a heap of dried grass.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1027,6 +1151,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O ruler of men, thou alone of all the world, yielding to thy son whom no restraints can blind, hadst regarded thyself as crowned with success and abstained from avoiding dispute at the time of the match at dice. Behold now the fruit of that (weakness of thine)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाप्तानां संग्रहात् त्वं नरेन्द्र  
@@ -1055,6 +1184,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O monarch, by rejecting advisers that are faithful and accepting those that deserve no confidence, this extensive and prosperous empire, O son of Kuru, thou art unable to retain owing to thy weakness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1089,6 +1223,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wearied by my fast journey and very much fatigued, I solicit thy permission to go to bed now, O lion of men, for tomorrow morning will the Kurus, assembled together in the council-hall, hear the words of Ajatasatru.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

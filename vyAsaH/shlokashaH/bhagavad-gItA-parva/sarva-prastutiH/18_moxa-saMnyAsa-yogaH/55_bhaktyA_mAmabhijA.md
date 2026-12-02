@@ -43,6 +43,11 @@ title = "55 भक्त्या मामभिजानाति"
 18.55 Through such devotion, he knows 'who I am,' i.e., knows My own essence and My nature, and 'what I am,' i.e., in My attributes and glory. Knowing Me truly, he rises to a higher level than this Bhakti, and aciring knowledge of the truth, enters into Me through devotion. The meaning is that he attains Me by means of infinite and unsurpassed Bhakti which develops subseent in time to the vision of the nature, attributes and glory of the Lord in reality. Here the term 'Tatah'
 (through) denotes that devotion is the cause of attainment; for it has been stated to be the cause of entrance n the text, 'But by singel-minded devotion it is possible ৷৷.' (11.54). In this way, the crowning development has been told starting from the disinterested performance of periodical and occasional rites suitable for the various stations and stages of life, which are to be performed to propitiate the Supreme Person. Sri Krsna now explains that even for actions meant for attaining desired objects (Kamya-karmas) the crowning stage is the same as for these described above, provided they too are done not for fulfilling one's desires but as offerings to propitiate the Supreme Person.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'By Love, doth he full know, Who and What I am in truth; by it, after knowing Me in truth doth he enter into Me.'footnote{Cp: Bh: Gī: VIII-22; XI-54.}
+</details>
 </details>
 
 </div>
@@ -355,6 +360,7 @@ conviction with regard to it (the purport of the Scripture):
 तस्मात्साधूक्तं विशते तदनन्तरमिति।
 </details>
 
+
 <details><summary>रामरायः - ५५</summary>
 
 भक्त्येति। तत इति। मद्भक्तिप्राप्त्यनन्तरमित्यर्थः। अहं यावानस्मि, यश्चास्मि तं मां भक्त्या विद्वांस्तत्त्वतोऽभिजानाति। तत- स्तत्त्वतो मां ज्ञात्वा तदनन्तरं मां विशते। यावानिति। यत्परिमाणः। ननु कथमात्मनो निर्विशेषस्य यावत्त्वम्? अत आह—उपाधीति। उपाधिभिः कृतो विस्तारः आधिक् यं येषां तैर्भेदैः। बहुभिरुपाधिविशेषैरित्यर्थः। आकाशकल्प इति। आकाशवत् सर्वगतत्वनिराकार- त्वादिगुणयुक्त इत्यर्थः। अद्वैतमिति। द्वयोर्भावो द्विता, द्वितैव द्वैतम् , भेद इति यावत्। तद्रहितमद्वैतम्। चैतन्यमेव चैतन्यमात्रं तदेवैको मुख्यः केवल इति वा रसो यस्य तं चैतन्यस्वरूपमित्यर्थः। रसशब्दादानन्दरूपमिति च। न जीर्यतीत्यजरः। जरारहित इति वा। निधनं नाशः। तत इति। तथेत्यर्थे। तत्त्वतो यथावत्। ज्ञात्वा आपरोक्ष्येण विदित्वेत्यर्थः। तदनन्तरमित्यस्यार्थमाह—ज्ञानानन्तर- मिति। विशते प्रविशति। प्राप्नोतीति यावत्। कं विशते? अत आह—मामेवेति। परमात्मानं प्राप्नोति, मुक्तो भवतीति यावत्। अखण्ड- चैतन्याकारबुद्धिवृत्त्या प्रत्यगभिन्नब्रह्मात्मसाक्षात्काराद् ब्रह्मसायुज्यं लभत इति भावः। 
@@ -397,6 +403,28 @@ conviction with regard to it (the purport of the Scripture):
 
 [[९४१]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+By Devotion he knows Me in truth, what and who I am; then, knowing Me in truth, he forthwith enters into Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+भक्त्येति । भक्त्या बहिरन्तः सर्वत्र वस्तुमात्रावगाहिन्या निर्विकल्पया प्रत्यग्दृष्ट्या सम्यगधिष्ठानसंदर्शनजन्यज्ञानेन ब्रह्मविद्यतिर्मां परं ब्रह्माभिजानात्यभितः सर्वत आभिमुख्येन विकल्पराहित्यं यथा तथा साक्षात्कृतस्य वस्तुनस्तत्त्वं विनिश्चिनोति । सामान्यतो विशेषतश्चाधिगतस्य वस्तुनस्तत्त्वनिर्धारणं करोतीत्यर्थः । निर्धारणप्रकारमेवाह-यावानिति । अव्यक्त्तमहदादितत्कार्योपाधियोगादहं यावान् मायाकल्पितोपाधिभेदैरहं यादृशोऽस्मि समष्टिस्थूलसूक्ष्मकारणोपाधिभिर्विराद्धिरण्यगर्भ ईश्वर इति, व्यष्टिस्थूलसूक्ष्मकारणोपाधिभिर्विश्वस्तैजसः प्राज्ञ इति, गुणत्रयोपाधितो ब्रह्मा विष्णुरीश्वर इत्यवान्तरवृत्तिभिर्देवास्तिर्यञ्चो मनुष्या इत्युपाधिभेदैर्यादृग्रूपः प्रतीतोऽस्मीत्यर्थः । स्वयमविकृतमेव सदधिष्ठानमारोपितनामरूपाण्यनुकरोति, यथा रज्जुविकारिण्येवारोपितसर्पशिरःपुच्छाद्याकारेण भाति ग्रहीतुर्ग्रहणदोषेण, मरुरेवारोपितजलप्रवाहरङ्गादिरूपेण प्रतीयते, तथाधिष्ठानभूतमविक्रियमेव परं ब्रह्माप्यारोपितनामरूपाण्यनुकुर्वन्नानेव प्रतीयते । तथैव श्रूयते स्मर्यते च—‘इन्द्रो मायाभिः पुरुरूप ईयते’, ‘एकः सन् बहुधा विचचार’, ‘एक एव हि भूतात्मा भूतेभूते व्यवस्थितः’ ‘स एकधा भवति त्रिधा भवति पञ्चधा सप्तधा भवति नवधा चैव पुनश्चैकादशः स्मृतः’ इति, ‘बहुरूप इवाभाति मायया बहुरूपया । नित्यः सर्वगतोऽप्यात्मा कूटस्थो दोषवर्जितः । एकः सन् भिद्यते भ्रान्त्या मायया नतु तत्त्वतः’ इति ।
+
+य एवं मायापरिकल्पितोपाधिविशेषैः परिच्छिद्य इव धर्मीव कर्मीव गुणीव प्रतीतः स एवाहं श्रुत्यनुगतयुक्त्या समाहितबुद्ध्या च परिशील्यमान उपाधितद्धर्मतत्कर्मतद्गुणतद्विकाररहितोऽपरिच्छिन्नो नित्यो निर्विशेषो मुक्तोपसृप्य एक एवाविक्रियोऽस्मीत्याहयश्वास्मि तत्त्वत इति । ‘अथात आदेशो नेतिनेति’, ‘यत्र नान्यत्पश्यति’, ‘यत्तदद्रेश्यमग्राह्यमगोत्रमवर्णमचक्षुःश्रोत्रं’, ‘अस्थूलमनण्वह्रस्वमदीर्घम्’ इत्यादिश्रुत्यनुकूलैर्नेतिनेतिवाक्यैरारोपितनामरूपादेरपवादे क्रियमाणे तन्निषेधावधिभूतं युक्तिशतैरप्यनपोद्यमपवदितुरात्मभूतमहेयमनुपादेयं निर्विशेषं निराभासं निराधारं निराकारं निरवद्यं निरञ्जनं निष्कलं निष्क्रियं शान्तमनन्तमनाद्यन्तं नित्यशुद्धबुद्धमुक्तस्वभावमखण्डानन्दैकरसं परं तत्त्वं यदस्ति, ततः पारमार्थिकस्वरूपेण कालत्रयेऽपि प्रमाणान्तराबाधितसत्तावत्तया स्थितो नित्यः शाश्वतो योऽहमेक एवाद्वितीयोऽस्मि सच्चिदानन्दैकलक्षणस्तं मां परं ब्रह्माभिजानाति ‘सर्वात्मा यं हि सर्वं नैवतोऽद्वयो ह्ययमात्मैकल एव’ ‘नह्ययममतो नानुज्ञाताऽसङ्गत्वादविकारित्वादसत्त्वादन्यस्य’ ‘एकमेवाद्वितीयं ब्रह्म’ ‘नेह नानास्ति किंचन’ ‘सर्वं यदयमात्मा’ ‘भोक्ता भोग्यं प्रेरितारं च मत्वा सर्वं प्रोक्तं त्रिविधं ब्रह्ममेतत्’ ‘ज्ञानं विशुद्धं विमलं विशोकमशेषतो भाति निरस्तसङ्गम्’ इति, ‘इदं सर्वं ब्रह्ममात्रं ब्रह्मण्यरारोपितत्वाच्छुक्तिरजतवत्’ इत्यादिश्रुतिस्मृतियुक्तिभिः समाहितबुद्ध्या च सम्यक् परिशील्य भ्रमकृतं विकल्पं परित्यज्य सर्वमिदमहं च ब्रह्मैवेत्यभिजानाति विनिश्चिनोतीत्यर्थः ।
+
+श्रुतियुक्तिगुरूक्तिस्वानुभवैः पूर्वं यद्नेकधा भातं तत्केवलमविक्रियं निर्विशेषं परं ब्रह्मैवेति सामान्यविशेषाभ्यां सविकल्पकनिर्विकल्पकाभ्यामवगतस्वरूपं वस्त्वेकमेव निर्विशेषं नान्यदस्तीति तत्त्वतः परमार्थस्वरूपेण चिन्मात्रेकेण मां परं ब्रह्मैवं प्रत्यग्दृष्ट्या सर्वतः सम्यग्विषयीकृतं सदेकरसतया ज्ञात्वाऽवधार्य, रज्जोः स्वरूपसंदर्शनेन यत्सर्पात्मना भातं तद्रज्जुरेव केवलेति करगृहीताया रज्जोः कैवल्यमिव ऽब्रह्मैवेदममृतं पुरस्ताद्ब्रह्म पश्चाद्ब्रह्म दक्षिणतश्चोत्तरेण । अधश्चोर्ध्वं प्रसृतं ब्रह्मैवेदं विश्वमिदं वरिष्ठम्ऽ इत्येवंदृष्ट्या ज्ञाननिष्ठापरिपक्त्या सर्वं ब्रह्मैव केवलमिति ब्रह्मणः कैवल्यं निश्चित्य, सर्वमिदमहं च ब्रह्मैवेति सर्वस्य च स्वस्य च ब्रह्ममात्रत्वं सम्यगनुभूयेत्यर्थः । ऽज्ञानादेव तु कैवल्यंऽ ऽनान्यः पन्था विद्यतेऽयनायऽ इत्युक्तरीत्या ज्ञानादेव मुक्तिर्नान्यथेति श्रुत्यनुगतं स्वनिश्चयमाह — तत इति । तदनन्तरं यदैवं विज्ञानं वस्तु तत्त्वनिश्चयात्मकं निरूढमप्रतिबद्धं जायते तदनन्तरमेव प्रबोधस्थूलदेहप्राप्त्योरिव ब्रह्मवेदनतत्प्राप्त्योरन्तरालाभावात्सम्यग्ज्ञानोत्तरक्षण एव ब्रह्मनिष्ठो यतिस्ततस्तेनैव ब्रह्मात्मैकत्वविज्ञानेन विशते । अहं ब्रह्मास्मीति स्वात्मना साक्षात्कृते निर्विशेषे चिदेकरसे परे ब्रह्मण्यानन्दात्मन्येतद्देवाहंमस्मीत्यहंबुद्धिं प्रवेशयति ।
+
+स्थूले स्वस्वरूपे निद्रयान्यथाभावं गतः पुरुषः प्रबोधेन तन्निवृत्तौ सत्यां तत्राहंबुद्धिं यथा करोति तथा स्वाज्ञानेन विपरीताभावं गतो विद्वान् विवेकविज्ञानेन तन्निवृत्तौ सत्यां स्वात्मन्येव ब्रह्मणि एतदेवाहमिति तत्राहंबुद्धिं करोति नतु देवदत्तो गृह इव ब्रह्मणि प्रविशति । ब्रह्मणः परिपूर्णत्वान्निरवयवत्वेन संकोचव्याकोचशून्यत्वादातुः स्वरूपत्वान्नित्यत्वाच्च प्रवेश्यत्वायोगात् । ऽन तस्य प्राणा उत्क्रामन्त्यत्रैव समवलीयन्तेऽ ऽब्रह्मैव सन् ब्रह्माप्येतिऽ ऽब्रह्म वेद ब्रह्मैव भवतिऽ ऽतमेवं विद्वानमृत इह भवतिऽ इति विदुष उत्क्रमणराहित्येन ब्रह्मात्मनावस्थितस्येहैव ब्रह्मप्राप्तेः श्रूयमाणत्वाद्गन्तृत्वगन्तव्यगमनक्रिया न संभवन्ति किंतु ऽएतस्मिन्नदृश्येऽनात्म्येऽनिरुक्तेऽनिलयनेऽभयं प्रतिष्ठां विन्दतेऽ इति श्रवणाददृश्यत्वादिलक्षणलक्षिते प्रत्यस्तमिताशेषविशेषे अजरेऽमृतेऽभयेऽपूर्वेऽनपरेऽनन्तरेऽबाह्ये नित्यानन्दाखण्डैकरसेऽद्वितीये परे ब्रह्मण्यहंबुद्धिं प्रतिष्ठापयति श्रुत्याचार्येश्वरात्मप्रसादसंपत्त्या कृतार्थो ब्रह्मवित्तमो यतिः सविशेषं परित्यज्य निर्विशेषब्रह्मात्मना सुखं तिष्ठतीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+भक्त्येति । प्रत्यगभिन्नब्रह्मज्ञानलक्षणया भक्त्या मामभिजानाति किंविशेषणविशिष्टस्त्वमिति तत्राह—यावानिति । उपाधिसंबन्धाद्यावान् पारमैश्वर्यसंपन्नः स्वतःसंशान्तोपाधिभेदात् , यश्चास्मि तत्त्वतः प्रत्यक्परविभागासहसत्तासामान्यरूपो ऽस्मि । ततस्तादृशज्ञानादुक्तलक्षणमुत्तमपुरुषं मामेव तत्त्वतो ज्ञात्वा तदनन्तरं तज्ज्ञानस्यापि ब्रह्मात्मसमाप्तत्वान्मां विशते, विदेहमुक्तो भवतीत्यर्थः ।  
+मदाराधनलक्षणनिष्कामकर्मानुष्ठानजनितचित्तशुद्धिप्राप्यसम्यग्ज्ञान - द्वारा मुमुक्षुः कैवल्यं यातीत्युपसंहरति—
+</details>
 </details>
 
 </div>
@@ -412,6 +440,11 @@ conviction with regard to it (the purport of the Scripture):
 <details><summary>जयतीर्थः</summary>
 
 ॥18.55॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+When by such devotion he duly understands with truth how I am all-pervading, what I am by name and substance, only after having thus truly known Me, he enters into Me.
 </details>
 </details>
 
@@ -530,6 +563,16 @@ Knowing is attaining Selfknowledge. To know That is to become That.
 Entering is knowing or beoming That. Entering is the attainment of Selfknowledge or Selfrealisation. These are all jugglery of words only.
 Knowing and entering are synonymous terms. It is very difficult to understand or comprehend transcendental spiritual matters. The teachers use various terms or expressions; analogies; similes; parables; stories;
 etc. to make the aspirant grasp the matter clearly and lucidly. Words are imperfect and languages are defective. They cannot fully express the inner spiritual experiences. The teacher somehow or other expresses to the students or aspirants these spiritual ideas. The aspirant himself will have to realise the Self. That is beyond the reach of words of expressions or analogies of similes. How can there be similes for that nondual Brahman These words are a sort of help or prop for the aspirants to lean upon in the beginning to understand spiritual matters. When he realises the Self; these words are of no value to him. He himself becomes an embodiment of knowledge.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+By devotion he knows Me truly, how much and what I am. Then, having known Me truly, he forthwith enters into Me.
+</details>
+
+<details><summary>Telang</summary>
+
+By (that) devotion he truly understands who I am and how great. And then understanding me truly, he forthwith enters into my (essence).
 </details>
 </details>
 

@@ -40,6 +40,13 @@ title = "36 सुखन् त्विदानीम्"
 
 18.36 Now, hear about the pleasure to which the knowledge, action, agent etc., already mentioned are all subservient and which is threefold according to the Gunas. ৷৷. That pleasure in which a person, through long practice extending over a long time, gradually attains to incomparable joy and never again is engulfed by the pain of life in Samsara. Sri Krsna explains the same:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+35½. 'Now listen from Me, Bharatarshabha!footnote{A nom-de-guerre of Arjuna: 'The Bull of the Bharata-race.'} the three kinds of Happiness.'
+
+'Where, one by habit delighteth, and the end of pain reacheth.'
+</details>
 </details>
 
 </div>
@@ -117,11 +124,28 @@ duhkhantam, the cessation of sorrow-.
 विषयसुख इवान्ते महद्दुःखम्।
 </details>
 
+
 <details><summary>रामरायः - ३६</summary>
 
 सुखमिति। सुखस्य च फलस्येति। फलभूतस्य सुखस्येत्यर्थः। हे भरतर्षभ ! इदानीं त्रिविधं सुखं मे वाक् यादिति शेषः। शृणु अवधारय। ननु शृण्वित्युक्तिर्व्यर्थेत्यत आह—समाधानं कुर्विति। चित्तसमाधानार्थं वक्ष्यमाणार्थे शृणुशब्दप्रयोग इति भावः। तत्र सात्त्विकं सुखं लक्षयति सार्धश्लोकेन—अभ्यासादिति। पुरुष इति, चित्तमिति वा शेषः। यत्राभ्यासाद् रमते, दुःखान्तं च निगच्छति, तत् , यच्चाग्रे विषमिव भाति परिणामेऽमृतोपमं भवति, तच्चात्मबुद्धिप्रसादजं सुखं सात्त्विकं प्रोक्तम्। आवृत्तेरिति। पुनःपुनरित्यर्थः। एतेन सुखस्यास्याक्षणिकत्वं गम्यते। न हि विषयसुखे क्षणिके असकृद् रतिरुपपद्यते। तस्माच्चिरकालावस्थायी स्वात्मसुखानुभव एवेह विवक्षित इति ज्ञेयम्। तत एव दुःखान्तप्राप्तिसम्भवात्। विषयसुखमनुभवन् हि पुरुषः दुःखाद् दुःखमेव गच्छति, न तु दुःखान्तम्। प्रारब्धविषयसुखनाशात् सुखान्तरालाभाच्च दुःखमेव हि स प्रपद्यते॥३६॥
 
 [[८९२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And now hear from Me, O lord of the Bharatas, of the threefold pleasure, in which one delights by practice and surely comes to the end of painfootnote{The second half of this verse is construed by other commentators, such as Srîdhara and Madhusûdana, with the next verse. Though the bhâshya does not make it clear how it should be construed, I have, following Anandagiri, made the whole verse appear to be a description of the threefold pleasure—Tr.}.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सुखं त्विति । स्पष्टार्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सुखमिति । हे भरतर्षभ ! यत्र यस्मिन् सुखविशेषे अभ्यासादतिपरिचयात्पुमान् रमते न तु सहसा विषयसुख इव रतिमनुभवति, यद्रमणतो दुःखस्यान्तमवसानं नितरां गच्छति मे मम वचनात् इदानीं तु त्रिविधं सुखं शृणु । श्रुत्वा रजस्तमःसुखं निराकृत्य शुद्धसत्त्वसुखाभ्यासे मनः कुर्वित्यर्थः ।  
+तत्र सत्त्वसुखमाह—
 </details>
 </details>
 
@@ -138,6 +162,11 @@ duhkhantam, the cessation of sorrow-.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.36॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Now learn from Me, O Bull among the Bharatas, the three-fold variety of happiness, in which by force of practice one finds delight and gets to the end of misery.
 </details>
 </details>
 
@@ -230,6 +259,16 @@ that in which a man rejoices by long practice and in which he comes to the end o
 18.36 सुखम् pleasure; तु indeed; इदानीम् now; त्रिविधम् threefold;
 श्रृणु hear; मे of Me; भरतर्षभ O lord of the Bharatas; अभ्यासात् from practice; रमते rejoices; यत्र in which; दुःखान्तम् the end of pain; च
 and; निगच्छति (he) attains to.Commentary A little of this pleasure experienced by the Self must result in the cessation of pain. This pleasure is threefold in its nature and I will describe its aspects in turn; O Arjuna. (Cf.VI.20;30).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Now hear from Me, O Prince among the Bharatas, of the threefold happiness: The happiness which one relishes through practice, in which one comes to the end of all pain, and which is like poison at first, but like nectar at the end, is declared to be Sāttvika, born of the serenity of the understanding that concerns itself with the Self.
+</details>
+
+<details><summary>Telang</summary>
+
+Now, O chief of the descendants of Bharata! bear from me about the three sorts of happiness.
 </details>
 </details>
 

@@ -42,6 +42,11 @@ title = "34 तद्विद्धि प्रणिपातेन"
 
 4.34 This is the knowledge concerning the self that has been taught by Me in the verses beginning with 'Know that to be indestructibe' (2.17) and ending with 'this has been given to you' (2.39). So engaged in appropriate actions, you can learn, according to the maturity of your competence, this wisdom from the wise, who will explain it to you, if you attend on them through prostrating and estioning and by serving them. The wise are those who have immediate apprehension (or vision) of the true nature of the self. Having been honoured by you through prostration etc., and observing your mental disposition characterised by desire for knowledge which you have evinced by your estions, they will teach you this knowledge. Sri Krsna now speaks of the characterisitcs of knowledge concerning the nature of the self, in the form of direct perception.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'By prostrations, by fair questionings and by service (sevā), know this. The truth-seeing Saints (jñāninaḥ) shall instruct thee in wisdom'.
+</details>
 </details>
 
 </div>
@@ -156,6 +161,7 @@ That being so, the next verse also becomes appropriate:
 सत्याचार्यान्तरगमनस्य तदर्थमयोगादिति द्रष्टव्यम्।
 </details>
 
+
 <details><summary>रामरायः - ३४</summary>
 
 तदिति। विशिष्टमिति सर्वकर्मपरिसमाप्तिस्थानत्वादिविशेषणयुक्तमित्यर्थः। प्रशस्ततममिति वा। केनेति। केनोपायेनेत्यर्थः। प्रणिपातेन परिप्रश्नेन सेवया च आवर्जिता इति शेषः। तत्त्वदर्शिनो ज्ञानिनः ते ज्ञानमुपदेक्ष्यन्तीति। तद् विद्धि तदित्यस्य ज्ञानप्राप्त्युपायमित्यर्थः। ‘येन विधिना प्राप्यते तद् विद्धी’ति भाष्यात्। तज्ज्ञानं प्रणिपातादिना विद्धीत्यन्वयस्त्वयुक्तः, प्रणिपातादीनां ज्ञानकरणत्वाभावात्। न हि प्रणिपातादिना ज्ञानं वेद्यते, किन्तु मनसा। नापि प्रणिपातादिना ज्ञानं प्रतिपाद्यते, किन्तु शास्त्रेण। तस्माद् रामानुजोक्तान्वयो दुष्टः। यद्यपि विद्धीत्यस्य लभस्वेत्यर्थाश्रयणेऽयमप्यन्वयः साधुस्तथापि वेत्तेर्लाभार्थकथनमयुक्तमिति[^१_२४९] वेद्यम्।  
@@ -173,6 +179,23 @@ That being so, the next verse also becomes appropriate:
 ननु योऽर्थः स्वेनाज्ञातः तमर्थं जिज्ञासुः पुरुषः तज्ज्ञमन्यं प्रार्थयेतैवेति लोकतः सिद्धत्वाद् व्यर्थमिदं वचनम् ,अत आह— ये इति। नेतरदिति। इतरद् अतत्त्वविदुपदिष्टम्। गुरूपदेशं विना स्वेन शास्त्रविचाराज्ज्ञातं वा कार्यक्षमं न भवतीत्यर्थः। कार्यं चात्र अविद्यानिवृत्तिः, तस्या एव मोक्षत्वात् , मोक्षस्य तत्पूर्वकत्वादिति वा। न च कार्यं मोक्ष इति वाच्यम् , मोक्षस्य सिद्धत्वेन साध्यत्वलक्षणकार्यत्वाभावात्।  
 
 कथं तत्त्वदर्शिनो निष्कामाः उपदेक्ष्यन्तीत्यत आह भगवान्— प्रणिपातेनेत्यादि। आवर्जिताः स्वाधीनीकृताः। यथा भगवान् प्रणिपातादिलक्षणया भक्त्या भक्तपरवशो भवति, तद्वद् विद्वांसोऽपीति भावः। अनेन च न धनादयस्तत्त्वविदावर्जने हेतवः, किन्तु प्रणिपातादय एवेति। गुरोश्च न नैर्घृण्येन भवितव्यम् , किन्तु शिष्यवत्सलतयैवेति सूचितम्। ततश्च तत्त्वविदोऽपि शिष्यानुग्रहार्थं शास्त्रपाठभाष्यरचनादिव्यवहारो न दोषाय, किन्तु गुणायैवेति सिद्धम्। अन्यथा शास्त्रार्थसम्प्रदायस्यैव विच्छेदप्रसङ्गात्। तत्त्वविदि भगवति कृष्णे तूष्णीं स्थिते सति गीताशास्त्रस्यैवाप्रवृत्तिप्रसङ्गात्। यथा गुरुः शिष्यवत्सलो भवेत् तथा शिष्येण यतितव्यम् , न तूदासितव्यम् , नापि कुपितव्यम् , किन्तु सविनयं तत्र वर्तितव्यमित्याह— प्रश्रयेणावर्जिता इति॥३४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Know this: by long prostration, by enquiry, by service, those men of wisdom who have realised the truth will teach thee wisdom.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तद्विद्धीति । यत्तु द्रव्ययज्ञादिभ्यो विशिष्टतरं साक्षान्मोक्षैकफलप्रदं तज्ज्ञानं गुरुभ्यो विद्धि । गुरून् प्रसाद्य तेभ्यो विजानीहीत्यर्थः । केन प्रसन्ना भूत्वा गुरवोऽत्यन्तरहस्यमिदं ज्ञानं मह्यमुपदेक्ष्यन्तीत्याकाङ्क्षायामाह -प्रणिपातेनेति । प्रणिपातेन प्रणिपातः साष्टाङ्गनमस्कारस्तेन, सेवया काले काले श्रद्धाभक्तिभ्यां क्रियमाणशुश्रूषया च समये विनयेनोपसंगम्य क्रियमाणपरिप्रश्नेन ऽकथं बन्धः कथं मोक्षो विद्याविद्ये उभे च के । क आत्मा कः परात्मा च तयोरैक्यं कथं वद ॥ ऽ इत्यादि विवेकप्रश्नेन चैवं प्रणिपातशुश्रूषाविवेकप्रश्नैस्त्वयि श्रद्धां भक्तिं पाण्डित्यमुपदेशयोग्यतां च दृष्ट्वा प्रसन्ना भूत्वा । ज्ञानिनः शास्त्रजन्यज्ञानसंपत्तिमन्तः । तत्त्वदर्शिनः साक्षात्कारजन्यवस्तुयाथात्म्यवेदनवन्तश्चोक्तविशेषणद्वयविशिष्टैरुपदिष्टं ज्ञानं संसारनिवर्तकं भवति । अतो विशेषणद्वयेन भवितव्यं गुरोः । एवंलक्षणसंपन्ना गुरवस्ते तुभ्यं शमदमादिसाधनवते ज्ञानं ब्रह्मात्मैकत्वावगमकं निःशेषसंसारभ्रमापनोदकमुपदेक्ष्यन्ति । दययानुग्रहीष्यन्तीत्यर्थः । ऽश्रोत्रियं ब्रह्मनिष्ठम्ऽ इति श्रवणाज्ज्ञानिन इति तत्त्वबोधने गुरूणां सर्वशास्त्रार्थपरिज्ञानसंपत्तिं तत्त्वदर्शिन इति वस्तुविषयकाप्रतिबद्धानुभवसंपत्तिमपेक्ष्य विशेषणद्वयोपन्यासः । बहुवचनं तु ऽबहुभ्यः श्रोतव्यं बहुधाऽ इति न्यायमनुसृत्य च सत्सु बहुषु गुरुष्वत्र कश्चिदेको ब्रह्मवित्तमो लभ्यते । ततः संसारभ्रमापनोदकं सम्यग् ज्ञानं सलक्षणं सेत्स्यतीत्यभिप्रायेण चोक्तं नतु बहुभ्यो ज्ञानं संपादनीयमिति । श्रोत्रियं ब्रह्मनिष्ठमित्येकवचनश्रवणात् । ऽउपसीदेदेकमेव सद्गुरुं ब्रह्मवित्तमम्ऽ इति वचनाच्च । तस्माच्छास्त्रज्ञं तत्त्वज्ञं च गुरुमाश्रयेदिति सिद्धम् ।  
+सद्गुरूपदेशेन लब्धज्ञानस्य फलमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तद्विद्धीति । श्रुत्याचार्यप्रसादतो यत् ज्ञानं लभ्यते तस्य स्वाज्ञाननिवर्तकत्वेन कैवल्यहेतुत्वात् तज्ज्ञानं कार्यक्षममिति विद्धि । के मे तज्ज्ञानमुपदिशन्तीति तत्राह—ज्ञानिनस्तत्त्वदर्शिन इति । पदद्वयस्यैकार्थत्वेन न पुनर्वचः शङ्कनीयम्, अर्थभेदसंभवाच्छब्दभेदवत् । केवलश्रुत्याचार्यमुखतः शास्त्रार्थज्ञाः स्वानुभवाभावे ऽपि ज्ञानिन उच्यन्ते । तैरुपदिष्टं ज्ञानमनुभवारूढं न भवेत् । ज्ञानित्वसंपादनानन्तरं ये स्वानुभवतो ब्रह्मात्मतत्त्वं पश्यन्ति ते खलु तत्त्वविदो भवन्ति अनुभवावसानत्वात् भूतवस्तुविषयत्वाच्च ब्रह्मज्ञानस्येति भाष्यकारोक्तेः तैरुपदिष्टं ज्ञानमनुभूतिपदं प्राप्य कार्यक्षमं भवेदित्यर्थः । न च तत्त्वविदिति वक्तव्ये तत्त्वविद इति बहुवचनं किमर्थमिति वाच्यम् । ब्रह्मात्मतत्त्वस्यातिसूक्ष्मत्वेन बहुभ्यो बहुधा श्रोतव्यत्वात्, पूजायां वा तत्त्वविद इति बहुवचनसंभवात् । यथोक्तविशेषणविशिष्टाः तत्त्वविदः ते तव स्वानुभूतं ज्ञानमुपदेक्ष्यन्ति । तेषां स्वव्यतिरिक्तवस्तुदर्शनाभावेन कृतकृत्यत्वात् । कथं मां ते लक्ष्योकृत्योपदिशन्तीति तत्राह—सेवयेत्यादिना । सेवया फलाकाङ्क्षाविकलया तदुचितशुश्रूषया नित्यादिसाधनचतुष्टयसंपन्ने ब्रह्मचर्यनियमतो गुरुकुलवासकर्शिते त्वयि तेषां दयालुत्वेन कटाक्षः प्रसरेत्, तदानीं तत्पादनिकटे प्रणिपातः कर्तव्यः । प्रकर्षेण दण्डवत्पतनं प्रणिपातः । तेन प्रसन्नाः गुरवः प्रेप्सितं ते वत्स किमिति वदेरन् । तेषां सर्वज्ञत्वेन मदीप्सितस्यापि ज्ञातत्वात् तवेप्सितं किमित्युक्तिरनुपपन्नेति तत्राह— परिप्रश्नेनेति । कुतो मे संसारः समागतः पुनः कस्मान्निवर्तत इति परिप्रश्नेन त्वदभिमुखा भूत्वा स्वयं सर्वज्ञा अपि ‘नापृष्टः कस्यचिद् ब्रूयात्’ इति श्रुत्यर्थं मानयन्तः सन्तः ततस्त्वां बोधयेरन् । किमिति ? रज्जुज्ञानोत्थस्य सर्पस्य रज्जुज्ञानेन निवृत्तिवत् स्वाज्ञानप्रभवस्य संसारस्य स्वज्ञानेन निवृत्तिः नान्यथेति वदन्ति । स्वज्ञानं कीदृशमिति पुनस्त्वया पृष्टाः सन्तः स्वानुभूतं स्वज्ञानमुपदिशन्ति । तज्ज्ञानं कैवल्यसाधनं विद्धीत्यर्थः ।  
+एवं गुरूपदेशतः स्वाज्ञाननिवृत्तिद्वारा स्वज्ञानावाप्तिं प्रकटयति—
 </details>
 </details>
 
@@ -194,6 +217,11 @@ That being so, the next verse also becomes appropriate:
 अभिभवात् ज्ञानस्य। अर्जुनस्य ज्ञानित्वे सिद्धे भवेदेतत्। तत्रैव किं
 प्रमाणं इत्यत आह **मा त्वि**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Therefore, by supplication, by service, by respectful inquiry, the wise that see the truth will impart thee knowledge, do thou learn that from them.
+</details>
 </details>
 
 </div>
@@ -203,14 +231,28 @@ That being so, the next verse also becomes appropriate:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥4.34 4.35॥ तद्विद्धीति। यज्ज्ञात्वेति। तच्च ज्ञानं प्रणिपातेन भक्त्या परिप्रश्नेन ऊहापोहतर्कवितर्कादिभिः सेवया अभ्यासेन जानीहि। यतः एवंभूतस्य तव ज्ञानिनः निजा एव संवित्तिविशेषानुगृहीता इन्द्रियविशेषाः तत्त्वम् उप समीपे देक्ष्यन्ति प्रापयिष्यन्ति। तथाहि ते तत्त्वमेव दर्शयन्तीति तत्त्वदर्शिनः। उक्तं हि योग एव योगस्योपाध्यायः इति।  
-  
-ऋतंभरा तत्र प्रज्ञा +++(Y S I 48 )+++ इति च। अन्ये ज्ञानिनः पुरुषा इति व्याख्यायमाने भगवान् स्वयं यत् उपदिष्टवान् तदसत्यमित्युक्तं स्यात्। अथवा एवमभिधाने +++(S. अभिधानेन च)+++ प्रयोजनम् अन्येऽपि लोकाः प्रणिपातादिना ज्ञानिभ्यो ज्ञानं गृह्णीयुः न यथाकथंचित् इति समयप्रतिपादनम्। आत्मनि मयि मत्स्वरूपतां यति +++(S K प्राप्ते)+++ आत्मनि इति सामानाधिकरण्यम्। अथोशब्दः पादपूरणे। आत्मना ईश्वरस्य साम्ये कोऽपि विशेष उक्तः। असाम्ये विकल्पार्थानुपपत्तिः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 4.34 See Comment under 4.35
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तद्विद्धि प्रणिपातेन परिप्रश्नेन सेवया ।  
+उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः ॥ ३४ ॥
+
+तत् ज्ञानं तुभ्यं ज्ञानिनः  
+परमात्मसमापत्तिलक्षणनिरुत्तरफलप्राप्त्युपायभूतबोधयुक्ता  
+गुरव उपदेक्ष्यन्ति प्रतिपादयिष्यन्ति । किं शास्त्रमात्रज्ञाः । नेति आह  
+तत्त्वदर्शिनः यथाप्रतिपादितस्य प्रमार्थस्य स्वसंवेदनेन  
+द्रष्टारः । केन हेतुना उपदेक्ष्यन्ति । प्रणिपातेन  
+पादप्रणामपूर्वेण सर्वात्मना प्रह्वत्वेन, तथा परिप्रश्नेन  
+परितः समन्तात् सर्वसंशयच्छेदार्थ यः प्रश्नः पुन्ः पुनः  
+प्रार्थनापूर्वमनुयोगः, तेन, तथा सेवया आसन्नस्वसमर्पणात्  
+सर्वत्र
 </details>
 </details>
 
@@ -290,6 +332,16 @@ by estion; सेवया by service; उपदेक्ष्यन्ति w
 ज्ञानम् knowledge; ज्ञानिनः the wise; तत्त्वदर्शिनः those who have realised the Truth.Commentary Go to the teachers (those who are well versed in the scriptures dealing with Brahman or Brahmasrotris; and who are established in Brahman or Brahmanishthas). Prostrate yourself before them with profound humility and perfect devotion. Ask them estions; O venerable Guru What is the cause of bondage How can I get liberation What is the nature of ignorance What is the nature of knowledge What is the AntarangaSadhana (inward spiritual practice) for attaining Selfrealisation Serve the Guru wholeheartedly. A teacher who is versed in the scriptures (Sastras) but who has no direct Selfrealisaiton will not be able to help you in the attainment of the knowledge of the Self.
 He who has knowledge of the scriptures and who is also established in Brahman will be able to instruct thee in that knowledge and help thee in the attainment of Selfrealisation. Mere prostrations alone will not do.
 They may be tinged with hypocrisy. You must have perfect faith in your Guru and his teaching. You must serve him wholeheartedly with great devotion. Now hypocrisy is not possible.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Acquire that through prostration, inquiry and service. The wise who are knowers of the Truth will instruct you in wisdom.
+</details>
+
+<details><summary>Telang</summary>
+
+That you should learn by salutation, question, and service. The men of knowledge who perceive the truth will teach knowledge to you.
 </details>
 </details>
 

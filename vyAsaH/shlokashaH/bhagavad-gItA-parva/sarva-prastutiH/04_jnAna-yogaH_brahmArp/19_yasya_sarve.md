@@ -40,6 +40,11 @@ title = "19 यस्य सर्वे"
 
 4.19 In the case of an aspirant for release, all undertakings of actions in the form of obligatory, occasional and desiderative acts accomplished through the acisition of materials for their performance as also other works, are free from desire, i.e., are devoid of attachment to fruits. They are devoid of delusive identification. If the mind identifies the self with Prakrti and its Gunas, it is Sankalpa, i.e., 'delusive identification.' Genuine Karma Yoga is free from such identification. Such identification is overcome through contemplation on the real nature of the self as different from Prakrti. Those who know the truth call him a sage, who acts in this way and whose previous Karmas are thery burnt up by the fire of knowledge of the real nature of the self generated along with his actions. He is a true Karma Yogin. Thus that knowledge is involved in true Karma Yoga, is established. Sri Krsna elaborates this point again:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'He, whose all-acts are devoid of desire and delusion (saṅkalpa),—the wise say—is the enlightened man, whose works are burnt up in the fire of wisdom.'
+</details>
 </details>
 
 </div>
@@ -159,6 +164,7 @@ of wisdom. By way of pointing out this idea, the Lord says:
 पण्डितमाहुः। सम्यग्दर्शी हि पण्डित उच्यते नतु भ्रान्त इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १९</summary>
 
 यस्येति। कामाः स्वर्गादितृष्णाः, सङ्कल्पाः मम स्वर्गो भूयादित्यादयः। सङ्कल्पप्रभवत्वात् कामस्योक्तम्— तत्कारणैरिति। मम स्वर्गो भूयादित्यादौ सङ्कल्प्य पश्चात् स्वर्गे सकामः सज्जत इति सङ्कल्पप्रभवत्वं कामस्य बोध्यम्। मुधैव व्यर्थमेव। ननु कुतो मुधाऽनुष्ठानं कर्मणाम्? अत आह—प्रवृत्तेनेति। गृहस्थेनेति यावत्। निवृत्तेनेति। संन्यासिनेति यावत्। प्रवृत्तिमार्गस्थो विद्वान् लोकसङ्ग्रहार्थं, निवृत्तिमार्गस्थस्तु जीवनार्थं व्यर्थमेव कर्माणि करोतीत्यर्थः। न च कथं निवृत्तस्य सर्वकर्मानुष्ठानमिति वाच्यम् , यानि भिक्षाटनादीनि निवृत्तेनानुष्ठीयन्ते तान्येव सर्वकर्माणीति विवक्षितत्वात्। प्रवृत्तस्तु यज्ञादिनित्यनैमित्तिकसर्वकर्माणि करोत्येवेति बोध्यम्। आदिपदाद् अकर्मणि कर्मदर्शनसङ्ग्रहः। देहाद्याश्रयं कर्म आत्मा त्वकर्मैवेत्याकारकं ज्ञानमित्यर्थः। दग्धानीति नाशितानीत्यर्थः। एतेन कर्मणां तूलत्वरूपणं व्यज्यते । कर्माणीति। सञ्चितानीति भावः, प्रारब्धकर्मणो भोगैकावसानत्वात्। 
@@ -170,6 +176,26 @@ of wisdom. By way of pointing out this idea, the Lord says:
 ननु नास्माभिः क्रियमाणमेव कर्म ज्ञानाग्निना दह्यत इत्युक्तम्। किन्तु प्राचीनं पुण्यापुण्यलक्षणमेवेति चेत्? तर्हि कथं क्रियमा- णस्य कर्मणो ज्ञानाकारतोक्ता श्लोकेनानेन? ननु यः कामसङ्कल्पवर्जितसर्वसमारम्भः स ज्ञानाग्निदग्धकर्मेति वचनात् कर्मणो ज्ञानाकार- सिद्धिः, कामसङ्कल्पवर्जितसर्वसमारम्भत्वस्यैव ज्ञानत्वादिति चेत्, मैवम् ; कामसङ्कल्पवर्जितसर्वसमारम्भत्वं हि ज्ञानस्य लिङ्गं, न तु ज्ञानम् , आत्मयाथात्म्यानुसन्धानस्यैवेह ज्ञानत्वेन तवापि सम्मतत्वात्। कर्मान्तर्गतात्मयाथात्म्यानुसन्धानेन ज्ञानेनेति त्वया ऽप्युक्तत्वात्। तस्माद् यः आत्मयाथात्म्यं वेद , स कामसङ्कल्परहितानि कर्माणि करोति, यस्तु न वेद स कामसङ्कल्पसहितानि कर्माणि करोति। एवं कर्मकरणादपि ज्ञानिनो बन्धमाशङ्क्याह—ज्ञानाग्निदग्धकर्माणमिति। आत्मज्ञानिनं कर्माणि न लिम्पन्ति, कर्मगतलेपन- सामर्थ्यस्य ज्ञानेन नाशितत्वात्। कर्मणां लेपनसामर्थ्यं हि कामसङ्कल्पप्रयुक्तम्। यस्तु विद्वान् कामसङ्कल्पावेव विससर्ज कथं तं कर्माणि लिम्पेयुः? न कथमपि। ततश्च येषां कर्मणां ज्ञानवशान्निर्लेपकत्वं जातं, तेषां कथं ज्ञानाकारत्वं स्यात्। न हि स्वगुणाधायकं वस्तु स्वमेव भवति। अथ च सङ्कल्पशब्दस्य दर्शितोऽर्थस्तु अभिधानादिविरुद्ध इति सर्वविदितम् ॥१९॥
 
 [[२२७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He whose engagements are all devoid of desires and purposes, and whose actions have been burnt by the fire of wisdom, him the wise call a sage.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+एवं कर्मण्यकर्मदर्शनमकर्मणि कर्मदर्शनं च यः करोति शास्त्रत आचार्यतो युक्तितश्चानुभूतितश्च स एव मनुष्येष्वधिकृतः सर्वशास्त्रेषु बुद्धिमानात्मतत्त्वज्ञः स एव युक्तो योगी च स एव कृत्स्नकर्मकृत् सर्वेषां श्रौतानां स्मार्तानामितरेषां च पुण्यकर्मणां कर्ता च भवति । ‘यथा कृताय विजितायाधरेयाः संयन्त्येवमेनꣳसर्वं तदभिसमेति यत्किंच प्रजाः साधु कुर्वन्ति यस्तद्वेद यत्सवेद’ इति श्रवणात्सर्वाणि सर्वलोकैः कृतानि पुण्यकर्माण्यनेन कृतानि भवन्तीत्यर्थः । यद्वा किं कर्म किमकर्मेति श्लोकव्याख्यानपुच्छमत्र लिख्यते । अशुभात्संसारान्मोक्ष्यसे । कर्माकर्मणोस्तत्त्वं सम्यक् ज्ञात्वा मुक्तो भविष्यसीत्यर्थः । ऽयथा पुष्करपलाश आपो न श्लिष्यन्तेऽ इत्येतच्छ्रुत्युक्तरीत्या कर्मण्यकर्मत्वदर्शनेन शरीरयात्रोपयुक्तानि ज्ञानसमकालानि सर्वाणि कर्माणि यो विश्लेषयति स एव पण्डित इत्याह—
+
+यस्येति । समारम्भाः सम्यग्देहेन्द्रियादिभिरेवारभ्यन्ते क्रियन्त इति समारम्भाः प्राणत्राणोपयोगिनो देहेन्द्रियव्यापाराः सर्वे यस्य ब्रह्मविदः कामसंकल्पवर्जिताः । कामोऽनेन भवितव्यमितीच्छावेगः । संकल्पस्तद्धेतुः सम्यक्त्वबुद्धिस्ताभ्यां वर्जिताः क्षुदादिवत्तात्कालिका भवन्ति तं ज्ञानाग्निदग्धकर्माणं कूटस्थासङ्गचिद्रूप एवाहं नतु कर्ता भोक्ता श्रोता द्रष्टा वक्तेत्यात्मन्येवात्मभावापत्त्या देहतद्धर्मतत्कर्मसुखस्यासङ्गत्वदर्शनं तदेवाग्निस्तेन दग्धानि निर्मूलितानि सर्वाणि विहिताविहितादिरूपाणि कर्माण्यौपाधिकानि यस्य तमेव जीवन्मुक्तं महापुरुषं बुधाः शास्त्रज्ञाः पण्डितं प्राहुः । पण्डा कल्याणी सर्वत्र ब्रह्ममात्रावगाहिन्यखण्डात्मिका वृत्तिरस्य संजातेति पण्डितस्तमेव पण्डितं वदन्ति नान्यमित्यर्थः । अत्र कामजिता इत्यनेन ऽयद्यद्धि कुरुते जन्तुस्तत्तत्कामस्य चेष्टितम्ऽ इति न्यायात्कर्मसु प्रवृत्तेः कारणं कामस्तत्कारणं संकल्प एवारम्भाणां तद्विवर्जितत्वे स्वार्थं परार्थं वा विदुषः प्रवृत्तिरनुपपन्ना सती शरीरयात्रामात्रावशिष्टा, सापि तात्कालिकी, तत्रापि कामाद्यभावाद्वेगवर्जिता ज्ञानाग्निआनिर्दग्धा च भवतीति सूचितं भवति ।  
+सर्वं ब्रह्मैव पश्यतो विदुषः स्वार्था परार्था वा प्रवृत्तिर्न संभवति कचिद्वासनया आहारादौ कर्मणि प्रवृत्तोऽपि स्वयमकर्मैव भवतीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यस्येति । यस्य कर्मादावकर्मादिदर्शिनो ब्रह्मात्मनिष्ठस्य यावन्ति कर्माणि समारभ्यन्त इति समारम्भाः सर्वे देहेन्द्रियसंधातचेष्टारूपाः, काम्यन्त इति कामाः विषयाभिलाषाः संकल्पप्रभवाः तद्धेतवः संकल्पाश्च, तैर्वर्जिताः कामसंकल्पवर्जिताः निष्फलचेष्टामात्रपर्यवसाना भवन्ति ; इत्थंभूतस्य योगिनः प्रवृत्तिनिवृत्ती लोकसंग्रहार्थं देहधारणामात्रार्थं वा भवतः । नन्वेवं स्वेच्छाऽऽचारमपण्डितं पण्डिता मन्येरन्निति तत्राह—पण्डितमिति । कर्मादावकर्मादिदर्शनं ज्ञानं तदेवाग्निः तेन ज्ञानाग्निना दग्धानि निर्मूलपदवीं गमितानि शुभाशुभलक्षणकर्माणि यस्य तं ज्ञानाग्निदग्धकर्माणं तं ब्रह्मात्मनिष्ठं बुधाः ब्रह्मविदः पण्डितमाहुः परमार्थात्मदर्शित्वात् । न चैवंभावविकलानामध्यात्मनिष्ठाबहिर्मुखत्वे ऽपि इतरशास्त्रप्रवीणानामपि पण्डितत्वप्रसिद्धेरयमपि तत्तुल्यस्तदवरो वा भवेदिति वाच्यम् । तेषां परमार्थतत्त्वबहिष्कृतत्वेन पण्डिताभासत्वात् यथोक्तपण्डितत्वं न ते प्राप्तुमर्हन्ति । किं नाम पण्डितत्वं विधिनिषेधशास्त्रानुसारित्वमुत वा बालोन्मत्तपिशाचवत् स्वेच्छाऽनुचरत्वम् ? नाद्यः, देहात्मभावारूढमज्ञमाश्रित्य खलु विधिनिषेधशास्त्रं प्रवृत्तम् । तद्विपरीतस्य कर्मादावकर्मादिदर्शनसूर्यकिरणकबलितदेहादि-  
+गतात्मत्वात्मीयत्वाभिमानतदाश्रितविधिनिषेधशास्त्रप्रवृत्तिनिवृत्तिध्वान्तत्वात् न विधिनिषेधबोधकशास्त्रानुसारित्वं पण्डितत्वम् । न द्वितीयः, बालोन्मत्तपिशाचवत्स्वेच्छाचरणस्यापीच्छापूर्वकत्वात् सर्वेच्छोपमर्दकब्रह्मात्मभाव स्wइत्छ्तोआरूढस्य स्वव्यतिरेकेणेच्छाया असंभवत् न स्वेच्छाऽऽचारवत्त्वं पण्डितत्वम् । किं तु प्रत्यगभिन्नब्रह्मस्वरूपेणावस्थानमेव पण्डितत्वमिति फलितो ऽर्थः ।  
+एवं कर्मादावकर्मादिदर्शिना ब्रह्मात्मनिष्ठेन पूर्ववासनातो लोकसंग्रहार्थं यत्कर्म कृतं तत्कथमकर्मतापदमर्हतीति तत्राह--
 </details>
 </details>
 
@@ -192,6 +218,11 @@ of wisdom. By way of pointing out this idea, the Lord says:
 व्याख्यानमसदिति भावेनाह **उक्ते**ति। परमेश्वरस्यैव कर्तृत्वं ज्ञात्वा
 स्वस्य स्वातन्त्र्येण कर्माभावज्ञानमेव ज्ञानाग्निदग्धकर्मत्वमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Him whose activities are all begun without desire and without a definite purpose, him who has his Karma burnt up by the fire of knowledge, the wise declare him a Sage.
+</details>
 </details>
 
 </div>
@@ -207,6 +238,25 @@ of wisdom. By way of pointing out this idea, the Lord says:
 <details><summary>शङ्करनारायणः</summary>
 
 4.19 Yasya etc. The actions, performed without intention for the desirable objects, - i.e., the fruits desired for - are burnt up by putting them into the fire of wisdom, the nature of which has been earlier described , and also is to be described in the seel.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यस्य सर्वे समारम्भाः कामसंकल्पवर्जिताः ।  
+ज्ञानाग्निदग्धकर्माणं तमाहुः पण्डितं बुधाः ॥ १९ ॥
+
+काम्यन्ते इति कामाः कर्मफलत्वेन प्रार्थ्यमानास्ते ते  
+भोगास्तेषु संकल्प इच्छा तेन रहिताः सर्वे समस्ता  
+दृष्टानुश्रविकविषयनिष्ठाः समारम्भाः कर्मप्रवृत्तयो यस्य तं  
+यथोदितं यथोक्तात्मतत्त्वज्ञानरूपेण
+
+प्. १०१) अनलेन दग्धकर्माणं दग्धानि  
+संसारांकुरप्रसवसामर्थ्यहरणात् भस्मीकृतानि बीजानि येन तं  
+तादृशं पण्डितं विद्वांसम् आहुः परमार्थविदः, यतः  
+सर्वात्मना कृतकृत्यत्वपर्यवसायिनी विद्वत्ता, सा च यथोक्तज्ञानवत्  
+एव संभवति ॥ १९ ॥  
+एवं कर्मण्येव अकर्म विद्वान् पश्यतीति व्याख्यातम् । तदेव  
+विशिनष्टि यतः
 </details>
 </details>
 
@@ -288,6 +338,16 @@ purposes and whose actions have been burnt by the fire of knowledge, him the wis
 
 4.19 यस्य whose; सर्वे all; समारम्भाः undertakings; कामसङ्कल्पवर्जिताः
 devoid of desires and purposes; ज्ञानाग्निदग्धकर्माणम् whose actions have been burnt by the fire of knowledge; तम् him; आहुः call; पण्डितम् a sage; बुधाः the wise.Commentary A sage performs actions only with a view to set an example to the masses. Though he works; he does nothing as he has no selfish interests; as his actions are burnt by the fire of wisdom which consists in the realisaion of inaction in action; through the knowledge of the Self or BrahmaJnana. BrahmaJnana is a mighty spiritual fire which consumes the results of all kinds of actions (Karmas); good and bad; and makes the enlightened sage ite free from the bonds of action. The sage who leads a life of perfect renunciation does only what is reired for the bare existence of his body. (Cf.III.19IV.10IV.37).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+He whose actions are all free from the hankering for desires, whose actions have been burnt by the fire of knowledge, him the wise call a sage.
+</details>
+
+<details><summary>Telang</summary>
+
+The wise call him learned, whose acts are all free from desires and fancies, and whose actions are burnt down by the fire of knowledge.
 </details>
 </details>
 

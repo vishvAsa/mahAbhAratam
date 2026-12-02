@@ -31,6 +31,11 @@ title_full = "118 युधिष्ठिरका विभिन्न ती
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "The magnanimous monarch pursued his journey, and at different spots on the shore of the sea visited the various bathing places, all sacred and pleasant and frequented by men of the sacerdotal caste.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छन् स तीर्थानि महानुभावः  
@@ -59,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And O son of Parikshit! He in proper form took his bath in them together with his younger brothers and then went to an excellent river, the holiest of all. There also the magnanimous king, took his plunge, and offered libations to his forefathers and the gods, and distributed riches to the leaders of the twice-born class.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then he went to the Godavari, a river that falls directly into the sea. There he was freed from his sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापि चाप्लुत्य महानुभावः  
@@ -112,6 +127,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he reached the sea in the Dravida land, and visited the holy spot passing under Agastya's name, which was exceedingly sacred and exceptionally pure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +169,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the valiant king visited the feminine sacred spots. Here he listened to the story of that well-known feat which was achieved by Arjuna, chief of all wielders of the bow, and which was beyond the power of human beings to perform. And here he was praised by the highest members of the saintly class, and the son of Pandu experienced the greatest delight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रार्जुनस्याग्र्यधनुर्धरस्य  
@@ -177,6 +202,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O protector of the earth! the ruler of the world, accompanied by Krishnâ bathed in those holy spots, and speaking of Arjuna's valour in laudatory terms delightfully spent his time in the place. Then he gave away thousands of cows at those holy spots on the coast of the sea;
+
+and with his brothers narrated well pleased how Arjuna had made a gift of kine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सहस्राणि गवां प्रदाय  
@@ -200,6 +232,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 अम्बुधरोत्तमस्य समुद्रस्य ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तीर्थेषु तेष्वम्बुधरोत्तमस्य इत्यत्र अम्बुधरोत्तमस्य समुद्राम्बुधारिषु उत्तमस्य सकलसमुद्राम्बुपानकर्तुरित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -211,6 +248,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he, O king! visited one by one those holy places on the coast of the sea and many other sacred spots, and thus fulfilled his heart's desire, till he came to the holiest of all known by the name of Suparaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +278,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then having crossed a certain tract on the coast of the sea, he reached a forest celebrated on earth. There the deities had practised asceticism in former days, and likewise virtuous rulers of men had performed sacrificial rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रोदधेः कंचिदतीत्य देशं  
@@ -254,6 +301,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 तत्रोदधेः कञ्चिदतीत्य देशं ख्यातं पृथिव्यां वनमाससाद।  
 तप्तं सुरैरत्र तपः पुरस्तादिष्टं तथा पुण्यपरैर्नरेन्द्रैः॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यो दन्तकूप इत्यत्र दन्तकूपे दन्ताभ्यां वराहदंष्ट्राभ्यां कूपः तुङ्गभद्रोत्पत्तिस्थानरूपः यत्र तस्मिन् दक्षिणदेशे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -265,6 +317,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There he, possessed of long and lusty arms, beheld the celebrated altar of Richika's son, who was the foremost of all wielders of the bow. And the altar was girt round by hosts of ascetics, and was fit to be worshipped by persons of a virtuous life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +355,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the king beheld the holy and delightful shrines of all the gods and of the Vasus, and of the hosts of wind and of the two celestial physicians and of Yama, son of the sun and of the lord of riches, and of Indra, and of Vishnu, and of the lord Creator and of Siva, and of the moon, and of the author of day, and of the lord of waters, and of the host of Sadhyas, and of Brahma, and of the forefathers, and of Rudra together with all his followers, and of the goddess of learning, and of the host of Siddhas, and of many immortal holy gods besides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वसूनां वसुधाधिपः स  
@@ -329,6 +391,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in those shrines the king observed various fasts, and gave away large quantities of gems. He plunged his body in all the holy spots, and then came again to Surparaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +461,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he by the same landing-place of the sea again proceeded with his uterine brothers and came over to the holy spot Prabhasa, whereof fame hath been spread by mighty Brahmanas throughout the world. There he, possessed of a pair of large red eyes, washed himself with all his younger brothers, and offered libations to the forefathers and the celestial hosts; and so did Krishna and all those Brahmanas together with Lomasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राभिषिक्तः पृथुलोहिताक्षः  
@@ -417,6 +489,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For twelve days he subsisted upon air and water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +542,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he performed ablutions for days and nights and surrounded himself with fires kindled on all sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,6 +601,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus that greatest of all virtuous men engaged himself in asceticism. While he was acting thus, information reached both Valarama and Krishna that the king was practising penances of a most austere form and these two leaders of the entire Vrishni tribe accompanied with troops came to Yudhishthira of Ajamidha's race. And when the Vrishnis beheld that the sons of Pandu lay down on the ground, their bodies besmeared all over with dirt and when they beheld the daughter of Drupada in a sad state, their grief was great and they could not refrain from breaking out in loud lamentations. Then the king, whose courage was such that misfortune never could cast him down, cordially met Rama and Krishna and Samva, Krishna's son, and the grand-son of Sini and other Vrishnis, and paid honour to them in a suitable form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चापि सर्वान् प्रतिपूज्य पार्थां-  
@@ -543,6 +630,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they also in return paid honour to all the sons of Pritha, and were similarly honoured by Pandu's sons.
+
+And they seated themselves round about Yudhishthira, as round Indra, O king! are seated the celestial hosts. And highly pleased, he recounted to them all the machinations of his adversaries, and how also he had resided in the forest, and how Arjuna had gone to Indra's abode in order to learn the science of arms--all this he related with a gladdened heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां स सर्वं चरितं परेषां  
@@ -566,6 +660,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they were happy to learn all this news from him; but when they saw the Pandavas so exceedingly lean, the majestic and magnanimous Vrishnis could not forbear shedding tears, which spontaneously gushed from their eyes on account of the agony they felt."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

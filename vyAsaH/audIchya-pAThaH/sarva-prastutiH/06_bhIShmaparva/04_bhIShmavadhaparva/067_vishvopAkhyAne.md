@@ -59,6 +59,13 @@ _दुर्योधनने पूछा—_ पितामह! वास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana said, 'In all the worlds Vasudeva is spoken of as the Supreme Being. I desire, O Grandsire, to know his origin and glory."
+
+"Bhishma said, 'Vasudeva is the Supreme Being. He is the God of all Gods. None superior to him of eyes like lotus-petals is to be seen, O bull of Bharata's race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवो महद् भूतं सर्वदैवतदैवतम्।  
@@ -79,6 +86,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Markandeya speaketh of Govinda as the Most Wonderful and the Most high, as the All-being, as the All-soul, as the Highest soul, and as the Supreme male Being.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +120,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Water, Air, and Fire,--these three were created by Him. That Divine Master and Lord of all the worlds created this Earth. That Supreme Being of illustrious soul laid himself down on the waters. And that Divine Being made up of all kinds of energy slept thereon in Yoga. From his mouth He created Fire, and from his breath, the Wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सृष्ट्‌वा पृथिवीं देवीं सर्वलोकेश्वरः प्रभुः ॥ ४ ॥  
@@ -136,6 +153,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of unfading glory, He created from his mouth Speech and the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +204,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was thus that he created first the Worlds and also the gods along with the diverse classes of Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष धर्मश्च धर्मज्ञो वरदः सर्वकामदः।  
@@ -222,6 +249,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he created decay and death also of all creatures, as well as birth and growth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषींश्चैव हि गोविन्दस्तपश्चैवाभ्यकल्पयत् ।  
@@ -241,6 +273,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is Righteousness and of righteous soul. He is the giver of boons and the giver of all (our) wishes. He is the Actor and Action, and He is himself the Divine Master. He first made the Past, the Present, and the Future; He is the Creator of the Universe. He is of illustrious soul; He is the Master possessed of unfading glory. He created Sankarshana, the First-born of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +319,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He created the divine Sesha who is known as Ananta and who upholdeth all creatures and the Earth with her mountains. Of Supreme Energy, He it is whom the regenerate ones know by Yoga meditation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषं चाकल्पयद् देवमनन्तं विश्वरूपिणम्।  
@@ -303,6 +345,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sprung from the secretions of his ear, the great Asura known by the name of Madhu, fierce and of fierce deeds and entertaining a fierce intent and about to destroy Brahman, was slain by that Supreme Being.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +388,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O sire, in consequence of Madhu's slaughter, the gods, the Danavas, and human beings, and Rishis, call Janardana the slayer of Madhu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तात वधादेव देवदानवमानवाः।  
@@ -360,6 +412,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is the great Boar. He is the great Lion, and He is the Three-stepped Lord. He is the Mother and the Father of all living creatures. There never was, nor will be, any superior to Him of eyes like lotus-petals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +438,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From His mouth He created the Brahmanas: and from His two arms the Kshatriyas, and from His thighs, O king, He created the Vaisyas, and from His feet He created the Sudras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +471,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One waiting dutifully on Him, observant of vows with ascetic austerities on days of the full-moon and the new-moon, is sure to obtain the Divine Kesava, that refuge of all embodied creatures that essence of Brahma and of Yoga. Kesava is the higher Energy, the Grandsire of all the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +508,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Him, O king, the sages call Hrishikesa (the lord of the senses).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशवः परमं तेजः सर्वलोकपितामहः।  
@@ -467,6 +539,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Him also should all know as the Preceptor, the Father, and the Master. Inexhaustible regions (of blessedness) are won by him with whom Krishna is gratified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेनं विजानीहि आचार्यं पितरं गुरुम्।  
@@ -486,6 +563,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He also who, in a place of fear, seeketh the protection of Kesava, and he who frequently readeth this description, becometh happy and endued with every prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +589,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those men who attain to Krishna are never beguiled, Janardana always saveth those that are sunk in great terrors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च कृष्णं प्रपद्यन्ते ते न मुह्यन्ति मानवाः।  
@@ -527,6 +614,15 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowing this truly, O Bharata, Yudhishthira, with his whole soul, O king, hath sought the shelter of the highly blessed Kesava, the Lord of Yoga, and the Lord of the Earth." [^g6_6_67_2_n1] [^g6_6_67_2_n2]
+
+[^g6_6_67_2_n1]: The Bengal reading is Sa vai devas. The Bombay reading is Purvadevas.
+
+[^g6_6_67_2_n2]: The Three-stepped Lord, Vishnu became vamana or the dwarf for robbing the Asura Vali of his dominions. Disguised in that shape he asked of Vali three steps of land. Vali, smiling at the littleness of what was asked, gave it. But when the dwarf expanded his form and covered the heavens and the earth with only two steps of his, no space could be found for the third step. Vali was forthwith seized and bound as a promise-breaker, and sent to reside in the nether regions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

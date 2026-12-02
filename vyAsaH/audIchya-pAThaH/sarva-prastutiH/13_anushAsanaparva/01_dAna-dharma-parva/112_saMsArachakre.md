@@ -29,6 +29,11 @@ title_full = "112 पापसे छूटनेके उपाय तथा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Thou hast told me, O regenerate one, what the end is of unrighteousness or sin. I desire now to hear, O foremost of speakers, of what the end is of Righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मस्य गतिर्ब्रह्मन् कथिता मे त्वयानघ।  
@@ -79,6 +84,13 @@ _युधिष्ठिरने पूछा—_ ब्रह्मन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having committed diverse acts of sin, by what acts of people succeed in attaining to an auspicious end in this world? By what acts also do people attain to an auspicious end in heaven?'
+
+"Vrihaspati said, 'By committing sinful acts with perverted mind, one yields to the sway of unrighteousness and as a consequence goeth to hell.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा पापानि कर्माणि अधर्मवशमागतः।  
@@ -118,6 +130,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That man who, having perpetrated sinful acts through stupefaction of mind, feels the pangs of repentance and sets his heart on contemplation (of the deity), has not to endure the consequences of his sins. One becomes freed from one's sins in proportion as one repents for them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +177,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If one having committed a sin, O king, proclaims it in the presence of Brahmanas conversant with duties, one becomes quickly cleansed from the obloquy arising from one's sin. Accordingly as one becomes cleansed therefrom fully or otherwise, like a snake freed from his diseased slough.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथा नरः सम्यगधर्ममनुभाषते।  
@@ -187,6 +209,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By making, with a concentrated mind, gifts of diverse kinds unto a Brahmana, and concentrating the mind (on the deity), one attains to an auspicious end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्त्वा विप्रस्य दानानि विविधानि समाहितः।  
@@ -212,6 +239,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall now tell thee what those gifts are, O Yudhisthira, by making which a person, even if guilty of having committed sinful acts, may become endued with merit. Of all kinds of gifts, that of food is regarded as the best.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +298,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One desirous of attaining to merit should, with a sincere heart, make gifts of food. Food is the life-breath of men. From it all creatures are born. All the worlds of living creatures are established upon food. Hence food is applauded. The deities, Rishis, Pitris, and men, all praise food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणा ह्यन्नं मनुष्याणां तस्माज्जन्तुश्च जायते।  
@@ -285,6 +322,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Rantideva, in days of old, proceeded to Heaven by making gifts of food.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +367,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Food that is good and that has been acquired lawfully, should be given, with a cheerful heart, unto such Brahmanas as are possessed of Vedic lore.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +459,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That man has never to take birth in an intermediate order, whose food, given with a cheerful heart is taken by a thousand Brahmanas. A person, O chief of men, by feeding ten thousand Brahmanas, becomes cleansed of the piety and devoted to Yoga practices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्त्वा वृत्तिकरीं भूमिं पातकेनापि मुच्यते।  
@@ -433,6 +485,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A Brahmana conversant with the Vedas, by giving away food acquired by him as alms, unto a Brahmana devoted to the study of the Vedas, succeeds in attaining to happiness here.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +515,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Kshatriya who, without taking anything that belongs to a Brahmana, protects his subjects lawfully, and makes gifts of food, obtained by the exercise of his strength, unto Brahmanas foremost in Vedic knowledge, with concentrated heart, succeeds by such conduct, O thou of righteous soul, in cleansing himself, O son of Pandu, of all his sinful acts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंसन् ब्राह्मणस्वानि न्यायेन परिपाल्य च।  
@@ -480,6 +542,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Vaisya who divides the produce of his fields into six equal shares and makes a gift of one of those shares unto Brahmanas, succeeds by such conduct in cleansing himself from every sin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षड्भागपरिशुद्धं च कृषेर्भागमुपार्जितम् ।  
@@ -499,6 +566,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Sudra who, earning food by hard labour and at the risk of life itself, makes a gift of it to Brahmanas, becomes cleansed from every sin. That man who, by putting forth his physical strength, earns food without doing any act of injury to any creature, and makes gift of it unto Brahmanas succeeds in avoiding all calamities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +597,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A person by cheerfully making gifts of food acquired by lawful means unto Brahmanas pre-eminent for Vedic lore, becomes cleansed of all his sins. By treading in the path of the righteous one becomes freed from all sins. A person by making gifts of such food as is productive of great energy, becomes himself possessed of great energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +649,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The path made by charitable persons is always trod by those that are endued with wisdom. They that make gifts of food are regarded as givers of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नमूर्जस्करं लोके दत्त्वोर्जस्वी भवेन्नरः।  
@@ -598,6 +680,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The merit they acquire by such gifts is eternal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानवद्‌भिः कृतः पन्था येन यान्ति मनीषिणः।  
@@ -617,6 +704,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hence, a person should, under all circumstances, seek to earn food by lawful means, and having earned to make always gifts of it unto deserving men. Food is the great refuge of the world of living creatures. By making gifts of food, one has never to go to hell. Hence, one should always make gifts of food, having earned it by lawful means. The householder should always seek to eat after having made a gift of food unto a Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -658,6 +750,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Every man should make the day fruitful by making gifts of food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतेद् ब्राह्मणपूर्वं हि भोक्तुमन्नं गृही सदा।  
@@ -679,6 +776,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A person by feeding, O king, a thousand Brahmanas all of whom are conversant with duties and the scriptures and the sacred histories, has not to go to Hell and to return to this world for undergoing rebirths. Endued with the fruition of every wish, he enjoys great felicity hereafter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -702,6 +804,13 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of such merit, he sports in happiness, freed from every anxiety, possessed of beauty of form and great fame and endued with wealth.
+
+I have thus told thee all about the high merit of gifts of food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं खलु समायुक्तो रमते विगतज्वरः।  
@@ -721,6 +830,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this is the root of all righteousness and merit, as also of all gifts, O Bharata!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

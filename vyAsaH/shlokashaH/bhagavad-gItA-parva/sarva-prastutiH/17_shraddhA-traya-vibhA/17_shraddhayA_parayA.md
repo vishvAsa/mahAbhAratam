@@ -40,6 +40,11 @@ title = "17 श्रद्धया परया"
 
 17.17 The threefold austerity practised with supreme faith through the body, speech and mind by men who have no thoughts of any reward and who are devoted, viz., are imbued with the thought that it is the worship of the Supreme Person, they call such austerity as Sattvika.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The threefold Austerity, done by men in fervid faith, exempt from hope of fruit, and devoutly, is Sātvikam, they say.'
+</details>
 </details>
 
 </div>
@@ -108,11 +113,28 @@ sattvikam, born of sattva.
 परिचक्षते शिष्टाः।
 </details>
 
+
 <details><summary>रामरायः - १७</summary>
 
 श्रद्धयेति। नरैः परया श्रद्धया तप्तं तत् तपस्त्रिविधं भवति। अफलाकाङ्क्षिभिर्युक्तैस्तप्तं तपः सात्त्विकं परिचक्षते। यथोक्तं पूर्वोक्तम्। कथमिति। पुनः कथं त्रिविधं भवतीति शङ्कायामुच्यते— अधिष्ठानमिति। वाङ्मनोदेहनिर्वर्त्यमित्यर्थः। तपोऽनुष्ठातारोऽत्र नराः, न तु केवलमनुष्या इत्याह— अनुष्ठातृभिरिति। समाहितैः समाहितचित्तैः। फलाभिसन्धिरहितं योगयुक्तं तपः सात्त्विकमित्यर्थः ॥१७॥
 
 [[८३४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+This threefold austerity, practised by devoutfootnote{Balanced in mind: unaffected in success and failure—A.} men with utmost faith, desiring no fruit, they call Sâttvic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+श्रद्धयेति । युक्तैरेकाग्रचित्तैः परमेश्वरभक्तियुक्तैरत एवाफलाकाङ्क्षिभिर्नरैः परया श्रद्धया तप्तं तत्रिप्रकारकं तपः सात्त्विकं सत्त्वगुणसंभावितातिश्रद्धया निष्पादितत्वात्सात्त्विकमिति परिचक्षते । कथयन्तीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+श्रद्धयेति । अफलाकाङ्क्षिभिः फलाकाङ्क्षारहितैः फलसङ्गतो नरकं भवतीति ये मन्यन्ते तैः सत्त्वप्रकृतिभिः नरैः परया श्रद्धया युक्तैः यत्तपः कायिकवाचिकमानसभेदेन त्रिविधं तप्तं तत्तपः सत्त्वनिर्वृत्तत्वात् सात्त्विकमिति परिचक्षते शिष्टाः कथयन्तीत्यर्थः ।  
+सात्त्विकतपोलक्षणमुक्त्वा राजसतपोलक्षणमाह—
 </details>
 </details>
 
@@ -129,6 +151,11 @@ sattvikam, born of sattva.
 <details><summary>जयतीर्थः</summary>
 
 ॥17.17॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Such three-fold Tapas practised with intense faith by men not desiring the fruits and constant in Yoga, they declare to be Sâtvika.
 </details>
 </details>
 
@@ -219,6 +246,16 @@ by men who are maters of Yoga and have no desire for its fruits-they call it to 
 austerity; तत् that; त्रिविधम् threefold; नरैः by men; अफलाकाङ्क्षिभिः
 desiring no fruit; युक्तैः steadfast; सात्त्विकम् Sattvic; परिचक्षते
 (they) declare.Commentary Trividham Threefold -- physical; vocal and mental.Yuktaih Steadfast Balanced in mind; unaffected in success and failure.Sraddhaya With faith With belief in the existence of God; in the words of the preceptor; in the teachings of the scriptures and in ones own Self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This threefold austerity practised with great faith by men who desire no fruit and are steadfast, is said to be Sāttvika.
+</details>
+
+<details><summary>Telang</summary>
+
+This threefold penance, practised with perfect faith, by men who do not wish for the fruit, and who are possessed of devotion is called good.
 </details>
 </details>
 

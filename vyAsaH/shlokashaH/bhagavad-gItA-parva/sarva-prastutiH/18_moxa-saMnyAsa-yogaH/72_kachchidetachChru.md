@@ -40,6 +40,11 @@ title = "72 कच्चिदेतच्छ्रुतम् पार्थ"
 
 18.72 O Arjuna, have you heard attentively all that I have taught; Has your delusion caused by ignorance, been dispelled - that ignorance deluded by which you said, 'I shall not fight';
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Has this been heard by thee, Pārtha! with one-pointed mind? Has thy ignorance-bred folly, Dhanañjaya! vanished?
+</details>
 </details>
 
 </div>
@@ -131,11 +136,29 @@ Scripture, and on My part, the effort of being a teacher;
 तव धनञ्जय; यदि स्यात्पुनरुपदेशं करिष्यामीत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - ७२</summary>
 
 कच्चिदिति। शास्त्रार्थस्य ग्रहणाग्रहणे ज्ञानाज्ञाने तयोर्विवेकः, तस्य बोद्धुमिच्छा बुभुत्सा तया। शास्त्रार्थो मदुक्तः शिष्येणार्जुनेन ज्ञातो वा, उताज्ञात इतीममंशं विविच्य ज्ञातुं पृच्छति कृष्ण इत्यर्थः। किं तत्फलम्? अत आह—तदिति। तदग्रहणे शास्त्रार्थस्याग्रहणे, शिष्यस्येति शेषः। ज्ञाते सति मदुक्तमर्थं शिष्योऽयं नावैदिति ज्ञाने सतीत्यर्थः। उपायान्तरेण शास्त्रार्थं ग्राहयिष्याम्यर्जुनेनेति प्रष्टुः कृष्णस्याशयः। अनेन चाचार्यधर्मः शिक्षितो भवतीत्याह—यत्नान्तरमिति। यद्येकेनोपायेनोक्तेन शिष्यः कृतार्थो न भवति, तर्ह्युपाया- न्तरेणापि शिष्यः कृतार्थीकर्तव्यः आचार्येणेत्यर्थः। हे पार्थ ! त्वयैकाग्रेण चेतसा एतत् श्रुतं कच्चित्? हे धनञ्जय ! तेऽज्ञानसम्मोहः प्रणष्टः कच्चित्? श्रोत्रेन्द्रियसत्त्वादर्जुनस्य श्रुतमिति प्रश्नोऽनर्थकः, अत आह—श्रवणेनावधारितमिति। मदुक्तं सर्वं श्रुत्वा स्वकर्तव्यार्थं निश्चितवान् किमित्यर्थः। एकाग्रेण चेतसा सावधानमनसेत्यर्थः। तदेवाह—अप्रमादत इति। प्रमादोऽनवधानता, तदभावोऽप्रमादः, ततोऽप्रमादतः। अज्ञानात् सम्मोहोऽज्ञानसम्मोहः, पञ्चमीति योगविभागात् समासः; यद्वा शाकपार्थिवादित्वादुत्तरपदलोपसमासः। इदमेवाह—अज्ञाननिमित्तः सम्मोहोऽज्ञानसम्मोह इति। अज्ञानं निमित्तं कारणं यस्य सोऽज्ञाननिमित्तः। अविविक्तभावो विविक्तं विवेकः, स यस्य नास्ति सोऽविविक्तः, तस्य भावोऽविविक्तभावः अविवेकित्वम्। अविवेकस्वभाव इति यावत्। अयं चाविवेकः कार्याकार्यविषयः, आत्मानात्मविषयो वा; उभयविधस्याप्यविवेकस्यात्मनिष्ठस्यार्जुनेनादौ दर्शितत्वात्। ‘पापमेवाश्रयेदस्मान् हत्वैतानाततायिनः’ इति। यदर्थ इति। यदज्ञानसम्मोहनिवृत्त्यर्थ इत्यर्थः। ते तुभ्यमिति। तदर्थ\[त्वदर्थ\]मित्यर्थः। त्वां शोचयितुं प्रवृत्त इति यावत्। ते तवेति वा भाष्यपाठः। त्वद्बुद्धिगत इत्यर्थः। धनञ्जयेति। धनञ्जयस्य तव मदुपदेशेन मोहजयः सुकर एवेति भावः ॥७२॥
 
 [[१०१४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Has it been heard by thee, O Pârtha, with an attentive mind? Has the delusion of ignorance been destroyed, O Dhanañjaya?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कच्चिदिति । हे पार्थ, तत्त्वजिज्ञासुना त्वया एतन्मयोपदिष्टमात्मतत्त्वप्रकाशकवाक्यजातमेकाग्रेण सावधानेन चेतसा श्रुतं कच्चित्, किं मयोक्तं सर्वै सावधानेन गृहीतं न गृहीतं वा वक्तव्यमित्यर्थः । एवमुपदेशं पृष्ट्वा तत्कार्यं पृच्छति-कच्चिदिति । ते तवाज्ञानसंमोहः अज्ञानमात्मतत्त्वावरकं तिमिरवदावरणलक्षणं तन्निमित्तकः संमोहो विपरीतग्रहः नष्टो नाशं गतः कच्चित् । मयोक्तवचनजन्यज्ञानेन तव बुद्धिभ्रमो नष्टः किं नवेत्यर्थः ।  
+एवं पृष्टवन्तं भगवन्तं प्रति कार्यकथनेन कारणसिद्धिरुक्तप्रायेति मत्वा भगवदुपदेशजन्यज्ञानफलं वक्तुमर्जुन उवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कच्चिदिति । हे पार्थ ! त्वयैकाग्रेण चेतसा मयोक्तं श्रुतं कच्चिच्छ्रवणेनावधारितं किम्, किं वा प्रमादतो नावधारितम् । तव शास्त्रश्रवणायासो ममोपदेष्टृवायासाश्च यदर्थो ऽयं प्रवृत्तः सो ऽयमज्ञानसंमोहः प्रनष्टः कच्चित् हे धनंजय ! अविवेकस्वभावो नाशं गतः किमिति प्रश्नार्थः ।  
+भगवदुपदेशतः स्वात्मनः कृतार्थतां ख्यापयन्नर्जुन उवाच —
 </details>
 </details>
 
@@ -152,6 +175,11 @@ Scripture, and on My part, the effort of being a teacher;
 <details><summary>जयतीर्थः</summary>
 
 ॥18.72॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Has this been heard, O Partha, by thee with mind concentrated? Has thy great delusion caused by Nescience been destroyed, O Dhananjaya.
 </details>
 </details>
 
@@ -245,6 +273,19 @@ Scripture, and on My part, the effort of being a teacher;
 whether; अज्ञानसंमोहः the delusion of ignorance; प्रनष्टः has been destroyed; ते thy; धनञ्जय O Dhananjaya.Commentary It is the duty of the spiritual teacher or preceptor to make the aspirant understand the teaching of the scripture and to enable him to attain the goal of life
 (Moksha). If the student has not grasped the subject he will have to explain it in some other way with similes; analogies and illustrations.
 That is the reason why Lord Krishna asks Arjuna Has the delusion of thy ignorance been destroyedThis What I have told thee.Have you heard it; O Arjuna; with onepointed mind Have you grasped My teachingDelusion of ignorance The absence of discrimination which is caused by ignorance and which is natural. The destruction of delusion is the aim of all this endeavour on your part to hear the scripture and the exertion on My part as the teacher.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Have you listened to it, O Partha, with undivided attention? Has your delusion due to ignorance been destroyed, O Dhananjaya?
+</details>
+
+<details><summary>Telang</summary>
+
+Have you listened to this, O son of Prithâ! with a mind (fixed) on (this) one point only? Has your delusion (caused) by ignorance been destroyed, O Dhanañgaya?
+
+Arguna said:
+Destroyed is my delusion; by your favour, O undegraded one! I (now) recollect myself.
 </details>
 </details>
 

@@ -44,6 +44,11 @@ title = "06 द्वौ भूतसर्गौ"
 
 16.6 In this world of works, there are 'two tpyes' of created beings who perform actions, viz., the divine and demoniac. Creation is production. By the force of old Karma of the nature of good and evil deeds, beings are born, divided into two kinds at their very birth for working out the ;ndments of the Lord or act contrary to them. Such is the meaning. Of these, the divine destiny has been told at length. For the purpose of working out their destiny in accordance with the mode of conduct, the creation of the godly, viz., of those devoted to My ;ndments, occurs; that mode of condut, composed of Karma-jnana-and-Bhakti-Yogas has been described at length. To follow what conducts leads to the creation of demons - listen about that conduct.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Twofold is the creation of beings in this world, Divine and Non-divine. The Divine has been described (thee) at length; hear from Me, Pārtha! the Non-divine.'
+</details>
 </details>
 
 </div>
@@ -154,6 +159,7 @@ when this is directly perceived, it becomes possible to eschew it:
 संबन्धसूचनेनानुपेक्षणीयतां दर्शयति।
 </details>
 
+
 <details><summary>रामरायः - ६</summary>
 
 द्वाविति। अस्मिन् लोके दैव आसुर एव चेति द्वौ भूतसर्गौ स्तः। तत्र मया दैवो भूतसर्गो विस्तरशः प्रोक्तः। हे पार्थ! आसुरं भूतसर्गं मे वचनाद् विस्तरशः शृणु। [^१_८११]आसुरराक्षसयोरभेदाद् द्वावित्युक्तिः। भूतानां सृष्टिर्द्विविधा - दैवी आसुरी चेति। अयं च सृष्टिभेदः सृज्यमानभूतभेदप्रयुक्त एवेति बोध्यम्। सर्गशब्दस्य भावव्युत्पत्त्या सृष्ट्यर्थमभिधाय कर्मव्युत्पत्त्या अर्थान्तरमाह— सृज्येते इति। भूतान्येव सर्गौ भूतसर्गौ। सृज्यमानदेवासुरसम्पद् द्वययुक्तभूतानीत्यर्थः। सृज्यमानभूतानि द्विविधानि - देवसम्पद्युक्तानि, असुर- सम्पद्युक्तानि चेति भावः। तत्र श्रुतिं प्रमाणयति— द्वया हीति। देवाश्चासुराश्चेति प्राजापत्या द्वया हि। प्रजापतिर्ब्रह्मा, तेन सृष्टाः प्राणिनः प्राजापत्याः। द्वया द्विविधाः, हिः प्रसिद्धौ। ननु जगति देवासुरसम्पद् द्वयरहितपृथिव्यादिभूतसर्गस्याप्यचेतनस्य सत्त्वात् कथं ‘द्वौ भूतसर्गौ लोकेऽस्मिन्’ इत्युक्तम् अत आह— संसार इति। संसारविषयभूतौ भूतसर्गौ द्वावेव। अचेतनानां संसाराविषयत्वादिति भावः। सर्वेषामिति। संसाराश्रयाणां सचेतनानामित्यर्थः। देवासुरसम्पदन्यतररहितः कोऽपि प्राणी नास्तीति द्वैविध्यमेव भूतानामिति भावः। कौ तौ भूतसर्गाविति शङ्कायामाह भगवान्— दैव आसुर एव चेति। तौ च नाप्रकृतावित्याह भगवान् भाष्यकारः— प्रकृतावेवेति। दैवासुरसम्पत्प्रदर्शनप्रकरणत्वादस्याध्यायस्येति भावः। तत्परिवर्जनार्थमिति। आसुरसम्पत्परित्यागार्थमिति। आसुर- सर्गस्य विस्तरेण कथनार्थं दैवासुरयोरिह पुनरनुवादः कृतः। तच्च कथनम् आसुरसम्पत्परिवर्जनार्थमिति भावः॥६॥
@@ -161,6 +167,19 @@ when this is directly perceived, it becomes possible to eschew it:
 [^१_८११]: विषयभोगप्राधान्येन रागप्राबल्यादासुरीत्वम् , हिंसाप्राधान्येन द्वेषप्राबल्याद् राक्षसीत्वमिति विवेकः। 
 
 [[८११]]
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+द्वाविति । लोकेऽस्मिन् संसारमण्डले भूतसर्गौ भूतानां प्राणिनां सर्वेषां च सर्गौ । सृज्यते संसृज्यते गन्धः पुष्पमिव प्राणिचित्तमनुबध्य तिष्ठतीति सर्गः स्वभावस्तौ सर्गौ प्रकृती दैव आसुरश्चेति द्वावेव नातिरिक्तोऽस्तीत्यर्थः । तयोः सर्गयोर्मध्ये अभयमित्यादिना दैवो भूतसर्गो विस्तरशो विस्तरेण प्रोक्तः । नत्वासुरस्तं मुमुक्षोर्हेयत्वेन विज्ञातव्यं मे मया वक्ष्यमाणं शृण्विति ।  
+तामेवासुरीं संपदं प्रतिपादयति द्वादशभिः । तत्राद्येन तेषां शीलमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+द्वाविति । हे पार्थ ! लोके ऽस्मिन् संसारमण्डले दैव आसुर एव चेति दैवासुरसंपदोः प्रकृतत्वात् भूतानां सर्गौ सृष्टी द्वौ द्विसंख्याकावुच्येते । तथा च श्रुतिः—‘द्वया ह प्राजापत्या देवाश्चासुराश्च१’  
+इति । तयोः भूतसर्गयोः ऽअभयं सत्त्वसंशुद्धिःऽ इत्यादिना दैवो ऽयं सर्गो विस्तरशः प्रोक्तः, न त्वासुरः । समग्रमासुरं सर्गं मे मम वचनात् विस्तरशः शृणु अवधारय । न चासुरसर्गस्य परिहर्तव्यत्वेन तद्वेदनमनर्थकमिति वाच्यम्, तथाथाऽऽत्म्यज्ञानाभावे परिहर्तुमशक्यत्वात् तत्परिहाराय तद्वेदनं युक्तमित्यर्थः ।  
+ज्ञात्वा खलु परिहर्तव्यमित्यासुरीं संपदं विस्तरशो निरूपयति--प्रवृत्तिं चेत्यादिभिर्द्वादशभिः ।
 </details>
 </details>
 
@@ -177,6 +196,41 @@ when this is directly perceived, it becomes possible to eschew it:
 <details><summary>जयतीर्थः</summary>
 
 ॥16.6॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Twofold is the creation or nature of beings, namely, Deva and Asura (divine. and demoniacal). The divine nature has been described in detail. Hear from Me, O Partha, of the demoniacal.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+.. अथ षोडशोऽध्यायः ..  
+हरिः ॐ.. देवासुरलक्षणम् .  
+"येऽतिमानेन मन्यन्ते परमेशोऽहमित्यपि .  
+मिथ्या जगदिदं सर्वं भ्रमजत्वान्न तिष्ठति ..  
+मिथ्यात्वान्नेश्वरोऽस्यास्ति परेभ्यो न च जायते .  
+स्वस्मिन्नपि तथाऽन्यस्मिन्नियन्ताऽन्त इतीरिते ..  
+प्रद्धिषन्त्यसुरान्ते तु सर्वे यान्त्यधरं तमः .  
+अयोग्येशत्वकामाच्च१ लोभाच्चात्मसमर्पणे ..  
+तत्त्ववेद्षु२ कोपाच्च तमस्तेषां३ न दुर्लभम् .  
+अक्षागमानुमानां च स्वोक्तेरपि विरोधिनः .  
+यस्मात्ततोऽसुरा१ ज्ञेया एवमन्येऽपि तादृशाः ..  
+ये तु विष्णुं परं ज्ञात्वा यजन्ते नान्यदेवताः .  
+प्रत्यक्षाद्यविसंवादिज्ञानादेव विमुक्तिगाः .." इति ब्रह्मवैवर्ते .  
+निबन्धाय नीचस्थानेऽन्धे तमसि बन्धाय .  
+"सर्गाणां सुबहुत्वेऽपि शुभाशुभफलाधिकौ२ ..  
+देवासुराख्यौ द्वावेव गन्धर्वाद्यास्तदन्तराः .  
+मुक्तिगा एव विज्ञेया देवा एव विमुक्तिगाः .. इति च .  
+विमोक्षायेत्यत्र वीत्युपसर्गादेव च मोक्षनानात्वं ज्ञायत् .  
+"देवासुरनरत्वाद्या जीवानां तु निसर्गतः .  
+निसर्गो नान्यथैतेषां केनचित् क्वचिदेव वा ..  
+देवाः शापबलादेव प्रह्लादादित्वमागताः .  
+अतः पुनश्च देवत्वं ते यान्ति निजमेव तु ..  
+हेतुतः सोऽन्यथाभावो रक्तता स्फटिके यथा .  
+अतो१ नित्यश्च नाप्येष स्वभावविनिवर्तकः ..  
+किन्त्वाक्रम्यैव२ तं तिष्ठेद्देवसर्गस्ततो हि सः३ .  
+अशोच्य एव विज्ञेयो मोक्षयोग्यो हरेः प्रियः .." इति च .. १-२४ ..
 </details>
 </details>
 
@@ -280,6 +334,16 @@ this; दैवः the divine; आसुरः demonical; एव even; च and; 
 पार्थ O Partha; मे from Me; श्रृणु hear.Commentary The two divisions of created beings; the one divine and the other satanic; carry on their respective activities in accordance with their natural tendencies or traits.In the Brihadaranyaka Upanishad also you will find Verily there are two classes of the Creators creatures -- gods and demons
 (I.3.1).Bhutasargau Creations of beings; types or classes of creatues.
 Creation here means what is created. The men who are created with the two kinds of nature; the divine and the demonical; are here mentioned as the two creations. Every man in this world comes under the one or the other of the two creations; the divine and the demoniacal.Lord Krishna says to Arjuna; I will now describe to thee the characteristics of those men who are endowed with the devilish alities. If you have an understanding of the demoniacal alities; you will avoid them. The demoniacal nature is described in detail to the very end of this discourse.There is some reference in chapter IX; verses 9; 11 and 12; to the demoniacal nature but as the description is incomplete it is completed in this discourse.The divine nature has been declared in detail by the blessed Lord in the previous chapters -- the state of a Sthitaprajna in chapter II; the state of a Bhagavata in chapter XII and the state of a Trigunatita in chapter XIV and in the first three verses of this discourse.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There are two types of beings created in this world—the divine and the demoniac. The divine type has been described at length; (now) hear from Me, O Pārtha, of the demoniac.
+</details>
+
+<details><summary>Telang</summary>
+
+(There are) two classes of created beings in this world, the godlike and the demoniac; the godlike (class) has been described at length; now hear from me, O son of Prithâ! about the demoniac.
 </details>
 </details>
 

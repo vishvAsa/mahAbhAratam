@@ -29,6 +29,11 @@ title_full = "028 ब्राह्मणत्व प्राप्त कर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Thus addressed by Indra, Matanga of restrained vows and well regulated soul, (without hearkening to the counsels of the chief of the celestials), stood for a hundred years on one foot, O thou of unfading glory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो मतङ्गस्तु संशितात्मा यतव्रतः।  
@@ -54,6 +59,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sakra of great fame once more appeared before him and addressing him, said,--The status of a Brahmana, O child, is unattainable. Although thou covetest it, it is impossible for thee to obtain it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच ततः शक्रः पुनरेव महायशाः।  
@@ -73,6 +83,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Matanga, by coveting that very high status thou art sure to be destroyed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not, O son, betray such rashness. This cannot be a righteous path for thee to follow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि शक्यं त्वया प्राप्तुं ब्राह्मण्यमिह दुर्मते।  
@@ -113,6 +133,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of foolish understanding, it is impossible for thee to obtain it in this world. Verily, by coveting that which is unattainable, thou art sure to meet with destruction in no time. I am repeatedly forbidding thee. By striving, however, to attain that high status by the aid of thy penances, notwithstanding my repeated admonition, thou art sure to meet with destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From the order of brute life one attains to the status of humanity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिर्यग्योनिगतः सर्वो मानुष्यं यदि गच्छति।  
@@ -153,6 +183,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If born as human being, he is sure to take birth as a Pukkasa or a Chandala. Verily, one having taken birth in that sinful order of existence, viz., Pukkasa, one, O Matanga, has to wander in it for a very long time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +209,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Passing a period of one thousand years in that order, one attains next to the status of a Sudra. In the Sudra order, again, one has to wander for a long time. After thirty thousand years one acquire the status of a Vaisya. There, in that order, one has to pass a very long period. After a time that is sixty times longer than what has been stated as the period of Sudra existence, one becomes a person of the fighting order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दशशते काले लभते शूद्रतामपि।  
@@ -193,6 +233,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In the Kshatriya order one has to pass a very long time. After a time that is measured by multiplying the period last referred to by sixty, one becomes born as a fallen Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +259,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this order one has to wander for a long period. After a time measured by multiplying the period last named by two hundred, one becomes born in the race of such a Brahmana as lives by the profession of arms. There, in that order, one has to wander for a long period. After a time measured by multiplying the period last named by three hundred, one takes birth in the race of a Brahmana that is given to the recitation of the Gayatri and other sacred Mantras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः षष्टिगुणे काले राजन्यो नाम जायते।  
@@ -233,6 +283,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, in that order, one has to wander for a long period. After a time measured by multiplying the period last named by four hundred, one takes birth in the race of such a Brahmana as is conversant with the entire Vedas and the scriptures, There, in that order, one has to wander for a very long period. While wandering in that status of existence, joy and grief, desire and aversion, vanity and evil speech, seek to enter into him and make a wretch of him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +340,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If he succeeds in subjugating those foes, he then attains a high end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं च प्राप्य चिरं कालं तत्रैव परिवर्तते।  
@@ -336,6 +396,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, on the other hand, those enemies succeed in subjugating him, he falls down from that high status like a person falling down on the ground from the high top of a palmyra tree.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांश्चेज्जयति शत्रून् स तदा प्राप्नोति सद्‌गतिम्।  
@@ -360,6 +425,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowing this for certain, O Matanga, I say unto thee, do thou name some other boon, for the status of a Brahmana is incapable of being attained by thee (that hast been born as a Chandala)!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

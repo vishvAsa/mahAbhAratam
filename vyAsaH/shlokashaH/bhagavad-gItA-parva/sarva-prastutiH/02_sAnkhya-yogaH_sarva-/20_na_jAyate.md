@@ -48,6 +48,11 @@ title = "20 न जायते"
 
 2.20 As the self is eternal for the reasons mentioned (above), and hence free from modifications, it is said that all the attributes of the insentient (body) like birth, death etc., never touch the self. In this connection, as the statement, 'It is never born, It never dies' is in the present tense, it should be understood that the birth and death which are experienced by all in all bodies, do not touch the self. The statement 'Having come into being once, It never ceases to be' means that this self, having emerged at the beginning of a Kalpa (one aeon of manifestation) will not cease to be at the end of the Kalpa (i.e., will emerge again at the beginning of the next Kalpa unless It is liberated). This is the meaning - that birth at the beginning of a Kalpa in bodies such as those of Brahman and others, and death at the end of a Kalpa as stated in the scriptures, do not touch the self. Hence, the selves in all bodies, are unborn, and therefore eternal. It is abiding, not connected, like matter, with invisible modifications taking place. It is primeval; the meaning is that It existed from time immemorial; It is even new i.e., It is capable of being experienced always as fresh. Therefore, when the body is slain the self is not slain.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'At no time is it (ātmā) born, nor doth it die. Having been (in the past), it cannot be that it is not going to be (in the future). It is birthless (aja), eternal (nitya), constant (ṣāṣvata), and ancient (purāṇa), and is never destroyed though the body be destroyed.'footnote{Cf. 'Na jāyate mriyate vā vipaschin-nāyaṃ kutaschin na babhūva kaschit, ajo nityaṣ ṣāṣvato-yam purāṇo nahanyate hanyamāne ṣarīre.' (Kat. Up. II-18).}
+</details>
 </details>
 
 </div>
@@ -314,6 +319,7 @@ present mantra is connected to the earlier mantra.
 केनाप्युपायेन न हन्यते न हन्तुं शक्यत इत्युपसंहारः।
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 कथमिव - कथं वा, केन प्रकारेणेत्यर्थः; आत्मा अविक्रियः इति शङ्कायाम्— ‘न जायते’ इति द्वितीयमन्त्रः उपन्यस्तो भगवता। अयमात्मा कदाचिदपि न जायते, कदाचिदपि न म्रियते, कदाचिदपि भूत्वा भूयो नाभविता, कदाचिदपि नभूत्वा भविता च न, शरीरे हन्यमानेऽपि कदाचिदपि न हन्यते। तस्मादयमजो नित्यः शाश्वतः पुराणश्च भवतीत्यन्वयः। भूत्वा अभविता, भूत्वा भवितेति च द्वेधा पदविभागः। जायते अस्ति वर्धते विपरिणमते अपक्षीयते नश्यतीति च षड् भावविकाराः। यथा देहो जायते, जन्मानन्तरं देहोऽस्तीति सत्तां प्रतिपद्यते, ततः प्रवृद्धो भवति, ततो विपरिणामं वलितपलितत्वादिकं भजते, ततोऽपक्षीयते कार्श्यं प्रपद्यते, ततो नश्यति अदर्शनं प्रपद्यते। इतीमे विकाराः आत्मनि न सन्तीति अविक्रियः आत्मेति फलितार्थः। 
@@ -335,6 +341,23 @@ present mantra is connected to the earlier mantra.
 [^३_७५]: ‘हन्यते’ ‘हन्यमाने’ इति कर्तरि प्रयोगः। तत्रार्षत्वाद् व्यत्ययेन यक्। एतत्सूचनाय भाष्ये ‘विपरिणमते’ इति यकं विना प्रयोगः। पूर्वं ‘विपरिणम्यते’ इत्यादिप्रयोगस्तु यथा- श्रुतानुरूप्याय। 
 
 [[७५]] [[७६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He is not born, nor does He ever die; after having been, He again ceases not to be; nor the reverse. Unborn, eternal, unchangeable and primeval, He is not slain when the body is slain.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+न जायत इति । अत्र कदाचिच्छब्दः कदाचिन्न जायते कदाचिन्न म्रियत इति सर्वत्र संबध्यते । वाशब्दौ चार्थों भवतः । अत्राज इत्यजत्वेनैव सर्वविकारासंभवे प्राप्तेपि स्वयं श्रुतिः कण्ठरवेण प्रत्येकं तान्निषेधति आत्मनो निर्विकारत्वज्ञानस्य निर्विचिकित्सत्वाय । अजः । यत्साक्षात्काराद्विद्वान् पुनर्न जायते सोऽजः स्वयंजननरहितो वाऽजोऽयमात्माकदाचिन्न जायते निरवयवत्वान्नोत्पद्यते । ‘निष्फलं निष्क्रियम्’ इति, ‘न चास्य कश्चिज्जनिता न चाधिपः’ इति निरवयवत्वनिष्कारणत्वश्रवणादात्मनो जनिक्रिया नोपपद्यत इति भावविकारः प्रथमो निरस्तः । न म्रियते च तेनैव हेतुनाऽयमात्मा नाशक्रियां न प्राप्नोतीति षष्ठो विकारो निरस्तः । अयमात्मा भूत्वा जनिक्रियायाः प्राप्य भूयः पुनर्भविता चास्तित्वमान्न भवति । घटवज्जन्मानन्तरभाव्यस्तित्वं न प्राप्नोति किंतु मृदिव जन्यनपेक्षितप्राक्तनसत्तावानेव भवतीति द्वितीयो विकारो निरस्तः । निरवयवत्वादात्मा नित्य एकरूप इति विपरिणामलक्षणश्चतुर्थो विकारो निरस्तः । एकरूपयैव सत्ता शाश्वद्भवतीति शाश्वत इत्यपक्षयलक्षणः पञ्चमो विकारो निरस्तः । निरवयवत्वेनायं पुराप्यधुना च सर्वदा नवत्वात् पुराण इति वृद्धिलक्षणस्तृतीयो विकारो निरस्तः । एवं षड्भिर्भावविकारैर्वर्जितत्वे प्रतिपादिते सत्यात्मनो नित्यकूटस्थासङ्गचिद्रूपत्वमाद्यन्तशून्यत्वमद्वितीयत्वं च सूचितं भवति । तथाप्यस्य श्रोतुर्देहनाशादात्मनाशभ्रमो न नष्ट इति मत्वा यत्र भ्रमस्तत्रैव पुमान् सम्यग्बोधनीय इति तस्य भ्रमं छेत्तुमाह—न हन्यत इति । अस्मिन् शरीरे खङ्गादिना हन्यमाने छिद्यमाने सत्यप्यात्मा निर्विकारत्वात् स्वयं घटे भिद्यमाने घटाकाशवन्न हन्यते हननक्रियाया विषयो न भवति । घटे नष्टे घटाकाशवद्देहे नष्टे सत्यात्मा स्वयं स्वरूपेणैव तिष्ठति । तथाच श्रुतिः ऽअविनाशी वा अरेऽयमात्माऽनुच्छित्तिधर्माऽ इति ।  
+एवमात्मनोऽहमर्थस्य निर्विकारत्वं नित्यकूटस्थासङ्गचिद्रूपता तदेतत्पारमार्थिकं तत्त्वमिति प्रतिपाद्य ईदृशमात्मतत्त्वं विदितवतो विदुषः सर्वकर्मसंन्यास एवाधिकारो नान्यत्रेति सूचयितुमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न जायत इति । अयमात्मा कदाचिदपि न जायते, जनिक्रियारहितत्वात् । अयमात्मा कदाचिदपि न म्रियते वा । वा शब्दश्चार्थे । न म्रियते चेत्यर्थः, नाशक्रियाविधुरत्वात् । यद्यपि आद्यान्त्यविक्रिययोः प्रतिषेधेन सर्वा विक्रियाः प्रतिषिध्यन्ते, तथा ऽपि मध्यभाविविक्रियाप्रतिषेधो वक्तव्य इत्याह — नायमिति । न चायमात्मा भूत्वा उत्पद्य भविता अस्तित्वभाग्भवति, सर्वदा पारमार्थिकसत्यत्वेन जन्मानन्तरास्तित्वलक्षणद्वितीयविक्रियाविकलत्वात् । वाशब्द-नशब्दाभ्यामयमात्मा ऽभूत्वा प्राग्देहवद्भूयो वा पुनरपि न भविता । यो हि जायते स जन्मानन्तरमस्तित्वं भजते । यस्तद्विपरीतः सो ऽयमात्मा न जायत इत्यजो भवति । अजत्वे सति सर्वदैकरूपत्वान्नित्यः । नित्यत्वे ऽप्यपक्षयविकारः किं न स्यादिति तत्राह— शाश्वत इति । शश्वद्भवः शाश्वतः । निरवयवत्वे सति निर्गुणत्वात्स्वरूपतो गुणतो वा ऽपक्षयशून्य इत्यर्थः । अपक्षयाभावे ऽपि वृद्धिविक्रिया किं न स्यादिति तत्राह—पुराण इति । पुरा ऽपि नवः पुराणः । इदानींतनस्य नवस्य सावयवत्वेन वृद्धिविक्रिया स्यात् । आत्मनो निरवयवत्वेन पुरा ऽपि नवत्वादयमात्मा तूलाविद्याविकारदेहादिवत् कदाचिदपि न वर्धत इत्यर्थः । अपक्षयवृद्ध्योरवयवनिष्ठत्वे ऽपि परिणामित्वं किं न स्यादिति तत्राह—न हन्यत इति । हन्यमाने विपरिणम्यमाने शरीरे अयमात्मा कदाचिन्न हन्यते न विपरिणम्यते निरूपाधिकत्वात् । न च म्रियते हन्यत इति न पौनरुक्त्यम्, हन्तेः परिणामार्थत्वसंभवात् । न जायत इत्यस्मिन्मन्त्रे यास्काचार्यावलम्बितषड्भावविकारनिराकरणतो हननक्रियाकर्तृत्वं तत्कर्मत्वं चात्मनो निरस्तमित्यर्थः ।  
+पूर्वमन्त्रतो हननक्रियाकर्तृत्वं तत्कर्मत्वं वा ऽऽत्मनो नैवेति प्रतिज्ञाय तत्सिद्धये षड्भावविकारविकलत्वमुक्त्वा प्रतिज्ञातार्थमुपसंहरति—
 </details>
 </details>
 
@@ -381,6 +404,13 @@ present mantra is connected to the earlier mantra.
 उपाधिभूतदेहनाशाद्दर्पणनाशात्प्रतिबिम्बनाशवदात्मनाशः स्यादित्याशङ्काऽत्र
 पूर्वाभिप्रायेण परिह्रियत इति भावेनाह **तथापी**ति पुराणत्वेऽपि।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Neither is he born nor doth he die; and having been once in existence, he is not to be produced again; he is unborn and indestructible, is eternally of the same character; he is a wanderer through bodies; he is not slain, when the body is slain.
+
+This highest Person is neither produced nor destroyed; having been (for ever in existence) He at times becomes manifest; but He is never born (with a corporeal body). This soul, too, is unborn and indestructible and is eternally of the same character, being the wanderer through bodies; but he is not destroyed even when the body is destroyed.
+</details>
 </details>
 
 </div>
@@ -397,6 +427,46 @@ present mantra is connected to the earlier mantra.
 <details><summary>शङ्करनारायणः</summary>
 
 2.20 Na jayate etc. Having not been at one time, This etc. : this Self will come to be, having not been at any time non-existent, but only having been existent. Therefore This is not born, This does not die too. For, having been \[at one time\], This will never be non-existent \[at another time\]; but certainly This will be \[always\] existent.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+न जायते म्रियते वा कदाचि-  
+न्नायं भूत्वा भविता वा न भूयः ।  
+अजो नित्यः शाश्वतोऽयं पुराणो  
+न हन्यते हन्यमाने शरीरे ॥ २१ ॥
+
+अयम् उक्तलक्षण आत्मा  
+देशकालाकारावस्थाद्यवच्छेदरहितचिन्मात्रस्वरूपत्वात् न जायते  
+उत्पद्यते नित्यमनुत्पन्नरूपत्वात् नापि म्रियते विनश्यति नापि  
+जन्ममरणान्तरालवर्तिस्थित्यवस्थारूपं भावविकारमनुभवति । ते  
+हि जन्मस्थितिविनाशात्मका अवस्थाभेदा देहाद्यनित्यभावाश्रयाः ।  
+ते हि भावा अभूतपूर्वधर्माविर्भावे
+
+प्. ३०) जाता इति उच्यन्ते, भूतपूर्वधर्मतिरोभावे च विनष्टा इति उच्यन्ते,  
+तदन्तराले च तत्तत्प्रत्ययप्रवाहसादृश्यभ्रमात् स्थिता इति उच्यन्ते । स  
+च तेषामपुनर्भावीभावः, आत्मनस्तु सदाभूतस्य न  
+अभावसम्बन्धः । सच एकलक्षणाव्यभिचाराच्च न  
+धमान्तराविर्भावतिरोभावावेति ।  
+जन्मस्थितिविनाशलक्षणावस्थात्रयप्रतिषेधोऽस्य अनेन श्लोकेन  
+प्रतिपादितः । इदानीमेत एव भावविकारा विशेषणैरस्य (ख:  
+विशेष्यस्य प्रतीति पाठः । ) प्रतिषिध्यन्ते । तत्र अयम् आत्मा न जायते  
+उक्तेन क्रमेण नोत्पद्यते इति अजः जन्मलक्षणानित्यभावविकाररहितः,  
+तथा नित्यः सदैकस्वभावावियुक्त इत्यनेन अस्य प्रतिक्षणं  
+धर्मान्तराविर्भावतिरोभावलक्षणो विपरिणामाख्यो विकारः  
+प्रतिषिध्यते । शाश्वतः शश्वत् संपूर्णेन रूपेण युक्त इत्यनेन  
+विवृद्धिलक्षणो विकारोऽस्य प्रतिषिध्यते । नहि अयमनित्यभाववत्  
+पूर्वमपचितो भूत्वा उपचयरूपं विकारमापद्यते । तथा पुराणः  
+पूर्वकोटेरसम्भवात् सततमेव चिरन्तन इत्यनेन अपक्षयलक्षणो  
+विकारः प्रतिषिध्यते । नहि अयमुपचितो भूत्वा पुनरपचीयते  
+देहादिभाववत् । तथा शरीरे हन्यमाने न अयमात्मा हन्यते  
+शरीरस्यैव अनित्यत्वात् जन्माद्यवस्थाजुषो विनाशावस्थापि सम्भवति,  
+नतु नित्यस्य आत्मन इत्यनेन विनाशलक्षणो विकारोऽस्य प्रतिषिद्धः ।  
+अस्तित्वलक्षणस्तु षष्ठो विकारः प्रागुक्तावस्थात्रयमध्ये  
+भूत्वाभावशब्देन प्रतिपादितः इत्यधुना न उक्तः, यदिवा  
+केचिदस्तित्वं विकारत्वेन नेच्छन्ति इति न उक्तः ॥ २१ ॥
+
+एवं सकलभावविकाररहितं
 </details>
 </details>
 
@@ -495,6 +565,18 @@ not; अयम् this (Self); भूत्वा having been; भविता w
 this; पुराणः ancient; न not; हन्यते is killed; हन्यमाने being killed;
 शरीरे in body.Commentary This Self (Atman) is destitute of the six types of transformation or BhavaVikaras such as birth; existence; growth;
 transformation; decline and death. As It is indivisible (Akhanda). It does not diminish in size. It neither grows nor does It decline. It is ever the same. Birth and death are for the physical body only. Birth and death cannot touch the immortal; allpervading Self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+*20. It (self) is not born and it does not die at any time. And it does not again come into existence by being born. It (self) is birthless, constant, eternal and ancient; it is not slain when the body is slain.
+</details>
+
+<details><summary>Telang</summary>
+
+It is not born, nor does it ever die, nor, having existed, does it exist no more.
+
+Unborn, everlasting, unchangeable, and primeval, it is not killed when the body is killed.
 </details>
 </details>
 

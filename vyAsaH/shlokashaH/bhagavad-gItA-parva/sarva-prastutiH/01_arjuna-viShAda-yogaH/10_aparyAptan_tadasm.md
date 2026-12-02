@@ -40,6 +40,11 @@ title = "10 अपर्याप्तन् तदस्माकम्"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Our strength under Bhīshma's command would seem inefficient before their strength under Bhīma's command!
+</details>
 </details>
 
 </div>
@@ -135,9 +140,27 @@ starts from 2.10.
 जल्पसीत्यत आह। कर्तव्यविशेषद्योती तुशब्दः।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 **अपर्याप्तम् इति। तत्** तस्मात् पूर्वोक्त-विधत्वाद् इत्य् अर्थः। भीष्माभिरक्षितम् अस्माकं बलम् **अपर्याप्तम्** असमग्रं पर-बल-विजयाक्षमम् इत्य् अर्थः। भीष्मस्य वृद्धत्वाद् इति भावः। इदं च भीष्म-सामर्थ्यापरिज्ञान-मूलकं वाक्यम्। भीष्मस्य धर्मिष्ठत्वेन पाण्डव-पक्ष-पातित्वाद् इति वा भावः। इदं दृश्यमानं भीमाभिरक्षितम् **एतेषां** पाण्डवानां बलं तु पर्याप्तम्। भीमस्य तरुणत्वात्, सर्व-धार्तराष्ट्र-वध-दीक्षितत्वाद्, आबाल्यात् स-सोदरस्य दुर्योधनस्य भीमेन बहुशो निर्जितत्वाच् च भय-हेतुर् भीमो दुर्योधनस्येति भावः ॥१०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"This army of ours protected by Bhîshma is inadequate, whereas that army of theirs which is under the protection of Bhîma is adequate. footnote{This sloka is differently interpreted by different commentators. Anandagiri's gloss suggests various interpretations which all go to make Duryodhana mean that his army, larger and led by an abler leader than the enemy's, is more likely to win the battle,}
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच अपर्याप्तमिति । अपर्याप्तं युद्धाय यदनलमस्माकं निरुक्तेभ्यो भिन्नं तद्भीष्माभिरक्षितं भीष्मेणाभितः शरीरवाक्शस्त्रास्त्रबलेन रक्षितं सत् मम जयसंपादनाय पर्याप्तमेव भवति महापुरुषाश्रयबलात् । तेषां पाण्डवानां तु इदं पुरोदृश्यमानं बलं पर्याप्तमपि भीमेनाभिरक्षितं सदपर्याप्तमेव भवति । हीनपुरुषाश्रयादिति भावः । इतोऽन्यथा व्याख्याने संधिः प्रसज्यते तद्दर्शनादेवमेव युक्तमिति भाति ।  
+तथैवास्तु नाम, किमिदानीं कर्तव्यमित्यत आह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अपर्याप्तमिति । एकादशाक्षौहिणीपरिमितं सूक्ष्मबुद्धिमद्भीष्माभिरक्षितमस्माकं बलमपर्याप्तमपरिमितम् । एतेषां पाण्डवानां सप्ताक्षौहिणीपरिमितमकुशलधीभीमाभिरक्षितं बलं पर्याप्तं स्वल्पमित्यर्थः । यद्वा भीष्माभिरक्षितमस्मदीयं बलमेकादशाक्षौहिणीपरिमितमपि पाण्डवपरिभवे किंचिदप्यपर्याप्तम् असमर्थम्, नालमित्यर्थः । भीमाभिरक्षितं बलं सप्ताक्षौहिणीपरिमितमप्यंस्मत्परिभवे पर्याप्तम् , अलमित्यर्थः ।  
+यत एवमतो भवद्भिर्मदुक्तरीत्या वर्तितव्यमित्याह—
 </details>
 </details>
 
@@ -157,6 +180,11 @@ starts from 2.11.
 ॥1.10॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"Such (as it is), insufficient seems the strength (army) carefully looked after by Bhishma; but sufficient does this army of theirs appear, which is ably led by Bhima.
+</details>
 </details>
 
 </div>
@@ -172,6 +200,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.10 Aparyaptam etc. For us, for Pandava army grauded by Bhimasena is unlimited, i.e., it is not possible to vanish; or it is not sufficient, i.e., very insignificant when compared with our army. This is the meaning. On the other hand, for these Pandavas, this army guarded by Bhisma, belonging to us, is limited i.e., it is possible to vanish; or it is sufficient i.e., too much; in other words it is not possible to be vanished in the war by these (Pandavas).
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+पर्याप्तं त्विदमेतेषां बलं भीष्माभिरक्षितम् ।  
+अयनेषु च सर्वेषु यथाभागमवस्थिताः ॥ ११ ॥
 </details>
 </details>
 
@@ -252,6 +286,16 @@ starts from 2.11.
 इदम् this; एतेषाम् their; बलम् army; भीमाभिरक्षितम् marshalled by Bhima.  
   
 Commentary The verse is differently interpreted by different commentators. Sridhara Swami takes the word aparyaptam to mean insufficient. Ananda Giri takes it to mean unlimited.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"That army of ours, protected by Bhishma, is insufficient; but this army of theirs, protected by Bhima, is sufficient.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus our army which is protected by Bhîshma is unlimited; while this army of theirs which is protected by Bhîma is very limited.
 </details>
 </details>
 

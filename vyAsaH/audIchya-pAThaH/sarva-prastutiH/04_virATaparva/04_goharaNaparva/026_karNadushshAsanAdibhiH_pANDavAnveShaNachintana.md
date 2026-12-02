@@ -221,6 +221,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Go-harana Parva)
+
+"Vaisampayana said, 'Having listened to these words of his spies, king Duryodhana reflected inwardly for some time and then addressed his courtiers, saying, 'It is difficult to ascertain the course of events definitely. Discern ye all, therefore, whither the sons of Pandu have gone, of this thirteenth year which they are to pass undiscovered by us all, the greater part hath already expired. What remains is by much the smaller.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विविधैस्तत्परैः सम्यक् तज्ज्ञैर्निपुणसंवृतैः ।  
@@ -250,6 +257,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, indeed, the sons of Pandu can pass undiscovered what remains of this year, devoted to the vow of truth as they are, they will then have fulfilled their pledge. They will then return like mighty elephants with temporal juice trickling down, or like snakes of virulent poison. Filled with wrath, they will, without doubt, be inflicters of terrible chastisement on the Kurus. It behoveth ye, therefore, to make such efforts without loss of time as may induce the sons of Pandu, acquainted as they are with the proprieties of time, and staying as they now are in painful disguise, to re-enter the woods suppressing their rage. Indeed, adopt ye such means as may remove all causes of quarrel and anxiety from the kingdom, making it tranquil and foeless and incapable of sustaining a diminution of territory.' Hearing these words of Duryodhana, Kama said, 'Let other spies, abler and more cunning, and capable of accomplishing their object, quickly go hence, O Bharata. Let them, well-disguised, wander through swelling kingdoms and populous provinces, prying into assemblies of the learned and delightful retreats of provinces. In the inner apartments of palaces, in shrines and holy spots, in mines and diverse other regions, the sons of Pandu should be searched after with well-directed eagerness. Let the sons of Pandu who are living in disguise be searched after by well-skilled spies in large numbers, devoted to their work, themselves well-disguised, and all well-acquainted with the objects of their search. Let the search be made on the banks of rivers, in holy regions, in villages and towns, in retreats of ascetics, in delightful mountains and mountain-caves.' When Karna ceased, Duryodhana's second brother Dussasana, wedded to a sinful disposition, then addressed his eldest brother and said, 'O monarch, O lord of men, let those spies only in whom we have confidence, receiving their rewards in advance, once more go after the search.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +314,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This and what else hath been said by Karna have our fullest approval. Let all the spies engage themselves in the search according to the directions already given. Let these and others engage in the search from province to province according to approved rules.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्च कर्णो यत् प्राह सर्वमीहामहे तथा।  
@@ -322,6 +339,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is my belief, however, that the track the Pandavas have followed or their present abode or occupation will not be discovered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च भूयांसो देशाद् देशं यथाविधि।  
@@ -341,6 +363,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Perhaps, they are closely concealed; perhaps, they have gone to the other side of the ocean. Or, perhaps, proud as they are of their strength and Courage, they have been devoured by wild beasts; or perhaps, having been overtaken by some unusual danger, they have perished for eternity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +394,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O prince of the Kuru race, dispelling all anxieties from thy heart, achieve what thou wilt, always acting according to thy energy.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

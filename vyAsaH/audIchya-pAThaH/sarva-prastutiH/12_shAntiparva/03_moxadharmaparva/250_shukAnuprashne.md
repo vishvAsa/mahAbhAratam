@@ -29,6 +29,13 @@ title_full = "250 परमात्माकी प्राप्तिका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Suka said, 'Let thy reverence tell me of that which is the foremost of all duties, indeed, of that duty above which no higher one exists in this world.'
+
+"Vyasa said, 'I shall now tell thee of duties having a very ancient origin and laid down by the Rishis, duties that are distinguished above all others. Listen to me with undivided attention.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्माद् धर्मात् परो धर्मो विद्यते नेह कश्चन।  
@@ -61,6 +68,11 @@ _शुकदेवजीने पूछा—_ पिताजी! इस ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The senses that are maddening should carefully be restrained by the understanding like a sire restraining his own inexperienced children liable to fall into diverse evil habits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मं ते सम्प्रवक्ष्यामि पुराणमृषिभिः कृतम्।  
@@ -88,6 +100,11 @@ _व्यासजीने कहा—_ बेटा! मैं ऋषिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The withdrawal of the mind and the senses from all unworthy objects and their due concentration (upon worthy objects) is the highest penance. That is the foremost of all duties. Indeed, that is said to be the highest duty. Directing, by the aid of the understanding, the senses having the mind for their sixth, and without, indeed, thinking of worldly objects which have the virtue of inspiring innumerable kinds of thought, one should live contented with one's own self.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणि प्रमाथीनि बुद्ध्या संयम्य यत्नतः।  
@@ -108,6 +125,11 @@ _व्यासजीने कहा—_ बेटा! मैं ऋषिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the senses and the mind, withdrawn from the pastures among which they usually run loose, come back for residing in their proper abode, it is then that thou wilt behold in thy own self the Eternal and Supreme Soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसश्चेन्द्रियाणां चाप्यैकाग्र्यं परमं तपः।  
@@ -127,6 +149,13 @@ _व्यासजीने कहा—_ बेटा! मैं ऋषिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those high-souled Brahmanas that are possessed of wisdom succeed in beholding that Supreme and Universal Soul which is like unto a blazing fire in effulgence.
+
+As a large tree endued with numerous branches and possessed of many flowers and fruits does not know in which part it has flowers and in which it has fruits, after the same manner the Soul as modified by birth and other attributes, does not know whence it has come and whither it is to go.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +197,11 @@ _व्यासजीने कहा—_ बेटा! मैं ऋषिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is, however, an inner Soul, which beholds (knows) everything. One sees the Soul oneself with the aid of the lighted lamp of knowledge. Beholding, therefore, thyself with thy own self, cease to regard thy body as thyself and attain thou to omniscience.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वात्मानं महात्मानं विधूममिव पावकम्।  
@@ -189,6 +223,11 @@ _व्यासजीने कहा—_ बेटा! मैं ऋषिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cleansed of all sins, like unto a snake that has cast off its slough, one attains to high intelligence here and becomes free from every anxiety and the obligation of acquiring a new body (in a subsequent birth). Its current spreading in diverse directions, frightful is this river of life bearing the world onward in its course. The five senses are its crocodiles.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +271,11 @@ _व्यासजीने कहा—_ बेटा! मैं ऋषिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mind and its purposes are the shores.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुक्तः सर्वपापेभ्यो मुक्तत्वच इवोरगः।  
@@ -257,6 +301,13 @@ _व्यासजीने कहा—_ बेटा! मैं ऋषिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cupidity and stupefaction of judgment are the grass and straw that float on it, covering its bosom. Lust and wrath are the fierce reptiles that live in it. Truth forms the tirtha by its miry banks. Falsehood forms its surges, anger its mire. Taking its rise from the Unmanifest, rapid is its current, and incapable of being crossed by persons of uncleansed souls. Do thou, with the aid of the understanding cross that river having desires for its alligators. The world and its concerns constitute the ocean towards which that river runs.
+
+Genus and species constitute its unfathomable depth that none can understand. One's birth, O child, is the source from which that stream takes its rise. Speech constitutes its eddies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +337,11 @@ _व्यासजीने कहा—_ बेटा! मैं ऋषिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Difficult to cross, only men of learning and wisdom and understanding succeed in crossing it. Crossing it, thou wilt succeed in freeing thyself from every attachment, acquiring a tranquil heart, knowing the Soul, and becoming pure in every respect. Relying them on a purged and elevated understanding, thou wilt succeed in becoming Brahma's self.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां तरन्ति कृतप्रज्ञा धृतिमन्तो मनीषिणः।  
@@ -307,6 +363,11 @@ _व्यासजीने कहा—_ बेटा! मैं ऋषिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having dissociated thyself from every worldly attachment, having acquired a purified Soul and transcending every kind of sin, look thou upon the world like a person looking from the mountain top upon creatures creeping below on the earth's surface. Without giving way to wrath or joy, and without forming any cruel wish, thou wilt succeed in beholding the origin and the destruction of all created objects.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +417,13 @@ _व्यासजीने कहा—_ बेटा! मैं ऋषिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that are endued with wisdom regard such an act to be the foremost of all things. Indeed, this act of crossing the river of life is regarded by the foremost of righteous persons, by ascetics conversant with the truth, to be the highest of all acts that one can accomplish. This knowledge of the all-pervading Soul is intended to be imparted to one's son. It should be inculcated unto one that is of restrained senses, that is honest in behaviour, and that is docile or submissive.
+
+This knowledge of the Soul, of which I have just now spoken to thee, O child, and the evidence of whose truth is furnished by the Soul itself, is a mystery,--indeed, the greatest of all mysteries, and the very highest knowledge that one can attain. Brahma hath no sex,--male, female, or neuter. It is neither sorrow nor happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनो व्यापिनो ज्ञानमिदं पुत्रानुशासनम्।  
@@ -396,6 +464,11 @@ _व्यासजीने कहा—_ बेटा! मैं ऋषिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath for its essence the past, the future, and the present. Whatever one's sex, male or female, the person that attains to the knowledge of Brahma hath never to undergo rebirth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव स्त्री न पुमानेतन्नैव चेदं नपुंसकम्।  
@@ -415,6 +488,11 @@ _व्यासजीने कहा—_ बेटा! मैं ऋषिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This duty (of Yoga) hath been inculcated for attaining to exemption from rebirth. These words that I have used for answering thy question lead to Emancipation in the same way as the diverse other opinions advanced by diverse other sages that have treated of this subject. I have expounded the topic to thee after the manner in which it should be expounded. Those opinions sometimes become productive of fruit and sometimes not. (The words, however, that I have used are of a different kind, for these are sure to lead to success). For this reason, O good child, a preceptor, when asked by a contented, meritorious, and self-restrained son or disciple, should, with a delighted heart, inculcate, according to their true import, these instructions that I have inculcated for the benefit of thee, my son!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

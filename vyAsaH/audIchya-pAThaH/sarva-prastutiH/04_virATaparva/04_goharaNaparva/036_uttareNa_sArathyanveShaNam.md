@@ -54,6 +54,11 @@ _उत्तर बोला—_ गोपप्रवर! मेरा धन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Uttara said, 'Firm as I am in the use of the bow, I would set out this very day in the track of the kine if only some one skilled in the management of horses becomes my charioteer. I do not, however, know the man who may be my charioteer. Look ye, therefore, without delay, for a charioteer for me that am prepared for starting. My own charioteer was slain in the great battle that was fought from day to day for a whole month or at least for eight and twenty nights. As soon as I get another person conversant with the management of the steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं त्वहं नागवच्छामि यो मे यन्ता भवेन्नरः।  
@@ -80,6 +85,11 @@ _उत्तर बोला—_ गोपप्रवर! मेरा धन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I will immediately set out, hoisting high my own standard.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टाविंशतिरात्रं वा मासं वा नूनमन्ततः।  
@@ -101,6 +111,11 @@ _उत्तर बोला—_ गोपप्रवर! मेरा धन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Penetrating into the midst of the hostile army abounding with elephants and horses and chariots, I will bring back the kine, having vanquished the Kurus who are feeble in strength and weak in weapons. Like a second wielder of the thunderbolt terrifying the Danavas, I will bring back the kine this very moment, affrighting in battle Duryodhana and Bhishma and Karna and Kripa and Drona with his son, and other mighty bowmen assembled for fight. Finding none (to oppose), the Kurus are taking away the kine. What can I do when I am not there? The assembled Kurus shall witness my prowess today.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +194,11 @@ _उत्तर बोला—_ गोपप्रवर! मेरा धन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they shall say unto one another, 'Is it Arjuna himself who is opposing us?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्येयुरद्य मे वीर्यं कुरवस्ते समागताः।  
@@ -207,6 +227,11 @@ _उत्तर बोला—_ गोपप्रवर! मेरा धन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Having heard these words spoken by the prince, Arjuna fully acquainted with the import of everything, after a little while cheerfully spake in private unto his dear wife of faultless beauty, Krishna, the princess of Panchala, Drupada's daughter of slender make, sprung from the (sacrificial) fire and endued with the virtues of truthfulness and honesty and ever attentive to the good of her husbands. And the hero said, 'Do thou, O beauteous one, at my request say unto Uttara without delay, 'This Vrihannala was formerly the accomplished resolute charioteer of Pandu's son (Arjuna).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +302,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tried in many a great battle, even he will be thy charioteer.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनमुपसंगम्य स्त्रीमध्यात् सा तपस्विनी।  
@@ -317,6 +347,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words uttered by the prince over and over again in the midst of the women, Panchali could not quietly bear those allusions to Vibhatsu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुष्यनवरश्चासीत् तस्य शिष्यो महात्मनः।  
@@ -337,6 +372,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And bashfully stepping out from among the women, the poor princess of Panchala gently spake unto him these words, 'The handsome youth, looking like a mighty elephant and known by the name of Vrihannala, was formerly the charioteer of Arjuna. A disciple of that illustrious warrior, and inferior to none in use of the bow, he was known to me while I was living with the Pandavas. It was by him that the reins were held of Arjuna's excellent steeds when Agni consumed the forest of Khandava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तत् पावको दावमदहत् खाण्डवं महत्।  
@@ -356,6 +396,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was with him as charioteer that Partha conquered all creatures at Khandava-prastha. In fact, there is no charioteer equal unto him.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -383,6 +428,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Uttara said, 'Thou knowest, O Sairindhri, this youth. Thou knowest, what this one of the neuter sex may or may not be, I cannot, however, O blessed one, myself request Vrihannala to hold the reins of my horses.'
+
+"Draupadi said, 'Vrihannala, O hero, will without doubt, obey the words of thy younger sister --that damsel of graceful hips.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +490,13 @@ _द्रौपदीने कहा—_ वीर! यह जो सुन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If he consents to be thy charioteer, thou wilt, without doubt, return, having vanquished the Kurus and rescued thy kine.' [^g4_4_36_4_n1]
+
+[^g4_4_36_4_n1]: Some read kaniasi for vaviasi. Both words are the same, and mean the same thing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वै सारथिः स स्यात् कुरून् सर्वान् न संशयः।  
@@ -458,6 +517,11 @@ _द्रौपदीने कहा—_ वीर! यह जो सुन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Thus addressed by the Sairindhri, Uttara spake unto his sister, 'Go thyself, O thou of faultless beauty, and bring Vrihannala hither?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स सैरन्ध्र्या भगिनीं प्रत्यभाषत।  
@@ -477,6 +541,11 @@ _द्रौपदीने कहा—_ वीर! यह जो सुन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And despatched by her brother, she hastily repaired to the dancing-hall where that strong-armed son of Pandu was staying in disguise.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

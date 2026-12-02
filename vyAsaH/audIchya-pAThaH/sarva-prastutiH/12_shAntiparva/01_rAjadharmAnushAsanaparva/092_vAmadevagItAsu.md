@@ -29,6 +29,11 @@ title_full = "092 राजाके धर्मपूर्वक आचार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'How should a righteous king, who is desirous of adhering to a course of righteousness, behave?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं धर्मे स्थातुमिच्छन् राजा वर्तेत धार्मिकः।  
@@ -86,6 +91,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I ask thee this, O foremost of men!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा वसुमना नाम ज्ञानवान् धृतिमान् शुचिः।  
@@ -112,6 +122,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Answer me, O Grandsire!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मार्थसहितैर्वाक्यैर्भगवन्ननुशाधि माम् ।  
@@ -131,6 +146,13 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old story of what Vamadeva gifted with great intelligence and acquainted with the true import of everything sang in ancient time. Once upon a time, king Vasumanas, possessed of knowledge and fortitude and purity of behaviour, asked the great Rishi Vamadeva of high ascetic merit, saying, 'Instruct me, O holy one, in words fraught with righteousness and of grave impart, as to the conduct to be observed by me so that I may not fall away from the duties prescribed for me.' Unto him of a golden complexion and seated at his ease like Yayati, son of Nahusha, that foremost of ascetics, viz., Vamadeva, of great energy, said as follows:
+
+"Vamadeva said, 'Do thou act righteously. There is nothing superior to righteousness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +184,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those kings that are observant of righteousness, succeed in conquering the whole earth. That king who regards righteousness to be the most efficacious means for accomplishing his objects, and who acts according to the counsels of those that are righteous, blazes forth with righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्ममेवानुवर्तस्व न धर्माद् विद्यते परम्।  
@@ -189,6 +216,11 @@ _वामदेवजी बोले—_ राजन्! तुम धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who disregards righteousness and desires to act with brute force, soon falls away from righteousness and loses both Righteousness and Profit. That king who acts according to the counsels of a vicious and sinful minister becomes a destroyer of righteousness and deserves to be slain by his subjects with all his family. Indeed, he very soon meets with destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थसिद्धेः परं धर्मं मन्यते यो महीपतिः।  
@@ -213,6 +245,11 @@ _वामदेवजी बोले—_ राजन्! तुम धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king who is incompetent to discharge the duties of state-craft, who is governed by caprice in all his acts, and who indulges in brag, soon meets with destruction even if he happens to be ruler of the whole earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +301,11 @@ _वामदेवजी बोले—_ राजन्! तुम धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king, on the other hand, who is desirous of prosperity, who is free from malice, who has his senses under control, and who is gifted with intelligence, thrives in affluence like the ocean swelling with the waters discharged into it by a hundred streams.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थानामननुष्ठाता कामचारी विकत्थनः ।  
@@ -304,6 +346,11 @@ _वामदेवजी बोले—_ राजन्! तुम धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should never consider himself to have a sufficiency of virtue, enjoyments, wealth, intelligence, and friends. Upon these depends the conduct of the world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पूर्णोऽस्मीति मन्येत धर्मतः कामतोऽर्थतः।  
@@ -323,6 +370,11 @@ _वामदेवजी बोले—_ राजन्! तुम धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By listening to these counsels, a king obtains fame', achievements, prosperity, and subjects. Devoted to virtue, that king who seeks the acquisition of virtue and wealth by such means, and who begins all his measures after reflecting upon their objects, succeeds in obtaining great prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +427,11 @@ _वामदेवजी बोले—_ राजन्! तुम धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who is illiberal, and without affection, who afflicts his subjects by undue chastisements, and who is rash in his acts, soon meets with destruction. That king who is not gifted with intelligence fails to see his own faults. Covered with infamy here, he sinks into hell hereafter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदाता ह्यनतिस्नेहो दण्डेनावर्तयन् प्रजाः।  
@@ -426,6 +483,11 @@ _वामदेवजी बोले—_ राजन्! तुम धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the king gives proper honour to them that deserve it, makes gifts, and recognises the value of sweet speeches by himself uttering them on all occasions, his subjects then dispel the calamities that overtake him, as if these had fallen upon themselves. That king who has no instructor in the ways of righteousness and who never asks others for counsels, and who seeks to acquire wealth by means that caprice suggests, never succeeds in enjoying happiness long.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ मानयितुर्दाम्नः श्लक्ष्णस्य वशवर्तिनः।  
@@ -470,6 +532,13 @@ _वामदेवजी बोले—_ राजन्! तुम धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king, on the other hand, who listens to the instructions of his preceptors in matters connected with virtue, who supervises the affairs of his kingdom himself, and who in all his acquisitions is guided by considerations of virtue, succeed in enjoying happiness for a long time.'" [^g12_12_92_3_n1]
+
+[^g12_12_92_3_n1]: K.P. Singh, I think, translates this verse erroneously. The Burdwan version is correct. The speaker, in this verse, desires to illustrate the force of righteous conduct. Transcribers' note: There was no corresponding footnote reference in the text, so I have assigned this footnote to an arbitrary location on the page--JBH.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

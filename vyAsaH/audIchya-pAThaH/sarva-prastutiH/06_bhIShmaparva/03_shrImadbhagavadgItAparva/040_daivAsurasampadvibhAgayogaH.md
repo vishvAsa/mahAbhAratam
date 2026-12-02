@@ -99,6 +99,11 @@ _दया_ ४_ भूतेष्वलोलुप्त्वं मार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Holy One said, 'Fearlessness, purity of heart, perseverance in (the pursuit of) knowledge and Yoga meditation, gifts, self-restraint, sacrifice, study of the Vedas, ascetic penances, uprightness, abstention from injury, truth, freedom from anger, renunciation, tranquillity, freedom from reporting other's faults, compassion for all creatures, absence of covetousness, gentleness, modesty, absence of restlessness, vigour, forgiveness, firmness, cleanliness, absence of quarrelsomeness, freedom from vanity,--these become his, O Bharata, who is born to godlike possessions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता।  
@@ -178,6 +183,11 @@ _दम्भो_ १०_ दर्पोऽभिमानश्च क्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hypocrisy, pride, conceit, wrath, rudeness and ignorance, are, O son of Pritha, his who is born to demoniac possessions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवी सम्पद् विमोक्षाय निबन्धायासुरी मता।  
@@ -210,6 +220,11 @@ _द्वौ भूतसर्गौ_ ८_ लोकेऽस्मिन् �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+God-like possessions are deemed to be for deliverance; the demoniac for bondage. Grieve not, O son of Pandu, for thou art born to god-like possessions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +285,11 @@ _द्वौ भूतसर्गौ_ ८_ लोकेऽस्मिन् �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(There are) two kinds of created beings in this world, viz., the god-like and the demoniac.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असत्यमप्रतिष्ठं ते जगदाहुरनीश्वरम् ।  
@@ -325,6 +345,11 @@ _द्वौ भूतसर्गौ_ ८_ लोकेऽस्मिन् �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The god-like have been described at length.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काममाश्रित्य दुष्पूरं दम्भमानमदान्विताः ।  
@@ -352,6 +377,11 @@ _द्वौ भूतसर्गौ_ ८_ लोकेऽस्मिन् �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hear now, from me, O son of Pritha, about the demoniac. Persons of demoniac nature know not inclination or disinclination. Neither purity, nor good conduct, nor truth exist in them. They say that the universe is void of truth, of guiding principle, (and) of ruler; produced by the union of one another (male and female) from lust, and nothing else. Depending on this view, these men of lost selves, little intelligence, and fierce deeds, these enemies (of the world), are born for the destruction of the universe. Cherishing desires that are insatiable, and endued with hypocrisy, conceit and folly, they adopt false notions through delusion and engage in unholy practices. Cherishing boundless thoughts limited by death (alone), and regarding the enjoyment of (their) desires as the highest end, they are persuaded that that is all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तामपरिमेयां च प्रलयान्तामुपाश्रिताः ।  
@@ -376,6 +406,11 @@ _द्वौ भूतसर्गौ_ ८_ लोकेऽस्मिन् �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fettered by the hundred nooses of hope, addicted to lust and wrath, they covet to obtain this wealth to-day,--This I will obtain later,--This wealth I have,--This (wealth) will be mine in addition,--This foe hath been slain by me,--I will slay even others,--I am lord,--I am the enjoyer,--I am successful, powerful, happy,--I am rich and of noble birth,--Who else is there that is like me?--I will sacrifice,--I will make gifts,--I will be merry,--thus deluded by ignorance,--tossed about by numerous thoughts, enveloped in the meshes of delusion, attached to the enjoyment of objects of desire, they sink into foul hell.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +440,11 @@ _द्वौ भूतसर्गौ_ ८_ लोकेऽस्मिन् �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Self-conceited, stubborn, filled with the pride and intoxication of wealth, they perform sacrifices that are nominally so, with hypocrisy and against the (prescribed) ordinance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +477,11 @@ _द्वौ भूतसर्गौ_ ८_ लोकेऽस्मिन् �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wedded to vanity, power, pride, lust and wrath, these revilers hate Me in their own bodies and those of others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असौ मया हतः शत्रुर्हनिष्ये चापरानपि।  
@@ -465,6 +510,11 @@ _द्वौ भूतसर्गौ_ ८_ लोकेऽस्मिन् �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These haters (of Me), cruel, the vilest among men, and unholy, I hurl continually down into demoniac wombs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -629,6 +679,11 @@ _मामात्मपरदेहेषु प्रद्विषन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Coming into demoniac wombs, deluded birth after birth, they, O son of Kunti, without attaining to Me go down to the vilest state. Three-fold is the way to hell, ruinous to the self, viz., lust, wrath, likewise avarice. Therefore, these three, one should renounce. Freed from these three gates of darkness, a man, O son of Kunti, works out his own welfare, and then repairs to his highest goal. He who, abandoning the ordinances of the scriptures, acts only under the impulses of desire, never attains to perfection, nor happiness, nor the highest goal.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः।  
@@ -655,6 +710,11 @@ _मामात्मपरदेहेषु प्रद्विषन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, the scriptures should be thy authority in determining what should be done and what should not be done.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +743,17 @@ _मामात्मपरदेहेषु प्रद्विषन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee to do work here, having ascertained what hath been declared by the ordinances of the scriptures.'" [^g6_6_40_1_n1] [^g6_6_40_1_n2] [^g6_6_40_1_n3]
+
+[^g6_6_40_1_n1]: I adopt Sankara's explanation of the last compound of the first line of this sloka, Sreedhara explains it differently.
+
+[^g6_6_40_1_n2]: Prabritti I render "inclination" and Nivritti as "disinclination." The inclination is, as all the commentators explain, towards righteous actions, and the disinclination,--consequently, is about all unrighteous actions. K. T. Telang renders these words as "action" and "inaction". Mr. Davies, following the French version of Burnouf, takes them to mean "the creation and its end."
+
+[^g6_6_40_1_n3]: Sankara seems to connect the genitive Jagatas with achitas Sreedhara connects it (which is natural) with Kshayaya, which I accept.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

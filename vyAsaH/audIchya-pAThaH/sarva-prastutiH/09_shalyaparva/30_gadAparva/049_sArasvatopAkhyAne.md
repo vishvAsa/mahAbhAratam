@@ -29,6 +29,11 @@ title_full = "049 इन्द्रतीर्थ, रामतीर्थ, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "The mighty chief of the Yadus, having proceeded to Indra's tirtha, bathed there according to due rites and gave away wealth and gems unto the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रतीर्थं ततो गत्वा यदूनां प्रवरो बलः।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There the chief of the celestials had performed a hundred horse sacrifices and given away enormous wealth unto Brihaspati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ह्यमरराजोऽसावीजे क्रतुशतेन च।  
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, through the assistance of Brahmanas conversant with the Vedas, Shakra performed all those sacrifices there, according to rites ordained (in the scriptures). Those sacrifices were such that everything in them was unstinted. Steeds of all kinds were brought there. The gifts to Brahmanas were profuse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having duly completed those hundred sacrifices, O chief of the Bharatas, Shakra of great splendour came to be called by the name of Satakratu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् क्रतून् भरतश्रेष्ठ शतकृत्वो महाद्युतिः।  
@@ -118,6 +138,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That auspicious and sacred tirtha, capable of cleansing from every sin, thereupon came to be called after his name as Indra-tirtha. Having duly bathed there, Baladeva worshipped the Brahmanas with presents of excellent food and robes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +164,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then proceeded to that auspicious and foremost of tirthas called after the name of Rama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +199,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The highly blessed Rama of Bhrigu's race, endued with great ascetic merit, repeatedly subjugated the Earth and slew all the foremost of Kshatriyas. (After achieving such feats) Rama performed in that tirtha a Vajapeya sacrifice and a hundred horse sacrifices through the assistance of his preceptor Kasyapa, that best of Munis. There, as sacrificial fee, Rama gave unto his preceptor the whole earth with her oceans.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +238,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great Rama, having duly bathed there, made presents unto the Brahmanas, O Janamejaya, and worshipped them thus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्त्वा च दानं विविधं नानारत्नसमन्वितम्।  
@@ -229,6 +269,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having made diverse present consisting of diverse kinds of gems as also kine and elephants and female slaves and sheep and goats, he then retired into the woods. Having bathed in that sacred and foremost of tirthas that was the resort of gods and regenerate Rishis, Baladeva duly worshipped the ascetics there, and then proceeded to the tirtha called Yamuna. Endued with great effulgence, Varuna, the highly blessed son of Aditi, had in days of yore performed in that tirtha the Rajasuya sacrifice, O lord of Earth! Having in battle subjugated both men and celestials and Gandharvas and Rakshasas, Varuna, O king, that slayer of hostile heroes, performed his grand sacrifice in that tirtha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +322,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon the commencement of that foremost of sacrifices, a battle ensued between the gods and the Danavas inspiring the three worlds with terror.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् क्रतुवरे वृत्ते संग्रामः समजायत।  
@@ -296,6 +346,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the completion of that foremost of sacrifices, the Rajasuya (of Varuna), a terrible battle, O Janamejaya, ensued amongst the Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +372,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The ever-liberal and puissant Baladeva having worshipped the Rishis there, made many presents unto those that desired them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापि लाङ्गली देव ऋषीनभ्यर्च्य पूजया।  
@@ -337,6 +397,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Filled with joy and praised by the great Rishis, Baladeva, that hero ever decked with garlands of wild flowers and possessed of eyes like lotus leaves, then proceeded to the tirtha called Aditya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनमाली ततो हृष्टः स्तूयमानो महर्षिभिः।  
@@ -356,6 +421,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, O best of kings, the adorable Surya of great splendour, having performed a sacrifice, obtained the sovereignty of all luminous bodies (in the universe) and acquired also his great energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +449,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, in that tirtha situated on the bank of that river, all the gods with Vasava at their head, the Viswedevas, the Maruts, the Gandharvas, the Apsaras, the Island-born (Vyasa), Suka, Krishna the slayer of Madhu, the Yakshas, the Rakshasas, and the Pisachas, O king, and diverse others, numbering by thousands, all crowned with ascetic success, always reside.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +489,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed in that auspicious and sacred tirtha of the Sarasvati, Vishnu himself, having in days of yore slain the Asuras, Madhu and Kaitabha, had, O chief of the Bharatas, performed his ablutions. The island-born (Vyasa) also, of virtuous soul, O Bharata, having bathed in that tirtha, obtained great Yoga powers and attained to high success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तीर्थे सरस्वत्याः शिवे पुण्ये परंतप ॥ २१ ॥  
@@ -446,6 +526,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with great ascetic merit, the Rishi Asita-Devala also, having bathed in that very tirtha with soul rapt in high Yoga meditation, obtained great Yoga powers."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

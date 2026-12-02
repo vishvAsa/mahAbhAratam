@@ -29,6 +29,11 @@ title_full = "095 विजयाभिलाषी राजाके धर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'If a Kshatriya desires to subjugate another Kshatriya in battle, how should the former act in the matter of that victory? Questioned by me, do thou answer it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ यो विजिगीषेत क्षत्रियः क्षत्रियं युधि।  
@@ -68,6 +73,11 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'The king, with or without an army at his back, entering the dominions of the king he would subjugate, should say unto all the people, 'I am your king. I shall always protect you. Give me the just tribute or encounter me in battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ससहायोऽसहायो वा राष्ट्रमागम्य भूमिपः।  
@@ -95,6 +105,11 @@ _भीष्मजीने कहा—_ राजन्! पहले रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the people accept him for their king, there need not be any fighting.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चेदक्षत्रियाः सन्तो विरुध्येरन् कथंचन।  
@@ -114,6 +129,13 @@ _भीष्मजीने कहा—_ राजन्! पहले रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, without being Kshatriyas by birth, they show signs of hostility, they should then, observant as they are of practices not laid down for them, be sought to be restrained by every means. People of the other orders do take up arms (for resisting the invader) if they behold the Kshatriya unarmed for fight, incapable of protecting himself, and making too much of the enemy.' [^g12_12_95_2_n1]
+
+[^g12_12_95_2_n1]: The sense is that although it is laid down that kings should fight with those only that are of the kingly order, yet when the Kshatriyas do not arm themselves for resisting an invader, or other orders may fight for putting down those that so arm themselves against the kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +173,13 @@ _भीष्मजीने कहा—_ राजन्! पहले रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said 'Tell me, O grandsire, how that Kshatriya king should conduct himself in fight who advances against another Kshatriya king.'
+
+"Bhishma said, 'A Kshatriya must not put on armour for fighting a Kshatriya unclad in mail.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथः यः क्षत्रियो राजा क्षत्रियं प्रत्युपाव्रजेत्।  
@@ -183,6 +212,11 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should fight one, and abandon the opponent when the latter becomes disabled. If the enemy comes clad in mail, his opponent also should put on mail.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवासन्नद्धकवचो योद्धव्यः क्षत्रियो रणे।  
@@ -203,6 +237,11 @@ _भीष्मजीने कहा—_ राजन्! जो कवच ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the enemy advances backed by an army, one should, backed by an army, challenge him to battle. If the enemy fights aided by deceit, he should be met with the aid of deceit. If, on the other hand, he fights fairly, he should be resisted with fair means.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेत् सन्नद्ध आगच्छेत् सन्नद्धव्यं ततो भवेत्।  
@@ -222,6 +261,11 @@ _भीष्मजीने कहा—_ राजन्! जो कवच ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should not on horseback proceed against a car-warrior.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +307,11 @@ _भीष्मजीने कहा—_ राजन्! जो कवच ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A car-warrior should proceed against a car-warrior.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इषुर्लिप्तो न कर्णी स्यादसतामेतदायुधम्।  
@@ -287,6 +336,11 @@ _भीष्मजीने कहा—_ राजन्! जो कवच ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When an antagonist has fallen into distress, he should not be struck; nor should one that has been frightened, nor one that has been vanquished.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +388,11 @@ _भीष्मजीने कहा—_ राजन्! जो कवच ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither poisoned nor barbed arrows should be used.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्व्रणश्च स मोक्तव्य एष धर्मः सनातनः।  
@@ -354,6 +413,11 @@ _भीष्मजीने कहा—_ राजन्! जो कवच ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These are the weapons of the wicked. One should fight righteously, without yielding to wrath or desiring to slay. A weak or wounded man should not be slain, or one that is sonless; or one whose weapon has been broken; or one that has fallen into distress; or one whose bow-string has been cut; or one that has lost his vehicle. A wounded opponent should either be sent to his own home, or, if brought to the victor's quarters, should have his wounds attended to by skilful surgeons. When in consequence of a quarrel between righteous kings, a righteous warrior falls into distress, (his wounds should be attended to and) when cured he should be set at liberty. This is the eternal duty. Manu himself, the son of the Self-born (Brahman), has said that battles should be fought fairly. The righteous should always act righteously towards those that are righteous. They should adhere to righteousness without destroying it. If a Kshatriya, whose duty it is to fight righteously, wins a victory by unrighteous means, he becomes sinful. Of deceitful conduct, such a person is said to slay his own self. Such is the practice of those that are wicked. Even he that is wicked should be subdued by fair means. It is better to lay down life itself in the observance of righteousness than to win victory by sinful means.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +477,11 @@ _भीष्मजीने कहा—_ राजन्! जो कवच ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a cow, O king, perpetrated sin does not immediately produce its fruits. That sin overwhelms the perpetrator after consuming his roots and branches. A sinful person, acquiring wealth by sinful means, rejoices greatly. But the sinner, gaining advancement by sinful ways, becomes wedded to sin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाधर्मश्चरितो राजन् सद्यः फलति गौरिव ॥ १७ ॥  
@@ -441,6 +510,11 @@ _भीष्मजीने कहा—_ राजन्! जो कवच ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thinking that virtue has no efficacy, he jeers at men of righteous behaviour. Disbelieving in virtue, he at last meets with destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,6 +549,11 @@ _भीष्मजीने कहा—_ राजन्! जो कवच ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though enmeshed in the noose of Varuna, he still regards himself immortal. Like unto a large leathern bag puffed up with wind, the sinner dissociates himself entirely from virtue. Soon, however, he disappears like a tree on the riverside washed away with its very roots.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महादृतिरिवाध्मातः सुकृते नैव वर्तते।  
@@ -505,6 +584,15 @@ _भीष्मजीने कहा—_ राजन्! जो कवच ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then people, beholding him resemble an earthen pot broken on a stony surface, speak of him as he deserves. The king should, therefore, seek both victory and the enhancement of his resources, by righteous means.'" [^g12_12_95_4_n1] [^g12_12_95_4_n2]
+
+[^g12_12_95_4_n1]: The Bengal reading of this verse, which I adopt, is better than the Bombay reading. The Bengal reading is more consistent with what follows in verse 8. If the Bombay reading be adopted, the translation would run thus:--"One should not fight a Kshatriya in battle unless he has put on armour. One should fight with one, after challenging in those words--'Shoot, for I am shooting at thee." K.P. Singh's rendering is substantially correct. The Burdwan version, as usual, is wrong.
+
+[^g12_12_95_4_n2]: The distress referred to here is of being unhorsed or deprived of car or of weapons, etc.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "108 गरुडका गालवसे पूर्व दि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Garuda said, 'O Galava, commanded I have been by God, who is the cause of all knowledge. I ask thee, towards which quarter shall I first take thee to see what lie there?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुशिष्टोऽस्मि देवेन गालवाज्ञातयोनिना ।  
@@ -61,6 +66,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The eastern, the southern, the western, or the northern, towards which, O best of regenerate persons, shall I go, O Galava?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वां वा दक्षिणां वाहमथवा पश्चिमां दिशम्।  
@@ -84,6 +94,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That quarter towards which Surya the illuminator of the universe first riseth; where, at eve, the Sadhyas engage in their ascetic austerities; where that Intelligence, which pervades the whole universe first springeth; where the two eyes of Dharma, as well as he himself, are stationed; where the clarified butter first poured in sacrifice subsequently flowed all around; that quarter, O best of all regenerate persons, is the gate of Day and Time.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +143,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There the daughters of Daksha, in primeval times, gave birth to their children. There the sons of Kasyapa first multiplied.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र पूर्वं प्रसूता वै दाक्षायण्यः प्रजाः स्त्रियः।  
@@ -152,6 +172,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That quarter is the source of all the prosperity of the gods, for it was there that Sakra was first anointed as the king of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +205,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was there, O regenerate Rishi, that both Indra and the gods underwent their ascetic penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मात् कारणाद् ब्रह्मन् पूर्वेत्येषा दिगुच्यते।  
@@ -205,6 +235,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is for this, O Brahmana, that this quarter is called Purva (the first).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +271,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And because in the earliest of times this quarter was overspread by the Suras, it is for this that it is called Purva. The gods, desirous of prosperity, performed all their religious ceremonies here. It was here that the divine Creator of the universe first sang the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र वेदाञ्जगौ पूर्वं भगवाल्ँलोकभावनः।  
@@ -262,6 +302,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was here that the Gayatri was first preached by Surya unto the reciters of that sacred hymn. It was here, O best of Brahmanas, that the Yajurvedas were delivered by Surya (unto Yajnavalkya).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र दत्तानि सूर्येण यजूंषि द्विजसत्तम।  
@@ -286,6 +331,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was here that the Soma juice, sanctified by boons, was first drunk in sacrifices by Suras. It was here that the Homa-fires, (gratified by mantras), first drank articles of cognate origin. It was here that Varuna first repaired to the nether regions, and attained to all his prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +362,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was here, O bull among the twice-born, that the birth, growth, and death of the ancient Vasishtha took place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र पूर्वं वसिष्ठस्य पौराणस्य द्विजर्षभ।  
@@ -336,6 +391,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here first grew the hundred different branches of Om! It was here that the smoke-eating Munis are the smoke of sacrificial fires.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +422,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was in that region that myriads of boars and other animals were killed by Sakra and offered as sacrificial portions unto the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रोक्षिता यत्र बहवो वराहाद्या मृगा वने।  
@@ -381,6 +446,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is here that the thousand-rayed sun, arising, consumeth, out of ire, all those that are wicked and ungrateful among men and the Asuras. This is the gate of the three worlds. This is the path of heaven and felicity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +477,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This quarter is called Purva (east). We will go hither, if it pleaseth thee. I shall always do what is agreeable to him who is my friend.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् द्वारं त्रिलोकस्य स्वर्गस्य च सुखस्य च।  
@@ -431,6 +506,15 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me, O Galava, if any other quarter pleaseth thee, for we will then go there. Listen now to what I say of another quarter.'" [^g5_5_108_1_n1] [^g5_5_108_1_n2]
+
+[^g5_5_108_1_n1]: These articles of cognate origin are clarified butter, milk, and other things used as libations in sacrifices.
+
+[^g5_5_108_1_n2]: i.e., the subdivisions of the Pranava, the mysterious Mantra, which is the beginning of everything, were first promulgated here. Nilakantha supposes this to refer to the origin of the Vedas, the Upanishads, and the various branches of the Srutis and the Smritis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

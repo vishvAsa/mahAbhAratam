@@ -29,6 +29,11 @@ title_full = "002 प्रजापति मनुके वंशका व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O grandsire, O wisest of men, O thou that art learned in all the scriptures, I have listened to this great story, O foremost of intelligent men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामह महाप्राज्ञ सर्वशास्त्रविशारद ।  
@@ -54,6 +59,11 @@ _युधिष्ठिरने कहा—_ बुद्धिमानो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am desirous of again hearing the recital of some history full of religious instruction, and it behoves thee to gratify me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयस्तु श्रोतुमिच्छामि धर्मार्थसहितं नृप।  
@@ -78,6 +88,11 @@ _युधिष्ठिरने कहा—_ बुद्धिमानो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lord of Earth, tell me if any householder has ever succeeded in conquering Mrityu by the practice of virtue. Do thou recite this to me with all details!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +124,11 @@ _युधिष्ठिरने कहा—_ बुद्धिमानो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'This ancient history is recited as an illustration of the subject of the conquest by a householder, over Mrityu, through the practice of virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -128,6 +148,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Prajapati Manu had a son, O king, of the name of the Ikshwaku. Of that king, illustrious as Surya, were born a hundred sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +174,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His tenth son, O Bharata, was named Dasaswa, and this virtuous prince of infallible prowess became the king of Mahismati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशमस्तस्य पुत्रस्तु दशाश्वो नाम भारत।  
@@ -168,6 +198,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dasaswa's son, O king, was a righteous prince whose mind was constantly devoted to the practice of truth and charity and devotion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +224,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He was known by the name of Madiraswa and ruled over the Earth as her lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मदिराश्व इति ख्यातः पृथिव्यां पृथिवीपतिः।  
@@ -208,6 +248,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He was constantly devoted to the study of the Vedas as also of the science of arms. Madiraswa's son was the king named Dyutimat who possessed great good fortune and power and strength and energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +274,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dyutimat's son was the highly devout and pious king who was famous in all the worlds under the name of Suvira. His soul was intent on religion and he possessed wealth like another Indra, the lord of the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +307,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Suvira too had a son who was invincible in battle, and who was the best of all warriors and known by the name of Sudurjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवीरस्य तु पुत्रोऽभूत् सर्वसंग्रामदुर्जयः ॥ ११ ॥  
@@ -283,6 +338,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Durjya too, possessed of a body like that of Indra, had a son who beamed with splendour like that of fire. He was the great monarch named Duryodhana who was one of the foremost of royal sages.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्जयस्येन्द्रवपुषः पुत्रोऽश्विसदृशद्युतिः ॥ १२ ॥  
@@ -308,6 +368,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indra used to pour rain profusely in the kingdom of this monarch, who never fled from the battlefield and was possessed of valour like unto Indra himself. The cities and the kingdom of this king were filled with riches and gems and cattle and grain of various kinds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +426,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was no miser in his kingdom nor any person afflicted with distress or poverty. Nor was there in his kingdom any person that was weak in body or afflicted with disease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तस्य विषये चाभूत् कृपणो नापि दुर्गतः ॥ १५ ॥  
@@ -392,6 +462,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king was very clever, smooth in speech, without envy, a master of his passions, of a righteous soul, full of compassion, endued with prowess, and not given to boasting. He performed sacrifices, and was self-restrained and intelligent, devoted to Brahmanas and Truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदक्षिणो मधुरवागनसूयुर्जितेन्द्रियः ।  
@@ -419,6 +494,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He never humiliated others, and was charitable, and learned in the Vedas and the Vedanta.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्वा च दान्तो मेधावी ब्रह्मण्यः सत्यसङ्गरः।  
@@ -438,6 +518,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The celestial river Narmada, auspicious and sacred and of cool waters, in her own nature, O Bharata, courted him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +550,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He begot upon that river, a lotus-eyed daughter, by name Sudarsana, who was, O king, endued with great beauty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां जज्ञे तदा नद्यां कन्या राजीवलोचना।  
@@ -485,6 +575,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No creature, O Yudhisthira, had ever been born before among womankind, that was, possessed of such beauty as that excellent damsel who was the daughter of Duryodhana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तादृग्रूपा न नारीषु भूतपूर्वा युधिष्ठिर।  
@@ -504,6 +599,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The god Agni himself courted the beautiful princess Sudarsana, and taking the shape of a Brahmana, O monarch, sought her hand from the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -555,6 +655,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king was unwilling to give his daughter in marriage to the Brahmana who was poor and not of the same rank with himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य वितते यज्ञे नष्टोऽभूद्धव्यवाहनः।  
@@ -580,6 +685,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon Agni vanished from his great sacrifice. The king, grieved at heart, then addressed the Brahmanas, saying,--Of what sin have I, ye excellent Brahmanas, or you, been guilty, that Agni should disappear from this sacrifice, even as good done unto wicked men disappears from their estimation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुष्कृतं मम किं नु स्याद् भवतां वा द्विजर्षभाः।  
@@ -599,6 +709,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Great, indeed, must that sin of ours be for which Agni has thus disappeared. Either must the sin be yours, or, it must be mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +735,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do you fully investigate the matter.--Then hearing the king's words, O foremost prince of Bharata's race, the Brahmanas, restraining speech, sought with concentrated faculties the protection of the god of fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र राज्ञो वचः श्रुत्वा विप्रास्ते भरतर्षभ।  
@@ -640,6 +760,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The divine carrier of oblations, resplendent as the autumnal Sun, appeared before them, enveloping his self in glorious refulgence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् दर्शयामास तदा भगवान् हव्यवाहनः।  
@@ -659,6 +784,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The high-souled Agni then addressed those excellent Brahmanas, saying,--I seek the daughter of Duryodhana for my own self.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -704,6 +834,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this all those Brahmanas were struck with wonder, and rising on the morrow, they related to the king what had been said by the fire-god.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -751,6 +886,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wise monarch, hearing the words of those utterers of Brahma, was delighted at heart, and said,--Be it so.--The king craved a boon of the illustrious fire-god as the marriage dower,--Do thou, O Agni, deign to remain always with us here.--Be it so--said the divine Agni to that lord of Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमाह भगवानग्निरेवमस्त्विति पार्थिवम् ।  
@@ -771,6 +911,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this reason Agni has always been present in the kingdom of Mahismati to this day, and was seen by Sahadeva in course of his conquering expedition to the south.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -803,6 +948,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the king gave his daughter, dressed in new garments and decked with jewels, to the high-souled deity, and Agni too accepted, according to Vedic rites, the princess Sudarsana as his bride, even as he accepts libations of clarified butter at sacrifices, Agni was well pleased with her appearance, her beauty, grace, character, and nobility of birth, and was minded to beget offspring upon her. And a son by Agni, of the name of Sudarsana, was soon born of her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +1012,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sudarsana also was, in appearance, as beautiful as the full moon, and even in his childhood he attained to a knowledge of the supreme and everlasting Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः समभवत् पुत्रो नाम्नाऽऽग्नेयः सुदर्शनः ॥ ३६ ॥  
@@ -898,6 +1053,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was also a king of the name of Oghavat, who was the grandfather of Nriga. He had a daughter of the name of Oghavati, and a son too of the name of Ogharatha born unto him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथौघवान् नाम नृपो नृगस्यासीत् पितामहः।  
@@ -917,6 +1077,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Oghavat gave his daughter Oghavati, beautiful as a goddess, to the learned Sudarsana for wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -938,6 +1103,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sudarsana, O king, leading the life of a householder with Oghavati, used to dwell in Kurukshetra with her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गृहस्थाश्रमरतस्तया सह सुदर्शनः।  
@@ -957,6 +1127,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This intelligent prince of blazing energy took the vow, O lord, of conquering Death by leading the life of even a householder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -982,6 +1157,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Agni, O king, said to Oghavati,--Do thou never act contrary to (the wishes of) those that seek our hospitality. Thou shouldst make no scruple about the means by which guests are to be welcomed, even if thou have to offer thy own person.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1033,6 +1213,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O beautiful one, this vow is always present in the mind, since for householders, there is no higher virtue than hospitality accorded to guests.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् व्रतं मम सदा हृदि सम्परिवर्तते।  
@@ -1078,6 +1263,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou always bear this in mind without ever doubting it, if my words be any authority with thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्क्रान्ते मयि कल्याणि तथा संनिहितेऽनघे।  
@@ -1097,6 +1287,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sinless and blessed one, if thou hast any faith in me, do thou never disregard a guest whether I be at thy side or at a distance from thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1129,6 +1324,13 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto him, with hands clasped and placed on her head, Oghavati replied, saying,--'I shall leave nothing undone of what thou commandest me.--Then Mrityu, O king, desiring to over-reach Sudarsana, began to watch him for finding out his lathes. On a certain occasion, when the son of Agni went out to fetch firewood from the forest, a graceful Brahmana sought the hospitality of Oghavati with these words:--O beautiful lady, if thou hast any faith in the virtue of hospitality as prescribed for householders, then I would request thee to extend the rites of hospitality to me to-day.--The princess of great fame, thus addressed by that Brahmana, O king, welcomed him according to the rites prescribed in the Vedas. Having offered him a seat, and water to wash his feet, she enquired, saying,--What is thy business? What can I offer thee? The Brahmana said unto her,--My business is with thy person, O blessed one. Do thou act accordingly without any hesitation in thy mind.
+
+If the duties prescribed for householders be acceptable to thee, do thou, O princess, gratify me by offering up thy person to me.--Though tempted by the princess with offers of diverse other things, the Brahmana, however, did not ask for any other gift than the offer of her own person. Seeing him resolved, that lady, remembering the directions which had before been given to her by her husband, but overcome with shame, said, to that excellent Brahmana,--Be it so.--Remembering the words of her husband who was desirous of acquiring the virtue of householders, she cheerfully approached the regenerate Rishi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जिगीषमाणस्तु गृहे तदा मृत्युः सुदर्शनम्।  
@@ -1160,6 +1362,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile, the son of Agni, having collected his firewood, returned to his home. Mrityu, with his fierce and inexorable nature, was constantly by his side, even, as one attends upon one's devoted friend. When the son of Pavaka returned to his own hermitage, he called Oghavati by name, and (receiving no answer) repeatedly, exclaimed,--Whether art thou gone?--But the chaste lady, devoted to her husband, being then locked in the arms of that Brahmana, gave no reply to her husband.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इध्मार्धं तु गते तस्मिन्नग्निपुत्रे सुदर्शने।  
@@ -1184,6 +1391,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, that chaste woman, considering herself contaminated became speechless, overcome with shame.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1257,6 +1469,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sudarsana, addressing her again, exclaimed,--Where can my chaste wife be?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामब्रवीत् ततो विप्रो राजपुत्रीं सुदर्शनाम्।  
@@ -1306,6 +1523,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whither has she gone?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1497,6 +1719,13 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nothing can be of greater moment to me than this (her disappearance).
+
+Why does not that simple and truthful lady, devoted to her husband, alas, answer to my call today as she used to do before with sweet smiles? Then that Brahmana, who was within the hut, thus replied to Sudarsana,--Do thou learn, O son of Pavaka, that a Brahmana guest has arrived, and though tempted by this thy wife with diverse other offers of welcome, I have, O best of Brahmanas, desired only her person, and this fair-faced lady is engaged in welcoming me with due rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उटजस्थस्तु तं विप्रः प्रत्युवाच सुदर्शनम्।  
@@ -1542,6 +1771,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art at liberty to do whatever thou thinkest to be suitable to this occasion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन विधिना सेयं मामर्च्छति शुभानना।  
@@ -1573,6 +1807,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Mrityu, armed with the iron club, pursued the Rishi at that moment, desirous of compassing the destruction of one that would, he thought, deviate from his promise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कूटमुद्‌गरहस्तस्तु मृत्युस्तं वै समन्वगात्।  
@@ -1597,6 +1836,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sudarsana was struck with wonder, but casting off all jealousy and anger by look, word, deed, or thought, said,--Do thou enjoy thyself, O Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1638,6 +1882,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is a great pleasure to me. A householder obtain the highest merit by honouring a guest. It is said by the learned that, as regards the householder, there is no higher merit than what results unto him from a guest departing from his house after having been duly honoured by him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिथिः पूजितो यस्य गृहस्थस्य तु गच्छति।  
@@ -1657,6 +1906,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My life, my wife, and whatever other worldly possessions I have, are all dedicated to the use of my guests.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1700,6 +1954,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this is the vow that I have taken.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवी वायुराकाशमापो ज्योतिश्च पञ्चमम्।  
@@ -1727,6 +1986,13 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As I have truly made this statement, by that truth, O Brahmana, I shall attain to the knowledge of Self.
+
+O foremost of virtuous men, the five elements, viz., fire, air, earth, water, and sky, and the mind, the intellect and the Soul, and time and space and the ten organs of sense, are all present in the bodies of men, and always witness the good and evil deeds that men do. This truth has today been uttered by me, and let the gods bless me for it or destroy me if I have spoken falsely.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैषा नानृता वाणी मयाद्य समुदीरिता।  
@@ -1752,6 +2018,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this, O Bharata, there arose in all directions, in repeated echoes, a voice, crying,--This is true, this is not false. Then that Brahmana came out of the hovel, and like the wind rising and encompassing both Earth and sky, and making the three worlds echo with Vedic sounds, and calling that virtuous man by name, and congratulating him said,--O sinless one, I am Dharma; All glory to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1792,6 +2063,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I came here, O truth-loving one, to try thee, and I am well pleased with thee by knowing thee to be virtuous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1844,6 +2120,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast subdued and conquered Mrityu who always has pursued thee, seeking thy laches?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विजितश्च त्वया मृत्युर्योऽयं त्वामनुगच्छति।  
@@ -1863,6 +2144,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O best of men, no one in the three worlds has the ability to insult, even with looks, this chaste lady devoted to her husband, far less to touch her person. She has been protected from defilement by thy virtue and by her own chastity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1890,6 +2176,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There can be nothing contrary to what this proud lady will say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षिता त्वद्‌गुणैरेषा पतिव्रतगुणैस्तथा ।  
@@ -1911,6 +2202,15 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This utterer of Brahma, endued with austere penances, shall, for the salvation of the world, be metamorphosed into a mighty river.
+
+And thou shalt attain to all the worlds in this thy body, and as truly as the science of Yoga is within her control, this highly blessed lady will follow thee with only half of her corporeal self, and with the other half will she be celebrated as the river Oghavati! And thou shalt attain with her to all the worlds that acquired through penances, Those eternal and everlasting worlds from which none cometh back will be attained by thee even in this gross body of thine. Thou hast conquered Death, and attained to the highest of all felicities, and by thy own power (of mind), attaining to the speed of thought, thou hast risen above the power of the five elements! By thus adhering to the duties of a householder, thou hast conquered thy passions, desires, and anger, and this princess, O prince of virtuous men has, by serving thee, conquered affliction, desire, illusion, enmity and lassitude of mind!'
+
+"Bhishma continued, 'Then the glorious Vasava (the lord of the gods), riding in a fine chariot drawn by a thousand white horses, approached that Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1987,6 +2287,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Death and Soul, all the worlds, all the elements, intellect, mind, time, and space as also desire and wrath, were all conquered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चभूतान्यतिक्रान्तः स्ववीर्याच्च मनोजवः ।  
@@ -2011,6 +2316,11 @@ _भीष्मजीने कहा—_ राजन्! एक गृहस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There-fore, O best of men, do thou bear this in mind, that to a householder there is no higher divinity than the guest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2068,6 +2378,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is said by the learned that the blessings of an honoured guest are more efficacious than the merit of a hundred sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृत्युरात्मा च लोकाश्च जिता भूतानि पञ्च च।  
@@ -2124,6 +2439,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whenever a deserving guest seeks the hospitality of a householder and is not honoured by him, he takes away (with him) all the virtues of the latter giving him his sins (in return).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिथिः पूजितो यद्धि ध्यायते मनसा शुभम्।  
@@ -2148,6 +2468,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have now recited to thee, my son, this excellent story as to how Death was conquered of old by a householder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2180,6 +2505,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The recital of this excellent story confers glory, fame, and longevity (upon those that listen to it).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते कथितं पुत्र मयाऽऽख्यानमनुत्तमम्।  
@@ -2206,6 +2536,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man that seeks worldly prosperity should consider it as efficacious in removing all evil.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्यं यशस्यमायुष्यमिदमाख्यानमुत्तमम् ।  
@@ -2230,6 +2565,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, the learned man that daily recites this story of the life of Sudarsana attains to the regions of the blessed.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

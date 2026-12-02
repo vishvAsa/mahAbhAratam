@@ -34,6 +34,11 @@ title_full = "075 गान्धारीकी धृतराष्ट्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--'O monarch, it was then that the virtuous Gandhari, afflicted with grief on account of her affection for her sons, addressed king Dhritarashtra and said, "When Duryodhana was born, Vidura of great intelligence had said, 'It is well to send this disgrace of the race to the other world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीन्महाराज धृतराष्ट्रं जनेश्वरम् ।  
@@ -59,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He cried repeatedly and dissonantly like a jackal. It is certain he will prove the destruction of our race. Take this to heart, O king of the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जाते दुर्योधने क्षत्ता महामतिरभाषत।  
@@ -75,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 जाते दुर्योधने क्षत्ता महामतिरभाषत।  
 नीयतां परलोकाय साध्वयं कुलपासनः॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शत्रुसाद्गमयन् इत्यत्र ऽतदधीनकार्त्स्न्ययोर्वा सात्ऽ इति वचनात् शत्रुसात् शत्र्वधीनं गमयन् प्रापयन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -84,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, sink not, for thy own fault, into an ocean of calamity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lord, accord not thy approbation to the counsels of the wicked ones of immature years. Be not thou the cause of the terrible destruction of this race. Who is there that will break an embankment which hath been completed, or re-kindle a conflagration which hath been extinguished? O bull of the Bharata race, who is there that will provoke the peaceful sons of Pritha? Thou rememberest, O Ajamida, everything, but still I will call thy attention to this. The scriptures can never control the wicked-minded for good or evil. And, O king, a person of immature understanding will never act as one of mature years. Let thy sons follow thee as their leader.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +157,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let them not be separated from thee for ever (by losing their lives).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा कुलस्य क्षये घोरे कारणं त्वं भविष्यसि।  
@@ -156,6 +186,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 धमेत् उद्बोधयेत् ॥५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विवर्त्य विशेषेण वर्तयित्वा अलङ्कृत्येत्यर्थः । ऽविभज्यऽ इति पाठे भुजद्वये विभक्तौ कृत्वेत्यर्थः ।
+
+अज्ञातसात्पुनर्द्यूतम् इत्यत्र तथा पूर्वोक्तप्रकारेण एकं वर्षं अज्ञातसात् सर्वे अज्ञाता भूत्वा निवसेम । अतः पुनर्द्यूतं प्रवर्ततामिति योजना ।
 </details>
 </details>
 
@@ -187,6 +224,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, at my word, O king, abandon this wretch of our race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वन्नेत्राः सन्तु ते पुत्रा मा त्वां दीर्णाः प्रहासिषुः।  
@@ -202,6 +244,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 त्वन्नेत्राः त्वमेव नेता येषां ते त्वन्नेत्राः । दीर्णाः त्वत्तो भिन्नमर्यादाः सन्तः प्रहासिषुः जीवितत्यागेनेति शेषः ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वन्नेत्रा इत्यत्र त्वन्नेत्राः १ त्वमेव नेता प्रेरको येषां ते तथोक्ताः जीर्णाः नष्टाः ते पुत्राः त्वां मा प्रहासिषुः ऽओहाङ् त्यागेऽ इति धातौः लुङि बहुवचनम् मा त्यजन्त्वित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -211,6 +258,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou couldst not, O king, from parental affection, do it before. Know that the time hath come for the destruction of race through him. Err not, O king. Let thy mind, guided by counsels of peace, virtue, and true policy, be what it naturally is.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +285,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That prosperity which is acquired by the aid of wicked acts, is soon destroyed; while that which is won by mild means taketh root and descendeth from generation to generation."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +314,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 मा प्रमादीः अनवहितो मा भूः मृदुप्रौढा मृदुषु समाहिता सती प्रौढा भूत्वा ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रध्वंसिनी इत्यत्र क्रूरसमाश्रिता क्रूरेषु मर्त्येषु समाश्रिता श्रीः सम्पत् प्रध्वंसिनी तस्यैव नाशकरी । मृदुप्रौढा मृदुभिः शान्तैः प्रकर्षेण ऊढा अङ्गीकृता श्रीः सम्पत् पुत्रपौत्रपर्यन्तं स्थिरीभवतीत्यर्थः ।  
+॥ इति नवाधिकशततमोऽध्यायः ॥  
+॥ अथ दशाधिकशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -266,6 +330,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The king, thus addressed by Gandhari who pointed out to him in such language the path of virtue, replied unto her, saying,--'If the destruction of our race is come, let it take place freely. I am ill able to prevent it. Let it be as they (these my sons) desire. Let the Pandavas return.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +366,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And let my sons again gamble with the sons of Pandu."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

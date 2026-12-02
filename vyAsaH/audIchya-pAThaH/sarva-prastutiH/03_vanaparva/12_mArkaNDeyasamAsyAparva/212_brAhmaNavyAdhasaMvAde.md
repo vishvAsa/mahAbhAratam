@@ -29,6 +29,11 @@ title_full = "212 तीनों गुणोंके स्वरूप औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Markandeya continued, "O Bharata, the fowler having expounded these abstruse points, the Brahmana with great attention again enquired of him about these subtle topics.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तु सूक्ष्मे कथिते धर्मव्याधेन भारत।  
@@ -59,6 +64,11 @@ _मार्कण्डेयजी कहते हैं—_ भारत! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmana said, 'Do thou truly describe to me, who now duly ask thee, the respective virtues of the qualities of sattwa, rajas, and tamas.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वस्य रजसश्चैव तमसश्च यथातथम्।  
@@ -84,6 +94,11 @@ _ब्राह्मण बोला—_ व्याध! मैं यहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fowler replied, 'Very well, I shall tell thee what thou hast asked. I shall describe separately their respective virtues, do thou listen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते कथयिष्यामि यन्मां त्वं परिपृच्छसि।  
@@ -103,6 +118,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of them tamas is characterised by illusion (spiritual), rajas incites (men to action), sattwa is of great grandeur, and on that account, it is said to be the greatest of them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +150,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who is greatly under the influence of spiritual ignorance, who is foolish, senseless and given to dreaming, who is idle, unenergetic and swayed by anger and haughtiness, is said to be under the influence of tamas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविद्याबहुलो मूढः स्वप्नशीलो विचेतनः।  
@@ -154,6 +179,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Brahmana rishi, that excellent man who is agreeable in speech, thoughtful, free from envy, industrious in action from an eager desire to reap its fruits, and of warm temperament, is said to be under the influence of rajas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +210,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he who is resolute, patient, not subject to anger, free from malice, and is not skilful in action from want of a selfish desire to reap its fruits, wise and forbearing, is said to be under the influence of sattwa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकाशबहुलो धीरो निर्विधित्सोऽनसूयकः ।  
@@ -199,6 +234,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When a man endowed with the sattwa quality, is influenced by worldliness, he suffers misery; but he hates worldliness, when he realises its full significance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +296,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then a feeling of indifference to worldly affairs begins to influence him. And then his pride decreases, and uprightness becomes more prominent, and his conflicting moral sentiments are reconciled. And then self-restraint in any matter becomes unnecessary.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य सर्वद्वन्द्वानि प्रशाम्यन्ति परस्परम्।  
@@ -281,6 +326,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A man, O Brahmana, may be born in the Sudra caste, but if he is possessed of good qualities, he may attain the state of Vaisya and similarly that of a Kshatriya, and if he is steadfast in rectitude, he may even become a Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रयोनौ हि जातस्य सद्गुणानुपतिष्ठतः।  
@@ -305,6 +355,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have described to thee these virtues, what else dost thou wish to learn?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

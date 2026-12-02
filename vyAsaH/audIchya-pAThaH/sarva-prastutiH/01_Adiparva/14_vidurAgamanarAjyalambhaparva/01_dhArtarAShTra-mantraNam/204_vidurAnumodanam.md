@@ -33,6 +33,13 @@ title_full = "204 विदुरजीकी सम्मति—द्रो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Viduragamana Parva continued)
+
+"Vaisampayana said, 'After Drona had ceased, Vidura spoke, saying, 'O monarch, thy friends without doubt, are saying unto thee what is for thy good. But as thou art unwilling to listen to what they say, their words scarcely find a place in thy ears.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् निःसंशयं श्रेयो वाच्यस्त्वमसि बान्धवैः।  
@@ -59,6 +66,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What that foremost one of Kuru's race, viz., Bhishma, the son of Santanu, hath said, is excellent and is for thy good. But thou dost not listen to it. The preceptor Drona also hath said much that is for thy good which however Karna, the son of Radha, doth not regard to be such. But, O king, reflecting hard I do not find any one who is better a friend to thee than either of these two lions among men (viz., Bhishma and Drona), or any one who excels either of them in wisdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +119,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These two, old in years, in wisdom, and in learning, always regard thee, O king, and the sons of Pandu with equal eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमौ हि वृद्धौ वयसा प्रज्ञया च श्रुतेन च।  
@@ -126,6 +143,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, O king of Bharata's race, they are both, in virtue and truthfulness, not inferior to Rama, the son of Dasaratha, and Gaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +199,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Never before did they give thee any evil advice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुभौ पुरुषव्याघ्रावनागसि नृपे त्वयि।  
@@ -196,6 +223,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou also, O monarch, hast never done them any injury.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +285,13 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why should, therefore, these tigers among men, who are ever truthful, give thee wicked advice, especially when thou hast never injured them? Endued with wisdom these foremost of men, O king, will never give thee counsels that are crooked.
+
+O scion of Kuru's rate, this is my firm conviction that these two, acquainted with all rules of morality, will never, tempted by wealth, utter anything betraying a spirit of partisanship. What they have said, O Bharata, I regard highly beneficial to thee. Without doubt, O monarch, the Pandavas are thy sons as much as Duryodhana and others are. Those ministers, therefore, that give thee any counsel fraught with evil unto the Pandavas, do not really look to thy interests. If there is any partiality in thy heart, O king, for thy own children, they who by their counsel seek to bring it out, certainly do thee no good. Therefore, O king, these illustrious persons endued with great splendour, have not I think, said anything that leadeth to evil. Thou, however, dost not understand it. What these bulls among men have said regarding the invincibility of the Pandavas is perfectly true. Think not otherwise of it, O tiger among men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद्धि परमं श्रेयो मन्येऽहं तव भारत।  
@@ -300,6 +339,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 
 एतदर्थं पाण्डवानां श्रेयोर्थम् । विवृतं विस्पष्टम् । विकृतमिति पाठे परुषम् । एष पाण्डवानां श्रेयो भवत्वित्येवंरूपः । हिशब्देन तत्र तस्यैव प्रतीतिं प्रमाणयति ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नोचतुर्विवृतं किञ्चित् इत्यत्र विवृतं स्पष्टं नोचतुः तव पुत्रदोषं नोचतुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -309,6 +353,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blest be thou!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +384,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Can the handsome Dhananjaya, the son of Pandu, using the right and the left hand with equal activity, be vanquished in battle even by Maghavat himself?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं हि पाण्डवः श्रीमान् सव्यसाची धनंजयः।  
@@ -354,6 +408,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Can the great Bhimasena of strong arms possessing the might of ten thousand elephants, be vanquished in battle by the immortals themselves?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +454,13 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who also that desireth to live can overcome in battle the twins (Nagula and Sahadeva) like unto the sons of Yama himself, and well-skilled in fight?
+
+How too can the eldest one of the Pandavas in whom patience, mercy, forgiveness, truth, and prowess always live together, be vanquished?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् धृतिरनुक्रोशः क्षमा सत्यं पराक्रमः।  
@@ -414,6 +480,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who have Rama (Valadeva) as their ally, and Janardana (Krishna) as their counsellor, and Satyaki as their partisan, have already defeated everybody in war.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +507,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They who have Drupada for their father-in-law, and Drupada's sons--the heroic brothers, viz., Dhristadyumna and others of Prishata's race for their brothers-in-law, are certainly invincible. Remembering this, O monarch, and knowing that their claim to the kingdom is even prior to thine, behave virtuously towards them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +548,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The stain of calumny is on thee, O monarch, in consequence of that act of Purochana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं निर्दिष्टमयशः पुरोचनकृतं महत्।  
@@ -482,6 +563,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 
 राजन्! पुरोचनके हाथों जो कुछ कराया गया, उससे आपका बहुत बड़ा अपयश सब ओर फैल गया है। अपने उस कलंकको आज आप पाण्डवोंपर अनुग्रह करके धो डालिये॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इदं निर्दग्धमयश इत्यत्र नितरां दग्धाः पाण्डवा इति वार्ता यस्मिन्नयशसि । तत् निर्दग्धम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -491,6 +577,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wash thyself of it now, by a kindly behaviour towards the Pandavas. This kindly behaviour of thine, O monarch, towards the Pandavas will be an act of great benefit to us, protecting the lives of us all that belong to Kuru's race, and leading to the growth of the whole Kshatriya order!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +603,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We had formerly warred with king Drupada; if we can now secure him as an ally, it will strengthen our party.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदोऽपि महान् राजा कृतवैरश्च नः पुरा।  
@@ -531,6 +627,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Dasarhas, O king, are numerous and strong. Know where Krishna is, all of them must be, and where Krishna is, there victory also must be!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +673,13 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, who, unless cursed by the gods, would seek, to effect that by means of war which can be effected by conciliation?
+
+Hearing that the sons of Pritha are alive, the citizens and other subjects of the realm have become exceedingly glad and eager for beholding them. O monarch, act in a way that is agreeable to them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा च जीवतः पार्थान् पौरजानपदा जनाः।  
@@ -587,6 +695,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 
 बलवत् अत्यन्तम् ॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वृद्धस्तेषां राजन् कुरु प्रियम् इत्यत्र वृद्धः कुलवृद्धस्त्वं तेषां प्रियं कुर्विति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -596,6 +709,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana and Karna and Sakuni, the son of Suvala, are sinful, foolish and young; listen not to them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +734,11 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of every virtue thou art I long ago told thee, O monarch that for Duryodhana's fault, the subjects of this kingdom would be exterminated.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

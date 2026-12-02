@@ -40,6 +40,11 @@ title = "16 अनेकचित्तविभ्रान्ता"
 
 16.16 As do not accept the need for the help of past Karma and the Lord for their achievements and believe them to be only due to their own efforts, they are 'bewildered' by many thoughts, 'Thus I shall do, this I shall accomplish, and still another I shall achieve.' In this way they are ensnared by the net of delusion. Highly addicted to sensual enjoyments, they die in the middle of such enjoyments and fall into foul Naraka \[Naraka is sometimes translated as hell. This is the Christian conception. In the Hindu view it is purgatory where through intense sufferings the Jiva is purged of sins\].
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Tossed about by various fancies, meshed in the net of folly, steeped in the tastings of lust, (they) fall into foul infernum.'
+</details>
 </details>
 
 </div>
@@ -115,11 +120,29 @@ Raurava, Kumbhipaka, and so on.\]
 नरके वैतरण्यादौ अशुचौ विण्मूत्रश्लेष्मादिपूर्णे।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 अनेकेति। चित्तैः ज्ञानैरित्यर्थः। यद्वा मनोभिरित्येवार्थः। विषयभेदादेकस्यापि मनसो नानात्वम्। भ्रान्ता भ्रमं प्राप्ताः। जालं मत्स्यादिबन्धनयन्त्रविशेषः। तद्धि मत्स्यादीनावृत्य बद् ध्वा सूनकस्य हस्ते निधत्ते। एवमज्ञानमपि जनानावृत्य बद् ध्वा नरके क्षिपति, अत उक्तम् - मोहजालमिति। तेनेति। कामभोगप्रसङ्गेनेत्यर्थः। उपचितं वर्धितं सञ्चितं वा कल्मषं नरककारणं पापं यैस्ते उपचितकल्मषाः। पतन्ति देहत्यागानन्तरं पतिष्यन्तीत्यर्थः। वैतरणीति नरकविशेषः। आदिपदाद् रौरवादिग्रहणम्॥१६॥
 
 [[८१८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Bewildered by many a fancy, entangled in the snare of delusion, addicted to the gratification of lust, they fall into a foul hell.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अनेकेति । अनेकचित्तविभ्रान्ताः इदमद्य मया लब्धमित्येवंरूपैरनेकविधैश्चित्तविकारैर्विभ्रान्ता विविधं भ्रान्ताः । मोहजालसमावृताः मोहः सदसद्विवेकाभावः स एव जालं मत्स्यानामिवावरणात्मको नाशकश्च तेन सम्यगावृतास्तिरोहितविवेकास्तत एव कामभोगेषु विषयसेवायामेव प्रसक्ताः प्रकर्षेण सक्ताः परिनिष्ठिताः न क्वचित्स्वधर्मे । तत एवाशुचौ श्लेष्मपूयहृदादिरूपत्वादशुद्धे नरके रौरवादौ पतन्ति ।  
+ननु तेषामपि ब्राह्मणत्वेन श्रुताध्ययनाध्यापनसंभवाद्वेदोक्तकर्मानुष्ठानसंभवाच्च कथमेतेषां वैदिकानामशुचिनरकपात इत्याशङ्कायां न ऽश्रद्धयाग्निः समिध्यतेऽ इति, ऽयो वा एतदक्षरं गार्ग्यविदित्वास्मिꣳल्लोके जुहोतिऽ इत्यादि श्रुत्युक्तलक्षणाभावात्तैरविधिना क्रियमाणैर्यज्ञैर्याभासैर्नैश्वरः प्रीयते तन्नियमोल्लङ्घनप्रवृत्तत्वात्तेषामासुराणां नरकप्रापणमेव सिद्धमिति प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अनेकेति । अनेकमनोरथाविष्टं चित्तमनेकचित्तम् , तेन विभ्रान्ता आसुराः पुरुषाः, यथा मत्स्याः सूत्रजालसमावृताः तथा ते ऽपि स्वाज्ञानमोहमयजालसमावृता भूत्वा कामोपभोगेष्वभिनिविष्टाः अशुचौ रौरवादिनरके पतन्ति ।  
+वैदिकानामासुरधर्मप्रवृत्तावपि नरकपातो नास्तीति तन्नाह—आत्मेति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -136,6 +159,11 @@ Raurava, Kumbhipaka, and so on.\]
 <details><summary>जयतीर्थः</summary>
 
 ॥16.16॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Bewildered by many such notions, enveloped in the meshes of delusion, immersed in the enjoyment of pleasures, they fall into the hell of abomination.
 </details>
 </details>
 
@@ -231,6 +259,16 @@ addicted to the gratification of lust, they fall into a foul hell.
 16.16 अनेकचित्तविभ्रान्ताः bewildred by many a fancy; मोहजालसमावृताः
 entangled in the snare of delusion; प्रसक्ताः addicted; कामभोगेषु to the gratification of lust; पतन्ति (they) fall; नरके into hell; अशुचौ
 foul.Commentary Just as a man utters many incoherent words when he gets delirium or high fever; so also these diabolical men prattle about their desires; sensual enjoyment; etc. They commit,countless sins and so they fall into a foul hell such as the Vaitarani. Delusion is a snare because those who are deluded are entrapped. They are caught like fish in the meshes of the net of delusion. They are enveloped by the net on four sides. They are bewildered as to what to do first and what next. As they are enveloped or covered by delusion; they are bewildered in various ways by entertaining various evil thoughts. They have no discrimination between the proper or beneficial and improper or harmful Sadhanas. The lack of the knowledge of the distinction between these two is Moha. As Mohas is a veil and a cause of bondage it is compared to a net.All the alities mentioned above lead to downfall.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Perplexed by many a fancy, entangled in the net of delusion, and addicted to the gratification of desires, they fall into foul hell.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus deluded by ignorance, tossed about by numerous thoughts, surrounded by the net of delusion, and attached to the enjoyment of objects of desire, they fall down into impure hell.
 </details>
 </details>
 

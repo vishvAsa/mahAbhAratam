@@ -40,6 +40,11 @@ title = "11 चिन्तामपरिमेयाञ् च"
 
 16.11 Those who are sure to die today or tomorrow 'obsess themselves with cares' in regard to objects the attainment of which is not possible even by the time of death. Likewise, they look upon 'enjoyment of desires' as their highest aim, viz., they regard the satisfaction of sensual enjoyments as the highest aim of human life. They are convinced that this is all, viz., they are assured that there is no value in human life greater than this.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Wedded to immense schemes stretching so far even as (kosmic) dissolution; indulging in lusts as the highest goal, assured: "that is the be-all and end-all."
+</details>
 </details>
 
 </div>
@@ -117,6 +122,7 @@ feeling sure; iti, that; etavat, this is all-
 सूत्रंचैतन्यविशिष्टः कामः पुरुषः; काम एवैकः पुरुषार्थः इति च।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 चिन्तामिति। आसुरा जनाः अपरिमेयां प्रलयान्तां चिन्तां चोपाश्रिताः, कामोपभोगपरमाः एतावदिति निश्चिताः, आशापाश- शतैर्बद्धाः, कामक्रोधपरायणाः सन्तः कामभोगार्थमन्यायेनार्थसञ्चयानीहन्ते। इयत्ता परिमितिः। मरणान्तामिति। आमरणमित्यर्थः। फलितमाह— सदेति। चिन्ता विषयानुध्यानम्। 
@@ -128,6 +134,22 @@ feeling sure; iti, that; etavat, this is all-
 कामोपभोगो विषयानुभवः परमः [^१_८१६]प्रधानो येषां ते कामोपभोगपरमाः। एतावच्छब्दार्थमाह— अयमेवेति। निश्चिताः निश्चयवन्तः। फलितमाह— निश्चितात्मान इति। निश्चितबुद्धयः इत्यर्थः॥११॥
 
 [^१_८१६]: तन्मते अर्थकामौ पुरुषार्थौ, तत्र कामः प्रधान इत्यर्थः।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Beset with immense cares ending only with death, sensual enjoyment their highest aim, assured that that is all footnote{Sensual enjoyment is the supreme source of happiness: there is no such thing as the happiness of another world.—A.};
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच—चिन्तामिति । अपरिमेयां परिमातुमशक्याम् । इयत्ताशून्यामित्यर्थः । प्रलयान्तां प्रलयश्चरमश्वासोऽन्तोऽवधिर्यस्यास्तां मरणावधिकां चिन्तां भोग्यसौष्ठवासौष्ठवसिद्ध्वसिद्ध्यालोचनरूपामाश्रिताः कामोपभोगपरमाः काम्यन्त इति कामा भोग्यपदार्थास्तेषामुपभोग एव परमः निरतिशयः पुरुषार्थः पुरुषत्वसिद्धेः फलं येषां ते कामोपभोगपरमाः । एतावदिति निश्चिताः पुमान् जनित्वा मरणान्तं सम्यग्विषयाननुभुङ्क्त इति यत्स्वेतावदेव पुंजन्मनः फलं देहपातस्यैव मोक्षत्वान्नातः परं फलमिति निश्चितं सिद्धान्तो येषां ते एतावदिति निश्चिताः सन्तः कामभोगार्थमीहन्ते इत्युत्तरेणान्वयः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+चिन्तामिति । प्रलयो मरणमेवान्तो ऽवसानं यस्याः चिन्तायाः तां प्रलयान्ताम्, यस्याः स्वरूपमियत्तया परिमातुमशक्यं तामपरिमेयां चिन्तामुपाश्रिता आसुरा जनाः, काम्यन्त इति कामा विषयाः शब्दादयः, श्रोत्राद्यक्षैः तदुपभोग एव परमः पुरुषार्थो येषां ते कामोपभोगपरमा भूत्वा, देहधारिणैतावदेव प्राप्तव्यं नातो ऽतिरिक्तमस्तीति निश्चिताः सन्तो ऽर्थसंचयानीहन्त इत्युत्तरेणान्वयः । यतश्चैतन्यविशिष्टः पुरुषः कामयते अतः काम एव परमपुरुषार्थ इति मन्यन्त इत्यर्थः ।  
+पुनः प्रकारान्तरेणासुरानाचष्टे—
 </details>
 </details>
 
@@ -144,6 +166,11 @@ feeling sure; iti, that; etavat, this is all-
 <details><summary>जयतीर्थः</summary>
 
 ॥16.11॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Giving themselves over to unmeasured anxiety which ends with death, making the enjoyment of pleasures their goal, and come to the conclusion that this is all;
 </details>
 </details>
 
@@ -233,6 +260,11 @@ seeking only the gratification of desire as the highest goal; seeing nothing bey
 
 16.11 चिन्ताम् cares; अपरिमेयाम् immeasurable; च and; प्रलयान्तम् ending only with death; उपाश्रिताः refuged in; कामोपभोगपरमाः regarding gratification of lust as their highest aim; एतावत् that is all; इति
 thus; निश्चिताः feeling sure.Commentary They are beset with immense cares; worries and anxieties and their minds are engrossed in aciring and preserving the countless sensual objects. They have got the strong conviction that the sensual enjoyment is the highest end of a man. They are steeped in enjoying the objects of the senses. They firmly believe that that is everything. They believe that sensual enjoyment is the supreme source of happiness and there is no such thing as eternal bliss of the soul or transcendental bliss of the Self. They have no belief in the happiness in another world (or plane) or in the perennial bliss which is independent of sensual objects; which is beyond the reach of the senses. They have a dull and gross intellect; and so they cannot grasp the subtle higher truth. Sensual enjoyment is the greatest object of attainment for them.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Beset with immense cares ending only with death, regarding gratification of sensual enjoyment as their highest aim, and convinced that this is all;
 </details>
 </details>
 

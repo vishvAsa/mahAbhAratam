@@ -29,6 +29,11 @@ title_full = "005 कर्णके बल और पराक्रमका �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Hearing of the fame of Karna's might, the ruler of the Magadhas, king Jarasandha, challenged him to a single combat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आविष्कृतबलं कर्णं श्रुत्वा राजा स मागधः।  
@@ -61,6 +66,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Both conversant with the celestial weapons, a fierce battle took place between them in which they struck each other with diverse kinds of arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः समभवद् युद्धं दिव्यास्त्रविदुषोर्द्वयोः।  
@@ -81,6 +91,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At last when their arrows were exhausted and bows and swords were broken and they both became carless, they began, possessed of might as they were, to fight with bare arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीणबाणौ विधनुषौ भग्नखड्‌गौ महीं गतौ।  
@@ -100,6 +115,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While engaged with him in mortal combat with bare arms, Karna was about to sever the two portions of his antagonist's body that had been united together by Jara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +151,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king (of Magadha), then after feeling himself very much pained, cast off all desire of hostility and addressed Karna, saying, 'I am gratified.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विकारं शरीरस्य दृष्ट्वा नृपतिरात्मनः।  
@@ -158,6 +183,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From friendship he then gave unto Karna the town Malini. Before this, that tiger among men and subjugator of all foes (viz., Karna) had been king of the Angas only, but from that time the grinder of hostile forces began to rule over Champa also, agreeably to the wishes of Duryodhana, as thou knowest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीत्या ददौ स कर्णाय मालिनीं नगरीमथ।  
@@ -180,6 +210,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus Karna became famous on earth for the valour of his arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं शस्त्रप्रतापेन प्रथितः सोऽभवत् क्षितौ।  
@@ -200,6 +235,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When, for thy good, the Lord of the celestials begged of him his (natural) coat of mail and ear-rings, stupefied by celestial illusion, he gave away those precious possessions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दिव्ये सहजे प्रादात् कुण्डले परमार्जिते।  
@@ -219,6 +259,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Deprived of his car-rings and divested of his natural armour, he was slain by Arjuna in Vasudeva's presence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +286,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence of a Brahmana's curse, as also of the curse of the illustrious Rama, of the boon granted to Kunti and the illusion practised on him by Indra, of his depreciation by Bhishma as only half a car-warrior, at the tale of Rathas and Atirathas, of the destruction of his energy caused by Salya (with his keen speeches), of Vasudeva's policy, and, lastly of the celestial weapons obtained by Arjuna from Rudra and Indra and Yama and Varuna and Kuvera and Drona and the illustrious Kripa, the wielder of Gandiva succeeded in slaying Vikartana's son Karna of effulgence like that of Surya himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +350,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even thus had thy brother been cursed and beguiled by many. As, however, he has fallen in battle, thou shouldst not grieve for that tiger among men!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

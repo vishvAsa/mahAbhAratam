@@ -45,6 +45,11 @@ title = "01 श्री भगवानुवाच"
 
 4.1 - 4.2 The Lord said This Karma Yoga declared to you should not be considered as having been taught now merely, for creating encouragement in you for war. I Myself had taught this Yoga to Vivasvan at the commencement of Manu's age as a means for all beings to attain release, which is man's supreme end. Vivasvan taught it to Manu, and Manu to Iksvaku. The royal sages of old knew this Yoga transmitted by tradition. Because of long lapse of time and because of the dullness of the intellect of those who heard it, it has been almost lost.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'I was the Teacher of this eternal Yoga,footnote{Read, Pātañjala Yoga Sūtra I-26.} to Vivasvānfootnote{This is the Solar Dynasty.} (the Sun); Vivasvān declared it to Manufootnote{This is the Solar Dynasty.}; Manu imparted it to Ikshvāku.footnote{This is the Solar Dynasty.}
+</details>
 </details>
 
 </div>
@@ -199,6 +204,7 @@ dynasty, otherwise known as the Solar dynasty.\]
 सांप्रतिकवैवस्वतमन्वन्तराभिप्रायेणादित्यमारभ्य संप्रदायो गणितः।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 योऽयमिति। अध्यायद्वयेनोक्तो ज्ञाननिष्ठालक्षणः संन्यासः, कर्मयोगरूपश्चोपाय इति योऽयं योगः, कर्मयोगरूपो ज्ञानयोग- रूपश्चाध्यायद्वयोक्तो यो योग इत्यर्थः। यस्मिन् उभयात्मके योगे प्रवृत्तिलक्षणो निवृत्तिलक्षणश्च वेदार्थः परिसमाप्तः, सर्वास्वपि गीतासु भगवता विवक्षितः सोऽयमेव योगः। अतः योगस्योक्तत्वादित्यर्थः। वेदार्थं परिसमाप्तं मन्वानः तं वंशकथनेन सम्प्रदायकथनद्वारा स्तौति श्रीभगवान्`—`इममिति। योगमिति। कर्मज्ञानोभयात्मकं श्रेयःप्राप्त्युपायभूतं योगमित्यर्थः। अव्ययं न विद्यते व्ययः क्षयः बलस्य यस्मात् सोऽव्ययः, तमित्यभिप्रेत्याह— बलाधानायेति। मनोवाक्कायानां बलं वर्धयितुमित्यर्थः। ब्रह्मक्षत्रे ब्राह्मणक्षत्रियजाती। तयोरेव याजनादिना दण्डादिना च धर्मप्रतिष्ठापकत्वादिति भावः। 
@@ -208,6 +214,23 @@ dynasty, otherwise known as the Solar dynasty.\]
 अव्यय\[पद\]स्यार्थान्तरमाह`—`अव्ययफलत्वादिति। अव्ययमस्यास्तीत्यव्ययः, तम् इत्यर्शआद्यजन्त इति भावः। अव्यय- फलत्वपद[^१_१९८]घटिताव्ययशब्दार्थमाह— न हीति। न व्येति न विपर्ययं प्राप्नोतीत्यव्ययं मोक्षाख्यं फलम्। मोक्षस्य अविक्रियब्रह्मरूपत्वा- दिति भावः। यद्वा अव्ययशब्दस्यायमेक एवार्थः। किमर्थं त्वं प्रोक्तवान् विवस्वते योगम्? इत्याकाङ्क्षापूरणाय बलाधानायेत्युक्तमिति व्याख्येयं भाष्यम्॥१॥
 
 [^१_१९८]: ‘घटके’ति युक्तम्। अ. ४. श्लो. १-३
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I taught this imperishable Yoga to Vivasvat ; Vivasvat taught it to Manu ; Manu taught it to Ikshvâku.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इममिति । अहं परमात्मा सृष्ट्यादौ अव्ययः अव्ययवेदैकप्रमाणत्वादव्ययः ‘न स पुनरावर्तते न स पुनरावर्तते’ इति श्रवणादव्ययफलहेतुत्वाद्वाऽव्ययः । सर्वत्र ब्रह्मदर्शनलक्षणयोगसाध्यस्य मोक्षस्य व्ययाभावाज्ज्ञानस्याव्ययफलहेतुत्वं यत्साध्यं तदनित्यमिति मोक्षस्य ज्ञानसाध्यत्वान्न नित्यत्वमिति नानुमानस्यावकाशस्तस्योक्तश्रुतिपराहतत्वात्तमव्ययं नित्यफलमित्यर्थः । इममध्यायद्वयेन प्रतिपादितं मोक्षैकप्रयोजनं योगं ज्ञानयोगं विवस्वते सूर्याय प्रोक्तवानस्मि । ‘स्वयं तीर्णः परान् तारयति’ इति न्यायेन सोऽपि विवस्वान्मनवे प्राह स्वपुत्रायोक्तवान् । मनुरपि स्वपुत्रायेक्ष्वाकवेऽब्रवीदुपदिष्टवानित्यर्थः ।  
+स्वप्रोक्तज्ञानयोगस्य विशिष्टजनपरिगृहीतत्वमेव विस्पष्टयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इममिति । इमं मदाराधनलक्षणनिष्कामकर्मयोगप्राप्यसर्वकर्मसंन्यासलक्षणप्रत्यगभिन्नब्रह्मज्ञानयोगं पुरा सर्गादावहं विवस्वते सूर्याय प्रोक्तवान् । ऽयोगश्चित्तवृत्तिनिरोधःऽ इति सूत्रतो योगस्य निरोधवृत्त्यात्मकत्वेनानित्यत्वात् । एवंभूतं योगं विवस्वानपि कथं गृहीतवानिति तत्राह- अव्ययमिति । कैवल्यप्रापकयोगस्य वृत्तित्वेनानित्यत्वे ऽपि तत्प्राप्यप्रत्यक्परविभागासहसत्तासामान्यब्रह्मस्वरूपावस्थानलक्षणकैवल्यफलस्य नित्यत्वात् स्वतो वा परतो वा न व्येतीत्यव्ययम् । प्राप्यप्रापकयोरेकत्वेन तस्याव्ययत्वमस्तु नाम; तथा ऽप्येतस्याधिकारिणो ब्राह्मणेषु के ऽपि किं न सन्ति ? किमर्थं ताननादृत्य निष्ठाद्वयं विवस्वते प्रोक्तमिति, उच्यते । मद्भावारूढत्वेन ते खलु ब्राह्मणत्वपदं गताः । तेषां स्वतोभातवेदार्थत्वेन वक्तव्यानवकाशात् । क्षत्रियाणां जगत्परिपालनसामर्थ्यसिद्धये निष्ठाद्वयमारुरुक्षुः त्रैवर्णिकतपोविघ्ननिकृन्तनाय च तेषामेव वक्तव्यता ऽवशिष्यत इति विवस्वतः क्षत्रमूलत्वेन तस्मै प्रोक्तवानित्यर्थः । सो ऽयं विवस्वान् स्वपुत्राय मनवे प्राह ; मनुरादिराजाय स्वपुत्रायेक्ष्वाकवे ऽब्रवीत् ।  
+परंपराऽऽगतयोगस्य शिष्टजनसंमतिमुदाहरति-
 </details>
 </details>
 
@@ -243,6 +266,11 @@ dynasty, otherwise known as the Solar dynasty.\]
 इत्येवोक्तमिह **त्वयं धर्म** इति। लोकेऽस्मिन्द्विविधा 3।3
 इत्यत्रोक्तस्यकर्मणैव इत्युदाहरणमुक्तमिति तत्रापि न दोषः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This undecaying Yoga I taught to Vivasvan, Vivasvan taught it to Manu and Manu told it to Ikshvaku.
+</details>
 </details>
 
 </div>
@@ -252,12 +280,25 @@ dynasty, otherwise known as the Solar dynasty.\]
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥4.1 4.3॥ एवमित्यादि उत्तमम् इत्यन्तम्। एतच्च गुरुपरम्पराप्राप्तमपि +++(S परम्परायातमपि K परम्परया प्राप्तमपि)+++ अद्यत्वे नष्टमित्यनेन +++(S N अद्यत्वे तन्नष्ट)+++ भगवान् अस्य ज्ञानस्य दुर्लभतां गौरवं च प्रदर्शयति। भक्तोऽसि मे सखा चेति। त्वं भक्तः मत्परमः सखा च। चशब्देन अन्वाचय उच्यते। तेन यथा भिक्षाटने भिक्षायां प्राधान्यं गवानयने त्वप्राधान्यम् एवं भक्तिरत्र गुरुं प्रति प्रधानं न सखित्वमपीति तात्पर्यार्थं।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 4.1 See Comment under 4.3
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एवमस्य समस्ताध्यात्मशास्त्रसर्वस्वभूतार्थगर्भस्य  
+प्रकरणस्य ज्ञानकर्मसमुच्चयलक्षणमभिधेयं  
+परमात्मसमापत्तिलक्षणं च प्रयोजनं प्रतिपाद्य इदानीं  
+सम्बन्धविषययोः प्रतिपादनद्वारेण अर्जुनस्य आत्मनि  
+पुरुषत्वमात्रप्रतिपत्तिव्यामोहनिवृत्तये परमकारणतामाविष्कुर्वन्  
+भगवानुवाच
+
+एवं विवस्वते योगं प्रोक्तवानहमव्ययम् ।  
+विवस्वान्मनवे प्राह मनुरिक्ष्वाकवेऽब्रवीत् ॥ १ ॥
 </details>
 </details>
 
@@ -359,6 +400,17 @@ he told it to Manu; Manu proclaimed it to Ikshvaku.
 4.1 इमम् this; विवस्वते to Vivasvan; योगम् Yoga; प्रोक्तवान् taught;
 अहम् I; अव्ययम् imperishable; विवस्वान् Vivasvan; मनवे to Manu; प्राह
 taught; मनुः Manu; इक्ष्वाकवे to Ikshvaku; अब्रवीत् taught.Commentary Vivasvan means the sun. Ikshvaku was the son of Manu. Ikshvaku was the reputed ancestor of the solar dynasty of Kshatriyas.This Yoga is said to be imperishable because the result or fruit; i.e.; Moksha; that can be attained through it is imperishable.If the rulers of dominions possess a knowledge of the Yoga taught by Me in the preceding two discourses; they can protect the Brahmanas and rule their kingdom with justice. So I taught this Yoga to the Sungod in the beginning of evolution.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: This eternal Yoga I taught to Vivaswat, Vivaswat taught it to Manu and Manu taught it to Ikshvāku.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+This everlasting (system of) devotion I declared to the sun, the sun declared it to Manu, and Manu communicated it to Ikshvâku.
 </details>
 </details>
 

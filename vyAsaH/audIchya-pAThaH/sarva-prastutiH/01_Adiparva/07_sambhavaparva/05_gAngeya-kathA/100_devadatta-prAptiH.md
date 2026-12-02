@@ -39,6 +39,13 @@ title_full = "100 शान्तनुके रूप, गुण और सद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'The monarch Santanu, the most adored of the gods and royal sages, was known in all the worlds for his wisdom, virtues, and truthfulness (of speech). The qualities of self-control, liberality, forgiveness, intelligence, modesty, patience and superior energy ever dwelt in that bull among men, viz., Santanu, that great being endued with these accomplishments and conversant with both religion and profit, the monarch was at once the protector of the Bharata race and all human beings. His neck was marked with (three) lines, like a conch-shell; his shoulders were broad, and he resembled in prowess an infuriated elephant. It would seem that all the auspicious signs of royalty dwelt in his person, considering that to be their fittest abode. Men, seeing the behaviour of that monarch of great achievements came to know that virtue was ever superior to pleasure and profit. These were the attributes that dwelt in that great being--that bull among men--Santanu. And truly there was never a king like Santanu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा शान्तनुर्धीमान् देवराजर्षिसत्कृतः।  
@@ -63,6 +70,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the kings of the earth, beholding him devoted to virtue, bestowed upon that foremost of virtuous men the title of King of kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the kings of the earth during the time of that lord-protector of the Bharata race, were without woe and fear and anxiety of any kind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +193,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they all slept in peace, rising from bed every morning after happy dreams.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्तमानं हि धर्मेषु सर्वधर्मभृतां वरम्।  
@@ -216,6 +238,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And owing to that monarch of splendid achievements resembling Indra himself in energy, all the kings of the earth became virtuous and devoted to liberality, religious acts and sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन कीर्तिमता शिष्टाः शक्रप्रतिमतेजसा।  
@@ -235,6 +262,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the earth was ruled by Santanu and other monarchs like him, the religious merits of every order increased very greatly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +288,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Kshatriyas served the Brahmanas; the Vaisyas waited upon the Kshatriyas, and the Sudras adoring the Brahmanas and the Kshatriyas, waited upon the Vaisyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म पर्यचरत् क्षत्रं विशः क्षत्रमनुव्रताः।  
@@ -276,6 +313,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Santanu residing in Hastinapura, the delightful capital of the Kurus, ruled the whole earth bounded by seas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हास्तिनपुरे रम्ये कुरूणां पुटभेदने।  
@@ -290,6 +332,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 पुटभेदने पत्तने । 'पत्तनं पुटमदेनम्' इत्यमरः ॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुरूणां पुटभेदन इत्यत्र पुटभेदने पत्तने । ऽपत्तनं पुटभेदनम्ऽइत्यमरः ।
 </details>
 </details>
 
@@ -327,6 +374,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He was truthful and guileless, and like the king of the celestials himself conversant with the dictates of virtue. And from the combination in him of liberality, religion and asceticism, he acquired a great good fortune. He was free from anger and malice, and was handsome in person like Soma himself. In splendour he was like the Sun and in impetuosity of valour like Vayu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरागद्वेषसंयुक्तः सोमवत् प्रियदर्शनः ।  
@@ -348,6 +400,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In wrath he was like Yama, and in patience like the Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वधः पशुवराहाणां तथैव मृगपक्षिणाम्।  
@@ -367,6 +424,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, while Santanu ruled the earth, no deer, boars, birds, or other animals were needlessly slain. In his dominions the great virtue of kindness to all creatures prevailed, and the king himself, with the soul of mercy, and void of desire and wrath, extended equal protection unto all creatures. Then sacrifices in honour of the gods, the Rishis, and Pitris commenced, and no creature was deprived of life sinfully. And Santanu was the king and father of all--of those that were miserable and those that had no protectors, of birds and beasts, in fact, of every created thing. And during the rule of the best of Kurus--of that king of kings--speech became united with truth, and the minds of men were directed towards liberality and virtue. And Santanu, having enjoyed domestic felicity for six and thirty years, retired into the woods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +485,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 दुःखी, अनाथ एवं पशु-पक्षीकी योनिमें पड़े हुए जीव—इन सब प्राणियोंका वे राजा शान्तनु ही पिताके समान पालन करते थे॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समस्तैरभिगामिकैः इत्यत्र अभिगामिकैः, अभि स्वाभिमुख्येन गमनं सर्वेषां प्रापणं तत्सम्बन्धिभिरभिगामिकैः, सर्वान् जनान् स्ववशरन्क् कुर्वद्भिरित्यर्थः । अभितः गामिकैः गमनशीलैः, सर्वत्र प्रसिद्धैरिति वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -473,6 +540,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 षोडशादीनां सङ्कलने षट्रत्रिंशत्समाः वर्षाणि ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स समाः षोडशाष्टौ च इत्यत्र उग्रेण तपसा कर्शितः सदा जपध्यानपरः सः वनगोचरः ऋषिवर्गः स्वसङ्कल्पानुसारेण स्वफलप्राप्त्यनुसारेण वा षोडशसमाः, ततः प्रागेव फललाभे अष्टौ समाः, तथा चतस्रः समाः, तावता फलाप्राप्तौ पुनरष्टौ च समाः, एवं फलानुसारेण अपराः दशाद्वादशादिसमाश्च काश्चिद्रतिं अन्नपानवनितादिविषयाभिलाषं अप्राप्नुवन् बभूव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -482,6 +554,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And Santanu's son, the Vasu born of Ganga, named Devavrata resembled Santanu himself in personal beauty, in habits and behaviour, and in learning. And in all branches of knowledge worldly or spiritual his skill was very great.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +570,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 वसुके अवतारभूत गांगेय उनके पुत्र हुए, जिनका नाम देवव्रत था। वे पिताके समान ही रूप, आचार, व्यवहार तथा विद्यासे सम्पन्न थे॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तथारूपस्तथाचार इत्यत्र तथा स्वपितृवत् रूपं यस्य स तथोक्तः । एवमुत्तरत्रापि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -502,6 +584,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His strength and energy were extraordinary. He became a mighty car-warrior. In fact he was a great king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +621,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"One day, while pursuing along the banks of the Ganges a deer that he had struck with his arrow, king Santanu observed that the river had become shallow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कदाचिन्मृगं विद्ध्वा गङ्गामनुसरन् नदीम्।  
@@ -548,6 +640,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 शरसन्धानेन गङ्गाप्रवाहस्य निरोधादल्पजलाम् ॥२३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स कदाचिन्मृगान्निघ्नन् इत्यत्र स शान्तनुः ।
 </details>
 </details>
 
@@ -591,6 +688,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On observing this, that bull among men, viz., Santanu, began to reflect upon this strange phenomenon. He mentally asked why that first of rivers ran out so quickly as before. And while seeking for a cause, the illustrious monarch beheld that a youth of great comeliness, well-built and amiable person, like Indra himself, had, by his keen celestial weapon, checked the flow of the river. And the king, beholding this extraordinary feat of the river Ganga having been checked in her course near where that youth stood, became very much surprised.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +742,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This youth was no other than Santanu's son himself. But as Santanu had seen his son only once a few moments after his birth, he had not sufficient recollection to identify that infant with the youth before his eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातमात्रं पुरा दृष्ट्‌वा तं पुत्रं शान्तनुस्तदा।  
@@ -671,6 +778,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The youth, however, seeing his father, knew him at once, but instead of disclosing himself, he clouded the king's perception by his celestial powers of illusion and disappeared in his very sight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु तं पितरं दृष्ट्‌वा मोहयामास मायया।  
@@ -690,6 +802,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"King Santanu, wondering much at what he saw and imagining the youth to be his own son then addressed Ganga and said, 'Show me that child.' Ganga thus addressed, assuming a beautiful form, and holding the boy decked with ornaments in her right arm, showed him to Santanu. And Santanu did not recognise that beautiful female bedecked with ornaments and attired in fine robes of white, although he had known her before.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -717,6 +834,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Ganga said, 'O tiger among men, that eighth son whom thou hadst some time before begat upon me is this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शयामास तं गङ्गा बिभ्रती रूपमुत्तमम्।  
@@ -736,6 +858,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know that this excellent child is conversant with all weapons, O monarch, take him now.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -788,6 +915,11 @@ _गंगाजीने कहा—_ महाराज! पूर्वक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have reared him with care. And go home, O tiger among men, taking him with thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहाणेमं महाराज मया संवर्धितं सुतम्।  
@@ -807,6 +939,11 @@ _गंगाजीने कहा—_ महाराज! पूर्वक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with superior intelligence, he has studied with Vasishtha the entire Vedas with their branches. Skilled in all weapons and a mighty bowman, he is like Indra in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -832,6 +969,11 @@ _गंगाजीने कहा—_ महाराज! पूर्वक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, both the gods and the Asuras look upon him with favour. Whatever branches of knowledge are known to Usanas, this one knoweth completely.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +1004,11 @@ _गंगाजीने कहा—_ महाराज! पूर्वक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so is he the master of all those Sastras that the son of Angiras (Vrihaspati) adored by the gods and the Asuras, knoweth. And all the weapons known to the powerful and invincible Rama, the son of Jamadagni are known to this thy illustrious son of mighty arms. O king of superior courage, take this thy own heroic child given unto thee by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -917,6 +1064,13 @@ _गंगाजीने कहा—_ महाराज! पूर्वक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is a mighty bowman and conversant with the interpretation of all treatises on the duties of a king.' Thus commanded by Ganga, Santanu took his child resembling the Sun himself in glory and returned to his capital. And having reached his city that was like unto the celestial capital, that monarch of Puru's line regarded himself greatly fortunate. And having summoned all the Pauravas together, for the protection of his kingdom he installed his son as his heir-apparent. And O bull of Bharata's race, the prince soon gratified by his behaviour his father and the other members of the Paurava race: in fact, all the subjects of the kingdom. And the king of incomparable prowess lived happily with that son of his.
+
+"Four years had thus passed away, when the king one day went into the woods on the bank of the Yamuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -990,6 +1144,11 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while the king was rambling there, he perceived a sweet scent coming from an unknown direction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ददर्श तदा कन्यां दाशानां देवरूपिणीम्।  
@@ -1018,6 +1177,15 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the monarch, impelled by the desire of ascertaining the cause, wandered hither and thither. And in course of his ramble, he beheld a black-eyed maiden of celestial beauty, the daughter of a fisherman. The king addressing her, said, 'Who art thou, and whose daughter? What dost thou do here, O timid one?' She answered, 'Blest be thou! I am the daughter of the chief of the fishermen. At his command, I am engaged for religious merit, in rowing passengers across this river in my boat.' And Santanu, beholding that maiden of celestial form endued with beauty, amiableness, and such fragrance, desired her for his wife. And repairing unto her father, the king solicited his consent to the proposed match. But the chief of the fishermen replied to the monarch, saying, 'O king, as soon as my daughter of superior complexion was born, it was of course, understood that she should be bestowed upon a husband. But listen to the desire I have cherished all along in my heart. O sinless one, thou art truthful: if thou desirest to obtain this maiden as a gift from me, give, me then this pledge. If, indeed, thou givest the pledge, I will of course bestow my daughter upon thee for truly I can never obtain a husband for her equal to thee.'
+
+"Santanu, hearing this, replied, 'When I have heard of the pledge thou askest, I shall then say whether I would be able to grant it. If it is capable of being granted, I shall certainly grant it. Otherwise how shall I grant it.' The fisherman said, 'O king, what I ask of thee is this: the son born of this maiden shall be installed by thee on thy throne and none else shall thou make thy successor.'
+
+"Vaisampayana continued, 'O Bharata, when Santanu heard this, he felt no inclination to grant such a boon, though the fire of desire sorely burnt him within. The king with his heart afflicted by desire returned to Hastinapura, thinking all the way of the fisherman's daughter. And having returned home, the monarch passed his time in sorrowful meditation. One day, Devavrata approaching his afflicted father said, 'All is prosperity with thee; all chiefs obey thee; then how is it that thou grievest thus? Absorbed in thy own thoughts, thou speakest not a word to me in reply. Thou goest not out on horse-back now; thou lookest pale and emaciated, having lost all animation. I wish to know the disease thou sufferest from, so that I may endeavour to apply a remedy.' Thus addressed by his son, Santanu answered, 'Thou sayest truly, O son, that I have become melancholy. I will also tell thee why I am so.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1048,6 +1216,11 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of Bharata's line, thou art the only scion of this our large race. Thou art always engaged in sports of arms and achievements of prowess. But, O son, I am always thinking of the instability of human life. If any danger overtake thee, O child of Ganga, the result is that we become sonless. Truly thou alone art to me as a century of sons. I do not, therefore, desire to wed again.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्यपूच्छत् ततस्तस्याः पितरं सोऽऽत्मकारणात्।  
@@ -1073,6 +1246,11 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I only desire and pray that prosperity may ever attend thee so that our dynasty may be perpetuated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1169,6 +1347,11 @@ _शान्तनुने कहा—_ निषाद! पहले तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wise say that he that hath one son hath no son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यां जायेत यः पुत्रः स राजा पृथिवीपते।  
@@ -1259,6 +1442,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sacrifices before fire and the knowledge of the three Vedas yield, it is true, everlasting religious merit, but all these, in point of religious merit, do not, come up to a sixteenth part of the religious merit attainable on the birth of a son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतो भवतः क्षेमं विधेयाः सर्वपार्थिवाः।  
@@ -1268,6 +1456,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘पिताजी! आपका तो सब ओरसे कुशल-मंगल है, भू-मण्डलके सभी नरेश आपकी आज्ञाके अधीन हैं; फिर किसलिये आप निरन्तर दुःखी होकर शोक और चिन्तामें डूबे रहते हैं॥६०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विधेयास्सर्वशत्रव इत्यत्र विधिः नियोगः आज्ञा तद्योग्याः दासा इत्यर्थः । ऽविधेयो विनयग्राही वचनेस्थित आश्रवऽ इत्यमरः ।
 </details>
 </details>
 
@@ -1324,6 +1517,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, in this respect, there is hardly any difference between men and the lower animals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं ध्यानपरो यथा वत्स तथा शृणु।  
@@ -1364,6 +1562,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O wise one, I do not entertain a shadow of doubt that one attains to heaven in consequence of his having begotten a son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथंचित्‌ तव गाङ्गेय विपत्तौ नास्ति नः कुलम्।  
@@ -1374,6 +1577,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘गंगानन्दन! यदि किसी प्रकार तुमपर कोई विपत्ति आयी, तो उसी दिन हमारा यह वंश समाप्त हो जायगा। इसमें संदेह नहीं कि तुम अकेले ही मेरे लिये सौ पुत्रोंसे भी बढ़कर हो॥६५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनुवृत्त्या स्मरन्नृणाम् इत्यत्र नृणाम् अनुवृत्त्या अनुकारेण कथञ्चित्तव विपत्तौ नः कुलं नास्तीति स्मरन् शोचामीति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1383,6 +1591,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Vedas which constitute the root of the Puranas and are regarded as authoritative even by the gods, contain numerous proof of this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1406,6 +1619,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of Bharata's race, thou art a hero of excitable temper, who is always engaged in the exercise of arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1440,6 +1658,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is very probable that thou wilt be slain on the field of battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्मनुष्येषु तच्च सर्वप्रजास्विति ॥ ६८ ॥
@@ -1471,6 +1694,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If it so happen, what then will be the state of the Bharata dynasty, It is this thought that hath made me so melancholy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1515,6 +1743,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘भारत! तुम शूरवीर हो। तुम कभी किसीकी बात सहन नहीं कर सकते और सदा अस्त्र-शस्त्रोंके अभ्यासमें ही लगे रहते हो; अतः युद्धके सिवा और किसी कारणसे कभी तुम्हारी मृत्यु होनेकी सम्भावना नहीं है॥७०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नान्यत्र शस्त्रात्ते पुत्र इत्यत्र शस्त्रादन्यत्र ते निधनं न विद्यते, शस्त्रात्तु जयपराजययोर्देवाधीनत्वायुद्धे कदाचिन्मृतिः स्यादेव । अतः त्वयि शान्ते मृते सति कथं भवेत् वंशः कथं भवेदिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1524,6 +1757,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have now told thee fully the causes of my sorrow.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1549,6 +1787,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Devavrata who was endued with great intelligence, having ascertained all this from the king, reflected within himself for a while.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1673,6 +1916,11 @@ _भीष्म बोले—_ सारथे! तुम मेरे पि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then went to the old minister devoted to his father's welfare and asked him about the cause of the king's grief. O bull of Bharata's race, when the prince questioned the minister, the latter told him about the boon that was demanded by the chief of the fishermen in respect of his daughter Gandhavati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दाशकन्या नरश्रेष्ठ तत्र भावः पितुर्गतः।  
@@ -1687,6 +1935,11 @@ _भीष्म बोले—_ सारथे! तुम मेरे पि
 
 _सूत बोला—_ नरश्रेष्ठ! एक धीवरकी कन्या है, उसीके प्रति आपके पिताका अनुराग हो गया है। महाराजने धीवरसे उस कन्याको माँगा भी था, परंतु उस समय उसने यह शर्त रखी कि ‘इसके गर्भसे जो पुत्र हो, वही आपके बाद राजा होना चाहिये।’ आपके पिताजीके मनमें धीवरको ऐसा वर देनेकी इच्छा नहीं हुई। इधर उसका भी पक्का निश्चय है कि यह शर्त स्वीकार किये बिना मैं अपनी कन्या नहीं दूँगा। वीर! यही वृत्तान्त है, जो मैंने आपसे निवेदन कर दिया। इसके बाद आप जैसा उचित समझें, वैसा करें।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उच्चैः श्रवसमागम्य इत्यत्र दीर्घकर्णत्वादुच्चैःश्रवोनामानं दाशराजम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1696,6 +1949,11 @@ _सूत बोला—_ नरश्रेष्ठ! एक धीवरक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Devavrata, accompanied by many Kshatriya chiefs of venerable age, personally repaired to the chief of the fishermen and begged of him his daughter on behalf of the king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1762,6 +2020,11 @@ _दाशराज बोला—_ याचकोंमें श्रेष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The chief of the fishermen received him with due adorations, and, O thou of Bharata's race, when the prince took his seat in the court of the chief, the latter addressed him and said, 'O bull among the Bharatas, thou art the first of all wielders of weapons and the only son of Santanu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेव नाथः पर्याप्तः शान्तनोर्भरतर्षभ।  
@@ -1788,6 +2051,11 @@ _दाशराज बोला—_ याचकोंमें श्रेष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy power is great. But I have something to tell thee. If the bride's father was Indra himself, even then he would have to repent of rejecting such an exceedingly honourable and desirable proposal of marriage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को हि सम्बन्धकं श्लाघ्यमीप्सितं यौनमीदृशम्।  
@@ -1808,6 +2076,11 @@ _दाशराज बोला—_ याचकोंमें श्रेष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great man of whose seed this celebrated maiden named Satyavati was born, is, indeed, equal to you in virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपत्यं चैतदार्यस्य यो युष्माकं समो गुणैः।  
@@ -1818,6 +2091,11 @@ _दाशराज बोला—_ याचकोंमें श्रेष
 
 यह कन्या एक आर्य पुरुषकी संतान है, जो गुणोंमें आपलोगोंके ही समान हैं और जिनके वीर्यसे इस सुन्दरी सत्यवतीका जन्म हुआ है॥७९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपत्यं हीदम् इत्यत्र इदं पुत्रीरत्नम् आर्यस्य उपरिचरवसोः अपत्यं हि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1827,6 +2105,11 @@ _दाशराज बोला—_ याचकोंमें श्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He hath spoken to me on many occasions of the virtues of thy father and told me that, the king alone is worthy of (marrying) Satyavati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1855,6 +2138,11 @@ _दाशराज बोला—_ याचकोंमें श्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let me tell you that I have even rejected the solicitations of that best of Brahmarshis--the celestial sage Asita--who, too, had often asked for Satyavati's hand in marriage. I have only one word to say on the part of this maiden. In the matter of the proposed marriage there is one great objection founded on the fact of a rival in the person of a co-wife's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1885,6 +2173,11 @@ _दाशराज बोला—_ याचकोंमें श्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O oppressor of all foes, he hath no security, even if he be an Asura or a Gandharva, who hath a rival in thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1922,6 +2215,11 @@ _दाशराज बोला—_ याचकोंमें श्रेष
 एतावानत्र दोषो हि नान्यः कश्चन पार्थिव।  
 एतज्जानीहि भद्रं ते दानादाने परन्तप॥८४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दानादाने त्वयि स्थित इत्यत्र दानमदानं च दानादाने ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1936,6 +2234,11 @@ _दाशराज बोला—_ याचकोंमें श्रेष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is this only objection to the proposed marriage, and nothing else. Blest be thou!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1956,6 +2259,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But this is all I have to say in the matter of the bestowal or otherwise, of Satyavati.'
+
+"Vaisampayana continued, 'O thou of Bharata's race, Devavrata, having heard these words, and moved by the desire of benefiting his father thus answered in the hearing of the assembled chiefs, 'O foremost of truthful men, listen to the vow I utter!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1997,6 +2307,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man has not been or will not be born, who will have the courage to take such a vow! I shall accomplish all that thou demandest! The son that may be born of this maiden shall be our king.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः पुनरेवाथ तं दाशः प्रत्यभाषत।  
@@ -2016,6 +2331,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, the chief of the fishermen, impelled by desire of sovereignty (for his daughter's son), to achieve the almost impossible, then said, 'O thou of virtuous soul, thou art come hither as full agent on behalf of thy father Santanu of immeasurable glory; be thou also the sole manager on my behalf in the matter of the bestowal of this my daughter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2042,6 +2362,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O amiable one, there is something else to be said, something else to be reflected upon by thee. O suppressor of foes, those that have daughters, from the very nature of their obligations, must say what I say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु वचनं सौम्य कार्यं चैव निबोध मे।  
@@ -2061,6 +2386,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou that art devoted to truth, the promise thou hast given in the presence of these chiefs for the benefit of Satyavati, hath, indeed, been worthy of thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2107,6 +2437,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, I have not the least doubt of its ever being violated by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैतन्मतमाज्ञाय सत्यधर्मपरायणः ।  
@@ -2135,6 +2470,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But I have my doubts in respect of the children thou mayst beget.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दाशराज निबोधेदं वचनं मे नरोत्तम।  
@@ -2155,6 +2495,11 @@ _भीष्मने कहा—_ नरश्रेष्ठ निषाद
 दाशराज निबोधेदं वचनं मे नृपोत्तम।  
 शृण्वतां भूमिपालानां यद्ब्रवीमि पितुः कृते॥९४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इदं वचनमाधत्स्व इत्यत्र अस्य वचनस्य अन्यो वक्ता सम्प्रति नास्ति अस्य अन्यो वक्ता न जातः न जनिता न जनिष्यति । लुटो रूपमिदम् । समग्रश्लोकस्येयं योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2164,6 +2509,11 @@ _भीष्मने कहा—_ नरश्रेष्ठ निषाद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'O king, the son of Ganga, devoted to truth, having ascertained the scruples of the chief of the fishermen, then said, moved thereto by the desire of benefiting his father, 'Chief of fishermen, thou best of men, listen to what I say in the presence of these assembled kings. Ye kings, I have already relinquished my right to the throne, I shall now settle the matter of my children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2184,6 +2534,11 @@ _भीष्मने कहा—_ नरश्रेष्ठ निषाद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O fisherman, from this day I adopt the vow of Brahmacharya (study and meditation in celibacy).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2236,6 +2591,13 @@ _भीष्मने कहा—_ नरश्रेष्ठ निषाद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If I die sonless, I shall yet attain to regions of perennial bliss in heaven!'
+
+"Vaisampayana continued, 'Upon these words of the son of Ganga, the hair on the fisherman's body stood on end from glee, and he replied, 'I bestow my daughter!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा सम्प्रहृष्टतनूरुहः।  
@@ -2255,6 +2617,11 @@ _वैशम्पायनजी कहते हैं—_ देवव्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Immediately after, the Apsaras and the gods with diverse tribes of Rishis began to rain down flowers from the firmament upon the head of Devavrata and exclaimed, 'This one is Bhishma (the terrible).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2281,6 +2648,13 @@ _वैशम्पायनजी कहते हैं—_ देवव्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhishma then, to serve his father, addressed the illustrious damsel and said, 'O mother, ascend this chariot, and let us go unto our house.'
+
+"Vaisampayana continued, 'Having said this, Bhishma helped the beautiful maiden into his chariot.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पितुरर्थाय तामुवाच यशस्विनीम्।  
@@ -2305,6 +2679,11 @@ _वैशम्पायनजी कहते हैं—_ देवव्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On arriving with her at Hastinapura, he told Santanu everything as it had happened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2333,6 +2712,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the assembled kings, jointly and individually, applauded his extraordinary act and said, 'He is really Bhishma (the terrible)!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् दुष्करं कर्म प्रशशंसुर्नराधिपाः।  
@@ -2349,6 +2733,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 तस्य तद्दुष्करं कर्म प्रशशंसुर्नाराधिपाः।  
 समेताश्च पृथक्चैव भीष्मोयमिति चाब्रुवन्॥१०१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भीष्मोऽयमिति चाब्रुवन् इत्यत्र भीष्मः महासाहसिकः । ऽभीष्मः साहसिको मतःऽ इत्यमरमाला । ऽअभीलं भीषणं भीष्मं भैरवं च भयावहम्ऽ इति हलः । ॥ इति षट्चत्वारिंशोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2358,6 +2747,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Santanu also, hearing of the extraordinary achievements of his son, became highly gratified and bestowed upon the high-souled prince the boon of death at will, saying, 'Death shall never come to thee as long as thou desirest to live. Truly death shall approach thee, O sinless one, having first obtained thy command.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

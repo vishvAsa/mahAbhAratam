@@ -29,6 +29,11 @@ title_full = "178 जनककी उक्ति तथा राजा नह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'In this connection is also cited the old narrative of the verses sung by Janaka the ruler of the Videhas, who had attained to tranquillity of soul. What the monarch said was, 'Unlimited is my wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -53,6 +58,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the same time I have nothing, if the whole of (my kingdom) Mithila be consumed in a conflagration, I shall incur no loss.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the connection is also cited the speech of Vodhya uttered in respect of this very topic, viz., freedom from attachments. Listen to it O Yudhishthira! Once on a time the royal son of Nahusha (Yayati) questioned the Rishi Vodhya who had, in consequence of the abandonment of desire, attained to tranquillity of soul and who had an intimate acquaintance with the scriptures. The monarch said, 'O thou of great wisdom, give me instructions about tranquillity. What is that under standing relying upon which thou succeedest in wandering over the world in tranquillity of soul and disengaged from all acts?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रैवोदाहरन्तीमं बोध्यस्य पदसंचयम् ।  
@@ -103,6 +118,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vodhya said, 'I conduct myself according to the instructions of others but never instruct others myself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +169,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, however, mention the indications of those instructions (according to which my conduct is framed).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपदेशेन वर्तामि नानुशास्मीह कंचन।  
@@ -180,6 +205,11 @@ _बोध्यने कहा—_ राजन्! मैं किसीक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou mayst catch their spirit by reflection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +246,15 @@ _बोध्यने कहा—_ राजन्! मैं किसीक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My six preceptors are Pingala, the osprey, the snake, the bee in the forest, the maker of shafts (in the story), and the maiden (in the story)!' [^g12_12_178_2_n1]
+
+[^g12_12_178_2_n1]: Nilakantha explains that by Saranga here is meant the bee. The anweshanam following it is 'going behind.' The whole compound means 'imitation of the bee in the forest.'
+
+"Bhishma continued, 'Hope is very powerful (in agitating the heart), O King! Freedom from hope is high felicity. Reducing hope to an absence of expectation, Pingala sleeps in peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +301,11 @@ _भीष्मजी कहते हैं—_ राजन्! बोध्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding an osprey with meat in his beaks, others, that have not found any meat, assail and destroy him. A certain osprey, by altogether abstaining from meat obtained felicity. To build a house for one's own self is productive of sorrow and not of happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहारम्भो हि दुःखाय न सुखाय कदाचन।  
@@ -287,6 +331,11 @@ _भीष्मजी कहते हैं—_ राजन्! बोध्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The snake, taking up his residence in another creature's abode, lives in felicity. The ascetics live happily, betaking themselves to mendicancy, without being injured by any creature, like bees in the forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखं जीवन्ति मुनयो भैक्ष्यवृत्तिं समाश्रिताः।  
@@ -306,6 +355,11 @@ _भीष्मजी कहते हैं—_ राजन्! बोध्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A certain maker of shafts, while employed at his work, was so deeply attentive to it that he did not notice the king who passed by his side. When many are together, dispute ensues.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +385,15 @@ _भीष्मजी कहते हैं—_ राजन्! बोध्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even when two reside together, they are sure to converse. I, however, wander alone like the anklet made of sea-shells in the wrist of the maiden in the story.'" [^g12_12_178_3_n1] [^g12_12_178_3_n2]
+
+[^g12_12_178_3_n1]: The allusion is to the story of Pingala, in Section 74 ante.
+
+[^g12_12_178_3_n2]: The story, evidently a very ancient one, is given in full in the Bhagavat. Once on a time, a maiden, residing in her father's house, wished to feed secretly a number of Brahmanas. While removing the grain from the barn, her anklets, made of shells, began to jingle. Fearing discovery through that noise, she broke all her anklets except one for each hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -41,6 +41,11 @@ title = "25 अव्यक्तोऽयमचिन्त्योऽयम�
 
 2.25 The self is not made manifest by those Pramanas (means of knowledge) by which objects susceptible of being cleft etc., are made manifest; hence It is unmanifest, being different in kind from objects susceptible to cleaving etc., It is inconceivable, being different in kind from all objects. As It does not possess the essential nature of any of them. It cannot even be conceived. Therefore, It is unchanging, incapable of modifications. So knowing this self to be possessed of the above mentioned alities, it does not become you to feel grief for Its sake.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'This is described as indiscrete, inconceivable, and incorruptible. Knowing this to be so, thou hast no cause for regret.'
+</details>
 </details>
 
 </div>
@@ -189,6 +194,7 @@ killed by me.'
 आत्मानं विदित्वा तु नानुशोचितुमर्हसीत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - २५</summary>
 
 अव्यक्त इति। अव्यक्तः अयम् , अचिन्त्यः अयम् , अविकार्यः अयम् इत्युच्यते। शास्त्रेणेति शेषः। तस्मादेनमेवं विदित्वा त्वमनुशोचितुं नार्हसीत्यन्वयः। न व्यज्यते न प्रतीयत इत्यव्यक्तः। 
@@ -198,6 +204,22 @@ killed by me.'
 चिन्ता अयमीदृश इति विचारः। अविकार्य इति। विकर्तुं योग्यः विकार्यः, विकारं प्राप्तुमर्ह इत्यर्थः। न विकार्यः अविकार्यः। विकारो नाम परिणामः। अविकारित्वे हेतुं वदन् शब्दस्य फलितार्थमाह— निरवयवत्वाच्चाविक्रिय इति। विक्रिया आत्मनि यस्य तद् विक्रियात्मकं, विकारवदित्यर्थः। अथवा विक्रिया विकारः कार्यमित्यर्थः। तदात्मकं तद्रूपमित्यर्थः। सावयवस्यैव कार्यत्वं, कार्यस्यैव विकारवत्त्वं चेति भावः। शोकाकारं दर्शयति— हन्ताऽहमिति। आत्मनि हननक्रियाकर्तृत्वकर्मत्वादिविकारायोगादिति भावः॥२५॥
 
 [[९१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He, it is said, is unmanifest, unthinkable and unchangeable. Wherefore, knowing Him to be such, thou hadst better grieve not.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अव्यक्त इति । अहंकारममकारादिभिर्व्यज्यत इति व्यक्तं लिङ्गशरीरं तद्धर्मतदवस्थासाक्षित्त्वेन ततो भिन्नत्वादात्मायमव्यक्तो व्यक्ताद्भिन्नः ममेदं दुःखं प्राप्तमिति दुःखानुभवितृ येन ज्ञायते स तस्माद्भिन्न एव नात्र संशयः । तथैवाचिन्त्यश्च अदृष्टादिवत्कार्येण शोकमोहादिना चिन्त्यतेऽनुमीयत इति चिन्त्यमव्याकृतमज्ञानं कारणशरीरं येन यत् ज्ञायते स ततो भिन्नो दृष्टः । मामहं न जानामीति अहमज्ञ इत्यज्ञत्वमज्ञानं यतोऽनुभूयते ततः स्वविषयकाज्ञानसाक्षित्वादात्मायमज्ञानाच्चिन्त्याद्भिन्नत्वेनाचिन्त्यश्चिन्त्याद्भिन्न एव भवतीति । अविकार्यश्च निरवयवत्वादात्मायं विकृतेरविषयत्वेनाविकार्यः । अविकार्य इत्यनुत्पाद्यत्वादीनामात्मधर्माणामुपलक्षणम् । ऽपुरस्तात्सिद्धं हि ब्रह्मऽ इति श्रवणादनादिसिद्धत्वादात्मायमनुत्पाद्यः । ऽनान्योऽतोऽस्ति विज्ञाताऽ इति श्रवणात् ज्ञातुः स्वरूपत्वादनाप्यः शुद्धोऽत्राध्यस्तस्वरूपो बुद्धः सुखस्वरूप इति श्रवणान्नित्यशुद्धत्वादात्मायं न संस्कार्यः । ऽअद्वय एवायमात्मा सन्मात्रो नित्यः शुद्धो बुद्धः सत्यो निरञ्जनो विभुरद्वय आनन्दः परः प्रत्यगेकरसः प्रमाणैरेतैरवगतःऽ इति श्रुत्या यस्मादुच्यते तस्मात्त्वमेवं यथोक्तलक्षणमेतमात्मानमस्थूलमव्यक्तमचिन्त्यं निष्कलं निष्क्रियं कूटस्थासङ्गचिद्रूपमहमेवंलक्षण इति स्वं विज्ञाय नानुशोचितुमर्हसि । अहमेतेषां हन्ता मयैते हन्यन्त इति पूर्ववच्छोकं कर्तुं भवान्नार्हतीत्यर्थः । एतेन ब्रह्मविदामद्वैतदर्शिनां न किंचिच्छोच्यमस्तीति सूचितं भवति ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अव्यक्त इति । तूलान्तःकरणाविद्याविजृम्भितस्य जाग्रदादिविमोक्षान्तस्य संसारस्य व्यक्तत्वात् तद्विपरीतत्वेन तद्भावाभावप्रकाशकचिद्धातोर्व्यक्तत्वादव्यक्तो ऽयमात्मा, स्वभावकबलिततूलाविद्यातत्कार्यत्वात् । मूलाविद्याविजृम्भितेक्षणादिप्रवेशान्तसंसारस्य श्रुत्याचार्यानुगृहीतबुद्धिमचिन्त्यत्वात् तन्मूलाविद्याऽध्यारोपापवादाधिष्ठानत्वेन तत्सत्तास्फूर्त्यानन्दप्रदत्वेन च वर्तमानस्य परमात्मनो ऽचिन्त्यत्वात् अचिन्त्यो ऽयमात्मा, स्वानन्दकबलितमूलाविद्यातत्कार्यत्वात् । व्यष्टिसमष्ट्यात्मकाविद्याद्वयविजृम्भितजीवेशतत्कार्यविभ्रमाणां विकार्यत्वाद्युगपदविद्याद्वयाध्यारोपापवाददोषास्पृष्टप्रत्यक्परविभागासहसत्तासामान्यब्रह्मणो ऽविकार्यत्वादविकार्यो ऽयमात्मेत्युच्यते, महासत्ताकबलितसकार्याविद्याद्वयतद्धेतुमायाकत्वात् । यस्मादेवं तस्मात् अव्यक्तो ऽयमित्यादिविशेषणविशिष्टमेनं प्रत्यगभिन्नं परमात्मानं विदित्वा मिथ्याभीष्मादिशरीरोद्देशेन नानुशोचितुमर्हसि । भीष्मादिशरीराणां व्यावृत्तत्वेन मिथ्यात्वात् भीष्मादीनामनुवृत्तत्वेन सत्यत्वाद्द्यावृत्तानुवृत्तयोस्तेजस्तिमिरयोरिव युगपदेकत्रावस्थानासम्भवादनुवृत्तव्यतिरेकेण व्यावृत्ताभावात् सर्वमनुवृत्तं ब्रह्माहमस्मीति निश्चयवतां न शोकावकाश इति भावः ।  
+एवंभूतब्रह्मात्मैक्यश्रवणं कृत्वा ऽपि तदनवधारणतो देहात्मदृष्टिमर्जुनमालक्ष्य पुनः पूर्वोक्तज्ञाननिष्ठायामवतारयितुं तद्बुद्धिमनुसृत्य देहात्मनोरैक्यं यदि मन्यसे तथा ऽपि शोको न कार्य इत्याह—
 </details>
 </details>
 
@@ -217,6 +239,11 @@ killed by me.'
 तत्कथमुच्यतेऽव्यक्तोऽयमचिन्त्योऽयमिति तत्राऽऽह **अतएवे**ति।
 अचिन्त्यशक्तित्वादेव। यथोक्तं अतोऽनन्ते न तथाहि लिङ्गम् इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He is unmanifest; He is incomprehensible; He is not changeable; He is (so) described (by the Srutis). Therefore, it is not fit that having known this (soul) to be such, thou shouldst grieve.
+</details>
 </details>
 
 </div>
@@ -232,6 +259,29 @@ killed by me.'
 <details><summary>शङ्करनारायणः</summary>
 
 2.23-25 Nainam etc. upto arhasi. The weapons etc., that cause destruction, haldly do anything to This. For, being, by nature, exclusively pure Consciousness, remaining without support, having no component parts and being independent, this cannot be destroyed through the process of either assumption of an altogether different nature, or the destruction of the support, or the mutual separation of the component parts, or the rise of an opponent, and so on. Nor the act to going to another body is a new thing for This. For, even when This is \[apparently\] with a single body, This travels always to different body; for the body does not remain the same even for a moment. By understanding this Self to be as such, you should not lament This.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अव्यक्तोऽयमचिन्त्योऽयमविकार्योऽयमुच्यते ।  
+तस्मादेवं विदित्वैनं नानुशोचितुमर्हसि ॥ २६ ॥
+
+शब्दादिव्यक्तविषयाणां  
+श्रोत्रादीनामिन्द्रियाणामविषयभूतत्वात् अयम् अव्यक्तः इति उच्यते;  
+तथा वेदकैकस्वभावत्वादन्तःकरणेन अपि इदन्तया  
+विषयीकर्तुमशक्य इति अचिन्त्यः चिन्तनक्रियाया अगोचरः; तथा सर्वथा  
+चैतन्यमात्रातिरिक्तधर्मान्तरासंस्पर्शात् अविकार्यो विक्रियां  
+नेतुमशक्यः । तस्मात् एवम् उक्तेन प्रकारेण सर्वतः  
+सर्वेन्द्रियगोचरादर्थादत्यन्तव्यतिरिक्तं वेदकत्वेन  
+सर्वार्थव्यापकम् एनम् आत्मानं बुद्ध्वा शरीरविनाशेन  
+तद्विनाशभ्रमेण न अनुशोचितुमर्हसि ॥ २६ ॥
+
+एवं त्वं मानुष्येण (२/११) इत्यादिग्रन्थेन वितत्य  
+प्रतिपादितामपि सकलप्रकरणप्रतिपाद्यस्य ब्रह्माद्वैतज्ञानस्य  
+शरीरशरीरिव्यतिरेकोपपत्तिप्रतिपादनरूपां प्रथमां  
+भूमिकामपि सुसूक्ष्मनिर्मलप्रज्ञावधानविशेषावसेयत्वात्  
+संप्रति अप्रतिपद्यमानमर्जुनं मन्वानो भगवान्  
+सर्वपक्षान्तराक्षेपेण बोधयितुमाह
 </details>
 </details>
 
@@ -310,6 +360,16 @@ Wherefore, knowing the Spirit as such, thou hast no cause to grieve.
 therefore; एवम् thus; विदित्वा having known; एनम् this; न not;
 अनुशोचितुम् to grieve; अर्हसि (thou) oughtest.Commentary The Self is not an object of perception. It can hardly be seen by the physical eyes.
 Therefore; the Self is unmanifested. That which is seen by the eyes becomes an object of thought. As the Self cannot be perceived by the eyes; It is unthinkable. Milk when mixed with buttermilk changes its form. The Self cannot change Its form like milk. Hence; It is changeless and immutable. Therefore; thus understanding the Self; thou shouldst not mourn. Thou shouldst not think also that thou art their slayer and that they are killed by thee.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This (self) is said to be unmanifest, unthinkable, and unchangeable; therefore, knowing it to be such, you ought not to grieve.
+</details>
+
+<details><summary>Telang</summary>
+
+It is said to be unperceived, to be unthinkable, to be unchangeable.
 </details>
 </details>
 

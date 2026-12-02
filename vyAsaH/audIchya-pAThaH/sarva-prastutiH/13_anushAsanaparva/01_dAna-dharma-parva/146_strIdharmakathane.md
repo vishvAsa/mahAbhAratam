@@ -29,6 +29,13 @@ title_full = "146 पार्वतीजीके द्वारा स्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Having said these words, the puissant Mahadeva himself became desirous of hearing (instead of talking), and with that view he questioned his dear spouse who was seated by his side and she was fully inclined to act up to his desire.'
+
+"Mahadeva said, 'Thou, O goddess, art conversant with what is Supreme and what is not. Thou art acquainted with all duties, O thou that lovest to reside in the retreats of ascetics.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महादेवः श्रोतुकामः स्वयं प्रभुः।  
@@ -60,6 +67,11 @@ _नारदजी कहते हैं—_ ऐसा कहकर महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art endued with every virtue, possessed of beautiful eyebrows and hair ending in the fairest curls, O daughter of Himavat, the king of mountains! Thou art skilled in every work. Thou art endued with self-restraint and thou lookest impartially upon all creatures. Divested of the sense of meum, thou art devoted to the practice of all the duties. O thou of beautiful features, I desire to ask thee about something. I wish that, asked by me, thou wilt discourse to me on that topic.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +107,11 @@ _श्रीमहेश्वर बोले—_ तपोवनमें न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Savitri is the chaste wife of Brahma. The chaste Sachi is the wife of Indra. Dhumrorna is the spouse of Markandeya, and Riddhi of (king) Vaisravana. Varuna has Gauri for his spouse, and Surya has Suvarchala. Rohini is the chaste wife of Sasin, and Swaha of Vibhavasu. Kasyapa has Aditi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +168,11 @@ _श्रीमहेश्वर बोले—_ तपोवनमें न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All these regard their husbands as their gods. Thou hast, O goddess, conversed and associated with all of them every day. It is for this reason, O thou that art conversant with every duty, that I desire to question thee about the duties of women, O thou whose words are always consistent with righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सधर्मचारिणी मे त्वं समशीला समव्रता।  
@@ -170,6 +192,11 @@ _श्रीमहेश्वर बोले—_ तपोवनमें न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire to hear thee discourse on that subject from the beginning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +223,11 @@ _श्रीमहेश्वर बोले—_ तपोवनमें न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou practisest all the duties of righteousness with me. Thy conduct is exactly like mine, and the vows thou observest are the same that are observed by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियश्चैव विशेषेण स्त्रीजनस्य गतिः परा।  
@@ -221,6 +253,11 @@ _श्रीमहेश्वर बोले—_ तपोवनमें न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy puissance and energy are equal to mine, and thou hast undergone the austerest penances. The subject, when discoursed upon by thee, will become endued with great merit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम चार्धं शरीरस्य तव चार्धेन निर्मितम्।  
@@ -241,6 +278,15 @@ _श्रीमहेश्वर बोले—_ तपोवनमें न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, that discourse will then become authoritative in the world. Women, in especial, are the highest refuge of women. O thou of beautiful hips, among human beings that course of conduct which thou wilt lay down will be followed from generation to generation. Half of my body is made up of half thy body. Thou art always engaged in doing the work of the deities, and it is thou that art the cause of the peopling of the earth, O auspicious lady, all the eternal duties of women are well-known to thee. Do thou, therefore, tell me in detail what are the duties of thy sex.' [^g13_13_146_2_n1] [^g13_13_146_2_n2]
+
+[^g13_13_146_2_n1]: i.e. Soul (including the Supreme Soul) and Not-soul.
+
+[^g13_13_146_2_n2]: Gauri is another name for Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (प्रमदोक्तं तु यत् किंचित्‌ तत् स्त्रीषु बहु मन्यते।  
@@ -260,6 +306,11 @@ _श्रीमहेश्वर बोले—_ तपोवनमें न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Uma said, 'O holy one, O lord of all created things, O source of all that is past, present, and future, it is through thy grace that the words I am uttering are taking their rise in my mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +341,11 @@ _श्रीमहेश्वर बोले—_ तपोवनमें न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All these Rivers (that are of my sex), O god of gods, endued with the waters of all the Tirthas, are approaching thy presence for enabling thee to perform thy ablutions in them. After consulting them I shall discourse on the topic named, in due order. That person who, though competent, is still free from egotism, is rightly called a Purusha. As regards woman, O lord of all beings, she follows persons of her sex.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् सर्वभूतेश भूतभव्यभवोत्तम ।  
@@ -314,6 +370,11 @@ _उमाने कहा—_ भगवन्! सर्वभूतेश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By consulting these foremost of Rivers, they will be honoured by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्री च भूतेश सततं स्त्रियमेवानुधावति।  
@@ -336,6 +397,11 @@ _उमाने कहा—_ भगवन्! सर्वभूतेश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sacred Saraswati is the foremost river of all rivers. She courses towards the ocean and is truly the first of all streams. Vipasa also here, and Vitasta, and Chandrabhaga, and Iravati, and Satadru, and the river Devika, and Kausiki, and Gomati. and this celestial River who has in her all the sacred Tirthas, viz., the goddess Ganga, who having her rise in Heaven hath descended on the Earth and is regarded as the foremost of all streams; Having said this, the spouse of that god of gods, that foremost of all righteous persons, smilingly addressed all those Rivers of her sex. Indeed, the spouse of the great god, devoted to the performance of all duties, questioned those individuals of her sex about the duties of women.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +434,17 @@ _उमाने कहा—_ भगवन्! सर्वभूतेश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Verily, those foremost of rivers having Ganga for their first are all conversant with the duties of women.' [^g13_13_146_3_n1] [^g13_13_146_3_n2] [^g13_13_146_3_n3]
+
+[^g13_13_146_3_n1]: The Nadies or Rivers are feminine. Of course, among Rivers there are some that are masculine, notably, the Sindhu or Indus. Tirthas are places with sacred waters.
+
+[^g13_13_146_3_n2]: One who is free from vanity or arrogance deserves to be called Purusha. The absence of vanity is implied by soliciting the help of others even when one is competent oneself. Females follow females, such being their nature. It is a compliment that Parvati pays to Siva for Siva's questioning her when he himself is well-acquainted with the topic upon which she is asked to discourse.
+
+[^g13_13_146_3_n3]: The word Sindhu in this verse does not imply the river Indus, but stands for a river in general. Grammatically, it qualifies Devika before it. Devika is another name of Sarayu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा देवनदी चेयं सर्वतीर्थाभिसम्भृता।  
@@ -389,6 +466,11 @@ _उमाने कहा—_ भगवन्! सर्वभूतेश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Uma said, 'The illustrious god has asked a question relating to the duties of women.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +501,11 @@ _उमाने कहा—_ भगवन्! सर्वभूतेश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to answer Sankara after having consulted with you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (हे पुण्याः सरितः श्रेष्ठाः सर्वपापविनाशिकाः।  
@@ -448,6 +535,11 @@ _उमा बोलीं—_ हे समस्त पापोंका व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not see any branch of knowledge on Earth or Heaven that is capable of being mastered by any unaided individual. Ye rivers that run towards the ocean, it is for this that I seek your opinions!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैकसाध्यं पश्यामि विज्ञानं भुवि कस्यचित्।  
@@ -467,6 +559,11 @@ _उमा बोलीं—_ हे समस्त पापोंका व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was in this way that those foremost of Rivers, all of whom were auspicious and highly sacred, were questioned by Siva's spouse. Then the celestial River Ganga, who worshipped the daughter of the prince of mountains in return, was selected for answering the question.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +586,11 @@ _उमा बोलीं—_ हे समस्त पापोंका व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Verily, she of sweet smiles is held as swelling with diverse kinds of understanding and well-conversant with the duties of women. The sacred goddess, capable of dispelling all fear of sin, possessed of humility in consequence of her intelligence, well acquainted with all duties, and enriched with an intelligence exceedingly comprehensive, sweetly smiling, uttered these, words, 'O goddess, thou art always devoted to the due performance of all duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +639,11 @@ _गंगाजीने कहा—_ देवि! धर्मपराय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast favoured me highly by thus questioning me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभवन् पृच्छते यो हि सम्मानयति वा पुनः।  
@@ -581,6 +688,11 @@ _गंगाजीने कहा—_ देवि! धर्मपराय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sinless one, thou art honoured by the entire universe, yet thou askest me that am but a river.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यज्ञाने दिवि श्रेष्ठे दिव्यपुण्यैः सहोत्थिते।  
@@ -600,6 +712,11 @@ _गंगाजीने कहा—_ देवि! धर्मपराय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That person who, though himself competent (to discourse on a topic) yet asks another, or who pays a graceful tribute to another, certainly deserves, I think, to be regarded as righteous-souled. Verily, such a person deserves to be called learned and wise. That person never falls into disgrace who asks such speakers as are endued with knowledge and science and as are well-conversant with premises and inferences. A proud man, even when enriched with intelligence, by speaking in the midst of an assembly otherwise (that is, by relying upon his own powers alone and without reference to or consultation with others), finds himself uttering only words of weak import. Thou art possessed of spiritual insight, Thou art the foremost of all denizens in Heaven. Thou hast taken thy rise accompanied by diverse kinds of excellent merit. Thou, O goddess, art fully competent to discourse on the duties of women! In this way, the goddess Uma was worshipped by Ganga and honoured with the ascription of many high merits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -653,6 +770,11 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The beautiful, goddess, thus praised, then began to discourse upon all the duties of women in full.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीधर्मः पूर्व एवायं विवाहे बन्धुभिः कृतः।  
@@ -699,6 +821,11 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Uma said, 'I shall, according to the ordinance, discourse on the subject of women's duties as far as they are known to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुश्रूषां परिचारं च देववद् या करोति च।  
@@ -741,6 +868,11 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do ye all listen with concentrated attention!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देववत् सततं साध्वी भर्तारमनुपश्यति।  
@@ -763,6 +895,11 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The duties of women arise as created at the outset by kinsmen in the rites of wedding. Indeed, a woman becomes, in the presence of the nuptial fire, the associate of her lord in the performance of all righteous deeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -802,6 +939,13 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of a good disposition, endued with sweet speech, sweet conduct, and sweet features, and always looking at the face of her husband and deriving as much joy from it as she does from looking at the face of her child, that chaste woman who regulates her acts by observing the prescribed restraints, comes to be regarded as truly righteous in her conduct. Listening (with reverence) to the duties of wedded life (as expounded in the scriptures), and accomplishing all those auspicious, duties, that woman who regards righteousness as the foremost of all objects of pursuit, who observes the same vows as those that are observed by her husband, who adorned with chastity, looks upon her spouse as a god, who waits upon and serves him as if he is a god, who surrenders her own will completely to that of her lord, who is cheerful, who observes excellent vows, who is endued with good features, and whose heart is completely devoted to her husband so much that she never thinks even of any other man, is regarded as truly righteous in conduct.
+
+That wife who, even when addressed harshly and looked upon with angry eyes by her lord, presents a cheerful aspect to him, is said to be truly devoted to her husband. She who does not cast her eyes upon the Moon or the Sun or a tree that has a masculine name, who is adored by her husband and who is possessed of beautiful features, is regarded as truly righteous. That woman who treats her husband with the affection which she shows towards her child, even when he (the husband) happens to be poor or diseased or weak or worn out with the toil of travelling, is regarded as truly righteous in her conduct. That woman who is endued with self-control, who has given birth to children, who serves her husband with devotion, and whose whole heart is devoted to him, is regarded as truly righteous in her conduct.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -854,6 +998,11 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That woman who waits upon and serves her lord with a cheerful heart, who is always cheerful of heart, and who is possessed of humility, is regarded as truly righteous in her conduct.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कामेषु न भोगेषु नैश्वर्ये न सुखे तथा।  
@@ -877,6 +1026,11 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That woman who always supports her kinsmen and relatives by giving them food, and whose relish in gratifying her desires or for articles of enjoyment, or for the affluence of which she is possessed, or for the happiness with which she is surrounded, falls short of her relish for her husband, is regarded as truly righteous in her conduct.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -918,6 +1072,11 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That woman who always takes a pleasure in rising at early down, who is devoted to the discharge of all household duties, who always keeps her house clean, who rubs her house daily with cowdung, who always attends to the domestic fire (for pouring libations upon it), who never neglects to make offerings of flowers and other articles to the deities, who with her husband gratifies the deities and guests and all servants and dependants of the family with that share of food which is theirs by the ordinances, and who always takes, according to the ordinance, for herself, what food remains in the house after the needs have been met of gods and guests and servants, and who gratifies all people who come in contact with her family and feed them to their fill, succeeds in acquiring great merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -966,6 +1125,11 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That woman who is endued with accomplishments, who gratifies the feet of her father-in-law and mother-in-law, and who is always devoted to her father and mother, is regarded as possessed of ascetic wealth. That woman who supports with food Brahmanas that are weak and helpless, that are distressed or blind or destitute, comes to be regarded as entitled to share the merit of her husband.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यमेतत् तपश्चैतत् स्वर्गश्चैष सनातनः।  
@@ -986,6 +1150,13 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That woman who always observes, with a light heart vows that are difficult of observance, whose heart is devoted to her lord, and who always seeks good of her lord, is regarded as entitled to share the merits of her husband. Devotion to her lord is woman's merit; it is her penance; it is her eternal Heaven.
+
+Merit, penances, and Heaven become hers who looks upon her husband as her all in all, and who, endued with chastity, seeks to devote herself to her lord in all things. The husband is the god which women have. The husband is their friend, The husband is their high refuge. Women have no refuge that can compare with their husbands, and no god that can compare with him. The husband's grace and Heaven, are equal in the estimation of a woman; or, if unequal, the inequality is very trivial.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिर्हि देवो नारीणां पतिर्बन्धुः पतिर्गतिः।  
@@ -1005,6 +1176,11 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Maheswara, I do not desire Heaven itself if thou are not satisfied with me. If the husband that is poor, or diseased or distressed or fallen among foes, or afflicted by a Brahmana's curse, were to command the wife to accomplish anything that is improper or unrighteous or that may lead to destruction of life itself, the wife should, without any hesitation, accomplish it, guided by the code whose propriety is sanctioned by the law of Distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1050,6 +1226,13 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have thus, O god, expounded, at thy command, what the duties of women are, Verily, that woman who conducts herself in this way becomes entitled to a share of the merits won by her husband,'
+
+"Narada continued, 'Thus addressed, the great god applauded the daughter of the prince of mountains and then dismissed all persons that had assembled there, together with all his own attendants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष देव मया प्रोक्तः स्त्रीधर्मो वचनात् तव।  
@@ -1082,6 +1265,11 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The diverse tribes of ghostly beings, as also all the embodied Rivers, and the Gandharvas and Apsaras, all bowed their heads unto Mahadeva and departed for returning to the places whence they had come."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -49,6 +49,13 @@ title_full = "049 धृतराष्ट्रके पूछनेपर द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said--"O king, impressed with the great Rajasuya sacrifice of king Yudhishthira, Sakuni, the son of Suvala, having learnt before the intentions of Duryodhana, while accompanying him in the way from the assembly house, and desirous of saying what was agreeable to him, approached Dhritarashtra endued with great wisdom, and finding the monarch deprived of his eye seated (in his throne), told him these words,--'Know, O great king, O bull of the Bharata race, that Duryodhana, having lost colour, hath become pale and emaciated and depressed and a prey to anxiety. Why dost thou not, after due enquiry, ascertain the grief that is in the heart of thy eldest son, the grief that is caused by the foe?'
+
+"Dhritarashtra said,--'Duryodhana, what is the reason of thy great affliction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुभूय तु राज्ञस्तं राजसूयं महाक्रतुम्।  
@@ -133,6 +140,11 @@ _शकुनिने कहा—_ महाराज! दुर्योध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of the Kuru race? If it is fit for me to hear it, then tell me the reason.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन कुतोमूलं भृशमार्तोऽसि पुत्रक।  
@@ -157,6 +169,11 @@ _धृतराष्ट्र दुर्योधनके पास जा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This Sakuni here says that thou hast lost colour, become pale and emaciated, and a prey to anxiety.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +215,11 @@ _धृतराष्ट्र दुर्योधनके पास जा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not know what can be the reason of the sorrow. This vast wealth of mine is at thy control. Thy brothers and all our relations never do anything that is disagreeable to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आच्छादयसि प्रावारानश्नासि विशदौदनम् ।  
@@ -231,6 +253,11 @@ _धृतराष्ट्र दुर्योधनके पास जा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wearest the best apparel and eatest the best food that is prepared with meat. The best of horse carries thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शयनानि महार्हाणि योषितश्च मनोरमाः।  
@@ -257,6 +284,12 @@ _धृतराष्ट्र दुर्योधनके पास जा�
 विहाराः क्रीडास्थानानि ॥१०॥
 
 वाचि बद्धं वाग्व्यापारमात्रसाध्यम् ॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रलम्भान् वञ्चनानि ।  
+न मामवैहि इत्यत्र भूतां प्रभूतां युधिष्ठिरे तां श्रियं दृष्ट्वा मम मां श्रियं नावैहि । तत्सम्पदः अग्रे मम सम्पदतितुच्छेति भावः ।
 </details>
 </details>
 
@@ -288,6 +321,11 @@ _धृतराष्ट्र दुर्योधनके पास जा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What it is, therefore, that hath made thee pale and emaciated?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निरुक्तं निगमं छन्दः सषडङ्गार्थशास्त्रवान्।  
@@ -309,6 +347,11 @@ _धृतराष्ट्र दुर्योधनके पास जा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Costly beds, beautiful damsels, mansions decked with excellent furniture, and sport of the delightful kind, without doubt these all wait but at thy command, as in the case of the gods themselves Therefore, O proud one, why dost thou grieve, O son, as if thou wert destitute.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +379,11 @@ _धृतराष्ट्र दुर्योधनके पास जा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Duryodhana said,--'I eat and dress myself like a wretch and pass my time all the while a prey to fierce jealousy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +430,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He indeed is a man, who incapable of bearing the pride of the foe, liveth having vanquished that foe with the desire of liberating his own subjects from the tyranny of the foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षणः स्वाः प्रकृतीरभिभूय परं स्थितः।  
@@ -407,6 +460,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Contentment, as also pride, O Bharata, are destructive of prosperity; and those other two qualities also, viz., compassion and fear. One who acteth under the influence of these, never obtaineth anything high.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संतोषो वै श्रियं हन्ति ह्यभिमानं च भारत।  
@@ -431,6 +489,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having beheld Yudhishthira's prosperity, whatever I enjoy brings me no gratification. The prosperity of Kunti's son that is possessed of such splendour maketh me pale. Knowing the affluence of the foe and my own destitution, even though that affluence is not before me, I yet see it before me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +522,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, have I lost colour and become melancholy, pale and emaciated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सपत्नानृध्यतोऽऽत्मानं हीयमानं निशम्य च।  
@@ -481,6 +549,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 
 ऋद्ध्यतः वर्द्धमानान् । आत्मानमिति छेदः पूर्वरूपमार्षम् । निशम्य विज्ञाय अदृश्यामपि व्यवहितत्वात् । कौन्तेयश्रियं मनसा उद्यतां पश्यन्निव विवर्णोऽस्मीत्यर्थः ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सपत्नानृध्यत इत्यत्र सपत्नान् ऋध्यतः वर्धमानान्, अस्मान् हीयमानान्, कौन्तेये अदृश्यां द्रष्टुमशक्यां वर्धतीं वर्धमानां श्रियं च निशाम्य अहं किं किमपि अन्नाच्छादनादिकं न पश्यामि । तद्रष्टुमपि मनो नायाति । भोक्तुं नेति किं वक्तव्यमिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -490,6 +563,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yudhishthira supporteth eighty-eight thousand Snataka Brahmanas leading domestic lives, giving unto each of them thirty slave-girls.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,6 +595,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beside this, thousand other Brahmanas daily eat at his palace the best of food on golden plates.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशान्यानि सहस्राणि नित्यं तत्रान्नमुत्तमम्।  
@@ -534,6 +617,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 दशान्यानि सहस्राणि नित्यं तत्रान्नमुत्तमम्।  
 भुञ्जते रुक्मपात्रीभिर्युधिष्ठिरनिवेशने॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कदलीपत्रवर्णानि इत्यत्र चित्राम्बराणीति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -543,6 +631,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king of Kambhoja sent unto him (as tribute) innumerable skins, black, darkish, and red, of the deer Kadali, as also numberless blankets of excellent textures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +670,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hundreds and thousands and thousands of she-elephants and thirty thousand she-camels wander within the palace, for the kings of the earth brought them all as tribute to the capital of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजयोषिद्‌गवाश्वस्य शतशोऽथ सहस्रशः ॥ १९ ॥  
@@ -603,6 +701,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O lord of earth, the kings also brought unto this foremost of sacrifices heaps upon heaps of jewels and gems for the son of Kunti. Never before did I see or hear of such enormous wealth as was brought unto the sacrifice of the intelligent sons of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -643,6 +746,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, beholding that enormous collection of wealth belonging to the foe, I can not enjoy peace of mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -685,6 +793,14 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 
 वाटाः क्षेत्रादिवृत्तयः तासां धाना अभिनवोद्भेदो येषां ते इति व्यधिकरणो बहुव्रीहिः सस्यादिसम्पन्नक्षेत्रादिवृत्तिमन्त इत्यर्थः । 'वाटो वृत्तौ च गाय च' इति । 'धाना भ्रष्टयवे प्रोक्ता धान्याकेभिनवोद्भदि' इति विश्वः । त्रिखर्वं खर्वत्रयसङ्ख्यम् ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्राह्मणा वाटधाना इत्यत्र वाटधानाः पुष्पवाटादिना धानाः धनवन्तः ।
+
+त्रैखर्वा इत्यत्र त्रयः धर्मार्थकामाः खर्वाः तुच्छाः यस्मात् पुरुषार्थात् स मोक्षस्त्रिखर्वः, तत्सम्बन्धिनः त्रैखर्वाः मुमुक्षव इत्यर्थः । त्रिखर्वविषयस्था वा त्रैखर्वाः अस्मै धर्मराजाय प्रतिपाद्य निवेदयित्वा ।  
+॥ इति चतुरशीतितमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -694,6 +810,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hundreds of Brahmanas supported by the grants that Yudhishthira hath given them and possessing wealth of kine, waited at the palace gate with three thousands of millions of tribute but were prevented by the keepers from entering the mansion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -726,6 +847,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bringing with them clarified butter in handsome Kamandalus made of gold, they did not obtain admission into the palace, and Ocean himself brought unto him in vessels of white copper the nectar that is generated within his waters and which is much superior to that which flowers and annual plants produce for Sakra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव मधु शक्राय धारयन्त्यमरस्त्रियः।  
@@ -750,6 +876,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vasudeva (at the conclusion of the sacrifice) having brought an excellent conch bathed the Sun of Pritha with sea water brought in thousand jars of gold, all well adorned with numerous gems. Beholding all this I became feverish with jealousy. Those jars had been taken to the Eastern and the Southern oceans. And they had also been taken on the shoulders of men to the Western ocean, O bull among men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -784,6 +915,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O father, although none but birds only can go to the Northern region Arjuna, having gone thither, exacted as tribute a vast quantity of wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -820,6 +956,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is another wonderful incident also which I will relate to thee. O listen to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं चाद्भुतमत्रासीत् तन्मे निगदतः शृणु ॥ ३० ॥
@@ -844,6 +985,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When a hundred thousand Brahmanas were fed, it had been arranged that to notify this act every day conches would be blown in a chorus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -875,6 +1021,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O Bharata, I continually heard conches blown there almost repeatedly. And hearing those notes my hair stood on end. And, O great king, that palatial compound, filled with innumerable monarchs that came there as spectators, looked exceedingly handsome like the cloudless firmament with stars. And, O king of men, the monarchs came into that sacrifice of the wise son of Pandu bringing with them every kind of wealth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -927,6 +1078,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the kings that came there became like Vaisyas the distributors of food unto the Brahmanas that were fed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वरत्नान्युपादाय पार्थिवा वै जनेश्वर।  
@@ -953,6 +1109,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O king, the prosperity that I beheld of Yudhishthira was such that neither the chief himself of the celestials, nor Yama or Varuna, nor the lord of the Guhyakas owneth the same.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्या इव महीपाला द्विजातिपरिवेषकाः।  
@@ -973,6 +1134,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding that great prosperity of the son of Pandu, my heart burneth and I cannot enjoy peace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1029,6 +1195,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing these words of Duryodhana, Sakuni replied,--'Hear how thou mayest obtain this unrivalled prosperity that thou beholdest in the son of Pandu, O thou that hast truth for thy prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यामेतामतुलां लक्ष्मीं दृष्टवानसि पाण्डवे।  
@@ -1048,6 +1219,11 @@ _शकुनिने दुर्योधनसे पुनः कहा—_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, I am an adept at dice, superior to all in the world. I can ascertain the success or otherwise of every throw, and when to stake and when not. I have special knowledge of the game.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1072,6 +1248,11 @@ _शकुनिने दुर्योधनसे पुनः कहा—_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Son of Kunti also is fond of dice playing though he possesseth little skill in it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1121,6 +1302,11 @@ _शकुनिने दुर्योधनसे पुनः कहा—_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Summoned to play or battle, he is sure to come forward, and I will defeat him repeatedly at every throw by practising deception.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नियतं तं विजेष्यामि कृत्वा तु कपटं विभो।  
@@ -1152,6 +1338,13 @@ _शकुनिने दुर्योधनसे पुनः कहा—_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I promise to win all that wealth of his, and thou, O Duryodhana, shalt then enjoy the same.'"
+
+Vaisampayana continued,--"King Duryodhana, thus addressed by Sakuni, without allowing a moment to elapse, said unto Dhritarashtra,--'This, Sakuni, an adept at dice, is ready to win at dice, O king, the wealth of the sons of Pandu. It behoveth thee to grant him permission to do so.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1194,6 +1387,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra replied,--'I always follow the counsels of Kshatta, my minister possessed of great wisdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्ता मन्त्री महाप्राज्ञः स्थितो यस्यास्मि शासने।  
@@ -1213,6 +1411,11 @@ _धृतराष्ट्र बोले—_ महाबुद्धिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having consulted with him, I will inform thee what my judgment is in respect of this affair.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1264,6 +1467,11 @@ _दुर्योधनने कहा—_ विदुरजी जब आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great foresight, he will, keeping morality before his eyes, tell us what is good and what is proper for both parties, and what should be done in this matter.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं मयि मृते राजन् विदुरेण सुखी भव।  
@@ -1288,6 +1496,11 @@ _दुर्योधनने कहा—_ विदुरजी जब आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Duryodhana said,--'If thou consultest with Kshatta he will make thee desist.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1342,6 +1555,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And if thou desist, O king, I will certainly kill myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संस्तीर्य रत्नैस्तां तक्ष्ण आनाय्य सर्वशः।  
@@ -1366,6 +1584,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when I am dead, O king, thou wilt become happy with Vidura. Thou wilt then enjoy the whole earth; what need hast thou with me?'"
+
+Vaisampayana continued,--"Dhritarashtra, hearing these words of affliction uttered by Duryodhana from mixed feeling, himself ready to what Duryodhana had dictated, commanded his servant, saying,--'Let artificers be employed to erect without delay a delightful and handsome and spacious palace with an hundred doors and a thousand columns. And having brought carpenters and joiners, set ye jewels and precious stones all over the walls. And making it handsome and easy of access, report to me when everything is complete. And, O monarch, king Dhritarashtra having made this resolution for the pacification of Duryodhana, sent messengers unto Vidura for summoning him. For without taking counsel with Vidura never did the monarch form any resolution. But as regards the matter at hand, the king although he knew the evils of gambling, was yet attracted towards it. The intelligent Vidura, however, as soon as he heard of it, knew that the arrival of Kali was at hand. And seeing that the way to destruction was about to open, he quickly came to Dhritarashtra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1392,6 +1617,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vidura approaching his illustrious eldest brother and bowing down unto his feet, said these words:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1458,6 +1688,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'O exalted king, I do not approve of this resolution that thou hast formed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभिनन्दामि ते राजन् व्यवसायमिमं प्रभो।  
@@ -1495,6 +1730,13 @@ _विदुर बोले—_ राजन्! मैं आपके इस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behave thee, O king, to act in such a way that no dispute may arise between thy children on account of this gambling match.'
+
+Dhritarashtra replied,--'O Kshatta, if the gods be merciful unto us, assuredly no dispute will ever arise amongst my sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्तः पुत्रेषु पुत्रैर्मे कलहो न भविष्यति।  
@@ -1514,6 +1756,11 @@ _धृतराष्ट्रने कहा—_ विदुर! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, auspicious or otherwise, beneficial or otherwise, let this friendly challenge at dice proceed. Even this without doubt is what fate hath ordained for us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1540,6 +1787,11 @@ _धृतराष्ट्रने कहा—_ विदुर! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O son of the Bharata race, when I am near, and Drona and Bhishma and thou too, nothing evil that even Fate might have ordained is likely to happen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयि संनिहिते द्रोणे भीष्मे त्वयि च भारत।  
@@ -1559,6 +1811,11 @@ _धृतराष्ट्रने कहा—_ विदुर! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, go thou on a car yoking thereto horses endued with the speed of the wind, so that thou mayest reach Khandavaprastha even today and bring thou Yudhishthira with thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1580,6 +1837,11 @@ _धृतराष्ट्रने कहा—_ विदुर! यदि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Vidura, I tell that even this is my resolution. Tell me nothing. I regard Fate as supreme which bringeth all this.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वाच्यो व्यवसायो मे विदुरैतद् ब्रवीमि ते।  
@@ -1599,6 +1861,11 @@ _धृतराष्ट्रने कहा—_ विदुर! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of Dhritarashtra and concluding that his race was doomed, Vidura in great sorrow went unto Bhishma with great wisdom."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -52,6 +52,14 @@ _जनमेजयने पूछा—_ तपोधन! हमारे प�
 
 षट्सप्ततितमोऽध्यायः ययातिरिति ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दशमो यः प्रजापतेः इत्यत्र ऽअव्यक्तप्रभवो ब्रह्मा शाश्वतो नित्य अव्ययः । तस्मान्मरीचिः सञ्ज्ञे दक्षश्चैव प्रजापतिः । अङ्गुष्ठादक्षमरा जञ्चक्षुभ्यां च मरीचिनम् । मरीचेः कश्यपः पुत्रो दक्षस्य दुहिताऽदितिः । अदित्यां कश्यपाद्विवस्वान्, विवस्वतो मनुः, मनोरिला, इलायां पुरूरवाः, पुरूरवस आयुः, आयुषो नहुषः, नहुषाद्ययातिःऽ  
+इति वंशसङ्ग्रहाध्यायोक्तरीत्या ययातेर्दशमत्वमनुसन्धेयम् । यद्वा प्रजानां पतिरीश्वर इति विष्णुरेव प्रजापतिः । ब्रह्मणो विष्णुप्रजारूपत्वान्न मुख्यं प्रजापतित्वम् । एवञ्च वंशस्यादिपुरुषो नारायणः, ततो ब्रह्मा, ततो मरीचिः, ततः कश्यपः, ततः शशाङ्कः, ततो बुधः, ततः पुरूरवाः, तत आयुः, ततो नहुषः, ततो ययातिरिरति ययातेर्दशमत्वमिति भावः ।
+
+श्रोतुं व्यासतो द्विजसत्तम इत्यत्र व्यसतो विस्तारतः । ऽव्या सः प्रपञ्चो विस्तारः स तु शब्दस्य विस्तरःऽ इत्यभिधानम् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +76,15 @@ _जनमेजयने पूछा—_ तपोधन! हमारे प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Janamejaya said, 'O thou of the wealth of asceticism, tell me how our ancestor Yayati, who is the tenth from Prajapati, obtained for a wife the unobtainable daughter of Sukra. I desire to hear of it in detail. Tell me also, one after another, of those monarchs separately who were the founders of dynasties.'
+
+"Vaisampayana said, 'The monarch Yayati was in splendour like unto Indra himself. I will tell thee, in reply to thy question, O Janamejaya, how both Sukra and Vrishaparvan bestowed upon him, with due rites, their daughters, and how his union took place with Devayani in special.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -86,6 +103,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 
 विप्रदानवौ वत्राते जामातृत्वेनेतिशेषः ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वव्राते वरम् इत्यत्र वरं जामातरम् । ऽवरो जामातरि श्रेष्ठःऽ इत्यभिधानम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -95,6 +117,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Between the celestials and the Asuras, there happened, of yore, frequent encounters for the sovereignty of the three worlds with everything in them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +152,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods, then, from desire of victory, installed the son of Angiras (Vrihaspati) as their priest to conduct their sacrifices; while their opponents installed the learned Usanas as their priest for the same purpose. And between those two Brahmanas there are always much boastful rivalry. Those Danavas assembled for encounter that were slain by the gods were all revived by the seer Sukra by the power of his knowledge. And then starting again, into life,--these fought with the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जिगीषया ततो देवा वव्रिरेऽऽङ्गिरसं मुनिम्।  
@@ -154,6 +186,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Asuras also slew on the field of battle many of the celestials. But the open-minded Vrihaspati could not revive them, because he knew not the science called Sanjivani (re-vivification) which Kavya endued with great energy knew so well.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुरास्तु निजघ्नुर्यान् सुरान् समरमूर्धनि।  
@@ -174,6 +211,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the gods were, therefore, in great sorrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि वेद स तां विद्यां यां काव्यो वेत्ति वीर्यवान्।  
@@ -193,6 +235,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the gods, in great anxiety of heart and entertaining a fear of the learned Usanas, then went to Kacha, the eldest son of Vrihaspati, and spoke unto him, saying, 'We pay court to thee, be kind to us and do us a service that we regard as very great.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +262,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That knowledge which resides in Sukra, that Brahmana of immeasurable prowess, make thy own as soon as thou canst. Thou shalt find the Brahmana in the court of Vrishaparvan.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +298,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He always protects the Danavas but never us, their opponents. Thou art his junior in age, and, therefore, capable of adoring him with reverence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षते दानवांस्तत्र न स रक्षत्यदानवान्।  
@@ -261,6 +318,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 
 रक्षते । कर्मव्यतिहारे 'तङ्' । शुक्रं हि दानवा रक्षन्ति अयमस्मत्तो मा गादिति । शुक्रस्तु तान् रक्षत्येव । अदानवान्देवान् । मृतसञ्जीविन्या न रक्षति ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मुहूर्तेऽलघुमार्दव इत्यत्र शान्तग्रहयोगात् अलघुमार्दवे बहुसान्त्वगुणदायिनि । मृदोर्भावो हि मार्दवं, सान्त्वमित्यर्थः । सान्त्वेन खलु कार्यं साधनीयं, अतस्तादृशमुहूर्तं साधयित्वा गत इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -270,6 +332,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou canst also adore Devayani, the favourite daughter of that high-souled Brahmana. Indeed, thou alone art capable of propitiating them both by worship. There is none else that can do so. By gratifying Devayani with thy conduct, liberality, sweetness, and general behaviour, thou canst certainly obtain that knowledge.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +378,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The son of Vrihaspati, thus solicited by the gods, said 'So be it, and went to where Vrishaparvan was.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा ततः प्रायाद् बृहस्पतिसुतः कचः।  
@@ -331,6 +403,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kacha, thus sent by the gods, soon went to the capital of the chief of the Asuras, and beheld Sukra there. And beholding him, he thus spoke unto him, 'Accept me as thy disciple.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा त्वरितो राजन् देवैः सम्प्रेषितः कचः।  
@@ -350,6 +427,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am the grandson of the Rishi Angiras and son of Vrihaspati. By name I am known as Kacha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +459,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thyself becoming my preceptor, I shall practise the Brahmacharya mode of life for a thousand years. Command me, then, O Brahmana!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचर्यं चरिष्यामि त्वय्यहं परमं गुरौ।  
@@ -386,6 +473,13 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘ब्रह्मन्! आप मेरे गुरु हैं। मैं आपके समीप रहकर एक हजार वर्षोंतक उत्तम ब्रह्मचर्यका पालन करूँगा। इसके लिये आप मुझे अनुमति दें’॥२०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्रह्मचर्यं चरिष्यामि इत्यत्र ब्रह्म वेदं चरतः ऽचर गतिभक्षणयोःऽ इति धातोः अभ्यासं कुर्वतः वटोः सम्बन्धि कार्यं, गुरुसेवामित्यर्थः ।
+
+व्रतं संव्रतकाले स इत्यत्र एतावन्तं कालं त्वत्सेवां करोमीति नियमेन सहितः सहस्रपरिवत्सरसम्मितः कालः संव्रतकालः, तमवधीकृत्य व्रतं ब्रह्मचर्यव्रतं सेवाव्रतं च यथा पूर्वं स्वेनैवोक्तं तथा सं सम्यक् यथा भङ्गो न भवति तथेत्यर्थः । गृहीतवानिति योजना । ऽव्रतं च व्रतकल्पं चऽ इति पाठे व्रतकल्पं एतावन्तं कालं एतावद्व्रतमिति च कल्पं कल्पनां, यथोक्तं उक्तं गुरोर्वचनं यथा अनतिक्रम्य तद्व्रतं च गृहीतवानित्यर्थः ।
 </details>
 </details>
 
@@ -401,6 +495,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sukra (hearing this) said, 'Welcome art thou, O Kacha! I accept thy speech. I will treat thee with regard; for by so doing, it is Vrihaspati who will be regarded.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +525,11 @@ _शुक्राचार्यने कहा—_ कच! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Kacha commanded by Kavya or Usanas himself, called also Sukra, then said, 'So be it,' and took the vow he had spoken of.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +558,11 @@ _वैशम्पायनजी कहते हैं—_ तब कचन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, accepting the vow of which he had spoken, at the proper time, Kacha began to conciliate regardfully both his preceptor and (his daughter) Devayani. Indeed, he began to conciliate both. And as he was young, by singing and dancing and playing on different kinds of instruments, he soon gratified Devayani who was herself in her youth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रतस्य प्राप्तकालं स यथोक्तं प्रत्यगृह्णत।  
@@ -479,6 +588,11 @@ _वैशम्पायनजी कहते हैं—_ तब कचन�
 
 प्राप्तः कालं ‘प्राप्तापन्ने च द्वितीया' इति समासः । प्राप्तकालं कचम् ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+युवा यौवनगां मख इत्यत्र मखे नित्याग्निहोत्रे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -488,6 +602,11 @@ _वैशम्पायनजी कहते हैं—_ तब कचन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, with his whole heart set upon it, he soon gratified the maiden Devayani who was then a young lady, by presents of flowers and fruits and services rendered with alacrity. And Devayani also with her songs and sweetness of manners used, while they were alone, to attend upon that youth carrying out his vow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +661,13 @@ _वैशम्पायनजी कहते हैं—_ तब कचन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when five hundred years had thus passed of Kacha's vow, the Danavas came to learn his intention. And having no compunctions about slaying a Brahmana, they became very angry with him. And one day they saw Kacha in a solitary part of the woods engaged in tending (his preceptor's) kine. They then slew Kacha from their hatred of Vrihaspati and also from their desire of protecting the knowledge of reviving the dead from being conveyed by him. And having slain him, they hacked his body into pieces and gave them to be devoured by jackals and wolves. And (when twilight came) the kine returned to the fold without him who tended them. And Devayani, seeing the kine returned from the woods without Kacha, spoke, O Bharata, unto her father thus:
+
+'Thy evening-fire hath been kindled. The Sun also hath set, O father! The kine have returned without him who tendeth them. Kacha is, indeed, not to be seen. It is plain that Kacha hath been lost, or is dead. Truly do I say, O father, that without him I will not live.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चवर्षशतान्येवं कचस्य चरतो व्रतम्।  
@@ -595,6 +721,11 @@ _वैशम्पायनजी कहते हैं—_ तब कचन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sukra hearing this said, I will revive him by saying, 'Let this one come.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा दृष्ट्वा रहिता गाश्च कचेनाभ्यागता वनात्।  
@@ -625,6 +756,11 @@ _वैशम्पायनजी कहते हैं—_ तब कचन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then having recourse to the science of reviving the dead, Sukra summoned Kacha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहुतं चाग्निहोत्रं ते सूर्यश्चास्तं गतः प्रभो।  
@@ -651,6 +787,11 @@ _देवयानी बोली—_ प्रभो! आपने अग्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And summoned by his preceptor, Kacha appeared before him in the gladness of heart tearing by virtue of his preceptor's science the bodies of the wolves (that had devoured him).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -713,6 +854,11 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 
 फिर तो गुरुके पुकारनेपर कच विद्याके प्रभावसे हृष्ट-पुष्ट हो कुत्तोंके शरीर फाड़-फाड़कर निकल आये और वहाँ प्रकट हो गये॥३४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कचो रिष्टोऽथ विद्यया इत्यत्र रिष्टो नष्टः विद्यया प्रादुरभूदिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -724,6 +870,11 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And asked about the cause of his delay, he thus spoke unto Bhargava's daughter. Indeed, asked by that Brahman's daughter, he told her, 'I was dead. O thou of pure manners, burdened with sacrificial fuel, Kusa grass, and logs of wood, I was coming towards our abode. I sat under a banian tree. The kine also, having been brought together, were staying under the shade of that same banian tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -760,6 +911,11 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Asuras, beholding me, asked 'Who art thou?' They heard me answer, 'I am the son of Vrihaspati.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुरास्तत्र मां दृष्ट्वा कस्त्वमित्यभ्यचोदयन्।  
@@ -780,6 +936,11 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As soon as I said this, the Danavas slew me, and hacking my body into pieces gave my remains to jackals and wolves. And they then went home in the gladness of heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तमात्रे मां हत्वा पेषीकृत्वा तु दानवाः।  
@@ -795,6 +956,11 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 
 पेषःपिष्टं पिष्टीकृत्येत्यर्थः । पेषीकृत्वेति समासेऽपि क्त्वोल्यबादेशाभाव आर्षः॥३८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पेशीकृत्वा तु दानवा इत्यत्र पेशीकृत्वा पक्ष्यण्डवत्सूक्ष्ममांसीकृत्य, तिलशः (कृत्वा) छित्त्वेति यावत् । ‘पेशी कोशः स्मृतोऽण्डश्च’ इति हलः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -804,6 +970,11 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O amiable one, summoned by the high-souled Bhargava, I after all come before thee fully revived.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -836,6 +1007,11 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"On another occasion, asked by Devayani, the Brahmana Kacha went into the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतोऽहमिति चाचख्यौ पृष्टो ब्राह्मणकन्यया।  
@@ -855,6 +1031,11 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as he was roving about for gathering flowers, the Danavas beheld him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -903,6 +1084,11 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They again slew him, and pounding him into a paste they mixed it with the water of the ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तृतीयं हत्वा तं दग्ध्वा कृत्वा च चूर्णशः।  
@@ -924,6 +1110,11 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 
 ब्राह्मणाय शुक्राय ॥४३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रायच्छन् ब्राह्मणायैव इत्यत्र ब्राह्मणाय शुक्राय सुरायां मेलयित्वा प्रायच्छन् इति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -933,6 +1124,11 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Finding him long still (in coming), the maiden again represented the matter unto her father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -958,6 +1154,11 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And summoned again by the Brahmana with the aid of his science, Kacha appearing before his preceptor and his daughter told everything as it had happened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -991,6 +1192,21 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then slaying him for the third time and burning him and reducing him to ashes, the Asuras gave those ashes to the preceptor himself, mixing them with his wine. And Devayani again spoke unto her father, saying, 'O father, Kacha was sent to gather flowers. But he is not to be seen. It is plain he hath been lost, or has died. I tell thee truly, I would not live without him.'
+
+"Sukra hearing this said, 'O daughter, the son of Vrihaspati hath gone to the region of the dead. Though revived by my science, he is thus slain frequently. What, indeed, am I to do? O Devayani, do not grieve, do not cry. One like thee should not grieve for one that is mortal. Thou art indeed, O daughter, in consequence of my prowess, worshipped thrice a day during the ordained hours of prayer, by Brahmanas, the gods with Indra, the Vasus, the Aswins, the Asuras, in fact, by the whole universe. It is impossible to keep him alive, for revived by me he is often killed.' To all this Devayani replied, 'Why shall I, O father, not grieve for him whose grandfather is old Angiras himself, whose father is Vrihaspati who is an ocean of ascetic merit, who is the grandson of a Rishi and the son also of a Rishi? He himself too was a Brahmacharin and an ascetic; always wakeful and skilled in everything. I will starve and follow the way Kacha has gone. The handsome Kacha is, O father, dear unto me.'
+
+"Vaisampayana continued, 'The great Rishi Kavya, then, afflicted by what Devayani said, cried in anger, 'Certainly, the Asuras seek to injure me, for they slay my disciple that stayeth with me. These followers of Rudra desire to divest me of my character as a Brahmana by making me participate in their crime. Truly, this crime hath a terrible end. The crime of slaying a Brahmana would even burn Indra himself.' Having said this, the Brahmana Sukra, urged by Devayani, began to summon Kacha who had entered the jaws of Death. But Kacha, summoned with the aid of science, and afraid of the consequence to his preceptor, feebly replied from within the stomach of his preceptor, saying, 'Be graceful unto me, O lord! I am Kacha that worshippeth thee. Behave unto me as to thy own dearly-loved son.'
+
+"Vaisampayana continued, 'Sukra then said, 'By what path, O Brahmana, hast thou entered my stomach, where thou stayest now? Leaving the Asuras this very moment, I shall go over to the gods." Kacha replied, 'By thy grace, memory hath not failed me. Indeed, I do recollect everything as it hath happened. My ascetic virtues have not been destroyed. It is, therefore, that I am able to bear this almost insufferable pain. O Kavya, slain by the Asuras and burnt and reduced to powder, I have been given to thee with thy wine. When thou art present, O Brahmana, the art of the Asuras will never be able to vanquish, the science of the Brahmana.'
+
+"Hearing this, Sukra said, 'O daughter, what good can I do to thee? It is with my death that Kacha can get his life back. O Devayani, Kacha is even within me. There is no other way of his coming out except by ripping open my stomach.' Devayani replied, 'Both evils shall, like fire, burn me! The death of Kacha and thy own death are to me the same! The death of Kacha would deprive me of life. If thou also diest, I shall not be able to bear my life.' Then Sukra said, 'O son of Vrihaspati, thou art, indeed, one already crowned with success, because Devayani regards thee so well. Accept the science that I will today impart to thee, if, indeed, thou be not Indra in the form of Kacha. None can come out of my stomach with life. A Brahmana, however, must not be slain, therefore, accept thou the science I impart to thee. Start thou into life as my son. And possessed of the knowledge received from me, and revived by me, take care that, on coming out of my body, thou dost act gracefully.'
+
+"Vaisampayana continued, 'Receiving the science imparted to him by his preceptor the handsome Kacha, ripped open his stomach, came out like the moon at evening on the fifteenth day of the bright fort-night.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1069,6 +1285,11 @@ _देवयानी बोली—_ पिताजी! अत्यन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding the remains of his preceptor lying like a heap of penances, Kacha revived him, aided by the science he had learned. Worshipping him with regard, Kacha said unto his preceptor, 'Him who poureth the nectar of knowledge into one's ears, even as thou hast done into those of myself who was void of knowledge, him do I regard both as my father and mother. And remembering the immense service done by him, who is there so ungrateful as to injure him? They that, having acquired knowledge, injure their preceptor who is always an object of worship, who is the giver of knowledge, who is the most precious of all precious objects on Earth, come to be hated on Earth and finally go to the regions of the sinful.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ब्रह्मचारी च तपोधनश्च  
@@ -1097,6 +1318,11 @@ _देवयानी बोली—_ पिताजी! अत्यन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The learned Sukra, having been deceived while under the influence of wine, and remembering the total loss of consciousness that is one of the terrible consequences of drink, and beholding too before him the handsome Kacha whom he had, in a state of unconsciousness, drunk with his wine, then thought of effecting a reform in the manners of Brahmanas. The high-souled Usanas rising up from the ground in anger, then spoke as follows: "The wretched Brahmana who from this day, unable to resist the temptation, will drink wine shall be regarded as having lost his virtue, shall be reckoned to have committed the sin of slaying a Brahmana, shall be hated both in this and the other worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1134,6 +1360,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I set this limit to the conduct and dignity of Brahmanas everywhere. Let the honest, let Brahmanas, let those with regard for their superiors, let the gods, let the three worlds, listen!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्राह्मणं कर्तुमिच्छन्ति रौद्रा-  
@@ -1150,6 +1381,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 माम् अब्राह्मणम् उदरे कचस्य पाकेन ब्रह्महत्याप्रसञ्जनेन कर्तुमिच्छन्ति । व्यभिचरन्ति विरुद्धमाचरन्ति मदुदरे ब्राह्मणप्रवेशनेन । अन्तः परिपाकः ॥५२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अब्राह्मणं लोकम् इत्यत्र न विद्यते ब्राह्मणो यस्मिन्नसौ अब्राह्मणः तम् ।  
+अप्यस्य पापस्य भवेदिहान्त इत्यत्र अस्य पापस्य दैत्यैः कृतकचहननाख्यब्रह्महत्यापापस्य सम्बन्धी अन्तः तत्फलरूपो नाशः इह दैत्येष्वेव भवेत् भविष्यति । ब्रह्मवध्या कं न दहेत्; इन्द्रमपि दहेत् ।
 </details>
 </details>
 
@@ -1291,6 +1528,11 @@ _कचने कहा—_ गुरुदेव! आपके प्रसा�
 
 चाद्दैवीं मायाम् । मायात्रयविदि त्वयि सति को देवोऽसुरो ब्राह्मणो वाऽतिक्रामेत् । अतस्त्वदुदरभेदनं मम दुःसाध्यमेवेति भावः ॥५५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+संरभेणैव काव्य इत्यत्र संरभेण संरम्भेण ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1308,6 +1550,17 @@ _कचने कहा—_ गुरुदेव! आपके प्रसा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words that high-souled one, that ascetic of ascetics, then summoning the Danavas who had been deprived by fate of the good sense, told them these words, Ye foolish Danavas, know ye that Kacha hath obtained his wishes. He will henceforth dwell with me. Having obtained the valuable knowledge of reviving the dead, that Brahmana hath, indeed, become in prowess even as Brahman himself!'
+
+"Vaisampayana continued, 'Bhargava having said so much cut short his speech. The Danavas were surprised and went away to their homes. Kacha, too, having stayed with his preceptor for a full thousand years, then prepared to return to the abode of the celestials, after having obtained his preceptor's permission.'"
+
+(Sambhava Parva continued)
+
+"Vaisampayana said, 'After the expiry of the period of his vow, Kacha, having obtained his preceptor's leave, was about to return to the abode of the celestials, when Devayani, addressing him, said, 'O grandson of the Rishi Angiras, in conduct and birth, in learning, asceticism and humility, thou shinest most brightly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं ते प्रियं करवाण्यद्य वत्से  
@@ -1319,6 +1572,13 @@ _कचने कहा—_ गुरुदेव! आपके प्रसा�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _शुक्राचार्य बोले—_ बेटी देवयानी! अब तुम्हारे लिये कौन-सा प्रिय कार्य करूँ? मेरे वधसे ही कचका जीवित होना सम्भव है। मेरे उदरको विदीर्ण करनेके सिवा और कोई ऐसा उपाय नहीं है, जिससे मेरे शरीरमें बैठा हुआ कच बाहर दिखायी दे॥५६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गुरोर्भीत इत्यत्र गुरोर्भीतः गुरोरुदरभङ्गो भविष्यतीति भीतः । स वै सर्वम् इत्यत्र स भावानित्यर्थः । ऽवेद्धिऽ इति पाठे स्पष्टोऽर्थः । नन्वेव तु स्यात्तपसो व्यय इत्यत्र मयैव कथने पैशुन्यदोषेण तपसो व्ययः स्यान्नन्विति सम्बन्धः । तथापि गुर्वाज्ञोलङ्घनदोषाद्भीतो वदामीति भावेनाह - असुरैः सुरायामिति ।
+
+ब्राह्मीं मायाम् इत्यत्र मायां माहात्म्यम् । ऽब्राह्मी मायाऽ इति पाठे स्पष्टोऽर्थः ।
 </details>
 </details>
 
@@ -1336,6 +1596,11 @@ _शुक्राचार्य बोले—_ बेटी देवया
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As the celebrated Rishi Angiras is honoured and regarded by my father, so is thy father regarded and worshipped by me. O thou of ascetic wealth, knowing this, listen to what I say.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1356,6 +1621,11 @@ _देवयानीने कहा—_ पिताजी! कचका न�
 द्वौ मां शोकावग्निकल्पौ दहेतां कचस्य नाशस्तव चैवोपघातः।  
 कचस्य नाशे मम शर्म नास्ति तवोपघाते जीवितुं नास्मि शक्ता॥५७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्वौ मे शोकौ वह्निकल्पौ इत्यत्र कचस्य यो नाशः तस्मात्तव उपघातो नाशो यः स एको नाशः; तथा कचरक्षणार्थं १ऽवधेन मे जीवितं स्यात्कचस्यऽ इति प्रागुक्तरीत्या ममोदरभङ्गेऽपि मम नाशः, कचस्य नाशे तु मम शर्मास्ति, त(था)दापि तवोपघाते जीवितुं शक्तो नास्मीति उभयथापि यो मम नाशः स एको नाश इति मन्नाशस्त्वन्नाशश्चेति यौ द्वौ नाशौ तन्निमित्तौ वह्निकल्पौ मे द्वौ शोकौ दहेतां मां दहेतामिति योजना । कचनाशे तव नाशः तव नाशाद्वा ममोदरभङ्गाद्वा मम नाश इति द्वावपि नाशावसह्याविति भावः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1372,6 +1642,13 @@ _देवयानीने कहा—_ पिताजी! कचका न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Recollect my conduct towards thee during the period of thy vow (Brahmacharya). Thy vow hath now been over. It behoveth thee to fix thy affections on me. O accept my hand duly with ordained mantras.'
+
+"Kacha replied, 'Thou art to me an object of regard and worship even as thy father! O thou of faultless features, thou art, indeed, even an object of greater reverence! Thou art dearer than life to the high-souled Bhargava, O amiable one! As the daughter of my preceptor, thou art ever worthy of my worship! As my preceptor Sukra, thy father, is ever deserving of my regards, so art thou, O Devayani! Therefore, it behoveth thee not to say so.' Hearing this, Devayani replied, 'Thou, too, art the son of my father's preceptor's son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1396,6 +1673,11 @@ _शुक्राचार्य बोले—_ बृहस्पतिक�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 न चेदिन्द्रः । इन्द्रश्चेत्त्वन्तर्हि त्वामुदरे जीर्णं करिष्याम्येवेति भावः ॥५८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+संसिद्धरूपोऽसि इत्यत्र देवान् प्रति विद्यां यापयतीति देवयानी इति व्युत्पत्त्या स्वपुत्र्याः देवयानीशब्दवाच्यत्वात्तस्याः पक्षपातात् तव कार्यसंसिद्धिर्जातैवेति भावः । यद्वा संसिद्धं रूपं सञ्जीव(न)नीविद्याया निरूपणं यस्य स तथोक्तः ।
 </details>
 </details>
 
@@ -1451,6 +1733,11 @@ _शुक्राचार्य बोले—_ बृहस्पतिक�
 
 भावय जीवय । भावितो मया जीवितः । कृतघ्नो माभूरिति भावः ॥६०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुत्रो भूत्वा इत्यत्र ममोदरजातत्वात् पुत्रो भूत्वा भावितः भावेन मद्दत्तविद्याप्रभावेन युक्तत्वाद्भावितः त्वं मां ३ भावय जीवय । समीक्षेथा धर्मवतीमवेक्षाम् इत्यत्र मत्त: विद्याः प्राप्य मदुदरान्निष्क्रम्य नदीं तीर्त्वा उत्तारकस्यैव उपेक्षणवत् । मामजीवयित्वा तव गमने
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1468,6 +1755,11 @@ _शुक्राचार्य बोले—_ बृहस्पतिक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O best of Brahmanas, thou art deserving of my regards and worship.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरोः सकाशात् समवाप्य विद्यां  
@@ -1484,6 +1776,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 शुक्लस्य अन्होरवेर्वा अत्यये शुक्लात्यये ॥६१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शुक्रात्यये पौर्णमास्यामिवेन्दुः इत्यत्र शुक्रात्यये शुक्लपक्षस्यावसाने या पौर्णमासी तस्याम् ।
 </details>
 </details>
 
@@ -1513,6 +1810,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 ब्रह्मराशिं वेदराशिम् ॥६२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्राह्मणं ब्रह्मराशिम् इत्यत्र ब्रह्मणः वेदस्य राशिर्यस्मिन् स तथोक्तः ।
 </details>
 </details>
 
@@ -1584,6 +1886,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ऋतस्य कर्मोपास्तिज्ञानकाण्डात्मकस्य वेदस्य निधीनां विद्यानां निधिम् आश्रयम् । विद्याया निधित्वं गोपायमाशेवधिष्टेऽहमस्मीति विद्यावचनात् । मा माम् । शेवधिर्निधिः । प्रतिष्ठा विद्याफलं तच्छून्या अप्रतिष्ठाः । निधीनां चतुरन्वयानामिति पाठे अध्ययनम् अर्थज्ञानम् अनुष्ठानं शिष्येभ्यः प्रतिपादनं चेति चत्वारि कर्मणि तेषु अन्वयः सम्बन्धो येषां निधीनां विद्यानामित्यर्थः ॥६४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऋतस्य दातारम् इत्यत्र निधीनां नितरां धीयन्ते तत्त्वानि येषु ते निधयः । एतादृशानां नयानां शास्त्राणां, दुःशास्त्रव्यावृत्त्यर्थं निधीनामिति विशेषणम् । निधिं, अत एव ऽऋतं यथार्थविज्ञानम्ऽ इति वचनात् ऽऋ गतौऽ इति धातोश्च ऋतस्य यथार्थज्ञानस्य दातारं चतुरं असुरैः सर्वथा विनाशितं मां स्वविद्यया पुनरुज्जीव्य मदर्थं स्वमरणमपि सोढ्वा मयि दत्तस्वविद्ययैव पुनः स्वस्याप्युज्जीवनेन गुरुहननाख्यपापान्मम रक्षितत्वादियातुर्युयुक्तं, अत एव अर्चनीयम् । ऽचतुरन्वयानाम्ऽ इति पाठे चतुरन्वयानां चतुर्वेदानामित्यर्थः । गुरुं ये नाद्रियन्त इति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1604,6 +1911,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Kacha, when thou wert slain so many times by the Asuras, recollect today the affection I showed for thee. Remembering my friendship and affection for thee, and, indeed, my devoted regard also, O virtuous one, it behoveth thee not to abandon me without any fault. I am truly devoted to thee.'
+
+"Hearing all this, Kacha said, 'O thou of virtuous vows, do not urge me into such a sinful course. O thou of fair eye-brows, be gracious unto me. Beautiful one, thou art to me an object of greater regard than my preceptor. Full of virtuous resolves, O large-eyed one, of face as handsome, as moon, the place where thou hadst resided, viz., the body of Kavya, hath also been my abode. Thou art truly my sister.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1629,6 +1943,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 दृष्ट्वा कचं चापि तथाभिरूपं पीतं तदा सुरया मोहितेन॥६५॥  
 समन्युरुत्थाय महानुभावस्तदोशना विप्रहितं चिकीर्षुः।  
 सुरापानं प्रतिसञ्जातमन्युः काव्यः स्वयं वाक्यमिदं जगाद॥६६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दृष्ट्वा कचं चापि तथा स जीवितम् इत्यत्र तथा मद्यपायिभिर्दैत्यैः भस्मीकृतस्य यथा पूर्वं रूपं तथैव आत्मना जीवितं च कचं दृष्ट्वा । कचाख्यब्राह्मणमरणमपि परम्परया सुरापानदोषादेव जातमिति भावः ।
 </details>
 </details>
 
@@ -1666,6 +1985,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amiable one, happily have we passed the days that we have been together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया चैतां विप्रधर्मोक्तिसीमां  
@@ -1678,6 +2002,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘धर्मशास्त्रोंमें ब्राह्मण-धर्मकी जो सीमा निर्धारित की गयी है, उसीमें मेरे द्वारा स्थापित की हुई यह मर्यादा भी रहे और यह सम्पूर्ण लोकमें मान्य हो। साधु पुरुष, ब्राह्मण, गुरुओंके समीप अध्ययन करनेवाले शिष्य, देवता और समस्त जगत्‌के मनुष्य, मेरी बाँधी हुई इस मर्यादाको अच्छी तरह सुन लें’॥६८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शुश्रुवांसो गुरूणाम् इत्यत्र गुरूणां सकाशात् शुश्रुवांसः शास्त्रश्रवणं कुर्वन्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1689,6 +2018,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is perfect good understanding between us. I ask thy leave to return to my abode. Therefore, bless me so that my journey may be safe. I must be remembered by thee, when thou recallest me in connection with topics of conversation, as one that hath not transgressed virtue. Always attend upon my preceptor with readiness and singleness of heart.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1717,6 +2051,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+To all this, Devaniya answered, 'Solicited, by me, if, indeed, thou truly refusest to make me thy wife, then, O Kacha, this thy knowledge shall not bear fruit.'
+
+"Hearing this, Kacha said, 'I have refused thy request only because thou art the daughter of my preceptor, and not because thou hast any fault. Nor hath my preceptor in this respect issued any command. Curse me if it please thee. I have told thee what the behaviour should be of a Rishi. I do not deserve thy curse, O Devayani. But yet thou hast cursed me! Thou hast acted under the influence of passion and not from a sense of duty. Therefore, thy desire will not be fulfilled. No Rishi's son shall ever accept thy hand in marriage. Thou hast said that my knowledge shall not bear fruit. Let it be so. But in respect of him it shall bear fruit to whom I may impart it.'
+
+"Vaisampayana continued, 'That first of Brahmanas, Kacha, having said so unto Devayani speedily wended his way unto the abode of the chief of the celestials.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1747,6 +2090,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 बालिशाः ममोदरे कचं पातयित्वा शीघ्रं तत्कार्यं सिद्धं कृतवन्तः ॥७०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न चेत्किञ्चिरां गच्छेः इत्यत्र किञ्चिरां किञ्चिद्बहुकालीनं, अधिकवयस्कमिति यावत् । स्त्रियं न गच्छेश्चेद्याङ्गीयो भविष्यसीति कचं प्रति शुक्रस्याशीर्वादः । ‘न ते कीर्तिर्जरां गच्छेत्’ इति पाठे स्पष्टोऽर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1756,6 +2104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him arrived, the celestials with Indra ahead, having first worshipped him, spoke unto him as follows, 'Thou hast indeed, performed an act of great benefit for us. Wonderful hath been thy achievement! Thy fame shall never die! Thou shall be a sharer with us in sacrificial offerings.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

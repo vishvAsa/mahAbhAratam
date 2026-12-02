@@ -43,6 +43,11 @@ title = "37 श्री भगवानुवाच"
 
 3.37 The Lord said The highly ravenous desire is born of the Guna Rajas originating from old subtle impressions. It has for its objects sound and other sense contacts. It is a foe to him who is practising Jnana Yoga, as he is joined with Prakrti constituted of the Gunas which rise and subside periodically. It attracts him towards the objects of the senses. It is this desire alone which, when hampered, develops into anger towards those persons who are the cause of such hindrance. It is a powerful cause of sin. It incites the aspirant to do harm to others. Know this, which is born of the Guna called Rajas, as the natural enemy of Jnana Yogins.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Lust (kāma) it is,—hate (krodha) it is—, which is begotton of rajo-guṇa.footnote{See note 1, p. 67.} This foe, here (on earth), know, is all-consuming, all-polluting.'footnote{Read II-62 to 64.}
+</details>
 </details>
 
 </div>
@@ -193,6 +198,7 @@ the help of examples the Lord explains how it is an enemy:
 कामादन्यः प्रतीयते इतिअकामतः इति मनुवचनम्। अन्यत्स्पष्टम्।
 </details>
 
+
 <details><summary>रामरायः - ३७</summary>
 
 ‘भूमनिन्दाप्रशंसासु नित्ययोगेऽतिशायिने। ससर्गेऽस्तिविवक्षायां भवन्ति मतुबादयः॥’ इति वचनादाह— नित्यमिति। काम इति। रजोगुणसमुद्भव एष काम एष क्रोधश्च महाशनो महापाप्मा भवति। एनमिह वैरिणं विद्धि। ननु कामक्रोधयोर्द्वयोर्भिन्नत्वात् कथं ‘काम एष क्रोध एषः’ इत्यभेदनिर्देशः? अत आह— कामः प्रतिहत इति। केनचिद् हेतुना। कामपरिणामत्वात् क्रोधस्य कामत्वेन व्यपदेश इति भावः। क्रोधात्मना स्वस्वरूपेण च काम एव सर्वलोकशत्रुः, सर्वानर्थकरत्वादित्यर्थः। रज इति गुणो रजोगुणः, चूतवृक्षवत् समासः। व्याकरणशास्त्रे अवधारणपूर्वपदकर्मधारयसमास इति कश्चन नास्ति, किन्तु विशेषणसमास एवेत्यभिप्रेत्याह— रजश्च तद् गुणश्चेति। समुद्भवत्यस्मादिति समुद्भव उपादानम्। रजोगुणजन्योऽयं काम इत्यर्थः। कामादेव रजोगुणो जात इति पक्षान्तरमाह— रजोगुणस्य वेति। तत्र हेतुमाह— कामो हीति। उद्भूतः कामो रजः प्रति पुरुषं प्रवर्तयति हि। कामादेव पुरुषो रजः- कार्ये प्रवर्तत इति हेतोः कामस्य रजोगुणं प्रति हेतुत्वमिति भावः। 
@@ -202,6 +208,23 @@ the help of examples the Lord explains how it is an enemy:
 केचित्तु नायं कामविकारः, किन्तु लोभविकार एव, ‘कामस्यान्तं तु क्षुत्तृड्भ्यां क्रोधस्यान्तं फलोदयात्। नरो याति न लोभस्य जित्वा भुक्त्वा दिशो भुवः॥’ इति भागवतादित्याहुः। तन्मते तु कामस्य क्रोधवल्लोभोऽपि विकार एवेति कृत्वा लोभद्वारा महाशनः काम इति बोध्यम्। 
 
 वस्तुतस्तु लोभो नाम प्राप्तस्यापरित्यागः, अदातरि लुब्धशब्दप्रयोगदर्शनात्। तृष्णा तु काम एवेति महाशनत्वं कामस्य स्वाभाविकमेवेति ज्ञेयम्। महापाप्महेतुत्वात् कामस्य महापाप्मेति व्यपदेश इत्याह— कामेनेति। महापाप्मेति बहुव्रीहिः। महान् पाप्मा पापं यस्मात् स इति॥३७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+It is Desire, it is Wrath, born of the energy of Rajas, all-devouring, all-sinful; that, know thou, is the foe here.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+काम एष इति । सर्वेषां प्रवृत्तेः काममूलत्वात्कामः सर्वप्रत्यक्षः इत्यभिप्रायेण एष इति पुरोनिर्देशः । योग्यत्वाय योग्यत्वविचारमन्तरेण वस्तु दृष्टं श्रुतं च कामयति पुमांसमिति कामः । वैषयिकी प्रबलेच्छात्र कामशब्देनोच्यते । एष कामः यः पुंसः संसारकारणं स एष काम एष केनचित्प्रतिबन्धे प्रतिवद्धे क्रोधात्मना परिणमते । ततः क्रोधोऽप्येष काम एव । स्वयं रजोगुणसमुद्भवः रजसः गुणो रागो रञ्जनात्मिका वैषयिकी सामान्येच्छा स एव विषयसंनिधाने काममुद्भावयतीति कामो रजोगुणसमुद्भवः । यद्वा ऽप्रज्ञां तु सात्त्विकीं प्राहुस्तामसीं तु विचित्तताम् । क्रियां तु राजसीं प्राहुर्गुणतत्त्वविदो बुधाः ॥ ऽ इति वचनात्क्रिया रजोगुणस्तस्य समुद्भवो यस्मात्स रजोगुणसमुद्भवः काम एव प्रवृत्तिहेतुरित्यर्थः । ऽन जातु कामः कामानामुपभोगेन शाम्यतिऽ इतिवचनान्महदियत्ताशून्यमशनमुपभोगलक्षणं यस्य स महाशनः । कदाचित्तृप्तिरहित इत्यर्थः । तत एव महापाप्मा महान्पाप्मा दोषो यस्मात्पुरुषस्यायाति स महापाप्मा । यतः कामाविष्टः स्वसारमप्यारोढुमिच्छति, चण्डालादप्यर्थं गृह्णाति, क्रुद्धो गुरुमप्याक्रोशति, गामपि च हन्ति, अतः कामस्य युक्तं महापाप्मत्वमित्यर्थः । तस्मात्त्वमिह संसारे मुमुक्षोरेनं काममेव वैरिणं विद्धि । मुक्तिप्रतिबन्धकमेतमेव विजानीहीत्यर्थः ।  
+यदुक्तं मुमुक्षोर्मुक्तिप्रतिबन्धकत्वेन वैरित्वं कामस्य तदेव विस्पष्टयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+काम इति । ब्रह्मादिस्तम्बान्तजन्‍तोः सर्वानर्थप्राप्तिः यन्निमित्ता स एष कामः सर्वप्राणिहृदयाश्रितत्वेन प्रसिद्धः । कामापेक्षया क्रोधस्य प्रबलत्वेन कामादन्यः क्रोधः स्यादिति तत्राह — एष इति । स एष कामः केनचित्प्रतिहतश्चेत् क्रोधत्वेन परिणमते । अतो ऽयमेष कामः क्रोध एव, न कामाद्भिन्नः क्रोधो ऽस्तीत्यर्थः । क्रोधाभिन्नस्य कामस्य कारणं कार्यं वा किमिति तत्राह — रज इति । रजोगुणे समुद्भवः संभूतिः यस्य सो ऽयं रजोगुणसमुद्भवः । रजःकार्यमित्यर्थः । यद्वा रजोगुणस्य समुद्भवः कारणं काम एवेत्यर्थः । कामोत्पत्तेः प्रागनन्तरं वा रजसः प्रादुर्भावादद्रजःकार्ये पुरुषं कामो हि प्रवर्तयति । कामेन प्रेरितो ऽहं पापं कर्माचरं तत्फलं भोक्ष्यामीति पामरलोकप्रलापः श्रूयते । तर्हि कामितविषयपूरणतः कामः शाम्यतीति तत्राह -- महाऽशन इति । महदपर्याप्तमशनं यस्य सो ऽयं महाऽशनः कामस्य दुष्पूरकुक्षित्वप्रसिद्धेः । तथा च श्रुतिः— ‘ न जातु कामः कामानामुपभोगेन शाम्यति । हविषा कृष्णवर्त्मेव भूय एवाभिवर्धते ॥ ’ इति । तस्येत्थमीश्वरेण सृष्टत्वात् कामस्य तदनुकारिणो वा को दोष इति तत्राह — महापाप्मेति । महदधिकं पापमेव यस्य रूपं सो ऽयं महापाप्मा । पञ्चमहापातकोपपातकादिप्रवर्तकत्वात् कामप्रेरितस्यापि जन्तोः योग्यायोग्यविवेकाकुशलत्वेन नियमेन पापकर्मस्वेव प्रवृत्तिदर्शनात् । यत एवमतो रागद्वेषविजृम्भितसंसारमूलं काम एव । तमेनं कामं वैरिणं विद्धि ।  
+कामस्य वैरित्वं दृष्टान्तैः स्पष्टयति—
 </details>
 </details>
 
@@ -243,6 +266,11 @@ the help of examples the Lord explains how it is an enemy:
 महच्छब्दात्परतः पापशब्दोऽध्याहार्यः। वधादिकर्तृत्वाभावात्कथं वैरित्वं
 इत्यत आह सर्वेति सर्वः सम्पूर्णः पुरुषार्थो मोक्षः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Blessed Lord said: It is Desire, it is anger, sprung of the quality of Rajas. He is the great consumer, the great evil-doer. Know him here to be the enemy.
+</details>
 </details>
 
 </div>
@@ -258,6 +286,26 @@ the help of examples the Lord explains how it is an enemy:
 <details><summary>शङ्करनारायणः</summary>
 
 3.37 Kama esah etc. A total absence of difference among these two (desire and wrath) is indicated by the word esah 'this' twice uttered. These desire and wrath are ever interrelated and remain in an inseparable mutual co-existence. Hence \[the Lord\] well describes them only as identical. This is a swallower i.e., a devouer of the morsel of festival i.e., the happiness. The wrath alone is a bestower of sins as it is the cause of great sins. This is man of intelligence should view to be an enemy.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अत्र उत्तरं भगवानुवाच
+
+काम एष क्रोध एष रजोगुणसमुद्भवः ।  
+महाशनो महापाप्मा विद्धयेनमिह वैरिणम् ॥ ३७ ॥
+
+येन प्रयुक्तोऽयमुक्तस्वरूपानाद्यविद्यादिक्लेशपाशपरवशः  
+पुरुषः *?पमाचरति, स एष कामः  
+परिणामविरसक्षणिकसुखलवसा*?नभूतविषयोन्मुखः संकल्पः,  
+एष एव चेतनाचेतनरूपप्रतिपक्ष*?तिहन्यमानत्वात् क्रोधः  
+तदुपघातप्रवृत्तिहेतुर्द्वेषः सम्पद्यते । तो?ऽयमिच्छाद्वेषात्मको  
+दोषो रजोगुणसमुद्भवः रजोगुणात्  
+विषयसुखाभिलाषात्मकरागद्वेषहेतोः प्रकृतिधर्मात् समुद्भवति,  
+अत एव महाशनः उत्तरोत्तरविवर्धमानगर्वत्वात्  
+महदपर्यवसितमशनं विषयहरणलक्षणोऽभ्यवहारो यस्य स  
+तथा; ततश्च सर्वस्य तस्य भोगस्य दुःखैकविपाकत्वात् महापाप्मा  
+गुरुतरपाकमयो दुर्गतिहेतुत्वात् । तदेवंविधम् इह संसारे वैरिणं
 </details>
 </details>
 
@@ -353,6 +401,16 @@ Desire consumes and corrupts everything. It is man's greatest enemy.
 and Bala (might). He who possesses these six attributes and who has a perfect knowledge of the origin and the end of the universe is Bhagavan or the Lord.The cause of all sin and wrong action in this world is desire. Anger is desire itself. When a desire is not gratified; the man becomes angry against those who stand as obstacles on the path of fulfilment.The desire is born of the ality of Rajas. When desire arises;
 it generates Rajas and urges the man to work in order to possess the object. Therefore; know that this desire is mans foe on this earth.
 (Cf.XVI.21).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said: This is desire, this is anger, born of the constituent (of Prakriti called) Rajas—of inordinate appetite and most sinful. Know it to be an enemy here.
+</details>
+
+<details><summary>Telang</summary>
+
+It is desire, it is wrath, born from the quality of passion; it is very ravenous, very sinful. Know that that is the foe in this world.
 </details>
 </details>
 

@@ -31,6 +31,11 @@ title_full = "072 व्यासजीकी आज्ञासे अश्व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Thus addressed by Krishna, Yudhishthira, the son of Dharma, endued with great intelligence, saluted Vyasa and said these words: 'Do thou cause me to be initiated when the proper hour, as thou truly knowest, comes for that rite. This my sacrifice is entirely dependent on thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु कृष्णेन धर्मपुत्रो युधिष्ठिरः।  
@@ -63,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'Myself, O son of Kunti, and Paila and Yajnavalkya, shall without doubt, achieve every rite at the proper time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं पैलोऽथ कौन्तेय याज्ञवल्क्यस्तथैव च।  
@@ -82,6 +92,11 @@ _व्यासजीने कहा—_ कुन्तीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The rite of initiating thee will be performed on the day of full moon belonging to the month of Chaitra. Let all the necessaries of the sacrifice, O foremost of men, be got ready.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +123,11 @@ _व्यासजीने कहा—_ कुन्तीनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let Sutas well-versed in the science of horses, and let Brahmanas also possessed of the same lore, select, after examination, a worthy horse in order that thy sacrifice maybe completed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +174,11 @@ _व्यासजीने कहा—_ कुन्तीनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Loosening the animal according to the injunctions of the scriptures, let him wander over the whole Earth with her belt of seas, displaying thy blazing glory, O king!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तथेत्युक्त्वा पाण्डवः पृथिवीपतिः।  
@@ -182,6 +207,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed (by the Rishi), Yudhishthira, the son of Pandu, that lord of Earth, answered,--'So be it!'--and then, O monarch, he accomplished all that that utterer of Brahma had directed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्भाराश्चैव राजेन्द्र सर्वे संकल्पिताऽभवन्।  
@@ -209,6 +239,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the articles necessary for the sacrifice, O king, were duly procured.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीन्महातेजा व्यासो धर्मात्मजं नृपम् ॥ ९ ॥  
@@ -234,6 +269,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The royal son of Dharma, possessed of immeasurable soul, having procured all the necessaries, informed the Island-born Krishna of it. Then Vyasa of great energy said unto the royal son of Dharma,--'As regards ourselves, we are all prepared to initiate thee in view of the sacrifice. Let the Sphya and the Kurcha and all the other articles that, O thou of Kuru's race, may be needed for thy sacrifice, be made of gold.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +345,15 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the horse also be loosened today, for roaming on the Earth, agreeably to the ordinances of the scriptures. Let the animal, duly protected, wander over the Earth.' [^g14_14_72_3_n1]
+
+[^g14_14_72_3_n1]: Sphya was a wooden sword or scimitar, used for slaying the sacrificial animal. Kurcha is a handful of Kusa grass. All these things are directed by Vyasa to be made of pure gold.
+
+"Yudhishthira said, 'Let arrangements be made by thee, O regenerate one, about loosening this horse for enabling it to wander over the Earth at its will. It behoveth thee, O ascetic, to say who will protect this steed while roaming over the Earth freely according to its will.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमश्वो यथा ब्रह्मन्नुत्सृष्टः पृथिवीमिमाम्।  
@@ -342,6 +391,11 @@ _युधिष्ठिरने कहा—_ ब्रह्मन्! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed (by king Yudhishthira), O monarch, the Island-born Krishna said,--'He who is born after Bhimasena, who is the foremost of all bowmen, who is called Jishnu, who is endued with great patience and capable of overcoming all resistance,--he will protect the horse. That destroyer of the Nivatakavachas is competent to conquer the whole Earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +445,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In him are all celestial weapons. His body is like that of a celestial in its powers of endurance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि धर्मार्थकुशलः सर्वविद्याविशारदः।  
@@ -410,6 +469,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His bow and quivers are celestial. Even he will follow this horse.--He is well versed in both Religion and wealth. He is a master of all the sciences. O foremost of kings, he will agreeably to the scriptures, cause the steed to roam and graze at its will. This mighty-armed prince, of dark complexion, is endued with eyes resembling the petals of the lotus. That hero, the father of Abhimanyu, will protect the steed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +495,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhimasena also is endued with great energy. The son of Kunti is possessed of immeasurable might. He is competent to protect the kingdom, aided by Nakula, O monarch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनोऽपि तेजस्वी कौन्तेयोऽमितविक्रमः ।  
@@ -451,6 +520,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of great intelligence and fame, Sahadeva will, O thou of Kuru's race, duly attend to all the relatives that have been invited to thy capital.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्तु कौरव्य समाधास्यति बुद्धिमान्।  
@@ -470,6 +544,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the Rishi, that perpetuator of Kuru's race, viz., Yudhishthira, accomplished every injunction duly and appointed Phalguna to attend to the horse.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +580,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Come, O Arjuna, let the horse, O hero, be protected by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +626,11 @@ _युधिष्ठिर बोले—_ वीर अर्जुन! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou alone art competent to protect it, and none else. Those kings, O mighty-armed hero, who will come forward to encounter thee, try, O sinless one, to avoid battles with them to the best of thy power. Thou shouldst also invite them all to this sacrifice of mine. Indeed, O mighty-armed one go forth but try to establish friendly relations with them.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आख्यातव्यश्च भवता यज्ञोऽयं मम सर्वशः।  
@@ -566,6 +655,11 @@ _युधिष्ठिर बोले—_ वीर अर्जुन! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The righteous-souled king Yudhishthira, having said so unto his brother Savyasachin, commanded Bhima and Nakula to protect the city.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +687,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With the permission of king Dhritarashtra, Yudhishthira then set Sahadeva, that foremost of warriors, to wait upon all the invited guests.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

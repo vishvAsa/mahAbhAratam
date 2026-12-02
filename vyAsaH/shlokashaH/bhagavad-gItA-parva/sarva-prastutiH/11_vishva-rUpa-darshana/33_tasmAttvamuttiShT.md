@@ -42,6 +42,11 @@ title = "33 तस्मात्त्वमुत्तिष्ठ यशो"
 
 11.33 Therefore, arise for fighting against them. Conering your enemies, win glory and enjoy a prosperous and righteous kingdom. All those who have sinned have been already annihilated by Me. Be you merely an instrument (Nimitta) of Mine in destroying them - just like a weapon in my hand, O Savyasacin! The root 'Sac' means 'fastening'. A 'savyasacin' is one who is capable of fixing or fastening the arrow even with his left hand. The meaning is that he is so dexterous that he can fight with a bow in each hand.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Therefore do thou arise, win renown, and by vanquishing thy foes, enjoy the prosperous kingdom. Already have these, by Myself, been slain; and (thou) Savya-sāchin!^1 be but the instrument.’^2
+</details>
 </details>
 
 </div>
@@ -128,11 +133,28 @@ arrows even with his left hand.
 रथात्पात्यमानेष्वेतेषु तवैव कर्तृत्वं लोकाः कल्पयिष्यन्तीत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - ३३</summary>
 
 यस्मादेवं मयैव कालेनैते हनिष्यन्ते, तस्मादित्यर्थः। तस्मात् त्वं युद्धायोत्तिष्ठ; यशो लभस्व; शत्रून् जित्वा अकण्टकं राज्यं भुङ्क्ष्व; शत्रून् जित्वा यशो लभस्वेति वा, काकाक्षिन्यायेन द्वयोः सम्बध्यत इति वा। एते धार्तराष्ट्रादयः मयैव पूर्वमेव त्वद्धननात् प्रागेवेत्यर्थः। निहताः। तच्च दर्शितं तवेति भावः। हे सव्यसाचिन् ! त्वं निमित्तमात्रं भव। दैवं तवानुकूलम् , तेषां तु प्रतिकूलम् , अतस्तवैव जयः स्यात्। तथापि न त्वयोदासितव्यम् , पौरुषं विना केवलदैवालम्बनस्य क्षुद्रजनविषयत्वाद् व्यर्थत्वाच्चेति भावः। तस्मादुत्तिष्ठ। सव्यसाचिनस्तवापि न दुष्करमिदं युद्धम् , किन्तु सुकरमेवेति भावः॥३३॥
 
 [[५३८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Therefore do thou arise and obtain fame. Conquer the enemies and enjoy the unrivalled dominion. By Myself have they been already slain; be thou a mere instrument, O Savyasâchin.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तस्मादिति । महामृत्युना मयैव सर्वेष्वेतेषु म्रियमाणेषु सत्सु न योत्स्य इति तव प्रवृत्त्यभावो निष्फलो यस्मात्तस्मात्त्वमुत्तिष्ठ युद्धाय सन्नद्धो भव । यशो लभस्व देवानामप्यजय्यान् भीष्मादीनर्जुनो जितवानिति कीर्तिमाप्नुहि । शत्रून् दुर्योधनादीन् जित्वा शत्रुजयेन लब्धं समृद्धं सर्वैश्वर्यसंपन्नं राज्यं भुङ्क्ष्व । भीष्मादिष्वतिरथेषु सत्सु शत्रुजयो दुर्लभ एवेत्यर्जुनस्याशङ्कां निःशेषयितुमाह—मयैवेति । यद्यपि शस्त्रास्त्रबलपराक्रमसंपत्त्या भीष्मादयो दुर्जया एव तथाप्येते त्वत्प्रवृत्तेः पूर्वं मयैवेश्वरेण तेजोबलपौरुषमाकृष्य निःसारतां गमयित्वा निहताः जीर्णपर्णवत्पतनोन्मुखीकृता भवन्तीत्यर्थः । सव्येन वामहस्तेन शरान् संचितुं प्रयोक्तुं शीलमस्यास्तीति सव्यसाची तस्य संबुद्धौ हे सव्यसाचिन् पर्णपातने वायुवत्तेषां पातने त्वं निमित्तमात्रं भव । न तत्र तव प्रयत्नविशेषोऽस्तीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तस्मादिति । यस्मान्मत्प्रातिकूल्येन त्वत्प्रवृत्तिं विना ऽपि भीष्मादयो मृतप्राया भवन्ति, तस्मात् युद्धाय त्वमुत्तिष्ठ युद्धोन्मुखीभवेत्यर्थः । तेषां त्वयैव निर्जितत्वात् तद्धनने को मे लाभः स्यादिति तत्राह—यश इति । भीष्मादीनां देवैरपि दुर्जयत्वात् तादृशा अपि ते अर्जुनेन निर्जिता इति यशो लभस्व । चिरकालानुष्ठितपुण्यैर्हि यशः प्राप्यते । राज्यलाभं विना केवलयशोलाभेन किं मे स्यादिति तत्राह—भुङ्क्ष्वेति । शत्रून् दुर्पोधनप्रभृतीन् जित्वा निष्कण्टकं यथा भवति तथा समृद्धं राज्यं भुङ्क्ष्व । भीष्मादिष्वतिरथेषु सत्सु कुतो मे जयाशा स्यादिति तत्राह—निहता इति । एते तव शत्रवो भीष्मादयस्त्वदीययुद्धप्रवृत्तेः पुरैव मयैव कालात्मना प्राणैर्वियोजिता इत्यर्थः । त्वयैव निहता मया हन्तुं नोचिता इति तत्राह— निमित्तेति । दक्षिणपाणिनेव सव्येनापि पाणिना बाणक्षेपणनिपुणत्वात् हे सव्यसाचिन्! मयैव ते निहता अपि तद्धनने निमित्तमात्रं भव ।  
+‘यद्वा जयेम यदि वा नो जयेयुः’ इत्यादिशङ्कां शातयति—
 </details>
 </details>
 
@@ -150,6 +172,11 @@ arrows even with his left hand.
 
 ॥11.33॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Therefore, do thou stand up, obtain glory conquering the enemies, enjoy the prosperous realm; by Myself they are already killed; be thou the nominal cause, O Savyasâchin.
+</details>
 </details>
 
 </div>
@@ -159,12 +186,26 @@ arrows even with his left hand.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥11.33 -- 11.34॥ तस्मादिति। द्रोणमिति। तदत्र भगवता +++(S तदनु भवता ; N तदत्रभवता)+++ उत्तरं जगतो विद्याविद्यात्मनः शुद्धाशुद्धमिश्रसंविद्बलग्रासीकारात् अभिधीयते इति प्रायशः सूत्रितमत्राध्याये रहस्यम्। उट्टङ्कितमात्र +++(N -- मात्रं)+++ -- संवित्तिसमर्थेभ्योऽस्तु कियत्पङ्क्तिलेखनायासदौःस्थित्यमालम्भेमहि +++(K आलम्भेमहि)+++। अत्र च यदुक्तं मया हतेषु त्वं निमित्तं यशस्वी भव इति भगवता तत् प्रत्युक्तं यदुक्तं प्रागर्जुनेन नैतद्विद्मः,+++(;N नचैतद्विद्मः)+++ कतरन्नो वरीयः इत्यादि।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 11.33 See comment under 11.34.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यत एवमेते संप्लवन्त्येव अवश्यंभाविना विनाशेन  
+आघ्राताः
+
+तस्मात् त्वमुत्तिष्ठ यशो लभस्व  
+जित्वा शत्रून् भुङ्क्ष्व राज्यं समृद्धम् ।  
+प्. २५५) मयैवैते निहताः पूर्वमेव  
+निमित्तमात्रं भव सव्यसाचिन् ॥ ३४ ॥
+
+कालात्मिकया मच्छक्त्या प्रागेव प्रस्तनेतान् निघ्नन् त्वं  
+कारणमात्रं संपद्यस्व, इति व्यक्तार्थ एव एष श्लोकः ॥ ३४ ॥
 </details>
 </details>
 
@@ -242,6 +283,16 @@ enjoy a prosperous kingdom. These have been killed verily by Me even earlier; be
 obtain; जित्वा having conered; शत्रून् enemies; भुङ्क्ष्व enjoy; राज्यम्
 the kingdom; समृद्धम् the unrivalled; मया by Me; एव even; एते these;
 निहताः have been slain; पूर्वम् before; एव even; निमित्तमात्रम् a mere instrument; भव be; सव्यसाचिन् O ambidexterous one.Commentary Be thou merely an apparent or nominal cause. I have already killed them in advance. I have destroyed them long ago.Fame People will think that Bhishma; Drona and the other great warriors whom even the gods cannot kill have been defeated by you and so you will obtain great fame. Such fame is due to virtuous Karma only.Satrun Enemies such as Duryodhana.Savyasachi Arjuna who could shoot arrows even with the left hand.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore arise and attain fame, and conquering your enemies, enjoy a flourishing kingdom. By Me alone have these been killed already, O Savyasāchin (Arjuna), you be merely an instrument.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore, be up, obtain glory, and vanquishing (your) foes, enjoy a prosperous kingdom. All these have been already killed by me. Be only the instrument, O Savyasâkin!
 </details>
 </details>
 

@@ -35,6 +35,13 @@ title_full = "155 पाण्डवोंको व्यासजीका द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Hidimva-vadha Parva continued)
+
+"Vaisampayana said, 'Those mighty car-warriors, the heroic Pandavas, then went, O king, from forest to forest killing deer and many animals (for their food).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वनेन वनं गत्वा घ्नन्तो मृगगणान् बहून्।  
@@ -59,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in the course of their wanderings they saw the countries of the Matsyas, the Trigartas, the Panchalas and then of the Kichakas, and also many beautiful woods and lakes therein. And they all had matted locks on their heads and were attired in barks of trees and the skins of animals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -88,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, with Kunti in their company those illustrious heroes were attired in the garbs of ascetics. And those mighty car-warriors sometimes proceeded in haste, carrying their mother on their backs; and sometimes they proceeded in disguise, and sometimes again with great celerity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जटाः कृत्वाऽऽत्मनः सर्वे वल्कलाजिनवाससः।  
@@ -109,6 +126,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they used to study the Rik and the other Vedas and also all the Vedangas as well as the sciences of morals and politics.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +163,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Pandavas, conversant with the science of morals, met, in course of their wanderings their grandfather (Vyasa). And saluting the illustrious Krishna-Dwaipayana, those chastisers of enemies, with their mother, stood before him with joined hands.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽभिवाद्य महात्मानं कृष्णद्वैपायनं तदा।  
@@ -168,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa then said, 'Ye bulls of Bharata's race, I knew beforehand of this affliction of yours consisting in your deceitful exile by the son of Dhritarashtra. Knowing this, I have come to you, desirous of doing you some great good. Do not grieve for what hath befallen you. Know that all this is for your happiness. Undoubtedly, the sons of Dhritarashtra and you are all equal in my eye.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयेदं व्यसनं पूर्वं विदितं भरतर्षभाः।  
@@ -179,6 +211,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _तब व्यासजीने कहा—_ भरतश्रेष्ठ पाण्डुकुमारो! मैंने पहले ही तुमलोगोंपर आये हुए इस संकटको जान लिया था। धृतराष्ट्रके पुत्रोंने तुम्हें जिस प्रकार अधर्मपूर्वक राज्यसे बहिष्कृत किया है, वह सब जानकर तुम्हारा परम हित करनेके लिये मैं यहाँ आया हूँ। इसके लिये तुम्हें विषाद नहीं करना चाहिये; यह सब तुम्हारे भावी सुखके लिये हो रहा है॥७-८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गताऽहनि निवेशेषु भोज्यं राजार्हमानयत् इत्यत्र निवेशेषु गृहेषु गता इतस्ततो गता राजार्हं भोज्यं अहनि आनयदिति योजना ।
 </details>
 </details>
 
@@ -202,6 +239,13 @@ _तब व्यासजीने कहा—_ भरतश्रेष्ठ
 
 इसमें संदेह नहीं कि मेरे लिये तुमलोग और धृतराष्ट्रके पुत्र दुर्योधन आदि सब समान ही हैं। फिर भी जहाँ दीनता और बचपन है, वहीं मनुष्य अधिक स्नेह करते हैं; इसी कारण इस समय तुमलोगोंपर मेरा अधिक स्नेह है॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समाप्ते चैव मे सर्वे यूयं चैव न संशय इति काचित्कपाठे यूयं सर्वे मे मम समाप्ते ‘नपुंसके भावे क्त’ इति वचनात् सम्यगाप्तौ विद्यमानाः न संशयः । सर्वे मम भक्ता इति भावः ।
+
+दीनतो बालतश्चैव इत्यत्र दीनतो बालतश्चेति भावप्रधानो निर्देशः । दीनत्वाच्च बान्धवाः स्वपुत्रादिषु स्नेहं कुर्वन्ति । तस्माद् भवतां शिशुत्वेन बालत्वात् दुर्योधनकृतोपद्रवेण दीनत्वाच्च सम्प्रति इदानीं मम युष्मास्वभ्यधिकः स्नेहोऽस्तीति सूचितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -213,6 +257,11 @@ _तब व्यासजीने कहा—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But men are always partial to those who are in misfortune or of tender years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नेहपूर्वं चिकीर्षामि हितं वस्तन्निबोधत।  
@@ -223,6 +272,11 @@ _तब व्यासजीने कहा—_ भरतश्रेष्ठ
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मैं स्नेहपूर्वक तुमलोगोंका हित करना चाहता हूँ। इसलिये मेरी बात सुनो। यहाँ पास ही जो यह रमणीय नगर है, इसमें रोग-व्याधिका भय नहीं है। अतः तुम सब लोग यहीं छिपकर रहो और मेरे पुनः आनेकी प्रतीक्षा करो॥१०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वसतेह प्रतिच्छन्ना ममागमनकाङ्क्षिण इत्यत्र मम अगमनकाङ्क्षिणो गमनकाङ्क्षिणो न भवन्तीत्यगमनकाङ्क्षिणोऽपि इहैव वसतेति सम्बन्धः । इतो मद्गमनमसहमानैर्मया सह नागन्तव्यमिति भावः । यथाश्रुतार्थे तु अस्मिन् वने पुनर्व्यासस्यागमनाभावाद्विरोधः स्यात् ।
 </details>
 </details>
 
@@ -238,6 +292,13 @@ _तब व्यासजीने कहा—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is therefore, that my affection for you is greater now. And in consequence of that affection, I desire to do you good. Listen to me! Not far off before you is a delightful town where no danger can overtake you. Live ye there in disguise, waiting for my return.'
+
+'Vaisampayana continued, 'Vyasa, the son of Satyavati, thus comforting the Pandavas, led them into the town of Ekachakra. And the master also comforted Kunti, saying, 'Live, O daughter!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +331,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This son of thine, Yudhishthira, ever devoted to truth, this illustrious bull among men, having by his justice conquered the whole world, will rule over all the other monarchs of the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवत्पुत्रि सुतस्तेऽयं धर्मनित्यो युधिष्ठिरः।  
@@ -290,6 +356,11 @@ _व्यासजी बोले—_ जीवित पुत्रोंव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is little doubt that, having by means of Bhima's and Arjuna's prowess conquered the whole earth with her belt of seas, he will enjoy the sovereignty thereof.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +402,11 @@ _व्यासजी बोले—_ जीवित पुत्रोंव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy sons as well as those of Madri--mighty car-warriors all--will cheerfully sport as pleaseth them in their dominions. These tigers among men will also perform various sacrifices, such as the Rajasuya and the horse-sacrifice, in which the presents unto the Brahmanas are very large.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यक्ष्यन्ति च नरव्याघ्रा निर्जित्य पृथिवीमिमाम्।  
@@ -350,6 +426,11 @@ _व्यासजी बोले—_ जीवित पुत्रोंव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And these thy sons will rule their ancestral kingdom, maintaining their friends and relatives in luxury and affluence and happiness.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +463,11 @@ _व्यासजी बोले—_ जीवित पुत्रोंव
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'With these words Vyasa introduced them into the dwelling of a Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा निवेश्यैनान् ब्राह्मणस्य निवेशने।  
@@ -402,6 +488,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the island-born Rishi, addressing the eldest of the Pandavas, said, 'Wait here for me! I will come back to you! By adapting yourselves to the country and the occasion you will succeed in becoming very happy.'
+
+"Then, O king, the Pandavas with joined hands said unto the Rishi, 'So be it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह मासं प्रतीक्षध्वमागमिष्याम्यहं पुनः।  
@@ -412,6 +505,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘तुमलोग यहाँ एक मासतक मेरी प्रतीक्षा करो। मैं पुनः आऊँगा। देश और कालका विचार करके ही कोई कार्य करना चाहिये; इससे तुम्हें बड़ा सुख मिलेगा’॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इह मासं प्रतीक्षध्वमागमिष्याम्यहं पुनः इत्यत्र इह वने प्रागुक्तषण्मासादुपारि पुनः मासं एकं मासं च प्रतीक्षध्वमित्यर्थः । अतः, ‘कार्यार्थिनस्तु षण्मासानिति’ वाक्यस्य एवं भ्रातॄन् सप्तमासानिति वाक्यस्य च न विरोधः । आ आशाब्दवाच्यः अहं गमिष्यामि । ‘अ आ अं अः पुराणर्षिः व्यासः शाखासहस्रकृत्’ इति व्यासनामसु पाठात् । अन्यथा अस्मिन्वने पुनरागमनाभावेन प्रतिज्ञाविरोधः स्यादिति ज्ञेयम् । ॥ इति त्र्यधिकशततमोऽध्यायः ॥ ॥ अथ चतुरुत्तरशततमोऽध्यायः ॥ प्रणम्य विकचः पादावगृह्णात् स पितुस्तदा । मातुश्च परमेष्वासस्तौ च नामास्य चक्रतुः ।  
+१२ ॥ प्रणम्य विकचः पादावगृह्णात्स पितुस्तदा इत्यत्र तदा तदाऽपि पादप्रणामसमये विकचः अनुत्पन्नकेशपाशः । घटोऽहमुत्कचोऽस्मीति मातरं सोऽभ्यभाषत । अभवत्तेन नामास्य घटोत्कच इति स्म ह ।  
+घटोऽहमुत्कचोऽस्मीति मातरं सोऽभ्यभाषत इत्यत्र दर्पणे विकचं रक्तघटोपमं स्वशिरः प्राक् पश्यन् तत्क्षण एव तत्र ऊर्ध्वीभूतकेशोत्पत्तिं च पश्यन् स बालः बाल्यादेव स्वशिरः रक्तघटं मन्वानः शीघ्रं कचोत्पत्तिं च मन्वानः अहं उत्कचः घटोऽस्मीति मातरमभ्यभाषत । अस्य बालस्य घटः उत्कच इति मातुर्वचनादुक्तश्च । तेनास्य घटोत्कच इति नामाभवदित्युत्तरेणान्वयः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -421,6 +521,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the illustrious master, the Rishi Vyasa, then went away to the region whence he had come.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

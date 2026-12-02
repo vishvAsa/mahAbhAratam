@@ -33,6 +33,11 @@ title_full = "009 व्यासजीके द्वारा सुरभि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'O holy one, I did not like this business of gambling, but, O Muni, I think, I was made to consent to it drawn by fate!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् नाहमप्येतद् रोचये द्यूतसम्भवम्।  
@@ -58,6 +63,11 @@ _धृतराष्ट्रने कहा—_ भगवन्! यह ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither Bhishma, nor Drona, nor Vidura, nor Gandhari liked this game at dice. No doubt, it was begot of folly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतद् रोचयते भीष्मो न द्रोणो विदुरो न च।  
@@ -77,6 +87,11 @@ _धृतराष्ट्रने कहा—_ भगवन्! यह ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O thou who delightest in the observance of vows, O illustrious one, knowing everything yet influenced by paternal affection, I am unable to cast off my senseless son, Duryodhana!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +118,11 @@ _धृतराष्ट्रने कहा—_ भगवन्! यह ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'O king, O son of Vichitravirya, what thou sayest is true!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैचित्रवीर्य नृपते सत्यमाह यथा भवान्।  
@@ -128,6 +148,11 @@ _व्यासजी बोले—_ राजन्! विचित्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We know it well that a son is the best of all things and that there is nothing that is so good as a son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रोऽप्यश्रुनिपातेन सुरभ्या प्रतिबोधितः ।  
@@ -152,6 +177,11 @@ _व्यासजी बोले—_ राजन्! विचित्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Instructed by the tears of Suravi, Indra came to know that the son surpasseth in worth other valuable possessions. O monarch, I will, in this connection, relate to thee that excellent and best of stories, the conversation between Indra and Suravi. In days of yore, Suravi, the mother of cows was once weeping in the celestial regions. O child, Indra took compassion upon her, and asked her, saying, 'O auspicious one! why dost thou weep? Is everything well with the celestials? Hath any misfortune, ever so little, befallen the world of men or serpents?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +213,11 @@ _व्यासजी बोले—_ राजन्! विचित्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Suravi replied, 'No evil hath befallen thee that I perceive.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +281,11 @@ _इन्द्रने पूछा—_ शुभे! तुम क्यो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But I am aggrieved on account of my son, and it is therefore, O Kausika, that I weep! See, O chief of the celestials, yonder cruel husbandman is belabouring my weak son with the wooden stick, and oppressing him with the (weight of the) plough, in consequence of which my child agitated with agony is falling upon the ground and is at the point of death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनिपातो न वः कश्चिद् दृश्यते त्रिदशाधिप।  
@@ -278,6 +318,11 @@ _सुरभिने कहा—_ देवेश्वर! आपलोग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At sight of this, O lord of the celestials, I am filled with compassion, and my mind is agitated!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यैनं कर्षकं क्षुद्रं दुर्बलं मम पुत्रकम्।  
@@ -307,6 +352,11 @@ _सुरभिने कहा—_ देवेश्वर! आपलोग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The one that is the stronger of the pair is bearing his burthen of greater weight (with ease), but, O Vasava, the other is lean, and weak and is a mass of veins and arteries! He beareth his burthen with difficulty! And it is for him that I grieve. See, O Vasava, sore inflicted with the whip, and harassed exceedingly, he is unable to bear his burthen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +417,11 @@ _सुरभिने कहा—_ देवेश्वर! आपलोग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it is for him that, moved by grief, I weep in heaviness of heart and these tears of compassion trickle down my eyes!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव पुत्रसहस्रेषु पीड्यमानेषु शोभने।  
@@ -397,6 +452,11 @@ _इन्द्रने कहा—_ कल्याणी! तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sakra said, 'O fair one, when thousands of thy son are (daily) oppressed, why dost thou grieve for one under infliction?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि पुत्रसहस्राणि सर्वत्र समतैव मे।  
@@ -422,6 +482,13 @@ _सुरभि बोली—_ देवेन्द्र! यदि मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Suravi replied. 'Although I have a thousand offspring, yet my affections flow equally towards all! But, O Sakra, I feel greater compassion for one that is weak and innocent!'
+
+"Vyasa continued, 'Then Indra having heard these words of Suravi, was much surprised, and O thou of the Kuru race, he became convinced that a son is dearer than one's life!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिन्द्रः सुरभीवाक्यं निशम्य भृशविस्मितः।  
@@ -441,6 +508,11 @@ _व्यासजी कहते हैं—_ कुरुराज! सु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the illustrious chastiser of Paka thereupon suddenly poured there a thick shower and caused obstruction to the husbandman's work.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -467,6 +539,11 @@ _व्यासजी कहते हैं—_ कुरुराज! सु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as Suravi said, thy affections, O king, equally flow towards all thy sons. Let them be greater towards those that are weak!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् यथा सुरभिः प्राह समवेतास्तु ते तथा।  
@@ -487,6 +564,11 @@ _व्यासजी कहते हैं—_ कुरुराज! सु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as my son Pandu is to me, so art thou, O son, and so also Vidura of profound wisdom! It is out of affection that I tell you all this!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यादृशो मे सुतः पाण्डुस्तादृशो मेऽसि पुत्रक।  
@@ -506,6 +588,11 @@ _व्यासजी कहते हैं—_ कुरुराज! सु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, thou art possessed of a hundred and one sons, but Pandu hath only five. And they are in a bad plight and passing their days in sorrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +619,11 @@ _व्यासजी कहते हैं—_ कुरुराज! सु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How may they save their lives, how may they thrive such thoughts regarding the distressed sons of Pritha continually agitate my soul!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं जीवेयुरत्यन्तं कथं वर्धेयुरित्यपि।  
@@ -551,6 +643,11 @@ _व्यासजी कहते हैं—_ कुरुराज! सु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king of the earth, if thou desirest all the Kauravas to live, let thy son Duryodhana make peace with the Pandavas!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

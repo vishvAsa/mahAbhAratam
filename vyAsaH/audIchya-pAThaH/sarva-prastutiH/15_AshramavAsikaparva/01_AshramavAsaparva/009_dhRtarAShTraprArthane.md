@@ -30,6 +30,11 @@ title_full = "009 प्रजाजनोंसे धृतराष्ट्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'Santanu duly ruled this Earth. Similarly, Vichitraviryya also, protected by Bhishma, ruled you. Without doubt, all this is known to you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शान्तनुः पालयामास यथावद् वसुधामिमाम्।  
@@ -51,6 +56,11 @@ _धृतराष्ट्र बोले—_ सज्जनो! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is also known to you how Pandu, my brother, was dear to me as also to you. He also ruled you duly. Ye sinless ones, I have also served you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा च पाण्डुर्भ्राता मे दयितो भवतामभूत् ॥ २ ॥  
@@ -70,6 +80,11 @@ _धृतराष्ट्र बोले—_ सज्जनो! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whether those services have come up to the mark or fallen short of it, it behoveth you to forgive me, for I have attended to my duties without heedlessness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -91,6 +106,11 @@ _धृतराष्ट्र बोले—_ सज्जनो! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duryodhana also enjoyed this kingdom without a thorn in his side. Foolish as he was and endued with wicked understanding, he did not, however, do any wrong to you. Through the fault, however, of that prince of wicked understanding, and through his pride, as also through my own impolicy, a great carnage has taken place of persons of the royal order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा दुर्योधनेनेदं भुक्तं राज्यमकण्टकम् ॥ ४ ॥  
@@ -111,6 +131,11 @@ _धृतराष्ट्र बोले—_ सज्जनो! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whether I have, in that matter, acted rightly or wrongly, I pray you with joined hands to dispel all remembrance of it from your hearts.--This one is old; this one has lost all his children; this one is afflicted with grief; this one was our king;--this one is a descendant of former kings;--considerations like these should induce you to forgive me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +198,11 @@ _धृतराष्ट्र बोले—_ सज्जनो! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This Gandhari also is cheerless and old. She too has lost her children and is helpless. Afflicted with grief for the loss of her sops, she solicits you with me. Knowing that both of us are old and afflicted and destitute of children, grant us the permission we seek.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं च कृपणा वृद्धा हतपुत्रा तपस्विनी ॥ ८ ॥  
@@ -193,6 +223,11 @@ _धृतराष्ट्र बोले—_ सज्जनो! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Blessed be you, we seek your protection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतपुत्राविमौ वृद्धौ विदित्वा दुःखितौं तथा ॥ ९ ॥  
@@ -212,6 +247,11 @@ _धृतराष्ट्र बोले—_ सज्जनो! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This Kuru king, Yudhishthira, the son of Kunti, should be looked after by you all, in prosperity as well as in adversity. He will never fall into distress, he that has for his counsellors four such brothers of abundant prowess. All of them are conversant with both righteousness and wealth, and resemble the very guardians of the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +276,11 @@ _धृतराष्ट्र बोले—_ सज्जनो! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like the illustrious Brahman himself, the Lord of the universe of creatures, this Yudhishthira of mighty energy will rule you. That which should certainly be said is now said by me. I make over to you it this Yudhishthira here as a deposit. I make you also a deposit in the hands of this hero. It behoves you all to forget and forgive whatever injury has been done to you by those sons of mine that are no longer alive, or, indeed, by any one else belonging to me. Ye never harboured any wrath against me on any previous occasion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +348,11 @@ _धृतराष्ट्र बोले—_ सज्जनो! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I join my hands before you who are distinguished for loyalty. Here, I bow to you all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवद्भिर्न हि मे मन्युः कृतपूर्वः कथंचन ॥ १६ ॥  
@@ -323,6 +373,11 @@ _धृतराष्ट्र बोले—_ सज्जनो! महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye sinless one, I, with Gandhari by my side, solicit your pardon now for anything done to you by those sons of mine, of restless understandings, stained by cupidity, and ever acting as their desires prompted.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामस्थिरबुद्धीनां लुब्धानां कामचारिणाम् ॥ १७ ॥  
@@ -342,6 +397,11 @@ _धृतराष्ट्र बोले—_ सज्जनो! महा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the old monarch, all those citizens and inhabitants of the provinces, filled with tears, said nothing but only looked at one another."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

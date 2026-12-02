@@ -29,6 +29,11 @@ title_full = "146 कर्णका कुन्तीको उत्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said (After Kunti had said this), Karna heard an affectionate voice issued out of the solar circle. Coming from a great distance, that voice was uttered by Surya himself with paternal affection. (And it said)--The words said by Pritha are true.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सूर्यान्निश्चरितां कर्णः शुश्राव भारतीम्।  
@@ -104,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Karna, act according to the words of thy mother. O tiger among men, great good will result to thee if thou fully followest those words.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैतच्छ्रद्दधे वाक्यं क्षत्रिये भाषितं त्वया।  
@@ -128,6 +138,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Though, thus addressed by his mother, and by also his father Surya himself, Karna's heart did not yet waver, for he was firmly devoted to truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +169,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he said, 'O Kshatriya lady, I cannot admit what thou hast said, viz., that obedience to thy commands constituteth (in my case) the highest of my duties. O mother, I was abandoned by thee as soon as I was born. This great injury, involving risk to life itself, that thou didst me, hath been destructive of my achievements and fame. If, indeed, I am a Kshatriya, I have, for thee, been deprived of all the rites of a Kshatriya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं चेत् क्षत्रियो जातो न प्राप्तः क्षत्रसत्क्रियाम्।  
@@ -178,6 +198,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What enemy would have done me a greater injury?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +229,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without showing me mercy, when thou shouldst have shown it, and having kept me divested of all the rites (that are obligatory in consequence of the order of my birth), thou wouldst however, lay thy command on me today! Thou hadst never before sought my good as a mother should. Thou addressest me today, however, desiring to do good to thyself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वै मम हितं पूर्वं मातृवच्चेष्टितं त्वया।  
@@ -223,6 +253,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who is there that would not be afraid of Dhananjaya having Krishna with him (for the driver of his car)? If, therefore, I go today unto the Parthas, who is there that would not regard me as doing so from fright? Hitherto, nobody knew me to be their brother.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +279,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, giving out on the eve of battle that I am their brother, I go to the Pandavas, what would all the Kshatriyas say?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्राता विदितः पूर्वं युद्धकाले प्रकाशितः।  
@@ -263,6 +303,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Furnished with every object of desire, and worshipped by them with a view to make me happy, how can I render that friendship of Dhritarashtra's sons utterly futile?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +330,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having provoked hostilities with others, they always wait on me respectfully, and always bow down to me, as the Vasus bow down to Vasava. They think that aided by my might, they are capable of encountering the foe. How can I then frustrate that cherished hope of theirs? With me as their boat, they desire to cross the impassable ocean of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +365,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How can I then abandon them that are desirous of crossing that ocean which hath no other ferry?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया प्लवेन संग्रामं तितीर्षन्ति दुरत्ययम्।  
@@ -334,6 +389,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the time when all those have been supported by Dhritarashtra's sons should exert themselves for their masters. I shall certainly act for them, reckless of even my life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +422,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those sinful men of unsteady heart, who, well-fed and well-furnished (with every necessary) by their masters, undo the benefit received by them when the time cometh for paying back, are thieves of their master's cakes, have neither this nor the other world for them. I will not speak deceitfully unto thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतार्थाः सुभृता ये हि कृत्यकाले ह्युपस्थिते।  
@@ -384,6 +449,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For the sake of Dhritarashtra's son, I shall fight against thy sons to the best of my strength and might.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्य पुत्राणामर्थे योत्स्यामि ते सुतैः।  
@@ -403,6 +473,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I must not, however, abandon kindness and the conduct that becometh the good. Thy words, therefore, however beneficial cannot be obeyed by me now. This thy solicitation to me will not yet be fruitless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,6 +500,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Except Arjuna, thy other sons, Yudhishthira, Bhima, and the twins, though capable of being withstood by me in tight and capable also of being slain, shall not yet be slain by me. It is with Arjuna alone, among all the combatants of Yudhishthira, that I will fight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +533,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slaying Arjuna in battle, I shall achieve great merit, or slain by Savyasachin, I shall be covered with glory. O famous lady, the number of thy sons will never be less than five.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनं हि निहत्याजौ सम्प्राप्तं स्यात् फलं मया।  
@@ -473,6 +558,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Five it will always be,--either with me, or with Arjuna, and myself slain.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते जातु न शिष्यन्ति पुत्राः पञ्च यशस्विनि।  
@@ -492,6 +582,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Hearing these words of Karna, Kunti who was trembling with grief, embraced her son who was unmoved in consequence of his fortitude, and said, 'Indeed, O Karna, even if what thou sayest seemeth to be possible, the Kauravas will certainly be exterminated. Destiny is all. Thou hast, however, O grinder of foes, granted to four of thy brothers the pledge of safety.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +628,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let that pledge be borne in thy remembrance at the time of shooting of weapons in battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया चतुर्णां भ्रातॄणामभयं शत्रुकर्शन।  
@@ -552,6 +652,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having told all this, Pritha also addressed Karna, saying, 'Blessed be thou, and let health be thine.' And Karna replied unto her, saying, 'Be it so!' And they then left the spot, wending in different directions.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

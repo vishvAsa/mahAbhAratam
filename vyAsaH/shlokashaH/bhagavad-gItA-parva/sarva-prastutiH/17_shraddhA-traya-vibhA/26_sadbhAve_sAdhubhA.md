@@ -42,6 +42,11 @@ title = "26 सद्भावे साधुभावे"
 (Sadhubhava). Similarly, in relation to any praiseworthy worldly act,
 viz., auspicious undertaking by someone, the word Sat is applied to express, 'This is a good act.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘In the sense of existence and of goodness, the word SAT is used. SAT is likewise used, Pārtha! in relation to auspicious events.’
+</details>
 </details>
 
 </div>
@@ -113,6 +118,7 @@ mirage etc.
 यज्ञादेः समर्थमेतन्नामेति,प्रशस्ततरमेतदित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २६</summary>
 
 श्लोकद्वयफलितार्थमाह—ॐ तदिति । 
@@ -122,6 +128,16 @@ mirage etc.
 एतच्छब्दार्थमाह— ब्रह्मणोऽभिधानमिति। अभिधानं नाम अभिधीयते उच्यते घटादिपदार्थोऽनेनेति घटादिशब्दस्याभि- धानत्वम्। नाम्ना ह्यभिधेयं वस्तु निर्दिश्यते। घटमानयेत्युक्तो वृद्धेन तरुणो घटमानयतीति प्रत्यक्षम्। तद्धि नाम्नो वस्तुनिर्देशं विना न सम्भवतीति। न च सन् पुत्र इति सद्भावे प्रयोगवत् साधुभावे प्रयोगो नास्तीति वाच्यम् ; साधुः सन्निति प्रयोगसत्त्वात्।२ असाधुना राज्ञा स्वस्मै धनादिके दत्ते सति ब्राह्मणः प्रत्येति हि ‘असाधुरयं दैवात् साधुः सन् राजा मह्यमिदं धनादिकमदिशदि’ति। प्रशस्ते कर्मणीति। विवाहादिशुभकर्म हि सत्कर्मेत्युच्यते। आदिपदाद् वापीकूपतटाकादिपूर्तकर्मणाम् अग्निष्टोमादीष्टकर्मणां च ग्रहणम्। तानि हि सत्कर्माणीत्युच्यन्ते। एवं च यज्ञदानतपःक्रियाणां प्रशस्तानां सच्छब्दविषयत्वं सिद्धम्। ‘सन् यज्ञः’ ‘सत् तपः’ ‘सद् दान’मिति प्रयोगात्॥२६॥
 
 [[८३८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The word 'Sat' is used in the sense of reality and of goodness; and so also, O Pârtha, the word 'Sat' is used in the sense of an auspicious act.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सद्भाव इति द्वाभ्याम् । सद्भावे विद्यमानस्य वस्तुनोऽस्तित्वं सद्भावस्तस्मिन् सद्भावे देवदत्तस्य पुत्रोऽस्तीत्येतस्मिन्नर्थे पण्डितैः सदित्येतत्पदं प्रयुज्यते । यद्वा सतो ब्रह्मणो भावः सद्भावस्तस्मिन् सर्वस्य ब्रह्मभावे विवक्षिते सदिदमिति सच्छब्दः प्रयुज्यते । साधुभावे च सद्वृत्तता साधुभावस्तस्मिन् विवक्षिते । साधोः साधुभावे सद्भिः सन्नयमिति सच्छब्दः प्रयुज्यते । तथा च कर्मणः प्रशस्तत्वे विवक्षिते सदिदं कर्मेति सच्छन्दः प्रयुज्यत इत्यर्थः ।
 </details>
 </details>
 
@@ -158,6 +174,11 @@ mirage etc.
 ब्रह्मणि च व्युत्पादितः। तेन फलमनभिसन्धाय ब्रह्माभिसन्धाय चेति
 लब्धम्। सद्भावः इत्यनेन सच्छब्दो ब्रह्मणि व्याख्यातः। तेन
 ब्रह्मज्ञानपूर्वकमिति लभ्यते।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+This term Sat is used in the sense of, 'existence' and in that of 'being of good-nature'; the word Sat is also used in the sense of 'auspicious and praiseworthy act,' O Partha.
 </details>
 </details>
 
@@ -264,6 +285,16 @@ the use of the word Sat makes it free from defects and brings it to a successful
 indivisible; selfluminous; immortal Brahman.The word Sat is used when you wish to express the reality of an object which is unreal or which is relatively real; as for instance; the birth of a son who is unreal or relatively real in telling that a man is one of good conduct when his conduct is not good or is only relatively good; and in expressing that an act is auspicious; when it is not auspicious or only relatively auspicious.Brahman alone is real. It alone really exists. But we say when a son is born to Mr. Govindan that Mr. Govindans son has come into existence. From the viewpoint of Brahman or Existence Absolute; Mr.
 Govindans son never exists.The word Sat which is only applied to Brahman is used also for Mr. Govindans son who is unreal or relatively real.
 Brahman alone is absolutely good and absolutely auspicious. But the,word Sat that can properly be applied to Brahman alone is applied to an act which is not auspicious or which is only relatively auspicious. The use of Sat renders the imperfectly performed actions perfect.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+'Sat' is used to denote existence and goodness; so also, O Pārtha, the word 'Sat' is used for any auspicious act.
+</details>
+
+<details><summary>Telang</summary>
+
+'Sat' is employed to express existence and goodness; and likewise, O son of Prithâ! the word 'Sat' is used to express an auspicious act. Constancy in (making) sacrifices.
 </details>
 </details>
 

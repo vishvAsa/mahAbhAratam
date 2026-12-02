@@ -40,6 +40,11 @@ title = "04 भूमिरापोऽनलो वायुः"
 
 7.4 Know that Prakrti, the material cause of this universe, which consists of endless varieties of objects and means of enjoyment and places of enjoyment, is divided into eightfold substances - earth, water, fire, air and ether, having smell, taste etc., as their attributes, and Manas along with kindred sense organs and the categories Mahat and ego-sense - all belonging to Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Earth, water, fire, air, and space, mind (manas), buddhi and egotism thus constitute My Nature, differentiated eightfold.'footnote{Cp. XIII-5, and XIV-3 (mahad-brahma).}
+</details>
 </details>
 
 </div>
@@ -213,6 +218,7 @@ behind all endeavour.
 चापञ्चीकृतपञ्चमहाभूतानीत्यसकृदवोचाम।
 </details>
 
+
 <details><summary>रामरायः - ४</summary>
 
 भूमिरिति। प्ररोचनं रुच्युत्पादनम्। आहेति। स्वतत्त्वमिति शेषः। ईश्वरस्य स्वरूपं स्वभावश्च तावदुच्येते, तज्ज्ञानादीश्वर- ज्ञानसिद्धेः। प्रकृतिशब्दश्च स्वरूपस्वभावयोरुभयोरपि प्रयुज्यते। अत ईश्वरस्य स्वरूपमेका प्रकृतिः, स्वभावोऽन्या प्रकृतिः। तत्र प्रथममनात्मनि ज्ञाते सति पश्चादात्मज्ञानं सुलभमिति तावदनात्मभूतेश्वरस्वभावनामकप्रकृतिं लक्षयति— भूमिरिति। 
@@ -253,6 +259,25 @@ behind all endeavour.
 
 [[३६८]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Earth, water, fire, air, ether, thought (Manas) and reason (Buddhi), egoism (Ahaṁkâra)—thus is My Prakriti divided eightfold.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+भूमिरिति । भूमिर्गन्धतन्मात्रलक्षणा कारणात्मिका सूक्ष्मा नतु स्थूला कार्यात्मिका । भिन्नाप्रकृतिरष्टधेति भूम्यादीनामष्टानापि प्रकृतित्वाभिधानात् । ऽमहदाद्याः प्रकृतिविकृतयः सप्तऽ इति महदादिभूम्यन्तानां सप्तानामपि विकृतित्वस्मरणात्कथं प्रकृतित्वमिति न शङ्कनीयम् । तासामपि जगदारम्भकत्वात्प्रकृतित्वोपपत्तेः तथैवापोपि रसतन्मात्राः अनलो रूपतन्मात्रः वायुः स्पर्शतन्मात्रः खमाकाशं शब्दतन्मात्रं मन इति संकल्पविकल्पयोरहंकारप्रधानत्वात्तदात्मकेन मनसा तत्कारणमहंकारो गृह्यते । बुद्धिरितिशब्देन सर्वसमष्टिर्महत्तत्त्वं लक्ष्यते । अहंकार इत्यहंकारवासनाविशिष्टमविद्यात्मकमव्यक्तमुच्यते । बीजे शाखापर्णपुष्पादिवासनावदव्यक्ते सर्वकारणे महदादिसर्वविकारवासनासंभवात् । ऽकारणगुणा हि कार्यगुणानारभन्तेऽ इति न्यायात् इयं प्रकृतिः कार्यैकवेद्या स्वयमुक्तप्रकारेणाष्टधा भिन्ना मे मम परमात्मनो निर्गुणस्यापि स्वगुणद्वारा गुणित्वे सृष्ट्यादिकारणत्वे च हेतुरुपाधिः सैषैव माया ऽमायां तु प्रकृतिं विद्यात्ऽ इति श्रुतेः यत्कार्यमेतन्मरुमरीचिकाकल्पं जगज्जालमिति ।  
+एवं सृष्ट्यादिहेतोः प्रकृतेरष्टधा स्वरूपं निरूप्य एतस्या एव प्रकृत्यन्तराद्भिन्नत्वं नाम च वदन् तामपि प्रकृतिं निर्दिशति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+भूमिरिति । भूमिरापो ऽनलो वायुः खमित्यपञ्चीकृतपञ्चमहाभूतानि गृह्यन्ते । मनःशब्देन तत्कारणं विक्षेपाहंकारो गृह्यते । बुद्धिशब्देन तत्कारणमावरणात्मकं महत्तत्त्वमुच्यते । अहंकारशब्देन तत्कारणमव्यक्तं गृहीतं भवति । एवमष्टधा प्रकृतिः मायाशक्तिर्भिन्ना,  
+‘महाभूतान्यहंकारो बुद्धिरव्यक्तमेव च । इन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचराः ॥ ’  
+इति त्रयोदशाध्याये वक्ष्यमाणचतुर्विंशतितत्त्वात्मिका प्रकृतिरप्यष्टधाभिन्नप्रकृत्यन्तर्भूतैवेत्यर्थः ।  
+अपरां प्रकृतिमुपसंहरन्परां प्रकृतिमाह—
+</details>
 </details>
 
 </div>
@@ -276,6 +301,11 @@ behind all endeavour.
 अहङ्कारेऽहङ्कारशब्दार्थेऽन्तर्भावः। कार्यवाचिनाऽहङ्कारशब्देन कारणस्य
 महतोऽप्युलक्षणमेव न त्वभाव इत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Earth, Water, Fire, Air, Ether, the Mind, Thought, and Ahankara, these indeed are the eight forms into which this, My Prakriti, is divided.
+</details>
 </details>
 
 </div>
@@ -285,12 +315,18 @@ behind all endeavour.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥7.4 7.5॥ भूमिरिति। अपरेति। इयमिति प्रत्यक्षेण या संसारावस्थायां। सर्वजनपरिदृश्यमाना सा चैकैव सती प्रकाराष्टकेन भिद्यते इति एकप्रकृत्यारब्धत्वादेकमेव विश्वमिति प्रकृतिवादेऽपि अद्वैतं प्रदर्शितम्। सैव जीवत्वं पुरुषत्वं प्राप्ता परा ममैव नान्यस्य च। सा +++(S omits सा)+++ उभयरूपा वेद्यवेदकात्मकप्रपञ्चोपरचनविचित्रा तत एव स्वात्मविमलमुकुरतलकलितसकलभावभूमिः स्वस्वभावात्मिका सततमव्यभिचारिणी प्रकृतिः। इदं जगत् भूम्यादि।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 7.4 See Comment under 7.5
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च ।  
+अहंकार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥ ४ ॥
 </details>
 </details>
 
@@ -390,6 +426,16 @@ this is the eightfold division of My Manifested Nature.
 बुद्धिः intellect; एव even; च and; अहङ्कारः egoism; इति thus; इयम् this;
 मे My; भिन्ना divided; प्रकृतिः Nature; अष्टधा eightfold.Commentary This eightfold Nature constitutes the inferior Nature or Apara Prakriti. The five gross elements are formed out of the Tanmatras or rootelements through the process of Pancikarana or fivefold mixing. Tanmatras are the subtle rootelements. In this verse; earth; water; etc.; represent the subtle or rudimentary elements out of which the five gross elements are formed.Mind stands here for its cause Ahamkara intellect for its cause the Mahat Ahamkara for the Avyaktam or the unmanifested (MulaPrakriti)
 united with Avidya which is conjoined with all kinds of Vasanas or latent tendencies. As Ahamkara (Iness) is the cause for all the actions of every individual and as Ahamkara is the most vital principle in man on which all the other Tattvas or principles depend; the Avyaktam combined with the Ahamkara is itself called here Ahamkara; just as food which is mixed with poison is itself called poison.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Earth, water, fire, air, ether, mind, intellect and egoism—thus is My Prakriti (Nature) divided into eight categories.
+</details>
+
+<details><summary>Telang</summary>
+
+Earth, water, fire, air, space, mind, understanding, and egoism, thus is my nature divided eightfold.
 </details>
 </details>
 

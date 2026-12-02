@@ -46,6 +46,11 @@ title = "47 श्री भगवानुवाच"
 11.47 The Lord said The 'luminous' form of Mine is a mass of luminosity. It is 'universal' i.e., constitutes the Self of the universe. It is
 'infinite', endless. This is illustrated by describing it as having no beginning, middle or end. It is 'primeval,' namely, it constitutes the foundation of all beings other than Myself. It has nevr been seen before by any one other than you. Such a form is now revealed to you, who are My devotee, by Me who am gracious, by My own Yoga, namely, by the power of willing the truth associated with Me. Sri Krsna proceeds to say, 'It is not possible that I can be realised as I am, through any means except exclusive Bhakti.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'In graceful response, Arjuna! this Form of Mine, transcendent, has by My will, to thee been unveiled; (Form) Glorious, all-Souled, Infinite, and First, and Such as not seen before by other than thee.
+</details>
 </details>
 
 </div>
@@ -121,9 +126,27 @@ in some editions.-Tr.\] .' Saying so, He eulogizes that (vision):
 त्वदन्येन केनापि न दृष्टपूर्वं पूर्वं न दृष्टम्।
 </details>
 
+
 <details><summary>रामरायः - ४७</summary>
 
 मयेति। हे अर्जुन! प्रसन्नेन मया आत्मयोगात् तवेदं तेजोमयं विश्वमनन्तमाद्यं परं तद्रूपं दर्शितम्। मे यद्रूपं त्वदन्येन न दृष्ट- पूर्वम्। आत्मयोग ईश्वरसामर्थ्यं, तस्मात्॥४७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+By Me, gracious to thee, O Arjuna, this Supreme Form has been shown,—by my sovereign power—full of splendour, the All, the Boundless, the Original Form of Mine, never before seen by any other than thyself.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मयेति । हे अर्जुन, त्वदीयभक्त्यतिशयात्प्रसन्नेन त्वय्यनुग्रहवता मया तेजोमयं कोटिसूर्यप्रकाशं विश्वं विश्वात्मकं तत एवानन्तमन्तवर्जितमिदं दृश्यमानं रूपमात्मयोगादात्मनः स्वस्य योगात् मायायोगसामर्थ्यात्ते भक्ताग्रगण्यस्य दर्शितम् । इतरेषां श्रवणविषयमेव तवैव दृष्टिविषयं गमितमित्यर्थः । ननु धृतराष्ट्रगृहे भीष्मादीनां बाल्ये यशोदायाश्चाक्रूरस्यापीदं त्वया दर्शितमेव । मया प्रसन्नेन दर्शितमिति कथमित्याशङ्कायां तदवान्तरं रूपमुक्तमं न भवति । इदं तु सर्वाग्र्यमन्यैरदृष्टं चेत्याह—यन्म इति । त्वदन्येन भक्तवर्यात्त्वत्तोऽन्येन येन केनापि न दृष्टपूर्वं मे मम परमेश्वरस्य यत्स्वरूपमाद्यमादिकालीनमीश्वरत्वकारणं सर्वोत्तमं तदेवैतत्ते दर्शितं तव भाग्याल्लब्धम् । ममैतद्रूपसंदर्शनेन कृतार्थोसीत्यर्थः ।  
+एतद्रूपदर्शनस्य दुर्लभत्वमेव प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मयेति । हे अर्जुन ! त्वदनुग्रहार्थं प्रसन्नेन मया आत्मयोगादैश्वर्यसामर्थ्यात् त्वदन्येन न दृष्टपूर्वम् , तेजःपुञ्जत्वात्तेजोमयम् , विश्वरूपत्वाद्विश्वम् , अव्ययत्त्वादनन्तम् , आदावेव सिद्धत्वादाद्यम् , अविद्यातत्कर्यात्परं यन्मे रूपं तव दर्शितं तन्मद्रूपदर्शनेन कृतार्थो भवसीत्यर्थः ।  
+विश्वरूपसंदर्शनेनार्जुनस्य कृतार्थतां व्यक्तीकरोति—
 </details>
 </details>
 
@@ -141,6 +164,11 @@ in some editions.-Tr.\] .' Saying so, He eulogizes that (vision):
 
 ॥11.47॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The Blessed Lord said: By Me graciously has been shown by My own will and power this supreme form, O Arjuna; it is the embodiment of radiance, perfect, unlimited by time and space, the first of all, which form of Mine by any other than thyself was not seen before.
+</details>
 </details>
 
 </div>
@@ -156,6 +184,23 @@ in some editions.-Tr.\] .' Saying so, He eulogizes that (vision):
 <details><summary>शङ्करनारायणः</summary>
 
 11.47 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ एवंविधमुक्तो भगवानुवाच -
+
+मया प्रसन्नेन तवार्जुनेदं  
+रूपं परं दर्शितमात्मयोगात् ।  
+तेजोमयं विश्वमनन्तमाद्यं  
+यन्मे त्वदन्येन न दृष्टपूर्वम् ॥ ५२ ॥
+
+सुबोधमेतत् । किं तु आत्मयोगात् दर्शितम् इत्येतदेवं
+
+प्. २६१) बोद्धव्यम् यदा अनुग्रहपरेण मया त्वमात्मनि परस्मिन्  
+स्वभावे योगं समाधिं प्रापितः, तदा एतद्रूपं तव  
+प्रत्यक्षीकृतं, व्यतिरिक्तत्वेन अस्य पारमेश्वरस्य स्वरूपस्य  
+द्रष्टुमशक्यत्वात् ॥ ५२ ॥
 </details>
 </details>
 
@@ -241,6 +286,17 @@ primeval, and infinite, this Cosmic Form of Mine has never been seen before by a
 this; रूपम् form; परम् supreme; दर्शितम् has been shown; आत्मयोगात् by My own Yogic power; तेजोमयम् full of splendour; विश्वम् universal;
 अनन्तम् endless; आद्यम् primeval; यत् which; मे of Me; त्वत् from thee;
 अन्येन by another; न not; दृष्टपूर्वम् seen before.Commentary Lord Krishna eulogises the Cosmic Form because Arjuna should be regarded to have achieved all his ends by seeing this Cosmic Form.It is also an inducement to all spiritual aspirants to strive to attain this sublime vision. What they should do is explained by the Lord in verse 53 to 55.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The Blessed Lord said : Being pleased, I have shown you, O Arjuna, through My Yoga power, this supreme form of Mine, resplendent, universal, infinite and primeval, which has not been seen before by any one else than you.
+</details>
+
+<details><summary>Telang</summary>
+
+The Deity said:
+O Arguna! being pleased (with you), I have by my own mystic power shown you this supreme form, full of glory, universal, infinite, primeval, and which has not been seen before by any one else but you, O you hero among the Kauravas!
 </details>
 </details>
 

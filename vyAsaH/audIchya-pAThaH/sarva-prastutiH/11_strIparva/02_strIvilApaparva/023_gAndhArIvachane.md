@@ -29,6 +29,11 @@ title_full = "023 शल्य, भगदत्त, भीष्म और द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Gandhari said, ‘There lies Shalya, the maternal uncle himself of Nakula, slain in battle, O sire, by the pious and virtuous Yudhishthira! He used everywhere, O bull among men, to boast of his equality with thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष शल्यो हतः शेते साक्षान्नकुलमातुलः।  
@@ -54,6 +59,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That mighty car-warrior, the ruler of the Madras, now lieth, deprived of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वया स्पर्धते नित्यं सर्वत्र पुरुषर्षभ।  
@@ -73,6 +83,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When he accepted the drivership of Karna’s car in battle, he sought to damp the energy of Karna for giving victory to the sons of Pandu!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +115,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, alas, behold the smooth face of Shalya, beautiful as the moon, and adorned with eyes resembling the petals of the lotus, eaten away by crows!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो धिक्पश्य शल्यस्य पूर्णचन्द्रसुदर्शनम्।  
@@ -126,6 +146,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There, the tongue of that king, of the complexion of heated gold, rolling out of his mouth, is, O Krishna, being eaten away by carnivorous birds!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्य चामीकराभस्य तप्तकाञ्चनसप्रभा ।  
@@ -145,6 +170,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ladies of the royal house of Madra, uttering loud wails of woe, are sitting around the body of that king, that ornament of assemblies, deprived of life by Yudhishthira!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +222,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those ladies are sitting around that fallen hero like a herd of she-elephants in their season around their leader sunk in a slough.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शल्यं निपतितं नार्यः परिवार्याभितः स्थिताः।  
@@ -223,6 +258,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold the brave Shalya, that giver of protection, that foremost of car-warriors, stretched on the bed of heroes, his body mangled with shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शल्यं शरणदं शूरं पश्येमं वृष्णिनन्दन।  
@@ -242,6 +282,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, king Bhagadatta of great prowess, the ruler of a mountainous kingdom, the foremost of all wielders of the elephant-hook, lieth on the ground, deprived of life. Behold the garland of gold that he still wears on his head, looketh resplendent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +308,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though the body is being eaten away by beasts of prey, that garland still adorns the fair locks on his head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य रुक्ममयी माला शिरस्येषा विराजते।  
@@ -282,6 +332,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Fierce was the battle that took place between this king and Partha, making the very hair stand on end, like that between Shakra and the Asura Vritra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +363,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This mighty-armed one, having fought Dhananjaya, the son of Pritha, and having reduced him to great straits, was at last slain by his antagonist.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योधयित्वा महाबाहुरेष पार्थं धनंजयम्।  
@@ -333,6 +393,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who had no equal on earth in heroism and energy, that achiever of terrible feats in battle, Bhishma, lieth there, deprived of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +430,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold the son of Shantanu, O Krishna, that warrior of solar effulgence, stretched on the earth, like the Sun himself fallen from the firmament at the end of the yuga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य शान्तनवं कृष्ण शयानं सूर्यवर्चसम्।  
@@ -391,6 +461,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having scorched his foes with the fire of his weapons in battle, that valiant warrior, that Sun among men, O Keshava, hath set like the real Sun at evening.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष तप्त्वा रणे शत्रून् शस्त्रतापेन वीर्यवान्।  
@@ -410,6 +485,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold that hero, O Krishna, who in knowledge of duty was equal to Devapi himself, now lying on a bed of arrows, so worthy of heroes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +511,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having spread his excellent bed of barbed and unbarbed arrows, that hero lieth on it like the divine Skanda on a clump of heath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णिनालीकनाराचैरास्तीर्य शयनोत्तमम् ।  
@@ -451,6 +536,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the son of Ganga lieth, resting his head on that excellent pillow, consisting of three arrows,--becoming complement of his bed--given him by the wielder of gandiva. For obeying the command of his sire, this illustrious one drew up his vital seed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतूलपूर्णं गाङ्गेयस्त्रिभिर्बाणैः समन्वितम् ।  
@@ -470,6 +560,13 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unrivalled in battle, that son of Shantanu lieth there, O Madhava!
+
+Of righteous soul and acquainted with every duty, by the aid of his knowledge relating to both the worlds, that hero, though mortal, is still bearing his life like an immortal. When Shantanu’s son lieth today, struck down with arrows, it seems that no other person is alive on earth that possesseth learning and prowess that is competent to achieve great feats in battle. Truthful in speech, this righteous and virtuous hero, solicited by the Pandavas, told them the means of his own death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +670,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, he who had revived the line of Kuru that had become extinct, that illustrious person possessed of great intelligence, hath left the world with all the Kurus in his company.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणष्टः कुरुवंशश्च पुनर्येन समुद्‌धृतः।  
@@ -599,6 +701,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of whom, O Madhava, will the Kurus enquire of religion and duty after that bull among men, Devavrata, who resembles a god, shall have gone to heaven?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मेषु कुरवः कं नु परिप्रक्ष्यन्ति माधव।  
@@ -618,6 +725,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold Drona, that foremost of brahmanas, that preceptor of Arjuna, of Satyaki, and of the Kurus, lying on the ground!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +751,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with mighty energy, Drona, O Madhava, was as conversant with the four kinds of arms as the chief of the celestials or Shukra of Bhrigu’s race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रं चतुर्विधं वेद यथैव त्रिदशेश्वरः।  
@@ -658,6 +775,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through his grace, Vibhatsu the son of Pandu, hath achieved the most difficult feats. Deprived of life, he now lies on the ground. Weapons refused to come (at last) at his bidding.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -685,6 +807,13 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Placing him at their head, the Kauravas had challenged the Pandavas. That foremost of all wielders of weapons was at last mangled with weapons.
+
+As he careered in battle, scorching his foes in every direction, his course resembled that of a blazing conflagration. Alas, deprived of life, he now lieth on the ground, like an extinguished fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं पुरोधाय कुरव आह्वयन्ति स्म पाण्डवान्।  
@@ -711,6 +840,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The handle of the bow is yet in his grasp.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य निर्दहतः सेनां गतिरग्नेरिवाभवत्।  
@@ -730,6 +864,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The leathern fences, O Madhava, still encase his fingers. Though slain, he still looketh as if alive.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -759,6 +898,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The four Vedas, and all kinds of weapons, O Keshava, did not abandon that hero even as these do not abandon the Lord Prajapati himself. His auspicious feet, deserving of every adoration and adored as a matter of fact by bards and eulogists and worshipped by disciples, are now being dragged by jackals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदा यस्माच्च चत्वारः सर्वाण्यस्त्राणि केशव।  
@@ -781,6 +925,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deprived of her senses by grief, Kripi woefully attendeth, O slayer of Madhu, on that Drona who hath been slain Drupada’s son. Behold that afflicted lady, fallen upon the Earth, with dishevelled hair and face hanging down.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणं द्रुपदपुत्रेण निहतं मधुसूदन।  
@@ -801,6 +950,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, she attendeth in sorrow upon her lifeless lord, that foremost of all wielders of weapons, lying on the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां पश्य रुदतीमार्तां मुक्तकेशीमधोमुखीम्।  
@@ -820,6 +974,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many brahmacaris, with matted locks on their head, are attending upon the body of Drona that is cased in armour rent through and through, O Keshava, with the shafts of Dhrishtadyumna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -884,6 +1043,13 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The illustrious and delicate Kripi, cheerless and afflicted, is endeavouring to perform the last rites on the body of her lord slain in battle. There, those reciters of Samas, having placed the body of Drona on the funeral pyre and having ignited the fire with due rites, are singing the three (well-known) Samas.
+
+Those brahmacaris, with matted locks on their heads, have piled the funeral pyre of that brahmana with bows and darts and car-boxes, O Madhava! Having collected diverse other kinds of shafts, that hero of great energy is being consumed by them. Indeed, having placed him on the pyre, they are singing and weeping. Others are reciting the three (well-known) Samas that are used on such occasions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुर्वन्ति च चितामेते जटिला ब्रह्मचारिणः।  
@@ -920,6 +1086,11 @@ _गान्धारी बोलीं—_ तात! देखो, ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Consuming Drona on that fire, like fire in fire, those disciples of his of the regenerate class are proceeding towards the banks of the Ganga, along the left side of the pyre and having placed Kripi at their head!’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

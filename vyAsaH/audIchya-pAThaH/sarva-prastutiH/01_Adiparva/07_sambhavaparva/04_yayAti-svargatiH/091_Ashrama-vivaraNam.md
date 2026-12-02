@@ -35,6 +35,13 @@ title_full = "091 ययाति और अष्टकका आश्रम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Ashtaka said, 'Those cognisant of the Vedas differ in opinion as to how the followers of each of the four modes of life, viz., Grihasthas, Bhikshus, Brahmacharins, and Vanaprashthas, should conduct themselves in order to acquire religious merit."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरन् गृहस्थः कथमेति धर्मान्  
@@ -52,6 +59,11 @@ _अष्टकने पूछा—_ महाराज! वेदज्ञ �
 
 एकनवतितमोऽध्यायः चरन्निति । अस्मिन्धर्मे विषये बहूनि प्राप्तिद्वाराणि वेदयन्ति वैदिकाः ॥१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आचार्यकर्मा आचार्यस्य सेवारूपं कर्म यस्य स तथोक्तः ब्रह्मचारित्यर्थः । बहून्यस्मिन् इत्यत्र अस्मिन् आश्रमचतुष्टये बहूनि फलानि ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +80,11 @@ _अष्टकने पूछा—_ महाराज! वेदज्ञ �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 2–4)</summary>
+
+"Yayati answered, 'These are what a Brahmacharin must do.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +170,11 @@ _ययाति बोले—_ शिष्यको उचित है क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 5–6)</summary>
+
+While dwelling in the abode of his preceptor, he must receive lessons only when his preceptor summons him to do so; he must attend to the service of his preceptor without waiting for the latter's command; he must rise from his bed before his preceptor riseth, and go to bed after his preceptor hath gone to bed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशिल्पजीवी गुणवांश्चैव नित्यं  
@@ -175,6 +197,11 @@ _ययाति बोले—_ शिष्यको उचित है क�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अनोकशायी शून्यागारदेवालयकुलालशालादौ गृहस्थागारभिन्ने स्थाने शयीत । ओक इति स लोप आर्षः । लघुः परिग्रहशून्यः ॥५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न गृहस्थश्च नित्यम् इत्यत्र कस्मिंश्चिद्गृहे स्वाधीनगृहे स्थितः, अल्पचारः ‘चर गतिभक्षणयोः’ इति धातोः अल्पाहारः ।
 </details>
 </details>
 
@@ -205,6 +232,11 @@ _ययाति बोले—_ शिष्यको उचित है क�
 
 'यदहरेव विरजेत्तदहरेव प्रव्रजेत्' इति श्रुत्युक्तं परिग्रहत्यागकालमाह । रात्र्येति । लोक्यन्त इति लोकाः शब्दाद्या विषयाः ययैव रात्र्या यदैव अभिजितास्तुच्छीकृताः । सुखाः सुखावहा अपि कामाभिजिताः वशवर्तिनोऽपि तामेव रात्रिं तदैव सर्वपरिग्रहं सन्यस्यारण्यसंस्थः । ’अथ यदरण्यायनमित्याचक्षते ब्रह्मचर्यमेव तदरश्चवैण्यश्चार्णवौ ब्रह्मलोके तृतीयस्यामितो दिवि' इति श्रुतिप्रसिद्धां ब्रह्मनिष्ठां कर्तुं यतेतेत्यर्थः ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विजिताः सुखाश्च इत्यत्र सुखयन्तीति सुखाः सुखकरा विषयाः । भवितुं विरक्तो भवितुम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -216,6 +248,11 @@ _ययाति बोले—_ शिष्यको उचित है क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 7–8)</summary>
+
+He must be humble, must have his passions under complete control, must be patient, vigilant, and devoted to studies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +270,11 @@ _ययाति बोले—_ शिष्यको उचित है क�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अरण्यवासी हार्दब्रह्मनिष्ठः तत्रैव हार्दशरीरधातून् स्थूलसूक्ष्मभूतरूपान् । विमुच्य प्रविलाप्य । तमपि हार्दम् । सुकृते निष्कले ब्रह्मणि 'तस्मात्तत्सुकृतमुच्यते' इति श्रुतिप्रसिद्धे चिदेकरसे दधाति प्रविलापयति ॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दशैव पूर्वान् इत्यत्र दशपूर्वान् ज्ञातीन् अपरान् दशैव एकविंशमात्मानं च ।
 </details>
 </details>
 
@@ -279,6 +321,11 @@ _अष्टकने पूछा—_ राजन्! मुनि कित�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 9–13)</summary>
+
+It is then only that he can achieve success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरण्ये वसतो यस्य ग्रामो भवति पृष्ठतः।  
@@ -293,6 +340,11 @@ _ययातिने कहा—_ जनेश्वर! अरण्यम�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 योगी ज्ञानी चेति द्वौ मुनी इत्याह । अरण्य इति । अरण्ये वसतोन्तर्निष्ठस्य योगिनः ग्रामो बाह्यं वस्तु पृष्ठतः समीपत एव भवति । योगप्रभावात्सर्वमस्यास्तीत्यर्थः । ग्रामे लोके वसतो मायापुरदर्शिन इव द्विचन्द्रन्यायेन तद्बाधेनाधिष्ठानदृष्टिर्नित्यमप्रमुषितास्तीत्यर्थः ॥९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ग्रामे चावसतोऽरण्यम् इत्यत्र अरण्यं पृष्ठतो भवतीत्यावृत्त्या योजना ।
 </details>
 </details>
 
@@ -354,6 +406,11 @@ _ययातिने कहा—_ जो मुनि वनमें नि�
 
 आद्यं तीव्रवैराग्यपूर्वकं योगमभ्यस्यतः सुलभमित्याह न ग्राम्यमिति ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न ग्राम्यानुपयुञ्जीत स आरण्यो मुनिर्भवेत् । तथाऽस्य वसतोऽरण्ये ग्रामो भवति पृष्ठत इत्यत्र ग्राम्यान् ग्रामस्थदधिक्षीरादिभोगान् ग्रामस्थजनांश्च नोपयुञ्जीत न सेवेत । तथा पूर्वार्धोक्तप्रकारेण ग्रामस्थसकलभोगांस्त्यक्त्वा ग्राम्यभोगान्विहायैव अरण्ये वसतोस्य योगिनः ग्रामः पृष्ठतः कृतो भवति धिक्कृतो भवतीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -383,6 +440,11 @@ _ययातिने कहा—_ जो मुनि वनमें नि�
 
 द्वितीयं विवेकिनः सन्न्यासिनः सुलभमित्याह । अनग्निरनिकेत इति । अनग्निः सन्न्यासी । अनिकेतः कुटीचकव्यावृत्तः परमहंसः । अत एव अगोत्रचरणः गोत्रं जन्मवंशः चरणं विद्यावंशः । तद्व्यपदेशशून्याः कौपीनेति स्पष्टार्थः ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनग्निरनिकेतश्च अगोत्रावरणो मुनिः । कौपीनाच्छादनी चीरी सर्वस्वादुविवर्जितः ॥ यावत्प्राणाभिसन्धानं तावदिच्छेच्च भोजनम् । तथाऽस्य वसतो ग्रामेऽरण्यं भवति पृष्ठत इत्यत्र तथा अनग्निरनिकेत इति श्लोकोक्तप्रकारेण स्ववैराग्यमविहायैव ग्रामे वसतोऽपि अस्य संन्यासिनः अरण्यं पृष्ठतो भवति अनुचरवत्स्वपृष्ठभाग एवायातीत्यर्थः । एतादृशवैराग्यादिभाग्यवान् भिक्षुर्ग्रामे स्थितो(प्य)रण्यस्थ एवेति भावः । वेदशास्त्रादिगोष्ठ्या अरण्येऽप्यपेक्षितत्वात् सर्वथा व्याहारवर्जनं न मौनं, किन्तु दुर्गोष्ठीपरित्याग एव मौनमिति भावेनाह- यस्तु कामानिति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -392,6 +454,11 @@ _ययातिने कहा—_ जो मुनि वनमें नि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It hath been said in the oldest Upanishad that a grihastha, acquiring wealth by honest means, should perform sacrifices; he should always give something in charity, should perform the rites of hospitality unto all arriving at his abode, and should never use anything without giving a portion thereof to others. A Muni, without search for woods, depending on his own vigour, should abstain from all vicious acts, should give away something in charity, should never inflict pain on any creature. It is then only that he can achieve success. He, indeed, is a true Bhikshu who doth not support himself by any manual arts, who possesseth numerous accomplishments, who hath his passions under complete control, who is unconnected with worldly concerns, who sleepeth not under the shelter of a householder's roof, who is without wife, and who going a little way every day, travelleth over a large extent of the country.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +481,11 @@ _ययातिने कहा—_ जो मुनि वनमें नि�
 
 एवं प्रकारेण ग्रामेऽपि वसतो विवेकिनोऽरण्यमेव समीपेऽस्तीत्याह । तथास्येति । त्यक्तकर्मा जितेन्द्रियो मौनं योगविवेकान्यतरदभ्यस्यन् सिध्यतीत्याह । यस्त्विति ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कामान् काम्यार्थप्रसङ्गानू । मौनं दुर्गेष्ठीपरित्यागम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -423,6 +495,17 @@ _ययातिने कहा—_ जो मुनि वनमें नि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 15–17)</summary>
+
+A learned man should adopt the Vanaprastha mode of life after performance of the necessary rites, when he hath been able to control his appetites for enjoyment and desire of acquiring valuable possessions. When one dieth in the woods while leading the Vanaprastha mode of life, he maketh his ancestors and the successors, numbering ten generations including himself, mix with the Divine essence.'
+
+"Ashtaka asked, 'How many kinds of Munis are there (observers of the vow of the silence)?'
+
+"Yayati answered, 'He is, indeed, a Muni who, though dwelling in the woods, hath an inhabited place near, or who, though dwelling in an inhabited place, hath the woods near.'
+
+"Ashtaka enquired what is meant by Muni.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +521,11 @@ _ययातिने कहा—_ जो मुनि वनमें नि�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 धौतदन्तं शुद्धाहारम् । 'आहारशुद्धौ सत्वशुद्धिः' इति श्रुतेस्तदपेक्षणात् । कृत्तनखं त्यक्तहिंसासाधनम् । अत एव सदा स्नातं नित्यं शुद्धचित्तम् । अलङ्कृतं योगैश्वर्येण शमादिना च । असितं वासनाबन्धशून्यम् । सितकर्माणं हिंसायुक्तं धर्ममपि त्यजन्तम् । 'यं यं लोकं मनसा संविभाति विशुद्धसत्वः कामयते यांश्च कामान् । तं तं लोकं जयते तांश्च कामांस्तस्मादात्मज्ञं ह्यर्चयेद्भूतिकामः' इति श्रुतेः । सर्वोऽपि तमर्चितुमर्हतीति ॥१५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अलङ्कृतं ऊर्ध्वपुण्ड्रादिना अलङ्कृतम् । असितं सितकर्मस्थं कस्तं नार्चितुमर्हति इत्यत्र ऽषिञ् बन्धनेऽ इति धातोः सितकर्मस्थं स्वहृदिस्थैर्यर्पणबुद्ध्या बन्धकस्रक्चन्दनादिविषयेषु स्थितं हृदि स्थितं वैराग्यमजानतां मन्दानां दृष्टिपथेन विषयाभिलाषिवत् स्थितं ब्रह्मादियोगिसमूहं असितं तत्रासक्तिशून्यत्वात् बन्धगन्धविधुरमित्यर्थः । ऽविकारहेतौ सति विक्रियन्ते येषां न चेतांसि त एव धीराःऽ ३इति वचनात् अतिधीरयोगीश्वरमित्यर्थः । कः अर्चितुं नार्हतीति योजना ।
 </details>
 </details>
 
@@ -499,6 +587,11 @@ _ययातिने कहा—_ जो मुनि वनमें नि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yayati replied, 'A Muni withdrawing himself from all worldly objects liveth in the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्येन तु यदाहारं गोवन्मृगयते मुनिः।  
@@ -523,6 +616,11 @@ _ययातिने कहा—_ जो मुनि वनमें नि�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 उत्तमं प्रतिप्राह । आस्येनेति । मुखैनैवाहारं मृगयते नतु रसे सज्जते । एवं सुबालस्तनपानवत् विषयान्गृह्णन्नपि गृह्णाति । प्रत्यङ्मात्रनिष्ठत्वात् । सचक्षुरचक्षुरिवेत्यादिश्रुतेः । 'अथास्य लोकः सर्वोऽयमात्मा भवति सर्वस्यात्मा भवति सर्वमस्यात्मा भवति' इतिश्रुतेः । अतः सोऽमृतत्वाय कल्पते ॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आस्येन मृगयत आस्यस्य यावदपेक्षितं तावदेव मृगयते, न तु परदिनार्थमार्जायतीत्यर्थः । अथास्य लोक इत्यत्र अस्य यतेः पूर्वो यो लोकः स एवामृतत्वाय कल्पते । मोक्षवदत्रापि कुतश्चिद्भयरहितत्वादिति भावः ।
 </details>
 </details>
 

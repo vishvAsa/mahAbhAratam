@@ -55,6 +55,11 @@ title = "06 बन्धुरात्माऽऽत्मनस्तस्�
 
 6.6 A person whose mind is conered by himself in relation to sense-objects, has that mind as his friend. In the case of one whose mind is not conered in this way, his own mind, like an enemy, remains hostile. The meaning is that it acts, against his attainment of supreme beatitude. It has been stated by Bhagavan Parasara also: 'The mind of man is the cause both of his bondage and his release. Its addiction to sense objects is the cause of his bondage; its separation from sense objects is the means of one's release' (V. P., 6.7.28). The proper condition for the beginning of Yoga is now taught:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The mind is friend to him (ātma) who has himself conquered it. But to him who has not conquered mind, it assumes an inimical attitude.'
+</details>
 </details>
 
 </div>
@@ -160,11 +165,23 @@ under control, they oppose this concentration.\]
 बाह्यशत्रुरिवोच्छृङ्खलप्रवृत्त्या स्वस्य स्वेनानिष्टाचरणात्।
 </details>
 
+
 <details><summary>रामरायः - ६</summary>
 
 \[बन्धुरिति।\] येनात्मना आत्मैव जितः तस्यात्मनः स आत्मा बन्धुः, अनात्मनस्तु शत्रुत्वे आत्मैव शत्रुवद् वर्तेतेत्यन्वयः। जितेन्द्रियः आत्मैवात्मनो बन्धुः, अजितेन्द्रिय आत्मैवात्मनः शत्रुरिति पर्यवसन्नार्थः। किं लक्षणं यस्य स किंलक्षणः। तस्यात्मनः स आत्मेति। जितात्मन आत्मनः जितात्मा आत्मा इत्यर्थः। यो हि जितात्मा आत्मा स एव स्वस्य जितात्मनो बन्धुरिति यावत्। कथं स्वेनैवात्मना स्वयमात्मा जितो भवेदित्यत आत्मशब्दस्यार्थान्तरमाह— कार्यकरणसङ्घात इति। कार्यं देहः, करणानीन्द्रियाणि, तेषां सङ्घातः समूहः। इन्द्रियव्यापाराधीनत्वात् कायव्यापारस्य न कायजयस्य पृथग्वचनमित्यभिप्रेत्याह— जितेन्द्रिय इति। अत्रेन्द्रिय- शब्देन मनसोऽपि ग्रहणम् , वेदान्तमतैकदेशे मनसोऽपीन्द्रियत्वात्। अन्तरिन्द्रियमिति हि तस्य व्यवहारः। अनात्मनः अविद्यमा- \[नात्म\]न इति नार्थः, तस्यासम्भवात् , असङ्गतत्वाच्च, किन्तु अजितात्मनः इति। शाकपार्थिवादित्वाज्जितपदलोपः। अविद्यमान- पदस्यैवाजित इत्यर्थ इति वा, धातूनामनेकार्थत्वात्। ‘नञोऽस्त्यर्थाना’मिति विद्यमानपदलोपः। अस्वाधीनत्वाद् विरुद्ध आत्मा यस्य स अनात्मेति वा। नञो विरोधार्थकत्वात्। अजितेन्द्रियस्येत्यर्थः। आत्मैवेति। अजितेन्द्रियः स्वयमेवेत्यर्थः। शत्रुवद् वर्तनं नाम अपकारकरणमित्याह— यथेत्यादिना। अजितेन्द्रियस्यात्मापकारित्वं चात्मनः संसारसागरे पातनमेव। शत्रोरात्मापकारित्वं चात्मनो दुःखसागरे पातनम्। तस्मादजितेन्द्रियः सन् पुरुषो नात्मानमवसादयेत् शत्रुवत् , किन्तु जितेन्द्रियः सन्नात्मानमुद्धरेन्मित्रवदिति फलितार्थः॥ ६॥
 
 [[३२३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+To him who has conquered himself by himself, his own self is the friend of himself, but, to him who has not (conquered) himself, his own self stands in the place of an enemy like the (external) foe.
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+बन्धुरिति । तस्यात्मनः कार्यकारणसंघातानुग्राहकमनसः स्वव्यापारपराङ्मुख आत्मा ऽन्तःकरणमेव बन्धुः । बन्धुत्वमेव स्फोरयति-—येनेति । येनात्मना प्रत्यग्भावारूढेनान्तःकरणेनात्मैव कार्यकारणानुग्राहकमन एव जितः अतद्व्यापृतितो व्यावृत्य स्वभावे नियोजितः स्ववशीकृत इत्यर्थः । अनात्मनस्त्ववशीकृतमनसस्तु विषयाकारपरिणतान्तःकरणरूप आत्मैव प्रसिद्धशत्रुवत् शत्रुभावे वर्तेत वर्तते । वशीकृतमनसो निर्विक्षेपत्वेन समाधिसंभवात् तद्विपर्ययस्य तदसंभवाच्च बन्धुत्वादिकं संभवतीत्यर्थः ।  
+कथं पुनः संयतान्तःकरणस्य बन्धुरात्मेति उच्यते—
 </details>
 </details>
 
@@ -214,6 +231,22 @@ under control, they oppose this concentration.\]
 इत्यर्धं व्याचष्टे **तस्ये**ति। तस्याजितमनस्कस्य बन्धुरेवेत्येवार्थः।
 शत्रुवत्प्रसिद्धशत्रुरिव शत्रुत्वेऽपकारित्वे।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The mind is truly the friend of that soul by whom, (by means of reason), the mind is conquered; but in the case of him who has not subdued the mind the same mind is like any other enemy on the side of the enemy.
+
+The Lord is truly the friend of that soul by whom by means of self through devotion the Lord is won; but surely the Lord alone is like unto an enemy on the side of the enemy to him who has not won the Lord by means of devotion.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+" द्धरेतैव संसारात् जीवात्मानं परात्मना .  
+विष्णुर्बन्धुः सतां नित्यं परत्मा ह्यसतामरिः ..  
+तत्प्रसादजया भक्त्या जितो यस्य वशे त्विव .  
+वर्तते तस्य मित्रं स तदन्यस्य च शत्रुवत् .. " इति च .  
+परमात्मा समाहित इति वाक्यशेषात्१ .. ५ .. ६ ..
+</details>
 </details>
 
 </div>
@@ -229,6 +262,12 @@ under control, they oppose this concentration.\]
 <details><summary>शङ्करनारायणः</summary>
 
 6.5-6 Uddharet etc. Bandhuh etc. In this \[path\] there is no other means excepting the self i.e. nothing but one's mind. Indeed the subdued mind is a friend and it lifts up \[the Self\] from the highly dreadful cycle of birth and death. But the unsubdued one does the act of enmity as it throws \[the Self\] down in the horrible hell. The characteristic mark of the subdued-minded man is this :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना जितः ।  
+अजितात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत् ॥ ६ ॥
 </details>
 </details>
 
@@ -314,6 +353,16 @@ the self alone would abide in enmity like an enemy.
 वर्तेत would remain; आत्मा the Self; एव even; शत्रुवत् like an enemy.Commentary Coner the lower mind through the higher mind. The lower mind is your enemy. The higher mind is your friend. If you make friendship with the higher mind you can subdue the lower mind ite easily. The lower mind is filled with Rajas and Tamas (passion and darkness). The higher mind is filled with Sattva or purity.The Self is the friend of one who is selfcontrolled; and who has subjugated the lower mind and the senses. But the Self is an enemy of one who has no selfrestraint; and who has not subdued the lower mind and the senses.
 Just as an external enemy does harm to him; so also his own (lower) self
 (mind) does harm to him. The lower mind injures him severely. The highest Self or Atman is the primary Self. Mind also is self. This is the secondary self.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+To him who has conquered the self (body and senses) by his self, the self is his friend; for the uncontrolled man, however, the self alone is adverse like an enemy.
+</details>
+
+<details><summary>Telang</summary>
+
+To him who has subjugated his self by his self, his self is a friend; but to him who has not restrained his self, his own self behaves inimically, like an enemy.
 </details>
 </details>
 

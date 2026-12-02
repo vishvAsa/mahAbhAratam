@@ -30,6 +30,11 @@ title_full = "221 अग्निस्वरूप तप और भानु (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'The fire called Bharata was bound by severe rules of asceticism. Pushtimati is another name of his fire; for when he is satisfied he vouchsafes pushti (development) to all creatures, and for this reason he is called Bharata (or the Cherisher).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुभिर्नियमैर्युक्तो भरतो नाम पावकः।  
@@ -64,6 +69,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that other fire, by name Siva, is devoted to the worship of Sakti (the forces of the presiding deity of the forces of Nature), and because he always relieves the sufferings of all creatures afflicted with misery, he is called Siva (the giver of good).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निर्यश्च शिवो नाम शक्तिपूजापरश्च सः।  
@@ -88,6 +98,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on the acquisition of great ascetic wealth by Tapa, an intelligent son named Puranda was born to inherit the same. Another son named Ushma was also born. This fire is observed in the vapour of all matter. A third son Manu was born.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +137,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He officiated as Prajapati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊष्मा चैवोष्मणो जज्ञे सोऽग्निधूतस्य लक्ष्यते।  
@@ -153,6 +173,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmanas who are learned in the Vedas, then speak of the exploits of the fire Sambhu. And after that the bright Avasathya fire of great refulgence is spoken of by the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शम्भुमग्निमथ प्राहुर्ब्राह्मणा वेदपारगाः ।  
@@ -179,6 +204,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tapa thus created the five Urjaskara fires, all bright as gold. These all share the Soma drink in sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्जस्करान् हव्यवाहान् सुवर्णसदृशप्रभान् ।  
@@ -203,6 +233,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The great sun-god when fatigued (after his day's labours) is known as the Prasanta fire. He created the terrible Asuras and various other creatures of the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +265,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Angiras, too created the Prajapati Bhanu, the son of Tapa. He is also called Vrihadbhanu (the great Bhanu) by Brahmanas learned in the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +302,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhanu married Supraja, and Brihadbhanu the daughter of Surya (the sun-god). They gave birth to six sons;
+
+do thou hear of their progeny.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भानोर्भार्या सुप्रजा तु बृहद्भासा तु सूर्यजा।  
@@ -293,6 +340,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fire who gives strength to the weak is called Valada (or the giver of strength).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्बलानां तु भूतानामसून् यः सम्प्रयच्छति।  
@@ -318,6 +370,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is the first son of Bhanu, and that other fire who looks terrible when all the elements are in a tranquil state is called the Manjuman fire; he is the second son of Bhanu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +407,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the fire in whose honour oblations of clarified butter are enjoined to be made here at the Darsa and Paurnamasya sacrifices and who is known as Vishnu in this world, is (the third son of Bhanu) called Angiras, or Dhritiman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शे च पौर्णमासे च यस्येह हविरुच्यते।  
@@ -379,6 +441,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the fire to whom with Indra, the Agrayana oblation is enjoined to be made is called the Agrayana fire. He is the (fourth) son of Bhanu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रेण सहितं यस्य हविराग्रयणं स्मृतम्।  
@@ -403,6 +470,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The fifth son of Bhanu is Agraha who is the source of the oblations which are daily made for the performance of the Chaturmasya (four-monthly) rites. And Stuva is the sixth son of Bhanu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +501,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nisa was the name of another wife of that Manu who is known by the name of Bhanu. She gave birth to one daughter, the two Agnishomas, and also five other fire-gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निशा त्वजनयत् कन्यामग्नीषोमावुभौ तथा।  
@@ -453,6 +530,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The resplendent fire-god who is honoured with the first oblations in company with the presiding deity of the clouds is called Vaiswanara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +561,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that other fire who is called the lord of all the worlds is Viswapati, the second son of Manu. And the daughter of Manu is called Swistakrit, because by oblations unto her one acquires great merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +599,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though she was the daughter of Hiranyakasipu, she yet became his wife for her evil deeds. She is, however, one of the Prajapatis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कन्या सा रोहिणी नाम हिरण्यकशिपोः सुता ॥ १८ ॥  
@@ -542,6 +634,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that other fire which has its seats in the vital airs of all creatures and animates their bodies, is called Sannihita. It is the cause of our perceptions of sound and form.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +674,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That divine spirit whose course is marked with black and white stains, who is the supporter of fire, and who, though free from sin, is the accomplisher of desired karma, whom the wise regard as a great Rishi, is the fire Kapila, the propounder of the Yoga system called Sankhya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्लकृष्णगतिर्देवो यो बिभर्ति हुताशनम्।  
@@ -606,6 +708,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The fire through whom the elementary spirits always receive the offerings called Agra made by other creatures at the performance of all the peculiar rites in this world is called Agrani.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्रं यच्छन्ति भूतानां येन भूतानि नित्यदा।  
@@ -630,6 +737,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And these other bright fires famous in the world, were created for the rectification of the Agnihotra rites when marred by any defects.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -695,6 +807,13 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the fires interlap each other by the action of the wind, then the rectification must be made with the Ashtakapala rites in honour of the fire Suchi. And if the southern fire comes in contact with the two other fires, then rectification must be made by the performance of the Ashtakapala rites in honour of the fire Viti. If the fires in their place called Nivesa come in contact with the fire called Devagni, then the Ashtakapala rites must be performed in honour of the fire Suchi for rectification. And if the perpetual fire is touched by a woman in her monthly course, then for rectification the Ashtakapala rites must be performed in honour of the fire called Dasyuman.
+
+If at the time of the performance of this Agnihotra rites the death of any creature is spoken of, or if animals die, then rectification must be made with the performance of the Ashtakapala rites in honour of the Suraman fire. The Brahmana, who while suffering from a disease is unable to offer oblations to the sacred fire for three nights, must make amends for the same by performing the Ashtakapala rites in honour of the northern fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -782,6 +901,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who has performed the Darsa and the Paurnamasya rites must make the rectification with the performance of the Ashtakapala rites in honour of the Patikrit fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शं च पौर्णमासं च यस्य तिष्ठेत् प्रतिष्ठितम्।  
@@ -807,6 +931,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If the fire of a lying-in room comes in contact with the perpetual sacred fire, then rectification must be made with the performance of Ashtakapala rites in honour of the Agniman fire.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

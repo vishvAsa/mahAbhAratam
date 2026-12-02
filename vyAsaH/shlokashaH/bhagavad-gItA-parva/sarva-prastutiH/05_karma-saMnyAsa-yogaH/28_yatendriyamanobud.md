@@ -41,6 +41,11 @@ title = "28 यतेन्द्रियमनोबुद्धिर्म�
 5.27 - 5.28 'Shutting off all contact with outside objects,' i.e., stopping the outward functioning of the senses; seated with his trunk straightened in a posture fit for meditation (Yoga); 'fixing the gaze between the eye-brows,' i.e., at the root of the nose where the eye-brows meet; 'ealising inward and outward breaths,' i.e., making exhalatory and inhalatory breath move eally: making the senses, Manas and intellect no longer capable of anything except the vision of the self, conseently being free from 'desire, fear and wrath'; 'who is intent on release as his final goal,' i.e., having release as his only aim - the sage who is thus intent on the vision of the self 'is indeed liberated for ever,' i.e., he is almost a liberated person, as he would soon be in the ultimate stage of fruition. Sri Krsna now says that Karma Yoga, described above, which is facilitated by the performance of obligatory and occasional rites and which culminates in meditation
 (Yoga), is easy to practise:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Governing the senses, manas^2 and buddhi^2, whoso is thus exempt from desire, dread and ire, the muni^3, the sole moksha-desirer, is verily, ever the liberated.'
+</details>
 </details>
 
 </div>
@@ -238,6 +243,11 @@ one who has his mind thus concentrated; The answer this is beig stated:
 प्राणायामे ततश्च समौ निर्विकारौ निश्चलावित्यर्थः। इतरत्समीकरणं
 कुम्भकार्थमेवेति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The contemplatist who intent upon release has controlled his mind and reason and the other senses and who is always free from desire, fear and anger, is certainly the released one.
+</details>
 </details>
 
 </div>
@@ -253,6 +263,25 @@ one who has his mind thus concentrated; The answer this is beig stated:
 <details><summary>शङ्करनारायणः</summary>
 
 5.27-28 Sparsan etc.; Yatendriya-etc. Warding off outside, i.e., not accepting, the external contacts (objects); establishing all the sense-organs - indicated by 'sense of sight' - in the middle place in between the two wandering ones, i.e., the right and the left views in the form of desire and wrath viz., in that particular place which is free from both these; he would remain fixing in eipoise (or making neutral) both the forward (upward) and backward (downward) moving forces viz., the pious and impious acts, within the mental modification. Nasa 'that which acts crookedly'. This is mental modification, because it behaves crookedly i.e., ineally due to anger etc. The same is in the external plane. A man of Yoga of this type is just free, though he transacts all mundane business.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यतेन्द्रियमनोबुद्धिर्मुनिर्मोक्षपरायणः ।  
+विगतेच्छाभयक्रोधो यः सदा मुक्त एव सः ॥ २७ ॥
+
+यः एवंविधो मुनिः यतिः सन् मोक्षपरायणः मोक्षं परमेति  
+तत्प्राप्तिकामः, नतु मुक्तो हेयोपादेयवस्त्वालम्बनचित्ततया  
+रागद्वेषादिदोषावियोगात्; यस्य तु इच्छाभयक्रोधाः  
+पूर्वव्याख्याता दुर्वाराश्चित्तदोषाः सदा नित्यमेव  
+निसर्गनिर्दोषस्वात्ममात्रप्रतिष्ठत्वात् विशेषेण अपुनरावृत्तिलक्षणेन  
+गताः प्रध्वस्ताः, स तादृशः कर्मयोगी मुक्त एव यतोऽस्य आत्मनः  
+सामान्यसंविल्लक्षणा स्वभावशुद्धा शक्तिर्यदा मायावशात्  
+स्वरूपाविमर्शिनी सती नादेहाद्यहंप्रत्ययनिरुद्धा  
+हेयोपादेयवस्त्वनुसारिणी विषयित्वमनुभवति, तदा  
+रागादिदोषोपरक्तं चित्तमिति सैव उच्यते; यदा तु तैर्दोषैर्विद्यावशात्  
+वियुज्यते, तदा नित्यानन्तनिरुपमनैर्मल्यैकलक्षणं स्वरूपं  
+प्रतिपद्यमाना संविन्मात्ररूपैव अवशिष्यते । तदुक्तं
 </details>
 </details>
 
@@ -340,6 +369,13 @@ having liberation as his supreme goal, free from desire, fear and anger the sage
 controlled; मुनिः the sage; मोक्षपरायणः having liberation as his supreme goal; विगतेच्छाभयक्रोधः free from desire; fear and anger; यः who; सदा
 for ever; मुक्तः free; एव verily; सः he.Commentary If one is free from desire; fear and anger he enjoys perfect peace of mind. When the senses;
 the mind and the intellect are subjugated; the sage does constant contemplation and,attains for ever to the absolute freedom or Moksha.The mind becomes restless when the modifications of deisre; fear and anger arise in it. When one becomes desireless; the mind moves towards the Self spontaneously liberation or Moksha becomes his highest goal.Muni is one who does Manana or reflection and contemplation.
+</details>
+
+<details><summary>Telang</summary>
+
+The sage who excludes (from his mind)
+
+external objects, (concentrates) the visual power between the brows, and making the upward and downward life-breaths even, confines their movements within the nose, who restrains senses, mind, and understanding, whose highest goal is final emancipation, from whom desire, fear, and wrath have departed, is, indeed, for ever released (from birth and death).
 </details>
 </details>
 

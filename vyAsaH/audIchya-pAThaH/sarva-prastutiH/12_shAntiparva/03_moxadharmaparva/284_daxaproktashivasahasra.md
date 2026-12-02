@@ -29,6 +29,11 @@ title_full = "284 पार्वतीके रोष एवं खेदक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–3)</summary>
+
+"Janamejaya said, 'How O Brahmana, was the Horse-sacrifice of the Prajapati Daksha, the son of Prachetas, destroyed during the age of Vaivaswata Manu?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राचेतसस्य दक्षस्य कथं वैवस्वतेऽन्तरे।  
@@ -98,6 +103,13 @@ _वैशम्पायनजीने कहा—_ प्राचीन क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Understanding that the goddess Uma had become filled with rage and grief, the puissant Mahadeva, who is the soul of all things, gave way to wrath. How, again, through his grace, was Daksha enable to reunite the divided limbs of that Sacrifice? I desire to know all this. Tell me all this, O Brahmana, truly as it occurred.'
+
+"Vaisampayana said, 'In days of yore Daksha made arrangements for performing a Sacrifice on the breast of Himavat in that sacred region inhabited by Rishis and Siddhas where the Ganges issues out of the mountains. Overgrown with trees and creepers of diverse kinds that spot abounded with Gandharvas and Apsaras. Surrounded by crowds of Rishis, Daksha, that foremost of virtuous men, that progenitor of creatures, was waited upon by the denizens of the earth, the firmament, and the heavens, with their hands joined together in reverence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वाप्सरसाकीर्णे नानाद्रुमलतावृते ।  
@@ -120,6 +132,11 @@ _वैशम्पायनजीने कहा—_ प्राचीन क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 6–7)</summary>
+
+The gods, the Danavas, the Gandharvas, the Pisachas, the Snakes, the Rakshasas, the two Gandharvas named Haha and Huhu, Tumvuru and Narada, Viswavasu, Viswasena, the Gandharvas and the Apsaras, the Adityas, the Vasus, the Rudras, the Sadhyas, the Maruts, all came there with Indra for sharing in the Sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +191,11 @@ _वैशम्पायनजीने कहा—_ प्राचीन क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The drinkers of Soma, the drinkers of smoke, the drinkers of Ajya, the Rishis, and the Pitris came there with the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊष्मपाः सोमपाश्चैव धूमपा आज्यपास्तथा ॥ ८ ॥  
@@ -199,6 +221,11 @@ _वैशम्पायनजीने कहा—_ प्राचीन क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These, and many other living creatures belonging to the four orders, viz., viviparous and oviparous and filth-born and vegetable, were invited to that Sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +253,11 @@ _वैशम्पायनजीने कहा—_ प्राचीन क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods also, with their spouses, respectfully invited thereto, came on their celestial cars and seated thereon shone like blazing fires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहूता मन्त्रिताः सर्वे देवाश्च सह पत्निभिः ॥ १० ॥  
@@ -252,6 +284,11 @@ _वैशम्पायनजीने कहा—_ प्राचीन क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding them, the Rishi Dadhichi became filled with grief and wrath, and said, 'This is neither a Sacrifice nor a meritorious rite of religion, since Rudra is not adored in it. Ye are certainly exposing yourselves to death and chains. Alas, how untoward is the course of time. Stupefied by error you do not behold that destruction awaits you. A terrible calamity stands at your door in course of this great Sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +319,11 @@ _वैशम्पायनजीने कहा—_ प्राचीन क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ye are blind to it!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंनु मोहान्न पश्यन्ति विनाशं पर्युपस्थितम्।  
@@ -304,6 +346,11 @@ _वैशम्पायनजीने कहा—_ प्राचीन क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words, that great Yogin saw into the future with eyes of (Yoga) contemplation. He beheld Mahadeva, and his divine spouse, viz., that giver of excellent boons (seated on the summit of Kailasa) with the highsouled Narada sitting beside the goddess. Conversant with Yoga, Dadhichi became highly gratified, having ascertained what was about to happen. All the deities and others that had come there were of one mind with reference to the omission to invite the Lord of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +383,11 @@ _वैशम्पायनजीने कहा—_ प्राचीन क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 16–18)</summary>
+
+Dadhichi alone, desirous of leaving that spot, then said, 'By worshipping one who should not be worshipped, and by refusing to worship him who should be worshipped, a man incurs the sin of homicide for ever.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +438,11 @@ _वैशम्पायनजीने कहा—_ प्राचीन क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have never before spoken an untruth, and an untruth I shall never speak. Here in the midst of the gods and the Rishis I say the truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगतं पशुभर्तारं स्रष्टारं जगतः पतिम्।  
@@ -417,6 +474,15 @@ _वैशम्पायनजीने कहा—_ प्राचीन क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Protector of all creatures, the Creator of the universe, the Lord of all, the Puissant master, the taker of sacrificial offerings, will soon come to this Sacrifice and you all shall see him.'
+
+"Daksha said, 'We have many Rudras armed with lances and bearing matted locks on their heads. They are eleven in number. I know them all, but I do not know who this (new Rudra) Maheswara is.'
+
+"Dadhichi said, 'This seems to be the counsel of all that are here, viz., that Maheswara should not be invited. As, however, I do not behold any god that can be said to be superior to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्ति नो बहवो रुद्राः शूलहस्ताः कपर्दिनः।  
@@ -442,6 +508,11 @@ _दक्षने कहा—_ हाथोंमें शूल और म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am sure that this proposed Sacrifice of Daksha will certainly be overtaken by destruction.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +549,11 @@ _दधीचि बोले—_ मैं जानता हूँ, आप �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 22–23)</summary>
+
+"Daksha said, 'Here, in this vessel of gold, intended for the Lord of all Sacrifices, is the sacrificial offering sanctified by mantras and (rites) according to the ordinance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +608,11 @@ _दक्षने कहा—_ महर्षे! देखो, विधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I intend to make this offering unto Vishnu who is beyond compare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवाणां भगवान् स पत्नीं  
@@ -556,6 +637,11 @@ _दक्षने कहा—_ महर्षे! देखो, विधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is puissant and the Master of all, and unto Him should sacrifices be performed.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं विजानामि विशालनेत्रे  
@@ -579,6 +665,15 @@ _दक्षने कहा—_ महर्षे! देखो, विधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 26–42)</summary>
+
+'Meanwhile,' continued Vaisampayana, 'the goddess Uma, sitting with her lord, said these words.'
+
+"Uma said, 'What are those gifts, what those vows, and what are those penances, that I should make or undergo by means of which my illustrious husband may be able to obtain a half or a third share of the offerings in sacrifices. Unto his wife who was agitated with grief and who repeated these words the illustrious Mahadeva said with a joyous countenance, 'Thou dost not know me, O goddess! Thou knowest not, O thou of delicate limbs and low belly, what words are proper to be addressed to the Lord of Sacrifices. O lady of large eyes, I know that it is only the sinful, who are bereft of contemplation, that do not understand me. It is through thy power of illusion that the deities with Indra at their head and the three worlds all become stupefied. It is to me that the chanters utter their praises in Sacrifices. It is to me that the Saman-singers sing their Rathantaras. It is to me that Brahmanas conversant with the Vedas perform their Sacrifices. And it is to me that the Adhvaryus dedicate the shares of sacrificial offerings.' [^g12_12_284_7_n1]
+
+[^g12_12_284_7_n1]: i.e., Thou, however, art not so; therefore, it is a matter of surprise that thou shouldst not yet know me. The sense is not at all difficult, but K.P. Singha skips over it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -932,6 +1027,13 @@ _श्रीभगवान् शिव बोले—_ देवेश्व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g12_12_284_7_n2]
+
+[^g12_12_284_7_n2]: Both the vernacular translators have erred in rendering this line. What Mahadeva says to Uma is, how is it that you have thus been stupefied? It is thou that stupefiest others! To see thee stupefied has created surprise in me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशीर्यमाणा दूश्यन्ते तारा इव नभस्तले।  
@@ -957,6 +1059,11 @@ _श्रीभगवान् शिव बोले—_ देवेश्व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 44–45)</summary>
+
+"The goddess said, 'Persons of even ordinary abilities applaud themselves and indulge in the presence of their spouses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1010,6 +1117,11 @@ _श्रीभगवान् शिव बोले—_ देवेश्व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 46–47)</summary>
+
+There is no doubt in this.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पानकानि च दिव्यानि लेह्यचोष्याणि यानि च।  
@@ -1050,6 +1162,11 @@ _श्रीभगवान् शिव बोले—_ देवेश्व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 48–49)</summary>
+
+"The holy one said, 'O Queen of all the gods, I do not certainly applaud my ownself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1103,6 +1220,11 @@ _श्रीभगवान् शिव बोले—_ देवेश्व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 50–51)</summary>
+
+Behold now, O lady of slender waist, what I do.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1162,6 +1284,11 @@ _वीरभद्रने कहा—_ ब्रह्मन्! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold the Being that I will create, O thou of the fairest complexion, for (destroying) this Sacrifice (that has displeased thee), O my beautiful spouse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रष्टुं वा नैव विप्रेन्द्रान् नैव कौतूहलेन वा ॥ ५२ ॥  
@@ -1188,6 +1315,11 @@ _वीरभद्रने कहा—_ ब्रह्मन्! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Having said these words unto his spouse Uma who was dearer to him than his own life, the puissant Mahadeva created from his mouth a terrible Being whose very sight could make one's hair stand on its end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1218,6 +1350,11 @@ _वीरभद्रने कहा—_ ब्रह्मन्! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The blazing flames that emanated from his body rendered him exceedingly awful to behold. His arms were many in number and in each was a weapon that struck the beholder with fear. That Being, thus created, stood before the great god, with joined hands, and said, 'What commands shall I have to accomplish?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरणं गच्छ विप्रेन्द्र देवदेवमुमापतिम्।  
@@ -1237,6 +1374,11 @@ _वीरभद्रने कहा—_ ब्रह्मन्! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 56–59)</summary>
+
+Maheswara answered him, saying, 'Go and destroy the Sacrifice of Daksha.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1396,6 +1538,11 @@ _वीरभद्रने कहा—_ ब्रह्मन्! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 60–67)</summary>
+
+Thus ordered, that Being of leonine prowess who had issued from the mouth of Mahadeva, desired to destroy the Sacrifice of Daksha, without putting forth all his energy and without the assistance of any one else, for dispelling the wrath of Uma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्राविते च मखाध्याये देवानां गुरुणा ततः ॥ ६० ॥  
@@ -1519,6 +1666,13 @@ _युधिष्ठिरने पूछा—_ तात! निष्प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Urged by her wrath, the spouse of Maheswara, herself assuming a dreadful form that is known by the name Mahakali, proceeded in the company of that Being who had issued from Mahadeva's mouth, for witnessing with her own eyes the act of destruction which was her own (for it was she who had impelled her lord to accomplish it for her sake). That mighty Being then set out, having obtained the permission of Mahadeva and having bowed his head unto him. In energy, strength, and form, he resembled Maheswara himself who had created him. Indeed, he was the living embodiment of (Mahadeva's) wrath.
+
+Of immeasurable might and energy, and of immeasurable courage and prowess, he came to be called by the name of Virabhadra--that dispeller of the goddess's wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयतां देवदेवस्य नामान्यद्भुतकर्मणः ।  
@@ -1539,6 +1693,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then created from the pores of his body a large number of spirit chiefs known by the name of Raumyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमस्ते देवदेवेश देवारिबलसूदन ।  
@@ -1558,6 +1717,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 70–71)</summary>
+
+Those fierce bands of spirits, endued with terrible energy and prowess and resembling Rudra himself on that account, rushed with the force of thunder to that place where Daksha was making preparations for his sacrifice, impelled by the desire of destroying it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1607,6 +1771,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 72–76)</summary>
+
+Possessed of dreadful and gigantic forms, they numbered by hundreds and thousands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1703,6 +1872,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They filled the sky with their confused cries and shrieks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमो भवाय शर्वाय रुद्राय वरदाय च।  
@@ -1722,6 +1896,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 78–95)</summary>
+
+That noise filled the denizens of heaven with fear. The very mountains were riven and the earth trembled. Whirl winds began to blow. The Ocean rose in a surge. The fires that were kindled refused to blaze up. The Sun became dimmed. The planets, the stars, and constellations, and the moon, no longer shone. The Rishis, the gods, and human beings, looked pale.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2089,6 +2268,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A universal darkness spread over earth and sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अघोरघोररूपाय घोरघोरतराय च ।  
@@ -2108,6 +2292,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 97–105)</summary>
+
+The insulted Rudras began to set fire to everything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2295,6 +2484,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 106–109)</summary>
+
+Some amongst them of terrible form began to smite and strike.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तरङ्गाङ्कितकेशाय मुञ्जकेशाय वै नमः।  
@@ -2375,6 +2569,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 110–111)</summary>
+
+Some tore up the sacrificial stakes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमो रथ्यविरथ्याय चतुष्पथरथाय च।  
@@ -2414,6 +2613,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 112–113)</summary>
+
+Some began to grind and others to crush.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2455,6 +2659,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 114–115)</summary>
+
+Endued with the speed of wind or thought, some began to rush close and far.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2505,6 +2714,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some began to break the sacrificial vessels and the celestial ornaments.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमन्नमन्नभोक्ता च अन्नदोऽन्नभुगेव च।  
@@ -2530,6 +2744,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 117–119)</summary>
+
+The scattered fragments strewed the ground like stars bespangling the firmament.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2597,6 +2816,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Heaps of excellent viands, of bottles of drink, and of eatables there were that looked like mountains.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हायिहायिहुवाहायिहावुहायि तथाऽसकृत् ।  
@@ -2616,6 +2840,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 121–129)</summary>
+
+Rivers of milk ran on every side, with clarified butter and Payasa for their mire, creamy curds for their water, and crystalised sugar for their sands.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2788,6 +3017,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 130–131)</summary>
+
+Those rivers contained all the six tastes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदिश्चान्तश्च देवानां गायत्र्योंकार एव च।  
@@ -2828,6 +3062,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 132–133)</summary>
+
+There were lakes of treacle that looked very beautiful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2872,6 +3111,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 134–137)</summary>
+
+Meat of diverse kinds, of the best quality, and other eatables of various sorts, and many excellent varieties of drink, and several other kinds of food that might be licked and sucked, began to be eaten by that army of spirits with diverse mouths.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2922,6 +3166,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 138–140)</summary>
+
+And they began to cast off and scatter those varieties of food in all directions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2983,6 +3232,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 141–142)</summary>
+
+In consequence of Rudra's wrath, every one of those gigantic Beings looked like the all-destructive Yuga-fire. Agitating the celestial troops they caused them to tremble with fear and fly away in all directions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्युगश्चतुर्वेदश्चातुर्होत्रप्रवर्तकः ।  
@@ -3023,6 +3277,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those fierce spirits sported with one another, and seizing the celestial damsels shoved and hurled them on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिल्पिकः शिल्पिनां श्रेष्ठः सर्वशिल्पप्रवर्तकः।  
@@ -3042,6 +3301,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 144–147)</summary>
+
+Of fierce deeds, those Beings, impelled by Rudra's wrath, very soon burnt that Sacrifice although it was protected with great care by all the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3120,6 +3384,13 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 148–156)</summary>
+
+Loud were the roars they uttered which struck every living creature with dread. Having torn off the head of Sacrifice they indulged in glee and shouts. Then the gods headed by Brahman, and that progenitor of creatures, viz., Daksha, joining their hands in reverence, addressed that mighty Being, saying, 'Tell us, who thou art.'
+
+"Virabhadra said, 'I am neither Rudra nor his spouse, the goddess Uma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3245,6 +3516,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 157–161)</summary>
+
+Nor have I come here for partaking of the fare (provided in this Sacrifice).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यरेताः पुरुषस्त्वमेव  
@@ -3338,6 +3614,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 162–163)</summary>
+
+Knowing the fact of Uma's wrath, the puissant Lord who is the soul of all creatures has given way to wrath.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्ष मां रक्षणीयोऽहं तवानघ नमोऽस्तु ते।  
@@ -3377,6 +3658,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 164–178)</summary>
+
+I have not come here for seeing these foremost of Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3642,6 +3928,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 179–180)</summary>
+
+I have not come here urged by curiosity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा मायया देव सूक्ष्मया तव मोहितः।  
@@ -3687,6 +3978,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 181–187)</summary>
+
+Know that I have come here for destroying this Sacrifice of yours.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3833,6 +4129,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am known by the name of Virabhadra and I have sprung from the wrath of Rudra. This lady (who is my companion), and who is called Bhadrakali, hath sprung from the wrath of the goddess. We have both been despatched by that god of gods, and we have accordingly come here. O foremost of Brahmanas, seek the protection of that Lord of the deities, the spouse of Uma. It is preferable to incur even the wrath of that foremost of gods than to obtain boons from any other Deity.' Hearing the words of Virabhadra, Daksha, that foremost of all righteous persons, bowed down unto Maheswara and sought to gratify him by uttering the following hymn, 'I throw myself at the feet of the effulgent Isana, who is Eternal, Immutable, and Indestructible; who is the foremost of all gods, who is endued with high soul, who is the Lord of all the universe.' [Here follow five and half slokas which appear to be interpolations].
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपूर्वं सर्वतोभद्रं सर्वतोमुखमव्ययम् ।  
@@ -3869,6 +4170,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His praises having thus been hymned, the great god, Mahadeva, suspending both Prana and Apana (the two foremost of the five life-breaths) by shutting his mouth properly, and casting (benignant) glances on every side, showed himself there. Possessed of many eyes, that vanquisher of all foes, that Lord of even the gods of all gods, suddenly arose from within the pit in which was kept the sacrificial fire. Possessed of the effulgence of a thousand Suns, and looking like another Samvartaka, the great god smiled gently (at Daksha) and addressing him, said, 'What, O Brahmana, shall I do for you?' At this juncture, the preceptor of all the deities adored Mahadeva with the Vedic verses contained in the Moksha sections. Then that progenitor of all creatures, viz., Daksha, joining his hands in reverence, filled with dread and fear, exceedingly agitated, and with face and eyes bathed in tears, addressed the great god in the following words.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महादेवः सपत्नीकः सहानुगः।  
@@ -3888,6 +4194,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 192–194)</summary>
+
+"Daksha said, 'If the great god has been gratified with me,--'if indeed, I have become an object of favour with him,--if I have deserved his kindness,--if the great Lord of all creatures is disposed to grant me boons,--then let all these articles of mine that have been burnt, eaten, drunk, swallowed, destroyed, broken, and polluted,--let all these articles, collected in course of these articles be of use to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3954,6 +4265,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 195–200)</summary>
+
+Even this is the boon I crave.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4090,6 +4406,13 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto him the many long years, and with great care and effort, go not for nothing. Let illustrious Hara, the tearer of Bhaga's eyes, said, 'Let it be as thou sayest!' Even these were the words of that illustrious progenitor of all creatures, that god of three eyes, that protector of righteousness. Having obtained that boon from Bhava, Daksha knelt down to him and adored that deity having the bull for his mark, by uttering his thousand and eight names.' [^g12_12_284_12_n1]
+
+[^g12_12_284_12_n1]: Mahadeva is called Virupaksha in consequence of his three eyes, the third eye making his features dreadful to behold. He is also called Tryaksha for his possession of three eyes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

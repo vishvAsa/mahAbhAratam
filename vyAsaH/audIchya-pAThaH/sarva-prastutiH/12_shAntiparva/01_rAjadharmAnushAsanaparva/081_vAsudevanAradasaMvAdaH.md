@@ -29,6 +29,11 @@ title_full = "081 कुटुम्बीजनोंमें दलबंद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'If one does not succeed in winning over one's kinsmen and relatives (by this course), they that are intended for becoming friends become foes. How should one, then, conduct one's self so that the hearts of both friends and foes may be won?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमग्राह्यके तस्मिन् ज्ञातिसम्बन्धिमण्डले ।  
@@ -59,6 +64,11 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old history of a discourse between Vasudeva and the celestial sage Narada. On a certain occasion Vasudeva said, 'Neither an illiterate and foolish friend, nor a learned friend of fickle soul, deserves, O Narada, to know one's secret counsels. Relying on thy friendship for me, I shall say something to thee, O sage! O thou that canst go to heaven at thy pleasure, one should speak to another if one be convinced of the intelligence of that other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -83,6 +93,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I never behave with slavish obsequiousness towards my kinsmen by flattering speeches about their prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +146,11 @@ _एक समय भगवान् श्रीकृष्णने कहा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I give them half of what I have, and forgive their evil speeches.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दास्यमैश्वर्यवादेन ज्ञातीनां न करोम्यहम्।  
@@ -155,6 +175,11 @@ _एक समय भगवान् श्रीकृष्णने कहा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As a fire-stick is grinded by a person desirous of obtaining fire, even so my heart is ground by my kinsmen with their cruel speeches. Indeed, O celestial Rishi, those cruel speeches burn my heart every day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +206,11 @@ _एक समय भगवान् श्रीकृष्णने कहा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Might resides in Sankarshana; mildness in Gada; and as regards Pradyumna, he surpasses even myself in beauty of person.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलं संकर्षणे नित्यं सौकुमार्यं पुनर्गदे।  
@@ -205,6 +235,11 @@ _एक समय भगवान् श्रीकृष्णने कहा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Although I have all these on my side) yet I am helpless, O Narada! Many others among the Andhakas and the Vrishnis are possessed of great prosperity and might, and during courage and constant perseverance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +285,11 @@ _एक समय भगवान् श्रीकृष्णने कहा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He on whose side they do not range themselves meets with destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +347,11 @@ _एक समय भगवान् श्रीकृष्णने कहा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, on the other hand, on whose side they do range themselves, achieves everything.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममैवं क्लिश्यमानस्य नारदोभयतः सदा।  
@@ -361,6 +406,11 @@ _नारदजीने कहा—_ वृष्णिनन्दन श्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dissuaded (in turns) by both (viz., Ahuka and Akrura,) I do not side either of them. What can be more painful for a person than to have both Ahuka and Akrura on his side? What, again, can be more painful for one than not to have both of them on his side?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेयमाभ्यन्तरा तुभ्यमापत् कृच्छ्रा स्वकर्मजा।  
@@ -386,6 +436,11 @@ _नारदजीने कहा—_ वृष्णिनन्दन श्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am like the mother of two brothers gambling against each other, invoking victory to both.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थहेतोर्हि कामाद् वा वाचा बीभत्सयापि वा।  
@@ -410,6 +465,15 @@ _नारदजीने कहा—_ वृष्णिनन्दन श्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am thus, O Narada, afflicted by both. It behoveth thee to tell me that which is for the good of both myself and my kinsmen.' [^g12_12_81_2_n1]
+
+[^g12_12_81_2_n1]: The fact is that Ahuka and Akrura were bitterly opposed to each other. Both of them, however, loved Krishna. Ahuka always advised Krishna to shun Akrura, and Akrura always advised him to shun Ahuka. Krishna valued the friendship of both and could ill dispense with either. What he says here is that to have them both is painful and yet not to have them both is equally painful.
+
+"Narada said, 'Calamities, O Krishna, are of two kinds, viz., external and internal. They arise, O thou of Vrishni's race, from one's own acts or from the acts of others. The calamity that has now overtaken thee is an internal one and is born of thy own acts. Valadeva and others of the Bhoja race are partisans of Akrura, and have taken up his side either for the sake of wealth, or mere caprice, or moved by words or by hate.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +506,11 @@ _नारदजीने कहा—_ वृष्णिनन्दन श्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards thyself, thou hast given away wealth obtained by thee to another. Though possessed of men who should be your friends, thou hast, however, by thy own act, brought calamity over thy head. Thou canst not take back that wealth, even as one cannot swallow again the food that he has vomited himself. The kingdom cannot be taken back from Babhu and Ugrasena (unto whom it has been given). Thyself, O Krishna, cannot, in particular, take it back (from them) from fear of producing intestine dissensions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभ्रूग्रसेनयो राज्यं नाप्तुं शक्यं कथंचन।  
@@ -466,6 +535,13 @@ _नारदजीने कहा—_ वृष्णिनन्दन श्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Supposing the endeavour succeeds, it will do so after much trouble and after the accomplishment of the most difficult feats. A great slaughter and a great loss of wealth will ensue, perhaps, even total destruction. Use then a weapon that is not made of steel, that is very mild and yet capable of piercing all hearts. Sharpening and resharpening that weapon correct the tongues of thy kinsmen.'
+
+"Vasudeva said, 'What is that weapon, O sage, which is not made of steel, which is mild, which still pierces all hearts, and which I must use for correcting the tongues of my kinsmen?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -576,6 +652,11 @@ _नारदजीने कहा—_ श्रीकृष्ण! अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'The giving of food to the best of thy power, forgiveness, sincerity, mildness, and honour to whom honour is due, these constitute a weapon that is not made of steel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातीनां वक्तुकामानां कटुकानि लघूनि च।  
@@ -652,6 +733,11 @@ _नारदजीने कहा—_ श्रीकृष्ण! अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With soft words alone turn away the anger of kinsmen about the utter cruel speeches, and mollify their hearts and minds and slanderous tongues. None who is not a great man with cleansed soul and possessed of accomplishments and friends can bear a heavy burthen. Take up this great weight (of governing the Vrishnis) and bear it on thy shoulders. All oxen can bear heavy burthens on a level road. The stronger ones only among them can bear such burthens on a difficult road. From disunion destruction will spring and overtake all the Bhojas and the Vrishnis. Thou, O Kesava, art the foremost one among them. Do thou act in such a manner that the Bhojas and the Vrishnis may not meet with destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भेदाद् विनाशः संघानां संघमुख्योऽसि केशव।  
@@ -692,6 +778,11 @@ _नारदजीने कहा—_ श्रीकृष्ण! अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nothing but intelligence and forgiveness, restraint of the senses, and liberality are present in a person of wisdom. Advancing one's own race is always praiseworthy and glorious and conducive to long life. Do thou, O Krishna, act in such a way that destruction may not overtake thy kinsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्यं यशस्यमायुष्यं स्वपक्षोद्भावनं सदा।  
@@ -711,6 +802,11 @@ _नारदजीने कहा—_ श्रीकृष्ण! अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is nothing unknown to thee in respect of policy and the art of war, O Lord!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -732,6 +828,11 @@ _नारदजीने कहा—_ श्रीकृष्ण! अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Yadavas, the Kukuras, the Bhojas, the Andhakas, and the Vrishnis, are all dependent on thee even as all the worlds and all the regents of those worlds, O mighty-armed one! The Rishis, O Madhava, always pray for thy advancement. Thou art the lord of all creatures. Thou knowest the past, the present, and the future. Thou art the foremost one among all the Yadavas. Relying on thee, they expect to live in happiness.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

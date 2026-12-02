@@ -51,6 +51,13 @@ title = "02 अधश्चोर्ध्वम्"
 
 15.2 The 'secondary roots' of this tree having the main roots in the world of Brahman and its crest in men ramify below in the world of men. They bind them according to their Karma. The meaning is that the effects of acts causing bondag become roots in the world of men. For, the effect of actions done in the human state brings about the further condition of men, beasts etc., down below, and of divinities etc., up above.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+1½. 'Below as well as above, do its branches spread nourished by the Guṇasfootnote{Or qualities or properties of matter, Satvam &c., (note 1, p: 67.)}; its sprouts (are) the sense objects.'
+
+'Below, in the world of men, do stretch its karma-bound rootlets'.
+</details>
 </details>
 
 </div>
@@ -178,6 +185,7 @@ succeed the rise of those (attraction, repulsion, etc.).
 कर्मानुबन्धीनि। मनुष्याणां हि कर्माधिकारः प्रसिद्धः।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 अध इति। [^१_७७५]अपरेति छेदः। पूर्वोक्तादन्येत्यर्थः। गुणप्रवृद्धा विषयप्रवालाश्च तस्य शाखाः अधश्चोर्ध्वं च प्रसृताः भवन्ति। कर्मानुबन्धीनि तस्य मूलान्यधश्च मनुष्यलोकेऽनुसन्ततानि भवन्ति। अधःशब्दार्थमाह— मनुष्यादीति। मनुष्यो मानवदेहः आदिर्यस्य तन्मनुष्यादि। यावत्स्थावरं स्थावरान्तमित्यर्थः। मनुष्यपशुपक्षिसरीसृपक्रिमिकीटमत्स्यकच्छपतरुगुल्मलतादिकमिह दृश्यमानं भुवि सर्वं चराचरजन्तुजातमधःशब्दार्थः। ‘मनुष्यादिभ्य’ इति पाठे मनुष्यादिभ्य आरभ्येति शेषः। आदिपदात् पश्वादिग्रहणम्। ऊर्ध्वशब्दा- र्थमाह— अत इति। मनुष्यलोकादित्यर्थः। ऊर्ध्वं वर्तमाना गरुडगन्धर्वयक्षरक्षःपितृमातृगणसिद्धसाध्यचारणदेवदानवादयश्चतुर्मुखेन सह सर्वेऽपि प्राणिन ऊर्ध्वशब्दार्थः। इदमेवाह— यावदिति। ब्रह्मणो हिरण्यगर्भस्य। धाम लोकः। तत्र वर्तमानसनकादिसर्वप्राणि- सङ्ग्रहाय धामशब्दग्रहणम्। एतदन्तमिति। चतुर्मुखान्तमित्यर्थः। चतुर्मुखजन्मनोऽपि ज्ञानकर्मफलत्वादिति भावः। 
@@ -201,6 +209,23 @@ succeed the rise of those (attraction, repulsion, etc.).
 [[७७६]]
 
 रामानुजस्तु - अधःशाखमिति पूर्वश्लोकपदस्य यमर्थमाह ‘मनुष्यपश्वादयः शाखाः’ इति, तमेवार्थमत्राप्याहेति पुनरुक्ति- स्तन्मते। न च शङ्करमते पूर्वापरविरोधः, संसारवृक्षस्य महदादयः शाखाः इति पूर्वमुक्त्वा, मनुष्यादयः शाखाः इत्यधुनोक्तत्वादिति वाच्यम् ; महदादयस्तत्सङ्घातात्मकमनुष्यादयश्चास्य शाखाः इत्यदोषात्॥२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Below and above are its branches spread, nourished by the guṇas, sense-objects its buds; and below in the world of man stretch forth the roots ending in action.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अध इति । तस्योक्तलक्षणस्य संसारवृक्षस्य शाखा उपशाखास्थानीयाः पापपुण्यकर्मफलभूता देहाः अधश्चोर्ध्वं प्रसृताः । मनुष्यादिस्थावरान्तमधःशब्दार्थः । मनुष्यान्व्याप्य ब्रह्मलोकपर्यन्तमूर्ध्वशब्दार्थः । अधः स्थावरपर्यन्तमूर्ध्वं च ब्रह्मलोकपर्यन्तमपि प्रसृताः । सर्वतो व्याप्ता इत्यर्थः । वाक्यस्यास्यायमभिप्रायः-क्षणिकस्यास्य देहस्य ध्वंसे सति पुरुषस्य मुक्तिः स्वयमेव सेत्स्यति किं पुंप्रयत्नेनेति न मन्तव्यम् । संचितकर्माणि पुण्यपापलक्षणान्यनन्तानि विचित्राणि विचित्रफलकानि च यानि तान्येव ऽनाभुक्तं क्षीयते कर्मऽ इति न्यायेनास्मिन् देहे नष्टेऽपि स्थावरादिब्रह्मलोकपर्यन्तं तत्र तत्र पुरुषस्य शरीराणि संभावयन्ति । ततः पुंप्रयत्नं विना न मुक्तिः स्वतः सिध्यतीति । ननु तत्कर्मफलानुभवान्ते देहाः स्वयमेव क्षीयन्ते ततः स्वयमेव मुक्तिः स्यादेवेत्याशङ्कायां । न । पुनःपुनः क्रियमाणकर्मभिर्वर्धन्त इति सूचयितुमाह-गुणप्रवृद्धा इति । गुणैः सत्त्वादिगुणविकारैः कामक्रोधलोभादिभिस्तत्कारणकैः पापपुण्यादिभिश्च प्रवृद्धाः प्रकर्षेण वृद्धिं प्राप्ताश्च भवन्ति । कामादिभिः कर्मादिभिश्चोपर्यपरि प्रवर्धन्त इत्यर्थः । उपर्युपरि प्रवृद्धेः कारणमाहविषयप्रवाला इति । विषयाः शब्दादयो भोग्यपदार्थाः प्रवाला अङ्कुराः शाखाभ्य इव येभ्यः संभवन्ति ते विषयप्रवाला भवन्ति । शाखाः प्रवालानिव देहास्तत्र तत्र शब्दस्पर्शरूपरसादिभोग्यानिन्द्रियसंनिकर्षद्वारा संभावयन्तस्तेषु रागं द्वेषं कामं क्रोधं लोभं च समुद्भाव्य पुनःपुनः कर्माणि कारयन्तीत्यभिप्रायः । कामादीनां कर्मणां च सिद्धेः कारणमाह-अधश्चेति । कर्मानुबन्धीनि यानि काम्यनित्यनैमित्तिकप्रतिषिद्धानि नानाविधशरीरारम्भकाणि तान्येव कर्माण्यनुबध्नन्ति स्वोत्पत्तेरनन्तरमेव कारयन्तीति कर्मानुबन्धीनि कामकर्मसमुत्पत्तेः कारणानि मूलानि पूर्वस्मादवान्तराणि संसारकारणानि विषयवासनाः कर्मवासना इति यावत् । अधोघश्च शरीरेषु चकारादूर्ध्वशरीरेषु लिङ्गाख्येष्वनुसंततानि प्राणिकर्मानुरूपेण सर्वतो व्याप्तानि भवन्ति । मनुष्यलोके प्राणिवर्गे सर्वत्र विषयेषु कामान् जनयन्त्यः कर्माणि कारयन्त्यो भोगवासनालिङ्गेषु सातत्येन तिष्ठन्ति, ततो वासनाः कामान् जनयन्ति, कामाः कर्माण्युच्चावचानि कारयन्ति, कर्माणि सर्वतः पुनःपुनः शरीराण्युत्पादयन्ति, एवं वासनाभिः कामादिभिः पुण्यपापादिकर्मभिश्च सर्वतः शरीरपरम्पराभिवर्धते न क्वचिदपि क्षीयते । ततः संसारवृक्षारूढानां विषयसुखाशापाशबद्धानां जननमरणदुःखप्रवाहपातं विना न कथंचित् न क्वचिन्न कदाचिदपि मोक्षः सिध्यतीत्यर्थः । एतेन कर्मोपासनाफलेषु स्वर्गसत्यलोकवैकुण्ठादिषु तत्सुखेषु चानित्यत्वबुद्ध्या असत्यत्वबुद्ध्या च मुमुक्षोर्वैराग्यसिद्धये मायोपहितब्रह्मणः सकाशादुत्पन्नस्य संसारवृक्षस्य स्कन्धशाखोपशाखात्वेन वर्णितानां महदादिमायाकार्योपाधिकानां हिरण्यगर्भविराडादीनां गुणत्रयोपाधिकानां ब्रह्मविष्ण्वादीनामिन्द्रादीनां च मायिकत्वमनित्यत्वं सूचितम् । कर्मोपास्तितत्साधनतत्फलप्रतिपादकानां वेदवाक्यानां संसारवृक्षपर्णत्ववर्णनेन मुमुक्षोर्वटाश्वत्थपर्णवदुपेक्षणीयत्वं च सूचितं भवति ।  
+यद्यप्यधीतविदितसर्ववेदवेदार्थाः पुरुषाः पण्डिता अप्यविद्याकामपरतन्त्रा भूत्वा प्ररोचनोक्तिभिः संसारवृक्षफलेषु दृष्टेष्वदृष्टेषु च स्वर्गादिषु तत्सुखेषु च रम्यत्वबुद्ध्या नित्यत्वबुद्ध्या च मोहिताः सन्तश्चान्यानुद्भ्रामयन्तः स्वयं च भ्रमन्ति । तथाप्यत्र यः शुद्धात्मा विचक्षणः सूक्ष्मबुद्धिर्मुमुक्षुर्भवति तेन ‘तद्यथेह कर्मचितो लोकः क्षीयते’ ‘श्वोभावा मर्त्यस्य यदन्तकैतत्’ ‘श्रेयश्च प्रेयश्च मनुष्यमेतस्तौ संपरीत्य विविनक्ति धीरः’ इत्यादिश्रुतिभिः, ‘इदं सर्वं मिथ्या मायाकार्यत्वादिन्र्दजालवत्’ इत्यादियुक्तिभिश्च सदसद्विचार्थ तदुदितवैराग्यखड्गेन संसारवृक्षं छित्त्वा सर्वं संन्यस्य मोक्षाय यत्नः कर्तव्य इति बोधयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अधश्चेति । तस्य संसारवृक्षस्य महदहंकारपञ्चतन्मात्रादयः शाखास्थानीया अधश्च प्रसृता विस्तृताः, महदाद्युपाधिका ईश्वरहिरण्यगर्भादयः शाखास्थानीया ऊर्ध्वं च प्रसृताः, ईश्वरादीनां महदाद्यधिष्ठातृत्वात् । याः पुनः संसारवृक्षस्याधश्चोर्ध्वं च प्रसृताः शाखास्ताः किंविशेषणविशिष्टा इति तत्राह-गुणप्रवृद्धा इति । स्वोपाधिभूतैः सत्त्वरजस्तमोगुणैः प्रवृद्धा वृद्धिं गताः । यासां शाखानां शब्दादयो विषयाः प्रवालस्थानीया भवन्ति ता विषयप्रवालाः, शाखाऽस्थानीयनेन्द्रियवृत्तिगोचरत्वात् । अधश्चेति चशब्दादूर्ध्वं च गृह्यते । ऊर्ध्वमूलं पुरुषोत्तमत्वत्त्वम् । तत्पुरस्तादेवोक्तम् । अधो मूलानि तावदवान्तरमूलानीत्युच्यन्ते । तानि च ब्रह्मादिस्तम्बान्तमनुसंततान्यनुस्यूतान्यनुप्रविष्टानि । तत्तदुपाधितारतम्यतः कारणानुरोधेन प्रवृत्तिदर्शनात् मनुष्यलोके तु कर्मानुबन्धीनि, धर्माधर्मलक्षणं कर्म, तदेवानुबन्धो निबन्धनं येषां मूलानां तानि कर्मानुबन्धीनि कर्मफलजनितरागद्वेषादिवासनामूलानि धर्माधर्मप्रवृत्तिनिमित्तत्वात् । अत एव सर्वज्ञेन भगवतोक्तम् ‘चातुर्वर्ण्यं मया सृष्टं गुणकर्मविभागशः’ ‘क्षिप्रं हि मानुषे लोके सिद्धिर्भवति कर्मजा’ ‘मम वर्त्मानुवर्तन्ते मनुष्याः’ इत्यादि । मनुष्यलोकस्य कर्मफलार्जनभूमित्वात् तत्रैव कर्माधिकारो नान्यत्रेति श्रुतत्वात् तन्मूलानि कर्मानुबन्धीनीत्यर्थः ।  
+एवं वर्णितः संसारवृक्षो यो ऽश्वत्थ इति, सो ऽयमिदमित्थमिति ज्ञातुं शक्य इति तत्राह—
 </details>
 </details>
 
@@ -250,6 +275,11 @@ succeed the rise of those (attraction, repulsion, etc.).
 गुणा विषयाः। अलोलपत्राणि प्रवालपर्णानि यस्यासौ तथोक्तः। न स्थीयत
 इत्यनेनाश्वत्थशब्दार्थकथनम्। तत्किं क्षणिकः न स्थीयते प्रवाहव्ययो
 नास्तीत्यर्थः। तस्योपपादनम् -- **न ही**ति। द्विरुक्तिस्तात्पर्यार्था।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Downwards and upwards are spread its branches which are grown stout by the Gunas, of which the objects are the tender fruits; of which (tree) the roots are well spread below too,—roots which in the world of men follow Karma.
 </details>
 </details>
 
@@ -360,6 +390,16 @@ senseobjects (are) its buds; अधः below; च and; मूलानि the ro
 colour; taste and smell. The roots; the Karmic tendencies from the past lives; grow downwards to generate the bonds of Karma in the world of men. These roots strengthen the bondage by further actions.The primal root is ignorance from which arises the eightfold Nature -- the five elements; mind; intellect and egoism. From the stem of the tree spring four branches called Svedaja; Andaja;,Jarayuja and Udbhijja. Eightyfour lakhs (eight million and four hundred thousand) of species came into being.One branch shoots straight upwards. This is the branch of Dharma which yields the fruit of enjoyment in heaven. Another branch is the branch of dispassion which yields the fruit of Selfrealisation. The sun;
 the planets; the manes and the sages have also come out of this wonderful tree. Above them are the branches of the worlds of Indra and the gods. Still higher are those of the sages and the men of austerities and penance. Still higher is the Satyaloka where Hiranyagarbha dwells.From man down to the immovable objects below and from him up to the realm of the Creator above; whatever regions are attained in accordance with the nature of knowledge or action; they are the ramifying branches of the tree of Samsara. They are nurtured and fattened by the three Gunas which form their material base.The senseobjects such as sound; touch; colour; taste and smell represent the buds that sprout from the branches of the physical bodies which are the products of actions.The highest root of this wondeful tree is Brahman.
 The secondary roots are the latent impressions (Samskaras) of likes and dislikes; which spread in this world of men and impel them to perform virtuus and vicious actions and bind them fast to actions.Now listen to the way by which this tree can be cut off. Only he who thus cuts his bondage to this tree of Samsara can be happy even in this world. He has the highest wisdom because he stands as a spectator of this tree and knows it as it is; without being tied to it.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Its branches, nurtured by the Gunas, spread below and above, its shoots are the sense-objects, and its rootlings are stretched below, producing actions in the world of men.
+</details>
+
+<details><summary>Telang</summary>
+
+Upwards and downwards extend its branches, which are enlarged by the qualities, and the sprouts of which are sensuous objects. And downwards to this human world are continued its roots which lead on to action.
 </details>
 </details>
 

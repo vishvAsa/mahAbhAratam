@@ -39,6 +39,11 @@ title_full = "012 राजा हरिश्चन्द्रका माह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said,--'O thou foremost of eloquent men, as thou hast described the different Sabhas unto me, it appeareth that almost all the monarchs of the earth are to be found in the Sabha of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रायशो राजलोकस्ते कथितो वदतां वर।  
@@ -64,6 +69,11 @@ _युधिष्ठिर बोले—_ वक्ताओंमें श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O master, almost all the Nagas, and principal Daityas, and rivers, and oceans, are to be found in the Sabha of Varuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरुणस्य सभायां तु नागास्ते कथिता विभो।  
@@ -84,6 +94,11 @@ _युधिष्ठिर बोले—_ वक्ताओंमें श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And so the Yakshas, the Guhyakas, the Rakshasas, the Gandharvas and Apsaras and the Deity (Yama) having the bull for his vehicle, are to be found in the Sabha of the lord of treasures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा धनपतेर्यक्षा गुह्यका राक्षसास्तथा।  
@@ -103,6 +118,11 @@ _युधिष्ठिर बोले—_ वक्ताओंमें श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast said that in the Sabha of the Grandsire are to be seen all the great Rishis, all the gods, all the branches of learning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +150,11 @@ _युधिष्ठिर बोले—_ वक्ताओंमें श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards the Sabha of Sakra, however, thou hast named, O Muni, all the gods, the Gandharvas, and various Rishis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रस्य तु सभायां तु देवाः संकीर्तिता मुने।  
@@ -149,6 +174,11 @@ _युधिष्ठिर बोले—_ वक्ताओंमें श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O great Muni, thou hast mentioned one and only one king, viz., the royal Rishi Harishchandra as living in the Sabha of the illustrious chief of the gods. What act was performed by that celebrated king, or what ascetic penances with steady vows, in consequence of which he hath been equal to Indra himself?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +233,11 @@ _युधिष्ठिर बोले—_ वक्ताओंमें श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Brahmana, how didst thou also meet with my father, the exalted Pandu, now a guest in the region of the Pitris? O exalted one of excellent vows hath he told thee anything?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृलोकगतश्चैव त्वया विप्र पिता मम।  
@@ -229,6 +264,11 @@ _युधिष्ठिर बोले—_ वक्ताओंमें श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O tell me all as I am exceedingly curious to hear all this from thee."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +299,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Narada said,--'O king of kings, I shall tell thee all that thou askest me about Harischandra, I shall presently tell thee of his high excellence. He was a powerful king, in fact, an emperor over all the kings of the earth. Indeed, all the kings of the earth obeyed his sway.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +350,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O monarch, mounted alone upon a victorious car adorned with gold, that king by the prowess of his weapons brought the whole earth with her seven islands under his sway.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनैकं रथमास्थाय जैत्रं हेमविभूषितम्।  
@@ -324,6 +374,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, having subjugated the whole earth with her mountains, forests, and woods, he made preparations for the great sacrifice called the Rajasuya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +419,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the kings of the earth brought at his command wealth unto that sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +471,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them consented to become distributors of food and gifts unto the Brahmanas that were fed on the occasion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्ष्यभोज्यैश्च विविधैर्यथाकामपुरस्कृतैः ।  
@@ -437,6 +502,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At that sacrifice king Harishchandra gave away unto all who asked, wealth that was five times what each had solicited. At the conclusion of the sacrifice, the king gratified the Brahmanas that came from various countries with large presents of various kinds of wealth. The Brahmanas gratified with various kinds of food and enjoyable articles, given away unto them to the extent of their desires, and with the heaps of jewels distributed amongst them, began to say,--King Harischandra is superior to all kings in energy and renown.--And know, O monarch, O bull of the Bharata race, it was for this reason that Harischandra shone more brightly than thousands of other kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +535,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The powerful Harischandra having concluded his great sacrifice, became installed, O king, in the sovereignty of the earth and looked resplendent on his throne.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाप्य च हरिश्चन्द्रो महायज्ञं प्रतापवान्।  
@@ -485,6 +560,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull of the Bharata race, all those monarchs that perform the sacrifice of Rajasuya, (attaining to the region of Indra) pass their time in felicity in Indra's company.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चान्ये च महीपाला राजसूयं महाक्रतुम्।  
@@ -504,6 +584,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of the Bharata race, those kings also that yield up their lives without turning their backs on the field of battle attain to the mansion of Indra and live in joy with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -531,6 +616,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those again that yield up their bodies after severe ascetic penances also attain to the same region and shine brightly there for ages.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा ये च तीव्रेण त्यजन्तीह कलेवरम्।  
@@ -550,6 +640,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king of the Kuru race, O son of Kunti, thy father Pandu, beholding the good fortune of Harischandra and wondering much thereat, hath told thee something.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -576,6 +671,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowing that I was coming to the world of men, he bowed unto me and said,--Thou shouldst tell Yudhishthira, O Rishi, that he can subjugate the whole Earth inasmuch as his brothers are all obedient to him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विज्ञाय मानुषं लोकमायान्तं मां नराधिप।  
@@ -596,6 +696,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having done this let him commence the grand sacrifice called Rajasuya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थोऽसि महीं जेतुं भ्रातरस्ते स्थिता वशे।  
@@ -615,6 +720,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is my son; if he performeth that sacrifice, I may, like Harischandra, soon attain to the region of Indra, and there in his Sabha pass countless years in continuous joy. I told him in reply,--O King, I shall tell thy son all this, if I go to the world of man. I have now told thee what he said, O tiger among men. Accomplish then, O son of Pandu, the desires of thy father. If thou performest that sacrifice, thou shall then be able to go, along with thy deceased ancestors, into the same region that is inhabited by the chief of the immortals.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -662,6 +772,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It hath been said,--O king, that the performance of this great sacrifice is attended with many obstacles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य त्वं पुरुषव्याघ्र संकल्पं कुरु पाण्डव।  
@@ -687,6 +802,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A class of Rakshasas called Brahma Rakshasas, employed in obstructing all sacrifices, always search for loop-holes when this great sacrifice is commenced.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुविघ्नश्च नृपते क्रतुरेष स्मृतो महान्।  
@@ -707,6 +827,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the commencement of such a sacrifice a war may take place destroying the Kshatriyas and even furnishing occasion for the destruction of the whole Earth. A slight obstacle may involve the whole Earth in ruin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धं च क्षत्रशमनं पृथिवीक्षयकारणम्।  
@@ -726,6 +851,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reflecting upon all this, O king of kings do what is for thy good. Be thou watchful and ready in protecting the four orders of thy subjects. Grow, thou in prosperity, and enjoy thou felicity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +884,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gratify thou the Brahmanas with gifts of wealth. I have now answered in detail all that thou hast asked me. With thy leave I will now go to the city (Dwaravati) of that Dasarhas."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भव एधस्व मोदस्व धनैस्तर्पय च द्विजान्।  
@@ -779,6 +914,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--'O Janamejaya, having said this unto the son of Pritha, Narada went away, accompanied by those Rishis with whom he had come.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -806,6 +946,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after Narada had gone away, king Yudhishthira, O thou of the Kuru race, began to think, along with his brothers, of that foremost of sacrifices called Rajasuya.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

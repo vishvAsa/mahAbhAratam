@@ -175,6 +175,11 @@ _भगवान् श्रीकृष्ण बोले—_ कुन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 8–18)</summary>
+
+Vaisampayana said, "Then Hrishikesa and king Yudhishthira, and all those persons headed by Kripa, and the four Pandavas, riding on those cars looking like fortified cities and decked with standards and banners, speedily proceeded to Kurukshetra with the aid of their fleet steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः प्रीतः स शौचेन भार्गवः कुरुनन्दन।  
@@ -408,6 +413,11 @@ _भगवान् श्रीकृष्ण बोले—_ कुन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 19–22)</summary>
+
+They descended on that field which was covered with hair and marrow and bones and where millions of high-souled Kshatriyas had cast away their bodies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पत्स्यति च ते भ्राता ब्रह्मभूतस्तपोरतः।  
@@ -476,6 +486,11 @@ _भगवान् श्रीकृष्ण बोले—_ कुन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 23–27)</summary>
+
+It abounded also with many a hill formed of the bodies and bones of elephants and steeds, and human heads and skulls lay stretched over it like conch-shells.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +618,11 @@ _सत्यवती बोली—_ प्रभो! आप जप करन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 28–35)</summary>
+
+Variegated with thousands of funeral pyres and teeming with heaps of armour and weapons, the vast plain looked like the drinking garden of the Destroyer himself used and abandoned recently.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +774,11 @@ _श्रीकृष्ण बोले—_ राजन्! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 36–45)</summary>
+
+The mighty car-warriors quickly proceeded, viewing the field of battle haunted by crowds of spirits and thronged with Rakshasas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -982,6 +1007,11 @@ _श्रीकृष्ण बोले—_ राजन्! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 46–50)</summary>
+
+While proceeding, the mighty-armed Kesava, that delighter of all the Yadavas, spoke unto Yudhishthira about the prowess of Jamadagni's son, 'Yonder, at a distance, O Partha, are seen the five lakes of Rama!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमित्तादवलिप्ता वै नृशंसाश्चैव सर्वदा।  
@@ -1092,6 +1122,11 @@ _श्रीकृष्ण बोले—_ राजन्! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 51–55)</summary>
+
+There Rama offered oblations of Kshatriya blood unto the manes of his ancestors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1228,6 +1263,13 @@ _श्रीकृष्ण बोले—_ राजन्! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was hither that the puissant Rama, having freed the earth of Kshatriya for thrice seven times, gave up his task."
+
+"Yudhishthira said,--'I have great doubts in what thou sayest about Rama's having thrice seven times exterminated the Kshatriyas in days of old.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वामित्रस्य पौत्रस्तु रैभ्यपुत्रो महातपाः ॥ ५६ ॥  
@@ -1272,6 +1314,11 @@ _श्रीकृष्ण बोले—_ राजन्! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the very Kshatriya seed was burnt by Rama, O bull among the Yadus, how was the Kshatriya order revived, O thou of immeasurable prowess?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परावसोर्वचः श्रुत्वा शस्त्रं जग्राह भार्गवः।  
@@ -1310,6 +1357,11 @@ _श्रीकृष्ण बोले—_ राजन्! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How, O bull of the Yadus, was the Kshatriya order exterminated by the illustrious and high-souled Rama, and how did it again grow?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पुनस्ताञ्जघानाशु बालानपि नराधिप ॥ ६१ ॥  
@@ -1340,6 +1392,11 @@ _श्रीकृष्ण बोले—_ राजन्! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In frightful car-encounters millions of Kshatriyas were slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिःसप्तकृत्वः पृथिवीं कृत्वा निःक्षत्रियां प्रभुः ॥ ६३ ॥  
@@ -1361,6 +1418,11 @@ _श्रीकृष्ण बोले—_ राजन्! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 64–73)</summary>
+
+The earth, O foremost of eloquent men, was strewn with the corpses of Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1563,6 +1625,11 @@ _श्रीकृष्ण बोले—_ राजन्! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 74–83)</summary>
+
+For what reason was the Kshatriya order thus exterminated in days of yore by Rama, the high-souled descendant of Bhrigu, O tiger among the Yadus?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1784,6 +1851,11 @@ _पृथ्वी बोली—_ ब्रह्मन्! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 84–86)</summary>
+
+O thou of Vrishni's race, remove this doubt of mine, O bird-bannered hero! O Krishna, O younger brother of Baladeva, the highest knowledge is from thee.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि मामभिरक्षन्ति ततः स्थास्यामि निश्चला ॥ ८४ ॥  
@@ -1852,6 +1924,11 @@ _पृथ्वी बोली—_ ब्रह्मन्! मैंने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 87–89)</summary>
+
+Vaisampayana said,--"The puissant elder brother of Gada then narrated unto Yudhishthira of incomparable prowess everything that happened, in full detail, as to how the earth had become filled with Kshatriyas."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -40,6 +40,11 @@ title = "15 रजसि प्रलयम्"
 
 14.15 (a) Meeting with death when Rajas is preponderant, one is rorn in the families of those who act for the sake of fruits for themselves. Being rorn in such families, he becomes alified to perform auspicious acts which constitute the way for attaining heaven and the like. (b) Similarly, one who dies when Tamas is preponderant is born in the wombs of beings lacking in intelligence, namely, in the wombs of dogs, pigs etc. The meaning is that he is rorn as one incapable of realising any human end.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Dying when Rajas is regnant, one is born among those who are attached to works. Likewise, dying when Tamas is regnant, one is born in the wombs of the witless'.
+</details>
 </details>
 
 </div>
@@ -99,11 +104,29 @@ preceding (three) verses is being stated:
 तमसि प्रवृद्धे प्रलीनो मृतो मूढयोनिषु पश्वादिषु जायते।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 रजसीति। देही रजसि प्रवृद्धे सति प्रलयं गत्वा कर्मसङ्गिषु जायते। तथा तमसि प्रवृद्धे सति प्रलीनःसन् मूढयोनिषु जायते। मनुष्येष्विति। देवादीनां कर्माधिकाराभावादिति भावः। एतेन सत्त्वे प्रवृद्धे मृतानां देवादिजन्मप्राप्तिरिति सिद्धम्। 
 
 यत्तु रामानुजः— सत्त्वे प्रवृद्धे मृत इहैव मनुष्येषु तत्त्ववित्सु जातःसन् पुण्यकर्मस्वधिकरोति। रजसि तु स्वर्गादिफल- साधनकर्मस्विति, तत्तुच्छम् । स्वर्गादिकर्मणामपुण्यकर्मत्वस्यान्याय्यत्वात्। न चात्मयाथात्म्यज्ञानसाधनानि कर्माणि पुण्यकर्माणीति वाच्यम् ; यज्ञादीनामपि तथात्वात्। न च फलाभिसन्धिरहितानि पुण्यकर्माणीति वाच्यम् ; तेषां पुण्यपापोभयातिरिक्तत्वात्। पापकर्मवत् पुण्यकर्मापि देवादिजन्मप्रदानद्वारा बन्धकं हि। तस्माद् यानि पुण्यकर्माणि स्वर्गादिसाधनानि तान्येव यज्ञादीनि फलाभिसन्धिरहितानि ज्ञानसाधनानीति नास्ति यज्ञाद् व्यतिरिक्तं ज्ञानसाधकं पुण्यकर्म। किञ्च कर्मसङ्गिषु जायत इति रजसि मृते विषय एव स्मर्यते, न तु सत्त्वे मृते विषय इति कथं सत्त्वे मृतानाम् कर्मसङ्गित्वं कल्पयितुं शक्यमनुच्छृङ्खलप्रवृत्तिना केनापि॥१५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Meeting death in Rajas, he is born among those attached to action; and, dying in Tamas, he is born in the wombs of the irrational.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+रजसीति । रजसि रजोगुणे प्रवृद्धे सति देहभृत्प्रलयं गत्वा रजःप्रवृद्धिवेगेन पुनः कर्मसङ्गिषु कर्मयोगयुक्तेषु मनुष्येषु जायत इत्यर्थः । तथा तमसि तमोगुणे प्रवृद्धे सति प्रलीनो मृतः प्राणी तमःप्रवृद्धिवेगेन मूढयोनिषु पश्चादिषु जायत इत्यर्थः ।  
+एवं गुणानां स्वरूपं बन्धकत्वं वृद्धिं वृद्धिकार्यं च प्रतिपाद्य सत्त्वादिगुणप्रधानानां कर्मणां फलमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+रजसीति । रजसि प्रवृद्धे सति देही प्रलयं गत्वा कर्मतत्फलसङ्गिषु मनुष्येषु जायते । तमसि विवृद्धे सति तथा प्रलीनो मृतो जन्तुः पश्चादिमूढयोनिषु जायते ।  
+इदानीं सत्त्वादीनां स्वानुरूपकर्मद्वारतो विचित्रफलहेतुत्वं प्रकटयति—
 </details>
 </details>
 
@@ -121,6 +144,11 @@ preceding (three) verses is being stated:
 
 ॥14.15॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Going to dissolution when Rajas prevails, he is born among those attached to action; and dissolved during the increase of Tamas, he is born among the classes of deluded beings.
+</details>
 </details>
 
 </div>
@@ -136,6 +164,21 @@ preceding (three) verses is being stated:
 <details><summary>शङ्करनारायणः</summary>
 
 14.14-15 Yada etc. Rajasi etc. When the Sattva is predominantly on the increase on account of increase on account on account of incessantly practising actions of the Sattva throughout the entire life-at that \[time\] having met dissolution \[of body\], one attains the auspicious worlds. Likewise whosoever has practised throughout his life the activities of the Rajas, he, by his \[last\] journey attains manhood for mixed enjoyment. Likewise : i.e. in the same order, if one practises action of the Tamas alone by one's entire life, then \[on his death\] he is rorn in the bodies of the hell, of the animals, of the trees and so on. Those, who explain \[the passage under study to the effect\] : 'These results \[are for him in whom\] the Sattva etc., have predominantly increased only at the time of death' - these commentators have not correctly entered into (grasped) the behaviour of the embodied. For, nothing but delusion arises, by all means at the last moment, without exception in the case of one and all. However, with regard to our explanation \[given above\] these passages and other verses (Ch. VIII, 5ff) speak in one voice.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते ।  
+तथा प्रलीनस्तमसि मूढयोनिषु जायते ॥ १५ ॥
+
+यदा यस्मिन् काले सत्त्वगुणे विवृद्धे बलवति सति देहभृत् शरीरी  
+प्रलयं याति विनाशव्यपदेशं लभते, तदा उत्तमविदां  
+प्रकृष्टज्ञानानां देवादीनां संबन्धिनो लोकान् भुवनानि  
+सत्त्वगुणमयत्वात् अमलान् विशुद्धान् प्राप्नोति तत्र जातव्यपदेशं  
+लभते । तथा रजसि प्रवृद्धे सति प्रलीनः सन् कर्मसङ्गिषु  
+रजोगुणप्रधानत्वात् तत्तत्क्रियाविशेषपरेषु मर्त्येषु जायते । तथैव  
+तमसि प्रवृद्धे प्रलीनः सन् मूढयोनिषु तिर्यक्स्थावरादिषु  
+तमःप्रधानेषु जायते इति ॥ १४, १५ ॥
 </details>
 </details>
 
@@ -205,6 +248,16 @@ he takes birth among the stupid species.
 
 14.15 रजसि in Rajas; प्रलयम् death; गत्वा meeting; कर्मसङ्गिषु among those attached to action; जायते (he) is born; तथा so; प्रलीनः dying;
 तमसि in inertia; मूढयोनिषु in the wombs of the senseless; जायते (he) is born.Commentary Meeting with death in Rajas If he dies when Rajas is predominant in him; he is born among men who are attached to action. If he dies when Tamas is fully predominant in him; he takes birth in ignorant species such as cattle; birds; beasts or insects.He may take his birth amongst the dull and the stupid or the lowest grades of human beings. He need not take the body of an animal. This is the view of some persons.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+If it meets with death when Rajas is predominant, then it is born amongst those who are attached to work; likewise if it meets with death when Tamas is predominant, then it is born in the wombs of irrational species.
+</details>
+
+<details><summary>Telang</summary>
+
+Encountering death during (the prevalence of) passion, he is born among those attached to action. Likewise, dying during (the prevalence of) darkness, he is born in the wombs of the ignorant.
 </details>
 </details>
 

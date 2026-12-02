@@ -46,6 +46,11 @@ title = "31 ये मे"
 ('even they from Karmas'), these men are divided into three groups. The
 meaning is that those who, even if they do not act upon the meaning but still believe in this meaning of the Sastras and do not cavil at it, will be cleansed of their evil by their faith and freedom from fault-finding. For, if they have faith they will, before long, take to the practice of this very meaning of the Sastras and be freed. Sri Krsna now speaks of the evil that will befall those who do not practice this instruction of the Upanisads, i.e., those who are faithless and who cavil at it.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso, men, will follow this eternal behest of Mine, filled with faith or (at least) void of ill-will, shall be released from all deeds.
+</details>
 </details>
 
 </div>
@@ -118,11 +123,29 @@ karmabhih, from actions called the righteous and the unrighteous.
 कर्मभिर्धर्माधर्माख्यैः।
 </details>
 
+
 <details><summary>रामरायः - ३१</summary>
 
 य इति। ये मानवाः श्रद्धावन्तोऽनसूयन्तश्च सन्तः मे इदं मतं नित्यमनुतिष्ठन्ति, तेऽपि कर्मभिर्मुच्यन्ते। परमगुराविति। सर्व- कारणत्वाद् गुरूणामपि गुरावित्यर्थः। तेऽपीत्यपिना ज्ञानयोगिनां मुक्तिरविवादेति सूच्यते॥३१॥
 
 [[१८५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Men who constantly practise this teaching of Mine with faith and without cavilling, they too are liberated from actions.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ये मे मतमिति । ये विवेकिनो मानवा ब्राह्मणादयो मुमुक्षवः इदमुक्तलक्षणं मे ममेश्वरस्य मतं शासनमनसूयन्तः । असूया नाम गुणदूषणा जगद्गुरौ मयि तामकुर्वन्तः किंतु श्रद्धावन्तस्तत्र श्रद्धां भक्तिं च कुर्वन्तः सन्तोऽनुतिष्ठन्ति समनुवर्तन्ते । मच्छामनमनुल्लङ्घ्य ये नित्यं कर्म कुर्वन्तीत्यर्थः । ते सत्त्वशुद्ध्या निर्विकारात्मविज्ञानं प्राप्य कर्मभिः पुण्यापुण्यरूपैर्नानादुःखहेतुभिः संचितादिभिर्मुच्यन्ते । अपिशब्दाज्जन्मादिभिश्च मुक्ता भवन्तीत्यर्थः ।  
+विपर्यये दण्डमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+य इति । ये श्रुत्याचार्योपदिष्टे ऽर्थे ऽतीव श्रद्धा ऽऽस्तिक्यबुद्धिः येषां ते श्रद्धावन्तः उच्चावचकर्मफलेषु मा न विद्यते नवः कामो ऽभिलाषः येषां ते मानवाः; निष्कामकर्मानुष्ठातारः त्रैवर्णिकाः सद्यःफलविकलनिष्कामकर्मण्यस्मान् नियोजयतीति परमकारुणिके मय्यनसूयन्तः सन्तो मे मम परमेश्वरस्य श्रुतिस्मृतिसेवितमिदं मतं नित्यं चित्तशुद्धिपर्यन्तमनुतिष्ठन्ति, ते ऽपि चित्तशुद्धिगम्यज्ञानद्वारा कर्मभिः कर्मबन्धैः विमुच्यन्ते क्रमेण मुक्ता भवन्तीत्यर्थः ।  
+स्वमतविपरीतानुसारिणां प्रत्यवायं प्रकटयति—
 </details>
 </details>
 
@@ -159,6 +182,11 @@ karmabhih, from actions called the righteous and the unrighteous.
 द्वितीयमपि प्रकारमतिदेशेन निराचष्टे **अत एवे**ति। अपरोक्षेशदृष्टिस्तु
 मुक्तौ किञ्चिन्न मार्गते इत्युक्तत्वादेवेत्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those sensible men who, full of faith, seeing no fault in it, constantly follow this teaching of mine, they too obtain release by means of actions.
+</details>
 </details>
 
 </div>
@@ -168,12 +196,18 @@ karmabhih, from actions called the righteous and the unrighteous.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥3.31 3.32॥ ये म इति। ये त्वेतदिति। एतच्च मतमाश्रित्य यः कश्चित् यत्किंचित् करोति तत्तस्य न बन्धकम्। एतस्मिंस्तु ज्ञाने ये न श्रद्धालवः ( श्रद्धालवाः) ते विनष्टाः अविरतं जन्ममरणादि +++(S omitsआदि)+++ भयभावितत्त्वात्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 3.31 See Comment under 3.32
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+ये मे मतमिदं नित्यमनुवर्तन्ति मानवाः ।  
+श्रद्धावन्तोऽनसूयन्तो मुच्यन्ते सर्वकिल्विषैः ॥ ३१ ॥
 </details>
 </details>
 
@@ -252,6 +286,16 @@ karmabhih, from actions called the righteous and the unrighteous.
 अनुतिष्ठन्ति practise; मानवाः men; श्रद्धावन्तः full of faith; अनसूयन्तः
 not cavilling; मुच्यन्ते are freed; ते they; अपि also; कर्मभिः from actions.Commentary Sraddha is a mental attitude. It means faith. It is faith in ones own Self; in the scriptures and in the teachings of the spiritual preceptor. It is compund of the higher emotion of faith;
 reverence and humility.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those men who ever practise this teaching of Mine with faith and without cavilling, are also freed from actions.
+</details>
+
+<details><summary>Telang</summary>
+
+Even those men who always act on this opinion of mine, full of faith, and without carping, are released from all actions.
 </details>
 </details>
 

@@ -42,6 +42,11 @@ title = "24 तस्माच्छास्त्रम्"
 
 16.24 Hence, the Sastra is to be the only authority for you in determining what should be done and what should not be done, viz., in deciding what ought to be accepted and what ought not be accepted. You should know, i.e., understand, neither more nor less than what constitutes the truth and the work enjoined in the injunctions of the Sastras which the Highest Reality called the Supreme Person revealed in the Vedas. The Vedic injunctions are supplemented by the Dharma-sastras, the Itihasas and the Puranas. The acts enjoined by them are the means for reaching Him and for pleasing Him. You should perform them; you should accept them alone.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Hence thy Authority is Ṣāstra, to judge what is duty and not. Knowing what Ṣāstra's canons teach and do enjoin, it is now for thee to act.'
+</details>
 </details>
 
 </div>
@@ -142,6 +147,7 @@ F:gitadataR.K.GitaCHAPTER16.doc Page 1 of 1
 भवितव्यमिति संपद्वयविभागप्रदर्शनमुखेन निर्धारितम्।
 </details>
 
+
 <details><summary>रामरायः - २४</summary>
 
 तस्मादिति। तस्मात् ते कार्याकार्यव्यवस्थितौ शास्त्रं प्रमाणं भवति। इह शास्त्रविधानोक्तं कर्म ज्ञात्वा कर्तुमर्हसि। कार्याकार्य- व्यवस्थितिः इदं कार्यमिदमकार्यमिति निर्णयः। तस्यां विषये। शास्त्रविधानोक्तमिति। शास्त्रेण कृतं विधानं शासनं शास्त्रविधानं तेनोक्तम् , विधिप्रतिषेधात्मकशास्त्रेण विहितमित्यर्थः। किं तत् कर्म? अत आह— स्वकर्मेति। स्वस्ववर्णाश्रमविहितं कर्मेत्यर्थः। तच्चार्जुनस्य क्षत्रियस्य युद्धमेव। ‘क्षत्रियस्य विजित(व्य)’मित्यादिशास्त्रादिति भावः। इह अस्यां कर्मभूमावित्यर्थः। कुरुक्षेत्रादि- भूमिविशेष एव कर्माधिकारः, न तु सिंहलद्वीपादाविति भावः। इहेति शब्दः कर्माधिकारभूमिप्रदर्शनार्थ इत्यन्वयः। इहशब्दप्रयोगस्य कर्माधिकारभूमिप्रदर्शनार्थमेव\[प्रदर्शनमेव\] फलमित्यर्थः। इतिशब्दः प्रकृताध्यायभाष्यसमाप्तिवाचकः॥२४॥
@@ -151,6 +157,27 @@ F:gitadataR.K.GitaCHAPTER16.doc Page 1 of 1
 श्रीहयग्रीवार्पणमस्तु 
 
 [[८२३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Therefore, the scripture is thy authority in deciding as to what ought to be done and what ought not to be done. Now, thou oughtest to know and perform thy duty laid down in the scripture-law.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तस्मादिति । यस्मादशास्त्रीयाणां कामैकनिबन्धनानां कर्मणां फलाभावो निश्चितस्तस्मात्ते मुमुक्षोः कार्याकार्यव्यवस्थितौ कर्तव्याकर्तव्यार्थयोर्व्यवस्थापने इदमेवमनेन कर्तव्यमिदं तु न कर्तव्यमित्येवमनुष्ठेयाननुष्ठेयार्थनिर्णये श्रुतिस्मृतिलक्षणमेव शास्त्रं प्रमाणं तत्तदर्थप्रमापकं देशकालमन्त्रतन्त्रदेवताद्रव्यर्त्विगादिज्ञानस्य हेयद्रव्यज्ञानस्य च कारणमित्यर्थः । यत एवं ततः कर्मभूमौ कर्माधिकारी दैवसंपत्त्या परित्यक्तकामादिदोषस्त्वमधीतविदितवेदवेदार्थः सन् शास्त्रविधानोक्तं शास्त्रविधिदृष्टमेव कर्म ज्ञात्वा ममेदं शास्त्रीयं कर्म कर्त व्यमिति शास्त्रतो विज्ञायैव स्वीयं कर्म कर्तुमर्हसि नान्यथा कर्मफलवैगुण्यापत्तेरित्यनेन स्ववर्णाश्रमोचितं कर्म शास्त्रेण विज्ञाय मुमुक्षुणा कर्तव्यमिति सिद्धम् ।  
+इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीमदानन्दात्मसरस्वती शिष्य श्री शंकरानन्दसरस्वतीकृतौ गीतातत्त्वबोधिन्यां षोडशोऽध्यायः ।  
+सप्तदशोऽध्यायः । एवं दैवासुरसंपद्विभागं तत्स्वरूपं तत्फलं चासुराणां ज्ञानानधिकारित्वबोधनायासुरसंपत्तिमत्तां कामसंकल्पगुणकर्माणि च फलं च त्रिशिष्य प्रतिपाद्य मुमुक्षोः शास्त्रज्ञानेनैव कर्म कर्तव्यमिति निरूप्याधुना शास्त्रार्थानभिज्ञानामपि शास्त्रीयमेव कर्म कामकारं विना श्रद्धया कुर्वतामपि मुमुक्षूणां सात्त्विकेष्वेवाहारयज्ञतपोदानादिषु प्रतिष्ठितानां ज्ञानाधिकारः शमदमादिषट्कसंपत्त्या प्राप्तज्ञानेन मोक्षाधिकारश्च युज्यत इति बोधयितुं सप्तदशाध्याय आरभ्यते । तत्रादौ ऽयः शास्त्रविधिमुत्सृज्यऽ इति ऽतस्माच्छास्त्रं प्रमाणं तेऽ इति शास्त्रविधिं ज्ञात्वापि तमुत्सृज्य कामकारेण यः प्रवर्तते स आसुरस्तस्य न चित्तशुद्धिर्न च ज्ञानं नापि तत्फलं च सिध्यतीति श्रुत्वा शास्त्रार्थमजानतां कामकारं विनैव श्रद्धया कर्माणि कुर्वतां पुरुषाणां दैवी वासुरी वा का वा संपत्तिः का गतिस्तेषामिति जिज्ञासुरर्जुन उवाच —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इति श्रीमद्भगवद्गीतासु० दैवासुरसंपद्विभागयोगो नाम षोडशो ऽध्यायः ॥  
+तस्मादिति । यस्मादेवं तस्मात् ते तव कार्याकार्यव्यवस्थितौ कर्तव्याकर्तव्यव्यवस्थायां शास्त्रं प्रमाणं ज्ञानसाधनप्रमाणं भवतु । इदं कुर्यादिदं न कुर्यादिति शास्त्रविधानोक्तं ज्ञात्वा ज्ञानसाधनीभूतस्वाश्रमोचितं कर्म कर्तुमिहार्हसि । इहेति कर्माधिकारभूमिप्रदर्शनार्थः । इतिशब्दः अध्यायपरिसमाप्त्यर्थः ।  
+आसुरीं संपदं त्यक्त्वा दैवीमाश्रित्य भिक्षवः । यन्निष्कलपदं यान्ति तत्प्रसीदतु मे ऽनिशम् ॥  
+इति श्रीमद्भगवद्गीताऽर्थप्रकाशिकायां षोडशो ऽध्यायः ॥  
+शुद्धसत्त्वमयीं श्रद्धामाश्रितो ऽन्यत्परित्यजन् । ब्रह्मज्ञानाधिकारीति वक्तुं सप्तदशोद्यमः ॥ पूर्वाध्यायान्ते ‘यः शास्त्रविधिमुत्सृज्य कामकारेण वर्तते । न स सिद्धिंमवाप्नोति’ इत्यादिना शास्त्रोक्तविधिमुत्सृज्य कामकारतो वर्तमानस्य ज्ञानाधिकाराभावः प्रकटितः । तत्र कामकारं विना शास्त्रविधिमतिक्रम्य श्रद्धायां वर्तमानानां किं ज्ञानाधिकारो ऽस्ति न वेति जिज्ञासया भगवन्तं प्रत्यर्जुन उवाच—
 </details>
 </details>
 
@@ -167,6 +194,11 @@ F:gitadataR.K.GitaCHAPTER16.doc Page 1 of 1
 <details><summary>जयतीर्थः</summary>
 
 ॥16.24॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Therefore Sastra is thy authority (guide) in deciding what ought to be done and what ought not to be done; having understood what is laid down by the rules of Sastra, it is fit, thou dost perform thy duty here.
 </details>
 </details>
 
@@ -263,6 +295,58 @@ A man who is anxious to obtain eternal bliss should respect the Vedas and the Sm
 the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the sixteenth discourse entitledThe Yoga of the Division Between  
   
 The Divine and the Demoniacal. ,
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+So let the Scriptures be your authority in ascertaining what ought to be done and what ought not to be done. Having known what has been prescribed by the Scriptures, you should act in this matter.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore in discriminating between w hat should be done and what should not be done, your authority (must. be) scripture. And knowing what is declared by the ordinances of scripture, you should perform action in this world. [^telang_16_p1_n1] [^telang_16_p1_n2] [^telang_16_p1_n3] [^telang_16_p1_n4] [^telang_16_p1_n5] [^telang_16_p1_n6] [^telang_16_p1_n7] [^telang_16_p1_n8] [^telang_16_p1_n9] [^telang_16_p1_n10] [^telang_16_p1_n11] [^telang_16_p1_n12] [^telang_16_p1_n13] [^telang_16_p1_n14] [^telang_16_p1_n15] [^telang_16_p1_n16] [^telang_16_p1_n17] [^telang_16_p1_n18] [^telang_16_p1_n19] [^telang_16_p1_n20] [^telang_16_p1_n21]
+
+[^telang_16_p1_n1]: Cf. Sutta Nipâta, p. 49.
+
+[^telang_16_p1_n2]: Cf. Sutta Nipâta, p. 49.
+
+[^telang_16_p1_n3]: Cf. Sutta Nipâta, p. 49.
+
+[^telang_16_p1_n4]: See next chapter.
+
+[^telang_16_p1_n5]: Sutta Nipâta, pp. 15, 101.
+
+[^telang_16_p1_n6]: Ostentatiousness = making a show of piety; pride = scil. of wealth and learning; vanity = esteeming oneself too highly; harshness =mercilessness.
+
+[^telang_16_p1_n7]: Cf. Khândogya-upanishad, p. 585, and Müller's Hibbert Lectures, p. 322.
+
+[^telang_16_p1_n8]: Scil, to birth and death in this world.
+
+[^telang_16_p1_n9]: What should be done for the attainment of real good, and what should not be done as productive of mischief. See too p. 125.
+
+[^telang_16_p1_n10]: I. e. contains nothing that is entitled to belief, as the Vedas, &c.
+
+[^telang_16_p1_n11]: No principle based on virtue and vice in the government of the world.
+
+[^telang_16_p1_n12]: They do not believe in any unseen cause, out say the lust of mankind is the cause of the universe.
+
+[^telang_16_p1_n13]: I. e. who have none of the means of reaching the next world.
+
+[^telang_16_p1_n14]: Such as that by propitiating a certain divinity by a certain rite they may obtain treasure and so forth.
+
+[^telang_16_p1_n15]: Till their last moments, thinking of making new acquisitions and preserving old ones.
+
+[^telang_16_p1_n16]: Blessed with children, &c. Srîdhara takes it to mean, I one who has done all he need do,' and Râmânuga 'sufficient in himself.'
+
+[^telang_16_p1_n17]: I. e. get higher renown for sacrifices than others.
+
+[^telang_16_p1_n18]: That is, because of indulgence in vanity, &c. Vanity = believing oneself to have virtues which one has not; arrogance = proud disdain of others.
+
+[^telang_16_p1_n19]: There is trouble to oneself in sacrifices and to the animals killed for them.
+
+[^telang_16_p1_n20]: I. e. of God.
+
+[^telang_16_p1_n21]: The commentators render the original here by 'the paths of life and death,' or 'path to hell.'
 </details>
 </details>
 

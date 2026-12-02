@@ -40,6 +40,11 @@ title = "45 स्वे स्वे"
 
 18.45 When one is devoted to his own duty in a way mentioned earlier, he attains perfection i.e., the supreme state. When a person is devoted to his duty, how he attains perfection, i.e., attains the supreme state, listen.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Each devoted to his own duty, man wins perfectness. How the devoted to his duty wins perfectness, listen.'
+</details>
 </details>
 
 </div>
@@ -206,9 +211,27 @@ devoted to his own duty; vindati, acheives; siddim, success.
 येन प्रकारेण विन्दति तच्छृणु। श्रुत्वा तं प्रकारमवधारयेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ४५</summary>
 
 स्वे स्व इति। उक्तवक्ष्यमाणयोः सङ्गतिप्रदर्शनायाह—एतेषामिति। अनुष्ठातुः कर्तुः पुरुषस्य। वर्णा ब्राह्मणादयः, आश्रमा ब्रह्मचर्यादयः। प्रेत्य प्रकृतशरीरं विहाय। कर्मफलं स्वर्गम्। शेषेण सुकृतशेषेण। विशिष्टा उत्कृष्टाः, देशः काश्यादिः, जातिर्ब्राह्मणादिः, वित्तं धनं, मेधा बुद्धिः, विशिष्टा देशादयो यस्य। तस्माद् विशिष्टदेशजातिकुलधर्मायुःश्रुतवृत्तवित्तसुखमेधसः पुरुषात् सकाशाद् जन्म प्रतिपद्यन्ते जायन्ते। लोकफलभेदविशेषस्मरणात् लोकभेदः स्वर्गादिः, फलभेदो देवत्वादिः, तद्विशेषाणां स्मरणात्। एवं यथोक्त- कर्मानुष्ठानात् स्वाभाविकं फलमनुष्ठातुः प्रदर्श्य प्रकृतमाह—कारणान्तरात्त्विति। तेषामेव कर्मणामीश्वराराधनबुद्ध्या करणं कारणान्तर- मिति बोध्यम्। संसिद्धिशब्दो न मोक्षपरः। ‘नास्त्यकृतः कृतेन’ इत्यादिश्रुतिभिः कर्मणः साक्षान्मोक्षहेतुत्वस्य दूषितत्वात्। अतोऽर्थान्तरमाह—ज्ञाननिष्ठायोग्यतालक्षणामिति। ज्ञाननिष्ठायोग्यत्वमेव संसिद्धिरित्यर्थः। ननु किं सर्वोऽपि पुरुषः शमाद्यनुष्ठानात् संसिद्धिं लभते? नेत्याह—अधिकृतपुरुष इति। यो यो यत्र यत्राधिकृतः स स तत्कर्म कृत्वा संसिद्धिं लभत इत्यर्थः। यद्वा किं संन्यासि- नामपि कर्मानुष्ठानात् संसिद्धिः? नेत्याह—अधिकृतपुरुष इति। संन्यासिनां हि ज्ञाननिष्ठायामेवाधिकारान्न तेषां कर्मप्रसङ्ग इति भावः॥४५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Devoted each to his own duty, man attains perfection; how one, devoted to one's own duty, attains success, that do thou hear.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+स्वे इति । नरो ब्राह्मणादिर्मुमुक्षुरधिकारी पुरुषः । स्वे स्वे शमो दम इत्यादिना विभज्य प्रदर्शिते स्वकीये कर्मणि शमादौ श्रौतस्मार्ते चाभिरतो नियमेन परिनिष्ठितो यथाविधि समनुष्ठितसत्कर्मसंक्षालितप्रतीपसर्वपापपटलः सन् संसिद्धिं सत्त्वशुद्धिं सकृदुपदेशमात्रेणात्मतत्त्वावगत्याविर्भावयोग्यतालक्षणां विन्दति । ननु बहुभिर्ब्राह्मणादिभिरजस्रं कर्म क्रियते न तेषां तत्कर्मानुष्ठानेन सत्त्वशुद्धिरुक्तलक्षणा दृश्यते कथं कर्मण्यभिरतः सत्त्वशुद्धिं लभत इत्याकाङ्क्षायां ऽयो वा एतदक्षरं गार्ग्यविदित्वा अस्मिꣳल्लोके जुहोति यजते तपस्तप्यते बहूनि वर्षसहस्राण्यन्तवदेवास्य तद्भवतिऽ इति न्यायेन पूर्वोक्तशमाद्यभावेन कामसंकल्पाहंकाराभिनिवेशेन च कर्माण्यनुतिष्ठतः सत्त्वशुद्धिर्न सिध्यतीति बोधयितुमाह—स्वकर्मेति । मुमुक्षुर्ब्राह्मणादिरुक्तशमदमादिसंपन्नः स्वकर्मनिरतः स्वस्य श्रुतिस्मृतिभ्यां विहिते वैदिके कर्मणि निरतो निष्ठातः । सिद्धिं सत्त्वशुद्धिं यथा येन प्रकारेण विन्दति तं प्रकारं शृणु श्रुत्वा तथानुष्ठाने मतिं कुर्वित्यर्थः ।  
+ऽब्रह्मार्पणं ब्रह्म हविःऽ इति ऽकर्ता क्रियाणां स स युज्यते क्रतुः स एव तत्कर्मफलं च तस्य । स्रुगादि यत्साधनमप्यशेषं हरेर्न किंचिद्व्यतिरिक्तमस्तिऽ इत्येतच्छ्रुतिस्मृत्युक्तरीत्या मुख्याधिकारिणो विदुषः कर्तृकर्मतत्प्ताधनस्रुक्स्रुवचरुपुरोडाशाग्न्यादिषु ब्रह्मदृष्ट्याव्याहतया कर्माण्यनुतिष्ठतः इष्टानिष्टत्वमित्रामित्रत्वदुष्ट्वादुष्टत्वादिविषमबुद्धिः क्रमेण विनश्यति तन्नाशाद्रागद्वेषादिदोषा नश्यन्ति तन्नाशादहंममेत्यभिमाना दोषा नश्यन्ति तेषां रजस्तमोदोषाणां सर्वेषां क्रमेण निःशेषविनाशे सत्त्वं स्वयमेव प्रसीदङ्गीति बोधयितुं सर्वस्य सगुणब्रह्ममात्रत्वज्ञानवतः पण्डितस्य तथा तदाराधनमेव कुर्वतः सत्वशुद्धिः सिध्यतीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+स्व इति । यथोक्तभेदलक्षणे ब्राह्मादिनि स्वे स्वे कर्मण्यभिरतः तत्परो नरः संसिद्धिं स्वधर्मानुष्ठानजनितचित्तशुद्धितः कायेन्द्रियाणां प्रत्यगभिन्नब्रह्मनिष्ठायोग्यतालक्षणां लभते । एवमधिकृतः पुरुषः स्वकर्मनिरतः सन् सिद्धिं यथा येन प्रकारेण विन्दति तदिदानीं शृणु । श्रुत्वा ऽवधारयेत्यर्थः ।  
+तदेव स्फुटयति—
 </details>
 </details>
 
@@ -225,6 +248,11 @@ devoted to his own duty; vindati, acheives; siddim, success.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.45॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Man attains the highest object (mukti), each being devoted to his own peculiar duty. How man firm in his own duty attains to the goal, that listen thou.
 </details>
 </details>
 
@@ -319,6 +347,16 @@ Devoted to one's own action, how one attains success that you must hear from Me.
 संसिद्धिम् perfection; लभते attains; नरः a man; स्वकर्मनिरतः engaged in his own duty; सिद्धिम् perfection; यथा how; विन्दति finds; तत् that;
 श्रृणु hear.Commentary This is the division of labour for which each caste is fitted according to its own nature. The duty prescribed is your sole support; and the highest service you can render to the Supreme is to carry it out wholeheartedly; without expectation of fruits; with the attitutde of dedication to the Lord. This will surely lead you to the Supreme. All the impurities of the mind will be washed away by the performance of ones own duty and you will be fit for Selfknowledge.Sve sve karmani Each devoted to his own duty in accordance with his nature
 (Guna) or caste. It is impossible to attain Moksha by works alone but works purify the heart and prepare the aspirant for receiving the divine light.The attitude of worshipfulness is prescribed for work
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Devoted to his own duty, a man attains perfection. Listen how one engaged in one's own duty attains perfection.
+</details>
+
+<details><summary>Telang</summary>
+
+(Every) man intent on his own respective duties obtains perfection. Listen, now, how one intent on one's own duty obtains perfection.
 </details>
 </details>
 

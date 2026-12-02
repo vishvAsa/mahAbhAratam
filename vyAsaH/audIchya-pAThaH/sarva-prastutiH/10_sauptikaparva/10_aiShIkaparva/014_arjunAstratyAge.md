@@ -29,6 +29,11 @@ title_full = "014 अश्वत्थामाके अस्त्रका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "At the very outset the mighty-armed hero of Dasharha's race understood from signs the intention of Drona's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इङ्गितेनैव दाशार्हस्तमभिप्रायमादितः ।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Addressing Arjuna, he said, ‘O Arjuna, O son of Pandu, the time is come for the use of that celestial weapon which is in thy memory, knowledge of which was imparted to thee by Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनार्जुन यद्दिव्यमस्त्रं ते हृदि वर्तते।  
@@ -74,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For protecting thyself as also thy brothers, O Bharata, shoot in this battle that weapon which is capable of neutralising all weapons.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातॄणामात्मनश्चैव परित्राणाय भारत ।  
@@ -93,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Keshava, Arjuna, that slayer of hostile heroes, quickly alighted from the car, taking with him his bow with shaft fixed on the string.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +135,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Softly wishing good unto the preceptor's son and then unto himself, and unto all his brothers, that scorcher of foes then bowed unto all the gods and all his superiors and let off his weapon, thinking of the welfare of all the worlds and uttering the words, ‘Let Ashvatthama's weapon be neutralised by this weapon!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +170,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That weapon, quickly let off by the wielder of gandiva, blazed up with fierce flames like the all-destroying fire that appears at the end of the yuga. Similarly, the weapon that had been shot by Drona's son of fierce energy blazed up with terrible flames within a huge sphere of fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +216,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Numerous peals of thunder were heard; thousands of meteors fell; and all living creatures became inspired with great dread. The entire welkin seemed to be filled with noise and assumed a terrible aspect with those flames of fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्घाता बहवश्चासन् पेतुरुल्काः सहस्रशः।  
@@ -205,6 +240,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The whole earth with her mountains and waters and trees, trembled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +273,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the two great rishis, Narada, who is the soul of every creature, and the grandsire of all the Bharata princes (Vyasa), beholding those two weapons scorching the three worlds, showed themselves there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते त्वस्त्रतेजसी लोकांस्तापयन्ती व्यवस्थिते।  
@@ -260,6 +305,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The two rishis sought to pacify the two heroes Ashvatthama and Dhananjaya. Conversant with all duties and desirous of the welfare of all creatures, the two sages, possessed of great energy, stood in the midst of those two blazing weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +340,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Incapable of being overwhelmed by any force, those two illustrious rishis, placing themselves between the two weapons, stood like two blazing fires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदन्तरमथाधृष्यावुपगम्य यशस्विनौ ।  
@@ -309,6 +364,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Incapable of being checked by any creature endued with life, and adorned by the gods and danavas, they two acted in this way, neutralising the energy of the two weapons and doing good to all the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +401,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The two rishis said, "Those great car-warriors who have fallen in this battle were acquainted with diverse kinds of weapons. They, however, never shot such a weapon upon human beings. What act of rashness is this, ye heroes, that ye have done?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

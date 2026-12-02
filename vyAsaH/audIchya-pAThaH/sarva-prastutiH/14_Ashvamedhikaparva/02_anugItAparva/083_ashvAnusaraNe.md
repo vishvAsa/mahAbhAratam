@@ -29,6 +29,11 @@ title_full = "083 दक्षिण और पश्चिम समुद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Worshipped by the ruler of Magadha, Pandu's son having white steeds yoked unto his car, proceeded along the south, following the (sacrificial) steed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मागधेनार्चितो राजन् पाण्डवः श्वेतवाहनः।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Turning round in course of his wanderings at will, the mighty steed came upon the beautiful city of the Chedis called after the oyster.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पुनरावर्त्य हयः कामचरो बली।  
@@ -74,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sarabha, the son of Sisupala, endued with great strength, first encountered Arjuna in battle and then worshipped him with due honours.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरभेणार्चितस्तत्र शिशुपालसुतेन सः ।  
@@ -93,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Worshipped by him, O king, that best of steeds then proceeded to the realms of the Kasis, the Angas, the Kosalas, the Kiratas, and the Tanganas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +140,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Receiving due honours in all those realms, Dhananjaya turned his course. Indeed, the son of Kunti then proceeded to the country of the Dasarnas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजां तत्र यथान्यायं प्रतिगृह्य धनंजयः।  
@@ -139,6 +164,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ruler of that people was Chitrangada who was endued with great strength and was a crusher of foes. Between him and Vijaya occurred a battle exceedingly terrible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bringing him under his sway the diadem-decked Arjuna, that foremost of men, proceeded to the dominions of the Nishada king, viz., the son of Ekalavya. The soon of Ekalavya received Arjuna in battle. The encounter that took place between the Kuru hero and the Nishadas was so furious as to make the hair stand on end. Unvanquished in battle, the valiant son of Kunti defeated the Nishada king who proved an obstacle to the sacrifice. Having subjugated the son of Ekalavya, O king, the son of Indra, duly worshipped by the Nishadas, then proceeded towards the southern ocean.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +281,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In those regions battle took place between the diadem-decked hero and the Dravidas and Andhras and the fierce Mahishakas and the hillmen of Kolwa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापि द्रविडैरान्ध्रै रौद्रैर्माहिषकैरपि ।  
@@ -266,6 +306,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Subjugating those tribes without having to accomplish any fierce feats, Arjuna proceeded to the country of the Surashtras, his footsteps guided by the horse. Arrived at Gokarna, he repaired thence to Prabhasa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +339,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Next he proceeded to the beautiful city of Dwaravati protected by the heroes of the Vrishni race. When the beautiful sacrificial horse of the Kuru king reached Dwaravati, the Yadava youths, used force against that foremost of steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्वारवतीं रम्यां वृष्णिवीराभिपालिताम् ॥ १३ ॥  
@@ -319,6 +369,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Ugrasena, however, soon went out and forbade those youths from doing what they meditated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +403,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the ruler of the Vrishnis and the Andhakas, issuing out of his palace, with Vasudeva, the maternal uncle of Arjuna, in his company, cheerfully met the Kuru hero and received him with due rites. The two elderly chiefs honoured Arjuna duly. Obtaining their permission, the Kuru prince then proceeded to where the horse he followed, led him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +442,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sacrificial steed then proceeded along the coast of the western ocean and at last reached the country of the five waters which swelled with population and prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पश्चिमं देशं समुद्रस्य तदा हयः।  
@@ -402,6 +467,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thence, O king, the steed proceeded to the country of Gandharas. Arrived there, it wandered at will, followed by the son of Kunti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादपि स कौरव्य गन्धारविषयं हयः।  
@@ -421,6 +491,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then occurred a fierce battle between the diadem-decked hero and the ruler of Gandharas, viz., the son of Sakuni, who had a bitter rememberance of the grudge his sire bore to the Pandavas.' [^g14_14_83_1_n1]
+
+[^g14_14_83_1_n1]: The name of the city was Suktimati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

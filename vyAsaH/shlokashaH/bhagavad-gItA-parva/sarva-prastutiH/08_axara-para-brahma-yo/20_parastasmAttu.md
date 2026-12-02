@@ -47,6 +47,11 @@ of a kind different from this, but also called Avyakta. It has only knowledge-fo
 (12.3) and 'The imperishable is called the unchanging' (15.16) - that being the self. It has been called the unmanifest (Avyakta) and imperishable (Aksara); when all material elements like ether, etc., with their causes and effects are annihilated, the self is not annihilated in spite of It being found alone with all the elements. \[The elements are what constitute the bodies of beings.\] The knowers of the Vedas declare It as the highest end. The meaning is that the imperishable entity which has been denoted by the term 'highest goal' in the passage, 'Whosoever abandons the body and departs (in the manner described) reaches the highest state (Dhama)' (8.13), is the self (Atman) abiding in Its essential nature free from the contact with the Prakrti. This self,
 which abides thus in Its essential nature, by attaining which It does not return, - this is My 'highest abode,' i.e., is the highest object of My control. The inanimate Prakrti is one object of My control. The animate Prakrti associated with this inanimate Prakrti is the second object of My control. The pristine nature of the freed self, free from contact with inanimate matter, is the highest object of My rule. Such is the meaning. This state is also one of non-return to Samsara. Or the term 'dhama' may signify 'luminosity'. And luminosity connotes knowledge. The essential nature of the freed self is boundless knowledge, or supreme light, which stands in contrast to the shrunken knowledge of the self, when involved in Prakrti. \[The description given above is that of Kaivalya, the state of self-luminous existence as the pure self\]. Sri Krsna now teaches that the object of attainment for the Jnanin, is totally different from this:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'But different from that Avyakta is another principle of Avyakta which is eternal, which doth not perish when all things perish.'
+</details>
 </details>
 
 </div>
@@ -170,6 +175,7 @@ beginning from Brahma; nasyatsu, get destroyed.
 तदनभिमानिनोऽकार्यस्य परमेश्वरस्येति भावः।
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 पर इति। वृत्तमनुवदति—यदिति। यदक्षरं वेदविदो वदन्तीति यदक्षरमुपन्यस्तं तस्याक्षरस्य ब्रह्मणः प्राप्तौ उपायः साधनं निर्दिष्टः ओङ्कारोपासनरूपः, विष्णुस्मरणरूपश्च। आदिपदाद् ‘अनन्यचेताः’ इति श्लोकस्य संग्रहः। ‘मामुपेत्ये’त्यादिकं तु प्रसङ्गादुक्त- मिति भावः।  
@@ -202,6 +208,23 @@ beginning from Brahma; nasyatsu, get destroyed.
 
 [[४४२]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But that other eternal Unmanifested Being, distinct from this Unmanifested (Avyakta),—He does not perish when all creatures perish.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+पर इति । तस्मात्पूर्वोक्तात्सर्वव्यक्तीनामुत्पत्तिप्रलयहेतोरव्यक्तात्त्वन्यो भिन्नो विलक्षणश्चाक्षराख्यो भावः परमात्मा स्वयमस्मादव्यक्तात् कारणाव्यक्ताच्च भिन्न एव भवति । न व्यज्यते प्रमाणैः सर्वैर्मातुं न शक्यत इत्यव्यक्तोऽप्रमेयश्च । ननु उभयोरप्यव्यक्तत्वाविशेषात्कथमेतस्य तद्विलक्षणत्वमित्यत आह—पर इति । परः प्रकृष्टोऽनुत्तम इत्यर्थः । ‘अव्यक्तात्तु परः पुरुषः’ इति श्रुतेः । ननु कस्माद्धेतोरक्षरस्याव्यक्तात्प्रकृष्टत्वमित्यत आह—सनातन इति । सनातनोऽनादिर्नित्य इत्यर्थः । नित्यत्वं नाम भावस्य जन्मादिविक्रियाऽनाश्रयत्वमेव । नैवैतदव्यक्तस्यास्ति सच्छब्दवाच्यमविद्याशबलं ब्रह्म ब्रह्मणो व्यक्तमित्यव्यक्तस्य प्रथमविकारत्वश्रवणाद्विकारित्वाऽवरत्वादिकैर्धर्मैरक्षरसालक्षण्यमनुपपन्नमित्यर्थः । यदुक्तमक्षरस्य नित्यत्वं तदेव विस्पष्टयति—य इति । यः सनातनोऽव्यक्तोऽक्षरः परमात्मा स सर्वेषु भूतेष्वव्यक्कमहदादिषु कालतो ज्ञानतो वा नश्यत्सुअभावं गतेषु सत्सु स्वतो वा परतो वा न विनश्यति । कदापि नाशं न प्राप्नोतीत्यर्थः ।  
+एवं सत्त्वं चाक्षरस्य प्रतिपाद्याधुना यः सनातनो भावो व्यक्तः प्रतिपादितः स एवाक्षरः परमात्मेति तं प्राप्तानामपुनरावृत्तिं च प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पर इति । तस्मात्पूर्वोक्तभूतग्रामबीजभूतादव्यक्तात् परत्वेन विभानात् परः । तत्परत्वं कथमित्यत्र तद्विलक्षणत्वादित्याह—अन्य इति । तस्यापि व्यक्तत्वात्तदन्यत्वं कुत इति तत्राह—अव्यक्त इति । करणग्रामागोचरत्वादिदानींतनस्य तवाव्यक्तत्वं कुत इति तत्राह--सनातन इति । आदिमध्यान्तशून्यत्वेन प्रसिद्धस्य भूमात्मनो ऽव्यक्तत्वादेवं विशेषणविशिष्टः सनातनो यो भावो वर्तते सो ऽयं मद्भावो ब्रह्मादिस्तम्बान्तेषु सर्वेषु भूतेषु नश्यत्स्वपि न विनश्यति, परमार्थसत्यत्वादित्यर्थः ।  
+पूर्वोक्तो यो ऽव्यक्तो भावः तस्याक्षरत्वं साधयति--
+</details>
 </details>
 
 </div>
@@ -225,6 +248,11 @@ beginning from Brahma; nasyatsu, get destroyed.
 भगवति नीयते। किन्तु वाचकस्य तस्येत्याह -- **अव्यक्तमि**ति। कथं तर्हि
 भगवता व्यक्तस्य स्वस्थानत्वमुच्यते इत्यत आह -- **धामे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+But the Supreme, the Unmanifest, is a thing entirely different from the manifested, and He is eternal—He who does not perish when all the beings do perish.
+</details>
 </details>
 
 </div>
@@ -234,12 +262,18 @@ beginning from Brahma; nasyatsu, get destroyed.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥8.20 -- 8.22॥ सर्वतो लोकेभ्यः पुनरावत्तिः न तु मां परमेश्वरं +++(S K omit परमेश्वरम्)+++ प्राप्य इति स्फुटयति -- पर इत्यादि प्रतिष्ठितमित्यन्तम्। उक्तप्रकारं कालसंकलनाविवर्जितं तु वासुदेवतत्त्वम्। व्यक्तम् सर्वानुगतम् तत्त्वेऽपि अव्यक्तम् दुष्प्रापत्वात्। तच्च भक्तिलभ्यमित्यावेदितं प्राक्। तत्रस्थं च एतद्विश्वं यत्खलु अविनाशिरूपं ( स्वरूपम्) सदा तथाभूतम्। तत्र कः पुनःशब्दस्य आवृत्तिशब्दस्य चार्थः स हि मध्ये तत्स्वभावविच्छेदापेक्षः। न च सदातनविश्वोत्तीर्णविश्वाव्यतिरिक्त -- विश्वप्रतिष्ठात्मक +++(SNK n विश्वनिष्ठात्मक -- )+++ परबोधस्वातन्त्र्यस्वभावस्य श्रीपरमेश्वरस्य तद्भावप्राप्तिः +++(N -- प्राप्तस्य)+++ \[ संभवति \] येन स्वभावविच्छेदः कोऽपि कदाप्यस्ति \[इति कल्प्येत\]। अतो युक्तमुक्ततम् मामुपेत्य तु +++(VIII 16)+++ इति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 8.20 See Comment under 8.22
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+परस्तस्मात्तु भावोऽन्यो व्यक्ताव्यक्तः सनातनः ।  
+यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥ २० ॥
 </details>
 </details>
 
@@ -310,6 +344,16 @@ beginning from Brahma; nasyatsu, get destroyed.
 8.20 परः higher; तस्मात् than that; तु but; भावः existence; अन्यः
 another; अव्यक्तः unmanifested; अव्यक्तात् than the unmanifested; सनातनः
 Eternal; यः who; सः that; सर्वेषु all; भूतेषु beings; नश्यत्सु when destroyed; न not; विनश्यति is destroyed.Commentary Another unmanifested in the ancient or eternal Para Brahman Who is distinct from the Unmanifested (Avyakta or Primordial Nature); Who is of ite a different nature. It is superior to Hiranyagarbha (the Cosmic Creative Intelligence) and the Unmanifested Nature because It is their cause. It is not destroyed when all the beings from Brahma down to the ants or the blade of grass are destroyed. (Cf.XV.17)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Beyond this Unmanifest there is another unmanifest eternal Being that does not perish when all creatures perish.
+</details>
+
+<details><summary>Telang</summary>
+
+But there is another entity, unperceived and eternal, and distinct from this unperceived (principle), which is not destroyed when all entities are destroyed.
 </details>
 </details>
 

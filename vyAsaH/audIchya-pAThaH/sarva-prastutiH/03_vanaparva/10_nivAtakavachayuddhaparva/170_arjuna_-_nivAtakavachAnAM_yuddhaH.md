@@ -29,6 +29,11 @@ title_full = "170 अर्जुन और निवातकवचोंका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna continued, 'Then, O Bharata, vehemently rushed at me in battle in a body the Nivata-Kavachas, equipped with arms. And obstructing the course of the car, and shouting loudly, those mighty charioteers, hemming me in on all sides, covered me with showers of shafts. Then other demons of mighty prowess, with darts and hatchets in their hands, began to throw at me spears and axes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निवातकवचाः सर्वे वेगेन भारत।  
@@ -55,6 +60,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that mighty discharge of darts, with numerous maces and clubs incessantly hurled fell upon my car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -87,6 +97,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And other dreadful and grim-visaged smiters among the Nivata-Kavachas, furnished with bows and sharpened weapons, ran at me in fight. And in the conflict, shooting from the Gandiva sundry swift arrows coursing straight, I pierced each of them with ten.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +159,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they were driven back by those stone-whetted shafts of mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते कृता विमुखाः सर्वे मत्प्रयुक्तैः शिलाशितैः।  
@@ -164,6 +184,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then on my steeds being swiftly driven by Matali, they began to display various movements with the speed of the wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्गान् बहुविधांस्तत्र विचेरुर्वातरंहसः ।  
@@ -183,6 +208,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And being skilfully guided by Matali, they began to trample upon the sons of Diti. And although the steeds yoked unto that mighty chariot numbered hundreds upon hundreds, yet being deftly conducted by Matali, they began to move, as if they were only a few.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +238,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And by their tread, and by the rattling of the chariot wheels and by the vollies of my shafts, the Danavas began to fall by hundreds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +283,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And others accoutred in bows, being deprived of life, and having their charioteers slain, were carried about by the horses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +336,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, covering all sides and directions, all (the Danavas) skilled in striking entered into the contest with various weapons, and thereat my mind became afflicted. And I witnessed (this instance of) the marvellous prowess of Matali, viz., that he guided those fiery steeds with ease. Then, O king, in the conflict, with diverse fleet weapons I pierced by hundreds and by thousands (demons) bearing arms. And, O slayer of foes, seeing me thus range the field putting forth every exertion, the heroic charioteer of Sakra was well-pleased.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +397,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And oppressed by those steeds and that car, some (of them) met with annihilation; and others desisted from fight; while (other) Nivata-Kavachas, challenged by us in battle and being harassed with shafts offered opposition unto me, by (discharging) mighty showers of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्पर्धमाना इवास्माभिर्निवातकवचा रणे ।  
@@ -406,6 +456,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon, with hundreds and thousands of sundry fleet weapons inspired with the mantras relating to Brahma's weapons, I swiftly began to burn them. And being sore pressed by me, those mighty asuras waxing wroth afflicted me together, by pouring torrents of clubs and darts and swords. Then, O Bharata, I took up that favourite weapon of the lord of the celestials, Maghavan by name, prime and of fiery energy and by the energy of that weapon I cut into a thousand pieces the Tomaras, together with the swords and the tridents hurled by them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +538,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having cut off their arms I in ire pierced them each with ten shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाण्डीवाद्धि तदा संख्ये यथा भ्रमरपङ्क्तयः।  
@@ -502,6 +562,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in the field arrows were shot from the Gandiva like unto rows of black-bees; and this Matali admired. And their shafts also showered upon me; but those powerful (arrows) I cut off with my shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +593,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then on being struck the Nivata-Kavachas again covered me on all sides with a mighty shower of arrows. And having neutralised the force of the arrows by excellent swift and flaming weapons capable of baffling arms, I pierced them by thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यमानास्ततस्ते तु निवातकवचाः पुनः।  
@@ -547,6 +617,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And blood began to flow from their torn frames, even as in the rainy season waters run down from the summits of mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +669,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on being wounded by my fleet and straight-coursing shafts of the touch of Indra's thunder-bolt, they became greatly agitated. And their bodies were pierced at hundreds of places; and the force of their arms diminished.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्राशनिसमस्पर्शैर्वेगवद्भिरजिह्मगैः ।  
@@ -613,6 +693,11 @@ _अर्जुन बोले—_ भारत! तदनन्तर सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the Nivata-Kavachas fought me by (the help of) illusion.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

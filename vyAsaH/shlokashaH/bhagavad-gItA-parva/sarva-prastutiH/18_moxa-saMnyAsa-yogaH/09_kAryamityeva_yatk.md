@@ -42,6 +42,11 @@ title = "09 कार्यमित्येव यत्कर्म"
 
 18.9 When rites like obligatory and occasional ceremonies and the great sacrifices enjoined on one's station and stage in life, are practised for their own sake, as worship of Myself and as a duty, relinishing possessiveness and fruits - such abandonment is regarded as Sattvika. It is noted in Sattva. The idea is that it is rooted in the knowledge of the meaning of the Sastras as it really is. That Sattva generates the knowledge of things as they really are, has been taught in: 'From Sattva arises knowledge' (14.17), and it will be further declared: 'That reason by which one knows action and renunciation, what ought to be done and what ought not to be done, fear and fearlessness, bondage and release, O Arjuna, is Sattvika' (18.30).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘That is deemed Sātvika-Renunciation, where work is done as duty incumbent, but attachment resigned, as also fruit.’
+</details>
 </details>
 
 </div>
@@ -250,6 +255,7 @@ can become steadfast in it has to be stated, therefore the Lord says:
 तस्माद्भगवदकौशलोद्भावनमेव महदकौशलमिति द्रष्टव्यम्।
 </details>
 
+
 <details><summary>रामरायः - ९</summary>
 
 कार्यमिति। हे अर्जुन ! नियतं यत् कर्म सङ्गं त्यक्त्वा फलं च त्यक्त्वा कार्यमित्येव क्रियते, स त्यागः सात्त्विको मतः। आत्म- संस्कारं चित्तशुद्धिम्। प्रत्यवायो नरकादिः। आत्मनः स्वस्य। अज्ञ इति। आत्मतत्त्वानभिज्ञ इत्यर्थः। आत्मविद् हि स्वस्य चित्तस्य चासम्बन्धं पश्यन् कथं चित्तशुद्धिं कामयेत? कथं वा अपहतपाप्मन्यात्मनि प्रत्यवायपरिहारं कामयेत? नित्यकर्मस्विति। यत् कर्म क्रियत इति प्रागुक्तम् , तेष्वित्यर्थः। एवं च सः इत्यस्य तन्नित्यकर्मविषय इत्यर्थ इति सिद्धम्। तन्नित्यकर्मगतसङ्गफलविषय इति वा। एतेन सर्वकर्मफलत्यागरूपो यः सात्त्विकत्यागः स एव ‘यज्ञदानतपःकर्म न त्याज्यमिति चापरे’ इति श्लोकपरार्धोक्तः पक्षः, स एव च भगवदभिमत इति सिद्धम्। ततश्च कर्मण्यधिकृतः सर्वोऽप्यज्ञो नित्यं कर्म कृत्वा फलमेव परित्यजेत् , न तु कर्म संन्यसेदिति फलितम्। 
@@ -257,6 +263,23 @@ can become steadfast in it has to be stated, therefore the Lord says:
 ननु त्यागस्त्रिविधः सम्प्रकीर्तित इति त्यागशब्देन संन्यास एव ग्रहीतव्यः, ‘नियतस्य तु संन्यासः’ इत्युत्तरानुरोधात् , संन्या- सस्य प्रकृतत्वाच्च। तथा सति संन्यासः कर्मत्यागरूप एवेति कृत्वा कर्मत्यागविषया एव त्रयः प्रकारा दर्शनीयाः, न तु कर्मत्यागविषयौ द्वौ, फलत्यागविषय एकश्चेति; फलत्यागस्यासंन्यासत्वात्। प्रकृते तु राजसतामसत्यागौ कर्मत्यागावेव दर्शितौ; सात्त्विकत्यागस्तु फलत्यागो दर्शित इति कथं संन्यासस्य कर्मत्यागरूपस्य त्रैविध्यमिति चोदयति—नन्विति। परिहरति— नैष दोष इति। हेतुमाह— त्यागेति। त्यागसामान्येनेति। परित्यागांशमात्रसादृश्येनेत्यर्थः। संन्यासत्यागयोरिति भावः। तदेव सामान्यं दर्शयति—अस्ति हीति। स्तुतिं दर्शयति—तत्रेति। संन्यासत्यागयोर्मध्य इत्यर्थः। राजसात् तामसाच्च कर्मत्यागात् सात्त्विकः फलत्याग उत्कृष्ट इति स्तुत्यर्थं फलत्यागस्यापि संन्यासभेदान्तःप्रवेशनमिति भावः॥९॥
 
 [[८५७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whatever obligatory work is done, O Arjuna, merely because it ought to be done, abandoning attachment and also the fruit, that abandonment is deemed to be Sâttvic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कार्यमिति । विध्युल्लङ्घनभीत्या मुमुक्षया च कार्यं ममेदमवश्यं कर्तव्यमित्येव । कर्तव्यताबुद्धेर्विकल्पान्तरनिषेधार्थ एवकारः । मयेदं कर्मेश्वरप्रीतये करणीयमेवेति दृढनिश्चयवता मुमुक्षुणा नियतं विध्युक्तं यन्नित्यं तत्कर्म, सङ्गं कर्तृत्वाभिनिवेशं कामं वा फलं च । चः समुच्चयार्थः । यद्यपि स्वर्गकामः पशुकाम इतिवन्नित्यस्य कर्मणः फलं न श्रूयते तथापि फलाभावे ‘अहरहः संव्यामुपासीत’ इत्यादिकर्मविधेरुन्मत्तवाच इवानर्थक्यं स्यात्ततो यत्किंचित्फलं कल्पनीयमुपात्तदुरितक्षयलक्षणं तादृशफलं च फलकामनां च त्यक्त्वा परित्यज्येत्यर्थः । ननु फलानपेक्षायां सत्यां पुंसः प्रवृत्तिरेव न स्यादिति चेन्न । साधोर्विध्युल्लङ्घनभीत्यैव प्रवृत्तिसंभवात् । ‘श्रुतिस्मृतिभ्यां सुजनो नियम्यते’ इति स्मृतेर्विधे दन्तधावने कृते मुखशुद्धिवद्विना फलकामनया कर्मणि कृते कर्तुः ‘आपः शुन्धन्तु मैनसः’ ‘पापेभ्यो रक्षन्ताम्’ इत्यादियमन्त्रक्रियाशक्तिबलेन सत्त्वशुद्धिलक्षणं फलमर्थात्स्वयमेव सिद्ध्यति तत्फलं मोक्षश्चातस्तत्र कामसंकल्पादि न कर्तव्यं किंतु सङ्गं फलं च त्यक्त्वैवं नित्यं यत्कर्म कुरुते स त्यागः सात्विकः सत्वगुणनिष्पन्नत्वात्सात्विक इति मतः सतामिष्टत्वेनाभिमतः । कर्मफलभ्रंशाभावात्प्रत्यवायकृतानर्थाभावाच्च पूर्वोक्तत्यागद्वयापेक्षया सात्विककर्मफलत्यागः श्रेष्ठ इत्यर्थः ।  
+एवं तामसादि त्यागत्रयस्वरूपं प्रतिपाद्य बहुजन्मस्वीश्वरार्पणबुद्ध्या फलाभिसंधिरहिततया सात्विकत्यागनिष्ठया सम्यगनुष्ठितैर्यज्ञदानादिकर्मभिः सम्यक्संस्कृतत्वेन विशुद्धान्तःकरणस्य शमदमादिसत्वगुणसंपन्नस्य सात्विकत्यागेनान्तःकरणपरिपाकसिद्धेः फलमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कार्यमिति । हे अर्जुन ! नियतमवश्यकर्तव्यतया स्वाश्रमोचितं नित्यं कर्म, तत्र सङ्गं तत्फलं च त्यक्त्वा कार्यमित्येव क्रियत इति यत्तत्कर्म सङ्गफलत्यागः सात्त्विको मतः निश्चित इत्यर्थः ।  
+एवं सात्त्विकत्यागिनो लक्षणमाह—
 </details>
 </details>
 
@@ -273,6 +296,11 @@ can become steadfast in it has to be stated, therefore the Lord says:
 <details><summary>जयतीर्थः</summary>
 
 ॥18.9॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+That he does the enjoined Karma (duty) with the belief that it ought to be done, abandoning attachment and the fruit, that Tyâga is regarded Sâtvika.
 </details>
 </details>
 
@@ -368,6 +396,16 @@ action; नियतम् obligatory; क्रियते is performed; अ�
 attachment; त्यक्त्वा abandoning; फलम् fruit; च and; एव even; सः that;
 त्यागः abandonment; सात्त्विकः Sattvic (pure); मतः is regarded.Commentary A man of pure nature performs actions that have fallen to his lot in accordance with his capacity and his inherent nature. He is not filled with the pride that he is the performer of such actions nor does he hope for any gain therefrom.An ignorant man may think that the obligatory duties may produce their fruits for the performer by causing selfpurification and preventing the sin of omission or nonperformance. This sort of thinking and expectation of rewards also must be abandoned. Abandonment of the rewards of actions is praised in this verse.When a man does obligatory duties without agency and with unselfishness and egolessness his,mind is purified; his Antahkarana is prepared for the reception of the divine light or the dawn of Selfknowledge. He gradually becomes fit for devotion to knowledge
 (JnanaNishtha).The aspirant or seeker after liberation should be prepared to undergo physical sufferings. All acts of selfdiscipline and selfsacrifice entail physical suffering.This; again; is the central teaching of the Gita -- do your duty without attachment and selfish desires.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When obligatory work is performed, O Arjuna, only because it ought to be done, giving up attachment for it and its fruit—that relinquishment is regarded as Sāttvika.
+</details>
+
+<details><summary>Telang</summary>
+
+When prescribed action is performed, O Arguna! abandoning attachment and fruit also, merely because it ought to be performed, that is deemed (to be) a good abandonment.
 </details>
 </details>
 

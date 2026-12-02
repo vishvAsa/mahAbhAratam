@@ -45,6 +45,11 @@ title = "30 लेलिह्यसे ग्रसमानः"
 
 11.30 Devouring all these kings with Your flaming mouths, You lick them up, namely, lick up again and again in great anger. Your lips etc., are wet with their blood. Your fiery rays scorch the universe by the brilliant flow of radiance filling the whole universe. You have manifested Yourself in this terrible form for revealing Your limitless sovereignty as reested by me thus: 'Reveal Yourself to me completely'(11.4), so that I may realise Your limitless sovereignty.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Lappest Thou all round, with Thy fiery mouths, all the worlds, morsels-made. The lights of Thy fierce rays, Vishṇu! fill the Kosmos, and burn.
+</details>
 </details>
 
 </div>
@@ -119,6 +124,7 @@ Since You are of such a terrible nature, therefore-
 प्रज्वलतो ज्वलनस्येव प्रतपन्ति संतापं जनयन्ति। हे विष्णो व्यापनशील।
 </details>
 
+
 <details><summary>रामरायः - ३०</summary>
 
 लेलिह्यस इति। त्वं तु समन्ताज्ज्वलद्भिर्वदनैः समग्रान् लोकान् ग्रसमानःसन् लेलिह्यसे। हे विष्णो! तवोग्राः भासः तेजोभिः समग्रं जगदापूर्य प्रतपन्ति। भासो दीपादिस्थानीयाः सान्द्राः, तेजांसि तु प्रभास्थानीया विरला इति विवेकः। 
@@ -130,6 +136,23 @@ Since You are of such a terrible nature, therefore-
 [^१_५३६]: संतापं कुर्वन्ति इति विवरणात् संतापस्य कर्मणो धात्वर्थेऽन्तर्भाव इति भावः। वस्तुतस्तु जगत् इति कर्मणोऽत्रापि योजना युक्ता। 
 
 [[५३६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thou lickest up devouring all worlds on every side with Thy flaming mouths, filling the whole world with flames. Thy fierce rays are blazing forth, O Vishṇu.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+लेलिह्यस इति । ज्वलद्भिर्वह्निः प्रवर्याग्निवजाज्वल्यमानैर्वदनैः समन्तात्सर्वतः प्रविष्टान् समग्रानशेषान् लोकान् शत्रुजनान् ग्रसमानोन्तर्गिलन् सन् त्वं च जिह्वाभिर्लेलिह्यसे तालुलेहनं करोषि । हे विष्णो, तेजोभिः स्वप्रकाशैः समग्रं सर्वं जगदापूर्य व्याप्य तवोग्राः प्रचण्डा भासो दीप्तयः प्रतपन्ति ग्रीष्मार्कवत्त्तापं कुर्वन्ति ।  
+यस्मात्कल्पान्ते प्राणिनः कालान्तक इव महाशूरानपि प्रज्वलद्वदनैर्गिलसि । विचार्यमाणे महाद्भुतं तव कृत्यं तस्मात् को भवानिति पृच्छन्तं मां तव स्वरूपं ब्रूहीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+लेलिह्यस इति । हे विष्णो व्यापनशील ! समन्तात् ज्वलद्भिः वदनैः अग्रेण कार्यकरणसंघातेन समं विशिष्टाः समग्राः, तान् लोकान् भीष्मादीन् ग्रसमानो ऽन्तःप्रवेशयन्सन् त्वं लेलिह्यसे आस्वादयसे । तव भासो दीप्तयः उग्राः क्रूराः सत्यः तेजोभिः विस्फुरणैः समग्रं सकार्यं जगदापूर्य प्रतपन्ति संतापं कुर्वन्तीत्यर्थः ।  
+भगवद्रूपस्यार्जुनेन ज्ञातपूर्वत्वात् तस्य तज्जिज्ञासा कथमुदितेत्याशङ्क्यं भगवद्याथात्म्यापरिज्ञानात् जिज्ञासोचितेत्याह—
 </details>
 </details>
 
@@ -147,6 +170,11 @@ Since You are of such a terrible nature, therefore-
 
 ॥11.30॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+On every side swallowing all the worlds with Thy fiery tongue Thou lappest (them); Thy terrible rays fill the whole world with light and make it warm, O Vishnu.
+</details>
 </details>
 
 </div>
@@ -162,6 +190,24 @@ Since You are of such a terrible nature, therefore-
 <details><summary>शङ्करनारायणः</summary>
 
 11.30 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+लेलिह्यसे ग्रसमानः समन्ता-  
+ल्लोकान् समग्रान् वदनैर्ज्वलद्भिः ॥ ३१ ॥
+
+तेजोभिरापूर्य जगत् समग्रं  
+भासस्तवोग्राः प्रतपन्ति विष्णो ।  
+आख्याहि मे को भवानुग्ररूपो  
+नमोऽस्तु ते देववर प्रसीद ।  
+विज्ञातुमिच्छामि भवन्तमाद्यं  
+न हि प्रजानामि तव प्रवृत्तिम् ॥ ३२ ॥
+
+इमान् समग्रान् समस्तान् लोकान् समन्तात् सर्वतः  
+ज्वलद्भिर्वदनैः सानलैर्मुखैः ग्रसमानः कवलयन् लेलिह्यसे  
+अभीक्ष्णं लेक्षि आस्वादयसि । अत एव तवोग्रा भासः घोरदीप्तयः  
+समस्तं विश्वं तेजोभिः व्याप्य प्रतपन्ति देदीप्यन्ते ।
 </details>
 </details>
 
@@ -240,6 +286,16 @@ are burning, O Vishnu!
 flaming; तेजोभिः with radiance; आपूर्य filling; जगत् the world; समग्रम्
 the whole; भासः rays; तव Thy; उग्राः fierce; प्रतपन्ति are burning;
 विष्णो O VishnuCommentary Vishnu means allpervading; Vyapanasila.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+You are licking all these people on all sides while devouring them with Your flaming mouths; filling the entire world with its radiance, Your fierce glow is scorching it, O Vishnu.
+</details>
+
+<details><summary>Telang</summary>
+
+Swallowing all these people, you are licking them over and over again from all sides, with your blazing mouths. Your fierce splendours, O Vishnu! filling the whole universe with (their) effulgence, are heating it.
 </details>
 </details>
 

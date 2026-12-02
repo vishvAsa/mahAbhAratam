@@ -59,6 +59,13 @@ _युधिष्ठिरने पूछा—_ तात! बहुत-स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Many persons here that are not really of tranquil souls appear in outward form as men of tranquil souls. There are again others that are really of tranquil souls but that appear to be otherwise. How, O sire, shall we succeed in knowing these people?'
+
+"Bhishma said, 'In this connection is recited the old story of the discourse between a tiger and a jackal. Listen to it, O Yudhishthira!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -79,6 +86,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In ancient times, in a city called Purika, full of affluence, there was a king named Paurika. That worst of beings was exceedingly cruel and took delight in injuring others. On the expiry of the period of his life he obtained an undesirable end. In fact, stained by the evil acts of his human life, he was reborn as a jackal. Remembering his former prosperity, he became filled with grief and abstained from meat even when brought before him by others. And he became compassionate unto all creatures, and truthful in speech, and firm in the observance of austere vows. At the appointed time he took food which consisted of fruit that had dropped from the trees. That jackal dwelt in a vast crematorium and liked to dwell there. And as it was his birth place, he never wished to change it for a finer locality. Unable to endure the purity of his behaviour, the other members of his species, endeavoured to make him alter his resolve by addressing him in the following words fraught with humility: 'Though residing in this terrible crematorium, thou desirest yet to live in such purity of behaviour. Is not this a perversity of understanding on thy part, since thou art by nature an cater of carrion? Be thou our like. All of us will give thee food. Eat that which ought always to be thy food, abandoning such purity of conduct. Hearing these words of theirs, the jackal replied unto them, with rapt attention, in these sweet words fraught with reason and inculcating harmlessness to all: 'My birth has been low. It is conduct, however, that determines the race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरिकायां पुरि पुरा श्रीमत्यां पौरिको नृपः।  
@@ -98,6 +110,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire to behave in such a way that my fame may spread. Although my habitation is this crematorium, yet listen to my vows in respect of behaviour. One's own self is the cause of one's acts. The mode of life to which one may betake oneself is not the cause of one's religious acts. If one, while in the observance of a particular mode of life, slays a Brahmana, will not the sin of Brahmanicide attach to him? If, on the other hand, one gives away a cow while one is not in the observance of any particular mode of life, will that pious gift produce no merit? Moved by the desire of getting what is agreeable, ye are engaged in only filling your stomachs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +162,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Stupefied by folly ye do not see the three faults that are in the end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंस्रः सर्वभूतेषु सत्यवाक् सुदृढव्रतः।  
@@ -185,6 +207,15 @@ _भीष्मजी बोले—_ युधिष्ठिर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not like to adopt the life led by you, fraught as it is with evil both here and hereafter, and characterised as it is by such censurable loss of virtue occasioned by discontentment and temptation.' A tiger, celebrated for prowess, happened to overhear this conversation, and accordingly, taking the jackal for a learned person of pure behaviour, offered him such respectful worship as was suited to his own self and then expressed a wish for appointing him his minister.' [^g12_12_111_2_n1]
+
+[^g12_12_111_2_n1]: The meaning is that though born in a low race, that is no reason why I should act like a low person. It is conduct that determines the race and not the race that determines conduct. There may be pious persons therefore, in every race. The Burdwan version of this line is simply ridiculous,
+
+"The tiger said, 'O righteous personage, I know what thou art. Do thou attend to the duties of government with myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्मशाने तस्य चावासो गोमायोः सम्मतोऽभवत्।  
@@ -204,6 +235,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Enjoy whatever articles may be desired by thee, abandoning whatever may not suit thy taste.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +391,15 @@ _भीष्मजी बोले—_ युधिष्ठिर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards ourselves, we are known to be of a fierce disposition. We inform thee beforehand of this. If thou behavest with mildness, thou wilt be benefited and reap advantages for thyself.'--Honouring these words of that high-souled lord of all animals, the jackal, hanging down his head a little, said these words fraught with humility.' [^g12_12_111_3_n1]
+
+[^g12_12_111_3_n1]: Yatram means, as explained by the commentator, the duties of government.
+
+"The jackal said, 'O king of beasts, these words of thine with reference to myself are such as befit thee. It is also worthy of thee that thou shouldst seek for ministers of pure behaviour and conversant with duties and worldly affairs. Thou canst not maintain thy greatness without a pious minister, O hero, or with a wicked minister that is on the look-out for putting an end to the very life. Thou shouldst, O highly blessed one, regard those amongst thy ministers that are devoted to thee, that are conversant with policy, that are independent of one another, desirous of crowning thee with victory, unstained by covetousness, free from deceit, possessed of wisdom ever engaged in thy good, and endued with great mental vigour, even as thou regardest thy preceptors or parents. But, O king of beasts, as I am perfectly contented with my present position, I do not desire to change it for anything else.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्तः स्वार्थलोभेन केवलं भक्षणे रताः।  
@@ -436,6 +481,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! इस व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not covet luxurious enjoyments or the happiness that arises from them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौम्य विज्ञातरूपस्त्वं गच्छ यात्रां मया सह।  
@@ -460,6 +510,11 @@ _व्याघ्र बोला—_ सौम्य! मैं तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+My conduct, again, may not agree with that of thy old servants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +618,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If they happen to be of wicked conduct, they will produce disunion between thee and me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहायाननुरक्तांश्च नयज्ञानुपसंहितान् ।  
@@ -585,6 +645,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dependence upon another, even if that other happens to be possessed of splendour, is not desirable or praiseworthy. I am of cleansed soul, I am highly blessed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वेव मम संतोषाद् रोचतेऽन्यन्मृगाधिप।  
@@ -604,6 +669,13 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am incapable of showing severity to even sinners. I am of great foresight. I have capacity for great exertion. I do not look at small things. I am possessed of great strength. I am successful in acts.
+
+I never act fruitlessly. I am adorned with every object of enjoyment. I am never satisfied with a little.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +733,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have never served another. I am, besides, unskilled in serving. I live according to my pleasure in the woods. All who live by the side of kings have to endure great pain in consequence of evil speeches against themselves. Those, however, that reside in the woods pass their days, fearlessly and without anxiety, in the observance of vows. The fear that arises in the heart of a person who is summoned by the king is unknown to persons passing their days contentedly in the woods, supporting life upon fruits and roots. Simple food and drink obtained without effort, and luxurious food procured with fear, widely differ from each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्घदर्शी महोत्साहः स्थूललक्ष्यो महाबलः।  
@@ -692,6 +769,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Reflecting upon these two, I am of opinion that there is happiness where there is no anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं तु स्वेनास्मि संतुष्टो दुःखवृत्तिरनुष्ठिता।  
@@ -722,6 +804,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A few only amongst those that serve kings are justly punished for their offences.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +861,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A large number of them, however, suffer death under false accusations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पानीयं वा निरायासं स्वाद्वन्नं वा भयोत्तरम्।  
@@ -824,6 +916,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, notwithstanding all this, thou appointest me, O king of beasts, as thy minister, I wish to make a compact with thee in respect of the behaviour thou shouldst always adopt towards me. Those words that I shall speak for thy good should be listened to and regarded by thee. The provision which thou wilt make for me shall not be interfered with by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वेतन्मया कार्यं मृगेन्द्र यदि मन्यसे।  
@@ -843,6 +940,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall never consult with thy other ministers. If I do, desirous of superiority as they are they will then impute diverse kinds of faults to me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -869,6 +971,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meeting with thee alone and in secret I shall say what is for thy good. In all matters connected with thy kinsmen, thou shalt not ask me what is for thy good or what is otherwise. Having consulted with me thou shalt not punish thy other ministers afterwards, yielding to rage thou shalt not punish my followers and dependants.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -909,6 +1016,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the jackal, the king of beasts answered him, saying, 'Let it be so,' and showed him every honour. The jackal then accepted the ministership of the tiger. Beholding the jackal treated with respect and honoured in all his acts, the old servants of the king, conspiring together, began ceaselessly to display their hatred towards him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -955,6 +1067,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those wicked persons at first strove to gratify and win him over with friendly behaviour and make him tolerate the diverse abuses that existed in the taste. Despoilers of other people's property, they had long lived in the enjoyment of their perquisites. Now, however, being ruled by the jackal, they were unable to appropriate anything belonging to others. Desirous of advancement and prosperity, they began to tempt him with sweet speeches. Indeed, large bribes even were offered to allure his heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा सुकृतं दृष्ट्वा पूज्यमानं स्वकर्मसु।  
@@ -981,6 +1098,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of great wisdom, the jackal showed no signs of yielding to those temptations.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रबुद्ध्या च गोमायुं सान्त्वयित्वा प्रसाद्य च।  
@@ -1000,6 +1122,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then some amongst them, making a compact amongst themselves for effecting his destruction, took away the well-dressed meat that was intended for and much desired by the king of beasts, and placed it secretly in the house of the jackal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1040,6 +1167,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The jackal knew who had stolen the meat and who had conspired to do it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1092,6 +1224,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But though he knew everything, he tolerated it for a particular object.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदर्थं चाप्यपहृतं येन तच्चैव मन्त्रितम्।  
@@ -1116,6 +1253,13 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He had made a compact with the king at the time of his accepting the ministership, saying, 'Thou desirest my friendship, but thou shalt not, O monarch, mistrust me without cause.'
+
+"Bhishma continued, 'When the king of beasts, feeling hungry, came to eat, he saw not the meat that was to have been kept ready for his dinner. The king then ordered, 'Let the thief be found out.' His deceitful ministers represented unto him that the meat kept for him had been stolen away by his learned minister, the jackal, that was so proud of his own wisdom. Rearing Of this injudicious act on the part of the jackal, the tiger became filled with rage. Indeed, the king, giving way to his wrath, ordered his minister to be slain. Beholding the opportunity, the former ministers addressed the king, saying, 'The jackal is ever ready to take away from all of us the means of sustenance.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1163,6 +1307,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having represented this they once more spoke of the jackal's act of robbing the king of his food. And they said, 'Such then is his act! What is there that he would not venture to do? He is not as thou hadst heard. He is righteous in speech but his real disposition is sinful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगराजेन चाज्ञप्तं दृश्यतां चोर इत्युत।  
@@ -1190,6 +1339,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A wretch in reality, he has disguised himself by putting on a garb of virtue. His behaviour is really sinful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरोषस्त्वथ शार्दूलः श्रुत्वा गोमायुचापलम् ॥ ५० ॥  
@@ -1216,6 +1370,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For serving his own ends he had practised austerities in the matter of diet and of vows. If thou disbelievest this, we will give thee ocular proof.' Having said this, they immediately caused that meat to be discovered by entering the jackal's abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1251,6 +1410,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ascertaining that the meat was brought back from the jackal's house and hearing all those representations of his old servants, the king ordered, saying, 'Let the jackal be slain.' Hearing these words of the tiger, his mother came to that spot for awakening son's good sense with beneficial counsels. The venerable dame said, 'O son, thou shouldst not accept this accusation fraught with deceit. Wicked individuals impute faults to even an honest person, moved by envy and rivalry. Enemies desirous of a quarrel cannot endure the elevation of an enemy brought about by his high feats. Faults are ascribed to even a person of pure soul engaged in penances. With respect to even an ascetic living in the woods and employed in his own (harmless) acts, are raised three parties, viz., friends, neutrals, and foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तस्येदृशं कर्म किं तेन न कृतं भवेत्।  
@@ -1270,6 +1434,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that are rapacious hate them that are pure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1316,6 +1485,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The idle hate the active. The unlearned hate the learned.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1384,6 +1558,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The poor hate the rich. The unrighteous hate the righteous.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मसंघर्षजैर्दोषैर्दुष्येताशुचिभिः शुचिः ।  
@@ -1438,6 +1617,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The ugly hate the beautiful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लुब्धानां शुचयो द्वेष्याः कातराणां तरस्विनः ॥ ६१ ॥  
@@ -1467,6 +1651,13 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Many amongst the learned, the unlearned, the rapacious, and the deceitful, would falsely accuse an innocent person even if the latter happens to be possessed of the virtues and intelligence of Vrihaspati himself. If meat had really been stolen from thy house in thy absence, remember, the jackal refuses to take any meat that is even given to him. Let this fact be well considered (in finding out the thief).
+
+Wicked persons sometimes put on the semblance of the good, and they that are good sometimes wear the semblance of the wicked. Diverse kinds of aspect are noticeable in creatures. It is, therefore, necessary to examine which is which. The firmament seems to be like the solid base of a vessel. The fire-fly seems to be like the actual spark of fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहवः पण्डिता मूर्खा लुब्धा मायोपजीविनः।  
@@ -1486,6 +1677,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In reality, however, the sky has no base and there is no fire in the fire-fly. You see, there is necessity. therefore, for scrutiny in respect of even such things as are addressed to the eye. If a person ascertains everything after scrutiny, he is never called upon to indulge in any kind of regret afterwards.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1507,6 +1703,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is not at all difficult, O son, for a master to put his servant to death. Forgiveness, however, in persons possessed of power, is always praiseworthy and productive of renown. Thou hadst made the jackal thy first minister. In consequence of that act, thou hadst earned great fame among all neighbouring chiefs. A good minister cannot be obtained easily. The jackal is thy well-wisher. Let him, therefore, be supported. The king who regards a really innocent person falsely accused by his enemies to be guilty, soon meets the destruction in consequence of the wicked ministers that lead him to that conviction.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असभ्याः सभ्यसंकाशाः सभ्याश्चासभ्यदर्शनाः ।  
@@ -1526,6 +1727,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the tiger's mother had concluded her speech, a righteous agent of the jackal, stepping out of that phalanx of his foes, discovered everything about the manner in which that false accusation had been made.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1597,6 +1803,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The jackal's innocence being made manifest, he was acquitted and honoured by his master.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थापितोऽयं त्वया पुत्र सामन्तेष्वपि विश्रुतः।  
@@ -1636,6 +1847,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king of beasts affectionately embraced him again and again.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1682,6 +1898,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The jackal, however, who was conversant with the science of policy, burning with grief, saluted the king of beasts and solicited his permission for throwing away his life by observing the Praya vow. The tiger, casting upon the virtuous jackal his eyes expanded with affection and honouring hit' with reverential worship, sought to dissuade him from the accomplishment of his wishes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञाप्य मृगेन्द्रं तु गोमायुर्नीतिशास्त्रवित्।  
@@ -1727,6 +1948,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The jackal, beholding his master agitated with affection, bowed down to him and in a voice choked with tears said these words: 'Honoured by thee first, I have afterwards been insulted by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं स गोमायुरालोक्य स्नेहादागतसम्भ्रमम्।  
@@ -1746,6 +1972,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy behaviour towards me is calculated to make me an enemy of thine. It is not proper therefore, that I should any longer dwell with thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1770,6 +2001,13 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Servants that are discontented, that have been driven from their offices, or degraded from the honours that were theirs, that have brought destitution upon themselves, or have been ruined by their enemies (through the wrath of their master). that have been weakened, that are rapacious, or enraged, or alarmed, or deceived (in respect of their employers), that have suffered confiscation, that are proud and desirous of achieving great feats but deprived of the means or earning wealth, and that burn with grief or rage in consequence of any injury done to them, always wait for calamities to overtake their masters.
+
+Deceived, 'they leave their masters and become effective instruments in the hands of foes. I have been insulted by thee and pulled down from my place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1814,6 +2052,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How wilt thou trust me again? How shall I (on my part) continue to dwell with thee? Thinking me to be competent thou tookest me, and having examined me thou hadst placed me in office. Violating the compact then made (between us) thou hast insulted me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवमानेन युक्तस्य स्थानभ्रष्टस्य वा पुनः।  
@@ -1834,6 +2077,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If one speaks of a certain person before others as possessed of righteous behaviour, one should not, if desirous of maintaining one's consistency. afterwards describe the same person as wicked. I who have thus been disregarded by thee cannot any longer enjoy thy confidence. On my part, when I shall see thee withdraw thy confidence from me, I shalt be filled with alarm and anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थ इति संगृह्य स्थापयित्वा परीक्षितः।  
@@ -1853,6 +2101,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thyself suspicious and myself in alarm, our enemies will be on the look-out for opportunities for injuring us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1900,6 +2153,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy subjects will, as a consequence, become anxious and discontented.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शंकितस्त्वमहं भीतः परच्छिद्रानुदर्शिनः ।  
@@ -1920,6 +2178,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such a state of things has many faults. The wise do not regard that situation happy in which there is honour first and dishonour afterwards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखेन श्लिष्यते भिन्नं श्लिष्टं दुःखेन भिद्यते।  
@@ -1939,6 +2202,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is difficult to reunite the two that have been separated, as, indeed, it is difficult to separate the two that are united.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1996,6 +2264,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If persons reunited after separation approach one another again, their behaviour cannot be affectionate.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकस्मात् प्रक्रिया नॄणामकस्माच्चापकर्षणम् ।  
@@ -2027,6 +2300,15 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No servant is to be seen who is moved (in what he does) by only the desire of benefiting his master.
+
+Service proceeds from the motive of doing good to the master as also one's own self. All acts are undertaken from selfish motives. Unselfish acts or motives are very rare. Those kings whose hearts are restless and unquiet cannot acquire a true knowledge of men. Only one in a hundred can be found who is either able or fearless. The prosperity of men, as also their fall, comes of itself. Prosperity and adversity, and greatness, all proceed from weakness of understanding."
+
+"Bhishma continued, 'Having said these conciliatory words fraught with virtue, pleasure, and profit, and having gratified the king, the jackal retired to the forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंविधं सान्त्वमुक्त्वा धर्मकामार्थहेतुमत् ।  
@@ -2051,6 +2333,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without listening to the entreaties of the king of beasts, the intelligent jackal cast off his body by sitting in praya and proceeded to heaven (as the reward of his good deeds on earth).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

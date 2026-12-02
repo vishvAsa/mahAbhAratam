@@ -31,6 +31,11 @@ title_full = "333 शुकदेवजीकी परमपद-प्राप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, Having ascended the summit of the mountain, O Bharata, the son of Vyasa sat down upon a level spot free from blades of grass and retired from the haunts of other creatures. Agreeably to the direction of the scriptures and to the ordinances laid down, that ascetic, conversant with the gradual order of the successive processes of Yoga, held his soul first in one place and then in another, commencing from his feet and proceeding through all the limbs. Then when the Sun had not risen long, Suka sat, with his face turned Eastwards, and hands and feet drawn in, in an humble attitude.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा वचनं ब्रह्मर्षिः सुमहातपाः।  
@@ -84,6 +89,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In that spot where the intelligent son of Vyasa sat prepared to address himself to Yoga, there were no flocks of birds, no sound, and no sight that was repulsive or terror-inspiring.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उल्कापाता दिशां दाहो भूमिकम्पस्तथैव च।  
@@ -124,6 +134,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He then beheld his own Soul freed from all attachments. Beholding that highest of all things, he laughed in joy. He once more set himself pre-pared to Yoga for attaining to the path of Emancipation. Becoming the great master of Yoga, he transcended the element of space. He then circumambulated the celestial Rishi Narada, and represented unto that foremost of Rishis the fact of his having addressed himself to the highest Yoga. [^g12_12_333_1_n1]
+
+[^g12_12_333_1_n1]: Jahasa hasam is an instance in Sanskrit of the cognate government of neuter verbs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न बभासे सहस्रांशुर्न जज्वाल च पावकः।  
@@ -143,6 +160,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Suka said,--I have succeeded in beholding the path (of Emancipation), I have addrest myself to it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +210,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blessed be thou, O thou of wealth of penances!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +269,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, through thy grace, O thou of great splendour, attain to an end that is highly desirable!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महानभूच्छब्दो दिवि सर्वदिवौकसाम् ॥ १२ ॥  
@@ -267,6 +299,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said,--'Having received the permission of Narada, Suka the son of the Island-born Vyasa saluted the celestial Rishi and once more set himself to Yoga and entered the element of space. Ascending then from the breast of the Kailasa mountain, he soared into the sky. Capable of traversing through the welkin, the blessed Suka of fixed conclusion, then identified himself with the element of Wind. As that foremost of regenerate ones, possessed of effulgence like that of Garuda, was traversing through the skies with the speed of the wind or thought, all creatures, cast their eyes upon him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +332,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with the splendour of fire or the Sun, Suka then regarded the three worlds in their entirety as one homogenous Brahma, and proceeded along that path of great length. Indeed, all creatures mobile and immobile, cast their eyes upon him as he proceeded with concentrated attention, and a tranquil and fearless soul. All creatures, agreeably to the ordinance and according to their power, worshipped him with reverence. The denizens of heaven rained showers of celestial flowers upon him. Beholding him, all the tribes of Apsaras and Gandharvas became filled with wonder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +368,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Rishis also, that were crowned with success, became equally amazed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मन्दाकिनीं रम्यामुपरिष्टादभिव्रजन् ॥ १६ ॥  
@@ -351,6 +398,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they asked themselves,--who is this one that has attained to success by his penances?--With gaze with-drawn from his own body but turned upwards he is filling us all with pleasure by his glances!--Of highly righteous soul and celebrated through-out the three worlds, Suka proceeded in silence, his face turned towards the East and gaze directed towards the sun. As he proceeded, he seemed to fill the entire welkin with an all-pervading noise. Beholding him coming in that way, all the tribes of the Apsaras, struck with awe, O king, became filled with amazement.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +586,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Headed by Panchachuda and others, they looked at Suka with eyes expanded by wonder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रभृति चाद्यापि शब्दानुच्चारितान् पृथक् ॥ २५ ॥  
@@ -559,6 +616,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they asked one another, saying;--What deity is this one that has attained to such a high end?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -613,6 +675,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, he comes hither, freed from all attachments and emancipated from all desires!--Suka then proceeded to the Malaya mountains where Urvasi and Purvachitti used to dwell always. Both of them beholding the energy of the son of the great regenerate Rishi, became filled with wonder. And they said,--Wonderful is this concentration of attention (to Yoga) of a regenerate youth who was accustomed to the recitation and study of the Vedas! Soon will he traverse the entire welkin like the Moon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मन्दाकिनीतीरे क्रीडन्तोऽप्सरसां गणाः ॥ २८ ॥  
@@ -666,6 +733,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was by dutiful service and humble ministrations towards his sire that he acquired this excellent understanding.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं देवगन्धर्ववृतो महर्षिगणपूजितः ।  
@@ -690,6 +762,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is firmly attached to his sire, possessed of austere penances, and is very much loved by his sire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नेर्भूमेरपां वायोरन्तरिक्षस्य चैव ह।  
@@ -712,6 +789,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, why has he been dismissed by his inattentive father to proceed (thus) along a way whence there is no return?--Hearing these words of Urvasi, and attending to their import, Suka, that foremost of all persons conversant with duties, cast his eyes on all sides, and once more beheld the entire welkin, the whole Earth with her mountains and waters and forests, and also all the lakes and rivers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गतिं परमां प्राप्तो दुष्प्रापामजितेन्द्रियैः।  
@@ -732,6 +814,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the deities also of both sexes, joining their hands, paid reverence to the son of the Island-born Rishi and gazed at him with wonder and respect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत् स्थास्यन्ति गिरयो यावत् स्थास्यन्ति सागराः।  
@@ -751,6 +838,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That foremost of all righteous men, Suka, addressing all of them, said these words,--If my sire follow me and repeatedly call after me by my name, do all of you together return him an answer for me. Moved by the affection all of you bear for me, do you accomplish this request of mine!--Hearing these words of Suka, all the points of the compass, all the forest, all the seas, all the rivers, and all the mountains, answered him from every side, saying,--We accept thy command, O regenerate one! It shall be as thou sayst! It is in this way that we answer the words spoken by the Rishi!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

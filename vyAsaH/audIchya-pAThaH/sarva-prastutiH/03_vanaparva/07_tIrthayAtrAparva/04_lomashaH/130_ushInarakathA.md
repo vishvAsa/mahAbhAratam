@@ -29,6 +29,11 @@ title_full = "130 विभिन्न तीर्थोंकी महिम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'O son of Bharata's race! If mortals breathe their last at this spot, they go to heaven. O king! Thousands upon thousands of men come to this place to die.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह मर्त्यास्तनूस्त्यक्त्वा स्वर्गं गच्छन्ति भारत।  
@@ -63,6 +68,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A blessing was pronounced on this spot by Daksha, when he was engaged in sacrifice here, (in these words), 'Those men that shall die at this spot shall win a place in heaven.' Here is the beautiful and sacred river, Saraswati, full of water: and here, O lord of men, is the spot known as Vinasana, or the place where the Saraswati disappeared.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाशीः प्रयुक्ता हि दक्षेण यजता पुरा।  
@@ -87,6 +97,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here is the gate of the kingdom of the Nishadas and it is from hatred for them that the Saraswati entered into the earth in order that the Nishadas might not see her. Here too is the sacred region of Chamashodbheda where the Saraswati once more became visible to them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वारं निषादराष्ट्रस्य येषां दोषात् सरस्वती।  
@@ -108,6 +123,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And here she is joined by other sacred rivers running seawards. O conqueror of foes, here is that sacred spot known by the name of Sindhu--where Lopamudra accepted the great sage Agastya as her lord and, O thou whose effulgence is like unto that of the sun, here is the sacred tirtha called Prabhasa, the favoured spot of Indra and which removeth all sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +173,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yonder is visible the region of Vishnupada. And here is the delightful and sacred river, Vipasa. From grief for the death of his sons the great sage Vasistha had thrown himself into this stream, after binding his limbs. And when he rose from the water, lo! he was unfettered. Look, O king with thy brothers at the sacred region of Kasmeera, frequented by holy sages.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् विष्णुपदं नाम दृश्यते तीर्थमुत्तमम्।  
@@ -181,6 +206,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here, O scion of Bharata's race, is the spot, where a conference took place between Agni and the sage Kasyapa, and also between Nahusha's son and the sages of the north.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +247,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O great prince, Yonder is the gate of the Manasasarovara. In the midst of this mountain, a gap hath been opened by Rama. And here.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् द्वारं महाराज मानसस्य प्रकाशते।  
@@ -241,6 +276,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O prince of prowess incapable of being baffled, is the well-known region of Vatikhanda, which, although adjacent to the gate of Videha, lieth on the north of it. And O bull among men, there is another very remarkable thing connected with this place,--namely, that on the waning of every yuga, the god Siva, having the power to assume any shape at will, may be seen with Uma and his followers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +313,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In Yonder lake also people desirous of securing welfare to the family, propitiate with sacrifices the holder of the great bow Pinaka, in the month of Chaitra. And persons of devotion having passions under control, performing their ablutions in this lake, become free from sins and, without doubt, attain to the holy regions. Here is the sacred tirtha called Ujjanaka, where the holy sage Vasistha with his wife Arundhati and also the sage Yavakri obtained tranquillity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +358,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 
 पावकिः स्कन्दः शान्तवान् शमं प्राप । वसिष्ठोऽपि शान्तवान् ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यमकीर्यत्र शान्तवान् इत्यत्र यमं प्रति कीरीवत् शुकीवत् आर्तस्वरं कुर्वन् वसिष्ठः यमकीः इत्युच्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -322,6 +372,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Yonder is the lake Kausava, where grown the lotuses called Kausesaya, and here also is the sacred hermitage of Rukmini, where she attained peace, after conquering that evil passion, anger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +409,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think, O prince, that thou hast heard something about that man of meditations, Bhrigutunga. There, O king, before thee is that lofty peak.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाधीनां समासस्तु पाण्डवेय श्रुतस्त्वया।  
@@ -379,6 +439,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O foremost of kings, yonder is Vitasta, the sacred stream that absolveth men from all sins. The water of this stream is extremely cool and limpid, and it is largely used by the great sages.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वितस्तां पश्य राजेन्द्र सर्वपापप्रमोचनीम्।  
@@ -399,6 +464,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O prince, behold the holy rivers Jala and Upajala, on either side of the Yamuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलां चोपजलां चैव यमुनामभितो नदीम्।  
@@ -408,6 +478,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यमुना नदीके दोनों पार्श्वमें जला और उपजला नामकी दो नदियोंका दर्शन करो, जहाँ राजा उशीनरने यज्ञ करके इन्द्रसे भी ऊँचा स्थान प्राप्त किया था॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+औशीनरो वै यत्र इत्यत्र औशीनरः शिबिः ।
 </details>
 </details>
 
@@ -444,6 +519,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By performing a sacrifice here, king Usinara surpassed in greatness Indra himself. And, O descendant of Bharata, desirous of testing Usinara's merit and also of bestowing boons on him, Indra and Agni presented themselves at his sacrificial ground. And Indra assuming the shape of a hawk, and Agni that of a pigeon, came up to that king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जिज्ञासमानौ वरदौ महात्मानमुशीनरम् ।  
@@ -463,6 +543,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the pigeon in fear of the hawk, fell upon the king's thigh, seeking his protection.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

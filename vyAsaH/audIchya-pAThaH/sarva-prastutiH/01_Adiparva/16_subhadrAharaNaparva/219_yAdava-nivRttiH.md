@@ -65,6 +65,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 इतिकृत्यताम् अग्रेतनीम् इतिकर्तव्यताम् ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विपृथुश्रवा इत्यत्र विपृथुरिति लोके श्रवः श्रवणं यस्य स तथोक्तः विपृशुरित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -106,6 +111,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Subhadra-harana Parva continued)
+
+"Vaisampayana said, 'Then Dhananjaya, informed of the assent of Yudhishthira, and ascertaining, O Janamejaya, that the maiden had gone to the Raivataka hill, obtained the assent of Vasudeva also, after having settled in consultation with him all that required to be done. Then that bull of Bharata's race, that foremost of men, with Krishna's assent, riding in his well-built car of gold equipped with rows of small bells and with every kind of weapon and the clatter of whose wheels resembled the roar of the clouds and whose splendour was like unto that of a blazing fire and which struck terror into the hearts of all foes and unto which were yoked the steeds Saivya and Sugriva, himself accoutred in mail and armed with sword and his fingers encased in leathern gloves, set out, as it were, on a hunting expedition. Meanwhile Subhadra, having paid her homage unto that prince of hills, Raivataka and having worshipped the deities and made the Brahmanas utter benedictions upon her, and having also walked round the hill, was coming towards Dwaravati. The son of Kunti, afflicted with the shafts of the god of desire, suddenly rushed towards that Yadava girl of faultless features and forcibly took her into his car. Having seized that girl of sweet smiles, that tiger among men proceeded in his car of gold towards his own city (Indraprastha).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुभद्रा त्वथ शैलेन्द्रमभ्यर्च्यैव हि रैवतम्।  
@@ -127,6 +139,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 प्रदक्षिणं गिरेः कृत्वा प्रयतौ द्वारकां प्रति।  
 तामभिद्रुत्य कौन्तेयः प्रसह्यारोपयद्रथम्।  
 सुभद्रां चारिसर्वाङ्गीं कामबाणप्रपीडितः॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अन्तरेण सुभद्राम् इत्यत्र अन्तरेण मध्ये सुभद्रां त्वां च वक्तुं मामेवाकार्षीत् ।
+
+गुप्तः सेनानुयात्रेण इत्यत्र सेनामनुसृत्य यात्रा यस्य तेन विपृथुना ।
 </details>
 </details>
 
@@ -164,6 +183,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile, the armed attendants of Subhadra, beholding her thus seized and taken away, all ran, crying towards the city of Dwaraka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियमाणां तु तां दृष्ट्‌वा सुभद्रां सैनिका जनाः।  
@@ -183,6 +207,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reaching all together the Yadava court called by the name of Sudharma, they represented everything about the prowess of Partha unto the chief officer of the court.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +258,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The chief officer of the court, having heard everything from those messengers, blew his gold-decked trumpet of loud blare, calling all to arms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुब्धास्तेनाथ शब्देन भोजवृष्ण्यन्धकास्तदा ।  
@@ -250,6 +284,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Stirred up by that sound, the Bhojas, the Vrishnis, and the Andhakas began to pour in from all sides. Those that were eating left their food, and those that were drinking left their drink. Those tigers among men, those great warriors of the Vrishni and the Andhaka tribes, took their seats upon their thousand thrones of gold covered with excellent carpets and variegated with gems and corals and possessed of the lustre of blazing fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +337,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed they took their seats upon those thrones, like blazing fires receiving faggots to increase their splendour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वृष्णिवीरास्ते मदसंरक्तलोचनाः ।  
@@ -338,6 +382,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after they were seated in that court which was like unto a conclave of the celestials themselves, the chief officer of the court, assisted by those that stood at his back, spoke of the conduct of Jishnu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतानुच्चुक्रुशुः केचिद् रथान् योजयतेति च।  
@@ -368,6 +417,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 रथ, कवच और ध्वजाओंके लाये जाते समय चारों ओर उन नर-वीरोंके कोलाहलसे वहाँ बड़ी भारी तुमुल ध्वनि व्याप्त हो गयी॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तदाऽऽसीत्तुमुलं महान् इत्यत्र तुमुलः कोलाहलः । ऽकोलाहलः कलकलस्तुमुलो व्याकुलो रवऽ इति हलः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -377,6 +431,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The proud Vrishni heroes, of eyes red with wine, as soon as they heard of it, rose up from their seats, unable to brook what Arjuna had done. Some amongst them said, 'Yoke our cars', and some, 'Bring our weapons' and some said, 'Bring our costly bows and strong coats of mail; and some loudly called upon their charioteers to harness their cars, and some, from impatience, themselves yoked their horses decked with gold unto their cars. And while their cars and armours and standards were being brought, loud became the uproar of those heroes. Then Valadeva, white and tall as the peak of Kailasa, decked with garlands of wild flowers and attired in blue robes, and proud and intoxicated with drink, said these words:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +447,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 तदनन्तर कैलासशिखरके समान गौरवर्णवाले नील वस्त्र और वनमाला धारण करनेवाले बलरामजी उन यादवोंसे इस प्रकार बोले—॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वनमाली ततः क्षीब इत्यत्र क्षीबः मत्तः वनमाली हलधरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -397,6 +461,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Ye senseless men, what are ye doing, when Janardana sitteth silent?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +507,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without knowing what is in his mind, vainly do we roar in wrath! Let the high-souled Krishna give out what he proposeth. Accomplish promptly what he desireth to do.' Then all of them, hearing those words of Halayudha that deserved to be accepted, exclaimed, 'Excellent! Excellent!' They then all became silent.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते तद् वचः श्रुत्वा ग्राह्यरूपं हलायुधात्।  
@@ -463,6 +537,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Silence having been restored by the words of the intelligent Valadeva, they took their seats once more in that assembly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समं वचो निशम्यैव बलदेवस्य धीमतः।  
@@ -483,6 +562,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Rama, that oppressor of foes, spoke unto Vasudeva, saying, 'Why, O Janardana, sittest thou, gazing silently?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीद् वासुदेवं वचो रामः परंतपः।  
@@ -502,6 +586,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Achyuta, it was for thy sake that the son of Pritha had been welcomed and honoured by us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +632,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It seemeth, however, that that vile wretch deserved not our homage. What man is there born of a respectable family that would break the plate after having dined from it! Even if one desireth to make such an alliance, yet remembering all the services he hath received, who is there, desirous of happiness, that acts so rashly?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इच्छन्नेव हि सम्बन्धं कृतं पूर्वं च मानयन्।  
@@ -568,6 +662,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That Pandava disregarding us and thee too hath today outraged Subhadra, desiring (to compass) his own death. He hath placed his foot on the crown of my head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽवमन्य तथास्माकमनादृत्य च केशवम्।  
@@ -587,6 +686,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How shall I, O Govinda, tamely bear it? Shall I not resent it, even like a snake that is trodden upon?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +712,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alone shall I today make the earth destitute of Kauravas! Never shall I put up with this transgression by Arjuna.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य निष्कौरवामेकः करिष्यामि वसुंधराम्।  
@@ -627,6 +736,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then all the Bhojas, Vrishnis, and Andhakas, present there, approved of everything that Valadeva had said, deeply roaring like unto a kettle-drum or the clouds.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

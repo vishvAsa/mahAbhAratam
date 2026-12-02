@@ -31,6 +31,11 @@ title_full = "024 द्रौपदीका राजमहलमें लौ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'And beholding the Sutas slain, the citizens went to the king, and represented unto him what had happened, saying, 'O king, those mighty sons of the Sutas have all been slain by the Gandharvas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते दृष्ट्वा निहतान् सूतान् राज्ञे गत्वा न्यवेदयन्।  
@@ -56,6 +61,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, they lie scattered on the earth like huge peaks of mountains riven by thunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वज्रेण वै दीर्णं पर्वतस्य महच्छिरः।  
@@ -75,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sairindhri also, having been set free, returneth to thy palace in the city.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -96,6 +111,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, O king, if Sairindhri cometh, thy entire kingdom will be endangered. Sairindhri is endued with great beauty; the Gandharvas also here exceedingly powerful. Men again, without doubt, are naturally sexual.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथारूपा च सैरन्ध्री गन्धर्वाश्च महाबलाः।  
@@ -115,6 +135,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Devise, therefore, O king, without delay, such means that in consequence of wrongs done to Sairindhri, thy kingdom may not meet with destruction.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +161,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing those words of theirs, Virata, that lord of hosts, said unto them, 'Do ye perform the last rites of the Sutas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तद् वचनं श्रुत्वा विराटो वाहिनीपतिः।  
@@ -155,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let all the Kichakas be burnt, in one blazing pyre with gems and fragrant unguents in profusion.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +211,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And filled with fear, the king then addressed his queen Sudeshna, saying, 'When Sairindhri comes back, do thou tell her these words from me, 'Blessed be thou, O fair-faced Sairindhri.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदेष्णामब्रवीद् राजा महिषीं जातसाध्वसः।  
@@ -196,6 +236,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go thou whithersoever thou likest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छ सैरन्ध्रि भद्रं ते यथाकामं वरानने।  
@@ -215,6 +260,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king hath been alarmed, O thou of graceful hips, at the defeat already experienced at the hands of the Gandharvas. Protected as thou art by the Gandharvas, I dare not personally say all this to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +298,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A woman, however, cannot offend, and it is for this that I tell thee all this through a woman.'
+
+"Vaisampayana continued, 'Thus delivered by Bhimasena after the slaughter of the Sutas, the intelligent and youthful Krishna relieved from all her fears, washed her limbs and clothes in water, and proceeded towards the city, like a doe frightened by a tiger.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ मुक्ता भयात्‌ कृष्णा सूतपुत्रान् निरस्य च।  
@@ -270,6 +327,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding her, the citizens, O king, afflicted with the fear of the Gandharvas fled in all directions. And some of them went so far as to shut their eyes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्‌वा पुरुषा राजन् प्राद्रवन्त दिशो दश।  
@@ -290,6 +352,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And then, O king at the gate of the kitchen, the princess of Panchala saw Bhimasena staying, like an infuriate elephant of gigantic proportions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महानसद्वारि भीमसेनमवस्थितम् ।  
@@ -309,6 +376,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And looking upon him with wonder-expanded eyes, Draupadi, by means of words intelligible to them alone, said, 'I bow unto that prince of the Gandharvas, who hath rescued me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +406,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At these words of her, Bhima said, 'Hearing these words of hers in obedience to whom those persons were hitherto living in the city, they will henceforth range here, regarding themselves as freed from the debt.' [^g4_4_24_2_n1]
+
+[^g4_4_24_2_n1]: What Bhima says is this.--Then Gandharvas, your husbands, are always obedient to thee! If they have been able to do thee a service, they have only repaid a debt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +444,11 @@ _भीमसेन बोले—_ देवि! जो पुरुष तु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then she beheld the mighty-armed Dhananjaya, in the dancing-hall instructing king Virata's daughters in dancing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा नर्तनागारे धनंजयमपश्यत।  
@@ -385,6 +469,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And issuing with Arjuna from the dancing-hall, all those damsels came to Krishna who had arrived there, and who had been persecuted so sorely, all innocent though she was.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ता नर्तनागाराद् विनिष्क्रम्य सहार्जुनाः।  
@@ -394,6 +483,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उसके आनेका समाचार पाकर अर्जुनसहित वे सब कन्याएँ नृत्यगृहसे बाहर निकल आयीं और वहाँ आती हुई निरपराध सतायी गयी कृष्णाको देखने लगीं॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विनिष्क्रम्य सभाजना इत्यत्र ‘आनन्दनसभाजने’ इत्यमरः । सभाजनाः आनन्दयन्त्यः ।
 </details>
 </details>
 
@@ -409,6 +503,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they said, 'By good luck also it is, O Sairindhri, that thou hast been delivered from thy dangers. By good luck it is that thou hast returned safe. And by good luck also it is that those Sutas have been slain that had wronged thee, innocent though thou art.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +534,11 @@ _उसे देखकर कन्याओंने कहा—_ सैर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing this, Virhannala said, 'How hast thou, O Sairindhri, been delivered? And how have those sinful wretches been slain? I wish to learn all this from thee exactly as it occurred.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं सैरन्ध्रि मुक्तासि कथं पापाश्च ते हताः।  
@@ -460,6 +564,11 @@ _बृहन्नलाने पूछा—_ सैरन्ध्री! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sairindhri replied, 'O blessed Vrihannala, always passing thy days happily in the apartments of the girls, what concern hast thou with Sairindhri's fate to say?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहन्नले किं नु तव सैरन्ध्र्या कार्यमद्य वै।  
@@ -479,6 +588,11 @@ _सैरन्ध्री बोली—_ बृहन्नले! अब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou hast no grief to bear that Sairindhri hath to bear! It is for this, that thou askest me thus, distressed as I am in ridicule.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +624,11 @@ _सैरन्ध्री बोली—_ बृहन्नले! अब �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereat Vrihannala said, 'O blessed one, Vrihannala also hath unparalleled sorrows of her own.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहन्नलापि कल्याणि दुःखमाप्नोत्यनुत्तमम् ।  
@@ -531,6 +650,11 @@ _बृहन्नलाने कहा—_ कल्याणी! पशु�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तिर्यक् नीचं क्लीबत्वं तन्मयी योनिः शरीरं तत्र गता ॥२३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तिर्यग्योनिगतां बाले इत्यत्र तिर्यग्योनिः शिखण्डिनीवेषः ।
 </details>
 </details>
 
@@ -561,6 +685,11 @@ _बृहन्नलाने कहा—_ कल्याणी! पशु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+She hath become as low as a brute. Thou dost not, O girl, understand this. I have lived with thee, and thou, too hast lived with us. When, therefore, thou art afflicted with misery, who is it that will not, O thou of beautiful hips, feel it? But no one can completely read another's heart. Therefore it is, O amiable one, that thou knowest not my heart!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +722,11 @@ _बृहन्नलाने कहा—_ कल्याणी! पशु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then Draupadi, accompanied by those girls entered the royal abode, desirous of appearing before Sudeshna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सहैव कन्याभिर्द्रौपदी राजवेश्म तत्।  
@@ -612,6 +746,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when she came before the queen, Virata's wife addressed her at the command of the king, saying, 'Do thou, O Sairindhri, speedily go whithersoever thou likest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +779,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king, good betide thee, hath been filled with fear at this discomfiture at the hands of the Gandharvas. Thou art, O thou of graceful eye-brows, young and unparalleled on earth in beauty. Thou art, besides, an object of desire with men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा बिभेति ते भद्रे गन्धर्वेभ्यः पराभवात्।  
@@ -665,6 +809,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Gandharvas again, are exceedingly wrathful.' Thereat Sairindhri said, 'O beauteous lady, let the king suffer me to live here for only thirteen days more. Without doubt, the Gandharvas also will be highly obliged at this.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -714,6 +863,11 @@ _सैरन्ध्रीने कहा—_ भामिनि! मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They will then convey me hence and do what would be agreeable to Virata. Without doubt, the king, by doing this, with his friends, will reap great benefit.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

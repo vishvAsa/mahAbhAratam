@@ -29,6 +29,11 @@ title_full = "043 युधिष्ठिरद्वारा भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–3)</summary>
+
+"Vaisampayana said, 'After this king Yudhishthira of magnanimous soul caused the Sraddha rites to be performed of every one of his kinsmen slain in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषिक्तो महाप्राज्ञो राज्यं प्राप्य युधिष्ठिरः।  
@@ -85,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Dhritarashtra also of great fame, gave away, for the good of his sons in the other world, excellent food, and kine, and much wealth, and many beautiful and costly gems (unto the Brahmanas).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वामेकमाहुः पुरुषं त्वामाहुः सात्वतां पतिम्।  
@@ -109,6 +119,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 5–6)</summary>
+
+Yudhishthira accompanied by Draupadi, gave much wealth for the sake of Drona and the high-souled Karna, of Dhrishtadyumna and Abhimanyu, of the Rakshasa Ghatotkacha, the son of Hidimva, and of Virata, and his other well-wishers that had served him loyally, and of Drupada and the five sons of Draupadi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +174,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 7–9)</summary>
+
+For the sake of each of these, the king gratified thousands of Brahmanas with gifts of wealth and gems, and kine and clothes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +255,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 10–11)</summary>
+
+The king performed the Sraddha rite for the good in the next world, of every one of those kings also who had fallen in the battle without leaving kinsmen or friends behind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णधर्मस्त्वमेवादिर्वृषदर्भो वृषाकपिः ।  
@@ -290,6 +315,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 12–13)</summary>
+
+And the king also, for the good of the souls of all his friends, caused houses to be founded for the distribution of food, and places for the distribution of water, and tanks to be excavated in their names.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +377,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus paying off the debt he owed to them and avoiding the chance of censure in the world, the king became happy and continued to protect his subjects religiously.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गभस्तिनेमिः श्रीपद्मः पुष्करः पुष्पधारणः।  
@@ -372,6 +407,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He showed due honour, as before, unto Dhritarashtra, and Gandhari, and Vidura, and unto all the superior Kauravas and unto all the officers. Full of kindness, the Kuru king honoured and protected all those ladies also who had, in consequence of the battle, been deprived of their heroic husbands and sons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अम्भोनिधिस्त्वं ब्रह्मा त्वं पवित्रं धाम धामवित्।  
@@ -393,6 +433,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 16–17)</summary>
+
+The puissant king, with great compassion, extended his favours to the destitute and the blind and the helpless by giving them food, clothes and shelter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +490,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Freed from foes and having conquered the whole Earth, king Yudhishthira began to enjoy great happiness.'" [^g12_12_43_1_n1]
+
+[^g12_12_43_1_n1]: For if he had acted otherwise, he would have been called ungrateful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

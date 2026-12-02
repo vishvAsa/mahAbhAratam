@@ -44,6 +44,13 @@ title = "38 त्वमादिदेवः पुरुषः"
 
 11.38 You alone are all the knowers and all that must be known. You alone, abiding thus as the Self of all, are the 'Dhaman' (abode), namely, the goal to be attained. By You, O infinite of form, is the universe pervaded. By You the universe, composed of conscient beings and non-conscient matter, is 'Tatam', pervaded. You are the Primal God, the Ancient Person. You are the supreme resting place of the universe. The meaning is that You are the supreme foundation of the universe which constitutes Your body, as You are its Self. \[It is to be noted how Ramanuja derives here the meaning of 'individual self' for the word Aksara, which helps him to explain 'Kutasth'oksara ucchyate' in 15.16\] Arjuna says: 'Therefore You alone are expressed by the terms Vayu etc.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+37-37½. O Infinite! Devas'-Lord! Universe's Abode! Thou art the Imperishable, the Effect and the Cause, and What that is beyond. Thou art the Original Lord, the Ancient Purusha, the Superb Prop of the Kosmos.
+
+'Thou art the Knower and the Knowablefootnote{Vedyah = the 165th name of God. Vide: Sahasra-nāma-Bhāshya.}; the Superb Asylum; by Thee, O Infinite-formed! is the Kosmos filled.
+</details>
 </details>
 
 </div>
@@ -139,6 +146,7 @@ Further,
 अनन्तरूप अपरिच्छिन्नस्वरूप।
 </details>
 
+
 <details><summary>रामरायः - ३८</summary>
 
 त्वमिति। त्वमादिदेवः पुराणः पुरुषोऽसि। त्वमस्य विश्वस्य परं निधानमसि। त्वं वेत्ताऽसि। त्वं वेद्यं च। त्वं परं धामासि। हे अनन्तरूप! त्वया विश्वं ततम्। देवानामादिः आदिदेवः, आदिश्चासौ देवश्चादिदेव इति वा। यो हि ब्रह्मादिस्तम्बपर्यन्तदेवमनुष्यादि- भेदभिन्नचराचरसर्वप्राणिजातस्याप्राणिजातस्य च जगतः स्रष्टा स आदिदेव ईश्वरः परमात्मा। अयमेव प्रत्यगात्माऽपीत्याह— पुराणः पुरुष इति। प्रत्यगात्माऽप्यनादिरेवेति सूचयितुमाह— चिरन्तन इति। न च परमात्मैक एवानादिरिति वाच्यम् ; परमात्मन एव सर्वव्यापिनः शरीरेषु प्रत्यग्रूपेण स्थितत्वादिति। नन्वस्य जगत्स्रष्टृत्वे जगन्नाशकः क इत्यत आह— त्वमस्येति। आदिपदादवान्तर- प्रलयसंग्रहः। सर्वं जगत् प्रलये स्वात्मन्युपसंहरतीति, लयहेतुरयमेवेत्यर्थः। अत्र जगत आत्मनि स्थितिकथनान्मध्येऽपि जगद् आत्मन्येव वर्तत इति स्थितिहेतुरप्ययमेवेति सिद्धम्। 
@@ -150,6 +158,23 @@ Further,
 [^१_५४२]: प्रपञ्चस्य स्थितिः प्रपञ्चपदेन गृह्यते। 
 
 [[५४२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thou art the Primal God, the Ancient Purusha; Thou art the Supreme Abode of all this, Thou art the Knower and the Knowable and the Supreme Abode. By Thee is all pervaded, O Being of infinite forms.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+त्वमिति । पूर्णत्वात्पुरुषः स्वयं निर्विकारत्वात् पुराणः सनातनः । आदिदेवः जगत्कारणत्वादादिः स्वयमेव दीव्यत इति देवः । आदिश्चासौ देवश्चादिदेवः सृष्ट्यादिकर्ता मायोपाधिकः परमेश्वरस्त्वमेवास्य परिदृश्यमानस्य विश्वस्य निधानम् । मृदि घटादय इव जले तरङ्गादय इव यत्र महदादयो विकाराः सर्वे निधीयन्ते तन्निधानं जगद्बीजं माया च त्वमेवासि । बुद्धिं तद्विकारानहंकारममकारादीन् साक्षादव्यवधानेन सर्वदा यो वेत्ति जानाति स वेत्ता सर्वसाक्षी प्रत्यगात्मापि त्वमेवासि । तद्वेद्यं बुद्धितद्विकारादिसर्वदृश्यजातं त्वमेवासि । किंच परं सर्वदृश्यविलक्षणतया सर्वमहत्तमं मायातत्कार्यलेशसंबन्धशून्यं जीवेशजगदाभासकल्पनाधिष्ठानं नित्यशुद्धबुद्धमुक्तस्वभावं निर्विशेषं निराभासं नित्यानन्दैकरसमद्वितीयं यत्तुरीयं परं धाम परं ज्योतिः परं ब्रह्म तच्चापि त्वमेवासि । अनन्तमन्तशून्यं रूपं चिदात्मकं स्वरूपं यस्य स हे अनन्तरूप, यतस्त्वया ब्रह्मणा सद्रूपेण भ्रमकल्पितमिदं सर्वं ततं व्याप्तम् । येन यद्व्याप्तं तत्तन्मात्रमेवेति न्यायेन त्वया व्याप्तमिदं सर्वं त्वन्मात्रमेवातः सर्वं त्वमेव तेनैवानन्तरूपोऽसि त्वमद्वितीय इत्यर्थः ।  
+यस्मादेवं तस्मात्सर्वं त्वमेवेति ऽत्वं यज्ञस्त्वं विष्णुस्त्वं वषट्कारःऽ इत्यादिश्रुतिप्रसिद्धमर्थं प्रतिपादयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+त्वमिति । ब्रह्मादिदेवानामप्यादित्वात् आदिदेवस्त्वमेव; जीवरूपेण पुरीतति शयनात् तन्नियामकरूपेण तत्साक्षिरूपेण वा पुरुषो ऽपि त्वमेव । जीवेशादिविभागात् पुरा ऽपि नवत्वेन प्रसिद्धत्वात् पुराणश्चिरंतनो ऽपि त्वमेव । अवान्तरप्रलयादावस्य चेतनाचेतनात्मकविश्वस्य परं प्रकृष्टं निधानं लयकारणमपि त्वमेव । स्वभेदेन स्वाभेदेन वा भासमानस्य वेद्यजातस्य वेत्ता ऽपि त्वमेव । सर्वज्ञत्वात् प्रत्यगभेदेन वेदनार्हतया वेदान्तगोचरो वेद्यं वस्त्वपि त्वमेवासि । मुमुक्षुप्राप्यत्वेन प्रसिद्धं परं प्रकृष्टं वैष्णवं धाम त्वमेवासि । हे अनन्तरूप ! त्वयैकेन समस्तं विश्वं ततमात्मत्वेन कवलितमित्यर्थः ।  
+पूर्वोक्तैः सप्तभिर्हेतुभिः सार्वात्म्यं प्रतिपाद्य तत्रैव हेत्वन्तरमाह—
 </details>
 </details>
 
@@ -181,6 +206,11 @@ Further,
 सत्तादिप्रदत्वादेवोच्यते। नत्वन्यथा; तथा सति उत्तरवाक्यविरोधात्; इति
 भावेन तत्पठित्वा सप्रमाणकं व्याचष्टे -- **तत्परमिति**।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thou art the first of the gods, the ancient person; Thou art the highest support of this universe. Thou art the perfect Knower, what ought to be known, the highest effulgence. By Thee is pervaded the universe, O one of unlimited essence.
+</details>
 </details>
 
 </div>
@@ -196,6 +226,14 @@ Further,
 <details><summary>शङ्करनारायणः</summary>
 
 11.38 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+त्वमादिदेवः पुरुषः पुराण-  
+स्त्वमस्य विश्वस्य परं निधानम् ।  
+प्. २५७) वेत्तासि वेद्यं च परं च धाम  
+त्वया ततं विश्वमनन्तरूपम् ॥ ३९ ॥
 </details>
 </details>
 
@@ -274,6 +312,16 @@ Further,
 
 11.38 त्वम् Thou; आदिदेवः the primal God; पुरुषः Purusha; पुराणः the ancient; त्वम् Thou; अस्य of (this); विश्वस्य of Universe; परम् the Supreme; निधानम् Refuge; वेत्ता Knower; असि (Thou) art; वेद्यम् to be known; च and; परम् the Supreme; च and; धाम abode; त्वया by Thee; ततम् is pervaded; विश्वम् the Universe; अनन्तरूप O Being of infinite forms.Commentary Primal God; because the Lord is the creator of the universe.Purusha; because the Lord lies in the body (Puri Sayanat).Nidhaanam That in which the world rests during the great deluge or cosmic dissolution.The pot comes out of the clay and gets merged in clay. Even so the world has come out of the Lord and gets dissolved or involved in the Lord. So the Lord is the material cause of the world.
 Therefore; He is the primal God and the supreme refuge also.Vetta Knower of the knowable things. As the Lord is omniscient; He knows all about the world; and He is the instrumental or the efficient cause of this world.Param Dhama Supreme Abode of Vishnu. Just as the rope (the substratum for the superimposed snake) pervades the snake; so also Brahman or Vishnu through His Nature as ExistenceKnowledgeBliss Absolute pervades the whole universe.Moreover --
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+You are the primeval God, the ancient Being, You are the supreme repository of this universe, You are the knower and the knowable, and the highest abode; O You of infinite form, by You is the universe pervaded.
+</details>
+
+<details><summary>Telang</summary>
+
+You are the primal god, the ancient being, you are the highest support of this universe. You are that which has knowledge, that which is the object of knowledge, you are the highest goal. By you is this universe pervaded., O you of infinite forms!
 </details>
 </details>
 

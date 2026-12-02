@@ -43,6 +43,11 @@ title = "29 भोक्तारं यज्ञतपसाम्"
 5.29 Knowing Me as the enjoyer of all sacrifices and austerities, as the Supreme Lord of all the worlds, and as the Friend of every being, he attains peace, i.e., wins happiness even while performing Karma Yoga.
 'Him who is the Supreme Lord of all worlds' means 'Him who is the Lord of all the lords of the worlds.' For the Sruti says: 'Him who is the supreme mighty Lord of lords' (Sve. U., 6.7). The meaning is that knowing Me as the Supreme Lord of all the worlds and the 'friend' of all and considering Karma Yoga to be My worship, he becomes gladly engaged in it. All beings endeavour to please a 'friend'.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Knowing Me to be the Acceptor of sacrifices (yajñas) and penances (tapas), the Great Lord of the Kosmos, the Friend of all beings, one goeth to Peace.’
+</details>
 </details>
 
 </div>
@@ -158,6 +163,7 @@ results of all works, who am the Witness of all perceptions.
 विशेषणानि। उक्तरूपेणैव मम ज्ञानं मुक्तिकारणमिति भावः।
 </details>
 
+
 <details><summary>रामरायः - २९</summary>
 
 भोक्तारमिति। यज्ञतपसां भोक्तारं सर्वलोकमहेश्वरं सर्वभूतानां सुहृदं मां ज्ञात्वा, योगीति शेषः, शान्तिमृच्छति। समाहित- चेत्तेनेति। पूर्वोक्तध्यानयोगिनेत्यर्थः। यज्ञानां तपसां च भोक्तारम्। कथं भोक्तृत्वम्? अत आह— कर्त्रिति। यो यज्ञानां तपसां च कर्ता, स एव तत्फलमैहिकामुष्मिकं च भुङ्क्ते इति, कर्तुरेव भोक्तृत्वादाह— कर्तृरूपेणेति। 
@@ -169,6 +175,23 @@ results of all works, who am the Witness of all perceptions.
 इति बेल्लङ्कोण्डोपनामकरामकविकृतौ श्रीमद्भगवद्गीताशाङ्करभाष्यार्कप्रकाशे पञ्चमोऽध्यायः॥५॥
 
 [[३०३]] [[३०४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+On knowing Me,—the Lord of all sacrifices and austerities, the Great Lord of all worlds, the Friend of all beings,—he goes to Peace.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे संन्यासयोगो नाम पञ्चमोऽध्यायः ।  
+भोक्तारमिति । उक्तसाधनसंपन्नो निदिध्यासुर्यतिर्यज्ञतपसां यज्ञानां श्रौतानां स्मार्तानां तपसां सत्यश्रुतशान्त्यादीनामन्येषां च कर्मणां यत्फलं तस्य भोक्तारमात्मानमुपाधितद्धर्मसंबन्धरहितं स्वं सर्वभूतानां ब्रह्मादिस्तम्बान्तानामात्मत्वात्सुहृदं प्रेष्ठतमम् । यद्वा सर्वभूतानां सु शोभनं हृत् हृदयमुपलब्धिस्थानत्वेन यस्य तं सुहृदं सर्वभूतानां हृदये आत्मन्येन वर्तमानं सर्वलोकमहेश्वरं लोक्यन्त इति लोकाः सर्वे च ते लोकाश्च सर्वलोका अव्यक्तादिस्थूलान्तास्तेभ्यो महान्महत्तमः स्वसन्निधिमात्रेण सर्वमीष्टे चेष्टयतीतीश्वरः महांश्चासावीश्वरश्च महेश्वरस्तं सर्वलोकमहेश्वरं सर्वात्मकं सच्चिदानन्दैकरसं मां परमात्मानं ज्ञात्वा प्रत्यगात्मानं स्वं मामेव परं ब्रह्म ज्ञात्वा प्रत्यगभिन्नं परं ब्रह्म मां मत्वा ध्यात्वा च शान्तिमृच्छति सर्वसंसारोपशमं परं ब्रह्मभावं प्राप्नोतीत्यर्थः । यद्वा यज्ञतपसां भोक्तारं कार्योपाधिकं त्वंपदार्थमात्मानं सर्वभूतसुहृदं सर्वलोकमहेश्वरं कारणोपाधिकं तत्पदार्थं च ऽअथात आदेशो नेतिनेतिऽ इत्यादिश्रुत्यवष्टम्भैनोपाधिद्वयं निरस्य केवलचैतन्यमात्रौ तौ तत्त्वंपदार्थौ द्वावपि तयोरधिष्ठानभूतं सत्यं ज्ञानमनन्तं चिदानन्दैकरसं निर्विशेषं मां परं ब्रह्म ज्ञात्वा एतद्देवाह्मिति तन्मां परं ब्रह्मैव स्वात्मना सर्वदा मत्वा ध्यात्वा च शान्तिमृच्छति विदेहमुक्तिं प्राप्नोतीत्यर्थः ।  
+इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमदानन्दात्मसरस्वतीशिष्यश्रीशंकरानन्दसरस्वतीकृतौ गीतातत्त्वार्थबोधिन्यां पञ्चमोऽध्यायः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+भोक्तारमिति । कर्तृरूपेण देवतारूपेण च यज्ञानां तपसां च भोक्तारं सर्वलोकानां महान्तमीश्वरं सर्वेषां ब्रह्मादिस्तम्बान्तभूतानां सेवामनपेक्ष्य निर्हेतुजातकटाक्षभूषणपरमदयालुत्वेन सुहृदं सर्वभूतगुहाशयं सर्वकर्मफलप्रदातारं सर्वान्तर्यामित्वेन सर्वसाक्षित्त्वेन सर्वाधिष्ठानत्वेन स्वभावतो निरधिष्ठानसत्तासामान्यब्रह्मरूपत्वेन च वर्तमानं मां नारायणं प्रत्यगभेदेन ज्ञात्वा ऽविद्याद्वयतत्कार्यशान्तिं विदेहमुक्तिम् ऋच्छत्याप्नोति । इतिशब्दः अध्यायपरिसमाप्त्यर्थः ।
 </details>
 </details>
 
@@ -188,6 +211,11 @@ results of all works, who am the Witness of all perceptions.
 **ध्येयमि**ति। ततश्च ज्ञात्वेत्यस्य ध्यात्वेत्यर्थः।
 शान्तिसाधनज्ञानत्वमपि भोक्तृत्वादिवत् ध्येयविशेषणमेवेति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having known Me to be the One to whom all sacrifices and austerities are intended, the One great Ruler of all the world, the one Benefactor of all beings, he finds Me, the Peace.
+</details>
 </details>
 
 </div>
@@ -203,6 +231,30 @@ results of all works, who am the Witness of all perceptions.
 <details><summary>शङ्करनारायणः</summary>
 
 5.29 Bhokatram etc. \[The Lord is deemed to be\] the enjoyer in the caste of their fruit of the sacrifices. For, it is in favour of Him that the fruit is renounced. the same is with regard to the austerities. By knowing the nautre of the Lord as such, a man of Yoga is released, whatever way he may remain in.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+भोक्तारं यज्ञतपसां सर्वलोकमहेश्वरम् ।  
+सुहृदं सर्वभूतानां ज्ञात्वा मां शान्तिमृच्छति ॥ २८ ॥
+
+प्. १३४) मां निर्वाणं ब्रह्मशब्देन उक्तमनुत्तरमुपेयं  
+परमात्मानं ज्ञात्वा आत्मत्वेन प्रतिपद्य शान्तिं  
+निःशेषविकल्पक्षोभविरतिलक्षणां निर्वृतिम् ऋच्छति गच्छति  
+मत्स्वरूपज्ञानादेव मुच्यत इत्यर्थः । कीदृशं मां ज्ञात्वा ।  
+यज्ञतपसां भोक्तारम् इह नानायज्ञतपः प्रभृतयः क्रियाः  
+शास्त्रेण अनुष्ठेयतया चोदिताः । तासामज्ञानमोहिता अनुष्ठातारः  
+परस्परभिन्नमात्मानं तत्तत्फलभोक्तारं मन्यन्ते,  
+परमार्थविदस्तु कर्तृभेदाभावात् सर्वक्रियाफलानामहमेवैकः  
+कर्ता च भोक्ता चेति यज्ञतपसां भोक्तार्म् । तथा  
+सर्वलोकमहेश्वरं सर्वस्य कस्यचित् जन्तुजातस्य  
+क्रीडामात्रप्रयोजनतया स्वेच्छामात्रेणैव नानात्वेन अवभासितस्य  
+मेह्श्वरं तासु तासु क्रियासु एकविनियोक्तृत्वात् परमं प्रभुं, तथा  
+परमार्थतो भेदाभावात् सर्वेषां भूतानां सुहृदं सर्वदा  
+निसर्गनिर्दोषस्वात्ममात्रप्रतिष्ठितत्वात् न कस्यचित् द्विष्टं, नापि  
+अनुरक्तम् । एवंविधं मां ज्ञात्वा मद्वदेव कर्मसु प्रवर्तमानः  
+कर्मयोगी शान्तिं मुक्तिमाप्नोतीति पूर्वस्मात् योगिनो विशिष्टत्वमेव  
+अस्य प्रतिपादितमिति ॥ २८ ॥
 </details>
 </details>
 
@@ -287,6 +339,16 @@ results of all works, who am the Witness of all perceptions.
 peace; ऋच्छति attains.Commentary I am the Lord of all sacrifices and austerities. I am their author; goal and their God. I am the friend of all beings; the doer of good to them without expecting any return for it. I am the dispenser of the fruits of all actions and the silent witness of their minds; thoughts and actions as I dwell in their hearts.
 On knowing Me; they attain peace and liberation or Moksha (deliverance from the round of birth and death and all worldly miseries and sorrows).
 (Cf.V.15IX.24)Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the fifth discourse entitledThe Yoga of Renunciation of Action.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Knowing Me, the enjoyer of all sacrifices and asceticism, the great Lord of all the worlds and the well-Wisher of all beings, one attains peace.
+</details>
+
+<details><summary>Telang</summary>
+
+He knowing me to be the enjoyer of all sacrifices and penances, the great Lord of all worlds, and the friend of all beings, attains tranquillity.
 </details>
 </details>
 

@@ -81,6 +81,11 @@ _संजय कहते हैं—_ प्रजानाथ! वे दो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'The troops of both the armies, having proceeded to their tents, duly took up their quarters, O king, according to the divisions and the sub-divisions to which they belonged. Having withdrawn the troops, Drona, in great cheerlessness of mind, beholding Duryodhana, said these words in shame: 'I told thee before that when Dhananjaya is by Yudhishthira, he is incapable of being seized in battle by the very gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तमेतन्मया पूर्वं न तिष्ठति धनंजये।  
@@ -100,6 +105,11 @@ _संजय कहते हैं—_ प्रजानाथ! वे दो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Although all of you fell upon him in battle, yet Partha frustrated all your attempts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +208,11 @@ _संजय कहते हैं—_ प्रजानाथ! वे दो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not doubt what I say, Krishna and Pandu's son (Arjuna) are invincible. If, however, Arjuna of white steeds can, by any means, be withdrawn (from Yudhishthira's side), then Yudhishthira, O king, shall soon come under thy control. Let some one challenging him (Arjuna) in battle draw him away to some other part of the field. The son of Kunti will not return without vanquishing him. Meanwhile, when Arjuna will not be by, O monarch, I will seize king Yudhishthira the just, penetrating through the Pandava host in the very sight of Dhrishtadyumna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेन विहीनस्तु यदि नोत्सृजते रणम्।  
@@ -219,6 +234,11 @@ _संजय कहते हैं—_ प्रजानाथ! वे दो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus, O monarch, I will, without doubt, bring Yudhishthira, the son of Dharma, along with his followers, under control. If that son of Pandu stays even for a moment before me in battle, I will bring him a captive from the field. That feat will be more advantageous than victory (over the Pandava army).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +267,11 @@ _संजय कहते हैं—_ प्रजानाथ! वे दो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Hearing those words of Drona, the ruler of the Trigartas, O monarch, with his brothers, said these words: 'We, O king, are always humiliated by the wielder of Gandiva!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणस्य तद् वचः श्रुत्वा त्रिगर्ताधिपतिस्तदा।  
@@ -266,6 +291,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull of Bharata's race, although we have done him no injury, yet he hath always injured us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +322,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Remembering all those diverse instances of humiliation, we burn in wrath and are never able to sleep at night.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +394,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By good luck, that Arjuna, armed with weapons, will stand before us. That therefore, which is in our heart and which we strive to accomplish, we are resolved to achieve now, that viz., which will be agreeable to thee, and which will bring us renown. Taking him out of the field will slay him. Let the earth today be without Arjuna or let it be without the Trigartas. We truly swear this before thee. This our vow will never be false.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यास्त्वनर्जुना भूमिरत्रिगर्ताथ वा पुनः।  
@@ -380,6 +420,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Satyaratha and Satyavarman, O Bharata, and Satyavrata and Satyeshu, and Satyakarman also, having spoken similarly, those five brothers together, with ten thousand cars, came, O king, (before Duryodhana), having taken that oath on the field of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +449,13 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Malavas, and the Tundikeras with thousand cars, and the tiger among men, Susarman, the ruler of Prasthala, with the Mavellakas, the Lalithas, and the Madrakas, accompanied by ten thousand cars and his brothers, and with another ten thousand cars from diverse realms came forward for taking the oath.
+
+Then bringing fire, and each making preparations for igniting one for himself, they took up ropes Kusa grass and beautiful coats of mail.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +572,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And equipped in mail, bathed in clarified butter, clad in robes of Kusa grass, and with their bow-strings serving as girdles, those heroes, who had given away hundreds and thousands as presents to Brahmanas, who had performed many sacrifices, had been blessed with children, and were deserving of blessed regions hereafter, who had nothing more to do in this world, who were deserving of blessed regions hereafter, who were prepared to lay down their lives in battle, and who devoted their souls to the attainment of fame and victory, who were desirous of soon repairing by fair fight to those regions (hereafter) that are attainable by means only of sacrifices, with abundant presents to Brahmanas, and by means also of the rites, the chief amongst which are Brahmacharya and study of the Vedas, those heroes, having each gratified Brahmanas by giving them gold, and kine, and robes, and having addressed one another in loving discourse, ignited those fires and took that vow in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचर्यश्रुतिमुखैः क्रतुभिश्चाप्तदक्षिणैः ।  
@@ -587,6 +644,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in the presence of those fires, firmly resolved, they took that vow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृण्वतां सर्वभूतानामुच्चैर्वाचो बभाषिरे ।  
@@ -619,6 +681,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having made that vow for the slaughter of Dhananjaya, they, in the hearing of creatures, very loudly said, Those regions that are for persons who have never adopted any vows, are for one who drinketh wine, those that are for him who hath adulterous connection with his preceptor's wife, those that are for him who robbeth the property of a Brahmana, or for him who enjoyeth the king's grant without satisfying the condition of that grant or for him who abandoneth one asking for shelter, or for him who slayeth a candidate for his favour, those that are for persons that set fire to houses and for those that slay kine, those regions that are for those that injure others, those that are for persons harbouring malice against Brahmanas, those that are for him who from folly doth not seek the companionship of his wife in her season, those also that are for those that seek the companionship of women on the day they have to perform the Sraddha of their ancestors, those that are for persons that injure their own selves, or for those that misappropriate what is deposited with them from confidence or for those that destroy learning, or for those who battle with eunuchs, or for those that follow persons that are mean those regions that are for atheists, or for those that abandon their (sacred) fires and mothers, and those regions also that are for the sinful, those shall be ours, if without slaying Dhananjaya we return from the field, or if, ground by him on the field, we turn back from fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +745,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If, again, we succeed in achieving in battle feats the most difficult of accomplishment in the world, we shalt then, without doubt, obtain the most desirable regions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वसुकरं लोके कर्म कुर्याम संयुगे।  
@@ -703,6 +775,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said these words, O king, those heroes then marched to battle, summoning Arjuna towards the southern part of the field. That tiger among men, and subjugator of hostile cities, Arjuna, thus challenged by them, said these words unto king Yudhishthira the Just without any delay: 'Summoned, I never turn back.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -749,6 +826,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is my fixed vow. These men, sworn to conquer or die, are summoning me, O king, to great battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहूतो न निवर्तेयमिति मे व्रतमाहितम्।  
@@ -768,6 +850,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This Susarman here, with his brothers, summoneth me to battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -814,6 +901,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee to grant me permission for slaying him, with all his followers. O bull among men, I am unable to brook this challenge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं ते तत्त्वतस्तात यद् द्रोणस्य चिकीर्षितम्।  
@@ -833,6 +925,11 @@ _युधिष्ठिर बोले—_ तात! द्रोणाच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I tell thee truly, know these foes to be (already) slain in battle.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -865,6 +962,11 @@ _युधिष्ठिर बोले—_ तात! द्रोणाच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Thou hast heard, O child, in detail, what Drona hath resolved to accomplish. Act thou in such a way that that resolve of his may become futile. Drona is endued with great might. He is a hero, accomplished in arms, and above fatigue. O mighty car-warrior, even he hath vowed my seizure.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं वै सत्यजिद् राजन्नद्य त्वां रक्षिता युधि।  
@@ -884,6 +986,11 @@ _अर्जुन बोले—_ राजन्! ये पांचाल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'This Satyajit, O king, will today become thy protector in battle. As long as Satyajit lives, the preceptor will never be able to attain his desire. If, however, O lord, this tiger among men, Satyajit, be slain in battle, thou shouldst not then remain on the field even if surrounded by all our warriors.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -950,6 +1057,11 @@ _संजय कहते हैं—_ राजन्! तब राजा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Sanjaya continued, 'King Yudhishthira then gave (Arjuna) the leave (he sought). And he also embraced Arjuna and eyed him affectionately. And diverse were the benedictions that the king uttered on him. Having made this arrangement (for Yudhishthira's protection), the mighty Partha went out against the Trigartas, like a hungry lion, for assuaging his hunger upon a herd of deer. Then Duryodhana's troops, filled with joy at Arjuna's absence (from Yudhishthira's side), became furious for the seizure of Yudhishthira.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दौर्योधनं सैन्यं मुदा परमया युतम्।  
@@ -969,6 +1081,13 @@ _संजय कहते हैं—_ राजन्! तब राजा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then both the hosts, with a great impetuosity, encountered each other, like the Ganga and the Sarayu in the season of rains when both streams are swollen with water.'" [^g7_7_17_5_n1]
+
+[^g7_7_17_5_n1]: I adopt the Bengal reading which is Vidhayaivam. The Bombay reading is Vihayainam, meaning 'leaving Yudhishthira.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

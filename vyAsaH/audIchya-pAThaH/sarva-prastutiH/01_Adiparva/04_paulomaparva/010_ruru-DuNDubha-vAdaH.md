@@ -35,6 +35,13 @@ title_full = "010 रुरु मुनि और डुण्डुभका �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Pauloma Parva continued)
+
+Sauti said, 'And Ruru, on hearing those words, replied, 'My wife, dear to me as life, was bit by a snake; upon which, I took, O snake, a dreadful vow, viz., that I would kill every snake that I might come across.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम प्राणसमा भार्या दष्टासीद् भुजगेन ह।  
@@ -67,6 +74,13 @@ _रुरु बोला—_ सर्प! मेरी प्राणों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore shall I smite thee and thou shalt be deprived of life.'
+
+"And the Dundubha replied, 'O Brahmana, the snakes that bite man are quite different in type.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्ये ते भुजगा ब्रह्मन् ये दशन्तीह मानवान्।  
@@ -82,6 +96,11 @@ _डुण्डुभने कहा—_ ब्रह्मन्! वे द�
 
 अहिगन्धेन सर्पसादृश्यमात्रेण ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+डुण्डुभा न हि इत्यत्र दशन्तीति पूर्वक्रियानुवृत्तिः । शब्देन सर्पशब्दमात्रेण ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -91,6 +110,11 @@ _डुण्डुभने कहा—_ ब्रह्मन्! वे द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee not to slay Dundubhas who are serpents only in name. Subject like other serpents to the same calamities but not sharing their good fortune, in woe the same but in joy different, the Dundubhas should not be slain by thee under any misconception.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +131,11 @@ _डुण्डुभने कहा—_ ब्रह्मन्! वे द�
 
 अत्राध्याये विधेयांशमाह । एकानर्थानिति । अनर्थो हानिः । अर्थो लाभः । तत्रार्थः सुखं च कर्तुर्भोक्तुश्च भवति । अनर्थो दुःखं चैकस्यापराधेन सर्वेषां तत्सजार्तायानां भवतीत्यर्थः । धर्मवित् यस्यापराधः स एव दण्ड्यो नान्य इति धर्मस्तज्ज्ञः ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एकार्थान् पृथगर्थान् इत्यत्र एकार्थान् एकस्य सर्पाख्यसामान्यशब्दस्याप्यर्थभूतान् पृथगर्थान् डुण्डुभाख्यपृथक्शब्दस्य च अर्थभूतान् । वै इत्यनेन अर्थभेदस्य प्रसिद्धतामाचष्टे । एकदुःखान् दंशनजन्यदुःखमात्र दानेन एकं एकप्रकारं दुःखं येभ्यस्तान्, पृथक्सुखान् विषसर्पतः पृथक् पृथग्भूतेन मरणाप्रदातृत्वस्वभावेन सुखं मरणाभावाख्यसुखं येभ्यस्तान् डुण्डुभानिति सम्बन्धः । मनुष्यशब्दवाच्यत्वमात्रेण हिंसक तुरुष्ककृतहिंसाख्यापराधेन, गालीप्रदानादिना तद्वत् सर्वसाधारणेषु२ दुःखदान् अहिंसकब्राह्मणान् यथा न घ्नन्ति तथेति भावः । ॥ इति दशमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +150,11 @@ _डुण्डुभने कहा—_ ब्रह्मन्! वे द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'And the Rishi Ruru hearing these words of the serpent, and seeing that it was bewildered with fear, albeit a snake of the Dundubha species, killed it not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +182,11 @@ _उग्रश्रवाजी कहते हैं—_ डुण्डु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Ruru, the possessor of the six attributes, comforting the snake addressed it, saying, 'Tell me fully, O snake, who art thou thus metamorphosed?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +219,11 @@ _उग्रश्रवाजी कहते हैं—_ डुण्डु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Dundubha replied, 'O Ruru! I was formerly a Rishi by name Sahasrapat. And it is by the curse of a Brahmana that I have been transformed into a snake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं पुरा रुरो नाम्ना ऋषिरासं सहस्रपात्।  
@@ -189,6 +233,11 @@ _उग्रश्रवाजी कहते हैं—_ डुण्डु
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _डुण्डुभने कहा—_ रुरो! मैं पूर्वजन्ममें सहस्रपाद नामक ऋषि था; किंतु एक ब्राह्मणके शापसे मुझे सर्पयोनिमें आना पड़ा है॥७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्पाणां हिंसनं पुरा । परित्राणं च भीतानाम् इत्यत्र पुरा पुरतः । उपरि परित्राणमित्यस्य भविष्यतीति योग्यक्रियया सम्बन्धः । पुरा पूर्वकल्पे अभूदिति वा ॥ इति एकादशोऽध्यायः ॥
 </details>
 </details>
 
@@ -204,6 +253,13 @@ _डुण्डुभने कहा—_ रुरो! मैं पूर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Ruru asked, 'O thou best of snakes, for what wast thou cursed by a Brahmana in wrath? And how long also will thy form continue so?'"
+
+And so ends the tenth section of the Pauloma Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

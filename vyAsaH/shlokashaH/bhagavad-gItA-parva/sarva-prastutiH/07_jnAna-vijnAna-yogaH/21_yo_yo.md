@@ -42,6 +42,11 @@ title = "21 यो यो"
 
 7.21 These divinities too constitute My body as taught in the Sruti text like: 'He who, dwelling in the sun, whom the sun does not know, whose body is the sun' (Br. U., 3.7.9). Whichever devotee seeks to worship with faith whatever form of Mine, such as the Indra, although not knowing these divinities to be My forms, I consider his faith as being directed to My bodies or manifestations, and make his faith steadfast, i.e., make it free from obstacles.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whatsoever body (form) a devotee wisheth, in faith, to worship, that very faith in him do I render firm.'
+</details>
 </details>
 
 </div>
@@ -123,6 +128,7 @@ icchati' with the next verse.-Tr.\] vidadhami, I strengthen.
 व्याख्यातम्।
 </details>
 
+
 <details><summary>रामरायः - २१</summary>
 
 यो य इति। तेषां च कामिनां मध्ये। तनुं देवतामित्यर्थः, आत्मनि देवतात्वादिजात्यभावात् , शरीर एव तत्सत्त्वात्। अनेन च ये देवतोपासकास्ते अनृतजडदुःखात्मकशरीरोपासका एव, न त्वात्मोपासका इति स्पष्टम्। यो यो भक्तः यां यां तनुं श्रद्धया अर्चितुमि- च्छति तस्य तस्य तामेव श्रद्धामहमचलां विदधामि; तामेव तत्तद्देवताविषयामेवेत्यर्थः। 
@@ -138,6 +144,23 @@ icchati' with the next verse.-Tr.\] vidadhami, I strengthen.
 [^१_३९४]: ‘अनुपपत्तेस्तु न शारीरः’ (१.२.३) ‘शारीरश्चोभयेऽपि हि भेदेनैनमधीयते’ ( १.२.२०) ब्रह्मसूत्रेषु शारीरपदस्य जीवरूपार्थे एव प्रयोगात्। परमते तु — जगच्छरीरकः परमात्मा शारीरः, ‘तस्यैष एव शारीर आत्मा’ इति श्रुतेः। तद्विषयकं शास्त्रं शारीरकमित्युच्यते। द्र. श्रुतप्रकाशिका १-१-१। 
 
 [[३९४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whatever devotee seeks to worship with faith what form soever, that same faith of his I make unflinching.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच य इति । तेषां मध्ये शैवो वा वैष्णवो वा शाक्तो वा कर्मी चान्यो वा यो यो भक्तः उपासको यां यां तनुं कामितार्थं तनोतीति तनुर्देवता तां शिवं वा विष्णुं वापीन्द्रमन्यं वा यया श्रद्धया स्वयार्चितुं फलसिद्धयै आराधयितुमिच्छति तस्य तस्य भक्तस्य तस्यां तस्यामेव देवतायां शिवादौ तामेव श्रद्धामचलां स्थिरामहमात्मा बुद्धिस्थोऽन्तर्यामी विदधामि । प्रयच्छामीत्यर्थः । अत्रायमभिप्रायः-अङ्कुरस्थं जलमङ्कुरः पैप्पलो वा पैचुमन्दो वाम्रो वा स्वस्ववासनानुरूपेण यथा परिणमते तथास्य शक्तिं प्रयच्छति, तद्वद्बुद्धिस्थ आत्मापि प्राणी स्वकर्मानुरूपवासनया यथा प्रवर्तितुमिच्छति तथा स्वसंनिधिमात्रेण तद्बुद्धेस्तत्प्रवृत्त्यनुरूप शक्तिं संभावयति नतु सारथिरश्वमिव चोदयति । अमूर्तस्याविकारिणः क्रियासंभवात् । तथा श्रुतिश्च ऽय आदित्ये तिष्ठन्नादित्यादन्तरो यमादित्यो न वेद यस्यादित्यः शरीरं य आदित्यमन्तरो यमयति य आत्मनि तिष्ठन्ऽ इति ।  
+एवं देवतान्तरभक्तानां तत्तद्देवतायां दृढश्रद्धासिद्धिः स्वस्मादेवेति प्रतिपाद्य तेषां फलसिद्धिरपि तत्तद्देवताद्वारा स्वस्मादेवेत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यो य इति । तेषां मदन्यदेवतायाजिनां मध्ये यो यो यस्यां यस्या देवताया भक्तः मदभिन्नां यां यां तनुं मूर्तिं श्रद्धया भक्त्या चार्चितुं पूजयितुमिच्छति तस्य तस्य तत्तद्देवताभक्तस्य कामिनः तामेव तत्तद्देवताविषयामचलां निश्चलां श्रद्धामास्तिक्यबुद्धिं भक्तिं च विदधामि प्रयच्छामीत्यर्थः ।  
+ततः किमित्यत आह—
 </details>
 </details>
 
@@ -165,6 +188,11 @@ icchati' with the next verse.-Tr.\] vidadhami, I strengthen.
 अनन्तफलत्वं मूलरूपभक्तानामस्तु अवतारतनुभक्तानामन्तवत्फलाङ्गीकारे को
 विरोधः इत्यत आह **अवतार इति**। कुत्र चावतारे।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Whoever being devoted wishes with perfect faith to worship a particular form, of such a one I maintain the same faith unshaken.
+</details>
 </details>
 
 </div>
@@ -173,12 +201,19 @@ icchati' with the next verse.-Tr.\] vidadhami, I strengthen.
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/purANam_vaiShNavam/mahAbhAratam/06-bhIShma-parva/02-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/mUlam/07_jnAna-vijnAna-yogaH/23_antavattu_phalam.md"></div>
+
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 7.21 See Comment under 7.23
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यो यो यां यां तनुं भक्तः श्रद्धयार्चितुमिच्छति ।  
+तस्य तस्याचलां श्रद्धां तामेव विदधाम्यहम् ॥ २१ ॥
 </details>
 </details>
 
@@ -256,6 +291,16 @@ icchati' with the next verse.-Tr.\] vidadhami, I strengthen.
 श्रद्धया with faith; अर्चितुम् to worship; इच्छति desires; तस्य तस्य of him; अचलाम् unflinching; श्रद्धाम् faith; ताम् that; एव surely; विदधामि
 make; अहम् I.Commentary Tanu or body is used here in the sense of a Devata (god).The Lord; the indweller of all beings; makes the faith of that devotee who worships the lesser divinities; which is born of the Samskaras of his previous birth; steady and unswerving.
 (Cf.IV.11IX.22and23)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever form a particular devotee wishes to worship with faith—concerning that alone I make his faith unflinching.
+</details>
+
+<details><summary>Telang</summary>
+
+Whichever form (of deity) any worshipper wishes to worship with faith, to that form I render his faith steady. Possessed Of that faith, he seeks to propitiate (the deity in) that (form), and obtains from it those beneficial things which he desires, (though they are) really given by me.
 </details>
 </details>
 

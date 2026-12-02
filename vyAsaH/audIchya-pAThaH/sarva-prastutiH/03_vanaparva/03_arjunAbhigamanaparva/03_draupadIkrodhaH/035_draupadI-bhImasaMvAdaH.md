@@ -45,6 +45,11 @@ title_full = "035 दुःखित भीमसेनका युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhima said, 'O king, unsubstantial as thou art like froth, unstable like a fruit (falling when ripe), dependent on time, and mortal, having entered into an agreement in respect of time, which is infinite and immeasurable, quick like a shaft or flowing like a stream, and carrying everything before it like death itself, how canst regard it as available by thee? How can he, O son of Kunti, wait whose life is shortened every moment, even like a quantity of collyrium that is lessened each time a grain is taken up by the needle? He only whose life is unlimited or who knoweth with certitude what the period of his life is, and who knoweth the future as if it were before his eyes, can indeed wait for the arrival of (an expected) time. If we wait, O king, for thirteen years, that period, shortening our lives, will bring us nearer to death. Death is sure to overtake every creature having a corporeal existence. Therefore, we should strive for the possession of our kingdom before we die. He that faileth to achieve fame, by failing to chastise his foes, is like an unclean thing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संधिं कृत्वैव कालेन ह्यन्तकेन पतत्त्रिणा।  
@@ -73,6 +78,13 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 प्रत्यक्षं प्रत्यक्षेण ज्ञातम् । कालबन्धनः कालवश्यः फेनधर्मा निःसारः फलधर्मा पतनशीलः॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सन्धिं कृत्वा इत्यत्र पतत्रिणा पक्षिवत् सर्वत्र भ्रमता, स्रोतसा नदीप्रवाहवत् शीघ्रगामिना, प्रत्यक्षं सर्वहारिणा नरतुरगादिसर्वप्राणिनां प्राणहारिणा कालेन कालनामकेन अन्तकेन मृत्युना सन्धिं कृत्वा तद्वशो भूत्वेत्यर्थः ।
+
+कालं बहुकालं जीवामीति मन्यसे । फेनधर्मा फेनवच्छीघ्रं मरणशीलः, फलवत्कालान्तरे मरणशीलः फलधर्मा कालं मन्यसे इति पूर्वेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -82,6 +94,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is a useless burden on the earth like an incapacitated bull and perisheth ingloriously.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +114,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सूच्येवाञ्जनचूर्णस्य यथा कज्जलक्षोदस्यातिश्लक्ष्णस्य सूक्ष्माग्रया सूच्यापि किञ्चिदपचीयते । एवं निमेषादपि यस्यायुरपचीयते स किमिति अवधिं प्रतिपालयेन्न कथमपीत्यध्याहृत्य योज्यम् । 'चूर्णः क्षोदे क्षारभेदे' इति विश्वः । शून्येवेति पाठेऽपि स एवार्थः । श्वयते प्रविशतीति शूनः स्थूलसूची 'सूवा' इति प्रसिद्धः । अल्पः शूनः शूनी तयेति योगात् । पूर्णस्येत्यपपाठः ॥३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सूच्या अञ्जनचूर्णानि वेति क्षणलवादिषु ईषदीषदायुःक्षयस्योपमा । प्रतिपालयेत् कालं प्रतिपालयेत् ।
 </details>
 </details>
 
@@ -129,6 +151,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 प्रमाणवित् आयुः प्रमाणज्ञः ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कालः मृत्युः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -158,6 +185,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man who, destitute of strength, and courage, chastiseth not his foes, liveth in vain, I regard such a one as low-born.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +232,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 याति प्राप्नोति । प्रसङ्ख्यानं प्रकृष्टां साधुकीर्तिम्। यतः अस्पष्टः शौर्याद्यभावादितरैरविदितः भूमिवर्धनः भूमिहिंसकः । भूमेर्भारभूत इत्यर्थः अयातयित्वा अनिस्तीर्य । गौर्बलीवर्द इव । सोऽप्यशक्तश्चेत् गोषु सङ्ख्यानं स्पष्टतां वाप्यप्राप्नुवन्भूमेर्भारभूतो भवति ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यो न याति इत्यत्र प्रकृष्टेषु सङ्ख्यानं प्रसङ्ख्यानम् । अभूतिवर्धन इति पदच्छेदः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -209,6 +246,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy hand can rain gold; thy fame spreadeth over the whole earth; slaying thy foes, therefore, in battle, enjoy thou the wealth acquired by the might of thy arms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +266,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 दुर्जातजायिनः कुजन्मभाजः ॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यो न यातयत इत्यत्र न यातयते स्ववैरिषु न प्रापयति ।
 </details>
 </details>
 
@@ -250,6 +297,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 हैरण्यौ हिरण्यस्वामिनौ । श्रुतिः कीर्तिः । पार्थिवी पृथोः राज्ञ इवेत्यर्थः ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हैरण्यौ भवत इत्यत्र हैरण्यः हिरण्यसम्बन्धी बहुसुवर्णदातेत्यर्थः । श्रुतिः कीर्तिः भवतीति उभयत्रापि सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -259,6 +311,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O repressor of all foes, O king, if a man slaying his injurer, goeth the very day into hell, that hell becometh heaven to him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +332,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 निकर्तारं वञ्चकम् । अह्नाय सद्यः । स नरकम् आपदम् ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हत्वा चेत् इत्यत्र निकर्तारं वैरिणं हत्वा चेत् स्वर्गेण प्राप्तेन वसुसम्मितः वसूनां सम्मितो भवति । नो चेत् अह्नाय शीघ्रं नरकं गच्छेत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -284,6 +346,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, the pain one feeleth in having to suppress one's wrath is more burning than fire itself. Even now I burn with it and cannot sleep in the day or the night.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +372,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This son of Pritha, called Vibhatsu, is foremost in drawing the bow-string. He certainly burneth with grief, though he liveth here like a lion in his den. This one that desireth to slay without aid all wielders of the bow on earth, represseth the wrath that riseth in his breast, like a mighty elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं च पार्थो बीभत्सुर्वरिष्ठो ज्याविकर्षणे।  
@@ -319,6 +391,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 आशये स्वस्थाने ॥१२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आस्ते परमसन्तप्त इत्यत्र ऽनुत्तनुन्नास्तनिष्ठ्यूतविद्धक्षिप्तेरिताः समाऽ इत्यभिधानात् नुन्नः शरेण विद्धः ।
 </details>
 </details>
 
@@ -351,6 +428,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 अभिमनुते हिनस्ति । 'यदि वेममभिमंस्ये कनीयोन्नं करिष्ये' इति बृहदारण्यकादावभिपूर्वस्य मन्यतेर्हिंसार्थत्वदृष्टेः । इमं प्रथमजं सूक्ष्मं बीजभूतमिति श्रुतिपदस्यार्थः । आत्मजं चित्तजमूष्माणं तापम् ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+योऽयमेक इत्यत्र सर्वान् धनुर्भृतः अनु प्रति एक एव मीयेत ऽमाङ्मानेऽ इति धातोः प्रमाणीक्रियेत, प्रमणीकर्तुमलमित्यर्थः । ऊष्माणं उष्णश्वासम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -360,6 +442,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nakula, Sahadeva, and old Kunti--that mother of heroes, are all dumb, desiring to please thee. And all our friends along with the Srinjayas equally desire to please thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +468,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I alone, and Prativindhya's mother speak unto thee burning with grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे ते प्रियमिच्छन्ति बान्धवाः सह सृञ्जयैः।  
@@ -395,6 +487,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रतिविन्ध्यतः प्रतिविन्ध्यस्य माता द्रौपदी ॥१५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इयमेका च इत्यत्र प्रतिविन्ध्यतः प्रतिविन्ध्यस्य माता द्रौपदी ।
 </details>
 </details>
 
@@ -425,6 +522,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whatever I speak unto thee is agreeable to all of them, for all of them plunged in distress, eagerly wish for battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -467,6 +569,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 घृणाविष्टः कथं सत्यं त्यजेयमिति लज्जया व्याप्तः आनृशंस्यात् दयालुत्वात् ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शीलदोषान् मार्दवाख्यस्वभावदोषान् । यां तितिक्षाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -476,6 +583,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O monarch, what more wretched a calamity can overtake us that our kingdom should be wrested from us by weak and contemptible foes and enjoyed by them?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +614,13 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, from the weakness of thy disposition thou feelest shame in violating thy pledge. But, O slayer of foes, no one applaudeth thee for thus suffering such pain in consequence of the kindliness of thy disposition.
+
+Thy intellect, O king, seeth not the truth, like that of a foolish and ignorant person of high birth who hath committed the words of the Vedas to memory without understanding their sense. Thou art kind like a Brahmana. How hast thou been born in the Kshatriya order? They that are born in the Kshatriya order are generally of crooked hearts. Thou hast heard (recited) the duties of kings, as promulgated by Manu, fraught with crookedness and unfairness and precepts opposed to tranquillity and virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घृणी ब्राह्मणरूपोऽसि कथं क्षत्रेऽभ्यजायथाः।  
@@ -523,6 +642,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 घृणी दयालुः जायथाः जातोऽसि ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अस्यां क्षत्रसम्बन्धिन्याम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -535,6 +659,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why dost thou then, O king, forgive the wicked sons of Dhritarashtra? Thou hast intelligence, prowess, learning and high birth. Why dost thou then, O tiger among men, act in respect of thy duties, like a huge snake that is destitute of motion? O son of Kunti, he that desireth to conceal us, only wisheth to conceal the mountains of Himavat by means of a handful of grass.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +690,13 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 आस्से तूष्णीं भूतोऽसि । पीठसर्पवत् अजगरवत् ॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अभितो नाशामात्मकान् इत्यत्र आ समन्ताच्छष्मात्मका न भवन्तीति नाशामात्मकाः तान् राजधर्मानिति पूर्वेण सम्बन्धः ।
+
+पीठसर्पवत् पीठाकारसर्पवत् ।
 </details>
 </details>
 
@@ -593,6 +729,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 अज्ञातवासस्य दुष्करत्वमाह तृणानामिति ॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+छन्नमिच्छसि इत्यत्र छन्नं छत्रं कर्तुम् । मर्तुं मारयितुम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -602,6 +743,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Pritha, known as thou art over whole earth, thou wilt not be able to live unknown, like the sun that can never course through the sky unknown to men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +770,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 संवर्तुं संवरीतुं छादितुम् ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अज्ञातचर्यागूढेन अज्ञातचर्यया गूढेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -633,6 +784,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Like a large tree in a well-watered region with spreading branches and flowers and leaves, or like Indra's elephant, how will Jishnu live unknown?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -655,6 +811,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 अनूपे बहुजले देशे ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+बृहत्साल इवावाप इत्यत्र ‘अवाल आलवालः स्यादावापः स्थानकं तथा’ इत्यभिधानात् आवापे आलवाले श्वेतः हस्ती ऐरावतः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -664,6 +825,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How also will these children, the brothers, Nakula and Sahadeva, equal unto a couple of young lions, both live in secret?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -717,6 +883,13 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How, O son of Pritha, will Krishna--the daughter of Drupada--a princess and mother of heroes, of virtuous deeds and known over all the world, live unknown?
+
+Me also, everybody knoweth from my boyhood. I do not see how I can live unknown. As well mighty mountains of Meru be sought to be concealed. Then, again, many kings had been expelled by us from their kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां चापि राजञ्जानन्ति ह्याकुमारमिमाः प्रजाः ॥ २८ ॥  
@@ -744,6 +917,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These kings and princes will all follow the bad son of Dhritarashtra, for robbed and exiled by us, they have not still become friendly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव बहवोऽस्माभी राष्ट्रेभ्यो विप्रवासिताः ॥ २९ ॥  
@@ -762,6 +940,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 तथैव बहवोऽस्माभी राष्ट्रभ्यो विप्रवासिताः॥२९॥  
 राजानो राजपुत्राश्च धृतराष्ट्रमनुव्रताः।  
 न हि तेऽप्युपशाम्यन्ति निकृता वा निराकृताः॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न हि तेऽप्युपशाम्यन्ति इत्यत्र निकृतीनां दर्षेन न निराकृताः । तत्प्रियैषिभिः दुर्योधनप्रियैषिभिः अस्माकं कर्तव्यं अपकर्तव्यम् ।
 </details>
 </details>
 
@@ -807,6 +990,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desiring to do good unto Dhritarashtra, they will certainly seek to injure us. They will certainly set against us numerous spies in disguise. If these discover us and report their discovery, a great danger will overtake us. We have already lived in the woods full thirteen months. Regard them, O king, for their length as thirteen years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माभिरुषिताः सम्यग्‌वने मासास्त्रयोदश ।  
@@ -837,6 +1025,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 मनीषी पुरुषोंका कहना है कि मास संवत्सरका प्रतिनिधि है। जैसे पूतिका सोमलताके स्थानपर यज्ञमें काम देती है, उसी प्रकार आप इन तेरह मासोंको ही तेरह वर्षोंका प्रतिनिधि स्वीकार कर लीजिये॥३३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पूतिकामिव इत्यत्र पूतिकां पूतिकाख्यलतां अमृतवल्लीमित्यर्थः । सोमस्य सोमलतायाः । ‘सोमाभावे पूतीकाग्रहणम्’ इति वचनात् सोमलतायाः प्रतिनिधिभूतां पूतिकामिवेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -846,6 +1039,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wise have said that a month is a substitute for a year, like the pot-herb that is regarded as a substitute for the Soma. Or, (if thou breakest thy pledge), O king, thou mayst free thyself from this sin by offering good savoury food to a quiet bull carrying sacred burdens. Therefore, O king resolve thou to slay thy enemies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -857,6 +1055,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 
 राजन्! अथवा अच्छी तरह बोझ ढोनेवाले उत्तम बैलको भरपेट भोजन दे देनेपर इस पापसे आपको छुटकारा मिल सकता है॥३४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अथवा इत्यत्र साध्वेऽपि साधुवाहिन इति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -866,6 +1069,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is no virtue higher than fighting, for every Kshatriya!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

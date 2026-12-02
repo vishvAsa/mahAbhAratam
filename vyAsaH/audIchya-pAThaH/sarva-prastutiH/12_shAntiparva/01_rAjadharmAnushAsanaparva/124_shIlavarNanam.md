@@ -29,6 +29,11 @@ title_full = "124 इन्द्र और प्रह्लादकी क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'All persons on earth, O foremost of men, applaud virtuous behaviour. I have, however, great doubts with respect to this object of their praise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमे जना नरश्रेष्ठ प्रशंसन्ति सदा भुवि।  
@@ -54,6 +59,11 @@ _युधिष्ठिरने पूछा—_ नरश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the topic be capable of being understood by us, O foremost of virtuous men, I desire to hear everything about the way in which virtuous behaviour can be acquired.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि तच्छक्यमस्माभिर्ज्ञातुं धर्मभृतां वर।  
@@ -73,6 +83,11 @@ _युधिष्ठिरने पूछा—_ नरश्रेष्ठ!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How indeed, is that behaviour acquired, O Bharata! I desire to hear it. Tell me also, O foremost of speakers, what has been said to be the characteristics of that behaviour.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +123,13 @@ _युधिष्ठिरने पूछा—_ नरश्रेष्ठ!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, Formerly, O giver of honours, Duryodhana while burning with grief at sight of that well-known prosperity belonging to thee and thy brothers at Indraprastha and for the jeers he received in consequence of his mistakes at the grand mansion, had asked his father Dhritarashtra the same question. Listen to what transpired on that occasion, O Bharata! Having seen that grand mansion of thine and that high prosperity of which thou wert master, Duryodhana, while sitting before his father, spake of what he had seen to the latter. Having heard the words of Duryodhana, Dhritarashtra, addressing his son and Karna, replied unto him as follows.
+
+Dhritarashtra said, 'Why dost thou grieve, O son!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +180,11 @@ _भीष्मजीने कहा—_ दूसरोंको मान �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to hear the cause in detail.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं तप्यसे पुत्र श्रोतुमिच्छामि तत्त्वतः।  
@@ -204,6 +231,13 @@ _धृतराष्ट्र बोले—_ बेटा! तुम कि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If after ascertaining the reason they appear to be adequate, I shall then endeavour to instruct thee. O subjugator of hostile towns, thou too hast obtained great affluence. All thy brothers are ever obedient to thee, as also all thy friends and relatives. Thou coverest thy limbs with the best robes. Thou eatest the richest food. Steeds of the best kind bear thee. Why then hast thou become pale and emaciated?' [^g12_12_124_3_n1]
+
+[^g12_12_124_3_n1]: Pisitaudanam is food mixed with pounded meat; a kind of Pilau, or, perhaps, Kabab.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आच्छादयसि प्रावारानश्नासि पिशितौदनम् ।  
@@ -235,6 +269,11 @@ _धृतराष्ट्र बोले—_ बेटा! तुम कि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duryodhana said, 'Ten thousands of high-souled Snataka Brahmanas daily eat at Yudhishthira's palace off plates of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दश तानि सहस्राणि स्नातकानां महात्मनाम्।  
@@ -256,6 +295,13 @@ _दुर्योधनने कहा—_ पिताजी! युधि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding his excellent mansion adorned with excellent flowers and fruit, his steeds of the Tittiri and the Kalmasha breeds, his robes of diverse kinds, indeed, beholding that high prosperity of my enemies viz., the sons of Pandu, a prosperity that resembles the high affluence of Vaisravana himself, I am burning with grief, O Bharata!'
+
+Dhritarashtra said, 'If thou wishest, O sire, to win prosperity like that of Yudhishthira or that which is even superior to it, do thou then, O son, endeavour to be of virtuous behaviour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +357,11 @@ _धृतराष्ट्रने कहा—_ तात! पुरुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without doubt, one may, by behaviour alone, conquer the three worlds. There is nothing impossible of attainment by persons of virtuous behaviour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीलेन हि त्रयो लोकाः शक्या जेतुं न संशयः।  
@@ -331,6 +382,11 @@ _धृतराष्ट्रने कहा—_ तात! पुरुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Mandhatri conquered the whole world in course of only one night, Janamejaya, in course of three; and Nabhaga, in course of seven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकरात्रेण मान्धाता त्र्यहेण जनमेजयः।  
@@ -350,6 +406,11 @@ _धृतराष्ट्रने कहा—_ तात! पुरुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All these kings were possessed of compassion and of virtuous behaviour. For this reason the earth came to them of their own accord, won over by their virtue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +442,11 @@ _धृतराष्ट्रने कहा—_ तात! पुरुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Duryodhana said, 'I desire to hear, O Bharata, how that behaviour may be acquired, that behaviour, viz., in consequence of which the earth was won so speedily (by the kings named by thee).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं तत् प्राप्यते शीलं श्रोतुमिच्छामि भारत।  
@@ -406,6 +472,11 @@ _दुर्योधनने पूछा—_ भारत! जिसके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Dhritarashtra said, 'In this connection, the following old narrative is cited. It was formerly recited by Narada on the subject of virtuous behaviour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -425,6 +496,11 @@ _धृतराष्ट्र बोले—_ भरतनन्दन! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In days of yore, the Daitya Prahlada, by the merit of his behaviour, snatched from the high-souled Indra his sovereignty and reduced the three worlds to subjection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +528,11 @@ _धृतराष्ट्र बोले—_ भरतनन्दन! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sukra then, with joined hands, approached Vrihaspati. Possessed of great wisdom, the chief of the celestials addressed the great preceptor, saying, 'I desire thee to tell me what is the source of felicity. Thus addressed, Vrihaspati said unto him that Knowledge (leading to emancipation) is the source of the highest felicity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बृहस्पतिं शक्रः प्राञ्जलिः समुपस्थितः।  
@@ -471,6 +552,11 @@ _धृतराष्ट्र बोले—_ भरतनन्दन! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Vrihaspati indicated Knowledge to be the source of supreme felicity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +582,13 @@ _धृतराष्ट्र बोले—_ भरतनन्दन! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indra, however, once more asked him as to whether there was anything higher than that.
+
+"Vrihaspati said, 'There is something, O son, that is still higher.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +620,11 @@ _धृतराष्ट्र बोले—_ भरतनन्दन! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The high-souled Bhargava (Usanas) will instruct thee better. Repair to him, blessed be thou, and enquire of him, O chief of the celestials!' Possessed of great ascetic merit and endued with great splendour, the chief of the celestials then repaired to Bhargava and obtained from him with a ratified heart, a knowledge of what was for his great good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषोऽस्ति महांस्तात भार्गवस्य महात्मनः।  
@@ -547,6 +645,11 @@ _बृहस्पतिने कहा—_ तात! सुरश्रे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Obtaining the permission of the high-souled Bhargava, the performer of a hundred sacrifices once more asked the sage as to whether there was anything higher (as the means for the acquisition of felicity) than what the sage had already told him. The omniscient Bhargava said, 'The high-souled Prahlada has better knowledge.' Learning this, Indra became highly delighted. The chastiser of Paka, possessed of great intelligence, assumed the form of a Brahmana, and repairing to Prahlada, asked him, saying, 'I desire to hear what conduces to felicity. Prahlada answered the Brahmana, saying, 'O chief of regenerate ones, I have no time, being wholly occupied in the task of ruling the three worlds, I cannot, therefore, instruct thee.' The Brahmana said, 'O king, when thou mayst have leisure, I desire to listen to thy instructions about what course of conduct is productive of good. At this answer, king Prahlada. became delighted with that utterer of Brahma. Saying, 'So be it!' he availed of a favourable opportunity for imparting to the Brahmana the truths of knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनस्तु ततः श्रेयो भार्गवात् सुमहातपाः।  
@@ -566,6 +669,13 @@ _बृहस्पतिने कहा—_ तात! सुरश्रे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahma na duly observed towards Prahlada the conduct which a disciple should observe towards his preceptor, and began with his whole heart to do what Prahlada desired. Many a time the Brahmana enquired, saying, 'O chastiser of foes, by what means hast thou been able to win the sovereignty of the three worlds? Tell me, O righteous king, 'What those means are.' Prahlada, O monarch, answered the question the Brahmana asked.
+
+"Prahlada said, 'I do not, O regenerate one, feel any pride in consequence of my being a king, nor do I cherish any hostile feelings towards the Brahmanas. On the other hand, I accept and follow the counsels of policy they declare unto Me based upon the teachings of Sukra. In complete trustfulness they say unto me what they wish to say, and restrain me from courses that are unrighteous or improper. I am ever obedient to the teachings of Sukra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -633,6 +743,11 @@ _तब सर्वज्ञ शुक्राचार्यने कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I wait upon and serve the Brahmanas and my seniors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रह्रादस्त्वब्रवीद् विप्रं क्षणो नास्ति द्विजर्षभ।  
@@ -678,6 +793,11 @@ _यह सुनकर ब्राह्मणने कहा—_ ‘रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I bear no malice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रीतोऽभवद् राजा प्रह्रादो ब्रह्मवादिनः।  
@@ -718,6 +838,11 @@ _यह सुनकर ब्राह्मणने कहा—_ ‘रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I am of righteous soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +896,11 @@ _प्रह्लादने कहा—_ विप्रवर! ‘मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have conquered wrath. I am self-restrained, and all my senses are under my control.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -826,6 +956,11 @@ _प्रह्लादने कहा—_ विप्रवर! ‘मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These regenerate ones that are my instructors pour beneficial instructions upon me like bees dropping honey into the cells of their comb.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् पृथिव्याममृतमेतच्चक्षुरनुत्तमम् ।  
@@ -845,6 +980,15 @@ _प्रह्लादने कहा—_ विप्रवर! ‘मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I taste the nectar dropped by those learned men, and like the Moon among the constellations I live among the members of my race. Even this is nectar on earth, even this is the clearest eye, viz., listening to the teaching of Sukra from the lips of Brahmanas and acting according to them. In these consists the good of a man.' Thus said Prahlada unto that utterer of Brahma. Served dutifully by him, the chief of the Daityas once more said, 'O foremost of regenerate ones, I am exceedingly gratified with thee in consequence of thy dutiful behaviour towards me. Ask of me the boon thou desirest, blessed be thou, for verily I shall grant thee what thou wilt ask. The Brahmana answered the chief of the Daityas saying, 'Very well. I will obey thee.' Prahlada, gratified with him, said, 'Take what thou wishest.' [^g12_12_124_9_n1]
+
+[^g12_12_124_9_n1]: Vagagravidyanam is explained by Nilakantha to mean persons whose learning is at the end of their tongues and not buried in books; hence, persons of sharp memory.
+
+"The Brahmana said, 'If, the king, thou hast been gratified with me and if thou wishest to do what is agreeable to me, I desire then to acquire thy behaviour. Even this is the boon that I solicit. At this, though delighted, Prahlada became filled with a great fear. Indeed, when this boon was indicated by the Brahmana, the Daitya chief thought the solicitor could not be a person of ordinary energy. Wondering much, Prahlada at last said, 'Let it be so.' Having, however, granted the boon, the Daitya chief became filled with grief. The Brahmana, having received the boon, went away, but Prahlada, O king, became penetrated by a deep anxiety and knew not what to do. While the Daitya chief sat brooding over the matter, a flame of light issued out of his body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -962,6 +1106,11 @@ _ब्राह्मण बोला—_ राजन्! यदि आप प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It had a shadowy form of great splendour and huge proportions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति स प्राह प्रह्रादो विस्मितस्तदा।  
@@ -1047,6 +1196,11 @@ _ब्राह्मण बोला—_ राजन्! यदि आप प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Prahlada asked the form, saying, 'Who art thou?' The form answered, saying, 'I am the embodiment of thy Behaviour. Cast off by thee I am going away. I shall henceforth, O king, dwell in that faultless and foremost of Brahmanas who had become thy devoted disciple.' Having said these words, the form disappeared and soon after entered the body of Sakra. After the disappearance of that form, another of similar shape issued out of Prahlada's body. The Daitya chief addressed it, saying, 'Who art thou?' The form answered, saying, 'Know me, O Prahlada, for the embodiment of Righteousness. I shall go there where that foremost of Brahmanas is, for, O chief of the Daityas, I reside there where Behaviour dwells.' Upon the disappearance of Righteousness, a third form, O monarch, blazing with splendour, issued out of the body of the high souled Prahlada. Asked by Prahlada as to who he was, that form possessed of great effulgence answered, saying, 'Know, O chief of the Daityas, that I am Truth. I shall leave thee, following the way of Righteousness.' After Truth had left Prahlada, following in the wake of Righteousness, another great person issued out of Prahlada's body. Asked by the Daityas king, the mighty being answered, 'I am the embodiment of Good deeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् द्विजोत्तमे राजन् वत्स्याम्यहमनिन्दिते।  
@@ -1101,6 +1255,11 @@ _ब्राह्मण बोला—_ राजन्! यदि आप प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know, O Prahlada, that 1 live there where Truth lives.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपरो महाराज प्रज्वलन्निव तेजसा ॥ ५१ ॥  
@@ -1154,6 +1313,11 @@ _ब्राह्मण बोला—_ राजन्! यदि आप प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After this one had left Prahlada, another being came out, uttering loud and deep cries.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्ननुगते सत्ये महान् वै पुरुषोऽपरः ॥ ५३ ॥  
@@ -1183,6 +1347,11 @@ _ब्राह्मण बोला—_ राजन्! यदि आप प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Addressed by Prahlada, he answered, 'Know that I am Might. I dwell there where Good deeds are.' 'Having said these words, Might went away to that place whither Good deeds had gone. After this, a goddess of great effulgence issued out of Prahlada's body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् गते महाशब्दः शरीरात् तस्य निर्ययौ।  
@@ -1205,6 +1374,11 @@ _ब्राह्मण बोला—_ राजन्! यदि आप प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Daitya chief asked her and she answered him saying that she was the embodiment of Prosperity, adding, 'I dwelt in thee, O hero, O thou of prowess incapable of being baffled!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1238,6 +1412,13 @@ _ब्राह्मण बोला—_ राजन्! यदि आप प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cast off by thee, I shall follow in the wake of Might.' The high-souled Prahlada, penetrated, with great fear, once more asked the goddess, saying, 'Where dost thou go, O goddess, O thou that dwellest amid lotuses? Thou art ever devoted to truth, O goddess, and thou art the first of deities. Who is that foremost of Brahmanas (who was my disciple)? I desire to know the truth.' [^g12_12_124_10_n1]
+
+[^g12_12_124_10_n1]: The asker wishes to rob Prahlada of his conduct.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1274,6 +1455,11 @@ _ब्राह्मण बोला—_ राजन्! यदि आप प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The goddess of Prosperity said, 'Devoted to the vow of Brahmacharya, that Brahmana who was instructed by thee was Sukra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1315,6 +1501,11 @@ _लक्ष्मीने कहा—_ प्रभो! तुमने ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O puissant one, he robbed thee of that sovereignty which thou hadst over the three worlds. O righteous one, it was by thy behaviour that thou hadst reduced the three worlds to subjection. Knowing this, the chief of the celestials robbed thee of thy behaviour. Righteousness and Truth and Good deeds and Might and myself, O thou of great wisdom, all have our root verily in Behaviour.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मः सत्यं तथा वृत्तं बलं चैव तथाप्यहम्।  
@@ -1341,6 +1532,13 @@ _लक्ष्मीने कहा—_ प्रभो! तुमने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Having said these words, the goddess of Prosperity went away, as also all the rest, O Yudhishthira! Duryodhana, once more addressing his father, said these words: 'O delighter of the Kurus, I wish to know the truth about Behaviour. Tell me the means by which it may be acquired.'
+
+"Dhritarashtra said, 'Those means were indicated by the high-souled Prahlada while discoursing unto Indra. Listen, however, O ruler of men, as how in brief Behaviour may be acquired. Abstention from injury, by act, thought, and word, in respect of all creatures, compassion, and gift, constitute behaviour that is worthy of praise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1396,6 +1594,11 @@ _धृतराष्ट्रने कहा—_ नरेश्वर! श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That act or exertion by which others are not benefited, or that act in consequence of which one has to feel shame, should never be done.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्रोहः सर्वभूतेषु कर्मणा मनसा गिरा।  
@@ -1415,6 +1618,11 @@ _धृतराष्ट्रने कहा—_ नरेश्वर! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That act, on the other hand, should be done in consequence of which o tie may win praise in society.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1436,6 +1644,11 @@ _धृतराष्ट्रने कहा—_ नरेश्वर! श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of the Kurus, I have now told thee in brief as to what Behaviour is.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्तु कर्म तथा कुर्याद् येन श्लाघ्येत संसदि।  
@@ -1456,6 +1669,11 @@ _धृतराष्ट्रने कहा—_ नरेश्वर! श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If O king, persons of wicked behaviour do ever win prosperity, they do not enjoy it long, O son, and are seen to be exterminated by the root.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यप्यशीला नृपते प्राप्नुवन्ति श्रियं क्वचित्।  
@@ -1475,6 +1693,11 @@ _धृतराष्ट्रने कहा—_ नरेश्वर! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra continued, 'Knowing all this truly, do thou, O son, be of good behaviour, if thou desirest to obtain prosperity greater than that of Yudhishthira.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1507,6 +1730,11 @@ _धृतराष्ट्रने कहा—_ नरेश्वर! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'Even this was what king Dhritarashtra said unto his son. Do thou act according, to these instructions, O son of Kunti, and thou wilt then surely obtain their fruit.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

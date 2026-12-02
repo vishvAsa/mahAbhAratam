@@ -43,6 +43,7 @@ title = "01 ज्यायसी चेत्कर्मणस्ते"
 प्रथम-श्लोकस्यान्वयं तावद् आह — यदीति।
 </details>
 
+
 किमर्थं तर्हि **घोरे कर्मणि मां नियोजयसि**?  
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -62,6 +63,7 @@ title = "01 ज्यायसी चेत्कर्मणस्ते"
 
 इत्य्-आदिकम् आशङ्क्याह — एतद् उक्तम् इति। 
 </details>
+
 
 एतद् उक्तं भवति -  
 
@@ -105,6 +107,7 @@ title = "01 ज्यायसी चेत्कर्मणस्ते"
 फलितम् आह — इन्द्रिय-व्यापारेति।  
 सकल-कर्मेत्य् अ-सङ्ग-कर्म-सङ्ग्रहण-परम्। 
 </details>
+
 
 > किमर्थं घोरे कर्मणि सर्वेन्द्रियव्यापाररूपे  
 आत्मावलोकनविरोधिनि कर्मणि  
@@ -153,6 +156,11 @@ title = "01 ज्यायसी चेत्कर्मणस्ते"
 3.1 'Arjuna said If you consider that knowledge is superior to works, why do you engage me in this terrible deed;' What is said here is this: If the firm adherence to knowledge is the only means to the vision of the self, then how can one accept the idea that devotion to works
 (Karma) leads to it; It was said before that this firm devotion to knowledge, which forms the means for the vision of the self, could arise by the cessation of the activities of all the senses and the mind in relation to their respective objects such as sound. If the vision of the self is to be attained, which arises by the cessation of the activities of the senses, I should be guided to engage myself solely to acire firm devotion to knowledge, which is preceded by the abandoning of all works.
 For what purpose, then, do you engage me in this terrible deed, which consists in the activities of all the senses, and is thus an obstacle for the vision of the self;
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'If thy creed, Janardanā! footnote{See note 1, p. 19.} be, that Knowledge is superior to Work, why then dost thou, Keṣava! impel me to terrible deeds (like war)?'
 </details>
 </details>
 
@@ -518,6 +526,7 @@ you urge me to horrible action', be rational; Besides,
 इत्यादिना त्वदेकशरणतयोपसन्नंप्रति प्रतारणा नोचितेत्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 ‘ज्यायसी चेद्’ इति श्लोकमवतारयति—शास्त्रस्येत्यादिना। शास्त्रस्येति प्रतिपाद्यप्रतिपादकभावरूपे सम्बन्धे शेषे षष्ठी। शास्त्र- प्रतिपाद्यप्रवृत्तिनिवृत्तिविषयभूते इत्यर्थः। शास्त्रस्य प्रवृत्तौ निवृत्ताविति वाऽर्थः। प्रवृत्तिमार्गे शास्त्रापेक्षाऽस्ति, न तु निवृत्तिमार्गे इति कृत्वा ज्ञानयोगे शास्त्रमेव निवर्तत इत्यर्थः। ‘साङ्ख्ये’ ‘योगे’ इति च विषयसप्तम्यौ। तन्निष्ठतया संन्यासनिष्ठतया, ज्ञानयोगनिष्ठतयेति वा। ततः कर्मयोगात् श्रेयःप्राप्तिं नैवोक्तवान्। भक्ताय श्रेयोऽर्थिन इति। श्रेयो मोक्षः, तदर्थित्वं तत्कामित्वम्। तस्मिन् सत्यप्यभक्ताय नोपदिशेद् गुह्यमिति भक्तायेत्युक्तम्। भक्तत्वं पूज्येऽनुरागित्वम्। तस्मिन् सत्यपि कामकामाय नोपदिशेदित्येतदर्थं श्रेयोऽर्थिने इत्युक्तम्। अनैकान्तिकं व्यभिचारि श्रेयःप्राप्तिरूपं फलं यस्मिन् तस्मिन् तथोक्ते। पर्याकुलभूतो व्याकुलः, भूतशब्दस्यात्र स्वरूपवाचित्वेनानतिरिक्तार्थत्वात्। भावोऽभिप्रायः, बुद्धिरिति यावत्। प्रश्नोपकरणं प्रश्नस्योत्तरम्। भागवतं कृष्णसम्बन्धि। यथोक्तः विषयविभागो यस्मिन् तस्मिन् शास्त्रे। ‘लोकेऽस्मिन् द्विविधा निष्ठा पुरा प्रोक्ता मयाऽनघ। ज्ञानयोगेन साङ्ख्यानां कर्मयोगेन योगिनाम्॥’ इति ज्ञानिकर्मिणोः साङ्ख्ययोगात्मको विषयविभागः। 
@@ -594,6 +603,23 @@ you urge me to horrible action', be rational; Besides,
 
 [[१५७]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+If it be thought by Thee that knowledge is superior to action, O Janârdana, why then dost Thou, O Kesava, direct me to this terrible action?
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ज्यायसीति । जनं जननं तत्कारणमज्ञानं च स्वसाक्षात्कारेणार्दयति हिनस्तीति जनार्दनस्तस्य संबुद्धिर्हे जनार्दन, कर्मणः कर्मयोगाद्बुद्धिर्ज्ञानयोग एव ज्यायसी श्रेष्ठेति ते मताभिमता चेत्किं किमर्थं ऽकर्मण्येवाधिकारस्तेऽ इति मां कर्मणि ज्ञानान्निकृष्टे नियोजयसि । तत्रापि घोरे हिंसात्मके ऽतस्माद्युध्यस्व भारतऽ इति चोदयसि । भवानी-  
+श्वरस्त्व वचनमलङ्घ्यम् । मां भक्तमनुरक्तं च योग्यमर्थं त्याजयित्वाऽयोग्यार्थे प्रेषयसीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ज्यायसीति । हे जनार्दन ! प्रत्यगभिन्नब्रह्मस्वरूपावस्थानलक्षणं मोक्षं प्रत्यन्तरङ्गत्वेन कर्मयोगबुद्धिनिष्ठातः सांख्यबुद्धिनिष्ठा ज्यायसी मता चेत् ते तव, तर्हि हे केशव ! घोरे हिंसारूपे कर्मणि ‘तस्माद्युध्यस्व’ ‘तस्मादुत्तिष्ठ’ इत्यादिना भूयो भूयः किमर्थं मां नियोजयसि प्रेरयसीत्यर्थः ।  
+‘धर्म्म्याद्धि युद्धाच्छ्रेयो ऽन्यत्क्षत्रियस्य न विद्यते’ इत्यादिना कर्मणो ऽपि श्रेष्ठत्वमुक्तं तत्राह—
+</details>
 </details>
 
 </div>
@@ -652,6 +678,11 @@ you urge me to horrible action', be rational; Besides,
 षष्ठीभ्रान्तिनिरासाय सकाशादित्युक्तम्। बुद्धिरात्मज्ञानम्। ज्यायसी
 प्रशस्ततरा।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: If, in Thy judgment, knowledge is superior to action, O Janardana, why dost Thou, O Kesava (still) urge me on (1) to action, (2) to this terrible action?
+</details>
 </details>
 
 </div>
@@ -661,12 +692,26 @@ you urge me to horrible action', be rational; Besides,
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥3.1 3.2॥ ज्यायसीति। व्यामिश्रेणेति। कर्म उक्तं ज्ञानं च। तत्र न द्वयोः प्राधान्यं युक्तम् अपि तु ज्ञानस्य। तद्बलेन क्षपणीयत्वं यदि कर्मणां बुद्धियुक्तो जहातीमे +++(II 52)+++ इत्यादिनयेन मूलत एव तर्हि +++(K तत्)+++ कर्मणां +++(S K कर्मणा)+++ किं प्रयोजनमिति प्रश्नाभिप्रायः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 3.1 See Comment under 3.2
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ तृतीयोऽध्यायः
+
+अथ ज्ञानस्य कर्मणश्च भगवद्भाषितानि पृथक्  
+प्रशंसावचनानि अनुविमृशन् सम्यक् समुच्चयार्थमनवधार्य  
+किमेतयोरुपादेयतरं स्यादिति संशयानो
+
+भगवन्तमर्जुन उवाच
+
+ज्यायसी चेत्कर्मणस्ते मता बुद्धिर्जनार्दन ।  
+तत्किं कर्मणि घोरे मां नियोजयसि केशव ॥ १ ॥
 </details>
 </details>
 
@@ -767,6 +812,17 @@ you urge me to horrible action', be rational; Besides,
 thought; बुद्धिः knowledge; जनार्दन O Janardana; तत् then; किम् why;
 कर्मणि in action; घोरे terrible; माम् me; नियोजयसि Thou engagest; केशव O Kesava.Commentary In verses 49; 50 and 51 of chapter II; Lord Krsihna has spoken very highly about Buddhi Yoga. He again asks Arjuna to fight.
 That is the reason why Arjuna is perplexed now.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: If in Your opinion, O Janārdana, knowledge is superior to action, then why do You, O Keshava, engage me in this terrific action?
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+If, O Ganârdana! devotion is deemed by you to be superior to action, then why, O Kesava! do you prompt me to (this) fearful action?
 </details>
 </details>
 

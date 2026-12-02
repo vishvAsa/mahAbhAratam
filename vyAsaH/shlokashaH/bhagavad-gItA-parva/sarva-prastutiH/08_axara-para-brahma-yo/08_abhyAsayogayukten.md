@@ -40,6 +40,11 @@ title = "08 अभ्यासयोगयुक्तेन चेतसा"
 
 8.8 Contemplating on Me, the Supreme Divine Person, in the way to be specified further, at the last moment, with a mind trained by constant practice and Yoga, and not moving towards anything else, one reaches Me alone, i.e., attains a form similar to that of Mine, by virtue of the attributes of enjoyment and the prosperity contemplated upon, like the royal sage Bharata who acired the form of a deer on account of contemplating on it at the last moment. Abhyasa is the training of the mind to be often in touch with the object of meditation at all times without obstruction to the performance of the prescribed periodical and occasional rituals. Yoga is the meditation practised day by day at the time of Yoga practice in the manner prescribed.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'With mind, unwandering elsewhere, and inured to meditation, Pārtha!footnote{See note 7, p 15.} one, by fervid recollection, goeth to Parama-purusha,footnote{See note 4, p 21.}-Divine.'
+</details>
 </details>
 
 </div>
@@ -177,9 +182,27 @@ to what kind of a Person does he go; This is being stated:
 गच्छति। हे,पार्थ अनुचिन्तयन् शास्त्राचार्योपदेशमनुध्यायन्।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 अथ यश्चाधिदैवतं पुरुषं चिन्तयति स तं यातीत्युच्यते श्लोकद्वयेन—अभ्यासेति, कविमिति च। हे पार्थ! यः अभ्यासयोगयुक्तेन नान्यगामिना चेतसा परमं पुराणं कविं दिव्यं सर्वस्यानुशासितारं धातारमणोरणीयांसमादित्यवर्णं तमसः परस्तात् स्थितमिति शेषः। अचिन्त्यरूपं पुरुषमनुस्मरेत् , स तमनुचिन्तयन् याति; यः परमत्वादिविशेषणविशिष्टं पुरुषमनुध्यायति स तमेव पुरुषं यातीत्यर्थः। अस्य च पुरुषस्येश्वरत्वादाह—मयीति। पुरुषे इत्यर्थः। समर्पणा समर्पणम्। विलक्षणप्रत्ययैः विसजातीयज्ञानैः अनन्तरितः अव्यवहितः तुल्यप्रत्ययानां सजातीयज्ञानानाम् आवृत्तिरभ्यास एव लक्षणं स्वरूपं यस्य सः विलक्षणप्रत्ययानन्तरिततुल्यप्रत्ययावृत्ति- रभ्यासः। स च प्रकृते पुरुषविषय इत्यभिप्रेत्योक्तम्— मयीति। योगश्चित्तसमाधानम् , अभ्यासरूपो योगोऽभ्यासयोगः। तेन युक्तं अभ्यासयोगयुक्तम् , तेन अभ्यासयोगे व्यापृतेनेत्यर्थ इत्याह— तत्रैवेति। न अन्यगामि नान्यगामि, नञर्थकनशब्देन समासः, नञा सह समासे तु अनन्यगामीति स्यात्। अनुचिन्तयन् अनुसृत्य ध्यायन्। किमनुसृत्येत्यत आह— शास्त्राचार्योपदेशमिति॥८॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Meditating with the mind engaged in the Yoga of constant practice, not passing over to any thing else, one goes to the Supreme Purusha, the Resplendent, O son of Prithâ.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अभ्यासेति । अभ्यासयोगयुक्तेन तीव्रमोक्षेच्छयाप्यतिवैराग्येण च तदेकपरत्वेन चिरकालं नित्यनिरन्तरं च क्रियमाणविजातीयप्रत्ययानन्तरिता या सजातीयप्रत्ययावृत्तिः सार्वकालिकी स एष एवाभ्यासः समाधिरेतदभ्यासेन प्राप्तो यो निर्विकल्पकसमाधिः स योगस्तेन युक्तेन ब्रह्माकारतां प्राप्तेन तत एव नान्यगामिना अन्यं भाविकर्मकार्यं प्राणेन्द्रियादिविक्षेपं वाऽन्यद्वा गन्तुं मन्तुं च शीलं वासनाशक्तिर्नास्यास्तीति नान्यगामि तेन चेतसाऽनुचिन्तयन् उक्तरीत्या स्वरूपमेव ध्यायन् ब्रह्मवित्परमं निरतिशयरमहत्त्वसंपन्नं दिव्यं प्रकाशैकरूपं पुरुषं याति प्राप्नोतीत्यर्थः ।  
+ऽय एवमेताꣳल्लोकानात्मन्येव प्रतिष्ठितान् वेदात्मैव भवतिऽ इति श्रुत्या सर्वात्मनः परमात्मन उपासनमुक्त्वा तस्यैवोपासकस्य ऽयोयं विज्ञानघन उत्क्रामन् केन कतरद्वाव स्थानमुत्सृज्योत्क्रामतिऽ इत्युत्क्रमणमुपक्रम्य शरीरादुत्क्रमणप्रकारमेव वर्णयितुम् ऽअपुनर्भावाय कोशं भिनत्ति कोशं भित्त्वा शीर्षकपालं भिनत्ति शीर्षकपालं भित्त्वा अक्षरं भिनत्त्यक्षरं भित्त्वा मृत्युं भिनत्ति मृत्युर्वै परे देवे एकीभवतिऽ इत्युक्तक्रमेणोत्क्रान्तस्य परदेवताप्राप्तिरुक्ता । तथैवात्रापि ऽसाधिभूताधिदैवं मां साधियज्ञं च ये विदुःऽ इति भगवता सर्वात्मकस्य स्वस्य परमात्मन उपासनमुक्त्वात्मतत्त्वोपासकस्यो स्तिपरिपाकदाशायामन्तकाले च मामेवेत्युत्क्रमणं तदानीं विदुषः कर्तव्यं कार्यं च सूचयित्वा, इदानीमुत्क्रान्तस्योपासकस्य प्राप्तव्यं यदैश्वरं परतत्त्वमुपान्त्यश्लोकनिर्दिष्टं तदेव विशेषणैर्विशिनष्टि-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अभ्यासेति । हे पार्थ! मुमुक्षुकोटिचिन्त्ये मयि ब्रह्मैवाहमहमेव ब्रह्मेति संततानुस्मरणमभ्यासः, स एव योगः, तेन युक्तम्, तेनाभ्यासयोगयुक्तेन मदनन्यविषयं गन्तुं शीलं यस्य तेनानन्यगामिना ब्रह्मात्माकारेण सर्वं चेतयति भावयतीति चेतः, तेन चेतसा परमं निरतिशयानन्दरूपत्वात्, दिव्यं देदीप्यमानरूपत्वेन सूर्यादिभासामवभासकत्वात्; पुरुषं पुरि शयनात् सर्वत्र पूर्णत्वाद्वा ‘सत्यमात्मा ब्रह्मैव ब्रह्मात्मैवात्र ह्येव न विचिकित्स्यम्१’ इत्यादिश्रुत्यनुरोधेन मामुक्तलक्षणं चिन्तयन्मामेव याति ।  
+एवं ध्यायत: प्राप्यमाह—कविमिति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -211,6 +234,11 @@ to what kind of a Person does he go; This is being stated:
 भवतीति कश्चित् (शं.) अत आह -- **दिव्यमि**ति। औणादिको यक्प्रत्ययः।
 परममिति विशेषणादिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+With the mind furnished with the course of constant practice and not straying to any other thing, thinking upon the most exalted divine Person,—he goeth to Him.
+</details>
 </details>
 
 </div>
@@ -226,6 +254,26 @@ to what kind of a Person does he go; This is being stated:
 <details><summary>शङ्करनारायणः</summary>
 
 8.8 Abhyasa-etc., He, who is engaged in the after-reflection : he who reflects on the Bhagavat after the pain created by the body has ended following the break of \[his connection with\] the body.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्रतिपत्तिदार्ढ्यार्थमेनमेव अर्थं विवरीतुमाह -
+
+अभ्यासयोगयुक्तेन चेतसानन्यगामिना ।  
+परमं पुरुषं दिव्यं याति पार्थानुचिन्तयन् ॥ ८ ॥
+
+नित्यानुस्मरणयत्नलक्षणे समाधौ युक्तेन संबद्धेन, अत  
+एव अनन्यगामिना यथोक्ततत्त्वव्यतिरिक्तवस्त्वन्तरविरतगतिना  
+अन्तःकरणेन अनुचिन्तयन् सदा ध्यायन् संस्कारबलात् परमं  
+सर्वेभ्यः क्षेत्रज्ञेभ्यः उत्कृष्टमेकं पुरुषं आत्मानं दिव्यं  
+दिवि परमव्योम्नि स्वभावमये भवं याति प्रतिपद्यते  
+तादात्म्यमुपैति ॥ ८ ॥
+
+एवमबाधितोपपत्त्युपन्यासपूर्वं  
+यथाप्रतिपादितानुत्तरज्ञानमात्रसाधनं परमुत्क्रान्तिक्रमं  
+प्रतिपाद्य इदानीं प्राणजयादिसाध्ययोगसाधनमपरं तं  
+प्रतिपादयितुमाह -
 </details>
 </details>
 
@@ -302,6 +350,16 @@ to what kind of a Person does he go; This is being stated:
 8.8 अभ्यासयोगयुक्तेन (with the mind made) steadfast by the method of habitual meditation; चेतसा with the mind; न not; अन्यगामिना moving towards any other thing; परमम् Supreme; पुरुषम् Purusha; दिव्यम् the resplendent; याति goes; पार्थ O Partha; अनुचिन्तयन्
 meditating.Commentary Abhyasa means practice. Practice is the constant repetition of one idea of God. In the practice of meditation Vijatiya Vrittis (worldly thoughts or thoughts of a type different from the object of meditation) are shut out and there is Sajatiya Vrittipravaha
 (continous flow of thoughts of the Self or the Absolute alone). This is Abhyasa. Abhyasa is Yoga. This will terminate in Nirvikalpa Samadhi. The Yogi with Samahita Chitta (eanimity of mind) attains Paramatman or the Supreme Soul. Just as the rivers abandoning their names and forms because one with the ocean; so also the sage or the Vidvan; being liberated from names and forms; and virtue and vice; becomes identical with the Supreme Self.The most vital factor in this practice is regularity. Be regular in your meditation. You will soon reach the goal.Purusham Divyam The resplendent; transcendental Being or the Inner Ruler (Antaryamin) in the solar orb.He who meditates constantly without allowing the mind to wander among the sensual objects; in accordance with the instructions of the scriptures and the perceptor reaches the Supreme Purusha.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+With a mind that has taken to the way of constant practice and does not stray to anything else, one who thinks of the supreme divine Being, attains Him, O Pārtha.
+</details>
+
+<details><summary>Telang</summary>
+
+He who thinks of the supreme divine Being, O son of Prithâ! with a mind not (running) to other (objects), and possessed of abstraction in the shape of continuous meditation (about the supreme), goes to him.
 </details>
 </details>
 

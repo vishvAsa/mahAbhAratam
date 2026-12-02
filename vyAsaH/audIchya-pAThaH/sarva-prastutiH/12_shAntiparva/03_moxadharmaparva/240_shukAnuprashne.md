@@ -29,6 +29,11 @@ title_full = "240 योगसे परमात्माकी प्राप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vyasa said, 'O excellent son, asked by thee, I have told thee truly what the answer to thy question should be according to the doctrine of knowledge as expounded in the Sankhya system.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृच्छतस्तव सत्पुत्र यथावदिह तत्त्वतः।  
@@ -57,6 +62,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen now to me as I expound to thee all that should be done (for the same end) according to the Yoga doctrine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगकृत्यं तु ते कृत्स्नं वर्तयिष्यामि तच्छृणु।  
@@ -83,6 +93,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The uniting together of Intellect and Mind, and all the Senses, and the all-pervading Soul is said to be Knowledge of the foremost kind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +126,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That Knowledge should be acquired (through the preceptor's aid) by one that is of a tranquil disposition, that has mastered his senses, that is capable (by meditation) of turning his gaze on the Soul, that takes a pleasure in (such) meditation, that is endued with intelligence and pure in acts. One should seek to acquire this Knowledge by abandoning those five impediments of Yoga which are known to the wise, viz., desire, wrath, cupidity, fear, and sleep. Wrath is conquered by tranquillity of disposition.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +163,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Desire is conquered by giving up all purposes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृत्या शिश्नोदरं रक्षेत् पाणिपादं च चक्षुषा ॥ ६ ॥  
@@ -172,6 +197,13 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By reflecting with the aid of the understanding upon topics worthy of reflection, one endued with patience succeeds in abandoning sleep. By steady endurance one should restrain one's organs of generation and the stomach (from unworthy or sinful indulgence). One should protect one's hands and feet by (using) one's eyes. One should protect one's eyes and ears by the aid of one's mind, one's mind and speech by one's acts. One should avoid fear by heedfulness, and pride by waiting upon the wise.
+
+Subduing procrastination, one should, by these means, subdue these impediments of Yoga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतान् योगदोषान् जयेन्नित्यमतन्द्रितः ।  
@@ -192,6 +224,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should pay one's adorations to fire and the Brahmanas, and one should bow one's head to the deities. One should avoid all kinds of inauspicious discourse, and speech that is fraught with malice, and words that are painful to other minds. Brahma is the effulgent seed (of everything). It is, again, the essence of that seed whence is all this. Brahma became the eye, in the form of this mobile and immobile universe, of all entities that took birth. Meditation, study, gift, truth, modesty, simplicity, forgiveness, purity of body, purity of conduct, subjugation of the senses, these enhance one's energy, which (when enhanced) destroys one's sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +257,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By behaving equally towards all creatures and by living in contentment upon what is acquired easily and without effort, one attains to the fruition of all one's objects and succeeds in obtaining knowledge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +324,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cleansed of all sins, endued with energy, abstemious in diet, with senses under complete control, one should, after having subdued both desire and wrath, seek to attain to Brahma, Firmly uniting the senses and the mind (having drawn them away from all external objects) with gaze fixed inwards, one should, in the still hours of evening or in those before dawn, place one's mind upon the knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसश्चेन्द्रियाणां च कृत्वैकाग्र्यं समाहितः।  
@@ -307,6 +354,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If even one of the five senses of a human being be kept unrestrained, all his wisdom may be seen to escape through it like water through an unstopped hole at the bottom of a leathern bag.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +421,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mind in the first instance should be sought to be restrained by the Yogin after the manner of a fisherman seeking at the outset to render that one among the fish powerless from which there is the greatest danger to his nets. Having first subdued the mind, the Yogin should then proceed to subdue his ears, then his eyes, then his tongue, and then his nose. Having restrained these, he should fix them on the mind. Then withdrawing the mind from all purposes, he should fix it on the knowledge. Indeed, having restrained the five senses, the Yati should fix them on the mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चेन्द्रियाणि संधाय मनसि स्थापयेद् यतिः।  
@@ -396,6 +453,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When these the mind for their sixth become concentrated in the knowledge, and thus concentrated remain steady and untroubled, then Brahma becomes perceptible like a smokeless fire of blazing flames or the Sun of effulgent radiance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधूम इव दीप्तार्चिरादित्य इव दीप्तिमान् ॥ १९ ॥  
@@ -422,6 +484,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, one then beholds in oneself one's soul like lightning fire in the skies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +519,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Everything then appears in it and it appears in everything in consequence of its infinitude. Those high-souled Brahmanas that are possessed of wisdom, that are endued with fortitude, that are possessed of high knowledge, and that are engaged in the good of all creatures, succeed in beholding it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं परिमितं कालमाचरन् संशितव्रतः।  
@@ -471,6 +543,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Engaged in the observance of austere vows, the Yogin who conducts himself thus for six months, seated by himself on an isolated spot, succeeds in attaining to an equality with the Indestructible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +574,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Annihilation, extension, power to present varied aspects in the same person or body, celestial scents, and sounds, and sights, the most agreeable sensations of taste and touch, pleasurable sensations of coolness and warmth, equality with the wind, capability of understanding (by inward light) the meaning of scriptures and every work of genius, companionship of celestial damsels,--acquiring all these by Yoga the Yogin should disregard them and merge them all in the knowledge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +620,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Restraining speech and the senses one should practise Yoga during the hours after dusk, the hours before dawn, and at dawn of day, seated on a mountain summit, or at the foot of a goodly tree, or with a tree before him. Restraining all the senses within the heart, one should, with faculties concentrated, think on the Eternal and Indestructible like a man of the world thinking of wealth and other valuable possessions. One should never, while practising Yoga, withdraw one's mind from it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संनियम्येन्द्रियग्रामं कोष्ठे भाण्डमना इव।  
@@ -578,6 +665,13 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should with devotion betake oneself to those means by which one may succeed in restraining the mind that is very restless. One should never permit oneself to fall away from it.
+
+With the senses and the mind withdrawn from everything else, the Yogin (for practice) should betake himself to empty caves of mountains, to temples consecrated to the deities, and to empty houses or apartments, for living there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शून्या गिरिगुहाश्चैव देवतायतनानि च।  
@@ -597,6 +691,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One should not associate with another in either speech, act, or thought. Disregarding all things, and eating very abstemiously, the Yogin should look with an equal eye upon objects acquired or lost. He should behave after the same manner towards one that praises and one that censures him. He should not seek the good or the evil of one or the other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -644,6 +743,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He should not rejoice at an acquisition or suffer anxiety when he meets with failure or loss.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न प्रहृष्येत लाभेषु नालाभेषु च चिन्तयेत्।  
@@ -664,6 +768,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of uniform behaviour towards all beings, he should imitate the wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्वस्थात्मनः साधोः सर्वत्र समदर्शिनः।  
@@ -683,6 +792,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto one whose mind is thus turned to itself, who leads a life of purity, and who casts an equal eye upon all things,--indeed, unto one who is ever engaged in Yoga thus for even six months,--Brahma as represented by sound appears very vividly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -710,6 +824,13 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding all men afflicted with anxiety (on account of earning wealth and comfort), the Yogin should view a clod of earth, a piece of stone, and a lump of gold with an equal eye. Indeed, he should withdraw himself from this path (of earning wealth), cherishing an aversion for it, and never suffer himself to be stupefied. Even if a person happens to belong to the inferior order, even if one happens to be a woman, both of them, by following in the track indicated above, will surely attain to the highest end.
+
+He that has subdued his mind beholds in his own self, by the aid of his own knowledge the Uncreate, Ancient, Undeteriorating, and Eternal Brahma,--That, viz., which can not be attained to except by fixed senses,--That which is subtiler than the most subtile, and grosser than the most gross, and which is Emancipation's self.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि वर्णावकृष्टस्तु नारी वा धर्मकाङ्‌क्षिणी।  
@@ -731,6 +852,13 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'By ascertaining from the mouths of preceptors and by themselves reflecting with their minds upon these words of the great and high-souled Rishi spoken so properly, persons possessed of wisdom attain to that equality (about which the scriptures say) with Brahman himself, till, indeed, the time when the universal dissolution comes that swallows up all existent beings.'" [^g12_12_240_2_n1]
+
+[^g12_12_240_2_n1]: The anu anudrisya is explained as Guruvachanamanu. Thus seems to be the true meaning, otherwise avekshya would be pleonastic, abhutagatim is bhutasamplavaparyantam, i.e., till the destruction of all beings. Imam is sastraprasiddham.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

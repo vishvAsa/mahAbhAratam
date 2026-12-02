@@ -42,6 +42,13 @@ title = "23 योत्स्यमानानवेक्षेऽहं य"
 
 1.20 - 1.25 Arjuna said - Sanjaya said Thus, directed by him, Sri Krsna did immediately as He had been directed, while Bhisma, Drona and others and all the kings were looking on. Such is the prospect of victory for your men.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+That I may cast my look on those who are going to fight,—come here, as they are, to please the evil-minded Duryodhana.'
+
+"O Bhāratafootnote{The descendant of Bharata.} (i. e. Dhṛitarāshtra)! Guḍākeṣafootnote{A name of Arjuna. Lit., "Curl-haired or Sleepless."} thus addressing, Hṛishīkeṣa planted the splendid chariot between the two armies,
+</details>
 </details>
 
 </div>
@@ -103,9 +110,26 @@ starts from 2.10.
 युद्धाय तत्प्रतियोग्यवलोकनमुचितमेवेति भावः।
 </details>
 
+
 <details><summary>रामरायः - २३</summary>
 
 योत्स्यमानानिति। युद्धे दुर्बुद्धेः धार्तराष्ट्रस्य दुर्योधनस्य प्रियचिकीर्षवः प्रियं कर्तुमिच्छवः सन्तः ये एते अत्र समागताः, योत्स्यमानान् युद्धं करिष्यतः तान् अहम् अवेक्षे पश्यामि॥२३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"I will observe those who are assembled here and are about to engage in battle desirous to do service in war to the evil-minded son of Dhritarâshtra."
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+योत्स्यमानानिति । दुर्बुद्धेरधर्मनिष्ठस्य धार्तराष्ट्रस्य धृतराष्ट्रपत्यस्य दुर्योधनस्य युद्धे प्रियचिकीर्षवः युद्धेनेष्टमर्थं संपादयितुकामाः सन्तोऽत्र कुरुक्षेत्रे ये वा एते समागतास्तान्योत्स्यमानान्सर्वानहमवेक्ष्ये । नाम रूपं कुलं च संबन्धं यथा ज्ञास्ये तथा रथं स्थापयेत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+योत्स्यमानानिति । स्वरक्षणोपायमप्रतिपद्यमानस्यैव युद्धाय संरम्भं कुर्वतो दुर्बुद्धेः धार्तराष्ट्रस्य युद्धे ऽत्र युद्धभूमौ प्रियचिकीर्षवो ये केचित् एते राजानः समागताः तान् योत्स्यमानान् युद्धोद्युक्तान् अहमवेक्षे । नानादेशसमागतै राजभिरर्जुनस्य पूर्ववैराभावे ऽपि तेषां धार्तराष्ट्रप्रियंकरत्वाद् वैरित्वमुचितमेवेत्यर्थः ।  
+एवमर्जुनेन भगवान्प्रेरितो ऽप्यहिंसाशास्त्रार्थोपदेशेनार्जुनं युद्धान्निवर्तयिष्यतीति धृतराष्ट्राशयमाशङ्क्य भगवदवतारस्य भूभारहरणार्थकत्वान्मैवमिति मनसि निधाय संजय उवाच-एवमिति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -125,6 +149,11 @@ starts from 2.11.
 ॥1.23॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"So that I may also note those who have here gathered together and intend to gratify the evilminded son of Dhritarashtra."
+</details>
 </details>
 
 </div>
@@ -140,6 +169,11 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+धार्तराष्ट्रस्य दुर्बुद्धेर्युद्धे प्रियचिकीर्षवः ।
 </details>
 </details>
 
@@ -218,6 +252,20 @@ wishing to please in battle the evil-minded Duryodhana (the son of Dhritarashtra
 1.23 योत्स्यमानान् with the object of fighting; अवेक्षे observe; अहम् I;
 ये who; एते those; अत्र here (in this Kurukshetra); समागताः assembled;
 धार्तराष्ट्रस्य of the son of Dhritarashtra; दुर्बुद्धेः of the evilminded; युद्धे in battle; प्रियचिकीर्षवः wishing to please.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+(And while) I see those who are gathered here ready for fight, desirous of pleasing in battle the evil-minded son of Dhritarāshtra.
+</details>
+
+<details><summary>Telang</summary>
+
+I will observe those who are assembled here and who are about to engage in battle, wishing to do service in battle to the evil-minded son of Dhritarâshtra.' [^telang_1_p5_n1] [^telang_1_p5_n2]
+
+[^telang_1_p5_n1]: I. e. to join in the fight.
+
+[^telang_1_p5_n2]: In the original, several derivatives from the root yudh, meaning 'to fight,' occur with the same frequency as 'battle' here.
 </details>
 </details>
 

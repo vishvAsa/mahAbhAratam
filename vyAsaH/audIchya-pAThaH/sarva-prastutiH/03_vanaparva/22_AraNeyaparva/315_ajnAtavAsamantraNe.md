@@ -75,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Commanded by the Lord of justice to thus spend in disguise the thirteenth year of non-discovery, the high-souled Pandavas, observant of vows and having truth for prowess, sat before those learned and vow-observing ascetics that from regard were dwelling with them in their exile in the forest. And with joined hands they said these words, with the intention of obtaining permission to spend the thirteenth year in the manner indicated. And they said, 'Ye know well that the sons of Dhritarashtra have by deceit deprived us of our kingdom, and have also done us many other wrongs!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितं भवतां सर्वं धार्तराष्ट्रैर्यथा वयम्।  
@@ -123,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We have passed twelve years in the forest in great affliction. The thirteenth year only, which we are to spend unrecognised, yet remaineth. It behoveth you to permit us now to spend this year in concealment! Those rancorous enemies of ours Suyodhana, the wicked-minded Kama, and Suvala's son should they discover us, would do mighty wrong to the citizens and our friends!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् वसामो वयं छन्नास्तदनुज्ञातुमर्हथ।  
@@ -158,6 +168,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Shall we all with the Brahmanas, be again established in our own kingdom?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि नस्तद् भवेद् भूयो यद् वयं ब्राह्मणैः सह।  
@@ -182,6 +197,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said this, that pure-spirited son of Dharma king Yudhishthira, overwhelmed with grief and with accents choked in tears, swooned away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +257,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon the Brahmanas, together with his brothers began to cheer him up. Then Dhaumya spake unto the king these words fraught with mighty meaning,--'O king, thou art learned and capable of bearing privations, art firm in promise, and of subdued sense!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् विद्वान् भवान् दान्तः  
@@ -258,6 +283,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Men of such stamp are not overwhelmed by any calamity whatever. Even the high-souled gods themselves have wandered over various places in disguise, for the purpose of overcoming foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +315,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indra for the purpose of overcoming his toes, dwelt in disguise in the asylum of Giriprastha, in Nishadha and thus attained his end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रेण निषधान् प्राप्य गिरिप्रस्थाश्रमे तदा।  
@@ -310,6 +345,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Before taking his birth in the womb of Aditi, Vishnu for the purpose of destroying the Daityas passed a long time unrecognised, assuming the form of the Haya-griba (Horse-necked).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुनाश्वशिरः प्राप्य तथादित्यां निवत्स्यता।  
@@ -329,6 +369,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then how disguising himself in the form of a dwarf, he by his prowess deprived Vali of his kingdom, hath been heard by thee!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +401,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thou hast also heard how Hutasana entering into water and remaining in concealment, achieved the purpose of the gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हुताशनेन यच्चापः प्रविश्यच्छन्नमासता ।  
@@ -382,6 +432,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O thou versed in duty, thou hast heard how Hari with the view of overcoming his foes, entered into Sakra's thunder-bolt, and lay concealed there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रच्छन्नं चापि धर्मज्ञ हरिणारिविनिग्रहे।  
@@ -401,6 +456,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O sinless one, thou hast heard of the office the regenerate Rishi Aurva at one time performed for the gods, remaining concealed in his mother's womb.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +482,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And O child, living in concealment in every part of the earth, Vivaswat, endued with excellent energy, at last entirely burnt up all his foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विवस्वता तात छन्नेनोत्तमतेजसा।  
@@ -441,6 +506,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And living disguised in the abode of Dasaratha, Vishnu of dreadful deeds slew the Ten-necked one in battle.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +538,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus remaining in disguise in various places, high-souled persons have before this conquered their enemies in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव महात्मानः प्रच्छन्नास्तत्र तत्र ह।  
@@ -487,6 +562,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus cheered by these words of Dhaumya, the virtuous Yudhishthira, relying on his own wisdom and also that acquired from the scriptures regained his composure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +592,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that foremost of strong persons, the mighty-armed Bhimasena endued with great strength encouraging the king greatly, spake these words, 'Looking up to thy face (for permission), the wielder of the Gandiva, acting according to his sense of duty hath not yet, O king, shown any rashness!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +644,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And although fully able to destroy the foe, Nakula and Sahadeva of dreadful prowess have been ever prevented by me!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवो मया नित्यं नकुलश्च निवारितौ।  
@@ -605,6 +695,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Never shall we swerve from that in which thou wilt engage us! Do thou tell us what is to be done! We shall speedily conquer our enemies! When Bhimasena had said this, the Brahmanas uttered benedictions on the Bharatas, and then obtaining their permission, went to their respective quarters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ते भीमसेनेन ब्राह्मणाः परमाशिषा।  
@@ -630,6 +725,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all those foremost of Yatis and Munis versed in the Vedas, exceedingly desirous of again beholding the Pandavas, went back to their homes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे वेदविदो मुख्या यतयो मुनयस्तथा।  
@@ -649,6 +749,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And accompanied by Dhaumya, these heroes, the five learned Pandavas equipped in vows set out with Krishna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -677,6 +782,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And each versed in a separate science, and all proficient in mantras and cognisant of when peace was to be concluded and when war was to be waged those tigers among men, about to enter upon a life of non-recognition, the next day proceeded for a Krose and then sat themselves down with the view of taking counsel of each other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -30,6 +30,13 @@ title_full = "200 निन्दित दान, निन्दित जन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "King Yudhishthira, hearing from the illustrious Markandeya the story of the royal sage Indradyumna's regaining of Heaven, again asked the Muni, saying, 'O great Muni, tell me in what condition should a man practise charity in order to gain admission into the regions of Indra? Is it by practising charity while leading a domestic mode of life, or in boyhood, or in youth, or in old age? O, tell me about the respective merits reaped from the practice of charity in these different stages of life?'
+
+Markandeya said, 'Life that is futile is of four kinds. Charity also that is futile is of sixteen kinds. His life is vain who hath no son; and his also who is out of pale of virtue: and his too who liveth on the food of other; and, lastly, his who cooketh for himself without giving therefrom unto the Pitris, the gods, and the guests, and who eateth of it before these all. The gift to one that has fallen away from the practice of virtuous vows, as also the gift of wealth that has been earned wrongly, are both in vain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा स राजा राजर्षेरिन्द्रद्युम्नस्य तत् तदा।  
@@ -123,6 +130,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gift to a fallen Brahmana, that to a thief, that also to a preceptor that is false, is in vain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृथा जन्मानि चत्वारि वृथा दानानि षोडश।  
@@ -158,6 +170,11 @@ _मार्कण्डेयजीने कहा—_ (नीचे लि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gift to an untruthful man, to a person that is sinful, to one that is ungrateful, to one that officiates at sacrifices performed by all classes of people residing in a village, to one that sells the Vedas, to a Brahmana that cooks for Sudra, to one that too by birth is a Brahmana but who is destitute of the occupations of his order, is in vain. The gift to one that has married a girl after the accession of puberty, to females, to one that sports with snakes, and to one that is employed in menial offices, is also in vain. These sixteen kinds of gifts are productive of no merits. That man who with mind clouded with darkness giveth away from fear or anger, enjoyeth the merit of such gift while he is in the womb of his mother. The man who (under other circumstances) maketh gifts unto the Brahmanas, enjoyeth the fruit thereof while he is in old age.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +240,13 @@ _मार्कण्डेयजीने कहा—_ (नीचे लि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O king, the man who wishes to win the way of heaven, should under all conditions, make gifts unto Brahmanas of everything that he wishes to give away.' [^g3_3_199_2_n1]
+
+[^g3_3_199_2_n1]: A man is said to sell the Vedas who lectures on the Vedas taking fees from the hearers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमोवृतस्तु यो दद्याद् भयात् क्रोधात्‌ तथैव च ॥ ९ ॥  
@@ -257,6 +281,13 @@ _मार्कण्डेयजीने कहा—_ (नीचे लि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'By what means do Brahmanas, who accept gifts from all the four orders, save others as well as themselves?"
+
+"Markandeya said, 'By Japa, and Mantras, and Homa and the study of the Vedas, the Brahmanas construct a Vedic boat wherewith they save both others and themselves.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सर्वास्ववस्थासु सर्वदानानि पार्थिव।  
@@ -281,6 +312,11 @@ _मार्कण्डेयजीने कहा—_ (नीचे लि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods themselves are pleased with that man who gratifieth the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -327,6 +363,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, a man may attain heaven at the command of a Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणांस्तोषयेद् यस्तु तुष्यन्ते तस्य देवताः।  
@@ -367,6 +408,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wilt, O king, without doubt ascend to regions of everlasting bliss, in consequence of thy worship of the Pitris and the gods, and thy reverence for the Brahmanas, even though thy body is filled with phlegmatic humours and withal so dull and inert!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्लेष्मादिभिर्व्याप्ततनुर्म्रियमाणो विचेतनः ।  
@@ -394,6 +440,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that desires virtue and heaven should adore the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +483,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One should feed Brahmanas with care on occasions of Sraddhas, although those among them that are cursed or fallen should be excluded. They also should be carefully excluded that are either excessively fair or excessively black, that have diseased nails, that are lepers, that are deceitful, that are born in bastardy of widows or of women having husbands alive; and they also that support themselves by the profession of arms. That Sraddha which is censurable, consumeth the performer thereof like fire consuming fuel. If they that are to be employed in Sraddhas happen to be dumb, blind, or deaf, care should be taken to employ them along with Brahmanas conversant with the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये ये श्राद्धे न युज्यन्ते मूकान्धबधिरादयः।  
@@ -451,6 +507,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Yudhishthira, listen now unto whom thou shouldst give.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +559,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that knoweth all the Vedas should give only to that able Brahmana who is competent to rescue both the giver and himself, for he, indeed, is to be regarded as able who can rescue both the giver and himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तथा हविषो होमैर्न पुष्पैर्नानुलेपनैः।  
@@ -518,6 +584,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Pritha, the sacred fires do not receive such gratification from libations of clarified butter, from offerings of flowers and sandal and other perfumed pastes as from the entertainment of guests.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +622,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, do thou strive to entertain guests, O son of Pandu! O king, they that give unto guests water to wash their feet, butter to rub over their (tired) legs, light during the hours of darkness, food, and shelter, have not to go before Yama. The removal (after worship) of the flowery offerings unto the gods, the removal of the remnants of a Brahmana's feast, waiting (upon a Brahmana) with perfumed pastes, and the massaging of a Brahmana's limbs, are, each of them, O foremost of kings, productive of greater merit than the gift of kine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +663,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A person, without doubt, rescueth himself by the gift of a Kapila cow. Therefore, should one give away a Kapila cow decked with ornaments unto Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +713,13 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of the Bharata race, one should give unto a person of good lineage and conversant with the Vedas; unto a person that is poor; unto one leading a domestic mode of life but burdened with wife and children; unto one that daily adoreth the sacred fire; and unto one that hath done thee no service. Thou shouldst always give unto such persons but not to them that are in affluence.
+
+What merit is there, O thou foremost of the Bharata race, by giving unto one that is affluent?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -686,6 +774,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One cow must be given unto one Brahmana. A single cow must not be given unto many.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णस्य विशुद्धस्य सुवर्णं यः प्रयच्छति ॥ ३० ॥  
@@ -711,6 +804,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For if the cow so given away (unto many) be sold, the giver's family is lost for three generations. Such a gift would not assuredly rescue the giver nor the Brahmana that takes it. He who giveth eighty Ratis of pure gold, earneth the merit of giving away a hundred pieces of gold for ever. He that giveth away a strong bull capable also of drawing the plough, is certainly rescued from all difficulties and finally goeth to heaven. He that giveth away land unto a learned Brahmana, hath all his desires fulfilled. The tired traveller, with weakened limbs and feet besmeared with dust, asks for the name of him that may give him food. There are men who answer him by telling him the name. That wise man who informs these toil-worn ones of the name of the person who may give them food, is, without doubt, regarded as equal in merit unto the giver himself of food. Therefore, abstaining from other kinds of gift, give thou food. There is no merit (arising out of gifts) that is so great as that of giving food.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +920,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man that according to the measure of his might gives well-cooked and pure food unto the Brahmanas, acquires, by that act of his, the companionship of Prajapati (Brahma). There is nothing superior to food. Therefore, food is regarded as the first and foremost of all things (to be given away).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाशक्ति च यो दद्यादन्नं विप्रेषु संस्कृतम् ॥ ३६ ॥  
@@ -848,6 +951,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It hath been said that food itself is Prajapati. And Prajapati is regarded as the Year.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -883,6 +991,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Year is sacrifice. And everything is established in sacrifice, for it is from sacrifice that all creatures, mobile and immobile, take their origin. For this reason, it hath been heard by us, food is the foremost of all things. They that give away lakes and large pieces of water, and tanks and wells, and shelter and food and they that have sweet words for all, have not to hear the admonitions of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सर्वाणि भूतानि स्थावराणि चराणि च।  
@@ -904,6 +1017,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With him who gives rice, and wealth earned by his labour, unto Brahmana of good behaviour, the earth is satisfied.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -961,6 +1079,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she poureth upon him showers of wealth. The giver of food walketh first, after him the speaker of truth and he that giveth unto persons that do not solicit. But the three go to the same place.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नदाः प्रथमं यान्ति सत्यवाक् तदनन्तरम्।  
@@ -985,6 +1108,13 @@ _मार्कण्डेयजीने कहा—_ राजन्! ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, 'Hearing all this, Yudhishthira, along with his younger brothers, impelled by curiosity, again addressed the high-souled Markandeya, saying, 'O great Muni, what is the distance of Yama's region from that of men? What is its measurement? How also do men pass it over? And by what means? O, tell me all this!'
+
+"Markandeya said, 'O king, O them foremost of virtuous men, this question of thine appertains to a great mystery.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1040,6 +1170,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is sacred and much applauded by the Rishis. Appertaining as it also does to virtue, I will speak of it to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वगुह्यतमं प्रश्नं पवित्रमृषिसंस्तुतम् ।  
@@ -1067,6 +1202,11 @@ _मार्कण्डेयजीने कहा—_ धर्मात्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The distance of Yama's region from the abode of men is, O king, eighty-six thousand Yojanas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षडशीतिसहस्राणि योजनानां नराधिप ।  
@@ -1087,6 +1227,11 @@ _मार्कण्डेयजीने कहा—_ धर्मात्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The way is over space, without water, and very terrible to behold; Nowhere on that road is the shade of a tree, nowhere any water, and nowhere any resting place in which the traveller, when fatigued, may rest for some moments. And men and women and all on earth that have life, are forcibly led along this way by the messengers of Yama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1115,6 +1260,11 @@ _मार्कण्डेयजीने कहा—_ धर्मात्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those creatures that obey the mandates of the grim king, and they, O king, that have given horses and other good conveyances unto Brahmanas, proceed along this way on those animals and vehicles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीयते यमदूतैस्तु यमस्याज्ञाकरैर्बलात् ॥ ४८ ॥  
@@ -1141,6 +1291,11 @@ _मार्कण्डेयजीने कहा—_ धर्मात्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they that have given umbrellas proceed along this way with umbrellas warding off the sun's rays. And they that have given food, proceed without hunger, while they that have not given food proceed afflicted with hunger. And they that have given robes, proceed along this way attired in robes while they that have given none, proceed naked. And they that have given gold, proceed in happiness, themselves decked in ornaments. And they that have given land, proceed with every desire completely gratified. And they that have given grain, proceed without being afflicted with any want. And they that have given houses, proceed happily on cars. And those men that have given something to drink, proceed with cheerful hearts unafflicted with thirst. And they that have given lights, proceed happily lighting the way before them. And they that have given kine, proceed along the way happily, freed from all their sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1191,6 +1346,11 @@ _मार्कण्डेयजीने कहा—_ धर्मात्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they that have fasted for a month, proceed on cars drawn by swans.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यदाः सुखं यान्ति पुरुषास्त्वभ्यलंकृताः।  
@@ -1236,6 +1396,11 @@ _मार्कण्डेयजीने कहा—_ धर्मात्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they who have fasted for six nights, proceed on cars drawn by peacocks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1284,6 +1449,11 @@ _मार्कण्डेयजीने कहा—_ धर्मात्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O son of Pandu, he that fasteth three nights upon only one meal without a second during this period goeth into a region free from disease and anxiety. And water hath this excellent property that it produceth happiness in the region of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा बर्हिप्रयुक्तैश्च षष्ठरात्रोपवासिनः ।  
@@ -1311,6 +1481,11 @@ _मार्कण्डेयजीने कहा—_ धर्मात्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they that give water find for themselves a river there of the name of Pushpodaka. And the givers of water on the earth drink cool and ambrosial draughts from that stream. And they that are of evil deeds have pus ordained for them. Thus, O great king, that river serveth all purposes. Therefore, O king, adore thou duly these Brahmanas (that are with thee). Weak in limbs owing to the way he has walked, and besmeared with the dust of the high-road, the traveller enquireth for the name of him who giveth food, and cometh in hope to his house.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1341,6 +1516,11 @@ _मार्कण्डेयजीने कहा—_ धर्मात्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Adore thou him with reverent attention, for he indeed is a guest, and he is a Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च दुष्कृतकर्माणः पूयं तेषां विधीयते।  
@@ -1362,6 +1542,11 @@ _मार्कण्डेयजीने कहा—_ धर्मात्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods with Indra at their head follow him as he proceedeth. And if he is adored, the gods with Indra become gratified, and if he is not adored, the celestials with their chief become cheerless. Therefore, O thou foremost of kings, worship thou these Brahmanas duly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1392,6 +1577,11 @@ _मार्कण्डेयजीने कहा—_ धर्मात्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have thus spoken to thee upon a hundred subjects. What dost thou desire to hear from me again?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1438,6 +1628,11 @@ _मार्कण्डेयजीने कहा—_ धर्मात्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O master, conversant thou art with virtue and morality, and so I desire to repeatedly listen to thee as thou speakest on sacred subjects appertaining to virtue and morals.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनः पुनरहं श्रीतुं कथां धर्मसमाश्रयाम्।  
@@ -1470,6 +1665,11 @@ _युधिष्ठिरने कहा—_ धर्मज्ञ विभ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'O king, I will now speak on another sacred subject appertaining to eternal interests and capable of washing off all sins. Listen thou with rapt attention.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मान्तरं प्रति कथां कथ्यमानां मया नृप।  
@@ -1489,6 +1689,11 @@ _मार्कण्डेयजी बोले—_ राजन्! अब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou foremost of the Bharatas, the merit equal to that of giving away a Kapila cow in (the tirtha called) Jyeshtha-Pushkara arises from washing the feet of Brahmanas. As long as the earth remains wet with water which a Brahmana hath touched with his feet, so long do Pitris drink water of cups made of lotus-leaves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1510,6 +1715,11 @@ _मार्कण्डेयजी बोले—_ राजन्! अब �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the guest is welcomed (with enquiries about his welfare), the deities of fire become glad; and if he is offered a seat, it is the god of a hundred sacrifices, who is gratified.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विजपादोदकक्लिन्ना यावत् तिष्ठति मेदिनी।  
@@ -1529,6 +1739,11 @@ _मार्कण्डेयजी बोले—_ राजन्! अब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If his feet are washed, it is the Pitris who are delighted; and if he is fed it is Prajapati that is pleased. One should with collected soul, give a cow when (during her throes) the feet and head of her calf are visible, before her delivery is complete. A cow with her calf in the air in course of falling from the uterus to the earth, is to be regarded as equal to the earth herself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1570,6 +1785,11 @@ _मार्कण्डेयजी बोले—_ राजन्! अब �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He, therefore, that giveth away such a cow, reapeth the merit of giving away the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरिक्षगतो वत्सो यावद् योन्यां प्रदृश्यते।  
@@ -1596,6 +1816,11 @@ _मार्कण्डेयजी बोले—_ राजन्! अब �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he that giveth away such a cow, is adored in heaven for as many thousands of Yugas as there are bristles on the bodies of the animal and her young one together.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावन्ति तस्या रोमाणि वत्सस्य च युधिष्ठिर।  
@@ -1617,6 +1842,11 @@ _मार्कण्डेयजी बोले—_ राजन्! अब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, he that having accepted a thing in gift giveth it away immediately unto a person that is virtuous and honest, reapeth very great merit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1647,6 +1877,11 @@ _मार्कण्डेयजी बोले—_ राजन्! अब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, he reapeth the fruit of giving away the whole earth to her utmost limits and with her oceans and seas and caves, her mountains and forests and woods. That Brahmana who eateth in silence from a plate, keeping his hands between his knees, succeedeth in rescuing others. And those Brahmanas that abstain from drink and who are never spoken of by others as having any faults and who daily read the Samhitas, are capable of rescuing others. Libations of butter and edible offerings should all be presented to a Brahmana who is learned in the Vedas. And as libations of clarified butter poured into fire never go in vain, so gift to virtuous Brahmanas learned in the Vedas can never go in vain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1694,6 +1929,11 @@ _मार्कण्डेयजी बोले—_ राजन्! अब �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmanas have anger for their weapon; they never fight with arms of iron and steel.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपानपा न गदितास्तथान्ये ये द्विजातयः।  
@@ -1738,6 +1978,13 @@ _मार्कण्डेयजी बोले—_ राजन्! अब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed the Brahmanas slay with anger like Indra slaying the Asuras with his thunder-bolt.
+
+Thus prelection appertaining to virtue and morality is now over. Hearing this, the Munis of the forest of Naimisha were filled with delight. And those ascetics were also freed from grief and anger by listening to it. And they were also purged of all their sins in consequence of this. And, O king, those human beings that listen to it become freed from the obligation of rebirth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1784,6 +2031,11 @@ _मार्कण्डेयजी बोले—_ राजन्! अब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O thou of great wisdom, what purification is there by which a Brahmana may always keep himself pure?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1847,6 +2099,11 @@ _युधिष्ठिरने पूछा—_ धर्मात्मा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to hear of it from thee, O thou foremost of all virtuous men!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाक्‌शौचं कर्मशौचं च यच्च शौचं जलात्मकम्।  
@@ -1868,6 +2125,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Markandeya answered, 'There are three kinds of purity, viz., purity in speech, purity in deed, and purity achieved by use of water. He that has recourse to these three different kinds of purity, attains, without doubt, to heaven. That Brahmana who adoreth the goddess Sandhya in the morning and the evening, and who recites meditatively the sacred goddess Gayatri who is the mother of the Vedas, sanctified by the latter, is freed from all his sins. Even if he accepts in gift the entire earth with her oceans, he doth not, on that account, suffer the least unhappiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1899,6 +2161,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those heavenly bodies in the sky including the sun that may be inauspicious and hostile towards him soon become auspicious and favourable towards him in consequence of these acts of his, while those stars that are auspicious and favourable become more auspicious and more favourable in consequence of such conduct of his.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चास्य दारुणाः केचिद् ग्रहाः सूर्यादयो दिवि।  
@@ -1918,6 +2185,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And terrible Rakshasas subsisting on animal food, or gigantic and fierce mien, all become unable to prevail over a Brahmana who practiseth these purifications. The Brahmanas are even like blazing fires. They incur no fault in consequence of teaching, of officiating at sacrifices, and of accepting gifts from others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1939,6 +2211,13 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Whether the Brahmana be cognisant of the Vedas or ignorant of them, whether they be pure or impure, they should never be insulted, for Brahmanas are like fires.
+
+As the fire that blazeth up in the place set apart for the cremation of the dead is never regarded impure on that account, so the Brahmana, be he learned or ignorant, is always pure. He is great and a very god! Cities that are adorned with walls and gates and palaces one after another, lose their beauty if they are bereft of Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाध्यापनाद्‌ याजनाद् वा अन्यस्माद् वा प्रतिग्रहात्।  
@@ -1958,6 +2237,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That, indeed, O king, is a city where Brahmanas accomplished in the Vedas, duly observing the duties of their order and possessed of learning and ascetic merit, reside.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1998,6 +2282,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Pritha, that spot, be it a wood or pasture land, where learned Brahmanas reside, hath been called a city.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2045,6 +2334,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that place, O king, becometh a tirtha also.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रजे वाप्यथवारण्ये यत्र सन्ति बहुश्रुताः।  
@@ -2065,6 +2359,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By approaching a king that offereth protection, as also a Brahmana possessed of ascetic merit, and by offering worship unto both, a man may purge off his sins immediately.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षितारं च राजानं ब्राह्मणं च तपस्विनम्।  
@@ -2084,6 +2383,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The learned have said that ablutions in the sacred tirthas, recitation of the names of holy ones, and converse with the good and virtuous, are all acts worthy of applause.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2110,6 +2414,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that are virtuous and honest always regard themselves as sanctified by the holy companionship of persons like themselves and by the water of pure and sacred converse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साधुसङ्गमपूतेन वाक्सुभाषितवारिणा ।  
@@ -2131,6 +2440,13 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The carrying of three staffs, the vow of silence, matted hair on head, the shaving of the crown, covering one's person with barks and deerskins, the practice of vows, ablutions, the worship of fire, abode in the woods, emaciating the body, all these are useless if the heart be not pure.
+
+The indulgence of the six senses is easy, if purity be not sought in the object of enjoyment. Abstinence, however, which of itself is difficult, is scarcely easy without purity of the objects of enjoyment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2203,6 +2519,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king of kings, among the six senses, the mind alone that is easily moved is the most dangerous!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये पापानि न कुर्वन्ति मनोवाक्कर्मबुद्धिभिः।  
@@ -2222,6 +2543,13 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those high-souled persons that do not commit sins in word, deed, heart and soul, are said to undergo ascetic austerities, and not they that suffer their bodies to be wasted by fasts and penances. He that hath no feeling of kindness for relatives cannot be free from sin even if his body be pure. That hard-heartedness of his is the enemy of his asceticism. Asceticism, again, is not mere abstinence from the pleasures of the world. He that is always pure and decked with virtue, he that practises kindness all his life, is a Muni even though he may lead a domestic life. Such a man is purged of all his sins. Fasts and other penances cannot destroy sins, however much they may weaken and dry up the body that is made of flesh and blood. The man whose heart is without holiness, suffers torture only by undergoing penances in ignorance of their meaning. He is never freed from sins of such acts. The fire he worshippeth doth not consume his sins. It is in consequence of holiness and virtue alone that men attain to regions of blessedness, and fasts and vows become efficacious.
+
+Subsistence on fruits and roots, the vow of silence, living upon air, the shaving of the crown, abandonment of a fixed home, the wearing of matted locks on the head, lying under the canopy of heaven, daily fasts, the worship of fire, immersion in water, and lying on the bare ground,--these alone cannot produce such a result.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2247,6 +2575,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They only that are possessed of holiness succeed, by knowledge and deeds, to conquer disease, decrepitude and death, and acquire a high status.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2304,6 +2637,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As seeds that have been scorched by fire do not sprout forth, so the pains that have been burnt by knowledge cannot effect the soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2400,6 +2738,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This inert body that is only like a block of wood when destitute of souls, is, without doubt, short lived like froth in the ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीजानि ह्यग्निदग्धानि न रोहन्ति पुनर्यथा।  
@@ -2450,6 +2793,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that obtaineth a view of his soul, the soul that resideth in every body, by help of one or half of a rhythmic line (of the Vedas), hath no more need for anything.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानं विन्दते येन सर्वभूतगुहाशयम्।  
@@ -2474,6 +2822,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some obtaining a knowledge of identity with the Supreme Soul from but two letters (of the Vedas) and some from hundreds and thousands of rhythmic lines, acquire salvation, for the knowledge of one's identity with the Supreme Soul is the sure indication of salvation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2506,6 +2859,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The men of old, distinguished for their knowledge, have said, neither this world nor that hereafter nor bliss can be his who is disturbed by doubts. And belief of one's identity with the Supreme Soul is the indication of salvation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायं लोकोऽस्ति न परो न सुखं संशयात्मनः।  
@@ -2525,6 +2883,13 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that knoweth the true meaning of the Vedas, understandeth their true use.
+
+Such a man is affrighted at the Vedic ritual like a man at sight of a forest conflagration. Giving up dry disputation, have recourse to Sruti and Smriti, and seek thou, with the aid of thy reason, the knowledge of the Undecaying One that is without a second. One's search (after this knowledge) becometh futile from defect of means. Therefore, should one carefully strive to obtain that knowledge by aid of the Vedas. The Vedas are the Supreme Soul; they are His body; they are the Truth. The soul that is bounded by the animal organism is incompetent to know Him in whom all the Vedas merge. That Supreme Soul, however, is capable of being known by the pure intellect. The existence of the gods as stated in the Vedas, the efficacy of acts, and the capacity for action of being furnished with bodies, are noticeable in every Yuga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2551,6 +2916,15 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Independence of these and annihilation are to be sought from purity of the senses. Therefore, the suspension of the function of the senses is the true fasting. One may attain to heaven by asceticism, one may obtain objects of enjoyment by the practice of charity and may have his sins purged off by ablutions in tirthas. But complete emancipation cannot be had except by knowledge.'"
+
+Vaisampayana continued, "Thus addressed, O great king, by the Rishi, Yudhishthira of great fame then said, 'O holy one, I desire to listen to the rules about that charity which is meritorious."
+
+"Markandeya said, 'O great king, O Yudhishthira, the rules about charity which thou wishest to hear from me are always highly regarded by me. Listen now to the mysteries of charity as expounded in the sruti and the smritis! A man that performs a sraddha in the conjunction called Gajacchaya at a place that is fanned by the leaves of the Aswattha tree enjoys the fruits thereof, O Yudhishthira, for a hundred thousand kalpas. O king, he that foundeth a dharmasala and established there a person to look after all comers, is crowned with the merits of all the sacrifices. He that giveth away a horse at a tirtha where the current of the river runneth in a direction opposite to its general course, reapeth merit that is inexhaustible. The guest that comes to one's house for food is none other than Indra himself. If he is entertained with food, Indra himself conferreth on the best merit that is inexhaustible.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2579,6 +2953,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As men cross seas by vessels, so are the givers mentioned above are saved from all their sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2632,6 +3011,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So what is given unto Brahmanas produceth, like gift of curds, inexhaustible merits.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2688,6 +3072,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A gift on particular lunations produceth merit that is twice as much as a gift on other days.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु राजेन्द्र प्रत्युवाच महायशाः।  
@@ -2734,6 +3123,11 @@ _मार्कण्डेयजीने कहा—_ महाराज य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That in a particular season produceth merit ten times greater that in other seasons. That in a particular year produceth merit a hundred times greater than in other years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु दानरहस्यानि श्रुतिस्मृत्युदितानि च।  
@@ -2767,6 +3161,11 @@ _मार्कण्डेयजीने कहा—_ महाराज य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And lastly, a gift on the last day of the last month of the year produceth merit that is inexhaustible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवनाय समाक्लिन्नं वसु दत्त्वा महीयते।  
@@ -2798,6 +3197,11 @@ _मार्कण्डेयजीने कहा—_ महाराज य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A gift also that is made while the Sun is on the solstitial points, one again that is made on the last day of the Sun's path through Libra, Aries, Gemini, Virgo, and Pisces, a gift again during eclipses of the Moon and the Sun, produce merit that is inexhaustible. The learned have also said that gifts made during the seasons produce merit that is ten times, those made during the change of seasons, a hundred times--and those made during the days when Rahu is visible, a thousand times--greater than what is produced by gifts at other time; while a gift made on the last day of the Sun's course through Libra and Aries produces merit that knows no diminution. O king, no one can enjoy landed possessions unless he giveth away land, and no one can go on cars and vehicles unless he giveth away these. Indeed a person on rebirth obtaineth the fruition of whatever objects he hath in view at the time of making a gift to a Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2870,6 +3274,11 @@ _मार्कण्डेयजीने कहा—_ महाराज य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Gold hath sprung from Fire; the Earth from Vishnu; and the cows from the Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋतुषु दशगुणं वदन्ति दत्तं  
@@ -2928,6 +3337,11 @@ _मार्कण्डेयजीने कहा—_ महाराज य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He, therefore, that giveth away gold, land, and kine attaineth all the regions of Agni, Vishnu, and the Sun. There is nothing so eternal as a gift. Where, therefore, in the three worlds is anything that is more auspicious? It is for this, O king, that they who have great intelligence say that there is nothing higher and greater in the three worlds than gift!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

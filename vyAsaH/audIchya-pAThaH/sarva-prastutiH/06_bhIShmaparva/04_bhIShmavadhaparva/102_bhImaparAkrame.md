@@ -29,6 +29,11 @@ title_full = "102 द्रोणाचार्य और सुशर्मा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said, "How did those bulls among men, viz., that great bowman Drona, and Dhananjaya the son of Pandu, encounter each other in battle?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं द्रोणो महेष्वासः पाण्डवश्च धनंजयः।  
@@ -53,6 +58,13 @@ _धृतराष्ट्र बोले—_ संजय! महाधन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of Pandu is ever dear to the wise son of Bharadwaja. The preceptor also is ever dear to Pritha's son, O Sanjaya. Both of those car-warriors delight in battle, and both of them are fierce like lions. How therefore, did Bharadwaja's son and Dhananjaya, both fighting with care encounter each other in battle?"
+
+Sanjaya said, "In battle Drona never recognises Partha as dear to himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +111,11 @@ _धृतराष्ट्र बोले—_ संजय! महाधन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Partha also, keeping a Kshatriya's duty in view, recognises not in battle his preceptor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न द्रोणः समरे पार्थं जानीते प्रियमात्मनः।  
@@ -118,6 +135,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kshatriyas, O king, never avoid one another in battle. Without showing any regard for one another, they fight with sires and brothers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +169,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In that battle, O Bharata, Partha pierced Drona with three shafts. Drona, however, regarded not those shafts shot in battle from Partha's bow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रणे भारत पार्थेन द्रोणो विद्धस्त्रिभिः शरैः।  
@@ -166,6 +193,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Partha once more covered the preceptor in the fight with a shower of arrows. Thereupon the latter blazed up with wrath like a conflagration in a deep forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -187,6 +219,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, O king, Drona soon covered Arjuna in that combat with many straight shafts, O Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनं रणे द्रोणः शरैः संनतपर्वभिः।  
@@ -207,6 +244,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then king Duryodhana, O monarch, despatched Susarman for taking up the wing of Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजा सुशर्माणमचोदयत्।  
@@ -226,6 +268,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the ruler of the Trigartas, excited with rage and forcibly drawing his bow, covered Partha, O king, with a profusion of arrows furnished with iron heads. Shot by those two warriors, O king, the shafts looked beautiful in the welkin like cranes in the autumnal sky.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +314,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those shafts, O lord, reaching the son of Kunti, entered his body like birds disappearing within a tree bending with a load of tasteful fruits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते शराः प्राप्य कौन्तेयं समन्ताद् विविशुः प्रभो।  
@@ -287,6 +339,13 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arjuna then, that foremost of car-warriors, uttering a loud roar in that battle pierced the ruler of the Trigartas and his son with his shafts. Pierced by Partha like Death himself at the end of the Yuga, they were unwilling to avoid Partha, resolved as they were on laying down their lives.
+
+And they shot showers on the car of Arjuna. Arjuna, however, received those arrowy showers with showers of his own, like a mountain, O monarch, receiving a downpour from the clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्तु रणे नादं विनद्य रथिनां वरः।  
@@ -306,6 +365,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the lightness of hand that we then beheld of Vibhatsu was exceedingly wonderful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +420,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For alone he baffled that unbearable shower of arrows shot by many warriors like the wind alone scattering myriads of clouds rushing upon clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राद्भुतमपश्याम बीभत्सोर्हस्तलाघवम् ॥ १६ ॥  
@@ -387,6 +456,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at that feat of Partha, the gods and the Danavas (assembled there for witnessing the fight) were highly gratified. Then, O Bharata, engaged with the Trigartas in that battle, Partha shot, O king, the Vayavya weapon against their division. Then arose a wind that agitated the welkin, felled many trees, and smote down the (hostile) troops. Then Drona, beholding the fierce Vayavya weapon, himself shot an awful weapon called the Saila. And when that weapon, O ruler of men, was shot by Drona in that battle, the wind abated and the ten quarters became calm.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +545,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The heroic son of Pandu, however, made the car-warriors of the Trigarta division destitute of prowess and hope, and caused them to turn their backs on the field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पाण्डुसुतो वीरस्त्रिगर्तस्य रथव्रजान् ॥ २२ ॥  
@@ -498,6 +577,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Duryodhana and that foremost of car-warriors, viz., Kripa, and Aswatthaman, and Salya, and Sudakshina, the ruler of the Kamvojas, and Vinda and Anuvinda of Avanti, and Valhika supported by the Valhikas, with a large number of cars surrounded Partha on all sides.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +613,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And similarly Bhagadatta also, and the mighty Srutayush, surrounded Bhima on all sides with an elephant division.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव भगदत्तश्च श्रुतायुश्च महाबलः ॥ २५ ॥  
@@ -554,6 +643,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhurisravas, and Sala, and Suvala's son, O monarch, began to check the twin sons of Madri with showers of bright and sharp arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +675,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhishma, however, in that battle, supported by the sons of Dhritarashtra with their troops, approaching Yudhishthira, surrounded him on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मस्तु संहतः संख्ये धार्तराष्ट्रैः ससैनिकैः ॥ २७ ॥  
@@ -606,6 +705,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that elephant division coming towards him, Pirtha's son Vrikodara, possessed of great courage, began to lick the corners of his mouth like a lion in the forest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -633,6 +737,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Bhima, that foremost of car-warriors, taking up his mace in that great battle, quickly jumped down from his car and struck terror into the hearts of thy warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमस्तु रथिनां श्रेष्ठो गदां गृह्य महाहवे ॥ २९ ॥  
@@ -658,6 +767,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him mace in hand, those elephant-warriors in that battle carefully surrounded Bhimasena on all sides. Stationed in the midst of those elephants, the son of Pandu looked resplendent like the Sun in the midst of a mighty mass of clouds. Then that bull among the sons of Pandu began with his mace to consume that elephant-division like the wind dispelling a huge mass of clouds covering the welkin. Those tuskers, while being slaughtered by the mighty Bhimasena, uttered loud cries of woe like roaring masses of clouds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -763,6 +877,13 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With diverse scratches (on his person) inflicted by those huge animals with their tusks, the son of Pritha looked beautiful on the field of battle like a flowering Kinsuka.
+
+Seizing some of the elephants by their tusks, he deprived them of those weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुधा दारितश्चैव विषाणैस्तत्र दन्तिभिः ॥ ३४ ॥  
@@ -789,6 +910,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wrenching out the tusks of others, with those very tusks he struck them on their frontal globes and felled them in battle like the Destroyer himself armed with his rod.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -819,6 +945,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wielding his mace bathed in gore, and himself bespattered with fat and marrow and smeared with blood, he looked like Rudra himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोणिताक्तां गदां बिभ्रन्मेदोमज्जाकृतच्छविः ।  
@@ -839,6 +970,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus slaughtered by him, the few gigantic elephants that remained, ran away on all sides, O king, crushing even friendly ranks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते वध्यमानाश्च हतशेषा महागजाः।  
@@ -858,6 +994,11 @@ _संजयने कहा—_ महाराज! समरभूमिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in consequence of those huge elephants fleeing away on all sides, Duryodhana's troops once more, O bull of Bharata's race, fled away from the field."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -54,6 +54,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Then, O chief of the Bharatas, approaching my mother, that daughter of the Dasa clan, and saluting that parent of heroes, I said these words,--Having vanquished all the kings, these daughters of the ruler of Kasi, having beauty alone for their dowry, have been abducted by me for the sake of Vichitravirya!--Then, O king, Satyavati with eyes bathed in tears, smelt my head, and joyously said, 'By good luck it is, O child, that thou hast triumphed!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमाः काशिपतेः कन्या मया निर्जित्य पार्थिवान्।  
@@ -98,6 +103,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When next, with Satyavati's acquiescence, the nuptials approached, the eldest daughter of the ruler of Kasi said these words in great bashfulness,--O Bhishma, thou art conversant with morality, and art well-versed in all our scriptures!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +154,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing my words, it behoveth thee to do towards me that which is consistent with morality. The ruler of the Salwas was before this mentally chosen by me as my lord. By him also, without my father's knowledge, I was privately solicited.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया शाल्वपतिः पूर्वं मनसाभिवृतो वरः।  
@@ -163,6 +178,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How wouldst thou, O Bhishma, born especially as thou art in Kuru's race, transgress the laws of morality and cause one that longeth for another to live in thy abode?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +210,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowing this, O bull of Bharata's race, and deliberating in thy mind, it behoveth thee, O mighty-armed one, to accomplish what is proper.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् बुद्ध्या विनिश्चित्य मनसा भरतर्षभ।  
@@ -210,6 +235,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O monarch, it is clear that the ruler of the Salwas waiteth (for me).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मां प्रतीक्षते व्यक्तं शाल्वराजो विशाम्पते।  
@@ -229,6 +259,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee, therefore, O best of the Kurus' to permit me to depart. O mighty-armed one, be merciful to me, O foremost of righteous persons! Thou, O hero, art devoted to truth, it is well-known all over the earth!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

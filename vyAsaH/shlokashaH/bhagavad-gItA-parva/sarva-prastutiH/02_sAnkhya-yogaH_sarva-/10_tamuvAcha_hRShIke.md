@@ -45,6 +45,11 @@ title = "10 तमुवाच हृषीकेशः"
 2.9 - 2.10 Sanjaya said Thus, the Lord, the Supreme Person, introduced the Sastra regarding the self for the sake of Arjuna - whose natural courage was lost due to love and compassion in a misplaced situation, who thought war to be unrighteous even though it was the highest duty for warriors (Ksatriyas), and who took refuge in Sri Krsna to know what his right duty was -, thinking that Arjuna's delusion would not come to an end except by the knowledge of the real nature of the self, and that war was an ordained duty here which, when freed from attachment to fruits, is a means for self-knowledge. Thus, has it been said by Sri Yamunacarya: 'The introduction to the Sastra was begun for the sake of Arjuna, whose mind was agitated by misplaced love and compassion and by the delusion that righteousness was unrighteousness, and who took refuge in Sri Krsna.' The Supreme Person spoke these words as if smiling, and looking at Arjuna, who was thus overcome by grief resulting from ignorance about the real nature of the body and the self, but was nevertheless speaking about duty as if he had an understanding that the self is distinct from the body, and while he (Arjuna), torn between contradictory ideas, had suddenly become inactive standing between the two armies that were getting ready to fight. Sri Krsna said, as if in ridicule, to Arjuna the words beginning with, 'There never was a time when I did not exist' (II. 12), and ending with 'I will release you from all sins; grieve not!' (XVIII. 66) - which have for their contents the real nature of the self, of the Supreme Self, and of the paths of work
 (Karma), knowledge (Jnana) and devotion (Bhakti) which constitute the means for attaining the highest spiritual fulfilment.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+"Bhāratafootnote{Dhṛitarāshṭra.}! with a smile did Hṛishīkeśafootnote{See note 2, p. 13.} regard him (Arjuna), who thus stood sad between the two armies; and He spoke to him these words:—
+</details>
 </details>
 
 </div>
@@ -520,6 +525,7 @@ realization this identity are stated in the relevant places.\]
 कथयितुं सेनयोरित्यादिविशेषणम्। एतच्चाशोच्यानित्यादौ स्पष्टं भविष्यति।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 तमिति। हे भारत धृतराष्ट्र ! उभयोः सेनयोः मध्ये विषीदन्तं तम् अर्जुनं प्रति हृषीकेशः प्रहसन्निव, अर्जुनस्योन्मादप्रलाप- तुल्यवचनश्रवणात् कृष्णस्य हास इति भावः; इदम् ‘अशोच्यान्’ इत्यारभ्य ‘मा शुचः’ इत्यन्तं गीताशास्त्ररूपं वचः उवाच॥१०॥
@@ -529,6 +535,22 @@ realization this identity are stated in the relevant places.\]
 [^१_३२]: एतदुत्तरम् ‘नत्वा लक्ष्मीहयग्रीवौ’(पृ.३) इति मङ्गलपद्यपूर्वकं ‘नारायणः परोऽव्यक्तादि’त्यादि ‘अतस्तद्विवरणे यत्नः क्रियते मया’(पृ.१४) इत्यन्तम् उपोद्घातभाष्यं व्याख्यातं भाष्यार्कप्रकाशकारेण। स च भाष्यार्कप्रकाशग्रन्थभागः अस्माभिः आनन्दगिरिकृतव्याख्यानुरोधेन पूर्वं निवेशितः। 
 
 [[३२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+To him who was grieving in the midst of the two armies, O descendant of Bharata, Hrishîkesa, as if smiling, spoke these words:
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तमिति । हे भारत, सेनयोरुभयोर्मध्ये विषीदन्तं मदीया एते म्रियन्त इति शोचन्तं एतान् हत्वा तद्दोषेणाहं निरयं यास्यामीत्यात्मनि निष्क्रिये निर्विकारे कर्तृत्वादिकर्मशून्य एवानाद्यविद्ययानात्मतद्धर्मानध्यस्य अहं कर्ता भोक्तेति विपरीतभावेन मुह्यन्तं तमर्जुनं दृष्ट्वा परमकृपालुः श्रीभगवान् ऽतत्र को मोहः कः शोक एकत्वमनुपश्यतःऽ इत्यादिश्रुतिप्रसिद्धब्रह्मात्मैकत्वज्ञानेन विना नायं द्वैतप्रमप्रवर्त्तकेन भेदशास्त्रेण बोध्यमानः शोकमूलकं तरितुं शक्नोतीति मत्वा पदार्थद्वयशोधनपूर्वकं तज्ज्ञानमुपदिदिक्षुः सन्नादौ त्वंपदार्थशोधनमवतारयितुं तदीयवृत्तं भवान् पण्डित इति ममबुद्धिरेव वा तव पाण्डित्यमिति प्रहसन्निव वचनमिदमुवाच ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तमिति । उभयोः सेनयोः मध्ये विषीदन्तमर्जुनं प्रति प्रहसन्निव हृषीकेशः प्रसन्नमुखपङ्कजः सन् हे भारतेति संबोध्य वक्ष्यमाणमिद्मपवर्गप्राप्तिसाधनं निष्ठाद्वयात्मकं गीताशास्त्रमुवाच उक्तवानित्यर्थः । ननु नेह भगवतोपायोपेयभूतं निष्ठाद्वयं प्रतिपाद्यते, क्षत्रियच्छलरक्षोगणभारपीडितया धरण्या प्रार्थितेन ब्रह्मणा ऽर्थितस्य नारायणस्य भूभारहरणार्थमेव देवकीवसुदेवयोराविर्भूतत्वेन तादर्थ्येनार्जुनं प्रेरयितुं धर्माधर्मयोर्वक्तव्यत्वात् ; अतो ऽस्य शास्त्रस्य न निष्ठाद्वयात्मकतेति चेत् तत्रोच्यते—भगवदवतारस्योपायोपेयभूतनिष्ठाद्वयस्थापकत्वेन भूभारनिवृत्तेश्चार्थिकत्वादधिकारिणमर्जुनं निष्कामकर्मप्रवर्तनद्वारा प्रत्यगभिन्नब्रह्मज्ञाननिष्ठायामवतारयितुं गीताशास्त्रस्य वर्णितत्वात् निष्ठाद्वयविषयत्वं सिद्धमेवेत्यर्थः । न च स्वाज्ञानावृतस्य न ज्ञानोपदेशार्हता स्यादिति वाच्यम् , ज्ञानोपदेशस्याज्ञैकगोचरत्वात् , तद्विपरीतस्य ब्रह्मात्मभावापन्नतवेन ज्ञानोपदेशनैरपेक्ष्यात् , यस्याधिष्ठानाज्ञानं तस्यातस्मिंस्तद्भावः, यस्यैवं तस्य निष्कामकर्मानुष्ठानजनितचित्तशुद्धिप्राप्यसर्वकर्मसंन्यासपदमारूढस्य तत्त्वंपदार्थशोधकवाक्यार्थविचारद्वारा अधिष्ठानज्ञानसंभवादज्ञस्यैव ज्ञाने ऽधिकारः । न च प्रत्यक्परचिदैक्यज्ञानस्य तत्त्वंपदविचारगम्यत्वेनार्जुनं प्रति भगवता तदेवोपदेष्टव्यम् , तद्विहाय किमिति गीताशास्त्रमुपदिष्टमिति वाच्यम्, गीताशास्त्रस्यापि तत्त्वंपदविचारपरत्वात्, अष्टादशाध्यायवतो गीताशास्त्रस्य खण्डत्रयात्मकत्वेन तत्र पूर्वखण्डं त्वंपदार्थशोधकम्, मध्यमखण्डं तत्पदार्थशोधकम्, अन्तिमखण्डं शोधिततत्त्वंपदार्थैक्यबोधकमिति निश्चितत्वाद् गीताशास्त्रमेव कैवल्यसाधनमिति सिद्धम् ।  
+एवं स्वनियोजिताज्ञानावृतचित्तत्वेन धर्मसंमूढचेतसः कर्तव्याकर्तव्यविवेकविकलस्य दुरुत्तरशोकसागरमध्ये प्रविश्य क्लिश्यतो ऽर्जुनस्य स्वाज्ञानतत्कार्यनिवर्तकप्रत्यगभिन्नब्रह्मज्ञानहेतुतत्त्वंपदलक्ष्यैक्यविचारादन्यत्रोद्धारमपश्यन् तमनन्यशरणमर्जुनं स्वाविद्याकामकर्मसंसारादुद्धर्तुमिच्छन् सर्ववेदान्तसंग्रहभूतं तत्त्वंपदलक्ष्यैक्यविषयम् ऽअशोच्यान्ऽ इत्यादि ऽसर्वधर्मान्परित्यज्यऽ इत्यन्तं तदिदं गीताशास्त्रं श्रीभगवानुवाच-अशोच्यानित्यादिना ।
 </details>
 </details>
 
@@ -563,6 +585,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 2.7-10 Karpanya-etc. upto vacah. By the portion 'in between the two armies' etc., \[the Sage\] indicates this : Beings possessed by doubt, Arjuna had not abstained from the war totally; for, he says thus : 'Please teach me, who am taking refuge in you'. Therefore while he still remains just in between both knowledge and ignorance, he is taught by the glorious Bhagavat.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तमुवाच हृषीकेशः प्रहसन्निव भारत ।  
+सेनयोरुभयोर्मध्ये सीदमानमिदं वचः ॥ १० ॥
 </details>
 </details>
 
@@ -633,6 +661,16 @@ as if smiling, O Bharata, spoke these words.
 2.10 तम् to him; उवाच spoke; हृषीकेशः Hrishikesha; प्रहसन् smiling; इव
 as it were; भारत O Bharata; सेनयोः of the armies; उभयोः (of) both; मध्ये
 in the middle; विषीदन्तम् despondent; इदम् this; वचः word.No commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+O descendant of (King) Bharata (Dhritarāshtra), to him who was sorrowing between the two armies, Hrishikesha spoke these words, as if smiling.
+</details>
+
+<details><summary>Telang</summary>
+
+To him thus desponding between the two armies, O descendant of Bharata! Hrishîkesa spoke these words with a slight smile.
 </details>
 </details>
 

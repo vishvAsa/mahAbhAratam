@@ -64,6 +64,11 @@ title = "31 स्वधर्ममपि चावेक्ष्य"
 
 2.31 Further, even though there is killing of life in this war which has begun, it is not fit for you to waver, considering your own duty, as in the Agnisomiya and other sacrifices involving slaughter. To a Ksatriya, there is no greater good than a righteous war, begun for a just cause. It will be declared in the Gita: 'Valour, non-defeat (by the enemies), fortitude, adroitness and also not fleeing from battle, generosity, lordliness - these are the duties of the Ksatriya born of his very nature.' (18.43). In Agnisomiya etc., no injury is caused to the animal to be immolated; for, according to the Vedic Text, the victim, a he-goat, after abandoning an inferior body, will attain heaven etc., with a beautiful body. The Text pertaining to immolation declares: 'O animal, by this (immolation) you will never die, you are not destroyed. You will pass through happy paths to the realm of the gods, where the virtuous only reach and not the sinful. May the god Savitr give you a proper place.' (Yaj. 4.6.9.46). Likewise the attainment of more beautiful bodies by those who die here in this war has been declared in the Gita, 'As a man casts off worn-out garments and takes others that are new ৷৷.' (2.22). Hence, just as lancing and such other operations of a surgeon are for curing a patient, the immolation of the sacrificial animal in the Agnisomiya etc., is only for its good.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Also, the considerations of what is one’s own duty do not warrant thy grief, for nothing is more meritorious for a Kshatriya than a virtuous war.’
+</details>
 </details>
 
 </div>
@@ -189,11 +194,30 @@ righteous; yuddhat, battle.
 इत्येतदपि।
 </details>
 
+
 <details><summary>रामरायः - ३१</summary>
 
 स्वधर्ममिति। हि क्षत्रियस्य धर्म्याद् युद्धादन्यच्छ्रेयो न विद्यते, तस्मादिति शेषः। स्वधर्ममवेक्ष्यापि, त्वमिति शेषः, विकम्पितुं न चार्हसि, ‘धर्मपथ्यर्थन्यायादनपेते’ इति यत्। धर्म्यं श्रेय इति श्रेयोहेतावौपचारिकः प्रयोगः, श्रेयस्करमित्यर्थः। स्वः स्वीयः क्षत्रिय- जातेर्विहित इत्यर्थः। इदमेवाह— क्षत्रियस्य युद्धमिति। युद्धदर्शनादपि तव कम्पो नोचित इति श्लोकपूर्वार्धस्यार्थः। तत्र हेतुमाह— स्वधर्मत्वादिति। क्षत्रियस्य तव युद्धस्य स्वधर्मत्वादित्यर्थः। ‘क्षत्रियस्य विजित(व्य)म्’ इति शास्त्रादिति भावः। 
 
 अत्र रामानुजः— इदं युद्धमिति मूलाद् बहिः प्रकल्प्य इदं युद्धं स्वधर्ममवेक्ष्येति व्याचख्यौ। तन्मन्दम् ; मूलाद् बहिः कल्पनस्याप्रमाणत्वात्॥३१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Having regard to thine own duty also, thou oughtst not to waver. For, to a Kshatriya, there is nothing more wholesome than a lawful battle.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+स्वधर्ममिति । यदा कर्ता करणं कार्यं च सर्वं ब्रह्मैवेति विज्ञातं तदा न किंचित्कर्तव्यमेवोपपद्यते । यद्येते मदीया मया हन्यन्त इति भेदज्ञानं तदापि । चस्त्वर्थः । ‘युद्धं स्वधर्मो नृपतेः प्रजानां परिपालनम्’ इत्यादिशास्त्रोक्तं स्वधर्मं क्षत्रियस्य कर्तव्यत्वेन विहितमवेक्ष्य स्वबुद्ध्या विचार्य त्वं विकम्पितुं स्वधर्माच्चलितुं नार्हसि । स्वधर्मं त्यक्तुं नार्हसीत्यनेन स्वधर्मतया कर्तव्यत्वेन प्राप्ते युद्धे याग इव शोकमोहौ हिंसादिदोषविचारश्च न कर्तव्यो विदुषेति सूचितम् । धर्मशास्त्रादागतं धर्म्यं कर्तव्यत्वेन विहितं तस्माद्युद्धादन्यदपरं श्रेयःसाधनं क्षत्रियस्य न विद्यते नास्ति । जयलब्धधनैकसाध्यैर्यज्ञैर्दानैर्व्रतादिभिश्चिचत्तशुद्धिस्तया ज्ञानं तेन मोक्ष इति युद्धस्य श्रेयःसाधनता युक्ता ततो युद्धं कर्तव्यमेवेति सिद्धम् । ऽये युध्यन्ते प्रधनेषु शूरासःऽ इत्यादिश्रुतिप्रसिद्धिद्योतनार्थो हिशब्दः ।  
+ननु जयश्चेद्युद्धस्य श्रेयःसाधनता स्यान्मृतिश्चेन्न किमप्यस्तीत्यत आह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+स्वधर्ममिति । स्वस्य क्षत्रियस्य धर्मः स्वधर्मः, तं युद्धमपि चावेक्ष्य युद्धात् विकम्पितुं चलितुं नार्हसि, युद्धस्य क्षत्रियधर्मत्वात् । ‘न च श्रेयो  
+ऽनुपश्यामिऽ इति यदुक्तं तत्राह — धर्म्यादिति । तच्च युद्धं स्वारिमण्डलविजयद्वारतः प्रजासंरक्षणात्मकधर्मार्थम्, धर्मादनपेतं धर्म्यम् । तस्मात् धर्म्याद्युद्धाच्छ्रेयो ऽन्यत्क्षत्रियस्य न विद्यते हि ।  
+यथा सामान्याहिंसाशास्त्रतो यागीयपशुहिंसायाः प्रबलत्वेनावश्यकर्तव्यता चोदिता, तथा गुरुभ्रात्रादिहिंसारूपस्य युद्धस्य क्षत्रियधर्मत्वेन तत्रोपेक्षा न कार्येत्याह—
 </details>
 </details>
 
@@ -211,6 +235,11 @@ righteous; yuddhat, battle.
 
 ॥2.31॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Even having regard to thine own duty thou shouldst not tremble, for a Kshatriya has nothing to do more praiseworthy than (to wage) the dutiful war.
+</details>
 </details>
 
 </div>
@@ -226,6 +255,12 @@ righteous; yuddhat, battle.
 <details><summary>शङ्करनारायणः</summary>
 
 2.31 Sva-Dharmam etc. Because one's duty cannot be avoided, wavering with regard to fighting the war is not proper \[on the part of Arjuna\].
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+स्वधर्ममपिचावेक्ष्य न विकम्पितुमर्हसि ।  
+धर्म्याद्धि युद्धाच्छ्रेयोऽन्यत्क्षत्रियस्य न विद्यते ॥ ३२ ॥
 </details>
 </details>
 
@@ -302,6 +337,16 @@ for a Ksatriya there exists no duty superior to fighting a righteous war.
 विकम्पितुम् to waver; अर्हसि (thou) oughtest; धर्म्यात् than righteous;
 हि indeed; युद्धात् than war; श्रेयः higher; अन्यत् other; क्षत्रियस्य
 of a Kshatriya; न not; विद्यते is.Commentary Lord Krishna now gives to Arjuna wordly reasons for fighting. Up to this time; He talked to Arjuna on the immortality of the Self and gave him philosophical reasons. Now He says to Arjuna; O Arjuna Fighting is a Kshatriyas own duty. You ought not to swerve from that duty. To a Kshatriyta (one born in the warrior or ruling class) nothing is more welcome than a righteous war. A warrior should fight.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+And considering your duty also you ought not to falter, because there is no greater good-fortune for a Kshatriya than a righteous battle.
+</details>
+
+<details><summary>Telang</summary>
+
+Having regard to your own duty also, you ought not to falter, for there is nothing better for a Kshatriya than a righteous battle.
 </details>
 </details>
 

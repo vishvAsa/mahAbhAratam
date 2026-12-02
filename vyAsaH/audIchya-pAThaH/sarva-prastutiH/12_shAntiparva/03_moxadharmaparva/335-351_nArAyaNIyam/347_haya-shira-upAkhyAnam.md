@@ -29,6 +29,11 @@ title_full = "347 हयग्रीव-अवतारकी कथा, वे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–12)</summary>
+
+Vaisampayana said, 'Having heard these words of Nara and Narayana, the Rishi Narada became filled with devotion towards the Supreme Being. Indeed, with his whole soul he devoted himself to Narayana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं भगवतस्तस्य माहात्म्यं परमात्मनः।  
@@ -330,6 +335,11 @@ _वैशम्पायनजीने कहा—_ प्रजानाथ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 13–26)</summary>
+
+Having resided for a full thousand years in the retreat of Nara and 'Narayana, having beheld the immutable Hari, and heard the excellent discourse having Narayana for its topic, the celestial Rishi repaired to his own retreat on the breast of Himavat, Those foremost of ascetics viz., Nara and Narayana, however continued to reside in their delightful retreat of Vadari, engaged in the practice of the severest austerities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतप्रलयमत्यन्तं शृणुष्व नृपसत्तम ॥ १३ ॥  
@@ -533,6 +543,11 @@ _वैशम्पायनजीने कहा—_ प्रजानाथ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 27–28)</summary>
+
+Thou art born in the race of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावभ्यधावतां श्रेष्ठौ तमसा रजसान्वितौ।  
@@ -578,6 +593,11 @@ _वैशम्पायनजीने कहा—_ प्रजानाथ!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 29–33)</summary>
+
+Thou art of immeasurable energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -693,6 +713,11 @@ _ब्रह्मा बोले—_ भगवन्! वेद ही मे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O perpetuator of the race of the Pandavas, having listened to this discourse on Narayana from the beginning, thou hast certainly been cleansed of all thy sins and thy soul has been sanctified. His is neither this world nor the world hereafter, O best of kings, who hates instead of loving and reverencing the immutable Hari. The ancestors of that person who hates Narayana, who is the foremost of deities, and is otherwise called Hari, sink into hell for eternity. O tiger among men, Vishnu is the soul of all beings. How, then, can Vishnu be hated, for in hating him one would hate one's own self. He who is our preceptor, viz., the Rishi Vyasa, the son of Gandhavati, has himself recited this discourse unto us on the glory of Narayana, that glory which is the highest and which is immutable. I heard it from him and have recited it to thee exactly as I heard it, O sinless one. This cult, with its mysteries and its abstract of details, was obtained by Narada, O king, from that Lord of the universe, viz., Narayana himself. Even such are the particulars of this great cult. I have, before this, O foremost of kings, explained it to thee in the Hari-Gita, with a brief reference to its ordinances. Know that the Island-born Krishna, otherwise called Vyasa, is Narayana on Earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदानृते हि किं कुर्यां लोकानां सृष्टिमुत्तमाम्।  
@@ -724,6 +749,11 @@ _ब्रह्मा बोले—_ भगवन्! वेद ही मे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 36–39)</summary>
+
+Who else than he, O tiger among kings, could compile such a treatise as the Mahabharata?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +831,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 40–41)</summary>
+
+Who else than that puissant Rishi could discourse upon the diverse kinds of duties and cults for the observance and adoption of men?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्तो मे मानसं जन्म प्रथमं द्विजपूजितम्।  
@@ -840,6 +875,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 42–43)</summary>
+
+Thou hast resolved upon performing a great sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -887,6 +927,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let that sacrifice of thine proceed as determined by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रथितः पुण्डरीकाक्ष प्रधानगुणकल्पितः ।  
@@ -913,6 +958,15 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 45–46)</summary>
+
+Having listened to the diverse kinds of duties and cults, let thy Horse-sacrifice go on." [^g12_12_347_1_n1]
+
+[^g12_12_347_1_n1]: The Hari-Gita is the Bhagavad-Gita. It is sometimes called also Narayana-Gita.
+
+Sauti continued, That best of kings, having heard this great discourse, began all those rites that are laid down in the ordinance, for the completion of his great sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -968,6 +1022,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 47–49)</summary>
+
+Questioned by thee, O Saunaka, I have duly recited to thee and all these Rishis that are denizens of the Naimisha forest, that great discourse having Narayana for its topic. Formerly Narada had recited it to my preceptor in the hearing of many Rishis and the sons of Pandu and in the presence of Krishna and Bhishma also. The Supreme deity Narayana is the Lord of all the foremost of Rishis, and of the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐश्वर्येण प्रयोगेण द्वितीयां तनुमास्थितः ॥ ४७ ॥  
@@ -1017,6 +1076,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is the upholder of Earth herself of vast proportions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णावाकाशपाताले ललाटं भूतधारिणी ।  
@@ -1038,6 +1102,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is the receptacle of the Srutis and of the attribute of humility. He Is the great receptacle of all those ordinances that should be practised for attaining to tranquillity of heart, as also of all those that go by the name of Yama. He is always accompanied by the foremost of regenerate persons. Let that great deity be thy refuge. Hari ever does what is agreeable and beneficial to the denizens of heaven. He is always the slayer of such Asuras (as become troublesome to the three worlds). He is the receptacle of penances. He is possessed of great fame. He is the slayer of the Daityas known by the name of Madhu and Kaitabha. He is the ordainer of the ends that are attained to by persons acquainted with and observant of scriptural and other duties. He dispels the fears of all persons. He takes the foremost of those offerings that are dedicated in sacrifices. He is thy refuge and protection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1069,6 +1138,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 53–55)</summary>
+
+He is endued with attributes. He is freed from attributes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1149,6 +1223,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is endued with a quadruple form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तावसुरौ कृत्वा वेदान् समयबन्धनान् ॥ ५६ ॥  
@@ -1175,6 +1254,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 57–59)</summary>
+
+He shares the merits arising from the dedication of tanks and the observance of similar religious rites.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1225,6 +1309,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 60–63)</summary>
+
+Unvanquished and possessed of great might, it is He that always ordains the end approachable by the Soul alone, of Rishis of righteous deeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1291,6 +1380,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is the witness of the worlds. He is unborn.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मप्रमाणरचिते अपामुपरि कल्पिते ।  
@@ -1314,6 +1408,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 66–68)</summary>
+
+He is the one ancient Purusha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1374,6 +1473,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with the complexion of the Sun, He is the Supreme Lord, and he is the refuge of all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ युद्धं समभवत् तयोर्नारायणस्य वै ॥ ६९ ॥  
@@ -1402,6 +1506,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 71–75)</summary>
+
+Do all of you bow your heads unto Him since He who sprang from the waters (viz., Narayana himself) bends his head unto Him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1503,6 +1612,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is the origin of the universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो ह्येतद् ब्राह्मणो नित्यं शृणुयाद् धारयीत वा।  
@@ -1522,6 +1636,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 77–85)</summary>
+
+He is that Being who is called Amrita.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1709,6 +1828,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 86–87)</summary>
+
+He is minute.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनश्चापि ततो भूतमव्यक्तगुणलक्षणम् ।  
@@ -1749,6 +1873,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He is the refuge upon whom all things depend.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारणं पुरुषो ह्येषां प्रधानं चापि कारणम्।  
@@ -1769,6 +1898,11 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 89–90)</summary>
+
+He is the one Being to whom the attribute of immutability attaches.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1823,6 +1957,13 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 91–94)</summary>
+
+The Sankhyas and Yogins, of restrained souls, hold Him who is eternal in their understandings. [^g12_12_347_2_n1]
+
+[^g12_12_347_2_n1]: It is not clear who is the Guru referred to in this verse. The commentator thinks that it is Vrihaspati, the preceptor of the celestials. The celestial preceptor never came to the Pandavas. It is probable that either Vyasa or Vaisampayana is meant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1886,6 +2027,13 @@ _ब्रह्माजी बोले—_  प्रभो! वेद आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 95–96)</summary>
+
+[^g12_12_347_2_n2]
+
+[^g12_12_347_2_n2]: In these verses, it is to Vasudeva that the speaker is referring. The witness of the worlds means that he has witnessed innumerable Creation and Destructions and will witness them through eternity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

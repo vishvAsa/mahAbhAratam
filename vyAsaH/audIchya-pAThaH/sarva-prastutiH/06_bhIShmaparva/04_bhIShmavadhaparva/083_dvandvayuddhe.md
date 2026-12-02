@@ -29,6 +29,13 @@ title_full = "083 इरावान्\u200cके द्वारा विन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said, "Many and wonderful, O Sanjaya, were the single combats I hear thee speak of between the Pandavas and my warriors. Thou speakest not, however, O Sanjaya, of any one of my side having been cheerful (on such occasions). Thou always speakest of the sons of Pandu as cheerful and never routed, O Suta and thou speakest of mine as cheerless, deprived of energy, and constantly vanquished in battle. All this, without doubt, is Destiny."
+
+Sanjaya said, "Thy men, O bull of Bharata's race, exert themselves according to the measure of their might and courage, and display their valour to the utmost extent of their strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहूनि हि विचित्राणि द्वैरथानि स्म संजय।  
@@ -127,6 +134,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As contact with the properties of the ocean make the sweet waters of the celestial stream Ganga brakish, so the valour, O king, of the illustrious warriors of thy army coming in contact with the heroic sons of Pandu in battle, becometh futile.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गायाः सुरनद्या वै स्वादु भूत्वा यथोदकम्।  
@@ -148,6 +160,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Exerting themselves according to their might, and achieving the most difficult feats, thou shouldst not, O chief of the Kurus, find fault with thy troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +206,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O monarch, this great and awful destruction of the world, swelling the (population of the) domains of Yama, hath arisen from thy misconduct and that of thy sons. It behoveth thee not, O king, to grieve for what hath arisen from thy own fault. Kings do not always in this world protect their lives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मदोषात् समुत्पन्नं शोचितुं नार्हसे नृप।  
@@ -208,6 +230,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These rulers of Earth, desirous of winning by battle the regions of the righteous, daily fight, penetrating into (hostile) divisions, with heaven only for their aim.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +256,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"On the forenoon of that day, O king, great was the carnage that ensued, resembling what occurred in the battle between the gods and the Asuras (of old). Listen to it, O monarch, with undivided attention.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वाह्णे तु महाराज प्रावर्तत जनक्षयः।  
@@ -248,6 +280,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The two princes of Avanti, those great bowmen endued with exceeding might, those excellent warriors fierce in battle, beholding Iravat, advanced against him. The battle that took place between them was fierce, making the hair stand on end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +308,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Iravat, excited with rage, quickly pierced those two brothers of celestial forms with many sharp and straight shafts. Those two, however, conversant with all modes of warfare, pierced him in return in that battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां प्रववृते युद्धं सुमहल्लोमहर्षणम्।  
@@ -293,6 +335,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Struggling their best to slaughter the foe, and desirous of counteracting each other's feats, no distinction, O king, could be observed between them as they fought.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युध्यतां हि तथा राजन् विशेषो न व्यदृश्यत।  
@@ -312,6 +359,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Iravat then, O monarch, with four shafts, despatched the four steeds of Anuvinda to the abode of Yama. And with a couple of sharp, broad-headed shafts, O sire, he cut off the bow and standard also of Anuvinda. And this feat, O king, seemed highly wonderful. Then Anuvinda, leaving his own car, mounted on the car of Vinda. Taking up an excellent and strong bow capable of bearing a great strain, Anuvinda, as also his brother Vinda, those foremost of car-warriors hailing from Avanti, both stationed on the same car, quickly shot many shafts at the high-souled Iravat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +411,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Shot by them, those shafts of great impetuosity decked with gold, while coursing through the air, covered the welkin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यक्त्वानुविन्दोऽथ रथं विन्दस्य रथमास्थितः।  
@@ -378,6 +435,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Iravat, excited with rage, showered on those mighty car-warriors, those two brothers (of Avanti) his arrowy down-pours, and felled their charioteer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +513,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the charioteer, deprived of life, fell down on the ground, the horses, no longer restrained, ran away with car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तु पतिते भूमौ गतसत्त्वे तु सारथौ।  
@@ -470,6 +537,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having vanquished those two warriors, that daughter's son of the king of the Nagas, displaying his prowess, then began to consume with great activity thy ranks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +568,13 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that mighty Dhartarashtra host, while thus slaughtered in battle, began to reel in many directions like a person who hath drunk poison. [^g6_6_84_3_n1]
+
+[^g6_6_84_3_n1]: Divakaram prapya, lit, 'reaching the path of the sun,' i.e., while coursing through the sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा वध्यमाना समरे धार्तराष्ट्री महाचमूः।  
@@ -515,6 +594,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"That prince of Rakshasa, the mighty son of Hidimva, on his car of solar effulgence furnished with a standard, rushed against Bhagadatta.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +620,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The ruler of the Pragjyotishas was stationed on his prince of elephants like the wielder of the thunder-bolt in days of old in the battle occasioned by the ravishment of Taraka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्राग्ज्योतिषो राजा नागराजं समास्थितः।  
@@ -555,6 +644,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods, the Gandharvas, and the Rishis had all come there. They could not, however, notice any distinction between Hidimva's son and Bhagadatta. As the chief of the celestials, excited with wrath, had inspired the Danavas with fear, so did Bhagadatta, O king, frightened the Pandava warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +690,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the warriors of the Pandava army, frightened by him on all sides, failed, O Bharata, to find among their ranks any protector.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन विद्राव्यमाणास्ते पाण्डवाः सर्वतो दिशम्।  
@@ -616,6 +715,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We beheld however, O Bharata, the son of Bhimasena there, on his car. The other mighty car-warriors fled away with cheerless hearts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भैमसेनिं रथस्थं तु तत्रापश्याम भारत।  
@@ -635,6 +739,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When, however, O Bharata, he troops of the Pandavas rallied, in the battle that then ensued an awful uproar arose among thy troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -667,6 +776,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Ghatotkatcha, O king, in that dreadful battle, covered Bhagadatta with his arrows like the clouds pouring rain on the breast of Meru.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कचस्ततो राजन् भगदत्तं महारणे।  
@@ -686,6 +800,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Baffling all those arrows shot from the Rakshasa's bow, the king quickly struck the son of Bhimasena in all his vital limbs. That prince of the Rakshasa, however, though struck with innumerable straight shafts, wavered not at all (but stood still) like a mountain pierced (with shafts).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -733,6 +852,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the ruler of the Pragjyotishas, excited with wrath, hurled in that combat fourteen lances, all of which, however, were cut off by the Rakshasa. Cutting off by means of his sharp shafts those lances, the mighty-armed Rakshasa pierced Bhagadatta with seventy shafts, each resembling the thunder-bolt in force. Then the ruler of the Pragjyotishas, laughing the while, O Bharata, despatched in that combat the four steeds of the Rakshasa to Death's domain. The prince of the Rakshasas, however, of great valour, staying on that car whose steeds had been slain, hurled with great force a dart at the elephant of the ruler of the Pragjyotishas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य प्राग्ज्योतिषः क्रुद्धस्तोमरांश्च चतुर्दश।  
@@ -752,6 +876,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Bhagadatta then cut off that swift dart furnished with a staff of gold and coursing impetuously towards him into three fragments, and thereupon it fell down on the ground. Beholding his dart cut off, the son of Hidimva fled from fear like Namuchi, that foremost of the Daityas, in days of old, from battle with Indra. Having vanquished in battle that hero of great valour and renowned prowess, who, O king, cannot be vanquished in battle by Yama himself or Varuna, king Bhagadatta with his elephant began to crush down the troops of the Pandavas like a wild elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -819,6 +948,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, crushing as he treads the lotus-stalks (in a lake).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामापतन्तीं सहसा हेमदण्डां सुवेगिनीम्।  
@@ -838,6 +972,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The ruler of the Madras engaged in battle with his sister's sons, the twins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -883,6 +1022,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the overwhelmed those sons of Pandu with clouds of arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्रेश्वरस्तु समरे यमाभ्यां समसज्जत।  
@@ -902,6 +1046,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Sahadeva, beholding his maternal uncle, engaged in battle (with him), covered him with arrows like the clouds covering the maker of day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -949,6 +1098,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Covered with those clouds of arrows, the ruler of the Madras wore a delighted expression, and the twins also felt great delight for the sake of their mother. Then Salya, that mighty car-warrior, smiting effectively in that battle, despatched with four excellent shafts, O king, the four steeds of Nakula to the abode of Yama. Nakula then, that mighty car-warrior, quickly jumping down from that car whose steeds had been slain, mounted upon the vehicle of his renowned brother.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रहस्य समरे नकुलस्य महारथः।  
@@ -983,6 +1137,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Stationed then on the same car, those two heroes, both fierce in battle, and both excited with rage, began to shroud the car of the ruler of Madras, (with heir arrows), drawing their bows with great strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकस्थौ तु रणे शूरौ दृढे विक्षिप्य कार्मुकौ ॥ ४८ ॥  
@@ -1009,6 +1168,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But that tiger among men, though thus covered by his sister's sons with innumerable straight arrows shook not in the least (but stood immovable) like a hill. Laughing the while, he smote them (in return) with showers of arrows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1039,6 +1203,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Sahadeva of great prowess, O Bharata, excited with wrath, took up a (powerful) shaft, and rushing at the ruler of the Madras, shot it at him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्ततः क्रुद्धः शरमुद्‌गृह्य वीर्यवान्।  
@@ -1064,6 +1233,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That shaft endued with the impetuosity of Garuda himself, shot by him, pierced the ruler of the Madras through, and fell on the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1105,6 +1279,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon that mighty car-warrior, deeply pierced and greatly pained, sat down. O king, on the terrace of his car, and went into a swoon. Beholding him (thus) afflicted by the twins, deprived of consciousness, and prostrated (on his car), his charioteer bore him away on his vehicle over the field.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विसंज्ञं निपतितं सूतः सम्प्रेक्ष्य संयुगे।  
@@ -1125,6 +1304,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing the car of the ruler of the Madras retreating (from battle) the Dhartarashtras all became cheerless and thought it was all over with him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा मद्रेश्वररथं धार्तराष्ट्राः पराङ्‌मुखम्।  
@@ -1144,6 +1328,11 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those mighty car-warriors, viz., the two sons of Madri, having vanquished in battle their maternal uncle, cheerfully blew their conches and uttered leonine roars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1170,6 +1359,15 @@ _संजय बोले—_ पुरुषश्रेष्ठ! आपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then they rushed joyfully, O king, towards thy forces like the gods Indra and Upendra, O monarch, towards the Daitya host." [^g6_6_84_5_n1] [^g6_6_84_5_n2]
+
+[^g6_6_84_5_n1]: The meaning seems to be that Salya was pleased in witnessing the skill of his sister's sons, while the twins themselves were pleased in displaying that skill before one who was related to them through their mother.
+
+[^g6_6_84_5_n2]: The Burdwan Pundits render this verse by carelessly taking, Viryavat as an adjective of saram. It qualifies Sahadeva. The reading Viryavat occurs in no text.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

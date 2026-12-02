@@ -64,6 +64,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Krishna continued,--'hearing these words of the king, the Rakshasa woman answered--Blessed be thou, O king of kings. Capable of assuming any form at will. I am a Rakshasa woman called Jara. I am living, O king, happily in thy house, worshipped by all. Every day I wander from house to house of men. Indeed, I was created of old by the Self-create and was named Grihadevi (the household goddess)'. Of celestial beauty I was placed (in the world) for the destruction of the Danavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यागमनसंहृष्टः सामात्यः सपुरःसरः ।  
@@ -83,6 +88,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that with devotion painteth on the walls (of his house) a likeness of myself endued with youth and in the midst of children, must have prosperity in his abode; otherwise a household must sustain decay and destruction. O lord, painted on the walls of thy house is a likeness of myself surrounded by numerous children. Stationed there I am daily worshipped with scents and flowers, with incense and edibles and various objects of enjoyment. Thus worshipped in thy house, I daily think of doing thee some good in return.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +116,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It chanced, O virtuous king, that I beheld the fragmentary bodies of thy son. When these happened to be united by me, a living child was formed of them. O great king, it hath been so owing to thy good fortune alone. I have been only the instrument, I am capable of swallowing the mountain of Meru itself, what shall I say of the child? I have, however, been gratified with thee in consequence of the worship I receive in thy house.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य च तां पूजां पार्थिवाद् भगवानृषिः।  
@@ -128,6 +143,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is, therefore, O king, that I have bestowed this child on thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्य रूपं च सत्त्वं च बलमूर्जितमेव च।  
@@ -149,6 +169,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Krishna continued,--Having spoken these words, O king, Jara disappeared there and then.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +216,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king having obtained the child then entered the palace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +339,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king then caused all the rites of infancy to be performed on that child, and ordered a festival to be observed by his people in Honour of that Rakshasa woman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष रुद्रं महादेवं त्रिपुरान्तकरं हरम्।  
@@ -352,6 +387,15 @@ _श्रीकृष्ण कहते हैं—_ राजन्! कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the monarch equal unto Brahma himself then bestowed a name on his child. And he said that because the child had been united by Jara, he should be called (Jarasandha i.e., united by Jara). And the son of the king of Magadha endued with great energy, began to grow up in bulk and strength like a fire into which hath been poured libation of clarified butter. And increasing day by day like the moon in the bright fortnight, the child began to enhance the joy of his parents.'"
+
+"Krishna said,--some time after this, the great ascetic, the exalted Chandakausika, again came into the country of the Magadhas. Filled with joy at the advent of the Rishi, king Vrihadratha, accompanied by his ministers and priest and wives and son, went out to receive him. And, O Bharata, worshipping the Rishi with water to wash his feet and face, and with the offerings of Arghya the king then offered his whole kingdom along with his son for the acceptance of the Rishi. The adorable Rishi accepting that worship offered by the king, addressing the ruler of Magadha, O monarch, said with well-pleased heart,--O king, I knew all this by spiritual insight. But hear, O king of kings, what this son of thine will be in future, as also what his beauty, excellence, strength, and valour will be. Without doubt this son of thine, growing in prosperity and endued with prowess, will obtain all these. Like other birds that can never imitate the speed of Vinata's son (Garuda), the other monarchs of the earth will not be able to equal in energy this thy son, who will be endued with great valour. And all those that will stand in his way will certainly be destroyed. Like the force of the current that can never make the slightest impression upon the rocky breast of a mountain, weapons hurled at him even by the celestials will fail to produce the least pain in him. He will blaze forth above the heads of all that wear crowns on their brows. Like the sun that dims the lustre of all luminous bodies, this son of thine will rob all monarchs of their splendour. Even kings that are powerful and own large armies and numberless vehicles and animals, upon approaching this son of thine, will all perish as insects upon fire. This child will seize the growing prosperity of all kings like the ocean receiving the rivers swollen with the water of the rainy season. Like the huge earth that bears all kinds of produce, supporting things that are both good and evil, this child endued with great strength will support all the four orders of men. And all the kings of the earth will live in obedience to the commands of this child just as every creature endued with body live in dependence upon Vayu that is dear as self unto beings. This prince of Magadha--the mightiest of all men in the world--will behold with his physical eyes the god of gods called Rudra or Hara, the slayer of Tripura. O thou slayer of all foes, saying this, the Rishi, thinking of his own business, dismissed king Vrihadratha. The lord of the Magadhas then, re-entering his capital, and calling together his friends and relations, installed Jarasandha, on the throne. King Vrihadratha then came to feel a great distaste for worldly pleasures. And after the installation of Jarasandha king Vrihadratha followed by his two wives became an inmate of an ascetic asylum in the woods. And, O king, after his father and mothers had retired into the woods, Jarasandha by his valour brought numerous kings under his sway.'"
+
+"Vaisampayana continued,--'King Vrihadratha, having lived for some time in the woods and practised ascetic penances, ascended to heaven at last with his wives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविश्य नगरीं चापि ज्ञातिसम्बन्धिभिर्वृतः।  
@@ -374,6 +418,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Jarasandha, also, as uttered by Kausika, having received those numerous boons ruled his kingdom like a father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +489,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some time after when king Kansa was slain by Vasudeva, an enmity arose between him and Krishna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहते वासुदेवेन तदा कंसे महीपतौ।  
@@ -467,6 +521,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O Bharata, the mighty king of Magadha from his city of Girivraja, whirling a mace ninety-nine times, hurled it towards Mathura. At that time Krishna of wonderful deeds was residing at Mathura. The handsome mace hurled by Jarasandha fell near Mathura at a distance of ninety-nine yojanas from Gririvraja The citizens beholding the circumstance well, went unto Krishna and informed him of the fall of the mace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +557,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The place where the mace fell is adjacent to Mathura and is called Gadavasan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा पौरैस्तदा सम्यग् गदा चैव निवेदिता।  
@@ -517,6 +581,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Jarasandha had two supporters called Hansa and Dimvaka, both of whom were incapable of being slain by weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +612,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Well-conversant with the science of politics and morality, in counsel they were the foremost of all intelligent men. I have already told thee everything about that mighty pair.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यौ तौ मया ते कथितौ पूर्वमेव महाबलौ।  
@@ -562,6 +636,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They two and Jarasandha, I believe, are more than a match for three worlds. O brave king, it was for this reason that the powerful Kukkura, Andhaka and Vrishni tribes, acting from motives of policy, did not deem it proper to fight with him.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

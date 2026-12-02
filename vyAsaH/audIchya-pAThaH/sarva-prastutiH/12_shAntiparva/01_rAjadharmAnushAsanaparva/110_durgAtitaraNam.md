@@ -30,6 +30,11 @@ title_full = "110 सदाचार और ईश्वरभक्ति आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Creatures are seen to be afflicted by diverse means and almost continually. Tell me, O grandsire, in what way can one overcome all those difficulties.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लिश्यमानेषु भूतेषु तैस्तैर्भावैस्ततस्ततः ।  
@@ -79,6 +84,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Those members of the regenerate class that duly practise, with restrained souls, the duties that have been laid down in the scriptures for the several modes of life, succeed in overcoming all these difficulties. They that never practise deceit, they whose behaviour is restrained by salutary restrictions, and they that control all worldly desires, succeed in overcoming all difficulties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +146,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that do not speak when, addressed in evil language, they that do not injure others when themselves injured, they that give but do not take, succeed in overcoming all difficulties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासयन्त्यतिथीन् नित्यं नित्यं ये चानसूयकाः।  
@@ -155,6 +170,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that always give hospitable shelter to guests, they that do not indulge in malice, they that are constantly engaged in the study of the Vedas, succeed in overcoming all difficulties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +222,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those persons who, being conversant with duties, adopt that behaviour towards parents which they should, they that abstain from sleeping during the day, succeed in overcoming all difficulties. They that do not commit any kind of sin in thought, word, and deed, they that never injure any creature, succeed in overcoming all difficulties. Those kings that do not, under the influence of passion and covetousness, levy oppressive taxes, and those that protect their own dominions, succeed in overcoming all difficulties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये न लोभान्नयन्त्यर्थान् राजानो रजसान्विताः।  
@@ -226,6 +251,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that go to their own wedded wives in season without seeking the companionship of other women, they that are honest and attentive to their Agni-hotras, succeed in overcoming all difficulties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +296,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that are possessed of courage and that, casting away all fear of death, engage in battle, desirous of victory by fair means, succeed in overcoming all difficulties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +353,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that always speak truth in this world even when life is at stake, and that are exemplars for all creatures to imitate succeed in overcoming all difficulties. They whose acts never deceive, whose words are always agreeable, and whose wealth is always well spent, succeed in, overcoming all difficulties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनध्यायेषु ये विप्राः स्वाध्यायं नेह कुर्वते।  
@@ -337,6 +377,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those Brahmanas that never study the Vedas at hours not intended for study, and that practise penances with devotion, succeed in overcoming all difficulties. Those Brahmanas that betake themselves to a life of celibacy and Brahmacharya, that perform penances, and that are cleansed by learning, Vedic knowledge, and proper vows, succeed in overcoming all difficulties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +422,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that have checked all the qualities that appertain to Passion and Darkness, that are possessed of high souls, and that practise the qualities that are called Good, succeed in overcoming all difficulties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +474,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They of whom no creature stands in fear and those that do not fear any creature themselves, they that look upon all creatures as their own selves, succeed in overcoming all difficulties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वान् देवान् नमस्यन्ति सर्वधर्मांश्च शृण्वते।  
@@ -444,6 +499,13 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those bulls among men that are good, that are never inspired with grief at the sight of other people's prosperity, and that abstain from all kinds of ignoble behaviour, succeed in overcoming all difficulties.
+
+They that bow to all the gods, that listen to the doctrines of all creeds, that have faith, and that are endued with tranquil souls, succeed in overcoming all difficulties. They that do not desire honour for themselves, that give honours unto others, that bow down unto those that deserve their worship, succeed in overcoming all difficulties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये न मानित्वमिच्छन्ति मानयन्ति च ये परान्।  
@@ -463,6 +525,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that perform Sraddhas on the proper lunar days, with pure minds, from desire of offspring, succeed in overcoming all difficulties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +571,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that restrain their own wrath and pacify the wrath of others, and that never get angry with any creature, succeed in overcoming all difficulties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधु मांसं च ये नित्यं वर्जयन्तीह मानवाः।  
@@ -523,6 +595,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that abstain, from their birth, from honey and meat and intoxicating drinks, succeed in overcoming all difficulties. They that eat for only supporting life, that seek the companionship of women for the sake only of offspring and that open their lips for only speaking what is true, succeed in overcoming all difficulties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +626,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that worship with devotion the god Narayana, that Supreme Lord of all creatures, that origin and destruction of the universe, succeed in overcoming all difficulties. This Krishna here, of eyes red as the lotus, clad in yellow robes, endued with mighty arms,--this Krishna who is our well-wisher, brother, friend, and relative,--is Narayana of unfading glory.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईश्वरं सर्वभूतानां जगतः प्रभवाप्ययम्।  
@@ -569,6 +651,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He covers all the worlds like a leathern case, at his own pleasure. He is the puissant Lord, of inconceivable soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एष पद्‌मरक्ताक्षः पीतवासा महाभुजः।  
@@ -588,6 +675,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is Govinda, the foremost of all beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -615,6 +707,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This Krishna who is ever engaged in doing what is agreeable and beneficial to Jishnu, as also to thee, O king, is that foremost of all beings, that irresistible one, that abode of eternal felicity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थितः प्रियहिते जिष्णोः स एष पुरुषोत्तमः।  
@@ -639,6 +736,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that with devotion seek the refuge of this Narayana, called also Hari, succeed in overcoming all difficulties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +781,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that read these verses about the overcoming of difficulties, that recite them to others, and that speak of them unto Brahmanas, succeed in overcoming all difficulties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +828,11 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have now, O sinless one, told thee all those acts by which men may overcome all difficulties both here and hereafter.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -35,6 +35,11 @@ title_full = "027 (श्रीमद्भगवद्\u200cगीताया�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said,--What, O Kesava, are the indications of one whose mind is fixed on contemplation?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्यायसी चेत् कर्मणस्ते मता बुद्धिर्जनार्दन।  
@@ -459,6 +464,11 @@ _यज्ञशिष्टाशिनः_ ४_ सन्तो मुच्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How should one of steady mind speak, how sit, how move?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रवर्तितं चक्रं नानुवर्तयतीह यः।  
@@ -759,6 +769,11 @@ _यज्ञशिष्टाशिनः_ ४_ सन्तो मुच्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Holy One said,--'When one casts off all the desires of his heart and is pleased within (his) self with self, then is one said to be of steady mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः।  
@@ -812,6 +827,11 @@ _यज्ञशिष्टाशिनः_ ४_ सन्तो मुच्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He whose mind is not agitated amid calamities, whose craving for pleasure is gone, who is freed from attachment (to worldly objects), fear and wrath, is said to be a Muni of steady mind. His is steadiness of mind who is without affection everywhere, and who feeleth no exultation and no aversion on obtaining diverse objects that are agreeable and disagreeable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -897,6 +917,11 @@ _यज्ञशिष्टाशिनः_ ४_ सन्तो मुच्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When one withdraws his senses from the objects of (those) senses as the tortoise its limbs from all sides, even his is steadiness of mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये मे मतमिदं नित्यमनुतिष्ठन्ति मानवाः।  
@@ -921,6 +946,11 @@ _यज्ञशिष्टाशिनः_ ४_ सन्तो मुच्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Objects of senses fall back from an abstinent person, but not so the passion (for those objects).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -976,6 +1006,11 @@ _यज्ञशिष्टाशिनः_ ४_ सन्तो मुच्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even the passion recedes from one who has beheld the Supreme (being).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ ।  
@@ -1003,6 +1038,11 @@ _यज्ञशिष्टाशिनः_ ४_ सन्तो मुच्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The agitating senses, O son of Kunti, forcibly draw away the mind of even a wise man striving hard to keep himself aloof from them. Restraining them all, one should stay in contemplation, making me his sole refuge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1069,6 +1109,11 @@ _अर्जुन बोले—_ हे कृष्ण! तो फिर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For his is steadiness of mind whose senses are under control.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काम एष क्रोध एष रजोगुणसमुद्भवः।  
@@ -1097,6 +1142,11 @@ _श्रीभगवान् बोले—_ रजोगुणसे उत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thinking of the objects of sense, a person's attachment is begotten towards them. From attachment springeth wrath; from wrath ariseth want of discrimination; from want of discrimination, loss of memory; from loss of memory, loss of understanding; and from loss of understanding (he) is utterly ruined.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धूमेनाव्रियते वह्निर्यथादर्शो मलेन च।  
@@ -1124,6 +1174,11 @@ _श्रीभगवान् बोले—_ रजोगुणसे उत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the self-restrained man, enjoying objects (of sense) with senses freed from attachment and aversion under his own control, attaineth to peace (of mind). On peace (of mind) being attained, the annihilation of all his miseries taketh place, since the mind of him whose heart is peaceful soon becometh steady. He who is not self-restrained hath no contemplation (of self). He who hath no contemplation hath no peace (of mind). Whence can there be happiness for him who hath no peace (of mind)? For the heart that follows in the wake of the sense moving (among their objects) destroys his understanding like the wind destroying a boat in the waters. Therefore, O thou of mighty arms, his is steadiness of mind whose senses are restrained on all sides from the objects of sense. The restrained man is awake when it is night for all creatures; and when other creatures are awake that is night to a discerning Muni.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवृतं ज्ञानमेतेन ज्ञानिनो नित्यवैरिणा।  
@@ -1150,6 +1205,11 @@ _श्रीभगवान् बोले—_ रजोगुणसे उत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He into whom all objects of desire enter, even as the waters enter the ocean which (though) constantly replenished still maintains its water-mark unchanged--(he) obtains peace (of mind) and not one that longeth for objects of desire. That man who moveth about, giving up all objects of desire, who is free from craving (for enjoyments) and who hath no affection and no pride, attaineth to peace (of mind).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1205,6 +1265,21 @@ _श्रीभगवान् बोले—_ रजोगुणसे उत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This, O Partha, is the divine state. Attaining to it, one is never deluded. Abiding in it one obtains, on death, absorption into the Supreme Self.' [^g6_6_26_7_n1] [^g6_6_26_7_n2] [^g6_6_26_7_n3] [^g6_6_26_7_n4] [^g6_6_26_7_n5]
+
+[^g6_6_26_7_n1]: One may abstain, either from choice or inability to procure them, from the objects of enjoyment. Until, however, the very desire to enjoy is suppressed, one cannot be said to have attained to steadiness of mind. Of Aristotle's saying that he is a voluptuary who pines at his own abstinence, and the Christian doctrine of sin being in the wish, mere abstinence from the act constitutes no merit.
+
+[^g6_6_26_7_n2]: The particle 'he' in the second line is explained by both Sankara and Anandagiri as equivalent to Yasmat. The meaning becomes certainly clearer by taking the word in this sense. The 'he', however, may also be taken as implying the sense of "indeed."
+
+[^g6_6_26_7_n3]: Buddhi in the first line is explained by Sreedhara as Aintavishayak buddhi. Bhavanta Sreedhara explains, is Dhyanam; and Sankara as Atmajnanabhinivesas. K. T. Telang renders Bhavana as perseverance. I do not think this is correct.
+
+[^g6_6_26_7_n4]: Sankara, Anandagiri, and Nilakantha explain this sloka thus. Sreedhara explains it otherwise. The latter supposes the pronouns yat and tat to mean a particular sense among the Charatam indriyanam. If Sreedhara's interpretation be correct, the meaning would be--"That (one sense) amongst the senses moving (among their objects) which the mind follows, (that one sense) tosseth the mind's (or the man's) understanding about like the wind tossing a (drunken boatman's) boat on the waters." The parenthetical words are introduced by Sreedhara himself. It may not be out of place to mention here that so far as Bengal, Mithila and Benares are concerned, the authority of Sreedhara is regarded as supreme.
+
+[^g6_6_26_7_n5]: The vulgar, being spiritually dark, are engaged in worldly pursuits. The sage in spiritual light is dead to the latter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

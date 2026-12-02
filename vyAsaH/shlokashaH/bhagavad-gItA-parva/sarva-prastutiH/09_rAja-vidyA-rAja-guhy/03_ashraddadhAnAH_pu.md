@@ -40,6 +40,11 @@ title = "03 अश्रद्दधानाः पुरुषा"
 
 9.3 Some men who even after attaining the state fit for the practice of this Dharma which is called Upasana (worship) - which is immensely dear inasmuch as it has for its goal Myself who am incomparably dear, and which is the means for the attainment of Myself forming the supreme good that does not perish - may still 'lack faith' in it. Such persons who lack faith which reires eagerness for realization, will not attain Me but remain in the mortal pathway of Samsara. O how strange it is - this hindrance caused by evil Karma! Such is the meaning. \[It means, that to declare that one has faith in a spiritual doctrine and yet to take no steps to put it into practice, is pure hypocrisy.\] Listen then to the inconceivable glory of Myself, who am the goal tobe attained:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'People, heedless of this Dharma, Parantapa!footnote{Note 4, p. 27.} fail to reach Me, and revolve back into the mortal course of Saṃsāra.footnote{Note 1, p. 61.}
+</details>
 </details>
 
 </div>
@@ -129,6 +134,7 @@ says:
 जननमरणप्रबन्धेन नारकितिर्यगादित्योनिष्वेव भ्रमन्तीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ३</summary>
 
 अश्रद्दधाना इति। अस्य धर्मस्येति। आत्मज्ञाने धर्मत्वारोपः श्रुतिविहितत्वगुणनिमित्तः। ज्ञानस्य कुत्रांशे अश्रद्दधाना इत्यत आह— स्वरूपे तत्फले चेति। अस्य धर्मस्य स्वरूपे फले चाश्रद्दधाना इति सम्बन्धः। के ते? अत आह— नास्तिका इति। नास्ति दिष्टं [^१_४५८]मतिर्येषां ते नास्तिकाः, देवो नास्ति, परलोको नास्ति, धर्मो नास्ति इत्येवं प्रतिपन्ना बौद्धाः इत्यर्थः। कुत एषां नास्तिकत्वम्? अत आह— पापकारिण इति। जन्मान्तरे पापं कृतवन्तः, इदानीमपि तत्संस्कारवशात् पापकरणस्वभाववन्तश्चेत्यर्थः। नास्तिकानां मतं संक्षेपेणाह— असुराणामिति। देहमात्रात्मदर्शनरूपामसुराणां विरोचनादीनामुपनिषदं विद्यां प्रतिपन्नाः प्राप्ताः, असुरवद् देह एवात्मेति मन्वाना इत्यर्थः। देह एवात्मेत्यमीषां मतमिति भावः। 
@@ -142,6 +148,23 @@ says:
 [^१_४५८]: ‘नास्तीति मतिर्येषां ते नास्तिकाः’ इति स्यात्।‘अस्ति नास्ति दिष्टं मतिः’(पा.सू. ४.४.६०) इति ठक्। 
 
 [[४५८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Persons having no faith in this Dharma, O harasser of thy foes, without reaching Me, remain verily in the path of the mortal world.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अश्रद्दधाना इति । अस्योक्तगुणविशेषविशिष्टस्य धर्मस्याविद्यया जननमरणप्रवाहे पात्यमानाः पुरुषा ध्रियन्तेऽनेनेति धर्मो ज्ञानं तस्य मोक्षैकहेतोर्ज्ञानस्य स्वरूपे तत्फले मोक्षे च अश्रद्दधानाः श्रद्धा नाम कृतिहेतुः फलात्यवसान आस्थाविशेषस्तच्छून्या दुर्विदग्धाः पुरुषा दुष्कर्मणा मोक्षे मोक्षसाधने ज्ञाने च श्रद्धाभक्तिप्रयत्नरहिताः सन्तो मामप्राप्य मामात्मानमानन्दैकरसं हस्तगतं मोक्षाख्यं फलमुत्सृज्य मृत्युसंसारवर्त्मनि मृत्युभूयिष्ठः संसारो मृत्युसंसारः नानायोनिषु नरके च पुनः पुनः पतनलक्षणस्तदेव वर्त्म तस्मिन्नेव निवर्तन्ते नितरां वर्तन्ते मुहुर्मुहुर्जायन्ते म्रियन्ते अहो बत दौर्विदग्ध्यमपारदुःखकारणम् । एतेन निरुक्तमहत्त्वविशिष्टात्मज्ञाने धर्मे ये यतयः श्रद्धावन्तो निष्ठावन्तश्च भवन्ति त एव मुक्ता भवन्तीति सूचितं भवति ।  
+एवं ज्ञानस्य सर्वोत्तमत्वं सुलभत्वं दुर्भगालभ्यत्वं च प्रतिपाद्य पूर्वं यदुक्तं ऽपरस्तस्मात्तु भावोऽन्यऽ इति, ऽयस्यान्तःस्थानि भूतानि येन सर्वमिदं ततम्ऽ इति तदिदानीं परस्य ब्रह्मणः स्वरूपं ज्ञानं विज्ञानं च प्रतिपादयति सार्धेन—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अश्रद्दधाना इति । हे परंतप ! ब्रह्माहमहं ब्रह्मेति ब्रह्मात्मैक्यधारणार्हस्यास्यानन्यभक्तिलक्षणसम्यग्ज्ञानधर्मस्य विचारे प्रतिपत्तौ फले च येषां श्रद्धा आस्तिक्यबुद्धिर्नोदेति ते अश्रद्दधानाः श्रद्धाभक्तिध्यानशमादिसाधनविरला इत्यर्थः । तेषां तद्वैरल्पं कुत इति तत्राह—पुरुषा इति । स्वाविद्याविजृम्भिताः पुरुषाः, दुःखसंसारवेषभाषामहामोहावृतदृष्टित्वात्तेषां श्रद्धाऽऽदिसाधनवैरल्पं युक्तमित्यर्थः । एवंविधाः कुत्रासनमर्हन्तीति तत्राह—निवर्तन्त इति । अश्रद्दधानादिविशेषणविशिष्टा जन्तवो मत्प्राप्तावनन्यभक्त्यतिरिक्तसाधनानुष्ठाने प्रवृत्ता अपि सर्वान्तर्यामित्वेन सर्वप्रत्यक्त्वेन सर्वाधिष्ठानत्वेन स्वेतरसर्वासहत्वेन च वर्तमानं मामप्राप्य ‘जीवापेतं वा व किलेदं म्रियते न जीवो म्रियते’ इति श्रुतिप्रकटितामृतभावमपि जीवजातं मृतमिव करोतीति मृत्युस्तूलाविद्याविजृम्भितः संसारः, तद्वर्त्मनि नितरां वर्तन्ते तत्रैवासनमर्हन्ति । मृत्युकबलिते संसारमार्गे सदा परिभ्रमन्तीत्यर्थः ।  
+वक्ष्यमाणज्ञानश्रद्धाऽश्रद्धावस्तुतिनिन्दाभ्यां श्रोतारमभिमुखीकृत्य यद्वक्तव्यं तज्ज्ञानं विशिनष्टि—
 </details>
 </details>
 
@@ -159,6 +182,11 @@ says:
 
 ॥9.3॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those that are without faith in this knowledge relating to Dharma (the supporter, the Lord), O slayer of foes, do not come to Me and only remain fixed in the path of birth and death.
+</details>
 </details>
 
 </div>
@@ -174,6 +202,18 @@ says:
 <details><summary>शङ्करनारायणः</summary>
 
 9.3 Asraddadhanah etc. They remain eternally : Again and again they are born and they die.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अश्रद्दधानाः पुरुषा धर्मस्यास्य परन्तप ।  
+अप्राप्य मां निवर्तन्ते मृत्युसंसारवर्त्मनि ॥ ३ ॥
+
+अस्य उक्तस्य वक्ष्यमाणस्य च ज्ञानरूपस्य धर्मस्य  
+अश्रद्दधानाः यथोक्तफलासंभावनापराः पुरुषा मां  
+यथोक्तस्वरूपं परं ब्रह्म अप्राप्य मत्समापत्तिमनासाद्यैव  
+मृत्युसंसारयोर्भूतेषु नित्यपरिवर्त्तिनोर्मरणजन्मनोर्वर्त्मनि  
+निवर्तन्ते पुनः पुनरापतन्ति ।
 </details>
 </details>
 
@@ -254,6 +294,16 @@ wrought with death.
 निवर्तन्ते return; मृत्युसंसारवर्त्मनि in the path of this world of death.Commentary Arjuna asks; O Lord; why do people not attempt to attain this knowledge of the Self when it can be easily attained; when it is the highest of all things; and when it gives the greatest benefits All should certainly attain this knowledge. The Lord replies; O My beloved disciple; people have no faith in this Dhrama or knowledge and so return to the path of this world of death. Even if they strive with the help of the means of their own imagination they cannot attain Me as they are not endowed with the right means prescribed by the scriptures.Dharma means law; religion; knowledge of the Self.This faith is not mere intellectual belief in certain dogmas or principles. It is not merely belief in the statement of another. It is unshakable firm inner conviction that the knowledge of the Self alone can give one supreme peace; immortality and eternal bliss. It was this strong and unflinching faith of Sri Sankara that goaded him to leave his mother and take shelter under the kind protection of his Guru Sri Govindapada for attaining this knowledge which is the supreme purifier; intuitional;
 accordig to righteousness; very easy to perform; and imperishable. It was the strong faith of Lord Buddha that induced him to have that iron determination which he expressed in these words; I will not budge an inch from my seat till I get illumination. Faith goes hand in hand with fiery determination.The Lord has eulogies the knowledge of the Self in the first two verses by the positive method (Vidhi Mukhastuti). He has extolled it in the third verse by the negative method (Nishedha Mukhastuti). The benefits of obtaining knowledge of the Self are described in the first and the second verses. This is Vidhi Mukhastuti.
 The disastrous effects that result from not obtaining the knowledge of the Self are described in the third verse. This is Nishedha Mukhastuti.The greedy; lustful and sinful persons who are the followers of the philosophy of the flesh; who lead the life of the demons; who worship the body taking it to be the Self; and who have no faith in the knowledge of the Self; do not reach Me. They do not even possess an iota of devotion which is also one of the paths that lead men to Me. They remain in the path of the world of death which leads to hell and the lower births of animals; worms; etc.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Persons wanting in faith in this teaching, O scorcher of foes, return to the path of this mortal world without attaining Me.
+</details>
+
+<details><summary>Telang</summary>
+
+O terror of your foes! those men who have no faith in this holy doctrine, return to the path of this mortal world, without attaining to me.
 </details>
 </details>
 

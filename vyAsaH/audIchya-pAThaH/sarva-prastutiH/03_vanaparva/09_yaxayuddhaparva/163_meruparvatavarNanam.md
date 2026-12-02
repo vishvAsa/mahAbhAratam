@@ -74,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Then, O represser of foes, at sunrise, having finished his daily devotions, Dhaumya came unto the Pandavas, with Arshtishena.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरं धौम्यो गृहीत्वा दक्षिणे करे।  
@@ -94,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having bowed down unto the feet of Arshtishena and Dhaumya, they with joined hands paid homage unto all the Brahmanas. Then Dhaumya taking Yudhishthira's right hand, said these words, looking at the east, 'O mighty monarch, this king of mountains, Mandara lieth vast, covering the earth up to the ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असौ सागरपर्यन्तां भूमिमावृत्य तिष्ठति।  
@@ -113,6 +123,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Pandava, Indra and Vaisravana preside over this point graced with woods and forests and mountains. And, O child, the intelligent sages versed in every duty, say, that this (region) is the abode of Indra and king Vaisravana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +150,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the twice-born ones, and the sages versed in the duties, and the Sidhas, and the Sadhyas, and the celestials pay their adorations unto the Sun as he riseth from this point.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +203,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that lord of all living beings, king Yama, conversant with duty, presideth over yonder southern region whither come the spirits of the departed. And this is Sanyamana, the abode of the lord of departed spirits, sacred, and wonderful to behold, and crowned with prime prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् संयमनं पुण्यमतीवाद्भुतदर्शनम् ।  
@@ -209,6 +234,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the intelligent ones call that monarch of mountains (by the name of) Asta. Having, O king, arrived at this, the Sun ever abideth by the truth. And king Varuna protects all creatures, abiding in this king of mountains, and also in the vast deep.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +295,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O highly fortunate one, there illumining the northern regions, lieth the puissant Mahameru, auspicious and the refuge of those knowing Brahma, where is the court of Brahma, and remaining where that soul of all creatures, Prajapati, hath created all that is mobile and immobile.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् ब्रह्मसदश्चैव भूतात्मा चावतिष्ठते।  
@@ -289,6 +324,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Mahameru is the auspicious and healthy abode even of the seven mind-born sons of Brahma, of whom Daksha was the seventh.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +355,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O child, here it is that the seven celestial rishis with Vasishtha at their head rise and set.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +392,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold that excellent and bright summit of the Meru, where sitteth the great sire (Brahma) with the celestials happy in self-knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देशं विरजसं पश्य मेरोः शिखरमुत्तमम्।  
@@ -370,6 +420,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And next to the abode of Brahma is visible the region of him who is said to be the really primal Cause or the origin of all creatures, even that prime lord, god Narayana, having neither beginning nor end. And, O king, that auspicious place composed of all energies even the celestials, cannot behold. And the region of the high-souled Vishnu, by its native splendour, exceeding in effulgence the sun or fire, cannot be beheld by the gods, or the Danavas. And the region of Narayana lieth resplendent to the east of the Meru, where, O child, that lord of all creatures, the self-create primal Cause of the universe, having manifested all beings, looketh splendid of his excellent grace. O child, not to speak of the Maharshis--even Brahmarshis have no access to that place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -416,6 +471,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O best of the Kurus, it is the Yatis only who have access to it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राच्यां नारायणस्थानं मेरावतिविराजते ।  
@@ -455,6 +515,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Pandu's son, (at that place) luminaries cannot shine by him; there that lord of inconceivable soul alone shineth transcendental. There by reverence, and severe austerities, Yatis inspired by virtue of pious practices, attain Narayana Hari.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयं प्रभुरचिन्त्यात्मा तत्र ह्यतिविराजते।  
@@ -477,6 +542,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Bharata, repairing thither, and attaining that universal Soul--the self-create and eternal God of gods, high-souled ones, of Yoga success, and free from ignorance and pride have not to return to this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परेण तपसा युक्ता भाविताः कर्मभिः शुभैः।  
@@ -498,6 +568,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O highly fortunate Yudhishthira, this region is without beginning, or deterioration, or end for it is the very essence of that God.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +600,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O son of the Kurus, the Sun and the Moon every day go round this Meru, coursing in an opposite direction. And, O sinless one. O mighty monarch, the other luminaries also go round this king of mountains in the self-same way. Thus the worshipful Sun who dispelleth darkness, goeth round this (mountain) obscuring other luminaries.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -560,6 +640,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then having set, and passed the evening, that Maker of day, the Sun, taketh a northerly course.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +710,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then again nearing the Meru, the divine Sun (ever) intent on the good of all beings, again courseth, facing the east.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मासान् विभजन् काले बहुधा पर्वसंधिषु।  
@@ -651,6 +741,13 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in this way, the divine Moon also together with the stars goeth round this mountain, dividing the month unto several sections, by his arrival at the Parvas. Having thus unerringly coursed round the mighty Meru, and, nourished all creatures, the Moon again repaireth unto the Mandar.
+
+In the same way, that destroyer of darkness--the divine Sun--also moveth on this unobstructed path, animating the universe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +776,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When, desirous of causing dew, he repaireth to the south, then there ensueth winter to all creatures. Then the Sun, turning back from the south, by his rays draweth up the energy from all creatures both mobile and immobile. Thereupon, men become subject to perspiration, fatigue, drowsiness and lassitude; and living beings always feel disposed to slumber.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +817,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thence, returning through unknown regions, that divine effulgent one causeth shower, and thereby reviveth beings. And having, by the comfort caused by the shower, wind, and warmth, cherished the mobile and the immobile, the powerful Sun resumeth his former course.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृष्टिमारुतसंतापैः सुखैः स्थावरजङ्गमान् ।  
@@ -740,6 +847,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Partha, ranging thus, the Sun unerringly turneth on the wheel of Time, influencing created things. His course is unceasing; he never resteth, O Pandava. Withdrawing the energy of all beings, he again rendereth it back.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेष चरन् पार्थ कालचक्रमतन्द्रितः।  
@@ -761,6 +873,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Bharata, dividing time into day and night, and Kala, and Kashtha, that lord, the Sun, dealeth life and motion to all created things.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

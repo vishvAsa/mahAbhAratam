@@ -29,6 +29,11 @@ title_full = "182 कर्णने अर्जुनपर शक्ति �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'When the Suta's son had such a dart as was sure to slay one person, why did he not hurt it at Partha, to the exclusion of all others?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकवीरवधे मोघा शक्तिः सूतात्मजे यदा।  
@@ -61,6 +66,11 @@ _धृतराष्ट्रने पूछा—_ संजय! कर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upon Partha's slaughter by means of that dart, all the Srinjayas and the Pandavas would have been slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् हते हता हि स्युः सर्वे पाण्डवसृञ्जयाः।  
@@ -81,6 +91,11 @@ _धृतराष्ट्रने पूछा—_ संजय! कर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, upon Phalguna's death, why should not the victory have been ours? Arjuna has made a vow to the effect that summoned to battle he would never refuse to accept the challenge. The Suta's son should have, therefore, summoned Phalguna to battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहूतो न निवर्तेयमिति तस्य महाव्रतम्।  
@@ -100,6 +115,11 @@ _धृतराष्ट्रने पूछा—_ संजय! कर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me, O Sanjaya, why did not Vrisha then engaging Phalguna in single combat, slay the latter with that dart given him by Sakra? Without doubt, my son is destitute of both intelligence and counsellors?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +160,11 @@ _धृतराष्ट्रने पूछा—_ संजय! कर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That sinful wretch is constantly baffled by the foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +207,11 @@ _धृतराष्ट्रने पूछा—_ संजय! कर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How should he then succeed in vanquishing his enemies?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +261,11 @@ _धृतराष्ट्रने पूछा—_ संजय! कर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, that dart which was such a mighty weapon and upon which rested his victory, alas, that dart, hath, by Vasudeva, been made fruitless through Ghatotkacha. Indeed, it hath been snatched from Karna, like a fruit from the hand of a cripple, with a withered arm, by a strong person. Even so hath that fatal dart been rendered fruitless through Ghatotkacha. As in a fight between a boar and a dog, upon the death of either, the hunter is the party profited, I think, O learned one, that even so was Vasudeva the party to profit by the battle between Karna and Hidimva's son. If Ghatotkacha had slain Karna in battle, that would have been a great gain for the Pandavas. If, on the other hand, Karna had slain Ghatotkacha, that too would have been a great gain to them in consequence of the loss of Karna's dart. Endued with great wisdom, that lion among men, viz., Vasudeva, reflecting in this way, and for doing what was agreeable to and good for the Pandavas, caused Ghatotkacha to be slain by Karna in battle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति प्राज्ञः प्रज्ञयैतद् विचिन्त्य  
@@ -260,6 +295,11 @@ _धृतराष्ट्रने पूछा—_ संजय! कर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Knowing the feat that Karna desired to achieve, the slayer of Madhu, the mighty-armed Janardana, O king, commanded the prince of the Rakshasas, Ghatotkacha of mighty energy, to engage in single combat with Karna for rendering, O monarch, the latter's fatal dart fruitless. All this, O king, is the result of thy evil policy!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्चिकीर्षितं ज्ञात्वा कर्णस्य मधुसूदनः।  
@@ -287,6 +327,11 @@ _संजयने कहा—_ राजन्! कर्ण भी उस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We would certainly have achieved success, O perpetuator of Kuru's race, if Krishna had not (thus) rescued the mighty car-warrior Partha from Karna's hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदैव कृतकार्या हि वयं स्याम कुरूद्वह।  
@@ -306,6 +351,13 @@ _संजयने कहा—_ राजन्! कर्ण भी उस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Partha would have been destroyed with his steeds, standard, and car, in battle, Oh Dhritarashtra, if that master, that lord of Yogins, viz., Janardana had not saved him. Protected by diverse means, O king, and well-aided by Krishna, Partha approaching his foes, vanquished that fatal dart, otherwise that weapon would have quickly destroyed the son of Kunti like the lightning destroying a tree.'
+
+"Dhritarashtra said, 'My son is fond of quarrel.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +399,11 @@ _संजयने कहा—_ राजन्! कर्ण भी उस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His advisers are foolish.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विशेषात् त्वमोघायाः कृष्णोऽरक्षत पाण्डवम्।  
@@ -371,6 +428,11 @@ _संजयने कहा—_ राजन्! कर्ण भी उस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is vain of his wisdom. It is for that, that this certain means of Arjuna's death hath been baffled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +466,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why, O Suta, did not Duryodhana, or that foremost of all wielders, viz., Karna, possessed of great intelligence, hurl that fatal dart at Dhananjaya?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वा कर्णो महाबुद्धिः सर्वशस्त्रभृतां वरः।  
@@ -423,6 +490,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why, O son of Gavalgana, didst thou too forget this great object, possessed as thou art of great wisdom, or why didst not thou remind Karna of it?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -450,6 +522,11 @@ _धृतराष्ट्रने कहा—_ संजय! मेरा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Indeed, O king, every night this formed the subject of deliberation with Duryodhana and Sakuni and myself and Duhsasana. And we said unto Karna, 'Excluding all other warriors, O Karna, slay Dhananjaya. We would then lord it over the Pandu's and the Panchalas as if these were our slaves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +579,11 @@ _संजयने कहा—_ राजन्! प्रतिदिन र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, if upon Partha's fall, he of Vrishni's race appoints another amongst the sons of Pandu (in this place for carrying on the fight), let Krishna himself be slain. Krishna is the root of the Pandavas, and Partha is like their risen trunk.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णो हि मूलं पापडूनां पार्थः स्कन्ध इवोद्‌गतः।  
@@ -527,6 +609,11 @@ _संजयने कहा—_ राजन्! प्रतिदिन र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The other sons of Pritha are like their branches, while the Panchalas may be called their leaves.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -567,6 +654,11 @@ _संजयने कहा—_ राजन्! प्रतिदिन र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Pandavas have Krishna for their refuge, Krishna for their might, Krishna for their leader. Indeed, Krishna is their central support even as the moon is of the constellations. Therefore, O Suta's son, avoiding the leaves and branches and trunk, slay that Krishna who is everywhere and always the root of the Pandavas. Indeed, if Karna had slain him of Dasarha's race, viz., that delighter of the Yadavas, the whole earth, O king, would, without doubt, have come under thy control. Truly, O monarch, if that illustrious one, that delighter of both the Yadavas and the Pandavas, could be made to lie down on the earth, deprived of life, then certainly, O monarch, the entire earth with the mountains and forests would have owned thy supremacy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +710,11 @@ _संजयने कहा—_ राजन्! प्रतिदिन र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We rose every morning, having formed such a resolution in respect of that Lord of the very gods, viz., Hrishikesa of immeasurable energy. At the time of battle, however, we forget our resolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु बुद्धिः कृताप्येवं जाग्रति त्रिदशेश्वरे।  
@@ -644,6 +741,11 @@ _संजयने कहा—_ राजन्! प्रतिदिन र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kesava always protected Arjuna, the son of Kunti. He never placed Arjuna before the Suta's son in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनं चापि राधेयात् सदा रक्षति केशवः।  
@@ -663,6 +765,11 @@ _संजयने कहा—_ राजन्! प्रतिदिन र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Achyuta always placed other foremost of car-warriors before Karna, thinking how that fatal dart of ours might be made fruitless by ourselves. O lord!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +791,11 @@ _संजयने कहा—_ राजन्! प्रतिदिन र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When, again, the high-souled Krishna protected Partha in this manner from Karna, why, O monarch, would not that foremost of beings protect his own self?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चैवं रक्षते पार्थं कर्णात् कृष्णो महामनाः।  
@@ -703,6 +815,13 @@ _संजयने कहा—_ राजन्! प्रतिदिन र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reflecting well, I see that there is no person in the three worlds who is able to vanquish that chastiser of foes, viz., Janardana, that hero bearing the discus in hand.'
+
+"Sanjaya continued, 'That tiger among car-warriors, viz., Satyaki of prowess incapable of being baffled, asked the mighty-armed Krishna about the great car-warrior, Karna, saving, 'O Janardana, even this had been Karna's firm resolution, viz., that he would hurl that dart of immeasurable energy at Phalguna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -751,6 +870,11 @@ _संजयने कहा—_ राजन्! प्रतिदिन र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why, however, did not the Suta's son actually hurt it then at him?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं च प्रत्ययः कर्णे शक्तिश्चामितविक्रमा।  
@@ -778,6 +902,11 @@ _संजयने कहा—_ राजन्! प्रतिदिन र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'Duhsasana and Karna and Sakuni and the ruler of the Sindhus, with Duryodhana at their head, had frequently debated on this subject. Addressing Karna, they used to say, 'O Karna. O great bowman, O thou of immeasurable prowess in battle, O foremost of all victors, this dart should not be hurled at any one else than that great car-warrior, viz., Kunti's son, Partha or Dhananjaya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +940,11 @@ _भगवान् श्रीकृष्ण बोले—_ सात्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is the most celebrated amongst them, like Vasava amongst the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -846,6 +980,11 @@ _भगवान् श्रीकृष्ण बोले—_ सात्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He being slain, all the other Pandavas with the Srinjayas will be heartless like fireless celestials! ' Karna having assented to this, saying 'So be it' (the desire of) slaughtering the wielder of Gandiva, O bull amongst the Sinis, was ever present in Karna's heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति च प्रतिज्ञातं कर्णेन शिनिपुङ्गव।  
@@ -865,6 +1004,11 @@ _भगवान् श्रीकृष्ण बोले—_ सात्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I, however, O foremost of warriors, always used to stupefy the son of Radha. It was for this that he did not hurl the dart at Pandu's son, owning white steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +1034,11 @@ _भगवान् श्रीकृष्ण बोले—_ सात्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As long as I could not baffle that means of Phalguna's death, I had neither sleep, nor joy in my heart, O foremost of warriors!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -917,6 +1066,11 @@ _भगवान् श्रीकृष्ण बोले—_ सात्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that dart, therefore, rendered futile through Ghatotkacha, O bull amongst the Sinis, I regarded Dhananjaya today to have been rescued from within the jaws of Death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कचे व्यंसितां तु दृष्ट्वा तां शिनिपुङ्गव।  
@@ -936,6 +1090,11 @@ _भगवान् श्रीकृष्ण बोले—_ सात्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not regard my sire, my mother, yourselves, my brothers, ay, my very life, so worthy of protection as Vibhatsu in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -963,6 +1122,11 @@ _भगवान् श्रीकृष्ण बोले—_ सात्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If there be anything more precious than the sovereignty of the three worlds, I do not, O Satwata, desire (to enjoy) it without Pritha's son, Dhananjaya (to share it with me).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैलोक्यराज्याद् यत् किंचिद् भवेदन्यत् सुदुर्लभम्।  
@@ -983,6 +1147,11 @@ _भगवान् श्रीकृष्ण बोले—_ सात्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding Dhananjaya, therefore, like one returned from the dead, these transports of delight, O Yuyudhana, have been mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः प्रहर्षः सुमहान् युयुधानाद्य मेऽभवत्।  
@@ -1002,6 +1171,13 @@ _भगवान् श्रीकृष्ण बोले—_ सात्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was for this that I had despatched the Rakshasa unto Karna for battle. None else was capable of withstanding, in the night, Karna in battle.' [^g7_7_182_6_n1]
+
+[^g7_7_182_6_n1]: Fire being the mouth of the celestials, without fire, the celestials become mouthless. Thus Nilakantha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1027,6 +1203,11 @@ _भगवान् श्रीकृष्ण बोले—_ सात्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Even thus did Devaki's son who is ever devoted to Dhananjaya's good and to what is agreeable to him, speak unto Satyaki on that occasion.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

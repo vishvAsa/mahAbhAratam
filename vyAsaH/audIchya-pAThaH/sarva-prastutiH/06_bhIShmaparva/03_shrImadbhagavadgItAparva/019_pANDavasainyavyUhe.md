@@ -31,6 +31,11 @@ title_full = "019 व्यूह-निर्माणके विषयमे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said,--"Beholding our ten and one Akshauhinis arrayed in order of battle, how did Yudhishthira, the son of Pandu, make his counter-array with his forces smaller in number? How did Kunti's son, O Sanjaya, form his counter-array against that Bhishma who was acquainted with all kinds of arrays, viz., human, celestial, Gandharva, and Asura?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिण्यो दशैका च व्यूढा दृष्ट्वा युधिष्ठिरः।  
@@ -72,6 +77,11 @@ _धृतराष्ट्र बोले—_ संजय! मेरी ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said,--"Seeing the Dhritarashtra divisions arrayed in order of battle, Pandu's son of virtuous soul, king Yudhishthira the just, addressed Dhananjaya, saying,--'Men are informed from the words of that great Rishi Vrihaspati that the few must be made to fight by condensing them, while the many may be extended according to pleasure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्तराष्ट्राण्यनीकानि दृष्ट्वा व्यूढानि पाण्डवः।  
@@ -91,6 +101,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In encounters of the few with the many, the array to be formed should be the needle-mouthed one. Our troops compared with the enemy's are few. Keeping in view this precept of the great Rishi, array our troops, O son of Pandu.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +177,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing this, that son of Pandu answered king Yudhishthira the just, saying,--That immovable array known by the name of Vajra, which was designed by the wielder of the thunder-bolt,--that invincible array is the one that I will make for thee, O best of kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष व्यूहामि ते व्यूहं राजसत्तम दुर्जयम्।  
@@ -208,6 +228,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who is like the bursting tempest, he who is incapable of being borne in battle by the foe, that Bhima the foremost of smiters, will fight at our head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजांसि रिपुसैन्यानां मृद्नन् पुरुषसत्तमः।  
@@ -233,6 +258,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That foremost of men, conversant with all the appliances of battle, becoming our leader, will fight in the van, crushing the energy of the foe. That foremost of smiters, viz., Bhima, beholding whom all the hostile warriors headed by Duryodhana will retreat in panic like smaller animals beholding the lion, all of us, our fears dispelled, will seek his shelter as if he were a wall, like the celestial seeking the shelter of Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +400,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man breathes not in the world who would bear to cast his eyes upon that bull among men, Vrikodara of fierce deeds, when he is angry.'--Having said this, Dhananjaya of mighty arms did as he said. And Phalguni, quickly disposing his troops in battle-array, proceeded (against the foe).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महाबाहुस्तथा चक्रे धनंजयः।  
@@ -396,6 +431,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty army of the Pandavas beholding the Kuru army move, looked like the full, immovable, and quickly rolling current of Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रयातान्‌ कुरून्‌ दृष्ट्वा पाण्डवानां महाचमूः।  
@@ -421,6 +461,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhimasena, and Dhrishtadyumna endued with great energy, and Nakula, and Sahadeva, and king Dhrishtaketu, became the leaders of that force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनोऽग्रणीस्तेषां धृष्टद्युम्नश्च वीर्यवान् ।  
@@ -441,6 +486,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And king Virata, surrounded by an Akshawhini of troops and accompanied by his brothers and sons, marched in their rear, protecting them from behind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटश्च ततः पश्चाद् राजाथाक्षौहिणीवृतः।  
@@ -460,6 +510,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The two sons of Madri, both endued with great effulgence, became the protectors of Bhima's wheels; while the (five) sons of Draupadi and the son of Subhadra all endued with great activity, protected (Bhima) from behind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +542,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that mighty car-warrior, Dhrishtadyumna, the prince of Panchala, with those bravest of combatants and the foremost of car-warriors, viz., the Prabhadrakas, protected those princes from behind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नश्च पाञ्चाल्यस्तेषां गोप्ता महारथः।  
@@ -513,6 +573,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And behind him was Sikhandin who (in his turn) was protected by Arjuna, and who, O bull of Bharata's race, advanced with concentrated attention for the destruction of Bhishma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डी तु ततः पश्चादर्जुनेनाभिरक्षितः।  
@@ -532,6 +597,13 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behind Arjuna was Yuyudhana of mighty strength;
+
+and the two princes of Panchala, viz., Yudhamanyu and Uttamaujas, became protectors of Arjuna's wheels, along with the Kekaya brothers, and Dhrishtaketu, and Chekitana of great valour--This Bhimasena, wielding his mace made of the hardest metal, and moving (on the field of battle) with fierce speed, can dry up the very ocean. And there also stay, with their counsellors looking on him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,6 +683,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, the children of Dhritarashtra.--Even this, O monarch, was what Vibhatsu said, pointing out the mighty Bhimasena (to Yudhishthira). And while Partha was saying so, all the troops, O Bharata, worshipped him on the field of battle with gratulatory words. King Yudhishthira, the son of Kunti, took up his position in the centre of his army, surrounded by huge and furious elephants resembling moving hills.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा तु मध्यमानीके कुन्तीपुत्रो युधिष्ठिरः।  
@@ -636,6 +713,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The high-souled Yajnasena, the king of the Panchalas, endued with great prowess, stationed himself behind Virata with an Akshauhini of troops for the sake of the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -663,6 +745,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on the cars of those kings, O monarch, were tall standards bearing diverse devices, decked with excellent ornaments of gold, and endued with the effulgence of the Sun and the Moon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामादित्यचन्द्राभाः कनकोत्तमभूषणाः ।  
@@ -682,6 +769,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Causing those kings to move and make space for him, that mighty car-warrior Dhrishtadyumna, accompanied by his brothers and sons protected Yudhishthira from behind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -703,6 +795,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Transcending the huge standards on all the cars on thy side and that of the enemy, was the one gigantic ape on Arjuna's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वदीयानां परेषां च रथेषु विपुलान् ध्वजान्।  
@@ -722,6 +819,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Foot-soldiers, by many hundreds of thousands, and armed with swords, spears, and scimitars, proceeded ahead for protecting Bhimasena.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +852,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And ten thousand elephants with (temporal) juice trickling down their cheek and mouth, and resembling (on that account) showering clouds, endued with great courage, blazing with golden armour, huge hills, costly, and emitting the fragrance of lotuses, followed the king behind like moving mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -787,6 +894,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the high-souled and invincible Bhimasena, whirling his fierce mace that resembled a parigha seemed to crush the large army (of thy son).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -828,6 +940,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Incapable of being looked at like the Sun himself, and scorching as it were, the hostile army (like fire), none of the combatants could bear to even look at him from any neat point.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वज्रो नामैष स व्यूहो निर्भयः सर्वतोमुखः।  
@@ -867,6 +984,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this array, fearless and having its face turned towards all sides called Vajra, having bows for its lightning sign, and extremely fierce, was protected by the wielder of Gandiva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -969,6 +1091,13 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Disposing their troops in this counter-array against thy army, the Pandavas waited for battle. And protected by the Pandavas, that array became invincible in the world of men.
+
+"'And as (both) the armies stood at dawn of day waiting for sunrise, a wind began to blow with drops of water (falling), and although there were no clouds, the roll of thunder was heard. And dry winds began to blow all around, bearing a shower of pointed pebbles along the ground. And as thick dust arose, covering the world with darkness. And large meteors began to fall east-wards, O bull of Bharata's race, and striking against the rising Sun, broke in fragments with loud noise. When the troops stood arrayed, O bull of Bharata's race, the Sun rose divested of splendour, and the Earth trembled with a loud sound, and cracked in many places, O chief of the Bharatas, with loud noise. And the roll of thunder, O king, was heard frequently on all sides. So thick was the dust that arose that nothing could be seen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यशीर्यत सनादा च भूस्तदा भरतर्षभ।  
@@ -991,6 +1120,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the tall standards (of the combatants), furnished with strings of bells, decked with golden ornaments, garlands of flowers, and rich drapery, graced with banners and resembling the Sun in splendour, being suddenly shaken by the wind, gave a loud jingling noise like that of a forest of palmyra trees (when moved by the wind).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1026,6 +1160,11 @@ _संजयने कहा—_ राजन्! आपकी सेनाओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was thus that those tigers among men, the sons of Pandu, ever taking delight in battle, stood having disposed their troops in counter-array against the army of thy son, and sucking as it were, the marrow, O bull of Bharata's race, of our warriors, and casting their eyes on Bhimasena stationed at their head, mace in hand."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

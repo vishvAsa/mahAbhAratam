@@ -37,6 +37,13 @@ title_full = "061 कौरव-पाण्डवोंमें फूट औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Adivansavatarana Parva continued)
+
+"Vaisampayana said, 'Bowing down in the first place to my preceptor with the eight parts of my body touching the ground, with devotion and reverence, and with all my heart, worshipping the whole assembly of Brahmanas and other learned persons, I shall recite in full what I have heard from the high-souled and great Rishi Vyasa, the first of intelligent men in the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरवे प्राङ्‌नमस्कृत्य मनोबुद्धिसमाधिभिः ।  
@@ -85,6 +92,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 प्रोत्साहयतीव परिस्पन्दमुत्प्रोत्साहयतीव मे इति पाठे परिस्पन्दशब्दे क्लीबत्वमार्षम् । गुरोर्वक्रपरिस्पन्दस्त्वं कथां कथयेत्याज्ञावचनं तज्जन्यामुत्प्रीतिः सा प्रोत्साहयति ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्राप्येमां भारतीं शुभाम् इत्यत्र गुरोः व्यासात् शुबामिमां भारतीं जनमेजयाय कथां वदेत्याज्ञारूपवचनं प्राप्य मुदा सन्तोषेण जातः परिस्पन्दः दक्षभुजादिषु चलनं, परितः रोम्णां स्पन्दः चलनं रोमाञ्चो वा । ऽमेऽ इति पाठे मे परिस्पन्द इति सम्बन्धः । वक्तुं उपरितनकथां वक्तुं मां प्रोत्साहतीव अन्तर्णीतणिजर्थत्वात् प्रोत्साहितीव प्रकर्षेणोत्साहवन्तं करोतीव । सच्छिष्यलाभात् शकुनाच्च वदानीत्युल्लासो जायत इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -96,6 +108,15 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having got it within thy reach, O monarch, thou also art a fit person to hear the composition called Bharata. Encouraged by the command of my preceptor my heart feeleth no fear.
+
+"Hear, O monarch, why that disunion occurred between the Kurus and the Pandavas, and why also that exile into the woods immediately proceeding from the game at dice prompted by the desire (of the Kurus) for rule. I shall relate all to thee who askest it thou best of the Bharata race!
+
+"On the death of their father those heroes (the Pandavas) came to their own home. And within a short time they became well-versed in archery.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +139,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Kurus beholding the Pandavas gifted with physical strength, energy, and power of mind, popular also with the citizens, and blessed with good fortune, became very jealous.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +201,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the crookedminded Duryodhana, and Karna, with (the former's uncle) the son of Suvala began to persecute them and devise means for their exile.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनः क्रूरः कर्णश्च सहसौबलः।  
@@ -194,6 +225,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the wicked Duryodhana, guided by the counsels of Sakuni (his maternal uncle), persecuted the Pandavas in various ways for the acquirement of undisputed sovereignty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +255,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wicked son of Dhritarashtra gave poison to Bhima, but Bhima of the stomach of the wolf digested the poison with the food.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +292,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the wretch again tied the sleeping Bhima on the margin of the Ganges and, casting him into the water, went away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमाणकोट्यां संसुप्तं पुनर्बद्ध्वा वृकोदरम्।  
@@ -266,6 +312,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 प्रमाणकोट्यां गङ्गायास्तीर्थविशेषे । वृकनामा बहुभक्षोऽग्निरुदरे यस्य स वृकोदरः ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रक्षिप्य पुनराब्रजन् इत्यत्र आब्रजन् स्वपुरं प्रत्यागताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -275,6 +326,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But when Bhimasena of strong arms, the son of Kunti woke, he tore the strings with which he had been tied and came up, his pains all gone. And while asleep and in the water black snakes of virulent poison bit him in every part of his body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +348,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 यदा विबुद्धः कौन्तेयस्तदा सञ्च्छिद्य बन्धनम्।  
 उदतिष्ठन्महाबाहुर्भीमसेनो गतव्यथः॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तदा संछिद्य बन्धनान् इत्यत्र बघ्नन्तीति बन्धनाः पाशाः तान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -301,6 +362,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But that slayer of foes did not still perish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +394,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in all those persecutions of the Pandavas by their cousins, the Kurus, the high-minded Vidura attentively engaged himself neutralising those evil designs and rescuing the persecuted ones.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु विप्रकारेषु तेषु तेषु महामतिः।  
@@ -343,6 +414,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 विप्रकारेषु अपकारेषु मोक्षणे प्राप्तापन्निवारणे प्रतिकारे प्रातिभट्येन शत्रोरप्यापदि निपातने ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स तेषां विप्रकारेषु इत्यत्र तेषु तेषु विप्रकारेषु विषदानादिरूपेषु विरुद्धप्रकारेएषु कृतेषु सत्सु महान् कविः सः विदुरः प्रतिघाते विषदाने सर्पदंशने च इच्छाव्यक्त्या स्वमूलरूपात् विषनिर्हरणशक्त्याकर्षणेन विषा(द्य)ख्यापकारस्यैव नाशने, भीमस्य ततः मोक्षणे च; प्रमाणकोटौ श्वासनिरोधशक्तेः पाशच्छेदनशक्तेश्चाकर्षणेन जलाद्यपकारस्यैव नाशने, भीमस्य सुखेनैव परावृत्यागमनाख्यमोक्षणे च; लाक्षागृहे अग्निना लाक्षागृहाद्यपकारस्यैव नाशने, गुहाद्वारा मात्रा सह पञ्चानामपि सुखेन मोक्षणे च प्रहितः प्रकर्षेण पाण्डवानां हितः अभवदिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -352,6 +428,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as Sakra from the heavens keeps in happiness the world of men, so did Vidura always keep the Pandavas from evil.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +456,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"When Duryodhana, with various means, both secret and open, found himself incapable of destroying the Pandavas who were protected by the fates and kept alive for grave future purposes (such as the extermination of the Kuru race), then called together his counsellors consisting of Vrisha (Karna), Duhsasana and others, and with the knowledge of Dhritarashtra caused a house of lac to be constructed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तु विविधोपायैः संवृतैर्विवृतैरपि।  
@@ -393,6 +479,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 संवृतैः गुप्तैः । विवृतैः प्रकाशैः । देवभाव्यर्थरक्षितान् दैवेनादृष्टेन भावी कुरुक्षयपाण्डवराज्यलाभादिरर्थस्तस्मै रक्षितान् ॥१६॥
 
 वृषः कर्णः । जातुषं लाक्षामयम् ॥१७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+संवृत्तैर्विवृतैः इत्यत्र संवृत्तैः आच्छन्नैः विषदानादिभिः; विवृतैः स्पष्टैः अन्योन्यमुष्टिघातादिभिः ।
 </details>
 </details>
 
@@ -447,6 +538,15 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 क्षत्ता विदुरः ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स दाहयच्च विस्रब्धान् इत्यत्र यः १ ऽमोक्षणे प्रतिघाते च विदुरः प्रहितोऽभवत्ऽ इत्यत्रोक्तः सः विदुरः विस्रब्धान् पुरोचनादीन् पावकेन भीमदत्तपावकेनैव तदा लाक्षागृहात् स्वनिर्गमनसमये दाहयत् २ अदाहयत् ।  
+विदुरस्यैव वचनात् खनित्री खनित्राणां उद्दालकादीनां ४ सम्बन्धिनी या गुहा विहिता, ५ ऽखनित्रमवदारणम्ऽ इत्यमरः । यां च गुहां अस्यैव वचनात् पाण्डवाश्च विदुः ततः तया योगेन उपायेन स ६ विदुर एव मोक्षयामासेति योजना । यद्वा स भीमः विदुरस्यैव वचनात् दाहयत् । विदुरस्यैव वचनात् या खनित्री कृता ततः तया योगेन उपायेन मात्रादीनूद्ध्वा स भीमः स्वयमेव मोक्षयामास । एवञ्च ऽविदुरस्यैव वचनात्ऽ इति मध्यस्थितं वाक्यं देहलीदीपन्यायेन पूर्वत्र उत्तरत्र च सम्बध्यत इति ज्ञेयम् ।  
+अथ सन्धाय ते वीरा इत्यत्र सन्धाय क्षत्रवेषमाच्छादयाम इत्यनुसन्धाय ।
+
+वैशम्पायनमन्तिकात् इति पाठे स्पष्टोऽर्थः । ‘वैशम्पायनमुक्तवान्’ इति पाठे, उक्तवान् उक्तं वचनं, तद्वान् प्रशस्तवचनवानित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -461,6 +561,13 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And king Dhritarashtra, from affection for his children, and prompted by the desire of sovereignty, sent the Pandavas tactfully into Varanavata. And the Pandavas then went away with their mother from Hastinapura. And when they were leaving the city, Vidura gave them some idea of impending danger and how they could come out of it.
+
+'The sons of Kunti reached the town of Varanavata and lived there with their mother. And, agreeably to the command of Dhritarashtra, those illustrious slayers of all enemies lived in the palace of lac, while in that town. And they lived in that place for one year, protecting themselves from Purochana very wakefully. And causing a subterranean passage to be constructed, acting according to the directions of Vidura, they set fire to that house of lac and burnt Purochana (their enemy and the spy of Duryodhana) to death. Those slayers of all enemies, anxious with fear, then fled with their mother. In the woods beside a fountain they saw a Rakshasa. But, alarmed at the risk they ran of exposure by such an act the Pandavas fled in the darkness, out of fear from the sons of Dhritarashtra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +615,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was here that Bhima gained Hidimva (the sister of the Rakshasa he slew) for a wife, and it was of her that Ghatotkacha was born.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददृशुर्दारुणं रक्षो हिडिम्बं वननिर्झरे।  
@@ -535,6 +647,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the Pandavas, of rigid vows, and conversant with the Vedas wended to a town of the name of Ekachakra and dwelt there in the guise of Brahmacharins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकचक्रां ततो गत्वा पाण्डवाः संशितव्रताः।  
@@ -561,6 +678,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those bulls among men dwelt in that town in the house of a Brahmana for some time, with temperance and abstinence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तत्र नियताः कालं कंचिदूषुर्नरर्षभाः।  
@@ -581,6 +703,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was here that Bhima of mighty arms came upon a hungry and mighty and man-eating Rakshasa of the name of Vaka. And Bhima, the son of Pandu, that tiger among men, slew him speedily with the strength of his arms and made the citizens safe and free from fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राससाद क्षुधितं पुरुषादं वृकोदरः।  
@@ -600,6 +727,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then they heard of Krishna (the princess of Panchala) having become disposed to select a husband from among the assembled princes. And, hearing of it, they went to Panchala, and there they obtained the maiden.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +759,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having obtained Draupadi (as their common wife) they then dwelt there for a year. And after they became known, those chastisers of all enemies went back to Hastinapura.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +809,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they were then told by king Dhritarashtra and the son of Santanu (Bhishma) as follows: 'In order, O dear ones, dissensions may not take place between you and your cousins, we have settled that Khandavaprastha should be your abode. Therefore, go ye, casting off all jealousy, to Khandavaprastha which contains many towns served by many broad roads, for dwelling there.' And accordingly the Pandavas went, with all their friends and followers, to Khandavaprastha taking with them many jewels and precious stones. And the sons of Pritha dwelt there for many years. And they brought, by force of arms, many a prince under their subjection. And thus, setting their hearts on virtue and firmly adhering to truth, unruffled by affluence, calm in deportment, and putting down numerous evils, the Pandavas gradually rose to power.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते उक्ता धृतराष्ट्रेण राज्ञा शान्तनवेन च।  
@@ -710,6 +852,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 शान्तनवेन भीष्मेण ॥३२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+१. वासाय खाण्डवप्रस्थ इत्यत्र खाण्डववनसमीपस्थत्वादिन्द्रप्रस्थं खाण्डवप्रस्थमित्युच्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -720,6 +867,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhima of great reputation subjugated the East, the heroic Arjuna, the North, Nakula, the West; Sahadeva that slayer of all hostile heroes, the South. And this having been done, their domination was spread over the whole world. And with the five Pandavas, each like unto the Sun, the Earth looked as if she had six Suns.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +909,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then, for some reason, Yudhishthira the just, gifted with great energy and prowess, sent his brother Arjuna who was capable of drawing the bow with the left hand, dearer unto him than life itself, into the woods. And Arjuna, that tiger among men, of firm soul, and gifted with every virtue, lived in the woods for eleven years and months.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -808,6 +965,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And during this period, on a certain occasion, Arjuna went to Krishna in Dwaravati. And Vibhatsu (Arjuna) there obtained for a wife the lotus-eyed and sweet-speeched younger sister of Vasudeva, Subhadra by name. And she became united, in gladness, with Arjuna, the son of Pandu, like Sachi with the great Indra, or Sri with Krishna himself. And then, O best of monarchs, Arjuna, the son of Kunti, with Vasudeva, gratified Agni; the carrier of the sacrificial butter, in the forest of Khandava (by burning the medicinal plants in that woods to cure Agni of his indigestion).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (तीर्थयात्रां च कृतवान् नागकन्यामवाप्य च।  
@@ -843,6 +1005,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And to Arjuna, assisted as he was by Kesava, the task did not at all appear heavy even as nothing is heavy to Vishnu with immense design and resources in the matter of destroying his enemies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतर्पयच्च कौन्तेयः खाण्डवे हव्यवाहनम् ॥ ४५ ॥  
@@ -868,6 +1035,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 नातीति । खाण्डवदाह इति शेषः ॥४६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+केशवेनाभवत्सह । व्यवसायद्वितीयेन इत्यत्र व्यवसायः कर्तव्यार्थनिश्चय एव द्वितीयः सहायो यस्य तेन केशवेन सह स्थितस्य पार्थस्य, विष्णोः तस्य कृष्णस्य शत्रुवधेषु कंसादिशत्रुवधेष्विव अतिभारो नाभूदिति योजना । ऽव्यवसायद्वितीयस्यऽ इति पाठे विष्णोरितिपदस्य विशेषणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -878,6 +1050,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Agni gave unto the son of Pritha the excellent bow Gandiva and a quiver that was inexhaustible, and a war-chariot bearing the figure of Garuda on its standard. And it was on this occasion that Arjuna relieved the great Asura (Maya) from fear (of being consumed in the fire). And Maya, in gratitude, built (for the Pandavas) a celestial palace decked with every sort of jewels and precious stones.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -954,6 +1131,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 
 अक्षैः पाशैर्द्यूतेनेत्यर्थः ॥५०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महाप्रस्थानिकान् कृत्वा इत्यत्र महच्च तत्प्रस्थानं च महाप्रस्थानं तत्सम्बन्धिनो व्यापाराः प्रदक्षिणहर्यर्चनशरीरविनिपातनाद्याः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -966,6 +1148,15 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the wicked Duryodhana, beholding that building, was tempted with the desire of possessing it. And deceiving Yudhishthira by means of the dice played through the hands of the son of Suvala, Duryodhana sent the Pandavas into the woods for twelve years and one additional year to be passed in concealment, thus making the period full thirteen.
+
+"And the fourteenth year, O monarch, when the Pandavas returned and claimed their property, they did not obtain it. And thereupon war was declared, and the Pandavas, after exterminating the whole race of Kshatriyas and slaying king Duryodhana, obtained back their devastated kingdom.
+
+"This is the history of the Pandavas who never acted under the influence of evil passions; and this the account, O first of victorious monarchs of the disunion that ended in the loss of their kingdom by the Kurus and the victory of the Pandavas.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1008,6 +1199,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 विहतभूयिष्ठं नष्टप्रायम् ॥५३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एवमेतत्पुरावृत्तम् इत्यत्र अक्लिष्टकर्मणां तेषां पाण्डवानां भेदः दुर्योधनादिभिः सह विरोधः,राज्यविनाशः दुर्द्यूतकरणेन राज्यनाशः, अन्ते जयश्चेत्यतत् पुरावृत्तं पूर्वं जातं चरित्रम् ।
 </details>
 </details>
 

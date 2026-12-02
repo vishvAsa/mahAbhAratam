@@ -39,6 +39,13 @@ title_full = "018 देवताओं और दैत्योंद्वा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'There is a mountain called Mandara adorned with cloud-like peaks. It is the best of mountains, and is covered all over with intertwining herbs. There countless birds pour forth their melodies, and beasts of prey roam about. The gods, the Apsaras and the Kinnaras visit the place. Upwards it rises eleven thousand yojanas, and descends downwards as much.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभ्रशिखराकारैर्गिरिशृङ्गैरलंकृतम् ।  
@@ -69,6 +76,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gods wanted to tear it up and use it as a churning rod but failing to do so same to Vishnu and Brahman who were sitting together, and said unto them, 'Devise some efficient scheme, consider, ye gods, how Mandara may be dislodged for our good.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +117,12 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 _उग्रश्रवाजी कहते हैं—_ भृगुनन्दन! देवताओंके ऐसा कहनेपर ब्रह्माजीसहित भगवान् विष्णुने कहा—‘तथास्तु (ऐसा ही हो)’। तदनन्तर जिनका स्वरूप मन, बुद्धि एवं प्रमाणोंकी पहुँचसे परे है, उन कमलनयन भगवान् विष्णुने नागराज अनन्तको मन्दराचल उखाड़नेके लिये आज्ञा दी॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अचोदयदमेयात्मा फणीन्द्रं पद्मलोचन इत्यत्र ऽईकारोब्जदले लक्ष्म्यां वाण्यां कमलकेसरेऽ इत्यभिधानात् फणिनां ईं ऐश्वर्यं द्रावयतीति व्युत्पत्त्या पुंव्यत्यासेन वा फणीन्द्रो गरुडः । तस्यैव न विद्यते हर्यावेशवशाद्द्वलस्यान्तो यस्येति व्युत्पत्त्या अनन्त इत्यपि नाम । मिलितैर्देवासुरैरनुद्धार्याद्गिर्युद्धहने शक्तिसूचनाय फणीन्द्र इति अनन्त इति चापूर्व नामैवोक्तम् । अन्यथा ऽगिरिमारोप्य गरुडे हस्तेनैकेन लीलयाऽ इति भागवतोक्तिविरोधात् । ननु ऽविवशा विजहुः पथिऽ इति भागवत एवोक्तेः मार्ग एव गरुडोपर्यारोपणं, न तूद्धरणकाल इति चेत्, सत्यम् । ऽसमुद्धर्तुमशक्ता वै सर्वे देवगणास्तदा । विष्णुमासीनमभ्येत्य ब्रह्माणं चेदमब्रुवन्ऽ इति भारत एव स्पष्टं देवानां गिर्युद्धरणाशक्तेरप्युक्तत्वात्, ऽएकत्र निर्णीतः शास्त्रार्थोऽपरत्रापिऽ इति न्यायेन अत्रापि हरिहस्तेनैवोद्धरणं गरुडोपर्यारोपणं च वक्तव्यम् । भूमौ पतितमात्रस्य गिरेरुद्धरणे हरिहस्तमपेक्षमाणो गरुडः एकादशसहस्रयोजनपर्यन्तं कीलतया गिरिसन्धौ खचितं पर्वतमुद्धर्तुं कथं न तमपेक्षते । अत एव ऽअनन्तो  
+भगवान् देवो यतो नारायणः स्थितः’ इति उपर्यनन्तपदेन भगवतोप्याहूतत्वात् अत्रापि ‘ततोऽनन्तः समुत्थाय’इति वचनात् अनन्ताख्यो भगवानपि अग्रतो गरुडमाज्ञाप्य स्वयमपि गरुडमारुह्य तत्रागतः । एतदर्थमप्यनन्तपदप्रयोग इति चानुसन्धेयम् । ‘ततस्ते मन्दरगिरिमोजसोत्पाट्य दुर्मदा’ इति भागवतोक्तेः का मतिरिति चेत्, सत्यम् । भारते उद्धरणाशक्तेः स्पष्टमुक्तत्वात् ‘ओजसोत्पाट्य’ इत्यत्रापि ओजसा भगवदोजसा इत्येव वक्तव्यत्वात् । अत एव ओजसेति सामान्यत एवोक्तं, न तु ‘स्वौजसा’इति । कथं तर्हि मध्येमार्ग गिरेर्निपतनमिति चेत्, गरुडोपरि स्पर्धया वयमेव (भारं) वहाम इति देवैरुक्ते मार्गेऽपि किञ्चित्कालमुद्वहनसम्भवात् । एतत्सर्वमनुसन्धाय ‘तदा त्वया नित्यबलत्वहेतुतो योऽनन्तनामा गरुडस्तदंसके । उत्पाट्य चैकेन करेण मन्दरो निधापितस्तं सह स त्वयाऽवहत्’ इति ‘पुनः परीक्षद्भिरथो गिरिः सुरैस्स्हासुरैरुन्नमितस्तदंसतः’ इति च प्राहुः पूर्वाचार्याः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,6 +132,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'O son of Bhrigu! Vishnu with Brahman assented to it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +162,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the lotus-eyed one (Vishnu) laid the hard task on the mighty Ananta, the prince of snakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +237,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 
 अकूपारे समुद्रसमीपे । द्वितीयान्तपाठे उपेत्येत्यध्याहारः । अधिष्ठानं गौरवात्तलं जिगमिषतो मन्दरस्याधारः ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऊचुश्च कूर्मराजानम् इत्यत्र ‘अकूपाराय महते नमो मन्दरधारिणे’ इति वचनात् कूर्मोऽप्यकूपारः । सङ्क्षेपरूपत्वात् समुद्रप्रार्थनाऽप्रसङ्गाच्च कालव्यत्यासेन च कूर्मप्रार्थनाख्यभाविकथायाश्च प्राक्कथनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -235,6 +268,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 कूर्मेण तु तथेत्युक्त्वा पृष्ठमस्य समर्पितम्।  
 तं शैलं तस्य पृष्ठस्थं यन्त्रेणेन्द्रो न्यपीडयत्॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वज्रेणेन्द्रो ह्यपीडयत् इत्यत्र अपीडयत् रज्जोरनुद्गमनाय सूक्ष्माग्रं ईषद्विस्तृतं चकार । योक्त्रं रज्जुम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -247,6 +285,13 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The powerful Ananta, directed thereto both by Brahman and Narayana, O Brahmana, tore up the mountain with the woods thereon and with the denizens of those woods. And the gods came to the shore of the Ocean with Ananta and addressed the Ocean, saying, 'O Ocean; we have come to churn thy waters for obtaining nectar.' And the Ocean replied, 'Be it so, as I shall not go without a share of it. I am able to bear the prodigious agitation of my waters set up by the mountain.' The gods then went to the king of tortoises and said to him, 'O Tortoise-king, thou wilt have to hold the mountain on thy back!' The Tortoise-king agreed, and Indra contrived to place the mountain on the former's back.
+
+"And the gods and the Asuras made of Mandara a churning staff and Vasuki the cord, and set about churning the deep for amrita. The Asuras held Vasuki by the hood and the gods held him by the tail. And Ananta, who was on the side of the gods, at intervals raised the snake's hood and suddenly lowered it. And in consequence of the stretch Vasuki received at the hands of the gods and the Asuras, black vapours with flames issued from his mouth. These, turned into clouds charged with lightning, poured showers that refreshed the tired gods. And flowers that also fell on all sides of the celestials from the trees on the whirling Mandara, refreshed them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +352,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अनन्त इति शेषो विष्णुपक्षीयः । वासुकेः शिर उत्क्षिप्योत्क्षिप्य भूमावाक्षिपंस्तन्मुखनिःसृतं विषं स्वयं सोढवानिति भावः ॥१५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनन्तो भगवान् देवो यतो नारायणः स्थित इत्यत्र यतो यत्र अनन्ताख्यो भगवान्नारायणः स्थितः तत्र पुच्छे ।
 </details>
 </details>
 
@@ -383,6 +433,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then, O Brahmana, out of the deep came a tremendous roar like unto the roar of the clouds at the Universal Dissolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभूवात्र महानादो महामेघरवोपमः ।  
@@ -428,6 +483,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Diverse aquatic animals being crushed by the great mountain gave up the ghost in the salt waters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वारुणानि च भूतानि विविधानि महीधरः।  
@@ -443,6 +503,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 
 वारुणानि वरुणलोकस्थानि आप्यांशप्रधानदेहानि ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विविधानि महीधरात् इत्यत्र महीधरात् भ्राम्यमाणमहीधरवेगा-न्निमित्तात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -452,6 +517,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many denizens of the lower regions and the world of Varuna were killed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +547,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Large trees with birds on the whirling Mandara were torn up by the roots and fell into the water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +593,13 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mutual friction of those trees also produced fires that blazed up frequently. The mountain thus looked like a mass of dark clouds charged with lightning. O Brahmana, the fire spread, and consumed the lions, elephants and other creatures that were on the mountain. Then Indra extinguished that fire by pouring down heavy showers.
+
+"After the churning, O Brahmana, had gone on for some time, gummy exudations of various trees and herbs vested with the properties of amrita mingled with the waters of the Ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमग्निममरश्रेष्ठः प्रदहन्तमितस्ततः ।  
@@ -558,6 +640,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the celestials attained to immortality by drinking of the water mixed with those gums and with the liquid extract of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषाममृतवीर्याणां रसानां पयसैव च।  
@@ -573,6 +660,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 
 तेषां द्रुमौषधीनां येऽमृतवीर्या रसास्तज्जेन पयसा क्षीरेण काञ्चनस्य स्वर्णमयस्य पर्वतस्य निस्रवात् दिव्यप्रभावानेकमणिभ्यो निःसृतात् जलाच्च सुरा अमृतत्वं जग्मुः ॥२७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+काञ्चनस्य च निस्स्रवात् इत्यत्र मन्दरस्य कनकाचलत्वात् जले पेषणभरेण जातात् काञ्चनस्य च निस्स्रवात् सुवर्णभस्मसेवनादिव अमृतत्वं गता इति सम्बन्धः । अनेन तृषापरिहाराय क्षणे क्षणे देवाः समुद्रपयः पिबन्ति । दैत्यास्तु ऽवासुकेर्मथ्यमानस्य निःसृतेन विषेण च । अभवन्मिश्रितं तोयम्ऽ इति वचनात् पयो न पिबन्ति । तेनामृतत्वं च देवानामेव न तेषामभूदिति सूचितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -582,6 +674,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By degrees, the milky water of the agitated deep turned into clarified butter by virtue of those gums and juices. But nectar did not appear even then.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +713,15 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods came before the boon-granting Brahman seated on his seat and said, 'Sire, we are spent up, we have no strength left to churn further. Nectar hath not yet arisen so that now we have no resource save Narayana.'
+
+"On hearing them, Brahman said to Narayana, 'O Lord, condescend to grant the gods strength to churn the deep afresh.'
+
+"Then Narayana agreeing to grant their various prayers, said, 'Ye wise ones, I grant you sufficient strength.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ब्रह्माणमासीनं देवा वरदमब्रुवन्।  
@@ -635,6 +741,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 श्रान्ताः स्म सुभृशं ब्रह्मन्नोद्भवत्यमृतं च तत्॥२९॥  
 ऋते नारायणं देवं सर्वेऽन्ये देवदानवाः।  
 चिरारब्धमिदं चापि सागरस्यापि मन्थनम्॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऋते नारायणं देवम् इत्यत्र देवं क्रीडादिगुणविशिष्टं नारायणं ऋते दैत्याः नागोत्तमः वयं सर्वे च श्रान्ताः स्म इति योजना । अनेन नारायणस्य निर्दुःखानन्दरूपता देवैः स्पष्टीकृता ।
 </details>
 </details>
 
@@ -671,6 +782,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go, put the mountain in position again and churn the water.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलं ददामि सर्वेषां कर्मैतद् ये समास्थिताः।  
@@ -680,6 +796,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _श्रीविष्णु बोले—_ जो लोग इस कार्यमें लगे हुए हैं, उन सबको मैं बल दे रहा हूँ। सब लोग पूरी शक्ति लगाकर मन्दराचलको घुमावें और इस सागरको क्षुब्ध कर दें॥३२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्षोभ्यतां कलशः सर्वैः इत्यत्र कलशः दधिकलशस्थानीयः क्षीरसमुद्रः ।
 </details>
 </details>
 
@@ -695,6 +816,11 @@ _श्रीविष्णु बोले—_ जो लोग इस का�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Re-established thus in strength, the gods recommenced churning. After a while, the mild Moon of a thousand rays emerged from the Ocean. Thereafter sprung forth Lakshmi dressed in white, then Soma, then the White Steed, and then the celestial gem Kaustubha which graces the breast of Narayana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +849,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Lakshmi, Soma and the Steed, fleet as the mind, all came before the gods on high.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शतसहस्रांशुर्मथ्यमानात्तु सागरात् ।  
@@ -738,6 +869,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 शतसहस्रं लक्षम् अनन्ता अंशवः आप्यायनीयौषधिभेदात् रश्मयो यस्य स शतसहस्रांशुः । शतसहस्रान्त इति पाठे अन्तशब्दोगम्यप्रदेशपरः ॥३४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समान इव सागरात् इत्यत्र चन्द्रस्य श्वेतिम्ना क्षीरसमुद्रसदृशत्वात् समान इवेत्युक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -747,6 +883,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then arose the divine Dhanwantari himself with the white vessel of nectar in his hand.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -800,6 +941,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing him, the Asuras set up a loud cry, saying, 'It be ours.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (पारिजातश्च तत्रैव सुरभिश्च महामुने।  
@@ -817,6 +963,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 श्रीः सुरा चैव सोमश्च तुरगश्च मनोजवः।  
 यतो देवास्ततो जग्मुरादित्यपथमाश्रिताः॥३७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यतो देवास्ततो जग्मुः इत्यत्र देवानां मन्दरस्योत्तरभागे स्थितत्वात् सूर्यस्योत्तरायणगतत्वाच्च आदित्यपथमाश्रिता देवाः यतः यस्मिन् पुच्छभागे स्थिताः तत्र उक्ताः ज्येष्ठासोमाद्याः सर्वे जग्मुरिति योजना । फणाभागस्य विषज्वालाभरितत्वादिति भावः ।
 </details>
 </details>
 
@@ -868,6 +1019,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And at length rose the great elephant, Airavata, of huge body and with two pair of white tusks. And him took Indra the wielder of the thunderbolt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतैर्दन्तैश्चतुर्भिस्तु महाकायस्ततः परम् ।  
@@ -899,6 +1055,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But with the churning still going on, the poison Kalakuta appeared at last. Engulfing the Earth it suddenly blazed up like a fire attended with fumes. And by the scent of the fearful Kalakuta, the three worlds were stupefied.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिनिर्मथनादेव कालकूटस्ततः परः ।  
@@ -924,6 +1085,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then Siva, being solicited by Brahman, swallowed that poison for the safety of the creation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -951,6 +1117,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The divine Maheswara held it in his throat, and it is said that from that time he is called Nilakantha (blue-throated).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दधार भगवान् कण्ठे मन्त्रमूर्तिर्महेश्वरः।  
@@ -976,6 +1147,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seeing all these wondrous things, the Asuras were filled with despair, and got themselves prepared for entering into hostilities with the gods for the possession of Lakshmi and Amrita.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1007,6 +1183,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon Narayana called his bewitching Maya (illusive power) to his aid, and assuming the form of an enticing female, coquetted with the Danavas. The Danavas and the Daityas charmed with her exquisite beauty and grace lost their reason and unanimously placed the Amrita in the hands of that fair damsel.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1058,6 +1239,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So ends the eighteenth section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

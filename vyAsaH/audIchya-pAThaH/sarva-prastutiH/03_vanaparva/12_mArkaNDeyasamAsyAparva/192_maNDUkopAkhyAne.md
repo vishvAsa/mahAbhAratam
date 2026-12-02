@@ -28,6 +28,11 @@ title_full = "192 इक्ष्वाकुवंशी परीक्षि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "It behoveth thee to narrate to me in full the greatness of the Brahmanas even as the mighty ascetic Markandeya had expounded it to the sons of Pandu."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूय एव ब्राह्मणमहाभाग्यं वत्कुमर्हसीत्यब्रवीत् पाण्डवेयो मार्कण्डेयम् ॥ १ ॥
@@ -57,6 +62,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'The eldest son of Pandu had asked Markandeya saying, 'It behoveth thee to expound to me the greatness of Brahmanas.' Markandeya answered him saying, 'Hear, O king, about the behaviour of Brahmanas in days of old.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाचष्ट मार्कण्डेयोऽपूर्वमिदं श्रूयतां ब्राह्मणानां चरितम् ॥ २ ॥
@@ -74,6 +84,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And Markandeya continued, 'There was a king, by name Parikshit in Ayodhya and belonging to the race of Ikshvaku. And once upon a time Parikshit went a-hunting. And as he was riding alone on a horse chasing deer, the animal led him to a great distance (from the habitations of men). And fatigued by the distance he had ridden and afflicted with hunger and thirst he beheld in that part of the country whither he had been led, a dark and dense forest, and the king, beholding that forest, entered it and seeing a delightful tank within the forest, both the rider and the horse bathed in it, and refreshed by the bath and placing before his horse some stalks and fibres of the lotus, the king sat by the side of the tank. And while he was lying by the side of the tank, he heard certain sweet strains of music, and hearing those strains, he reflected, 'I do not see here the foot-prints of men. Whose and whence then these strains?' And the king soon beheld a maiden of great beauty gathering flowers singing all the while, and the maiden soon came before the king, and the king thereupon asked her, 'Blessed one, who art thou and whose?' And she replied, 'I am a maiden.' And the king said, 'I ask thee to be mine.' And the maiden answered, 'Give me a pledge, for then only I can be thine, else not.' And the king then asked about the pledge and the girl answered.
+
+'Thou wilt never make me cast my eyes on water', and the king saying, 'So be it,' married her, and king Parikshit having married her sported (with her) in great joy, and sat with her in silence, and while the king was staying there, his troops reached the spot, and those troops beholding the monarch stood surrounding him, and cheered by the presence of troops, the king entered a handsome vehicle accompanied by his (newly) wedded wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having arrived at his capital he began to live with her in privacy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्वनि जातश्रमः क्षुत्तृष्णाभिभूतश्चैकस्मिन् देशे नीलं गहनं वनखण्डमपश्यत् ॥ ५ ॥
@@ -146,6 +168,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And persons that were even near enough to the king could not obtain any interview with him and the minister-in-chief enquired of those females that waited upon the king, asking, 'What do ye do here?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +216,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those women replied, 'We behold here a female of unrivalled beauty. And the king sporteth with her, having married her with a pledge that he would never show her water.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापश्यत् कन्यां परमरूपदर्शनीयां पुष्पाण्यवचिन्वन्तीं गायन्तीं च। अथ सा राज्ञः समीपे पर्यक्रामत्॥९॥
@@ -213,6 +245,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing those words, the minister-in-chief caused an artificial forest to be created, consisting of many trees with abundant flowers and fruits, and he caused to be excavated within that forest and towards one of its sides a large tank, placed in a secluded spot and full of water that was sweet as Amrita. The tank was well covered with a net of pearls.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामब्रवीद् राजा कस्यासि भद्रे का वा त्वमिति। सा प्रत्युवाच कन्याऽस्मीति तां राजोवाचार्थी त्वयाहमिति॥१०॥
@@ -231,6 +268,13 @@ _‘तब राजाने उससे पूछा—_ ‘कल्या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Approaching the king one day in private, he addressed the king saying, 'This is a fine forest without water.
+
+Sport thou here joyfully!' And the king at those words of his minister entered that forest with that adorable wife of his, and the king sported with her in that delightful forest, and afflicted with hunger and thirst and fatigued and spent, the king beheld a bower of Madhavi creepers and entering that bower with his dear one, the king beheld a tank full of water that was transparent and bright as nectar, and beholding that tank, the king sat on its bank with her and the king told his adorable wife, 'Cheerfully do thou plunge into this water!' And she, hearing those words plunged into the tank. But having plunged into the water she appeared not above the surface, and as the king searched, he failed to discover any trace of her. And the king ordered the waters of the tank to be baled out, and thereupon he beheld a frog sitting at the mouth of a hole, and the king was enraged at this and promulgated an order saying, 'Let frogs be slaughtered everywhere in my dominions! Whoever wishes to have an interview with me must come before me with a tribute of dead frogs.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोवाच कन्या समयेनाहं शक्या त्वया लब्धुं नान्यथेति राजा तां समयमपृच्छत्। कन्योवाच नोदकं मे दर्शयितव्यमिति॥११॥
@@ -248,6 +292,13 @@ _‘तब राजाने उससे पूछा—_ ‘कल्या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And accordingly when frogs began to be terribly slaughtered, the affrighted frogs represented all that had happened unto their king, and the king of the frogs assuming the garb of an ascetic came before the king Parikshit, and having approached the monarch, he said, 'O king, give not thyself up to wrath! Be inclined to grace. It behoveth thee not to slay the innocent frogs.' Here occurs a couple of Slokas.
+
+(They are these):--'O thou of unfading glory, slay not the frogs! Pacify thy wrath! The prosperity and ascetic merits of those that have their souls steeped in ignorance suffer diminution! Pledge thyself not to be angry with the frogs! What need hast thou to commit such sin! What purpose will be served by slaying the frogs!' Then king Parikshit whose soul was filled with woe on account of the death of her that was dear to him, answered the chief of the frogs who had spoken to him thus, 'I will not forgive the frogs. On the other hand, I will slay them. By these wicked wretches hath my dear one been swallowed up. The frogs, therefore, always deserve to be killed by me. It behoveth thee not, O learned one, to intercede on their behalf.' And hearing these words of Parikshit, the king of the frogs with his senses and mind much pained said, 'Be inclined to grace, O king!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +336,11 @@ _‘तब राजाने उससे पूछा—_ ‘कल्या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am the king of the frogs by name Ayu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा सेनोपविष्टं राजानं परिवार्यातिष्ठत्। पर्याश्वस्तश्च राजा तयैव सह शिबिकया प्रायादव-घोटितया स स्वं नगरमनुप्राप्य रहसि तया सहास्ते॥१४॥
@@ -308,6 +364,11 @@ _‘तब राजाने उससे पूछा—_ ‘कल्या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+She who was thy wife is my daughter of the name of Susobhana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राभ्याशस्थोऽपि कश्चिन्नापश्यदथ प्रधानामा-त्योऽभ्याशचरास्तस्य स्त्रियोऽपृच्छत् ॥ १५ ॥
@@ -330,6 +391,11 @@ _‘तब राजाने उससे पूछा—_ ‘कल्या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This, indeed, is an instance of her bad conduct.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +434,11 @@ _‘तब राजाने उससे पूछा—_ ‘कल्या�
 
 अपूर्वमिव पश्याम उदकं नात्र नीयत इत्यथामात्योऽनुदकं वनं कारयित्वोदारवृक्षं बहुपुष्पफलमूलं तस्य मध्ये मुक्ताजालमयीं पार्श्वे वापीं गूढां सुधासलिललिप्तां स रहस्युपगम्यराजानमब्रवीत्॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वापीमपि निस्स्राव्य इत्यत्र निस्स्राव्य उदकस्रवणं कारयित्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -376,6 +447,11 @@ _‘तब राजाने उससे पूछा—_ ‘कल्या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Before this, many kings were deceived by her.' The king thereupon said to him, 'I desire to have her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +475,11 @@ _‘तब राजाने उससे पूछा—_ ‘कल्या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let her be granted to me by thee!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -629,6 +710,11 @@ _अथ तां देवीं स राजाब्रवीत् सा�
 
 प्रतिजानीहि निश्चयं कुरु । प्राप्य प्रापय्य मृत्युं क्रोधं स्त्रीशोकजम् अलं कृत्वा मा कुरु ॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रतिजानीहि नैतान् इत्यत्र एतान् मण्डूकान् प्रतिहन्मीति न प्रतिजानीहि । प्राप्य तव प्रियामेव प्राप्य वृथा प्राणिसिंहाजनितं तव वधम् अलं कृत्वा भूषणं कृत्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - अधिकः पाठः (नील-कण्ठ-पाठः)</summary>
@@ -650,6 +736,11 @@ _अथ तां देवीं स राजाब्रवीत् सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king of the frogs thereupon bestowed his daughter upon Parikshit, and addressing her said, 'Wait upon and serve the king.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -686,6 +777,11 @@ _अथ तां देवीं स राजाब्रवीत् सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having spoken these words to his daughter, he also addressed her in wrath saying, 'Since thou hast deceived many Kings for this untruthful behaviour of thine, thy offspring will prove disrespectful to Brahmanas!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -738,6 +834,11 @@ _अथ तां देवीं स राजाब्रवीत् सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But having obtained her, the king became deeply enamoured of her in consequence of her companionable virtues, and feeling that he had, as it were, obtained the sovereignty of the three worlds, he bowed down to the king of the frogs and reverenced him in due form and then with utterance choked in joy and tears said, 'I have been favoured indeed!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -829,6 +930,13 @@ _स एवमुक्त्वा दुहितरं क्रुद्ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king of the frogs obtaining the leave of his daughter, returned to the place from which he had come and some time after the king begot three sons upon her and those sons were named Sala and Dala and Vala, and some time after, their father, installing the eldest of them of all on the throne and setting his heart on asceticism, retired into the forest. One day Sala while out a-hunting, beheld a deer and pursued it, on his car, and the prince said to his charioteer, 'Drive thou fast.' And the charioteer, thus addressed, replied unto the king, saying, 'Do not entertain such a purpose. This deer is incapable of being caught by thee.
+
+If indeed Vami horses had been yoked to thy car, then couldst thou have taken it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कस्यचित् कालस्य तस्यां कुमारास्त्रय-स्तस्य राज्ञः सम्बभूवुः शलो दलो बलश्चेति। तत-स्तेषां ज्येष्ठं शलं समये पिता राज्येऽभिषिच्य तपसि धृतात्मा वनं जगाम॥३८॥
@@ -848,6 +956,11 @@ _स एवमुक्त्वा दुहितरं क्रुद्ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereupon the king addressed his charioteer, saying, 'Tell me all about Vami horses, otherwise I will slay thee,' Thus addressed the charioteer became dreadfully alarmed and he was afraid of the king and also of Vamadeva's curse and told not the king anything and the king then lifting up his scimitar said to him, 'Tell me soon, else I will slay thee.' At last afraid of the king, the charioteer said, 'The Vami horses are those belonging to Vamadeva; they are fleet as the mind.' And unto his charioteer who had said so, the king said, 'Repair thou to the asylum of Vamadeva.' And reaching the asylum of Vamadeva the king said unto that Rishi, 'O holy one, a deer struck by me is flying away. It behoveth thee to make it capable of being seized by me by granting me thy pair of Vami horses.' The Rishi then answered him saying, 'I give thee my pair of Vami horses. But after accomplishing thy object, my Vami pair you should soon return.' The king then taking those steeds and obtaining the leave of the Rishi pursued the deer, having yoked the Vami pair unto his car, and after he had left the asylum he spoke unto his charioteer saying, 'These jewels of steeds the Brahmanas do not deserve to possess. These should not be returned to Vamadeva.' Having said this and seized the deer he returned to his capital and placed those steeds within the inner apartments of the palace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -876,6 +989,11 @@ _स एवमुक्त्वा दुहितरं क्रुद्ध�
 
 वाम्यौ वामदेवीयौ रथे युक्तौ अश्वौ अश्वतरौ । वामीप्रयुक्तेनेति वाक्यशेषात् ॥४१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+युक्तौ वाम्यौ स्याताम् इत्यत्र वामदेवऋषिसम्बन्धिनौ अश्वौ । मा क्रियतामनुबन्ध इत्यत्र अनुबन्धः निर्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -903,6 +1021,11 @@ _स एवमुक्त्वा दुहितरं क्रुद्ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Meanwhile the Rishi reflected, 'The prince is young. Having obtained an excellent pair of animals, he is sporting with it in joy without returning it to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् मृगो मे विद्धः पलायते सम्भावयितुमर्हसि वाम्यौ दातुमिति। तमब्रवीदृषिर्ददानि ते वाम्यौ कृतकार्येण भवता ममैव वाम्यौ निर्यात्यौ क्षिप्रमिति। स च तावश्वौ प्रतिगृह्यानुज्ञाप्य ऋषिं प्रायाद् वामीप्रयुक्तेन रथेन मृगं प्रतिगच्छंश्चाब्रवीत्‌ सूतमश्वरत्नाविमावयोग्यौ ब्राह्मणानां नैतौ प्रतिदेयौ वामदेवायेत्युक्त्वा मृगमवाप्य स्वनगरमेत्याश्वावन्तःपुरेऽस्थापयत्॥४३॥
@@ -920,6 +1043,11 @@ _स एवमुक्त्वा दुहितरं क्रुद्ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, what a pity it is!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -944,6 +1072,11 @@ _स एवमुक्त्वा दुहितरं क्रुद्ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And reflecting in this strain, the Rishi said unto a disciple of his, after the expiration of a month, 'Go, O Atreya, and say to the king that if he has done with the Vami steeds, he should return them unto thy preceptor.' And the disciple Atreya, thereupon, repairing to the king, spoke unto him as instructed, and the king replied saying, 'This pair of steeds deserves to be owned by kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1002,6 +1135,11 @@ _स एवमुक्त्वा दुहितरं क्रुद्ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmanas do not deserve to possess jewels of such value. What business have Brahmanas with horses? Return thou contentedly!' And Atreya, thus addressed by the king, returned and told his preceptor all that had happened, and hearing this sad intelligence, Vamadeva's heart was filled with wrath, and repairing in person to the king he asked him for his steeds, and the king refused to give the Rishi what the latter asked, and Vamadeva said, 'O lord of earth, give me thou my Vami horses. By them hast thou accomplished a task which was almost incapable of being accomplished by thee. By transgressing the practices of Brahmanas and Kshatriyas, subject not thyself, O king, to death by means of the terrible noose of Varuna.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयच्छ वाम्यौ मम पार्थिव त्वं  
@@ -1019,6 +1157,11 @@ _तब वामदेवने कहा—_ राजन्! मेरे व
 
 अन्तरे भेदे ॥४८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ब्रह्मक्षत्रस्यान्तरे वर्तमानः इत्यत्र ब्रह्मक्षत्रस्येति द्वन्द्वैकवद्भावः । ब्रह्मक्षत्रयोः अन्तरे भेदं विरोध इति यावत् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1035,6 +1178,11 @@ _तब वामदेवने कहा—_ राजन्! मेरे व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hearing this, the king answered, 'O Vamadeva, this couple of excellent well-trained, and docile bulls are fit animals for Brahmanas. O great Rishi, (take them and) go with them wherever thou likest. Indeed, the very Vedas carry persons like thee.' Then Vamadeva said, 'O king, the Vedas do, indeed, carry persons like us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1055,6 +1203,11 @@ _राजा बोले—_ वामदेवजी! ये दो अच्
 अनड्वाहौ सुव्रतौ साधु दान्तावेतद्विप्राणां वाहनं वामदेव।  
 ताभ्यां याहि त्वं यत्र कामो महर्षे छन्दांसि वै त्वादृशं संवहन्ति॥४९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+छन्दांसि वै त्वादृशं संवहन्ति इतस्ततः प्रापयन्ति । दैवबलांदेव भवतां सञ्चारः ; न तु यानबलादिति भावः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1071,6 +1224,11 @@ _राजा बोले—_ वामदेवजी! ये दो अच्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But that is in the world hereafter. In this world, however, O king, animals like these carry me and persons like me as also all others.' At this the king answered, 'Let four assess carry thee, or four mules of the best kind, or even four steeds endued with the speed of the wind. Go thou with these.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1100,6 +1258,11 @@ _वामदेवने कहा—_ राजन्! इसमें सं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This pair of Vami horses, however, deserves to be owned by Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1137,6 +1300,11 @@ _राजाने कहा—_ ब्रह्मन्! तब चार ग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know thou, therefore, that these are not thine.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घोरं व्रतं ब्राह्मणस्यैतदाहु-  
@@ -1172,6 +1340,11 @@ _वामदेव बोले—_ राजन्! तुम ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this, Vamadeva said, 'O king, terrible vows have been ordained for the Brahmanas. If I have lived in their observance, let four fierce and mighty Rakshasas of terrible mien and iron bodies, commanded by me, pursue thee with desire of slaying, and carry thee on their sharp lances, having cut up thy body into four parts.' Hearing this, the king said, 'Let those, O Vamadeva, that know thee as a Brahmana that in thought, word, and deed, is desirous of taking life, at my command, armed with bright lances and swords prostrate thee with thy disciples before me.' Then Vamadeva answered, 'O king, having obtained these my Vami steeds, thou hadst said, 'I will return them.' Therefore, give me back my Vami steeds, so thou mayst be able to protect thy life.' Hearing this, the king said, 'Pursuit of deer hath not been ordained for the Brahmanas. I do punish thee, however, for thy untruthfulness. From this day, too, obeying all thy commands I will, O Brahmana, attain to regions of bliss.' Vamadeva then said, 'A Brahmana cannot be punished in thought, word or deed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1301,6 +1474,11 @@ _वामदेवने कहा—_ राजन्! मन, वाणी �
 
 एतत् प्रत्याचष्टे नेति । अनुयोगः शासनम् । अदण्ड्या ब्राह्मणा इत्यर्थः । ब्रह्म ब्राह्मणजातिं यो ब्राह्मणसेवी स जीवत्यन्यो नश्यतीत्यर्थः । वरद्वयमपि निरर्थकमिति भावः ॥५६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यस्त्वेतद्ब्रह्म इत्यत्र ब्रह्म ब्राह्मणकुलं तपसा अत्येति सर्वेभ्योऽप्यतिशयितं वर्तते । एवं विद्वानिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1317,6 +1495,13 @@ _वामदेवने कहा—_ राजन्! मन, वाणी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That learned person who by ascetic austerities succeedeth in knowing a Brahmana to be so, faileth not to attain to prominence in this world.'
+
+"Markandeya continued, 'After Vamadeva had said this, there arose, O king, (four) Rakshasas of terrible mien, and as they, with lances in their hands, approached the king for slaying him, the latter cried aloud, saying, 'If, O Brahmana, all the descendants of Ikshvaku's race, if (my brother) Dala, if all these Vaisyas acknowledge my sway, then I will not yield up the Vami steeds to Vamadeva, for these men can never be virtuous.' And while he was uttering those words, those Rakshasas slew him, and the lord of earth was soon prostrated on the ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1342,6 +1527,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Ikshvakus, learning that their king had been slain, installed Dala on the throne, and the Brahmana Vamadeva thereupon going to the kingdom (of the Ikshvakus), addressed the new monarch, saying, 'O king, it hath been declared in all the sacred books that persons should give away unto Brahmanas. If thou fearest sin, O king, give me now the Vami steeds without delay.' And hearing these words of Vamadeva, the king in anger spoke unto his charioteer, saying, 'Bring me an arrow from those I have kept, which is handsome to behold and tempered with poison, so that pierced by it Vamadeva may lie prostrate in pain, torn by the dogs.' Hearing this, Vamadeva answered, 'I know, O king, that thou hast a son of ten years of age, called Senajita, begotten upon thy queen. Urged by my word, slay thou that dear boy of thine without delay by means of thy frightful arrows!'
+
+"Markandeya continued, 'At these words of Vamadeva, O king, that arrow of fierce energy, shot by the monarch, slew the prince in the inner apartments, and hearing this, Dala said there and then, 'Ye people of Ikshvaku's race, I will do ye good.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इक्ष्वाकवो यदि वा मां त्यजेयु-  
@@ -1365,6 +1557,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 दलः कनिष्ठो भ्राता । विधेया आज्ञाकारिणः ॥५८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऐक्ष्वाकवो यदि ब्रह्मन् इत्यत्र हे ब्रह्मन् ते त्वया दलः अनुजः ऐक्ष्वाकवः इक्ष्वाकुराज्याधिपतिः विधेयः कार्यः । अन्ये विशोऽपि ऐक्ष्वाकवाः विधेयाः । ॥ इति एकनवत्यधिकशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1376,6 +1573,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall slay this Brahmana today, grinding him with force. Bring me another arrow of fierce energy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1405,6 +1607,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye lords of earth, behold my prowess now.' And at these words of Dala, Vamadeva said, 'This arrow of terrible mien and tempered with poison, that thou aimest at me, thou shall not, O ruler of men, be able to aim nor even to shoot.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1553,6 +1760,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thereupon the king said, 'Ye men of Ikshvaku's race, behold me incapable of shooting the arrow that hath been taken up by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इक्ष्वाकवो हन्त चरामि वः प्रियं  
@@ -1582,6 +1794,11 @@ _राजाने कहा—_ इक्ष्वाकुवंशी क्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I fail to compass the death of this Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वमेनं सायकं घोररूपं  
@@ -1610,6 +1827,11 @@ _वामदेवजीने कहा—_ नरेश्वर! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let Vamadeva who is blessed with a long life live.' Then Vamadeva said, 'Touching thy queen with this arrow, thou mayst purge thyself of the sin (of attempting to take the life of a Brahmana).' And king Dala did as he was directed and the queen then addressed the Muni, and said, 'O Vamadeva, let me be able to duly instruct this wretched husband of mine from day to day, imparting unto him words of happy import; and let me always wait upon and serve the Brahmanas, and by this acquire, O Brahmana, the sacred regions hereafter.' And hearing these words of the queen, Vamadeva said, 'O thou of beautiful eyes, thou hast saved this royal race. Beg thou an incomparable boon. I will grant thee whatever thou mayst ask. And, O thou faultless one, rule thou, O princess, these thy kinsmen and this great kingdom of the Ikshvakus!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1679,6 +1901,11 @@ _वामदेवजीने कहा—_ राजन्! तुम इस 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing these words of Vamadeva the princess said, 'This, O holy one, is the boon I seek, viz., that my husband may now be freed from his sin, and that thou mayst be employed in thinking of the weal of his son and kinsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा युक्ता वामदेवाहमेनं  
@@ -1742,6 +1969,11 @@ _वामदेवने कहा—_ शुभ दृष्टिवाली
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This is the boon that I ask, O thou foremost of Brahmanas!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरं वृणे भगवंस्त्वेवमेष  
@@ -1770,6 +2002,11 @@ _राजकुमारी बोली—_ भगवन्! मैं यह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Hearing these words of the queen, that Muni, O thou foremost of the Kuru race, said, 'So be it.' And thereupon king Dala became highly glad and gave unto the Muni his Vami steeds, having bowed down unto him with reverence!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

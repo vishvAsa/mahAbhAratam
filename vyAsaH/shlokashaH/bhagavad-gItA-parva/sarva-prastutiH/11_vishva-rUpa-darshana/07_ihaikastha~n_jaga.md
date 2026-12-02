@@ -40,6 +40,11 @@ title = "07 इहैकस्थञ् जगत्कृत्स्नम्"
 
 11.7 'Here', in this one body of Mine, and even there, gathered together in a single spot, behold the universe with all mobile and immobile entities. Whatever else you desire to see (i.e., Arjuna's chances of victory), behold that also in one part of this single body.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Behold now all the Kosmos moving and non-moving nestling here, Guḍākeṣa! in a corner of My body; and whichever else thou mayst wish to see.
+</details>
 </details>
 
 </div>
@@ -105,9 +110,26 @@ icchasi, you would like; drastum, to see them.
 द्रष्टुमिच्छसि तदपि संदेहोच्छेदाय पश्य।
 </details>
 
+
 <details><summary>रामरायः - ७</summary>
 
 इहेति। अद्य सचराचरं सर्वं जगद् इह अस्मद्देहे एकस्थम् एकदेशस्थं पश्य। एकस्थं जगत् पश्येति वा। हे गुडाकेश ! यच्चान्यद् द्रष्टुमिच्छसि तत् सर्वमपि मम देहे पश्य॥७॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Now behold here in My body, O Guḍâkesa, the whole world established in one,—including the moving and the unmoving—and whatever else thou desirest to see.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इहेति । गुडा वर्तुलत्वप्रधाना आसमन्तात्केशा यस्य स गुडाकेशः हे गुडाकेश, सचराचरं स्थावरजङ्गमोपेतं सर्वमेकत्रैव तिष्ठतीत्येकस्थं कृत्स्नं जगदिहास्मिन् मम देहे विश्वात्मके अद्य पश्य । यच्चान्यत्परेषां पराजयं नाशनं वा द्रष्टुमिच्छसि तदपि मय्येव पश्येत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इहेति । हे गुडाकेश ! मम देहे इहैकस्मिन्नेव प्रदेशे तिष्ठतीत्येकस्थं चराचरेण सहितत्वात्सचराचरं कृत्स्नमिदं जगदद्येदानीमेव पश्य ‘यद्वा जयेम यदि वा नो जयेयुः’ इत्यादि यच्चान्यद् द्रष्टुमिच्छसि तदपि पश्येत्यर्थः ।  
+‘मन्यसे यदि तच्छक्यम्’ इति यत्तूक्तं तत्र मद्रूपस्य प्राकृतचक्षुषा द्रष्टुमशक्यत्वात् तद्दर्शनक्षमं दिव्यं चक्षुस्ते ददामीत्याह—
 </details>
 </details>
 
@@ -125,6 +147,11 @@ icchasi, you would like; drastum, to see them.
 
 ॥11.7॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Here, in My body, behold to-day all the world with the moving and unmoving standing together in one place, O Gudakesa; and (behold) what else thou desirest to see.
+</details>
 </details>
 
 </div>
@@ -140,6 +167,32 @@ icchasi, you would like; drastum, to see them.
 <details><summary>शङ्करनारायणः</summary>
 
 11.7 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इहैकस्थं जगत् कृत्स्नं पश्याद्य सचराचरम् ।  
+मम देहे गुडाकेश यच्चान्यद् द्रष्टुमिच्छसि ॥ ७ ॥
+
+हे पार्थ मम एकस्यैव परमार्थसतः परमात्मनः  
+स्वैश्वर्यातिशयात् स्वशक्तित्वेन संबद्धानि असंख्यातानि रूपाणि  
+आकृतिविशेषात्मकानि पश्य अवलोकय । कीदृशानि । नानाविधानि  
+विचित्राणि, अत एव नानावर्णाकृतीनि विविधावभाससंस्थानानि, तथा  
+दिव्यानि अमानुषीयाणि, इति सामान्येन उपक्रम्य विशिष्टानि  
+उद्देष्टुमाह आदित्यान् द्वादशसंख्यान् देवविशेषान् । तथा वसून्  
+अष्टसंख्यान् रुद्रान् च एकादशसंख्यान् अश्विनौ दस्रौ मरुतश्च  
+एकान्नपञ्चाशतं देवविशेषान् पश्य इति प्राधान्यात् देवतारूपाणि  
+उद्देशमात्रेण उक्त्वा, संक्षेपत आह एतानि तावत् त्वया  
+सुरलोकनिवासिना सता दृष्टानि, यान्यपि बहूनि अपरिमेयाणि  
+अदृष्टपूर्वाणि न कदाचिदालोकितानि आश्चर्याणि अद्भुतानि, तान्यपि  
+सर्वाणि पश्य किं बहुना इह मम संबन्धिनि देहे एकस्मिन्नेव रूपे  
+एकत्र स्थितं कृत्स्नं अखिलं चराचररूपत्वात् संक्षेपेण  
+द्विप्रकारं, यदन्यत् किञ्चित्
+
+प्. २४४) यथाभिलषितं द्रष्टुमभिवाञ्छसि, तदपि एकस्थमेव पश्य  
+इत्येकस्यैव परमार्थसतः परमकारणस्य  
+स्वमायाशक्त्यवभासितानन्तान्योन्यभिन्नभावात्मकत्वमिदमत्यद्-  
+भुतं पश्येति अत्र तात्पर्यमिति ॥ ७ ॥
 </details>
 </details>
 
@@ -221,6 +274,16 @@ movable and immovable, and anything else that thou wouldst see!
 whole; पश्य behold; अद्य now; सचराचरम् with the moving and the unmoving;
 मम My; देहे in body; गुडाकेश O Gudakesa; यत् whatever; च and; अन्यत्
 other; द्रष्टुम् to see; इच्छसि (thou) desirest.Commentary Anyat Other whatever else. Your success or defeat in the war; about which you,have entertained a doubt. (Cf.II.6)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+See this day the entire universe with movable and immovable objects united here in this My body, O Guḍākesha (Arjuna), and anything else that you like to see.
+</details>
+
+<details><summary>Telang</summary>
+
+Within my body, O Gudâkesa! see to-day the whole universe, including (everything) movable and immovable, (all) in one, and whatever else you wish to see.
 </details>
 </details>
 

@@ -33,6 +33,11 @@ title_full = "044 अर्जुनको अस्त्र और संग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "The gods and the Gandharvas then, understanding the wishes of India, procured an excellent Arghya and reverenced the son of Pritha in a hurry.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवाः सगन्धर्वाः समादायार्घ्यमुत्तमम्।  
@@ -58,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And giving water to wash both his feet and face, they caused the prince to enter the palace of Indra. And thus worshipped, Jishnu continued to live in the abode of his father.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाद्यमाचमनीयं च प्रतिग्राह्य नृपात्मजम्।  
@@ -78,6 +88,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son of Pandu continued all the while to acquire celestial weapons, together with the means of withdrawing them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्पूजितो जिष्णुरुवास भवने पितुः।  
@@ -97,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he received from the hands of Sakra his favourite weapon of irresistible force, viz., the thunder-bolt and those other weapons also, of tremendous roar, viz., the lightnings of heaven, whose flashes are inferable from the appearance of clouds and (the dancing of) peacocks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +143,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son of Pandu, after he had obtained those weapons, recollected his brothers. And at the command of Indra, however, he lived for full five years in heaven, surrounded by every comfort and luxury.
+
+"After some time, when Arjuna had obtained all the weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीतास्त्रस्तु कौन्तेयो भ्रातॄन् सस्मार पाण्डवः।  
@@ -148,6 +175,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indra addressed him in due time, saying, 'O son of Kunti, learn thou music and dancing from Chitrasena.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शक्रोऽब्रवीत् पार्थं कृतास्त्रं काल आगते।  
@@ -167,6 +199,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Learn the instrumental music that is current among the celestials and which existeth not in the world of men, for, O son of Kunti, it will be to thy benefit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Purandara gave Chitrasena as a friend unto Arjuna. And the son of Pritha lived happily in peace with Chitrasena. And Chitrasena instructed Arjuna all the while in music; vocal and instrumental and in dancing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +283,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the active Arjuna obtained no peace of mind, remembering the unfair play at dice of Sakuni, the son of Suvala, and thinking with rage of Dussasana and his death. When however, his friendship with Chitrasena had ripened fully, he at times learned the unrivalled dance and music practised among the Gandharvas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनवधामर्षी शकुनेः सौबलस्य च।  
@@ -263,6 +310,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at last having learnt various kinds of dance and diverse species of music, both vocal and instrumental, that slayer of hostile heroes obtained no peace of mind remembering his brothers and mother Kunti."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

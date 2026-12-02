@@ -55,6 +55,11 @@ title = "11 देवान्भावयतानेन ते"
 'For I am the only enjoyer and the only Lord of Sacrifices' (9.24).
 Worshipped by sacrifices, may these gods, who have Me as their Self, nourish you with food, drink etc., which are reired also for their worship. Thus, supporting each other, may you attain the highest good called Moksa (release).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'By this (yajña), serve the devas;footnote{The lower Gods, the agents of God, with several functions allotted to them in creation. 'Bhajanti ye yathā devān devā api tathaiva tān'. Cp. Tait: Up°: Nārāyaṇam, 50th Anuvāka:—'yajña iti yajñena devāḥ &c.'} let the devasfootnote{The lower Gods, the agents of God, with several functions allotted to them in creation. 'Bhajanti ye yathā devān devā api tathaiva tān'. Cp. Tait: Up°: Nārāyaṇam, 50th Anuvāka:—'yajña iti yajñena devāḥ &c.'} serve you. Reciprocating services (thus), you will attain the highest good.'
+</details>
 </details>
 
 </div>
@@ -121,9 +126,27 @@ enjoyment.\] Moreover,
 प्राप्स्यन्ति यूयं च स्वर्गाख्यं परं श्रेयः प्राप्स्यथेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 देवानिति। कथमिति। यज्ञस्य कथमिष्टकामधुक्त्वमित्यत आहेत्यर्थः। न च देवानां कथं यज्ञेन वृद्धिरिति वाच्यम् ; देवानाममृताशित्वाद् ‘अमृतं वै घृत’मिति घृतस्यामृतत्वाद् यज्ञे च देवेभ्योऽग्नौ घृतस्य दीयमानत्वाच्चेति। वृष्ट्यादीत्यादिपदात् पशुपुत्रादिग्रहणम्। आप्याययन्तु वर्धयन्तु आनन्दयन्त्विति वा। परं हि श्रेयो मोक्षम्। ननु कथं कर्मणा मोक्षः? अत आह— विज्ञानप्राप्तिक्रमेणेति। चित्तशुद्धिद्वारेति भावः। यज्ञादिकर्मणां देवभावनमवान्तरफलम्। प्रधानफलं तु चित्तशुद्धिज्ञानप्राप्तिद्वारा निःश्रेयसमिति तत्त्वम्। एवं निष्कामानां गतिं प्रदर्श्य सकामानां गतिं प्रदर्शयति— स्वर्गं वेति। परं श्रेय इत्यस्य स्वर्गमिति वाऽर्थ इत्यर्थः। अवाप्स्यथ प्राप्स्यथ ॥११॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+With this do ye nourish the Gods, and the Gods shall nourish you; thus nourishing one another, ye shall attain the supreme good.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+देवानिति । अनेन यज्ञेन श्रौतेन स्मार्तेन च यूयं देवानिन्द्रादीन्भावयत संभावयत । चरुपुरोडाशादिभिः संतुष्टान्कुरुतेत्यर्थः । अनेन संभावितास्तुष्टाः सन्तस्ते देवा इन्द्रादयो वः युष्मान्भावयन्तु इष्टार्थप्रदानेन संभावयन्तु । एवं परस्परं भावयन्तः सन्तो यूयं देवानां प्रसादेन निःशेषविनष्टप्रतिबन्धा भूत्वा सत्त्वशुद्ध्या सम्यग्ज्ञानं प्राप्य परं निरतिशयानन्दलक्षणं श्रेयो विदेहकैवल्यमवाप्स्यथ । यद्यप्यत्र ऽपरस्परं भावयन्तः श्रेयः परमवाप्स्यथऽ इत्युभयेषां परश्रेयःप्राप्तिविधिः प्रतीयते तथापि विचार्यमाणे प्रजानामेव धर्मोपदेशविषयत्वेनोक्तधर्मानुष्ठानलभ्यपरमश्रेयःप्राप्तिविधिर्नतु तदनुग्राहकाणां देवानाम् । तेषामुपदेशाविषयत्वात्स्वयं प्रभांतविज्ञानत्वाजीवन्मुक्तत्वाच्च न श्रेयोविधिरुपयुज्यते । ततः संभावनायामेव परस्परपदस्य संबन्धो नतु परमश्रेयःप्राप्तिविधाविति ज्ञेयम् ।  
+यज्ञैः संभाविता देवा मुमुक्षूणां न केवलमामुष्मिकमेव सुखं प्रयच्छन्ति किंतु ऐहिकसंपत्सुखमपि । अतस्तेषां प्रीतये यज्ञाद्यवश्यं कर्तव्यमन्यथा प्रत्यवायी भवतीति सूचयितुमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+देवानिति । हे प्रजाः ! यूयं चरुपुरोडाशादिहविर्भागप्रदानलक्षणेनानेन यज्ञेन सकामा निष्कामा वा सन्तो देवानिन्द्रादीन् तदन्तर्यामिणं वा भावयत अभिवृद्धिं भजनं वा कुरुतेत्यर्थः । अस्माभिर्भाविता देवाः किं कुर्वन्त्विति तत्राह—भावयन्तु व इति । ये युष्माभिर्भाविताः ते देवाः तदन्तर्यामी वा सकामान् निष्कामान्वा युष्मान् वृष्ट्यादिना चित्तशुद्धया वा भावयन्तु तोषयन्त्वित्यर्थः । मिथो भावनेन किं स्यादिति तत्राह— श्रेय इति । यूयं देवाश्चैवमुक्तप्रकारेण परस्परं भावयन्तः सन्तः श्रेयः इहामुत्र च स्रक्चन्दनादिस्वर्गादिभोगरूपं तद्वैराग्यतो निष्कामकर्मानुष्ठानजनितचित्तशुद्धिगम्यं ब्रह्मज्ञानं वा क्रमेण अवाप्स्यथ ।  
+कथं पुनरस्माभिर्भाविता देवाः पुनरस्मान् भावयन्तीति तत्राह—
 </details>
 </details>
 
@@ -143,6 +166,11 @@ enjoyment.\] Moreover,
 **अत्रे**ति। वर्णाश्रमोचितस्य कर्मणः सर्वथा कर्तव्यत्वे स्तुतिर्निन्दा
 परकृतिः पुराकल्पोऽर्थवादः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+“By this (means) do ye propitiate the gods; may those gods propitiate you; thus propitiating one another, ye shall reap the highest good.”
+</details>
 </details>
 
 </div>
@@ -158,6 +186,12 @@ enjoyment.\] Moreover,
 <details><summary>शङ्करनारायणः</summary>
 
 3.11 Devan etc. Devas : Those that have a tendency of playing i.e., the deities who preside over the organs and who dwell in the senses (or who are nothing but the sensitive faculty of the senses) and who are well-known in the Rahasyasastra. 'You must gratify these deities by this action i.e., feed them compability with sense-objects. Then, being satisfied, let these deities gratify (cause) you to have emancipation suitable exclusively to the intrinsic nature of the Self. For, \[then alone you attain\] a capacity to remain in your own Self. Thus when the mutual gratification - you gratifying the \[deities of the\] senses, and they letting \[you\] be absorbed in the Self - in the uninterruped series of periods of being extrovert and of meditation, you shall soon undoubtedly attain the highest good i.e., the Supreme that is marked with the total disappearance of \[all\] mutual differences.' This path of the said nature is to be followed not merely for emancipation, but also for gaining all super - human powers (or success siddhi). This \[the Lord\] says -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+देवान्भावयतानेन ते देवा भावयन्तु वः ।  
+परस्परं भावयन्तः श्रेयः परमवाप्स्यथ ॥ ११ ॥
 </details>
 </details>
 
@@ -238,6 +272,16 @@ thus nourishing one another, ye shall attain to the highest good.
 3.11 देवान् the gods; भावयत nourish (ye); अनेन with this; ते those;
 देवाः gods; भावयन्तु may nourish; वः you; परस्परम् one another; भावयन्तः
 nourishing; श्रेयः good; परम् the highest; अवाप्स्यथ shall attain.Commentary Deva literally means the shining one. By this sacrifice you nourish the gods such as Indra. The gods shall nourish you with rain; etc. the highest good is the attainment of the knowledge of the Self which frees one from the round of births and deaths. The highest good may mean the attainment of heaven also. The fruit depends upon the motive of the aspirant.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+“By this entertain the gods and let the gods entertain you; entertaining each other you will both attain supreme good.
+</details>
+
+<details><summary>Telang</summary>
+
+Please the gods with this, and may those gods please you. Pleasing each other, you will attain the highest good.
 </details>
 </details>
 

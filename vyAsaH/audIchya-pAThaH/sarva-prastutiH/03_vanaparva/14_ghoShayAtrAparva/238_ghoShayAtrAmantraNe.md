@@ -29,6 +29,11 @@ title_full = "238 दुर्योधनके द्वारा कर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Having heard these words of Karna, king Duryodhana became highly pleased.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णस्य वचनं श्रुत्वा राजा दुर्योधनस्ततः।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Soon after, however, the prince became melancholy and addressing the speaker said, 'What thou tellest me, O Karna, is always before my mind. I shall not, however, obtain permission to repair to the place where the Pandavas are residing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रवीषि यदिदं कर्ण सर्वं मनसि मे स्थितम्।  
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘कर्ण! तुम जो कुछ कह रहे हो, वह सब मेरे मनमें भी है। परंतु जहाँ पाण्डव रहते हैं, वहाँ जानेके लिये मैं पिताजीकी आज्ञा नहीं पा सकूँगा॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न त्वभ्यनुज्ञाम् इत्यत्र अभ्यनुज्ञां पितुराज्ञाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -73,6 +88,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Dhritarashtra is always grieving for those heroes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the king regarded the sons of Pandu to have become more powerful than before in consequence of their ascetic austerities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवाप्यनुबुध्येत नृपोऽस्माकं चिकीर्षितम् ।  
@@ -109,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 आयतिमुत्तरकालम् ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एतामप्यायतिम् इत्यत्र एतामायतिम् अभिवृद्धिं रक्षन्नपि कलहे सति विद्यमानाऽपि सम्पद्गमिष्यतीति भीत्येत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -118,6 +148,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Or, if the king understands our motives, he will never, having regard to the future, grant us permission, for, O thou of great effulgence, we can have no other business in the woods of Dwaitavana than the destruction of the Pandavas in exile!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +174,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou knowest the words that Kshatri spoke to me to thyself, and to the son of Suvala, at the time of the match at dice!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानासि हि यथा क्षत्ता द्यूतकाल उपस्थिते।  
@@ -158,6 +198,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reflecting upon all those words as also upon all those lamentations (that he and others indulged in), I cannot make up my mind as to whether I should or should not go!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +229,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall certainly be highly pleased if I cast my eyes on Bhima and Phalguna passing their days in pain with Krishna in the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममापि हि महान् हर्षो यदहं भीमफाल्गुनौ।  
@@ -204,6 +254,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The joy that I may feel in obtaining the sovereignty of the entire earth is nothing to that which will be mine upon beholding the sons of Pandu attired in barks of trees and deer-skins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तथा ह्याप्नुयां प्रीतिमवाप्य वसुधामिमाम्।  
@@ -223,6 +278,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What joy can be greater, O Karna, that will be mine upon beholding the daughter of Drupada dressed in red rags in the woods?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +329,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If king Yudhishthira and Bhima, the sons of Pandu, behold me graced with great affluence, then only shall I have attained the great end of my life! I do not, however, see the means by which I may repair to those woods, by which, in fact, I may obtain the king's permission to go thither!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपायं न तु पश्यामि येन गच्छेम तद् वनम्।  
@@ -289,6 +354,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Contrive thou, therefore, some skilful plan, with Suvala's son and Dussasana, by which we may go to those woods!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सौबलेन सहितस्तथा दुःशासनेन च।  
@@ -308,6 +378,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I also, making up my mind today as to whether I should go or not, approach the presence of the king tomorrow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +408,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when I shall be sitting with Bhishma--that best of the Kurus--thou wilt, with Sakuni propose the pretext which thou mayst have contrived. Hearing then the words of Bhishma and of the king on the subject of our journey, I will settle everything beseeching our grandfather.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +460,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Saying; 'So be it,' they then all went away to their respective quarters. And as soon as the night had passed away, Karna came to the king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा तु ते सर्वे जग्मुरावसथान् प्रति।  
@@ -400,6 +485,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And coming to him, Karna smilingly spoke unto Duryodhana, saying, 'A plan hath been contrived by me. Listen to it, O lord of men!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनं कर्णः प्रहसन्निदमब्रवीत्।  
@@ -419,6 +509,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Our herds are now waiting in the woods of Dwaitavana in expectation of thee! Without doubt, we may all go there under the pretext of supervising our cattle stations, for, O monarch, it is proper that kings should frequently repair to their cattle stations.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +540,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If this be the motive put forth, thy father, O prince, will certainly grant thee permission!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उचितं हि सदा गन्तुं घोषयात्रां विशाम्पते।  
@@ -464,6 +564,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And while Duryodhana and Karna were thus conversing laughingly, Sakuni addressed them and said, 'This plan, free from difficulties, was what I also saw for going thither!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +596,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king will certainly grant us permission, or even send us thither of his own accord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपायोऽयं मया दृष्टो गमनाय निरामयः।  
@@ -516,6 +626,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Our herds are now all waiting in the woods of Dwaitavana expecting thee. Without doubt, we may all go there under the pretext of supervising our cattle stations!'
+
+"They then all three laughed together, and gave their hands unto one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घोषा द्वैतवने सर्वे त्वत्प्रतीक्षा नराधिप।  
@@ -526,6 +643,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 ‘नरेश्वर! गौओंके रहनेके सभी स्थान इस समय द्वैतवनमें ही हैं और वहाँ तुम्हारे पधारनेकी सदा प्रतीक्षा की जाती है; अतः घोषयात्राके बहाने हम वहाँ निःसंदेह चल सकेंगे’॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+घोषा द्वैतवन इत्यत्र ऽघोष आभीरपल्ली स्यात्ऽ इत्यभिधानात् घोषाः गोव्रजाः त्वत्प्रतीक्षाः तव प्रति मासं मासं प्रति ईक्षा येषामपेक्षिता ते तथोक्ताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -535,6 +657,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having arrived at that conclusion, they went to see the chief of Kurus."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

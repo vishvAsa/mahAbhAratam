@@ -29,6 +29,11 @@ title_full = "164 पाण्डव-सेनाका युद्धके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Sanjaya said, 'Having listened to Uluka's words, Yudhishthira, the son of Kunti, moved his army headed by Dhrishtadyumna and others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूकस्य वचः श्रुत्वा कुन्तीपुत्रो युधिष्ठिरः।  
@@ -74,6 +79,11 @@ _संजय कहते हैं—_ राजन्! इधर उलूक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that vast army commanded by Dhrishtadyumna, consisting of four kinds of forces, viz., foot-soldiers and elephants and cars and cavalry, terrible, and immovable like the earth herself, and guarded by mighty car-warriors led by Bhimasena and Arjuna, could be compared to the vast ocean lying in stillness. And at the head of that vast force was that mighty bowman, the prince of Panchalas, invincible in battle, viz., Dhrishtadyumna, desirous of obtaining Drona for his antagonist.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनादिभिर्गुप्तां सार्जुनैश्च महारथैः ।  
@@ -94,6 +104,11 @@ _संजय कहते हैं—_ राजन्! इधर उलूक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Dhrishtadyumna began to select combatants (from his own army) for pitting them against particular warriors of the hostile force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यास्त्वग्रे महेष्वासः पाञ्चाल्यो युद्धदुर्मदः।  
@@ -113,6 +128,11 @@ _संजय कहते हैं—_ राजन्! इधर उलूक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he gave orders unto his car-warriors, suited to their strength and courage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +161,11 @@ _संजय कहते हैं—_ राजन्! इधर उलूक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he pitted Arjuna against the Suta's son (Karna), Bhima against Duryodhana, Dhrishtaketu against Salya, Uttamaujas against Gautama's son (Kripa), Nakula against Kritavarman, Yuyudhana against the ruler of the Sindhus (Jayadratha). And he placed Sikhandin in the van, pitting him against Bhishma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टकेतुं च शल्याय गौतमायोत्तमौजसम्।  
@@ -163,6 +188,11 @@ _संजय कहते हैं—_ राजन्! इधर उलूक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he urged Sahadeva against Sakuni, and Chekitana against Sala, and the five sons of Draupadi against the Trigartas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवं शकुनये चेकितानं शलाय वै।  
@@ -182,6 +212,11 @@ _संजय कहते हैं—_ राजन्! इधर उलूक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he urged Subhadra's son (Abhimanyu) against Vrishasena (the son of Karna), and also against all the rest of the kings, for he regarded Abhimanyu as superior to Arjuna himself in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +238,11 @@ _संजय कहते हैं—_ राजन्! इधर उलूक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And distributing his warriors thus, individually and collectively, that mighty bowman, of the hue of blazing fire, kept Drona for his own share. And that leader of leaders of troops, the mighty and intelligent bowman Dhrishtadyumna, having arrayed his troops duly, waited for battle with a firm heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +276,11 @@ _संजय कहते हैं—_ राजन्! इधर उलूक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having arrayed the combatants, as indicated above, of the Pandavas, he waited, with collected mind, on the field for securing victory to the sons of Pandu.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

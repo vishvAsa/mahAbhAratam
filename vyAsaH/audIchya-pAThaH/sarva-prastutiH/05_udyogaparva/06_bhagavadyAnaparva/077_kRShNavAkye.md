@@ -29,6 +29,11 @@ title_full = "077 श्रीकृष्णका भीमसेनको आ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'O Janardana, Yudhishthira hath already said what should be said. But, O chastiser of foes, hearing what thou hast said, it seemeth to me that thou, O lord, does not think peace to be easily obtainable either in consequence of Dhritarashtra's covetousness or from our present weakness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भावं जिज्ञासमानोऽहं प्रणयादिदमब्रुवम् ।  
@@ -86,6 +91,11 @@ _श्रीभगवान् बोले—_ भीमसेन! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou thinkest also that human prowess alone is fruitless, and also that without putting forth one's prowess one's purposes cannot be achieved.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चात्मनि कल्याणं सम्भावयसि पाण्डव।  
@@ -111,6 +121,11 @@ _श्रीभगवान् बोले—_ भीमसेन! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What thou hast said may be true, but at the same time it may not always be true. Nothing, however, should be regarded as impracticable. It is true, peace seemeth to thee to be impossible in consequence of our distressful condition, yet they are still acting against us without reaping the fruits of their acts. Peace, therefore, if properly proposed, O lord, may be concluded. O Krishna, strive thou, therefore, to bring about peace with the foe. Thou, O hero, art the foremost of all friends of both the Pandavas and the Kurus, even as Prajapati is of both the gods and the Asuras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +197,11 @@ _श्रीभगवान् बोले—_ भीमसेन! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Accomplish thou, therefore, that which is for the good of both the Kurus and the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यथा परिदृष्टानि कविभिर्दोषदर्शिभिः ।  
@@ -231,6 +251,11 @@ _श्रीभगवान् बोले—_ भीमसेन! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The accomplishment of our good is not, I believe, difficult for thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +382,11 @@ _श्रीभगवान् बोले—_ भीमसेन! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou strivest, O Janardana, such is this act that it will be soon effected. As soon as thou goest thither, it will be accomplished. If, O hero, thou purposest to treat the evil-minded Duryodhana in any other way, that purpose of thine will be carried out exactly as thou wishest. Whether it be peace or war with the foe that thou wishest, any wish, O Krishna, that thon mayest entertain, will certainly be honoured by us. Doth not the evil-minded Duryodhana with his sons and kinsmen deserve destruction when, unable to bear the sight of Yudhishthira's prosperity and finding no other faultless expedient, that wretch, O slayer of Madhu, deprived us of our kingdom by the sinful expedient of deceitful dice?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातिप्रहीणरश्मिः स्यात् तथा भावविपर्यये।  
@@ -388,6 +418,11 @@ _श्रीभगवान् बोले—_ भीमसेन! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What bowman is there, who, born in the Kshatriya order, and invited to combat, turneth away from the fight even if he is sure to die? Beholding ourselves vanquished by sinful means and banished to the woods, even then, thou of the Vrishni race, I thought that Suyodhana deserved death at my hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वोभूते धृतराष्ट्रस्य समीपं प्राप्य पाण्डव।  
@@ -407,6 +442,11 @@ _श्रीभगवान् बोले—_ भीमसेन! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What thou, however, O Krishna, wishest to do for thy friends is scarcely strange, although it seems inexplicable how the object In view is capable of being effected by either mildness or its reverse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +493,11 @@ _श्रीभगवान् बोले—_ भीमसेन! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, if thou deemest their immediate destruction to be preferable, let it be effected soon without further deliberation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् युद्धे भीमसेन त्वयि भारः समाहितः।  
@@ -478,6 +523,11 @@ _श्रीभगवान् बोले—_ भीमसेन! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surely, thou knowest how Draupadi was insulted in the midst of the assembly by Duryodhana of sinful soul and how also we bore it with patience. That Duryodhana, O Madhava, will behave with justice towards the Pandavas is what I cannot believe. Wise counsels will be lost on him like seed sown in a barren soil.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि यन्ता बीभत्सोर्भविता संयुगे सति।  
@@ -502,6 +552,11 @@ _श्रीभगवान् बोले—_ भीमसेन! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, do without delay what thou, O thou of Vrishni race, thinkest to be proper and beneficial for the Pandavas, or what, indeed, should next be done.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

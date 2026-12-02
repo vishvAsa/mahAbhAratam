@@ -40,6 +40,11 @@ title = "20 अथ व्यवस्थितान्"
 
 1.20 - 1.25 Arjuna said - Sanjaya said Thus, directed by him, Sri Krsna did immediately as He had been directed, while Bhisma, Drona and others and all the kings were looking on. Such is the prospect of victory for your men.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+"Then did Pāṇḍavafootnote{Descendant of Pāṇḍu (= Arjuna).}-the Kapidhvaja,footnote{Lit., "the monkey-bannered," Arjuna's war-standard bearing a monkey's figure thereon.}-seeing the hosts of Dhṛitarāshtra drawn up, and seeing the shower of arrows falling fast, raising his bow,
+</details>
 </details>
 
 </div>
@@ -115,9 +120,27 @@ starts from 2.10.
 निर्विकारत्वेन नियोगनिमित्तः कोपोऽपि परिहृतः।
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 अथेति। अथ कपिध्वजः हनुमत्केतुः पाण्डवः अर्जुनः व्यवस्थितान् युद्धाय समवस्थितान् धार्तराष्ट्रान् दृष्ट्वा शस्त्रसम्पाते शस्त्रप्रयोगे प्रवृत्ते सति धनुः गाण्डीवम् उद्यम्य उद्धृत्य॥२०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Then seeing the people of Dhritarâshtra's party regularly marshalled, while the discharge of weapons began, Arjuna, the son of Pându, whose ensign was a monkey, O King of earth, took up his bow and said thus to Krishna:
+
+"O Achyuta (Immortal), place my chariot between the two armies, that I may just see those who stand here desirous to fight, and know with whom I must fight in this strife of battle.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अथेति । अथोभयसेनयोः युद्धसन्नाहसमनन्तरं पण्डोरपत्यं पाण्डवः कपिध्वजोऽर्जुनः व्यवस्थितान् युद्धाय समुपस्थितान्धार्तराष्ट्रान्दृष्ट्वा स्वयमपि धनुरुद्यम्य शस्त्राणां संपाते प्रयोगकाले प्राप्ते ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अथेति । हे महीपते धृतराष्ट्र । अथशब्द आनन्तर्यार्थः । उभयोः सेनयोः युद्धप्रवृत्त्यनन्तरम्, कपिर्हनुमान्ध्वजे यस्य स कपिध्वजः, पाण्डवो ऽर्जुनः हृदयदौर्बल्यात्पलायनयोग्या अपि बलाद् धैर्यमवष्टभ्य युद्धाय व्यवस्थिता ये धार्तराष्ट्राः तान् दृष्ट्वा, शस्त्रसंपाते शस्त्राणां समुदाये प्रवृत्ते सति, तदा तदानीं धनुरुद्यम्य हृषीकेशं प्रति इदं वक्ष्यमाणं वचनमाह अब्रवीदित्यर्थः ॥ २०, २०- ॥ अर्जुन उवाचेत्यर्जुनवाक्यमनुक्रामति—सेनयोरिति सार्धेन द्वयेन ।
 </details>
 </details>
 
@@ -137,6 +160,11 @@ starts from 2.11.
 ॥1.20॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Then having seen the sons of Dhritarashtra standing in battle order, the throwing of missiles, having almost commenced, Arjuna the son of Pandu whose emblem is an ape took up his bow.
+</details>
 </details>
 
 </div>
@@ -152,6 +180,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्रवृत्ते शस्त्रसंपाते धनुरुद्यम्य पाण्डवः ।  
+हृषीकेशं तदा वाक्यमिदमाह महीपते ॥ २१ ॥
 </details>
 </details>
 
@@ -236,6 +270,18 @@ whose ensign was a monkey, took up his bow and said the following to Krishna, O 
 about to begin; शस्त्रसंपाते discharge of weapons; धनुः bow; उद्यम्य
 having taken up; पाण्डवः the son of Pandu; हृषीकेशम् to Hrishikesha; तदा
 then; वाक्यम् word; इदम् this; आह said; महीपते O Lord of the earth.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Then the monkey-bannered son of Pāndu, (Arjuna) when he saw the sons of Dhritarāshtra (thus) arrayed, and when missiles were about to be discharged, raised his bow, O king, and said to Hrishikesha (Sri Krishna) the following words:
+
+Arjuna said: / O Achyuta, (Sri Krishna) keep my chariot between the two armies while I see those who are arrayed, seeking battle, and know with whom I shall have to fight in this preparation for combat.
+</details>
+
+<details><summary>Telang</summary>
+
+Then seeing (the people of) Dhritarâshtra's party regularly marshalled, the son of Pându, whose standard is the ape, raised his bow, after the discharge of missiles had commenced, and O king of the earth! spake these words to Hrishîkesa: 'O undegraded one! station my chariot between the two armies, while I observe those, who stand here desirous to engage in battle, and with whom, in the labours of this struggle, I must do battle.
 </details>
 </details>
 

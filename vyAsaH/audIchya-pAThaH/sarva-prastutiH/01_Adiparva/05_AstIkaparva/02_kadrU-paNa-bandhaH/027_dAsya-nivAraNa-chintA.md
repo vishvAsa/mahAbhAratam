@@ -33,6 +33,13 @@ title_full = "027 रामणीयक द्वीपके मनोरम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Sauti said, 'And then the Nagas drenched by that shower, became exceedingly glad. And borne by that bird of fair feathers, they soon arrived at the island.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रहृष्टास्ततो नागा जलधाराप्लुतास्तदा ।  
@@ -57,6 +64,11 @@ _उग्रश्रवाजी कहते हैं—_ गरुडपर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That island had been fixed by the Creator of the Universe as the abode of the makaras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +115,11 @@ _उग्रश्रवाजी कहते हैं—_ गरुडपर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There they saw the terrible Lavana Samudra (ocean of salt).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचित्रफलपुष्पाभिर्वनराजिभिरावृतम् ।  
@@ -127,6 +144,11 @@ _उग्रश्रवाजी कहते हैं—_ गरुडपर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On arriving there with Garuda, they saw there a beautiful forest washed by the waters of the sea and resounding with the music of winged choirs. And there were clusters of trees all around laden with various fruits and flowers. And there were also fair mansions all around; and many tanks full of lotuses. And it was also adorned with many lakes of pure water. And it was refreshed with pure incense-breathing breezes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +175,11 @@ _उग्रश्रवाजी कहते हैं—_ गरुडपर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it was adorned with many a tree that grew only on the hills of Malaya, and seemed by their tallness to reach the very heavens.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पतद्भिरिवाकाशं वृक्षैर्मलयजैरपि ।  
@@ -173,6 +200,11 @@ _उग्रश्रवाजी कहते हैं—_ गरुडपर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there were also various other trees whose flowers were scattered all around by the breeze.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायुविक्षिप्तकुसुमैस्तथान्यैरपि पादपैः ।  
@@ -192,6 +224,11 @@ _उग्रश्रवाजी कहते हैं—_ गरुडपर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that forest was charming and dear to the Gandharvas and always gave them pleasure. And it was full of bees maddened with the honey they sucked. And the sight of all this was exceedingly delightful. And in consequence of many things there, capable of charming everybody, that forest was fair, delightful, and holy.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +260,13 @@ _उग्रश्रवाजी कहते हैं—_ गरुडपर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, echoing with the notes of various birds, it delighted greatly the sons of Kadru.
+
+"And the snakes, after arriving at that forest, began to enjoy themselves. And they commanded the lord of birds, viz., Garuda, of great energy, saying, 'Convey us to some other fair island with pure water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +313,11 @@ _उग्रश्रवाजी कहते हैं—_ गरुडपर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou ranger of the skies, thou must have seen many fair regions while coursing (through the air).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वहास्मानपरं द्वीपं सुरम्यं विमलोदकम्।  
@@ -288,6 +337,11 @@ _उग्रश्रवाजी कहते हैं—_ गरुडपर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Garuda, alter reflecting for a few moments, asked his mother Vinata, saying, 'Why, mother, have I to do the bidding of the snakes?' Vinata thus questioned by him spake unto that ranger of the skies, her son, invested with every virtue, of great energy, and great strength, as follows: "Vinata said, 'O thou best of birds, I have become, from misfortune, the slave of my co-wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +405,11 @@ _विनता बोली—_ बेटा पक्षिराज! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The snakes, by an act of deception, caused me to lose my bet and have made me so.' When his mother had told him the reason, that ranger of the skies, dejected with grief, addressed the snakes, saying, 'Tell me, ye snakes, by bringing what thing, gaining a knowledge of what thing, or doing what act of prowess, we may be freed from this state of bondage to you.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तु कथिते मात्रा कारणे गगनेचरः।  
@@ -406,6 +465,11 @@ _विनता बोली—_ बेटा पक्षिराज! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sauti continued, 'The snakes, hearing him, said, 'Bring thou amrita by force. Then O bird, shall you be freed from bondage.'" And so ends the twenty-seventh section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

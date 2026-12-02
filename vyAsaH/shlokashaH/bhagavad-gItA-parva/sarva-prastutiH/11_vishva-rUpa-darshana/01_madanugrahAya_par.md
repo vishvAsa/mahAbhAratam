@@ -49,6 +49,11 @@ title = "01 मदनुग्रहाय परमम्"
 
 11.1 Arjuna said To show favour to me, who is deluded by the misconception that the body is the self, these words of supreme mystery concerned with the self, i.e., which is a proper description of the self, have been spoken by You in words beginning from 'There was never a time when I did not exist' (2.12) and ending with, 'Therefore, O Arjuna, become a Yogin' (6.46). By that this delusion of mine about the self is entirely removed.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Rid I am of my infatuation, by the speech Thou hast, for my grace, made, concerning Adhyātma, the Supreme Mystery.’
+</details>
 </details>
 
 </div>
@@ -148,6 +153,7 @@ favour for me. Further,
 सर्वविक्रियाशून्यत्वोक्तेः।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 पूर्वाध्यायान्ते ‘विष्टभ्याहम्’ इत्यनेन भगवता जगदात्मको मदेकांशः इत्युक्तं स्वस्य जगदात्मकत्वम्। तदेव प्रधानमी- श्वरस्यैश्वर्यम्। तद्दिदृक्षया पृच्छत्यर्जुन इत्याह— भगवतेति। 
@@ -169,6 +175,23 @@ favour for me. Further,
 अथवा यदि त्वमेव जगदात्मकस्त्वय्येव जगदस्ति, तर्हि तादृशं तव रूपं दर्शय, तव च तादृग्रूपमस्तीति यशोदादिभिरुच्यत इति पृच्छत्यर्जुन इति। 
 
 मदनुग्रहायेति। प्रथमपादेऽक्षराधिक्यमार्षम्। आत्मानमधिकृत्य वर्तमानमध्यात्मम् , तदिति संज्ञा अस्य सञ्जातमित्यध्यात्म- संज्ञितम्। आत्मानात्मविवेको विषयः प्रतिपाद्यं यस्य तद् आत्मानात्मविवेकविषयम्। त्वया मदनुग्रहाय परमं गुह्यमध्यात्मसंज्ञितं यद् वचः उक्तम् , तेन ममायं मोहो विगतः॥१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+By that speech which has been delivered by Thee for my benefit,—that highest secret which is called Adhyātma,—this, my delusion, is gone.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मदिति । मदनुग्रहाय एते भ्रातृपुत्रादयो मदीया म्रियन्ते हन्तैतेषामहमिति शोकमोहसागरे मज्जतो ममानुग्रहाय । मोहेन शोचन्तं मां कृपयाऽनुग्रहीतुमित्यर्थः । यदध्यात्मसंज्ञितमात्मयाथात्म्यप्रकाशकं ‘अशोच्यानन्वशोचस्त्वं’ ‘नायं हन्ति न हन्यते’ ‘न जायते म्रियते वा कदाचित्’ ‘वेदाविनाशिनं नित्यं’ ‘अच्छेद्योऽयम्’ इत्यादिलक्षणं परमं परमार्थविषयमात्मनः कर्तृत्वभोक्तृत्वादिभ्रमापनोदकमतएव गुह्यं गोपनीयमयोग्यानामसद्धर्माणामश्रद्धात्मनामदेयं यद्वचस्त्वयोक्तमुपदिष्टं तेन वचसाऽऽत्मानात्मस्वरूपप्रकाशकेन मिथ्याज्ञाननिवर्तकेनायं पूर्वोक्तलक्षणो मोहश्चित्तभ्रमो विगतः विशिष्य गतो विगतः । त्वत्कृपया विनष्टमोहो जातोऽस्मीत्यर्थः ।  
+एवं भगवत्कृतोपकारानुवादेन भगवन्तं स्तुत्वा तत्स्वरूपदिदृक्षया तन्माहात्म्यं प्रस्तौति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मदिति । मदनुग्रहाय मय्यनुग्रहार्थं गुह्यं गोप्यमपि परमार्थवस्तुप्रतिपादकत्वात् परमं परमात्माभिन्नप्रत्यगात्मानमधिकृत्येदमुपायोपेयभूतं प्रवृत्तमित्यध्यात्मसंज्ञितमाद्यषट्कं यत्त्वयोक्तम् ‘अशोच्यान्’ इत्यादि वचः तेन वचसा ‘दृष्ट्वेमं स्वजनं कृष्ण’ इत्यारभ्य ‘ते ऽवस्थिताः प्रमुखे धार्तराष्ट्राः’ इत्यन्तेन यो मामावृतवान् सो ऽयं मोहो मम विगतः विनष्टः स्वात्मनः षड्भावविकारवैकल्योक्तेः ।  
+सप्तमाध्यायादितत्पदार्थनिर्णयं सकलनिष्कलगोचरं वचो ऽपि श्रुतमित्याह—
 </details>
 </details>
 
@@ -192,6 +215,11 @@ favour for me. Further,
 अनेनैकादशेनाध्यायेनोच्यते। स्वरूपग्रहणेन विश्वरूपस्य मायादिना तदैव
 निर्माय विसृष्टत्वं निवारयति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said : What word, out of compassion for me, the supreme secret called the Adhyatma, has been spoken by Thee, by that my present delusion is gone.
+</details>
 </details>
 
 </div>
@@ -207,6 +235,20 @@ favour for me. Further,
 <details><summary>शङ्करनारायणः</summary>
 
 11.1 Now Arjuna seeks to perceive, with his own sense-organ (11.eye), what has been taught in the last chapter. The subject matter, learnt through the \[teacher's\] instructions, becomes ite clear if it is grasped by the knowledge of perception. For that end only the following conversation is made -
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मदनुग्रहाय परमं गुह्यमध्यात्मसंज्ञितम् ।  
+यत् त्वयोक्तं वचस्तेन मोहोऽयं विगतो मम ॥ १ ॥
+
+मदनुग्रहाय मामनुग्रहीतुं निजया परशक्त्या  
+प्रबोधयितुं त्वया परमेश्वरेण स्वयंप्रतिपादितस्वभावेन  
+यद्वचः वचनमध्यायदशकात्मकं वाक्यम् अध्यात्मसंज्ञितम्  
+आत्मविषयज्ञानमयम्, अत एव परमं गुह्यं प्रकृष्टं रहस्यं  
+उक्तं उपदिष्टम्, तेन हेतुभूतेन अयं सर्वजनक्रोडीकारेण स्थितो  
+मोहः इति प्रतिपादितपरमार्थप्रतिपत्त्यन्यथाप्रतीतिलक्षणमज्ञानं  
+मम निवृत्तो व्यपगतः इति ॥ १ ॥
 </details>
 </details>
 
@@ -306,6 +348,17 @@ the secret; अध्यात्मसंज्ञितम् called Adhyatma;
 उक्तम् spoken; वचः word; तेन by that; मोहः delusion; अयम् this; विगतः
 gone; मम my.Commentary After hearing the glories of the Lord; Arjuna has an intense longing to have the wonderful vision of the Cosmic Form with his own eyes. His bewilderment and delusion have now vanished.Adhyatma That which treats of the discrimination between the Self and the notSelf metaphysics.I was worried about the sin involved in killing my relations and preceptors. I had the ideas; I am the agent in killing them they are to be killed by me.This delusion has vanished now after receiving Thy most profound and valuable instructions. Thou hast dispelled this delusion of ignorance from me.The vision of the Cosmic Form is not the ultimate goal. If that were so; the Gita would have ended with this chapter. The vision of the Cosmic Form is also one more in a series of graded experiences. It is a terrible experience too. That is the reason why Arjuna said to the Lord; stammering with fear What an awful form Thou hast I have seen that which none hath seen before. My heart is glad; yet faileth me on account of fear. Show me; O God; Thine other form again. O God of gods; support of all the worlds; let me see Thy form with the diadem; and with the mace and discus in Thy hands. Again I wish to see Thee as before assume Thy fourarmed form; O Lord of thousand arms and of forms innumerable.Arjuna heard the Lords statement; viz.;
 Having pervaded this whole universe with one fragment of Myself; I remain. This induced him to have the vision of the Lords Cosmic Form. He says; O Lord of compassion; Thou hast taught me the spiritual wisdom which can hardly be found in the Vedas. Thou hast saved me. My delusion has disappeared. Thou hast disclosed to me the nature of the Supreme Self; the secrets of Nature and Thy divine glories. My greatest ambition at the present moment is that I should behold with my own eyes Thy entire Cosmic Form.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said : By the supreme and secret discourse known as Adhyātma that You have delivered for favouring me, this delusion of mine has been destroyed.
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+In consequence of the excellent and mysterious words concerning the relation of the supreme and individual soul,, which you have spoken for my welfare, this delusion of mine is gone away.
 </details>
 </details>
 

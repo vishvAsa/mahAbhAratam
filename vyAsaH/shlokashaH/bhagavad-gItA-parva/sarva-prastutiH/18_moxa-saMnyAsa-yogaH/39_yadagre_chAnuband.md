@@ -44,6 +44,11 @@ title = "39 यदग्रे चानुबन्धे"
 'Sloth' is indolence in sensory operations. When sensory activities are slow, dimness of knowledge results. 'Error' is heedlessness regarding what ought to be done. From this also occurs the dimness of knowledge.
 Thus, these two also cause delusion. Such pleasure is declared to be Tamasika. Therefore what is meant is this: subduing Rajas and Tamas, the Sattva alone should be allowed to develop by the aspirant for relase.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is said to be Tāmasa-Happiness, which enthrals ātma, both in the beginning and the end; and which springs from sleep, sloth and listlessness.'
+</details>
 </details>
 
 </div>
@@ -105,9 +110,27 @@ are under the influence of the three gunas.\].
 तन्निद्रालस्यप्रमादोत्थं तामसं सुखमुदाहृतम्।
 </details>
 
+
 <details><summary>रामरायः - ३९</summary>
 
 यदिति। निद्रालस्यप्रमादोत्थं यत् सुखमग्रे चानुबन्धे चात्मनो मोहनं तत् सुखं तामसमुदाहृतं शिष्टैरिति शेषः। मोहो वैचित्त्यम्। यत् सुखमनुभवन्नपि पुरुषोऽहमिदं सुखमनुभवामीति न प्रत्येति, पश्चाच्च नानुसन्धत्ते, तत् सुखं तामसम्। तच्च निद्रादिभि- र्भवत्यात्मनः प्रमातुः, न तु चिन्मात्रस्य, तस्य मोहासम्भवात्। प्रमाता हि निद्रादिजं सुखमनुभवन्नचेतन इव भवति। न च निद्रासुखं ब्रह्मानन्द एवेति कथं तस्य तामसत्वमिति वाच्यम् ; अज्ञानावृतत्वात् तस्य। न हि समाधाविव निद्रायामनुभूयमानस्या-प्यात्मानन्दस्य प्रकाशोऽस्ति। तस्मात् समाधौ प्रकाशमान आत्मानन्दः सात्त्विकं सुखम् , निद्रादावप्रकाशमान आनन्दस्तामसं सुखमिति बोध्यम्। आलस्यं मान्द्यम् , तूष्णीम्भाव इति यावत्। तूष्णीम्भावसमये ह्यन्तर्मुखमनोवृत्तावात्मानन्दः प्रतिफलति। तमानन्दमनुभवन्नपि सोऽलसोऽज्ञानादहमानन्दमनुभवामीति न प्रत्येति, किन्तु मूढ इव वर्तते। प्रमादोऽनवधानता। चित्तेऽनवहिते सति कदाचिदात्मानन्दः प्रतिफलन्नपि न प्रकाशते। न च— अनुभवदशायां निद्रादिजन्यसुखस्य मोहनत्वमस्तु नाम, कथं पुनः परिपाकदशायामिति— वाच्यम् ; निद्रोत्थितस्य पुरुषस्यापि किञ्चित्कालं मोहस्य दर्शनात्॥३९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The pleasure which at first and in the sequel is delusive of the self, arising from sleep, indolence, and heedlessness, that pleasure is declared to be Tâmasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यदग्र इति । अग्रे स्वोत्पत्तिकोले चानुबन्धे च परिणामकालेऽवसानेऽप्यात्मनः सदसद्विवेकहेतोर्बुद्धेर्मोहनं मोहकारकं विवेकशक्तितिरोधायकं निद्रालस्यप्रमादोत्थं निद्रा प्रसिद्धा, आलस्यं बुद्धिजाड्यं, प्रमादो बुद्धिपारवश्यमेतेभ्यः समुत्पन्नं यत्सुखं तत्तामसं तमोगुणनिष्पन्नत्वात्तामसमिति ऋषिभिरुदाहृतमित्यर्थः ।  
+क्रियाकारकफलानां विभज्य त्रिगुणात्मकत्वं प्रतिपाद्याविभागेन सर्वं त्रिगुणात्मकमेवेत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यदि । अग्रे प्रथमक्षणे अनुबन्धे च पश्चादपि स्वात्मनो मोहनं मोहकरं यत्सुखमस्ति तत्तासममिति उदाहृतम् । तत्कुत उत्पन्नमिति तत्राह-निद्रेति । निद्रा चालस्यं च प्रमादश्च निद्रालस्यप्रमादाः तेभ्यः समुत्तिष्ठतीति निद्रालस्यप्रमादोत्थम् । अत एवात्ममोहकत्वमुपपद्यत इत्यर्थः । बुद्धिवृत्तिर्ज्ञानम्, यद्वा अन्तःकरणस्य वृत्तिर्बुद्धिरपि । इच्छाद्वेषादीनामप्यन्तःकरणवृत्तित्वात् सर्वासां वृत्तीनामपि गुणतस्त्रैविध्यमूह्यमिति भावः ।  
+अनुक्तमपि संगृह्णन् प्रकरणार्थमुपसंहरति—
 </details>
 </details>
 
@@ -124,6 +147,11 @@ are under the influence of the three gunas.\].
 <details><summary>जयतीर्थः</summary>
 
 ॥18.39॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+That pleasure is declared Tâmasa which both at first and (afterwards) in its effect is the cause of self-delusion, and which arises from sleep, indolence and erroneousness.
 </details>
 </details>
 
@@ -217,6 +245,16 @@ indolence and heedleness-that is stated to be of the Tamas (Strand).
 निद्रालस्यप्रमादोत्थम् arising from sleep; indolence and heedlessness;
 तत् that; तामसम् Tamasic; उदाहृतम् is declared.Commentary Anubandhe In the conseence after the termination. The pleasure that is begotten by evil habits like drinking liors and eating worthless things is delusive of the self. The man becomes oblivious of the path he ought to tread.
 Such pleasure is verily of the nature of darkness.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That happiness which is self-delusive both at the beginning and at the end, and which arises from sleep, lassitude and inadvertence, is said to be Tāmasika.
+</details>
+
+<details><summary>Telang</summary>
+
+That happiness is described as dark, which arises from sleep, laziness, heedlessness, which deludes the self, both at first and in its consequences.
 </details>
 </details>
 

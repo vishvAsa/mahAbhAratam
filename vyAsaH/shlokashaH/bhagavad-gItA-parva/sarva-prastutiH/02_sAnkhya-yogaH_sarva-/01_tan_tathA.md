@@ -43,6 +43,11 @@ title = "01 तन् तथा"
 
 2.1 - 2.3 Sanjaya said - Lord said When Arjuna thus sat, the Lord, opposing his action, said: 'What is the reason for your misplaced grief; Arise for battle, abandoning this grief, which has arisen in a critical situation, which can come only in men of wrong understanding, which is an obstacle for reaching heaven, which does not confer fame on you, which is very mean, and which is caused by faint-heartedness.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+"Madhusūdana,footnote{See note 4-p. 18.} seeing Arjuna so deeply moved by compassion, and eyes suffused with tears and so sad, addressed him thus:—
+</details>
 </details>
 
 </div>
@@ -129,9 +134,27 @@ starts from 2.10.
 वक्ष्यतीति भावः।
 </details>
 
+
 <details><summary>रामरायः - १</summary>
 
 तमिति। तथा पूर्वोक्तरीत्या, कृपया आविष्टं व्याप्तम् अश्रुपूर्णाकुलेक्षणम् अश्रुभिः पूर्णे आकुले च ईक्षणे यस्य तम् , विषीदन्तम् विषादं प्राप्नुवन्तम् तम् अर्जुनं प्रति मधुसूदनः इदं वक्ष्यमाणं \[वाक्यं\] वचनम् उवाच॥१॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+To him who was thus overcome with pity and afflicted, and whose eyes were full of tears and agitated, the destroyer of Madhu spoke as follows:
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तमिति । तथोक्तरीत्या मदीया एते भ्रातृपुत्रादयो युधि म्रियन्त इति मरिष्यमाणस्वजनेषु कृपयाविष्टमतएव विषीदन्तमतएवाश्रुपूर्णाकुलेक्षणं तमर्जुनं दृष्ट्वा मधुसूदनः मध्वाख्यमसुरं सूदयतीति मधुसूदनः, यद्वा सर्वेषां देहे मधुवदिष्टत्वान्मधुरहंकारस्तमात्मप्रकाशनेन सूदयतीति मधुसूदनः, यद्वा ऽइयं पृथिवी सर्वेषां भूतानां मधुऽ इति श्रवणान्मधुः स्वरूपानन्दस्तं स्वापरोक्षवतां सूदयति स्फोरयतीति मधुसूदनः श्रीकृष्णः इदं वक्ष्यमाणलक्षणं वाक्यमुवाच । अत्र कृपयाविष्टमित्युक्तिर्मुमुक्षोः कृपादिभिरष्टभिरात्मगुणैर्भवितव्यमिति सूचनार्थं कृपापदं क्षान्त्यादीनामुपलक्षणार्थम् । ऽदया सर्वभूतेषु क्षान्तिरनसूयाशुचिरनायासो माङ्गल्यमकार्पण्यमस्पृहेत्येतावतात्मगुणाःऽइति गौतमोक्तैरष्टभिरात्मगुणैर्विशिष्टस्यैव सम्यक् ज्ञानं जायते । ऽसोऽहं भगवः शोचामिऽइति श्रवणात्कथं संसारसागरं तरिष्यामीति शोचतः परितप्यत एव गुरुरिश्वरश्च प्रसीदतीति सूचयितुं विषीदन्तमश्रुपूर्णाकुलेक्षणमित्युक्तम् । मुमुक्षोर्गुरुमुपसिषीदिषोरेतैरूक्तगुणैर्भवितव्यमित्यनेन ज्ञापितं भवति ।  
+श्रीभगवानुवाच ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तमिति । मधुसूदनो भगवान् स्वजनहिंसाप्रयुक्तया कृपया ऽऽविष्टम् . अश्रुभिः पूर्णे आकुले ईक्षणे यस्य तम् अश्रुपूर्णाकुलेक्षणम् अश्रुव्याप्ततरलाक्षं विषीदन्तं शोचन्तम् अर्जुनम् इदं वक्ष्यमाणं वचनम् उवाच ।  
+किं तद्वाक्यमित्यपेक्षायाम् अर्जुनं सन्मार्गे प्रवर्त्तयितुं सर्वज्ञो भगवानुवाच—कुत इति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -151,6 +174,11 @@ starts from 2.11.
 ॥2.1॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Sanjaya said :—To him (Arjuna), thus overcome with pity, with eyes dimmed with tears and grown despondent, Madhusudana spoke these words.
+</details>
 </details>
 
 </div>
@@ -166,6 +194,14 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 2.1 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+संजय उवाच
+
+तं तथा कृपयाविष्टमश्रुपूर्णाकुलेक्षणम् ।  
+सीदमानमिदं वाक्यमुवाच मधुसूदनः ॥ १ ॥
 </details>
 </details>
 
@@ -259,6 +295,17 @@ despondency, Madhusudana told this \[following\] sentence.
 अश्रुपूर्णाकुलेक्षणम् with eyes filled with tears and agitated;
 विषीदन्तम् despondent; इदम् this; वाक्यम् speech; उवाच spoke; मघुसूदनः
 Madhusudana.No commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sanjaya said: To him thus overcome with pity and grieving, with eyes filled with tears and agitated, Madhusudana spoke these words:
+</details>
+
+<details><summary>Telang</summary>
+
+Sañgaya said:
+To him, who was thus overcome with pity, and dejected, and whose eyes were full of tears and turbid, the destroyer of Madhu spoke these words.
 </details>
 </details>
 

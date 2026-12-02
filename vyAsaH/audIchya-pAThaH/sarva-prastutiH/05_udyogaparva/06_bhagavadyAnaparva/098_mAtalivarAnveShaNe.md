@@ -29,6 +29,11 @@ title_full = "098 मातलिका अपनी पुत्रीके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Kanwa said, 'When Matali was wending his way, he saw the great Rishi Narada proceeding at his pleasure to pay a visit to Varuna (the god of the waters). And beholding Matali, Narada asked him, saying, 'Whither dost thou go?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातलिस्तु व्रजन् मार्गे नारदेन महर्षिणा।  
@@ -54,6 +59,11 @@ _कण्व मुनि कहते हैं—_ राजन्! उसी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Is it, O charioteer, on any mission of thy own, or is it at Satakratu's command, that this journey of thine is undertaken?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदोऽथाब्रवीदेनं क्व भवान् गन्तुमुद्यतः।  
@@ -73,6 +83,11 @@ _कण्व मुनि कहते हैं—_ राजन्! उसी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed on the way by Narada who was proceeding towards his destination, Matali duly informed Narada, of his mission. And the Rishi, informed of everything, then said unto Matali, 'We shall go together.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +129,11 @@ _कण्व मुनि कहते हैं—_ राजन्! उसी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As regards myself, it is to see the Lord of the waters that I am proceeding, having left the heavens, searching the nether regions, I shall tell you everything.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं ते सर्वमाख्यास्ये दर्शयन् वसुधातलम्।  
@@ -133,6 +153,11 @@ _कण्व मुनि कहते हैं—_ राजन्! उसी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After a good search there, we shall select a bridegroom, O Matali!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +185,11 @@ _कण्व मुनि कहते हैं—_ राजन्! उसी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And penetrating then into nether regions, that illustrious couple, Matali and Narada, beheld that Regent of the world--the Lord of the waters. And there Narada received worship due to a celestial Rishi, and Matali received that equal to what is offered to the great Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र देवर्षिसदृशीं पूजां स प्राप नारदः।  
@@ -179,6 +209,11 @@ _कण्व मुनि कहते हैं—_ राजन्! उसी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And both of them skilful in business, informed Varuna of their purpose, and obtaining his leave they began to wander in that region of the Nagas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +241,13 @@ _कण्व मुनि कहते हैं—_ राजन्! उसी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Narada who knew all the residents of the nether regions then began to describe in detail unto his companion all about the dwellers of the Naga world.'
+
+"And Narada said, 'Thou hast, O charioteer, seen Varuna surrounded by his sons and grandsons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदः सर्वभूतानामन्तर्भूमिनिवासिनाम् ।  
@@ -230,6 +272,11 @@ _कण्व मुनि कहते हैं—_ राजन्! उसी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold the dominions of the Lord of the waters. It is delightful all round, and full of riches.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +304,11 @@ _नारदजीने कहा—_ सूत! तुमने पुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son, endued with great wisdom, of Varuna, the Lord of the Ocean, is even much distinguished for his conduct and disposition and for his holiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +341,11 @@ _नारदजीने कहा—_ सूत! तुमने पुत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of eyes like lotus leaves, this Pushkara is, indeed, Varuna's much-loved son, endued with great beauty and delightful to behold. He has been chosen by Soma's daughter as her husband.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषोऽस्य पुत्रोऽभिमतः पुष्करः पुष्करेक्षणः।  
@@ -308,6 +365,11 @@ _नारदजीने कहा—_ सूत! तुमने पुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That daughter of Soma, equal in beauty unto a second Sree, is known by the name of Jyotsnakali. Indeed, it is said, that she had once before chosen the eldest and foremost of Aditi's son as her lord.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +395,11 @@ _नारदजीने कहा—_ सूत! तुमने पुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Behold now, O companion of the Lord of the celestials, that abode, made entirely of gold, and full of the wine called Varuni. Indeed, having obtained that wine, the gods acquired their god-heads.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +432,11 @@ _नारदजीने कहा—_ सूत! तुमने पुत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These blazing weapons also of every kind that thou seest, belonged, O Matali, to the Daityas who have been deprived of their sovereignty. These weapons are incapable of deterioration, and when hurled at the foe always return into the hand that hurleth them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतानि हृतराज्यानां दैतेयानां स्म मातले।  
@@ -384,6 +456,11 @@ _नारदजीने कहा—_ सूत! तुमने पुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Obtained by the gods as the booty of war, they require considerable mental energy to be used against foes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +486,11 @@ _नारदजीने कहा—_ सूत! तुमने पुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here dwelt in days of yore many tribes of Rakshasas and Daityas, possessed of many kinds of celestial weapons, but they were all vanquished by the gods. Behold, there, in Varuna's lake is that fire of blazing flames, and that discus of Vishnu surrounded by the lustrous splendour of mighty caloric. Behold, there lieth that knotty bow that was created for the destruction of the world. It is always protected with great vigilance by the gods, and it is from this bow that the one wielded by Arjuna hath taken its name. Endued with the strength of hundred thousand bows, the power it assumes at the hour of battle is indescribably great. It punishes all punishable wicked kings endued with the nature of Rakshasas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +541,11 @@ _नारदजीने कहा—_ सूत! तुमने पुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This fierce weapon was first created by Brahman, the utterer of the Vedas. The great preceptor Sukra hath said that this weapon is a terrible one in respect of all kings. Endued with great energy, it is held by the sons of the Lord of waters. Behold, there in the umbrella-room is the umbrella of the Lord of the waters. It droppeth refreshing showers like the clouds. The water dropped from this umbrella, though pure as the moon, is yet enveloped by such darkness that it cannot be seen by anybody.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +709,11 @@ _नारदजीने कहा—_ सूत! तुमने पुत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, in these regions, O Matali, innumerable are the wonders to be seen. Your business, however, will suffer if we spend more time here. We will, therefore, leave this region soon.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

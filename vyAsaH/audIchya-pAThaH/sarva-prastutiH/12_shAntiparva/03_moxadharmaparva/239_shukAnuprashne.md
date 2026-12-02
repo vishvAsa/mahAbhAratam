@@ -29,6 +29,11 @@ title_full = "239 ज्ञानका साधन और उसकी मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'Thus addressed (by his sire), Suka, highly applauding these instructions of the great Rishi, set himself about asking the following, question relating to the import of duties that lead to Emancipation.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तोऽभिप्रशस्यैतत् परमर्षेस्तु शासनम् ।  
@@ -53,6 +58,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Suka said, 'By what means doth one possessed of wisdom, conversant with the Vedas, observant of sacrifices, endued with wisdom, and free from malice, succeed in attaining to Brahma which is incapable of being apprehended by either direct evidence or inference, and unsusceptible of being indicated by the Vedas? Asked by me, tell me by what means is Brahma to be apprehended?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +90,15 @@ _शुकदेवने पूछा—_ पिताजी! प्रज्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Is it by penance, by Brahmacharya, by renunciation of everything, by intelligence, by the aid of the Sankhya philosophy, or by Yoga? By what means may what kind of singleness of purpose be attained by men, with respect to both, viz., the mind and the senses? It behoveth thee to expound all this to me.' [^g12_12_239_2_n1]
+
+[^g12_12_239_2_n1]: Yatha in the first line of verse means, as the commentator explains, yat prakarakam.
+
+"Vyasa said, 'No man ever attains to success by means other than the acquisition of knowledge, the practice of penances, the subjugation of the senses, and renunciation of everything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +151,11 @@ _शुकदेवने पूछा—_ पिताजी! प्रज्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great entities (five in number) represent the first (or initial) creation of the Self-born.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्यत्र विद्यातपसोर्नान्यत्रेन्द्रियनिग्रहात् ।  
@@ -172,6 +196,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They have been very largely placed in embodied creatures included in the world of life. The bodies of all embodied creatures are derived from earth. The humours are from water. Their eyes are said to be derived from light. Prana, Apana (and the three other vital breaths) have the wind for their refuge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमेर्देहो जलात् स्नेहो ज्योतिषश्चक्षुषी स्मृते।  
@@ -191,6 +220,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, lastly, all unoccupied apertures within them (such as the nostrils, the cavities of the ear, etc.) are of Space. In the feet (of living creatures) is Vishnu. In their arms is Indra. Within the stomach is Agni desirous of eating. In the ears are the points of the horizon (or the compass) representing the sense of hearing. In the tongue is speech which is Saraswati.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +265,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ears, skin, eyes, tongue and nose forming the fifth, are said to be the sense of knowledge. These exist for the purposes of apprehension of their respective objects. Sound, touch, form, taste and scent forming the fifth, are the objects of the (five) senses. These should always be regarded as separate from (or independent of) the senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +317,13 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like the charioteer setting his well-broken steeds along the paths he pleases, the mind sets the senses (along directions it pleases).
+
+The mind, in its turn, is employed by the knowledge sitting in the heart. The mind is the lord of all these senses in respect of employing them in their functions and guiding or restraining them. Similarly, the knowledge is the lord of the mind (in employing, and guiding or restraining it).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणां तथैवैषां सर्वेषामीश्वरं मनः।  
@@ -297,6 +343,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The senses, the objects of the senses, the attributes of those objects represented by the word nature, knowledge, mind, the vital breaths, and Jiva dwell in the bodies of all embodied creatures. The body within which the knowledge dwells has no real existence. The body, therefore, is not the refuge of the knowledge. Primordial Nature (Prakriti) having the three attributes (of Goodness and Passion and Darkness) is the refuge of the knowledge which exists only in the form of a sound. The Soul also is not the refuge of the knowledge. It is Desire that creates the knowledge. Desire, however, never creates the three attributes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +391,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The man of wisdom, capable of subduing his senses, beholds the seventeenth, viz., the Soul, as surrounded by six and ten attributes, in his own knowledge by the aid of the mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सप्तदशं देहे वृतं षोडशभिर्गुणैः।  
@@ -359,6 +415,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Soul cannot be beheld with the aid of the eye or with that of all the senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +441,13 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Transcending all, the Soul becomes visible by only the light of the mind's lamp. Divested of the properties of sound and touch and form, without taste and scent, indestructible and without a body (either gross or subtile) and without senses, it is nevertheless beheld within the body.
+
+Unmanifest and supreme, it dwells in all mortal bodies. Following the lead of the preceptor and the Vedas, he who beholds it hereafter becomes Brahma's self. They that are possessed of wisdom look with an equal eye upon a Brahmana possessed of knowledge and disciples, a cow, an elephant, a dog, and a Chandala. Transcending all things, the Soul dwells in all creatures mobile and immobile.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशब्दस्पर्शरूपं तदरसागन्धमव्ययम् ।  
@@ -399,6 +467,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, all things are pervaded by it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +519,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When a living creature beholds his own Soul in all things, and all things in his own Soul, he is said to attain to Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि सर्वेषु भूतेषु जङ्गमेषु ध्रुवेषु च।  
@@ -486,6 +564,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One occupies that much of the Supreme Soul as is commensurate with what is occupied in one's own soul by Vedic sound. He that can always realise the identity of all things with his own self certainly attains to immortality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावानात्मनि वेदात्मा तावानात्मा परात्मनि।  
@@ -512,6 +595,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The very gods are stupefied in the track of that trackless man who constitutes himself the soul of all creatures, who is engaged in the good of all beings, and who desire to attain to (Brahma which is) the final refuge (of all things).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतात्मभूतस्य विभोर्भूतहितस्य च ।  
@@ -531,6 +619,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, the track which is pursued by men of knowledge is as visible as that of birds in the sky or of fish in water. Time of its own power, cooks all entities within itself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +666,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+No one, however, knows That in which Time, in its turn, is itself cooked.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तदूर्ध्वं न तिर्यक् च नाधो न च पुनः पुनः।  
@@ -600,6 +698,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That (of which I speak) does not occur above, or in the middle or below, or in transverse or in any other direction. That is to tangible entity; it is not to be found in any place. All these worlds are within That.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यजस्रं समागच्छेद् यथा बाणो गुणच्युतः ॥ २७ ॥  
@@ -626,6 +729,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There is nothing in these worlds that exists out of that. Even if one goes on ceaselessly with the celerity of a shaft impelled from the bow-string, even if one goes on with the speed of the mind, itself, one would not still reach the end of that which is the cause of all this. That is so gross that there is nothing grosser. His hands and feet extend everywhere. His eyes, head, and face are everywhere. His ears are everywhere in the universe. He exists overwhelming all things. That is minuter than the minutest, that is the heart of all entities. Existing, without doubt, that is still imperceptible. Indestructible and destructible,--these are the dual forms of existence of the (Supreme) Soul. In all mobile and immobile entities the existence it displays is destructible; while the existence it displays in Chaitanya is celestial, immortal, and indestructible. Though the lord of a existent beings both mobile and immobile, though inactive and divested of attributes, it enters, nevertheless, the well-known mansion of nine doors and becomes engaged in action.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +829,13 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Men of wisdom who are capable of beholding the other shore say that the Unborn (or the Supreme Soul) becomes invested with the attribute of action in consequence of motion, pleasure and pain, variety of form, and the nine well-known possessions. That indestructible Soul which is said to be invested with the attribute of action is nothing else than that indestructible Soul which is said to be inactive.
+
+A person of knowledge, by attaining to that indestructible essence, gives up for good both life and birth.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

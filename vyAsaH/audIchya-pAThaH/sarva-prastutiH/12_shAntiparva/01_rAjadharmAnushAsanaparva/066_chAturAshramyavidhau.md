@@ -66,6 +66,11 @@ _युधिष्ठिर बोले—_ पितामह! आपने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Thou hast spoken to me about the four modes of human life. I desire to know more of-them. Do thou discourse on them in detail.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदिताः सर्व एवेह धर्मास्तव युधिष्ठिर।  
@@ -90,6 +95,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'O Yudhishthira of mighty arms, all the duties that are practised in this world by the righteous are known to thee as they are known to me. O foremost of virtuous persons, listen now to me about what thou askest, viz. the merit (that a king acquires) in consequence of the duties practised by others leading other modes of life. All the merits, O son of Kunti, that belong to persons practising the duties of the four modes of life, attach, O foremost of men, to righteous kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +127,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A king who is not governed by lust and hate, who rules with the aid of the science of chastisement, and who looks equally on all creatures, O Yudhishthira, attains to the object of the Bhaikshya mode of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +162,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who is possessed of knowledge, who makes gifts to deserving persons on proper occasions, who knows how to favour and punish, who conducts himself in all things according to the injunctions of the scriptures, and who has tranquillity of soul, attains to the object of the Garhasthya mode of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेत्ति ज्ञानविसर्गं च निग्रहानुग्रहं तथा।  
@@ -171,6 +191,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king who always worships those that are deserving of worship by giving them their due, completely attains, O son of Kunti, to the object of the Bhaikshya mode of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +222,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king, O Yudhishthira, who rescues from distress, to the best of his power, his kinsmen and relatives and friends, attains to the object of the Vanaprashtha mode of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातिसम्बन्धिमित्राणि व्यापन्नानि युधिष्ठिर ।  
@@ -222,6 +252,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who on every occasion honours those that are foremost among men and those that are foremost among Yatis, attains, O son of Kunti, to the object of the Vanaprashtha mode of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकमुख्येषु सत्कारं लिङ्गिमुख्येषु चासकृत्।  
@@ -241,6 +276,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king, O Partha, who daily makes offerings unto the Pitris and large offerings unto all living creatures including men, attains to the object of the same mode of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +302,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king, O tiger among men, who grinds the kingdoms of others for protecting the righteous, attains to the object of the same mode of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संविभागेन भूतानामतिथीनां तथार्चनात् ।  
@@ -281,6 +326,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence of the protection of all creatures as also of the proper protection of his own kingdom, a king earns the merit of as many sacrifices as the number of creatures protected, and accordingly attains to the object of the Sannyasa mode of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +382,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Study of the Vedas every day, forgiveness, and worship of preceptors, and services rendered to one's own teacher, lead to the attainment of the object of Brahmacharya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाध्ययननित्यत्वं क्षमाथाचार्यपूजनम् ।  
@@ -371,6 +426,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king who silently recites his mantras every day and who always worships the gods according to the ordinance, attains, O tiger among men, to the object of the Garhasthya mode of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +472,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who engages in battle with the resolve of protecting his kingdom or meeting with death, attains to the object of the Vanaprastha mode of life. That king who gives unto persons leading a Vanaprastha mode of life and unto Brahmanas versed in the three Vedas attains to the object of the Vanaprastha mode of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वानप्रस्थेषु विप्रेषु त्रैविद्येषु च भारत।  
@@ -438,6 +503,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who displays compassion towards all creatures and abstains entirely from cruelty, attains to the objects of all the modes of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतेष्वनुक्रोशं कुर्वतस्तस्य भारत ।  
@@ -463,6 +533,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king, O Yudhishthira, who shows compassion to the young and the old, O son of Kunti, under every circumstance, attains to the objects of every mode of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालवृद्धेषु कौन्तेय सर्वावस्थं युधिष्ठिर।  
@@ -482,6 +557,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king, O perpetuator of Kuru's race, who affords relief to all oppressed people that seek his protection, attains to the object of the Garhasthya mode of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -503,6 +583,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who protects all creatures mobile and immobile, and honours them is they deserve, attains to the object of the Garhasthya mode of life. Bestowing favours and inflicting punishments upon the wives and brothers, elder and younger, and upon their sons and grandsons, are the domestic duties of a king and these constitute his best penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चराचराणां भूतानां रक्षणं चापि सर्वशः।  
@@ -522,6 +607,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By honouring those that are righteous and deserving of worship and protecting those that have (by their penances) acquired it knowledge of self, a king, O tiger among men, attains to the object of the Garhasthya mode of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +659,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Inviting to this home, O Bharata, persons that have betaken themselves to that Vanaprastha and other modes of life, and treating them with food, constitute the domestic duties of a king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमस्थानि भूतानि यस्तु वेश्मनि भारत।  
@@ -588,6 +683,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king who duly adheres to the duties laid down by the Creator, obtains the blessed merits of all the modes of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -609,6 +709,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king, O son of Kunti, in whom no virtue is wanting, that foremost of men, O Yudhishthira, is said by the learned to be a person in the observance of the Vanaprastha and all the other modes of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन्न नश्यन्ति गुणाः कौन्तेय पुरुषे सदा।  
@@ -628,6 +733,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That king who duly honours the office or rank which deserves honour, the race or family which deserves honour, and those old men that deserve honour is said, O Yudhishthira, to live in all the modes of life. A king, O son of Kunti, by observing the duties of his country and those of his family, acquires, O tiger among men, the merits of all the modes of life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -669,6 +779,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who at proper seasons bestows upon righteous persons affluence or gifts of value, earns the merits, O king, of all the modes of life. That king, O son of Kunti, who while overcome with danger and fear still keeps his eye on the duties of all men, earns the merits of all the modes of life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काले विभूतिं भूतानामुपहारांस्तथैव च।  
@@ -688,6 +803,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king obtains a share of the merits earned under his protection by righteous people in his dominions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -734,6 +854,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the other hand, if kings, O tiger among men, do not protect the righteous people within their dominions, they then take the sins of the latter (of omission and commission).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मारामान् धर्मपरान् ये न रक्षन्ति मानवान्।  
@@ -753,6 +878,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those men also, O Yudhishthira. who assist kings (in protecting their subjects), become equally entitled, O sinless one, to a share of the merits earned by others (in consequence of that protection).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +904,13 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The learned say that the Garhasthya, which we have adopted, is superior to all the other modes of life. The conclusions in respect of it are very clear.
+
+It is certainly sacred, O tiger among men. That man who regards all creatures to be like his own self, who never does any harm and has his wrath under control, obtains great happiness both here and hereafter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाश्रमपदेऽप्याहुर्गार्हस्थ्यं दीप्तनिर्णयम् ।  
@@ -794,6 +931,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A king can easily cross the ocean of the world, with kingly duties as his boat passed of great speed, urged on by the breeze of gifts, having the scriptures for its tackle and intelligence for the strength of its helmsman, and kept afloat by the power of righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मोपमस्तु भूतेषु यो वै भवति मानवः।  
@@ -813,6 +955,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the principle of desire in his heart is withdrawn from every earthly object, he is then regarded as one resting on his understanding alone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -838,6 +985,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this state he soon attains to Brahma. Becoming cheerful by meditation and by restraining desire and other passions of the heart, O tiger among men, it king, engaged in discharging the dully of protection, succeeds in obtaining great merit. Do thou, therefore, O Yudhishthira, exert thyself carefully in protecting Brahmanas of pious deeds and devoted to the study of the Vedas, as also all other men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -909,6 +1061,13 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By exercising the duty of protection only, O Bharata, the king earns merit that is a hundred times greater than what is earned by recluses in their asylums within the wood.'
+
+"I have now described, O eldest son of Pandu, the diverse duties of men. Do thou adhere to kingly duties that are eternal and that have been practised by great men since days of old.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वने चरन्ति ये धर्ममाश्रमेषु च भारत।  
@@ -953,6 +1112,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou employest thyself with concentrated attention to the duty of protecting (thy subjects), O tiger among men, thou mayst then, O son of Pandu, obtain the merits of all the four modes of life and of all the four orders of men!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

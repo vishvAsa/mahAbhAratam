@@ -29,6 +29,11 @@ title_full = "100 हिरण्यपुरका दिग्दर्शन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada continued, 'Here is that spacious and celebrated city of cities, called Hiranyapura, belonging to the Daityas and Danavas, possessing a hundred diverse kinds of illusion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यपुरमित्येतत् ख्यातं पुरवरं महत्।  
@@ -54,6 +59,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here in these regions called Patala, it hath been built with great care by the divine artificer, and planned by the Danava Maya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनल्पेन प्रयत्नेन निर्मितं विश्वकर्मणा।  
@@ -74,6 +84,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great energy and heroism, many Danavas, having obtained boons (from Brahman) in days of old, lived here, exhibiting a thousand different kinds of illusion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र मायासहस्राणि विकुर्वाणा महौजसः।  
@@ -93,6 +108,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They were incapable of being vanquished by Sakra or any other celestial, that is, by either Yama, or Varuna, or the Lord of treasures (Kuvera).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +136,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here dwell, O Matali, those Asuras called Kalakhanjas who sprang from Vishnu, and those Rakshasas also called Yatudhanas who sprang from the feet of Brahman. All of them are endued with frightful teeth, terrible impetus, the speed and prowess of the wind, and great energy depending on powers of illusion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुराः कालखञ्जाश्च तथा विष्णुपदोद्भवाः।  
@@ -138,6 +163,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besides these, another class of Danavas called Nivatakavachas, who are invincible in battle, have their abode here. Thou knowest bow Sakra is unable to vanquish them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवातकवचा नाम दानवा युद्धदुर्मदाः।  
@@ -157,6 +187,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Many times, O Matali, thou, with thy son Gomukha, and the chief of the celestials and lord of Sachi, along with his son, had to retreat before them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +213,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold their homes, O Matali, that are all made of silver and gold, and well-adorned with decorations done according to the rules of art.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य वेश्मानि रौक्माणि मातले राजतानि च।  
@@ -198,6 +238,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All those mansions are decked with lapis lazuli and corals, and made effulgent with the lustre of the Arkasphatika, and the radiance of gem called Vajrasara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैदूर्यमणिचित्राणि प्रवालरुचिराणि च ।  
@@ -217,6 +262,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many of those palatial residences seem, as if, they have been made of the shine of these gems called Padmaragas, or of bright marble, or of excellent wood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +292,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And they are also possessed of the radiance of the sun, or blazing fire. And all the edifices, adorned with gems and jewels, are very high and stand close to another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +337,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of spacious proportions and great architectural beauty, it is impossible to say of what material these mansions are built or to describe their style of beauty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +394,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, they are exceedingly beautiful in consequence of their decorations. Behold these retreats of the Daityas for recreation and sport, these beds of theirs for sleep, these costly utensils of theirs set with precious stones, and these seats also for their use. Behold these hills of theirs, looking like clouds, those fountains of water, these trees also that move of their own will and that yield all fruits and flowers that one may ask.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातले कश्चिदत्रापि रुचिरस्ते वरो भवेत्।  
@@ -353,6 +418,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+See, O Matali, if any bridegroom may be had here, acceptable to thee. If no one can be found, we shalt, if thou likest, go hence to some other part of the world.' Thus addressed, Matali answered Narada, saying, 'O celestial Rishi, it behoveth me not to do anything that may be disagreeable to dwellers of heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +444,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods and the Danavas, though brothers, are ever at hostility with each other. How can I, therefore, make an alliance with those that are our enemies? Let us repair, therefore, to some other place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यानुषक्तवैरा हि भ्रातरो देवदानवाः।  
@@ -393,6 +468,11 @@ _नारदजी कहते हैं—_ मातले! यह हिर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth me not to search among the Danavas. As regards thyself, I know thy heart is ever set on fomenting quarrels.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

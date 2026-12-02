@@ -61,6 +61,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Having heard these words of his son Vasudeva, that descendant of Sura, of righteous soul, casting off his grief, made excellent obsequial offerings (unto Abhimanyu). Vasudeva also performed those rites for the ascension (to Heaven) of his high-souled nephew, that hero who was ever the darling of his sire (Vasudeva). He duly fed six millions of Brahmanas, endued with great energy, with edibles possessed of every recommendation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव वासुदेवश्च स्वस्रीयस्य महात्मनः।  
@@ -101,6 +106,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Presenting many clothes unto them, Krishna gratified the thirst for wealth of those Brahmanas. Wonderful were the heaps of gold, the number of kine and of beds and clothes, that were then given away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आच्छाद्य च महाबाहुर्धनतृष्णामपानुदत् ।  
@@ -121,6 +131,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmanas loudly declared--'Let (Krishna's wealth) increase.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णं चैव गाश्चैव शयनाच्छादनानि च।  
@@ -140,6 +155,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vasudeva of Dasarha's race, and Valadeva, and Satyaki, and Satyaka, each performed the obsequial rites of Abhimanyu. Exceedingly afflicted with grief, they failed to attain comfort. The same was the case with the sons of Pandu in the city called after the elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +188,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deprived of Abhimanyu, they failed to obtain peace of mind. The daughter of Virata, O monarch, for many days, totally abstained from all food, exceedingly afflicted by grief on account of the death of her husband. At this all her relatives became plunged into excess of grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीव दुःखसंतप्ता न शमं चोपलेभिरे।  
@@ -195,6 +220,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They all feared that the embryo in her womb might be destroyed.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +257,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Vyasa, ascertaining the state of things by his spiritual vision, came there. The highly intelligent Rishi, endued with great energy, arrived (at the palace), addressed Pritha of large eyes, as also Uttara herself, saying,--'Let this grief be abandoned.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजगाम ततो व्यासो ज्ञात्वा दिव्येन चक्षुषा।  
@@ -249,6 +284,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O famous lady, a son endued with mighty energy will be born to thee, through the puissance of Vasudeva and at my word. That son will rule the Earth after the Pandavas (have departed from it).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभावाद् वासुदेवस्य मम व्याहरणादपि।  
@@ -268,6 +308,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding Dhananjaya, he said unto him, in the hearing of king Yudhishthira the just, and gladdening him with his words, 'O Bharata.--'The grandson, O highly blessed one, will become a high-souled prince.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +336,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He will righteously rule the whole Earth to the verge of the sea.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौत्रस्तव महाभागो जनिष्यति महामनाः।  
@@ -313,6 +363,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O foremost one of Kuru's race, cast off this grief, O mower of foes. Do not doubt this. This will truly happen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चापि वृष्णिवीरेण कृष्णेन कुरुनन्दन।  
@@ -333,6 +388,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That which was uttered by the Vrishni hero on a former occasion, will, without doubt, happen. Do not think otherwise. As regards Abhimanyu, he has gone to the regions of the deities, conquered by him with his own acts. That hero should not be grieved for by thee or, indeed, by the other Kurus.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विबुधानां गतो लोकानक्षयानात्मनिर्जितान् ।  
@@ -352,6 +412,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by his grandsire, Dhananjaya of righteous soul, O king, cast off his grief and even became cheerful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +458,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy sire, O prince, that art conversant with all duties, began to grow in that womb, O thou of great intelligence, like the Moon in the lighted fortnight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संचोदयामास व्यासो धर्मात्मजं नृपम्।  
@@ -412,6 +482,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vyasa urged the royal son of Dharma for performing the horse-sacrifice. Having said so, he made himself invisible there and then. The intelligent king Yudhishthira the just, hearing the words of Vyasa, set his mind on the journey for bringing wealth (for the sacrifice).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

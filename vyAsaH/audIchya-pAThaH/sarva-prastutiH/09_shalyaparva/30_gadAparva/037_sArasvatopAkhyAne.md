@@ -30,6 +30,11 @@ title_full = "037 विनशन, सुभूमिक, गन्धर्व,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Then Valadeva, O king, proceeded to Vinasana where the Sarasvati hath become invisible in consequence of her contempt for Sudras and Abhiras. And since the Sarasvati, in consequence of such contempt, is lost at that spot, the Rishis, for that reason, O chief of the Bharatas, always name the place as Vinasana. Having bathed in that tirtha of the Sarasvati, the mighty Baladeva then proceeded to Subhumika, situated on the excellent bank of the same river.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विनशनं राजन् जगामाथ हलायुधः।  
@@ -89,6 +94,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There many fair-complexioned Apsaras, of beautiful faces, are always engaged in sports of a pure character without any intermission.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र चाप्सरसः शुभ्रा नित्यकालमतन्द्रिताः ॥ ३ ॥  
@@ -120,6 +130,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The gods and the Gandharvas, every month, O ruler of men, repair to that sacred tirtha which is the resort of Brahman himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र देवाः सगन्धर्वा मासि मासि जनेश्वर ॥ ४ ॥  
@@ -145,6 +160,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Gandharvas and diverse tribes of Apsaras are to be seen there, O king, assembled together and passing the time as happily as they like.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +192,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There the gods and the Pitris sport in joy, with sacred and auspicious flowers repeatedly rained over them, and all the creepers also were adorned with flowery loads.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र मोदन्ति देवाश्च पितरश्च सवीरुधः ॥ ६ ॥  
@@ -197,6 +222,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And because, O king, that spot is the beautiful sporting ground of those Apsaras, therefore is that tirtha on the excellent bank of the Sarasvati called Subhumika.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +255,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Baladeva of Madhu's race, having bathed in that tirtha and given away much wealth unto the Brahmanas, heard the sound of those celestial songs and musical instruments. He also saw there many shadows of gods, Gandharvas, and Rakshasas.
+
+The son of Rohini then proceeded to the tirtha of the Gandharvas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +293,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There many Gandharvas headed by Viswavasu and possessed of ascetic merit, pass their time in dance and song of the most charming kind. Giving away diverse kinds of wealth unto the Brahmanas, as also goats and sheep and kine and mules and camels and gold and silver, and feeding many Brahmanas and gratifying them with many costly gifts that were desired by them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वावसुमुखास्तत्र गन्धर्वास्तपसान्विताः ॥ १० ॥  
@@ -283,6 +325,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Baladeva of Madhu's race proceeded thence, accompanied by many Brahmanas and eulogised by them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +361,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Leaving that tirtha resorted to by Gandharvas, that mighty-armed chastiser of foes, having but one earring, then proceeded to the famous tirtha called Gargasrota.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् गन्धर्वतीर्थाच्च महाबाहुररिंदमः ॥ १३ ॥  
@@ -342,6 +394,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, in that sacred tirtha of the Sarasvati, the illustrious Garga of venerable years and soul cleansed by ascetic penances, O Janamejaya, had acquired a knowledge of Time and its course, of the deviations of luminous bodies (in the firmament), and of all auspicious and inauspicious portents. That tirtha, for this reason, came to be called after his name as Gargasrota.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +433,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There, O king, highly blessed Rishis of excellent vows always waited upon Garga, O lord, for obtaining a knowledge of Time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गर्गं महाभागमृषयः सुव्रता नृप।  
@@ -402,6 +464,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Smeared with white sandal-paste, O king, Baladeva, repairing to that tirtha, duly gave away wealth unto many ascetics of cleansed souls. Having given also many kinds of costly viands unto the Brahmanas, that illustrious one attired in blue robes then proceeded to the tirtha called Sankha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +500,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, on the bank of the Sarasvati, that mighty hero having the palmyra on his banner beheld a gigantic tree, called Mohasankha, tall as Meru, looking like the White-mountain, and resorted to by Rishis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +538,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There dwell Yakshas, and Vidyadharas, and Rakshasas of immeasurable energy and Pisachas of immeasurable might, and Siddhas, numbering thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यक्षा विद्याधराश्चैव राक्षसाश्चामितौजसः ॥ २१ ॥  
@@ -497,6 +574,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All of them, abandoning other kinds of food, observe vows and regulations, and take at due seasons the fruits of that lord of the forest for their sustenance and wander in separate bands, unseen by men, O foremost of human beings!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सर्वे ह्यशनं त्यक्त्वा फलं तस्य वनस्पतेः ॥ २२ ॥  
@@ -523,6 +605,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That monarch of the forest, O king, is known for this throughout the world!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +641,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That tree is the cause of this celebrated and sacred tirtha on the Sarasvati. Having given away in that tirtha many milch cows, and vessels of copper and iron, and diverse kinds of other vessels, that tiger of Yadu's race, Baladeva, having the plough for his weapon, worshipped the Brahmanas and was worshipped by them in return. He then, O king, proceeded to the Dwaita lake. Arrived there, Vala saw diverse kinds of ascetics in diverse kinds of attire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -613,6 +705,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in its waters, he worshipped the Brahmanas. Having given away unto the Brahmanas diverse articles of enjoyment in profusion, Baladeva then, O king, proceeded along the southern bank of the Sarasvati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव दत्त्वा विप्रेभ्यः परिभोगान् सुपुष्कलान् ॥ २८ ॥  
@@ -641,6 +738,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty-armed and illustrious Rama of virtuous soul and unfading glory then proceeded to the tirtha called Nagadhanwana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +777,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Swarming with numerous snakes, O monarch, it was the abode of Vasuki of great splendour, the king of the snakes. There 14,000 Rishis also had their permanent home. The celestials, having come there (in days of yore), had according to due rites, installed the excellent snake Vasuki as king of all the snakes. There is no fear of snakes in that place, O thou of Kuru's race!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र देवाः समागम्य वासुकिं पन्नगोत्तमम्।  
@@ -696,6 +803,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duly giving away many valuables there unto the Brahmanas, Baladeva then set out with face towards the east and reached, one after another, hundreds and thousands of famous tirthas that occurred at every step.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -730,6 +842,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in all those tirthas, and observing fasts and other vows as directed by the Rishis, and giving away wealth in profusion, and saluting all the ascetics who had taken up their residence there, Baladeva once more set out, along the way that those ascetics pointed out to him, for reaching that spot where the Sarasvati turns in an eastward direction, like torrents of rain bent by the action of the wind. The river took that course for beholding the high-souled Rishis dwelling in the forest of Naimisha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आप्लुत्य तत्र तीर्थेषु यथोक्तं तत्र चर्षिभिः।  
@@ -761,6 +878,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Always smeared with white sandalpaste, Vala, having the plough for his weapon, beholding that foremost of rivers change her course, became, O king, filled with wonder."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -802,6 +924,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Janamejaya said, "Why, O Brahmana, did the Sarasvati bend her course there in an easternly direction? O best of Adharyus, it behoveth thee to tell me everything relating to this! For what reason was that daughter of the Yadus filled with wonder?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -865,6 +992,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why, indeed, did that foremost of rivers thus alter her course?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उषित्वा च महाभागास्तस्मिन् सत्रे यथाविधि ॥ ४२ ॥  
@@ -894,6 +1026,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "Formerly, in the Krita age, O king, the ascetics dwelling in Naimisha were engaged in a grand sacrifice extending for twelve years. Many were the Rishis, O king, that came to that sacrifice. Passing their days, according to due rites, in the performance of that sacrifice, those highly blessed ones, after the completion of that twelve years' sacrifice at Naimisha, set out in large number for visiting the tirthas. In consequence of the number of the Rishis, O king, the tirthas on the southern banks of the Sarasvati all looked like towns and cities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषीणां बहुलत्वात्तु सरस्वत्या विशाम्पते।  
@@ -913,6 +1050,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those foremost of Brahmanas, O tiger among men, in consequence of their eagerness for enjoying the merits of tirthas, took up their abodes on the bank of the river up to the site of Samantapanchaka.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -934,6 +1076,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole region seemed to resound with the loud Vedic recitations of those Rishis of cleansed souls, all employed in pouring libations on sacrificial fires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जुह्वतां तत्र तेषां तु मुनीनां भावितात्मनाम्।  
@@ -953,6 +1100,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That foremost of rivers looked exceedingly beautiful with those blazing homa fires all around, over which those high-souled ascetics poured libations of clarified butter.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -977,6 +1129,13 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Valkhilyas and Asmakuttas, Dantolakhalinas, Samprakshanas and other ascetics, as also those that subsisted on air, and those that lived on water, and those that lived on dry leaves of trees, and diverse others that were observant of diverse kinds of vows, and those that forswore beds for the bare and hard earth, all came to that spot in the vicinity of the Sarasvati.
+
+And they made that foremost of rivers exceedingly beautiful, like the celestials beautifying (with their presence) the heavenly stream called Mandakini. Hundreds upon hundreds of Rishis, all given to the observance of sacrifices, came thither.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1008,6 +1167,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those practisers of high vows, however, failed to find sufficient room on the banks of the Sarasvati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतशश्च समापेतुर्ऋषयः सत्रयाजिनः ।  
@@ -1027,6 +1191,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Measuring small plots of land with their sacred threads, they performed their Agnihotras and diverse other rites.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1053,6 +1222,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The river Sarasvati beheld, O monarch, that large body of Rishis penetrated with despair and plunged into anxiety for want of a broad tirtha wherein to perform their rites.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तमृषिसंघातं निराशं चिन्तयान्वितम् ।  
@@ -1077,6 +1251,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For their sake, that foremost of streams came there, having made many abodes for herself in that spot, through kindness for those Rishis of sacred penances, O Janamejaya!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1109,6 +1288,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having thus, O monarch, turned her course for their sake, the Sarasvati, that foremost of rivers, once more flowed in a westerly direction, as if she said, 'I must go hence, having prevented the arrival of these Rishis from becoming futile!' This wonderful feat, O king, was accomplished there by that great river.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निवृत्य राजेन्द्र तेषामर्थे सरस्वती।  
@@ -1128,6 +1312,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even thus those receptacles of water, O king, were formed in Naimisha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1154,6 +1343,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, at Kurukshetra, O foremost of Kuru's care, do thou perform grand sacrifices and rites!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1197,6 +1391,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As he beheld those many receptacles of water and seeing that foremost of rivers turn her course, wonder filled the heart of the high-souled Rama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपस्पृश्य तु तत्रापि विधिवद् यदुनन्दनः।  
@@ -1229,6 +1428,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bathing in those tirthas duly and giving away wealth and diverse articles of enjoyment unto the Brahmanas, that delighter of Yadu's race also gave away diverse kinds of food and diverse desirable articles unto them. Worshipped by those regenerate ones, Vala, O king, then set out from that foremost of all tirthas on the Sarasvati (Sapta-Saraswat). Numerous feathery creatures have their home there. And it abounded with Vadari, Inguda, Ksamarya, Plaksha, Aswattha, Vibhitaka, Kakkola, Palasa, Karira, Pilu, and diverse other kinds of trees that grow on the banks of the Sarasvati. And it was adorned with forest of Karushakas, Vilwas, and Amratakas, and Atimuktas and Kashandas and Parijatas. Agreeable to the sight and most charming, it abounded with forests of plantains. And it was resorted to by diverse tribes of ascetics, some living on air, some on water, some on fruit, some on leaves, some on raw grain which they husked with the aid only of stones, and some that were called Vaneyas. And it resounded with the chanting of the Vedas, and teemed with diverse kinds of animals. And it was the favourite abode of men without malice and devoted to righteousness. Valadeva, having the plough for his weapon, arrived at that tirtha called Sapta-Saraswat, where the great ascetic Mankanaka had performed his penances and became crowned with success."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

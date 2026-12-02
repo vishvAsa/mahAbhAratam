@@ -51,6 +51,11 @@ title_full = "045 श्रीकृष्णके द्वारा शिश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said,--Hearing these words of Bhishma, the ruler of Chedi endued with exceeding prowess, desirous of combating with Vasudeva addressed him and said,--O Janarddana, I challenge thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः श्रुत्वैव भीष्मस्य चेदिराडुरुविक्रमः।  
@@ -133,6 +138,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Come, fight with me until I slay thee today with all the Pandavas. For, O Krishna, the sons of Pandu also, who disregarding the claims of all these kings, have worshipped thee who art no king, deserve to be slain by me along with thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्वां दासमराजानं बाल्यादर्चन्ति दुर्मतिम्।  
@@ -147,6 +157,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 त्वान्दासं त्वाम् अदासमिति छेदः । त्वा त्वाम् अन्दो बन्धः अन्दि बन्धने धातुः । तम् अस्यति क्षिपतीति अदा सम्बन्धनाशकं बाल्यादारभ्येति शेषः । दुर्मतिम् अनर्हं दुःस्थितां मतिं प्रवेष्टुम् अनर्हमित्यर्थः। अर्हवत्पूज्यवत् तेऽपि वध्याः । अवोपसर्गस्य भागुरिमतेन अकारलोपः पूर्ववदर्थः ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अपेत इति लोटि मध्यमपुरुषवचनम् ।
 </details>
 </details>
 
@@ -176,6 +191,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this is my opinion, O Krishna, that they who from childishness have worshipped thee, as if thou deservest it, although thou art unworthy of worship, being only a slave and a wretch and no king, deserve to be slain by me.' Having said this, that tiger among kings stood there roaring in anger.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततः कृष्णो मृदुपूर्वमिदं वचः।  
@@ -202,6 +222,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after Sisupala had ceased, Krishna addressing all the kings in the presence of the Pandavas, spoke these words in a soft voice.--'Ye kings, this wicked-minded one, who is the son of a daughter of the Satwata race, is a great enemy of us of the Satwata race; and though we never seek to injure him, he ever seeketh our evil.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +259,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This wretch of cruel deeds, ye kings, hearing that we had gone to the city of Pragjyotisha, came and burnt Dwaraka, although he is the son of my father's sister.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राग्ज्योतिषपुरं यातानस्मान् ज्ञात्वा नृशंसकृत्।  
@@ -259,6 +289,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+While king Bhoja was sporting on the Raivataka hill, this one fell upon the attendants of that king and slew and led away many of them in chains to his own city.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +321,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sinful in all his purpose, this wretch, in order to obstruct the sacrifice of my father, stole the sacrificial horse of the horse-sacrifice that had been let loose under the guard of armed men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वमेधे हयं मेध्यमुत्सृष्टं रक्षिभिर्वृतम्।  
@@ -306,6 +346,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Prompted by sinful motives, this one ravished the reluctant wife of the innocent Vabhru (Akrura) on her way from Dwaraka to the country of the Sauviras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौवीरान् प्रति यातां च बभ्रोरेष तपस्विनः।  
@@ -321,6 +366,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 सौवीरान् देशविशेषान् इतो हस्तिनापुरात् गतां प्रस्थिताम् । सौवीरात्प्रतिपत्तौ चेति पाठे प्रतिपत्तौ विवाहकाले बभ्रोर्यादवस्य ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सौवीरात्प्रतिपत्तौ च इत्यत्र प्रतिपत्तौ ऽपदॢ गतौऽ इति धातोः द्वारकां प्रत्यागमने सति, बभ्रोः बभ्रुनामकयादवस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -330,6 +380,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This injurer of his maternal uncle, disguising himself in the attire of the king of Karusha, ravished also the innocent Bhadra, the princess of Visala, the intended bride of king Karusha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +406,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 दोषान्तरमाह एष इति करूषो देशभेदः तद्राजार्थेऽण् मायां प्रतिच्छन्नः कपटेन तद्वेषं कृत्वेत्यर्थः । वैशालीं विशालपुरीं तदधिपस्य कन्याम् ॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+करूशार्थे दन्तवक्रार्थं, मातुलस्य वसुदेवस्य नृशंसकृत् निष्ठुरकारी ।
 </details>
 </details>
 
@@ -382,6 +442,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have patiently borne all these sorrows for the sake of my father's sister.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यन्ति हि भवन्तोऽद्य मय्यतीव व्यतिक्रमम्।  
@@ -407,6 +472,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is, however, very fortunate that all this hath occurred today in the presence of all the kings. Behold ye all today the hostility this one beareth towards me. And know ye also all that he hath done me at my back. For the excess of that pride in which he hath indulged in the presence of all these monarchs, he deserveth to be slain by me. I am ill able to pardon today the injuries that he hath done me. Desirous of speedy death, this fool had desired Rukmini.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं त्वस्य न शक्ष्यामि क्षन्तुमद्य व्यतिक्रमम्।  
@@ -426,6 +496,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the fool obtained her not, like a Sudra failing to obtain the audition of the Vedas."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +527,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"Hearing these words of Vasudeva, all the assembled monarchs began to reprove the ruler of Chedi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमादि ततः सर्वे सहितास्ते नराधिपाः।  
@@ -471,6 +551,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the powerful Sisupala, having heard these words, laughed aloud and spoke thus,--'O Krishna, art thou not ashamed in saying in this assembly, especially before all these kings that Rukmini (thy wife) had been coveted by me?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +712,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O slayer of Madhu, who else is there than thee, who regarding himself a man would say in the midst of respectable men that his wife had been intended for some body else?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृण्वन्तु मे महीपाला येनैतत् क्षमितं मया।  
@@ -665,6 +755,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा कहकर कुपित हुए शत्रुहन्ता यदुकुलतिलक भगवान् श्रीकृष्णने चक्रसे उसी क्षण चेदिराज शिशुपालका सिर उड़ा दिया॥२५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जिहीर्षया कन्यापहारेच्छया ।
 </details>
 </details>
 
@@ -747,6 +842,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Krishna, pardon me if thou pleasest, or pardon me not.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनभ्रे प्रववर्ष द्यौः पपात ज्वलिताशनिः।  
@@ -773,6 +873,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But angry or friendly, what canst thou do unto me?'
+
+"And while Sisupala was speaking thus, the exalted slayer of Madhu thought in his mind of the discus that humbleth the pride of the Asuras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः केचिन्महीपाला नाब्रुवंस्तत्र किंचन।  
@@ -792,6 +899,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as soon as the discus came into his hands, skilled in speech the illustrious one loudly uttered these words,--'Listen ye lords of earth, why this one had hitherto been pardoned by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -845,6 +957,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As asked by his mother, a hundred offences (of his) were to be pardoned by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहृष्टाः केशवं जग्मुः संस्तुवन्तो महर्षयः।  
@@ -872,6 +989,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even this was the boon she had asked, and even this I granted her.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -927,6 +1049,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That number, ye kings, hath become full.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1034,6 +1161,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 वहाँ शय्या, आसन और क्रीडाभवनोंकी संख्या बहुत थी। उनके निर्माणमें प्रचुर धन लगा था। चारों ओर घड़े, भाँति भाँतिके पात्र, कड़ाहे और कलश आदि सुवर्णनिर्मित सामान दृष्टिगोचर हो रहे थे। वहाँ राजाओंने कोई ऐसी वस्तु नहीं देखी, जो सोनेकी बनी हुई न हो।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परमानृजुः इत्यत्र परमश्चासौ अनृजुः वक्रश्चेति विग्रहः ।
+
+मातुलेयोऽस्य सङ्गर इत्यत्र अस्य मातुलेयः अहं सङ्गरे प्राप्ते सति वधार्हाणां आगसां शतं क्षन्तव्यमिति घोरैः समयैः बद्धोऽस्मीति योजना ।
+
+वासुदेवेन विश्रुता इत्यत्र विश्रुताः विशेषेण श्राविता इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1044,6 +1180,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall now slay him in your presence, ye monarchs.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1066,6 +1207,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said this, the chief of the Yadus, that slayer of all foes, in anger, instantly cut off the head of the ruler of Chedi by means of his discus. And the mighty-armed one fell down like a cliff struck with thunder.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णे शतसहस्रे तु विप्राणां भुञ्जतां तदा।  
@@ -1076,6 +1222,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 भोजन करनेवाले ब्राह्मणोंकी संख्या जब एक लाख पूरी हो जाती थी, तब वहाँ प्रतिदिन शंख बजाया जाता था।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तदा तद्वृष्णिवीरेण इत्यत्र स चासौ वृष्णिवीरश्च तद्वृष्णिवीरः तेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1085,6 +1236,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, the assembled kings then beheld a fierce energy, like unto the sun in the sky, issue out of the body of the king of Chedi, and O king, that energy then adored Krishna, possessed of eyes like lotus leaves and worshipped by all the worlds, and entered his body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1127,6 +1283,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the kings beholding the energy which entered that mighty-armed chief of men regarded it as wonderful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1190,6 +1351,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when Krishna had slain the king of Chedi, the sky, though cloudless, poured showers of rain, and blasting thunders were hurled, and the earth itself began to tremble.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं समुदितं सर्वं बहुगोधनधान्यवत्।  
@@ -1199,6 +1365,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार बहुत-सी गायों तथा धन-धान्यसे सम्पन्न उस समृद्धिशाली यज्ञमण्डपको देखकर सब राजाओंको बड़ा आश्चर्य होता था।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पराक्रमं च मार्गं च इत्यत्र परस्याक्रमणं पराक्रमं, एकग्रहदशाऽगभामौ ग्रहान्तरदशावाप्तिः । मार्गं वक्रावक्रगतिरूपमार्गम् । सन्निपातं पापडादिग्रहयोगम् । समुच्छ्रयं केन्द्राद्युच्चस्थानस्थितिम् । आरोहणं नीचस्थानादुच्चस्थानारोहणम् । अन्योन्यप्रतिसर्पणं ग्रहयोः परस्परयोजनम् । रश्मीनां व्यतिसंसर्गं नीचोच्चग्रहयोरेकराशौ मेलनम् । व्यायामं कालक्षेपेण फलदानम् । पीडनं सद्यः पीडनम् । दर्शनादर्शनानां दृश्यन्त इति व्युत्पत्त्या दृश्यादृश्यग्रहाणां दर्शनादर्शनं दृश्यस्य बृहस्पत्यादेः अदर्शनं मौढ्यसञ्ज्ञितं, अदृश्यस्य राह्वादेश्चन्द्रोपरागादौ दर्शनम् । हानिं हान्याख्यफलदत्वम् । वृद्धिं वृद्धिफलदत्वम् । हासं व्ययफलदत्वम् । वर्णस्थानं बृहस्पतियोगे ब्राह्मणानां, अङ्गारकयोगे क्षत्रियाणां, शनेश्चरादिग्रहयोगे वैश्यशूद्राणां फलं; उपरागादेः श्वेतिम्नि ब्राह्मणानां,  
+रक्तिम्नि क्षत्रियाणां, पीतिम्नि वैश्यानां, नीलिम्नि शूद्रादीनां फलं वा; कस्यचिद्ग्रहस्य श्वेतवर्णं वस्त्रपुष्पादिकं, कस्यचिद्रक्तं, कस्यचित्पीतं, कस्यचिन्नीलमिति वा वर्णस्थानम् । बलाबलं ग्रहाणां प्राबल्यं दौर्बल्यं च ।
 </details>
 </details>
 
@@ -1290,6 +1462,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There were some among the kings who spoke not a word during those unspeakable moments but merely sat gazing at Janarddana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भोजनं भोजनार्थिभ्यो दापयामास सर्वदा।  
@@ -1351,6 +1528,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And some there were that rubbed in rage their palms with their forefingers. And there were others who deprived of reason by rage bit their lips with their teeth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवैरन्यैश्च यक्षैश्च उरगैर्दिव्यमानुषैः ।  
@@ -1372,6 +1554,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And some amongst the kings applauded him of the Vrishni race in private.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1395,6 +1582,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And some there were that became excited with anger; while others became mediators.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदश्च जगौ तत्र तुम्बुरुश्च महाद्युतिः।  
@@ -1416,6 +1608,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great Rishis with pleased hearts praised Kesava and went away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतिहासपुराणानि आख्यानानि च सर्वशः।  
@@ -1435,6 +1632,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the high-souled Brahmanas and the mighty kings that were there, beholding Krishna's prowess, became glad at heart and praised him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1458,6 +1660,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira then commanded his brothers to perform without delay the funeral rites of king Sisupala, the brave son of Damaghosha, with proper respect. The sons of Pandu obeyed the behest of their brother. And Yudhishthira then, with all the kings, installed the son of king Sisupala in the sovereignty of the Chedis.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकेऽस्मिन् सर्वविप्राश्च वैश्याः शूद्राश्च सर्वशः।  
@@ -1470,6 +1677,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 इस जगत्‌में रहनेवाले समस्त ब्राह्मण, (क्षत्रिय,) वैश्य, शूद्र, सब प्रकारके म्लेच्छ तथा अग्रज, मध्यज और अन्त्यज आदि सभी वर्णोंके लोग उस यज्ञमें उपस्थित हुए थे। अनेक देशोंमें उत्पन्न विभिन्न जातिके लोगोंके शुभागमनसे युधिष्ठिरके उस राजभवनमें ऐसा जान पड़ता था कि यह समस्त लोक वहाँ उपस्थित हो गया है।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उत्पाद्यन्ते च लोकेऽस्मिन् इत्यत्र अरिष्टकाले अकस्मादुत्पाद्यन्त इत्युत्पाता इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1480,6 +1692,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then that sacrifice, O monarch, of the king of the Kurus possessed of great energy, blessed with every kind of prosperity, became exceedingly handsome and pleasing unto all young men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1502,6 +1719,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And commenced auspiciously, and all impediments removed, and furnished with abundance of wealth and corn, as also with plenty of rice and every kind of food, it was properly watched by Kesava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रवृत्तो यज्ञः स धर्मराजस्य धीमतः।  
@@ -1522,6 +1744,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Yudhishthira in due time completed the great sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1631,6 +1858,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty-armed Janarddana, the exalted Sauri, with his bow called Saranga and his discus and mace, guarded that sacrifice till its completion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युष्मत्प्रभावात् प्राप्तोऽयं राजसूयो महाक्रतुः।  
@@ -1705,6 +1937,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all the Kshatriya monarchs, having approached the virtuous Yudhishthira who had bathed after the conclusion of the sacrifice, said these words: 'By good fortune thou hast come out successful. O virtuous one, thou hast obtained the imperial dignity. O thou of the Ajamida race, by thee hath been spread the fame of thy whole race. And, O king of kings, by this act of thine, thou hast also acquired great religious merit. We have been worshipped by thee to the full extent of our desires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्ववभृथस्नातं धर्मात्मानं युधिष्ठिरम् ।  
@@ -1733,6 +1970,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We now tell thee that we are desirous of returning to our own kingdoms.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या वर्धसि धर्मज्ञ साम्राज्यं प्राप्तवानसि।  
@@ -1759,6 +2001,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee to grant us permission.'
+
+"Hearing these words of the monarchs, king Yudhishthira the just, worshipping each as he deserved, commanded his brothers, saying, 'These monarchs had all come to us at their own pleasure. These chastisers of foes are now desirous of returning to their own kingdoms, bidding me farewell.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वराष्ट्राणि गमिष्यामस्तदनुज्ञातुमर्हसि ।  
@@ -1783,6 +2032,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 प्रस्थिताः स्वानि राष्ट्राणि मामापृच्छ्य परन्तपाः।  
 अनुव्रजत भद्रं वो विषयान्तं नृपोत्तमान् ॥४५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+शीर्णपर्णप्रवाला इत्यत्र शीर्णपर्णाः पतितपर्णाः प्रवालाः पल्लवैवच्छोभमानाः, चैत्यगाः वृक्षगाः पर्णाश्च अपभ्रष्टप्रवालाः अपगतप्रवालाः  
+शुष्कपर्णा एव दृश्यन्ते, तत्र भावम् उत्पातसद्भावम् । हीयमानाः क्षीयमाणा वृक्षाः स्निग्धपत्रप्रवाला दृश्यन्ते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1792,6 +2047,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blest be ye, follow ye these excellent kings to the confines of our own dominions.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1818,6 +2078,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of their brother, the virtuous Pandava princes followed the kings, one after another as each deserved.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1871,6 +2136,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The powerful Dhrishtadyumna followed without loss of time king Virata: and Dhananjaya followed the illustrious and mighty charioteer Yajnasena; and the mighty Bhimasena followed Bhishma and Dhritarashtra: and Sahadeva, that master of battle, followed the brave Drona and his son; and Nakula, O king, followed Suvala with his son; and the sons of Draupadi with the son of Subhadra followed those mighty warriors--the kings of the mountainous countries.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलः सुबलं राजन् सहपुत्रं समन्वयात्।  
@@ -1899,6 +2169,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And other bulls among Kshatriyas followed other Kshatriyas. And the Brahmanas by thousands also went away, duly worshipped.
+
+"After all the Kings and the Brahmanas had gone away, the powerful Vasudeva addressing Yudhishthira said,--'O son of the Kuru race, with thy leave, I also desire to go to Dwaraka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वगच्छंस्तथैवान्यान् क्षत्रियान् क्षत्रियर्षभाः ।  
@@ -1920,6 +2197,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By great good fortune, thou hast accomplished the foremost of sacrifices--Rajasuya!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1947,6 +2229,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by Janarddana, Yudhishthira replied, 'Owing to thy grace, O Govinda. I have accomplished the great sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाचैवमुक्तस्तु धर्मराजो जनार्दनम् ।  
@@ -1967,6 +2254,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it is owing to thy grace that the whole Kshatriya world having accepted my sway, had come hither with valuable tribute. O hero, without thee, my heart never feeleth any delight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रं समग्रमपि च त्वत्प्रसादाद् वशे स्थितम्।  
@@ -1986,6 +2278,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How can I, therefore, O hero, give thee, O sinless one, leave to go?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2016,6 +2313,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But thou must have to go to the city of Dwaraka.' The virtuous Hari of worldwide fame, thus addressed by Yudhishthira, cheerfully went with his cousin to Pritha and said,--'O aunt, thy sons have now obtained the imperial dignity. They have obtained vast wealth and been also crowned with success. Be pleased with all this. Commanded by thee, O aunt, I desire to go to Dwaraka.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2050,6 +2352,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After this, Kesava bade farewell to Draupadi and Subhadra. Coming out then of the inner apartments accompanied by Yudhishthira, he performed his ablutions and went through the daily rites of worship, and then made the Brahmanas utter benedictions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2086,6 +2393,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the mighty armed Daruka came there with a car of excellent design and body resembling the clouds. And beholding that Garuda-bannered car arrived thither, the high-souled one, with eyes like lotus leaves, walked round it respectfully and ascending on it set out for Dwaravati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नातश्च कृतजप्यश्च ब्राह्मणान् स्वस्ति वाच्य च।  
@@ -2110,6 +2422,17 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 प्रदक्षिणमुपावृत्य समारुह्य महामनाः॥६१॥  
 प्रययौ पुण्डरीकाक्षस्ततो द्वारवतीं पुरीम्॥६२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वनस्पतिः पूज्यमान इत्यत्र अपूजितः पूजार्थं सङ्कल्पितः पूजामप्राप्तश्चेत्यर्थः ।
+
+न तं वृक्षं निपातयेत् इत्यत्र तं वृक्षं वृक्षान्तरे शिलया वा प्रतिरुद्धं दण्डरज्ज्वाद्युपायेन पुनर्निपातयेदित्यर्थः ।
+
+अथैनं छेदयेत् इत्यत्र एनं वृक्षं छेदयेत् पातार्थं मध्ये छेदयेत्, इन्धनार्थं वा छेदयेदित्यर्थः ।
+
+दैवतानां च पतनम् इत्यत्र उत्सवे उद्वह्य नीयमानानां देवानां ऽपतनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2124,6 +2447,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And king Yudhishthira the just, blessed with prosperity, accompanied by his brothers, followed on foot the mighty Vasudeva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2146,6 +2474,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 तं पद्भ्यानुवव्राज धर्मराजो युधिष्ठिरः।  
 भ्रातृभिः सहितः श्रीमान्वासुदेवं महाबलम् ॥६३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विकृतं यदि दृश्येत इत्यत्र विकृतं रावणहस्ताद्याकारेण जायमानो मृद्विकारः ।
+
+श्रेणीपदान् इत्यत्र श्रेणीभूतबहुपादयुक्ताः प्राणिनः । ऽचेरटेऽ इत्यपभ्रंशभाषा । दीपकान् तमसि दीपाकारेण ज्वलमानान् खद्योतान् सरीसृपप्राणिविशेषान् वा । ऽसण्णजिरिऽ इत्यपभ्रंशभाषा ।
+
+अभिन्नं वाऽप्यपकं वा इत्यत्र अभिन्नं वा पाकेन तण्डुलेषु विदारणरहितं वा, अपकं वा पाकरहितं वा, यत्र भाण्डे, अन्नम् उपचीयते अभिवर्धते । ते तण्डुलाः जीवन्ते वा तण्डुलीभावेनैव तिष्ठन्ति वा, म्रियन्ते वा तण्डुलीभावं त्यक्त्वा हस्तेन स्पर्शे सति चूर्णीभवन्ति वेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2155,6 +2492,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Hari with eyes like lotus leaves, stopping that best of cars for a moment, addressing Yudhishthira the son of Kunti, said,--'O king of kings, cherishest thou thy subjects with ceaseless vigilance and patience. And as the clouds are unto all creatures, as the large tree of spreading bough is unto birds, as he of a thousand eyes is unto the immortals, be thou the refuge and support of thy relatives. And Krishna and Yudhishthira having thus talked unto each other took each other's leave and returned to their respective homes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2210,6 +2552,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 त्वा त्वां संविदं समयम् ॥६६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उदपाने च यत्र इत्यत्र ऽपुंस्येवान्धुः प्रहिः कूपमुदपानं तु पुंसि वाऽ इत्यभिधानात् उदपाने कूपे । ततः कूपान्निर्गच्छेयुः । स्थावरेषु भूप्रदेशेषु प्रवर्तन्ते च ।
+
+विकृतानि प्रजायन्त इत्यत्र विकृतानि यथा भवन्ति तथा प्रजाकारेण जायन्ते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2220,6 +2569,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, after the chief of the Satwata race had gone to Dwaravati, king Duryodhana alone, with king Suvala's son, Sakuni,--these bulls among men,--continued to live in that celestial assembly house.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

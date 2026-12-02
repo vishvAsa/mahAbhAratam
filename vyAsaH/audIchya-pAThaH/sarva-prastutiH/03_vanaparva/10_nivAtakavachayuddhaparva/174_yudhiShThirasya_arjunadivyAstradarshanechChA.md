@@ -61,6 +61,11 @@ _अर्जुन कहते हैं—_ राजन्! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna continued, 'Then firmly confident, the sovereign of the celestials considering as his own, pertinently said these words unto me wounded by cleaving shafts, 'All the celestial weapons, O Bharata, are with thee, so no man on earth will by any means be able to over-power thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यान्यस्त्राणि सर्वाणि त्वयि तिष्ठन्ति भारत  
@@ -85,6 +90,11 @@ _अर्जुन कहते हैं—_ राजन्! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O son, when thou art in the field, Bhishma and Drona and Kripa and Karna and Sakuni together with other Kshatriyas shall not amount unto one-sixteenth part of thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +135,11 @@ _अर्जुन कहते हैं—_ राजन्! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the lord Maghavan granted me this golden garland and this shell, Devadatta, of mighty roars, and also his celestial mail impenetrable and capable of protecting the body.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +186,11 @@ _अर्जुन कहते हैं—_ राजन्! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Indra himself set on my (head) this diadem. And Sakra presented me with these unearthly apparels and unearthly ornaments, elegant and rare. In this manner, O king, (duly) honoured, I delightfully dwelt in Indra's sacred abode with the children of the Gandharvas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्पूजितस्तत्र सुखमस्म्युषितो नृप  
@@ -197,6 +217,11 @@ _अर्जुन कहते हैं—_ राजन्! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, well-pleased, Sakra, together with the celestials, addressed me, saying, 'O Arjuna, the time hath come for thy departure; thy brothers have thought of thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मामब्रवीच्छक्रः प्रीतिमानमरैः सह  
@@ -216,6 +241,11 @@ _अर्जुन कहते हैं—_ राजन्! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus, O Bharata, remembering the dissensions arising from that gambling, did I, O king, pass those five years in the abode of Indra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +272,11 @@ _अर्जुन कहते हैं—_ राजन्! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then have I come and seen thee surrounded by our brothers on the summit of this lower range of the Gandhamadana.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +305,11 @@ _अर्जुन कहते हैं—_ राजन्! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O Dhananjaya, by fortune it is that the weapons have been obtained by thee; by fortune it is that the master of the immortals hath been adored by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या धनंजयास्त्राणि त्वया प्राप्तानि भारत  
@@ -297,6 +337,11 @@ _युधिष्ठिर बोले—_ धनंजय! बड़े स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O repressor of foes, by fortune it is that the divine Sthanu together with the goddess had become manifest unto thee and been gratified by thee in battle, O sinless one; by fortune it is that thou hadst met with the Lokapalas, O best of the Bharatas. O Partha, by fortune it is that we have prospered; and by fortune it is that thou hast come back.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या च लोकपालैस्त्वं समेतो भरतर्षभ  
@@ -317,6 +362,11 @@ _युधिष्ठिर बोले—_ धनंजय! बड़े स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+To-day I consider as if the entire earth engarlanded with cities hath already been conquered, and as if the sons of Dhritarashtra have already been subdued.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य कृत्स्नां महीं देवीं विजितां पुरमालिनीम्  
@@ -336,6 +386,11 @@ _युधिष्ठिर बोले—_ धनंजय! बड़े स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Now, O Bharata, I am curious to behold those celestial weapons wherewith thou hadst slain the powerful Nivata-Kavachas.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +428,11 @@ _युधिष्ठिर बोले—_ धनंजय! बड़े स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Thereat Arjuna said, 'Tomorrow in the morning thou wilt see all the celestial weapons with which I slew the fierce Nivata-Kavachas.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वः प्रभाते भवान् द्रष्टा दिव्यान्यस्त्राणि सर्वशः  
@@ -397,6 +457,11 @@ _अर्जुन बोले—_ महाराज! कल सबेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Thus having related (the facts touching) the arrival, Dhananjaya passed that night there, together with all his brothers."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "092 घटोत्कचका दुर्योधन एवं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said,--"That arrowy shower, difficult of being borne by even the Danavas, king Duryodhana, however, (quietly) bore in that battle, like a gigantic elephant bearing a shower (from the blue).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तद् बाणवर्षं तु दुःसहं दानवैरपि।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then filled with anger and sighing like a snake, thy son, O bull of Bharata's race, was placed in a position of great danger. He then shot five and twenty sharp arrows of keen points.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्रोधसमाविष्टो निःश्वसन्निव पन्नगः।  
@@ -74,6 +84,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These, O king, fell with great force on that bull among Rakshasas, like angry snakes of virulent poison on the breast of Gandhamadana. Pierced with those shafts, blood trickled down the Rakshasa's body and he looked like an elephant with rent temples. Thereupon that cannibal set his heart upon the destruction of the (Kuru) king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +117,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he took up a huge dart that was capable of piercing even a mountain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैर्विद्धः स्रवन् रक्तं प्रभिन्न इव कुञ्जरः ॥ ४ ॥  
@@ -127,6 +147,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blazing with light, effulgent as a large meteor, it flamed with radiance like the lightning itself. And the mighty-armed Ghatotkacha, desirous of slaying thy son, raised that dart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +179,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that dart upraised, the ruler of the Vangas mounting upon an elephant huge as a hill, drove towards the Rakshasa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +213,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the field of battle, with the mighty elephant of great speed, Bhagadatta placed himself in the very front of Duryodhana's car. And with that elephant he completely shrouded the car of thy son. Beholding then the way (to Duryodhana's car) thus covered by the intelligent king of the Vangas, the eyes of Ghatotkacha, O king, became red in anger.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +268,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he ruled that huge dart, before upraised, at that elephant. Struck, O king, with that dart hurled from the arms of Ghatotkacha, that elephant, covered with blood and in great agony, fell down and died.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्यतां तां महाशक्तिं तस्मिंश्चिक्षेप वारणे ॥ १० ॥  
@@ -262,6 +302,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty king of the Vangas, however, quickly jumping down from that elephant, alighted on the ground.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतत्यथ गजे चापि वङ्गानामीश्वरो बली।  
@@ -281,6 +326,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Duryodhana then beholding the prince of elephants slain, and seeing also his troops broken and giving way, was filled with anguish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +352,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From regard, however, for a Kshatriya's duty as also his own pride, the king, though defeated, stood firm like a hill.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +385,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Filled with wrath and aiming a sharp arrow that resembled the Yuga fire in energy, he sped it at that fierce wanderer of the night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संधाय च शितं बाणं कालाग्निसमतेजसम्।  
@@ -350,6 +410,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that arrow, blazing as Indra's bolt, thus coursing towards him, the high-souled Ghatotkacha baffled it by the celerity of his movements.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमापतन्तं सम्प्रेक्ष्य बाणमिन्द्राशनिप्रभम् ।  
@@ -369,6 +434,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With eyes red in wrath, he once more shouted fiercely, frightening all thy troops, like the clouds that appear at the end of the Yuga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +461,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing those fierce roars of the terrible Rakshasa, Bhishma the son of Santanu, approaching the preceptor, said these words, 'These fierce roars that are heard, uttered by Rakshasas, without doubt indicate that Hidimva's son is battling with king Duryodhana. That Rakshasa is incapable of being vanquished in battle by any creature. Therefore, blessed be ye, go thither and protect the king. The blessed Duryodhana hath been attacked by the high-souled Rakshasa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +496,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, ye chastisers of foes, even this is our highest duty. ' Hearing those words of the grandsire, those mighty car-warriors without loss of time and with the utmost speed, proceeded to the spot when the king of the Kurus was.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +566,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They met Duryodhana and Somadatta and Valhika and Jayadratha; and Kripa and Bhurisravas and Salya, and the two princes of Avanti along with Vrihadvala, and Aswatthaman and Vikarna, and Chitrasena and Vivinsati. And many thousands of other car-warriors, including all those that followed them, proceeded, desirous of rescuing thy son Duryodhana who had been hotly pressed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणश्च सोमदत्तश्च बाह्लीकोऽथ जयद्रथः।  
@@ -509,6 +594,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that invincible division protected by those mighty car-warriors, coming towards him with hostile intentions, that best of Rakshasas, viz., the mighty-armed Ghatotkacha, stood firm like the Mainaka mountain, with a huge bow in hand, and surrounded by his kinsmen armed with clubs and mallets and diverse other kinds of weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +640,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then commenced a fierce battle, making the hair stand on end, between those Rakshasas on the one side and that foremost of Duryodhana's divisions on the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समभवद् युद्धं तुमुलं लोमहर्षणम्।  
@@ -569,6 +664,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the loud noise of twanging bows in that battle was heard, O king, on all sides resembling the noise made by burning bamboos.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +690,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the din produced by the weapons falling upon the coats of mail of the combatants resembled, O king, the noise of splitting hills.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्राणां पात्यमानानां कवचेषु शरीरिणाम्।  
@@ -609,6 +714,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the lances, O monarch, hurled by heroic arms, while coursing through the welkin, looked like darting snakes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +742,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, excited with great wrath and drawing his gigantic bow, the mighty-armed prince of the Rakshasas, uttering a loud roar, cut off, with a crescent-shaped arrow, the preceptor's bow in a rage. And overthrowing, with another broad-headed arrow, the standard of Somadatta, he uttered a loud yell. And he pierced Valhika with three shafts in the centre of the chest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परमसंक्रुद्धो विस्फार्य सुमहद् धनुः।  
@@ -654,6 +769,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he pierced Kripa with one arrow, and Chitrasena with three.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्लीकं च त्रिभिर्बाणैः प्रत्यविध्यत् स्तनान्तरे।  
@@ -673,6 +793,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with another arrow, well-armed and well-sped from his bow drawn to its fullest stretch, he struck Vikarna at the shoulder-joint. Thereupon the latter, covered with gore, sat down on the terrace of his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +819,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that Rakshasa of immeasurable soul, excited With rage, O bull of Bharata's race, sped at Bhurisravas five and ten shafts. These, penetrating through the latter's armour, entered the earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -722,6 +852,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He then struck the chariot of Vivingsati and Aswatthaman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -752,6 +887,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These fell down on the front of their cars, relinquishing the reins of the steeds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंधुराज्ञोऽर्धचन्द्रेण वाराहं स्वर्णभूषितम् ।  
@@ -771,6 +911,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With another crescent-shaped shaft he overthrew the standard of Jayadratha bearing the device of a boar and decked with gold. And with a second arrow he cut off the latter's bow. And with eyes red in wrath, he slew with four shafts the four steeds of the high-souled king of Avanti.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -792,6 +937,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with another arrow, O king, well-tempered and sharp, and shot from his bow drawn to its fullest stretch, he pierced king Vrihadvala. Deeply pierced and exceedingly pained, the latter sat down on the terrace of his car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णायतविसृष्टेन पीतेन निशितेन च।  
@@ -812,6 +962,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Filled with great wrath and seated on his car, the prince of the Rakshasas then shot many bright arrows of keen points that resembled snakes of virulent poison.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गाढविद्धो व्यथितो रथोपस्थ उपाविशत्।  
@@ -831,6 +986,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These, O king, succeeded in piercing Salya accomplished in battle."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

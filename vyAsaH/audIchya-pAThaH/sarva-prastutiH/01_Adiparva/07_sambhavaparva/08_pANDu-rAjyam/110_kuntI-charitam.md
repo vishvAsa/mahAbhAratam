@@ -33,6 +33,13 @@ title_full = "110 कुन्तीको दुर्वासासे मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+
+"Vaisampayana continued, 'There was amongst the Yadavas a chief named Sura. He was the father of Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूरो नाम यदुश्रेष्ठो वसुदेवपिताभवत्।  
@@ -57,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he had a daughter called Pritha, who was unrivalled for beauty on earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -83,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O thou of Bharata's race, Sura, always truthful in speech, gave from friendship this his firstborn daughter unto his childless cousin and friend, the illustrious Kuntibhoja--the son of his paternal aunt--pursuant to a former promise. And Pritha in the house of her adoptive father was engaged in looking after the duties of hospitality to Brahmanas and other guests.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्रजामथ तां कन्यां शूरोऽनुग्रहकाङ्क्षिणे।  
@@ -104,6 +121,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once she gratified by her attentions the terrible Brahmana of rigid vows, who was known by the name of Durvasa and was well-acquainted with the hidden truths of morality. Gratified with her respectful attentions, the sage, anticipating by his spiritual power the future (season of) distress (consequent upon the curse to be pronounced upon Pandu for his unrighteous act of slaying a deer while serving its mate) imparted to her a formula of invocation for summoning any of the celestials she liked to give her children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +152,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 धर्मे निगूढनिश्चयं बहिः क्रौर्यदर्शनपरत्वात् ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तच्छ्रुत्वा रक्षिण इत्यत्र तत् पतिव्रतामाण्डव्यसम्भाषणं, पक्षिपणागतऋषिसम्भाषणं च । ॥ इति पञ्चपञ्चाशोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -139,6 +166,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Rishi said, 'Those celestials that thou shall summon by this Mantra shall certainly approach thee and give thee children.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +186,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 आपद्धर्मान्ववेक्षयेति भावि सन्तानप्रतिबन्धस्यानागतावेक्षणेन । अभिचारोः वश्याकर्षणादि दृष्टफलं तद्युक्तम् ॥६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अभिचाराभिसंयुक्तम् इत्यत्र येषु देवेषु स्वस्याः मनः तेषां सर्वेषां ऽसृ गतौऽ इति धातोः अभितः सारः सरणं आगमनं तेनाभिसंयुक्तम् ।
 </details>
 </details>
 
@@ -191,6 +228,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Thus addressed by the Brahmana, the amiable Kunti (Pritha) became curious, and in her maidenhood summoned the god Arka (Sun).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथोक्ता सा तु विप्रेण कुन्ती कौतूहलान्विता।  
@@ -201,6 +243,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 ब्रह्मर्षि दुर्वासाके यों कहनेपर कुन्तीके मनमें बड़ा कौतूहल हुआ। वह यशस्विनी राजकन्या यद्यपि अभी कुमारी थी, तो भी उसने मन्त्रकी परीक्षाके लिये सूर्यदेवका आवाहन किया॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्य कौतूहलात् इत्यत्र तस्य मन्त्रस्य कौतूहलात् सामर्थ्य (शो)साधनात्कण्ठ्यात् । सत्येति पाठे सत्यं सामर्थ्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -210,6 +257,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as soon as he pronounced the Mantra, she beheld that effulgent deity--that beholder of everything in the world--approaching her. And beholding that extraordinary sight, the maiden of faultless features was overcome with surprise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +288,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the god Vivaswat (Sun) approaching her, said, 'Here I am, O black-eyed girl!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +344,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me what I am to do for thee.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +406,11 @@ _कुन्तीने कहा—_ शत्रुओंका नाश �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing this, Kunti said, 'O slayer of foes, a certain Brahamana gave me this formula of invocation as a boon, and, O lord, I have summoned thee only to test its efficacy. For this offence I bow to thee. A woman, whatever be her offence, always deserveth pardon.' Surya (Sun) replied, 'I know that Durvasa hath granted this boon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाहं सर्वमेवैतद् यद् दुर्वासा वरं ददौ।  
@@ -400,6 +467,13 @@ _सूर्यदेव बोले—_ शुभे! मैं यह सब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But cast off thy fears, timid maiden, and grant me thy embraces. Amiable one, my approach cannot be futile; it must bear fruit. Thou hast summoned me, and if it be for nothing, it shall certainly be regarded as thy transgression.'
+
+"Vaisampayana continued, 'Vivaswat thus spoke unto her many things with a view to allay her fears, but, O Bharata, the amiable maiden, from modesty and fear of her relatives, consented not to grant his request.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता बहुविधं सान्त्वपूर्वं विवस्वता।  
@@ -419,6 +493,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O bull of Bharata's race, Arka addressed her again and said, 'O princess, for my sake, it shall not be sinful for thee to grant my wish.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +543,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! भ�
 
 ‘सुन्दर मुख एवं सुन्दर भौंहोंवाली राजकुमारी! तुम्हारे लिये जैसे पुत्रका निर्माण होगा, वह सुनो—शुचिस्मिते! वह माता अदितिके दिये हुए दिव्य कुण्डलों और मेरे कवचको धारण किये हुए उत्पन्न होगा। उसका वह कवच किन्हीं अस्त्र-शस्त्रोंसे टूट न सकेगा। उसके पास कोई भी वस्तु ब्राह्मणोंके लिये अदेय न होगी। मेरे कहनेपर भी वह कभी अयोग्य कार्य या विचारको अपने मनमें स्थान न देगा। ब्राह्मणोंके याचना करनेपर वह उन्हें सब प्रकारकी वस्तुएँ देगा ही। साथ ही वह बड़ा स्वाभिमानी होगा।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आदित्ये कुण्डले बिभ्रत् इत्यत्र आदित्ये आदित्यस्य मम योग्ये ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -476,6 +560,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus speaking unto the daughter of Kuntibhoja, the illustrious Tapana--the illuminator of the universe--gratified his wish. And of this connection there was immediately born a son known all over the world as Karna accountred with natural armour and with face brightened by ear-rings. And the heroic Karna was the first of all wielders of weapons, blessed with good fortune, and endued with the beauty of a celestial child. And after the birth of this child, the illustrious Tapana granted unto Pritha her maidenhood and ascended to heaven. And the princess of the Vrishni race beholding with sorrow that son born of her, reflected intently upon what was then the best for her to do. And from fear of her relatives she resolved to conceal that evidence of her folly. And she cast her offspring endued with great physical strength into the water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +587,13 @@ _वैशम्पायनजी कहते हैं—_ भारत! भ�
 प्रकाशकर्मा तपनः सम्बभूव तया सह।  
 तत्र वीरः समभवत्सर्वशस्त्रभृतां वरः।  
 आमुक्तकवचः श्रीमान्देवगर्भः श्रियान्वितः॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+बुद्ध्यन्तरगता अपि इत्यत्र उन्मादादिवशात् अन्यबुद्धिं गता बुद्ध्यन्तरगताः ।
+
+न विधिं ग्रसते प्रज्ञा इत्यत्र विधिं दैवं स्वफाललेखनकर्तारं ब्रह्माणं वा । महता प्रयत्नेनापि परीक्षिता विधेरनतिक्रमात् । प्रज्ञां विधिं ग्रसते अत्येति । अस्यापीदमेवोदाहरणम् ।
 </details>
 </details>
 
@@ -538,6 +634,13 @@ _वैशम्पायनजी कहते हैं—_ भारत! भ�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उत्तम प्रकाशवाले भगवान् सूर्यने कुलीको पुनः कन्यात्व प्रदान किया। तत्पश्चात् तपनेवालोंमें श्रेष्ठ भगवान् सूर्य देवलोकमें चले गये॥२०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+करणात्वाच्च विदुर इत्यत्र करणत्वात् शूद्रयोनित्वात् । ‘करणः शूद्रयोनिजः’ इति वागुरिः । ॥ इति सम्भावे षट्पञ्चाशोऽध्यायः ॥  
+पैतृष्वसेयाय ततः सोऽनपत्याय वीर्यवान् । अग्रमग्रे प्रतिज्ञाय स्वस्यापत्यस्य वीर्यवान् ॥ अग्रजातां तु तां कन्यां अग्रानुग्रहकाङ्क्षया । अददात् कुन्तिभोजाय शूरो गोपतये सुताम् इत्यत्र वीर्यवान् स शूरः अनपत्याय पैतृष्वसेयाय गोपतये भूपतये कुन्तिभोजाय स्वस्यापत्यस्य मध्ये अग्रं प्रथमोत्पन्नमपत्यं अग्रे अपत्योत्पत्तेः पूर्वं प्रतिज्ञाय तुभ्यं दास्यामीति प्रतिज्ञाय पुनर्वीर्यवान् स शूरः अग्रानुग्रहकाङ्क्षया अग्रे उक्तस्य वाक्यस्य अनुग्रहः अनुकूलतया ग्रहणं तस्य काङ्क्षया अग्रजातां तां कन्यां अददात् कुन्तिभोजायैव अददादित्यन्वयः । पुत्रदानप्रतिज्ञायाः यथाप्रतिज्ञं दानस्य चान्यैर्दुष्करत्वात् उभयत्रापि वीर्यवानिति विशेषणम् ।  
+आमुक्तकवचः श्रीमान् इत्यत्र आमुक्तकवचः बद्धकवचः । ऽपरिणद्धं पिनद्धमामुक्तम्ऽ २ इति हलः ।
 </details>
 </details>
 
@@ -594,6 +697,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the well-known husband of Radha, of the Suta caste, took up the child thus cast into the water, and he and his wife brought him up as their own son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुत्सृष्टं जले गर्भ राधाभर्ता महायशाः।  
@@ -610,6 +718,12 @@ _वैशम्पायनजी कहते हैं—_ भारत! भ�
 तमुत्सृष्टं जले गर्भं राधाभर्ता महायशाः।  
 पुत्रत्वे कल्पयामास सभार्यः सूतनन्दनः॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+राधाभर्ता महायशा इत्यत्र राधाभर्ता अधिरथः ।  
+अपत्रपाभिभूतत्वात् इत्यत्र अपत्रपा लज्जा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -619,6 +733,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Radha and her husband bestowed on him the name of Vasusena (born with wealth) because he was born with a natural armour and ear-rings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +760,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! भ�
 
 वसुना कुण्डलकवचादि द्रव्येण बद्ध इति वसुषेणः ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समाहृतोऽयम् इत्यत्र वसुना द्रव्येण सह ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -650,6 +774,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And endued as he was born with great strength, as he grew up, he became skilled in all weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +801,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! भ�
 
 आपृष्ठतापात् मध्याह्नात् परत इत्यर्थः ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आपृष्ठतापा(दा)च्चादित्यम् इत्यत्र आपृष्ठतापात् पृष्ठतापपर्यन्तं पूर्वत उदितस्य सूर्यस्य पूर्वाभिमुखात् स्वरस्मात् पृष्ठतस्तापस्तपनं यावता भवति तावत्कालपर्यन्तं अपराह्नकालपर्यन्तमिति यावत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -681,6 +815,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of great energy, he used to adore the sun until his back was heated by his rays (i.e., from dawn to midday), and during the hours of worship, there was nothing on earth that the heroic and intelligent Vasusena would not give unto the Brahmanas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +858,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! भ�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 किसी समयकी बात है, सूर्यदेवने ब्राह्मणका रूप धारण करके कर्णको स्वप्नमें दर्शन दिया और इस प्रकार कहा—‘वीर! मेरी बात सुनो—आजकी रात बीत जानेपर सबेरा होते ही इन्द्र तुम्हारे पास आयेंगे। उस समय वे ब्राह्मण-वेषमें होंगे। यहाँ आकर इन्द्र यदि तुमसे भिक्षा माँगें तो उन्हें देना मत। उन्होंने तुम्हारे कवच और कुण्डलोंका अपहरण करनेका निश्चय किया है। अतः मैं तुम्हें सचेत किये देता हूँ। तुम मेरी बात याद रखना।’
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रियमस्तीति ब्राह्मणम् इत्यत्र प्रियं वस्तुनि मम प्रीतिरस्तीति कृत्वेत्यर्थः ।
 </details>
 </details>
 
@@ -809,6 +953,11 @@ _वैशम्पायनजी कहते हैं—_ स्वप्न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Indra desirous of benefiting his own son Phalguni (Arjuna), assuming the form of a Brahmana, approached Vasusena on one occasion and begged of him his natural armour.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमिन्द्रो ब्राह्मणो भूत्वा भिक्षार्थी समुपागमत्।  
@@ -851,6 +1000,14 @@ _वैशम्पायनजी कहते हैं—_ स्वप्न
 स्वशरीरात्समुत्कृत्य कवचं स्वं निसर्गजम्।  
 विप्ररूपाय शक्राय ददौ कर्णः कृताञ्जलिः॥२८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कर्णपाल्यौ च द्वे छित्त्वा इत्यत्र कर्णच्छिद्रानन्तरं कुण्डलादिधारणाय या कर्णाधोभागे लम्बमाना नाडी सा कर्णपाली इत्युच्यते । कर्णद्वयनाड्यपेक्षया कर्णपाल्याविति द्विवचनम् । ते द्वे अपि च्छित्त्वा प्रायच्छदिति सम्बन्धः । पुनस्तदैव तयोरभिनवरक्ताईत्वचोर्योगे कर्णभागेऽपि न न्यूनता जातेति ज्ञेयम् ।  
+॥ इति सप्तपञ्चाशोऽध्यायः ॥  
+॥ अथ अष्टपञ्चाशोऽध्यायः ॥  
+मद्राणां पुटभेदनम् इत्यत्र पुटभेदनं पट्टणम् । ऽपट्टणं पुटभेदनम्ऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -863,6 +1020,11 @@ _वैशम्पायनजी कहते हैं—_ स्वप्न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus asked Karna took off his natural armour, and joining his hands in reverence gave it unto Indra in the guise of a Brahmana. And the chief of the celestials accepted the gift and was exceedingly gratified with Karna's liberality.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -939,6 +1101,11 @@ _वैशम्पायनजी कहते हैं—_ तब देव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He therefore, gave unto him a fine dart, saying, 'That one (and one only) among the celestials, the Asuras, men, the Gandharvas, the Nagas, and the Rakshasas, whom thou desirest to conquer, shall be certainly slain with this dart.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवासुरमनुष्याणां गन्धर्वोरगरक्षसाम् ।  
@@ -958,6 +1125,11 @@ _वैशम्पायनजी कहते हैं—_ तब देव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The son of Surya was before this known by the name of Vasusena. But since he cut off his natural armour, he came to be called Karna (the cutter or peeler of his own cover).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "070 भीष्म और भीमसेनका घमास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Then Bhishma the son of Santanu fought fiercely, desirous of protecting the sons from the fear of Bhimasena.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकरोत् तुमुलं युद्धं भीष्मः शान्तनवस्तदा।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the battle that then took place between the kings of the Kaurava and the Pandava armies was awful in the extreme and destructive of great heroes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वाह्णे तन्महारौद्रं राज्ञां युद्धमवर्तत।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in that general engagement, so fierce and terrible, tremendous was the din that arose, touching the very heavens. And in consequence of the shrieks of huge elephants and the neigh of steeds and the blare of conches and beat of drums, the uproar was deafening.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +135,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fighting for the sake of victory, the mighty combatants endued with great prowess roared at one another like bulls in a cow-pen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युयुत्सवस्ते विक्रान्ता विजयाय महाबलाः।  
@@ -140,6 +160,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And heads cut off in that battle with keen-edged shafts, incessantly falling, created, O bull of Bharata's race, the appearance of a stony shower in the welkin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिरसां पात्यमानानां समरे निशितैः शरैः।  
@@ -159,6 +184,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, O bull of Bharata's race, innumerable were the heads lying on the field of battle, decked with ear-rings and turbans and resplendent with ornaments of gold. And the earth was covered with limbs cut off with broad-headed shafts, with heads decked with ear-rings, and with arms adorned with ornaments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +232,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in a moment the whole field was strewn over with bodies cased in mail, with arms decked with ornaments, with faces beautiful as the moon and having eyes with reddish corners, and with every limb, O king, of elephants, steeds and men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कवचोपहितैर्गात्रैर्हस्तैश्च समलंकृतैः ।  
@@ -223,6 +258,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the dust (raised by the warriors) looked like a thick cloud, and the bright implements of destruction, like flashes of lightning. And the noise made by the weapons resembled the roar of thunder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +290,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that fierce and awful passage-at-arms, O Bharata, between the Kurus and the Pandavas caused a very river of blood to flow there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सम्प्रहारस्तुमुलः कटुकः शोणितोदकः।  
@@ -269,6 +314,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in that terrible, fierce, and awful battle causing the hair stand on end, Kshatriya warriors incapable of defeat incessantly poured their arrowy showers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +380,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the elephants of both thy army and the enemy's, afflicted with those arrowy showers, shrieked aloud and ran hither and thither in fury. And in consequence of (the twang of) bows, endued with great energy, of fierce and heroic warriors excited with fury, and of flapping of their bow-strings against their leathern fences, nothing could be distinguished. And all over the field which looked like a lake of blood, headless trunks stood up, and the kings bent upon slaying their foes, rushed to battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थितेषु कबन्धेषु सर्वतः शोणितोदके।  
@@ -349,6 +404,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And brave warriors of immeasurable energy and possessed of arms resembling stout bludgeons, slew one another with arrows and darts and maces and scimitars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +450,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And elephants, pierced with arrows and deprived of riders to guide them with hooks, and steeds destitute of riders, wildly ran in all directions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पत्य निपतन्त्यन्ये शरघातप्रपीडिताः ।  
@@ -411,6 +476,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And many warriors, O best of the Bharatas, belonging to both thy army and that of the foe, deeply pierced with shafts jumped up and fell down.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +512,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in that encounter between Bhima and Bhishma, heaps of arms and heads, as also of bows and maces and spiked clubs and hands and thighs, of legs and ornaments and bracelets, were seen lying over the field. And here and there over the field, O king, were seen large bodies of unretreating elephants and steeds and cars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वानां कुञ्जराणां च रथानां चानिवर्तिनाम्।  
@@ -461,6 +536,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Kshatriya warriors, urged on by fate, slew one another with maces, swords, lances, and straight shafts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +588,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And others endued with great heroism and accomplished in fight, encountered one another with their bare arms that resembled spiked clubs made of iron.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुष्टिभिर्जानुभिश्चैव तलैश्चैव विशाम्पते ।  
@@ -548,6 +633,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And other heroic warriors of thy army, engaged with the combatants of the Pandava host, fought on slaying one another with clenched fists and knees, and slaps and blows, O king. And with the fallen and falling warriors and those weltering in agony on the ground, the field of battle everywhere became, O king, terrible to behold, and car-warriors, deprived of the cars and grasping excellent swords, rushed at one another, desirous of slaughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरथा रथिनश्चात्र निस्त्रिंशवरधारिणः ।  
@@ -568,6 +658,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then king Duryodhana, surrounded by a large division of Kalingas, and placing Bhishma ahead, rushed towards the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजा कलिङ्गैर्बहुभिर्वृतः।  
@@ -587,6 +682,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And so the Pandava combatants also, supporting Vrikodara, and owning fleet animals, rushed, excited with rage, against Bhishma."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

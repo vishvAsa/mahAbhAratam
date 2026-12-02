@@ -29,6 +29,11 @@ title_full = "030 अलर्कके ध्यान-योगका उद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Pitris said, 'In this connection is cited this old history. Having heard it, thou shouldst act according to it, O foremost of all regenerate persons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -53,6 +58,11 @@ _पितरोंने कहा—_ ब्राह्मणश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There was a royal sage of the name Alarka endued with the austerest of penances. He was conversant with all duties, truthful in speech, of high soul, and exceedingly firm in his vows.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +108,11 @@ _पितरोंने कहा—_ ब्राह्मणश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having, with his bow, conquered the whole Earth extending to the seas, and thereby achieved an exceedingly difficult feat, he set his mind on that which is subtle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +169,11 @@ _अलर्क कहने लगे—_ मुझे मनसे ही ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While sitting at the root of a tree, his thoughts, O thou of great intelligence, abandoning all those great feats, turned towards that which is subtle.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं चापलात् कर्म सर्वान् मर्त्यांश्चिकीर्षति।  
@@ -184,6 +204,15 @@ _अलर्क कहने लगे—_ मुझे मनसे ही ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Alarka said, 'My mind has become strong. Having conquered the mind, one's conquest becomes permanent. Though surrounded by foes, I shall (henceforth) shoot my arrows at other objects. Since in consequence of its unsteadiness, it sets all mortals to accomplish acts, I shall shoot very sharp-pointed shafts at the mind.'
+
+"The mind said, 'These arrows, O Alarka, will never pierce me through. They will pierce only thy own vital parts, Thy vital parts being pierced, thou shalt die. Do thou look out for other arrows with which to destroy me.' Hearing these words and reflecting upon them, he said as follows.
+
+"Alarka said, 'Smelling very many perfumes, the nose hankers after them only.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +276,11 @@ _मन बोला—_ अलर्क! तुम्हारे ये बा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence I shall shoot whetted arrows at the nose.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आघ्राय सुबहून् गन्धांस्तानेव प्रतिगृध्यति।  
@@ -272,6 +306,15 @@ _अलर्कने कहा—_ मेरी यह नासिका अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The nose said, 'These arrows will never cross through me, O Alarka. They will pierce only thy own vital parts, and thy vital parts being pierced, thou shalt die. Do thou look for other arrows with which to destroy me.'
+
+Hearing these words and reflecting upon them, he said as follows.
+
+"Alarka said, This one (viz., the tongue), enjoying savoury tastes, hankers after them only.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +373,11 @@ _नासिका बोली—_ अलर्क! ये बाण मेर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence I shall shoot whetted shafts at the tongue.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं स्वादून् रसान् भुक्त्वा तानेव प्रतिगृध्यति।  
@@ -355,6 +403,13 @@ _अलर्कने कहा—_ यह रसना स्वादिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The tongue said, 'These arrows, O Alarka, will not cross through me. They will only pierce thy own vital parts and thy vital parts being pierced, thou shalt die. Do thou look for other arrows with which to destroy me.' Hearing these words and reflecting upon them, he said as follows.
+
+"Alarka said, 'The skin, touching diverse objects of touch, hankers after them only.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +468,11 @@ _जिह्वा बोली—_ अलर्क! ये बाण मुझ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence, I shall tear off the skin with diverse arrows equipt with the feathers of the Kanka.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्पृष्ट्‌वा त्वग्विविधान् स्पर्शांस्तानेव प्रतिगृध्यति।  
@@ -438,6 +498,11 @@ _अलर्कने कहा—_ यह त्वचा नाना प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The skin said, 'These arrows will not, O Alarka, cross through me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +587,23 @@ _अलर्क बोले—_ यह श्रोत्र बारंब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They will pierce thy own vital parts only, and thy vital parts being pierced, thou shalt die. Do thou look for other arrows with which to destroy me.' Hearing these words and reflecting on them, he said as follows.
+
+"Alarka said, 'Hearing diverse sounds, (the ear) hankers after them only. Hence, I shall shoot whetted shafts at the ear.'
+
+"The ear said, 'These arrows will not, O Alarka, cross through me. They will pierce thy own vital parts only, and thy vital parts being pierced, thou shalt die. Do thou then look for other arrows with which to destroy me.' Hearing these words and reflecting upon them, he said as follows.
+
+"Alarka said, 'Seeing many colours, the eye hankers after them only. Hence, I shall destroy the eye with sharp-pointed arrows.'
+
+"The eye said. 'These arrows will not, O Alarka, cross through me at all. They will pierce thy own vital parts only, and thy vital parts being pierced, thou shalt die. Do thou then look for other arrows with which to destroy me!' Hearing these words and reflecting upon them, he said as follows.
+
+"Alarka said, 'This (viz., the understanding) forms many determinations with the aid of ratiocination. Hence, I shall shoot whetted arrows at the understanding.'
+
+"The understanding said, 'These arrows will not, O Alarka, cross through me at all. They will pierce thy vital parts only, and thy vital parts being pierced, thou shalt die.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेमे बाणास्तरिष्यन्ति मामलर्क कथंचन।  
@@ -579,6 +661,11 @@ _श्रोत्रने कहा—_ अलर्क! ये बाण म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou then look for other arrows with which to destroy me!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा रूपाणि बहुशस्तानेव प्रतिगृध्यति।  
@@ -611,6 +698,11 @@ _अलर्क बोले—_ यह आँख भी अनेकों ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Brahmana continued, 'Then Alarka, employing himself, even there, on penances difficult to perform and exceedingly austere, failed to obtain, by the high power (of his penances) arrows for casting at these seven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -669,6 +761,11 @@ _आँखने कहा—_ अलर्क! ये बाण मुझे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with puissance, he then, with mind well concentrated, began to reflect.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं निष्ठा बहुविधा प्रज्ञया त्वध्यवस्यति।  
@@ -694,6 +791,11 @@ _अलर्कने कहा—_ यह बुद्धि अपनी ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then O best of regenerate ones, Alarka, that foremost of intelligent men, having reflected for a long time, failed to obtain anything better than Yoga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -752,6 +854,11 @@ _ब्राह्मणने कहा—_ देवि! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Setting his mind on one object, he remained perfectly still, engaged in Yoga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुसमाहितचेतास्तु स ततोऽचिन्तयत् प्रभुः।  
@@ -779,6 +886,11 @@ _ब्राह्मणने कहा—_ देवि! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with energy, he quickly slew all the senses with one arrow, having entered by Yoga into his soul and thereby attained to the highest success. Filled with wonder, that royal sage then sang this verse: Alas, it is a pity that we should have accomplished all acts that are external! Alas, that we should have, endued with the thirst for enjoyment, courted (the pleasures of) sovereignty before now! I have learnt this afterwards.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -818,6 +930,11 @@ _ब्राह्मणने कहा—_ देवि! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no happiness that is higher than Yoga.--Do thou know this, O Rama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्मितश्चापि राजर्षिरिमां गाथां जगाद ह।  
@@ -839,6 +956,11 @@ _ब्राह्मणने कहा—_ देवि! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cease to slay the Kshatriyas. Do thou practise the austerest of penances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -864,6 +986,13 @@ _ब्राह्मणने कहा—_ देवि! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou wilt then attain to what is good.--Thus addressed by his grandsires, Jamadagni's son practised the austerest penances, and having practised them, that highly blessed one attained to that success which is difficult to reach.'" [^g14_14_30_17_n1]
+
+[^g14_14_30_17_n1]: The vocative, 'O foremost of regenerate ones' applies to Jamadagni's son. The narration is that of the Pitris. All the copies, however, represent this as the Brahmana's speech to his wife. Indeed, the Brahmana is only reciting to his wife the speech of the Pitris to Rama. The Yoga here spoken of is, as Nilakantha explains the Raja-Yoga. Previously, Alarka had been bent upon Hatha-Yoga which frequently ends in the destruction of the person practising it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

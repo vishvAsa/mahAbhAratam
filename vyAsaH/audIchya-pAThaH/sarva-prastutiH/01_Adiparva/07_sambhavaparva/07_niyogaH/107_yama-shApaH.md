@@ -58,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्‌वा रक्षिणस्तत्र तथा बहुतिथेऽहनि।  
@@ -77,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Thus asked, the tiger among Munis then answered those Rishis of ascetic wealth, 'Whom shall I blame for this? In fact, none else (than my own self) hath offended against me!' After this, O monarch, the officers of justice, seeing him alive, informed the king of it. The latter hearing what they said, consulted with his advisers, and came to the place and began to pacify the Rishi. fixed on the stake. And the king said, 'O thou best of Rishis, I have offended against thee in ignorance. I beseech thee to pardon me for the same.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee not to be angry with me.' Thus addressed by the king, the Muni was pacified. And beholding him free from wrath, the king took him up with the stake and endeavoured to extract it from his body. But not succeeding therein, he cut it off at the point just outside the body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्मयापकृतं मोहादज्ञानादृषिसत्तम ।  
@@ -138,6 +153,11 @@ _राजाने कहा—_ मुनिवर! मैंने मोह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Muni, with a portion of the stake within his body, walked about, and in that state practised the austerest of penances and conquered numberless regions unattainable by others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +203,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And for the circumstances of a part of the stake being within his body, he came to be known in the three worlds by the name of Ani-Mandavya (Mandavya with the stake within). And one day that Brahamana acquainted with the highest truth of religion went unto the abode of the god of justice. And beholding the god there seated on his throne, the Rishi reproached him and said, 'What, pray, is that sinful act committed by me unconsciously, for which I am bearing this punishment? O, tell me soon, and behold the power of my asceticism.'
+
+"The god of justice, thus questioned, replied, 'O thou of ascetic wealth, a little insect was once pierced by thee on a blade of grass. Thou bearest now the consequence of the act.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +286,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Rishi, as a gift, however small, multiplieth in respect of its religious merits, so a sinful act multiplieth in respect of the woe it bringeth in its train.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतङ्गिकानां पुच्छेषु त्वयेषीका प्रवेशिता।  
@@ -278,6 +310,11 @@ _धर्मराज बोले—_ तपोधन! तुमने फत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On hearing this, Ani-Mandavya asked, 'O tell me truly when this act was committed by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +367,11 @@ _अणीमाण्डव्यने पूछा—_ अच्छा, त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Told in reply by the god of justice that he had committed it, when a child, the Rishi said, 'That shall not be a sin which may be done by a child up to the twelfth year of his age from birth. The scriptures shall not recognise it as sinful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालो हि द्वादशाद् वर्षाज्जन्मतो यत् करिष्यति।  
@@ -362,6 +404,11 @@ _अणीमाण्डव्यने कहा—_ धर्मशास्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The punishment thou hast inflicted on me for such a venial offence hath been disproportionate in severity. The killing of a Brahmana involves a sin that is heavier than the killing of any other living being.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पेऽपराधेऽपि महान् मम दण्डस्त्वया कृतः।  
@@ -393,6 +440,11 @@ _अणीमाण्डव्यने कहा—_ धर्मशास्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shall, therefore, O god of justice, have to be born among men even in the Sudra order.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रयोनावतो धर्म मानुषः सम्भविष्यसि।  
@@ -423,6 +475,11 @@ _अणीमाण्डव्यने कहा—_ धर्मशास्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And from this day I establish this limit in respect of the consequence of acts that an act shall not be sinful when committed by one below the age of fourteen. But when committed by one above that age, it shall be regarded as sin.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +516,11 @@ _अणीमाण्डव्यने कहा—_ धर्मशास्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Cursed for this fault by that illustrious Rishi, the god of justice had his birth as Vidura in the Sudra order. And Vidura was well-versed in the doctrines of morality and also politics and worldly profit. And he was entirely free from covetousness and wrath. Possessed of great foresight and undisturbed tranquillity of mind, Vidura was ever devoted to the welfare of the Kurus.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

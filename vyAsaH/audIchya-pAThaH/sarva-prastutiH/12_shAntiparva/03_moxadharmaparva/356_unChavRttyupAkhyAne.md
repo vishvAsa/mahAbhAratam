@@ -29,6 +29,11 @@ title_full = "356 अतिथिके वचनोंसे संतुष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The host replied, 'I have heard these words of thine, that are so consoling, with as much gratification as is felt by a person heavily loaded when that load is taken off his head or shoulders.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिभारोऽद्य तस्यैव भारावतरणं महत्।  
@@ -55,6 +60,11 @@ _ब्राह्मणने कहा—_ अतिथिदेव! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The gratification that a traveller who has made a long journey on foot feels when he lies down on a bed, that which a person feels when he finds a seat after having stood for a long while for want of room, or that which is felt by a thirsty person when he finds a glass of cool water, or that which is felt by a hungry man when he finds savoury food set before him, or that which a guest feels when a dish of desirable food is placed before him at the proper time, or that which is felt by an old man when after long coveting he gets a son, or that which is experienced by one when meeting with a dear friend or relative about whom one had become exceedingly anxious, resembles that with which I have been filled in consequence of these words uttered by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +110,11 @@ _ब्राह्मणने कहा—_ अतिथिदेव! मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a person with upturned gaze I have heard what has fallen from thy lips and am reflecting upon their import.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्तचक्षुरिवाकाशे पश्यामि विमृशामि च।  
@@ -121,6 +136,11 @@ _ब्राह्मणने कहा—_ अतिथिदेव! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With these wise words of thine thou hast truly instructed me! Yes, I shall do what thou hast commanded me to do. Thou mayst go tomorrow at dawn, passing the night happily with me and dispelling thy fatigue by such rest. Behold, the rays of the divine Surya have been partially dimmed and the god of day is proceeding in his downward course!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +169,15 @@ _ब्राह्मणने कहा—_ अतिथिदेव! मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g12_12_356_1_n1]
+
+[^g12_12_356_1_n1]: It is desirable to note that the word atithi which is rendered guest here and elsewhere, means a person who enters without invitation the abode of a householder. Such an individual is adorable. All the deities reside in his person. He is supposed to favour the householder by giving him an opportunity of performing the rites of hospitality. Whatever the respect, however, that is paid to a guest, he cannot expect to be served with food till the householder, has done his best for serving him as sumptuously as his circumstances would permit. Hence, by the time the food is placed before him, the guest becomes very hungry.
+
+"Bhishma continued, 'Hospitably waited upon by that Brahmana, the learned guest, O slayer of foes, passed that night in the company of his host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तेन कृतातिथ्यः सोऽतिथिः शत्रुसूदन।  
@@ -169,6 +198,11 @@ _भीष्मजी कहते हैं—_ शत्रुसूदन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, both of them passed the night happily, conversing cheerfully with each other on the subject of the duties of the fourth mode of life, viz., Sannyasa (Renunciation). So engrossing was the nature of their conversation that the night passed away as if it were day.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्थधर्मसंयुक्तं तयोः कथयतोस्तदा ।  
@@ -188,6 +222,11 @@ _भीष्मजी कहते हैं—_ शत्रुसूदन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When morning came, the guest was worshipped with due rites by the Brahmana whose heart had been eagerly set upon the accomplishment of what (according to the discourse of the guest) was regarded by him to be beneficial for himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +249,11 @@ _भीष्मजी कहते हैं—_ शत्रुसूदन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having dismissed his guest, the righteous Brahmana, resolved to achieve his purpose, took leave of his kinsmen and relatives, and set out in due time for the abode of that foremost of Nagas, with heart steadily directed towards it.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

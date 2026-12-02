@@ -31,6 +31,11 @@ title_full = "039 द्रोणाचार्यद्वारा अर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Beholding that bull among men seated on the car in the habit of a person of the third sex, driving toward the Sami tree, having taken (the flying) Uttara up, all the great car-warriors of the Kurus with Bhishma and Drona at their head, became affrighted at heart, suspecting the comer to be Dhananjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा क्लीबवेषेण रथस्थं नरपुङ्गवम्।  
@@ -67,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing them so dispirited and marking also the many wonderful portents, that foremost of all wielders of arms, the preceptor Drona, son of Bharadwaja, said, 'Violent and hot are the winds that below, showering gravels in profusion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानवेक्ष्य हतोत्साहानुत्पातानपि चाद्भुतान् ।  
@@ -77,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 उन सब महारथियोंको हतोत्साह देख तथा अद्‌भुत उत्पातोंको भी देखकर शस्त्रधारियोंमें श्रेष्ठ भरद्वाजनन्दन आचार्य द्रोण बोले—॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तानवेक्ष्य महोत्पातान् इत्यत्र महोत्पातान् उल्कापातादीन्, उत्पातान् गोमायुरोदनादीन् । तान् स्वसैनिकान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -86,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sky also is overcast with a gloom of ashy hue.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +117,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 ‘इस समय कंकड़ बरसानेवाली प्रचण्ड एवं रूखी हवा चल रही है। राखके समान रंगवाले अन्धकारसे आकाश आच्छादित हो रहा है॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दक्षिणाः दक्षिणदिक्स्थाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -106,6 +131,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The clouds present the strange sight of being dry and waterless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +177,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Our weapons also of various kinds are coming out of their cases.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यादृशान्यत्र रूपाणि संदृश्यन्ते बहूनि च।  
@@ -163,6 +198,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 यादृशान्यत्र रूपाणि सन्दृश्यन्ते बहूनि च।  
 यत्ता भवन्तस्तिष्ठन्तु साध्वसं समुपस्थितम् ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एते भयं च तिष्ठन्ति इत्यत्र एते उत्पाताः भयं यथा भवति तथा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -172,6 +212,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The jackals are yelling hideously affrighted at the conflagrations on all sides. The horses too are shedding tears, and our banners are trembling though moved by none. Such being the inauspicious indications seen, a great danger is at hand. Stay ye with vigilance, Protect ye your own selves and array the troops in order of battle. Stand ye, expecting a terrible slaughter, and guard ye well the kine. This mighty bowman, this foremost of all wielders of weapons, this hero that hath come in the habit of a person of the third sex, is the son of Pritha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +243,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is no doubt of this.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष वीरो महेष्वासः सर्वशस्त्रभृतां वरः।  
@@ -219,6 +269,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then addressing Bhishma, the preceptor continued, 'O offspring of the Ganges, apparelled as a woman, this is Kiriti called after a tree, the son of the enemy of the mountains, and having on his banner the sign of devastator of the gardens of Lanka's lord.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +298,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 नदीजेति । हे नदीज गाङ्गेय हे भीष्म लङ्केशस्य रावणस्य वनं तस्यारिर्नाशको हनूमान् सः केतुर्ध्वजो यस्य सः लङ्केशवनारिकेतुः । नगो वृक्षस्तदाह्वयः वृक्षनामा । नामेति वितर्के निश्चितं वा अर्जुन इत्यर्थः ‘शैलवृक्षौ नगावगौ’ इत्यमरः । नगारिरिन्द्रस्तस्य सूनुः एष अङ्गनावेषधरः । किरीटी एतन्नामा यं जित्वा वः युष्माकं गाः धेनूः नेष्यति तं दुर्योधनमव पालय ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नदीजेति श्लोके हे नदीज भीष्म अयं लङ्केशवनारिकेतुः लङ्केशवनारिर्हनूमान् स एव केतौ यस्य, नगः अर्जुनवृक्षः तद्वदाह्वयो यस्य, नगानां पर्वतानां अरिः इन्द्रः तस्य सूनुः, गत्या पादविन्यासेन सुरेश इव, क्वचित् शिरोभागे अङ्गनेव वेणीधारणादिना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -252,6 +312,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vanquishing us he will surely take away the kine today! This chastiser of foes is the valiant son of Pritha surnamed Savyasachin. He doth not desist from conflict even with the gods and demons combined. Put to great hardship in the forest he cometh in wrath. Taught by even Indra himself, he is like unto Indra in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +339,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, ye Kauravas, I do not see any hero who can withstand him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लेशितश्च वने शूरो वासवेनापि शिक्षितः।  
@@ -294,6 +364,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is said that the lord Mahadeva himself, disguised in the attire of a hunter, was gratified by this son of Pritha in battle on the mountains of Himavat.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +395,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words, Karna said, 'You always censure us by speaking on the virtues of Falguna, Arjuna, however, is not equal to even a full sixteenth part of myself or Duryodhana!' And Duryodhana said, 'If this be Partha, O Radheya, then my purpose hath already been fulfilled, for then, O king, if traced out, the Pandavas shall have to wander for twelve years again.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदा भवान्‌ फाल्गुनस्य गुणैरस्मान् विकत्थसे।  
@@ -334,6 +414,13 @@ _कर्णने कहा—_ आचार्य! आप सदा हमा
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कला षोडशोऽंशः पूर्णः कृत्स्नः ॥१४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अतीतं चक्रमस्माकम् इत्यत्र अस्माकं चक्रं अस्मत्सम्बन्धि चक्रं चक्रवत्पुनर्वनवासाय परिवर्तनम् । समयः त्रयोदशवर्षात्मकः कालः । विषयान्तरं अज्ञातवासात् अन्यं ज्ञातवासाख्यविषयम् । शत्रुतः पाण्डवशत्रोर्दुर्योधनात् भयं ज्ञाते सति पुनर्वनवासो भविष्यतीति भीतिः ।
+
+दुर्योधनस्य मम च अपूर्णे न किलेति योजना ।
 </details>
 </details>
 
@@ -370,6 +457,15 @@ _दुर्योधनने कहा—_ राधानन्दन! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, if this one be any other person in a eunuch's garb, I will soon prostrate him on the earth with keen-edged arrows.' [^g4_4_39_1_n1] [^g4_4_39_1_n2]
+
+[^g4_4_39_1_n1]: Some texts read Diptasya for Diptayam.
+
+[^g4_4_39_1_n2]: This sloka does not occur in every text. This is a typical illustration of the round about way, frequently adopted by Sanskrit writers, of expressing a simple truth. The excuse in the present instance consists in Drona's unwillingness to identify the solitary hero with Arjuna, in the midst of all his hearers. Nadiji is an exclamation referring to Bhishma, the son of the river Ganga. Lankesa-vanari-ketu is simply 'ape-bannered,' or as rendered in the text, having the devastator of the gardens of Lanka's lord for the sign of his banner. Nagahvaya is 'named after tree' for Arjuna is the name of an Indian tree. Nagri-sunu is 'Indra's son',--Indra being the foe of mountain, for formerly it was he who cut off the wings of all mountains and compelled them to be stationary. He failed only in the case of Mainaka, the son of Himavat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैष कश्चिदेवान्यः क्लीबवेषेण मानवः।  
@@ -395,6 +491,11 @@ _दुर्योधनने कहा—_ राधानन्दन! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The son of Dhritarashtra, O chastiser of foes, having said this, Bhishma and Drona and Kripa and Drona's son all applauded his manliness!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् ब्रुवति तद् वाक्यं धार्तराष्ट्रे परंतप।  
@@ -414,6 +515,11 @@ _वैशम्पायनजी कहते हैं—_ परंतप! �
 <details><summary>अनुवाद (हिन्दी - समाप्ति) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार श्रीमहाभारत विराटपर्वके अन्तर्गत गोहरणपर्वमें उत्तर दिशाकी ओरसे गौओंके अपहरणके प्रसंगमें अर्जुनकी प्रशंसाविषयक उनतालीसवाँ अध्याय पूरा हुआ॥३९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भीष्मो द्रोण इत्यत्र भीष्मो द्रोण इति द्वौ कृपो द्रौणिश्चेति द्वौ पौरुषं दुर्योधनपराक्रमम् अवमर्शताम् अवामर्शितां विचारितवन्तौ ।
 </details>
 </details>
 

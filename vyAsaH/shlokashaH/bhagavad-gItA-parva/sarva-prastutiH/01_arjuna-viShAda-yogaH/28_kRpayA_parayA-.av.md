@@ -44,6 +44,11 @@ title = "28 कृपया परयाऽऽविष्टो"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Overcome by compassion, Arjuna became sad and spake thus :—'Beholding my own people standing to fight, O Kṛishṇa!,
+</details>
 </details>
 
 </div>
@@ -104,9 +109,26 @@ starts from 2.10.
 सर्वतोभाववाचिपरिशब्दप्रयोगः।
 </details>
 
+
 <details><summary>रामरायः - २८,२९</summary>
 
 दृष्ट्वेति, सीदन्तीति च। हे कृष्ण ! युयुत्सुं योद्धुमिच्छुं समुपस्थितम् युयुत्सया समागतमित्यर्थः। इमं स्वजनं दृष्ट्वा मम गात्राणि सीदन्ति अवसादं प्राप्नुवन्ति, मुखं च परिशुष्यति । मे शरीरे वेपथुः कम्पः, रोमहर्षो रोमाञ्चश्च जायते॥२८, २९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When the son of Kuntî saw all the kinsmen standing, he was overcome with deepest pity and said thus in sorrow:
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कृपयाति । तेषु परया कृपयाविष्टो भूत्वा विषीदन्निदं वक्ष्यमाणलक्षणं वचनमब्रवीत् । ‘तस्माच्च देवा बहुधा संप्रसूताः’ इति, ‘मुखादिन्द्रश्चाग्निश्च’ इत्यादिश्रुतिभ्यो देवतानां जनिश्रवणाज्जनिमतां तेषामनित्यत्वमागन्तु‌कैश्वर्यत्वं संसारित्वं फलदानेन बन्धकत्वं च विज्ञाय मुमुक्षुणा नित्यसुखार्थिना तद्यजने किमनेन दुःखान्तेन कर्मणेति परितापः कर्तव्य इति सूचयितुमर्जुनस्य स्वकर्तृकबन्धुजनवधनिमित्तकपरितापप्रकारमाहाऽध्यायसमाप्तेः—दृष्ट्वेति । युयुत्सुं सेनां सन्नह्य युयुत्सया समुपस्थितमिमं पुरःस्थं स्वजनं पितृपुत्रादिकं दृष्ट्वा मदीया इति ज्ञात्वा ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दृष्ट्वेत्यादि । युयुत्सुं समुपस्थितं स्वजनं दृष्ट्वा मम गात्राणि सीदन्ति व्यथामनुभवन्ति, मुखं च परिशुष्यति अनाईं भवतीत्यर्थः ॥ -२८,२८- ॥  
+गात्रव्यथादि शोकलिङ्गमुक्त्वा संप्रति वेपथुप्रभृतीनि शोकलिङ्गानि दर्शयति—
 </details>
 </details>
 
@@ -126,6 +148,11 @@ starts from 2.11.
 ॥1.28॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"At seeing these my kinsmen, O Krishna, that stand up eager to fight, my limbs fail and my mouth is parched, my body quivers and my hair stands on end; gandiva slips from my hand and my skin burns all over.
+</details>
 </details>
 
 </div>
@@ -141,6 +168,14 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अर्जुन उवाच
+
+दृष्ट्वेमान्स्वजनान्कृष्ण युयुत्सून्समवस्थितान् ।  
+सीदन्ति मम गात्राणि मुखं च परिशुष्यति ॥ २९ ॥
 </details>
 </details>
 
@@ -215,6 +250,13 @@ starts from 2.11.
 1.28 दृष्ट्वा having seen; इमम् these; स्वजनम् kinsmen; कृष्ण O Krishna
 (the dark one; He who attracts); युयुत्सुम् eager to fight; समुपस्थितम्
 arrayed.No Commentary.
+</details>
+
+<details><summary>Telang</summary>
+
+[^telang_1_p6_n3]
+
+[^telang_1_p6_n3]: The words in this list include all standing in similar relationships to those directly signified.
 </details>
 </details>
 

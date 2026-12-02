@@ -35,6 +35,11 @@ title_full = "032 नकुलके द्वारा पश्चिम द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--"I shall now recite to you the deeds and triumphs of Nakula, and how that exalted one conquered the direction that had once been subjugated by Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलस्य तु वक्ष्यामि कर्माणि विजयं तथा।  
@@ -59,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The intelligent Nakula, surrounded by a large host, set out from Khandavaprastha for the west, making this earth tremble with the shouts and the leonine roars of the warriors and the deep rattle of chariot wheels.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +116,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the hero first assailed the mountainous country called Rohitaka that was dear unto (the celestial generalissimo) Kartikeya and which was delightful and prosperous and full of kine and every kind of wealth and produce.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बहुधनं रम्यं गवाढ्यं धनधान्यवत्।  
@@ -140,6 +155,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the encounter the son of Pandu had with the Mattamyurakas of that country was fierce. And the illustrious Nakula after this, subjugated the whole of the desert country and the region known as Sairishaka full of plenty, as also that other one called Mahetta. And the hero had a fierce encounter with the royal sage Akrosa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +197,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the son of Pandu left that part of the country having subjugated the Dasarnas, the Sivis, the Trigartas, the Amvashtas, the Malavas, the five tribes of the Karnatas, and those twice born classes that were called the Madhyamakeyas and Vattadhanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् दशार्णान् स जित्वा च प्रतस्थे पाण्डुनन्दनः।  
@@ -204,6 +229,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And making circuitous journey that bull among men then conquered the (Mlechcha) tribes called the Utsava-sanketas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनश्च परिवृत्याथ पुष्करारण्यवासिनः ॥ ८ ॥  
@@ -230,6 +260,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the illustrious hero soon brought under subjection the mighty Gramaniya that dwelt on the shore of the sea, and the Sudras and the Abhiras that dwelt on the banks of the Saraswati, and all those tribes that lived upon fisheries, and those also that dwelt on the mountains, and the whole of the country called after the five rivers, and the mountains called Amara, and the country called Uttarayotisha and the city of Divyakutta and the tribe called Dwarapala. And the son of Pandu, by sheer force, reduced to subjection the Ramathas, the Harahunas, and various kings of the west. And while staying there Nakula sent.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +324,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, messengers unto Vasudeva. And Vasudeva with all the Yadavas accepted his sway.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामठान् हारहूणांश्च प्रतीच्याश्चैव ये नृपाः ॥ १२ ॥  
@@ -319,6 +359,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the mighty hero, proceeding thence to Sakala, the city of the Madras, made his uncle Salya accept from affection the sway of the Pandavas. And, O monarch, the illustrious prince deserving the hospitality and entertainment at his uncle's hands, was well entertained by his uncle. And skilled in war, the prince, taking from Salya a large quantity of jewels and gems, left his kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चास्य गतभी राजन् प्रतिजग्राह शासनम्।  
@@ -340,6 +385,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 'पत्तनं पुटभेदनम्’ इत्यमरः ॥१४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मद्राणां पुटभेदनम् इत्यत्र पुटभेदनं पट्टणम् । २ऽपट्टणं पुटभेदनम्ऽ इत्यमरः ।
 </details>
 </details>
 
@@ -378,6 +428,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the son of Pandu then reduced to subjection the fierce Mlechchas residing on the sea coast, as also the wild tribes of the Palhavas, the Kiratas, the Yavanas, and the Sakas. And having subjugated various monarchs, and making all of them pay tributes, Nakula that foremost of the Kurus, full of resources, retraced his way towards his own city. And, O king, so great was the treasure which Nakula brought that ten thousand camels could carry it with difficulty on their backs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +486,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 करभाणाम् उष्ट्राणाम् ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कलभानाम् इत्यत्र तस्य नकुलस्य कोशम् आर्जितद्रव्यं कलभानां बालगजानां दशसहस्राणि ऊहुः । ऽवह प्रापणेऽ इति धातोः लिटि बहुवचनम् । ऊहुः निन्युरित्यर्थः ।  
+॥ इति अष्टत्रिंशोऽध्यायः ॥ दिग्विजयपर्व समाप्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -440,6 +501,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And arriving at Indraprastha, the heroic and fortunate son of Madri presented the whole of that wealth unto Yudhishthira.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +532,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus, O king, did Nakula subjugate the countries that lay to the west--the direction that is presided over by the god Varuna, and that had once before been subjugated by Vasudeva himself!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

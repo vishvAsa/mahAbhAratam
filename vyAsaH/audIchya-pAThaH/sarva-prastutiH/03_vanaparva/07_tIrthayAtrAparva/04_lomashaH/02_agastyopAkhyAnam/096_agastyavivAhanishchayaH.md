@@ -29,6 +29,11 @@ title_full = "096 इल्वल और वातापिका वर्ण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "After this the royal son of Kunti who was ever distinguished for his profuse gifts unto Brahmanas, proceeded to the asylum of Agastya and took up his abode in Durjaya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्प्रस्थितो राजा कौन्तेयो भूरिदक्षिणः।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was here that that foremost of speakers, king Yudhishthira asked Lomasa as to why Agastya had slain Vatapi there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैव लोमशं राजा पप्रच्छ वदतां वरः।  
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the king also enquired after the extent of that man-destroying Daitya's prowess, and the reason also of the illustrious Agastya's wrath being excited against that Asura.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus questioned, Lomasa said, 'O son of Kuru race, there was in the city called Manimati, in days of yore, a Daitya named Ilwala, whose younger brother was Vatapi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +151,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One day that son of Diti addressed the Brahmana endued with ascetic merit, saying, 'O holy one, grant me a son equal unto Indra.' The Brahmana, however, did not grant the Asura a son like Indra. And at this, the Asura was inflamed with wrath against the Brahmana. And from that day, O king, the Asura Ilwala became a destroyer of Brahmanas. And endued with power of illusion the angry Asura transformed his brother into a ram.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +217,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 
 स च इल्वलश्च ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समाह्वयति यं वाचा इत्यत्र यं पक्कीकृत्य ब्राह्मणैर्भुक्तं अत एव वैवस्वतक्षयं गतं मृतं अनुजं वातापिम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -201,6 +231,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Vatapi also capable of assuming any form at will, would immediately assume the shape of a ram. And the flesh of that ram, after being properly dressed, was offered to Brahmanas as food. And after they had eaten of it, they were slain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +258,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For whomsoever Ilwala summoned with his voice, he would come back to Ilwala even if he had gone to the abode of Yama, in re-embodied form endued with life, and show himself to Ilwala. And so having transformed the Asura Vatapi into a ram and properly cooked his flesh and feeding Brahmanas therewith, he would summon Vatapi. And the mighty Asura Vatapi, that foe of Brahmanas, endued with great strength and power of illusion, hearing, O king, those sounds uttered with a loud voice by Ilwala, and ripping open the flanks of the Brahmana would come laughingly out, O lord of earth! And it was thus, O monarch, that the wicked-hearted Daitya Ilwala, having fed Brahmanas, frequently took away their lives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +320,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Meanwhile, the illustrious Agastya beheld his deceased ancestors hanging in a pit with heads downwards.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगस्त्यश्चापि भगवानेतस्मिन् काल एव तु।  
@@ -323,6 +368,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 
 सोऽपृच्छदिति । तान् भवं लम्बमानेन रूपेण तेषामुद्भवम् अपृच्छत् । पृच्छतिर्द्विकर्मा । किमर्थं यूयं लम्बध्वमित्यपृच्छदित्यर्थः । ते ऋषयः कम्पिता इव सन्तस्ते तव सन्तानहेतोरयमस्माकं भव इति प्रत्यूचुरिति सम्बन्धः ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गच्छन्त इव किङ्करा इत्यत्र आर्तं दृष्ट्वा किं करोमीति विचारयन्तः कृपालवः किङ्कराः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -332,6 +382,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he asked those personages thus suspended in that hole, saying, 'What is the matter with you?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +412,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus questioned those utterers of Brahma replied, 'It is even for offspring.' And they also told him, 'We are your ancestors. It is even for offspring that we stay suspended in this pit. If O Agastya, thou canst beget us a good son, we may then be saved from this hell and thou also wilt obtain thy blessed state of those having offspring.' Endued with great energy and observant of truth and morality Agastya replied, saying, 'Ye Pitris, I will accomplish your desire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +463,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let this anxiety of yours be dispelled.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रसवसंतानं चिन्तयन् भगवानृषिः।  
@@ -418,6 +483,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 
 प्रसवसन्तानं सन्ततेरविच्छेदम् ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स चापि जनयामास इत्यत्रोक्तमेव प्रमेयं विस्तरेणाह- ततः प्रसवसन्तानमिति । प्रसवस्य सन्ततेः सन्तानं विस्तारम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -427,6 +497,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the illustrious Rishi then began to think of perpetuating his race. But he saw not a wife worthy of him on whom he himself could take his birth in the form of a son. The Rishi accordingly, taking those parts that were regarded as highly beautiful, from creatures possessing them, created therewith an excellent woman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +527,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Muni, endued with great ascetic merit, thereupon gave that girl created for himself to the king of the Vidharbhas who was then undergoing ascetic penances for obtaining offspring. And that blessed girl of sweet face (thus disposed of) then took her birth (in Vidarbha's royal line) and, beautiful as the effulgent lightning, her limbs began to grow day by day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +584,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as soon as that lord of earth--the ruler of the Vidarbhas--saw her ushered into life, he joyfully communicated the intelligence, O Bharata, unto the Brahmanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातमात्रां च तां दृष्ट्वा वैदर्भः पृथिवीपतिः।  
@@ -523,6 +608,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Brahmanas thereupon, O lord of earth, blessed the girl and they bestowed upon her the name Lopamudra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +659,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And possessed of great beauty, she began, O monarch, to grow quickly like unto a lotus in the midst of water or the effulgent flame of a fire. And when the girl grew and attained to puberty, a hundred virgins decked in ornaments and a hundred maids waited in obedience upon her blessed self.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां यौवनस्थां राजेन्द्र शतं कन्याः स्वलंकृताः।  
@@ -614,6 +709,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And surrounded by those hundred maids and virgins, she shone in their midst, endued as she was with bright effulgence, like Rohini in the firmament amid an inferior multitude of stars. And possessed as she was of good behaviour and excellent manners, none dared ask for her hand even when she attained to puberty, through fear of her father, the king of the Vidharbhas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यौवनस्थामपि च तां शीलाचारसमन्विताम्।  
@@ -634,6 +734,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Lopamudra, devoted to truth, surpassing the Apsaras even in beauty, gratified her father and relatives by means of her conduct.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु सत्यवती कन्या रूपेणाप्सरसोऽप्यति।  
@@ -653,6 +758,11 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And her father, beholding his daughter-the princess of Vidharbha-attain to puberty, began to reflect in his mind, saying, 'To whom should I give this daughter of mine?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -31,6 +31,11 @@ title_full = "010 भारतवर्षमें युगोंके अन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said,--'Tell me, O Sanjaya, of the period of life, the strength, the good and bad things, the future, past and present, of the residents, O Suta, of this Varsha of Bharata, and of the Himavat-varsha, as also of Hari-varsha, in detail."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भारतस्यास्य वर्षस्य तथा हैमवतस्य च।  
@@ -63,6 +68,11 @@ _धृतराष्ट्रने कहा—_ संजय! तुम भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said,--'O bull of Bharata's race, four Yugas set in Bharata's Varsha, viz., Krita, Treta, Dwapara, and Kali. The Yuga that sets in first is Krita.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चत्वारि भारते वर्षे युगानि भरतर्षभ।  
@@ -87,6 +97,11 @@ _संजयने कहा—_ कुरुकुलकी वृद्धि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Lord; after the expiry of Krita comes Treta; after expiry of Treta comes Dwapara; and after that last of all, sets in Kali.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +129,11 @@ _संजयने कहा—_ कुरुकुलकी वृद्धि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Four thousand years, O best of the Kurus, are reckoned as the measure of life, O best of kings, in the Krita epoch.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चत्वारि तु सहस्राणि वर्षाणां कुरुसत्तम।  
@@ -133,6 +153,11 @@ _संजयने कहा—_ कुरुकुलकी वृद्धि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Three thousand years is the period in Treta, O ruler of men. At present in Dwapara, persons live on Earth for two thousand years.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +184,11 @@ _संजयने कहा—_ कुरुकुलकी वृद्धि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In Kali, however, O bull of Bharata's race, there is no fixed limit of life's measure, in so much that men die while in the womb, as also soon after birth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +249,11 @@ _संजयने कहा—_ कुरुकुलकी वृद्धि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the Krita age, O king, men are born and beget children, by hundreds and thousands, that are of great strength and great power, endued with the attribute of great wisdom, and possessed of wealth and handsome features. In that age are born and begotten Munis endued with wealth of asceticism, capable of great exertion, possessed of high souls, and virtuous, and truthful in speech. The Kshatriyas also, born in that age are of agreeable features, able-bodied, possessed of great energy, accomplished in the use of the bow, highly skilled in battle and exceedingly brave. In the Treta age, O king, all the Kshatriya kings were emperors ruling from sea to sea. In Treta are begotten brave Kshatriyas not subject to any one, endued with long lives, possessed of heroism, and wielding the bow in battle with great skill.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महोत्साहा महात्मानो धार्मिकाः सत्यवादिनः।  
@@ -246,6 +281,11 @@ _संजयने कहा—_ कुरुकुलकी वृद्धि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When Dwapara sets in, O king, all the (four) orders born become capable of great exertion, endued with great energy, and desirous of conquering one another.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्ववर्णाश्च जायन्ते सदा चैव च द्वापरे।  
@@ -271,6 +311,11 @@ _संजयने कहा—_ कुरुकुलकी वृद्धि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The men born in Kali, O king, are endued with little energy, highly wrathful, covetous, and untruthful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजसाल्पेन संयुक्ताः क्रोधनाः पुरुषा नृप।  
@@ -290,6 +335,11 @@ _संजयने कहा—_ कुरुकुलकी वृद्धि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Jealousy, pride, anger, deception, malice and covetousness, O Bharata, are the attributes of creatures in the Kali age.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +365,11 @@ _संजयने कहा—_ कुरुकुलकी वृद्धि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The portion that remains, O king, of this the Dwapara age, is small, O ruler of men. The Varsha known as Haimavat is superior to Bharatavarsha, while Harivarsha is superior to Hainavatvarsha, in respect of all qualities.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

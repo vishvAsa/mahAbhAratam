@@ -40,6 +40,11 @@ title = "69 न च"
 
 18.69 There never exists nor has existed anyone other than such a person as described, who does greater service to Me than he. In the future too, there will not be another such. The first reference is to those who are not worthy to hear the Gita. It is meant to teach that explaining it to them is more displeasing to the Lord than not teaching to those who are worthy.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘There is not one among mankind who does Me dearer service than he; nor shall there be on earth any one dearer to Me than he.’
+</details>
 </details>
 
 </div>
@@ -116,11 +121,29 @@ possessing the aforesaid alities.\]
 नच कालान्तरे भवितेत्यावृत्त्या योज्यम्।
 </details>
 
+
 <details><summary>रामरायः - ६९</summary>
 
 नेति। मे मनुष्येषु तस्मादन्यः प्रियकृत्तमः कश्चिदपि नास्ति। भुवि मे तस्मादन्यः प्रियतरो न च भविता। यो गीतासम्प्रदाय- कृद् विद्वान् स एव मम वर्तमानकाले भविष्यत्काले वा अतिशयेन प्रियः, न तु तदन्यः कोऽपि मम प्रियतमः। ज्ञानिनः प्रियत्वं पूर्व- मुक्तं—स च मम प्रिय इति। यस्तु ज्ञानी सन् गीतासम्प्रदायं करोति पात्रे, स तु प्रियतम इतीहोच्यते। अन्यथा गीताशास्त्रप्रसङ्गो भुवि लुप्येत, यदि ज्ञानी किं मम शिष्योपदेशेनेति तूष्णीं तिष्ठेत्। तस्माज्ज्ञानिनः शिष्योपदेश आवश्यकः; स्वयं तीर्णः परान् तारयेदिति न्यायादिति भावः। वर्तमानेष्विति। मनुष्येष्वित्यस्य विशेषणम्। भविष्यत्यपि काल इति। भविष्यत्सु मनुष्येष्वपीत्यर्थः। लोकेऽस्मिन् इति। भूलोक इत्यर्थः। एवं ज्ञानिनो ज्ञानोपदेष्टुश्च भगवत्प्रियतमत्वादेव `–` ‘नारायणप्रियमनङ्गमदापहारं वाराणसीपुरपतिं भज विश्व- नाथम्’ इत्युक्तमभियुक्तैः शिवस्य विष्णुप्रियत्वम्॥६९॥
 
 [[१०१२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Nor is there any among men who does dearer service to Me than he; nor shall there be another on earth dearer to Me than he.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नचेति । यो ब्रह्मविद्यतिर्मुमुक्षुभ्यो निरुक्तविशेषणवद्भ्यो गीतां तदर्थं चोपद्दिशति तस्माद्गीताशास्त्रोपदेष्टुर्यतेरन्यः प्रियकृत्तमः मे प्रियमिष्टं मत्प्राप्तेरन्तरङ्गसाधनं श्रवणमननध्यानादिकं नित्यं प्रयत्नेन ये कुर्वन्ति ते प्रियकृतस्तेभ्यः सर्वेभ्योऽप्युत्तमः प्रियकृत् प्रियकृत्तमः । मनुष्येषु स्तोत्रमन्त्रजपपूजादिवहिरङ्गसाधनपरेषु कश्चिन्नास्ति । बहिरङ्गसाधनपरेभ्योऽन्तरङ्गसाधनपराः मम प्रियास्तेभ्यः सर्वेभ्यः प्रियो गीतार्थोपदेष्टा । यतः स्वयं तीर्णः परेषामपि तारणाय प्रवृत्तस्ते तु स्वतरण एव प्रवृत्तास्तस्मादयमेव प्रियकृत्तमो नान्यः कश्चिदिदानीमित्यर्थः । इतः परमपि मे मम तस्मान्मम भक्तेभ्यो गीताशास्त्रोपदेष्टुरन्यः प्रियतरः प्रियकृत्तरो भुवि भूलोके न भविता च न भविष्यति । संसारदुःखसागरनिमग्नान् मद्भक्तान् मुमुक्षून् दययैव ज्ञानशास्त्रार्थोपदेशेन यो ब्रह्मविद्यतिः समुद्धरति स एव कालत्रयेऽपि मम परमेश्वरस्य प्रियकृत्तम इति तात्पर्यार्थः ।  
+श्रद्धया भक्त्या च नित्यं यो मुमुक्षुर्गीतापारायणं करोति तस्य फलमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+न चेति । प्राणिमात्रेषु देवतिर्यङ्मनुष्येषु सर्ववेदान्तसिद्धान्तगीताशास्त्रसंप्रदायकृतः तस्मान्महानुभावान्मम परमेश्वरस्य कश्चिदप्यन्यः प्रियकृत्तमो न चास्ति लोके ऽस्मिन् भुवि तस्मादन्यः प्रियतरो न च भविता न भविष्यतीत्यर्थः ।  
+पाठयितुः फलमाह—
 </details>
 </details>
 
@@ -137,6 +160,11 @@ possessing the aforesaid alities.\]
 <details><summary>जयतीर्थः</summary>
 
 ॥18.69॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+And there is none among men, more than he, that does what is most dear to Me; and there will be none else (other than he) dearer to Me in the world.
 </details>
 </details>
 
@@ -225,6 +253,16 @@ possessing the aforesaid alities.\]
 मे of Me; प्रियकृत्तमः one who does dearer service; भविता shall be; न
 not; च and; मे of Me; तस्मात् than he; अन्यः another; प्रियतरः dearer;
 भुवि on the earth.Commentary He who hands down this Gita to My devotees does immense service to Me. He is very dear to Me. There is none in the present generation who des dearer service to Me; nor shall there be in future also in this world.Bhuvi On earth in this world.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There is none among men who does dearer service to Me than he, nor will there be any; and there is none on earth dearer to Me than he.
+</details>
+
+<details><summary>Telang</summary>
+
+No one amongst men is superior to him in doing what is dear to me. And there will never be another on earth dearer to me than he.
 </details>
 </details>
 

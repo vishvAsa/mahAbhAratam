@@ -36,6 +36,13 @@ title_full = "151 हिडिम्बके भेजनेसे हिडि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Hidimva-vadha Parva)
+
+"Vaisampayana said, 'Not far from the place where the Pandavas were asleep, a Rakshasa by name Hidimva dwelt on the Sala tree.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तेषु शयानेषु हिडिम्बो नाम राक्षसः।  
@@ -106,6 +113,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of great energy and prowess, he was a cruel cannibal of visage that was grim in consequence of his sharp and long teeth. He was now hungry and longing for human flesh. Of long shanks and a large belly, his locks and beard were both red in hue. His shoulders were broad like the neck of a tree; his ears were like unto arrows, and his features were frightful. Of red eyes and grim visage, the monster beheld, while casting his glances around, the sons of Pandu sleeping in those woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महावृक्षगलस्कन्धः शङ्‌कुकर्णो बिभीषणः ।  
@@ -132,6 +144,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He was then hungry and longing for human flesh.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरूपरूपः पिङ्गाक्षः करालो घोरदर्शनः।  
@@ -152,6 +169,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Shaking his dry and grizzly locks and scratching them with his fingers pointed upwards, the large-mouthed cannibal repeatedly looked at the sleeping sons of Pandu yawning wistfully at times.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वाङ्‌गुलिः स कण्डूयन् धुन्वन् रूक्षान् शिरोरुहान्।  
@@ -161,6 +183,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब अंगुलियोंको ऊपर उठाकर सिरके रूखे बालोंको खुजलाता और फटकारता हुआ वह विशाल मुखवाला राक्षस पाण्डवोंकी ओर बार-बार देखकर जँभाई लेने लगा॥६॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऊर्ध्वाङ्गुलिः सकण्डूय इत्यत्र सकण्डूयः कण्डूयनेन सहितः ।
 </details>
 </details>
 
@@ -191,6 +218,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of huge body and great strength, of complexion like the colour of a mass of clouds, of teeth long and sharp-pointed and face emitting a sort of lustre, he was ever pleased with human flesh.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +271,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 अष्टौ दंष्ट्राः सुतीक्ष्णाग्राश्चिरस्यापातदुःसहाः।  
 देहेषु मज्जयिष्यामि स्निग्धेषु पिशितेषु च॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मज्जयिष्यन्ति इत्यत्र मज्जयिष्यन्ति मङ्क्ष्यन्ति । स्वार्थिको णिच् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -248,6 +285,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And scenting the odour of man, he addressed his sister, saying, 'O sister, it is after a long time that such agreeable food hath approached me!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +336,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My mouth waters at the anticipated relish of such food. My eight teeth, so sharp-pointed and incapable of being resisted by any substance, I shall, today, after a long time, put into the most delicious flesh. Attacking the human throat and even opening the veins, I shall (today) drink a plentiful quantity of human blood, hot and fresh and frothy. Go and ascertain who these are, lying asleep in these woods. The strong scent of man pleaseth my nostrils. Slaughtering all these men, bring them unto me. They sleep within my territory. Thou needest have no fear from them. Do my bidding soon, for we shall then together eat their flesh, tearing off their bodies at pleasure.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हत्वैतान् मानुषान् सर्वानानयस्व ममान्तिकम्।  
@@ -334,6 +381,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after feasting to our fill on human flesh we shall then dance together to various measures!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्षयित्वा च मांसानि मानुषाणां प्रकामतः।  
@@ -357,6 +409,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Thus addressed by Hidimva in those woods, Hidimva, the female cannibal, at the command of her brother, went, O bull of Bharata's race, to the spot where the Pandavas were. And on going there, she beheld the Pandavas asleep with their mother and the invincible Bhimasena sitting awake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता हिडिम्बा तु हिडिम्बेन तदा वने।  
@@ -370,6 +427,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 भरतश्रेष्ठ! उस समय वनमें हिडिम्बके यों कहनेपर हिडिम्बा अपने भाईकी बात मानकर मानो बड़ी उतावलीके साथ उस स्थानपर गयी, जहाँ पाण्डव थे। वहाँ जाकर उसने कुन्तीके साथ पाण्डवोंको सोते और किसीसे परास्त न होनेवाले भीमसेनको जागते देखा॥१५-१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रास्येऽहं त्वां महाराजा इत्यत्र त्रास्ये रक्षिष्ये । ऽत्रैङ् परिपालनेऽ इति धातुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -379,6 +441,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding Bhimasena unrivalled on earth for beauty and like unto a vigorous Sala tree, the Rakshasa woman immediately fell in love with him, and she said to herself, 'This person of hue like heated gold and of mighty arms, of broad shoulders as the lion, and so resplendent, of neck marked with three lines like a conch-shell and eyes like lotus-petals, is worthy of being my husband. I shall not obey the cruel mandate of my brother. A woman's love for her husband is stronger than her affection for her brother. If I slay him, my brother's gratification as well as mine will only be momentary.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +498,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But if I slay him not, I can enjoy, with him for ever and ever.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +625,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus saying, the Rakshasa woman, capable of assuming form at will, assumed an excellent human form and began to advance with slow steps towards Bhima of mighty arms. Decked with celestial ornaments she advanced with smiles on her lips and a modest gait, and addressing Bhima said, 'O bull among men, whence hast thou come here and who art thou? Who, besides, are these persons of celestial beauty sleeping here? Who also, O sinless one, is this lady of transcendent beauty sleeping so trustfully in these woods as if she were lying in her own chamber? Dost thou not know that this forest is the abode of a Rakshasa. Truly do I say, here liveth the wicked Rakshasa called Hidimva. Ye beings of celestial beauty, I have been sent hither even by that Rakshasa--my brother--with the cruel intent of killing you for his food.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनाहं प्रेषिता भ्रात्रा दुष्टभावेन रक्षसा।  
@@ -604,6 +681,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But I tell thee truly that beholding thee resplendent as a celestial, I would have none else for my husband save thee! Thou who art acquainted with all duties, knowing this, do unto me what is proper. My heart as well as my body hath been pierced by (the shafts of) Kama (Cupid). O, as I am desirous of obtaining thee, make me thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् विज्ञाय धर्मज्ञ युक्तं मयि समाचर।  
@@ -623,6 +705,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, I will rescue thee from the Rakshasa who eateth human flesh. O sinless one, be thou my husband.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -681,6 +768,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We shall then live on the breasts of mountains inaccessible to ordinary mortals. I can range the air and I do so at pleasure. Thou mayest enjoy great felicity with me in those regions.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (एष ज्येष्ठो मम भ्राता मान्यः परमको गुरुः।  
@@ -702,6 +794,11 @@ _भीमसेन बोले—_ राक्षसी! ये मेरे 
 मातरं भ्रातरं ज्येष्ठं सुखसुप्तान्कथं त्विमान्।  
 परित्यजेत कोन्वद्य प्रभवन्निह राक्षसि॥३१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनिविष्टश्च तन्नाहम् इत्यत्र निवेशनं विवाहः अनिविष्टः अकृतोद्वाहः । परिवेत्ता ऽविट् लाभेऽ इति धातोः स्त्रीपरिग्रहकर्ता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -711,6 +808,13 @@ _भीमसेन बोले—_ राक्षसी! ये मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Hearing these words of hers, Bhima replied, 'O Rakshasa woman, who can, like a Muni having all his passions under control, abandon his sleeping mother and elder and younger brothers? What man like me would go to gratify his lust, leaving his sleeping mother and brothers as food for a Rakshasa?'
+
+"The Rakshasa woman replied, 'O, awaken all these, I shall do unto you all that is agreeable to thee! I shall certainly rescue you all from my cannibal brother?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +840,11 @@ _भीमसेन बोले—_ राक्षसी! ये मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhima then said, 'O Rakshasa woman, I will not, from fear of thy wicked brother, awaken my brothers and mother sleeping comfortably in the woods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -782,6 +891,11 @@ _भीमसेनने कहा—_ राक्षसी! मेरे भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O timid one, Rakshasas are never able to bear the prowess of my arms. And, O thou of handsome eyes, neither men, nor Gandharvas, nor Yakshas are able to bear my might.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि मे राक्षसा भीरु सोढुं शक्ताः पराक्रमम्।  
@@ -801,6 +915,11 @@ _भीमसेनने कहा—_ राक्षसी! मेरे भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O amiable one, thou mayst stay or go as thou likest, or mayst even send thy cannibal brother, O thou of delicate shape. I care not.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

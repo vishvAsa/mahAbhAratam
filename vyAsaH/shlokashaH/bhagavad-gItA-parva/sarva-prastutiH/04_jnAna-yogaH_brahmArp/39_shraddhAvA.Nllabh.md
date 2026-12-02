@@ -40,6 +40,11 @@ title = "39 श्रद्धावाल्ँलभते ज्ञानम�
 
 4.39 After attaining knowledge through instruction in the manner described, he must have firm faith in it and the possibility of its development into ripe knowledge. He must be intent on it, i.e., his mind must be focussed thereupon. He must control his senses and keep them away from all their objects. Soon will he then reach the aforesaid state of maturity and obtain knowledge. Soon after attaining such kind of knowledge, he will reach supreme peace, i.e., he attains the supreme Nirvana (realisation of the self).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Whoso is full of faith, is intent thereon, and is of subdued senses, he attains wisdom. Wisdom attained, soon after, attains he to Supreme Peace.'footnote{Cp. With XVIII-31.}
+</details>
 </details>
 
 </div>
@@ -158,6 +163,7 @@ is the most vicious thing. Why; The answer is being stated:
 किंचित्प्रसंख्यानादिकमपेक्षत इति भावः।
 </details>
 
+
 <details><summary>रामरायः - ३९</summary>
 
 श्रद्धावानिति। एकान्तेन नियमेनाव्यभिचारेणेत्यर्थः। मन्दप्रस्थानः मन्दप्रयाणः, गुर्वभिगमने त्वरारहित इत्यर्थः। तत्परः तस्मिन्नासक्तः। आसक्तिसत्त्वे गुरुं प्रति क्षिप्रं प्रयातीत्यभिप्रेत्याह— गुर्विति। अभियुक्तः आसमन्तात् सक्तः। 
@@ -173,6 +179,23 @@ is the most vicious thing. Why; The answer is being stated:
 क्षिप्रमिति। ‘तरति शोकमात्मवित्’‘ब्रह्मविद् ब्रह्मैव भवति,’‘तमेवं विदित्वा अतिमृत्युमेति’ इत्यादीनि शास्त्राणि, रज्जुयाथात्म्यज्ञानात् सर्पभ्रमनिवृत्तिवदात्मयाथात्म्यज्ञानात् संसारिभ्रमनिवृत्तिरित्यादयो न्यायाः, तत्प्रसिद्धो ज्ञानात् क्षिप्रं कैवल्यलाभः। एवकारान्न तु विलम्ब इत्यर्थः। ततश्च कर्मयोगादीनां चिरेण मोक्षप्रदानां व्यावृत्तिः। किञ्च क्षिप्रम् अव्यवधानेनेत्यर्थः। कर्मयोगादयस्तु ज्ञाननिष्ठाव्यवधानेन मोक्षं प्रयच्छन्ति, न तु साक्षादिति भावः॥३९॥
 
 [[२५५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+He obtains wisdom who is full of faith, who is devoted to it, and who has subdued the senses. Having obtained wisdom, he ere long attains to the Supreme Peace.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+श्रद्धावानिति । श्रद्धावान् ऽतत्त्वमसिऽ इति श्रुत्या ब्रह्मात्मैकत्वमुच्यते तदेव गुरुणोपदिश्यते । तत्र श्रुतिवाक्ये गुरूक्तौ च सत्यत्वबुद्धिः श्रद्धा ऽअस्तीत्येवोपलब्धव्यःऽ इति श्रवणात् । तादृश्यान्यभिचारिणी श्रद्धा यस्यास्ति स श्रद्धावान् । मुमुक्षोरवश्यं श्रद्धावत्त्वेन भवितव्यं तदभावे न किंचिदस्यतः श्रद्धा प्रयत्नेन संपादनीयेत्यर्थः । श्रद्धावत्त्वेऽपि बहिर्मुखस्य ज्ञानं न सिध्यत्यतस्तधित्येन भवितव्यमित्याह-संयतेन्द्रिय इति । संयतानि तत्तद्विषयेष्वप्रवर्त्तितान्युभयेन्द्रियाणि येन सः । संयतेन्द्रियत्वं यतेर्धर्मत्वेन सदा भवितव्यं बहिःप्रवृत्तिशून्यस्यैव ज्ञानं सिध्यति सिद्धं च तेनैव रक्षितव्यं भवति नान्यथा तिष्ठतीत्यर्थः । एवं च श्रद्धावत्त्वसंयतेन्द्रियत्वयोः सिद्धयोः सतोरप्यन्तर्विषयान्ध्यायतो यतेर्ज्ञानं न सिद्ध्यत्यतस्तद्राहित्येन भवितव्यमित्याह--तत्पर इति । सर्वदा तस्मिन्नेव वृत्तेरन्तर्बहिर्ब्रह्माकारत्वापादन एव पर आसक्तचित्तस्तत्परः । ब्रह्माकारवृत्तिपरत्वमेवासाधारणकारणं तेनैव विपरीतप्रत्ययाः सर्वे नश्यन्त्यनात्मवासनाश्च सर्वाः ज्ञानस्याप्रतिबद्धता च सिद्ध्यत्यतस्तदेव संपादनीयं मोक्षैकार्थिन इत्येवं नियतविशेषणत्रयसंपन्नो यो यतिः स एव ब्रह्मैवाहमस्मीत्यप्रतिबद्धं ज्ञानं लभते नान्यः शतधा श्रुतश्रावितवेदान्तोऽपि विद्वानित्यर्थः । एवं श्रद्धावत्त्वसंयतेन्द्रियत्वतत्परत्वादिसाधनसंपत्त्या दीर्घकालिक्या नित्यनिरन्तरं ब्रह्मनिष्ठया निष्पन्नं जगतश्च स्वस्य च ब्रह्मात्मनैवोपलभ्यमानत्वापादकं ज्ञानं लब्ध्वा ब्रह्मविद्यतिरचिरेणैवोत्तरक्षण एव परां संशयविपरीतभावनादिनिर्मुक्तज्ञानावभासितत्वाद्वस्तुस्वाभाव्याच्चाविद्यातत्कार्याभासशून्यां निरतिशयसुखात्मिकां ब्रह्मात्मनावस्थानलक्षणां शान्तिं मुक्तिं विदेहात्मिकां गच्छति । प्राप्नोतीत्यर्थः ।  
+ऽब्रह्मविदाप्नोति परंऽ, ऽज्ञात्वा देवं मुच्यते सर्वपाशैःऽ, ऽज्ञात्वा शिवं शान्तिमत्यन्तमेतिऽ, ऽतमेव विदित्वातिमृत्युमेतिऽ, ऽयएतद्विदुरमृतास्ते भवन्तिऽ, ऽये विदुर्यान्ति ते परंऽ, ऽततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम्ऽ इति, ऽब्रह्मविन्मुक्तो भवति ज्ञानवत्त्वाद्वामदेवाद्दिवत्ऽ इत्यादिश्रुतिस्मृतियुक्तिशतप्रसिद्धेः सम्यक्ज्ञानान्मोक्ष इत्येतस्मिन्नर्थे ब्राह्मणेन मोक्षककामेन अश्रद्धा वा संशयो वाप्यात्मज्ञानसंपादने प्रयत्नाभावो वा न कर्तव्यः कृतश्चेन्मोक्षो न लभ्यत इत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+श्रद्धावानिति । श्रुत्याचार्योपदिष्टे ऽर्थे श्रद्धा आस्तिक्यबुद्धिः यस्य सो ऽयं श्रद्धावान् प्रत्यगभिन्नब्रह्मज्ञानमवश्यं लभते । तादृशश्रद्धा केनोपायेन जायत इति तत्राह—तत्पर इति । गुरुरेव परो यस्य स तत्परः । गुरुसेवापरायणत्वात्तस्य श्रद्धोदेति । इन्द्रियद्वयव्यापृतैस्तत्परत्वं वा कथमिति तत्राह—संयतेन्द्रिय इति । येनेन्द्रियद्वयं संयतं भवति सो ऽयं संयतेन्द्रियः, संयतेन्द्रियत्वं तत्परत्वम् । श्रद्धावत्त्वं च ज्ञानोत्पत्तावन्तरङ्गसाधनमित्यर्थः । एवं साधनसाध्यज्ञानलाभे किं फलमिति तत्राह—शान्तिमिति । ब्रह्मज्ञानं लब्ध्वा ऽचिरेण तदुत्तरक्षणेनाविद्याद्वयतत्कार्यात्परां सर्वोत्कृष्टत्वेन विदेहकैवल्यरूपिणीं शान्तिमधिगच्छति । ज्ञानसमकालमेव मुक्तो भवतीत्यर्थः । ‘यत्र यत्र मृतो ज्ञानी परमाक्षरवित्सदा । परे ब्रह्मणि लीयेत न तस्योत्क्रान्तिरिष्यते । तद्ब्रह्माहमिति ज्ञात्वा ब्रह्म संपद्यते ध्रुवम् ॥ ’ इत्यादिश्रुतेः ।  
+अज्ञाश्रद्दधानसंशयात्मनामिहामुत्रापि सुखाभावं प्रकटयति—
 </details>
 </details>
 
@@ -193,6 +216,11 @@ is the most vicious thing. Why; The answer is being stated:
 ज्ञानस्य साधनमन्तरङ्गं श्रद्धादिकम्। विरोध्यज्ञानादिकं ज्ञानस्य फलं
 परमशान्त्यादिकम्। विरोधिनः फलं विनाशादिकमिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who is full of faith and is devoted to Me alone and has mastery over his senses, obtains wisdom, and ere long thereafter attains Moksha (supreme bliss.)
+</details>
 </details>
 
 </div>
@@ -202,12 +230,27 @@ is the most vicious thing. Why; The answer is being stated:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥4.39 4.40॥ श्रद्धावानिति। अज्ञ इति। अत्र च श्रद्धागमः तत्परव्यापारत्वं च झगित्येव आस्तिकत्वात् असंशयत्वे सति उत्पद्यते। तस्मादसंशयवता गुर्वागमादृतेन भाव्यम् संशयस्य सर्वनाशकत्वात् ससंशयो हि न किञ्चिज्जानाति अश्रद्दधानत्त्वात्। तस्मात् निःसंशयेन भाव्यम् इति वाक्यार्थः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 4.39 See Comment under 4.40
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यस्मात् ज्ञानेन तुल्यं पावकमन्यत् वस्तु जगति न सम्भवति तत् च अस्य  
+पावनत्वं योगसंसिद्धः ज्ञानसंस्कृतेन यथोक्तेन  
+कर्मसमाधिना सम्यक्सिद्धः  
+प्राप्तपरमात्मसमापत्तिलक्षणप्रकृष्टफलः सन् योगी कालेन  
+अभ्यासतीव्रत्वातीव्रत्वानुसारिणा शीघ्रेण चिरेण वा स्वयमेव  
+आत्मनैव लभते स्वीकरोति ॥ ३८ ॥
+
+तस्य च एवंप्रभावस्य ज्ञानस्य लाभक्रममाह -
+
+श्रद्धावांल्लभते ज्ञानं तत्परः संयतेन्द्रियः ।  
+ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति ॥ ३९ ॥
 </details>
 </details>
 
@@ -286,6 +329,16 @@ knowledge; लब्ध्वा having obtained; पराम् supreme; श�
 अचिरेण at once; अधिगच्छति attains.Commentary He who is full of faith;
 who constantly serves his Guru and hears his teachings; who has subdued the senses surely gets the knowledge and ickly attains the supreme peace or salvation (Moksha). All the above three alifications are indispensable for an aspirant if he wants to attain to the supreme peace of the Eternal ickly. One alifiaction alone will not suffice.
 (Cf.X.10;11)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The man of faith, zeal, and self-control attains knowledge; having attained knowledge, he immediately attains supreme Peace.
+</details>
+
+<details><summary>Telang</summary>
+
+He who has faith, whose senses are restrained, and who is assiduous, obtains knowledge. Obtaining knowledge, he acquires, without delay, the highest tranquillity.
 </details>
 </details>
 

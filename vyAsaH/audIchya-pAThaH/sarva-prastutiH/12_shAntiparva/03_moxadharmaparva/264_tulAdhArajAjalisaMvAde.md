@@ -127,6 +127,13 @@ _तुलाधारने कहा—_ ब्रह्मन्! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Tuladhara said, 'See with thy own eyes, O Jajali, who, viz., those that are good or those that are otherwise, have adopted this path of duty that I have spoken of. Thou shalt then understand properly how the truth stands. Behold, many birds are hovering in the sky. Amongst them are those that were reared on thy head, as also many hawks and many others of other species. Behold, O Brahmana, those birds have contracted their wings and legs for entering their respective nests. Summon them, O regenerate one! There those birds, treated with affection by thee, are displaying their love for thee that art their father. Without doubt, thou art their father, O Jajali! Do thou summon thy children.'
+
+"Bhishma continued, 'Then those birds, summoned by Jajali, made answer agreeably to the dictates of that religion which is not fraught with injury to any creature. All acts that are done without injuring any creature become serviceable (to the doer) both here and hereafter. Those acts, however, that involve injury to others, destroy faith, and faith being destroyed, involves the destroyer in ruin. The sacrifices of those that regard acquisition and non-acquisition in the same light, that are endued with faith that are self-restrained, that have tranquil minds, and that perform sacrifices from a sense of duty (and not from desire of fruit), become productive of fruit. Faith with respect to Brahma is the daughter of Surya, O regenerate one. She is the protectress and she is the giver of good birth. Faith is superior to the merit born of (Vedic) recitations and meditation. An act vitiated by defect of speech is saved by Faith. An act vitiated by defect of mind is saved by Faith. But neither speech nor mind can save an act that is vitiated by want of Faith. Men conversant with the occurrences of the past recite in this connection the following verse sung by Brahman. The offerings in sacrifices of a person that is pure (in body and acts) but wanting in Faith, and of another that is impure (in respect of their worthiness of acceptance). The food, again, of a person conversant with the Vedas but miserly in behaviour, and that of a usurer that is liberal in conduct, the deities after careful consideration, had held to be equal (in respect of their worthiness of acceptance). The' Supreme Lord of all creatures (viz., Brahman) then told them that they had committed an error. The food of a liberal person is sanctified by Faith. The food, however, of the person that is void of Faith is lost in consequence of such want of Faith. The food of a liberal usurer is acceptable but not the food of a miser. Only one person in the world, viz., he that is bereft of Faith, is unfit to make offerings to the deities. The food of only such a man is unfit to be eaten.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जाजलिना तेन समाहूताः पतत्त्रिणः।  
@@ -153,6 +160,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the opinion of men conversant with duties. Want of Faith is a high sin. Faith is a cleanser of sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +280,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like a snake casting off its slough, the man of Faith succeeds in casting off all his sin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजापतिस्तानुवाच विषमं कृतमित्युत ॥ १२ ॥  
@@ -326,6 +343,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The religion of abstention with Faith is superior to all things considered sacred. Abstaining from all faults of behaviour, he who betakes himself to Faith, becomes sanctified. What need hath such a person of penances, or of conduct, or of endurance? Every man has Faith. Faith, however, is of three kinds, viz., as affected by Sattwa, by Rajas and by Tamas, and according to the kind of Faith that one has, one is named.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्रद्धा परमं पापं श्रद्धा पापप्रमोचिनी।  
@@ -366,6 +388,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Persons endued with goodness and possessed of insight into the true import of morality have thus laid down the subject of duties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं तस्य तपसा कार्यं किं वृत्तेन किमात्मना।  
@@ -385,6 +412,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We have, as the result of our enquiries, got all this from the sage Dharmadarsana. O thou of great wisdom, betake thyself to Faith, for thou shalt then obtain that which is superior. He who has Faith (in the declarations of the Srutis), and who acts according to their import (in the belief that they are good for him), is certainly of righteous soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +438,23 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Jajali, he who adheres to his own path (under the influence of Faith) is certainly a superior person.' [^g12_12_264_2_n1] [^g12_12_264_2_n2] [^g12_12_264_2_n3] [^g12_12_264_2_n4] [^g12_12_264_2_n5] [^g12_12_264_2_n6]
+
+[^g12_12_264_2_n1]: Dharmasya vachanat kila is explained by the commentator as Dharmasya ahinsatmakasya samvandhino vachanat. I think the words may also mean, 'obeying the voice of Dharma.'
+
+[^g12_12_264_2_n2]: The two negatives in the second line amount to an affirmative assertion.
+
+[^g12_12_264_2_n3]: Vaivaswati is 'appertaining to Vivaswat or prakasarapachidatma', hence 'Brahma-vishayini. 'Daughter of Surya' means Sattwiki. Faith is vahirvangamanasi, i.e., is 'the outward form of speech and mind,' implying that it 'transcends (the merit born of) speech (recitation) and mind (meditation).'
+
+[^g12_12_264_2_n4]: 'Defects of speech' are the incorrect utterance of mantras. 'Defects of mind' are such as listlessness, haste, etc.
+
+[^g12_12_264_2_n5]: Kadarya is explained by the commentator as 'miserly.' I think it may be taken also in a more extended sense. Then again vardhushi is a usurer and not necessarily a dealer in corn.
+
+[^g12_12_264_2_n6]: The commentator is entirely silent upon this verse. The two Bengali versions have proceeded in two different ways. The four classes of persons indicated in the previous verses are (1) he that is destitute of faith but is (outwardly) pure, (2) he that has faith but is not (outwardly) pure, (3) a miserly person possessed of learning, and (4) a usurer endued with liberality. The answer of Brahman, without touching other points, refers particularly to faith. The liberal man's food is sanctified by faith. The food of him that has no faith is lost. For this reason, the liberal man's food, even if he happens to be a usurer, is worthy of acceptance, and not so the food of the miser even though he may be possessed of Vedic lore.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +482,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'After a short while, Tuladhara and Jajali, both of whom had been endued with great wisdom, ascended to heaven and sported there in great happiness, having reached their respective places earned by their respective acts. Many truths of this kind were spoken of by Tuladhara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +517,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That eminent person understood this religion (of abstention from injury) completely. These eternal duties were accordingly proclaimed by him. The regenerate Jajali, O son of Kunti, having heard these words of celebrated energy, betook himself to tranquillity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधार्थं च तुलाधारेण भाषितम् ॥ २१ ॥  
@@ -492,6 +551,13 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In this way, many truths of grave import were uttered by Tuladhara, illustrated by examples for instruction. What other truths dost thou wish to hear?'" [^g12_12_264_3_n1]
+
+[^g12_12_264_3_n1]: The commentator takes the word divam as implying hardakasam. They sported (not in the ordinary felicity of heaven but) in the puissance of Yoga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

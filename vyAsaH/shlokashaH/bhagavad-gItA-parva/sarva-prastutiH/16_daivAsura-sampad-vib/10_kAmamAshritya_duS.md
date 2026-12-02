@@ -41,6 +41,11 @@ title = "10 काममाश्रित्य दुष्पूरम्"
 16.10 Turning to 'insatiable desires,' viz., which concern objects impossible to get; seizing through 'delusion,' viz., through ignorance that such desires can be fulfilled only with 'unjustly acired wealth,' viz., with wealth unlawfully hoarded, and following impious vows, viz., associated with the vows prohibited in the Sastras; they do actions
 'that are full of ostentation, pride and arrogance.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Surrendered to unappeasable desires, seizing unlawful hold of things through (that) delusion; associated with hypocrisy, pride and passion; and practising unholy vows, they prevail.'
+</details>
 </details>
 
 </div>
@@ -114,9 +119,26 @@ actions in the world. Further,
 नरकेऽशुचावित्यग्रिमेणान्वयः।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 काममिति। विशेष्यपदमाह— ते चेति। आसुरा जनाः इत्यर्थः। ते दुष्पूरं काममाश्रित्य दम्भमानमदान्विताः अशुचिव्रताश्च सन्तो मोहादसद्ग्राहान् गृहीत्वा प्रवर्तन्ते। दुष्पूरमिति। ‘न जातु कामः कामानामुपभोगेन शाम्यति। हविषा कृष्णवर्त्मेव भूय एवाभि- वर्धते॥’ इति वचनादिति भावः। गृह्यन्ते जायन्ते\[ज्ञायन्ते\] एभिर्ज्ञेयाः इति ग्रहाः ज्ञानानि। त एव ग्राहाः, स्वार्थेऽण्। असन्तश्च ते ग्राहाश्चासद्ग्राहास्तान् असद्ग्राहान्। क्व प्रवर्तन्ते? अत आह— लोक इति॥१०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Filled with insatiable desires, full of hypocrisy, pride and arrogance, holding unwholesome views through delusion, they work with unholy resolve;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+काममिति । दुष्पूरं वर्षशतकोट्यादिविषयभोगेन पूरयितुं तर्पयितुमशक्यत्वात् दुष्पूरं काममेकमेवाश्रित्य नतु धर्मं । दम्भमानमदान्विताः दम्भो वहिर्धर्मिष्टत्वचिह्नं । मानः स्वस्मिन्नेवोत्कृष्टत्वाभिनिवेशः । मदो विद्यैश्वर्यादिकृतश्चित्तविकारः विवेकनाशहेतुः । स्वयमेतैरन्विता आसुरा मोहादसति सद्बुद्धिर्मोहोऽविवेकस्तस्मादसद्ग्राहान् असदनर्थमेव ग्राहयन्ति संभावयन्तीत्यसद्ग्राहास्तान्निश्चयान् वेदशास्त्रविरुद्धान् गृहीत्वा अशुचिव्रताः अशुचीन्यमङ्गलकराणि नरकाद्यनर्थकारणानि व्रतानि नियमा येषां तेऽशुचिव्रता भूत्वा जगतो नाशाय प्रवर्तन्ते ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+काममिति । अशुचीनि कलञ्जमद्यमांसविषयाणि व्रतानि येषां ते अशुचिव्रताः पुरुषा दुःखेनापि यस्य कुक्षिः न पूर्यते तं दुष्पूरमिच्छाविशेषं काममाश्रित्य, दम्भश्च मानश्च मदश्च दम्भमानमदाः, तैरन्विताः सन्तः मोहादनेन मन्त्रेणैतां देवतामुपास्य निध्यादीन् प्राप्स्याम इत्यसद्ग्राहान्दुरवग्रहान् स्वीकृत्य प्रवर्तन्ते ।  
+पुनर्विधाऽन्तरेण तानेव विशदयति—
 </details>
 </details>
 
@@ -137,6 +159,11 @@ actions in the world. Further,
 ब्रूमः किं तर्हि कामस्य प्रवृत्तिहेतुत्वे हेतुरयमुच्यत इति भावेनाऽऽह --
 **दुष्पूरो ही**ति। विशेषणमेव किं न स्यात्। कामस्य
 दुष्पूरत्वाव्यभिचारादिति भावेनाऽऽह -- **पाताल इवे**ति।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Giving themselves over (addicted to) the insatiable desire, possessed with vanity, conceit and pride, having imbibed wrong ideas through delusion, they proceed with impious undertakings (to seek paltry pleasures.)
 </details>
 </details>
 
@@ -236,6 +263,16 @@ avarice, and pride; and holding evil intention, these cruel men wander with impu
 दम्भमानमदान्विताः full of hypocrisy; pride and,arrogance; मोहात् through delusion; गृहीत्वा having held; असद्ग्राहान् evil ideas; प्रवर्तन्ते
 they work; अशुचिव्रताः with impure resolves.Commentary These soulless malevolent persons perform cruel and sinful actions. Their minds are saturated with vanity; conceit and arrogance. They entertain in their minds unholy resolves and unreasonable ideas. They harbour insatiable desires in their hearts. Just as a monkey becomes more and more intoxicated if wine if given to it; so also the older they grow the more and more arrogant and lustful do they become. They cause the ruin and death of those around them. They boast of their own actions and treat others with great contempt. They are very much attached to their bodies.
 They worship their bodies. Their passion is boundless. They are stupid and obstinate and so they have no firm determination.Desire is insatiable like fire. Enjoyment cannot bring about satisfaction of the desires. The more you enjoy; the stronger does the desire become. After an object is enjoyed; there springs up a desire to continue the enjoyment for ever. You take recourse to all sorts of devices to preserve the objects.Although a man is not righteous he pretends to be a man of righteousness. This is hypocrisy. Although a man is not worthy of being honoured; he claims to be so. This is Mana (pride). There is false dignity. Although a man does not possess great things he superimposes them on himself. This is Mada.These Asuras make impure resolves. I will worship such and such a deity by repeating such and such a Mantra and get hold of such and such a woman. I will repeat such and such a Mantra and kill such and such a man.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Resorting to insatiable desires, full of hypocrisy, pride and arrogance, they of impure vows act holding false views through delusion,
+</details>
+
+<details><summary>Telang</summary>
+
+Entertaining insatiable desire, full of vanity, ostentatiousness, and frenzy, they adopt false notions through delusion, and engage in unholy observances.
 </details>
 </details>
 

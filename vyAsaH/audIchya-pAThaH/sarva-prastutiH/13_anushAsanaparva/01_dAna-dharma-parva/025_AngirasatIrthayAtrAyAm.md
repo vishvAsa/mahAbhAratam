@@ -29,6 +29,11 @@ title_full = "025 विभिन्न तीर्थोंके माहा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'It has been said that sojourns to sacred waters as fraught with merit; that ablutions in such waters is meritorious; and that listening to the excellence of such waters is also meritorious. I desire to hear thee expatiate on this subject, O grandsire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीर्थानां दर्शनं श्रेयः स्नानं च भरतर्षभ।  
@@ -54,6 +59,11 @@ _युधिष्ठिरने पूछा—_ महाज्ञानी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee, O chief of Bharata's race, to mention to me the sacred waters that exist on this earth. I desire, O thou of great puissance, to hear thee discourse on this topic.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिव्यां यानि तीर्थानि पुण्यानि भरतर्षभ।  
@@ -78,6 +88,11 @@ _युधिष्ठिरने पूछा—_ महाज्ञानी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'O thou of great splendour, the following enumeration of the sacred waters on the Earth was made by Angiras. Blessed be thou, it behoveth thee to listen to it for thou shalt then earn great merit. Once on a time, Gautama of rigid vows, approaching the great and learned Rishi Angiras endued with tranquillity of soul, while he was dwelling in a forest, questioned him, saying,--O illustrious one, I have some doubts regarding the merits attaching to sacred waters and shrines. So I desire to hear thee discourse on that topic. Do thou, therefore, O ascetic, discourse to me. What merits are earned by a person in respect of the next world, by bathing in the sacred waters on the Earth, O thou of great wisdom? Do thou expound to me this truly and according to the ordinance.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +194,11 @@ _भीष्मजीने कहा—_ महातेजस्वी नर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Angiras said, 'A person by bathing for seven days in succession in the Chandrabhaga or the Vitasta whose waters are always seen to dance in waves, observing a fast the while, is sure to become cleansed of all his sins and endued with the merit of an ascetic.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्ताहं चन्द्रभागां वै वितस्तामूर्मिमालिनीम्।  
@@ -203,6 +223,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The very many rivers that flowing through Kasmira, fall into the great river called Sindhu (Indus). By bathing in these rivers one is sure to become endued with good character and to ascend to heaven after departing from this world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +254,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By bathing in Pushkara, and Prabhasa, and Naimisha, and the ocean, and Devika, and Indramarga, and Swarnavindu, one is sure to ascend to heaven being seated on a celestial car, and filled with transports of joy at the adorations of Apsara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +287,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By plunging in the waters of Hiranyavindu with a concentrated mind and reverencing that sacred stream, and bathing next at Kusesaya and Devendra, one becomes cleansed of all one's sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यबिन्दुं विक्षोभ्य प्रयतश्चाभिवाद्य च ॥ १० ॥  
@@ -283,6 +318,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Repairing to Indratoya in the vicinity of the mountains of Gandhamadana and next to Karatoya in the country called Kuranga, one should observe a fast for three days and then bathe in those sacred waters with a concentrated heart and pure body. By doing this, one is sure to acquire the merit of a Horse-sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +353,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in Gangadwara and Kusavarta and Vilwaka in the Nita mountains, as also in Kankhala, one is sure to become cleansed of all one's sins and then ascend to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गाद्वारे कुशावर्ते बिल्वके नीलपर्वते।  
@@ -338,6 +383,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If one becomes a Brahmacharin and subdues one's wrath, devotes oneself to truth and practises compassion towards all creatures, and then bathes in the Jala parda (Lake of Waters), one is sure to acquire the merit of a Horse-sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपां ह्रद उपस्पृश्य वाजिमेधफलं लभेत्।  
@@ -358,6 +408,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That part where Bhagirathi-Ganga flows in a northward direction is known as the union of heaven, earth, and the nether regions. Observing a fast for one month and bathing in that sacred Tirtha which is known to be acceptable to Maheswara, one becomes competent to behold the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +446,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One who gives oblations of water unto one's Pitris at Saptaganga and Triganga and Indramarga, obtains ambrosia for food, if one has still to undergo rebirth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तगङ्गे त्रिगङ्गे च इन्द्रमार्गे च तर्पयन् ॥ १६ ॥  
@@ -416,6 +476,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man who in a pure state of body and mind attends to his daily Agnihotra and observes a fast for one month and then baths in Mahasrama, is sure to attain success in one month.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +508,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By bathing, after a fast of three days and purifying the mind of all evil passions, in the large lake of Bhrigu Kunda, one becomes cleansed of even the sin of Brahmanicide.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाह्रद उपस्पृश्य भृगुतुङ्गे त्वलोलुपः ॥ १८ ॥  
@@ -468,6 +538,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By bathing in Kanyakupa and performing one's ablutions in Valaka, one acquires great fame among even the deities and shines in glory.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +571,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in Devika and the lake known by the name of Sundarika as also in the Tirtha called Aswini, one acquires, in one's next life, great beauty of form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देविकायामुपस्पृश्य तथा सुन्दरिकाह्रदे ।  
@@ -521,6 +601,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By fasting for a fortnight and bathing in Mahaganga and Krittikangaraka, one becomes cleansed of all one's sins and ascends to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महागङ्गामुपस्पृश्य कृत्तिकाङ्गारके तथा ।  
@@ -541,6 +626,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in Vaimanika and Kinkinika, one acquires the power of repairing everywhere at will and becomes an object of great respect in the celestial region of the Apsaras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैमानिक उपस्पृश्य किङ्किणीकाश्रमे तथा।  
@@ -560,6 +650,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If a person, subduing his wrath and observing the vow of Brahmacharyya for three days, bathes in the river Vipasa at the retreat called Kalika, he is sure to succeed in transcending the obligation of rebirth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +682,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in the asylum that is sacred to the Krittakas and offering oblations of water to the Pitris, and then gratifying Mahadeva, one becomes pure in body and mind and ascends to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमे कृत्तिकानां तु स्नात्वा यस्तर्पयेत्‌ पितॄन्।  
@@ -612,6 +712,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If one, observing a fast for three days with a purified body and mind, bathes in Mahapura, one becomes freed from the fear of all mobile and immobile animals as also of all animals having two feet.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -644,6 +749,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By bathing in the Devadaru forest and offering oblations of water to the Pitris and dwelling there for seven nights with a pure body and mind, one attains to the region of the deities on departing from this world.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदारुवने स्नात्वा धूतपाप्मा कृतोदकः।  
@@ -664,6 +774,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in the waterfalls at Sarastamva and Kusastambha and Dronasarmapada, one is sure to attain to the region of the Apsaras where one is waited upon with dutiful services by those superhuman beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरस्तम्बे कुशस्तम्बे द्रोणशर्मपदे तथा।  
@@ -683,6 +798,13 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If one, observing a fast, bathes at Chitrakuta and Janasthana and the waters of Mandakini, one is sure to be united with prosperity that is royal.
+
+By repairing to the retreat that is known by the name of Samya and residing there for a fortnight and bathing in the sacred water that exists there, one acquires the power of disappearing at will (and enjoy the happiness that has been ordained for the Gandharvas).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -759,6 +881,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Repairing to the tirtha known by the name of Kausiki and residing there with a pure heart and abstaining from all food and drink for three days, one acquires the power of dwelling (in one's next life) in the happy region of the Gandharvas. Bathing in the delightful tirtha that goes by the name of Gandhataraka and residing there for one month, abstaining all the while from food and drink, one acquires the power of disappearing at pleasure and, then one and twenty days, of ascending to heaven. He that bathes in the lake known by the name of Matanga is sure to attain to success in one night. He that bathes in Analamva or in eternal Andhaka, or in Naimisha, or the tirtha called Swarga, and offers oblations of water to the Pitris, subduing his senses the while, acquires the Merit of a human sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मतङ्गवाप्यां यः स्नायादेकरात्रेण सिद्‌ध्यति।  
@@ -780,6 +907,13 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bathing in Ganga hrada and the tirtha known by the name of Utpalavana and daily offering oblations of water there for a full month to the Pitris, one acquires the merit of a Horse-sacrifice.
+
+Bathing in the confluence of the Ganga and the Yamuna as also at the tirtha in the Kalanjara mountains and offering every day oblations of water to the Pitris for a full month, one acquires the merit that attaches to ten Horse-sacrifices. Bathing in the Shashthi lake one acquires merit much greater than what is attached to the gift of food.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -828,6 +962,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ten thousand tirthas and thirsty millions of other tirthas come to Prayaga (the confluence of Ganga and Yamuna), O chief of Bharata's race in the month of Magha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिह्रद उपस्पृश्य चान्नदानाद् विशिष्यते।  
@@ -855,6 +994,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He who bathes in Prayaga, with a restrained soul and observing rigid vows the while, in the month of Magha, becomes cleansed of all his sins, O chief of Bharata's race, and attains to heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माघमासं प्रयागे तु नियतः संशितव्रतः ॥ ३७ ॥  
@@ -880,6 +1024,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bathing in the tirtha that is sacred to the Maruts, as also in that which is situate in the retreat of the Pitris, and also in that which is known by the name of Vaivaswata, one becomes cleansed of all one's sins and becomes as pure and sanctified as a tirtha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -934,6 +1083,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Repairing to Brahmasaras as also to the Bhagirathi and bathing there and offering oblations to the Pitris every day for a full month, abstaining from food all the while, one is sure to attain to the region of Soma, Bathing in Utpataka and then in Ashtavakra and offering oblations of water to the Pitris every day for twelve days in succession, abstaining the while from food, one acquires the merits of a Horse-sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पातके नरः स्नात्वा अष्टावक्रे कृतोदकः।  
@@ -953,6 +1107,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bathing in Asmaprishtha and Niravinda mountains and Kraunchapadi,--all three in Gaya--one becomes cleansed of the sin of Brahmanicide. A bath in the first place cleanses one of a single Brahmanicide; a bath in the second cleanses one of two offences of that character; and a bath in the third cleanses one of three such offences.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -985,6 +1144,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in Kalavinga, one acquires a large quantity of water (for use in the next world). A man, by bathing in the city of Agni, acquires such merit as entitles him to live during his next birth in the city of Agni's daughter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कलविङ्क उपस्पृश्य विद्याच्च बहुशो जलम्।  
@@ -1004,6 +1168,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bathing in Visala in Karavirapura and offering oblations of water unto one's Pitris, and performing one's ablutions in Devahrada too, one becomes identified with Brahma and shines in glory as such.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1025,6 +1194,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in Punaravarta-nanda as also Mahananda, a man of restrained senses and universal compassion repairs to the celestial gardens called Nandana of Indra and is waited upon there by Apsaras of diverse tribes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरावर्तनन्दां च महानन्दां च सेव्य वै।  
@@ -1044,6 +1218,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bathing with concentrated soul in the tirtha that is called after the name of Urvasi and that is situate in the river Lohitya, on the day of full moon of the month of Kartika, one attains to the merits that attach to the sacrifice called Pundarika.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1070,6 +1249,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in Ramahrada and offering oblations of water to the Pitris in the river Vipasa (Beas), and observing a fast for twelve days, one becomes cleansed of all sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामह्रद उपस्पृश्य विपाशायां कृतोदकः।  
@@ -1090,6 +1274,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in the tirtha called Maha-hrada with a purified heart and after observing a fast for one month, one is sure to attain to the end which was the sage Jamadagni's.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाह्रद उपस्पृश्य शुद्धेन मनसा नरः।  
@@ -1109,6 +1298,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By exposing oneself to heat in the tirtha called Vindhya, a person devoted to truth and endued with compassion for all creatures should then betake himself to austere penances, actuated by humility. By so doing, he is sure to attain to ascetic success in course of a single month.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1136,6 +1330,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in the Narmada as also in the tirtha known by the name of Surparaka, observing a fast for a full fortnight, one is sure to become in one's next birth a prince of the royal line.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नर्मदायामुपस्पृश्य तथा शूर्पारकोदके ।  
@@ -1162,6 +1361,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If one proceeds with restrained senses and a concentrated soul to the tirtha known under the name of Jamvumarga, one is sure to attain to success in course of a single day and night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जम्बूमार्गे त्रिभिर्मासैः संयतः सुसमाहितः।  
@@ -1183,6 +1387,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By repairing to Chandalikasrama and bathing in the tirtha called Kokamukha, having subsisted for sometime on potherbs alone and worn rags for vestments, one is sure to obtain ten maidens of great beauty for one's spouses. One who lives by the side of the tirtha known by the name of Kanya-hrada has never to go to the regions of Yama.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1219,6 +1428,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such a person is sure to ascend to the regions of felicity that belong to the celestials. One who bathes with restrained senses on the day of the new moon in the tirtha known by the name of Prabhasa, is sure, O thou of mighty arms, of at once attaining to success and immortality.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभासे त्वेकरात्रेण अमावास्यां समाहितः।  
@@ -1245,6 +1459,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in the tirtha known by the name of Ujjanaka which occurs in the retreat of Arshtisena's son, and next in the tirtha that is situate in the retreat of Pinga, one is sure to be cleansed of all one's sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उज्जानक उपस्पृश्य आर्ष्टिषेणस्य चाश्रमे।  
@@ -1264,6 +1483,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Observing a fast for three days and bathing in the tirtha known as Kulya and reciting the sacred mantras that go by the name of Aghamarshana, one attains the merit of a horse-sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1285,6 +1509,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Observing a fast for one night and bathing in Pindaraka, one becomes purified on the dawn of the next day and attains to the merit of an Agnishtoma sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिण्डारक उपस्पृश्य एकरात्रोषितो नरः।  
@@ -1304,6 +1533,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One who repairs to Brahmasara which is adorned by the woods called Dharmaranya, becomes cleansed of all one's sins and attains to the merit of the Pundarika sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1325,6 +1559,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in the waters of the Mainaka mountain and saying one's morning and evening prayers there and living at the spot for a month, restraining desire, one attains to the merit of all the sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मैनाके पर्वते स्नात्वा तथा संध्यामुपास्य च।  
@@ -1344,6 +1583,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Setting out for Kalolaka and Nandikunda and Uttara-manasa, and reaching a spot that is hundred yojanas remote from any of them, one becomes cleansed of the sin of foeticide, One who succeeds in obtaining a sight of image of Nandiswara, becomes cleansed of all sins.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1371,6 +1615,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bathing in the tirtha called Swargamarga one is sure to proceed to the regions of Brahman. The celebrated Himavat is sacred.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नन्दीश्वरस्य मूर्तिं तु दृष्ट्वा मुच्येत किल्बिषैः।  
@@ -1397,6 +1646,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That prince of mountains is the father-in-law of Sankara. He is a mine of all jewels and gems and is the resort of the Siddhas and Charanas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विख्यातो हिमवान् पुण्यः शङ्करश्वशुरो गिरिः।  
@@ -1418,6 +1672,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That regenerate person who is fully conversant with the Vedas and who, regarding this life to be exceedingly unstable, casts off his body on those mountains, abstaining from all food and drink in accordance with the rites laid down in the scriptures, after having adored the deities and bent his head in worship of the ascetics, is sure to attain to success and proceed to the eternal regions of Brahman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1446,6 +1705,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There is nothing unattainable to him who resides in a tirtha, restraining lust and subjugating wrath, in consequence of such residence. For the purpose of repairing to all the tirthas in the world, one should mentally think of those amongst them that are almost inaccessible or sojourns to which are attended with insurmountable difficulties.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं क्रोधं च लोभं च यो जित्वा तीर्थमावसेत्।  
@@ -1465,6 +1729,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sojourns to tirthas is productive of the merits of sacrifices. They are competent to cleanse everybody of sin. Fraught with great excellence, they are capable of leading to heaven. The subject is truly a great mystery. The very deities should bathe in tirthas. To them also they are sin-cleansing. This discourse on tirthas should be imparted to Brahmanas, and to such honest or righteous persons as are bent upon achieving what is for their own good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1517,6 +1786,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It should also be recited in the hearing of one's well-wishers and friends and of one's obedient and devoted disciples.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं दद्याद् द्विजातीनां साधोरात्महितस्य च।  
@@ -1536,6 +1810,13 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Angiras possessed of great ascetic merit, had imparted this discourse to Gautama. Angiras himself had obtained it from Kasyapa of great intelligence.
+
+The great Rishi regard this discourse as worthy of constant repetition. It is the foremost of all cleansing things. If one recites it regularly every day, one is sure to become cleansed of every sin and to proceed to heaven after the termination of this life. One who listens to this discourse recited in his hearing,--this discourse, viz., of Angiras, that is regarded as a mystery,--is sure to attain in one's next life to be born in a good family and, what is more, one would become endued with the memory of one's previous existence.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

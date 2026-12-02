@@ -29,6 +29,11 @@ title_full = "120 माधवीका वनमें जाकर तप क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'King Yayati then, desirous again of disposing of his daughter in Swayamvara, went to a hermitage on the confluence of the Ganga and the Yamuna, taking Madhavi with him on a chariot, her person decked with garlands of flowers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु राजा पुनस्तस्याः कर्तुकामः स्वयंवरम्।  
@@ -54,6 +59,11 @@ _नारदजी कहते हैं—_ तदनन्तर राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And both Puru and Yadu followed their sister to that sacred asylum.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीतमाल्यदामां तां रथमारोप्य माधवीम्।  
@@ -78,6 +88,11 @@ _नारदजी कहते हैं—_ तदनन्तर राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in that spot was assembled a vast concourse of Nagas and Yakshas and human beings, of Gandharvas and animals and birds, and of dwellers of mountains and trees and forests, and of many inhabitants of that particular province. And the woods all around that asylum were filled with numerous Rishis resembling Brahman himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +134,11 @@ _नारदजी कहते हैं—_ तदनन्तर राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And while the selection had commenced of husband, that maiden of the fairest complexion, passing over all the bridegrooms there assembled, selected the forest as her lord.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्दिश्यमानेषु तु सा वरेषु वरवर्णिनी।  
@@ -143,6 +163,11 @@ _नारदजी कहते हैं—_ तदनन्तर राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Descending from her chariot and saluting all her friends, the daughter of Yayati went into the forest which is always sacred, and devoted herself to ascetic austerities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +220,11 @@ _नारदजी कहते हैं—_ तदनन्तर राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Reducing her body by means of fasts of various kinds and religious rites and rigid vows, she adopted the deer's mode of life And subsisting upon soft and green grass-blades, resembling the sprouts of lapis lazuli and which were both bitter and sweet to the taste, and drinking the sweet, pure, cool, crystal, and very superior water of sacred mountain-streams, and wandering with the deer in forests destitute of lions and tigers, in deserts free from forest-conflagration, and in thick woods, that maiden, leading the life of a wild doe, earned great religious merit by the practice of Brahmacharya austerities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैदूर्याङ्कुरकल्पानि मृदूनि हरितानि च।  
@@ -238,6 +268,11 @@ _नारदजी कहते हैं—_ तदनन्तर राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'(Meanwhile) king Yayati, following the practice of kings before him, submitted to the influence of Time, after having lived for many thousands of years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिरपि पूर्वेषां राज्ञां वृत्तमनुष्ठितः।  
@@ -268,6 +303,11 @@ _नारदजी कहते हैं—_ तदनन्तर राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The progeny of two of his sons--those foremost of men--Puru and Yadu, multiplied greatly, and in consequence thereof, Nahusha's son won great respect both in this and the other world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +356,11 @@ _नारदजी कहते हैं—_ तदनन्तर राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O monarch, dwelling in heaven, king Yayati, resembling a great Rishi, became an object of much regard, and enjoyed the highest fruits of those regions. And after many thousands of years had passed away in great happiness, on one occasion while seated among the illustrious royal sages and great Rishis, king Yayati, from folly, ignorance, and pride, mentally disregarded all the gods and Rishis, and all human beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुवर्षसहस्राख्ये काले बहुगुणे गते।  
@@ -345,6 +390,11 @@ _नारदजी कहते हैं—_ तदनन्तर राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereat the divine Sakra--the slayer of Vala--at once read his heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +436,11 @@ _नारदजी कहते हैं—_ तदनन्तर राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those royal sages also addressed him saying, 'Fie, fie.' And beholding the son of Nahusha, the questions were asked, 'Who is this person? What king's son is he? Why is he in heaven? By what acts hath he won success? Where did he earn ascetic merit? For what hath he been known here? Who knoweth him?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा केन सिद्धोऽयं क्व वानेन तपश्चितम्।  
@@ -405,6 +460,11 @@ _नारदजी कहते हैं—_ तदनन्तर राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The dwellers of heaven, thus speaking of-that monarch, asked one another these questions about Yayati, that ruler of men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +505,11 @@ _नारदजी कहते हैं—_ तदनन्तर राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And hundreds of heaven's charioteers, and hundreds of those that kept heaven's gates, and of those what were in charge of heaven's seats, thus questioned, all answered, 'We do not know him.' And the minds of all were temporarily clouded, so that none recognised the king and thereupon the monarch was soon divested of his splendour.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -48,6 +48,11 @@ title = "03 तेजः क्षमा"
 'Fortitude' is the sense of determination to do one's own duty even under conditions of great danger. 'Purity' is fitness of the body and the mind as prescribd in the scriptures for the performance of sacred deeds. 'Freedom from hatred' is non-interference with others, viz.,
 absence of interference in the actions of others according to their wish. 'Over-pride' (Atimanita) is having unbridled self-esteem; freedom from misplaced pride is meant here. These are the virtues that are found in one who is born for the 'divine destiny.' The destiny associated with the divinities is divine. The divinities are those who are devoted to carry out the ;ndments of the Lord. It is their destiny. It is obedience to the ;ndments of the Lord. The meaning is that these are endowments in those who are born with a tendency or disposition towards them and seek to attain their fulfilment.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Lustre, forgiveness, fortitude, cleanliness, non-interference, absence of self-esteem ;—(these), Bhārata! become his who is born of the Divine kind ;
+</details>
 </details>
 
 </div>
@@ -174,11 +179,29 @@ nature is now being stated:
 पूतत्वात्त्वमेतादृशधर्मयोग्योऽसीति सूचयति।
 </details>
 
+
 <details><summary>रामरायः - ३</summary>
 
 तेज इति। प्रागल्भ्यं पराभिभवनसामर्थ्यं, प्रौढत्वमिति यावत्। न तु देहकान्तिरित्याह— नेति। अन्तर्विक्रिया मनोविकारो दुःखामर्षादिः। उत्पन्नविकारोपशमनमक्रोधः; विकारानुत्पत्तिः क्षमेति विवेकमाह— उत्पन्नायामिति। सत्यामिति शेषः। उपशमन- मिति। विक्रियायाः इति शेषः। ‘उत्पन्नायाः विक्रियायाः उपशमनम्’ इति भाष्यपाठः समीचीनः। अवसादं शैथिल्यम्। तस्य अवसादस्य। उत्तम्भितानि उच्छ्वसितानि करणानीन्द्रियाणि समनस्कानि नावसीदन्ति; देहश्च नावसीदति। द्विविधमिति। बाह्यमाभ्यन्तरं वेति भावः। माया वञ्चनादिः; रागः कामः; आदिपदात् क्रोधादिग्रहणम्। अहिंसेत्यनेन परद्रोहः प्रतिषिद्धः। अद्रोहः इत्यनेन परद्रोहेच्छैव प्रतिषिध्यत इति भेदः। अतिमानितायाः अभावो नातिमानिता, पूज्यतातिशयस्य भावनं प्रकटनम् , तदभावः आत्मश्लाघाराहित्यमित्यर्थः। अभिलक्ष्य उद्दिश्य। भावि भविष्यत् कल्याणं देवत्वरूपं यस्य तस्य भाविकल्याणस्य। अभयादयः एते देवधर्माः यस्य सात्त्विकपुरुषस्य सन्ति, स एतद्देहावसाने देवो भविष्यतीत्यर्थः। 
 
 यद्वा कल्याणं स्वर्गापवर्गान्यन्तरात्मकम्। तथा च यस्याभयादयः सन्ति स देवविभूतिप्राप्त्यर्हः सम्यग्दर्शनानुदये देवत्वं प्राप्स्यति। तदुदये च मुक्तिं प्राप्स्यतीत्यर्थः। अथवा कल्याणं मोक्ष एव ‘दैवी सम्पद्विमोक्षाये’ति वक्ष्यमाणत्वात्। देवविभूत्यर्होऽप्यय- मभयादिगुणवान् सात्त्विकः पुरुषः सम्यग्ज्ञानान्मोक्ष्यत इत्यर्थः। एतेन यथा दिवि देवा राक्षसाश्चेति द्वेधा पुरुषाः सन्ति; शान्ताः क्रूराश्च तथा भुव्यपि मनुष्येषु देवाः राक्षसाश्चेति द्विविधाः सन्ति। तत्राभयाद्युक्तगुणवन्तः पुरुषा मनुष्या देवाः। दम्भादिवक्ष्यमाणगुण- शालिनस्तु मनुष्याः राक्षसा असुराश्चेति सिद्धम्। ‘दैवीमभिजातस्ये’त्यस्य भगवदाज्ञां निर्वर्तयितुं जातस्येति रामानुजोऽर्थमाह। नेदं सम्यक्, हिरण्याक्षादिराक्षसानामपि भगवदाज्ञानिर्वर्तनायैव जातत्वात्। यथाश्रुतार्थं विहायैतल्लाक्षणिकार्थकल्पनस्यान्याय्यत्वात्॥३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Energy, forgiveness, fortitude, purity, absence of hatred, absence of pride; these belong to one born for a divine lot, O Bhârata.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच—तेज इति । तेजस्तेजस्वं बुद्धेः सूक्ष्मता प्रकाशाधिक्यं वा । क्षमा क्षान्तिरविकारित्वेनागतोपद्रवंसहिष्णुत्वम् । धृतिर्धैर्ये सति विक्षेपे देहेन्द्रियमनोबुद्धीनां निश्चलत्वापादनशक्तिः । शौचमान्तरं बाह्यं च । तत्र बाह्यं मृज्जलाभ्यां देहमलापनयनम् । आन्तरं सदसद्विवेकविज्ञानेन चित्तस्य दुर्वासनामलापनयनम् । अद्रोहः द्रोहः स्वापकारिणं हन्तुमिच्छा तदभावोऽद्रोहः । नातिमानिता च स्वस्यातिपूज्यत्वाभिनिवेशोऽतिमानस्तदभावो नातिमानः सोऽस्यास्तीति नातिमानी तस्य भावो नातिमानिता । स्वस्य प्रतिष्ठानपेक्षित्त्वं चाभयादिनातिमानितान्ताः षड्डिꣳशतिरेते सात्त्विका धर्माः । दैवीं संपदम् ऽतत्र सत्त्वं निर्मलत्वात्प्रकाशकमनामयम्ऽ इत्युक्तत्वादीव्यते निर्मलत्वेन प्रकाशत इति देवः सत्त्वगुणस्तस्य संबन्धिनी दैवी संपत्समृद्धिरुत्कर्षस्तां दैवीं संपदमभिजातस्य पूर्वजन्मकृतपुण्याधिक्यात्सत्त्वाधिक्यमभि अनुसृत्य जातस्य । यद्वा देवानां संपदं दैवीमभिजातस्य भविष्यत्परमपुरूषार्थस्य पुण्यपुरुषस्य भवन्ति संभवन्तीत्यर्थः ।  
+दैवीं संपदमभिजातस्याभयादयो मोक्षहेतवः सात्विका गुणाः प्रभवन्तीति प्रतिपाद्यासुरीं संपदमभिजातस्यैते गुणा भवन्तीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तेज इति । हे भारत! सूक्ष्मबुद्धिमत्त्वं प्रागल्भ्यं वा तेजः, न त्वगिन्द्रियगता दीप्तिः । परैस्ताडितस्यापि अन्तर्विक्रियाऽनुत्पत्तिः क्षमा । क्षमाऽक्रोधयोः न पुनरुक्तिः, तयोः शब्दभेदवदर्थभेदस्योक्तत्वात् । क्रोधानुत्पत्तिः क्षमा, उदितायामपि क्रोधवृत्तौ तदुपशमनमक्रोधः । इत्थं क्षमाऽक्रोधयोर्विशेषः । यदवष्टम्भतः करणग्रामो नावसीदति सेयं धृतिः धैर्यम् । बाह्यमान्तरं चेति द्विविधं शौचम् । मृज्जलाभ्यां बाह्यशुद्धिः, मनोबुद्धिनैर्मल्यमन्तःशुद्धिः, रागादिकाऌउष्यराहित्यम् । स्वस्मिन्विश्वस्तस्वामिमित्रानपकृतिरद्रोहः । विद्वानहमित्यादिमतिर्मानः, मत्सदृशः को ऽपि नास्तीत्यतिमानः, स यस्य विद्यते सो ऽतिमानी, तद्भावो ऽतिमानिता, तदभावो नातिमानिता । एषैव सात्त्विकी दैवी संपत् । एतानि विशेषणानि कस्येत्यत आह- अभि जातस्येति । देवानांमियं दैवी सात्त्विकी संपत्, तामभि जातस्य भाविकल्याणभाजनस्य साधकस्याभयादीन्यनतिमानिताऽन्तानि ज्ञानसाधनानि षड्विंशतिभेदतो भवन्ति । एवं षड्विंशतिसाधनसंपन्नो यो मुमुक्षुः स एव प्रत्यगभिन्नब्रह्मज्ञानाधिकारी, नेतर इत्यर्थः ।  
+ज्ञानाधिकारिनिर्देशार्थं दैवीं संपदमुक्त्वा तदनधिकारिणं निर्देष्टुमासुरीं संपदमाचष्टे—
 </details>
 </details>
 
@@ -198,6 +221,11 @@ nature is now being stated:
 ॥16.3॥ अक्रोधः \[16।2\] इत्युक्तत्वात् क्षमेति पुनरुक्तिरित्यत आह --
 **क्षमा त्वि**ति। क्रोधं दोषं अपकारं च न करोतीत्यक्रोधदोषकृत्।
 शत्रोरपकर्तुः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Commanding spirit (majesty), forgiveness, presence of mind, purity, absence of treacherous disposition, absence of haughtiness, these are the qualities of him who is born with the divine nature, O Bhàrata.
 </details>
 </details>
 
@@ -305,6 +333,11 @@ This is more important than external purity.Adroha Absence of hatred;
 absence of desire to injure others.Atimanita is great pride. A proud man thinks that he is superior to others and that he is worthy of being honoured by others. Naatimanita is the opposite of this ality.Tejas;
 Kshama and Dhriti are the special alities or Dharmas of the Kshatriyas
 (warrior class). These are the Sattvic alities of Kshatriyas. Saucham and Adroha are the special Dharmas of the Vaisyas. They are the Sattvic alities of the Vaisyas (merchant class). Absence of pride is the special Dharma of the Sudras (servant class). It is a Sattvic ality that belongs to the Sudras.The divine wealth or Daivi Sampat consists of twentysix attributes. This is a rare gift from the Lord. This is an inexhaustible wealth which cannot be taken away by dacoits. This helps the aspirant attain the imperishable and immacultate Brahmic seat. It is the shortcut to the realm of eternal bliss or Moksha.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Boldness, forgiveness, fortitude, purity, absence of hatred, absence of conceit, —these belong to one born for divine wealth, O descendant of Bharata.
 </details>
 </details>
 

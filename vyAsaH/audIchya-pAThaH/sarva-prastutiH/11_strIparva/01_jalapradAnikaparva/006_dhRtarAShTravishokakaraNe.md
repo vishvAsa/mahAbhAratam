@@ -54,6 +54,11 @@ _धृतराष्ट्र बोले—_ वक्ताओंमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, ‘Alas, great was the distress of that person and very painful his mode of life! Tell me, O first of speakers, whence was his attachment to life and whence his happiness? Where is that region, so unfavourable to the practice of virtue, in which that person resides? Oh, tell me how will that man be freed from all those great terrors?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स देशः क्व नु यत्रासौ वसते धर्मसंकटे।  
@@ -73,6 +78,11 @@ _धृतराष्ट्र बोले—_ वक्ताओंमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me all this! We shall then exert ourselves properly for him. My compassion has been greatly moved by the difficulties that lie in the way of his rescue!’
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +109,11 @@ _धृतराष्ट्र बोले—_ वक्ताओंमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vidura said, ‘They that are conversant, O monarch, with the religion of moksha cite this as a simile. Understanding this properly, a person may attain to bliss in the regions hereafter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपमानमिदं राजन् मोक्षविद्भिरुदाहृतम् ।  
@@ -124,6 +139,11 @@ _विदुरजीने कहा—_ राजन्! मोक्षत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That which is described as the wilderness is the great world. The inaccessible forest within it is the limited sphere of one’s own life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +172,11 @@ _विदुरजीने कहा—_ राजन्! मोक्षत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those that have been mentioned as beasts of prey are the diseases (to which we are subject).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च ते कथिता व्याला व्याधयस्ते प्रकीर्तिताः।  
@@ -179,6 +204,11 @@ _विदुरजीने कहा—_ राजन्! मोक्षत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That woman of gigantic proportions residing in the forest is identified by the wise with Decrepitude which destroys complexion and beauty. That which has been spoken of as the pit is the body or physical frame of embodied creatures. The huge snake dwelling in the bottom of that pit is time, the destroyer of all embodied creatures. It is, indeed, the universal destroyer. The cluster of creepers growing in that pit and attached to whose spreading stems the man hangeth down is the desire for life which is cherished by every creature. The six-faced elephant, O king, which proceeds towards the tree standing at the mouth of the pit is spoken of as the year. Its six faces are the seasons and its twelve feet are the twelve months. The rats and the snakes that are cutting off the tree are said to be days and nights that are continually lessening the periods of life of all creatures. Those that have been described as bees are our desires.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +280,11 @@ _विदुरजीने कहा—_ राजन्! मोक्षत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The numerous jets that are dropping honey are the pleasures derived from the gratification of our desires and to which men are seen to be strongly addicted.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुखानि ऋतवो मासाः पादा द्वादश कीर्तिताः।  
@@ -306,6 +341,11 @@ _विदुरजीने कहा—_ राजन्! मोक्षत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wise know life’s course to be even such. Through that knowledge they succeed in tearing off its bonds.’"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

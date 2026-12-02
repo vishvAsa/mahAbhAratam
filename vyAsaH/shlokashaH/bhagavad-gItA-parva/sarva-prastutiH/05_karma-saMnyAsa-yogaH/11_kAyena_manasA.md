@@ -40,6 +40,11 @@ title = "11 कायेन मनसा"
 
 5.11 Renouncing attachment to heaven etc., the Yogins perform actions accomplishable by the body, the mind and the intellect for the purification of themselves, i.e., for annulling the bonds of his previous Karma which have afected the self and which involve the self in Samsara.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Unattached,—for sake of self-purification—, do the yogīs act,—by their body,—by the manasfootnote{See notes 2 and 3, p. 159.},—by the buddhi,footnote{See notes 2 and 3, p. 159.}—and even by the mere senses.
+</details>
 </details>
 
 </div>
@@ -124,11 +129,29 @@ action alone. And also since,
 चित्तसत्त्वशुद्ध्यर्थम्।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 कायेनेति। ‘कायेन वाचा मनसेन्द्रियैर्वा बुद्ध्यात्मना वा प्रकृतेःस्वभावात्। करोमि यत्तत् सकलं परस्मै नारायणायेति समर्पयामी’ति सर्ववैदिकजनेन सन्ध्यावन्दनाद्यन्तेषु पठ्यमानस्य श्लोकस्य मूलभूतोऽयम्। सङ्कल्पविकल्पात्मकं मनः, अध्यवसाया- त्मिका बुद्धिरिति विवेकः। ममत्वबुद्धिशून्यैरिति। कर्तृगता ममत्वबुद्धिः करणेष्वारोपिता। अथवा ममत्वबुद्ध्यप्रयुक्तैरित्यर्थः। अत एवाह— ममत्ववर्जिता इति। तत्रैवेति। न तु साङ्ख्ये इत्येवकारार्थः॥११॥
 
 [[२८०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+By the body, by the mind, by the intellect, by mere senses also, Yogins perform action, without attachment, for the purification of the self.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+कायेनेति । योगिनः कर्मयोगिनो मुमुक्षवः सङ्गं सज्जते पुमाननेन कर्मफलेष्विति सङ्गः कामः फलविषयकस्तं त्यक्त्वा फलापेक्षां सुतरां परित्यज्य परमेश्वरप्रीतय एव कायेन मनसा बुद्ध्या केवलैरिन्द्रियैरपि चात्मशुद्धये सत्वशोधनायैव कर्म वैदिकं नियमेन कुर्वन्ति । यद्वा यत्किंचित्कर्तव्य मनसा संकल्प्य तदेव बुद्ध्या निश्चित्य तदेवेन्द्रियैः केवलै रागद्वेषविवर्जितैः कायेनापि कर्म कुर्वन्ति । यद्वा कायेनेन्द्रियैश्च वैदिकं कर्म बुद्ध्या निश्चितस्य विष्ण्वादेर्मनसा ध्यानं श्रोत्रेण केवलेन कथा श्रवणं केवलेन चक्षुषा महद्दर्शनं वाचा केवलया स्वाध्यायादि पद्भ्य तीर्थाटनादिकमीश्वरप्रीतये कुर्वन्तीत्यर्थः ।  
+श्रद्धया भक्त्या चेश्वरप्रीतय एवाऽकामनया कर्म कुर्वतामन्यथा कुर्वतां च फलमाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+कायेनेति । निष्कामकर्मानुष्ठातारो ये योगिनः ते सर्वे केवलेन कायेन युक्ताहारविहारतः स्वाधीनेन केवलेन मनसा कर्मफलसंकल्पकामाकुण्ठितेन केवलया वाचा परमेश्वरभजनं विना नान्यप्रलपनासक्तया स्वार्थपराङ्मुखत्वेन केवलैः ज्ञानकर्मेन्द्रियैरपि, आत्मा ऽऽन्तःकरणम्, तच्छुद्धये नानाविधिकर्मफलसङ्गं त्यक्त्वा नित्यनैमित्तिकादि कर्म कुर्वन्ति ।  
+येनैव कर्मणा कश्चिद्बध्यते तेनैव कर्मणा कश्चिन्मुच्यत इत्यत्र कर्मफलसङ्गासङ्गनिष्ठौ बन्धमोक्षावित्याह—
 </details>
 </details>
 
@@ -149,6 +172,11 @@ action alone. And also since,
 तात्पर्यान्न पुनरुक्तिरिति भावः। आचारकथनमपि नियमसमर्थनार्थमिति
 ज्ञातव्यम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+By means of the body, mind and reason, by the pure senses, Yogis too do perform duties free from attachment for the purification of the Atman (mind).
+</details>
 </details>
 
 </div>
@@ -164,6 +192,21 @@ action alone. And also since,
 <details><summary>शङ्करनारायणः</summary>
 
 5.7-11 Yogayuktah etc. upto atma-siddhaye. He, whose (by whom) Self is \[realised to be\] the Self of all beings, is not stained, eventhough he performs all \[sorts of\] actions. For, he has undertaken neither what is enjoined nor what is prohibited. Hence, even while performing actions such as seeing and the like, he bears in mind, -i.e., he resolves with \[all\] firmness of observation, - that 'If the sense-organs like eyes etc., function on their respective objects, what does it matter for me ; Indeed one is not stained by what another does'. This act is nothing but dedicating one's actions to the Brahman. In this regard the characteristic mark is his detachment. Due to that he is not stained. Because they do not have attachment, the men of Yoga perform actions only with their body etc., that are freed from attachment and do not depend on each other.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कायेन मनसा बुद्ध्या केवलैरिन्द्रियैरपि ।  
+योगिनः कर्म कुर्वन्ति सङ्गं त्यक्त्वात्मसिद्धये ॥ ११ ॥
+
+कायग्रहणेन कर्मेन्द्रियाणि, मनोबुद्धिग्रहणेन  
+बुद्धीन्द्रियाणि अत्र गृह्यन्ते । एतैः केवलैः  
+तद्विषयादहङ्काराद्यपरिग्रहात् विशुद्धैः पृथग्भूतैर्वा  
+कर्मयथास्वं व्यापारं शास्त्रचोदनया शरीराद्यव्यभिचारितया  
+च दुस्त्यजं योगिनः कर्मयोगसमाहिताः कुर्वन्ति अनुतिष्ठन्त्येव, किन्तु  
+यथोक्तस्य सत्यस्य आत्मनः सिद्धयेऽहन्ताप्रतीतिनिष्पत्तये सङ्गं  
+त्यक्त्वा कुर्वन्ति । किमुक्तं भवति । सङ्गत्याग एव संन्यासः, न  
+कर्मत्यागः ॥ ११ ॥
 </details>
 </details>
 
@@ -243,6 +286,16 @@ for attaining the Self.
 5.11 कायेन by the body; मनसा by the mind; बुद्ध्या by the intellect;
 केवलैः only; इन्द्रियैः by the senses; अपि also; योगिनः Yogis; कर्म
 action; कुर्वन्ति perform; सङ्गम् attachment; त्यक्त्वा having abandoned; आत्मशुद्धये for the purification of the self. Commentary Yogis here means Karma Yogis who are devoted to the path of action; who are free from egoism and selfishness; who work for the purification of their hearts without the least attachment to the fruits or results of their actions; and who dedicate all actions to the Lord as their offerings.Kevalam only by (free from egoism and selfishness) applies to the body; mind; intellect and the senses.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Men of selfless action, giving up attachment, perform action through the body, mind, intellect as also the mere senses, for the purification of the mind.
+</details>
+
+<details><summary>Telang</summary>
+
+Devotees, casting off attachment, perform actions for attaining purity of self, with the body, the mind, the understanding, or even the senses --(all) free (from egoistic notions).
 </details>
 </details>
 

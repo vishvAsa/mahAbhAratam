@@ -39,6 +39,11 @@ title_full = "225 खाण्डववनमें जलते हुए प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Khandava-daha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ रथाभ्यां रथश्रेष्ठौ दावस्योभयतः स्थितौ।  
@@ -63,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Then Vibhatsu, the son of Pandu, invoking his excellent weapons, prevented that shower of rain by Indra, by means of a shower of his own weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arjuna of immeasurable soul soon covered the forest of Khandava with innumerable arrows like the moon covering the atmosphere with a thick fog.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +367,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the sky above that forest was thus covered with the arrows of Arjuna no living creature could then escape from below.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

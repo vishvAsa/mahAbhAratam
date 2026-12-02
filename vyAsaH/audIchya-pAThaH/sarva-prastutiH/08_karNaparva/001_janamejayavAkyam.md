@@ -35,6 +35,11 @@ title_full = "001 कर्णवधका संक्षिप्त वृत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Om! Having bowed down unto Narayana, and unto that most exalted of male beings, Nara, and unto the goddess Sarasvati also, must the word Jaya be uttered.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणं नमस्कृत्य नरं चैव नरोत्तमम्।  
@@ -60,6 +65,11 @@ title_full = "001 कर्णवधका संक्षिप्त वृत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaishampayana said, "After Drona had been slain, O monarch, the royal warriors (of the Kaurava army) headed by Duryodhana, with hearts filled with great anxiety, all repaired to Drona's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणे हते राजन् दुर्योधनमुखा नृपाः।  
@@ -84,6 +94,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Lamenting the loss of Drona, and deprived of energy in consequence of their cheerlessness, they sat around the son of Sharadvata's daughter, afflicted with grief. Comforted for a little while by considerations founded upon the scriptures, when night came, those rulers of Earth proceeded to their respective tents.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +150,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those lords of Earth, however, O thou of Kuru's race, could feel no happiness in their abodes. Thinking of that immense slaughter, they could not also sleep.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वेश्मस्वपि कौरव्य पृथ्वीशा नाप्नुवन् सुखम्।  
@@ -168,6 +188,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Suta's son (Karna), and king Suyodhana and Duhshasana and Shakuni, in special, could not compose themselves to sleep. Those four passed that night together in Duryodhana's tent, reflecting upon the woes they had inflicted upon the high-souled Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषतः सूतपुत्रो राजा चैव सुयोधनः।  
@@ -189,6 +214,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Formerly they had brought Draupadi, plunged into woe on account of the match at dice, into the assembly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +271,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Recollecting it they experienced great regret, their hearts being filled with anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रभाते विमले स्थिता दिष्टस्य शासने।  
@@ -275,6 +310,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thinking of those sufferings inflicted (upon the Pandavas) in consequence of the gambling match they passed that night in sorrow, O king, as if it were really a hundred years. Then when morning came, observing the dictates of the ordinance, all of them duly went through the customary rites. Having gone through these customary rites, and comforted to some extent, O Bharata, they ordered their troops to be arrayed, and then came out for battle, having made Karna their generalissimo by tying the auspicious thread round his wrists, and having caused many foremost of brahmanas, by presents of vessels of curds, clarified butter, akshatas, coins of gold, kine, jewels and gems, and costly robes, to pray for their victory, and having caused heralds and musicians, and panegyrists to adore them with hymns about victory. The Pandavas also, O king, having gone through their morning rites, issued from their camp, resolved on battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +377,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then commenced a fierce battle, making the hair to stand on end, between the Kurus and the Pandavas, each desirous of vanquishing the other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते युद्धं तुमुलं लोमहर्षणम्।  
@@ -357,6 +402,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+During the commandership of Karna, the battle that took place between the Kuru and the Pandava troops was exceedingly fierce and lasted for two days.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्द्वौ दिवसौ युद्धं कुरुपाण्डवसेनयोः।  
@@ -376,6 +426,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Vrisha (Karna) having made an immense slaughter of his enemies in battle, was at last slain in the sight of the Dhartarashtras, by Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +456,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Sanjaya, repairing to Hastinapura told Dhritarashtra all that had happened at Kurujangala."
+
+Janamejaya said, "Having heard of the fall of Bhishma and that other mighty car-warrior, Drona, the old king Dhritarashtra the son of Ambika had been afflicted with great grief.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +509,11 @@ _जनमेजय बोले—_ ब्रह्मन्! गंगान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How, O foremost of brahmanas, could he, plunged into grief, support his life having heard of the death of Karna, that well-wisher of Duryodhana?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स श्रुत्वा निहतं कर्णं दुर्योधनहितैषिणम्।  
@@ -492,6 +559,11 @@ _जनमेजय बोले—_ ब्रह्मन्! गंगान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How indeed, could that descendant of Kuru support his life when he, upon whom that monarch had rested the hope of his sons' victory, had fallen?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्मरं तदहं मन्ये नृणां कृच्छ्रेऽपि वर्तताम्।  
@@ -525,6 +597,11 @@ _जनमेजय बोले—_ ब्रह्मन्! गंगान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the king did not lay down his life even after hearing of Karna's death, I think that it is very difficult for men to yield up life even under circumstances of great grief! O brahmana, when the king did not yield up his life after hearing of the fall of the venerable son of Shantanu, of Bahlika and Drona and Somadatta and Bhurishrava, as also other friends and his sons and grandsons, I think, O regenerate one, that the act of yielding up one's life is exceedingly difficult!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा शान्तनवं वृद्धं ब्रह्मन् बाह्लीकमेव च।  
@@ -551,6 +628,11 @@ _जनमेजय बोले—_ ब्रह्मन्! गंगान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me all these in detail and as they actually happened! I am not satiated with hearing the high achievements of my ancestors!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

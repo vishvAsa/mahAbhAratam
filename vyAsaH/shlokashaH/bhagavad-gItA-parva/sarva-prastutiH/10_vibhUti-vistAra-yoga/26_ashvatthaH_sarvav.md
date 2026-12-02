@@ -40,6 +40,11 @@ title = "26 अश्वत्थः सर्ववृक्षाणाम्"
 
 10.26 - 10.29 Of trees I am Asvattha which is worthy of worship. Of celestial seers I am Narada. Kamadhuk is the divine cow. I am Kandarpa, the cause of progeny. Sarpas are single-headed snakes while Nagas are many-headed snakes. Aatic creatures are known as Yadamsi. Of them I am Varuna. Of subdures, I am Yama, the son of the sun-god.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Of all the trees, I am the Aṣvattha;footnote{The 329th name of ‘Vishṇu’ the 330th being Skanda-dharaḥ. (Vide Bhattar’s Sahasranāma-Bhāshya).} of Devarshis, Nārada; Of Gandharvas, Chitraratha; and of Sidhhas, Muni Kapila.’
+</details>
 </details>
 
 </div>
@@ -98,11 +103,28 @@ virtue, knowledge and renunciation; (I am) munih, the sage Kapila.
 प्राप्तानामधिगतपरमार्थानां मध्ये कपिलो मुनिरहम्।
 </details>
 
+
 <details><summary>रामरायः - २६</summary>
 
 अश्वत्थ इति। ‘मूलतो ब्रह्मरूपाय मध्यतो विष्णुरूपिणे। अग्रतः शिवरूपाय वृक्षराजाय ते नमः॥’ इति भजनीयत्वाद् अश्वत्थस्योत्कृष्टत्वम्॥२६॥
 
 [[५०९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of all trees (I am) the Asvattha, and Nârada of divine Rishis, Chitraratha of Gandharvas, the Sage Kapila of the Saints (Siddhas).
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अश्वत्थ इत्यादिद्वयोः स्पष्टोऽर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अश्वत्थ इति । सर्ववृक्षाणां वनस्पतीनां मध्ये वृक्षराजो ऽस्मीत्याह — अश्वत्थ इति । त्रिमूर्तिप्रतीकत्वात् । ये देवा मन्त्रदर्शनत ऋषित्वं प्राप्ताः तेषां देवर्षीणां नारदो ऽस्मीत्याह — नारद इति । भागवतप्रधानत्वात् । गन्धर्वाणां मध्ये तत्प्रवरो ऽस्मीत्याह — चित्ररथ इति । गायकोत्तमत्वात् । जातमात्रेणावगतपरमार्थतत्त्वानां राजा ऽस्मीत्याह— कपिलो मुनिरिति ।  
+उच्चैःश्रवऐरा सेर्मोन्तनराधिपा मद्भूतित्वेन सेव्या इत्याह —
 </details>
 </details>
 
@@ -141,12 +163,18 @@ virtue, knowledge and renunciation; (I am) munih, the sage Kapila.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.26 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अश्वत्थः सर्ववृक्षाणां देवर्षीणां च नारदः ।  
+गन्धर्वाणां चित्ररथः सिद्धानां कपिलो मुनिः ॥ २६ ॥
 </details>
 </details>
 
@@ -223,6 +251,16 @@ among Divine Rishis; च and; नारदः Narada; गन्धर्वा�
 कपिलः Kapila; मुनिः sage.Commentary Devarshis are gods and at the same time Rishis or seers of Mantras.Siddhas are the perfected ones those who at their very birth attained without any effort Dharma (virtue); Jnana
 (knowledge of the Self); Vairagya (dispassion) and Aisvarya
 (lordship).Muni is one who does Manana or reflection one who meditates.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of all trees I am the Ashvattha (peepul tree), of divine sages I am Nārada, of Gandharvas I am Chitraratha, and amongst perfect souls I am the saint Kapila.
+</details>
+
+<details><summary>Telang</summary>
+
+Among sacrifices I am the Gapa sacrifice; the Himâlaya among the firmly-fixed (mountains); the Asvattha among all trees, and Nârada among divine sages; Kitraratha among the heavenly choristers, the sage Kapila among the Siddhas.
 </details>
 </details>
 

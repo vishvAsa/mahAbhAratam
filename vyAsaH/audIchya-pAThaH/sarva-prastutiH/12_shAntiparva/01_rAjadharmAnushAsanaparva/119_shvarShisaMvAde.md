@@ -29,6 +29,11 @@ title_full = "119 सेवकोंको उनके योग्य स्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'That king who, guided by the lesson to be drawn from the story of the dog, appoints his servants to offices for which each is fit, succeeds in enjoying the happiness that is attached to sovereignty. A dog should not, with honours, be placed in a position above that for which he is fit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गुणयुतान् भृत्यान् स्वे स्वे स्थाने नराधिपः।  
@@ -85,6 +90,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If a dog be placed above the situation which is fit for him, he becomes intoxicated with pride.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वजातिगुणसम्पन्नाः स्वेषु कर्मसु संस्थिताः।  
@@ -104,6 +114,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ministers should be appointed to offices for which they are fit and should possess such qualifications as are needed for their respective occupations. Appointments on unfit persons are not at all approved.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +160,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king who confers on his servants offices for which each is fit, succeeds, in consequence of such merit, to enjoy the happiness attaching to sovereignty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मस्विहानुरूपेषु न्यस्या भृत्या यथाविधि।  
@@ -164,6 +184,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A Sarabha should occupy the position of a Sarabha; a lion should swell with the might of a lion; a tiger should be placed in the position of a tiger; and a leopard should be placed as a leopard.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +215,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Servants should, according to the ordinance, be appointed to offices for which each is fit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न बालिशा न च क्षुद्रा नाप्राज्ञा नाजितेन्द्रियाः।  
@@ -209,6 +239,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou wishest to achieve success, thou shouldst never appoint servants in situations higher than what they deserve. That foolish king who, transgressing precedent, appoints servants to offices for which they are not fit, fails to gratify his people. A king that desires to possess accomplished servants should never appoint persons that are destitute of intelligence, that are low-minded, that are without wisdom, that are not masters of their senses, and that are not of high birth. Men that are honest, possessed of high birth, brave, learned, destitute of malice and envy, high-minded, pure in behaviour, and clever in the transaction of business, deserve to be appointed as ministers. Persons that are possessed of humility, ready in the performance of their duties, tranquil in disposition, pure in mind, adorned with diverse other gifts of nature and are never the objects of calumny in respect of the offices they hold should be the intimate associates of the king. A lion should always make a companion of a lion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +270,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If one that is not a lion becomes the companion of a lion, one earns all the advantages that belong to a lion. That lion, however who, while engaged in discharging the duties of a lion, has a pack of dogs only for his associates, never succeeds in consequence of such companionship, in accomplishing those duties.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +321,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even thus, O ruler of men, may a king succeed in subjugating the whole earth if he has for his ministers men possessed of courage, wisdom, great learning, and high birth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु सिंहः श्वभिः कीर्णः सिंहकर्मफले रतः।  
@@ -306,6 +351,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of royal masters, kings should never entertain a servant that is destitute of learning and sincerity and wisdom and great wealth. These men that are devoted to the services of their master are never slopped by any impediments. Kings should always speak in soothing terms unto those servants that are always engaged in doing good to their masters. Kings should always, with great care, look after their treasuries. Indeed, kings have their roots in their treasuries. A king should always seek to swell his treasury.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +442,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let thy barns, O king, be fitted with corn.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोष्ठागारं च ते नित्यं स्फीतैर्धान्यैःसुसंवृतम्।  
@@ -411,6 +466,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And let their keep be entrusted to honest servants. Do thou seek to increase thy wealth and corn. Let thy servants, skilled in battle, be always attentive to their duties. It is desirable that they should be skilful in the management of steeds. O delighter of the Kurus, attend to the wants of thy kinsmen and friends.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +492,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Be thou surrounded with friends and relatives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातिबन्धुजनावेक्षी मित्रसम्बन्धिसंवृतः ।  
@@ -451,6 +516,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Seek thou the good of thy city. By citing the precedent of the dog I have instructed thee about the duties thou shouldst adopt towards thy subjects. What further dost thou wish to hear?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

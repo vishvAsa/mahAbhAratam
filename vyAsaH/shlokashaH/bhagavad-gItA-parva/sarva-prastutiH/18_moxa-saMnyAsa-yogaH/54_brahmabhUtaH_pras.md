@@ -43,6 +43,11 @@ title = "54 ब्रह्मभूतः प्रसन्नात्मा"
 18.54 'Having realised the state of Brahman,' means having got from revelation an understanding of the nature of the self as consisting of unlimited knowledge and of being a Sesa (subservient being) to Me. Subservience to Me has been posited in, 'Know that which is other than this (Prakrti or lower Nature) to be the higher Prakrti of Mine' (7.5). One who is 'tranil' means one who is not contaminated by various forms of grief (the five Klesas of Yoga-sutras), and does not grieve about any being other than Myself, nor desires anything other than Myself. On the other hand, he becomes eally indifferent to all beings other than Myself as worthless as straw and attains supreme Bhakti for Me. He attains
 'supreme devotion' to Me, which is of the form of an experience which makes Me dear beyond all description - Me the Lord of all, to whom creation, protection and dissolution of the universe is a sport, who is devoid of the slightest trace of evil, who is the sole seat of countless hosts of auspicious attributes which are excellent and unlimited; and who is the ocean of the elixir of beauty; who is the Lord of Sri; who is Lotus-eyed; and who is the self's own Lord. Sri Krsna declares the fruits of this (devotion):
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Become Brahm-like and clear-souled, he laments not and longs not: equal towards all beings, he doth attain to My love supreme.'
+</details>
 </details>
 
 </div>
@@ -160,9 +165,27 @@ people৷৷.adore Me' (7.16). Then,
 ज्ञानलक्षणमिति वा।
 </details>
 
+
 <details><summary>रामरायः - ५४</summary>
 
 ब्रह्मभूत इति। ब्रह्मप्राप्त इति। गुरुशास्त्रादिना पारोक्ष्येण ब्रह्मविदित्यर्थः। ब्रह्मापरोक्ष्यस्य ‘भक्त्या मामभिजानाती’ति, ब्रह्म- प्राप्तेः ‘ज्ञात्वा विशते तदनन्तर’मिति च वक्ष्यमाणत्वादिति भावः। प्रसन्नात्मा प्रसन्न आत्मा मनो बुद्धिर्वा यस्य स प्रसन्नात्मा। लब्धः अध्यात्ममात्मनि प्रसादरूपः स्वभावो येन स लब्धाध्यात्मप्रसादस्वभावः। न शोचतीति। किमुद्दिश्यास्य शोकप्रसङ्गः? अत आह— किञ्चिदिति। अर्थवैकल्यं पुरुषार्थभ्रंशः। वैगुण्यं विगुणत्वम्। न सन्तप्यते सन्तापं न प्राप्नोति। न काङ्क्षति अप्राप्तं विषयविशेषं न वाञ्छति। ब्रह्मविदो ब्रह्म पारोक्ष्येण विदितवत इत्यर्थः। ‘भक्त्या मामभिजानाती’त्यपारोक्ष्यस्य वक्ष्यमाणत्वादिति भावः। परिपूर्णं ब्रह्मै- वाहमिति ज्ञाने सत्यप्राप्तविषयाभावात् कथं तदाकाङ्क्षेति भावः। अत इति। ब्रह्मविदोऽप्राप्तविषयाकाङ्क्षानुपपत्तेरित्यर्थः। ब्रह्मभूतस्य न शोचति न काङ्क्षतीत्ययं स्वभावोऽनूद्यते, न तु ब्रह्मभूतो न शोचेन्न काङ्क्षेदिति विधीयत इत्यर्थः। न च ब्रह्मापरोक्ष्यरहितस्य कथं ब्रह्म- भूतत्वमिति वाच्यम् ; यो हि पारोक्ष्येणापि ब्रह्माहमिति वेत्ति स ब्रह्मभूत एव, स्वस्मिन् ब्रह्मेति ज्ञानस्य सत्त्वादिति। सम इति। सम- दर्शीत्यर्थः। आत्मौपम्येनेति। यथा स्वस्य सुखमिष्टम् , दुःखमनिष्टम् , तथैव सर्वस्यापीति वेत्तीत्यर्थः। मम सुखमस्तु , अन्यस्य दुःखमस्त्विति नेच्छति, किन्तु सर्वस्यापि सुखमस्त्वितीच्छतीति यावत्। ‘आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन। सुखं वा यदि वा दुःखं स योगी परमो मतः’ इति षष्ठाध्याये प्रोक्तत्वादिति भावः। नन्वात्मानं समं पश्यतीति सम इति कुतो नोच्यते? अत आह— नात्मेति। नात्मदर्शनमिह समशब्देनोच्यते, तस्यात्मदर्शनस्य वक्ष्यमाणत्वात्। केन वाक् येनेत्यत आह—भक्त्या मामभिजानातीति। मयीति। मद्विषयामित्यर्थः। ज्ञानलक्षणामिति। ‘अहं ब्रह्मास्मी’त्यखण्डचैतन्याकारबुद्धिवृत्तिलक्षणामित्यर्थः। ननु ज्ञानस्य कथं भजन- त्वम्? कथं वा ज्ञानलक्षणभक्तेश्चतुर्थत्वम्? अत आह—चतुर्विधा इति। ‘आर्तो जिज्ञासुरर्थार्थी ज्ञानी च भरतर्षभ’ इति ज्ञानिनश्चतुर्थस्य भगवद्भक्तत्वकथनाज्ज्ञानं भगवद्भजनं, भगवत्प्राप्तौ तुरीयोपायश्चेति भावः॥५४॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Becoming Brahman, of serene self, he neither grieves nor desires, treating all beings alike; he attains supreme devotion to Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ब्रह्मभूत इति । निरुक्तसाधनसंपत्त्या समनुष्ठितसमाधिनिष्ठाविध्वस्तरजस्तमस्तत्कार्यरागद्वेषाद्यहंकारममकाराद्यशेषमलतया प्रसन्नः केवलशुद्धसत्त्वभावापन्नः सर्वत्र ब्रह्ममात्रग्रहणेन प्रशान्तो विपरीतप्रत्ययनिर्मुक्त आत्मान्तःकरणं यस्य स प्रसन्नात्मा समाधिनिष्ठापरिपक्वविज्ञानस्तत एव दृश्यसंबंधं परित्यज्य ब्रह्मभूतः सद्धनं चिद्घनमानन्दघनं यत्परं ब्रह्म एतद्देवाहमिति तद्भावं गतो जीवन्मुक्तो ब्रह्मवित्तमो न शोचति शोकं न करोति शोकहेतोरनर्थस्याभावात् । लोके यं कंचनानर्थमात्मनो दृष्ट्वा मूढः शोचति । तदभावान्नायं शोचति । नहि सर्वं स्वमेव पश्यतो विदुषः संभवत्यर्थान्तरमनर्थाय यद्दृष्ट्वाय शोचेत् । ऽद्वितीयाद्वै भयं भवतिऽ इति द्वैतस्यैव भयहेतुत्वं श्रूयते । दृश्यते च स्वव्यतिरिक्तस्यैव भयकारणत्वं दुःखकारणत्वं च । ततः स्वयमेव सर्वत्र चिदेकरसं प्रशान्तं वृद्धिक्षयादिवर्जितमानन्दघनमद्वितीयं च पश्यतोऽनर्थहेतोरन्यस्यादर्शनाद्ब्रह्मवित्तमः शोकनिमित्ताभावान्न शोचतीत्यर्थः । नन्वाभासरूपेण विदुषोऽप्युपाधिरस्त्येव तद्वैकल्यवैगुण्ययोः शोकनिमित्तयोः संभवात्कथं विद्वान्न शोचतीति चेन्न । देहे ममताभावस्य प्रतिपादितत्वाहंदेहे ह्यहंममेत्यभिमानवत एव तद्वैकल्यवैगुण्ययोः शोकः संभवति । किंतु ब्रह्मैवाहं नतु देह इति निरभिमानस्य सर्वात्मन्येव तयोर्विषये ब्रह्मण्यत्मभावापत्त्या तदात्मना निरूढवृत्तेर्विदुषः प्रतिच्छायावदुपाधेरसत्त्वात्तन्निमित्तकः शोको न संभवति । तथाच श्रुतिः ऽकिमिच्छन्कस्य कामायऽ इति, ऽमत्वा धीरो हर्षशोकौ जहातिऽ इति तत्र ऽको मोहः कः शोक एकत्वमनुपश्यतःऽ इति च । न काङ्क्षति च निरुक्तलक्षणो ब्रह्मविद्यतिर्न किंचिदर्थान्तरं कामयते । सर्वो ह्यप्राप्तमर्थं कामयते न तथास्य ब्रह्मविदः प्राप्तव्यमर्थान्तरमस्ति यत्कामयेत ममेदं भूयादिति । ऽअहमन्नमहमन्नमहमन्नमहमन्नादोऽहमन्नादोऽहमन्नादःऽ इति, ऽअहं मनुरभवं सूर्यश्चऽ इति न्यायेन स्वस्यैव भोक्तृभोग्यात्मनावस्थितत्वात्स्वव्यतिरिक्तवस्त्वन्तराभावाच्च । अहमेवेदं सर्वमिति सर्वात्मभावापत्त्या सर्वस्यापि वस्तुनः स्वात्मत्वेन प्राप्तत्वाच्च कामनैव न संभवति तत एव न काङ्क्षति । ऽसोऽश्नुते सर्वान्कामान्सह ब्रह्मणा विपश्चिताऽ इति ब्रह्मभावापन्न नस्य यतेः सर्वकामाप्तिश्रवणाद्वाप्तसर्वकामस्य कामयितृत्वासंभवात्कामंक्रोधमिति कामस्य परित्यक्तत्वाच्च ब्रह्मवित्कदाचित्क्वचिन्किंचिदपि न काङ्क्षतीत्यर्थः । ज्ञानस्य सम्यक्त्वसिद्धये विशुद्धबुद्धित्वादिसाधनसंपत्त्या ज्ञाननिष्ठां कुर्वतोऽतच्यागपूर्विका ब्रह्मप्राप्तिरेव सूचिता न तु निष्ठाया संप्राप्तज्ञानस्वरूपं । तेन वस्तुतत्त्वनिर्धारणप्रकारो निर्धारितवस्तुप्राप्तिश्च जिज्ञासोर्विज्ञातव्यं । तदेतत्सर्वं संक्षेपेण प्रतिपादयति सार्धेन-सम इति । विशुद्धबुद्धित्वादिभिस्तद्धृत्यादिभिश्च ज्ञाननिष्ठासहकारिसाधनैः सम्यक्संपन्नः समदर्शनपरः सम्यग्ज्ञानसिद्धयै ज्ञाननिष्ठायां प्रवृत्तो ब्रह्मविद्यतिः । ऽअशरीरं शरीरेष्वनवस्थेष्ववस्थितम्ऽ इति, ऽसर्वभूतेषु येनैकम्ऽ इत्युक्तप्रकारेण भूतेष्वाकाशादिस्थूलान्तेषु भूतकार्येषु च ब्रह्मादिस्तम्बान्तशरीरेषु सर्वेषु सर्वत्र परां ज्ञाननिष्ठापरिपाकजन्यत्वात्संशयविपर्ययादिदोषनिर्मुक्तत्वादप्रतिबद्धत्वात्परमार्थबोधकत्वाच्च परा प्रकृष्टा तां परां मद्भक्तिं विषयाकारं भजतीति भक्तिर्ज्ञानं निष्ठापरिपाकजं मम सर्वभूतात्मभूतस्य निःशेषस्यापरिच्छिन्नस्य सर्वोपाधिविनिर्मुक्तस्य चिदेकरसस्य परस्य ब्रह्मणो भक्तिर्मद्भक्तिस्तां लभते । नित्यनिरन्तरसमाधिनिष्ठयान्तःकरणस्य शुद्धसत्त्वभावापत्तौ सर्वत्र मत्स्वरूपमात्रग्राहकमद्वैतविषयं ज्ञानं ब्रह्मवित्प्राप्नोतीत्यर्थः ।  
+एवं चिरकालं नित्यनिरन्तरसमभ्यस्तज्ञानयोगेन विपरीतप्रत्ययहेतूनामनाद्यविद्यावासनानां तत्कार्याणां च विपरीतप्रत्ययानां निःशेषसंक्षये सति विकल्पं सर्वं परित्यज्य सर्वत्र समदर्शनलक्षणं ज्ञानं प्राप्तवतो ब्रह्मविद्यतेस्तज्ज्ञानोत्पन्नं वस्तुतत्त्वनिश्चयं प्रतिपादयंस्तादृङ्निश्चयवतो ब्रह्मप्राप्तिं दर्शयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+ब्रह्मभूत इति । ब्रह्मभूतो ब्रह्मण्यवस्थितः श्रुत्याचार्यप्रसादतः प्रसन्न आत्मा ऽन्तःकरणं यस्य सो ऽयं प्रसन्नात्मा स्वात्मनो वैगुण्यमर्थवैकल्यं वोद्दिश्य न शोचति न ह्यप्राप्तविषयजातं वा काङ्क्षति । सर्वेषु भूतेषु समः सर्वसाम्यब्रह्मदर्शनकबलितविषमत्वात् , एवंभूतो ज्ञाननिष्ठो योगी परां सर्वोत्कृष्टाम् ब्रह्मैवाहमहमेव ब्रह्मेति भजनलक्षणां मद्भक्तिं लभते ।  
+ततः किमित्यपेक्षायामाह—
 </details>
 </details>
 
@@ -179,6 +202,11 @@ people৷৷.adore Me' (7.16). Then,
 <details><summary>जयतीर्थः</summary>
 
 ॥18.54॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Having thus set the mind on Brahman (after reaching Apara Brahman) he comes to possess a serene mind; neither grieves nor desires; he is the same towards all beings and attains the highest devotion to Me.
 </details>
 </details>
 
@@ -292,6 +320,16 @@ not; शोचति (he) grieves; न not; काङ्क्षति desires;
 all; भूतेषु in beings; मद्भक्तिम् devotion unto Me; लभते obtains; पराम्
 supreme.Commentary Brahmabhutah Having attained to Brahman. His attainment of perfect freedom or oneness with the Supreme is described in the next verse.He is tranilminded. He is in a state of balance and eanimity. There is nothing connected with the little personality that may cause him to grieve or prompt him to feel desire. When this state is attained; the multiplicity of objects gradually disappears and he perceives only unity everywhere. The waking and dream consciousness that gives rise to false knowledge gradually passes away.He does not grieve about his bodily wants. If he fails in his attempt to fulfil them; he does not grieve either. He always keeps evenness of mind in success and failure. He has no longing for any object that is not attained.Na sochati na kankshati can also be interpreted as he neither grieves nor exults.Samah sarveshu bhuteshu may also mean he puts himself in the position of others and feels for others. If anyone is in acute agony or distress; he himself feels that he is affected. His heart is very tender and soft. He is extremely compassionate and merciful. He considers that the pleasure and pain of all beings are his own. If others rejoice he also rejoices if others are in distress; he also is distressed. His heart is so much expanded that he feels for all. Jealousy; narrowness of heart; pettymindedness; the idea of separateness; all barriers that separate man from man; prejudices of all sorts and dislike for others --
 all vanished in toto. He has cosmic love. He is a cosmic benefactor. He is the friend of all. This state of expansion is beyond description. One has to experience it for oneself. Such a devotee or aspirant attains supreme devotion to Me; the fourth or the highest of the four kinds of devotion mentioned in verse 16 of chapter VII; viz.; devotion of knowledge of the man of wisdom. (Cf.II.70)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Becoming Brahman and tranquil-minded, he neither grieves nor desires; alike to all beings, he attains supreme devotion to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus reaching the Brahman, and with a tranquil self, he grieves not, wishes not; but being alike to all beings, obtains the highest devotion to me.
 </details>
 </details>
 

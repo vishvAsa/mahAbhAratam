@@ -39,6 +39,11 @@ title_full = "005 पाण्डवोंका विराटनगरके 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Girding their waists with swords, and equipped with finger-protectors made of iguana skins and with various weapons, those heroes proceeded in the direction of the river Yamuna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वीरा बद्धनिस्त्रिंशास्तथा बद्धकलापिनः।  
@@ -65,6 +70,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those bowmen desirous of (speedily) recovering their kingdom, hitherto living in inaccessible hills and forest fastnesses, now terminated their forest-life and proceeded to the southern bank of that river.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +107,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those mighty warriors endued with great strength and hitherto leading the lives of hunters by killing the deer of the forest, passed through Yakrilloma and Surasena, leaving behind, on their right, the country of the Panchalas, and on their left, that of the Dasarnas. And those bowmen, looking wan and wearing beards and equipped with swords, entered Matsya's dominions leaving the forest, giving themselves out as hunters.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +154,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on arriving at that country, Krishna addressed Yudhishthira, saying, 'We see footpaths here, and various fields.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यैकपद्यो दृश्यन्ते क्षेत्राणि विविधानि च।  
@@ -177,6 +197,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From this it appears that Virata's metropolis is still at a distance. Pass we here what part of the night is still left, for great is my fatigue."
+
+Yudhishthira answered, "O Dhananjaya of Bharata's race, do thou take up Panchali and carry her. Just on emerging from this forest, we arrive at the city."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजय समुद्यम्य पाञ्चालीं वह भारत।  
@@ -201,6 +228,13 @@ _युधिष्ठिर बोले—_ धनंजय! तुम द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Thereupon like the leader of a herd of elephants, Arjuna speedily took up Draupadi, and on coming to the vicinity of the city, let her down. And on reaching the city, Ruru's son (Yudhishthira), addressed Arjuna, saying, 'Where shall we deposit our weapons, before entering the city? If, O child, we enter it with our weapons about us, we shall thereby surely excite the alarm of the citizens. Further, the tremendous bow, the Gandiva, is known to all men, so that people will, without doubt, recognise us soon. And if even one of us is discovered, we shall, according to promise, have to pass another twelve years in the forest.'"
+
+Arjuna said, "Hard by yon cemetery and near that inaccessible peak is a mighty Sami tree, throwing-about its gigantic branches and difficult to ascend.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +325,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nor is there any human being, who, I think, O Pandu's son, will espy us depositing our arms at that place.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्वादश वर्षाणि प्रवेष्टव्यं वने पुनः।  
@@ -341,6 +380,11 @@ _अर्जुनने कहा—_ राजन्! श्मशानभ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That tree is in the midst of an out-of-the way forest abounding in beasts and snakes, and is in the vicinity of a dreary cemetery.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापि विद्यते कश्चिन्मनुष्य इति मे मतिः।  
@@ -362,6 +406,11 @@ _अर्जुनने कहा—_ राजन्! श्मशानभ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Stowing away our weapons on the Sami tree, let us, O Bharata, go to the city, and live there, free from anxiety!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +444,11 @@ _अर्जुनने कहा—_ राजन्! श्मशानभ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued, "Having O bull of the Bharata race spoken thus to king Yudhishthira the just, Arjuna prepared to deposit the weapons (on the tree).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा स राजानं धर्मराजं युधिष्ठिरम्।  
@@ -416,6 +470,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that bull among the Kurus, then loosened the string of the large and dreadful Gandiva, ever producing thundering twang and always destructive of hostile hosts, and with which he had conquered, on a single car, gods and men and Nagas and swelling provinces.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +503,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the warlike Yudhishthira, that represser of foes, unfastened the undecaying string of that bow with which he had defended the field of Kurukshstra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन वीरः कुरुक्षेत्रमभ्यरक्षत् परंतपः।  
@@ -467,6 +531,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the illustrious Bhimasena unstrung that bow by means of which that sinless one had vanquished in fight the Panchals and the lord of Sindhu, and with which, during his career of conquest, he had, single-handed, opposed innumerable foes, and hearing whose twang which was like unto the roar of the thunder or the splitting of a mountain, enemies always fly (in panic) from the field of battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +578,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that son of Pandu of coppery complexion and mild speech who is endued with great prowess in the field, and is called Nakula in consequence of his unexampled beauty in the family, then unfastened the string of that bow with which he had conquered all the regions of the west.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजयत् पश्चिमामाशां धनुषा येन पाण्डवः।  
@@ -544,6 +618,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the heroic Sahadeva also, possessed of a mild disposition, then united the string of that bow with which he had subjugated the countries of the south.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षिणां दक्षिणाचारो दिशं येनाजयत् प्रभुः।  
@@ -568,6 +647,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with their bows, they put together their long and flashing swords, their precious quivers, and their arrows sharp as razors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +682,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Nakula ascended the tree, and deposited on it the bows and the other weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -649,6 +738,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he tied them fast on those parts of the tree which he thought would not break, and where the rain would not penetrate.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र चापश्यत स वै तिरोवर्षाणि वर्षति।  
@@ -685,6 +779,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Pandavas hung up a corpse (on the tree), knowing that people smelling the stench of the corpse would say--here sure, is a dead body, and avoid the tree from a distance. And on being asked by the shepherds and cowherds regarding the corpse, those repressers of foes said unto them, 'This is our mother, aged one hundred and eighty years. We have hung up her dead body, in accordance with the custom observed by our forefathers.' And then those resisters of foes approached the city.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -733,6 +832,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And for purposes of non-discovery Yudhisthira kept these (five) names for himself and his brothers respectively, viz., Jaya, Jayanta, Vijaya, Jayatsena, and Jayatvala.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयो जयन्तो विजयो जयत्सेनो जयद्बलः।  
@@ -758,6 +862,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then they entered the great city, with the view to passing the thirteenth year undiscovered in that kingdom, agreeably to the promise (to Duryodhana)."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

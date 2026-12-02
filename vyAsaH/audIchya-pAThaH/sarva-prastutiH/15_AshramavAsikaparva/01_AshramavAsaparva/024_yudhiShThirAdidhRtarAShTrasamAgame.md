@@ -29,6 +29,11 @@ title_full = "024 पाण्डवों तथा पुरवासियो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'The Pandavas alighted, at a distance, from their cars and proceeded on foot to the retreat of the king, bending themselves in humility.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पाण्डवा दूरादवतीर्य पदातयः।  
@@ -71,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the combatants also, and all the denizens of the kingdom, and the spouses of the Kuru chiefs, followed them on foot. The Pandavas then reached the sacred retreat of Dhritarashtra which abounded with herds of deer and which was adorned with plantain plants. Many ascetics of rigid vows, filled with curiosity, came there for beholding the Pandavas who had arrived at the retreat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमं ते ततो जग्मुर्धृतराष्ट्रस्य पाण्डवाः।  
@@ -92,6 +102,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king, with tears in his eyes, asked them, saying,--'Where has my eldest sire, the perpetuator of Kuru's race, gone?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +148,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They answered, O monarch, telling him that he had gone to the Yamuna for his ablutions, as also for fetching flowers and waters.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैराख्यातेन मार्गेण ततस्ते जग्मुरञ्जसा।  
@@ -153,6 +173,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Proceeding quickly on foot along the path pointed out by them, the Pandavas beheld all of them from a distance. Desirous of meeting with their sire they walked with a rapid pace. Then Sahadeva ran with speed towards the spot where Pritha was. Touching the feet of his mother, he began to weep aloud. With tears gushing down her cheeks, she saw her darling child.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +202,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Raising her son up and embracing him with her arms, she informed Gandhari of Sahadeva's arrival. Then seeing the king and Bhimasena and Arjuna, and Nakula, Pritha endeavoured to advance quickly towards them. She was walking in advance of the childless old couple, and was dragging them forward. The Pandavas, beholding her, fell down on the earth. The puissant and high-souled monarch, endued with great intelligence, recognising them by their voices and also by touch, comforted them one after another. Shedding tears, those high-souled princes, with due formalities, approached the old king and Gandhari, as also their own mother. Indeed, regaining their senses, and once more comforted by their mother, the Pandavas took away from the king and their aunt and mother the jars full of water which they had been carrying, forbearing them themselves. The ladies of those lions among men, and all the women of the royal household, as also all the inhabitants of the city and provinces, then beheld the old king. King Yudhishthira presented all those individuals one after another to the old king, repeating their names and races, and then himself worshipped his eldest sire with reverence. Surrounded by them all, the old monarch, with eyes bathed in tears of joy, regarded himself as once more staying in the midst of the city called after the elephant. Saluted with reverence by all his daughters-in-law headed by Krishna, king Dhritarashtra, endued with great intelligence, with Gandhari and Kunti, became filled with joy. He then reached his forest-retreat that was applauded by Siddhas and Charanas, and that then teemed with vast crowds of men all desirous of beholding him, like the firmament teeming with innumerable stars."
+
+"Vaisampayana said, 'The king, O chief of Bharata's race, with those foremost of men, viz., his brothers, who were all possessed of eyes that resembled lotus-petals, took his seat in the retreat of his eldest sire. There sat around him many highly-blessed ascetics, hailing from diverse regions, from desire of beholding the sons of that lord of Kuru's race., viz., the Pandavas of wide chests. They said, 'We wish to know who amongst these is Yudhishthira, who are Bhima and Arjuna, who the twins, and who is Draupadi of great fame.' Then the Suta, Sanjaya, in answer to their queries, pointed out to them the Pandavas. naming each, and Draupadi too as also the other ladies of the Kuru household.'
+
+"Sanjaya said, 'This one that is as fair of complexion as pure gold, that is endued with a body which looks like that of a full-grown lion, that is possessed of a large aquiline nose, and wide and expansive eyes that are, again, of a coppery hue, is the Kuru king. This one, whose tread resembles that of an infuriate elephant, whose complexion is as fair as that of heated gold, whose frame is of large and expansive proportions and whose arms are long and stout, is Vrikodara. Behold him well! The mighty bowman who sits besides him, of darkish complexion and youthful frame, who resembles the leader of an elephantine herd, whose shoulders are as high as those of a lion, who walks like a sporting elephant, and whose eyes are as expansive as the petals of a lotus, is the hero called Arjuna. Those two foremost of men, that are sitting besides Kunti, are the twins, resembling Vishnu and Mahendra. In this whole world of men, they have not their equals in beauty and strength and excellence of conduct. This lady, of eyes as expansive as lotus petals, who seems to have touched the middle age of life, whose complexion resembles that of the blue lotus, and who looks like a goddess of Heaven, is Krishna, the embodied form of the goddess of prosperity. She who sits besides her, possessed of the complexion of pure gold, who looks like the embodied rays of the moon, in the midst of the other ladies, is, ye foremost of regenerate ones, the sister of that unrivalled hero who wields the discus. This other, as fair as pure gold, is the daughter of the snake-chief and wife of Arjuna. This other whose complexion is like that of pure gold or like that of Madhuka flowers, is the princess Chitrangada. This one, that is possessed of the complexion of an assemblage of blue lotuses, is the sister of that monarch, that lord of hosts, who used to always challenge Krishna. She is the foremost wife of Vrikodara. This is the daughter of the king of Magadha who was known by the name of Jarasandha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +315,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of the complexion of an assemblage of Champakas, she is the wife of the youngest son of Madravati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा नार्यो नृसिंहानां सोऽवरोधजनस्तदा।  
@@ -301,6 +340,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of a complexion as darkish as that of the blue lotus, she who sits there on the earth, and whose eyes are as expansive as lotus-petals, is the wife of the eldest son of Madravati, This lady whose complexion is as fair as that of heated gold and who sits with her child on her lap, is the daughter of king Virata. She is the wife of that Abhimanyu who, while divested of his car, was slain by Drona and others fighting from their cars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवेदयामास तदा जनं तन्नामगोत्रतः।  
@@ -320,6 +364,17 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These ladies, the hair on whose heads shows not the parted line, and who are clad in white, are the widows of the slain sons of Dhritarashtra. They are the daughters-in-law of this old king, the wives of his hundred sons, now deprived of both their husbands and children who have been slain by heroic foes. I have now pointed them out in the order of precedence. In consequence of their devotion to Brahmanas, their understandings and hearts are divested of every kind of crookedness. Possessed of pure souls, they have all been pointed out by me,--these princesses of the Kaurava house-hold,--in answer to your queries.' [^g15_15_25_2_n1] [^g15_15_25_2_n2] [^g15_15_25_2_n3]
+
+[^g15_15_25_2_n1]: Suradevata is like karivringhati or govalivardda.
+
+[^g15_15_25_2_n2]: Ulupi is implied.
+
+[^g15_15_25_2_n3]: Implying the unfair character of the fight, for one on the earth should never be assailed by one on his car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +398,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus that king of Kuru's race, of very advanced years, having met with those sons of him that was a deity among men. enquired about their welfare after all the ascetics had gone away. The warriors who had accompanied the Pandavas, leaving the retreat, sat themselves down at a little distance, alighting from their cars and the animals they rode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवादितो वधूभिश्च  
@@ -364,6 +424,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, after all the crowd, viz., the ladies, the old men, and the children, had been seated, the old king duly addressed them, making the usual enquiries of politeness."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

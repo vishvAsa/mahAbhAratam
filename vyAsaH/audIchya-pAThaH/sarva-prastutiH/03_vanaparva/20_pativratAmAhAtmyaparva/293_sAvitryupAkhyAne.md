@@ -75,6 +75,13 @@ _युधिष्ठिर बोले—_ महामुने! इस द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Pativrata-mahatmya Parva)
+
+"Yudhishthira said, 'O mighty sage, I do not so much grieve for myself or these my brothers or the loss of my kingdom as I do for this daughter of Drupada. When we were afflicted at the game of the dice by those wicked-souled ones, it was Krishna that delivered us. And she was forcibly carried off from the forest by Jayadratha. Hast thou even seen or heard of any chaste and exalted lady that resembleth this daughter of Drupada?'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति सीमन्तिनी काचिद् दृष्टपूर्वापि वा श्रुता।  
@@ -99,6 +106,11 @@ _युधिष्ठिर बोले—_ महामुने! इस द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Markandeya said, 'Listen, O king, how the exalted merit of chaste ladies, O Yudhishthira, was completely obtained by a princess named Savitri. There was a king among the Madras, who was virtuous and highly pious. And he always ministered unto the Brahmanas, and was high-souled and firm in promise. And he was of subdued senses and given to sacrifices. And he was the foremost of givers, and was able, and beloved by both the citizens and the rural population.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +152,11 @@ _मार्कण्डेयजी बोले—_ राजा युधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the name of that lord of Earth was Aswapati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्वा दानपतिर्दक्षः पौरजानपदप्रियः ।  
@@ -160,6 +177,11 @@ _मार्कण्डेयजी बोले—_ राजा युधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he was intent on the welfare of all beings. And that forgiving (monarch) of truthful speech and subdued senses was without issue. And when he got old, he was stricken with grief at this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमावाननपत्यश्च सत्यवाग् विजितेन्द्रियः ।  
@@ -179,6 +201,11 @@ _मार्कण्डेयजी बोले—_ राजा युधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with the object of raising offspring, he observed rigid vows and began to live upon frugal fare, having recourse to the Brahmacharya mode of life, and restraining his senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +258,11 @@ _मार्कण्डेयजी बोले—_ राजा युधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that best of kings, (daily) offering ten thousand oblations to the fire, recited Mantras in honour of Savitri and ate temperately at the sixth hour. And he passed eighteen years, practising such vows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेन नियमेनासीद् वर्षाण्यष्टादशैव तु।  
@@ -252,6 +284,11 @@ _मार्कण्डेयजी बोले—_ राजा युधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then when the eighteen years were full, Savitri was pleased (with him). And O king, issuing with great delight, in embodied form, from the Agnihotra fire, the goddess showed herself to that king. And intent on conferring boons, she spoke these words unto the monarch, 'I have been gratified, O king, with thy Brahmacharya practices, thy purity and self-restraint and observance of vows, and all thy endeavours and veneration! Do thou, O mighty king. O Aswapati, ask for the boon that thou desirest! Thou ought, however, by no means show any disregard for virtue.' Thereat Aswapati said, 'It is with the desire of attaining virtue that I have been engaged in this task.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +344,11 @@ _सावित्री बोली—_ राजन्! मैं तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O goddess, may many sons be born unto me worthy of my race!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरं वृणीष्वाश्वपते मद्रराज यदीप्सितम्।  
@@ -331,6 +373,11 @@ _सावित्री बोली—_ राजन्! मैं तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If thou art pleased with me, O goddess, I ask for this boon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +405,11 @@ _अश्वपतिने कहा—_ देवि! मैंने धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The twice-born ones have assured me that great merit lieth in having offspring!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +506,15 @@ _सावित्री बोली—_ राजन्! मैंने प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Savitri replied, 'O king, having already learnt this thy intention, I had spoken unto that lord, the Grandsire, about thy sons. Through the favour granted by the Self-create, there shall speedily be born unto thee on earth a daughter of great energy. It behoveth thee not to make any reply. Well-pleased, I tell thee this at the command of the Grandsire.' [^g3_3_291_3_n1]
+
+[^g3_3_291_3_n1]: Also called Gayatri, the wife of Brahma.
+
+"Markandeya said, 'Having accepted Savitri's words and saying, 'So be it!' the king again gratified her and said, 'May this happen soon!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथेति प्रतिज्ञाय सावित्र्या वचनं नृपः।  
@@ -479,6 +540,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On Savitri vanishing away, the monarch entered his own city. And that hero began to live in his kingdom, ruling his subjects righteously.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तर्हितायां सावित्र्यां जगाम स्वपुरं नृपः।  
@@ -499,6 +565,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when some time had elapsed, that king, observant of vows, begat offspring on his eldest queen engaged in the practice of virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्मिंश्चित् तु गते काले स राजा नियतव्रतः।  
@@ -518,6 +589,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then, O bull of the Bharata race, the embryo in the womb of the princess of Malava increased like the lord of stars in the heavens during the lighted fortnight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +626,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And when the time came, she brought forth a daughter furnished with lotus-like eyes. And that best of monarchs, joyfully performed the usual ceremonies on her behalf.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्ते काले तु सुषुवे कन्यां राजीवलोचनाम्।  
@@ -569,6 +650,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as she had been bestowed with delight by the goddess Savitri by virtue of the oblations offered in honour of that goddess, both her father, and the Brahmanas named her Savitri.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +702,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the king's daughter grew like unto Sree herself in an embodied form. And in due time, that damsel attained her puberty. And beholding that graceful maiden of slender waist and ample hips, and resembling a golden image, people thought, 'We have received a goddess.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां सुमध्यां पृथुश्रोणीं प्रतिमां काञ्चनीमिव।  
@@ -635,6 +726,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And overpowered by her energy, none could wed that girl of eyes like lotus-leaves, and possessed of a burning splendour.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +756,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'And it came to pass that once on the occasion of a parva, having fasted and bathed her head, she presented herself before the (family) deity and caused the Brahmanas to offer oblations with due rites to the sacrificial fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -705,6 +806,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And taking the flowers that had been offered to the god, that lady, beautiful as Sree herself, went to her high-souled sire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +863,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having reverenced the feet of her father and offering him the flowers she had brought, that maiden of exceeding grace, with joined hands, stood at the side of the king. And seeing his own daughter resembling a celestial damsel arrived at puberty, and unsought by people, the king became sad. And the king said, 'Daughter, the time for bestowing thee is come! Yet none asketh thee. Do thou (therefore) thyself seek for a husband equal to thee in qualities! That person who may be desired by thee should be notified to me. Do thou choose for thy husband as thou listest. I shall bestow thee with deliberation. Do thou, O auspicious one, listen to me as I tell thee the words which I heard recited by the twice-born ones.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रि प्रदानकालस्ते न च कश्चिद्‌ वृणोति माम्।  
@@ -801,6 +912,11 @@ _राजा बोले—_ बेटी! अब किसी वरके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The father that doth not bestow his daughter cometh by disgrace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -853,6 +969,13 @@ _राजा बोले—_ बेटी! अब किसी वरके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the husband that knoweth not his wife in her season meeteth with disgrace. And the son that doth not protect his mother when her husband is dead, also suffereth disgrace. Hearing these words of mine, do thou engage thyself in search of a husband. Do thou act in such a way that we may not be censured by the gods!'
+
+"Markandeya said, 'Having said these words to his daughter and his old counsellors, he instructed the attendants to follow her, saying,--Go!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं मे वचनं श्रुत्वा भर्तुरन्वेषणे त्वर।  
@@ -877,6 +1000,11 @@ _राजा बोले—_ बेटी! अब किसी वरके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereat, bashfully bowing down unto her father's feet, the meek maid went out without hesitation, in compliance with the words of her sire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -936,6 +1064,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And ascending a golden car, she went to the delightful asylum of the royal sages, accompanied by her father's aged counsellors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा हैमं रथमास्थाय स्थविरैः सचिवैर्वृता।  
@@ -975,6 +1108,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There, O son, worshipping the feet of the aged ones, she gradually began to roam over all the woods. Thus the king's daughter distributing wealth in all sacred regions, ranged the various places belonging to the foremost of the twice-born ones.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

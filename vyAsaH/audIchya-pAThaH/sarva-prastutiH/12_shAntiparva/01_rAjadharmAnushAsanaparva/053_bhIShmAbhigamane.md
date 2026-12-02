@@ -29,6 +29,11 @@ title_full = "053 भगवान् श्रीकृष्णकी प्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'The slayer of Madhu, retiring to his bed, slept happily. Awaking when half a Yama was wanting to usher in the day, he addressed himself to contemplation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शयनमाविश्य प्रसुप्तो मधुसूदनः।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Fixing all his senses, he meditated on the eternal Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ध्यानपथमाविश्य सर्वज्ञानानि माधवः।  
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then a batch of well-trained and sweet-voiced persons, conversant with hymns and the Puranas, began to utter the praises of Vasudeva, that lord of all creatures and creator of the universe. Others, marking time by clapping of hands, began to recite sweet hymns, and vocalists began to sing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +129,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Conch-shells and drums were blown and beaten by thousands. The delightful sound of Vinas, Panavas, and bamboo flutes was heard.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीणापणववेणूनां स्वनश्चातिमनोरमः ।  
@@ -133,6 +153,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The spacious mansion of Krishna, in consequence thereof, seemed to laugh with music. In the palace of king Yudhishthira also sweet voices were heard, uttering auspicious wishes, and the sound of songs too and musical instruments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then he of Dasarha's race performed his ablutions. Joining his hands, the mighty-armed hero of unfading glory silently recited his secret mantras, and kindling a fire poured libations of clarified butter upon it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्थाय दाशार्हः स्नातः प्राञ्जलिरच्युतः।  
@@ -179,6 +209,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Giving away a thousand kine unto a thousand Brahmanas all of whom were fully conversant with the four Vedas, he caused them to utter benedictions upon him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +286,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Touching next diverse kinds of auspicious articles and beholding himself in a clear mirror, Krishna addressed Satyaki, saying, 'Go, O descendant of Sini, and repairing to Yudhishthira's abode, ascertain whether that king of great energy is dressed for visiting Bhishma.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णस्य वचनात् सात्यकिस्त्वरितो ययौ।  
@@ -270,6 +310,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At these words of Krishna, Satyaki, proceeding quickly to the royal son of Pandu, said unto him, 'The foremost of cars, belonging to Vasudeva of great intelligence, stands ready, O king, for Janardana will go to see Ganga's son. O righteous king of great splendour, he is waiting for thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +336,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It behoveth thee now to do what should be done next.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवत्प्रतीक्षः कृष्णोऽसौ धर्मराज महाद्युते।  
@@ -309,6 +359,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed, Dharma's son Yudhishthira answered as follows.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +390,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O Phalguna of unrivalled splendour, let my foremost of cars be made ready. We should not be accompanied (today) by the soldiers, but we shall proceed ourselves. That foremost of righteous persons, Bhishma, should not be vexed. Let the guards, therefore, O Dhananjaya, stop today.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +427,11 @@ _युधिष्ठिर बोले—_ अनुपम तेजस्व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From this day Ganga's son will speak of things that are great mysteries.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यप्रभृति गाङ्गेयः परं गुह्यं प्रवक्ष्यति ॥ १६ ॥  
@@ -398,6 +463,13 @@ _युधिष्ठिर बोले—_ अनुपम तेजस्व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not therefore, O son of Kunti, wish that there should be a miscellaneous gathering (in Bhishma's presence).'
+
+"Vaisampayana continued, 'Hearing these words of the king, Kunti's son Dhananjaya, that foremost of men (went out and coming back) represented unto him that his best of cars stood harnessed for him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद्वाक्यमथाज्ञाय कुन्तीपुत्रो धनंजयः ॥ १७ ॥  
@@ -424,6 +496,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Yudhishthira, and the twins, and Bhima and Arjuna, the five resembling the five elements, then proceeded towards Krishna's abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +554,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+While the high-souled Pandavas were coming, Krishna of great intelligence, accompanied by the grandson of Sini, mounted on his car. Saluting one another from their cars and each enquiring of the other whether the night had been passed happily by him, those bulls among men proceeded, without stopping on those foremost of cars whose rattle resembled the roar of the clouds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथस्थाः संविदं कृत्वा सुखां पृष्ट्‌वा च शर्वरीम् ॥ २० ॥  
@@ -503,6 +585,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Krishna's steeds, viz., Valahaka and Meghapushpa and Saivya and Sugriva were urged by Daruka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलाहकं मेघपुष्पं शैब्यं सुग्रीवमेव च ॥ २१ ॥  
@@ -527,6 +614,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The animals, urged by him, O king, proceeded, indenting the earth with their hoofs. Endued with great strength and great speed, they flew onwards, devouring the very skies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +645,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Traversing the sacred field of Kuru, the princes proceeded to that spot where the puissant Bhishma on his bed of arrows was lying, surrounded by those great Rishis, like Brahman himself in the midst of the gods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +692,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Govinda and Yudhishthira and Bhima and the wielder of Gandiva and the twins and Satyaki, alighting from their vehicles, saluted the Rishis by raising their right hands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽवतीर्य गोविन्दो रथात् स च युधिष्ठिरः ॥ २५ ॥  
@@ -621,6 +723,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Surrounded by them, king Yudhishthira like the moon in the midst of the stars approached Ganga's son like Vasava proceeding towards Brahman. Overcome with fear, the king timidly cast his eyes on the mighty-armed hero lying on his bed of arrows like the Sun himself dropped from the firmament.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

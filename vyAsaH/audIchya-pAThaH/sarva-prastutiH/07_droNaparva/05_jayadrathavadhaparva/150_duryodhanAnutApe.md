@@ -29,6 +29,11 @@ title_full = "150 व्याकुल हुए दुर्योधनका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–2)</summary>
+
+"Sanjaya said, Upon the fall, O king, of the ruler of the Sindhus, thy son Suyodhana, his face bedewed with tears, and himself filled with grief and breathing hot sighs like a snake whose fangs have been broken, that offender against the whole world, viz., thy son, experienced bitter affliction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्धवे निहते राजन् पुत्रस्तव सुयोधनः।  
@@ -80,6 +85,11 @@ _संजय कहते हैं—_ राजन्! सिंधुरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that great terrible slaughter of his troops caused by Jishnu and Bhimasena and Satwata in battle, he became pale, dejected and melancholy, and his eyes became filled with tears.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा तत्कदनं घोरं स्वबलस्य कृतं महत्।  
@@ -107,6 +117,11 @@ _संजय कहते हैं—_ राजन्! सिंधुरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he came to think no warrior existed on the earth that could be compared with Arjuna. Neither Drona, nor the son of Radha, nor Aswatthaman, nor Kripa, O sire, is competent to stand before Arjuna when the latter is excited with wrath, And Suyodhana, said unto himself, 'Having vanquished in battle all the mighty car-warriors of my army, Partha slew the ruler of the Sindhus. None could resist him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +152,11 @@ _संजय कहते हैं—_ राजन्! सिंधुरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This my vast host hath almost been exterminated by the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्जित्य हि रणे पार्थः सर्वान् मम महारथान्।  
@@ -157,6 +177,11 @@ _संजय कहते हैं—_ राजन्! सिंधुरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I think, there is no one that can protect my army, no, not even Purandara himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथा हतमेवेदं कौरवाणां महद् बलम्।  
@@ -176,6 +201,11 @@ _संजय कहते हैं—_ राजन्! सिंधुरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 8–9)</summary>
+
+He, relying upon whom I have been engaged in this passage-at-arms in battle, alas, that Karna hath been defeated in battle and Jayadratha slain. That Karna relying upon whose energy I regarded Krishna as straw who came to sue me for peace, alas, that Karna hath been vanquished in battle.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +247,11 @@ _संजय कहते हैं—_ राजन्! सिंधुरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Grieving so within his heart, that offender against the whole world, O king, went to Drona, O bull of Bharata's race, for seeing him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं क्लान्तमना राजन्नुपायाद् द्रोणमीक्षितुम्।  
@@ -236,6 +271,11 @@ _संजय कहते हैं—_ राजन्! सिंधुरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Repairing unto him, he informed Drona of that immense slaughter of the Kurus, the victory of his foes, and the dire calamity of the Dhartarashtras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +302,11 @@ _संजय कहते हैं—_ राजन्! सिंधुरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Suyodhana said, 'Behold, O preceptor, this immense slaughter of kings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य मूर्धाभिषिक्तानामाचार्य कदनं महत्।  
@@ -281,6 +326,11 @@ _दुर्योधन बोला—_ आचार्य! जिनके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I came to battle, placing that grandsire of mine, viz., the heroic Bhishma, at our head. Having slain him, Sikhandin, his aspiration fulfilled, stayeth at the very van of all the troops, surrounded by all the Panchalas, covetous of another triumph.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +358,11 @@ _दुर्योधन बोला—_ आचार्य! जिनके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–16)</summary>
+
+Another disciple of thine, viz., the invincible Savyasachin, having slain seven. Akshauhinis of troops hath despatched king Jayadratha to Yama's abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +405,11 @@ _दुर्योधन बोला—_ आचार्य! जिनके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 17–18)</summary>
+
+How, O preceptor, shall I be freed from the debt I owe to those allies of mine who, desirous of victory to me and ever engaged in my good, have gone to Yama's abode?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +455,11 @@ _दुर्योधन बोला—_ आचार्य! जिनके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 19–20)</summary>
+
+Those lords of earth who had desired the sovereignty of the earth, are now lying on the earth, abandoning all their earthly prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +507,11 @@ _दुर्योधन बोला—_ आचार्य! जिनके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Truly, I am a coward. Having caused such a slaughter of friends, I dare not think that I shall be sanctified by performing even a hundred horse-sacrifices.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं मामनार्यपुरुषं मित्रद्रुहमधार्मिकम् ।  
@@ -461,6 +531,13 @@ _दुर्योधन बोला—_ आचार्य! जिनके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 22–28)</summary>
+
+I am covetous and sinful and a transgressor against righteousness. Through my acts alone, these lords of earth, in their desire for victory, have gone to Yama's abode. Why, in presence of those kings, does not the earth yield me a hole (through which to sink), since I am so sinful in behaviour and such a fomenter of internecine dissensions!
+
+Alas, what will the grandsire with blood-red eyes, that invincible hero who hath conquered the other world, tell me in the midst of the kings when he meets me? Behold that mighty bowman, Jalasandha, slain by Satyaki.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +660,11 @@ _दुर्योधन बोला—_ आचार्य! जिनके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That great car-warrior, that hero, came proudly to battle for my sake, prepared to lay down his life.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

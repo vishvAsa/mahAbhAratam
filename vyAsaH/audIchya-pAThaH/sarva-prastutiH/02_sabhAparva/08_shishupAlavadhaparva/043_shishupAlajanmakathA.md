@@ -37,6 +37,11 @@ title_full = "043 भीष्मजीके द्वारा शिशुप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said,--This Sisupala was born in the line of the king of Chedi with three eyes and four hands. As soon as he was born, he screamed and brayed like an ass.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेदिराजकुले जातस्त्र्यक्ष एष चतुर्भुजः।  
@@ -61,6 +66,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On that account, his father and mother along with their relatives, were struck with fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +124,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding these extraordinary omens, his parents resolved to abandon him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ते नृपते पुत्रः श्रीमान् जातो बलाधिकः।  
@@ -133,6 +148,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But an incorporeal voice, about this time, said unto the king and his wife with their ministers and priest, all with hearts paralysed by anxiety, those words,--'This thy son, O king, that hath been born will become both fortunate and superior in strength.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +201,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore thou hast no fear from him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येनेदमीरितं वाक्यं ममैतं तनयं प्रति।  
@@ -192,6 +217,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘मेरे इस पुत्रके विषयमें जिन्होंने यह बात कही है, उन्हें मैं हाथ जोड़कर प्रणाम करती हूँ। चाहे वे कोई देवता हों अथवा और कोई प्राणी? वे फिर मेरे प्रश्नका उत्तर दें। मैं यह यथार्थरूपसे सुनना चाहती हूँ कि मेरे इस पुत्रकी मृत्युमें कौन निमित्त बनेगा?’॥७-८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्राञ्जलिस्तम् इत्यत्र महद्बलं यस्य तं महांश्चासौ भूतश्च महद्भूतः तं नमस्यामि । स पुनः वचः ब्रवीतु श्रोतुमिच्छामि ।
 </details>
 </details>
 
@@ -227,6 +257,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 पतिष्यतः क्षितितले पञ्चशीर्षाविवोरगौ।  
 तृतीयमेतद्बालस्य ललाटस्थं तु लोचनम्॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+येनोत्सङ्ग इत्यत्र अभ्यधिकौ सहजभुजद्वयादधिकौ उभौ सम्भग्नौ भविष्यतः सोऽस्य मृत्युः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -236,6 +271,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed cherish the child without anxiety. He will not die (in childhood). His time is not yet come. He that will slay him with weapons hath also been born.' Hearing these words, the mother, rendered anxious by affection for her son, addressed the invisible Being and said,--I bow with joined hands unto him that hath uttered these words respecting my son; whether he be an exalted divinity or any other being, let him tell me another word, I desire to hear who will be the slayer of this my son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +334,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The invisible Being then said,--'He upon whose lap this child being placed the superfluous arms of his will fall down upon the ground like a pair of five-headed snakes, and at the sight of whom his third eye on the forehead will disappear, will be his slayer?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं राजसहस्राणां पृथक्त्वेन यथाक्रमम् ॥ १३ ॥  
@@ -320,6 +365,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing of the child's three eyes and four arms as also of the words of the invisible Being, all the kings of the earth went to Chedi to behold him. The king of Chedi worshipping, as each deserved, the monarchs that came, gave his child upon their laps one after another. And though the child was placed upon the laps of a thousand kings, one after another, yet that which the incorporeal voice had said came not to pass. And having heard of all this at Dwaravati, the mighty Yadava heroes Sankarshana and Janarddana also went to the capital of the Chedis, to see their father's sister--that daughter of the Yadavas (the queen of Chedi) And saluting everybody according to his rank and the king and queen also, and enquiring after every body's welfare, both Rama and Kesava took their seats.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +430,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after those heroes had been worshipped, the queen with great pleasure herself placed the child on the lap of Damodara.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साभ्यर्च्य तौ तदा वीरौ प्रीत्या चाभ्यधिकं ततः।  
@@ -419,6 +474,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As soon as the child was placed on his lap, those superfluous arms of his fell down and the eye on his forehead also disappeared. And beholding this, the queen in alarm and anxiety begged of Krishna a boon. And she said,--'O mighty-armed Krishna, I am afflicted with fear; grant me a boon.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +520,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the assurer of all afflicted ones and that the dispeller of everybody's fear. Thus addressed by her.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा भैस्त्वं देवि धर्मज्ञे न मत्तोऽस्ति भयं तव।  
@@ -480,6 +545,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Krishna, that son of the Yadu race, said--'Fear not, O respected one. Thou art acquainted with morality. Thou needest have no fear from me. What boon shall I give thee? What shall I do, O aunt?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्यं वा यदि वाशक्यं करिष्यामि वचस्तव।  
@@ -499,6 +569,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whether able or not, I shall do thy bidding.'--Thus spoken to by Krishna, the queen said, 'O thou of great strength, thou wilt have to pardon the offences of Sisupala for my sake. O tiger of the Yadu race. Know O lord, even this is the boon that I ask.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +600,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Krishna then said, 'O aunt, even when he will deserve to be slain, I will pardon an hundred offences of his. Grieve thou not.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपराधशतं क्षाम्यं मया ह्यस्य पितृष्वसः।  
@@ -547,6 +627,11 @@ _श्रीकृष्णने कहा—_ बुआ! तुम्हा�
 
 अपराधशतमिति । हि प्रसिद्धम् । वधार्हाणामन्येषामपि मया अपराधशतं क्षाम्यम् । हे पितृष्वसः ते पुत्रस्य तु सम्बन्धवशात्सर्वथा क्षाम्यमेवेत्यर्थः ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तौ दामघोषम् इत्यत्र दमघोष एव दामघोषः । यादवानां मध्य इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -561,6 +646,11 @@ _श्रीकृष्णने कहा—_ बुआ! तुम्हा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued,--'Even thus, O Bhima, is this wretch of a king--Sisupala of wicked heart, who, proud of the boon granted by Govinda, summons thee to battle!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

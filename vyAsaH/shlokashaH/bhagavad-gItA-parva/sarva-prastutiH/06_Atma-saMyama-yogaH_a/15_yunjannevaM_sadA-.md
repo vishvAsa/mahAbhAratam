@@ -40,6 +40,11 @@ title = "15 युञ्जन्नेवं सदाऽऽत्मानम�
 
 6.15 'Ever applying his mind on Me,' i.e., the Supreme Brahman, the Supreme Person and the holy and auspicious object of meditation, 'the Yogin of controlled mind,' i.e., one having his mind steady because of his being purified in mind through contact with Me, comes to the peace which abides in Me, which is of the highest degree of beatitude. That means he comes to the peace which is the supreme end of beatitude which abides in Me. For the person who commences Yoga of the self, Sri Krsna, after thus teaching how the mind should be fixed on the Lord, who is the holy and auspicious object of meditation, proceeds in order to effect the purification of the mind, to speak of the other side of Yoga:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Thus the yogī, ever uniting his mind in Me, becomes mind-disciplined, and reaches the supreme Peace of Bliss abiding in Me.’
+</details>
 </details>
 
 </div>
@@ -360,11 +365,29 @@ Now are bieng mentioned the rules about the yogi's food etc.:
 संपादयेदित्यभिप्रायः।
 </details>
 
+
 <details><summary>रामरायः - १५</summary>
 
 युञ्जन्निति। योगी नियतमानसः एवं सदा आत्मानं युञ्जन् मत्संस्थां निर्वाणपरमां शान्तिमधिगच्छति। आत्मानम् अन्तःकरणं युञ्जन् ब्रह्मणि समाहितं कुर्वन्नित्यर्थः। शान्तिम् उपरतिम् , सर्वकर्मसंन्यासमिति यावत्। निष्ठा पर्यवसानम् , फलमिति यावत्। मदधीनामिति। अकर्त्रात्मस्वभावभूतामित्यर्थः। एवं समाहितमनाः निर्व्यापारस्तूष्णीमात्मानमवलोकयन् वर्तत इत्यर्थः॥१५॥
 
 [[३३०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thus always keeping the mind balanced, the Yogin, with the mind controlled, attains to the Peace abiding in Me, which culminates in Nirvâna (moksha.)
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+युञ्जन्निति । योगी योगनिष्ठापरायणो यतिरेवमेकाकित्वनिराशीर्वापरिग्रहत्वसमकायशिरोग्रीवत्वस्थिरत्वनासिकाग्रदृष्टत्वदिगनवेक्षितृत्ववीतभयत्वब्रह्मचारिव्रतस्थत्वप्रशान्तत्वादिविशेषणविशिष्टो भूत्वा निरुक्तलक्षण आसन उपविश्यात्मानमन्तःकरणं ब्रह्मणि सदा युञ्जन्ननुसंधानं कुर्वन्नियतमानसः श्रद्धया तीव्रमुमुक्षया चिरकालं नित्यनिरन्तरसमनुष्ठितसमाध्यभ्यासवलेन नियतं निश्चलं सर्ववाह्यवासनानिःशेषसंक्षयवशाद्विपरीतप्रत्ययानुत्पत्तौ निर्विकारात्मना स्थितं मानसं ऽमनसैवानुद्रष्टव्यम्ऽ इति श्रवणान्मन्वत इदमेवाहमस्मीति स्वात्मना ब्रह्म साक्षात्क्रियतेऽनेनेति मनः मन एव मानसं यस्य स नियतमानसोऽप्रतिवद्धात्मविज्ञानो भूत्वा । निर्वाणपरमां निर्वाणं शरीरसंबन्धरहितं परमं परमपुरुषार्थलक्षणं कैवल्यं यया सा ताम् । यद्वा निर्वाणं मोक्षरूपं परमं निरतिशयसुखं यस्यां सा ताम् । अतएव मत्संस्थां ममैव संस्था स्थितैर्यत्र नान्यस्य बुद्ध्यादेस्ताम् । यद्वा मम रूपेण संस्था यया ताम् । यद्वा मद्भावापत्तिरूपां ब्रह्मात्मना स्थितिलक्षणां शान्तिं सर्वोपरतिमात्यन्तिकसंसारनिवृत्तिरूपामधिगच्छति । प्राप्नोतीत्यर्थः । एतेन योगस्य फलं भुक्तेस्तृप्तिवत्स्वप्रत्यक्षं यतस्ततो मुमुक्षोर्यतेः श्रवणमात्रसंभावितमुक्तत्वभ्रममुत्सृज्यावश्यं विदेहमुक्तये समाधिः कर्तव्य इति सूचितं भवति ।  
+ऽयोगी युञ्जीत सततम्ऽ इत्यारभ्यैतच्छ्लोकपर्येन्तं योगं योगाङ्गानि योगासनं योगिनो योगस्य फलं च प्रतिपाद्य पुनरपीदानीं योगाभ्यासिन एवाहारदिवहिरङ्गमन्तरङ्गं योगानन्दं च प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+युञ्जन्निति । एवं प्रागुक्तप्रकारेण नियतं मानसं यस्य सो ऽयं नियतमानसो योगी स्वात्मानं कार्यकारणसंघातानुग्राहकमन्तःकरणं युञ्जन् सन् प्रत्यगभिन्नब्रह्मस्वरूपावस्थानलक्षणं ब्रह्मनिर्वाणमेव यस्याः सर्वकर्मसंन्यासलक्षणायाः शान्तेः परमा निष्ठा तां निर्वाणपरमाम् अविद्याद्वयतत्कार्यशान्तिं मत्संस्थां मद्रूपावस्थानलक्षणत्वेन मदधीनामधिगच्छति प्राप्नोतीत्यर्थः ।  
+एवमभ्यासिनः आहारविहारादिनियममाह-नेति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -384,6 +407,11 @@ Now are bieng mentioned the rules about the yogi's food etc.:
 शान्तेर्निर्वाणपरमत्वं इत्यत आह **निर्वाणे**ति। न
 जीवन्मुक्तिमात्रमित्यर्थः। उपशान्तेर्योगकारणत्वात् योगफलत्वमनुपपन्नम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Having always thus meditated on the Lord (devoted the mind to the Lord) the follower of Yoga with perfect control over mind attains the blessed state of being in Me, of which the last step is the falling off of the body.
+</details>
 </details>
 
 </div>
@@ -399,6 +427,68 @@ Now are bieng mentioned the rules about the yogi's food etc.:
 <details><summary>शङ्करनारायणः</summary>
 
 6.10-15 Yogi etc. upto adhigacchati. Self : the mind. Let him yoke it : let him make it single-pointed. Always : not for a limited period of time. If the conditions like remaining alone etc., are fulfilled, this \[controlling of mind\] is possible and not otherwise. On account of the firmness of seat, the time-nerve (or the body ;) remains firm and due to this, mind remains firm. He, by whom the mental activities i.e., those that are in the form of intention, and other activities of the sense-organs are subdued i.e., are brought under full control; \[he is the person of the subdued mental and sensual activities\]. Holding : i.e., with effort. If the nose-tip is looked at, \[it is possible\] not to look at \[different\] directions. Let him remain endowed with the state of having Me alone as supreme goal. This is the meaning \[here\]. He who yokes i.e., concentrates his self (mind) in this manner, there arises for him Peace in which the culmination - as far as the end-is the same as attaining Me.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. १४२) अपि अनिरुद्धप्रसरेण कर्मयोगेन योगवान् शास्त्रविहितत्वात्  
+आत्मानम् अन्तःकरणं जीवात्मानं वा सततं प्रत्यहं  
+व्यवस्थापितनियतकालानतिक्रमेण रहसि ऐकाग्र्यबाधकरहिते देशे  
+स्थितः यत एकाकी केवलः यतचित्तात्मा यतं विनिगृहीतं चित्तं मनो  
+येन तादृश आत्मा क्षेत्रज्ञो यस्य, स तथाविधः सन् परमात्मनि  
+समादधीत चित्तवृत्तिनिरोधलक्षणमपि योगमनुतिष्ठेदित्यर्थः; किन्तु  
+इराशीः आशिषः फलाशंसातो निष्क्रान्तो मोक्षलक्षणोऽपि फले  
+प्रार्थना दैन्यरहितः, तथा अपरिग्रहः सर्वत्र  
+ममत्वाभिमानरहितः, तथा मच्चित्तत्वादिवक्ष्यमाणधर्मयुक्तो  
+युञ्जीत इत्यनेन कर्मयोगसमाधानाप्रमत्तेन अयं योगोऽभ्यसनीय  
+इति उक्तम् । अस्य इदानीं परिकर्म अभिधीयते । किं कृत्वा युञ्ज्यात् ।  
+आत्मनः शुचौ देशे यत्याद्यपेक्षया पुण्यसरित्परिसरगिरिगुहादौ,  
+गृहस्थापेक्षया सूपलिप्तविविक्तसदनादौ विशुद्धे स्थाने आसनं  
+समाधिविष्टरं प्रतिष्ठाप्य स्थितिं प्रापय्य । कीदृशम् । स्थिरं  
+निश्चलं तथा सुखित्वार्थमुच्छ्रायनिम्नत्वातिशयरहितं, तथा  
+चैलं वस्त्रं, अजिनं मृगादिचर्म, कुशा दर्भाः, तदुत्तरं  
+तत्प्रधानम् । तेन गृहस्थस्य चैलाजिनोत्तरम्, यत्यादेः कुशोत्तरम्, एवं  
+तत्र स्थिरसुखे आसन उपविश्य एकाग्रं ध्येयत्वेन  
+परिगृहीतैकवस्तुनिष्ठं मनः चित्तं कृत्वा अत एव यतचित्तेन्द्रियक्रियः  
+यता निषिद्धबहिष्प्रसराश्चित्तेन्द्रियाणां मनसोऽक्षाणां च  
+क्रियाः संकल्पविकल्पशब्दादिग्रहणरूपाणि कर्माणि येन,  
+तथाविधः सन्; योगं चित्तवृत्तिनिरोधात्मकं युञ्ज्यात् समादधीत ।  
+किमर्थम् । आत्मविशुद्धये आत्मनोऽन्तःकरणस्य  
+बाह्योपरागलक्षणमलक्षालनाय क्षेत्रज्ञस्य वा  
+देहाद्यहंप्रत्ययरूपकलङ्कपरिमार्जनाय । एवं  
+चित्तसमाधानमभिधाय
+
+प्. १४३) तत्साधनभूतं कायसंस्थानमाह । कायः कण्ठादधः  
+शरीरं शिरो मूर्धा ग्रीवा कन्धरा कायशिरोग्रीवं तत् समम्  
+अवक्त्रमृजु धारयन् बिभ्रत्, तथारूपोऽपि अचलः  
+निष्प्रकम्पोऽङ्गमेजयत्वादिचित्तविक्षेपकारणरहितः स्थिरः तथा  
+स्वंनासिकाग्रं घ्राणप्रान्तं संपश्यन् अत एवच दिशः काष्ठा  
+अनवलोकयन् अप्रेक्षमाणः । दिक्षु दृग्विक्षेपपरिहारार्थं  
+नासिकाग्रसंदर्शनमुक्तम्, नतु तत् लक्ष्यीकर्तव्यमिति अभिप्रायः ।  
+इत्थं विहितसमस्तसमाधिपरिकरस्य  
+परमात्मसमापत्तिलक्षणमोक्षप्रात्पिहेतुं विशेषणं  
+प्रतिपादयितुमाह प्रशान्तात्मा प्रशान्तः  
+सन्देहादिविकल्पक्षोभरहितं आत्मा अन्तःकरणं यस्य स, तथा  
+सर्वात्मत्वमवगम्य सर्वतश्चराच्रभूतजातात् विगतभीः  
+निवृत्तसाध्वसः; तथा ब्रह्मचारिव्रते स्थितः ब्रह्मचारिणः  
+कामसंकल्पवर्जनं व्रतं तस्मिन् स्थितः, इति  
+सर्वार्थविषयप्रार्थनारहितत्वमनेन विशेषणेन उत्कम् । इत्थं  
+मनः स.यम्य सर्वतश्चित्तं निगृह्य मय्येव परमात्मनि एकस्मिन् तत्त्वे  
+चित्तं संवेदनं यस्य स तथाविधो युक्तः समाहितः सन् मत्परः  
+तथाविधात् योगदनन्यविषयमना आसीत तिष्ठेत् । एवम्  
+एतद्विशेषणविशिष्टः सदा प्रत्यहम् आत्मानम् अन्तःकरणं युञ्जन्  
+समादधानः मद्भक्तः मामेव आत्मत्वेन समाश्रितोऽत एव  
+अनन्यमानसः अन्यस्मिन् विषयान्तरे न यस्य मानसं मधुक्त इति  
+पाठे तु मय्येव युक्तो मत्समापत्तिमेव समाधिफलत्वेन प्रतिपन्नः  
+सन् मत्संस्थां मयि वर्तमानां शान्तिं  
+स्वाभाविकसर्वविकाररहितत्वलक्षणं प्रशमम् अधिगच्छति स्वीकुरुते  
+। कीदृशीं शान्तिम् । निर्वाणपरमां निर्वाणं शरीरादावनात्मनि  
+आत्मप्रत्ययादिक्षोभविरतिरूपा निर्वृतिः परमं प्रकृष्टफलतया  
+स्थितं यस्यां सा तथोक्ता ताम् ॥ १६ ॥
+
+प्. १४४) इत्थमस्य योगस्य कर्मसमाधिलक्षणमहायोगात् निर्वर्तिनो  
+यथोक्ताद्वैतात्मज्ञाननिष्ठतया अनुष्ठेयतया अभ्यनुज्ञातस्य  
+अन्यदपि परिकर्म प्रतिपादयितुमाह -
 </details>
 </details>
 
@@ -473,6 +563,16 @@ with mind not attached to anything else, realises peace which culminates in the 
 Yogi; नियतमानसः one with the controlled mind; शान्तिम् to peace;
 निर्वाणपरमाम् that which culminates in Nirvana (Moksha); मत्संस्थाम्
 abiding in Me; अधिगच्छति attains.Commentary Thus in the manner prescribed in the previous verse.The Supreme Self is an embodiment of peace. It is an ocean of peace. When one attains to the supreme peace of the Eternal; by controlling the modifications of the mind and keeping it always balanced; he attains to liberation or perfection.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thus constantly concentrating the mind, the Yogi, with his mind controlled, attains the peace culminating in final Beatitude in the form of abiding in me.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus constantly devoting his self to abstraction, a devotee whose mind is restrained, attains that tranquillity which culminates in final emancipation, and assimilation with me.
 </details>
 </details>
 

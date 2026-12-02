@@ -29,6 +29,11 @@ title_full = "173 कर्णद्वारा धृष्टद्युम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Then Karna, that slayer of hostile heroes, beholding Prishata's son in battle, struck him on the chest with ten shafts capable of penetrating into the very vitals.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्णो रणे दृष्ट्वा पार्षतं परवीरहा।  
@@ -54,6 +59,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhrishtadyumna quickly pierced Karna in return in that great battle, with five shafts, and addressing him, said, Wait!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिविव्याध तं तूर्णं धृष्टद्युम्नोऽपि मारिष।  
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wait!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +115,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Shrouding each other in that dreadful combat with showers of arrows, O king, they once more pierced each other with keen shafts, sped from bows drawn to their fullest stretch. Then Karna, in that battle, despatched to Yama's abode the driver and the four steeds or Dhrishtadyumna, that foremost warrior among the Panchalas. He then cut off his enemy's foremost bow with keen arrows, and felled, with a broad-headed shaft the latter's driver from his niche in the car. Then the valiant Dhrishtadyumna, deprived of car, steeds, and driver, quickly jumped down from his car and took up a mace.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पाञ्चालमुख्यस्य धृष्टद्युम्नस्य संयुगे।  
@@ -126,6 +146,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though struck all the while with straight shafts by Karna, the Panchala prince, approaching Karna, slew the four steeds of the latter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्मुकप्रवरं चापि प्रचिच्छेद शितैः शरैः।  
@@ -145,6 +170,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Turning back with great speed, that slayer of hosts, viz., the son of Prishata, quickly ascended the car of Dhananjaya. Mounting upon that car, the mighty car-warrior Dhrishtadyumna desired to proceed towards Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +202,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dharma's son (Yudhishthira), however, bade him desist.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्धश्च बहुभिस्तेन शरैराशीविषोपमैः ।  
@@ -191,6 +226,15 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Karna endued with great energy, mingling his leonine shouts with it twanged his bow loudly and blew his conch with great force.
+
+Beholding Prishata's son vanquished in battle, those mighty car-warriors, viz., the Panchalas and the Somakas, excited with rage, and taking up all kinds of weapons, proceeded, making death itself their goal, towards Karna, from desire of slaughtering him. Meanwhile, Karna's driver had yoked other steeds unto his master's car, that were white as conchs, endued with great speed, of the Sindhu breed, and well-broken. Then Karna of sure aim, contending with vigour, afflicted those mighty car-warriors among the Panchalas with his shafts like a cloud pouring torrents of rain upon a mountain. The Panchala host, thus afflicted by Karna, fled away in fear, like a doe frightened by a lion. Horsemen were seen falling from their horses, and elephant-riders from their elephants, O monarch, and car-warriors from cars, all around. In that dreadful battle, Karna cut off with razor-faced arrows the arms of flying combatants and heads decked with car-rings. And he cut off, O king, the thighs of others that were on elephants or on the back of steeds, or on the earth, O sire! Many mighty car-warriors, as they fled away, felt not their loss of limbs or the injury in their animals, in that battle. Slaughtered by terrible shafts, the Panchalas and the Srinjayas took the motion of even a straw for Karna (so great was their fright). Deprived of their senses, the warriors took their flying friends for Karna and fled away from these in fear.
+
+Karna pursued the broken and retreating host, O Bharata, shooting his shafts on all sides. Indeed, in that battle, the retreating warriors, deprived of their senses, were slaughtered with mighty weapons by that illustrious hero, Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +560,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Others, only looked at by Drona, fled away on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णेनाभ्याहता राजन् पञ्चालाः परमेषुभिः।  
@@ -541,6 +590,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then king Yudhishthira, beholding his army flying away, and regarding retreat to be advisable, addressed Phalguna and said, 'Behold that mighty bowman, Karna stationed there like Rudra himself armed with his bow.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +622,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold him scorching everything around like the blazing sun himself, at this fierce hour, this dead of night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य कर्णं महेष्वासं धनुष्पाणिमवस्थितम्।  
@@ -587,6 +646,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These wails are being incessantly heard, O Partha, of thy helpless friends who are uttering them, mangled by the shafts of Karna. The manner in which Karna is aiming and letting off his shafts is such that no interval can be noticed between the two acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +672,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He will, O Partha, annihilate all our friends.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा विसृजतश्चास्य संदधानस्य चाशुगान्।  
@@ -627,6 +696,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do that now, Dhananjaya, about the slaughter of Karna, which, according to thy judgment, should next be done and the time for which may have come.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -648,6 +722,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed (by Yudhishthira), Partha said unto Krishna, 'The royal son of Dharma is frightened today by the prowess of Karna.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो महाराज पार्थः कृष्णमथाब्रवीत्।  
@@ -667,6 +746,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Karna's division is thus acting (towards us) repeatedly, do thou speedily adopt that course which should now be adopted.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,6 +772,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Our army is flying away, O slayer of Madhu, our troops, broken and mangled with Drona's shafts and frightened by Karna, are unable to make a stand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणसायकनुन्नानां भग्नानां मधुसूदन ।  
@@ -707,6 +796,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I see Karna careering fearlessly. Our foremost of car-warriors are flying away. Karna is scattering his keen shafts. I cannot, like a snake incapable of putting up with the tread of a human being upon its body, bear to see him thus careering at the head of battle, before my eyes, O tiger of Vrishni's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -748,6 +842,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Proceed, therefore, to that spot where the mighty car-warrior Karna is. I will either kill him, O slayer of Madhu, or let him slay me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवांस्तत्र यात्वाशु यत्र कर्णो महारथः।  
@@ -773,6 +872,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'I behold Karna, O son of Kunti, that tiger among men, that warrior of superhuman prowess, careering in battle like the chief of the celestials himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यामि कर्णं कौन्तेय देवराजमिवाहवे।  
@@ -792,6 +896,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Dhananjaya, there is none else capable of advancing against him in battle, save thee, O tiger among men, and the Rakshasa Ghatotkacha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -813,6 +922,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not, however, O sinless one, regard the time to have come, O mighty-armed one, for thee to encounter the Suta's son in battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु तावदहं मन्ये प्राप्तकालं तवानघ।  
@@ -833,6 +947,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The blazing dart, resembling a mighty meteor, given him by Vasava, is still with him, O thou of mighty arms, kept for thee with care, by the Suta's son. He keepeth that dart by him, and hath now assumed a terrible form.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -861,6 +980,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards Ghatotkacha, he is always devoted to you and desirous of your good. Let the mighty Ghatotkacha proceed against the son of Radha. Endued with the prowess of a celestial, he has been begotten by the mighty Bhima. With him are celestial weapons as also those used by Rakshasa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -911,6 +1035,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The latter soon came before him, clad in mail, and armed, O king, with sword arrow, and bow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो महाबाहुः पार्थः पुष्करलोचनः।  
@@ -932,6 +1061,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saluting Krishna and also Dhananjaya, the son of Pandu, he proudly said, 'Here I am, command me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कवची सशरः खड्गी सधन्वा च विशाम्पते।  
@@ -952,6 +1086,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then he of Dasarha's race, addressed Hidimva's son, that Rakshasa of blazing mouth and fiery eyes and body of the hue of clouds, and said these words, 'Listen, O Ghatotkacha, attend to what I say.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -997,6 +1136,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The time is come for the display of thy prowess, and not of anybody else.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1138,6 +1282,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Be thou the raft in this battle to the sinking Pandavas. Thou hast diverse weapons, and many kinds of Rakshasa illusion. Behold, O son of Hidimva, the army of the Pandavas is being beaten by Karna on the field of battle, like a herd of kine by the herdsman. Yonder, the mighty bowman Karna, endued with great intelligence and steady prowess, is scorching the foremost of Kshatriyas among the divisions of the Pandava host. Afflicted by his fiery arrows, the Pandava warriors are incapable of standing in front of that firm bowman who is shooting showers of mighty shafts. Afflicted at dead of night by the Suta's son with his arrowy showers, the Panchalas are flying away like a herd of deer afflicted by a loin. Except thee, O thou of terrible prowess, there is none else that can withstand the Suta's son who is thus engaged in battle. Aided by thy energy and might, do thou, O mighty-armed one, accomplish that which is worthy of thy own self, of thy maternal race, and of thy sires. It is even for this, O son of Hidimva, that men desire children, viz., for being rescued from difficulties. Do thou now rescue thy kinsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदर्थं हि हैडिम्बे पुत्रानिच्छन्ति मानवाः।  
@@ -1164,6 +1313,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Ghatotkacha, sires desire sons for achieving their own objects. Children, those sources of good, are expected to rescue their sires both here and hereafter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इच्छन्ति पितरः पुत्रान् स्वार्थहेतोर्घटोत्कच।  
@@ -1183,6 +1337,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Illustrious thou art, and thy might in battle is terrible and unrivalled, while contending in battle, there is none equal to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1204,6 +1363,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O scorcher of foes, be thou the means by which the Pandavas who are routed by Karna with his shafts this night, and who are now sinking in the Dhartarashtra ocean, may safely reach the shore.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवानां प्रभग्नानां कर्णेन निशि सायकैः।  
@@ -1224,6 +1388,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At night, Rakshasas, again, become endued with unlimited prowess, great might, and great courage. They become (at such an hour) warriors of great valour and incapable of defeat. Slay Karna in battle, at this dead of night, aided by thy illusions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रात्रौ हि राक्षसा भूयो भवन्त्यमितविक्रमाः।  
@@ -1243,6 +1412,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Parthas, with Dhrishtadyumna, will dispose of Drona.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1268,6 +1442,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sanjaya continued, 'Hearing those words of Kesava, Vibhatsu also, O Kauravya, said these words unto that chastiser of foes, viz., the Rakshasa Ghatotkacha, 'O Ghatotkacha, thyself, the long-armed Satyaki, and Bhimasena, the son of Pandu, these three, in my judgment, are the foremost ones among all our warriors.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1296,6 +1475,11 @@ _संजय कहते हैं—_ कुरुराज! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Go and encounter Karna in single combat this night.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कच भवांश्चैव दीर्घबाहुश्च सात्यकिः।  
@@ -1322,6 +1506,11 @@ _संजय कहते हैं—_ कुरुराज! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The mighty car-warrior Satyaki will protect thy rear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्भवान् यातु कर्णेन द्वैरथं युध्यतां निशि।  
@@ -1341,6 +1530,11 @@ _संजय कहते हैं—_ कुरुराज! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Assisted by Satwata hero, slay brave Karna in battle, as Indra in days of old had slain (the Asura) Taraka, aided by (the celestial generalissimo) Skanda.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1368,6 +1562,11 @@ _संजय कहते हैं—_ कुरुराज! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Ghatotkacha said, 'I am match for Karna, as also for Drona, O Bharata, or for any illustrious Kshatriya accomplished in weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1398,6 +1597,11 @@ _घटोत्कचने कहा—_ महाबाहो! प्रभ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This night I shall fight such a battle with the Suta's son as will form the subject of talk as long as the world lasts. Tonight, I will spare neither the brave nor the timid nor those that will, with joined hands, pray for quarter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य दास्यामि संग्रामं सूतपुत्राय तं निशि।  
@@ -1417,6 +1621,13 @@ _घटोत्कचने कहा—_ महाबाहो! प्रभ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Following the Rakshasa usage, I shall slay all.'
+
+"Sanjaya continued, Having said these words, that slayer of hostile heroes, viz., the son of Hidimva, rushed against Karna in that dreadful fight frightening thy troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1470,6 +1681,11 @@ _संजय कहते हैं—_ राजन्! श्रेष्ठ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Suta's son, that tiger among men, smilingly received that angry warrior of blazing mouth and blazing locks.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमापतन्तं संक्रुद्धं दीप्तास्यं दीप्तमूर्धजम्।  
@@ -1489,6 +1705,11 @@ _संजय कहते हैं—_ राजन्! श्रेष्ठ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The battle then that took place between Karna and that Rakshasa, both roaring against each other, O tiger among kings, resembled that between Indra and Prahlada (in days of yore).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

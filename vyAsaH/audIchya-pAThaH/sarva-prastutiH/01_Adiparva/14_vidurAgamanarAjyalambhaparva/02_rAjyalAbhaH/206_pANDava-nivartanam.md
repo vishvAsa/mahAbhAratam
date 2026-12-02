@@ -51,6 +51,13 @@ title_full = "206 पाण्डवोंका हस्तिनापुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Viduragamana Parva continued)
+
+"Vaisampayana said, 'Hearing these words of Vidura, Drupada said, 'It is even so as thou, O Vidura of great wisdom, hast said. Venerable one, I too have been exceedingly happy in consequence of this alliance. It is highly proper that these illustrious princes should return to their ancestral kingdom. But it is not proper for me to say this myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाप्राज्ञ यथाऽऽत्थ विदुराद्य माम्।  
@@ -80,6 +87,13 @@ _द्रुपद बोले—_ महाप्राज्ञ विदु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If the brave son of Kunti viz., Yudhishthira, if Bhima and Arjuna, if these bulls among men, viz., the twins, themselves desire to go and if Rama (Valadeva) and Krishna, both acquainted with every rule of morality, be of the same mind, then let the Pandavas go thither. For these tigers among men (Rama and Krishna) are ever engaged in doing what is agreeable and beneficial to the sons of Pandu.'
+
+"Hearing this, Yudhishthira said, 'We are now, O monarch, with all our younger brothers, dependent on thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गमनं चापि युक्तं स्याद् दृढमेषां महात्मनाम्।  
@@ -93,6 +107,11 @@ _द्रुपद बोले—_ महाप्राज्ञ विदु
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महात्मा पाण्डवोंका अपने नगरमें जाना भी अत्यन्त उचित ही है। तथापि मेरे लिये अपने मुखसे इन्हें जानेके लिये कहना उचित नहीं है। यदि कुन्तीकुमार वीरवर युधिष्ठिर, भीमसेन, अर्जुन और नरश्रेष्ठ नकुल-सहदेव जाना उचित समझें तथा धर्मज्ञ बलराम और श्रीकृष्ण पाण्डवोंका वहाँ जाना उचित समझते हों तो ये अवश्य वहाँ जायँ; क्योंकि ये दोनों पुरुषसिंह सदा इनके प्रिय और हितमें लगे रहते हैं॥२—४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गृहं गृहं प्रति । तावत् गमनकालपर्यन्तम् ।
 </details>
 </details>
 
@@ -109,6 +128,11 @@ _द्रुपद बोले—_ महाप्राज्ञ विदु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We shall cheerfully do what thou art pleased to command.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परवन्तो वयं राजंस्त्वयि सर्वे सहानुगाः।  
@@ -118,6 +142,11 @@ _द्रुपद बोले—_ महाप्राज्ञ विदु
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _युधिष्ठिरने कहा—_ राजन्! हम सब लोग अपने सेवकोंसहित सदा आपके अधीन हैं। आप स्वयं प्रसन्नतापूर्वक हमसे जैसा कहेंगे, वही हम करेंगे॥५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परवन्त इत्यत्र परवन्तः नाथवन्तः । ‘परवान्नाथवानपि’ इत्यमरः ।
 </details>
 </details>
 
@@ -133,6 +162,13 @@ _युधिष्ठिरने कहा—_ राजन्! हम सब 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then Vasudeva said, 'I am of opinion that the Pandavas should go. But we should all abide by the opinion of king Drupada who is conversant with every rule of morality.'
+
+"Drupada then spoke, 'I certainly agree with what this foremost of men, thinketh, having regard to the circumstances.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -161,6 +197,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For the illustrious sons of Pandu now are to me as they are, without doubt, to Vasudeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव मन्यते वीरो दाशार्हः पुरुषोत्तमः।  
@@ -183,6 +224,11 @@ _द्रुपद बोले—_ दशार्हकुलके रत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kunti's son Yudhishthira himself doth not seek the welfare of the Pandavas so earnestly as, Kesava, that tiger among men.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तद् ध्यायति कौन्तेयः पाण्डुपुत्रो युधिष्ठिरः।  
@@ -192,6 +238,11 @@ _द्रुपद बोले—_ दशार्हकुलके रत्
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पुरुषोत्तम केशव जिस प्रकार इन पाण्डवोंके श्रेय (अत्यन्त हित)-का ध्यान रखते हैं, उतना ध्यान कुन्तीनन्दन पाण्डुपुत्र युधिष्ठिर भी नहीं रखते॥९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न तद्ध्यायति इत्यत्र यद्यस्मात्कारणात् एषां पाण्डवानां केशवः श्रेयो धास्यति, तत् तस्माद्धर्मपुत्रः न ध्यायतीति योजना ।
 </details>
 </details>
 
@@ -258,6 +309,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _कुन्ती बोली—_ विदुरजी! आपके पुत्र पाण्डव किसी प्रकार आपके ही कृपाप्रसादसे जीवित हैं। लाक्षागृहमें आपने इन सबके प्राण बचाये हैं और अब यह पुनः आपके समीप जीते-जागते लौट आये हैं। कछुआ अपने पुत्रोंका, वे कहीं भी क्यों न हो, मनसे चिन्तन करता रहता है। इस चिन्तासे ही अपने पुत्रोंका वह पालन-पोषण एवं संवर्धन करता है। उसीके अनुसार जैसे वे सकुशल जीवित रहते हैं, वैसे ही आपके पुत्र पाण्डव (आपकी ही मंगल-कामनासे) जी रहे हैं! भरतश्रेष्ठ! आप ही इनके रक्षक हैं। तात! जैसे कोयलके पुत्रोंका पालन-पोषण सदा कौएकी माता करती है, उसी प्रकार आपके पुत्रोंकी रक्षा मैंने की है। अबतक मैंने बहुत-से प्राणान्तक कष्ट उठाये हैं; इसके बाद मेरा क्या कर्तव्य है, यह मैं नहीं जानती। यह सब आप ही जानें!
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वद्गत्या भरतर्षभ इत्यत्र त्वद्गत्या त्वदङ्गीकारेण ।
+
+अरिष्टा इत्यत्र अरिष्टः काकः । ऽ१अरिष्टः करटः काकऽ इति हलः ।
+
+दुःखास्तु बहवः प्राप्ता इत्यत्र दुः दुःखितानि खानि इन्द्रियाणि याभ्यस्ता इति व्युत्पत्त्या दुःखाः विपदः ।
 </details>
 </details>
 
@@ -328,6 +388,11 @@ _विदुर बोले—_ यदुकुलनन्दिनी! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Commanded by the illustrious Drupada, the Pandavas, then, O king, and Krishna and Vidura, taking with them Krishna, the daughter of Drupada, and the renowned Kunti, journeyed towards the city called after the elephant, stopping at various places along the way for purposes of pleasure and enjoyment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते समनुज्ञाता द्रुपदेन महात्मना।  
@@ -344,6 +409,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सविहारं सलीलम् ॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सविहारं सुखं जग्मुः इत्यत्र सविहारं विहारेण सहिता यथा भवन्ति तथा । सुवर्णकक्ष्याग्रैवेयान् इत्यत्र कक्षयोः पार्श्वयोः सम्बन्धिनी गलबद्धतिः कक्ष्यां । ३ऽबाहुमूले उभे कक्षौ पार्श्वमस्त्री तयोरधऽ इत्यमरः । ग्रैवेयं कण्ठभूषा । सुवर्णकक्ष्याश्च ग्रैवेयाणि च येषां ते तथोक्तास्तान् ।
 </details>
 </details>
 
@@ -372,6 +442,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Dhritarashtra, hearing that those heroes had neared the capital sent out the Kauravas to receive them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (सुवर्णकक्ष्याग्रैवेयान् सुवर्णाङ्‌कुशभूषितान् ।  
@@ -398,6 +473,14 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय राजा द्रुपदने उन्हें एक हजार सुन्दर हाथी प्रदान किये, जिनकी पीठोंपर सोनेके हौदे कसे हुए थे और गलेमें सोनेके आभूषण शोभा पा रहे थे। उनके अंकुश भी सोनेके ही थे। जाम्बूनद नामक सुवर्णसे उन सबको सजाया गया था। उनके गण्डस्थलसे मदकी धारा बह रही थी। बड़े-बड़े महावत उन सबका संचालन करते थे। वे सभी गजराज सम्पूर्ण अस्त्र-शस्त्रोंसे सम्पन्न थे। राजाने पाँचों पाण्डवोंके लिये चार घोड़ोंसे जुते हुए एक हजार रथ दिये, जो सुवर्ण और मणियोंसे विभूषित होनेके कारण विचित्र शोभा धारण करते थे और सब ओर अपनी प्रभा बिखेर रहे थे। इतना ही नहीं, राजाने अच्छी जातिके पचास हजार घोड़े भी दिये, जो सुनहरे साज-बाजसे सुसज्जित और सुन्दर चँवर तथा मालाओंसे अलंकृत थे। इनके सिवा सुन्दर आभूषणोंसे विभूषित दस हजार दासियाँ भी दीं। साथ ही उत्तम धनुष धारण करनेवाले एक हजार दास पाण्डवोंको भेंट किये। बहुत-सी शय्याएँ, आसन और पात्र भी दिये जो सब-के-सब सुवर्णके बने हुए थे। दूसरे-दूसरे द्रव्य और गोधन भी समर्पित किये। इन सबकी पृथक्-पृथक् संख्या एक-एक करोड़ थी। इस प्रकार पांचालराज द्रुपदने बड़े हर्ष और उल्लासके साथ पाण्डवोंको उपर्युक्त वस्तुएँ अर्पित कीं। सौ पालकियाँ और उनको ढोनेवाले पाँच सौ कहार दिये। इस प्रकार पांचालराजने अपनी कन्याके लिये ये सभी वस्तुएँ तथा बहुत-सा धन दहेजमें दिया। जनमेजय! धृष्टद्युम्न स्वयं अपनी बहिनका हाथ पकड़कर सवारीपर बैठानेके लिये ले गये। उस समय सहस्रों प्रकारके बाजे एक साथ बज उठे।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पुनः सुवर्णबर्हाणाम् इत्यत्र सुवर्णबर्हाणां सुष्ठुवर्णोर्पितबर्हालङ्कृतानां, आदौ सुवर्णखचितबर्होर्पितानां वा ।
+
+जन्यर्थे प्रददौ धनम् इत्यत्र जनी परिजनवान् धर्मराजः, तत्प्रीत्यर्थम् । ‘ब्रीह्यादिभ्यश्च’ इति सूत्रात् स्वस्माज्जनिरस्या वर्तत इति जनी जननवान् स्त्रीदायादः, तत्प्रीत्यर्थम् । ‘जनी प्रादुर्भावे’ इति धातोः कर्त्रर्थे औणादिके डि प्रत्यये कृते जनिरेव वा पुत्री ।  
+हरणम् इत्यत्र हरणं हरति परिहरति येन कन्या स्वमनोव्यथां तद्धरणं पारिबर्हधनम् ।
 </details>
 </details>
 
@@ -434,6 +517,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They who were thus sent out were, O Bharata, Vikarna of the great bow, and Chitrasena, and Drona that foremost of warriors, and Kripa of Gautama's line.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकर्णं च महेष्वासं चित्रसेनं च भारत।  
@@ -463,6 +551,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Surrounded by these, those mighty heroes, their splendour enhanced by that throng slowly entered the city of Hastinapura.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +591,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कौतूहलेन दर्शनेच्छया ॥१५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तैस्तैः परिवृता इत्यत्र तैः सहागतस्वसैन्यैः, तैः अभ्यागतकौरवसैन्यैश्च ।
 </details>
 </details>
 
@@ -692,6 +790,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 _फिर गान्धारीने कहा—_ विदुर! यदि तुम्हें जँचे तो राजकुमारी कुन्तीको पुत्रवधूसहित शीघ्र ही पाण्डुके महलमें ले जाओ और वहीं इनका सारा सामान भी पहुँचा दो। उत्तम करण, मुहूर्त और नक्षत्रसहित शुभ तिथिको उस महलमें इन्हें प्रवेश करना चाहिये, जिससे कुन्तीदेवी अपने घरमें पुत्रोंके साथ सुखपूर्वक रह सकें।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सवधूः सपरिच्छद इत्यत्र सवधूः सस्नुषा । ‘वधूर्जाया स्नुषा स्त्री तु’ इति रत्नमाला ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -858,6 +961,15 @@ _धृतराष्ट्र बोले—_ कुन्तीनन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The whole city became radiant, as it were, with the gay throng of sight-seers animated by curiosity. Those tigers among men gladdened the hearts of all who beheld them. And the Pandavas, dear unto the hearts of the people, heard, as they proceeded, various exclamations with the citizens, ever desirous of obeying the wishes of those princes, loudly uttered. Some exclaimed, 'Here returns that tiger among men, conversant with all the rules of morality and who always protects us as if we were his nearest relatives.' And elsewhere they said, 'It seems that king Pandu--the beloved of his people--returneth today from the forest, doubtless to do what is agreeable to us.' And there were some that said, 'What good is not done to us today when the heroic sons of Kunti come back to our town? If we have ever given away in charity, if we have ever poured libations of clarified butter on the fire, if we have any ascetic merit, let the Pandavas, by virtue of all those acts stay in our town for a hundred years.'
+
+"At last the Pandavas, on arriving at the place, worshipped the feet of Dhritarashtra, as also those of the illustrious Bhishma. They also worshipped the feet of everybody else that deserved that honour. And they enquired after the welfare of every citizen (there present). At last, at the command of Dhritarashtra they entered the chambers that had been assigned to them.
+
+"After they had rested there for some time, they were summoned (to the court) by king Dhritarashtra and Bhishma, the son of Santanu. When they came, king Dhritarashtra addressing Yudhishthira, said, 'Listen, O son of Kunti, with thy brothers, to what I say. Repair ye to Khandavaprastha so that no difference may arise again (between you and your cousins). If you take up your quarters there no one will be able to do you any injury. Protected by Partha (Arjuna), like the celestials by the thunderbolt, reside ye at Khandavaprastha, taking half of the kingdom.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषेकस्य सम्भारान् क्षत्तरानय मा चिरम्।  
@@ -884,6 +996,15 @@ _धृतराष्ट्र बोले—_ कुन्तीनन्द�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _(फिर) धृतराष्ट्रने (विदुरसे) कहा—_ विदुर! तुम राज्याभिषेककी सामग्री लाओ, इसमें विलम्ब नहीं होना चाहिये। मैं आज ही कुरुकुलनन्दन युधिष्ठिरका अभिषेक करूँगा। वेदवेत्ता विद्वानोंमें श्रेष्ठ ब्राह्मण, नगरके सभी प्रमुख व्यापारी, प्रजावर्गके लोग और विशेषतः बन्धु-बान्धव बुलाये जायँ। तात! पुण्याहवाचन कराओ और ब्राह्मणोंको दक्षिणाके साथ एक सहस्र गौएँ तथा मुख्य-मुख्य ग्राम दो। विदुर! दो भुजबंद, एक सुन्दर मुकुट तथा हाथके आभूषण मँगाओं। मोतीकी कई मालाएँ, हार, पदक, कुण्डल, करधनी, कटिसूत्र तथा उदरबन्ध भी ले आओ। एक हजार आठ हाथी मँगाओ, जिनपर ब्राह्मण सवार हों। पुरोहितोंके साथ जाकर वे हाथी शीघ्र गंगाजीका जल ले आयें। युधिष्ठिर अभिषेकके जलसे भीगे हों, समस्त आभूषणोंसे उन्हें विभूषित किया गया हो, वे राजाकी सवारीके योग्य गजराजपर बैठे हों, उनपर दिव्य चँवर ढुल रहे हों और उनके मस्तकके ऊपर सुवर्ण और मणियोंसे विचित्र शोभा धारण करनेवाला श्वेत छत्र सुशोभित हो, ब्राह्मणोंद्वारा की हुई जय-जयकारके साथ बहुत-से नरेश उनकी स्तुति करते हों। इस प्रकार कुन्तीके ज्येष्ठ पुत्र अजमीढकुलतिलक युधिष्ठिरका प्रसन्नमनसे दर्शन करके प्रसन्न हुए पुरवासीजन इनकी भूरि-भूरि प्रशंसा करें। राजा पाण्डुने मुझे ही अपना राज्य देकर जो उपकार किया था, उसका बदला इसीसे पूर्ण होगा कि युधिष्ठिरका राज्याभिषेक कर दिया जाय; इसमें संशय नहीं है।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+श्रेणिमुख्याश्च सर्वश इत्यत्र श्रेणिषु सेनासमूहेषु मुख्याः श्रेष्ठाः सेनानायका इत्यर्थः ।
+
+औपवाह्योपरिगतम् इत्यत्र २‘औपवाह्यो राजवाह’ इत्यनुशासनात् राजवाहनोपरिगतम् ।
+
+प्रतिक्रियाकृतम् इत्यत्र प्रतिक्रियाकृतं प्रतिक्रयार्थं कृतम् । अभाषतां द्वौ द्वौ परस्परमभाषतामिति लङः परस्मैपदे द्विवचनम् ।
 </details>
 </details>
 
@@ -970,6 +1091,11 @@ _(तब) भगवान् श्रीकृष्ण बोले—_ मह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Agreeing to what Dhritarashtra said, those bulls among men worshipping the king set out from Hastinapura. And content with half the kingdom, they removed to Khandavaprastha, which was in unreclaimed desert. Then those heroes of unfading splendour, viz., the Pandavas, with Krishna at their head, arriving there, beautified the place and made it a second heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा वार्ष्णेयस्त्वरयामास तं तदा।  
@@ -1001,6 +1127,11 @@ _(तब) भगवान् श्रीकृष्ण बोले—_ मह
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ इतना कहकर भगवान् श्रीकृष्णने उन्हें जल्दी करनेकी प्रेरणा दी। विदुरजीने धृतराष्ट्रके कथनानुसार सब कार्य पूर्ण कर दिया। उसी समय, राजन्! वहाँ महर्षि कृष्णद्वैपायन पधारे। समस्त कौरवोंने अपने सुहृदोंके साथ आकर उनकी पूजा की। तब वेदोंके पारंगत विद्वान् ब्राह्मणों तथा मूर्धाभिषिक्त नरेशोंके साथ मिलकर भगवान् श्रीकृष्णकी सम्मतिके अनुसार व्यासजीने विधिपूर्वक अभिषेक-कार्य सम्पन्न किया। कृपाचार्य, द्रोणाचार्य, भीष्म, धौम्य, व्यास, श्रीकृष्ण, बाह्लीक और सोमदत्तने चारों वेदोंके विद्वानोंको आगे रखकर भद्रपीठपर संयमपूर्वक बैठे हुए युधिष्ठिरका उस समय अभिषेक किया और सबने यह आशीर्वाद दिया कि ‘राजन्! तुम सारी पृथ्वीको जीतकर सम्पूर्ण नरेशोंको अपने अधीन करके प्रचुर दक्षिणासे युक्त राजसूय आदि यज्ञ-याग पूर्ण करनेके पश्चात् अवभृथ-स्नान करके बन्धु-बान्धवोंके साथ सुखी रहो।’ जनमेजय! यों कहकर उन सबने अपने आशीर्वादोंद्वारा युधिष्ठिरका सम्मान किया। समस्त आभूषणोंसे विभूषित, मूर्धाभिषिक्त राजा युधिष्ठिरने अक्षय धनका दान किया। उस समय सब लोगोंने जय-जयकारपूर्वक उनकी स्तुति की। समस्त मूर्धाभिषिक्त राजाओंने भी कुरुनन्दन युधिष्ठिरका पूजन किया। फिर वे राजोचित गजराजपर आरूढ़ हो श्वेत छत्रसे सुशोभित हुए। उनके पीछे-पीछे बहुत-से मनुष्य चल रहे थे। उस समय देवताओंसे घिरे हुए इन्द्रकी भाँति उनकी बड़ी शोभा हो रही थी। समस्त हस्तिनापुर नगरकी परिक्रमा करके राजाने पुनः राजधानीमें प्रवेश किया। उस समय नागरिकोंने उनका विशेष समादर किया। बन्धु-बान्धवोंने भी मूर्धाभिषिक्त राजा युधिष्ठिरका सादर अभिनन्दन किया। यह सब देखकर वे गान्धारीके दुर्योधन आदि सभी पुत्र अपने भाइयोंके साथ शोकातुर हो रहे थे। अपने पुत्रोंको शोक हुआ जानकर धृतराष्ट्रने भगवान् श्रीकृष्ण तथा कौरवोंके समक्ष राजा युधिष्ठिरसे (इस प्रकार) कहा।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चातुर्वेद्या पुरस्कृत इति । चातुर्वेद्या चतुर्वेदसम्बन्धिन्या मन्त्रर्चापुरस्कृताः ।
 </details>
 </details>
 
@@ -1044,6 +1175,13 @@ _वैशम्पायनजी कहते हैं—_ इतना क�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _धृतराष्ट्र बोले—_ कुरुनन्दन! तुमने वह राज्याभिषेक प्राप्त किया है, जो अजितात्मा पुरुषोंके लिये दुर्लभ है। राजन्! तुम राज्य पाकर कृतार्थ हो गये। अतः आज ही खाण्डवप्रस्थ चले जाओ। नृपश्रेष्ठ! पुरूरवा, आयु, नहुष तथा ययाति खाण्डवप्रस्थमें ही निवास करते थे। महाबाहो! वहीं समस्त पौरव नरेशोंकी राजधानी थी। आगे चलकर मुनियोंने बुधपुत्रके लोभसे खाण्डवप्रस्थको नष्ट कर दिया था। इसलिये तुम खाण्डवप्रस्थ नगरको पुनः बसाओ और अपने राष्ट्रकी वृद्धि करो। ब्राह्मण, क्षत्रिय, वैश्य तथा शूद्र सबने तुम्हारे साथ वहाँ जानेका निश्चय किया है। तुममें भक्ति रखनेके कारण दूसरे लोग भी उस सुन्दर नगरका आश्रय लेंगे। निष्पाप कुन्तीकुमार! वह नगर तथा राष्ट्र समृद्धिशाली और धन-धान्यसे सम्पन्न है। अतः तुम भाइयोंसहित वहीं जाओ।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विनाशितं मुनिगणैः इत्यत्र बुधसुतस्य पुरूरवसः लोभात् स्त्रीलोभात् विनाशितं शापं दत्त्वा विनाशितम् ।
+
+शूद्राश्च कृतलक्षणा इत्यत्र इह खाण्डवप्रस्थे कृतलक्षणाः कृतशङ्खचक्रलाञ्छनाः जन्तवः पश्चादिप्राणिनः ।
 </details>
 </details>
 
@@ -1224,6 +1362,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those mighty car-warriors, selecting with Dwaipayana's assistance a sacred and auspicious region, performed certain propitiatory ceremonies and measured out a piece of land for their city.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुण्ये शिवे देशो शान्तिं कृत्वा महारथाः।  
@@ -1245,6 +1388,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 तदेवाह । नगरं मापयामासुरित्यादिना ॥२९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नगरं मापयामासुः इत्यत्र मापयामासुः मानदण्डेन आयानुसारान् प्रमाणीचक्रुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1256,6 +1404,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then surrounded by a trench wide as the sea and by walls reaching high up to the heavens and white as the fleecy clouds or the rays of the moon, that foremost of cities looked resplendent like Bhogavati (the capital of the nether kingdom) decked with the Nagas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1292,6 +1445,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it stood adorned with palatial mansions and numerous gates, each furnished with a couple of panels resembling the out-stretched wings of Garuda. And it was protected with gateways looking like the clouds and high as the Mandara mountains. And well-furnished with numerous weapons of attack the missiles of the foes could not make slightest impression on them. And they were almost covered with darts and other missiles like double-tongued snakes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विपक्षगरुडप्रख्यैर्द्वारैः सौधैश्च शोभितम् ।  
@@ -1302,6 +1460,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 उस नगरके दरवाजे ऐसे जान पड़ते थे, मानो दो पाँख फैलाये गरुड़ हों। ऐसे अनेक बड़े-बड़े फाटक और अट्टालिकाएँ उस नगरकी श्रीवृद्धि कर रही थीं। मेघोंकी घटाके समान सुशोभित तथा मन्दराचलके समान ऊँचे गोपुरोंद्वारा वह नगर सब ओरसे सुरक्षित था॥३२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्विपक्षगरुडप्रख्यैः इत्यत्र गरुडस्य पक्षद्वयसदृशकवाटोपेतैः द्वारैरिति सम्बन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1311,6 +1474,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The turrets along the walls were filled with armed men in course of training; and the walls were lined with numerous warriors along their whole length.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1337,6 +1505,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there were thousands of sharp hooks and Sataghnis (machines slaying a century of warriors) and numerous other machines on the battlements.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तल्पैश्चाभ्यासिकैर्युक्तं शुशुभे योधरक्षितम् ।  
@@ -1362,6 +1535,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There were also large iron wheels planted on them. And with all these was that foremost of cities adorned.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयसैश्च महाचक्रैः शुशुभे तत् पुरोत्तमम्।  
@@ -1382,6 +1560,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The streets were all wide and laid out excellently; and there was no fear in them of accident. And decked with innumerable mansions, the city became like unto Amaravati and came to be called Indraprastha (like unto Indra's city). In a delightful and auspicious part of the city rose the palace of the Pandavas filled with every kind of wealth and like unto the mansion of the celestial treasurer (Kuvera) himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरोचमानं विविधैः पाण्डुरैर्भवनोत्तमैः ।  
@@ -1401,6 +1584,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And it looked like a mass of clouds charged with lightning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1423,6 +1611,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 विद्धं मिथः श्लिष्टम् ॥३७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विद्युत्सौदा (म) मिनीवृतम् इत्यत्र विशेषेण द्योतमाना सौदा (म) - मिनी तटित् तया वृतम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1434,6 +1627,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"When the city was built, there came, O king, numerous Brahmanas well-acquainted with all the Vedas and conversant with every language, wishing to dwell there.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1462,6 +1660,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there came also unto that town numerous merchants from every direction, in the hope of earning wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वशिल्पविदस्तत्र वासायाभ्यागमंस्तदा ।  
@@ -1483,6 +1686,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There also came numerous persons well-skilled in all the arts, wishing to take up their abode there. And around the city were laid out many delightful gardens adorned with numerous trees bearing both fruits and flowers. There were Amras (mango trees) and Amaratakas, and Kadamvas and Asokas, and Champakas; and Punnagas and Nagas and Lakuchas and Panasas; and Salas and Talas (palm trees) and Tamalas and Vakulas, and Ketakas with their fragrant loads; beautiful and blossoming and grand Amalakas with branches bent down with the weight of fruits and Lodhras and blossoming Ankolas; and Jamvus (blackberry trees) and Patalas and Kunjakas and Atimuktas; and Karaviras and Parijatas and numerous other kinds of trees always adorned with flowers and fruits and alive with feathery creatures of various species.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1546,6 +1754,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those verdant groves always resounded with the notes of maddened peacocks and Kokilas (blackbirds).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्तबर्हिणसंघुष्टकोकिलैश्च सदामदैः ।  
@@ -1567,6 +1780,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there were various pleasure-houses, bright as mirrors, and numerous bowers of creepers, and charming and artificial hillocks, and many lakes full to the brim of crystal water, and delightful tanks fragrant with lotuses and lilies and adorned with swans and ducks and chakravakas (brahminy ducks).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1593,6 +1811,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 अजगीतपर्वतैः नृपलीलायात्रार्थैः कृत्रिमैः पर्वतैः । 'अजरछागेहरिब्रह्म बिल्वस्मरहरेनृपे । गतिः स्त्रीमार्गदशयोर्ज्ञाने यात्राभ्युपाययोः' इति च मेदिनी ॥४६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तथा जगतिपर्वतैः इत्यत्र जगती मणिकुट्टिमा भूमिः तया, पर्वतैः क्रीडापर्वतैश्च ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1602,6 +1825,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And there were many delicious pools overgrown with fine aquatic plants. And there were also diverse ponds of great beauty and large dimension.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1648,6 +1876,13 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, the joy of the Pandavas increased from day to day, in consequence of their residence in that large kingdom that was peopled with pious men.
+
+"Thus in consequence of the virtuous behaviour of Bhishma and king Dhritarashtra towards them, the Pandavas took up their abode in Khandavaprastha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (चातुर्वर्ण्यसमाकीर्णं मान्यैः शिल्पिभिरावृतम् ।  
@@ -1678,6 +1913,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 वह नगर चारों वर्णोंके लोगोंसे ठसाठस भरा था। माननीय शिल्पी वहाँ निवास करते थे। वह पुरी उपभोगमें आनेवाली समस्त सामग्रियोंसे सम्पन्न थी। वहाँ सदा श्रेष्ठ पुरुष रहा करते थे। असंख्य नर-नारी उस नगरकी शोभा बढ़ाते थे। वहाँ मतवाले हाथी, ऊँट, गायें, बैल, गदहे और बकरे आदि पशु भी सदा मौजूद रहते थे। विश्वकर्माद्वारा बनायी हुई उस पुरीमें सदा साधु-महात्माओंका समागम होता था। वह इन्द्रप्रस्थ नगर स्वर्गके समान शोभा पाता था। राजन्! कौरवराज महातेजस्वी कुन्तीनन्दन युधिष्ठिरने वेदोंके पारंगत विद्वान् ब्राह्मणोंद्वारा मंगल-कृत्य कराकर द्वैपायन व्यासको आगे करके धौम्य मुनिकी सम्मतिके अनुसार भाइयों तथा भगवान् श्रीकृष्णके साथ बत्तीस दरवाजोंसे युक्त तोरणद्वारके सामने आकर वर्धमान नामक नगरद्वारमें प्रवेश किया। उस समय शंख और नगारोंकी आवाज बड़े जोर-जोरसे सुनायी देती थी। सहस्रों ब्राह्मणोंके मुखसे निकले हुए जयघोषका श्रवण होता था। मुनि तथा सूत, मागध और बन्दीजन राजाकी स्तुति कर रहे थे। राजा युधिष्ठिर हाथीपर बैठे हुए थे। उन्होंने राजमार्गको पार करके एक उत्तम भवनमें प्रवेश किया, जहाँ मांगलिक कृत्य सम्पन्न किया गया था। उस भवनमें प्रवेश करके भाँति-भाँतिके सत्कारोंसे सम्मानित हो राजा युधिष्ठिरने भगवान् श्रीकृष्णके साथ क्रमशः सभी शेष ब्राह्मणोंका पूजन किया। तदनन्तर अगणित नर-नारियोंसे सुशोभित वह राष्ट्र और नगर गोधनसे सम्पन्न हो गया और दिनोंदिन खेतीकी वृद्धि होने लगी।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जयेति ब्राह्मणा वाच इत्यत्र ब्राह्मणाः ब्रह्मसम्बन्धिन्यः वाचः श्रूयन्ते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1702,6 +1942,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 पुण्यैर्जनैरुपेतम् ॥४९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+येषां पाण्डवानां आवसतां सतां राष्ट्रमवर्धत तेषु जनानां शश्वत्प्रीतिरवर्धत ।
 </details>
 </details>
 
@@ -1728,6 +1973,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 राज्ञा धृतराष्ट्रेण धर्मस्य युधिष्ठिरस्य । प्रणयने प्रापणे ॥५०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्मप्रणयिनस्तदा इत्यत्र पाण्डवाः सौबलादिभिनिर्मित्तैः खाण्डवप्रस्थवासिनः सन्तः धर्मप्रणयिनः समपद्यन्त दुर्जनसंसर्गाभावात् केवलं धर्मरता अभवन्निति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1737,6 +1987,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Adorned with those five mighty warriors, each equal unto Indra himself, that foremost of cities looked like Bhogavati (the capital of the nether kingdom) adorned with the Nagas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1811,6 +2066,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 
 _युधिष्ठिर बोले—_ निष्पाप वृष्णिनन्दन! आपकी ही कृपासे मैंने राज्य प्राप्त किया है। वीर! आपके ही प्रसादसे यह अत्यन्त दुर्गम एवं निर्जन प्रदेश आज धन-धान्यसे सम्पन्न राष्ट्र बन गया। महामते! आपकी ही दयासे हमलोग राज्यसिंहासनपर आसीन हुए हैं। माधव! अन्तकालमें भी आप ही हम पाण्डवोंकी गति हैं। आप ही हमारे माता-पिता और इष्टदेव हैं। हम पाण्डुको नहीं जानते। अनघ! आप स्वयं समझकर जो करनेयोग्य कार्य हो, वह हमसे करायें। पाण्डवोंके लिये जो अभीष्ट हो, उसी कार्यको करनेके लिये आप हमें अनुमति दें।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रसादादेव ते वीर इत्यत्र हे वीर तव प्रसादादेव प्राक् शून्यं राज्यं इदानीं विश्वकर्मनिर्मितप्राकारपरिखादिना अतिमहता चतुरङ्गसैन्येन च परैः सुदुर्गममासीत् । सुष्ठु दुः दुःखस्य गमो गेमनं यस्मात्तत्सुदुर्गमं आसीदिति वा ॥
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1845,6 +2105,13 @@ _युधिष्ठिर बोले—_ निष्पाप वृष्
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भगवान् श्रीकृष्णने कहा—_ महाभाग! आपको अपने ही प्रभावसे अपने ही धर्मके फलस्वरूप राज्य प्राप्त हुआ है। प्रभो! जो राज्य आपके बाप-दादोंका ही है, वह आपको कैसे नहीं मिलता। धृतराष्ट्रके पुत्र दुराचारी हैं। वे पाण्डवोंका क्या कर लेंगे? आप इच्छानुसार पृथ्वीका पालन कीजिये और सदा धर्ममर्यादाकी धुरी धारण करिये। कुरुनन्दन! संक्षेपमें आपके लिये धर्मका उपदेश इतना ही है कि ब्राह्मणोंकी सेवा करिये। आज ही बड़ी जल्दीमें आपके यहाँ श्रीनारदजी पधारेंगे, उनका आदर-सत्कार करके उनकी बातें सुनिये और उनकी आज्ञाका पालन कीजिये।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्वत्प्रसादान्महाराज राज्यं प्राप्तं स्वधर्मत इत्यत्र ४प्रसादस्तु प्रसन्नताऽ इत्यभिधानात् त्वत्प्रसादात् अजतशत्रोᳵस्तवप्रसन्नतालक्षणलौकिकदिव्यगुणात् स्वधर्मतः स्वकृतधर्माख्यालौकिकगुणाच्च राज्यं प्राप्तमित्यन्वयः ॥
+
+धर्मोपदेशं सङ्क्षेपात् इत्यत्र सं सम्यक् ‘क्षिपु निरसने’ इति धातोः क्षेपं धर्मविरोध्यधर्मनिरसनं सम्पाद्य, इयमपि ल्यब्लोपनिमित्ता पञ्चमी । धर्मोपदेशं धर्मशास्त्रं ब्राह्मणांश्च भर इति योजना ।
 </details>
 </details>
 
@@ -1904,6 +2171,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 _कुन्ती बोली—_ केशव! लाक्षागृहमें जाकर मैंने जो कष्ट भोगा है, उसे मेरे पूज्य पिता कुन्तिभोज भी नहीं जान सके हैं। गोविन्द! तुम्हारी सहायतासे ही मैं इस महान् दुःख-समुद्रसे पार हुई हूँ। प्रभो! तुम अनाथोंके, विशेषतः दीन-दुःखियोंके नाथ (रक्षक) हो। तुम्हारे दर्शनसे हमारे सारे दुःख दूर हो जाते हैं। महामते! इन पाण्डवोंको सदा याद रखना। ये तुम्हारे शुभ चिन्तनसे ही जीवन धारण करते हैं।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मया प्राप्तम् इत्यत्र मया प्राप्तं युद्धहागमनादिकं तत् तव आज्ञातं सर्वज्ञत्वात् सम्यक् ज्ञातम् । अत एव अज्ञानादिदोषराहित्यसूचनाय पानघेति सम्बुद्धिः । आर्येण मम ज्येष्ठेन वसुदेवेन कुन्तिभोजेन वा आज्ञातं च न । चशब्देन वैपरीत्येनैव ज्ञातमिति योजना । हे गोविन्द वत्सनाथानां विशेषतः दरिद्राणामस्माकं त्वया नाथेन सुखं प्राप्तमिति किं पुनः किं वक्तव्यम् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1929,6 +2201,11 @@ _कुन्ती बोली—_ केशव! लाक्षागृह�
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! तदनन्तर भगवान् श्रीकृष्णने कुन्तीसे यह कहकर कि मैं आपकी आज्ञाका पालन करूँगा, प्रणाम करके, विदा ले सेवकोंसहित वहाँसे जानेका विचार किया।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रसादमिति च इत्यत्र चशब्देन कुर्विति योग्यक्रियाभियोगं समुच्चिनोति । साक्षादनुक्तिः स्वस्य परप्रसादनिरपेक्षत्वात्, प्रसादं करोमीति भगवदभिसन्धेर्घटनाय चेति ज्ञेयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1938,6 +2215,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O monarch, having settled the Pandavas there, the heroic Krishna, obtaining their leave, came back with Rama to Dwaravati.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

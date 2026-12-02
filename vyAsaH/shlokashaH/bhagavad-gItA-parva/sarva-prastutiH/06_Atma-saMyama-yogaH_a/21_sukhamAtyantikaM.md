@@ -43,6 +43,11 @@ title = "21 सुखमात्यन्तिकं"
 (Atman)' by 'the mind (Atman)' one is delighted by the self and indifferent to all other objects; and where, through Yoga, one 'knows',
 i.e., experiences that infinite happiness which can be grasped only by the 'intellect' contemplating on the self, but is beyond the grasp of the senses; where, remaining in that Yoga, one does not 'swerve from that state,' because of the overwhelming happiness that state confers; having gained which, he desires for it alone, even when he is awakened from Yoga, and does not hold anything else as a gain; where one is not moved even by 'the heaviest sorrow' caused by any berevaement like that of a virtuous son - let him know that disunion from all union with pain, i.e., which forms the opposite of union with pain, is called by the term Yoga. This Yoga must be practised with the determination of its nature as such from the beginning with a mind free from despondency, i.e., with zestful exaltation.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That, wherein one feels infinite intellectual bliss in excelsis; that, wherein once planted firmly, no one would be inclined to retire from its (beatific) experience;'
+</details>
 </details>
 
 </div>
@@ -131,11 +136,28 @@ deviate from the nature of Reality-. Further,
 इति। स्पष्टं चैतदुपरिष्टात्करिष्यते।
 </details>
 
+
 <details><summary>रामरायः - २१</summary>
 
 सुखमिति। यत्तत् प्रसिद्धमित्यर्थः। यद्वा यत् तत् इति पदद्वयम्। यदात्यन्तिकमतीन्द्रियं बुद्धिग्राह्यं च तत् सुखं यत्र वेत्तीत्यन्वयः। बुद्धिग्राह्यमिति। ‘दृश्यते त्वग्र्यया बुद्ध्ये’ति श्रुतेरिति भावः। यद्यपि विषयसुखमपि बुद्ध्यैव गृह्यते, तथापीन्द्रियद्वारा गृह्यते। विषयेन्द्रियसंयोगाभावे विषयसुखस्यैवानुदयेन कुतः पुनस्तत्प्रत्यक्षम्? केवलाया बुद्धेरित्याह— इन्द्रियनिरपेक्षयेति। कुत इन्द्रियनिरपेक्षत्वम्? अत आह— अतीन्द्रियमिति। इन्द्रियगोचरं हि वस्तु बुद्ध्या तत्सापेक्षया गृह्यते, इदं त्विन्द्रियातीतमिति नात्र बुद्धेरिन्द्रियापेक्षेति भावः। ननु विषयसुखमपि मानसिकत्वेनातीन्द्रियमेव, मनो हि तव मते नेन्द्रियम् , अत आह— अविषयजनितमिति। विषयेन्द्रियसंयोगजं सुखमतीन्द्रियं न भवति, इन्द्रियपरतन्त्रत्वादिति भावः। ईदृशमुक्तलक्षणं सुखम् आत्मस्वरूपभूतमानन्दम्। अयं योगीत्यर्थः। तस्मात् तत्त्वतः तत्त्वादात्मस्वरूपादित्यर्थः। न चलतीत्यस्यार्थमाह—\[न\] प्रच्यवत इति। नैव भ्रश्यतीत्यर्थः। योगिन आत्मस्वरूपाच्चित्तस्य भ्रंशः साक्षादेव सम्भवति, विदुषस्तु अनात्मतादात्म्याध्यासद्वारेति विवेकः॥२१॥
 
 [[३३४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When he knows that Infinite Joy which, transcending the senses, can be grasped by reason; when, steady (in the Self), he moves never from the Reality;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच सुखमिति । यत्र यस्यां बुद्धेः केवलशुद्धसत्त्वभावापत्तिदशायामयं योगनिष्ठो ब्रह्मविद्यतिः बुद्धिग्राह्यं स्ववृत्त्यैकगम्यमत एवातीन्द्रियं इन्द्रियाविषयमिन्द्रियविषयसंबन्धरहितमजन्यमित्यर्थः । तत एवात्यन्तिकमन्तमतिक्रम्य वर्तमानमात्यन्तिकमाद्यन्तशून्यमतएव ऽएषोऽस्य परमानन्दःऽ इत्यादिश्रुतिप्रसिद्धं यत्तत्सुखं वेत्ति । सदानन्दोऽहमस्मीत्यात्मानन्दमनुभवतीत्यर्थः । यत्रायं योगी स्वयं चिदेकवृत्त्या स्वस्वरूपे सचिदानन्दैकरसे ब्रह्मणि तदात्मना स्थितः सन् तत्त्वतः परमार्थस्वरूपात्न चलति शतधा बाह्याभ्यन्तरविक्षेपेषु प्राप्तेष्वपि न किंचिद्विपरीतभावं भजतीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सुखमिति । अयं ध्यानयोगारूढो योगी अन्त नांशमतीत्य वर्तत इत्यात्यन्तिकम्, अनन्तत्वात् अतीन्द्रियमिन्द्रियतद्विषयतत्संबंधातीतत्वात् । तथा ऽपीन्द्रियनिरपेक्ष्येण प्रत्यग्भावकबलितबुद्धिग्राह्यमपरिमितसुखं यदवशिष्यते तदीदृशं सुखमात्मत्वेन वेत्त्यनुभवति । यत्रैवंभावापन्नासंप्रज्ञातसमाधौ स्थितः सन् प्रत्यगभिन्नब्रह्मतत्त्वान्नैव चलति न च्यवते । तूलाविद्याविलसितावस्थात्रयमतीत्य वर्तत इत्यर्थः । ऽप्राप्ते ज्ञानेन विज्ञाने ज्ञेये परमात्मनि हृदि संस्थिते देहे लब्धशान्तिपदं गते तदा प्रभा मनोबुद्धिशून्यं भवतिऽ इति श्रुतेः ।  
+स्वात्मलाभमुपेयुषस्तादृशयोगिचित्तस्य चलनाभावं विशिनष्टि-
 </details>
 </details>
 
@@ -154,6 +176,11 @@ deviate from the nature of Reality-. Further,
 ॥6.21 6.22॥ तत्त्वतस्तद्भावात् ब्रह्मत्वादिति प्रमाणविरुद्धं व्याख्यानं
 व्यावर्तयितुमाह **तत्त्वत** इति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+(That state), in which he finds that supreme happiness which is perceived in self-experience and is beyond the senses, and he does not stray from the Truth.
+</details>
 </details>
 
 </div>
@@ -162,12 +189,19 @@ deviate from the nature of Reality-. Further,
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/purANam_vaiShNavam/mahAbhAratam/06-bhIShma-parva/02-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/mUlam/06_Atma-saMyama-yogaH_a/23_taM_vidyAd.md"></div>
+
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.20 See Comment under 6.23
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सुखमात्यन्तिकं यत्र बुद्धिग्रह्यमतीन्द्रियम् ।  
+वेत्ति यत्र न चैवायं स्थितश्च्यवति तत्त्वतः ॥ २२ ॥
 </details>
 </details>
 
@@ -247,6 +281,11 @@ deviate from the nature of Reality-. Further,
 transcending the senses; वेत्ति knows; यत्र where; न not; च and; एव
 even; अयम् this; स्थितः established; चलति moves; तत्त्वतः from the Reality.Commentary The Infinite Bliss of the Self (which is beyond the reach of the senses) can be grasped (realised) by the pure intellect independently of the senses. During deep meditation the senses cease to function; as they are involved into their cause; the mind. The intellect is rendered pure by the practice of Yama (selfrestriant) and Niyama
 (observances and disciplinary practices) and constant meditation.
+</details>
+
+<details><summary>Telang</summary>
+
+That (mental condition), in which the mind restrained by practice of abstraction, ceases to work; in which too, one seeing the self by the self, is pleased in the self; in which one experiences that infinite happiness which transcends the senses, and which can be grasped by the understanding only; and adhering to which, one never swerves from the truth; acquiring which, one thinks no other acquisition higher than it; and adhering to which, one is not shaken off even by great misery; that should be understood to be called devotion in which there is a severance of all connexion with pain.
 </details>
 </details>
 

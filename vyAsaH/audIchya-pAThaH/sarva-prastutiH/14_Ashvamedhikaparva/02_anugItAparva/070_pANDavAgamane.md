@@ -29,6 +29,11 @@ title_full = "070 श्रीकृष्णद्वारा राजा प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'When the Brahma-weapon was withdrawn by Krishna, at that time, the laying-in room was illumined by thy father with his energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मास्त्रं तु यदा राजन् कृष्णेन प्रतिसंहृतम्।  
@@ -61,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the Rakshasas (that had come there) were forced to leave the room and many of them met with destruction. In the welkin a voice was heard, saying, 'Excellent, O Kesava, Excellent!'--The blazing Brahma-weapon then returned to the Grandsire (of all the worlds).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रक्षांसि सर्वाणि नेशुस्त्यक्त्वा गृहं तु तत्।  
@@ -87,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy sire got back his life-breaths, O king. The child began to move according to his energy and might.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदस्त्रं ज्वलितं चापि पितामहमगात् तदा।  
@@ -107,6 +122,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Bharata ladies became filled with joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यचेष्टत च बालोऽसौ यथोत्साहं यथाबलम्।  
@@ -126,6 +146,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the command of Govinda, the Brahmanas were made to utter benedictions. All the ladies, filled with joy, praised Janarddana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +184,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the wives of those Bharata lions, viz., Kunti and Drupada's daughter and Subhadra, and Uttara, and the wives of other lions among men, like (ship-wrecked) persons who have reached the shore after having obtained a boat, became exceedingly glad.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियो भरतसिंहानां नावं लब्ध्वेव पारगाः।  
@@ -186,6 +216,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then wrestlers and actors and astrologers and those who enquire after the slumbers (of princes), and bands of bards and eulogists all uttered the praises of Janarddana, while uttering benedictions fraught with the praises of the Kuru race, O chief of the Bharatas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +258,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Uttara, rising up at the proper time, with a delighted heart and bearing her child in her arms, reverentially saluted the delighter of the Yadus. Rejoicing greatly, Krishna made gifts unto the child of many valuable gems.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थाय तु यथाकालमुत्तरा यदुनन्दनम्।  
@@ -243,6 +283,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The other chiefs of the Vrishni race, did the same.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +316,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the puissant Janarddana, firmly adhering to truth, bestowed a name on the infant who was thy sire, O monarch.--'Since this child of Abhimanyu has been born at a time when this race has become nearly extinct, let his name be Parikshit!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिक्षीणे कुले यस्माज्जातोऽयमभिमन्युजः ॥ ११ ॥  
@@ -297,6 +347,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this is what he said. Then thy father, O king, began to grow, and gladden all the people, O Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽवर्धत यथाकालं पिता तव जनाधिप ॥ १२ ॥  
@@ -322,6 +377,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When thy father was a month old, O hero, the Pandavas came back to their capital, bringing with them a profusion of wealth. Hearing that the Pandavas were near, those foremost ones of the Vrishni race went out. The citizens decked the city called after the elephant with garlands of flowers in profusions, with beautiful pennons and standards of diverse kinds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +433,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The citizens also, O king, adorned their respective mansions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलंचक्रुश्च माल्यौघैः पुरुषा नागसाह्वयम्।  
@@ -400,6 +465,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of doing what was beneficial to the sons of Pandu, Vidura ordered diverse kinds of worship to be offered to the deities established in their respective temples.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +515,15 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The principal streets of the city were adorned with flowers. Indeed, the city was filled with the hum of thousands of voices which resembled the softened roar of distant ocean waves. With dancers all engaged in their vocation, and with the voice of singers, the (Kuru) city then resembled the mansion of Vaisravana himself. Bards and eulogists, O king, accompanied by beautiful women were seen to adorn diverse retired spots in the city. The pennons were caused by the wind to float gaily on every part of the city, as if bent upon showing the Kurus the southern and the northern points of the compass. All the officers also of the government loudly proclaimed that that was to be a day of rejoicing for the entire kingdom as an indication of the success of the enterprise for bringing a profusion of gems and other valuables.'" [^g14_14_70_1_n1] [^g14_14_70_1_n2]
+
+[^g14_14_70_1_n1]: The abode of Vaisravana is called Alaka. Vaisravana is, of course, Kuvera, the lord of treasures, friend of Mahadeva, and chief of the Yakshas.
+
+[^g14_14_70_1_n2]: The last line is slightly expanded.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

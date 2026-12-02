@@ -40,6 +40,11 @@ title = "45 अहो बत"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Alas! Coveting possessions and enjoyments, 'tis strange that we thought of committing atrocious sin by attempting to massacre our kinsmen!
+</details>
 </details>
 
 </div>
@@ -98,11 +103,28 @@ starts from 2.10.
 शुद्धिर्भविष्यतीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ४५</summary>
 
 अहो इति। अहो बतेति खेदातिशये। वयं महत् पापं कर्तुं व्यवसिता निश्चितवन्तः- यद् यस्माद् राज्यसुखलोभेन स्वजनं हन्तुम् उद्यता उद्युक्ताः॥४५॥
 
 [[२६]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Alas! we have resolved to commit a great sin, inasmuch as we are endeavouring to slay our kinsmen out of a craving for the pleasures of dominion.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अहो बतेति द्वाभ्याम् । अहो इत्याश्चर्ये । बतेति खेदे । महत् महत्तरं वाचा वक्तुमशक्यं पापं कर्तुं विवेकिनोऽपि वयं व्यवसिताः प्रयतामहे । अहो महदाश्चर्यम् । बत हन्त । किं तन्महत्पापमित्यत आह— यदिरित । राज्यसुखलोभेन राज्यलब्ध्या प्राप्तं यत्सुखं राजार्हं तत्र यो लोभो लाम्पट्यं तेन दोषेण स्वजनं पितृभ्रातृपुत्रादिकं शस्त्रैर्हन्तुमुद्यता उद्युक्ता वयमिति यत्, एतदेव महत्पापमित्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अहो इति । राज्यसुखलोभेन स्वजनं हन्तुमुद्यता इति यदेतन्महदधिकं पापं कर्तुं व्यवसिता वयम् । अहो बत ! तदतिकष्टमित्यर्थः ।  
+एवं संतसहृदयः सन् मृत्युं प्रार्थयत इत्याह—
 </details>
 </details>
 
@@ -121,6 +143,11 @@ starts from 2.11.
 
 ॥1.45॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Alas! to commit a great sin we have made up our mind, in that we, desirous of the kingdom and pleasures thereof, are prepared to slay our kinsmen; (so I think) it would be much better for me if the sons of Dhritarashtra with weapons in their hands should in the battlefield slay me unarmed and unresisting.
 </details>
 </details>
 
@@ -141,6 +168,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.45 Aho bata etc. We denotes one and all who were divided \[into the opposite campus\] by the division among the Kauravas and the Pandavas. When every one is indiscriminate, what act is proper for me, while I am endowed with the faculty to discriminate; Of course, it is proper to turn back from the battle. Yet, says \[Arjuna\], what is much more proper is this \[see next sloka\]:
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः ।  
+यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः ॥ ४६ ॥
 </details>
 </details>
 
@@ -200,6 +233,16 @@ out of greed for the joy of kingdom, we are striving to slay our own kinsfolk !
 
 1.45 अहो बत alas; महत् great; पापम् sin; कर्तुम् to do; व्यवसिताः
 prepared; वयम् we; यत् that; राज्यसुखलोभेन by the greed of pleasure of kingdom; हन्तुम् to kill; स्वजनम् kinsmen; उद्यताः prepared.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Alas, what a heinous sin we are resolved to commit, in that we are ready to kill our kinsmen, out of greed for the joys of sovereignty.
+</details>
+
+<details><summary>Telang</summary>
+
+Alas! we are engaged in committing a heinous sin, seeing that we are making efforts for killing our own kinsmen out of greed of the pleasures of sovereignty.
 </details>
 </details>
 

@@ -61,6 +61,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'That tiger of Bhrigu's race (viz., Rama), was well-pleased with the might of Karna's arms, his affection (for him), his self-restraint, and the services he did unto his preceptor. Observant of ascetic penances, Rama cheerfully communicated, with due forms, unto his penance-observing disciple, everything about the Brahma weapon with the mantras for withdrawing it. Having acquired a knowledge of that weapon, Karna began to pass his days happily in Bhrigu's retreat, and endued with wonderful prowess, he devoted himself with great ardour to the science of weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै स विधिवत् कृत्स्नं ब्रह्मास्त्रं सनिवर्तनम्।  
@@ -85,6 +90,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One day Rama of great intelligence, while roving with Karna in the vicinity or his retreat, felt very weak in consequence of the fasts he had undergone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +122,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From affection begotten by confidence, the tired son of Jamadagni placing his head on Karna's lap, slept soundly, White his preceptor was thus sleeping (with head) on his lap, a frightful worm, whose bite was very painful and which subsisted on phlegm and fat and flesh and blood, approached the presence of Karna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +175,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That blood-sucking worm, approaching Karna's thigh, began to pierce it. Through fear of (awaking) his preceptor, Karna became unable to either throw away or kill that worm.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्योरुमथासाद्य बिभेद रुधिराशनः।  
@@ -184,6 +204,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though his limb was bored through by that worm, O Bharata, the son of Surya, lest his preceptor should awake, suffered it to do its pleasure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +249,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Though the pain was intolerable, Karna bore it with heroic patience, and continued to hold Bhrigu's son on his lap, without quivering in the least and without manifesting any sign of pain.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +301,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When at last Karna's blood touched the body of Rama of great energy, the latter awoke and said these words in fear, 'Alas, I have been made impure! What is this that thou art doing, Tell me, casting off all fear, what is the truth of this matter!' Then Karna informed him of that worm's bite. Rama saw that worm which resembled a hog in shape. It had eight feet and very keen teeth, and it was covered with bristles that were all pointed like needles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य कर्णस्तदाऽऽचष्ट कृमिणा परिभक्षणम्।  
@@ -290,6 +325,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Called by the name of Alarka, its limbs were then shrunk (with fear).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +362,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As soon as Rama cast his, eyes on it, the worm gave up its life-breath, melting in that blood which it had drawn. All this seemed wonderful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्टमात्रो रामेण कृमिः प्राणानवासृजत्।  
@@ -346,6 +391,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then in the welkin was seen a Rakshasa of terrible form, dark in hue, of a red neck, capable of assuming any form at wilt, and staying on the clouds,--his object fulfilled, the Rakshasa, with joined hands, addressed Rama, saying, 'O best of ascetics, thou hast rescued me from this hell!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +424,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Blessed be thou, I adore thee, thou hast done me good!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रामं प्राञ्जलिर्भूत्वा बभाषे पूर्णमानसः।  
@@ -396,6 +451,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Possessed of great energy, the mighty-armed son of Jamadagni said unto him, 'Who art thou? And why also didst thou fall into hell? Tell me all about it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच महाबाहुर्जामदग्न्यः प्रतापवान् ।  
@@ -415,6 +475,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He answered, 'Formerly I was a great Asura of the name of Dansa. In the Krita period, O sire, I was of the same age with Bhrigu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +512,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I ravished the dearly-loved spouse of that sage. Through his curse I felt down on the earth in the form of a worm. In anger thy ancestors said unto me, 'Subsisting on urine and phlegm, O wretch, thou shalt lead a life of hell.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं भृगोः सुदयितां भार्यामपहरं बलात्।  
@@ -466,6 +536,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I then besought him, saying, 'When, O Brahmana, shall this curse end?' Bhrigu replied unto me, saying. 'This curse shall end through Rama of my race. It was for this that I had obtained such a course of life like one of uncleansed soul.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +588,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O righteous one, by thee, however, I have been rescued from that sinful life.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहमेनां गतिं प्राप्तो यथा न कुशलं तथा।  
@@ -538,6 +618,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having said these words, the great Asura, bending his head unto Rama went away. Then Rama wrathfully addressed Karna, saying, 'O fool, no Brahmana could endure such agony.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा नमस्कृत्य ययौ रामं महासुरः।  
@@ -557,6 +642,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy patience is like that of a Kshatriya. Tell me the truth, without fear.' Thus asked, Karna, fearing to be cursed, and seeking to gratify him, said these words, 'O thou of Bhrigu's race, know me for a Suta, a race that has sprung from the intermixture of Brahmanas with Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +710,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+People call me Karna the son of Radha. O thou of Bhrigu's race, be gratified with my poor self that has acted from the desire of obtaining weapons. There is no doubt in this that a reverend preceptor in the Vedas and other branches of knowledge is one's father.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता गुरुर्न संदेहो वेदविद्याप्रदः प्रभुः।  
@@ -645,6 +740,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was for this that I introduced myself to thee as a person of thy own race.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच भृगुश्रेष्ठः सरोषः प्रदहन्निव।  
@@ -665,6 +765,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unto the cheerless and trembling Karna, prostrated with joined hands upon earth, that foremost one of Bhrigu's race, smiling though filled with wrath, answered, 'Since thou hast, from avarice of weapons, behaved here with falsehood, therefore, O wretch, this Brahma weapon shalt not dwell in thy remembrance. Since thou art not a Brahmana, truly this Brahma weapon shall not, up to the time of thy death, dwell in thee when thou shalt be engaged with a warrior equal to thyself! Go hence, this is no place for a person of such false behaviour as thou!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +804,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On earth, no Kshatriya will be thy equal in battle.' Thus addressed by Rama, Karna came away, having duty taken his leave.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्राह्मणे न हि ब्रह्म ध्रुवं तिष्ठेत् कदाचन ॥ ३१ ॥  
@@ -732,6 +842,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Arriving then before Duryodhana, he informed him, saying, 'I have mastered all weapons!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

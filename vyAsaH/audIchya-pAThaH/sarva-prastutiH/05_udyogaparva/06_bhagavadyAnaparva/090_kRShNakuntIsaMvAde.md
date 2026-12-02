@@ -161,6 +161,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From their infancy, O Kesava, the Pandavas were aroused from their beds by the music of conchs and drums and flutes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहार्षुश्च वनं यान्तः समूलं हृदयं मम।  
@@ -242,6 +247,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That they who while at home, used to sleep in high palatial chambers on soft blankets and skins of the Runku deer and were waked up in the morning by the grunt of elephants, the neighing of steeds, the clatter of car-wheels and the music of conchs and cymbals in accompaniment with the notes of flutes and lyres,--who, adored at early dawn with sacred sounding hymns uttered by Brahmanas, worshipped those amongst them that deserved such worship with robes and jewels and ornaments, and who were blessed with the auspicious benedictions of those illustrious members of the regenerate order, as a return for the homage the latter received,--that they, O Janardana, could sleep in the deep woods resounding with the shrill and dissonant cries of beasts of prey can hardly be believed, undeserving as they were of so much woe. How could they, O slayer of Madhu, who were roused from their beds by music of cymbals and drums and conchs and flutes, with the honeyed strains of songstresses and the eulogies chanted by bards and professional reciters,--alas, how could they be waked in the deep woods by the yells of wild beasts?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +335,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that is endued with modesty, is firm in truth, with senses under control and compassions for all creatures,--he that hath vanquished both lust and malice and always treadeth the path of the righteous, he that ably bore the heavy burthen borne by Amvarisha and Mandhatri Yayati and Nahusha and Bharata and Dilip and Sivi the son of Usinara and other royal sages of old, he that is endued with an excellent character and disposition, he that is conversant with virtue, and whose prowess is incapable of being baffled, he that is fit to become the monarch of the three worlds in consequence of his possession of every accomplishment, he that is the foremost of all the Kurus lawfully and in respect of learning and disposition, who is handsome and mighty-armed and hath no enemy,--Oh, how is that Yudhishthira of virtuous soul, and of complexion like that of pure gold?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रीमान् सत्यधृतिर्दान्तो भूतानामनुकम्पिता ॥ १७ ॥  
@@ -384,6 +399,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that hath the strength of ten thousand elephants and the speed of the wind, he that is mighty and ever wrathful amongst the sons of Pandu, he that always doth good to his brothers and is, therefore, dear to them all, he, O slayer of Madhu, that slew Kichaka with all his relatives, he that is the slayer of the Krodhavasas, of Hidimva, and of Vaka, he that in prowess is equal unto Sakra, and in might unto the Wind-god, he that is terrible, and in wrath is equal unto Madhava himself, he that is the foremost of all smiters,--that wrathful son of Pandu and chastiser of foes, who, restraining his rage, might, impatience, and controlling his soul, is obedient to the commands of his elder brother,--speak to me, O Janardana, tell me how is that smiter of immeasurable valour, that Bhimasena, who in aspect also justifies his name--that Vrikodara possessing arms like maces, that mighty second son of Pandu?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +468,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Krishna, that Arjuna of two arms who always regardeth himself as superior to his namesake of old with thousand arms, and who at one stretch shooteth five hundred arrows, that son of Pandu who in the use of weapons is equal unto king Kartavirya, in energy unto Aditya, in restraint of senses unto a great sage, in forgiveness unto the Earth, and in prowess unto Indra himself,--he, by whose prowess, O slayer of Madhu, the Kurus amongst all the kings of the earth have obtained this extensive empire, blazing with effulgence,--he, whose strength of arms is always adored by the Pandavas,--that son of Pandu, who is the foremost of all car-warriors and whose prowess is incapable of being frustrated,--he, from an encounter with whom in battle no foe ever escapeth with life,--he, O Achyuta, who is the conqueror of all, but who is incapable of being conquered by any,--he, who is the refuge of the Pandavas like Vasava of the celestials,--how, O Kesava, is that Dhananjaya now, that brother and friend of thine?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेनार्जुनो यः स कृष्ण बाहुसहस्रिणा।  
@@ -485,6 +510,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that is compassionate to all creatures, is endued with modesty and acquainted with mighty weapons, is soft and delicate and virtuous,--he that is dear to me,--that mighty bowman Sahadeva, that hero and ornament of assemblies,--he, O Krishna, who is youthful in years, is devoted to the service of his brothers, and is conversant with both virtue and profit, whose brothers, O slayer of Madhu, always applaud the disposition of that high-souled and well-behaved son of mine,--tell me, O thou of the Vrishni race, of that heroic Sahadeva, that foremost of warriors, that son of Madri, who always waiteth submissively on his elder brothers and so reverentially on me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +571,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that is delicate and youthful in years, he that is brave and handsome in person,--that son of Pandu who is dear unto his brothers as also unto all, and who, indeed, is their very life though walking with a separate body,--he that is conversant with various modes of warfare,--he that is endued with great strength and is a mighty bowman,--tell me, O Krishna, whether that dear child of mine, Nakula, who was brought up in luxury, is now well in body and mind? O thou of mighty arms, shall I ever behold again Nakula of mine, that mighty car-warrior, that delicate youth brought up in every luxury and undeserving of woe? Behold, O hero, I am alive today, even I, who could know peace by losing sight of Nakula for the short space of time taken up by a wink of the eye.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखोचितमदुःखार्हं सुकुमारं महारथम् ।  
@@ -586,6 +621,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+More than all my sons, O Janardana, is the daughter of Drupada dear to me. High-born and possessed of great beauty, she is endued with every accomplishment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वैः पुत्रैः प्रियतरा द्रौपदी मे जनार्दन।  
@@ -605,6 +645,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Truthful in speech, she chose the company of her lords, giving up that of her sons, Indeed, leaving her dear children behind, she followeth the sons of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +676,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Waited upon at one time by a large train of servants, and adored by her husbands with every object of enjoyment, the possessor of every auspicious mark and accomplishment, how, O Achyuta, is that Draupadi now?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभिजनसम्पन्ना सर्वकामैः सुपूजिता ।  
@@ -650,6 +700,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having five heroic husbands who are all smiters of foes and all mighty bowmen, each equal unto Agni in energy, alas, woe hath yet been the lot of Drupada's daughter. I have not for fourteen long years, O chastiser of foes, beheld the princess of Panchala, that daughter-in-law of mine' who herself hath been a prey to constant anxiety on account of her children, whom she hath not seen for that period.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +731,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When Drupada's daughter endued with such a disposition, doth not enjoy uninterrupted happiness, it seemeth, O Govinda, that the happiness one enjoyeth is never the fruit of one's acts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +783,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When I remember the forcible dragging of Draupadi to the assembly, then neither Vibhatsu nor Yudhishthira, nor Bhima, nor Nakula, nor Sahadeva, becometh an object of affection to me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न प्रियो मम कृष्णाया बीभत्सुर्न युधिष्ठिरः।  
@@ -750,6 +815,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Never before had a heavier grief been mine than what pierced my heart when that wretch Dussasana, moved by wrath and covetousness, dragged Draupadi, then in her flow, and therefore clad in a single raiment, into the presence of her father-in-law in the assembly and exposed her to the gaze of all the Kurus.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +849,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is known that amongst those that were present, king Vahlika, Kripa, Somadatta, were pierced with grief at this sight, but of all present in that assembly, it was Vidura whom I worship. Neither by learning, nor by wealth doth one become worthy of homage.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -820,6 +895,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is by disposition alone that one becomes respectable, O Krishna, endued with great intelligence and profound wisdom, the character of the illustrious Vidura, like unto an ornament (that he wears) adorns the whole world.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य कृष्ण महाबुद्धेर्गम्भीरस्य महात्मनः।  
@@ -845,6 +925,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Filled with delight at the advent of Govinda, and afflicted with sorrow (on account of her sons) Pritha gave expression to all her diverse griefs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा शोकार्ता च हृष्टा च दृष्ट्वा गोविन्दमागतम्।  
@@ -864,6 +949,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she said, 'Can gambling and the slaughter of deer, which, O chastiser of foes, occupied all wicked kings of old, be a pleasant occupation for the Pandavas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -915,6 +1005,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The thought consumeth, O Kesava, that being dragged into the presence of all the Kurus in their assembly by Dhritarashtra's sons, insults worse than death were heaped on Krishna, O chastiser of foes, the banishment of my sons from their capital and their wanderings in the wilderness,--these and various other griefs, O Janardana, have been mine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्वासनं च नगरात् प्रव्रज्या च परंतप।  
@@ -934,6 +1029,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nothing could be more painful to me or to my sons themselves, O Madhava, than that they should have had to pass a period of concealment, shut up in a stranger's house.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -959,6 +1059,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Full fourteen years have passed since the day when Duryodhana first exited my sons. If misery is destructive of fruits of sins, and happiness is dependent on the fruits of religious merit, then it seems that happiness may still be ours after so much misery.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -986,6 +1091,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I never made any distinction between Dhritarashtra's sons and mine (so far as maternal affection is concerned). By that truth, O Krishna, I shall surely behold thee along with the Pandavas safely come out of the present strife with their foes slain, and the kingdom recovered by them. The Pandavas themselves have observed their vow with such truthfulness sticking to Dharma that they are incapable of being defeated by their enemies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1021,6 +1131,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In the matter of my present sorrows, however, I blame neither myself nor Suyodhana, but my father alone. Like a wealthy man giving away a sum of money in gift, my father gave me away to Kuntibhoja. While a child playing with a ball in my hands, thy grandfather, O Kesava, gave me away to his friend, the illustrious Kuntibhoja.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितरं त्वेव गर्हेयं नात्मानं न सुयोधनम् ॥ ६२ ॥  
@@ -1051,6 +1166,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Abandoned, O chastiser of foes, by my own father, and my father-in law, and afflicted with insufferable woes, what use, O Madhava, is there in my being alive?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1117,6 +1237,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the night of Savyasachin's birth, in the lying-in-room, an invisible voice told me, 'This son of thine will conquer the whole world, and his fame will reach the very heavens. Slaying the Kurus in a great battle and recovering the kingdom, thy son Dhanajaya will, with his brothers, perform three grand sacrifices.' I do not doubt the truth of that announcement. I bow unto Dharma that upholds the creation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्मां वागब्रवीन्नक्तं सूतके सव्यसाचिनः।  
@@ -1169,6 +1294,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If Dharma be not a myth, then, O Krishna, thou wilt surely achieve all that the invisible voice said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मश्चेदस्ति वार्ष्णेय यथा वागभ्यभाषत।  
@@ -1194,6 +1324,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Neither the loss of my husband, O Madhava, nor loss of wealth, nor our hostility with the Kurus ever inflicted such rending pains on me as that separation from my children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मां माधव वैधव्यं नार्थनाशो न वैरता।  
@@ -1213,6 +1348,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What peace can my heart know when I do not see before me that wielder of Gandiva, viz., Dhananjaya, that foremost of all bearers of arms?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1241,6 +1381,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have not, for fourteen years, O Govinda, seen Yudhishthira, and Dhananjaya, and Vrikodara. Men perform the obsequies of those that are missed for a long time, taking them for dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतश्चतुर्दशं वर्षं यन्नापश्यं युधिष्ठिरम्।  
@@ -1266,6 +1411,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Practically, O Janardana, my children are all dead to me and I am dead to them.
+
+'Say unto the virtuous king Yudhishthira, O Madhava, that-Thy virtue, O son, is daily decreasing. Act thou, therefore, in such a way that thy religious merit may not diminish. Fie to them that live, O Janardana, by dependence on others.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1319,6 +1471,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even death is better than a livelihood gained by meanness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पराश्रया वासुदेव या जीवति धिगस्तु ताम्।  
@@ -1344,6 +1501,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou must also say unto Dhananjaya and the ever-ready Vrikodara that--The time for that event is come in view of which a Kshatriya woman bringeth forth a son. If you allow the time slip without your achieving anything, then, though at present ye are respected by all the world, ye will be only doing that which would be regarded as contemptible. And if contempt touches you, I will abandon you for ever. When the time cometh, even life, which is so dear, should be laid down, O foremost of men, thou must also say unto Madri's sons that are always devoted to Kshatriya customs.--More than life itself, strive ye to win objects of enjoyment, procurable by prowess, since objects won by prowess alone can please the heart of a person desirous of living according to Kshatriya customs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1465,6 +1627,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Repairing thither, O mighty-armed one, say unto that foremost of all bearers of arms, Arjuna the heroic son of Pandu,--Tread thou the path that may be pointed out to thee by Draupadi. It is known to thee, O Kesava, that when inflamed with rage, Bhima and Arjuna, each like unto the universal Destroyer himself, can slay the very gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गत्वा ब्रूहि महाबाहो सर्वशस्त्रभृतां वरम्।  
@@ -1519,6 +1686,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That was a great insult offered unto them, viz., that their wife Krishna, having been dragged into the assembly was addressed in such humiliating terms by Dussasana and Karna. Duryodhana himself hath insulted Bhima of mighty energy in the very presence of the Kuru chiefs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोश्चैतदवज्ञानं यत् सा कृष्णा सभां गता।  
@@ -1550,6 +1722,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am sure he will reap the fruit of that behaviour, for Vrikodara, provoked by a foe, knoweth no peace. Indeed, once provoked, Bhima forgets it not for a long while, even until that grinder of foes exterminates the enemy and his allies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि वैरं समासाद्य प्रशाम्यति वृकोदरः।  
@@ -1579,6 +1756,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The loss of kingdom did not grieve me; the defeat at dice did not grieve me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दुःखं राज्यहरणं न च द्यूते पराजयः।  
@@ -1600,6 +1782,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That the illustrious and beautiful princess of Panchala was dragged into the assembly while clad in a single raiment and made to hear bitter words grieved me most. What, O Krishna, could be a greater grief to me? Alas, ever devoted to Kshatriya customs and endued with great beauty, the princess, while ill, underwent that cruel treatment, and though possessing powerful protectors was then as helpless as if she had none.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1628,6 +1815,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of Madhu, having thee and that foremost of all mighty persons, Rama, and that mighty car-warrior Pradyumna for me and my children's protectors and having, O foremost of men, my sons the invincible Bhima and the unretreating Vijaya both alive, that I had still such grief to bear is certainly strange!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1664,6 +1856,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed by her, Sauri the friend of Partha, then comforted his paternal aunt, Pritha, afflicted with grief on account of her sons. And Vasudeva said, 'What woman is there, O aunt, in the world who is like thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आश्वासयामास पुत्राधिभिरभिप्लुताम् ।  
@@ -1683,6 +1880,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The daughter of king Surasena, thou art, by marriage, admitted into Ajamida's race. High-born and highly married, thou art like a lotus transplanted from one mighty lake into another. Endued with every prosperity and great good fortune, thou wert adored by thy husband. The wife of hero, thou hast again given birth to heroic sons. Possessed of every virtue, and endued with great wisdom, it behoveth thee to bear with patience, both happiness and misery. Overcoming sleep and langour, and wrath and joy, and hunger and thirst, and cold and heat, thy children are always in the enjoyment of that happiness, which, as heroes, should by theirs.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1711,6 +1913,11 @@ _भगवान् वासुदेव बोले—_ बुआ! संस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with great exertion and great might, thy sons, without affecting the comforts derivable from the senses such as satisfy only the low and the mean, always pursue that happiness which as heroes they should.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाकुलीना भवती ह्रदाद् ह्रदमिवागता।  
@@ -1736,6 +1943,11 @@ _भगवान् वासुदेव बोले—_ बुआ! संस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nor are they satisfied like little men having mean desires. They that are wise enjoy or suffer the same of whatever enjoyable or sufferable, Indeed, ordinary persons, affecting comforts that satisfy the low and the mean, desire an equable state of dullness, without excitement of any kind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1783,6 +1995,11 @@ _भगवान् वासुदेव बोले—_ बुआ! संस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They, however, that are superior, desire either the acutest of human suffering or the highest of all enjoyments that is given to man. The wise always delight in extremes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यक्तग्राम्यसुखाः पार्था नित्यं वीरसुखप्रियाः।  
@@ -1804,6 +2021,11 @@ _भगवान् वासुदेव बोले—_ बुआ! संस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They find no pleasure betwixt; they regard the extreme to be happiness, while that which lies between is regarded by them as misery.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1862,6 +2084,11 @@ _भगवान् वासुदेव बोले—_ बुआ! संस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandavas with Krishna saluteth thee through me. Representing themselves to be well, they have enquired after thy welfare. Thou wilt soon behold them become the lords of the whole world, with their foe slain, and themselves invested with prosperity.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरोगान्‌ सर्वसिद्धार्थान् क्षिप्रं द्रक्ष्यसि पाण्डवान्।  
@@ -1881,6 +2108,11 @@ _भगवान् वासुदेव बोले—_ बुआ! संस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Thus consoled by Krishna, Kunti, afflicted with grief on account of her sons, but soon dispelling the darkness caused by her temporary loss of understanding, replied unto Janardana, saying, 'Whatever, O mighty-armed one, thou, O slayer of Madhu, regardest as proper to be done, let that be done without sacrificing righteousness, O chastiser of foes, and without the least guile.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1932,6 +2164,11 @@ _कुन्ती बोली—_ महाबाहु मधुसूदन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I know, O Krishna, what the power of thy truth and of thy lineage is.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविलोपेन धर्मस्य अनिकृत्या परंतप।  
@@ -1958,6 +2195,11 @@ _कुन्ती बोली—_ महाबाहु मधुसूदन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I know also what judgment and what prowess thou bringest to bear upon the accomplishment of whatever concerns thy friends.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1995,6 +2237,11 @@ _कुन्ती बोली—_ महाबाहु मधुसूदन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In our race, thou art Virtue's self, thou art Truth, and thou art the embodiment of ascetic austerities. Thou art the great Brahma, and everything rests on thee. What, therefore, thou hast said must be true.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (कुरूणां पाण्डवानां च लोकानां चापराजित।  
@@ -2015,6 +2262,11 @@ _कुन्ती बोली—_ महाबाहु मधुसूदन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Bidding her farewell and respectfully walking round her, the mighty-armed Govinda then departed for Duryodhana's mansion.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

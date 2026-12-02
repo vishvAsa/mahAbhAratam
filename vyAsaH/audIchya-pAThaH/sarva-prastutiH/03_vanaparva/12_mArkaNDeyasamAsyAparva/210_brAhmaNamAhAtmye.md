@@ -29,6 +29,11 @@ title_full = "210 विषयसेवनसे हानि, सत्सं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Markandeya continued, 'Hear, O king Yudhishthira what the virtuous fowler, thus interrogated by that Brahmana, said to him in reply. The fowler said, 'Men's minds are at first bent on the acquisition of knowledge. That acquired, O good Brahmana, they indulge in their passions and desires, and for that end, they labour and set about tasks of great magnitude and indulge in much-desired pleasures of beauty, flavour, &c.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु विप्रेण धर्मव्याधो युधिष्ठिर।  
@@ -59,6 +64,11 @@ _मार्कण्डेयजी कहते हैं—_ राजा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then follows fondness, then envy, then avarice and then extinction of all spiritual light. And when men are thus influenced by avarice, and overcome by envy and fondness, their intellect ceases to be guided by righteousness and they practise the very mockery of virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विज्ञानार्थं मनुष्याणां मनः पूर्वं प्रवर्तते।  
@@ -73,6 +83,12 @@ _धर्मव्याधने कहा—_ द्विजश्रेष�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सूक्ष्मशरीरादप्यात्मानं विवोचतुमिन्द्रियाणामजये दोषमाह विज्ञानार्थमित्यादिना । महान्धकारे विद्यमानानां घटादीनां विज्ञानार्थं घटच्छिद्राद्बहिर्गतदीपप्रभेव ब्रह्मणि विद्यमानरूपादीनां विज्ञानार्थमिन्द्रियच्छिद्रद्वारा बहिर्गतं तैजसं मनः प्रथमं प्रवर्तते । तत् रूपादिविज्ञानं प्राप्य ज्ञातेऽर्थे कामं रागं क्रोधं द्वेषं च भजते ॥२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मतिः पूर्वं प्रवर्तत इत्यत्र मतिः मनोवृत्तिः । सा च द्विविधासुमतिः कुमतिश्चेति । तत्राद्यायाः फलमाह- तामिति । तां सुमतिम् । द्वितीयायाः फलमाह- तत इति । ततः कुमतेः तदर्थं कामार्थम् । कुमतेः फलमुक्त्वा सुमतेरपि फलं सङ्कोचेनाह- उत्तमेति । उत्तमेभ्यः  
+श्रुतस्य शास्त्रस्य सम्बन्धो यस्य स तथोक्तः । ईदृशोऽपि जितः कामक्रोधाद्यैर्जितः श्रुतयः श्रुतीः ब्रवीति; न तु श्रुत्युक्तमर्थमाचरतीति भावः । अधर्मस्त्रिविध इत्यत्रोक्तं त्रैविध्यं स्वयमेवाह- पापं चिन्तयते चापि इति ।
 </details>
 </details>
 
@@ -134,6 +150,11 @@ _धर्मव्याधने कहा—_ द्विजश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Practising virtue with hypocrisy, they are content to acquire wealth by dishonourable means with the wealth thus acquired the intelligent principle in them becomes enamoured of those evil ways, and they are filled with a desire to commit sins.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो लोभाभिभूतस्य रागद्वेषहतस्य च।  
@@ -159,6 +180,11 @@ _धर्मव्याधने कहा—_ द्विजश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when, O good Brahmana, their friends and men of wisdom remonstrate with them, they are ready with specious answers, which are neither sound nor convincing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +217,11 @@ _धर्मव्याधने कहा—_ द्विजश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From their being addicted to evil ways, they are guilty of a threefold sin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +286,11 @@ _धर्मव्याधने कहा—_ द्विजश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They commit sin in thought, in word, as also in action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकशीलैश्च मित्रत्वं भजन्ते पापकर्मिणः।  
@@ -281,6 +317,11 @@ _धर्मव्याधने कहा—_ द्विजश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They being addicted to wicked ways, all their good qualities die out, and these men of wicked deeds cultivate the friendship of men of similar character, and consequently they suffer misery in this world as well as in the next. The sinful man is of this nature, and now hear of the man of virtue. He discerns these evils by means of his spiritual insight, and is able to discriminate between happiness and misery, and is full of respectful attention to men of virtue, and from practising virtues, his mind becomes inclined to righteousness.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +385,11 @@ _ब्राह्मण बोला—_ धर्मव्याध! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmana replied, 'Thou hast given a true exposition of religion which none else is able to expound. Thy spiritual power is great, and thou dost appear to me to be like a great Rishi.' The fowler replied, 'The great Brahmanas are worshipped with the same honours as our ancestors and they are always propitiated with offerings of food before others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणा वै महाभागाः पितरोऽग्रभुजः सदा।  
@@ -395,6 +441,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wise men in this world do what is pleasing to them, with all their heart. And I shall, O good Brahmana, describe to thee what is pleasing to them, after having bowed down to Brahmanas as a class.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं विश्वं जगत् सर्वमजय्यं चापि सर्वशः।  
@@ -419,6 +470,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou learn from me the Brahmanic philosophy. This whole universe unconquerable everywhere and abounding in great elements, is Brahma, and there is nothing higher than this. The earth, air, water, fire and sky are the great elements. And form, odour, sound, touch and taste are their characteristic properties. These latter too have their properties which are also correlated to each other. And of the three qualities, which are gradually characterised by each, in order of priority is consciousness which is called the mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +551,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The seventh is intelligence and after that comes egoism; and then the five senses, then the soul, then the moral qualities called sattwa, rajas and tamas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणि च पञ्चात्मा रजः सत्त्वं तमस्तथा।  
@@ -510,6 +571,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! म�
 
 ननु प्रत्यक्षमेव तत्र प्रमाणमित्याशङ्क्याह इन्द्रियाणीति । आत्मा जीवः । अव्यक्तं माया । तत्सञ्ज्ञकः प्रमाता प्रमाणं प्रमेयं च स्वप्नदृष्टान्तेन मायामात्रामित्यवगन्तव्यमिति भावः ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+इत्येष सप्तदशक इत्यत्र अव्यक्तेन मूलप्रकृत्या सञ्ज्ञितः सञ्ज्ञावान् तत्सञ्ज्ञया सहेत्यर्थः, सप्तदशको राशिः । रूपादिपञ्चकस्य गुणत्वान्न पृथग्गणना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -520,6 +586,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These seventeen are said to be the unknown or incomprehensible qualities. I have described all this to thee, what else dost thou wish to know?'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +617,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! म�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 इन्द्रियाणि मनोबुद्धिभ्यां सह सप्त । तेषामर्थाः मन्तव्यबोद्धव्याभ्यां सह शब्दादयः सप्त । व्यक्ताव्यक्तैः बाह्येन्द्रियग्राह्याः व्यक्ताः अन्येऽव्यक्ताः । तैः सह सुसंवृतैरिति बुद्धिगुहायां लीनैरित्युक्तम् । ते चतुर्दश आकाशादयः पञ्च । आत्मा अह‌ङ्कारो गुणत्रयं चेति चतुर्विंशतेर्गणः व्यक्ताव्यक्तरूपः गुणः भोग्यवर्गः । एतेभ्यो विविक्तं यत्तदेव सर्वं सर्वात्मत्वात् सर्वशब्दाभिधेयं भोक्तृ ब्रह्मेत्यर्थः ॥२१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सर्वैरिहेन्द्रियार्थैः इत्यत्र इन्द्रियार्थैः रूपरसादिभिः पञ्चभिः, व्यक्तेन ब्रह्माण्डेन, अव्यक्तेन महत्तत्त्वेन । बहुवचनं बहुलोकभरितत्वात् महत्त्वाच्च ।
 </details>
 </details>
 

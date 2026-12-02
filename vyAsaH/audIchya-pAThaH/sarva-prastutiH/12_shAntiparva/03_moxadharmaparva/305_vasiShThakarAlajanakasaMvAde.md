@@ -29,6 +29,11 @@ title_full = "305 क्षर-अक्षर एवं प्रकृति-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"'Vasishtha said, 'It is thus, in consequence of his Ignorance and his association with others that are invested with Ignorance, that Jiva has recourse to millions and millions of births every one of which has dissolution in the end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षरक्षरयोरेष द्वयोः सम्बन्ध इष्यते।  
@@ -48,6 +53,11 @@ _राजा जनकने कहा—_ भगवन्! क्षर और
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 2–3)</summary>
+
+In consequence of his transformation into Chit invested with Ignorance, Jiva betakes himself to millions of abodes one of which is liable to end in destruction, among intermediate beings and men and the deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +109,11 @@ _राजा जनकने कहा—_ भगवन्! क्षर और
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of Ignorance, Jiva, like Chandramas, has to wax and wane thousands and thousands of times.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रत्यर्थमभिसम्बन्धादन्योन्यगुणसंश्रयात् ।  
@@ -132,6 +147,11 @@ _राजा जनकने कहा—_ भगवन्! क्षर और
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 7–9)</summary>
+
+This is truly the nature of Jiva when invested with ignorance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +230,11 @@ _राजा जनकने कहा—_ भगवन्! क्षर और
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 10–11)</summary>
+
+Know that Chandramas has in reality full sixteen portions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोक्षकामा वयं चापि काङ्क्षामो यदनामयम्।  
@@ -254,6 +279,11 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 12–14)</summary>
+
+Only fifteen of these are subject to increase and decrease.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +345,11 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 15–17)</summary>
+
+The sixteenth (i.e., that portion which remains invisible and which appears on the night of the New-moon) remains constant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रन्थस्यार्थस्य पृष्टः संस्तादृशो वक्तुमर्हति।  
@@ -375,6 +410,11 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the manner of Chandramas, Jiva too has full sixteen portions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् त्वं शृणु राजेन्द्र यथैतदनुदृश्यते।  
@@ -400,6 +440,11 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 19–20)</summary>
+
+Only fifteen of these, (viz., Prakriti with Chit's reflection, the ten senses of knowledge and action, and the four inner faculties) appear and disappear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +486,11 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sixteenth (viz., Chit in its purity) is subject to no modification.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रव्याद् द्रव्यस्य निर्वृत्तिरिन्द्रियादिन्द्रियं तथा।  
@@ -460,6 +510,11 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 22–23)</summary>
+
+Invested with Ignorance, Jiva repeatedly and continually takes birth in the fifteen portions named above. With the eternal and immutable portion on Jiva primal essence become united and this union takes place repeatedly. That sixteenth portion is subtile. It should be known as Soma (eternal and immutable). It is never upheld by the senses. On the other hand, the senses are upheld by it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +562,11 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Since those sixteen portions are the cause of the birth of creatures, creatures can never, O monarch, take birth without their aid.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वङ्‌मांसं रुधिर मेदः पित्तं मज्जास्थि स्नायु च।  
@@ -533,6 +593,11 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They are called Prakriti.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुमांश्चैवापुमांश्चैव त्रैलिङ्ग्यं प्राकृतं स्मृतम्।  
@@ -552,6 +617,11 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The destruction of Jiva's liability to be united with Prakriti is called Emancipation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +643,11 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Mahat-Soul, which is the twenty-fifth, if it regards that body of sixteen portions called the Unmanifest, has to assume it repeatedly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमप्यनुमानेन ह्यलिङ्गमुपलभ्यते ।  
@@ -592,6 +667,11 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 28–30)</summary>
+
+In consequence of not knowing, That which is stainless and pure, and for its devotion to what is the result of a combination of both Pure and Impure, the Soul, which is in reality pure, becomes, O king Impure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +720,11 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 31–34)</summary>
+
+Indeed, in consequence of its devotion to Ignorance, Jiva, though characterised by Knowledge becomes repeatedly associated with Ignorance. Though, O monarch, free from error of every kind, yet in consequence of its devotion to the three attributes of Prakriti, it becomes endued with those attributes.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +779,13 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 35–39)</summary>
+
+[^g12_12_305_1_n1]
+
+[^g12_12_305_1_n1]: Made of Chit and Not-Chit combined.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

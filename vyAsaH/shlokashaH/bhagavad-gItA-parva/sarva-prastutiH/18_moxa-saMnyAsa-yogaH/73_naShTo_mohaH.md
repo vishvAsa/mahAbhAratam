@@ -46,6 +46,11 @@ title = "73 नष्टो मोहः"
 
 18.73 Arjuna said 'Delusion' or misapprehension is perverted knowledge. By Your grace it has been destroyed. 'Smrti' or memory is the knowledge of things as they really are. I have acired that. Misapprehension here is the misconception that the self is the Prakrti (body-mind) which is the non-self in reality. It consists in one not apprehending that all intelligent and non-intelligent entities, by reason of their forming the body of the Supreme Being, have Him as their Atman and are thus ensouled by Him. The misapprehension also consists in the lack of knowledge that actions, obligatory and occasional, do not cause bondage but actually form a means for the propitiation of the Supreme Being. All such misapprehensions are now destroyed. The various phases of knowledge that cleared the misunderstanding may be catalogued as follows: (1) The self is different from Prakrti and is therefore devoid of the alities of Prakrti. Its nature is that of the knower of Prakrti. (2) The self is a Sesa (sub-ordinate and servant) of the Supreme Person and is ruled by Him. The true knowledge about the Supreme Person is that He is what is signified by the expression Supreme Brahman. (3) He is the great ocean of all auspicious, excellent attributes such as knowledge, strength, glory, valour, power, brilliance etc., which are unbounded and natural. His essence consists solely of auspiciousness. He is antagonistic to all that is evil without exception. The origin, sustentation and dissolution of the entire universe are His sport. (4) You (Sri Krsna) are Vasudeva, the Supreme Person, known from the Vedanta, and who can be reached only by worship, which has taken the form of Bhakti. (5) Bhakti can be achieved by the control of the senses and the mind, the abandonment of prohibited acts and the performance of occasional and obligatory acts as solely intended for the goal of the satisfaction of the Supreme Person. Bhakti has to be developed day after day through the regular practice of the discriminatory knowledge of the higher and lower truths. All this has been attained by me (Arjuna). Therefore I stand steadfast, freed from the doubts and devoid of the depression rooted in perverted knowledge nourished by compassion and love for relatives. Now I shall fulfil Your words, concerned with fighting etc., which ought to be done by me. I shall fight as instructed by You. Such is the meaning. Sanjaya now relates to Dhrtarastra who had estioned him earlier as to what his sons and the Pandavas were doing in the battle:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+By Thy Grace, Achyuta! infatuation has left me and wisdom has been gained. I now sit with all doubts dispelled. I am settled. I will do Thy bidding.'
+</details>
 </details>
 
 </div>
@@ -167,6 +172,7 @@ order to show the connection (of this) with the (main) narrative-.
 शास्त्रफलमुपसंहृतं तद्धास्य विजज्ञावितिवत्।
 </details>
 
+
 <details><summary>रामरायः - ७३</summary>
 
 नष्ट इति। हे अच्युत ! त्वत्प्रसादाद् मम मोहो नष्टः; मया स्मृतिर्लब्धा; त्वच्छासने स्थितोऽस्मि; गतसन्देहश्चास्मि; तव वचनं करिष्ये; गतसन्देहःसन् त्वच्छासने स्थितोऽस्मि वा। मोहोऽविवेकः। कस्मादुदितोऽयम्? अत आह—अज्ञानज इति। किमस्य कृत्यम्? अत आह—संसारेति। न चायं मोहनाशः सुकर इत्याह—सागर इवेति। दुरुत्तरः दुःखेनाप्युत्तर्तुमशक् य इत्यर्थः। किंविषया स्मृतिः? अत आह—आत्मेति। आत्मतत्त्वस्मरणं जातमित्यर्थः। अनेन `–` कृष्णोपदेशात्प्रागप्यर्जुनस्यात्मतत्त्वज्ञानं परोक्षप्रायम् अस्त्येव। तत्तु मोहेनाच्छादितं मेघेन सूर्य इव। भगवदुपदेशान्मोहनाशे सति पुनस्तत्स्मरणं जातमिति `–` सूच्यते। यद्वा स्मृतिरिह ज्ञानमेवेति बोध्यम्। अथवा यत्त्वयोपन्यस्तमात्मतत्त्वं तदिदानीं स्मर्यत इत्यर्थः। एतेन स्मृतिजनकसंस्कारवत्तया सुदृढमर्जुनस्यात्म- ज्ञानमिति सूच्यते। स्मृतिफलमाह—यस्या इति। हृदयग्रन्थीनां कामानां विशेषेण प्रकर्षेण मोक्षो विप्रमोक्षो, नाश इति यावत्। मोह- नाशप्रश्नप्रतिवचनेनेति। ‘मोहो नष्टः कि’मिति प्रश्नः, ‘मोहो नष्टः’ इति तत्प्रतिवचनं च, तेनेत्यर्थः। एतावदेवेति। मोहनाशमात्रमेवे- त्यर्थः। यतो यस्माज्ज्ञानात् शास्त्रार्थभूतब्रह्मात्मज्ञानादित्यर्थः। आत्मस्मृतिरात्मस्वरूपस्मरणं यत्प्रागज्ञानाद् विस्मृतमिव स्थितं तस्यात्मस्वरूपस्य सच्चिदानन्दलक्षणस्य स्मरणमित्यर्थः। तत्साक्षात्कार इति यावत्। तल्लाभश्चेत्येतावदेव शास्त्रार्थज्ञानफलमित्यर्थः। यस्माज्ज्ञानान्मोहनाश आत्मस्मृतिलाभश्च भवति, तस्माच्छास्त्रार्थज्ञानस्यैतावदेव फलमित्यर्थः। अनयोरपि मोहनाशमात्रमेव फलं सति तस्मिन्नात्मस्मृतेः स्वत एव जायमानत्वादिति बोध्यम्। ‘अनात्मविच्छोचामि तं मा भगवः शोकस्य पारं तारयतु’ इत्यादिरिहानु- सन्धेयः। तत्र विद्यादशायामेकत्वमात्मैक् यमनुपश्यतो विदुषः को मोहः? कः शोकः? शोकमोहौ द्वावपि न स्त इत्यर्थः। वचनमिति। त्वदुक्तमर्थं करिष्य इत्यर्थः। युद्धं करिष्यामीति यावत्। ‘कुरु कर्मैव तस्मात् त्व’मित्युक्तत्वादिति भावः। 
@@ -176,6 +182,22 @@ order to show the connection (of this) with the (main) narrative-.
 ननु साक्षात् परमेश्वरस्य श्रीकृष्णस्योपदेशादर्जुनः किं कृतार्थः, उताकृतार्थः? आद्ये, ‘युद्धं करिष्ये’ इत्यर्जुनवचनमयुक्तं, युद्धस्य कर्तव्यत्वेनावशेषे सति कृतकृत्यत्वाभावात्। द्वितीये, यदि साक्षाच्छ्रीकृष्णेनोपदिष्टगीताशास्त्रार्थोऽप्यर्जुनोऽकृतार्थस्तर्हि अर्वा- चीनैर्गुरुभिरुपदिष्टगीतार्थानां शिष्याणां कथं कृतकृत्यत्वं स्यात्? न कथमपीत्याशङ्कायामाह—अहमिति। 
 
 ननु ‘करिष्ये वचनं तवे’ति कण्ठत उक्तत्वात् कथं मम कर्तव्यं नास्तीत्यभिप्रायस्य सिद्धिरिति चेत् , उच्यते— त्वत्प्रसादा- दात्मस्मृतिलाभेन मम सर्वकामप्रहाणात् कृतार्थ एवाहम् , मम चाविक्रियस्यात्मनः किमपि न कर्मास्ति, लोकसंग्रहार्थं भूभारहरणार्थ- तया आवयोरवतीर्णत्वेन तत्प्रारब्धानुगुणं तत्प्रारब्धक्षपणार्थं च क्षत्रियस्वभावसिद्धं युद्धाख्यं कर्म, भवानिव लोकसृष्ट्यादिकं कर्म, करिष्ये केवलं लीलयेति पार्थस्याशयात्। आचार्यकर्तृकशास्त्रार्थोपदेशस्य कृतार्थोऽहमिति शिष्यवचनश्रवणमेवावसान-मित्यभिप्रेत्याह— परिसमाप्तः शास्त्रार्थ इति ॥७३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Destroyed is delusion, and I have gained recognition through Thy Grace, O Achyuta. I am firm, with doubts gone. I will do Thy word.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+जन्मजरामरणदुःखप्रवाहकारणं सर्वानर्थहेतुर्हुरन्तो मोहः स्वाज्ञानसंभवः शार्कंरवत्सद्योऽपि हे अच्युत कूटस्थ भगवन्, त्वत्प्रसादात् त्वदुपदेशजन्यज्ञानान्नष्टः । स्वरूपेणादर्शनं गत इत्यर्थः । एवं भगवदुपदिष्टवाक्यजातस्य तदर्थस्य च ग्रहणं कार्यप्रकाशनेनैव ज्ञापयित्वा तत्प्रसादसिद्धायाः स्वाज्ञानतत्कार्यनिवृत्तेः फलमाह—स्मृतिरिति । अविद्याकृतकर्तृत्वभोक्तृत्वादिसर्वसंसारनिर्मुक्तो नित्यकूटस्थोऽसङ्गचिद्रूपो निष्कलो निष्क्रियः शान्तो य आत्मा सर्ववेदान्तप्रसिद्धः स एवाहमस्मीति स्वात्मतत्त्वविषया स्मृतिर्लब्धा यथा प्रमादाद्विस्मृतार्थस्याप्तवाक्येन स्मृतिस्तथा त्वत्प्रसादान्मया लब्धा भवति । सर्वहृदयग्रन्थीनां निर्मूलनकारणं यतस्ततो गतसंदेहः गतोऽभावं गतः संदेहः स्वजनवधो दोषः कर्तुं शक्यते वा नवा, मत्कृतेन कर्मणा लेपोस्ति वा नवा, कर्तृत्वमात्मनोस्ति वा नवेत्येवमादिद्विकोटिकः स्वतत्त्वनिर्धारणविषये यस्य सोहं गतसंदेहः । गतसंदेह इत्यनेन विपरीतभावस्य तत्कारणस्य च निःशेषनिवृत्तिः सूचिता । सति विपरीतभावे तत्कारणसद्भावे च संदेहनिवृत्त्यसंभवादतः संदेहानाशात्सर्वविकल्पनायः सिद्धो भवति । एवं त्वदुपदेशजनितविज्ञानेन सर्वानर्थबीजे मोहे सकारणे विनष्टे सति संप्राप्तात्मयाथात्म्यविज्ञानोऽहं गतसंदेहः सन्नक्षोभ्यस्वभावेन स्थितोऽस्म्यविद्यातत्कार्यतद्धर्मतत्कर्मतदवस्थानिर्मुक्ताविक्रियात्मस्वरूप एव । इतःपरं मम न किंचिञ्ज्ञातव्यं प्राप्तव्यं वाप्यीषदस्ति तथापि मद्गुरोरीश्वरस्य तव वचनं करिष्ये । नन्वविद्यासंबन्धनिर्मुक्तेनार्जुनेन करिष्ये वचनं तवेति यदुक्तं तदयुक्तमेव, मुक्तस्य कर्तव्याऽसंभवान्ममेदमीश्वरस्य वचनं कर्तव्यमिति करणमज्ञधर्मो नतु तत्त्वज्ञधर्मः तज्ज्ञस्यायमीश्वरोहं तद्वचनं करिष्य इति भेदज्ञानासम्भवात् । नह्यहमेवेदं सर्वमिति सर्वमात्मानमेव विजानतो विदुषस्त्वयमीश्वर इति तस्येदं वचनमहं करिष्य इति भेदज्ञानं संभावयितुं शक्यते । कार्यशेषो वा ऽतस्य कार्यं न विद्यतऽ इति विदुषः कृत्यनिषेधात् । ‘नैवास्ति किंचित्कर्तव्यमस्ति चेन्न स तत्त्ववित्’ इति कृत्यशेषवतोऽज्ञत्वस्मरणाच्च । ततो ज्ञानित्वं कर्मित्वं चैकस्य न संभवति परस्परविरुद्धं सम्राट्त्वं भिक्षुत्वं चैकस्य यथा तद्वत् । यद्यर्जुनस्य कर्तव्यशेषस्तर्हि ज्ञत्वमेव न संभवति । ननु नष्टो मोहः स्मृतिर्लब्धेत्यज्ञाननिवृत्तिर्ज्ञानप्राप्तिश्च कण्ठरवेणोक्ता अतोऽस्त्येव ज्ञत्वमितिचेन्न । करिष्ये वचनं तवेत्येवमपि कण्ठरवेणैवोक्तत्वादज्ञत्वमपि संभवति । नन्विष्टोऽसि मे दृढमिति हितबुद्ध्या दयया च मद्याजी भवेति भगवतोक्तहितवचनकरणं तज्ज्ञस्याप्यर्जुनस्य युक्तमेवेतिचेन्न । तदारुरुक्षुविषयत्वादारूढस्यास्यानुपयुक्तः । मद्यजनमारुरुक्षोः कर्तव्यमित्युक्तकर्माचरणमर्जुनस्यारूढस्यानुपयुक्तमेवेति चेत्त्वयोक्तं सत्यम् । ब्रह्मविद आरूढस्य कर्मानुपयुक्तमेव तथाप्याधिकारिकत्वादर्जुनस्य तदुपपद्यते । यथा जनकाश्वपतिप्रभृतीनां मुक्तानामप्याधिकारिणां लोकसंग्रहचिकीर्षया कर्माचरणं तद्वदर्जुनस्याप्याधिकारिकस्य ऽलोकहिताय कर्माचरणमविरुद्धमेव ऽलोकसंग्रहमेवापि संपश्यन् कर्तुमर्हसिऽ ऽयद्यदाचरति श्रेष्ठःऽ इति भगवता पूर्वं यदुक्तं तन्मनसि निधायोच्यते करिष्ये वचनं तवेति । इन्द्रांशत्वादर्जुनस्येन्द्रादिवदाधिकारिकत्वं तज्ज्ञत्वं लोकहितार्थं कर्मित्वं चाविरुद्धं ततो युक्तमेवोक्तं करिष्ये वचनं तवेति । यद्वा भगवत्प्रसादान्निःशेषविनष्टमोहित्वाल्लब्धात्मस्मृतित्वाच्चार्जुनः प्राप्तारूढभावः सन् स्वोत्पन्नज्ञानस्य परिपाकसिद्ध्यै समाधिं कर्तुमिच्छयां भगवदुक्तं बाह्यं सर्वं परित्यज्य मां परं ब्रह्मैवाजस्रमनुसंधेहीत्येतदर्थावबोधकं ‘सर्वधर्मान्परित्यज्य मामेकं शरणं व्रजऽ इति चरमवचनं हृदिस्थमनुवदति ‘करिष्ये वचनं तव’ इति । सन्निहितत्वादस्योपदेशस्य परमसिद्धान्तत्वाद्द्विद्वत्कृत्यत्वाच्च विदुषः स्वस्याग्रे कर्तव्यं वदति करिष्ये वचनं तवेति । अतो न कश्चिदत्र विरोध इति सिद्धम् ।  
+एवमर्जुनस्याविद्यातत्कार्यभ्रममार्जनायोपक्रान्तस्य ज्ञानशास्त्रस्य तदर्थस्य च परिसमाप्तिं ज्ञात्वा तच्छ्रवणतदर्थानुभवसंजातात्मानन्दरसातिरेकेण स्वगुरोरनुग्रहं स्वधृतिं चाविष्कर्तुं कथासंदर्भमवतारयितुं च संजय उवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नष्ट इति । हे अच्युत ! त्वदुपदेशजनितप्रबोधमार्तण्डेन स्वाज्ञानमोहध्वान्तो नष्टः कबलितः । त्वत्प्रसादान्मया ब्रह्मैवाहमहमेव ब्रह्मेति प्रत्यगभिन्नब्रह्मस्मृतिर्लब्धा यया स्मृत्या सर्वग्रन्थीनां विप्रमोक्षो भवति । स्वाज्ञानमोहनिवृत्तितो ब्रह्मात्मस्मृतिलाभश्चेत्येतावतखलु सर्ववेदान्तसिद्धान्तज्ञानफलं यतो नातो ऽतिरिक्तमस्ति अतो ऽहं गतसंदेहः संस्त्वच्छासने स्थितो ऽस्मि । चित्तशुद्ध्यर्थं स्वधर्मानुष्ठानं कुर्विति यत्त्वयोक्तं तव तद्वचः करिष्ये । न मे कर्तृत्वमस्ति, त्वदुपदेशतो मम कृतार्थत्वादित्यर्थः । एवं कृष्णार्जुनसंवादं धृतराष्ट्रं प्रत्युक्त्वा ऽथ कथासंबन्धप्रदर्शनार्थं संजय उवाच—
 </details>
 </details>
 
@@ -192,6 +214,11 @@ order to show the connection (of this) with the (main) narrative-.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.73॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Arjuna said: Destroyed is my delusion; through Thy grace, O Achyuta, knowledge is gained by Me. I stand forth freed from doubt; I will act according to Thy Word.
 </details>
 </details>
 
@@ -295,6 +322,20 @@ and I stand before Thee ready to do Thy will."
 लब्धा has been gained; त्वत्प्रसादात् through Thy grace; मया by me;
 अच्युत O Krishna; स्थितः अस्मि I remain; गतसन्देहः freed from doubts;
 करिष्ये (I) will do; वचनम् word; तव Thy.Commentary Moha Delusion This is the strongest weapon of Maya to take the Jivas in Her clutch. It is born of ignorance. It is the cause of the whole evil of Samsara. It is as hard to cross as the ocean.Smritih I have attained knowledge of the true nature of the Self. The whole aim of Sadhana or spiritual practice and the study of scriptures is the annihilation of delusion and the attainment of the knowledge of the Self. When one gets it; the three knots or ties of ignorance; viz.; ignorance; delusion (desire) and action are destroyed; all the doubts are cleared; and all the Karmas are destroyed.To him who beholds the Self in all beings; what delusion is there; what grief (Isavasya Upanishad; 7)I shall do Thy word Arjuna means to say; I am firm in Thy ;nd. Through Thy grace I have achieved the end of life. I have nothing more to do.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: My delusion is destroyed, and I have gained my memory, through Your grace, O Achyuta. I stand; free from doubt I will carry out Your behest.
+</details>
+
+<details><summary>Telang</summary>
+
+I stand freed from doubts. I will do your bidding. [^telang_18_p3_n1] [^telang_18_p3_n2]
+
+[^telang_18_p3_n1]: I. e. understand my real essence, what I am, &c.
+
+[^telang_18_p3_n2]: As to whether the battle was right or not.
 </details>
 </details>
 

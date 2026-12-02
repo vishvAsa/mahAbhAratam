@@ -42,6 +42,11 @@ title = "47 श्रेयान्स्वधर्मो विगुणः"
 
 18.47 One's proper Dharma is that which is suitable for performance by oneself, in the form of worshipping Myself, relinishing agency etc., as has been taught. For, Karma Yoga, consisting in the activities of sense organs, is easy to perform by one in association with Prakrti. Thus, Karma Yoga, even if it is defective in some respects, is better than the Dharma of another, i.e., than Jnana-yoga, even for a person capable of controlling his senses, which is an attainment liable to negligence, because it consists of control over all sense-organs; for, though this may be well performed occasionaly, one is always liable to deflection from it. He explains the same: As Karma consists of the activities of the sense-organs, it is ordained by Nature for one who is conjoined with Prakrti, i.e., the body. So by performing Karma Yoga one does not incur any stain. But Jnana Yoga is liable to negligence, because it reires the control of the senses from the very beginning for its performance. One intent on it is likely to incur stain from negligence. \[Thus we are reminded about what was mentioned in the third chapter - that Karma Yoga alone is greater.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Doing work that by nature is appointed, one incurs not sin.'
+</details>
 </details>
 
 </div>
@@ -138,6 +143,7 @@ cannot remain even for a moment without doing work (cf. 3.5). Hence-
 प्रत्यवायहेतुत्वाभावात्। तथाचोक्तमधस्तात्।
 </details>
 
+
 <details><summary>रामरायः - ४७</summary>
 
 श्रेयानिति। विगुणोऽपि स्वधर्मः स्वनुष्ठितात् परधर्माच्छ्रेयान्। स्वभावनियतं कर्म कुर्वन् पुरुषः किल्बिषं नाप्नोति। सगुणस्यापि परधर्मस्यानुष्ठानापेक्षया विगुणस्यापि स्वधर्मस्यानुष्ठानं श्रेयः। यतः स्वधर्मानुष्ठानात् पुरुषस्य न किल्बिषप्राप्तिः, परधर्मानुष्ठानात्तु किल्बिषप्राप्तिर्भवतीत्यर्थः। न च – परधर्मानुष्ठानात् किल्बिषप्राप्तिरित्यर्थः कथं सिध्यतीति – वाच्यम् ; स्वभावनियतं कर्म कुर्वन् किल्बिषं नाप्नोतीत्यनेन तत्सिद्धेः। ‘परधर्मो भयावहः’ इति पूर्वमुक्तत्वाच्च। नियतं व्यवस्थापितम्। ननु स्वभावजस्यापि कर्मणः कथं किल्बिषाहेतुत्वं दुष्टस्येत्यत आह—यथेति। विषजातस्य विषादुद्भूतस्य। दोषो मृतिमूर्छातापादिः। यथा मनुष्यादेर्विषं दोष- करम् , तथा विषजातक्रिमेर्न दोषकरमित्यर्थः। 
@@ -145,6 +151,23 @@ cannot remain even for a moment without doing work (cf. 3.5). Hence-
 अनेन श्लोकेन ‘न च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे’ ‘पापमेवाश्रयेदस्मान् हत्वैतानाततायिनः’ इति प्राणिहिंसालक्षणे स्वधर्मेऽपि युद्धे या आसीदर्जुनस्य पापमिति, अश्रेयः इति च बुद्धिः, ‘श्रेयो भोक्तुं भैक्ष्यमपीह लोके’ इति ब्राह्मणधर्मे भिक्षाटने याऽप्या- सीच्छ्रेयः इति बुद्धिः, तदुभयं निवारितम्। हिंसात्मकमपि क्षत्रियस्य तव स्वभावनियतं युद्धाख्यं कर्म न किल्बिषावहम् , प्रत्युत श्रेयस्करमेव। यथा विषमपि विषजातक्रिमेर्न दोषावहम् , प्रत्युतान्नत्वाच्छरीरादिवृद्धिकरम् , तद्वत्। अहिंसात्मकमपि ब्राह्मणस्वभाव- नियतं भिक्षाटनादिकं कर्म तव परधर्मत्वात् किल्बिषावहमश्रेयस्करं च; यथा अमृतमपि विषक्रिमेर्दोषकरम् , तद्वदिति भावः॥४७॥
 
 [[९०१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Better is one's own duty (though) destitute of merits, than the duty of another well performed. Doing the duty ordained according to nature, one incurs no sin.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+श्रेयानिति । परधर्मात्परो जात्या वर्णेन वाऽऽश्रमेण वा स्वस्माद्भिन्नः स्वविलक्षणस्तस्य धर्मादाचारात्स्वनुष्ठितादङ्कलोपराहित्येन सम्यगाचरितात् विगुणोऽपि स्वलक्षणपौष्कल्यहीनोऽपि दोषवानपि ब्राह्मणस्य क्षत्रियस्य वान्यस्य वा स्वधर्म एव श्रेयान् श्रेष्ठो निःश्रेयसस्य साधनं भवति नतु सम्यगनुष्ठितोऽपि परधर्मस्तस्याविहितत्वादित्यर्थः । तदेव विस्पष्टयति—स्वभावेति । ब्राह्मणस्याधिकारः । प्रवचनयाजनप्रतिग्रहाः । न दोषो हिंसायामाहवेन्येत्रेत्येवं स्वाभावनियतं स्वभावस्तत्तजातिस्तमुद्दिश्य नियतं शास्त्रेण विहितं कर्म प्रतिग्रहं तदुपार्जितद्रव्येण यागाद्यनुष्ठानं च ब्राह्मणः युद्धादिलक्षणं कर्म तदुपार्जितद्रव्येण यागाद्यनुष्ठानं च क्षत्रियः कुर्वन्किल्बिषं चित्तशुद्धिप्रतिबन्धकं नाप्नोति । स्वजातेः स्ववर्णस्य स्वाश्रमस्य विहितधर्मानुष्ठानेन पुरुषः पापी न भवतीत्यर्थः ।  
+ब्राह्मणस्य क्षत्रियस्य वा स्वधर्मस्याग्निष्टोमादेर्युद्धस्य च बहिर्दोषवत्प्रतीयमानत्वेऽपि विध्युक्तत्वेन निर्दुष्टत्वात्तदनुष्ठानं मुक्तय एव भवति न तु बन्धायेति बोधयित्वा पुनरपि यागो वा संग्रामो हिंसाप्रधानत्वेन दोषवानेव भवतीति कथं कर्तुं शक्यत इत्याशङ्का सर्वथापि न कर्तव्येत्युक्तमेवार्थं दृढयितुमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+श्रेयानिति । सम्यगनुष्ठितात् परधर्मात् विगुणो ऽपि स्वधर्मः श्रेयान् । यतः पुमान् पूर्वोक्तस्वभावनियतं कर्म कुर्वन् किल्बिषं नाप्नोति । अतः स्वधर्म एव श्रेयान् । यथा विषजक्रिमेः विषं न दोषावहं स्वजीवनहेतुत्वात् न मधु गुणावहं स्वप्राणवियोगहेतुत्वात् तद्वदिति भावः ।  
+सांख्याभासदृष्टिमाश्रित्य यदि स्वधर्मे हिंसाऽऽदिदोषं मत्वा परधर्मे तदभावं मन्यसे तदा स दोषः परधर्मे ऽपि तुल्य इत्याह—
 </details>
 </details>
 
@@ -161,6 +184,11 @@ cannot remain even for a moment without doing work (cf. 3.5). Hence-
 <details><summary>जयतीर्थः</summary>
 
 ॥18.47॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Better is one's own duty, though defective (in performance) than another's duty, though well practised; for, doing the duty fixed by nature he does not incur sin.
 </details>
 </details>
 
@@ -259,6 +287,16 @@ the doer of duty, dependent on (or prescribed according to) one's own nature, do
 18.47 श्रेयान् better; स्वधर्मः ones own duty; विगुणः (though) destitute of merits; परधर्मात् that the duty of another; स्वनुष्ठितात् (than) well performed; स्वभावनियतम् ordained by his own nature; कर्म action; कुर्वन्
 doing; न not; आप्नोति (he) incurs; किल्बिषम् sin.Commentary Just as a poisonous substance does not harm the worm born in that substance; so he who does his Svadharma (the duty ordained according to his own nature)
 does not incur any sin.What is poison to the whole world is sweet to a worm and yet sugarcane juice that is sweet causes its death. So a mans appointed duty which frees him from bondage must; therefore; be practised however difficult it may seem to be. If you try to do the duty of another it will bring,danger. He who has no knowledge of the Self cannot remain even for a moment without doing action. (Cf.III.35)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Better is one's own duty, though defective, than the duty of another well performed. Doing the duty ordained by one's own nature, one incurs no sin.
+</details>
+
+<details><summary>Telang</summary>
+
+One's duty, though defective, is better than another's duty well performed. Performing the duty prescribed by nature, one does not incur sin.
 </details>
 </details>
 

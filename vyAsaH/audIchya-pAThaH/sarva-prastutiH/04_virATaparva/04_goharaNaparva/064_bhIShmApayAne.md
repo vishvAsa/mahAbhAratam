@@ -94,6 +94,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 4–9)</summary>
+
+"Vaisampayana said, 'After Bhishma had fled, leaving the van of battle, the illustrious son of Dhritarashtra hoisting high flag approached Arjuna, bow in hand and setting up a loud roar.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रध्माय शङ्खं गाङ्गेयो धार्तराष्ट्रान् प्रहर्षयन्।  
@@ -232,6 +237,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 10–11)</summary>
+
+And with a spear-headed shaft shot from his bow stretched to the ear, he pierced on the forehead of that terrible bowman of fierce prowess, Dhanajaya, ranging amidst the foes. And pierced with that keen shaft of golden point on the forehead, that hero of famous deeds looked resplendent, O king, like unto a beautiful hill with a single peak.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमृष्यमाणस्तद् भीष्मो जानन्नपि स पाण्डवम्।  
@@ -271,6 +281,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 12–13)</summary>
+
+And cut by that arrow, the warm life-blood gushed out profusely from the wound.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +336,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–18)</summary>
+
+And the blood trickling down his body shone beautifully like a wreath of golden flowers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +431,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And struck by Duryodhana with the shaft, the swift-handed Arjuna of unfailing strength, swelling with rage, pierced the king in return, taking up arrows that were endued with the energy of snakes of virulent poison.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते कुरवः सर्वे साधु साध्विति चाब्रुवन्।  
@@ -433,6 +458,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Duryodhana of formidable energy attacked Partha, and Partha also, that foremost of heroes, attacked Duryodhana. And it was that those foremost of men, both born in the race of Ajamida, struck each other alike in the combat. And then (seated) on an infuriate elephant huge as a mountain and supported by four cars, Vikarna rushed against Jishnu, the son of Kunti. And beholding that huge elephant, advancing with speed, Dhananjaya struck him on the head between the temples with an iron arrow of great impetus shot from the bow-string stretched to the ear. And like the thunderbolt hurled by Indra splitting a mountain, that arrow furnished with vulturine wings, shot by Partha, penetrated, up to the very feathers, into the body of that elephant huge as hill.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलवांस्तरुणो दक्षः क्षिप्रकारी धनंजयः।  
@@ -454,6 +484,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 22–26)</summary>
+
+And sorely afflicted by the shaft, that lord of the elephant species began to tremble, and deprived of strength fell down on the ground in intense anguish, like the peak of mountain riven by thunder.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +603,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And that best of elephants falling down on the earth, Vikarna suddenly alighting in great terror, ran back full eight hundred paces and ascended on the car of Vivingsati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ जिष्णुरुपावृत्य क्षुरधारेण कार्मुकम्।  
@@ -593,6 +633,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 28–30)</summary>
+
+And having slain with that thunder-like arrow that elephant huge as a mighty hill and looking like a mass of clouds, the son of Pritha smote Duryodhana in the breast with another arrow of the same kind. And both the elephant and the king having thus been wounded, and Vikarna having broken and fled along with the supporters of the king's car, the other warriors, smitten with the arrows shot from the Gandiva, fled from the field in panic. And beholding the elephant slain by Partha, and all the other warriors running away, Duryodhana, the foremost of the Kurus, turning away his car precipitately fled in that direction where Partha was not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +705,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 31–35)</summary>
+
+And when Duryodhana was fast running away in alarm, pierced by that arrow and vomitting forth blood, Kiritin, still eager for battle and capable of enduring every enemy, thus censured him from wrath, 'Sacrificing thy great fame and glory, why dost thou fly away, turning the back?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -767,6 +817,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why are not those trumpet? sounded now, as they were when thou hadst set out from thy kingdom?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् दिव्यमस्त्रं हि विगाढं चित्रमस्यतः।  
@@ -786,6 +841,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 37–38)</summary>
+
+Lo, I am an obedient servant of Yudhishthira, myself being the third son of Pritha, standing here for battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -831,6 +891,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 39–46)</summary>
+
+Turn back, show me thy face, O son of Dhritarashtra, and bear in thy mind the behaviour of kings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1004,6 +1069,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 47–48)</summary>
+
+The name Duryodhana bestowed on thee before is hereby rendered meaningless. When thou runnest away, leaving the battle, where is thy persistence in battle? Neither do I behold thy body-guards. O Duryodhana, before nor behind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनं दशभिर्बाणैः प्रत्यविध्यत् स्तनान्तरे।  
@@ -1048,6 +1118,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of men, fly thou away and save thy life which is dear from the hands of Pandu's son.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

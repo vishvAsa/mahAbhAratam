@@ -35,6 +35,11 @@ title_full = "007 दुर्योधन, दुःशासन, शकुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Hearing that Vidura had returned, and that the king had consoled him, the evil-minded son of Dhritarashtra began to burn in grief. His understanding clouded by ignorance, he summoned the son of Suvala, and Karna and Dussasana, and addressed them saying, 'The learned Vidura, the minister of the wise Dhritarashtra, hath returned!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा च विदुरं प्राप्तं राज्ञा च परिसान्त्वितम्।  
@@ -60,6 +65,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The friend of the sons of Pandu, he is ever engaged in doing what is beneficial to them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सौबलेयमानाय्य कर्णदुःशासनौ तथा।  
@@ -84,6 +94,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So long as this Vidura doth not succeed in inducing the king to bring them back, do ye all think of what may benefit me! If ever I behold the sons of Pritha return to the city, I shall again be emaciated by renouncing food and drink, even though there be no obstacle in my path! And I shall either take poison or hang myself, either enter the pyre or kill myself with my own weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +157,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But I shall never be able to behold the sons of Pandu in prosperity!
+
+"Sakuni said, 'O king, O lord of the earth, what folly hath taken possession of thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पश्याम्यहं पार्थान् प्राप्तानिह कथंचन।  
@@ -166,6 +188,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Pandavas have gone to the forest, having given a particular pledge, so that what thou apprehendest can never take place!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +244,11 @@ _शकुनि बोला—_ राजन्! तुम भी क्या
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O bull of the Bharata race, the Pandavas ever abide by the truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यवाक्यस्थिताः सर्वे पाण्डवा भरतर्षभ।  
@@ -243,6 +275,11 @@ _शकुनि बोला—_ राजन्! तुम भी क्या
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They will never, therefore, accept the words of thy father!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा ते ग्रहीष्यन्ति पुनरेष्यन्ति वा पुरम्।  
@@ -267,6 +304,11 @@ _शकुनि बोला—_ राजन्! तुम भी क्या
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If however, accepting the commands of the king, they come back to the capital, violating their vow, even this would be our conduct, viz., assuming, an aspect of neutrality, and in apparent obedience to the will of the monarch, we will closely watch the Pandavas, keeping our counsels!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +365,13 @@ _दुःशासनने कहा—_ महाबुद्धिमान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dussasana said, 'O uncle of great intelligence, it is even as thou sayest! The words of wisdom thou utterest always recommend themselves to me!'"Karna said, 'O Duryodhana, all of us seek to accomplish thy will and, O king, I see that unanimity at present prevaileth among us! The sons of Pandu, with passions under complete control, will never return without passing away the promised period. If, however, they do return from failing sense, do thou defeat them again at dice.'
+
+"Vaisampayana said, 'Thus addressed by Karna, king Duryodhana with cheerless heart, averted his face from his counsellors. Marking all this, Karna expanding his beautiful eyes, and vehemently gesticulating in anger, haughtily addressed Duryodhana and Dussasana and Suvala's son saying, 'Ye princes, know ye my opinion!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काममीक्षामहे सर्वे दुर्योधन तवेप्सितम्।  
@@ -367,6 +416,11 @@ _कर्ण बोला—_ दुर्योधन! हम सब लोग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+We are all servants of the king (Duryodhana) waiting upon him with joined palms!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +478,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We should, therefore, do what is agreeable to him!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियं सर्वे करिष्यामो राज्ञः किङ्करपाणयः।  
@@ -473,6 +532,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But we are not always able to seek his welfare with promptness and activity (owing to our dependence on Dhritarashtra)! But let us now, encased in mail and armed with our weapons, mount our cars and go in a body to slay the Pandavas now living in the forest! After the Pandavas have been quieted and after they have gone on the unknown journey, both ourselves and the sons of Dhritarashtra will find peace!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +623,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As long as they are in distress, as long as they are in sorrow, as long as they are destitute of help, so long are we a match for them! This is my mind!'
+
+'Hearing those words of the charioteer's son, they repeatedly applauded him, and at last exclaimed, 'Very well!' And saying this each of them mounted his car, and sanguine of success, they rushed in a body to slay the sons of Pandu. And knowing by his spiritual vision that they had gone out, the master Krishna-Dwaipayana of pure soul came upon them, and commanded them to desist.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् प्रस्थितान् परिज्ञाय कृष्णद्वैपायनः प्रभुः।  
@@ -578,6 +649,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And sending them away, the holy one, worshipped by all the worlds, quickly appeared before the king whose intelligence served the purposes of eye-sight, and who was then seated (at his ease). And the holy one addressed the monarch thus.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -29,6 +29,11 @@ title_full = "056 राजा सुहोत्रकी दानशीलत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'King Suhotra also, O Srinjaya, we hear, fell a prey to death. He was the foremost of heroes, and invincible in battle. The very gods used to come for seeing him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहोत्रं नाम राजानं मृतं सृञ्जय शुश्रुम।  
@@ -54,6 +59,11 @@ _नारदजी कहते हैं—_ ‘सृंजय! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Acquiring his kingdom virtuously, he sought the advice of his Ritwijas and domestic priests and Brahmanas for his own good, and enquiring of them, used to obey their behests.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः प्राप्य राज्यं धर्मेण ऋत्विग्ब्रह्मपुरोहितान्।  
@@ -73,6 +83,11 @@ _नारदजी कहते हैं—_ ‘सृंजय! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Well-acquainted with the duty of protecting his subjects, possessed of virtue and liberality, performing sacrifices and subjugating foes, king Suhotra wished for the increase of his wealth. He adored the gods by following the ordinances of the scriptures, and defeated his foes by means of his arrows. He gratified all creatures by means of his own excellent accomplishments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _नारदजी कहते हैं—_ ‘सृंजय! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He ruled the earth, freeing her from Mlecchas and the forest-thieves. The deity of the clouds showered gold unto him from year's end to year's end. In those olden days, therefore, the rivers (in his kingdom) ran (liquid) gold, and were open to everybody for use.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +171,11 @@ _नारदजी कहते हैं—_ ‘सृंजय! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The deity of the clouds showered on his kingdom large number of alligators and crabs and fishes of diverse species and various objects of desire, countless in number, that were all made of gold. The artificial lakes in that king's dominions each measured full two miles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामान् वर्षति पर्जन्यो रूप्याणि विविधानि च।  
@@ -177,6 +202,11 @@ _नारदजी कहते हैं—_ ‘सृंजय! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding thousands of dwarfs and humpbacks and alligators and Makaras, and tortoises all made of gold, king Suhotra wondered much.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रं वामनान् कुब्जान् नक्रान् मकरकच्छपान्।  
@@ -196,6 +226,11 @@ _नारदजी कहते हैं—_ ‘सृंजय! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That unlimited wealth of gold, the royal sage Suhotra performing a sacrifice at Kurujangala, gave away unto the Brahmanas, before the completion of the sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +258,11 @@ _नारदजी कहते हैं—_ ‘सृंजय! राजा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having performed a thousand Horse-sacrifices, a hundred Rajasuyas, many sacred Kshatriya-sacrifices in all of which he made abundant presents to the Brahmanas and having performed daily rites, almost countless in number, undergone from specified desires, the king ultimately obtained a very desirable end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽश्वमेधसहस्रेण राजसूयशतेन च ।  
@@ -244,6 +284,17 @@ _नारदजी कहते हैं—_ ‘सृंजय! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When, O Srinjaya, such a king died, who was superior to thee as regards the four cardinal virtues and who, superior to thee, was therefore, much superior to thy son, thou shouldst not grieve saying, 'Oh Swaitya, Oh, Swaitya,' for thy son performed no sacrifice and made no sacrificial present.'" [^g7_7_56_1_n1] [^g7_7_56_1_n2] [^g7_7_56_1_n3]
+
+[^g7_7_56_1_n1]: The word in the original Atavika, literally meaning one dwelling in the woods. It is very generally used in the sense of thieves or robbers, thus showing that these depredators from the earliest times, had the woods and the forests for their home.
+
+[^g7_7_56_1_n2]: Vahinyas rivers. Swairinyas, open to every body. The Bengal reading is abhavan; the Bombay reading Vyatahan. If the former reading be, adopted, it would mean the rivers were of liquid gold.
+
+[^g7_7_56_1_n3]: i.e., sacrifices ordained for Kshatriyas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

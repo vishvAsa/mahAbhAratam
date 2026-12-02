@@ -111,6 +111,11 @@ _अर्जुनने कहा—_ राजन्! मुझे धनु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Digvijaya Parva)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विजयाय प्रयास्यामि दिशं धनदपालिताम्।  
@@ -131,6 +136,11 @@ _अर्जुनने कहा—_ राजन्! मुझे धनु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said,--Arjuna, having obtained that best of bows and that couple of inexhaustible quivers and that car and flag-staff, as also that assembly-house, addressing Yudhisthira said,--Bow, weapons, great energy, allies, territory, fame, army-those, O king, difficult of acquisition however desirable, have all been obtained by me. I think, therefore, that what should now be done is for the swelling up of our treasury. I desire, O best of monarchs, to make the kings (of the earth) pay tributes to us.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +168,11 @@ _अर्जुनने कहा—_ राजन्! मुझे धनु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I desire to set out, in an auspicious moment of a holy day of the moon under a favourable constellation for the conquest of the direction that is presided over by the Lord of treasures (viz. the North)."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साधु साध्विति कौन्तेय दिष्ट्या ते बुद्धिरीदृशी।  
@@ -178,6 +193,11 @@ _व्यासजी बोले—_ कुन्तीनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana continued,--"King Yudhisthira the just, hearing these words of Dhananjaya, replied unto him in a grave and collected tone, saying,--O bull of the Bharata race, set thou out, having made holy Brahmanas utter benedictions on thee, to plunge thy enemies in sorrow and to fill thy friend with joy. Victory, O son of Pritha, will surely be thine, and thou wilt surely obtain thy desires fulfilled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +220,11 @@ _व्यासजी बोले—_ कुन्तीनन्दन! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus addressed, Arjuna, surrounded by a large host, set out in that celestial car of wonderful achievements he had obtained from Agni.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +342,11 @@ _पाण्डव बोले—_ मुनिश्रेष्ठ! आप �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhimasena also, and those bull among men, the twins, dismissed with affection by Yudhishthira the just set out, each at the head of a large army.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयवचः श्रुत्वा धर्मराजो युधिष्ठिरः।  
@@ -336,6 +366,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arjuna, the son of the chastiser of Paka then brought under subjugation that direction (the North) which was presided over by the Lord of treasures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +447,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhimasena overcome by force the East and Sahadeva the South, and Nakula, O king, acquainted with all the weapons, conquered the West.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिशं धनपतेरिष्टामजयत् पाकशासनिः ॥ ९ ॥  
@@ -440,6 +480,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus while his brothers were so employed, the exalted king Yudishthira the just stayed within Khandavaprastha in the enjoyment of great affluence in the midst of friends and relatives."
+
+"Bhagadatta, hearing this, said,--'O thou who hast Kunto for thy mother, as thou art to me, so is Yudhishthira also. I shall do all this. Tell me, what else I may do for thee."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

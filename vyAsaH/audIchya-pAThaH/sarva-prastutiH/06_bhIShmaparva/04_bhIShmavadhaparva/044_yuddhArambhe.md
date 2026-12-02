@@ -29,6 +29,11 @@ title_full = "044 कौरव-पाण्डवोंके प्रथम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said, 'When the divisions of both my side and the foe were thus arrayed, who struck first, the Kurus or the Pandavas?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं व्यूढेष्वनीकेषु मामकेष्वितरेषु च।  
@@ -58,6 +63,11 @@ _धृतराष्ट्रने पूछा—_ संजय! इस प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "Hearing those words of his (elder) brother, thy son Dussasana advanced with his troops, with Bhishma at their head, and the Pandavas also advanced with cheerful hearts, desiring battle with Bhishma, having Bhimasena at their head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +117,11 @@ _संजयने कहा—_ राजन्! भाइयोंसहि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then leonine, shouts, and clamorous uproars and the noise of Krakachas, the blare of cow-horns, and the sound of drums and cymbals and tabors, arose in both armies. And the warriors of the foe rushed against us, and we also (rushed) against them with loud shouts. And the uproar (caused by this rush) was deafening.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्ष्वेडाः किलकिलाशब्दाः क्रकचा गोविषाणिकाः।  
@@ -137,6 +152,11 @@ _संजयने कहा—_ राजन्! भाइयोंसहि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The vast hosts of the Pandavas and the Dhartarashtras, in that awfully murderous encounter shook in consequence of that uproar of conches and cymbals, like forests shaken by the wind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +221,11 @@ _संजयने कहा—_ राजन्! भाइयोंसहि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the din made by those hosts teeming with kings, elephants, and steeds, rushing against one another in that evil hour, was as loud as that of oceans agitated by the tempest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् समुत्थिते शब्दे तुमुले लोमहर्षणे।  
@@ -225,6 +250,11 @@ _संजयने कहा—_ राजन्! भाइयोंसहि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when that din, loud and causing the hair to stand on end, arose, the mighty-armed Bhimasena began to roar like a bull. And those roars of Bhimasena rose above the clamour of conches and drums, the grunts of elephants, and the leonine shouts of the combatants. Indeed, the shouts of Bhimasena transcended the noise made by the thousands of chargers neighing in (both) the armies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +313,13 @@ _संजयने कहा—_ राजन्! भाइयोंसहि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing those shouts of Bhimasena who was roaring like the clouds, shouts that resembled the report of Sakra's thunder, thy warriors were filled with fear.
+
+And at those roars of the hero, the steeds and elephants all ejected urine and excreta like other animals at the roar of the lion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं श्रुत्वा निनदं तस्य सैन्यास्तव वितत्रसुः।  
@@ -327,6 +364,11 @@ _संजयने कहा—_ राजन्! भाइयोंसहि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And roaring like a deep mass of clouds, and assuming an awful form, that hero frightened thy sons and fell upon them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +431,11 @@ _संजयने कहा—_ राजन्! भाइयोंसहि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon the brothers, viz., thy sons Duryodhana, and Durmukha and Dussaha, and that mighty car-warrior Dussasana, and Durmarshana, O king, and Vivingsati, and Chitrasena, and the great car-warrior Vikarna and also Purumitra, and Jaya, and Bhoja, and the valorous son of Somadatta, shaking their splendid bows like masses of clouds exhibiting the lightning's flashes, and taking out (of their quivers) long arrows resembling snakes that have just cast off their sloughs, surrounded that mighty bowman rushing (towards them) covering him with flights of arrows like the clouds shrouding the sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनश्च पुत्रस्ते दुर्मुखो दुःशलः शलः।  
@@ -431,6 +478,11 @@ _संजयने कहा—_ राजन्! भाइयोंसहि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the (five) sons of Draupadi, and the mighty car-warrior Saubhadra, and Nakula, and Sahadeva, and Dhrishtadyumna of Prishata's race, rushed against (those) Dhartarashtras, tearing them with whetted shafts like summits of mountains with the impetuous bolts of heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ ते द्रौपदीपुत्राः सौभद्रश्च महारथः।  
@@ -452,6 +504,11 @@ _संजयने कहा—_ राजन्! भाइयोंसहि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in that first encounter characterised by the awful twang of bow-strings and their flapping against the leathern fences (of the warriors) no combatant, either on thy side or that of the foe, turned back.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +535,11 @@ _संजयने कहा—_ राजन्! भाइयोंसहि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O bull of Bharata's race, I beheld the lightness of hand of the disciples of Drona (in particular), who, shooting innumerable arrows, O king, always succeeded in hitting the mark. And the twang of sounding bowstrings ceased not for a moment, and the blazing arrows shot through (the air) like meteors (falling) from the firmament. And all the other kings, O Bharata, stood like (silent) spectators witnessing that interesting and awful encounter of kinsmen. And then those mighty car-warriors, with wrath excited and remembering the injuries sustained at one another's hands, strove in battle, O king, challenging one another. And the two armies of the Kurus and the Pandavas, teeming with elephants, steeds and cars, looked exceedingly beautiful on the field of battle like painted figures on a canvas. And then the (other) kings all took up their bows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लाघवं द्रोणशिष्याणामपश्यं भरतर्षभ ।  
@@ -502,6 +564,13 @@ _संजयने कहा—_ राजन्! भाइयोंसहि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Sun himself was shrouded by the dust raised by the combatants. And they fell upon one another, at the heads of their (respective) troops, at the command of thy son. And the loud uproar made by the elephants and the chargers of those kings rushing to the combat, mingled with the leonine shouts of the combatants and the din made by the blare of conches and the sounds of drums. And the uproar of that ocean having arrows for its crocodiles, bows for its snakes, swords for its tortoises, and the forward leaps of the warriors for its tempest, resembled the din made by the (actual) ocean when agitated.
+
+And kings in thousands, commanded by Yudhishthira, with their (respective) troops fell upon the ranks of thy son. And the encounter between the combatants of the two hosts was fierce in the extreme. And no difference could be perceived between the combatants of our side or that of the foe, while battling, or retreating in broken array or rallying again to the fight.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +647,11 @@ _संजयने कहा—_ राजन्! भाइयोंसहि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In that terrific and awful battle, thy father (Bhishma) shone, transcending that countless host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

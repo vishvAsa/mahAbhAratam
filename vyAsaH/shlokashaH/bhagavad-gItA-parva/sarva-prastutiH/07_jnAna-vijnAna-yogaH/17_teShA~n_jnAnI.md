@@ -42,6 +42,11 @@ title = "17 तेषाञ् ज्ञानी"
 
 7.17 Of these four, 'the man of knowledge' is the foremost. Why; Because of being ever with Me in Yoga and devoted to the One only. To the man of knowledge the attainment of Myself being the only end in view, he is ever with Me. As for the others, they contemplate on Me only until the fulfilment of their desires. But to the man of knowledge, there is single-minded devotion to Me only. Unlike him, the others, want only the objects of their desire and they are devoted to Me only as a means for gaining them. Hence he, the man of knowledge, alone is the foremost. Further I am very dear to the man of knowledge. Here the term 'artha' in relation to the expression 'athyartham' denotes 'what cannot be expressed adeately.' That is, even I, the omniscient and omnipotent, is unable to express how much I am dear to the Jnanin, since there is no such limit as 'this much' for this love. Such is the meaning. As in the case of Prahlada, the foremost among men of knowledge, it is said: 'But he with his thoughts firmly fixed on Krsna while being bitten by the great serpents, felt no pain from the wounds, being immersed in rapturous recollections of Him' (V. P., 1.17.39). I reciprocate this love infinitely.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of these, the jñānī is distinguished, as the ever-united and single-loving. Very dear indeed am I to the jñānī; he also is dear to Me.'
+</details>
 </details>
 
 </div>
@@ -151,6 +156,7 @@ not dear to Vasudeva;' 'This is not so!' 'What then;'
 भवतीति श्रुतिलोकयोः प्रसिद्धमेवेत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १७</summary>
 
 तेषामिति। ननु किमार्तादयश्चत्वारः समाः, उत तेषां मध्ये कश्चिद् विशिष्यते इत्यत आह`—`तेषामिति। तेषां मध्य इत्यर्थः। नित्ययुक्तः सदाऽप्यात्मनि चित्तसमाधानवान् भवति; कुतः? तत्त्ववित्त्वादात्मयाथात्म्यवित्त्वादात्मत्वादेवेत्यर्थः। भज्यते सेव्यत इति भक्तिः; ‘भक्ति’रिति पाणिनिसूत्रात्। एक आत्मेत्यर्थः, भक्तिर्यस्य स एकभक्तिः। एकस्मिन्नात्मनि भक्तिः स्नेहविशेषो यस्य एकभक्तिरिति वा; आत्मैकभजनतत्पर इत्यर्थः। एवं ज्ञानी नित्ययुक्तत्वादेकभक्तित्वाच्च तेषां मध्ये विशिष्यते। अत इति। यस्मादहं ज्ञानिन आत्मा, तस्मादित्यर्थः। मम ज्ञानिन आत्मत्वादिति यावत्। अत्यर्थं भृशं आत्मा प्रियो भवतीति लोके प्रसिद्धम्। शास्त्रे च ‘आत्मनस्तु कामाय सर्वं प्रियं भवती’ति परमप्रेमास्पदत्वात् प्रियतमत्वमात्मनः प्रसिद्धम्। तस्माच्छब्दार्थं स्वयमेवाह`—`ज्ञानिन आत्मत्वादिति। ज्ञानिनो वासुदेवः प्रियो भवति आत्मत्वाद् वासुदेवस्येत्यन्वयः। स च ज्ञानी मम प्रिय इत्यत्र हेतुमाह`—`आत्मैवेत्यत इति। आत्मैवेति हेतोरित्यर्थः। आत्मत्वादिति यावत्। यथा ज्ञानिन आत्मत्वाद् वासुदेवः प्रियः, तथा वासुदेवस्यात्मत्वाज्ज्ञानी प्रियः, ज्ञानिवासुदेवयोरेकात्मरूपत्वादिति भावः। 
@@ -175,6 +181,23 @@ not dear to Vasudeva;' 'This is not so!' 'What then;'
 
 [[३८५]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of them the wise man, ever steadfast and devoted to the One, excels; for, excessively dear am I to the wise, and he is dear to Me.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तेषां ज्ञानीति । नित्ययुक्तः नित्यं क्रियान्तरानवकाशं यथा तथा युक्तः । सर्वदा ब्रह्मण्येव समाहितचित्त इत्यर्थः । यद्वा नित्ये मायातत्कार्यसंबन्धशून्यत्वादविक्रियेऽक्षरे परमात्मन्येव युक्तो नत्वनित्यपरः सर्वत्र ब्रह्मैव पश्यति नत्वन्यदित्यर्थः । द्रष्टा दृश्यमिति भेदे इदमाह-एकभक्तिरिति । स्वविषयीभूतवस्त्वाकारं भजतीति भक्तिरन्तःकरणवृत्तिः एका अहमिदमिति द्वैविध्यनिर्मुक्ता स्वस्य च ब्रह्मणश्चोभयोरेकत्वावगाहिन्यखण्डाकारा भक्तिर्वृत्तिर्यस्य स एकभक्तिः । जगद्ब्रह्मणोरात्मब्रह्मणोश्चाभेददर्शननिष्ठ इत्यर्थः । तत एव ज्ञानिनो निर्विशेषः परमात्माहमेवात्मत्वादानन्दरूपत्वाच्चात्यर्थं प्रियः प्रेष्ठो नत्वन्यः । ऽतदेतत्प्रेयः पुत्रात्प्रेयो वित्तात्प्रेयोऽन्यस्मात्सर्वस्मादन्तरतरं यदयमात्माऽ इत्यादिश्रुतिप्रसिद्धिप्रकाशनार्थो हिशब्दः । तथा मम च जगदीश्वरस्यापि स ज्ञान्येव प्रियः प्रेष्ठ उक्तलक्षणत्वात् । यत एवं ततस्तेषामिति पञ्चम्यर्थे षष्ठी । तेभ्यः सविशेषपरेभ्य आर्त्तादिभ्यो ज्ञानी नित्ययुक्तादिविशेषणैर्विशिष्यते । श्रेष्ठो भवतीत्यर्थः ।  
+ननु ज्ञानिन एव तेभ्यः श्रेष्ठत्वे त्वितरेषां त्रयाणां निकृष्टत्वमेव प्राप्तं त्वद्भक्तानामिदं कथं युक्तमित्याकाङ्क्षायां तेऽपि च श्रेष्ठा एव भवन्तीत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तेषामिति । तेषाम् आर्तादिचतुर्णां मध्ये तत्त्वतो मां जानातीति ज्ञानी विशिष्यते, सदा प्रत्यगभेदेन मन्निष्ठत्वात् । चतुर्णां भक्तत्वसाम्ये ऽपि ज्ञानिनः कथं वैशिष्ट्यमिति तत्राह—नित्ययुक्त इति । नित्यस्वरूपे मयि वासुदेवो ऽहमहमेव वासुदेव इति युक्तः, यद्वा नित्यं मय्येव युक्तः सर्वत्रात्मीयाभिमानाभावेन चित्तविक्षेपाभावात् । अस्त्वेवं ज्ञानिनो नित्ययुक्तत्वम्, आर्तादीनां त्वद्भक्तेः समत्वेन ज्ञानिनि को विशेष इति तत्राह— एकभक्तिरिति । अविद्याद्वयविजृम्भितनिःसारसंसारमण्डले तदन्तर्यामित्वेन तद्भावाभावप्रकाशकत्वेन तत्सत्तास्फूर्त्यानन्ददत्वेन तदध्यारोपापवाददोषास्पृष्टत्वेन च सारभूतात्स्वस्मादत्यन्ताभिन्नः परमात्मा यो ऽवशिष्यते स एवाहमहमेव स इति भक्तिर्भजनं परमप्रेमलक्षणं यस्य सो ऽयमेकभक्तिः ज्ञान्येव विशिष्यते । आर्त्तादीनां त्रयाणामेवमेकभक्त्यभावात् पुनस्तस्यैवाधिक्ये हेतुं दर्शयति- प्रियो हीति । मदेकभक्तेः ज्ञानिनो ऽत्यर्थं तत्कृतसेवामनपेक्ष्य वासुदेवो ऽहं प्रियः तदात्मभूतत्वात् । ज्ञानिनः आत्मभूतत्वेन प्रियत्वे ऽपि तस्य त्वत्प्रीतिविषयत्वं कुत इति तत्राह--स चेति । स च ज्ञानी वासुदेवस्य मम प्रियः । मद्भावारूढत्वेन मत्स्वरूपत्वात् । हि यस्मादेवं तस्मात् ज्ञानी सर्वोत्तम इत्यर्थः ।  
+अस्त्वेवं ज्ञानिनः तव च मिथः प्रेमास्पदत्वम् ; तदितरे त्रयस्त्वद्भक्ता अपि किं त्वामप्राप्य संसरन्तीति तत्राह-
+</details>
 </details>
 
 </div>
@@ -196,6 +219,11 @@ not dear to Vasudeva;' 'This is not so!' 'What then;'
 बहुव्रीहिर्न सिद्ध्यतीति चेत् न आगमसिद्धत्वाच्चेत्याह **तच्चे**ति।
 यस्येत्युपस्कर्तव्यम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of these, the wise man is ever united unto Me and devoted to one only and he is the feremost; for I am the most beloved of the wise man and he is beloved of Me.
+</details>
 </details>
 
 </div>
@@ -205,12 +233,29 @@ not dear to Vasudeva;' 'This is not so!' 'What then;'
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥7.16 7.19॥ चतुर्विधा इत्यादि सुदुर्लभ इत्यन्तम्। ये तु मां भजन्ते ते सुकृतिनः। ते च चत्वारः। सर्वे चैते उदाराः। यतः अन्ये कृपणबुद्धयः आर्त्तिनिवारणम् अर्थादि च तुल्यपाणिपादोदरशरीरसत्त्वेभ्योऽधिकतरं वा आत्मन्यूनेभ्यो मार्गयन्ते। ज्ञान्यपेक्षया तु ते न्यूनसत्त्वाः यतः तेषां तावत्यपि भेदोऽस्ति भगवतः इदमहमभिलष्यामि इति भेदस्य स्फुटप्रतिभासात्। ज्ञानी तु मामेवाभेदतया अवलम्बते इति +++(S omits इति)+++ ततोऽहमभिन्न एव। तस्य च अहमेव प्रियः न तु फलम्। अत एव स वासुदेव एव सर्वम् इत्येव +++(S वासुदेवः सर्वमेवम्)+++ दृढप्रतिपत्तिपवित्रीकृतहृदयः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 7.17 See Comment under 7.19
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते ।  
+प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः ॥ १७ ॥
+
+तेषाम् आर्तादीनां मध्ये ज्ञानी यथोक्तबोधवान् विशिष्यते  
+यतोऽसौ सर्वतः स्थूलात् सूक्ष्माच्च विनिवृत्तोपादेयप्रतिपत्तिः  
+परामुपायकाष्ठामधिरूढः, अत एव वेदकैकस्वभावः एकस्मिन्  
+मयि परस्मिंस्तत्त्वे भक्तिमान्, अत एव नित्ययुक्तः सर्वासु अवस्थासु  
+अविच्छिन्नसमाधानो यस्मात् । तस्य एवंविधस्य ज्ञानिनोऽहमत्यर्थम्  
+अखिलजगत्पदार्थसार्थपरिहारेण प्रियः प्रीतिकारणं स च अपि तथैव  
+मम प्रियः इति अव्यतिरेकप्रतिपादनपरमेतत् ॥ १७ ॥
+
+प्. १६९)	ननु ज्ञानिन एव प्रकृष्टत्वे सति आर्तादयः किं बहिष्कृता एवेति ।  
+अत्र आह -
 </details>
 </details>
 
@@ -296,6 +341,16 @@ not dear to Vasudeva;' 'This is not so!' 'What then;'
 verily; ज्ञानिनः of the wise; अत्यर्थम् exceedingly; अहम् I; सः he; च
 and; मम of Me; प्रियः dear.Commentary Ekabhaktih means unswerving;
 singleminded devotion to the Supreme Being.The JnaniBhakta is beyond all cults or creeds or formal religion or rules of society. As the wise man is constantly harmonised and as he is devoted to the One; he is regarded as superior to all the other devotees. As I am his very Self or Antaratma; I am extremely dear to him. Everybody loves his own Self most. The Self is very dear to everybody. The wise man is My very Self and he is ear to Me also. (Cf.II.49IX.29XII.14;17and19)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of these, the man of knowledge who is constantly in communion and single-minded in devotion excels. To the man of knowledge I am very dear indeed, and he is dear to Me.
+</details>
+
+<details><summary>Telang</summary>
+
+Of these, he who is possessed of knowledge, who is always devoted, and whose worship is (addressed) to one (Being) only, is esteemed highest. For to the man of knowledge I am dear above all things, and he is dear to me.
 </details>
 </details>
 

@@ -80,6 +80,15 @@ _कुन्ती बोली—_ ब्रह्मन्! आपको अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Vaka-vadha Parva continued)
+
+"Kunti said, Grieve not at all, O Brahmana, on account of this danger. I see a way by which to rescue thee from that Rakshasa. Thou hast only one son, who, besides, is of very tender years, also only one daughter, young and helpless, so I do not like that any of these, or thy wife, or even thyself should go unto the Rakshasa. I have five sons, O Brahmana, let one of them go, carrying in thy behalf tribute of that Rakshasa.'
+
+"Hearing this, the Brahmana replied, 'To save my own life I shall never suffer this to be done. I shall never sacrifice, to save myself, the life of a Brahmana or of a guest. Indeed, even those that are of low origin and of sinful practices refuse to do (what thou askest me to do).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम पञ्च सुता ब्रह्मंस्तेषामेको गमिष्यति।  
@@ -142,6 +151,11 @@ _ब्राह्मणने कहा—_ मैं अपने जीव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is said that one should sacrifice one's self and one's offspring for the benefit of a Brahmana. I regard this advice excellent and I like to follow it too. When I have to choose between the death of a Brahmana and that of my own, I would prefer the latter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वेतदकुलीनासु नाधर्मिष्ठासु विद्यते।  
@@ -168,6 +182,11 @@ _ब्राह्मणने कहा—_ मैं अपने जीव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The killing of a Brahmana is the highest sin, and there is no expiation for it. I think a reluctant sacrifice of one's own self is better than the reluctant sacrifice of a Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +215,11 @@ _ब्राह्मणने कहा—_ मैं अपने जीव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O blessed lady, in sacrificing myself I do not become guilty of self-destruction. No sin can attach to me when another will take my life. But if I deliberately consent to the death of a Brahmana, it would be a cruel and sinful act, from the consequence of which there is no escape. The learned have said that the abandonment of one who hath come to thy house or sought thy protection, as also the killing of one who seeketh death at thy hands, is both cruel and sinful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वहं वधमाकाङ्क्षे स्वयमेवात्मनः शुभे।  
@@ -217,6 +241,11 @@ _ब्राह्मणने कहा—_ मैं अपने जीव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The illustrious among those conversant with practices allowable in seasons of distress, have before now said that one should never perform an act that is cruel and censurable.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +305,13 @@ _ब्राह्मणने कहा—_ मैं अपने जीव�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is well for me that I should today perish myself with my wife, but I would never sanction the death of a Brahmana.'
+
+"Kunti said, 'I too am firmly of opinion, O Brahmana, that Brahmanas should ever be protected. As regards myself, no son of mine would be less dear to me even if I had a hundred instead of the five I have. But this Rakshasa will not be able to kill my son, for that son of mine is endued with great prowess and energy, and skilled in mantras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममाप्येषा मतिर्ब्रह्मन् विप्रा रक्ष्या इति स्थिरा।  
@@ -307,6 +343,11 @@ _कुन्ती बोली—_ ब्रह्मन्! मेरा भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He will faithfully deliver to the Rakshasa his food, but will, I know to a certainty, rescue himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसाय च तत् सर्वं प्रापयिष्यति भोजनम्।  
@@ -326,6 +367,11 @@ _कुन्ती बोली—_ ब्रह्मन्! मेरा भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have seen before many mighty Rakshasas of huge bodies engaged in combat with my heroic son and killed too by him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +414,11 @@ _कुन्ती बोली—_ ब्रह्मन्! मेरा भ�
 
 विप्रकुर्युः बाधेरन् ॥१७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न त्विदं केषुचिद्ब्रह्मन् व्याहर्तव्यं कथञ्चन । विद्यार्थिनो हि मे पुत्रान् विप्रकुर्युः कुतूहलात् ॥ गुरुणा चाननुज्ञातो ग्राहयेद्यः सुतो मम । न स कुर्यात्तथा कार्यं विद्ययेति सतां मतम् इत्यत्र हे ब्रह्मन् इदं मत्पुत्रेण करिष्यमाणं महत्कार्यं केषुचिन्न व्याहर्तव्यम् । व्याहृतं चेत् विद्यार्थिनो मे पुत्रान् कुतूहलात् एतद्बलं द्रष्टव्यमिति कौतुकात् सर्वेऽपि क्षणे क्षणे विप्रकुर्युः महाकार्योपदेशादिना विद्याभ्यासप्रतिबन्धाख्यमपकारं कुर्युः । यः मम सुतः गुरुणा अननुज्ञातः किञ्चित्कार्यं ग्राहयेत् ग्राहयितुं शक्यः सः विद्यया गुरोर्ज्ञानेन गुरुणा ज्ञाते सतीत्यर्थः । तथा अननुज्ञादशायां^२ यथा तथा कार्यं न कुर्यात् । इति प्रमेयं सतां मतं सम्मतं च । अत इदं केषुचिन्न व्याहर्तव्यमिति पूर्वेणान्वयः ॥ ॥ इति नवोत्तरशततमोऽध्यायः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -377,6 +428,11 @@ _कुन्ती बोली—_ ब्रह्मन्! मेरा भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But, O Brahmana, do not disclose this fact to anybody, for if it be known, persons desirous of obtaining this power, will, from curiosity, always trouble my sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +459,11 @@ _कुन्ती बोली—_ ब्रह्मन्! मेरा भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wise have said that if my son imparteth any knowledge, without the assent of his preceptor, unto any person, my son himself will no longer be able to profit by that knowledge.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु पृथया स विप्रो भार्यया सह।  
@@ -422,6 +483,11 @@ _कुन्ती बोली—_ ब्रह्मन्! मेरा भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Thus addressed by Pritha, the Brahmana with his wife became exceedingly glad and assented to Kunti's speech, which was unto them as nectar. Then Kunti, accompanied by the Brahmana, went unto the son of Vayu (Bhima) and asked him to accomplish (that difficult task). Bhima replied unto them, saying, 'So be it.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

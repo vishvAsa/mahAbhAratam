@@ -44,6 +44,11 @@ title = "18 विद्याविनयसम्पन्ने"
 
 5.18 The sages are those who know the real nature of the self in all beings. They see the selves to be of the same nature, though they are perceived in extremely dissimlar embodiments such as those of one endowed with learning and humility, a mere Brahmana, a cow, an elephant, a dog, a dog-eater etc., because they all have the same form of knowledge in their nature as the Atman. The dissimilarity of the forms observed is due to Prakrti (body) and not to any dissimilarity in the self; conseently they, the wise, perceive the self as the same everywhere, because all selves, though distinct, have the same form of knowledge.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The wise equally regard the brāhmaṇa, or one of culture and conduct, or the cow, or the elephant, or even the dog or even the abject outcaste.'footnote{Śvapāka, lit; he who cooks a dog and eats.}
+</details>
 </details>
 
 </div>
@@ -167,6 +172,7 @@ eaten;Reply: They are not open to the charge.Objection: How;
 रागद्वेषराहित्येन परमानन्दस्फूर्त्या जीवन्मुक्तिमनुभवन्तीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १८</summary>
 
 विद्येति। कथमिति। कथं ते पण्डिता इत्याक्षेपः। समाधानमाह— तत्त्वं पश्यन्तीति। यतस्ते ज्ञाननाशितात्माज्ञानास्तत्त्वं पश्यन्ति, ततः पण्डिता इत्यर्थः। अयमेवार्थः श्लोकेनानेनोच्यत इत्याह— उच्यत इति। यद्वा ते पण्डितास्तत्त्वं कथं पश्यन्तीति प्रश्नः। तेषां पण्डितानां कीदृशं तत्त्वज्ञानमित्यर्थः। तस्योत्तरमनेनोच्यत इत्याह— उच्यत इति। पण्डिता ब्राह्मणादिषु समदर्शिनो भवन्तीत्यन्वयः। 
@@ -174,6 +180,23 @@ eaten;Reply: They are not open to the charge.Objection: How;
 नन्वव्युत्पन्नस्य बालस्याप्यस्ति ब्राह्मणादिषु समदर्शित्वम् , ब्राह्मणत्वादिविवेकग्रहणसामर्थ्याभावाद् , अत आह— समं ब्रह्म द्रष्टुं शीलं येषां ते समदर्शिन इति। ननु ब्राह्मणादीनां वैषम्ये प्रत्यक्षसिद्धे कथं तत्र ब्रह्मणः समत्वम्? अत आह— सत्त्वादीति। सत्त्वादिगुणभेदात्तत्कृतसंस्कारभेदाच्च ब्राह्मणादिभेदो युक्तः। आत्मनस्तु तद्गुणादिस्पर्शाभावाद्भेदो न युक्त इत्यर्थः। कुतः स्पर्शाभावः? अत आह— अविक्रियमिति। सति तु गुणादिस्पर्शे आत्मनो विक्रिया स्यात् , तच्चानिष्टम् , ‘अविकार्योऽयमुच्यते’ इत्यादिप्रमाण- विरोधादिति भावः। नन्वविक्रियस्याप्यात्मनः प्रतिशरीरं भिन्नत्वात् कथं समत्वम्? अत आह— एकमिति। आत्मनः शरीरभेदप्रयुक्तो भेदो नास्ति, घटादिप्रयुक्तो भेद आकाशस्येवेति भावः। एवमेकत्वादेवास्याविक्रियत्वम् , अन्यथा सति सजातीयादिभेदे विकारित्वमेव स्याद् वृक्षादिवत्। भेदो हि विकारः। तस्माद् यः सर्वत्राप्येकमद्वितीयं ब्रह्मात्मानं पश्यति, स एव पण्डितः, न त्वन्यः। तच्च समदर्शित्वमेव पण्डितस्य तत्त्वज्ञानम् , न त्वन्यदिति॥१८॥
 
 [[२९०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+In a Brāhmaṇa endued with wisdom and humility, in a cow, in an elephant, as also in a dog and in a dog-eater,[*] the wise see the same.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+विद्याविनयसंपन्न इति । विद्याविनयसंपन्ने विद्या सर्ववेदशास्त्राधीतिस्तदर्थज्ञानं वा, विनयो नम्रता उपशान्तिर्वा, ताभ्यामन्यैश्च स्वधर्मपरत्वप्रतिग्रहविमुखत्वसत्यशौचदयादिभिः सुगुणैः संपन्ने जगत्पूज्ये ब्राह्मणे, जात्या गुणेन धर्मेण च परमनिकृष्टे स्वप्राणवृत्त्यै श्वानमपि पचतीति वा श्वो भवितव्यमिति पचतीति वा श्वपाकश्चण्डालस्तस्मिन्नपि, जात्या संचारेण क्षीरादिना च जगत्पावन्यां गवि धेनौ, जात्यादिभिरतिनिकृष्टे तुच्छभुजि शुनि शुनके, राजपूज्ये हस्तिनि भद्रगजे, चकारालोष्ट्राश्मकाञ्चनादिषु सर्वत्र तत्तद्द्रव्यतत्तद्गुणतत्तद्धर्मतत्तत्कर्मभिरस्पृश्यमानं सर्वदाकाशवदेकरूपेण समरसतया तिष्ठतीति परं ब्रह्म सममित्युच्यते । तदेव सर्वत्र द्रष्टुं शीलं येषां ते समदर्शिनः । आरोपितनामरूपाद्यगृहीत्वैव सर्वत्राधिष्ठानभूतब्रह्ममात्रदर्शनपराः पण्डिता इत्यर्थः । परावरेकत्वविज्ञानपौष्कल्यवन्तः पण्डिताः सदा समदर्शिन एव भवन्ति न क्वचिद्विषयदर्शिन इति समदर्शित्वं पण्डितानां धर्म इति सूचितं भवति ।  
+सदा सर्वत्र ब्रह्मैव पश्यन्तः सन्तो ये तु तदात्मनां तिष्ठन्ति तेषामेव विदेहमुक्तिर्नेतरेषामिति सूचयितुं ब्रह्मनिष्ठानां यतीनां जीवद्दशायामेव मुक्तिं दर्शयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+विद्येति । विद्या स्वात्मविद्या च विनयः शमादिश्च, ताभ्यां संपन्ने शुद्धसत्त्वप्रधाने सर्वोत्तमे ब्राह्मणे रजःप्रधानत्वेन सर्वसंस्काररहितायां मध्यमायां गवि च तमःप्रधानत्वेनाधमे हस्तिनि च स्मर्तुं द्रष्टुं वक्तुं स्प्रष्टुमयोग्यत्वेनाधमाधमे शुनि चैव श्वपाके च सत्त्वादिप्रधानब्राह्मणादिदेहेषु उत्तमादिभावं गतेष्वपि तद्गतगुणदोषास्पृष्टत्वेन सर्वसमं प्रत्यगभिन्नं ब्रह्म द्रष्टुं शीलं येषां ते समदर्शिनो ज्ञानिन इत्यर्थः । युक्तायुक्तविवेकविकलत्वात् तेषां पाण्डित्यं दुर्लभमिति तत्राह--पण्डिता इति । सर्वकर्मसंन्यासेन साकं युक्तायुक्तविवेकास्पदविषमबुद्धेः संन्यस्तत्वादेवं वैषम्यविपरीतसाम्यदर्शनमेव हि पाण्डित्यम् । तस्मात् पण्डिताः संन्यासिन एवापुनरावृत्तिलक्षणं कैवल्यं गच्छन्तीत्यर्थः ।  
+ऽपण्डिताः समदर्शिनःऽ इति यदुक्तं ततुच्छम् । उत्तममध्यमाधमाधमाधमसमदर्शनप्रभवदोषाक्रान्तविवेकत्वात्कथं ते पाण्डित्यमर्हन्तीत्यपेक्षायां ब्राह्मणादिश्वपचान्तगतविषमभावस्य तत्तदुपाधिनिष्ठत्वेनोपाधीनां मायिकत्वेन च मिथ्यात्वात्तत्तदुपाध्यवच्छिन्नसत्ताया घटशरावाद्यवच्छिन्नव्योमवदेकरूपत्वेन समत्वात् साम्यब्रह्मणो निर्दोषत्वेन प्रसिद्धत्वादेवंभूतसाम्यब्रह्मदर्शिनां पाण्डित्यं निरङ्कुशमित्याह--
 </details>
 </details>
 
@@ -197,6 +220,11 @@ eaten;Reply: They are not open to the charge.Objection: How;
 अपरोक्षज्ञानसाधनता च प्रकरणगम्येत्यत आशयवानित्युक्तम्। पण्डितशब्दस्तु
 परोक्षज्ञानवचनः पाण्डित्यमागमज्ञानमिति वचनात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+In the Brahmin who possesses complete knowledge and great humility, in the cow, in the elephant, in the dog, and in the out-caste, the learned are seers of the Equal.
+</details>
 </details>
 
 </div>
@@ -212,6 +240,22 @@ eaten;Reply: They are not open to the charge.Objection: How;
 <details><summary>शङ्करनारायणः</summary>
 
 5.18 Vidya-etc. So, regarding a Brahmana these men of Yoga entertain no such veiw as 'I shall become a man of merit by serving him' and so on; regarding a cow, no \[idea\] like 'It is purifying and sacred' and so on; regarding an elephant, no thought of wealth and so on; regarding a dog, no conviction that it is impure, mischievous and so on; and with regard to a dog-cooker no opinion that he is a sinner, is impure and so on. That is why it is said that 'they look eally \[upon these\]' and not that 'they act eally \[with them\]. This has been said as - The Self, which is of the nature of pure Consciousness, \[shines\] in he bodies of all; no discriminating factor exists anywhere. Hence, the person who has conered the cycle of birth-and-death, remains consdering all as fully absorbed in That (Consciousness) (VB, verse 100). Here too nothing but this stream of thought has been mentioned by 'remains considering'. The proper mental disposition of a man of wisdom, says \[the Lord\], would be like this :
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+विद्याविनयसंपन्ने ब्राह्मणे गवि हस्तिनि ।  
+शुनि चैव श्वपाके च पण्डिताः समदर्शिनः ॥ १८ ॥
+
+विद्याशास्त्रं, विनयस्तदर्थानुष्ठानविषयो  
+नियमविशेषस्ताभ्यां सपन्नः संबद्धो यो ब्राह्मणस्तस्मिंस्तथा  
+गवादिषु तिर्यक्षु भयाहारमैथुनमात्रपर्यवसितसर्ववृत्तिषु तथा  
+श्वपाके मनुष्यभावेऽपि तिर्यक्प्राये पण्डिताः  
+यथोक्ततत्त्वज्ञानप्रबुद्धाः समदर्शिनः समं  
+सामान्यमेकमशेषविशेषणासंस्पृष्टस्वभावं चिन्मात्रं  
+द्रष्टुं प्रतिपत्तुं शीलं येषां, ते तथाविधाः । किमनेन उक्तं  
+भवति । ये समुज्जृम्भितदिव्यज्ञानचक्षुषस्ते  
+मायोपहतदृष्टिभिर्नानात्वेन
 </details>
 </details>
 
@@ -285,6 +329,16 @@ eaten;Reply: They are not open to the charge.Objection: How;
 ब्राह्मणे on a Brahmana; गवि on a cow; हस्तिनि on an elephant; शुनि on a dog; च and; एव even; श्वपाके on an outcaste; च and; पण्डिताः sages;
 समदर्शिनः eal seeing.Commentary The liberated sage or Jivanmukta or a Brahmana has eal vision as he beholds the Self only everywhere. This magnificent vision of a Jnani is beyond description. Atman or Brahman is not at all affected by the Upadhis or limiting adjuncts as He is extremely subtle; pure; formless and attributeless. The suns reflection falls on the river Ganga; on the ocean or on a dirty stream. The sun is not at all affected in any way. This makes no difference to the sun. So is the case with the Supreme Self. The Upadhis (limiting adjuncts)
 cannot affect Him. Just as the ether is not affected by the limiting adjuncts; viz.; a pot; the walls of a room; cloud; etc.; so also the Self is not affected by the Upadhis.The Brahmana is Sattvic. The cow is Rajasic. The elephant; the dog and the outcaste are Tamasic. The sge sees in all of them the one homogeneous immortal Self Who is not affected by the three Gunas and their tendencies. (Cf.VI.8;32XIV.24)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The wise look with equal eye on a Brāhmana endowed with learning and humility, a cow, an elephant, a dog and an outcaste.
+</details>
+
+<details><summary>Telang</summary>
+
+The wise look upon a Brâhmana possessed of learning and humility, on a cow, an elephant, a dog, and a Svapâka, as alike.
 </details>
 </details>
 

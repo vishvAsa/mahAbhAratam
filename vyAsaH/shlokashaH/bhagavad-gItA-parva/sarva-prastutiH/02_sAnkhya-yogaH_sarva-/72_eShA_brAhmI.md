@@ -47,6 +47,11 @@ he will not get again the mortal coil. Reaching this state even during the last 
 'war' (here an ordained duty) is a means for attaining the nature of Sankhya or the self. Arjuna was under the delusion that the body is itself the self, and dominated by that delusion, had retreated from battle. He was therefore taught the knowledge called 'Sankhya' or the understanding of the self, and Yoga or what is called the path of practical work without attachment. These together have as their objective the attainment of steady wisdom (Sthitaprajnata) This has been explained in the following verse by Sri Yamunacarya: Sankhya and Yoga,
 which comprehend within their scope the understanding of the eternal self and the practical way of disinterested action respectively, were imparted in order to remove Arjuna's delusion. Through them the state of firm wisdom can be reached.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+This is the Brāhmī-state, Pārtha!footnote{See note 1. p. 15.} 'attaining which one will not be deluded. Remaining in it (state), even in old age, he will attain to Brahm-bliss.'
+</details>
 </details>
 
 </div>
@@ -183,6 +188,7 @@ even from the stage of celibacy, attains indetification with Brahman!
 ब्रह्मनिर्वाणमृच्छतीत्यपिशब्दार्थः।
 </details>
 
+
 <details><summary>रामरायः - ७२</summary>
 
 एषेति। ब्राह्मीति ‘तत्र भवः’ इति भवार्थेऽण् इत्याह— ब्रह्मणि भवेति। टिलोप आर्षः। न च ‘ब्राह्मः’ इति निपातनात् सिध्यतीति वाच्यम् ; तत्र [^१_१४२]चतुर्मुखवाचिब्रह्मशब्दग्रहणात्। न च [^२_१४२]तत्त्वविध्योरुभयोर्ग्रहणमिति वाच्यम् ; अनेकार्थत्वस्यान्याय्यत्वात्। न च तत्त्वस्यैव ग्रहणमिति वाच्यम् ; ब्राह्मं हविरित्यसिद्धेः, ब्रह्मदेवताकं हि ब्राह्ममित्युच्यते। ब्राह्मं हि हविः स्वयम्भुवमुद्दिश्याग्नौ निक्षिप्यते। यद्वा चतुर्मुखवाच्येवात्रापि ब्रह्मशब्दः। लक्षणया तु शुद्धब्रह्माभिधीयत इति ब्राह्म इति निपानाट्टिलोपः। ब्रह्मस्वरूपेणाव- स्थानं नाम ‘ब्रह्माहम्’ इति निश्चयेनावस्थानमित्यर्थः। ब्रह्मनिर्वृतिं ब्रह्मानन्दमित्यर्थः। अन्तकालेऽपीत्यपिशब्दसूचितमर्थमाह— किमु वक्तव्यमित्यादिना। ब्रह्मण्येवेति। ज्ञाननिष्ठायामित्यर्थः। ब्रह्मण्यवस्थानं ब्रह्मात्मस्वरूपानुसन्धानमिति वा। 
@@ -208,6 +214,34 @@ even from the stage of celibacy, attains indetification with Brahman!
 [^२_१४३]: इदं ग्रन्थकृतैव लिखितं स्यादिति संभाव्य ग्रन्थानन्तर्गतत्वेऽपि स्थापितम्। 
 
 [[१४३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+This is the Brâhmic state, O son of Prithâ. Attaining to this, none is deluded. Remaining in this state even at the last period of life, one attains to the felicity of Brahman.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इति श्रीमद्भगवद्गीतासूपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे सांख्ययोगो नाम द्वितीयोऽध्यायः ।  
+ऐषति । स्वस्वरूपं प्रकाश्य मुमुक्षुं संसारमृत्योः पातीति पः परमात्मा तमेवार्थयते वाञ्छतीति पार्थस्तस्य संबुद्धिः हे पार्थ मुमुक्षो, त्वमिदं मयोच्यमानं शृणु । श्रुत्वा कुरु । ब्राह्मी ब्रह्मप्राप्तेर्नियतकारणत्वाद्ब्राह्मी ब्रह्मप्रापिका स्थितिर्निष्ठा । एषा मया प्रतिपादिता मुमुक्षूणाम् । विदेहकैवल्यार्थी ब्रह्मविन्मुमुक्षुरेनां प्रस्तुतां ब्रह्मनिष्ठां प्राप्यानुष्ठाय न मुह्यति विमोहाय न कल्पते । सर्वेषां प्राणिनामह्मिति विशिष्टो मोहो यत्र स विमोहो देहस्थं न प्राप्नोति । एतस्यां निष्ठाया स्थित्वा ब्रह्मवित्पुनर्देही न भवतीत्यर्थः । किंच पूर्वस्मिन्नेव वयसि प्रसिद्धसाधनो जन्मान्तरीयसंन्यासश्रवणादिपुण्यकर्मपरिपाकवशाद्विद्वानिह प्रारब्धविशेषबलेन किंचित्कालं संसृत्यन्तकाले चरमावस्थायामप्यस्यां निष्ठायां स्थित्वा निर्वाणं निष्क्रियं नित्यानन्दैकरसं ब्रह्म ऋच्छति । मुक्तिं गच्छतीत्यर्थः । ऽविज्ञाय चरमावस्थां देवताभ्यो नृपोत्तमः । खट्वाङ्गो नाम राजर्षिर्मुहूर्ते मुक्तिमेयिवान् ॥ ऽ इति प्रसिद्धेः । यत एवं ततो विदेहकैवल्यार्थिभिर्यतिभिर्ब्राह्मो प्रवृत्तिं परित्यज्यास्यामेव निष्ठायां सर्वदा स्थातव्यमिति सिद्धम् ।  
+इति श्रीमत्परमहंसपरिव्राजकाचार्यश्रीमदानन्दात्मसरस्वतीशिष्यश्रीशंकरानन्दसरस्वतीकृतौ गीतावाक्यतातपर्यबोधिन्यां द्वितीयोऽध्यायः ॥  
+नत्वेवाहं जातु नासमित्यात्मानात्मविवेचनमुपक्रम्य, न जायते म्रियते वेत्यादिना सम्यगात्मतत्त्वं निर्धार्य, वेदाविनाशिनमित्यादिना ब्रह्मविदः सर्वकर्मसंन्यासमुक्त्वा, तस्यैव प्रजहातीत्यारभ्य स शान्तिम्राप्नोतीत्यन्तेन ग्रन्थेन ब्रह्मनिष्ठां तत्फलं च मोक्षं प्रतिपाद्य न कामकामीति कामकामिनो मोक्षाभावः प्रतिपादितस्तेन सर्वकर्मसंन्यासपूर्वकं ब्रह्मनिष्ठया मोक्षः संपादनीय इति सर्वेषां प्रवृत्तौ संप्रसक्तायां—ऽविरक्तः प्रव्रजेद्धीमान् सरक्तस्तु गृहे वसेत् । सरागो नरकं याति प्रव्रजन् हि द्विजाधमः ॥ यदा मनसि संजातं वैतृष्ण्यं सर्ववस्तुषु । तदा संन्यासमिच्छन्ति पतितः स्याद्विपर्यये ॥ प्रवृत्तिलक्षणं कर्म ज्ञानं संन्यासलक्षणम् । तस्माज्ज्ञानं पुरस्कृत्य संन्यसेदिह बुद्धिमान् ॥ यदा तु विदितं तत्त्वं परं ब्रह्म सनातनम् । तदैकदण्डं संगृह्य सोपवीतां शिखां त्यजेत् ॥ अहमेव परंब्रह्म वासुदेवाख्यमव्ययम् । इति बोधो दृढो यस्य तदा भवति भैक्ष्यभुक् ॥ प्राणे गते यथा देहः सुखं दुःखं न विन्दति । तथा चेत्प्राणयुक्तोपि स कैवल्याश्रमे वसेत् ॥ अनधीत्याखिलान्वेदाननिष्ट्वाखिलान्सुरान् । अनुत्पाद्य सुतान्विप्रो न संन्यसितुमर्हति ॥ अकुर्वन्विहितं कर्म निन्दितं च समाचरन् । प्रचरन्निन्द्रियार्थेषु नरः पतनमृच्छति ॥ ऽ ऽज्ञात्वा नैष्कर्म्यमाचरेत् । सशिखं वपनं कृत्वा बहिः सूत्रं त्यजेद्बुधःऽ । ऽते ह स्म पुत्रैषणायाश्च वित्तैषणायाश्च लोकैषणायाश्च व्युत्थायाथ भिक्षाचर्यं चरन्तिऽ इति । ऽपरं ब्रह्म परिज्ञाय प्रव्रजेद्ब्राह्मणोत्तमः । अन्यथा कर्म कुर्वीत न प्रमाद्येत कर्हिचित् ॥ स्वेस्वेऽधिकारे या निष्ठा स गुणः परिकीर्तितः । विपरीतुस्तु दोषः स्यादुभयोरेष निश्चयः ॥ ऽ इत्यादिश्रुतिस्मृतिवचनेभ्यो ह्यधिकारिणामेव संन्यासो नानधिकारिणामन्यथा कृत्वा पतिष्यन्तीति ज्ञानकर्मयोगयोरधिकार्यादिभेदेन भेद एवेति तयोर्विभागं दर्शयितुं चानधिकारिणां कर्मैव चित्तशुद्धिद्वार मोक्षसाधनं तदेवावश्यं कर्तव्यमिति बोधयितुं च तृतीयाध्याय आरभ्यते । तत्रादौ ऽकर्मण्येवाधिकारस्ते मा फलेषु कदाचनऽ इति । तव कर्मण्येवाधिकारो नान्यत्रेत्यवधारणपूर्वकं कर्म विधाय—ऽदूरेण ह्यवरं कर्म बुद्धियोगाद्धनंजय । बुद्धौ शरणमन्विच्छऽ इति ज्ञानयोगात्कर्मयोगो निकृष्टस्ततो ज्ञानयोगमेवाश्रयेति ज्ञानयोगविधानाच्च तेन व्याकुलीभूतान्तरात्मा भूत्वार्जुनः स्वयं ऽदूरेण ह्यवरं कर्मऽ इति वचनार्थमेव मनसि निधाय कर्मयोगात् ज्ञानयोगस्य साक्षान्मोक्षसाधनत्वेन विशिष्टतरत्वं मन्यमान इदमुवाच— .
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इति श्रीमद्भगवद्गीता० सांख्ययोगो नाम द्वितीयो ऽध्यायः  
+एषेति । एषा सर्ववेदान्तप्रसिद्धा सर्वकर्मसंन्यासपूर्वकप्रत्यगभिन्नब्रह्मस्वरूपावस्थानलक्षणेयं ब्राह्मी स्थितिः निष्ठा सर्वव्यापिका ऽपि ऽयश्च श्रोत्रियो ऽवृजिनो ऽकामहतः स एको ब्रह्मलोक आनन्दःऽ इत्यादीश्रुत्यनुरोधेनाकामिष्वेव सर्वोत्कर्षेण वर्तते । न चास्यां निष्ठायां काम्यकामिनोस्तुल्याधिकारत्वेन फलस्यापि समत्वेन च केवलमायासापर्यवसायी संन्यास इति वाच्यम्,  
+ऽद्वाविमौ न विराजेते विपरीतेन कर्मणा । निरारम्भो गृहस्थश्च कार्यवांश्चैव भिक्षुकः ॥ ऽ  
+इति श्रुतिप्रमाणतः कामिनो निरारम्भलक्षणब्रह्मनिष्ठतावैरल्यात् ; तथा ऽपि तदारोढुमिच्छायामपि बहुलतरान्तरायसंभवात् श्रुत्याचार्यप्रसादतो वेदान्तश्रवणकालमारभ्य देहपतनपर्यन्तं स्वान्तर्बाह्यविजृम्भितसंकल्पकामकर्मसंन्यासपूर्वकत्वाद् ब्रह्मनिष्ठाया अकामिनो निरारम्भकत्वेन तत्रान्तरायाभावात् अस्यामकाम्येवाधिक्रियते न कामी ।  
+‘ श्रेयश्च प्रेयश्च मनुष्यमेतस्तौ संपरीत्य विविनक्ति धीरः । श्रेयो हि धीरो ऽभिप्रेयसो वृणीते प्रेयो मन्दो योगक्षेमाद्वृणीते꣡ ॥ ’  
+इत्यादिश्रुत्यनुरोधेन कामिनः फलं प्रेयो ऽभ्युदयं तद्विपरीतस्याकामिनः फलं निःश्रेयसमिति फलस्यापि वैषम्यात्तदन्यथाभाषणे, ‘ सो ऽकामो निष्काम आप्तकाम आत्मकामो न तस्य प्राणा उत्क्रामन्त्यत्रैव समवलीयन्ते ब्रह्मैव सन्ब्रह्माप्येति꣢ ’  
+‘ यदा सर्वे प्रमुच्यन्ते कामा ये ऽस्य हृदि श्रिताः । अथ मर्त्यो ऽमृतो भवत्यत्र ब्रह्म समश्नुते꣣ ॥ ’  
+इत्यादिसद्योमुक्तिविधायिन्यः सर्वकामत्योत्तरक्षणे प्रत्यक्परविभागासहसत्तासामान्यब्रह्मस्वरूपावस्थानलक्षणविदेहकैवल्यप्रमाणभूताः श्रुतयः कुप्येयुन् । तस्मादस्यां निष्ठायामकामिन एवाधिकार इति सिद्धान्तः । दुस्त्यजसंसारत्यागपूर्वकमस्यामकामिन एवाधिकारिता ऽस्तु । कदाचित्तन्निष्ठतो ऽकाम्यपि च्यवन् प्रमादतः पुनः संसारमोहमाप्नुयादिति तत्राह— न मुह्यतीति । उक्तलक्षणः परिव्राड् ब्राह्मीमेनां निष्ठां प्राप्य कदाचिदपि स्वाविद्याद्वय-  
+विजृम्भितजीवेशादिनानाभेदास्पदे संसारे न मुह्यति । ब्रह्मात्मनिष्ठाकबलितस्वाविद्याद्वयतत्कार्यमोहत्वादेनां प्राप्य अकामी न मुह्यतीत्युक्त्या तद्विपरीतः कामी प्रातिभासिकतयैनां प्राप्तो ऽपि संसारे मुह्यतीति द्योत्यते । तर्ह्येवंप्रभावभूतायामनुद्वाह्यारूढस्यैव कैवल्यप्राप्तिः ; न मध्यमवयस्यारूढस्येति तत्रोच्यते—अन्तकाले ऽपीति । स्वायुःकालं चतुर्धा विभज्य तत्र भागत्रयं संसरन्नन्तकाले चरमभागे ऽपि सर्वकर्मसंन्यासपूर्वकमस्यां ब्राह्मयामप्रमादतः स्थित्वा ब्रह्मात्मावशेषेण स्वाध्यस्ताविद्याद्वयतत्कार्यस्य निर्वापणं विलापनम्, ब्रह्मनिर्वाणं कैवल्यमृच्छति । अन्तकाले ऽपीत्यपिशब्दस्वारस्यात् ब्रह्मचर्यादेव संन्यस्यास्यां निष्ठायां स्थितो ऽकामी ब्रह्मनिर्वाणमृच्छतीति किमु वक्तव्यमिति द्योत्यते । ब्रह्मचर्यादेव संन्यस्य संन्यासाज्जातरूपधरः कृतकृत्यो भवति— ‘ संसारमेव निःसारं दृष्ट्वा सारदिदृक्षया । प्रव्रजन्त्यकृतोद्वाहाः परं वैराग्यमाश्रिताः ॥ ’ इत्यादिश्रुतेः । इतिशब्दः अध्यायपरिसमाप्त्यर्थः ।  
+यो बुद्धिद्वयजालेन शोकमोहार्णवं गतम् । उज्जहार क्षणात्पार्थं नमस्तस्मै दयालवे ॥ इति श्रीमद्भगवद्गीताऽर्थप्रकाशिकायां द्वितीयो ऽध्यायः बुद्धिद्वयश्रुतेः पार्थे संदिग्धे तन्निवृत्तये । उपायोपेयभेदेन तदेवाह पुनर्हरिः ॥  
+पूर्वाध्याये गीताशास्त्रप्रवृत्तिविषयभूतं बुद्धिद्वयं भगवता प्रतिपादितं खलु; तत्र सांख्यबुद्धिनिष्ठा ये स्थितप्रज्ञास्तेषां प्राधान्येन ‘अशोच्यान्’ इत्यारभ्य ‘एषा ब्राह्मी स्थितिः’ इत्यन्तेन ग्रन्थेन सर्वकर्मसंन्यासपूर्वकसांख्यनिष्ठातः कृतार्थता ऽभिहिता । त्वन्नाथायात्यन्तभक्ताय मुमुक्षवे मह्यं पदे पदे ‘कर्मण्येवाधिकारस्ते’ ‘तस्माद्युध्यस्व भारत’ इत्यादिना सांख्यबुद्ध्युपायभूतां योगबुद्धिमाश्रित्य भगवता त्वया सांख्यबुद्धिनिकृष्टकर्मबुद्धिनिष्ठा चोदितेति व्याकुलीकृतचित्तः सन् भगवन्तं प्रत्यर्जुन उवाच—ज्यायसीति द्वाभ्याम् ।
 </details>
 </details>
 
@@ -432,6 +466,11 @@ even from the stage of celibacy, attains indetification with Brahman!
 त्वपलापेऽतिप्रसङ्ग इत्यर्थः। अत्रैव प्रमाणमाह **कृष्णे**ति। विमोहसि
 विमोहयसि। श्लोकार्थमुपसंहरति **तस्मा**दिति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+This is the state in relation to Brahman, O Partha; having attained to this he is not bewildered. Having continued in this state to the very last moment, he goes to Brahman that has no (perishable) body.
+</details>
 </details>
 
 </div>
@@ -447,6 +486,21 @@ even from the stage of celibacy, attains indetification with Brahman!
 <details><summary>शङ्करनारायणः</summary>
 
 2.72 Esa etc. This is the Brahman-existance by remaining, i.e., having dwalt in which, even for a moment, one attains the Supreme Brahman \[after\] one's body breaks. Thus \[all the\] four estions have been decided.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+एषा ब्राह्मी स्थितिः पार्थ नैनां प्राप्य विमुह्यति ।  
+स्थित्वास्यामन्तकालेऽपि ब्रह्म निर्वाणमृच्छति ॥ ७४ ॥
+
+एषा विहाय कामान्यः सर्वान् इत्यन्तेन ग्रन्थेन प्रतिपादिता,  
+ब्रह्मणः परस्य तत्त्वस्य परमात्मसंज्ञकस्य सम्बन्धिनी स्थितिः ।  
+एतया ब्रह्मणि स्थीयते इति विषयान्तरनिवृत्तगतितया प्रतिष्ठा क्रियते ।  
+अत एव एनां प्राप्य यथोक्तेन क्रमेण स्वात्मीकारेण स्वीकृत्य  
+अभियुक्तो न मुह्यति देहादिषु आत्मप्रत्ययरूपं वैचित्त्यं न भजते,  
+यतः अस्याम् अन्तकालेऽपि उपरमसमयेऽपि स्थित्वा विश्रम्य निर्वाणं  
+नानाविकल्पक्षोभप्रत्ययात् प्रशान्तं ब्रह्म परं तत्त्वं स्वं  
+स्वभावमयम् ऋच्छति गच्छति तदैकात्म्यमापद्यते इति ॥ ७२ ॥
 </details>
 </details>
 
@@ -529,6 +583,36 @@ Attaining to this, none is deluded. Being established therein, even at the end o
 not; एनाम् this; प्राप्य having obtained; विमुह्यति is deluded; स्थित्वा
 being established; अस्याम् in this; अन्तकाले at the end of life; अपि
 even; ब्रह्मनिर्वाणम् oneness with Brahman; ऋच्छति attains.Commentary The state described in the previous verse -- to renounce everything and to live in Brahman -- is the Brahmic state or the state of Brahman. If one attains to this state one is never deluded. He attains Moksha if he stays in that state even at the hour of his death. It is needless to say that he who gets establised in Brahman throughout his life attains to the state of Brahman or,BrahmaNirvana (Cf.VIII.5;6).Maharshi Vidyaranya says in his Panchadasi that Antakala here means the moment at which Avidya or mutual superimposition of the Self and the notSelf ends.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the second discourse entitledThe Sankhya Yoga.,
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+This is the Brāhmi state, O Pārtha (Arjuna), attaining it one is not (again) deluded; one who rests in it even at the time of death, attains Nirvāṇa in Brahman.
+</details>
+
+<details><summary>Telang</summary>
+
+This, O son of Prithâ! is the Brahmic state; attaining to this, one is never deluded; and remaining in it in (one's) last moments, one attains (brahma-nirvâna) the Brahmic bliss. [^telang_2_p7_n1] [^telang_2_p7_n2] [^telang_2_p7_n3] [^telang_2_p7_n4] [^telang_2_p7_n5] [^telang_2_p7_n6] [^telang_2_p7_n7] [^telang_2_p7_n8] [^telang_2_p7_n9] [^telang_2_p7_n10]
+
+[^telang_2_p7_n1]: I. e. pleased, without regard to external objects, by self-contemplation alone.
+
+[^telang_2_p7_n2]: Cf. Sutta Nipâta, p. 3.
+
+[^telang_2_p7_n3]: The word subhâsubha in this sense also occurs in the Dhammapada, stanza 78, and in the Maitrî-upanishad, p. 34.
+
+[^telang_2_p7_n4]: See on this, Wilson's Essays on Sanskrit Literature, vol. iii, p. 130.
+
+[^telang_2_p7_n5]: I. e. when the desire is frustrated.
+
+[^telang_2_p7_n6]: I. e. between right and wrong. Confusion of memory = forgetfulness of Sâstras and rules prescribed in them.
+
+[^telang_2_p7_n7]: Cf. Sutta Nipâta, p. 45.
+
+[^telang_2_p7_n8]: Cf. Maitrî-upanishad, p. 134, where the commentator explains it to mean freedom from desires.
+
+[^telang_2_p7_n9]: For a somewhat similar use of the word bhâvanâ in this sense, comp. Dhammapada, stanza 301.
+
+[^telang_2_p7_n10]: Spiritual matters are dark as night to the common run of men, while they are wide awake in all worldly pursuits. With the sage the case is exactly the reverse.
 </details>
 </details>
 

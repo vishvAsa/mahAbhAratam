@@ -35,6 +35,13 @@ title_full = "042 (श्रीमद्भगवद्\u200cगीताया�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'Of renunciation, O thou of mighty arms, I desire to know the true nature, and also of abandonment, O lord of the senses distinctly, O slayer of Kesi.' [^g6_6_42_1_n1]
+
+[^g6_6_42_1_n1]: Sanyasa I render Renunciation. K. T. Telang does the same. Mr. Davies renders it "abstention." So 'Tyaga' I render "abandonment." Mr. Davies renders it "renunciation." What the two words, however, mean is explained fully in the verses that follow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संन्यासस्य महाबाहो तत्त्वमिच्छामि वेदितुम्।  
@@ -71,6 +78,11 @@ _अर्जुन बोले—_ हे महाबाहो! हे अन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Holy One said, 'The rejection of the works with desire is known by the learned as renunciation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काम्यानां कर्मणां न्यासं संन्यासं कवयो विदुः।  
@@ -99,6 +111,15 @@ _श्रीभगवान् बोले—_ कितने ही पण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The abandonment of the fruit of all work, the discerning call abandonment. Some wise men say that work (itself)
+
+should be abandoned as evil; others (say) that the works of sacrifice, gifts, and penance, should not be abandoned. As to that abandonment, listen to my decision, O best of the sons of Bharata, for abandonment, O tiger among men, hath been declared to be of three kinds. The works of sacrifice, gifts, and penance should not be abandoned. They should, indeed, be done. Sacrifice, gift, and penance, are the purifications of the wise. But even those works should be done, abandoning attachment and fruit. This, O son of Pritha, is my excellent and decided opinion. The renunciation of an act prescribed (in the scriptures) is not proper. Its abandonment (is) from delusion, (and) is (therefore,) declared to be of the quality of darkness. (Regarding it) as (a source of) sorrow, when work is abandoned from (fear of) bodily pain, one making such an abandonment which is of the quality of passion never obtaineth the fruit of abandonment. (Regarding it) as one that should be done, when work that is prescribed (in the scriptures) is done, O Arjuna, abandoning attachment and fruit also, that abandonment is deemed to be of the quality of goodness. Possessed of intelligence and with doubts dispelled, an abandoner that is endowed with the quality of goodness hath no aversion for an unpleasant action and no attachment to pleasant (ones). Since actions cannot be absolutely abandoned by an embodied person, (therefore) he who abandons the fruit of actions is truly said to be an abandoner.
+
+Evil, good and mixed-action hath (this) three-fold fruit hereafter for those that do not abandon. But there is none whatever for the renouncer. Listen from me, O thou of mighty arms, to those five causes for the completion of all actions, declared in the Sankhya treating of the annihilation of actions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +150,11 @@ _श्रीभगवान् बोले—_ कितने ही पण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(They are) substratum, agent, the diverse kinds of organs, the diverse efforts severally, and with them the deities as the fifth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +219,11 @@ _यज्ञो दानं तपश्चैव पावनानि मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With body, speech, or mind, whatever work, just or the reverse, a man undertakes, these five are its causes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान्यपि तु कर्माणि सङ्गं त्यक्त्वा फलानि च।  
@@ -220,6 +251,11 @@ _यज्ञो दानं तपश्चैव पावनानि मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That being so, he that, owing to an unrefined understanding, beholdeth his own self as solely the agent, he, dull in mind, beholdeth not.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +314,11 @@ _यज्ञो दानं तपश्चैव पावनानि मन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that hath no feeling of egoism, whose mind is not sullied, he, even killing all these people, killeth not, nor is fettered (by action). --Knowledge, the object of knowledge, and the knower, form the three-fold impulse of action.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +385,11 @@ _यज्ञो दानं तपश्चैव पावनानि मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Instrument, action, and the agent, form the three-fold complement of action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि देहभृता शक्यं त्यक्तुं कर्माण्यशेषतः।  
@@ -408,6 +454,11 @@ _यज्ञो दानं तपश्चैव पावनानि मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Knowledge, action, and agent, are declared in the enumeration of qualities to be three-fold, according to the difference of qualities. Listen to those also duly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चैतानि महाबाहो कारणानि निबोध मे।
@@ -447,6 +498,11 @@ _सांख्ये कृतान्ते_ ३_ प्रोक्ता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That by which One Eternal Essence is viewed in all things, undivided in the divided, know that to be knowledge having the quality of goodness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिष्ठानं तथा कर्ता करणं च पृथग्विधम्।  
@@ -480,6 +536,11 @@ _सांख्ये कृतान्ते_ ३_ प्रोक्ता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That knowledge which discerneth all things as diverse essences of different kinds in consequence of their separateness, know that that knowledge hath the quality of passion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +664,11 @@ _पश्यत्यकृतबुद्धित्वान्न_ ६_ स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But that which is attached to (each) single object as if it were the whole, which is without reason, without truth, and mean, that knowledge hath been said to be of the quality of darkness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानं ज्ञेयं परिज्ञाता त्रिविधा कर्मचोदना।  
@@ -661,6 +727,11 @@ _पश्यत्यकृतबुद्धित्वान्न_ ६_ स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The action which is prescribed (by the scriptures), (done) without attachment, performed without desires and aversion, by one who longeth not for (its) fruit, is said to be of the quality of goodness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतेषु येनैकं भावमव्ययमीक्षते ।  
@@ -714,6 +785,11 @@ _पश्यत्यकृतबुद्धित्वान्न_ ६_ स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But that action which is done by one seeking objects of desire, or by one filled with egoism, and which is attended with great trouble, is said to be of the quality of passion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -792,6 +868,11 @@ _यत्तु कामेप्सुना_ ८_ कर्म साहं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That action which is undertaken from delusion, without regard to consequences, loss, injury (to others), and (one's own) power also, is said to be of the quality of passion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रियते बहुलायासं तद् राजसमुदाहृतम् ॥ २४ ॥
@@ -866,6 +947,11 @@ _मुक्तसङ्गोऽनहंवादी_ ४ ५_ धृत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The agent who is free from attachment, who never speaketh of himself, who is endued with constancy and energy, and is unmoved by success and defeat, is said to be of the quality of goodness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -951,6 +1037,11 @@ _असुक्तः_ ६_ प्रकृतेः_ ७_ स्तब्ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The agent who is full of affections, who wisheth for the fruit of actions, who is covetous, endued with cruelty, and impure, and who feeleth joy and sorrow, is declared to be of the quality of passion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषादी दीर्घसूत्री च कर्ता तामस उच्यते ॥ २८ ॥
@@ -993,6 +1084,11 @@ _असुक्तः_ ६_ प्रकृतेः_ ७_ स्तब्ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The agent who is void of application, without discernment, obstinate, deceitful, malicious, slothful, desponding, and procrastinating, is said to be of the quality of darkness. Hear now, O Dhananjaya, the three-fold division of intellect and constancy, according to their qualities, which I am about to declare exhaustively and distinctly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1089,6 +1185,11 @@ _असुक्तः_ ६_ प्रकृतेः_ ७_ स्तब्ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The intellect which knoweth action and inaction, what ought to be done and what ought not to be done, fear and fearlessness, bondage and deliverance, is, O son of Pritha, of the quality of goodness. The intellect by which one imperfectly discerneth right and wrong, that which ought to be done and that which ought not to be done, is, O son of Pritha, of the quality of passion. That intellect which, shrouded by darkness, regardeth wrong to be right, and all things as reversed, is, O son of Pritha, of the quality of darkness. That unswerving constancy by which one controls the functions of the mind, the life-breaths, and the senses, through devotion, that constancy, is, O son of Pritha, of the quality of goodness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मं धर्ममिति या मन्यते तमसाऽऽवृता।  
@@ -1144,6 +1245,11 @@ _असुक्तः_ ६_ प्रकृतेः_ ७_ स्तब्ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But that constancy, O Arjuna, by which one holds to religion, desire, and profit, through attachment, desiring fruit, that constancy, O son of Pritha, is of the quality of passion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1213,6 +1319,11 @@ _न विमुञ्चति दुर्मेधा धृतिः_ २_ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That through which an undiscerning person abandons not sleep, fear, sorrow, despondency, and folly, that constancy is deemed to be of the quality of darkness. Hear now from me, O bull of Bharata's race, of the three kinds of happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखं त्विदानीं त्रिविधं शृणु मे भरतर्षभ।  
@@ -1251,6 +1362,11 @@ _न विमुञ्चति दुर्मेधा धृतिः_ २_ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That in which one findeth pleasure from repetition (of enjoyment), which bringeth an end to pain, which is like poison first but resembleth nectar in the end, that happiness born of the serenity produced by a knowledge of self, is said to be of the quality of goodness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1310,6 +1426,11 @@ _न विमुञ्चति दुर्मेधा धृतिः_ २_ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That which is from the contact of the senses with their objects which resembleth nectar first but is like poison in the end, that happiness is held to be of the quality of passion. That happiness which in the beginning and its consequences deludeth the soul, and springeth from sleep, indolence, and stupidity, that is described to be of the quality of darkness. There is not, either on earth or heaven among the gods, the entity that is free from these three qualities born of nature.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तदस्ति पृथिव्यां वा दिवि देवेषु वा पुनः।  
@@ -1338,6 +1459,11 @@ _न विमुञ्चति दुर्मेधा धृतिः_ २_ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The duties of Brahmanas, Kshatriyas, and Vaisyas, and of Sudras also, O chastiser of foes, are distinguished by (these three) qualities born of nature. Tranquillity, self-restraint, ascetic austerities, purity, forgiveness, rectitude, knowledge, experience, and belief (in an existence hereafter),--these are the duties of Brahmanas, born of (their proper) nature. Bravery, energy, firmness, skill, not flying away from battle, liberality, the bearing of a ruler,--these are the duties of Kshatriyas, born of (their proper) nature.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1409,6 +1535,11 @@ _ज्ञानं_ ७_ विज्ञानमास्तिक्यं_ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Agriculture, tending of cattle, and trade, are the natural duties of Vaisyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायनम्।  
@@ -1447,6 +1578,11 @@ _ज्ञानं_ ७_ विज्ञानमास्तिक्यं_ �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of Sudras also, the natural duty consists in servitude.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1510,6 +1646,11 @@ _ज्ञानं_ ७_ विज्ञानमास्तिक्यं_ �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Every man, engaged in his own duties, attains to perfection.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1589,6 +1730,11 @@ _सहजं_ ४_ कर्म कौन्तेय सदोषमपि न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hear now how one obtains perfection by application to his duties. Him from whom are the movements of all beings, Him by whom all this is pervaded, worshipping him by (the performance of) one's own duty, one obtaineth perfection.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वारम्भा हि दोषेण धूमेनाग्निरिवावृताः ॥ ४८ ॥
@@ -1624,6 +1770,11 @@ _सहजं_ ४_ कर्म कौन्तेय सदोषमपि न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Better is one's own duty though performed faultily than another's duty well-performed. Performing the duty prescribed by (one's own) nature, one incurreth no sin. One must not abandon, O son of Kunti, one's natural duty though tainted with evil, for all actions are enveloped by evil like fire by smoke.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असक्तबुद्धिः सर्वत्र जितात्मा विगतस्पृहः।  
@@ -1652,6 +1803,11 @@ _सहजं_ ४_ कर्म कौन्तेय सदोषमपि न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He whose mind is unattached everywhere, who hath subdued his self, and whose desire hath departed, obtaineth, through renunciation, the supreme perfection of freedom from work.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1709,6 +1865,11 @@ _विविक्तसेवी लघ्वाशी_ ५_ यतवाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Learn from me, only in brief, O son of Kunti, how one, having obtained (this kind of) perfection, attaineth to Brahma which is the supreme end of knowledge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1804,6 +1965,11 @@ _ब्रह्मभूतः_ ४_ प्रसन्नात्मा_ ५_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Endued with a pure mind, and restraining his self by constancy, renouncing sound and other objects of sense, and casting off affection and aversion, he who resideth in a lonely place, eateth little, and restraineth speech, body, and mind, who is ever intent on meditation and abstraction, who hath recourse to indifference, who, abandoning egoism, violence, pride, lust, wrath, and (all) surroundings, hath been freed from selfishness and is tranquil (in mind), becometh fit for assimilation with Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्त्या मामभिजानाति यावान् यश्चास्मि तत्त्वतः।  
@@ -1875,6 +2041,11 @@ _सर्वकर्माण्यपि_ १_ सदा कुर्वा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Becoming one with Brahma, tranquil in spirit, (such a) one grieveth not, desireth not; alike to all beings, he obtaineth the highest devotion to Me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2056,6 +2227,13 @@ _स्वभावजेन कौन्तेय_ ४_ निबद्धः �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By (that) devotion he truly understandeth Me. What I am, and who I am; then understanding Me truly, he entereth into Me forthwith.
+
+Even performing all actions at all times having refuge in Me, he obtaineth, through my favour, the seat that is eternal and imperishable. Dedicating in thy heart all actions to Me, being devoted to Me, resorting to mental abstraction, fix thy thoughts constantly on Me. Fixing thy thoughts on Me, thou wilt surmount all difficulties through my grace. But if from self-conceit thou wilt not listen, thou wilt (then) utterly perish. If, having recourse to self-conceit, thou thinkest--I will not fight,--that resolution of thine would be vain, (for) Nature will constrain thee. That which, from delusion, thou dost not wish to do, thou wilt do involuntarily, bound by thy own duty springing from (thy own) nature. The Lord, O Arjuna, dwelleth in the region of the heart of beings, turning all beings as if mounted on a machine, by his illusive power. Seek shelter with Him in every way, O Bharata.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेव शरणं गच्छ सर्वभावेन भारत।  
@@ -2115,6 +2293,11 @@ _स्वभावजेन कौन्तेय_ ४_ निबद्धः �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through his grace thou wilt obtain supreme tranquillity, the eternal seat. Thus hath been declared to thee by Me the knowledge that is more mysterious than any (other) matter. Reflecting on it fully, act as thou likest. Once more, listen to my supernal words, the most mysterious of all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2182,6 +2365,11 @@ _स्वभावजेन कौन्तेय_ ४_ निबद्धः �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Exceedingly dear art thou to Me, therefore, I will declare what is for thy benefit. Set thy heart on Me, become My devotee, sacrifice to Me, bow down to Me. Then shalt thou come to Me. I declare to thee truly, (for) thou art dear to Me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वधर्मान् परित्यज्य मामेकं शरणं व्रज।  
@@ -2216,6 +2404,13 @@ _स्वभावजेन कौन्तेय_ ४_ निबद्धः �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Forsaking all (religious) duties, come to Me as thy sole refuge.
+
+I will deliver thee from all sins. Do not grieve.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं ते नातपस्काय नाभक्ताय कदाचन।  
@@ -2248,6 +2443,11 @@ _स्वभावजेन कौन्तेय_ ४_ निबद्धः �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is not to be ever declared by thee to one who practiseth no austerities, to one who is not a devotee, to one who never waiteth on a preceptor, nor yet to one who calumniateth Me. He who shall inculcate this supreme mystery to those that are devoted to Me, offering Me the highest devotion, will come to Me, freed from (all his) doubts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2310,6 +2510,11 @@ _स्वभावजेन कौन्तेय_ ४_ निबद्धः �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst men there is none who can do Me a dearer service than he, nor shall any other on earth be dearer to Me than he. And he who will study this holy converse between us, by him will have been offered to Me the sacrifice of knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्येष्यते च य इमं धर्म्यं संवादमावयोः।  
@@ -2341,6 +2546,11 @@ _स्वभावजेन कौन्तेय_ ४_ निबद्धः �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such is my opinion. Even the man who, with faith and without cavil, will hear it (read), even he freed (from re-birth), will obtain of the blessed regions of those that perform pious acts. Hath this, O son of Pritha, been heard by thee with mind undirected to any other objects?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2380,6 +2590,11 @@ _स्वभावजेन कौन्तेय_ ४_ निबद्धः �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hath thy delusion, (caused) by ignorance, been destroyed, O Dhananjaya?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदेतच्छ्रुतं पार्थ त्वयैकाग्रेण चेतसा।  
@@ -2413,6 +2628,11 @@ _स्वभावजेन कौन्तेय_ ४_ निबद्धः �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'My delusion hath been destroyed, and the recollection (of what I am) hath been gained by me, O Undeteriorating one, through thy favour. I am now firm. My doubts have been dispelled. I will do thy bidding.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2457,6 +2677,11 @@ _अर्जुन बोले—_ हे अच्युत! आपकी क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya continued, "Thus I heard this converse between Vasudeva and the high-souled son of Pritha, (that is) wonderful and causeth the hair to stand on end.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्यहं वासुदेवस्य पार्थस्य च महात्मनः।  
@@ -2483,6 +2708,11 @@ _संजय बोले—_ इस प्रकार मैंने श्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through Vyasa's favour heard I this supreme mystery, this (doctrine of) Yoga, from Krishna himself, the Lord of Yoga, who declared it in person.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2519,6 +2749,11 @@ _संजय बोले—_ इस प्रकार मैंने श्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O King recollecting and (again) recollecting this wonderful (and) holy converse of Kesava and Arjuna, I rejoice over and over again. Recollecting again and again that wonderful form also of Hari, great is my amazement, O king, and I rejoice ever more.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् संस्मृत्य संस्मृत्य संवादमिममद्‌भुतम्।  
@@ -2551,6 +2786,13 @@ _तच्च संस्मृत्य संस्मृत्य रूप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thither where Krishna, the Lord of Yoga (is), thither where the great bowman (Partha) is, thither, in my opinion, are prosperity, and victory, and greatness, and eternal justice '"
+
+End of the Bhagavad Gita
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

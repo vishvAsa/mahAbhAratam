@@ -35,6 +35,13 @@ title_full = "229 जरिताका अपने बच्चोंकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Khandava-daha Parva continued)
+
+"Vaisampayana said, 'When the fire blazed forth in the forest of Khandava, the infant birds became very much distressed and afflicted. Filled with anxiety, they saw not any means of escape.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रज्वलिते वह्नौ शार्ङ्गकास्ते सुदुःखिताः।  
@@ -59,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Their mother, the helpless Jarita, knowing that they were too young to escape, was filled with sorrow and wept aloud.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +102,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And she said, 'Oh, the terrible conflagration, illuminating the whole universe and burning the forest down, approacheth towards us, increasing my woe. These infants with immature understanding, without feathers and feet, and the sole refuge of our deceased ancestors, afflict me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमग्निर्दहन् कक्षमित आयाति भीषणः।  
@@ -105,6 +122,11 @@ _जरिता बोली—_ यह भयानक आग इस वनक
 
 कक्षं वनम् ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+‘सप्तार्चिर्द(म)मुनाः शुक्ल’ इत्यभिधानात् शुक्लः वह्निः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,6 +136,11 @@ _जरिता बोली—_ यह भयानक आग इस वनक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Oh, this fire approacheth, spreading fear all around, and licking with its tongue the tallest trees.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +156,11 @@ _जरिता बोली—_ यह भयानक आग इस वनक
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कर्षयन्ति पीडयन्ति । अबर्हा अजातपक्षाः । परायणास्त्रातारः ॥४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अबर्हाश्चरणैर्हीना इत्यत्र अबर्हाः पक्षरहिताः ।
 </details>
 </details>
 
@@ -154,6 +186,11 @@ _जरिता बोली—_ यह भयानक आग इस वनक
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सरणे गमने ॥५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सरणे गमने च इत्यत्र सरणे गमने सरितुं गन्तुम् ।
 </details>
 </details>
 
@@ -215,6 +252,11 @@ _जरिता बोली—_ यह भयानक आग इस वनक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But my unfledged children are incapable of effecting their escape. I myself am not capable of escaping, taking all these with me. Nor am I capable of abandoning them, for my heart is distressed on their account. Whom amongst my sons, shall I leave behind, and whom shall I carry with me? What (act) should I do now that is consistent with duty? What also do you, my infant sons, think? I do not, even by reflection, see any way of escape for you. I shall even cover you with my wings and die with you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तयाना विमोक्षं वो नाधिगच्छामि किंचन।  
@@ -237,6 +279,11 @@ _जरिता बोली—_ यह भयानक आग इस वनक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Your cruel father left me some time before, saying, 'Upon this Jaritari, because he is the eldest of my sons, will my race depend. My second Sarisrikka will beget progeny for the expansion of my ancestors' race. My third, Stamvamitra, will be devoted to asceticism, and my youngest, Drona, will become the foremost of those acquainted with the Vedas.' But how hath this terrible calamity overtaken us! Whom shall I take with me? As I am deprived of judgment what should I do that is consistent with duty?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरितारौ कुलं ह्येतज्ज्येष्ठत्वेन प्रतिष्ठितम्।  
@@ -253,6 +300,11 @@ _जरिता बोली—_ यह भयानक आग इस वनक
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रजायेत प्रजारूपेणेात्पद्येत ॥९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+जरितारौ कुलं हीदम् इत्यत्र जरितारिरिति ज्येष्ठपुत्रस्य नाम । सारिसृकः स्तम्बमित्रः द्रोण इति क्रमेण त्रयाणामनुजानां नाम ।
 </details>
 </details>
 
@@ -282,6 +334,11 @@ _जरिता बोली—_ यह भयानक आग इस वनक
 
 गन्तुं लङ्घितुम् ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कमुपादाय शक्येत इत्यत्र आपत् कस्य उत्तमा कस्य हितकरी, न कस्यापीत्यर्थः । अतः कमुपादाय मया गन्तुं शक्येत ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -296,6 +353,11 @@ _जरिता बोली—_ यह भयानक आग इस वनक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not see, by the exercise of my own judgment, the escape of my children from the fire!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +383,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Unto their mother indulging in these lamentations, the infant ones said. 'O mother, relinquishing thy affection for us, go thou to a place where there is no fire. If we are killed here, thou mayest have other children born to thee. If thou, O mother be killed, we can have no more children in our race. Reflecting upon both these calamities, the time hath come for thee, O mother, to do that which is beneficial to our race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +429,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do not be influenced by affection for thy offspring, which promises to destroy both us and thee. If thou savest thyself, our father, who is even desirous of winning regions of felicity, may have his wishes gratified.'
+
+"Hearing what the infants said.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा त्वं सर्वविनाशाय स्नेहं कार्षीः सुतेषु नः।  
@@ -391,6 +465,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Jarita replied, 'There is a hole here in the ground near to this tree, belonging to a mouse. Enter this hole without loss of time. You shall have then no fear of fire. After ye have entered it, I shall, ye children, cover its mouth with dust.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +516,13 @@ _जरिता बोली—_ मेरे बच्चो! इस वृक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the only means of escape that I see from the blazing fire. Then when the fire will be put out, I shall return hither to remove the dust. Follow my advice if you are to escape from the conflagration.'
+
+"The infant birds replied, 'Without feathers we are but so many balls of flesh. If we enter the hole, certain it is that the carnivorous mouse will destroy us all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -506,6 +592,11 @@ _शाङ्‌र्गक बोले—_ अभी हम बिना प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding this danger before us, we cannot enter this hole. Alas, we do not see any means by which we may escape from the fire or from the mouse. We do not see how our father's act of procreation may be prevented from becoming futile, and how also our mother may be saved. If we enter the hole, the mouse will destroy us; we remain where we are and the sky-ranging fire will destroy us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमग्निर्न नो धक्ष्येत् कथमाखुर्न नाशयेत्।  
@@ -550,6 +641,11 @@ _शाङ्‌र्गक बोले—_ अभी हम बिना प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Reflecting upon both the calamities, a death by fire is preferable to a death by being eaten up. If we are devoured by the mouse within the hole, that death is certainly ignoble, whereas the destruction of the body in fire is approved by the wise.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

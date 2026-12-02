@@ -40,6 +40,11 @@ title = "32 अधर्मन् धर्ममिति"
 
 18.32 That Buddhi is of the nature of Tamas which is 'enveloped in Tamas' and 'reverses every value.' The meaning is that it regards Adharma as Dharma and Dharma as Adharma, existent as non-existent, and non-existent as existent, and higher truth as the lower and the lower truth as the higher, and thus reverses every value.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That is Tāmasa-Reason, Pārtha! which enwrapped in gloom, understands all things pervertedly: Adharma as Dharma (etc).'
+</details>
 </details>
 
 </div>
@@ -98,9 +103,27 @@ to what they are.
 विपर्यवती बुद्धिस्तामसी।
 </details>
 
+
 <details><summary>रामरायः - ३२</summary>
 
 अधर्ममिति। या तमसा आवृता, अत एवाधर्मं धर्ममिति मन्यते, सर्वार्थान् विपरीतांश्च मन्यते, हे पार्थ ! सा बुद्धिस्तामसी। विपरीतबुद्धिस्तामसीत्यर्थः॥३२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+That which, enveloped in darkness, sees adharma as dharma and all things perverted, that intellect, O Pârtha, is Tâmasic.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अधर्ममिति । धर्ममधर्मं कार्यमकार्यमर्थमनर्थं च यया तमसा तमोगुणेनावृतयाऽस्पष्टप्रकाशया बुद्ध्या सर्वार्थान् वैपरीत्येन मन्यते गृह्णाति पुरुषः सा तामसी बुद्धिरित्यर्थः ।  
+धृतेरपि त्रैविध्यं वदन् सात्त्विकीं धृतिमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अधर्ममिति । हे पार्थ ! शास्त्रप्रतिषिद्धमधर्मं शास्त्रविहितं धर्ममिति सर्वानैव ज्ञेयपदार्थान् विपरीतान् या बुद्धिस्तमसा ऽऽवृता सती मन्यते सा बुद्धिः तामसी ।  
+इदानीं धृतेस्त्रैविध्यमाचष्टे—धृत्येति त्रिभिः ।
 </details>
 </details>
 
@@ -117,6 +140,11 @@ to what they are.
 <details><summary>जयतीर्थः</summary>
 
 ॥18.32॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+That Buddhi which, enveloped in Nescience, takes what is unrighteous to be righteous, and all things in the contrary light,—that Buddhi is Tâmasa, O Partha.
 </details>
 </details>
 
@@ -207,6 +235,16 @@ to what they are.
 तमसा by darkness; आवृता enveloped; सर्वार्थान् all things; विपरीतान्
 perverted; च and; बुद्धिः intellect; सा that; पार्थ O Partha; तामसी
 Tamasic (dark).Commentary That intellect which regards righteous acts as evil; and considers right things to be false; which treats everything in a contrary sense and looks upon virtues as if they were vices and takes everything that the scriptures declare to be good as being entirely wrong; is Tamasic. It views all things in a perverted light.Thus; O Arjuna; I have explained to thee the three aspects of the intellect. Now listen to the explanation of the characteristics of the three aspects of firmness.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That understanding which, enveloped in ignorance, regards unrighteousness as righteousness and all things in an inverted way, is Tāmasika, O Pārtha.
+</details>
+
+<details><summary>Telang</summary>
+
+That intelligence, O son of Prithâ! is dark, which shrouded by darkness, understands impiety (to be) piety, and all things incorrectly.
 </details>
 </details>
 

@@ -54,6 +54,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna continued, 'Remaining invisible the Daityas began to fight with the help of illusion. And I too fought with them, resorting to the energy of visible weapons. And the shafts duly discharged from the Gandiva, began to sever their heads at those different places where they were respectively stationed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाण्डीवमुक्ता विशिखाः सम्यगस्त्रप्रचोदिताः ।  
@@ -74,6 +79,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And thus assailed by me in the conflict, the Nivata-Kavachas, all on a sudden withdrawing the illusion, entered into their own city. And when the Daityas had fled, and when all had become visible, I there discovered hundreds and thousands of the slain. And there I saw by hundreds their shivered weapons, ornaments, limbs, and mail.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निवातकवचा वध्यमाना मया युधि।  
@@ -93,6 +103,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the horses could not find room for moving from one place to another; and on a sudden with a bound, they fell to coursing in the sky.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +153,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then remaining invisible, the Nivata-Kavachas covered the entire welkin with masses of crags.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निवातकवचा व्योम संछाद्य केवलम्।  
@@ -157,6 +177,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, other dreadful Danavas, entering into the entrails of the earth, took up horses' legs and chariot-wheels. And as I was fighting, they, hard besetting my horses with rocks, attacked me together with (my) car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +228,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And with the crags that had fallen and with others that were falling, the place where I was, seemed to be a mountain cavern.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वतैरुपचीयद्भिः पतमानैस्तथापरैः ।  
@@ -222,6 +252,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And on myself being covered with crags and on the horses being hard pressed, I became sore distressed and this was marked by Matali.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +284,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on seeing me afraid, he said unto me, 'O Arjuna, Arjuna! be thou not afraid; send that weapon, the thunder-bolt, O lord of men.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लक्षयित्वा च मां भीतमिदं वचनमब्रवीत्।  
@@ -275,6 +315,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing those words of his, I then discharged the favourite weapon of the king of the celestials--the dreadful thunderbolt.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं तस्य तद् वाक्यं श्रुत्वा वज्रमुदीरयम्।  
@@ -294,6 +339,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And inspiring the Gandiva with mantras, I, aiming at the locality of the crags, shot sharpened iron shafts of the touch of the thunder-bolt.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +365,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And sent by the thunder, those adamantine arrows entered into all those illusions and into the midst of those Nivata-Kavachas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मायाश्च ताः सर्वा निवातकवचांश्च तान्।  
@@ -334,6 +389,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And slaughtered by the vehemence of the thunder, those Danavas resembling cliffs, fell to the earth together in masses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +415,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And entering amongst those Danavas that had carried away the steeds of the car into the interior of the earth, the shafts sent them into the mansion of Yama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तर्भूमौ च येऽगृह्णन् दानवा रथवाजिनः।  
@@ -374,6 +439,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that quarter was completely covered with the Nivata-Kavachas that had been killed or baffled, comparable unto cliffs and lying scattered like crags.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +496,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And then no injury appeared to have been sustained either by the horses, or by the car, or by Matali, or by me, and this seemed strange. Then, O king, Matali addressed me smiling, 'Not in the celestials themselves, O Arjuna, is seen the prowess that is seen in thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +558,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And when the Danava hosts had been destroyed, all their females began to bewail in that city, like unto cranes in autumn. Then with Matali I entered that city, terrifying with the rattling of my car the wives of the Nivata-Kavachas. Thereupon, seeing those ten thousand horses like unto peacocks (in hue), and also that chariot resembling the sun, the women fled in swarms. And like unto (the sounds of) rocks falling on a mountain, sounds arose of the (falling) ornaments of the terrified dames.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +624,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(At length), the panic-stricken wives of the Daityas entered into their respective golden places variegated with innumerable jewels.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वित्रस्ता दैत्यनार्यस्ताः स्वानि वेश्मान्यथाविशन्।  
@@ -570,6 +655,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'Beholding that excellent city, superior to the city of the celestials themselves, I asked Matali, saying, 'Why do not the celestials reside in such (a place)?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदद्भुताकारमहं दृष्ट्वा नगरमुत्तमम् ।  
@@ -589,6 +679,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Surely, this appeareth superior to the city of Purandara.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +714,11 @@ _अर्जुन बोले—_ राजन्! इस प्रकार 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thereat, Matali said, 'In days of yore, O Partha, even this was the city of our lord of the celestials. Afterwards the celestials were driven from hence by the Nivata-Kavachas. Having performed the most rigid austerities, they had gratified the Grand-father and had asked (and obtained) the boons--namely, that they might reside here, and that they might be free from danger in wars with the gods.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +760,11 @@ _मातलि बोले—_ पार्थ! पूर्वकालम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Sakra addressed the self-create lord saying, 'Do thou, O lord, desirous of our own welfare do what is proper.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शक्रेण भगवान् स्वयंभूरिति चोदितः  
@@ -685,6 +790,11 @@ _मातलि बोले—_ पार्थ! पूर्वकालम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon, O Bharata, in this matter the Lord commanded (Indra), saying, 'O slayer of foes, in another body, even thou shalt be (the destroyer of the Danavas).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उक्तो भगवता दिष्टमत्रेति भारत  
@@ -704,6 +814,11 @@ _मातलि बोले—_ पार्थ! पूर्वकालम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, in order to slaughter them, Sakra rendered unto thee those weapons. The gods had been unable to slay these, who have been slain by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -725,6 +840,11 @@ _मातलि बोले—_ पार्थ! पूर्वकालम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, in the fullness of time, hadst thou come hither, in order to destroy them and thou hast done so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालस्य परिणामेन ततस्त्वमिह भारत  
@@ -744,6 +864,11 @@ _मातलि बोले—_ पार्थ! पूर्वकालम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of men, with the object that the demons might be killed, Mahendra had conferred on thee the excellent prime energy of these weapons.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -769,6 +894,11 @@ _मातलि बोले—_ पार्थ! पूर्वकालम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna continued, 'After having destroyed the Danavas, and also subdued that city, with Matali I again went to that abode of the celestials.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

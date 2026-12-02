@@ -40,6 +40,11 @@ title = "32 सर्गाणामादिरन्तश्च"
 
 10.32 Those that undergo creation are 'creatures'. Their beginning is the cause. The meaning is that, of the creatures which are being created at all times, I am Myself the creator. Similarly, I am the end, namely the destroyer of everyone of those who are being destroyed at all times. Similarly I am the middle, namely, the sustentation. The meaning is, I am the sustainer of those who are being sustained at all times. Of those who indulge in Jalpa (argument) and Vitanda (perverse criticism) etc., I am the fair reasoning which determines the truth.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'I am, Arjuna! the Beginning, the End, also the Middle of creation. Of sciences, (I am) the Science of ātma; of the debaters, I am the argument.'
+</details>
 </details>
 
 </div>
@@ -172,6 +177,7 @@ this verse.\]-Tr.\]
 तत्त्वाध्यवसायपर्यवसायित्वेन तु वादस्य श्रेष्ठत्वमुक्तमेव।
 </details>
 
+
 <details><summary>रामरायः - ३२</summary>
 
 सर्गाणामिति। सृष्टयः क्रियाः इति यावत्। तासां मध्ये उत्पत्त्यादिक्रियात्रयमीश्वरविभूतिः। गमनभाषणादयः क्रियान्तराणि। ताभ्य उत्कृष्टाः सर्जनरक्षणहरणक्रियाः। न च ‘उद्भवश्च भविष्यता’मित्यनेन पौनरुक्त्यम् , तत्रोद्भवशब्दस्याभ्युदयार्थकत्वात्। 
@@ -194,6 +200,22 @@ this verse.\]-Tr.\]
 
 [[५१३]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Of creations I am the beginning and the middle and also the end; of all knowledges I am the knowledge of the Self, and Vâda of disputants.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सर्गाणामिति । सृज्यन्त इति सर्गा महदादिस्थूलान्ता विकारास्तेषामादिरुपादानकारणमहमेव । घटकरकादेर्मृद्वत् मत्त एव सर्वं समुत्पन्नमित्यर्थः । ‘तस्मात्सर्वमभवत्’ इति श्रुतेः । ननु सर्वविकारकारणत्वेनादौ सत्यपि सद्भावे तव कार्यदशायां सत्ताऽदर्शनात्सावार्म्यं पूर्णत्वं च न संभवतीत्याशङ्कायामाह-मध्यं चैवेति । मृत्कार्ये घटादौ गन्धवत्त्वादेमृद्धर्मस्य संदर्शनान्मृद एव समन्वयस्तेन घटादिसर्वं मृदेव यथा तथा महदादिषु सत्तास्फूर्त्यादेर्मृद्धर्मस्य संदर्शनान्ममैव समन्वयस्तेन सर्वमहमेव यस्मादेवं तस्मात्प्रपञ्चस्य मध्यं चाहमेव विकारात्मना स्थितोऽस्मीति सिद्धम् । ननु विकारात्मना स्थितत्वे तव विकारनाशान्नाशप्रसक्तौ तव सत्ताभावादनित्यत्वमसर्वात्मत्वमपूर्णत्वं च स्यादित्याशङ्कायामाह-अन्तश्चेति । कार्यस्यान्तस्त्वदर्शनलक्षणो यः सोऽप्यहमेव । कल्पितरूपस्य घटस्य नाशे सति तत्कारणस्य तदनुवृत्ताया मृदो नाशाभावादस्त्येव कपालतच्चूर्णानुवृत्ताया मृदः सत्ता तद्वन्महदादिसर्वविकारनाशेपि तत्कारणभूततदनुवृत्तमत्सत्ताया नाशाभावादस्त्येव मम सद्भावो नित्यत्वं सर्वात्म्यं पूर्णत्वं च । यतो विकाराणामादिरन्तश्च मध्यं चाहमेव मदतिरिक्तस्य वस्तुनः प्रमाणतो निरूपयितुमशक्यत्वादत आदित्यादिविभूतयो विष्ण्वादिविभूतिविशेषाश्च सर्वेप्यहमेवेति सिद्धम् । यद्वा ‘सृष्टिस्थित्यन्तकरणीं ब्रह्मविष्णुशिवात्मिकां । ससंज्ञां याति भगवान्नेक एव जनार्दनः’ इतिवचनात्सृज्यन्त इति सर्गाः प्राणिनस्तेषामादिः सृष्टिकारणं ब्रह्माहमेव । अन्तश्च अन्तं करोतीत्यन्तः संहारकर्ता शिवः सोप्यहमेव । तथा मध्यं च । मध्यशब्देनात्र तदुभयमध्यवर्ती स्थितिकर्ता विष्णुर्लक्ष्यते सोप्यहमेवेत्यर्थः । विद्याज्ञानहेतवः सर्वे वेदाः शास्त्राणि च तासां मध्ये मोक्षहेतुत्वादध्यात्मविद्या उपनिषदस्त्वहमेव । प्रवदतां विवादं कुर्वताम् । अत्र प्रवदच्छब्देन वादजल्पवितण्डादयो लक्ष्यन्ते तेषां मध्ये त्वर्थनिर्णयहेतुत्वाद्वादोऽहमित्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सर्गाणामिति । हे अर्जुन ! सृज्यन्त इति सर्गा आकाशादिकार्याणि, तेषामादिः संभूतिः मध्यं स्थितिरन्तः लयश्च अहमेवेत्याह— सर्गाणामिति । न चाहमादिश्च मध्यं चेत्यादावुक्तत्वात्सर्गाणामादिरित्यादि पुनरुक्तिः स्यादिति वाच्यम्, अत्र कार्यविवक्षयोक्तत्वात् । चतुःषष्टिकलाविद्यानामनात्मविषयाणामात्मविद्या ऽहमित्याचष्टे - अध्यात्मविद्येति । मोक्षार्थत्वात् । प्रकर्षेण वदतां वादिनां संबंन्धिन्यो वादजल्पवितण्डा इति तिस्रः कथाः, तासां गुरुशिष्यसंवादो ऽहमित्याह-वाद इति । परमार्थनिर्णयहेतुत्वात् । यत्र प्रमाणतस्तर्कतश्च स्वपक्षः स्थाप्यते परपक्षो दूष्यते सोह जल्पो नाम कथेत्युच्यते । स्वपक्षमेको यत्र स्थापयति अन्यः परपक्षं दूषयति न तु स्वपक्षं स्थापयति सा कथा वितण्डेत्युच्यते । विजिगीष्वोर्वादिनोः जल्पवितण्डाकथे निष्फले भवतः । वादस्तु शिष्याचार्ययोः ब्रह्मात्मतत्त्वनिर्णयहेतुः । अतो मद्भूतित्वं तस्योपपद्यत इत्यर्थः ।  
+अकारद्वंद्वकालधातारो मद्भूतित्वेन ज्ञेया इति स्फुटयति-
+</details>
 </details>
 
 </div>
@@ -210,6 +232,11 @@ this verse.\]-Tr.\]
 
 ॥10.32॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of creations (creatures) I only am the beginning, the end and the middle, O Arjuna; of all the branches of knowledge I am the Adhyatma-Vidya; I am the debate of those that debate;
+</details>
 </details>
 
 </div>
@@ -219,12 +246,18 @@ this verse.\]-Tr.\]
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि,न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.32 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सर्गाणामादिरन्तश्च मध्यं चैवाहमर्जुन ।  
+अध्यात्मविद्या विद्यानां वादः प्रवदतामहम् ॥ ३२ ॥
 </details>
 </details>
 
@@ -315,6 +348,16 @@ and; मध्यम् the middle; च and; एव also; अहम् I; अर
 logic; प्रवदताम् among controversialists; अहम् I.Commentary I am the metaphysics among all sciences. I am knowledge of the Self among all branches of knowledge. I am the argument of dators. I am the logic of disputants. I am the speech of orators.In verse 20 above the Lord says;
 I am the beginning; the middle and the end of the whole movable and immovable creation. Here the whole creation in general is referred to.As the knowledge of the Self leads to the attainment of the final beatitude of life or salvation; it is the chief among all branches of knowledge.Pravadatam By the word controversialists; we should here understand the various kinds of people using various kinds of argumentation in logic such as Vada; Jalpa and Vitanda. Yada is a way of arguing by which one gets at the truth of a certain estion. The aspirants who are free from RagaDvesha and jealousy raise amongst themselves estions and answers and enter into discussions on philosophical problems in order to ascertain and understand the nature of the Truth. They do not argue in order to gain victory over one another. This is Vada. Jalpa is wrangling in which one asserts his own opinion and refutes that of his opponent. Vitanda is idle carping at the arguments of ones opponents. No attempt is made to establish the other side of the estion. In Jalpa and Vitanda one tries to defeat another.
 There is desire for victory.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Of creations I am the beginning, the end, as also the middle, O Arjuna; of sciences I am metaphysics, and I am the constructive reasoning of the controversialists.
+</details>
+
+<details><summary>Telang</summary>
+
+Of created things I am the beginning and the end and the middle also, O Arguna! Among sciences, I am the science of the Adhyâtma, and I am the argument of controversialists.
 </details>
 </details>
 

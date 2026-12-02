@@ -29,6 +29,11 @@ title_full = "016 दुर्योधनकी सेनाका वर्ण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said,--"When the night had passed away, loud became the noise made by the kings, all exclaiming, Array! Array!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रजन्यां व्युष्टायां शब्दः समभवन्महान्।  
@@ -63,6 +68,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'With the blare of conches and the sound of drums that resembled leonine roars, O Bharata, with the neigh of steeds, and the clatter of car-wheels, with the noise of obstreperous elephants and the shouts, clapping of arm-pits, and cries of roaring combatants, the din caused everywhere was very great.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शङ्खदुन्दुभिघौषैश्च सिंहनादैश्च भारत ।  
@@ -92,6 +102,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The large armies of the Kurus and the Pandavas, O king, rising at sunrise, completed all their arrangements.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +159,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then when the Sun rose, the fierce weapons of attack and defence and the coats of mail of both thy sons and the Pandavas, and the large and splendid armies of both sides, became fully visible. There elephants and cars, adorned with gold, looked resplendent like clouds mingled with lightning.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रकाशे सैन्यानि समदृश्यन्त भारत।  
@@ -164,6 +184,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The ranks of cars, standing in profusion, looked like cities. And thy father, stationed there, shone brilliantly, like the full moon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र नागा रथाश्चैव जाम्बूनदपरिष्कृताः।  
@@ -183,6 +208,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the warriors armed with bows and swords and scimitars and maces, javelins and lances and bright weapons of diverse kinds, took up their positions in their (respective) ranks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +260,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And resplendent standards were seen, set up by thousands, of diverse forms, belonging to both ourselves and the foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजाः पदाता रथिनस्तुरगाश्च विशाम्पते।  
@@ -275,6 +310,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And made of gold and decked with gems and blazing like fire, those banners in thousands endued with great effulgence, looked beautiful like heroic combatants cased in mail gazed at those standards, longing for battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चना मणिचित्राङ्गा ज्वलन्त इव पावकाः।  
@@ -315,6 +355,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And many foremost of men, with eyes large as those of bulls endued with quivers, and with hands cased in leathern fences, stood at the heads of their divisions, with their bright weapons upraised.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्यतैरायुधैश्चित्रास्तलबद्धाः कलापिनः ।  
@@ -343,6 +388,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Suvala's son Sakuni, and Salya, Jayadratha and the two princes of Avanti named Vinda and Anuvinda, and the Kekaya brothers, and Sudakshina the ruler of the Kamvojas and Srutayudha the ruler of the Kalingas, and king Jayatsena, and Vrihadvala the ruler of the Kosalas, and Kritavarman of Satwata's race,--these ten tigers among men, endued with great bravery and possessing arms that looked like maces,--these performers of sacrifices with plentiful gifts (to Brahmanas), stood each at the head of an Akshauhini of troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +429,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These and many other kings and princes, mighty car-warriors conversant with policy, obedient to the commands of Duryodhana, all cased in mail, were seen stationed in their respective divisions.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च बहवो दुर्योधनवशानुगाः।  
@@ -406,6 +461,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All of them, cased in black deer-skins, endued with great strength, accomplished in battle, and cheerfully prepared, for Duryodhana's sake, to ascend to the region of Brahma, stood there commanding ten efficient Akshauhinis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +501,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The eleventh great division of the Kauravas, consisting of the Dhartarashtra troops, stood in advance of the whole army. There in the van of that division was Santanu's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकादशी धार्तराष्ट्रा कौरवाणां महाचमूः।  
@@ -467,6 +532,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With his white head-gear, white umbrella, and white mail, O monarch, we beheld Bhishma of unfailing prowess look like the risen moon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतोष्णीषं श्वेतहयं श्वेतवर्माणमच्युतम् ।  
@@ -487,6 +557,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+His standard bearing the device of a palmyra of gold himself stationed on a car made of silver, both the Kurus and the Pandavas beheld that hero looking like the moon encircled by white clouds. The great bowmen amongst the Srinjayas headed by Dhrishtadyumna, (beholding Bhishma) looked like little animals when they would behold a mighty yawning lion. Indeed, all the combatants headed by Dhrishtadyumna repeatedly trembled in fear. These, O king, were the eleven splendid divisions of thy army. So also the seven divisions belonging to the Pandavas were protected by foremost of men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -567,6 +642,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, the two armies facing each other looked like two oceans at the end of the Yuga agitated by fierce Makaras, and abounding with huge crocodiles.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उन्मत्तमकरावर्तौ महाग्राहसमाकुलौ ॥ २६ ॥  
@@ -592,6 +672,15 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Never before, O king, did we see or hear of two such armies encountering each other like these of the Kauravas.' [^g6_6_16_1_n1] [^g6_6_16_1_n2]
+
+[^g6_6_16_1_n1]: Literally, "in Indra's abodes," i.e. Amaravati.
+
+[^g6_6_16_1_n2]: A Kshatriya failing bravely in fight at once goes to the highest regions of bliss.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

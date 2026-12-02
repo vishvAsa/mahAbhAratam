@@ -33,6 +33,11 @@ title_full = "095 दुर्योधनके अनुरोध और भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "After that great battle, king Duryodhana, approaching Ganga's son and saluting him with humility, began to narrate to him all that had happened about the victory won by Ghatotkacha and his own defeat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् महति संक्रन्दे राजा दुर्योधनस्तदा।  
@@ -72,6 +77,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That invincible warrior, O king, sighing repeatedly, said these words unto Bhishma, the grandsire of the Kurus, 'O lord, relying upon thee, as Vasudeva hath been (relied upon) by the foe, a fierce war hath been commenced by me with the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रवीच्च तदा राजन् भीष्मं कुरुपितामहम् ॥ ३ ॥  
@@ -101,6 +111,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These eleven Akshauhinis of celebrated troops that I have, are, with myself, obedient to thy command, O chastiser of foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकादश समाख्याता अक्षौहिण्यश्च या मम।  
@@ -120,6 +135,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O tiger among the Bharatas, though thus situated, yet have I been defeated into battle by the Pandava warriors headed by Bhimasena relying upon Ghatotkacha. It is this that consumeth my limbs like fire consuming dry tree.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +168,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O blessed one, O chastiser of foes, I therefore, desire, through thy grace, O grandsire, to slay Ghatotkacha myself, that worst of Rakshasas, relying upon thy invincible self. It behoveth thee to see that wish of mine may be fulfilled.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +203,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of the king, that foremost one among the Bharatas, viz., Bhishma, the son of Santanu, said these words unto Duryodhana, 'Listen, O king, to these words of mine that I say unto thee, O thou of Kuru's race, about the way in which thou, O chastiser of foes, shouldst always behave.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +249,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One's own self, under all circumstances, should be protected in battle, O repressor of foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मा रक्ष्यो रणे तात सर्वावस्थास्वरिंदम।  
@@ -245,6 +280,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou shouldst always, O sinless one, battle with king Yudhishthira--the Just, or with Arjuna, or with the twins, or with Bhimasena. Keeping the duty of a king before himself, a king striketh a king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेन यमाभ्यां वा भीमसेनेन वा पुनः।  
@@ -267,6 +307,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Myself, and Drona, and Kripa, and Drona's son, and Kritavarman of the Satwata race, and Salya, and Somadatta's son, and that mighty car-warrior Vikarna, and thy heroic brothers headed by Dussasana, will all, for thy sake, battle against that mighty Rakshasas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +345,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or if thy grief on account of that fierce prince of the Rakshasas be too great, let this one proceed in battle against that wicked warrior, that is to say, king Bhagadatta who is equal unto Purandara himself in fight'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रौद्रे तस्मिन् राक्षसेन्द्रे यदि तेऽनुशयो महान्।  
@@ -331,6 +381,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having said this much unto the king, the grandsire skilled in speech then addressed Bhagadatta in the presence of the (Kuru) king, saying, 'Proceed quickly, O great monarch, against that invincible warrior, viz., the son of Hidimva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +440,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Resist in battle, with care, and in view of all the bowmen, that Rakshasa of cruel deeds, like Indra in days of old resisting Taraka. Thy weapons are celestial. Thy prowess also is great, O chastiser of foes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसं क्रूरकर्माणं यथेन्द्रस्तारकं पुरा ॥ १८ ॥  
@@ -413,6 +473,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In days of old many have been the encounters that thou hadst with Asura, O tiger among kings, thou art that Rakshasa's match in great battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +522,13 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Strongly supported by thy own troops, slay, O king, that bull among Rakshasas'. Hearing these words of Bhishma the generalissimo (of the Kaurava army), Bhagadatta specially set out with a leonine roar facing the ranks of the foe.
+
+Beholding him advance towards them like a mass of roaring clouds, many mighty car-warriors of the Pandava army proceeded against him, inflamed with wrath. They were Bhimasena, and Abhimanyu and the Rakshasa Ghatotkacha; and the sons of Draupadi, and Satyadhriti, and Kshatradeva, O sire, and the rulers of the Chedis, and Vasudana, and the king of the Dasarnas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमाद्रवन्तं सम्प्रेक्ष्य गर्जन्तमिव तोयदम्।  
@@ -489,6 +561,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhagadatta then, on his elephant named Supratika, rushed against them. Then commenced a fierce and awful battle between the Pandavas and Bhagadatta, that increased the population of Yama's kingdom.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुप्रतीकेन तांश्चापि भगदत्तोऽप्युपाद्रवत् ॥ २४ ॥  
@@ -517,6 +594,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Shafts of terrible energy and great impetuosity, shot by car-warriors, fell, O king, on elephants and cars.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -558,6 +640,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Huge elephants with rent temples and trained (to the fight) by their guides, approaching fell upon one another fearlessly. Blind (with fury) in consequence of the temporal juice trickling down their bodies, and excited with rage, attacking one another with their tusks resembling stout bludgeons, they pierced one another with the points of those weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मदान्धा रोषसंरब्धा विषाणाग्रैर्महाहवे ।  
@@ -577,6 +664,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Graced with excellent tails, and ridden by warriors armed with lances, steeds, urged by those riders fell fearlessly and with great impetuosity upon one another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +716,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And foot-soldiers, attacked by bodies of foot-soldiers with darts and lances, fell down on the earth by hundreds and thousands.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथिनश्च रथै राजन् कर्णिनालीकसायकैः।  
@@ -643,6 +740,13 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And car-warriors upon their cars, slaughtering heroic adversaries in that battle by means of barbed arrows and muskets and shafts, uttered leonine shouts.
+
+And during the progress of the battle making the hair stand on end, that great bowman, viz., Bhagadatta, rushed towards Bhimasena, on his elephant of rent temples and with juice trickling down in seven currents and resembling (on that account) a mountain with (as many) rillets flowing down its breast after a shower.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +787,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he came, O sinless one, scattering thousands of arrows from the head of Supratika (whereon he stood) like the illustrious Purandara himself on his Airavata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,6 +853,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Bhagadatta afflicted Bhimasena with that arrowy shower like the clouds afflicting the mountain breast with torrents of rain on the expiry of summer. That mighty bowman Bhimasena, however, excited with rage, slew by his arrowy showers the combatants numbering more than a hundred, that protected the flanks and rear of Bhagadatta. Beholding them slain, the valiant Bhagadatta, filled with rage, urged his prince of elephants towards Bhimasena's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान्‌ दृष्ट्‌वा निहतान् क्रुद्धो भगदत्तः प्रतापवान्।  
@@ -763,6 +877,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That elephant, thus urged by him, rushed impetuously like an arrow propelled from the bowstring towards Bhimasena, that chastiser of foes. Beholding that elephant advancing, the mighty car-warriors of the Pandava army, placing Bhimasena at their head, themselves rushed towards it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -807,6 +926,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those warriors were the (five) Kekaya princes, and Abhimanyu, and the (five) sons of Draupadi and the heroic ruler of the Dasarnas, and Kshatradeva also, O sire, and the ruler of the Chedis, and Chitraketu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केकयाश्चाभिमन्युश्च द्रौपदेयाश्च सर्वशः ।  
@@ -838,6 +962,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And all these mighty warriors came, inflamed with anger, and exhibiting their excellent celestial weapons. And they all surrounded in anger that single elephant (on which their adversary rode). Pierced with many shafts, that huge elephant, covered with gore flowing from his wounds, looked resplendent like a prince of mountain variegated with (liquified) red chalk (after a shower).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विद्धो बहुभिर्बाणैर्व्यरोचत महाद्विपः ॥ ४२ ॥  
@@ -863,6 +992,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ruler of the Dasarnas then, on an elephant that resembled a mountain, rushed towards Bhagadatta's elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +1024,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That prince of elephants, however, viz., Supratika, bore (the rush of) that advancing compeer like the continent bearing (the rush of) the surging sea.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमापतन्तं समरे गजं गजपतिः स च ॥ ४४ ॥  
@@ -915,6 +1054,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that elephant of the high souled king of the Dasarnas thus resisted, even the Pandava troops, applauding, cried out 'Excellent, excellent!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -942,6 +1086,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then that best of kings, viz., the ruler of the Pragjyotishas, excited with rage, sped four and ten lances at that elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्राग्ज्योतिषः क्रुद्धस्तोमरान् वै चतुर्दश ॥ ४६ ॥  
@@ -968,6 +1117,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These, speedily penetrating through the excellent armour, decked with gold, that covered the animal's body, entered into it, like snakes entering anthills.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्म मुख्यं तनुत्राणं शातकुम्भपरिष्कृतम् ॥ ४७ ॥  
@@ -993,6 +1147,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Deeply pierced and exceedingly pained, that elephant, O chief of the Bharatas, its fury quelled, speedily turned back with great force.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1046,6 +1205,13 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it fled away with great swiftness, uttering frightful shrieks, and crushing the Pandava ranks like the tempest crushing trees with its violence.
+
+After that elephant was (thus) vanquished, the mighty car-warriors of the Pandava army, uttering loud leonine shouts, approached for battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् पराजिते नागे पाण्डवानां महारथाः ॥ ५० ॥  
@@ -1071,6 +1237,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Placing Bhima at their head, they rushed at Bhagadatta scattering diverse kinds of arrows and diverse kinds of weapons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1098,6 +1269,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing the fierce shouts, O king, of those advancing warriors swelling with rage and vengeance, that great bowman Bhagadatta, filled with rage and perfectly fearless, urged his own elephant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1128,6 +1304,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That prince of elephants then, thus urged with the hook and the toe, soon assumed the form of the (all-destructive) Samvarta fire (that appears at the end of the Yuga). Crushing crowds of cars and (hostile) compeers and steeds with riders, in that battle, it began, O king, to turn hither and thither.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्‌कुशाङ्‌गुष्ठनुदितः स गजप्रवरो युधि।  
@@ -1150,6 +1331,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Filled with rage it also crushed foot-soldiers by hundreds and thousands. Attacked and agitated by that elephant, that large force of the Pandavas shrank in dimensions, O king, like a piece of leather exposed to the heat of fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1204,6 +1390,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding, then the Pandava array broken by the intelligent Bhagadatta, Ghatotkacha, of fierce mien, O king, with blazing face and eyes red as fire, filled with rage, rushed towards him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भग्नं तु स्वबलं दृष्ट्‌वा भगदत्तेन धीमता ॥ ५७ ॥  
@@ -1256,6 +1447,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Assuming a terrible form and burning with wrath, he took up a bright dart capable of riving the very hills. Endued with great strength, he forcibly hurled that dart that emitted blazing flames from every part desirous of slaying that elephant.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जग्राह विमलं शूलं गिरीणामपि दारणम् ॥ ५९ ॥  
@@ -1282,6 +1478,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding it coursing towards him with great impetuosity, the ruler of the Pragjyotishas sped at it a beautiful but fierce and sharp arrow with a crescent head. Possessed of great energy he cut off that dart with that arrow of his. Thereupon that dart, decked with gold, thus divided in twain, dropped down on the ground, like the bolt of heaven, hurled by Indra, flashing through the welkin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1341,6 +1542,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding that dart (of his adversary), O king, divided in twain and fallen on the ground, Bhagadatta took up a large javelin furnished with a golden staff and resembling a flame of fire in effulgence, and hurled it at the Rakshasa, saying, 'Wait, Wait'.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूलं निपतितं दृष्ट्‌वा द्विधा कृत्तं च पार्थिवः ॥ ६३ ॥  
@@ -1370,6 +1576,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Seeing it coursing towards him like the bolt of heaven through the welkin, the Rakshasa jumped up and speedily seizing it uttered a loud shout.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामापतन्तीं सम्प्रेक्ष्य वियत्स्थामशनीमिव ।  
@@ -1389,6 +1600,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And quickly placing it against his knee, O Bharata, he broke it in the very sight of all the kings. All this seemed exceedingly wonderful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1415,6 +1631,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that feat achieved by the mighty Rakshasa, the celestials in the firmament, with the Gandharvas and the Munis, were filled with wonder. And the Pandava warriors also, headed by Bhimasena, filled the earth with cries of 'Excellent, Excellent'.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1456,6 +1677,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing, however, those loud shouts of the rejoicing Pandavas, that great bowman, viz., the valiant Bhagadatta, could not bear it (coolly).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु श्रुत्वा महानादं प्रहृष्टानां महात्मनाम्।  
@@ -1476,6 +1702,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Drawing his large bow whose effulgence resembled that of Indra's bolt, he roared with great energy at the mighty car-warriors of the Pandava army, shooting at the same time many bright arrows of great sharpness and possessed of the effulgence of fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विस्फार्य महच्चापमिन्द्राशनिसमप्रभम् ।  
@@ -1495,6 +1726,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he pierced Bhima with one arrow, and the Rakshasa with nine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1518,6 +1754,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he pierced Abhimanyu with three, and the Kekaya brothers with five. And with another straight arrow shot from his bow drawn to its fullest stretch, he pierced, in that battle, the right arm of Kshatradeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युं त्रिभिश्चैव केकयान् पञ्चभिस्तथा।  
@@ -1540,6 +1781,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thereupon the latter's bow with arrow fixed on the bowstring dropped down from his hand. And he struck the five sons of Draupadi with five arrows. And from wrath, he slew the steeds of Bhimasena. And with three shafts winged with feathers, he cut down Bhimasena's standard bearing the device of a lion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदेयांस्ततः पञ्च पञ्चभिः समताडयत्।  
@@ -1559,6 +1805,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And with three other shafts he pierced Bhima's charioteer.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1580,6 +1831,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deeply pierced by Bhagadatta in that battle, and exceedingly pained, Visoka thereupon, O chief of the Bharatas, sat down on the terrace of the car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गाढविद्धो व्यथितो रथोपस्थ उपाविशत्।  
@@ -1599,6 +1855,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then, O king, that foremost of car-warriors, viz., Bhima, thus deprived of his car, quickly jumped down from his large vehicle taking up his mace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1625,6 +1886,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding him with mace upraised and looking like a crested hill, all thy troops, O Bharata, became filled with great fear.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुद्यतगदं दृष्ट्‌वा सशृङ्गमिव पर्वतम्।  
@@ -1646,6 +1912,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Just at this time that son of Pandu who had Krishna for his charioteer, O king, slaughtering the foe on all sides as he came, appeared at that spot where those tigers among men, those mighty car-warriors, viz., Bhimasena and Ghatotkacha, sire and son, were engaged with the ruler of the Pragjyotishas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1669,6 +1940,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding his brothers, those mighty car-warriors, engaged in battle, that son of Pandu quickly commenced to fight, profusely scattering his shafts, O chief of the Bharatas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा च पाण्डवो भ्रातॄन् युध्यमानान् महारथान्।  
@@ -1688,6 +1964,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then that mighty car-warrior, viz., king Duryodhana, speedily urged on a division of his troops abounding with cars and elephants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1709,6 +1990,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Towards that mighty division of the Kauravas thus advancing with impetuosity, Arjuna of white steeds rushed with great impetuosity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामापतन्तीं सहसा कौरवाणां महाचमूम्।  
@@ -1728,6 +2014,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhagadatta also, upon that elephant of his, O Bharata, crushing the Pandava ranks, rushed towards Yudhishthira.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1749,6 +2040,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then commenced a fierce battle between Bhagadatta, O sire, and the Panchalas, the Srinjayas, and the Kekayas, with upraised weapons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदाऽऽसीत् सुमहद् युद्धं भगदत्तस्य मारिष।  
@@ -1768,6 +2064,11 @@ _संजय कहते हैं—_ महाराज! शत्रुओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Bhimasena, in that battle told both Kesava and Arjuna in detail about the slaughter of Iravat as it had occurred."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -42,6 +42,11 @@ title = "08 नैव किञ्चित्करोमीति"
 
 5.8 - 5.9 Thus he who knows the truth concerning the self should reflect in mind that the ear and the other organs of sensation (Jnanendriyas) as also organs of action (Karmendriyas) and the vital currents (the Pranas) are occupied with their own respective objects. Thus he should know, 'I do not do anything at all.' He should reflect, 'My intrinsic nature is one of knowledge. The sense of agency comes because of the association of the self with the senses and the Pranas which are rooted in Karma. It does not spring from my essential nature.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘Knowing that the senses abide in their appropriate objects, the truth-seeing yukta (karma-yogī), shall reflect (thus): ‘naught, do I do,’ though he be seeing or hearing, touching or smelling, eating or walking, sleeping or breathing, talking ‘answering’footnote{Answering means answering the calls of nature, and other excretions from the body.} or grasping, opening the eyes or closing (them).’footnote{Cp. Īṣa-Up.º 2 ‘Kurvann-ev-eha karmāṇi etc.’}
+</details>
 </details>
 
 </div>
@@ -141,9 +146,15 @@ even after knowing that no water exists there!
 संबन्धः।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 नैवेति। तत्त्वविद् युक्तःसन् पश्यन् , शृण्वन् , स्पृशन् , जिघ्रन् , अश्नन् , गच्छन् , स्वपन् , श्वसन् , प्रलपन् , विसृजन् , गृह्णन् , उन्मिषन् , निमिषन्नपि इन्द्रियाणि इन्द्रियार्थेषु वर्तन्त इति धारयन् सन् ‘अहं किञ्चिन्न करोम्येव’ इति मन्येत इति श्लोकद्वयान्वयः। दर्शनं चक्षुरिन्द्रियकर्म, न त्वात्मनः। श्रवणं श्रोत्रेन्द्रियकर्म, स्पर्शनं त्वगिन्द्रियस्य कर्म, घ्राणं घ्राणेन्द्रियस्य कर्म, अशनं वक्त्रस्य, गमनं पादस्य, स्वपनमन्तःकरणस्य, अन्तःकरणोपरमस्यैव स्वापत्वात् , श्वसनं प्राणवायोः, प्रलपनं वागिन्द्रियस्य, विसर्जनं पायोः, ग्रहणं हस्तयोः, उन्मेषनिमेषौ पक्ष्मणोः`-`इति विवेकः॥८॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+‘I do nothing at all’; thus should the truth-knower think, steadfast,—though seeing, hearing, touching, smelling, eating, going, sleeping, breathing, speaking, letting go, seizing, opening and closing the eyes,—remembering that the senses move among sense-objects,
 </details>
 </details>
 
@@ -163,6 +174,11 @@ even after knowing that no water exists there!
 इत्यादिनाविशुद्धात्मा इत्यादिना च स्पष्टीकृतत्वात् **पुनरि**ति। स्पष्टं
 च प्रागनुक्तसङ्कल्पत्यागस्याभिधानात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+He who is in the path of Yoga and knows the truth, when he sees, hears, feels, smells, eats, walks, sleeps, breathes, talks, leaves, takes, raises the eyelids, or closes them, should consider that the senses go to their objects, and think, "I do nothing at all."
+</details>
 </details>
 
 </div>
@@ -172,12 +188,18 @@ even after knowing that no water exists there!
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥5.7 5.11॥ योगयुक्त इत्यादि आत्मसिद्धये इत्यन्तम्। सर्वभूतानामात्मभूतः आत्मा यस्य स सर्वमपि कुर्वाणो न लिप्यते अकरणप्रतिषेधारूढत्वात्। अत एव दर्शनादीनि कुर्वन्नपि असौ एवं धारयति प्रतिपत्तिदार्ढ्येन निश्चिनुते चक्षुरादीनामिन्द्रियाणां यदि स्वविषयेषु प्रवृत्तिः मम किमायातम् न हि अन्यस्य कृतेनापरस्य +++(S अन्यस्य कृतेनान्यस्य अन्यकृतेन परस्य)+++ लेपः इति। तदेव ब्रह्मणि कर्मणां समर्पणम्। अत्र चिह्नम् अस्य गतसङ्गता। अतो न लिप्यते। योगिनश्च केवलैः सङ्गरहितैः परस्परानपेक्षिभिश्च कायादिभिः कुर्वन्ति कर्माणि सङ्गाभावात्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 5.8 See Comment under 5.11
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नैव किञ्चित्करोमीति योक्तो मन्येत तत्त्ववित् ।  
+पश्यञ्शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छञ्श्वसन्स्वपन् ॥ ८ ॥
 </details>
 </details>
 
@@ -277,6 +299,16 @@ breathing.
 centred (in the Self); मन्येत should think; तत्त्ववित् the knower of Truth; पश्यन् seeing; श्रृण्वन् hearing; स्पृशन् touching; जिघ्रन्
 smelling; अश्नन् eating; गच्छन् going; स्वपन् sleeping; श्वसन्
 breathing.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The man of selfless action, who knows the Truth, thinks, 'I am not doing anything,' even while seeing, hearing, touching, smelling, eating, going, sleeping, breathing, speaking, excreting, grasping, and opening and closing of the eyelids, believing that the senses rest in the sense-objects.
+</details>
+
+<details><summary>Telang</summary>
+
+The man of devotion, who knows the truth, thinks he does nothing at all, when he sees, hears, touches, smells, eats, move-b, sleeps, breathes, talks, throws out, takes, opens or closes the eyelids; he holds that the senses deal with the objects of the senses.
 </details>
 </details>
 

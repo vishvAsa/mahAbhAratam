@@ -29,6 +29,11 @@ title_full = "213 प्राणवायुकी स्थितिका व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana enquired, 'How is it that fire (vital force) in combination with the earthly element (matter), becomes the corporeal tenement (of living creatures), and how doth the vital air (the breath of life) according to the nature of its seat (the muscles and nerves) excite to action (the corporeal frame)?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवं धातुमासाद्य शारीरोऽग्निः कथं भवेत्।  
@@ -58,6 +63,11 @@ _ब्राह्मणने पूछा—_ व्याध! शरीर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Markandeya said, 'This question, O Yudhishthira, having been put to the Brahmana by the fowler, the latter, in reply, said to that high-minded Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +121,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(The fowler said):--The vital spirit manifesting itself in the seat of consciousness, causes the action of the corporeal frame. And the soul being present in both of them acts (through them). The past, the present and the future are inseparably associated with the soul. And it is the highest of a creature's possessions; it is of the essence of the Supreme Spirit and we adore it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतं भव्यं भविष्यं च सर्वं प्राणे प्रतिष्ठितम्।  
@@ -140,6 +155,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is the animating principle of all creatures, and it is the eternal purusha (spirit).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स जन्तुः सर्वभूतात्मा पुरुषः स सनातनः।  
@@ -157,6 +177,15 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 सः चिद्विज्ञानप्राणानां सङ्घातो जन्तुः समष्टिजीवः सर्वेषां भूतानां कार्यकारणरूपाणामात्मा चेतयिता सनातनः पुरुषः परं ब्रह्म च स एव निरस्तोपाधिः सन् स एवोपाधिपक्षपाती सन् महदाद्यात्मा भवति । विषयश्च शब्दादिः स एव । एतेन पतिः पृथिव्या अयमिति द्वितीयः पादो व्याख्यातः । अयं चिद्विज्ञानप्राणसङ्घातः पृथिव्याः क्षेत्रस्येति श्रुतिपदयोरर्थः ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रज एषां प्रवर्तकम् इत्यत्र प्रवर्तकं विषयेषु प्रवर्तकम् ।
+
+निर्विवित्सोऽनसूयक इत्यत्र निर्विवित्सः निःसंशयः ।
+
+वैराण्यस्य इत्यत्र अस्य लोकवृत्तस्य वैराण्येव रूपम्, तच्च पूर्वं प्रथममेव प्रवर्तते । अहङ्कारः अहङ्कारवान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -167,6 +196,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It is great and it is the intelligence and the ego, and it is the subjective seat of the various properties of elements.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +245,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus while seated here (in a corporeal frame) it is sustained in all its relations external or internal (to matter or mind) by the subtle ethereal air called prana, and thereafter, each creature goes its own way by the action of another subtle air called Samana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं त्विह स सर्वत्र प्राणेन परिपाल्यते।  
@@ -226,6 +265,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 एवमिति सर्वत्र अन्तर्बहिश्च स्थितं सर्वं प्राणेन देहलीदीपवन्मध्यस्थेन आन्तरं विज्ञानं बाह्यं देहेन्द्रियादिकं च पाल्यत इत्यर्थः । अपां रेतांसि जिन्वतीत्यन्तपादं व्याचष्टे पृष्ठत इत्यादिना । 'अन्नमयं हि सोम्य मन आपो मयः प्राणस्तेजोमयी वाक्' इति श्रुतेः साक्षात् परम्परया वा प्राणमनइन्द्रियाण्यपां रेतांसि जिन्वति तर्पयति सङ्घातात्मेति श्रुतिपदानामर्थः । पृष्ठतः उपाध्यावेशाज्जीवत्वप्राप्त्यनन्तरम् । समानेन इत्थं भावे तृतीया । स्वां स्वां पृथक् गम्यां गतिम् आश्रितो भवति । समानवायुत्वं प्राप्तः पावकं जाठरमाश्रितः सन् बस्तिमूलं मूत्राशयं गुदं पुरीषाश्रयं च जाठरस्थः समानो शितपीतादिकं पाचयित्वा पानरूपी भूत्वा स्वं स्वं स्थानं नयतीत्यर्थः । श्लोकद्वयम् ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ततोऽस्य सर्वद्वन्द्वानि इत्यत्र सर्वद्वन्द्वानि अस्य निरस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -235,6 +279,13 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And this latter transforming itself into Apana air, and supported by the head of the stomach carries the refuse matter of the body, urine &c, to the kidneys and intestines.
+
+That same air is present in the three elements of effort, exertion and power, and in that condition it is called Udana air by persons learned in physical science, and when manifesting itself by its presence at all the junctional points of the human system, it is known by the name Vyana. And the internal heat is diffused over all the tissues of our system, and supported by these kinds of air, it transforms our food and the tissues and the humours of our system. And by the coalition of Prana and other airs, a reaction (combination) ensues, and the heat generated thereby is known as the internal heat of the human system which causes the digestion of our food. The Prana and the Apana air are interposed within the Samana and the Udana air. And the heat generated by their coalition causes the growth of the body (consisting of the seven substances, bones, muscles, &c). And that portion of its seat extending to as far as the rectum is called Apana; and from that arteries arise in the five airs Prana, &c. The Prana air, acted on by the heat strikes against the extremity of the Apana region and then recoiling, it reacts on the heat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +328,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 कर्म गमनादि । प्रयत्नस्तदनुकूला चेष्टा । बलं भारोद्यमनादौ सामर्थ्यम् । विदुषः सकाशात् श्रुत्वेति शेषः ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रयतत्वाद्विजातीनाम् इत्यत्र द्विजातीनां दमेन ब्राह्मणयोग्यदमेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -307,6 +363,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Above the navel is the region of undigested food and below it the region of digestion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धातुष्वग्निस्तु विततः स तु वायुसमीरितः।  
@@ -332,6 +393,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Prana and all other airs of the system are seated in the navel. The arteries issuing from the heart run upwards and downwards, as also in oblique directions; they carry the best essence of our food, and are acted upon by the ten Prana airs.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणानां संनिपातात् तु संनिपातः प्रजायते।  
@@ -346,6 +412,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कथं वर्तयतेऽनिल इति पृष्टं तत्राह प्राणानामिति । सन्निपातः सङ्घर्षस्तज्ज ऊष्माग्निर्जाठरो भवति ॥११॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्राणानां सन्निपातात् इत्यत्र सन्निपातात् सम्यक् निपातात् इतस्ततः सञ्चरणात् सन्निपातः सन्निपाताख्यो व्याधिः । सोष्मा उष्मणा उष्णेन सहितः सः वायुः अग्निरिति ज्ञेयः ।
 </details>
 </details>
 
@@ -374,6 +445,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 सन्निपातं व्याकरोति समानेति । नाभिस्थं समानं हृदिस्थः प्राण एति । गुदस्थोऽपानः कण्ठस्थमुदानमेति । तेन प्राणापानसमानानां नाभिदेशे सङ्घर्षेण समर्थितो निष्पादितः अधिष्ठानं सप्तधातुमयं शरीरं सम्यक् पचति वृद्ध्यादि परिणामं नयति ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समन्वित इत्यत्र सं सम्यक् अनु अनुकूलतया इतः प्राप्तः पावकः अधिष्ठानं देहम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -398,6 +474,13 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अस्य पावकस्य पायुपर्यन्तो गुदप्रवेशो गुदसंशितोऽपानो भवति । स्त्रोतांसि नाडीमार्गाः तस्मादपानात् प्राणेषु प्राणादिषु पञ्चसु प्राणादिभ्यः पावकोत्पत्तिः पावकाच्चापानद्वारा प्राणाद्युत्पत्तिर्भवतीति प्रघट्टकार्थः ॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तस्यापि वायुपर्यन्त इत्यत्र तस्य पावकस्य गुणसञ्जितः गुण इति  
+सञ्जितः उष्णस्पर्शः वायुपर्यन्तः यावति वायुः सञ्चरति तावत्पर्यन्तं विद्यमानः । स्रोतांसि स्वेदरूपस्रोतांसि ।  
+पिता माताऽग्निरात्मा च इत्यत्र आत्मा परमात्मा ।
 </details>
 </details>
 
@@ -449,6 +532,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 जाठरानरोधे सर्वेषामिन्द्रियाणां निरोधो भवतीत्याशयेनाह पक्केति । पक्वाशयः पक्कान्नस्थानमामाशयः । अपक्वान्नस्थानं नाभिमध्ये इति तात्स्थ्याज्जाठरः प्राणा इन्द्रियाणि प्रतिष्ठिताः लीना भवन्तीत्यर्थः ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पक्वाशयस्त्वधो नाभ्याम् इत्यत्र सः अग्निः नाभ्यामधः नाभेरधश्च पक्वस्य अन्नस्य आशयः स्थानम् । ऊर्ध्वं नाभेरूर्ध्वं आत्मानः परमात्मनः आशयः आश्रयभूतः । ऽतस्याः शिखाया मध्ये परमात्मा व्यवस्थितःऽ इति श्रुतेः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -474,6 +562,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 सर्वे रसाः हृदयात् हृदयं प्राप्य दशभिः प्राणैः प्रेरिताः ते च प्राणादयः पञ्च नागकूर्मकृकलदेवदत्तधनञ्जयाश्च पञ्च ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दशप्राणप्रचोदिता इत्यत्र दशप्राणैः व्यानाख्यप्राणस्य दशरूपैः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -484,6 +577,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This is the way by which patient Yogins who have overcome all difficulties, and who view things with an impartial and equal eye, with their souls seated in the brain, find the Supreme Spirit, the Prana and the Apana airs are thus present in the body of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +634,13 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 न केवलं प्राणरोध एव पुरुषार्थः किन्तु तत् साध्यं विज्ञानमित्याह एकादशेत्यादिना । 'स प्राणन्नेव प्राणो नाम भवति वदन् वाक् पश्यन् चक्षुः शृण्वन् श्रोत्रं मन्वानो मनः' इति श्रुतेरेकादश विकारा लिङ्गशरीरं तदात्मा तत्तादात्म्यं गतः । यद्यपि पञ्चप्राणमनोबुद्धिदशेन्द्रियसमन्वितम् । अपञ्चीकृतभूतोऽत्थं सूक्ष्माङ्गं भोगसाधनम्' इति सप्तदशात्मकं लिङ्गम् । तथापि मनसि बुद्धेर्दशेन्द्रियेषु सामान्या करणवृत्तिः । प्राणाद्या वायवः । पञ्चेति साङ्ख्यमतेन प्राणपञ्चकस्य चान्तर्भावं विवक्षित्वा एकादश विकारात्मेति ज्ञेयम् । कलाः षोडश । प्राणः श्रद्धा खं वायुर्ज्योतिरापः पृथिवीन्द्रियं मनोऽन्नं वीर्यं तपो मन्त्राः कर्म लोका नाम चेति एतासां सम्भारेण सम्भृतः कलारूपोपाधिना मूर्तिहीनमपि मूर्तिमन्तं सूक्ष्मस्थूलदेहवन्तमात्मानं विद्धि विजानीहि । ज्ञानसाधनमाह नित्यमिति । योगेन जित आत्मा बुद्धिर्येन तमात्मानमित्युत्तरादपकृष्यते ॥१८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विद्धि वै प्राणमात्मनि इत्यत्र आत्मनि जीवे प्राणम् ऊर्ध्वाधःश्वासम् ।
+
+एकादशविकार इत्यत्र एकादशविकारात्मा यो देहः, तं देहं आदाय कर्मजितात्मकं कर्मणा जितः आत्मा चित्तं यस्य तं जीवं मूर्तिमन्तं विद्धि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -545,6 +650,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Know that the spirit is embodied in corporeal disguise, in the eleven allotropous conditions (of the animal system), and that though eternal, its normal state is apparently modified by its accompaniments,--even like the fire purified in its pan,--eternal, yet with its course altered by its surroundings; and that the divine thing which is kindred with the body is related to the latter in the same way as a drop of water to the sleek surface of a lotus-leaf on which it rolls.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +706,13 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Know that sattwa, rajas and tamas, are the attributes of all life and that life is the attribute of spirit, and that the latter again is an attribute of the Supreme Spirit. Inert, insensible matter is the seat of the living principle, which is active in itself and induces activity in others. That thing by which the seven worlds are incited to action is called the most high by men of high spiritual insight. Thus in all these elements, the eternal spirit does not show itself, but is perceived by the learned in spiritual science by reason of their high and keen perception.
+
+A pure-minded person, by purification of his heart, is able to destroy the good and evil effect of his actions and attains eternal beatitude by the enlightenment of his inward spirit. That state of peace and purification of heart is likened to the state of a person who in a cheerful state of mind sleeps soundly, or the brilliance of a lamp trimmed by a skillful hand.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवात्मकानि जानीहि रजः सत्त्वं तमस्तथा।  
@@ -611,6 +728,13 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 ननु त्वम्पदार्थः सङ्गी तत्पदार्थोऽसङ्गः कथमनयोरभेद इत्याशङ्क्य बिम्बप्रतिबिम्बयोरिवेत्याशयेनाह जीवात्मकानीति । रज आदिना प्रवृत्त्यादयो धर्मा जीवात्मका उपाधिविशिष्टाश्रिताश्चाञ्चल्यादय इव जलचन्द्रे तं जीवमात्मगुणमीश्वरस्य गुणं भृत्यवत् प्रेष्यमात्मानमीश्वरं परात्मकं निर्गुणं विद्धि । अयमर्थः - तरङ्गतटाकप्रतिबिम्बकल्पौ धीमायोपाधी जीवेश्वरौ नियम्यनियामकौ तयोर्जीव ईश्वरात्मा । ईश्वरस्तु बिम्बस्थानीयासङ्गचिद्रूप इति । तथा च श्रुतिः - 'एक एव तु भूतात्मा भूते भूते व्यवस्थितः । एकधा बहुधा चैव दृश्यते जलचन्द्रवत् । इति । भूतात्मा नित्यसिद्धश्चिदात्मा । एकधेति ईश्वररूपेण । बहुधेति जीवरूपेण ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आत्मानं परमात्मनः सन्निधानस्थानम् । एतदेव विशदयति- देव इति ।
+
+जीवअत्म्कानि इत्यत्र जीवस्वभावभूतानि । जीवमात्मगुणं विद्धि इत्यत्र आत्मनः अन्तर्यामिभगवद्रूपात् गुणः ज्ञानादिगुणो यस्य तम्, आत्मनः गुणम् अप्रधानरूपं वा । तथा आत्मानम् अन्तर्यामिभगवद्रूपं परं सर्वत्र परिपूर्णं यद्ब्रह्म, तदात्मकं विद्धि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -622,6 +746,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Such a pure-minded person living on spare diet perceives the Supreme Spirit reflected in his own, and by practising concentration of mind in the evening and small hours of the night, he beholds the Supreme Spirit which has no attributes, in the light of his heart, shining like a dazzling lamp, and thus he attains salvation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -645,6 +774,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अचेतनं जडं शरीरादि । सचेतनमिति तदेव ग्राह्यम् । तत् जीवस्य गुणं भोग्यं वदन्ति, स आत्मा चेष्टते जीवरूपेण । चेष्टयते ईश्वररूपेण । ततस्ताभ्यां जीवेश्वराभ्यां परमुत्कृष्टं तं वदन्ति । यो भुवनानि सप्त भूरादीनि प्राकल्पयत् प्रावर्तयत् । ननु कथं निरुपाधेः प्रवर्तकत्वमुच्यते अधिष्ठानतयेति ब्रूमः । तथा च श्रुतिः - 'यतो वा इमानि भूतानि जायन्ते' इति ब्रह्मणो लक्षणमुक्त्वा अन्नमयादिकोशकारणीभूतानामन्नादिशब्दितानां विराडादीनां जगत्कारणकत्वम् । 'अन्नाद्ध्येव खल्विमानि भूतानि जायन्ते' इत्यादिना स्थूलारुन्धतीन्यायेन विराडादीनि सोपाधिकानि ब्रह्माणि उक्त्वा 'प्रज्ञानघन एवानन्दभुक्चेतोमुखः प्राज्ञस्तृतीयः पाद एष सर्वेश्वरः' इति माण्डूक्यश्रुतिप्रसिद्धस्यानन्दमयस्य ईश्वरस्य कारणीभूते आनन्दाख्ये ब्रह्मणि 'आनन्दाद्ध्येव खल्विमानि भूतानि जायन्ते’ इति मुख्यं कारणत्वं व्यवस्थापितम् । तथा प्रदेशान्तरेऽपि 'को ह्येवान्यात् कः प्राप्याद्यदेष आकाश आनन्दो न स्यात्' इति श्रुतिराकाशाख्ये कारणे यद्यानन्दो न स्यात् तर्हि तत्कार्ये देहादौ कुतः प्राणनादि स्यादिति तत्रैव मुख्यं प्रवर्तकत्वं दर्शयति ॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अचेतनम् इत्यत्र अचेतनं देहादिकं जीवगुणं जीवस्य गुणभूतं अप्रधानमित्यर्थः । स जीवः स्वयं चेष्टते परमात्मप्रेरणया चेष्टते । सर्वं देहेन्द्रियादिकं चेष्टयते च । क्षेत्रविदः पुरुषाः ततः जीवादपि परं उत्तमं वस्तु अस्तीति ब्रुवन्ति । स क इत्यत उक्तं - प्राकल्पयद्य इति ।
 </details>
 </details>
 
@@ -680,6 +814,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Avarice and anger must be subdued by all means, for this act constitutes the most sacred virtue that people can practise and is considered to be the means by which men can cross over to the other side of this sea of affliction and trouble.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +860,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 यथा जलादुत्तीर्णस्य शरीरे संश्लिष्टः सूक्ष्मतमः पटः सन्नप्यसन्निव भाति । एवं समाधौ विकल्पाभावात् सदपि चित्तं न भातीति सुप्तितुल्यतां प्रसादस्याह लक्षणमिति ॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+लक्षणं तु प्रमाणस्य इत्यत्र यथावृत्तः यथावृत्तमान् उपरतसर्वेन्द्रियः जीवः यस्य प्रसादात्सुखं स्वपेत्, तदेव प्रमाणस्य प्रकृष्टपरिमाणस्य नारायणस्य लक्षणम् । निद्रितस्य बहिर्व्यापारशून्यस्य जीवस्य देहः यस्माज्जीवति, स परमात्मेति स्वातन्त्र्याख्यलक्षणमनेनोक्तं भवति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -751,6 +895,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 विशुद्धात्मा शुद्धचित्तः । आत्मानं ब्रह्म । आत्मनि हृदये ॥२६॥
 
 निरात्मानं निर्गुणं निलीनं चित्तं यस्मिन् मृतम् । 'तावन्मनो निरोद्धव्यं हृदि यावत् क्षयं गतम् । एतज्ज्ञानं च ध्यानं च शेषोऽन्यो ग्रन्थविस्तरः’ । इति श्रुतिः । चित्तक्षय एवात्मदर्शनमित्यर्थः ॥२७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दृष्ट्वाऽऽत्मानं निरात्मानम् इत्यत्र निर्गतः आत्मा अन्यः परमात्मा यस्मात्तम् ।
 </details>
 </details>
 
@@ -787,6 +936,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A man must preserve his righteousness from being overcome by the evil consequences of anger, his virtues from the effects of pride, his learning from the effects of vanity, and his own spirit from illusion.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं क्रोधात् तपो रक्षेद् धर्मं रक्षेच्च मत्सरात्।  
@@ -806,6 +960,13 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Leniency is the best of virtues, and forbearance is the best of powers, the knowledge of our spiritual nature is the best of all knowledge, and truthfulness is the best of all religious obligations.
+
+The telling of truth is good, and the knowledge of truth may also be good, but what conduces to the greatest good of all creatures, is known as the highest truth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -852,6 +1013,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He whose actions are performed not with the object of securing any reward or blessing, who has sacrificed all to the requirements of his renunciation, is a real Sannyasin and is really wise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य सर्वे समारम्भा निराशीर्बन्धनाः सदा।  
@@ -877,6 +1043,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as communion with Brahma cannot be taught to us, even by our spiritual preceptor,--he only giving us a clue to the mystery--renunciation of the material world is called Yoga. We must not do harm to any creature and must live in terms of amity with all, and in this our present existence, we must not avenge ourselves on any creature. Self-abnegation, peace of mind, renunciation of hope, and equanimity,--these are the ways by which spiritual enlightenment can always be secured; and the knowledge of self (one's own spiritual nature) is the best of all knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतो न गुरुरप्येनं श्रावयेदुपपादयेत्।  
@@ -891,6 +1062,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 एनं ब्रह्मणो योगं न श्रावयेत् । अपदार्थत्वात् किं तु उपपादयेल्लक्षणयाज्ञापयेत् । तं चित्तवियोगमेव विरुद्धलक्षणया योगसञ्ज्ञितं प्राहुः । 'तं विद्याद्दुःखसंयोगं वियोगं योगसञ्ज्ञितम् ।' इत्याद्यागमा इत्यर्थः ॥३३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+योगमयोगं योगसञ्जितम् इत्यत्र अयोगं विषययोगरहितं तं योगं योगसञ्जितं विद्यात् ।
 </details>
 </details>
 
@@ -933,6 +1109,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this world as well as hereafter, renouncing all worldly desires and assuming a stoic indifference, wherein all suffering is at rest, people should fulfil their religious duties with the aid of their intelligence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकिञ्चन्यं सुसंतोषो निराशित्वमचापलम् ।  
@@ -957,6 +1138,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The muni who desires to obtain moksha (salvation), which is very difficult to attain, must be constant in austerities, forbearing, self-restrained, and must give up that longing fondness which binds him to the things of this earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -983,6 +1169,13 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They call these the attributes of the Supreme Spirit.
+
+The gunas (qualities or attributes) that we are conscious of, reduce themselves to agunas (non-gunas) in Him; He is not bound by anything, and is perceptible only by the expansion and development of our spiritual vision; as soon as the illusion of ignorance is dispelled, this supreme unalloyed beatitude is attained.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपोनित्येन दान्तेन मुनिना संयतात्मना।  
@@ -1003,6 +1196,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By foregoing the objects of both pleasure and pain and by renouncing the feelings which bind him to the things of this earth, a man may attain Brahma (Supreme Spirit or salvation).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणागुणमनासङ्गमेककार्यमनन्तरम् ।  
@@ -1017,6 +1215,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 गुणाः लोकवेदादयः अगुणा यस्मिन् तं गुणागुणम् । 'अत्र लोका अलोका वेदा अवेदाः' इत्यादिश्रुतेः । अनासङ्गं स्त्र्यादिसङ्गहीनम् । अत एव एककायम् । एकेन प्रत्यगात्मनैव निष्पाद्यम् । अनन्तरमज्ञानमात्रापनयाद्गम्यं न तु क्रियाव्यवहितं स्वर्गादिसुखवत् । वृत्तं प्राक् सिद्धम् । एकमेव पद्यते गम्यते न तु ज्ञानज्ञेयविभागो यस्मिन् तत् एकपदम् ॥३८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गुणागुणमनासङ्गम् इत्यत्र गुणेषु भगवतः गुणेषु आ समन्तात् गुणः स्नेहाख्यगुणः । गुणागुणम् ।
 </details>
 </details>
 
@@ -1047,6 +1250,11 @@ _धर्मव्याध बोला—_ ब्रह्मन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O good Brahmana, I have now briefly explained to thee all this, as I have heard. What else dost thou wish to know?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

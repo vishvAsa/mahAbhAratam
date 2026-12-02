@@ -29,6 +29,11 @@ title_full = "290 पराशरगीताका आरम्भ—परा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'This curiosity, O sire, is always dwelling in my mind. O grandsire of the Kurus, I desire to hear everything about it from thee. Why was the celestial Rishi, the high-souled Usanas, called also Kavi engaged in doing what was agreeable to the Asuras and disagreeable to the deities? Why was he engaged in diminishing the energy of the deities?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः परं महाबाहो यच्छ्रेयस्तद् वदस्व मे।  
@@ -56,6 +61,11 @@ _युधिष्ठिरने कहा—_ महाबाहु पित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why were the Danavas always engaged in hostilities with the foremost of the deities? Possessed of the splendour of an immortal, for what reason did Usanas obtain the name of Sukra? How also did he acquire such superior excellence?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं कर्म पुरुषः कृत्वा शुभं पुरुषसत्तम।  
@@ -81,6 +91,15 @@ _युधिष्ठिरने कहा—_ महाबाहु पित
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me all about these things. Though possessed of great energy, why does he not succeed in travelling to the centre of the firmament? I desire, O grandsire, to learn everything about all these matters.' [^g12_12_290_1_n1]
+
+[^g12_12_290_1_n1]: The planet Venus is supposed to be the sage Usanas or Sukra.
+
+"Bhishma said, 'Listen, O king, with attention to all this as it occurred actually.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि यथापूर्वं महायशाः।  
@@ -101,6 +120,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sinless one, I shall narrate these matters to thee as I have heard and understood them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं श्रेयः सर्वभूतानामस्मिंल्लोके परत्र च।  
@@ -120,6 +144,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of firm vows and honoured by all, Usanas, that descendant of Bhrigu's race, became engaged in doing what was disagreeable to the deities for an adequate cause.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +175,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The royal Kuvera, the chief of the Yakshas and the Rakshasas, is the lord of the treasury of Indra, that master of the universe. The great ascetic Usanas, crowned with Yoga-success, entered the person of Kuvera, and depriving the lord of treasures of his liberty by means of Yoga, robbed him of all his wealth. Seeing his wealth taken away from him, the lord of treasures became highly displeased. Filled with anxiety, and his wrath also being excited, he went to that foremost of gods, viz., Mahadeva. Kuvera, represented the matter unto Siva of immeasurable energy, that first of gods, fierce and amiable, and possessed of various forms. And he said, 'Usanas, having spiritualised himself by Yoga entered my form and depriving myself of liberty, has taken away all my wealth. Having by Yoga entered my body he has again left it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्म एव कृतः श्रेयानिह लोके परत्र च।  
@@ -165,6 +199,11 @@ _पराशरजीने कहा—_ राजन्! जैसा कि 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words, Maheswara of supreme Yoga-powers became filled with rage. His eyes, O king, became blood-red, and taking up his lance he waited (ready to strike down Usanas).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +242,11 @@ _पराशरजीने कहा—_ राजन्! जैसा कि 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, having taken up that foremost of weapons, the great god began to say, 'Where is he?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +287,11 @@ _पराशरजीने कहा—_ राजन्! जैसा कि 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Where is he?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +339,11 @@ _पराशरजीने कहा—_ राजन्! जैसा कि 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile, Usanas, having ascertained the purpose of Mahadeva (through Yoga-power) from a distance, waited in silence. Indeed, having ascertained the fact of the wrath of the high-souled Maheswara of superior Yoga-power, the puissant Usanas began to reflect as to whether he should go to Maheswara or fly away or remain where he was. Thinking, with the aid of his severe penances, of the high-souled Mahadeva, Usanas of soul crowned with Yoga-success, placed himself on the point of Mahadeva's lance. The bow-armed Rudra, understanding that Usanas, whose penances had become successful and who had converted himself into the form of pure Knowledge, was staying at the point of his lance (and finding that he was unable to hurl the lance at one who was upon it), bent that weapon with hand. When the fierce-armed and puissant Mahadeva of immeasurable energy had thus bent his lance (into the form of a bow), that weapon came to be called from that time by the name of Pinaka. The lord of Uma, beholding Bhargava thus brought upon the palm of his hand, opened his mouth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवं तात न पश्यामि नास्ति दैवस्य साधनम्।  
@@ -309,6 +363,11 @@ _पराशरजीने कहा—_ राजन्! जैसा कि 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The chief of the gods then threw Bhargava into his mouth and swallowed him at once.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +395,19 @@ _पराशरजीने कहा—_ राजन्! जैसा कि 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The puissant and high-souled Usanas of Bhrigu's race, entering the stomach of Maheswara, began to wander there.' [^g12_12_290_2_n1] [^g12_12_290_2_n2] [^g12_12_290_2_n3] [^g12_12_290_2_n4]
+
+[^g12_12_290_2_n1]: The commentator explains the allusion by saying that formerly Vishnu, induced by the deities, used his discus for striking off the head of Usanas' mother. Hence the wrath of Usanas against the deities and his desire to succour their foes, the Danavas.
+
+[^g12_12_290_2_n2]: The construction of this verse is very difficult. The order of the words, is--Indrotha jagatah prabhuh. Dhanada, etc., tasya kosasaya prabhavishnuh.
+
+[^g12_12_290_2_n3]: Persons crowned with Yoga-success are competent to enter the bodies of others and deprive the latter of the power of will. Indeed, the belief is that the latter then become mere automata incapable of acting in any other way except as directed by the enlivening possessor.
+
+[^g12_12_290_2_n4]: The etymology of Pinaka is panina anamayat. The initial and final letter of pani (pi) and the middle letter of anamayat (na), with the suffix ka make Pinaka.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकयात्राश्रयश्चैव शब्दो वेदाश्रयः कृतः।  
@@ -355,6 +427,15 @@ _पराशरजीने कहा—_ राजन्! जैसा कि 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'How, O king, could Usanas succeed in wandering within the stomach of that foremost of superior intelligence? What also did that illustrious god do while the Brahmana was within his stomach?' [^g12_12_290_3_n1]
+
+[^g12_12_290_3_n1]: The last half of the last line may be taken as applying to Usanas.
+
+"Bhishma said, 'In days of yore (having swallowed up Usanas), Mahadeva of severe vows entered the waters and remained there like an immovable stake of wood, O king, for millions of years (engaged in Yoga-meditation). His Yoga penances of the austerest type having been over, he rose from the mighty lake. Then that primeval god of the gods, viz., the eternal Brahman, approached him, and enquired after the progress of his penances and after his welfare. The deity having the bull for his emblem answered, saying, 'My penances have been well-practised.' Of inconceivable soul, possessed of great intelligence, and ever devoted to the religion of truth, Sankara saw that Usanas within his stomach had become greater in consequence of those penances of his. That foremost of Yogins (viz., Usanas), rich with that wealth of penances and the wealth (he had appropriated from Kuvera), shone brightly in the three worlds, endued with great energy. After this, Mahadeva armed with Pinaka, that soul of Yoga, once more betook himself to Yoga-meditation. Usanas, however, filled with anxiety, began to wander within the stomach of the great god.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +501,13 @@ _पराशरजीने कहा—_ राजन्! जैसा कि 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The great ascetic began to hymn the praises of the god from where he was, desirous of finding an outlet for escape. Rudra, however, having stopped all his outlets, prevented him from coming out. The great ascetic Usanas, however, O chastiser of foes, from within Mahadeva's stomach, repeatedly addressed the god, saying, 'Show me thy kindness!' Unto him Mahadeva said, 'Go out through my urethra.' He had stopped up all other outlets of his body. Confined on every side and unable to find out the outlet indicated, the ascetic began to wander hither and thither, burning all the while with Mahadeva's energy. At last he found the outlet and issued through it. In consequence of this fact he came to be called by the name of Sukra, and it is in consequence of that fact he also became unable to attain (in course of his wandering) the central point of the firmament. Beholding him come out of his stomach and shining brightly with energy, Bhava, filled with anger, stood with lance uplifted in his hand. The goddess Uma then interposed and forbade the angry lord of all creatures, viz., her spouse, to slay the Brahmana. And in consequence of Uma's having thus prevented her lord from accomplishing his purpose the ascetic Usanas (from the day) became the son of the goddess.' [^g12_12_290_4_n1]
+
+[^g12_12_290_4_n1]: The vriddhim that Mahadeva saw could not be his own, for the greatest cannot be greater. The commentator, therefore, is right in holding that vriddhim refers to the greatness of Usanas within Mahadeva's stomach.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमः क्षमा धृतिस्तेजः संतोषः सत्यवादिता।  
@@ -460,6 +548,13 @@ _पराशरजीने कहा—_ राजन्! जैसा कि 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+[^g12_12_290_4_n2]
+
+[^g12_12_290_4_n2]: The sa refers to Usanas and not to Mahadeva, as the commentator rightly points out.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायं परस्य सुकृतं दुष्कृतं चापि सेवते।  
@@ -480,6 +575,13 @@ _पराशरजीने कहा—_ राजन्! जैसा कि 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The goddess said, 'This Brahmana no longer deserves to be slain by thee. He has become my son. O god, one who comes out of thy stomach does not deserve slaughter at thy hands.'
+
+"Bhishma continued, 'Pacified by these words of his spouse, Bhava smiled and said repeatedly these words, O king, 'Let this one go whithersoever he likes.' Bowing unto the boon-giving Mahadeva and to also his spouse the goddess Uma, the great ascetic Usanas, endued with superior intelligence, proceeded to the place he chose.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखदुःखे समाधाय पुमानन्येन गच्छति।  
@@ -499,6 +601,11 @@ _पराशरजीने कहा—_ राजन्! जैसा कि 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have thus narrated to thee, O chief of the Bharatas, the story of the high-souled Bhargava about which thou didst ask me.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -31,6 +31,11 @@ title_full = "053 अर्जुनका दुर्योधनकी से
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After the Kauravas, O Bharata, had taken their stand in this order, Arjuna, filling the air with the rattle and din of his car, advanced quickly towards them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा व्यूढेष्वनीकेषु कौरवेयेषु भारत।  
@@ -67,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Kurus beheld his banner-top and heard the rattle and din of his car as also the twang of the Gandiva stretched repeatedly by him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु सर्वमालोक्य द्रोणो वचनमब्रवीत्।  
@@ -91,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And noting all this, and seeing that great car-warrior--the wielder of the Gandiva--come, Drona spoke thus, 'That is the banner-top of Partha which shineth at a distance, and this is the noise of his car, and that is the ape that roareth frightfully. Indeed, the ape striketh terror in the troops.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +154,11 @@ _द्रोणने कहा—_ यह अर्जुनकी ध्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there stationed on that excellent car, the foremost of car-warriors draweth that best of bows, the Gandiva, whose twang is as loud as the thunder. Behold, these two shafts coming together fall at my feet, and two others pass off barely touching my ears.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमौ च बाणौ सहितौ पादयोर्मे व्यवस्थितौ।  
@@ -170,6 +190,11 @@ _द्रोणने कहा—_ यह अर्जुनकी ध्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Completing the period of exile and having achieved many wonderful feats, Partha saluteth me and whispereth in my ears.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निरुष्य हि वने वासं कृत्वा कर्मातिमानुषम्।  
@@ -189,6 +214,11 @@ _द्रोणने कहा—_ यह अर्जुनकी ध्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Endued with wisdom and beloved of his relatives, this Dhananjaya, the son of Pandu, is, indeed, beheld by us after a long time, blazing with beauty and grace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +241,11 @@ _द्रोणने कहा—_ यह अर्जुनकी ध्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of car and arrows, furnished with handsome fences and quiver and conch and banner and coat of mail, decked with diadem and scimitar and bow, the son of Pritha shineth like the blazing (Homa) fire surrounded with sacrificial ladles and fed with sacrificial butter.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +279,11 @@ _द्रोणने कहा—_ यह अर्जुनकी ध्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Beholding the Kurus ready for battle, Arjuna addressing Matsya's son in words suitable to the occasion, said, 'O charioteer, restrain thou the steeds at such a point whence my arrows may reach the enemy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमदूरमुपायान्तं दृष्ट्वा पाण्डवमर्जुनम् ।  
@@ -275,6 +315,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Meanwhile, let me see, where, in the midst of this army, is that vile wretch of the Kuru race. Disregarding all these, and singling out that vainest of princes I will fall upon his head, for upon the defeat of that wretch the others will regard themselves as defeated.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +382,11 @@ _अर्जुनने कहा—_ सारथे! धनुषसे ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There standeth Drona, and thereafter him his son. And there are those great bowmen--Bhishma and Kripa and Kama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानं नात्र पश्यामि गाः समादाय गच्छति।  
@@ -357,6 +407,11 @@ _अर्जुनने कहा—_ सारथे! धनुषसे ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not see, however, the king there. I suspect that anxious to save his life, he retreateth by the southern road, taking away with him the kine. Leaving this array of car-warriors, proceed to the spot where Suyodhana is. There will I fight, O son of Virata, for there the battle will not be fruitless, Defeating him I will come back, taking away the kine.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +439,11 @@ _अर्जुनने कहा—_ सारथे! धनुषसे ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed, the son of Virata restrained the steeds with an effort and turned them by a pull at the bridle from the spot where those bulls of the Kuru race were, and urged them on towards the place where Duryodhana was.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +491,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as Arjuna went away leaving that thick array of cars, Kripa, guessing his intention, addressed his own comrades, saying, 'This Vibhatsu desireth not to take up his stand at a spot remote from the king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैषोऽन्तरेण राजानं बीभत्सुः स्थातुमिच्छति।  
@@ -451,6 +516,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let us quickly fall upon the flanks of the advancing hero. When inflamed with wrath, none else, unassisted, can encounter him in battle save the deity of a thousand eyes, or Krishna the son of Devaki.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +543,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of what use to us would the kine be or this vast wealth also, if Duryodhana were to sink, like a boat, in the ocean of Partha?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नो गावः करिष्यन्ति धनं वा विपुलं तथा।  
@@ -493,6 +568,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meanwhile, Vibhatsu, having proceeded towards that division of the army, announced himself speedily by name, and covered the troops with his arrows thick as locusts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव गत्वा बीभत्सुर्नाम विश्राव्य चात्मनः।  
@@ -512,6 +592,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And covered with those countless shafts shot by Partha, the hostile warriors could not see anything, the earth itself and the sky becoming overwhelmed therewith. And the soldiers who had been ready for the fight were so confounded that none could even the flee from the field.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +622,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And beholding the light-handedness of Partha they all applauded it mentally. And Arjuna then blew his conch which always made the bristles of the foe stand erect. And twanging his best of bows, he urged the creatures on his flagstaff to roar more frightfully. And at the blare of his conch and the rattle of his car-wheels, and the twang of the Gandiva, and the roar of the superhuman creatures stationed on his flagstaff, the earth itself began to tremble.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +670,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And shaking their upraised tails and lowing together, the kine turned back, proceeding along the southern road.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

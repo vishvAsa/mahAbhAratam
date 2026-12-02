@@ -33,6 +33,11 @@ title_full = "013 श्रीकृष्णका जूएके दोष �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, O lord of earth, if I had been present at Dwaraka, then, O king, this evil would not have befallen thee!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतत्‌ कृच्छ्रमनुप्राप्तो भवान् स्याद्‌ वसुधाधिप।  
@@ -59,6 +64,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O irrepressible one, coming unto the gambling-match, even if uninvited by the son of Amvika (Dhritarashtra), or Duryodhana, or by the other Kauravas, I would have prevented the game from taking place, by showing its many evils, summoning to my aid Bhishma and Drona and Kripa, and Vahlika!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगच्छेयमहं द्यूतमनाहूतोऽपि कौरवैः ।  
@@ -75,6 +85,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 
 अनाहूतोऽपि स्वक्षेमार्थम् अप्रार्थितोऽपि वारयेयं द्यूतम् अन्तर्यामित्वेन कथापक्षे त्वृजुरेवार्थः ॥२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आम्बिकेयेन दुर्धर्ष इत्यत्र दुर्धर्ष धर्षयितुमशक्य ! धर्मराजेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -86,6 +101,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O exalted one, for thy sake I would have told the son of Vichitravirya--O foremost of monarchs, let thy sons have nothing to do with dice!--I would have shown the many evils (of dice) through which thou hast fallen into such distress and the son of Virasena was formerly deprived of his kingdom!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +151,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 
 वीरसेनसुतः नलः यैः अक्षैरिति शेषः ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यैर्दोषैरवरोपितः, राज्याद्भ्रंशितः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -139,6 +164,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, unthought of evils, befall a man from dice! I would have described how a man once engaged in the game continueth to play (from desire of victory). Women, dice, hunting and drinking to which people become addicted in consequence of temptation, have been regarded as the four evils that deprive a man of prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +184,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 
 सातत्यम् अविच्छेदं प्रसङ्गस्य द्यूतक्रीडायाः हीयमानोऽपि जयाशया पुनः पुनर्दीव्यत्येवेत्यर्थः ॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्यूतसङ्गस्य द्यूतप्रसङ्गस्य स्वातन्त्र्यं सर्वान् स्ववशीकृत्य स्थापनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -165,6 +200,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those versed in the Sastras are of opinion that evils attend upon all these. They also that are addicted to dice know all its evils.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +225,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 
 वक्तव्यम् अधिगन्तव्यं ज्ञातव्यं गत्यर्थस्य वजेरिदं रूपं वचेरेव वार्थान्तरम् ॥८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तत्र सर्वत्र इत्यत्र वक्तव्यं दोषजालं मन्यन्ते जानन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -196,6 +241,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, appearing before the son of Amvika, I would have pointed out that through dice men in a day lose their possessions, and fall into distress, and are deprived of their untasted wealth, and exchange harsh words!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +264,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 
 तदेवाह एकाहादिति । व्यसनं राज्यभ्रंशादि अर्थानां धर्मार्थकामानां पुमर्थानाम् ॥९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विनयिताऽस्म्यहम् इत्यत्र वि विनाशं नयिता प्रापयिता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -223,6 +278,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O perpetuator of the Kuru race, I would have pointed out these and other attendant evils! If he had accepted my words thus addressed, the welfare of the Kurus as also virtue itself would both have been secured!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +303,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O foremost of kings, if he had rejected my gentle counsels offered as medicine, then, O best of the Bharata race, I would have compelled him by force!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +350,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 
 अपनीतेन अन्यायेन दुरोदरान् द्यूतकारान् ॥१३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अथैनान् इत्यत्र एनान् दुर्योधनादीन् अपनीय अपसार्य, ‘टापं चैव हलन्तानाम्’ इति वचनात् दुष्टा हृदा हृदयं येषां ते दुर्हृदाः तेषां दुर्योधनादीनां मध्ये अदुर्हृदं न विद्यते दुर्हृत् यस्य तं शान्तं तान् सभासदश्च दुरोदराद्भेदयेयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -294,6 +364,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, if those who wait at his court, professing to be his friends but in reality his foes, had supported him, then I would have slain them all, along with those gamblers, there present! O Kauravya, it is owing to my absence from the Anartta country at that time that thou hast fallen into such distress begot of dice!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +385,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 
 आनर्तेषु आसमन्तान्नर्तयन्ति तेषु धीविलासेषु पक्षे देशविशेषेषु ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मार्त्तिकावतारव्यदेशसम्बन्धी मार्त्तिकावतको नृपः शाल्वः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -319,6 +399,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou best of Kurus, O son of Pandu, on arriving at Dwarka I learnt from Yuyudhana all about thy calamity!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +430,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O foremost of kings, directly I heard it with a heart sore agitated by grief, have I speedily come here wishing to see thee, O king! Alas!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वैव चाहं राजेन्द्र परमोद्विग्नमानसः।  
@@ -355,6 +445,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 
 राजेन्द्र! वह सुनते ही मेरा मन अत्यन्त उद्विग्न हो उठा और प्रजेश्वर! मैं तुरंत ही आपसे मिलनेके लिये चला आया॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+श्रुत्वैव आगत इति पूर्वक्रियाया आवृत्तिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -364,6 +459,11 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull of the Bharata race, ye have all fallen into dire distress! I see thee with thy brothers plunged in misfortune!"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

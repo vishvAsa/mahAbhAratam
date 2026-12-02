@@ -42,6 +42,11 @@ title = "29 यथा प्रदीप्तम्"
 
 11.28 - 11.29 These innumerable kings rush to their destruction in Your flaming mouths, even as many torrents of rivers flow towards the ocean and moths rush into a blazing fire.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Like unto the moths, precipitating into the flaming fire, to die, so do these men hurl headlong into Thy mouths.'
+</details>
 </details>
 
 </div>
@@ -104,9 +109,27 @@ You, again-
 समृद्धवेगाः बुद्धिपूर्वमनायत्या।
 </details>
 
+
 <details><summary>रामरायः - २९</summary>
 
 यथेति। प्रवेशमात्रे दृष्टान्तः पूर्वश्लोकेनोक्तः, अनेन तु नाशाय प्रवेशे दृष्टान्त इति विशेषसद्भावान्न पुनरुक्तिः। यद्वा अबुद्धिपूर्वकप्रवेशे नदीवेगो दृष्टान्त उक्तः, बुद्धिपूर्वकप्रवेशे तु पतङ्ग इति विवेकः। यथा पतङ्गाः समृद्धवेगाःसन्तो नाशाय प्रदीप्तं ज्वलनं विशन्ति, तथैव लोकाः समृद्धवेगाःसन्तो नाशायैव तवापि वक्त्राणि विशन्ति। ज्वलनं दीपज्वालादिरूपमग्निम्॥२९॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+As moths hurriedly rush into a blazing fire for destruction, just so do these creatures also hurriedly rush into Thy mouths for destruction.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यथेति । समृद्धवेगाः प्रचण्डवेगाः पतङ्गाः शलभाः लोकाः शत्रुजनाः । शिष्टं स्पष्टम् ।  
+एवं प्रवेशनप्रयोजनमुक्त्वा तद्दशायां परमेश्वरस्य कृत्यमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यथेति । पतङ्गाः शलभाः समृद्धः उद्भूतो वेगो गतिः येषां ते समृद्धवेगाः सन्तः स्वनाशाय प्रदीप्तं ज्वलनमग्निं बुद्धिपूर्वकं यथा विशन्ति, तथैव बुद्धिपूर्वकं स्वनाशाय लोकाः प्राणिनः समृद्धवेगाः सन्तः तवापि वक्त्राणि विशन्ति । अपिशब्दस्वारस्यात्कार्यभूतानि स्वकारणावशेषाणि भवन्तीति द्योत्यते ।  
+ततः किमित्यत आह—
 </details>
 </details>
 
@@ -124,6 +147,11 @@ You, again-
 
 ॥11.29॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Just as to the blazing fire moths run with increasing rapidity, so also these enter into Thy mouths for their own destruction.
+</details>
 </details>
 
 </div>
@@ -139,6 +167,27 @@ You, again-
 <details><summary>शङ्करनारायणः</summary>
 
 11.29 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तथैव नाशाय विशन्ति लोका-  
+स्तवापि वक्त्राणि समिद्धवेगाः ।
+
+एतत् श्लोकपञ्चकं निगदव्याख्यातप्रायम् । किन्तु तव वक्राणि  
+विशन्तीति बहुवचनेन दंष्ट्राकरालानि इत्यादिविशेषणविशिष्टानि  
+वक्त्राणि उपक्रम्य अचिन्त्यरूपं वक्त्रं तव विशन्ति इति यदुक्तं, तत्  
+कालपुरुषसंबन्धिन्यो घोराकृतिविशेषरूपा नानाविधाः शक्तय  
+एकस्यां त्वदीयायां परस्यां सामान्यशक्तौ परिणमन्ति, इति  
+भगवतः सर्वशक्त्याश्रयत्वप्रतिपादनपरं बोद्धव्यम्, यत  
+एकवक्त्रशब्देन प्रतिपादितायाः  
+सामान्यशक्तेरव्यपदेश्यत्वादचिन्त्यरूपत्वेन विशेषणमुक्तम्,  
+तथाहीमे त्वच्छरीरे इति अनेन तदेव स्फुटीकृतम् । अत्र श्लोकपञ्चके  
+सार्धे नानारूपैः इत्यादि त्वत् शरीरे प्रविष्टाः इत्यन्तं  
+श्लोकसार्धकं श्लोकसाम्यार्थं केचित् न पठन्ति । कश्चित् तु त्वत्तेजसा  
+निहताः इत्यादि श्लोकार्धमनेनैव अभिप्रायेण न पठति । इह तु  
+बहुपुस्तकदर्शनात् भारते च तत्र सार्धश्लोकप्रणयनात् व्यासमुनेः  
+श्लोकपञ्चकं सार्धमेव पठितमिति ॥ ३० ॥
 </details>
 </details>
 
@@ -215,6 +264,16 @@ destruction, so also these creatures hurriedly rush into Thy mouths for
 enter; नाशाय to destruction; समृद्धवेगाः with ickened speed; तथा so; एव
 only; नाशाय to destruction; विशन्ति enter; लोकाः creatures; तव Thy; अपि
 also; वक्त्राणि mouths; समृद्धवेगाः with ickened speed.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+As moths enter a blazing fire with great speed only to be destroyed, even so are these people also entering into Your mouths with great speed just to be destroyed.
+</details>
+
+<details><summary>Telang</summary>
+
+As butterflies, with increased velocity, enter a blazing fire to their destruction, so too do these people enter your mouths with increased velocity (only) to their destruction.
 </details>
 </details>
 

@@ -39,6 +39,11 @@ title_full = "027 द्रौपदीका युधिष्ठिरसे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Exiled to the woods the sons of Pritha with Krishna seated in the evening, conversed with one another afflicted with sorrow and grief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वनगताः पार्थाः सायाह्ने सह कृष्णया।  
@@ -89,6 +94,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the handsome and well informed Krishna dear unto her lords and devoted to them, thus spake unto Yudhishthira, Then sinful, cruel, and wicked-minded son of Dhritarashtra certainly feeleth no sorrow for us, when, O king, that evil-hearted wretch having sent thee with myself into the woods dressed in deer-skin feeleth no regret!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न नूनं तस्य पापस्य दुःखमस्मासु किंचन।  
@@ -133,6 +143,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The heart of that wretch of evil deeds must surely be made of steel when he could at that time address thee, his virtuous eldest brother, in words so harsh!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +194,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having brought thee who deservest to enjoy every happiness and never such woe, into such distress, alas, that wicked-minded and sinful wretch joyeth with his friends!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्णामेव पापानामस्रं न पतितं तदा।  
@@ -210,6 +230,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Bharata, when dressed in deer-skin thou hast set out for the woods, only four persons, O monarch, viz., Duryodhana, Karna, the evil-minded Sakuni, and Dussasana that bad and fierce brother of Duryodhana, did not shed tears!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्य कर्णस्य शकुनेश्च दुरात्मनः।  
@@ -229,6 +254,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With the exception of these, O thou best of the Kurus, all other Kurus filled with sorrow shed tears from their eyes! Beholding this thy bed and recollecting what thou hadst before, I grieve, O king, for thee who deservest not woe and hast been brought up in every luxury!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +300,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Remembering that seat of ivory in thy court, decked with jewels and beholding this seat of kusa grass, grief consumeth me, O king! I saw thee, O king, surrounded in thy court by kings!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दान्तं यच्च सभामध्य आसनं रत्नभूषितम्।  
@@ -301,6 +336,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What peace can my heart know in not beholding thee such now?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदपश्यं सभायां त्वां राजभिः परिवारितम्।  
@@ -320,6 +360,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I beheld thy body, effulgent as the sun, decked with sandal paste! Alas, grief depriveth me of my senses in beholding thee now besmeared with mud and dirt! I saw thee before, O king, dressed in silken clothes of pure white!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +416,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But I now behold thee dressed in rags?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च तद्रुक्मपात्रीभिर्ब्राह्मणेभ्यः सहस्रशः ।  
@@ -416,6 +466,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Formerly, O king, pure food of every kind was carried from thy house on plates of gold for Brahmanas by thousands!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृतानि सहस्राणि सर्वकामैः पुरा गृहे।  
@@ -442,6 +497,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O king, food also of the best kind was formerly given by thee unto ascetics both houseless and living in domesticity! Formerly, living in dry mansion thou hadst ever filled with food of every kind plates by thousands, and worshipped the Brahmanas gratifying every wish of theirs! What peace, O king, can my heart know in not beholding all this now? And, O great king, these thy brothers, endued with youth and decked with ear-rings, were formerly fed by cook with food of the sweet flavour and dressed with skill! Alas, O king, I now behold them all, so undeserving of woe, living in the woods and upon what the wood may yield! My heart, O King knoweth no peace!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,6 +535,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thinking of this Bhimasena living in sorrow in the woods, doth not thy anger blaze up, even though it is time? Why doth not thy anger, O king, blaze up upon beholding the illustrious Bhimasena who ever performeth everything unaided, so fallen into distress, though deserving of every happiness?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +577,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why, O king, doth not thy anger blaze up on beholding that Bhima living in the woods who was formerly surrounded with numerous vehicles and dressed in costly apparel?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृतं विविधैर्यानैर्वस्त्रैरुच्चावचैस्तथा ॥ २२ ॥  
@@ -537,6 +607,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This exalted personage is ready to slay all the Kurus in battle. He beareth, however, all this sorrow, only because he waiteth for the fufilment of thy promise!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -567,6 +642,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This Arjuna, O king, though possessed of two hands, is equal, for the lightness of his hand in discharging shafts, to (Kartavirya) Arjuna of a thousand arms! He Is even (to foes), like unto Yama himself at the end of the Yuga! It was by the prowess of his weapons that all the kings of the earth were made to wait upon the Brahmanas at thy sacrifice? Beholding that Arjuna that tiger among men worshipped by both the celestials and the Danavas so anxious, why, O king, dost thou not feel indignant? I grieve, O Bharata, that thy wrath doth not blaze up at sight of that son of Pritha in exile, that prince who deserveth not such distress and who hath been brought up in every luxury! Why doth not thy wrath blaze up at sight of that Arjuna in exile, who, on a single car, hath vanquished celestials and men and serpents? Why, O king, doth not thy wrath blaze up at sight of that Arjuna in exile who, honoured with offerings of cars and vehicles of various forms and horses and elephants, forcibly took from the kings of the earth their treasures, who is the chastiser of all foes, and who at one impetus can throw full five hundred arrows?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -698,6 +778,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why, O king, doth not thy wrath blaze up at sight of Nakula, in exile, who so fair and able-bodied and young, is the foremost of all swordsmen? Why, O king, dost thou pardon the foe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्यामं बृहन्तं तरुणं चर्मिणामुत्तमं रणे ॥ ३१ ॥  
@@ -729,6 +814,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Yudhishthira, at sight of Madri's son, the handsome and brave Sahadeva in exile?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शनीयं च शूरं च माद्रीपुत्रं युधिष्ठिर ॥ ३२ ॥  
@@ -754,6 +844,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why doth not thy anger blaze up, O king, it sight of both Nakula and Sahadeva overwhelmed with grief, though so undeserving of distress?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -781,6 +876,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why also, O king, dost thou pardon the foe at sight of myself in exile who, born in the race of Drupada and, therefore, the sister of Dhrishtadyumna, am the daughter-in-law of the illustrious Pandu and the devoted wife of heroes?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -810,6 +910,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Truly, O thou best of the Bharatas, thou hast no anger, else why is it that thy mind is not moved at sight of thy brothers and myself (in such distress)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -858,6 +963,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is said that there is no Kshatriya in the world who is bereft of anger. I now behold in thee, however, a refutation of the proverb! That Kshatriya, O son of Pritha, who discovereth not his energy when the opportunity cometh, is ever disregarded by all creatures!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो न दर्शयते तेजः क्षत्रियः काल आगते।  
@@ -883,6 +993,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, O king, thou shouldst not extend thy forgiveness to the foe. Indeed, with thy energy, without doubt, thou, mayst slay them all!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् त्वया न क्षमा कार्या शत्रून् प्रति कथंचन।  
@@ -902,6 +1017,11 @@ _द्रौपदी बोली—_ राजन्! मैं समझत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So also, O king, that Kshatriya who is not appeased when the time for forgiveness cometh, becometh unpopular with every creature and meeteth with destruction both in this and the other world!'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

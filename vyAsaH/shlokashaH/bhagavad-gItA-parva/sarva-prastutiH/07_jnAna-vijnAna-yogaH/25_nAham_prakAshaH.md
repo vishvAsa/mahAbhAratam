@@ -40,6 +40,11 @@ title = "25 नाहम् प्रकाशः"
 
 7.25 Concealed by the Maya called Yogamaya, I am associated with a human form and other generic structures which are special to individual selves. Because of this I am not manifest to all. The foolish, by seeing in Me merely the human or the other generic structures, do not know that My powers are greater than those of Vayu and Indra, that My lustre is more brilliant than that of sun and fire, that though visible to all, I am unborn, immutable, the cause of all the worlds, the Lord of all, and that I have assumed a human form, so that all who want can take refuge in Me.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Enveloped—in yoga-māyā, I do not shine to all. This ignorant world knows Me not as the Birthless and Deathless.'footnote{Cp. IX-11. Bh: Gī.}
+</details>
 </details>
 
 </div>
@@ -49,7 +54,18 @@ title = "25 नाहम् प्रकाशः"
 <details open><summary><h2>शङ्करः …{Loading}…</h2></summary>
 <details><summary>शङ्करः - मूलम्</summary>
 
-॥7.25॥ **न अहं प्रकाशः सर्वस्य** लोकस्य केषांचिदेव मद्भक्तानां प्रकाशः अहमित्यभिप्रायः। **योगमायासमावृतः** योगः गुणानां युक्तिः घटनं सैव माया योगमाया तया योगमायया समावृतः संछन्नः इत्यर्थः। अत एव **मूढो लोकः अयं न अभिजानाति माम् अजम् अव्ययम्**॥ यया योगमायया समावृतं मां लोकः नाभिजानाति नासौ योगमाया मदीया सती मम ईश्वरस्य मायाविनो ज्ञानं प्रतिबध्नाति यथा अन्यस्यापि मायाविनः मायाज्ञानं तद्वत्॥  
+॥7.25॥ **नाहं प्रकाशः सर्वस्य** लोकस्य  
+केषांचिद् एव मद्-भक्तानां प्रकाशो ऽहम्  
+इत्यभिप्रायः।  
+**योगमायासमावृतः** योगः गुणानां युक्तिः घटनं  
+सैव माया योगमाया  
+तया योगमायया समावृतः संछन्नः इत्यर्थः।  
+अत एव  
+**मूढो लोको ऽयं नाभिजानाति माम् अजम् अव्ययम्**॥  
+यया योगमायया समावृतं मां लोको नाभिजानाति  
+नासौ योगमाया मदीया सती  
+मम, ईश्वरस्य मायाविनो ज्ञानं प्रतिबध्नाति -  
+यथा अन्यस्यापि मायाविनो मायाज्ञानं, तद्वत्॥  
   
 यतः एवम् अतः
 </details>
@@ -145,6 +161,7 @@ this is so, therefore-
 लौकिकमायायामपि प्रसिद्धमेतत्।
 </details>
 
+
 <details><summary>रामरायः - २५</summary>
 
 नेति। कुत एवं परमात्मनस्तव स्वरूपं सर्वैरविदितमित्याक्षिपति— तदज्ञानं किन्निमित्तमिति। किं निमित्तं यस्य तत् किन्निमित्तम् ; केन निमित्तेन भवतीत्यर्थः। इत्यस्याक्षेपस्य समाधानमुच्यते— नाहमिति श्लोकेन। अहं सर्वस्य प्रकाशो न भवामि, अयं योगमायासमावृतो मूढो लोकः अजमव्ययं मां नाभिजानाति। 
@@ -179,6 +196,24 @@ this is so, therefore-
 
 ननु यद्येवं जीवेश्वरयोर्मायावृतत्वानावृतत्वाभ्यां भेदस्तर्हि कथमद्वैतसिद्धिरिति चेत्? उच्यते— यावद्व्यवहारं सत्यप्यौपाधिके भेदे परमार्थतश्चैतन्यैकरसत्वेन तयोरेकत्वाज्जीवेश्वरयोश्चैतन्यात्मना अद्वैतसिद्धिरिति॥२५॥
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I am not manifest to all, veiled (as I am) by Yoga-Mâyâ. This deluded world knows not Me, unborn and imperishable.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+नाहमिति । अहं प्रत्यगलक्षणः परात्मा सर्वप्रकाशकोऽपि सर्वगतोऽपि सर्वस्यापि लोकस्य जनस्यात्मेश्वरप्रसादशून्यस्य ब्रह्मविद्वर्यानुग्रहविधुरस्य प्रकाशो ज्ञानविषयो न भवामि । मामनावृतस्वरूपमपि विना ब्रह्मविदोऽन्यः कोऽपि न जानातीत्यर्थः । लोकस्यात्मस्वरूपाज्ञाने कारणमाहयोगेति । स्ववृत्त्या पुरुषं जननमरणदुःखप्रवाहेन योजयतीति योगा सा चासौ माया च योगमाया तया तमोरूपया समावृतः योगमायासमावृतः । यथा सूर्यप्रकाशके चक्षुषि काचपटलेनावृते सत्यहमन्ध इत्यध्यासेन पुमानन्धो भवति तथात्मप्रकाशके ज्ञानचक्षुषि मायया आवरणात्मिकया संवृते सत्यध्यासेनायं लोकोऽप्यज्ञो भवतीत्युच्यते । योगमायासमावृतस्तत एव मूढो विपरीतभावं प्राप्तोऽयं लोको मामात्मभूतं प्रत्यक्षं पुरस्थं सूर्यमन्ध इव नाभिजानाति ! देहेन्द्रियादिभ्यो भिन्नतया स्फुटतरं प्रतीयमानमजमव्ययमात्मानं साक्षादयमहमिति स्वात्मना न वेत्तीत्यर्थः । अजमित्यात्मनः कालत्रयेऽप्यव्याहतनित्यत्वबोधनार्थं विशेषणम् । ऽअजामेकाम्ऽ इत्यजत्वहेतुना मायाया अपि तथात्वे प्राप्ते तन्निवृत्त्यर्थमव्ययमिति विशेषणम् । ऽते ब्रह्मलोकेषु परान्तकालेऽ इति प्रकृतेरपि लयः श्रूयते विद्वद्भिरनुभूयते च ततोऽव्ययत्वविशेषणमव्याहतम् ।  
+‘नाहं प्रकाशः सर्वस्य’ इत्युक्त्या स्वस्यापि लोकवदविद्यावृतत्वे सर्वस्य जगतोऽप्यान्ध्यं प्रसज्येत, अतो नाहमविद्ययावृत इति तदभावं प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नाहमिति । स्वयंप्रकाशरूपो ऽप्यहं मद्भावविधुराणामप्रकाशो भवामि । प्रकाशो ऽप्यप्रकाशो भवामीति कथमुच्यते ? तत्राह—योगमायासमावृत इति । योगः प्रत्यगभिन्नब्रह्मगोचरज्ञानं तस्य माया योगमाया मदीयाप्रकृतिरघटितघटनापटीयसी, तया योगमायया समावृत इव मद्भावविकलस्याभक्तलोकस्यानभिव्यक्तप्रकाशो भवामि । न प्रकाशो भवामीत्यर्थः । न च योगमायया त्वमपि लोकवदावृतो यदि तदा लोकस्येव तवापि स्वरूपज्ञानतिरोधानं भवेदिति वाच्यम् । मम मायित्वात् ‘मायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम्꣡’ इति श्रुतेः । मायातत्त्वं जानतो मायाविनो  
+न हि माया स्वविज्ञानमावारयितुं पारयति । मायिनः परमेश्वरस्य मम निरावृतक्रियाज्ञानेच्छाशक्तिमत्त्वात् स्वाज्ञदृष्टया मायायाः सत्त्वे ऽपि स्वदृष्ट्या मायाया मायात्वात् माया नास्त्येवेत्यर्थः । लोकस्यापि तथा ऽस्त्वित्यत आह-मूढ इति । मूलाज्ञानारूढो मूढो ऽयं लोकः स्वाज्ञानावृतदृष्टित्वान्मां वासुदेवं नाभिजानाति किमिति तत्राह-अजमव्ययमिति । षड्भावविकाररहितत्वेनाविद्याद्वयातीतमिति न जानातीत्यर्थः ।  
+यथा त्वां लोको न जनाति तथा त्वमपि लोकं न जानासीत्यत आह-
+</details>
 </details>
 
 </div>
@@ -205,6 +240,11 @@ this is so, therefore-
 तद्व्याख्यानं कृतम्। इदं तात्पर्यं श्लोके न प्रतीयत इत्यत आह
 **मयैवे**ति। उक्तार्थस्थापनाय पुराणसम्मतिमाह **तथे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Concealed by my supreme power and Maya I am not apparent to all; this bewildered world does not perceive Me to be the unborn and unchanged.
+</details>
 </details>
 
 </div>
@@ -214,12 +254,31 @@ this is so, therefore-
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥7.25 7.26॥ नाहमिति। वेदाहमिति। सर्वेषां नाहं गोचरतां प्राप्नोमि।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 7.25 See Comment under 7.26
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+प्. १७२) तदित्थमासुरं दैवं च सर्गं मयैव स्वेच्छया आपादितो लोको  
+मायाख्यया विद्याशक्त्या च प्रवृत्तिनिवृत्त्योर्धर्मयोर्नियुज्यमानः  
+संसारापवर्गलक्षणं फलं प्राप्नोतीति संग्रहेण  
+प्रतिपादयितुमाह -
+
+नाहं प्रकाशः सर्वस्य योगमायासमावृतः ।  
+मूढोऽयं नाभिजानाति लोको मामजमव्ययम् ॥ २५ ॥
+
+वैश्वरूप्येऽपि अद्वयचिन्मात्रस्वरूपावस्थानापरिच्युतिलक्षण  
+ऐश्वरसमाधिर्योगशब्देन उक्तः । तथाविधयोगमहिम्ना उत्पादिता  
+या माया मत्स्वरूपान्यथाप्रतिपत्तिहेतुः शक्तिः, तया समावृतो  
+व्यवहितः सन् अहं सर्वस्य मत्प्रकृतिमोहितस्य आसुरस्वभावस्य जन्तोः  
+न प्रकाशः आत्मतया न प्रत्यभिज्ञेयः । ततश्च सर्वो मूढो  
+लोकोऽयमजमव्ययं नित्यत्वात् जन्मविनाशरहितं मां नाभिजानाति  
+आत्मत्वेन न प्रत्यवमृशति ॥ २५ ॥
 </details>
 </details>
 
@@ -301,6 +360,16 @@ veiled by YogaMaya; मूढः deluded; अयम् this; न not; अभि�
 I am not visible to those who are deluded by the three Gunas and the pairs of opposites; and who are screened off by this universe which is a manifestation of the alities of Nature; My YogaMaya or My creative illusion. This veils the understanding of the worldlyminded people. So they are not able to behold the Lord Who keeps Maya under His perfect control.YogaMaya is the union of the three alities of Nature. The illusion or veil spread thery is called YogaMaya. The worldly people are deluded by the illusion born of the union of the three alities.
 Therefore; they are not able to know the Lord Who is unborn and immutable.This YogaMaya is under the perfect control of the Lord. Isvara is the wielder of Maya. Therefore it cannot obscure His own knowledge;
 just as the illusion created by the juggler cannot obstruct his,own knowledge or deceive him. The illusion which binds the worldly people cannot in the least affect the Lord Who has kep Maya under his perfect subjugation. (Cf.VII.13IX.5X.7XI.8)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am not manifest to all, being veiled by My mysterious power (Yoga-māyā). This ignorant world does not know Me, the unborn and immutable.
+</details>
+
+<details><summary>Telang</summary>
+
+Surrounded by the delusion of my mystic power, I am not manifest to all. This deluded world knows not me unborn and inexhaustible.
 </details>
 </details>
 

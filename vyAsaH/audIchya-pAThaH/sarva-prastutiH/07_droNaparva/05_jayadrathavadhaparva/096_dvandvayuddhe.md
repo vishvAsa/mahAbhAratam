@@ -29,6 +29,11 @@ title_full = "096 दोनों पक्षोंके प्रधान �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Listen, O king, to me as I describe to thee the wonderful battle that then took place between the Kurus and the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् संग्राममाश्चर्यं श्रृणु कीर्तयतो मम।  
@@ -61,6 +66,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Approaching Bharadwaja's son who was staying at the gate of his array, the Parthas battled vigorously for piercing through Drona's division.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भारद्वाजं समासाद्य व्यूहस्य प्रमुखे स्थितम्।  
@@ -80,6 +90,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Drona also, accompanied by his forces, desirous of protecting his own array, battled with the Parthas, seeking glory.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +122,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vinda and Anuvinda of Avanti, excited with wrath and desirous of benefiting thy son, struck Virata with ten shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विन्दानुविन्दावावन्त्यौ विराटं दशभिः शरैः।  
@@ -126,6 +146,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Virata also, O king, approaching those two warriors of great prowess staying in battle, fought with them and their followers. The battle that took place between these was fierce in the extreme, and blood ran in it like water.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +198,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it resembled an encounter in the woods between a lion and a couple of mighty elephants, with rent temples.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्लीकं रभसं युद्धे याज्ञसेनिर्महाबलः।  
@@ -198,6 +228,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty son of Yajnasena forcibly struck king Valhika in that battle with fierce and sharp shafts capable of penetrating into the very vitals. Valhika also filled with wrath, deeply pierced Yajnasena's son with nine straight shafts of golden wings and whetted on stone. And that battle between those two warriors became exceedingly fierce, characterised as it was by dense showers of shafts and darts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +286,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it enhanced the fears of the timid and the joy of heroes. The arrows shot by them entirely covered the welkin and all the points of the compass, so that nothing could any longer be discerned.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताभ्यां तत्र शरैर्मुक्तैरन्तरिक्षं दिशस्तथा।  
@@ -270,6 +310,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Saivya, the king of the Govasanas on the head of the troops, fought in that battle with the mighty car-warrior, the prince of the Kasis, like an elephant battling with another.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +342,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The king of the Valhikas, excited with wrath, fighting, against those (five) mighty car-warriors, viz., the son of Draupadi, looked resplendent, like the mind contending against the five senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्लीकराजः संक्रुद्धो द्रौपदेयान् महारथान्।  
@@ -323,6 +373,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those five princes also, O foremost of embodied beings, fought with that antagonist of theirs, shooting their arrows from all sides, like the objects of the senses for ever battling with the body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयोधयंस्ते सुभृशं तं शरौघैः समन्ततः।  
@@ -342,6 +397,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thy son Duhsasana, struck Satyaki of Vrishni's race with nine straight shafts of keen points.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +423,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Deeply pierced by that strong and great bowman, Satyaki of prowess incapable of being baffled, was partially deprived of his senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽतिविद्धो बलवता महेष्वासेन धन्विना।  
@@ -382,6 +447,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Comforted soon, he, of Vrishni's race, then quickly pierced thy son, that mighty car-warrior, with ten shafts winged with Kanka feathers.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +500,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Piercing each other deeply and afflicted with each other's shafts, they looked splendid, O king, like two Kinsukas decked with flowers. Afflicted with the arrows of Kuntibhoja, Alamvusha, filled with wrath looked like a beautiful Kinsuka graced with its flowering burthen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलम्बुषस्तु संक्रुद्धः कुन्तिभोजशरार्दितः ।  
@@ -449,6 +524,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Rakshasa then having pierced Kuntibhoja with many arrows, uttered awful shouts at the head of thy host.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +556,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And as those heroes fought with each other in that battle, they seemed to all the troops to resemble Sakra and the Asura Jambha in days of old.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ समरे शूरौ योधयन्तौ परस्परम्।  
@@ -496,6 +581,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The two sons of Madri, filled with wrath, fiercely ground with their shafts the Gandhara prince Sakuni who had offended against them greatly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकुनिं रभसं युद्धे कृतवैरं च भारत।  
@@ -515,6 +605,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The carnage, O monarch, that set in was awful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +637,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Originated by thee, nurtured by Karna, and kept up by thy sons, the fire of wrath (of the Pandavas) hath swollen now, O monarch, and is ready to consume the whole earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षितस्तव पुत्रैश्च क्रोधमूलो हुताशनः।  
@@ -567,6 +667,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Forced to turn his back on the field by the two sons of Pandu with their shafts, Sakuni unable to put forth his valour, knew not what to do. Beholding him turn back, those mighty car-warriors, viz., the two sons of Pandu, once more showered their arrows on him like two masses of clouds pouring torrents of rain on a mighty hill.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकुनिः पाण्डुपुत्राभ्यां कृतः स विमुखः शरैः।  
@@ -586,6 +691,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Struck with countless straight shafts, the son of Suvala fled towards the division of Drona, borne by his swift steeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +737,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The brave Ghatotkacha rushed towards the Rakshasa Alamvusha in that battle, with impetuosity much short of what he was capable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कचस्तथा शूरं राक्षसं तमलायुधम्।  
@@ -646,6 +761,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The battle between those two became fearful to behold, like that which in days of yore had taken place between Rama and Ravana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -667,6 +787,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Yudhishthira, having in that battle pierced the ruler of the Madras with five hundred arrows, once more pierced him with seven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा मद्रराजानमाहवे।  
@@ -687,6 +812,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then commenced that battle between them which was exceedingly wonderful, O monarch, which resembled that, in days of yore, between the Asura Samvara and the chief of the celestials.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते युद्धं तयोरत्यद्भुतं नृप।  
@@ -706,6 +836,11 @@ _संजय कहते हैं—_ राजन्! कौरवों औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The sons Vivinsati and Chitrasena and Vikarna, surrounded by a large force, battled with Bhimasena.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

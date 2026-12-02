@@ -95,6 +95,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Lokapala Sabhakhayana Parva)
+
+"Vaisampayana said,--"While the illustrious Pandavas were seated in that Sabha along with the principal Gandharvas, there came, O Bharata, unto that assembly the celestial Rishi Narada, conversant with the Vedas and Upanishadas, worshipped by the celestials acquainted with histories and Puranas, well-versed in all that occurred in ancient kalpas (cycles), conversant with Nyaya (logic) and the truth of moral science, possessing a complete knowledge of the six Angas (viz., pronunciation, grammar, prosody, explanation of basic terms, description of religious rites, and astronomy). He was a perfect master in reconciling contradictory texts and differentiating in applying general principles to particular cases, as also in interpreting contraries by reference to differences in situation, eloquent, resolute, intelligent, possessed of powerful memory. He was acquainted with the science of morals and politics, learned, proficient in distinguishing inferior things from superior ones, skilled in drawing inference from evidence, competent to judge of the correctness or incorrectness of syllogistic statements consisting of five propositions. He was capable of answering successively Vrihaspati himself while arguing, with definite conclusions properly framed about religion, wealth, pleasure and salvation, of great soul and beholding this whole universe, above, below, and around, as if it were present before his eyes. He was master of both the Sankhya and Yoga systems of philosophy, ever desirous of humbling the celestials and Asuras by fomenting quarrels among them, conversant with the sciences of war and treaty, proficient in drawing conclusions by judging of things not within direct ken, as also in the six sciences of treaty, war, military campaigns, maintenance of posts against the enemy and stratagems by ambuscades and reserves. He was a thorough master of every branch of learning, fond of war and music, incapable of being repulsed by any science or any course, of action, and possessed of these and numberless other accomplishments. The Rishi, having wandered over the different worlds, came into that Sabha. And the celestial Rishi of immeasurable splendour, endued with great energy was accompanied, O monarch, by Parijata and the intelligent Raivata and Saumya and Sumukha. Possessing the speed of the mind, the Rishi came thither and was filled with gladness upon beholding the Pandavas. The Brahmana, on arriving there, paid homage unto Yudhishthira by uttering blessings on him and wishing him victory. Beholding the learned Rishi arrive, the eldest of the Pandavas, conversant with all rules of duty, quickly stood up with his younger brothers. Bending low with humility, the monarch cheerfully saluted the Rishi, and gave with due ceremonies a befitting seat unto him. The king also gave him kine and the usual offerings of the Arghya including honey and the other ingredients. Conversant with every duty the monarch also worshipped the Rishi with gems and jewels with a whole heart. Receiving that worship from Yudhishthira in proper form, the Rishi became gratified. Thus worshipped by the Pandavas and the great Rishis, Narada possessing a complete mastery over the Vedas, said unto Yudhishthira the following words bearing upon religion, wealth, pleasures and salvation.
+
+"Narada said--'Is the wealth thou art earning being spent on proper objects? Doth thy mind take pleasure in virtue? Art thou enjoying the pleasures of life? Doth not thy mind sink under their weight? O chief of men, continuest thou in the noble conduct consistent with religion and wealth practised by thy ancestors towards the three classes of subjects, (viz., good, indifferent, and bad)? Never injurest thou religion for the sake of wealth, or both religion and wealth for the sake of pleasure that easily seduces? O thou foremost of victorious men ever devoted to the good of all, conversant as thou art with the timeliness of everything, followest thou religion, wealth, pleasure and salvation dividing thy time judiciously?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदोपनिषदां वेत्ता ऋषिः सुरगणार्चितः।  
@@ -156,6 +165,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 आर्चयत् पूजितवान् ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तां तु कृत्वा इत्यत्र एषा सभा रचिता । ध्वजाग्र्यश्च मया कृतो भविष्यति ।
+
+निर्विविक्षुरुदारधीः इत्यत्र नितरां वैष्टुमिच्छुः निर्विविक्षुः ।
+
+तत्र मल्ला इत्यत्र ह्लाः नानावाद्यकुशलाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -169,6 +187,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O sinless one, with the six attributes of kings (viz., cleverness of speech, readiness in providing means, intelligence in dealing with the foe, memory, and acquaintance with morals and politics), dost thou attend to the seven means (viz., sowing dissensions, chastisement, conciliation, gifts, incantations, medicine and magic)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +269,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Examinest thou also, after a survey of thy own strength and weakness, the fourteen possessions of thy foes?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदाचरितं पूर्वैर्नरदेव पितामहैः ।  
@@ -286,6 +314,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 कश्चिदर्थेनेति । अर्थलोभाद्धर्मवाधो नीचानां धर्मलोभादर्थवाधो विरक्तानां कामेन प्रीतिसारेण तात्कालिकसुखाभासप्रदर्शनबलेन मोहयता धर्मार्थयोर्बाधः कामुकानां प्रसक्तः त्वयि राज्यप्रतिकूलानां नीचत्वाविरक्तत्वकामुकत्वानामभावमिच्छामीत्यर्थः ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिदर्थेन वा धर्मम् इत्यत्र अर्थेन अर्थार्जनप्रयत्नेन धर्मं स्वविहितधर्मं न बाधसे कच्चित् । धर्मेण सदा स्नानादिव्यसनेन अर्थं राजप चोयोतेवियोग्यार्थं न बाधसे कच्चित् । अयं सन्न्यासिनां धर्मः; न तु राज्ञ इति भावः । प्रीतिरेव सारः श्रेष्ठो यस्मिन् तेन कामेन उभौ धर्मार्थौ न विबाधसे कच्चित् । वनितादिविषयासक्तो भूत्वा धर्मार्थौ न जहासि किम् इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -323,6 +356,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These are the country, forts, cars, elephants, cavalry, foot-soldiers, the principal officials of state, the zenana, food supply, computations of the army and income, the religious treatises in force, the accounts of state, the revenue, wine-shops and other secret enemies.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् राजगुणैः षड्भिः सप्तोपायांस्तथानघ।  
@@ -344,6 +382,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 कच्चिद्राजेति षड्गुणाः 'वक्ता प्रगल्भो मेधावी स्मृतिमान्नयवित्कविः' इति नारदस्तुतौ सूचिता वक्तृत्वादयः । अत्र राजगुणेषु वक्तृत्वं चारामात्यादिषु यथायोग्यं कार्योपदेशकौशलम् । प्रागल्भ्यं शत्रुदमनादौ उत्कर्षप्रदर्शनम्। मेधावित्वं तर्ककौशलम् । स्मृतिमान् कविरिति च अतीतानागतयोः परामर्शित्वम् । नयविदिति नीतिशास्त्रवित्त्वम्। एतैः राजगुणैरुपायान्बलाबलम् अन्यांश्चतर्दश त्वं परीक्षसे इति योजना। हे अनघ चतुर्दशमी राजदोषैर्वर्जित ते च वक्ष्यन्ते 'नास्तिक्यमनृतं क्रोधं प्रमादं दीर्घसूत्रताम् । अदर्शनं ज्ञानवतामालस्यं पञ्चवृत्तिताम् ॥ एकचिन्तनमर्थानामनर्थज्ञैश्च चिन्तनम् । निश्चितानामनारम्भं मन्त्रस्यापरिरक्षणम्। मङ्गलाद्यप्रयोगं च प्रत्युत्थानं च सर्वतः ॥ कच्चित्त्वं वर्जयस्येतान् राजदोषांश्चतुर्दश' इति ॥ नास्तिक्यं परलोकापलापः । प्रमादोऽनवधानता । दीर्घसूत्रतां चिरक्रियत्वम् । पञ्चवृत्तितां पश्चेन्द्रियपरवशताम् । अर्थानां प्रयोजनानाम् एकचिन्तनम् एकेनैव चिन्तनम् । अनर्थज्ञैः विपरीतार्थदर्शिभिः सह चिन्तनं मन्त्रः । मङ्गलम् उत्सवः। आदिपदाद्देवपूजादि तस्याप्रयोगमननुष्ठानम् । प्रत्युत्थानं च सर्वतः युगपत्सर्वदिगवस्थितशत्रूद्देशेन दण्डयात्रेति तदर्थः । यद्वा अयं पराजयमूलं विंशतिवर्गस्तद्रहित । स च कामन्दकीये उक्तः । 'बालो वृद्धो दीर्घरोगी तथा ज्ञातिबहिष्कृतः। भीरुको भीरुजनको लुब्धो लुब्धजनस्तथा ॥ विरक्तप्रकृतिश्चैव विषयेष्वपि सक्तिमान् । अनेकचित्तमन्त्रश्च देवब्राह्मणनिन्दकः ॥ दैवोपहतकश्चैव दैवचिन्तक एव च । दुर्भिक्षव्यसनोपेतो बलव्यसनसङ्कुलः । अदेशस्थो बहुरिपुर्युक्तो कालेना यश्च सः ॥ सत्यधर्मव्यपेतश्च विंशतिः पुरुषा अमी । एतैः सन्धिं न कुर्वीत विग्रही स्थातु स्यात्तु केवलम् इति। उपायाः सप्त सामदानभेददण्डमन्त्रौषधेन्द्रजालाख्याः ॥ बलाबलं स्वपरपक्षयोः साम्यं परस्य हीनता स्वस्य वा हीनतेति त्रिविधम् । यथायोगं बुद्ध्यादिभिः सामादयः परीक्षिणीयाः । किमनेन शत्रुणा साम कर्तव्यं न वा । कर्तुमारब्धं चेत् सिद्ध्यति न वा । सिद्धं चेदं ते कुशलं नवेति चारप्रेषणादिना च बलाबलप्रसृतिकं परीक्षणीयम्। तथा चतुर्दश देशादयोऽपि परीक्षणीयाः। ते च नीतिशास्त्रोक्ताः। 'देशो दुर्गं रथो हस्तिवाजियोधाधिकारिणः । अन्तःपुरान्नगणनाः शास्त्रलेख्यधनासवाः ॥ परीक्ष्या ह्यधिपास्तेषां चतुर्दश नरेश्वरैः’ इति । योधाः शूराः अधिकारिणः देशपालदुर्गपालसेनापत्यादयः गणना अश्वरथधनादीनां सङ्ख्या । लेख्यम् आयव्ययनिर्णयाय सर्वस्य पत्रारोहकरणम् । धनं पर्याप्तमपर्याप्तं चेति विचार्यम् । आसवाः मद्यवदपकारिणः प्रच्छन्नशत्रवः असव इति पाठे असुर्बलमित्यर्थः । बलाबलेन सम्यक्त्वमिति स्वीयं परकीयं च देशादिकम् उक्तविधेन बलाबलेन बुद्ध्याचारैश्च परीक्षणीयमित्यर्थः ॥२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिद्राजगुणैः इत्यत्र सन्धिविग्रहयानासनद्वैधीभावाश्रयाख्यैः षड्भी राजगुणैः सह सामदानभेददण्डप्रभावोत्साहमन्त्राख्यान् सप्तोपायान्, सम्यग्बलं, सम्यगबलं, कार्यं बले अबले सति च कर्तव्यं कर्म इति दश सदा निषेवसे किम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -353,6 +396,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Attendest thou to the eight occupations (of agriculture, trade, &c), having examined, O thou foremost of victorious monarchs, thy own and thy enemy's means, and having made peace with thy enemies?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +425,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 एतदेवाह कश्चिदात्मानमिति । आत्मानं प्रबलं परान् दुर्बलान्परीक्ष्य सेवसे राज्यं तथा विपरीते जयमूलस्य कोशस्य वृद्धये सन्धाय परैः सह साम कृत्वाऽष्टौ कर्माणि। 'कृषिर्वणिक्पथो दुर्गं सेतुः कुञ्जरबन्धनम् । खन्याकरकरादानं शून्यानां च निवेशनम् अष्टौ सन्धानकर्माणि प्रयुक्तानि मनीषिभिः' इति शास्त्रोक्तानि सेवसे। कुञ्जरबन्धनं वहुभक्षकत्वात्तेषां यथाविभागं ग्रामीणधनैरेव ग्रामे ग्रामे पोषणार्थं बन्धनम् । खनीरत्नाद्युत्पत्तिस्थानम् आकरः सुवर्णाद्युत्पत्तिस्थानमितिभेदः । खननमात्रेण धमनदिनाऽभिमुखीकरणेन च तयोस्तल्लाभहेतुत्वात् ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तथा सन्धायिकर्माणि इत्यत्र सन्धायीनि सन्धिं सम्पादयन्तीति सन्धायीनि तानि च तानि कर्माणि च । भारतस्त्वं^१ वर्तसे किं नु इति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -386,6 +439,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O bull of the Bharata race, thy seven principal officers of state (viz., the governor of the citadel, the commander of forces, the chief judge, the general in interior command, the chief priest, the chief physician, and the chief astrologer), have not, I hope, succumbed to the influence of thy foes, nor have they, I hope, become idle in consequence of the wealth they have earned?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +461,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कृष्यादिनापि कोशवृद्धिः स्वाम्यादिप्रकृतिसप्तकस्य परैर्धनादिना मोहने कृते सति न भवतीत्यत आह कच्चित्प्रकृतय इति । सप्त 'स्वाम्यमात्ममुहृत्कोशराष्ट्रदुर्गबलानि च । राज्याङ्गानि प्रकृतयः पौराणां श्रेणयोऽपि च' इति कोशोक्ताः । तत्र स्वामिरूपा प्रकृतिः सप्तविधा । 'दुर्गाध्यक्षो बलाध्यक्षो धर्माध्यक्षश्चमूपति । पुरौधा वैद्यदैवज्ञौ सप्त प्रकृतयः स्मृताः' इति प्रोक्ताः । बलाध्यक्षः बलस्य चतुरङ्गस्याहारादिदानेन पालकः। चमूपतिर्युद्धे चम्बाः प्रणेता । धर्मः कार्यमात्रम् । अमात्यः मन्त्री । सुहृत् न्यायान्यायविभागकर्ता पर्षद्रूपः। एते न तावका लुप्ताः परैर्मोहिता माभूवन् । लुप्यतेमोहनार्थस्येदं रूपम् । लुप्ताश्चेद्दुर्गादीनामेव नाशापत्तिरित्यर्थः । अथवा त एवाढ्याः सन्तो व्यसनिनो द्यूतपानादिरताः माभूवन् । 'हृष्टो दृष्यति दृप्तो धर्ममतिक्रामति धर्मातिक्रमात्पापं करोति' इति स्मृतेः अस्त्याद्यस्य व्यसनप्रसक्तिस्तदापि न कोशादीनां वृद्धिः स्यात् । कथं तर्हि स्युः । सर्वप्रकारैः स्वनुरक्ता अत्यन्तं स्वामिकार्ये प्रीतिमन्तः ॥२३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+आप्ताश्चैवाव्यसिन इत्यत्र व्यवसिनः विरुद्धः अवसः अवसायः अध्यवसायः तद्वन्तो न भवन्तीति अव्यवसिनः ।
 </details>
 </details>
 
@@ -429,6 +492,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 दुर्गाध्यक्षादीनां लोमतो विपरीतकार्यकारित्वेन नाशहेतुत्वं प्रसिद्धम् । अमात्यसुहृदोस्तु लोभेन कथं नाशहेतुत्वमित्याशङ्क्य मन्त्रभेदेनेत्याह । कच्चिन्नेत्यादिना । अपरिशङ्किताः येषु दौष्ट्यशङ्का नास्ति तैः कृतकैः कृत्रिमैः सुहृद्भूतैर्दूतैः उभयवेतनैः तव मन्त्रितं मन्त्रः न भिद्यते प्रकाश्यते कश्चित् । तकैर्दूतैर्वेति पाठे सम्यगपि मन्त्रितं कुयुक्तिभिर्न विप्लाव्यत इत्यर्थः । त्वत्तो वा कृतकमित्रं प्रति कथयतः अमात्यैर्वा कृतकैः मन्त्रितं भिद्यत इति सर्वत्र सम्बन्धनीयम् ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिन्न तर्कैरत्यूहैः इत्यत्र तर्कैः, एवं चेदेवं भविष्यतीत्यूहैः, दूतैः परेषां दूतैः अपरशङ्किताः परे वैरिण इति शङ्किता न भवन्तीत्यपरशङ्किताः, जात्यादिकमाच्छाद्य तव समीपे सेवकतया स्थिताः वैरिण इत्यर्थः । तैः त्वया वा तव अमात्यैर्वा तव मन्त्रितं आलोचनं न भिद्यते कच्चित् अन्यैर्न ज्ञायते कच्चिदित्यर्थः । उदासीनेषु त्वय्युदासीनेषु मध्यमेषु त्वयि च तव शत्रुपु च मैत्रीं दर्शयत्सु वृत्तिः तत्तदनुसारेण तव वर्तनं उपपद्यते कच्चित् युक्ता जायते कच्चित् । तत्तत्स्वभावाज्ञानात् तेष्वतिमैत्रीं न करोषि कच्चिदित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -438,6 +506,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They are, I hope, all obedient to thee. Thy counsels, I hope, are never divulged by thy trusted spies in disguise, by thyself or by thy ministers?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +538,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou ascertainest, I hope, what thy friends, foes and strangers are about? Makest thou peace and makest thou war at proper times? Observest thou neutrality towards strangers and persons that are neutral towards thee? And, O hero, hast thou made persons like thyself, persons that are old, continent in behaviour, capable of understanding what should be done and what should not, pure as regards birth and blood, and devoted to thee, thy ministers? O Bharata, the victories of kings can be attributed to good counsels.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +572,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O child, is thy kingdom protected by ministers learned in Sastras, keeping their counsels close?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +636,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Are thy foes unable to injure it?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्मन्त्रयसे नैकः कच्चिन्न बहुभिः सह।  
@@ -567,6 +655,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कच्चिन्मन्त्रेति । 'षट्कर्णो भिद्यते मन्त्र' इति प्रसिद्धेर्द्वाभ्यामेव मन्त्रयितव्यमित्यर्थः । मन्त्रभेदो न कर्तव्य इत्युक्तं तदुपसंहरति कच्चित्त इति ॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिन् मन्त्रयस इत्यत्र एकः स्वबन्धूनपि विहाय त्वमेक एव न मन्त्रयसे कच्चित् । बहुभिर्ज्ञाताज्ञातैर्बहुभिः ।
 </details>
 </details>
 
@@ -603,6 +696,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast not become the slave of sleep?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्न सर्वे कर्मान्ताः परोक्षास्ते विशङ्किताः।  
@@ -618,6 +716,12 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 कच्चिन्न सर्व इति । कर्मणा अत्यन्ते बध्यन्त इति कर्मान्ताः कृष्यादिकर्मबद्धाः कृषीवलादयः कच्चित्ते परोक्षा अज्ञाता न सन्ति । अथवा विशङ्किता अविश्वास्याः न सन्ति । अथवा पुनरुत्सृष्टाः । पुनःपुनस्त्यक्तोपात्ताः। संसृष्टं स्नेहः । 'संसृष्टं त्रिषुसङ्गते' इति मेदिनी । चिरपरिग्रहात् ज्ञाताः विश्वास्याः स्निग्धाश्व कर्मकरा अत्र महोदये कर्मणि कारणम् उदयनिमित्तं ज्ञात्वा तादृशानेव सङ्गृह्णीयादित्यर्थः ॥३२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिन्न सर्वे कर्मान्ता इत्यत्र कर्मान्ताः कर्मकराः, ऽकर्मान्तः स्यात्कर्मकरो भुजिष्यः किङ्करो मतःऽ इति हलायुधः । प्रत्यक्षाः कच्चित् स्वयमेव तान् दृष्ट्वा कर्मसु नियोजयसि कच्चित् । अथवा, परोक्षा वा अत्र प्रत्यक्षपरोक्षयोर्मध्यं केषुचित्प्रत्यक्षं केषुचित्परोक्षं चेति द्वेधाऽपि स्थितिः प्रशस्यते । सर्वस्यापि स्वमुखेनैव करणं मन्त्र्यादिष्वविश्वासद्योतकत्वात् राज्ञो न धर्मः । सर्वेषां परमुखेनैव करणे स्वस्याप्रौढिसूचकत्वाद्राज्ञो न धर्मः । तस्माद्दानसम्भावनादिकं स्वमुखेनैव कर्तव्यम् । बन्धनशिक्षणादिकं तु परमुखेनैव कर्तव्यमिति भावः ।  
+नानवाप्तानि इत्यत्र अनवाप्तानि अनुपगृहीतानि कर्तुमनारब्धानीत्यर्थः । तानि कर्माणि न विदुः कच्चित् । कृतं वा कृतप्रायं वा कर्म सर्वैर्ज्ञातुं शक्यते, करिष्यमाणं तु केनापि न ज्ञेयमिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -628,6 +732,13 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Wakest thou at the proper time?
+
+Conversant with pursuits yielding profit, thinkest thou, during the small hours of night, as to what thou shouldst do and what thou shouldst not do the next day?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -682,6 +793,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अनवाप्तानि अनारब्धानि न विदुः कच्चिदिति आवृत्त्या योज्यम् । कोशवृद्ध्युपायमुक्त्वा बलवृद्ध्युपायमाह । कच्चित्कारणिका इति । कारणं ज्ञापनं शिष्येभ्यो विद्याप्रतिपादनं तदर्थं चरन्ति ते काराणिकाः कृपद्रोणसदृशा आचार्याः कारयन्ति शिक्षयन्ति ॥३४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चित्कारणिका इत्यत्र ऽपरीक्षकः कारिणकःऽ इति वचनात्, कारिणकाः अस्त्रशस्त्राभ्यासेषु परीक्षकाः आचार्या इत्यर्थः ।
 </details>
 </details>
 
@@ -764,6 +880,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou settlest nothing alone, nor takest counsels with many?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदष्टादशान्येषु स्वपक्षे दश पञ्च च।  
@@ -795,6 +916,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 मन्त्रिणं युवराजं च हित्वा स्वेषु पुरोहितम्।  
 '  
 इति । एषां तीर्थशब्दवाच्यत्वे हलायुधः। 'योनौ जलावतारे च मन्त्राद्यष्टादशस्वपि । पुण्यक्षेत्रे तथा पात्रे तीर्थं स्याद्दर्शनेष्वपि' इति । परेषामष्टादशसु स्वस्य मन्त्रिपुरोहितयुवराजवर्जं पश्चदशसु च तीर्थेषु चारान् अन्यैः परस्परं चाविज्ञातान् त्रींस्त्रीन्प्रयुज्य तत्रत्यां वार्तां सर्वचारसंवादे तथ्यां जानीयात् ज्ञात्वा च स्वप्रजानामनुरञ्जनेन परप्रजानां दुःखितानामभयदानादिना आकर्षणेन च स्वराष्ट्रं वर्धयेदित्युक्तं भवति ॥३८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+त्रिभिस्त्रिभिरविज्ञातैर्वेत्सि तीर्थानि चारकैः इत्यत्र स्वामी, अमात्याः, जनपदः, दुर्गं, दण्डः, कोशः, मित्रं चेति राष्ट्रालङ्कारभूताः सप्त प्रकृतयः । विद्वांसः, कवयः, सूताः, गायकाः, परिहासकाः, पुराणप(पा)ठकाः धर्मशास्त्रनिर्णेतारश्चेति सप्त सभालङ्काराः । प्रकृतयः कर्मकराः, भिषजः, गणकाः, सेना चेति सर्वोपकारभूताश्चतस्रः प्रकृतयः । एवमष्टादश तीर्थवत् तत्तच्चिकीर्षितविचाराय सदा सेव्यत्वात् तीर्थानीत्युच्यन्ते । इदं परपक्षे । स्वपक्षे तु स्वस्य स्वचारैरविचार्यत्वात् स्वामिनं राजानं विना सप्तदश प्रकृतयः । सप्तदश तीर्थानि अविज्ञातैः पाषण्डवेषादिना कप्यज्ञातैः त्रिभिस्त्रिभिश्चारकैः वेत्सि कच्चित् ।
 </details>
 </details>
 
@@ -845,6 +971,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 विनयसम्पन्नः शिक्षायुक्तः । कुलपुत्रः सत्कुलजः । अनसूयुः परगुणेषु दोषारोपमकुर्वन् । अनुप्रष्टा शास्त्रचर्चाकुशलः । असङ्कीर्ण इति पाठे सदसद्विवेकवान् ॥४०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिद्विनयसम्पन्न इत्यादिक्लोकत्रयं पुरोहितगुणप्रतिपादकम् ।
 </details>
 </details>
 
@@ -952,6 +1083,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 मन्त्रकार्येषु ॥४४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अमात्यानुपधातीतान् इत्यत्र उपध उपाधिः तेनातीतान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -961,6 +1097,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The counsels thou hast resolved upon, do not become known all over thy kingdom?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1002,6 +1143,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 हृष्टो धनमानादिनाम् ॥४६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+उग्रप्रतिग्रहीतारम् इत्यत्र कामयानं पुरुषमुद्दिश्य स्त्रिय इव अतिकामुकपुरुषं स्त्रिय इवेत्यर्थः । उग्रप्रतिग्रहीतारं उग्रद्रव्यादिकरप्रतिग्रहीतारं त्वां यज्ञादिसत्कर्मबहिष्कृतत्वात् पतितमिव याजकाः नावजानन्ति कच्चित् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1011,6 +1157,13 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Commencest thou soon to accomplish measures of great utility that are easy of accomplishment? Such measures are never obstructed? Keepest thou the agriculturists not out of thy sight? They do not fear to approach thee? Achievest thou thy measures through persons that are trusted incorruptible, and possessed of practical experience? And, O brave king. I hope, people only know the measures already accomplished by thee and those that have been partially accomplished and are awaiting completion, but not those that are only in contemplation and uncommenced? Have experienced teachers capable of explaining the causes of things and learned in the science of morals and every branch of learning, been appointed to instruct the princes and the chiefs of the army? Buyest thou a single learned man by giving in exchange a thousand ignorant individuals? The man that is learned conferreth the greatest benefit in seasons of distress. Are thy forts always filled with treasure, food, weapons, water, engines and instruments, as also with engineers and bowmen?
+
+Even a single minister that is intelligent, brave, with his passions under complete control, and possessed of wisdom and judgment, is capable of conferring the highest prosperity on a king or a king's son. I ask thee, therefore, whether there is even one such minister with thee? Seekest thou to know everything about the eighteen Tirthas of the foe and fifteen of thy own by means of three and three spies all unacquainted with one another?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1033,6 +1186,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 धृष्टावदाताः प्रगल्भाः निष्कपटाश्च अत एव विक्रान्ता जयं कृतवन्तः । एवं गौणस्वामिसम्पद‌मुक्त्वा तद्वृद्धिहेतुमाह । त्वया सत्कृत्य मानिताः इत्यादिना ॥४७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दृष्टाः प्रदाना इत्यत्र दृष्टाः दिने दिने दृष्टाः, प्रदानाः ऽदो अवखण्डनेऽ इति धातोः प्रकृष्टं दानं परदलखण्डनं येभ्यस्ते कच्चित् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1042,6 +1200,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O slayer of all foes, watchest thou all thy enemies with care and attention, and unknown to them?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1057,6 +1220,15 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 भक्तम् अहरहर्देयं धान्यादि। वेतनं मासान्तदेयं वित्तम् । विकर्षणं कालातिक्रमः॥४८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिदात्मानं इत्यत्र आत्मानं स्वचित्तं विजित्वा वशीकृत्य ।
+
+कच्चित्ते यास्यत इत्यत्र अनुष्ठिताः त्वामनुसृत्य स्थिताः गुणैः विनयादिगुणैः समाः त्रयः त्रयस्त्रयः चाराः परकटके स्थातुं, तत्रत्यवार्तामानेतुं, तदुक्तवार्तां स्वनिकटे यथावकाशं वक्तुं चेति त्रयस्त्रयश्चाराः यात्रां दण्डयात्रायां सत्यां पूर्वं यात्रातः पूर्वमेव त्वत्तः साम प्रियवचनं दानं द्रव्यदानं च गच्छन्ति प्राप्नुवन्ति कच्चित् ।
+
+तच्च विक्रमस इत्यत्र तत् परदलम् ।
 </details>
 </details>
 
@@ -1089,6 +1261,13 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 दौर्गत्यात् दारिद्र्येण ॥४९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+ऐलस्येक्ष्वाकुवंशस्य इत्यत्र इक्ष्वाकुवंशस्य इक्ष्वाउकुकन्यावंशत्त्वादिक्ष्वाकुवंशं ऐलस्य, ऐलं पुरूरवसं, प्रकृतिं सोमवंशस्य मूलकारणमित्यर्थः ।  
+बहुरत्नसमाचिता इत्यत्र बहुभिः रत्नसमैः पुरुषैः आचिता । श्रेयः श्रेष्ठं पुरुषम् ।  
+समो हि यः परोक्षः स्यात् इत्यत्र परोक्षः जरासन्धसेनयैव युद्धे सति अन्तःपुरस्थेन तेनादृष्टत्वात् परोक्षः । अर्थान्तरे जरासन्धवधाख्यप्रयोजनान्मध्ये युक्तं प्राप्तं अनर्थं प्रागुक्तमनर्थं प्रतिपद्य ज्ञात्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1120,6 +1299,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 प्रधानतः मन्त्रिणमारभ्य मन्त्रिप्रभृतयः इत्यर्थः ॥५०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अथ हंस इति ख्यात इत्यत्र अन्यः डि(भि)बिकाग्रजहंसादन्यः कश्चिन्नरः मनुष्यश्च हंसाभिध आसीत् । अष्टादशावृतः अष्टादशाक्षौहिणीसेनाकृतः सः अन्यो हंसः निहतः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1144,6 +1328,12 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 साम्परायिकान् सङ्ग्रामहितान् शूरान् गजरयतुरगारोहान् पदातींश्च अर्थान्प्रयोजनानि नानुशास्ति । सर्वस्यैकाधिपत्ये तद्भेदेन सर्वनाशो युगपदेव स्यादिति भावः ॥५१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुलपुत्राः प्रधावत इत्यत्र प्रधावतः युद्धे परान् प्रति धावतः, कदाचिद् दैववशात्परावृत्य प्रधावतः तव अर्थे इत्यर्थः ।  
+तं विश्रान्तम् इत्यत्र क्षणिनं दत्तावसरम् ।
 </details>
 </details>
 
@@ -1176,6 +1366,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 कच्चित्पुरुषेति । कृतज्ञो भवेदिति भावः ॥५२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिन्नैको बहूनर्थान् इत्यत्र कामात्मा कामलग्नचित्तस्त्वं एक एव यथाकामं स्वेच्छानुसारेण साम्परायिकान् मोक्षोपयोगिभूतान् बहूनर्थान् शास्त्रार्थान् निरन्तरश्रवणमननादीन्, शासनानि स्मृत्युक्तनित्यनैमित्तिकादिकर्मशासनानि च नानुशाधि कच्चित् न शिक्षसे कश्चित्; किमनेनेति न धिक्करोषि कच्चिदिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1185,6 +1380,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Is the priest thou honourest, possessed of humility, and purity of blood, and renown, and without jealousy and illiberality?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1200,6 +1400,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 कश्चिद्विद्येति । बुद्धिदान् मानयस्वेति भावः ॥५३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चित्पुरुषकारेण पुरुषः कर्म शोभयन् । लभते मानमत्यन्तं भृतो वा वेतनं त्वयि इत्यत्र त्वयि वेतनं भृतो वा अन्यो वा पुरुषकारेण उद्योगेण कर्म युद्धकर्म शोभयन् पुरुषः शूरपुरुषः त्वत्तः अत्यन्तं मानं सत्कारं लभते कच्चित् ।
 </details>
 </details>
 
@@ -1236,6 +1441,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hath any well-behaved, intelligent, and guileless Brahmana, well-up in the ordinance, been employed by thee in the performance of thy daily rites before the sacred fire, and doth he remind thee in proper time as to when thy homa should be performed?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् दारान्मनुष्याणां तवार्थे मृत्युमीयुषाम्।  
@@ -1251,6 +1461,12 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 तदेवाह युद्धे वेति ॥५५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+व्यसने (वा)चाभ्युपेतानाम् इत्यत्र अभ्युपेतानां स्वशरणं गतानां व्यसने सति बिभर्षि कच्चिदित्यन्वयः ।  
+त्रियोजनायुतम् इत्यत्र योजनया एकयोजनया युतं सहितं यथा भवति तथा विस्तीर्णं सद्म अन्तःपुरम् । योजनान्ते एकैकयोजनामध्ये शतद्वारं दुर्गान्तर्वर्तिगृहाणां शतसङ्ख्याकद्वारैर्युक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1260,6 +1476,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Is the astrologer thou hast employed skilled in reading physiognomy, capable of interpreting omens, and competent to neutralise the effect of the disturbances of nature? Have respectable servants been employed by thee in offices that are respectable, indifferent ones in indifferent offices, and low ones in offices that are low?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1276,6 +1497,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 सर्वस्या इति । प्रजानुकूल्यमपि जयहेतुः ॥५६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+विजितं युद्धे जये सति हस्तगृहीतम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1285,6 +1511,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hast thou appointed to high offices ministers that are guileless and of well conduct for generations and above the common run?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1311,6 +1542,13 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oppressest thou not thy people with cruel and severe punishment?
+
+And, O bull of the Bharata race, do thy ministers rule thy kingdom under thy orders?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् व्यसनिनं शत्रुं निशम्य भरतर्षभ।  
@@ -1325,6 +1563,12 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 पार्ष्णिमूलं पार्ष्णिग्राहकः आदिर्यस्य तत् द्वादशविधं मण्डलम् । तच्चोक्तं कामन्दकीये 'अमात्यराष्ट्रदुर्गाणि कोशो दण्डश्च पञ्चमः । एता प्रकृतयस्तज्ज्ञैर्विजिगीषोरुदाहृताः ॥ सम्पन्नस्तु प्रकृतिभिर्महोत्साहः कृतश्रमः । जेतुमेषणशीलश्च विजिगीषुरितिस्मृतः ॥ अरिर्मित्रमरेर्मित्रं मित्रमित्रमतः परम् । अथारिमित्रमित्रं च विजिगीषोः पुरस्कृताः ॥ पार्ष्णिग्राहस्ततः पश्चादाक्रन्दस्तदनन्तरम् । आसारावनयोश्चैव विजिगीषोस्तु पृष्ठतः ॥ अरेश्च विजिगीषोश्च मध्यमो भूम्यनन्तरः । अनुग्रहे संहतयोर्व्यस्तयोर्निग्रहे प्रभुः ॥ मण्डलाद्बहिरेतेषामुदासीनो बलाधिकः । अनुग्रहे संहतानां व्यस्तानां च वधे प्रभुः' इति विजिगीषुशत्रू तयोर्मित्रे तन्मित्रे चेति त्रीणि द्वन्द्वानि क्रमेण पुरतः विजिगीषोः पृष्टतः पार्ष्णिग्राहाक्रन्दौ । पार्ष्णिग्राहः पृष्टरक्षकः । आक्रन्दः प्रोत्साहकः । एतयोरनुग्राहकौ आसारौ तत्तत्पृष्ठगतौ पार्ष्णिग्राहासार आक्रन्दासारश्चेति दश पुरुषाः। विजिगीषु शत्र्वोः पार्श्वे मध्यमः सर्वेषां पार्श्वे उदासीनः। इति मण्डलं पार्ष्णिमूलमित्युच्यते । व्यवसायं कृत्यनिश्चयं कृत्यं च । 'अलब्धवेतनो लुब्धो मानी चाप्यवमानितः । क्रुद्धश्च कोपितोऽकस्मात्तथा भीतश्च भीषितः ॥ यथाभिलषितैः कामैर्भिन्द्यादेतांश्चतुर्विधान् । परकायान् स्वकीयांस्तु रक्षेद्विजयकामुकः ॥' इति नीतिशास्त्रोक्तम्। पराजयं पराजयमूलानां व्यसनानां परपक्षे सद्भावं स्वपक्षे चाभावं विज्ञाय दिष्ट्या विशेषतो दैवज्ञादिद्वारा ज्ञात्वा । तत्र दैवं व्यसनं पञ्चविधम्। मानुषं च पञ्चविधम् । यथोक्तं कामन्दकीये। 'हुताशनो जलं व्याधिर्दुभिक्षं मरकस्तथा । इति पञ्चविधं दैवं व्यसनं मानुषं परम् ॥ अयुक्तेभ्यश्च चोरेभ्यः परेभ्यो राजवल्लभात् । पृथिवीपतिलोभाच्च प्रजानां पञ्चधा भयम् ॥' इति ॥५८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+समीक्ष्य त्रिविधं बलम् इत्यत्र स्वभुजबलं स्वसेनाबलं स्वदैवबलं चेति त्रिविधम् ।  
+एवमेत इत्यत्र रथाः महारथाः ।
 </details>
 </details>
 
@@ -1364,6 +1608,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 उपच्छन्नानि परैरलक्ष्याणि । रत्नानि उत्कृष्टवस्तूनि भेदायेत्यर्थः ॥५९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पार्ष्णिमूले च इत्यत्र पार्ष्णिः पार्ष्णिग्राहकाः मूलं मूलभूतधनादिकं ते उभे च विज्ञायेत्यर्थः ।
 </details>
 </details>
 
@@ -1423,6 +1672,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 स्वनुष्ठिताः शोभनेन पुरुषेण सम्यगनुष्ठिताः । विधिवद्गुणाः ये सामादयः विधिवत् अनुष्ठिताः सन्तो गुणाः हिताय भवन्ति । अन्यथा विपरीताय । यथोक्तमभियुक्तैः । 'चतुर्थोपायसाध्ये तु रिपौ सान्त्वमपक्रिया' इति। यद्वा सामादयोऽवश्यमनुष्ठेयाः यतो राज्ञां गुणाः सन्धिविग्रह्ययानासनद्वैधीभावसंश्रयाः विधिवदग्निहोत्रादिविधिवदवश्यानुष्ठेयाः तदकरणे स्वराष्ट्रभङ्गादिना जातेन प्रजापीडनेन राज्ञां दोषोत्पत्तिः ॥६१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रसेनजिच्च इत्यत्र प्रसेनेन सहितः जित् सत्राजित् प्रसेनजित् । यस्य सत्राजितः । ‘अन्धकभोजस्य’ इति पाठे अन्धककुलप्रभेदभोजकुलजस्य उग्रसेनस्येत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1464,6 +1718,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thy ministers ever slight thee like sacrificial priests slighting men that are fallen (and incapable of performing any more sacrifices) or like wives slighting husbands that are proud and incontinent in their behaviour? Is the commander of thy forces possessed of sufficient confidence, brave, intelligent, patient, well-conducted, of good birth, devoted to thee, and competent?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्मूलं दृढं कृत्वा परान् यासि विशाम्पते।  
@@ -1495,6 +1754,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Treatest thou with consideration and regard the chief officers of thy army that are skilled in every kind of welfare, are forward, well-behaved, and endued with prowess? Givest thou to thy troops their sanctioned rations and pay in the appointed time? Thou dost not oppress them by withholding these? Knowest thou that the misery caused by arrears of pay and irregularity in the distribution of rations driveth the troops to mutiny, and that is called by the learned to be one of the greatest of mischiefs?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदष्टाङ्गसंयुक्ता चतुर्विधबला चमूः ।  
@@ -1511,6 +1775,12 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 लवः सस्यच्छेदनकालः मुष्टिः सस्यानां गोपनकालः दुर्भिक्षमिति यावत् । लुञ्छेदने मुषस्तेये आभ्याम् अधिकरणे वक्तिनौ । परराष्ट्रे क्षेत्रस्थेषु सस्येषु सुखलब्धान्नैर्दुर्भिक्षे च राजकुललब्धभक्तोपजीविभिर्निरचताक्रान्ताः शत्रवः सुखं जेया इत्यर्थः ॥६४॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिदष्टाङ्गसंयुक्ता इत्यत्र अष्टभिरङ्गैः चतुर्विधसेनाङ्गैः यन्तृसारथि-  
+सूतचर्मवर्मशरचापायुधाख्यैः संयुक्ता चतुर्विधबला हस्त्यश्वरथपा(प)दातारख्यचतुर्विधबलवती चमूः बलमुख्या बलेन सत्वेन मुख्या ।
 </details>
 </details>
 
@@ -1537,6 +1807,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 स्वपरराष्ट्रेषु स्वेति दृष्टान्तार्थं स्वराष्ट्रे इव परराष्ट्रे प्रविष्टाः बहवः अधिकृताः स्थाने स्थाने स्थिताः स्थानपत्यादयोऽर्थान् प्रयोजनानि प्रजावशीकरणकरग्रहणादीनि रक्षन्ति च परस्परं सम्भूय परकीयमागतं सेनापत्यादिकम् अभिभूय राष्ट्रं स्वीयांश्च रक्षन्तीत्यर्थः ॥६५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिल्लवं च मुष्टिं च इत्यत्र ऽब्रीहिशाल्यादिकं धान्यं लूयते यल्लवं तु तत् । कार्पासमाषमुद्गाद्यं मुष्टि मुष्टिग्रहं यतःऽ इति वचनात् लवं ऽलूञ् छेदनेऽ इति धातोः लकुटेन च्छेद्यं व्रीहिशाल्याद्यं लवमित्युच्यते । कार्पासमाषमुद्गाद्यं मुष्टिनैवोन्मूल्यत्वात् मुष्टिरित्यभिधीयतं । रिपून् अभियाय अभितः प्राप्य परराष्ट्रे द्विविधमिदं धान्यं विहंसि कच्चित् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1546,6 +1821,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Are all the principal high-born men devoted to thee, and ready with cheerfulness to lay down their lives in battle for thy sake?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1597,6 +1877,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope no single individual of passions uncontrolled is ever permitted by thee to rule as he likes a number of concerns at the same time appertaining to the army?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् कोषश्च कोष्ठं च वाहनं द्वारमायुधम्।  
@@ -1617,6 +1902,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 आभ्यन्तरेभ्यः सूदादिभ्यः। बाह्येभ्यः सेनापत्यादिभ्यः । तानुभयान्स्वेभ्यः पुत्रामात्यादिभ्यः। तानपि मिथः पुत्रममात्यादमात्यं च पुत्राद्रक्षसि ॥६८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चित्कोशम् इत्यत्र कोशं गोष्ठं वाहनं परमायुधं चोद्दिश्य योऽयं आयः द्रव्यलाभः, सोऽनुष्ठितः कच्चित् ।
 </details>
 </details>
 
@@ -1643,6 +1933,12 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 कच्चिन्नेति। पानादिव्यसनजं व्ययं तव पूर्वाह्ने धर्माचरणकाले भृत्याः न प्रतिजानन्ति नावेदयन्ति। आवेदने हि तदानीमागताः शिष्टाः पुरोहितादयः पानादिदुर्व्यसनासक्तं त्वां ज्ञात्वा त्यजेयुरिति भावः ॥६९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिदाभ्यन्तरेभ्य इत्यत्र आभ्यन्तराः, सूतसेनापतिसादिनिषादि-  
+पुरव्यावहारिकराष्ट्रान्तपालादयो बाह्याः; तेभ्यः अग्रे प्रथमं आत्मानमेव रक्षसि कच्चित् । तेषाम(भ्यु)त्युन्नतावप्यात्मक्षयः । अत्यवमानेऽप्यात्मक्षयः । अतस्तान् मध्यमपरिपाट्या पोषयसि कच्चिदित्यर्थः । तान् उभयान्, तेभ्यः आन्तरेभ्यो बाह्येभ्यश्च रक्षसि कच्चित् । आन्तरबाह्ययोरन्योन्यं कलहो यथा न भवति तथा रक्षसि किम् । तान् आन्तरान् तान् बाह्यांश्च मिथः रक्षसि कच्चित् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1652,6 +1948,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Is any servant of thine, who hath accomplished well a particular business by the employment of special ability, disappointed in obtaining from thee a little more regard, and an increase of food and pay?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1668,6 +1969,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 सुभिक्षसाम्यदुदुर्भिक्षेषु आयस्य पादेन पादाभ्यां त्रिभिः पादैर्वा व्ययः संशुद्ध्यते पूर्यते । सर्वथापि कोशवृद्धिः कार्येति भावः ॥७०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिन्न पाने द्यूते वा इत्यत्र अह्नः पूर्वं विद्यमाना रात्रिः पूर्वाह्नपदेनोच्यते । तत्र क्रियमाणे पाने मधुप्राने व्यसनजं चित्तभ्रमाख्यव्यसनाञ्जातं व्ययं राज्यमपि तवैव तिष्ठत्विति स्त्रीषु कृतं व्ययं, द्यूते अक्षक्रीडादिद्यूते क्रीडासु जलक्रीडादिक्रीडासु प्रमदासु अतिप्रियस्त्रीषु वा व्यसनजं स्त्रीव्यसनाञ्जातं तव व्ययं हारकङ्कणादिव्ययं न प्रतिजानन्ति बाह्या जना न प्रतिजानन्ति कच्चित् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1677,6 +1983,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I hope thou rewardest persons of learning and humility, and skill in every kind of knowledge with gifts of wealth and honour proportionate to their qualifications.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1718,6 +2029,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 अनुतिष्ठन्ति निवेदयन्ति ॥७२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सुदुर्गतान् सुष्ठु दुरवस्थागतान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1749,6 +2065,12 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 अनु प्रौढत्वहितकामत्वज्ञानानन्तरं प्रियान् कर्मभ्योपकर्षः अधिकारच्युतिः सा च पूर्वं किल्विषम् अप्राप्य दोषमदृष्ट्वा न कर्तव्येत्यर्थः ॥७३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+‘आयव्ययेन’ इति पाठे आयव्ययेन ज्ञापितेनेत्यर्थः ।  
+पुरुषव्रजम् इति पुरुषाख्यपशूनां व्रजं गोष्ठम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1779,6 +2101,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dost thou support, O bull in the Bharata race, the wives and children of men that have given their lives for thee and have been distressed on thy account?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् विदित्वा पुरुषानुत्तमाधममध्यमान् ।  
@@ -1804,6 +2131,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Cherishest thou, O son of Pritha, with paternal affection the foe that hath been weakened, or him also that hath sought thy shelter, having been vanquished in battle?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्न लुब्धाश्चौरा वा वैरिणो वा विशाम्पते।  
@@ -1814,6 +2146,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 राजन्! तुमने ऐसे लोगोंको तो अपने कामोंपर नहीं लगा रखा है? जो लोभी, चोर, शत्रु अथवा व्यावहारिक अनुभवसे सर्वथा शून्य हों?॥७६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अप्राप्तव्यवहारा वा इत्यत्र अप्राप्तव्यवहाराः अज्ञातव्यवहाराः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1823,6 +2160,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lord of Earth, art thou equal unto all men, and can every one approach thee without fear, as if thou wert their mother and father? And O bull of the Bharata race, marchest thou, without loss of time, and reflecting well upon three kinds of forces, against thy foe when thou hearest that he is in distress? O subjugator of all foes beginnest thou thy march when the time cometh, having taken into consideration all the omens you might see, the resolutions thou hast made, and that the ultimate victory depends upon the twelve mandalas (such as reserves, ambuscades, &c, and payment of pay to the troops in advance)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1864,6 +2206,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 प्रत्येकं च शतं प्रतिशतमेकं वृद्ध्येति सम्बन्धः। एकैकः प्रतिमासं वर्धनीय इत्यर्थः। पादिकं च शतं वृद्ध्येति पाठे तु वर्षस्य शतचतुर्थांशो वृद्धिः । तथा च किञ्चिदधिकाद्द्व्युत्तरवृद्धिः। आद्ये सम्बन्धके वृद्धिरन्यत्र निर्बन्धके इति विभागः । यत्तु 'द्विकं त्रिकं चतुष्कं च पञ्चकं च समं शतम्। भासस्य वृद्धिं गृह्णीयात्' इति त्रिकादिपक्षस्तु आधमर्णिकव्यवसायानुसारेणेति ज्ञेयम् ॥७८॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+भागशो विनिविष्टानि इत्यत्र भागशः तत्तदुचितभागैः विनिविष्टानि विशेषेण निर्दिष्टानि तव राज्ये सर्वाऽपि कृषिः देवमातृका देवकृतवृष्टिरेव मातेव माता यस्याः सा न हि कच्चित् । किन्तु तटाकादिमातृकाऽप्यस्ति । अतोऽयं विचार इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1873,6 +2220,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O persecutor of all foes, givest thou gems and jewels, unto the principal officers of enemy, as they deserve, without thy enemy's knowledge?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1895,6 +2247,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 वार्ता कृषिर्वाणिज्यं पाशुपाल्यं कुसीदं चेति चतुर्विधा ॥७९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रति गुञ्जशतं वृद्ध्या इत्यत्र प्रति एकैकं कृषीवलं प्रति गुञ्जशतं शतगुञ्जापरिमितं द्रव्यं वृद्ध्या तदुचितवृद्ध्या ऋणं ददासि कच्चित् इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1904,6 +2261,13 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Pritha, seekest thou to conquer thy incensed foes that are slaves to their passions, having first conquered thy own soul and obtained the mastery over thy own senses?
+
+Before thou marchest out against thy foes, dost thou properly employ the four arts of reconciliation, gift (of wealth) producing disunion, and application of force? O monarch, goest thou out against thy enemies, having first strengthened thy own kingdom? And having gone out against them, exertest thou to the utmost to obtain victory over them? And having conquered them, seekest thou to protect them with care? Are thy army consisting of four kinds of forces, viz., the regular troops, the allies, the mercenaries, and the irregulars, each furnished with the eight ingredients, viz., cars, elephants, horses, offices, infantry, camp-followers, spies possessing a thorough knowledge of the country, and ensigns led out against thy enemies after having been well trained by superior officers? O oppressor of all foes, O great king, I hope thou slayest thy foes without regarding their seasons of reaping and of famine?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1920,6 +2284,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 कच्चिच्छूरा इति । प्रतिग्रामं पञ्च पञ्चेति स्वनुष्ठिताः शोभनमनुष्ठितमनुष्ठानं येषां ते तथा । ते च प्रशास्ता समाहर्ता संविधाता लेखकः साक्षी चेति । समाहर्ता प्रजाभ्यो द्रव्यमुद्गृह्यैकीकृत्य राज्ञेऽर्पयिता। संविधाता प्रजासमाहर्त्रोरेकवाक्यताघटकः । संहत्य एकीभूय ॥ ॥८०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चित् स्वनुष्ठिता इत्यत्र वार्ता वृद्धिजजीवनरूपा वैश्यवृत्तिः स्वनुष्ठिता सुष्ठु अनुष्ठिता; अल्पीयसीं वृद्धिमादाय अनुष्ठितेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1929,6 +2298,13 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, I hope thy servants and agents in thy own kingdom and in the kingdoms of thy foes continue to look after their respective duties and to protect one another. O monarch, I hope trusted servants have been employed by thee to look after thy food, the robes thou wearest and the perfumes thou usest. I hope, O king, thy treasury, barns, stables arsenals, and women's apartments, are all protected by servants devoted to thee and ever seeking thy welfare.
+
+I hope, O monarch, thou protectest first thyself from thy domestic and public servants, then from those servants of thy relatives and from one another. Do thy servants, O king, ever speak to thee in the forenoon regarding thy extravagant expenditure in respect of thy drinks, sports, and women? Is thy expenditure always covered by a fourth, a third or a half of thy income? Cherishest thou always, with food and wealth, relatives, superiors, merchants, the aged, and other proteges, and the distressed? Do the accountants and clerks employed by thee in looking after thy income and expenditure, always appraise thee every day in the forenoon of thy income and expenditure? Dismissest thou without fault servants accomplished in business and popular and devoted to thy welfare? O Bharata, dost thou employ superior, indifferent, and low men, after examining them well in offices they deserve? O monarch, employest thou in thy business persons that are thievish or open to temptation, or hostile, or minors? Persecutest thou thy kingdom by the help of thievish or covetous men, or minors, or women? Are the agriculturists in thy kingdom contented. Are large tanks and lakes constructed all over thy kingdom at proper distances, without agriculture being in thy realm entirely dependent on the showers of heaven? Are the agriculturists in thy kingdom wanting in either seed or food?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1945,6 +2321,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 नगरवदित्यनेन बहुभिः शूरैरधिष्ठिता ग्रामाः । बहुतरैर्नगराणि । बहुतमैर्जनपदेश्वरस्थानं पुरसञ्ज्ञम् । ग्रामाः शूद्रजनबहुलाः। आपणादियुक्तं नगरम् । प्रान्ताः सीमास्थाः आटविकानां ग्रमाः । ते च सर्वे त्वदर्पणाः। ते प्रान्तग्रामनगरपुरेशाः त्वय्येव कृताकृतस्य धनस्य चार्पणं निवेदनं येषां ते तथाभूताः । प्रान्ताधिपो ग्रामाधिपतौ। सोऽपि नगराधिपतौ । सोऽपि देशाधिपतौ । सोऽपि साक्षाद्राज्ञि सर्वं निवेदयतीत्यर्थः ॥८१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+पञ्च पञ्च स्वनुष्ठिता इत्यत्र स्वनुष्ठिताः ग्रामे ग्रामे सम्यगर्पिताः । संहत्य रिपुकटकाद्भव्ये सति पुञ्जीभूय ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1954,6 +2335,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Grantest thou with kindness loans (of seed-grains) unto the tillers, taking only a fourth in excess of every measure by the hundred?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1972,6 +2358,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 विषमाणि सदुर्गाणि निघ्नन्तो ये चरन्ति तान् बलेन सहितः पुराध्यक्षोऽनुद्रवेदित्यर्थः । समेषु विषमेष्वपीति पाठे विषमेषु ईतिकालेषु । अतिवृष्ट्यादय ईतयः ॥८२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिन्नगरगुप्त्यर्थम् इत्यत्र ग्रामाः नगरस्य परितो विद्यमाना ग्रामाः, नगरवत् परिखाप्राकारादिना नगरोपमाः कृताः कच्चित् । ग्रामवत् स ग्रामो यावदायामवान् तद्वत् जनान् सम्पूर्य रक्षा कृता कच्चित् । त्वदर्पणाः त्वत्त एव अर्पणं तत्र स्थापनं येषां ते तैरस्तैः कृतभटाश्चेत् कदाचित् ^३तेन सह तवैव विरोधं कुर्युरीति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1981,6 +2372,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O child, are the four professions of agriculture, trade, cattle-rearing, and lending at interest, carried on by honest men? Upon these O monarch, depends the happiness of thy people.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2003,6 +2399,14 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 आसां वचनम् आसां पुरश्च गुह्यं न भाषसे ॥८३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिद्बलेन इत्यत्र बलेन सदा सञ्चरणसत्वेन, अनुमताः सम्मताः, साध्यक्षाः महानगरे स्वनायकसहिताः चाराः समानि लोकसम्मत-  
+चरित्राणि, विषमाणि विषमचरित्राणि च चरन्ति आचरन्ति । पुराणि उद्दिश्य चरन्ति सञ्चरन्ति ।
+
+कच्चिच्चारान्निशि इत्यत्र चारादिति पञ्चमी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2012,6 +2416,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, do the five brave and wise men, employed in the five offices of protecting the city, the citadel, the merchants, and the agriculturists, and punishing the criminals, always benefit thy kingdom by working in union with one another?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2085,6 +2494,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 प्रजानाथ! क्या तुम रात्रिके (पहले पहरके बाद) जो प्रथम दो (दूसरे-तीसरे) याम हैं, उन्हींमें सोकर अन्तिम पहरमें उठकर बैठ जाते और धर्म एवं अर्थका चिन्तन करते हो?॥८६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिद् द्वौ प्रथमौ इत्यत्र ‘यामात्परत एवाथ स्वपेत्’ इति वचनात् पूर्वयामादुपरितनौ चतुर्थयामात्रप्रथमावित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2094,6 +2508,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For the protection of thy city, have the villages been made like towns, and the hamlets and outskirts of villages like villages?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2140,6 +2559,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Are all these entirely under thy supervision and sway?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् दण्ड्येषु यमवत्पूज्येषु च विशाम्पते।  
@@ -2165,6 +2589,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Are thieves and robbers that sack thy town pursued by thy police over the even and uneven parts of thy kingdom? Consolest thou women and are they protected in thy realm? I hope thou placest not any confidence in them, nor divulgest any secret before any of them? O monarch, having heard of any danger and having reflected on it also, liest thou in the inner apartments enjoying every agreeable object?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिच्छारीरमाबाधमौषधैर्नियमेन वा ।  
@@ -2179,6 +2608,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अष्टाङ्गायां विचित्कित्सायाम्। 'निदानं पूर्वलिङ्गानि रूपाण्युपशयस्तथा । सम्प्राप्तिरौषधी रोगी परिचारक एव च' इति । अष्टावङ्गानि । अथवा रोगो रोगहेतुः। आरोग्यमारोग्यहेतुः । तेषां लक्षणानि च ॥९०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिच्छरीरम् इत्यत्र आबाधं दुःखम् ।
 </details>
 </details>
 
@@ -2207,6 +2641,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 अर्थिनः याचकाः प्रत्यर्थिनः परम्परागतवृत्तिप्रतिबन्धात्क्षुब्धचित्ताः । प्रत्येत्य तदर्थिनः शत्रवो वा नशब्दद्वयेन पश्येदेवेति उच्यते ॥९१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिद्वैद्याश्चिकित्सायाम् इत्यत्र अष्टाङ्गायाम् औषधसङ्ग्रहः, पेषणं, अग्न्यातपाभ्यां तापः, रसयोगः, ना(डि)डीपरीक्षा, अनुपामं, औषधदानं, पथ्यं चेति अष्टाङ्गायाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2216,6 +2655,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having slept during the second and the third divisions of the night, thinkest thou of religion and profit in the fourth division wakefully. O son of Pandu, rising from bed at the proper time and dressing thyself well, showest thou thyself to thy people, accompanied by ministers conversant with the auspiciousness or otherwise of moments?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2227,6 +2671,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 नरेश्वर! कहीं ऐसा तो नहीं होता कि तुम अपने यहाँ आये हुए अर्थी (याचक) और प्रत्यर्थी (राजाकी ओरसे मिली हुई वृत्ति बंद हो जानेसे दुःखी हो पुनः उसीको पानेके लिये प्रार्थी)-की ओर लोभ, मोह अथवा अभिमानवश किसी प्रकार आँख उठाकर देखतेतक नहीं?॥९२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अर्थिप्रत्यर्थिन इत्यत्र अर्थिनः याचकान् प्रत्यर्थिनो वैरिणः नापास्यसि न त्यजसि । धनैरेकं तर्पयसि शरैरपरं तर्पयसि कच्चित् इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2236,6 +2685,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O represser of all foes, do men dressed in red and armed with swords and adorned with ornaments stand by thy side to protect thy person? O monarch! behavest thou like the god of justice himself unto those that deserve punishment and those that deserve worship, unto those that are dear to thee and those that thou likest not?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2262,6 +2716,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O son of Pritha, seekest thou to cure bodily diseases by medicines and fasts, and mental illness with the advice of the aged?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2319,6 +2778,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope that the physicians engaged in looking after thy health are well conversant with the eight kinds of treatment and are all attached and devoted to thee. Happeneth it ever, O monarch, that from covetousness or folly or pride thou failest to decide between the plaintiff and the defendant who have come to thee? Deprivest thou, through covetousness or folly, of their pensions the proteges who have sought thy shelter from trustfulness or love? Do the people that inhabit thy realm, bought by thy foes, ever seek to raise disputes with thee, uniting themselves with one another? Are those amongst thy foes that are feeble always repressed by the help of troops that are strong, by the help of both counsels and troops? Are all the principal chieftains (of thy empire) all devoted to thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् सर्वेऽनुरक्तास्त्वां भूमिपालाः प्रधानतः।  
@@ -2367,6 +2831,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 तथा कर्तुं पूर्वैराचरितवत्कर्त्तुम् । तस्मिंस्त्रयी मूले ॥९७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चित्ते सर्व्ववैद्येषु इत्यत्र ते अर्वा अश्वः । ऽअर्वा गन्धर्वोऽश्वः सप्तिर्वाजी तुरङ्गमस्तुरगःऽ इति हलः । सर्ववैद्येषु सकलविद्यासम्बन्धिषु नानाविधविद्यावस्तुष्वित्यर्थः । गुणेन वर्त्तते कच्चित्; बलेन तानुल्लङ्घ्य न गच्छति कच्चिदित्यर्थः । सुष्ठु शोभनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2376,6 +2845,13 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Are they ready to lay down their lives for thy sake, commanded by thee? Dost thou worship Brahmanas and wise men according to their merits in respect of various branches of learning? I tell thee, such worship is without doubt, highly beneficial to thee.
+
+Hast thou faith in the religion based on the three Vedas and practised by men who have gone before thee? Dost thou carefully follow the practices that were followed by them?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2402,6 +2878,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Are accomplished Brahmanas entertained in thy house and in thy presence with nutritive and excellent food, and do they also obtain pecuniary gifts at the conclusion of those feasts?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित्तव गृहेऽन्नानि स्वादून्यश्नन्ति वै द्विजाः।  
@@ -2412,6 +2893,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 क्या तुम्हारे महलमें तुम्हारी आँखोंके सामने गुणवान् ब्राह्मण स्वादिष्ठ और गुणकारक अन्न भोजन करते हैं? और भोजनके पश्चात् उन्हें दक्षिणा दी जाती है?॥९९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+गुणवन्ति इत्यत्र गुणेन विनयादिगुणेन उपेताः प्राप्ता इति द्विजानां विशेषणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2421,6 +2907,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dost thou, with passions under complete control and with singleness of mind, strive to perform the sacrifices called Vajapeya and Pundarika with their full complement of rites?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2517,6 +3008,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bowest thou unto thy relatives and superiors, the aged, the gods, the ascetics, the Brahmanas, and the tall trees (banian) in villages, that are of so much benefit to people? O sinless one, causest thou ever grief or anger in any one? Do priests capable of granting thee auspicious fruits ever stand by thy side? O sinless one, are thy inclinations and practices such as I have described them, and as always enhance the duration of life and spread one's renown and as always help the cause of religion, pleasure, and profit? He who conducteth himself according to this way, never findeth his kingdom distressed or afflicted; and that monarch, subjugating the whole earth, enjoyeth a high degree of felicity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतया वर्तमानस्य बुद्ध्या राष्ट्रं न सीदति।  
@@ -2548,6 +3044,15 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O monarch, I hope, no well-behaved, pure-souled, and respected person is ever ruined and his life taken, on a false charge or theft, by thy ministers ignorant of Sastras and acting from greed?
+
+And, O bull among men, I hope thy ministers never from covetousness set free a real thief, knowing him to be such and having apprehended him with the booty about him? O Bharata, I hope, thy ministers are never won over by bribes, nor do they wrongly decide the disputes that arise between the rich and the poor. Dost thou keep thyself free from the fourteen vices of kings, viz., atheism, untruthfulness, anger, incautiousness, procrastination, non-visit to the wise, idleness, restlessness of mind, taking counsels with only one man, consultation with persons unacquainted with the science of profit, abandonment of a settled plan, divulgence of counsels, non-accomplishment of beneficial projects, and undertaking everything without reflection? By these, O king, even monarchs firmly seated on their thrones are ruined. Hath thy study of the Vedas, thy wealth and knowledge of the Sastras and marriage been fruitful?
+
+"Vaisampayana continued,--After the Rishi had finished, Yudhishthira asked,--"How, O Rishi, do the Vedas, wealth, wife, and knowledge of the Sastras bear fruit?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदार्यो विशुद्धात्मा क्षारितश्चौरकर्मणि ।  
@@ -2562,6 +3067,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 दुष्टः स्वभावतः । तत्कारी दुष्टकर्मकारी। तज्ज्ञैः चोरान्वेषिभिः कोष्ठपालैः दृष्टः सकारणः चोरितद्रव्यसहितो गृहीतो विवृतश्चेति योजना ॥१०५॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चिदार्यविशुद्धात्मा इत्यत्र अदृष्टशास्त्रकुशलैः अविवेकिभिः, चोरकर्मणीति निमित्तसप्तमी । चौर्याख्यनिमित्तात् हारितः देशान्तरं प्रापितः विशुद्धात्मा वस्तुगत्या विशुद्धात्मा इति सम्बन्धः ।
 </details>
 </details>
 
@@ -2588,6 +3098,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 
 उत्पन्नानिति चो वार्थे। आढ्यस्य दरिद्रस्य वार्थान् उत्पन्नान् वीजकणिशन्यायेन स्वल्पकालेनैव बहुगुणां वृद्धिं प्राप्तान् तव अमात्याः मिथ्या अनृतान् चौर्यादिनाऽन्यायेनार्जितानिति कच्चिन्न पश्यन्ति। जनैः पिशुनैः हृताः हृतविवेकाः । पाठान्तरे धनैर्हताः वशीकृताः । लुब्धो हि लिप्सुः परत्रासं तमपि दोषमारोप्य तद्वित्तं जिहीर्षतीति प्रसिद्धम् ॥१०६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+दृष्ट इत्यत्र सकारणैः पदशोधनादिकारणसहितैः तज्ज्ञैः चौर्यशोधने निपुणैः मामिकैः दृष्टः चोर इति निर्णीतः दृष्टः त्वया च दृष्टः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2612,6 +3127,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 नास्तिक्यमित्यादि सार्धश्लोकत्रयं व्याख्यातम् ॥१०७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अर्थान्न पथ्या इत्यत्र पथ्याः त्वदमात्यत्वात् पथ्येव मार्ग एव गन्तुं योग्याः ते अमात्याः अर्थेन हृताः सन्तः तं नाशयेति केनचिद्दत्तधनैः हृताः सन्त इत्यर्थः । आढ्यस्य दरिद्रस्य वा अर्थान्न पश्यन्ति कच्चित् ।
 </details>
 </details>
 
@@ -2653,6 +3173,13 @@ _युधिष्ठिर!_  तुम नास्तिकता, झूठ
 मङ्गलाद्यप्रयोगं च प्रत्युत्थानं च सर्वतः॥१०९॥  
 कच्चित्त्वं वर्जयस्येतान्राजदोषांश्चतुर्दश।  
 प्रायशो यैर्विनश्यन्ति कृतमूलापि पार्थिवः॥११०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नास्तिक्यम् इत्यत्र दीर्घसूत्रता ऽदीर्घसूत्रश्चिरक्रियःऽ इत्यभिधानात् चिरकालपर्यन्तमालोच्य कर्ता दीर्घसूत्रः तस्य भावः ।
+
+एकचिन्तनम् इत्यत्र अर्थानाम् एकचिन्तनं एकाग्रचिन्तनम् ।
 </details>
 </details>
 
@@ -2719,6 +3246,11 @@ _युधिष्ठिरने पूछा—_ देवर्षे! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"The Rishi answered,--"The Vedas are said to bear fruit when he that hath studied them performeth the Agnihotra and other sacrifices.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2800,6 +3332,11 @@ _नारदजीने पूछा—_ राजन्! कर वसूल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Wealth is said to bear fruit when he that hath it enjoyeth it himself and giveth it away in charity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् ते पुरुषा राजन् पुरे राष्ट्रे च मानिताः।  
@@ -2826,6 +3363,11 @@ _नारदजीने पूछा—_ राजन्! कर वसूल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A wife is said to bear fruit when she is useful and when she beareth children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिच्छृणोषि वृद्धानां धर्मार्थसहिता गिरः।  
@@ -2850,6 +3392,13 @@ _नारदजीने पूछा—_ राजन्! कर वसूल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Knowledge of the Sastras is said to bear fruit when it resulteth in humility and good behaviour."
+
+"Vaisampayana continued,--The great ascetic Narada, having answered Yudhishthira thus, again asked that just ruler,-"Do the officers of thy government, O king, that are paid from the taxes levied on the community, take only their just dues from the merchants that come to thy territories from distant lands impelled by the desire of gain? Are the merchants, O king, treated with consideration in thy capital and kingdom, capable of bringing their goods thither without being deceived by the false pretexts of (both the buyers and the officers of government)?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2876,6 +3425,11 @@ _नारदजीने पूछा—_ राजन्! कर वसूल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listenest thou always, O monarch, to the words, fraught with instructions in religion and wealth, of old men acquainted with economic doctrines? Are gifts of honey and clarified butter made to the Brahmanas intended for the increase of agricultural produce, of kine, of fruits and flowers, and for the sake of virtue?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रव्योपकरणं किंचित् सर्वदा सर्वशिल्पिनाम्।  
@@ -2885,6 +3439,11 @@ _नारदजीने पूछा—_ राजन्! कर वसूल�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर! क्या तुम सदा नियमसे सभी शिल्पियोंको व्यवस्थापूर्वक एक साथ इतनी वस्तु-निर्माणकी सामग्री दे देते हो, जो कम-से-कम चौमासे भर चल सके॥११९॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+चातुर्मास्यादधिकृतम् इत्यत्र चातुर्मास्यात् मासचतुष्टयं मासचतुष्टयमतीत्य ।
 </details>
 </details>
 
@@ -2921,6 +3480,11 @@ _नारदजीने पूछा—_ राजन्! कर वसूल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Givest thou always, O king, regularly unto all the artisans and artists employed by thee the materials of their works and their wages for periods not more than four months?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् सूत्राणि सर्वाणि गृह्णासि भरतर्षभ।  
@@ -2936,6 +3500,11 @@ _नारदजीने पूछा—_ राजन्! कर वसूल�
 
 यन्त्राणि आग्नेयौषधबलेन सीसकांस्यदृषद्गोलप्रक्षेपकाणि लोहमयानि भाषायां नालशब्दाभिधेयानि तेषां सूत्रं सूचकं शास्त्रम् । नागरं नगरहितम् ॥१२१॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कच्चित्सूत्राणि इत्यत्र सूत्राणि तत्तज्जातीनां सूचनात् गजादिशास्त्ररहस्यानि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2945,6 +3514,11 @@ _नारदजीने पूछा—_ राजन्! कर वसूल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Examinest thou the works executed by those that are employed by thee, and applaudest thou them before good men, and rewardest thou them, having shewn them proper respect? O bull of the Bharata race, followest thou the aphorisms (of the sage) in respect of every concern particularly those relating to elephants, horses, and cars? O bull of the Bharata race, are the aphorisms relating to the science of arms, as also those that relate to the practice of engines in warfare--so useful to towns and fortified places, studied in thy court? O sinless one, art thou acquainted with all mysterious incantations, and with the secrets of poisons destructive of all foes?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3000,6 +3574,11 @@ _नारदजीने पूछा—_ राजन्! कर वसूल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Protectest thou thy kingdom from the fear of fire, of snakes and other animals destructive of life, of disease, and Rakshasas?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदग्निभयाच्चैव सर्वं व्यालभयात् तथा।  
@@ -3025,6 +3604,11 @@ _नारदजीने पूछा—_ राजन्! कर वसूल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As acquainted thou art with every duty, cherishest thou like a father, the blind, the dumb, the lame, the deformed, the friendless, and ascetics that have no homes. Hast thou banished these six evils, O monarch, viz., sleep, idleness, fear, anger, weakness of mind, and procrastination?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदन्धांश्च मूकांश्च पङ्गून् व्यङ्गानबान्धवान्।  
@@ -3044,6 +3628,11 @@ _नारदजीने पूछा—_ राजन्! कर वसूल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued,--The illustrious bull among the Kurus, having heard these words of that best of Brahmanas, bowed down unto him and worshipped his feet.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3071,6 +3660,11 @@ _नारदजीने पूछा—_ राजन्! कर वसूल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And gratified with everything he heard, the monarch said unto Narada of celestial form,--"I shall do all that thou hast directed, for my knowledge hath expanded under thy advice!' Having said this the king acted conformably to that advice, and gained in time the whole Earth bounded by her belt of seas. Narada again spoke, saying,--"That king who is thus employed in the protection of four orders, Brahmanas, Kshatriyas, Vaishyas, and Sudras, passeth his days here happily and attaineth hereafter to the region of Sakra (heaven).'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

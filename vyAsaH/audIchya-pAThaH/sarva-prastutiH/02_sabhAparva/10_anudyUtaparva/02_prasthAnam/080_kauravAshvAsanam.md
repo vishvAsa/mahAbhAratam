@@ -45,6 +45,11 @@ title_full = "080 वनगमनके समय पाण्डवोंकी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–2)</summary>
+
+Vaisampayana said,--"defeated at dice, after the Pandavas had gone to the woods, Dhritarashtra, O king, was overcome with anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमागतमथो राजा विदुरं दीर्घदर्शिनम्।  
@@ -101,6 +106,11 @@ _धृतराष्ट्र बोले—_ विदुर! कुन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 3–10)</summary>
+
+And while he was seated restless with anxiety and sighing in grief, Sanjaya approaching him said, 'O lord of the earth having now obtained the whole earth with all its wealth and sent away the sons of Pandu into exile, why is it, O king, that thou grievest so?"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +274,11 @@ _विदुर बोले—_ कुन्तीनन्दन युधि
 
 _धृतराष्ट्रने पूछा—_ विदुर! पाण्डवलोग यहाँ जो भिन्न-भिन्न प्रकारकी चेष्टाएँ करते हुए यात्रा कर रहे हैं, उसका क्या रहस्य है, यह बताओ। वे क्यों इस प्रकार जा रहे हैं?॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एवं कस्मात् इत्यत्र अहं ते ब्रवीमि । तन्निमित्तं ममाचक्ष्वेति योजना ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -289,6 +304,11 @@ _धृतराष्ट्रने पूछा—_ विदुर! पा�
 
 _विदुर बोले—_ महाराज! यद्यपि आपके पुत्रोंने छलपूर्ण बर्ताव किया है। पाण्डवोंका राज्य और धन सब कुछ चला गया है तो भी परम बुद्धिमान् धर्मराज युधिष्ठिरकी बुद्धि धर्मसे विचलित नहीं हो रही है॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+निकृतस्यापि इत्यत्र निकृतविषयतया कृतः निकृतः तस्यापि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -298,6 +318,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhritarashtra said,--'What have they not to grieve for who will have to encounter in battle those bulls among warriors--the sons of Pandu--fighting on great cars and aided by allies?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +348,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 12–13)</summary>
+
+"Sanjaya said,--"O king, all this great hostility is inevitable on account of thy mistaken action, and this will assuredly bring about the wholesale destruction of the whole world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +400,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–16)</summary>
+
+Forbidden by Bhishma, by Drona, and by Vidura, thy wicked-minded and shameless son Duryodhana sent his Suta messenger commanding him to bring into court the beloved and virtuous wife of the Pandavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +461,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 
 असक्ताः परस्परमलग्नाः ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+असक्ताः, शरवर्षाणि इत्यत्र स्वमुक्तशराः असक्ताः अन्योन्यमसक्ताः यथा स्युस्तथा । इदं चोपलक्षणम् । असङ्ख्याताश्चेत्यपि द्रष्टव्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -435,6 +475,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 17–18)</summary>
+
+The gods first deprive that man of his reason unto whom they send defeat and disgrace.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +526,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 19–21)</summary>
+
+It is for this that such a person seeth things in a strange light.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +579,13 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 
 हतपत्यो हतभर्तृकाः ॥२०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+हता पत्या इत्यत्र पत्या जात्येकवचनम् । स्वस्वपतिभिः वैधव्यं प्रापयित्वा मृतप्रायाः कृताः ।
+
+रजस्वलाः रणभूमौ स्वस्वपतिशवालिङ्गनेन धूलीधूसरिताङ्ग्यः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -538,6 +595,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 22–23)</summary>
+
+When destruction is at hand, evil appeareth as good unto the understanding polluted by sin, and the man adhereth to it firmly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +615,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 नैर्ऋतान् निरृतिकोणगान् ॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुरूणां कुरव इत्यत्र कुरवः प्रेतकर्मकरणशीलाः पुरोहिताः ।
 </details>
 </details>
 
@@ -580,6 +647,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 हतेषु भरतेष्वाजौ कुरूणां गुरवस्तदा।  
 एवं सामानि गास्यन्तीत्युक्त्वा धौम्योपि गच्छति॥२३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+निःशेषस्ते भविष्यति इत्यत्र ते वंशः । रौद्रान् याम्यानि गायति इत्यत्र रौद्रान् भयङ्करमन्त्रान्, याम्यानि सूक्तानि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -593,6 +665,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That which is improper appeareth as proper, and that which is proper appeareth as improper unto the man about to be overwhelmed by destruction, and evil and impropriety are what he liketh.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -628,6 +705,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The time that bringeth on destruction doth not come with upraised club and smash one's head.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाकारलिङ्गैस्ते व्यवसायं मनोगतम् ।  
@@ -654,6 +736,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the other hand the peculiarity of such a time is that it maketh a man behold evil in good and good in evil.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -682,6 +769,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 30–33)</summary>
+
+The wretches have brought on themselves this terrible, wholesale, and horrible destruction by dragging the helpless princess of Panchala into the court.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्याहरन्ति क्रव्यादा गृध्रगोमायुवायसाः ।  
@@ -696,6 +788,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 प्रत्याहरन्ति नगरसमीपे प्रेतमांसास्थ्यादीनि आनयन्ति । प्रतिकूलं भषन्ति वा ॥३०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रव्याहरन्त इत्यत्र प्रकर्षेण व्याहरन्तः स्वस्वध्वनिं कुर्वन्तः । ऽव्याहारोदीरणकथनादयश्च तद्भेदाःऽ १ इति हलः ।
 </details>
 </details>
 
@@ -755,6 +852,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Who else than Duryodhana--that false player of dice could bring into the assembly, with insults, the daughter of Drupada, endued with beauty and intelligence, and conversant with every rule of morality and duty, and sprung not from any woman's womb but from the sacred fire?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -857,6 +959,11 @@ _विदुर बोले—_ महाराज! ब्राह्मण, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 32–33)</summary>
+
+The handsome Krishna, then in her season, attired in one piece of stained cloth when brought into the court cast her eyes upon the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हा हा गच्छन्ति नो नाथाः समवेक्षध्वमीदृशम्।  
@@ -898,6 +1005,11 @@ _विदुर बोले—_ महाराज! ब्राह्मण, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 34–36)</summary>
+
+She beheld them, however, robbed of their wealth, of their kingdom, of even their attire, of their beauty, of every enjoyment, and plunged into a state of bondage.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे चासन् निरुत्साहा व्याधिना बाधिता यथा॥  
@@ -908,6 +1020,11 @@ _विदुर बोले—_ महाराज! ब्राह्मण, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सब लोग कुन्तीपुत्रोंके लिये निरन्तर चिन्ता एवं शोकमें निमग्न हो उत्साह खो बैठे थे। सबकी दशा रोगियोंके समान हो गयी थी। सब एक-दूसरेसे मिलकर जहाँ-तहाँ पाण्डवोंके विषयमें ही वार्तालाप करते थे।
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+द्रोणं दीपम् इत्यत्र भ्यान्धकारपरिहाराय दीपस्थानीयं दीपं द्रोणम् ।
 </details>
 </details>
 
@@ -964,6 +1081,11 @@ _विदुर बोले—_ महाराज! ब्राह्मण, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 37–42)</summary>
+
+Bound by the tie of virtue, they were then unable to exert their prowess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1100,6 +1222,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And before all the assembled kings Duryodhana and Karna spake cruel and harsh words unto the distressed and enraged Krishna undeserving of such treatment. O monarch, all this appeareth to me as foreboding fearful consequences.'
+
+Dhritarashtra said,--'O Sanjaya, the glances of the distressed daughter of Drupada might consume the whole earth. Can it be possible that even a single son of mine will live?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनः कर्णः शकुनिश्चापि सौबलः।  
@@ -1125,6 +1254,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wives of the Bharatas, uniting with Gandhari upon beholding virtuous Krishna, the wedded wife of the Pandavas, endued with beauty and youth, dragged into the court, set up frightful wail. Even now, along with all my subjects, they weep every day. Enraged at the ill treatment of Draupadi, the Brahmanas in a body did not perform that evening their Agnihotra ceremony. The winds blew mightily as they did at the time of the universal dissolution.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीत् ततो द्रोणो दुर्योधनममर्षणम्।  
@@ -1146,6 +1280,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 38–44)</summary>
+
+There was a terrible thunder-storm also.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1288,6 +1427,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Meteors fell from the sky, and Rahu by swallowing the Sun unseasonably alarmed the people terribly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्वालावर्णो देवदत्तो धनुष्मान् कवची शरी।  
@@ -1303,6 +1447,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 देवदत्तः देवैर्दत्तः साध्वसो भयं मूर्तिमत् ॥४५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मर्त्यधर्मतया इत्यत्र अस्माकं मृत्युभूतादिति योग्यपदाध्याहारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1314,6 +1463,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Our war-chariots were suddenly ablaze, and all their flagstaffs fell down foreboding evil unto the Bharatas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1331,6 +1485,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सङ्गमः सङ्ग्रामः । सृष्टप्राणः प्राणत्यागेनापीत्यर्थः । परमम् अनन्तम् ॥४७॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सृष्टप्राण इत्यत्र भृशतरं सम्यक् यस्मात् सृष्टप्राणः त्वत्तः धनदानेन सृष्टः प्राणः प्राणनं जीवनं यस्य ।
+
+पर्ययो विपर्ययः ।
 </details>
 </details>
 

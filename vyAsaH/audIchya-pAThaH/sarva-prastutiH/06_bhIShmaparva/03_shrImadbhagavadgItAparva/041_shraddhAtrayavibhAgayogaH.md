@@ -83,6 +83,13 @@ _त्रिविधा भवति श्रद्धा देहिना�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'What is the state, O Krishna, of those who abandoning the ordinance of the scriptures, perform sacrifices endued with faith? It is one of Goodness, or Passion, or Darkness?'
+
+"The Holy One said, 'The faith of embodied (creatures) is of three kinds. It is (also) born of their (individual) natures. It is good, passionate, and dark. Hear now these.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _त्रिविधा भवति श्रद्धा देहिनां सा स्वभावजा_ २_।_  
@@ -107,6 +114,11 @@ _श्रीभगवान् बोले—_ मनुष्योंकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The faith of one, O Bharata, is conformable to his own nature. A being here is full of faith; and whatever is one's faith, one is even that.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +147,11 @@ _श्रीभगवान् बोले—_ मनुष्योंकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that are of the quality of goodness worship the gods; they that are of the quality of passion (worship) the Yakshas and the Rakshasas; other people that are of the quality of darkness worship departed spirits and hosts of Bhutas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +211,11 @@ _कर्षयन्तः शरीरस्थं भूतग्राम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those people who practise severe ascetic austerities not ordained by the scriptures, are given up to hypocrisy and pride, and endued with desire of attachment, and violence,--those persons possessed of no discernment, torturing the groups of organs in (their) bodies and Me also seated within (those) bodies,--should be known to be of demoniac resolves. Food which is dear to all is of three kinds. Sacrifice, penance, and gifts are likewise (of three kinds).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _कर्षयन्तः शरीरस्थं भूतग्राममचेतसः_ ५_ ।_  
@@ -228,6 +250,11 @@ _कर्षयन्तः शरीरस्थं भूतग्राम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen to their distinctions as follows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहारस्त्वपि सर्वस्य त्रिविधो भवति प्रियः।  
@@ -254,6 +281,11 @@ _रस्याः_ १_ स्निग्धाः_ २_ स्थिरा_ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those kinds of food that increase life's period, energy, strength, health, well-being, and joy, which are savoury, oleaginous, nutritive, and agreeable, are liked by God.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +341,13 @@ _उच्छिष्टमपि_ १२_ चामेध्यं_ १३_ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those kinds of food which are bitter, sour, salted, over-hot, pungent, dry, and burning, and which produce pain, grief and disease, are desired by the passionate.
+
+The food which is cold, without savour, stinking and corrupt, and which is even refuse, and filthy, is dear to men of darkness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _यातयामं_ ८_ गतरसं_ ९_ पूति_ १०_ पर्युषितं_ ११_ च यत्।_  
@@ -334,6 +373,11 @@ _यष्टव्यमेवेति मनः समाधाय स सा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That sacrifice is good which, being prescribed by the ordinance, is performed by persons, without any longing for the fruit (thereof) and the mind being determined (to it under the belief) that its performance is a duty.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _अफलाकाङ्क्षिभिर्यज्ञो_ १ २_ विधिदृष्टो य इज्यते।_  
@@ -358,6 +402,11 @@ _यष्टव्यमेवेति मनः समाधाय स सा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But that which is performed in expectation of fruit and even for the sake of ostentation, know that sacrifice, O chief of the sons of Bharata, to be of the quality of passion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +434,11 @@ _विधिहीनमसृष्टान्नं_ ५_ मन्त्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That sacrifice which is against the ordinance, in which no food is dealt out, which is devoid of mantras (sacred verse), in which no fees are paid to the brahmanas assisting to it, and which is void of faith, is said to be of the quality of darkness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +501,13 @@ _अनुद्वेगकरं वाक्यं सत्यं प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Reverence to the gods, regenerate ones, preceptors, and men of knowledge, purity, uprightness, the practices of a Brahmacharin, and abstention from injury, are said to constitute the penance of the body. The speech which causeth no agitation, which is true, which is agreeable and beneficial, and the diligent study of the Vedas, are said to be the penance of speech. Serenity of the mind, gentleness, taciturnity, self-restraint, and purity of the disposition,--these are said to be the penance of the mind. This three-fold penance performed with perfect faith, by men without desire of fruit, and with devotion, is said to be of the quality of goodness.
+
+That penance which is performed for the sake of (gaining) respect, honour, and reverence, with hypocrisy, (and) which is unstable and transient is said to be of the quality of passion. That penance which is performed under a deluded conviction, with torture of one's self, and for the destruction of another, is said to be of the quality of darkness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत्।_ ५  
@@ -472,6 +533,11 @@ _भावसंशुद्धिरित्येतत्_ १०_ तपो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That gift which is given because it ought to be given, to one who cannot return any service for it, in a proper time, and to a proper person, is said to be of the quality of goodness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 _मनःप्रसादः_ ६_ सौम्यत्वं_ ७_ मौनमात्मविनिग्रहः_ ८ ९_।_  
@@ -496,6 +562,11 @@ _अफलाकाङ्‌क्षिभिर्युक्तैः_ १�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That, however, which is given reluctantly, for return of services (past or expected), or even with an eye to fruit,--that gift is said to be of the quality of passion.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +660,11 @@ _मूढग्राहेणात्मनो_ ४_ यत् पीडय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In an unfit place and at an unfit time, the gift that is made to an unworthy object, without respect, and with contempt, is said to be of the quality of darkness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दातव्यमिति यद् दानं दीयतेऽनुपकारिणे।  
@@ -653,6 +729,11 @@ _मूढग्राहेणात्मनो_ ४_ यत् पीडय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+OM, TAT, SAT, this is said to be the three-fold designation of Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदेशकाले यद् दानमपात्रेभ्यश्च दीयते।  
@@ -686,6 +767,11 @@ _मूढग्राहेणात्मनो_ ४_ यत् पीडय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By that (Brahma), the Brahmanas and the Vedas, and the Sacrifices, were ordained of old.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +809,11 @@ _मूढग्राहेणात्मनो_ ४_ यत् पीडय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, uttering the syllable OM, the sacrifices, gifts, and penances, prescribed by the ordinance, of all utterers of Brahma begin.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादोमित्युदाहृत्य यज्ञदानतपःक्रियाः ।  
@@ -750,6 +841,11 @@ _मूढग्राहेणात्मनो_ ४_ यत् पीडय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Uttering TAT, the various rites of sacrifice, penance, and gifts, without expectation of fruit, are performed by those that are desirous of deliverance. SAT is employed to denote existence and goodness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदित्यनभिसंधाय फलं यज्ञतपःक्रियाः ।  
@@ -776,6 +872,11 @@ _मूढग्राहेणात्मनो_ ४_ यत् पीडय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Likewise, O son of Pritha, the word SAT is used in any auspicious act.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -837,6 +938,11 @@ _अश्रद्धया हुतं दत्तं तपस्तप्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Constancy in sacrifices, in penances and in gifts, is also called SAT, and an act, too, for the sake of That is called SAT. Whatever oblation is offered (to the fire), whatever is given away, whatever penance is performed, whatever is done, without faith, is, O son of Pritha, said to be the opposite of SAT; and that is nought both here and hereafter. '
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

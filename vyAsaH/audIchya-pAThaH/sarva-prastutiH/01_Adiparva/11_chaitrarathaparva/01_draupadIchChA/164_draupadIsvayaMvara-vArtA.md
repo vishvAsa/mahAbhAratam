@@ -34,6 +34,13 @@ title_full = "164 पाण्डवोंका एक ब्राह्मण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva)
+
+After this citizens returned to their respective houses and the Pandavas continued to dwell at Ekachakra as before.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तथा पुरुषव्याघ्रा निहत्य बकराक्षसम्।  
@@ -63,6 +70,13 @@ _जनमेजयने पूछा—_ ब्रह्मन्! पुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'O Brahmana, what did those tigers among men, the Pandavas, do after they had slain the Rakshasa Vaka?'
+
+"Vaisampayana said, 'The Pandavas, O king, after slaying the Rakshasa Vaka, continued to dwell in the abode of that Brahmana, employed in the study of the Vedas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +134,11 @@ _वैशम्पायनजीने कहा—_ राजन्! बक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Within a few days there came a Brahmana of rigid vows unto the abode of their host to take up his quarters there. Their host, that bull among Brahmanas, ever hospitable unto all guests, worshipping the newly-arrived Brahmana with due ceremonies, gave him quarters in his own abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सम्यक् पूजयित्वा तं विप्रं विप्रर्षभस्तदा।  
@@ -150,6 +169,11 @@ _वैशम्पायनजीने कहा—_ राजन्! बक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those bulls among men, the Pandavas, with their mother Kunti, solicited the new lodger to narrate to them his interesting experiences.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +215,11 @@ _वैशम्पायनजीने कहा—_ राजन्! बक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Brahmana spake to them of various countries and shrines and (holy) rivers, of kings and many wonderful provinces and cities.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्राकथयद् विप्रः कथान्ते जनमेजय।  
@@ -215,6 +244,11 @@ _वैशम्पायनजीने कहा—_ राजन्! बक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after this narration was over, that Brahmana, O Janamejaya, also spoke of the wonderful self-choice of Yajnasena's daughter, the princes of Panchala, and of the births of Dhrishtadyumna and Sikhandi, and of the birth, without the intervention of a woman, of Krishna (Draupadi) at the great sacrifice of Drupada.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +294,11 @@ _वैशम्पायनजीने कहा—_ राजन्! बक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Then those bulls among men, the Pandavas, hearing of these extraordinary facts regarding that illustrious monarch (Drupada), and desiring to know the details thereof, asked the Brahmana, after his narration was concluded, to satisfy their curiosity. The Pandavas said, 'How, O Brahmana, did the birth of Dhrishtadyumna the son of Drupada, take place from the (sacrificial) fire? How also did the extraordinary birth of Krishna take place from the centre of the sacrificial platform? How also did Drupada's son learn all weapons from the great bowman Drona? And, O Brahmana, how and for whom and for what reason was the friendship between Drona and Drupada broken off?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +349,11 @@ _पाण्डव बोले—_ द्रुपदपुत्र धृष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus questioned, O monarch, by those bulls among men, the Brahmana narrated all the particulars about the birth of Draupadi.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

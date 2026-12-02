@@ -40,6 +40,11 @@ title = "02 न मे"
 
 10.2 However supernatural the vision and however great the knowledge of the host of the gods and the wise seers may be, they cannot comprehend My powers. They do not know My name, actions, essence, attributes etc., for the reason that I am the source in every way of these gods and great seers. I am the source of their nature and knowledge, power etc. The knowledge given to them by Me according to their meritorious deeds constitutes the cause of their being gods, the great seers etc. That knowledge is limited. Thus, they have limited knowledge and do not know the real nature of My essence. Sri Krsna proceeds to explain that knowledge about His real nature, which is beyond the grasp of gods etc., and which is the means for release from the evil that stands in the way of the rise of devotion.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Not the hosts of Suras, nor the Maharshis, ken My Greatness; (for) verily am I, every way, the prior to Devas and Maharshis.'
+</details>
 </details>
 
 </div>
@@ -112,6 +117,7 @@ sages. Besides,
 चेति वा कारणम्। अतो मद्विकारास्ते मत्प्रभावं न जानन्तीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २</summary>
 
 नेति। नन्विन्द्रादयो देवाः, कश्यपादयः ऋषयो वा मह्यं प्रपन्नाय तत्त्वं ब्रूयुरेवेत्याक्षिपति— किमर्थमहमिति। मे प्रभवं सुरगणा न विदुः, महर्षयश्च न विदुः। अतो न ते तुभ्यं तत्त्वं वक्तुं शक्नुयुः। ततश्चाहमेव ते वक्ष्यामि। एतेनेश्वरस्यैकस्यैव सर्वज्ञत्वम् , अन्येषां सर्वेषां किञ्चिज्ज्ञत्वमेवेति सिद्धम्। 
@@ -127,6 +133,26 @@ sages. Besides,
 इमे च देवत्वमनुष्यत्वादिजातिविशिष्टदेहाः ईश्वरादेव जायन्त इति ‘यतो वा’ इति श्रुत्युपपत्तिः, ‘अहमादिर्हि देवाना’मिति गीतोपपत्तिश्च। 
 
 किञ्च अयमीश्वरः स्वयं देहरहितः सन्नेव आकाशादिभूतोत्पादनद्वारा भौतिकानि उत्पादयति सङ्कल्पवशादेव। यद्वा भूतानि भौतिकानि च युगपदेवोत्पादयति। अथवा हिरण्यगर्भमादावुत्पाद्य तद्द्वारा भूतभौतिकोत्पत्तिं निर्वर्तयति। यद्वा स्वयमपि मायया कञ्चिद् देहमधिष्ठाय वर्तमानः सन्नेव तन्नाभीकमलाद् ब्रह्माणमुत्पाद्य तेन सर्वं जगदुत्पादयतीति वा। एवमादयो बहवः सृष्टिप्रकाराः श्रुतिसूत्रपुराणादिषु दृश्यन्ते। सर्वथा चेश्वर एव देवादिजगत्कर्तेत्याह— सर्वप्रकारैरिति। एवं देवा महर्षयश्च कार्यभूतदेवत्वमनुष्यत्वादि- विशिष्टदेहादिसङ्घाताभिमानित्वात् सादय एवेति तेषाम् अहमेवादिः, मत्कार्यत्वाद् देहादिसङ्घातानाम्॥२॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Neither the hosts of the Gods nor the Great Rishis know my origin; for I am the source of all the Gods and the Great Rishis.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+न म इति । सुरगणा इन्द्रादयो देवा महर्षयो भृग्वादयो व्यासादयश्च मे मम महदादिसर्वप्रपञ्चस्रष्टुः परमेश्वरस्य प्रभवं प्रभावं सृष्टिस्थित्यदनप्रवेशनियमननिग्रहानुग्रहादिसामर्थ्यं सर्वशः सर्वप्रकारैर्न विदुः न विजानन्ति । ननु देवा भृग्वादयश्चादिमा दिव्यज्ञानसंपन्नाश्च कथं त्वत्प्रभावं न जानन्तीत्यत आह—अहमिति । हि यस्मात्कारणाद्देवानां महर्षीणां च सर्वेषामुत्पत्तेर्धमवसिद्धेस्तपःसिद्धेर्योगसिद्धेर्दिव्यज्ञानसिद्धेश्चाप्यहमेवादिः कारणं ‘तस्माच्च देवा बहुधा संप्रसूताः’ इति ‘यस्मिन् युक्ता महर्षयो देवताश्च’ इति श्रव्वणान्मत्त एव तेषामुत्पत्तिः सर्वार्थसिद्भिश्चातो मत्तोरर्वाचीनास्ते मम महत्त्वं न विजानन्ति यथा पितृमहत्त्व शिशुस्ततो मम महत्त्वमहमेवोपदेक्ष्यामीति भावः ।  
+ननु त्वयैव त्वन्महत्त्वमुपदिश्यतां तच्छ्रुतवतो मम तेन किं स्यादित्याकाङ्क्षायामाह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+नेति । हि यस्मात् सर्वशः सर्वप्रकारेणेन्द्रादिदेवानां भृग्वादिमहर्षीणां चादिरभिन्ननिमित्तोपादानकारणमहमस्मि, तस्मात्सुरगणाः महर्षयश्च प्रत्यगभिन्नब्रह्मरूपिणो मे मम प्रभवं भक्तपूगस्वपदप्राप्त्युपायभूतं न विदुः । तेषां मद्भावविकलत्वात् मद्भावारूढेनोपदिष्टं ज्ञानं मद्भावार्हम्, मद्भावारूढस्य मत्स्वरूपत्वात् ; मदनन्याचार्योपदिष्टं ज्ञानं गमनागमनाभावलक्षणकैवल्याय भवेत् । ‘अनन्यप्रोक्ते गतिरत्र नास्ति’ इत्यादिश्रुतेः । अतो ऽहमेव तुभ्यमभिधास्यामीत्यर्थः ।  
+मत्स्वरूपं मदन्ये न जानन्तीत्युक्तम् । त्वत्स्वरूपं कीदृशं तज्ज्ञानफलं चेत्यत आह—
+
+य इति । यस्माद्देवानां महर्षीणां चाहमादिः, तस्माल्लोकानां महान्तमीश्वरं सर्वनियन्तारमजं षड्भावविकारास्पृष्टमनादिं च स्वभिन्नकार्यकारणाभावविभवं वासुदेवं मां यो वेत्ति, सो ऽयं मद्भक्तो मर्त्येष्वसंमूढो निरावृतः सन्मतिपूर्वामतिपूर्वककृतपुण्यपापैर्न लिप्यते, प्रकर्षेण मुच्यत इत्यर्थः ।  
+बन्धमोक्षादिव्यवहारसिद्धये मुमुक्षुकोटिस्वपदप्राप्त्युपायभूतं सोपाधिकं भावमाचष्टे—बुद्धिरिति त्रिभिः ।
 </details>
 </details>
 
@@ -173,6 +199,11 @@ sages. Besides,
 प्रजापतिर्भगवानद्धा वेदेत्यर्थः। न तत्प्रभावमित्यत्राद्धेति द्रष्टव्यम्।
 अत एव व्युत्क्रमः। प्रमाणं प्रमा। अन्यस्त्वर्थो भगवतो जन्माभावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Neither the multitudes of the gods nor the great Rishis, know My glory or birth or creation; for I am the first (cause) of the gods, of the great Rishis, of all.
+</details>
 </details>
 
 </div>
@@ -182,12 +213,31 @@ sages. Besides,
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.1 -- 10.5॥ प्राक्तनैर्नवभिरध्यायैर्य एवार्थो लक्षितः; स एव प्रतिपदपाठैरस्मिन्नध्याये प्रतायते। तथा चाह -- भूय एव इति। उक्तमेवार्थं स्फुटीकर्तुं +++(;N;K विस्पष्टीकर्तुं)+++ पुनः कथ्यमानं श्रृण्विति। अर्जुनोऽपि एवमेवाभिधास्यति भूयः कथय +++(X; 18)+++ इति। इत्यध्यायतात्पर्यम्। शिष्टं निगदव्याख्यातमिति ( -- व्याख्यानमिति) किं पुनरुक्तेन सन्दिग्धं तु निर्णेष्यते। भूय इत्यादि पृथग्विधा इत्यन्तम्। असंमोहः उत्साहः।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.2 See Comment under 10.5
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+न मे विदुः सुरगणाः प्रभवं न महर्षयः ।  
+अहमादिर्हि देवानां महर्षीणां च सर्वशः ॥ २ ॥
+
+मम परमार्थत एकस्यैव सनातनस्य तत्त्वस्य प्रभवम्  
+उत्पादम्, प्रभावमिति वा पाठे माहात्म्यम्, सुरगणाः  
+ब्रह्मेन्द्रसूर्यादयो देवसमूहाः न विदुः न जानते । महर्षयः  
+भृग्वादयोऽपि तथैव । ते हि  
+मन्मायाशक्त्युद्भाविततत्तत्स्वरूपशक्त्यादिभेदास्तं तं  
+स्वाधिकारमनुतिष्ठन्तः प्रतिकल्पं  
+सर्गप्रलयाद्यनित्यभावसंबन्धावस्थाजुषः । अहं तु नित्यत्वात्  
+तेषाम् आदिः प्रथमः । एवं प्रकर्षगत्या  
+कल्पादिदीर्घकालस्थायिनोऽपि देवादयो मदीयपरमसत्तापेक्षया  
+अन्तवन्तः । ते च मदीयमायामोहिताः सन्तः  
+स्वाधिकारनिर्वर्तनमात्रपर्याप्तसामर्थ्यास्तत्त्वतो मां संप्रति न  
+विदन्ति ॥ २ ॥
 </details>
 </details>
 
@@ -268,6 +318,16 @@ for in every way I am the source of all the gods and the great sages.
 <details><summary>शिवानन्दः - टीका</summary>
 
 10.2 Commentary Prabhavam Origin. It may also mean great lordly power.Maharshis great sages like Bhrigu.As I am the source of all these gods; sages and living beings; it is very difficult for them to know Me.Sarvasah In every way -- not only am I the source of all the gods and the sages but also their efficient cause; their inner ruler and the dispenser or ordainer and the guide of their intellect; etc.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Neither the gods nor the great sages know My birth; for I am the cause of the gods and the great sages in all respects.
+</details>
+
+<details><summary>Telang</summary>
+
+Not the multitudes of gods, nor the great sages know my source; for I am in every way the origin of the gods and great sages.
 </details>
 </details>
 

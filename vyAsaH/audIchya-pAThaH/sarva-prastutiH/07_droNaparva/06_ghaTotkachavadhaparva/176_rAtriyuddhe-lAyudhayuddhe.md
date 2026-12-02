@@ -29,6 +29,11 @@ title_full = "176 अलायुधका युद्धस्थलमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'During the progress of that battle between Karna and the Rakshasa, the valiant Alayudha, that prince of Rakshasa, appeared (on the field).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तथा वर्तमाने कर्णराक्षसयोर्मृधे ।  
@@ -48,6 +53,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accompanied by a large force, he approached Duryodhana. Indeed, surrounded by many thousands of frightful Rakshasas of diverse forms and endued with great heroism, he appeared (on the field) recollecting his old quarrel (with the Pandavas). His kinsmen, that valiant Vaka, who ate Brahmanas, as also Kirmira of great energy, and his friend Hidimva, had been slain (by Bhima). He had waited for a long time, brooding over his old quarrel. Learning now that a nocturnal battle was raging, he came, impelled by the desire of slaying Bhima in fight, like an infuriated elephant or an angry snake. Desirous of battle, he addressed Duryodhana and said, 'It is known to thee, how my kinsmen, the Rakshasa Vaka and Kirmira and Hidimva have been slain by Bhima.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +158,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What shall I say more, the virgin Hidimva was formerly deflowered by him, disregarding us and the other Rakshasas. I am here, O king, to slay that Bhima with all his followers, steeds, cars, and elephants, as also that son of Hidimva with friends. Slaying today all the sons of Kunti, Vasudeva and others that walk before them, I will devour them with all their followers. Command all thy troops to desist from battle. We will fight with the Pandavas.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +269,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Hearing these words of his, Duryodhana became very glad.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवारय बलं सर्वं वयं योत्स्याम पाण्डवान् ॥ १० ॥  
@@ -308,6 +328,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Surrounded by his brothers, the king, accepting the words of the Rakshasa, said, 'Placing thee with thine in the van, we will fight the foe. My troops will not stand as indifferent spectators since their enmity has not cooled.' That bull amongst Rakshasa, saying, 'Let it be so,' unto the king, speedily proceeded against Bhima, accompanied by his cannibal force. Endued with a blazing form, Alayudha rode a car bright like the sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति राजानमुक्त्वा राक्षसपुङ्गवः ।  
@@ -335,6 +360,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O monarch, that car of his was similar to Ghatotkacha's car. The rattle also of Alayudha's car was as deep as that of Ghatotkacha's, and it was decked with many arches.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीप्यमानेन वपुषा रथेनादित्यवर्चसा ।  
@@ -354,6 +384,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That large car was covered with bear-skins, and its measure was a nalwa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +450,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His steeds, like those of Ghatotkacha, were endued with great speed, resembled elephants in shape, and had the voice of asses. Subsisting on flesh and blood and gigantic in size, a hundred of them were yoked unto his vehicle. Indeed, the rattle of his car, like that of his rival, was loud and strong, and its string was as hard. His shafts also, winged with gold and whetted on stone, were as large as Ghatotkacha's, being of the measure of Akshas. The heroic Alayudha was as mighty-armed as Ghatotkacha, and the standard of his car, endued with the splendour of the sun or fire, was, like Ghatotkacha's, pierced upon by vultures and ravens.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याप्यक्षसमा बाणा रुक्मपुङ्खाः शिलाशिताः।  
@@ -436,6 +476,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In form, he was more handsome than Ghatotkacha, and his face, agitated (with wrath) looked blazing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +505,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With blazing Angadas and blazing diadem and garlands, decked with floral wreaths and headgear and sword armed with mace and Bhushundis and short clubs and ploughs and bows and arrows, and with skin black and hard as that of the elephant, riding on that car possessed of the splendour of fire, he looked, while employed in afflicting and routing the Pandava host, like a roving cloud in the welkin, decked with flashes of lighting.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +564,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(As Alayudha came to battle), the principal kings of the Pandava army endued with great might, and armed with (sword and) shield, and clad in mail, engaged in fight, O king, with joyous hearts.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

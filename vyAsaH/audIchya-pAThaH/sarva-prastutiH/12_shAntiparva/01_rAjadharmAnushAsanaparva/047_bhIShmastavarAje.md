@@ -150,6 +150,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 5–17)</summary>
+
+"Yudhishthira said, 'How wonderful is this, O thou of immeasurable prowess, that thou art rapt in meditation! O great refuge of the universe, is it all right with the three worlds? When thou hast, O God, withdrawn thyself (from the world), having, O bull among men, adopted the fourth, state, my mind has been filled with wonder. The five life-breaths that act within the body have been controlled by thee into stillness. Thy delighted senses thou hast concentrated within thy mind. Both speech and mind, O Govinda, have been concentrated within thy understanding. All thy senses, indeed, have been withdrawn into thy soul. The hair on thy body stands erect. Thy mind and understanding are both still.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यासेन वेदविदुषा नारदेन सुरर्षिणा।  
@@ -324,6 +329,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 18–29)</summary>
+
+Thou art as immobile now, O Madhava, as a wooden post or a stone.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +592,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O illustrious God, thou art as still as the flame of a lamp burning in a place where there is no wind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमनन्यो व्यपेताशीरात्मानं वीतकल्मषम् ।  
@@ -608,6 +623,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art as immobile as a mass of rock.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +661,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 33–38)</summary>
+
+If I am fit to hear the cause, if it is no secret of thine, dispel, O god, my doubt for I beg of thee and solicit it as a favour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -717,6 +742,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 39–40)</summary>
+
+Thou art the Creator and thou art the Destroyer.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यवर्णं यं गर्भमदितेर्दैत्यनाशनम् ।  
@@ -769,6 +799,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 27–41)</summary>
+
+Thou art destructible and thou art indestructible.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (हुताशनमुखैर्देवैर्धार्यते सकलं जगत् ।  
@@ -813,6 +848,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 42–43)</summary>
+
+Thou art without beginning and thou art without end.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -863,6 +903,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 44–48)</summary>
+
+Thou art the first and the foremost of Beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -998,6 +1043,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O foremost of righteous persons, tell me the cause of this (Yoga) abstraction. I solicit thy favour, and am thy devoted worshipper, and bow to thee, bending my head.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः शेते योगमास्थाय पर्यङ्के नागभूषिते।  
@@ -1017,6 +1067,15 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 37–50)</summary>
+
+Thus addressed, the illustrious younger brother of Vasava, recalling his mind, understanding, and the senses to their usual sphere, said these words with a soft smile.' [^g12_12_47_1_n1] [^g12_12_47_1_n2]
+
+[^g12_12_47_1_n1]: There are three states of consciousness in the case of ordinary men, viz., waking, dream, and sound sleep. The fourth state, realisable by Yogins alone, is called Turiya. It is the state of perfect unconsciousness of this world, when the soul, abstracted within itself, is said to be fixed upon the Supreme Being or some single object.
+
+[^g12_12_47_1_n2]: Mind, as used generally in Hindu philosophy, is the seat of the senses and the feelings. Buddhi is the Understanding or the cognitive faculties of the Kantian school. The Bombay reading of the second line is correct. It is Gunadevah Kshetrajne etc. Nilakantha correctly explains it as Savdadiguna-bhajodevah, i.e., the senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1297,6 +1356,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 51–52)</summary>
+
+"Vasudeva said, 'That tiger among men, Bhishma, who is now lying on a bed of arrows, and who is now like unto a fire that is about to go out, is thinking of me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1603,6 +1667,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 53–54)</summary>
+
+Hence my mind also was concentrated on him. My mind was concentrated upon him, the twang of whose bowstring and the sound of whose palms Indra himself was unable to bear. I was thinking of him who having vanquished in a trice all the assembled kings (at the Self-choice of the daughters of the king of Kasi) abducted the three princesses for the marriage of his brother Vichitravirya. I was thinking of him who fought continually for three and twenty days with Rama himself of Bhrigu's race and whom Rama was unable to overcome. Collecting all his senses and concentrating his mind by the aid of his understanding, he sought my refuge (by thinking of me).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं च व्यक्तस्थमव्यक्तं विचिन्वन्ति महर्षयः।  
@@ -1652,6 +1721,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 55–60)</summary>
+
+It was for this that I had centered my mind upon him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1783,6 +1857,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 61–62)</summary>
+
+I was thinking of him whom Ganga conceived and brought forth according to ordinary human laws and whom Vasishtha took as a pupil.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य केशेषु जीमूता नद्यः सर्वाङ्गसंधिषु।  
@@ -1822,6 +1901,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 63–68)</summary>
+
+I was thinking of that hero of mighty energy and great intelligence who possesses a knowledge of all the celestial weapons as also of the four Vedas with all their branches.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1963,6 +2047,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I was thinking of him, O son of Pandu, who is the favourite disciple of Rama, the son of Jamadagni, and who is the receptacle of the sciences.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्याग्निरास्यं द्यौर्मूर्धा खं नाभिश्चरणौ क्षितिः।  
@@ -1982,6 +2071,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I was thinking of that foremost of all persons conversant with morality and duty, of him, O bull of Bharata's race, who knows the Past, the Future, and the Present.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2008,6 +2102,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After that tiger among kings shall have, in consequences of his own achievements, ascended to heaven, the earth, O son of Pritha, will look like a moonless night. Therefore, O Yudhishthira, submissively approaching Ganga's son, viz., Bhishma of terrible prowess, question him about what thou mayst desire to learn.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (वैद्युतो जाठरश्चैव पावकः शुचिरेव च।  
@@ -2027,6 +2126,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 71–72)</summary>
+
+O lord of the earth, enquire of him about the four branches of knowledge (in respect of morality, profit., pleasure and salvation), about the sacrifices and the rites laid down for the four orders, about the four modes of life, and about the kingly duties in full. When Bhishma, that foremost one of Kuru's race, will disappear from the world, every kind of knowledge will disappear with him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2079,6 +2183,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 73–74)</summary>
+
+It is for this that I urge thee (to go to him now).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणानां धारणार्थाय योऽन्नं भुङ्क्ते चतुर्विधम्।  
@@ -2128,6 +2237,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 75–84)</summary>
+
+Hearing these beneficial words of high import from Vasudeva, the righteous Yudhishthira, with voice choked in tears, answered Janardana, saying, 'What thou hast said, O Madhava, about the eminence of Bhishma, is perfectly true.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2375,6 +2489,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have not the slightest doubt regarding it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वकर्मन् नमस्तेऽस्तु विश्वात्मन् विश्वसम्भव।  
@@ -2405,6 +2524,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 86–87)</summary>
+
+Indeed, I had heard of the high blessedness, as also the greatness, of the illustrious Bhishma from high-souled Brahmanas discoursing upon it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2450,6 +2574,11 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 88–101)</summary>
+
+Thou, O slayer of foes, art the Creator of all the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2765,6 +2894,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 102–105)</summary>
+
+There cannot, therefore, O delighter of the Yadavas, be the slightest doubt in what thou sayest. If thy heart be inclined to show grace, O Madhava, then we shall go unto Bhishma with thyself at our head. When the divine Surya shall have turned towards the north, Bhishma will leave (this world), for those regions of bliss that he has won. That descendant of Kuru's race, therefore, O mighty-armed one, deserves to have a sight of thee. (If thou grantest my prayer), Bhishma will then obtain a sight of thee that art the first of Gods, of thee that art destructible and indestructible. Indeed, O lord, thou it is that art the vast receptacle of Brahma.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिगम्य तु योगेन भक्तिं भीष्मस्य माधवः।  
@@ -2891,6 +3025,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 106–107)</summary>
+
+"Vaisampayana continued, 'Hearing these words of king Yudhishthira the just, the slayer of Madhu addressed Satyaki who was sitting beside him, saying, 'Let my car be yoked.' At this, Satyaki quickly left Kesava's presence and going out, commanded Daruka, saying, 'Let Krishna's car be made ready.' Hearing the words of Satyaki, Daruka speedily yoked Krishna's car.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशवः सात्यकिश्चापि रथेनैकेन जग्मतुः।  
@@ -2930,6 +3069,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 108–109)</summary>
+
+That foremost of vehicles, adorned with gold, decked with a profusion of emeralds, and moon-gems and sun-gems, furnished with wheels covered with gold, possessed of effulgence, fleet as the wind, set in the middle with diverse other kinds of jewels, beautiful as the morning sun, equipped with a beautiful standard topped by Garuda, and gay with numerous banners, had those foremost of steeds, fleet as thought, viz., Sugriva and Saivya and the other two, in trappings of gold, yoked unto it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2987,6 +3131,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 124–126)</summary>
+
+Having yoked it, O tiger, among kings, Daruka, with joined hands, informed Krishna of the fact.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

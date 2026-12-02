@@ -59,6 +59,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Thou hast said, O grandsire, that the foundation of all evils is covetousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करोति पापं योऽज्ञानान्नात्मनो वेत्ति च क्षयम्।  
@@ -168,6 +173,19 @@ _युधिष्ठिरने पूछा—_ भूपाल! अज्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I wish, O sire, to hear of ignorance in detail.'
+
+"Bhishma said, 'The person who commits sin through ignorance, who does not know that his end is at hand, and who always hates those that are of good behaviour, soon incurs infamy in the world. In consequence of ignorance one sinks into hell. Ignorance is the spring of misery. Through ignorance one' suffers afflictions and incurs great danger.'
+
+"Yudhishthira said, 'I desire, O king, to hear in detail the origin, the place, the growth, the decay, the rise, the root, the inseparable attribute, the course, the time, the cause, and the consequence, of ignorance. The misery that is felt here is all born of ignorance.' [^g12_12_159_3_n1]
+
+[^g12_12_159_3_n1]: The commentator explains that including the first, altogether 12 questions are put by Yudhishthira.
+
+"Bhishma said, 'Attachment, hate, loss of judgment, joy, sorrow, vanity, lust, anger, pride, procrastination, idleness, desire, aversion, jealousy, and all other sinful acts are all known by the common name of ignorance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रागो द्वेषस्तथा मोहो हर्षः शोकोऽभिमानिता।  
@@ -197,6 +215,11 @@ _भीष्मजीने कहा—राजन्।_  राग, द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hear now, O king, in detail, about its tendency, growth and other features after which thou enquirest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्य वा प्रवृत्तेश्च वृद्ध्यादीन्यांश्च पृच्छसि।  
@@ -221,6 +244,11 @@ _भीष्मजीने कहा—राजन्।_  राग, द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These two viz., ignorance and covetousness, know, O king, are the same (in substance). Both are productive of the same fruits and same faults, O Bharata! Ignorance has its origin in covetousness. As covetousness grows, ignorance also grows. Ignorance exists there where covetousness exists. As covetousness decreases, ignorance also decreases. It rises with the rise of covetousness. Manifold again is the course that it takes. The root of covetousness is loss of judgment. Loss of judgment, again, is its inseparable attribute. Eternity is ignorance's course. The time when ignorance appears is when objects of covetousness are not won. From one's ignorance proceeds covetousness, and from the latter proceeds ignorance. (Covetousness, therefore, is both the cause and consequence of ignorance). Covetousness is productive of all. For these reasons, every one should avoid covetousness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +368,11 @@ _भीष्मजीने कहा—राजन्।_  राग, द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Janaka, and Yuvanaswa, and Vrishadarbhi, and Prasenajit, and other kings acquired heaven in consequence of their having repressed covetousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनको युवनाश्वश्च वृषादर्भिः प्रसेनजित्।  
@@ -359,6 +392,13 @@ _भीष्मजीने कहा—राजन्।_  राग, द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou also in the sight of all persons, avoid covetousness by a strong resolution, O chief of the Kurus! Avoiding covetousness thou shalt obtain happiness both here and in the next world.'" [^g12_12_159_4_n1]
+
+[^g12_12_159_4_n1]: This is an answer to the first question viz., the general aspect of ignorance.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

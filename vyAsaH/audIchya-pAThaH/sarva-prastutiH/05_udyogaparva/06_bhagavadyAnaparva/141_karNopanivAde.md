@@ -29,6 +29,11 @@ title_full = "141 कर्णका दुर्योधनके पक्ष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Karna said, 'Without doubt, O Kesava, thou hast said these words from thy love, affection, and friendship for me, as also in consequence of thy desire of doing me good, O thou of Vrishni's race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं सौहृदान्मे प्रणयाच्चात्थ केशव।  
@@ -53,6 +58,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I know all that thou hast said unto me. Morally, I am the son of Pandu, as also in consequence of the injunctions of the scriptures, as thou, O Krishna, thinkest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +90,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My mother, while a maiden, bore me in her womb, O Janardana, through her connection with Surya. And at the command of Surya himself, she abandoned me as soon as I was born. Even thus, O Krishna, I came into the world. Morally, therefore, I am the son of Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कन्या गर्भं समाधत्त भास्करान्मां जनार्दन।  
@@ -100,6 +115,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kunti, however, abandoned me without thinking of my welfare.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽस्मि कृष्ण तथा जातः पाण्डोः पुत्रोऽस्मि धर्मतः।  
@@ -119,6 +139,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Suta, Adhiratha, as soon as he beheld me, took me to his home, and from her affection for me, Radha's breasts were filled with milk that very day, and she, O Madhava, cleansed my urine and evacuations.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +185,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How can one like us, conversant with duties and ever engaged in listening to scriptures deprive her of her Pinda?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः पिण्डव्यपनयं कुर्यादस्मद्विधः कथम्।  
@@ -179,6 +209,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+So also Adhiratha of the Suta class regardeth me as a son, and I too, from affection, always regard him as (my) father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +235,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Madhava, that Adhiratha, O Janardana, from paternal affection caused all the rites of infancy to be performed on my person, according to the rules prescribed in the scriptures. It is that Adhiratha, again, who caused the name Vasusena to be bestowed upon me by the Brahmanas. When also I attained to youth, I married wives according to his selections.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +268,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Through them have been born my sons and grandsons, O Janardana. My heart also, O Krishna, and all the bonds of affection and love, are fixed on them. From joy or fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +303,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Govinda. I cannot venture to destroy those bonds even for the sake of the whole earth or heaps of gold.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पृथिव्या सकलया न सुवर्णस्य राशिभिः।  
@@ -277,6 +327,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence also of my connection with Duryodhana of Dhritarashtra's race, I have, O Krishna, enjoyed sovereignty for thirteen years, without a thorn on my side. I have performed many sacrifices, always however in connection with persons of the Suta tribe. All my family rites and marriage rites have been performed with the Sutas. Obtaining me, O Krishna, Duryodhana hath, O thou of Vrishni's race, made this preparations for an armed encounter and provoked hostilities with the sons of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +403,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it is for this, O Achyuta, that in the battle (that will ensue), I, O Krishna, have been chosen as the great antagonist of Arjuna to advance against him in a single combat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् रणे द्वैरथे मां प्रत्युद्यातारमच्युत।  
@@ -367,6 +427,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For the sake of death, or the ties of blood, or fear, or temptation, I cannot venture, O Janardana, to behave falsely towards the intelligent son of Dhritarashtra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +458,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If I do not now engage in a single combat with Arjuna, this will, O Hrishikesa, be inglorious for both myself and Partha.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि ह्यद्य न गच्छेयं द्वैरथं सव्यसाचिना।  
@@ -417,6 +487,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without doubt, O slayer of Madhu, thou hast told me all this for doing me good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +518,13 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The Pandavas also, obedient as they are to thee, will, without doubt, do all that thou hast said. Thou must, however, conceal this our discourse for the present, O slayer of Madhu.
+
+Therein lies our benefit, I think, O delighter of all the Yadavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रस्य नियमं कुर्यास्त्वमत्र मधुसूदन।  
@@ -467,6 +549,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If king Yudhishthira, of virtuous soul and well-controlled senses, cometh to know me as the firstborn son of Kunti, he will never accept the kingdom. If, again, O slayer of Madhu, this mighty and swelling empire becometh mine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +580,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall, O repressor of foes, certainly make it over to Duryodhana only.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्य चापि महद् राज्यं तदहं मधुसूदन।  
@@ -517,6 +609,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let Yudhishthira of virtuous soul become king for ever.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +641,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that hath Hrishikesa for his guide, and Dhananjaya and that mighty car-warrior Bhima for his combatants, as also Nakula and Sahadeva, and the sons of Draupadi, is fit, O Madhava, to rule over the whole earth. Dhrishtadyumna, the prince of the Panchalas, that mighty car-warrior Satyaki, Uttamaujas, Yudhamanyu, the prince of Somakas who is devoted to truth, the ruler of the Chedis, Chekitana, the invincible Sikhandin, the Kekaya brothers, all of the hue of Indragopaka insects, Bhimasena's uncle Kuntibhoja of high soul and possessed of steeds endued with the colours of the rainbow, the mighty car-warrior Syenajit, Sanka the son of Virata, and thyself, O Janardana, like an ocean,--great is this assemblage, O Krishna, of Kshatriyas (that hath been made by Yudhishthira). This blazing kingdom, celebrated among all the kings of the earth, is already won (by Yudhishthira).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -604,6 +706,13 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of Vrishni's race, a great sacrifice of arms is about to be celebrated by Dhritarashtra's son. Thou, O Janardana, wilt be the Upadrashtri of that sacrifice.
+
+The office of Adhyaryu also, O Krishna, in that sacrifice, will be thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्तराष्ट्रस्य वार्ष्णेय शस्त्रयज्ञो भविष्यति।  
@@ -628,6 +737,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ape-bannered Vibhatsu accoutred in mail will be the Hotri (his bow), Gandiva will be the sacrificial ladle, and the prowess of the warriors will be the clarified butter (that is to be consumed).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -655,6 +769,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The weapons called Aindra, Pasupata, Brahma, and Sthunakarna, applied by Arjuna, will, O Madhava, be the mantras (of that sacrifice).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाण्डीवं स्रुक् तथा चाज्यं वीर्यं पुंसां भविष्यति।  
@@ -675,6 +794,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Resembling his father, or perhaps, excelling him in prowess, Subhadra's son (Abhimanyu) will be the chief Vedic hymn to be chanted.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -701,6 +825,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That destroyer of elephant ranks that utterer of fierce roars in battle, that tiger among men, the exceedingly mighty Bhima, will be Udgatri and Prastotri in this sacrifice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्‌गातात्र पुनर्भीमः प्रस्तोता सुमहाबलः।  
@@ -720,6 +849,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Yudhishthira of virtuous Soul, ever engaged in Yapa and Homa, will himself be the Brahma of that sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +905,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The sounds of conchs, tabors, and drums, and the leonine roaring rising high in the welkin, will be the calls upon the invited to eat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलः सहदेवश्च माद्रीपुत्रौ यशस्विनौ।  
@@ -795,6 +934,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The two sons of Madri, Nakula and Sahadeva, of great fame and prowess, will be the slayers of the sacrificial animals; rows of bright cars furnished with standards of variegated hue, will, O Govinda, be stakes (for tying the animals), O Janardana, in this sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -821,6 +965,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Barbed arrows and Nalikas, and long shafts, and arrows with heads like calf's tooth, will play the part of spoons (wherewith to distribute the Soma juice) while Tomaras will be the vessels of Soma, and bows will be pavitras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णिनालीकनाराचा वत्सदन्तोपबृंहणाः ।  
@@ -845,6 +994,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The swords will be Kapalas, the heads (of slain warriors) the Purodasas and the blood of warriors the clarified butter. O Krishna, in this sacrifice. The lances and bright maces (of the warriors) will be pokers (for stirring the sacrificial fire) and the corner stakes (for keeping the fire-wood from falling down).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -871,6 +1025,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The disciples of Drona and Kripa, the son of Saradwat, will be the Sadasyas (assisting priests).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इध्माः परिधयश्चैव शक्तयो विमला गदाः।  
@@ -895,6 +1054,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The arrows shot by the wielder of Gandiva and by (other) mighty car-warriors, and by Drona and Drona's son, will play the part of ladles for distributing the Soma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -921,6 +1085,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Satyaki will discharge the duties of the chief assistant of the Adhyaryu. Of this sacrifice, Dhritarashtra's son will be installed as the performer, while this vast army will be his wife.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिप्रास्थानिकं कर्म सात्यकिस्तु करिष्यति।  
@@ -946,6 +1115,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, when the nocturnal rites of sacrifice will begin, the mighty Ghatotkacha will play the part of the slayer of (devoted) victims.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कचोऽत्र शामित्रं करिष्यति महाबलः।  
@@ -970,6 +1144,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The mighty Dhrishtadyumna, who sprang into life from the sacrificial fire, having for its mouth the rites celebrated with mantras, will, O Krishna, be the Dakshina of that sacrifice.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1002,6 +1181,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For those harsh words, O Krishna, that I said before unto the sons of Pandu for the gratification of Dhritarashtra's son,--for that wicked conduct of mine,--I am consumed with repentance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदब्रुवमहं कृष्ण कटुकानि स्म पाण्डवान्।  
@@ -1026,6 +1210,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When O Krishna, thou wilt behold me slain by Arjuna, then will the Punachiti of this sacrifice commence.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1058,6 +1247,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the (second) son of Pandu will drink the blood of the loudly roaring Dussasana, then will the Soma-drinking of this sacrifice have taken place!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनस्य रुधिरं यदा पास्यति पाण्डवः।  
@@ -1089,6 +1283,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When the two princes of Panchala (Dhrishtadyumna and Sikhandin) will overthrow Drona and Bhishma, then, O Janardana, will this sacrifice be suspended for an interval.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा द्रोणं च भीष्मं च पाञ्चाल्यौ पातयिष्यतः।  
@@ -1114,6 +1313,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+When mighty Bhimasena will slay Duryodhana, then, O Madhava, will this sacrifice of Dhritarashtra's son be concluded.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनं यदा हन्ता भीमसेनो महाबलः।  
@@ -1135,6 +1339,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When the wives of Dhritarashtra's sons and grandsons assembled together, deprived, O Kesava, of their husbands and sons and without protectors, will indulge in lamentations with Gandhari in their midst, on the field of battle haunted by dogs and vultures and other carnivorous birds, then, O Janardana, will the final bath of this sacrifice take place.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1173,6 +1382,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+'I pray to thee, O bull of the Kshatriya race, let not the Kshatriyas, old in learning and old in years, perish miserably, O Janardana, for thy sake.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्यावृद्धा वयोवृद्धाः क्षत्रियाः क्षत्रियर्षभ।  
@@ -1198,6 +1412,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Oh, let this swelling host of Kshatriyas perish by means of weapons on that most sacred of all spots in the three worlds, viz. Kurukshetra, O Kesava.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शस्त्रेण निधनं गच्छेत् समृद्धं क्षत्रमण्डलम्।  
@@ -1217,6 +1436,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of eyes like lotus-leaves, accomplish on this spot what thou hast in thy mind, so that, O thou of Vrishni's race, the whole Kshatriya order may attain to heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1244,6 +1468,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As long, O Janardana, as the hills and the rivers will last, so long will the fame of these achievements last.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत् स्थास्यन्ति गिरयः सरितश्च जनार्दन।  
@@ -1263,6 +1492,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Brahmanas will recite this great war of the Bharatas. The fame, O thou of Vrishni's race, that they achieve in battles is the wealth that Kshatriyas own.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1288,6 +1522,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O Kesava, bring Kunti's son (Arjuna) before me for battle, keeping for ever this our discourse a secret, O chastiser of foes.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

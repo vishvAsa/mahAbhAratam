@@ -40,6 +40,11 @@ title = "09 अन्ये च"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+And heroes, many, ready to lay down their lives for me, armed with bows and other war-implements, all versed in the arts of war.
+</details>
 </details>
 
 </div>
@@ -122,11 +127,28 @@ starts from 2.10.
 इत्यादिविशेषणैः।
 </details>
 
+
 <details><summary>रामरायः - ९</summary>
 
 **अन्येति**। **मदर्थे** मत्कृते **त्यक्त-जीविताः** विसृष्ट-प्राणाः — प्राणान् अपि त्यक्तुं व्यवसितवन्तः — प्राणैर् अप्य् अस्मद्-उपकार-करणे बद्ध-बुद्धय इत्य् अर्थः। न तु मरण-कातरा इति भावः। अनेन च दैवाद् अपजयो दुर्योधनस्य सूचितः। न तु तत्र दुर्योधनस्य तात्पर्यम् अस्तीति कल्पयितुं शक्यम्। अन्ये ऽपि शूरा बहवः सन्ति। सर्वे ऽपि **नाना-शस्त्र-प्रहरणाः** नाना-विध-शस्त्रादि-साधन-वन्तः युद्ध-विशारदाश् च भवन्तीति शेषः ॥९॥
 
 [[१८]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"And many other heroes who have given up their lives for my sake, fighting with various weapons, all well-skilled in battle.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अन्य इति । अन्येऽवशिष्टा बाह्लीकभगदत्तादयश्च बहवः शूराः शौर्यशालिनः नानाशस्त्रप्रहरणाः नानाविधानि शस्त्राणि शूलचक्रगदाखङ्गपरिघादीनि प्रहरणसाधनानि येषां ते नानाशस्त्रप्रहरणास्तत एव युद्धविशारदाः सकलयुद्धेषु निपुणाश्चेति । सर्वे मदर्थे मद्विजयसिद्धयै त्यक्तजीविताः प्राणत्यागेनापि जयं संपादयिष्याम इति निश्चयेन तिष्ठन्तीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अन्ये च भीष्मादिव्यतिरिक्ता बहवः शूराः सन्ति । सन्तु नाम, समये त्वामेकं विहाय पलायन्ते दवीय इति तत्राह-मदर्थ इति । मदर्थे मन्निमित्तं त्यक्तजीविताः; स्वप्राणेष्वपि दयां न कुर्वन्तीत्यर्थः । प्रतिपक्षदमनसाधनाभावात्किं कुर्वन्तीति तत्राह--नानेति । नानाविधानि शस्त्राणि प्रहरणसाधनानि येषां ते नानाशस्त्रप्रहरणाः । प्रहरणसाधनसंपत्तावपि तत्प्रयोगे नैपुण्याभावात्करभूषणानि तानीति तत्राह-युद्ध इति । सर्वे युद्धविशारदाः परपक्षघातिन इत्यर्थः ।  
+स्वभयाभावे हेत्वन्तरमाह-
 </details>
 </details>
 
@@ -146,6 +168,35 @@ starts from 2.11.
 ॥1.9॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+"And many others (are) the warriors armed with diverse weapons and missiles, all dexterous in battle, that have renounced their life for my sake.
+</details>
+
+<details><summary>मध्वः (गीतातात्पर्यनिर्णयः)</summary>
+
+स जीवनामा भगवान् प्राणधारणहेतुतः .  
+उपचारेण जीवाख्या संसारिणि विगद्यते ..  
+तदधीनमिदं सर्वं नान्याधीनः स ईश्वरः .  
+जीवेश्वरभिदा चैव जडेश्वरभिदा तथा .  
+जीवभेदो मिथश्चैव जडजीवभिदा तथा ..  
+जडभेदो मिथश्चेति प्रपञ्चो भेदपञ्चकः .  
+स नित्य एव नोत्पाद्य उत्पाद्यश्चेन्नशेदपि ..  
+तस्मादनादिमानेव प्रपञ्चो भेदपञ्चकः .  
+विष्णोः प्रज्ञामितं यस्माद् द्वैतं न भ्रान्तिकल्पितम् ..  
+अद्वैतः परमार्थोऽसौ भगवान् विष्णुरव्ययः .  
+परमत्वं स्वतन्त्रत्वं सर्वशक्तित्वमेव च ..  
+सर्वज्ञत्वं परानन्दः सर्वस्य तदधीनता .  
+इत्यादयो गुणा विष्णोर्नैवान्यस्य कथञ्चन .  
+अभावः परमद्वैते सन्त्येव ह्यपराणि तु ..  
+" विकल्पो विनिवर्तेत कल्पितो यदि केनचित् .  
+अद्वैतं ज्ञानिनां पक्षे न तस्माद्विद्यते क्वचित् .." इत्यादिश्रुतिभ्योऽर्थान्तरस्यैवावगतत्वात् .  
+एकपिण्डनामधेयेतिशब्दानां१ वैयर्थ्यं२ चान्यथा .  
+न चैकविज्ञानेन सर्वविज्ञानं तत्पक्षे . न हि शुक्तिज्ञो रजतज्ञ इति व्यवहारः . नवकृत्वोऽपि भेद एव दृष्टान्तोक्तेश्च . तस्मादतत्त्वमसीत्येवोच्येत .  
+ऐतदात्म्यमित्येदात्मसम्बन्धि, तत्स्वामिकम् . त्वमपि तदैतदात्म्यमेवासि न सोऽसीति वा . तदिति लिङ्गसाम्यं चात्र .  
+अविद्यमानमेवेश्वरं सृष्ट्यादिकं चाप्राप्तमेवात्मनो भिन्नत्वेन प्रापयित्वा तन्निषेधे कथं श्रुतेरुन्मत्तवाक्यत्वं न स्यात् . अनुवादोऽपि यदिदं वदन्ति तन्न युज्यत इत्यादिवाक्यं परिहारे विशेषयुक्तिं च विना न दृष्टः . अतिप्रसङ्गश्चान्यथा . अभेदानुवादेन भेदोपदेशः किमिति न स्यात् .
+</details>
 </details>
 
 </div>
@@ -161,6 +212,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.2 1.9 Why this exhaustive counting; The reality of things is this:
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+नानाशस्त्रप्रहरणा नानायुद्धविशारदाः ।  
+अपर्याप्तं त्विदमेतेषां बलं भीष्माभिरक्षितम् ॥ १० ॥
 </details>
 </details>
 
@@ -235,6 +292,11 @@ who possess various kinds of weapons and missiles, (and) all of whom are skilled
 त्यक्तजीविताः who are ready to give up their lives; नानाशस्त्रप्रहरणाः
 armed with various weapons and missiles; सर्वे all; युद्धविशारदाः
 wellskilled in battle.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"And many other heroes as well are there, determined to give up their lives for my sake, wielding various (kinds of) weapons for attack, all dexterous in battle.
 </details>
 </details>
 

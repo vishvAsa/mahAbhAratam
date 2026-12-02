@@ -28,6 +28,11 @@ title_full = "199 राजा इन्द्रद्युम्न तथा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "The sons of Pandu and those Rishis then asked Markandeya, 'Is there anybody that is blessed with longer life than thou?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्कण्डेयमृषयः पाण्डवाः पर्यपृच्छन्नस्ति कश्चिद् भवतश्चिरजाततर इति ॥ १ ॥
@@ -50,6 +55,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Markandeya answered them, saying, 'There is without doubt, a royal sage of the name of Indradyumna and his virtue having diminished, he fell from heaven, crying, 'My achievements are lost!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he came unto me and asked, 'Dost thou know me?' And I answered him, saying, 'From our anxiety to acquire religious merit we do not confine ourselves to any home. We live but for a night in the same village or town. A person like us, therefore, cannot possibly know thy pursuits. The fasts and vows we observe render us weak in body and unable to follow any worldly pursuits on our own behalf.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमहमब्रुवं कार्यचेष्टाकुलत्वान्न वयं वासायनिका ग्रामैकरात्रवासिनो न प्रत्यभिजानीमोऽ-प्यात्मनोऽर्थानामनुष्ठानं न शरीरोपतापेनात्मनः समारभामोऽर्थानामनुष्ठानम्॥३॥
@@ -93,6 +108,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 
 कार्यं पुण्यं तदर्थाश्चेष्टा जपादयस्ताभिराकुलत्वात् । वासायनिकाः वासो विटागारं तदेव अयनं वासायनं तत्र भवाः ग्रामैकरात्रवासिनस्तीर्थाटनशीलाः शरीरोपतापेन कृच्छ्रोपवासादिजन्मना देहतापेन । अतो न वयमतीतानागतविदः स्म इति भावः ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वयं रासायनिका न शरीरोपतापेनात्मनः समारभामहे अर्थानामनुष्ठानम् इत्यत्र ‘रासायनिका’ इति पाठे रसायामयनं आवासः तत्सम्बन्धिनो रसायनिकाः नानाक्लेशसहितभूलोकवासिन इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -101,6 +121,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hence, one like us cannot possibly know thee.' He then asked me, 'Is there any one who is longerlived than thou'?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +144,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I answered him, saying, 'There liveth on the Himavat an owl of the name of Pravarakarna. He is older than I. He may know thee. The part of the Himavat where he dwelleth is far off from here.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +193,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 
 स इन्द्रद्युम्नोऽश्वो भूत्वा मामवहत् ॥५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अस्ति खलु भवान् इत्यत्र भवान् बहुकालमारभ्य अस्ति खलु ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -171,6 +206,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at this Indradyumna became a horse and carried me to where that owl lived and the king asked the owl, saying, 'Dost thou know me?' And the owl seemed to reflect for a moment and then said unto the king, 'I do not know thee.' And the royal sage Indradyumna thereupon asked the owl, 'Is there any one who is older than thou?' And thus asked the owl answered, saying, There is a lake of the name of Indradyumna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +235,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In that lake dwelleth a crane of the name of Nadijangha. He is older than we. Ask thou him.' And at this king Indradyumna taking both myself and the owl went to that lake where the crane Nadijangha dwelt. And that crane was asked by us, 'Dost thou know the king Indradyumna?' And the crane thereupon seemed to reflect a little and then said, 'I do not know king Indradyumna.' And the crane was asked by us, 'Is there any one who is older than thou?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथास्ति कश्चिद् भवतः सकाशाच्चिरजात इति स एवमुक्तोऽब्रवीदस्ति खल्विन्द्रद्युम्नं नाम सरस्तस्मिन् नाडीजङ्घो नाम बकः प्रतिवसति सोऽस्मत्तश्चिरजाततरस्तं पृच्छेति तत इन्द्रद्युम्नो मां चोलूकमादाय तत् सरोऽगच्छद् यत्रासौ नाडीजङ्घो नाम बको बभूव॥७॥
@@ -212,6 +257,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he answered us, saying, 'There dwelleth in this very lake a tortoise of the name of Akupara. He is older than I. He may know something of this king. Therefore, enquire ye of Akupara. And then that crane gave information to the tortoise, saying, 'It is intended by us to ask thee something. Please come to us.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +288,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And hearing this the tortoise came out of the lake to that part of the bank where we all were and as he came there we asked him, saying, 'Dost thou know this king Indradyumna?' And the tortoise reflected for a moment.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स बकस्तमकूपारं कच्छपं विज्ञापयामास। अस्माकमभिप्रेतं भवन्तं किञ्चिदर्थमभिप्रष्टुं साध्वागम्यतां तावदिति तच्छ्रुत्वा कच्छपस्तस्मात् सरस उत्थायाभ्यगच्छद् यत्र तिष्ठामो वयं तस्य सरसस्तीरे आगतं चैनं वयमपृच्छाम भवानिन्द्रद्युम्नं राजानमभिजानातीति॥९॥
@@ -255,6 +310,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And his eyes were filled with tears and his heart was much moved and he trembled all over and was nearly deprived of his senses. And he said with joined hands, 'Alas, do I not know this one?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +336,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 
 चितिषु अग्निचयनेषु कर्तव्येषु सत्सु ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अहं ह्येनेनासकृत्त्वन्न इत्यत्र अग्निचितिषु विना अग्नेः काष्ठेषु पातितपूर्वः अहं अनेन राज्ञा, अत्र सरोवरे प्रतिवसानीति सम्बन्धः । दक्षिणादत्ताभिः दक्षिणारूपेण दत्ताभिः अस्य गोभिः अतिक्रमणं अतिशयेन पादविक्षेपः तेन अभिकृतम् । तथा दानशीलः कृपाशीलश्चेति राज्ञः कीर्तिर्वर्णिता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -284,6 +349,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He had planted the sacrificial stake a thousand times at the time of kindling the sacrificial fire. This lake was excavated by the feet of the cows given away by this king unto the Brahmanas on the completion of the sacrifice. I have lived here ever since.' And after the tortoise had said all this, there came from the celestial regions a car.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +372,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And an aerial voice was heard which said, addressing Indradyumna, 'Come thou and obtain the place thou deservest in heaven! Thy achievements are great! Come thou cheerfully to thy place!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +399,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here also are certain slokas: The report of virtuous deeds spreadeth over the earth and ascendeth to heaven. As long as that report lasts, so long is the doer said to be in heaven.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +434,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man whose evil deeds are bruited about, is said to fall down and live, as long as that evil report lasts in the lower regions. Therefore should man be virtuous in his acts if he is to gain Heaven. And he should seek refuge in virtue, abandoning a sinful heart.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +482,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 
 ‘इसलिये मनुष्यको सदा कल्याणकारी सत्कर्मोंमें ही लगे रहना चाहिये। इससे अनन्त फलकी प्राप्ति होती है। पापपूर्ण चित्त (चिन्तन या विचार)-का परित्याग करके सदा धर्मका ही आश्रय लेना चाहिये’॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अत्यन्ताय नरो भुवि इत्यत्र अत्यन्ताय अत्यन्तम्, चिरायेतिवदिदं पदम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -405,6 +495,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And hearing these words, the king said, 'Let the car stay here as long as I do not take these old persons to the places whence I brought them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +519,13 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And having brought me and the owl Pravarakarna to our respective places, he went away, riding on that car, to the place that was fit for him. Being longlived, I witness all this."
+
+Vaisampayana continued, "It was thus that Markandeya narrated all this unto the son of Pandu. And after Markandeya finished, the sons of Pandu said, 'Blessed be thou! Thou hadst acted properly in causing king Indradyumna who had fallen from Heaven to regain his sphere!' And Markandeya answered them, saying, 'Devaki's son, Krishna, also had thus raised the royal sage Nriga who had sunk in hell and caused him to regain Heaven!'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मां प्रावारकर्णं चोलूकं यथोचिते स्थाने प्रतिपाद्य तेनैव यानेन संस्थितो यथोचितं स्थानं प्रतिपेदे। तन्मयानुभूतं चिरजीविनेदृशमिति पाण्डवानुवाच मार्कण्डेयः॥१७॥
@@ -434,6 +536,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 ‘यह कहकर राजाने मुझे तथा प्रावारकर्ण नामक उलूकको यथोचित स्थानपर पहुँचा दिया और उसी रथसे स्वर्गकी ओर प्रस्थान करके वहाँ यथोचित स्थान प्राप्त कर लिया। इस प्रकार मैंने चिरजीवी होकर अनुभव किया है’—यह बात पाण्डवोंसे मार्कण्डेयजीने कही॥  
 _पाण्डवाश्चोचुः साधु शोभनं भवता कृतं राजानमिन्द्रद्युम्नं स्वर्गलोकाच्च्युतं स्वे स्थाने प्रतिपादयतेत्यथैतानब्रवीदसौ ननु देवकीपुत्रेणापि_  _कृष्णेन नरके मज्जमानो राजर्षिर्नृगस्तस्मात् कृच्छ्रात् पुनः समुद्‌धृत्य स्वर्गं प्रापित इति॥१८॥_  
 _पाण्डव बोले—_ ‘आपने यह बहुत अच्छा किया कि स्वर्गलोकसे भ्रष्ट हुए राजा इन्द्रद्युम्नको पुनः अपने स्थानकी प्राप्ति करवा दी।’ तब इनसे मार्कण्डेयजीने कहा—‘देवकीनन्दन भगवान् श्रीकृष्णने भी नरकमें डूबते हुए राजर्षि नृगको उस भारी संकटसे छुड़ाकर फिर स्वर्गमें पहुँचा दिया’॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तावदिदानीमिमौ इत्यत्र इमौ स्वस्थानाच्च्युतौ उलूकमार्कण्डेयौ ।
 </details>
 </details>
 

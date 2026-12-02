@@ -40,6 +40,11 @@ title = "03 पश्यैताम्"
 
 1.1 - 1.19 Dhrtarastra said - Sanjaya said Duryodhana, after viewing the forces of Pandavas protected by Bhima, and his own forces protected by Bhisma conveyed his views thus to Drona, his teacher, about the adeacy of Bhima's forces for conering the Kaurava forces and the inadeacy of his own forces for victory against the Pandava forces. He was grief-stricken within. Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory. Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords, who was acting as the charioteer of Arjuna, sitting in their great chariot which was powerful enough to coner the three worlds; blew their divine conchs Srimad Pancajanya and Devadatta. Then, both Yudhisthira and Bhima blew their respective conchs separately. That tumult rent asunder the hearts of your sons, led by Duryodhana. The sons of Dhrtarastra then thought, 'Our cause is almost lost now itself.' So said Sanjaya to Dhrtarastra who was longing for their victory. Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
 </details>
+
+<details><summary>Govindacharya</summary>
+
+"Teacher! look at this mighty army of Pāṇḍu's sons, drawn up in battle-array by thy clever pupil, the son of Drupadafootnote{Named Dhṛishṭa-dyumna.}.
+</details>
 </details>
 
 </div>
@@ -142,9 +147,29 @@ starts from 2.10.
 सर्वाभिशङ्कित्वेनातिदुष्टाशयत्वादिति भावः।
 </details>
 
+
 <details><summary>रामरायः - ३</summary>
 
 **पश्येति**। हे आचार्य! **धीमता** बुद्धि-शालिना तव शिष्येण द्रुपद-पुत्रेण धृष्टद्युम्नेन सेना-पतिना **व्यूढां** व्यूहाकारेण स्थापितां **महतीम्** अधिकाम् प्रबलां वा पाण्डु-पुत्राणां सम्बन्धिनीम् एतां पुरो-वर्तिनीं **चमूं** सेनां पश्य ॥३॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+"O teacher, look at this grand army of the sons of Pându, marshalled by thy talented pupil, the son of Drupada.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+उवाच मधुसूदन इत्यत्र श्रीभगवानुवाचेति यथा तथात्रापि दुर्योधन उवाचेति निवेशनीयम् । परं तथा पाठो न दृश्यते तत्प्रमाणादिकम् । पश्यैतामिति । हे आचार्य, धीमता सूक्ष्मबुद्धिना तव शिष्येनेति गूढाभिसंधीदं वचनम् । द्रुपदपुत्रेण धृष्टद्युम्नेन व्यूढां शकटपद्माद्याकारेण संभावितामतएव महतीं द्रष्टृणां स्तोत्रार्हा पाण्डुपुत्राणां चमूं सेनामेतामदूरवर्तिनीं पश्य । योद्धृतेजोबलपौरुषसन्नाहसमुज्जृम्भितां विलोकयेत्यर्थः ।  
+योद्धृतेजोबलपौरुषसन्नाहमेव प्रकटयति त्रिभिः—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+हे आचार्य ! तव शिष्यो धीमान्द्रुपदपुत्रः शस्त्रास्त्रविद्यापारीणत्वेन धृष्टद्युम्न इति प्रख्यातकीर्त्तिः, तेन व्यूढां व्यूहरचनया ऽधिष्ठितां दिगन्तविश्रान्तपराक्रमवतो युष्मदादीनलक्षीकृत्य धैर्येण व्यवस्थितां महतीम् अनेकाक्षौहिणीजुष्टामेतामक्षोभ्यां पाण्डुपुत्राणां चमूं पश्य यथावदवलोकयेत्यर्थः ।  
+परपक्षे शूराणां विद्यमानत्वात्ते नोपेक्षणीया इति स्वाचार्यं प्रत्याह —  
+अत्रेति । अत्र परसेनायाम् अस्मदपारभीकरधनुर्धरत्वात् महान् इषुरास्ते ऽस्मिन्धनुषीति इष्वासः येषां ते महेष्वासाः, पक्षद्वयविदितपराक्रमाभ्यां भीमार्जुनभ्यां युधि समाः तुल्याः निर्भयान्तरङ्गत्वेन तृणीकृतपरपक्षाः शूराः राजानः वर्तन्ते ॥ ३- ॥  
+परपक्षानुरागिणो राज्ञो विज्ञापयति—युयुधान इत्यादिना सर्व एव महारथा इत्यन्तेन ।
 </details>
 </details>
 
@@ -164,6 +189,11 @@ starts from 2.11.
 ॥1.3॥ Sri Jayatirtha did not comment on this sloka. The commentary
 starts from 2.11.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+“Behold this mighty host of the sons of Pandu, O Acharya, which is arrayed by Drupada's son, thy intelligent pupil.
+</details>
 </details>
 
 </div>
@@ -173,7 +203,13 @@ starts from 2.11.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥1.2 1.9॥ किं वा अनेन बहुपरिगणनेन +++(K omits बहु )+++। इदं तावद्वस्तुतत्त्वम् इत्याह ।
+[[अग्रे व्याख्यातम्]]
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+पश्यैतां पाण्डुपुत्राणामाचार्य महतीं चमूम् ।  
+व्यूढां द्रुपदपुत्रेण तव शिष्येण धीमता ॥ ३ ॥
 </details>
 </details>
 
@@ -251,6 +287,11 @@ marshalled in a military array by Drupada's son, your intelligent pupil.
 1.3 पश्य behold; एताम् this; पाण्डुपुत्राणाम् of the sons of Pandu;
 आचार्य O Teacher; महतीम् great; चमूम् army; व्यूढाम् arrayed;
 द्रुपदपुत्रेण son of Drupada; तव शिष्येण by your disciple; धीमता wise.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+"Behold, O preceptor, this vast army of the Pāṇḍavas arrayed by the son of Drupada, your gifted disciple.
 </details>
 </details>
 

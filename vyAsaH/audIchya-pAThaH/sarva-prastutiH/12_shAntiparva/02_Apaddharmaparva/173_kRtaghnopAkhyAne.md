@@ -29,6 +29,11 @@ title_full = "173 राजधर्मा और गौतमका पुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'The Rakshasa king then caused a funeral pyre to be made for that prince of cranes and adorned it with jewels and gems, and perfumes, and costly robes. Setting fire to it with the body of that prince of birds, the mighty chief of the Rakshasas caused the obsequial rites of his friend to be performed according to the ordinance.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्चितां बकपतेः कारयामास राक्षसः।  
@@ -80,6 +85,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At that time, the auspicious goddess Surabhi, the daughter of Daksha, appeared in the sky above the place where the pyre had been set up. Her breasts were full of milk.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् काले च सुरभिर्देवी दाक्षायणी शुभा।  
@@ -99,6 +109,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From her mouth, O sinless monarch, froth mixed with milk fell upon the funeral pyre of Rajadharman. At this, the prince of cranes became revived.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +135,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Rising up, he approached his friend Virupaksha, the king of the Rakshasas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संजीवितस्तेन बकराजस्तदानघ ।  
@@ -139,6 +159,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At this time, the chief of the celestials himself came to the city of Virupaksha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +190,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Addressing the Rakshasa king, Indra said, 'By good luck, thou hast revived the prince of cranes.' The chief of the deities further recited to Virupaksha the old story of the curse denounced by the Grandsire upon that best of birds named Rajadharman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +235,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Addressing; the king he said, 'Once on a time, O monarch, this prince of cranes absented himself from the region of Brahman (when his presence was expected).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +282,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In wrath the Grandsire said unto this prince of birds, 'Since this vile crane hath not presented himself today in my assembly, therefore, that wicked-souled one shall not soon die (so as to be able to leave the earth).' In consequence of these words of the Grandsire, the prince of cranes, though slain by Gautama, has come back to life, through the virtue of the nectar with which his body was drenched.' After Indra had become silent, Rajadharman, having bowed unto the chief of the celestials, said 'O first of gods, if thy heart be inclined towards me for grace, then let my dear friend Gautama be restored to life!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजधर्मा बकः प्राह प्रणिपत्य पुरन्दरम्।  
@@ -274,6 +314,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of his, Vasava, O foremost of men, sprinkled nectar over the Brahmana Gautama and restored him to life.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य वाक्यं समादाय वासवः पुरुषर्षभ ॥ १२ ॥  
@@ -300,6 +345,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The prince of cranes, approaching his friend Gautama, who still bore on his shoulders the load of gold (that he had got from the king of the Rakshasas) embraced him and felt great joy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सभाण्डोपस्करं राजंस्तमासाद्य बकाधिपः ॥ १३ ॥  
@@ -325,6 +375,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Rajadharman, that prince of cranes, dismissing Gautama of sinful deeds, together with his wealth, returned to his own abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +433,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At the due hour he repaired (the next day) to the Grandsire's region. The latter honoured the high-souled bird with such attentions as are shown to a guest. Gautama also, returning to his home in the village of the hunters, begot many sinful children upon his Sudra wife.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गौतमश्चापि सम्प्राप्य पुनस्तं शबरालयम्।  
@@ -406,6 +466,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A heavy curse was denounced upon him by the gods to the effect that having begotten, within a few years, upon the body of his remarried wife many children that ungrateful sinner should sink into a terrible hell for many years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शापश्च सुमहांस्तस्य दत्तः सुरगणैस्तदा।  
@@ -433,6 +498,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All this, O Bharata, was recited to me formerly by Narada. Recollecting the incidents of this grave story, O bull of Bharata's race, I have recited to thee all its details duly. Whence can an ungrateful person derive fame? Where is his place? Whence can he have happiness? An ungrateful person does not deserve to be trusted. One that is ungrateful can never escape. No person should injure a friend. He that injures a friend sinks into terrible and everlasting hell. Every one should be grateful and every one should seek to benefit his friends. Everything may be obtained from a friend. Honours may be obtained from friends. In consequence of friends one may enjoy various objects of enjoyment. Through the exertions of friends, one may escape from various kinds of danger and distress.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +553,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that is wise would honour his friend with his best attentions. An ungrateful, shameless, and sinful wight should be shunned by those that are wise.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रद्रोहो न कर्तव्यः पुरुषेण विशेषतः।  
@@ -522,6 +597,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One that injures his friends is a wretch of his race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +648,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such a sinful wight is the vilest of men. I have thus told thee, O foremost of all virtuous men, what the characteristics are of that sinful wretch who is stained by ingratitude and who injures his friend. What else dost thou wish to hear?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष धर्मभृतां श्रेष्ठ प्रोक्तः पापो मया तव।  
@@ -592,6 +677,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words spoken by the high-souled Bhishma, Yudhishthira, O Janamejaya, became highly gratified.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

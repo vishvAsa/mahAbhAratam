@@ -40,6 +40,11 @@ title = "08 मय्येव मन"
 
 12.8 'Focus your mind on Me alone,' on account of My being the unsurpassed end of human endeavour and on My being easily attainable without delay. Focus your mind in meditation on Me alone. Let your Buddhi 'enter into Me,' strengthened by the conviction that I alone am the supreme object to be attained. Then you will 'live in Me alone,' i.e., You will live in Me alone immediately after focusing your mind on Me by forming the conviction that I alone am the supreme object to be attained.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'In Me alone rest thy manas,footnote{Līla-vibhūtimatvam (Vide Śrutaprakāśikāchārya's commentary on Śaraṇāgati-gadya).} into me let thy buddhifootnote{Supreme Love is Intense Love resulting in God-vision =pārām bhaktim.} enter; in me alone shalt thou thence doubtless abide.'
+</details>
 </details>
 
 </div>
@@ -114,6 +119,7 @@ eva, alone.
 ऊर्ध्वमित्यत्र संध्यभावः श्लोकपूरणार्थः।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 मयीति। यत एवं मय्यावेशितचेतसां तेषामहं मृत्युसंसारसागरात् समुद्धर्ता, तस्मादित्यर्थः। मनोबुद्ध्योरपौनरुक्त्यायाह— सङ्कल्पेति। एकमेवान्तःकरणं संशयनिश्चयगर्वस्मरणात्मकचतुर्विधवृत्तिभेदात् क्रमेण मनोबुद्ध्यहङ्कारचित्तशब्दैरुच्यते, तत्र सङ्कल्प- विकल्पौ संशयः, बुद्धिमिति निश्चयात्मिकामित्यर्थः। इदमेवाह— अध्यवसायं कुर्वतीमिति। अध्यवसायो निश्चयः। तत इति। मयि मनोबुद्ध्योर्निवेशनादित्यर्थः। अत ऊर्ध्वं मय्येव निवसिष्यसि। ननु कथमाधाराधेयभाव एकस्यैवात्मनः? इत्यत आह— मदात्मनेति। मत्स्वरूपेण तव स्थितिरेव मयि वासस्तवेति विवक्षितेति भावः[^१_५६८]। यद्यपि देहपातात् प्रागपीश्वरस्वरूपेणैव जीवः स्थितः, जीवेश्वरयोश्चैतन्यरूपत्वात् , तथापि जीवन्मुक्तिदशायां कदाचिद् देहादितादात्म्याध्यासः स्यादिति न सर्वदा जीवस्येश्वरात्मना स्थितिः, विदेहकैवल्ये तु देहाद्यभावात्, अज्ञानस्य च नष्टत्वान्न देहाद्यभिमान इति तदा सर्वदाऽपि जीवस्येश्वररूपेण स्थितिः स्यात्। अत एव विदेहकैवल्यस्यापुनरावर्तित्वम्। अयं चार्थ एवकारेण ज्ञाप्यते। अत ऊर्ध्वं मयि निवसिष्यस्येव, न तु पुनरागमिष्यसीत्यर्थात्। यद्वा मय्येव निवसिष्यसि, न तु देहादिसंसार इत्यर्थात्। तथा चात ऊर्ध्वं सर्वदाऽपि मय्येव निवसिष्यस्येवेति फलितार्थः।  
@@ -123,6 +129,23 @@ eva, alone.
 न च विश्वरूपोपासनमात्रादेव परमपदप्राप्तिरत्राभिधीयत इति वाच्यम् ; ज्ञानादेव मुक्तिरित्येतदर्थप्रतिपादकश्रुतिस्मृत्यादि- विरोधात्। अज्ञानकृतस्य संसारस्य ज्ञानं विना नाशायोगात्। ईश्वरोपासनस्य च क्रियात्वेनाज्ञानाविरोधित्वाद् विश्वरूपेश्वरोपासकानां नाहं ब्रह्मेति, अहमज्ञ इति, अहं मनुष्यः संसारीति चाज्ञानदर्शनात्। विश्वरूपे च देहे तेषामीश्वरभ्रान्तिदर्शनात्। तस्माद् विश्वरूपोपासकानामपि ज्ञानद्वारैव मोक्षः॥ ८॥
 
 [^१_५६८]: ‘वशीकृते मनस्येषां सगुणब्रह्मशीलनात्। तदेवाविर्भवेत् साक्षादपेतोपाधिकल्पनम्॥’ इति न्यायात् सगुणनिष्ठाऽपि अन्ते निर्गुणब्रह्मभाव एव पर्यवस्यतीति भावः।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Fix thy mind in Me exclusively apply thy reason to Me. Thou shalt no doubt live in Me alone hereafter.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मय्येवेति । मकारं प्रयुज्य संधिः कर्तुं शक्यते, तथापि स्वस्य बहुव्याकरणज्ञत्वप्रकाशनार्थमत ऊर्ध्वमित्युक्तम् । मय्येव विश्वरूपे सगुणे नतु निराकारे केवलेऽक्षरे मदुपास्त्या विना तज्ज्ञानस्य तदुपास्तेश्चातिदुर्लभत्वात् । मन आधत्स्व सर्वत्र वृत्तेर्विषयं मामेव कुरु नतु शब्दादिकमित्यर्थः । किंच मय्येवोक्तलक्षणे बुद्धिं वस्तुतत्त्वावधारणशीष्ठामन्तःकरणवृत्तिं विशेषात्मिकां निवेशय । इदं सर्वं ब्रह्मैवेति निश्चयवत्या बुद्ध्या सदा मामनुसंधेहीत्यर्थः । अत ऊर्ध्वं निर्विशेषज्ञानं प्राप्य तद्बलेन देहसंबन्धमुत्सृज्य निर्विशेषात्मना मय्येव निर्विशेषे परे ब्रह्मणि निवसिष्यसि विदेहकैवल्यं प्राप्स्यसि । नास्त्यत्र संशयः । मद्भक्तस्य तव प्रतिबन्धासंभवात् कैवल्यं सिध्यति वा न वेति संदेहो न कर्तव्यः किंतु मदेकाश्रयस्य मदुपास्त्या चित्तशुद्धिस्तया ज्ञानं तेन विदेहकैवल्यं च निष्प्रत्यूहेनैव सिध्यतीत्यर्थः ।  
+विश्वरूपोपासनमनेकविपरीतप्रत्ययकोटिप्रतिबन्धकमुक्तरीत्या कर्तुमशक्तानामतिमन्दप्रज्ञानां साधनान्तराण्युपदिशति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मयीति । विश्वरूपे मय्येव संकल्पविकल्पात्मकं मनः आधत्स्व । मयि निश्चयात्मिकां बुद्धिं निवेशय । त्वयि मनोबुद्धिस्थापनेन किं मे स्यादिति तत्राह—निवसिष्यसीति । एवं मयि मनोबुद्धिनिवेशनं कुर्वंस्त्वं मत्प्रसादलब्धज्ञानो भूत्वा अतो देहपतनादूर्ध्वं मय्येव परमात्मनि निवसिष्यसि मद्रूपो भविष्यसि । नास्मिन्नर्थे संशयः कर्तव्यः ।  
+एवं कर्तुं न शक्नोषि यदि तदा अभ्यासयोगं वा कुर्वित्याह—
 </details>
 </details>
 
@@ -139,6 +162,13 @@ eva, alone.
 <details><summary>जयतीर्थः</summary>
 
 ॥12.8॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+On Me alone fix thy mind, in Me let your reason abide; thereafter, no doubt, thou shalt live in Me alone.
+
+i.e., attain to the state of perfect blissfulness unassailed by misery.
 </details>
 </details>
 
@@ -173,6 +203,45 @@ eva, alone.
 <details><summary>शङ्करनारायणः</summary>
 
 12.6-8 Ye tu etc. upto asthitah. Those who renounce all (all actions) in Me according to the instruction related above - of them I am the redeemer from all the afflictions like obstacles \[on the way to realisation\] etc. The act of causing the mind to enter \[into the Supreme\] has been explained (under XII, 2 above). Therefore, this alone is the highest form of Yoga, because it is natural. Hence \[I have said\] in my Hymn : 'If, during \[one's\] concentration, reflecting with high esteem and remaining in a \[particular\] posture, and the best process (karana), a person causes a certain awakening to shine forth, that is not the Consciousness of Yours (i.e. of the Goddess) that rises up perennially and flows with its own (unadulterated) taste; for, here (in the former) too the presence of the triad is distinctly felt. On the other hand, when \[glowing\] without fuel; holding to its independence; following horripilation, \[bodily\] shake and tears, \[all\] breaking forth spontaneously; and clearly assuming the indifference \[even\] to the body; the awakening fire of Consciousness suddely shines, on its own accord simultaneously; then alone, O Goddess, that body of Yours, the mightly Lord (Mahesa) is realised - a body which is devoid of \[all\] supports, and which breaks the bondage of the dependent.' And so on.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मय्येव मन आधत्स्व मयि बुद्धिं निवेशय ।  
+निवत्स्यसि त्वं मय्येव योगमुत्तममास्थितः ॥ ८ ॥
+
+इह सर्वक्षेत्रज्ञानां मनोबुद्धिनिबन्धनाः  
+सर्वार्थसंविदः । तथाहि मनोऽवस्था द्विप्रकारा,  
+स्वतन्त्रविकल्पात्मिका पूर्वानुभूतस्मरणरूपविकल्पात्मिका च । सा  
+च द्विविधा, जागरस्वप्नभेदात् । एवं सर्वत्रैव । बुद्धिवृत्तिस्तु  
+निश्चयात्मकत्वात् निर्विकल्पेत्येवं स्थिते मय्येव एकस्मिन् परमार्थसति  
+नित्योदितनिर्मलचित्प्रकाशस्वरूपे परमात्मनि यथोक्तस्वरूपं मन  
+आधत्स्व संनिवेशय । यत् यत् मनसा विकल्पयसि तत् तत् मदात्मकत्वेन  
+जानीहि । तथा बुद्धिं यथोक्तस्वरूपां मयि एव यथोक्तस्वरूपे  
+निवेशय
+
+प्. २७०) समर्पय यद्यत् बुद्ध्या निश्चिनुषे, तत् मदात्मकत्वेन जानीहि ।  
+अयमत्र तात्पर्यार्थः यो योऽर्थो विकल्प्यमानो निश्चीयमानो वा तेन  
+तेन रूपेण संवेद्यते, स संवेद्यमानत्वादेव  
+संवित्प्रकाशादभिन्नः । संविदात्मकश्च प्रकाशो ममैव  
+पारमार्थिकस्य एकस्य संवेदितुरव्यभिचारी धर्म इति वास्तवेन  
+रूपेण सर्वे भावाः सर्वासु अवस्थासु मदात्मका एव, केवलं  
+मायाव्यामोहितो लोकस्तानिदन्तया व्यवच्छिनत्ति । त्वं तु  
+सम्यग्ज्ञानोपदेशेन प्रथमं प्रसारितबुद्धिस्ततो योग्यतातिशयात्  
+साक्षात् मत्स्वरूपमनुभावितः सन् सर्वासु अवस्थासु सर्वभावान्  
+परमार्थतो मत्प्रकाशकत्वेन एव परिमृशसि, इत्येवंविधमिमम्  
+उत्तमं योगान्तरापेक्षया प्रकृष्टं योगं समाधिम् आस्थितः  
+समाश्रितः सन्, मय्येव परमात्मनि निवत्स्यसि स्थितिं लप्स्यसे  
+मदभेदमाप्स्यसीत्यर्थः । अस्य हि कर्मयोगस्य  
+यथोक्तज्ञानसंस्कृतविहितकर्मानुष्ठानमात्रसाधनत्वात् सर्वथा  
+सर्वदा सर्वत्र सुसंपूर्णरूपत्वेन अनुभूयमानत्वात्  
+दीर्घकालनैरन्तर्यादासेव्यमानक्रमसूक्ष्मबहुविधानुष्ठाननिष्  
+णातया अंशांशिकया कदाचित्  
+कथञ्चिदनुभवनीयस्वरूपादभ्यासयोगादुत्तमत्वमिति ॥ ८ ॥
+
+एवं मुख्यं भगवत्स्वरूपोपासाक्रमं प्रतिपाद्य, सर्वस्य  
+कस्यचित् तत्र पात्रतामर्जुनवदसंभावयन्नर्जुनोपदेशेनैव  
+उपायान्तराभ्यनुज्ञामाह -
 </details>
 </details>
 
@@ -258,6 +327,16 @@ and without doubt thou shalt live hereafter in Me alone.
 alone; अतः ऊर्ध्वम् hereafter; न not; संशयः doubt.Commentary Fix thy mind means thy purposes and thoughts in Me the Lord in the Cosmic Form.
 Give up entirely all thoughts of sensual objects. Fix in Me thy intellect also -- the faculty which resolves and determines.What will be the result then Thou shalt undoubtedly live in Me as Myself. O Arjuna;
 of this there is no doubt whatsoever.The Yoga of meditation is described in this verse. (Cf.VIII.7X.9XI.34XVIII.65)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Fix your mind on Me alone, let your intellect rest in Me, you will live in Me alone hereafter; there is no doubt (about it).
+</details>
+
+<details><summary>Telang</summary>
+
+Place your mind on me only; fix your understanding on me. In me you will dwell hereafter, (there is) no doubt.
 </details>
 </details>
 

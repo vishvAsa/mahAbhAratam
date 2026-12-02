@@ -31,6 +31,11 @@ title_full = "031 राजा अम्बरीषकी गायी हु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The Brahmana said, 'There are three foes in the world. They are said to be ninefold, agreeably to their qualities. Exultation, satisfaction, and joy,--these three qualities appertain to Goodness. Cupidity, wrath, and hatred, these three qualities are said to appertain to Passion. Lassitude, procrastination, and delusion, these three qualities appertain to darkness. Cutting these with showers of arrows, the man of intelligence, free from procrastination, possessed of a tranquil soul, and with his senses under subjection, ventures to vanquish others.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयो वै रिपवो लोके नवधा गुणतः स्मृताः।  
@@ -91,6 +96,11 @@ _ब्राह्मणने कहा—_ देवि! इस संसा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this connection, persons conversant with (the occurrence of) ancient cycles recite some verses which were sung in days of old by king Amvarisha who had acquired a tranquil soul.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र गाथाः कीर्तयन्ति पुराकल्पविदो जनाः।  
@@ -116,6 +126,11 @@ _ब्राह्मणने कहा—_ देवि! इस संसा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When diverse kinds of faults were in the ascendant and when the righteous were afflicted, Amvarisha of great fame put forth his strength for assuming sovereignty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +177,11 @@ _ब्राह्मणने कहा—_ देवि! इस संसा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Subduing his own faults and worshipping the righteous, he attained to great success and sang these verses.--I have subdued many faults. I have killed all foes. But there is one, the greatest, vice which deserves to be destroyed but which has not been destroyed by me! Urged by that fault, this Jiva fails to attain to freedom from desire. Afflicted by desire, one runs into ditches without knowing it. Urged by that fault, one indulges in acts that are forbidden. Do thou cut off, cut off, that cupidity with sharp-edged swords. From cupidity arise desires. From desire flows anxiety.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयिष्ठं विजिता दोषा निहताः सर्वशत्रवः।  
@@ -181,6 +201,11 @@ _ब्राह्मणने कहा—_ देवि! इस संसा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The man who yields to desire acquires many qualities that appertain to passion. When these have been acquired, he gets many qualities that appertain to Darkness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +259,11 @@ _ब्राह्मणने कहा—_ देवि! इस संसा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In consequence of those qualities, he repeatedly takes birth, with the bonds of body united, and is impelled to action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोभाद्धि जायते तृष्णा ततश्चिन्ता प्रवर्तते।  
@@ -263,6 +293,11 @@ _ब्राह्मणने कहा—_ देवि! इस संसा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Upon the expiration of life, with body becoming dismembered and scattered, he once meets with death which is due to birth itself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +329,11 @@ _ब्राह्मणने कहा—_ देवि! इस संसा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence, duly understanding this, and subduing cupidity by intelligence, one should desire for sovereignty in one's soul. This is (true) sovereignty. There is no other sovereignty here. The soul, properly understood, is the king.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादेतं सम्यगवेक्ष्य लोभं  
@@ -320,6 +360,17 @@ _ब्राह्मणने कहा—_ देवि! इस संसा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even these were the verses sung by king Ambarisha of great celebrity, on the subject of sovereignty which he kept before him,--that king who had cut off the one foremost fault viz., cupidity.'" [^g14_14_31_1_n1] [^g14_14_31_1_n2] [^g14_14_31_1_n3]
+
+[^g14_14_31_1_n1]: Praharsha, rendered 'exultation', is explained by Nilakantha as the joy that is felt at the certainty of attaining what is desired. Priti is that satisfaction which is felt when the object desired is attained. Ananda is what arises while enjoying the attained object.
+
+[^g14_14_31_1_n2]: The sense seems to be this. Having first conquered the internal foes mentioned, the man of intelligence, bent on effecting his deliverance, should then seek to vanquish all external foes standing in his way.
+
+[^g14_14_31_1_n3]: Nilakantha explains that dosha here refers to attachment, cupidity and the rest; while Sadhu implies not men but the virtues of tranquillity and the rest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

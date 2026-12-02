@@ -41,6 +41,11 @@ title = "30 प्रकृत्यैव च"
 13.30 When he perceives that 'all acts are performed by the Prakrti' in the manner previously stated in, 'Prakrti is said to be the cause of agency to the body and sense-organs' (13.20), and perceive also that
 'the self, being of the form of knowledge, is not the doer,' and that the self's conjunction with the Prakrti, Its direction of the body and Its experiences of happiness and misery are the result of ignorance of the nature of Karma - then indeed he perceives the pure self.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘When he percieves the diversity of existence centred in the unity; that from thence (unity) alone is expansion, then doth he attain to brahma (soul).’
+</details>
 </details>
 
 </div>
@@ -142,6 +147,7 @@ other words that very true knowledge:
 प्राक्।
 </details>
 
+
 <details><summary>रामरायः - ३०</summary>
 
 प्रकृत्येति। स्वेषामात्मनां गुणाः सत्त्वादयस्तत्प्रयुक्ता अन्ये च ज्ञानादयः। कर्माण्यदृष्टाख्यानि। तेषां वैलक्षण्यं वैषम्यं तत्प्र- युक्तो यो भेदस्तेन भिन्नेषु। भिन्ना एवात्मानः, परस्परभिन्नगुणकर्माश्रयत्वाद् घटादिवदिति प्रयोगः। एवं भिन्नेष्वात्मसु विषये एकेश्वरात्मदर्शनं पूर्वोक्तमयुक्तमेव। मिथ्याज्ञानरूपत्वादिति भावः। सर्वशः कर्माणि प्रकृत्यैव च क्रियमाणानि यः पश्यति स तदात्मानमकर्तारं पश्यति। तदेति पदच्छेदे यदेति शेषः। भगवतः प्रत्यगभिन्नपरमात्मनः सम्बन्धिनी। प्रकृत्यैवेत्येवकारार्थमाह— नान्येनेति। नात्मनेत्यर्थः। प्रकृत्यात्मभ्यामन्यस्याभावात्। ननु देहादिभिः कर्मणां क्रियमाणत्वात् कथं प्रकृत्येत्युक्तम्? अत आह— महदिति। महत्वबुद्धिः[^१_७२४]। आदिपदान्मनइन्द्रियदेहग्रहणम्। महदादीनि च कार्यकरणानि च महदादिकार्यकरणानि तेषामाकारः स्वरूपं तेन परिणतया परिणामं प्राप्तया। कार्यकरणसङ्घातात्मिकयेति यावत्। स्थूलसूक्ष्मशरीरद्वयरूपप्रकृत्येति भावः। कर्माणि त्रिविधानि वाचिकमानसिककायिकभेदादित्यभिप्रेत्याह— वागिति। वाचा मनसा कायेन चारब्धुं शक्यानि योग्यानि वा वाङ्मनःकायारभ्याणि भाषणमननगमनादीनि। सर्वप्रकारैरिति। सर्वथेत्यर्थः। सर्वविधानीति यावत्। बहुभिर्ज्ञानसाधनमार्गैरिति वा। उपलभते जानाति। स पूर्वोक्तश्चासावात्मा तदात्मा[^२_७२४], तं तदात्मानम्। कुतो ह्यकर्तृत्वम्? अत आह— सर्वोपाधिविवर्जितमिति। मनोवागाद्युपाधिप्रयुक्त- त्वान्मननादिकर्तृत्वस्येति भावः। परमार्थं सत्यमात्मानं द्रष्टुं शीलमस्येति परमार्थदर्शी। आत्मविदिति यावत्। यथार्थदर्शीति वा। ये त्वात्मानं कर्तारं पश्यन्ति, ते तु विपरीतदर्शिन एवेति भावः। निर्गुणस्य सत्त्वादिगुणरहितस्य। अत एवास्य गुणप्रयुक्तो भेदो न सम्भवतीति भावः। अकर्तुरिति। अत एवास्य कर्मप्रयुक्तो भेदो न सम्भवतीति भावः। नापि स्वरूपप्रयुक्तो भेदोऽस्येत्याह— निर्विशेषस्येति। एवंविधस्यात्मनः आकाशस्येव भेदे प्रमाणानुपपत्तेः प्रमाणाभावादित्यर्थः। भेदे यत् प्रमाणं परैरुपन्यस्तमसच्छास्त्रादि- रूपम् , तस्य अनुपपत्तेः अयुक्तत्वादिति वाऽर्थः। तस्मान्नास्ति स्वगुणकर्मवैलक्षण्यभेदभिन्नत्वमात्मनः, प्राकृतगुणादीनामात्म- सम्बन्धित्वाभावात्। 
@@ -157,6 +163,23 @@ other words that very true knowledge:
 [^१_७२५]: अत्र ‘स्वगुणकर्मवैलक्षण्यभेदभिन्नेषु आत्मसु’ इति भाष्ये इत्यर्थः। 
 
 [[७२५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When a man realises the whole variety of beings as resting in the One, and as an evolution from that (One) alone, then he becomes Brahman.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+प्रकृत्यैवेति । प्रकृतिस्त्रिगुणात्मिका माया देहेन्द्रियप्राणमनोबुद्ध्यादिरूपेण परिणता कार्यकारणकर्तृत्वे हेतुरित्युक्तलक्षणा या तया प्रकृत्यैव । एवकारोऽन्ययोगव्यवच्छेदार्थः । कर्माणि श्रवणदर्शनस्पर्शनवचनादानविसर्गादीनि सर्वशः सर्वप्रकारैर्विहितानि प्रतिषिद्धानि च सर्वाणि क्रियमाणानि चकारात्तत्फलानुभूतिं च तयैव क्रियमाणानि यः पश्यति श्रुतियुक्त्यनुभूतिभिरात्मानात्मनोः प्रकृतिपुरुषयोः स्वरूपमुक्तरीत्या सम्यग्विद्रिच्यानात्मनः सकाशादात्मनः स्वरूपं मुञ्जादिषीकामिव पृथग्विभक्तं स्वात्मत्वेन साक्षाद्विज्ञाय तदात्मना सदा स्थितवतो ब्रह्मविद्यतेरव स्वतो विभक्तया प्रकृत्यैव सर्वाणि कर्माणि क्रियमाणान्युपलभ्यन्ते तयैव क्रियमाणा तत्फलानुभूतिरप्युपलभ्यते नान्यस्य । एवमात्मानात्मविवेकज्ञानशक्त्या प्रकृतिकर्तृतामेव सर्वचेष्टां फलानुभूतिं च तथाशब्दश्वार्थस्तथात्मानमकर्त्तारं चाभोक्तारं निष्क्रियं नित्यकूटस्थं साक्षाद्यो यतिः पश्यति स एव स्वानुभूत्या प्रत्यग्दृष्ट्या ब्रह्मादिस्तम्बान्तेषु भूतेषु सर्वत्रात्मानमकर्तारमभोक्तारं सर्वोपाधिविनिर्मुक्तं सममेकरसमेव पश्यति तेन परां गतिं च याति नान्य इत्यर्थः । श्लोकत्रयेणापि सर्वभूतस्थमात्मानमिति श्रुतन्र्यायेन साक्षात्सर्वभूतेष्वात्मानं सममेव पश्यतो यतेर्मुक्तिरिति सूचितं भवति ।  
+ननु ऽसमं सर्वेषु भूतेषुऽ इति, ऽसमं पश्यन् हि सर्वत्रऽ इति भूतानामात्मनश्चाधाराधेयत्वप्रतिपत्तौ सत्यां द्वैतमेवापतति कथमेवं द्वैतदर्शिनस्ततो याति परांगतिमिति कैवल्यसिद्धिः प्रतिपाद्यत इत्याशङ्कायाम् । न । केदारे कल्पितसेतूनामन्तराले भूमिस्तिष्ठति सेतवोपि भूमावेव तिष्ठन्ति विचार्यमाणे भूमयः सेतवोपि सर्वं मृदेव भवति यथा, तथा कल्पितभूतेष्वात्मा तिष्ठति भूतान्यप्यात्मनि तिष्ठन्ति श्रुतियुक्तिभिर्विचार्यमाणे सर्वमात्मैव भवत्यत आत्मव्यतिरिक्तवस्त्वभावादात्मैकत्वदर्शनं विदुषः संभवति तेन ब्रह्मसंपत्तिश्चेति बोधयति-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+प्रकृत्येति । त्रिगुणात्मिका प्रकृतिः भगवतो माया ऽमायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम्ऽ इत्यादिश्रुतेः । तया कार्यकारणरूपेण परिणतया प्रकृत्यैव च सर्वशः सर्वप्रकारैः मनोवाक्कायारभ्याणि कर्माणि क्रियमाणानि नात्मनेति यः पश्यति स परमार्थदर्शी । यथा प्रकृतिं काम्यादिकर्महेतुत्वेन पश्यति तथा सर्वोपाधिविनिर्मुक्तं क्षेत्रज्ञं स्वात्मानमकर्तारं पश्यति ब्रह्मात्मनो निर्गुणत्वेन प्रकृतिप्राकृतास्पृष्टत्वादकर्तृत्वाद्युपपद्यतेतरामित्यर्थः ।  
+पुनरपि सम्यग्दर्शनफलं विधाऽन्तरेण व्यनक्ति—
 </details>
 </details>
 
@@ -176,6 +199,11 @@ other words that very true knowledge:
 स आत्मानमकर्तारं पश्यतीति कश्चिदन्वयमाह; तदसत् तथाशब्दवैयर्थ्यापत्तेरिति
 भावेनान्यथाऽऽह -- **आत्मानं चे**ति। स पश्यति परमेश्वरम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+When he properly perceives the separateness of souls from each other and from Hari, and the soul’s abiding in the One (i.e., in Hari alone) and from Him alone the expansion,—he then attains to Brahman.
+</details>
 </details>
 
 </div>
@@ -191,6 +219,22 @@ other words that very true knowledge:
 <details><summary>शङ्करनारायणः</summary>
 
 13.30 Prakrtya etc. He whose firm conviction is of this nature 'The Material Cause alone performs (or creates) this; I do nothing' - he, though he performs (or creates) all, does not perform (or create) anything \[in fact\]. In this manner, is the absence of doership in him.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+कश्च एवंविधं परमात्मस्वरूपं पश्यतीत्याह -
+
+प्रकृत्यैव हि कर्माणि क्रियमाणानि सर्वशः ।  
+यः पश्यति तथात्मानमकर्तारं स पश्यति ॥ २९ ॥
+
+प्रकृतिश्चेतनाचेतनविभागेन परापररूपा  
+प्राक्प्रतिपादितद्विप्रकारा परमेश्वरेच्छावशादेव  
+क्षेत्रक्षेत्रज्ञभावेन अनादिना संबन्धेन संबद्धा सती  
+सर्वमिदं जगच्चित्रं विरचयति । तथाच सप्तमेऽध्याये  
+द्विप्रकारायाः प्रकृतेः स्वरूपं प्रतिपाद्य उक्तम्
+
+एतद्योनीनि भूतानि सर्वाणीत्युपधारय । (७ । ६)
 </details>
 </details>
 
@@ -269,6 +313,16 @@ other words that very true knowledge:
 being performed; सर्वशः all; यः who; पश्यति sees; तथा so also; आत्मानम्
 the Self; अकर्तारम् actionless; सः he; पश्यति sees.Commentary Nature is responsible for all activities. The Self is beyond all action. It is the silent witness only. He who experiences thus is the real seer or sage.He who knows that all actions proceeding from the five organs of knowledge;
 the five organs of action; the mind and the intellect are prompted by Nature and that the Self is actionless; really sees. He alone sees. He who identifies himself with the body; the mind and the senses and foolishly thinks that the Self is the actor is an ignorant man. He sees only with the physical eyes. He has no inner eye of intuition. The sky remains motionless but the clouds move across the sky. Even so the Self is actionless but Nature does everythin. The Self is destitute of any limiting adjunct. Just as there is no variety in ether; so also there is no variety in the Self. It is one homogeneous essence. It is free from any kind of characteristics. (Cf.III.27XIV.19XVIII.16)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When one sees the diversity of beings as abiding in the one (Prakriti) and their emanation from that one alone, then one becomes Brahman.
+</details>
+
+<details><summary>Telang</summary>
+
+He sees (truly), who sees (all) actions (to be) in every way done by nature alone, and likewise the self (to be) not the doer.
 </details>
 </details>
 

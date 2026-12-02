@@ -173,6 +173,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'Having made this compact with Dwapara, Kali came to the place where the king of the Nishadhas was. And always watching for a hole, he continued to dwell in the country of the Nishadhas for a long time. And it was in the twelfth year that Kali saw a hole. For one day after answering the call of nature, Naishadha touching water said his twilight prayers, without having previously washed his feet. And it was through this (omission) that Kali entered his person. And having possessed Nala, he appeared before Pushkara, and addressed him, saying, 'Come and play at dice with Nala. Through my assistance thou wilt surely win at the play. And defeating king Nala and acquiring his kingdom, do thou rule the Nishadhas.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाक्यमप्रतिनन्दन्तं भर्तारमभिवीक्ष्य सा ।  
@@ -186,6 +191,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पतिको अपनी बातका प्रसन्नतापूर्वक उत्तर देते न देख दमयन्ती लज्जित हो पुनः महलके भीतर चली गयी। वहाँ फिर उसने सुना कि सारे पासे लगातार पुण्यश्लोक राजा नलके विपरीत पड़ रहे हैं और उनका सर्वस्व अपहृत हो रहा है। तब उसने पुनः धायसे कहा—‘बृहत्सेने! फिर राजा नलकी आज्ञासे जाओ और वार्ष्णेय सूतको बुला लाओ। कल्याणि! एक बहुत बड़ा कार्य उपस्थित हुआ है’॥८—१०॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वार्ष्णेयं नलशासनात् इत्यत्र वार्ष्णेयं वृष्णिकुलोत्पन्नं सूतं सारथिम् ।
 </details>
 </details>
 
@@ -269,6 +279,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus exhorted by Kali, Pushkara went to Nala. And Dwapara also approached Pushkara, becoming the principal die called Vrisha. And appearing before the warlike Nala, that slayer of hostile heroes, Pushkara, repeatedly said, 'Let us play together with dice.' Thus challenged in the presence of Damayanti, the lofty-minded king could not long decline it. And he accordingly fixed the time for the play. And possessed by Kali, Nala began to lose, in the game, his stakes in gold, and silver, and cars with the teams thereof, and robes. And maddened at dice, no one amongst his friends could succeed in dissuading that represser of foes from the play that went on. And thereupon, O Bharata, the citizens in a body, with the chief councillors, came thither to behold the distressed monarch and make him desist. And the charioteer coming to Damayanti spake to her of this, saying, 'O lady, the citizens and officers of the state wait at the gate.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा च पुष्करस्याक्षाः पतन्ति वशवर्तिनः।  
@@ -297,6 +312,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou inform the king of the Nishadhas that the citizens have come here, unable to bear the calamity that hath befallen their king conversant with virtue and wealth.' Thereupon Bhima's daughter, overwhelmed with grief and almost deprived of reason by it, spake unto Nala in choked accents, 'O king, the citizens with the councillors of state, urged by loyalty, stay at the gate desirous of beholding thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृत्स्वजनवाक्यानि यथावन्न शृणोति च।  
@@ -318,6 +338,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It behoveth thee to grant them an interview.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +396,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 मिथुनं कुमारी कुमारं च । कुण्डिनं भीमस्य नगरम् ॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+रथमारोप्य मिथुनम् इत्यत्र मिथुनं स्त्रीपुंसरूपं पुत्रद्वयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -380,6 +410,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the king, possessed by Kali, uttered not a word in reply unto his queen of graceful glances, uttering thus her lamentations.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +476,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 वाहिना अश्वरथेन ॥२२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+वाहिना वाहवता रथेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -452,6 +492,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And at this, those councillors of state as also the citizens, afflicted with grief and shame, returned to their homes, saying, 'He liveth not.' And, O Yudhishthira, it was thus that Nala and Pushkara gambled together for many months, the virtuous Nala being always worsted.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

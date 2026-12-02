@@ -35,6 +35,13 @@ title_full = "147 लाक्षागृहका दाह और पाण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Jatugriha Parva continued)
+
+"Vaisampayana said, 'Seeing the Pandavas living there cheerfully and without suspicion for a full year, Purochana became exceedingly glad. And beholding Purochana so very glad, Yudhishthira, the virtuous son of Kunti, addressing Bhima and Arjuna and the twins (Nakula and Sahadeva) said, 'The cruel-hearted wretch hath been well-deceived. I think the time is come for our escape. Setting fire to the arsenal and burning Purochana to death and letting his body lie here, let us, six persons, fly hence unobserved by all!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तु दृष्ट्‌वा सुमनसः परिसंवत्सरोषितान्।  
@@ -97,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 षट्प्राणिन इति अन्यथा पलायनशङ्कया पुनरस्मदन्वेषणे मतिः स्यात्सा माभूदिति भावः ॥४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+षट् प्राणिनो निधायेह इत्यत्र एकां पुरोचनस्वसारं पञ्च तस्याः पुत्रान् इह दीप्यमानगेहे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -108,6 +120,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Then on the occasion of an almsgiving, O king, Kunti fed on a certain night a large number of Brahmanas. There came also a number of ladies who while eating and drinking, enjoyed there as they pleased, and with Kunti's leave returned to their respective homes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +153,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Desirous of obtaining food, there came, as though impelled by fate, to that feast, in course of her wanderings, a Nishada woman, the mother of five children, accompanied by all her sons. O king, she, and her children, intoxicated with the wine they drank, became incapable. Deprived of consciousness and more dead than alive, she with all her sons lay down in that mansion to sleep. Then when all the inmates of the house lay down to sleep, there began to blow a violent wind in the night. Bhima then set fire to the house just where Purochana was sleeping.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -167,6 +189,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the son of Pandu set fire to the door of that house of lac. Then he set fire to the mansion in several parts all around.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समन्ततो ददौ पश्चादग्निं तत्र निवेशने।  
@@ -197,6 +224,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then when the sons of Pandu were satisfied that the house had caught fire in several parts those chastisers of foes with their mother, entered the subterranean passage without losing any time. Then the heat and the roar of the fire became intense and awakened the townspeople. Beholding the house in flames, the citizens with sorrowful faces began to say, 'The wretch (Purochana) of wicked soul had under the instruction of Duryodhana built his house for the destruction of his employer's relatives. He indeed hath set fire to it. O, fie on Dhritarashtra's heart which is so partial.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +286,11 @@ _पुरवासी बोले—_ अहो! पुरोचनका अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He hath burnt to death, as if he were their foe, the sinless heirs of Pandu!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते विलपन्ति स्म वारणावतका जनाः।  
@@ -294,6 +331,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O, the sinful and wicked-souled (Purochana) who hath burnt those best of men, the innocent and unsuspicious princes, hath himself been burnt to death as fate would have it.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन निद्रोपरोधेन साध्वसेन च पाण्डवाः।  
@@ -316,6 +358,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'The citizens of Varanavata thus bewailed (the fate of the Pandavas), and waited there for the whole night surrounding that house. The Pandavas, however, accompanied by their mother coming out of the subterranean passage, fled in haste unnoticed. But those chastisers of foes, for sleepiness and fear, could not with their mother proceed in haste. But, O monarch, Bhimasena, endued with terrible prowess and swiftness of motion took upon his body all his brothers and mother and began to push through the darkness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तु राजेन्द्र भीमवेगपराक्रमः ।  
@@ -337,6 +384,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Placing his mother on his shoulder, the twins on his sides, and Yudhishthira and Arjuna on both his arms, Vrikodara of great energy and strength and endued with the speed of the wind, commenced his march, breaking the trees with his breast and pressing deep the earth with his stamp.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

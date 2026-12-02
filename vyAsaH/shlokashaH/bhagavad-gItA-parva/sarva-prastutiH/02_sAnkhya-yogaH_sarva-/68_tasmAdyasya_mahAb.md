@@ -41,6 +41,11 @@ title = "68 तस्माद्यस्य महाबाहो"
 
 2.68 Therefore, in the way described above, he whose mind is focussed on Me the auspicious object for meditation, and whose senses are thery restrained from sense-objects in everyway, in his mind alone wisdom is firmly set. Sri Krsna now speaks of the state of attainment by one whose senses are subdued and whose mind is serene.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Therefore, O mighty-armed! whose senses have in every way been withdrawn from their objects, his wisdom (or will) is established.’
+</details>
 </details>
 
 </div>
@@ -120,11 +125,29 @@ it is opposed to Knowledge. For clarifying this idea, the Lord says:
 चोपसंहरणीयत्वात्।
 </details>
 
+
 <details><summary>रामरायः - ६८</summary>
 
 तस्मादिति। तस्मात् इन्द्रियाणां विषयेषु प्रवृत्तेर्बहुदोषवत्त्वादित्यर्थः। हे महाबाहो! यस्य इन्द्रियाणि सर्वशः सर्वेभ्य इन्द्रियार्थेभ्यो निगृहीतानि तस्य प्रज्ञा प्रतिष्ठितेत्यन्वयः। अगृहीतविषयेन्द्रियो जितेन्द्रियः स्थितप्रज्ञ इत्युच्यत इत्यर्थः॥६८॥
 
 [[१३३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Therefore, O mighty-armed, his knowledge is steady whose senses have been entirely restrained from sense-objects.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तस्मादिति । रागादिशत्रुसंहारसमर्थस्यैवात्राधिकारो नान्यस्येति सूचनार्थं महावाहो इति संबोधनम् । यस्य मोक्षकार्थिनो यतेरिन्द्रियार्थेभ्यः सर्वाणीन्द्रियाणि निगृहीतानि भवन्ति तीव्रवैराग्येण तस्य धन्यस्य समाधिः सिध्यति प्रज्ञा प्रतिष्ठिता भवति । विदेहमुक्तिरग्रे तिष्ठति तत्सुखं चेत्यर्थः ।  
+जन्मानेकशतसहस्रकृतसुकृतपरिपाकेन श्रुत्याचार्येश्वरप्रसादपौष्कल्यं प्राप्तवतो यस्य समाधिना सर्वमिदमहं च ब्रह्मैवेति ब्रह्माऽपरोक्षविज्ञानमप्रतिबद्धं भवति तस्य महात्मनः स्थितप्रज्ञस्य प्रबुद्धस्य स्वप्नव्यवहारवदहंममेदमित्यादिव्यवहारो लौकिको वैदिकश्च निःशेषो विनिवर्तते । निद्रावदविद्याया निःशेषविनष्टत्वात्तत्कार्यस्यापि निःशेषनिवृत्तिः, अतः प्रबुद्धो जागर इव जीवन्मुक्तो ब्रह्मविद्ब्रह्मण्येवारमति नान्यत्रेति प्रतिपादयति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तस्मादिति । हे महाबाहो ! यस्माद्यथेच्छं स्वार्थानुचारीन्द्रियानुकूलतया चरतो मनसो दोषः स्फुटीकृतः, तस्माद्यस्य मुमुक्षोरिन्द्रियाणि स्वार्थेभ्यः शब्दादिविषयेभ्यः स्वापावस्थायामिव सर्वशः सर्वप्रकारेण निगृहीतानि उपरमितानि भवन्ति, तस्य यतेः प्रज्ञा ब्रह्मात्मनि प्रतिष्ठितेति मन्तव्यमित्यर्थः ।  
+इन्द्रियद्वयव्यावृत्तिरहितत्वं स्थितप्रज्ञत्वमिति यदुक्तं तदसाधु, सुषुप्तपुरुषवत्सर्वात्मना ऽन्तर्बाह्यविलसितेन्द्रियद्वयव्यावृत्तिशून्यो न कश्चिदस्ति, कुत्राप्यदर्शनादित्यत्रोच्यते—
 </details>
 </details>
 
@@ -149,6 +172,11 @@ it is opposed to Knowledge. For clarifying this idea, the Lord says:
 युक्तिमत एव श्रवणमननाभ्यां तत्त्वज्ञानं तत्त्वज्ञानवत
 एवापरोक्षज्ञानसाधनं ध्यानं नान्यथा तस्मादित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Therefore, O Mighty armed, of whom the senses are all withdrawn from their objects, of him wisdom becomes steadfast.
+</details>
 </details>
 
 </div>
@@ -164,6 +192,25 @@ it is opposed to Knowledge. For clarifying this idea, the Lord says:
 <details><summary>शङ्करनारायणः</summary>
 
 2.64-68 Raga-dvesa-etc. upto pratisthita. Here the purport is this : He, who controls his mind, is not tossed by the waves of wrath etc., even while he is enjoying the sense-objects; hence he alone is a man of Yoga, a man-of-stabilized-intellect. Extraordinary is the man of Yoga, even while he is attending to the worldly business. While examining this point, the characteristics mark of his (man of Yoga), is briefly related by the Supreme Lord-
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तस्माद्यस्य महाबाहो निगृहीतानि सर्वतः ।  
+इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता ॥ ७० ॥
+
+तस्मात् कारणात् यस्य पुरुषस्य सर्वतः सर्वेभ्यः सुखहेतुभ्यो  
+दुःखहेतुभ्यश्च इन्द्रियार्थोभ्यः विषयेभ्यो दुःखहेतुष्वपि  
+द्वेषविरहितत्वेन सुखहेतुष्वपि नीरागतया अप्रसृतान्येव निगृहीतानि  
+नियमितानि बाह्याभ्यन्तराणि इन्द्रियाणि तस्य तथाविधस्य  
+प्रत्यासन्नपरमेश्वरसायुज्यस्य प्रज्ञा बुद्धिः प्रतिष्ठिता स्वात्मनि  
+लब्धस्थितिः, नतु अन्यस्य यः प्रतनुप्रयत्नलक्षणसमाधिनिरुद्धानि
+
+प्. ५८) अनुत्खातरागद्वेषमयमूलत्वात् प्रसृतानि कार्यकराण्येव  
+निगृहीतानि इन्द्रियाणि मन्यते ॥ ६८ ॥
+
+अत एव समस्तसंसारिपुरुषविलक्षणां प्रबुद्धस्य वृत्तिं  
+प्रतिपादयितुमाह
 </details>
 </details>
 
@@ -238,6 +285,16 @@ it is opposed to Knowledge. For clarifying this idea, the Lord says:
 2.68 तस्मात् therefore; यस्य whose; महाबाहो O mightyarmed; निगृहीतानि
 restrained; सर्वशः completely; इन्द्रियाणि the senses; इन्द्रियार्थेभ्यः
 from the senseobjects; तस्य his; प्रज्ञा knowledge; प्रतिष्ठिता is steady.Commentary When the senses are completely controlled; the mind cannot wander wildly in the sensual grooves. It becomes steady like the lamp in a windless place. The Yogi is now established in the Self and his knowledge is steady. (Cf.III.7).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Therefore, O mighty-armed one, he whose senses are well controlled from their objects has steady wisdom.
+</details>
+
+<details><summary>Telang</summary>
+
+Therefore, O you of mighty arms! his mind is steady whose senses are restrained on all sides from objects of sense.
 </details>
 </details>
 

@@ -28,9 +28,22 @@ title = "30 अपि चेत्सुदुराचारो"
 <details open><summary><h2>रामानुजः …{Loading}…</h2></summary>
 <details><summary>रामानुजः - मूलम्</summary>
 
-॥9.30॥ तत्र **अपि** तत्र तत्र जातिविशेषे जातानां यः समाचार उपादेयः परिहरणीयश् च; तस्माद् अतिवृत्तो ऽप्य् उक्तप्रकारेण **माम् अनन्यभाक्** भजनैकप्रयोजनो **भजते चेत् साधुर् एव सः** वैष्णवाग्रेसर एव **मन्तव्यः;** बहुमन्तव्यः पूर्वोक्तैः सम इत्यर्थः। कुत एतत् **सम्यग् व्यवसितो हि सः;** यतो ऽस्य व्यवसायः सुसमीचीनः। भगवान् निखिलजगदेककारणभूतः परब्रह्मनारायणश् चराचरपतिर् अस्मत्स्वामी मम गुरुर् मम सुहृद् मम परं भोग्यम् इति सर्वैर् दुष्प्रापो ऽयं व्यवसायस् तेन कृतः; तत्कार्यं च अनन्यप्रयोजनं निरन्तरभजनं तस्य अस्ति; अतः साधुर् एव बहुमन्तव्यः। अस्मिन् व्यवसाये तत्कार्ये च उक्तप्रकारभजने सम्पन्ने सति तस्य **आचारव्यतिक्रमः** स्वल्पवैकल्यम् इति न तावता अनादरणीयः; अपि तु बहुमन्तव्य एव इत्यर्थः।  
-        
-ननुनाविरतो दुश्चरितान्नाशान्तो नासमाहितः। नाशान्तमानसो वापि प्रज्ञानेनैनमाप्नुयात्॥ (क॰ उ॰ 1।2।24) इत्यादिश्रुतेर् आचारव्यतिक्रम उत्तरोत्तरभजनोत्पत्तिप्रवाहं निरुणद्धि इत्य् अत्र आह --
+॥9.30॥ तत्र **अपि** तत्र तत्र जातिविशेषे जातानां यः समाचार उपादेयः परिहरणीयश् च; तस्माद् अतिवृत्तो ऽप्य् उक्तप्रकारेण **माम् अनन्यभाक्** भजनैकप्रयोजनो **भजते चेत् साधुर् एव सः** वैष्णवाग्रेसर एव **मन्तव्यः;** बहुमन्तव्यः पूर्वोक्तैः सम इत्यर्थः। कुत एतत् **सम्यग् व्यवसितो हि सः;** यतो ऽस्य व्यवसायः सुसमीचीनः। भगवान् निखिलजगदेककारणभूतः परब्रह्मनारायणश् चराचरपतिर् अस्मत्स्वामी मम गुरुर् मम सुहृद् मम परं भोग्यम् इति सर्वैर् दुष्प्रापो ऽयं व्यवसायस् तेन कृतः; तत्कार्यं च अनन्यप्रयोजनं निरन्तरभजनं तस्य अस्ति; अतः साधुर् एव बहुमन्तव्यः।  
+अस्मिन् व्यवसाये तत्कार्ये च उक्तप्रकारभजने सम्पन्ने सति तस्य **आचारव्यतिक्रमः** स्वल्पवैकल्यम् इति न तावता अनादरणीयः; अपि तु बहुमन्तव्य एव इत्यर्थः।  
+
+ननु नाविरतो दुश्चरितान्  
+नाशान्तो नासमाहितः।  
+नाशान्तमानसो वापि  
+प्रज्ञानेनैनमाप्नुयात्॥ (क॰ उ॰ 1।2।24) 
+
+इत्यादिश्रुतेर् आचारव्यतिक्रम उत्तरोत्तरभजनोत्पत्तिप्रवाहं निरुणद्धि इत्य् अत्र आह --
+
+<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+॥९.३१॥ अस्त्व् अन्येषां बहु-मन्तव्यः;  
+स्वस्य तु कार्यासिद्धिरिति शङ्का-पूर्वकम् अनन्तर-श्लोकम् अवतारयति -- ननु नाविरत इति। न केवलं प्राप्ति-मात्र-निषेधः श्रुतौ अपितु प्रज्ञानस्यापि निषेधो ऽभिप्रेत इत्य् अभिप्रायेणोक्तम् उत्तरोत्तर-भजनोत्पत्ति-प्रवाहं निरुणद्धीति। तथा चोच्यते -- पापं प्रज्ञां नाशयति क्रियमाणं पुनः पुनः। नष्ट-प्रज्ञः पापम् एव पुनर् आरभते द्विज (नरः) [म.भा.५।३५।६१६२] इति। प्रतिबन्धक-रजस्-तमो-मूलभूत-पाप-निरासाय ह्य् आचारः तस्मिंश् च पापे मद्-भजनेन विनिवृत्ते सति नोपासन-प्रतिबन्ध इत्य् अभिप्रायेणाह मत्-प्रियत्वेति। विकलस्य विलम्ब-शङ्का-प्रतिक्षेपार्थः क्षिप्र-शब्दः। धर्म-शब्दो ऽत्र प्रकरणाद् अनन्य-भजन-परः। आत्म-शब्दश् च तत्-करण-भूत-मनो-विषयः। 
+</details>
+
 </details>
 
 <details><summary>वेदान्तदेशिकः</summary>
@@ -45,6 +58,11 @@ title = "30 अपि चेत्सुदुराचारो"
 <details><summary>आदिदेवानन्दः</summary>
 
 9.30 Even though he has transgressed rules that ought to be followed and has failed to avoid what a person belonging to a particular class should avoid, if he has begun to worship Me in the manner described above with undivided devotion, namely, with worship as the only purpose - such a person must be considered highly righteous. He is eminent among the worshippers of Visnu. He must be esteemed as fit for honour. The meaning is that he is eal to those Jnanins mentioned earlier. What can be the reason for this; The reason is that, he has rightly resolved, i.e., his resolve is in the proper direction. 'The Lord who forms the sole cause of the entire universe, who is the Supreme Brahman, Narayana, the Lord of all mobile and immobile beings, is our Master, our Teacher, and our Friend, highest object of enjoyment,' - such a resolve is difficult to be made by all. Its effect, unremitting worship which has no other purpose, will be found in him who makes such a resolve. Hence he is holy and is to be highly honoured. When this resolve, and unremitting worship which is its effect, are found in a person, he is not to be belittled; for, his transgression of rules is a negligible mistake compared to this kind of excellence. On the other hand he is to be regarded with high honour. Such is the meaning. No, if it be said that transgression of rules will annul the flow of worship, as declared in the Sruti passages like, 'One who has not ceased from bad conduct, is not tranil, is not composed and also not calm in mind, cannot obtain Him through intelligence' (Ka. U., 1.2.24), Sri Krsna replies:
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Even if one were of flagitiously wicked ways, if he but pay Me exclusive worship, he is to be esteemed as virtuous; for he has verily steered aright'.footnote{Vide Bhāg: 'III-33-7: Aho bata śvapacho etc.' Cp: Bh: Gī: IV-36; and IX-32.}
 </details>
 </details>
 
@@ -108,9 +126,28 @@ samyakvyavasitah, has resolved rightly, has virtuous intentions.
 यस्मात्सम्यग्व्यवसितः साधुनिश्चयवान्सः।
 </details>
 
+
 <details><summary>रामरायः - ३०</summary>
 
 अपि चेदिति। सुदुराचारोऽपि अनन्यभाक् सन् मां भजते चेत् , सः साधुरेवेति मन्तव्यः, हि स सम्यग्व्यवसितः। सुष्टु दुष्ट आचारो यस्य स सुदुराचारः। अन्यं न भजत इति अनन्यभाक्। व्यवसितो निश्चितः, निश्चयवानिति यावत्। सम्यक् साधु व्यवसितं निश्चयो यस्य स सम्यग्व्यवसितः इत्येकं पदं वा। ‘ब्रह्मैवाह’मिति यस्य निश्चयज्ञानं तत्सामर्थ्यात् स पुरुषो दुराचारोऽपि साधुरेव, देहाद्यनात्मधर्मत्वादाचारस्य, न तेनात्मज्ञानिनः काऽपि क्षतिरात्मनो नित्यशुद्धबुद्धमुक्तस्वरूपत्वात् , ज्ञानिनश्चात्मत्वादिति भावः॥३०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+If one of even very evil life worships Me, resorting to none else, he must indeed be deemed righteous, for he is rightly resolved.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+अपि चेत्सुदुराचार इति । यः कश्चिद्ब्राह्मणो वा क्षत्रियो वान्यो᳙ वा सुदुराचारः सुतरां जातितो वर्णतः क्रियातो वा स्वभावतो वात्यन्तदुष्ट आचारो वृत्तं यस्य स दुराचारोपि यद्यपि पापिष्ठोऽपि वा स्यात्तथापि जन्मान्तरीयपुण्यकर्मातिशयेन सद्गुरुप्रसादात्परतत्त्वं ज्ञात्वा स्वयमनन्यभाक् अन्यदनात्मस्वरूपं कर्तृत्वभोक्तृत्वादिधर्मविशिष्टं देहेन्द्रियादिकमात्मत्वेन भजतीत्यन्यभाक् चित्तप्रसादजनितस्वयाथात्म्यविज्ञानेन तथा न भवतीत्यनन्यभाक् सन् मां परं ब्रह्म भजते, ब्रह्मैवाहमित्यविक्रियं ब्रह्मैव सदा स्वमनुसंधत्ते स ब्रह्मवेत्ता साधुरेव सञ्ज्ञानात्सदाचारवत्तया सत्पुरुष एवेति पण्डितैर्मन्तव्यः । पौर्वीकीयां पापी दुराचार इति बुद्धिं त्यक्त्वा ब्रह्मविदेष पुण्यतम एवेति विज्ञातव्य इत्यर्थः । तस्य पुण्यतमत्वमेव निश्चिनोति —सम्यगिति । हि यस्मात्कारणात्स पुरुषः सम्यग् व्यवसितः व्यवसीयते वस्तुयाथात्म्यं निश्चीयतेऽनेनेति व्यवसितं विज्ञानं तत्त्वनिश्चयात्मकं सम्यक् समीचीनं व्यवसितं जातिवर्णतद्धर्मतत्कर्मसंबन्धशून्यमाकाशवदतिनिर्मलं निष्क्रयं नित्यमुक्तस्वभावं यत्परं ब्रह्म तदेवाहमिति तत्त्वसाक्षात्कारजनितं स्वाभावनिश्चयलक्षणं यस्य स सम्यग्व्यवसितः । यस्मात्सम्यग्ज्ञानसंपन्नस्तस्मात्साधुरेवेति सर्वैर्ज्ञातव्यः । पूजनीयश्चेति भावः । ‘न वासुदेवभक्तानाम्’ इति ‘न मे भक्तः प्रणश्यति’ इत्येतद्वाक्यार्थे विचार्यमाणे त्वस्यार्थ एवमपि भवति ।
+
+अपिचेत्सुदुराचारः ब्रह्मनिष्ठो ब्रह्मविद्यतिः स्वयं भ्रमप्रमादाभ्यां सुदुराचारोऽप्यतिनिन्दिताचारोऽपि वा यदि स्यात् एकाकितया मौनितया च भिक्षाटनं कुर्वन्नभिशस्तपतितादीनामप्यन्नाद्यशनेन वा सति देशकालवैषम्ये दुष्टान्नभक्षणेन वा क्वचिच्चाण्डालादिसंपर्केण वाप्यत्यन्तदोषी भवेच्चेत् तथाप्यनन्यभाक् विषयाकारं भजतीति भाक् वृत्तिर्न विद्यतेऽन्यो मद्यतिरिक्तो᳙ विषयो यस्याः साऽनन्या विषयान्तरशून्या भाक् वृत्तिर्यस्य सोऽनन्यभाक् सन् ‘अहमन्नमहमन्नमहमन्नादोऽहमन्नादः’ इत्येतच्छ्रुत्युक्तरीत्या दाता दानं देयं च भोक्ता भोज्यं भोजनं च सर्वमहमेव ब्रह्मैवेति सर्वत्र ब्रह्मदृष्टिर्भूत्वा यो मां निर्विशेषं परं ब्रह्म भजते प्रत्यग्दृष्ट्या सर्वमिदमहं च ब्रह्मैवेत्यनुसंधत्ते एवं सर्वस्य स्वस्य च ब्रह्ममात्रत्वानुसन्धानमात्रेण स ब्रह्मवित्साधुरेव शुद्ध एवेति पण्डितैर्मन्तव्यो ज्ञातव्य इत्यर्थः । ननु तदनुरूपप्रायश्चित्ताभावात् कथं शुद्ध एवेति ज्ञातुं शक्यत इत्यत आह—सम्यगिति । आत्मलाभान्न परं विद्यते ऽसम्यग्दर्शनसंपन्नः कर्मभिर्न निर्बध्यते । दर्शनेन विहीनस्तु संस्कारं प्रतिपद्यते ॥ प्रायश्चित्तं ब्रह्मविदो यतेस्तु ब्रह्मवेदनम् । दोषप्रसक्तावन्यत्र शास्त्रदृष्टं विधीयते ॥ अतिपापप्रसक्तोऽपि ध्यायन्निमिषमच्युतम् । भूयस्तपस्वी भवति पङ्क्तिपावनपावनः ॥ प्रायश्चित्तान्यशेषाणि तपःकर्मात्मकानि वै । यानि तेषामशेषाणां कृष्णानुस्मरणं परम् ॥ यदि कुर्यात्प्रमादेन योगी कर्म विगर्हितम् । योगेनैव दहेदंहो नान्यत्तत्र कदाचन ॥ स्वे स्वेऽधिकारे या निष्ठा स ऽगुणः परिकीर्तितः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+अपीति । श्रुतिस्मृत्यनुगृहीतस्वाश्रमाचारसंपन्नः सदाचारः, तद्विपरीतो दुराचारः, ततो ऽप्युत्कृष्टः सुदुराचारः कुत्सिताचाराग्रगण्यो ऽपि ब्रह्माहमहमेव ब्रह्मेति प्रत्यगनन्यत्वेन सर्वेश्वरं मां भजतीत्यनन्यभाक् चेद्यो ऽयमेवंभूतः सम्यक् समीचीनं व्यवसितं निश्चितं यस्य स सम्यग्व्यवसितो भवति । स साधुः सदाचार एव मन्तव्यः । हिशब्दस्तस्य साधुजनैरपि श्लाघनीयताद्योतकः । मयि सम्यग्व्यवसितत्वात् । न चानन्यभाक्त्वमन्तरेण सुदुराचारताऽनिवृत्तेः सुदुराचारस्यानन्यभाक्त्वानुपपत्तेः तयोरन्योऽन्याश्रयता किं न भवेदिति वाच्यम् । सुदुराचारस्थूलसूक्ष्मबीजांशानां भागवतसङ्गसकलनिष्कलभक्तिनाश्यत्वादनन्तकोटिजन्मसुकृतलब्धभागवतसंसर्गमात्रतः सुदुराचारस्थूलांशो निवर्तते । भागवतसङ्गज नितसुदुराचारस्थूलांशनिवृत्तिजनितसकलब्रह्मशरणलक्षणभक्तितः सूक्ष्मभागो निवर्तते । ततो निष्कल ब्रह्माहमस्मीति प्रत्यगभिन्नब्रह्मज्ञानलक्षणानन्यभक्तितः सुदुराचारबीजभागो ऽपि विलीयते । यत एवमतो ऽनन्यभाक्त्वतः सुदुराचारनिवृत्तेः कृतकृत्यताप्राप्तेश्च न तयोरन्योन्याश्रयादिदोषावकाश इत्यर्थः ।  
+कथं पुनस्त्वदनन्यभाक्त्वतो दुराचारनिवृत्तिरिति तत्राह-
 </details>
 </details>
 
@@ -130,6 +167,11 @@ samyakvyavasitah, has resolved rightly, has virtuous intentions.
 ॥9.30॥ अपि चेत् इत्यादिना भक्तेः प्रशंसा क्रियते। तत्र विष्णुभक्तेः
 सुदुराचारेणैकत्र समावेशप्रतीतौ यथावद्व्याचष्टे -- **न भवत्येवे**ति।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Even if he be highly unrighteous in conduct, but worships Me without turning to another, he should be considered righteous only; for he has conclusively known the truth.
+</details>
 </details>
 
 </div>
@@ -139,12 +181,27 @@ samyakvyavasitah, has resolved rightly, has virtuous intentions.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥9.29 -- 9.31॥ सम इत्यादि प्रणश्यतीत्यन्तम्। प्रतिजाने इति। युक्तियुक्तोऽयमर्थो भगवत्प्रतिज्ञातत्वात् सुष्ठुतमां दृढो भवति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 9.30 See Comment under 9.31
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अपि चेत् सुदुराचारो भजते मामनन्यभाक् ।  
+साधुरेव स मन्तव्यः सम्यग्व्यवसितो हि सः ॥ ३१ ॥
+
+यद्यपि युष्मत्प्रतिपादितदृष्ट्या युद्धादिघोरकर्मानुष्ठानात्  
+सुतरां दुष्टचेष्टितः सन् अनन्यभाक् मदेकालम्बनः मां भजते  
+उपास्ते स तादृशः साधुः सदाचार एव मन्तव्यः बोद्धव्यः, यतः  
+सम्यक् अविपर्यस्तज्ञानत्वात् यथावत् स तादृक् भक्तो व्यवसितः  
+गृहीतव्यवसायः । एतावदेव सदाचारदुराचारयोर्लक्षणम्  
+योऽनन्यतया मद्भक्तः, स सदाचारः; तद्व्यतिरिक्तस्तु दुराचार इति ।  
+एतावदत्र तात्पर्यम् अपर्यनुयोज्येच्छस्य हि भगवतः शक्तिरवतीर्णा  
+क्वचिदपि अनुग्राह्ये विनष्टं च निर्मूलमखिलं दुराचारत्वम् ॥ ३१ ॥
 </details>
 </details>
 
@@ -233,6 +290,16 @@ he has undertaken his task properly.
 verily; सः he; मन्तव्यः should be regarded; सम्यक् rightly; व्यवसितः
 resolved; हि indeed; सः he.Commentary Even if the most sinful worships Him with undivided heart; he too must indeed be deemed righteous for he has made the holy resolution to give up the evil ways of his life. Rogue Ratnakar became Valmiki by his holy resolution. Jagai and Madhai also became righteous devotees. Mary Magdalene a woman of illfame; became a pious woman. Sin vanishes when thoughts of God arise in the mind.
 Chandrayana and Kricchra Vratas will remove only certain particular sins but the remembrance of the Lord; thoughts of the Supreme Being; Japa and meditation; and Abheda Brahma Chintana (contemplation of Brahman with a nondualistic or Aham Brahmasmi or I am the Absolute attitute) will destroy the sins committed by a person even in hundred crores of Kalpas or ages.By abandoning the evil ways in his external life and by the force of his internal right resolution; he becomes righteous and attains eternal peace. (Cf.IV.36)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even if a very wicked person worships Me to the exclusion of anybody else, he should be regarded as righteous, for he has rightly resolved.
+</details>
+
+<details><summary>Telang</summary>
+
+Even if a very ill-conducted man worships me, not worshipping any one else, he must certainly be deemed to be good, for he has well resolved.
 </details>
 </details>
 

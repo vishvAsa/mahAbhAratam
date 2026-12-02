@@ -40,6 +40,11 @@ title = "08 तमस्त्वज्ञानजं विद्धि"
 
 14.8 By 'false knowledge' is here to be understood as what is other than knowledge. What is called knowledge is right perception of things. What is other than this is false knowledge. And Tamas springs from knowledge contrary to the true nature of thinngs. It deludes all embodied selves. Delusion is erroneous knowledge. The meaning is that Tamas is the cause of erroneous knowledge. Being the cause of negligence, indolence and sleep, it binds the embodied self through them. 'Negligence' is inattentiveness, which causes one to perform works other than what ought to be done. 'Indolence' is the tendency to avoid work; it may even develop into absolute inaction. 'Sleep.' is the state in which the external organs stop working due to exhaustion and seek to recover from the same. In sleep when only the outgoing actionof the senses stop, it is called dream state. When even the mind (Manas) ceases to function, it is called dreamless sleep. He states the cardinal feature forming the ways of bondage through Sattva etc.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'As for Tamas, Bhārata! it begets ignorance, fascinating all embodied (beings); by listlessness doth it bind (one) to sloth and sleep.'
+</details>
 </details>
 
 </div>
@@ -117,6 +122,7 @@ are again being briefly stated:
 विवेकः।
 </details>
 
+
 <details><summary>रामरायः - ८</summary>
 
 तम इति। अज्ञानजं तमस्तु सर्वदेहिनां मोहनं विद्धि। तमस्त्वज्ञानजं सर्वदेहिनां मोहनं च विद्धीति वा। तत् प्रमादालस्य- निद्राभिः देहिनं निबध्नाति। अज्ञानं ज्ञानाभावः, न तु प्रकृतिः। सत्त्वरजसोरपि प्रकृतिजत्वांशेऽविशेषात्। ‘गुणाः प्रकृतिसम्भवाः’ इति ह्युक्तम्। न चाभावात् कथं भावस्योत्पत्तिरिति वाच्यम् ; ज्ञानाभाववत्प्रकृतिजत्वेन ज्ञानाभावजत्वव्यपदेशात्। यद्वा चिदाभासशून्यम- ज्ञानं केवलमिहाज्ञानशब्देन विवक्षितम् , सत्त्वरजसोः कारणमज्ञानं तु चिदाभासरहितम्। कथमन्यथा सत्त्वरजसोरपि चिदाभास- साहित्यप्रयुक्तं ज्ञानं स्यात्। न च सत्त्वादेव ज्ञानं न तु रजस इति वाच्यम् ; तृष्णादीनामपि ज्ञानविशेषत्वात्। न चैवं ज्ञानसङ्गेन देहिबन्धकत्वं रजसोऽप्यस्तीति वाच्यम् ; ज्ञानसङ्गप्रयुक्तकर्मसङ्गेन बन्धकत्वं रजस इति विशेषात्। तृष्णासङ्गव्यतिरिक्तज्ञानसङ्गेन सत्त्वं बध्नातीति विशेषादिति वा। वस्तुतस्तु आवरणात्मकः आवरणशक्तिप्रधानो वा प्रकृत्यंशोऽत्राज्ञानशब्देन विवक्षित इति वेद्यम्। मोहनमिति। आत्मानात्माविवेको मोहः। 
@@ -126,6 +132,23 @@ are again being briefly stated:
 श्लोकत्रयस्यायमभिप्रायः— प्रकृतिकार्येऽन्तःकरणे सत्त्वादिगुणत्रयमनुगतमस्ति। तत्रान्तःकरणे गुणत्रयवति यः सत्त्वांशः तत्कार्ये सुखज्ञाने। ते चाविद्यया आत्मन्यध्यस्ते भूत्वा बन्धके भवत इवात्मनः। यो रजोंऽशः तत्कार्ये तृष्णासङ्गौ। तत्प्रयुक्तं कर्म च तत्कार्यम्। तत्त्रयमप्यविद्ययाऽऽत्मन्यध्यस्तं सद् बन्धकमिवात्मनः। यश्च तमोंऽशः, तत्कार्याणि मोहप्रमादालस्यनिद्राः। ताश्चाविद्य- याऽऽत्मन्यध्यस्ताः सत्यः आत्मनो बन्धिका इवेति। सर्वोऽप्ययमात्मबन्धोऽविद्यामयत्वान्मृषैव, न वास्तव इति इवशब्दाभिप्राय इति॥८॥
 
 [[७४९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+But, know thou Tamas to be born of unwisdom, deluding all embodied beings; by heedlessness, indolence and sloth, it binds fast, O Bhàrata.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तम इति । रजःसत्वाभ्यां दोषाधिक्येन बन्धकत्वेन विशिष्टत्वात्तमसस्तदुत्कृष्टत्वबोधनार्थस्तुशब्दः । तमस्त्वज्ञानजं यत्र ज्ञानं सत्तां न लभते तदज्ञानं नतु ज्ञानाभावः । अभावस्य कार्यकारित्वासंभवात् । तस्माज्जातमज्ञानजम् । यद्यपि ऽगुणाः प्रकृतिसंभवाःऽ इति त्रयाणां गुणानां प्रकृतिजन्यत्वस्य तुल्यत्वं, तथापि तमस्त्वज्ञानस्वभावव्यभिचारादज्ञानजत्वविशेषणविशिष्टं, तत एव सर्वदेहिनां सर्वेषां ब्रह्मादिस्तम्बान्तानां प्राणिनां स्वोपसृष्टनामविशेषेण मोहनं मोहयति स्वाविर्भूत्या विद्यमानमेव सदसद्विवेकज्ञानं तिरोभावयतीति मोहनं, तमस्त्वज्ञानजं मोहकं स्वरूपतः ज्ञानावरकं च विद्धीत्यर्थः । तमसः संभवं स्वरूपं चोक्त्वा कार्यमाह—प्रमादेति । अज्ञानं जडं तदुत्पन्नत्वादेव विवेकविज्ञानावरकं तमः स्वयं प्रमादालस्यनिद्राभिः प्रयत्नेन कर्तव्ये कार्ये विस्मृतिः प्रमादः, ऽकर्तव्येऽपि च कार्ये श्रद्धावैधुर्येणोत्साहाभाव आलस्यं, बुद्धिजाड्याधिक्येन कर्तव्यं परित्यज्य स्वापो निद्रा । निरुक्तैरनर्थैः प्रमादादिभिर्देहिनमात्मानमात्मज्ञमित्येतन्निबध्नाति नितरां स्वगुणेन मोहयित्वा ब्रह्मविदमपि स्वनिष्ठाविमुखं करोतीत्यर्थः । बुद्धेर्नैर्मल्येन विषयसुखासक्त्या च सत्वाविर्भावं ज्ञात्वा, विषयेषु रागविर्भूत्या कर्मासक्त्या च रजआविर्भावं ज्ञात्वा, बुद्धिजाड्येन विपरीतप्रत्ययाविर्भूत्या प्रमादनिद्रालस्यादिभिश्च तमआविर्भावं च ज्ञात्वा, ब्रह्मविद्यतिः स्वयं सत्वादिगुणविकाराणामवशो भूत्वा, तत्तद्विकारप्रतियोगिगुणावलम्बनेन गुणदोषान् पराभाव्य, सदात्मानुभूतावेव तिष्ठेदिति सूचितं भवति ।  
+ज्ञाननिष्ठापरिपन्थीभूतगुणकार्यनिरूपणं कुर्वता स्वेन उक्तमेव गुणकार्यं परिजिहीर्षोर्ब्रह्मविद्यतेस्तज्ज्ञानदार्ढ्याय पुनरप्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तम इति । हे भारत ! तमस्तु तृतीयो गुणः सर्वेषां देहिनां मोहनं मोहकरम् । अतस्मिंस्तद्भावकरमज्ञानाज्जातमज्ञानजं विद्धि । तन्तमः देहिनम् अनवधानं प्रमादश्च अनुद्यमः आलस्यं च बुद्धेस्तमसि लयो निद्रा च, ताभिः प्रमादालस्यनिद्राभिः निबध्नाति गाढमावृणोतीत्यर्थः ।  
+एवमुक्तानां गुणानां मध्ये कस्मिन्कार्ये कस्य गुणस्योद्रेक इत्याशङ्क्य पुनर्गुणव्यापारं संक्षेपत आचष्टे—
 </details>
 </details>
 
@@ -146,6 +169,11 @@ are again being briefly stated:
 प्रत्याख्यातुमाह -- **अज्ञानमि**ति। एतच्चअन्येष्वपि दृश्यते
 \[अष्टा.3।2।101\] इति दृशिग्रहणसामर्थ्याल्लभ्यते। कुतः प्रतीत एवार्थो न
 इत्यत आह -- **प्रमादे**ति। वाक्यशेषेऽज्ञानस्य तमःकार्यत्ववचनादित्यर्थः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Whereas, know thou Tamas to be the source of ignorance, the delusion of all embodied beings; it binds them down, O Bharata, with carelessness, indolence and sloth.
 </details>
 </details>
 
@@ -179,6 +207,20 @@ are again being briefly stated:
 <details><summary>शङ्करनारायणः</summary>
 
 14.6-8 Tatra etc. upto Bharata. The Sattva is dirtless. \[Source of craving-attachment\] : that from which the attachment of craving springs up. Negligence : wasting the human birth which is difficult to get, but got by means of hundreds of merits accumulated for a very long period, and which is the sole means for attaining emancipation. That has been also said- 'Not even a single moment of life is gained by (spending\] all the gems. \[Hence\], he, who wastes it, is a man of negligence and is the lowest of men'. Laziness : i.e., in doing good deeds. Sleep : being poor totally i.e. a contemptible course.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तमस्त्वज्ञानजं विद्धिं मोहनं सर्वदेहिनाम् ।  
+प्रमादालस्यनिद्राभिस्तन्निबध्नाति भारत ॥ ८ ॥
+
+तमोलक्षणं पुनर्गुणम् अज्ञानजं  
+प्रकाशस्वभावसत्त्वगुणप्रविविक्तत्वात् ज्ञानाभावप्रभवं,  
+ततश्च सर्वशरीरिणां मोहनं ज्ञेयविषयाप्रतिपत्तिजननं जानीहि ।  
+तत् तथाविधं तमः प्रमादेन उपायोपेयविवेकनिरपेक्षत्वेन, तथा  
+आलस्येन प्रवृत्त्यात्मकरजोविविक्तरूपत्वात् कार्येषु अनुद्योगेन, तथा  
+निद्रया मोहनरूपेण सर्वेन्द्रियशक्तिविरामेण देहिनं निबध्नाति  
+नियच्छति, इति गुणत्रयस्य स्वरूपं बन्धप्रकारश्च प्रतिपादितः ॥ ८ ॥
 </details>
 </details>
 
@@ -258,6 +300,16 @@ laziness and sleep, O descendant of Bharata !
 Troubled by the wants of the body he acts under pressure to keep himself alive. His actions are not guided by reason. They are on the plane of instinct. His senses are dull. He becomes infatuated and stupefied. He has no inclination to work. He yawns much. He sleeps too much. He always wants to sleep. He nevr knows when and how to act; what; to whom and how to talk. He takes delight in following the wrong path. He does not know how to behave or how to address others. He is thoughtless and ignorant.
 He forgets everything. He is negligent and indolent. He is just in a stage higher than lifeless matter.He who is under the grip of heedlessness (Pramada) is not able to discriminate between the eternal and the noneternal. This is an enemy of illumination; the effect of Sattva. He who is overpowered by laziness (Alasya) is not able to exert.
 This is an enemy of Pravritti; the effect of Rajas. Sleep (Nidra) is LayaVritti; (a state of absorption into ignorance) which is dependent on Tamas. This is the enemy of the works done by Sattva and Rajas.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+But know Tamas to be born of ignorance and deluding all embodied beings; it binds fast, O descendant of Bharata, through inadvertence, laziness and sleep.
+</details>
+
+<details><summary>Telang</summary>
+
+Darkness (you must) know to be born of ignorance, it deludes all embodied (selfs). And that, O descendant of Bharata! binds down (the self) with heedlessness, indolence, and sleep.
 </details>
 </details>
 

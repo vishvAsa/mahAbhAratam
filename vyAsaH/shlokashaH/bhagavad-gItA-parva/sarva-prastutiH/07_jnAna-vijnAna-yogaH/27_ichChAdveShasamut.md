@@ -40,6 +40,11 @@ title = "27 इच्छाद्वेषसमुत्थेन"
 
 7.27 As soon as beings are born they are deluded. This delusion springs from sense experiences described as pairs of opposites like heat and cold. Such reactions spring from desire and hate. The purport is this: Desire and hatred for the pairs of opposites like pleasure and pain, which are constituted of Gunas, have their origin in the Jivas from the past experiences they had in their previous births. The subtle impressions or Vasanas of these previous experiences manifest again as instinctive desire and hatred towards similar objects in every succeeding birth of the Jivas. The delusive force of these impressions make them deluded from the very beginning. It becomes their nature to have love or hatred for such objects, in place of having happiness and misery at union with or separation from Me. The Jnanin, however, feels happiness when he is in union with Me and misery when separated from Me. No other being is born with such a nature as found in the Jnanin.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'By infatuation of the 'pairs,' induced by loves and hates, O foe-harassing Bhārata!, all beings get fascinated at time of creation.
+</details>
 </details>
 
 </div>
@@ -190,6 +195,7 @@ elaborate the subject enired about, it is being said:
 जानन्ति अतो न भजन्ते भजनीयमपि।
 </details>
 
+
 <details><summary>रामरायः - २७</summary>
 
 इच्छेति। पूर्वस्मिन् श्लोकभाष्ये ‘मद्भक्तं मच्छरणमेकं मुक्त्वा मां कोऽपि न जानाती’त्युक्तम्। तत्र शङ्कते त्वदभक्तानां त्वदशरणानां च कार्यकरणसङ्घाताभिमानिनां जीवानां त्वत्तत्त्ववेदने कः प्रतिबन्ध इति— केनेत्यादिना। यद्यपि योगमायाप्रतिबन्ध इति प्रागुक्तम् , तथापि प्रतिबन्धान्तरं पृच्छति— पुनरिति। जायमानानीति। [^१_४०६]कार्यकरणसङ्घाततादात्म्याध्यासाच्छरीरेषु जायमानेषु जीवा अपि जायमाना इव प्रतिभान्तीति भावः। सर्वभूतानीति कार्यकरणसङ्घाताभिमानिनश्चिदाभासाः, साभासबुद्धयः इति वा। मामात्मानं न विजानन्ति, शरीरादिकं तेऽपि विजानन्त्येवेति मामित्युक्तम्।  
@@ -211,6 +217,25 @@ elaborate the subject enired about, it is being said:
 [^२_४०७]: मोहः इति शेषः। उत्पन्ने तु तत्त्वज्ञाने निवर्तत एव मोह इति नोत्पन्नज्ञानप्रतिबन्धको मोहः इति भावः। ननूत्पत्तिप्रतिबन्धके तस्मिन् सति कथं ज्ञानोत्पत्तिरिति चेत् , उच्यते— विवेकवैराग्ययोः उत्तेजकत्वेन तत्सत्त्वे मोहस्य प्रतिबन्धाक्षमत्वादिति। 
 
 [[४०७]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+From the delusion of pairs caused by desire and aversion, O Bhârata, all beings are subject to illusion at birth, O harasser of thy foes.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इच्छेति । इच्छाद्वेषसमुत्थेन इच्छानुकूले प्रीतिरननुकूले त्वप्रीतिर्द्वेषस्ताभ्यां समुत्थेन समुत्पन्नेन द्वन्द्वमोहेन द्वन्द्वं सुखं दुःखं च तयोस्तत्साधनयोश्च विपरीतबुद्धिर्मोहः । मोहो नाम विचित्तता विवेकाभावस्तेन द्वन्द्वमोहेन सर्वभूतानि सर्वप्राणिनोऽपि सर्गे उत्पत्तिकाल एव संमोहं मूढभावं प्राचीनकर्मदोषेण यान्ति नैवेदानीं, यत एवं ततो जन्मान्तरीयमहापापसंभावितमोहदोषेणैव द्वन्द्वमोहविमूढाः मोक्षसाधने वेदान्ते तद्विचारे तज्जन्यज्ञाननिष्ठायां चाश्रद्धया न प्रवर्तन्ते । प्रवृत्तानामपि तज्ज्ञानं नोत्पद्यते । ऽज्ञानं नोत्पद्यते पुंसां पापोपहतचेतसाम्ऽ इति स्मरणात्, किंतु बन्धसाधने काम्ये कर्मणि देवतोपास्यादौ श्रद्धया भक्त्या च मोक्षसाधनत्वबुद्ध्या च नियमेन प्रवर्तन्ते । तत्रापि यच्चित्तशोधकं न तत्र प्रवर्तन्ते यन्मालिन्यकारणं जन्मादिदुःखबीजं तत्रैव । एवं स्थूलमेव बाह्यं विविच्य न विजानन्ति किमुतान्तरमतिसूक्ष्ममात्मतत्त्वं यत् द्वन्द्वमोहविमूढानां युक्तायुक्तार्थापरिज्ञानं तदिदं प्राग्भवीयपापकार्यमित्यवगच्छेदित्यर्थः ।  
+तर्हि केन द्वन्द्वमोहनिवृत्तिः के पुनर्द्वन्द्वमोहनिर्मुक्ता भूत्वा त्वामात्मान यथाभूतं विज्ञाय भजन्तीत्याकाङ्क्षायामाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इच्छेति । हे भारत ! इष्टवस्तुविषयकस्पृहैवेच्छा, अनिष्टवस्तुविषयकक्रोधो द्वेषः । इच्छा च द्वेषश्चेच्छाद्वेषौ, ताभ्यां समुत्तिष्ठतीति इच्छाद्वेषसमुत्थः, इच्छाद्वेषसमुत्थेन मिथो विरुद्धस्वभावेन शीतोष्णसुखदुःखादिद्वंद्वप्रयुक्तविवेकभ्रंशात्मकमहामोहेनाब्रह्मस्तम्बात्मकानि सर्वभूतानि, सृज्यन्त इति सर्गः, तस्मिन् सर्गे स्थूलादिशरीरपरिग्रहे तदानुकूल्येनाहं स्थूलः कृशः काणो बधिरः सुखी दुःखी किंचिज्जानामि न जानामीत्यादिदृढाभिमानरूपं संमोहं यान्ति । अतस्तेषां मज्ज्ञानाभावहेत्विच्छाद्वेषावृतदृष्टित्वेन मनुष्यकीटत्वात् ते मां कथं जानीहुरित्यर्थः ।  
+ऽइच्छाद्वेषसमुत्थेन द्वंद्वमोहेन जन्तवः । धराविवरमग्नानां कीटानां समतां गताः ॥ ऽ  
+इत्यादिश्रुतेः ।  
+एवं सर्वभूतानि संमोहमेत्य धराविवरनिमग्नकीटोपमाः सन्तः त्वां न भजन्ति यदि, तदा त्वद्भजनप्रतिपादकवेदशास्त्रपुराणानि वैथ्यपदं भजेयुरित्यपेक्षायामेवमनेकेषु सत्स्वपि केषांचित्पुरुषधौरेयाणामनन्तकोटिजन्मसुकृतपरिपाकवशान्मद्भावापन्नभक्तसंसर्गो भवेत् । तेन मदाराधनलक्षणनिष्कामकर्मानुष्ठानजनितचित्तशुद्धिद्वारा साधनचतुष्टयसंपन्नाः सन्तो ऽथ वेदान्तश्रवणाद्यनुष्ठानेन मां भजन्ति हि । तेषामेवंभूतानां विद्यमानत्वात् मद्भजनप्रतिपादकवेदशास्त्रपुराणानि न वैतथ्यपदमर्हन्तीत्याह—
 </details>
 </details>
 
@@ -246,6 +271,11 @@ elaborate the subject enired about, it is being said:
 इत्यत आह **पूर्वं त्वि**ति। सर्गात्पूर्वं त्विच्छादिना विना
 ज्ञानमस्त्येव भगवदिच्छाद्यधीनमत एतदवान्तरं कारणमिति सिद्धमित्यर्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+By means of the delusion with regard to the pairs of opposites rising out of love and hate, O Bharata, all beings attain perverse knowledge from the time of creation, O slayer of foes.
+</details>
 </details>
 
 </div>
@@ -261,6 +291,24 @@ elaborate the subject enired about, it is being said:
 <details><summary>शङ्करनारायणः</summary>
 
 7.27 Iccha-etc. \[At the time of destruction\] he (the personal Soul) is led to expand exceedingly, while he still remains unconcious on account of his desire, aversion, agner, dellusion etc. On account of this, the entire world takes recourse to the sleeping stage while it continues to exist in its entirity within the stomach of the Prakrti (the Prime Casue); and to exist just being (temporarily) not capable of performing its activities. For, as long as there is delusion, the mental impressions are to be experienced, as in the case of the sleeping stage in the night time every day. But on that account no emancipation is gained. For, when the experience of loss of unconsciousness is over (i.e., when consciousness is regained), again the mundane life with its varieties of activites is found.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+इच्छाद्वेषसमुत्थेन द्वन्द्वमोहेन भारत ।  
+सर्वभूतानि संमोहं सर्गे यान्ति परंतप ॥ २७ ॥
+
+यत एतानि सर्वभूतानि मन्मायावशादन्योन्यभिन्नानि  
+अनित्यशरीरात्मकत्वात् जन्मविनाशभाञ्जि सर्गे सृष्टौ सत्यां  
+संमोहं स्वरूपाविमर्शरूपमज्ञानं यान्ति प्रतिपद्यन्ते । केन  
+हेतुना । द्वन्द्वमोहेन द्वन्द्वानि सुखदुःखाद्यात्मकानि, स एव  
+मोहस्तत्त्वाप्रतिपत्तिस्तेन । कीदृशेन । इच्छाद्वेषसमुत्थेन  
+रागद्वेषप्रभवेण । इदमत्र तात्पर्यम् -  
+मन्मायोद्भावितगुणमयप्रकृतिरूपसर्गसंमोहिताः सर्वप्राणिनः  
+परस्परभिन्नानित्यगुणपरिणामात्मकमेव जगदिदं मन्यमानाः  
+क्वचित् रज्यन्तः, किञ्चित् द्विषन्तः संसारचक्रपरिवर्तनमनुभवन्ति अतो  
+यथाप्रतिपादितस्वरूपं मां नित्यनिर्विकारैकचित्स्वभावं  
+परमात्मानं न भजन्ते ॥ २७ ॥
 </details>
 </details>
 
@@ -345,6 +393,16 @@ all beings; संमोहम् to delusion; सर्गे at birth; या�
 परन्तप O Parantapa (scorcher of the foes).Commentary Where there is pleasure there is Raga or attachment where there is pain there is Dvesha or aversion. There is the instinct in man to preserve his body. Man wishes to attain those objects which help the preservation of the body.
 He wishes to get rid of those objects which give pain to the body and the mind. On account of delusion caused by the pairs of opposites;
 desire and aversion spring up and man cannot get the knowledge of the things as they are; even of this external universe of senseexperience and it needs no saying that in a man whose intellect is overwhelmed by desire and aversion there cannot arise the transcendental knowledge of the innermost Self.Raga (attraction) and Dvesha (repulsion); pleasure and pain; heat and cold; happiness and misery; joy and sorrow; success and failure; censure and priase; honour and dishonour are the Dvandvas or the pairs of opposites. Desire and aversion (or attraction and repulsion) induce delusion in all beings and serve as obstacles to the dawn of the knowledge of the Self.He whose intellect is obscured by the delusion caused by the pairs of opposites is not able to realise I am the Self. Therefore he does not adore Me as the Self.He who is a victim of RagaDvesha loses the power of discrimination. He wishes that pleasant objects should last for ever and that disagreeable or unpleasant objects should disappear immediately. How could this be Objects that are conditioned in time; space and causation will perish. That which is agreeable and pleasant now will become disagreeable and unpleasant after some time. The mind is ever fluctuating. It demands variety and gets disgusted with monotony.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+All beings, O scorcher of foes, are deluded at birth by that deception due to the pairs of opposites which arises out of desire and aversion, O descendant of Bharata.
+</details>
+
+<details><summary>Telang</summary>
+
+All beings, O terror of (your) foes! are deluded at the time of birth by the delusion, O descendant of Bharata! caused by the pairs of opposites arising from desire and aversion.
 </details>
 </details>
 

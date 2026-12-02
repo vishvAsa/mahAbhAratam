@@ -29,6 +29,11 @@ title_full = "179 प्रह्लाद और अवधूतका सं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O thou that art conversant with the conduct of men, tell me by what conduct a person may succeed in this world, freed from grief. How also should a person act in this world so that he may attain to an excellent end?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन वृत्तेन वृत्तज्ञ वीतशोकश्चरेन्महीम्।  
@@ -58,6 +63,11 @@ _राजा युधिष्ठिरने पूछा—_ पिताम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma said, 'In this connection is cited the old story of the discourse between Prahlada and the sage Ajagara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +137,11 @@ _भीष्मजी कहते हैं—_ राजन्! इस वि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Once on a time king Prahlada of great intelligence questioned a wandering Brahmana of great intelligence and a cleansed and tranquil soul.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्थः शक्तो मृदुर्दान्तो निर्विधित्सोऽनसूयकः।  
@@ -158,6 +173,11 @@ _प्रह्लाद बोले—_ ब्रह्मन्! आप स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Prahlada said, 'Freed from desire, with a cleansed soul, possessed of humility and self-restraint, without desire of action, free from malice, agreeable in speech, endued with dignity and intelligence and wisdom, thou livest (in simplicity) like a child. Thou never covetest any kind of gain, and never grievest at any kind of loss. Thou art always contented, O Brahmana, and dost not seem to regard anything in the world. While all other creatures are being borne away in the current of desire and passion, thou art perfectly indifferent to all acts appertaining to Religion, Profit, and Pleasure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +229,11 @@ _प्रह्लाद बोले—_ ब्रह्मन्! आप स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou seemest to be in a state of quietude (without the possibility of agitation).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानुतिष्ठसि धर्मार्थौ न कामे चापि वर्तसे।  
@@ -233,6 +258,13 @@ _प्रह्लाद बोले—_ ब्रह्मन्! आप स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Disregarding all objects of the senses, thou movest like an emancipated self, only witnessing everything (but never taking part in anything). What, O sage, is thy wisdom, what thy learning, and what thy behaviour (in consequence of which all this becomes possible)? Tell me this without delay, if, O Brahmana, thou thinkest it will do me good!'
+
+"Bhishma continued, 'That intelligent Brahmana who was well-conversant with the duties of the world, thus questioned by Prahlada, answered him in sweet words of grave import. Behold, O Prahlada, the origin of creatures, their growth, decay, and death, are traceable to no (intelligible) cause. It is for this that I do not indulge in either joy or sorrow. All the propensities (for action) that exist in the universe may be seen to flow from the very natures of the creatures (to which they inhere).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +328,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All things (in the universe) are depended on their respective natures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य प्रह्राद भूतानामुत्पत्तिमनिमित्ततः ।  
@@ -327,6 +364,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hence, I am not delighted with anything. Behold, O Prahlada, all kinds of union have an aptitude for disunion. All acquisitions are certain to end in destruction. Hence I never set my heart upon the acquisition of any object. All things possessed of attributes are certain to meet with destruction.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावादेव संदृश्या वर्तमानाः प्रवृत्तयः।  
@@ -351,6 +393,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What remains there for a person then to do who (like me) is conversant with both the origin and the end of things?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +455,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of all things, large or small, born in the ocean of waters, the end is noticeable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलजानामपि ह्यन्तं पर्यायेणोपलक्षये ।  
@@ -432,6 +484,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I see also the death, which is manifest, O chief of Asuras, of all things, mobile and immobile, belonging to the land.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +515,13 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of Danavas, death comes in season unto even the strongest of winged creatures which range the sky. I see again that the luminous bodies, large and small, which move in the firmament, fall down when their time comes.
+
+Beholding all created things Possessed of knowledge, to be thus liable to be affected by death, and thinking all things to be possessed of the same nature, I sleep in peace without any anxiety of heart. If I get without trouble a copious repast, I do not scruple to enjoy it. On the other hand, I pass many days, together without eating anything.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरिक्षचराणां च दानवोत्तम पक्षिणाम्।  
@@ -477,6 +541,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sometimes people feed me with costly viands in profusion, sometimes with a small quantity, sometimes with even less, and sometimes I get no food whatever. I sometimes eat only a portion of a grain; sometimes the dry sesame cakes from which the oil has been pressed out, I sometimes eat rice and other food of the richest kind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +591,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sometimes I sleep on an elevated bedstead of the best kind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +646,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sometimes I sleep on the bare ground.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +703,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sometimes my bed is made within a fine palace or mansion. I am sometimes clad in rags, sometimes in sackcloth, sometimes in raiments of fine texture, sometimes in deer-skins, sometimes in robes of the costliest kind. I never reject such enjoyments as are consistent with virtue and as are obtained by me without effort.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धारयामि च चीराणि शाणक्षौमाजिनानि च।  
@@ -648,6 +732,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not, at the same time, strive for attaining such objects as are difficult of acquisition.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +764,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The rigid vow I have adopted is called Ajagara.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -704,6 +798,13 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That vow can secure immortality. It is auspicious and griefless. It is incomparable and pure. It is consistent with the counsels of the wise. It is disapproved by persons of foolish understanding who never follow it.
+
+With a pure heart I conduct myself according to it. My mind never swerves from this vow. I have not swerved from the practices of my order. I am abstemious in everything. I know the past and the present. Divested of fear and wrath and cupidity and errors of judgment, I follow this vow with a pure heart. There are no restrictions in respect of food and drink and other objects of enjoyment for one practising this vow. As everything is dependent on destiny, there is no observance of the considerations of time and place for one like us. The vow I follow contributes to true happiness of the heart. It is never observed by those that are wicked. I follow it with a pure heart. Induced by cupidity, men pursue different kinds of wealth. If baffled in the pursuit, they become depressed by sorrow. Reflecting properly upon all this by the aid of my intelligence which has penetrated the truths of things, I follow this vow with a pure heart. I have seen persons in distress seeking, for the acquisition of wealth, the shelter of men, good and bad. Devoted to tranquillity, and with my passions under control, I follow this vow with a pure heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -769,6 +870,13 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding, by the aid of truth, that happiness and misery, loss and gain, attachment and renunciation, death and life, are all ordained by destiny, I follow this vow with a pure heart.
+
+Divested of fear and attachment and errors of judgment and pride, and endued with wisdom, intelligence, and understanding, and devoted to tranquillity and hearing that large snakes without moving enjoy the fruit that comes to them of itself, I follow their practice with a pure heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमिदमिति तृष्णयाभिभूतं  
@@ -833,6 +941,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without restrictions of any kind in respect of bed and food, endued by my nature with self-restraint, abstemiousness, pure vow, truth, and purity of conduct, and without any desire to store (for future use) the rewards of action, I follow, with a delighted and pure heart, this vow. All causes of sorrow have fled from me in consequence of my having driven off the object of desire. Having received an accession of light, I follow this vow with a pure heart, for controlling my soul which is thirsty and unrestrained but which is capable (under proper culture) of depending upon itself (without the necessity of external objects to keep it engaged). Without paying any heed to the concerns towards which my heart, mind, words would like to lead me, and marking that the happiness which is connected with these is both difficult of acquisition and fleeting in respect of duration, I follow this vow with a pure heart.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखमसुखमलाभमर्थलाभं  
@@ -891,6 +1004,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Learned men possessed of great intelligence, desirous of proclaiming their own feats, have while establishing their own theories and censuring those of others, said this and that on this topic which is incapable of being settled by disputation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनियतशयनासनः प्रकृत्या  
@@ -926,6 +1044,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Foolish men fail to understand this vow in a proper light. I, however, see it to be destructive of Ignorance. Regarding it also as fraught with immortality and as a remedy against diverse kinds of evil, I wander among men, having subdued all faults and having freed myself from thirst (after worldly goods)!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपगतमसुखार्थमीहनार्थै-  
@@ -960,6 +1083,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Bhishma continued, 'That high-souled person who, having freed himself from attachments and divested himself of fear, cupidity; foolishness, and wrath, follows this Ajagara vow, or indulges in this sport, as it may be called, certainly succeeds in passing his days in great delight.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

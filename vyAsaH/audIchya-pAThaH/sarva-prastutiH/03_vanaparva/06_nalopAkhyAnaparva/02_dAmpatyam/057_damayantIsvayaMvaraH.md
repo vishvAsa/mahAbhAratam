@@ -54,6 +54,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vrihadaswa said, 'Damayanti, having bowed down unto the gods, thus addressed Nala with a smile, 'O king, love me with proper regard, and command me what I shall do for thee. Myself and what else of wealth is mine are thine.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा पृथिवीपालाः सर्वे हृच्छयपीडिताः।  
@@ -79,6 +84,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Grant me, O exalted one, thy love in full trust.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +136,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O king, the language of the swans in burning me. It is for thy sake, O hero, that I have caused the kings to meet. O giver of proper honour, if thou forsake me who adore thee, for thy sake will I resort to poison, or fire, or water or the rope.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां राजसमितिं पुण्यां नागैर्भोगवतीमिव।  
@@ -166,6 +181,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by the daughter of the king of the Vidarbhas, Nala answered her saying, 'With the Lokapalas present, choosest thou a man?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुकेशान्तानि चारूणि सुनासाक्षिभ्रुवाणि च।  
@@ -185,6 +205,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou turn thy heart to those high-souled lords, the creators of the worlds, unto the dust of whose feet I am not equal.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +236,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Displeasing the gods, a mortal cometh by death.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या गात्रेषु पतिता तेषां दृष्टिर्महात्मनाम्।  
@@ -230,6 +260,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Save me, O thou of faultless limbs! Choose thou the all-excelling celestials. By accepting the gods, do thou enjoy spotless robes, and celestial garlands of variegated hues, and excellent ornaments. What woman would not choose as her lord Hutasana--the chief of the celestials, who compassing the earth swalloweth it?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +367,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What woman would not choose him as her lord the dread of whose mace induceth all creatures to tread the path of virtue?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतानि देवलिङ्गानि तर्कयामास भारत।  
@@ -364,6 +404,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And what woman would not choose as her lord the virtuous and high-souled Mahendra, the lord of the celestials, the chastiser of Daityas and Danavas?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +507,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Or, if thou couldst choose in thy heart Varuna amongst the Lokapalas, do so unhesitatingly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वं चैव रूपं कुर्वन्तु लोकपाला महेश्वराः।  
@@ -505,6 +555,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O accept this friendly advice.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +605,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Naishadha, Damayanti, with eyes bathed in tears of grief spake thus unto Nala, 'O lord of the earth, bowing to all the gods, I choose thee for my lord.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +658,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Truly do I tell thee this.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हाहेति सहसा मुक्तः शब्दो नराधिपैः ॥ २८ ॥
@@ -642,6 +707,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king, who had come as the messenger of the gods, replied unto the trembling Damayanti standing with folded hands, 'O amiable one, do as thou pleasest. Having given my pledge, O blessed one, unto the gods in especial, how can I, having come on other's mission, dare seek my own interest?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +764,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If seeking my own interest consists with virtue, I will seek it, and do thou also, O beauteous one, act accordingly.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावच्च मे धरिष्यन्ति प्राणा देहे शुचिस्मिते।  
@@ -714,6 +789,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then Damayanti of luminous smiles slowly spake unto king Nala, in words choked with tears, 'O lord of men I see a blameless way, by which no sin whatever will attach unto thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -741,6 +821,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, do thou, O foremost of men, come to the Swayamvara in company with all the gods headed by Indra. There, O Monarch, in the presence of the Lokapalas I will, O tiger among men, choose thee--at which no blame will be thine.' Thus addressed, O monarch, by the daughter of Vidarbha, king Nala returned to where the gods were staying together. And beholding him approach those great gods, the Lokapalas, eagerly asked him about all that had happened saying, 'Hast thou, O king, seen Damayanti of sweet smiles?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -824,6 +909,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What hath she said unto us all?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमस्त्वन्नरसं प्रादाद् धर्मे च परमां स्थितिम् ॥ ३७ ॥
@@ -886,6 +976,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O sinless monarch, tell us everything.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरानेवं प्रदायास्य देवास्ते त्रिदिवं गताः।  
@@ -917,6 +1012,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Nala answered, 'Commanded by you I entered Damayanti's palace furnished with lofty portals guarded by veteran warders bearing wands. And as I entered, no one perceived me, by virtue of your power, except the princess.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -975,6 +1075,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And I saw her hand-maids, and they also saw me. And, O exalted celestials, seeing me, they were filled with wonder. And as I spake unto her of you, the fair-faced maiden, her will fixed on me, O ye best of the gods, chose me (for her spouse).'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवाप्य नारीरत्नं तु पुण्यश्लोकोऽपि पार्थिवः ॥ ४२ ॥  
@@ -1000,6 +1105,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the maiden said, 'Let the gods, O tiger among men, come with thee to the Swayamvara, I will in their presence, choose thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1053,6 +1163,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At this, O thou of mighty arms, no blame will attach to thee.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनश्च रमणीयेषु वनेषूपवनेषु च ॥ ४५ ॥  
@@ -1105,6 +1220,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'This is all, ye gods, that took place, as I have said. Finally, everything rests with you, ye foremost of celestials.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

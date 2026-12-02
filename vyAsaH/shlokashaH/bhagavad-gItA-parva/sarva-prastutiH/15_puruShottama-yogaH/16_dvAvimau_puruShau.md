@@ -45,6 +45,11 @@ title = "16 द्वाविमौ पुरुषौ"
 It has no specific connection with particular transformations of non-conscient matter like the bodies of Brahma etc. Here also the designation of the term in singular (as expressing a generic class) denoting the totality of liberated selves, is used on account of the single condition of dissociation from non-conscient matter. It does not mean that before this, in time without beginning, there existed but a single liberated self. So it is stated: 'Purified by the austerity of knowledge, many have attained My state' (4.10); and 'They are not born at the time of creation, nor do they suffer at the time of dissolution'
 (14.2).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Twofold are the souls in the world, the Kshara and the Akshara; the Kshara is the sum of all (bound) beings, Akshara is the Constant.'
+</details>
 </details>
 
 </div>
@@ -165,6 +170,7 @@ to the countless seeds of worldly existence, it does not perish.
 इत्येवमुक्तम्।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 द्वाविति। विशिष्टोपाधयः तेजोबलादयः तत्तदुपाधयः परस्परं भिन्नाः। तत्कृतो भगवतो विभूतिसङ्क्षेपो ‘यदादित्यगतं तेजः’ इत्यादिना ग्रन्थेनोक्तः। प्रकर्षेण विभक्तः प्रविभक्तः प्रविविक्तस्तद्भावेन प्रविभक्ततया क्षराक्षरोपाधिद्वयाद् विविच्येत्यर्थः। निरुपाधिकस्य उपाधिरहितस्य, निर्विशेषस्येति यावत्। अत एव केवलस्य एकस्यात्मनश्चिन्मात्रस्येति वा। तत्त्वं याथार्थ्यं, स्वरूपमिति यावत्। तस्य निर्धारयितुमिच्छया निर्दिधारयिषया । त्रिधा राशीकृत्येति। राशित्रयीकृत्येत्यर्थः। 
@@ -184,6 +190,23 @@ to the countless seeds of worldly existence, it does not perish.
 तथा एक एव चित्पदार्थः ‘कूटस्थ’ इति वाक् येनापि प्रतिपाद्येत चेत् पुनरुक्तिदोषश्च। न च न पुनरुक्तिदोषः, यथा अविनाशी पदार्थो द्विविधः तथा चित्पदार्थोऽपि द्विविध एव, जीवेश्वरभेदात्। तत्र जीवः कूटस्थवाक् येनेश्वरः परमात्मवाक् येन च प्रतिपाद्यत इति वाच्यम् ; ‘परमात्मेति चाप्युक्तो देहेऽस्मिन् पुरुषः परः’ इति परमात्मवाक् यस्यापि जीवप्रतिपादकत्वात्। कूटस्थवाक् यस्यापि निर्विकारेश्वरप्रतिपादकत्वाच्च। ‘एतस्य वा अक्षरस्ये’ति श्रुतिर्ह्यक्षरशब्दमीश्वरं परं ब्रूते। न च तत्तत्प्रकरणादिवशात् तत्तच्छब्दानां तत्तदर्थविशेषवाचकत्वमिति प्रकृतेऽक्षरशब्दः कूटस्थशब्दश्च जीवपर एव। परमात्मशब्दस्तु ईश्वरपर एवेति वाच्यम् ; चित्पदार्थस्ये- श्वरस्याचित्पदार्थाद् वैलक्षण्यसत्त्वेऽपि चित्पदार्थाज्जीवाद्वैलक्षण्यस्य दुर्वचत्वेन ‘उत्तमः पुरुषस्त्वन्यः’ इति कथनस्यासङ्गतत्वापत्तेः। न च ज्ञानैकाकारयोरपि जीवेश्वरयोर्धर्मतो भेदोऽस्तीति वाच्यम् ; निर्धर्मकत्वाच्चैतन्यस्य जीवेश्वरस्वरूपभूतस्य। प्रकृतिवियुक्तं हि मुक्तप्राप्यमात्मस्वरूपं सच्चिदानन्दं सुखादिसंसाररहितं सर्वज्ञं चेति तवाप्यभ्युपगमः। तस्मान्न सर्वज्ञत्वकिञ्चिज्ज्ञत्वप्रयुक्तोऽपि जीवेश्वरभेदोऽस्ति। न च सर्वज्ञं यदि चैतन्यं तर्हि सधर्मकमेवेति वाच्यम् ; सर्वज्ञत्वं सर्वावभासनम् , तच्चानुभवमात्रं चैतन्यमेवेत्यभ्युपगमात्। तस्मादिह कूटस्थवाक् यमविनाश्यचिद्द्रव्यमेव प्रतिपादयति, न त्वात्मानम् , तस्योत्तरवाक् येन प्रतिपादयिष्य- माणत्वादिति नात्र जीवेश्वरभेदकल्पनं न्याय्यमिति स्थितमद्वैतम्॥१६॥
 
 [[८०१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+There are these two beings in the world, [*] I am the witness of all that is good and evil in their hearts.—A. [†] Who am the wire-puller (Sûtra-dhâra) standing behind the machine of the universe, who presides over all actions.—A. [‡] Memory of what was experienced in the past births, and knowledge of things transcending the ordinary limits of space, time, and visible nature.—A. [§] Such as the sun.—A. the perishable and the imperishable : the perishable comprises all creatures; the immutable is called the imperishable.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+द्वाविमाविति । क्षरश्च । चकारः समुच्चयार्थः । क्षरः स्वकाले क्षरति नश्यतीति क्षरः नश्वरो महदादिस्थूलान्तः संसारलक्षणः कार्यवर्गः सर्वोपि एकः पुरुषः । अक्षरश्च । चः समुच्चयार्थः । पुरुषो द्वितीयः क्षरो यथा स्वकाले क्षरति तथा अयं न क्षरतीत्यक्षरः परमात्मविज्ञानेन विना न विनश्यति । मूलप्रकृतिः । संसारकारणलक्षणः पुरुषः । पुरुषस्यात्मन उपाधित्वेन द्वयोरपि क्षराक्षरयोः पुरुषत्वं नतु वस्तुतः । परिच्छिन्नत्वादनित्यत्वादसत्त्वाच्च । एवकारोऽत्रानुसंधातव्यः । अर्थानुसारित्वात् पदविनियोगस्य ताविमौ क्षराक्षरौ द्वावेव पुरुषौ लोके संसारे पुरुषस्यात्मनः संसारित्वसिद्धये क्षराक्षरौ द्वावेव पुरुषौ पुरुषोपाधी नान्यस्ततः कश्चिदित्येवकारस्यार्थः । कौ तौ क्षराक्षरावित्याकाङ्क्षायामाह-क्षर इत्यादिना । भवन्तीति भूतान्याकाशादीनि भूम्यन्तानि देहेन्द्रियादीनि भूतकार्याणि च सर्वाणि क्षर इत्युच्यन्ते । अभिव्यक्तनामरूपात्मकं महदादिविकारजातं देहान्तं सर्वं क्षराख्यः पुरुष इत्यर्थः । महदादिपृथिव्यन्तः समष्टिव्यष्ट्यात्मकः स्थूलसूक्ष्मप्रपञ्चलक्षणकार्यराशिः कूट इत्युच्यते । सर्वोपि विकारमात्रः । तत्र कूटे स्वकार्ये सर्वत्र कारणत्वेन घटादिषु मृदिव बहिरन्तश्च सर्वतो व्याप्य तिष्ठतीत्यव्यक्तं प्रकृतिशब्दवाच्यं कूटस्थ इत्युच्यते । यद्वा पुत्रसन्ततेः पुत्रिकासन्ततेश्च मूलभूतः पुरुषः कूटस्थ इत्युच्यते । तद्वद्रजःकार्यसन्ततेस्तमःकार्यसन्ततेः सत्वकार्यसन्ततेश्च मूलभूता त्रिगुणात्मिका प्रकृतिः कूटस्थ इत्युच्यते । यद्वा कूटसाक्षीत्यत्र कूटशब्दः कपटवाची तत्र कूटे कपटे पुरुषस्य विपरीतभावाचरणे तिष्ठतीति कूटस्थो माया सैवाक्षर इत्युच्यते । क्षरश्चाक्षरश्चैतत् द्वयमेवात्मनः संसारित्वस्य कारणम् । एतन्निवृत्तिकारणं तु ऽन सत्तन्नासदुच्यतेऽ इति न्यायेन तयोर्निरसनमेव । एवं निरस्ताशेषविशेषे परे ब्रह्मण्यात्मभावापत्त्या पुनरनात्माऽनालम्बनमेव विदेहमुक्तिकारणमिति पूर्वमेवोक्तं तन्न विस्मर्त्तव्यम् ।  
+एवं क्षराक्षरयोः कार्यकारणयोरुभयोः पुरुषशब्दवाच्यत्वं प्रतिपाद्य, एताभ्यामेवोपाधिभ्यामुभाभ्यां भिन्नं तद्धर्मकर्माद्यस्पृष्टं नित्यशुद्धबुद्धमुक्तस्वभावं पदशब्दार्थं मुक्तोपसृप्यं परं तत्त्वं निर्दिशति--
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+द्वाविति । लोके ऽस्मिन् संसारभूमौ द्वाविमौ पुरुषावुच्येते । कौ ताविति तत्राह—क्षर इति । क्षरतीति क्षरः क्षणभङ्गुरत्वात्, अविद्यातत्कार्यतो न क्षरतीत्यक्षरः, क्षरश्चाक्षर एव चेति द्वाविमौ पुरुषौ विद्येते इत्यर्थः । को ऽयं क्षर इति तत्राह—सर्वाणीति । भूतानि ब्रह्मादिस्तम्बान्तभूतग्रामशरीराणि, तेषामदृष्टदृष्टनष्टरूपत्वेन मध्यमक्षणभावित्वात् सर्वाणि भूतान्येव क्षरशब्देनोच्यन्ते । अज्ञलोकस्य शरीरेष्वेव पुरुषत्वप्रसिद्धेः को ऽयमक्षर इति तत्राह—कूटस्थ इति । स्वात्तोपाधिषु प्रतिक्षणं विनश्यत्स्वपि कूटः शिलाराशिरिवाविनाशितया तिष्ठतीति कूटस्थः । यद्वा कूटं तूलाविद्यातत्कार्यजातम्, तत्राविकारित्वेन तिष्ठतीति कूटस्थः चेतनो᳙ जीवो ऽक्षरः पुरुष उच्यते विवेकिभिर्देहातिरेकेण पुरुषग्रहणात् ।  
+यदर्थमेतौ विवक्षितौ तदेतत्क्षराक्षरातीतत्वेन नित्यशुद्धबुद्धपरमानन्दस्वभावं परमाक्षरं क्षराक्षरोपाधिगुणदोषास्पृष्टत्वात् स्वस्य निष्कलं भावमुपदिशति—
 </details>
 </details>
 
@@ -212,6 +235,11 @@ to the countless seeds of worldly existence, it does not perish.
 संसारबन्धः सोऽस्यास्तीति जालःअर्श आदिभ्योऽच् \[अष्टा.5।2।127\] इति।
 तद्रहितश्चाजालः अभिमानाभावात्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+These are the only two Purushas in the world the Kshara (perishable) and the Akshara (the imperishable.) The Kshara comprises all beings and the Akshara is declared to be that which remains unchanging like the sky.
+</details>
 </details>
 
 </div>
@@ -221,6 +249,197 @@ to the countless seeds of worldly existence, it does not perish.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 <div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="../18_yasmAtxaramatIto-.md">
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vishvAsa-prastutiH/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md">
+
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+
+यस्मात् क्षरम् +++(→भूतसङ्घातानि )+++ अतीतो ऽहम्,   
+अक्षराद् +++(→विभु-चेतसो)+++ अपि चोत्तमः।  
+अतोऽस्मि लोके वेदे च  
+प्रथितः **पुरुषोत्तमः**॥15.18॥
+</details>
+
+</div>
+
+<div class="js_include collapsed" newlevelforh1="3" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md">
+
+<details><summary><h3>मूलम् …{Loading}…</h3></summary>
+
+यस्मात्क्षरमतीतोऽहमक्षरादपि चोत्तमः।  
+अतोऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः॥15.18॥
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="3" title="रामानुजः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/rAmAnujaH/sarvASh_TIkAH/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md">
+
+<details open><summary><h3>रामानुजः …{Loading}…</h3></summary>
+<details><summary>रामानुजः - मूलम्</summary>
+
+॥15.18॥**यस्माद्** एवम उक्तैः स्वभावैः **क्षरं** पुरुषम् **अतीतो ऽहम्; अक्षरात्** मुक्ताद् अप्य् उक्तैर् हेतुभिर् उत्कृष्टतमः; **अतः** अहं **लोके वेदे च पुरुषोत्तमः** इति **प्रथितो ऽस्मि।** वेदार्थावलोकनाद् लोक इति स्मृतिर् इह उच्यते। श्रुतौ स्मृतौ च इत्यर्थः।  
+        
+श्रुतौ तावत् -- परं ज्योतिरूपं सम्पद्य स्वेन रूपेणाभिनिष्पद्यते स उत्तमः पुरुषः (छ॰ उ॰ 8।12।3) इत्यादौ। स्मृतौ अपिअंशावतारं पुरुषोत्तमस्य ह्यनादिमध्यान्तमजस्य विष्णोः। (वि॰ पु 5।17।33) इत्यादौ।
+</details>
+
+<details><summary>वेदान्तदेशिकः</summary>
+
+॥15.18॥ एवं प्रतिज्ञातमन्यत्वं श्रुतिस्मृतिप्रसिद्धधात्वर्थया समाख्यया स्थापितं तदेव पुनस्तथाभूतसमाख्यान्तरेणउत्तमः पुरुषः इत्यनुवादस्मारितेन स्थिरीक्रियतेयस्मात् इतिश्लोकेन। एतेन पूर्वश्लोके पराक्त्वनिर्देशोऽपि स्वविषय एवेति दर्शितम्। अत्रयतोऽसावग्निमान्; अतएव धूमवान् इत्यादिवत्साध्यमेव साधकं प्रति नियामकतया हेतुर्व्यपदिश्यते। तच्च साध्यं सहेतुकमिह समाख्यानिदानमित्यभिप्रायेणाहयस्मादेवमुक्तैः स्वभावैरिति। क्षरमतीतः इति तत्स्वभावगन्धानाघ्रातत्वमुच्यते। अत्रापि क्षरशब्दः प्रस्तुतैकार्थ्यान्न प्रधानविषय इत्याहक्षरं पुरुषमिति। अक्षरशब्दस्य प्रधानेश्वरादिष्वपि प्रयोगात्तद्व्यवच्छेदायकूटस्थोऽक्षरः \[15।16\] इत्युक्तैकार्थ्यमाहअक्षरान्मुक्तादिति। एतेन पुरुषोत्तमशब्दनिरुक्तिरप्यत्र दर्शिता। उक्तैर्हैतुभिरिति -- षष्ठी हेतुप्रयोगे \[अष्टा.2।3।26\] इति नियमस्य प्रयोजनरूपहेतुविषयतयैव प्रयोगप्राचुर्यान्न तृतीययानुपपत्तिः। उत्तमशब्दे प्रकृतिप्रत्ययभेदेन विवक्षितमाह -- उत्कृष्टतम इति। मुक्तो हि बद्धादुत्कृष्टः ततोऽप्यसौ सर्वान्तरात्मत्वादिभिरुक्तैर्हेतुभिरुत्कृष्टतमः। प्रथितशब्देन केवलप्रधनविधेः प्रकृतानन्वयात्सविशेषणोऽसौ विशेषणोपसङ्क्रामीत्यभिप्रायेणपुरुषोत्तम इतीति इतिकरणम्। नात्र लोकशब्दो भुवनविषयः; जनविषयो वा तत्र प्रकृतनिरुक्तिविवक्षाप्रमाणत्वासम्भवात्। नच काव्यादिप्रयोगपरता; तत्राप्यतितरां स्वारस्याभावात्। अतो वेदसहपाठात्तदनुवर्तिस्मृतिपरोऽयम्। तत्र च लोक्यतेऽनेन वेदार्थ इति व्युत्पत्त्या वृत्तिरित्यभिप्रायेणाह -- वेदार्थावलोकनादिति। श्रुतौ स्मृतौ चेत्यर्थ इति। अयमभिप्रायः -- श्रूयते नित्यमिति हि श्रुतिः। अतो वक्तृदोषप्रसङ्गाभावादशिथिलसम्प्रदायत्वाच्च तदुक्तं तावत्प्रामाणिकमेव। स्मृतिरप्यल्पश्रुतैर्दुरवबोधसकलशाखानुगतमर्थं सङ्कलव्योपबृंहयन्ती परमात्मतममन्वादिप्रणीता प्रमाणमेवेति तया वेदार्थावलोकनं युक्तम् -- इति।  
+        
+परं ज्योतिरुपसम्पद्य इति मुक्तोपसम्पत्तव्यतया निर्दिष्टो निरतिशयदीप्तियुक्तः पुरुष एवात्र स उत्तमः पुरुषः इति परामृश्य विशेष्यते तदुपबृंहणाय हिउत्तमः पुरुषस्त्वन्यः \[15।17\] इति तत्तुल्यव्यस्तप्रयोगोऽयं प्रदर्शित इत्यभिप्रायेणपरं ज्योतिः इत्यादिवाक्योदाहरणम्। अत्रप्रथितः पुरुषोत्तमः इत्युक्तसमस्तप्रयोगप्रदर्शनार्थतयाअंशावतारं पुरुषोत्तमस्य \[वि.पु.5।17।33\] इति स्मृत्युदाहृतिः। अत्रविष्णोः इति सञ्ज्ञानिर्देशेऽपिपुरुषोत्तमस्य इति विशेषणैकार्थ्यस्य विवक्षितत्वाद्योगरूढोऽयं शब्द इति सिद्धम्। एतेनरूढ्या तु कामं पुरुषोत्तमोऽस्तु इति प्रलपन् वेदबाह्यः प्रत्युक्तः। ननु कथं यौगिकार्थविवक्षायामस्य साधुता न तावदसौ समानाधिकरणसमासःसन् महत्परमोत्तमोत्कृष्टाः पूज्यमानैः \[अष्टा.2।1।61\] इति प्रथमानिर्दिष्टस्योत्तमशब्दस्योपसर्जनतया पूर्वनिपातापातात्। नापि व्यधिकरणः। उत्तमः पुरुष इवेत्युपमितविवक्षानुपपत्तेः तदर्थतयोदाहृतायां श्रुतावपि वैयधिकरण्यादर्शनात्। नचासौ षष्ठीसमासः; निर्धारणे तन्निषेधात् नचान्यस्यापीह सम्भव इति। मैवं; षष्ठीसमासस्यैवात्र युक्तत्वात् नहि वयमत्र निर्धारणार्थतां ब्रूमः। पुत्रादिवत्सम्बन्धिशब्दो ह्यसौ। अधमादिसापेक्षं ह्युत्तमत्वम्। इदं च सूचितम् -- उक्तैर्हेतुभिरुत्कृष्टतम इति जातिगुणाद्यसम्बन्धिशब्देषु हि निर्धारणे षष्ठी। सम्बन्धसामान्यविहिता च षष्ठी तत्तत्सम्बन्धिशब्दसमभिव्याहारानुरोधेन तत्सम्बन्धविशेषं प्रतिपादयति। एवमेव हि नागोत्तमादिशब्दानां साधुत्वं वैयाकरणैर्व्याख्यातम्। अत्र चउत्तमः पुरुषस्त्वन्यः \[15।17\]क्षरमतीतोऽहमक्षरादपि चोत्तमः इति चार्थकथनमात्रं; न तु तत्समासांशद्वयविवक्षा। एवमेव स उत्तमः पुरुषः इति श्रुत्युदाहरणमपि। केचित्तु पञ्चमीसमासं व्याकुर्वते। न चोत्तमशब्दयोगे पञ्चमी न शिष्टेति वाच्यं यथायस्मादधिकम् \[अष्टा.2।3।9\] इत्यादिसौत्रप्रयोगादशिष्टस्यापि परिग्रहःएवमक्षरादपि चोत्तमः इत्यादिप्रयोगबलादेव तत्परिग्रहोपपत्तेः। इदमपि सूचितम्मुक्तादप्युक्तैर्हेतुभिरुत्कृष्टतम इति। योगविभागाच्च पञ्चम्या उत्तमादिशब्दैः समासोऽप्यनुशिष्ट एव। एवं सप्तमीसमासत्वेऽपि न दोषः; शौण्डादिष्वपठितत्वेऽपि तत्रापि योगविभागाभ्यनुज्ञानादेव तदुपपत्तेः। एतत्सर्वं विजानद्भिर्महाकविभिरपि विवक्षितयोग एवायं प्रयुज्यते प्रतिपाद्यते च। तथाऽऽदिकाव्येन च तेन विना निद्रां लभते पुरुषोत्तमः \[वा.रा.1।18।30\] इति। तदेतत्सर्वमभिसन्धाय भगवद्यामुनमुनिभिरुक्तं स्तोत्रेकः पुण्डरीकनयनः पुरुषोत्तमः कः इति।
+</details>
+
+<details><summary>आदिदेवानन्दः</summary>
+
+15.18 Inasmuch as I transcend the perishable (i.e., bound) Person of the aforesaid nature, and I am higher, for reasons stated earlier, than the imperishable Person or liberated self, therefore I am styled the Supreme Person in the Smrti and Srutis. The Smrti is called Loka by reason of its leading to the meaning of the Vedas. The meaning is that I am famous in the Srutis and in the Smrti. In the Sruti for instance; 'Reaching the Supreme Light, it appears in its own nature. He is the Supreme Person'
+(Cha. U., 8.12.3). In the Smrti we have texts like 'I will approach Him
+(Sri Krsna), the Supreme Person who is the incarnation of a portion of Visnu, who is without beginning, middle or end' (V. P., 5.17.33).
+</details>
+
+<details><summary>Govindacharya</summary>
+
+'Since I do surpass the Kshara and even do excel the Akshara, I am reputed as Purushottama both in the Smṛitis and the Vedas.'
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="3" title="शङ्करः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md">
+
+<details open><summary><h3>शङ्करः …{Loading}…</h3></summary>
+<details><summary>शङ्करः - मूलम्</summary>
+
+॥15.18॥ --,**यस्मात् क्षरम् अतीतः अहं** संसारमायावृक्षम् अश्वत्थाख्यम् अतिक्रान्तः अहम् **अक्षरादपि** संसारमायारूपवृक्षबीजभूतादपि **च उत्तमः** उत्कृष्टतमः ऊर्ध्वतमो वा; **अतः** ताभ्यां क्षराक्षराभ्याम् उत्तमत्वात् **अस्मि लोके वेदे च प्रथितः** प्रख्यातः। **पुरुषोत्तमः** इत्येवं मां भक्तजनाः विदुः। कवयः काव्यादिषु च इदं नाम निबध्नन्ति। पुरुषोत्तम इत्यनेनाभिधानेनाभिगृणन्ति॥ अथ इदानीं यथानिरुक्तम् आत्मानं यो वेद; तस्य इदं फलम् उच्यते --,
+</details>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+15.18 Yasmat, since; aham, I; am atitah, transcendental; ksaram, to the
+mutable-I am beyond the Tree of Maya, called the Peepul Tree, which this
+worldly existence is; and uttamah, above, most excellent or the highest;
+as compared with api, even; the akasarat, immutable, which is the seed
+of the Tree of worldly existence; atah, hence, by virtue of being the
+most excellent as compared with the mutable and the immutable; aham, I;
+am prathitah, well known; loke, in the world; and vede, in the Vedas; as
+purusottamah, the supreme Person. Devoted persons know Me thus, and
+poets also use this name 'Purusottama' in their poetry etc.; they extol
+Me with this name. Thereafter, now is stated this result attained by one
+who knows the Self as described:
+</details>
+
+<details><summary>हरिकृष्णदासः</summary>
+
+॥15.18॥ उपर्युक्त ईश्वरका पुरुषोत्तम् यह नाम प्रसिद्ध है; उसका यह नाम
+किस कारणसे हुआ इसकी हेतुसहित उपपत्ति बतलाकर; नामकी सार्थकता दिखलाते हुए
+भगवान् अपने स्वरूपको प्रकट करते हैं कि मैं निरतिशय ईश्वर हूँ --, क्योंकि
+मैं क्षरभावसे अतीत हूँ अर्थात् अश्वत्थ नामक मायामय संसारवृक्षका अतिक्रमण
+किये हुए हूँ और संसारवृक्षके बीजस्वरूप अक्षरसे ( मूल प्रकृतिसे ) भी
+उत्तम -- अतिशय उत्कृष्ट अथवा अतिशय उच्च हूँ। इसीलिये अर्थात् क्षर और
+अक्षरसे उत्तम होनेके कारण; लोक और वेदमें; मैं पुरुषोत्तम नामसे विख्यात
+हूँ। भक्तजन मुझे इसी प्रकार जानते हैं और कविजन भी काव्यादिमें इसी नामका
+प्रयोग करते हैं अर्थात् पुरुषोत्तम् इसी नामसे ही मेरा वर्णन करते हैं।
+</details>
+
+<details><summary>आनन्दगिरिः</summary>
+
+॥15.18॥ किञ्च लोकवेदयोर्भगवतो नामप्रसिद्ध्या सिद्धमप्रपञ्चत्वमित्याह --
+**यथेति।** अश्वकर्णादिवदस्य नाम्नो रूढत्वादर्थविशेषाभावाद्भगवतोऽपि
+लौकिकेश्वरवदीश्वरत्वं सातिशयमिति नेत्याह -- **तस्येति।**
+यस्मादित्यस्यापेक्षितं निक्षिपति -- **अत इति।** उत्तमः पुरुष इति
+वाक्यशेषः।
+</details>
+
+<details><summary>नीलकण्ठः</summary>
+
+॥15.18॥**यस्मादिति।** क्षरं उपाधिं अक्षरं च उपाधिं अतीतोऽतिक्रम्य
+स्थितोऽहमतोऽक्षरादपि चेति चशब्दात् क्षरादपि उत्तम उत्कृष्टतमः।
+जडात्क्षररूपादुपाधेरुत्कृष्टस्तदुपहितो जीवश्चेतनत्वात्;
+ततोऽप्युत्कृष्टतरो मायोपाधिः स्वतन्त्रत्वात्;
+ततोऽप्युत्कृष्टतमोऽनुपाधिरनागन्तुकरूपत्वात्; अक्षरार्थः स्पष्टः।
+</details>
+
+<details><summary>धनपतिः</summary>
+
+॥15.18॥ अतएव क्षराक्षराभ्यामुत्तम इति। मम नाम्नो
+निर्वचनप्रसिद्धिरर्थवतीत्याह। यस्मात्क्षरं संसारमायावृक्षं
+अश्वत्थाख्यमतीतोऽहमक्षरादपि तद्वीजभूतान्मायासंज्ञकादपि चोत्तमः
+उत्कृष्टमः ऊर्ध्वतमो वा; अतः क्षराक्षराभ्यामुत्तमत्वाद्धेतोर्लोके
+कविकाव्यातौ वेदे च पुरुषोत्तमः प्रथितः प्रख्यातःहरिर्यथैकः पुरुषोत्तमः
+स्मतःस उत्तमः पुरुषः इत्यादिलोकवेदप्रसिद्धा पुरुषोत्तम इति मां भक्तजाना
+विदुः।
+</details>
+
+<details><summary>मधुसूदन-सरस्वती</summary>
+
+॥15.18॥ इदानीं यथाव्याख्यातेश्वरस्य क्षराक्षरविलक्षणस्य पुरुषोत्तम
+इत्येतत्प्रसिद्धनामनिर्वचनेन ईदृशः परमेश्वरोऽहमेवेत्यात्मानं दर्शयति
+भगवान् ब्रह्मणो हि प्रतिष्ठाहं तद्धाम परमं
+ममेत्यादिप्रागुक्तनिजमहिमनिर्धारणाय -- यस्मादिति। यस्मात् क्षरं
+कार्यत्वेन विनाशिनं मायामयं संसारवृक्षमश्वत्थाख्यमतीतोऽतिक्रान्तोऽहं
+परमेश्वरोऽक्षरादपि मायाख्यादव्याकृतात्अक्षरात्परतः परः इति
+पञ्चम्यन्ताक्षरपदेन श्रुत्या
+प्रतिपादितात्संसारवृक्षबीजभूतात्सर्वकारणादपि चोत्तम उत्कृष्टतमः। अतः
+क्षराक्षराभ्यां पुरुषोपाधिभ्यामध्यासेन
+पुरुषपदव्यपदेश्याभ्यामुत्तमत्वादस्मि भवामि लोके वेदे च प्रथितः प्रख्यातः
+पुरुषोत्तम इति स उत्तमः पुरुष इति वेद उदाहृत एव। लोके च
+कविकाव्यादौहरिर्यथैकः पुरुषोत्तमः स्मृतः इत्यादिप्रसिद्धंकारुण्यतो
+नरवदाचरतः परार्थान्पार्थाय बोधितवतो निजमीश्वरत्वम्। सच्चित्सुखैकवपुषः
+पुरुषोत्तमस्य नारायणस्य महिमा न हि मानमेति। केचिन्निगृह्य करणानि विसृज्य
+भोगमास्थाय योगममलात्मधियो यतन्ते। नारायणस्य
+महिमानमनन्तपारमास्वादयन्नमृतसारमहं तु मुक्तः।
+</details>
+
+
+<details><summary>रामरायः - १८</summary>
+
+यस्मादिति। अहं यस्मात् क्षरमतीतो यस्माच्चाक्षरादप्युत्तमः, अतोऽहं लोके वेदे च पुरुषोत्तम इति प्रथितोऽस्मि। ऊर्ध्वमूल- मित्युपक्रमादुपसंहारेऽपि तं स्मारयति— संसारेति। सर्वभूतमयः संसारवृक्षः क्षरपदार्थः, तमतीतोऽतिक्रान्तः क्षरादुत्तम इत्यर्थः। बीजेति। यद्यप्यूर्ध्वमूलमिति साव्यक्तं ब्रह्मैव मूलमित्युक्तम् , तथापि तत्र मायांशस्यैव बीजत्वमिति बोध्यम्। निर्विशेषचिन्मात्रस्य जगद्धेतुत्वाभावाद् अक्षरादव्यक्तादित्यर्थः। उत्कृष्टतम इति। सच्चिदानन्दरूपत्वादिति भावः। ऊर्ध्वतम इति। ‘तमसः परस्ता’दिति श्रुतेरिति भावः। सबीजात् संसारमण्डलादुपरि वर्तते, न तु तदन्तः देहादिपदार्थवदिति परमार्थः। अत इत्यस्यार्थं स्वयमेवाह— ताभ्यामिति। पुरुषाभ्यां द्वाभ्यां क्षराक्षराभ्यामुत्तमः पुरुषोत्तम इति निरुक्तिः। पुरुषेषु क्षराक्षरपरमात्मसु त्रिषु मध्ये उत्तमः पुरुषोत्तमः इति निरुक्तिरप्यस्ति, तस्याः अप्यत्रैव पर्यवसानं बोध्यम्। लोके प्रसिद्धिं दर्शयितुं कवयः इत्यादिकमुक्तम्। स च ‘\[न च\] तेन विना निद्रां लभते पुरुषोत्तमः’ इत्यादिकाव्ये प्रयोगः॥१८॥
+
+[[८०३]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Because I transcend the perishable and am even higher than the imperishable, therefore am I known in the world and in the Veda as 'Purushottama,' the Highest Spirit.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यस्मादिति । यस्मान्नित्यत्वज्ञातृत्वादिधर्मैः क्षरं महदादिस्थूलान्तमुत्पत्तिव्यादिविकारविशिष्टं कर्तृत्वभोक्तृत्वादिसंसारधर्मकं कार्यलक्षणं पुरुषमहमतीतोऽतिक्रान्तोऽस्मि । नित्यत्वादिधर्मैर्विलक्षणत्वेनोत्कृष्टत्वादुत्तमोऽस्मीत्यर्थः । तथा प्रकाशस्वरूपत्वप्रकाशकत्वाधारत्वादिधर्मैर्महत्त्वादक्षरात्संसारबीजादव्यक्तादपि चोत्तमोऽस्मि यस्मादतोऽस्मादेव लोके पुराणे वेदे च वेदेषु च पुरुषोत्तमः पुरुषाभ्यामुक्तलक्षणाभ्यां निष्कलत्वनित्यत्वनिर्गुणत्वचेतनत्वादिधर्मैरुत्तमत्वात्पुरुषोत्तम इति । पुरुषतद्धर्मतत्कर्मतदवस्थासंबंधलेशशून्यत्वान्नित्यशुद्धबुद्धमुक्तस्वभावः केवलसच्चिदानन्दैकरसः परमात्मेति प्रथितः प्रख्यातः । ‘महतो व्यक्तमुत्तमं अव्यक्तात्तु परः पुरुषः’ इति ‘पुरुषात्न परं किंचित्’ इति, ‘अयमात्मा सन्मात्रो नित्यः शुद्धो बुद्धः सत्यो मुक्तो निरञ्जनो विभुरद्वय आनन्दः परः प्रत्यगेकरसः’ इति ‘तेभ्यो विलक्षणः साक्षी चिन्मात्रोऽहं सदाशिवः’ इत्यादिश्रुतिभिः ‘कार्यकारणसंबन्धरहितः केवलः शिवः’ इत्यादिस्मृतिभिश्च प्रतिपादित इत्यर्थः । चित्रमतीत्य भित्तिस्तिष्ठतीत्यत्र युक्त्या सूक्ष्मबुद्ध्या च विचार्यमाणे भित्तिव्यतिरेकेण चित्रस्य स्वरूपं न दृश्यते । भित्तिसत्ताव्यतिरेकेण चित्रस्य पृथक्सत्ताभावात्तद्वत् क्षराक्षराख्यौ पुरुषावतीतोहमित्यत्र ‘विकल्पो नहि वस्तु’ ‘मायामात्रमिदं द्वैतं’ ‘असत्त्वादन्यस्य’ इत्यादिश्रुतिभिरिदं सर्वमसन्मायाकार्यत्वादिन्द्रजालवत्सर्वं सदेव सदानुवृत्तत्वान्मृदनुवृत्तघटादिवदित्यादियुक्तिभिश्च विचार्यमाणे परमात्मसत्ताव्यतिरेकेण तयोः पृथक्सत्ताभावात् ‘सर्वं ह्येतद्ब्रह्म’ इत्यादिश्रुतिवाक्यबलाच्च पुरुषोत्तमाख्यं परं ब्रह्माद्वितीयमेव भवति ततः सर्वं ब्रह्मैवेति ज्ञातव्यमिति सिद्धम् ।  
+एवं स्वमायातत्कार्यसंबन्धराहित्येन स्वस्य नित्यशुद्धबुद्धमुक्तस्वभावत्वं प्रतिपाद्य, मामेवंलक्षणं यो विजानाति स मुक्तो भवतीत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यस्मादिति । यस्मात् संसारमायावृक्षं क्षरतीति क्षरमतीतो ऽहं मायासंसारवृक्षबीजादक्षरादपि चोत्तम उत्कृष्टतमो भवामि, अतस्तस्मात्ताभ्यां क्षराक्षराभ्यामुत्तमत्वात् पुरुषोत्तम इति लोके वेदे च प्रथितः प्रख्यात इति कवयः सर्वत्रेदं नाम निबध्नन्ति ।  
+यथोक्तं पुरुषोत्तमतत्त्वं यो वेद तस्य सर्वज्ञत्वं फलमादिशति—
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="3" title="मध्वः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/madhvaH/sarvASh_TIkAH/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md">
+
+<details open><summary><h3>मध्वः …{Loading}…</h3></summary>
+<details><summary>मध्वः - मूलम्</summary>
+
+॥15.18॥ Sri Madhvacharya did not comment on this sloka.,
+</details>
+
+<details><summary>जयतीर्थः</summary>
+
+॥15.18॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+For the reason that I am above the Kshara and far above the Akshara-also,—for this reason I am well known as Purushottama, both in the Vedas and in the holy works of the world.
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="3" title="अभिनव-गुप्तः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/sarvASh_TIkAH/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md">
+
+<details open><summary><h3>अभिनव-गुप्तः …{Loading}…</h3></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
 ॥15.16 -- 15.18॥ द्वावित्यादि पुरुषोत्तम इत्यन्तम्। 
@@ -241,6 +460,216 @@ to the countless seeds of worldly existence, it does not perish.
 
 15.16-18 Dvav imau etc. upto Purusottamah. What has been stated in the passage 'There are two persons in the world etc.', is this : The body organism is made of the earth and other elements. In the world every person, unitelligent by nature, takes the body for the Self and \[hence\] views the Soul to be of perishing nature. Hence, the sense of duality does not come to an end with regard to the worldly persons, because of their delusion. But I am (the I-consciousness is) the One favouring all, and by cutting the daulity-knot I am to be realised as the One pervading all. (I) have transcended the perishing : Since the elements are insentient. (I) have transcended the nonperishing : Since the omnipresence \[of the Self\] is cut off (not comprehended) when the Self is not properly realised. In the world and in the Veda too I am acclaimed as the Highest of Persons : The Self same Supreme Self, admitting no duality, is described in this manner with the sentences 'He is he Highest Person' and the like.
 </details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="3" title="वल्लभः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/vallabhaH/sarvASh_TIkAH/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md">
+
+<details open><summary><h3>वल्लभः …{Loading}…</h3></summary>
+<details><summary>वल्लभः - मूलम्</summary>
+
+॥15.18॥ एवम्भूतं पुरुषोत्तमत्वं स्वस्य निरुक्त्या स्वयं निर्दिशति --
+यस्मादिति। क्षरमतिक्रम्येतः अक्षरादपि चोत्तम इति अतो लोके वेदे च
+प्रथितोऽहं पुरुषोत्तम इति पुरुषाभ्यां क्षराक्षराभ्यां उत्तम इत्येवं वेदे
+ब्रह्मविदाप्नोति परं \[तै.उ.2।1\] इति श्रुतौ लोके च माहात्म्यदर्शनात्
+अतः सच्चिदानन्दाकृतिरेवाहं परिदृश्यमानोऽपि; प्रतीत्यन्तरं तु माययेति
+सिद्धान्तः।
+</details>
+
+<details><summary>पुरुषोत्तमः</summary>
+
+॥15.18॥ तद्रूपश्चाऽयमेवातः सोऽहमेवेत्याह -- यस्मादिति। यस्मात् क्षरं
+जडादिदेहधर्मं अतीतोऽतिक्रान्तोऽहं परिदृश्यमान आनन्दरूपः। अक्षरादपि
+कूटस्थचेतनात्मकादपि उत्तमोऽस्मि; अतो लोके चतुर्दशभुवनात्मके; वेदे;
+चकारेण सूत्रस्मृत्यादिष्वपि पुरुषोत्तमः प्रथितः कथितो विख्यात इति
+भावः।
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="3" title="श्रीधर-स्वामी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shrIdhara-svAmI/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md">
+
+<details open><summary><h3>श्रीधर-स्वामी …{Loading}…</h3></summary>
+
+॥15.18॥ एवंभूतं पुरुषोत्तमत्वमात्मनो नामनिर्वचनेन दर्शयति **--
+यस्मादिति।** यस्मात्क्षरं जडवर्गमतिक्रान्तोऽहं नित्यमुक्तत्वात्;
+अक्षराच्चेतनवर्गादप्युत्तमश्च नियन्तृत्वात्; अतो लोके वेदे च पुरुषोत्तम
+इति प्रथितः प्रख्यातोऽस्मि। तथाच श्रुतिःस वा अयमात्मा सर्वस्य वशी
+सर्वस्येशानः सर्वस्याधिपतिः सर्वमिदं प्रशास्ति इत्यादिः।
+
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="3" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md">
+
+<details open><summary><h3>English …{Loading}…</h3></summary>
+<details><summary>आदिदेवानन्दः</summary>
+
+15.18 Because I transcend the perishable Person and am also higher than the imperishable person, therefore I am styled in the Smrti and the Veda as the Supreme Person (Purusotama).
+</details>
+
+<details><summary>गम्भीरानन्दः</summary>
+
+15.18 Since I am transcendental to the mutable and above even the immutable, hence I am well known in the world and in the Vedas as the supreme Person.
+</details>
+
+<details><summary>पुरोहितस्वामी</summary>
+
+15.18 Beyond comparison of the Eternal with the non-eternal am I, Who am called by scriptures and sages the Supreme Personality, the Highest God.
+</details>
+
+<details><summary>शङ्करनारायणः</summary>
+
+15.18. Becuase, I have transcended the perishing and also the nonperishing, therefore I am acclaimed in the world as well as in the Veda as the Highest of persons.
+</details>
+
+<details><summary>शिवानन्दः - अनुवादः</summary>
+
+15.18 As I transcend the perishable and am even higher than the imperishable, I am declared to be the highest Purusha in the world and in the Vedas.
+</details>
+
+<details><summary>शिवानन्दः - टीका</summary>
+
+15.18 यस्मात् as; क्षरम् the perishable; अतीतः transcend; अहम् I;
+अक्षरात् than the imperishable; अपि also; च and; उत्तमः best; अतः
+therefore; अस्मि (I) am; लोके in the world; वेदे in the Vedas; च and;
+प्रथितः declared; पुरुषोत्तमः the Highest Purusha.Commentary Purushottama is a wellknown name of the Lord. The name is ite appropriate as He is the supreme Purusha.Kshara The perishable -- the tree of Samsara.Akshara The imperishable -- the seed of the tree of Samsara.Because I excel the perishable (the tree of illusory Samsara)
+and am more excellent also than the imperishable (the seed of the tree of the illusory Samsara) and because I am thus superior to the perishable and the imperishable; I am proclaimed in the world and in the Vedas as the highest Purusha. Devotees know Me as such. Poets also describe Me as such.I am beyond all limitations. There is no trace of dualism in Me. Therefore; I am called by all and by the scriptures the highest Purusha.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Since I am beyond the perishable and even excel the imperishable, therefore I am well known in this world and in the Vedas as the supreme Being (Purushottama).
+</details>
+
+<details><summary>Telang</summary>
+
+And since I transcend the destructible, and since I am higher also than the indestructible, therefore am I celebrated in the world and in the Vedas as the best of beings.
+</details>
+</details>
+
+</div>
+
+<div class="js_include" newlevelforh1="3" title="हिन्दी" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/hindI/sarvASh_TIkAH/15_puruShottama-yogaH/18_yasmAtxaramatIto-.md">
+
+<details open><summary><h3>हिन्दी …{Loading}…</h3></summary>
+<details><summary>रामसुखदासः - अनुवादः</summary>
+
+।।15.18।। मैं क्षरसे अतीत हूँ और अक्षरसे भी उत्तम हूँ, इसलिये लोकमें और
+वेदमें पुरुषोत्तम नामसे प्रसिद्ध हूँ।
+</details>
+
+<details><summary>रामसुखदासः - टीका</summary>
+
+।।15.18।।***व्याख्या --***  **यस्मात्क्षरमतीतोऽहम् --** इन पदोंमें
+भगवान्का यह भाव है कि क्षर (प्रकृति) प्रतिक्षण परिवर्तनशील है और मैं
+नित्यनिरन्तर निर्विकाररूपसे ज्योंकात्यों रहनेवाला हूँ। इसलिये मैं क्षरसे
+सर्वथा अतीत हूँ।  
+  
+शरीरसे पर (व्यापक; श्रेष्ठ; प्रकाशक; सबल; सूक्ष्म) इन्द्रियाँ हैं;
+इन्द्रियोंसे पर मन है और मनसे पर बुद्धि है (गीता 3। 42)। इस प्रकार
+एकदूसरेसे पर होते हुए भी शरीर; इन्द्रियाँ; मन और बुद्धि एक ही जातिके; जड
+हैं। परन्तु परमात्मतत्त्व इनसे भी अत्यन्त पर है क्योंकि वह जड नहीं है;
+प्रत्युत चेतन है।  
+  
+**अक्षरादपि चोत्तमः --** यद्यपि परमात्माका अंश होनेके कारण
+जीवात्मा(अक्षर) की परमात्मासे तात्त्विक एकता है; तथापि यहाँ भगवान्
+अपनेको जीवात्मासे भी उत्तम बताते हैं। इसके कारण ये हैं -- (1) परमात्माका
+अंश होनेपर भी जीवात्मा क्षर(जड प्रकृति) के साथ अपना सम्बन्ध मान लेता है
+(गीता 15। 7) और प्रकृतिके गुणोंसे मोहित हो जाता है; जबकि परमात्मा
+(प्रकृतिसे अतीत होनेके कारण) कभी मोहित नहीं होते (गीता 7।13)। (2)
+परमात्मा प्रकृतिको अपने अधीन करके लोकमें आते; अवतार लेते हैं (गीता 4।
+6); जबकि जीवात्मा प्रकृतिके वशमें होकर लोकमें आता है (गीता 8। 19)। (3)
+परमात्मा सदैव निर्लिप्त रहते हैं; (गीता 4। 14 9। 9); जबकि जीवात्माको
+निर्लिप्त होनेके लिये साधन करना पड़ता है (गीता 4। 18 7। 14)। भगवान्द्वारा
+अपनेको क्षरसे अतीत और अक्षरसे उत्तम बतानेसे यह भाव भी प्रकट होता है कि
+क्षर और अक्षर -- दोनोंमें भिन्नता है। यदि उन दोनोंमें भिन्नता न होती; तो
+भगवान् अपनेको या तो उन दोनोंसे ही अतीत बताते या दोनोंसे ही उत्तम बताते।
+अतः यह सिद्ध होता है कि जैसे भगवान् क्षरसे अतीत और अक्षरसे उत्तम हैं;
+ऐसे ही अक्षर भी क्षरसे अतीत और उत्तम है।**अतोऽस्मि लोके वेदे च प्रथितः
+पुरुषोत्तमः --** यहाँ **लोके** पदका अर्थ है -- पुराण; स्मृति आदि
+शास्त्र। शास्त्रोंमें भगवान् पुरुषोत्तम नामसे प्रसिद्ध हैं। शुद्ध ज्ञानका
+नाम वेद है; जो अनादि है। वही ज्ञान आनुपूर्वीरूपसे ऋक्; यजुः आदि वेदोंके
+रूपसे प्रकट हुआ है। वेदोंमें भी भगवान् पुरुषोत्तम नामसे प्रसिद्ध
+हैं। पूर्वश्लोकमें भगवान्ने कहा था कि क्षर और अक्षर -- दोनोंसे उत्तम
+पुरुष तो अन्य ही है। वह उत्तम पुरुष कौन है -- इसको बताते हुए भगवान् यह
+रहस्य प्रकट करते हैं कि वह उत्तम पुरुष -- **पुरुषोत्तम** मैं ही
+हूँ।**विशेष बात  
+  
+(1) भौतिक सृष्टिमात्र क्षर (नाशवान्) है और परमात्माका सनातन अंश जीवात्मा
+अक्षर (अविनाशी) है। क्षरसे अतीत और उत्तम होनेपर भी अक्षरने क्षरसे अपना
+सम्बन्ध मान लिया -- इससे बढ़कर और कोई दोष; भूल या गलती है ही नहीं।
+क्षरके साथ यह सम्बन्ध केवल माना हुआ है; वास्तवमें एक क्षण भी रहनेवाला
+नहीं है। जैसे बाल्यावस्थासे अबतक शरीर बिलकुल बदल गया; फिर भी हम कहते हैं
+कि मैं वही हूँ। यह भी हम नहीं बता सकते कि अमुक दिन बाल्यावस्था खत्म हुई
+और युवावस्था शुरू हुई। कारण कि नदीके प्रवाहकी तरह शरीर निरन्तर ही बहता
+रहता है; जब कि अक्षर (जीवात्मा) नदीमें स्थित शिला(चट्टान) की तरह सदा अचल
+और असङ्ग रहता है। यदि अक्षर भी क्षरकी तरह निरन्तर परिवर्तनशील और नाशवान्
+होता तो इसकी आफत मिट जाती। परन्तु स्वयं (अक्षर) अपरिवर्तनशील और अविनाशी
+होते हुए भी निरन्तर परिवर्तनशील और नाशवान् क्षरको पकड़ लेता है -- उसको
+अपना मान लेता है। होता यह है कि अक्षर क्षरको छोड़ता नहीं और क्षर एक क्षण
+भी ठहरता नहीं। इस आफतको मिटानेका सुगम उपाय है -- क्षर(शरीरादि) को
+क्षर(संसार) की ही सेवामें लगा दिया जाय -- उसको संसाररूपी वाटिकाकी खाद
+बना दी जाय। मनुष्यको शरीरादि नाशवान् पदार्थ अधिकार करने अथवा अपना माननेके
+लिये नहीं मिले हैं; प्रत्युत सेवा करनेके लिये ही मिले हैं। इन पदार्थोंके
+द्वारा दूसरोंकी सेवा करनेकी ही मनुष्यपर जिम्मेवारी है; अपना माननेकी
+बिलकुल जिम्मेवारी नहीं।  
+  
+(2) पन्द्रहवें अध्यायमें भगवान्ने पहले क्षर -- संसारवृक्षका वर्णन किया।
+फिर उसका छेदन करके परम पुरुष परमात्माके शरण होने अर्थात् संसारसे अपनापन
+हटाकर एकमात्र परमात्माको अपना माननेकी प्रेरणा की। फिर अक्षर --
+जीवात्माको अपना सनातन अंश बताते हुए उसके स्वरूपका वर्णन किया। उसके बाद
+भगवान्ने (बारहवेंसे पन्द्रहवें श्लोकतक) अपने प्रभावका वर्णन करते हुए
+बताया कि सूर्य; चन्द्र और अग्निमें मेरा ही तेज है मैं ही पृथ्वीमें
+प्रविष्ट होकर अपनी शक्तिसे चराचर सब प्राणियोंको धारण करता हूँ मैं ही
+अमृतमय चन्द्रके रूपसे सम्पूर्ण वनस्पतियोंको पुष्ट करता हूँ वैश्वानर
+अग्निके रूपमें मैं ही प्राणियोंके शरीरमें स्थित होकर उनके द्वारा खाये
+हुए अन्नको पचाता हूँ मैं ही सब प्राणियोंके हृदयमें अन्तर्यामीरूपसे
+विद्यमान हूँ मेरेसे ही स्मृति; ज्ञान और अपोहन (भ्रम; संशय आदि दोषोंका
+नाश) होता है वेदादि सब शास्त्रोंके द्वारा,मैं ही जाननेयोग्य हूँ और
+वेदोंके अन्तिम सिद्धान्तका निर्णय करनेवाला तथा वेदोंको जाननेवाला भी मैं
+ही हूँ। इस प्रकार अपना प्रभाव प्रकट करनेके बाद इस श्लोकमें भगवान् यह
+गुह्यतम रहस्य प्रकट करते हैं कि जिसका यह सब प्रभाव है; वह (क्षरसे अतीत
+और अक्षरसे उत्तम) पुरुषोत्तम मैं (साक्षात् साकाररूपसे प्रकट श्रीकृष्ण)
+ही हूँ। भगवान् श्रीकृष्णने अर्जुनपर बहुत विशेष कृपा करके ही अपने रहस्यकी
+बात अपने मुखसे प्रकट की है जैसे -- कोई पिता अपने पुत्रके सामने अपनी
+गुप्त सम्पत्ति प्रकट कर दे अथवा कोई आदमी किसी भूलेभटके मनुष्यको अपना
+परिचय दे दे कि जिसके लिये तू भटक रहा है; वह मैं ही हूँ और तेरे सामने
+बैठा हूँ,***सम्बन्ध --***  चौदहवें अध्यायके छब्बीसवें श्लोकमें
+भगवान्ने जिस अव्यभिचारिणी भक्तिकी बात कही थी और जिसको प्राप्त करानेके
+लिये इस पन्द्रहवें अध्यायमें संसार; जीव और परमात्माका विस्तृत विवेचन
+किया गया; उसका अब आगेके श्लोकमें उपसंहार करते हैं।**
+</details>
+
+<details><summary>चिन्मयानन्दः</summary>
+
+।।15.18।। जैसा कि पूर्व के दो श्लोकों के विवेचन में कहा गया है कि एक
+परमात्मा ही परिवर्तनशील जगत् के रूप में क्षर और उस जगत् के अपरिवर्तनशील
+ज्ञाता के रूप में अक्षर कहलाता है। यह सर्वविदित है कि एक अपरिवर्तनशील
+वस्तु के बिना अन्य परिवर्तनों का ज्ञान होना संभव नहीं होता है। अत यदि
+शरीर; मन; बुद्धि और बाह्य जगत् के विकारों का हमें बोध होता है; तो उससे
+ही इस अक्षर का अस्तित्व सिद्ध हो जाता है; जो स्वयं कूटस्थ रहकर अन्य
+विचारों को प्रकाशित करता है। यह भी स्पष्ट हो जाता है कि केवल क्षर की
+दृष्टि से ही परमात्मा को अक्षर का विशेषण प्राप्त हो जाता है; अन्यथा वह
+स्वयं निर्विशेष ही है। इसलिये यहाँ भगवान् कहते हैं; क्षर और अक्षर से अतीत
+होने के कारण लोक में और वेद में पुरुषोत्तम नाम से प्रसिद्ध हूँ। अर्थात्
+भगवान् पूर्ण होने से पुरुष है तथा क्षर और अक्षर से अतीत होने से उत्तम भी
+है; इसलिये वेदों में तथा लोक में भी कवियों और लेखकों ने उन्हें
+पुरुषोत्तम नाम से भी संबोधित और निर्देशित किया है। अब; परमात्मा के ज्ञान
+का फल बताते हुये कहते है
+</details>
+
+<details><summary>तेजोमयानन्दः - अनुवादः</summary>
+
+।।15.18।। क्योंकि मैं क्षर से अतीत हूँ और अक्षर से भी उत्तम हूँ, इसलिये
+लोक में और वेद में भी पुरुषोत्तम के नाम से प्रसिद्ध हूँ।।
+</details>
+</details>
+
+</div>
 </div>
 </details>
 
@@ -353,6 +782,16 @@ matter and energy exist in an undifferentiated state. In this state the Gunas ex
 Therefore; it is said to be imperishable in the sense that it is not destroyed in the absence of knowledge of the Self. But the seed is scorched or destroyed in toto when one gets the knowledge of Brahman.
 The,illusion vanishes and everything is realised as the one Cosmic Consciousness. Only the illusory perception of matter is destroyed.Purushottama or the highest Purusha is distinct from these two
 -- the perishable and the imperishable. He is not affected by the evils of the two vehicles or limiting adjuncts of the perishable and the imperishable. He is eternal; pure; intelligent and free by nature.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+There are two beings (Purushas) in this world—perishable and imperishable; the perishable one is all these creatures, and the immutable is called the imperishable.
+</details>
+
+<details><summary>Telang</summary>
+
+There are these two beings in the world, the destructible and the indestructible. The destructible (includes) all things. The unconcerned one is (what is) called the indestructible.
 </details>
 </details>
 

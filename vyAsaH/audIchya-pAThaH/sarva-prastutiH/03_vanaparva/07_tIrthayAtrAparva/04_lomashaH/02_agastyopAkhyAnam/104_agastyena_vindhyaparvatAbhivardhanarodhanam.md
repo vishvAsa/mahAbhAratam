@@ -29,6 +29,11 @@ title_full = "104 अगस्त्यजीका विन्ध्यपर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'O great saint! I am desirous of hearing in detail why it was that Vindhya, made senseless with wrath, suddenly began to increase his bulk.'"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं सहसा विन्ध्यः प्रवृद्धः क्रोधमूर्च्छितः।  
@@ -59,6 +64,11 @@ _युधिष्ठिरने पूछा—_ महामुने! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Lomasa said, 'The sun between his rising and setting used to revolve round that monarch of mountains--the great Meru of golden lustre.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्रिराजं महाशैलं मेरुं कनकपर्वतम्।  
@@ -82,6 +92,11 @@ _लोमशजीने कहा—_ राजन्! सूर्यदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And seeing this the mountain Vindhya spake to Surya saying, 'As thou every day goest round Meru and honourest him by thy circumambulations, do thou even the same by me, O maker of light!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +132,11 @@ _लोमशजीने कहा—_ राजन्! सूर्यदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed, the sun replied to the great mountain, saying, 'I do not of my own will honour this mountain by my circumambulations. By those who have built this universe hath that path been assigned to me.' Thus addressed the mountain suddenly began to increase from wrath, desirous, O chastiser of foes, of obstructing the path of the Sun and the Moon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततः क्रोधात् प्रवृद्धः सहसाचलः।  
@@ -138,6 +158,11 @@ _लोमशजीने कहा—_ राजन्! सूर्यदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the assembled gods came to Vindhya, the mighty king of mountains, and tried to dissuade him from his course.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +187,11 @@ _लोमशजीने कहा—_ राजन्! सूर्यदे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But he heeded not what they said. And then all the assembled gods went to the saint, living in the hermitage, engaged in the practice of austerities, and the very best of persons devoted to virtue; and stated all that happened to Agastya, possessed of exceeding marvellous power.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +222,11 @@ _लोमशजीने कहा—_ राजन्! सूर्यदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The gods said, 'This king of hills, Vindhya, giving way to wrath, is stopping the path of the Sun and the Moon, and also the course of the stars.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्याचन्द्रमसोर्मार्गं नक्षत्राणां गतिं तथा।  
@@ -213,6 +248,11 @@ _देवता बोले—_ द्विजश्रेष्ठ! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O foremost of Brahmanas! O thou great in gifts! excepting thyself, there is none who can prevent him; therefore do thou make him desist.' Hearing these words of the gods the Brahmana came to the mountain. And he with his wife, having arrived there, came near Vindhya and spake to him, saying, 'O thou best of mountains!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +300,11 @@ _देवता बोले—_ द्विजश्रेष्ठ! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I wish to have a path given to me by thee, as, for some purpose, I shall have to go to the southern region. Until my return, do thou wait for me. And when I have returned, O king of mountains, thou mayst increase in bulk as much as thou pleasest.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावदागमनं मह्यं तावत् त्वं प्रतिपालय।  
@@ -279,6 +324,11 @@ _देवता बोले—_ द्विजश्रेष्ठ! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O slayer of foes! having made this compact with Vindhya up to the present day Varuna's son doth not return from the southern region.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +350,11 @@ _देवता बोले—_ द्विजश्रेष्ठ! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus have I, asked by thee, narrated to thee why Vindhya doth not increase in bulk, by reason of the power of Agastya.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं यथा विन्ध्यो न वर्धते।  
@@ -319,6 +374,13 @@ _देवता बोले—_ द्विजश्रेष्ठ! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Now, O king! hear how the Kalakeyas were killed by the gods, after they had obtained their prayer from Agastya.
+
+"Having heard the words of the gods, Agastya, the son of Mitra, and Varuna, said, 'Wherefore are ye come?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +435,11 @@ _देवता बोले—_ द्विजश्रेष्ठ! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What boon do ye solicit from me?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं त्वयेच्छाम कृतं हि कार्यं  
@@ -415,6 +482,11 @@ _देवता बोले—_ द्विजश्रेष्ठ! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus addressed by him, the deities then spake to the saint, saying, 'This deed we ask thee to achieve, viz., to drink up the great ocean.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततोऽगच्छत् समुद्रं सरितां पतिम्।  
@@ -455,6 +527,11 @@ _देवता बोले—_ द्विजश्रेष्ठ! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O magnanimous (saint)!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभ्यगच्छन् सहिताः समुद्रं भीमनिःस्वनम्।  
@@ -475,6 +552,11 @@ _देवता बोले—_ द्विजश्रेष्ठ! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then we shall be able to slay those enemies of the gods, known by the name of Kalakeyas, together with all their adherents.' Having heard the words of the gods, the saint said, 'Let it be so--I shall do even what ye desire, and that which will conduce to the great happiness of men.' Having said this, he then proceeded to the ocean--the lord of rivers,--accompanied by sages, ripe in the practice of penances, and also by the deities, O thou who leadest an excellent life! And men and snakes, celestial choristers, Yakshas and Kinnaras followed the magnanimous saints,--desirous of witnessing that wonderful event. Then they came up all together near to the sea, of awful roar, dancing, as it were, with its billows, bounding with the breeze, and laughing with masses of froth, and stumbling at the caves, and thronged with diverse kinds of sharks, and frequented by flocks of various birds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हसन्तमिव फेनौघैः स्खलन्तं कन्दरेषु च।  
@@ -494,6 +576,11 @@ _देवता बोले—_ द्विजश्रेष्ठ! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the deities accompanied by Agastya and celestial choristers and huge snakes and highly-gifted saints, approached the immense watery waste."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

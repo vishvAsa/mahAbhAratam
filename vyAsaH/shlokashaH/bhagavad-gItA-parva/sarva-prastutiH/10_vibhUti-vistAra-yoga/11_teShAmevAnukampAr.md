@@ -40,6 +40,11 @@ title = "11 तेषामेवानुकम्पार्थमहमज�
 
 10.11 To show favour to them alone, abiding in their mental activity, i.e., established as the object of thought in their mind, and manifesting the host of My auspicious attributes by the brillinat lamp called knowledge relating to Me, - I dispel the darkness incompatible with knowledge. This darkness is born of ignorance in the form of old Karma consisting of attachment to objects other than Myself, to which they were previously habituated. Thus having heard of the Lord as having a host of auspicious attributes, and of the extent of His sovereign glories which are unie and different from all others and which generate unsurpassed bliss in listeners, - Arjuna desired to listen to the details about them and said:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Solely, out of tender grace for them, Pārtha!, do I destroy their ignorance-born darkness, by the resplendent light of wisdom, filling the course of their thoughts.'
+</details>
 </details>
 
 </div>
@@ -174,6 +179,7 @@ Lord,
 द्रष्टव्यम्।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 तेषामिति। ननु किं बुद्धियोगदानेन? साक्षात् सायुज्यमेव भक्तानां देहीति शङ्कायां, बुद्धियोगं विना मत्प्राप्तिप्रतिबन्धकस्याज्ञान- स्य नाशो न स्यादिति भगवत्प्राप्तिप्रतिबन्धकाज्ञाननाशनार्थं बुद्धियोगदानमावश्यकमित्युत्तरमुच्यते, किञ्च भक्तानां बुद्धियोगदानेन तव किं वा फलमिति शङ्कायां, कृपैव फलमित्युत्तरं चोच्यते श्लोकेनानेनेत्याह—किमर्थमिति। अनुकम्पाया आकारं दर्शयति— कथं न्विति। 
@@ -192,6 +198,23 @@ Lord,
 
 [^१_५०२]: उपमैव तिरोभूतभेदा रूपकमुच्यते। उपमानोपमेययोः सादृश्यातिशयेनाभेदारोप इति यावत्। तत्र च साधारणधर्मस्य श्लेषमूलकत्वे श्लिष्टरूपकम्।
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Out of mere compassion for them, I, abiding in their self, destroy the darkness born of ignorance, by the luminous lamp of wisdom.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+तेषामिति । मच्चित्त्त्वादिभिः सततयुक्तत्वादिभिश्च ज्ञानपरिपाकसाधनैर्ये मां भवमुक्तयै भजन्ति तेषां मद्भजनैकनिष्ठानां ब्रह्मविदामनुकम्पार्थमेते निरन्तरसमाधिनिष्ठालक्षणे मद्भजने श्राम्यन्त्यमीषां श्रमनिवृत्तिः कथं स्यादिति समुत्पन्ना यानुकम्पा दया तदर्थे तन्निमित्तमेवाहं परमात्माऽऽत्मभावस्थः आत्मनः प्रतीचो मम भावो भावना ध्यानात्मिका वृत्तिस्तत्रस्थः मद्ध्यानवृत्तेश्चक्षुषः सूर्य इव सम्यग्विषयीभूयेत्यर्थः । यद्वा आत्मान्तःकरणं तस्य भावो वृत्तिस्तत्र प्रत्यग्रूपेण तिष्ठतीत्यात्मभावस्थः प्रत्यगवृत्तावाविर्भूतः सन् ज्ञानदीपेन ज्ञायते वस्तुतत्त्वमनेनेति ज्ञानमात्मस्वरूपप्रकाशको बुद्धिवृत्तिविशेषः स एव दीपो ज्ञानदीपस्तेन ज्ञानदीपेन भास्वता नित्यनिरन्तरसमाधिनिष्ठासंभाविताप्रतिबद्धभावेन निरङ्कुशप्रकाशवता ज्ञानदीपेनाज्ञानमज्ञानमनाद्यविद्यालक्षणं तस्माज्जातमज्ञानजमावरणात्मकं तमो नाशयामि घटाद्यावरकं तम उदयाचलारूढः सूर्यः स्वप्रभया यथा विध्वंसयति तथा मामेव निरन्तरं ध्यायतां सतां धीवृत्तिफलकारूढो भूत्वाऽहं मत्प्रकाशव्याप्तधीवृत्तिविशेषेण मत्स्वरूपावरकमविद्याध्वान्तं निःशेषं विध्वस्य स्वात्मतत्त्वमविद्यातत्कार्यतद्धर्मतत्कर्मतल्लक्षणतदवस्थातदाभाससंबन्धलेशशून्यं आकाशवन्नित्यनिरन्तरं निर्विकल्पं निराकारं निर्विकारं निरञ्जनं निष्क्रियं नित्यशुद्धबुद्धमुक्तस्वभावमात्मानमनाद्यन्तममन्तमखण्डानन्दैकरसं परिपूर्णमिदमेवाहमिति मय्येव परे ब्रह्मण्यत्मतत्त्वप्रत्ययो विस्पष्टतरो यथा स्यात्तथा प्रकाशयामीत्यर्थः । एतेन ऽयमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनुं स्वाम्ऽ इति एतच्छ्रुत्युक्तरीत्या तीव्रमोक्षेच्छातीव्रवैराग्याभ्यां निदिध्याससमाधिषु परिश्रान्तस्यैव येतरीश्वरप्रसादस्तेनैव सम्यग्दर्शनं तत एवाविद्याध्वान्तनिःशेषनिवृत्तिस्तयैव विदेहकैवल्यसुखसिद्धिरिति सूचितम् ।  
+एवं मन्दप्रज्ञस्य मुमुक्षोः स्वमुपासितुं सामान्येन विभूतियोगं प्रतिपाद्य स्वोपास्त्या विशुद्धात्मनो विज्ञातात्मतत्त्वस्य यतेर्निर्विशेपोपासनं तत्फलं च भगवता सम्यक्प्रतिपादितं तच्छ्रुत्वा स्वयं निर्विशेषस्वरूपस्य मूढानुपास्यत्वं निश्चित्य मुमुक्षोरतिमन्दबुद्धेः सर्वात्मकमीश्वरस्वरूपं सविशेषमप्युपासितुमशक्यमिति मन्वानस्तदनुजिघृक्षया तद्बुद्धेरनुरूपं सोपाधिकस्यैव परमेश्वरस्य स्वरूपविशेषं विस्तरेण प्रष्टुकामः सन्नर्जुनः परमेश्वरं स्तौति—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+तेषामिति । तेषामेव मद्भवावरूढानां विदेहकैवल्यं ददामीत्यनुकम्पार्थं तेषामात्मा ऽन्तःकरणं तद्भाव आशयः श्रुत्याचार्यप्रसादलब्धाखण्डाकारचित्तवृत्तिरूपः, तस्मिन्नात्मभावे तिष्ठामीत्यात्मभावस्थो वासुदेवो ऽहं मदाराधनलक्षणनिष्कामकर्मानुष्ठानजनितविशुद्धान्तःकरणाधारेण व्याविद्धसंकल्पकामरागद्वेषप्रभवब्रह्मचर्यशमदमादिविवेकवर्तिना मद्भावनाऽभिनिवेशस्नेहेन नित्यैकाग्रध्यानजनितसम्यग्दर्शनभास्वता ज्ञानदीपेन स्वाज्ञानाज्जातमज्ञानजं मिथ्याप्रत्ययलक्षणमहामोहाभिधं तमो नाशयामि । मदत्तबुद्धियोगस्यातद्योगग्रासकत्वात् ।  
+निरस्ताशेषविशेषं भागवतं निरूपाधिकं सोपाधिकं च भावं तज्ज्ञानफलं च श्रुत्वा निरूपाधिकभावस्य भगवत्प्रसादतः स्वबुद्धिगोचरत्वे ऽपि सर्वप्राणिबुद्ध्यगोचरत्वात् सर्वप्राणिसाधारणं सोपाधिकं भागवतं भावं मन्दानुकम्पया भगवन्मुखतः स्फुटयितुं परं ब्रह्मेत्यादिविशेषणैः स्तुवन्नर्जुन उवाच—परमिति सप्तभिः ।
+</details>
 </details>
 
 </div>
@@ -208,6 +231,11 @@ Lord,
 
 ॥10.11॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Only out of mercy, I standing in their heart, destroy the darkness of Nescience by the refulgent light of wisdom.
+</details>
 </details>
 
 </div>
@@ -223,6 +251,30 @@ Lord,
 <details><summary>शङ्करनारायणः</summary>
 
 10.9-11 Maharsaya etc., upto bhasvata. Through the process of mutual enlightening, the wisdom-shock is transmitted to each other. On account of that, they get the all-inclusive \[knowledge\] 'Indeed all sentient subjects are only a single Absolute Lord'. By means of this extensive pervasion, they easily come to realise their own Self as Omnipotent and omnipresent and by that they attain the Absolute Lordship. This is the idea here.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+तेषामेवानुकम्पार्थमहमज्ञानजं तमः ।  
+नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता ॥ ११ ॥
+
+प्. २२६) तेषां बुधानां बुधत्वादेव प्रीतिपूर्वकं  
+तत्त्वज्ञानजनितपरितोषपुरःसरं सेवमानानाम्, अत एव  
+नित्योद्यतानां बुद्धियोगं प्रज्ञासंबन्धं वितरामि येन  
+हेतुभूतेन बुधाः मामुपयान्ति मदीयं योगं समापद्यन्ते इति  
+भक्तानां स्वयोगप्राप्तावसंशयस्य कारणं प्रतिपादितम् । यतः  
+तेषामेव देवसर्गभाजाम् अनुकम्पार्थं संसारक्लेशविश्लेषणेन  
+कृपां कर्तुम् अहम् अज्ञानजं मोहसमुद्भूतं तमः  
+तत्त्वाप्रतिपत्तिमयं तिमिरं नाशयामि प्रध्वंसयामि । केन ।  
+भास्वता परसंविदात्मकदीप्तियुक्तेन ज्ञानदीपेन  
+यथोक्तबोधप्रद्योतकेन । कीदृशः सन् । आत्मभावस्थः आत्मनः  
+संवेदितुर्भाव आत्मत्वं तेन स्थितो यद्यपि सर्वगत एक एव  
+अहमात्मा, तथापि स्वेच्छया यानेवानुगृह्णामि तेषामेव  
+अहमात्मत्वेन स्थितः । अन्येषां तु देहादावात्मप्रतिपत्तिरित्यर्थः ।  
+एवं परमेश्वरोऽहं यानेव अनुगृह्णामि, त एव यथोक्तेन प्रकारेण  
+मां भजन्ते । मद्विभूतियोगयोस्तत्त्वविदः सन्तो मदीयमेव योगं  
+समापद्यन्ते मदभेदलक्षणं मोक्षमासादयन्तीत्यर्थः ।  
+यदाहुर्ब्रह्मविदः
 </details>
 </details>
 
@@ -306,6 +358,26 @@ destroy the darkness born of ignorance by the luminous lamp of knowledge.
 आत्मभावस्थः dwelling within their self; ज्ञानदीपेन by the lamp of knowledge; भास्वता luminous.Commentary Luminous lamp of knowledge The Lord dwells in the heart of the devotees who constantly think of Him and destroys the veil or the darkness born of ignorance due to the absence of discrimination; by the luminous lamp of knowledge fed by the oil of pure devotion; fanned by the wind of profound meditation on Him;
 provided with the wick of right intuition; generated by the constant cultivation of celibacy; piety and other divine virtues held in the chambers of the heart free from worldliness; placed in the innermost recesses of the mind free from the wind of senseattractions (withdrawn from the objects of the senses) and untainted by likes and dislikes; and shining with the light of knowledge of the Self caused by the constant practice of meditation.The lamp is not in need of an instrument or means or any sort of practice for the removal of darkness. The generation of the light itself is ite sufficient to remove the darkness. As soon as the darkness is removed by the light; the pot; the chair and the other articles are seen. Even so the dawn of knowledge of the Self itself is ite sufficient to remove ignorance. No other Karma or,practice is necessary. After the ignorance is removed by the knowledge of the Self;
 Brahman alone shines in Its pristine glory.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Just to bless them, I, residing in their intellect, destroy the darkness born of ignorance by the resplendent light of knowledge.
+</details>
+
+<details><summary>Telang</summary>
+
+And remaining in their hearts, I destroy, with the brilliant lamp of knowledge, the darkness born of ignorance in such (men) only, out of compassion for them. [^telang_10_p1_n1] [^telang_10_p1_n2] [^telang_10_p1_n3] [^telang_10_p1_n4] [^telang_10_p1_n5]
+
+[^telang_10_p1_n1]: As referring to the supreme soul.
+
+[^telang_10_p1_n2]: As creator, as moving agent in workings of the intellect, &c.
+
+[^telang_10_p1_n3]: The names are not always names of 'tempers,' but the corresponding 'temper' must be understood.
+
+[^telang_10_p1_n4]: The words are also otherwise construed, 'The four ancients (Sanaka, Sanandana, Sanâtana, Sanatkumâra) and the Manus.' According to the later mythology the Manus are fourteen.
+
+[^telang_10_p1_n5]: By the mere operation of my thought. As to ancients, cf. Aitareya-âranyaka, p. 136.
 </details>
 </details>
 

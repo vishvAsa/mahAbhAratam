@@ -168,6 +168,11 @@ _संजय कहते हैं—_ कुरुवंशशिरोमण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sanjaya said, 'Then that bull of Vrishni's race, viz., the high-souled Satyaki of great intelligence, having slain Sudarsana, once more addressed his driver, saying, Having forded through the almost unfordable ocean of Drona's division, teeming with cars and steeds and elephants, whose waves are constituted by arrows and darts, fishes by swords and scimitars and alligators by maces, which roar with the whiz of shafts and the clash of diverse weapons,--an ocean that is fierce and destructive of life, and resounds with the noise of diverse musical instruments, whose touch is unpleasant and unbearable to warriors of victory, and whose margin is infested with fierce cannibals represented by the force of Jalasandha.--I think, the portion of the array that remains may easily be forded like a poor stream of shallow water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षपूर्णस्त्वतिचित्रयोधी  
@@ -215,6 +220,11 @@ _संजय कहते हैं—_ कुरुवंशशिरोमण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Urge thou the steeds, therefore, without fear.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

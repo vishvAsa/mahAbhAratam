@@ -33,6 +33,15 @@ title_full = "072 युधिष्ठिरका श्रीकृष्ण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Dhritarashtra said, 'O Sanjaya, I envy those gifted with sight, who will behold before them that Vasudeva whose body endued with great beauty shineth with effulgence, illuminating the cardinal and subsidiary points of the compass; who will give utterance to words that will be listened to with respect by the Bharatas,--words that are auspicious to the Srinjayas, acceptable, by those desirous of prosperity, faultless in every respect, and unacceptable by those that are doomed to death; who is full of high resolves, eternal, possessed of unrivalled heroism, who is the bull of the Yadavas and their leader, and who is the slayer and awe-inspirer of all foes, and who is the destroyer of the fame of every enemy? The assembled Kauravas will behold that high-souled and adorable One, that slayer of foes, that chief of the Vrishnis, uttering words full of kindness, and fascinating all of my party. I put myself in the hand of that Eternal one, that Rishi endued with knowledge of Self, that ocean of eloquence, that Being who is easily attainable by ascetics, that bird called Arishta furnished with beautiful wings, that destroyer of creatures, that refuge of the universe; that one of a thousand heads, that Creator and Destroyer of all things, that Ancient one, that one without beginning, middle, or end, that one of infinite achievements, that cause of the Prime seed, that unborn one, that Eternity's self, that highest of the high, that Creator of the three worlds, that Author of gods, Asuras, Nagas, and Rakshasas, that foremost of all learned persons and rulers of men, that younger brother of Indra.'"
+
+(Bhagwat Yana Parva)
+
+"Janamejaya said, 'When good Sanjaya (leaving the Pandava camp) went back to the Kurus, what did my grandsires, the sons of Pandu, then do?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संजये प्रतियाते तु धर्मराजो युधिष्ठिरः।  
@@ -76,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O foremost of Brahmanas, I desire to hear all this.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष नः प्रथमः कल्प एतन्नः श्रेय उत्तमम्॥  
@@ -96,6 +110,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Tell me this, therefore.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवैः सह राजानो मरुत्वन्तमिवामराः॥  
@@ -115,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After Sanjaya had gone, Yudhishthira the just, addressed Krishna of the Dasarha race--that chief of all the Sattwatas, saying, 'O thou that art devoted to friends, the time hath come for friends to show their friendship.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +172,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I do not see any other persons besides thee that can save us in this season of distress.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं स कालः सम्प्राप्तो मित्राणां मित्रवत्सल।  
@@ -167,6 +196,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Relying on thee, O Madhava, we have fearlessly asked back our share from Duryodhana who is filled with immeasurable pride and from his counsellors. O chastiser of foes, thou protectest the Vrishnis in all their calamities, do thou now protect the Pandavas also from a great danger, for they deserve thy protection.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +227,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Divine Krishna said, 'Here am I O mighty-armed one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा हि सर्वास्वापत्सु पासि वृष्णीनरिंदम।  
@@ -217,6 +256,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me what thou desirest to say, for I will, O Bharata, accomplish whatever thou wilt tell me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +288,11 @@ _श्रीभगवान् बोले—_ महाबाहो! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Thou hast heard what the intention is of Dhritarashtra and his own. All that Sanjaya, O Krishna, said unto me hath certainly the assent of Dhritarashtra. Sanjaya is Dhritarashtra's soul, and spoke out his mind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +330,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+An envoy speaketh according to his instructions, for if he speaketh otherwise he deserveth to be slain.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रदानेन राज्यस्य शान्तिमस्मासु मार्गति।  
@@ -302,6 +356,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Without looking equally on all that are his, moved by avarice and a sinful heart, Dhritarashtra seeketh to make peace with us without giving us back our kingdom.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +391,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, at Dhritarashtra's command we spent twelve years in the woods and one additional year in concealment, well-believing, O lord, that Dhritarashtra would abide firmly by that pledge of ours. That we did not deviate from our promise is well-known to the Brahmanas who were with us. The covetous king Dhritarashtra, is now unwilling to observe Kshatriya virtues. Owing to affection for his son, he is listening to the counsels of wicked men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृद्धो राजा धृतराष्ट्रः स्वधर्मं नानुपश्यति।  
@@ -352,6 +416,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Abiding by counsels of Suyodhana, the king, O Janardana, actuated by avarice and seeking his own good, behaveth untruthfully towards us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुयोधनमते तिष्ठन् राजास्मासु जनार्दन।  
@@ -371,6 +440,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What can be more sorrowful, O Janardana, than this, that I am unable to maintain my mother and my friends?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +504,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having the Kasis, the Panchalas, the Chedis, and the Matsyas, for my allies and with thee, O slayer of Madhu, for my protector, I prayed for only five villages, etc., Avishthala, Vrikasthala, Makandi, Varanavata, with any other, O Govinda, as the fifth;--Grant us, we said, five villages or towns, O sire, where we five may dwell in union, for we do not desire the destruction of the Bharatas.--The wicked-minded son of Dhritarashtra, however, regarding the lordship of the world to be; in him, doth not agree to even that.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविस्थलं वृकस्थलं माकन्दी वारणावतम्।  
@@ -484,6 +563,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What can be more sorrowful than this?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुले जातस्य वृद्धस्य परवित्तेषु गृद्ध्यतः।  
@@ -528,6 +612,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When a man born and brought up in a respectable family, covereth the possessions of others, that avarice of his destroyeth his intelligence; and intelligence being destroyed, shame is lost; and loss of shame leadeth to diminution of virtue; and loss of virtue bringeth on loss of prosperity, Destruction of prosperity, in its turn, ruineth a person, for poverty is a person's death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +674,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kinsmen and friends and Brahmanas shun a poor man as birds avoid, O Krishna, a tree that beareth neither Rower nor fruits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातः पापीयसीं काञ्चिदवस्थां शम्बरोऽब्रवीत्।  
@@ -630,6 +724,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this, O sire, is death to me that kinsmen shun me, as if I were a fallen one like the breath of life quitting 'a dead body.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये धनादपकर्षन्ति नरं स्वबलमास्थिताः।  
@@ -649,6 +748,13 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Samvara said that no condition of life could be more distressful than that in which one is always racked by the anxiety caused by the thought--I have no meat for today, what will become of me tomorrow?--It is said that wealth is the highest virtue, and everything depends on wealth.
+
+They that have wealth are said to live, whereas those that are without wealth are more dead than alive. They that by violence rob a man of his wealth not only kill the robbed but destroy also his virtue, profit and pleasure.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -674,6 +780,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Some men when overtaken by poverty choose death; others remove from cities to hamlets others retire into the wood; while others, again, become religious mendicants to destroy their lives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -720,6 +831,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Some for the sake of wealth are driven to madness; others for wealth, live under Subjection to their foes; while many others, again, for the sake of wealth, betake themselves to the servitude of others. A man's poverty is even more distressful to him than death, for wealth is the sole cause or virtue and pleasure. The natural death of a person is not much regarded, for that is the eternal path of all creatures.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदस्य धर्म्यं मरणं शाश्वतं लोकवर्त्म तत्।  
@@ -745,6 +861,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, none among created beings can transgress it. O Krishna, a man who is poor from birth is not so much distressed as one, who, having once possessed great prosperity and having been brought up in luxury, is deprived of that prosperity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तथा बाध्यते कृष्ण प्रकृत्या निर्धनो जनः।  
@@ -764,6 +885,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having through his own fault fallen into distress, such a person blameth the very gods with Indra and his own self. Indeed, knowledge of even the entire scriptures faileth to mitigate his pains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -790,6 +916,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sometimes he getteth angry with his servants, and sometimes he cherisheth malice towards even his well-wishers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चास्य सर्वशास्त्राणि प्रभवन्ति निबर्हणे।  
@@ -814,6 +945,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Subject to constant anger, he loseth his very senses, and his senses being clouded, be practiseth evil deeds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -866,6 +1002,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through sinfulness such a person contributeth to a fusion of castes. A fusion of castes leadeth to hell and is the foremost of all sinful acts. If he is not awakened in time, he goeth, certainly, O Krishna, to hell., and, indeed, wisdom is the only thing that can awaken him, for if he obtaineth back the eye of wisdom, he is saved. When wisdom is regained, such a man turneth his attention to scriptures; and attention to scriptures aideth his virtue. Then shame becometh his best ornament. He that hath shame hath an aversion against sin, and his prosperity also increaseth; and he that hath prosperity truly becometh a man.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चेत् प्रबुध्यते कृष्ण नरकायैव गच्छति।  
@@ -892,6 +1033,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that is ever devoted to virtue, and hath his mind under control, and always acteth after deliberation, never inclineth towards unrighteousness and never engageth in any act that is sinful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -928,6 +1074,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that is without shame and sense is neither man nor woman.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मनित्यः प्रशान्तात्मा कार्ययोगवहः सदा।  
@@ -947,6 +1098,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is incapable of earning religious merit, and is like a Sudra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -992,6 +1148,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He that hath shame gratifieth the gods, the Pitris, and even his own self, and by this he obtaineth emancipation, which indeed, is the highest aim of all righteous persons.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1042,6 +1203,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Thou hast, O slayer of Madhu, seen all this in me with thy own eyes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1099,6 +1265,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is not unknown to thee, how, deprived of kingdom, we have lived these years. We cannot lawfully abandon that prosperity (which had been ours).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये पुनः स्युरसम्बद्धा अनार्याः कृष्ण शत्रवः।  
@@ -1123,6 +1294,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Our first-efforts will be such that, O Madhava, both ourselves and the Kauravas, united in peace, will quietly enjoy our prosperity. Otherwise, we shall, after slaying the worst of the Kauravas, regain those provinces, although success through bloodshed by destruction of even despicable foes that are related to us so dearly is the worst of all fierce deeds, O Krishna. We have numerous kinsmen, and numerous also are the revered seniors that have taken this or that other side. The slaughter of these would be highly sinful. What good, therefore, can there be in battle?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1155,6 +1331,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, such sinful practices are the duties of the Kshatriya order! Ourselves have taken our births in that wretched order! Whether those practices be sinful or virtuous, any other than the profession of arms would be censurable for us.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापः क्षत्रियधर्मोऽयं वयं च क्षत्रबन्धवः।  
@@ -1174,6 +1355,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A Sudra serveth; a Vaisya liveth by trade; the Brahmana have choosen the wooden bowl (for begging), while we are to live by slaughter!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1200,6 +1386,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A Kshatriya, slayeth a Kshatriya; fishes live on fish; a dog preyeth upon a dog! Behold, O thou of the Dasarha race, how each of these followeth his peculiar virtue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियः क्षत्रियं हन्ति मत्स्यो मत्स्येन जीवति।  
@@ -1225,6 +1416,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O Krishna, Kali is ever present in battle-fields; lives are lost all around. It is true, force regulated by policy is invoked;
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धे कृष्ण कलिर्नित्यं प्राणाः सीदन्ति संयुगे।  
@@ -1249,6 +1445,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+yet success and defeat are independent of the will of the combatants. The lives also of creatures are independent of their own wishes, and neither weal nor woe can be one's when the time is not come for it, O best of the Yadu's race.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1296,6 +1497,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sometimes one man killeth many, sometimes many and united together kill one. A coward may slay a hero, and one unknown to fame may stay a hero of celebrity. Both parties cannot win success, nor both be defeated. The loss, however, on both sides may be equal. If one flieth away, loss of both life and fame is his. Under all circumstances, however, war is a sin. Who in striking another is not himself struck?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयो नैवोभयोर्दृष्टो नोभयोश्च पराजयः।  
@@ -1320,6 +1526,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regard the person, however, who is struck, victory and defeat, O Hrishikesa, are the same.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1367,6 +1578,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is true that defeat is not much removed from death, but his loss also, O Krishna, is not less who winneth victory. He himself may not be killed, but his adversaries will kill at least some one that is dear to him, or some others and thus the man, O sire, deprived of strength and not seeing before him his sons and brothers, becometh indifferent, O Krishna, to life itself. Those that are quiet, modest, virtuous, and compassionate, are generally slain in battle, while they that are wicked escape.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्ततो दयितं घ्नन्ति केचिदप्यपरे जनाः।  
@@ -1399,6 +1615,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even after slaying one's foes, repentance, O Janardana, possesseth the heart.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1467,6 +1688,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He that surviveth among the foes giveth trouble, for the survivor, collecting a force, seeketh to destroy the surviving victor.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयो वैरं प्रसृजति दुःखमास्ते पराजितः ॥ ५९ ॥  
@@ -1492,6 +1718,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In hopes of terminating the dispute, one often seeketh to exterminate the foe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1550,6 +1781,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus victory createth animosity, and he that is defeated liveth in sorrow. He that is peaceful, sleepeth in happiness, giving up all thoughts of victory and defeat, whereas he that hath provoked hostility always sleepeth in misery, with, indeed, an anxious heart, as if sleeping with a snake in the same room. He that exterminates seldom winneth fame. On the other hand, such a person reapeth eternal infamy in the estimation of all. Hostilities, waged over so long, cease not; for if there is even one alive in the enemy's family, narrators are never wanted to remind him of the past.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि वैराणि शाम्यन्ति दीर्घकालधृतान्यपि ॥ ६२ ॥  
@@ -1576,6 +1812,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Enmity, O Kesava, is never neutralised by enmity; on the other hand, it is fomented by enmity, like fire fed by clarified butter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापि वैरं वैरेण केशव व्युपशाम्यति ॥ ६३ ॥  
@@ -1601,6 +1842,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, there can be no peace without the annihilation of one party, for flaws may always be detected of which advantage may be taken by one side or other.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1696,6 +1942,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They that are engaged in watching for flaws have this vice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या तु त्यागेन शान्तिः स्यात् तदृते वध एव सः।  
@@ -1746,6 +1997,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Confidence in one's own prowess troubleth the core of one's heart like an incurable disease.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथा यतमानानामयुद्धमभिकाङ्क्षताम् ।  
@@ -1771,6 +2027,13 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Without either renouncing that at once, or death, there can be no peace. It is true, O slayer of Madhu, that exterminating the foe by the very roots, may lead to good result in the shape of great prosperity, yet such an act is most cruel.
+
+The peace that may be brought about by our renouncing the kingdom is hardly different from death, which is implied by the loss of kingdom, in consequence of the design of the enemy and the utter ruin of ourselves. We do not wish to give u the kingdom, nor do we wish to see the extinction of our race. Under these circumstances, therefore, the peace that is obtained through eve humiliation is the best. When these that strive for peace by all means without of course wishing for war, find conciliation fail, war becomes in evitable, and then is the time for the display of prowess. Indeed, when conciliation fails, frightful results follow. The learned have noticed all this in a canine contest. First, there comes the wagging of tails, then the bark, then the bark in reply, then the circumambulation, then the showing of teeth, then repeated roars, and then at last the fight.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिघातेन सान्त्वस्य दारुणं सम्प्रवर्तते।  
@@ -1795,6 +2058,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In such a contest, O Krishna., the dog that is stronger, vanquishing his antagonist, taketh the latter's meat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1843,6 +2111,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The same is exactly the case with men. There is no difference whatever. They that are powerful should be indifferent to avoid disputes with the weak who always bow down. The father, the king, and he that is venerable in year, always deserve regard.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथा त्वेतदुचितं दुर्बलेषु बलीयसाम्।  
@@ -1867,6 +2140,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dhritarashtra, therefore, O Janardana, is worthy of our respect and worship.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1893,6 +2171,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But, O Madhava, Dhritarashtra's affection for his son is great. Obedient to his son, he will reject our submission. What dost thou, O Krishna, think best at this juncture?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रस्नेहश्च बलवान् धृतराष्ट्रस्य माधव।  
@@ -1918,6 +2201,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How may we, O Madhava, preserve both our interest and virtue? Whom also, besides thee, O slayer of Madhu, and foremost of men, shall we consult in this difficult affair?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र किं मन्यसे कृष्ण प्राप्तकालमनन्तरम्।  
@@ -1937,6 +2225,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What other friend have we, O Krishna, who like thee is so dear to us, who seeketh our welfare so, who is so conversant with the course of all actions, and who is so well-acquainted with truth?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1983,6 +2276,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed, Janardana replied unto Yudhishthira the just, saying, 'I will go to the court of the Kurus for the sake of both of You.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः प्रत्युवाच धर्मराजं जनार्दनः।  
@@ -2003,6 +2301,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If without sacrificing your interests I can obtain peace, O king, an act of great religious merit will be mine, productive of great fruits.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शमं तत्र लभेयं चेद् युष्मदर्थमहापयन्।  
@@ -2022,6 +2325,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall then also save from the meshes of death the Kurus and the Srinjayas inflamed with wrath, the Pandavas and the Dhritarashtras, and, in fact, this entire earth.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2048,6 +2356,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, It is not my wish, O Krishna, that thou wilt go to the Kurus, for Suyodhana will never act according to thy words, even if thou advisest him well.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ममैतन्मतं कृष्ण यत् त्वं यायाः कुरून् प्रति।  
@@ -2068,6 +2381,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All the Kshatriyas of the world, obedient to Duryodhana's command, are assembled there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेतं पार्थिवं क्षत्रं दुर्योधनवशानुगम्।  
@@ -2087,6 +2405,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I do not like that thou, O Krishna, shouldst proceed into their midst, If any mischief be done to thee, O Madhava, Jett alone happiness; nothing, not even divinity, nor even the sovereignty over all the gods will delight us.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2119,6 +2442,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The holy one said, 'I know, O monarch, the sinfulness of Dhritarashtra's son, but by going there we will escape the blame of all the kings of the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानाम्येतां महाराज धार्तराष्ट्रस्य पापताम्।  
@@ -2139,6 +2467,11 @@ _श्रीभगवान्‌ने कहा—_ महाराज! ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Like other animals before the lion, all the kings of the earth united together are not competent to stand still before me in battle when I am enraged.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापि मम पर्याप्ताः सहिताः सर्वपार्थिवाः।  
@@ -2158,6 +2491,11 @@ _श्रीभगवान्‌ने कहा—_ महाराज! ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, after all, they do me any injury, then I will consume all the Kurus. Even this is my intention.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2190,6 +2528,11 @@ _श्रीभगवान्‌ने कहा—_ महाराज! ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+My going thither, O Partha, will not be fruitless, for if our object be not fulfilled, we shall at least escape all blame.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जातु गमनं पार्थ भवेत् तत्र निरर्थकम्।  
@@ -2215,6 +2558,11 @@ _श्रीभगवान्‌ने कहा—_ महाराज! ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Do, O Krishna, as it pleaseth thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्‌ तुभ्यं रोचते कृष्ण स्वस्ति प्राप्नुहि कौरवान्।  
@@ -2234,6 +2582,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Blessed be thou, go then to the Kurus. I hope to behold thee return successful and prosperous. Going unto the Kurus, make thou, O Lord, such a peace that all the sons of Bharata may live together with cheerful hearts and contentedly.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2266,6 +2619,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art our brother and friend, dear to me as much as to Vibhatsu. Such hath been our intimacy with thee that we apprehend no neglect of our interest from thee. Go thou, there for our good. Thou knowest us, thou knowest our antagonists, thou knowest what our purposes are, and thou knowest also what to say.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्राता चासि सखा चासि बीभत्सोर्मम च प्रियः।  
@@ -2286,6 +2644,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou wilt, O Krishna, say unto Suyodhana such words as are for our benefit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मान् वेत्थ परान् वेत्थ वेत्थार्थान्‌ वेत्थ भाषितुम्।  
@@ -2305,6 +2668,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Whether peace is to be established by (apparent) sin or by any other means, O Kesava, speak such words as may prove beneficial to us.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

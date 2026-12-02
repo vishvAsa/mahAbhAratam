@@ -33,6 +33,11 @@ title_full = "157 ब्राह्मणीका स्वयं मरने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Vaka-vadha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न संतापस्त्वया कार्यः प्राकृतेनेव कर्हिचित्।  
@@ -85,6 +90,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, "On hearing these words of the Brahmana, his wife said, 'Thou shouldst not, O Brahmana, grieve like an ordinary man. Nor is this the time for mourning. Thou hast learning; thou knowest that all men are sure to die; none should grieve for that which is inevitable. Wife, son, and daughter, all these are sought for one's own self. As thou art possessed of a good understanding, kill thou thy sorrows. I will myself go there. This indeed, is the highest and the eternal duty of a woman, viz., that by sacrificing her life she should seek the good of her husband.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +151,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Such an act done by me will make thee happy, and bring me fame in this world and eternal bliss hereafter. This, indeed, is the highest virtue that I tell thee, and thou mayest, by this, acquire both virtue and happiness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष चैव गुरुर्धर्मो यं प्रवक्ष्याम्यहं तव।  
@@ -180,6 +195,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The object for which one desireth a wife hath already been achieved by thee through me. I have borne thee a daughter and a son and thus been freed from the debt I had owed thee. Thou art well able to support and cherish the children, but I however, can never support and cherish them like thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +241,13 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art my life, wealth, and lord; bereft of thee, how shall these children of tender years--how also shall I myself, exist? Widowed and masterless, with two children depending on me, how shall I, without thee, keep alive the pair, myself leading an honest life?
+
+If the daughter of thine is solicited (in marriage) by persons dishonourable and vain and unworthy of contracting an alliance with thee, how shall I be able to protect the girl?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं हि विधवानाथा बालपुत्रा विना त्वया।  
@@ -256,6 +283,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 
 अहङ्कृताः गर्विताः अवलिप्ताः कलङ्किताः 'अवलेपस्तु गर्वैस्याल्लेपने दूषणेऽपि च' इति मेदिनी ॥११॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अहं कृतावलेपैश्च इत्यत्र कृतावलेपैः कृतगर्वैः तव सम्बन्धे अयुक्तैः नीचैः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -267,6 +299,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, as birds seek with avidity for meat that hath been thrown away on the ground, so do men solicit a woman that hath lost her husband. O best of Brahmanas, solicited by wicked men, I may waver and may not be able to continue in the path that is desired by all honest men.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +358,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+How shall I be able to place this sole daughter of thy house--this innocent girl--in the way along which her ancestors have always walked? How shall I then be able to impart unto this child every desirable accomplishment to make him virtuous as thyself, in that season of want when I shall become masterless?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं शक्ष्यामि बालेऽस्मिन्‌ गुणानाधातुमीप्सितान्।  
@@ -346,6 +388,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Overpowering myself who shall be masterless, unworthy persons will demand (the hand of) this daughter of thine, like Sudras desiring to hear the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमामपि च ते बालामनाथां परिभूय माम्।  
@@ -365,6 +412,13 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And if I bestow not upon them this girl possessing thy blood and qualities, they may even take her away by force, like crows carrying away the sacrificial butter. And beholding thy son become so unlike to thee, and thy daughter placed under the control of some unworthy persons, I shall be despised in the world by even persons that are dishonourable, and I will certainly die. These children also, bereft of me and thee, their father, will, I doubt not, perish like fish when the water drieth up.
+
+There is no doubt that bereft of thee the three will perish: therefore it behoveth thee to sacrifice me. O Brahmana, persons conversant with morals have said that for women that have borne children, to predecease their lords is an act of the highest merit. Ready am I to abandon this son and this daughter, these my relations, and life itself, for thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +473,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 अवज्ञाता च लोकेषु तथान्मानमजानती।  
 अवलिप्तैरैर्ब्रह्मन्मरिष्यामि न संशयः॥१९॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नानुरूपमिवात्मन इत्यत्र अनुरूपं यथा न भवतीति क्रियाविशेषणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -449,6 +508,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For a woman to be ever employed in doing agreeable offices to her lord is a higher duty than sacrifices, asceticism, vows, and charities of every description. The act, therefore, which I intend to perform is consonant with the highest virtue and is for thy good and that of thy race.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रितयं सर्वथाप्येवं विनशिष्यत्यसंशयम् ।  
@@ -469,6 +533,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wise have declared that children and relatives and wife and all things held dear are cherished for the purpose of liberating one's self from danger and distress.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्युष्टिरेषा परा स्त्रीणां पूर्वं भर्तुः परां गतिम्।  
@@ -483,6 +552,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 पराव्युष्टिर्महद्भाग्यम् । 'व्युष्टिः फले समृद्धौ स्त्री' इति मेदिनी ॥२२॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+अनिष्टमिह पुत्राणां विषये परिवर्ततुम् इत्यत्र इह लोके भर्तृमरणानन्तरं पुत्राणां विषये पोषणादौ परिवर्ततुं अनिष्टम् ।
 </details>
 </details>
 
@@ -513,6 +587,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One must guard one's wealth for freeing one's self from danger, and it is by his wealth that he should cherish and protect his wife.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +633,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But he must protect his own self both by (means of) his wife and his wealth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिदं यच्चिकीर्षामि धर्मं परमसम्मतम्।  
@@ -593,6 +677,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The learned have enunciated the truth that one's wife, son, wealth, and house, are acquired with the intention of providing against accidents, foreseen or unforeseen.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +728,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wise have also said that all one's relations weighed against one's own self would not be equal unto one's self. Therefore, revered sir, protect thy own self by abandoning me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकतो वा कुलं कृत्स्नमात्मा वा कुलवर्धनः।  
@@ -663,6 +757,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O, give me leave to sacrifice myself, and cherish thou my children.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +789,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those that are conversant with the morals have, in their treatises, said, that women should never be slaughtered and that Rakshasas are not ignorant of the rules of morality. Therefore, while it is certain that the Rakshasa will kill a man, it is doubtful whether he will kill a woman. It behoveth thee, therefore, being conversant with the rules of morality, to place me before the Rakshasa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवध्यां स्त्रियमित्याहुर्धर्मज्ञा धर्मनिश्चये ।  
@@ -699,6 +803,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धर्मज्ञ विद्वानोंने धर्म-निर्णयके प्रसंगमें नारीको अवध्य बताया है। राक्षसोंको भी लोग धर्मज्ञ कहते हैं। इसलिये सम्भव है, वह राक्षस भी मुझे स्त्री समझकर न मारे॥३१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्मज्ञान् राक्षसानाहुर्न हन्यात्स च मामपि इत्यत्र राक्षसान् धर्मज्ञानप्याहुः । स च बकः तेष्वेकश्चेत् मां न हन्यादिति योजना ।
 </details>
 </details>
 
@@ -736,6 +845,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have enjoyed much happiness, have obtained much that is agreeable to me, and have also acquired great religious merit. I have also obtained from thee children that are so dear to me. Therefore, it grieveth not me to die.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भुक्तं प्रियाण्यवाप्तानि धर्मश्च चरितो महान्।  
@@ -756,6 +870,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 त्वत् त्वत्तः प्रसूतिः सन्ततिः अजीवितं मरणम् ॥३३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+धर्मतश्चरितो मया इत्यत्र ‘सार्वविभक्तिकस्तसिः’ इति वचनात् धर्मतो धर्मः ।
 </details>
 </details>
 
@@ -786,6 +905,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have borne thee children and have also grown old; I am ever desirous of doing good to thee; remembering all these I have come to this resolution. O revered sir, abandoning me thou mayest obtain another wife. By her thou mayest again acquire religious merit. There is no sin in this. For a man polygamy is an act of merit, but for a woman it is very sinful to betake herself to a second husband after the first. Considering all this, and remembering too that sacrifice of thy own self is censurable, O, liberate today without loss of time thy own self, thy race, and these thy children (by abandoning me).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +986,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Thus addressed by her, O Bharata, the Brahmana embraced her, and they both began to weep in silence, afflicted with grief.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

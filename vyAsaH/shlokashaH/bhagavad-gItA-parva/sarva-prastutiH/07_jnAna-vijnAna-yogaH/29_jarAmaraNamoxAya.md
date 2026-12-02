@@ -40,6 +40,11 @@ title = "29 जरामरणमोक्षाय"
 
 7.29 Those who take refuge in Me and strive for deliverance from old age and death, i.e., for the vision of the real nature of the self as distinct from the Prakrti, they know brahman (the pure individual self). They also know all about the individual self, and the whole of Karma. \[This attainment is known as Kaivalya, which means the aloofness of the self in absorption in Its own bliss.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Those who strive for deliverance from dotage and death, (have to) know (1) the Tad-brahma, (2) the whole Adhyātma and (3) all Karma.footnote{This technology is fully explained in the Succeeding Lecture, the Eighth.}
+</details>
 </details>
 
 </div>
@@ -126,6 +131,7 @@ actions.
 निरवशेषं फलाव्यभिचारि विदुर्जानन्तीत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - २९</summary>
 
 जरेति। एवमात्मभजनस्य मोक्ष एव फलमित्याह`—`जरेति। जरामरणयोः \[इति।\] उपलक्षणमिदं जन्मादिविकाराणाम्। मोक्षः त्यागस्तस्मै। मयीश्वरे आत्मनि सम्यगाहितं स्थापितं चित्तं येषां ते मत्समाहितचित्ताः, प्रयतन्ते आत्मभजनरूपं प्रयत्नं कुर्वन्ति। तद्विदुरिति तच्छब्दाद् यच्छब्दलाभ इत्यभिप्रेत्याह`—`यत्परं ब्रह्म तद्विदुरिति। ब्रह्मशब्दस्य प्रकृत्यादिपरत्वभ्रमव्युदासायाह भाष्यकारः— परं ब्रह्मेति। परं सर्वजगद्विलक्षणं सर्वोत्कृष्टं वा। अध्यात्मम् आत्मनीति विभक्त्यर्थेऽव्ययीभावः। सप्तम्यास्तु विषयत्वमर्थ इत्याह`—`प्रत्यगात्मविषयमिति। किं तदात्मविषयं कृत्स्नं यद्विदुरित्युच्यते? अत आह`—`वस्त्विति। तत्त्वमित्यर्थः। सच्चिदानन्दरूपं सर्वज्ञत्वसर्वान्तरत्वादिरूपं वा। कर्म यज्ञादिलक्षणम्। एकविज्ञानेन सर्वविज्ञानं प्रतिज्ञाय श्रुत्या ब्रह्मणि विज्ञाते सर्वं विज्ञातं भवतीत्युक्तत्वात् , आत्मनश्च ब्रह्माभिन्नत्वात् , सर्वस्य च ब्रह्मकार्यत्वादात्मज्ञानाद् ब्रह्मज्ञानं सर्वज्ञानं च सम्भवति। जरामरणमोक्षश्च पुरुषार्थः सिध्यतीत्यर्थः। 
@@ -137,6 +143,23 @@ actions.
 न च - ‘तत्त्वविदः प्राणा नोत्क्रामन्ती’ति श्रुतेः, प्राणोत्क्रमणस्यैव मरणत्वात् , कथं ज्ञानिनो मरणमिति - वाच्यम् , प्राणोत्क्रमणाभावेऽपि प्राणत्यागोऽस्त्येव, तत्त्ववित्प्राणादीनां वाय्वादिषु लयश्रवणात्। ‘मृङ् प्राणत्यागे’ इति मरणं वा प्राणत्यागः। न चैवमज्ञस्य सप्राणस्यैव लोकान्तरगमनात् कथं मरणमिति वाच्यम् , शरीरात्माभिमानिनोऽज्ञस्य शरीरप्राणवियोगरूपप्राणत्याग- सद्भावात्। यद्वा जरेत्युपलक्षणं रोगादीनाम् ; जरारोगादिप्रयुक्तस्य प्राणोत्क्रमणलक्षणस्य मरणस्य मोक्षार्थमित्यर्थः। तत्त्वविद एव हि प्राणोत्क्रमणासम्भवः। परिपूर्णस्य तस्य लोकान्तरगमनासम्भवात्। तस्मादात्मभजनस्य जरामरणमोक्षः, परब्रह्मादिज्ञानं च फलम् ॥२९॥
 
 [[४०९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whoever resorting to Me strive for liberation from decay and death, they realise in full that Brahman, the individual Self, and all action.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+जरेति । जरामरणमोक्षाय जन्ममृत्युप्रवाहनिःशेषनिवृत्तये सर्वकारणं सर्वात्मकं मां परमेश्वरमाश्रित्य भ्रमकल्पितनामरूपाद्यग्रहणेन सर्वदा मत्स्वरूपैकानुसंधानपरा भूत्वा ये मुमुक्षवो यतन्ते ऽसर्वं खल्विदं ब्रह्मऽ इत्यादिश्रुत्यर्थावष्टम्भेन सर्वत्र ब्रह्म प्रत्ययावृत्तिमेव ये कुर्वन्तीत्यर्थः । ते निरन्तरब्रह्मप्रत्ययावृत्तिमहिम्ना कृत्स्नमध्यात्मं ब्रह्मादिस्तम्बपर्यन्तेषु सर्वोपाधिष्वात्मत्वेन स्थितं प्रत्यग्रूपं वस्तु समस्तं कर्म च तस्य सुखदुःखाद्यनुभूतिकारणं कर्मापि समस्तं ब्रह्मैव विदुः । ब्रह्म दृष्ट्वाध्यात्मं कर्म च सर्वं ब्रह्ममात्रत्वेन विज्ञाउरित्यर्थः । यथा तोयात्पृथगिव प्रतीयमानास्तरङ्गबुद्बुदादयो द्रवत्वशीतत्वशुक्लत्वादिकिर्जलधर्मैर्बहिरन्तर्व्याप्तत्वेन पृथग्रूपादिसंभावितसत्ताभावाज्जलान्न भिद्यन्ते, किंतु जलमात्रा एव भवन्ति तरङ्गाद्याश्रितक्रियापि तरङ्गाद्यभिन्नत्वेन तरङ्गाद्यात्मकतोयमात्रत्वात् तरङ्गादेस्तत्क्रियायास्तोयमात्रत्वमेव तद्वद्ब्रह्मणोऽपि भिन्नानीव प्रतीयमानान्यध्यात्मदीनि वस्तूनि सत्त्वचित्त्वादिकिर्ब्रह्मधर्मैर्बहिरन्तर्व्याप्तत्वेन स्वतः सत्ताभावाद्ब्रह्मणो न भिद्यन्ते,किंतु ब्रह्ममात्राण्येव भवन्ति । तदाश्रितक्रियाप्यध्यात्मभिन्नत्वेन तदात्मकब्रह्माभिन्नत्वाच्च । अध्यात्मनां च सर्वेषां कर्मणां च ब्रह्ममात्रत्वदर्शनं युक्तमेवेति सिद्धम् ।  
+सर्वस्य ब्रह्ममात्रत्वदर्शनपरास्ते उपासका न केवलमध्यात्मकर्मणोरेव ब्रह्ममात्रत्वं विदुः किन्त्वधिभूतादीनामपीत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+जरेति । इहामुत्रफलभोगनैरपेक्ष्येण ये मद्भक्ताः जरामरणयोर्मोक्षाय निवृत्त्यर्थं सर्वेश्वरं वासुदेवं मामाश्वित्य मज्ज्ञानवहिरङ्गसाधननिष्कामकमानुष्ठानं चित्तशुद्धिपर्यन्तं कृत्वा सर्वकर्मसंन्यासपूर्वकं मज्ज्ञानान्तरङ्गसाधनवेदान्तश्रवणमनननिदिध्यासनमप्रमादेन यतन्ति निर्वर्तयन्तीत्यर्थः । तेन सकलजगतामभिन्ननिमित्तोपादानकारणं प्रत्यगभिन्नं ब्रह्मरूपं मां त एव विदुः मद्व्यतिरेकेण वस्त्वन्तराभावात् । कृत्स्नं समस्तमध्यात्मं सर्वप्राणिहृदयारूढप्रत्यगात्मस्वरूपमविद्याद्वयतत्कार्यरूपमखिलं कर्म च मद्रूपेणैव विदुरित्यर्थः ॥  
+एवंविधानां मद्भक्तानां जात्वपि न योगभ्रंशो ऽस्तीत्याह-
 </details>
 </details>
 
@@ -185,6 +208,11 @@ actions.
 विना ज्ञानस्यान्योपायाभावः प्रमितः स्यात्। स एव कुतः इत्यत आह **यमि**ति।
 भक्तमेव च वृणुत इति च प्रसिद्धम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Those who resort to Me and endeavour after release from old age and death,—they know that Brahman, all the Adhyatma and all Karmas.
+</details>
 </details>
 
 </div>
@@ -193,12 +221,19 @@ actions.
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/purANam_vaiShNavam/mahAbhAratam/06-bhIShma-parva/02-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/mUlam/07_jnAna-vijnAna-yogaH/30_sAdhibhUtAdhidaiv.md"></div>
+
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 7.29 See Comment under 7.30
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+जरामरणमोक्षाय मामाश्रित्य यतन्ति ये ।  
+ते ब्रह्म तद्विदुः कृत्स्नमध्यात्मं कर्म चाखिलम् ॥ २९ ॥
 </details>
 </details>
 
@@ -282,6 +317,16 @@ and all about actions. \[They know Brahman as being all the individual entities 
 आश्रित्य having taken refuge in; यतन्ति strive; ये who; ते they; ब्रह्म
 Brahman; तत् that; विदुः know; कृत्स्नम् the whole; अध्यात्मम् knowledge of the Self; कर्म action; च and; अखिलम् whole.Commentary They attain to the full knowledge of the Self or perfect knowledge of Brahman. They attain to the Bhuma or the Highest or the Unconditioned. All their doubts are totally destroyed. They fully realise now; All is Vaasudeva.
 All indeed is Brahman. There is no such thing as diversity.They are not rorn here and have thus conered old age and death. They are liberated here and now.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Those who strive for freedom from decay and death, taking refuge in Me, know that Brahman, all about the embodied self and action in its entirety.
+</details>
+
+<details><summary>Telang</summary>
+
+Those who, resting on me, work for release from old age and death, know the Brahman, the whole Adhyâtma, and all action.
 </details>
 </details>
 

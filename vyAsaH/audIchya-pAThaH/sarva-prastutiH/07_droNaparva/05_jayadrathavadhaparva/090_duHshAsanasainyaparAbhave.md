@@ -87,6 +87,11 @@ _धृतराष्ट्रने पूछा—_ संजय! किर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then, thy son Duhsasana, O king, beholding that state of the troops, became filled with wrath and rushed against Arjuna for battle.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथार्जुनेन सम्भग्ने तस्मिंस्तव बलेऽनघ।  
@@ -123,6 +128,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That hero of fierce prowess, cased in a beautiful coat of mail, made of gold, and his head covered with a turban decked with gold, caused Arjuna to be surrounded by a large elephant-force which seemed capable of devouring the whole earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तव सुतो राजन् दृष्ट्वा सैन्यं तथागतम्।  
@@ -142,6 +152,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 6–7)</summary>
+
+With sound of the elephants' bells, the blare of conchs, the twang of bow-strings, and the grunts of the tuskers, the earth, the points of compass, and the welkin, seemed to be entirely filled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +200,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That period of time became fierce and awful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रादेन गजघण्टानां शङ्खानां निनदेन च।  
@@ -222,6 +242,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Beholding those huge beasts with extended trunks filled with wrath and rushing quickly towards him, like winged mountains urged on with hooks, Dhananjaya, that lion among men, uttering a leonine shout, began to pierce and slay that elephant-force with his shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् दृष्ट्‌वा पततस्तूणमङ्कुशैरभिचोदितान् ।  
@@ -252,6 +277,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And like a Makara penetrating into the vast deep, surging into mountain waves when agitated by the tempest, the diadem-decked (Arjuna) penetrated into that elephant-host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महोर्मिणमिवोद्धूतं श्वसनेन महार्णवम् ।  
@@ -271,6 +301,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, Partha, that subjugator of hostile cities, was then seen by all on every side to resemble the scorching sun that rises, transgressing the rule about direction and hour, on the day of the universal destruction.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +336,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And in consequence of the sound of horses' hoofs, rattle of car-wheels, the shouts of combatants, the twang of bow-strings, the noise of diverse musical instruments, the blare of Panchajanya and Devadatta, and roar of Gandiva, men and elephants were dispirited and deprived of their senses. And men and elephants were riven by Savyasachin with his shafts whose touch resembled that of snakes of virulent poison.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खुरशब्देन चाश्वानां नेमिघोषेण तेन च।  
@@ -324,6 +364,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 17–18)</summary>
+
+And those elephants, in that battle, were pierced all over their bodies with shafts, numbering thousands upon thousands shot from Gandiva. While thus mangled by the diadem-decked (Arjuna), they uttered loud noises and incessantly fell down on the earth like mountains shorn of their wings. Others struck at the jaw, or frontal globes, or temples with long shafts, uttered cries resembling those of cranes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +409,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 19–20)</summary>
+
+The diadem-decked (Arjuna) began to cut off, with his straight arrows the heads of warriors standing on the necks of elephants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -416,6 +466,13 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those heads decked with ear-rings, constantly falling on the earth, resembled a multitude of lotuses that Partha was calling for an offer to his gods.
+
+And while the elephants wandered on the field, many warriors were seen to hang from their bodies, divested of armour, afflicted with wounds, covered with blood, and looking like painted pictures. In some instances, two or three warriors, pierced by one arrow winged with beautiful feathers and well-shot (from Gandiva), fell down on the earth. Many elephants deeply pierced with long shafts, fell down, vomiting blood from their mouths, with the riders on their backs, like hills overgrown with forests tumbling down through some convulsion of nature. Partha, by means of his straight shafts, cut into fragments the bow-strings, standards, bows, yokes, and shafts of the car-warriors opposed to him. None could notice when Arjuna took up his arrows, when he fixed them on the bow-string, when he drew the string, and when he let them off. All that could be seen was that Partha seemed to dance on his car with his bow incessantly drawn to a circle. Elephants, deeply pierced with long shafts and vomiting blood from their mouths, fell down, as soon as they were struck, on the earth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सकुण्डलानां पततां शिरसां धरणीतले।  
@@ -440,6 +497,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 22–28)</summary>
+
+And in the midst of that great carnage, O monarch, innumerable headless trunks were seen to stand up.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +654,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Arms, with bows in grasp, or whose fingers were cased in leathern gloves, holding swords, or decked with Angadas and other ornaments of gold, cut off from trunks, were seen lying about.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सचापाः साङ्‌गुलित्राणाः सखङ्‌गाः साङ्गदा रणे।  
@@ -621,6 +688,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the field of battle was strewn with innumerable Upashkaras and Adhishthanas, and shafts, and crowns, crushed car-wheels, and broken Akshas, and yokes, and warriors armed with shields and bows, and floral garlands, and ornaments and robes and fallen standards. And in consequence of those slain elephants and steeds, and the fallen bodies of Kshatriyas, the earth there assumed an awful aspect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -656,6 +728,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Duhsasana's forces, thus slaughtered, O king, by the diadem-decked (Arjuna), fled away.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दुःशासनबलं वध्यमानं किरीटिना।  
@@ -675,6 +752,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Their leader himself was in great pain, for Duhsasana, greatly afflicted by those shafts, overcome by fear entered with his division the Sakata array, seeking Drona as his deliverer.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

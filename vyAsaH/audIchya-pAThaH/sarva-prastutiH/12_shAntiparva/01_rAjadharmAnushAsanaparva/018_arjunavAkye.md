@@ -66,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "When Yudhishthira, after saying these words, became silent, Arjuna, afflicted by that speech of the king, and burning with sorrow and grief, once more addressed his eldest brother, saying, 'People recite this old history, O Bharata, about the discourse between the ruler of the Videhas and his queen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथयन्ति पुरावृत्तमितिहासमिमं जनाः ।  
@@ -91,6 +96,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That history has reference to the words which the grief-stricken spouse of the ruler of the Videhas had said to her lord when the latter, abandoning his kingdom, had resolved to lead a life of mendicancy. Casting off wealth and children and wives and precious possessions of various kinds and the established path for acquiring religious merit and fire itself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृज्य राज्यं भिक्षार्थं कृतबुद्धिं नरेश्वरम्।  
@@ -114,6 +124,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Janaka shaved his head (and assumed the garb of a mendicant).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +188,13 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+His dear spouse beheld him deprived of wealth, installed in the observance of the vow of mendicancy, resolved to abstain from inflicting any kind of injury on others, free from vanity of every kind, and prepared to subsist upon a handful of barley fallen off from the stalk and to be got by picking the grains from crevices in the field. Approaching her lord at a time when no one was with him, the queen, endued with great strength of mind, fearlessly and in wrath, told him these words fraught with reason: 'Why hast thou adopted a life of mendicancy, abandoning thy kingdom full of wealth and corn? A handful of fallen off barley cannot be proper for thee.
+
+Thy resolution tallies not with thy acts, since abandoning thy large kingdom thou covetest, O king, a handful of grain! With this handful of barley, O king, wilt thou succeed in gratifying thy guests, gods. Rishis and Pitris? This thy labour, therefore, is bootless.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिज्ञा तेऽन्यथा राजन् विचेष्टा चान्यथा तव।  
@@ -203,6 +225,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, abandoned by all these, viz., gods, guest and Pitris, thou leadest a life, of wandering mendicancy, O king, having cast off all action. Thou wert, before this, the supporter of thousands of Brahmanas versed in the three Vedas and of many more besides. How canst thou desire to beg of them thy own food today? Abandoning thy blazing prosperity, thou castest thy eyes around like a dog (for his food).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +306,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thy mother hath today been made sonless by thee, and thy spouse, the princess of Kosala, a widow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रियं हित्वा प्रदीप्तां त्वं श्ववत् सम्प्रति वीक्ष्यसे।  
@@ -298,6 +330,13 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These helpless Kshatriyas, expectant of fruit and religious merit, wait upon thee, placing all their hopes on thee. By killing those hopes of theirs, to what regions shalt thou go, O king, especially when salvation is doubtful and creatures are dependent on actions? Sinful as thou art, thou hast neither this world nor the other, since thou wishest to live, having cast off thy wedded wife? Why, indeed, dost thou lead a life of wandering mendicancy, abstaining from all actions, after having abandoned garlands and perfumes and ornaments and robes of diverse kinds?
+
+Having been, as it were, a large and sacred take unto all creatures, having been a mighty tree worthy of adoration and granting its shelter unto all, alas, how canst thou wait upon and worship others?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +362,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If even an elephant desists from all work, carnivorous creatures coming in packs and innumerable worms would eat it up.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +413,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What need be said of thyself that art so powerless? How couldst thy heart be set on that mode of life which recommends an earthen pot, and a triple-headed stick, and which forces one to abandon his very clothes and which permits the acceptance of only a handful of barley after abandonment of everything? If, again, thou sayest that kingdom and a handful of barley are the same to thee, then why dost thou abandon the former!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्रजो गन्धानलंकारान् वासांसि विविधानि च।  
@@ -394,6 +443,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If, again, a handful of barley becomes an object of attachment with thee, then, thy original resolution (of abandoning everything) falls to the ground, If, again, thou canst act up to thy resolution of abandoning everything! then who am I to thee, who art thou to me, and what can be thy grace to me?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +499,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou beest inclined to grace, rule then this Earth!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इमां कुण्डिकां भिन्द्यात् त्रिविष्टब्धं च यो हरेत्।  
@@ -494,6 +553,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They that are desirous of happiness but are very poor and indigent and abandoned by friends may adopt renunciation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +615,13 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But he who imitates those men by abandoning palatial mansions and beds and vehicles and robes and ornaments, acts improperly, indeed. One always accepts gifts made by others; another always makes gifts. Thou knowest the difference between the two.
+
+Who, indeed, of these two shouldst be regarded the superior?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रिया विहीनैरधनैस्त्यक्तमित्रैरकिंचनैः ।  
@@ -600,6 +671,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If a gift be made to one who always accepts gifts, or to one that is possessed of pride, that gift becomes bootless like the clarified butter that is poured upon a forest-conflagration.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +733,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As a fire, O king, never dies till it has consumed all that has been thrown into it, even so a beggar can never be silenced tilt he receives a donative.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सतां वै ददतोऽन्नं च लोकेऽस्मिन् प्रकृतिर्ध्रुवा।  
@@ -702,6 +783,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In this world, the food that is given by a charitable person is the sure support of the pious. If, therefore, the king does not give (food) where will the pious that are desirous of salvation go? They that have food (in their houses) are house-holders. Mendicants are supported by them. Life flows from food. Therefore, the giver of food is the giver of life. Coming out from among those that lead a domestic mode of life, mendicants depend upon those very persons from whom they come. Those self-restrained men, by doing this, acquire and enjoy fame and power. One is not to be called a mendicant for his having only renounced his possessions, or for his having only adopted a life of dependence on eleemosynary charity.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहस्थेभ्योऽपि निर्मुक्ता गृहस्थानेव संश्रिताः।  
@@ -721,6 +807,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He who renounces the possessions and pleasures of the world in a sincere frame of mind is to be regarded a true mendicant.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -747,6 +838,13 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unattached at heart, though attached in outward show, standing aloof from the world, having broken all his bonds, and regarding friend and foe equally, such a man, O king, is regarded to be emancipated!
+
+Having shaved their heads clean and adopted the brown robe, men may be seen to betake themselves to a life of wandering mendicancy, though bound by various ties and though ever on the lookout for bootless wealth. They who, casting off the three Vedas, their usual occupations, and children, adopt a life or mendicancy by taking up the triple-headed crutch and the brown robe, are really persons of little understanding. Without having cast off anger and other faults, the adoption of only the brown robe, know, O king, is due to the desire of earning the means of sustenance. Those persons of clean-shaven heads that have set up the banner of virtue, have this only (viz., the acquisition of sustenance) for their object in life. Therefore, O king, keeping thy passions under control, do thou win regions of bliss hereafter by supporting them that are truly pious amongst men of matted locks or clean-shaven heads, naked or clad in rags, or skins or brown robes.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -876,6 +974,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is there that is more virtuous than he who maintains his sacred fire, who performs sacrifices with presents of animals and Dakshina, and who practises charity day and night?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्न्याधेयानि गुर्वर्थं क्रतूनपि सुदक्षिणान्।  
@@ -900,6 +1003,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna continued, 'King Janaka is regarded to have been a truth-knowing person in this world. Even he, in this matter (viz., the ascertainment of duty) had become stupefied. Do not yield to stupefaction! Even thus the duties of Domesticity are observed by persons practising charity. By abstaining from injuries of all kinds, by casting off desire and wrath, by being engaged in protecting all creatures, by observing the excellent duty of charity, and lastly by cherishing superiors and persons of age, we shall succeed in attaining such regions of bliss as we like.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -952,6 +1060,11 @@ _अर्जुन कहते हैं—_ महाराज! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By duly gratifying gods, guests, and all creatures, by worshipping Brahmanas, and by truthfulness of speech, we shall certainly attain to desirable regions of bliss.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

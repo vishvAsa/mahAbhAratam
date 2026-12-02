@@ -41,6 +41,11 @@ title = "29 सीदन्ति मम"
 
 1.26 - 1.47 Arjuna said - Sanjaya said Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and supremely righteous, having brothers like himself, though repeatedly deceived by the treacherous attempts of your people like burning in the lac-house etc., and therefore fit to be killed by him with the help of the Supreme Person, nevertheless said, 'I will not fight.' He felt weak, overcome as he was by his love and extreme compassion for his relatives. He was also filled with fear, not knowing what was righteous and what unrighteous. His mind was tortured by grief, because of the thought of future separation from his relations. So he threw away his bow and arrow and sat on the chariot as if to fast to death.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+My limbs quake, my mouth dries up, my frame quivers and my hairs stand on endfootnote{Known as horripillation.}.,
+</details>
 </details>
 
 </div>
@@ -92,9 +97,25 @@ starts from 2.10.
 दौर्बल्यम्। त्वक्परिदाहेन चान्तःसन्तापो दर्शितः।
 </details>
 
+
 <details><summary>रामरायः - २९</summary>
 
 (पूर्वतने व्याख्यातम्।)
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Seeing these kinsmen, O Krishna, arrayed and desirous to fight, my limbs droop down, and my mouth is dried up. A tremor comes on my body and my hairs stand on end,
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सीदन्तीति । हन्तुं मम गात्राणि करचरणादयः सीदन्ति शिथिलायन्ते । मुखं च परिशुष्यति शुष्कीभवति । शरीरे वेपथुः कम्पो रोमहर्षो भयसंतापाभ्यां रोमोद्गमश्च जायते ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+वेपथुरिति । शरीरे मे वेपथुः अकस्मात् कम्पश्च, रोम्णां पुलकितत्वं रोमहर्षः रोमाञ्चश्च जायते । किं तेनेति तत्राह—गाण्डीवमिति । गाण्डीवनामकं धनुरपि स्वहस्तात्स्रंसते च्यवत इत्यर्थः । किं च त्वक् चैव त्वगिन्द्रियमपि स्वजनवधप्रयुक्तेन शोकवह्निना परितः समन्ताद् दह्यते संतप्यत इत्यर्थः ॥ -२९, २९- ॥
 </details>
 </details>
 
@@ -129,6 +150,12 @@ starts from 2.11.
 <details><summary>शङ्करनारायणः</summary>
 
 1.12 1.29 Sri Abhinavgupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+वेपथुश्च शरीरे मे रोमहर्षश्च जायते ।  
+गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्यते ॥ ३० ॥
 </details>
 </details>
 
@@ -197,6 +224,19 @@ starts from 2.11.
 1.29 सीदन्ति fail; मम my; गात्राणि limbs; मुखम् mouth; च and; परिशुष्यति
 is parching; वेपथुः shivering; च and; शरीरे in body; मे my; रोमहर्षः
 horripilation; च and; जायते arises.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Arjuna said: Seeing these kinsmen, O Krishna, arrayed with a view to fighting, my limbs fail, and my mouth is parched up.
+
+My body quivers, and there is horripilation; the Gāndīva (Arjuna’s bow) slips from my hands, and my skin burns.
+</details>
+
+<details><summary>Telang</summary>
+
+Arguna said:
+Seeing these kinsmen, O Krishna! standing (here) desirous to engage in battle, my limbs droop down; my mouth is quite dried up; a tremor comes on my body; and my hairs stand on end; the Gândîva (bow) slips from my hand; my skin burns intensely.
 </details>
 </details>
 

@@ -29,6 +29,11 @@ title_full = "150 श्रीकृष्णका कौरवोंके प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, 'Though thus addressed by Bhishma, and Drona, and Vidura, and Gandhari, and Dhritarashtra, that wicked wight could not yet be brought to his senses.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते तु भीष्मेण द्रोणेन विदुरेण च।  
@@ -54,6 +59,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the other hand, the wicked Duryodhana, disregarding them all, rose (and left the assembly) with eyes red in anger. And all the kings (invited by him), prepared to lay down their lives, followed him behind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवधूयोत्थितो मन्दः क्रोधसंरक्तलोचनः ।  
@@ -73,6 +83,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+King Duryodhana then repeatedly ordered those wicked-hearted rulers, saying, 'Today constellation Pushya is ascendant--march ye (this very day) to Kurukshetra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Impelled by Fate, those monarchs then, with their soldiers, gladly set out, making Bhishma their generalissimo.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पृथिवीपालाः प्रययुः सहसैनिकाः।  
@@ -118,6 +138,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Eleven Akshauhinis of troops have been, O King, assembled for the Kauravas. At the head of that host, shineth Bhishma, with the device of the palmyra on the banner of his car. In view, therefore, of What hath happened, do now, O monarch, that which seemeth to be proper.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +165,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I have told thee, O king, everything that, O Bharata, that was said by Bhishma, Drona, Vidura, Gandhari and Dhritarashtra, in my presence. The arts beginning with conciliation were all, O king, employed by me from desire of establishing brotherly feelings (between yourselves and your cousins), for the preservation of this race, and for the growth and prosperity of the (earth's) population. When conciliation failed, I employed the art of (producing) dissensions and mentioned, ye Pandavas, all your ordinary and extraordinary feats.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +249,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, when Suyodhana showed no respect for the conciliatory words, (I spoke), I caused all the kings to be assembled together and endeavoured to produce dissension (amongst them).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा नाद्रियते वाक्यं सामपूर्वं सुयोधनः।  
@@ -238,6 +273,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Extraordinary and awful and terrible and superhuman indications, O, Bharata, were then manifested by me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +302,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O lord, rebuking all the kings, making a straw of Suyodhana, terrifying Radha's son and repeatedly censuring Suvala's son for the gambling match of Dhritarashtra's sons, and once again endeavouring to disunite all the kings by means of both words and intrigues, I again had recourse to conciliation. For the unity of Kuru's race and in view of the special requirements of the business (at hand), I spoke also of gift.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +335,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Indeed, I said, 'Those heroes, the sons of Pandu, sacrificing their pride, will live in dependence on Dhritarashtra, Bhishma and Vidura. Let the kingdom be given to thee. Let them have no power. Let: it all be as the king (Dhritarashtra), as Ganga's son (Bhishma) and as Vidura say for thy good. Let the kingdom be thine. Relinquish but five villages (to the Pandavas). O best of kings, without doubt they deserve to be supported by thy father.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +370,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though addressed thus, that wicked soul do not still give you your share. I, therefore, see that chastisement, and nothing else, is now the means that should be employed against those sinful persons.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तोऽपि दुष्टात्मा नैव भागं व्यमुञ्चत।  
@@ -345,6 +400,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, all those kings have already marched to, Kurukshetra. I have now told thee everything that had happened in the assembly of the Kurus.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्याताश्च विनाशाय कुरुक्षेत्रं नराधिपाः।  
@@ -364,6 +424,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+They will not, O son of Pandu, give thee thy kingdom without battle. With death waiting before them, they have all become the cause of a universal destruction.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

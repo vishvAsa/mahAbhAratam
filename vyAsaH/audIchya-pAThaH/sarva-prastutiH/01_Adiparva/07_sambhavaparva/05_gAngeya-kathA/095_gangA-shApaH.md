@@ -35,6 +35,11 @@ title_full = "095 दक्ष प्रजापतिसे लेकर प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Sambhava Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतस्त्वत्तो मया ब्रह्मन् पूर्वेषां सम्भवो महान्।  
@@ -61,6 +66,13 @@ _जनमेजय बोले—_ ब्रह्मन्! मैंने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Janamejaya said, 'O adorable one, I desire to hear the histories of those kings who were descended from Puru. O tell me of each as he was possessed of prowess and achievements. I have, indeed, heard that in Puru's line there was not a single one who was wanting in good behaviour and prowess, or who was without sons. O thou of ascetic wealth, I desire to hear the histories in detail of those famous monarchs endued with learning and all accomplishments.'
+
+"Vaisampayana said, 'Asked by thee, I shall tell thee all about the heroic-kings in Puru's line, all equal unto Indra in prowess, possessing great affluence and commanding the respect of all for their accomplishments.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +116,13 @@ _जनमेजय बोले—_ ब्रह्मन्! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Puru had by his wife Paushti three sons, Pravira, Iswara, and Raudraswa, all of whom were mighty car-warriors. Amongst them, Pravira was the perpetuator of the dynasty. Pravira had by his wife Suraseni a son named Manasyu. And the latter of eyes like lotus-petals had his sway over the whole Earth bounded by the four seas. And Manasyu had for his wife Sauviri. And he begat upon her three sons called Sakta, Sahana, and Vagmi. And they were heroes in battle and mighty car-warriors. The intelligent and virtuous Kaudraswa begat upon the Apsara Misrakesi ten sons who were all great bowmen. And they all grew up into heroes, performing numerous sacrifices in honour of the gods. And they all had sons, were learned in all branches of knowledge and ever devoted to virtue. They are Richeyu, and Kaksreyu and Vrikeyu of great prowess; Sthandileyu, and Vaneyu, and Jaleyu of great fame; Tejeyu of great strength and intelligence; and Satyeyu of the prowess of Indra; Dharmeyu, and Sannateyu the tenth of the prowess of the celestials. Amongst them all, Richeyu became the sole monarch of the whole earth and was known by the name of Anadhrishti. And in prowess he was like unto Vasava amongst the celestials. And Anadhristi had a son of the name of Matinara who became a famous and virtuous king and performed the Rajasuya and the horse-sacrifice. And Matinara had four sons of immeasurable prowess, viz., Tansu, Mahan, Atiratha, and Druhyu of immeasurable glory.
+
+(Amongst them, Tansu of great prowess became the perpetrator of Puru's line). And he subjugated the whole earth and acquired great fame and splendour. And Tansu begat a son of great prowess named Ilina. And he became the foremost of all conquerors and brought the whole world under his subjection. And Ilina begat upon his wife Rathantara five sons with Dushmanta at their head, all equal in might unto the five elements. They were Dushmanta, Sura, Bhima, Pravasu, and Vasu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणप्रभाववीर्यौजःसत्त्वोत्साहवतामहम् ।  
@@ -134,6 +153,11 @@ _जनमेजय बोले—_ ब्रह्मन्! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O Janamejaya, the eldest of them, Dushmanta, became king. And Dushmanta had by his wife Sakuntala an intelligent son named Bharata who became king. And Bharata gave his name to the race of which he was the founder. And it is from him that the fame of that dynasty hath spread so wide. And Bharata begat upon his three wives nine sons in all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् पुरा सम्यङ्‌मया द्वैपायनाच्छ्रुतम्।  
@@ -153,6 +177,29 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But none of them were like their father and so Bharata was not at all pleased with them. Their mothers, therefore, became angry and slew them all. The procreation of children by Bharata, therefore, became vain. The monarch then performed a great sacrifice and through the grace of Bharadwaja obtained a son named Bhumanyu. And then Bharata, the great descendant of Puru, regarding himself as really possessing a son, installed, O foremost one of Bharata's race, that son as his heir-apparent. And Bhumanyu begat upon his wife, Pushkarini six sons named Suhotra, Suhotri, Suhavih, Sujeya, Diviratha and Kichika.
+
+The eldest of them all, Suhotra, obtained the throne and performed many Rajasuyas and horse-sacrifices. And Suhotra brought under his sway the whole earth surrounded by her belt of seas and full of elephants, kine and horses, and all her wealth of gems of gold. And the earth afflicted with the weight of numberless human beings and elephants, horses, and cats, was, as it were, about to sink. And during the virtuous reign of Suhotra the surface of the whole earth was dotted all over with hundreds and thousands, of sacrificial stakes. And the lord of the earth, Suhotra, begat, upon his wife Aikshaki three sons, viz., Ajamidha, Sumidha, and Purumidha. The eldest of them, Ajamidha, was the perpetuator of the royal line. And he begat six sons,--Riksha was born of the womb of Dhumini, Dushmanta and Parameshthin, of Nili, and Jahnu, Jala and Rupina were born in that of Kesini. All the tribes of the Panchalas are descended from Dushmanta and Parameshthin. And the Kushikas are the sons of Jahnu of immeasurable prowess. And Riksha who was older than both Jala and Rupina became king. And Riksha begat Samvarana, the perpetuator of the royal line. And, O king, it hath been heard by us that while Samvarana, the son of Riksha, was ruling the earth, there happened a great loss of people from famine, pestilence, drought, and disease. And the Bharata princes were beaten by the troops of enemies.
+
+And the Panchalas setting out to invade the whole earth with their four kinds of troops soon brought the whole earth under their sway. And with their ten Akshauhinis the king of the Panchalas defeated the Bharata prince. Samvarana then with his wife and ministers, sons and relatives, fled in fear, and took shelter in the forest on the banks of the Sindhu extending to the foot of the mountains. There the Bharatas lived for a full thousand years, within their fort. And after they had lived there a thousand years, one day the illustrious Rishi Vasishtha approached the exiled Bharatas, who, on going out, saluted the Rishi and worshipped him by the offer of Arghya. And entertaining him with reverence, they represented everything unto that illustrious Rishi. And after he was seated on his seat, the king himself approached the Rishi and addressed him, saying, 'Be thou our priest, O illustrious one! We will endeavour to regain our kingdom.' And Vasishtha answered the Bharatas by saying, 'Om' (the sign of consent). It hath been heard by us that Vasishtha then installed the Bharata prince in the sovereignty of all the Kshatriyas on earth, making by virtue of his Mantras this descendant of Puru the veritable horns of the wild bull or the tusks of the wild elephants. And the king retook the capital that had been taken away from him and once more made all monarchs pay tribute to him.
+
+The powerful Samvarana, thus installed once more in the actual sovereignty of the whole earth, performed many sacrifices at which the presents to the Brahmanas were great.
+
+"Samvarana begat upon his wife, Tapati, the daughter of Surya, a son named Kuru. This Kuru was exceedingly virtuous, and therefore, he was installed on the throne by his people. It is after his name that the field called Kuru-jangala has become so famous in the world. Devoted to asceticism, he made that field (Kurukshetra) sacred by practising asceticism there. And it has been heard by us that Kuru's highly intelligent wife, Vahini, brought forth five sons, viz., Avikshit, Bhavishyanta, Chaitraratha, Muni and the celebrated Janamejaya. And Avikshit begat Parikshit the powerful, Savalaswa, Adhiraja, Viraja, Salmali of great physical strength, Uchaihsravas, Bhangakara and Jitari the eighth. In the race of these were born, as the fruit of their pious acts seven mighty car-warriors with Janamejaya at their head. And unto Parikshit were born sons who were all acquainted with (the secrets of) religion and profit. And they were named Kakshasena and Ugrasena, and Chitrasena endued with great energy, and Indrasena and Sushena and Bhimasena. And the sons of Janamejaya were all endued with great strength and became celebrated all over the world. And they were Dhritarashtra who was the eldest, and Pandu and Valhika, and Nishadha endued with great energy, and then the mighty Jamvunada, and then Kundodara and Padati and then Vasati the eighth. And they were all proficient in morality and profit and were kind to all creatures. Among them Dhritarashtra became king. And Dhritarashtra had eight sons, viz., Kundika, Hasti, Vitarka, Kratha the fifth, Havihsravas, Indrabha, and Bhumanyu the invincible, and Dhritarashtra had many grandsons, of whom three only were famous. They were, O king, Pratipa, Dharmanetra, Sunetra. Among these three, Pratipa became unrivalled on earth. And, O bull in Bharata's race, Pratipa begat three sons, viz., Devapi, Santanu, and the mighty car-warrior Valhika. The eldest Devapi adopted the ascetic course of life, impelled thereto by the desire of benefiting his brothers. And the kingdom was obtained by Santanu and the mighty car-warrior Valhika.
+
+"O monarch, besides, there were born in the race of Bharata numberless other excellent monarchs endued with great energy and like unto the celestial Rishis themselves in virtue and ascetic power. And so also in the race of Manu were born many mighty car-warriors like unto the celestials themselves, who by their number swelled the Aila dynasty into gigantic proportions.'"
+
+(Sambhava Parva continued)
+
+"Janamejaya said, 'O Brahmana, I have now heard from thee this great history of my ancestors. I had also heard from thee about the great monarchs that were born in this line. But I have not been gratified, this charming account being so short. Therefore, be pleased, O Brahmana, to recite the delightful narrative just in detail commencing from Manu, the lord of creation. Who is there that will not be charmed with such an account, as it is sacred? The fame of these monarchs increased by their wisdom, virtue, accomplishments, and high character, hath so swelled as to cover the three worlds. Having listened to the history, sweet as nectar, of their liberality, prowess, physical strength, mental vigour, energy, and perseverance, I have not been satiated!'
+
+"Vaisampayana said, 'Hear then, O monarch, as I recite in full the auspicious account of thy own race just as I had heard it from Dwaipayana before.
+
+"Daksha begat Aditi, and Aditi begat Vivaswat, and Vivaswat begat Manu, and Manu begat Ha and Ha begat Pururavas. And Pururavas begat Ayus, and Ayus begat Nahusha, and Nahusha begat Yayati. And Yayati had two wives, viz., Devayani, the daughter of Usanas, and Sarmishtha the daughter of Vrishaparvan.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -187,6 +234,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Here occurs a sloka regarding (Yayati's) descendants, 'Devayani gave birth to Yadu and Turvasu; and Vrishaparvan's daughter, Sarmishtha gave birth to Druhyu, Anu, and Puru., And the descendants of Yadu are the Yadavas and of Puru are the Pauravas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +286,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Puru had a wife of the name of Kausalya, on whom he begat a son named Janamejaya who performed three horse-sacrifices and a sacrifice called Viswajit. And then he entered into the woods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूरोस्तु भार्या कौसल्या नाम। तस्यामस्य जज्ञे जनमेजयो नाम; यस्त्रीनश्वमेधानाजहार, विश्वजिता चेष्ट्वा वनं विवेश॥११॥
@@ -257,6 +314,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Janamejaya had married Ananta, the daughter of Madhava, and begat upon her a son called Prachinwat. And the prince was so called because he had conquered all the eastern countries up to the very confines of the region where the Sun rises.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +350,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Prachinwat married Asmaki, a daughter of the Yadavas and begat upon her a son named Sanyati.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राचिन्वान् खल्वश्मकीमुपयेमे यादवीम् । तस्यामस्य जज्ञे संयातिः ॥ १३ ॥
@@ -305,6 +372,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Sanyati married Varangi, the daughter of Drishadwata and begat upon her a son named Ahayanti.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +396,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Ahayanti married Bhanumati, the daughter of Kritavirya and begat upon her a son named Sarvabhauma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहंयातिः खलु कृतवीर्यदुहितरमुपयेमे भानुमतीं नाम । तस्यामस्य जज्ञे सार्वभौमः ॥ १५ ॥
@@ -342,6 +419,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sarvabhauma married Sunanda, the daughter of the Kekaya prince, having obtained her by force.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सार्वभौमः खलु जित्वा जहार कैकेयीं सुनन्दां नाम । तामुपयेमे । तस्यामस्य जज्ञे जयत्सेनो नाम ॥ १६ ॥
@@ -359,6 +441,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he begat upon her a son named Jayatsena, who married Susrava, the daughter of the Vidarbha king and begat upon her Avachina, And Avachina also married another princess of Vidarbha, Maryada by name.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +471,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he begat on her a son named Arihan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवाचीनोऽपि वैदर्भीमपरामेवोपयेमे मर्यादां नाम । तस्यामस्य जज्ञे अरिहः ॥ १८ ॥
@@ -402,6 +494,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Arihan married Angi and begat on her Mahabhauma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरिहः खल्वाङ्गीमुपयेमे । तस्यामस्य जज्ञे महाभौमः ॥ १९ ॥
@@ -419,6 +516,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Mahabhauma married Suyajna, the daughter of Prasenajit. And of her was born Ayutanayi. And he was so called because he had performed a sacrifice at which the fat of an Ayuta (ten thousands) of male beings was required.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +546,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Ayutanayi took for a wife Kama, the daughter of Prithusravas. And by her was born a son named Akrodhana, who took to wife Karambha, the daughter of the king of Kalinga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +588,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And of her was born Devatithi, and Devatithi took for his wife Maryada, the princess of Videha. And of her was born a son named Arihan.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवातिथिः खलु वैदेहीमुपयेमे मर्यादां नाम । तस्यामस्य जज्ञे अरिहो नाम ॥ २३ ॥
@@ -504,6 +616,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Arihan took to wife Sudeva, the princess of Anga, and upon her he begat a son named Riksha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -574,6 +691,13 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Riksha married Jwala, the daughter of Takshaka, and he begat upon her a son of the name of Matinara, who performed on the bank of Saraswati the twelve years' sacrifice said to be so efficacious. On conclusion of the sacrifice, Saraswati appeared in person before the king and chose him for husband. And he begat upon her a son named Tansu. Here occurs a sloka descriptive of Tansu's descendants.
+
+"Tansu was born of Saraswati by Matinara. And Tansu himself begat a son named Ilina on his wife, the princess Kalingi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रानुवंशश्लोको भवति—  
@@ -602,6 +726,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Ilina begat on his wife Rathantari five sons, of whom Dushmanta was the eldest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईलिनस्तु रथन्तर्यां दुष्यन्ताद्यान् पञ्च पुत्रानजीजनत् ॥ २८ ॥
@@ -619,6 +748,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Dushmanta took to wife Sakuntala, the daughter of Viswamitra. And he begat on her a son named Bharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +780,13 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Here occurs two slokas about (Dushmanta's) descendants.
+
+"The mother is but the sheath of flesh in which the father begets the son. Indeed the father himself is the son. Therefore, O Dushmanta, support thy son and insult not Sakuntala. O god among men, the father himself becoming the son rescueth himself from hell. Sakuntala hath truly said that thou art the author of this child's being.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रानुवंशश्लोकौ भवतः—  
@@ -668,6 +809,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"It is for this (i.e., because the king supported his child after hearing the above speech of the celestial messenger) that Sakuntala's son came to be called Bharata (the supported).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रेतोधाः पुत्र उन्नयति नरदेव यमक्षयात्।  
@@ -687,6 +833,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bharata married Sunanda, the daughter of Sarvasena, the king of Kasi, and begat upon her the son named Bhumanyu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य भरतत्वम् । भरतः खलु काशेयीमुपयेमे सार्वसेनीं सुनन्दां नाम । तस्यामस्य जज्ञे भुमन्युः ॥ ३२ ॥
@@ -704,6 +855,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhumanyu married Vijaya, the daughter of Dasarha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +879,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And he begat upon her a son Suhotra who married Suvarna, the daughter of Ikshvaku. To her was born a son named Hasti who founded this city, which has, therefore, been called Hastinapura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहोत्रः खल्विक्ष्वाकुकन्यामुपयेमे सुवर्णां नाम। तस्यामस्य जज्ञे हस्ती; य इदं हास्तिनपुरं स्थापयामास। एतदस्य हास्तिनपुरत्वम्॥३४॥
@@ -741,6 +902,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Hasti married Yasodhara, the princess of Trigarta.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हस्ती खलु त्रैगर्तीमुपयेमे यशोधरां नाम । तस्यामस्य जज्ञे विकुण्ठनो नाम ॥ ३५ ॥
@@ -758,6 +924,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And of her was born a son named Vikunthana who took for a wife Sudeva, the princess of Dasarha. And by her was born a son named Ajamidha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -782,6 +953,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Ajamidha had four wives named Raikeyi, Gandhari, Visala and Riksha. And he begat on them two thousand and four hundred sons. But amongst them all, Samvarana became the perpetuator of the dynasty.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -808,6 +984,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Samvarana took for his wife Tapati, the daughter of Vivaswat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवरणः खलु वैवस्वतीं तपतीं नामोपयेमे । तस्यामस्य जज्ञे कुरुः ॥ ३८ ॥
@@ -825,6 +1006,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And of her was born Kuru, who married Subhangi, the princess of Dasarha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -849,6 +1035,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he begat on her a son named Viduratha, who took to wife Supriya, the daughter of the Madhavas. And he begat upon her a son named Anaswan. And Anaswan married Amrita, the daughter of the Madhavas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -898,6 +1089,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And of her was born a son named Parikshit, who took for his wife Suvasa, the daughter of the Vahudas, and begat upon her a son named Bhimasena.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिक्षित् खलु बाहुदामुपयेमे सुयशां नाम । तस्यामस्य जज्ञे भीमसेनः ॥ ४२ ॥
@@ -921,6 +1117,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Bhimasena married Kumari, the princess of Kekaya and begat upon her Pratisravas whose son was Pratipa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -946,6 +1147,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Pratipa married Sunanda, the daughter of Sivi, and begat upon her three sons, viz., Devapi, Santanu and Valhika.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिश्रवसः प्रतीपः खलु । शैब्यामुपयेमे सुनन्दां नाम । तस्यां पुत्रानुत्पादयामास देवापिं शान्तनुं बाह्लीकं चेति ॥ ४४ ॥
@@ -963,6 +1169,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Devapi, while still a boy, entered the woods as a hermit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -983,6 +1194,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Santanu became king. Here occurs a sloka in respect of Santanu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रानुवंशश्लोको भवति—  
@@ -1002,6 +1218,13 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Those old men that were touched by this monarch not only felt an indescribable sensation of pleasure but also became restored to youth. Therefore, this monarch was called Santanu.
+
+"And Santanu married Ganga, who bore him a son Devavrata who was afterwards called Bhishma.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1027,6 +1250,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhishma, moved by the desire of doing good to his father, got him married to Satyavati who was also called Gandhakali.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मः खलु पितुः प्रियचिकीर्षया सत्यवतीं मातरमुदवाहयत्; यामाहुर्गन्धकालीति ॥ ४८ ॥
@@ -1050,6 +1278,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in her maidenhood she had a son by Parasara, named Dwaipayana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1075,6 +1308,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And upon her Santanu begat two other sons named Chitrangada and Vichitravirya. And before they attained to majority, Chitrangada had been slain by the Gandharvas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचित्रवीर्यश्चित्राङ्गदश्च । तयोरप्राप्तयौवन एव चित्राङ्गदो गन्धर्वेण हतः; विचित्रवीर्यस्तु राजाऽऽसीत् ॥ ५० ॥
@@ -1092,6 +1330,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But Vichitravirya became king, and married the two daughters of the king of Kasi, named Amvika and Amvalika.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1117,6 +1360,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But Vichitravirya died childless. Then Satyavati began to think as to how the dynasty of Dushmanta might be perpetuated.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचित्रवीर्यस्त्वनपत्य एव विदेहत्वं प्राप्तः । ततः सत्यवत्यचिन्तयन्मा दौष्यन्तो वंश उच्छेदं व्रजेदिति ॥ ५२ ॥
@@ -1141,6 +1389,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then she recollected the Rishi Dwaipayana. The latter coming before her, asked, 'What are thy commands?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा द्वैपायनमृषिं मनसा चिन्तयामास । स तस्याः पुरतः स्थितः, किं करवाणीति ॥ ५३ ॥
@@ -1158,6 +1411,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'She said, 'Thy brother Vichitravirya hath gone to heaven childless. Beget virtuous children for him.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1177,6 +1435,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dwaipayana, consenting to this, begat three children, viz., Dhritarashtra, Pandu, and Vidura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथेत्युक्त्वा त्रीन् पुत्रानुत्पादयामास; धृतराष्ट्रं पाण्डुं विदुरं चेति॥५५॥
@@ -1195,6 +1458,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+King Dhritarashtra had a hundred sons by his wife, Gandhari in consequence of the boon granted by Dwaipayana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र धृतराष्ट्रस्य राज्ञः पुत्रशतं बभूव गान्धार्यां वरदानाद् द्वैपायनस्य॥५६॥
@@ -1212,6 +1480,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And amongst those hundred sons of Dhritarashtra, four became celebrated. They are Duryodhana, Duhsasana, Vikarna, and Chitrasena.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1235,6 +1508,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Pandu had two jewels of wives, viz., Kunti, also called Pritha, and Madri.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1277,6 +1555,13 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One day Pandu, while out a-hunting, saw a deer covering its mate. That was really a Rishi in the form of a deer.
+
+Seeing the deer in that attitude, he killed it with his arrows, before its desire was gratified. Pierced with the king's arrow, the deer quickly changed its form and became a Rishi, and said unto Pandu, 'O Pandu, thou art virtuous and acquainted also with the pleasure derived from the gratification of one's desire. My desire unsatisfied, thou hast slain me! Therefore, thou also, when so engaged and before thou art gratified, shalt die!' Pandu, hearing this curse, became pale, and from that time would not go in unto his wives. And he told them these words, 'Through my own fault, I have been cursed! But I have heard that for the childless there are no regions hereafter.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बाणविद्ध उवाच पाण्डुम्—चरता धर्ममिमं येन त्वयाभिज्ञेन कामरसस्याहमनवाप्तकामरसो निहतस्तस्मात् त्वमप्येतामवस्थामासाद्यानवाप्तकामरसः पञ्चत्वमाप्स्यसि क्षिप्रमेवेति। स विवर्णरूपस्तथा पाण्डुः शापं परिहरमाणो नोपासर्पत भार्ये। वाक्यं चोवाच—॥६०॥
@@ -1294,6 +1579,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, he solicited Kunti to have offspring raised for him. And Kunti said, 'Let it be', So she raised up offspring. By Dharma she had Yudhishthira; by Maruta, Bhima: and by Sakra, Arjuna. And Pandu, well-pleased with her, said, 'This thy co-wife is also childless. Therefore, cause her also to bear children.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1321,6 +1611,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kunti saying, 'So be it,' imparted unto Madri the mantra of invocation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां संहृष्टः पाण्डुरुवाच—  
@@ -1347,6 +1642,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And on Madri were raised by the twin Aswins, the twins Nakula and Sahadeva.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माद्र्यामश्विभ्यां नकुलसहदेवावुत्पादितौ ॥ ६३ ॥
@@ -1365,6 +1665,13 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And (one day) Pandu, beholding Madri decked with ornaments, had his desire kindled. And, as soon as he touched her, he died. Madri ascended the funeral pyre with her lord.
+
+And she said unto Kunti, 'Let these twins of mine be brought up by thee with affection.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1392,6 +1699,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After some time those five Pandavas were taken by the ascetics of the woods to Hastinapura and there introduced to Bhishma and Vidura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पाण्डवाः कुन्त्या सहिता हास्तिनपुर-मानीय तापसैर्भीष्मस्य च विदुरस्य च निवेदिताः। सर्ववर्णानां च निवेद्यान्तर्हितास्तापसा बभूवुः प्रेक्ष्य-माणानां तेषाम्॥६६॥
@@ -1410,6 +1722,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And after introducing them, the ascetics disappeared in the very sight of all. And after the conclusion of the speech of those ascetics, flowers were showered down upon the spot, and the celestial drums also were beaten in the skies. The Pandavas were then taken (by Bhishma). They then represented the death of their father and performed his last honours duly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्च वाक्यमुपश्रुत्य भगवतामन्तरिक्षात्‌ पुष्पवृष्टिः पपात; देवदुन्दुभयश्च प्रणेदुः ॥ ६७ ॥
@@ -1427,6 +1744,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And as they were brought up there, Duryodhana became exceedingly jealous of them. And the sinful Duryodhana acting like Rakshasa tried various means to drive them away. But what must be can never be frustrated. So all Duryodhana's efforts proved futile.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1476,6 +1798,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Dhritarashtra sent them, by an act of deception to Varanavata, and they went there willingly.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्च धृतराष्ट्रेण व्याजेन वारणावतमनुप्रेषिता गमनमरोचयन् ॥ ७० ॥
@@ -1493,6 +1820,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There an endeavour was made to burn them to death; but it proved abortive owing to the warning counsels of Vidura.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1517,6 +1849,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After that the Pandavas slew Hidimva, and then they went to a town called Ekachakra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माच्च हिडिम्बमन्तरा हत्वा एकचक्रां गताः ॥ ७२ ॥
@@ -1534,6 +1871,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There also they slew a Rakshasa of the name of Vaka and then went to Panchala.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1558,6 +1900,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And there obtaining Draupadi for a wife they returned to Hastinapura. And there they dwelt for some time in peace and begat children.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र द्रौपदीं भार्यामविन्दन्, स्वविषयं चाभिजग्मुः ॥ ७४ ॥
@@ -1575,6 +1922,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Yudhishthira begat Prativindhya; Bhima, Sutasoma; Arjuna, Srutakriti; Nakula, Satanika; and Sahadeva, Srutakarman.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1594,6 +1946,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Besides these, Yudhishthira, having obtained for his wife Devika, the daughter of Govasana of the Saivya tribe, in a self-choice ceremony, begat upon her a son named Yaudheya. And Bhima also obtaining for a wife Valandhara, the daughter of the king of Kasi, offered his own prowess as dower and begat upon her a son named Sarvaga.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1622,6 +1979,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Arjuna also, repairing to Dwaravati, brought away by force Subhadra. the sweet-speeched sister of Vasudeva, and returned in happiness to Hastinapura. And he begat upon her a son named Abhimanyu endued with all accomplishments and dear to Vasudeva himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनः खलु द्वारवतीं गत्वा भगिनीं वासुदेवस्य सुभद्रां भद्रभाषिणीं भार्यामुदावहत्। स्वविषयं चाभ्याजगाम कुशली। तस्यां पुत्रमभिमन्युमतीव गुणसम्पन्नं दयितं वासुदेवस्याजनयत्॥७८॥
@@ -1645,6 +2007,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Nakula obtaining for his wife Karenumati, the princess of Chedi, begat upon her a son named Niramitra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1670,6 +2037,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Sahadeva also married Vijaya, the daughter of Dyutimat, the king of Madra, obtaining her in a self-choice ceremony and begat upon her a son named Suhotra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवोऽपि माद्रीमेव स्वयंवरे विजयां नामोपयेमे मद्रराजस्य द्युतिमतो दुहितरम्। तस्यां पुत्रमजनयत् सुहोत्रं नाम॥८०॥
@@ -1694,6 +2066,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Bhimasena had some time before begat upon Hidimva a son named Ghatotkacha. These are the eleven sons of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तु पूर्वमेव हिडिम्बायां राक्षसं घटोत्कचं पुत्रमुत्पादयामास ॥ ८१ ॥
@@ -1716,6 +2093,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Amongst them all, Abhimanyu was the perpetuator of the family.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1740,6 +2122,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He married Uttara, the daughter of Virata, who brought forth a dead child whom Kunti took up on her lap at the command of Vasudeva who said, 'I will revive this child of six months.' And though born before time, having been burnt by the fire of (Aswatthaman's weapon) and, therefore, deprived of strength and energy he was revived by Vasudeva and endued with strength, energy and prowess.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विराटस्य दुहितरमुपयेमे उत्तरां नाम। तस्यामस्य परासुर्गर्भोऽभवत्। तमुत्सङ्गेन प्रतिजग्राह पृथा नियोगात् पुरुषोत्तमस्य वासुदेवस्य, षाण्मासिकं गर्भमहमेनं जीवयिष्यामीति॥८३॥
@@ -1758,6 +2145,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And after reviving him, Vasudeva said, 'Because this child hath been born in an extinct race, therefore, he shall be called Parikshit'. And Parikshit married Madravati, thy mother, O king, and thou art born to her, O Janamejaya!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1785,6 +2177,13 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast also begotten two sons on thy wife Vapushtama, named Satanika and Sankukarna. And Satanika also hath begotten one son named Aswamedhadatta upon the princess of Videha.
+
+"Thus have I, O king, recited the history of the descendants of Puru and of the Pandavas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवतो वपुष्टमायां द्वौ पुत्रौ जज्ञाते; शतानीकः शङ्कुकर्णश्च। शतानीकस्य वैदेह्यां पुत्र उत्पन्नोऽश्व-मेधदत्त इति॥८६॥
@@ -1810,6 +2209,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This excellent, virtue-increasing, and sacred history should ever be listened to by vow-observing Brahmanas, by Kshatriyas devoted to the practices of their order and ready to protect their subjects; by Vaisyas with attention, and by Sudras with reverence, whose chief occupation is to wait upon the three other orders.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष पूरोर्वंशः पाण्डवानां च कीर्तितः; धन्यः पुण्यः परमपवित्रः सततं श्रोतव्यो ब्राह्मणैर्नियम-वद्भिरनन्तरं क्षत्रियैः स्वधर्मनिरतैः प्रजापालन-तत्परैर्वैश्यैरपि च श्रोतव्योऽधिगम्यश्च तथा शूद्रैरपि त्रिवर्णशुश्रूषुभिः श्रद्दधानैरिति॥८७॥
@@ -1834,6 +2238,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Brahmanas conversant in the Vedas and other persons, who with attention and reverence recite this sacred history or listen to it when recited, conquer the heavens and attain to the abode of the blessed. They are also always respected and adored by the gods, Brahamanas, and other men.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतिहासमिमं पुण्यमशेषतः श्रावयिष्यन्ति ये नराः श्रोष्यन्ति वा नियतात्मानो विमत्सरा मैत्रा वेद-परास्तेऽपि स्वर्गजितः पुण्यलोका भवन्ति सततं देवब्राह्मणमनुष्याणां मान्याः सम्पूज्याश्च॥८८॥
@@ -1857,6 +2266,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+This holy history of Bharata hath been composed by the sacred and illustrious Vyasa. Veda-knowing Brahmanas and other persons who with reverence and without malice hear it recited, earn great religious merits and conquer the heavens. Though sinning, they are not disregarded by any one. Here occurs a sloka, 'This (Bharata) is equal unto the Vedas: it is holy and excellent. It bestoweth wealth, fame, and life. Therefore, it should be listened to by men with rapt attention.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

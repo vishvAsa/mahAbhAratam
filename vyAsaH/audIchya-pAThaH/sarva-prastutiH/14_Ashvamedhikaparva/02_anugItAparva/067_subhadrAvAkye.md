@@ -29,6 +29,11 @@ title_full = "067 परीक्षित्\u200cको जिलानेक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'After Kunti had sat up, Subhadra, beholding her brother, began to weep aloud, and afflicted with excessive grief, said,--'O thou of eyes like lotus petals, behold the grandson of Arjuna of great intelligence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थितायां पृथायां तु सुभद्रा भ्रातरं तदा।  
@@ -54,6 +59,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Alas, the Kuru race having been thinned, a child has been born that is feeble and dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्डरीकाक्ष पश्य त्वं पौत्रं पार्थस्य धीमतः।  
@@ -74,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The blade of grass (inspired into a weapon of great efficacy), uplifted by Drona's son for compassing the destruction of Bhimasena, fell upon Uttara and Vijaya and myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इषीका द्रोणपुत्रेण भीमसेनार्थमुद्यता ।  
@@ -93,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Alas, that blade, O Kesava, is still existing unextracted in me, after having pierced my heart, since I do not, O irresistible hero, behold this child with (his sire who was) my son.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +136,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What will the righteous-souled king Yudhishthira the just say? What will Bhimasena and Arjuna and the two sons of Madravati also say?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु वक्ष्यति धर्मात्मा धर्मराजो युधिष्ठिरः।  
@@ -138,6 +163,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing that Abhimanyu's son was born and dead, the Pandavas, O thou of Vrishni's race, will regard themselves as cheated by Aswatthaman. Abhimanyu, O Krishna, was the favourite of all the Pandava brothers, without doubt. Hearing this intelligence, what will those heroes, vanquished by the weapon of Drona's son say?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युः प्रियः कृष्ण भ्रातॄणां नात्र संशयः।  
@@ -157,6 +187,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+What grief, O Janarddana, can be greater than this viz., that Abhimanyu's son should be born dead! Bowing unto thee with my head, O Krishna, I seek to gratify thee today.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +213,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Behold, O foremost of men, these two standing here, viz., Pritha and Draupadi.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साहं प्रसादये कृष्ण त्वामद्य शिरसा नता।  
@@ -197,6 +237,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When, O Madhava, the son of Drona sought to destroy the embryos even in the wombs of the ladies of the Pandavas, at that time, O grinder of foes, thou saidst in wrath unto Drona's son (ever these words), 'O wretch of a Brahmana, O vilest of men, I shall disappoint thy wish.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +268,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I shall revive the son of Kiritin's son.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +314,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Hearing these words of thine and well knowing thy puissance, I seek to gratify thee, O irresistible hero.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येतत् त्वं प्रतिश्रुत्य न करोषि वचः शुभम्।  
@@ -304,6 +359,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the son of Abhimanyu be revived. It having pledged thyself previously thou dost not accomplish thy auspicious vow, do thou then know for certain, O chief of the Vrishni race, that I shall cast off my life. If, O hero, this son of Abhimanyu doth not revive when thou, O irresistible one, art alive and near, of what other use wilt thou be to me? Do thou, therefore, O irresistible one, revive this son of Abhimanyu,--this child possessed of eyes similar to his,--'even as a rain-charged cloud revives the lifeless crops (on a field).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संजीवयैनं दुर्धर्ष मृतं त्वमभिमन्युजम्।  
@@ -323,6 +383,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou, O Kesava, art righteous-souled, truthful, and of prowess incapable of being baffled. It behoveth thee, O chastiser of foes, to make thy words truthful.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +409,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If only thou wishest it, thou canst revive the three worlds (of being) if dead.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इच्छन्नपि हि लोकांस्त्रीन् जीवयेथा मृतानिमान्।  
@@ -364,6 +434,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What need I say, therefore, of this darling child, born but dead, of thy sister's son?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभावज्ञास्मि ते कृष्ण तस्मात् त्वां याचयाम्यहम्।  
@@ -383,6 +458,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I know thy puissance, O Krishna. Therefore, do I solicit thee. Do thou show this great favour to the sons of Pandu. It behoveth thee, O mighty-armed one, to show compassion to this Uttara or to me, thinking that I am thy sister or even a mother that hath lost her son, and one that hath thrown herself upon thy protection.'" [^g14_14_67_1_n1]
+
+[^g14_14_67_1_n1]: Vilava is Arjuna.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -33,6 +33,13 @@ title_full = "031 इन्द्रके द्वारा वालखिल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Astika Parva continued)
+
+"Saunaka said, 'O son of Suta, what was Indra's fault, what his act of carelessness? How was Garuda born in consequence of the ascetic penances of the Valakhilyas?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोऽपराधो महेन्द्रस्य कः प्रमादश्च सूतज।  
@@ -58,6 +65,11 @@ _शौनकजीने पूछा—_ सूतनन्दन! इन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why also Kasyapa--a Brahman--had the king of birds for a son? Why, too, was he invincible of all creatures and unslayable of all? Why also was that ranger of the skies capable of going into every place at will and of mustering at will any measure of energy?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्यपस्य द्विजातेश्च कथं वै पक्षिराट् सुतः।  
@@ -77,6 +89,11 @@ _शौनकजीने पूछा—_ सूतनन्दन! इन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If these are described in the Purana, I should like to hear them.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +119,11 @@ _शौनकजीने पूछा—_ सूतनन्दन! इन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Sauti said, 'What thou askest me is, indeed, the subject of the Purana. O twice-born one, listen as I briefly recite it all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +152,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Once upon a time, when the lord of creation, Kasyapa, was engaged in a sacrifice from desire of offspring, the Rishis, the gods, and the Gandharvas, all gave him help.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजतः पुत्रकामस्य कश्यपस्य प्रजापतेः।  
@@ -154,6 +181,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Indra was appointed by Kasyapa to bring the sacrificial fuel; and with him those ascetics the Valakhilyas, and all the other deities.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +212,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the lord Indra, taking up according to his own strength, a weight that was mountain-like, brought it without any fatigue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रस्तु वीर्यसदृशमिध्यभारं गिरिप्रभम् ।  
@@ -199,6 +236,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And he saw on the way some Rishis, of bodies of the measure of the thumb, all together carrying one single stalk of a Palasa (Butea frondosa) leaf. And those Rishis were, from want of food, very lean and almost merged in their own bodies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +267,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they were so weak that they were much afflicted when sunk in the water that collected in an indentation on the road produced by the hoof of a cow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रलीनान् स्वेष्विवाङ्गेषु निराहारांस्तपोधनान् ।  
@@ -249,6 +296,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Purandara, proud of his strength, beheld them with surprise, and laughing at them in derision soon left them behind insulting them, besides, by passing over their heads.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +359,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And those Rishis being thus insulted were filled with rage and sorrow.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जुहुवुस्ते सुतपसो विधिवज्जातवेदसम् ।  
@@ -352,6 +409,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And they made preparations for a great sacrifice at which Indra was terrified. Hear, O Saunaka, of the wish for accomplishment of which those vow-observing wise, and excellent ascetics poured clarified butter of the sacrificial fire with loudly uttered mantras, 'There shall be another Indra of all gods, capable of going everywhere at will, and of mustering at will any measure of energy, and striking tear into the (present) king of the gods. By the fruit of our ascetic penance, let one arise, fleet as the mind, and fierce withal.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्राच्छतगुणः शौर्ये वीर्ये चैव मनोजवः।  
@@ -383,6 +445,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the lord of the celestials of a hundred sacrifices, having come to know of this, became very much alarmed and sought the protection of the vow-observing Kasyapa.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् बुद्ध्वा भृशसंतप्तो देवराजः शतक्रतुः।  
@@ -402,6 +469,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the Prajapati Kasyapa, hearing everything from Indra, went to the Valakhilyas and asked them if their sacrifice had been successful. And those truth-speaking Rishis replied to him, saying, 'Let it be as thou sayest!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +500,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Prajapati Kasyapa pacifying them, spake unto them as follows, 'By the word of Brahman, this one (Indra) hath been made the Lord of the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति तं चापि प्रत्यूचुः सत्यवादिनः।  
@@ -452,6 +529,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye ascetics, ye also are striving to create another Indra! Ye excellent ones, it behoveth you not to falsify the word of Brahman. Let not also this purpose, for (accomplishing) which ye are striving, be rendered futile. Let there spring an Indra (Lord) of winged creatures, endued with excess of strength! Be gracious unto Indra who is a suppliant before you.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +600,13 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the Valakhilyas, thus addressed by Kasyapa, after offering reverence to that first of the Munis, viz., the Prajapati Kasyapa, spake unto him:
+
+"The Valakhilyas said, 'O Prajapati, this sacrifice of us all is for an Indra! Indeed this hath also been meant for a son being born unto thee! Let this task be now left to thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ताः कश्यपेन वालखिल्यास्तपोधनाः ।  
@@ -544,6 +633,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in this matter do whatsoever thou seest to be good and proper.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -574,6 +668,11 @@ _वालखिल्योंने कहा—_ प्रजापते! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Sauti continued, 'Meanwhile, moved by the desire of offspring, the good daughter of Daksha, the vow-observing, amiable, and fortunate Vinata, her ascetic penances over, having purified herself with a bath in that season when connubial companionship might prove fruitful, approached her lord. And Kasyapa spake unto her, 'Respected one, the sacrifice commenced by me hath borne fruit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु देवी दाक्षायणी शुभा।  
@@ -601,6 +700,11 @@ _उग्रश्रवाजी कहते हैं—_ इसी सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What hath been desired by thee shall come to pass. Two heroic sons, shall be born unto thee, who shall be the lords of the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरम्भः सफलो देवि भविता यस्त्वयेप्सितः।  
@@ -620,6 +724,11 @@ _उग्रश्रवाजी कहते हैं—_ इसी सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+By the penances of the Valakhilyas and by virtue of the desire with which I commenced my sacrifice, those sons shall be of exceedingly good fortune and worshipped in the three worlds!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +750,11 @@ _उग्रश्रवाजी कहते हैं—_ इसी सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And the illustrious Kasyapa spake unto her again, 'Bear thou these auspicious seeds with great care. These two will be the lords of all winged creatures. These heroic rangers of the skies will be respected in all the worlds, and capable of assuming any form at will.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच चैनां भगवान् कश्यपः पुनरेव ह।  
@@ -660,6 +774,11 @@ _उग्रश्रवाजी कहते हैं—_ इसी सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"And the Prajapati, gratified with all that took place, then addressed Indra of a hundred sacrifices, saying, 'Thou shalt have two brothers of great energy and prowess, who shall be to thee even as the helpmates. From them no injury shall result unto thee. Let thy sorrow cease; thou shalt continue as the lord of all. Let not, however, the utterers of the name of Brahma be ever again slighted by thee. Nor let the very wrathful ones, whose words are even the thunderbolt, be ever again insulted by thee. Indra, thus addressed, went to heaven, his fears dispelled.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -741,6 +860,11 @@ _उग्रश्रवाजी कहते हैं—_ इसी सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And Vinata also, her purpose fulfilled, was exceedingly glad.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो जगामेन्द्रो निर्विशङ्कस्त्रिविष्टपम् ।  
@@ -760,6 +884,11 @@ _उग्रश्रवाजी कहते हैं—_ इसी सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And she gave birth to two sons, Aruna and Garuda. And Aruna, of undeveloped body, became the fore-runner of the Sun. And Garuda was vested with the lordship over the birds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -786,6 +915,13 @@ _उग्रश्रवाजी कहते हैं—_ इसी सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of Bhrigu's race, hearken now to the mighty achievement of Garuda.'"
+
+"So ends the thirty-first section in the Astika Parva of the Adi Parva.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

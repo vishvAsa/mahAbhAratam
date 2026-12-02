@@ -39,6 +39,11 @@ title_full = "007 युधिष्ठिरका राजसभामें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Then tying up in his cloth dice made of gold and set with lapis lazuli, and holding them below his arm-pit, king Yudhishthira,--that illustrious lord of men--that high-souled perpetuator of the Kuru race, regarded by kings, irrepressible in might, and like unto a snake of virulent poison,--that bull among men, endued with strength and beauty and prowess, and possessed of greatness, and resembling in form a celestial though now like unto the sun enveloped in dense clouds, or fire covered with ashes, first made his appearance when the famous king Virata was seated in his court.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (ततस्तु ते पुण्यतमां शिवां शुभां  
@@ -92,6 +97,11 @@ _वैशम्पायनजी कहते है—_ राजन्! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And beholding with his followers that son of Pandu in his court, looking like the moon hid in clouds and possessed of a face beautiful as the full moon, king Virata addressed his counsellors and the twice-born ones and the charioteers and the Vaisyas and others, saying, "Enquire ye who it is, so like a king that looketh on my court for the first time.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरप्रदानं मम दत्तवान् पिता  
@@ -128,6 +138,11 @@ _युधिष्ठिर बोले—_ मेरे पिता प्�
 
 परंतु उस वनमें श्रेष्ठ यक्षके रूपमें आये हुए उन धर्मराजने मेरे भाइयोंको उसी प्रकार धराशायी कर दिया, जैसे वज्रधारी इन्द्र महान् संग्राममें दानवोंको मार गिराते हैं। तब मैंने वहाँ जाकर उनके प्रश्नोंका उत्तर दे उन वरदायक गुरुरूप पिताको संतुष्ट किया।
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+महायवे यज्ञभृतेव दानवा इत्यत्र यज्ञभृता नारायणेन महाहवे दानवा इव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -139,6 +154,11 @@ _युधिष्ठिर बोले—_ मेरे पिता प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He cannot be a Brahmana.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +184,11 @@ _युधिष्ठिर बोले—_ मेरे पिता प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Methinks he is a man of men, and a lord of earth. He hath neither slaves, nor cars, nor elephants with him, yet he shineth like the very Indra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वै मयोक्तो वरदः पिता प्रभुः  
@@ -187,6 +212,11 @@ _युधिष्ठिर बोले—_ मेरे पिता प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The marks on his person indicate him to be one whose coronal locks have undergone the sacred investiture.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +267,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this is my belief.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वै द्विजातिस्तरुणस्त्रिदण्डधृक्  
@@ -260,6 +295,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He approacheth me without any hesitation, even as an elephant in rut approacheth an assemblage of lotuses!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +325,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"And as the king was indulging in these thoughts, that bull among men, Yudhishthira, came before Virata and addressed him, saying, 'O great king, know me for a Brahmana who, having lost his all hath come to thee for the means of subsistence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विराटं प्रथमं युधिष्ठिरो  
@@ -308,6 +353,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 तत इति । वैदूर्यरूपान् काञ्चनांश्च शारीन् इदं श्वेतरक्तशारीणां शारिफलकस्य चोपलक्षणमक्षान् पाशांश्च वाससा प्रतिमुच्य बध्वा कक्षे परिगृह्य आव्रजदिति सम्बन्धः॥१॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+सचन्द्रनक्षत्र इवांशुमानह इत्यत्र अहः अह्नि सचन्द्रनक्षत्रः अंशुमान् सूर्य इवेत्यभूतोपमा । मन्दस्मितं चन्द्रवत्, दन्तावली नक्षत्रवत्, स्वयं सूर्यवदित्यर्थः ।
 </details>
 </details>
 
@@ -341,6 +391,14 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 वे बड़े यशस्वी और मत्स्यराष्ट्रके अधिपति थे। राजा युधिष्ठिर भी महान् यशस्वी, कौरववंशकी मर्यादाको बढ़ानेवाले तथा महानुभाव (अत्यन्त प्रभावशाली) थे। सब राजे-महाराजे उनका सत्कार करते थे। तीखे विषवाले सर्पकी भाँति वे दुर्धर्ष थे। बल और रूपकी दृष्टिसे मनुष्योंमें सबसे श्रेष्ठ और महान् थे। अपने अपूर्व रूपके कारण वे देवताके समान जान पड़ते थे। महामेघमालाओंसे आवृत सूर्य तथा राखमें छिपी हुई अग्निके समान उनका तेजस्वी रूप वेशभूषासे आच्छादित था। वे बड़े पराक्रमी थे॥२-३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न चोष्णरश्मिः किरणैः समुच्छ्रित इत्यत्र अयमागच्छन् यतिः किरणैः समुच्छ्रितः, उष्णरश्मिश्च न । अस्य राजोचितानुचरादिश्च न ;  
+अतः महाराजोऽपि न । तथापि विचित्रता तेजोरूपादिना अतिचित्रत्वं दृश्यत इति योजना ।
+
+समुद्यता साऽऽस सभा इत्यत्र सा सभा समुद्यता सन्नद्धा आसेति पदच्छेदः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -352,6 +410,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+I desire, O sinless one, to live here beside thee acting under thy commands, O lord.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +444,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The king then, well-pleased, replied unto him saying, 'Thou art welcome.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +514,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Do thou then accept the appointment thou seekest!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरलिङ्गैरुपसूचितो ह्ययं  
@@ -474,6 +547,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And having appointed the lion among kings in the post he had prayed for, king Virata addressed him with a glad heart, saying, 'O child, I ask thee from affection, from the dominions of what king dost thou come hither?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -531,6 +609,17 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 प्रीत्याऽऽत्मना प्रीतिमता मनसा कामेन रागेण तातेति श्रेष्ठत्वात् सम्बोधयति ॥१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+क्व वास्यसे किं करवाणि इत्यत्र वास्यसे केन वास्योऽसि । यतेः परेणैव स्थाप्यत्वादेवमुक्तम् ।
+
+अहं संन्यासीत्युक्ते मिथ्यावादः स्यादित्यत आह- यथाप्रतिज्ञं चेति । यथाप्रतिज्ञं प्रतिज्ञामनतिक्रम्य । स्वभावतः यतित्वाभावेऽपि अज्ञातवासाय पञ्चानां पञ्चविधरूपस्य प्रतिज्ञातत्वात् प्रतिज्ञानुसारेण यतित्वमप्यस्तीति भावः ।
+
+गुरू स्हपेदेशान्नियमात् इत्यत्र गुरू स्हपेदेशात् गुरोधौम्यस्योपदेशात्, नियमात् अस्मत्प्रतिज्ञारूपनियमाच्च कुलक्रमार्थं कुले ब्राह्मणकुले क्रमः क्रमणं पादविक्षेपः तदर्थं पितृभिः अस्मत्पितृभूतयमदेवेन, गुरुत्वाद्बहुवचनम् । नियोजितं आज्ञप्तं व्रतमस्ति । तेन व्रतेन द्विजोऽस्मि । अत एव द्विजो न । स्वभावतः क्षत्रियत्वेऽप्यौपाधिकद्विजत्वमस्ति, अतो नासत्यमिति भावः ।
+
+ममैव पञ्चेन्द्रियगात्रदर्शिन इत्यत्र पञ्चेन्द्रियसहितं गात्रं ये पश्यन्ति ते ज्ञानिनः पञ्चैव पञ्चमहाभूतान्येव पितॄन् वदन्ति । ऽभूतैर्महद्भिर्य इमाः पुरो विभुर्निर्माय शेते यदमूषु पूरुषःऽ इत्याद्या स्मृतिः श्रुतिश्च यथा, तथेति पूर्वेणान्वयः । अस्य शरीरस्य पञ्चमहाभूतेभ्यो जातत्वात् पितृरेतसा उत्पत्तावपि उपचायकपञ्चमहाभूतानामेव देहासाधारणकारणत्वान्मुख्यं पितृत्वमिति भावः । पाण्डुपुत्रत्वकथने अज्ञातवासभङ्गः, अन्यपुत्रत्वकथने मिथ्यावादः स्यादित्यत एवमुक्तम् । मनुष्यजातित्वमचिन्तयन् इत्यत्र पञ्चभूतकार्ये मम देहे यन्मनुष्यजातित्वम्, औपाधिकत्वात्तदचिन्तयन् अहं पितृभिः पञ्चमहाभूतैः अतुल्यो नास्मि । औपाधिकमानुषत्वस्योपेक्षायां पञ्चमहाभूतानां देहस्य च साम्यमेवेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -540,6 +629,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tell me also truly what is thy name and family, and what thou hast a knowledge of.'" [^g4_4_7_2_n1]
+
+[^g4_4_7_2_n1]: Kamachara is explained by Nilakantha thus, although in other places it bears a quite different meaning.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +669,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said, "My name is Kanka, and I am a Brahmana belonging to the family known by the name of Vaiyaghra. I am skilled in casting dice, and formerly I was a friend of Yudhishthira."
+
+Virata replied, "I will grant thee whatever boon thou mayst desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्यासमहं पुरा सखा  
@@ -590,6 +693,17 @@ _युधिष्ठिरने कहा—_ महाराज विरा
 
 युधिष्ठिरस्येति लोके । पक्षे युधिष्ठिरोऽहं तव सखा स्यासं भूयासमिति सम्बन्धः । अस्तेराशीर्लिङि छान्दस आर्द्धधातुकत्वाभावः । तेन भूभावः श्नसोरित्यल्लोपाभावश्च न भवतः सलोपाभावोऽपि छान्दसः । युधिष्ठिरः स्यामहमहं सखेति पाठेऽपि युधिष्ठिरोऽहं मम सखा स्याः भव इति सम्बन्धः । हमिति तु पादपूरणार्थो निपातः । पक्षे अहमहमिति द्विरुक्तिः सार्वभौमोऽपरसेवां चिकीर्षामीति चिन्तया वैचित्यसूचिका । वैयाघ्राभ्द्यः व्याघ्रपाद्गोत्रे भवः व्याघ्र इव पततीति व्याघ्रपाद्यमः तस्य कुले जातः वैयाघ्रपद्यः । गर्गादित्वाद्यञ् । यद्वा। वैयाघ्रं व्याघ्रचर्म तेन परिवृतो रथोऽपि वैयाघ्रः स एव पद्यं पादक्रमणीयं वाहनमस्येति वैयाघ्रपद्यः । ‘परिवृतो रथ’ इत्यधिकृत्य द्वैपवैयाघ्रादित्यञ् । विप्रः विशेषेण प्राति पूरयति ब्राह्मणादीन् धनादिभिरिति विप्रः । धर्मसूनुत्वाद्वा विप्रोऽहम् । ब्राह्मण इति पाठे तु ब्रह्मविदिति मुख्य एवार्थो ग्रहीतुं शक्यः । कङ्क इति कृतान्तनामेति प्रागेवोक्तम् । अक्षान् प्रयोक्तुं कुशलो बृहदश्वशिष्यत्वात् ॥१२॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कङ्कोऽस्मि नाम्ना इत्यत्र स्वकृतेन कर्मणा सङ्केतेनं । इदमपि सत्यरक्षणार्थम् । द्यूतप्रसङ्गात् इत्यत्र द्यूते पणं दत्त्वा दत्त्वा धनक्षयात् सन्न्यासी जात इति बाह्यो भावः । शकुनिना सह द्यूतप्रसङ्गात् राज्ये गते सति अज्ञातवासार्थं सन्न्यासी जात इत्यान्तरो भावः ।
+
+युधिष्ठिरस्यास्मि इत्यत्र स्वस्य स्वात्मानं प्रति निरु(पा)धिप्रेमास्पदत्वात् युधिष्ठिरस्य सखा अस्मीत्युक्तम् । तस्य शरीरमेव अहमस्मि स्वशरीरे यथा प्रीतिं करोति तथा मय्यपीति बाह्यो भावः । तच्छरीरमेव मच्छरीरमित्यान्तरो भावः । राजाऽस्मि तस्य स्म पुरे भवन् पुरा इत्यत्र पुरा तस्य पुरे विद्यमानः अहं राजाऽस्मि राजवत्सर्वजनपूज्यत्वात् राजाऽस्मीत्येको भावः । वस्तुतस्तु तस्य पुरे अहमेव राजेत्यान्तरो भावः ।
+
+सोऽहं पुरा इत्यत्र आवां समानवयस्काविति बाह्यो भावः । तदुत्पत्तिदिनमेव मदुत्पत्तिदिनम्, तन्मरणदिनमेव मन्मरणदिनम् । अतः स एवाहमित्यान्तरो भावः ।
+
+वैयाघ्रपाद्योऽस्मि इत्यत्र व्याघ्रपदः गोत्रापत्यं पुमान् वैयाघ्रपाद्यः । ऽवैयाघ्रपादगोत्रायऽ इति भीष्मस्य कथनात् सोमवंशप्रवर्तकः । व्याघ्रपादपि कश्चिदस्ति ऋषिरिति बाह्यो भावः । तदेव सख्यं पूर्वं राजसखत्वात् इदानीमपि तदेव राजसख्यमेव मृगयामहे इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -606,6 +720,11 @@ _युधिष्ठिरने कहा—_ महाराज विरा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou rule the Matsyas.--I shall remain in submission to thee. Even cunning gamblers are liked by me. Thou, on the other hand, art like a god, and deservest a kingdom."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +760,13 @@ _विराट बोले—_ ब्रह्मन्! मैं आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said, "My first prayer, O lord of earth, is that I may not be involved in any dispute (on account of dice) with low people. Further, a person defeated by me (at dice) shall not be permitted to retain the wealth (won by me). Let this boon be granted to me through thy grace."
+
+Virata replied, "I shall certainly slay him who may happen to displease thee, and should be one of the twice-born ones, I shall banish him from my dominions. Let the assembled subjects listen!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तो विवादः प्रथमं विशाम्पते  
@@ -658,6 +784,11 @@ _युधिष्ठिरने कहा—_ मत्स्यराज! �
 
 प्राप्तो विवाद इति । द्यूतिनां मध्ये इति शेषः । द्यूतकृतां मध्ये हीनतः हीनात् पराजितात् यं कं च कमपि प्रथमं राजानं राजपुत्रं वा मुख्यं जयवन्तम् । प्रथमशब्दोऽत्र श्रेष्ठवाची तं प्रति विवादः प्राप्तो न विद्यते इति न । सत्यगन्धरहिते द्यूते पराजिता जयवद्भिः सह नित्यं कलहं कुर्वन्त्येवेत्यर्थः । हे विशाम्पते हे मत्स्येति आदरार्थं द्विः सम्बोधयति । यस्मादेवं तस्मात् कश्चन कोऽपि मया जितो मे मदीयं धनं न धारयेत् । अहं कलहाद्भीतस्त्वमेव सत्यं ज्ञात्वा मदीयं धनं दापयेत्यर्थः ॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न मेऽद्य माता न पिता इत्यत्र यतित्वादहं मात्रादिकं विहायैवागतोऽस्मि । अतस्ते सर्वे मम अद्य अविद्यमानप्राया इति भावः । रूपं लावण्यम् ।
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -674,6 +805,11 @@ _युधिष्ठिरने कहा—_ मत्स्यराज! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Kanka is as much lord of this realm as I myself, Thou (Kanka) shalt be my friend and shalt ride the same vehicles as I. And there shall also be at thy disposal apparel in plenty, and various kinds of viands and drinks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +835,11 @@ _विराट बोले—_ ब्रह्मन्! यदि कोई 
 
 ते तव अप्रियमिति छेदः । यथाऽहं विषये देशे प्रभुस्तथा कङ्कोऽपीति योजना ॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+प्रिया हि धूर्ता मम इत्यत्र अक्षकोविदाः धूर्ताः प्रियाः ममापि सन्ति । तस्मादक्षक्रीडार्थं त्वां न वरये । किन्तु महालक्षणभरितस्त्वं राज्यमेव पालयेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -710,6 +851,11 @@ _विराट बोले—_ ब्रह्मन्! यदि कोई 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And thou shalt look into my affairs, both internal and external. And for thee all my doors shall be open.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -728,6 +874,11 @@ _विराट बोले—_ ब्रह्मन्! यदि कोई 
 
 अन्तर्धनदारादीन् बहिः सैन्यारामादीन् पश्येः पर्यालोचय । अपावृतमनावृतम् ॥१६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न मे जितं किञ्चन इत्यत्र मे जितं वैराग्येण वशीकृतं मनः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -739,6 +890,11 @@ _विराट बोले—_ ब्रह्मन्! यदि कोई 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When men out of employ or of strained circumstances will apply to thee, do thou at all hours bring their words unto me, and I will surely give them whatever they desire. No fear shall be thine as long as thou residest with me."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -773,6 +929,11 @@ _विराट बोले—_ ब्रह्मन्! यदि कोई 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vaisampayana said, "Having thus obtained an interview with Virata's king, and received from him boons, that heroic bull among men, began to live happily, highly regarded by all.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +983,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nor could any one discover him as he lived there."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स लब्ध्वा तु वरं समागमं  
@@ -860,6 +1026,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 वरं श्रेष्ठं समागमं प्रीतिम् ॥१८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+स वाऽस्य कश्चिन्न तं बुबोध तत् इत्यत्र तत् तस्माद्यतिवेषधारित्वात् स वा विराटो वा अस्य कश्चित् भृत्यजनो वा तं न बुबोधेति योजना । ॥ इति सप्तमोऽध्यायः ॥
 </details>
 </details>
 

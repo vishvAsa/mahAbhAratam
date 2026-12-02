@@ -42,6 +42,13 @@ title = "05 दैवी सम्पद्विमोक्षाय"
 
 16.5 'The divine destiny,' viz., which is of the nature of submission to My ;ndments aids liberation, viz., leads to release from bondage. The meaning is that it leads to the eventual attainment of Myself. 'The demoniac destiny' viz, which is of the nature of transgression of My ;ndments, is for bondage, i.e., takes one to degradation. To Arjuna who, on hearing this, became alarmed and anxious about the classfication of his own nature, Sri Krsna said: 'Do not be grief-ridden. Surely, you are born for a divine destiny, O son of Pandu. The purport is that you have a divine destiny, since you are a son of Pandu who was most eminent among the righteous.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+4½. 'The Divine character is destined for complete deliverance (or salvation); the Non-divine for bondage.'
+
+'Grieve not, Pāṇḍava! thou art born of the Divine kind.'
+</details>
 </details>
 
 </div>
@@ -121,9 +128,27 @@ future.
 पण्डुपुत्रेष्वन्येष्वपि दैवी संपत्प्रसिद्धा किं पुनस्त्वयीति भावः।
 </details>
 
+
 <details><summary>रामरायः - ५</summary>
 
 दैवीति। ननु दैवी मोक्षहेतुः, आसुरी संसारहेतुश्चेत्युक्तम् , न तु - राक्षसी कस्यापि हेतुरिति, अत आह— राक्षसी चेति। राक्षसी च संसारहेतुरेवेत्यर्थः॥५॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The divine nature is deemed for liberation, the demoniac for bondage. Grieve not, O Pândava; thou art born for a divine lot.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+दैवीति । ऽअभयं सत्त्वसंशुद्धिःऽ इत्यादिना या दैवी संपदुक्ता सा विमोक्षाय संसारबन्धमोक्षाय भवत्यतो दैवसंपद्युक्त एवासंमूढो ज्ञानाधिकारी भवति न त्वासुरसंपद्युक्त इति सूचयितुमासुरसंपत्तेर्बन्धकत्वमाह---निबन्धायेति । दम्भो दर्प इत्यादिना प्रोक्ता या आसुरसंपत् सा बन्धायैव भवतीति मता मया निश्चिता न क्वचिदपि मोक्षायेत्यर्थः । तर्ह्यहमासुरसंपत्तिमानुत दैवसंपत्तिमान्वेति संदिह्यमानमर्जुनमालक्ष्य तत्संशयं परिहर्तुमाह-मा शुच इति । हे पाण्डव, त्वं दैवीमेव संपदमभिजातोऽसि । तद्युक्तः संसारान्मोक्ष्यसे मा शुचस्त्वमस्मिन्नर्थे चिन्तां मा कुर्वित्यर्थः ।  
+ननु ऽराक्षसीमासुरीं चैव प्रकृतिं मोहिनीं श्रिताःऽ इति, ऽदैवीं प्रकृतिमाश्रिताःऽ इति, ऽप्रकृत्या नियताः स्वयाऽ इति च बह्व्यः प्रकृतयः प्रोक्ताः कथमेतासां निर्णय इत्याकाङ्क्षायां राक्षस्यासुर्यामेवान्तर्भवति देव्यासुरी चेति प्रकृतिर्द्विप्रकारैव भवति । ऽप्रकृत्या नियताः स्वयाऽ इति देव्यासुरी चोच्यते न तदतिरिक्तोच्यत इति प्रकृतिद्वैविध्यमेव निदर्शयन्नासुरीमेव प्रकृतिं विशिष्य प्रतिपादयति, हेयांशे परिज्ञाते उपादेयांशस्तद्विलक्षणत्वेन ज्ञातुं शक्यत इति सूचयितुम्—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+दैवीति । संसारबन्धनाद्विमोक्षाय दैवी संपद्भवति । आसुरी संपत्तु संसार एव नियतो बन्धो निबन्धः, तस्मै निबन्धाय मता । तथा राक्षसी संपच्च । एवं भगवद्वचनमाकर्ण्य किमहमासुरसंपद्युक्तः किं वा दैवसंपद्युक्तः इति संदिहानमर्जुनमालक्ष्याह— मा शुच इति । हे पाण्डव ! दैवीं संपदमभि जातो ऽसि, भाविकल्याणभागसि । नो चेत् मच्छिष्यत्वं मद्दर्शनादिर्वा कथं ते भवेत् । यत एवमतस्त्वं मा शुचः आसुरीं संपदमभि जातो ऽस्मीवेति शोकं मा कार्षीरित्यर्थः ।  
+निर्दया राक्षसी संपदस्ति चेत् कस्मात्सा नोक्तेत्यपेक्षायां तस्यास्तावदासुर्यामेवान्तर्भावात्सा पृथङ् न वक्तव्येत्याह—
 </details>
 </details>
 
@@ -151,6 +176,11 @@ future.
 सम्पदं दैवीमभिजातस्यअभिजातस्य पार्थ सम्पदमासुरीम् \[16।4\]
 इत्येतद्विहायेदं व्याख्यातम्। अर्जुनस्य
 देवत्वप्रसिद्धेरेतत्साहचर्यात्तत्राऽप्येतदर्थत्वोपपत्तेः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+It is seen that the divine nature is for Moksha and Asura nature is for bondage; grieve not, O Pandava; thou art born with the divine nature.
 </details>
 </details>
 
@@ -246,6 +276,16 @@ future.
 सम्पदम् state; दैवीम् the divine; अभिजातः one born for; असि (thou) art;
 पाण्डव O Pandava.Commentary Sampat Endowment; wealthy state; nature;
 virtue.Moksha Liberation from the bondage of Samsara; release from the round of birth and death. The,divine nature leads to salvation the demoniacl nature; to bondage.As Arjuna was already griefstricken and dejected; Lord Krishna assures him not to feel alarmed at this description of the Asuric alities which bring grief and delusion; as he was born with Sattvic tendencies; leading towards salvation. Arjuna; on hearing the words of Lord Krishna; might have thought within himself; Do I possess divine nature or demoniacal nature The Lord; in order to remove Arjunas doubt; said; Grieve not; O Arjuna; thou art born with divine alities. Thou art fortunate. Thou mayest attain to the happiness of Selfrealisation.Do not think; O Arjuna; that by engaging yourself in battle and killing people you will become an Asura. Grieve not on this score. You will establish the kingdom of righteousness by fighting this righteous battle.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Divine wealth is deemed to lead to Liberation and the demoniac to bondage. Grieve not, O son of Pāṇḍu, you are born for divine wealth.
+</details>
+
+<details><summary>Telang</summary>
+
+Godlike endowments are deemed to be (means) for final emancipation, demoniac for bondage. Grieve not, O descendant of Bharata! you are born to godlike endowments.
 </details>
 </details>
 

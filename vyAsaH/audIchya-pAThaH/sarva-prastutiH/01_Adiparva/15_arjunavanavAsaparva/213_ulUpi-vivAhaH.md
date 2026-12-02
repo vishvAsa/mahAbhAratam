@@ -93,6 +93,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 श्रमणाः ऊर्ध्वरेतसो यतयो ब्रह्मचारिणश्च ॥३॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+बौक्षाश्च भगवद्भक्ता इत्यत्र बौक्षाः ‘वा गतिगन्धनयोः’ इति धातोः स्त्रियां टापि कृते वाः सदागमनशीला नद्यः तासु औक्षाः आ समन्तात् उक्ष उक्षणं स्नानं येषां ते बौक्षाः तीर्थस्नानेन शुद्धान्तःकरणा इत्यर्थः ।
+
+रमणाश्च वनौकस इत्यत्र विनोदपरिहासादिना मनो रमयन्तीति रमणाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -125,6 +132,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Arjuna-vanavasa Parva continued)
+
+"Vaisampayana said, 'When that spreader of the renown of Kuru's race, the strong-armed Arjuna, set out (for the forest), Brahmanas conversant with the Vedas walked behind that illustrious hero to a certain distance. Followed by Brahmanas conversant with the Vedas and their branches and devoted to the contemplation of the Supreme Spirit, by persons skilled in music, by ascetics devoted to the Deity, by reciters of Puranas, by narrators of sacred stories by devotees leading celibate lives, by Vanaprasthas, by Brahmanas sweetly reciting celestial histories, and by various other classes of persons of sweet speeches, Arjuna journeyed like Indra followed by the Maruts. And, O thou of Bharata's race, that bull among the Bharatas saw, as he journeyed, many delightful and picturesque forests, lakes, rivers, seas, provinces, and waters. At length, on arriving at the source of the Ganges the mighty hero thought of settling there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमणीयानि चित्राणि वनानि च सरांसि च।  
@@ -147,6 +161,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Listen now, O Janamejaya, to a wonderful feat which that foremost of the sons of Pandu, of high soul, did, while living there.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तस्याद्भुतं कर्म शृणु त्वं जनमेजय।  
@@ -166,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+When that son of Kunti, O Bharata, and the Brahmanas who had followed him, took up their residence in that region, the latter performed innumerable Agnihotras (sacrificial rites by igniting the sacred fire).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +213,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And, O king, in consequence of those learned vow-observing, and illustrious Brahmanas, who never deviated from the right path, daily establishing and igniting with mantras on the banks of that sacred stream, after the performance of their ablutions, fires for their sacrifices, and pouring libations of clarified butter into the same, and worshipping those fires with offerings of flowers, that region itself where the Ganges entered the plains became exceedingly beautiful.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु प्रबोध्यमानेषु ज्वलितेषु हुतेषु च।  
@@ -201,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 गंगाके तटपर जब अलग-अलग अग्नियाँ प्रज्वलित हो गयीं और सन्मार्गमें स्थित एवं मन-इन्द्रियोंको वशमें रखनेवाले विद्वान् ब्राह्मणलोग स्नान करके फूलोंके उपहार चढ़ाकर जब पूर्वोक्त अग्नियोंमें आहुति दे चुके, तब उन महात्माओंके द्वारा उस गंगाद्वार नामक तीर्थकी शोभा बहुत बढ़ गयी॥९-१०॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+तेषु प्रबोध्यमानेषु इत्यत्र तेषु अग्निषु प्रबोध्यमानेषु अरण्योर्मथनेन प्रबोध्यमानेषु निरन्तरगतेषु अजस्राग्निष्वित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -210,6 +244,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+One day that bull amongst the Pandavas, while residing in that region in the midst of those Brahmanas, descended (as usual) into the Ganges to perform his ablutions.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +277,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After his ablutions had been over, and after he had offered oblations of water unto his deceased ancestors, he was about to get up from the stream to perform his sacrificial rites before the fire, when the mighty-armed hero, O king, was dragged into the bottom of the water by Ulupi, the daughter of the king of the Nagas, urged by the god of desire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राभिषेकं कृत्वा स तर्पयित्वा पितामहान्।  
@@ -265,6 +309,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And it so happened that the son of Pandu was carried into the beautiful mansion of Kauravya, the king of the Nagas. Arjuna saw there a sacrificial fire ignited for himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श पाण्डवस्तत्र पावकं सुसमाहितः।  
@@ -275,6 +324,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 नागराज कौरव्यके परम सुन्दर भवनमें पहुँचकर पाण्डुनन्दन अर्जुनने एकाग्रचित्त होकर देखा, तो वहाँ अग्नि प्रज्वलित हो रही थी॥१४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कौरव्यस्याथ नागस्य इत्यत्र कौरव्यस्य धृतराष्ट्रसमाननामधेयत्वात् कौरव्यस्य धृतराष्ट्राख्य नागस्येत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -284,6 +338,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding that fire, Dhananjaya, the son of Kunti performed his sacrificial rites with devotion. And Agni was much gratified with Arjuna for the fearlessness with which that hero had poured libations into his manifest form. After he had thus performed his rites before the fire, the son of Kunti, beholding the daughter of the king of the Nagas, addressed her smilingly and said, 'O handsome girl, what an act of rashness hast thou done.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +395,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O timid one! Whose is this beautiful region, who art thou and whose daughter?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिदं साहसं भीरु कृतवत्यसि भाविनि।  
@@ -366,6 +430,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Hearing these words of Arjuna, Ulupi answered, 'There is a Naga of the name of Kauravya, born in the line of Airavata. I am, O prince, the daughter of that Kauravya, and my name is Ulupi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +480,11 @@ _उलूपीने कहा—_ राजन्! ऐरावत नाग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O tiger among men, beholding thee descend into the stream to perform thy ablutions, I was deprived of reason by the god of desire. O sinless one, I am still unmarried. Afflicted as I am by the god of desire on account of thee, O thou of Kuru's race, gratify me today by giving thyself up to me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +542,13 @@ _अर्जुन बोले—_ भद्रे! यह मेरे बा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Arjuna replied, 'Commanded by king Yudhishthira, O amiable one, I am undergoing the vow of Brahmacharin for twelve years. I am not free to act in any way I like. But, O ranger of the waters, I am still willing to do thy pleasure (if I can). I have never spoken an untruth in my life. Tell me, therefore, O Naga maid, how I may act so that, while doing thy pleasure, I may not be guilty of any untruth or breach of duty.'
+
+"Ulupi answered, 'I know, O son of Pandu, why thou wanderest over the earth, and why thou hast been commanded to lead the life of a Brahmacharin by the superior.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -540,6 +621,11 @@ _उलूपीने कहा—_ पाण्डुनन्दन! आप �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Even this was the understanding to which all of you had been pledged, viz., that amongst you all owning Drupada's daughter as your common wife, he who would from ignorance enter the room where one of you would be sitting with her, should lead the life of a Brahmacharin in the woods for twelve years.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परस्परं वर्तमानान् द्रुपदस्यात्मजां प्रति।  
@@ -557,6 +643,13 @@ _उलूपीने कहा—_ पाण्डुनन्दन! आप �
 परस्परं वर्तमानां द्रुपदस्यात्मजां प्रति।  
 यो नोऽनुप्रविशेन्मोहात्स वै द्वादशवार्षिकम्॥२५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+नः अस्माकं मध्ये यः मोहादनुप्रविशेदिति योजना ।
+
+तत्र भूलोके, अत्र नागलोके मया सह रमणेऽपि भूलोके ब्रह्मचर्यस्य न भङ्ग इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -567,6 +660,11 @@ _उलूपीने कहा—_ पाण्डुनन्दन! आप �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The exile of any one amongst you, therefore, is only for the sake of Draupadi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +696,11 @@ _उलूपीने कहा—_ पाण्डुनन्दन! आप �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art but observing the duty arising from that vow. Thy virtue cannot sustain any diminution (by acceding to my solicitation). Then again, O thou of large eyes, it is a duty to relieve the distressed. Thy virtue suffereth no diminution by relieving me. Oh, if (by this act), O Arjuna, thy virtue doth suffer a small diminution, thou wilt acquire great merit by saving my life. Know me for thy worshipper, O Partha!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -649,6 +752,11 @@ _उलूपीने कहा—_ पाण्डुनन्दन! आप �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Therefore, yield thyself up to me! Even this, O lord, is the opinion of the wise (viz., that one should accept a woman that wooeth). If thou do not act in this way, know that I will destroy myself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरणं च प्रपन्नास्मि त्वामद्य पुरुषोत्तम।  
@@ -669,6 +777,11 @@ _उलूपीने कहा—_ पाण्डुनन्दन! आप �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of mighty arms, earn great merit by saving my life. I seek thy shelter, O best of men! Thou protectest always, O son of Kunti, the afflicted and the masterless.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -703,6 +816,11 @@ _उलूपीने कहा—_ पाण्डुनन्दन! आप �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I seek thy protection, weeping in sorrow. I woo thee, being filled with desire. Therefore, do what is agreeable to me. It behoveth thee to gratify my wish by yielding thy self up to me.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु कौन्तेयः पन्नगेश्वरकन्यया ।  
@@ -723,6 +841,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Thus addressed by the daughter of the king of the Nagas, the son of Kunti did everything she desired, making virtue his motive. The mighty Arjuna, spending the night in the mansion of the Naga rose with the sun in the morning.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नागभवने रात्रिं तामुषित्वा प्रतापवान्।  
@@ -742,6 +865,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Accompanied by Ulupi he came back from the palace of Kauravya to the region where the Ganges entereth the plains. The chaste Ulupi, taking her leave there, returned to her own abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -769,6 +897,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And, O Bharata, she granted unto Arjuna a boon making him invincible in water, saying, 'Every amphibious creature shall, without doubt, be vanquishable by thee.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

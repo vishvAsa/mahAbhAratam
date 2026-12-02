@@ -60,6 +60,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let her take our hands, one after another before the fire.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिनन्द्य स तां पूजां पृष्ट्‌वा कुशलमन्ततः।  
@@ -79,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+'Drupada answered, 'O scion of Kuru's race, it hath been directed that one man may have many wives.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +139,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But it hath never been heard that one woman may have many husbands!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् धर्मे विप्रलब्धे लोकवेदविरोधके।  
@@ -159,6 +174,11 @@ _व्यासजीने कहा—_ अत्यन्त गहन ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O son of Kunti, as thou art pure and acquainted with the rules of morality, it behoveth thee not to commit an act that is sinful and opposed both to usage and the Vedas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मो‌ऽयं मम मतो विरुद्धो लोकवेदयोः।  
@@ -188,6 +208,11 @@ _द्रुपद बोले—_ द्विजश्रेष्ठ! म�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पूर्ववर्ती महात्मा पुरुषोंने भी ऐसे धर्मका आचरण नहीं किया है और विद्वान् पुरुषोंको किसी प्रकार भी अधर्मका आचरण नहीं करना चाहिये॥८॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न च धर्मो ह्यनेकस्थ इत्यत्र चरितव्यः सर्वैराचरितव्यः सनातनो धर्मः अनेकस्थः अनेकधा स्थितो न हि । किन्तु एकप्रकारेणैव स्थित इत्यर्थः । ॥ इति एकोनपञ्चाशदधिकशततमोऽध्यायः ॥
 </details>
 </details>
 
@@ -315,6 +340,11 @@ _युधिष्ठिरने कहा—_ मेरी वाणी क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why, O prince, hath thy understanding become so?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव मुनिजा वार्क्षी तपोभिर्भावितात्मनः।  
@@ -380,6 +410,11 @@ _युधिष्ठिरने कहा—_ मेरी वाणी क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Yudhishthira said in reply, 'O monarch, morality is subtle. We do not know its course. Let us follow the way trodden by the illustrious ones of former ages. My tongue never uttered an untruth. My heart also never turneth to what is sinful. My mother commandeth so; and my heart also approveth of it.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतद् यथा प्राह धर्मचारी युधिष्ठिरः।  
@@ -411,6 +446,11 @@ _कुन्तीने कहा—_ धर्मका आचरण कर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Therefore, O king, that is quite conformable to virtue. Act according to it, without any scruples.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +504,11 @@ _व्यासजी बोले—_ भद्रे! तुम झूठस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Entertain no fear, O king, about this matter.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्थाय भगवान् व्यासो द्वैपायनः प्रभुः।  
@@ -488,6 +533,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Drupada said, 'O son of Kunti thy mother, and my son Dhrishtadyumna and thyself, settle amongst yourselves as to what should be done. Tell me the result of your deliberations and tomorrow I will do what is proper.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +564,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'After this, O Bharata, Yudhishthira, Kunti and Dhrishtadyumna discoursed upon this matter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्वैपायनस्तस्मै नरेन्द्राय महात्मने।  
@@ -537,6 +592,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Just at that time, however, the island-born (Vyasa), O monarch, came there in course of his wanderings.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

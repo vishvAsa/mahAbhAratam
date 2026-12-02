@@ -49,6 +49,11 @@ title = "50 इत्यर्जुनं"
 
 11.50 Sanjaya said Having spoken thus to Arjuna, the Lord, the son of Vasudeva, revealed His own four-armed form. And the Mahatman, i.e., one whose resolves are always treu, reassured him who was terror-stricken on seeing ann unfamiliar form, by resuming the familiar pleasant form. Possession of His own four-armed form alone is proper to this Lord of all, the Supreme Person, the Supreme Brahman, when he has assumed the human form for blessing this world as the son of Vasudeva. But in answer to the prayer of Vasudeva, who was terrified by Kamsa, the two extra arms were withdrawn till the destruction of Kamsa. These became manifest again. For He was prayed to thus: 'You are born, O Lord, O Lord of gods, withdraw this form bearing conch, discus and mace out of grace ৷৷. withdraw this form of four arms, O Self of all' (V. P., 5.3.10 and 13). Even to Sisupala, who hated Him, this form of four arms of Sri Krsna was the object of constant thought, as described in: 'Him who is of four long and robust arms, bearing the conch, discus and the mace' (V. P., 4.15.10). Hence Arjuna also exclaimed here; 'Assume again that four-armed shape' (11.46).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Speaking thus to Arjuna, Vāsudeva did again reveal His wonted figure. Donning again the milder-looking guise, the High-Souled (God) comforted him, the dismayed (Arjuna).
+</details>
 </details>
 
 </div>
@@ -118,9 +123,27 @@ saumya-vapuh, serene in form, graceful in body.
 परमकारुणिकः सर्वेश्वरः सर्वज्ञ इत्यादिकल्याणगुणाकरः।
 </details>
 
+
 <details><summary>रामरायः - ५०</summary>
 
 इतीति। वासुदेवः इति तथा अर्जुनं प्रत्युक्त्वा, भूयः स्वकं रूपं दर्शयामास। महात्मा पुनः सौम्यवपुर्भूत्वा भीतमेनम् आश्वासयामास च। महात्मा वासुदेव इति वा॥५०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Sañjaya said: Having thus spoken to Arjuna, Vâsudeva again showed His own form; and the Mighty Being, becoming gentle in form, consoled him who was terrified.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इत्यर्जुनमिति । महानप्रमेय आत्मा स्वभावो यस्य स महात्मा वासुदेवस्तथा तदेव व्यपेतभीः प्रीतमनाः पुनस्त्वं तदेव रूपं मे पश्येत्युक्त्वैव तत्क्षणे स्वकं रूपं दर्शयामास । उपसंहारदर्शनयोर्निमीलनोन्मीलनवत्स्वायत्तत्वज्ञापनार्थं तथेत्युक्तम् । पुनः सौम्यवपुर्भूत्वा धैर्यवचनैरेनमाश्वासयामासाभयं चकार ।  
+मानवरूपदर्शनेनाश्वासवचनेन च स्वस्थः सन्नर्जुन उवाच—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इतीति । श्रीवासुदेवो ऽर्जुनं प्रति मया प्रसन्नेनेत्यादि वच उक्त्वा यथा वसुदेवगृहाविर्भूतं भक्तपूगस्वपदप्राप्तिसाधनं च पुरा ऽऽसीत् तथा भूयः स्वकं रूपं दर्शयामास । महान् प्रसन्न आत्मा देहो यस्य सो ऽयं महाऽऽत्मा भगवान् सौम्यवपुर्भूत्वा विश्वरूपदर्शनतो भीतमेनंमर्जुनं पुनः पुनराश्वासयामास । स्वस्थचित्तं निर्भयं कृतवानित्यर्थः ।  
+एवं भगवदाश्वस्तो निर्भयः सन् भगवन्तं प्रत्यर्जुन उवाच—
 </details>
 </details>
 
@@ -143,6 +166,11 @@ saumya-vapuh, serene in form, graceful in body.
 आह -- **अन्यथे**ति। प्रमाणप्रतीत्येत्यर्थः। कानि तानि प्रमाणानि इत्यत आह
 -- **प्रमाणानी**ति। द्वितीयान्ते।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Sanjaya said; Vasudeva being thus spoken to by Arjuna, again showed him His own form; and the perfect Lord again becoming one of gentle form consoled the terrified one (Arjuna).
+</details>
 </details>
 
 </div>
@@ -158,6 +186,33 @@ saumya-vapuh, serene in form, graceful in body.
 <details><summary>शङ्करनारायणः</summary>
 
 11.51 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+वेदानां यज्ञानां बहुत्वादधिगमबहुत्वम्,  
+अधिगमशब्देन च अध्ययनश्रवणादयो गुणाः प्रतिपादिताः ।  
+दानक्रियातपःशब्दैस्तदनुष्ठानं, क्रियाशब्दश्च  
+अनुष्ठीयमानब्रह्मचर्यादिकर्मविशेषवाचकः । यतश्च  
+एवंविधसदाचारव्यवस्थितैरपि  
+परज्ञानशून्यत्वादशक्यदर्शनमेतत् परमं मम रूपं  
+मदनुग्रहादेव उन्मीलितदिव्यचक्षुषा त्वया दृष्टम् । ततो  
+भयमोहादीनां कोऽवसरः, प्रत्युत  
+मत्स्वरूपनित्यानुसन्धानावहितात्मना त्वया तदेव स्मर्तव्यमिति  
+अभिप्रायः । घोरं कालपुरुषाद्याकृतियोगात् । उग्रं  
+संहारादिकर्मणा । शिष्टं स्पष्टम् ॥ ५४ ॥
+
+अथ एतत् धृतराष्ट्राय संजय उवाच -
+
+इत्यर्जुनं वासुदेवस्तथोक्त्वा  
+स्वकं रूपं दर्शयामास भूयः ।  
+प्. २६२) आश्वासयामास च भीतमेनं  
+भूत्वा पुनः सौम्यवपुर्महात्मा ॥ ५५ ॥
+
+स्पष्टार्थमेतत् । किन्तु महात्मा विश्वरूपः सन् सौम्यवपुः  
+पुनः प्राक्तनपुरुषविग्रहात् सुदर्शनाकृतिर्भूत्वा भगवान्  
+एनमर्जुनं तथाविधाद्भुतदर्शनसंत्रस्तचित्तं वक्ष्यमाणेन  
+प्रत्याश्वासयदिति तात्पर्यम् ॥ ५५ ॥
 </details>
 </details>
 
@@ -242,6 +297,19 @@ consoled him (Arjuna) who was terrified.
 having spoken; स्वकम् His own; रूपम् form; दर्शयामास showed; भूयः again;
 आश्वासयामास consoled; च and; भीतम् who was terrified; एनम् him; भूत्वा
 having become; पुनः again; सौम्यवपुः of gentle form; महात्मा the greatsouled One.Commentary His own form His form as the son of Vasudeva.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Sanjaya said :
+
+Speaking thus to Arjuna, Vāsudeva (Krishna) again showed His own form; the great soul again cheered up the frightened (Arjuna), assuming His benign body.
+</details>
+
+<details><summary>Telang</summary>
+
+Sañgaya said:
+Having thus spoken to Arguna, Vâsudeva again showed his own form, and the high-souled one becoming again of a mild form, comforted him who had been affrighted.
 </details>
 </details>
 

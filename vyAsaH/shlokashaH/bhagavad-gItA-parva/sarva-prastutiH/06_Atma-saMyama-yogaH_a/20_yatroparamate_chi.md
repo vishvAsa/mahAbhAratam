@@ -43,6 +43,11 @@ title = "20 यत्रोपरमते चित्तम्"
 (Atman)' by 'the mind (Atman)' one is delighted by the self and indifferent to all other objects; and where, through Yoga, one 'knows',
 i.e., experiences that infinite happiness which can be grasped only by the 'intellect' contemplating on the self, but is beyond the grasp of the senses; where, remaining in that Yoga, one does not 'swerve from that state,' because of the overwhelming happiness that state confers; having gained which, he desires for it alone, even when he is awakened from Yoga, and does not hold anything else as a gain; where one is not moved even by 'the heaviest sorrow' caused by any berevaement like that of a virtuous son - let him know that disunion from all union with pain, i.e., which forms the opposite of union with pain, is called by the term Yoga. This Yoga must be practised with the determination of its nature as such from the beginning with a mind free from despondency, i.e., with zestful exaltation.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'That, (yoga), wherein by practice, the restrained mind revels, that wherein the mind perceiving ātma, rests content in ātma;'
+</details>
 </details>
 
 </div>
@@ -134,9 +139,28 @@ the 25th, Asamprajnata-samadhi is introduced and defined.-Tr.\] Besides,
 व्याख्यानमसाधु तच्छब्दानन्वयात्।
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 यत्रेति। प्रदीपकल्पं सदिति चित्तविशेषणम्। उपरमते निर्व्यापारं भवति, सर्वतः सर्वविषयेभ्यः। उपलभमानः अनुभवन् । ज्योतिर्ज्ञानम्॥२०॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When thought is quiescent, restrained by the practice of Yoga; when, seeing the Self by the self, he is satisfied in his own Self;
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+यत्रेति त्रिभिः । बहिरङ्गान्तरङ्गसाधनसिद्ध्या तीव्रमोक्षेच्छया च विजृम्भितया योगसेवया योगो योगाङ्गसविकल्पसमाधिर्विजातीयप्रत्ययोदयराहित्येन केवलचित्तप्रत्ययमात्रोदयलक्षणस्तस्य सेवया निरन्तरावृत्त्या निरुद्धं विपरीतवृत्तिर्यथा न स्यात्तथा चिरकालं ब्रह्मप्रत्यया वृत्तावेव स्थापितं चित्तं स्वयं निःशेषविनष्टसर्वबाह्यवासनापटलं सत् यत्र यस्यां दशायां स्वस्य केवलशुद्धसत्त्वांशमात्रावशेषरूपायां प्राप्तायां सत्यामुपरमते उपशमं गच्छति । वृत्त्यन्तरपरिणाममुज्झित्वा ध्येयात्मनैव निवातस्थप्रदीपवन्निष्कंपं तिष्ठतीत्यर्थः । किंच यत्र यस्यां चित्तपरिप्राकविशेपदशायामयं ब्रह्मविदुत्तम आत्मनि निर्मलान्तःकरणे व्योम्नि राकाचन्द्रविम्बवत्प्रकाशमानं वृत्त्यारूढं चिदानन्दैकरसमान्मानं परं ब्रह्मात्मना स्वात्मना ब्रह्मैवाहमिति स्वस्वरूपत्वेन पश्यन्साक्षादपरोक्षीकुर्वन् तुष्यत्यानन्दति मुक्तः कृतार्थोऽस्मीति मोदते ‘स मोदते मोदनीयं हि लब्ध्वाऽ इति श्रुतेः । आत्मनि तुष्यतीति योगारोहणं कृतवतो महात्मन आत्मसंसारमोक्षणं तत्सुखं च प्रत्यक्षं यतस्ततः श्रवणादिना विज्ञातात्मतत्त्वस्य यतेर्योगारोहणेनैवात्मोद्धरणं सिध्यति तदवश्यं कर्तव्यमित्यनेन सूचितं भवति ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+यत्रेति । एवमभ्यासबलादेकाग्रीभूतं योगिनश्चित्तं योगसेवया निरुद्धं सद्यत्र यस्मिन्संप्रज्ञातसमाधावुपरमते उपरतिं गच्छति । उपायोपेयभेदेन समाधिरपि द्विविधः संप्रज्ञातो ऽसंप्रज्ञातश्चेति । तत्र धियः सत्त्वपरिणतिरखण्डाकारवृत्तिर्ध्येयैकगोचरत्वेन कथंचिज्ज्ञायते यदा तदा संप्रज्ञातसमाधिरुच्यते । यदोक्तलक्षणा ऽखण्डाकारवृत्तिरपि ज्ञेयैकतानत्वेन दृश्यत्वेन वा कथंचिदपि न ज्ञायते तदानीम संप्रज्ञातसमाधिरित्युच्यते ।  
+ऽब्रह्माकारमनोवृत्तिप्रवाहो ऽहंकृतिं विना । संप्रज्ञातसमाधिः स्याद् ध्यानाभ्यासप्रकर्षतः ॥ प्रशान्तवृत्तिकं चित्तं परमानन्ददीपकम् । असंप्रज्ञातनामा ऽयं समाधिर्योगिनां प्रियः ॥ ऽ  
+इति श्रुतेः । यत्रासंप्रज्ञातसमाधावेव चात्मना ब्रह्मीभूतान्तःकरणेन तत्पदलक्ष्यं परमात्मानं त्वंपदलक्ष्ये प्रत्यगात्मन्यप्रतिबद्धापरोक्षतया पश्यंस्तुष्यति अखण्डानन्दभरितो भवति तदा मत्स्वरूपो भवतीत्यर्थः । ऽजीवात्मपरमात्मैक्यावस्था त्रिपुटिरहिता परमानन्दस्वरूपा शुद्धचैतन्यात्मिका समाधिःऽ इति श्रुतेः ।  
+आत्मनि तुष्यतीति यदुक्तं तद्विवृणोति—
 </details>
 </details>
 
@@ -155,6 +179,11 @@ the 25th, Asamprajnata-samadhi is introduced and defined.-Tr.\] Besides,
 ॥6.20॥ यत्र चैवात्मना इत्यत्र पदत्रयं व्याख्याति **आत्मने**ति।
 अन्वयापेक्षया व्युत्क्रमः। पश्यन्निति स्थानविवेकार्थमुक्तम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+(That state) in which the mind restrained by the practice of Yoga withdraws itself (from external activities), and in which the person sees the Lord through the mind and is satisfied within himself.
+</details>
 </details>
 
 </div>
@@ -163,12 +192,19 @@ the 25th, Asamprajnata-samadhi is introduced and defined.-Tr.\] Besides,
 
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
-<div class="js_include" includetitle="false" newlevelforh1="2" unfilled="" url="/purANam_vaiShNavam/mahAbhAratam/06-bhIShma-parva/02-bhagavad-gItA-parva/saMskRtam/abhinava-guptaH/mUlam/06_Atma-saMyama-yogaH_a/23_taM_vidyAd.md"></div>
+
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 6.20 See Comment under 6.23
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+यत्रोपरमते चित्तं निरुद्धं योगसेवया ।  
+यत्र चैवात्मनात्मानं पश्यन्नात्मनि तुष्यति ॥ २१ ॥
 </details>
 </details>
 
@@ -251,6 +287,11 @@ where the man abides within his Self and is satisfied there, its functions restr
 6.20 यत्र where; उपरमते attains ietude; चित्तम् mind; निरुद्धम्
 restrained; योगसेवया by the practice of Yoga; यत्र where; च and; एव
 only; आत्मना by the Self; आत्मानम् the Self; पश्यन् seeing; आत्मनि in the Self; तुष्यति is satisfied.Commentary The verses 20; 21; 22 and 23 must be taken together.When the mind is completely withdrawn from the objects of the senses; supreme peace reigns within the heart. When the mind becomes ite steady by constant and protracted practice of concentration the Yogi beholds the Supreme Self by the mind which is rendered pure and onepointed and attains to supreme satisfaction in the Self within.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+That state in which the mind controlled by the practice of concentration gets settled; in which seeing the Self by the (purified) mind one is satisfied with the Self; in which one realizes some absolute, transcendent bliss which is experienced through the intellect; established in which one does not waver from the Truth; attaining which one thinks of no other acquisition as greater than that; and established in which, one is not perturbed even by great pain—that, one should know, is designated as Yoga, untouched by all contact with pain. That Yoga should be practised with conviction and without depression of spirits.
 </details>
 </details>
 

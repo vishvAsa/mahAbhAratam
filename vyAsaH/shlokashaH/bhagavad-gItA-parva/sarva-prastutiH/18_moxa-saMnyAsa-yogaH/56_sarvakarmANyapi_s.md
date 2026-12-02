@@ -42,6 +42,11 @@ title = "56 सर्वकर्माण्यपि सदा"
 'Pada' means that which is attained. The meaning is that he attains Me.
 \[The idea is that the performance of even those ritualistic actions enjoined for those having the fulfilment of certain desires in view, even these actions, if done without any such desire but only as the worship of the Supreme Person - the have the same effect as the performance of the enjoined daily and occasional rituals to which no effect except the purification of the self is offered by the Sastras.\] Since it is so, therefore:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Doing all works, at all times, with trust reposed in Me, one, through My Grace, wins the eternal infinite State.'
+</details>
 </details>
 
 </div>
@@ -170,11 +175,31 @@ therefore,
 कुर्वाणोऽपीत्यनूद्यते।
 </details>
 
+
 <details><summary>रामरायः - ५६</summary>
 
 सर्वकर्माणीति। सदा सर्वकर्माणि कुर्वाणोऽपि मद्व्यपाश्रयः पुरुषो मत्प्रसादाच्छाश्वतमव्ययं पदमवाप्नोति। यस्येति शेषः। स्व- कर्मणा भगवतोऽभ्यर्चनभक्तियोगस्य ज्ञाननिष्ठायोग्यतारूपसिद्धिप्राप्तिः फलम् , ‘स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः’ इत्युक्त- त्वात्। यस्येश्वराराधनबुद्ध्याऽनुष्ठितस्वकर्मानुष्ठानात्मकभक्तियोगस्य ज्ञाननिष्ठायोग्यतारूपसिद्धिप्राप्तिः फलमित्यर्थः। यदिति। मोक्ष- फलमेवावसानं यस्याः सा ब्रह्मप्राप्तिपर्यवसाना ज्ञाननिष्ठा यन्निमित्ता य एव भक्तियोगो निमित्तं हेतुर्यस्याः सा तथोक्ता। स चेति। ज्ञान- निष्ठायोग्यताप्राप्तिहेतुः, तद्द्वारा ज्ञाननिष्ठाहेतुश्चेत्यर्थः। सर्वकर्माण्यपीत्यपिशब्दादाह—प्रतिषिद्धान्यपीति। किं पुनर्विहितानीत्य-पेरर्थः। कुर्वाण इति। अज्ञ इति भावः। मयि अर्पितः सर्वात्मेति भावो यस्य सः। सर्वात्मेश्वर इति बुद्धियुक्त इत्यर्थः। यद्वा सर्वेषामात्मनां देहेन्द्रियमनोबुद्धीनां ये ये भावा व्यापारास्ते सर्वे मयीश्वरे येनार्पिताः स मय्यर्पितसर्वात्मभावः। ईश्वरार्थमेव मया देहेन्द्रियादिभिस्तानि तानि सर्वाणि कर्माणि क्रियन्ते, न मदर्थमिति निश्चयवानित्यर्थः। अथवा सर्वोऽप्यात्मभावो मनसो भावना मय्यर्पितो येन स तथोक्तः। सर्वात्मना मामेवाश्रित इत्यर्थः। सर्वकर्माणि कुर्वाणस्यापि परमपदाप्ताविदमेव निमित्तं यदीश्वरव्यपाश्रयत्वम्। पदमवाप्नोतीति। ज्ञान- प्राप्तिद्वारेति भावः। न तु साक्षात्। अत एव ‘भक्तियोगः स्तूयते’ इत्युक्तम्। भक्तियोगात् परमपदप्राप्तिरितिवचनं स्तुतिर्हि, साक्षात् तस्मात् तत्प्राप्त्यभावात्। ज्ञानयोगात् परमपदप्राप्तिरिति वचनं तु यथार्थकथनम् , साक्षात् तत्प्राप्तिसम्भवात्। अथवा स्तूयत इत्यस्य कथ्यत इत्येवार्थः। मत्प्रसादाद् भक्तियोगानुष्ठाता परमं पदं प्राप्नोतीत्युक्तत्वात्। भक्तियोगस्येश्वरानुग्रहद्वारा परमपदप्राप्ति\[हेतुत्व\]सम्भ- वादिति। ईश्वरानुग्रहश्च ज्ञानप्रदानलक्षणः। यः कर्मभिः परिशुद्धचित्तः सन् ज्ञानं लभते स ईश्वरेणानुगृहीत इत्यनुमातुं शक् यत्वात्। ‘ईश्वरानुग्रहादेव पुंसामद्वैतवासने’ति ह्युक्तम्। यद्वा मत्प्रसादाच्छाश्वतं पदं प्रत्यगभिन्नं ब्रह्मावाप्नोति जानाति, मदनुग्रहात् तस्य सम्यग्ज्ञानोदयो भवतीत्यर्थः॥५६॥
 
 [[९४२]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Doing continually all actions whatsoever, taking refuge in Me,—by My Grace he reaches the eternal undecaying Abode.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ऽस्वकर्मणा तमभ्यर्च्यऽ इत्यारभ्य ऽविशते तदनन्तरम्ऽइत्यन्तेन ग्रन्थेन मुमुक्षोरीश्वरार्पणबुद्ध्या समनुष्ठितकर्मभिरेव सत्त्वशुद्धिः शुद्धात्मन एव ज्ञानं ज्ञानवत एव मोक्ष इति ज्ञानकर्मणोः साध्यसाधनभावं सर्वशास्त्रप्रसिद्धं निर्द्धारयितुं, कर्मभिश्चिचत्तशुद्धिं शुद्धात्मनो ज्ञानं तस्य फलं मोक्षं च क्रमेण प्रतिपाद्य, अधुना त्वारुरुक्षोर्गृहिरणश्चारूढस्य च यतेश्चोभयोर्मोक्षकैकामनयोर्नित्यं नियमेन कर्तव्यर्थनिर्णयायोत्तरग्रन्थ आरभ्यते । तत्रादौ ज्ञानं मोक्षफलं चित्तशुद्धिं विना न सिध्यति, चित्तशुद्धिश्च स्वकर्मभिरेवेश्वरार्पणबुद्ध्या कृतैर्नतु कामनया, आरुरुक्षोरीश्वरप्रीत्यै कर्मैवावश्यं कर्तव्यमिति बोधयितुं मत्प्रीत्यै कर्माणि कुर्वाणो मत्प्रसादान्मुक्तिं प्राप्नोतीत्याह—
+
+सर्वैति । मद्व्यपाश्रयः योऽहं ऽअग्निर्मूर्धा चक्षुषी चन्द्रसूर्यौऽ इत्युक्तलक्षणः सर्वभूतात्मभूतः सर्वात्मकः परमेश्वरः स एव व्यपाश्रयो भवमुक्त्यै स्वकर्मभिराराधनीयो यस्य स मद्व्यपाश्रयः, खाराध्येषु देवेष्श्वग्न्यादिषु योगे यागीयेषु चरुपुरोडाशस्रुगादिषु च सर्वत्र मद्भावनायुक्तो भूत्वा मुमुक्षुः सर्वकर्माणि सर्वाणि श्रौतानि स्मार्तानि च नित्यानि नैमित्तिकानि च कर्माणि विध्युक्तानि मत्प्रीत्यै श्रद्धया भक्त्या च कुर्वाणः सन् मत्प्रसादान्मम भक्त्याऽनेकजन्मसु समनुष्ठितकर्मभिः संतोषितस्य परमेश्वरस्य प्रसादोऽनुग्रहस्तस्मात्सत्त्वशुद्धिं ज्ञानं च लब्ध्वा अव्ययं वृद्धिक्षयवर्जितं न्यूनाधिकभाववर्जितं सदैवकरूपं शाश्वतं नित्यं पदं मोक्षाख्यं प्राप्नोति । कर्मभिः संतुष्टेश्वरानुग्रहान्मुक्तिं विन्दतीत्यर्थः ।  
+ऽतेषामेवानुकम्पार्थमहमज्ञानजं तमः । नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वताऽ इत्युक्तो बुद्धेरात्मतत्त्वप्रकाशनलक्षणो यो मत्प्रसादस्तेनैकलभ्यो मोक्षो यस्मात्तस्मात् मत्परो भवेत्याह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सर्वैति । मुमुक्षुः सर्वाणि नित्यनैमित्तिककाम्यप्रतिषिद्धकर्माण्यपि सदा कुर्वाणः सन्नहमेव वासुदेवः परमात्मा व्यपाश्रयः आश्रयणीयो यस्य नेहामुत्रफलं स मद्व्यपाश्रयो भूत्वा मत्प्रसादादाविर्भूतचित्तशुद्धिगम्यप्रत्यगभिन्नब्रह्मज्ञानात् शाश्वतमनादित्वाद्व्ययं परमार्थनित्यत्वान्मुमुक्षुकोटिभिः पद्यत इति तद्विष्णोः परमं पदमवाप्नोति, मुक्तो भवतीत्यर्थः ।  
+यत एवमतः त्वमपि सर्वकर्माणि मयि समर्प्य मच्चित्तो भवेत्याह—
 </details>
 </details>
 
@@ -192,6 +217,11 @@ therefore,
 
 ॥18.56॥ उत्तरग्रन्थस्य सङ्गतिं सूचयंस्तात्पर्यमाह -- **पुनरि**ति।
 उपसंहरति; शास्त्रमिति शेषः।
+</details>
+
+<details><summary>Subba Rau</summary>
+
+And always performing all the duties and resting upon Me, he attains to the eternal undecaying goal through My grace.
 </details>
 </details>
 
@@ -293,6 +323,16 @@ If by chance he commits some prohibited actions; still; as in the Ganga
 so My devotee; becoming united with Me; is unaffected by these prohibited actions.Worship of the Lord through ones duties purifies the heart of the aspirant and prepares him for the devotion to knowledge which eventually leads him to the attainment of Selfrealisation. The Yoga of Devotion is eulogised here.All actions Good actions and even the prohibited actions. He who takes shelter in Me; Vaasudeva; the Lord;
 with his whole self centred in Me attains the eternal abode of Vishnu;
 by the grace of the Lord.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Even performing all works always, taking refuge in Me, he attains through My grace the eternal and immutable state.
+</details>
+
+<details><summary>Telang</summary>
+
+Even performing all actions, always depending on me, he, through my favour, obtains the imperishable and eternal seat. Dedicating in thought all actions to me, be constantly given up to me, (placing) your thoughts on me, through recourse to mental abstraction.
 </details>
 </details>
 

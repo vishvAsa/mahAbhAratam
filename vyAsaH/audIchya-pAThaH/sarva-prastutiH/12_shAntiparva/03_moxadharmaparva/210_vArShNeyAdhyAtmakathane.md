@@ -29,6 +29,13 @@ title_full = "210 गुरु-शिष्यके संवादका उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira said, 'Tell me, O sire, of that high yoga by which, O Bharata, I may obtain Emancipation, O foremost of speakers, I desire to know everything about that yoga truly.'
+
+"Bhishma said, 'In this connection is cited the old narrative of the discourse between a preceptor and his disciple on the subject of Emancipation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगं मे परमं तात मोक्षस्य वद भारत।  
@@ -53,6 +60,11 @@ _युधिष्ठिरने कहा—_ वक्ताओंमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There was a regenerate preceptor who was the foremost of Rishis. He looked like a mass of splendour. Possessed of a high soul, he was firm in truth and a complete master of his senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +110,11 @@ _भीष्मजी बोले—_ राजन्! इस विषयम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Once on a time, a disciple of great intelligence and close attention, desirous of obtaining what was for his highest good, touched the preceptor's feet, and standing with joined hands before him, said, If, O illustrious one, thou hast been gratified with the worship I have offered thee, it behoveth thee to solve a great doubt of mine. Whence am I and whence art thou? Tell me this fully. Tell me also what is the final cause.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +163,15 @@ _भीष्मजी बोले—_ राजन्! इस विषयम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Why also, O best of regenerate ones, when the material cause in all beings is the same, their origin and destruction happen in such dissimilar ways? It beseems thee, O thou of great learning, also to explain the object of the declarations in the Vedas (about difference of rites in respect of different classes of men), the meaning of the injunctions of the Smritis and of those injunctions which apply to all cases of men.' [^g12_12_210_2_n1]
+
+[^g12_12_210_2_n1]: The sense is that when all men are equal in respect of their material cause, why are such differences in the srutis and the smritis about the duties of men?
+
+"The preceptor said, 'Listen, O disciple, O thou of great wisdom! This that thou hast asked me is undisclosed in the very Vedas and is the highest subject for thought or discourse.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदेषु चापि यद् वाक्यं लौकिकं व्यापकं च यत्।  
@@ -171,6 +197,11 @@ _भीष्मजी बोले—_ राजन्! इस विषयम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is called Adhyatma and is the most valuable of all branches of learning and of all sacred institutes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु शिष्य महाप्राज्ञ ब्रह्मगुह्यमिदं परम्।  
@@ -191,6 +222,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Vasudeva is the Supreme (cause) of the universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवः परमिदं विश्वस्य ब्रह्मणो मुखम्।  
@@ -210,6 +246,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He is the origin of the Vedas (viz., Om). He is Truth, Knowledge, Sacrifice, Renunciation, Self-restraint, and Righteousness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +274,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Persons conversant with the Vedas know Him as All-pervading, Eternal, Omnipresent, the Creator and the Destroyer, the Unmanifest, Brahma, Immutable. Hear now the story of Him who took his birth in Vrishni's race. A Brahmana should hear of the greatness of that God of gods, viz., Him called Vishnu of immeasurable energy, from the lips of Brahmanas. A person of the royal order should hear it from persons of that order. One who is a Vaisya should hear it from Vaisyas, and a high-souled Sudra should hear it from Sudras. Thou deservest to hear it. Listen now to the auspicious account of Krishna, that narrative which is the foremost of all narratives. Vasudeva is the wheel of Time, without beginning and without end. Existence and Non-existence are the attributes by which His real nature is known.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिदं ब्रह्म वार्ष्णेयमितिहासं शृणुष्व मे।  
@@ -255,6 +301,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The universe revolves like a wheel depending upon that Lord of all beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +334,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O best of men, Kesava, that foremost of all beings, is said to be that which is Indestructible, that which is Unmanifest, that which is Immortal, Brahma, and Immutable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्तदक्षरमव्यक्तममृतं ब्रह्म शाश्वतम् ।  
@@ -310,6 +366,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The highest of the high, and without change or deterioration himself, he created the Pitris, the gods, the Rishis, the Yakshas, the Rakshasas, the Nagas, the Asuras, and human beings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितॄन देवानृषींश्चैव तथा वै यक्षराक्षसान्।  
@@ -336,6 +397,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is He who also created the Vedas and the eternal duties and customs of men. Having reduced everything into non-existence, he once more, in the beginning of a (new) yuga, creates Prakriti (primordial matter).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव वेदशास्त्राणि लोकधर्मांश्च शाश्वतान्।  
@@ -355,6 +421,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As the diverse phenomena of the several seasons appear one after another according to the season that comes, after the like manner creatures start forth into existence at the beginning of every (celestial) yuga. Corresponding with those creatures that start into life is the knowledge of rules and duties that have for their object the regulation of the world's course.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +473,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+At the end of every (celestial) yuga (when universal destruction sets in) the Vedas and all other scriptures disappear (like the rest).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगान्तेऽन्तर्हितान् वेदान् सेतिहासान् महर्षयः।  
@@ -421,6 +497,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence of the grace of the Self-born, the great Rishis, through their penances, first re-acquire the lost Vedas and the scriptures. The Self-born (Brahman) first acquired the Vedas. Their branches called the Angas were first acquired by (the celestial preceptor) Vrihaspati. Bhrigu's son (Sukra) first acquired the science of morality that is so beneficial for the universe.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +523,13 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The science of music was acquired by Narada;
+
+that of arms by Bharadwaja; the history of the celestial Rishis by Gargya: that of medicine by the dark-complexioned son of Atri.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धर्वं नारदो वेद भरद्वाजो धनुर्ग्रहम्।  
@@ -461,6 +549,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Diverse other Rishis, whose names are connected therewith, promulgated diverse other sciences such as Nyaya, Vaiseshika, Sankhya, Patanjala, etc. Let that Brahma which those Rishis have indicated by arguments drawn from reason, by means of the Vedas, and by inferences drawn from the direct evidence of the senses, be adored., Neither the gods nor the Rishis were (at first) able to apprehend Brahma which is without beginning and which is the highest of the high.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +575,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Only the divine creator of all things, viz., the puissant Narayana, had knowledge of Brahma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाद्यं तत्परं ब्रह्म न देवा नर्षयो विदुः।  
@@ -501,6 +599,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From Narayana, the Rishis, the foremost ones among the deities and the Asuras, and the royal sages of old, derived the knowledge of that highest remedy of the cure of sorrow. When primordial matter produces existences through the action of the primal energy, the universe with all its potencies begins to flow from it. From one lighted lamp thousands of other lamps are capable of being lighted.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +645,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the same manner, primordial matter produces thousands of existent things.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीपादन्ये यथा दीपाः प्रवर्तन्ते सहस्रशः।  
@@ -561,6 +669,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In consequence, again, of its infinity primordial matter is never exhausted. From the Unmanifest flows the Understanding determined by acts. The Understanding produces Consciousness. From Consciousness proceeds Space. From Space proceeds Wind. From the Wind proceeds Heat. From Heat proceeds Water, and from Water is produced the Earth.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +700,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These eight constitute primordial Prakriti. The universe rests on them.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +745,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+From those Eight have originated the five organs of knowledge, the five organs of action, the five objects of the (first five) organs, and the one, viz., the Mind, forming the sixteenth, which is the result of their modification.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -674,6 +797,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The ear, the skin, the two eyes, the tongue, and the nose are the five organs of knowledge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रसज्ञाने तु जिह्वेयं व्याहृते वाक् तथोच्यते।  
@@ -715,6 +843,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The two feet, the lower duct, the organ of generation, the two arms, and speech, are the five organs of action.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्वत् सोमगुणा जिह्वा गन्धस्तु पृथिवीगुणः।  
@@ -743,6 +876,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sound, touch, form, taste, and smell are the five objects of the senses, covering all the things. The Mind dwells upon all the senses and their objects. In the perception of taste, it is the Mind that becomes the tongue, and in speech it is the Mind that becomes words. Endued with the different senses, it is the Mind that becomes all the objects that exist in its apprehension. These sixteen, existing in their respective forms, should be known as deities. These worship Him who creates all knowledge and dwells within the body. Taste is the attribute of water; scent is the attribute of earth; hearing is the attribute of space; vision is the attribute of fire or light; and touch should be known as the attribute of the wind. This is the case with all creatures at all times. The Mind, it has been said, is the attribute of existence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनः सत्त्वगुणं प्राहुः सत्त्वमव्यक्तजं तथा।  
@@ -763,6 +901,13 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Existence springs from the Unmanifest (of Prakriti) which, every intelligent person should know, rests in That which is the Soul of all existent beings.
+
+These existences, resting upon the supreme Divinity that is above Prakriti and that is without any inclination for action, uphold the entire universe of mobiles and immobiles. This sacred edifice of nine doors is endued with all these existences.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते भावा जगत् सर्वं वहन्ति सचराचरम्।  
@@ -782,6 +927,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That which is high above them, viz., the Soul, dwells within it, pervading it all over. For this reason, it is called Purusha. The Soul is without decay and not subject to death. It has knowledge of what is manifest and what is unmanifest. It is again all-pervading, possessed of attributes, subtile, and the refuge of all existences and attributes. As a lamp discovers all objects great or small (irrespective of its own size), after the same manner the Soul dwells in all creatures as the principle of knowledge (regardless of the attributes or accidents of those creatures).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +972,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Urging the ear to hear what it hears, it is the Soul that hears. Similarly, employing the eye, it is the Soul that sees. This body furnishes the means by which the Soul derives knowledge. The bodily organs are not the doers, but it is the Soul that is the doer of all acts. There is fire in wood, but it can never be seen by cutting open a piece of wood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -864,6 +1019,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the same manner, the Soul dwells within the body, but it can never be seen by dissecting the body. The fire that dwells in wood may be seen by employing proper means, viz., rubbing the wood with another piece of wood.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -915,6 +1075,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the same manner, the Soul which dwells within the body may be seen by employing proper means, viz., yoga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वप्नयोगे यथैवात्मा पञ्चेन्द्रियसमायुतः ।  
@@ -934,6 +1099,11 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Water must exist in rivers. Rays of light are always attached to the sun. After the same manner, the Soul has a body. This connection does not cease because of the constant succession of bodies that the Soul has to enter. In a dream, the Soul, endued with the fivefold senses, leaves the body and roves over wide areas. After the same manner, when death ensues, the Soul (with the senses in their subtile forms) passes out of one body for entering another. The Soul is bound by its own former acts. Bound by its own acts done in one state of existence, it attains to another state. Indeed, it is led from one into another body by its own acts which are very powerful in respect of their consequences. How the owner of a human body, leaving off his body, enters another, and then again into another, how, indeed, the entire range of beings is the result of their respective acts (of past and present lives), I will presently tell you.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

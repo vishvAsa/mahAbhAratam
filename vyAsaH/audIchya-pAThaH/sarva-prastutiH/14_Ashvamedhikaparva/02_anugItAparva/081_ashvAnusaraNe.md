@@ -29,6 +29,11 @@ title_full = "081 उलूपीका अर्जुनके पूछने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Arjuna said, 'What business brought thee here, O daughter (-in-law) of Kuru's race, and what also is the cause of the arrival on the field of battle of her who is the mother of the ruler of Manipura?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमागमनकृत्यं ते कौरव्यकुलनन्दिनि ।  
@@ -61,6 +66,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Dost thou entertain friendly motives towards this king, O daughter of a snake? O thou of restless glances, dost thou wish good to me too?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् कुशलकामासि राज्ञोऽस्य भुजगात्मजे।  
@@ -81,6 +91,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I hope, O thou of ample hips, that neither I, nor this Vabhruvahana here, have, O beautiful lady, done any injury to thee unconsciously?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् ते पृथुलश्रोणि नाप्रियं प्रियदर्शने।  
@@ -100,6 +115,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Has Chitrangada of faultless limbs, descended from the race of Chitravahana, done thee any wrong?'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +143,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Unto him, the daughter of the prince of snakes answered smilingly, 'Thou hast not offended me, nor has Vabhruvahana done me any wrong; nor this prince's mother who is always obedient to me as a hand-maid. Listen, how all this has been brought about by me. Thou shouldst not be angry with me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाचोरगपतेर्दुहिता प्रहसन्निव ।  
@@ -145,6 +170,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, I seek to gratify thee by bending my head in reverence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे कोपस्त्वया कार्यः शिरसा त्वां प्रसादये।  
@@ -165,6 +195,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O thou of Kuru's race, all this has been done by me for thy good, O puissant one. O mighty-armed Dhananjaya, hear all that I have done. In the great battle of the Bharata princes, thou hadst slain the royal son of Santanu by unrighteous ways. What I have done has expiated thy sin. Thou didst not overthrow Bhishma while battling with thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +227,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He was engaged with Sikhandin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +312,13 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Relying on him as thy help, thou didst compass the overthrow of Santanu's son.
+
+If thou hadst died without having expiated thy sin, thou wouldst then have fallen without doubt into Hell in consequence of that sinful act of thine. Even this which thou hast got from thy son is the expiation of that sin. Formerly, O ruler of Earth, I heard this said by the Vasus while they were in the company of Ganga, O thou of great intelligence.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा हि श्रुतमेतत् ते वसुभिः कथितं मया।  
@@ -313,6 +360,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After the fall of Santanu's son, those deities, viz., the Vasus, coming to the banks of Ganga, bathed in her waters, and calling the goddess of that stream, they uttered these terrible words having the sanction of Bhagirathi herself, viz.,--Santanu's son Bhishma has been slain by Dhananjaya. Verily, O goddess, Bhishma then was engaged with another, and had ceased to fight. For this fault we shall today denounce a curse on Dhananjaya.--To this, the goddess Ganga readily assented, saying,--Be it so!--Hearing these words I became very much afflicted and penetrating into the nether regions represented everything to my sire. Informed of what had happened, my sire became plunged in grief. Repairing to the Vasus, he solicited them for thy sake, repeatedly gratifying them by every means in his power. They then said unto him, 'Dhananjaya has a highly blessed son who, endued with youth, is the ruler of Manipura. He will, standing on the field of battle, cast Dhananjaya down on the Earth. When this will happen, O prince of snakes, Arjuna will be freed from our curse.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +420,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou go back.--Thus addressed by the Vasus, he came back and informed me of what had happened.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,6 +482,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having learnt all this, O hero, I have freed thee from the curse of the Vasus even in this way. The chief of the deities himself is incapable of vanquishing thee in battle. The son is one's own self. It is for this that thou hast been vanquished by him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छेति वसुभिश्चोक्तो मम चेदं शशंस सः।  
@@ -445,6 +507,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I cannot be held, O puissant one, to have committed any fault.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि त्वां देवराजोऽपि समरेषु पराजयेत्।  
@@ -464,6 +531,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+How, indeed, wouldst thou hold me censurable?'--Thus addressed (by Ulupi), Vijaya became cheerful of heart and said unto her, 'All this that thou hast done, O goddess, is highly agreeable to me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +558,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After this, Jaya addressed his son, the ruler of Manipura, and said unto him in the hearing of Chitrangada, the daughter (-in-law) of Kuru's house, the Horse-sacrifice of Yudhishthira will take place on the day of full moon in the coming month of Chaitra.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +591,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Come there, O king, with thy mother and thy counsellors and officers.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्याश्वमेधः परिचैत्रीं भविष्यति ॥ २३ ॥  
@@ -540,6 +622,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by Partha, king Vabhruvahana of great intelligence, with tearful eyes, said these words to his sire, 'O thou that art conversant with every duty, I shall certainly repair, at thy command, to the great Horse-sacrifice, and take upon myself the task of distributing food among the regenerate ones.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +668,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For, however, showing thy grace towards me, thou enter thy own city with thy two wives.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम त्वनुग्रहार्थाय प्रविशस्व पुरं स्वकम्।  
@@ -601,6 +693,13 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let no scruple, be thine as regards this, O thou that art fully acquainted with every duty.
+
+O lord, having lived for one night in thy own mansion in happiness, thou mayst then follow the steed, O foremost of victorious warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उषित्वेह निशामेकां सुखं स्वभवने प्रभो।  
@@ -620,6 +719,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ape-bannered son of Kunti, thus addressed by his son, answered the child of Chitrangada, saying 'Thou knowest, O mighty-armed one, what vow I am observing.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +765,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+O thou of large eyes, till the termination of this my vow, I cannot enter thy city. O foremost of men, this sacrificial horse wanders at will. (I have to follow it always.) Blessings on thee! I must go away. Place I have none wherein to rest for even a short while.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाकामं व्रजत्येष यज्ञियाश्वो नरर्षभ।  
@@ -680,6 +789,11 @@ _अर्जुन बोले—_ कौरव्य नामके कु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The son of the chastiser of Paka then, duly worshipped by his son and obtaining the permission of his two wives, left the spot and proceeded on his way.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

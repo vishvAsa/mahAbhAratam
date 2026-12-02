@@ -54,6 +54,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sanjaya said, "When the combatants of both armies, strong in number, were thus disposed in battle array, all those unretreating heroes, O Bharata, set their heart upon the region of Brahma. In course of the general engagement that followed, the same class of combatants did not fight with the same class of combatants.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यनीकमनीकेन समसज्जत संकुले।  
@@ -74,6 +79,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Car-warriors fought not with car-warriors, or foot-soldiers with foot-soldiers, or horsemen with horsemen, or elephant-warriors with elephant-warriors.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वा नाश्वैरयुध्यन्त गजा न गजयोधिभिः।  
@@ -93,6 +103,13 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On the other hand, O monarch, the combatants fought with one another like mad men. Great and dreadful was the calamity that overtook both the armies. In that fierce slaughter when elephants and men spread themselves on the field, all distinctions between them ceased, for they fought indiscriminately. [^g6_6_119_1_n1]
+
+[^g6_6_119_1_n1]: The Bengal texts read Evam etc.; the Bombay reading is samam, I adopt the former reading. "Set their hearts upon the region of Brahma," i.e., fought on, resolved to win the highest heaven by bravery or death in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +138,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then Salya and Kripa, and Chitrasena, O Bharata, and Dussasana, and Vikarna, those heroes mounted on their bright cars, caused the Pandava host to tremble.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षये तस्मिन् महारौद्रे निर्विशेषमजायत।  
@@ -142,6 +164,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Slaughtered in battle by those high-souled warriors, the Pandava army began to reel in diverse ways, O king, like a boat on the waters tossed by the wind.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +210,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As the wintry cold cuts kine to the quick, so did Bhishma cut the sons of Pandu to the quick.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तव सैन्यस्य पार्थेन च महात्मना।  
@@ -203,6 +235,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards thy army also, many elephants, looking like newly-risen clouds, were felled by the illustrious Partha. And many foremost of warriors too were seen to be crushed by that hero. And struck with arrows and long shafts in thousands, many huge elephants fell down, uttering frightful shrieks of pain. And the field of battle looked beautiful, strewn with the bodies, still decked with ornaments of high-souled warriors deprived of life and with heads still decked with ear-rings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +267,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in that battle, O king, which was destructive of great heroes, when Bhishma and Dhananjaya the son of Pandu put forth their prowess, thy sons, O monarch, beholding the grandsire exert himself vigorously, approached him, with all their troops placed ahead. Desirous of laying down their lives in battle and making heaven itself their goal, they approached the Pandavas in that battle, which was fraught with great carnage. The brave Pandavas also, O king, bearing in mind the many injuries of diverse kinds inflicted upon them before by thee and thy son, O monarch, and casting off all fear, and eager to win the highest heavens, cheerfully fought with thy son and the other warriors of thy army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +395,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Then the generalissimo of the Pandava army, viz., the mighty car-warrior Dhrishtadyumna, addressing his soldiers, said, 'Ye Somakas, accompanied by the Srinjayas, rush ye at Ganga's son.' Hearing those words of their commander the Somakas and the Srinjayas, though afflicted with showers of arrows, rushed at the son of Ganga.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेनापतिवचः श्रुत्वा सोमकाः सृञ्जयाश्च ते ॥ १८ ॥  
@@ -378,6 +425,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus attacked, O king, thy sire Bhishma, influenced by wrath, began to fight with the Srinjayas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +459,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In days of old, O sire, the intelligent Rama had imparted to Bhishma of glorious achievements that instruction in weapons which was so destructive of hostile ranks.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +503,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Relying on that instruction and causing a great havoc among the troops of the foe, that slayer of hostile heroes, viz., the old Kuru grandsire Bhishma, day after day, slew ten thousand warriors of the Ratha. On the tenth day, however, O bull of Bharata's race, Bhishma, single-handed, slew ten thousand elephants. And then he slew seven great car-warriors among the Matsyas and the Panchalas. In addition to all this, in that dreadful battle five thousand foot-soldiers, and one thousand tuskers, and ten thousand steeds, were also slain by thy sire, O king, through skill acquired by education.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तु दशमे प्राप्ते दिवसे भरतर्षभ।  
@@ -483,6 +545,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then having thinned the ranks of all the kings, he slew Satanika, the dear brother of Virata. And the valiant Bhishma, having slain Satanika in battle, felled, O king, full one thousand Kshatriyas with his broad-headed shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वमहीपानां क्षपयित्वा वरूथिनीम् ॥ २६ ॥  
@@ -514,6 +581,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Besides these, all the Kshatriyas of the Pandava army who followed Dhananjaya, as soon as they approached Bhishma, had to go to Yama's abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्विग्नाः समरे योधा विक्रोशन्ति धनंजयम् ॥ २८ ॥  
@@ -542,6 +614,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Covering the Pandava host from every side with showers of arrows, Bhishma stayed in battle at the head of the Kaurava army.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +660,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Achieving the most glorious feats on the tenth day, as he stayed between the two armies, bow in hand, none of the kings, O monarch, could even look at him, for he then resembled the hot mid-day Sun in the summer sky.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैनं पार्थिवाः केचिच्छक्ता राजन् निरीक्षितुम्।  
@@ -603,6 +685,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As Sakra scorched the Daitya host in battle, even so, O Bharata, did Bhishma scorch the Pandava host.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा दैत्यचमूं शक्रस्तापयामास संयुगे।  
@@ -622,6 +709,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding him thus put forth his prowess, the slayer of Madhu, viz., the son of Devaki, cheerfully addressing Dhananjaya, said, 'There, Bhishma, the son of Santanu, stayeth between the two armies.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -663,6 +755,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Slaying him by putting forth thy might, thou mayst win victory. There, at that spot, whence he breaketh our ranks, check him, putting forth thy strength. O lord, none else, save thee, ventureth to bear the arrows of Bhishma.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलात् संस्तम्भयस्वैनं यत्रैषा भिद्यते चमूः।  
@@ -683,6 +780,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus urged, the ape-bannered Arjuna at that moment made Bhishma with his car, steeds, and standard, invisible by means of his arrows.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् क्षणे राजंश्चोदितो वानरध्वजः।  
@@ -702,6 +804,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That bull, however, among the foremost of Kurus, by means of his own arrowy showers, pierced those showers of shafts shot by the son of Pandu.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -749,6 +856,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then the king of the Panchalas the valiant Dhrishtaketu, Bhimasena the son of Pandu, Dhrishtadyumna of Prishata's race, the twins (Nakula and Sahadeva), Chekitana, and the five Kaikaya brothers, and the mighty-armed Satyaki and Subhadra's son, and Ghatotkacha, and the (five) sons of Draupadi, and Sikhandin, and the valiant Kuntibhoja, and Susarman, and Virata, these and many other powerful warriors of the Pandava army, afflicted by the shafts of Bhishma, seemed to sink in an ocean of grief, Phalguni, however, rescued them all.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पञ्चालराजश्च धृष्टकेतुश्च वीर्यवान्।  
@@ -775,6 +887,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then Sikhandin, taking up a mighty weapon and protected by Kiritin, rushed impetuously towards Bhishma alone.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शिखण्डी वेगेन प्रगृह्य परमायुधम्।  
@@ -794,6 +911,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The unvanquished Vibhatsu then, knowing what should be done after what, slew all those that followed Bhishma, and then himself rushed at him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -815,6 +937,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Satyaki, and Chekitana, and Dhristadyumna of Prishata's race, and Virata, and Drupada, and the twin sons of Madri by Pandu, all protected by that firm bowman (viz., Arjuna) rushed against Bhishma alone in that battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -842,6 +969,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And Abhimanyu, and the five sons of Draupadi also, with mighty weapons upraised, rushed against Bhishma in battle.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -895,6 +1027,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+All those firm bowmen, unretreating from battle, pierced Bhishma in diverse parts of his body with well-aimed shafts.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधूय तान् बाणगणान् ये मुक्ताः पार्थिवोत्तमैः ॥ ४८ ॥  
@@ -921,6 +1058,13 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Disregarding all those shafts, large in number, shot by those foremost of princes belonging to the Pandava host, Bhishma of undepressed soul penetrated into the Pandava ranks. And the grandsire baffled all those arrows, as if sporting the while.
+
+Frequently looking at Sikhandin the prince of the Panchalas with a laugh, he aimed not a single arrow at him, recollecting his femininity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -957,6 +1101,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+On the other hand, he slew seven great car-warriors belonging to Drupada's division. Then confused cries of woe soon arose amongst the Matsyas, the Panchalas, and the Chedis, who were together rushing at that single hero.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जघान द्रुपदानीके रथान् सप्त महारथः।  
@@ -984,6 +1133,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With large numbers of foot-soldiers and steeds and cars, and with showers of arrows, O scorcher of foes, they overwhelmed that single warrior, viz., Bhishma the son of Bhagirathi, that scorcher of foes, like the clouds overwhelming the maker of day.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1013,6 +1167,11 @@ _संजय कहते हैं—_ भरतनन्दन! दोनो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then in that battle between him and them, which resembled the battle between the gods and the Asuras in days of old, the diadem-decked (Arjuna), placing Sikhandin before him, pierced Bhishma (repeatedly).'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

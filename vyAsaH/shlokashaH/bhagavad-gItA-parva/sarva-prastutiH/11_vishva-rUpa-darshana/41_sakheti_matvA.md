@@ -42,6 +42,11 @@ title = "41 सखेति मत्वा"
 
 11.41 - 11.42 Infinite power, boundless valour, being the Inner Self of everything, being the creator etc., these constitute Your majesty. Being ignorant of this, and considering You only as a friend, and out of conseent love, or negligence born of life-long familiarity, whatever has been said rudely, without showing courtesy, such as 'O Krsna, O Yadava, O Comrade'; and whatever disrespect has been shown to You in jest, while playing or resting, while sitting or eating, while alone or in the sight of others - for all these I beseech forgiveness of You who are in incomprehensible.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'What, by mistake or from love, might in rashness,—thinking Thee Friend, and ignorant of this Thy Majesty—have been said by Me in calling Thee 'O Krishna! O Yādava!'
+</details>
 </details>
 
 </div>
@@ -124,6 +129,7 @@ would be in the same gender.
 हे यादव हे सखे इति।
 </details>
 
+
 <details><summary>रामरायः - ४१</summary>
 
 सखेति। अपराद्ध इति। अपराधं कृतवानस्मि। इदमित्यस्य महिमानमित्यस्य च क्लीबपुंस्त्वभेदेन भिन्नलिङ्गत्वादाह— वैयधिकरण्येनेति। इदम् विश्वरूपं तव त्वदीयं भवति। तं विश्वरूपत्वाख्यं महिमानमजानतेति इदम्महिमपदयोः वैयधिकरण्येन सम्बन्धः। तवेदं विश्वरूपं तदेव महिमानमिति व्यस्तरूपके तु सामानाधिकरण्यमपि सिध्येदेवेति बोध्यम्। तवेदं महिमानमजानता मया सखेति मत्वा प्रमादात् प्रणयेन वाऽपि प्रसभं हे कृष्ण! हे यादव! हे सखे
@@ -131,6 +137,22 @@ would be in the same gender.
 इदम्महिमशब्दयोरेकाश्रयवृत्तित्वम्। इमं महिमानमिति पदयोः विशेषणविशेष्यभावेनान्वय इति यावत्। प्रमादोऽनवधानता, चित्तैकाग्र्याभाव इत्याह— विक्षिप्तचित्ततेति। प्रविलम्भो वञ्चना। मया यदुक्तमिति कर्मणिप्रयोगं कर्तरिप्रयोगेण विनिमयति— यदुक्तवानस्मीति। अहमिति शेषः॥ ४१॥
 
 [[५४४]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Whatever was rashly said by me from carelessness or love, addressing Thee as "O Krishna, O Yâdava, O friend," looking on Thee merely as a friend, ignorant of this Thy greatness,—in whatever way I may have insulted Thee for fun while at play, on bed, in an assembly, or at meals, when alone, O Achyuta, or in company—that I implore Thee, Immeasureable, to forgive.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सखेति द्वाभ्याम् । तवाऽपरिमिततेजोबलवीर्यसमग्रैश्वर्यसंपन्नस्य सर्वोत्तमस्य सृष्ट्यादिकर्तुः परमेश्वरस्य इदं परिदृश्यमानं महिमानं विश्वात्मकं स्वरूपमजानताऽज्ञातवता मया ममायं सखा स्निग्ध इति मातुलेय इति च मत्वा हे कृष्ण हे यादव हे सखेति प्रमादाद्वा प्रणयेन स्नेहेन वांपि प्रसभं हठादुच्चावचं वचनं यद्यदुक्तं तत्सर्वं क्षामये क्षम्यतामिति प्रार्थय इत्युत्तरेण संवन्धः । अत्र हे सखेति संधिराष्र्षः । महिमानं तवेदमिति प्रचुरः पाठः । तवेममिति पाठान्तरमप्यस्ति । तवेदं महिमानमितीदंपदस्य महिमानमित्यस्य च कन्येयं कुलभूषणमितिवल्लिङ्गव्यत्ययेन सामानाधिकरण्यम् । इदंशब्दस्य पुंलिङ्गत्वेन विचारः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सखेति । सखा समानवयस्कः त्वमसीति मत्वा प्रसभं हठात् तवेदं विश्वरूपं महिमानमकुण्ठितक्रियाज्ञानेच्छाशक्तिवैभवं चाजानता ऽज्ञानिना मूढेन मया प्रमादात् विक्षिप्तचेतोनिमित्तात् प्रणयेन स्नेहपरवशतो विस्रम्भेणापि वा हे कृष्ण हे यादव हे सखेति यदुक्तं तत्क्षामय इत्युत्तरेणान्वयः ।  
+विहारादौ यन्मयोक्तं तदपि सोढव्यमित्याह—
 </details>
 </details>
 
@@ -148,6 +170,11 @@ would be in the same gender.
 
 ॥11.41॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Thinking Thee but a friend, what might have been said without reverence calling Thee, 'O Krishna, Yâdava, O friend,'—by me not knowing Thy glory, this error from carelessness or even through love.
+</details>
 </details>
 
 </div>
@@ -163,6 +190,14 @@ would be in the same gender.
 <details><summary>शङ्करनारायणः</summary>
 
 11.41 Sri Abhinavagupta did not comment upon this sloka.
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+सखेति मत्वा प्रसभं यदुक्तं  
+हे कृष्ण हे यादव हे सखे च ।  
+अजानता महिमानं तवेमं  
+मया प्रमादात् प्रणयेन वापि ॥ ४३ ॥
 </details>
 </details>
 
@@ -243,6 +278,16 @@ addressing Thee as O Krishna! O Yadava! O Friend! regarding Thee merely as a fri
 whatever; उक्तम् said; हे कृष्ण O Krishna; हे यादव O Yadava; हे सखा O friend; इति thus; अजानता unknowing; महिमानम् greatness; तव Thy; इदम्
 this; मया by me; प्रमादात् from carelessness; प्रणयेन due to love; वा
 or; अपि even.No Commentary.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Whatever I, not knowing the greatness and this form of Yours, may have said to You importunately, out of ignorance or affection, addressing You as, O Krishna, O Yādava, O friend, regarding You as my friend, and in whatever way you may have been slighted out of fun at sport, in bed, on the seat, or in eating, either alone or in company—all that, O Achyuta, I entreat You, the incomprehensible one, to forgive.
+</details>
+
+<details><summary>Telang</summary>
+
+Whatever I have said contemptuously,--for instance, 'O Krishna!' 'O Yâdava!'
 </details>
 </details>
 

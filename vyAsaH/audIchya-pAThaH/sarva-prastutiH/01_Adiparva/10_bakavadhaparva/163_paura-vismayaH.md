@@ -35,6 +35,11 @@ title_full = "163 बकासुरके वधसे राक्षसों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Vaka-vadha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भग्नपार्श्वाङ्गो नदित्वा भैरवं रवम्।  
@@ -63,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said 'Then Vaka, huge as a mountain, thus broken (on Bhima's knee), died, uttering frightful yells. Terrified by these sounds, the relatives of that Rakshasa came out, O king, with their attendants.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +117,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhima, that foremost of smiters, seeing them so terrified and deprived of reason, comforted them and made them promise (to give up cannibalism), saying, 'Do not ever again kill human beings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +169,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If ye kill men, ye will have to die even as Vaka.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा भीमबलोद्भूतं बकं विनिहतं तदा।  
@@ -198,6 +218,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Those Rakshasas hearing this speech of Bhima, said, 'So be it,' and gave, O king, the desired promise. From that day, O Bharata, the Rakshasas (of the region) were seen by the inhabitants of that town to be very peaceful towards mankind. Then Bhima, dragging the lifeless cannibal, placed him at one of the gates of the town and went away unobserved by any one. The kinsmen of Vaka, beholding him slain by the might of Bhima, became frightened and fled in different directions.
+
+"Meanwhile Bhima, having slain the Rakshasa, returned to the Brahmana's abode and related to Yudhishthira all that had happened, in detail. The next morning the inhabitants of the town in coming out saw the Rakshasa lying dead on the ground, his body covered with blood. Beholding that terrible cannibal, huge as a mountain cliff, thus mangled and lying on the ground, the hair of the spectators stood erect.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +274,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Returning to Ekachakra, they soon gave the intelligence. Then, O king, the citizens by thousands accompanied by their wives, young and old, all began to come to the spot for beholding the Vaka and they were all amazed at seeing that superhuman feat.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकचक्रां ततो गत्वा प्रवृत्तिं प्रददुः पुरे।  
@@ -270,6 +302,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Instantly, O monarch, they began to pray to their gods.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रगणयामासुः कस्य वारोऽद्य भोजने।  
@@ -290,6 +327,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Then they began to calculate whose turn it had been the day before to carry food to the Rakshasa. And ascertaining this, they all came to that Brahmana and asked him (to satisfy their curiosity).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं पृष्टः स बहुशो रक्षमाणश्च पाण्डवान्।  
@@ -309,6 +351,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus asked by them repeatedly, that bull among Brahmanas, desirous of concealing the Pandavas, said these words unto all the citizens, 'A certain high-souled Brahmana, skilled in mantras, beheld me weeping with my relatives after I had been ordered to supply the Rakshasa's food.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +382,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Asking me the cause and ascertaining the distress of the town, that first of Brahmanas gave me every assurance and with smiles said, 'I shall carry the food for that wretched Rakshasa today.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिपृच्छ्य स मां पूर्वं परिक्लेशं पुरस्य च।  
@@ -354,6 +406,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do not fear for me.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +432,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Saying this he conveyed the food towards the forest of Vaka. This deed, so beneficial unto us all, hath very certainly been done by him.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तदन्नमुपादाय गतो बकवनं प्रति।  
@@ -394,6 +456,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then those Brahmanas and Kshatriyas (of the city), hearing this, wondered much. And the Vaisyas and the Sudras also became exceedingly glad, and they all established a festival in which the worship of Brahmanas was the principal ceremony (in remembrance of this Brahmana who had relieved them from their fears of Vaka).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

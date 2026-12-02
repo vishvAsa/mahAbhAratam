@@ -46,6 +46,11 @@ title = "20 इति गुह्यतमम्"
 
 15.20 Thus, this Sastra, the most mysterious of all mysteries and which teaches My aspect as the Supreme Person, has been imparted to you by Me, as you are worthy to receive it because you are sinless. By understanding this, a man will become truly wise and will have fulfilled his duty. Whatever wisdom has to be cultivated for attaining Me, all that should be taken as cultivated and that whatever duty has to be fulfilled in that connection - all that is to be taken as fulfilled by knowing this (the Purusottama Vidya). He gets all spiritual fulfilment by this knowledge, except the direct vision of Purusottama. \[Probably the idea is that direct vision comes only when the body falls at the end of the antum of Karma that has brought it into existence. Before that only the state of the Sthitaprajna can be attained. The thin veil of residual Karma still stands in the way.\]
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Thus is this most Occult Science unfolded by Me, O Sinless! Knowing it Bhārata! one shall become wise and shall have accomplished all his work.'
+</details>
 </details>
 
 </div>
@@ -184,6 +189,7 @@ therefore, O scion of the Bharata dynasty, you have achieved your Goal!
 गताः॥4॥ ,
 </details>
 
+
 <details><summary>रामरायः - २०</summary>
 
 इतीति। हे अनघ! इतीदं गुह्यतमं शास्त्रं मयोक्तम्। हे भारत! मुमुक्षुरेतद्बुद्ध्वा बुद्धिमान् कृतकृत्यश्च स्यात्। मोक्षः फलं यस्य तन्मोक्षफलम्। ननु गीताशास्त्रे असमाप्ते सत्येव कथमुक्तम् ‘इति शास्त्र’मितीत्यत आह— यद्यपीति। ननु कथमस्याध्यायस्यैकस्य शास्त्रत्वम्? अत आह—सर्वो हीति। क्षराक्षरपरमात्मव्यतिरिक्तगीताशास्त्रार्थाभावादिति भावः। इह अस्मिन्नध्याये। कुतः परिसमाप्तः? अत आह— यस्तमिति। समूलसंसारविद एव वेदार्थवित्त्वाद् वेदार्थस्य समूलसंसारस्येहोक्तत्वाच्चेति भावः। कारणान्तरमाह— वेदैश्चेति। सर्ववेदवेद्यस्य सर्ववेदार्थभूतस्य परमात्मन इह प्रतिपादितत्वादिति भावः। तव निष्पापत्वादेतच्छ्रवणं जातमित्याह— हे अनघेति। यथादर्शितार्थं यथोक्तार्थकमित्यर्थः। दर्शितमर्थमनतिक्रम्येति वा। बुद्धिमान् सदसद्विवेकशालीत्यर्थः, पण्डित इति यावत्। अनात्मविवेकेनात्मविऊदिति परमार्थः। अन्यथेति। एतच्छास्त्रमविदित्वेत्यर्थः। एतच्छास्त्रार्थमन्यथा विदित्वेति वा। विशिष्टजन्म सद्वंशः। ब्राह्मणेनेति। संन्यासिनेत्यर्थः। ‘ब्राह्मणस्य विजानतः’ इत्यत्र तथा व्याख्यातत्वादाचार्यैः। संन्यासिनामेव गीताशास्त्रे ऽधिकाराच्च। यत्कर्तव्यमिति। स्वाश्रमविहितं कर्मेत्यर्थः। यद्वा संन्यासाश्रमस्वीकारात् प्राग् यत् कर्तव्यं यज्ञादिकमस्ति, तत् सर्वं संन्यासाश्रमं स्वीकृत्य प्रकृतशास्त्रार्थवेदने सति तेन कृतमेव भवतीत्यर्थः। 
@@ -204,6 +210,26 @@ therefore, O scion of the Bharata dynasty, you have achieved your Goal!
 
 [[८०६]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Thus, this most Secret Science has been taught by Me, O sinless one; on knowing this, (a man) becomes wise, O Bhârata and all his duties are accomplished.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+इतीति । इत्येवंप्रकारेण मयोक्तमिदमेतच्छास्त्रं निर्विशेषं परं तत्त्वं शास्ति बोधयतीति शास्त्रं पञ्चदशाध्यायरूपं गुह्यतमं ब्रह्मस्वरूपप्रतिपादनपरत्वादत्यन्तगोप्यं यस्मैकस्मैचिदनधिकारिणे दुष्टायासुरसंपत्तिमते न वक्तव्यं न श्रावयितव्यं च । यः कश्चित् ब्राह्मणादिः शुभाचारनिरतः सुशीलः सर्वैषणावैमुख्येन मोक्षैककामो भवति स एतत् पञ्चदशाध्यायरूपं शास्त्रं तत्प्रतिपादितमर्थं सद्गुरोरनुग्रहाद्बुद्धा सम्यग् ज्ञात्वा । बुद्धिमान् ब्रह्मैवाहमिति ज्ञानमेवात्र बुद्धिशब्दार्थस्तद्वान् ब्रह्मज्ञानसंपन्नस्तत्फलवांश्च स्यात् । कृतकृत्यश्च स्यात्कृत्यं ब्राह्मणादेः शुद्धात्मनो यत् कर्तव्यमग्निहोत्राद्यश्वमेधान्तमौपासनादीशानानल्पन्तं यच्चान्यच्छ्रौतं स्मार्तं च कर्म तत्सर्वं कृतमनेन ब्रह्मविदेति कृतकृत्यः सर्वकर्मानुष्ठाता स्यात् । सर्वात्मनि ब्रह्मणि विज्ञाते विदुषा सर्ववेदशास्त्रपुराणेतिहासागमप्रसिद्धं सर्वं कृतं भवति तज्जन्यसुखं सर्वमनुभूतं च भवति । ब्रह्मानन्दे सर्वानन्दानामन्तर्भावात् । ऽएतस्यैवानन्दस्यान्यानि भूतानि मात्रामुपजीवन्तिऽ इति श्रुतेः । तस्माद्ब्रह्मविदेव कृतार्थ इति सिद्धम् ।  
+ॐ सत्वादिगुणत्रयातिक्रमणाय यन्निष्ठा कर्तव्या तस्य निर्विशेषस्य परस्य ब्रह्मणः स्वरूपं तद्वेदनप्रकारं ज्ञानं तत्फलं च विदेहकैवल्यं प्रतिपाद्याधुना ऽयो मामेवमसंमूढो जानाति पुरुषोत्तमम्ऽ इत्यसंमूढस्यैव पुरुषोत्तमस्वरूपवेदनाधिकार इत्यधिकारिणो योगिनो मुमुक्षोरसंमोहत्वसिद्धये दैवी संपत्संपादनीया त्वासुरसंपद्वर्जनीयेति संपद्वोभयोः स्वरूपप्रदर्शनाय षोडशाध्याय आरभ्यते । तत्रादौ तयोरुभयोः संपदोर्देवसंपद एव मोक्षसाधनत्वेनोत्तमत्वादेतस्या एव मुमुक्षोरुपादेयत्वाच्च प्रथमं दैवीं संपदं प्रतिपादयितुं श्रीभगवानुवाच —
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+इति श्रीमद्भगवद्गीतासु० पुरुषोत्तमयोगो नाम पञ्चदशो ऽध्यायः ।  
+इतीति । हे अनघ ! इत्येवमुक्तप्रकारेणैतत् गुह्यतममनधिकारिष्वत्यन्तमेव गोपनीयत्वात् । किं तत् ? शास्त्रं गीताशास्त्रस्यास्मिन्नध्याये संक्षेपेणोक्तत्वात् ‘यस्तं वेद स वेदवित्’ ‘वेदैश्च सर्वैरहमेव वेद्यः’ इत्यादिना सर्ववेदान्तार्थस्य चात्रैव परिसमाप्तत्वादिदमेव पुरुषोत्तमाध्यायाख्यं शास्त्रमिति सर्वज्ञेन मयोक्तम् । हे भारत ! यथा मया प्रकटितमेतच्छास्त्रमर्थतो यः कश्चन वा यथावद्बुद्ध्वा प्रत्यक्परैक्यविषयकबुद्धिर्ज्ञानं तद्वान् बुद्धिमान् कृतं कृत्यं कर्तव्यं येन सः कृतकृत्यश्च स्यात् । प्रत्यगभेदेन भगवत्तत्त्वे विदिते ब्राह्मण्यपदं प्रतिपन्नेन यत्कर्तव्यं तत्सर्वं कृतं भवेदिति भावः । ‘सर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यते’ इत्युक्तत्वात् । यतः त्वमेतच्छास्त्रं श्रुतवानसि अतः कृतार्थो भवसि । इतिशब्दः अध्यायपरिसमाप्त्यर्थः ।  
+संछियाश्वत्थमधुना तन्मूलज्ञानखड्गतः । यतयो यत्पदं यातास्तन्मे दिशतु मङ्गलम् ॥  
+इति श्रीमद्भगवद्गीताऽर्थप्रकाशिकायां पञ्चदशो ऽध्यायः ॥ दैवीं संपदमाश्रित्य यस्त्यजेदासुरों श्रियम् । तस्य ज्ञानाधिकारः स्यादित्याख्यातुमुपक्रमः ॥  
+पूर्वाध्यायान्ते ऽगुह्यतमं शास्त्रम्ऽ ऽएतद्बुद्ध्वा बुद्धिमान्स्यात्ऽ इत्युक्तम् । तत्रैतत्तत्त्वं को बुध्यति को वा न बुध्यतीत्यपेक्षायां तत्त्वज्ञानाधिकार्यनधिकारिविवेचनार्थं नवमाध्याये प्राणिनां प्रकृतयो दैव्यासुरी राक्षसी चेति त्रिधा सूचिताः । तासां मध्ये राक्षसीमासुरीं चेति प्रकृतिद्वयमुन्मूल्य दैवीं प्रकृतिं यो भजति स एव मत्प्रापकज्ञानाधिकारी नान्य इति प्रतिपादयितुं षोडशाध्यायं श्रीभगवानुवाच । तत्रादौ दैवीं संपदमाह— अभयमिति त्रिभिः ।
+</details>
 </details>
 
 </div>
@@ -219,6 +245,11 @@ therefore, O scion of the Bharata dynasty, you have achieved your Goal!
 <details><summary>जयतीर्थः</summary>
 
 ॥15.20॥ Sri Jayatirtha did not comment on this sloka.
+</details>
+
+<details><summary>Subba Rau</summary>
+
+Such the greatest secret, this Sastra has been imparted by Me, O sinless one ; having known this one may become wise and be accomplished of his purpose, O Bharata.
 </details>
 </details>
 
@@ -321,6 +352,44 @@ therefore, O scion of the Bharata dynasty, you have achieved your Goal!
 (who has) accomplished all the duties; च and; भारत O Bharata.Commentary Guhyatamam Most profound secret.Buddhiman means here a knower of the Self or Atmart.The knowledge of the Self which gives emancipation from the round of birth and death; and freedom from the bonds of Karma is eulogised in this verse. If this most profound teaching is rightly understood; known or realised; it makes a man wise and gives him illumination. After this there is nothing left for him to know or strive for. He has reached the goal of life or the aim of human existence. He has arrived at the end of his journey. His endeavour for Selfrealisation is over. He has attained perfection. He has complete knowledge of the Supreme Being. He gets Brahma Jnana. He moves in the consciousness of the Divine. He beholds the Self everywhere. He lives in Brahman. He regards all activities as His divine play.When one realises Brahman; he has discharged all the duties of life. He is liberated from the bonds of Karma. He becomes a Jivanmukta or illumined sage who has transcended the bodyconsciousness; the three alities of Nature; the three states of consciousness (wakeful state; dream and deep sleep); the pairs of opposites and the cycle of birth and death. He knows fully well that rirth has been destroyed; that what has to be done has been accomplished; that lifes highest goal has been reached and that he has nothing more to do or to learn. He has understood the profound mystery of life -- the riddle of this universe. He is a Sarvavit or allknower.The whole of the Gita is called science; yet the fifteenth discourse alone is here declared as the science for the sake of eulogising it. The fifteenth discourse contains the intessence of the Gita; the Upanishads and the Vedas. This is the butter churned from the milk of the Vedas. It has been said that; He who knows the peepul tree knows the Veda (XV.1). The Lord has also said; It is I Who am to be known by all the Vedas (XV.15). Only when a man knows this science as taught above does he become wise -- but not otherwise. Whatever duty a Brahmana of the highest birth has to do; all that has been doen when one attains the knowledge of the Self. All actions in their entirety culminate in knowledge (IV.33). This is the fulfilment of the birth;
 particularly of a Brahmana because the twicorn accomplishes all his duties only by attaining to this; but not otherwise; says Manu Smriti.As you have heard from Me this truth about the Supreme Being; you are a happy man and you have done all your duties you have attained Selfrealistion.By using the words Anagha and Bharata; Lord Krishna hints that even when an ordinary man who knows this fifteenth discourse can attain knowledge of the Self and become a Kritakritya; then what to say of Arjuna who was sinless and who was born in a noble family with divine attributes The Lord; by using the word Anagha; also indicates that the Guru who is a knower of Brahman should instruct the most profound secret
 (the science of the Self) only to alified persons who are free from impurities of the heart or tossing of the mind; who are calm and endowed with the four means of salvation. The man of impure mind will not be able to grasp the truth. The sinful man with his perverted intellect will distort the truth and thus pave the way for the destruction of himself and his followers.Thus in the Upanishads of the glorious Bhagavad Gita; the science of the Eternal; the scripture of Yoga; the dialogue between Sri Krishna and Arjuna; ends the fifteenth discourse entitledThe Yoga of the Supreme Spirit. ,,
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Thus this most secret doctrine has been expounded by Me, O sinless one. Knowing this, one becomes wise, and accomplished are all his duties, O descendant of Bharata.
+</details>
+
+<details><summary>Telang</summary>
+
+Thus, O sinless one! have I proclaimed this most mysterious science. He who knows this, has done all he need do, and he becomes possessed of discernment. [^telang_15_p1_n1] [^telang_15_p1_n2] [^telang_15_p1_n3] [^telang_15_p1_n4] [^telang_15_p1_n5] [^telang_15_p1_n6] [^telang_15_p1_n7] [^telang_15_p1_n8] [^telang_15_p1_n9] [^telang_15_p1_n10] [^telang_15_p1_n11] [^telang_15_p1_n12] [^telang_15_p1_n13] [^telang_15_p1_n14]
+
+[^telang_15_p1_n1]: Cf. Kathopanishad, p. 70, and Sutta Nipâta, p. 76.
+
+[^telang_15_p1_n2]: Asvattha stands here for the course of worldly life. Its roots are above, viz. the supreme being; its boughs are Hiranyagarbha and others of the higher beings. The Vedas are its leaves, preserving it as leaves preserve trees (another interpretation is that they are the causes of the fruit which the tree bears, i. e. salvation, &c.) Upwards and downwards, from the highest to the lowest of created things. Enlarged = the qualities manifesting themselves, as body, senses, &c.; objects of sense are sprouts as they are attached to the senses, which are the tips of the branches above stated. The roots which extend downwards are the desires for various enjoyments. Its form not thus known here, i.e. to those who live and move in this world, thus viz. as above described. The man who knows the tree thus is said to know the Vedas, because knowledge of it is knowledge of the substance of the Vedas, which is, that the course of worldly life springs from the supreme, is kept up by Vedic rites, and destroyed by knowledge of the supreme. As to freedom from pride, cf. Sutta Nipâta, p. 4.
+
+[^telang_15_p1_n3]: Cf. Kathopanishad, p. 142; Mundaka, p. 304; Nrisimhatâpinî, p. 106; Svetâsvatara, p. 110.
+
+[^telang_15_p1_n4]: Five senses and the mind issue from nature, in which they are absorbed during sleep or at a dissolution of the world. Cf. Sutta Nipâta, p. 44.
+
+[^telang_15_p1_n5]: Cf. Kaushîtaki-upanishad, pp. 86, 87.
+
+[^telang_15_p1_n6]: Perceiving objects of sense, or feeling pleasure, pain, &c.
+
+[^telang_15_p1_n7]: 'Selfs' = bodies, Râmânuga and Srîdhara; 'understandings,' Sankara. In the next sentence 'self' means mind.
+
+[^telang_15_p1_n8]: Cf. Maitrî-upanishad, p. 142. This sentence continues what has been stated at the top of the page. The intervening portion explains how souls do come back in some cases. As a general rule, 'all going ends in returning.' But the soul is an exception in some cases, as the 'going' to the Brahman is going to the fountain-head. Then the question arises, How does the severance come off at all? And that is what the lines up to this explain.
+
+[^telang_15_p1_n9]: 'Entering in the form of the goddess earth,' say Ânandagiri and Madhusûdana. Support, i. e. by keeping the earth from falling or crumbling away. The moon is said to nourish herbs by communicating to them some of her 'juice.' The moon, it may be noted, is called 'watery star' by Shakespeare. As to her relation to the vegetable kingdom, see Matsya-purâna XXIII, stanza 10 seq.
+
+[^telang_15_p1_n10]: I. e. what is drunk, what is licked, what is powdered with the teeth, and what is eaten without such powdering.
+
+[^telang_15_p1_n11]: Cf. p. 104 supra.
+
+[^telang_15_p1_n12]: See Introduction, p. 17.
+
+[^telang_15_p1_n13]: Cf. Svetâsvatara, p. 294.
+
+[^telang_15_p1_n14]: The two are the whole collection of things as they appear and their material cause. The supreme being is a third principle.
 </details>
 </details>
 

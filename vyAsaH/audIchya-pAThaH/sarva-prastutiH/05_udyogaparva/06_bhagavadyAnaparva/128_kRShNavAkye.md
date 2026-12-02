@@ -29,6 +29,11 @@ title_full = "128 श्रीकृष्णका दुर्योधनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Reflecting (for a moment), with eyes red in anger, he, of Dasarha's race, addressing Duryodhana in that assembly of the Kurus, then said these words, 'Wishest thou for a bed of heroes? Verily, thou shalt have it, with thy consellors. Wait (for a short while), a great slaughter will ensue.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रशम्य दाशार्हः क्रोधपर्याकुलेक्षणः।  
@@ -54,6 +59,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou thinkest, O thou of little understanding, that thou hast committed no offence against the Pandavas?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लप्स्यसे वीरशयनं काममेतदवाप्स्यसि ।  
@@ -74,6 +84,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Let the (assembled) monarchs judge.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चैवं मन्यसे मूढ न मे कश्चिद् व्यतिक्रमः।  
@@ -93,6 +108,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Grieved at the prosperity of the high-souled Pandavas, thou conspirest, O Bharata, with Suvala's son about the gambling match. O sire, how could those virtuous, honest, and superior kinsmen of thine (otherwise) engage in such a wicked act with the deceitful Sakuni? O thou that art endued with great wisdom, gambling robs even the good of their understanding, and as regards the wicked, disunion and dire consequence spring from it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +153,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+It was thou who hadst devised with thy wicked counsellors, that terrible source of calamity in the form of the gambling match, without consulting with persons of righteous behaviour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +205,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who else is there, capable of insulting a brother's wife in the way thou didst or of dragging her into the assembly and addressing her in language thou hadst used towards Draupadi?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्चान्यो भ्रातृभार्यां वै विप्रकर्तुं तथार्हति।  
@@ -200,6 +230,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Of noble parentage, and endued with excellent behaviour, and dearer to them than their very lives, the queen-consort of Pandu's sons was treated even thus by thee.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलीना शीलसम्पन्ना प्राणेभ्योऽपि गरीयसी।  
@@ -219,6 +254,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+All the Kauravas know what words were addressed in their assembly by Dussasana unto those chastisers of foes,--the sons of Kunti,--when they were about to set out for the woods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +286,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Who is there capable of behaving so wretchedly towards his own honest kinsmen, that are ever engaged in the practice of virtue, that are untainted by avarice, and that are always correct in their behaviour?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्यग्वृत्तेष्वलुब्धेषु सततं धर्मचारिषु ।  
@@ -265,6 +310,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Language such as becomes only those that are heartless and despicable, was frequently repeated by Karna and Dussasana and also by thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +336,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hadst taken great pains to burn to death, at Varanavata, the sons of Pandu with their mother, while they were children, although that effort of thine was not crowned with success.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सह मात्रा प्रदग्धुं तान् बालकान् वारणावते।  
@@ -305,6 +360,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+After this, the Pandavas with their mother were obliged to live for a long while, concealed in the town of Ekachakra in the abode of a Brahmana. With poison, with snakes and cords, thou hadst, by every means, sought the destruction of the Pandavas, although none of thy designs was successful. With such feelings when thou hadst always acted towards them so deceitfully, how canst thou say that thou hast not offended against the high-souled Pandavas? Thou art not, O sinful man, willing to give them their paternal share in the kingdom, although they are begging it of thee. Thou shalt have to give it them, this, when divested of prosperity, thou shalt be laid low.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +411,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Having, like a heartless fellow, done innumerable wrongs to the Pandavas and behaved so deceitfully towards them, thou seekest now to appear in a different garb.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +488,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Though repeatedly solicited by thy parents, by Bhishma, Drona, and Vidura, to make peace, thou dost not yet, O king, make peace. Great is the advantage in peace, O king, both to thyself and Yudhishthira. Peace, however, does not recommend itself to thee. To what else can it be due, but to thy loss of understanding? Transgressing the words of thy friends, thou canst never attain to what is for thy benefit.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातापितृभ्यां भीष्मेण द्रोणेन विदुरेण च।  
@@ -469,6 +539,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Sinful and disreputable is that act, which thou, O king, art about to do.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शर्म प्राप्स्यसे राजन्नुत्क्रम्य सुहृदां वचः।  
@@ -493,6 +568,11 @@ _वेशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'While he, of Dasarha's race, was saying this, Dussasana addressed vindictive Duryodhana and said unto him these words in the midst of the Kurus, If, O king, thou dost not willingly make peace with the Pandavas, verity the Kauravas will bind thee (hand and foot) and make over thee to the son of Kunti.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -540,6 +620,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Bhishma, and Drona, and thy (own) father, O bull amongst men, will make over us three, viz., Vikartana's son, thyself, and myself, to the Pandavas!'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैकर्तनं त्वां च मां च त्रीनेतान् मनुजर्षभ।  
@@ -563,6 +648,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'Hearing these words of his brother, Dhritarashtra's son, wicked, shameless, disobedient, disrespectful, and vain Suyodhana, breathing heavily like a great snake rose up from his seat in anger, and disregarding Vidura, and Dhritarashtra and the great king Vahlika, and Kripa, and Somadatta, and Bhishma, and Drona, and Janardana, in fact, all of them, went out of the court, And beholding that bull among men leave the court, his brother and all his counsellors, and all the kings, followed him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +698,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And seeing Duryodhana rise and leave the court in anger with his brothers, Santanu's son, Bhishma said, 'The enemies of that person, who, abandoning both virtue and profit, followeth the impulses of wrath, rejoice on beholding him plunged into distress at no distant date.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सभायामुत्थितं क्रुद्धं प्रस्थितं भ्रातृभिः सह।  
@@ -648,6 +743,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This wicked son of Dhritarashtra, this one unacquainted with the true means (of accomplishing his objects), this fool that is wrongly vain of his sovereignty, obeyeth only the dictates of wrath and avarice.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुरात्मा राजपुत्रोऽयं धार्तराष्ट्रोऽनुपायकृत् ।  
@@ -668,6 +768,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I see also, O Janardana, that the hour of all those Kshatriyas is arrived, for all those kings, from delusion, have with their counsellors followed Duryodhana.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालपक्वमिदं मन्ये सर्वं क्षत्रं जनार्दन।  
@@ -687,6 +792,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Hearing these words of Bhishma, the lotus-eyed hero of Dasarha's race, possessed of great powers, addressing all those (that were still there) headed by Bhishma and Drona, said, 'Even this is great transgression, of which all the elders of the Kuru race are becoming guilty, for they do not forcibly seize and bind this wicked king in the enjoyment of sovereignty. Ye chastiser of foes, I think the time hath come for doing this. If this is done, it may still be productive of good.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -728,6 +838,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Listen to me, ye sinless ones.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र कार्यमहं मन्ये कालप्राप्तमरिंदमाः।  
@@ -748,6 +863,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The words I will speak will soon lead to beneficial results, if, indeed, ye Bharatas, ye accept what I say in consequence of its recommending itself to you.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षमेतद् भवतां यद् वक्ष्यामि हितं वचः।  
@@ -767,6 +887,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The wicked son, of ill-regulated soul, of the old Bhoja king, having usurped his father's sovereignty during the latter's life-time, subjected himself to death.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -794,6 +919,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, Kansa, the son of Ugrasena, abandoned by his relatives, was slain by me in a great encounter, from desire of benefiting my kinsmen.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उग्रसेनसुतः कंसः परित्यक्तः स बान्धवैः।  
@@ -814,6 +944,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Ourselves with our kinsmen then, having paid due honours to Ugrasena, the son of Ahuka, installed that extender of Bhoja's kingdom on the throne.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहुकः पुनरस्माभिर्ज्ञातिभिश्चापि सत्कृतः ।  
@@ -833,6 +968,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And all the Yadavas and Andhakas and the Vrishnis, abandoning a single person, viz., Kansa for the sake of their whole race, have prospered and obtained happiness.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -859,6 +999,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O king, when the gods and Asuras were arrayed for battle and weapons were upraised for striking, the lord of all creatures, Parameshthin said thus (something which applies to the case at hand). Indeed, O Bharata, when the population of the worlds was divided into two parties and was about to be slaughtered, the divine and holy Cause of the universe, viz., the Creator, said, 'The Asuras and the Daityas with the Danavas will be vanquished, and the Adityas, the Vasus, the Rudras and other dwellers of heaven will be victorious. Indeed, the gods, and Asuras, and human beings, and Gandharvas, and Snakes, and Rakshasas, will in rage slaughter one another in this battle.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -902,6 +1047,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thinking so, the Lord of all creatures, Parameshthin, commanded Dharma, saying, 'Binding fast, the Daityas and the Danavas, make them over to Varuna.' Thus addressed, Dharma, at the command of Parameshthin, binding the Daityas and the Danavas, made them over to Varuna. And Varuna, the Lord of the waters, having bound those Danavas, with Dharma's noose, as also with his own, keepeth them within the depths of the ocean, always guarding them carefully.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -963,6 +1113,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Binding in the same way Duryodhana and Karna and Sakuni, the son of Suvala, and Dussasana, make them over to the Pandavas. For the sake of a family, an individual may be sacrificed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा दुर्योधनं कर्णं शकुनिं चापि सौबलम्।  
@@ -983,6 +1138,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+For a village, a family may be sacrificed. For the sake of a province, a village may be sacrificed. And lastly, for the sake of one's self, the whole earth may be sacrificed.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यजेत् कुलार्थे पुरुषं ग्रामस्यार्थे कुलं त्यजेत्।  
@@ -1002,6 +1162,11 @@ _वैशम्पायनजी कहते हैं—_ जिस सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O monarch, binding Duryodhana fast, make peace with the Pandavas. O bull among Kshatriyas, let not the whole Kshatriya race be slaughtered on thy account.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

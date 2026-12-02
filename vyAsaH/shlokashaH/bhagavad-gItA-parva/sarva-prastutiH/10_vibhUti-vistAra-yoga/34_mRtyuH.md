@@ -42,6 +42,11 @@ title = "34 मृत्युः"
 
 10.34 I am also death which snatches away the life of all. Of those that shall be born I am that called birth. Of women (i.e., of goddesses who are the powers of the Lord) I am prosperity (Sri); I am fame (Kirti); I am speech (Vak); I am memory (Smrti); I am intelligence (Medha); I am endurance (Dhrti); and I am forgiveness (Ksama).
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'And the all-capturing Death, I am; and the Origin of all to come; of feminine (virtues) I am fame,footnote{In Saṁskṛit, all these terms are of feminine gender.} prosperityfootnote{In Saṁskṛit, all these terms are of feminine gender.} and speech,footnote{In Saṁskṛit, all these terms are of feminine gender.} memoryfootnote{In Saṁskṛit, all these terms are of feminine gender.} and intellect,footnote{In Saṁskṛit, all these terms are of feminine gender.} couragefootnote{In Saṁskṛit, all these terms are of feminine gender.} and forbearance.footnote{In Saṁskṛit, all these terms are of feminine gender.}
+</details>
 </details>
 
 </div>
@@ -125,6 +130,7 @@ one considers himself successful.
 तासां,सर्वस्त्रीषूत्तमत्वमिति प्रसिद्धमेव।
 </details>
 
+
 <details><summary>रामरायः - ३४</summary>
 
 मृत्युरिति। मृत्युद्वयस्य मध्ये सर्वहरो मृत्युरहम्। मृत्युद्वयं दर्शयति— धनादिहरः प्राणहरश्चेति। तत्र कः सर्वहरः अत आह— य इति। प्राणहर एव सर्वहर इत्युच्यत इत्यर्थः। यद्वा मृत्युर्द्विविधः— प्रपञ्चे सर्वप्राणिजीवितहर एको यमनामको मृत्युदेवतेति वा। प्रलये सर्वजगन्नाशक ईश्वरोऽन्यः। तयोर्मध्ये यः सर्वहर ईश्वरः सोऽहमित्याह— अथवेति। अयं चेश्वरो मायातमोगुणावच्छिन्नो रुद्रनामक इति बोध्यम्। तथा च रुद्र ईश्वरविभूतिरिति सिद्धम्। ब्रह्मविष्णुरुद्राणां त्रयाणामीश्वरे ब्रह्मणि कल्पितत्वेन विभूतित्वात्। अथवा एकस्यैवेश्वरस्य मायावच्छिन्नचैतन्यलक्षणस्य स्रष्टृत्वरक्षकत्वसंहर्तृत्वगुणयोगाद् ब्रह्मविष्णुरुद्रशब्दवाच्यत्वम्। तत्र संहर्तृत्वगुणयोगी यः परमेश्वरः सोऽहम्। अस्य च सगुणेश्वरस्य निर्गुणब्रह्मत्वायोगात् तद्विभूतित्वमेव। 
@@ -134,6 +140,22 @@ one considers himself successful.
 यत्तु वेदान्तदेशिकः—यमादेशकारिप्राणहरणाधिकृतः पुरुषविशेषो मृत्युरिति, तन्मन्दम् ; तादृशस्याप्रमाणत्वात्। यमदूतानां च बहुत्वात्। न च मृत्युदेवतैवेति वाच्यम् ; तस्या भगवदाज्ञापरतन्त्रत्वेन यमादेशकारित्वाभावात्। ननु ‘भूतानामन्त एव चे’त्यनेन लयहेतोरीश्वरस्योक्तत्वादत्र ‘मृत्युरीश्वरः’ इति व्याख्यानं पुनरुक्तमिति चेत्? मैवम् ; तत्र लयस्थानमात्रस्यैवोक्तत्वात्। ‘अहमादि’रिति श्लोकस्य भगवन्माहात्म्यकथनपरत्वेन विभूतिपरत्वाभावाच्च। न च ‘सर्गाणा’मिति श्लोकार्थेन पुनरुक्तमिति वाच्यम् ; सृष्टिस्थितिलयत्रितयहेतुत्वेन तत्रेश्वरो निर्धारितः, अत्र तु केवललयहेतुत्वेनेति भेदात्। सर्गेषु तत्रेश्वरो निर्धारितः, मृत्युद्वये त्वत्रेति भेदादिति वा। ईश्वरश्च त्रिनेत्रो रुद्र इति व्याख्याने नैव पुनरुक्तिप्रसङ्गः। अत्र संहर्तॄणां मध्ये सर्वसंहर्ता मृत्युरहमिति मधुसूदनः। उच्चैरभितो भवत्युदेतीति उद्भवोऽभ्युदयो धर्मादिरूपः। लक्षणया अभ्युदयप्राप्तिहेतुरप्युद्भव एव। उद्भवत्यस्मात् पुंसामभ्युदय इति व्युत्पत्त्या उद्भवशब्दोऽभिधयाऽपि दर्शितमर्थं बोधयत्येव। न चोद्भवशब्दोऽत्र उत्पत्तिपर इति वाच्यम् ; आदिरित्यनेन तस्योक्तत्वात्। न च मृत्युशब्दसाहचर्यादत्रोद्भवशब्द उत्पत्तिपर एवेति वाच्यम् ; मृत्युशब्दस्यापि मरणार्थवाचित्वाभावादत्र। किं तर्हि? सर्वप्राणहरणरूपाशुभहेतुर्मृत्युरित्युक्तत्वेन सर्वाभ्युदयरूपशुभहेतुः कः? इत्याकाङ्क्षायां सोऽप्यहमेवेत्युक्तमिति पूर्वोत्तरसङ्गतिसद्भावाद् यथोक्त एवार्थः। भाविकल्याणानामिति। भावि भविष्यत् कल्याणं शुभं येषां तेषां भाविकल्याणानां पुरुषाणाम्। इदमेव स्पष्टयति— उत्कर्षेति। उत्कर्षप्राप्तियोग्यत्वमेव भाविकल्याणत्वमिति भावः। अकल्याणस्य सर्वहरणस्य प्रतियोगितया कल्याणलाभः। शुभाशुभे हि प्रतियोगिपदार्थौ। नारीणां मध्ये कीर्त्यादिनामिका या उत्तमोत्तमाः स्त्रियः ताः सर्वा अप्यहमेव। धर्मस्य पत्न्यः कीर्त्यादिगुणाभिमानिन्यो देवताः कीर्त्यादिशब्देनोच्यन्ते। तत्र कीर्तिः यशः, धार्मिकत्वनिमित्तख्यातिः। श्रीः सम्पत्। वाग् विद्या। स्मृतिः स्मरणम्। मेधा ग्रन्थधारणशक्तिर्बुद्धेः। धृतिः धैर्यम्। क्षमा मानावमानयोरविकृतचित्तता। कुतः कीर्त्यादीनामुत्तमोत्तमत्वम्? अत आह— यासामिति। यासां कीर्तिलक्ष्मीसरस्वत्यादिदेवतानाम् आभासमात्रसम्बन्धोऽत्यल्पसम्बन्धः, तदभिमानविषयकीर्तिसम्पदादिगुणाल्पयोगगम्य० इति भावः। तेनापि लोको जनः, स्त्रियः पुरुषाश्चात्मानं कृतार्थं मन्यन्ते। संसारिणामज्ञानां हि कीर्तिधनादिभिरात्मनि कृतार्थबुद्धिः, विदुषां तु ज्ञानेनैव ॥३४॥
 
 [[५१५]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And I am all-seizing Death, and the prosperity of those who are to be prosperous; of the feminine (I am) Fame, Fortune and Speech, Memory, Intelligence, Constancy, Endurance.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+मृत्युरीति । सर्वं हरतीति सर्वहरो मृत्युरहम् । भविष्यतां भाविनां मध्ये उद्भवोऽभ्युदयोऽहम् । नारीणां मध्ये कीर्त्यादिक्षमान्ता देवताः स्त्रियोऽहम् ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+मृत्युरीति । मृत्युर्द्विविधः धनहरः प्राणहरश्चेति । धनस्यापि बहिःप्राणत्वात् । न तथा ऽहम्, नित्यादिप्रलये स्वप्रकृतौ सर्वोपसंहारको मृत्युरहमिति व्यनक्ति—सर्वहर इति । भाविकल्याणानां मध्ये प्राणिनामुद्भवकल्याणो ऽहमेवेत्याह—उद्भवश्चेति । यासामाभाससंबन्धमात्रतो ऽपि लोकः स्वात्मानं कृतार्थं मन्यते ताः कीर्त्त्यादिस्त्रियो मद्भूतित्वेन चिन्तनीया इति विशिनष्टि—कीर्त्तिरिति । नारीणां स्त्रीणां मध्ये कीर्त्त्याद्याः सप्त देवतारूपाः स्त्रियो ऽहम् । कीर्त्तिर्धार्मिको ऽयमिति ख्यातिः । श्रीर्लक्ष्मीः, शोभा कान्तिः, वाक् सर्वत्र विजृम्भिता वाणी, स्मृतिश्चिरानुभूतस्मरणशक्तिः, मेधा ग्रहणधारणशक्तिः, धृतिः धैर्यं धीरता, क्षमा मानावमानयोरविकृतचित्तता ।  
+बृहत्सामगायत्रीमार्गशीर्षकुसुमाकरा मद्भूतय इति वदति—
 </details>
 </details>
 
@@ -151,6 +173,11 @@ one considers himself successful.
 
 ॥10.34॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+And Mrityu the devourer of all am I; and I the origin of all to come; of women I am fame, prosperity, speech, memory, intelligence, fortitude and forgiveness;
+</details>
 </details>
 
 </div>
@@ -160,12 +187,18 @@ one considers himself successful.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.19 -- 10.42॥ हन्त ते कथयिष्यामीत्यादि जगत्स्थित इत्यन्तम्। अहमात्मा (श्लो. 20) इत्यनेन व्यवच्छेदं वारयति। अन्यथा स्थावराणां हिमालय इत्यादिवाक्येषु हिमालय एव भगवान् नान्य इति व्यवच्छेदेन; निर्विभागत्वाभावात् ब्रह्मदर्शनं खण्डितम् अभविष्यत्। यतो यस्याखण्डाकारा व्याप्तिस्तथा चेतसि न उपारोहति; तां च \[यो\] जिज्ञासति तस्यायमुपदेशग्रन्थः। तथाहि उपसंहारे ( उपसंहारेण) भेदाभेदवादं,यद्यद्विभूतिमत्सत्त्वम् (श्लो -- 41) इत्यनेनाभिधाय; पश्चादभेदमेवोपसंहरति अथवा बहुनैतेन -- विष्टभ्याहमिदं -- एकांशेन जगत् स्थितः (श्लो -- 42) इति। उक्तं हि -- पादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि॥ इति -- RV; X; 90; 3प्रजानां सृष्टिहेतुः सर्वमिदं भगवत्तत्त्वमेव तैस्तेर्विचित्रै रूपैर्भाव्यमानं +++(S तत्त्वमेतैस्तैर्विचित्रैः रूपैः ; N -- विचित्ररूपै -- )+++ सकलस्य +++(S;N सकलमस्य)+++ विषयतां यातीति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.34 See Comment under 10.42
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+मृत्युः सर्वहरश्चाहमुद्भवश्च भविष्यताम् ।  
+कीर्तिः श्रीर्वाक् च नारीणां स्मृतिर्मेधा धृतिः क्षमा ॥ ३४ ॥
 </details>
 </details>
 
@@ -249,6 +282,16 @@ frame; श्रीः prosperity; वाक् speech; च and; नारीण
 forgiveness.Commentary I am also the allsnatching death that destroys everything. Death is of two kinds; viz.; he who seizes wealth and he who seizes life. Of them he who seizes life is the allseizer and,hence he is called Sarvaharah. I am he.Or; there is another interpretation. I am the Supreme Lord Who is the allseizer; because I destroy everything at the time of the cosmic dissolution.I am the origin of all the beings to be born in the future. I am the prosperity and the means of achieving it of those who are fit to attain it.Beauty is Sri. Lustre is Sri. I am fame;
 the best of the feminine alities. People who have attained slight fame think that they have achieved great success in life and that they have become very big or great men. I am speech which adorns the throne of justice. I am memory which recalls objects and pleasures of the past.The power of the mind which enables one to hold the teachings of the scriptures is Medha. Firmness or Dhriti is the power to keep the body and the senses steady even amidst various kinds of sufferings. The power to keep oneself unattached even while doing actions is Dhriti. It also means courage. Kshama also means endurance.Fame; prosperity; memory;
 intelligence and firmness are the daughters of Daksha. They had been given in marriage to Dhrama and so they are all called Dharmapatnis.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am the all-destroying death, the prosperity of potentially prosperous beings, amongst women I am fame, prosperity, speech, memory, intelligence, fortitude and forgiveness.
+</details>
+
+<details><summary>Telang</summary>
+
+I am death who seizes all, and the source of what is to be. And among females, fame, fortune, speech, memory, intellect, courage. forgiveness.
 </details>
 </details>
 

@@ -40,6 +40,13 @@ title = "16 बहिरन्तश्च भूतानामचरम्"
 
 13.16 Abandoning the elements like earth etc., It can exist outside the body. It can exist within them while performing spontaneous activities as established in the Srutis: 'Eating, playing, enjoying with partners or with vehicles' (Cha. U., 8.12.3). 'It is unmoving and yet moving' - it is by nature, unmoving, It is moving when It has a body. It is so subtle that none can comprehend It. Although existing in a body, this principle, possessed of all powers and omniscient, cannot be comprehended by bound ones because of Its subtlety and Its distinctiveness from the body. It is far away and yet It is very near - though present in one's own body, It is far away from those who are devoid of modesty and other alities (mentioned above) as also to those who possess contrary alities. To those who possess modesty and such other alities, the same self is very near.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+15½. ‘Undivided among beings, it abides as divided.’
+
+'And as supporter of elements it is to be known; as devourer and as causer.'
+</details>
 </details>
 
 </div>
@@ -186,6 +193,7 @@ That; is antike, near, since It is the Self of the enlightened.
 इत्यादिश्रुतिभ्यः।
 </details>
 
+
 <details><summary>रामरायः - १६</summary>
 
 बहिरिति। नात्र बहिःशब्देन गृहादिभ्यो बहिर्भावो विवक्षितः, किन्तु देहादेवेत्याह— त्वगिति। अविद्यया आत्मत्वेन गृहीतम्। यद्वा अविद्ययाऽऽत्मनि कल्पितं, तयैवात्मत्वेन गृहीतमिति शेषः। कल्पनेऽविद्या कर्त्री, ग्रहणे तु हेतुरिति विवेकः। त्वच एव देहपदार्थमांसाद्यपेक्षया बाह्यत्वादाह— त्वक्पर्यन्तमिति। तमेव देहमेव। अन्तःशब्देन देहादन्तर्भावो विवक्षित इत्याह— तथेति। प्रत्यगात्मन एव सर्वान्तरत्वेन तमपेक्ष्येत्युक्तम्। भूतानां कार्यकरणसङ्घातात्मकानां ब्रह्मादिस्तम्बपर्यन्तानां प्राणिनां देहाद् बहिः, देहेन्द्रियप्राणमनोऽज्ञानानां स्थूलसूक्ष्मकारणशरीरभूतानामन्तश्च तज्ज्ञेयं वर्तत इति शेषः। प्रत्यग्रूपेणान्तः, पररूपेण बहिश्चेति विवेकः। अन्तःकरणोपहितत्वं चैतन्यस्य प्रत्यक्त्वम् , मायोपहितं तु परत्वम् , चैतन्यमेव क्षेत्रज्ञ इति बोध्यम्। 
@@ -210,6 +218,27 @@ That; is antike, near, since It is the Self of the enlightened.
 
 [[६८०]]
 </details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+And undivided, yet remaining divided as it were in beings; supporter of beings, too, is That, the Knowable; devouring, yet generating.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+ननु नामरूपात्मकस्य द्वैतप्रपञ्चस्य सतः पृथक्तया प्रत्यक्षेणोपलभ्यमानत्वात्कथं सर्वं ब्रह्मैवेत्याकाङ्क्षायां । न । बहिरन्तश्चाग्निना व्याप्तोऽयः पृथक् सत्ताभावाद्वह्निमात्रमेव यथा तथा बहिरन्तश्च ब्रह्मणा व्याप्तस्य जगतोऽपि स्वतःसत्ताभावाद्ब्रह्ममात्रत्वमेवेत्याह—
+
+बहिरिति । यन्मुमुक्षोर्ज्ञेयत्वेनोपक्रान्तं तद्ब्रह्म भूतानामव्यक्तादिस्थूलान्तानामन्तश्च बहिश्च वह्नेरयःपिण्डमिव सर्वतो व्याप्य स्थितं भवति नतु केनापि परिच्छिन्नम् । निरवयवत्वादतिसूक्ष्मत्वाच्चाकाशवन्न केनापि परिच्छेत्तुं शक्यते । नहि निरवयवमतिसूक्ष्मं चाकाशं घटादिभिः परिच्छेत्तुं शक्यं परमसक्ष्मत्वेन तेषामविषयत्वात् । किंतु सर्वं बहिरन्तः सर्वतो व्याप्य तिष्ठति तद्ब्रह्मापीत्यर्थः । तथाच श्रुतिः ‘तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः’ इति ‘मया ततमिदं सर्वम्’ इत्युक्तं च । नन्वयःपिण्डमग्निवद्भूतानामन्तर्बहिश्च व्याप्यावस्थितत्वेनापरिच्छिन्नत्वेऽपि ब्रह्मणस्त्वग्नेरयःपिण्डवद्व्याप्यांशो द्वैतभावो विद्यत एव सत्ये तस्मिन् कथमद्वैतसिद्धिरित्याशङ्कायां । न । ‘प्राणो ह्येष सर्वभूतैर्विभाति’ इति श्रवणाद्ब्रह्मविवर्तत्वाज्जगतः पृथक्सत्ताभावात्प्रत्यग्दृष्ट्या समीक्ष्यमाणे सर्वं ब्रह्मैवेत्याह—अचरमिति । यत्क्रियावत्तच्चरं तद्विलक्षणमचरं स्थावरं जंगमं च सर्वभूताभासं ब्रह्मैव रजताभासो यथा शुक्तिस्तद्वदित्यर्थः । ‘सर्वं ह्येतद्ब्रह्म’ इति श्रुतेः । ननु सर्वात्मकं परिपूर्णमद्वितीयं च ब्रह्म तर्हि सर्वैरिदमिति गृह्येत तत्कथं न गृह्यत इत्याकाङ्क्षायामाह—सूक्ष्मत्वादिति । यद्यपि सर्वात्मकं परिपूर्णमद्वितीयं च परं ब्रह्म, तथापि स्वयमाकाशादप्यतिसूक्ष्मं ‘सूक्ष्मात्सूक्ष्मतरं नित्यम्’ इति श्रुतेः । महद्व्यक्तादेरपि सूक्ष्मत्वात्तद्ब्रह्माविज्ञेयं स्वात्मभूतमपि श्रुत्याचार्येश्वरात्मप्रसादशून्यानामविशुद्धबुद्धीनां विज्ञातुमशक्यमेव यथान्धानां स्वरूपं तद्वत् । इममेवार्थं विस्पष्टयति—दूरस्थमिति । विवेकवैराग्यशमदमादिनियतसाधनशून्यानां कृतश्रवणानामपि मलिनान्तरात्मनां स्वरूपमपि तद्ब्रह्म । दूरस्थं चक्र̍वालादतिदूरगतमेव भवति । जन्मशतकोट्यापि प्राप्तुमशक्यमित्यर्थः । यदशुद्धबुद्धीनां दूरतरं तदेव ब्रह्म विद्वदनुग्रहवतां प्रशान्तात्मनामन्तिके । चकारोऽवधारणार्थः । समीप एव हृदये स्वात्मनाऽवगन्तुं शक्यमित्यर्थः । ‘दूरात्सुदूरे तदिहान्तिके च पश्यन्त्विहैव निहितं गुहायाम्’ इति श्रुतेः ।  
+यदुक्तमचरं चरमेव चेति ब्रह्मणः सर्वात्मकत्वं तन्न । सर्वत्र तल्लक्षणादर्शनात् जंगमेष्वेव प्राणिशरीरेष्वहं ममेदमित्यादिवेदनलक्षणं चेतनत्वमवगम्यते नतु स्थावरदेहेष्वतः परिच्छिन्नमेव ब्रह्मेत्याशङ्कायां । न । ब्रह्मणः परिपूर्णस्यैव प्राणिनामन्तःकरणेष्वतिनिर्मलेषु स्फूर्तिर्न तु तदतिरिक्तेषु यथा सर्वगतस्याप्याकाशस्य निर्मलेषु जलादिष्वेव प्रतिबिम्बता, यथैवातपाग्नेः सर्वगतस्यापि सूर्यकान्तेष्वेव स्फुरणं, यथा सर्वगतस्यापि रूपस्य चक्षुःपूआलम्भो नत्वन्यत्र नैतावतामुष्य परिच्छित्तिः संभवति, तथैव ब्रह्मणोपि परिच्छिन्नवद्भानं न तत्प्रामाणिकं परिच्छेदे मानाभावात् । अस्त्येव प्रत्यक्षप्रमाणमितिचेन्न । प्रादेशमात्रश्चन्द्रः नीलं नभ इत्यादौ तद्व्यभिचारात् । ‘यदल्पं तन्मर्त्यम्’ इति न्यायेन परिच्छिन्नत्वे त्वानित्यत्वप्रसङ्गात्ततः ‘सत्यं ज्ञानमनन्तं ब्रह्म’ इति श्रवणाद्ब्रह्म पूर्णमेवेत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+बहिरिति । स्वाविद्याकल्पितक्षेत्रमपेक्ष्य त्वगिन्द्रियार्थबाह्यं बहिरुच्यते । लिङ्गदेहमपेक्ष्य प्रत्यगात्मपर्यन्तमन्तरुच्यते । चेतनाचेतनानां भूतानां बहिरन्तश्च कटकमुकुटकुण्डलानुस्यूतसुवर्णवत्स्थितम्, तिष्ठत्वेवं बहिरन्तस्तदन्तराले नास्तीति चेदुच्यते, सैन्धवघनवत् सर्वत्रैकरसत्वात् बहिरन्तरिव तदन्तराले ऽप्यनुस्यूतमित्यर्थः । किं च तदेवाचरं स्थावरं चरमेव च जङ्गमं भूतजातं कार्यजातस्य कारणानतिरिक्तत्वात् । तथा चेत् सर्वैरिदमित्थमिति किं न ज्ञायते ? उच्यते । यथा व्योमतत्त्वमविदुषां सर्वासङ्गत्वेन ज्ञेयमपि व्योमाविज्ञेयं भवति । तथा ऽविदुषां स्वेन रूपेण ज्ञेयमपि व्योम्नो ऽप्यन्तरतमत्वेन सुसूक्ष्मत्वात् तदविज्ञेयं भवति । विदुषां तु ऽब्रह्मैवेदं सर्वम्१ऽ, ऽआत्मैवेदं सर्वम्२ऽ इत्यादिप्रमाणदृष्टित्वात्, नित्यविज्ञातं स्वरूपेण ज्ञातुं शक्यत्वात्; तत्पुनरविदुषां दूरस्थम् । आत्मभूतमप्यनन्तकोटियोओजनान्तरितमिव स्थितत्वात् ; तत्पुनर्विदुषां त्वन्तिके च, नित्यसंनिहितप्रत्यगभिन्नत्वात् ;  
+‘तदेजति तन्नैजति तद् दूरे तद्वन्तिके । तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः३ ॥ ऽ  
+इति श्रुतेः ।  
+सर्वविलक्षणत्वेन ज्ञेयतासिद्धयै हेत्वन्तरमाह—
+</details>
 </details>
 
 </div>
@@ -226,6 +255,11 @@ That; is antike, near, since It is the Self of the enlightened.
 
 ॥13.16॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Undivided it is in all the separate beings as if it were a divisible thing; it is the support of beings, it is the swallower and the producer. It is to be known as (such).
+</details>
 </details>
 
 </div>
@@ -235,12 +269,18 @@ That; is antike, near, since It is the Self of the enlightened.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥13.13 -- 13.18॥ एतेन ज्ञानेन यत् ज्ञेयं तदुच्यते -- ज्ञेयमित्यादि विष्ठितमित्यन्तम्। अनादिमत् परं ब्रह्म इत्यादिभिर्विशेषणैः ब्रह्मस्वरूपाक्षेपानुग्राहकं,+++(S -- स्वरूपापेक्षानु -- )+++ सर्वप्रवादाभिहितविज्ञानापृथग्भावं कथयति +++(S;;N सर्वप्रवादान्तराभिहितपृथग्भावकमुच्यते)+++। एतानि च विशेषणानि पूर्वमेव व्याख्यातानि इति किं निष्फलया,पुनरुक्त्या।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 13.16 See Comment under 13.18
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+बहिरन्तश्च भूतानामचरं चरमेव च ।  
+सूक्ष्मत्वात्तदविज्ञेयं दूरस्थं चान्तिके च यत् ॥ १५ ॥
 </details>
 </details>
 
@@ -335,6 +375,16 @@ the unmoving; चरम् the moving; एव also; च and; सूक्ष्�
 अन्तिके near; च and; तत् That.Commentary Brahman is subtle like the ether. It is incomprehensible to the unillumined on account of Its extreme subtlety. It is unknowable to the man who is not endowed with the four means of salvation.Brahman is known or realised by the wise. It is realised by the first class aspirant who is eipped with these means.
 It is near to the wise man or the illumined because It is his very Self.
 It is very far to the ignorant man who is drowned in worldliness or sensual pleasures. It is not attainable by the ignorant or unenlightened even in millions of years.Near and far away This expression is found in the Isavasya Upanishad (5) and the Mundaka Upanishad (3.17).
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+It is undivided in beings and yet remains as if divided; that Knowable is the sustainer of beings as also the destroyer and creator.
+</details>
+
+<details><summary>Telang</summary>
+
+It is within all things and without them; it is movable and also immovable; it is unknowable through (its) subtlety; it stands afar and near.
 </details>
 </details>
 

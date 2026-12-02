@@ -41,6 +41,11 @@ title = "11 सर्वद्वारेषु"
 
 14.11 When the light of knowledge shines revealing the truth of things emerging through all the gateways of knowledge such as the eyes etc., in the body, one should know that Sattva is prevailing.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'When intelligence is seen to shine through all the avenues of this body, then it is to be known that Satvam is regnant'.
+</details>
 </details>
 
 </div>
@@ -113,6 +118,7 @@ the characteristics of rajas when it has become prominent:
 सुखादिलिङ्गेनापि जानीयादित्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - ११</summary>
 
 सर्वेति। उद्भूतः प्रवृद्धः। तस्य प्रवृद्धगुणस्य, गुणवृद्धेरिति वा। लिङ्गं चिह्नं, ज्ञापकमिति यावत्। इति शङ्कायामुच्यते सर्वद्वारेष्विति श्लोकः। यदा अस्मिन् देहे सर्वद्वारेषु प्रकाशो ज्ञानमुपजायते तदा सत्त्वं विवृद्धमिति विद्यादुत। उपलब्धिर्घटादिज्ञानम् , तद्द्वाराणि। चक्षुरादिद्वारेण निर्गतान्तःकरणवृत्त्या हि घटादिकं विषयमुपलभत आत्मा प्रमाता। सर्वेषु द्वारेष्विति। न युगपत् , किन्तु क्रमेणेति भावः। न ह्येकमेवान्तःकरणं युगपत् सर्वद्वारेभ्यो निर्गत्य शब्दस्पर्शादिसर्वविषयाकारेण परिणन्तुमीष्टे। युगपत् सर्वेन्द्रिय- ज्ञानानुत्पत्तिर्हि मनसो लिङ्गमिति[^१_७५१] वृद्धव्यवहारात्। 
@@ -124,6 +130,23 @@ the characteristics of rajas when it has become prominent:
 [^१_७५१]: द्र. न्यायसूत्रम् १.१.१६ 
 
 [[७५१]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+When at every gate in this body there shoots up wisdom-light, then it may be known that Sattva is predominant.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+सर्वेति । यदा यस्मिन्काले सर्वद्वारेषु सर्वेष्वन्तःकरणप्रवृत्तिद्वारेषु त्वकचक्षुःश्रोत्रजिह्वाघ्राणेष्वस्मिन्देहे च ज्ञानं ज्ञानप्रसादलक्षणः प्रकाशः स्फुरणमुपजायते विजृम्भते तदा सत्त्वं सत्त्वगुणं विवृद्धं प्रवृद्धमुतापि रजस्तमसोर्ह्रासमपि विद्यात् । अन्तःकरणप्रसादातिशयेन लिङ्गेन सत्त्वस्य वृद्धिं तदन्यह्रासं च जानीयादित्यर्थः ।  
+रजोवृद्धेरेतानि लिङ्गानि जायन्त इत्याह-
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+सर्वद्वारेष्विति । आत्मनो भोगायतने ऽस्मिन्द्देहे श्रोत्रादिद्वाराण्युपलब्धिसाधनानि, तेषु सर्वद्वारेषु अन्तःकरणस्य व्याप्तिः प्रकाश उपजायते । यदैव प्रकाशो ज्ञानाख्य उपजायते तदा ऽनेन प्रकाशज्ञानलिङ्गेन सत्त्वमित्युतापि विवृद्धमुद्भूतमुद्रिक्तं विद्यात् ।  
+उद्रिक्तरजसो लिङ्गमाह—
 </details>
 </details>
 
@@ -141,6 +164,11 @@ the characteristics of rajas when it has become prominent:
 
 ॥14.11॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+When in this body there arises light in all the gates,—the light of knowledge, too,—then he should know that Satva has greatly increased.
+</details>
 </details>
 
 </div>
@@ -150,12 +178,20 @@ the characteristics of rajas when it has become prominent:
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥14.11 -- 14.13॥ सर्वेत्यादि कुरुनन्दनेत्यन्तम्। सर्वद्वारेषु; सर्वेन्द्रियेषु। लोभादयः +++(S लोकादिकाः)+++ क्रमेणैव रजस्युद्रिच्यमाने जायन्ते। एवमप्रकाशादय क्रमेणैव तमोविवृद्धौ ( तमोवृद्धौ) आविर्भवन्ति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 14.11 See Comment under 14.13
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+अथ एषां गुणानां विवृद्धत्वव्यञ्जनानि लिङ्गान्याह -
+
+सर्वद्वारेषु देहेऽस्मिन्प्रकाशमुपजायते ।  
+ज्ञानं यदा तदा विद्याद्विवृद्धं सत्त्वमित्युत ॥ ११ ॥
 </details>
 </details>
 
@@ -241,6 +277,16 @@ Curb Tamas. When Sattva predominates there is unruffled peace of mind;
 inner harmony; perfect serenity and tranillity. There is clarity or clear vision also. The understanding is not clouded. There is penetrative insight. The door or threshold of intuition is wide open.
 The senses will not run towards external objects.The senses are the avenues of senseknowledge. They are the gateways of perception for the Self. When light shines in all the gates of the body; such as the eyes;
 the ears; etc. (in other words when there is the manifestation of the BuddhiVritti of the Antahkarana); then knowledge arises. You can understand by the mark of knowledge that Sattva is predominant. You can also know that Sattva is increasing by the mark of happiness. Just as the aspirant knows that Sattva is predominant in him by the marks of knowledge and happiness; so also he knows by the mark of knowledge that Rajas and Tamas are gradually decreasing.The ears shun whatever is improper to be heard. The eyes abandon what they should not look at. The tongue avoids to speak anything that is not right to speak of. The mind is not attracted by the sensual objects. Purity thus increases gradually by Japa; meditation; and selfrestraint. If there is increase of Sattva or harmony; there is also increase of knowledge. Sattva is the only sure means for the attainment of the knowledge of the Self. It lays the foundation of knowledge.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+When through all the sense-openings in this body the light of knowledge radiates, then indeed one should know that Sattva predominates.
+</details>
+
+<details><summary>Telang</summary>
+
+When in this body at all portals light (that is to say) knowledge prevails, then should one know goodness to be developed.
 </details>
 </details>
 

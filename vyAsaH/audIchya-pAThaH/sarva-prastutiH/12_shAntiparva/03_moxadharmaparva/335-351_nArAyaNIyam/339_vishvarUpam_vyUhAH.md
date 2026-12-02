@@ -31,6 +31,15 @@ title_full = "339 "
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 1–5)</summary>
+
+"Bhishma said, 'Arrived at the spacious realm called White Island, the illustrious Rishi beheld those same white men possessed of lunar splendour (of whom I have already spoken to thee). Worshipped by them, the Rishi worshipped them in return by bending his head and reverencing them in his mind. Desirous of beholding Narayana, he began to reside there, attentively engaged in the silent recitation of mantras, sacred to him, and observant of vows of the most difficult kind, with concentrated mind, the regenerate Rishi, with arms upraised, stood in Yoga, and then sang the following hymn unto the Lord of the universe, Him, viz., who is at once the soul of attributes and divested of all attributes. [^g12_12_339_1_n1]
+
+[^g12_12_339_1_n1]: The Burdwan translator, as also K. P. Singha, both err in translating the first line of this verse. It does not mean that Narada worshipped them with a bend of his head and that they in return worshipped him mentally.
+
+"Narada said, Salutations to thee, O God of gods, O thou that art freed from all acts!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्तुतः स भगवान् गुह्यैस्तथ्यैश्च नामभिः।  
@@ -141,6 +150,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art he who is divested of all attributes, who is the Witness of all the worlds, who is called Kshetrajna, who is the foremost of all Beings, who is Infinite, who is called Purusha, who is the great Purusha, who is the foremost of all Purushas, who is the soul of the three attributes, who is called the Foremost, who is Amrita (nectar), who is called Immortal, who is called Ananta (Sesha), who is Space, who is without beginning, who is both Manifest and Unmanifest as existent and not-existent things, who is said to have his home in Truth, who is the first of gods (Narayana), who is the giver of wealth (or of the fruits of acts), identified with Daksha and other Lords of the Creation, who is the Aswattha and other big trees, who is the four-headed Brahman, who is the Lord of all created Beings, who is the Lord of Speech, who is the Lord of the universe (or Indra), who is the all-pervading Soul, who is the Sun, who is the breath called Prana, who is the Lord of the waters (viz., Varuna), who is identifiable with the Emperor or the King, who is identifiable with the Regents of the several points of the compass, who is the refuge of the universe when it is dissolved in the final destruction, who is Undisplayed (unrevealed), who is the giver of the Vedas unto Brahman, who is identifiable with the sacrifices and Vedic studies achieved by Brahmanas with the aid of their bodies, who is identifiable with the four principal orders of the deities, who is every one of those four orders, who is possessed of effulgence, who is possessed of great effulgence, who is he unto whom the seven largest offerings in sacrifices are presented with the Gayatri and other sacred mantras, who is Yama, who is Chitragupta and the other attendants of Yama, who is called the wife of Yama, who is that order of the deities called Tushita, who is that other order called Mahatushita, who is the universal grinder (Death), who is desire and all diseases that have been created for aiding the advent of Death, who is health and freedom from disease, who is subject to desire and passions, who is free from the influence of desire and passions, who is Infinite as exhibited in species and forms, who is he that is chastised, who is he that is the chastiser, who is all the lesser sacrifices (like Agnihotra and others), who is all the larger sacrifices (like those called Brahma, etc.), who is all the Ritwijas, who is the origin of all sacrifices (viz., the Vedas), who is fire, who is the very heart of all sacrifices (viz., the mantras and hymns uttered in them), who is he that is hymned in sacrifices, who takes those shares of the sacrificial offerings that are presented to him, who is the embodiment of the five sacrifices, who is the maker of the five sections or divisions of time (viz., day, night, month, season and year), who is incapable of being understood except by those scriptures that are called Pancharatra, who never shrinks from anything, who is unvanquished, who is only Mind (without a physical frame), who is known only by name, who is the Lord of Brahman himself, who has completed all the vows and observances mentioned in the Vedas, who is the Hansa (bearer of the triple stick), who is the Parama-hansa (divested of stick), who is the foremost of all sacrifices, who is Sankhya-yoga, who is the embodiment of the Sankhya philosophy, who dwells in all Jivas, who lives in every heart, who resides in every sense, who floats on the ocean-water, who lives in the Vedas, who lies on the lotus (the image of the egg whence the universe has sprung), who is the Lord of the universe, and whose troops go everywhere for protecting his worshippers.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान् बहुविधान् वर्णान् रूपैर्बिभ्रत्सनातनः।  
@@ -171,6 +185,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou takest birth as all creatures. Thou art the origin of the universe (of all creatures). Thy mouth is fire.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +223,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 9–10)</summary>
+
+Thou art that fire which courses through the waters of the ocean, issuing out all the while from an Equine head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +284,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 11–12)</summary>
+
+Thou art the sanctified butter that is poured into the sacrificial fire.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच नतं मूर्ध्ना देवानामादिरव्ययः ॥ ११ ॥
@@ -314,6 +343,11 @@ _श्रीभगवान् बोले—_ देवर्षे! मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the car-driver (fire or heat that impels the body and causes it to live and grow).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च मां ते ददृशिरे न च द्रक्ष्यति कश्चन।  
@@ -341,6 +375,11 @@ _श्रीभगवान् बोले—_ देवर्षे! मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 14–29)</summary>
+
+Thou art Vashat.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +678,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 30–62)</summary>
+
+Thou art the syllable Om.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1326,6 +1370,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 63–75)</summary>
+
+Thou art Penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं चैव वरदो ब्रह्मन् वरेप्सूनां भविष्यसि।  
@@ -1574,6 +1623,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art Mind.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नष्टे पुनर्बलात् काल आनयत्यमितद्युतिः।  
@@ -1598,6 +1652,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 66–78)</summary>
+
+Thou art Chandramas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1743,6 +1802,11 @@ _श्रीभगवान् बोले—_ महामुनि नार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 79–81)</summary>
+
+Thou sanctifiest the sacrificial butter.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरोचनस्य बलवान् बलिः पुत्रो महासुरः ॥ ७९ ॥  
@@ -1792,6 +1856,11 @@ _श्रीभगवान् बोले—_ महामुनि नार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the Sun.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (जटी गत्वा यज्ञसदः स्तूयमानो द्विजोत्तम।  
@@ -1811,6 +1880,11 @@ _श्रीभगवान् बोले—_ महामुनि नार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art the Dikgajas (Elephants) that are sanctioned in the four cardinal points of the compass. Thou illuminest the cardinal points of the compass. Thou illuminest the subsidiary points also. Thou art the Equine head.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1833,6 +1907,11 @@ _श्रीभगवान् बोले—_ महामुनि नार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 82–83)</summary>
+
+Thou art the first three mantras of the Rig Veda.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1888,6 +1967,11 @@ _श्रीभगवान् बोले—_ महामुनि नार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 84–85)</summary>
+
+Thou art the protector of the several orders of men (viz., Brahmanas, Kshatriyas, Vaisyas, and Sudras).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रेतायुगे भविष्यामि रामो भृगुकुलोद्वहः।  
@@ -1927,6 +2011,11 @@ _श्रीभगवान् बोले—_ महामुनि नार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 86–88)</summary>
+
+Thou art the five fires (beginning with Garhapatya).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1995,6 +2084,11 @@ _श्रीभगवान् बोले—_ महामुनि नार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 89–90)</summary>
+
+Thou art He who has thrice ignited the sacrificial fire called Nachi.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2081,6 +2175,13 @@ _श्रीभगवान् बोले—_ महामुनि नार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 91–95)</summary>
+
+Thou art the refuge of the six limbs (viz., the Vedas). Thou art the foremost of those Brahmanas that are employed in singing the Samans in sacrifices and other religious rites. Thou art Pragjyotish, and thou art he who sings the first Saman. Thou art the observer of those vows that depend upon the Vedas and that are observed by singers of Samanas. Thou art the embodiment of the Upanishad, called by the name of Atharvasiras.
+
+Thou art he who is the topic of the five foremost of scriptures (viz., those that appertain to the worship of Surya, of Sakti, of Ganesa, of Siva, and of Vishnu).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2213,6 +2314,11 @@ _श्रीभगवान् बोले—_ महामुनि नार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art called the preceptor that subsists only on the froth of water.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरासंधश्च बलवान् सर्वराजविरोधनः ॥ ९६ ॥  
@@ -2241,6 +2347,11 @@ _श्रीभगवान् बोले—_ महामुनि नार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 98–110)</summary>
+
+Thou art a Valikhilya.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2540,6 +2651,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art the embodiment of him who has not fallen away from Yoga. Thou art the embodiment of correctness of judgment of reasoning. Thou art the beginning of the Yugas, thou art the middle of the Yugas and thou art their end. Thou art Akhandala (Indra). Thou art the two Rishis Prachina-garbha and Kausika. Thou art Purusthuta, thou art Puruhuta, thou art the artificer of the universe. Thou hast the universe for thy form.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं महोपनिषदं चतुर्वेदसमन्वितम् ॥ १११ ॥  
@@ -2574,6 +2690,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 113–114)</summary>
+
+Thy motions are infinite. Thy bodies are infinite; thou art without end and without beginning, and without middle. Thy middle is unmanifest. Thy end is unmanifest.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2634,6 +2755,11 @@ _युधिष्ठिरने पूछा—_ पितामह! बु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 115–117)</summary>
+
+Thou hast vows for thy abode.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाकल्पसहस्राणि महाकल्पशतानि च ॥ ११५ ॥  
@@ -2683,6 +2809,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 118–123)</summary>
+
+Thou residest in the ocean.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2817,6 +2948,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast thy home in Fame, in Penances, in Self-restraint, in Prosperity, in Knowledge, in grand Achievements, and in Everything belonging to the universe.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मयापि श्रुत्वा च कीर्तितं तव भारत।  
@@ -2843,6 +2979,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art Vasudeva. Thou art the grantor of every wish. Thou art Hanuman that bore Rama on his shoulders. Thou art the great Horse-sacrifice. Thou takest thy share of offerings made in great sacrifices. Thou art the grantor of boons, of happiness, of wealth. Thou art devoted to Hari., Thou art Restraint of the senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2871,6 +3012,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art vows and observances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (आख्यानमुत्तमं चेदं श्रावयेद् यः सदा नृप।  
@@ -2891,6 +3037,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art mortifications, thou art severe mortifications, thou art very severe mortifications. Thou art he who observes vows and religious and other pious rites. Thou art freed from all errors. Thou art a Brahmacharin. Thou tookest birth in the womb of Prisni. Thou art he from whom have flowered all Vedic rites and acts. Thou art unborn. Thou pervadest all things. Thy eyes are on all things. Thou must not be apprehended by the senses.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2917,6 +3068,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou art not subject to deterioration.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2945,6 +3101,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 128–130)</summary>
+
+Thou art possessed of great puissance. Thy body is inconceivably vast. Thou art holy, thou art beyond the ken of logic or argument. Thou art unknowable. Thou art the foremost of Causes. Thou art the Creator of all creatures and thou art their destroyer. Thou art the possessor of vast powers of illusion. Thou art called Chittrasikhandin.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3001,6 +3162,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 131–132)</summary>
+
+Thou art the giver of boons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3059,6 +3225,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli (vv. 133–134)</summary>
+
+Thou art the taker of thy share of the sacrificial offerings. Thou hast obtained the merit of all sacrifices. Thou art he who has been freed from all doubts, Thou art omnipresent. Thou art of the form of a Brahmana. Thou art fond of Brahmanas. Thou hast the universe for thy form. Thy form is very vast. Thou art the greatest friend.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वैतदाख्यानवरं धर्मराड् जनमेजय ॥ १३३ ॥  
@@ -3112,6 +3283,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou art kind to all thy worshippers. Thou art the great deity of the Brahmanas. I am thy devoted disciple.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो ह्यस्माकं गुरुश्रेष्ठः कृष्णद्वैपायनो मुनिः ॥ १३५ ॥  
@@ -3137,6 +3313,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 136–137)</summary>
+
+I am desirous of beholding thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3201,6 +3382,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli (vv. 138–141)</summary>
+
+Salutations to thee that art of the form of Emancipation.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

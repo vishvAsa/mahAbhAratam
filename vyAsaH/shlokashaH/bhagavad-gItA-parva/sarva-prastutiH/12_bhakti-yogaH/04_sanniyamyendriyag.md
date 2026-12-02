@@ -49,6 +49,11 @@ is other than this Imperishable' (15.16 - 17). But in the teaching in Aksara-vid
 (Mun. U., 1.5) the entity that is designated by the term Aksara is
 Supreme Brahman Himself; for He is the source of all beings, etc. Greater is the difficulty of those whose minds are attached to the unmanifest. The path of the unmanifest is a psychosis of the mind with the unmanifest as its object. It is accomplished with difficulty by embodied beings, who have misconceived the body as the self. For, embodied beings mistake the body for the self. The superiority of those who adore the Supreme Being is now stated clearly:
 </details>
+
+<details><summary>Govindacharya</summary>
+
+Restraining well the group of senses, equal-minded everywhere, and well-disposed towards all beings, also reach Me.
+</details>
 </details>
 
 </div>
@@ -251,6 +256,11 @@ But,
 विश्वगा। एतानि चोक्तविशेषणानि तदुपासनस्य
 मोक्षसाधनत्वाङ्गीकारसमर्थनार्थानीति ज्ञेयम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+They who restraining all the senses with equally correct understanding of all things (worship such Avyakta), bent upon doing good to all beings (taking delight in what is beneficial to all beings), they surely come unto Me only.
+</details>
 </details>
 
 </div>
@@ -260,12 +270,40 @@ But,
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥12.3 -- 12.5॥ येत्वित्यादि अवाप्यते इत्यन्तम्। ये पुनरक्षरं +++(S ये त्वक्षरम्)+++ ब्रह्म उपास्ते आत्मानं \[ तैरपि \] सर्वत्रगम् इत्यादिभिर्विशेषणैः आत्मनः सर्वे ईश्वरधर्मा आरोप्यन्ते। अतो ब्रह्मोपासका अपि मामेव यद्यपि यान्ति तथापि अधिकतरस्तेषां क्लेशः। आत्मनि किल अपहतपाप्मत्वादिगुणाष्टकारोपं विधाय पश्चात्तमेव उपासते इति स्वतः सिद्धगुणग्रामगरिमणि ईश्वरे ( ईश्वरेऽपि) अयत्नसाध्ये स्थितेऽपि द्विगुणमायासं विन्दन्ति।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 12.4 See Comment under 12.5
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+संनियम्येन्द्रियग्रामं सर्वत्र समबुद्धयः ।  
+ते प्राप्नुवन्ति मामेव सर्वभूतहिते रताः ॥ ४ ॥
+
+ये तु ये पुनर्योगिनः इन्द्रियग्रामं बाह्यानामाभ्यन्तराणां  
+च इन्द्रियाणां समूहं संनियम्य सम्यक् अप्रमत्ततया नियम्य,  
+सर्वेभ्यो विषयेभ्यः प्रतिषिध्य, मामुपासते । कीदृशम् ।  
+अक्षरमव्यक्तं च प्राग्व्याख्यातस्वरूपम् । अत एव अनिर्देश्यम्  
+इदन्तावसेयसमस्तसंवेद्यभावविलक्षणत्वात् निर्देष्टुमशक्यं  
+वाक्पथातीतम् ।
+
+प्. २६७) तथा सर्वत्रगं सर्वं व्याप्य अवतिष्ठमानमपि अचिन्त्यं  
+बुद्धिगोचरातीतम् । तथा परमार्थनित्यत्वात् कूटस्थं  
+निरुपप्लवाविनश्वरैकस्वभावनिष्ठम् । अत एव अचलं ध्रुवं नहि  
+अयं पर्वतादिकूटस्थपदार्थवत् चलनलक्षणेन उपप्लवेन,  
+अत्यन्ताभावलक्षणेन वा नाशेन कदाचित् संयुज्यते । कीदृशाः  
+सन्तः एवं विधं मामुपासते । सर्वत्र समबुद्धयः सर्वस्मिन्  
+वस्तुनि मत्स्वरूपैकदर्शित्वात् समा निर्विशेषा बुद्धिर्येषां ते  
+तथोक्ताः । समबुद्धित्वादेव सर्वभूतानामेव हिते रताः सर्वस्य  
+आत्मत्वेन प्रतिपत्तेर्न क्वचित् द्वेषदोषकालुष्यमनुभवन्तः । अनेन  
+विशेषणद्वयेन विना अस्य समाधेरनिष्पत्तिः प्रतिपादिता । नहि  
+सर्वसाम्यदशानधिरूढो योगी निष्पन्न इति उच्यते । एवंविधा योगिनो  
+ये मामुपासते, ते सत्यं मामेव प्राप्नुवन्ति यथोक्तया इतिकर्तव्यतया  
+निष्पन्नसमाधीनां मत्स्वरूपसमापत्तिरेव समाधिफलं तेषां,  
+न अन्यत् ॥ ४ ॥
 </details>
 </details>
 

@@ -62,6 +62,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+(Chaitraratha Parva continued)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातकर्मादिकास्तस्य क्रियाः स मुनिसत्तमः।  
@@ -82,6 +87,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasishtha continued, 'The Brahmana lady, thus addressed by them, said, 'Ye children, I have not robbed you of your eye-sight, nor am I angry with you. This child, however, of the Bhrigu race hath certainly been angry with you. There is little doubt, ye children, that ye have been robbed of your sight by that illustrious child whose wrath hath been kindled at the remembrance of the slaughter of his race. Ye children, while ye were destroying even the embryos of the Bhrigu race, this child was held by me in my thigh for a hundred years!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परासुः स यतस्तेन वसिष्ठः स्थापितो मुनिः।  
@@ -96,6 +106,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 परासुरिति । परासोराशासनमवस्थानं येन स पराशरः परा आङ् पूर्वात् शासेर्डरन्प्रत्ययः कल्प्यः ॥३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+परासुत्वमयन् येन वसिष्ठस्थापितो मुनिः । गर्भस्थेन ततो लोके पराशर इति स्मृत इत्यत्र येन कारणेन परासुत्वं मृतत्वं अयन् कल्माषपादभयेन प्राप्नुवन् स गर्भः वसिष्ठस्थापितः वसिष्ठेन स्थापितः, तेन कारणेन तत आरभ्य पराशर इति स्मृतः । परेण उत्तमेन वसिष्ठेन, ‘शॄ हिंसायाम्’ इति धातोः अशरः अहिंसा रक्षणं यस्य । परासुः सन् रक्षित इति वा पराशरः । निरुक्तत्वात् सकारस्य शकारः उकारलोपश्च ।
 </details>
 </details>
 
@@ -126,6 +141,13 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And in order that the prosperity of Bhrigu's race might be restored, the entire Vedas with their branches came unto this one even while he was in the womb. It is plain that this scion of the Bhrigu race, enraged at the slaughter of his fathers, desireth to slay you! It is by his celestial energy that your eyes have been scorched. Therefore, ye children, pray ye unto this my excellent child born of my thigh. Propitiated by your homage he may restore your eye-sight.'
+
+"Vasishtha continued, 'Hearing those words of the Brahmana lady, all these princes addressed the thigh-born child, saying, 'Be propitious!'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +185,13 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 बेटेके मुखसे परिपूर्ण अर्थका बोधक ‘तात’ यह मधुर वचन सुनकर अदृश्यन्तीके नेत्रोंमें आँसू भर आये और वह उससे बोली—॥६॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+मा तातताततातेति इत्यत्र हे तात पुत्र पितामहेऽस्मिन् तात तातेति शब्दो मा माऽस्तु इति योजना ।
+
+पुरुः कस्यैष साङ्गस्य इत्यत्र पुरुः सम्पूर्णः । ऽपुरुहूः पुरु भूयिष्ठं स्फीतं भूयश्च भूरि चऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -172,6 +201,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And the child became propitious unto them. And that best of Brahmana Rishis, in consequence of his having been born after tearing open his mother's thigh, came to be known throughout the three worlds by the name of Aurva (thigh-born).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +217,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 
 ‘बेटा! ये तुम्हारे पिताके भी पिता हैं। तुम इन्हें ‘तात तात!’ कहकर न पुकारो। वत्स! तुम्हारे पिताको तो वनके भीतर राक्षस खा गया॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+राक्षसाद्भक्षितुं यावद्यन्त्रमेतच्चिकीर्षति इत्यत्र एतत् शब्दस्य रक्ष इत्यर्थो ग्राह्यः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -192,6 +231,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And those princes regaining their eye-sight went away.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +277,11 @@ _गन्धर्व कहता है—_ अर्जुन! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+But the Muni Aurva of the Bhrigu race resolved upon overcoming the whole world. And the high-souled Rishi set his heart, O child, upon the destruction of every creature in the world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +359,13 @@ _वसिष्ठजीने (पराशरसे) कहा—_ वत्�
 याचिष्णवोऽभिजग्मुस्तांस्ततो भार्गवसत्तमान्।  
 भूमौ तु निदधुः केचिद्भृगवो धनमक्षयम्॥१५॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+एतद्रक्षो भयं यस्मात् पश्यसि त्वमुपस्थितम् इत्यत्र यस्माद्भयमुपस्थितं, एतद्रक्षो न पश्यसीति सम्बन्धः ।
+
+ऋतावथ महर्षिस्तु सम्बभूव तया सह इत्यत्र सम्बभूव सङ्गतो बभूव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -319,6 +375,11 @@ _वसिष्ठजीने (पराशरसे) कहा—_ वत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And that scion of the Bhrigu race, for paying homage (as he regarded) unto his slaughtered ancestors, devoted himself to the austerest of penances with the object of destroying the whole world.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +471,13 @@ _वसिष्ठजीने (पराशरसे) कहा—_ वत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And desirous of gratifying his ancestors, the Rishi afflicted by his severe asceticism the three worlds with the celestials, the Asuras and human beings. The Pitris, then, learning what the child of their race was about, all came from their own region unto the Rishi and addressing him said:
+
+'Aurva, O son, fierce thou hast been in thy asceticism. Thy power hath been witnessed by us. Be propitious unto the three worlds. O, control thy wrath. O child, it was not from incapacity that the Bhrigus of souls under complete control were, all of them, indifferent to their own destruction at the hands of the murderous Kshatriyas. O child, when we grew weary of the long periods of life alloted to us, it was then that we desired our own destruction through the instrumentality of the Kshatriyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगर्भादवकृन्तन्तश्चेरुः सर्वां वसुन्धराम् ।  
@@ -480,6 +548,11 @@ _वसिष्ठजीने (पराशरसे) कहा—_ वत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The wealth that the Bhrigus had placed in their house underground had been placed only with the object of enraging the Kshatriyas and picking a quarrel with them. O thou best of Brahmanas, as we were desirous of heaven, of what use could wealth be to us? The treasurer of heaven (Kuvera) had kept a large treasure for us. When we found that death could not, by any means, overtake us all, it was then, O child, that we regarded this as the best means (of compassing our desire).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुष्णन् दृष्टीः क्षत्रियाणां मध्याह्न इव भास्करः।  
@@ -522,6 +595,11 @@ _वसिष्ठजीने (पराशरसे) कहा—_ वत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They who commit suicide never attain to regions that are blessed. Reflecting upon this, we abstained from self-destruction. That which, therefore thou desirest to do is not agreeable to us. Restrain thy mind, therefore, from the sinful act of destroying the whole world. O child, destroy not the Kshatriyas nor the seven worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊचुश्चैनां महाभागां क्षत्रियास्ते विचेतसः।  
@@ -548,6 +626,11 @@ _वसिष्ठजीने (पराशरसे) कहा—_ वत्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+O, kill this wrath of thine that staineth thy ascetic energy.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

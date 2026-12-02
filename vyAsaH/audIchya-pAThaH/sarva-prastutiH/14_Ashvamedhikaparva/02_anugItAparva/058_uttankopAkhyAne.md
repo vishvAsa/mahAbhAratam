@@ -29,6 +29,11 @@ title_full = "058 कुण्डल लेकर उत्तंकका ल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Utanka, coming back to king Saudasa who was always well-disposed towards all his friends, solicited him for some sign (to convince Madayanti of the fact of his being really commissioned by the king). That foremost one of Ikshwaku's race then gave him a sign.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मित्रसहमासाद्य अभिज्ञानमयाचत ।  
@@ -59,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Saudasa said, 'This my present condition is intolerable. I do not behold any refuge. Knowing this to be my wish, do thou give away the jewelled ear-rings.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैवैषा गतिः क्षेम्या न चान्या विद्यते गतिः।  
@@ -83,6 +93,13 @@ _सौदास बोले—_ प्रिये! मैं जिस दु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the king, Utanka went back to the queen and reported to her the words of her lord. Hearing those words, the queen gave unto Utanka her jewelled ear-rings. Having obtained the ear-rings, Utanka came back to the king and said unto him, 'I desire to hear, O monarch, what the import is of those mysterious words Which thou saidst as a sign to thy queen.' [^g14_14_58_2_n1]
+
+[^g14_14_58_2_n1]: These words of the king are intended to be reported to his queen who would understand the allusion. The sense is this: cursed by Vasishtha, I have become a cannibal. My condition is intolerable. By this gift of the ear-rings to a deserving Brahmana, much merit may arise. That merit may relieve me.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +146,11 @@ _सौदास बोले—_ प्रिये! मैं जिस दु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Saudasa said, 'Kshatriyas are seen to honour the Brahmanas from the very beginning of the creation. Towards the Brahmanas, however, many offences arise (on the part of Kshatriyas). As regards myself, I am always bent in humility before them. I am overtaken by a calamity through a Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजानिसर्गाद् विप्रान् वै क्षत्रियाः पूजयन्ति ह।  
@@ -148,6 +170,11 @@ _सौदास बोले—_ ब्रह्मन्! क्षत्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Possessed of Madayanti, I do not see any other refuge.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +216,13 @@ _सौदास बोले—_ ब्रह्मन्! क्षत्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O foremost of all persons having of a high goal, I do not behold any other refuge for myself in the matter of approaching the gates of Heaven, or in continuing here, O best of regenerate ones. It is impossible for a king that is hostile to Brahmanas to continue living in this world or in attaining to happiness in the next. Hence have I given thee these my jewelled ear-rings which were coveted by thee. Do thou now keep the compact which thou hast made with me today.' [^g14_14_58_3_n1]
+
+[^g14_14_58_3_n1]: This also is an allusion to the dreadful curse of Vasishtha. The king refers to Madayanti as his only refuge. She may save him by doing an act or special merit, viz., giving away her costly ear-rings to a truly deserving Brahmana.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि राज्ञा विशेषेण विरुद्धेन द्विजातिभिः।  
@@ -208,6 +242,11 @@ _सौदास बोले—_ ब्रह्मन्! क्षत्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Utanka said, 'O king, I shall certainly act according to my promise.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +311,15 @@ _उत्तंकने कहा—_ राजन्! शत्रुसं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I shall truly come back and place myself under thy power. There is, however, a question, O scorcher of foes, which I wish to ask thee.'
+
+"Saudasa said, 'Say, O learned Brahmana, what is in thy mind. I shall certainly reply unto thy words. I shall dispel whatever doubt may be in thy mind. I have no hesitation in this.'
+
+"Utanka said, 'Those who are skilled in the rules of duty say that Brahmanas are of restrained speech.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूहि विप्र यथाकामं प्रतिवक्तास्मि ते वचः।  
@@ -324,6 +372,11 @@ _उत्तंकने कहा—_ राजन्! धर्मनिप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+One who behaves wrongly towards friends is regarded as vile as a thief.' Thou, again, O king, hast become my friend today. Do thou then, O foremost of men, give me such counsel as is approved by the wise. As regards myself, I have now obtained the fruition of my wishes.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् मित्रतामद्य सम्प्राप्तो मम पार्थिव।  
@@ -368,6 +421,15 @@ _उत्तंकने कहा—_ राजन्! धर्मनिप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou, again, art a cannibal. Is it proper for me to come back to thee or not?' [^g14_14_58_6_n1]
+
+[^g14_14_58_6_n1]: The sense is this: a Brahmana is never loose of tongue. He is truthful. Hence, having passed my word to thee about my return, thou mayst be sure that I would keep my word. One, again, that acts improperly towards a friend, comes to be regarded as a thief. By this, Utanka reminds the king that he should not inflict any wrong on him by carrying out his intention of eating him up.
+
+"Saudasa said, 'If it is proper (for me), O foremost of superior Brahmanas, to say what thou askest, I should then, O best of regenerate ones, tell thee that thou shouldst never come back to me. O perpetuator of Bhrigu's race, by acting even thus, thou wilt attain to what is beneficial to thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +476,13 @@ _सौदासने कहा—_ द्विजश्रेष्ठ! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If thou comest back, O learned Brahmana, thou wilt surely meet with death.'
+
+"Vaisampayana continued, 'Thus addressed by the intelligent king in respect of what was beneficial for him.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तदा राज्ञा क्षमं बुद्धिमता हितम्।  
@@ -441,6 +510,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Utanka took leave of the monarch and set out for the presence of Ahalya. Desirous of doing what was agreeable to the wife of his preceptor, he took the ear-rings with him and set out with great speed for reaching the retreat of Gautama.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीत्वा कुण्डले दिव्ये गुरुपत्न्याः प्रियंकरः।  
@@ -466,6 +540,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Protecting them even in the manner directed by Madayanti, that is, binding them within the folds of his black deer-skin, he proceeded on his way.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +602,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After he had proceeded for some distance, he became afflicted by hunger.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पातयमानस्य बिल्वापहृतचक्षुषः ।  
@@ -549,6 +633,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+He there beheld a Vilwa tree bent down with the weight of (ripe) fruits. He climbed that tree. Causing his deer-skin, O chastiser of foes, to hang on a branch, that foremost of regenerate persons then began to pluck some fruits. While he was employed in plucking those fruits with eyes directed towards them, some of them fell, O king, on that deerskin in which those ear-rings had been carefully tied by that foremost of Brahmanas. With the strokes of the fruits, the knot became untied. Suddenly that deer-skin, with the ear-rings in it, fell down. When the knot being unfastened, the deer-skin fell down on the ground, a snake who was there beheld those jewelled ear-rings.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +666,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That snake belonged to the race of Airavata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -663,6 +757,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+With great promptness he took up the ear-rings in his mouth and then entered an anthill. Beholding the ear-rings taken away by that snake, Utanka, filled with wrath and in great anxiety of mind, came down from the tree. Taking his staff he began to pierce that anthill.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य वेगमसह्यं तमसहन्ती वसुन्धरा।  
@@ -684,6 +783,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That best of Brahmanas, burning with wrath and the desire for revenge, ceaselessly employed himself for five and thirty days in that task.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -713,6 +817,19 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The goddess Earth, unable to bear the force of Utanka's walking staff and with body torn therewith, became exceedingly anxious. Unto that regenerate Rishi then, who continued to dig the Earth from desire of making a path to the nether regions inhabited by the Nagas, the chief of the celestials, armed with the thunder, came there, on his car drawn by green horses. Endued with great energy, he beheld that foremost of Brahmanas, as he sat there engaged in his task.' [^g14_14_58_8_n1]
+
+[^g14_14_58_8_n1]: Vilwa is the Aegle marmalos.
+
+"Vaisampayana continued, 'Assuming the garb of a Brahmana afflicted with the sorrow of Utanka, the chief of the celestials addressed him, saying, 'This (purpose of thine) is incapable of being achieved. The regions of the Nagas are thousands of Yojanas removed from this place. I think that thy purpose is not capable of being achieved with thy walking staff.'
+
+"Utanka said, 'If, O Brahmana, the ear-rings be not recovered by me from the regions of the Nagas, I shall cast off my life-breaths before thy eyes, O foremost of regenerate persons!'
+
+"Vaisampayana said, 'When the thunder-armed Indra failed to divert Utanka from his purpose, he united the latter's walking staff with the force of thunder. Then, O Janamejaya, the Earth, opening with those strokes having the force of thunder, yielded a way to the (nether) regions inhabited by the Nagas. By that path Utanka entered the world of Nagas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -815,6 +932,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He saw that that region lay extended thousands of Yojanas on all sides.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन मार्गेण तदा नागलोकं विवेश ह।  
@@ -855,6 +977,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, O blessed one, it was equipt with many walls made of pure gold and decked with jewels and gems.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वापीः स्फटिकसोपाना नदीश्च विमलोदकाः।  
@@ -875,6 +1002,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There were many fine tanks of water furnished with flights of stair-cases made of pure crystal, and many rivers of clear and transparent water. He saw also many trees with diverse species of birds perching on them. That perpetuator of Bhrigu's race behold the gate of that region which was full five Yojanas high and a hundred Yojanas in width.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य लोकस्य च द्वारं स ददर्श भृगूद्वहः।  
@@ -894,6 +1026,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Beholding the region of the Nagas, Utanka became very cheerless. Indeed, he, despaired of getting back the earrings. Then there appeared unto him a black steed with a white tail. His face and eyes were of a coppery hue, O thou of Kuru's race, and he seemed to blaze forth with energy. Addressing Utanka, he said, 'Do thou blow into the Apana duct of my body. Thou wilt then, O learned Brahmana, get back thy ear-rings which have been taken away by a descendant of Airavata's race! Do not loathe to do my bidding, O son. Thou didst it often at the retreat of Gautama in former days.'
+
+"Utanka said, 'How did I know thee in the retreat of my preceptor?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -980,6 +1119,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, I wish to hear how I did in those days what thou biddest me do now.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं भवन्तं जानीयामुपाध्यायाश्रमं प्रति।  
@@ -1007,6 +1151,11 @@ _उत्तंकने पूछा—_ गुरुदेवके आश्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"The steed said, 'Know, O learned Brahmana, that I am the preceptor of thy preceptor, for I am the blazing Jatavedas (deity of fire). By thee I was often worshipped for the sake of thy preceptor, O child of Bhrigu's race, duly and with a pure heart and body. For that reason I shall accomplish what is for thy good. Do my bidding without delay.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरोर्गुरुं मां जानीहि ज्वलनं जातवेदसम्।  
@@ -1028,6 +1177,11 @@ _घोड़ेने कहा—_ ब्रह्मन्! मैं तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus addressed by the deity of fire, Utanka did as he was directed. The deity then, gratified with him, blazed up for consuming everything.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1055,6 +1209,11 @@ _घोड़ेने कहा—_ ब्रह्मन्! मैं तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+From the pores of his body, O Bharata, in consequence of his very nature, a thick smoke issued threatening terrors to the world of Nagas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य रोमकूपेभ्यो धम्यतस्तत्र भारत।  
@@ -1079,6 +1238,11 @@ _घोड़ेने कहा—_ ब्रह्मन्! मैं तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With that mighty and wide-spreading smoke, O Bharata, everything became enveloped in gloom, so that nothing, O king, could any longer be seen in the world of the Nagas.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1107,6 +1271,11 @@ _घोड़ेने कहा—_ ब्रह्मन्! मैं तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Cries of woe were heard throughout the mansions of the Airavatas, uttered by the Nagas headed by Vasuki, O Janamejaya. Enveloped by that smoke, the palaces could no longer be seen, O Bharata.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1158,6 +1327,11 @@ _घोड़ेने कहा—_ ब्रह्मन्! मैं तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These resembled woods and hill overwhelmed by a thick forest.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा च निश्चयं तस्य महर्षेरतितेजसः।  
@@ -1177,6 +1351,11 @@ _घोड़ेने कहा—_ ब्रह्मन्! मैं तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+With eyes that were red in consequence of that smoke, and afflicted by the energy of the deity of fire, the Nagas came out of their mansions to the high-souled son of Bhrigu's race for ascertaining what was the matter. Having heard what the matter was from that ascetic of immeasurable energy, all the Nagas, with fear depicted on their eyes, offered him their worship according to due forms.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1204,6 +1383,11 @@ _घोड़ेने कहा—_ ब्रह्मन्! मैं तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, all the Nagas placing the old and the young one's before them, bowed unto him with their heads and joining their hands addressed him, saying, 'Be gratified with us, O holy one!' Having gratified that Brahmana and offered him water to wash his feet and the ingredients of the Arghya (for honouring him), the Nagas gave him those celestial and highly-adored ear-rings.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसाद्य ब्राह्मणं ते तु पाद्यमर्घ्यं निवेद्य च।  
@@ -1223,6 +1407,11 @@ _घोड़ेने कहा—_ ब्रह्मन्! मैं तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thus honoured by them, Utanka of great prowess, circumambulating the deity of fire, started for the retreat of his preceptor.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1250,6 +1439,11 @@ _घोड़ेने कहा—_ ब्रह्मन्! मैं तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Indeed, repairing quickly to Gautama's asylum, O king, he presented those ear-rings unto the wife of his preceptor, O sinless one.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा त्वरितो राजन् गौतमस्य निवेशनम्।  
@@ -1269,6 +1463,11 @@ _घोड़ेने कहा—_ ब्रह्मन्! मैं तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+That best of Brahmanas also told his preceptor everything about Vasuki and the other Nagas that had occurred.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1296,6 +1495,11 @@ _घोड़ेने कहा—_ ब्रह्मन्! मैं तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It was even thus, O Janamejaya, that the high-souled Utanka, having wandered through the three worlds, fetched those jewelled ear-rings (for his preceptor's wife).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं महात्मना तेन त्रील्लोँकान् जनमेजय।  
@@ -1321,6 +1525,11 @@ _घोड़ेने कहा—_ ब्रह्मन्! मैं तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Of such prowess, O chief of Bharata's race, was the ascetic Utanka. So austere were the penances with which he was endued. I have thus told thee what thou hadst asked me.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

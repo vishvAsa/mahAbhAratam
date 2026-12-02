@@ -40,6 +40,11 @@ title = "10 बीजम् माम्"
 
 7.8 - 7.11 All these entities with their peculiar characteristic are born from Me alone. They depend on Me; inasmuch as they constitute My body, they exist in Me alone. Thus I alone exist while all of them are only My modes.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'The primeval Seed of all beings, Pārtha! footnote{Name of Arjuna.} know Me (to be). The wisdom of the wise, I am; and the lustre of the illustrious. (I am).'
+</details>
 </details>
 
 </div>
@@ -111,6 +116,7 @@ of those possessed of that.
 तेजोरूपे मयि तेजस्विनः प्रोता इत्यर्थः।
 </details>
 
+
 <details><summary>रामरायः - १०</summary>
 
 बीजमिति। हे पार्थ! मां सर्वभूतानां सनातनं बीजं विद्धि। बीजशब्दार्थमाह`—`प्ररोहकारणमिति। प्ररोहः प्रादुर्भावः, तत्र कारणम्। यथा वृक्षाणां प्रादुर्भावे वटादिबीजजातं कारणम् , तद्वत् सर्वभूतप्रादुर्भावे अहमेव अनादिकारणमित्यर्थः। तथा च बीजत्वधर्मविशिष्टे मयि सर्वभूतानि प्रोतानीति फलितार्थः, प्रकरणानुरोधात्। न च ‘जीवनं सर्वभूतेषु’ इति पुनरुक्तिः, ईश्वरस्य जीवनभूतत्वबीजभूतत्वधर्मद्वयवशात् सर्वभूतप्रोतत्वस्य द्वेधोक्तिरित्यदोषात्। 
@@ -136,6 +142,22 @@ of those possessed of that.
 बुद्धिशब्दो नात्रान्तःकरणपरः, सर्वेषामपि बुद्धिमत्त्वेन बुद्धिमतामिति विशिष्य वक्तुमयुक्तत्वात् ; किन्तु विवेकशक्तिपर इत्याह `—`बुद्धिर्विवेकशक्तिरिति। सदसद्वस्तुविवेचनसामर्थ्यमित्यर्थः। कस्येयं शक्तिः? अत आह`—`अन्तःकरणस्येति। बुद्धिमतामाश्रयभूता प्रधानभूता च बुद्धिरहमस्मीत्यर्थः॥१०॥
 
 [^१_३७७]: पूर्वं ‘रसोऽहमप्सु’ इत्यादिना प्रधान्येन धर्मनिर्देशात् प्रकरणाद् धर्मपरत्वं बीजशब्दस्येति तदाशयः। पूर्वत्र अप्सु इत्यादिसप्तमीनिर्देशात् तथात्वेऽपि ‘बीजं मां सर्वभूतानां विद्धि’ इत्यत्र तथा निर्देशाभावात् न धर्मपरत्वमिति समाधानमभिप्रेत्य दूषयति—धर्मीति।
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+Know Me, O Pârtha, as the eternal seed of all beings; I am the intelligence of the intelligent, the bravery of the brave.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+बीजं मामिति । मामेवेश्वरं बीजं सर्वेषामप्याकाशादिभूतानामाविर्भूतिकारणं विद्धि विजानीहि ! ननु यथा भूतानां तथा तवापि कारणमस्तीत्याशङ्काया ऽसा काष्ठा सा परा गतिःऽ इति ऽविश्वस्मादिन्द्र उत्तरःऽ इति ऽन तस्य कश्चिजनिताऽ इति च श्रवणादहमेव सर्वस्मादुत्तरः सर्वस्याप्यादिकारणं नतु मम कारणमस्तीत्याह-सनातनमिति । सर्वस्मात्प्राक्तनं स्वयं निष्कारणमित्यर्थः । ततो यदुक्तं मत्तः परतरमिति मयि सर्वमिति तत्सिद्धम् । एतेन स्वस्यैव सर्वकारणत्वं सर्वस्यापि स्वमात्रत्वं च स्थापितं, तथापीदानीं बुद्ध्यादीनामात्मप्रकाशत्वं बोधयितुमर्थात्तद्गतां तत्कारणत्वं तन्मात्रत्वं चाह—बुद्धिरिति । बुध्यते आत्मानात्मा च धर्माधर्मादिरप्यवगम्यतेऽनयेति बुद्धिः प्रज्ञा तद्गतामहं बुद्धिः बुद्धिरूपं कारणमस्मि । मयि बुद्ध्यात्मके ते प्रोताः सन्तो मदात्मना मयि तिष्ठन्तीत्यर्थः । तेजः प्रागल्भ्यं चेतनधर्मत्वादामप्रकाशप्रवृत्तिहेतुकं परेषामप्रधृष्यमभिभावकं च यत्तेजस्तद्गतामहं तेजोरूपं कारणमस्मि । तदात्मके मयि ते प्रोता मदात्मना मयि तिष्ठन्तीत्यर्थः ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+बीजमिति । हे पार्थ! चेतनाचेतनात्मकनां सर्वभूतानां सनातनं चिरंतनं बीजं मां विद्धि । सजातीयकार्योत्पादनसमर्थत्वेनोत्तरोत्तरकार्यानुस्यूतत्वमेव बीजस्य सनातनत्वम्; चिरंतनबीजभूते मयि सर्वभूतानां प्रोतत्वात् । तथा बुद्धिमतां व्यवसायिनां प्रत्यक्परैक्याभिव्यञ्जिका बुद्धिर्ज्ञानमहमस्मि; बुद्धिस्वरूपे मयि बुद्धिमज्जन्तूनां प्रोतत्त्वात् । तथा तेजस्विनां सर्वोत्कृष्टं तेजः प्रागल्भ्यमहमस्मि; सर्वसामर्थ्यरूपे मयि समर्थानां प्रोतत्वात् ।  
+बलकामावप्यहमेवेत्याह—
 </details>
 </details>
 
@@ -266,6 +288,11 @@ of those possessed of that.
 तदुपजीवनेन स्थित्यभावः। कुत एतत् इत्यत आह **उक्तं चे**ति। न केवलं
 मुक्तविरोधादिति चार्थः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Pārtha, know Me, the Eternal, as the seed of all beings; I am the Buddhi of all those that are endowed with Buddhi, I am the brilliance of all the brilliant.
+</details>
 </details>
 
 </div>
@@ -275,12 +302,18 @@ of those possessed of that.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥7.10 7.11॥ बीजमिति। बलमिति। बीजं सूक्ष्ममादिकारणम् ( सूक्ष्मादिकारणम्)। कामरागविवर्जितं बलं सकलवस्तुधारणसमर्थम् ऊर्जोरूपम् ( omits रूपम्)। कामः +++(S omits कामः)+++ इच्छा संविन्मात्ररूपा यस्या घटपटादिभिर्धर्मरूपैर्नास्ति विरोधः। इच्छा हि सर्वज्ञ भगवच्छक्तितया अनुयायिनी न क्वचिद्विरुध्यते धर्मैस्तु आगन्तुकैर्घटपटादिभिर्भिद्यते +++(S घटादिभिर्भि )+++ इति तदुपासकतया शुद्धसंवित्स्वभावत्वं ज्ञानिनः। उक्तं च शिवोपनिषदि इच्छायामथ वा ज्ञाने जाते चित्तं निवेशयेत् +++(V 98 )+++ इतिजाते एव न तु बाह्यप्रसृते इत्यर्थ। एवं व्याख्यानं त्यक्त्वा ये परस्परानुपघातकं त्रिवर्गं सेवेत इत्याशयेन व्याचक्षते ते संप्रदायक्रममजानानाः भगवद्रहस्यं च व्याचक्षणा नमस्कार्या एव।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 7.10 See Comment under 7.11
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+बीजं मां सर्वभूतानां विद्धि पार्थ सनातनम् ।  
+बुद्धिर्बुद्धिमतामस्मि तेजस्तेजस्विनामहम् ॥ १० ॥
 </details>
 </details>
 
@@ -356,6 +389,16 @@ of those possessed of that.
 7.10 बीजम् seed; माम् Me; सर्वभूतानाम् of all beings; विद्धि know; पार्थ
 O Partha; सनातनम् eternal; बुद्धिः intelligence; बुद्धिमताम् of the intelligent; अस्मि am (I); तेजः splendour; तेजस्विनाम् of the splendid;
 अहम् I.Commentary Seed means cause.Tejas also means heroism or bravery.Had Arjuna asked; Who is the seed for Thee; the Lord would have replied; There is no seed for Me. There is no cause for Me. I am the source of everything. I am the causeless Cause. I am the primeval Being.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+Know me, O Pārtha, to be the eternal seed of all beings. I am the intelligence of the intelligent and the prowess of the powerful.
+</details>
+
+<details><summary>Telang</summary>
+
+Know me, O son of Prithâ! to be the eternal seed of all beings; I am the discernment of the discerning ones, and I the glory of the glorious.
 </details>
 </details>
 

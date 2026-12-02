@@ -29,6 +29,11 @@ title_full = "013 श्रीकृष्णद्वारा ममताक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vasudeva said, "O scion of Bharata's race, salvation is not attained by foregoing the external things (like kingdom, etc), it is only attained by giving up things which pander to the flesh (body).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न बाह्यं द्रव्यमुत्सृज्य सिद्धिर्भवति भारत।  
@@ -53,6 +58,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The virtue and happiness which are attainable by the person who has renounced only the external objects, but who is at the same time engrossed by passions and weakness of the flesh, let these be the portion of our enemies. The word with two letters is Mrit-yu (death of the soul or perdition), and the word with three letters is Sas-wa-ta (Brahman) or the eternal spirit.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The consciousness that this or that thing is mine, or the state of being addicted to worldly objects is Mrityu and the absence of that feeling is Saswatam.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्व्यक्षरस्तु भवेन्मृत्युस्त्र्यक्षरं ब्रह्म शाश्वतम्।  
@@ -104,6 +119,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+And these two, Brahman and Mrityu, O king, have their seats in the souls of all creatures, and remaining unseen, they, without doubt, wage war with each other.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्ममृत्यू ततो राजन्नात्मन्येव व्यवस्थितौ।  
@@ -128,6 +148,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And if, O Bharata, it be true that no creature is ever destroyed, then one doth not make oneself guilty of the death of a creature by piercing (destroying) its body. What matters the world to a man, if having acquired the sovereignty of the whole earth with its mobile and immobile creation, he does not become attached to it, or engrossed in its enjoyment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +210,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+But the man who having renounced the world, has taken to the life of the recluse in the forest, living on wild roots and edibles, if such a man, O son of Pritha, has a craving for the good things of the world, and is addicted to them, he may be said to bear Mrityu (death) in his mouth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा वसतः पार्थ वने वन्येन जीवतः।  
@@ -204,6 +234,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou, O Bharata, watch and observe the character of thy external and internal enemies, (by means of thy spiritual vision), And the man who is able to perceive the nature of the eternal reality is able to overreach the influence of the great fear (perdition).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +273,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Men do not look with approbation upon the conduct of those who are engrossed in worldly desires and there is no act without having a desire (at its root) and all (Kama) desires are, as it were, the limbs (offshoots) of the mind. Therefore, wise men knowing this subjugate their desires.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामात्मानं न प्रशंसन्ति लोके  
@@ -270,6 +310,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Yogi who holds communion with the Supreme Spirit, knows Yoga to be the perfect way (to salvation) by reason of the practices of his many former births. And remembering that, what the soul desires, is not conducive to piety and virtue, but that the suppression of the desires is at the root of all true virtue, such men do not engage in the practice of charity, Vedic learning, asceticism and Vedic rites whose object is attainment of worldly prosperity, ceremonies, sacrifices, religious rules and meditation, with the motive of securing any advantage thereby.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +358,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+By way of illustration of this truth, the sages versed in ancient lore, recite these Gathas called by the name of Kamagita, do thou O Yudhishthira, listen to the recital of them in detail.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र गाथाः कामगीताः कीर्तयन्ति पुराविदः।  
@@ -338,6 +388,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+(Kama says) No creature is able to destroy me without resorting to the proper methods (viz., subjugating of all desires and practice of Yoga etc.) If a man knowing my power, strive to destroy me by muttering prayers etc., I prevail over him by deluding him with the belief that I am the subjective ego within him.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +444,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+If he wish to destroy me by means of sacrifices with many presents, I deceive him by appearing in his mind as a most virtuous creature amongst the mobile creation, and if he wish to annihilate me by mastering the Vedas and Vedangas, I over reach him by seeming to his mind to be the soul of virtue amongst the immobile creation.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो मां प्रयतते नित्यं वेदैर्वेदान्तसाधनैः।  
@@ -438,6 +498,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+And if the man whose strength lies in truth, desire to overcome me by patience, I appear to him as his mind, and thus he does not perceive my existence, and if the man of austere religious practices, desire to destroy me by means of asceticism, I appear in the guise of asceticism in his mind, and thus he is prevented from knowing me, and the man of learning, who with the object of attaining salvation desires to destroy me, I frolic and laugh in the face of such a man intent on salvation.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +556,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I am the everlasting one without a compeer, whom no creature can kill or destroy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात्त्वमपि तं कामं यज्ञैर्विविधदक्षिणैः।  
@@ -517,6 +587,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+For this reason thou too, O prince, divert thy desires (Kama) to Virtue, so that, by this means, thou mayst attain what is well for thee.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +622,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Do thou therefore make preparations for the due performance of the horse sacrifice with presents, and various other sacrifices of great splendour, and accompanied with presents. Let not therefore grief overpower thee again, on beholding thy friends lying slain on the battlefield. Thou canst not see the men slain in this battle alive again. Therefore shouldst thou perform magnificent sacrifices with presents, so that thou mayst attain fame in this world, and reach the perfect way (hereafter)."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

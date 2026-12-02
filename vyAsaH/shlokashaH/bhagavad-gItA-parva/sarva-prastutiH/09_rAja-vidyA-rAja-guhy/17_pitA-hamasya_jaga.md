@@ -40,6 +40,11 @@ title = "17 पिताऽहमस्य जगतो"
 
 9.17 Of the world consisting of mobile and immobile entities, I alone am the father, mother, creator and grandfather. Here the term Dhatr stands for one other than the parents who helps in the birth of a particular person. Whatever is known from theVedas as purifying, I alone am that. I am the Pranava, which originates knowledge and forms the seed of the Vedas. I am the Veda comprising Rk, Saman and Yajus.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'Of this Universe, I am the Father, the Mother, the Patriarch, the Grandsire; the Knowable, the Holy, the syllable 'Aum'; also the Ṛik, the Sāma, the Yajus.'footnote{The three divisions of the Vedas = the Trayī.}
+</details>
 </details>
 
 </div>
@@ -106,6 +111,7 @@ also) is suggestive of the Atharva-veda.\] Moreover,
 गृह्यन्ते। एवकारोऽहमेवेत्यवधारणार्थः।
 </details>
 
+
 <details><summary>रामरायः - १७</summary>
 
 पितेति। ‘मम योनिर्महद् ब्रह्म तस्मिन् गर्भं दधाम्यह’मिति, ‘अहं बीजप्रदः पिता’ इति च वचनाज्जगतः पितृत्वमीश्वरस्य। जगन्मातुः प्रकृत्या ईश्वरेऽध्यस्तत्वाद् ईश्वरस्य प्रकृतिरूपत्वेन जगन्मातृत्वम्। पितामहो हिरण्यगर्भः, तस्यापीश्वरे कल्पितत्वादीश्वरस्य पितामहत्वम्। यद्वा पितैव हिरण्यगर्भः, पितामहस्त्वीश्वर इति। अथवा पुत्रं प्रति पिता यथा निमित्तकारणम्, माता तूपादानकारणम् , तद्वज्जगत् प्रति ईश्वरस्य निमित्तत्वादुपादानत्वाच्च पितृत्वं मातृत्वं च। [^१_४७९](मातुरुदरात्पुत्रोत्पत्तिदर्शनात् ‘जनिकर्तुः प्रकृति’रिति मातुरुपादानत्वम् , तत्र पितुर्निमित्तत्वान्निमित्तकारणत्वमिति विवेकः।) यद्येवमीश्वरो जगतः पिता, तर्हि कः पुनरीश्वरस्य पितेत्यत आह— पितामह इति। ईश्वरस्य पितेश्वर एव, न त्वन्यः कश्चिदस्ति, अजत्वात् तस्येति भावः। 
@@ -117,6 +123,22 @@ also) is suggestive of the Atharva-veda.\] Moreover,
 [^१_४७९]: अयं कुण्डलित एव दृष्टः। 
 
 [[४७९]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I am the father of this world, the mother, the dispenser, and grandsire; I am the knowable, the purifier, the syllable ‘Om,’ and also the Ṛik, the Sâman, and the Yajus also.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच पितेति । ऽमायाशबलं ब्रह्म ब्रह्मणोऽव्यक्तमव्यक्तान्महान् महत्तोऽहंकारः अहंकारात्पञ्चतन्मात्राणिऽ इति श्रवणादस स्च्रेएनाकाशादिप्रपञ्चस्य पिता जनको भूतादिरहमेव । माताऽव्यक्तमपरा प्रकृतिरहमेव । पितामहोऽक्षरसंज्ञको मायोपाधिरीश्वरोऽहमेव । धाता पोष्टाऽहं यद्यद्वेद्यं शब्दस्पर्शरूपादिलक्षणं वस्तु तत्सर्वमहमेव । अत्र यद्यत्पवित्रं शोधकं सूर्याग्निवाय्वादी तत्सर्वमहमेव । ओंकारः परावरयोर्ब्रह्मणोर्वाचकः सोऽहमेव । ऋक्सामयजूंषि चकारादथर्वेतिहासपुराणादिकमहमेव ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+पितेति । परिदृश्यमानस्य चराचरात्मकस्यास्य जगतः कारणमहमित्याह--पिता जनयिता निमित्तकारणम्, माता जनयित्र्युपादानकारणम्, अभिन्ननिमित्तोपादानकारणमहमित्यर्थः । सर्वकर्मफलप्रदाता कर्माध्यक्षो ऽहमेवेत्याह--धातेति । हिरण्यगर्भो ऽप्यहमित्याह—पितामह इति । मुमुक्षुकोटिवेदितव्यमहमित्याह—वेद्यमिति । पापपटलशोधकपुण्यतीर्थादिरहमित्याह—पवित्रमिति । वेद्यब्रह्मवेदनसाधनमहमित्याह—ओंकार इति । तत्प्रमाणमप्यहमित्याह—ऋगिति । ऋक्साम यजुरेव च, चकारादथर्वाङ्गिरसो ऽपि गृह्यते ।  
+इतश्च स्वस्य सर्वात्मकत्वे हेत्वन्तरमाचष्टे—
 </details>
 </details>
 
@@ -134,6 +156,11 @@ also) is suggestive of the Atharva-veda.\] Moreover,
 
 ॥9.17॥ Sri Jayatirtha did not comment on this sloka.
 </details>
+
+<details><summary>Subba Rau</summary>
+
+Of this world I am the father, the mother, the nourisher and the venerable; the one to be known, the holy thing, the sacred syllable, and also the Rik, Sama and Yajus.
+</details>
 </details>
 
 </div>
@@ -143,16 +170,18 @@ also) is suggestive of the Atharva-veda.\] Moreover,
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥9.16 -- 9.19॥ ननु कर्म तावत् कारककलापव्याप्तभेदोद्रेकि कथमभिन्नं भगवत्पदं प्रापयतीति उच्यते -- अहं क्रतुरिति अर्जुनेत्यनन्तम्। एकस्यैव निर्भागस्य ब्रह्मतत्त्वस्य परिकल्पित \[भेदवत्\] साधनाधीनं कर्म पुनरेकत्वं निर्वर्तयति क्रियायाः सर्वकारकात्मसाक्षात्कारेणावस्थाने भगवत्पदप्राप्तिं प्रत्यविदूरत्वात्। उक्तं च -- सेयं क्रियात्मिका शक्तिः शिवस्य पशुवर्तिनी।  
-  
-बन्धयित्री स्वमार्गस्था ज्ञाता सिद्ध्युपपादिका॥ +++(Spk; III; 16)+++इति मयाप्युक्तम् -- उपक्रमे यैव बुद्धिर्भावाभावानुयायिनी।  
-  
-उपसंहृतिकाले सा भावाभावानुयायिनी॥ इति। तत्र तत्र वितत्य विचारितचरमेतत् इतीहोपरम्यते +++(S omits इति)+++। तपाम्यहमित्यादि अद्वैतकथाप्रसङ्गेनोक्तम्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 9.17 See Comment under 9.19
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+पिताहमस्य जगतो माता धाता पितामहः ।  
+वेद्यं पवित्रमोङ्कार ऋक् साम यजुरेव च ॥ १८ ॥
 </details>
 </details>
 
@@ -230,6 +259,16 @@ the dispenser of the fruits of actions; पितामहः grandfather; व�
 (one) thing to be known; पवित्रम् the purifier; ओंकारः the Omkara; ऋक्
 Rik; साम Sama; यजुः Yajus; एव also; च and.Commentary Dhata Supporter or sustainer by dispenser of the fruits of actions.Isvara or the Saguna Brahman is the father. MulaPrakriti or the primordial Nature is the mother. The pure Satchidananda Para Brahman (ExistenceKnowledgeBliss Absolute) is the grandfather.Vedyam The one thing to be known. This is the Supreme Being.Pavitram Purifier. I am of the form of a bath in the holy river Ganga and the Gayatri Japa which purify the aspirants externally and internally.Cha and. This includes the AtharvanaVeda also.
 (Cf.XIV.3)
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am the father of this world, the mother, the dispenser, the grandsire, that which is to be known, the purifier, the Om and also the Vedas—Rich, Sāman and Yajus.
+</details>
+
+<details><summary>Telang</summary>
+
+I am the father of this universe, the mother, the creator, the grandsire, the thing to be known, the means of sanctification, the syllable Om, the Rik, Sâman, and Yagus also; the goal, the sustainer, the lord, the supervisor, the residence, the asylum, the friend, the source, and that in which it merges, the support, the receptacle, and the inexhaustible seed.
 </details>
 </details>
 

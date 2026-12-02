@@ -29,6 +29,11 @@ title_full = "050 अश्वत्थामाके उद्\u200cगार"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Aswatthaman said, 'The kine, O Karna, have not yet been won, nor have they yet crossed the boundary (of their owner's dominions), nor have they yet reached Hastinapura.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तावज्जिता गावो न च सीमान्तरं गताः।  
@@ -55,6 +60,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Why dost thou, therefore, boast of thyself? Having won numerous battles, and acquired enormous wealth, and vanquished hostile hosts, men of true heroism speak not a word of their prowess. Fire burneth mutely and mutely doth the sun shine.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -86,6 +96,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Mutely also doth the Earth bear creatures, both mobile and immobile. The Self-existent hath sanctioned such offices for the four orders that having recourse to them each may acquire wealth without being censurable.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुर्वर्ण्यस्य कर्माणि विहितानि स्वयम्भुवा।  
@@ -111,6 +126,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+A Brahmana, having studied the Vedas, should perform sacrifices himself, and officiate at the sacrifices of others. And a Kshatriya, depending upon the bow, should perform sacrifices himself but should never officiate at the sacrifices of others. And of Vaisya, having earned wealth, should cause the rites enjoined in the Vedas to be performed for himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधीत्य ब्राह्मणो वेदान् याजयेत यजेत वा।  
@@ -131,6 +151,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+A Sudra should always wait upon and serve the other three orders.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +205,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 वर्तमाना इति । न्यायेन पृथिवीं जित्वाऽपि सन्तो विगुणानपि गुरून् सत्कुर्वन्ति त्वं त्वन्यायेन पाण्डवं जित्वा साधूनपि गुरून् निन्दसीति भावः ॥७॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+यथावृत्तं सरूपेण इत्यत्र अन्यः प्राकृतः कृपणो जनः यथावृत्तं स्वनीचवर्तनमनतिक्रम्य सरूपेण तस्य वृत्तस्य समानेन नानाविस्तरूपेण धनमधिकमिच्छति । तथा तेन नीचजनयोग्यद्यूतेन अनृते योगविधिं उपायत इति कल्पनां वैतण्डिकः वितण्डावादी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -189,6 +219,13 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+As regards those that live by practising the profession of flowers and vendors of meat, they may earn wealth by expedients fraught with deceit and fraud. Always acting according to the dictates of the scriptures, the exalted sons of Pandu acquired the sovereignty of the whole earth, and they always act respectfully towards their superiors, even if the latter prove hostile to them.
+
+What Kshatriya is there that expressed delight at having obtained a kingdom by means of dice, like this wicked and shameless son of Dhritarashtra?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +252,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Having acquired wealth in this way by deceit and fraud like a vendor of meat, who that is wise boast of it?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथाधिगम्य वित्तानि को विकत्थेद् विचक्षणः।  
@@ -239,6 +281,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+In what single combat didst thou vanquish Dhananjaya, or Nakula, or Sahadeva, although thou hast robbed them of their wealth?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +313,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In what battle didst thou defeat Yudhishthira, or Bhima that foremost of strong men? In what battle was Indraprastha conquered by thee?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरो जितः कस्मिन् भीमश्च बलिनां वरः।  
@@ -291,6 +343,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+What thou hast done, however, O thou of wicked deeds, is to drag that princess to court while she was ill and had but one raiment on?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव कतमद् युद्धं यस्मिन् कृष्णा जिता त्वया।  
@@ -311,6 +368,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou hast cut the mighty root, delicate as the sandal, of the Pandava tree. Actuated by desire of wealth, when thou madest the Pandavas act as slaves, rememberest thou what Vidura said!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूलमेषां महत् कृत्तं सारार्थी चन्दनं यथा।  
@@ -325,6 +387,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 मूलमिति । एषां पाण्डवानां मूलं महत् महच्छब्दवाच्यं ब्रह्म श्रीकृष्णाख्यं वेदवाक्यं ब्राह्मणाश्च । यथोक्तमादिपर्वणि- ‘मूलं कृष्णो ब्रह्म च ब्राह्मणाश्च’ इति । तदेतद्वेदविरुद्धमनृतं द्यूतं कुर्वता धार्तराष्ट्रेण धर्मस्य मूलं कृत्तं छिन्नम् । इदानीं च ब्राह्मणानवजानता त्वयाऽपि तदेव कृतम् । अतो धर्मनाशाद्भवतां नाशोऽवश्यं भावीत्यर्थः। मूलं कीदृशं चन्दनं यथा शान्तं शीतलं न तु दाहकं क्रोधरूपं तथा च दुर्योधनः केवलं क्रोधमय इत्युक्तं प्राक् । ‘दुर्योधनो मन्युमयो महाद्रुमः’ इति । सारार्थी कर्म कारयिथा इति व्यवहितेन सम्बन्धः । सारार्थी धनार्थी । ‘धने च सारम्’ इति मेदिनी । पाण्डवान् कर्मकारानिव कृतवानसि यत्र काले तत्र तदा विदुरः किमब्रवीत् । क्षयमूलं द्यूतमिति, तदिदानीं स्मरेति भावः । सूतेति सम्बोधयन्नक्षत्रियत्वादस्य युद्धेष्वकौशलं व्यनक्ति। ‘नन्वादित्यो वै दैवं क्षत्रम्’ इति श्रुतेर्दिव्यात् क्षत्रात् कुन्त्यां जातस्यास्य कथमक्षत्रत्वं युद्धाकौशलं चेति विदुषाऽप्यश्वत्थाम्ना वक्तुं युक्तमिति चेत् श्रृणु । सर्वेषां हि वणानां द्विविधं जन्म योनिजं संस्कारजं च । तत्र य एव योनिः स एव संस्कर्ता चेत्स एकजो न प्रकृतितश्च्यवते । कर्णस्तु दैवक्षत्रजोऽप्यक्षत्रियेण सूतेन संस्कृत इति द्विजातत्वात् क्षत्रियत्वेन प्रहर्तुं कुशलोऽपि सूतत्वेन परकीयप्रहारं सोढुमशक्त इति युद्धात्पलायते इत्याशयेनैनं सूर्यपुत्रं जानन्नपि सूतेति सम्बोधयति । तथा च मन्त्रवर्णः- 'सहस्व मन्यो अभिमातिमस्मे रुजन् मृणन् प्रमृणन् प्रेहि शत्रून् । उग्रं ते पाजो नन्वारुरुध्रे वशी वशं नयस एकजत्वम् । इति । अस्यार्थः- तापसो मन्युर्ऋषिः सङ्कल्पाधिष्ठात्रीं देवतां मन्युसञ्ज्ञां प्रार्थयते त्वया मन्यो इति सूक्ते तृतीयेयमृक् । यस्ते मन्यविति मध्यन्दिन इति माध्यन्दिने सवने श्येनयागे शत्रुमारणार्थेऽस्य सूक्तस्य विनियोगः हे मन्यो अस्मै शरणागताय राज्याय वा एतद्रक्षणार्थमिति यावत् । अभिमातिं सर्वतः पीडां पित्रादिभिः सह विरोधं ज्ञातिवधदोषं वा सहस्व क्षमस्व । कथं तेषां रक्षणं स्यादत आह - रुजन् रोगं प्राप्नुवन् मृणन् म्रियमाणो जराग्रस्त इत्यर्थः । प्रमृणन् अत्यन्तमासन्नमृत्युर्वा शत्रून् प्रेहि प्रकर्षेण जेतुं गच्छ । अत्र शरीरगतं रोगादि तदभिमानिनि चेतसि उपचर्यते । नन्वशक्तेन रागाद्याक्रान्तेन मया कथं शत्रवो जेतुं शक्या इत्याशङ्क्याह - उग्रमिति । उग्रं परमर्दनक्षमं ते तव पाजस्तेजो ननु निश्चितम् आरुरुध्रे आरोढुं शत्रून् समर्थमस्ति । दृष्टसङ्कल्पस्य हि तेजः परानवश्यं नाशयेदेवेत्यर्थः । एतदेवाह - वशी सर्वमस्य वशेऽस्तीति वशी । सङ्कल्पदार्ढ्यादेव ह्यगस्त्यादिभिः समुद्रपानादीन्यपि कृतानि । अत एव सर्वं जगत् त्वमेव वशं नयसे । वशित्वे हेतुः- हे एकज एकस्माज्जात नन्वेकमेव । मनः सङ्कल्पस्योपादानमिति व्यर्थं विशेषणमिति चैन्न कुण्डव्यावृत्त्यर्थत्वात् । स ह्यन्येन जातोऽन्येन च आत्मीयबुद्ध्या संस्कृत इति न दृढसङ्कल्पो भवति । न च परांस्त्रातुं शक्नोति द्विजत्वात् । तथाच लोके आभाणकः - यस्य द्वे वचने सद्विपितृक इति वक्तारो भवन्ति । अत एकजेत्यर्थवद्वचनम् । दत्तक्रीतादौ तु शास्त्रीयमेकस्यैव स्वत्वमस्तीति नासौ कुण्डतुल्य इति दिक् ॥१३॥
+</details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+कुलमेषाम् इत्यत्र एषां पुण्यकर्मणां कुरूणाम् ।
 </details>
 </details>
 
@@ -363,6 +430,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+We see that men and others, even insects and ants, show forgiveness according to their power of endurance. The son of Pandu, however, is incapable of forgiving the sufferings of Draupadi. Surely, Dhananjaya cometh here for the destruction of the sons of Dhritarashtra.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षयाय धार्तराष्ट्राणां प्रादुर्भूतो धनंजयः।  
@@ -382,6 +454,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It is true, affecting great wisdom, thou art for making speeches but will not Vibhatsu, that slayer of foes, exterminate us all!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैरान्तकरणो जिष्णुर्न नः शेषं करिष्यति ॥ १६ ॥
@@ -400,6 +477,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+If it be gods, or Gandharvas or Asuras, or Rakshasas, will Dhananjaya the son of Kunti, desist to fight from panic?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +514,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Inflamed with wrath upon whomsoever he will fall, even him he will overthrow like a tree under the weight of Garuda!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं यमेषोऽतिसंक्रुद्धः संग्रामे निपतिष्यति।  
@@ -457,6 +544,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Superior to thee in prowess, in bowmanship equal unto the lord himself of the celestials, and in battle equal unto Vasudeva himself, who is there that would not praise Partha?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्तो विशिष्टं वीर्येण धनुष्यमरराट्‌समम्।  
@@ -476,6 +568,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Counteracting celestial weapons with celestial, and human weapons with human, what man is a match for Arjuna?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +605,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those acquainted with the scriptures declare that a disciple is no way inferior to a son, and it is for this that the son of Pandu is a favourite of Drona.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रादनन्तरं शिष्य इति धर्मविदो विदुः।  
@@ -527,6 +629,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Employ thou the means now which thou hadst adopted in the match at dice,--the same means, viz., by which thou hadst subjugated Indraprastha, and the same means by which thou hadst dragged Krishna to the assembly!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +660,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This thy wise uncle, fully conversant with the duties of the Kshatriya order--this deceitful gambler Sakuni, the prince of Gandhara, let him fight now!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं ते मातुलः प्राज्ञः क्षत्रधर्मस्य कोविदः।  
@@ -572,6 +684,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The Gandiva, however, doth not cast dice such as the Krita or the Dwapara, but it shooteth upon foes blazing and keen-edged shafts by myriads.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +711,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 न चेति चकारात् त्रेताऽपि न भवतीत्यध्याहार्यम् । अयमर्थः - क्रमेण एकद्वित्रिचतुरङ्का‌ङ्कितैप्रदेशैर‌ङ्कचतुष्टयवान् पाशो भवति । तत्र एकाङ्कः कलिः । द्व्यङ्को द्वापरः । त्र्यङ्कस्त्रेता । चतुरङ्कः कृतं तत्र द्यूते पञ्च स्वीयाः पञ्च परकीयाश्च दीनारादयः स्थाप्यन्ते तदितः पाशप्रक्षेपे यद्येकाङ्क उपर्यायाति तर्हि स्वीयेष्वेक एव जितो भवति । यदि द्वौ तदा परकीयं दीनारद्वयं स्वीयश्चैको जितः। यदि त्र्यङ्क उपरि पतेत् तदा परकीयं त्रयं स्वीयं च त्रयं जितम् । चतुरङ्कस्योपरिपतने सर्वेऽपि स्वीयाः परकीयाश्च जिता भवन्ति । तथा च कलिपाते जयो नास्ति । द्वापरादिपाते उत्तरोत्तरवृद्ध्या जयोऽस्ति । तेन गाण्डीवस्थाः शराः सर्वथा न जयावहा इत्यर्थः ॥२४॥
 </details>
+
+<details><summary>वादिराजः (लक्षश्लोकालङ्कारः)</summary>
+
+न कृतं द्वापरं न च इत्यत्र कृतं भवद्द्यूतकर्मणः प्रतिकर्म न क्षिपति शकुनिं भवच्छकुनिवत् कश्चन शकुनिं च न क्षिपति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -603,6 +725,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The fierce arrows shot from the Gandiva, endued with great energy and furnished with vulturine wings, car, pierce even mountains.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +751,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The destroyer of all, named Yama, and Vayu, and the horse-faced Agni, leave some remnant behind, but Dhananjaya inflamed with wrath never doth so.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तकः पवनो मृत्युस्तथाग्निर्वडवामुखः ।  
@@ -644,6 +776,11 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+As thou hadst, aided by thy uncle, played a dice in the assembly so do fight in this battle protected by Suvala's son.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा सभायां द्यूतं त्वं मातुलेन सहाकरोः।  
@@ -663,6 +800,13 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Let the preceptor, if he chooses fight; I shall not, however, fight with Dhananjaya.
+
+We are to fight with the king of the Matsyas, if indeed, he cometh in the track of the kine.'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

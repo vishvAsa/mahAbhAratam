@@ -31,6 +31,11 @@ title_full = "020 नारदजीका प्राचीन राजर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana said, 'Those foremost of ascetics, viz. Narada and Parvata and Devala of austere penances, came there to see king Dhritarashtra. The Island-born Vyasa with all his disciples, and other persons endued with great wisdom and crowned with ascetic success, and the royal sage Satayupa of advanced years and possessed of great merit, also came.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत्र मुनिश्रेष्ठा राजानं द्रष्टुमभ्ययुः।  
@@ -53,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Kunti worshipped them with due rites, O king. All those ascetics were highly gratified with the worship offered to them.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां कुन्ती महाराज पूजां चक्रे यथाविधि।  
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Those great Rishis gladdened the high-souled king Dhritarashtra with discourses on religion and righteousness.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र धर्म्याः कथास्तात चक्रुस्ते परमर्षयः।  
@@ -92,6 +107,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+At the conclusion of their converse, the celestial Rishi Narada, beholding all things as objects of direct perceptions, said the following words.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +137,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Narada said, 'There was a ruler of the Kekayas, possessed of great prosperity and perfectly fearless. His name was Sahasrachitya and he was the grandfather of this Satayupa. Resigning his kingdom to his eldest son endued with a large measure of righteousness, the virtuous king Sahasrachitya retired into the woods.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +183,11 @@ _नारदजी बोले—_ राजन्! पूर्वकाल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Reaching the other end of blazing penances, that lord of Earth. endued with great splendour, attained to the region of Purandara where he continued to live in his company.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा तपसः पारं दीप्तस्य वसुधाधिपः।  
@@ -177,6 +207,11 @@ _नारदजी बोले—_ राजन्! पूर्वकाल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+On many occasions, while visiting the region of Indra, O king, I saw the monarch, whose sins had all been burnt off by penances, residing in Indra's abode.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +233,11 @@ _नारदजी बोले—_ राजन्! पूर्वकाल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After the same manner, king Sailalaya, the grandfather of Bhagadatta, attained to the region of Indra by the power alone of his penances.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा शैलालयो राजा भगदत्तपितामहः।  
@@ -217,6 +257,11 @@ _नारदजी बोले—_ राजन्! पूर्वकाल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There was another king, O monarch, of the name of Prishadhra who resembled the wielder of the thunder-bolt himself.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +285,11 @@ _नारदजी बोले—_ राजन्! पूर्वकाल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+That king also, by his penances proceeded from the Earth to Heaven. In this very forest, O king, that lord of Earth, Purukutsa, the soil of Mandhatri, attained to high success. That foremost of rivers, viz., Narmada, became the consort of that king. Having undergone penances in this very forest, that ruler of Earth proceeded to Heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्नरण्ये नृपते मान्धातुरपि चात्मजः।  
@@ -262,6 +312,11 @@ _नारदजी बोले—_ राजन्! पूर्वकाल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There was another king, highly righteous, of the name of Sasaloman. He too underwent severe austerities in this forest and then ascended to Heaven.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शशलोमा च राजाऽऽसीद् राजन् परमधार्मिकः।  
@@ -281,6 +336,11 @@ _नारदजी बोले—_ राजन्! पूर्वकाल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Thou also, O monarch, having arrived at this forest, shalt, through the grace of the Island-born, attain to a goal that is very high and that is difficult of attainment.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +362,11 @@ _नारदजी बोले—_ राजन्! पूर्वकाल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thou also, O foremost of kings, at the end of thy penances, become endued with great prosperity and, accompanied by Gandhari, attain to the goal reached by those high-souled ones.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं चापि राजशार्दूल तपसोऽन्ते श्रिया वृतः।  
@@ -321,6 +386,11 @@ _नारदजी बोले—_ राजन्! पूर्वकाल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Dwelling in the presence of the slayer of Vala, Pandu thinks of thee always. He will, O monarch, certainly assist thee in the attainment of prosperity.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +413,11 @@ _नारदजी बोले—_ राजन्! पूर्वकाल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Through serving thee and Gandhari, this daughter-in-law of thine, possessed of great fame, will attain to residence with her husband in the other world. She is the mother of Yudhishthira who is the eternal Dharma. We behold all this, O king, with our spiritual vision.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव शुश्रूषया चैव गान्धार्याश्च यशस्विनी।  
@@ -364,6 +439,11 @@ _नारदजी बोले—_ राजन्! पूर्वकाल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Vidura will enter into the high-souled Yudhishthira. Sanjaya also, through meditation, will ascend from this world into Heaven.'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +497,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Vaisampayana continued, 'That high-souled chief of Kuru's race, possessed of learning, having, with his wife, heard these words of Narada, praised them and worshipped Narada with unprecedented honours. The conclave of Brahmanas there present became filled with great joy, and desirous of gladdening king Dhritarashtra, O monarch, themselves worshipped Narada with profound regards. Those foremost of regenerate persons also praised the words of Narada.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वे नारदं विप्रसंघाः  
@@ -438,6 +523,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Then the royal sage Satayupa, addressing Narada, said, 'Thy holy self hath enhanced the devotion of the Kuru king, of all those people here, and of myself also, O thou of great splendour.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +569,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+I have, however, the wish to ask thee something.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति काचिद् विवक्षा तु तां मे निगदतः शृणु।  
@@ -518,6 +613,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Listen to me as I say it.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +659,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+It has reference to the king Dhritarashtra, O celestial Rishi, that art worshipped by all the worlds. Thou art acquainted with the truth of every affair. Endued with celestial sight, thou beholdest, O regenerate Rishi, what the diverse goals are of human beings. Thou hast said what the goal has been of the kings mentioned by thee, viz., association with the chief of celestials. Thou hast not, however, O great Rishi, declared what those regions are that will be acquired by this king. O puissant one, I wish to hear from thee what region will be acquired by the royal Dhritarashtra. It behoveth thee to tell me truly the kind of region that will be his and the time when he will attain to it.' Thus addressed by him, Narada of celestial sight and endued with austere penances, said in the midst of the assembly these words highly agreeable to the minds of all.'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो नारदस्तेन वाक्यं सर्वमनोऽनुगम्।  
@@ -584,6 +689,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Narada said, 'Repairing at my will to the mansion of Sakra, I have seen Sakra the lord or Sachi; and there, O royal sage. I have beheld king Pandu.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदृच्छया शक्रसदो गत्वा शक्रं शचीपतिम्।  
@@ -604,6 +714,11 @@ _नारदजी बोले—_ राजर्षे! एक दिन म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+There a talk arose, O monarch, regarding this Dhritarashtra and those highly austere penances which he is performing.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रेयं धृतराष्ट्रस्य कथा समरभवन्नृप।  
@@ -623,6 +738,11 @@ _नारदजी बोले—_ राजर्षे! एक दिन म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There I heard from the lips of Sakra himself that there are three years yet of the period of life allotted to this king.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -648,6 +768,11 @@ _नारदजी बोले—_ राजर्षे! एक दिन म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After that, king Dhritarashtra, accompanied by his wife Gandhari, will go to the regions of Kuvera and be highly honoured by that king of kings. He will go there on a car moving at his will, his person adorned with celestial ornaments. He is the son of a Rishi; he is highly blessed; he has burnt all his sins by his penances. Endued with a righteous soul, lie will rove at will through the regions of the deities, the Gandharvas, and the Rakshasas. That about which thou hast enquired is a mystery of the gods. Through my affection for you, I have declared this high truth.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुबेरभवनं गान्धारीसहितो नृपः।  
@@ -671,6 +796,13 @@ _नारदजी बोले—_ राजर्षे! एक दिन म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Ye all are possessed of the wealth of Srutis and have consumed all your sins by your penances.'
+
+"Vaisampayana continued..
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -716,6 +848,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+"Hearing these sweet words of the celestial Rishi, all the persons there assembled, as also king Dhritarashtra, became greatly cheered and highly pleased. Having cheered Dhritarashtra of great wisdom with such talk, they left the spot, wending away by the path that belongs to those who are crowned with success."'
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -42,6 +42,11 @@ title = "18 गतिर्भर्ता प्रभुः"
 
 9.18 'Gaith' means that which is reached. The meaning is that it is the place to be reached from everywhere. The 'supporter' is one who props. The 'ruler' is one who rules. The 'witness' is one who sees directly. The 'abode' is that where one dwells in as in a house etc. The 'refuge' is the intelligent being wh has to be sought, as he leads one to the attainment of desirable things and avoidance of evils. A 'friend' is one who wishes well. The 'base' is that place in which origin and dissolution takes place. I alone am that 'Nidhana', that which is preserved. What comes into being and is dissolved is Myself. The imperishable seed is that exhaustless cause everywhere. I alone am that.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+‘(I am) the Way, the Prop (or Spouse), the Master, the Witness, the Abode, the Refuge, the Friend; the Seat of evolution and dissolution, the Deposit, and the Imperishable Seed.’
+</details>
 </details>
 
 </div>
@@ -149,6 +154,7 @@ continuity of the seed never ends. Further,
 तदप्यहमेवेति पूर्वेणैव संबन्धः।
 </details>
 
+
 <details><summary>रामरायः - १८</summary>
 
 गतिरिति। अत्र जगतः इति पूर्वश्लोकस्थस्य पदस्यानुवृत्तिः। जगतो गतिरहम् , जगतो भर्ताऽहमित्याद्यूह्यम्। साक्षी साक्षाद्द्रष्टा। कृतं सत्कर्म, अकृतं दुष्कर्म। यद्वा कृतं विहितम् , अकृतम् अविहितम्। कृतं चाकृतं च कृताकृते, तयोः समाहारः कृताकृतं तस्य। कृताकृतयोरित्यर्थः। निवासो निलयः। निवसन्त्यस्मिन्निति निवासः। प्रभवत्यस्मादिति प्रभवः उपादानम्। प्रभवस्थानप्रलय- शब्दैः सृष्टिस्थितिलयहेतुत्वमुच्यते। अव्ययं यावत्संसारमविनाशीत्यर्थः। अबीजं बीजरहितं किञ्चित् सस्यादि न हि प्ररोहति। प्ररोहदर्शनादिति। संसाररूपाङ्कुरस्येति भावः। बीजसन्ततिः पुण्यपापादिलक्षणकर्मसन्ततिरिति भावः। न व्येति व्ययं नैति।  
@@ -156,6 +162,22 @@ continuity of the seed never ends. Further,
 अत्रापि - ‘जगति या याः स्वर्गादिगतयः, धारयितारः, शासितारः, साक्षिणः, वेश्मानि, शरण्यपुरुषाः, हितैषिणः, प्रभवप्रलयस्थानं घटादेः कार्यस्योत्पत्तिप्रलययोर्यत् स्थानं मृदादि तत् , निधानम् उत्पाद्यमुपसंहार्यं च घटादि, अव्ययानि कारणानि च तत् सर्वमहमेव’ इति रामानुजः। इदं च भाष्यं पूर्वोक्तदोषादेवोपेक्ष्यम्॥१८॥
 
 [[४८०]]
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+I am the Goal, the Sustainer, the Lord, the Witness, the Abode, the Shelter and the Friend, the Origin, Dissolution and Stay; the Treasure-house, the Seed imperishable.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+किंच गतिरिति । गतिर्गम्यते कर्मणा प्राप्यत इति गतिः कर्मफलं स्वर्गादिरहमेव । भर्ता धर्ता जगतः कूर्मादिरहमेव । प्रभुर्निंयन्ताहमेव प्राणिकृतकर्मणां साक्षी ऽआदित्यचन्द्रावनलोऽनिलश्चऽ इत्युक्तः सूर्यादिरहमेव । सर्वाणि भूतानि यस्मिन्निवसन्ति स निवासो भूतधात्र्यहमेव । आर्तानां शरणमार्तिहन्ताऽहमेव । सुहृत् दययैव प्राणिनामुपकर्ता चन्द्रः पर्जन्यो वायुर्वा सोऽहमेव । प्रभवः प्रभवत्यस्मात्सर्वमिति प्रभवः सर्वजगत्सृष्टिकारणं यः सोऽहमेव । प्रलयः सर्वस्य प्रकृष्टो लयो यस्मात्स प्रलयः सर्वजगत्संहर्तापि यः सोऽहमेव । स्थानमिति गर्भितणिजन्तं नाशदशापन्नं सर्वं यः स्थापयति स स्थानं स्थितिकारणमहमेव । निधानं निधीयते सर्वमस्मिन्निति निधानं कार्यकारणप्रपञ्चाधिष्ठानमहमेव । ज्ञानेन विनान्येन न व्येति न नश्यतीत्यव्ययं नाशरहितं जगद्वीजमव्याकृताख्यमप्यहमेव ।
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+गतिरिति । यावदविद्याद्वयं तावत्स्वर्गादिकर्मफलं गम्यत इति गमको ऽहमित्याह---गतिरिति । स्वकृतकर्मफलप्रदानेन जगत्पोष्टा ऽहमित्याह-भर्तेति । सर्वान्तरत्वेन नियामको ऽहमित्याह---प्रभुरिति । स्वसाक्ष्यपटलभावाभाववेक्षको ऽहमित्याह--साक्षीति । कार्यकारणप्रपञ्चो यत्र निवसति तदधिष्ठानमहमित्याह---निवास इति । प्रपन्नजनाध्यात्मिकादिदुःखानि यत्प्रबोधमात्रेण शीर्यन्ते तादृशो ऽहमित्याह---शरणमिति । प्रत्युपकारनैरपेक्ष्येण सर्वप्राण्युपकर्ता ऽहमेवेत्याह---सुहृदिति । प्रकर्षेण भवत्यनेन सर्वमिति तदुत्पत्तिकारणमहमित्याह--प्रभव इति । प्रलीयते ऽस्मिन् सर्वमिति प्रलयकारणमहमित्याह--प्रलय इति । तिष्ठत्यस्मिन् सर्वमिति सर्वाधिकरणमहमिति दर्शयति---स्थानमिति । कालान्तरोपभोग्यतया निधीयन्ते ऽस्मिन्निति निक्षेपो ऽहमित्यादिशति---निधानमिति । सर्वप्राणिनां प्ररोहकारणमहमिति प्रत्याययति--बीजमिति । बीजस्य नश्वरत्वशङ्कां शातयति--अव्ययमिति । व्रीह्यादिबीजानां नश्वरत्वे ऽपि सर्वप्ररोहबीजस्य पारमेश्वरस्य सच्चिदानन्दरूपत्वेन कदाचिन्न व्येतीत्यव्ययत्वं निरङ्कुशमित्यर्थः ।  
+इतश्च सर्वात्मकत्वं व्याचष्टे--
 </details>
 </details>
 
@@ -193,6 +215,11 @@ continuity of the seed never ends. Further,
 पश्चात्तत्र निधीयन्त इत्यर्थः। तत्कुतः इत्यत आह -- **तथा ही**ति।
 विश्वकर्मणीश्वरे शुभ्रचक्षुः शुद्धदृष्टिरहम्।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+(I am the goal, the Lord, master, witness, abode, refuge, well-wisher, origin, dissolution, foundation, treasure-house, seed, the unmodified.
+</details>
 </details>
 
 </div>
@@ -202,16 +229,37 @@ continuity of the seed never ends. Further,
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥9.16 -- 9.19॥ ननु कर्म तावत् कारककलापव्याप्तभेदोद्रेकि कथमभिन्नं भगवत्पदं प्रापयतीति उच्यते -- अहं क्रतुरिति अर्जुनेत्यनन्तम्। एकस्यैव निर्भागस्य ब्रह्मतत्त्वस्य परिकल्पित \[भेदवत्\] साधनाधीनं कर्म पुनरेकत्वं निर्वर्तयति क्रियायाः सर्वकारकात्मसाक्षात्कारेणावस्थाने भगवत्पदप्राप्तिं प्रत्यविदूरत्वात्। उक्तं च -- सेयं क्रियात्मिका शक्तिः शिवस्य पशुवर्तिनी।  
-  
-बन्धयित्री स्वमार्गस्था ज्ञाता सिद्ध्युपपादिका॥ +++(Spk; III; 16)+++इति मयाप्युक्तम् -- उपक्रमे यैव बुद्धिर्भावाभावानुयायिनी।  
-  
-उपसंहृतिकाले सा भावाभावानुयायिनी॥ इति। तत्र तत्र वितत्य विचारितचरमेतत् इतीहोपरम्यते +++(S omits इति)+++। तपाम्यहमित्यादि अद्वैतकथाप्रसङ्गेनोक्तम्।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 9.18 See Comment under 9.19
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+गतिर्भर्ता प्रभुः साक्षी निवासः शरणं सुहृत् ।  
+प्रभवः प्रलयः स्थानं निधानं बीजमव्ययम् ॥ १९ ॥
+
+अस्य जगतः समस्तस्य चराचरस्य विश्वस्य उत्पत्तिमूलकारणत्वात्  
+पिता माता चाहम् । यदिवा पितरौ यथा  
+अपत्यस्यसमस्तयोगक्षेमोद्वहने नित्यावहितौ, तथा अहमस्य जगतः ।  
+तथा धाता धर्ता स्थितिहेतुः । तथा पितामहः ब्रह्मादीनां जगतः  
+स्रष्ट्टत्वेन स्थितानां जनकत्वात् पितामहः । पवित्रं परमं  
+पावनं यत् वेद्यं ज्ञेयं वस्तु । तथा ओंकारः परब्रह्मवाचकः  
+प्रणवाख्यो वेदादिः शब्दविशेषः, तत्प्रभवाणि च ऋक्सामयजूंषि ।  
+तथा गम्यते ज्ञायते वा परं तत्त्वमनयेति गतिः उपायः । तथा  
+भर्ता पोष्टा । तथा प्रभुः यथेष्टविनियोगैकस्वामी । तथा साक्षी  
+शुभाशुभकर्माध्यक्षः । तथा निवासः  
+सर्वभूतानामेकमावसथम् ।
+
+प्. २०९) तथा शरणं सर्वोपद्रवप्रशमाय आश्रयः । तथा सुहृत्  
+सर्वभावेन उपकारी । तथा जन्मविनाशस्थितिहेतुत्वात् प्रभवः  
+प्रलयः स्थानं च । तथा प्रलीनं सत् यत्र अवतिष्ठते, तत्  
+प्रधानात्मकं निधानम् । तथा यतः प्रभवति, तत् प्रधानस्यापि  
+अव्ययम् अक्षयं बीजं कारणमिति । न तत् किञ्चिदस्ति, य्दहमस्य जगतो  
+न भवामीत्यर्थः ॥ १९ ॥
 </details>
 </details>
 
@@ -301,6 +349,11 @@ the origin; प्रलयः the dissolution; स्थानम् the founda
 I am the witness of the good and evil actions done by the Jivas
 (individuals). I am the abode wherein all living beings dwell. I am the shelter or refuge for the distressed. I relieve the sufferings of those who take shelter under Me. I am the friend; i.e.; I do good without expecting any return. I am the source of this universe. In Me the whole world is dissolved. I am the mainstay or the foundation of this world. I am the treasurehouse which living beings shall enjoy in the future. I am the imperishable see; i.e.; the cause of the origin of all beings.
 Therefore; take shelter under My feet.**
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+I am the goal, the sustainer, the Lord, the witness, the abode, the refuge, the friend, the source, the destroyer, the support, the repository and the eternal seed.
 </details>
 </details>
 

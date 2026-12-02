@@ -29,6 +29,11 @@ title_full = "208 ब्रह्माके पुत्र मरीचि �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Yudhishthira asked, 'Who were the first Prajapatis, O bull of Bharata's race? What highly-blessed Rishis are there in existence and on which points of the compass do each of them dwell?'
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के पूर्वमासन् पतयः प्रजानां भरतर्षभ।  
@@ -54,6 +59,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+"Bhishma said., 'Hear me, O chief of the Bharatas, about what thou askest me. I shall tell thee who the Prajapatis were and what Rishis are mentioned as dwelling on which point of the horizon.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयतां भरतश्रेष्ठ यन्मां त्वं परिपृच्छसि।  
@@ -73,6 +83,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+There was at first one Eternal, Divine, and Self-born Brahman. The Self-born Brahman begat seven illustrious sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -100,6 +115,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+They were Marichi, Atri, Angiras, Pulastya, Pulaha, Kratu, and the highly-blessed Vasishtha who was equal to the Self-born himself.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरीचिरत्र्यङ्गिरसौ पुलस्त्यः पुलहः क्रतुः।  
@@ -119,6 +139,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These seven sons have been mentioned in the Puranas as seven Brahmanas. I shall now mention all the Prajapatis who came after these.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +171,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+In Atri's race was born the eternal and divine Varhi the ancient, who had penances for his origin. From Varhi the ancient sprang the ten Prachetasas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रिवंशसमुत्पन्नो ब्रह्मयोनिः सनातनः ।  
@@ -165,6 +195,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The ten Prachetasas had one son between them, viz., the Prajapati called by the name of Daksha.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +221,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+This last has two names in the world, viz., Daksha and Kasyapa. Marichi had one son called Kasyapa. This last also has two names. Some call him Arishtanemi, and some Kasyapa. Atri had another son born of his lions, viz., the handsome and princely Soma of great energy.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरीचेः कश्यपः पुत्रस्तस्य द्वे नामनी स्मृते।  
@@ -206,6 +246,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+He performed penances for a thousand celestial Yugas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रेश्चैवौरसः श्रीमान् राजा सोमश्च वीर्यवान्।  
@@ -225,6 +270,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The divine Aryaman and they who were born unto him as his sons, O monarch, have been described as setters of commands, and creators of all creatures.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +297,13 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Sasavindu had ten thousand wives. Upon each of them their lord begat a thousand sons, and so the tale reached ten hundred thousands. Those sons refused to call anybody else save themselves as Prajapatis.
+
+The ancient Brahmanas bestowed an appellation on the creatures of the world, derived from Sasavindu. That extensive race of the Prajapati Sasavindu became in time the progenitor of the Vrishni race. These that I have mentioned are noted as the illustrious Prajapatis.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +355,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+After this, I shall mention the deities that are the lords of the three worlds.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते प्रजानां पतयः समुद्‌दिष्टा यशस्विनः।  
@@ -319,6 +381,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Bhaga, Ansa, Aryyaman, Mitra, Varna, Savitri, Dhatri, Vivaswat of great might, Tvashtri, Pushan, Indra, and Vishnu known as the twelfth,--these are the twelve Adityas, all sprung from Kasyapa.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +409,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Nasatya and Dasra are mentioned as the two Aswins. These two are the sons of the illustrious Martanda, the eighth in the above tale. These were called first the gods and the two classes of Pitris.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासत्यश्चैव दस्रश्च स्मृतौ द्वावश्विनावपि।  
@@ -361,6 +433,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Tvashtri had many sons.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +467,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Amongst them were the handsome and famous Viswarupa, Ajaikapat, Ahi, Bradhna, Virupaksha, and Raivata. Then there were Hara and Vahurupa, Tryamvaka the chief of the Deities, and Savitrya, Jayanta and Pinaki the invincible. The highly-blessed Vasus, eight in number, have formerly been enumerated by me.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजैकपादहिर्बुध्न्यो विरूपाक्षोऽथ रैवतः ।  
@@ -412,6 +494,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+These were reckoned as gods at the time of the Prajapati Manu. These were at first called the gods and the Pitris.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एत एवंविधा देवा मनोरेव प्रजापतेः।  
@@ -431,6 +518,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Amongst the Siddhas and the Sadhyas there were two classes in consequence of conduct and youth. The deities were formerly considered to be of two classes, viz., the Ribhus and the Maruts.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +544,13 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Thus have the Viswas, the gods and the Aswins, been enumerated.
+
+Amongst them, the Adityas are Kshatriyas, and the Maruts are Vaisyas.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेते समाम्नाता विश्वेदेवास्तथाश्विनौ ।  
@@ -471,6 +570,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+The two Aswins, engaged in severe penances, have been said to be Sudras.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +624,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+The deities sprung from Angirasa's line have been said to be Brahmanas. This is certain. Thus have I told thee about the fourfold order among the gods. The person who, after rising from his bed at morn, recites the names of these deities, becomes cleansed of all his sins whether committed by himself intentionally or Unintentionally, or whether born of his intercourse with others. Yavakriti, Raivya, Arvavasu, Paravasu, Ausija, Kashivat, and Vala have been said to be the sons of Angiras.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यवक्रीतोऽथ रैभ्यश्च अर्वावसुपरावसू ॥ २६ ॥  
@@ -545,6 +654,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+These, and Kanwa son of Rishi Medhatithi, and Varhishada, and the well-known seven Rishis who are the progenitors of the three worlds, all reside in the East.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +687,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Unmucha, Vimucha, Svastyatreya of great energy, Pramucha, Idhmavaha, and the divine Dridhavrata, and Mitravaruna's son Agastya of great energy, these regenerate Rishis all reside in the south.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -606,6 +725,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Ganguli</summary>
+
+Upangu, Karusha, Dhaumya, Parivyadha of great energy, and those great Rishis called Ekata, Dwita, and Trita, and Atri's son, viz., the illustrious and puissant Saraswata, these high-souled ones reside in the west.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उषङ्गुः कवषो धौम्यः परिव्याधश्च वीर्यवान् ॥ ३० ॥  
@@ -637,6 +761,13 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Atreya, and Vasishtha, and the great Rishi Kasyapa, and Gautama, Bharadwaja, and Viswamitra, the son of Kusika, and the illustrious son of the high-souled Richika, viz., Jamadagni,--these seven live in the north.
+
+Thus have I told thee about the great Rishis of fiery energy that live in the different points of the compass. Those high-souled ones are the witnesses of the universe, and are the creators of all the worlds.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -698,6 +829,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Ganguli</summary>
+
+Even thus do they dwell in their respective quarters. By reciting their names one is cleansed of all one's sins. A person by repairing to those points becomes cleansed of all his sins and succeeds in returning home in safety'"
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

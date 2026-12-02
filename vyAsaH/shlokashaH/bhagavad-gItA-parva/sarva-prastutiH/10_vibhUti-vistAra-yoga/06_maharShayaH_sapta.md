@@ -40,6 +40,11 @@ title = "06 महर्षयः सप्त"
 
 10.6 'The seven great Rsis of yore', namely, those seven great Rsis like Bhrgu etc., were from the mind of Brahma in the cycle of the past Manu to perpetuate the creation permanently; and the four Manas called the sons of Savarna existed for the work of eternal sustentation. All creatures in the world are their progeny. So they are the generators of this progeny as also their sustainers till the time of Pralaya. These Bhrgu etc., and the Manus, derive their mental condition from Me. Their disposition is My disposition - they subsist on My disposition. The meaning is they follow My will.
 </details>
+
+<details><summary>Govindacharya</summary>
+
+'In the past, the Maharshis Seven,footnote{Sub: Up⁰. I. 'Sa mānasān sapta-putrān asṛijat,} and the Manus Four, were the mind-born those from whom sprang all this progeny in the world.'
+</details>
 </details>
 
 </div>
@@ -135,9 +140,27 @@ by Me through My mind itself.
 ब्राह्मणाद्याः सर्वाः प्रजाः।
 </details>
 
+
 <details><summary>रामरायः - ६</summary>
 
 महर्षय इति। एवं लोकमहेश्वरत्वे हेत्वन्तरमुक्त्वा स्वप्रभावमेव दर्शयति पुनरित्याह— किञ्चेति। मद्भावाः पूर्वे सप्त महर्षयः, तथा चत्वारो मनवो मानसाः सन्तो जाताः। मद्भावा मानसाश्च सन्तो जाता इति वा। यद्यपि मनवश्चतुर्दश, तथापि तत्रैकस्मिन् मन्वन्तरे चतुर्णामेव प्रजासृष्टिहेतुत्वादुक्तं चत्वार इति। ब्रह्मसावर्णो, रुद्रसावर्णो, धर्मसावर्णो, दक्षसावर्ण इति तेषां नामानि। मयि भावना येषां ते मद्भावाः, मच्चित्ता इत्यर्थः। मम विष्णोर्भावः सामर्थ्यं येषां त इति वा मद्भावाः। लोके जगति इमाः दृश्यमानाः प्रजा भूतानि॥६॥
+</details>
+
+<details><summary>Mahadeva Sastri</summary>
+
+The seven Great Ṛishis as well as the four ancient Manus, with their being in Me, were born of mind; and theirs are these creatures in the world.
+</details>
+
+<details><summary>शङ्करानन्दः (तात्पर्यबोधिनी)</summary>
+
+महर्षय इति । पूर्वे सर्वेभ्यः प्राक्तनाः सप्त भृग्वादयो वसिष्ठान्ता महर्षयस्तथा पूर्वे प्राचीनाः स्वायंभुवादयश्चत्वारो मनवश्च मम जगत्स्रष्टुर्ब्रह्मणः संकल्पात्मकान्मनसो जाता मानसास्तत एव मद्भावा मम परमेश्वरस्य स्वरूपत्वेन भाव्यन्त इति मद्भावाः । मम विभूतय इत्यर्थः । लोके लोकत्रितये येषां भृग्वादीनां स्वायंभुवादीनां च संबन्धिन्य इमाः सर्वत्र परिदृश्यन्ते स्थावरजंगमात्मिकाः प्रजा एताः सर्वा अपि मम विभूतय एवेत्यभिप्रायः । एतेन चराचरात्मकं विश्वं सर्वं मम ब्रह्मणो विभूतिरेवेति सूचितं भवति ।  
+एवमात्मीयं योगजमैश्वर्यं विभूतिं च प्रतिपाद्यैतद्वयं सम्यग्विदितवतस्तद्वेदनस्य फलमाह—
+</details>
+
+<details><summary>उपनिषद्ब्रह्मयोगी (अर्थप्रकाशिका)</summary>
+
+महर्षय इति । महान्तश्च ते ऋषयश्चेति महर्षयः प्रसिद्धाः सप्त, तेभ्यः पूर्वे सनकादयो ऽन्ये चत्वारः, तथा स्वायंभुवादयश्च मनवः चत्वारः, मदीयो᳙ वैष्णवो भावो येषां ते मद्भावाः चतुराननात्मना मानसा जाताः, मनसः संकल्पमात्रतो जाता उत्पादिता इत्यर्थः । येषामन्त्र्यादीनां पुत्रपौत्रप्रशिष्यादिरूपा इमाः प्रजा ब्राह्मणाद्या इहास्मिन् लोके अद्यापि दृश्यन्ते, ते सर्वे तत्तदात्मना मयैव जाता इत्यर्थः ।  
+सोपाधिकं भावमुक्त्वा तज्ज्ञानफलं प्रकटयति—
 </details>
 </details>
 
@@ -212,6 +235,11 @@ by Me through My mind itself.
 व्याख्येयत्वात्; तर्हि कथं न व्याहतिः इत्यत आह -- **ये त** इति। मत्त एव
 ब्रह्मान्तर्यामिणः। ब्रह्मा तु द्वारमात्रमिति भावः।
 </details>
+
+<details><summary>Subba Rau</summary>
+
+The seven great Rishis of the preceding Manvantara, and the four Manus born of the mind, are born of Me, as also are these who in the world are their children.
+</details>
 </details>
 
 </div>
@@ -221,12 +249,33 @@ by Me through My mind itself.
 <details open><summary><h2>अभिनव-गुप्तः …{Loading}…</h2></summary>
 <details><summary>अभिनवगुप्तः - मूलम्</summary>
 
-॥10.6 -- 10.11॥ महर्षय इत्यादि भास्वता इत्यन्तम्। परस्परबोधनया अन्योन्यबोधस्फारसंक्रमणात् सर्व एव हि प्रमातारः एक ईश्वर इति विततव्याप्त्या +++(S;;N वितत्य व्याप्त्या)+++ सुखेनैव सर्वशक्तिकसर्वगतस्वात्मरूपताधिगमेन +++(S -- ताधिशयनेन अधिगमेन)+++ माहेश्वर्यमेषामिति भावः +++(After इति भावः ;N add तेषां सततयुक्तानाम् इत्यतः प्रभृति अध्यायान्ता टीका उट्टङ्किता युगपद्धि वेद्या। तेषामेव अनु च अर्जुनप्रश्नपद्यानि षट् उल्लिखति। श्रीभगवान् अथवा बहुना इति पर्यन्तानि पद्यानि 23 वक्ति॥ These sentences are obviously of some copyist. It is to be noted however,that the Mss. generally contain seven (not six)+++ verses of Arjuna and then 24 +++(not 23)+++ verses of the hagavan) ।
+[[अग्रे व्याख्यातम्]]
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
 10.6 See Comment under 10.11
+</details>
+
+<details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>
+
+महर्षयः सप्त पूर्वे चत्वारो मनवस्तथा ।  
+मद्भावा मानसा जाता येषां लोक इमाः प्रजाः ॥ ६ ॥
+
+पूर्वे  
+कल्पारम्भभाविस्वायम्बुवमन्वन्तररूपपूर्वकालभावित्वात्  
+प्रथमे सप्त महर्षयः मरीच्यादयो ये पुराणप्रजापतयः प्रोक्ताः ।  
+केचित् तु बुद्धिमनसी महाभूतपञ्चकं चेति सप्त महर्षीन् कथयन्ति,  
+प्रजासर्गहेतुत्वात् तेऽपि प्रजापतय इति वाहुः ।
+
+प्. २२४) चत्वारो मनवः ब्रह्मसावर्णो रुद्रसावर्णो दक्षसावर्णो --- इति  
+दक्षस्य दुहितुरुत्पन्नाः प्रजासर्गे प्रतिवर्णं चातुर्वर्ण्यस्य प्रथमे  
+पुरुषा येषां ब्राह्मणादिवर्णसर्गहेतुत्वात् मनुत्वं प्रजापतित्वं  
+च । एते मद्भावाः मत्तः परमकारणादेव भाव उत्पत्तिर्येषां, ते  
+तथाविधाः । कीदृशाः सन्तो मद्भावाः । मानसा जाताः संकल्पजा  
+इत्यर्थः । येषां प्रजापतीनां सतां संबन्धिन्यः लोके भुवनेषु  
+इमाः प्रजाः ये प्रजासर्गकर्तारः कल्पारम्भे प्रजापतयः श्रूयन्ते,  
+ते मदिच्छामात्रोद्भावितस्रष्ट्टभावा इत्यर्थः ॥ ६ ॥
 </details>
 </details>
 
@@ -325,6 +374,16 @@ Vasishtha and others); the ancient four Kumaras (Sanaka; Sanandana;
 Sanatkumara and Sanatsujata); as well as the four Manus of the past ages known as Savarnis; all of whom directed their thoughts to Me exclusively and were therefore endowed with divine powers and supreme wisdom.The four Kumaras (chaste; ascetic youths) declined to marry and create offspring. They preferred to remain perpetual celibates and to practise BrahmaVichara or profound meditation on Brahman or the Absolute.They were all created by Me; by mind alone. They were all mindborn sons of Brahma. They were not born from the womb like ordinary mortals. Manavah;
 men; the present inhabitants of this world; are the sons of Manu. The Manus are the mindborn sons of God. These creatures which consist of the moving and the unmoving beings are born of the seven great sages and the four Manus. The great sages were original teaches of BrahmaVidya or the ancient wisdom of the Upanishads. The Manus were the rulers of men. They framed the code or rules of conduct or the laws of Dharma for the guidance and uplift of humanity.The seven great sages represent the seven planes also. In the macrocosm; Mahat or cosmic Buddhi; Ahamkara or the cosmic egoism and the five Tanmatras or the five rootelements of which the five great elements; viz.; earth; water; fire; air and ether are the gross forms; represent the seven great sages. This gross universe with the moving and the unmoving beings and the subtle inner world have come out of the above seven principles. In mythology or the Puranic terminology these seven principles have been symbolised and give human names. Bhrigu; Marichi; Atri; Pulastya; Pulaha; Kratu and Vasishtha are the seven great sages.In the microcosm; Manas (mind);
 Buddhi (intellect); Chitta (subconsciousness) and Ahamkara (egoism) have been symbolised as the four Manus and given human names. The first group forms the base of the macrocosm. The second group forms the base of the microcosm (individuals). These two groups constitute this vast universe of sentient life.Madbhava with their being in Me; of My nature.
+</details>
+
+<details><summary>Vireswarananda (Śrīdhara)</summary>
+
+The seven great sages, the earlier four, and also the Manus, were born of My mind endowed with My essence—whose progeny are these in the world.
+</details>
+
+<details><summary>Telang</summary>
+
+The seven great sages, and likewise the four ancient Manus, whose descendants are (all) these people in the world, were all born from my mind, (partaking) of my powers.
 </details>
 </details>
 
